@@ -104,7 +104,7 @@ ALT = ("Two decision trees. (a) Order 8: the root asks for n_2, the number of el
 
 def box(c, p, text, col="muted", leaf=False):
     shown = re.sub(r"[{}^_ ]", "", re.sub(r"\\(mathbb|mathrm|text)", "", text).replace("\\times", "x"))
-    w = 0.22 + 0.1 * len(shown)
+    w = 0.22 + 0.1 * len(shown) + 0.12 * text.count("\\times")     # the sign and its spaces are wide
     c.rounded_rect(p[0] - w / 2, p[1] - 0.17, p[0] + w / 2, p[1] + 0.17, 0.05, color=col, width=0.5,
                    fill=tint(col, 0.85) if leaf else None)
     c.label(p, text, pos="center", size="scriptsize")
@@ -112,8 +112,9 @@ def box(c, p, text, col="muted", leaf=False):
 
 def edge(c, p, q, text):
     c.segment((p[0], p[1] - 0.17), (q[0], q[1] + 0.17), color="muted", width=0.45)
-    m = ((p[0] + q[0]) / 2, (p[1] + q[1]) / 2 - 0.05)
-    c.label(m, text, pos="center", size="tiny", color="ink")
+    m = (p[0] + 0.62 * (q[0] - p[0]), p[1] + 0.62 * (q[1] - p[1]))     # low, where the edges are apart
+    side = "above left" if q[0] < p[0] else "above right"    # the side of the line away from it
+    c.label(m, text, pos=side, size="tiny", color="ink", gap=1.2)
 
 
 def tree(c, root, branches):

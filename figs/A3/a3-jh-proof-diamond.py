@@ -40,6 +40,6 @@ def diamond(c):
     c.label((1.6, 0.8), r"H_2, \dots", pos="right", size="scriptsize", color="muted")
     c.label((0, 0.3), r"K_1, \dots", pos="right", size="scriptsize", color="muted")
     for key, lab, pos in (("G", "G", "above"), ("G1", "G_1", "left"), ("H1", "H_1", "right"),
-                          ("K", r"K = G_1 \cap H_1", "right"), ("e", r"\{e\}", "below")):
+                          ("K", r"K = G_1 \cap H_1", "below right"), ("e", r"\{e\}", "below")):
         c.point(P[key], color="ink", r=2.0)
         c.label(P[key], lab, pos=pos, size="footnotesize")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="236.86pt" height="182.12pt" viewBox="0 0 236.86 182.12">
 <!-- figure a3-fab-opening from figs/A3/a3-fab-opening.py, function opening; fig:fab-opening -->
-<metadata id="m3-figure">{"name": "a3-fab-opening", "source": "figs/A3/a3-fab-opening.py", "function": "opening", "labels": ["fig:fab-opening"], "sha256": "3f25ef04931b0c467ece8ba4c47d2e798f9620392be560425733e51d8ef4bf33", "alt": "A square grid of integer points from (-1, -1) to (7, 5), each labelled with a number from 0 to 4, the value of x + 2y mod 5. The points labelled 0 are large dots and form the lattice L, spanned by the arrows (3, 1) and (1, 2) from the origin. A shaded parallelogram with corners 0, (3, 1), (4, 3) and (1, 2) holds five points, one with each label."}</metadata>
+<metadata id="m3-figure">{"name": "a3-fab-opening", "source": "figs/A3/a3-fab-opening.py", "function": "opening", "labels": ["fig:fab-opening"], "sha256": "497bb31190ffd4e47ccd55cc7cf6950e933059baafec9cdc367e75d2ddfd337b", "alt": "A square grid of integer points from (-1, -1) to (7, 5), each labelled with a number from 0 to 4, the value of x + 2y mod 5. The points labelled 0 are large dots and form the lattice L, spanned by the arrows (3, 1) and (1, 2) from the origin. A shaded parallelogram with corners 0, (3, 1), (4, 3) and (1, 2) holds five points, one with each label."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -114,7 +114,7 @@
 <use xlink:href="#glyph-0-3" x="35.154" y="174.283"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-4" x="35.154" y="146.523"/>
+<use xlink:href="#glyph-0-4" x="35.154" y="155.891"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="35.154" y="118.82"/>
@@ -180,7 +180,7 @@
 <use xlink:href="#glyph-0-3" x="118.46" y="146.523"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-4" x="118.46" y="118.765"/>
+<use xlink:href="#glyph-0-4" x="118.46" y="128.103"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="118.46" y="91.033"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.09pt" height="166.84pt" viewBox="0 0 357.09 166.84">
 <!-- figure a3-cos-cayley-s3 from figs/A3/a3-cos-cayley-s3.py, function cayley; fig:cos-cayley-s3 -->
-<metadata id="m3-figure">{"name": "a3-cos-cayley-s3", "source": "figs/A3/a3-cos-cayley-s3.py", "function": "cayley", "labels": ["fig:cos-cayley-s3"], "sha256": "63741f6df56e8c5529a27cbd9f30410f90849f8dde119c4f0474e4db00e3b834", "alt": "Two graphs with six vertices labelled by permutations. In the left graph an inner triangle e, (1 2 3), (1 3 2) has arrows going counterclockwise, an outer triangle of the transpositions has arrows going clockwise, and three dashed spokes join each inner vertex to the outer vertex beyond it. The right graph is a hexagon whose sides alternate between solid lines for (1 2) and dashed lines for (2 3)."}</metadata>
+<metadata id="m3-figure">{"name": "a3-cos-cayley-s3", "source": "figs/A3/a3-cos-cayley-s3.py", "function": "cayley", "labels": ["fig:cos-cayley-s3"], "sha256": "a5bebaa4713655785005e57983ff0c13413f7cb201af40ec2c455350a4c3f8fd", "alt": "Two graphs with six vertices labelled by permutations. In the left graph an inner triangle e, (1 2 3), (1 3 2) has arrows going counterclockwise, an outer triangle of the transpositions has arrows going clockwise, and three dashed spokes join each inner vertex to the outer vertex beyond it. The right graph is a hexagon whose sides alternate between solid lines for (1 2) and dashed lines for (2 3)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -120,15 +120,15 @@
 <use xlink:href="#glyph-0-4" x="89.893" y="10.333"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="36.113" y="101.887"/>
-<use xlink:href="#glyph-0-2" x="38.943" y="101.887"/>
+<use xlink:href="#glyph-0-1" x="48.61" y="126.062"/>
+<use xlink:href="#glyph-0-2" x="51.44" y="126.062"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="43.959" y="101.887"/>
+<use xlink:href="#glyph-0-3" x="56.457" y="126.062"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="48.983" y="101.887"/>
-<use xlink:href="#glyph-0-4" x="52.68" y="101.887"/>
+<use xlink:href="#glyph-0-5" x="61.481" y="126.062"/>
+<use xlink:href="#glyph-0-4" x="65.178" y="126.062"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="3.478" y="139.973"/>
@@ -139,15 +139,15 @@
 <use xlink:href="#glyph-0-4" x="15.021" y="139.973"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="115.537" y="101.887"/>
-<use xlink:href="#glyph-0-2" x="118.367" y="101.887"/>
+<use xlink:href="#glyph-0-1" x="103.039" y="126.062"/>
+<use xlink:href="#glyph-0-2" x="105.869" y="126.062"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="123.383" y="101.887"/>
+<use xlink:href="#glyph-0-5" x="110.886" y="126.062"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="128.407" y="101.887"/>
-<use xlink:href="#glyph-0-4" x="132.104" y="101.887"/>
+<use xlink:href="#glyph-0-3" x="115.91" y="126.062"/>
+<use xlink:href="#glyph-0-4" x="119.607" y="126.062"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="153.193" y="139.973"/>

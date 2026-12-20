@@ -57,6 +57,9 @@ def proj(p):
 EDGES = [(a, b) for a in POS for b in POS if a < b and sum(abs(POS[a][k] - POS[b][k]) for k in range(3)) == 1]
 
 
+SIDE = {4: "below right", 8: "above left"}      # off the edges that join the back corners 4 and 8 to 1 and 5
+
+
 @figure("a3-alt-stabilizer-chain", size=(FULL * 0.85, 2.0), panels=2, share=False, alt=ALT)
 def chain(a, b):
     for u, v in EDGES:
@@ -66,7 +69,8 @@ def chain(a, b):
     for v, p in POS.items():
         colour = "series1" if v == 1 else ("series2" if v in ORB2 else "ink")
         a.point(proj(p), color=colour, r=2.4 if colour != "ink" else 1.6)
-        a.label(proj(p), str(v), pos="below left" if p[0] == 0 else "below right", size="footnotesize", color=colour)
+        a.label(proj(p), str(v), pos=SIDE.get(v, "below left" if p[0] == 0 else "below right"), size="footnotesize",
+                color=colour)
     a.caption = "the base points 1 and 2"
     boxes = [(r"G", 24, "ink"), (r"G_1", 3, "series1"), (r"G_{12}", 1, "series2")]
     for k, (name, order, colour) in enumerate(boxes):

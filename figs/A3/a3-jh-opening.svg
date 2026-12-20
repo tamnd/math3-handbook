@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.43pt" height="238.82pt" viewBox="0 0 331.43 238.82">
 <!-- figure a3-jh-opening from figs/A3/a3-jh-opening.py, function opening; fig:jh-opening -->
-<metadata id="m3-figure">{"name": "a3-jh-opening", "source": "figs/A3/a3-jh-opening.py", "function": "opening", "labels": ["fig:jh-opening"], "sha256": "87c311ad311456eed94121146c1fb7e52cfe941173e3d2c6c8b77f0ec09016f0", "alt": "The lattice of the twelve subgroups of Z/60, drawn in five levels, from Z/60 at the top to the trivial subgroup at the bottom, with lines for the steps of prime index. Two paths from top to bottom are coloured. The right path goes through the subgroups of orders 30, 15 and 5, with factors Z/2, Z/2, Z/3, Z/5. The left path goes through the orders 12, 4 and 2, with factors Z/5, Z/3, Z/2, Z/2."}</metadata>
+<metadata id="m3-figure">{"name": "a3-jh-opening", "source": "figs/A3/a3-jh-opening.py", "function": "opening", "labels": ["fig:jh-opening"], "sha256": "55ed888e0dd937965a4c9cad254fcc020132ede6bdf32ba77bd7653b6b671a57", "alt": "The lattice of the twelve subgroups of Z/60, drawn in five levels, from Z/60 at the top to the trivial subgroup at the bottom, with lines for the steps of prime index. Two paths from top to bottom are coloured. The right path goes through the subgroups of orders 30, 15 and 5, with factors Z/2, Z/2, Z/3, Z/5. The left path goes through the orders 12, 4 and 2, with factors Z/5, Z/3, Z/2, Z/2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -131,44 +131,44 @@
 <path fill="#1f2328" d="M 267.66 66.69 C 267.66 65.7 266.86 64.9 265.87 64.9 C 264.88 64.9 264.08 65.7 264.08 66.69 C 264.08 67.68 264.88 68.48 265.87 68.48 C 266.86 68.48 267.66 67.68 267.66 66.69 Z M 267.66 66.69 "/>
 <path fill="#1f2328" d="M 168.84 14 C 168.84 13.01 168.04 12.21 167.05 12.21 C 166.06 12.21 165.26 13.01 165.26 14 C 165.26 14.99 166.06 15.79 167.05 15.79 C 168.04 15.79 168.84 14.99 168.84 14 Z M 168.84 14 "/>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-0" x="220.328" y="42.415"/>
-<use xlink:href="#glyph-0-1" x="226.137" y="42.415"/>
-<use xlink:href="#glyph-0-2" x="230.314" y="42.415"/>
+<use xlink:href="#glyph-0-0" x="219.168" y="35.068"/>
+<use xlink:href="#glyph-0-1" x="224.976" y="35.068"/>
+<use xlink:href="#glyph-0-2" x="229.153" y="35.068"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-0" x="294.441" y="95.106"/>
-<use xlink:href="#glyph-0-1" x="300.249" y="95.106"/>
-<use xlink:href="#glyph-0-2" x="304.427" y="95.106"/>
+<use xlink:href="#glyph-0-0" x="293.847" y="88.184"/>
+<use xlink:href="#glyph-0-1" x="299.655" y="88.184"/>
+<use xlink:href="#glyph-0-2" x="303.832" y="88.184"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-0" x="294.441" y="147.826"/>
-<use xlink:href="#glyph-0-1" x="300.249" y="147.826"/>
-<use xlink:href="#glyph-0-3" x="304.427" y="147.826"/>
+<use xlink:href="#glyph-0-0" x="293.847" y="154.719"/>
+<use xlink:href="#glyph-0-1" x="299.655" y="154.719"/>
+<use xlink:href="#glyph-0-3" x="303.832" y="154.719"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-0" x="220.328" y="200.517"/>
-<use xlink:href="#glyph-0-1" x="226.137" y="200.517"/>
-<use xlink:href="#glyph-0-4" x="230.314" y="200.517"/>
+<use xlink:href="#glyph-0-0" x="219.168" y="207.863"/>
+<use xlink:href="#glyph-0-1" x="224.976" y="207.863"/>
+<use xlink:href="#glyph-0-4" x="229.153" y="207.863"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-0" x="100.087" y="42.415"/>
-<use xlink:href="#glyph-0-1" x="105.895" y="42.415"/>
-<use xlink:href="#glyph-0-4" x="110.072" y="42.415"/>
+<use xlink:href="#glyph-0-0" x="101.247" y="35.068"/>
+<use xlink:href="#glyph-0-1" x="107.055" y="35.068"/>
+<use xlink:href="#glyph-0-4" x="111.232" y="35.068"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-0" x="25.974" y="95.106"/>
-<use xlink:href="#glyph-0-1" x="31.782" y="95.106"/>
-<use xlink:href="#glyph-0-3" x="35.959" y="95.106"/>
+<use xlink:href="#glyph-0-0" x="26.568" y="88.184"/>
+<use xlink:href="#glyph-0-1" x="32.376" y="88.184"/>
+<use xlink:href="#glyph-0-3" x="36.553" y="88.184"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-0" x="25.974" y="147.826"/>
-<use xlink:href="#glyph-0-1" x="31.782" y="147.826"/>
-<use xlink:href="#glyph-0-2" x="35.959" y="147.826"/>
+<use xlink:href="#glyph-0-0" x="26.568" y="154.719"/>
+<use xlink:href="#glyph-0-1" x="32.376" y="154.719"/>
+<use xlink:href="#glyph-0-2" x="36.553" y="154.719"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-0" x="100.087" y="200.517"/>
-<use xlink:href="#glyph-0-1" x="105.895" y="200.517"/>
-<use xlink:href="#glyph-0-2" x="110.072" y="200.517"/>
+<use xlink:href="#glyph-0-0" x="101.247" y="207.863"/>
+<use xlink:href="#glyph-0-1" x="107.055" y="207.863"/>
+<use xlink:href="#glyph-0-2" x="111.232" y="207.863"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="163.169" y="233.752"/>
@@ -194,10 +194,10 @@
 <use xlink:href="#glyph-1-5" x="12.455" y="121.262"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="269.086" y="167.49"/>
-<use xlink:href="#glyph-1-7" x="271.586" y="167.49"/>
-<use xlink:href="#glyph-1-6" x="274.823" y="167.49"/>
-<use xlink:href="#glyph-1-5" x="278.06" y="167.49"/>
+<use xlink:href="#glyph-1-3" x="269.737" y="173.982"/>
+<use xlink:href="#glyph-1-7" x="272.236" y="173.982"/>
+<use xlink:href="#glyph-1-6" x="275.474" y="173.982"/>
+<use xlink:href="#glyph-1-5" x="278.711" y="173.982"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="120.889" y="114.799"/>
@@ -211,9 +211,9 @@
 <use xlink:href="#glyph-1-5" x="225.442" y="114.799"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="71.48" y="62.08"/>
-<use xlink:href="#glyph-1-8" x="73.98" y="62.08"/>
-<use xlink:href="#glyph-1-5" x="77.217" y="62.08"/>
+<use xlink:href="#glyph-1-3" x="56.127" y="68.571"/>
+<use xlink:href="#glyph-1-8" x="58.627" y="68.571"/>
+<use xlink:href="#glyph-1-5" x="61.864" y="68.571"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="319.146" y="121.262"/>
