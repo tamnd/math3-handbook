@@ -29,4 +29,4 @@ title: Summary
 | $\operatorname{Ad}(g)$ | the derivative at $e$ of the conjugation by $g$ | @sec:lgp-closed-subgroups |
 | $G_x$ | the stabilizer of $x$ under an action | @sec:lgp-actions |
 | $V_v$ | the infinitesimal generator of $v$ for an action | @sec:lgp-actions |
-| $R_q$ | the rotation $v \mapsto q v \bar{q}$ of a unit quaternion | @sec:lgp-su2-so3 |
+| $\rho(q)$ | the rotation $v \mapsto q v \bar{q}$ of a unit quaternion | @sec:lgp-su2-so3 |

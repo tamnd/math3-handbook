@@ -11,7 +11,7 @@ Let $\mathbf{a} = (1, 2, 0)$ and $\mathbf{b} = (0, 1, -1)$. Compute $\hat{\mathb
 :::
 
 ::: exercise exr:lgp-rotation-exp {level=1}
-Compute $e^{tJ}$ for $J = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ from the series, using $J^2 = -I$. Show that $t \mapsto e^{tJ}$ is a one-parameter subgroup of $SO(2)$ with kernel $2\pi\mathbb{Z}$.
+Compute $e^{tJ_2}$ for $J_2 = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ from the series, using $J_2^2 = -I$. Show that $t \mapsto e^{tJ_2}$ is a one-parameter subgroup of $SO(2)$ with kernel $2\pi\mathbb{Z}$.
 :::
 
 ::: exercise exr:lgp-gl-bracket {level=2}
@@ -37,12 +37,12 @@ The group $U(n)$ acts on the unit sphere $S^{2n - 1} \subset \mathbb{C}^n$ by $A
 3. For $n = 2$, show that $SU(2)$ already acts transitively on $S^3$ with trivial stabilizers, and compare with @eq:lgp-su2.
 :::
 
-::: exercise exr:lgp-section {level=2}
-Let $V_I = \{ A \in SO(3) : \operatorname{tr} A > -1 \}$.
+::: exercise exr:lgp-section {level=3}
+Let $s \colon V_I \to S^3$ be the map of @eq:lgp-section.
 
-1. With @eq:lgp-rotation-matrix, show that $\operatorname{tr} R_q = 4a^2 - 1$ for $q = a + bi + cj + dk$, and that $R_{32} - R_{23} = 4ab$, $R_{13} - R_{31} = 4ac$, $R_{21} - R_{12} = 4ad$.
-2. Conclude that $s(A) = a + bi + cj + dk$ with $a = \frac{1}{2}\sqrt{1 + \operatorname{tr} A}$ and $(b, c, d) = (A_{32} - A_{23}, A_{13} - A_{31}, A_{21} - A_{12})/(4a)$ is a continuous map $V_I \to S^3$ with $R \circ s$ the identity, as used before @lem:lgp-lifting.
-3. Show that $R^{-1}(V_I)$ is the set of the unit quaternions with real part $\ne 0$, and that it is the disjoint union of $s(V_I)$ and $-s(V_I)$.
+1. Compute $s(A)$ for the rotation $A = R(e_1, \pi/2)$, and compare it with @thm:lgp-su2-so3, part 2.
+2. Show that $s$ is smooth on the open set $V_I$ of $SO(3)$.
+3. Show that no continuous map $S \colon SO(3) \to S^3$ has $\rho \circ S = \mathrm{id}$. Use the loop $\gamma$ and @lem:lgp-lifting.
 :::
 
 ::: exercise exr:lgp-right-invariant {level=3}
@@ -96,12 +96,12 @@ Hamilton found the quaternions in 1843 [@hamilton1844].
 :::
 
 ::: exercise exr:lgp-rodrigues1840 {level=4 source=rodrigues1840}
-Rodrigues found the composition of rotations in terms of half-angles [@rodrigues1840]. For $R(\mathbf{n}, \theta)$ with $|\theta| < \pi$, let $\boldsymbol{\rho} = \tan\frac{\theta}{2} \, \mathbf{n}$.
+Rodrigues found the composition of rotations in terms of half-angles [@rodrigues1840]. For $R(\mathbf{n}, \theta)$ with $|\theta| < \pi$, let $\mathbf{r} = \tan\frac{\theta}{2} \, \mathbf{n}$.
 
-1. Show that $q = \cos\frac{\theta}{2}(1 + \boldsymbol{\rho})$ is a unit quaternion with $R_q = R(\mathbf{n}, \theta)$.
-2. For two rotations with vectors $\boldsymbol{\rho}_1$ and $\boldsymbol{\rho}_2$, show with @eq:lgp-pure-product that the composite $R_2 R_1$ has the vector
-$$ \boldsymbol{\rho} = \frac{\boldsymbol{\rho}_1 + \boldsymbol{\rho}_2 + \boldsymbol{\rho}_2 \times \boldsymbol{\rho}_1}{1 - \boldsymbol{\rho}_1 \cdot \boldsymbol{\rho}_2} , $$
-when $\boldsymbol{\rho}_1 \cdot \boldsymbol{\rho}_2 \ne 1$.
+1. Show that $q = \cos\frac{\theta}{2}(1 + \mathbf{r})$ is a unit quaternion with $\rho(q) = R(\mathbf{n}, \theta)$.
+2. For two rotations with vectors $\mathbf{r}_1$ and $\mathbf{r}_2$, show with @eq:lgp-pure-product that the composite $R_2 R_1$ has the vector
+$$ \mathbf{r} = \frac{\mathbf{r}_1 + \mathbf{r}_2 + \mathbf{r}_2 \times \mathbf{r}_1}{1 - \mathbf{r}_1 \cdot \mathbf{r}_2} , $$
+when $\mathbf{r}_1 \cdot \mathbf{r}_2 \ne 1$.
 3. Compose the rotations by $\pi/2$ about $e_1$ and then about $e_2$.
 :::
 

@@ -521,6 +521,8 @@ symbols:
         meaning: the Helmert matrix
       - scope: P2/10-least-squares-regression
         meaning: the hat matrix X(X^T X)^{-1}X^T
+      - scope: G4/12-lie-groups
+        meaning: the basis element diag(1, -1) of sl(2, R), and a homotopy H(t, u) of loops
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -1802,6 +1804,8 @@ symbols:
         scope: G2/10-hyperboloid
       - scope: G2/03-space-isometries
         meaning: the rotation of space by the angle theta about the unit vector u, as R_{\mathbf{u}, \theta}
+      - scope: G4/12-lie-groups
+        meaning: the right translation h -> hg of a Lie group, as R_g, and the plane rotation by the angle theta, as R_theta
       - scope: C3/11-gmres
         meaning: the k by k upper triangular matrix R_k of the rotated tilde H_k in GMRES
   - latex: 'o(.)'
@@ -1990,6 +1994,8 @@ symbols:
         meaning: the spectral radius of an iteration matrix, the largest size of its eigenvalues
       - scope: C1/11-multistep-methods
         meaning: the first characteristic polynomial of a linear multistep method, as \rho(\zeta)
+      - scope: G4/12-lie-groups
+        meaning: the rotation v -> q v q-bar of a unit quaternion q, the double cover of SO(3), as \rho(q)
   # P1 Probability, Chapter 10
   - latex: '\xrightarrow{\mathbb{P}}'
     meaning: the sequence converges in probability
@@ -5376,6 +5382,9 @@ symbols:
     meaning: the indices of the empty function, the e with W_e empty
     concept: index-set
     volume: F5
+    local:
+      - scope: G4/12-lie-groups
+        meaning: the nilpotent basis element E_12 of sl(2, R), and the nilpotent matrix of a Jordan block
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5

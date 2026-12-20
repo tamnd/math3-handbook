@@ -25,7 +25,7 @@ A **Lie algebra** is a real vector space $\mathfrak{g}$ with a bilinear map $[\c
 $$ [x, [y, z]] + [y, [z, x]] + [z, [x, y]] = 0 . $$
 :::
 
-The smooth vector fields $\mathfrak{X}(M)$ on a manifold form a Lie algebra of infinite dimension by @thm:vff-bracket-jacobi. The space $\mathbb{R}^3$ with the cross product is a Lie algebra, by the Jacobi identity of the cross product in the proof of @prop:vff-rotation-brackets. Each vector space with the bracket $0$ is an abelian Lie algebra. The space $M(n, \mathbb{R})$ with the commutator $[A, B] = AB - BA$ is a Lie algebra: expand the nine products of the Jacobi identity and they cancel in pairs.
+The smooth vector fields $\mathfrak{X}(M)$ on a manifold form a Lie algebra of infinite dimension by @thm:vff-bracket-jacobi. The space $\mathbb{R}^3$ with the cross product is a Lie algebra, by the Jacobi identity of the cross product in the proof of @prop:vff-rotation-brackets. Each vector space with the bracket $0$ is an abelian Lie algebra. The space $M(n, \mathbb{R})$ with the commutator $[A, B] = AB - BA$ is a Lie algebra: expand the twelve products of the Jacobi identity and they cancel in six pairs.
 
 ::: theorem thm:lgp-lie-algebra (The Lie algebra of a Lie group)
 Let $G$ be a Lie group.
@@ -76,11 +76,11 @@ A skew $3 \times 3$ matrix has three free entries above the diagonal, which are 
 $$ [\hat{\mathbf{a}}, \hat{\mathbf{b}}] \mathbf{x} = \mathbf{a} \times (\mathbf{b} \times \mathbf{x}) - \mathbf{b} \times (\mathbf{a} \times \mathbf{x}) = (\mathbf{a} \times \mathbf{b}) \times \mathbf{x} . $$
 :::
 
-With $L_1 = \hat{\mathbf{e}}_1$, $L_2 = \hat{\mathbf{e}}_2$, $L_3 = \hat{\mathbf{e}}_3$ this reads
-$$ [L_1, L_2] = L_3 , \qquad [L_2, L_3] = L_1 , \qquad [L_3, L_1] = L_2 . $$ {#eq:lgp-so3-brackets}
+With $A_1 = \hat{\mathbf{e}}_1$, $A_2 = \hat{\mathbf{e}}_2$, $A_3 = \hat{\mathbf{e}}_3$ this reads
+$$ [A_1, A_2] = A_3 , \qquad [A_2, A_3] = A_1 , \qquad [A_3, A_1] = A_2 . $$ {#eq:lgp-so3-brackets}
 The rotation fields $V_{\mathbf{a}}(\mathbf{x}) = \mathbf{a} \times \mathbf{x}$ of Chapter 5 are the linear fields $\mathbf{x} \mapsto \hat{\mathbf{a}} \mathbf{x}$, but @prop:vff-rotation-brackets gave them the bracket $[V_{\mathbf{a}}, V_{\mathbf{b}}] = -V_{\mathbf{a} \times \mathbf{b}}$, with a minus sign. The fields $V_{\mathbf{a}}$ live on $\mathbb{R}^3$, not on the group, and @sec:lgp-actions explains the sign.
 
-The group $SU(2)$ has the Lie algebra $\mathfrak{su}(2)$ of the skew-Hermitian matrices of trace $0$, which @eq:lgp-quaternion-matrix identifies with the quaternions $bi + cj + dk$ with real part $0$. On these, $ij - ji = 2k$, and so on cyclically. So $X_1 = \frac{1}{2}\varphi(i)$, $X_2 = \frac{1}{2}\varphi(j)$, $X_3 = \frac{1}{2}\varphi(k)$ satisfy $[X_1, X_2] = X_3$, $[X_2, X_3] = X_1$, $[X_3, X_1] = X_2$, the brackets @eq:lgp-so3-brackets. The map $X_k \mapsto L_k$ is an isomorphism of Lie algebras $\mathfrak{su}(2) \cong \mathfrak{so}(3)$, although $SU(2) = S^3$ and $SO(3)$ are different manifolds. @sec:lgp-su2-so3 finds the map of groups behind it.
+The group $SU(2)$ has the Lie algebra $\mathfrak{su}(2)$ of the skew-Hermitian matrices of trace $0$, which @eq:lgp-quaternion-matrix identifies with the quaternions $bi + cj + dk$ with real part $0$. On these, $ij - ji = 2k$, and so on cyclically. So $X_1 = \frac{1}{2}\varphi(i)$, $X_2 = \frac{1}{2}\varphi(j)$, $X_3 = \frac{1}{2}\varphi(k)$ satisfy $[X_1, X_2] = X_3$, $[X_2, X_3] = X_1$, $[X_3, X_1] = X_2$, the brackets @eq:lgp-so3-brackets. The map $X_k \mapsto A_k$ is an isomorphism of Lie algebras $\mathfrak{su}(2) \cong \mathfrak{so}(3)$, although $SU(2) = S^3$ and $SO(3)$ are different manifolds. @sec:lgp-su2-so3 finds the map of groups behind it.
 
 The algebra $\mathfrak{sl}(2, \mathbb{R})$ has the basis
 $$ H = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix} , \quad E = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix} , \quad F = \begin{pmatrix} 0 & 0 \\ 1 & 0 \end{pmatrix} , \qquad [H, E] = 2E , \quad [H, F] = -2F , \quad [E, F] = H . $$ {#eq:lgp-sl2-brackets}

@@ -38,7 +38,7 @@ For $U(n)$, let $F(A) = A^* A$, a map from $M(n, \mathbb{C}) = \mathbb{R}^{2n^2}
 For $SU(n)$, the map $\det \colon U(n) \to S^1$ has values in $S^1$, since $|\det A|^2 = \det(A^* A) = 1$. The curve $A \operatorname{diag}(e^{it}, 1, \dots, 1)$ lies in $U(n)$, and its determinant $e^{it} \det A$ runs around $S^1$ with nonzero speed. So $d\det_A$ is onto $T S^1$, and $SU(n) = \det^{-1}(1)$ is a regular level set of dimension $n^2 - 1$. Its tangent space is the kernel of $d\det_I(B) = \operatorname{tr} B$ on $T_I U(n)$.
 :::
 
-For $n = 1$ the table gives $U(1) = S^1$ and $SO(2) = S^1$ again, of dimension $1$. For $n = 3$, $SO(3)$ and $O(2, 1)$ both have dimension $3$, and @sec:lgp-link-g2 compares them.
+The table gives $U(1) = S^1$ for $n = 1$ and $SO(2) = S^1$ for $n = 2$, both of dimension $1$. $SO(3)$ and $O(2, 1)$ both have dimension $3$, and @sec:lgp-link-g2 compares them.
 
 ## The group SU(2) is the sphere
 
@@ -46,7 +46,7 @@ A matrix $A \in SU(2)$ has a unit first column $(\alpha, \beta) \in \mathbb{C}^2
 $$ A = \begin{pmatrix} \alpha & -\bar{\beta} \\ \beta & \bar{\alpha} \end{pmatrix} , \qquad |\alpha|^2 + |\beta|^2 = 1 . $$ {#eq:lgp-su2}
 The map $A \mapsto (\alpha, \beta)$ is the restriction of a linear map, and it is a diffeomorphism from $SU(2)$ onto $S^3 \subset \mathbb{C}^2$. It respects the group structure of $S^3$ found in @sec:lgp-lie-groups. Send the quaternion $q = a + bi + cj + dk$ to
 $$ \varphi(q) = \begin{pmatrix} a + bi & -c - di \\ c - di & a - bi \end{pmatrix} . $$ {#eq:lgp-quaternion-matrix}
-The map $\varphi$ is linear, and $\varphi(i)^2 = \varphi(j)^2 = -I$ and $\varphi(i)\varphi(j) = \varphi(k)$ by direct multiplication. So $\varphi$ respects the rules @eq:lgp-hamilton and is multiplicative, with $\det \varphi(q) = |q|^2$. It is of the form @eq:lgp-su2 with $\alpha = a + bi$ and $\beta = c - di$. So $\varphi$ is an isomorphism of Lie groups from the unit quaternions onto $SU(2)$.
+The map $\varphi$ is linear, and $\varphi(i)^2 = \varphi(j)^2 = \varphi(k)^2 = -I$ and $\varphi(i)\varphi(j) = \varphi(k)$ by direct multiplication. So $\varphi$ respects the rules @eq:lgp-hamilton and is multiplicative, with $\det \varphi(q) = |q|^2$. It is of the form @eq:lgp-su2 with $\alpha = a + bi$ and $\beta = c - di$. So $\varphi$ is an isomorphism of Lie groups from the unit quaternions onto $SU(2)$.
 
 ## Components
 

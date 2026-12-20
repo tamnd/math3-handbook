@@ -2,7 +2,7 @@
 title: Homomorphisms and closed subgroups
 ---
 
-The determinant $\det \colon \mathrm{GL}_n(\mathbb{R}) \to \mathbb{R}^{\times}$ is smooth and multiplicative, and its derivative at $I$ is the trace (@sec:sie-level-sets). The map $\theta \mapsto R_\theta$ from $S^1$ onto $SO(2)$ is smooth and multiplicative too. Maps of this kind carry the whole structure of this chapter along, and this section shows how. It then answers a question that @sec:lgp-matrix-groups left open: which subgroups of $\mathrm{GL}_n(\mathbb{R})$ are submanifolds.
+The determinant $\det \colon \mathrm{GL}_n(\mathbb{R}) \to \mathbb{R}^{\times}$ is smooth and multiplicative, and its derivative at $I$ is the trace (@sec:sie-level-sets). The map $e^{i\theta} \mapsto R_\theta$ from $S^1$ onto $SO(2)$ is smooth and multiplicative too. Maps of this kind carry the whole structure of this chapter along, and this section shows how. It then answers a question that @sec:lgp-matrix-groups left open: which subgroups of $\mathrm{GL}_n(\mathbb{R})$ are submanifolds.
 
 ::: definition def:lgp-homomorphism (Lie group homomorphism)
 A **Lie group homomorphism** is a smooth map $F \colon G \to H$ between Lie groups with $F(gh) = F(g) F(h)$ for all $g, h \in G$. If $F$ is also a diffeomorphism, it is an isomorphism of Lie groups.
@@ -28,7 +28,7 @@ So $v^L$ is $F$-related to $\varphi(v)^L$, and $w^L$ to $\varphi(w)^L$. By item 
 
 Part 3 does not say that each Lie algebra homomorphism comes from a group homomorphism. The identity of $\mathbb{R}$ is the derivative of $\mathbb{R} \to S^1$, $t \mapsto e^{it}$, but no homomorphism $S^1 \to \mathbb{R}$ has the identity as its derivative. The image of a compact group in $\mathbb{R}$ would be a compact subgroup, so $\{0\}$. @sec:lgp-su2-so3 meets the same failure in $SO(3)$.
 
-The first consequence is a formula that is hard to prove by hand.
+The first consequence is a formula that the homomorphism theorem gives at once.
 
 ::: proposition prop:lgp-det-exp (Determinant and trace)
 For each $A \in M(n, \mathbb{R})$,
@@ -91,5 +91,5 @@ We give a sketch. The distribution $D$ is spanned by the fields $v^L$ for $v$ in
 ::: check chk:lgp-closed-subgroups
 1. Show $R \hat{\mathbf{w}} R^{\mathsf{T}} = \widehat{R\mathbf{w}}$ for $R \in SO(3)$, from $R(\mathbf{a} \times \mathbf{b}) = R\mathbf{a} \times R\mathbf{b}$.
 2. Use @eq:lgp-closed-algebra to find the Lie algebra of the closed subgroup of $\mathrm{GL}_2(\mathbb{R})$ of the upper triangular matrices with $1$ on the diagonal.
-3. Is $\theta \mapsto R_{2\theta}$ a Lie group homomorphism from $S^1$ to $SO(2)$? What is its derivative at $1$, and what is its kernel?
+3. Is $e^{i\theta} \mapsto R_{2\theta}$ a Lie group homomorphism from $S^1$ to $SO(2)$? What is its derivative at $1$, and what is its kernel?
 :::

@@ -31,7 +31,7 @@ title: Solutions
 ::: answer chk:lgp-closed-subgroups
 1. For $\mathbf{x} \in \mathbb{R}^3$, $R \hat{\mathbf{w}} R^{\mathsf{T}} \mathbf{x} = R(\mathbf{w} \times R^{\mathsf{T}}\mathbf{x}) = R\mathbf{w} \times RR^{\mathsf{T}}\mathbf{x} = R\mathbf{w} \times \mathbf{x}$.
 2. If $e^{tX}$ is upper triangular with $1$ on the diagonal for all $t$, its derivative $X$ at $t = 0$ is strictly upper triangular. Conversely $e^{tcE} = I + tcE$. So the Lie algebra is spanned by $E$.
-3. Yes: $e^{i\theta} \mapsto R_{2\theta}$ is smooth and multiplicative. Its derivative sends $i$ to $2J$, and its kernel is $\{1, -1\}$.
+3. Yes: $e^{i\theta} \mapsto R_{2\theta}$ is smooth and multiplicative. Its derivative sends $i$ to $2J_2$, and its kernel is $\{1, -1\}$.
 :::
 
 ::: answer chk:lgp-actions
@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:lgp-su2-so3
 1. $q = \cos\frac{\pi}{4} + \sin\frac{\pi}{4} j$ gives the rotation by $\pi/2$ about $e_2$. With $a = c = 1/\sqrt{2}$ and $b = d = 0$, @eq:lgp-rotation-matrix gives the matrix with the rows $(0, 0, 1)$, $(0, 1, 0)$, $(-1, 0, 0)$, which sends $e_1$ to $-e_3$ and $e_3$ to $e_1$.
 2. $\pm\mathbf{n}$ give the rotation by $\pi$ about $\mathbf{n}$, and $\pm 1$ give the identity.
-3. Since $\mathbf{n}^2 = -1$, the curve $\varphi \mapsto \cos\varphi + \sin\varphi \, \mathbf{n}$ is a one-parameter subgroup of $S^3$ with velocity $\mathbf{n}$, as for $e^{i\varphi}$. So it is $\exp(\varphi\mathbf{n})$. By part 2 of @thm:lgp-su2-so3 and @eq:lgp-rodrigues, $R(\exp(\frac{\theta}{2}\mathbf{n})) = R(\mathbf{n}, \theta) = \exp(\theta\hat{\mathbf{n}})$, and $dR_1(\frac{\theta}{2}\mathbf{n}) = \theta\hat{\mathbf{n}}$.
+3. Since $\mathbf{n}^2 = -1$, the curve $\varphi \mapsto \cos\varphi + \sin\varphi \, \mathbf{n}$ is a one-parameter subgroup of $S^3$ with velocity $\mathbf{n}$, as for $e^{i\varphi}$. So it is $\exp(\varphi\mathbf{n})$. By part 2 of @thm:lgp-su2-so3 and @eq:lgp-rodrigues, $R(\exp(\frac{\theta}{2}\mathbf{n})) = R(\mathbf{n}, \theta) = \exp(\theta\hat{\mathbf{n}})$, and $d\rho_1(\frac{\theta}{2}\mathbf{n}) = \theta\hat{\mathbf{n}}$.
 :::
 
 ::: answer chk:lgp-link-g2
@@ -63,7 +63,7 @@ $\mathbf{a} \times \mathbf{b} = (2 \cdot (-1) - 0 \cdot 1, \ 0 \cdot 0 - 1 \cdot
 :::
 
 ::: solution exr:lgp-rotation-exp
-$J^{2m} = (-1)^m I$ and $J^{2m+1} = (-1)^m J$, so $e^{tJ} = \cos t \, I + \sin t \, J = R_t$. Then $e^{sJ}e^{tJ} = e^{(s + t)J}$ since $sJ$ and $tJ$ commute, and $R_t = I$ exactly when $t \in 2\pi\mathbb{Z}$.
+$J_2^{2m} = (-1)^m I$ and $J_2^{2m+1} = (-1)^m J_2$, so $e^{tJ_2} = \cos t \, I + \sin t \, J_2 = R_t$. Then $e^{sJ_2}e^{tJ_2} = e^{(s + t)J_2}$ since $sJ_2$ and $tJ_2$ commute, and $R_t = I$ exactly when $t \in 2\pi\mathbb{Z}$.
 :::
 
 ::: solution exr:lgp-gl-bracket
@@ -86,9 +86,9 @@ $e^A = P e^D P^{-1}$ from the series, so $\det e^A = \det e^D = \prod e^{d_i} = 
 :::
 
 ::: solution exr:lgp-section
-1. The diagonal of @eq:lgp-rotation-matrix sums to $3a^2 - b^2 - c^2 - d^2 = 4a^2 - 1$. The differences follow from the off-diagonal entries, for example $2(cd + ab) - 2(cd - ab) = 4ab$.
-2. For $A \in V_I$, any $q$ with $R_q = A$ has $4a^2 = 1 + \operatorname{tr} A > 0$. Choose the sign $a > 0$. Then $a$ and, by part 1, $b, c, d$ are the given continuous functions of $A$, and $R_{s(A)} = A$.
-3. By part 1, $R_q \in V_I$ exactly when $a \ne 0$. The quaternions with $a > 0$ are $s(V_I)$ by part 2, and those with $a < 0$ are $-s(V_I)$.
+1. $A$ fixes $e_1$ and sends $e_2 \mapsto e_3$ and $e_3 \mapsto -e_2$, so $\operatorname{tr} A = 1$, $A_{32} = 1$ and $A_{23} = -1$. Then $a = \frac{1}{2}\sqrt{2}$, $b = 2/(4a) = \frac{1}{2}\sqrt{2}$ and $c = d = 0$. So $s(A) = (1 + i)/\sqrt{2} = \cos\frac{\pi}{4} + \sin\frac{\pi}{4} i$, as part 2 of the theorem gives for $\mathbf{n} = i$ and $\theta = \pi/2$.
+2. On the open set of $M(3, \mathbb{R})$ where $1 + \operatorname{tr} A > 0$, the formulas of @eq:lgp-section are smooth, since the square root is smooth on $(0, \infty)$ and $4a > 0$. So $s$ is the restriction of a smooth map to the submanifold $V_I$.
+3. If $S$ existed, then $t \mapsto S(\gamma(t))$ would be a continuous lift of $\gamma$ from $q_0 = S(I)$, with the same value $S(I)$ at $t = 2\pi$. The lift $q_0 \tilde{\gamma}(t)$ also starts at $q_0$, so by uniqueness in @lem:lgp-lifting the two agree. But $q_0 \tilde{\gamma}(2\pi) = -q_0 \ne q_0$.
 :::
 
 ::: solution exr:lgp-right-invariant
@@ -96,13 +96,13 @@ $R_{(c, d)}(a, b) = (ac, ad + b)$, so $v_1^R(c, d) = c \, \partial/\partial a + 
 :::
 
 ::: solution exr:lgp-gl2-not-onto
-1. $-I = e^{\pi J}$ with $J$ of @exr:lgp-rotation-exp. If $X$ has a real eigenvalue $\lambda$, then $e^X$ has the eigenvalue $e^\lambda > 0$, so $e^X \ne -I$.
+1. $-I = e^{\pi J_2}$ with $J_2$ of @exr:lgp-rotation-exp. If $X$ has a real eigenvalue $\lambda$, then $e^X$ has the eigenvalue $e^\lambda > 0$, so $e^X \ne -I$.
 2. $X$ commutes with each power of $X$, so with $e^X = g$. Since $g = -I + E$, it commutes with $E$. Writing $X = \begin{pmatrix} p & q \\ r & s \end{pmatrix}$, the relation $XE = EX$ gives $r = 0$ and $p = s$, so $X = pI + qE$.
 3. Then $e^X = e^p(I + qE)$, with the eigenvalue $e^p > 0$. But $g$ has the eigenvalue $-1$.
 :::
 
 ::: solution exr:lgp-so4
-1. $|pxq| = |x|$, so $F_{(p, q)}$ is orthogonal, and $F_{(p, q)}F_{(p', q')}(x) = pp' x \bar{q}' \bar{q} = F_{(pp', qq')}(x)$. The entries are polynomial, and $\det F = 1$ on the connected $S^3 \times S^3$ since it is $1$ at $(1, 1)$.
+1. $|p x \bar{q}| = |x|$, so $F_{(p, q)}$ is orthogonal, and $F_{(p, q)}F_{(p', q')}(x) = pp' x \bar{q}' \bar{q} = F_{(pp', qq')}(x)$. The entries are polynomial, and $\det F = 1$ on the connected $S^3 \times S^3$ since it is $1$ at $(1, 1)$.
 2. If $p x \bar{q} = x$ for all $x$, then $x = 1$ gives $p = q$, and then $p$ commutes with all $x$, so $p = \pm 1$. The kernel is $\{(1, 1), (-1, -1)\}$.
 3. The derivative is $(u, w) \mapsto (x \mapsto ux - xw)$ for pure $u$ and $w$. If $ux = xw$ for all $x$, then $x = 1$ gives $u = w$, and then $u$ commutes with all $x$, so $u = 0$. So the derivative is one to one from a space of dimension $6$ to $\mathfrak{so}(4)$, of dimension $6$.
 :::
@@ -133,13 +133,13 @@ $R_{(c, d)}(a, b) = (ac, ad + b)$, so $v_1^R(c, d) = c \, \partial/\partial a + 
 
 ::: solution exr:lgp-rodrigues1840
 1. $\cos\frac{\theta}{2}(1 + \tan\frac{\theta}{2}\mathbf{n}) = \cos\frac{\theta}{2} + \sin\frac{\theta}{2}\mathbf{n}$, and @thm:lgp-su2-so3 part 2 applies.
-2. $q_2 q_1 = c_1 c_2 (1 + \boldsymbol{\rho}_2)(1 + \boldsymbol{\rho}_1) = c_1 c_2 (1 - \boldsymbol{\rho}_2 \cdot \boldsymbol{\rho}_1 + \boldsymbol{\rho}_1 + \boldsymbol{\rho}_2 + \boldsymbol{\rho}_2 \times \boldsymbol{\rho}_1)$ by @eq:lgp-pure-product, with $c_i = \cos\frac{\theta_i}{2}$. Its vector part divided by its real part is $\boldsymbol{\rho}$.
-3. $\boldsymbol{\rho}_1 = e_1$ and $\boldsymbol{\rho}_2 = e_2$ give $\boldsymbol{\rho} = e_1 + e_2 - e_3$. So $\tan\frac{\theta}{2} = \sqrt{3}$, the rotation by $2\pi/3$ about $(1, 1, -1)/\sqrt{3}$.
+2. $q_2 q_1 = c_1 c_2 (1 + \mathbf{r}_2)(1 + \mathbf{r}_1) = c_1 c_2 (1 - \mathbf{r}_2 \cdot \mathbf{r}_1 + \mathbf{r}_1 + \mathbf{r}_2 + \mathbf{r}_2 \times \mathbf{r}_1)$ by @eq:lgp-pure-product, with $c_i = \cos\frac{\theta_i}{2}$. Its vector part divided by its real part is $\mathbf{r}$.
+3. $\mathbf{r}_1 = e_1$ and $\mathbf{r}_2 = e_2$ give $\mathbf{r} = e_1 + e_2 - e_3$. So $\tan\frac{\theta}{2} = \sqrt{3}$, the rotation by $2\pi/3$ about $(1, 1, -1)/\sqrt{3}$.
 :::
 
 ::: solution exr:lgp-compute
 1. For $\mathbf{w} = (1, 2, 2)$ the two matrices agree to about $10^{-15}$. For $t = 10, 100, 1000$ the differences are about $2 \cdot 10^{-14}$, $2 \cdot 10^{-13}$ and $10^{-12}$. The error grows about in proportion to $\lVert t\mathbf{w} \rVert$, from the squarings, and stays far below any visible error.
-2. The real form of $\operatorname{diag}(i, -i)$ is the block matrix $\operatorname{diag}(J, -J)$, and its exponential is $\operatorname{diag}(R_t, R_{-t})$. It is $-I$ first at $t = \pi$, and $I$ first at $t = 2\pi$, which the program finds to the step of its search.
+2. In the real coordinates $(x_1, y_1, x_2, y_2)$ of $\mathbb{C}^2$, reordered from those of @sec:lgp-matrix-groups, the real form of $\operatorname{diag}(i, -i)$ is the block matrix $\operatorname{diag}(J_2, -J_2)$, and its exponential is $\operatorname{diag}(R_t, R_{-t})$. It is $-I$ first at $t = \pi$, and $I$ first at $t = 2\pi$, which the program finds to the step of its search.
 3. For the random matrix with seed $7$ both sides are $1.82005310643$, with a relative difference near $6 \cdot 10^{-15}$. For $q = \frac{1}{2}(1 + i - j + k)$ the matrices of $q$ and $-q$ agree exactly, since each entry is a product of two coordinates.
 :::
 

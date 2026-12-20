@@ -4812,25 +4812,15 @@
   home: G4/12-lie-groups/01-lgp-lie-groups
   prerequisites: [smooth-manifold, topological-group, smooth-map-of-manifolds]
   mathlib: LieGroup
-- id: quaternion
+- id: unit-quaternion-group
   term:
-    en: quaternion
-    vi: quaternion
+    en: group of unit quaternions
+    vi: nhóm các quaternion đơn vị
   forms:
-    en: [quaternions, unit quaternion, unit quaternions, Hamilton quaternions]
-    vi: [các quaternion, quaternion đơn vị, số quaternion]
+    en: [unit quaternions, unit quaternion, unit quaternion group]
+    vi: [các quaternion đơn vị, quaternion đơn vị]
   home: G4/12-lie-groups/01-lgp-lie-groups
-  prerequisites: [complex-number, vector-space]
-  mathlib: Quaternion
-- id: left-translation
-  term:
-    en: left translation
-    vi: phép tịnh tiến trái
-  forms:
-    en: [left translations, left translation of a Lie group]
-    vi: [các phép tịnh tiến trái]
-  home: G4/12-lie-groups/01-lgp-lie-groups
-  prerequisites: [lie-group, manifold-diffeomorphism]
+  prerequisites: [lie-group, complex-number, vector-space]
 - id: matrix-lie-group
   term:
     en: matrix Lie group
@@ -4848,7 +4838,7 @@
     en: [left-invariant vector fields, left-invariant field, left-invariant fields]
     vi: [các trường vectơ bất biến trái, trường bất biến trái]
   home: G4/12-lie-groups/03-lgp-lie-algebra
-  prerequisites: [left-translation, vector-field, related-vector-fields]
+  prerequisites: [lie-group, vector-field, related-vector-fields]
 - id: lie-algebra
   term:
     en: Lie algebra
@@ -4958,7 +4948,7 @@
     en: [spin double cover, double cover of the rotation group]
     vi: [phủ kép spin]
   home: G4/12-lie-groups/07-lgp-su2-so3
-  prerequisites: [quaternion, lie-group-homomorphism, special-orthogonal-group]
+  prerequisites: [unit-quaternion-group, lie-group-homomorphism, special-orthogonal-group]
 
 # G5 Algebraic Topology, Chapter 1: Homotopy and homotopy equivalence.
 - id: homotopy-rel

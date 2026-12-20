@@ -14,15 +14,15 @@ Euclidean geometry fits the same pattern. The isometries of $\mathbb{R}^2$ form 
 
 ## Two Lie algebras {#sec:lgp-link-g2-algebras link=G2}
 
-The Lie algebra of $O(3)$ is $\mathfrak{so}(3)$, with the basis $L_1, L_2, L_3$ and the brackets @eq:lgp-so3-brackets. The group $O^+(2, 1)$ is cut out by $A^{\mathsf{T}} J A = J$ with $J = \operatorname{diag}(1, 1, -1)$. Differentiating along a curve $A(t)$ with $A(0) = I$ gives its Lie algebra
+The Lie algebra of $O(3)$ is $\mathfrak{so}(3)$, with the basis $A_1, A_2, A_3$ and the brackets @eq:lgp-so3-brackets. The group $O^+(2, 1)$ is cut out by $A^{\mathsf{T}} J A = J$ with $J = \operatorname{diag}(1, 1, -1)$. Differentiating along a curve $A(t)$ with $A(0) = I$ gives its Lie algebra
 $$ \mathfrak{so}(2, 1) = \{ X : X^{\mathsf{T}} J + J X = 0 \} . $$
 A basis is the rotation $R$ in the $xy$-plane and the two boosts $K_1$ and $K_2$, the derivatives at $0$ of the boosts in the $xz$-plane and the $yz$-plane:
 $$ R = \begin{pmatrix} 0 & -1 & 0 \\ 1 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix} , \quad K_1 = \begin{pmatrix} 0 & 0 & 1 \\ 0 & 0 & 0 \\ 1 & 0 & 0 \end{pmatrix} , \quad K_2 = \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix} . $$
 The commutators are
 $$ [R, K_1] = K_2 , \qquad [R, K_2] = -K_1 , \qquad [K_1, K_2] = -R . $$ {#eq:lgp-so21-brackets}
-Compare $\mathfrak{so}(3)$: with $L_3$ in the role of $R$, $[L_3, L_1] = L_2$ and $[L_3, L_2] = -L_1$ match the first two brackets, while $[L_1, L_2] = +L_3$ has the opposite sign of the third. The sign is the sign of the curvature. Two motions that move $e_3$ in perpendicular directions have a rotation about $e_3$ as their bracket, turning one way on the sphere and the other way on $\mathbf{H}^2$.
+Compare $\mathfrak{so}(3)$: with $A_3$ in the role of $R$, $[A_3, A_1] = A_2$ and $[A_3, A_2] = -A_1$ match the first two brackets, while $[A_1, A_2] = +A_3$ has the opposite sign of the third. The sign is the sign of the curvature. Two motions that move $e_3$ in perpendicular directions have a rotation about $e_3$ as their bracket, turning one way on the sphere and the other way on $\mathbf{H}^2$.
 
-The two algebras are not isomorphic. In $\mathfrak{so}(3)$ each $\operatorname{ad} X = [X, \cdot]$ with $X \ne 0$ has the eigenvalues $0$ and $\pm i\lVert \mathbf{x} \rVert$, by the cross product. In $\mathfrak{so}(2, 1)$, $\operatorname{ad} K_1$ maps $R \mapsto -K_2$, $K_2 \mapsto -R$ and $K_1 \mapsto 0$, so it has the real eigenvalues $\pm 1$ on $R \pm K_2$. An isomorphism would carry $K_1$ to an element with real nonzero eigenvalues. So the Lie algebra already tells the sphere from the hyperbolic plane. The algebra $\mathfrak{so}(2, 1)$ is isomorphic to $\mathfrak{sl}(2, \mathbb{R})$ of @eq:lgp-sl2-brackets: the map $H \mapsto 2K_1$, $E \mapsto K_2 - R$, $F \mapsto K_2 + R$ preserves the brackets (@chk:lgp-link-g2).
+The two algebras are not isomorphic. In $\mathfrak{so}(3)$ each $\operatorname{ad} X = [X, \cdot]$ with $X \ne 0$ has the eigenvalues $0$ and $\pm i\lVert \mathbf{x} \rVert$, by the cross product. In $\mathfrak{so}(2, 1)$, $\operatorname{ad} K_1$ maps $R \mapsto -K_2$, $K_2 \mapsto -R$ and $K_1 \mapsto 0$, so it has the eigenvalue $1$ on $R - K_2$ and the eigenvalue $-1$ on $R + K_2$. An isomorphism would carry $K_1$ to an element with real nonzero eigenvalues. So the Lie algebra already tells the sphere from the hyperbolic plane. The algebra $\mathfrak{so}(2, 1)$ is isomorphic to $\mathfrak{sl}(2, \mathbb{R})$ of @eq:lgp-sl2-brackets: the map $H \mapsto 2K_1$, $E \mapsto K_2 - R$, $F \mapsto K_2 + R$ preserves the brackets (@chk:lgp-link-g2).
 
 ## The Möbius group {#sec:lgp-link-g2-mobius link=G2}
 

@@ -1,17 +1,17 @@
 """G4, Chapter 12, fig:lgp-su2.
 
-The double cover R from S^3 to SO(3). (a) The great circle q(theta) = cos(theta/2) + sin(theta/2) k of S^3 in the
+The double cover rho from S^3 to SO(3). (a) The great circle q(theta) = cos(theta/2) + sin(theta/2) k of S^3 in the
 stereographic projection from -i, which sends a + bi + cj + dk to (a, c, d)/(1 + b). The circle has b = 0, so its
 image is the unit circle in the plane of 1 and k, drawn on the faint unit sphere, the image of the points with
-b = 0. Three pairs q, -q, for theta = 1, 2.3 and 3.6, are marked, each pair in one colour; both points of a pair
+b = 0. Three pairs q, -q, for theta = 1, 2.3 and 4.2, are marked, each pair in one colour; both points of a pair
 map to the same rotation R(e_3, theta). (b) The squaring map on a circle: the point of angle theta/2 on the inner
-circle, the lift q, against the point of angle theta on the outer circle, the rotation R_q, for theta = k pi/3,
+circle, the lift q, against the point of angle theta on the outer circle, the rotation rho(q), for theta = k pi/3,
 k = 0, ..., 6, joined by thin spirals
 (the radius from 0.55 to 1 while the angle runs from theta/2 to theta), which do not cross. As theta runs once around the outer circle, the inner point runs halfway, from
 1 to -1.
 
-The program checks, with the product of quaternions, that R_q for q = q(theta) is the rotation R(e_3, theta) of the
-kit, that R_{-q} = R_q, and that the image of q(theta) under the projection is (cos(theta/2), 0, sin(theta/2)).
+The program checks, with the product of quaternions, that rho(q) for q = q(theta) is the rotation R(e_3, theta) of the
+kit, that rho(-q) = rho(q), and that the image of q(theta) under the projection is (cos(theta/2), 0, sin(theta/2)).
 """
 
 import math
@@ -49,12 +49,12 @@ def stereo(q):
     return np.array([q[0], q[2], q[3]]) / (1 + q[1])
 
 
-for t in (0.4, 1.0, 2.3, 3.6, 5.9):
+for t in (0.4, 1.0, 2.3, 4.2, 5.9):
     q = lift(t)
     assert np.allclose(rot_of(q), rotation((0, 0, 1), t), atol=1e-12)
     assert np.allclose(rot_of(-q), rot_of(q), atol=1e-12)
     assert np.allclose(stereo(q), (math.cos(t / 2), 0.0, math.sin(t / 2)))
-THETAS = (1.0, 2.3, 3.6)
+THETAS = (1.0, 2.3, 4.2)
 SPH = grid(sphere, 0, 2 * math.pi, -math.pi / 2, math.pi / 2, 24, 12)
 ALT = ("Two panels. On the left, a faint sphere with a circle drawn around it through its top and bottom, and "
        "three pairs of opposite points on the circle, each pair in its own colour. On the right, two circles with "
@@ -71,6 +71,7 @@ def su2(a, b):
     for t, col in zip(THETAS, ("series1", "series2", "series3")):
         s.dot(stereo(lift(t)) * 1.01, r=0.035, color=col, bias=0.2)
         s.dot(stereo(-lift(t)) * 1.01, r=0.035, color=col, bias=0.2)
+    s.dot(stereo(lift(math.pi)) * 1.01, r=0.025, color="ink", bias=0.2)
     s.draw()
     a.label(stereo(lift(0.0)), "1", pos="right", size="footnotesize")
     a.label(stereo(lift(2 * math.pi)), "-1", pos="left", size="footnotesize")
@@ -90,5 +91,5 @@ def su2(a, b):
         b.point(inner, r=1.3, color="series1")
     b.label((0.55, 0), "1", pos="below left", color="series1", size="footnotesize")
     b.label((-0.55, 0), "-1", pos="below right", color="series1", size="footnotesize")
-    b.label((math.cos(0.5), math.sin(0.5)), r"R_q", pos="right", color="series2", size="footnotesize")
+    b.label((math.cos(0.5), math.sin(0.5)), r"\rho(q)", pos="right", color="series2", size="footnotesize")
     b.label(0.55 * np.array([math.cos(0.25), math.sin(0.25)]), "q", pos="left", color="series1", size="footnotesize")

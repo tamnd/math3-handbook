@@ -14,7 +14,7 @@ Jordan stated and proved the separation theorem for plane curves in 1887 [@jorda
 
 ## Where it goes
 
-Chapter 10 builds the de Rham cohomology, the closed forms modulo the exact forms. Stokes's theorem gives its first invariants: the integral $\int_{S^1} d\theta = 2\pi$ shows that $H^1(S^1) \ne 0$, and the area $4\pi$ shows that $H^2(S^2) \ne 0$. The integral over a compact connected oriented manifold gives the isomorphism $H^n(M) \cong \mathbb{R}$, and the degree of a map between such manifolds becomes an integer. Chapter 12 builds the volume forms that the left translations of a Lie group keep, as in @exr:stk-lie-orientable, and integrates over $SO(3)$ with them. G8, Riemannian geometry, uses the divergence theorem of @sec:stk-riemannian with the Laplace-Beltrami operator, and proves the Gauss-Bonnet theorem for compact surfaces with the connection form of @sec:stk-link-g3.
+Chapter 10 builds the de Rham cohomology, the closed forms modulo the exact forms. Stokes's theorem gives its first invariants: the integral $\int_{S^1} d\theta = 2\pi$ shows that $H^1(S^1) \ne 0$, and the area $4\pi$ shows that $H^2(S^2) \ne 0$. The integral over a compact connected oriented manifold gives the isomorphism $H^n(M) \cong \mathbb{R}$, and the degree of a map between such manifolds becomes an integer. Chapter 12 builds the volume forms that the left translations of a Lie group keep, as in @exr:stk-lie-orientable. G8, Riemannian geometry, uses the divergence theorem of @sec:stk-riemannian with the Laplace-Beltrami operator, and proves the Gauss-Bonnet theorem for compact surfaces with the connection form of @sec:stk-link-g3.
 
 ## Other books
 

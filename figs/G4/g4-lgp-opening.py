@@ -62,7 +62,7 @@ for alpha, shift in ((5 * math.pi / 16, 0.0), (7 * math.pi / 16, math.pi / 6)):
     RINGS.append(ring)
 assert abs(abs(linking(RINGS[0][0], RINGS[1][0])) - 1) < 0.02
 assert abs(abs(linking(RINGS[0][0], RINGS[0][2])) - 1) < 0.02
-N = np.array([0.5, -0.6, 0.62])
+N = np.array([0.87, 0.5, 0.15])
 N /= np.linalg.norm(N)
 assert np.allclose(rotation(N, math.pi), rotation(-N, math.pi))
 ALT = ("Three panels. On the left, a circle with twelve evenly spaced dots. In the middle, twelve round loops in "
