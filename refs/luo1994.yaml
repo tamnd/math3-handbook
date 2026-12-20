@@ -1,0 +1,12 @@
+key: luo1994
+type: book
+authors: [Zhaohui Luo]
+last_names: [Luo]
+title: "Computation and Reasoning: A Type Theory for Computer Science"
+publisher: Clarendon Press, Oxford University Press
+series: International Series of Monographs on Computer Science
+volume: 11
+year: 1994
+isbn: 0-19-853835-9
+open: false
+note: The extended calculus of constructions, which adds strong Σ-types and a cumulative tower of predicative universes to the calculus of constructions, with a proof of strong normalization.

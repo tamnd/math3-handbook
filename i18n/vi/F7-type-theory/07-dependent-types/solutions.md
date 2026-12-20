@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F7-type-theory/07-dependent-types/solutions.md
-source_hash: "a7f9aaf5"
+source_hash: "25096439"
 translator: agent
 reviewed_by: ""
 ---
@@ -136,7 +136,7 @@ Giả sử $\Gamma \vdash \mathrm{snd}\,(a, b) : C$. Như trên, $\Gamma \vdash 
 :::
 
 ::: solution exr:dept-decidable-go
-Giả sử $A$ và $B$ là các kiểu có kiểu với giá trị $a$ và $b$. Phép định giá gửi mỗi biến tự do tới chính nó và mỗi hằng đã định nghĩa tới giá trị của định nghĩa của nó, đó là một bước δ, nên @prop:dept-nbe vẫn đúng khi thêm δ: chứng minh xử lý một bước δ như một bước β. Các hạng thức $A$ và $B$ chuẩn hóa mạnh, theo giả thiết về hệ của bộ kiểm tra. Vậy `Quote` trả về dạng chuẩn tắc của chúng. Tập `used` chứa mọi tên trong phạm vi, nên các tên mới không gây bắt biến, và `Alpha` so sánh các kết quả sai khác tên biến buộc. Theo phần 2 của @thm:dept-decidable, `conv` trả lời có đúng khi $A \equiv B$.
+Giả sử $A$ và $B$ là các kiểu có kiểu với giá trị $a$ và $b$. Phép định giá gửi mỗi biến tự do tới chính nó và mỗi hằng đã định nghĩa tới giá trị của định nghĩa của nó, đó là một bước δ, nên @prop:dept-nbe vẫn đúng khi thêm δ: chứng minh xử lý một bước δ như một bước β. Các hạng thức $A$ và $B$ chuẩn hóa mạnh, theo giả thiết của @rem:dept-sn-hypothesis. Vậy `Quote` trả về dạng chuẩn tắc của chúng. Tập `used` chứa mọi tên trong phạm vi, nên các tên mới không gây bắt biến, và `Alpha` so sánh các kết quả sai khác tên biến buộc. Theo phần 2 của @thm:dept-decidable, `conv` trả lời có đúng khi $A \equiv B$.
 
 Với phần thứ hai, lấy $(\lambda x.\,y)\,\Omega$ với $\Omega = (\lambda x.\,x\,x)\,(\lambda x.\,x\,x)$. Dạng chuẩn tắc của nó là $y$, nhưng `Eval` tính đối số $\Omega$ trước, và phép tính đó không dừng. Bước thất bại là tính dừng trong chứng minh của @prop:dept-nbe: các lời gọi bao đóng tạo thành một dãy rút gọn vô hạn từ hạng thức, điều này có thể xảy ra vì hạng thức không chuẩn hóa mạnh.
 :::

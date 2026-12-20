@@ -1,7 +1,7 @@
 ---
 title: "Các kiểu W"
 source: content/F7-type-theory/08-inductive-types/05-indt-w-types.md
-source_hash: "8f51f605"
+source_hash: "581c88f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $$ \mathrm{sup} : (a : A) \to (B\,a \to \mathrm{W}_{a : A}\,B\,a) \to \mathrm{W}
 Một giá trị $\mathrm{sup}\,a\,f$ là một nút có nhãn $a$ và một cây con $f\,b$ cho mỗi $b : B\,a$. Một nhãn $a$ với $B\,a$ rỗng tạo thành một lá.
 :::
 
-Đối số của $\mathrm{sup}$ có kiểu $B\,a \to \mathrm{W}$ là dương ngặt, với kết quả là $\mathrm{W}$, nên công thức của @def:indt-recursor áp dụng được. Viết $\mathrm{W}$ thay cho $\mathrm{W}_{a : A}\,B\,a$, hàm đệ quy nguyên thủy và quy tắc ι của nó là
+Ở đây $(a : A) \to \dots$ là kiểu Π $\Pi a{:}A.\dots$ của @def:dept-pi, viết theo ký hiệu của Lean. Đối số của $\mathrm{sup}$ có kiểu $B\,a \to \mathrm{W}$ là dương ngặt, với kết quả là $\mathrm{W}$, nên công thức của @def:indt-recursor áp dụng được. Viết $\mathrm{W}$ thay cho $\mathrm{W}_{a : A}\,B\,a$, hàm đệ quy nguyên thủy và quy tắc ι của nó là
 $$ \mathrm{W.rec} : \{\mathrm{motive} : \mathrm{W} \to \mathrm{Sort}\,u\} \to \big((a : A) \to (f : B\,a \to \mathrm{W}) \to ((b : B\,a) \to \mathrm{motive}\,(f\,b)) \to \mathrm{motive}\,(\mathrm{sup}\,a\,f)\big) \to (t : \mathrm{W}) \to \mathrm{motive}\,t, $$
 $$ \mathrm{W.rec}\,s\,(\mathrm{sup}\,a\,f) \to s\,a\,f\,(\lambda b.\,\mathrm{W.rec}\,s\,(f\,b)). $$
 Đây là quy tắc khử của Martin-Löf. Trong Lean kiểu này là `WType β` với `β : α → Type`, với hàm tạo `WType.mk` thay cho $\mathrm{sup}$.
@@ -63,7 +63,7 @@ theorem leaf_eq {α : Type} (f : TreeB α none → WTree α) : (⟨none, f⟩ : 
 
 ## Đại số khởi đầu
 
-Với một động cơ không phụ thuộc vào cây, hàm đệ quy nguyên thủy của một kiểu W là một phép gấp. Nó biến một cách dựng một giá trị từ một nhãn và các giá trị của các nhánh thành một hàm trên mọi cây, hàm duy nhất tuân theo phương trình gấp.
+Với một động cơ không phụ thuộc vào cây, hàm đệ quy nguyên thủy của một kiểu W là một phép gấp. Nó biến một cách dựng một giá trị từ một nhãn và các giá trị của các nhánh thành một hàm trên mọi cây, hàm duy nhất tuân theo phương trình gấp. Dưới đây, $\Sigma_{a : A}\,X$ là kiểu Σ $\Sigma a{:}A.X$ của @def:dept-sigma, và ta viết các cặp của nó là $\langle a, r \rangle$.
 
 ::: theorem thm:indt-w-initial (Các kiểu W là khởi đầu)
 Cho $C$ là một kiểu và $c : (\Sigma_{a : A}\,(B\,a \to C)) \to C$. Khi đó $h = \mathrm{W.rec}\,(\lambda a\,f\,r.\,c\,\langle a, r \rangle) : \mathrm{W} \to C$ thỏa mãn

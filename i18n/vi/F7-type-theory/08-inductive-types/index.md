@@ -1,7 +1,7 @@
 ---
 title: "Kiểu quy nạp và hàm đệ quy nguyên thủy"
 source: content/F7-type-theory/08-inductive-types/index.md
-source_hash: "7e3dcbf9"
+source_hash: "72c14bdd"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,4 +30,4 @@ Sau chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ F4 bạn cần các kiểu quy nạp và các hàm đệ quy nguyên thủy của chúng trong Lean (@sec:typ-inductive, @def:typ-recursor, @thm:typ-nat-rec) và các cấu trúc ([[structure-type|kiểu cấu trúc]]). Từ Chương 2 bạn cần phương pháp của Tait (@sec:stlc-tait) và bước sang Hệ T (@sec:stlc-expressive). Từ Chương 7 bạn cần kiểu hàm phụ thuộc $(x : A) \to B$, từ F1 phép đệ quy trên ℕ, và từ F3 các quan hệ bị chặn dưới tốt.
+Từ F4 bạn cần các kiểu quy nạp và các hàm đệ quy nguyên thủy của chúng trong Lean (@sec:typ-inductive, @def:typ-recursor, @thm:typ-nat-rec) và các cấu trúc ([[structure-type|kiểu cấu trúc]]). Từ Chương 2 bạn cần phương pháp của Tait (@sec:stlc-tait) và bước sang Hệ T (@sec:stlc-expressive). Từ Chương 7 bạn cần kiểu hàm phụ thuộc $(x : A) \to B$ (@def:dept-pi) và kiểu Σ (@def:dept-sigma), từ F1 phép đệ quy trên ℕ, và từ F3 các quan hệ bị chặn dưới tốt.
