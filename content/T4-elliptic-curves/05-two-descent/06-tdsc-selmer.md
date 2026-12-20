@@ -28,14 +28,16 @@ The full group Ш is defined through Galois cohomology, for every curve and ever
 
 ::: theorem thm:tdsc-selmer-sequence (The Selmer sequence)
 Let $E$ be @eq:tdsc-full-two with integer roots and rank $r$. The maps $\delta$ and the quotient map give an exact sequence
-$$ 0 \to E(\mathbb{Q})/2E(\mathbb{Q}) \to S^{(2)}(E/\mathbb{Q}) \to \text{Ш}[2] \to 0 , $$
-and $|S^{(2)}(E/\mathbb{Q})| = 2^{r + 2}\,|\text{Ш}[2]|$. A pair of $S^{(2)}(E/\mathbb{Q})$ maps to a nontrivial element of Ш$[2]$ exactly when its covering is locally soluble and has no rational point.
+
+$0 \to E(\mathbb{Q})/2E(\mathbb{Q}) \to S^{(2)}(E/\mathbb{Q}) \to$ Ш$[2]$ $\to 0$,
+
+and $|S^{(2)}(E/\mathbb{Q})|$ is $2^{r + 2}$ times the order of Ш$[2]$. A pair of $S^{(2)}(E/\mathbb{Q})$ maps to a nontrivial element of Ш$[2]$ exactly when its covering is locally soluble and has no rational point.
 :::
 
 ::: proof
 The image of $\delta$ lies in $S^{(2)}(E/\mathbb{Q})$, as shown above. By @thm:tdsc-descent-hom the kernel of $\delta$ is $2E(\mathbb{Q})$, so $\delta$ induces an injection of $E(\mathbb{Q})/2E(\mathbb{Q})$. The quotient map onto Ш$[2]$ is onto, and its kernel is $\delta(E(\mathbb{Q}))$ by @def:tdsc-sha. So the sequence is exact.
 
-Counting gives $|S^{(2)}(E/\mathbb{Q})| = |E(\mathbb{Q})/2E(\mathbb{Q})|\,|\text{Ш}[2]|$, and $|E(\mathbb{Q})/2E(\mathbb{Q})| = 2^{r+2}$ by @thm:tdsc-rank-formula. A pair of $S^{(2)}(E/\mathbb{Q})$ maps to the identity of Ш$[2]$ exactly when it lies in $\delta(E(\mathbb{Q}))$. By @prop:tdsc-covering-point this happens exactly when its covering has a rational point.
+Counting shows that $|S^{(2)}(E/\mathbb{Q})|$ is $|E(\mathbb{Q})/2E(\mathbb{Q})|$ times the order of Ш$[2]$, and $|E(\mathbb{Q})/2E(\mathbb{Q})| = 2^{r+2}$ by @thm:tdsc-rank-formula. A pair of $S^{(2)}(E/\mathbb{Q})$ maps to the identity of Ш$[2]$ exactly when it lies in $\delta(E(\mathbb{Q}))$. By @prop:tdsc-covering-point this happens exactly when its covering has a rational point.
 :::
 
 @fig:tdsc-selmer-sequence draws the sequence. A nontrivial element of Ш$[2]$ is a covering that fails the Hasse principle. Legendre's theorem says that conics never do this, while curves of genus 1 can.

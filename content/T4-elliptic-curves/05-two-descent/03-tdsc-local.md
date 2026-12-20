@@ -58,7 +58,7 @@ Take a primitive solution over $\mathbb{Z}_2$. The first equation makes $u^2$ ev
 Now an odd square is 1 modulo 8 and an even one is 0 or 4. Adding the two equations gives $2u^2 = 2v^2 + 2w^2$, so $u^2 = v^2 + w^2 \equiv 2 \pmod 8$. No square is 2 modulo 8. So $C_{1,2}$ has no point over $\mathbb{Q}_2$, and none over $\mathbb{Q}$. @fig:tdsc-padic-test shows the same obstruction as a table of residues.
 
 ::: figure fig:tdsc-padic-test {fig=t4-tdsc-padic-test width=0.95}
-The covering $C_{1,2}$ of $y^2 = x^3 - 4x$ modulo 8. Each cell is a pair of residues of $(u^2, t^2)$ modulo 8, among the squares 0, 1 and 4. A cell is shaded when $u^2 - 2t^2$ and $u^2 + 2t^2$ both lie in $\{0, 2\}$, the residues of $2v^2$ and $2w^2$. Only the two cells with $u$ and $t$ even are shaded, and then $v$ and $w$ are even as well.
+The covering $C_{1,2}$ of $y^2 = x^3 - 4x$ modulo 8. Each cell is a pair of residues of $(u^2, t^2)$ modulo 8, among the squares 0, 1 and 4. A cell is shaded when $u^2 - 2t^2$ and $u^2 + 2t^2$ both lie in $\{0, 2\}$, the residues of $2v^2$ and $2w^2$. Only the cells $(0, 0)$ and $(0, 4)$ are shaded. In both, $u$ and $t$ are even, and then $v$ and $w$ are even as well.
 :::
 
 ## The Hasse principle
