@@ -4524,6 +4524,23 @@ symbols:
   - latex: '\mathsf{PA}_2'
     meaning: second-order arithmetic, with induction and comprehension for all formulas
     volume: F7
+  # F7 Type Theory, Chapter 8
+  - latex: '\underline{k}'
+    meaning: the numeral of k in System T, S applied k times to 0
+    concept: system-t
+    volume: F7
+  - latex: 'T.\mathrm{rec}'
+    meaning: the recursor of an inductive type T
+    concept: eliminator
+    volume: F7
+  - latex: '\mathrm{W}_{a : A}\,B\,a'
+    meaning: the W-type of the well-founded trees with labels in A and branches B a at a node with label a
+    concept: w-type
+    volume: F7
+  - latex: '\mathrm{sup}\,a\,f'
+    meaning: the node of a W-tree with label a and subtrees given by f
+    concept: w-type
+    volume: F7
   - latex: '{}_RM'
     meaning: a left R-module M
     concept: left-module

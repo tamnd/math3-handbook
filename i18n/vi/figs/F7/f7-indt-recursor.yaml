@@ -1,0 +1,9 @@
+# The labels of figs/F7/f7-indt-recursor.py in Vietnamese.
+"the parameters, implicit": "các tham số, ẩn"
+"the motive": "motive"
+"a case for nil": "trường hợp cho nil"
+"a case for cons": "trường hợp cho cons"
+"the major premise": "tiền đề chính"
+"arguments of cons": "các đối số của cons"
+"hypothesis for tail": "giả thiết cho tail"
+"motive at cons": "motive tại cons"

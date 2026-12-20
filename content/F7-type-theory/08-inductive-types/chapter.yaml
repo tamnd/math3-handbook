@@ -1,0 +1,5 @@
+title: "Inductive types and recursors"
+budget: 26
+concepts: [system-t, eliminator, iota-reduction, strict-positivity, w-type, inductive-family]
+figures: [f7-indt-opening, f7-indt-system-t, f7-indt-recursor, f7-indt-iota, f7-indt-negative, f7-indt-w-tree, f7-indt-families, f7-indt-compile, f7-indt-acc]
+sources: [godel1958, tait1967, martinlof1984, coquand1990, paulinmohring1993, dybjer1994, mendler1991, demoura2021, girard1989]

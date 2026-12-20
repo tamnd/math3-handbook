@@ -4676,6 +4676,58 @@
     vi: định lý chuẩn hóa của Girard
   home: F7/06-girard-normalization/04-girsn-girard
   prerequisites: [reducibility-candidate, system-f]
+- id: system-t
+  term:
+    en: System T
+    vi: Hệ T
+  home: F7/08-inductive-types/01-indt-system-t
+  prerequisites: [simply-typed-lambda-calculus, recursor]
+- id: eliminator
+  term:
+    en: eliminator
+    vi: hàm khử
+  forms:
+    en: [eliminators]
+    vi: [các hàm khử]
+  home: F7/08-inductive-types/02-indt-declarations
+  prerequisites: [inductive-type, constructor, recursor]
+- id: iota-reduction
+  term:
+    en: ι-reduction
+    vi: phép ι-rút gọn
+  forms:
+    en: [ι-step, ι-steps]
+    vi: [bước ι]
+  home: F7/08-inductive-types/03-indt-recursor
+  prerequisites: [recursor, beta-reduction]
+- id: strict-positivity
+  term:
+    en: strictly positive
+    vi: dương ngặt
+  forms:
+    en: [strict positivity]
+    vi: [tính dương ngặt]
+  home: F7/08-inductive-types/04-indt-positivity
+  prerequisites: [inductive-type, constructor]
+- id: w-type
+  term:
+    en: W-type
+    vi: kiểu W
+  forms:
+    en: [W-types]
+    vi: [các kiểu W]
+  home: F7/08-inductive-types/05-indt-w-types
+  prerequisites: [inductive-type, dependent-function-type, recursor]
+  mathlib: WType
+- id: inductive-family
+  term:
+    en: inductive family
+    vi: họ quy nạp
+  forms:
+    en: [inductive families]
+    vi: [các họ quy nạp]
+  home: F7/08-inductive-types/06-indt-families
+  prerequisites: [inductive-type, dependent-function-type]
 - id: many-one-reduction
   term:
     en: many-one reduction

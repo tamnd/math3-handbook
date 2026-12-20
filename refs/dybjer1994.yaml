@@ -1,0 +1,13 @@
+key: dybjer1994
+type: article
+authors: [Peter Dybjer]
+last_names: [Dybjer]
+title: Inductive families
+venue: Formal Aspects of Computing
+volume: 6
+issue: 4
+pages: 440-465
+year: 1994
+doi: 10.1007/BF01211308
+open: false
+note: A general scheme for the inductive families of Martin-Löf's type theory, with the formation, introduction, elimination and equality rules read off from the constructors.

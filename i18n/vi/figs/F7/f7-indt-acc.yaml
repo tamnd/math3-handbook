@@ -1,0 +1,4 @@
+# The labels of figs/F7/f7-indt-acc.py in Vietnamese.
+'a node $n$ is $\mathrm{Acc.intro}\,n\,h$': 'một nút $n$ là $\mathrm{Acc.intro}\,n\,h$'
+'with one branch $h\,m\,p$ for each $m < n$': 'với một nhánh $h\,m\,p$ cho mỗi $m < n$'
+'a leaf $0$ has no branch': 'lá $0$ không có nhánh'
