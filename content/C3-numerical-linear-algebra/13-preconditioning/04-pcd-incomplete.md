@@ -59,10 +59,10 @@ The 5-point matrix is an M-matrix (@prop:cit-five-point-m), so IC(0) and every i
 A larger pattern gives a better $M$ at a higher cost. The classical way to grow $\mathcal{S}$ counts how indirect each fill entry is.
 
 ::: definition def:pcd-ilu-level (Level of fill)
-Give each nonzero entry and each diagonal entry of $A$ the level 0 and every other position the level $\infty$. When elimination updates $a_{ij}$ with $a_{ik} a_{kj}$, set $\operatorname{lev}_{ij} \leftarrow \min(\operatorname{lev}_{ij}, \operatorname{lev}_{ik} + \operatorname{lev}_{kj} + 1)$. ILU($p$) keeps the positions with level at most $p$.
+The **level of fill** $\operatorname{lev}_{ij}$ is defined as follows. Give each nonzero entry and each diagonal entry of $A$ the level 0 and every other position the level $\infty$. When elimination updates $a_{ij}$ with $a_{ik} a_{kj}$, set $\operatorname{lev}_{ij} \leftarrow \min(\operatorname{lev}_{ij}, \operatorname{lev}_{ik} + \operatorname{lev}_{kj} + 1)$. ILU($p$) keeps the positions with level at most $p$.
 :::
 
-The level is a graph distance. A fill entry made from two entries of $A$ has level 1, and in general $\operatorname{lev}_{ij}$ is the least number of inner vertices on a fill path from $i$ to $j$ in the sense of @thm:spm-fill-path. So ILU($p$) keeps the fill paths with at most $p$ inner vertices, and ILU($\infty$) is exact LU. @fig:pcd-ilu-pattern shows the factors for the $8 \times 8$ grid. With the unit diagonal, $L$ has 176, 225 and 267 nonzeros for levels 0, 1 and 2, against 519 for the exact factor. Level 0 is the lower triangle of $A$.
+The level is a graph distance. A fill entry made from two entries of $A$ has level 1. In general $\operatorname{lev}_{ij}$ is the least number of inner vertices on a fill path from $i$ to $j$ in the sense of @thm:spm-fill-path. So ILU($p$) keeps the fill paths with at most $p$ inner vertices, and ILU($\infty$) is exact LU. @fig:pcd-ilu-pattern shows the factors for the $8 \times 8$ grid. With the unit diagonal, $L$ has 176, 225 and 267 nonzeros for levels 0, 1 and 2, against 519 for the exact factor. Level 0 is the lower triangle of $A$.
 
 ::: figure fig:pcd-ilu-pattern {fig=c3-pcd-ilu-pattern width=0.95}
 The patterns of $L + U$ for the 5-point matrix of the $8 \times 8$ grid, $n = 64$: ILU(0), ILU(1), ILU(2) and the exact factors. $L$ has 176, 225, 267 and 519 nonzeros. Levels 1 and 2 each add one diagonal to $L$, at the offsets 7 and 6, and its mirror to $U$.
@@ -82,7 +82,7 @@ Levels look only at the pattern, not at the size of the entries. For matrices fa
 Saad's ILUT also keeps at most a given number of entries in each row. Our program uses the tolerance only. @fig:pcd-ilut runs GMRES with right preconditioning on the convection-diffusion matrix of @fig:pcd-flexible. The fill ratio counts the stored entries of $L$ and $U$ over those of $A$. ILU(0), ILU(1) and ILU(2) need 15, 10 and 9 steps. ILUT runs from 13 steps at $\tau = 3 \times 10^{-2}$ to 4 steps at $\tau = 10^{-4}$ with fill 4.47. At $\tau = 0.1$ it keeps a fill ratio of 0.205 and needs 68 steps, as many as no preconditioner.
 
 ::: figure fig:pcd-ilut {fig=c3-pcd-ilut width=0.85}
-GMRES steps to $10^{-8}$ against the fill ratio for ILU(0), ILU(1) and ILU(2) (15, 10 and 9 steps) and ILUT with $\tau$ from $3 \times 10^{-2}$ to $10^{-4}$ (13, 13, 9, 6 and 4 steps). Without a preconditioner GMRES needs 68 steps.
+GMRES steps to $10^{-8}$ against the fill ratio. ILU(0), ILU(1) and ILU(2) need 15, 10 and 9 steps, and ILUT with $\tau$ from $3 \times 10^{-2}$ to $10^{-4}$ needs 13, 13, 9, 6 and 4. Without a preconditioner GMRES needs 68 steps.
 :::
 
 ## How the condition number grows

@@ -61,7 +61,7 @@ $\lVert A M - I \rVert_F^{2} = \sum_j \lVert A m_j - e_j \rVert_2^{2}$, and the 
 4. | $m_j(J_j) \leftarrow \hat{m}$, and zero elsewhere
 :::
 
-Grote and Huckle grow $J_j$ step by step, adding the rows that most reduce the residual of column $j$. We keep $J$ fixed as the pattern of $A$. For the $8 \times 8$ grid an interior column $j$ has $\lvert J_j \rvert = 5$ and $\lvert I_j \rvert = 13$. Column 27 of $M$ has $17/61$ on the diagonal and $3/61$ at its four neighbours. Then $\lVert A M - I \rVert_F = 2.013$, against 3.742 for the Jacobi matrix $M = I/4$. The column residuals are 0.155 to 0.286, against 0.354 to 0.5 for Jacobi.
+Grote and Huckle grow $J_j$ step by step, adding the rows that most reduce the residual of column $j$. We keep $J$ fixed as the pattern of $A$, as in the left half of @fig:pcd-spai. For the $8 \times 8$ grid an interior column $j$ has $\lvert J_j \rvert = 5$ and $\lvert I_j \rvert = 13$. Column 27 of $M$ has $17/61$ on the diagonal and $3/61$ at its four neighbours. Then $\lVert A M - I \rVert_F = 2.013$, against 3.742 for the Jacobi matrix $M = I/4$. The column residuals are 0.155 to 0.286, against 0.354 to 0.5 for Jacobi.
 
 ::: figure fig:pcd-spai {fig=c3-pcd-spai width=0.9}
 The patterns of the sparse approximate inverse $M$ on the pattern of $A$ (left, 288 nonzeros) and of $A^{-1}$ (right) for the $8 \times 8$ grid. All 4096 entries of $A^{-1}$ are nonzero, and 3756 exceed 1% of its largest entry. Entries below 1% are grey.

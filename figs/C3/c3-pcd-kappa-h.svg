@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.59pt" height="145.34pt" viewBox="0 0 300.59 145.34">
-<!-- figure c3-pcd-kappa-h from figs/C3/c3-pcd-kappa-h.py, function kappa_h; no label -->
-<metadata id="m3-figure">{"name": "c3-pcd-kappa-h", "source": "figs/C3/c3-pcd-kappa-h.py", "function": "kappa_h", "labels": [], "sha256": "d8f21c52e5a2589a784e92a3febe1a5ecb31d7d21f99cf838a03d0de37371f0e", "alt": "A log-log plot of the condition number against 1/h from 8 to 64 for four preconditioners. No preconditioner and IC(0) give lines of slope 2, ending at 1659 and 147. MIC and SSOR give lines of slope 1, ending at 19.6 and 16.2."}</metadata>
+<!-- figure c3-pcd-kappa-h from figs/C3/c3-pcd-kappa-h.py, function kappa_h; fig:pcd-kappa-h -->
+<metadata id="m3-figure">{"name": "c3-pcd-kappa-h", "source": "figs/C3/c3-pcd-kappa-h.py", "function": "kappa_h", "labels": ["fig:pcd-kappa-h"], "sha256": "d2ede68eb44f9a940f7bad694f938181a2e4044a1177b2a9298666a5d0050b23", "alt": "A log-log plot of the condition number against 1/h from 8 to 64 for four preconditioners. No preconditioner and IC(0) give lines of slope near 2, ending at 1659 and 147. MIC and SSOR give lines of slope 1, ending at 19.6 and 16.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

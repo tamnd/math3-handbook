@@ -485,6 +485,9 @@ symbols:
     meaning: the projection matrix on a subspace
     concept: projection-matrix
     volume: A1
+    local:
+      - scope: C3/13-preconditioning
+        meaning: 'the block diagonal preconditioner $\operatorname{diag}(A, S)$'
   - latex: 'Q'
     meaning: a matrix with orthonormal columns
     concept: qr-factorization
@@ -497,6 +500,8 @@ symbols:
     concept: qr-factorization
     volume: A1
     local:
+      - scope: C3/13-preconditioning
+        meaning: 'the remainder $L U - A$ of an incomplete factorization'
       - meaning: the resolvent cubic of a quartic
         scope: A5/10-computing-galois-groups
   - latex: 'H'
@@ -562,6 +567,8 @@ symbols:
     concept: sample-covariance
     volume: A1
     local:
+      - scope: C3/13-preconditioning
+        meaning: 'the Schur complement $B A^{-1} B^{\mathsf T}$'
       - scope: C3/03-lu-cholesky
         meaning: the Schur complement A_22 - A_21 A_11^(-1) A_12 of the block A_11
 
@@ -3737,6 +3744,9 @@ symbols:
     meaning: the region of absolute stability of a method, the set of z in C for which its solutions of y' = lambda y with h lambda = z stay bounded
     concept: region-of-absolute-stability
     volume: C1
+    local:
+      - scope: C3/13-preconditioning
+        meaning: 'the pattern of an incomplete factorization'
   # G1 Topology, Chapter 1
   - latex: '\mathcal{T}'
     meaning: a topology on a set X, the family of its open sets
@@ -4805,6 +4815,27 @@ symbols:
     meaning: the shadow residual tilde r_k of BiCG, which spans the second Krylov space with A^T
     concept: biconjugate-gradient
     volume: C3
+  # C3 Numerical Linear Algebra, Chapter 13
+  - latex: 'M'
+    meaning: 'the preconditioner'
+    concept: preconditioner
+    volume: C3
+  - latex: '\hat{A}'
+    meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
+    concept: preconditioner
+    volume: C3
+  - latex: 'Z_{.}'
+    meaning: 'the preconditioned vectors $z_1, \dots, z_k$ of flexible GMRES'
+    concept: flexible-gmres
+    volume: C3
+  - latex: '\operatorname{lev}_{.}'
+    meaning: 'the level of fill of position $(i, j)$'
+    concept: level-of-fill
+    volume: C3
+  - latex: '\check{L}'
+    meaning: 'the factor of the SSOR preconditioner'
+    concept: ssor-preconditioner
+    volume: C3
   # G4 Manifolds, Chapter 4
   - latex: '\deg_2 f'
     meaning: the degree modulo 2 of a smooth map f between compact manifolds of the same dimension
@@ -5154,6 +5185,9 @@ symbols:
     meaning: the halting set, the numbers e with phi_e(e) defined
     concept: halting-set
     volume: F5
+    local:
+      - scope: C3/13-preconditioning
+        meaning: 'the saddle point matrix'
   # C4 Optimization, Chapter 2
   - latex: '\operatorname{epi} .'
     meaning: the epigraph of a function f, the set of the points (x, s) with f(x) <= s

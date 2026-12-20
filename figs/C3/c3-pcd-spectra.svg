@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.82pt" height="102.01pt" viewBox="0 0 303.82 102.01">
-<!-- figure c3-pcd-spectra from figs/C3/c3-pcd-spectra.py, function spectra; no label -->
-<metadata id="m3-figure">{"name": "c3-pcd-spectra", "source": "figs/C3/c3-pcd-spectra.py", "function": "spectra", "labels": [], "sha256": "e9866729cd85486c2ce138df3ead50430034b59a8720ac227458254864c01d95", "alt": "Two rows of short stems on a log scale from 0.05 to 10. The top row, for A, spreads its 225 eigenvalues from 0.077 to 7.9. The bottom row, for IC(0), runs from 0.12 to 1.2 and is dense near 1."}</metadata>
+<!-- figure c3-pcd-spectra from figs/C3/c3-pcd-spectra.py, function spectra; fig:pcd-spectra -->
+<metadata id="m3-figure">{"name": "c3-pcd-spectra", "source": "figs/C3/c3-pcd-spectra.py", "function": "spectra", "labels": ["fig:pcd-spectra"], "sha256": "a6fb1fe9793739c9a3d08d986babd793000db54a8c9176af61ad309648a54398", "alt": "Two rows of short stems on a log scale from 0.05 to 10. The top row, for A, spreads its 225 eigenvalues from 0.077 to 7.9. The bottom row, for IC(0), runs from 0.12 to 1.2 and is dense near 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

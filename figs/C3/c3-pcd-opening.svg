@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.65pt" height="150.77pt" viewBox="0 0 300.65 150.77">
-<!-- figure c3-pcd-opening from figs/C3/c3-pcd-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "c3-pcd-opening", "source": "figs/C3/c3-pcd-opening.py", "function": "opening", "labels": [], "sha256": "e17e245a7532c47e8ec12778fb4f02fd7ba7a1e125d779cb4f16cf2c2f4323b7", "alt": "A plot on a log scale of the relative residual of preconditioned CG against the step k from 0 to 120 on the 63 by 63 grid. Plain CG and Jacobi give one curve, which reaches 10^{-8} at step 118. IC(0) reaches it at step 51, MIC at 36 and SSOR at 34."}</metadata>
+<!-- figure c3-pcd-opening from figs/C3/c3-pcd-opening.py, function opening; fig:pcd-opening -->
+<metadata id="m3-figure">{"name": "c3-pcd-opening", "source": "figs/C3/c3-pcd-opening.py", "function": "opening", "labels": ["fig:pcd-opening"], "sha256": "26d9a102126e742b513da77b7c63e78737b8b3e178ba95b3a0e6e165fc977a8b", "alt": "A plot on a log scale of the relative residual of preconditioned CG against the step k from 0 to 120 on the 63 by 63 grid. Plain CG and Jacobi give one curve, which reaches 10^{-8} at step 118. IC(0) reaches it at step 51, MIC at 36 and SSOR at 34."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

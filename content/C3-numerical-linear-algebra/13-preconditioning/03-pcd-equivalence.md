@@ -29,7 +29,7 @@ Non-example: the incomplete factorizations of @sec:pcd-incomplete are not spectr
 
 ## Diagonal scaling
 
-The cheapest preconditioner is a diagonal $M = D$. For PCG, $D^{-1/2} A D^{-1/2}$ plays the part of $\hat{A}$. When $D = \operatorname{diag}(A)$ this is the **Jacobi scaling**, and it gives a matrix with unit diagonal. On the model problem it changes nothing, since the diagonal is constant (@pit:itm-jacobi-constant). On a badly scaled matrix it can change everything. Van der Sluis proved that no other diagonal does much better [@vandersluis1969].
+The cheapest preconditioner is a diagonal $M = D$. For PCG, $D^{-1/2} A D^{-1/2}$ plays the part of $\hat{A}$. When $D = \operatorname{diag}(A)$ this is the Jacobi scaling, and it gives a matrix with unit diagonal. On the model problem it changes nothing, since the diagonal is constant (@pit:itm-jacobi-constant). On a badly scaled matrix it can change everything. Van der Sluis proved that no other diagonal does much better [@vandersluis1969].
 
 ::: theorem thm:pcd-van-der-sluis (Van der Sluis)
 Let $A$ be symmetric positive definite with at most $q$ nonzero entries in each row, and $D = \operatorname{diag}(A)$. Then

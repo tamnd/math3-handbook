@@ -358,3 +358,38 @@ func TestScaling(t *testing.T) {
 	e3 := SymEig([][]float64{{1, 0.1}, {0.1, 1}})
 	near(t, "kappa scaled 2x2", e3[1]/e3[0], 1.2222, 1e-4)
 }
+
+// TestBreakdown checks the pivots 3, 5/3, 3/5 and -5 of IC(0) for the positive definite matrix of eq:pcd-breakdown,
+// whose eigenvalues are 3 -+ 2 sqrt 2, and the eigenvector (1, sqrt 2, 1, 0) of exr:pcd-breakdown.
+func TestBreakdown(t *testing.T) {
+	K := [][]float64{{3, -2, 0, 2}, {-2, 3, -2, 0}, {0, -2, 3, -2}, {2, 0, -2, 3}}
+	F := ILU(sparse.FromDense(K), 0, 0, false)
+	for k, want := range []float64{3, 5.0 / 3, 3.0 / 5, -5} {
+		near(t, "pivot", F.U[k].Val[0], want, 1e-12)
+	}
+	ev := SymEig(K)
+	near(t, "lambda min", ev[0], 3-2*math.Sqrt2, 1e-12)
+	near(t, "lambda max", ev[3], 3+2*math.Sqrt2, 1e-12)
+	v := []float64{1, math.Sqrt2, 1, 0}
+	Kv := DenseOp(K)(v)
+	for i := range v {
+		near(t, "eigenvector", Kv[i], (3-2*math.Sqrt2)*v[i], 1e-12)
+	}
+}
+
+// TestCompute checks the PCG counts of exr:pcd-compute for m = 15, 31 and 127 (m = 63 is TestOpening): none,
+// Jacobi, SSOR at omega_opt, IC(0) and MIC.
+func TestCompute(t *testing.T) {
+	want := map[int][5]int{15: {27, 27, 16, 16, 16}, 31: {58, 58, 23, 29, 24}, 127: {237, 237, 49, 99, 54}}
+	for _, m := range []int{15, 31, 127} {
+		A := Grid(m, -1, -1)
+		b := ones(m * m)
+		precs := []Op{Identity, Jacobi(A), SSOR(A, omegaOpt(m)), ILU(A, 0, 0, false).Solve, ILU(A, 0, 0, true).Solve}
+		for i, M := range precs {
+			res, _, _, _ := PCG(A.MatVec, M, b, 1e-8, 4000)
+			if got := steps(res); got != want[m][i] {
+				t.Errorf("m = %d, preconditioner %d: %d steps, want %d", m, i, got, want[m][i])
+			}
+		}
+	}
+}

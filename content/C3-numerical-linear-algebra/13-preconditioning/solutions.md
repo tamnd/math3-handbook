@@ -54,7 +54,7 @@ title: Solutions
 :::
 
 ::: solution exr:pcd-scaling-2x2
-The eigenvalues of $A$ are $(101 \pm \sqrt{9805})/2$, that is, 100.0101 and 0.9899, so $\kappa(A) \approx 101.03$. The scaled matrix has unit diagonal and the off-diagonal entry $1/10$, with eigenvalues 1.1 and 0.9, so $\kappa = 11/9$. With $q = 2$ the theorem gives only $\kappa(E A E) \ge 0.611$, which says less than $\kappa \ge 1$. In fact equal diagonal entries are optimal for a $2 \times 2$ matrix: the determinant of $E A E$ is fixed up to the factor $e_1^{2} e_2^{2}$, and the trace $a_{11} e_1^{2} + a_{22} e_2^{2}$ is least for a fixed product when the two terms are equal.
+The eigenvalues of $A$ are $(101 \pm \sqrt{9805})/2$, that is, 100.0101 and 0.9899, so $\kappa(A) \approx 101.03$. The scaled matrix has unit diagonal and the off-diagonal entry $1/10$, with eigenvalues 1.1 and 0.9, so $\kappa = 11/9$. With $q = 2$ the theorem gives only $\kappa(E A E) \ge 0.611$, which says less than $\kappa \ge 1$. In fact equal diagonal entries are optimal for a $2 \times 2$ matrix. The determinant of $E A E$ is fixed up to the factor $e_1^{2} e_2^{2}$, and the trace $a_{11} e_1^{2} + a_{22} e_2^{2}$ is least for a fixed product when the two terms are equal.
 :::
 
 ::: solution exr:pcd-ic0-tridiagonal

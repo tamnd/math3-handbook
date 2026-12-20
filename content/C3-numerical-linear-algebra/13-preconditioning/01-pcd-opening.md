@@ -2,9 +2,9 @@
 title: The same problem, many times faster
 ---
 
-The model problem of @sec:cit-opening on the $63 \times 63$ grid has $n = 3969$ unknowns, and its 5-point matrix $A$ has $\kappa = 1659.4$. By @cor:cgm-kappa-bound, CG needs a number of steps that grows like $\sqrt{\kappa}$, and @fig:pcd-opening shows 118 steps to reduce the residual by $10^{8}$.
+The model problem of @sec:cit-opening on the $63 \times 63$ grid has $n = 3969$ unknowns, and its 5-point matrix $A$ has $\kappa = 1659.4$. By @cor:cgm-kappa-bound, the CG step count grows like $\sqrt{\kappa}$, and @fig:pcd-opening shows 118 steps to reduce the residual by $10^{8}$.
 
-A **preconditioner** is a symmetric positive definite $M$ with two properties (@def:itm-preconditioner, recalled from C1). A solve $M z = r$ is cheap, and $M^{-1} A$ is closer to the identity than $A$ is. Preconditioned CG (@prop:itm-pcg, recalled) needs one solve with $M$ in each step. Its rate is governed by $\kappa(M^{-1} A)$ in place of $\kappa(A)$. The figure tries five choices of $M$.
+A [[preconditioner]] is a symmetric positive definite $M$ with two properties (@def:itm-preconditioner, recalled from C1). A solve $M z = r$ is cheap, and $M^{-1} A$ is closer to the identity than $A$ is. Preconditioned CG (@prop:itm-pcg, recalled) needs one solve with $M$ in each step. Its rate is governed by $\kappa(M^{-1} A)$ in place of $\kappa(A)$. The figure tries five choices of $M$.
 
 - $M = I$ is plain CG.
 - $M = \operatorname{diag}(A)$ is the Jacobi preconditioner. Here the diagonal is $4I$, so the iterates do not change (@pit:itm-jacobi-constant).

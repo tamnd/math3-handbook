@@ -23,7 +23,7 @@ Case $\lambda \ne 1$. Then $u = A^{-1} B^{\mathsf T} v / (\lambda - 1)$, so $v \
 Eigenvectors for distinct eigenvalues are independent, so we have $(n - m) + 2m = n + m$ independent eigenvectors, and $P^{-1} K$ is diagonalizable. Then $q(P^{-1} K) = 0$, because $q$ vanishes at every eigenvalue.
 :::
 
-MINRES needs a symmetric matrix. Factor $P = C C^{\mathsf T}$ with $C = \operatorname{diag}(L_A, L_S)$ from the Cholesky factors of $A$ and $S$, and put $H = C^{-1} K C^{-\mathsf T}$. It is symmetric and similar to $P^{-1} K$, so $q(H) = 0$. Since $q(0) = 1$, the polynomial $q$ is admissible in the residual bound of MINRES. So the residual is zero after 3 steps, by @prop:gmr-finite. In @fig:pcd-saddle-minres the residuals of MINRES on $H$ are 1, 0.6039, 0.4611 and then below $10^{-14}$.
+MINRES needs a symmetric matrix. Factor $P = C C^{\mathsf T}$ with $C = \operatorname{diag}(L_A, L_S)$ from the Cholesky factors of $A$ and $S$, and put $H = C^{-1} K C^{-\mathsf T}$. It is symmetric and similar to $P^{-1} K$, so $q(H) = 0$. Since $q(0) = 1$, the polynomial $q$ is admissible in the residual bound of MINRES. So the residual is zero after 3 steps, by @prop:gmr-finite. @fig:pcd-saddle shows the three eigenvalues. In @fig:pcd-saddle-minres the residuals of MINRES on $H$ are 1, 0.6039, 0.4611 and then below $10^{-14}$.
 
 ::: algorithm alg:pcd-saddle (Block diagonal preconditioner with MINRES)
 1. factor $A = L_A L_A^{\mathsf T}$, form $S = B A^{-1} B^{\mathsf T}$, factor $S = L_S L_S^{\mathsf T}$

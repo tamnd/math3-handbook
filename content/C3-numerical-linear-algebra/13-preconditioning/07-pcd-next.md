@@ -8,7 +8,7 @@ The preconditioners of this chapter all have a $\kappa(M^{-1} A)$ that grows as 
 $$ M^{-1} = \sum_{i} R_i^{\mathsf T} A_i^{-1} R_i , \qquad A_i = R_i A R_i^{\mathsf T} . $$ {#eq:pcd-schwarz}
 The local solves are independent, so they run in parallel. Information moves only one subdomain per step, so the method needs a coarse problem added to the sum. With it, $\kappa(M^{-1} A)$ can be bounded independently of $h$ and of the number of subdomains. C10 Numerical PDE develops the theory.
 
-**Multigrid.** One V-cycle of multigrid is a linear map $r \mapsto z$, and it is symmetric positive definite when its smoothing steps are symmetric. As a preconditioner for CG it gives a $\kappa$ independent of $h$ for the model problem, and so a number of steps independent of $n$. Algebraic multigrid builds the coarse levels from the matrix itself. C10 Numerical PDE treats both.
+**Multigrid.** One V-cycle of multigrid is a linear map $r \mapsto z$, and it is symmetric positive definite when its smoothing steps are symmetric. As a preconditioner for CG it gives a $\kappa$ independent of $h$ for the model problem, so the step count does not grow with $n$. Algebraic multigrid builds the coarse levels from the matrix itself. C10 Numerical PDE treats both.
 
 **Deflation and recycling.** If a few eigenvalues near zero hold CG back, as in @prop:cgm-cluster, one can remove them. Deflation projects the iteration onto the complement of a space $W$ that holds approximate eigenvectors for them. When many systems with nearby matrices are solved one after another, recycling keeps such a space from one solve to the next.
 
