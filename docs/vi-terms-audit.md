@@ -1306,3 +1306,28 @@ A6 Chapter 10 (simple and semisimple modules) chose these words. The registry gi
 | division algebra | đại số chia |
 | roots of unity | căn của đơn vị (as in A5) |
 | mod $n$ | modulo $n$ |
+
+### 5.8 Algebraic topology (G5)
+
+The vi text of the G5 front and back matter chose these words. Where G4 uses a word, G5 uses the G4 word (see 5.4). The G5 chapters will make many of these words concepts, and the registry term is the word below.
+
+| English | Vietnamese |
+|---|---|
+| fundamental group | nhóm cơ bản |
+| covering space, covering map | không gian phủ, ánh xạ phủ |
+| CW complex, cell complex, cell | phức CW, phức tế bào, ô |
+| singular homology, cellular homology, reduced homology | đồng điều kỳ dị, đồng điều tế bào, đồng điều rút gọn |
+| excision | phép cắt bỏ |
+| boundary map, coboundary map | ánh xạ biên, ánh xạ đối biên |
+| cochain, chain homotopy | đối xích, đồng luân xích |
+| cup product, cap product | tích cup, tích cap |
+| fundamental class, intersection form | lớp cơ bản, dạng giao |
+| deformation retraction, contractible | phép co rút biến dạng, co rút được |
+| suspension (of a space), cone | phép treo, nón |
+| fibration | thớ hóa |
+| finite space, beat point | không gian tôpô hữu hạn, điểm đập |
+| universal coefficient theorem | định lý hệ số phổ dụng |
+| invariance of domain | định lý bất biến miền |
+| lens space, connected sum | không gian thấu kính, tổng liên thông |
+| Lefschetz number, Hopf invariant | số Lefschetz, bất biến Hopf |
+| oriented (manifold) | đã định hướng (as in G4) |

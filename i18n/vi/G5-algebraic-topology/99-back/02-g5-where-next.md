@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Giờ bạn có thể tính nhóm cơ bản của một không gian từ một phủ bằng các tập mở hoặc từ các ô của nó, và bạn có thể tìm mọi không gian phủ của một đồ thị. Bạn có thể tính đồng điều của một phức tế bào bằng phức xích tế bào, và đối đồng điều của nó bằng định lý hệ số phổ dụng. Bạn có thể dùng tích cup để phân biệt hai không gian có cùng các nhóm, và dùng đối ngẫu Poincaré để tìm đối đồng điều của một đa tạp đóng định hướng từ một nửa của nó. Bạn có thể đếm các điểm bất động của một ánh xạ bằng số Lefschetz của nó. Các kỹ năng này mở ra nhiều con đường.
+Giờ bạn có thể tính nhóm cơ bản của một không gian từ một phủ bằng các tập mở hoặc từ các ô của nó, và bạn có thể tìm mọi không gian phủ của một đồ thị. Bạn có thể tính đồng điều của một phức tế bào bằng phức xích tế bào, và đối đồng điều của nó bằng định lý hệ số phổ dụng. Bạn có thể dùng tích cup để phân biệt hai không gian có cùng các nhóm, và dùng đối ngẫu Poincaré để tìm đối đồng điều của một đa tạp đóng đã định hướng từ một nửa của nó. Bạn có thể đếm các điểm bất động của một ánh xạ bằng số Lefschetz của nó. Các kỹ năng này mở ra nhiều con đường.
 
 ## G6 Mặt Riemann
 
