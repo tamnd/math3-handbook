@@ -1,0 +1,12 @@
+key: goldwasser1999
+type: article
+authors: [Shafi Goldwasser, Joe Kilian]
+title: Primality testing using elliptic curves
+journal: Journal of the ACM
+volume: 46
+number: 4
+year: 1999
+pages: 450-472
+doi: 10.1145/320211.320213
+open: false
+note: The full version of the 1986 paper. It gives the curve analogue of Pocklington's test and a primality proof that runs in expected polynomial time for all but a vanishing fraction of primes.

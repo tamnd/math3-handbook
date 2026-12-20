@@ -5535,6 +5535,11 @@ symbols:
     meaning: the 2-Selmer group S^(2)(E/Q) of an elliptic curve, the pairs whose 2-covering has points over R and every Q_p
     concept: selmer-group
     volume: T4
+  # T4 Elliptic Curves, Chapter 7
+  - latex: 'L_{.}[., .]'
+    meaning: the subexponential function exp((c + o(1)) (ln x)^alpha (ln ln x)^(1 - alpha))
+    concept: lenstra-ecm
+    volume: T4
   # G5 Algebraic Topology, Chapter 1
   - latex: 'C X'
     meaning: the cone on X

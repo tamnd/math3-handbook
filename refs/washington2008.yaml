@@ -1,0 +1,10 @@
+key: washington2008
+type: book
+authors: [Lawrence C. Washington]
+title: "Elliptic Curves: Number Theory and Cryptography"
+edition: 2
+publisher: Chapman and Hall/CRC
+year: 2008
+doi: 10.1201/9781420071474
+open: false
+note: A text on elliptic curves with an eye on computation. Chapter 5 treats the discrete logarithm and the attacks by pairings and on anomalous curves, Chapter 6 cryptography, and Chapter 7 factoring and primality proofs with curves.

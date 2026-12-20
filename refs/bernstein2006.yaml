@@ -1,0 +1,12 @@
+key: bernstein2006
+type: inproceedings
+authors: [Daniel J. Bernstein]
+title: "Curve25519: new Diffie-Hellman speed records"
+booktitle: Public Key Cryptography, PKC 2006
+series: Lecture Notes in Computer Science 3958
+publisher: Springer
+year: 2006
+pages: 207-228
+doi: 10.1007/11745853_14
+open: true
+note: The curve y^2 = x^3 + 486662x^2 + x over the field of 2^255 - 19 elements, with a ladder on x-coordinates, designed for fast exchange without timing leaks.

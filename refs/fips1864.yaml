@@ -1,0 +1,11 @@
+key: fips1864
+type: report
+authors: [National Institute of Standards and Technology]
+last_names: [NIST]
+title: Digital Signature Standard (DSS)
+series: Federal Information Processing Standards Publication 186-4
+publisher: National Institute of Standards and Technology
+year: 2013
+doi: 10.6028/NIST.FIPS.186-4
+open: true
+note: The standard for DSA, RSA signatures and ECDSA. Appendix D gives the recommended curves, among them P-256 with a = -3 and a group of prime order.

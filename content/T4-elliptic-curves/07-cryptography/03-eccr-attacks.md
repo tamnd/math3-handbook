@@ -59,7 +59,7 @@ Two kinds of curve have faster attacks. A bilinear map, the Weil pairing, sends 
 
 For the multiplicative group of a finite field, the index calculus combines smooth numbers into discrete logarithms in subexponential time. For a general curve over $\mathbb{F}_p$ no such method is known [@miller1986]. So the best attacks on a curve group of prime order $n$ take about $\sqrt{n}$ steps, and a curve of 256 bits gives $2^{128}$ steps.
 
-RSA (@prop:pc-rsa-correct) is broken by factoring $n$, and the number field sieve factors in subexponential time (@sec:eccr-running-times). So an RSA modulus must be much longer than a curve for the same work. @fig:eccr-key-sizes compares the sizes of the NIST table.
+RSA (@prop:pc-rsa-correct) is broken by factoring $n$, and the number field sieve factors in subexponential time. So an RSA modulus must be much longer than a curve for the same work. @fig:eccr-key-sizes compares the sizes of the NIST table.
 
 ::: figure fig:eccr-key-sizes {fig=t4-eccr-key-sizes width=0.9}
 Key sizes in bits for the same security, on a logarithmic scale [@barker2020]. For security levels of 80, 112, 128, 192 and 256 bits, an RSA modulus needs 1024, 2048, 3072, 7680 and 15360 bits, and a curve group needs 160, 224, 256, 384 and 512 bits. The curve sizes are twice the security level, from the $\sqrt{n}$ steps of rho.

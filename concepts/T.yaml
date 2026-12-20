@@ -1203,3 +1203,54 @@
     en: [zeta functions of curves, zeta function of a curve over a finite field]
   home: T4/06-curves-finite-fields/06-ecff-zeta
   prerequisites: [trace-of-frobenius, formal-power-series, riemann-zeta-function]
+# T4 Elliptic Curves, Chapter 7
+- id: elliptic-discrete-logarithm
+  term:
+    en: elliptic curve discrete logarithm problem
+    vi: bài toán logarit rời rạc trên đường cong eliptic
+  forms:
+    en: [elliptic curve discrete logarithm, ECDLP]
+    vi: [logarit rời rạc trên đường cong eliptic]
+  home: T4/07-cryptography/01-eccr-dlp
+  prerequisites: [discrete-logarithm, group-law-elliptic]
+- id: elliptic-diffie-hellman
+  term:
+    en: elliptic curve Diffie-Hellman
+    vi: trao đổi khóa Diffie-Hellman trên đường cong eliptic
+  forms:
+    en: [ECDH, elliptic curve Diffie-Hellman exchange]
+  home: T4/07-cryptography/01-eccr-dlp
+  prerequisites: [diffie-hellman, elliptic-discrete-logarithm]
+- id: montgomery-ladder
+  term:
+    en: Montgomery ladder
+    vi: thang Montgomery
+  forms:
+    en: [Montgomery's ladder]
+  home: T4/07-cryptography/02-eccr-scalar
+  prerequisites: [modular-exponentiation, group-law-elliptic]
+- id: lenstra-ecm
+  term:
+    en: elliptic curve method
+    vi: phương pháp đường cong eliptic
+  forms:
+    en: [Lenstra's elliptic curve method, elliptic curve factoring method]
+    vi: [phương pháp đường cong eliptic của Lenstra]
+  home: T4/07-cryptography/04-eccr-ecm
+  prerequisites: [pollard-p-minus-one, smooth-number, group-law-elliptic, hasse-bound]
+- id: ecpp
+  term:
+    en: elliptic curve primality proving
+    vi: chứng minh tính nguyên tố bằng đường cong eliptic
+  forms:
+    en: [ECPP, elliptic curve primality proof]
+  home: T4/07-cryptography/05-eccr-ecpp
+  prerequisites: [group-law-elliptic, lucas-primality-test, hasse-bound]
+- id: ecdsa
+  term:
+    en: elliptic curve digital signature algorithm
+    vi: thuật toán chữ ký số trên đường cong eliptic
+  forms:
+    en: [ECDSA]
+  home: T4/07-cryptography/06-eccr-ecdsa
+  prerequisites: [elliptic-discrete-logarithm, hash-function]
