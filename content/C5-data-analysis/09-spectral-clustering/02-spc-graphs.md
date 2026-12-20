@@ -49,7 +49,7 @@ for i := range nb {
 
 ## Three graphs on the same points
 
-@fig:spc-graphs draws the three graphs on 60 simulated points. The points lie near two interleaved half circles, the moons: 30 points at $(\cos t, \sin t)$ and 30 at $(1 - \cos t, 0.5 - \sin t)$, with $t$ uniform on $[0, \pi]$. Each coordinate then gets normal noise of standard deviation 0.08. The seed is 20261901.
+@fig:spc-graphs draws the three graphs on 60 simulated points. The points lie near two interleaved half circles, the moons: 30 points at $(\cos t, \sin t)$ and 30 at $(1 - \cos t, 0.5 - \sin t)$, with $t$ uniform on $[0, \pi)$. Each coordinate then gets normal noise of standard deviation 0.08. The seed is 20261901.
 
 ::: figure fig:spc-graphs {fig=c5-spc-graphs width=0.95}
 Three similarity graphs on the same 60 simulated points, 30 on each moon (seed 20261901). Left: the $\varepsilon$-neighbourhood graph with $\varepsilon = 0.3$ has 134 edges and 4 connected components. Middle: the 5-nearest-neighbour graph has 175 edges, and its 2 components are the two moons. Right: the Gaussian graph with $\sigma = 0.1$, with the 137 edges of weight above 0.01 drawn darker for larger weights. Its largest degree is 4.2270.

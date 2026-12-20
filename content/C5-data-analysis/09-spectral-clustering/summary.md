@@ -3,12 +3,12 @@ title: Summary
 ---
 
 - A similarity graph is a symmetric matrix $W \ge 0$ with zero diagonal. The $\varepsilon$-neighbourhood, $k$-nearest-neighbour and Gaussian graphs build it from data (@def:spc-similarity-graph, @alg:spc-graph). The graph decides what the later steps can see.
-- The Laplacian $L = D - W$, the normalized Laplacian $L_{\mathrm{sym}}$ and the random walk Laplacian $L_{\mathrm{rw}}$ have the same quadratic form up to scaling, and the same eigenvalues for the last two (@def:spc-normalized-laplacian, @prop:spc-quadratic-forms, @thm:spc-laplacians). The multiplicity of 0 is the number of components.
+- The Laplacian $L = D - W$, the normalized Laplacian $L_{\mathrm{sym}}$ and the random walk Laplacian $L_{\mathrm{rw}}$ have the same quadratic form up to the change of variable $g = D^{-1/2} f$, and the same eigenvalues for the last two (@def:spc-normalized-laplacian, @prop:spc-quadratic-forms, @thm:spc-laplacians). The multiplicity of 0 is the number of components.
 - The eigenvalues of $L_{\mathrm{sym}}$ lie in $[0, 2]$, and those of $L$ in $[0, 2 d_{\max}]$ (@prop:spc-spectrum-range).
 - The ratio cut and the normalized cut penalize unbalanced splits (@def:spc-ratio-cut, @def:spc-normalized-cut). Their relaxations are solved by the second eigenvector of $L$ and of $L_{\mathrm{rw}}$ (@thm:spc-ratio-cut-relaxation, @thm:spc-ncut-relaxation).
 - Spectral clustering maps each vertex to a row of $k$ eigenvectors of $L_{\mathrm{sym}}$, scaled to length 1, and runs k-means there (@def:spc-embedding, @alg:spc-njw). It finds the components of a graph exactly (@thm:spc-ideal).
 - Near the ideal case the eigenvectors move by at most $\lVert E \rVert / \delta$ in the sine of the canonical angles, by Davis and Kahan (@thm:spc-perturbation).
-- The conductance satisfies $\lambda_2 / 2 \le \varphi(G) \le \sqrt{2 \lambda_2}$, and the sweep cut of the second eigenvector attains the upper bound (@def:spc-conductance, @thm:spc-cheeger, @alg:spc-sweep).
+- The conductance satisfies $\lambda_2 / 2 \le \varphi(G) \le \sqrt{2 \lambda_2}$, and the sweep cut of the second eigenvector finds a set with conductance at most $\sqrt{2 \lambda_2}$ (@def:spc-conductance, @thm:spc-cheeger, @alg:spc-sweep).
 - The Lanczos method gives the few eigenvectors of a large sparse graph at the cost of a few hundred products with $L_{\mathrm{sym}}$.
 
 ## Symbols

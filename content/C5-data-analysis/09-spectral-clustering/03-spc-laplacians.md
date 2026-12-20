@@ -9,7 +9,7 @@ Let $W$ be a similarity graph with all degrees positive. Its Laplacian is $L = D
 $$ L_{\mathrm{sym}} = D^{-1/2} L D^{-1/2} = I - D^{-1/2} W D^{-1/2}, \qquad L_{\mathrm{rw}} = D^{-1} L = I - D^{-1} W . $$
 :::
 
-$L$ and $L_{\mathrm{sym}}$ are symmetric. $L_{\mathrm{rw}}$ is not, in general. The matrix $P = D^{-1} W$ has nonnegative entries and rows that sum to 1, so it is a stochastic matrix (@def:stochastic-matrix). It moves a random walker from $i$ to $j$ with probability $w_{ij} / d_i$, and $L_{\mathrm{rw}} = I - P$. When all degrees equal $d$, as on a $d$-regular graph, $L_{\mathrm{sym}} = L_{\mathrm{rw}} = L / d$.
+$L$ and $L_{\mathrm{sym}}$ are symmetric. $L_{\mathrm{rw}}$ is not, in general. The matrix $P = D^{-1} W$ has nonnegative entries, and its rows sum to 1, so its transpose $P^{\mathsf T}$ is stochastic in the sense of @def:stochastic-matrix. It moves a random walker from $i$ to $j$ with probability $w_{ij} / d_i$, and $L_{\mathrm{rw}} = I - P$. When all degrees equal $d$, as on a $d$-regular graph, $L_{\mathrm{sym}} = L_{\mathrm{rw}} = L / d$.
 
 ::: proposition prop:spc-quadratic-forms (Quadratic forms)
 For each $f \in \mathbb{R}^n$,
@@ -42,7 +42,7 @@ For part 2, multiply $L_{\mathrm{rw}} u = \lambda u$ by the invertible matrix $D
 
 For part 3, row $i$ of $L \mathbf{1}$ is $d_i - \sum_j w_{ij} = 0$. Then $L_{\mathrm{rw}} \mathbf{1} = D^{-1} L \mathbf{1} = 0$, and part 2 with $u = \mathbf{1}$ gives the third claim.
 
-For part 4, let $L f = 0$. Then $0 = f^{\mathsf T} L f = \frac12 \sum_{i, j} w_{ij} (f_i - f_j)^2$, so $f_i = f_j$ whenever $w_{ij} > 0$. Along a path the value stays the same, so $f$ is constant on each component, and $f$ is a combination of the $\mathbf{1}_{A_j}$. Conversely each $\mathbf{1}_{A_j}$ has $(f_i - f_j)^2 = 0$ on every edge, and a positive semidefinite matrix with $f^{\mathsf T} L f = 0$ has $L f = 0$. The $k$ indicator vectors have disjoint supports, so they are independent. Since $L$ is symmetric, the multiplicity of 0 is the dimension $k$ of its null space. Part 2 carries this null space to $L_{\mathrm{rw}}$ with the same vectors, and to $L_{\mathrm{sym}}$ through $D^{1/2}$. The matrix $L_{\mathrm{rw}}$ is similar to the symmetric $L_{\mathrm{sym}}$, so it is diagonalizable, and its multiplicity of 0 is also $k$.
+For part 4, let $L f = 0$. Then $0 = f^{\mathsf T} L f = \frac12 \sum_{i, j} w_{ij} (f_i - f_j)^2$, so $f_i = f_j$ whenever $w_{ij} > 0$. Along a path the value stays the same, so $f$ is constant on each component, and $f$ is a combination of the $\mathbf{1}_{A_m}$. Conversely each $\mathbf{1}_{A_m}$ has $(f_i - f_j)^2 = 0$ on every edge, and a positive semidefinite matrix with $f^{\mathsf T} L f = 0$ has $L f = 0$. The $k$ indicator vectors have disjoint supports, so they are independent. Since $L$ is symmetric, the multiplicity of 0 is the dimension $k$ of its null space. Part 2 carries this null space to $L_{\mathrm{rw}}$ with the same vectors, and to $L_{\mathrm{sym}}$ through $D^{1/2}$. The matrix $L_{\mathrm{rw}}$ is similar to the symmetric $L_{\mathrm{sym}}$, so it is diagonalizable, and its multiplicity of 0 is also $k$.
 :::
 
 Part 4 is @thm:laplacian-components with weights. It is the fact behind the whole chapter: the null space knows the groups when no edge joins them.

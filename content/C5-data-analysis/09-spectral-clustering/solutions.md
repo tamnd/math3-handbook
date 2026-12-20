@@ -87,13 +87,13 @@ Now $h_j^{\mathsf T} D h_j = \operatorname{vol} A_j / \operatorname{vol} A_j = 1
 :::
 
 ::: solution exr:spc-perturbation-rows
-1. $\lVert \hat U - Z Q \rVert_F^2 = \operatorname{tr}(\hat U^{\mathsf T} \hat U) + \operatorname{tr}(Q^{\mathsf T} Z^{\mathsf T} Z Q) - 2 \operatorname{tr}(Q^{\mathsf T} Z^{\mathsf T} \hat U) = 2k - 2 \operatorname{tr}(B A^{\mathsf T} A \cos \Theta \, B^{\mathsf T}) = 2k - 2 \sum_i \cos \theta_i$. For $c \in [0, 1]$, $1 - c \le 1 - c^2$.
+1. $\lVert \hat U - Z Q \rVert_F^2 = \operatorname{tr}(\hat U^{\mathsf T} \hat U) + \operatorname{tr}(Q^{\mathsf T} Z^{\mathsf T} Z Q) - 2 \operatorname{tr}(Q^{\mathsf T} Z^{\mathsf T} \hat U) = 2k - 2 \operatorname{tr}(R P^{\mathsf T} P \cos \Theta \, R^{\mathsf T}) = 2k - 2 \sum_i \cos \theta_i$. For $c \in [0, 1]$, $1 - c \le 1 - c^2$.
 2. With $\theta_{\max}$ the largest angle, $\sum_i \sin^2 \theta_i \le k \sin^2 \theta_{\max} = k \lVert \sin \Theta \rVert^2 \le k \lVert E \rVert^2 / \delta^2$ by @thm:spc-perturbation.
 3. If $N$ rows lie at distance $r$ or more, then $N r^2 \le \lVert \hat U - Z Q \rVert_F^2 \le 2k \lVert E \rVert^2 / \delta^2$.
 :::
 
 ::: solution exr:spc-cheeger-tight
-1. The vertices of $Q_d$ are the vectors $x \in \{0, 1\}^d$. For $s \subseteq \{1, \dots, d\}$ let $\chi_s(x) = (-1)^{\sum_{b \in s} x_b}$. Changing coordinate $b$ changes the sign of $\chi_s$ when $b \in s$, so $L \chi_s = 2 \lvert s \rvert \chi_s$. The graph is $d$-regular, so $L_{\mathrm{sym}} = L / d$ and $\lambda_2 = 2/d$. The set $\{x_1 = 0\}$ has $2^{d - 1}$ vertices, volume $d \, 2^{d - 1}$ and cut $2^{d - 1}$, so its conductance is $1/d = \lambda_2 / 2$.
+1. The vertices of $Q_d$ are the vectors $x \in \{0, 1\}^d$. For $s \subseteq \{1, \dots, d\}$ let $\chi_s(x) = (-1)^{\sum_{b \in s} x_b}$. Changing coordinate $b$ changes the sign of $\chi_s$ when $b \in s$, so $L \chi_s = 2 \lvert s \rvert \chi_s$. The graph is $d$-regular, so $L_{\mathrm{sym}} = L / d$ and $\lambda_2 = 2/d$. The set $\{x_1 = 0\}$ has $2^{d - 1}$ vertices, volume $d \, 2^{d - 1}$ and cut $2^{d - 1}$, so its conductance is $1/d = \lambda_2 / 2$. So $\varphi(Q_d) \le 1/d$, and the left side of @thm:spc-cheeger gives $\varphi(Q_d) \ge \lambda_2 / 2 = 1/d$.
 2. The vectors $\cos(2 \pi j v / n)$ and $\sin(2 \pi j v / n)$ are eigenvectors of $L$ for $2 - 2 \cos(2 \pi j / n)$, and $L_{\mathrm{sym}} = L / 2$, so $\lambda_2 = 1 - \cos(2\pi/n)$. A set that is a union of $r \ge 1$ arcs has cut $2r \ge 2$, and the smaller side has volume at most $n$, so $\varphi \ge 2/n$, with equality for an arc of $n/2$ vertices. Since $\sqrt{2 \lambda_2} = 2 \sin(\pi/n)$, the ratio is $(2/n) / (2 \sin(\pi / n)) \to 1/\pi$.
 :::
 

@@ -565,8 +565,14 @@ func TestBlobs(t *testing.T) {
 				check(t, fmt.Sprint("sigma ", s, " eigenvalue"), math.Abs(ev[i]), w[i])
 			}
 		}
-		if ev[3]-ev[2] < ev[2]-ev[1] || ev[3]-ev[2] < ev[4]-ev[3] {
-			t.Errorf("sigma %v: the largest jump is not after lambda_3", s)
+		top := 0
+		for i := 1; i+1 < len(ev); i++ {
+			if ev[i+1]-ev[i] > ev[top+1]-ev[top] {
+				top = i
+			}
+		}
+		if top != 2 {
+			t.Errorf("sigma %v: the largest jump is after lambda_%d, not lambda_3", s, top+1)
 		}
 	}
 	lab, _ := NJW(cluster.NewRng(3), Gaussian(X, 0.7), nil, 3, 20)
@@ -601,8 +607,9 @@ func TestPerturbation(t *testing.T) {
 	g := Gaussian(X, 0.7)
 	inside, between := Split(g, G)
 	checkInt(t, "components inside", inside.Components(), 3)
-	check(t, "d_out", maxOf(between.Degrees()), "4.3203")
-	check(t, "2 d_out", 2*maxOf(between.Degrees()), "8.6406")
+	dOut := maxOf(between.Degrees())
+	check(t, "d_out", dOut, "4.3203")
+	check(t, "2 d_out", 2*dOut, "8.6406")
 	var ts []float64
 	for i := 0; i <= 20; i++ {
 		ts = append(ts, float64(i)/20)
@@ -615,7 +622,7 @@ func TestPerturbation(t *testing.T) {
 			t.Errorf("t = %v: the bound fails", p.T)
 		}
 		lo, hi = min(lo, p.Bound/p.Sin), max(hi, p.Bound/p.Sin)
-		if p.NormE > 2*p.T*4.3204 {
+		if p.NormE > 2*p.T*dOut {
 			t.Errorf("t = %v: ||E|| > 2 d_out", p.T)
 		}
 	}

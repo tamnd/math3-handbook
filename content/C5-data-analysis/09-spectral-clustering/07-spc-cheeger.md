@@ -64,7 +64,7 @@ Call this vector $y$. Its support has volume at most $\operatorname{vol} V / 2$,
 
 Both sides of the inequality are tight up to constants. For the hypercube $Q_d$ the left side is attained: $\lambda_2 = 2/d$ and $\varphi = 1/d$. For the cycle $C_n$ with $n$ even, $\lambda_2 = 1 - \cos(2\pi/n)$ is about $2 \pi^2 / n^2$, while $\varphi = 2/n$ is about $\sqrt{2 \lambda_2} / \pi$. So the square root cannot be removed (@exr:spc-cheeger-tight).
 
-For a $k$-regular graph without weights, $L_{\mathrm{sym}} = L / k$ and $\operatorname{vol} S = k \lvert S \rvert$. So $\lambda_2(L_{\mathrm{sym}}) = \mu_2 / k$ and $\varphi(G) = h(G) / k$, with the algebraic connectivity $\mu_2$ and the edge expansion $h(G)$ of D3. The theorem becomes $\mu_2 / 2 \le h(G) \le \sqrt{2 k \mu_2}$, which is @thm:gmx-cheeger.
+For a $k$-regular graph without weights, $L_{\mathrm{sym}} = L / k$ and $\operatorname{vol} S = k \lvert S \rvert$. So $\lambda_2(L_{\mathrm{sym}}) = \mu_2 / k$ and $\varphi(G) = h(G) / k$, with the algebraic connectivity $\mu_2$ and the edge expansion $h(G)$ of D3. The theorem becomes $\mu_2 / 2 \le h(G) \le \sqrt{2 k \mu_2}$, which is the $k$-regular case of @thm:gmx-cheeger. Its first half holds for every graph.
 
 ## The sweep
 
@@ -103,7 +103,7 @@ for j, v := range order[:g.N-1] {
 }
 ```
 
-@fig:spc-cheeger runs the sweep on the karate club and on 100 random graphs. On the club the best sweep set has 18 members and conductance $10/76 = 0.1316$. The bounds of the theorem are $\lambda_2 / 2 = 0.0661$ and $\sqrt{2 \lambda_2} = 0.5143$. The sweep set beats the split by the sign, with conductance $0.1515$, and the split that the members chose, with $0.1467$. On the graph of @fig:spc-cuts the sweep finds the two groups, with conductance $1/11 = \varphi(G)$.
+@fig:spc-cheeger runs the sweep on the karate club and on 100 random graphs. On the club the best sweep set has 18 members, the 17 members of the officer's club and member 9, and conductance $10/76 = 0.1316$. The bounds of the theorem are $\lambda_2 / 2 = 0.0661$ and $\sqrt{2 \lambda_2} = 0.5143$. The sweep set beats the split by the sign, with conductance $0.1515$, and the split that the members chose, with $0.1467$. On the graph of @fig:spc-cuts the sweep finds the two groups, with conductance $1/11 = \varphi(G)$.
 
 ::: figure fig:spc-cheeger {fig=c5-spc-cheeger width=0.95}
 Left: the conductance of the sets $\{v_1, \dots, v_j\}$ of the sweep on the karate club, with the least value $0.1316$ at the set of 18 members, and the Cheeger bounds $0.0661$ and $0.5143$ as dashed lines. Right: 100 simulated connected graphs on 10 vertices, each pair joined with probability 0.4 by an edge of weight uniform on $[0.1, 1]$ (seed 20261909). The conductance $\varphi(G)$ (filled) and that of the best sweep set (hollow) against $\lambda_2$, between the curves $\lambda / 2$ and $\sqrt{2 \lambda}$. The sweep finds $\varphi(G)$ in 62 graphs and is at most $1.5055$ times $\varphi(G)$ in all of them.

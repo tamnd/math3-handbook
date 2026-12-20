@@ -7,7 +7,7 @@ Let $P_4$ be the path with the vertices 1, 2, 3, 4 and the edges $\{1, 2\}$, $\{
 :::
 
 ::: exercise exr:spc-conductance-hand {level=1}
-For the graph of @fig:spc-cuts, find the conductance of the leaf $\{10\}$, of the right group $\{5, \dots, 9\}$ and of the set $\{0, 1, 2, 3, 4\}$. Given $\lambda_2(L_{\mathrm{sym}}) = 0.1390$, check that each value lies above $\lambda_2 / 2$.
+For the graph of @fig:spc-cuts, vertices 0 to 4 form the left $K_5$, vertices 5 to 9 the right one, and vertex 10 is the leaf. Find the conductance of the leaf $\{10\}$, of the right group $\{5, \dots, 9\}$ and of the set $\{0, 1, 2, 3, 4\}$. Given $\lambda_2(L_{\mathrm{sym}}) = 0.1390$, check that each value lies above $\lambda_2 / 2$.
 :::
 
 ::: exercise exr:spc-star {level=1}
@@ -43,15 +43,15 @@ Repeat @exr:spc-kway-ratio for the normalized cut, with $h_{ij} = 1 / \sqrt{\ope
 :::
 
 ::: exercise exr:spc-perturbation-rows {level=3}
-Let $Z$ and $\hat U$ be $n \times k$ matrices with orthonormal columns, and let $Z^{\mathsf T} \hat U = A \cos \Theta \, B^{\mathsf T}$ be an SVD, as in @def:ept-canonical-angles.
+Let $Z$ and $\hat U$ be $n \times k$ matrices with orthonormal columns, and let $Z^{\mathsf T} \hat U = P \cos \Theta \, R^{\mathsf T}$ be an SVD, as in @def:ept-canonical-angles.
 
-1. With $Q = A B^{\mathsf T}$, show that $\lVert \hat U - Z Q \rVert_F^2 = 2 \sum_i (1 - \cos \theta_i) \le 2 \sum_i \sin^2 \theta_i$.
+1. With $Q = P R^{\mathsf T}$, show that $\lVert \hat U - Z Q \rVert_F^2 = 2 \sum_i (1 - \cos \theta_i) \le 2 \sum_i \sin^2 \theta_i$.
 2. Deduce, in the setting of @thm:spc-perturbation, that $\lVert \hat U - Z Q \rVert_F \le \sqrt{2k} \, \lVert E \rVert / \delta$.
 3. Show that at most $2 k \lVert E \rVert^2 / (\delta^2 r^2)$ rows of $\hat U$ lie at distance $r$ or more from the matching rows of $Z Q$.
 :::
 
 ::: exercise exr:spc-cheeger-tight {level=3}
-1. Show that the hypercube $Q_d$ has $\lambda_2(L_{\mathrm{sym}}) = 2/d$, and that a set of half the vertices with a fixed first coordinate has conductance $1/d$. So the left side of @thm:spc-cheeger is attained, given $\varphi(Q_d) = 1/d$.
+1. Show that the hypercube $Q_d$ has $\lambda_2(L_{\mathrm{sym}}) = 2/d$, and that a set of half the vertices with a fixed first coordinate has conductance $1/d$. Deduce from @thm:spc-cheeger that $\varphi(Q_d) = 1/d$, so that the left side of the theorem is attained.
 2. Show that the cycle $C_n$ with $n$ even has $\lambda_2(L_{\mathrm{sym}}) = 1 - \cos(2 \pi / n)$ and $\varphi(C_n) = 2 / n$. Show that $\varphi(C_n) / \sqrt{2 \lambda_2} \to 1 / \pi$ as $n \to \infty$.
 :::
 
@@ -73,7 +73,7 @@ For the karate club, compute the Fiedler vector of $L_{\mathrm{sym}}$ by the Lan
 Take the 200 simulated moon points of @sec:spc-algorithm (seed 20261901). Run @alg:spc-njw on the $k$-nearest-neighbour graph for $k = 3, \dots, 15$, on the mutual graph for the same $k$, and on the Gaussian graph for $\sigma = 0.05, 0.1, \dots, 0.4$. Plot the adjusted Rand index against the parameter, and explain the shape with the number of components of each graph.
 :::
 
-::: exercise exr:spc-digits-variants {level=3 compute=true}
+::: exercise exr:spc-digits-variants {level=2 compute=true}
 On the digits graph of @sec:spc-graphs, compare @alg:spc-njw with two variants: the rows of $D^{-1/2} U$ without scaling (Shi and Malik), and the eigenvectors of $L$. Then vary the number of neighbours from 5 to 20. Report the adjusted Rand index of each, and the clusters that hold the ones.
 :::
 

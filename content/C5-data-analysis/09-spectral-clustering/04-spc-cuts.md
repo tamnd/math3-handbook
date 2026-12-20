@@ -24,7 +24,7 @@ For two groups both are the cut times a penalty: $\operatorname{RatioCut}(A, \ba
 Two complete graphs on five vertices, joined by two edges, with a leaf on the left one. Left: the least cut, of weight 1, cuts off the leaf, with ratio cut 1.1 and normalized cut $46/45 = 1.0222$. Right: the two groups, with a cut of weight 2, ratio cut $11/15 = 0.7333$ and normalized cut $23/132 = 0.1742$. Both balanced cuts prefer the right split.
 :::
 
-To find the least ratio cut or the least normalized cut is NP-hard, even on grid graphs [@shimalik2000]. We relax the problem instead: we write the cut as a quadratic form in a vector that takes two values, and then we let the vector take any values.
+To find the least normalized cut is NP-hard, even on grid graphs [@shimalik2000], and the least ratio cut is NP-hard too [@vonluxburg2007]. We relax the problem instead: we write the cut as a quadratic form in a vector that takes two values, and then we let the vector take any values.
 
 ## The relaxations for two groups
 
@@ -52,19 +52,20 @@ The proof of @thm:spc-ratio-cut-relaxation applies with $a = \operatorname{vol} 
 
 The two theorems turn a discrete problem into a quotient of quadratic forms. The least ratio cut is the least of $f^{\mathsf T} L f / f^{\mathsf T} f$ over the vectors $f \perp \mathbf{1}$ of the special two-value form. Drop the form, and the least value over all $f \perp \mathbf{1}$ is $\lambda_2(L)$, attained at a Fiedler vector. In the same way the least normalized cut relaxes to @eq:spc-lambda2, whose solution is an eigenvector $u$ of $L_{\mathrm{rw}}$, that is, a solution of $L u = \lambda D u$. This is the method of Shi and Malik [@shimalik2000].
 
+The bound $\mu_2 \le 2 h(G)$ of D3 (@thm:gmx-cheeger) is the same relaxation. For a graph without weights and a set $X$ with $s = \lvert X \rvert \le n/2$, $\operatorname{RatioCut}(X, \bar X) = w(X, \bar X) (1/s + 1/(n - s)) \le 2 w(X, \bar X) / s$, so @thm:spc-ratio-cut-relaxation gives $\mu_2 = \lambda_2(L) \le 2 h(G)$.
+
 The relaxed vector does not take two values, and we must round it to a split. The sign of the entries is the simplest rounding, and @sec:spc-cheeger gives one with a guarantee. The relaxation can be poor: the bounds hold, but the best split can be far above $\lambda_2$.
 
 ## The karate club again
 
-The table compares three splits of the club. The first is the sign of the Fiedler vector of $L$ in @sec:spc-opening, and the third is the split that the members chose. The second is the set of 18 members that @alg:spc-sweep finds from the eigenvector of $L_{\mathrm{sym}}$. It holds the 17 members of the officer's club and member 9. The sizes and the volumes list the side of member 1 first.
+The table compares two splits of the club: the sign of the Fiedler vector of $L$ in @sec:spc-opening, and the split that the members chose. The sizes and the volumes list the side of member 1 first.
 
 | split | cut | sizes | volumes | RatioCut | Ncut |
 | --- | --- | --- | --- | --- | --- |
 | sign of the Fiedler vector | 10 | 15, 19 | 66, 90 | 1.1930 | 0.2626 |
-| sweep set | 10 | 16, 18 | 76, 80 | 1.1806 | 0.2566 |
 | the clubs | 11 | 17, 17 | 81, 75 | 1.2941 | 0.2825 |
 
-The bounds of the theorems are $\lambda_2(L) = 0.4685$ and $\lambda_2(L_{\mathrm{sym}}) = 0.1323$, well below all three. The members did not choose the least cut: their split cuts one more tie than the two spectral splits. The spectral splits err on members 3 and 9, which have many ties to both groups.
+The bounds of the theorems are $\lambda_2(L) = 0.4685$ and $\lambda_2(L_{\mathrm{sym}}) = 0.1323$, well below both. The members did not choose the least cut: their split cuts one more tie than the sign split. The sign split errs on members 3 and 9, and the sweep set of @sec:spc-cheeger on member 9 only; both have many ties to both groups.
 
 ## More than two groups
 
