@@ -1,0 +1,12 @@
+key: lumsdaine2010
+type: article
+authors: [Peter LeFanu Lumsdaine]
+title: Weak omega-categories from intensional type theory
+venue: Logical Methods in Computer Science
+volume: 6
+number: 3
+year: 2010
+doi: 10.2168/LMCS-6(3:24)2010
+url: https://arxiv.org/abs/0812.0409
+open: true
+note: Shows that the terms of each type of intensional Martin-Löf type theory, with the identity types at each level, form a weak ω-category in the sense of Batanin and Leinster, in fact a weak ω-groupoid.

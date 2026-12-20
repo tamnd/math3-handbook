@@ -4785,6 +4785,59 @@ symbols:
     meaning: one δ-step, which unfolds a definition of the global environment
     concept: typing-environment
     volume: F7
+  # F7 Type Theory, Chapter 11
+  - latex: '\mathrm{Id}_A(a, b)'
+    meaning: the identity type of the terms a and b of A
+    concept: identity-type
+    volume: F7
+  - latex: '\mathrm{refl}_a'
+    meaning: the reflexivity path of a
+    concept: identity-type
+    volume: F7
+  - latex: '\mathrm{J}'
+    meaning: the eliminator of the identity type, path induction
+    concept: path-induction
+    volume: F7
+  - latex: '\mathrm{sym}(p)'
+    meaning: the inverse of the path p
+    concept: path-induction
+    volume: F7
+  - latex: '\mathrm{trans}(p, q)'
+    meaning: the composite of the paths p and q
+    concept: path-induction
+    volume: F7
+  - latex: '\mathrm{ap}_f'
+    meaning: the action of the function f on paths
+    concept: path-induction
+    volume: F7
+  - latex: '\mathrm{transport}^P(p, u)'
+    meaning: the transport of u along the path p in the family P
+    concept: transport-along-path
+    volume: F7
+  - latex: '\mathrm{isContr}(A)'
+    meaning: the type of proofs that A is contractible
+    concept: contractible-type
+    volume: F7
+  - latex: '\mathrm{isProp}(A)'
+    meaning: the type of proofs that A is a proposition
+    concept: contractible-type
+    volume: F7
+  - latex: '\mathrm{isSet}(A)'
+    meaning: the type of proofs that A is a set
+    concept: contractible-type
+    volume: F7
+  - latex: '\mathrm{biinv}(f)'
+    meaning: the type of left and right inverses of f with their paths
+    concept: bi-invertible-map
+    volume: F7
+  - latex: '\mathrm{idtoeqv}'
+    meaning: the map from paths between types to equivalences
+    concept: univalence-axiom
+    volume: F7
+  - latex: '\mathrm{ua}'
+    meaning: the inverse of idtoeqv given by univalence
+    concept: univalence-axiom
+    volume: F7
   # F7 Type Theory, Chapter 8
   - latex: '\underline{k}'
     meaning: the numeral of k in System T, S applied k times to 0
@@ -5093,6 +5146,9 @@ symbols:
     meaning: two categories C and D are equivalent, as C ≃ D
     concept: equivalence-of-categories
     volume: F6
+    local:
+      - scope: F7
+        meaning: the type of equivalences from A to B
   - latex: '\mathsf{FinVect}_{.}'
     meaning: the category of the vector spaces of finite dimension over a field K and linear maps, as FinVect_K
     concept: equivalence-of-categories

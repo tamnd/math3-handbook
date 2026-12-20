@@ -1,0 +1,14 @@
+key: awodey2009
+type: article
+authors: [Steve Awodey, Michael A. Warren]
+last_names: [Awodey, Warren]
+title: Homotopy theoretic models of identity types
+venue: Mathematical Proceedings of the Cambridge Philosophical Society
+volume: 146
+number: 1
+pages: 45-55
+year: 2009
+doi: 10.1017/S0305004108001783
+url: https://arxiv.org/abs/0709.0248
+open: true
+note: Interprets identity types in a model category with a weak factorization system, with the identity type of A read as the path object of A. The type theory of Martin-Löf so has models in spaces and in simplicial sets.

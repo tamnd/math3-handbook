@@ -1,0 +1,6 @@
+# The labels of figs/F7/f7-idty-groupoid.py in Vietnamese.
+'$\mathrm{trans}(p, q)$': '$\mathrm{trans}(p, q)$'
+'$\mathrm{sym}(p)$': '$\mathrm{sym}(p)$'
+'$\mathrm{trans}(p, \mathrm{sym}(p)) = \mathrm{ref\mkern1mu l}_w$': '$\mathrm{trans}(p, \mathrm{sym}(p)) = \mathrm{ref\mkern1mu l}_w$'
+'$\mathrm{trans}(\mathrm{trans}(p, q), r)$': '$\mathrm{trans}(\mathrm{trans}(p, q), r)$'
+'$= \mathrm{trans}(p, \mathrm{trans}(q, r))$': '$= \mathrm{trans}(p, \mathrm{trans}(q, r))$'

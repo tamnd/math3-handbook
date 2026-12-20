@@ -5120,6 +5120,78 @@
     en: [guard conditions]
   home: F7/09-inductive-constructions/04-cic-recursion
   prerequisites: [structural-recursion, recursor]
+- id: identity-type
+  term:
+    en: identity type
+    vi: kiểu đồng nhất
+  forms:
+    en: [identity types]
+    vi: [các kiểu đồng nhất]
+  home: F7/11-identity-types/02-idty-rules
+  prerequisites: [inductive-family, definitional-equality]
+- id: path-induction
+  term:
+    en: path induction
+    vi: quy nạp đường
+  home: F7/11-identity-types/02-idty-rules
+  prerequisites: [identity-type, eliminator]
+- id: transport-along-path
+  term:
+    en: transport along a path
+    vi: vận chuyển dọc một đường
+  home: F7/11-identity-types/03-idty-groupoid
+  prerequisites: [identity-type, path-induction]
+- id: uniqueness-of-identity-proofs
+  term:
+    en: uniqueness of identity proofs
+    vi: tính duy nhất của chứng minh đồng nhất
+  forms:
+    en: [UIP]
+  home: F7/11-identity-types/04-idty-uip
+  prerequisites: [identity-type, proof-irrelevance]
+- id: axiom-k
+  term:
+    en: axiom K
+    vi: tiên đề K
+  home: F7/11-identity-types/04-idty-uip
+  prerequisites: [identity-type, path-induction]
+- id: groupoid-model
+  term:
+    en: groupoid model
+    vi: mô hình grupoit
+  home: F7/11-identity-types/04-idty-uip
+  prerequisites: [identity-type, uniqueness-of-identity-proofs]
+- id: contractible-type
+  term:
+    en: contractible type
+    vi: kiểu co rút được
+  forms:
+    en: [contractible types]
+    vi: [các kiểu co rút được]
+  home: F7/11-identity-types/06-idty-homotopy
+  prerequisites: [identity-type, sigma-type]
+- id: bi-invertible-map
+  term:
+    en: bi-invertible map
+    vi: ánh xạ khả nghịch hai phía
+  forms:
+    en: [bi-invertible maps, bi-invertible]
+  home: F7/11-identity-types/06-idty-homotopy
+  prerequisites: [identity-type, function-extensionality]
+- id: univalence-axiom
+  term:
+    en: univalence axiom
+    vi: tiên đề đơn trị
+  forms:
+    en: [univalence]
+  home: F7/11-identity-types/06-idty-homotopy
+  prerequisites: [bi-invertible-map, identity-type]
+- id: homotopy-type-theory
+  term:
+    en: homotopy type theory
+    vi: lý thuyết kiểu đồng luân
+  home: F7/11-identity-types/06-idty-homotopy
+  prerequisites: [identity-type, univalence-axiom]
 - id: many-one-reduction
   term:
     en: many-one reduction

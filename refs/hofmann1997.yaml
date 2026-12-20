@@ -1,0 +1,12 @@
+key: hofmann1997
+type: book
+authors: [Martin Hofmann]
+title: Extensional Constructs in Intensional Type Theory
+publisher: Springer
+address: London
+series: CPHC/BCS Distinguished Dissertations
+year: 1997
+doi: 10.1007/978-1-4471-0963-1
+isbn: 978-1-4471-1243-3
+open: false
+note: The PhD thesis of Hofmann, Edinburgh 1995. It studies function extensionality, quotient types and uniqueness of identity proofs in intensional type theory, gives models in which function extensionality fails, and shows how the extensional theory reduces to the intensional one with these principles added.

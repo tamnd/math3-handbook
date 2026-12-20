@@ -1,0 +1,8 @@
+# The labels of figs/F7/f7-idty-bool.py in Vietnamese.
+'$\mathrm{false}$': '$\mathrm{false}$'
+'$\mathrm{true}$': '$\mathrm{true}$'
+'$\mathrm{id}$': '$\mathrm{id}$'
+'$\mathrm{not}$': '$\mathrm{not}$'
+'$\mathrm{ua}(\mathrm{id}) = \mathrm{ref\mkern1mu l}$': '$\mathrm{ua}(\mathrm{id}) = \mathrm{ref\mkern1mu l}$'
+'$\mathrm{ua}(\mathrm{not})$': '$\mathrm{ua}(\mathrm{not})$'
+'$\mathrm{Bool}$': '$\mathrm{Bool}$'
