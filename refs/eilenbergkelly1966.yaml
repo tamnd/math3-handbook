@@ -1,0 +1,11 @@
+key: eilenbergkelly1966
+type: incollection
+authors: [Samuel Eilenberg, G. M. Kelly]
+title: Closed categories
+booktitle: Proceedings of the Conference on Categorical Algebra, La Jolla 1965
+publisher: Springer
+year: 1966
+pages: 421-562
+doi: 10.1007/978-3-642-99902-4_22
+open: false
+note: Defines closed and monoidal closed categories, in which the morphisms between two objects form an object of the category, and begins the theory of categories enriched over such a category.

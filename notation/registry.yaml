@@ -192,6 +192,8 @@ symbols:
     concept: identity-matrix
     volume: A1
     local:
+      - scope: F6/10-monoidal-closed
+        meaning: the unit object of a monoidal category
       - scope: G5
         meaning: the unit interval [0, 1]
       - scope: N2/10-multiple-integrals
@@ -571,6 +573,8 @@ symbols:
     concept: singular-value
     volume: A1
     local:
+      - scope: F6/10-monoidal-closed
+        meaning: the braiding of a braided monoidal category, as \sigma_{A, B} from A \otimes B to B \otimes A
       - scope: S22
         meaning: the standard deviation of the x-values, or of the y-values, of a list of pairs
       - scope: G2/07-spherical-geometry
@@ -1319,6 +1323,8 @@ symbols:
     concept: interval
     volume: N1
     local:
+      - scope: F6/10-monoidal-closed
+        meaning: the internal hom of two objects A and B of a closed monoidal category
       - scope: A3
         meaning: the commutator a b a^(-1) b^(-1) of two elements of a group
       - meaning: the functor category of two categories C and D, with the functors from C to D as objects
@@ -1501,6 +1507,9 @@ symbols:
   - latex: 'B^{A}'
     meaning: the set of functions from A to B
     volume: D1
+    local:
+      - scope: F6/10-monoidal-closed
+        meaning: the exponential object of A and B in a cartesian closed category
   - latex: '\chi_{.}'
     meaning: the indicator function of a subset, with the value 1 on the subset and 0 off it
     volume: D1
@@ -2535,6 +2544,8 @@ symbols:
     concept: tensor-product
     volume: A2
     local:
+      - scope: F6/10-monoidal-closed
+        meaning: the monoidal product of two objects or of two morphisms of a monoidal category
       - scope: N6
         meaning: the product of two σ-algebras or of two measures, as \mathcal{A} \otimes \mathcal{B} and \mu \otimes \nu
   - latex: '. \otimes_{.} .'
@@ -3405,6 +3416,9 @@ symbols:
     meaning: the i-th largest eigenvalue of the adjacency matrix of a graph, as lambda_i
     concept: graph-spectrum
     volume: D3
+    local:
+      - scope: F6/10-monoidal-closed
+        meaning: the left unitor of a monoidal category, as \lambda_A from I \otimes A to A
   - latex: '\mu_{.}'
     meaning: the i-th smallest eigenvalue of the Laplacian matrix of a graph, as mu_i
     concept: graph-spectrum
@@ -4255,6 +4269,9 @@ symbols:
     meaning: the evaluation map, ev(f, x) = f(x)
     concept: evaluation-map
     volume: G1
+    local:
+      - scope: F6/10-monoidal-closed
+        meaning: the evaluation morphism of an internal hom or of an exponential object
   - latex: '\hat{f}'
     meaning: the map of the exponential law that sends x to the map y to f(x, y)
     concept: evaluation-map
@@ -4381,6 +4398,8 @@ symbols:
     concept: rotation-about-a-point
     volume: G2
     local:
+      - scope: F6/10-monoidal-closed
+        meaning: the right unitor of a monoidal category, as \rho_A from A \otimes I to A
       - scope: C1
         meaning: the pivot growth factor rho_n of elimination on a matrix of order n, the largest entry of all the intermediate matrices divided by the largest entry of A
       - scope: C4/08-newton-quasi-newton
@@ -5261,6 +5280,11 @@ symbols:
   - latex: '\operatorname{coim} .'
     meaning: the coimage of a morphism f, the cokernel of its kernel
     concept: coimage
+    volume: F6
+  # F6 Category Theory, Chapter 10
+  - latex: '\alpha_{.}'
+    meaning: the associator of a monoidal category, as \alpha_{A, B, C} from (A \otimes B) \otimes C to A \otimes (B \otimes C)
+    concept: monoidal-category
     volume: F6
   # A6 Modules, Chapter 2
   - latex: 'i(.)'
