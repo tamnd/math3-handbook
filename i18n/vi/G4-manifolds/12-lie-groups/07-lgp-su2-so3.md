@@ -1,7 +1,7 @@
 ---
 title: SU(2) và SO(3)
 source: content/G4-manifolds/12-lie-groups/07-lgp-su2-so3.md
-source_hash: "0e6dcd5c"
+source_hash: "8da175d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -124,5 +124,5 @@ Mẹo thắt lưng. (a) Hai chiếc thắt lưng có một đầu cố định v
 ::: check chk:lgp-su2-so3
 1. Tìm phép quay $\rho(q)$ với $q = (1 + j)/\sqrt{2}$, và kiểm tra nó bằng @eq:lgp-rotation-matrix.
 2. Những quaternion đơn vị nào cho phép quay một góc $\pi$ quanh $\mathbf{n}$? Những quaternion nào cho ánh xạ đồng nhất?
-3. Cho $q = \cos\frac{\theta}{2} + \sin\frac{\theta}{2}\mathbf{n}$. Chứng minh rằng $q = \exp(\frac{\theta}{2}\mathbf{n})$, trong đó $\exp$ là ánh xạ mũ của $S^3 = SU(2)$, và rằng $R(\exp(\frac{\theta}{2}\mathbf{n})) = \exp(\theta\hat{\mathbf{n}})$, như phần 1 của @thm:lgp-homomorphism dự đoán.
+3. Cho $q = \cos\frac{\theta}{2} + \sin\frac{\theta}{2}\mathbf{n}$. Chứng minh rằng $q = \exp(\frac{\theta}{2}\mathbf{n})$, trong đó $\exp$ là ánh xạ mũ của $S^3 = SU(2)$, và rằng $\rho(\exp(\frac{\theta}{2}\mathbf{n})) = \exp(\theta\hat{\mathbf{n}})$, như phần 1 của @thm:lgp-homomorphism dự đoán.
 :::

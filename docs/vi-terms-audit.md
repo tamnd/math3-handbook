@@ -641,6 +641,22 @@ G4 Chapter 12 (a first look at Lie groups) chose these words. The registry gives
 | belt trick | mẹo thắt lưng |
 | symmetric spaces, root systems, Klein geometry | không gian đối xứng, hệ nghiệm, hình học Klein |
 
+The G4 back matter (milestone check, its answers and Where to go next) chose these words.
+
+| English | Vietnamese |
+| --- | --- |
+| Milestone check, Answers to the milestone check | Bài kiểm tra cột mốc, Đáp án bài kiểm tra cột mốc |
+| Question N | Câu N |
+| Integrability and symmetry (heading) | Tính khả tích và đối xứng |
+| saddle surface, solid torus, convex cone | mặt yên ngựa, xuyến đặc, nón lồi |
+| antipodal map, closed unit ball, skew matrices | ánh xạ xuyên tâm đối, quả cầu đơn vị đóng, ma trận phản đối xứng (as G4 Chapters 1 to 12) |
+| homotopy invariant, lift, product rule | bất biến đồng luân, phép nâng, quy tắc tích |
+| handle (Morse theory), cobordism, h-cobordism theorem | quai, đối bờ, định lý h-đối bờ |
+| maximal torus, roots (of a compact Lie group) | xuyến cực đại, nghiệm |
+| Hamiltonian flow, local invariant, contact manifold | dòng Hamilton, bất biến địa phương, đa tạp tiếp xúc |
+| space-time, Lorentz metric, rigid body, conserved quantity | không thời gian, mêtric Lorentz, vật rắn, đại lượng bảo toàn |
+| currents (geometric measure theory) | các dòng (current) |
+
 ### 5.5 Probability theory (P3)
 
 The P3 front matter chose these words. The chapters of P3 may make some of them registry concepts, and then the registry term rules.

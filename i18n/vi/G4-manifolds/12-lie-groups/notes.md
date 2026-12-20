@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/G4-manifolds/12-lie-groups/notes.md
-source_hash: "782470d9"
+source_hash: "609228f2"
 translator: agent
 reviewed_by: ""
 ---
