@@ -45,8 +45,8 @@ ALT = ("Two colored dots s above and t below. Between them, three groups: a tria
 def toughness(c):
     for comp in COMPS:
         pts = [POS[v] for v in comp]
-        x0, x1 = min(p[0] for p in pts) - 0.2, max(p[0] for p in pts) + 0.2
-        y0, y1 = min(p[1] for p in pts) - 0.2, max(p[1] for p in pts) + 0.2
+        x0, x1 = min(p[0] for p in pts) - 0.26, max(p[0] for p in pts) + 0.26
+        y0, y1 = min(p[1] for p in pts) - 0.26, max(p[1] for p in pts) + 0.26
         c.rounded_rect(x0, y0, x1, y1, 0.15, color="muted", width=style.CTRL, dash="dashed")
     for u, v in EDGES:
         edge(c, POS[u], POS[v], width=style.VECTOR)

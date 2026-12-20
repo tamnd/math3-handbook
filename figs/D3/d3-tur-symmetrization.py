@@ -35,6 +35,7 @@ def symmetrization(a, b):
         if c is b:
             edge(c, POS["u"], POS["d"], color="light", dash="dashed")
         for w, p in POS.items():
-            dot(c, p, 1 if w in "uv" else None, w, pos={"v": "left", "u": "right", "d": "right"}.get(w, "above left"))
+            lp = {"v": "left", "u": "right", "d": "right", "c": "left"}.get(w, "above left")
+            dot(c, p, 1 if w in "uv" else None, w, pos=lp)
     a.caption = r"$G$, with $\deg u < \deg v$"
     b.caption = r"$u$ made a copy of $v$"

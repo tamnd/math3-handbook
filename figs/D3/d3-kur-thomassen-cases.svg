@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.64pt" height="151.44pt" viewBox="0 0 297.64 151.44">
 <!-- figure d3-kur-thomassen-cases from figs/D3/d3-kur-thomassen-cases.py, function cases; fig:kur-thomassen-cases -->
-<metadata id="m3-figure">{"name": "d3-kur-thomassen-cases", "source": "figs/D3/d3-kur-thomassen-cases.py", "function": "cases", "labels": ["fig:kur-thomassen-cases"], "sha256": "0559f2fae52297043fbcd6a47665c2f80164ddbb3aa7d4eb198ab77357059170", "alt": "Two panels, each a circle C with two vertices x and y inside it, all in bold. (a) Three vertices u 1, u 2, u 3 on the circle, each joined to both x and y, and x joined to y: a subdivision of K 5. (b) Four vertices on the circle in the order y 1, x i, y 2, x j; x is joined to x i and x j, y to y 1 and y 2, and x to y: a subdivision of K 3,3."}</metadata>
+<metadata id="m3-figure">{"name": "d3-kur-thomassen-cases", "source": "figs/D3/d3-kur-thomassen-cases.py", "function": "cases", "labels": ["fig:kur-thomassen-cases"], "sha256": "90cc3d709f28051d263f597ba6ca2a34e29e6dec66e55165f25ac96d53ec18b2", "alt": "Two panels, each a circle C with two vertices x and y inside it, all in bold. (a) Three vertices u 1, u 2, u 3 on the circle, each joined to both x and y, and x joined to y: a subdivision of K 5. (b) Four vertices on the circle in the order y 1, x i, y 2, x j; x is joined to x i and x j, y to y 1 and y 2, and x to y: a subdivision of K 3,3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -153,7 +153,7 @@
 <use xlink:href="#glyph-0-1" x="216.679" y="46.673"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="241.537" y="86.849"/>
+<use xlink:href="#glyph-0-2" x="249.619" y="78.173"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="170.205" y="65.824"/>

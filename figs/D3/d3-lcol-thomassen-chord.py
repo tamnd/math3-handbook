@@ -33,7 +33,8 @@ C2 = list_coloring(E2, {v: (C1[v],) if v in (3, 6) else L[v] for v in V2})
 assert C1 is not None and C2 is not None and C1[3] != C1[6]
 COL = C1 | C2
 assert proper_list(EDGES, L, COL)
-LPOS = {1: "below left", 2: "below right", 3: "right", 4: "above right", 5: "above", 6: "above left", 7: "left"}
+LPOS = {1: "below left", 2: "below right", 3: "right", 4: "above right", 5: "above", 6: "above left", 7: "left",
+        "c": "above left"}
 
 ALT = ("Two panels with the near-triangulation of the previous figure. (a) The part below the chord from v3 to v6, "
        "with the outer cycle v1, v2, v3, v6, v7 drawn thick, the dot a inside, and v1, v2 filled; the part above "

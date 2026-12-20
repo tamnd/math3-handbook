@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.46pt" height="188.14pt" viewBox="0 0 332.46 188.14">
 <!-- figure d3-srg-hoffman-singleton from figs/D3/d3-srg-hoffman-singleton.py, function hs; fig:srg-hoffman-singleton -->
-<metadata id="m3-figure">{"name": "d3-srg-hoffman-singleton", "source": "figs/D3/d3-srg-hoffman-singleton.py", "function": "hs", "labels": ["fig:srg-hoffman-singleton"], "sha256": "1bd580e9698454f0e42c9674d178f63d614ca88fb1149f178f10dcf8caa48bde", "alt": "Two rows of five small five-sided figures. The top row has five pentagons labelled P0 to P4, the bottom row five five-pointed stars labelled Q0 to Q4, each with its vertices numbered 0 to 4. Five colored edges run from the vertex 0 of P1 to the vertex 0 of Q0, 1 of Q1, 2 of Q2, 3 of Q3 and 4 of Q4."}</metadata>
+<metadata id="m3-figure">{"name": "d3-srg-hoffman-singleton", "source": "figs/D3/d3-srg-hoffman-singleton.py", "function": "hs", "labels": ["fig:srg-hoffman-singleton"], "sha256": "4d7438e1fb9bbc69139c553c93bfe25a5a515fd3bd1d49904f793ee3bb077a91", "alt": "Two rows of five small five-sided figures. The top row has five pentagons labelled P0 to P4, the bottom row five five-pointed stars labelled Q0 to Q4, each with its vertices numbered 0 to 4. Five colored edges run from the vertex 0 of P1 to the vertex 0 of Q0, 1 of Q1, 2 of Q2, 3 of Q3 and 4 of Q4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -163,7 +163,7 @@
 <use xlink:href="#glyph-0-4" x="3.959" y="53.123"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="97.586" y="72.594"/>
+<use xlink:href="#glyph-0-0" x="105.797" y="63.874"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="124.449" y="53.116"/>
@@ -226,7 +226,7 @@
 <use xlink:href="#glyph-0-0" x="30.822" y="118.815"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="3.959" y="138.362"/>
+<use xlink:href="#glyph-0-1" x="8.333" y="134.073"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="14.202" y="169.945"/>
@@ -235,13 +235,13 @@
 <use xlink:href="#glyph-0-3" x="47.415" y="169.917"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="57.686" y="138.369"/>
+<use xlink:href="#glyph-0-4" x="53.284" y="134.08"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="97.586" y="118.815"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="70.722" y="138.362"/>
+<use xlink:href="#glyph-0-1" x="75.124" y="134.073"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="80.966" y="169.945"/>
@@ -250,13 +250,13 @@
 <use xlink:href="#glyph-0-3" x="114.178" y="169.917"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="124.449" y="138.369"/>
+<use xlink:href="#glyph-0-4" x="120.047" y="134.08"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="164.349" y="118.815"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="137.486" y="138.362"/>
+<use xlink:href="#glyph-0-1" x="141.888" y="134.073"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="147.757" y="169.945"/>
@@ -265,13 +265,13 @@
 <use xlink:href="#glyph-0-3" x="180.941" y="169.917"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="191.213" y="138.369"/>
+<use xlink:href="#glyph-0-4" x="186.81" y="134.08"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="231.113" y="118.815"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="204.249" y="138.362"/>
+<use xlink:href="#glyph-0-1" x="208.651" y="134.073"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="214.521" y="169.945"/>
@@ -280,13 +280,13 @@
 <use xlink:href="#glyph-0-3" x="247.733" y="169.917"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="257.976" y="138.369"/>
+<use xlink:href="#glyph-0-4" x="253.574" y="134.08"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="297.876" y="118.815"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="271.013" y="138.362"/>
+<use xlink:href="#glyph-0-1" x="275.414" y="134.073"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="281.284" y="169.945"/>
@@ -295,7 +295,7 @@
 <use xlink:href="#glyph-0-3" x="314.496" y="169.917"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="324.739" y="138.369"/>
+<use xlink:href="#glyph-0-4" x="320.365" y="134.08"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="28.56" y="9.311"/>

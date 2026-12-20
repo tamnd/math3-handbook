@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.49pt" height="135.97pt" viewBox="0 0 288.49 135.97">
 <!-- figure d3-srg-windmill from figs/D3/d3-srg-windmill.py, function windmill; fig:srg-windmill -->
-<metadata id="m3-figure">{"name": "d3-srg-windmill", "source": "figs/D3/d3-srg-windmill.py", "function": "windmill", "labels": ["fig:srg-windmill"], "sha256": "d8f80a2ba5e56c06eefbf79da914e8963e1b7d7b2647e204a95df0b24353aca2", "alt": "Left: a centre vertex w with four triangles around it, like the blades of a windmill. A vertex x of one blade and a vertex y of another are marked, and the two edges from them to w are colored. Right: the same eight outer vertices without w and its edges; only four separate edges remain."}</metadata>
+<metadata id="m3-figure">{"name": "d3-srg-windmill", "source": "figs/D3/d3-srg-windmill.py", "function": "windmill", "labels": ["fig:srg-windmill"], "sha256": "d8040e011bae03a4bf1d6153e25cb4af39571fa5844b921e55a00a7c06e7826e", "alt": "Left: a centre vertex w with four triangles around it, like the blades of a windmill. A vertex x of one blade and a vertex y of another are marked, and the two edges from them to w are colored. Right: the same eight outer vertices without w and its edges; only four separate edges remain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -78,7 +78,7 @@
 <path fill="#1f2328" d="M 103.03 115.78 C 103.03 114.57 102.05 113.59 100.84 113.59 C 99.63 113.59 98.65 114.57 98.65 115.78 C 98.65 116.98 99.63 117.96 100.84 117.96 C 102.05 117.96 103.03 116.98 103.03 115.78 Z M 103.03 115.78 "/>
 <path fill="#1f2328" d="M 127.87 90.93 C 127.87 89.72 126.89 88.74 125.68 88.74 C 124.47 88.74 123.49 89.72 123.49 90.93 C 123.49 92.14 124.47 93.12 125.68 93.12 C 126.89 93.12 127.87 92.14 127.87 90.93 Z M 127.87 90.93 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="66.831" y="69.839"/>
+<use xlink:href="#glyph-0-0" x="57.847" y="61.942"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="131.561" y="31.051"/>

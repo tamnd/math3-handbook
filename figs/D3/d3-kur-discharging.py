@@ -51,8 +51,9 @@ def wheel(c, link, inward):
         if (d >= 7) if inward else (d == 5):
             a, b = ((0.78 * p[0], 0.78 * p[1]), (0.3 * p[0], 0.3 * p[1]))
             c.arrow(*(a, b) if inward else (b, a), color="accent", width=style.CURVE)
-            m = (0.54 * p[0], 0.54 * p[1])
-            c.label(m, r"\tfrac{1}{5}", pos=math.degrees(math.atan2(p[1], p[0])) + 90, color="accent", size="small")
+            t = math.atan2(p[1], p[0]) + math.pi / len(link)
+            m = (0.56 * math.cos(t), 0.56 * math.sin(t))
+            c.label(m, r"\tfrac{1}{5}", pos="center", color="accent", size="small")
         c.point(p, str(d), pos="auto", r=2.4)
     c.point((0.0, 0.0), r=2.6)
 
