@@ -1,0 +1,11 @@
+key: brown1967
+type: article
+authors: [Ronald Brown]
+title: Groupoids and van Kampen's theorem
+journal: Proceedings of the London Mathematical Society (3)
+volume: 17
+year: 1967
+pages: 385-401
+doi: 10.1112/plms/s3-17.3.385
+open: false
+note: Replaces the fundamental group by the fundamental groupoid on a set of base points, and proves a van Kampen theorem for a union whose intersection has more than one path component. The fundamental group of the circle follows from it.

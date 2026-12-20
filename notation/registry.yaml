@@ -331,6 +331,8 @@ symbols:
     concept: minor
     volume: A1
     local:
+      - scope: G5
+        meaning: the closed orientable surface M_g of genus g
       - scope: T1
         meaning: the Mersenne number 2^p - 1
       - scope: N7/03-bounded-operators
@@ -1084,6 +1086,8 @@ symbols:
     concept: fibonacci-number
     volume: F1
     local:
+      - scope: G5
+        meaning: the free group on n letters
       - scope: T1
         meaning: the Fermat number 2^(2^n) + 1
       - scope: P2
@@ -3719,6 +3723,9 @@ symbols:
     meaning: the F distribution F(m, n) with m and n degrees of freedom
     concept: f-distribution
     volume: P2
+    local:
+      - scope: G5
+        meaning: the free group F(S) on a set S
   - latex: 'F_{.}'
     meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
     concept: f-distribution
@@ -4843,6 +4850,9 @@ symbols:
     meaning: the horizontal composite of two natural transformations
     concept: horizontal-composition
     volume: F6
+    local:
+      - scope: G5
+        meaning: the free product G * H of two groups
   # F6 Category Theory, Chapter 3
   - latex: '. \simeq .'
     meaning: two categories C and D are equivalent, as C ≃ D
@@ -5768,3 +5778,22 @@ symbols:
     local:
       - scope: G5/02-fundamental-group
         meaning: the map from the real line onto the circle, p(x) = (cos 2 pi x, sin 2 pi x)
+  # G5 Algebraic Topology, Chapter 3
+  - latex: 'D_\infty'
+    meaning: the infinite dihedral group Z/2 * Z/2
+    concept: free-product-of-groups
+    volume: G5
+  - latex: '\Phi'
+    meaning: the homomorphism from the free product of the groups pi_1(U_alpha) to pi_1(X)
+    concept: seifert-van-kampen-theorem
+    volume: G5
+  - latex: 'N_{.}'
+    meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
+    volume: G5
+  - latex: '. \ast_{.} .'
+    meaning: the amalgamated free product G_1 *_H G_2 of two groups over H
+    concept: amalgamated-free-product
+    volume: G5
+  - latex: 'e_{.}(.)'
+    meaning: the exponent sum e_s(r) of a letter s in a word r
+    volume: G5

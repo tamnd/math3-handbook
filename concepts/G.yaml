@@ -5162,3 +5162,68 @@
   home: G5/02-fundamental-group/05-fgrp-circle
   prerequisites: [topological-loop, path-homotopy]
   mathlib: AddCircle.windingNumber
+- id: free-product-of-groups
+  term:
+    en: free product
+    vi: tích tự do
+  forms:
+    en: [free products, free product of groups]
+    vi: [tích tự do của các nhóm]
+  home: G5/03-van-kampen/02-svk-free-product
+  prerequisites: [group, free-group]
+  mathlib: Monoid.Coprod
+- id: amalgamated-free-product
+  term:
+    en: amalgamated free product
+    vi: tích tự do hỗn hợp
+  forms:
+    en: [amalgamated free products, amalgamated product, amalgamated products]
+    vi: [tích hỗn hợp]
+  home: G5/03-van-kampen/02-svk-free-product
+  prerequisites: [free-product-of-groups, normal-closure, group-presentation]
+  mathlib: Monoid.PushoutI
+- id: seifert-van-kampen-theorem
+  term:
+    en: Seifert-van Kampen theorem
+    vi: định lý Seifert-van Kampen
+  forms:
+    en: [theorem of Seifert and van Kampen, van Kampen's theorem]
+    vi: [định lý van Kampen]
+  home: G5/03-van-kampen/03-svk-theorem
+  prerequisites: [amalgamated-free-product, path-connected-space, lebesgue-number]
+- id: topological-graph
+  term:
+    en: topological graph
+    vi: đồ thị tôpô
+  forms:
+    en: [topological graphs]
+    vi: [các đồ thị tôpô]
+  home: G5/03-van-kampen/04-svk-graphs
+  prerequisites: [quotient-topology, path-connected-space]
+- id: maximal-tree-of-graph
+  term:
+    en: maximal tree of a graph
+    vi: cây cực đại của đồ thị
+  forms:
+    en: [maximal tree, maximal trees]
+    vi: [cây cực đại]
+  home: G5/03-van-kampen/04-svk-graphs
+  prerequisites: [topological-graph, path-connected-space]
+- id: bouquet-of-circles
+  term:
+    en: bouquet of circles
+    vi: bó đường tròn
+  forms:
+    en: [bouquets of circles, bouquet]
+    vi: [các bó đường tròn]
+  home: G5/03-van-kampen/04-svk-graphs
+  prerequisites: [wedge-sum]
+- id: cell-attachment
+  term:
+    en: attaching a cell
+    vi: dán một ô
+  forms:
+    en: [attaching cells, attached cell, attach a cell]
+    vi: [dán ô]
+  home: G5/03-van-kampen/05-svk-cells
+  prerequisites: [adjunction-space]

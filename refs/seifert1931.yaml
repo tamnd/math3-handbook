@@ -1,0 +1,10 @@
+key: seifert1931
+type: article
+authors: [Herbert Seifert]
+title: Konstruktion dreidimensionaler geschlossener Räume
+journal: Berichte über die Verhandlungen der Sächsischen Akademie der Wissenschaften zu Leipzig, Mathematisch-Physische Klasse
+volume: 83
+year: 1931
+pages: 26-66
+open: false
+note: In German. Builds closed 3-manifolds by gluing, and computes their fundamental groups from the groups of the pieces. Its gluing rule for groups is the theorem of Seifert and van Kampen for a union of two complexes.
