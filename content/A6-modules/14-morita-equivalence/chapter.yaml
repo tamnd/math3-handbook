@@ -1,0 +1,5 @@
+title: Morita equivalence
+budget: 19
+concepts: [morita-equivalence, module-generator, progenerator, basic-algebra]
+figures: [a6-mrt-opening, a6-mrt-columns, a6-mrt-lattices, a6-mrt-not-free, a6-mrt-progenerator, a6-mrt-theorem, a6-mrt-basic, a6-mrt-brauer]
+sources: [morita1958, bass1968, andersonfuller1992, lam1999, mathlib2026]
