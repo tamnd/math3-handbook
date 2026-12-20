@@ -27,7 +27,7 @@ CW, CH = 1.5, 0.75
 def move(c):
     kid(c)
     xs = place_chart(c, ["hundreds", "tens", "ones", "tenths", "hundredths"], [ROW1, ROW2], cw=CW, ch=CH,
-                     point_after=2, head_size="small")
+                     point_after=2, head_size="footnotesize")
     top = 3 * CH
 
     def yc(r):

@@ -26,12 +26,13 @@ def opening(c):
     # the table, at the left
     x0, cw, rh = -4.4, 1.0, 0.36
     top = 3.0
-    rect(c, x0, top - rh, x0 + cw, top, fill="white")
-    rect(c, x0 + cw, top - rh, x0 + 2 * cw, top, fill="white")
-    c.text((x0 + cw / 2, top - rh / 2), "time", pos="center", size="normalsize")
-    c.text((x0 + 1.5 * cw, top - rh / 2), "°C", pos="center", size="normalsize")
+    hr = 0.46  # the head row is a little taller, so the vi word (accent and tail) stays inside its cell
+    rect(c, x0, top - hr, x0 + cw, top, fill="white")
+    rect(c, x0 + cw, top - hr, x0 + 2 * cw, top, fill="white")
+    c.text((x0 + cw / 2, top - hr / 2), "time", pos="center", size="normalsize")
+    c.text((x0 + 1.5 * cw, top - hr / 2), "°C", pos="center", size="normalsize")
     for i, (hh, t) in enumerate(zip(HOURS, TEMP)):
-        y1 = top - rh * (i + 1)
+        y1 = top - hr - rh * i
         rect(c, x0, y1 - rh, x0 + cw, y1)
         rect(c, x0 + cw, y1 - rh, x0 + 2 * cw, y1)
         c.text((x0 + cw / 2, y1 - rh / 2), f"{hh}:00", pos="center", size="normalsize")

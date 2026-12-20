@@ -27,7 +27,7 @@ def front_pictures(a, b, c):
         kid(k)
     hundred_square(a, int(V * 100), w=2.4)
     a.caption = "hundred square"
-    place_chart(b, ["ones", "tenths", "hundredths"], [[ONES, TENTHS, HUNDREDTHS]], cw=1.75, ch=0.75, point_after=0, head_size="small")
+    place_chart(b, ["ones", "tenths", "hundredths"], [[ONES, TENTHS, HUNDREDTHS]], cw=1.75, ch=0.75, point_after=0, head_size="footnotesize")
     b.caption = "place value chart"
     X = dnumline(c, 0, 1, "0.1", unit=4.5, label_every=5, major="0.5")
     dot(c, X(V), 0.0, label=S, pos="above")
