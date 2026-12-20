@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/C3-numerical-linear-algebra/00-front/01-c3-how-to-use.md
-source_hash: "f17ed602"
+source_hash: "c56fd96a"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,6 +80,6 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Bài toán trị riêng của ma trận đầy: Chương 1, 2, 5, 6 và 7.
 - Phương pháp thưa và phương pháp lặp: Chương 1, rồi Chương 8 đến 13.
 - Lộ trình đến C10 Phương trình đạo hàm riêng số: Chương 1, 3, 8, 9, 12 và 13.
-- Lộ trình đến C5 Phân tích dữ liệu và C26 Đại số tuyến tính số ngẫu nhiên: Chương 1, 2, 4, 5 và 10.
+- Lộ trình đến C5 Phân tích dữ liệu và C26 Đại số tuyến tính số ngẫu nhiên: Chương 1, 2, 4, 5, 6 và 10.
 - Cho nhà khoa học và kỹ sư: Chương 1, 3, 4, 5, 8, 11, 12 và 13, với mọi bài tập (Tính toán).
 - Một khóa học một học kỳ: Chương 1 đến 5, 7 và 12.

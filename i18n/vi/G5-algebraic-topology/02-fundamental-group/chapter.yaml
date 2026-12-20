@@ -1,0 +1,9 @@
+title: "Nhóm cơ bản"
+budget: 36
+concepts: [topological-loop, path-homotopy, fundamental-group, basepoint-change, simply-connected-space, induced-homomorphism, loop-degree]
+figures: [g5-fgrp-opening, g5-fgrp-path-homotopy, g5-fgrp-associativity, g5-fgrp-basepoint, g5-fgrp-helix, g5-fgrp-lifting-square, g5-fgrp-torus-loops, g5-fgrp-brouwer, g5-fgrp-sphere-loop, g5-fgrp-winding]
+sources: [poincare1895, poincare1904, brouwer1911, borsuk1933, hurewicz1935, massey1991, hatcher2002, munkres2000, fulton1995, mathlib2026]
+source: content/G5-algebraic-topology/02-fundamental-group/chapter.yaml
+source_hash: "9346b3d3"
+translator: agent
+reviewed_by: ""

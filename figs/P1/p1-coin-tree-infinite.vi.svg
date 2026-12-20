@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="384.57pt" height="180.11pt" viewBox="0 0 384.57 180.11">
 <!-- figure p1-coin-tree-infinite from figs/P1/p1-coin-tree-infinite.py, function tree; fig:ps-coin-tree -->
-<metadata id="m3-figure">{"name": "p1-coin-tree-infinite", "source": "figs/P1/p1-coin-tree-infinite.py", "function": "tree", "labels": ["fig:ps-coin-tree"], "sha256": "ffa804dfe70be1204b22654d2ff317d040269ebb66bcc19f310a2df4d79082d0", "alt": "A binary tree drawn from the top. The root branches into H and T, and each node branches again, down to 16 nodes at depth 4. Short dotted lines under each of them show that the tree goes on forever. The path T, T, H, T is drawn in the accent and ends at a node marked with probability 1 over 16."}</metadata>
+<metadata id="m3-figure">{"name": "p1-coin-tree-infinite", "source": "figs/P1/p1-coin-tree-infinite.py", "function": "tree", "labels": ["fig:ps-coin-tree"], "sha256": "496ced88f62914b749c1631f9af4ee9f093f8bc02f1f4b2ac4f871e8b89b83a9", "alt": "A binary tree drawn from the top. The root branches into H and T, and each node branches again, down to 16 nodes at depth 4. Short dotted lines under each of them show that the tree goes on forever. The path T, T, H, T is drawn in the accent and ends at a node marked with probability 1 over 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -131,10 +131,10 @@
 <path fill="#1f2328" d="M 302.18 139.39 C 302.18 138.73 301.64 138.2 300.98 138.2 C 300.33 138.2 299.79 138.73 299.79 139.39 C 299.79 140.05 300.33 140.58 300.98 140.58 C 301.64 140.58 302.18 140.05 302.18 139.39 Z M 302.18 139.39 "/>
 <path fill="#1f2328" d="M 323.41 139.39 C 323.41 138.73 322.88 138.2 322.23 138.2 C 321.57 138.2 321.04 138.73 321.04 139.39 C 321.04 140.05 321.57 140.58 322.23 140.58 C 322.88 140.58 323.41 140.05 323.41 139.39 Z M 323.41 139.39 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="110.921" y="22.791"/>
+<use xlink:href="#glyph-0-0" x="111.626" y="17.105"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="209.67" y="22.829"/>
+<use xlink:href="#glyph-0-1" x="208.937" y="17.105"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="47.257" y="56.725"/>

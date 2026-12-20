@@ -1,0 +1,12 @@
+key: poincare1904
+type: article
+authors: [Henri Poincaré]
+title: Cinquième complément à l'Analysis situs
+journal: Rendiconti del Circolo Matematico di Palermo
+volume: 18
+number: 1
+year: 1904
+pages: 45-110
+doi: 10.1007/BF03014091
+open: false
+note: In French. Builds a manifold of dimension 3 with the homology of the sphere and a fundamental group that is not trivial, and asks whether a simply connected closed manifold of dimension 3 is a sphere.

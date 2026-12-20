@@ -1,0 +1,5 @@
+# The labels of figs/F7/f7-indt-negative.py in Vietnamese.
+'$D.\mathrm{rec}\,F\,\delta\,\delta$': '$D.\mathrm{rec}\,F\,\delta\,\delta$'
+'$\omega = \lambda x.\,D.\mathrm{rec}\,F\,x\,x$': '$\omega = \lambda x.\,D.\mathrm{rec}\,F\,x\,x$'
+'$\delta = \mathrm{lam}\,\omega$': '$\delta = \mathrm{lam}\,\omega$'
+'$H = \lambda y.\,D.\mathrm{rec}\,F\,(\omega\,y)$': '$H = \lambda y.\,D.\mathrm{rec}\,F\,(\omega\,y)$'

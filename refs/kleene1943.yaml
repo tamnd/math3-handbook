@@ -1,0 +1,13 @@
+key: kleene1943
+type: article
+authors: [S. C. Kleene]
+last_names: [Kleene]
+title: Recursive predicates and quantifiers
+journal: Transactions of the American Mathematical Society
+volume: 53
+number: 1
+year: 1943
+pages: 41-73
+doi: 10.1090/S0002-9947-1943-0007371-8
+open: true
+note: Classifies predicates by the prefix of quantifiers in front of a recursive predicate, proves the normal form with the T predicate, and shows by enumeration and diagonalization that each level is larger than the one below.

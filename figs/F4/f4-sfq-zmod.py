@@ -73,6 +73,6 @@ def zmod(c):
         p = pos(k)
         hot = k % 5 == 2
         c.point(p, r=1.5, color="accent" if hot else "ink")
-        a = math.radians(90 - 72 * (k % 5) + 14)
-        c.text((p[0] + 0.16 * math.cos(a), p[1] + 0.16 * math.sin(a)), "$%d$" % k, size="tiny",
+        a = math.radians(90 - 72 * (k % 5) + 45)
+        c.text((p[0] + 0.15 * math.cos(a), p[1] + 0.15 * math.sin(a)), "$%d$" % k, size="tiny",
                color="accent" if hot else "ink")

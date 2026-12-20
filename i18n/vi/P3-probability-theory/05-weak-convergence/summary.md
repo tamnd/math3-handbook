@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P3-probability-theory/05-weak-convergence/summary.md
-source_hash: "5692df9c"
+source_hash: "ff5e5587"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,3 +14,15 @@ reviewed_by: ""
 - Biểu diễn Skorokhod: trên đường thẳng, $X_n = F_n^{-1}(U)$ và $X = F^{-1}(U)$ cho $X_n \to X$ hầu chắc chắn (@prop:wconv-skorokhod-real), và điều tương tự đúng trên một không gian Ba Lan (@thm:wconv-skorokhod). Nhờ nó, $X_n \Rightarrow X$ cùng tính khả tích đều cho $\mathbb{E}[X_n] \to \mathbb{E}[X]$ (@prop:wconv-ui-means).
 - Bổ đề Slutsky (@thm:wconv-slutsky): nếu $X_n \Rightarrow X$ và $Y_n \to c$ theo xác suất thì $X_n + Y_n \Rightarrow X + c$, $X_n Y_n \Rightarrow cX$ và $X_n / Y_n \Rightarrow X / c$ khi $c \ne 0$. Thống kê t hội tụ theo phân phối tới phân phối chuẩn với mọi phân phối có phương sai hữu hạn.
 - Khoảng cách Lévy (@def:wconv-levy-distance) mêtric hóa hội tụ yếu trên đường thẳng, và khoảng cách Lévy-Prokhorov làm điều đó trên một không gian mêtric khả li (@prop:wconv-metric). Khoảng cách Kolmogorov thì không, vì $\delta_{1/n}$ luôn cách $\delta_0$ một khoảng $1$. Với số đếm nhị thức chuẩn hóa, cả hai khoảng cách đều giảm như $1/\sqrt{n}$.
+
+## Ký hiệu
+
+| Ký hiệu | Ý nghĩa | Mục |
+| --- | --- | --- |
+| $\mu_n \Rightarrow \mu$, $X_n \Rightarrow X$ | hội tụ yếu của các phân phối, và hội tụ theo phân phối | @sec:wconv-histograms |
+| $\mathcal{B}(S)$ | σ-đại số Borel của một không gian mêtric $S$ | @sec:wconv-histograms |
+| $C_b(S)$ | các hàm liên tục bị chặn trên $S$ | @sec:wconv-histograms |
+| $\partial A$ | biên của một tập $A$ | @sec:wconv-portmanteau |
+| $L(F, G)$ | khoảng cách Lévy giữa hai hàm phân phối | @sec:wconv-slutsky |
+| $A^\varepsilon$ | các điểm có khoảng cách tới $A$ nhỏ hơn $\varepsilon$ | @sec:wconv-slutsky |
+| $\pi(\mu, \nu)$ | khoảng cách Lévy-Prokhorov giữa hai phân phối | @sec:wconv-slutsky |

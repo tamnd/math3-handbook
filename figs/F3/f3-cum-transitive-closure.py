@@ -37,18 +37,19 @@ def transitive_closure(c):
     def width(code):
         return max(1.0, sum(width(m) for m in members(code)))
 
-    def draw(code, x, y, root=False):
+    def draw(code, x, y, root=False, px=None):
         col = "ink" if root else "accent"
         c.point((x, y), r=1.8, color=col)
-        c.label((x, y), "x" if root else NAMES[code], pos="above right" if root else "right", size="footnotesize",
-                color=col)
+        # the edge from a parent on the right comes in above right, so the label goes below right
+        side = "above right" if root else "below right" if px is not None and px > x + 0.01 else "right"
+        c.label((x, y), "x" if root else NAMES[code], pos=side, size="footnotesize", color=col)
         ms = members(code)
         left = x - sum(width(m) for m in ms) * 0.6
         for m in ms:
             w = width(m) * 1.2
             cx = left + w / 2
             c.segment((x, y), (cx, y - DY), color="muted", width=0.5)
-            draw(m, cx, y - DY)
+            draw(m, cx, y - DY, px=x)
             left += w
 
     draw(X, 0, 0, root=True)

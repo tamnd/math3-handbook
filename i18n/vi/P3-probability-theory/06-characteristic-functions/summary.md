@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P3-probability-theory/06-characteristic-functions/summary.md
-source_hash: "6c51e9a6"
+source_hash: "fe99ce85"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,12 +17,12 @@ reviewed_by: ""
 
 ## Ký hiệu
 
-| Ký hiệu | Ý nghĩa |
-| --- | --- |
-| $\varphi_X$, $\varphi_\mu$ | hàm đặc trưng của $X$ hoặc của phân phối $\mu$ |
-| $\overline{z}$ | số phức liên hợp của $z$ |
-| $\operatorname{sgn}(\theta)$ | dấu của $\theta$: $1$, $0$ hoặc $-1$ |
-| $S(T)$ | tích phân sin $\int_0^T \frac{\sin x}{x} \, dx$ |
-| $R_n(x)$ | sai số $e^{ix} - \sum_{k \le n} (ix)^k / k!$ |
-| $(x)_+$ | $\max(x, 0)$ |
-| $\langle t, X \rangle$ | hình chiếu $t_1 X_1 + \cdots + t_d X_d$ |
+| Ký hiệu | Ý nghĩa | Mục |
+| --- | --- | --- |
+| $\varphi_X$, $\varphi_\mu$ | hàm đặc trưng của $X$ hoặc của phân phối $\mu$ | @sec:chf-definition |
+| $\overline{z}$ | số phức liên hợp của $z$ | @sec:chf-why |
+| $\operatorname{sgn}(\theta)$ | dấu của $\theta$: $1$, $0$ hoặc $-1$ | @sec:chf-inversion |
+| $S(T)$ | tích phân sin $\int_0^T \frac{\sin x}{x} \, dx$ | @sec:chf-inversion |
+| $R_n(x)$ | sai số $e^{ix} - \sum_{k \le n} (ix)^k / k!$ | @sec:chf-moments |
+| $(x)_+$ | $\max(x, 0)$ | @sec:chf-vectors |
+| $\langle t, X \rangle$ | hình chiếu $t_1 X_1 + \cdots + t_d X_d$ | @sec:chf-vectors |

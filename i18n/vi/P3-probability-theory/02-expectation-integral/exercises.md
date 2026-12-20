@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P3-probability-theory/02-expectation-integral/exercises.md
-source_hash: "d49d264d"
+source_hash: "c33acea8"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="210.08pt" height="196.01pt" viewBox="0 0 210.08 196.01">
 <!-- figure f4-sfq-zmod from figs/F4/f4-sfq-zmod.py, function zmod; fig:sfq-zmod -->
-<metadata id="m3-figure">{"name": "f4-sfq-zmod", "source": "figs/F4/f4-sfq-zmod.py", "function": "zmod", "labels": ["fig:sfq-zmod"], "sha256": "8623ae2d1beb230e0ad2716e69e46ed2292d251d1b5255c85e7acf728db7b59e", "alt": "A spiral of dots labelled minus 5 to 9 around a centre, turning once for each five numbers. Five rays from the centre, labelled with the classes of 0, 1, 2, 3 and 4 mod 5, pass through the dots with that remainder. The ray of the class of 2, with minus 3, 2 and 7, is in colour."}</metadata>
+<metadata id="m3-figure">{"name": "f4-sfq-zmod", "source": "figs/F4/f4-sfq-zmod.py", "function": "zmod", "labels": ["fig:sfq-zmod"], "sha256": "4875a283a1f960129a04c767a5dd5bef08dd1e1bc0a7645ef662a7ceb338f515", "alt": "A spiral of dots labelled minus 5 to 9 around a centre, turning once for each five numbers. Five rays from the centre, labelled with the classes of 0, 1, 2, 3 and 4 mod 5, pass through the dots with that remainder. The ray of the class of 2, with minus 3, 2 and 7, is in colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -157,53 +157,53 @@
 <use xlink:href="#glyph-0-1" x="12.139" y="77.958"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="100.062" y="76.394"/>
-<use xlink:href="#glyph-2-1" x="103.274" y="76.394"/>
+<use xlink:href="#glyph-2-0" x="96.988" y="78.622"/>
+<use xlink:href="#glyph-2-1" x="100.2" y="78.622"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="135.6" y="95.79"/>
-<use xlink:href="#glyph-2-2" x="138.811" y="95.79"/>
+<use xlink:href="#glyph-2-0" x="132.525" y="93.534"/>
+<use xlink:href="#glyph-2-2" x="135.737" y="93.534"/>
 </g>
 <g fill="#962c8d">
-<use xlink:href="#glyph-2-0" x="126.744" y="139.882"/>
-<use xlink:href="#glyph-2-3" x="129.955" y="139.882"/>
+<use xlink:href="#glyph-2-0" x="127.928" y="136.272"/>
+<use xlink:href="#glyph-2-3" x="131.14" y="136.272"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="77.471" y="145.12"/>
-<use xlink:href="#glyph-2-4" x="80.682" y="145.12"/>
+<use xlink:href="#glyph-2-0" x="81.307" y="145.12"/>
+<use xlink:href="#glyph-2-4" x="84.518" y="145.12"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="55.894" y="95.532"/>
-<use xlink:href="#glyph-2-5" x="59.106" y="95.532"/>
+<use xlink:href="#glyph-2-0" x="57.079" y="99.17"/>
+<use xlink:href="#glyph-2-5" x="60.29" y="99.17"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-6" x="101.668" y="56.989"/>
+<use xlink:href="#glyph-2-6" x="98.594" y="59.218"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="155.651" y="89.778"/>
+<use xlink:href="#glyph-2-5" x="152.577" y="87.55"/>
 </g>
 <g fill="#962c8d">
-<use xlink:href="#glyph-2-4" x="139.772" y="155.612"/>
+<use xlink:href="#glyph-2-4" x="140.929" y="151.973"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="67.682" y="160.809"/>
+<use xlink:href="#glyph-2-3" x="71.49" y="160.782"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="39.026" y="89.557"/>
+<use xlink:href="#glyph-2-2" x="40.211" y="93.167"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="101.668" y="37.585"/>
+<use xlink:href="#glyph-2-1" x="98.594" y="39.813"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-7" x="174.125" y="83.755"/>
+<use xlink:href="#glyph-2-7" x="171.023" y="81.527"/>
 </g>
 <g fill="#962c8d">
-<use xlink:href="#glyph-2-8" x="151.167" y="171.276"/>
+<use xlink:href="#glyph-2-8" x="152.351" y="167.666"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-9" x="56.287" y="176.491"/>
+<use xlink:href="#glyph-2-9" x="60.095" y="176.491"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-10" x="20.581" y="83.525"/>
+<use xlink:href="#glyph-2-10" x="21.765" y="87.135"/>
 </g>
 </svg>

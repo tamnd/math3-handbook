@@ -53,8 +53,8 @@ def frame(c, caption):
     c.polygon(RECT, color="ink", width=0.6)
     c.circle(CP, R, color="ink", width=0.7)
     c.circle(CQ, R, color="ink", width=0.7)
-    c.label(CP + np.array([-0.55, 0.55]), "P", pos="center")
-    c.label(CQ + np.array([0.55, 0.55]), "Q", pos="center")
+    c.label(CP + np.array([-0.45, 0.42]), "P", pos="center")
+    c.label(CQ + np.array([0.45, 0.42]), "Q", pos="center")
     c.caption = caption
 
 

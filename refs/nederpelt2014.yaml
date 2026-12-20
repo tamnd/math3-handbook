@@ -1,0 +1,10 @@
+key: nederpelt2014
+type: book
+authors: [Rob Nederpelt, Herman Geuvers]
+title: "Type Theory and Formal Proof: An Introduction"
+publisher: Cambridge University Press
+year: 2014
+isbn: 978-1-107-03650-5
+doi: 10.1017/CBO9781139567725
+open: false
+note: A textbook that climbs the λ-cube one corner at a time, from the simply typed calculus through λ2, λω and λP to the calculus of constructions, and then adds definitions and formal proofs.

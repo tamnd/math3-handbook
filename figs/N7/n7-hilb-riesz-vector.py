@@ -53,7 +53,7 @@ def riesz_vector(left, right):
     left.axes(-2.2, 4.0, -1.6, 4.4, xlabel="x_1", ylabel="x_2", xticks=[], yticks=[], over=0.2, zero="")
     left.path(line(0, -1.6, 2.0), color="ink", width=0.9)
     left.path(line(5, -1.0, 3.2), color="series2", width=0.7, dash="dashed")
-    left.path(line(10, 0.6, 3.9), color="series2", width=0.7, dash="dashed")
+    left.path(line(10, 0.6, 3.3), color="series2", width=0.7, dash="dashed")
     left.arrow((0, 0), Y, color="series1", width=1.1)
     left.right_angle((0, 0), (4, -3), Y, s=5)
     left.label(Y, "y", pos="right", color="series1", size="footnotesize", gap=3)

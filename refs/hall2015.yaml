@@ -1,0 +1,13 @@
+key: hall2015
+type: book
+authors: [Brian C. Hall]
+title: "Lie Groups, Lie Algebras, and Representations: An Elementary Introduction"
+edition: 2
+series: Graduate Texts in Mathematics 222
+publisher: Springer
+address: Cham
+year: 2015
+isbn: 978-3-319-13466-6
+doi: 10.1007/978-3-319-13467-3
+open: false
+note: Matrix Lie groups and their Lie algebras with the matrix exponential, the closed subgroup theorem for matrix groups, and the representations of SU(2) and SU(3).

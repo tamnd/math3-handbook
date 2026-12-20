@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.5pt" height="162.33pt" viewBox="0 0 358.5 162.33">
 <!-- figure n7-hilb-riesz-vector from figs/N7/n7-hilb-riesz-vector.py, function riesz_vector; fig:hilb-riesz-vector -->
-<metadata id="m3-figure">{"name": "n7-hilb-riesz-vector", "source": "figs/N7/n7-hilb-riesz-vector.py", "function": "riesz_vector", "labels": ["fig:hilb-riesz-vector"], "sha256": "4b7538e9fd2937f8d1a2c7de4b9ff210bb048bdda4153178813eb74afd1b5eba", "alt": "Two panels. Left: in the plane, the arrow y = (3, 4) from the origin, the kernel of f, a line through the origin at a right angle to y, and two parallel level lines f = 5 and f = 10 at the distances 1 and 2 from the origin. Right: on the interval from 0 to 1, three tents G_a for a = 1/4, 1/2 and 3/4, each zero at both ends with its top at x = a, of the heights 3/16, 1/4 and 3/16."}</metadata>
+<metadata id="m3-figure">{"name": "n7-hilb-riesz-vector", "source": "figs/N7/n7-hilb-riesz-vector.py", "function": "riesz_vector", "labels": ["fig:hilb-riesz-vector"], "sha256": "81db988a817a2d06e4191c5d3c8e8dfbabb057fd33e9881e7fddcf92816b46e9", "alt": "Two panels. Left: in the plane, the arrow y = (3, 4) from the origin, the kernel of f, a line through the origin at a right angle to y, and two parallel level lines f = 5 and f = 10 at the distances 1 and 2 from the origin. Right: on the interval from 0 to 1, three tents G_a for a = 1/4, 1/2 and 3/4, each zero at both ends with its top at x = a, of the heights 3/16, 1/4 and 3/16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -141,7 +141,7 @@
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.93 Z M 3.4 0 " transform="matrix(0, -0.996, -0.996, 0, 59.351, 6.346)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 19.82 -75.01 L 112.88 -134.53 " transform="matrix(0.996, 0, 0, -0.996, -1.571, 2.228)"/>
 <path fill="none" stroke-width="0.697" stroke="#b45309" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 35.35 -57.35 L 143.89 -126.82 " transform="matrix(0.996, 0, 0, -0.996, -1.571, 2.228)"/>
-<path fill="none" stroke-width="0.697" stroke="#b45309" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 76.68 -56.24 L 162 -110.84 " transform="matrix(0.996, 0, 0, -0.996, -1.571, 2.228)"/>
+<path fill="none" stroke-width="0.697" stroke="#b45309" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 76.68 -56.24 L 146.47 -100.91 " transform="matrix(0.996, 0, 0, -0.996, -1.571, 2.228)"/>
 <path fill="none" stroke-width="1.096" stroke="#1d4ed8" stroke-miterlimit="10" d="M 61.17 -101.45 L 136.63 -15.62 " transform="matrix(0.996, 0, 0, -0.996, -1.571, 2.228)"/>
 <path fill="#1d4ed8" stroke-width="0.889" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.96 0 L 1.48 0.91 L 2.31 0 L 1.48 -0.91 Z M 3.96 0 " transform="matrix(0.658, -0.748, -0.748, -0.658, 133.123, 19.353)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 65.37 -104.15 L 68.66 -100.4 L 64.46 -97.71 " transform="matrix(0.996, 0, 0, -0.996, -1.571, 2.228)"/>

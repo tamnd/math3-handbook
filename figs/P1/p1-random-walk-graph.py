@@ -45,10 +45,11 @@ def graph_walk(a, b):
     for v, w in EDGES:
         a.segment(POS[v], POS[w], color="muted", width=style.VECTOR)
     side = ["above", "below", "above", "above", "below", "above"]
+    dside = ["left", "left", "below", "above right", "below right", "right"]
     for v in range(V):
         a.point(POS[v], color="accent", r=2.6)
         a.label(POS[v], rf"{v}", pos=side[v], size="footnotesize")
-        a.label(POS[v], rf"{DEG[v]}", pos="left" if v < 2 else "right", color="muted", size="footnotesize")
+        a.label(POS[v], rf"{DEG[v]}", pos=dside[v], color="muted", size="footnotesize")
     a.caption = "vertices in black, degrees in grey"
     b.axes(-0.6, V - 0.4, 0, 0.3, xlabel="", ylabel="", xticks=[], yticks=[0.125, 0.25], origin=(-0.6, 0), zero="",
            over=0.0)

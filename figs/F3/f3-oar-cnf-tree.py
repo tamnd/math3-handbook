@@ -66,6 +66,8 @@ def cnf_tree(c):
         c.segment((NODES[i][0], y(NODES[i][1])), (NODES[k][0], y(NODES[k][1])), color="muted")
     c.point(root, r=2.0, color="accent")
     c.label(root, r"\omega^{\omega + 1} \cdot 2 + \omega^3 + 5", pos="above", color="accent")
-    for x, d, lab, leaf in NODES:
+    for k, (x, d, lab, leaf) in enumerate(NODES):
         c.point((x, y(d)), r=1.6, hollow=leaf)
-        c.label((x, y(d)), lab, pos="right" if not leaf else "below", size="small")
+        # a node with two children has an edge down to the right, so its label goes to the left
+        fork = sum(1 for i, _ in EDGES if i == k) >= 2
+        c.label((x, y(d)), lab, pos="below" if leaf else "left" if fork else "right", size="small")

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P3-probability-theory/10-martingales/summary.md
-source_hash: "1df54325"
+source_hash: "f244abd4"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,14 +16,16 @@ reviewed_by: ""
 
 ## Ký hiệu
 
-| Ký hiệu | Ý nghĩa |
-| --- | --- |
-| $(\mathcal{F}_n)$ | một bộ lọc |
-| $\mathcal{F}_\tau$ | σ-đại số của quá khứ tại thời điểm dừng $\tau$ |
-| $(H \cdot X)_n$ | phép biến đổi martingale của $X$ bởi $H$ |
-| $\tau \wedge n$, $\tau \vee \sigma$ | cực tiểu và cực đại |
-| $X_\tau$, $X^\tau_n = X_{\tau \wedge n}$ | giá trị tại $\tau$, và quá trình dừng |
-| $\rho$ | tỉ số $q/p$ trong bài toán phá sản của con bạc |
-| $r_i$, $k_i$ | xác suất phá sản và thời gian kéo dài trung bình xuất phát từ $i$ |
-| $A_n$, $\langle M \rangle_n$ | quá trình bù, và biến phân bậc hai khả đoán |
-| $\bar X_n$ | cực đại tích lũy $\max_{k \le n} X_k$ |
+| Ký hiệu | Ý nghĩa | Mục |
+| --- | --- | --- |
+| $(\mathcal{F}_n)$ | một bộ lọc | @sec:mart-martingales |
+| $\mathcal{F}_\tau$ | σ-đại số của quá khứ tại thời điểm dừng $\tau$ | @sec:mart-stopping |
+| $(H \cdot X)_n$ | phép biến đổi martingale của $X$ bởi $H$ | @sec:mart-transforms |
+| $\tau \wedge n$, $\tau \vee \sigma$ | cực tiểu và cực đại | @sec:mart-stopping |
+| $X_\tau$ | giá trị của $X$ tại thời điểm dừng $\tau$ | @sec:mart-stopping |
+| $X^\tau$ | quá trình $X$ dừng tại $\tau$, với $X^\tau_n = X_{\tau \wedge n}$ | @sec:mart-stopping |
+| $\rho$ | tỉ số $q/p$ trong bài toán phá sản của con bạc | @sec:mart-optional-stopping |
+| $r_i$, $k_i$ | xác suất phá sản và thời gian kéo dài trung bình xuất phát từ $i$ | @sec:mart-optional-stopping |
+| $A_n$ | quá trình bù trong phân tích Doob | @sec:mart-doob |
+| $\langle M \rangle_n$ | biến phân bậc hai khả đoán | @sec:mart-doob |
+| $\bar X_n$ | cực đại tích lũy $\max_{k \le n} X_k$ | @sec:mart-doob |

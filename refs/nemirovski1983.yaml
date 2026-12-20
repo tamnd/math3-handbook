@@ -1,0 +1,11 @@
+key: nemirovski1983
+type: book
+authors: [A. S. Nemirovsky, D. B. Yudin]
+title: Problem Complexity and Method Efficiency in Optimization
+publisher: John Wiley & Sons
+address: Chichester
+series: Wiley-Interscience Series in Discrete Mathematics
+year: 1983
+url: https://zbmath.org/?q=an:0501.90062
+open: false
+note: Translated from the Russian edition of 1979 by E. R. Dawson. Defines the complexity of a class of problems for methods that see only the values and gradients of the function, and proves lower bounds on it.

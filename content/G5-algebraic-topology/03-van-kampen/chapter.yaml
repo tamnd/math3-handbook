@@ -1,0 +1,5 @@
+title: The Seifert-van Kampen theorem
+budget: 34
+concepts: [free-product-of-groups, amalgamated-free-product, seifert-van-kampen-theorem, topological-graph, maximal-tree-of-graph, bouquet-of-circles, cell-attachment]
+figures: [g5-svk-opening, g5-svk-cayley-tree, g5-svk-cover, g5-svk-factorization, g5-svk-homotopy-grid, g5-svk-maximal-tree, g5-svk-attach-disc, g5-svk-surface-words, g5-svk-trefoil]
+sources: [poincare1895, dehn1911, nielsen1921, schreier1927, seifert1931, vankampen1933, brown1967, serre1980, stillwell1993, hatcher2002, mathlib2026]

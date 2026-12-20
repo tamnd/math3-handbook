@@ -59,6 +59,9 @@ ALT = ("A diagram of twelve subgroups in the shape of a butterfly. A and B are a
        "B*(A* ∩ B), mark the three isomorphic factor groups.")
 
 
+GAP = {"AB": 5.0, "D": 3.2}     # these two labels sit between two edges that open away from them
+
+
 @figure("a3-jh-butterfly", size=(FULL, 3.0), alt=ALT)
 def butterfly(c):
     for a, b in EDGES:
@@ -68,4 +71,4 @@ def butterfly(c):
             c.segment(POS[a], POS[b], color="muted", width=0.7)
     for k, p in POS.items():
         c.point(p, color="ink", r=1.9)
-        c.label(p, LAB[k], pos=SIDE[k], size="footnotesize")
+        c.label(p, LAB[k], pos=SIDE[k], size="footnotesize", gap=GAP.get(k, 2.2))

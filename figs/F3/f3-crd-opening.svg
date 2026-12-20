@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="175.18pt" height="176.54pt" viewBox="0 0 175.18 176.54">
 <!-- figure f3-crd-opening from figs/F3/f3-crd-opening.py, function opening; fig:crd-opening -->
-<metadata id="m3-figure">{"name": "f3-crd-opening", "source": "figs/F3/f3-crd-opening.py", "function": "opening", "labels": ["fig:crd-opening"], "sha256": "d978a770df5e95aee6ae95f7e2a0bf8cc0fe0abee9443607ee71643f5ac723e0", "alt": "A grid of 25 dots for the pairs (x, y) with x and y from 0 to 4, x to the right and y upward. A path in the accent colour joins the dots in the canonical order, and each dot carries its place, from 0 at the corner to 24. Light squares mark the shells: the path fills the square 1 x 1, then 2 x 2, then 3 x 3, and so on, before it leaves each square."}</metadata>
+<metadata id="m3-figure">{"name": "f3-crd-opening", "source": "figs/F3/f3-crd-opening.py", "function": "opening", "labels": ["fig:crd-opening"], "sha256": "9671b2feb88d466d9cf171bb90063dacb896ebff8da15fc402153db04cc42c9b", "alt": "A grid of 25 dots for the pairs (x, y) with x and y from 0 to 4, x to the right and y upward. A path in the accent colour joins the dots in the canonical order, and each dot carries its place, from 0 at the corner to 24. Light squares mark the shells: the path fills the square 1 x 1, then 2 x 2, then 3 x 3, and so on, before it leaves each square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -139,8 +139,8 @@
 <use xlink:href="#glyph-0-4" x="124.063" y="86.509"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="120.835" y="54.705"/>
-<use xlink:href="#glyph-0-5" x="124.063" y="54.705"/>
+<use xlink:href="#glyph-0-1" x="109.315" y="64.087"/>
+<use xlink:href="#glyph-0-5" x="112.543" y="64.087"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="25.582" y="22.963"/>

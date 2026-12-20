@@ -33,7 +33,8 @@ def tree(c):
             p0, p1 = (parent, -(depth - 1) * dy), (x, -depth * dy)
             c.segment(p0, p1, color="accent" if on else "muted", width=1.2 if on else 0.6)
             mid = ((p0[0] + p1[0]) / 2, (p0[1] + p1[1]) / 2)
-            c.label(mid, r"\mathsf{" + path[-1] + "}", pos="left" if path[-1] == "T" else "right",
+            side = "left" if path[-1] == "T" else "right"
+            c.label(mid, r"\mathsf{" + path[-1] + "}", pos=("above " + side) if depth == 1 else side,
                     color="accent" if on else "ink", size="footnotesize")
     for path, x in xs.items():
         on = path == PICK[:len(path)]

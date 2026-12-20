@@ -12,21 +12,30 @@ title: Summary
 
 ## Symbols
 
-| symbol | meaning |
-| --- | --- |
-| $P(x, A)$, $Pf$, $\mu P$, $PQ$ | a kernel, its action on a function and on a law, and a composition |
-| $\mathcal{N}(ax, 1)$ | the kernel of the AR(1) chain |
-| $\mathbb{P}_\mu$, $\mathbb{P}_x$, $\mathbb{E}_x$ | the law of the canonical chain from $\mu$ or from $x$, and its mean |
-| $\theta_n$ | the shift by $n$ steps of a path |
-| $\mathcal{F}_\tau$ | the σ-algebra of the events before a stopping time $\tau$ |
-| $T_y$, $H_A$ | the first visit to $y$ after time $0$, and the first time in $A$ |
-| $N_t$, $T_n$, $G_n$ | the count, the arrival times and the gaps of a Poisson process |
-| $\lambda$ | the rate of a Poisson process, or the arrival rate of a queue |
-| $A_t$, $R_t$, $L_t$ | the age, the residual time and the gap that covers $t$ |
-| $Q$, $q(x, y)$, $q(x)$ | a Q-matrix, its rates, and the rate out of $x$ |
-| $\Pi$, $Y_n$, $S_n$, $J_n$ | the jump matrix, the jump chain, the holding times and the jump times |
-| $P(t) = e^{tQ}$ | the transition matrices in continuous time |
-| $\pi$, $\Pi_\infty$ | a stationary law, and the matrix whose rows equal $\pi$ |
-| $\lambda_k$, $\mu_k$ | the birth and death rates |
-| $\mu$, $\rho$ | the service rate and the load $\lambda / \mu$ of a queue |
-| $L$, $W$ | the mean number in the system and the mean time in the system |
+| Symbol | Meaning | Section |
+| --- | --- | --- |
+| $P(x, A)$ | a Markov kernel, the probability to go from $x$ into $A$ | @sec:mkv-kernels |
+| $Pf$ | the function $x \mapsto \int f(y) \, P(x, dy)$ | @sec:mkv-kernels |
+| $\mu P$ | the law $B \mapsto \int P(x, B) \, \mu(dx)$ | @sec:mkv-kernels |
+| $PQ$ | the composition of two kernels | @sec:mkv-kernels |
+| $\mathcal{N}(ax, 1)$ | the kernel of the AR(1) chain | @sec:mkv-kernels |
+| $\mathbb{P}_\mu$ | the law of the canonical chain with the initial law $\mu$ | @sec:mkv-canonical |
+| $\mathbb{P}_x$ | the law of the canonical chain that starts at $x$ | @sec:mkv-canonical |
+| $\mathbb{E}_x$ | the expectation under $\mathbb{P}_x$ | @sec:mkv-canonical |
+| $\theta_n$ | the shift by $n$ steps of a path | @sec:mkv-canonical |
+| $\mathcal{F}_\tau$ | the σ-algebra of the events before a stopping time $\tau$ | @sec:mkv-strong-markov |
+| $T_y$, $H_A$ | the first visit to $y$ after time $0$, and the first time in $A$ | @sec:mkv-strong-markov |
+| $N_t$, $T_n$, $G_n$ | the count, the arrival times and the gaps of a Poisson process | @sec:mkv-poisson |
+| $\lambda$ | the rate of a Poisson process, or the arrival rate of a queue | @sec:mkv-poisson |
+| $A_t$ | the age at the time $t$ | @sec:mkv-poisson-operations |
+| $R_t$ | the residual time at the time $t$ | @sec:mkv-poisson-operations |
+| $L_t$ | the gap that covers $t$ | @sec:mkv-poisson-operations |
+| $Q$ | a Q-matrix | @sec:mkv-continuous-time |
+| $q(x, y)$, $q(x)$ | the rate of a jump from $x$ to $y$, and the rate out of $x$ | @sec:mkv-continuous-time |
+| $\Pi$, $Y_n$, $S_n$, $J_n$ | the jump matrix, the jump chain, the holding times and the jump times | @sec:mkv-continuous-time |
+| $e^{tQ}$ | the transition matrix $P(t)$ of a chain in continuous time | @sec:mkv-continuous-time |
+| $\pi$ | a stationary law | @sec:mkv-kernels |
+| $\Pi_\infty$ | the matrix whose rows equal a stationary law $\pi$ | @sec:mkv-continuous-time |
+| $\lambda_k$, $\mu_k$ | the birth and death rates | @sec:mkv-continuous-time |
+| $\mu$, $\rho$ | the service rate and the load $\lambda / \mu$ of a queue | @sec:mkv-queue |
+| $L$, $W$ | the mean number in the system and the mean time in the system | @sec:mkv-queue |

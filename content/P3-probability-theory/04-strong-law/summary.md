@@ -10,3 +10,13 @@ title: Summary
 - The finite mean cannot be dropped: if $\mathbb{E}[\lvert X_1 \rvert] = \infty$, then $\limsup_n \lvert S_n \rvert / n = \infty$ (@thm:slaw-converse), and the running means of Cauchy variables never settle. Nonnegative variables with an infinite mean have $S_n / n \to \infty$ (@prop:slaw-infinite-mean).
 - Uses: renewal counts have $N_t / t \to 1/\mu$ (@prop:slaw-renewal); the empirical distribution function converges uniformly (@prop:slaw-glivenko-cantelli); the information per symbol of a source tends to its entropy, which is $0.7219$ bits for a biased bit with $p = 0.2$.
 - The law of the iterated logarithm gives the exact size of the swings: $\limsup_n S_n / \sqrt{2 \sigma^2 n \log \log n} = 1$ (@prop:slaw-lil), stated here and proved in P4.
+
+## Symbols
+
+| Symbol | Meaning | Section |
+| --- | --- | --- |
+| $S_n$ | the partial sum $X_1 + \cdots + X_n$ | @sec:slaw-random-series |
+| $Y_n$ | the truncation $X_n \mathbf{1}\{\lvert X_n \rvert \le c\}$ | @sec:slaw-three-series |
+| $\varepsilon_n$ | independent random signs, each $1$ or $-1$ with the probability $\frac12$ | @sec:slaw-random-series |
+| $N_t$ | the number of renewals by the time $t$ | @sec:slaw-uses |
+| $F_n(x)$ | the empirical distribution function of $X_1, \ldots, X_n$ | @sec:slaw-uses |

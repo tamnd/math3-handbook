@@ -1,0 +1,12 @@
+key: nesterov1983
+type: article
+authors: [Yu. E. Nesterov]
+title: A method of solving a convex programming problem with convergence rate O(1/k^2)
+journal: Soviet Mathematics Doklady
+volume: 27
+year: 1983
+pages: 372-376
+publisher: American Mathematical Society
+url: https://zbmath.org/?q=an:0535.90071
+open: false
+note: Translated from Doklady Akademii Nauk SSSR 269 (1983), 543-547. Gives the accelerated gradient method with the sequence t_k and its rate O(1/k^2) for smooth convex functions.

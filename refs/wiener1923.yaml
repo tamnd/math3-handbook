@@ -1,0 +1,11 @@
+key: wiener1923
+type: article
+authors: [Norbert Wiener]
+title: Differential-space
+journal: Journal of Mathematics and Physics
+volume: 2
+year: 1923
+pages: 131-174
+doi: 10.1002/sapm192321131
+open: false
+note: Builds a measure on the space of continuous functions under which the increments are independent and Gaussian, the first rigorous construction of Brownian motion, and shows that almost every path is continuous.

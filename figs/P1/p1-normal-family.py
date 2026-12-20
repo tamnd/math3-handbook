@@ -31,7 +31,7 @@ def family(a, b):
     a.function(density(0, 1), -5, 5, color="accent", width=style.CURVE)
     a.function(density(2, 1), -5, 5, color="accent", width=style.VECTOR, dash="dashed")
     for mu, lab in ((-2, r"\mu = -2"), (0, r"\mu = 0"), (2, r"\mu = 2")):
-        a.label((mu, density(mu, 1)(mu)), lab, pos="above", size="scriptsize")
+        a.label((mu, density(mu, 1)(mu)), lab, pos="above", size="scriptsize", halo=True)
     a.axes(-5, 5, 0, 0.5, xlabel="x", ylabel="", xticks=[-4, -2, 0, 2, 4], yticks=(), zero="")
     a.caption = r"$\mathcal{N}(\mu, 1)$"
     b.function(density(0, 0.5), -5, 5, color="accent", width=style.CURVE)

@@ -4060,6 +4060,97 @@
   home: F6/07-adjoint-functor-theorems/06-aft-special
   prerequisites: [well-powered-category, coseparating-set, left-adjoint, preserves-limits, complete-category]
   mathlib: CategoryTheory.isRightAdjoint_of_preservesLimits_of_isCoseparating
+# F6 Chapter 8: Monads and their algebras
+- id: monad
+  term:
+    en: monad
+    vi: đơn tử
+  forms:
+    en: [monads]
+    vi: [các đơn tử]
+  home: F6/08-monads/02-mnd-definition
+  prerequisites: [functor, natural-transformation]
+  mathlib: CategoryTheory.Monad
+- id: comonad
+  term:
+    en: comonad
+    vi: đối đơn tử
+  forms:
+    en: [comonads]
+    vi: [các đối đơn tử]
+  home: F6/08-monads/02-mnd-definition
+  prerequisites: [monad]
+  mathlib: CategoryTheory.Comonad
+- id: monad-algebra
+  term:
+    en: algebra for a monad
+    vi: đại số trên một đơn tử
+  forms:
+    en: [algebra, algebras, algebras for a monad, T-algebra]
+    vi: [đại số, các đại số, các đại số trên một đơn tử]
+  home: F6/08-monads/03-mnd-algebras
+  prerequisites: [monad]
+  mathlib: CategoryTheory.Monad.Algebra
+- id: kleisli-category
+  term:
+    en: Kleisli category
+    vi: phạm trù Kleisli
+  forms:
+    en: [Kleisli categories]
+    vi: [các phạm trù Kleisli]
+  home: F6/08-monads/04-mnd-kleisli
+  prerequisites: [monad]
+  mathlib: CategoryTheory.Kleisli
+- id: eilenberg-moore-category
+  term:
+    en: Eilenberg-Moore category
+    vi: phạm trù Eilenberg-Moore
+  forms:
+    en: [Eilenberg-Moore categories]
+    vi: [các phạm trù Eilenberg-Moore]
+  home: F6/08-monads/04-mnd-kleisli
+  prerequisites: [monad-algebra]
+  mathlib: CategoryTheory.Monad.Algebra
+- id: comparison-functor
+  term:
+    en: comparison functor
+    vi: hàm tử so sánh
+  forms:
+    en: [comparison functors]
+    vi: [các hàm tử so sánh]
+  home: F6/08-monads/04-mnd-kleisli
+  prerequisites: [eilenberg-moore-category, adjunction]
+  mathlib: CategoryTheory.Monad.comparison
+- id: split-coequalizer
+  term:
+    en: split coequalizer
+    vi: bộ đối cân bằng chẻ
+  forms:
+    en: [split coequalizers]
+    vi: [các bộ đối cân bằng chẻ]
+  home: F6/08-monads/05-mnd-beck
+  prerequisites: [coequalizer, split-epimorphism]
+  mathlib: CategoryTheory.IsSplitCoequalizer
+- id: monadic-functor
+  term:
+    en: monadic functor
+    vi: hàm tử đơn tử
+  forms:
+    en: [monadic, monadic functors]
+    vi: [có tính đơn tử, các hàm tử đơn tử]
+  home: F6/08-monads/05-mnd-beck
+  prerequisites: [comparison-functor, equivalence-of-categories]
+  mathlib: CategoryTheory.MonadicRightAdjoint
+- id: beck-monadicity-theorem
+  term:
+    en: Beck's monadicity theorem
+    vi: định lý đơn tử của Beck
+  forms:
+    en: [Beck's theorem, monadicity theorem]
+    vi: [định lý Beck]
+  home: F6/08-monads/05-mnd-beck
+  prerequisites: [monadic-functor, split-coequalizer, creates-limits]
+  mathlib: CategoryTheory.Monad.monadicOfCreatesGSplitCoequalizers
 # F5 Chapter 2: Turing machines
 - id: turing-machine-model
   term:
@@ -4728,6 +4819,60 @@
     vi: [các họ quy nạp]
   home: F7/08-inductive-types/06-indt-families
   prerequisites: [inductive-type, dependent-function-type]
+- id: pi-type
+  term:
+    en: Π-type
+    vi: kiểu Π
+  forms:
+    en: [Π-types]
+  home: F7/07-dependent-types/02-dept-pi
+  prerequisites: [dependent-function-type, simply-typed-lambda-calculus]
+- id: sigma-type
+  term:
+    en: Σ-type
+    vi: kiểu Σ
+  forms:
+    en: [Σ-types]
+  home: F7/07-dependent-types/03-dept-sigma
+  prerequisites: [pi-type]
+- id: pure-type-system
+  term:
+    en: pure type system
+    vi: hệ kiểu thuần
+  forms:
+    en: [pure type systems]
+  home: F7/07-dependent-types/04-dept-cube
+  prerequisites: [pi-type]
+- id: lambda-cube
+  term:
+    en: λ-cube
+    vi: khối lập phương λ
+  home: F7/07-dependent-types/04-dept-cube
+  prerequisites: [pure-type-system, system-f]
+- id: calculus-of-constructions
+  term:
+    en: calculus of constructions
+    vi: phép tính các cấu trúc
+  home: F7/07-dependent-types/05-dept-coc
+  prerequisites: [lambda-cube]
+- id: conversion-rule
+  term:
+    en: conversion rule
+    vi: quy tắc chuyển đổi
+  home: F7/07-dependent-types/06-dept-checking
+  prerequisites: [definitional-equality, pi-type]
+- id: bidirectional-type-checking
+  term:
+    en: bidirectional type checking
+    vi: kiểm tra kiểu hai chiều
+  home: F7/07-dependent-types/06-dept-checking
+  prerequisites: [conversion-rule]
+- id: normalization-by-evaluation
+  term:
+    en: normalization by evaluation
+    vi: chuẩn hóa bằng định giá
+  home: F7/07-dependent-types/06-dept-checking
+  prerequisites: [conversion-rule]
 - id: many-one-reduction
   term:
     en: many-one reduction
@@ -4899,3 +5044,80 @@
     en: [theorem of Tennenbaum]
   home: F5/09-incompleteness-theorems/07-ginc-tennenbaum
   prerequisites: [nonstandard-model, overspill, recursively-inseparable]
+- id: arithmetical-hierarchy
+  term:
+    en: arithmetical hierarchy
+    vi: phân cấp số học
+  forms:
+    en: [hierarchy of Kleene and Mostowski]
+  home: F5/10-arithmetical-hierarchy/01-ahier-classes
+  prerequisites: [sigma-n-relation]
+- id: sigma-n-relation
+  term:
+    en: $\Sigma_n$ relation
+    vi: quan hệ Σₙ
+  forms:
+    en: [$\Sigma_n$ relations, $\Sigma_n$ set, $\Sigma_n$ sets, $\Pi_n$ relation, $\Pi_n$ relations, $\Pi_n$ set, $\Pi_n$ sets, $\Delta_n$ relation, $\Delta_n$ relations, $\Delta_n$ set, $\Delta_n$ sets]
+    vi: [quan hệ Πₙ, quan hệ Δₙ, tập Σₙ, tập Πₙ, tập Δₙ, quan hệ $\Sigma_n$, quan hệ $\Pi_n$, quan hệ $\Delta_n$, tập $\Sigma_n$, tập $\Pi_n$, tập $\Delta_n$]
+  home: F5/10-arithmetical-hierarchy/01-ahier-classes
+  prerequisites: [delta-zero-formula, decidable-set, sigma-one-formula, prenex-normal-form]
+- id: arithmetical-set
+  term:
+    en: arithmetical set
+    vi: tập số học
+  forms:
+    en: [arithmetical sets, arithmetical relation, arithmetical relations, arithmetical]
+    vi: [các tập số học]
+  home: F5/10-arithmetical-hierarchy/01-ahier-classes
+  prerequisites: [sigma-n-relation]
+- id: complete-set
+  term:
+    en: $\Gamma$-complete set
+    vi: tập Γ-đầy đủ
+  forms:
+    en: [$\Gamma$-complete, $\Sigma_n$-complete, $\Pi_n$-complete]
+    vi: [Γ-đầy đủ, tập $\Gamma$-đầy đủ, $\Gamma$-đầy đủ]
+  home: F5/10-arithmetical-hierarchy/02-ahier-index-sets
+  prerequisites: [sigma-n-relation, many-one-reduction]
+- id: oracle-machine
+  term:
+    en: oracle machine
+    vi: máy có lời sấm
+  forms:
+    en: [oracle machines, oracle program, oracle programs, oracle register machine]
+    vi: [chương trình có lời sấm]
+  home: F5/10-arithmetical-hierarchy/03-ahier-oracles
+  prerequisites: [register-program, kleene-t-predicate]
+- id: turing-reducible
+  term:
+    en: Turing reducible
+    vi: khả quy Turing
+  forms:
+    en: [Turing reduction, Turing reductions, Turing reducibility, computable in]
+    vi: [phép quy Turing]
+  home: F5/10-arithmetical-hierarchy/03-ahier-oracles
+  prerequisites: [oracle-machine, many-one-reduction]
+- id: use-principle
+  term:
+    en: use principle
+    vi: nguyên lý sử dụng
+  home: F5/10-arithmetical-hierarchy/03-ahier-oracles
+  prerequisites: [oracle-machine]
+- id: turing-jump
+  term:
+    en: Turing jump
+    vi: bước nhảy Turing
+  forms:
+    en: [jump of a set, the jump]
+    vi: [bước nhảy]
+  home: F5/10-arithmetical-hierarchy/04-ahier-jump
+  prerequisites: [oracle-machine, halting-set, one-one-reduction]
+- id: limit-computable
+  term:
+    en: limit computable
+    vi: tính được theo giới hạn
+  forms:
+    en: [limit computable function, limit computable set, limiting recursive]
+    vi: [hàm tính được theo giới hạn]
+  home: F5/10-arithmetical-hierarchy/06-ahier-limit
+  prerequisites: [decidable-set, indicator-function]

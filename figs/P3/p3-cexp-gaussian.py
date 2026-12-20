@@ -44,7 +44,7 @@ ALT = ("Two panels. (a) An elliptical cloud of dots tilted upward, with ten larg
 @figure("p3-cexp-gaussian", size=(FULL, 2.3), panels=2, share=False, aspect="auto", alt=ALT)
 def gaussian(a, b):
     a.axes(-3.5, 3.5, -3.5, 3.5, xlabel="y", ylabel="x", xticks=[-3, -2, -1, 1, 2, 3], yticks=[-3, -2, -1, 1, 2, 3],
-           over=0.2)
+           zero="", over=0.2)
     for y, x in zip(Y[:1000], X[:1000]):
         if abs(y) < 3.5 and abs(x) < 3.5:
             a.point((float(y), float(x)), color="light", r=0.6)

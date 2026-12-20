@@ -19,6 +19,18 @@ def at(k, r=R):
     return (r * math.cos(t), r * math.sin(t))
 
 
+def inner(i, d):
+    """The place for the name 3^i: at distance d from its hour, on the bisector of the arrows in and out."""
+    p, a, b = at(WALK[i], 0.94), at(WALK[(i - 1) % 6], 0.94), at(WALK[i + 1], 0.94)
+    u = [0.0, 0.0]
+    for q in (a, b):
+        n = math.hypot(q[0] - p[0], q[1] - p[1])
+        u = [u[0] + (q[0] - p[0]) / n, u[1] + (q[1] - p[1]) / n]
+    n = math.hypot(*u)                              # n = 2 cos(h), h = half the angle between the arrows
+    d = max(d, 0.085 / math.sqrt(1 - (n / 2) ** 2))  # keep the name clear of both arrows in a narrow angle
+    return (p[0] + d * u[0] / n, p[1] + d * u[1] / n)
+
+
 ALT = ("A circle with the hours 0 to 6, 0 at the top. Coloured arrows inside the circle go from 1 to 3, 3 to 2, 2 to "
        "6, 6 to 4, 4 to 5 and 5 back to 1: the powers of 3 modulo 7.")
 
@@ -33,5 +45,4 @@ def clock(c):
         p, q = at(WALK[i], 0.94), at(WALK[i + 1], 0.94)
         c.arrow(p, q, color="accent", width=0.7)
     for i in range(6):
-        x, y = at(WALK[i], 0.8)
-        c.label((x * 0.86, y * 0.86), f"3^{{{i}}}", pos="center", color="accent", size="scriptsize")
+        c.label(inner(i, 0.3), f"3^{{{i}}}", pos="center", color="accent", size="scriptsize")

@@ -1,0 +1,9 @@
+title: "Toán tử bị chặn và không gian đối ngẫu"
+budget: 30
+concepts: [integral-operator, volterra-operator, shift-operator, multiplication-operator, invertible-operator, normed-dual-space, dual-norm-normed, isometric-isomorphism]
+figures: [n7-bop-opening, n7-bop-shift, n7-bop-kernel, n7-bop-matrix-norm, n7-bop-volterra-powers, n7-bop-neumann, n7-bop-dual-c0, n7-bop-variation, n7-bop-range]
+sources: [fredholm1903, hilbert1904, hilbert1906, riesz1907, frechet1907, riesz1909, riesz1910, schur1911, riesz1918, banach1932, folland1999, brezis2011, mathlib2026]
+source: content/N7-functional-analysis/03-bounded-operators/chapter.yaml
+source_hash: "42b9b985"
+translator: agent
+reviewed_by: ""

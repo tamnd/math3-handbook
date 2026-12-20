@@ -1,0 +1,9 @@
+title: "Kiểu phụ thuộc: Π, Σ và khối lập phương λ"
+budget: 26
+concepts: [pi-type, sigma-type, pure-type-system, lambda-cube, calculus-of-constructions, conversion-rule, bidirectional-type-checking, normalization-by-evaluation]
+figures: [f7-dept-opening, f7-dept-pi, f7-dept-sigma, f7-dept-cube, f7-dept-pts, f7-dept-conversion, f7-dept-modes, f7-dept-nbe, f7-dept-elaboration]
+sources: [debruijn1970, martinlof1975, martinlof1984, coquand1988, barendregt1991, barendregt1992, coquand1996, nederpelt2014, berger1991, dunfield2021, pierce2000, girard1972, luo1994]
+source: content/F7-type-theory/07-dependent-types/chapter.yaml
+source_hash: "41ad9a80"
+translator: agent
+reviewed_by: ""

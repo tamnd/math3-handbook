@@ -52,6 +52,6 @@ def doob(a, b):
         if t > 0:
             b.point((lv, math.log10(t)), color="series1", r=1.5)
     b.label((30, math.log10(EABS / 30)), r"\text{Doob}", pos="above", size="footnotesize", color="series2")
-    b.label((22, math.log10(N / 484)), r"\text{Kolmogorov}", pos="below left", size="footnotesize",
+    b.label((29, math.log10(N / 841)), r"\text{Kolmogorov}", pos="below", size="footnotesize",
             color="series3")
     b.caption = r"$\mathbb{P}(\max_{k \le 100} \lvert S_k \rvert \ge l)$ and two bounds"

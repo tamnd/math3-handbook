@@ -1,0 +1,5 @@
+title: Brownian motion, a first look
+budget: 34
+concepts: [gaussian-process, brownian-motion, schauder-functions, wiener-measure, brownian-scaling, quadratic-variation]
+figures: [p3-brown-opening, p3-brown-covariance, p3-brown-levy, p3-brown-schauder, p3-brown-scaling, p3-brown-quadratic-variation, p3-brown-zoom, p3-brown-exit, p3-brown-reflection, p3-brown-maximum]
+sources: [bachelier1900, einstein1905, wiener1923, paley1933b, levy1948, donsker1951, dvoretzky1961, morters2010, durrett2019, billingsley1999, feller1968, mathlib2026]

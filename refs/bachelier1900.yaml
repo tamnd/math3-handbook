@@ -1,0 +1,11 @@
+key: bachelier1900
+type: article
+authors: [Louis Bachelier]
+title: Théorie de la spéculation
+journal: Annales scientifiques de l'École Normale Supérieure, 3e série
+volume: 17
+year: 1900
+pages: 21-86
+doi: 10.24033/asens.476
+open: true
+note: In French. Models the price of a bond on the Paris exchange as a limit of random walks, finds the Gaussian law with variance proportional to time and the law of the maximum by reflection.

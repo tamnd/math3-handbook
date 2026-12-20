@@ -64,9 +64,9 @@ def chapter_graph(c):
         x0, y0, x1, y1 = BOX[p]
         c.rounded_rect(x0, y0, x1, y1, 0.15, color="accent" if p == "I" else "ink", width=0.6,
                        fill=tint("accent", 0.88) if p == "I" else "white")
-        c.text((x0 + 0.2, y1 - 0.3), name, pos="right", color="accent")
+        c.text((x0 + 0.2, y1 - 0.34), name, pos="right", color="accent")
         for i, ch in enumerate(chapters):
-            c.text((x0 + 0.2, y1 - TOP - LINE * i - 0.15), ch, pos="right")
+            c.text((x0 + 0.2, y1 - TOP - LINE * i - 0.2), ch, pos="right")
     gap = 0.08
     for a, b in ARROWS:
         x0, y0, x1, y1 = BOX[a]

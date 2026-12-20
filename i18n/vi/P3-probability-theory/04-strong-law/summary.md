@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P3-probability-theory/04-strong-law/summary.md
-source_hash: "0c184507"
+source_hash: "93d57be1"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,3 +14,13 @@ reviewed_by: ""
 - Không thể bỏ giả thiết kỳ vọng hữu hạn: nếu $\mathbb{E}[\lvert X_1 \rvert] = \infty$ thì $\limsup_n \lvert S_n \rvert / n = \infty$ (@thm:slaw-converse), và các trung bình chạy của các biến Cauchy không bao giờ ổn định. Các biến không âm có kỳ vọng vô hạn có $S_n / n \to \infty$ (@prop:slaw-infinite-mean).
 - Ứng dụng: số lần đổi mới có $N_t / t \to 1/\mu$ (@prop:slaw-renewal); hàm phân phối thực nghiệm hội tụ đều (@prop:slaw-glivenko-cantelli); lượng thông tin trên mỗi ký hiệu của một nguồn tiến tới entropy của nguồn, bằng $0.7219$ bit cho một bit lệch với $p = 0.2$.
 - Luật logarit lặp cho cỡ chính xác của các dao động: $\limsup_n S_n / \sqrt{2 \sigma^2 n \log \log n} = 1$ (@prop:slaw-lil), được phát biểu ở đây và chứng minh trong P4.
+
+## Ký hiệu
+
+| Ký hiệu | Ý nghĩa | Mục |
+| --- | --- | --- |
+| $S_n$ | tổng riêng $X_1 + \cdots + X_n$ | @sec:slaw-random-series |
+| $Y_n$ | biến cắt cụt $X_n \mathbf{1}\{\lvert X_n \rvert \le c\}$ | @sec:slaw-three-series |
+| $\varepsilon_n$ | các dấu ngẫu nhiên độc lập, mỗi dấu bằng $1$ hoặc $-1$ với xác suất $\frac12$ | @sec:slaw-random-series |
+| $N_t$ | số lần đổi mới tính đến thời điểm $t$ | @sec:slaw-uses |
+| $F_n(x)$ | hàm phân phối thực nghiệm của $X_1, \ldots, X_n$ | @sec:slaw-uses |

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="220.51pt" height="161.79pt" viewBox="0 0 220.51 161.79">
 <!-- figure d2-ptid-durfee from figs/D2/d2-ptid-durfee.py, function durfee; fig:ptid-durfee -->
-<metadata id="m3-figure">{"name": "d2-ptid-durfee", "source": "figs/D2/d2-ptid-durfee.py", "function": "durfee", "labels": ["fig:ptid-durfee"], "sha256": "c218b1b230fc9c86d7fc5d412f58b1cb473fa91afabdb2525e1dd367cfa463f0", "alt": "A Ferrers diagram of 34 squares with rows of 8, 7, 6, 5, 3, 2, 2 and 1 squares. The top left 4 by 4 square is coloured as the Durfee square. The squares to its right form rows of 4, 3, 2 and 1, and the squares below it form rows of 3, 2, 2 and 1, each in its own colour."}</metadata>
+<metadata id="m3-figure">{"name": "d2-ptid-durfee", "source": "figs/D2/d2-ptid-durfee.py", "function": "durfee", "labels": ["fig:ptid-durfee"], "sha256": "f66531d8ebfe0b0b6c35969d04495a629f87a99eee9496034adea52e74fbbf37", "alt": "A Ferrers diagram of 34 squares with rows of 8, 7, 6, 5, 3, 2, 2 and 1 squares. The top left 4 by 4 square is coloured as the Durfee square. The squares to its right form rows of 4, 3, 2 and 1, and the squares below it form rows of 3, 2, 2 and 1, each in its own colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -74,6 +74,7 @@
 <path fill="#92cfc9" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 63.01 -117.72 L 82.63 -117.72 L 82.63 -137.34 L 63.01 -137.34 Z M 63.01 -117.72 " transform="matrix(0.998, 0, 0, -0.998, -40.718, 2.663)"/>
 <path fill="#92cfc9" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 43.4 -137.34 L 63.01 -137.34 L 63.01 -156.95 L 43.4 -156.95 Z M 43.4 -137.34 " transform="matrix(0.998, 0, 0, -0.998, -40.718, 2.663)"/>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 43.4 0 L 121.86 0 L 121.86 -78.46 L 43.4 -78.46 Z M 43.4 0 " transform="matrix(0.998, 0, 0, -0.998, -40.718, 2.663)"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 49.72 37.88 L 33.74 37.88 C 33.19 37.88 32.75 38.33 32.75 38.88 L 32.75 44.74 C 32.75 45.29 33.19 45.73 33.74 45.73 L 49.72 45.73 C 50.27 45.73 50.71 45.29 50.71 44.74 L 50.71 38.88 C 50.71 38.33 50.27 37.88 49.72 37.88 Z M 49.72 37.88 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="34.236" y="44.226"/>
 </g>

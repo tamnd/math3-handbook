@@ -6,6 +6,8 @@ subgroups as sets, checks the lattice, and checks that the two marked paths have
 5, 3, 2, 2.
 """
 
+import math
+
 from mhb.figlib import FULL, figure
 
 N = 60
@@ -43,18 +45,32 @@ def name(d):
     return rf"\langle {N // d}\rangle"
 
 
+SIDE = {12: "left", 5: "right"}     # these two labels sit beside a coloured path; put them on its free side
+CENTRE = (0.0, 1.6)
+
+
+def outward(p, q):
+    """The angle (degrees) of the normal of the segment pq that points away from the centre of the lattice."""
+    nx, ny = p[1] - q[1], q[0] - p[0]
+    mx, my = (p[0] + q[0]) / 2 - CENTRE[0], (p[1] + q[1]) / 2 - CENTRE[1]
+    if nx * mx + ny * my < 0:
+        nx, ny = -nx, -ny
+    return math.degrees(math.atan2(ny, nx))
+
+
 @figure("a3-jh-opening", size=(FULL, 3.4), alt=ALT)
 def opening(c):
     for d, e in EDGES:
         c.segment(POS[d], POS[e], color="light", width=0.6)
-    for path, f, col, side in ((PATH_A, FA, "series1", "right"), (PATH_B, FB, "series2", "left")):
+    for path, f, col in ((PATH_A, FA, "series1"), (PATH_B, FB, "series2")):
         for i in range(4):
             p, q = POS[path[i]], POS[path[i + 1]]
             c.segment(p, q, color=col, width=1.6)
             mid = ((p[0] + q[0]) / 2, (p[1] + q[1]) / 2)
-            c.label(mid, rf"\mathbb{{Z}}/{f[i]}", pos=side, size="footnotesize", color=col)
+            c.label(mid, rf"\mathbb{{Z}}/{f[i]}", pos=outward(p, q), size="footnotesize", color=col)
     for d in DIVS:
         c.point(POS[d], color="ink", r=1.8)
         x = POS[d][0]
         pos = "above" if d == N else ("below" if d == 1 else ("left" if x < -2 else ("right" if x > 2 else "above right")))
+        pos = SIDE.get(d, pos)
         c.label(POS[d], name(d), pos=pos, size="scriptsize")

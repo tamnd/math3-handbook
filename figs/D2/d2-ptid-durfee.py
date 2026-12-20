@@ -32,6 +32,6 @@ def durfee(c):
             c.polygon([(j, -i), (j + 1, -i), (j + 1, -i - 1), (j, -i - 1)], fill=colour(i, j), color="ink",
                       width=style.CTRL)
     c.polygon([(0, 0), (K, 0), (K, -K), (0, -K)], color="ink", width=style.CURVE)
-    c.label((K / 2, -K / 2), r"4 \times 4", pos="center", size="footnotesize")
+    c.label((K / 2, -K / 2), r"4 \times 4", pos="center", size="footnotesize", halo=True)
     c.label((8.3, -1.5), r"\text{at most 4 rows}", pos="right", size="footnotesize", color="series2")
     c.label((3.3, -6.5), r"\text{parts at most 4}", pos="right", size="footnotesize", color="series3")

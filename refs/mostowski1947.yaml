@@ -1,0 +1,12 @@
+key: mostowski1947
+type: article
+authors: [Andrzej Mostowski]
+last_names: [Mostowski]
+title: On definable sets of positive integers
+journal: Fundamenta Mathematicae
+volume: 34
+year: 1947
+pages: 81-112
+doi: 10.4064/fm-34-1-81-112
+open: true
+note: Finds the classification of arithmetically definable sets by quantifier prefixes independently of Kleene, and relates it to the projective hierarchy of descriptive set theory.

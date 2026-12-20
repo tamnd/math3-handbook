@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.15pt" height="147.93pt" viewBox="0 0 372.15 147.93">
 <!-- figure p1-mgf-sum from figs/P1/p1-mgf-sum.py, function mgf_sum; fig:gf-mgf-sum -->
-<metadata id="m3-figure">{"name": "p1-mgf-sum", "source": "figs/P1/p1-mgf-sum.py", "function": "mgf_sum", "labels": ["fig:gf-mgf-sum"], "sha256": "d3cfab8554e812596f39b0c552f880763ff58b389452aeb4477ee742dc9fbef5", "alt": "Two panels. (a) A density that falls from 1 at the origin, and a density that starts at 0, rises to a peak at 1 and falls. (b) Two increasing curves through (0, 1); the lower one is the mgf of one exponential variable and the upper one, its square, is the mgf of the sum."}</metadata>
+<metadata id="m3-figure">{"name": "p1-mgf-sum", "source": "figs/P1/p1-mgf-sum.py", "function": "mgf_sum", "labels": ["fig:gf-mgf-sum"], "sha256": "91e68c4c0dbc309204ec3d7a8d60045161d7cd3eb7d1ae7d181d32e4ae5c71ae", "alt": "Two panels. (a) A density that falls from 1 at the origin, and a density that starts at 0, rises to a peak at 1 and falls. (b) Two increasing curves through (0, 1); the lower one is the mgf of one exponential variable and the upper one, its square, is the mgf of the sum."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -281,19 +281,19 @@
 <use xlink:href="#glyph-1-8" x="270.989" y="19.939"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="297.413" y="75.308"/>
-<use xlink:href="#glyph-2-3" x="300.649" y="75.308"/>
-<use xlink:href="#glyph-2-4" x="304.301" y="75.308"/>
-<use xlink:href="#glyph-2-2" x="306.779" y="75.308"/>
+<use xlink:href="#glyph-2-2" x="329.964" y="75.308"/>
+<use xlink:href="#glyph-2-3" x="333.2" y="75.308"/>
+<use xlink:href="#glyph-2-4" x="336.853" y="75.308"/>
+<use xlink:href="#glyph-2-2" x="339.33" y="75.308"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="311.559" y="75.308"/>
+<use xlink:href="#glyph-2-5" x="344.11" y="75.308"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-6" x="317.612" y="75.308"/>
+<use xlink:href="#glyph-2-6" x="350.163" y="75.308"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-7" x="319.72" y="75.308"/>
+<use xlink:href="#glyph-2-7" x="352.272" y="75.308"/>
 </g>
 <g fill="#2c2c96">
 <use xlink:href="#glyph-2-2" x="286.771" y="51.606"/>

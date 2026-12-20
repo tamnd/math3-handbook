@@ -1,0 +1,6 @@
+# The labels of figs/T4/t4-eccr-exchange.py in Vietnamese.
+'Alice': 'Alice'
+'secret $a = 6$': 'bí mật $a = 6$'
+'Bob': 'Bob'
+'secret $b = 11$': 'bí mật $b = 11$'
+'Eve sees $E$, $G$, $A$, $B$': 'Eve thấy $E$, $G$, $A$, $B$'

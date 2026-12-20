@@ -45,7 +45,7 @@ For $g \in L^\infty[0, 1]$, $\lVert M_g \rVert = \lVert g \rVert_\infty$.
 Section 3.1 gave $\lVert M_g \rVert \le \lVert g \rVert_\infty$. Let $0 < c < \lVert g \rVert_\infty$. By @def:lsp-ess-sup the set $A = \{ x : |g(x)| > c \}$ has measure $m(A) > 0$. Let $f = \mathbb{1}_A$. Then $\lVert M_g f \rVert^2 = \int_A g^2 \ge c^2 m(A) = c^2 \lVert f \rVert^2$. So $\lVert M_g \rVert \ge c$ for each such $c$.
 :::
 
-For $M$ the norm is $1$, but no $f \ne 0$ has $\lVert M f \rVert = \lVert f \rVert$. Indeed $x^2 f(x)^2 < f(x)^2$ wherever $0 < x < 1$ and $f(x) \ne 0$, so $\lVert M f \rVert < \lVert f \rVert$. The functions $f_n = \sqrt{n} \, \mathbb{1}_{[1 - 1/n, 1]}$ have $\lVert f_n \rVert = 1$ and $\lVert M f_n \rVert \ge 1 - 1/n$. They put their mass near $x = 1$, where $g$ is largest.
+For $M$ the norm is $1$, but no $f \ne 0$ has $\lVert M f \rVert = \lVert f \rVert$. Indeed $x^2 f(x)^2 < f(x)^2$ wherever $0 < x < 1$ and $f(x) \ne 0$, so $\lVert M f \rVert < \lVert f \rVert$. The functions $f_n = \sqrt{n} \, \mathbb{1}_{[1 - 1/n, 1]}$ have $\lVert f_n \rVert = 1$ and $\lVert M f_n \rVert \ge 1 - 1/n$. They put their mass near $x = 1$, where $x$ is largest.
 
 ## The Volterra operator
 

@@ -31,7 +31,7 @@ def venn_two(a, b, c, d):
     shade(c, CIRCLES, (True, False))
     fill_outside(d, [CIRCLES[0]], BOX)
     for cv in (a, b, c, d):
-        outlines(cv, CIRCLES, BOX, names=("A", "B", "U"), name_at=((-0.55, 0.62), (1.72, 0.62), (2.27, 1.07)))
+        outlines(cv, CIRCLES, BOX, names=("A", "B", "U"), name_at=((-0.55, 0.45), (1.72, 0.45), (2.27, 1.07)))
     a.caption = r"$A \cup B$"
     b.caption = r"$A \cap B$"
     c.caption = r"$A \setminus B$"

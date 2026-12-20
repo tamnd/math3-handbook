@@ -41,5 +41,5 @@ def tailbound(a, b):
     b.function(lambda u: tail(u) if u > 0 else 0.0, 0, 2, n=201, color="series1", width=0.9)
     b.label((1.25, 0.88), r"\textstyle \frac1u \int_{-u}^{u} (1 - \varphi)", pos="left", size="footnotesize",
             color="series2")
-    b.label((1.4, 0.37), r"\mathbb{P}(\lvert X \rvert > 2/u)", pos="below", size="footnotesize", color="series1")
+    b.label((1.4, 0.33), r"\mathbb{P}(\lvert X \rvert > 2/u)", pos="below", size="footnotesize", color="series1")
     b.caption = "the tail and its bound"

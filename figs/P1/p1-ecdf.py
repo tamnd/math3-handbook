@@ -53,6 +53,6 @@ def ecdf(c):
         c.construction((x, H * k / N), (x, H * (k + 1) / N))
         c.tick((x, 0), (0, 1), length=4, color="ink")
     c.segment((XD, H * YN), (XD, H * YF), color="accent", width=2.0)
-    c.label((XD, H * (YN + YF) / 2), "D", pos="left", color="accent", gap=4)
+    c.label((XD, H * (YN + YF) / 2), "D", pos="below right", color="accent", gap=4)
     c.label((XM, H * F(XM)), "F", pos="below", color="muted", gap=4)
     c.label((XS[-1] + 0.05, H), "F_{20}", pos="above")

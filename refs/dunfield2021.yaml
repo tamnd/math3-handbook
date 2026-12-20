@@ -1,0 +1,12 @@
+key: dunfield2021
+type: article
+authors: [Jana Dunfield, Neel Krishnaswami]
+title: Bidirectional typing
+venue: ACM Computing Surveys
+volume: 54
+number: 5
+pages: 1-38
+year: 2021
+doi: 10.1145/3450952
+open: false
+note: A survey of bidirectional type checking, with the modes of checking and inference, where to put annotations, and the soundness and completeness of the bidirectional rules.

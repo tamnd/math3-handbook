@@ -29,7 +29,8 @@ def mountain(c):
         else:
             c.segment(p, q, color="series1", width=style.CURVE)
     for i in range(N):
-        c.point(((i + 1) * sx, W[i] * 0.4), str(W[i]), pos="above", size="footnotesize")
+        valley = 0 < i < N - 1 and W[i - 1] > W[i] < W[i + 1]
+        c.point(((i + 1) * sx, W[i] * 0.4), str(W[i]), pos="below" if valley else "above", size="footnotesize")
         lab = rf"\mathbf{{{i + 1}}}" if i + 1 in DES else str(i + 1)
         c.label(((i + 1) * sx, 0), lab, pos="below", size="footnotesize",
                 color="series2" if i + 1 in DES else "muted")

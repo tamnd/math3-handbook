@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/G4-manifolds/11-frobenius/notes.md
-source_hash: "dd510c4b"
+source_hash: "5f8012f8"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Reeb sáng lập ngành nghiên cứu phân lá trong luận án của ông dư�
 
 ## Đi tiếp từ đây
 
-Chương 12 dùng định lý Frobenius để tìm nhóm con liên thông của một nhóm Lie có đại số Lie cho trước. Các trường bất biến trái nhận giá trị trong một đại số con sinh ra một phân bố đối hợp, và lá đi qua phần tử đơn vị là nhóm con đó. G8 đặt các liên thông lên các phân thớ vectơ. Một liên thông xác định một phân bố gồm các mặt phẳng nằm ngang, và độ cong của nó đo mức độ các mặt phẳng này không đối hợp. Các cấu trúc tiếp xúc, mà $\ker(dz - y \, dx)$ là mô hình địa phương, là đối tượng của hình học tiếp xúc trong G16. Chiếc xe của @sec:frb-holonomy là một ví dụ đầu tiên của lý thuyết điều khiển trong N27, nơi định lý Chow là phép kiểm tra cơ bản cho tính điều khiển được.
+Chương 12 dùng định lý Frobenius để tìm nhóm con liên thông của một nhóm Lie có đại số Lie cho trước. Các trường bất biến trái nhận giá trị trong một đại số con sinh ra một phân bố đối hợp, và lá đi qua phần tử đơn vị là nhóm con đó. G8 đặt các liên thông lên các phân thớ vectơ. Một liên thông xác định một phân bố gồm các mặt phẳng nằm ngang, và độ cong của nó đo mức độ các mặt phẳng này không đối hợp. Các cấu trúc tiếp xúc, mà $\ker(dz - y \, dx)$ là mô hình địa phương, là đối tượng của hình học tiếp xúc trong G16. Chiếc xe của @sec:frb-holonomy là một ví dụ đầu tiên của lý thuyết điều khiển trong C24, nơi định lý Chow là phép kiểm tra cơ bản cho tính điều khiển được.
 
 ## Sách khác
 

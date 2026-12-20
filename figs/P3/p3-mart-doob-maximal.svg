@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.16pt" height="155.42pt" viewBox="0 0 374.16 155.42">
 <!-- figure p3-mart-doob-maximal from figs/P3/p3-mart-doob-maximal.py, function doob; fig:mart-doob-maximal -->
-<metadata id="m3-figure">{"name": "p3-mart-doob-maximal", "source": "figs/P3/p3-mart-doob-maximal.py", "function": "doob", "labels": ["fig:mart-doob-maximal"], "sha256": "65b6e696044f6a8c3d0403e62d4c10833bf73694be48a56c1fbe17d904f301a7", "alt": "Two panels. (a) A jagged path of the absolute value of a walk, and a staircase above it for the running maximum. (b) On a log scale, dots for the tail of the maximum fall steeply; a solid curve for Doob's bound falls slowly, and a dashed curve for Kolmogorov's bound falls faster but stays above the dots."}</metadata>
+<metadata id="m3-figure">{"name": "p3-mart-doob-maximal", "source": "figs/P3/p3-mart-doob-maximal.py", "function": "doob", "labels": ["fig:mart-doob-maximal"], "sha256": "649f3384cf17eaf9738393bea3f9f84a5e16f6eec6990d76d1d83a2ee065bd48", "alt": "Two panels. (a) A jagged path of the absolute value of a walk, and a staircase above it for the running maximum. (b) On a log scale, dots for the tail of the maximum fall steeply; a solid curve for Doob's bound falls slowly, and a dashed curve for Kolmogorov's bound falls faster but stays above the dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -316,22 +316,22 @@
 <use xlink:href="#glyph-3-5" x="342.258" y="41.575"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-3-6" x="264.197" y="57.309"/>
+<use xlink:href="#glyph-3-6" x="313.632" y="64.51"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-3-4" x="269.104" y="57.309"/>
-<use xlink:href="#glyph-3-7" x="273.106" y="57.309"/>
-<use xlink:href="#glyph-3-0" x="275.203" y="57.309"/>
-<use xlink:href="#glyph-3-4" x="281.475" y="57.309"/>
-<use xlink:href="#glyph-3-8" x="285.477" y="57.309"/>
-<use xlink:href="#glyph-3-4" x="289.448" y="57.309"/>
-<use xlink:href="#glyph-3-9" x="293.45" y="57.309"/>
+<use xlink:href="#glyph-3-4" x="318.539" y="64.51"/>
+<use xlink:href="#glyph-3-7" x="322.541" y="64.51"/>
+<use xlink:href="#glyph-3-0" x="324.637" y="64.51"/>
+<use xlink:href="#glyph-3-4" x="330.91" y="64.51"/>
+<use xlink:href="#glyph-3-8" x="334.912" y="64.51"/>
+<use xlink:href="#glyph-3-4" x="338.882" y="64.51"/>
+<use xlink:href="#glyph-3-9" x="342.884" y="64.51"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-3-4" x="296.34" y="57.309"/>
+<use xlink:href="#glyph-3-4" x="345.775" y="64.51"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-3-10" x="300.286" y="57.309"/>
+<use xlink:href="#glyph-3-10" x="349.721" y="64.51"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-4-0" x="216.42" y="147.145"/>

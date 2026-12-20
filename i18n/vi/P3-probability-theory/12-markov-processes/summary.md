@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P3-probability-theory/12-markov-processes/summary.md
-source_hash: "42845db2"
+source_hash: "ae06f7fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,21 +16,30 @@ reviewed_by: ""
 
 ## Ký hiệu
 
-| Ký hiệu | Ý nghĩa |
-| --- | --- |
-| $P(x, A)$, $Pf$, $\mu P$, $PQ$ | một hạch, tác động của nó lên một hàm và lên một phân phối, và một phép hợp thành |
-| $\mathcal{N}(ax, 1)$ | hạch của xích AR(1) |
-| $\mathbb{P}_\mu$, $\mathbb{P}_x$, $\mathbb{E}_x$ | phân phối của xích chính tắc xuất phát từ $\mu$ hoặc từ $x$, và trung bình theo phân phối đó |
-| $\theta_n$ | phép dịch một quỹ đạo đi $n$ bước |
-| $\mathcal{F}_\tau$ | σ-đại số của các biến cố trước một thời điểm dừng $\tau$ |
-| $T_y$, $H_A$ | lần thăm đầu tiên tới $y$ sau thời điểm $0$, và thời điểm đầu tiên ở trong $A$ |
-| $N_t$, $T_n$, $G_n$ | số đếm, các thời điểm đến và các khoảng cách của một quá trình Poisson |
-| $\lambda$ | cường độ của một quá trình Poisson, hoặc cường độ đến của một hàng đợi |
-| $A_t$, $R_t$, $L_t$ | tuổi, thời gian còn lại và khoảng cách phủ $t$ |
-| $Q$, $q(x, y)$, $q(x)$ | một ma trận Q, các tốc độ của nó, và tốc độ rời khỏi $x$ |
-| $\Pi$, $Y_n$, $S_n$, $J_n$ | ma trận nhảy, xích nhảy, các thời gian lưu và các thời điểm nhảy |
-| $P(t) = e^{tQ}$ | các ma trận chuyển thời gian liên tục |
-| $\pi$, $\Pi_\infty$ | một phân phối dừng, và ma trận có các hàng bằng $\pi$ |
-| $\lambda_k$, $\mu_k$ | các tốc độ sinh và tốc độ chết |
-| $\mu$, $\rho$ | tốc độ phục vụ và cường độ tải $\lambda / \mu$ của một hàng đợi |
-| $L$, $W$ | số khách trung bình trong hệ thống và thời gian trung bình trong hệ thống |
+| Ký hiệu | Ý nghĩa | Mục |
+| --- | --- | --- |
+| $P(x, A)$ | một hạch Markov, xác suất đi từ $x$ vào $A$ | @sec:mkv-kernels |
+| $Pf$ | hàm $x \mapsto \int f(y) \, P(x, dy)$ | @sec:mkv-kernels |
+| $\mu P$ | phân phối $B \mapsto \int P(x, B) \, \mu(dx)$ | @sec:mkv-kernels |
+| $PQ$ | hợp thành của hai hạch | @sec:mkv-kernels |
+| $\mathcal{N}(ax, 1)$ | hạch của xích AR(1) | @sec:mkv-kernels |
+| $\mathbb{P}_\mu$ | phân phối của xích chính tắc với phân phối ban đầu $\mu$ | @sec:mkv-canonical |
+| $\mathbb{P}_x$ | phân phối của xích chính tắc xuất phát từ $x$ | @sec:mkv-canonical |
+| $\mathbb{E}_x$ | kỳ vọng theo $\mathbb{P}_x$ | @sec:mkv-canonical |
+| $\theta_n$ | phép dịch một quỹ đạo đi $n$ bước | @sec:mkv-canonical |
+| $\mathcal{F}_\tau$ | σ-đại số của các biến cố trước một thời điểm dừng $\tau$ | @sec:mkv-strong-markov |
+| $T_y$, $H_A$ | lần thăm đầu tiên tới $y$ sau thời điểm $0$, và thời điểm đầu tiên ở trong $A$ | @sec:mkv-strong-markov |
+| $N_t$, $T_n$, $G_n$ | số đếm, các thời điểm đến và các khoảng cách của một quá trình Poisson | @sec:mkv-poisson |
+| $\lambda$ | cường độ của một quá trình Poisson, hoặc cường độ đến của một hàng đợi | @sec:mkv-poisson |
+| $A_t$ | tuổi tại thời điểm $t$ | @sec:mkv-poisson-operations |
+| $R_t$ | thời gian còn lại tại thời điểm $t$ | @sec:mkv-poisson-operations |
+| $L_t$ | khoảng cách phủ $t$ | @sec:mkv-poisson-operations |
+| $Q$ | một ma trận Q | @sec:mkv-continuous-time |
+| $q(x, y)$, $q(x)$ | tốc độ nhảy từ $x$ tới $y$, và tốc độ rời khỏi $x$ | @sec:mkv-continuous-time |
+| $\Pi$, $Y_n$, $S_n$, $J_n$ | ma trận nhảy, xích nhảy, các thời gian lưu và các thời điểm nhảy | @sec:mkv-continuous-time |
+| $e^{tQ}$ | ma trận chuyển $P(t)$ của một xích thời gian liên tục | @sec:mkv-continuous-time |
+| $\pi$ | một phân phối dừng | @sec:mkv-kernels |
+| $\Pi_\infty$ | ma trận có các hàng bằng một phân phối dừng $\pi$ | @sec:mkv-continuous-time |
+| $\lambda_k$, $\mu_k$ | các tốc độ sinh và tốc độ chết | @sec:mkv-continuous-time |
+| $\mu$, $\rho$ | tốc độ phục vụ và cường độ tải $\lambda / \mu$ của một hàng đợi | @sec:mkv-queue |
+| $L$, $W$ | số khách trung bình trong hệ thống và thời gian trung bình trong hệ thống | @sec:mkv-queue |

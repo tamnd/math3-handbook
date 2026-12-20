@@ -1,0 +1,11 @@
+key: vonneumann1929
+type: article
+authors: [John von Neumann]
+title: "Über die analytischen Eigenschaften von Gruppen linearer Transformationen und ihrer Darstellungen"
+journal: Mathematische Zeitschrift
+volume: 30
+year: 1929
+pages: 3-42
+doi: 10.1007/BF01187749
+open: false
+note: In German. Proves that a closed group of invertible matrices is an analytic manifold, with the exponential map and the set of matrices A with e^{tA} in the group for all t. This is the closed subgroup theorem for matrix groups.

@@ -1,3 +1,10 @@
 # The labels of figs/F7/f7-indt-w-tree.py in Vietnamese.
 "the number 2": "số 2"
 "node leaf 5 (node leaf 6 leaf)": "node leaf 5 (node leaf 6 leaf)"
+'$\mathrm{succ}$': '$\mathrm{succ}$'
+'$\mathrm{zero}$': '$\mathrm{zero}$'
+'$\mathrm{some}\,5$': '$\mathrm{some}\,5$'
+'$\mathrm{false}$': '$\mathrm{false}$'
+'$\mathrm{none}$': '$\mathrm{none}$'
+'$\mathrm{true}$': '$\mathrm{true}$'
+'$\mathrm{some}\,6$': '$\mathrm{some}\,6$'

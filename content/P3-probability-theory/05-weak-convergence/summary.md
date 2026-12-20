@@ -10,3 +10,15 @@ title: Summary
 - Skorokhod's representation: on the line, $X_n = F_n^{-1}(U)$ and $X = F^{-1}(U)$ give $X_n \to X$ almost surely (@prop:wconv-skorokhod-real), and the same holds on a Polish space (@thm:wconv-skorokhod). With it, $X_n \Rightarrow X$ and uniform integrability give $\mathbb{E}[X_n] \to \mathbb{E}[X]$ (@prop:wconv-ui-means).
 - Slutsky's lemma (@thm:wconv-slutsky): if $X_n \Rightarrow X$ and $Y_n \to c$ in probability, then $X_n + Y_n \Rightarrow X + c$, $X_n Y_n \Rightarrow cX$ and $X_n / Y_n \Rightarrow X / c$ for $c \ne 0$. The t statistic tends in law to the normal law for each law with a finite variance.
 - The Lévy distance (@def:wconv-levy-distance) metrizes weak convergence on the line, and the Lévy-Prokhorov distance does so on a separable metric space (@prop:wconv-metric). The Kolmogorov distance does not, since $\delta_{1/n}$ stays at the distance $1$ from $\delta_0$. For the standardized binomial count both distances fall like $1/\sqrt{n}$.
+
+## Symbols
+
+| Symbol | Meaning | Section |
+| --- | --- | --- |
+| $\mu_n \Rightarrow \mu$, $X_n \Rightarrow X$ | weak convergence of laws, and convergence in law | @sec:wconv-histograms |
+| $\mathcal{B}(S)$ | the Borel σ-algebra of a metric space $S$ | @sec:wconv-histograms |
+| $C_b(S)$ | the bounded continuous functions on $S$ | @sec:wconv-histograms |
+| $\partial A$ | the boundary of a set $A$ | @sec:wconv-portmanteau |
+| $L(F, G)$ | the Lévy distance of two distribution functions | @sec:wconv-slutsky |
+| $A^\varepsilon$ | the points at a distance less than $\varepsilon$ from $A$ | @sec:wconv-slutsky |
+| $\pi(\mu, \nu)$ | the Lévy-Prokhorov distance of two laws | @sec:wconv-slutsky |

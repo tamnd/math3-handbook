@@ -1,0 +1,10 @@
+key: soare2016
+type: book
+authors: [Robert I. Soare]
+last_names: [Soare]
+title: "Turing Computability: Theory and Applications"
+publisher: Springer
+year: 2016
+doi: 10.1007/978-3-642-31933-4
+open: false
+note: A modern text on computability with oracle machines, the jump, the arithmetical hierarchy, the limit lemma, the index sets and the priority method.

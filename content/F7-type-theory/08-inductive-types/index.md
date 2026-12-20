@@ -26,4 +26,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-From F4 you need inductive types and their recursors in Lean (@sec:typ-inductive, @def:typ-recursor, @thm:typ-nat-rec) and structures ([[structure-type|structure types]]). From Chapter 2 you need Tait's method (@sec:stlc-tait) and the step to System T (@sec:stlc-expressive). From Chapter 7 you need the dependent function type $(x : A) \to B$, from F1 recursion on ℕ, and from F3 well-founded relations.
+From F4 you need inductive types and their recursors in Lean (@sec:typ-inductive, @def:typ-recursor, @thm:typ-nat-rec) and structures ([[structure-type|structure types]]). From Chapter 2 you need Tait's method (@sec:stlc-tait) and the step to System T (@sec:stlc-expressive). From Chapter 7 you need the dependent function type $(x : A) \to B$ (@def:dept-pi) and the Σ-type (@def:dept-sigma), from F1 recursion on ℕ, and from F3 well-founded relations.

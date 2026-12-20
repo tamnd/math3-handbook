@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P3-probability-theory/08-large-deviations/summary.md
-source_hash: "ee755f74"
+source_hash: "1598567b"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,17 +17,18 @@ reviewed_by: ""
 
 ## Ký hiệu
 
-| Ký hiệu | Ý nghĩa |
-| --- | --- |
-| $\Lambda(\theta)$ | hàm sinh tích lũy $\log \mathbb{E}[e^{\theta X}]$ |
-| $D_\Lambda$ | tập các $\theta$ với $\Lambda(\theta) < \infty$ |
-| $I(x)$ | hàm tốc độ, biến đổi Legendre của $\Lambda$ |
-| $\mu_\theta$, $\mathbb{P}_\theta$ | phân phối nghiêng và xác suất nghiêng |
-| $W$ | trọng số $e^{-\theta S_n + n\Lambda(\theta)}$ |
-| $r$, $s$ | cận dưới cốt yếu và cận trên cốt yếu của $X_1$ |
-| $H(\nu \mid \mu)$ | entropy tương đối của $\nu$ đối với $\mu$ |
-| $h(\nu)$ | entropy $-\sum_a \nu_a \log \nu_a$ |
-| $L_n$, $T_n(\nu)$ | phân phối thực nghiệm và lớp kiểu của $\nu$ |
-| $\Delta$ | đơn hình các phân phối trên một bảng chữ cái hữu hạn |
-| $\psi(u)$, $R$ | xác suất phá sản và số mũ Lundberg |
-| $C$ | thông tin Chernoff của hai phân phối |
+| Ký hiệu | Ý nghĩa | Mục |
+| --- | --- | --- |
+| $\Lambda(\theta)$ | hàm sinh tích lũy $\log \mathbb{E}[e^{\theta X}]$ | @sec:ldev-legendre |
+| $D_\Lambda$ | tập các $\theta$ với $\Lambda(\theta) < \infty$ | @sec:ldev-legendre |
+| $I(x)$ | hàm tốc độ, biến đổi Legendre của $\Lambda$ | @sec:ldev-rare |
+| $\mu_\theta$, $\mathbb{P}_\theta$ | phân phối nghiêng và xác suất nghiêng | @sec:ldev-tilting |
+| $W$ | trọng số $e^{-\theta S_n + n\Lambda(\theta)}$ | @sec:ldev-tilting |
+| $r$ | cận dưới cốt yếu của $X_1$ | @sec:ldev-cramer |
+| $s$ | cận trên cốt yếu của $X_1$ | @sec:ldev-cramer |
+| $H(\nu \mid \mu)$ | entropy tương đối của $\nu$ đối với $\mu$ | @sec:ldev-sanov |
+| $h(\nu)$ | entropy $-\sum_a \nu_a \log \nu_a$ | @sec:ldev-sanov |
+| $L_n$, $T_n(\nu)$ | phân phối thực nghiệm và lớp kiểu của $\nu$ | @sec:ldev-sanov |
+| $\Delta$ | đơn hình các phân phối trên một bảng chữ cái hữu hạn | @sec:ldev-sanov |
+| $\psi(u)$, $R$ | xác suất phá sản và số mũ Lundberg | @sec:ldev-uses |
+| $C$ | thông tin Chernoff của hai phân phối | @sec:ldev-uses |

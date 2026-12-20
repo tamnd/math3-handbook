@@ -35,7 +35,7 @@ for a, b in USES:
     assert NODES[a][1] < NODES[b][1], (a, b)
 LOOK = {"old": dict(color="muted", fill=tint("muted", 0.75)), "new": dict(color="series1", fill=tint("series1", 0.7)),
         "step": dict(color="ink", fill="white")}
-W, H = 2.0, 0.62
+W, H = 2.2, 0.62
 
 ALT = ("A graph of 13 boxes with arrows up. At the top, FLT (2.10) uses prime p at least 5 (2.3), Frey package (2.5) "
        "and no Frey package (2.9). The first uses the grey cases n = 4 and n = 3. No Frey package uses the grey "
@@ -59,5 +59,5 @@ def plan(c):
         c.arrow(p, q, color="muted", width=style.CTRL)
     for n, (x, y, num, words, kind) in NODES.items():
         c.rounded_rect(x - W / 2, y - H / 2, x + W / 2, y + H / 2, 0.08, width=style.CTRL, **LOOK[kind])
-        c.text((x, y + 0.13), r"\textbf{" + num + "}", size="scriptsize")
-        c.text((x, y - 0.13), words, size="scriptsize")
+        c.text((x, y + 0.15), r"\textbf{" + num + "}", size="scriptsize")
+        c.text((x, y - 0.11), words, size="scriptsize")

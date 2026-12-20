@@ -36,7 +36,7 @@ def polar(a, b):
     a.view(-3.3, 3.3, -3.3, 3.3)
     sx, sy, _, st = SHOW
     r_at = (sx / 2 - 0.32 * math.sin(st), sy / 2 + 0.32 * math.cos(st))
-    t_at = (1.0 * math.cos(st / 2), 1.0 * math.sin(st / 2))
+    t_at = (0.85 * math.cos(st / 2), 0.85 * math.sin(st / 2))
     for x, y, _, _ in PAIRS:
         if min(math.dist((x, y), r_at), math.dist((x, y), t_at)) > 0.3:
             a.point((x, y), r=0.6, color="accent")

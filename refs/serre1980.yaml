@@ -1,0 +1,11 @@
+key: serre1980
+type: book
+authors: [Jean-Pierre Serre]
+title: Trees
+publisher: Springer
+address: Berlin
+year: 1980
+isbn: 978-3-540-10103-6
+doi: 10.1007/978-3-642-61856-7
+open: false
+note: Translated from the French by John Stillwell. Amalgamated products and their actions on trees. Chapter I proves that SL(2, Z) is the amalgam of Z/4 and Z/6 over Z/2.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="318.84pt" height="152.78pt" viewBox="0 0 318.84 152.78">
 <!-- figure f4-srch-cost from figs/F4/f4-srch-cost.py, function cost; fig:srch-cost -->
-<metadata id="m3-figure">{"name": "f4-srch-cost", "source": "figs/F4/f4-srch-cost.py", "function": "cost", "labels": ["fig:srch-cost"], "sha256": "878f241360bccde0b0c105f60ebc3b1256eda455436906248e06733741068305", "alt": "A plot with the number of imported modules, from 0 to 12 thousand, across and the time in seconds, from 0 to 100, up. Hollow dots give the time of a file with the import only: 6 seconds at 1.5 thousand modules, rising to 25 seconds at 11.1 thousand. Filled dots give the time of the same file with one exact?: 11 seconds at 1.5 thousand modules, 49 seconds at 3.7 thousand, and 98 seconds for all of Mathlib. The gap between the two rows grows with the imports."}</metadata>
+<metadata id="m3-figure">{"name": "f4-srch-cost", "source": "figs/F4/f4-srch-cost.py", "function": "cost", "labels": ["fig:srch-cost"], "sha256": "855a26ab1534608e35db9305f1891df4db1f49696f1d2e58cedb518de0a405b9", "alt": "A plot with the number of imported modules, from 0 to 12 thousand, across and the time in seconds, from 0 to 100, up. Hollow dots give the time of a file with the import only: 6 seconds at 1.5 thousand modules, rising to 25 seconds at 11.1 thousand. Filled dots give the time of the same file with one exact?: 11 seconds at 1.5 thousand modules, 49 seconds at 3.7 thousand, and 98 seconds for all of Mathlib. The gap between the two rows grows with the imports."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -264,13 +264,13 @@
 <use xlink:href="#glyph-1-19" x="35.108" y="8.761"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="253.832" y="21.002"/>
-<use xlink:href="#glyph-2-1" x="258.058" y="21.002"/>
-<use xlink:href="#glyph-2-2" x="262.284" y="21.002"/>
-<use xlink:href="#glyph-2-3" x="266.51" y="21.002"/>
-<use xlink:href="#glyph-2-4" x="270.736" y="21.002"/>
-<use xlink:href="#glyph-2-5" x="274.962" y="21.002"/>
-<use xlink:href="#glyph-2-6" x="279.189" y="21.002"/>
+<use xlink:href="#glyph-2-0" x="254.483" y="15.331"/>
+<use xlink:href="#glyph-2-1" x="258.709" y="15.331"/>
+<use xlink:href="#glyph-2-2" x="262.935" y="15.331"/>
+<use xlink:href="#glyph-2-3" x="267.161" y="15.331"/>
+<use xlink:href="#glyph-2-4" x="271.387" y="15.331"/>
+<use xlink:href="#glyph-2-5" x="275.613" y="15.331"/>
+<use xlink:href="#glyph-2-6" x="279.839" y="15.331"/>
 </g>
 <g fill="#962c8d">
 <use xlink:href="#glyph-1-20" x="68.971" y="71.321"/>

@@ -4801,6 +4801,155 @@
   home: G4/11-frobenius/06-frb-holonomy
   prerequisites: [distribution-on-manifold, lie-bracket-vector-fields]
 
+# G4 Manifolds, Chapter 12: A first look at Lie groups.
+- id: lie-group
+  term:
+    en: Lie group
+    vi: nhóm Lie
+  forms:
+    en: [Lie groups]
+    vi: [các nhóm Lie]
+  home: G4/12-lie-groups/01-lgp-lie-groups
+  prerequisites: [smooth-manifold, topological-group, smooth-map-of-manifolds]
+  mathlib: LieGroup
+- id: unit-quaternion-group
+  term:
+    en: group of unit quaternions
+    vi: nhóm các quaternion đơn vị
+  forms:
+    en: [unit quaternions, unit quaternion, unit quaternion group]
+    vi: [các quaternion đơn vị, quaternion đơn vị]
+  home: G4/12-lie-groups/01-lgp-lie-groups
+  prerequisites: [lie-group, complex-number, vector-space]
+- id: matrix-lie-group
+  term:
+    en: matrix Lie group
+    vi: nhóm Lie ma trận
+  forms:
+    en: [matrix Lie groups]
+    vi: [các nhóm Lie ma trận]
+  home: G4/12-lie-groups/02-lgp-matrix-groups
+  prerequisites: [lie-group, general-linear-group, embedded-submanifold]
+- id: left-invariant-vector-field
+  term:
+    en: left-invariant vector field
+    vi: trường vectơ bất biến trái
+  forms:
+    en: [left-invariant vector fields, left-invariant field, left-invariant fields]
+    vi: [các trường vectơ bất biến trái, trường bất biến trái]
+  home: G4/12-lie-groups/03-lgp-lie-algebra
+  prerequisites: [lie-group, vector-field, related-vector-fields]
+- id: lie-algebra
+  term:
+    en: Lie algebra
+    vi: đại số Lie
+  forms:
+    en: [Lie algebras]
+    vi: [các đại số Lie]
+  home: G4/12-lie-groups/03-lgp-lie-algebra
+  prerequisites: [vector-space, lie-bracket-vector-fields]
+  mathlib: LieAlgebra
+- id: lie-algebra-of-group
+  term:
+    en: Lie algebra of a Lie group
+    vi: đại số Lie của một nhóm Lie
+  forms:
+    en: [Lie algebras of Lie groups, Lie algebra of the group]
+    vi: [đại số Lie của nhóm]
+  home: G4/12-lie-groups/03-lgp-lie-algebra
+  prerequisites: [lie-algebra, left-invariant-vector-field, tangent-space-manifold]
+  mathlib: GroupLieAlgebra
+- id: one-parameter-subgroup
+  term:
+    en: one-parameter subgroup
+    vi: nhóm con một tham số
+  forms:
+    en: [one-parameter subgroups]
+    vi: [các nhóm con một tham số]
+  home: G4/12-lie-groups/04-lgp-exponential
+  prerequisites: [lie-group, integral-curve-manifold]
+- id: lie-exponential-map
+  term:
+    en: exponential map of a Lie group
+    vi: ánh xạ mũ của một nhóm Lie
+  forms:
+    en: [exponential maps of Lie groups, Lie group exponential]
+    vi: [ánh xạ mũ của nhóm Lie]
+  home: G4/12-lie-groups/04-lgp-exponential
+  prerequisites: [one-parameter-subgroup, lie-algebra-of-group, matrix-exponential]
+- id: rodrigues-formula
+  term:
+    en: Rodrigues' formula
+    vi: công thức Rodrigues
+  forms:
+    en: [Rodrigues formula, Rodrigues rotation formula]
+    vi: [công thức quay Rodrigues]
+  home: G4/12-lie-groups/04-lgp-exponential
+  prerequisites: [lie-exponential-map, special-orthogonal-group, cross-product]
+- id: lie-group-homomorphism
+  term:
+    en: Lie group homomorphism
+    vi: đồng cấu nhóm Lie
+  forms:
+    en: [Lie group homomorphisms, homomorphism of Lie groups]
+    vi: [các đồng cấu nhóm Lie]
+  home: G4/12-lie-groups/05-lgp-closed-subgroups
+  prerequisites: [lie-group, group-homomorphism]
+- id: closed-subgroup-theorem
+  term:
+    en: closed subgroup theorem
+    vi: định lý nhóm con đóng
+  forms:
+    en: [Cartan's closed subgroup theorem, Cartan's theorem on closed subgroups]
+    vi: [định lý nhóm con đóng của Cartan]
+  home: G4/12-lie-groups/05-lgp-closed-subgroups
+  prerequisites: [matrix-lie-group, lie-exponential-map, slice-chart]
+- id: lie-product-formula
+  term:
+    en: Lie product formula
+    vi: công thức tích Lie
+  forms:
+    en: [Trotter product formula]
+    vi: [công thức tích Trotter]
+  home: G4/12-lie-groups/05-lgp-closed-subgroups
+  prerequisites: [matrix-exponential]
+- id: smooth-group-action
+  term:
+    en: smooth action
+    vi: tác động trơn
+  forms:
+    en: [smooth actions, smooth action of a Lie group, smooth group action]
+    vi: [các tác động trơn, tác động trơn của nhóm Lie]
+  home: G4/12-lie-groups/06-lgp-actions
+  prerequisites: [lie-group, group-action]
+- id: smooth-homogeneous-space
+  term:
+    en: smooth homogeneous space
+    vi: không gian thuần nhất trơn
+  forms:
+    en: [smooth homogeneous spaces]
+    vi: [các không gian thuần nhất trơn]
+  home: G4/12-lie-groups/06-lgp-actions
+  prerequisites: [smooth-group-action, homogeneous-space, transitive-action]
+- id: infinitesimal-generator
+  term:
+    en: infinitesimal generator
+    vi: phần tử sinh vô cùng bé
+  forms:
+    en: [infinitesimal generators, infinitesimal generator of an action]
+    vi: [các phần tử sinh vô cùng bé]
+  home: G4/12-lie-groups/06-lgp-actions
+  prerequisites: [smooth-group-action, lie-exponential-map, vector-field]
+- id: spin-double-cover
+  term:
+    en: double cover of SO(3)
+    vi: phủ kép của SO(3)
+  forms:
+    en: [spin double cover, double cover of the rotation group]
+    vi: [phủ kép spin]
+  home: G4/12-lie-groups/07-lgp-su2-so3
+  prerequisites: [unit-quaternion-group, lie-group-homomorphism, special-orthogonal-group]
+
 # G5 Algebraic Topology, Chapter 1: Homotopy and homotopy equivalence.
 - id: homotopy-rel
   term:
@@ -4942,3 +5091,139 @@
     vi: [các không gian hữu hạn cực tiểu]
   home: G5/01-homotopy/07-htpy-finite
   prerequisites: [beat-point]
+
+# G5 Algebraic Topology, Chapter 2: The fundamental group.
+- id: topological-loop
+  term:
+    en: loop at a point
+    vi: vòng tại một điểm
+  forms:
+    en: [loops at a point]
+    vi: [các vòng tại một điểm]
+  home: G5/02-fundamental-group/01-fgrp-examples
+  prerequisites: [path-connected-space]
+- id: path-homotopy
+  term:
+    en: path homotopy
+    vi: đồng luân đường
+  forms:
+    en: [path homotopies, path homotopic, homotopic paths]
+    vi: [các đồng luân đường, đồng luân đường với nhau]
+  home: G5/02-fundamental-group/02-fgrp-path-homotopy
+  prerequisites: [homotopy-rel, topological-loop]
+  mathlib: Path.Homotopy
+- id: fundamental-group
+  term:
+    en: fundamental group
+    vi: nhóm cơ bản
+  forms:
+    en: [fundamental groups]
+    vi: [các nhóm cơ bản]
+  home: G5/02-fundamental-group/03-fgrp-group
+  prerequisites: [path-homotopy, group]
+  mathlib: FundamentalGroup
+- id: basepoint-change
+  term:
+    en: change of basepoint
+    vi: phép đổi điểm gốc
+  forms:
+    en: [changes of basepoint]
+    vi: [các phép đổi điểm gốc, đổi điểm gốc]
+  home: G5/02-fundamental-group/03-fgrp-group
+  prerequisites: [fundamental-group, group-isomorphism]
+  mathlib: FundamentalGroup.fundamentalGroupMulEquivOfPath
+- id: simply-connected-space
+  term:
+    en: simply connected space
+    vi: không gian đơn liên
+  forms:
+    en: [simply connected spaces]
+    vi: [các không gian đơn liên]
+  home: G5/02-fundamental-group/03-fgrp-group
+  prerequisites: [fundamental-group]
+  mathlib: SimplyConnectedSpace
+- id: induced-homomorphism
+  term:
+    en: induced homomorphism
+    vi: đồng cấu cảm sinh
+  forms:
+    en: [induced homomorphisms]
+    vi: [các đồng cấu cảm sinh]
+  home: G5/02-fundamental-group/04-fgrp-functor
+  prerequisites: [fundamental-group, group-homomorphism]
+  mathlib: FundamentalGroup.map
+- id: loop-degree
+  term:
+    en: degree of a loop
+    vi: bậc của một vòng
+  forms:
+    en: [degrees of loops]
+    vi: [bậc của vòng]
+  home: G5/02-fundamental-group/05-fgrp-circle
+  prerequisites: [topological-loop, path-homotopy]
+  mathlib: AddCircle.windingNumber
+- id: free-product-of-groups
+  term:
+    en: free product
+    vi: tích tự do
+  forms:
+    en: [free products, free product of groups]
+    vi: [tích tự do của các nhóm]
+  home: G5/03-van-kampen/02-svk-free-product
+  prerequisites: [group, free-group]
+  mathlib: Monoid.Coprod
+- id: amalgamated-free-product
+  term:
+    en: amalgamated free product
+    vi: tích tự do hỗn hợp
+  forms:
+    en: [amalgamated free products, amalgamated product, amalgamated products]
+    vi: [tích hỗn hợp]
+  home: G5/03-van-kampen/02-svk-free-product
+  prerequisites: [free-product-of-groups, normal-closure, group-presentation]
+  mathlib: Monoid.PushoutI
+- id: seifert-van-kampen-theorem
+  term:
+    en: Seifert-van Kampen theorem
+    vi: định lý Seifert-van Kampen
+  forms:
+    en: [theorem of Seifert and van Kampen, van Kampen's theorem]
+    vi: [định lý van Kampen]
+  home: G5/03-van-kampen/03-svk-theorem
+  prerequisites: [amalgamated-free-product, path-connected-space, lebesgue-number]
+- id: topological-graph
+  term:
+    en: topological graph
+    vi: đồ thị tôpô
+  forms:
+    en: [topological graphs]
+    vi: [các đồ thị tôpô]
+  home: G5/03-van-kampen/04-svk-graphs
+  prerequisites: [quotient-topology, path-connected-space]
+- id: maximal-tree-of-graph
+  term:
+    en: maximal tree of a graph
+    vi: cây cực đại của đồ thị
+  forms:
+    en: [maximal tree, maximal trees]
+    vi: [cây cực đại]
+  home: G5/03-van-kampen/04-svk-graphs
+  prerequisites: [topological-graph, path-connected-space]
+- id: bouquet-of-circles
+  term:
+    en: bouquet of circles
+    vi: bó đường tròn
+  forms:
+    en: [bouquets of circles, bouquet]
+    vi: [các bó đường tròn]
+  home: G5/03-van-kampen/04-svk-graphs
+  prerequisites: [wedge-sum]
+- id: cell-attachment
+  term:
+    en: attaching a cell
+    vi: dán một ô
+  forms:
+    en: [attaching cells, attached cell, attach a cell]
+    vi: [dán ô]
+  home: G5/03-van-kampen/05-svk-cells
+  prerequisites: [adjunction-space]

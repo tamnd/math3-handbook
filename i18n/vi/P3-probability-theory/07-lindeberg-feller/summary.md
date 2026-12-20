@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P3-probability-theory/07-lindeberg-feller/summary.md
-source_hash: "c5e4dbf2"
+source_hash: "cc51a2f8"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,16 +18,16 @@ reviewed_by: ""
 
 ## Ký hiệu
 
-| Ký hiệu | Ý nghĩa |
-| --- | --- |
-| $X_{n,k}$ | số hạng thứ $k$ của hàng thứ $n$ của một mảng tam giác |
-| $\sigma_{n,k}^2$ | phương sai của $X_{n,k}$ |
-| $s_n$ | độ phân tán $\sqrt{\operatorname{Var} S_n}$ của một tổng trước khi chuẩn hóa |
-| $L_n(\varepsilon)$ | tổng Lindeberg |
-| $K_n$ | số chu trình của một hoán vị ngẫu nhiên của $n$ phần tử |
-| $H_n$ | số điều hòa $\sum_{k \le n} 1/k$ |
-| $\rho_n$ | tỉ số Lyapunov $\sum_k \mathbb{E} \lvert X_{n,k} \rvert^3$ của một mảng đã chuẩn hóa |
-| $N(\mu, \Sigma)$ | vectơ Gauss với trung bình $\mu$ và hiệp phương sai $\Sigma$ |
-| $d_n$ | khoảng cách $\sup_x \lvert F_n(x) - \Phi(x) \rvert$ |
-| $h_T$, $\omega_T$ | hàm mật độ làm trơn và hàm đặc trưng của nó |
-| $c_\alpha$ | hằng số $\alpha \int_0^\infty (1 - \cos u) u^{-\alpha - 1} \, du$ |
+| Ký hiệu | Ý nghĩa | Mục |
+| --- | --- | --- |
+| $X_{n,k}$ | số hạng thứ $k$ của hàng thứ $n$ của một mảng tam giác | @sec:lind-arrays |
+| $\sigma_{n,k}^2$ | phương sai của $X_{n,k}$ | @sec:lind-arrays |
+| $s_n$ | độ phân tán $\sqrt{\operatorname{Var} S_n}$ của một tổng trước khi chuẩn hóa | @sec:lind-arrays |
+| $L_n(\varepsilon)$ | tổng Lindeberg | @sec:lind-condition |
+| $K_n$ | số chu trình của một hoán vị ngẫu nhiên của $n$ phần tử | @sec:lind-arrays |
+| $H_n$ | số điều hòa $\sum_{k \le n} 1/k$ | @sec:lind-arrays |
+| $\rho_n$ | tỉ số Lyapunov $\sum_k \mathbb{E} \lvert X_{n,k} \rvert^3$ của một mảng đã chuẩn hóa | @sec:lind-berry-esseen |
+| $N(\mu, \Sigma)$ | vectơ Gauss với trung bình $\mu$ và hiệp phương sai $\Sigma$ | @sec:lind-multivariate |
+| $d_n$ | khoảng cách $\sup_x \lvert F_n(x) - \Phi(x) \rvert$ | @sec:lind-examples |
+| $h_T$, $\omega_T$ | hàm mật độ làm trơn và hàm đặc trưng của nó | @sec:lind-berry-esseen |
+| $c_\alpha$ | hằng số $\alpha \int_0^\infty (1 - \cos u) u^{-\alpha - 1} \, du$ | @sec:lind-stable |

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="264.42pt" height="153.16pt" viewBox="0 0 264.42 153.16">
 <!-- figure f3-cho-zermelo from figs/F3/f3-cho-zermelo.py, function zermelo; fig:cho-zermelo -->
-<metadata id="m3-figure">{"name": "f3-cho-zermelo", "source": "figs/F3/f3-cho-zermelo.py", "function": "zermelo", "labels": ["fig:cho-zermelo"], "sha256": "15ad63fd4019600ec20d6b02cf6bb0fa6f1b99ebadc1227f04f75418776502eb", "alt": "An oval set A with seven points. Each point carries the ordinal of the step that chose it, a_0 to a_6, and arrows join a_0 to a_1, a_1 to a_2, and so on. Under the oval, the step alpha applies f to A minus the points chosen before alpha; the recursion stops when no point is left."}</metadata>
+<metadata id="m3-figure">{"name": "f3-cho-zermelo", "source": "figs/F3/f3-cho-zermelo.py", "function": "zermelo", "labels": ["fig:cho-zermelo"], "sha256": "f182f51ea841d6a00a2893b3fcd0b8562acfa496cbc384888faf37286f4ace51", "alt": "An oval set A with seven points. Each point carries the ordinal of the step that chose it, a_0 to a_6, and arrows join a_0 to a_1, a_1 to a_2, and so on. Under the oval, the step alpha applies f to A minus the points chosen before alpha; the recursion stops when no point is left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -105,10 +105,10 @@
 <use xlink:href="#glyph-0-0" x="254.376" y="8.682"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="31.685" y="63.886"/>
+<use xlink:href="#glyph-1-0" x="31.685" y="76.175"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="34.654" y="65.342"/>
+<use xlink:href="#glyph-2-0" x="34.654" y="77.632"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="69.914" y="32.068"/>
@@ -117,10 +117,10 @@
 <use xlink:href="#glyph-2-1" x="72.882" y="33.525"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="101.771" y="102.154"/>
+<use xlink:href="#glyph-1-0" x="101.771" y="114.404"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="104.74" y="103.61"/>
+<use xlink:href="#glyph-2-2" x="104.74" y="115.86"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="127.257" y="83"/>
@@ -135,10 +135,10 @@
 <use xlink:href="#glyph-2-4" x="155.683" y="52.639"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="190.943" y="95.738"/>
+<use xlink:href="#glyph-1-0" x="190.943" y="108.032"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="193.911" y="97.194"/>
+<use xlink:href="#glyph-2-5" x="193.911" y="109.489"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="216.429" y="38.395"/>

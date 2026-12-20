@@ -1,0 +1,11 @@
+key: paley1933b
+type: article
+authors: [R. E. A. C. Paley, Norbert Wiener, Antoni Zygmund]
+title: Notes on random functions
+journal: Mathematische Zeitschrift
+volume: 37
+year: 1933
+pages: 647-668
+doi: 10.1007/BF01474606
+open: false
+note: Proves that almost every path of Brownian motion is nowhere differentiable, and studies random Fourier series.

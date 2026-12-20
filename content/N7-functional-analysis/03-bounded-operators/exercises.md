@@ -72,7 +72,7 @@ On $L^2(0, \infty)$ let $(P f)(x) = \frac1x \int_0^x f(y) \, dy$, the mean of $f
 Let $X$ and $Y$ be Banach spaces.
 
 1. Let $T \in B(X, Y)$ satisfy $\lVert T x \rVert \ge c \lVert x \rVert$, and let $\lVert A - T \rVert < c$. Show that $A$ is bounded below. So the operators that are bounded below form an open set in $B(X, Y)$.
-2. On $\ell^2$, let $|\lambda| < 1$. Show that $S - \lambda I$ is bounded below, and that its range is orthogonal to $v = (1, \lambda, \lambda^2, \ldots)$. So $S - \lambda I$ has a closed range and is not onto.
+2. On $\ell^2$, let $|\lambda| < 1$. Show that $S - \lambda I$ is bounded below, and that its range is orthogonal to $v = (1, \overline{\lambda}, \overline{\lambda}^2, \ldots)$. So $S - \lambda I$ has a closed range and is not onto.
 3. Show that $S - \lambda I$ is invertible for $|\lambda| > 1$.
 :::
 

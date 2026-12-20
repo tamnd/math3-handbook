@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="249.12pt" height="177.87pt" viewBox="0 0 249.12 177.87">
 <!-- figure f3-club-ulam-matrix from figs/F3/f3-club-ulam-matrix.py, function ulam_matrix; fig:club-ulam-matrix -->
-<metadata id="m3-figure">{"name": "f3-club-ulam-matrix", "source": "figs/F3/f3-club-ulam-matrix.py", "function": "ulam_matrix", "labels": ["fig:club-ulam-matrix"], "sha256": "3030eec0246829770952dc44b81e24f9ac6e75e8df8f688cda2ffa54a5e6ca5f", "alt": "A grid of cells with five rows n = 0 to 4, from the bottom, and seven columns alpha = 0 to 6, with dots to the right and above for more rows and columns. Each cell stands for the set A alpha n. In each column one cell is in colour. The coloured cells of the columns 0 and 4 are both in row 2, and a double arrow labelled disjoint joins them."}</metadata>
+<metadata id="m3-figure">{"name": "f3-club-ulam-matrix", "source": "figs/F3/f3-club-ulam-matrix.py", "function": "ulam_matrix", "labels": ["fig:club-ulam-matrix"], "sha256": "36bb6ced0f96430058c675bb8de085d069b4fd1f4112ae92e6cc1ed014a850a5", "alt": "A grid of cells with five rows n = 0 to 4, from the bottom, and seven columns alpha = 0 to 6, with dots to the right and above for more rows and columns. Each cell stands for the set A alpha n. In each column one cell is in colour. The coloured cells of the columns 0 and 4 are both in row 2, and a double arrow labelled disjoint joins them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -215,6 +215,7 @@
 <g fill="#6b7280">
 <use xlink:href="#glyph-1-1" x="123.015" y="9.724"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 108.2 80.3 L 83.15 80.3 C 82.61 80.3 82.16 80.75 82.16 81.29 L 82.16 87.23 C 82.16 87.78 82.61 88.22 83.15 88.22 L 108.2 88.22 C 108.75 88.22 109.2 87.78 109.2 87.23 L 109.2 81.29 C 109.2 80.75 108.75 80.3 108.2 80.3 Z M 108.2 80.3 "/>
 <g fill="#962c8d">
 <use xlink:href="#glyph-2-0" x="83.65" y="86.641"/>
 <use xlink:href="#glyph-2-1" x="86.235" y="86.641"/>

@@ -1,0 +1,3 @@
+# The labels of figs/P3/p3-brown-quadratic-variation.py in Vietnamese.
+'(a)~$\sum_k (\Delta B_k)^2$ at mesh $2^{-j}$': '(a)~$\sum_k (\Delta B_k)^2$ với bước lưới $2^{-j}$'
+'(b)~$\log_2 \sum_k \lvert \Delta B_k \rvert$ at mesh $2^{-j}$': '(b)~$\log_2 \sum_k \lvert \Delta B_k \rvert$ với bước lưới $2^{-j}$'

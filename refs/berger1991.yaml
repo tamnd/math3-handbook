@@ -1,0 +1,10 @@
+key: berger1991
+type: inproceedings
+authors: [Ulrich Berger, Helmut Schwichtenberg]
+title: An inverse of the evaluation functional for typed λ-calculus
+venue: Proceedings of the Sixth Annual IEEE Symposium on Logic in Computer Science
+pages: 203-211
+year: 1991
+doi: 10.1109/LICS.1991.151645
+open: false
+note: Normalizes simply typed terms by evaluating them in a model of functions and reading the values back into terms, the method now called normalization by evaluation.

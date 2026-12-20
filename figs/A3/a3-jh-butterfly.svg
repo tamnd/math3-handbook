@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="248.25pt" height="206.05pt" viewBox="0 0 248.25 206.05">
 <!-- figure a3-jh-butterfly from figs/A3/a3-jh-butterfly.py, function butterfly; fig:jh-butterfly -->
-<metadata id="m3-figure">{"name": "a3-jh-butterfly", "source": "figs/A3/a3-jh-butterfly.py", "function": "butterfly", "labels": ["fig:jh-butterfly"], "sha256": "c13d0383d61fe6336872380a8b52ada5536cc1af9ffcf99ef3ae8ab8b3955022", "alt": "A diagram of twelve subgroups in the shape of a butterfly. A and B are at the top corners. Below A are A*(A ∩ B) and A*(A ∩ B*), below B are B*(A ∩ B) and B*(A* ∩ B), and in the middle are A ∩ B and below it D, the product of A* ∩ B and A ∩ B*. A* and B* are at the lower corners, and A* ∩ B and A ∩ B* at the bottom. Three thick lines, from A*(A ∩ B) down to A*(A ∩ B*), from A ∩ B down to D, and from B*(A ∩ B) down to B*(A* ∩ B), mark the three isomorphic factor groups."}</metadata>
+<metadata id="m3-figure">{"name": "a3-jh-butterfly", "source": "figs/A3/a3-jh-butterfly.py", "function": "butterfly", "labels": ["fig:jh-butterfly"], "sha256": "9e6cb9dc9bfb2e18278cd42c9487e1f9b8288bc9031e90509b32e63e0fcf47b9", "alt": "A diagram of twelve subgroups in the shape of a butterfly. A and B are at the top corners. Below A are A*(A ∩ B) and A*(A ∩ B*), below B are B*(A ∩ B) and B*(A* ∩ B), and in the middle are A ∩ B and below it D, the product of A* ∩ B and A ∩ B*. A* and B* are at the lower corners, and A* ∩ B and A ∩ B* at the bottom. Three thick lines, from A*(A ∩ B) down to A*(A ∩ B*), from A ∩ B down to D, and from B*(A ∩ B) down to B*(A* ∩ B), mark the three isomorphic factor groups."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -99,13 +99,13 @@
 <use xlink:href="#glyph-0-4" x="228.405" y="50.639"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="115.404" y="73.303"/>
+<use xlink:href="#glyph-0-0" x="115.404" y="70.509"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="122.743" y="73.303"/>
+<use xlink:href="#glyph-0-3" x="122.743" y="70.509"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="128.384" y="73.303"/>
+<use xlink:href="#glyph-0-1" x="128.384" y="70.509"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="12.838" y="122.394"/>
@@ -152,7 +152,7 @@
 <use xlink:href="#glyph-0-4" x="231.848" y="122.394"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="121.372" y="157.952"/>
+<use xlink:href="#glyph-0-5" x="121.372" y="158.94"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="3.668" y="158.991"/>

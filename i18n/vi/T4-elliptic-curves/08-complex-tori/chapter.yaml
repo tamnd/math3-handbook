@@ -1,0 +1,9 @@
+title: "Xuyến phức và hàm Weierstrass"
+budget: 26
+concepts: [homothetic-lattices, periods-of-curve, real-period, abel-jacobi-map, genus-one-curve]
+figures: [t4-ctor-opening, t4-ctor-torus, t4-ctor-addition, t4-ctor-homothety, t4-ctor-torsion, t4-ctor-half-periods, t4-ctor-loops, t4-ctor-agm, t4-ctor-real]
+sources: [abel1827b, jacobi1829, eisenstein1847, serre1973, silverman2009, mckeanmoll1997, cremona1997, mathlib2026]
+source: content/T4-elliptic-curves/08-complex-tori/chapter.yaml
+source_hash: "edbc34b4"
+translator: agent
+reviewed_by: ""

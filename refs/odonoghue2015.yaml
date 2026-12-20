@@ -1,0 +1,12 @@
+key: odonoghue2015
+type: article
+authors: [Brendan O'Donoghue, Emmanuel Candès]
+title: Adaptive restart for accelerated gradient schemes
+journal: Foundations of Computational Mathematics
+volume: 15
+number: 3
+year: 2015
+pages: 715-732
+doi: 10.1007/s10208-013-9150-3
+open: false
+note: Explains the ripples of Nesterov's method on strongly convex functions and proposes to restart the momentum when the function value increases or when the gradient makes an obtuse angle with the step.

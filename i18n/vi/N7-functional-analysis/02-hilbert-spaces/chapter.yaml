@@ -1,0 +1,9 @@
+title: "Không gian Hilbert và phép chiếu trực giao"
+budget: 32
+concepts: [parallelogram-law, riesz-frechet-theorem, complete-orthonormal-system, parseval-identity, separable-hilbert-space, coercive-bilinear-form, lax-milgram-theorem]
+figures: [n7-hilb-opening, n7-hilb-parallelogram, n7-hilb-law-fails, n7-hilb-decomposition, n7-hilb-riesz-vector, n7-hilb-legendre, n7-hilb-fourier, n7-hilb-haar, n7-hilb-galerkin]
+sources: [hilbert1904, hilbert1906, gram1883, schmidt1907, schmidt1908, riesz1907, riesz1907a, fischer1907, frechet1907, haar1910, vonneumann1930, vonneumann1932, jordanvonneumann1935, laxmilgram1954, folland1999, brezis2011, evans2010, mathlib2026]
+source: content/N7-functional-analysis/02-hilbert-spaces/chapter.yaml
+source_hash: "779e40d7"
+translator: agent
+reviewed_by: ""
