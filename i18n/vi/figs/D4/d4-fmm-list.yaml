@@ -1,0 +1,4 @@
+# The labels of figs/D4/d4-fmm-list.py in Vietnamese.
+'$\text{left colors } \{0,1,2\}$': '$\text{màu bên trái } \{0,1,2\}$'
+'(a)~a split with no bad vertex': '(a)~một cách chia không có đỉnh xấu'
+'(b)~splits by the number of bad vertices': '(b)~các cách chia theo số đỉnh xấu'

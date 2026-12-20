@@ -1,0 +1,5 @@
+title: The first moment method
+budget: 28
+concepts: [k-paradoxical-tournament, first-moment-method, hypergraph, uniform-hypergraph, property-b]
+figures: [d4-fmm-opening, d4-fmm-union, d4-fmm-tournament-search, d4-fmm-mean, d4-fmm-ramsey, d4-fmm-fano, d4-fmm-property-b, d4-fmm-set-pairs, d4-fmm-list, d4-fmm-sum-free]
+sources: [erdos1963, grahamspencer1971, erdos1947, spencer1977, erdos1963b, erdos1964, bollobas1965, erdos1979, erdos1965, eberhard2014, szele1943, erdoslovasz1975, alon2016, aigner2018, mathlib2026]

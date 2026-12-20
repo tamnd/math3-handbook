@@ -1,0 +1,10 @@
+key: erdos1963b
+type: article
+authors: [Paul Erdős]
+title: On a combinatorial problem
+journal: Nordisk Matematisk Tidskrift
+volume: 11
+year: 1963
+pages: 5-10
+open: false
+note: Proves with a random 2-coloring that every family of fewer than 2^(k-1) sets of size k has property B.

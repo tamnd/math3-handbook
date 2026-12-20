@@ -4268,3 +4268,49 @@
     vi: [các số Heawood]
   home: D3/12-kuratowski/07-kur-heawood
   prerequisites: [graph-genus, chromatic-number]
+# D4 Probabilistic Method, Chapter 1
+- id: k-paradoxical-tournament
+  term:
+    en: k-paradoxical tournament
+    vi: giải đấu k-nghịch lý
+  forms:
+    en: [k-paradoxical tournaments, property S_k, tournament with property S_k]
+    vi: [các giải đấu k-nghịch lý, tính chất S_k]
+  home: D4/01-first-moment/01-fmm-opening
+  prerequisites: [tournament]
+- id: first-moment-method
+  term:
+    en: first moment method
+    vi: phương pháp moment bậc nhất
+  forms:
+    en: [the first moment method]
+    vi: [phương pháp mômen bậc nhất]
+  home: D4/01-first-moment/02-fmm-principle
+  prerequisites: [probabilistic-method, linearity-of-expectation, indicator-variable]
+- id: hypergraph
+  term:
+    en: hypergraph
+    vi: siêu đồ thị
+  forms:
+    en: [hypergraphs]
+    vi: [các siêu đồ thị]
+  home: D4/01-first-moment/03-fmm-property-b
+  prerequisites: [simple-graph]
+- id: uniform-hypergraph
+  term:
+    en: uniform hypergraph
+    vi: siêu đồ thị đều
+  forms:
+    en: [uniform hypergraphs, k-uniform hypergraph, k-uniform hypergraphs, k-uniform]
+    vi: [siêu đồ thị k-đều, các siêu đồ thị đều]
+  home: D4/01-first-moment/03-fmm-property-b
+  prerequisites: [hypergraph]
+- id: property-b
+  term:
+    en: property B
+    vi: tính chất B
+  forms:
+    en: [property B of a hypergraph]
+    vi: [tính chất B của siêu đồ thị]
+  home: D4/01-first-moment/03-fmm-property-b
+  prerequisites: [uniform-hypergraph, monochromatic]
