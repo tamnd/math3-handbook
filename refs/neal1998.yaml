@@ -1,0 +1,14 @@
+key: neal1998
+type: chapter
+authors: [Radford M. Neal, Geoffrey E. Hinton]
+title: "A view of the EM algorithm that justifies incremental, sparse, and other variants"
+booktitle: Learning in Graphical Models
+series: NATO ASI Series D
+volume: 89
+publisher: Kluwer Academic Publishers
+pages: 355-368
+year: 1998
+isbn: 0-7923-5017-0
+doi: 10.1007/978-94-011-5014-9_12
+open: true
+note: Shows that EM is coordinate ascent on one function of a distribution of the hidden variables and the parameters, and uses this view to justify incremental and sparse variants of EM. The book is edited by Michael I. Jordan. A free copy is on the web pages of the authors.

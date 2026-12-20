@@ -2306,6 +2306,8 @@ symbols:
         meaning: the node polynomial (x - x_0)(x - x_1)...(x - x_n) of the interpolation points
       - scope: A4/09-pid-modules
         meaning: the length of a nonzero element a of a principal ideal domain, the number of its irreducible factors with multiplicity
+      - scope: C5/08-mixture-models
+        meaning: the log-likelihood of a mixture for the data
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -4551,6 +4553,9 @@ symbols:
     meaning: the interaction of the cell (i, j) of a two-way layout
     concept: interaction-effect
     volume: P2
+    local:
+      - scope: C5/08-mixture-models
+        meaning: the responsibility of component j for the point x_i
   # P2 Statistics, Chapter 12
   - latex: '\hat{\sigma}^2'
     meaning: the maximum likelihood estimator RSS/n of the error variance in the normal linear model
@@ -6824,3 +6829,20 @@ symbols:
     meaning: the map (y, z) -> k_* y + l_* z of the Mayer-Vietoris sequence in homology
     concept: mayer-vietoris-homology
     volume: G5
+  # C5 Data Analysis, Chapter 8
+  - latex: '\pi_{.}'
+    meaning: the weight pi_j of the j-th component of a finite mixture, positive with sum 1
+    concept: mixture-model
+    volume: C5
+  - latex: 'Q(. \mid .)'
+    meaning: the expected complete-data log-likelihood Q(theta | theta_t) of the E step of EM
+    concept: em-algorithm
+    volume: C5
+  - latex: 'F(., .)'
+    meaning: the evidence lower bound F(q, theta) of a law q of the latent variables and parameters theta
+    concept: evidence-lower-bound
+    volume: C5
+  - latex: '\ell_c(.)'
+    meaning: the complete-data log-likelihood of the data and the latent variables
+    concept: complete-data-likelihood
+    volume: C5

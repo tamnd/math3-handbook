@@ -3271,3 +3271,67 @@
     vi: chỉ số Rand hiệu chỉnh
   home: C5/07-k-means/06-kmc-validity
   prerequisites: [partition, expected-value]
+- id: mixture-model
+  term:
+    en: mixture model
+    vi: mô hình hỗn hợp
+  forms:
+    en: [mixture models, finite mixture, finite mixtures]
+    vi: [hỗn hợp hữu hạn]
+  home: C5/08-mixture-models/02-gmm-mixtures
+  prerequisites: [density, random-variable, probability-mass-function]
+- id: latent-variable
+  term:
+    en: latent variable
+    vi: biến ẩn
+  forms:
+    en: [latent variables, hidden variable, hidden variables]
+  home: C5/08-mixture-models/02-gmm-mixtures
+  prerequisites: [random-variable, mixture-model]
+- id: gaussian-mixture-model
+  term:
+    en: Gaussian mixture model
+    vi: mô hình hỗn hợp Gauss
+  forms:
+    en: [Gaussian mixture models, Gaussian mixture, Gaussian mixtures]
+    vi: [hỗn hợp Gauss]
+  home: C5/08-mixture-models/02-gmm-mixtures
+  prerequisites: [mixture-model, multivariate-normal-distribution]
+- id: label-switching
+  term:
+    en: label switching
+    vi: hoán đổi nhãn
+  home: C5/08-mixture-models/02-gmm-mixtures
+  prerequisites: [mixture-model, identifiable-model]
+- id: responsibility-of-component
+  term:
+    en: responsibility
+    vi: độ trách nhiệm
+  forms:
+    en: [responsibilities]
+  home: C5/08-mixture-models/02-gmm-mixtures
+  prerequisites: [conditional-probability, mixture-model, latent-variable]
+- id: complete-data-likelihood
+  term:
+    en: complete-data log-likelihood
+    vi: log-hợp lý của dữ liệu đầy đủ
+  forms:
+    en: [complete-data likelihood, complete-data log-likelihoods]
+  home: C5/08-mixture-models/03-gmm-em
+  prerequisites: [log-likelihood, latent-variable]
+- id: em-algorithm
+  term:
+    en: EM algorithm
+    vi: thuật toán EM
+  forms:
+    en: [EM algorithms, expectation-maximization algorithm]
+  home: C5/08-mixture-models/03-gmm-em
+  prerequisites: [maximum-likelihood-estimator, complete-data-likelihood, conditional-expectation]
+- id: evidence-lower-bound
+  term:
+    en: evidence lower bound
+    vi: cận dưới của bằng chứng
+  forms:
+    en: [ELBO, evidence lower bounds]
+  home: C5/08-mixture-models/03-gmm-em
+  prerequisites: [log-likelihood, concave-function, kullback-leibler-divergence]

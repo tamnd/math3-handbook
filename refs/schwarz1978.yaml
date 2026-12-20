@@ -1,0 +1,12 @@
+key: schwarz1978
+type: article
+authors: [Gideon Schwarz]
+title: "Estimating the dimension of a model"
+journal: The Annals of Statistics
+volume: 6
+number: 2
+year: 1978
+pages: 461-464
+doi: 10.1214/aos/1176344136
+open: true
+note: Chooses the dimension of a model by the largest value of the log-likelihood minus half the number of parameters times log n, the leading terms of a Bayes solution for large samples. This is the Bayesian information criterion.
