@@ -32,7 +32,7 @@ A vertical line meets $E_\Lambda$ at $\Phi(z)$, $\Phi(-z)$ and $O = \Phi(0)$, so
 
 Now compare with @def:glaw-group. For $P = \Phi(z)$ and $Q = \Phi(w)$, the third point $P * Q$ on their line is $\Phi(-z - w)$. The third point on the line through $O$ and $\Phi(u)$ is $\Phi(-u)$. Hence
 $$ P + Q = O * (P * Q) = \Phi(z + w) . $$
-The rescaling $Y = 2y$ maps lines to lines and fixes $O$, so the same holds on the short form (@fig:ctor-addition).
+The changes $Y = 2y$ for the short form, and $Y = 2y + a_1x + a_3$ in general, map lines to lines and fix $O$. So the same holds on any Weierstrass form (@fig:ctor-addition).
 
 ::: figure fig:ctor-addition {fig=t4-ctor-addition width=0.95}
 Addition in two pictures, for $y^2 + y = x^3 - x$ in its lattice form. Left: the points $z_P$, $z_Q$ and $z_P + z_Q$ in the period parallelogram, with the vectors that add. Right: the real points $P$, $Q$ and the third point $P * Q$ on their chord, and $P + Q$ as the reflection of $P * Q$.

@@ -51,7 +51,7 @@ Let $E$ be $y^2 = x^3 + ax + b$ over $\mathbb{C}$, and $n \geq 2$. Let $S_n$ be 
 :::
 
 ::: proof
-A class with $z \equiv -z$ lies in $\tfrac12\Lambda$. For odd $n$ only $0$ is such a class, and for even $n$ there are four. So the other classes form $(n^2 - 1)/2$ or $(n^2 - 4)/2$ pairs $\{z, -z\}$, and the $\wp(z)$ with $z \in S_n$ are distinct. For $z \in S_n$, $P = \psi(z) \neq O$ has $\psi_n(P) = 0$. For even $n$, $y(P) = \tfrac12\wp'(z) \neq 0$ by @prop:ell-distinct-roots, so $g_n(\wp(z)) = 0$. By part 1 of @prop:tors-division-recursion, $\psi_n$ or $g_n$ has degree $\#S_n$ and leading coefficient $n$, which forces the product.
+A class with $z \equiv -z$ lies in $\tfrac12\Lambda$. For odd $n$ only $0$ is such a class, and for even $n$ there are four. So the other classes form $(n^2 - 1)/2$ or $(n^2 - 4)/2$ pairs $\{z, -z\}$, and the $\wp(z)$ with $z \in S_n$ are distinct. For $z \in S_n$, $P = \psi(z) \neq O$ has $\psi_n(P) = 0$ by part 2 of @prop:tors-division-recursion, which Chapter 3 proves only for $n \leq 3$ and cites for larger $n$. For even $n$, $y(P) = \tfrac12\wp'(z) \neq 0$ by @prop:ell-distinct-roots, so $g_n(\wp(z)) = 0$. By part 1 of @prop:tors-division-recursion, $\psi_n$ or $g_n$ has degree $\#S_n$ and leading coefficient $n$, which forces the product.
 :::
 
 Take $y^2 = x^3 - x$, with $\psi_3 = 3x^4 - 6x^2 - 1$ from Chapter 3. Its lattice is $\varpi(\mathbb{Z} + \mathbb{Z}i)$ with $\varpi = \pi/M(\sqrt2, 1) \approx 2.622058$ (@sec:ell-integrals). Take $S_3 = \{\varpi/3, i\varpi/3, \varpi(1 + i)/3, \varpi(1 - i)/3\}$. By @eq:ell-scaling, $\wp(iz) = -\wp(z)$, and
@@ -69,7 +69,7 @@ defines an injective homomorphism $\rho_n \colon \operatorname{Gal}(K(E[n])/K) \
 :::
 
 ::: proof
-The change to a short form $y^2 = f(x)$ is linear over $K$, so we may use it. Let $F = \psi_n$ for odd $n$ and $F = fg_n$ for even $n$. By @prop:ctor-division-product its roots are the $x$-coordinates of $E[n] \setminus \{O\}$. Put $G(T) = F(T)\prod_{F(x_0) = 0}(T^2 - f(x_0))$. The product is symmetric in the roots of $F$, so $G \in K[T]$ by @cor:splf-symmetric-roots. Its roots are the coordinates of $E[n]$, so $K(E[n])$ is a splitting field over $K$, and it is Galois by @thm:ftgt-galois-equiv, as $K$ has characteristic 0.
+The change to a short form $y^2 = f(x)$ is linear over $K$, so we may use it. Let $F = \psi_n$ for odd $n$ and $F = fg_n$ for even $n$. By @prop:ctor-division-product its roots are the $x$-coordinates of $E[n] \setminus \{O\}$. For $n \geq 4$ this rests on the cited part of @prop:tors-division-recursion. Put $G(T) = F(T)\prod_{F(x_0) = 0}(T^2 - f(x_0))$. The product is symmetric in the roots of $F$, so $G \in K[T]$ by @cor:splf-symmetric-roots. Its roots are the coordinates of $E[n]$, so $K(E[n])$ is a splitting field over $K$, and it is Galois by @thm:ftgt-galois-equiv, as $K$ has characteristic 0.
 
 Each $\sigma$ fixes $a$ and $b$, and the formulas of @prop:glaw-formulas have coefficients in $K$. So $\sigma(P + Q) = \sigma(P) + \sigma(Q)$, and $\sigma$ maps $E[n]$ to itself with inverse $\sigma^{-1}$. Then $\rho_n(\sigma\tau) = \rho_n(\sigma)\rho_n(\tau)$. If $\rho_n(\sigma) = 1$, then $\sigma$ fixes the generators of $K(E[n])$, so $\sigma = 1$.
 :::

@@ -96,8 +96,8 @@ Numerator and denominator are coprime of degrees 4 and 3, so the degree is 4. Th
 
 ::: solution exr:ctor-37a-compute
 `PeriodsBig` gives
-$$ \omega_1 = 2.9934586462319596298\ldots , \quad \omega_2 = 2.4513893819867900609\ldots\,i , \quad \Omega_E = 5.9869172924639192597\ldots . $$
-By @eq:ctor-37a the lattice form is $Y^2 = 4X^3 - 4X + 1$, with $g_2 = 4$ and $g_3 = -1$. By @eq:ell-roots its roots are the values of $\wp$ at the half periods. At $e_1 = 0.837565435283323035444$ the cubic $4x^3 - 4x + 1$ is below $10^{-20}$ in size, as the computation confirms.
+$$ \omega_1 = 2.9934586462319596298\ldots , \quad \omega_2 = 2.4513893819867900609\ldots\,i , \quad \Omega_E = 2\omega_1 = 5.9869172924639192597\ldots . $$
+By @eq:ctor-37a the lattice form is $Y^2 = 4X^3 - 4X + 1$, with $g_2 = 4$ and $g_3 = -1$. By @eq:ell-roots its roots are the values of $\wp$ at the half periods. At $e_1 = 0.837565435283323035444$ the cubic $4x^3 - 4x + 1$ is below $10^{-20}$ in size, as the computation confirms. `Wp(w1/2, w1, w2, 4, -1)` returns $0.8375654352833276$, which agrees with $e_1$ to $10^{-14}$ (`TestWp`).
 :::
 
 ::: solution exr:ctor-torsion-galois
@@ -105,7 +105,7 @@ The map $(a, b) \mapsto \psi((a\omega_1 + b\omega_2)/n)$ from $\mathbb{Z}^2$ to 
 :::
 
 ::: solution exr:ctor-automorphisms
-A holomorphic bijection fixing 0 is $z \mapsto \alpha z$ with $\alpha\Lambda \subseteq \Lambda$ and trivial kernel, by @thm:ctor-maps. So $[\Lambda : \alpha\Lambda] = 1$, that is, $\alpha\Lambda = \Lambda$ and $|\alpha|^2 = 1$. Conversely such an $\alpha$ has the inverse $z \mapsto \alpha^{-1}z$. By @sec:ctor-maps, $\alpha$ is a root of $T^2 - tT + \alpha\bar\alpha = T^2 - tT + 1$ with $t = \alpha + \bar\alpha \in \mathbb{Z}$ and $|t| \leq 2$. For $t = \pm2$ we get $\pm1$, for $t = 0$ we get $\pm i$, and for $t = \pm1$ the primitive cube and sixth roots of 1. The group is a finite subgroup of the unit circle, hence cyclic. It cannot hold both $i$ and a cube root $\rho$ of 1, since $i\rho$ has order 12. So its order is 2, 4 or 6. If $i\Lambda = \Lambda$, then $g_3(\Lambda) = 0$ as in @exr:ctor-j-1728. If $\rho\Lambda = \Lambda$, then $g_2(\rho\Lambda) = \rho^{-4}g_2(\Lambda)$ gives $g_2 = 0$. Scale $\mathbb{Z} + \mathbb{Z}i$ or $\mathbb{Z} + \mathbb{Z}\rho$ to the same nonzero invariant and use the uniqueness in @thm:ctor-j-agree. Then the order is 4 exactly for the lattices homothetic to $\mathbb{Z} + \mathbb{Z}i$, and 6 for those homothetic to $\mathbb{Z} + \mathbb{Z}\rho$.
+A holomorphic bijection fixing 0 is $z \mapsto \alpha z$ with $\alpha\Lambda \subseteq \Lambda$ and trivial kernel, by @thm:ctor-maps. So $[\Lambda : \alpha\Lambda] = 1$, that is, $\alpha\Lambda = \Lambda$ and $|\alpha|^2 = 1$. Conversely such an $\alpha$ has the inverse $z \mapsto \alpha^{-1}z$. By @sec:ctor-maps, $\alpha$ is a root of $T^2 - tT + \alpha\bar\alpha = T^2 - tT + 1$ with $t = \alpha + \bar\alpha \in \mathbb{Z}$ and $|t| \leq 2$. For $t = \pm2$ we get $\pm1$, for $t = 0$ we get $\pm i$, and for $t = \pm1$ the primitive cube and sixth roots of 1. The group is a finite subgroup of the unit circle, hence cyclic. It cannot hold both $i$ and a cube root $\rho$ of 1, since $i\rho$ has order 12. Since $-\Lambda = \Lambda$, it always contains $-1$, so its order is even: 2, 4 or 6. If $i\Lambda = \Lambda$, then $g_3(\Lambda) = 0$ as in @exr:ctor-j-1728. If $\rho\Lambda = \Lambda$, then $g_2(\rho\Lambda) = \rho^{-4}g_2(\Lambda)$ gives $g_2 = 0$. Scale $\mathbb{Z} + \mathbb{Z}i$ or $\mathbb{Z} + \mathbb{Z}\rho$ to the same nonzero invariant and use the uniqueness in @thm:ctor-j-agree. Then the order is 4 exactly for the lattices homothetic to $\mathbb{Z} + \mathbb{Z}i$, and 6 for those homothetic to $\mathbb{Z} + \mathbb{Z}\rho$.
 :::
 
 ::: solution exr:ctor-j-short-form

@@ -24,7 +24,7 @@ Two lattices $\Lambda$ and $\Lambda'$ are **homothetic lattices** if $\Lambda' =
 N5 calls such lattices *similar*, and $\Lambda_\tau = \mathbb{Z} + \mathbb{Z}\tau$ and $\Lambda_{\tau'}$ are similar exactly when $\tau' = g\tau$ with $g \in \mathrm{SL}_2(\mathbb{Z})$ (@prop:ell-similar-lattices). Multiplication by $c$ turns the lattice by $\arg c$ and stretches it by $|c|$ (@fig:ctor-homothety). By @eq:ell-scaling, $g_2(c\Lambda) = c^{-4}g_2(\Lambda)$ and $g_3(c\Lambda) = c^{-6}g_3(\Lambda)$, so $j(c\Lambda) = j(\Lambda)$.
 
 ::: figure fig:ctor-homothety {fig=t4-ctor-homothety width=0.9}
-The square lattice $\Lambda = \varpi(\mathbb{Z} + \mathbb{Z}i)$ of $y^2 = x^3 - x$ (open dots) and $u\Lambda$ with $u = (1 + i)/2$ (filled dots), the lattice of $y^2 = x^3 + 4x$. The map $z \mapsto uz$ turns the shaded square of $\Lambda$ by $45$ degrees and shrinks it by $|u| = 1/\sqrt2$.
+The square lattice $\Lambda = \varpi(\mathbb{Z} + \mathbb{Z}i)$, with $\varpi = \pi/M(\sqrt2, 1) \approx 2.622058$, of $y^2 = x^3 - x$ (open dots) and $u\Lambda$ with $u = (1 + i)/2$ (filled dots), the lattice of $y^2 = x^3 + 4x$. The map $z \mapsto uz$ turns the shaded square of $\Lambda$ by $45$ degrees and shrinks it by $|u| = 1/\sqrt2$.
 :::
 
 ::: theorem thm:ctor-j-agree (The two j-invariants agree)

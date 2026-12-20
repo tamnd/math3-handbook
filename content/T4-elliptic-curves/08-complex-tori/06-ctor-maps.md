@@ -14,7 +14,7 @@ Let $F$ induce $f$. For $\omega \in \Lambda$ the function $z \mapsto F(z + \omeg
 If $\alpha \neq 0$, then $f$ is additive and onto, with kernel $\alpha^{-1}\Lambda'/\Lambda$. Multiplication by $\alpha$ maps the kernel onto $\Lambda'/\alpha\Lambda$, which is finite since $\alpha\Lambda$ has rank 2 inside $\Lambda'$.
 :::
 
-Comparing areas of fundamental parallelograms, $[\Lambda' : \alpha\Lambda] = |\alpha|^2 A(\Lambda)/A(\Lambda')$. Through $\Phi$ each $f$ becomes a map $E_\Lambda \to E_{\Lambda'}$ with $O \mapsto O$. Such a map is given by rational functions, and Chapter 9 calls these maps isogenies [@silverman2009, Theorem VI.4.1]. We do not prove that part. When $\alpha\Lambda = \Lambda'$ the map is an isomorphism, and we are back at @prop:ctor-homothetic-iso.
+Comparing areas of fundamental parallelograms, $[\Lambda' : \alpha\Lambda] = |\alpha|^2 A(\Lambda)/A(\Lambda')$, where $A(\Lambda)$ is the area of a fundamental parallelogram of $\Lambda$. Through $\Phi$ each $f$ becomes a map $E_\Lambda \to E_{\Lambda'}$ with $O \mapsto O$. Such a map is given by rational functions, and Chapter 9 calls these maps isogenies [@silverman2009, Theorem VI.4.1]. We do not prove that part. When $\alpha\Lambda = \Lambda'$ the map is an isomorphism, and we are back at @prop:ctor-homothetic-iso.
 
 ## Multiplication by n
 
@@ -25,7 +25,7 @@ For $n \geq 1$ there is a rational function $R_n$ of degree $n^2$ with $\wp(nz) 
 :::
 
 ::: proof
-The function $\wp(nz)$ is elliptic for $\Lambda$ and even. By @thm:ell-rational-in-wp it is $R_1(\wp) + \wp'R_2(\wp)$, and averaging over $z$ and $-z$ removes the odd part, so $\wp(nz) = R_n(\wp(z))$. Write $R_n = A/B$ in lowest terms with degrees $a$ and $b$. For each $c$ the function $\wp - c$ has two zeros, counted with multiplicity. So $R_n(\wp)$ has $2b$ poles at the zeros of $B(\wp)$, and a pole of order $2(a - b)$ at $0$ when $a > b$. In all it has $2\max(a, b)$ poles. On the other side $\wp(nz)$ has a double pole at each of the $n^2$ points of $\tfrac1n\Lambda/\Lambda$. Hence $\max(a, b) = n^2$. For the short form, part 3 of @prop:tors-division-recursion gives $x(nP) = \phi_n/\psi_n^2$ on the dense set of $P$ with $P, nP \neq O$, so the two rational functions agree.
+The function $\wp(nz)$ is elliptic for $\Lambda$ and even. By @thm:ell-rational-in-wp it is $R_1(\wp) + \wp'R_2(\wp)$, and averaging over $z$ and $-z$ removes the odd part, so $\wp(nz) = R_n(\wp(z))$. Write $R_n = A/B$ in lowest terms with degrees $a$ and $b$. For each $c$ the function $\wp - c$ has two zeros, counted with multiplicity. So $R_n(\wp)$ has $2b$ poles at the zeros of $B(\wp)$, and a pole of order $2(a - b)$ at $0$ when $a > b$. In all it has $2\max(a, b)$ poles. On the other side $\wp(nz)$ has a double pole at each of the $n^2$ points of $\tfrac1n\Lambda/\Lambda$. Hence $\max(a, b) = n^2$. For the short form, part 3 of @prop:tors-division-recursion (proved in Chapter 3 for $n = 2$ and cited in general) gives $x(nP) = \phi_n/\psi_n^2$ on the dense set of $P$ with $P, nP \neq O$, so the two rational functions agree.
 :::
 
 ## Extra maps

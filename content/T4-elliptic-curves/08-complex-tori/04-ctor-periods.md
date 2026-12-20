@@ -113,7 +113,7 @@ func (c Curve) Periods() (w1, w2 complex128, err error) {
 
 ```
 
-The test `TestRealPeriod37a` checks $\Omega_E$ to 13 digits. `PeriodsBig` repeats the algorithm with `big.Float`, and `TestPeriodsBig` checks $\omega_1 = 2.9934586462319596298\ldots$ and $\omega_2 = 2.4513893819867900609\ldots\,i$ to 20 digits. For $y^2 = x^3 - 2$, with $\Delta = -1728$, it gives $\omega_1 = \Omega_E \approx 2.163682$ and $\omega_2 \approx 1.081841 + 1.873803\,i$.
+The test `TestRealPeriod37a` checks $\Omega_E$ to 13 digits. `PeriodsBig` repeats the algorithm with `big.Float`, and `TestPeriodsBig` checks $\Omega_E = 2\omega_1 = 5.9869172924639192597\ldots$ and $\omega_2 = 2.4513893819867900609\ldots\,i$ to 20 digits. For $y^2 = x^3 - 2$, with $\Delta = -1728$, it gives $\omega_1 = \Omega_E \approx 2.163682$ and $\omega_2 \approx 1.081841 + 1.873803\,i$.
 
 ::: check chk:ctor-periods
 1. What is the invariant differential of $y^2 + y = x^3 - x$, and what is it in the coordinates $X$, $Y$ of @eq:ctor-37a?

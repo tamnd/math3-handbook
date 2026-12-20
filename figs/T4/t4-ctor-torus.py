@@ -4,7 +4,8 @@ Left: a period parallelogram with sides w1 = 2 and w2 = 0.7 + 1.4i (any basis wo
 carry one arrow, the sides parallel to w2 carry two. Middle: gluing the one-arrow sides gives a cylinder; the glued
 side is the seam along it, and the two-arrow sides are its end circles. Right: gluing the ends gives the torus
 ((R + r cos v) cos u, (R + r cos v) sin u, r sin v) of eq:surf-torus, with R = 2 and r = 0.75, seen from azimuth -60
-and elevation 32 degrees. The circle v = pi/2 comes from the one-arrow sides and the circle u = u0 from the two-arrow
+and elevation 32 degrees. The circle v = 0 (the image of Im z = 0 under
+u = 2 pi s, v = 2 pi t) comes from the one-arrow sides and the circle u = u0 from the two-arrow
 sides; they meet once.
 
 The method: the program projects the surfaces with the camera of the library and hides each sample point that is
@@ -86,15 +87,15 @@ for u in (0.3, 2.0, 4.1):
     assert abs(tnormal(u, v) @ EYE) < 1e-12
 U0 = math.radians(-60 + 55)
 S = np.linspace(0, 2 * math.pi, 241)
-LONG = [(u, math.pi / 2) for u in S]
+LONG = [(u, 0.0) for u in S]
 MERID = [(U0, v) for v in S]
-# the two circles meet once, at (u0, pi/2)
+# the two circles meet once, at (u0, 0)
 assert sum(1 for u, v in LONG if abs(u - U0) < 1e-9) <= 1
 W1, W2 = np.array([2.0, 0.0]), np.array([0.7, 1.4])
 
 ALT = ("Three panels. Left: a parallelogram; its bottom and top sides carry one solid arrow each, its left and right "
        "sides two dashed arrows each. Middle: a cylinder lying on its side, with a solid line along it and dashed "
-       "circles at its two ends. Right: a torus in space with a solid circle round its top and a dashed circle "
+       "circles at its two ends. Right: a torus in space with a solid circle round its outside and a dashed circle "
        "round its tube, meeting at one point.")
 
 

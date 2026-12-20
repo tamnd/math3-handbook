@@ -47,7 +47,7 @@ Use the package `examples/T4/torus` to compute $\omega_1$, $\omega_2$ and $\Omeg
 :::
 
 ::: exercise exr:ctor-torsion-galois {level=3}
-Complete the proof of @thm:ctor-torsion with the group structure. Show that the map $(a, b) \mapsto aP_1 + bP_2$ is an isomorphism, and that a point $\psi(z)$ has order exactly $n$ if and only if $z = (a\omega_1 + b\omega_2)/n$ with $\gcd(a, b, n) = 1$. Count these points for $n = p$ prime and for $n = p^2$.
+Write out in detail the group structure in @thm:ctor-torsion. Show that the map $(a, b) \mapsto aP_1 + bP_2$ is an isomorphism, and that a point $\psi(z)$ has order exactly $n$ if and only if $z = (a\omega_1 + b\omega_2)/n$ with $\gcd(a, b, n) = 1$. Count these points for $n = p$ prime and for $n = p^2$.
 :::
 
 ::: exercise exr:ctor-automorphisms {level=3}
