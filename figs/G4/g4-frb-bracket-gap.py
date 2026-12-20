@@ -83,8 +83,8 @@ def bracket_gap(a, b):
     a.arrow(P0 * 1.003, q * 1.003, color="series3", width=1.0)
     a.point(P0 * 1.003, r=1.3)
     a.label(P0, "p", pos="below left", size="footnotesize")
-    a.label(ARCS[0][12], "L_z", pos="above", color="series1", size="footnotesize")
-    a.label(ARCS[1][12], "L_x", pos="right", color="series2", size="footnotesize")
+    a.label(ARCS[0][12], "L_z", pos="above", color="series1", size="footnotesize", gap=4.0)
+    a.label(ARCS[1][12], "L_x", pos="right", color="series2", size="footnotesize", gap=4.0)
     s = Scene(b)
     s.surface(patch((0.3, 0.3, 0), (1, 0, 0), (0, 1, 0), 0.75, n=2), color="muted", edge="light", width=0.2,
               k=(0.85, 0.92), opacity=0.6)

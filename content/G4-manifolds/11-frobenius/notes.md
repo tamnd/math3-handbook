@@ -12,7 +12,7 @@ Reeb founded the study of foliations in his thesis, published in 1952 [@reeb1952
 
 ## Where it goes
 
-Chapter 12 uses the Frobenius theorem to find the connected subgroup of a Lie group with a given Lie algebra: the left-invariant fields with values in a subalgebra span an involutive distribution, and the leaf through the identity is the subgroup. G8 puts connections on vector bundles. A connection defines a distribution of horizontal planes, and its curvature measures the failure of these planes to be involutive. Contact structures, of which $\ker(dz - y \, dx)$ is the local model, are the subject of contact geometry in G16. The car of @sec:frb-holonomy is a first example of the control theory of N27, where Chow's theorem is the basic test of controllability.
+Chapter 12 uses the Frobenius theorem to find the connected subgroup of a Lie group with a given Lie algebra. The left-invariant fields with values in a subalgebra span an involutive distribution, and the leaf through the identity is the subgroup. G8 puts connections on vector bundles. A connection defines a distribution of horizontal planes, and its curvature measures the failure of these planes to be involutive. Contact structures, of which $\ker(dz - y \, dx)$ is the local model, are the subject of contact geometry in G16. The car of @sec:frb-holonomy is a first example of the control theory of N27, where Chow's theorem is the basic test of controllability.
 
 ## Other books
 

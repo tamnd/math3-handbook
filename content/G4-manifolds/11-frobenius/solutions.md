@@ -19,7 +19,7 @@ title: Solutions
 ::: answer chk:frb-frobenius
 1. $w = z - x^2$ has $dw = dz - 2x \, dx$. In the chart $(x, y, w)$ the planes are $\ker dw$, spanned by $\partial/\partial x$ and $\partial/\partial y$.
 2. Since $x > 0$, $X$ and $Y$ span the same planes as $\partial/\partial x$ and $\partial/\partial y$, which are $\ker dz$ and involutive. But $[X, Y] = \partial/\partial y \ne 0$, while coordinate fields commute. The frame $\partial/\partial x$, $\partial/\partial y$ commutes.
-3. Both fields are linear, $X_1 = I\mathbf{x}$ and $X_2 = J\mathbf{x}$ with $J$ the rotation by a right angle, so $[X_1, X_2] = (JI - IJ)\mathbf{x} = 0$. The map $\psi(t_1, t_2) = e^{t_1}(\cos t_2, \sin t_2)$ of the proof gives the chart $x^1 = \log r$, $x^2 = $ the polar angle.
+3. Both fields are linear, $X_1 = I\mathbf{x}$ and $X_2 = J\mathbf{x}$ with $J$ the rotation by a right angle, so $[X_1, X_2] = (JI - IJ)\mathbf{x} = 0$. The map $\psi(t_1, t_2) = e^{t_1}(\cos t_2, \sin t_2)$ of the proof gives the chart with $x^1 = \log r$ and with $x^2$ the polar angle.
 :::
 
 ::: answer chk:frb-foliations

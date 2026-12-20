@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.6pt" height="176.21pt" viewBox="0 0 366.6 176.21">
 <!-- figure g4-frb-bracket-gap from figs/G4/g4-frb-bracket-gap.py, function bracket_gap; fig:frb-bracket-gap -->
-<metadata id="m3-figure">{"name": "g4-frb-bracket-gap", "source": "figs/G4/g4-frb-bracket-gap.py", "function": "bracket_gap", "labels": ["fig:frb-bracket-gap"], "sha256": "4c1271ee9db54097031de4e0600aefaaea370ebb1ed31dea0feec6bde875316e", "alt": "Two panels. On the left, a sphere with four short arcs on its surface that start at a point and almost close up; a small arrow joins the start to the end along the surface. On the right, four straight segments in space start at the origin, go forward, sideways, back and sideways again, and end straight below the start; a dashed arrow marks the drop."}</metadata>
+<metadata id="m3-figure">{"name": "g4-frb-bracket-gap", "source": "figs/G4/g4-frb-bracket-gap.py", "function": "bracket_gap", "labels": ["fig:frb-bracket-gap"], "sha256": "156afac2394bfc4969477240244ad6f3aa8724f9d56e08c041cd2ffe48e830cd", "alt": "Two panels. On the left, a sphere with four short arcs on its surface that start at a point and almost close up; a small arrow joins the start to the end along the surface. On the right, four straight segments in space start at the origin, go forward, sideways, back and sideways again, and end straight below the start; a dashed arrow marks the drop."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -727,16 +727,16 @@
 <use xlink:href="#glyph-0-0" x="49.376" y="65.87"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-1" x="71.963" y="54.466"/>
+<use xlink:href="#glyph-0-1" x="71.963" y="52.688"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-0" x="76.224" y="56.132"/>
+<use xlink:href="#glyph-1-0" x="76.224" y="54.354"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-1" x="87.874" y="69.188"/>
+<use xlink:href="#glyph-0-1" x="89.68" y="69.188"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-1" x="92.135" y="70.855"/>
+<use xlink:href="#glyph-1-1" x="93.941" y="70.855"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="74.628" y="168.315"/>

@@ -18,7 +18,7 @@ from g4kit import Scene, grid, patch, sphere, tangent_frame
 from mhb.figlib import FULL, figure
 
 RADII = (0.5, 1.0, 1.5)
-SPH = [grid(lambda u, v, r=r: sphere(u, v, r), 0, 2 * math.pi, -math.pi / 2, math.pi / 2, 36, 18) for r in RADII]
+SPH = [grid(lambda u, v, r=r: sphere(u, v, r), 0, 2 * math.pi, -math.pi / 2, math.pi / 2, 24, 12) for r in RADII]
 for r in RADII:
     for u, v in ((0.3, 0.2), (2.0, -1.0), (-1.1, 0.7)):
         assert abs(np.linalg.norm(sphere(u, v, r)) - r) < 1e-12

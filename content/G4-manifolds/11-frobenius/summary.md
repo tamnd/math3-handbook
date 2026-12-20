@@ -15,6 +15,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathcal{D}$, $\mathcal{D}_p$ | a distribution on $M$, and its plane at $p$ | @sec:frb-plane-fields |
+| $\mathcal{D}$ | a distribution on $M$, with the plane $\mathcal{D}_p$ at $p$ | @sec:frb-plane-fields |
 | $\theta \wedge d\theta$ | the $3$-form that tests a plane field $\ker\theta$ for involutivity | @sec:frb-involutive |
-| $V$, $S$ | the drive and steer fields of the car on $\mathbb{R}^2 \times S^1$ | @sec:frb-holonomy |

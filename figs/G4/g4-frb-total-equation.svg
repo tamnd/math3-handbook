@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.72pt" height="183.42pt" viewBox="0 0 363.72 183.42">
 <!-- figure g4-frb-total-equation from figs/G4/g4-frb-total-equation.py, function total_equation; fig:frb-total-equation -->
-<metadata id="m3-figure">{"name": "g4-frb-total-equation", "source": "figs/G4/g4-frb-total-equation.py", "function": "total_equation", "labels": ["fig:frb-total-equation"], "sha256": "642cdf39930726064f5272e92e447e199e79c9372c8f68b7dc5e9a69f0d1deb3", "alt": "Two panels in space. On the left, a saddle-shaped surface over a square with five small tiles lying flat on it. On the right, the same surface drawn faintly, with two paths from a common start point to a common end point: one goes along the x direction first and then the y direction, the other the other way round."}</metadata>
+<metadata id="m3-figure">{"name": "g4-frb-total-equation", "source": "figs/G4/g4-frb-total-equation.py", "function": "total_equation", "labels": ["fig:frb-total-equation"], "sha256": "9a9a996e7b3d6e8a3da6acc59b15e15bc587fd08f172beec7d9c69ea495862f4", "alt": "Two panels in space. On the left, a saddle-shaped surface over a square with five small tiles lying flat on it. On the right, the same surface drawn faintly, with two paths from a common start point to a common end point: one goes along the x direction first and then the y direction, the other the other way round."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -330,15 +330,15 @@
 <use xlink:href="#glyph-0-7" x="287.818" y="99.145"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="329.339" y="86.047"/>
+<use xlink:href="#glyph-0-8" x="320.371" y="86.132"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="332.366" y="83.068"/>
-<use xlink:href="#glyph-2-1" x="335.137" y="83.068"/>
-<use xlink:href="#glyph-2-2" x="336.448" y="83.068"/>
+<use xlink:href="#glyph-2-0" x="323.398" y="83.153"/>
+<use xlink:href="#glyph-2-1" x="326.169" y="83.153"/>
+<use xlink:href="#glyph-2-2" x="327.48" y="83.153"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-0" x="298.808" y="121.984"/>
+<use xlink:href="#glyph-0-0" x="298.808" y="123.764"/>
 </g>
 <g fill="#0d9488">
 <use xlink:href="#glyph-0-1" x="304.972" y="96.673"/>

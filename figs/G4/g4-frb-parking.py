@@ -77,7 +77,7 @@ def parking(a, b):
     a.point(STATES[0][:2], r=1.3)
     a.point(END[:2], r=1.3, color="series2")
     a.label(STATES[0][:2] - (0.08, 0), "0", pos="left", size="footnotesize")
-    a.label(END[:2] - (0.08, 0), r"(0.24, -0.57)", pos="left", color="series2", size="footnotesize")
+    a.label(END[:2] - (0.08, 0), r"(0.24, -0.57)", pos="left", color="series2", size="footnotesize", halo=True)
     s = Scene(b)
     for p, V, S in SQUARES:
         s.surface(patch(p, V, S, 0.08, n=1), color="series3", edge="series3", width=0.4, k=(0.5, 0.7))

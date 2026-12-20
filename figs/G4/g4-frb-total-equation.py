@@ -92,6 +92,6 @@ def total_equation(a, b):
     b.point((0, 0, 1), r=1.4)
     b.label((0, 0, 1), "(0, 0, 1)", pos="above left", size="footnotesize")
     b.point((A, B, u2), r=1.4)
-    b.label((A, B, u2), r"e^{0.5}", pos="above", size="footnotesize")
-    b.label((0.5, 0.0, 1.0), "x", pos="below", color="series2", size="footnotesize")
+    b.label((A, B, u2), r"e^{0.5}", pos="above left", size="footnotesize", gap=3.0)
+    b.label((0.5, 0.0, 1.0), "x", pos="below", color="series2", size="footnotesize", gap=4.0)
     b.label((0.0, 0.25, 1.0), "y", pos="above", color="series3", size="footnotesize")
