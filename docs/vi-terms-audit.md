@@ -570,6 +570,30 @@ G4 Chapter 9 (orientation, integration and Stokes's theorem) chose these words. 
 | cap (of a sphere) | chỏm cầu |
 | cardioid | đường hình tim |
 
+G4 Chapter 10 (de Rham cohomology) chose these words. The registry gives đối đồng điều de Rham, lớp đối đồng điều, ánh xạ cảm sinh, toán tử đồng luân, tính bất biến đồng luân, dãy Mayer-Vietoris, số Betti, đặc trưng Euler của đa tạp, bậc của ánh xạ trơn, định lý quả cầu lông cho mặt cầu chẵn chiều, phủ tốt, định lý de Rham and đối ngẫu Poincaré.
+
+| English | Vietnamese |
+|---|---|
+| cohomologous | đối đồng điều với nhau |
+| de Rham group | nhóm de Rham |
+| exact sequence, long exact sequence, connecting map | dãy khớp, dãy khớp dài, đồng cấu nối |
+| lift (noun, an element), lift (of a circle map) | phần tử nâng, phép nâng |
+| bump form, extension by 0 | dạng bướu, mở rộng bằng $0$ |
+| periods (of a form) | các chu kỳ |
+| preimage (points of a regular value) | tạo ảnh |
+| zero (of a vector field), nowhere-vanishing | không điểm, không triệt tiêu ở đâu |
+| singular cube, chain of cubes, degenerate cube | hình lập phương kỳ dị, xích lập phương, hình lập phương suy biến |
+| triangulation, simplicial complex, simplicial homology | phép tam giác phân, phức đơn hình, đồng điều đơn hình |
+| five lemma, homological algebra | bổ đề năm, đại số đồng điều |
+| Künneth formula | công thức Künneth |
+| perfect pairing | ghép cặp hoàn hảo |
+| radial map | phép chiếu xuyên tâm |
+| geodesically convex | lồi trắc địa |
+| Euler class, Thom class, double complex, spectral sequence | lớp Euler, lớp Thom, phức kép, dãy phổ |
+| harmonic form, Hodge theorem | dạng điều hòa, định lý Hodge |
+| homogeneous space | không gian thuần nhất |
+| oriented (surface) | đã định hướng |
+
 ### 5.5 Probability theory (P3)
 
 The P3 front matter chose these words. The chapters of P3 may make some of them registry concepts, and then the registry term rules.

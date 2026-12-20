@@ -1,7 +1,7 @@
 ---
 title: Các định lý cổ điển
 source: content/G4-manifolds/09-integration-stokes/06-stk-classical.md
-source_hash: "15f5942f"
+source_hash: "9bc896cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ $$ \iiint_D \operatorname{div} \mathbf{F} \, dV = \iint_{\partial D} \mathbf{F} 
 Áp dụng @thm:stk-stokes cho $\Phi_{\mathbf{F}}$, với $d\Phi_{\mathbf{F}} = (\operatorname{div} \mathbf{F}) \, \mathrm{vol}$. Định hướng biên đặt pháp tuyến hướng ra ngoài lên đầu, nên nó là định hướng của $\partial D$ cho bởi $\mathbf{N}$, và @lem:stk-dictionary biến $\int_{\partial D} \Phi_{\mathbf{F}}$ thành thông lượng.
 :::
 
-Điều này cho lại @thm:gauss-general của N2 với các biên trơn. Các biên có cạnh, như của hình lập phương, là các đa tạp có góc, như trong @sec:stk-stokes.
+Điều này cho lại @thm:gauss-general của N2 với các biên trơn. Các miền có cạnh, như hình lập phương, là các đa tạp có góc, như trong @sec:stk-stokes.
 
 ::: proposition prop:stk-classical-stokes (Định lý Stokes cho mặt)
 Cho $S \subseteq \mathbb{R}^3$ là một mặt compact đã định hướng có biên, với pháp tuyến đơn vị $\mathbf{N}$ của định hướng của nó, và cho $\mathbf{F}$ là một trường vectơ trơn gần $S$. Khi đó

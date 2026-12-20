@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G4-manifolds/09-integration-stokes/exercises.md
-source_hash: "24d17219"
+source_hash: "fe3e97cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Trên mặt cầu đơn vị, cho $z$ là độ cao, với $\Delta z = -2z$ (@ex
 :::
 
 ::: exercise exr:stk-square-corners {level=3}
-Hình vuông $Q = [0, 1]^2$ là một đa tạp có góc. Cho $\omega = P \, dx + Q_2 \, dy$ là một $1$-dạng trơn gần $Q$.
+Hình vuông $Q = [0, 1]^2$ là một đa tạp có góc. Cho $\omega = P \, dx + R \, dy$ là một $1$-dạng trơn gần $Q$.
 
 1. Viết $\partial Q$ thành bốn cạnh, mỗi cạnh mang định hướng của @def:stk-boundary-orientation tại các điểm trong của nó.
 2. Chứng minh $\int_Q d\omega = \int_{\partial Q} \omega$ bằng định lý Fubini và định lý cơ bản của giải tích, như trong phần 1 của chứng minh @thm:stk-stokes.

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/G4-manifolds/09-integration-stokes/solutions.md
-source_hash: "2d464300"
+source_hash: "d64b4493"
 translator: agent
 reviewed_by: ""
 ---
@@ -104,7 +104,7 @@ Với $n = 1$, là số lẻ, @prop:stk-projective cho tính định hướng đ
 
 ::: solution exr:stk-square-corners
 1. Các vectơ hướng ra ngoài là $-e_2$, $e_1$, $e_2$ và $-e_1$ trên các cạnh dưới, phải, trên và trái. Vậy cạnh dưới chạy sang phải, cạnh phải chạy lên, cạnh trên chạy sang trái và cạnh trái chạy xuống: biên chạy ngược chiều kim đồng hồ.
-2. $d\omega = (\partial_x Q_2 - \partial_y P) \, dx \wedge dy$. Theo định lý Fubini và định lý cơ bản của giải tích, $\int_Q \partial_x Q_2 = \int_0^1 (Q_2(1, y) - Q_2(0, y)) \, dy$, đây là tích phân của $Q_2 \, dy$ trên cạnh phải cộng với cạnh trái, chạy xuống. Dạng $Q_2 \, dy$ bằng $0$ trên các cạnh nằm ngang. Tương tự, $-\int_Q \partial_y P = \int_0^1 P(x, 0) \, dx - \int_0^1 P(x, 1) \, dx$, là tích phân của $P \, dx$ trên cạnh dưới và cạnh trên, chạy sang trái.
+2. $d\omega = (\partial_x R - \partial_y P) \, dx \wedge dy$. Theo định lý Fubini và định lý cơ bản của giải tích, $\int_Q \partial_x R = \int_0^1 (R(1, y) - R(0, y)) \, dy$, đây là tích phân của $R \, dy$ trên cạnh phải cộng với cạnh trái, chạy xuống. Dạng $R \, dy$ bằng $0$ trên các cạnh nằm ngang. Tương tự, $-\int_Q \partial_y P = \int_0^1 P(x, 0) \, dx - \int_0^1 P(x, 1) \, dx$, là tích phân của $P \, dx$ trên cạnh dưới và cạnh trên, chạy sang trái.
 3. Viết $\omega = \sum_i f_i \, dx^1 \wedge \dots \wedge \widehat{dx^i} \wedge \dots \wedge dx^n$, khi đó $d\omega = \sum_i (-1)^{i - 1} \partial_i f_i \, dx^1 \wedge \dots \wedge dx^n$. Trên các mặt $x^i = 0$ và $x^i = 1$ chỉ có số hạng $f_i$ khác $0$. Vectơ hướng ra ngoài $\pm e_i$ được chuyển lên đầu qua $i - 1$ vectơ, nên các mặt này có dấu $(-1)^i$ và $(-1)^{i - 1}$ trong các tọa độ $x^j$, $j \ne i$. Định lý Fubini theo $x^i$ cho $\int (-1)^{i-1} \partial_i f_i = (-1)^{i-1} \int (f_i|_{x^i = 1} - f_i|_{x^i = 0})$, đây là tổng trên hai mặt.
 :::
 
@@ -152,4 +152,5 @@ example (f f' : ℝ → ℝ) (a b : ℝ) (hf : ∀ x ∈ Set.uIcc a b, HasDerivA
     ∫ x in a..b, f' x = f b - f a := by
   exact intervalIntegral.integral_eq_sub_of_hasDerivAt hf hint
 ```
+Tệp đã được kiểm tra với Mathlib.
 :::
