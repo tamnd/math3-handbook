@@ -9,7 +9,7 @@ The plan of the proof is short. The count $\#E(\mathbb{F}_q)$ is the size of the
 Let $\psi \neq 0$ be an endomorphism of $E$. Since $\psi(-P) = -\psi(P)$, and $P$ and $-P$ are the only points with first coordinate $x(P)$, the value $x(\psi(P))$ depends only on $x(P)$. Chapter 9 shows that it is a rational function of $x(P)$.
 
 ::: definition def:ecff-degree (Degree and separability)
-Let $\psi \neq 0$ be an endomorphism of $E$, and let $r = u/v$, with $u, v \in \overline{\mathbb{F}}_q[x]$ coprime, be the rational function with $x(\psi(P)) = r(x(P))$ whenever $P$ and $\psi(P)$ differ from $O$. The *degree* of $\psi$ is $\deg \psi = \max(\deg u, \deg v)$. The endomorphism $\psi$ is *separable* when the derivative $r'$ is not zero. We put $\deg 0 = 0$.
+Let $\psi \neq 0$ be an endomorphism of $E$, and let $r = u/v$, with $u, v \in \overline{\mathbb{F}}_q[x]$ coprime, be the rational function with $x(\psi(P)) = r(x(P))$ whenever $P$ and $\psi(P)$ differ from $O$. The *degree* of $\psi$ is $\deg \psi = \max(\deg u, \deg v)$. The endomorphism $\psi$ is *separable* when the derivative $r'$ is not zero. We put $\deg 0 = 0$. These agree with the degree $[\overline{\mathbb{F}}_q(E) : \psi^*\overline{\mathbb{F}}_q(E)]$ and the separability of that extension used in [@silverman2009, Section III.4].
 :::
 
 For $\varphi$ the function is $r = x^q$, so $\deg \varphi = q$, and $r' = qx^{q-1} = 0$: Frobenius is not separable. For $y^2 = x^3 + ax + b$ the duplication formula of @prop:glaw-formulas gives
@@ -57,7 +57,7 @@ $$ |q + 1 - \#E(\mathbb{F}_q)| \le 2\sqrt{q} . $$
 :::
 
 ::: proof
-By @prop:ecff-frobenius-hom (c), $E(\mathbb{F}_q)$ is the kernel of $\varphi - 1$. By @prop:ecff-degree (b) with $r = -1$ and $s = 1$, the endomorphism $\varphi - 1$ is separable. So $\#E(\mathbb{F}_q) = \deg(\varphi - 1)$. By the definition of $B$, bilinearity and @prop:ecff-degree (a),
+By @prop:ecff-frobenius-hom (c), $E(\mathbb{F}_q)$ is the kernel of $\varphi - 1$. Since $\varphi \neq 1$ (it moves points outside $E(\mathbb{F}_q)$), @prop:ecff-degree (b) with $r = -1$ and $s = 1$ shows that the endomorphism $\varphi - 1$ is separable. So $\#E(\mathbb{F}_q) = \deg(\varphi - 1)$. By the definition of $B$, bilinearity and @prop:ecff-degree (a),
 $$ \deg(\varphi - 1) = \deg \varphi + \deg(-1) + B(\varphi, -1) = q + 1 - B(\varphi, 1) . $$
 Hence $a = q + 1 - \#E(\mathbb{F}_q) = B(\varphi, 1)$. Now @eq:ecff-cauchy-schwarz with $\psi = \varphi$ and $\chi = 1$ gives $a^2 \le 4q \cdot 1$.
 :::

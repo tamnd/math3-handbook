@@ -42,7 +42,7 @@ GRID = {(i, j): add(mult(i, P), mult(j, Q)) for i in range(3) for j in range(3)}
 assert len(set(GRID.values())) == 9 and set(GRID.values()) == set(PTS)
 
 ALT = ("A three by three grid of rounded boxes. Bottom row, left to right: O, (0,3), (0,4). Middle row: (3,1), "
-       "(5,1), (6,1). Top row: (3,6), (6,6), (5,6). Below the grid, i = 0, 1, 2 under the columns; to the left, "
+       "(6,1), (5,1). Top row: (3,6), (5,6), (6,6). Below the grid, i = 0, 1, 2 under the columns; to the left, "
        "j = 0, 1, 2 beside the rows. The corner box O is tinted.")
 
 

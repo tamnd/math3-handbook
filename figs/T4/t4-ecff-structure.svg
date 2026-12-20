@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="223.27pt" height="162.07pt" viewBox="0 0 223.27 162.07">
 <!-- figure t4-ecff-structure from figs/T4/t4-ecff-structure.py, function structure; fig:ecff-structure -->
-<metadata id="m3-figure">{"name": "t4-ecff-structure", "source": "figs/T4/t4-ecff-structure.py", "function": "structure", "labels": ["fig:ecff-structure"], "sha256": "ec2ea4de525f12fa31c127e5cf95ff09eef9e23d6476bcb88a894a952387ea1a", "alt": "A three by three grid of rounded boxes. Bottom row, left to right: O, (0,3), (0,4). Middle row: (3,1), (5,1), (6,1). Top row: (3,6), (6,6), (5,6). Below the grid, i = 0, 1, 2 under the columns; to the left, j = 0, 1, 2 beside the rows. The corner box O is tinted."}</metadata>
+<metadata id="m3-figure">{"name": "t4-ecff-structure", "source": "figs/T4/t4-ecff-structure.py", "function": "structure", "labels": ["fig:ecff-structure"], "sha256": "eaf824b4ffd731ba73e86c96d0580694a52391cc79b0746a64859bdc27ea9daa", "alt": "A three by three grid of rounded boxes. Bottom row, left to right: O, (0,3), (0,4). Middle row: (3,1), (6,1), (5,1). Top row: (3,6), (5,6), (6,6). Below the grid, i = 0, 1, 2 under the columns; to the left, j = 0, 1, 2 beside the rows. The corner box O is tinted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

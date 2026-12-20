@@ -9,7 +9,7 @@ In this chapter $q = p^k$ is a power of a prime $p$, and $E$ is an elliptic curv
 For an odd prime $p$ and an integer $a$, write $\left(\frac{a}{p}\right)$ for the Legendre symbol (@def:qres-legendre). It is $0$ when $p \mid a$, and otherwise $1$ or $-1$ as $a$ is or is not a square modulo $p$. A nonzero square $a$ has exactly two square roots.
 
 ::: proposition prop:ecff-legendre-count (The count by the Legendre symbol)
-Let $p$ be an odd prime and $E$ an elliptic curve over $\mathbb{F}_p$ with the equation $[a_1, a_2, a_3, a_4, a_6]$. Put $f(x) = 4x^3 + b_2x^2 + 2b_4x + b_6$. Then
+Let $p$ be an odd prime and $E$ an elliptic curve over $\mathbb{F}_p$ with the equation $[a_1, a_2, a_3, a_4, a_6]$. Put $f(x) = 4x^3 + b_2x^2 + 2b_4x + b_6$, with $b_2, b_4, b_6$ as in @def:glaw-discriminant. Then
 $$ \#E(\mathbb{F}_p) = p + 1 + \sum_{x \in \mathbb{F}_p} \left(\frac{f(x)}{p}\right) . $$ {#eq:ecff-legendre-count}
 For $y^2 = x^3 + ax + b$ the sum is that of $\left(\frac{x^3 + ax + b}{p}\right)$.
 :::
@@ -73,7 +73,7 @@ func (c Curve) Count(p int64) int64 {
 }
 ```
 
-For many primes at once, `Traces` replaces the symbol by a table of the squares modulo $p$. The curve $y^2 + y = x^3 - x$ of conductor 37 has $a_2 = -2$, $a_3 = -3$, $a_5 = -2$, $a_7 = -1$ and $a_{11} = -5$. Its discriminant is 37, so 37 is the one bad prime. @fig:ecff-counts plots $a_p/(2\sqrt{p})$ for the good primes below $10^4$. Every value lies in $[-1, 1]$, which is Hasse's bound.
+For many primes at once, `Traces` replaces the symbol by a table of the squares modulo $p$. The curve $y^2 + y = x^3 - x$, which Chapter 12 calls the curve of conductor 37, has $a_2 = -2$, $a_3 = -3$, $a_5 = -2$, $a_7 = -1$ and $a_{11} = -5$. Its discriminant is 37, so 37 is the one bad prime. @fig:ecff-counts plots $a_p/(2\sqrt{p})$ for the good primes below $10^4$. Every value lies in $[-1, 1]$, which is Hasse's bound.
 
 ::: figure fig:ecff-counts {fig=t4-ecff-counts width=0.9}
 The ratio $a_p/(2\sqrt{p})$ for $y^2 + y = x^3 - x$, one dot for each of the 1228 primes $p < 10^4$ other than 37. All the dots lie between the lines at $-1$ and $1$.

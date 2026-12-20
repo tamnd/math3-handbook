@@ -49,7 +49,7 @@ $$ a = q + 1 - \#E(\mathbb{F}_q) . $$
 For a prime $q = p$ we also write $a_p$.
 :::
 
-The name comes from @lem:ecff-char-poly: $\varphi$ satisfies $\varphi^2 - a\varphi + q = 0$. On $E[n]$ for $p \nmid n$, which is a free $\mathbb{Z}/n$-module of rank 2, $\varphi$ acts by a $2 \times 2$ matrix with trace $a$ modulo $n$ [@silverman2009, Section V.2]. The curve $y^2 = x^3 + x + 1$ over $\mathbb{F}_5$ has $a_5 = 6 - 9 = -3$.
+The name comes from @lem:ecff-char-poly: $\varphi$ satisfies $\varphi^2 - a\varphi + q = 0$. On $E[n]$ for $p \nmid n$, which is a free $\mathbb{Z}/n$-module of rank 2 (@prop:ecff-degree (d)), $\varphi$ acts by a $2 \times 2$ matrix with trace $a$ modulo $n$ [@silverman2009, Section V.2]. The curve $y^2 = x^3 + x + 1$ over $\mathbb{F}_5$ has $a_5 = 6 - 9 = -3$.
 
 ## Endomorphisms
 

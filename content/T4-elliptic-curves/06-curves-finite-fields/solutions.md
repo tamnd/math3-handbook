@@ -25,7 +25,7 @@ title: Solutions
 :::
 
 ::: answer chk:ecff-zeta
-1. $a = 6 - 8 = -2$, so $s_3 = a^3 - 3qa = -8 + 30 = 22$ and $\#E(\mathbb{F}_{125}) = 126 - 22 = 104$. 2. $a = \alpha + \bar{\alpha} = 4$ and $\alpha\bar{\alpha} = 5$, so the curve has $5 + 1 - 4 = 2$ points over $\mathbb{F}_5$. Then $s_2 = 16 - 10 = 6$ and $\#E(\mathbb{F}_{25}) = 26 - 6 = 20$. 3. $a = -3$, so $Z(E/\mathbb{F}_5, T) = (1 + 3T + 5T^2)/((1 - T)(1 - 5T))$.
+1. $a = 6 - 8 = -2$, so $t_3 = a^3 - 3qa = -8 + 30 = 22$ and $\#E(\mathbb{F}_{125}) = 126 - 22 = 104$. 2. $a = \alpha + \bar{\alpha} = 4$ and $\alpha\bar{\alpha} = 5$, so the curve has $5 + 1 - 4 = 2$ points over $\mathbb{F}_5$. Then $t_2 = 16 - 10 = 6$ and $\#E(\mathbb{F}_{25}) = 26 - 6 = 20$. 3. $a = -3$, so $Z(E/\mathbb{F}_5, T) = (1 + 3T + 5T^2)/((1 - T)(1 - 5T))$.
 :::
 
 ## Exercises
@@ -62,7 +62,7 @@ By @thm:ecff-hasse, $|12 - N| \le 2\sqrt{11} \approx 6.63$, so $|12 - N| \le 6$ 
 :::
 
 ::: solution exr:ecff-char-two
-At $x = 0$ the equation is $y^2 + y = 0$, with the solutions $y = 0$ and $y = 1$. At $x = 1$ it is $y^2 + y = 1$, but $y^2 + y = 0$ for both $y \in \mathbb{F}_2$. So $E(\mathbb{F}_2) = \{O, (0, 0), (0, 1)\}$ has 3 points, and $a = 2 + 1 - 3 = 0$. Since $2 \mid 0$, the curve is supersingular. Then $s_2 = a^2 - 2q = -4$ and $\#E(\mathbb{F}_4) = 4 + 1 + 4 = 9$.
+At $x = 0$ the equation is $y^2 + y = 0$, with the solutions $y = 0$ and $y = 1$. At $x = 1$ it is $y^2 + y = 1$, but $y^2 + y = 0$ for both $y \in \mathbb{F}_2$. So $E(\mathbb{F}_2) = \{O, (0, 0), (0, 1)\}$ has 3 points, and $a = 2 + 1 - 3 = 0$. Since $2 \mid 0$, the curve is supersingular. Then $t_2 = a^2 - 2q = -4$ and $\#E(\mathbb{F}_4) = 4 + 1 + 4 = 9$.
 :::
 
 ::: solution exr:ecff-group-x3-plus-2
@@ -74,7 +74,7 @@ At $x = 0$ the equation is $y^2 + y = 0$, with the solutions $y = 0$ and $y = 1$
 :::
 
 ::: solution exr:ecff-extension-2x-plus-1
-Here $a = 5 + 1 - 7 = -1$. The roots of $T^2 + T + 5$ are $\alpha, \bar{\alpha} = (-1 \pm i\sqrt{19})/2$, since $1 - 20 = -19$. Then $s_2 = a^2 - 2q = 1 - 10 = -9$, so $\#E(\mathbb{F}_{25}) = 26 + 9 = 35$. And $s_3 = a^3 - 3qa = -1 + 15 = 14$, so $\#E(\mathbb{F}_{125}) = 126 - 14 = 112$. Direct counts over $\mathbb{F}_{25}$ and $\mathbb{F}_{125}$ give the same numbers.
+Here $a = 5 + 1 - 7 = -1$. The roots of $T^2 + T + 5$ are $\alpha, \bar{\alpha} = (-1 \pm i\sqrt{19})/2$, since $1 - 20 = -19$. Then $t_2 = a^2 - 2q = 1 - 10 = -9$, so $\#E(\mathbb{F}_{25}) = 26 + 9 = 35$. And $t_3 = a^3 - 3qa = -1 + 15 = 14$, so $\#E(\mathbb{F}_{125}) = 126 - 14 = 112$. Direct counts over $\mathbb{F}_{25}$ and $\mathbb{F}_{125}$ give the same numbers.
 :::
 
 ::: solution exr:ecff-order-0-1
@@ -116,7 +116,7 @@ The semicircle predicts about $499, 866, 1054, 1163, 1213, 1213, 1163, 1054, 866
 :::
 
 ::: solution exr:ecff-fp2-torsion
-By @prop:ecff-x3-minus-x the trace is 0, so @eq:ecff-char-poly reads $\varphi^2 + p = 0$, that is $\varphi^2 = -p$. By @prop:ecff-frobenius-hom (c), $E(\mathbb{F}_{p^2})$ is the kernel of $\varphi^2 - 1 = -(p + 1)$. A point is killed by $-(p + 1)$ exactly when it is killed by $p + 1$, so $E(\mathbb{F}_{p^2}) = E[p + 1]$. Since $p \nmid p + 1$, @prop:ecff-degree (d) gives $E[p + 1] \cong \mathbb{Z}/(p + 1) \times \mathbb{Z}/(p + 1)$. For $p = 7$ this predicts $64$ points. @thm:ecff-extension-count agrees: $\alpha = i\sqrt{7}$, $s_2 = -14$ and $49 + 1 + 14 = 64$.
+By @prop:ecff-x3-minus-x the trace is 0, so @eq:ecff-char-poly reads $\varphi^2 + p = 0$, that is $\varphi^2 = -p$. By @prop:ecff-frobenius-hom (c), $E(\mathbb{F}_{p^2})$ is the kernel of $\varphi^2 - 1 = -(p + 1)$. A point is killed by $-(p + 1)$ exactly when it is killed by $p + 1$, so $E(\mathbb{F}_{p^2}) = E[p + 1]$. Since $p \nmid p + 1$, @prop:ecff-degree (d) gives $E[p + 1] \cong \mathbb{Z}/(p + 1) \times \mathbb{Z}/(p + 1)$. For $p = 7$ this predicts $64$ points. @thm:ecff-extension-count agrees: $\alpha = i\sqrt{7}$, $t_2 = -14$ and $49 + 1 + 14 = 64$.
 :::
 
 ::: solution exr:ecff-fp-structure
@@ -124,13 +124,13 @@ By @prop:ecff-x3-minus-x, $\#E(\mathbb{F}_p) = p + 1$. Write $E(\mathbb{F}_p) \c
 :::
 
 ::: solution exr:ecff-supersingular-counts
-For $p \ge 5$ a supersingular curve has $a_p = 0$, as shown after @def:ecff-supersingular. So the roots of $T^2 + p$ are $\alpha = i\sqrt{p}$ and $\bar{\alpha} = -i\sqrt{p}$. For odd $n$, $\bar{\alpha}^n = -\alpha^n$, so $s_n = 0$ and $\#E(\mathbb{F}_{p^n}) = p^n + 1$. For even $n = 2k$, $\alpha^n = \bar{\alpha}^n = (-p)^k$, so
+For $p \ge 5$ a supersingular curve has $a_p = 0$, as shown after @def:ecff-supersingular. So the roots of $T^2 + p$ are $\alpha = i\sqrt{p}$ and $\bar{\alpha} = -i\sqrt{p}$. For odd $n$, $\bar{\alpha}^n = -\alpha^n$, so $t_n = 0$ and $\#E(\mathbb{F}_{p^n}) = p^n + 1$. For even $n = 2k$, $\alpha^n = \bar{\alpha}^n = (-p)^k$, so
 $$ \#E(\mathbb{F}_{p^n}) = p^n + 1 - 2(-p)^{n/2} . $$
-The trace over $\mathbb{F}_{p^n}$ is $s_n$, and the bound there is $2p^{n/2}$. For odd $n$, $|s_n| = 0 < 2p^{n/2}$. For even $n$, $|s_n| = 2p^{n/2}$, so equality holds.
+The trace over $\mathbb{F}_{p^n}$ is $t_n$, and the bound there is $2p^{n/2}$. For odd $n$, $|t_n| = 0 < 2p^{n/2}$. For even $n$, $|t_n| = 2p^{n/2}$, so equality holds.
 :::
 
 ::: solution exr:ecff-hasse1936
-(a) By @thm:ecff-extension-count, $\alpha^n + \beta^n = q^n + 1 - \#E(\mathbb{F}_{q^n})$, so $|\alpha^n + \beta^n| \le Cq^{n/2}$. Hence the terms of the series are bounded by $C(\sqrt{q}\,|T|)^n$, and it converges by comparison with a geometric series for $|T| < q^{-1/2}$.
+(a) By @thm:ecff-extension-count, $\alpha^n + \beta^n = q^n + 1 - \#E(\mathbb{F}_{q^n})$, so $|\alpha^n + \beta^n| \le Cq^{n/2}$. The proof of @thm:ecff-extension-count uses only $\alpha + \beta = a$ and $\alpha\beta = q$, not Hasse's bound. Hence the terms of the series are bounded by $C(\sqrt{q}\,|T|)^n$, and it converges by comparison with a geometric series for $|T| < q^{-1/2}$.
 
 (b) For $|T| < \min(1/|\alpha|, 1/|\beta|)$, sum the two geometric series: $\sum_n \alpha^n T^n = \alpha T/(1 - \alpha T)$, and the same for $\beta$. So the series of (a), which is holomorphic on the disc $|T| < q^{-1/2}$, agrees with the rational function $R(T) = \alpha T/(1 - \alpha T) + \beta T/(1 - \beta T)$ near 0. By the identity theorem, $R$ extends holomorphically to the whole disc. If $\alpha \ne \beta$, then $R$ has a pole at $1/\alpha$, since the second term is finite there. If $\alpha = \beta$, then $R = 2\alpha T/(1 - \alpha T)$ also has a pole at $1/\alpha$. So $|1/\alpha| \ge q^{-1/2}$, that is $|\alpha| \le \sqrt{q}$, and the same for $\beta$.
 

@@ -18,15 +18,15 @@ $$ \#E(\mathbb{F}_{q^n}) = q^n + 1 - \alpha^n - \bar{\alpha}^n . $$ {#eq:ecff-ex
 By @prop:ecff-frobenius-hom (c), $E(\mathbb{F}_{q^n})$ is the kernel of $\varphi^n - 1$. The power $\varphi^n$ is $(x, y) \mapsto (x^{q^n}, y^{q^n})$, the Frobenius endomorphism of $E$ as a curve over $\mathbb{F}_{q^n}$. By @prop:ecff-degree (b) over $\mathbb{F}_{q^n}$, with $r = -1$ and $s = 1$, the endomorphism $\varphi^n - 1$ is separable. So $\#E(\mathbb{F}_{q^n}) = \deg(\varphi^n - 1)$.
 
 The polynomial $T^2 - aT + q$ is monic with integer coefficients, so division in $\mathbb{Z}[T]$ gives
-$$ T^n - 1 = (T^2 - aT + q)\,g(T) + sT + r $$
-with $g \in \mathbb{Z}[T]$ and $r, s \in \mathbb{Z}$. Substitute $\varphi$. Powers of $\varphi$ commute, and $\varphi^2 - a\varphi + q = 0$ by @eq:ecff-char-poly, so $\varphi^n - 1 = r + s\varphi$. Substitute $\alpha$ and $\bar{\alpha}$ instead: $\alpha^n - 1 = r + s\alpha$ and $\bar{\alpha}^n - 1 = r + s\bar{\alpha}$. By @lem:ecff-char-poly,
-$$ \deg(\varphi^n - 1) = r^2 + ars + qs^2 = (r + s\alpha)(r + s\bar{\alpha}) = (\alpha^n - 1)(\bar{\alpha}^n - 1) , $$
-since $(r + s\alpha)(r + s\bar{\alpha}) = r^2 + rs(\alpha + \bar{\alpha}) + s^2\alpha\bar{\alpha}$. Expanding, with $\alpha^n\bar{\alpha}^n = q^n$, gives @eq:ecff-extension-count.
+$$ T^n - 1 = (T^2 - aT + q)\,g(T) + vT + u $$
+with $g \in \mathbb{Z}[T]$ and $u, v \in \mathbb{Z}$. Substitute $\varphi$. Powers of $\varphi$ commute, and $\varphi^2 - a\varphi + q = 0$ by @eq:ecff-char-poly, so $\varphi^n - 1 = u + v\varphi$. Substitute $\alpha$ and $\bar{\alpha}$ instead: $\alpha^n - 1 = u + v\alpha$ and $\bar{\alpha}^n - 1 = u + v\bar{\alpha}$. By @lem:ecff-char-poly,
+$$ \deg(\varphi^n - 1) = u^2 + auv + qv^2 = (u + v\alpha)(u + v\bar{\alpha}) = (\alpha^n - 1)(\bar{\alpha}^n - 1) , $$
+since $(u + v\alpha)(u + v\bar{\alpha}) = u^2 + uv(\alpha + \bar{\alpha}) + v^2\alpha\bar{\alpha}$. Expanding, with $\alpha^n\bar{\alpha}^n = q^n$, gives @eq:ecff-extension-count.
 :::
 
-The sums $s_n = \alpha^n + \bar{\alpha}^n$ are integers. They start with $s_0 = 2$ and $s_1 = a$, and satisfy $s_n = a s_{n-1} - q s_{n-2}$, since $\alpha^2 = a\alpha - q$. So $s_2 = a^2 - 2q$ and $s_3 = a^3 - 3qa$.
+The sums $t_n = \alpha^n + \bar{\alpha}^n$ are integers. They start with $t_0 = 2$ and $t_1 = a$, and satisfy $t_n = a t_{n-1} - q t_{n-2}$, since $\alpha^2 = a\alpha - q$. So $t_2 = a^2 - 2q$ and $t_3 = a^3 - 3qa$.
 
-For $y^2 = x^3 + x + 1$ over $\mathbb{F}_5$ we have $a = -3$ and $\alpha = (-3 + i\sqrt{11})/2$. Then $s_2 = 9 - 10 = -1$ and $s_3 = -27 + 45 = 18$. So $\#E(\mathbb{F}_{25}) = 26 + 1 = 27$, as counted in @sec:ecff-frobenius, and $\#E(\mathbb{F}_{125}) = 126 - 18 = 108$. A direct count over $\mathbb{F}_{125}$ gives 108 as well. For $y^2 = x^3 - x$ over $\mathbb{F}_7$ the trace is 0, so $\alpha = i\sqrt{7}$, $s_2 = -14$, and $\#E(\mathbb{F}_{49}) = 50 + 14 = 64$.
+For $y^2 = x^3 + x + 1$ over $\mathbb{F}_5$ we have $a = -3$ and $\alpha = (-3 + i\sqrt{11})/2$. Then $t_2 = 9 - 10 = -1$ and $t_3 = -27 + 45 = 18$. So $\#E(\mathbb{F}_{25}) = 26 + 1 = 27$, as counted in @sec:ecff-frobenius, and $\#E(\mathbb{F}_{125}) = 126 - 18 = 108$. A direct count over $\mathbb{F}_{125}$ gives 108 as well. For $y^2 = x^3 - x$ over $\mathbb{F}_7$ the trace is 0, so $\alpha = i\sqrt{7}$, $t_2 = -14$, and $\#E(\mathbb{F}_{49}) = 50 + 14 = 64$.
 
 ## The zeta function
 
