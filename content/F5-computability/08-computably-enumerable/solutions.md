@@ -53,7 +53,7 @@ title: Solutions
 :::
 
 ::: solution exr:cenum-squares
-$x \mapsto x^2$ is total and computable, so form 3 applies. If $f$ is increasing, then $f(n) \ge n$ by induction. So $x$ is in the range exactly when $x$ is one of $f(0), \dots, f(x)$, which a program computes. A list of $K$ in increasing order would be such an $f$, since $K$ is infinite, and $K$ would be decidable.
+$x \mapsto x^2$ is total and computable, so form 3 applies. If $f$ is strictly increasing, then $f(n) \ge n$ by induction. So $x$ is in the range exactly when $x$ is one of $f(0), \dots, f(x)$, which a program computes. A list of $K$ in increasing order would be such an $f$, since $K$ is infinite, and $K$ would be decidable.
 :::
 
 ::: solution exr:cenum-injective
@@ -69,7 +69,7 @@ Let $P_c$ on $(a, b, x)$ run $P_a$ and $P_b$ on $x$ in turns, a step each, and h
 :::
 
 ::: solution exr:cenum-decidable-subset
-Let $A$ be the range of a total computable $f$. Let $g(0) = f(0)$, and $g(n + 1) = f(m)$ for the least $m$ with $f(m) > g(n)$. Since $A$ is infinite, $m$ exists, and $g$ is total, computable and increasing. Its range is an infinite subset of $A$, decidable by @exr:cenum-squares.
+Let $A$ be the range of a total computable $f$. Let $g(0) = f(0)$, and $g(n + 1) = f(m)$ for the least $m$ with $f(m) > g(n)$. Since $A$ is infinite, $m$ exists, and $g$ is total, computable and strictly increasing. Its range is an infinite subset of $A$, decidable by @exr:cenum-squares.
 :::
 
 ::: solution exr:cenum-tot-diagonal

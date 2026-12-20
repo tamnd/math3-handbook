@@ -1,6 +1,6 @@
 // Package ce holds the computably enumerable sets of F5 Chapter 8.
 // Enumerate and EnumerateK list W_e and K by the dovetailing of Chapter 6
-// (alg:cenum-enumerate); Decide decides a set from a lister of it and a
+// (alg:halt-dovetail); Decide decides a set from a lister of it and a
 // lister of its complement (alg:cenum-decide); quine.go is a Go program
 // that prints its own text (alg:cenum-quine); and fixed.go computes the
 // fixed point of the recursion theorem in a model where programs are Go

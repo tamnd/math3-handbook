@@ -2,7 +2,7 @@
 title: Theorems of a theory
 ---
 
-F2 proved that a program lists the valid first-order sentences (@prop:henk-listable). This section restates that result, and two of its consequences, in the language of c.e. sets. Sentences are coded by numbers, as in @sec:inc-numbering. The set of codes of sentences is decidable, and so is the relation "$d$ codes a derivation of $\sigma$ from the assumptions $\alpha_1, \dots, \alpha_n$".
+F2 proved that a program lists the valid first-order sentences (@prop:henk-listable). This section restates that result, and two of its consequences, in the language of c.e. sets. Sentences are coded by numbers, as in @sec:inc-numbering. The set of codes of sentences is decidable, and so is the relation "$d$ codes a derivation of $\sigma$ from the assumptions $\alpha_1, \dots, \alpha_n$" (@prop:inc-derivation-check).
 
 ::: theorem thm:cenum-theories (Theorems form a c.e. set)
 Let $T$ be a theory in a finite language whose set of axioms is c.e. Then the set $\{ \sigma : T \models \sigma \}$ of its consequences is c.e.
@@ -30,7 +30,7 @@ A complete theory in a finite language with a c.e. set of axioms is decidable: t
 Let $C$ be the set of consequences, which is c.e. by @thm:cenum-theories. A complete theory has a model (@def:dfn-complete-theory), so it does not prove both $\sigma$ and $\neg \sigma$. Hence a number lies outside $C$ exactly when it is not a sentence or the code of $\neg \sigma$ lies in $C$. The two conditions define c.e. sets, so $\overline{C}$ is c.e. by @prop:cenum-union, and @thm:cenum-complement applies.
 :::
 
-This proves @rem:dfn-complete-decidable of F2. Read backwards, it says that an undecidable complete theory has no c.e. set of axioms. The theory of the natural numbers is complete. So the fact that no program lists it (@exr:inc-th-not-listable) is the statement that it is not decidable. Chapter 9 proves this from the halting problem.
+This proves @rem:dfn-complete-decidable of F2 for a finite language. Read backwards, it says that an undecidable complete theory has no c.e. set of axioms. The theory of the natural numbers is complete. So the fact that no program lists it (@exr:inc-th-not-listable) is the statement that it is not decidable. Chapter 9 proves this from the halting problem.
 
 ::: check chk:cenum-theories
 1. Is the set of sentences that are not valid c.e.?

@@ -41,9 +41,9 @@ Then $f$ is total and computable, and each of its values is in $A$. If $x \in A$
 The four forms of a c.e. set, and the proofs of @thm:cenum-equivalent-forms between them. Each arrow names the construction that turns a description of one form into a description of the next.
 :::
 
-The proof of $2 \Rightarrow 1$ dovetails over the pairs $(u, t)$, as Chapter 6 did. The order of the list is lost on the way. In @fig:cenum-opening the program $P_{10}$ halts at once on $10$, so $10$ comes before $9$. A program that printed a set in increasing order would decide it (@exr:cenum-squares), so $K$ has no such list.
+The proof of $2 \Rightarrow 1$ dovetails over the pairs $(u, t)$, as Chapter 6 did. The order of the list is lost on the way. In @fig:cenum-opening the program $P_{10}$ halts at once on $10$, so $10$ comes before $9$. A program that printed an infinite set in increasing order would decide it (@exr:cenum-squares), so $K$ has no such list.
 
-The c.e. sets are closed under the operations of logic, except for negation.
+The c.e. sets are closed under and, or, $\exists$ and bounded $\forall$, but not under negation or unbounded $\forall$.
 
 ::: proposition prop:cenum-union (Closure under union, intersection and preimages)
 If $A$ and $B$ are c.e., then so are $A \cup B$ and $A \cap B$. If $f$ is total and computable and $B$ is c.e., then $f^{-1}(B)$ is c.e. In particular, if $A \le_m B$ and $B$ is c.e., then $A$ is c.e.

@@ -20,7 +20,7 @@ are c.e., disjoint and recursively inseparable.
 $A$ is the domain of the function that runs $P_e$ on $e$ and halts if the output is $0$, and loops otherwise. So $A$ is c.e., and $B$ is c.e. in the same way. They are disjoint, since $\varphi_e(e)$ has at most one value. Suppose a decidable $C$ separates them. The function $\chi_C$ is total and computable; let $c$ be an index of it. If $c \in C$, then $\varphi_c(c) = 1$, so $c \in B$, which is disjoint from $C$. If $c \notin C$, then $\varphi_c(c) = 0$, so $c \in A \subseteq C$. Both cases are impossible.
 :::
 
-The proof is the diagonal argument of @thm:halt-halting with a twist. The program $c$ is asked about itself, and the separating set predicts the opposite of what $c$ does. @fig:cenum-inseparable draws it. Neither $A$ nor $B$ is decidable, since a decidable $A$ would separate them.
+The proof is the diagonal argument of @thm:halt-halting with a twist. The program $c$ is asked about itself, and the separating set predicts the opposite of what $c$ does. @fig:cenum-inseparable draws it. Neither $A$ nor $B$ is decidable: a decidable $A$ would separate them, and so would the complement of a decidable $B$.
 
 ::: figure fig:cenum-inseparable {fig=f5-cenum-inseparable width=0.85}
 The sets $A = \{ e : \varphi_e(e) = 0 \}$ and $B = \{ e : \varphi_e(e) = 1 \}$ in $\mathbb{N}$, and a decidable set $C$ that contains $A$ and avoids $B$. The index $c$ of $\chi_C$ cannot be placed: inside $C$ it outputs $1$ on itself and so belongs to $B$, and outside $C$ it outputs $0$ and belongs to $A$.

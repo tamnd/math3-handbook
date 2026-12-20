@@ -35,7 +35,7 @@ for s := 0; s <= maxStage; s++ {
 return false, maxStage, false
 ```
 
-@fig:cenum-two-listers runs it on the even numbers. The lister of HaltsIfEven of Chapter 1 lists $2i$ at the stage $5i + 1$. Its mirror HaltsIfOdd lists $2i + 1$ at the stage $5i + 3$. The test `TestDecide` checks the answer and the stage for each $x < 30$.
+@fig:cenum-two-listers runs it on the even numbers. The lister of HaltsIfEven of Chapter 1 lists $2i$ at the stage $5i + 1$. Its mirror HaltsIfOdd, defined in `examples/F5/ce`, lists $2i + 1$ at the stage $5i + 3$. These stages are not the step budgets $s$ of @alg:cenum-decide. A Go lister lists $x$ at the stage $x + t$ when the run on $x$ halts after $t$ steps, so that each stage has finitely many runs to try. The test `TestDecide` checks the answer and the stage for each $x < 30$.
 
 ::: figure fig:cenum-two-listers {fig=f5-cenum-two-listers width=1.0}
 Deciding the even numbers from two listers. Top, the lister of HaltsIfEven; bottom, the lister of HaltsIfOdd; each mark is a number listed at its stage, from $0$ to $20$. The decider asked about $7$ waits until $7$ appears in one of the lists, at the stage $18$ in the bottom one, and answers "odd".

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.9pt" height="102.3pt" viewBox="0 0 377.9 102.3">
 <!-- figure f5-cenum-quine from figs/F5/f5-cenum-quine.py, function quine; fig:cenum-quine -->
-<metadata id="m3-figure">{"name": "f5-cenum-quine", "source": "figs/F5/f5-cenum-quine.py", "function": "quine", "labels": ["fig:cenum-quine"], "sha256": "1475cb4dbdf873140a14e2f3633a6ce8c542eddad078f54eb1556b27ca4a94f8", "alt": "Two panels of Go code. Left, marked the template s: package ce, import fmt, func Quine() string, then s := %q with the hole %q highlighted, then return fmt.Sprintf(s, s). Right, marked the output of Quine(): the same eight lines, except that the hole holds the template in quotes, with its line breaks written as backslash n and its quotes as backslash quote, broken over three lines. A note says the output equals quine.go byte for byte."}</metadata>
+<metadata id="m3-figure">{"name": "f5-cenum-quine", "source": "figs/F5/f5-cenum-quine.py", "function": "quine", "labels": ["fig:cenum-quine"], "sha256": "7a82e69ae8d4c8a957a2471ea2725288811e554fbd6120c092192fd990f9e6b1", "alt": "Two panels of Go code. Left, marked the template s: package ce, import fmt, func Quine() string, then s := %q with the hole %q highlighted, then return fmt.Sprintf(s, s). Right, marked the output of Quine(): the same eight lines, except that the hole holds the template in quotes, with its line breaks, tabs and quotes escaped as backslash n, backslash t and backslash quote, broken over three lines. A note says the output equals quine.go byte for byte."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

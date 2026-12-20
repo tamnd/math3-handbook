@@ -30,9 +30,9 @@ CUT = [0, 34, 70, len(LIT)]
 
 ALT = ("Two panels of Go code. Left, marked the template s: package ce, import fmt, func Quine() string, then s := %q "
        "with the hole %q highlighted, then return fmt.Sprintf(s, s). Right, marked the output of Quine(): the same "
-       "eight lines, except that the hole holds the template in quotes, with its line breaks written as backslash n "
-       "and its quotes as backslash quote, broken over three lines. A note says the output equals quine.go byte for "
-       "byte.")
+       "eight lines, except that the hole holds the template in quotes, with its line breaks, tabs and quotes "
+       "escaped as backslash n, backslash t and backslash quote, broken over three lines. A note says the output "
+       "equals quine.go byte for byte.")
 
 
 def tt(t):

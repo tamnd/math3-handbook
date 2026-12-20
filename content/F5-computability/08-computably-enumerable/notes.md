@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Post made the recursively enumerable sets an object of study in 1944 [@post1944]. He proved the complement theorem, asked whether every undecidable c.e. set is as hard as $K$, and built simple sets in his attempt to answer. Kleene proved the recursion theorem in 1938, in a paper on notations for ordinals [@kleene1938], and his book made it a standard tool [@kleene1952]. Rice [@rice1956] and Shapiro [@shapiro1956] characterized the c.e. classes of sets and functions in 1956, after Rice's theorem of 1953 [@rice1953]. Hofstadter named quines in 1979 [@hofstadter1979], and Thompson described his compiler in his Turing Award lecture of 1984 [@thompson1984]. Soare argued in 1996 for the words "computable" and "computably enumerable" in place of "recursive" and "recursively enumerable" [@soare1996].
+Post made the recursively enumerable sets an object of study in 1944 [@post1944]. He proved the complement theorem, asked whether every undecidable c.e. set is as hard as $K$, and built simple sets in his attempt to answer. Kleene proved the recursion theorem in 1938, in a paper on notations for ordinals [@kleene1938], and his book made it a standard tool [@kleene1952]. Rice [@rice1956] and Shapiro [@shapiro1956] characterized the c.e. classes of sets and functions in 1956, after Rice's theorem of 1953 [@rice1953]. Hofstadter named quines in 1979 [@hofstadter1979], and Thompson described his compiler in his Turing Award lecture, published in 1984 [@thompson1984]. Soare argued in 1996 for the words "computable" and "computably enumerable" in place of "recursive" and "recursively enumerable" [@soare1996].
 
 ## Where it goes
 

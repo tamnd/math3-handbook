@@ -7,7 +7,7 @@ Describe the set of even numbers in each of the four forms of @thm:cenum-equival
 :::
 
 ::: exercise exr:cenum-squares {level=1}
-Show that the range of $x \mapsto x^2$ is c.e. Then show that the range of every increasing total computable function is decidable. Conclude that no program prints the members of $K$ in increasing order.
+Show that the range of $x \mapsto x^2$ is c.e. Then show that the range of every strictly increasing total computable function is decidable. Conclude that no program prints the members of $K$ in increasing order.
 :::
 
 ::: exercise exr:cenum-injective {level=1}
@@ -75,5 +75,5 @@ Use the Go package `examples/F5/ce`.
 :::
 
 ::: exercise exr:cenum-lean {level=2 lean=true}
-In Lean with Mathlib, prove that a decidable predicate `p : ℕ → Prop` with `REPred p` and `REPred fun n => ¬p n` is computable. Use `ComputablePred.computable_iff_re_compl_re`, and say which theorem of this chapter it is.
+In Lean with Mathlib, prove that a predicate `p : ℕ → Prop` with a `DecidablePred` instance, `REPred p` and `REPred fun n => ¬p n` is computable. Use `ComputablePred.computable_iff_re_compl_re`, and say which theorem of this chapter it is.
 :::
