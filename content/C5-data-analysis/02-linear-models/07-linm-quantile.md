@@ -94,7 +94,7 @@ Each pivot of the dense method costs work with an $n \times n$ basis, fine for 3
 
 ## The cars
 
-For the fuel economy on the weight in 1000 pounds, the three levels give these fits.
+For the fuel economy on the weight in 1000 pounds, the three levels give these fits, drawn in @fig:linm-quantile.
 
 | $\tau$ | line | $F_\tau$ | pivots | cars on the line | below |
 | --- | --- | --- | --- | --- | --- |

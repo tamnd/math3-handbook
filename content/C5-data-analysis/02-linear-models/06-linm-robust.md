@@ -35,6 +35,8 @@ $$ \rho_c(r) = \begin{cases} \frac12 r^2 , & \lvert r \rvert \le c , \\ c \lvert
 Its derivative is $\psi_c(r) = \max(-c, \min(c, r))$.
 :::
 
+@fig:linm-huber compares it with the squared and the absolute loss.
+
 ::: figure fig:linm-huber {fig=c5-linm-huber width=0.85}
 Three losses of a residual $r$: the squared loss $r^2/2$, the absolute loss $\lvert r \rvert$ (dashed), and the Huber loss $\rho_1$ with $c = 1$. The Huber loss follows the parabola between the dashed lines at $\pm 1$ and outside them is a straight line parallel to the absolute loss, half a unit below it.
 :::
@@ -114,7 +116,7 @@ beta = FitQR(Xw, yw).Beta
 
 ## Two examples
 
-The first data are simulated by a linear congruential generator with the fixed seed 2026. They are 35 points near the line $y = 2 + 0.5x$, with $x$ uniform on $[0, 10]$ and normal errors of standard deviation 0.5, and five outliers near $y = 0$ at $x = 7.5, 8, 8.5, 9, 9.5$.
+The first data, in @fig:linm-robust, are simulated by a linear congruential generator with the fixed seed 2026. They are 35 points near the line $y = 2 + 0.5x$, with $x$ uniform on $[0, 10]$ and normal errors of standard deviation 0.5, and five outliers near $y = 0$ at $x = 7.5, 8, 8.5, 9, 9.5$.
 
 ::: figure fig:linm-robust {fig=c5-linm-robust width=0.85}
 Simulated data: 35 points near the line $y = 2 + 0.5x$ (grey) and five outliers near $y = 0$ (hollow). The least squares line $2.43 + 0.283\, x$ (dashed) is pulled down toward the outliers and lies below most grey points on the right. The Huber line $1.90 + 0.470\, x$ (accent) stays with the grey points.

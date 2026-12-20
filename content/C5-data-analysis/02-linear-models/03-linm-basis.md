@@ -130,7 +130,7 @@ for d := 1; d <= k; d++ { // B_(j,d) = w_(j,d) B_(j,d-1) + (1 - w_(j+1,d)) B_(j+
 
 ## A spline for the cars
 
-Put the interior knots at the sample quartiles 75, 93 and 125 of the horsepower (@def:desc-sample-quantile), with $a = 46$ and $b = 230$. The design of the seven cubic B-splines has $\kappa_2 = 9.16$, against $1.0 \cdot 10^{9}$ for the truncated power basis. The two fits agree to $3.5 \cdot 10^{-13}$, and the test `TestBSpline` checks this and the sum 1.
+Put the interior knots at the sample quartiles 75, 93 and 125 of the horsepower (@def:desc-sample-quantile), with $a = 46$ and $b = 230$. The design of the seven cubic B-splines has $\kappa_2 = 9.16$, against $1.0 \cdot 10^{9}$ for the truncated power basis. The two fits agree to $3.5 \cdot 10^{-13}$, and the test `TestBSpline` checks this and the sum 1. @fig:linm-spline-fit shows the fit.
 
 ::: figure fig:linm-spline-fit {fig=c5-linm-spline-fit width=0.85}
 The cubic regression spline of the fuel economy against the horsepower, with the knots 75, 93 and 125 (dashed). It has a top of 35.2 miles per gallon near 55 horsepower and falls fast to 21.8 at 100. Then it falls slowly to a bottom of 12.3 near 198, and ends at 14.4 at 230. The dashed straight line lies below the curve at both ends and above it in the middle.
