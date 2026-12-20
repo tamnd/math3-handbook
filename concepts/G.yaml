@@ -4710,3 +4710,145 @@
     vi: []
   home: G4/10-de-rham/07-drc-de-rham-theorem
   prerequisites: [de-rham-cohomology, integral-of-form, orientable-manifold]
+
+# G5 Algebraic Topology, Chapter 1: Homotopy and homotopy equivalence.
+- id: homotopy-rel
+  term:
+    en: homotopy relative to a subspace
+    vi: đồng luân tương đối với một không gian con
+  forms:
+    en: [homotopies relative to a subspace, homotopic relative to]
+    vi: [đồng luân tương đối]
+  home: G5/01-homotopy/02-htpy-classes
+  prerequisites: [homotopy, subspace-topology]
+  mathlib: ContinuousMap.HomotopyRel
+- id: homotopy-class-of-maps
+  term:
+    en: homotopy class
+    vi: lớp đồng luân
+  forms:
+    en: [homotopy classes]
+    vi: [các lớp đồng luân]
+  home: G5/01-homotopy/02-htpy-classes
+  prerequisites: [homotopy, equivalence-relation]
+  mathlib: ContinuousMap.Homotopic
+- id: nullhomotopic-map
+  term:
+    en: nullhomotopic map
+    vi: ánh xạ đồng luân không
+  forms:
+    en: [nullhomotopic maps, nullhomotopic]
+    vi: [đồng luân không]
+  home: G5/01-homotopy/02-htpy-classes
+  prerequisites: [homotopy]
+  mathlib: ContinuousMap.Nullhomotopic
+- id: homotopy-equivalence
+  term:
+    en: homotopy equivalence
+    vi: tương đương đồng luân
+  forms:
+    en: [homotopy equivalences, homotopy equivalent]
+    vi: [các tương đương đồng luân]
+  home: G5/01-homotopy/03-htpy-equivalence
+  prerequisites: [homotopy, composition]
+  mathlib: ContinuousMap.HomotopyEquiv
+- id: homotopy-type
+  term:
+    en: homotopy type
+    vi: kiểu đồng luân
+  forms:
+    en: [homotopy types]
+    vi: [các kiểu đồng luân]
+  home: G5/01-homotopy/03-htpy-equivalence
+  prerequisites: [homotopy-equivalence]
+- id: contractible-space
+  term:
+    en: contractible space
+    vi: không gian co rút được
+  forms:
+    en: [contractible spaces, contractible]
+    vi: [co rút được]
+  home: G5/01-homotopy/03-htpy-equivalence
+  prerequisites: [homotopy-equivalence, nullhomotopic-map]
+  mathlib: ContractibleSpace
+- id: topological-retraction
+  term:
+    en: retraction onto a subspace
+    vi: phép co rút lên một không gian con
+  forms:
+    en: [retractions onto a subspace, retract]
+    vi: [các phép co rút lên không gian con]
+  home: G5/01-homotopy/04-htpy-retraction
+  prerequisites: [top-continuous-map, subspace-topology]
+- id: deformation-retraction
+  term:
+    en: deformation retraction
+    vi: phép co rút biến dạng
+  forms:
+    en: [deformation retractions, deformation retract]
+    vi: [các phép co rút biến dạng, co rút biến dạng]
+  home: G5/01-homotopy/04-htpy-retraction
+  prerequisites: [topological-retraction, homotopy-rel]
+- id: mapping-cylinder
+  term:
+    en: mapping cylinder
+    vi: trụ ánh xạ
+  forms:
+    en: [mapping cylinders]
+    vi: [các trụ ánh xạ]
+  home: G5/01-homotopy/05-htpy-cylinder
+  prerequisites: [adjunction-space, product-topology]
+- id: cone-on-space
+  term:
+    en: cone on a space
+    vi: nón trên một không gian
+  forms:
+    en: [cones on spaces]
+    vi: [nón trên không gian]
+  home: G5/01-homotopy/05-htpy-cylinder
+  prerequisites: [quotient-topology, product-topology]
+- id: suspension-of-space
+  term:
+    en: suspension of a space
+    vi: phép treo của một không gian
+  forms:
+    en: [suspensions of spaces]
+    vi: [phép treo]
+  home: G5/01-homotopy/05-htpy-cylinder
+  prerequisites: [quotient-topology, product-topology]
+- id: homotopy-extension-property
+  term:
+    en: homotopy extension property
+    vi: tính chất mở rộng đồng luân
+  forms:
+    en: [homotopy extension properties]
+    vi: []
+  home: G5/01-homotopy/06-htpy-extension
+  prerequisites: [homotopy, subspace-topology]
+- id: finite-topological-space
+  term:
+    en: finite topological space
+    vi: không gian tôpô hữu hạn
+  forms:
+    en: [finite topological spaces, finite space, finite spaces]
+    vi: [không gian hữu hạn]
+  home: G5/01-homotopy/07-htpy-finite
+  prerequisites: [topological-space, t0-space, partial-order]
+- id: beat-point
+  term:
+    en: beat point
+    vi: điểm đập
+  forms:
+    en: [beat points, down beat point, up beat point]
+    vi: [các điểm đập, điểm beat]
+  home: G5/01-homotopy/07-htpy-finite
+  prerequisites: [finite-topological-space]
+- id: minimal-finite-space
+  term:
+    en: minimal finite space
+    vi: không gian hữu hạn cực tiểu
+  forms:
+    en: [minimal finite spaces]
+    vi: [các không gian hữu hạn cực tiểu]
+  home: G5/01-homotopy/07-htpy-finite
+  prerequisites: [beat-point]
