@@ -42,7 +42,7 @@ def baire_lch(c):
     shades = [0.95, 0.9, 0.82, 0.7]
     for e, k in zip(ELL, shades):
         c.region(ring(e), color="accent" if e is not ELL[0] else "muted", k=k, edge="ink", width=0.6)
-    for lab, q in [("W", (-2.6, 1.0)), ("V_1", (-1.4, 0.85)), ("V_2", (-0.2, 0.3)), ("V_3", (0.6, -0.33))]:
+    for lab, q in [("W", (-2.6, 1.0)), ("V_1", (-1.4, 0.85)), ("V_2", (0.0, 0.2)), ("V_3", (0.6, -0.33))]:
         c.label(q, lab, pos="center", size="scriptsize")
     c.path(C2, color="ink", width=1.0, dash="dashed")
     c.label(C2[0], "C_2", pos="left", size="scriptsize")

@@ -63,8 +63,8 @@ def tails(c):
     for n in range(1, N + 1):
         c.point(xn(n), r=1.3 if n < 10 else 0.8)
     for n, pos in ((1, "right"), (2, "above"), (3, "left"), (6, "right")):
-        c.label(xn(n), f"x_{n}", pos=pos, size="scriptsize", gap=3)
+        c.label(xn(n), f"x_{n}", pos=pos, size="scriptsize", gap=3, halo=n == 6)
     c.label((0.3, 0.75), "T_1", pos="center", size="footnotesize", color="accent")
-    c.label((-0.255, -0.07), "T_3", pos="center", size="footnotesize", color="accent")
+    c.label((-0.22, -0.06), "T_3", pos="center", size="footnotesize", color="accent")
     c.segment((0.12, 0.06), (0.3, 0.12), color="muted", width=0.4)
     c.label((0.3, 0.12), "T_6", pos="right", size="footnotesize", color="accent", gap=2)

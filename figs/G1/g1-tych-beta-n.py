@@ -42,7 +42,7 @@ def beta_n(c):
             c.region([(n - 0.27, -0.27), (n + 0.27, -0.27), (n + 0.27, 0.27), (n - 0.27, 0.27)], color="accent",
                      k=0.75)
         c.point((n, 0), r=1.4)
-        c.label((n, 0), r"\iota(%d)" % n if n < 2 else str(n), pos="below", size="scriptsize", gap=7)
+        c.label((n, 0), r"\iota(%d)" % n if n < 2 else str(n), pos="below", size="scriptsize", gap=18)
     for x in (8.1, 8.4, 8.7):
         c.point((x, 0), r=0.7, color="muted")
     x0, y0, x1, y1 = BOX

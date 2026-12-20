@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.76pt" height="113.88pt" viewBox="0 0 301.76 113.88">
 <!-- figure g1-sax-regular from figs/G1/g1-sax-regular.py, function regular; fig:sax-regular -->
-<metadata id="m3-figure">{"name": "g1-sax-regular", "source": "figs/G1/g1-sax-regular.py", "function": "regular", "labels": ["fig:sax-regular"], "sha256": "f71d6903d1c5285ea7b36bacbd612f273d0150ba085fc0b759a0665b0f4b252a", "alt": "Two boxes. Left: a point x in a dashed disc V, and a shaded closed set F in a dashed oval W; the disc and the oval do not meet. Right: the same picture, with the part of the box outside F shaded as U, and the disc V drawn with a solid edge for its closure, which lies inside U."}</metadata>
+<metadata id="m3-figure">{"name": "g1-sax-regular", "source": "figs/G1/g1-sax-regular.py", "function": "regular", "labels": ["fig:sax-regular"], "sha256": "aa2ff65ca3cf127c5a9ea2fbc8bbea4fee3c4801fbe0f56ff7c46fe1df9d9b62", "alt": "Two boxes. Left: a point x in a dashed disc V, and a shaded closed set F in a dashed oval W; the disc and the oval do not meet. Right: the same picture, with the part of the box outside F shaded as U, and the disc V drawn with a solid edge for its closure, which lies inside U."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -58,7 +58,7 @@
 <use xlink:href="#glyph-0-0" x="94.295" y="52.738"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="114.013" y="22.592"/>
+<use xlink:href="#glyph-1-0" x="116.504" y="19.279"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="37.466" y="41.16"/>
@@ -88,7 +88,7 @@
 <use xlink:href="#glyph-0-0" x="253.975" y="52.738"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="273.692" y="22.592"/>
+<use xlink:href="#glyph-1-0" x="276.184" y="19.279"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="197.146" y="41.16"/>

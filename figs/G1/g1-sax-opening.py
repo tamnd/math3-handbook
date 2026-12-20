@@ -62,13 +62,15 @@ def ellipse(e, n=120):
 def frame(c):
     c.view(BOX[0] - 0.05, BOX[2] + 0.05, BOX[1] - 0.05, BOX[3] + 0.05)
     c.rounded_rect(*BOX, r=0.15, color="muted", width=0.6)
-    c.label((BOX[2] - 0.12, BOX[3] - 0.12), "X", pos="center", size="scriptsize", color="muted")
+    c.label((BOX[2] - 0.16, BOX[3] - 0.16), "X", pos="center", size="scriptsize", color="muted")
 
 
 def opening(c, e, name, pos):
     c.path(ellipse(e), color="ink", width=0.7, dash="dashed", closed=True)
     (cx, cy), (a, b) = e
-    c.label((cx, cy - b), name, pos=pos, size="scriptsize", gap=2)
+    # a tall set leaves no room under it above the frame, so its name goes by its lower right side
+    at = (cx + a * np.cos(np.radians(-50)), cy + b * np.sin(np.radians(-50))) if pos == "below right" else (cx, cy - b)
+    c.label(at, name, pos=pos, size="scriptsize", gap=2)
 
 
 def closed(c, e, name):
@@ -84,11 +86,11 @@ def separation(a, b, d):
         a.point(p, n, pos="above", r=1.5)
     frame(b)
     closed(b, F_B, "F")
-    opening(b, OPEN_B[0], "U", "below")
+    opening(b, OPEN_B[0], "U", "below right")
     opening(b, OPEN_B[1], "V", "below")
     b.point(X_B, "x", pos="above", r=1.5)
     frame(d)
     closed(d, F_C, "F")
     closed(d, G_C, "G")
-    opening(d, OPEN_C[0], "U", "below")
-    opening(d, OPEN_C[1], "V", "below")
+    opening(d, OPEN_C[0], "U", "below right")
+    opening(d, OPEN_C[1], "V", "below right")

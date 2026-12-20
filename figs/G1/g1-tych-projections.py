@@ -50,7 +50,7 @@ def projections(c):
         for u, v in EDGES:
             c.segment(proj(corner(bx, u)), proj(corner(bx, v)), color="accent", width=0.4 + 0.5 * (1 - kk))
     c.point(proj(X), r=1.2)
-    c.label(proj(X), "x", pos="below left", size="scriptsize", gap=1)
+    c.label(proj(X), "x", pos="below left", size="scriptsize", gap=1, halo=True)
     x0 = 2.2
     for i, y in enumerate((1.15, 0.65, 0.15)):
         c.segment((x0, y), (x0 + 1.0, y), color="ink", width=0.7)
@@ -64,4 +64,5 @@ def projections(c):
         c.label((x0 + X[i], y), f"x_{i + 1}", pos="above", size="scriptsize", gap=3)
         c.label((x0 + 1.0, y), f"X_{i + 1}", pos="right", size="scriptsize", gap=3)
         c.arrow((1.55, 0.7 + 0.12 * (1 - i)), (x0 - 0.1, y), color="muted")
-        c.label((x0 - 0.1, y), f"p_{i + 1}", pos="below left", size="scriptsize", gap=1)
+        # the arrow to X_1 rises, so p_1 goes above its shaft
+        c.label((x0 - 0.1, y), f"p_{i + 1}", pos="above left" if i == 0 else "below left", size="scriptsize", gap=1)

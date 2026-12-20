@@ -48,7 +48,7 @@ def entourage(a, b):
     b.region(band(EPS), color="accent", k=0.9)
     b.region(band(EPS / 2), color="accent", k=0.65, edge="accent", width=0.5)
     square(b)
-    for q, lab, pos in [((XA, YA), "(x,y)", "right"), ((YA, ZA), "(y,z)", "right"), ((XA, ZA), "(x,z)", "left")]:
+    for q, lab, pos in [((XA, YA), "(x,y)", "above left"), ((YA, ZA), "(y,z)", "right"), ((XA, ZA), "(x,z)", "left")]:
         b.point(q, r=1.5, color="ink")
         b.label(q, lab, pos=pos, size="tiny")
     b.label((0.85, 0.62), "U", pos="center", size="footnotesize", color="accent")

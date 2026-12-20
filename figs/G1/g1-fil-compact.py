@@ -54,6 +54,6 @@ def compact(c):
         c.segment((x0, ym), (x1, ym), color="muted", width=0.4, dash="dashed")
     c.polygon(box(SQS[0]), color="ink", width=0.7)
     c.point(X, r=1.2)
-    c.label(X, "x", pos="above right", size="scriptsize", gap=2)
+    c.label(X, "x", pos="below", size="scriptsize", gap=0)
     c.label((0, 0), "0", pos="below left", size="scriptsize", gap=2)
     c.label((1, 1), "1", pos="above right", size="scriptsize", gap=2)

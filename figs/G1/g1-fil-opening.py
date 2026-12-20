@@ -87,7 +87,8 @@ def opening(c):
     c.label((1.45, 2.55), "U_2", pos="center", size="footnotesize", color="accent")
     c.label((3.6, 2.92), "U_3", pos="center", size="footnotesize", color="accent")
     c.label((3.62, 2.32), "U_4", pos="center", size="footnotesize", color="accent")
-    for k, q in enumerate(XS):
-        c.point(q, rf"x_{{U_{k + 1}}}", pos="below", size="scriptsize")
+    # x_U2 sits near the ellipse edge and x_U4 near the square edge, so their labels go inside
+    for k, (q, pos) in enumerate(zip(XS, ("below", "above right", "below", "left"))):
+        c.point(q, rf"x_{{U_{k + 1}}}", pos=pos, size="scriptsize")
     c.point(P, r=1.4)
     c.label((P[0] - 0.08, P[1] + 0.05), "p", pos="above left", size="scriptsize")
