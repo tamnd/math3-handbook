@@ -29,11 +29,12 @@ ALT = ("One panel. A line that climbs steadily by one unit per round, with one o
 @figure("p3-mart-doubling", size=(FULL, 1.9), panels=1, aspect="auto", alt=ALT)
 def doubling(a):
     a.axes(0, 30, LO / 100, HI / 100, xlabel="", ylabel="", xticks=[10, 20, 30],
-           xticklabels=["1000", "2000", "3000"], yticks=[-5, 5, 10], yticklabels=["-500", "500", "1000"],
-           over=0.5)
+           xticklabels=["1000", "2000", "3000"], yticks=[-5, 0, 5, 10], yticklabels=["-500", "0", "500", "1000"],
+           origin=(0, LO / 100), over=0.5)
+    a.path([(0, 0), (30, 0)], color="light", width=0.4)
     a.curve([(r / 100, float(TOTAL[r]) / 100) for r in range(0, R + 1, 5)] + [(R / 100, float(TOTAL[R]) / 100)],
             color="series1", width=0.8)
     for r in LOSSES:
         a.point(((r + 1) / 100, float(TOTAL[r + 1]) / 100), color="series2", r=1.8)
-    a.label((30, LO / 100 + 1.5), r"\text{rounds}", pos="above left", size="footnotesize")
+    a.label((30.5, LO / 100), r"\text{rounds}", pos="above left", size="footnotesize")
     a.label((0, HI / 100), r"\text{total gain}", pos="right", size="footnotesize")

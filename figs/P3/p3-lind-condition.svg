@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.92pt" height="140.68pt" viewBox="0 0 372.92 140.68">
 <!-- figure p3-lind-condition from figs/P3/p3-lind-condition.py, function condition; fig:lind-condition -->
-<metadata id="m3-figure">{"name": "p3-lind-condition", "source": "figs/P3/p3-lind-condition.py", "function": "condition", "labels": ["fig:lind-condition"], "sha256": "c170291a7550dfa49d2b610fdc59a468386384499dd84a61edd3d8c6dd3cd6f3", "alt": "Two panels over eps from 0 to 1. (a) Three falling curves for the cycles that start near 1 and drop to 0 at eps about 0.53, 0.35 and 0.28 for n = 100, 10^4 and 10^6. (b) Two staircases for the rare values that stay between 0.9 and 1: the one for n = 100 falls to 0.9, and the one for n = 10^4 stays above 0.99."}</metadata>
+<metadata id="m3-figure">{"name": "p3-lind-condition", "source": "figs/P3/p3-lind-condition.py", "function": "condition", "labels": ["fig:lind-condition"], "sha256": "da3da72ac731126d82dc5695e3fae2eb4015a0a294c4be5395769e878bfb327b", "alt": "Two panels over eps from 0 to 1. (a) Three falling curves for the cycles that start near 1 and drop to 0 at eps about 0.53, 0.35 and 0.28 for n = 100, 10^4 and 10^6. (b) Two staircases for the rare values that stay between 0.9 and 1: the one for n = 100 falls to 0.9, and the one for n = 10^4 stays above 0.99."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -145,11 +145,11 @@
 <use xlink:href="#glyph-2-0" x="118.864" y="78.095"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-5" x="63.166" y="62.185"/>
-<use xlink:href="#glyph-1-0" x="66.864" y="62.185"/>
+<use xlink:href="#glyph-1-5" x="71.566" y="66.908"/>
+<use xlink:href="#glyph-1-0" x="75.264" y="66.908"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-1" x="70.562" y="59.202"/>
+<use xlink:href="#glyph-2-1" x="78.962" y="63.926"/>
 </g>
 <g fill="#0d9488">
 <use xlink:href="#glyph-1-5" x="37.967" y="81.08"/>

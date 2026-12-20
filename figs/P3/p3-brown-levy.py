@@ -36,7 +36,8 @@ ALT = ("Six panels in two rows. Panel 0 shows one straight segment from the orig
 @figure("p3-brown-levy", size=(FULL, 3.2), panels=6, cols=3, share=False, aspect="auto", alt=ALT)
 def levy(*pans):
     for n, pan in enumerate(pans):
-        pan.axes(0, 1, LO, HI, xlabel="t", ylabel="", xticks=[0.5, 1], yticks=[], over=0.08)
+        pan.axes(0, 1, LO, HI, xlabel="t", ylabel="", xticks=[0.5, 1], yticks=[], origin=(0, LO), over=0.08)
+        pan.path([(0, 0), (1, 0)], color="light", width=0.4)
         v = LEVELS[n]
         t = np.linspace(0, 1, len(v))
         if n > 0:

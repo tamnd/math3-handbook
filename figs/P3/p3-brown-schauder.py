@@ -39,7 +39,7 @@ def schauder(a, b, c):
     a.curve([(0, 0), (1, 1)], color="series1", width=0.9)
     a.label((0.85, 0.85), r"s_0", pos="left", color="series1", size="footnotesize")
     a.curve([(0, 0), (0.5, 0.5), (1, 0)], color="series2", width=0.9)
-    a.label((0.5, 0.5), r"s_{1,1}", pos="above", color="series2", size="footnotesize")
+    a.label((0.5, 0.5), r"s_{1,1}", pos="above left", color="series2", size="footnotesize")
     a.caption = r"levels 0 and 1"
     h2 = 2.0 ** -1.5
     for k in (1, 3):

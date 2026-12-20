@@ -27,10 +27,12 @@ ALT = ("One panel over t from 0 to 4. A dashed bell exp(-t^2/2) falls from 1 to 
 
 @figure("p3-chf-clt", size=(FULL * 0.8, 2.1), aspect="auto", alt=ALT)
 def clt(c):
-    c.axes(0, 4, -0.25, 1.05, xlabel="t", ylabel="", xticks=[1, 2, 3, 4], yticks=[0.5, 1], origin=(0, 0), over=0.2)
+    c.axes(0, 4, -0.4, 1.05, xlabel="t", ylabel="", xticks=[1, 2, 3, 4], yticks=[0, 0.5, 1], origin=(0, -0.4),
+           over=0.2)
+    c.path([(0, 0), (4, 0)], color="light", width=0.4)
     c.function(lambda t: math.exp(-t * t / 2), 0, 4, n=401, color="ink", width=0.7, dash="dashed")
     for n, col in zip(NS, ("series1", "series2", "series3", "series4")):
         c.function(lambda t, n=n: phin(n, t), 0, 4, n=401, color=col, width=0.8)
-    c.label((2.0, -0.09), r"n = 1", pos="below", size="footnotesize", color="series1")
+    c.label((2.6, -0.22), r"n = 1", pos="below", size="footnotesize", color="series1")
     c.label((3.55, 0.07), r"n = 2", pos="above", size="footnotesize", color="series2")
     c.label((2.15, 0.3), r"e^{-t^2/2}", pos="right", size="footnotesize")

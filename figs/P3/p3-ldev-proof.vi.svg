@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.31pt" height="148.26pt" viewBox="0 0 373.31 148.26">
 <!-- figure p3-ldev-proof from figs/P3/p3-ldev-proof.py, function proof; fig:ldev-proof -->
-<metadata id="m3-figure">{"name": "p3-ldev-proof", "source": "figs/P3/p3-ldev-proof.py", "function": "proof", "labels": ["fig:ldev-proof"], "sha256": "1b2263371df37d4e74299cac1f3324fd98e2c1824400c16606d12f694f7d2bf5", "alt": "Two panels. (a) Two bell-shaped rows of points, centred at 50 and 60, with a shaded band from 60 to 65. (b) On a log scale, two concave rows of points and a straight falling line; the line crosses -0.874 at k = 60."}</metadata>
+<metadata id="m3-figure">{"name": "p3-ldev-proof", "source": "figs/P3/p3-ldev-proof.py", "function": "proof", "labels": ["fig:ldev-proof"], "sha256": "b7f433d840538abf3fee01bf0eddaa6888adcda2180b7569becf168727cc1cee", "alt": "Two panels. (a) Two bell-shaped rows of points, centred at 50 and 60, with a shaded band from 60 to 65. (b) On a log scale, two concave rows of points and a straight falling line; the line crosses -0.874 at k = 60."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -480,16 +480,16 @@
 <use xlink:href="#glyph-1-0" x="302.808" y="31.917"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-2-9" x="220.918" y="9.896"/>
-<use xlink:href="#glyph-2-10" x="223.012" y="9.896"/>
-<use xlink:href="#glyph-2-6" x="227.009" y="9.896"/>
+<use xlink:href="#glyph-2-9" x="238.236" y="10.315"/>
+<use xlink:href="#glyph-2-10" x="240.33" y="10.315"/>
+<use xlink:href="#glyph-2-6" x="244.327" y="10.315"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-4-0" x="230.974" y="12.051"/>
-<use xlink:href="#glyph-4-1" x="233.74" y="12.051"/>
+<use xlink:href="#glyph-4-0" x="248.292" y="12.47"/>
+<use xlink:href="#glyph-4-1" x="251.058" y="12.47"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-1-8" x="238.323" y="9.896"/>
+<use xlink:href="#glyph-1-8" x="255.641" y="10.315"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="248.242" y="139.788"/>

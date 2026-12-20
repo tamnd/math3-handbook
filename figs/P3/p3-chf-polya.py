@@ -27,8 +27,8 @@ ALT = ("One panel over t from -4.5 to 4.5. Four thin tents with the top 1 at t =
 
 @figure("p3-chf-polya", size=(FULL * 0.8, 2.0), aspect="auto", alt=ALT)
 def polya(c):
-    c.axes(-4.5, 4.5, 0, 1.05, xlabel="t", ylabel="", xticks=[-4, -2, -1, 1, 2, 4], yticks=[0.5, 1],
-           origin=(0, 0), over=0.3)
+    c.axes(-4.5, 4.5, 0, 1.05, xlabel="t", ylabel="", xticks=[-4, -2, -1, 0, 1, 2, 4], yticks=[0.5, 1],
+           origin=(-4.5, 0), over=0.3)
     for s in (0.5, 1, 2, 4):
         c.path([(-4.5, 0), (-s, 0), (0, 1), (s, 0), (4.5, 0)], color="series1", width=0.5)
     c.function(lambda t: math.exp(-abs(t)), -4.5, 4.5, n=401, color="series2", width=1.2)

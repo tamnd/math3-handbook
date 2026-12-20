@@ -32,14 +32,15 @@ ALT = ("Two panels. (a) A convex curve rises from about -0.6 to about 3.5, and a
 
 @figure("p3-ldev-legendre", size=(FULL, 2.1), panels=2, share=False, aspect="auto", alt=ALT)
 def legendre(a, b):
-    a.axes(-1, 1.6, -2, 3.6, xlabel=r"\theta", ylabel="", xticks=[-1, 1], yticks=[-2, 2], origin=(0, 0), over=0.2)
+    a.axes(-1, 1.6, -2, 3.6, xlabel=r"\theta", ylabel="", xticks=[-1, 1], yticks=[-2, 2], origin=(0, 0), zero="",
+           over=0.2)
     a.function(lam, -1, 1.5, n=120, color="series1", width=1.0)
     a.function(lambda t: 2 * t, -1, 1.6, n=2, color="series2", width=0.8)
     t = math.log(2)
     a.segment((t, lam(t)), (t, 2 * t), color="series3", width=1.0)
     a.point((t, lam(t)), color="series3", r=1.3)
     a.point((t, 2 * t), color="series3", r=1.3)
-    a.label((t, (lam(t) + 2 * t) / 2), "I(2)", pos="left", size="footnotesize", color="series3")
+    a.label((t, lam(t)), "I(2)", pos="below right", size="footnotesize", color="series3")
     a.label((1.5, lam(1.5)), r"\Lambda(\theta)", pos="left", size="footnotesize", color="series1")
     a.label((1.45, 2.9), r"2\theta", pos="below right", size="footnotesize", color="series2")
     a.segment((t, 0), (t, lam(t)), color="muted", width=0.5, dash="dashed")

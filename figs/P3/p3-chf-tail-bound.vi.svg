@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.36pt" height="140.47pt" viewBox="0 0 377.36 140.47">
-<!-- figure p3-chf-tail-bound from figs/P3/p3-chf-tail-bound.py, function tailbound; no label -->
-<metadata id="m3-figure">{"name": "p3-chf-tail-bound", "source": "figs/P3/p3-chf-tail-bound.py", "function": "tailbound", "labels": [], "sha256": "82c75382c32c66480bddee7d78b70dc6f9015b8fe8373487c18d2f4cf2485c8c", "alt": "Two panels. (a) A V-shaped curve 1 - exp(-|t|) with its bottom 0 at t = 0, rising toward 1 on both sides; the area under it between -1 and 1 is shaded. (b) For u from 0 to 2, a solid tail curve that rises from 0 to 0.5 and a dashed bound above it that rises from 0 to about 1.14."}</metadata>
+<!-- figure p3-chf-tail-bound from figs/P3/p3-chf-tail-bound.py, function tailbound; fig:chf-tail-bound -->
+<metadata id="m3-figure">{"name": "p3-chf-tail-bound", "source": "figs/P3/p3-chf-tail-bound.py", "function": "tailbound", "labels": ["fig:chf-tail-bound"], "sha256": "067eae0763be019d6afd094a45ba109b2df5681f5c4632a43684516f53cc5c12", "alt": "Two panels. (a) A V-shaped curve 1 - exp(-|t|) with its bottom 0 at t = 0, rising toward 1 on both sides; the area under it between -1 and 1 is shaded. (b) For u from 0 to 2, a solid tail curve that rises from 0 to 0.5 and a dashed bound above it that rises from 0 to about 1.14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -331,24 +331,24 @@
 <use xlink:href="#glyph-1-10" x="296.662" y="40.258"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-11" x="293.102" y="87.221"/>
-<use xlink:href="#glyph-1-8" x="297.771" y="87.221"/>
-<use xlink:href="#glyph-1-12" x="300.598" y="87.221"/>
-<use xlink:href="#glyph-1-13" x="302.225" y="87.221"/>
+<use xlink:href="#glyph-1-11" x="293.102" y="90.299"/>
+<use xlink:href="#glyph-1-8" x="297.771" y="90.299"/>
+<use xlink:href="#glyph-1-12" x="300.598" y="90.299"/>
+<use xlink:href="#glyph-1-13" x="302.225" y="90.299"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-12" x="308.331" y="87.221"/>
+<use xlink:href="#glyph-1-12" x="308.331" y="90.299"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-14" x="312.159" y="87.221"/>
+<use xlink:href="#glyph-1-14" x="312.159" y="90.299"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-1" x="319.511" y="87.221"/>
-<use xlink:href="#glyph-1-15" x="323.203" y="87.221"/>
-<use xlink:href="#glyph-1-6" x="327.372" y="87.221"/>
+<use xlink:href="#glyph-1-1" x="319.511" y="90.299"/>
+<use xlink:href="#glyph-1-15" x="323.203" y="90.299"/>
+<use xlink:href="#glyph-1-6" x="327.372" y="90.299"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-10" x="331.278" y="87.221"/>
+<use xlink:href="#glyph-1-10" x="331.278" y="90.299"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="247.034" y="132.793"/>

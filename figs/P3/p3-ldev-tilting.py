@@ -56,7 +56,7 @@ def tilting(a, b):
         a.region([(x1, 0), (x1 + w, 0), (x1 + w, Q[k - 1]), (x1, Q[k - 1])], color="series2", edge="series2",
                  width=0.6)
     a.label((1 - w / 2, 1 / 6), r"\frac16", pos="above", size="footnotesize", color="series1")
-    a.label((6 + w / 2, Q[5]), r"\theta = 0.1746", pos="left", size="footnotesize", color="series2")
+    a.label((6.0, Q[5]), r"\theta = 0.1746", pos="left", size="footnotesize", color="series2")
     a.caption = r"the fair die and its tilt"
     b.axes(30, 82, 0, 0.09, xlabel="k", ylabel="", xticks=[40, 50, 60, 70, 80], yticks=[0.04, 0.08],
            origin=(30, 0), over=0.0)

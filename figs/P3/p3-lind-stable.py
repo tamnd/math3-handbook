@@ -61,7 +61,7 @@ def stable(a, b):
     for al, col in zip(ALPHAS, cols):
         a.curve([(float(x), f) for x, f in zip(XS, DENS[al])], color=col, width=0.8)
     a.label((0.15, 0.6), r"\alpha = 0.5", pos="right", size="footnotesize", color="series1")
-    a.label((-1.3, 0.115), r"1", pos="below left", size="footnotesize", color="series2")
+    a.label((-1.3, 0.115), r"1", pos="below left", size="footnotesize", color="series2", halo=True)
     a.label((1.25, 0.2), r"1.5", pos="right", size="footnotesize", color="series3")
     a.label((-0.6, 0.29), r"2", pos="left", size="footnotesize", color="series4")
     a.caption = "densities"

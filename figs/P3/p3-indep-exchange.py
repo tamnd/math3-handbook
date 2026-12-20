@@ -44,7 +44,7 @@ def exchange(c):
             c.text((i + 0.5, row - 0.25), f"${s[i]}$", size="scriptsize", color="muted" if i < M - 1 else "ink")
     for i in range(N):
         j = perm.index(i)            # place i of the upper row goes to place j of the lower row
-        c.arrow((i + 0.5, 1.9), (j + 0.5, 0.75), color="accent" if i < M else "muted", width=0.5)
+        c.arrow((i + 0.5, 1.75), (j + 0.5, 0.75), color="accent" if i < M else "muted", width=0.5)
     c.text((-0.6, 2.55), "$X$", size="footnotesize")
     c.text((-0.6, 0.35), r"$X_\pi$", size="footnotesize")
     c.text((N + 0.2, 1.95), "$S_n$", pos="right", size="scriptsize")

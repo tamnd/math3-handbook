@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.77pt" height="147.74pt" viewBox="0 0 373.77 147.74">
 <!-- figure p3-ldev-tilting from figs/P3/p3-ldev-tilting.py, function tilting; fig:ldev-tilting -->
-<metadata id="m3-figure">{"name": "p3-ldev-tilting", "source": "figs/P3/p3-ldev-tilting.py", "function": "tilting", "labels": ["fig:ldev-tilting"], "sha256": "e515861fef771f33ba1a690172c2fcf1e1b0852014d60cc3b8adba9c3215161f", "alt": "Two panels. (a) Six outlined bars of equal height 1/6 for the faces 1 to 6, and next to each a shaded bar of the tilted law, whose heights increase from about 0.10 for the face 1 to about 0.25 for the face 6. (b) Two bell-shaped rows of points, one centred at 50 and one at 60, with a dashed vertical line at 60."}</metadata>
+<metadata id="m3-figure">{"name": "p3-ldev-tilting", "source": "figs/P3/p3-ldev-tilting.py", "function": "tilting", "labels": ["fig:ldev-tilting"], "sha256": "cd34f1656d0c582adfc111dd25df4dddea25db477ae9a5fda93ebfb0868bec2f", "alt": "Two panels. (a) Six outlined bars of equal height 1/6 for the faces 1 to 6, and next to each a shaded bar of the tilted law, whose heights increase from about 0.10 for the face 1 to about 0.25 for the face 6. (b) Two bell-shaped rows of points, one centred at 50 and one at 60, with a dashed vertical line at 60."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -174,18 +174,18 @@
 <use xlink:href="#glyph-2-1" x="25.626" y="43.292"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-8" x="112.387" y="18.146"/>
+<use xlink:href="#glyph-1-8" x="108.454" y="18.146"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-9" x="118.219" y="18.146"/>
+<use xlink:href="#glyph-1-9" x="114.286" y="18.146"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-6" x="125.586" y="18.146"/>
-<use xlink:href="#glyph-1-7" x="129.286" y="18.146"/>
-<use xlink:href="#glyph-1-0" x="131.036" y="18.146"/>
-<use xlink:href="#glyph-1-10" x="134.736" y="18.146"/>
-<use xlink:href="#glyph-1-3" x="138.435" y="18.146"/>
-<use xlink:href="#glyph-1-5" x="142.135" y="18.146"/>
+<use xlink:href="#glyph-1-6" x="121.653" y="18.146"/>
+<use xlink:href="#glyph-1-7" x="125.353" y="18.146"/>
+<use xlink:href="#glyph-1-0" x="127.103" y="18.146"/>
+<use xlink:href="#glyph-1-10" x="130.803" y="18.146"/>
+<use xlink:href="#glyph-1-3" x="134.502" y="18.146"/>
+<use xlink:href="#glyph-1-5" x="138.202" y="18.146"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="41.153" y="140.239"/>
