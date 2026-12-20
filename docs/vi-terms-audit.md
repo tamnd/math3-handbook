@@ -1837,3 +1837,18 @@ D4 Chapter 1 (the first moment method) chose these words. The registry gives gi�
 | bit mask; seed; generator | mặt nạ bit; hạt giống; bộ sinh |
 | local lemma; second moment | bổ đề địa phương; mômen bậc hai |
 | this volume | cuốn sách này |
+
+D4 Chapter 2 (alterations and deletion) chose these words. The registry gives phương pháp xóa (phương pháp sửa đổi), tập thống trị (số thống trị), số giao cắt, chu vi vòng, khoảng cách Hamming and đồ thị phẳng.
+
+| English | Vietnamese |
+|---|---|
+| alteration; deletion; repair step | sửa đổi; phép xóa; bước sửa |
+| drawing (of a graph); good drawing; crossing | hình vẽ (as in D3); hình vẽ tốt; giao điểm |
+| crossing lemma; plane graph; simple curve | bổ đề giao cắt; đồ thị phẳng đã vẽ; đường cong đơn |
+| incidence; incidence graph | liên thuộc; đồ thị liên thuộc |
+| undominated; greedy bound; deletion bound | chưa bị thống trị; cận tham lam; cận từ phép xóa |
+| binary code; codeword; Hamming ball; rate | mã nhị phân; từ mã; quả cầu Hamming; tốc độ |
+| induced subgraph; complement | đồ thị con cảm sinh; đồ thị bù |
+| triangle-free process; the nibble | quá trình không chứa tam giác; kỹ thuật nibble |
+| multigraph; multiplicity; bisector line | đa đồ thị; bội; đường trung trực |
+| falling power | lũy thừa giảm |
