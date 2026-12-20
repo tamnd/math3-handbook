@@ -1,0 +1,12 @@
+key: devolder2014
+type: article
+authors: [Olivier Devolder, François Glineur, Yurii Nesterov]
+title: First-order methods of smooth convex optimization with inexact oracle
+journal: Mathematical Programming
+volume: 146
+number: 1-2
+year: 2014
+pages: 37-75
+doi: 10.1007/s10107-013-0677-5
+open: false
+note: Proves that with errors in the gradient, the error of the accelerated method grows with the number of steps, while the error of gradient descent stays bounded.

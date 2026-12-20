@@ -1,0 +1,12 @@
+key: lessard2016
+type: article
+authors: [Laurent Lessard, Benjamin Recht, Andrew Packard]
+title: Analysis and design of optimization algorithms via integral quadratic constraints
+journal: SIAM Journal on Optimization
+volume: 26
+number: 1
+year: 2016
+pages: 57-95
+doi: 10.1137/15M1009597
+open: false
+note: Analyses first-order methods with tools from control theory, and gives a strongly convex function on which the heavy ball method with its optimal parameters does not converge.

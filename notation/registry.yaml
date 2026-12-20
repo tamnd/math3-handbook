@@ -3704,6 +3704,9 @@ symbols:
     meaning: the number 2/(v^T v) stored with a Householder vector v
     concept: householder-reflection
     volume: C3
+    local:
+      - scope: C4/07-acceleration
+        meaning: the momentum coefficient beta of the heavy ball method and of Nesterov's method with constant momentum
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -3826,6 +3829,9 @@ symbols:
     meaning: the upper alpha point t_{k,alpha} of the t distribution with k degrees of freedom
     concept: t-distribution
     volume: P2
+    local:
+      - scope: C4/07-acceleration
+        meaning: 'the sequence t_k of Nesterov''s method, t_0 = 1 and t_{k+1} = (1 + sqrt(1 + 4 t_k^2))/2'
   - latex: 'F(.)'
     meaning: the F distribution F(m, n) with m and n degrees of freedom
     concept: f-distribution

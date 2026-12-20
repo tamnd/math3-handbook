@@ -1,0 +1,12 @@
+key: polyak1964
+type: article
+authors: [B. T. Polyak]
+title: Some methods of speeding up the convergence of iteration methods
+journal: USSR Computational Mathematics and Mathematical Physics
+volume: 4
+number: 5
+year: 1964
+pages: 1-17
+doi: 10.1016/0041-5553(64)90137-5
+open: false
+note: Introduces the heavy ball method, gradient descent with a momentum term, and proves its rate on quadratic functions near a minimum.
