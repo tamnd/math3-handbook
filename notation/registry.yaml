@@ -864,6 +864,8 @@ symbols:
     local:
       - meaning: the exponent of matrix multiplication
         scope: A2/11-tensor-products
+      - meaning: the invariant differential dx/(2y + a_1 x + a_3) of a Weierstrass equation
+        scope: T4/08-complex-tori
       - meaning: the least inductive set, the set of the natural numbers of ZF and the least infinite ordinal
         scope: F3
       - meaning: the relaxation parameter of successive over-relaxation
@@ -5659,6 +5661,15 @@ symbols:
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
+    volume: T4
+  # T4 Elliptic Curves, Chapter 8
+  - latex: '\Lambda_E'
+    meaning: the lattice of periods of an elliptic curve E over C, the integrals of the invariant differential over closed loops
+    concept: periods-of-curve
+    volume: T4
+  - latex: '\Omega_E'
+    meaning: the real period of an elliptic curve E over R, the integral of |omega| over E(R)
+    concept: real-period
     volume: T4
   # N7 Functional Analysis, Chapter 1
   - latex: 'c_0'

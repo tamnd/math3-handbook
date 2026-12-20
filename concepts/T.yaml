@@ -1254,3 +1254,44 @@
     en: [ECDSA]
   home: T4/07-cryptography/06-eccr-ecdsa
   prerequisites: [elliptic-discrete-logarithm, hash-function]
+# T4 Elliptic Curves, Chapter 8
+- id: homothetic-lattices
+  term:
+    en: homothetic lattices
+    vi: các lưới vị tự
+  forms:
+    en: [homothetic lattice, homothetic, homothety of lattices]
+  home: T4/08-complex-tori/02-ctor-uniformization
+  prerequisites: [period-lattice]
+- id: periods-of-curve
+  term:
+    en: periods of an elliptic curve
+    vi: các chu kỳ của một đường cong eliptic
+  forms:
+    en: [period of an elliptic curve, period lattice of an elliptic curve, periods of the curve]
+  home: T4/08-complex-tori/04-ctor-periods
+  prerequisites: [elliptic-curve-field, period-lattice, elliptic-integral]
+- id: real-period
+  term:
+    en: real period
+    vi: chu kỳ thực
+  forms:
+    en: [real periods, real period of an elliptic curve]
+  home: T4/08-complex-tori/04-ctor-periods
+  prerequisites: [periods-of-curve, arithmetic-geometric-mean]
+- id: abel-jacobi-map
+  term:
+    en: Abel-Jacobi map
+    vi: ánh xạ Abel-Jacobi
+  forms:
+    en: [Abel-Jacobi maps, elliptic logarithm]
+  home: T4/08-complex-tori/04-ctor-periods
+  prerequisites: [periods-of-curve, complex-torus]
+- id: genus-one-curve
+  term:
+    en: curve of genus one
+    vi: đường cong giống một
+  forms:
+    en: [curves of genus one, genus-one curve, genus-one curves]
+  home: T4/08-complex-tori/07-ctor-link-g3
+  prerequisites: [elliptic-curve-field, torus]
