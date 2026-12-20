@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.66pt" height="170.37pt" viewBox="0 0 298.66 170.37">
 <!-- figure s22-mis-prior from figs/S22/s22-mis-prior.py, function prior; fig:mis-prior -->
-<metadata id="m3-figure">{"name": "s22-mis-prior", "source": "figs/S22/s22-mis-prior.py", "function": "prior", "labels": ["fig:mis-prior"], "sha256": "1dd2180ca941b077357f974bb183e549938d684aeaa5618dfe30635d50ec0e55", "alt": "Two falling curves of the fraction of significant results that come from true null hypotheses, against the fraction of tested hypotheses that are false, from 0.01 to 0.5. For the power 0.8 the curve falls from 0.86 to 0.06 and passes through 0.36 at 0.1. For the power 0.2 the curve lies higher, at 0.69 for 0.1."}</metadata>
+<metadata id="m3-figure">{"name": "s22-mis-prior", "source": "figs/S22/s22-mis-prior.py", "function": "prior", "labels": ["fig:mis-prior"], "sha256": "c0cb58b560050846a4dd90a07bb0827bc8eede6ac8ddf9391e7a6617f8b7c5c3", "alt": "Two falling curves of the fraction of significant results that come from true null hypotheses, against the fraction of tested hypotheses that are false, from 0.01 to 0.5. For the power 0.8 the curve falls from 0.86 to 0.06 and passes through 0.36 at 0.1. For the power 0.2 the curve lies higher, at 0.69 for 0.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -132,10 +132,10 @@
 <use xlink:href="#glyph-1-2" x="12.987" y="8.298"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="73.489" y="105.033"/>
-<use xlink:href="#glyph-2-1" x="77.181" y="105.033"/>
-<use xlink:href="#glyph-2-2" x="78.928" y="105.033"/>
-<use xlink:href="#glyph-2-3" x="82.621" y="105.033"/>
+<use xlink:href="#glyph-2-0" x="73.347" y="104.27"/>
+<use xlink:href="#glyph-2-1" x="77.04" y="104.27"/>
+<use xlink:href="#glyph-2-2" x="78.787" y="104.27"/>
+<use xlink:href="#glyph-2-3" x="82.479" y="104.27"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-4" x="170.219" y="96.281"/>

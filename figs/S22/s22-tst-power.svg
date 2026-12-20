@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.41pt" height="136.41pt" viewBox="0 0 374.41 136.41">
 <!-- figure s22-tst-power from figs/S22/s22-tst-power.py, function power; fig:tst-power -->
-<metadata id="m3-figure">{"name": "s22-tst-power", "source": "figs/S22/s22-tst-power.py", "function": "power", "labels": ["fig:tst-power"], "sha256": "6b53e626eb70b123ed58321c4e35a8e2d0808c181de38064e0f410fc1af386c0", "alt": "Two normal curves for the sample proportion on a scale from 0.35 to 0.75: the left one centred at 0.5 for p = 0.5, and the right one centred at 0.6 for p = 0.6. A vertical line at 0.582 is the cut. Under the right curve, the area to the right of the cut is shaded in colour and labelled power 0.64. Under the left curve, the small area to the right of the cut is shaded grey and labelled 0.05."}</metadata>
+<metadata id="m3-figure">{"name": "s22-tst-power", "source": "figs/S22/s22-tst-power.py", "function": "power", "labels": ["fig:tst-power"], "sha256": "d26112311b4f0bce71974fcc4bd3e6acc8e0e15cecc9d603c966944886bf6590", "alt": "Two normal curves for the sample proportion on a scale from 0.35 to 0.75: the left one centred at 0.5 for p = 0.5, and the right one centred at 0.6 for p = 0.6. A vertical line at 0.582 is the cut. Under the right curve, the area to the right of the cut is shaded in colour and labelled power 0.64. Under the left curve, the small area to the right of the cut is shaded grey and labelled 0.05."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -151,23 +151,23 @@
 <use xlink:href="#glyph-2-5" x="228.832" y="11.873"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="273.519" y="73.756"/>
+<use xlink:href="#glyph-2-0" x="223.871" y="83.946"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-6" x="277.693" y="73.756"/>
+<use xlink:href="#glyph-2-6" x="228.046" y="83.946"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-7" x="281.645" y="73.756"/>
+<use xlink:href="#glyph-2-7" x="231.998" y="83.946"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-8" x="287.502" y="73.756"/>
-<use xlink:href="#glyph-2-9" x="291.049" y="73.756"/>
+<use xlink:href="#glyph-2-8" x="237.854" y="83.946"/>
+<use xlink:href="#glyph-2-9" x="241.401" y="83.946"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="295.985" y="73.756"/>
-<use xlink:href="#glyph-2-3" x="299.675" y="73.756"/>
-<use xlink:href="#glyph-2-5" x="301.421" y="73.756"/>
-<use xlink:href="#glyph-2-10" x="305.111" y="73.756"/>
+<use xlink:href="#glyph-2-2" x="246.338" y="83.946"/>
+<use xlink:href="#glyph-2-3" x="250.028" y="83.946"/>
+<use xlink:href="#glyph-2-5" x="251.774" y="83.946"/>
+<use xlink:href="#glyph-2-10" x="255.464" y="83.946"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-2" x="315.32" y="98.262"/>

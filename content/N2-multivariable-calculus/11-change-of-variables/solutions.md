@@ -121,6 +121,7 @@ $$ \int e^{\mathbf{t} \cdot \mathbf{x}} \varphi(\mathbf{x}) \, d\mathbf{x} = \fr
 
 ::: solution exr:cov-ball-monte-carlo
 The file `examples/N2/cubature/ball_test.go` computes the table with $N = 10^6$ points in each dimension, and also the dimension 20. The exact values come from @eq:cov-ball-recursion:
+
 ```go file=examples/N2/cubature/ball_test.go region=ballvolume
 w := 1.0 // omega_0
 if n%2 == 1 {

@@ -1,0 +1,10 @@
+# The labels of figs/F7/f7-cic-trace.py in Vietnamese.
+'$\mathrm{app}$': '$\mathrm{app}$'
+'$\mathrm{conv}$': '$\mathrm{conv}$'
+'$\delta \,\mathrm{Nat.add} , \beta , \beta , \iota \,\mathrm{Nat.rec}$': '$\delta \,\mathrm{Nat.add} , \beta , \beta , \iota \,\mathrm{Nat.rec}$'
+'conversion by': 'chuyển đổi bởi'
+'$\mathrm{Eq.ref\kern0.05em l}\;:\;\Pi ( \alpha : \mathrm{Type} ) . \,\Pi ( x : \alpha ) . \,\mathrm{Eq} \,\alpha \,x \,x$': '$\mathrm{Eq.ref\kern0.05em l}\;:\;\Pi ( \alpha : \mathrm{Type} ) . \,\Pi ( x : \alpha ) . \,\mathrm{Eq} \,\alpha \,x \,x$'
+'$\mathrm{Eq.ref\kern0.05em l} \;\mathrm{Nat}\;:\;\Pi ( x : \mathrm{Nat} ) . \,\mathrm{Eq} \;\mathrm{Nat} \,x \,x$': '$\mathrm{Eq.ref\kern0.05em l} \;\mathrm{Nat}\;:\;\Pi ( x : \mathrm{Nat} ) . \,\mathrm{Eq} \;\mathrm{Nat} \,x \,x$'
+'$\mathrm{Eq.ref\kern0.05em l} \;\mathrm{Nat} \,n\;:\;\mathrm{Eq} \;\mathrm{Nat} \,n \,n$': '$\mathrm{Eq.ref\kern0.05em l} \;\mathrm{Nat} \,n\;:\;\mathrm{Eq} \;\mathrm{Nat} \,n \,n$'
+'$\lambda ( n : \mathrm{Nat} ) . \,\mathrm{Eq.ref\kern0.05em l} \;\mathrm{Nat} \,n\;:\;\Pi ( n : \mathrm{Nat} ) . \,\mathrm{Eq} \;\mathrm{Nat} \,n \,n$': '$\lambda ( n : \mathrm{Nat} ) . \,\mathrm{Eq.ref\kern0.05em l} \;\mathrm{Nat} \,n\;:\;\Pi ( n : \mathrm{Nat} ) . \,\mathrm{Eq} \;\mathrm{Nat} \,n \,n$'
+'$\lambda ( n : \mathrm{Nat} ) . \,\mathrm{Eq.ref\kern0.05em l} \;\mathrm{Nat} \,n\;:\;\Pi ( n : \mathrm{Nat} ) . \,\mathrm{Eq} \;\mathrm{Nat} \,( \mathrm{Nat.add} \,n \,0 ) \,n$': '$\lambda ( n : \mathrm{Nat} ) . \,\mathrm{Eq.ref\kern0.05em l} \;\mathrm{Nat} \,n\;:\;\Pi ( n : \mathrm{Nat} ) . \,\mathrm{Eq} \;\mathrm{Nat} \,( \mathrm{Nat.add} \,n \,0 ) \,n$'

@@ -4873,6 +4873,46 @@
     vi: chuẩn hóa bằng định giá
   home: F7/07-dependent-types/06-dept-checking
   prerequisites: [conversion-rule]
+- id: calculus-of-inductive-constructions
+  term:
+    en: calculus of inductive constructions
+    vi: phép tính các cấu trúc quy nạp
+  home: F7/09-inductive-constructions/01-cic-overview
+  prerequisites: [calculus-of-constructions, inductive-type, universe-of-types]
+- id: typing-environment
+  term:
+    en: global environment
+    vi: môi trường toàn cục
+  forms:
+    en: [global environments]
+  home: F7/09-inductive-constructions/02-cic-rules
+  prerequisites: [calculus-of-constructions, inductive-type]
+- id: mutual-inductive-type
+  term:
+    en: mutual inductive types
+    vi: các kiểu quy nạp tương hỗ
+  forms:
+    en: [mutual inductive type]
+    vi: [kiểu quy nạp tương hỗ]
+  home: F7/09-inductive-constructions/03-cic-inductives
+  prerequisites: [inductive-family]
+- id: nested-inductive-type
+  term:
+    en: nested inductive type
+    vi: kiểu quy nạp lồng
+  forms:
+    en: [nested inductive types]
+    vi: [các kiểu quy nạp lồng]
+  home: F7/09-inductive-constructions/03-cic-inductives
+  prerequisites: [inductive-type, strict-positivity]
+- id: guard-condition
+  term:
+    en: guard condition
+    vi: điều kiện canh
+  forms:
+    en: [guard conditions]
+  home: F7/09-inductive-constructions/04-cic-recursion
+  prerequisites: [structural-recursion, recursor]
 - id: many-one-reduction
   term:
     en: many-one reduction

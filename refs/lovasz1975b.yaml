@@ -1,0 +1,12 @@
+key: lovasz1975b
+type: article
+authors: [László Lovász]
+title: On the ratio of optimal integral and fractional covers
+journal: Discrete Mathematics
+volume: 13
+number: 4
+year: 1975
+pages: 383-390
+doi: 10.1016/0012-365X(75)90058-8
+open: false
+note: Proves that the greedy cover of a hypergraph is at most 1 + ln d times the fractional cover, where d is the largest degree. The paper with three short proofs is lovasz1975.

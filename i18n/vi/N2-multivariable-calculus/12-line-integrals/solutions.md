@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N2-multivariable-calculus/12-line-integrals/solutions.md
-source_hash: "d854996e"
+source_hash: "e8b4f05d"
 translator: agent
 reviewed_by: ""
 ---
@@ -105,6 +105,7 @@ Trong mỗi trường hợp trường đóng, mặt phẳng là hình sao, nên 
 
 ::: solution exr:li-compute
 Tệp `examples/N2/lineint/lineint_test.go` thực hiện cả ba phần:
+
 ```go file=examples/N2/lineint/lineint_test.go region=samples
 rot := func(p Vec) Vec { return Vec{-p.Y, p.X} }
 for _, m := range []int{10, 100, 1000} {

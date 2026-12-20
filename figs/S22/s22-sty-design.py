@@ -21,7 +21,7 @@ def design(c):
     box(c, 9.0, 0, 2.0, "compare rates", k=0.95)
     c.arrow((0.95, 0.12), (2.1, 0.55))
     c.arrow((0.95, -0.12), (2.1, -0.55))
-    c.text((1.45, 0), "by chance", size="footnotesize", color="accent")
+    c.text((1.6, 0), "by chance", size="footnotesize", color="accent")
     c.arrow((4.3, 0.55), (5.3, 0.55))
     c.arrow((4.3, -0.55), (5.3, -0.55))
     c.arrow((6.9, 0.55), (8.0, 0.12))

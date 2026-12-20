@@ -4706,6 +4706,26 @@ symbols:
   - latex: '\mathsf{PA}_2'
     meaning: second-order arithmetic, with induction and comprehension for all formulas
     volume: F7
+  # F7 Type Theory, Chapter 9
+  - latex: '\mathcal{E}'
+    meaning: a global environment of axioms, definitions and inductive declarations
+    concept: typing-environment
+    volume: F7
+  - latex: '. ; . \vdash . : .'
+    meaning: the judgement that a term has a type in a global environment and a context
+    volume: F7
+  - latex: '\mathrm{Sort}\,u'
+    meaning: the sort at the universe level u, with Prop for Sort 0 and Type u for Sort (u + 1)
+    concept: universe-level
+    volume: F7
+  - latex: '\mathrm{imax}(.,.)'
+    meaning: the level of a Π-type, 0 when the second level is 0 and the maximum otherwise
+    concept: universe-level
+    volume: F7
+  - latex: '. \to_\delta .'
+    meaning: one δ-step, which unfolds a definition of the global environment
+    concept: typing-environment
+    volume: F7
   # F7 Type Theory, Chapter 8
   - latex: '\underline{k}'
     meaning: the numeral of k in System T, S applied k times to 0
@@ -5954,6 +5974,9 @@ symbols:
     meaning: the canonical embedding of a normed space X into its bidual, (Jx)(f) = f(x)
     concept: canonical-embedding-bidual
     volume: N7
+    local:
+      - meaning: the centring matrix I - (1/n) 1 1^T of a data matrix with n rows
+        scope: C5
   # G5 Algebraic Topology, Chapter 2
   - latex: '. \simeq_p .'
     meaning: the paths f and g are path homotopic
@@ -6259,8 +6282,4 @@ symbols:
   - latex: 'G'
     meaning: the Gram matrix X X^T of the rows of a data matrix
     concept: dissimilarity-matrix
-    volume: C5
-  - latex: 'J'
-    meaning: the centring matrix I - (1/n) 1 1^T
-    concept: centred-data
     volume: C5
