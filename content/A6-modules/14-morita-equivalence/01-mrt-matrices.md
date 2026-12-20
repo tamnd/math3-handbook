@@ -62,6 +62,31 @@ Input: a prime $p$, $n \geq 1$, and a module $N = \mathbb{F}_p^D$ over $M_n(R)$,
 :::
 
 ```go file=examples/A6/morita/morita.go region=glue
+// Glue returns the matrix of (x_1, ..., x_n) -> E_11 x_1 + E_21 x_2 + ... +
+// E_n1 x_n from (E_11 N)^n to N, with x_j written in the basis B of Corner.
+// It checks that the matrix is invertible and that it carries the action of
+// M_n(R) on the columns to the action on N.
+func Glue(m MatModule) (Mat, error) {
+    c, b, err := Corner(m)
+    if err != nil {
+        return nil, err
+    }
+    d := c.D
+    if m.N*d != m.D {
+        return nil, fmt.Errorf("morita: dim N = %d is not %d dim E_11 N", m.D, m.N)
+    }
+    phi := Zero(m.D, m.D)
+    for j := range m.N {
+        col := Mul(m.P, m.E[j][0], b) // the image of block j
+        for r := range m.D {
+            copy(phi[r][j*d:j*d+d], col[r])
+        }
+    }
+    if err := IsoCheck(Columns(c, m.N), m, phi); err != nil {
+        return nil, err
+    }
+    return phi, nil
+}
 ```
 
 The equation in step 2 has a solution, since $t_k$ commutes with $E_{11}$ and so maps the image of $E_{11}$ into itself. The tests move $M^n$ by a random change of basis, so that $E_{11}N$ is not spanned by unit vectors, and check $\Phi$ without the check of step 4. They also feed in a wrong $E_{12}$, a $t_k$ that does not commute with $E_{12}$, and a wrong $\Phi$, and see each check fail.

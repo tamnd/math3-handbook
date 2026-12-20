@@ -40,7 +40,7 @@ assert IMAGES == {1: (2, False), 2: (4, True), 3: (6, False), 4: (8, True)}
 
 ALT = ("A horizontal axis of dimensions from 0 to 8. Above it, dots at 1, 2, 3 and 4 labelled k, k squared, k cubed "
        "and k to the 4. Below it, dots at 2, 4, 6 and 8 for their images; the dots at 4 and 8 are ringed in the "
-       "accent colour, marked free, and arrows join each r above to 2 r below.")
+       "accent colour because these modules are free, and arrows join each r above to 2 r below.")
 
 NAMES = {1: "k", 2: "k^2", 3: "k^3", 4: "k^4"}
 
@@ -55,7 +55,8 @@ def not_free(c):
     for r, (dim, free) in IMAGES.items():
         c.point((r * s, 1.4), NAMES[r], pos="above")
         col = "accent" if free else "ink"
-        c.point((dim * s, -0.2), rf"({NAMES[r]})^2", pos="below", color=col, size="footnotesize")
+        c.point((dim * s, -0.2), color=col)
+        c.label((dim * s, -0.34), rf"({NAMES[r]})^2", pos="below", color=col, size="footnotesize")
         if free:
             c.circle((dim * s, -0.2), 0.12, color="accent", width=0.8)
-        c.arrow((r * s, 1.3), (dim * s, -0.1), color="muted", width=0.5)
+        c.arrow((r * s, 1.3), (dim * s, -0.06), color="muted", width=0.5)
