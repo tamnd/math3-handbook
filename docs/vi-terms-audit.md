@@ -1266,6 +1266,52 @@ F6 Chapter 9 (additive and abelian categories) chose these words. The registry g
 | alternating product | tích đan dấu |
 | (figure labels) epi, mono, iso, not onto, free | toàn cấu, đơn cấu, đẳng cấu, không toàn ánh, tự do |
 
+F6 Chapter 10 (monoidal and cartesian closed categories) chose these words. The registry gives phạm trù monoidal, vật đơn vị, định lý nhất quán, hàm tử monoidal (lỏng, mạnh), phạm trù monoidal bện, phép bện, phạm trù monoidal đối xứng, vật vị nhóm, phạm trù monoidal đóng, hom trong, phạm trù đóng Descartes and vật lũy thừa. F6 keeps “ánh xạ thế giá trị” for the evaluation map, as in Chapter 6; the registry entry “ánh xạ định giá” (G1) is unchanged.
+
+| English | Vietnamese |
+|---|---|
+| associator; left unitor, right unitor | phép kết hợp; phép đơn vị trái, phép đơn vị phải |
+| monoidal product; pure tensor | tích monoidal; tensor thuần |
+| bracketing; right bracketed word; rebracket | cách đặt dấu ngoặc; từ đặt ngoặc về bên phải; đặt lại dấu ngoặc |
+| formal morphism; word; measure (of a word) | cấu xạ hình thức; từ; độ đo |
+| long path, short path; top path, bottom path | đường đi dài, đường đi ngắn; đường trên, đường dưới |
+| swap | phép đổi chỗ |
+| interchange law; horizontal composite | luật hoán đổi; hợp thành ngang |
+| graded vector space; homogeneous; degree; sign rule | không gian vectơ phân bậc; thuần nhất; bậc; quy tắc dấu |
+| signed permutation matrix; Kronecker order | ma trận hoán vị có dấu; thứ tự Kronecker |
+| strand; braid group; string diagram | sợi; nhóm bện; biểu đồ dây |
+| discrete category; free monoidal category | phạm trù rời rạc; phạm trù monoidal tự do |
+| topological monoid; biadditive; list monad | vị nhóm tôpô; song cộng tính; đơn tử danh sách |
+| curried form; currying, uncurrying | dạng curry; phép currying, uncurrying |
+| exponential law; exponentiable | luật mũ; có lũy thừa, lũy thừa hóa được |
+| compactly generated; bouquet of circles | sinh compact; bó hoa các đường tròn |
+| enriched category | phạm trù làm giàu |
+| typing judgement; base type; type former | phán đoán định kiểu; kiểu cơ sở; phép tạo kiểu |
+| application; substitution; internal language | phép áp dụng; phép thế; ngôn ngữ nội tại |
+| proof term (registry); term | hạng thức chứng minh; số hạng |
+
+F6 Chapter 11 (Kan extensions) chose these words. The registry gives mở rộng Kan trái, mở rộng Kan phải, mở rộng Kan theo điểm, định lý trù mật and đối mút.
+
+| English | Vietnamese |
+|---|---|
+| Kan extension; Lan, Ran (in math); absolute Kan extension | mở rộng Kan; Lan, Ran; mở rộng Kan tuyệt đối |
+| restriction along $K$; precomposition | thu hẹp dọc theo $K$; hợp thành trước |
+| induced G-set, coinduced G-set; induction | $G$-tập cảm sinh, $G$-tập đối cảm sinh; phép cảm sinh |
+| induced representation; Frobenius reciprocity | biểu diễn cảm sinh; luật thuận nghịch Frobenius |
+| equivariant map; free G-set; trivial action; right G-set | ánh xạ đẳng biến; $G$-tập tự do; tác động tầm thường; $G$-tập phải |
+| up to (a relation); up to isomorphism | lấy thương theo; sai khác một đẳng cấu |
+| coproduct injection, coprojection; subset inclusion | phép nhúng; phép bao hàm (as in F6 Chapter 5) |
+| end, coend; wedge, cowedge; universal cowedge | mút, đối mút; nêm, đối nêm; đối nêm phổ dụng |
+| dinatural; balanced product | song tự nhiên; tích cân bằng |
+| dense; codensity | trù mật; đối trù mật |
+| Yoneda extension; covariant Yoneda lemma | mở rộng Yoneda; bổ đề Yoneda hiệp biến |
+| cocompletion; free cocompletion; locally presentable category | đối đầy đủ hóa; đối đầy đủ hóa tự do; phạm trù trình bày được địa phương |
+| nerve; realization; geometric realization | thần kinh; hiện thực hóa; hiện thực hình học |
+| simplicial set; simplex category; standard n-simplex; singular complex | tập đơn hình; phạm trù đơn hình; $n$-đơn hình chuẩn; phức kỳ dị |
+| faces, degeneracies; loop (at a point) | các mặt, các suy biến; vòng |
+| full subposet; permutation module | tập sắp thứ tự bộ phận con đầy; môđun hoán vị |
+| cone point, apex; compatible family | đỉnh nón, đỉnh; họ tương thích |
+
 ### 5.7 Modules (A6)
 
 The A6 front matter chose these words. They are not registry concepts. When the A6 chapters make some of them registry concepts, the registry term rules.
@@ -1772,10 +1818,10 @@ The vi text of the D4 front and back matter chose these words, with the P1, P3, 
 | increasing property; increasing family; increasing event | tính chất tăng; họ tăng; biến cố tăng |
 | expectation threshold; critical probability | ngưỡng kỳ vọng; xác suất tới hạn |
 | logarithmic factor | thừa số lôgarit |
-| deletion method; first moment principle | phương pháp xóa; nguyên lý moment bậc nhất |
+| deletion method; first moment principle | phương pháp xóa; nguyên lý mômen bậc nhất |
 | coupling; pairwise independence | phép ghép cặp; tính độc lập từng đôi |
 | lemmas of Borel and Cantelli; Azuma and Hoeffding | các bổ đề Borel-Cantelli; bất đẳng thức Azuma-Hoeffding |
-| property B; sum-free set; dominating set | tính chất B; tập không chứa tổng; tập trội |
+| property B; sum-free set; dominating set | tính chất B; tập không chứa tổng; tập thống trị |
 | crossing lemma; giant component; connectivity | bổ đề giao cắt; thành phần khổng lồ; tính liên thông |
 | four functions theorem; product measure | định lý bốn hàm; độ đo tích |
 | hereditary discrepancy; choice number; independence number; clique number | độ chênh lệch di truyền; số chọn; số độc lập; số clique |
@@ -1796,3 +1842,35 @@ The vi text of the D4 front and back matter chose these words, with the P1, P3, 
 | Boolean Functions (D9); Information Theory (P5) | Hàm Boole; Lý thuyết thông tin |
 | lower tail; uniform variable; girth | đuôi dưới; biến đều; chu vi vòng |
 | complete 3-partite graph; Landau's condition; Landau's king theorem | đồ thị 3-phần đầy đủ; điều kiện Landau; định lý Landau về vua |
+
+D4 Chapter 1 (the first moment method) chose these words. The registry gives giải đấu k-nghịch lý, phương pháp mômen bậc nhất, siêu đồ thị, siêu đồ thị đều, tính chất B, giải đấu, đơn sắc, biến chỉ thị, tính tuyến tính của kỳ vọng, số Ramsey, mặt phẳng Fano, tô màu theo danh sách, số chọn and tập không chứa tổng. The front and back matter now say mômen and tập thống trị, as the registry does.
+
+| English | Vietnamese |
+|---|---|
+| count (noun); mean; outcome | số đếm; trung bình, kỳ vọng; kết cục |
+| union bound; averaging argument | cận hợp; lập luận lấy trung bình |
+| round robin; common winner; failing set | thi đấu vòng tròn; người thắng chung; tập thất bại |
+| transitive (sub)tournament; cyclic triangle | giải đấu (con) bắc cầu; tam giác vòng |
+| quadratic residue tournament; residue | giải đấu thặng dư bậc hai; thặng dư |
+| Paley coloring; random multiplier | cách tô Paley; số nhân ngẫu nhiên |
+| split (of the colors); bad vertex | cách chia; đỉnh xấu |
+| k-choosable; choosability | $k$-chọn được; tính chọn được |
+| up to a factor; sharpens; sharp | sai khác một thừa số; làm chặt; chặt |
+| bit mask; seed; generator | mặt nạ bit; hạt giống; bộ sinh |
+| local lemma; second moment | bổ đề địa phương; mômen bậc hai |
+| this volume | cuốn sách này |
+
+D4 Chapter 2 (alterations and deletion) chose these words. The registry gives phương pháp xóa (phương pháp sửa đổi), tập thống trị (số thống trị), số giao cắt, chu vi vòng, khoảng cách Hamming and đồ thị phẳng.
+
+| English | Vietnamese |
+|---|---|
+| alteration; deletion; repair step | sửa đổi; phép xóa; bước sửa |
+| drawing (of a graph); good drawing; crossing | hình vẽ (as in D3); hình vẽ tốt; giao điểm |
+| crossing lemma; plane graph; simple curve | bổ đề giao cắt; đồ thị phẳng đã vẽ; đường cong đơn |
+| incidence; incidence graph | liên thuộc; đồ thị liên thuộc |
+| undominated; greedy bound; deletion bound | chưa bị thống trị; cận tham lam; cận từ phép xóa |
+| binary code; codeword; Hamming ball; rate | mã nhị phân; từ mã; quả cầu Hamming; tốc độ |
+| induced subgraph; complement | đồ thị con cảm sinh; đồ thị bù |
+| triangle-free process; the nibble | quá trình không chứa tam giác; kỹ thuật nibble |
+| multigraph; multiplicity; bisector line | đa đồ thị; bội; đường trung trực |
+| falling power | lũy thừa giảm |

@@ -1362,3 +1362,65 @@
     en: [Tate modules]
   home: T4/09-isogenies/06-isog-weil
   prerequisites: [torsion-point, inverse-limit, weil-pairing]
+- id: complex-multiplication
+  term:
+    en: complex multiplication
+    vi: phép nhân phức
+  forms:
+    en: [CM]
+    vi: [nhân phức]
+  home: T4/10-complex-multiplication/01-cmul-examples
+  prerequisites: [curve-endomorphism-ring, j-invariant-weierstrass]
+- id: imaginary-quadratic-order
+  term:
+    en: order in an imaginary quadratic field
+    vi: vành bậc hai ảo
+  forms:
+    en: [orders in imaginary quadratic fields, imaginary quadratic order, imaginary quadratic orders]
+    vi: [các vành bậc hai ảo]
+  home: T4/10-complex-multiplication/02-cmul-orders
+  prerequisites: [quadratic-integer-ring, curve-endomorphism-ring]
+- id: binary-quadratic-form
+  term:
+    en: binary quadratic form
+    vi: dạng toàn phương hai biến
+  forms:
+    en: [binary quadratic forms]
+    vi: [các dạng toàn phương hai biến]
+  home: T4/10-complex-multiplication/03-cmul-forms
+  prerequisites: [quadratic-form, modular-group]
+- id: reduced-quadratic-form
+  term:
+    en: reduced binary quadratic form
+    vi: dạng toàn phương rút gọn
+  forms:
+    en: [reduced binary quadratic forms, reduced quadratic form, reduced quadratic forms]
+    vi: [các dạng toàn phương rút gọn, dạng rút gọn]
+  home: T4/10-complex-multiplication/03-cmul-forms
+  prerequisites: [binary-quadratic-form, modular-group]
+- id: form-class-number
+  term:
+    en: class number of a discriminant
+    vi: số lớp của một biệt thức
+  forms:
+    en: [class numbers of discriminants]
+  home: T4/10-complex-multiplication/03-cmul-forms
+  prerequisites: [reduced-quadratic-form]
+- id: singular-modulus
+  term:
+    en: singular modulus
+    vi: môđun kỳ dị
+  forms:
+    en: [singular moduli]
+    vi: [các môđun kỳ dị]
+  home: T4/10-complex-multiplication/04-cmul-j-values
+  prerequisites: [j-invariant, complex-multiplication, binary-quadratic-form]
+- id: hilbert-class-polynomial
+  term:
+    en: Hilbert class polynomial
+    vi: đa thức lớp Hilbert
+  forms:
+    en: [Hilbert class polynomials, class polynomial, class polynomials]
+    vi: [các đa thức lớp Hilbert, đa thức lớp]
+  home: T4/10-complex-multiplication/05-cmul-integrality
+  prerequisites: [singular-modulus, form-class-number]

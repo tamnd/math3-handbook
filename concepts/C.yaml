@@ -3116,6 +3116,7 @@
 - id: basis-expansion
   term:
     en: basis expansion
+    vi: khai triển cơ sở
   forms:
     en: [basis expansions]
   home: C5/02-linear-models/03-linm-basis
@@ -3123,6 +3124,7 @@
 - id: regression-spline
   term:
     en: regression spline
+    vi: spline hồi quy
   forms:
     en: [regression splines]
   home: C5/02-linear-models/03-linm-basis
@@ -3130,6 +3132,7 @@
 - id: b-spline-basis
   term:
     en: B-spline basis
+    vi: cơ sở B-spline
   forms:
     en: [B-splines, B-spline]
   home: C5/02-linear-models/03-linm-basis
@@ -3137,6 +3140,7 @@
 - id: interaction-term
   term:
     en: interaction term
+    vi: số hạng tương tác
   forms:
     en: [interaction terms]
   home: C5/02-linear-models/04-linm-categorical
@@ -3144,11 +3148,13 @@
 - id: huber-loss
   term:
     en: Huber loss
+    vi: hàm tổn thất Huber
   home: C5/02-linear-models/06-linm-robust
   prerequisites: [convex-function, least-squares-estimator]
 - id: m-estimator
   term:
     en: M-estimator
+    vi: ước lượng M
   forms:
     en: [M-estimators, M-estimation]
   home: C5/02-linear-models/06-linm-robust
@@ -3156,6 +3162,7 @@
 - id: iteratively-reweighted-least-squares
   term:
     en: iteratively reweighted least squares
+    vi: bình phương tối thiểu có trọng số lặp
   forms:
     en: [IRLS]
   home: C5/02-linear-models/06-linm-robust
@@ -3163,6 +3170,7 @@
 - id: breakdown-point
   term:
     en: breakdown point
+    vi: điểm sụp đổ
   forms:
     en: [breakdown points]
   home: C5/02-linear-models/06-linm-robust
@@ -3170,6 +3178,7 @@
 - id: check-loss
   term:
     en: check loss
+    vi: hàm tổn thất check
   forms:
     en: [pinball loss]
   home: C5/02-linear-models/07-linm-quantile
@@ -3177,6 +3186,7 @@
 - id: quantile-regression
   term:
     en: quantile regression
+    vi: hồi quy phân vị
   forms:
     en: [regression quantile, regression quantiles]
   home: C5/02-linear-models/07-linm-quantile
