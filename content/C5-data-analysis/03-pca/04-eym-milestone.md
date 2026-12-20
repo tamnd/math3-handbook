@@ -15,7 +15,7 @@ A function $\Phi : \mathbb{R}^\nu \to \mathbb{R}$ is a **symmetric gauge functio
 The $p$-norms of vectors are symmetric gauge functions, for $1 \le p \le \infty$. So is the sum of the $j$ largest $\lvert x_i \rvert$. The norm $\lvert x_1 \rvert + 2 \lvert x_2 \rvert$ on $\mathbb{R}^2$ is not one, since a swap of the entries changes it. @fig:eym-gauge draws three unit balls.
 
 ::: figure fig:eym-gauge {fig=c5-eym-gauge width=0.55}
-The unit balls $\{ x : \Phi(x) \le 1 \}$ in the plane of three symmetric gauge functions: the 1-norm (diamond), the 2-norm (circle) and the max norm (square). They belong to the nuclear, Frobenius and spectral norms of $2 \times 2$ matrices. Each ball is symmetric in the axes and in the diagonals. The shaded box $\lvert x_i \rvert \le \lvert y_i \rvert$ of the point $y = (0.8, 0.45)$ lies inside the circle through $y$. The three gauges of $y$ are $1.25$, $0.918$ and $0.8$.
+The unit balls $\{ x : \Phi(x) \le 1 \}$ in the plane of three symmetric gauge functions: the 1-norm (diamond), the 2-norm (circle) and the max norm (square). They belong to the nuclear, Frobenius and spectral norms of $2 \times 2$ matrices. Each ball is symmetric in the axes and in the diagonals. The point $y = (0.8, 0.6)$ lies on the unit circle, and its shaded box $\lvert x_i \rvert \le \lvert y_i \rvert$ lies inside the circle. The three gauges of $y$ are $1.4$, $1$ and $0.8$.
 :::
 
 Each matrix norm of our list is a symmetric gauge function of the singular values. The Frobenius norm is the 2-norm of $\sigma(A)$, the 2-norm is the max norm of $\sigma(A)$, and the nuclear norm is the 1-norm. J. von Neumann proved that this holds for every unitarily invariant norm [@vonneumann1937]. For $x \in \mathbb{R}^\nu$ let $\operatorname{diag}(x)$ be the $m \times n$ matrix with $x_1, \dots, x_\nu$ on the diagonal and zeros elsewhere.
@@ -46,7 +46,7 @@ $$ x = \frac{1 + t}{2} \, y + \frac{1 - t}{2} \, D_i y , $$
 since entry $i$ of the right side is $\frac{1 + t}{2} y_i - \frac{1 - t}{2} y_i = t y_i$ and the other entries are those of $y$. The triangle inequality gives $\Phi(x) \le \frac{1 + t}{2} \Phi(y) + \frac{1 - t}{2} \Phi(D_i y) = \Phi(y)$. In general, go from $y$ to $x$ in $\nu$ such steps, one entry at a time, and $\Phi$ does not increase at any step.
 :::
 
-The box in @fig:eym-gauge shows the proposition: all points with $\lvert x_i \rvert \le \lvert y_i \rvert$ lie in the ball through $y$. The proof uses the norm property and the change of signs only. The second fact is a form of Weyl's inequality.
+The box in @fig:eym-gauge shows the proposition: all points with $\lvert x_i \rvert \le \lvert y_i \rvert$ lie in the 2-norm ball that has $y$ on its boundary. The proof uses the norm property and the change of signs only. The second fact is a form of Weyl's inequality.
 
 ## The milestone
 
@@ -109,7 +109,7 @@ The proof gives the Frobenius case of @thm:eym-mirsky-approximation once more, b
 
 ## A check on the digits
 
-@fig:eym-tail tests @thm:eym-mirsky-approximation on the centred digits $A = X_c$, a $1797 \times 64$ matrix with $\lVert A \rVert_F = 1469.37$ and $\sigma_1 = 567.01$. For each $k$ the program forms $A - A_k$, computes its norms from the matrix, and compares them with the tails of the singular values. They agree to about $10^{-9}$ relative to $\lVert A \rVert_F$.
+@fig:eym-tail tests @thm:eym-mirsky-approximation on the centred digits $A = X_c$, a $1797 \times 64$ matrix with $\lVert A \rVert_F = 1469.37$ and $\sigma_1 = 567.01$. For each $k$ the program forms $A - A_k$, computes its norms from the matrix, and compares them with the tails of the singular values. They agree to within $10^{-9}$ relative to $\lVert A \rVert_F$.
 
 ::: figure fig:eym-tail {fig=c5-eym-tail width=0.9}
 The errors of the truncated SVD $A_k$ of the centred digits $A = X_c$ for $k = 0, \dots, 40$. The dots are $\lVert A - A_k \rVert_F$ (upper) and $\lVert A - A_k \rVert_2$ (lower), computed from the matrix $A - A_k$. The curves are the tails $(\sum_{j > k} \sigma_j^2)^{1/2}$ and $\sigma_{k+1}$. The Frobenius error is 1355.57, 991.19, 751.79 and 477.71 at $k = 1, 5, 10$ and 20, and the 2-norm error is 542.25, 325.82, 226.32 and 138.58.

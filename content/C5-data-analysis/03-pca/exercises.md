@@ -14,8 +14,8 @@ Let $A = \begin{pmatrix} 3 & 1 \\ 1 & 3 \end{pmatrix}$. Find its SVD, the best a
 Three points on a line sit at 0, 1 and 3. Write the matrix $D$ of their squared distances, and compute its double centring $B$ by @eq:eym-double-centre. Show that $B$ has rank 1, and find the points that classical scaling gives in dimension 1.
 :::
 
-::: exercise exr:eym-ky-fan-small {level=1}
-Let $A = \operatorname{diag}(5, 3, 2, 1)$. Find the least error of an approximation of rank 1 in the 2-norm, the Frobenius norm, the nuclear norm and the Ky Fan 2-norm, and name the matrix that attains all four.
+::: exercise exr:eym-ky-fan-small {level=1 compute=true}
+Let $A = X_c$ be the centred $150 \times 4$ matrix of the iris flowers. Find its singular values from the eigenvalues of @exr:eym-iris-share and $\sigma_j^2 = (n - 1) \lambda_j$. Then find the least error of an approximation of rank 1 in the 2-norm, the Frobenius norm, the nuclear norm and the Ky Fan 2-norm, and name the matrix that attains all four.
 :::
 
 ::: exercise exr:eym-gauge-monotone {level=2}
@@ -37,8 +37,8 @@ Prove @prop:eym-gram-trick from the thin SVD $X_c = U \Sigma V^{\mathsf T}$. For
 Let $A = \operatorname{diag}(2, 1)$ and $k = 1$. Show that every $B = \operatorname{diag}(b, 0)$ with $1 \le b \le 3$ is a best approximation of rank 1 in the 2-norm. Which of them is best in the Frobenius norm? Explain why this does not contradict @thm:eym-frobenius-unique.
 :::
 
-::: exercise exr:eym-standardize {level=2}
-Let $Z$ be the standardized data of $X$, with correlation matrix $R = Z^{\mathsf T} Z / (n - 1)$. Show that the eigenvalues of $R$ sum to $p$, so Kaiser's rule keeps the components with $\lambda_j > 1$. Check the sum for the penguins. Then explain why Kaiser's rule on the covariance matrix depends on the units: what happens to its count when one variable is measured in g in place of kg?
+::: exercise exr:eym-standardize {level=2 compute=true}
+Let $Z$ be the standardized data of $X$, with correlation matrix $R = Z^{\mathsf T} Z / (n - 1)$. Show that the eigenvalues of $R$ sum to $p$, so Kaiser's rule keeps the components with $\lambda_j > 1$. Check the sum for the penguins. Then compute the eigenvalues of the covariance matrix of the raw penguins, with the bill and flipper measures in mm and the body mass first in g and then in kg. In each case find the count of Kaiser's rule, the share of the first component and the variable with the largest loading on it. What does this say about principal components of the covariance matrix?
 :::
 
 ::: exercise exr:eym-schatten-direct {level=3}

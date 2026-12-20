@@ -44,7 +44,7 @@ The method is also called classical scaling or classical MDS. Its optimality is 
 ::: theorem thm:eym-mds-optimal (Classical scaling is optimal)
 In the setting of @def:eym-classical-mds, among all symmetric positive semidefinite $n \times n$ matrices $G$ of rank at most $k$, the matrix $G = Y_k Y_k^{\mathsf T}$ makes $\lVert B - G \rVert_F$ least, and
 $$ \min_G \lVert B - G \rVert_F^2 = \sum_{j > k} \lambda_j^2 . $$ {#eq:eym-mds-optimal}
-If $D$ holds the squared distances of the rows of a data matrix $X$, then $B = X_c X_c^{\mathsf T}$, and $Y_k = U_k \Sigma_k = X_c V_k$ are the principal scores, up to the signs of the columns.
+If $D$ holds the squared distances of the rows of a data matrix $X$, then $B = X_c X_c^{\mathsf T}$, and $Y_k$ gives the principal scores $U_k \Sigma_k = X_c V_k$. If $\sigma_1 > \dots > \sigma_k > \sigma_{k+1}$, the two agree up to the signs of the columns.
 :::
 
 ::: proof
@@ -52,7 +52,7 @@ Split $B = B_+ - B_-$ with $B_+ = \sum_{\lambda_j > 0} \lambda_j q_j q_j^{\maths
 $$ \lVert B - G \rVert_F^2 = \lVert B_+ - G \rVert_F^2 + \lVert B_- \rVert_F^2 + 2 \operatorname{tr}(G B_-) \ge \lVert B_+ - G \rVert_F^2 + \lVert B_- \rVert_F^2 , $$
 since $\operatorname{tr}(G B_-) = \operatorname{tr}(B_-^{1/2} G B_-^{1/2}) \ge 0$. The singular values of $B_+$ are its positive eigenvalues. By @thm:eym-mirsky-approximation in the Frobenius norm, $\lVert B_+ - G \rVert_F^2 \ge \sum_{j > k, \, \lambda_j > 0} \lambda_j^2$. Since $\lambda_k > 0$, all negative $\lambda_j$ have $j > k$, so the two bounds add up to $\sum_{j > k} \lambda_j^2$. For $G = Y_k Y_k^{\mathsf T} = Q_k \Lambda_k Q_k^{\mathsf T}$ we have $B - G = \sum_{j > k} \lambda_j q_j q_j^{\mathsf T}$, which attains the bound.
 
-If $D$ comes from the rows of $X$, the first part of the proof of @thm:eym-torgerson gives $B = (JX)(JX)^{\mathsf T} = X_c X_c^{\mathsf T} = U \Sigma^2 U^{\mathsf T}$. So $\lambda_j = \sigma_j^2$, $q_j = \pm u_j$, and $Y_k = U_k \Sigma_k$, which is $X_c V_k$ by @eq:eym-scores.
+If $D$ comes from the rows of $X$, the first part of the proof of @thm:eym-torgerson gives $B = (JX)(JX)^{\mathsf T} = X_c X_c^{\mathsf T} = U \Sigma^2 U^{\mathsf T}$. So $\lambda_j = \sigma_j^2$. If $\sigma_1 > \dots > \sigma_k > \sigma_{k+1}$, each eigenvalue $\lambda_j$ with $j \le k$ is simple, so $q_j = \pm u_j$. Then $Y_k = U_k \Sigma_k$ up to these signs, which is $X_c V_k$ by @eq:eym-scores.
 :::
 
 So principal components and classical scaling are one method seen from two sides. Principal components start from the $p \times p$ matrix $X_c^{\mathsf T} X_c$, and classical scaling from the $n \times n$ matrix $X_c X_c^{\mathsf T}$, as in @prop:eym-gram-trick. J. Gower made this link in 1966 and called the result principal coordinates [@gower1966].

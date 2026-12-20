@@ -33,11 +33,13 @@ assert [round(R[2, 3], 3), round(HH[2, 3], 3), round(R[0, 1], 3), round(HH[0, 1]
 # Probabilistic PCA with q = 2: the estimate of the noise variance from the eigenvalues of S_n = 341 S / 342.
 LN = LAM * 341 / 342
 assert round(LN[2:].mean(), 4) == 0.2362
+# No bird lies in the box under the tips of the flipper and mass arrows that holds their shared label.
+assert not ((G[:, 0] > -0.42) & (G[:, 0] < 0.9) & (G[:, 1] > -0.44) & (G[:, 1] < -0.05)).any()
 
 ALT = ("A scatter plot of 342 birds in three groups: Adelie filled dots on the left, Chinstrap hollow dots above "
        "the middle, Gentoo crosses on the right. Four arrows start at the origin. Flipper length and body mass point "
-       "right, along the first axis. Bill length points up and to the right. Bill depth points up and to the left. "
-       "The Gentoo birds lie in the direction of flipper and mass, away from bill depth.")
+       "right, along the first axis, and share one label. Bill length points up and to the right. Bill depth points "
+       "up and to the left. The Gentoo birds lie in the direction of flipper and mass, away from bill depth.")
 
 
 def cross(c, p, s, color):
@@ -58,10 +60,13 @@ def penguins_biplot(c):
             c.point(tuple(g), color="series2", hollow=True, r=1.1)
         else:
             cross(c, tuple(g), 0.035, "series3")
-    for h, name, pos in zip(H, ("bill length", "bill depth", "flipper", "body mass"),
-                            ("above right", "left", "below left", "above right")):
-        c.arrow((0, 0), tuple(h), color="ink", width=0.9)
+    for h, name, pos in zip(H[:2], ("bill length", "bill depth"), ("above right", "left")):
         c.text(tuple(h), name, pos=pos, size="footnotesize", halo=True)
+    for h in H:
+        c.arrow((0, 0), tuple(h), color="ink", width=0.9)
+    # The mass arrow nearly covers the flipper arrow, so the two share a label under their tips, clear of the birds.
+    c.text((0.88, -0.03), "flipper", pos="below left", size="footnotesize", halo=True)
+    c.text((0.88, -0.24), "and body mass", pos="below left", size="footnotesize", halo=True)
     c.text((-0.45, -1.85), "Adelie", color="series1", size="footnotesize", halo=True)
     c.text((-0.5, 2.7), "Chinstrap", color="series2", size="footnotesize", halo=True)
     c.text((1.95, -1.4), "Gentoo", color="series3", size="footnotesize", halo=True)

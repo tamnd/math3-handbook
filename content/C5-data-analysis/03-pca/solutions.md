@@ -7,7 +7,7 @@ title: Solutions
 ::: answer chk:eym-opening
 1. The centred columns of these three pixels are 0, so the column $l$ of $S$ is 0 for each of them. Then $S e_l = 0$, and the three unit vectors $e_l$ of these pixels are eigenvectors with the eigenvalue 0.
 2. The centred data are multiplied by 2, so $S$ is multiplied by 4. The eigenvalues are multiplied by 4, and the eigenvectors stay the same. So the principal directions and the shares of variance do not change.
-3. No. By @thm:best-subspace the first two principal directions hold the most variance of all planes, and in the form @eq:eym-trace-max the largest value of $\operatorname{tr}(Q^{\mathsf T} S Q)$ is $\lambda_1 + \lambda_2$.
+3. No. By @thm:best-subspace the first two principal directions hold the most variance of all planes, and in the form @eq:eym-trace-max the largest value of $\operatorname{tr}(W^{\mathsf T} S W)$ is $\lambda_1 + \lambda_2$.
 :::
 
 ::: answer chk:eym-svd
@@ -19,7 +19,7 @@ title: Solutions
 ::: answer chk:eym-choose
 1. The sum of the eigenvalues is the trace. Each diagonal entry of a correlation matrix is the correlation of a variable with itself, which is 1. So the trace is $p$.
 2. The mean of the eigenvalues is $4.5729 / 4 = 1.1432$. Only $\lambda_1 = 4.2282$ is above it, so Kaiser's rule keeps one component.
-3. The largest eigenvalue of a sample covariance is the largest sample variance over all unit directions. So it is at least the sample variance of each column. Each of these has the true variance as its mean, so the mean of the largest eigenvalue is larger.
+3. The largest eigenvalue of a sample covariance is the largest sample variance over all unit directions. So it is at least the sample variance of each column. Each of these has the true variance as its mean, so the mean of the largest eigenvalue is at least as large, and in practice larger.
 :::
 
 ::: answer chk:eym-milestone
@@ -67,7 +67,7 @@ So $B$ has rank 1. Its eigenvalue is $\lVert y \rVert^2 = \frac{42}{9} = \frac{1
 :::
 
 ::: solution exr:eym-ky-fan-small
-The singular values are 5, 3, 2 and 1. By @thm:eym-mirsky-approximation and its corollaries the least errors are $\sigma_2 = 3$ in the 2-norm, $\sqrt{9 + 4 + 1} = \sqrt{14}$ in the Frobenius norm, $3 + 2 + 1 = 6$ in the nuclear norm and $\sigma_2 + \sigma_3 = 5$ in the Ky Fan 2-norm. The matrix $A_1 = \operatorname{diag}(5, 0, 0, 0)$ attains all four.
+With $n - 1 = 149$, the singular values are $\sqrt{149 \cdot 4.2282} = 25.10$, $6.01$, $3.41$ and $1.88$. By @thm:eym-mirsky-approximation and its corollaries the least errors are $\sigma_2 = 6.01$ in the 2-norm and $(\sigma_2^2 + \sigma_3^2 + \sigma_4^2)^{1/2} = 7.17$ in the Frobenius norm. They are $\sigma_2 + \sigma_3 + \sigma_4 = 11.31$ in the nuclear norm and $\sigma_2 + \sigma_3 = 9.43$ in the Ky Fan 2-norm. The matrix $A_1 = \sigma_1 u_1 v_1^{\mathsf T} = X_c v_1 v_1^{\mathsf T}$, the reconstruction of the centred flowers from the first component, attains all four. The test `TestIrisEigenvalues` checks these values.
 :::
 
 ::: solution exr:eym-gauge-monotone
@@ -100,7 +100,9 @@ $A - B = \operatorname{diag}(2 - b, 1)$ has the 2-norm $\max(\lvert 2 - b \rvert
 ::: solution exr:eym-standardize
 Each column of $Z$ has the variance 1, so each diagonal entry of $R$ is 1, and the eigenvalues of $R$ sum to $\operatorname{tr} R = p$. Their mean is 1, and Kaiser's rule keeps the components above the mean. For the penguins, $2.754 + 0.773 + 0.365 + 0.108 = 4.000 = p$.
 
-On the covariance matrix the threshold is the mean $\operatorname{tr}(S) / p$. If the body mass is measured in g in place of kg, its variance is multiplied by $10^6$. It then makes up almost all of the trace. The largest eigenvalue is close to this variance, and its direction is close to the mass axis. The mean is about this variance divided by $p$, so the other eigenvalues, which do not grow, fall below it. Kaiser's rule then keeps one component, the mass, whatever the structure of the other variables.
+On the covariance matrix the threshold is the mean $\operatorname{tr}(S) / p$. With the mass in g the eigenvalues are about $6.43 \cdot 10^5$, 51.54, 16.04 and 2.34, with the mean 160840.63. Kaiser's rule keeps one component. It holds 99.99 percent of the variance, and its loading is almost the mass axis. With the mass in kg the eigenvalues are 213.44, 16.12, 2.37 and 0.15, with the mean 58.02. Kaiser's rule again keeps one component, with 91.97 percent of the variance, but now the flipper length has the largest loading.
+
+So the count is the same, but the component measures a different variable. A change of units multiplies a variance by a constant and can decide which variable dominates. This is why variables in different units are standardized first. The test `TestPenguinUnits` checks these counts, shares and loadings.
 :::
 
 ::: solution exr:eym-schatten-direct
@@ -157,7 +159,7 @@ So the maximum takes the $q$ largest eigenvalues, with $l_i^2 = \lambda_i - \hat
 
 ::: solution exr:eym-digits-tails
 1. The counts are 13, 21 and 29 components, with 80.29 percent of the variance at $k = 13$.
-2. For each $k$ the three norms of $X_c - A_k$ agree with $\sigma_{k+1}$, $(\sum_{j > k} \sigma_j^2)^{1/2}$ and $\sum_{j > k} \sigma_j$ to about $10^{-9}$ relative to $\lVert X_c \rVert_F$. The test `TestEckartYoungTails` checks this for seven values of $k$.
+2. For each $k$ the three norms of $X_c - A_k$ agree with $\sigma_{k+1}$, $(\sum_{j > k} \sigma_j^2)^{1/2}$ and $\sum_{j > k} \sigma_j$ to within $10^{-9}$ relative to $\lVert X_c \rVert_F$. The test `TestEckartYoungTails` checks this for seven values of $k$.
 3. With $\sigma_1 = 567.01$, $\lVert X_c \rVert_F = 1469.37$ and $\lVert X_c \rVert_* = 8175.50$, the relative errors at $k = 13$ are $195.70 / 567.01 = 0.3451$ in the 2-norm, $652.35 / 1469.37 = 0.4440$ in the Frobenius norm and $3696.86 / 8175.50 = 0.4522$ in the nuclear norm. The error in the Ky Fan 2-norm is $\sigma_{14} + \sigma_{15} = 373.68$, by @cor:eym-ky-fan.
 :::
 

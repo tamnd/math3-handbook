@@ -1,9 +1,9 @@
-"""C5, Chapter 3, fig:eym-opening. The 1797 digits on their first two principal scores, one colour and mark for
-each digit (squares for 0 to 4, triangles for 5 to 9), with the digit written at the mean of its scores. The program
-checks the label counts, the shares 14.89 and 13.62 percent of the first two components and their sum 28.51 percent,
-and the means of the scores of the zeros, (2.0, -21.1), and of the fours, (22.3, 0.6). It also checks the shares
-61.77, 89.26 and 90.48 percent of the digits that lie nearest to the mean of their own class on the first 2, 13 and
-64 scores."""
+"""C5, Chapter 3, fig:eym-opening. The 1797 digits on their first two principal scores, one colour and mark for each
+digit (squares for 0 to 4, triangles for 5 to 9), with the digit written in large black type at the mean of its
+scores. The program checks the label counts, the shares 14.89 and 13.62 percent of the first two components and
+their sum 28.51 percent, and the means of the scores of the zeros, (2.0, -21.1), and of the fours, (22.3, 0.6). It
+also checks the shares 61.77, 89.26 and 90.48 percent of the digits that lie nearest to the mean of their own class
+on the first 2, 13 and 64 scores."""
 
 import numpy as np
 
@@ -30,10 +30,10 @@ assert [round(100 * nearest_mean(k), 2) for k in (2, 13, 64)] == [61.77, 89.26, 
 assert Z[:, 0].min() > -32 and Z[:, 0].max() < 32 and Z[:, 1].min() > -31 and Z[:, 1].max() < 28
 
 ALT = ("A scatter plot of 1797 small squares and triangles in five colours, the first score across from -30 to 30 "
-       "and the second score up from -30 to 28. Each digit forms a cloud marked by its numeral. The zeros sit at "
-       "the bottom, the sixes at the lower right, the fours at the right, the ones and sevens at the top, the twos "
-       "and threes at the left and the nines at the lower left. The fives and eights lie in the middle and overlap "
-       "other digits.")
+       "and the second score up from -30 to 28. Each digit forms a cloud marked by its numeral in large black type. "
+       "The zeros sit at the bottom, the sixes at the lower right and the fours at the right. The ones and sevens "
+       "sit at the top, the twos and threes at the left and the nines at the lower left. The fives and eights lie in "
+       "the middle and overlap other digits.")
 
 
 @figure("c5-eym-opening", size=(WIDE, 3.2), alt=ALT)
@@ -49,4 +49,4 @@ def opening(c):
             pts = [(x - 1.3 * h, y - h), (x + 1.3 * h, y - h), (x, y + 1.4 * h)]
         c.polygon(pts, fill=colours[d % 5], color=None)
     for d, p in enumerate(MEANS):
-        c.label(p, rf"\mathbf{{{d}}}", pos="center", color=colours[d % 5], halo=True)
+        c.label(p, rf"\mathbf{{{d}}}", pos="center", color="ink", size="Large", halo=True)

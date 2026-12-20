@@ -4,7 +4,7 @@ title: Stability of principal components
 
 The 342 penguins are a sample of a larger population, and so are the 1797 digits. Another sample would give other loadings. This section asks how far the sample directions can lie from the directions of the population.
 
-Let the rows $x_1, \dots, x_n$ be independent draws from a law on $\mathbb{R}^p$ with mean $\mu$ and covariance matrix $\Sigma$. In this section $\Sigma$ is the covariance matrix of the law of the rows, as in P2, and not a matrix of singular values. The sample covariance $S$ estimates $\Sigma$, and $S \to \Sigma$ as $n \to \infty$ by the law of large numbers. So we treat $S$ as a perturbation of $\Sigma$:
+Let the rows $x_1, \dots, x_n$ be independent draws from a law on $\mathbb{R}^p$ with mean $\mu$ and covariance matrix $\Sigma$. In this section $\Sigma$ is the covariance matrix of the law of the rows, as in P2, and not a matrix of singular values. We assume that the law has finite fourth moments. The sample covariance $S$ estimates $\Sigma$, and $S \to \Sigma$ as $n \to \infty$ by the law of large numbers. So we treat $S$ as a perturbation of $\Sigma$:
 $$ S = \Sigma + E , \qquad E = S - \Sigma . $$
 Let $\lambda_j(\Sigma)$ and $\lambda_j(S)$ be the eigenvalues in decreasing order. Let $\Gamma_k$ hold the first $k$ orthonormal eigenvectors of $\Sigma$, the true principal directions, and $V_k$ the first $k$ loadings of the sample.
 
@@ -28,7 +28,7 @@ We apply the theorem of Davis and Kahan in the form of C3 (@thm:ept-davis-kahan)
 The second claim uses Weyl's theorem, and @exr:eym-direction-stability asks for it.
 :::
 
-The bound @eq:eym-stability has the sample eigenvalue $\lambda_k(S)$ in its gap $\delta$. The second form has the true gap $g$. Under moment conditions of P2 the entries of $S - \Sigma$ are of order $1 / \sqrt n$. Then the angle is of order $1 / (g \sqrt n)$: it falls slowly with the size of the sample and fast with the gap. For a cluster of close eigenvalues the single directions are unstable, but the subspace of the whole cluster is stable when the cluster is separated from the rest.
+The bound @eq:eym-stability has the sample eigenvalue $\lambda_k(S)$ in its gap $\delta$. The second form has the true gap $g$. With these fourth moments, the central limit theorem of P2 makes the entries of $S - \Sigma$ of order $1 / \sqrt n$. Then the angle is of order $1 / (g \sqrt n)$: it falls slowly with the size of the sample and fast with the gap. For a cluster of close eigenvalues the single directions are unstable, but the subspace of the whole cluster is stable when the cluster is separated from the rest.
 
 ## Simulated samples
 

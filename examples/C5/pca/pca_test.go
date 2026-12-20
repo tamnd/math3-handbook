@@ -29,6 +29,60 @@ func TestIrisEigenvalues(t *testing.T) {
 	if got := 100 * c.Var[0] / (c.Var[0] + c.Var[1] + c.Var[2] + c.Var[3]); math.Abs(got-92.46) > 0.005 {
 		t.Errorf("share of the first component %.3f, want 92.46", got)
 	}
+	// exr:eym-ky-fan-small: the errors of rank 1 of the centred iris data.
+	two, fro, nuc := Tails(c.Sigma, 1)
+	got := []float64{c.Sigma[0], two, fro, nuc, c.Sigma[1] + c.Sigma[2]}
+	for j, w := range []float64{25.10, 6.01, 7.17, 11.31, 9.43} {
+		if math.Abs(got[j]-w) > 0.005 {
+			t.Errorf("iris value %d is %.4f, want %.2f", j, got[j], w)
+		}
+	}
+}
+
+// TestPenguinUnits checks exr:eym-standardize: Kaiser's rule on the covariance of the raw penguins, with the body
+// mass in g and in kg. Both keep one component, but it is the mass in g and mostly the flipper length in kg.
+func TestPenguinUnits(t *testing.T) {
+	X, _, err := Penguins(data)
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, tc := range []struct {
+		scale, share, mean float64
+		big                int
+	}{{1, 99.99, 160840.63, 3}, {1e-3, 91.97, 58.02, 2}} {
+		Y := mat.New(X.Rows, X.Cols)
+		for i := 0; i < X.Rows; i++ {
+			for j := 0; j < X.Cols; j++ {
+				Y.Set(i, j, X.At(i, j))
+			}
+			Y.Set(i, 3, tc.scale*X.At(i, 3))
+		}
+		c, err := PCA(Y)
+		if err != nil {
+			t.Fatal(err)
+		}
+		sum := 0.0
+		for _, l := range c.Var {
+			sum += l
+		}
+		mean := sum / float64(len(c.Var))
+		keep := 0
+		for _, l := range c.Var {
+			if l > mean {
+				keep++
+			}
+		}
+		big := 0
+		for i := 1; i < 4; i++ {
+			if math.Abs(c.V.At(i, 0)) > math.Abs(c.V.At(big, 0)) {
+				big = i
+			}
+		}
+		share := 100 * c.Var[0] / sum
+		if keep != 1 || big != tc.big || math.Abs(share-tc.share) > 0.005 || math.Abs(mean-tc.mean) > 0.005 {
+			t.Errorf("scale %g: keeps %d, largest loading %d, share %.3f, mean %.3f", tc.scale, keep, big, share, mean)
+		}
+	}
 }
 
 func TestPenguinShares(t *testing.T) {

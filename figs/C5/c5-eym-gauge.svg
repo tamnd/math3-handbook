@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.07pt" height="183.04pt" viewBox="0 0 183.07 183.04">
 <!-- figure c5-eym-gauge from figs/C5/c5-eym-gauge.py, function gauge; fig:eym-gauge -->
-<metadata id="m3-figure">{"name": "c5-eym-gauge", "source": "figs/C5/c5-eym-gauge.py", "function": "gauge", "labels": ["fig:eym-gauge"], "sha256": "22befc0634eb1f208e215fa763e263edd71319ce85269ebb7944006f34bed642", "alt": "Three closed curves around the origin of the plane. The square with corners at plus and minus 1 is the ball of the max norm. The circle of radius 1 inside it is the ball of the 2-norm. The diamond with corners on the axes at distance 1 is the ball of the 1-norm. A shaded box from minus y to y, with y = (0.8, 0.45) inside the circle, lies inside the circle."}</metadata>
+<metadata id="m3-figure">{"name": "c5-eym-gauge", "source": "figs/C5/c5-eym-gauge.py", "function": "gauge", "labels": ["fig:eym-gauge"], "sha256": "fa201e6af4740bda72d81848b4a18f94ff9779be08a5dd311a2225c22874b4bc", "alt": "Three closed curves around the origin of the plane. The square with corners at plus and minus 1 is the ball of the max norm. The circle of radius 1 inside it is the ball of the 2-norm. The diamond with corners on the axes at distance 1 is the ball of the 1-norm. A shaded box from minus y to y, with y = (0.8, 0.6) on the circle, lies inside the circle and touches it at its four corners."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -40,7 +40,7 @@
 </g>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 86.99 -178.55 L 86.99 -2.58 " transform="matrix(0.995, 0, 0, -0.995, -2.041, 2.233)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0, -0.995, -0.995, 0, 84.501, 6.346)"/>
-<path fill="#eddcee" d="M 31.86 127.24 L 137.12 127.24 L 137.12 68.02 L 31.86 68.02 Z M 31.86 127.24 "/>
+<path fill="#eddcee" d="M 31.86 137.11 L 137.12 137.11 L 137.12 58.15 L 31.86 58.15 Z M 31.86 137.11 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 20.86 -97.37 L 20.86 -94.4 " transform="matrix(0.995, 0, 0, -0.995, -2.041, 2.233)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 153.13 -97.37 L 153.13 -94.4 " transform="matrix(0.995, 0, 0, -0.995, -2.041, 2.233)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 85.49 -162.03 L 88.47 -162.03 " transform="matrix(0.995, 0, 0, -0.995, -2.041, 2.233)"/>
@@ -48,7 +48,7 @@
 <path fill="none" stroke-width="0.897" stroke="#0d9488" stroke-miterlimit="10" d="M 153.13 -29.76 L 20.86 -29.76 L 20.86 -162.03 L 153.13 -162.03 Z M 153.13 -29.76 " transform="matrix(0.995, 0, 0, -0.995, -2.041, 2.233)"/>
 <path fill="none" stroke-width="0.897" stroke="#b45309" stroke-miterlimit="10" d="M 153.13 -95.9 C 153.13 -59.37 123.52 -29.76 86.99 -29.76 C 50.47 -29.76 20.86 -59.37 20.86 -95.9 C 20.86 -132.42 50.47 -162.03 86.99 -162.03 C 123.52 -162.03 153.13 -132.42 153.13 -95.9 Z M 153.13 -95.9 " transform="matrix(0.995, 0, 0, -0.995, -2.041, 2.233)"/>
 <path fill="none" stroke-width="0.897" stroke="#1d4ed8" stroke-miterlimit="10" d="M 153.13 -95.9 L 86.99 -29.76 L 20.86 -95.9 L 86.99 -162.03 Z M 153.13 -95.9 " transform="matrix(0.995, 0, 0, -0.995, -2.041, 2.233)"/>
-<path fill="#1f2328" d="M 138.8 68.02 C 138.8 67.09 138.05 66.34 137.12 66.34 C 136.19 66.34 135.44 67.09 135.44 68.02 C 135.44 68.95 136.19 69.71 137.12 69.71 C 138.05 69.71 138.8 68.95 138.8 68.02 Z M 138.8 68.02 "/>
+<path fill="#1f2328" d="M 138.8 58.15 C 138.8 57.22 138.05 56.46 137.12 56.46 C 136.19 56.46 135.44 57.22 135.44 58.15 C 135.44 59.08 136.19 59.84 137.12 59.84 C 138.05 59.84 138.8 59.08 138.8 58.15 Z M 138.8 58.15 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="169.44" y="104.612"/>
 </g>
@@ -76,7 +76,7 @@
 <use xlink:href="#glyph-2-1" x="76.536" y="34.244"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="141.118" y="61.936"/>
+<use xlink:href="#glyph-0-1" x="141.118" y="52.067"/>
 </g>
 <g fill="#0d9488">
 <use xlink:href="#glyph-2-2" x="152.2" y="26.94"/>
@@ -85,10 +85,10 @@
 <use xlink:href="#glyph-1-2" x="157.298" y="28.605"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-2" x="136.409" y="44.045"/>
+<use xlink:href="#glyph-2-2" x="24.235" y="44.045"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-1" x="141.507" y="45.71"/>
+<use xlink:href="#glyph-1-1" x="29.333" y="45.71"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-2-2" x="100.201" y="45.411"/>
