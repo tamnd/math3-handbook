@@ -2816,6 +2816,9 @@ symbols:
     meaning: the von Mangoldt function, log p when n is a power of a prime p and 0 otherwise
     concept: von-mangoldt-function
     volume: T1
+    local:
+      - meaning: the number of the symbols Lambda in a term of System F
+        scope: F7/06-girard-normalization
   # T1 Elementary Number Theory, Chapter 6
   - latex: 'r_2(.)'
     meaning: the number of pairs of integers (x, y) with x^2 + y^2 = n
@@ -4471,6 +4474,25 @@ symbols:
   - latex: '[\![.]\!].'
     meaning: the relation that a type gives in an environment of relations
     concept: parametricity
+    volume: F7
+    local:
+      - meaning: the candidate that a type gives under a valuation of its type variables by candidates
+        scope: F7/06-girard-normalization
+  # F7 Type Theory, Chapter 6
+  - latex: '\mathrm{SN}'
+    meaning: the set of the strongly normalizing terms
+    concept: strongly-normalizing
+    volume: F7
+  - latex: '\mathcal{C}'
+    meaning: the set of all reducibility candidates
+    concept: reducibility-candidate
+    volume: F7
+  - latex: '\mathrm{N}_0'
+    meaning: the least reducibility candidate, the strongly normalizing terms with no reduction that ends in an abstraction
+    concept: reducibility-candidate
+    volume: F7
+  - latex: '\mathsf{PA}_2'
+    meaning: second-order arithmetic, with induction and comprehension for all formulas
     volume: F7
   - latex: '{}_RM'
     meaning: a left R-module M

@@ -8,7 +8,7 @@ The λ-calculus of 1932 was meant as a logic [@church1932], and Kleene and Rosse
 
 Robinson found the unification algorithm of @sec:stlc-inference in 1965, for proofs by resolution in first-order logic [@robinson1965]. Hindley applied it to the types of combinatory logic and proved that every typable term has a principal type [@hindley1969]. Milner found the same algorithm for the language ML and added $\operatorname{let}$ [@milner1978], and Damas and Milner proved in 1982 that the algorithm W finds principal types [@damasmilner1982].
 
-The proof of weak normalization in @sec:stlc-weak is in a note of Turing that he did not publish, and Gandy published it in 1980 [@gandy1980turing]. Tait introduced the reducible terms of @sec:stlc-tait in 1967, for Gödel's System T [@tait1967]. Girard extended the method to System F in his thesis of 1972, with reducibility candidates, and his lectures with Lafont and Taylor give the form with CR1 to CR3 used here [@girard1989]. Schwichtenberg found the functions definable at the type $N$ in 1975 [@schwichtenberg1975].
+The proof of weak normalization in @sec:stlc-weak is in a note of Turing that he did not publish, and Gandy published it in 1980 [@gandy1980turing]. Tait introduced the reducible terms of @sec:stlc-tait in 1967, for Gödel's System T [@tait1967]. Girard extended the method to System F in 1971, with reducibility candidates [@girard1971], and in his thesis of 1972. His lectures with Lafont and Taylor give the form with CR1 to CR3 used here [@girard1989]. Schwichtenberg found the functions definable at the type $N$ in 1975 [@schwichtenberg1975].
 
 ## Where it goes
 

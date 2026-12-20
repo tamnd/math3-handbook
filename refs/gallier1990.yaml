@@ -1,0 +1,14 @@
+key: gallier1990
+type: inproceedings
+authors: [Jean H. Gallier]
+last_names: [Gallier]
+title: "On Girard's \"candidats de reductibilité\""
+booktitle: Logic and Computer Science
+editors: [Piergiorgio Odifreddi]
+series: APIC Series 31
+publisher: Academic Press
+year: 1990
+pages: 123-203
+isbn: 0-12-524220-4
+open: false
+note: A survey of the reducibility candidates and their variants, with proofs of strong normalization and of the Church-Rosser property for typed λ-calculi, System F among them.

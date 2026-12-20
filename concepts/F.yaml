@@ -4654,6 +4654,28 @@
     en: [free theorems]
   home: F7/05-system-f/06-sysf-parametricity
   prerequisites: [parametricity]
+- id: neutral-term
+  term:
+    en: neutral term
+    vi: số hạng trung tính
+  forms:
+    en: [neutral terms]
+  home: F7/06-girard-normalization/02-girsn-candidates
+  prerequisites: [tait-reducibility]
+- id: reducibility-candidate
+  term:
+    en: reducibility candidate
+    vi: ứng viên khả quy
+  forms:
+    en: [reducibility candidates]
+  home: F7/06-girard-normalization/02-girsn-candidates
+  prerequisites: [neutral-term, strongly-normalizing, tait-reducibility]
+- id: girard-normalization-theorem
+  term:
+    en: Girard's normalization theorem
+    vi: định lý chuẩn hóa của Girard
+  home: F7/06-girard-normalization/04-girsn-girard
+  prerequisites: [reducibility-candidate, system-f]
 - id: many-one-reduction
   term:
     en: many-one reduction

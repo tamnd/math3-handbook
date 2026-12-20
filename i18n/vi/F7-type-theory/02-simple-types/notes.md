@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F7-type-theory/02-simple-types/notes.md
-source_hash: "7c34fd0c"
+source_hash: "03b69c9b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Phép tính λ năm 1932 được dự định làm một logic [@church1932], v
 
 Robinson tìm ra thuật toán hợp nhất của @sec:stlc-inference năm 1965, cho các chứng minh bằng phép phân giải trong logic bậc nhất [@robinson1965]. Hindley áp dụng nó cho các kiểu của logic tổ hợp và chứng minh rằng mọi hạng thức định kiểu được đều có một kiểu chính [@hindley1969]. Milner tìm ra cùng thuật toán đó cho ngôn ngữ ML và thêm $\operatorname{let}$ [@milner1978], và Damas và Milner chứng minh năm 1982 rằng thuật toán W tìm ra các kiểu chính [@damasmilner1982].
 
-Chứng minh tính chuẩn hóa yếu trong @sec:stlc-weak nằm trong một ghi chép của Turing mà ông không công bố, và Gandy công bố nó năm 1980 [@gandy1980turing]. Tait đưa ra các hạng thức khả quy của @sec:stlc-tait năm 1967, cho System T của Gödel [@tait1967]. Girard mở rộng phương pháp này cho Hệ F trong luận án năm 1972 của ông, với các ứng viên khả quy, và các bài giảng của ông cùng Lafont và Taylor cho dạng với CR1 tới CR3 được dùng ở đây [@girard1989]. Schwichtenberg tìm ra các hàm định nghĩa được tại kiểu $N$ năm 1975 [@schwichtenberg1975].
+Chứng minh tính chuẩn hóa yếu trong @sec:stlc-weak nằm trong một ghi chép của Turing mà ông không công bố, và Gandy công bố nó năm 1980 [@gandy1980turing]. Tait đưa ra các hạng thức khả quy của @sec:stlc-tait năm 1967, cho System T của Gödel [@tait1967]. Girard mở rộng phương pháp này cho Hệ F năm 1971, với các ứng viên khả quy [@girard1971], và trong luận án năm 1972 của ông. Các bài giảng của ông cùng Lafont và Taylor cho dạng với CR1 tới CR3 được dùng ở đây [@girard1989]. Schwichtenberg tìm ra các hàm định nghĩa được tại kiểu $N$ năm 1975 [@schwichtenberg1975].
 
 ## Đi tiếp từ đây
 

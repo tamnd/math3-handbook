@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F7-type-theory/01-untyped-lambda/summary.md
-source_hash: "578b1673"
+source_hash: "3edaed8e"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,7 @@ reviewed_by: ""
 | $M \to_\eta N$ | một bước rút gọn η | @sec:ulc-beta-eta |
 | $M \twoheadrightarrow_\eta N$ | phép rút gọn η trong không hoặc nhiều bước | @sec:ulc-beta-eta |
 | $M \twoheadrightarrow_{\beta\eta} N$ | phép rút gọn βη trong không hoặc nhiều bước | @sec:ulc-beta-eta |
+| $\mathrm{SN}$ | tập các hạng thức chuẩn hóa mạnh | @sec:ulc-beta-eta |
 | $\nu(M)$ | độ dài của phép rút gọn dài nhất của một hạng thức chuẩn hóa mạnh | @sec:ulc-beta-eta |
 | $M \Rightarrow N$ | phép rút gọn song song, co một tập redex bất kỳ cùng một lúc | @sec:ulc-confluence |
 | $M^*$ | khai triển đầy đủ của $M$, với mọi redex của $M$ được co | @sec:ulc-confluence |

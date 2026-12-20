@@ -24,6 +24,7 @@ title: Summary
 | $M \to_\eta N$ | one step of η-reduction | @sec:ulc-beta-eta |
 | $M \twoheadrightarrow_\eta N$ | η-reduction in zero or more steps | @sec:ulc-beta-eta |
 | $M \twoheadrightarrow_{\beta\eta} N$ | βη-reduction in zero or more steps | @sec:ulc-beta-eta |
+| $\mathrm{SN}$ | the set of the strongly normalizing terms | @sec:ulc-beta-eta |
 | $\nu(M)$ | the length of the longest reduction of a strongly normalizing term | @sec:ulc-beta-eta |
 | $M \Rightarrow N$ | parallel reduction, any set of redexes contracted at once | @sec:ulc-confluence |
 | $M^*$ | the complete development of $M$, with every redex of $M$ contracted | @sec:ulc-confluence |

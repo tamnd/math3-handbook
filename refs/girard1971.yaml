@@ -1,0 +1,13 @@
+key: girard1971
+type: inproceedings
+authors: [Jean-Yves Girard]
+last_names: [Girard]
+title: Une extension de l'interprétation de Gödel à l'analyse, et son application à l'élimination des coupures dans l'analyse et la théorie des types
+booktitle: Proceedings of the Second Scandinavian Logic Symposium
+series: Studies in Logic and the Foundations of Mathematics 63
+publisher: North-Holland
+year: 1971
+pages: 63-92
+doi: 10.1016/S0049-237X(08)70843-7
+open: false
+note: In French. Introduces System F and proves its normalization with the reducibility candidates, which quantify over sets of terms.
