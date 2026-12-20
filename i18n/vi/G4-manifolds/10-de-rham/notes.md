@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/G4-manifolds/10-de-rham/notes.md
-source_hash: "d7007713"
+source_hash: "c06b6132"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Năm 1952, Weil đưa ra chứng minh định lý de Rham bằng một phủ t�
 
 ## Đi tiếp từ đây
 
-Chương 11 nghiên cứu các phân thớ. Lớp Euler và lớp Thom của chúng là các lớp de Rham, và lập luận Mayer-Vietoris của @sec:drc-mayer-vietoris mở rộng được cho chúng. Chương 12 tính các nhóm de Rham của một nhóm Lie compact liên thông từ các dạng bất biến của nó, việc này quy về đại số tuyến tính trên đại số Lie, như Cartan đã làm. G5, về hình học Riemann, chứng minh định lý Hodge: mỗi lớp của một đa tạp Riemann compact được định hướng có đúng một dạng điều hòa. G9 dùng các lớp de Rham của các dạng độ cong, tức là các lớp đặc trưng, và tổng quát hóa của @eq:drc-gauss-bonnet-class cho mọi số chiều chẵn.
+Chương 11 nghiên cứu các phân bố và các phân lá, nơi các dạng đóng xuất hiện trở lại: một trường mặt phẳng $\ker\theta$ là khả tích khi $\theta \wedge d\theta = 0$. Chương 12 tính các nhóm de Rham của một nhóm Lie compact liên thông từ các dạng bất biến của nó, việc này quy về đại số tuyến tính trên đại số Lie, như Cartan đã làm. G5, về hình học Riemann, chứng minh định lý Hodge: mỗi lớp của một đa tạp Riemann compact được định hướng có đúng một dạng điều hòa. G9 dùng các lớp de Rham của các dạng độ cong, tức là các lớp đặc trưng, và tổng quát hóa của @eq:drc-gauss-bonnet-class cho mọi số chiều chẵn.
 
 ## Sách khác
 
