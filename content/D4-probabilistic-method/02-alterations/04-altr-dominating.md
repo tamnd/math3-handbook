@@ -129,7 +129,7 @@ After step $i$, each later step dominates at least one new vertex, so the method
 So the greedy method meets the bound of @thm:altr-dominating up to one vertex, and the proof is close to the random one. In both proofs the term $n \ln(\delta + 1)/(\delta + 1)$ pays for a set that dominates all but $n/(\delta + 1)$ vertices, and the term $n/(\delta + 1)$ pays for the rest. @fig:altr-dominating-greedy compares the two methods on random graphs. In practice the greedy sets are smaller.
 
 ::: figure fig:altr-dominating-greedy {fig=d4-altr-dominating-greedy width=1}
-Dominating sets of graphs $G(400, q)$, as a part of $n$, against the minimum degree $\delta$. The curve is the bound of @thm:altr-dominating. The circles give the mean size of the random method over 20 runs, and the squares the size of the greedy method. The seeds are fixed in the program of the figure.
+Dominating sets of graphs $G(400, q)$, as a part of $n$, against the minimum degree $\delta$. The curve is the bound of @thm:altr-dominating. The hollow dots give the mean size of the random method over 20 runs, and the filled dots the size of the greedy method. The seeds are fixed in the program of the figure.
 :::
 
 ## The bound is sharp

@@ -4,7 +4,7 @@ title: The crossing lemma
 
 A graph is [[planar-graph|planar]] when it has a drawing in the plane in which no two edges cross. A graph with many edges is not planar, and it seems plain that it must have many crossings. The crossing lemma makes this exact, and its proof deletes vertices at random.
 
-A drawing of a graph $G$ puts each vertex at its own point of the plane, and each edge on a simple curve that joins its two ends and passes through no other vertex. We call a drawing good if two edges meet in finitely many points, two edges with a common end meet only at that end, and two edges with no common end meet at most once, where they cross. A crossing is a pair of edges that meet. Drawings with straight edges in which no three vertices lie on a line are good.
+A drawing of a graph $G$ puts each vertex at its own point of the plane, and each edge on a simple curve that joins its two ends and passes through no other vertex. We call a drawing good if it has three properties. Two edges meet in finitely many points. Two edges with a common end meet only at that end. Two edges with no common end meet at most once, where they cross. A crossing is a pair of edges that meet. Drawings with straight edges in which no three vertices lie on a line are good. @fig:altr-crossing shows two such drawings of $K_6$.
 
 ::: definition def:altr-crossing-number (Crossing number)
 The **crossing number** $\operatorname{cr}(G)$ of a graph $G$ is the least number of crossings in a good drawing of $G$.
@@ -68,7 +68,7 @@ The lemma is sharp up to a constant factor for all $m \ge 4n$. Take $n/k$ disjoi
 
 ::: algorithm alg:altr-crossings (Crossings of a straight-line drawing)
 1. let $x = 0$
-2. for each pair of edges $ab$ and $cd$ with no common end: if $c$ and $d$ are on different sides of the line $ab$, and $a$ and $b$ are on different sides of the line $cd$, increase $x$ by 1
+2. for each pair of edges $ab$ and $cd$ with no common end: increase $x$ by 1 if the line $ab$ separates $c$ from $d$ and the line $cd$ separates $a$ from $b$
 3. return $x$
 :::
 
