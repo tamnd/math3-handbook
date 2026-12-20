@@ -10,7 +10,7 @@ title: Summary
 - Church's theorem: the run of a machine is a first-order sentence that is valid exactly when the machine halts, so validity is undecidable (@prop:rice-tableau-sentence, @thm:rice-church, @fig:rice-tableau).
 - The mortality of $3 \times 3$ integer matrices and Hilbert's tenth problem are undecidable. Each single question has an answer, and what fails is a uniform method (@thm:rice-mortality, @fig:rice-mortality).
 
-| Symbol | Meaning | Where |
+| Symbol | Meaning | Section |
 | --- | --- | --- |
 | $A \le_m B$ | $A$ is many-one reducible to $B$ | @sec:rice-reductions |
 | $A \le_1 B$ | $A$ is one-one reducible to $B$ | @sec:rice-reductions |

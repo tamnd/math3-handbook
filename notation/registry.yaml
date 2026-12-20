@@ -5291,6 +5291,30 @@ symbols:
     local:
       - scope: C3/13-preconditioning
         meaning: 'the saddle point matrix'
+  # F5 Computability, Chapters 7 and 8
+  - latex: '\mathrm{Tot}'
+    meaning: the indices of total functions, the e with phi_e total
+    concept: index-set
+    volume: F5
+  - latex: '\mathrm{Eq}'
+    meaning: the pairs of indices of the same function
+    concept: index-set
+    volume: F5
+  - latex: 'E'
+    meaning: the indices of the empty function, the e with W_e empty
+    concept: index-set
+    volume: F5
+  - latex: '\mathrm{Fin}'
+    meaning: the indices with a finite domain, the e with W_e finite
+    volume: F5
+  - latex: '\mathrm{PCP}'
+    meaning: the instances of Post's correspondence problem that have a match
+    concept: post-correspondence-problem
+    volume: F5
+  - latex: 'D_{M, w}'
+    meaning: the correspondence instance built from a machine M and an input w, with a match if and only if M halts on w
+    concept: post-correspondence-problem
+    volume: F5
   # F5 Computability, Chapter 9
   - latex: '\Sigma_1'
     meaning: the formulas with a block of existential quantifiers in front of a bounded formula
