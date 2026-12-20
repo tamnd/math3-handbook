@@ -1331,3 +1331,36 @@ The vi text of the G5 front and back matter chose these words. Where G4 uses a w
 | lens space, connected sum | không gian thấu kính, tổng liên thông |
 | Lefschetz number, Hopf invariant | số Lefschetz, bất biến Hopf |
 | oriented (manifold) | đã định hướng (as in G4) |
+
+### 5.9 Functional analysis (N7)
+
+The vi text of the N7 front and back matter chose these words, with the N6 and A2 words where they exist. The N7 chapters will make many of these words concepts, and then the registry term rules.
+
+| English | Vietnamese |
+|---|---|
+| functional analysis | giải tích hàm |
+| normed space, Banach space, Hilbert space | không gian định chuẩn, không gian Banach, không gian Hilbert |
+| sup norm, operator norm, Euclidean norm | chuẩn sup, chuẩn toán tử, chuẩn Euclid |
+| bounded operator, linear functional | toán tử bị chặn, phiếm hàm tuyến tính |
+| dual space, double dual (bidual) | không gian đối ngẫu, không gian song đối ngẫu (as in A2) |
+| separable | khả li |
+| strictly convex, uniformly convex | lồi chặt, lồi đều |
+| weak topology, weak-star topology, weak-star compact | tôpô yếu, tôpô yếu-sao, compact yếu-sao |
+| uniform boundedness principle | nguyên lý bị chặn đều |
+| spectrum, spectral radius, resolvent | phổ, bán kính phổ, giải thức |
+| adjoint (operator), adjoint (of a matrix) | toán tử liên hợp, ma trận liên hợp |
+| Fredholm alternative | định lý luân phiên Fredholm |
+| kernel (of an integral operator) | nhân |
+| unit ball, unit sphere | hình cầu đơn vị, mặt cầu đơn vị |
+| equicontinuous, nowhere dense, metrizable | đồng liên tục, không đâu trù mật, khả mêtric |
+| Neumann series, Rayleigh quotient | chuỗi Neumann, thương Rayleigh |
+| min-max principle, Weyl's law | nguyên lý min-max, luật Weyl |
+| unitary (map, group) | unita |
+| tempered distributions, Fréchet space, Sobolev space | các phân bố tăng chậm, không gian Fréchet, không gian Sobolev |
+| Banach limit, ergodic theorem (mean, pointwise) | giới hạn Banach, định lý ergodic (trung bình, từng điểm) |
+| currents (geometric measure theory) | các dòng |
+| convex conjugate, subdifferential | liên hợp lồi, dưới vi phân |
+| Brownian bridge, Karhunen-Loève expansion | cầu Brown, khai triển Karhunen-Loève |
+| condensed, liquid (vector spaces) | cô đặc, lỏng |
+| the closure of this book (its prerequisite books) | bao đóng các kiến thức cần có của cuốn sách này (as in T4) |
+| Link sections | các mục “Liên kết” |
