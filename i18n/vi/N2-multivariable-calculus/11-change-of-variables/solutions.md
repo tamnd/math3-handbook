@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N2-multivariable-calculus/11-change-of-variables/solutions.md
-source_hash: "2f5eecd2"
+source_hash: "51d0d036"
 translator: agent
 reviewed_by: ""
 ---
@@ -125,6 +125,7 @@ $$ \int e^{\mathbf{t} \cdot \mathbf{x}} \varphi(\mathbf{x}) \, d\mathbf{x} = \fr
 
 ::: solution exr:cov-ball-monte-carlo
 Tệp `examples/N2/cubature/ball_test.go` tính bảng với $N = 10^6$ điểm trong mỗi số chiều, và cả số chiều 20. Các giá trị đúng lấy từ @eq:cov-ball-recursion:
+
 ```go file=examples/N2/cubature/ball_test.go region=ballvolume
 w := 1.0 // omega_0
 if n%2 == 1 {
