@@ -8,7 +8,7 @@ title: Lloyd's algorithm
 **Lloyd's algorithm** starts from centres $M = (m_1, \dots, m_k)$ and repeats two steps. The assignment step puts each point in the cluster of a nearest centre. A point keeps its old label when its old centre is among the nearest ones, and otherwise it takes the least index of a nearest centre. The update step moves each centre to the mean of its cluster, and the centre of an empty cluster stays where it is. The algorithm stops when an assignment step changes no label.
 :::
 
-The first assignment gives the Voronoi partition of the starting centres. The rule for ties matters for the proof below: a point changes its cluster only when another centre is strictly nearer. The centre of an empty cluster stays, so it can win points back at a later step. Some programs move it to a far point in place of this.
+The rule for ties matters for the proof below: a point changes its cluster only when another centre is strictly nearer. The centre of an empty cluster stays, so it can win points back at a later step.
 
 ::: algorithm alg:kmc-lloyd (Lloyd's algorithm)
 1. $\ell \leftarrow$ the labels of the Voronoi partition of the points for $M$ (@def:kmc-voronoi)
@@ -41,7 +41,7 @@ for t := 1; t <= iters; t++ {
 }
 ```
 
-@fig:kmc-lloyd runs the algorithm on 90 simulated points in three round groups, from a poor start with all three centres at the left. After the first update the centres lie far apart, and after the fourth one no label changes.
+@fig:kmc-lloyd runs the algorithm on 90 simulated points in three round groups, from a poor start with all three centres at the left.
 
 ::: figure fig:kmc-lloyd {fig=c5-kmc-lloyd width=0.95}
 Four steps of Lloyd's algorithm on 90 points, 30 around each of $(0, 0)$, $(4, 0)$ and $(2, 3.4)$, from the centres $(-1, -1)$, $(-1, 0)$ and $(-1, 1)$. Panel $t$ shows the clusters after assignment step $t$, and an arrow from each centre before the update step (hollow) to the mean of its cluster after it (filled). The objective after the update falls from 294.04 to 89.22, 65.93 and 64.14. The fourth assignment changes no label, and the final clusters are the three groups.
@@ -54,7 +54,7 @@ Run @alg:kmc-lloyd from any centres, and let $W^t = W(\mathcal{C}^t, M^t)$ be th
 
 1. $W^{t+1} \le W^t$ for every $t$, and $W^{t+1} < W^t$ when the assignment step between them changes a label.
 2. The algorithm stops after at most $k^n$ steps, at a partition that no step changes.
-3. Let $M$ be the final centres. If no point has two nearest centres in $M$, then $M$ is a local minimum of $\varphi$ of @eq:kmc-phi. If moreover no cluster is empty, then $\varphi(M') > \varphi(M)$ for all $M' \ne M$ near $M$.
+3. Let $M$ be the final centres. If no point has two nearest centres in $M$, then $M$ is a local minimum of $\varphi$ of @eq:kmc-phi, in the sense of @def:local-minimum with the distance $\max_j \lVert m'_j - m_j \rVert$ in place of $\lvert x - c \rvert$. If moreover no cluster is empty, then $\varphi(M') > \varphi(M)$ for all $M' \ne M$ near $M$.
 :::
 
 ::: proof
@@ -69,13 +69,13 @@ $$ \varphi(M') = W(\mathcal{C}) + \sum_{j : C_j \ne \emptyset} |C_j| \, \lVert m
 If no cluster is empty, the sum is positive for $M' \ne M$.
 :::
 
-The bound $k^n$ is far too large. In practice the algorithm stops after a few dozen steps, and on @fig:kmc-lloyd after four. The test `TestLloydNeverIncreases` checks part 1 on the penguins and on simulated data, for $k = 2, \dots, 6$ and ten random starts each.
+The bound $k^n$ is far too large. On @fig:kmc-lloyd the algorithm stops after four steps. The test `TestLloydNeverIncreases` checks part 1 on the penguins and on simulated data.
 
 The theorem says nothing about the quality of the stop. The final partition is a fixed point of the two steps: each cluster lies in the Voronoi cell of its own mean. Many partitions have this property. Part 3 needs its assumption. A point at the same distance from two centres can be moved to the other one at no cost, and a small move of that centre then lowers $\varphi$ (@exr:kmc-lloyd-ties).
 
 ## Bad local minima and restarts
 
-@fig:kmc-local-min shows a fixed point that is far from the best partition. The data have four round groups at the corners of a rectangle. Two centres start in the lower left group, and one starts between the two right groups. After one step the two right groups form one cluster, with its mean in the empty space between them. Each point of the right groups is nearer to this mean than to any other centre, so no assignment step moves it. The two centres in the lower left group share it, and no step pulls either of them away.
+@fig:kmc-local-min shows a fixed point that is far from the best partition. After one step the two right groups form one cluster, with its mean in the empty space between them. Each point of the right groups is nearer to this mean than to any other centre, so no assignment step moves it. The two centres in the lower left group share it, and no step pulls either of them away.
 
 ::: figure fig:kmc-local-min {fig=c5-kmc-local-min width=0.95}
 Lloyd's algorithm on 100 points, 25 around each corner of the rectangle with the corners $(0, 0)$ and $(6, 5)$. Left: from the start $(0, -0.5)$, $(0, 0.5)$, $(0, 5)$, $(6, 2.5)$ the algorithm stops after one step at $W = 377.35$. Two centres split the lower left group, and one cluster holds both right groups (grey squares). Right: one cluster for each group, with $W = 76.67$, the least value that any run finds. Large dots are the final centres.

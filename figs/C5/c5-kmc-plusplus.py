@@ -1,6 +1,6 @@
 """C5, Chapter 7, fig:kmc-plusplus. Data with a known optimum: nine groups of 10, 15, ..., 50 points in discs of
 radius 1 around the points (20i, 20j) (seed 20261221, see known_optimum in _kmc.py). Two groups are at least
-D = 18.1334 apart, and D^2 > 2 W* with W* = 130.3606 the cost of the groups, so the groups are the optimal
+Delta = 18.1334 apart, and Delta^2 > 2 W* with W* = 130.3606 the cost of the groups, so the groups are the optimal
 partition for k = 9 (Section 7.4). With one generator (seed 5), 100 runs of Lloyd's algorithm from random seeds,
 then 100 runs from k-means++ seeds. The figure shows the ratio of the final cost to W* on a log scale, as two box
 plots (quartiles, median, and whiskers to the least and the largest ratio) with the 100 ratios as dots beside each
@@ -16,8 +16,8 @@ from mhb.figlib import WIDE, figure
 
 X, G = known_optimum()
 WSTAR = wcss(X, G)
-D = min(math.sqrt(sqdist(X[G == a], X[G == b]).min()) for a in range(9) for b in range(a + 1, 9))
-assert len(X) == 270 and round(WSTAR, 4) == 130.3606 and round(D, 4) == 18.1334 and D * D > 2 * WSTAR
+DELTA = min(math.sqrt(sqdist(X[G == a], X[G == b]).min()) for a in range(9) for b in range(a + 1, 9))
+assert len(X) == 270 and round(WSTAR, 4) == 130.3606 and round(DELTA, 4) == 18.1334 and DELTA * DELTA > 2 * WSTAR
 r = Rng(5)
 RATIO, SEED, STEPS = [], [], []
 for pp in (False, True):

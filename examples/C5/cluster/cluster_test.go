@@ -73,6 +73,53 @@ func penguins(t *testing.T) ([][]float64, []int) {
 	return Z, classes(tab.Label, "Adelie", "Chinstrap", "Gentoo")
 }
 
+// crossTable counts the points of each cluster by class. Its rows are the clusters, sorted by the key of each
+// cluster, and its columns are the classes.
+func crossTable(lab, y []int, classes int, key []float64) [][]int {
+	rows := make([][]int, count(lab))
+	for i := range rows {
+		rows[i] = make([]int, classes)
+	}
+	for i, l := range lab {
+		rows[l][y[i]]++
+	}
+	order := make([]int, len(rows))
+	for i := range order {
+		order[i] = i
+	}
+	sort.Slice(order, func(a, b int) bool { return key[order[a]] < key[order[b]] })
+	out := make([][]int, len(rows))
+	for i, j := range order {
+		out[i] = rows[j]
+	}
+	return out
+}
+
+func sameTable(t *testing.T, what string, got, want [][]int) {
+	t.Helper()
+	ok := len(got) == len(want)
+	for i := 0; ok && i < len(got); i++ {
+		ok = equal(got[i], want[i])
+	}
+	if !ok {
+		t.Errorf("%s: table %v, want %v", what, got, want)
+	}
+}
+
+// clusterMeans returns the mean of column c over the points of each cluster.
+func clusterMeans(X [][]float64, lab []int, c int) []float64 {
+	k := count(lab)
+	s, m := make([]float64, k), make([]float64, k)
+	for i, l := range lab {
+		s[l] += X[i][c]
+		m[l]++
+	}
+	for j := range s {
+		s[j] /= m[j]
+	}
+	return s
+}
+
 func iris(t *testing.T) ([][]float64, []int) {
 	tab, err := dataset.Iris(dir)
 	if err != nil {
@@ -178,13 +225,31 @@ func TestPenguins(t *testing.T) {
 		t.Errorf("%d birds misplaced, want 29", got)
 	}
 	near(t, "ARI", ARI(lab, y), 0.7928, 5e-5)
-	sil := []float64{0.5315, 0.4472, 0.3996, 0.3789, 0.3693}
-	for k := 2; k <= 6; k++ {
-		lab, _, _ := KMeans(NewRng(1), Z, k, 20, true)
-		near(t, "mean silhouette", mean(Silhouette(Z, lab)), sil[k-2], 5e-5)
+	wantW := []float64{1364, 564.0535, 378.2832, 299.5212, 231.9248, 203.7950, 186.4896, 170.9831}
+	// The silhouettes come from other runs than the table of W_k. Their W_k differ for k >= 6, with W_6 = 203.96.
+	sil := []float64{0.5315, 0.4472, 0.3996, 0.3789, 0.3693, 0.3309, 0.2855}
+	for k := 2; k <= 8; k++ {
+		lab, _, W := KMeans(NewRng(1), Z, k, 20, true)
+		if k >= 6 {
+			near(t, "W of the silhouette runs", W, []float64{203.96, 186.48, 171.00}[k-6], 5e-3)
+		} else {
+			near(t, "W of the silhouette runs", W, wantW[k-1], 5e-3)
+		}
+		s := Silhouette(Z, lab)
+		near(t, "mean silhouette", mean(s), sil[k-2], 5e-5)
+		if k == 3 {
+			neg := 0
+			for _, v := range s {
+				if v < 0 {
+					neg++
+				}
+			}
+			if neg != 5 {
+				t.Errorf("k = 3: %d birds with a negative silhouette, want 5", neg)
+			}
+		}
 	}
 	logw, gap, se := Gap(NewRng(20261220), Z, 8, 20, 20)
-	wantW := []float64{1364, 564.0535, 378.2832, 299.5212, 231.9248, 203.7950, 186.4896, 170.9831}
 	wantG := []float64{0.5191, 1.1268, 1.3552, 1.4405, 1.5750, 1.5931, 1.5807, 1.5761}
 	for k := range 8 {
 		near(t, "W", math.Exp(logw[k]), wantW[k], 5e-4)
@@ -192,6 +257,10 @@ func TestPenguins(t *testing.T) {
 	}
 	if k := ChooseGap(gap, se); k != 5 {
 		t.Errorf("the gap statistic chooses %d, want 5", k)
+	}
+	_, gap, se = Gap(NewRng(20261220), Z, 8, 20, 10)
+	if k := ChooseGap(gap, se); k != 6 {
+		t.Errorf("with 10 runs for each fit the gap statistic chooses %d, want 6", k)
 	}
 }
 
@@ -209,7 +278,28 @@ func TestPenguinExercises(t *testing.T) {
 		t.Fatal(err)
 	}
 	X := dataset.PenguinMatrix(ps).X
+	// The variances of the raw columns: 6.43e5 for the body mass, 198 or less for the others.
+	v := make([]float64, 4)
+	for c := range 4 {
+		col := make([]float64, len(X))
+		for i := range X {
+			col[i] = X[i][c]
+		}
+		m := mean(col)
+		for _, x := range col {
+			v[c] += (x - m) * (x - m)
+		}
+		v[c] /= float64(len(X) - 1)
+	}
+	near(t, "variance of the body mass", v[3], 6.43e5, 5e2)
+	near(t, "largest other variance", max(v[0], v[1], v[2]), 198, 0.5)
 	lab, _, W = KMeans(NewRng(1), X, 3, 20, true)
+	mass := clusterMeans(X, lab, 3)
+	sameTable(t, "raw data", crossTable(lab, y, 3, mass), [][]int{{112, 52, 1}, {39, 16, 52}, {0, 0, 70}})
+	sort.Float64s(mass)
+	for j, want := range []float64{3518, 4449, 5435} {
+		near(t, "mean body mass", mass[j], want, 0.5)
+	}
 	near(t, "raw W(3)", W, 29178323.56, 5e-3)
 	if got := Misplaced(lab, y); got != 144 {
 		t.Errorf("raw data: %d birds misplaced, want 144", got)
@@ -245,6 +335,7 @@ func TestIris(t *testing.T) {
 	}
 	lab, _, W := KMeans(NewRng(3), X, 3, 20, true)
 	near(t, "k-means W", W, 78.851, 5e-4)
+	sameTable(t, "iris k-means", crossTable(lab, y, 3, clusterMeans(X, lab, 2)), [][]int{{50, 0, 0}, {0, 48, 14}, {0, 2, 36}})
 	if got := Misplaced(lab, y); got != 16 {
 		t.Errorf("k-means: %d misplaced, want 16", got)
 	}
@@ -267,16 +358,16 @@ func TestKnownOptimum(t *testing.T) {
 	X, g := knownOptimum()
 	Wstar := WCSS(X, g, Means(X, g, make([][]float64, 9)))
 	near(t, "W*", Wstar, 130.3606, 5e-5)
-	D := math.Inf(1)
+	delta := math.Inf(1) // the least distance Delta between points of different groups
 	for i := range X {
 		for j := range X {
 			if g[i] != g[j] {
-				D = math.Min(D, math.Sqrt(SqDist(X[i], X[j])))
+				delta = math.Min(delta, math.Sqrt(SqDist(X[i], X[j])))
 			}
 		}
 	}
-	near(t, "D", D, 18.1334, 5e-5)
-	if D*D <= 2*Wstar {
+	near(t, "Delta", delta, 18.1334, 5e-5)
+	if delta*delta <= 2*Wstar {
 		t.Fatal("the groups are not far enough apart for the proof of optimality")
 	}
 	r := NewRng(5)

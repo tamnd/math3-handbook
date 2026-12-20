@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.5pt" height="166.01pt" viewBox="0 0 300.5 166.01">
 <!-- figure c5-kmc-plusplus from figs/C5/c5-kmc-plusplus.py, function plusplus; fig:kmc-plusplus -->
-<metadata id="m3-figure">{"name": "c5-kmc-plusplus", "source": "figs/C5/c5-kmc-plusplus.py", "function": "plusplus", "labels": ["fig:kmc-plusplus"], "sha256": "ce8e6e3a7bcd8753ff2a621a036c19debe439c222d27df6f061a4dd159357c80", "alt": "Two box plots on a log scale from 1 to 300, the ratio of the cost to the optimum. Random seeding: a tall box from about 31 to 92 with the median near 58, whiskers from 1 to 176, and dots spread over the whole range. k-means++: the box shrinks to a line at 1, where 94 of the 100 dots lie; six dots lie near 19 to 23."}</metadata>
+<metadata id="m3-figure">{"name": "c5-kmc-plusplus", "source": "figs/C5/c5-kmc-plusplus.py", "function": "plusplus", "labels": ["fig:kmc-plusplus"], "sha256": "fa11f0bf2516da5d77d0839ffa2c7635417c674ac1a43ad904214b9e001d4f34", "alt": "Two box plots on a log scale from 1 to 300, the ratio of the cost to the optimum. Random seeding: a tall box from about 31 to 92 with the median near 58, whiskers from 1 to 176, and dots spread over the whole range. k-means++: the box shrinks to a line at 1, where 94 of the 100 dots lie; six dots lie near 19 to 23."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

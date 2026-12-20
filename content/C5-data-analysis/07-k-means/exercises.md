@@ -70,7 +70,7 @@ Prove @thm:kmc-kleinberg. Show first that if $f$ is scale invariant and consiste
 :::
 
 ::: exercise exr:kmc-seeding-compute {level=2 compute=true}
-Use the nine groups of @sec:kmc-plusplus, with the generator `NewRng(20261221)` of the package `cluster` and the function `DiscGroups`. Find $W^*$ and the least distance $D$ between points of different groups, and check $D^2 > 2 W^*$. With the generator `NewRng(5)`, run Lloyd's algorithm 100 times from uniform seeds and then 100 times from k-means++ seeds. For each seeding print the mean and the worst ratio of the final cost to $W^*$, and the number of runs that reach $W^*$. Also print the mean ratio of the cost of the seeds before Lloyd's algorithm.
+Use the nine groups of @sec:kmc-plusplus, with the generator `NewRng(20261221)` of the package `cluster` and the function `DiscGroups`. Find $W^*$ and the least distance $\Delta$ between points of different groups, and check $\Delta^2 > 2 W^*$. With the generator `NewRng(5)`, run Lloyd's algorithm 100 times from uniform seeds and then 100 times from k-means++ seeds. For each seeding print the mean and the worst ratio of the final cost to $W^*$, and the number of runs that reach $W^*$. Also print the mean ratio of the cost of the seeds before Lloyd's algorithm.
 :::
 
 ::: exercise exr:kmc-iris-kmeans {level=1 compute=true}

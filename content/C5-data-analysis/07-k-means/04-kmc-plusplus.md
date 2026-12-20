@@ -10,7 +10,7 @@ $$ \frac{D(x_i)^2}{\sum_{l=1}^{n} D(x_l)^2} , $$ {#eq:kmc-d2}
 where $D$ refers to the centres chosen so far. This rule is called $D^2$ sampling.
 :::
 
-A point that is already a centre has $D = 0$, so it is never chosen twice. If all $D(x_l)$ are 0, the points are fewer than $k$ distinct ones, and a program stops. Lloyd's algorithm then starts from the $k$ seeds. The name k-means++ often means the whole method, the seeding followed by Lloyd's algorithm.
+A point that is already a centre has $D = 0$, so it is never chosen twice. If all $D(x_l)$ are 0, the points are fewer than $k$ distinct ones, and a program stops. Lloyd's algorithm then starts from the $k$ seeds.
 
 ::: algorithm alg:kmc-plusplus (k-means++ seeding)
 1. choose $c$ uniformly from $\{1, \dots, n\}$, and set $M \leftarrow (x_c)$
@@ -69,7 +69,7 @@ By @eq:kmc-pairs,
 $$ E \, \varphi_A(\{x_a\}) = \frac{1}{|A|} \sum_{a \in A} \sum_{i \in A} \lVert x_i - x_a \rVert^2 = 2 W(A) . $$
 :::
 
-So a uniform point of a cluster costs twice the optimum for that cluster, in expectation. The second lemma says that a later centre does almost as well, though it is drawn by @eq:kmc-d2 and not uniformly. Given that $D^2$ sampling picks a point of $A$, the point is $x_a$ with the probability $D(x_a)^2 / \sum_{i \in A} D(x_i)^2$.
+The second lemma says that a later centre does almost as well, though it is drawn by @eq:kmc-d2 and not uniformly. Given that $D^2$ sampling picks a point of $A$, the point is $x_a$ with the probability $D(x_a)^2 / \sum_{i \in A} D(x_i)^2$.
 
 ::: lemma lem:kmc-uncovered-cluster (A cluster without a centre)
 Let $M$ be a set of centres and $A$ a set of indices with $\sum_{i \in A} D(x_i)^2 > 0$. Choose $a \in A$ with the probability $D(x_a)^2 / \sum_{i \in A} D(x_i)^2$. Then
@@ -88,18 +88,16 @@ The theorem follows from the lemmas by induction on the number of optimal cluste
 
 ## A test with a known optimum
 
-To compare seedings we need data whose optimum we know. The simulated data of @fig:kmc-plusplus have nine groups of 10 to 50 points in steps of 5, 270 in all, uniform in discs of radius 1 around the points $(20 i, 20 j)$ for $i, j = 0, 1, 2$. The groups have $W^* = 130.36$, and two points of different groups are at least $D = 18.13$ apart.
+To compare seedings we need data whose optimum we know. The simulated data of @fig:kmc-plusplus have nine groups of 10 to 50 points in steps of 5, 270 in all, uniform in discs of radius 1 around the points $(20 i, 20 j)$ for $i, j = 0, 1, 2$. The groups have $W^* = 130.36$, and two points of different groups are at least $\Delta = 18.13$ apart.
 
-The groups are the optimal partition for $k = 9$. Take a partition into at most nine clusters. If each cluster lies inside one group, then each group needs its own cluster, and the partition is the groups. Otherwise some cluster $C$ holds points of at least two groups. Let $q$ be the largest number of its points from one group. At least $|C|(|C| - q)$ ordered pairs of $C$ come from different groups, each with a squared distance of at least $D^2$. By @eq:kmc-pairs,
-$$ W(C) \ge \frac{1}{2 |C|} \, |C| (|C| - q) \, D^2 \ge \frac{D^2}{2} = 164.41 > W^* . $$
+The groups are the optimal partition for $k = 9$. Take a partition into at most nine clusters. If each cluster lies inside one group, then each group needs its own cluster, and the partition is the groups. Otherwise some cluster $C$ holds points of at least two groups. Let $q$ be the largest number of its points from one group. At least $|C|(|C| - q)$ ordered pairs of $C$ come from different groups, each with a squared distance of at least $\Delta^2$. By @eq:kmc-pairs,
+$$ W(C) \ge \frac{1}{2 |C|} \, |C| (|C| - q) \, \Delta^2 \ge \frac{\Delta^2}{2} = 164.41 > W^* . $$
 
-@fig:kmc-plusplus runs Lloyd's algorithm 100 times from uniform seeds and 100 times from k-means++ seeds. Uniform seeds reach the optimum in 4 runs. Their mean ratio to $W^*$ is 63.56, and the worst is 176.34. k-means++ seeds reach it in 94 runs, with the mean ratio 2.16 and the worst 22.57. The seeds of k-means++ cost $4.29 W^*$ on the mean before Lloyd's algorithm starts, far below the bound $8 (\ln 9 + 2) = 33.58$ of @thm:kmc-plusplus. Uniform seeds cost $243.65 W^*$ on the mean. Lloyd's algorithm also runs longer from uniform seeds, 4.62 steps on the mean against 1.13. The test `TestKnownOptimum` checks these numbers.
+@fig:kmc-plusplus runs Lloyd's algorithm 100 times from uniform seeds and 100 times from k-means++ seeds. Uniform seeds reach the optimum in 4 runs. Their mean ratio to $W^*$ is 63.56, and the worst is 176.34. k-means++ seeds reach it in 94 runs, with the mean ratio 2.16 and the worst 22.57. The seeds of k-means++ cost $4.29 W^*$ on the mean before Lloyd's algorithm starts, far below the bound $8 (\ln 9 + 2) = 33.58$ of @thm:kmc-plusplus. Uniform seeds cost $243.65 W^*$ on the mean. The test `TestKnownOptimum` checks these numbers.
 
 ::: figure fig:kmc-plusplus {fig=c5-kmc-plusplus width=0.8}
-The ratio $W / W^*$ of the final cost of Lloyd's algorithm to the optimum, for 100 runs from uniform seeds and 100 runs from k-means++ seeds, on a log scale. The data are nine groups of 10 to 50 points in discs of radius 1, 20 apart. Each box spans the middle half of the ratios, with the median as a line and whiskers to the least and the largest ratio. The dots are the 100 ratios. The medians are 57.67 and 1.
+The ratio $W / W^*$ of the final cost of Lloyd's algorithm to the optimum, for 100 runs from uniform seeds and 100 runs from k-means++ seeds, on a log scale. Each box spans the middle half of the ratios, with the median as a line and whiskers to the least and the largest ratio. The dots are the 100 ratios. The medians are 57.67 and 1.
 :::
-
-A failed run of k-means++ joins two small groups under one centre and splits a large group with another. Such a run costs about 20 times the optimum. A failed uniform run makes several such errors at once.
 
 ::: check chk:kmc-plusplus
 1. The centres so far are 0 and 10 on the line, and the other points are 1, 4 and 9. Find the probability with which $D^2$ sampling picks each point.

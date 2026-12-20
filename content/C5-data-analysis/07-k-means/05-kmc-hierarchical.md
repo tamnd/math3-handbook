@@ -66,7 +66,7 @@ The update also shows that the heights never decrease. Let $A$ and $B$ be the pa
 7. return the merges and their heights
 :::
 
-The function `Agglomerative` of the package `cluster` does these lines, and the function `LanceWilliams` does line 5. The search of line 3 looks at all pairs, so the program takes $O(n^3)$ operations and $O(n^2)$ memory. Faster programs exist for each linkage. For Ward linkage the program uses half the squared distances of the points. Then each height is the increase of $W$ by @prop:kmc-ward, and the test `TestWardHeights` checks that the heights add up to $T$.
+The function `Agglomerative` of the package `cluster` does these lines, and the function `LanceWilliams` does line 5. The search of line 3 looks at all pairs, so the program takes $O(n^3)$ operations and $O(n^2)$ memory. For Ward linkage the program uses half the squared distances of the points. Then each height is the increase of $W$ by @prop:kmc-ward, and the test `TestWardHeights` checks that the heights add up to $T$.
 
 ```go file=examples/C5/cluster/hier.go region=kmc-lance-williams
 switch link {
@@ -84,7 +84,7 @@ default: // Ward, with half squared distances
 The partition into $k$ clusters is the state after the first $n - k$ merges. Different linkages give different partitions. @fig:kmc-linkage shows two long strips and a round group. Single linkage follows the chains of near points along each strip and finds the three groups. Complete and Ward linkage prefer compact clusters, so they cut the strips across. The same chains are the weakness of single linkage when a few points lie between two groups. A chain of them can join the groups into one cluster, an effect called chaining.
 
 ::: figure fig:kmc-linkage {fig=c5-kmc-linkage width=0.95}
-Two strips of 50 points each and a round group of 25 points, cut into three clusters by single linkage (top), complete linkage (middle) and Ward linkage (bottom). Single linkage finds the three groups. Complete linkage cuts both strips across and joins their right ends to the round group. Ward linkage cuts both strips in the middle and keeps the round group whole. The adjusted Rand indices against the groups are 1, 0.206 and 0.298, and 0.322 for average linkage.
+Two strips of 50 points each and a round group of 25 points, cut into three clusters by single linkage (top), complete linkage (middle) and Ward linkage (bottom). Single linkage finds the three groups. The adjusted Rand indices against the groups are 1, 0.206 and 0.298, and 0.322 for average linkage.
 :::
 
 ## Single linkage and the minimum spanning tree
@@ -92,18 +92,18 @@ Two strips of 50 points each and a round group of 25 points, cut into three clus
 The single linkage dissimilarity of two clusters is the shortest edge between them in the complete graph on the points, with the distances $e_{il}$ as weights. Kruskal's algorithm also adds the shortest edge between two components at each step (@alg:kruskal). Gower and Ross saw that the two methods are the same [@gower1969].
 
 ::: theorem thm:kmc-single-mst (Gower and Ross)
-Let the distances $e_{il}$ of the pairs of points be distinct, and let $T$ be the minimum spanning tree of the complete graph on the points with the weights $e_{il}$. Then merge $t$ of single linkage joins the two clusters that the $t$-th shortest edge of $T$ joins, at the height of its length. So the $k$ clusters of single linkage are the components of $T$ with its $k - 1$ longest edges removed.
+Let the distances $e_{il}$ of the pairs of points be distinct. Let $e_1, \dots, e_{n-1}$ be the edges that Kruskal's algorithm adds on the complete graph on the points with the weights $e_{il}$, in this order. They form a minimum spanning tree $F_{n-1}$ by @thm:kruskal-correct. Then merge $t$ of single linkage joins the two clusters that $e_t$ joins, at the height of its length. So the $k$ clusters of single linkage are the components of $F_{n-1}$ with its $k - 1$ longest edges removed.
 :::
 
 ::: proof
-With distinct weights the minimum spanning tree is unique, so $T$ is the tree that Kruskal's algorithm builds (@thm:kruskal-correct). Let $e_1, \dots, e_{n-1}$ be the edges that Kruskal's algorithm adds, in this order, so in the order of length. We show by induction on $t$ that after $t$ merges the clusters of single linkage are the components of the forest $F_t = \{e_1, \dots, e_t\}$. For $t = 0$ both are the single points.
+Kruskal's algorithm adds the edges in the order of length. Write $F_t = \{e_1, \dots, e_t\}$. We show by induction on $t$ that after $t$ merges the clusters of single linkage are the components of the forest $F_t$. For $t = 0$ both are the single points.
 
-Assume the claim for $t - 1$. Single linkage merges the two clusters joined by the shortest edge $e$ between two different components of $F_{t-1}$, at the height of its length. Kruskal's algorithm looks at the edges in the order of length. Each shorter edge $f$ came before $e$, and if its ends lay in different components then, $f$ was added. Components only grow, so the ends of each shorter edge lie in one component of $F_{t-1}$. Hence $e$ is the first edge after $e_{t-1}$ whose ends lie in different components, and Kruskal's algorithm adds it: $e = e_t$. So the clusters after $t$ merges are the components of $F_t$.
+Assume the claim for $t - 1$. Single linkage merges the two clusters joined by the shortest edge $e$ between two different components of $F_{t-1}$, at the height of its length. By the choice of $e$, every edge shorter than $e$ has both ends in one component of $F_{t-1}$. Also $e$ comes after $e_{t-1}$: otherwise Kruskal's algorithm met $e$ when the components were finer, with its ends apart, and added it. The edges between $e_{t-1}$ and $e$ close cycles in $F_{t-1}$, so the algorithm rejects them and adds $e = e_t$. So the clusters after $t$ merges are the components of $F_t$.
 
-After $n - k$ merges the clusters are the components of $F_{n-k}$, the tree $T$ without its $k - 1$ longest edges $e_{n-k+1}, \dots, e_{n-1}$.
+After $n - k$ merges the clusters are the components of $F_{n-k}$, the tree $F_{n-1}$ without its $k - 1$ longest edges $e_{n-k+1}, \dots, e_{n-1}$.
 :::
 
-So single linkage costs no more than a minimum spanning tree. Prim's algorithm (@alg:prim) on the complete graph takes $O(n^2)$ operations, and the function `MSTCut` uses it. The test `TestSingleIsMSTCut` checks that `Agglomerative` with single linkage and `MSTCut` give the same partitions for $k = 1, \dots, 10$ on simulated points, and that the heights are the lengths of the tree edges. @fig:kmc-mst shows the cut tree.
+So single linkage costs no more than a minimum spanning tree. Prim's algorithm (@alg:prim) on the complete graph takes $O(n^2)$ operations, and the function `MSTCut` uses it. The test `TestSingleIsMSTCut` checks @thm:kmc-single-mst on simulated points. @fig:kmc-mst shows the cut tree.
 
 ::: figure fig:kmc-mst {fig=c5-kmc-mst width=0.95}
 Thirty-six points, 12 around each of $(0, 0)$, $(4, 0.5)$ and $(2, 3.5)$. Left: the minimum spanning tree of the complete graph with the Euclidean distances as weights. Right: the two longest edges, of lengths 2.201 and 2.019, are dashed, and the three components that remain carry three marks. The next edge has the length 0.934. The components are the three groups and the three clusters of single linkage.
@@ -113,7 +113,7 @@ Thirty-six points, 12 around each of $(0, 0)$, $(4, 0.5)$ and $(2, 3.5)$. Left: 
 
 A **dendrogram** draws the merges as a tree. The points are the leaves at the bottom. Merge $t$ draws a horizontal bar at the height $h_t$ that joins the two subtrees it merges. A horizontal line at a height between $h_{n-k}$ and $h_{n-k+1}$ cuts the tree into the $k$ clusters. A long vertical gap between two consecutive heights suggests a natural number of clusters.
 
-@fig:kmc-dendrogram shows Ward linkage on the 150 iris flowers of Fisher, four measurements in cm [@fisher1936; @anderson1935]. The last five heights are 7.33, 11.75, 20.48, 75.65 and 526.42. The last merge joins the setosa flowers with the rest at a large height, and the next one joins two groups of versicolor and virginica flowers. The cut at three clusters gives the table below.
+@fig:kmc-dendrogram shows Ward linkage on the 150 iris flowers of Fisher, four measurements in cm [@fisher1936; @anderson1935]. The last five heights are 7.33, 11.75, 20.48, 75.65 and 526.42. The cut at three clusters gives the table below.
 
 | cluster | setosa | versicolor | virginica | size |
 | --- | --- | --- | --- | --- |
@@ -125,7 +125,7 @@ A **dendrogram** draws the merges as a tree. The points are the leaves at the bo
 The dendrogram of Ward linkage on the 150 iris flowers. The vertical axis is the square root of the height, so that the low merges stay visible. Under each leaf is the mark of its species: setosa filled, versicolor hollow, virginica a cross. The dashed line cuts the tree into three clusters, of 50, 64 and 36 flowers. The heights add up to 681.37, the total sum of squares.
 :::
 
-So 16 flowers are misplaced. The other linkages misplace 48 (single), 24 (complete) and 14 (average). Single linkage joins versicolor and virginica in one cluster of 98 flowers and keeps two flowers apart. The best of 20 runs of k-means misplaces 16 flowers as well, with $W = 78.85$. The Ward cut has $W = 681.37 - 75.65 - 526.42 = 79.30$. Each merge of Ward linkage is the best one at its step, but a greedy chain of best merges need not give the best partition. The test `TestIris` checks these numbers.
+So 16 flowers are misplaced. The other linkages misplace 48 (single), 24 (complete) and 14 (average). The best of 20 runs of k-means misplaces 16 flowers as well, with $W = 78.85$. The Ward cut has $W = 681.37 - 75.65 - 526.42 = 79.30$. Each merge of Ward linkage is the best one at its step, but a greedy chain of best merges need not give the best partition. The test `TestIris` checks these numbers.
 
 ::: check chk:kmc-hierarchical
 1. Four points on the line sit at 0, 1, 3 and 7. Run single linkage and complete linkage by hand, and give the heights of the merges.

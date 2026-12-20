@@ -142,7 +142,7 @@ With $n \ge 2$ the partition into single points is a proper refinement of the pa
 :::
 
 ::: solution exr:kmc-seeding-compute
-The program finds $W^* = 130.36$ and $D = 18.13$, so $D^2 = 328.82 > 2 W^* = 260.72$. Uniform seeds give the mean ratio 63.56 and the worst 176.34, with 4 runs at $W^*$. The k-means++ seeds give the mean ratio 2.160 and the worst 22.57, with 94 runs at $W^*$. Before Lloyd's algorithm the seeds have the mean ratios 243.65 for uniform seeds and 4.286 for k-means++. The test `TestKnownOptimum` checks these numbers.
+The program finds $W^* = 130.36$ and $\Delta = 18.13$, so $\Delta^2 = 328.82 > 2 W^* = 260.72$. Uniform seeds give the mean ratio 63.56 and the worst 176.34, with 4 runs at $W^*$. The k-means++ seeds give the mean ratio 2.160 and the worst 22.57, with 94 runs at $W^*$. Before Lloyd's algorithm the seeds have the mean ratios 243.65 for uniform seeds and 4.286 for k-means++. The test `TestKnownOptimum` checks these numbers.
 :::
 
 ::: solution exr:kmc-iris-kmeans
@@ -166,5 +166,5 @@ theorem kmc_midpoint (a b c : ℝ) :
     (a - c) ^ 2 + (b - c) ^ 2 = (a - (a + b) / 2) ^ 2 + (b - (a + b) / 2) ^ 2 + 2 * ((a + b) / 2 - c) ^ 2 := by
   ring
 ```
-Both sides are polynomials in $a$, $b$ and $c$ with rational coefficients, and they expand to the same normal form. The tactic `ring` computes these normal forms in the field $\mathbb{R}$, where division by 2 is multiplication by the inverse of 2. Since $2 (m - c)^2 \ge 0$, with equality only at $c = m$, the identity shows that $m$ gives the least sum, the case $m = 2$ points of @prop:kmc-mean.
+Both sides are polynomials in $a$, $b$ and $c$ with rational coefficients, and they expand to the same normal form. The tactic `ring` computes these normal forms in the field $\mathbb{R}$, where division by 2 is multiplication by the inverse of 2. Since $2 (m - c)^2 \ge 0$, with equality only at $c = m$, the identity shows that $m$ gives the least sum, the case of two points of @prop:kmc-mean.
 :::

@@ -8,9 +8,9 @@ title: k-means and hierarchical clustering
 The 342 penguins by bill length and bill depth in mm. Left: the species hidden. Right: the three clusters of k-means on the four standardized measurements, each with the mark of the species it matches best: Adelie filled, Chinstrap hollow, Gentoo a cross. A ring marks each of the 29 birds whose cluster does not match its species. The clusters hold 132, 87 and 123 birds.
 :::
 
-The three groups match the three species for 313 of the 342 birds. The program did not know that there are species. It looked for three groups of points that lie near their own centre, and the species happen to form such groups. This chapter studies such programs. Clustering asks for groups in data without labels, and in general no answer is the right one. Here the species give a check that most data sets do not have.
+The three groups match the three species for 313 of the 342 birds. The program looked for three groups of points that lie near their own centre, and the species happen to form such groups. This chapter studies such programs.
 
-The chapter has two families of methods. The k-means problem asks for $k$ centres with the least sum of squared distances to the nearest centre, and Lloyd's algorithm with the seeds of k-means++ attacks it. Hierarchical clustering joins the nearest clusters two at a time, and single linkage is the minimum spanning tree of D1 in another form.
+The chapter has two families of methods. The k-means problem asks for $k$ centres with the least sum of squared distances, and Lloyd's algorithm attacks it. Hierarchical clustering joins the nearest clusters two at a time, and single linkage is the minimum spanning tree of D1 in another form.
 
 The programs are in `examples/C5/cluster/`.
 
@@ -26,4 +26,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-From Chapter 1 of this volume you need [[standardized-data|standardized data]] (@def:dmx-standardized) and the squared distances from the Gram matrix (@def:dmx-gram, @thm:dmx-gram-distance). From A1 you need the [[centred-data|centred data]] and the [[sample-covariance|sample covariance]] (@def:centred-data, @def:sample-covariance). From D1 you need the [[stirling-second-kind|Stirling numbers of the second kind]] (@def:stirling-second), the [[minimum-spanning-tree|minimum spanning tree]] (@def:minimum-spanning-tree) and Kruskal's algorithm (@alg:kruskal, @thm:kruskal-correct). You also need the [[euclidean-distance|Euclidean distance]] of N2, a [[local-minimum|local minimum]] (@def:local-minimum) and the [[expected-value|expected value]] of a random variable.
+From Chapter 1 of this volume you need [[standardized-data|standardized data]] (@def:dmx-standardized) and the squared distances from the Gram matrix (@def:dmx-gram, @thm:dmx-gram-distance). From A1 you need the [[centred-data|centred data]] and the [[sample-covariance|sample covariance]] (@def:centred-data, @def:sample-covariance). From D1 you need the [[stirling-second-kind|Stirling numbers of the second kind]] (@def:stirling-second), the [[minimum-spanning-tree|minimum spanning tree]] (@def:minimum-spanning-tree) and Kruskal's algorithm (@alg:kruskal, @thm:kruskal-correct). You also need the [[euclidean-distance|Euclidean distance]] of N2, a [[local-minimum|local minimum]] (@def:local-minimum), here of a function of several centres and the [[expected-value|expected value]] of a random variable.

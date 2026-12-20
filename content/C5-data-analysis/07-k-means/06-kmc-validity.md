@@ -2,11 +2,11 @@
 title: How many clusters, and how good
 ---
 
-Every method of this chapter returns clusters for any $k$, even for data with no groups at all. This section asks two questions. How many clusters do the data support? And when known classes exist, how well do the clusters match them?
+Every method of this chapter returns clusters for any $k$, even for data with no groups at all. This section asks how many clusters the data support, and how well the clusters match known classes.
 
 ## The elbow
 
-The least within-cluster sum of squares $W_k$ falls as $k$ grows, down to $W_n = 0$. So the least $W_k$ cannot choose $k$. The elbow method draws $W_k$ against $k$ and looks for the bend, the value of $k$ after which a new cluster gains little. For the standardized penguins, the best of 20 runs of k-means++ gives the values below.
+The least within-cluster sum of squares $W_k$ falls as $k$ grows, down to $W_n = 0$. So the least $W_k$ cannot choose $k$. The elbow method draws $W_k$ against $k$ and looks for the bend, the value of $k$ after which a new cluster gains little. For the standardized penguins, the runs of the gap statistic below, each the best of 20 runs of k-means++, give the values in the table. The silhouettes come from other runs, whose $W_k$ differ slightly for $k \ge 6$, with $W_6 = 203.96$.
 
 | $k$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -47,13 +47,13 @@ Tibshirani, Walther and Hastie compare $\log W_k$ with its value on data without
 $$ \operatorname{Gap}(k) = \frac{1}{B} \sum_{b=1}^{B} \log W^{*b}_k - \log W_k . $$ {#eq:kmc-gap}
 Let $\mathrm{sd}_k$ be the standard deviation of the $B$ values $\log W^{*b}_k$, with the divisor $B$, and let $s_k = \mathrm{sd}_k \sqrt{1 + 1/B}$. The rule picks the least $k$ with $\operatorname{Gap}(k) \ge \operatorname{Gap}(k + 1) - s_{k+1}$.
 
-The gap measures how much faster $W_k$ falls on the data than on uniform points. On uniform points $W_k$ falls steadily, and each real group in the data makes $W_k$ fall faster. For the penguins, with $B = 20$, the gap rises from 0.52 at $k = 1$ to 1.36 at $k = 3$ and 1.58 at $k = 5$, and then it stays flat. The rule picks $k = 5$. The choice is fragile. The values for $k = 5, \dots, 8$ lie within 0.02 of each other, about one standard error. With 10 runs of k-means for each fit in place of 20, the rule picks 6.
+The gap measures how much faster $W_k$ falls on the data than on uniform points. For the penguins, with $B = 20$, the gap rises from 0.52 at $k = 1$ to 1.36 at $k = 3$ and 1.58 at $k = 5$, and then it stays flat. The rule picks $k = 5$. The choice is fragile. The values for $k = 5, \dots, 8$ lie within 0.02 of each other, about one standard error. With 10 runs of k-means for each fit in place of 20, the rule picks 6.
 
 ::: figure fig:kmc-elbow {fig=c5-kmc-elbow width=0.95}
-Three ways to choose $k$ for the 342 standardized penguins. Left: the least within-cluster sum of squares $W_k$, from 1364 at $k = 1$ to 170.98 at $k = 8$. Middle: the silhouette coefficient, largest at $k = 2$ (ringed). Right: the gap statistic with bars of one standard error $s_k$, for $B = 20$ uniform reference sets. The rule of Tibshirani, Walther and Hastie picks $k = 5$ (ringed).
+Three ways to choose $k$ for the 342 standardized penguins. Left: the least within-cluster sum of squares $W_k$. Middle: the silhouette coefficient, largest at $k = 2$ (ringed). Right: the gap statistic with bars of one standard error $s_k$, for $B = 20$ uniform reference sets. The rule of Tibshirani, Walther and Hastie picks $k = 5$ (ringed).
 :::
 
-So the three rules say 2 or 3, 2 and 5 for the penguins, and the species say 3. None of these answers is wrong. Each rule measures a different property of the clusters.
+So the three rules say 2 or 3, 2 and 5 for the penguins, and the species say 3. Each rule measures a different property of the clusters.
 
 ## Comparing two partitions
 

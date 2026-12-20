@@ -8,11 +8,11 @@ H. Steinhaus posed the k-means problem in 1956 for a body with a given density. 
 
 J. Ward proposed in 1963 to merge at each step the two groups with the least loss of an objective, with the error sum of squares as his main example [@ward1963]. G. Lance and W. Williams gave the update formula for the common linkages in 1967 [@lance1967]. J. Gower and G. Ross showed in 1969 that single linkage is the minimum spanning tree [@gower1969], whose greedy construction J. Kruskal had proved in 1956 [@kruskal1956].
 
-P. Rousseeuw introduced the silhouettes in 1987 [@rousseeuw1987], and L. Hubert and P. Arabie corrected the Rand index for chance in 1985 [@hubert1985]. R. Tibshirani, G. Walther and T. Hastie proposed the gap statistic in 2001 [@tibshirani2001]. J. Kleinberg proved his impossibility theorem in 2002 [@kleinberg2002]. S. Dasgupta showed in 2008 that the problem is NP-hard for two clusters in high dimension [@dasgupta2008], and D. Aloise and his coauthors gave a short proof in 2009 that replaced an earlier one that was not valid [@aloise2009]. D. Arthur and S. Vassilvitskii proposed k-means++ in 2007, with the bound of @thm:kmc-plusplus [@arthur2007].
+P. Rousseeuw introduced the silhouettes in 1987 [@rousseeuw1987], and L. Hubert and P. Arabie corrected the Rand index for chance in 1985 [@hubert1985]. R. Tibshirani, G. Walther and T. Hastie proposed the gap statistic in 2001 [@tibshirani2001]. J. Kleinberg proved his impossibility theorem in 2002 [@kleinberg2002]. S. Dasgupta showed in 2008 that the problem is NP-hard for two clusters in high dimension [@dasgupta2008], and D. Aloise and his coauthors gave a short proof in 2009 [@aloise2009]. It replaced a proof by P. Drineas, A. Frieze, R. Kannan, S. Vempala and V. Vinay from 2004 that was not valid. D. Arthur and S. Vassilvitskii proposed k-means++ in 2007, with the bound of @thm:kmc-plusplus [@arthur2007].
 
 ## Where it goes
 
-Chapters 8 and 9 of this volume drop the round clusters of @sec:kmc-limits, with mixtures of normal distributions and with the eigenvectors of a graph. The volume C12 Mathematics of Machine Learning treats clustering as a part of unsupervised learning.
+The volume C12 Mathematics of Machine Learning treats clustering as a part of unsupervised learning.
 
 ## Other books
 

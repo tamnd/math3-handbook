@@ -7,7 +7,7 @@ title: Summary
 - Lloyd's algorithm never raises the cost, and it stops. Without ties it stops at a local minimum of $\varphi$ (@alg:kmc-lloyd, @thm:kmc-lloyd-terminates). The local minimum can be poor.
 - k-means++ seeds by $D^2$ sampling, with $E \, \varphi(M) \le 8 (\ln k + 2) W_k$ (@alg:kmc-plusplus, @thm:kmc-plusplus).
 - Agglomerative clustering joins the two nearest clusters for a linkage criterion, with the Lance-Williams update (@def:kmc-linkage, @thm:kmc-lance-williams, @prop:kmc-ward). Single linkage is the cut of the minimum spanning tree (@thm:kmc-single-mst).
-- The silhouette and the gap statistic choose $k$, and the adjusted Rand index compares two partitions (@def:kmc-silhouette, @eq:kmc-gap, @def:kmc-ari). For the penguins they pick 2 and 5 clusters, and k-means with $k = 3$ finds the species with the index 0.7928.
+- The silhouette and the gap statistic choose $k$, and the adjusted Rand index compares two partitions (@def:kmc-silhouette, @eq:kmc-gap, @def:kmc-ari).
 - No clustering function is scale invariant, rich and consistent (@thm:kmc-kleinberg). k-means prefers round clusters of similar spread.
 
 ## Symbols

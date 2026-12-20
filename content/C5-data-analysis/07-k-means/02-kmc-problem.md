@@ -2,7 +2,7 @@
 title: The k-means problem
 ---
 
-A good cluster has its points near its centre. The k-means problem turns this into a number to make small: the sum of the squared distances of the points to the means of their clusters.
+A good cluster has its points near its centre. The k-means problem turns this into a number to make small.
 
 ::: definition def:kmc-objective (The k-means problem)
 Let $x_1, \dots, x_n \in \mathbb{R}^p$ and $1 \le k \le n$. For a nonempty set $C$ of indices, the mean is $\bar x_C = \frac{1}{|C|} \sum_{i \in C} x_i$, and
@@ -12,7 +12,7 @@ $$ W(\mathcal{C}, M) = \sum_{j=1}^{k} \sum_{i \in C_j} \lVert x_i - m_j \rVert^2
 The **k-means problem** asks for a partition into at most $k$ clusters with the least value $W_k$ of $W(\mathcal{C})$.
 :::
 
-We allow empty clusters so that labels $\ell_i \in \{1, \dots, k\}$ always give a partition. This does not change $W_k$, since splitting a cluster never raises $W$, as we see below. The problem is often called k-means for short. Its name comes from the $k$ means that solve it.
+We allow empty clusters so that labels $\ell_i \in \{1, \dots, k\}$ always give a partition. This does not change $W_k$, since splitting a cluster never raises $W$, as we see below.
 
 ## The mean is the best centre
 
@@ -49,7 +49,7 @@ The **Voronoi partition** of the points for $M$ puts $x_i$ in the cluster $C_j$ 
 $$ \varphi(M) = \sum_{i=1}^{n} \min_{1 \le j \le k} \lVert x_i - m_j \rVert^2 . $$ {#eq:kmc-phi}
 :::
 
-The inequality $\lVert x - m_j \rVert^2 \le \lVert x - m_l \rVert^2$ reads $2 (m_l - m_j)^{\mathsf T} x \le \lVert m_l \rVert^2 - \lVert m_j \rVert^2$. For $m_l \ne m_j$ this is a closed half-space, bounded by the hyperplane of the points at the same distance from $m_j$ and $m_l$. So $V_j$ is an intersection of $k - 1$ half-spaces, a convex polyhedron. In the plane the borders of the cells lie on the perpendicular bisectors of the pairs of centres, as in @fig:kmc-voronoi.
+The inequality $\lVert x - m_j \rVert^2 \le \lVert x - m_l \rVert^2$ reads $2 (m_l - m_j)^{\mathsf T} x \le \lVert m_l \rVert^2 - \lVert m_j \rVert^2$. For $m_l \ne m_j$ this is a closed half-space, bounded by the hyperplane of the points at the same distance from $m_j$ and $m_l$. So $V_j$ is an intersection of at most $k - 1$ half-spaces, a convex polyhedron. In the plane the borders of the cells lie on the perpendicular bisectors of the pairs of centres, as in @fig:kmc-voronoi.
 
 ::: figure fig:kmc-voronoi {fig=c5-kmc-voronoi width=0.8}
 Sixty points uniform in a rectangle and the Voronoi cells of the three centres $c_1 = (1.5, 1)$, $c_2 = (4.5, 1.5)$ and $c_3 = (2.5, 3.2)$, drawn as large dots. Each point has the mark of its cell, and the cells hold 20, 25 and 15 points. The hollow squares are the means of the points of each cell. The cost about the centres is $W(\mathcal{C}, M) = 89.59$, and about the means it falls to $W(\mathcal{C}) = 81.07$.
@@ -70,13 +70,13 @@ $$ \varphi(M) = W(\mathcal{V}, M) \ge W(\mathcal{V}) \ge W_k . $$
 Both inequalities together give $\min_M \varphi(M) = W_k$, attained at the means of an optimal partition.
 :::
 
-The k-means problem has two halves. For a given partition the best centres are the means (@prop:kmc-mean), and for given centres the best partition is the Voronoi partition (@prop:kmc-voronoi). Each half is easy. In @fig:kmc-voronoi the centres are not the means of their cells, and moving them to the means lowers the cost from 89.59 to 81.07. The new centres have new cells, and some points change cells. @sec:kmc-lloyd repeats the two halves until nothing changes.
+In @fig:kmc-voronoi the centres are not the means of their cells, and moving them to the means lowers the cost from 89.59 to 81.07. The new centres have new cells, and some points change cells. @sec:kmc-lloyd repeats the two steps until nothing changes.
 
 ## The whole problem is hard
 
-The two halves are easy, and the whole problem is hard. Dasgupta proved that the k-means problem with $k = 2$ is NP-hard when the dimension $p$ is part of the input [@dasgupta2008]. Aloise, Deshpande, Hansen and Popat gave a short proof of the same fact, which replaced an earlier proof that was not valid [@aloise2009]. So no program is known that finds $W_2$ in time polynomial in $n$ and $p$ for all data.
+For given centres the best partition is easy to find (@prop:kmc-voronoi), and so are the best centres for a given partition (@prop:kmc-mean). The whole problem is hard. Dasgupta proved that the k-means problem with $k = 2$ is NP-hard when the dimension $p$ is part of the input [@dasgupta2008]. Aloise, Deshpande, Hansen and Popat gave a short proof of the same fact [@aloise2009]. An earlier proof by Drineas, Frieze, Kannan, Vempala and Vinay was not valid. So no program is known that finds $W_2$ in time polynomial in $n$ and $p$ for all data.
 
-Some special cases are easy. On the line, $p = 1$, each Voronoi cell is an interval, so an optimal cluster is a run of consecutive points in sorted order. Dynamic programming over the sorted points then finds $W_k$ in $O(k n^2)$ operations. For fixed $k$ and $p$ the number of Voronoi partitions of $n$ points is polynomial in $n$, and a search over them is exact but slow. In practice, programs use the fast local search of the next section.
+Some special cases are easy. On the line, $p = 1$, each Voronoi cell is an interval, so an optimal cluster is a run of consecutive points in sorted order. Dynamic programming over the sorted points then finds $W_k$ in $O(k n^2)$ operations. In practice, programs use the fast local search of the next section.
 
 ::: check chk:kmc-problem
 1. Three points on the line sit at 0, 1 and 5. Find $W$ of the partition $\{0, 1\}, \{5\}$ in two ways, by the mean and by @eq:kmc-pairs.
