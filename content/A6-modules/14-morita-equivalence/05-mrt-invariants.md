@@ -2,14 +2,14 @@
 title: Morita invariants of rings
 ---
 
-A property of rings is **Morita invariant** when $R \sim S$ and $R$ has the property give that $S$ has it. By @thm:mrt-keeps and the fact that each $S$-module is $F$ of an $R$-module, "each module is semisimple" is Morita invariant. This section finds more invariants: the center and the lattice of ideals.
+A property of rings is Morita invariant when $R \sim S$ and $R$ has the property give that $S$ has it. By @thm:mrt-keeps and the fact that each $S$-module is $F$ of an $R$-module, "each module is semisimple" is Morita invariant. This section finds more invariants: the center and the lattice of ideals.
 
 ## The center
 
 The center $Z(R)$ can be read from the category $R\text{-Mod}$.
 
 ::: lemma lem:mrt-center-functor (The center from the module category)
-Let $\mathcal{Z}(R)$ be the set of [[natural-transformation|natural transformations]] $\alpha$ from the identity functor of $R\text{-Mod}$ to itself, a ring under addition and composition. Then $a \mapsto (m \mapsto am)$ is a ring isomorphism $Z(R) \to \mathcal{Z}(R)$, with inverse $\alpha \mapsto \alpha_R(1)$.
+Let $\mathcal{Z}(R)$ be the set of natural transformations $\alpha$ from the identity functor of $R\text{-Mod}$ to itself, a ring under addition and composition. Then $a \mapsto (m \mapsto am)$ is a ring isomorphism $Z(R) \to \mathcal{Z}(R)$, with inverse $\alpha \mapsto \alpha_R(1)$.
 :::
 
 ::: proof

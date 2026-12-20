@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Morita proved the theorems of this chapter in 1958 [@morita1958], in a paper on dualities of module categories for rings with a minimum condition, and for general rings. Bass gave the form with progenerators and the pair of bimodules of @exr:mrt-bass1968 in his book on algebraic K-theory [@bass1968, Chapter II]. Gabriel and Mitchell later described the abelian categories that are equivalent to module categories, as in @sec:mrt-link-f6.
+Morita proved the theorems of this chapter in 1958 [@morita1958], in a paper on dualities of module categories for rings with a minimum condition, and for general rings. Bass gave the form with progenerators and the pair of bimodules of @exr:mrt-bass1968 in his book on algebraic K-theory [@bass1968, Chapter II]. Gabriel and Mitchell later described the abelian categories that are equivalent to module categories.
 
 ## Where it goes
 

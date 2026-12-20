@@ -2,13 +2,13 @@
 title: Modules over a matrix ring
 ---
 
-Chapter 3 found the module $k^n$ of columns over $M_n(k)$ (@prop:proj-columns), and Chapter 10 showed that each module over $M_n(k)$ is a sum of copies of it. This section shows more: a module over $M_n(R)$ is a module over $R$, written $n$ times.
+Chapter 3 found the module $k^n$ of columns over $M_n(k)$ (@prop:proj-columns), and Chapter 10 showed that each module over $M_n(k)$ is a sum of copies of it. This section shows that a module over $M_n(R)$ is $n$ copies of a module over $R$.
 
 ## Two copies of one space
 
 Let $S = M_2(k)$ and let $N$ be a left $S$-module. The idempotents $E_{11}$ and $E_{22}$ have sum $1$ and product $0$, so $N = E_{11}N \oplus E_{22}N$. Put $V = E_{11}N$. Since $E_{21}E_{11} = E_{22}E_{21}$, the matrix $E_{21}$ maps $V$ into $E_{22}N$, and $E_{12}$ maps back, with $E_{12}E_{21} = E_{11}$ and $E_{21}E_{12} = E_{22}$. So $N = V \oplus E_{21}V$, and with $w = E_{21}v'$ we write each element as a column $(v, v')$ with $v, v' \in V$. Then
 $$ \begin{bmatrix} a & b \\ c & d \end{bmatrix} \begin{bmatrix} v \\ v' \end{bmatrix} = \begin{bmatrix} av + bv' \\ cv + dv' \end{bmatrix} . $$
-The space $V$ fixes $N$, and $N$ is two copies of $V$ (@fig:mrt-columns). For $N = S$, the space $V = E_{11}S$ is the set of matrices with second row $0$, a plane.
+So $N$ is two copies of $V$ (@fig:mrt-columns).
 
 ::: figure fig:mrt-columns {fig=a6-mrt-columns width=0.85}
 A module $N$ over $M_2(k)$ is $V \oplus E_{21}V$ with $V = E_{11}N$. The matrix $E_{21}$ carries the first copy of $V$ onto the second, and $E_{12}$ carries it back. For $N = k^2$ the space $V$ is the line $ke_1$.

@@ -9,7 +9,7 @@ Over a left Artinian ring, each Morita class holds a smallest ring, in which no 
 Let $R$ be left Artinian. By @thm:flen-krull-schmidt and @thm:lmod-summands-idempotents, $R = Re_1 \oplus \dots \oplus Re_m$ with complete orthogonal [[primitive-idempotent|primitive idempotents]] $e_i$. The $Re_i$ are the [[principal-indecomposable-module|principal indecomposable modules]] (@def:jrad-principal-indecomposable), and @thm:flen-krull-schmidt shows that their isomorphism classes, with multiplicities, do not depend on the choice of the $e_i$.
 
 ::: definition def:mrt-basic-algebra (Basic ring)
-A left Artinian ring $R$ is **[[basic-algebra|basic]]** when, in a decomposition $R = Re_1 \oplus \dots \oplus Re_m$ into principal indecomposable modules, no two of the $Re_i$ are isomorphic. A basic algebra over a field is a basic ring that is a finite dimensional algebra.
+A left Artinian ring $R$ is **basic** when, in a decomposition $R = Re_1 \oplus \dots \oplus Re_m$ into principal indecomposable modules, no two of the $Re_i$ are isomorphic. A basic algebra over a field is a basic ring that is a finite dimensional algebra.
 :::
 
 A division ring is basic, with $m = 1$, and so is a product of division rings. The ring $M_2(k)$ is not basic: $M_2(k)E_{11} \cong M_2(k)E_{22}$, as both are the column module $k^2$.
@@ -32,7 +32,7 @@ We call $eRe$ the **basic ring** of $R$. @exr:mrt-basic-unique shows that it doe
 ::: example ex:mrt-basic-examples (Basic rings)
 1. Let $R = M_2(k) \times k$. The idempotents $(E_{11}, 0)$, $(E_{22}, 0)$, $(0, 1)$ are complete, orthogonal and primitive, and the first two give isomorphic modules. With $e = (E_{11}, 1)$, $eRe = kE_{11} \times k \cong k \times k$. So $M_2(k) \times k \sim k \times k$, as in @ex:mrt-product.
 2. Let $\Lambda = T_2(k)$. The modules $\Lambda E_{11} = kE_{11}$ and $\Lambda E_{22} = kE_{12} + kE_{22}$ have dimensions $1$ and $2$, so they are not isomorphic, and $\Lambda$ is basic. Here $e = 1$, and neither $E_{11}$ nor $E_{22}$ is full, by @ex:mrt-triangular-not-full.
-3. The path algebra $kA_2$ of the quiver $1 \xrightarrow{a} 2$ is isomorphic to $\Lambda$ by $e_1 \mapsto E_{22}$, $e_2 \mapsto E_{11}$, $a \mapsto E_{12}$, so it is basic. Each path algebra $kQ$ of a finite quiver without oriented cycles is basic: its modules $kQe_v$ have the paths that start at $v$ as a basis, and $\operatorname{Hom}(kQe_v, kQe_w) \cong e_vkQe_w$ (@prop:mrt-full-idempotent) is spanned by the paths from $w$ to $v$, so $kQe_v \cong kQe_w$ needs paths both ways, and then $v = w$. Also $e_vkQe_v = ke_v$, so $kQe_v$ is indecomposable.
+3. The path algebra $kA_2$ of the quiver $1 \xrightarrow{a} 2$ is isomorphic to $\Lambda$ by $e_1 \mapsto E_{22}$, $e_2 \mapsto E_{11}$, $a \mapsto E_{12}$, so it is basic. Each path algebra $kQ$ of a finite quiver without oriented cycles is basic. Its module $kQe_v$ has the paths that start at $v$ as a basis. The space $\operatorname{Hom}(kQe_v, kQe_w) \cong e_vkQe_w$ (@prop:mrt-full-idempotent) is spanned by the paths from $w$ to $v$. So $kQe_v \cong kQe_w$ needs paths both ways, and then $v = w$. Also $e_vkQe_v = ke_v$, so $kQe_v$ is indecomposable.
 :::
 
 @fig:mrt-basic shows these rings by quivers: one vertex for each principal indecomposable module up to isomorphism.

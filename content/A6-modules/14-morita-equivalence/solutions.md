@@ -75,7 +75,7 @@ By @prop:proj-crt-summands, $R = 3R \oplus 4R$ with $3R \cong \mathbb{Z}/2$ and 
 :::
 
 ::: solution exr:mrt-t3
-The key step is $E_{ai}E_{ii}E_{ib} = E_{ab}$, where $E_{ai} \in \Lambda$ needs $a \leq i$ and $E_{ib} \in \Lambda$ needs $i \leq b$. So $\Lambda E_{ii}\Lambda$ is spanned by the $E_{ab}$ with $a \leq i \leq b$:
+The main step is $E_{ai}E_{ii}E_{ib} = E_{ab}$, where $E_{ai} \in \Lambda$ needs $a \leq i$ and $E_{ib} \in \Lambda$ needs $i \leq b$. So $\Lambda E_{ii}\Lambda$ is spanned by the $E_{ab}$ with $a \leq i \leq b$:
 
 - $\Lambda E_{11}\Lambda$: $E_{11}, E_{12}, E_{13}$, the first row;
 - $\Lambda E_{22}\Lambda$: $E_{12}, E_{13}, E_{22}, E_{23}$;
@@ -96,7 +96,7 @@ Let $F$, $G$ be an equivalence between $R\text{-Mod}$ and $S\text{-Mod}$, and le
 :::
 
 ::: solution exr:mrt-local
-By @thm:mrt-morita and @exr:mrt-converse, the rings Morita equivalent to $R$ are the rings $\operatorname{End}_R(P)^{\mathrm{op}}$ with $P$ a progenerator. The key step: by @prop:jrad-local-free, $P$ is free, $P \cong R^n$, and $n \geq 1$ since $0$ is not a generator. Then @thm:lmod-end-free and the transpose give $\operatorname{End}_R(R^n)^{\mathrm{op}} \cong M_n(R^{\mathrm{op}})^{\mathrm{op}} \cong M_n(R)$.
+By @thm:mrt-morita and @exr:mrt-converse, the rings Morita equivalent to $R$ are the rings $\operatorname{End}_R(P)^{\mathrm{op}}$ with $P$ a progenerator. The main step: by @prop:jrad-local-free, $P$ is free, $P \cong R^n$, and $n \geq 1$ since $0$ is not a generator. Then @thm:lmod-end-free and the transpose give $\operatorname{End}_R(R^n)^{\mathrm{op}} \cong M_n(R^{\mathrm{op}})^{\mathrm{op}} \cong M_n(R)$.
 :::
 
 ::: solution exr:mrt-trace
@@ -115,7 +115,7 @@ Let $F \colon R\text{-Mod} \to S\text{-Mod}$ be an equivalence of left Artinian 
 For a left $R$-module $M$, $\operatorname{Hom}_R(M, P)$ is a right $S$-module with $(f \cdot s)(m) = s(f(m))$. Here $\operatorname{Hom}_R(R, P) \cong P_S$ by $f \mapsto f(1)$, and $\operatorname{Hom}_R(P, P) = S_S$.
 
 1. $R$ is a summand of $P^n$, so $P_S = \operatorname{Hom}_R(R, P)$ is a summand of $\operatorname{Hom}_R(P^n, P) \cong S^n$: finitely generated and projective. $P$ is a summand of $R^m$, so $S_S = \operatorname{Hom}_R(P, P)$ is a summand of $\operatorname{Hom}_R(R^m, P) \cong P^m$, and $P_S$ is a generator.
-2. The key step is the map $\alpha_M \colon M \to \operatorname{Hom}_S(\operatorname{Hom}_R(M, P), P)$, $m \mapsto (f \mapsto f(m))$. It is natural and additive in $M$, and $\alpha_R$ is $r \mapsto (p \mapsto rp)$ under $\operatorname{Hom}_R(R, P) \cong P$. For $M = P$ the target is $\operatorname{Hom}_S(S_S, P_S) \cong P$ by $\varphi \mapsto \varphi(1)$, and $\alpha_P(p)$ goes to $p$; so $\alpha_P$ is bijective. Then $\alpha$ is bijective on $P^n$ and on each summand of $P^n$, in particular on $R$. The map $r \mapsto (p \mapsto rp)$ is multiplicative, so it is a ring isomorphism.
+2. The main step is the map $\alpha_M \colon M \to \operatorname{Hom}_S(\operatorname{Hom}_R(M, P), P)$, $m \mapsto (f \mapsto f(m))$. It is natural and additive in $M$, and $\alpha_R$ is $r \mapsto (p \mapsto rp)$ under $\operatorname{Hom}_R(R, P) \cong P$. For $M = P$ the target is $\operatorname{Hom}_S(S_S, P_S) \cong P$ by $\varphi \mapsto \varphi(1)$, and $\alpha_P(p)$ goes to $p$; so $\alpha_P$ is bijective. Then $\alpha$ is bijective on $P^n$ and on each summand of $P^n$, in particular on $R$. The map $r \mapsto (p \mapsto rp)$ is multiplicative, so it is a ring isomorphism.
 :::
 
 ::: solution exr:mrt-bass1968

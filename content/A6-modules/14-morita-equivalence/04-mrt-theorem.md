@@ -10,7 +10,7 @@ Let $P$ be a left $R$-module, $E = \operatorname{End}_R(P)$ and $S = E^{\mathrm{
 $$ H = \operatorname{Hom}_R(P, -) \colon R\text{-Mod} \to S\text{-Mod}, \qquad T = P \otimes_S - \colon S\text{-Mod} \to R\text{-Mod} , $$
 and two natural maps
 $$ \mu_M \colon P \otimes_S \operatorname{Hom}_R(P, M) \to M, \ p \otimes f \mapsto f(p), \qquad \nu_N \colon N \to \operatorname{Hom}_R(P, P \otimes_S N), \ \nu_N(n)(p) = p \otimes n . $$ {#eq:mrt-unit-counit}
-The map $\mu_M$ is well defined, since $(p \cdot s, f)$ and $(p, sf)$ both go to $f(s(p))$. The map $\nu_N$ is $S$-linear, since $\nu_N(sn)$ and $s\nu_N(n)$ both send $p$ to $p \cdot s \otimes n$. These are the counit and the unit of the adjunction of @thm:hadj-adjunction (@sec:mrt-link-f6).
+The map $\mu_M$ is well defined, since $(p \cdot s, f)$ and $(p, sf)$ both go to $f(s(p))$. The map $\nu_N$ is $S$-linear, since $\nu_N(sn)$ and $s\nu_N(n)$ both send $p$ to $p \cdot s \otimes n$. These are the counit and the unit of the adjunction of @thm:hadj-adjunction.
 
 ## The theorem
 

@@ -9,16 +9,16 @@ title: Equivalences of module categories
 Write $R\text{-Mod}$ for the category of left $R$-modules. A functor $F \colon R\text{-Mod} \to S\text{-Mod}$ is additive when $F(f + g) = F(f) + F(g)$ for all $f, g \colon M \to M'$.
 
 ::: definition def:mrt-equivalence (Morita equivalence)
-Rings $R$ and $S$ are **[[morita-equivalence|Morita equivalent]]** when there are additive functors $F \colon R\text{-Mod} \to S\text{-Mod}$ and $G \colon S\text{-Mod} \to R\text{-Mod}$ and [[natural-isomorphism|natural isomorphisms]] $\eta \colon 1 \to GF$ and $\varepsilon \colon FG \to 1$. Then $F$ and $G$ are **equivalences**. For algebras over a commutative ring $k$, the rings are Morita equivalent over $k$ when $F$ and $G$ can be chosen $k$-linear on each set of maps. We write $R \sim S$.
+Rings $R$ and $S$ are **Morita equivalent** when there are additive functors $F \colon R\text{-Mod} \to S\text{-Mod}$ and $G \colon S\text{-Mod} \to R\text{-Mod}$ and natural isomorphisms $\eta \colon 1 \to GF$ and $\varepsilon \colon FG \to 1$. Then $F$ and $G$ are equivalences. For algebras over a commutative ring $k$, the rings are Morita equivalent over $k$ when $F$ and $G$ can be chosen $k$-linear on each set of maps. We write $R \sim S$.
 :::
 
-This is an [[equivalence-of-categories]] in the sense of @def:eqv-equivalence, with additive functors. In Mathlib, `MoritaEquivalence R A B` holds an equivalence `ModuleCat A ≌ ModuleCat B` that is linear over the base ring `R`, and `IsMoritaEquivalent R A B` says that one exists. Isomorphic rings are Morita equivalent, and so is $R$ with $M_n(R)$ by @thm:mrt-matrix. The relation is reflexive, symmetric and transitive, since natural isomorphisms compose. Mathlib has these four facts as `IsMoritaEquivalent.refl`, `symm`, `trans` and `IsMoritaEquivalent.matrix`.
+This is an equivalence of categories in the sense of @def:eqv-equivalence, with additive functors. In Mathlib, `MoritaEquivalence R A B` holds an equivalence `ModuleCat A ≌ ModuleCat B` that is linear over the base ring `R`, and `IsMoritaEquivalent R A B` says that one exists. Isomorphic rings are Morita equivalent, and so is $R$ with $M_n(R)$ by @thm:mrt-matrix. The relation is reflexive, symmetric and transitive, since natural isomorphisms compose. Mathlib has these four facts as `IsMoritaEquivalent.refl`, `symm`, `trans` and `IsMoritaEquivalent.matrix`.
 
-Fix an equivalence $F$, $G$, $\eta$, $\varepsilon$. For $f \colon M \to M'$ the naturality of $\eta$ says $GF(f) = \eta_{M'} f \eta_M^{-1}$. So $F(f) = 0$ gives $f = 0$, and $F$ is injective on each set of maps. For $h \colon FM \to FM'$, put $f = \eta_{M'}^{-1}G(h)\eta_M$. Then $GF(f) = G(h)$, and $G$ is injective on maps by the same reason with $\varepsilon$, so $F(f) = h$. Thus $F$ is [[fully-faithful-functor|fully faithful]]: it gives bijections $\operatorname{Hom}_R(M, M') \to \operatorname{Hom}_S(FM, FM')$, which are additive. Each $S$-module $N$ is isomorphic to $F(GN)$ by $\varepsilon_N$.
+Fix an equivalence $F$, $G$, $\eta$, $\varepsilon$. For $f \colon M \to M'$ the naturality of $\eta$ says $GF(f) = \eta_{M'} f \eta_M^{-1}$. So $F(f) = 0$ gives $f = 0$, and $F$ is injective on each set of maps. For $h \colon FM \to FM'$, put $f = \eta_{M'}^{-1}G(h)\eta_M$. Then $GF(f) = G(h)$, and $G$ is injective on maps by the same reason with $\varepsilon$, so $F(f) = h$. Thus $F$ is fully faithful: it gives bijections $\operatorname{Hom}_R(M, M') \to \operatorname{Hom}_S(FM, FM')$, which are additive. Each $S$-module $N$ is isomorphic to $F(GN)$ by $\varepsilon_N$.
 
 ## What an equivalence keeps
 
-A property of modules is **Morita invariant** when each equivalence $F$ maps the modules with the property to modules with the property.
+A property of modules is Morita invariant when each equivalence $F$ maps the modules with the property to modules with the property.
 
 ::: theorem thm:mrt-keeps (Equivalences keep the module theory)
 Let $F \colon R\text{-Mod} \to S\text{-Mod}$ be an equivalence with $G$, $\eta$, $\varepsilon$ as above, and let $f \colon M \to M'$ be $R$-linear.
