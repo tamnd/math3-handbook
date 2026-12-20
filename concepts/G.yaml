@@ -5351,3 +5351,102 @@
     vi: [các không gian thấu kính]
   home: G5/04-covering-spaces/04-covr-deck
   prerequisites: [covering-space-action, orbit-space]
+- id: cw-complex
+  term:
+    en: CW complex
+    vi: CW phức
+  forms:
+    en: [CW complexes, CW structure]
+    vi: [các CW phức]
+  home: G5/05-cw-complexes-surfaces/02-cw-complexes
+  prerequisites: [cell-attachment, final-topology, hausdorff-space]
+- id: cw-skeleton
+  term:
+    en: n-skeleton of a CW complex
+    vi: khung n chiều của CW phức
+  forms:
+    en: [$n$-skeleton, n-skeleton, $n$-skeleta, n-skeleta]
+    vi: [khung n chiều]
+  home: G5/05-cw-complexes-surfaces/02-cw-complexes
+  prerequisites: [cw-complex]
+- id: characteristic-map
+  term:
+    en: characteristic map
+    vi: ánh xạ đặc trưng
+  forms:
+    en: [characteristic maps]
+    vi: [các ánh xạ đặc trưng]
+  home: G5/05-cw-complexes-surfaces/02-cw-complexes
+  prerequisites: [cw-complex, cell-attachment]
+- id: attaching-map
+  term:
+    en: attaching map
+    vi: ánh xạ dán
+  forms:
+    en: [attaching maps]
+    vi: [các ánh xạ dán]
+  home: G5/05-cw-complexes-surfaces/02-cw-complexes
+  prerequisites: [cw-complex, cell-attachment]
+- id: cw-subcomplex
+  term:
+    en: subcomplex of a CW complex
+    vi: phức con của CW phức
+  forms:
+    en: [subcomplex, subcomplexes]
+    vi: [phức con]
+  home: G5/05-cw-complexes-surfaces/02-cw-complexes
+  prerequisites: [cw-complex]
+- id: complex-projective-space
+  term:
+    en: complex projective space
+    vi: không gian xạ ảnh phức
+  forms:
+    en: [complex projective spaces]
+    vi: [các không gian xạ ảnh phức]
+  home: G5/05-cw-complexes-surfaces/02-cw-complexes
+  prerequisites: [quotient-topology, cw-complex]
+- id: closed-manifold
+  term:
+    en: closed manifold
+    vi: đa tạp đóng
+  forms:
+    en: [closed manifolds, closed surface, closed surfaces]
+    vi: [các đa tạp đóng, mặt đóng]
+  home: G5/05-cw-complexes-surfaces/05-cw-surfaces
+  prerequisites: [topological-manifold, top-compact-space]
+- id: klein-bottle
+  term:
+    en: Klein bottle
+    vi: chai Klein
+  forms:
+    en: [Klein bottles]
+    vi: [các chai Klein]
+  home: G5/05-cw-complexes-surfaces/05-cw-surfaces
+  prerequisites: [quotient-topology, closed-manifold]
+- id: surface-word
+  term:
+    en: word of a polygon
+    vi: từ của một đa giác
+  forms:
+    en: [words of polygons, word of the polygon]
+    vi: [các từ của đa giác]
+  home: G5/05-cw-complexes-surfaces/05-cw-surfaces
+  prerequisites: [quotient-topology, closed-manifold]
+- id: connected-sum
+  term:
+    en: connected sum
+    vi: tổng liên thông
+  forms:
+    en: [connected sums]
+    vi: [các tổng liên thông]
+  home: G5/05-cw-complexes-surfaces/05-cw-surfaces
+  prerequisites: [closed-manifold, adjunction-space]
+- id: surface-classification-theorem
+  term:
+    en: classification theorem for surfaces
+    vi: định lý phân loại mặt
+  forms:
+    en: [classification of closed surfaces]
+    vi: [phân loại mặt]
+  home: G5/05-cw-complexes-surfaces/06-cw-classification
+  prerequisites: [closed-manifold, surface-word, connected-sum]

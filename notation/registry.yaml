@@ -1540,6 +1540,8 @@ symbols:
         scope: G3/10-global-gauss-bonnet
       - meaning: the Euler characteristic of a manifold M, the alternating sum of its Betti numbers
         scope: G4/10-de-rham
+      - meaning: the Euler characteristic of a word and of a closed surface
+        scope: G5/05-cw-complexes-surfaces
   - latex: "\\chi'(.)"
     meaning: the chromatic index of a graph G, the least k for which G has a proper edge coloring with k colors
     concept: chromatic-index
@@ -6357,4 +6359,42 @@ symbols:
     volume: G5
   - latex: '\mathrm{UConf}_n'
     meaning: the space of the sets of n points in the plane
+    volume: G5
+  # G5 Algebraic Topology, Chapter 5
+  - latex: 'X^n'
+    meaning: the n-skeleton of a CW complex X
+    concept: cw-skeleton
+    volume: G5
+  - latex: '\Phi_\alpha'
+    meaning: the characteristic map of the cell e_alpha
+    concept: characteristic-map
+    volume: G5
+  - latex: '\varphi_\alpha'
+    meaning: the attaching map of the cell e_alpha
+    concept: attaching-map
+    volume: G5
+  - latex: '\mathbb{C}P^n'
+    meaning: the complex projective space of the complex lines in C^(n+1)
+    concept: complex-projective-space
+    volume: G5
+  - latex: 'S^\infty'
+    meaning: the union of the spheres S^n, with the weak topology
+    volume: G5
+  - latex: '\mathbb{R}P^\infty'
+    meaning: the union of the real projective spaces RP^n, with the weak topology
+    volume: G5
+  - latex: '\mathbb{C}P^\infty'
+    meaning: the union of the complex projective spaces CP^n, with the weak topology
+    volume: G5
+  - latex: 'X_w'
+    meaning: the surface of a word w of a polygon
+    concept: surface-word
+    volume: G5
+  - latex: 'X_W'
+    meaning: the surface of a family W of words
+    concept: surface-word
+    volume: G5
+  - latex: '. \# .'
+    meaning: the connected sum of two closed surfaces
+    concept: connected-sum
     volume: G5
