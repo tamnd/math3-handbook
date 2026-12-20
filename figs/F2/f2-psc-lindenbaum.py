@@ -66,7 +66,7 @@ def lindenbaum(c):
         col = "accent" if ok else "muted"
         c.label((x, yf), rf"\varphi_{n} = {f}", pos="center", size="small", color="ink")
         if ok:
-            c.rounded_rect(x - 0.55, ys - 0.22, x + 0.55, ys + 0.22, 0.1, color="accent", width=0.5)
+            c.rounded_rect(x - 0.72, ys - 0.22, x + 0.72, ys + 0.22, 0.1, color="accent", width=0.5)
             c.text((x, ys), "added", size="footnotesize", color="accent")
         else:
             c.text((x, ys), "skipped", size="footnotesize", color="muted")

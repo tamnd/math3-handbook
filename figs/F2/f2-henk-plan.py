@@ -24,7 +24,7 @@ H_IN = 1.05
 def plan(c):
     W, H = (FULL - 0.12) * 2.54, (H_IN - 0.12) * 2.54
     c.view(0, W, 0, H)
-    bw, gap = 2.22, 0.5
+    bw, gap = 2.30, 0.4
     x0 = (W - 5 * bw - 4 * gap) / 2
     y0, y1 = 0.75, H - 0.05
     for k, (t, s) in enumerate(NODES):

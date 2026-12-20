@@ -6,6 +6,8 @@ when one is false, and stops at the first node of depth 3. It checks the six vis
 the caption, and that the node 1 is cut by not p.
 """
 
+import math
+
 from mhb.figlib import WIDE, figure
 
 VARS = ["p", "q", "r"]
@@ -67,9 +69,13 @@ def partial(c):
         on = FOUND.startswith(s)
         visited = s in VISIT
         col = "accent" if on else ("ink" if visited else "light")
-        c.segment((px + (x - px) * 0.1, py - 0.2), (x - (x - px) * 0.1, y + 0.25), color=col,
-                  width=1.2 if on else 0.5)
-        c.label(((px + x) / 2 + (0.15 if s[-1] == "1" else -0.15), (py + y) / 2), s[-1], pos="center",
+        ax, ay, bx, by = px + (x - px) * 0.1, py - 0.2, x - (x - px) * 0.1, y + 0.25
+        c.segment((ax, ay), (bx, by), color=col, width=1.2 if on else 0.5)
+        # the bit goes on the outer side of its edge, square to it
+        dx, dy = bx - ax, by - ay
+        n = math.hypot(dx, dy)
+        nx, ny = ((dy, -dx) if s[-1] == "0" else (-dy, dx))
+        c.label(((ax + bx) / 2 + 0.24 * nx / n, (ay + by) / 2 + 0.24 * ny / n), s[-1], pos="center",
                 size="scriptsize", color="muted")
     for s, (x, y) in P.items():
         on = FOUND.startswith(s)
