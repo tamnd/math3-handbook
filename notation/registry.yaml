@@ -6453,6 +6453,9 @@ symbols:
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
+    local:
+      - scope: C5/08-mixture-models
+        meaning: the soft count N_j of component j, the sum of its responsibilities
   - latex: '. \ast_{.} .'
     meaning: the amalgamated free product G_1 *_H G_2 of two groups over H
     concept: amalgamated-free-product
