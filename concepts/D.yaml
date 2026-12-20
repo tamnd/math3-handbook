@@ -4281,10 +4281,9 @@
 - id: first-moment-method
   term:
     en: first moment method
-    vi: phương pháp moment bậc nhất
+    vi: phương pháp mômen bậc nhất
   forms:
     en: [the first moment method]
-    vi: [phương pháp mômen bậc nhất]
   home: D4/01-first-moment/02-fmm-principle
   prerequisites: [probabilistic-method, linearity-of-expectation, indicator-variable]
 - id: hypergraph
@@ -4313,4 +4312,4 @@
     en: [property B of a hypergraph]
     vi: [tính chất B của siêu đồ thị]
   home: D4/01-first-moment/03-fmm-property-b
-  prerequisites: [uniform-hypergraph, monochromatic]
+  prerequisites: [hypergraph, monochromatic]

@@ -1764,6 +1764,9 @@ symbols:
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
     volume: D1
+    local:
+      - meaning: the quadratic residue tournament on the residues modulo a prime p
+        scope: D4/01-first-moment
   - latex: 'V(.)'
     meaning: the vertex set of a graph G
     concept: graph-vertex

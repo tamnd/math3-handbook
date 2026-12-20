@@ -33,10 +33,10 @@ $$
 For $n = 17$ this is $2380/32 = 74.375$. So some coloring of $K_{17}$ has at most 74 monochromatic $K_4$, and some coloring has at least 75. @fig:fmm-mean compares this mean with the truth.
 
 ::: figure fig:fmm-mean {fig=d4-fmm-mean width=0.95}
-The number $X$ of monochromatic $K_4$ in colorings of $K_{17}$. (a) The Paley coloring, with the vertices $0, \dots, 16$: the edge $\{i, j\}$ is red when $i - j$ is a nonzero square modulo 17, and blue otherwise. It has no monochromatic $K_4$. (b) The law of $X$ in 2000 random colorings, with the mean $\mathbb{E} X = 74.375$ dashed. The sample has no coloring with $X = 0$.
+The number $X$ of monochromatic $K_4$ in colorings of $K_{17}$. (a) The Paley coloring, with the vertices $0, \dots, 16$: the edge $\{i, j\}$ is red when $i - j$ is a nonzero square modulo 17, and blue otherwise. It has no monochromatic $K_4$. (b) The law of $X$ in 2000 random colorings (numpy seed 2), with the mean $\mathbb{E} X = 74.375$ dashed. The sample has no coloring with $X = 0$.
 :::
 
-The gap is large. Since $R(4,4) = 18$, some coloring of $K_{17}$ has no monochromatic $K_4$, and the Paley coloring is one. A random coloring is far from it: in the sample of 2000 colorings, the fewest monochromatic $K_4$ is 31. The first moment method gives the value 74 and no better. To prove that $X$ can be zero, we need a mean below 1, and here the mean is above 1 for every $n \ge 7$.
+The gap is large. Since $R(4,4) = 18$, some coloring of $K_{17}$ has no monochromatic $K_4$, and the Paley coloring is one. A random coloring is far from it: in the sample of 2000 colorings (numpy seed 2), the fewest monochromatic $K_4$ is 31. The first moment method gives the value 74 and no better. To prove that $X$ can be zero, we need a mean below 1, and here the mean is above 1 for every $n \ge 7$.
 
 ## Ramsey numbers
 
@@ -66,7 +66,7 @@ The bound on $n$ says $e n \, 2^{-(k-1)/2}/k \le 2^{-1/k}$, so the right side is
 The largest such $n$ is the integer part of $2^{-1/k} k 2^{k/2}/(e\sqrt 2)$, which is at least this number minus 1. Since $2^{-1/k} \to 1$, we get $R(k,k) > (1 + o(1)) k 2^{k/2}/(e\sqrt 2)$.
 :::
 
-The new bound is larger than $2^{k/2}$ by the factor $k/(e\sqrt 2) \approx 0.26 k$, so it wins for $k \ge 4$. @fig:fmm-ramsey compares the bounds. The exact mean @eq:fmm-ramsey-mean does a little better than the proposition: the largest $n$ with $\mathbb{E} X < 1$ is $6$, $11$, $17$ and $27$ for $k = 4, 5, 6, 7$, and $5817$ for $k = 20$.
+The curve $k 2^{k/2}/(e\sqrt 2)$ is larger than $2^{k/2}$ by the factor $k/(e\sqrt 2) \approx 0.26 k$, so the curve lies above $2^{k/2}$ for $k \ge 4$, and the proposition beats Erdős's bound from $k = 5$ on. @fig:fmm-ramsey compares the bounds. The exact mean @eq:fmm-ramsey-mean does a little better than the proposition: the largest $n$ with $\mathbb{E} X < 1$ is $6$, $11$, $17$ and $27$ for $k = 4, 5, 6, 7$, and $5817$ for $k = 20$.
 
 ::: figure fig:fmm-ramsey {fig=d4-fmm-ramsey width=0.85}
 Bounds for $R(k,k)$ on a logarithmic scale with base 2, for $k = 3, \dots, 20$. The dots are the largest $n$ with $\binom{n}{k} 2^{1 - \binom{k}{2}} < 1$. They follow the curve $k 2^{k/2}/(e\sqrt 2)$ of @prop:fmm-ramsey-sharper and stay above the dashed curve $2^{k/2}$. The upper curve is the bound $\binom{2k-2}{k-1}$ of @thm:ramsey-upper-bound. The hollow dots are $R(k,k) - 1$ for $k = 3, 4$, and the known range for $k = 5$.

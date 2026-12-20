@@ -6,7 +6,7 @@ The last application uses the mean in the other direction: a count is at least i
 
 ## Szele's theorem
 
-A [[hamiltonian-path|Hamiltonian path]] of a tournament is an order $v_1, \dots, v_n$ of all players in which $v_i$ beats $v_{i+1}$ for each $i$. Rédei proved that every tournament has one, and in fact an odd number of them (@thm:dig-redei). How many can a tournament have? The transitive tournament has exactly one. In 1943 Szele asked for the largest number, and he found the first lower bound with a random tournament [@szele1943]. It is one of the first uses of probability in combinatorics.
+A [[hamiltonian-path|Hamiltonian path]] of a tournament is an order $v_1, \dots, v_n$ of all players in which $v_i$ beats $v_{i+1}$ for each $i$. Rédei proved that every tournament has one (@thm:dig-redei), and in fact an odd number of them. How many can a tournament have? The transitive tournament has exactly one. In 1943 Szele asked for the largest number, and he found the first lower bound with a random tournament [@szele1943]. It is one of the first uses of probability in combinatorics.
 
 ::: proposition prop:fmm-szele (Szele)
 For every $n \ge 1$, some tournament on $n$ players has at least $n!/2^{n-1}$ Hamiltonian paths.

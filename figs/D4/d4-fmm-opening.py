@@ -37,9 +37,9 @@ def shrink(p, q, gap=0.13):
     return (p[0] + dx * gap / d, p[1] + dy * gap / d), (q[0] - dx * gap / d, q[1] - dy * gap / d)
 
 
-ALT = ("Two panels, each with seven dots on a circle labelled 0 to 6. (a) Arrows for all 21 games: each player beats "
+ALT = ("Two panels, each with seven dots on a circle labeled 0 to 6. (a) Arrows for all 21 games: each player beats "
        "the players 1, 2 and 4 steps further around. (b) Three pairs of players are colored, and from the common "
-       "winner of each pair two arrows of the same color point to the pair: 6 beats 0 and 1, 1 beats 2 and 4, and 2 "
+       "winner of each pair two arrows of the same color point to the pair: 6 beats 0 and 1, 0 beats 2 and 4, and 2 "
        "beats 3 and 6.")
 
 

@@ -16,7 +16,7 @@ A 2-uniform hypergraph is a simple graph. The lines of the plane through 7 point
 A hypergraph $H = (V, E)$ has **property B** if there is a coloring of $V$ in two colors, red and blue, such that no edge is monochromatic. Such a coloring is good for $H$.
 :::
 
-The name honours Felix Bernstein, who studied such colorings for families of infinite sets in 1908. A graph has property B exactly when it is a [[bipartite-graph|bipartite graph]]. Removing edges keeps property B, and adding edges can destroy it. So we ask how few edges a $k$-uniform hypergraph without property B can have.
+The name honors Felix Bernstein, who studied such colorings for families of infinite sets in 1908. A graph has property B exactly when it is a [[bipartite-graph|bipartite graph]]. Removing edges keeps property B, and adding edges can destroy it. So we ask how few edges a $k$-uniform hypergraph without property B can have.
 
 ::: definition def:fmm-m-k (The number $m(k)$)
 For $k \ge 2$, let $m(k)$ be the least number of edges of a $k$-uniform hypergraph without property B.
@@ -58,7 +58,7 @@ func RandomColoring(rng *rand.Rand, h Hypergraph, tries int) (red uint64, used i
 ```
 :::
 
-The test of the package takes a 5-uniform family of 15 random edges on 20 points, so the bound says each draw is good with probability at least $1/16$. In $10\,000$ runs the mean number of draws was about $2.27$. The bound $|E| \, 2^{1-k}$ counts a coloring with two bad edges twice, so the true probability of a good draw is much larger.
+The test of the package takes a 5-uniform family of 15 random edges on 20 points, so the bound says each draw is good with probability at least $1/16$. In $10\,000$ runs with the generator PCG(2, 0) the mean number of draws was about $2.27$. The bound $|E| \, 2^{1-k}$ counts a coloring with two bad edges twice, so the true probability of a good draw is much larger.
 
 ## A random hypergraph
 
@@ -102,7 +102,7 @@ The constant is $\sqrt e \ln 2/2 \approx 0.571$. So the two bounds for $m(k)$ di
 Bounds for $m(k)/2^k$ on a logarithmic scale with base 2, for $k = 2, \dots, 14$. The dashed line $1/2$ is the lower bound of @thm:fmm-property-b-lower. The dots are the number $m$ of the proof of @thm:fmm-property-b-upper, between the curves $k^2$ and $0.571 k^2$. The hollow dots are the true values $m(2) = 3$ and $m(3) = 7$.
 :::
 
-The proof works for each $k$, but it is crude for small $k$: it gives $m(2) \le 9$, $m(3) \le 42$ and $m(4) \le 145$. The test of the package draws random families of 3-sets on $v = 10$ points. Of 1000 families with 42 edges, 944 had no property B. Of 1000 families with 20 edges, 59 had none.
+The proof works for each $k$, but it is crude for small $k$: it gives $m(2) \le 9$, $m(3) \le 42$ and $m(4) \le 145$. The test of the package draws random families of 3-sets on $v = 10$ points with the generator PCG(3, 0). Of 1000 families with 42 edges, 944 had no property B. Of 1000 families with 20 edges, 59 had none.
 
 ## The Fano plane
 

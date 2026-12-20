@@ -40,11 +40,7 @@ The proof never used that all $A_i$ have one size. If $|A_i| = a_i$ and $|B_i| =
 $$
 \sum_{i=1}^{h} \binom{a_i + b_i}{a_i}^{-1} \le 1.
 $$ {#eq:fmm-lym}
-Take an antichain $\mathcal{F}$ of subsets of $\{1, \dots, n\}$, a family in which no set contains another, and the pairs $(A, \{1, \dots, n\} \setminus A)$ for $A \in \mathcal{F}$. Then $A \cap (\{1, \dots, n\} \setminus A')$ is empty exactly when $A \subseteq A'$, that is, when $A = A'$. So @eq:fmm-lym gives
-$$
-\sum_{A \in \mathcal{F}} \binom{n}{|A|}^{-1} \le 1,
-$$
-and since $\binom{n}{|A|} \le \binom{n}{\lfloor n/2 \rfloor}$, also $|\mathcal{F}| \le \binom{n}{\lfloor n/2 \rfloor}$. This is Sperner's theorem on antichains, with a proof of three lines.
+D7 draws the consequences for families of sets, among them the LYM inequality and Sperner's theorem.
 
 ## Independent sets by a random order
 
@@ -54,7 +50,7 @@ $$
 $$
 vertices, the [[caro-wei-bound|Caro-Wei bound]]. It has a proof by a random order of the vertices.
 
-Choose a uniformly random order of $V(G)$, and let $I$ be the set of the vertices that come before all their neighbours. Two adjacent vertices cannot both come before each other, so $I$ is independent. A vertex $v$ lies in $I$ when it comes first among the $\deg v + 1$ vertices of its closed neighbourhood. The order on these vertices is uniform, so $P(v \in I) = 1/(\deg v + 1)$. By @eq:fmm-mean-count,
+Choose a uniformly random order of $V(G)$, and let $I$ be the set of the vertices that come before all their neighbors. Two adjacent vertices cannot both come before each other, so $I$ is independent. A vertex $v$ lies in $I$ when it comes first among the $\deg v + 1$ vertices of its closed neighborhood. The order on these vertices is uniform, so $P(v \in I) = 1/(\deg v + 1)$. By @eq:fmm-mean-count,
 $$
 \mathbb{E}|I| = \sum_{v} \frac{1}{\deg v + 1},
 $$

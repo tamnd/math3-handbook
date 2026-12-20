@@ -69,9 +69,14 @@ func TestHamPaths(t *testing.T) {
 
 func TestSample(t *testing.T) {
 	rng := rand.New(rand.NewPCG(1, 0))
+	// Loose ranges around the counts of this seed: 1, 23, 952 and 4519.
+	want := map[int][2]int{7: {0, 10}, 10: {5, 60}, 15: {850, 1050}, 21: {4350, 4700}}
 	for _, n := range []int{7, 10, 15, 21} {
 		hits := SampleSk(rng, n, 2, 10000)
 		t.Logf("n = %d: %d of 10000 random tournaments have S_2", n, hits)
+		if hits < want[n][0] || hits > want[n][1] {
+			t.Fatalf("n = %d: %d tournaments with S_2, want %d to %d", n, hits, want[n][0], want[n][1])
+		}
 	}
 	rng = rand.New(rand.NewPCG(1, 0))
 	for _, n := range []int{8, 12, 16} {

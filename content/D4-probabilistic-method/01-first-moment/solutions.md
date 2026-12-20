@@ -65,7 +65,7 @@ $2^{-1/10} \cdot 10 \cdot 2^5/(e\sqrt 2) \approx 0.933 \cdot 320/3.844 \approx 7
 :::
 
 ::: solution exr:fmm-size-sk
-The numbers of players beating each player add up to $\binom{n}{2}$, so their mean is $(n-1)/2$, and some $v$ is beaten by at most $(n-1)/2$ players. Let $K \subseteq W$ have $k - 1$ players. The set $K \cup \{v\}$ has a common winner $w$ outside it. Then $w$ beats $v$, so $w \in W$, and $w$ beats all of $K$. So the tournament on $W$ has $S_{k-1}$.
+The numbers of players beating each player add up to $\binom{n}{2}$, so their mean is $(n-1)/2$, and some $v$ is beaten by at most $(n-1)/2$ players. Let $K \subseteq W$ have $k - 1$ players. The set $K \cup \{v\}$ has a common winner $w$ outside it. Then $w$ beats $v$, so $w \in W$, and $w$ beats all of $K$. Also $|W| \ge k$: otherwise $W \cup \{v\}$ lies in a $k$-set $K'$, and the common winner of $K'$ beats $v$, so it lies in $W \subseteq K'$, which is impossible. So the tournament on $W$ has $S_{k-1}$.
 
 Let $f(k)$ be the least number of players of a tournament with $S_k$. One or two players never have $S_1$, so $f(1) \ge 3$. The argument gives $f(k-1) \le (n-1)/2$, so $f(k) \ge 2f(k-1) + 1$. By induction $f(k) \ge 2^{k+1} - 1$. For $k = 2$ this is 7, which $Q_7$ attains.
 :::
@@ -95,7 +95,7 @@ The proof of @thm:fmm-property-b-upper uses only that each random $k$-set is mon
 :::
 
 ::: solution exr:fmm-critical-graphs
-Let $A_1, \dots, A_h$ be the edges, 2-sets of vertices, and let $B_i$ be a vertex cover of $b$ vertices of $G$ without $A_i$. Since $G$ has no cover of $b$ vertices, $B_i$ misses $A_i$. It meets every other edge $A_j$. So the pairs $(A_j, B_i)$ satisfy @thm:fmm-set-pairs with $a = 2$, and $h \le \binom{b+2}{2}$. The complete graph $K_{b+2}$ is sharp: its least cover has $b + 1$ vertices, and without one edge $\{x, y\}$ all vertices but $x$ and $y$ form a cover of $b$ vertices.
+Let $A_1, \dots, A_h$ be the edges, 2-sets of vertices, and let $B_i$ be a vertex cover of $b$ vertices of $G$ without $A_i$. Since $G$ has no cover of $b$ vertices, $B_i$ misses $A_i$. It meets every other edge $A_j$. So the pairs $(A_i, B_i)$ satisfy @thm:fmm-set-pairs with $a = 2$, and $h \le \binom{b+2}{2}$. The complete graph $K_{b+2}$ is sharp: its least cover has $b + 1$ vertices, and without one edge $\{x, y\}$ all vertices but $x$ and $y$ form a cover of $b$ vertices.
 :::
 
 ::: solution exr:fmm-multipartite

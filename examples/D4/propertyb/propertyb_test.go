@@ -54,11 +54,18 @@ func TestRandomColoring(t *testing.T) {
 		}
 		total += used
 	}
-	t.Logf("mean number of colorings drawn: %.4f", float64(total)/10000)
+	mean := float64(total) / 10000
+	t.Logf("mean number of colorings drawn: %.4f", mean)
+	// The text quotes 2.27 for this seed; the bound 1/(1 - 15/16) = 16 is far above it.
+	if mean < 2.1 || mean > 2.45 {
+		t.Fatalf("mean number of colorings drawn %.4f, want about 2.27", mean)
+	}
 }
 
 func TestRandomFamily(t *testing.T) {
 	rng := rand.New(rand.NewPCG(3, 0))
+	// The text quotes 59 for m = 20 and 944 for m = 42 with this seed.
+	want := map[int][2]int{20: {30, 90}, 30: {500, 620}, 42: {920, 965}}
 	for _, m := range []int{20, 30, 42} {
 		bad := 0
 		for s := 0; s < 1000; s++ {
@@ -67,6 +74,9 @@ func TestRandomFamily(t *testing.T) {
 			}
 		}
 		t.Logf("v = 10, k = 3, m = %d: %d of 1000 random families have no property B", m, bad)
+		if bad < want[m][0] || bad > want[m][1] {
+			t.Fatalf("m = %d: %d families without property B, want %d to %d", m, bad, want[m][0], want[m][1])
+		}
 	}
 }
 
@@ -94,4 +104,7 @@ func TestSplit(t *testing.T) {
 		}
 	}
 	t.Logf("%d of the 64 splits of the six colors work", good)
+	if good != 19 {
+		t.Fatalf("%d of the 64 splits work, want 19", good)
+	}
 }

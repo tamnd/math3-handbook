@@ -26,7 +26,7 @@ for order in permutations(G):
     ROWS.append((order, hold[0]))
 
 ALT = ("Six rows, one for each order of 1, 2 and 3. In each row the three numbers stand in that order; the first two "
-       "form the set A_i and are drawn in one color, the last is B_i in another color, and the row is labelled E_i "
+       "form the set A_i and are drawn in one color, the last is B_i in another color, and the row is labeled E_i "
        "with i the last number. Each row has exactly one event.")
 
 

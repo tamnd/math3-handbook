@@ -5,7 +5,7 @@ title: Tournaments with no small dominating set
 A [[tournament]] on $n$ players records the result of a round robin: for every two players $u \ne v$, exactly one of them beats the other (@def:dig-tournament). In the [[transitive-tournament|transitive tournament]] the players stand in a line and each player beats everyone below it (@def:dig-transitive-tournament). There the top $k$ players beat everyone else together. We ask for the opposite: a tournament in which no $k$ players can claim to be the best $k$.
 
 ::: definition def:fmm-property-sk (Property $S_k$)
-Let $k \ge 1$. A tournament $T$ has property $S_k$ if for every set $K$ of $k$ players there is a player outside $K$ who beats every player of $K$. A tournament with property $S_k$ is a **k-paradoxical tournament**.
+Let $1 \le k < n$. A tournament $T$ on $n$ players has property $S_k$ if for every set $K$ of $k$ players there is a player outside $K$ who beats every player of $K$. A tournament with property $S_k$ is a **k-paradoxical tournament**.
 :::
 
 The cyclic tournament on three players, in which $0$ beats $1$, $1$ beats $2$ and $2$ beats $0$, has property $S_1$: every player loses a game. Property $S_k$ gives $S_j$ for each $j < k$, since we can add players to a set of $j$ players until it has $k$ of them.
@@ -91,7 +91,7 @@ func Search(n, k int) (int, *Tournament) {
 The search over the $2^{15}$ tournaments on 6 players finds none with $S_2$. On 7 players it finds 240 of the $2^{21} = 2\,097\,152$ tournaments. The tournament of @fig:fmm-opening has $S_2$, and its automorphisms are the maps $x \mapsto ax + b$ with $a \in \{1, 2, 4\}$, so 21 of them. It has $7!/21 = 240$ labeled copies, and these are all the tournaments that the search finds. So 7 players are needed for $S_2$, and one tournament does the job (@fig:fmm-tournament-search). A short count in @exr:fmm-size-sk shows that $S_k$ needs at least $2^{k+1} - 1$ players.
 
 ::: figure fig:fmm-tournament-search {fig=d4-fmm-tournament-search width=0.95}
-Tournaments with property $S_2$. (a) The first tournament on 7 players that @alg:fmm-tournament-search finds; it is a relabeling of the tournament of @fig:fmm-opening. (b) The fraction of random tournaments on $n$ players with $S_2$, from $10\,000$ samples for each $n$, and the lower bound $1 - \binom{n}{2} (3/4)^{n-2}$ of the union bound, which is positive from $n = 21$ on.
+Tournaments with property $S_2$. (a) The first tournament on 7 players that @alg:fmm-tournament-search finds; it is a relabeling of the tournament of @fig:fmm-opening. (b) The fraction of random tournaments on $n$ players with $S_2$, from 4000 samples for each $n = 7, \dots, 25$ (numpy seed 1), and the lower bound $1 - \binom{n}{2} (3/4)^{n-2}$ of the union bound, which is positive from $n = 21$ on.
 :::
 
 For $k = 3$ the search space is out of reach: on 15 players there are $2^{105}$ tournaments. We need an argument that does not look at them one by one.
@@ -142,10 +142,10 @@ For $k = 2$ the bound needs 21 players, while 7 suffice. The union bound counts 
 
 ## Explicit tournaments
 
-For a prime $p$ with $p \equiv 3 \pmod 4$, the number $-1$ is not a square modulo $p$ (@prop:srg-squares-mod-p). So for $i \ne j$ exactly one of $j - i$ and $i - j$ is a nonzero square. The quadratic residue tournament $Q_p$ on the residues modulo $p$ lets $i$ beat $j$ when $j - i$ is a nonzero square. The tournament of @fig:fmm-opening is $Q_7$. The test of @alg:fmm-property-sk shows that $Q_{11}$ fails $S_3$ and that $Q_{19}$ has it.
+For a prime $p$ with $p \equiv 3 \pmod 4$, the number $-1$ is not a square modulo $p$ (@exr:srg-minus-one). So for $i \ne j$ exactly one of $j - i$ and $i - j$ is a nonzero square. The quadratic residue tournament $Q_p$ on the residues modulo $p$ lets $i$ beat $j$ when $j - i$ is a nonzero square. The tournament of @fig:fmm-opening is $Q_7$. The test of @alg:fmm-property-sk shows that $Q_{11}$ fails $S_3$ and that $Q_{19}$ has it.
 
 ::: remark rem:fmm-paley
-Graham and Spencer proved that $Q_p$ has property $S_k$ for every prime $p \equiv 3 \pmod 4$ with $p > k^2 4^k$ [@grahamspencer1971]. Their proof bounds sums of the quadratic character over polynomials, by a theorem of Weil that this volume does not prove. The explicit tournaments need about $k^2 4^k$ players, more than the $2k^2 2^k$ of the random ones.
+Graham and Spencer proved that $Q_p$ has property $S_k$ for every prime $p \equiv 3 \pmod 4$ with $p > k^2 4^{k-1}$ [@grahamspencer1971]. Their proof bounds sums of the quadratic character over polynomials, by a theorem of Weil that this volume does not prove. This explicit bound $k^2 4^{k-1}$ is $2^{k-3}$ times the bound $2k^2 2^k$ of @thm:fmm-erdos-tournament. The two are equal at $k = 3$, and the random bound is smaller for every $k \ge 4$.
 :::
 
 ::: check chk:fmm-opening

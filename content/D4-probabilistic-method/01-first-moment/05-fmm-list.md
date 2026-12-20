@@ -59,5 +59,5 @@ and so $\operatorname{ch}(K_{n,n}) = (1 + o(1)) \log_2 n$. Both bounds come from
 ::: check chk:fmm-list
 1. What bound on $\operatorname{ch}(K_{3,3})$ does @thm:fmm-list-knn give?
 2. In the proof of @thm:fmm-list-knn, why may we shrink every list to exactly $k$ colors?
-3. Which split of the colors in @fig:fmm-list has 4 bad vertices?
+3. Which splits of the colors in @fig:fmm-list have 4 bad vertices?
 :::

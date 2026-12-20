@@ -2,7 +2,7 @@
 
 The prime is p = 17 = 3k + 2 with k = 5, and the middle third is C = {6, ..., 11}, with |C| = 6 = k + 1 of the 16
 nonzero residues. The set is B = {2, 3, 5, 7, 11, 13}. Panel (a) draws the residues modulo 17 on a circle with C as
-a thick arc, and the points x b modulo 17 for the best multiplier x = 2, labelled by b; the three in C give the
+a thick arc, and the points x b modulo 17 for the best multiplier x = 2, labeled by b; the three in C give the
 sum-free set {3, 5, 13}. Panel (b) plots, for each x = 1, ..., 16, the number of b in B with x b in C, with the mean
 6 * 6/16 = 2.25 dashed and the level |B|/3 = 2 dotted. The program checks that C is sum-free modulo 17, the mean,
 that x = 2 is a best multiplier with 3 hits, and that {3, 5, 13} is sum-free in the integers.
@@ -32,7 +32,7 @@ def at(r, rad=1.0):
 
 
 ALT = ("Two panels. (a) A circle with the residues 0 to 16 modulo 17 marked, a thick arc over 6 to 11, and six dots "
-       "for 2b with b in B, three of them on the arc, labelled 3, 5 and 13. (b) Bars for the multipliers x from 1 to "
+       "for 2b with b in B, three of them on the arc, labeled 3, 5 and 13. (b) Bars for the multipliers x from 1 to "
        "16, each of height 2 or 3, with a dashed line at the mean 2.25 just above a dotted line at 2.")
 
 

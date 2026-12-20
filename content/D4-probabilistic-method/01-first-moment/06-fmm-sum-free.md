@@ -2,7 +2,7 @@
 title: Sum-free subsets
 ---
 
-A set $A$ of integers is [[sum-free-set|sum-free]] if there are no $x, y \in A$ with $x + y \in A$, where $x = y$ is allowed (@def:sum-free). D1 used sum-free sets for Schur's theorem, which says that the numbers $1, \dots, N$ cannot be split into $r$ sum-free sets once $N$ is large (@thm:schur). Here we ask the opposite question. Given $n$ nonzero integers, how large a sum-free subset must they contain?
+A set $A$ of integers is [[sum-free-set|sum-free]] if there are no $x, y \in A$ with $x + y \in A$, where $x = y$ is allowed. We use the definition of D1 (@def:sum-free) for any set of integers. D1 used sum-free sets for Schur's theorem, which says that the numbers $1, \dots, N$ cannot be split into $r$ sum-free sets once $N$ is large (@thm:schur). Here we ask the opposite question. Given $n$ nonzero integers, how large a sum-free subset must they contain?
 
 The numbers $1, \dots, n$ contain the sum-free set of the numbers above $n/2$, about half of them. For an arbitrary set no such interval need exist. A random multiplier moves the set into a sum-free interval modulo a prime, and the mean of a count does the rest.
 
@@ -50,7 +50,7 @@ Is $1/3$ the right constant? For the set $\{1, \dots, n\}$ we found about $n/2$.
 For every $\varepsilon > 0$ and every large $n$ there is a set of $n$ positive integers whose largest sum-free subset has fewer than $(1/3 + \varepsilon) n$ elements [@eberhard2014]. So $1/3$ is the best constant in @thm:fmm-sum-free. The proof uses the structure of sets with many additive relations and is far beyond this chapter.
 :::
 
-The random multiplier is a common tool. It replaces an arbitrary set by a well spread set, and the mean of the count then sees only the size of the target, here the middle third. The same idea works in any finite abelian group that has a large sum-free subset.
+The random multiplier is a common tool. It replaces an arbitrary set by a well spread set, and the mean of the count then sees only the size of the target, here the middle third.
 
 ::: check chk:fmm-sum-free
 1. Find a sum-free subset of $\{1, 2, 3, 4\}$ with more than $4/3$ elements.
