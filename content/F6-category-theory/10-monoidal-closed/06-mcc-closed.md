@@ -89,7 +89,7 @@ Let $\mathcal{C}$ be a small category. The category of presheaves on $\mathcal{C
 For $x \in X(c)$, let $\tilde{x} \colon y(c) \to X$ be the natural transformation with $\tilde{x}_c(1_c) = x$ (@thm:yon-lemma). For $h \colon X \times F \to G$, let $\hat{h}_c(x) = h \circ (\tilde{x} \times 1_F)$. For $g \colon X \to G^F$, let $\check{g}_c(x, s) = g_c(x)_c(1_c, s)$. The two maps are inverse to each other, by the Yoneda lemma, and $\check{g} = \operatorname{ev} \circ (g \times 1_F)$. @exr:mcc-prove-presheaf checks the details.
 :::
 
-For $\mathcal{C}$ with one object and one morphism, this is $\mathsf{Set}$ again. For a group $H$ as a category, the presheaves are the $H$-sets. The exponential of two $H$-sets is the set of all maps between them, and $h$ acts on a map $f$ by $x \mapsto h f(h^{-1} x)$.
+For $\mathcal{C}$ with one object and one morphism, this is $\mathsf{Set}$ again. For a group $H$ as a category, a presheaf is a right action $x \mapsto x h$ of $H$ on a set. The rule $h \cdot x = x h^{-1}$ turns it into a left action, so the presheaves are the $H$-sets. The exponential of two $H$-sets is the set of all maps between them, and $h$ acts on a map $f$ by $x \mapsto h f(h^{-1} x)$.
 
 ## Spaces
 

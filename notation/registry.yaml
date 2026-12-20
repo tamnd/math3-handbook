@@ -5329,6 +5329,35 @@ symbols:
     meaning: 'the associator of a monoidal category, from $(A \otimes B) \otimes C$ to $A \otimes (B \otimes C)$'
     concept: monoidal-category
     volume: F6
+  # F6 Category Theory, Chapter 11
+  - latex: '\operatorname{Lan}_{.} .'
+    meaning: the left Kan extension of a functor F along a functor K
+    concept: left-kan-extension
+    volume: F6
+  - latex: '\operatorname{Ran}_{.} .'
+    meaning: the right Kan extension of a functor F along a functor K
+    concept: right-kan-extension
+    volume: F6
+  - latex: 'K^\ast'
+    meaning: the restriction along a functor K, the functor S to S K between functor categories
+    concept: left-kan-extension
+    volume: F6
+  - latex: '(K \downarrow d)'
+    meaning: the comma category of the pairs (c, a) with a a morphism from K(c) to d
+    concept: pointwise-kan-extension
+    volume: F6
+  - latex: '(d \downarrow K)'
+    meaning: the comma category of the pairs (c, a) with a a morphism from d to K(c)
+    concept: pointwise-kan-extension
+    volume: F6
+  - latex: 'G \times_H X'
+    meaning: the induced G-set of an H-set X, the pairs (g, x) up to (g h, x) ~ (g, h x)
+    concept: left-kan-extension
+    volume: F6
+  - latex: '\int^{.} .'
+    meaning: the coend of a functor H on the product of the opposite of C and C
+    concept: coend
+    volume: F6
   # A6 Modules, Chapter 2
   - latex: 'i(.)'
     meaning: the index of a map f, the order of its cokernel over the order of its kernel

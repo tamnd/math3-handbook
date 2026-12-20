@@ -98,7 +98,7 @@ func Kron(a, b Matrix) Matrix {
 	for i := 0; i < n; i++ {
 		for j := 0; j < m; j++ {
 			for k := 0; k < p; k++ {
-				for l := 0; l < q; l++ { // (e_i ⊗ f_k)-th row, (e_j ⊗ f_l)-th column
+				for l := 0; l < q; l++ { // (e_i ⊗ f_k)-th row, (e'_j ⊗ f'_l)-th column
 					c[i*p+k][j*q+l].Mul(a[i][j], b[k][l])
 				}
 			}

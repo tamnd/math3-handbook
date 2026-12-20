@@ -1,0 +1,11 @@
+key: gabrielulmer1971
+type: book
+authors: [Peter Gabriel, Friedrich Ulmer]
+title: Lokal präsentierbare Kategorien
+publisher: Springer
+series: Lecture Notes in Mathematics 221
+year: 1971
+isbn: 978-3-540-05578-5
+doi: 10.1007/BFb0059396
+open: false
+note: A book in German on locally presentable categories. Its chapters on Kan extensions, pages 24-37, and on dense functors, pages 38-44, treat the extensions of this chapter and the density of the representable presheaves.

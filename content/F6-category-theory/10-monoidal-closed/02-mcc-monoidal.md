@@ -51,7 +51,7 @@ The package `monoidal` computes the tensor product of two matrices by the follow
 4. return $C$
 :::
 
-The algorithm uses $n m p q$ multiplications. Row $i p + k$ of $C$ belongs to $e_i \otimes f_k$ and column $j q + l$ to $e_j \otimes f_l$, so $C$ is the matrix of $A \otimes B$ in the Kronecker order.
+The algorithm uses $n m p q$ multiplications. Let $e_i$ and $f_k$ be the bases of the targets of $A$ and $B$, and $e'_j$ and $f'_l$ the bases of their sources. Row $i p + k$ of $C$ belongs to $e_i \otimes f_k$ and column $j q + l$ to $e'_j \otimes f'_l$, so $C$ is the matrix of $A \otimes B$ in the Kronecker order.
 
 ```go file=examples/F6/monoidal/monoidal.go region=kronecker
 n, m, p, q := a.Rows(), a.Cols(), b.Rows(), b.Cols()
@@ -59,7 +59,7 @@ c := Zero(n*p, m*q)
 for i := 0; i < n; i++ {
     for j := 0; j < m; j++ {
         for k := 0; k < p; k++ {
-            for l := 0; l < q; l++ { // (e_i ⊗ f_k)-th row, (e_j ⊗ f_l)-th column
+            for l := 0; l < q; l++ { // (e_i ⊗ f_k)-th row, (e'_j ⊗ f'_l)-th column
                 c[i*p+k][j*q+l].Mul(a[i][j], b[k][l])
             }
         }

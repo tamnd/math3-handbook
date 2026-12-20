@@ -4411,6 +4411,56 @@
   home: F6/10-monoidal-closed/06-mcc-closed
   prerequisites: [cartesian-closed-category, evaluation-map]
   mathlib: CategoryTheory.ihom
+- id: left-kan-extension
+  term:
+    en: left Kan extension
+    vi: mở rộng Kan trái
+  forms:
+    en: [left Kan extensions]
+    vi: [các mở rộng Kan trái]
+  home: F6/11-kan-extensions/02-kan-definition
+  prerequisites: [functor-category, natural-transformation, adjunction]
+  mathlib: CategoryTheory.Functor.IsLeftKanExtension
+- id: right-kan-extension
+  term:
+    en: right Kan extension
+    vi: mở rộng Kan phải
+  forms:
+    en: [right Kan extensions]
+    vi: [các mở rộng Kan phải]
+  home: F6/11-kan-extensions/02-kan-definition
+  prerequisites: [functor-category, natural-transformation, adjunction]
+  mathlib: CategoryTheory.Functor.IsRightKanExtension
+- id: pointwise-kan-extension
+  term:
+    en: pointwise Kan extension
+    vi: mở rộng Kan theo điểm
+  forms:
+    en: [pointwise Kan extensions]
+    vi: [các mở rộng Kan theo điểm]
+  home: F6/11-kan-extensions/03-kan-pointwise
+  prerequisites: [left-kan-extension, comma-category, categorical-colimit, categorical-limit]
+  mathlib: CategoryTheory.Functor.LeftExtension.IsPointwiseLeftKanExtension
+- id: density-theorem
+  term:
+    en: density theorem
+    vi: định lý trù mật
+  forms:
+    en: []
+    vi: []
+  home: F6/11-kan-extensions/05-kan-density
+  prerequisites: [presheaf, yoneda-embedding, category-of-elements, categorical-colimit, cocomplete-category]
+  mathlib: CategoryTheory.Functor.Elements.isColimitYonedaCocone
+- id: coend
+  term:
+    en: coend
+    vi: đối mút
+  forms:
+    en: [coends]
+    vi: [các đối mút]
+  home: F6/11-kan-extensions/06-kan-coends
+  prerequisites: [functor-category, coequalizer, categorical-colimit]
+  mathlib: CategoryTheory.Limits.coend
 # F5 Chapter 2: Turing machines
 - id: turing-machine-model
   term:
