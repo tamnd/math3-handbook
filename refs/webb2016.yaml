@@ -1,0 +1,11 @@
+key: webb2016
+type: book
+authors: [Peter Webb]
+title: A Course in Finite Group Representation Theory
+publisher: Cambridge University Press
+series: Cambridge Studies in Advanced Mathematics 161
+year: 2016
+isbn: 978-1-107-16239-6
+doi: 10.1017/CBO9781316677216
+open: false
+note: A course on representations over any field, with the emphasis on fields of prime characteristic. It treats projective modules, the Cartan and decomposition matrices, Brauer characters, blocks and the Green correspondence.
