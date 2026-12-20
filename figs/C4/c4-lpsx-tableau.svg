@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.83pt" height="229.14pt" viewBox="0 0 279.83 229.14">
-<!-- figure c4-lpsx-tableau from figs/C4/c4-lpsx-tableau.py, function tableau; no label -->
-<metadata id="m3-figure">{"name": "c4-lpsx-tableau", "source": "figs/C4/c4-lpsx-tableau.py", "function": "tableau", "labels": [], "sha256": "24eae3eab9620ab4598f5d68aa024b4e379b03bfcd31450c08fa8a671d63c153", "alt": "Three tableaux of the diet problem stacked from top to bottom. Each has a header row x1, x2, s1, s2, s3 and the right-hand side, three rows named by their basic variables, and a cost row under a rule. The first tableau is at the vertex (6, 0) with cost 18; its pivot entry 2 in the column of x2 is boxed. The second is at (3/2, 3/2) with cost 15/2; its pivot entry 1/2 in the column of s3 is boxed. The third is at (1, 2) with cost 7, and every reduced cost in it is 0 or positive."}</metadata>
+<!-- figure c4-lpsx-tableau from figs/C4/c4-lpsx-tableau.py, function tableau; fig:lpsx-tableau -->
+<metadata id="m3-figure">{"name": "c4-lpsx-tableau", "source": "figs/C4/c4-lpsx-tableau.py", "function": "tableau", "labels": ["fig:lpsx-tableau"], "sha256": "24eae3eab9620ab4598f5d68aa024b4e379b03bfcd31450c08fa8a671d63c153", "alt": "Three tableaux of the diet problem stacked from top to bottom. Each has a header row x1, x2, s1, s2, s3 and the right-hand side, three rows named by their basic variables, and a cost row under a rule. The first tableau is at the vertex (6, 0) with cost 18; its pivot entry 2 in the column of x2 is boxed. The second is at (3/2, 3/2) with cost 15/2; its pivot entry 1/2 in the column of s3 is boxed. The third is at (1, 2) with cost 7, and every reduced cost in it is 0 or positive."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

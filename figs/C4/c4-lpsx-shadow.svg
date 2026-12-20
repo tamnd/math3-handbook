@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.94pt" height="161.41pt" viewBox="0 0 298.94 161.41">
-<!-- figure c4-lpsx-shadow from figs/C4/c4-lpsx-shadow.py, function shadow; no label -->
-<metadata id="m3-figure">{"name": "c4-lpsx-shadow", "source": "figs/C4/c4-lpsx-shadow.py", "function": "shadow", "labels": [], "sha256": "aa6772fee1e32e2fc522673ffef7cf5fe4e82b10ea0cd0ba53d98cf6254a4e81", "alt": "A graph of the optimal diet cost against the first demand t from 0 to 14. It is flat at 6 up to t = 3, then rises with slopes 1, 7/5 and 3/2, with corners at t = 3, 9/2 and 12. The point t = 4 with cost 7 is an accent dot, and an accent segment of slope 1 lies along the graph there. The slopes are written on the pieces."}</metadata>
+<!-- figure c4-lpsx-shadow from figs/C4/c4-lpsx-shadow.py, function shadow; fig:lpsx-shadow -->
+<metadata id="m3-figure">{"name": "c4-lpsx-shadow", "source": "figs/C4/c4-lpsx-shadow.py", "function": "shadow", "labels": ["fig:lpsx-shadow"], "sha256": "aa6772fee1e32e2fc522673ffef7cf5fe4e82b10ea0cd0ba53d98cf6254a4e81", "alt": "A graph of the optimal diet cost against the first demand t from 0 to 14. It is flat at 6 up to t = 3, then rises with slopes 1, 7/5 and 3/2, with corners at t = 3, 9/2 and 12. The point t = 4 with cost 7 is an accent dot, and an accent segment of slope 1 lies along the graph there. The slopes are written on the pieces."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.64pt" height="133.08pt" viewBox="0 0 290.64 133.08">
-<!-- figure c4-lpsx-transport from figs/C4/c4-lpsx-transport.py, function transport; no label -->
-<metadata id="m3-figure">{"name": "c4-lpsx-transport", "source": "figs/C4/c4-lpsx-transport.py", "function": "transport", "labels": [], "sha256": "d6b7a36c9ebc5cedf2bc735bdbe5402d02b28e0f1f09ff4b1c239d1b45367083", "alt": "Two plants on the left with supplies 30 and 40, and three markets on the right with demands 20, 25 and 25, joined by six routes. Each route carries its unit cost near the plant end. The four routes used at the optimum are thick accent lines with their shipments 20, 10, 25 and 15 near the market end; the other two routes are thin grey lines. The total cost is 350."}</metadata>
+<!-- figure c4-lpsx-transport from figs/C4/c4-lpsx-transport.py, function transport; fig:lpsx-transport -->
+<metadata id="m3-figure">{"name": "c4-lpsx-transport", "source": "figs/C4/c4-lpsx-transport.py", "function": "transport", "labels": ["fig:lpsx-transport"], "sha256": "d6b7a36c9ebc5cedf2bc735bdbe5402d02b28e0f1f09ff4b1c239d1b45367083", "alt": "Two plants on the left with supplies 30 and 40, and three markets on the right with demands 20, 25 and 25, joined by six routes. Each route carries its unit cost near the plant end. The four routes used at the optimum are thick accent lines with their shipments 20, 10, 25 and 15 near the market end; the other two routes are thin grey lines. The total cost is 350."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

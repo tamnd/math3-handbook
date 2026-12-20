@@ -1,0 +1,8 @@
+# The labels of figs/C4/c4-lpsx-tableau.py in Vietnamese.
+'$\text{rhs}$': '$\text{vp}$'
+'vertex $(6, 0)$, cost 18': 'đỉnh $(6, 0)$, chi phí 18'
+'vertex $(\tfrac32, \tfrac32)$, cost $\tfrac{15}2$': 'đỉnh $(\tfrac32, \tfrac32)$, chi phí $\tfrac{15}2$'
+'vertex $(1, 2)$, cost 7': 'đỉnh $(1, 2)$, chi phí 7'
+'$x_2$ enters, $s_2$ leaves': '$x_2$ vào, $s_2$ ra'
+'$s_3$ enters, $s_1$ leaves': '$s_3$ vào, $s_1$ ra'
+'no negative reduced cost': 'không còn chi phí rút gọn âm'
