@@ -100,7 +100,7 @@ The antipodal map of $S^1$ is the rotation by $\pi$, which preserves the orienta
 
 ::: solution exr:stk-square-corners
 1. The outward vectors are $-e_2$, $e_1$, $e_2$ and $-e_1$ on the bottom, right, top and left sides. So the bottom runs to the right, the right side up, the top to the left and the left side down: the boundary runs counterclockwise.
-2. $d\omega = (\partial_x Q_2 - \partial_y P) \, dx \wedge dy$. By Fubini and the fundamental theorem of calculus, $\int_Q \partial_x Q_2 = \int_0^1 (Q_2(1, y) - Q_2(0, y)) \, dy$, which is the integral of $Q_2 \, dy$ over the right side plus the left side, run downward. The form $Q_2 \, dy$ is $0$ on the horizontal sides. In the same way $-\int_Q \partial_y P = \int_0^1 P(x, 0) \, dx - \int_0^1 P(x, 1) \, dx$, the integral of $P \, dx$ over the bottom and the top, run to the left.
+2. $d\omega = (\partial_x R - \partial_y P) \, dx \wedge dy$. By Fubini and the fundamental theorem of calculus, $\int_Q \partial_x R = \int_0^1 (R(1, y) - R(0, y)) \, dy$, which is the integral of $R \, dy$ over the right side plus the left side, run downward. The form $R \, dy$ is $0$ on the horizontal sides. In the same way $-\int_Q \partial_y P = \int_0^1 P(x, 0) \, dx - \int_0^1 P(x, 1) \, dx$, the integral of $P \, dx$ over the bottom and the top, run to the left.
 3. Write $\omega = \sum_i f_i \, dx^1 \wedge \dots \wedge \widehat{dx^i} \wedge \dots \wedge dx^n$, so $d\omega = \sum_i (-1)^{i - 1} \partial_i f_i \, dx^1 \wedge \dots \wedge dx^n$. On the faces $x^i = 0$ and $x^i = 1$ only the term $f_i$ is not $0$. The outward vector $\pm e_i$ moves to the front past $i - 1$ vectors, so these faces have the signs $(-1)^i$ and $(-1)^{i - 1}$ in the coordinates $x^j$, $j \ne i$. Fubini in $x^i$ gives $\int (-1)^{i-1} \partial_i f_i = (-1)^{i-1} \int (f_i|_{x^i = 1} - f_i|_{x^i = 0})$, which is the sum over the two faces.
 :::
 
@@ -148,4 +148,5 @@ example (f f' : ℝ → ℝ) (a b : ℝ) (hf : ∀ x ∈ Set.uIcc a b, HasDerivA
     ∫ x in a..b, f' x = f b - f a := by
   exact intervalIntegral.integral_eq_sub_of_hasDerivAt hf hint
 ```
+The file was checked against Mathlib.
 :::

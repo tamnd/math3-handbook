@@ -67,7 +67,7 @@ On the unit sphere let $z$ be the height, with $\Delta z = -2z$ (@ex:stk-cap).
 :::
 
 ::: exercise exr:stk-square-corners {level=3}
-The square $Q = [0, 1]^2$ is a manifold with corners. Let $\omega = P \, dx + Q_2 \, dy$ be a smooth $1$-form near $Q$.
+The square $Q = [0, 1]^2$ is a manifold with corners. Let $\omega = P \, dx + R \, dy$ be a smooth $1$-form near $Q$.
 
 1. Write $\partial Q$ as the four sides, each with the orientation of @def:stk-boundary-orientation at its interior points.
 2. Prove $\int_Q d\omega = \int_{\partial Q} \omega$ with Fubini's theorem and the fundamental theorem of calculus, as in part 1 of the proof of @thm:stk-stokes.
