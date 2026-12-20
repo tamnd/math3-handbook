@@ -8,18 +8,18 @@ How many miles per gallon does a car lose for each extra 1000 pounds of weight? 
 The fuel economy of the 392 complete cars of Auto MPG against their weight. The least squares line $\hat y = 46.22 - 7.65\, x$, with $x$ the weight in 1000 pounds, falls from about 34.0 miles per gallon at 1600 pounds to about 7.2 at 5100 pounds. The cloud bends: it is steep for light cars and flatter for heavy cars.
 :::
 
-P2 Chapter 10 gave the theory of the linear model: the estimator, the hat matrix, the tests. This chapter is about the practice, on one real table. We compute the fit stably by QR and see how centring changes the condition number of the design. Polynomials and splines turn curves into linear models, and indicators and their products bring in the region of a car. Plots of the residuals find the curve and the cars that pull on the fit. Robust regression with the Huber loss resists outliers, and quantile regression fits the low and the high cars of each weight by a linear program. The programs are in `examples/C5/linmodel`.
+P2 Chapter 10 gave the theory of the linear model. This chapter is about the practice, on one real table: stable computation, curves and categories, diagnostics, and fits that resist outliers or follow a quantile. The programs are in `examples/C5/linmodel`.
 
 ## Goals
 
 After this chapter you can:
 
-- fit a linear model by Householder QR, explain why the normal equations lose more digits, and prove how centring changes the condition number of a design with one variable;
-- fit polynomials and regression splines as linear models, bound the condition number of a Vandermonde design, and compute the B-spline basis;
-- encode a categorical predictor by indicators, build interaction terms, and explain why a model with an interaction keeps its main effects;
-- read residual plots, hat values and Cook's distances on real data, and choose a transformation of the response;
-- prove that one bad point can move the least squares fit without bound, fit a Huber M-estimator by iteratively reweighted least squares, and prove that each step lowers the objective;
-- prove that a sample quantile minimizes the check loss, write quantile regression as a linear program, and solve it by the simplex method.
+- fit a linear model by Householder QR, and prove how centring changes the condition number;
+- fit polynomials and regression splines, bound the condition of a Vandermonde design, and compute B-splines;
+- encode a categorical predictor and its interactions, and explain why an interaction model keeps its main effects;
+- read residual plots, hat values and Cook's distances, and transform the response;
+- prove that one bad point can break least squares, and fit a Huber M-estimator by IRLS with a proof that each step lowers the objective;
+- prove that a sample quantile minimizes the check loss, and fit quantile regression by the simplex method.
 
 ## Prerequisites
 

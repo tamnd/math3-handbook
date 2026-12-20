@@ -6242,3 +6242,12 @@ symbols:
     meaning: the centring matrix I - (1/n) 1 1^T
     concept: centred-data
     volume: C5
+  # C5 Data Analysis, Chapter 2
+  - latex: 'w_i'
+    meaning: the weight min(1, c/|r_i|) of observation i in a step of iteratively reweighted least squares
+    concept: iteratively-reweighted-least-squares
+    volume: C5
+  - latex: '\varepsilon^*'
+    meaning: the finite-sample breakdown point of an estimator
+    concept: breakdown-point
+    volume: C5

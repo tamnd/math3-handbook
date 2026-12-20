@@ -311,7 +311,6 @@ func Knots(a, b float64, interior []float64, k int) []float64 {
 // recursion of Cox and de Boor. At x = t[len(t)-1] it uses the last nonempty interval, so the right end is
 // covered.
 func BSplines(t []float64, k int, x float64) []float64 {
-	// region bspline
 	nb := len(t) - 1 // the B-splines of degree 0, one for each interval [t_j, t_(j+1))
 	B := make([]float64, nb)
 	last := len(t) - 1
@@ -323,6 +322,7 @@ func BSplines(t []float64, k int, x float64) []float64 {
 			B[j] = 1
 		}
 	}
+	// region bspline
 	for d := 1; d <= k; d++ { // B_(j,d) = w_(j,d) B_(j,d-1) + (1 - w_(j+1,d)) B_(j+1,d-1)
 		for j := 0; j < nb-d; j++ {
 			v := 0.0
