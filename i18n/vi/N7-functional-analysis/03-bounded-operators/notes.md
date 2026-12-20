@@ -1,14 +1,14 @@
 ---
 title: Ghi chú
 source: content/N7-functional-analysis/03-bounded-operators/notes.md
-source_hash: "35c55008"
+source_hash: "d325138c"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Các toán tử bị chặn ra đời từ các phương trình tích phân. Năm 1903 Ivar Fredholm giải các phương trình loại hai, $f - T_k f = g$ với một nhân liên tục, như giới hạn của các hệ phương trình tuyến tính hữu hạn [@fredholm1903]. Các bài thông báo của David Hilbert từ năm 1904 đến năm 1910 bắt đầu với các phương trình tích phân [@hilbert1904]. Bài thứ tư, năm 1906, biến chúng thành các dạng theo vô hạn biến, và gọi một dạng là bị chặn khi nó vẫn bị chặn với $\sum x_i^2 \le 1$ [@hilbert1906]. Issai Schur chứng minh hằng số tốt nhất $\pi$ năm 1911, với phép thử của @prop:bop-schur [@schur1911].
+Các toán tử bị chặn ra đời từ các phương trình tích phân. Năm 1903 Ivar Fredholm giải các phương trình loại hai, $f - T_k f = g$ với một nhân liên tục, như giới hạn của các hệ phương trình tuyến tính hữu hạn [@fredholm1903]. Các bài thông báo của David Hilbert từ năm 1904 đến năm 1910 bắt đầu với các phương trình tích phân [@hilbert1904]. Bài thứ tư, năm 1906, biến chúng thành các dạng theo vô hạn biến, và gọi một dạng là bị chặn khi nó vẫn bị chặn với $\sum x_i^2 \le 1$ [@hilbert1906]. Năm 1911 Issai Schur chứng minh phép thử của @prop:bop-schur, và chỉ ra rằng $\pi$ là hằng số tốt nhất trong bất đẳng thức Hilbert (@thm:bop-hilbert-inequality) [@schur1911].
 
 Các đối ngẫu đầu tiên được tìm ra năm 1907. Frigyes Riesz và Maurice Fréchet chỉ ra, một cách độc lập, rằng mỗi phiếm hàm tuyến tính bị chặn trên $L^2$ là một tích trong [@riesz1907; @frechet1907]. Riesz mô tả đối ngẫu của $C[a, b]$ bằng các tích phân Stieltjes năm 1909 [@riesz1909], và đối ngẫu của $L^p$ bằng $L^q$ năm 1910 [@riesz1910]. Bài báo năm 1918 của ông về các phương trình $x - K x = y$ làm việc trong không gian định chuẩn $C[a, b]$ với chuẩn của các toán tử, và khởi đầu lý thuyết các toán tử compact [@riesz1918].
 

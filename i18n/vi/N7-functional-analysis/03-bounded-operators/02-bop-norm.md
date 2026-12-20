@@ -1,7 +1,7 @@
 ---
 title: Chuẩn toán tử
 source: content/N7-functional-analysis/03-bounded-operators/02-bop-norm.md
-source_hash: "c42bc2c2"
+source_hash: "ea5d9458"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Với $g \in L^\infty[0, 1]$, $\lVert M_g \rVert = \lVert g \rVert_\infty$.
 Mục 3.1 đã cho $\lVert M_g \rVert \le \lVert g \rVert_\infty$. Cho $0 < c < \lVert g \rVert_\infty$. Theo @def:lsp-ess-sup, tập $A = \{ x : |g(x)| > c \}$ có độ đo $m(A) > 0$. Đặt $f = \mathbb{1}_A$. Khi đó $\lVert M_g f \rVert^2 = \int_A g^2 \ge c^2 m(A) = c^2 \lVert f \rVert^2$. Vậy $\lVert M_g \rVert \ge c$ với mọi $c$ như vậy.
 :::
 
-Với $M$, chuẩn bằng $1$, nhưng không có $f \ne 0$ nào có $\lVert M f \rVert = \lVert f \rVert$. Thật vậy, $x^2 f(x)^2 < f(x)^2$ tại mọi chỗ mà $0 < x < 1$ và $f(x) \ne 0$, nên $\lVert M f \rVert < \lVert f \rVert$. Các hàm $f_n = \sqrt{n} \, \mathbb{1}_{[1 - 1/n, 1]}$ có $\lVert f_n \rVert = 1$ và $\lVert M f_n \rVert \ge 1 - 1/n$. Chúng dồn khối lượng về gần $x = 1$, nơi $g$ lớn nhất.
+Với $M$, chuẩn bằng $1$, nhưng không có $f \ne 0$ nào có $\lVert M f \rVert = \lVert f \rVert$. Thật vậy, $x^2 f(x)^2 < f(x)^2$ tại mọi chỗ mà $0 < x < 1$ và $f(x) \ne 0$, nên $\lVert M f \rVert < \lVert f \rVert$. Các hàm $f_n = \sqrt{n} \, \mathbb{1}_{[1 - 1/n, 1]}$ có $\lVert f_n \rVert = 1$ và $\lVert M f_n \rVert \ge 1 - 1/n$. Chúng dồn khối lượng về gần $x = 1$, nơi $x$ lớn nhất.
 
 ## Toán tử Volterra
 

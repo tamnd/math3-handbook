@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N7-functional-analysis/03-bounded-operators/solutions.md
-source_hash: "7bda1757"
+source_hash: "769135f8"
 translator: agent
 reviewed_by: ""
 ---
@@ -118,7 +118,7 @@ Hàm $x^{-1}$ trên $[1, \infty)$ có chuẩn $1$. Theo bất đẳng thức tam
 
 ::: solution exr:bop-bounded-below-open
 1. $\lVert A x \rVert \ge \lVert T x \rVert - \lVert (T - A) x \rVert \ge (c - \lVert A - T \rVert) \lVert x \rVert$. Vậy hình cầu bán kính $c$ tâm $T$ gồm các toán tử bị chặn dưới.
-2. $\lVert (S - \lambda I) x \rVert \ge \lVert S x \rVert - |\lambda| \, \lVert x \rVert = (1 - |\lambda|) \lVert x \rVert$. Vì $|\lambda| < 1$, $v \in \ell^2$ và $v \ne 0$. Ngoài ra $S^* v = (\lambda, \lambda^2, \ldots) = \lambda v$. Vậy $\langle (S - \lambda I) x, v \rangle = \langle x, S^* v - \lambda v \rangle = 0$. Theo @thm:bop-closed-range ảnh là đóng. Nó không chứa $v$, vì $\langle v, v \rangle \ne 0$.
+2. $\lVert (S - \lambda I) x \rVert \ge \lVert S x \rVert - |\lambda| \, \lVert x \rVert = (1 - |\lambda|) \lVert x \rVert$. Vì $|\lambda| < 1$, $v \in \ell^2$ và $v \ne 0$. Đặt $y = (S - \lambda I) x$, khi đó $y_1 = -\lambda x_1$ và $y_{k + 1} = x_k - \lambda x_{k + 1}$. Tổng $\sum_k y_k \lambda^{k - 1}$ hội tụ tuyệt đối, và vì các số hạng ở giữa triệt tiêu nhau, nó bằng $-\lambda x_1 + \sum_{k \ge 1} (x_k \lambda^k - x_{k + 1} \lambda^{k + 1}) = 0$. Vì $v_k = \overline{\lambda}^{k - 1}$, tổng này là tích vô hướng của $y$ và $v$, nên $y$ trực giao với $v$. Theo @thm:bop-closed-range ảnh là đóng. Nó không chứa $v$, vì $\langle v, v \rangle \ne 0$.
 3. $S - \lambda I = -\lambda (I - S/\lambda)$ và $\lVert S/\lambda \rVert = 1/|\lambda| < 1$. Vậy @prop:cmap-neumann cho thấy nó khả nghịch.
 :::
 

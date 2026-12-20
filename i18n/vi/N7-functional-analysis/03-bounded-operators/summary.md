@@ -1,13 +1,13 @@
 ---
 title: Tóm tắt
 source: content/N7-functional-analysis/03-bounded-operators/summary.md
-source_hash: "fa65147d"
+source_hash: "71b77f7e"
 translator: agent
 reviewed_by: ""
 ---
 
 - Bốn toán tử của cuốn sách là toán tử Volterra $V$, toán tử $K$ của sợi dây, các phép dịch $S$ và $S^*$, và các toán tử nhân $M_g$ (@sec:bop-examples). Một toán tử tích phân $T_k$ lấy tích phân với một nhân $k$ (@def:bop-integral-operator). $K f$ giải $-u'' = f$ với $u(0) = u(1) = 0$.
-- $B(X, Y)$ là một không gian Banach đúng khi $Y$ là không gian Banach, nếu $X$ có một phiếm hàm khác $0$ (@thm:bop-complete). $\lVert S \rVert = \lVert S^* \rVert = 1$ và $\lVert M_g \rVert = \lVert g \rVert_\infty$ (@prop:bop-mult-norm). Một nhân trong $L^2$ chặn chuẩn của toán tử bởi chuẩn của chính nó (@prop:bop-kernel-bound), và phép thử Schur chặn chuẩn bằng các trọng số (@prop:bop-schur). Phép thử cho $\lVert V \rVert \le 2/\pi$, và $\cos(\pi x/2)$ cho dấu bằng (@ex:bop-volterra-norm). và bất đẳng thức Hilbert với hằng số $\pi$ (@thm:bop-hilbert-inequality). Phương pháp lũy thừa tính chuẩn của một ma trận (@alg:bop-power).
+- $B(X, Y)$ là một không gian Banach đúng khi $Y$ là không gian Banach, nếu $X$ có một phiếm hàm khác $0$ (@thm:bop-complete). $\lVert S \rVert = \lVert S^* \rVert = 1$ và $\lVert M_g \rVert = \lVert g \rVert_\infty$ (@prop:bop-mult-norm). Một nhân trong $L^2$ chặn chuẩn của toán tử bởi chuẩn của chính nó (@prop:bop-kernel-bound), và phép thử Schur chặn chuẩn bằng các trọng số (@prop:bop-schur). Phép thử cho $\lVert V \rVert \le 2/\pi$, và $\cos(\pi x/2)$ cho dấu bằng (@ex:bop-volterra-norm). Phép thử cũng cho bất đẳng thức Hilbert với hằng số $\pi$ (@thm:bop-hilbert-inequality). Phương pháp lũy thừa tính chuẩn của một ma trận (@alg:bop-power).
 - Một toán tử gần một toán tử khả nghịch thì khả nghịch. $\lVert V^n \rVert \le 1/n!$ (@prop:bop-volterra-powers), nên $I - \lambda V$ khả nghịch với mọi $\lambda$, và nghịch đảo của nó là $I$ cộng một toán tử tích phân với nhân $\lambda e^{\lambda (x - y)}$ (@thm:bop-volterra-inverse). @alg:bop-neumann tính tổng chuỗi Neumann trên máy tính.
 - Đối ngẫu $X^*$ là không gian Banach các phiếm hàm tuyến tính bị chặn, với chuẩn của phiếm hàm (@def:bop-dual, @prop:bop-dual-complete). $c_0^* \cong \ell^1$, $(\ell^1)^* \cong \ell^\infty$ (@thm:bop-dual-ell1) và $(\ell^p)^* \cong \ell^q$ với $1 < p < \infty$ (@thm:bop-dual-ellp). Một phiếm hàm $\varphi_a$ trên $c_0$ đạt chuẩn của nó chỉ khi $a$ có hữu hạn số hạng khác $0$ (@exr:bop-dual-c0-attain).
 - Đối ngẫu của $C(K)$ là không gian các độ đo Radon có dấu với chuẩn biến phân toàn phần (@sec:bop-measures). Trên $C[a, b]$ một phiếm hàm là một tích phân Stieltjes, và chuẩn của nó là biến phân của hàm tích phân theo (@ex:bop-variation). Đối ngẫu của $C[0, 1]$ không khả li.

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N7-functional-analysis/03-bounded-operators/exercises.md
-source_hash: "305d8145"
+source_hash: "9f8e118d"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ Trên $L^2(0, \infty)$, đặt $(P f)(x) = \frac1x \int_0^x f(y) \, dy$, trung b
 Cho $X$ và $Y$ là các không gian Banach.
 
 1. Cho $T \in B(X, Y)$ thỏa $\lVert T x \rVert \ge c \lVert x \rVert$, và cho $\lVert A - T \rVert < c$. Chứng minh rằng $A$ bị chặn dưới. Vậy các toán tử bị chặn dưới tạo thành một tập mở trong $B(X, Y)$.
-2. Trên $\ell^2$, cho $|\lambda| < 1$. Chứng minh rằng $S - \lambda I$ bị chặn dưới, và ảnh của nó trực giao với $v = (1, \lambda, \lambda^2, \ldots)$. Vậy $S - \lambda I$ có ảnh đóng và không phải là toàn ánh.
+2. Trên $\ell^2$, cho $|\lambda| < 1$. Chứng minh rằng $S - \lambda I$ bị chặn dưới, và ảnh của nó trực giao với $v = (1, \overline{\lambda}, \overline{\lambda}^2, \ldots)$. Vậy $S - \lambda I$ có ảnh đóng và không phải là toàn ánh.
 3. Chứng minh rằng $S - \lambda I$ khả nghịch với $|\lambda| > 1$.
 :::
 
