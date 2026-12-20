@@ -4,3 +4,5 @@
 '$\text{nothing}$': '$\text{không có gì}$'
 '$\text{proof, output } 1$': '$\text{chứng minh, đầu ra } 1$'
 '$\text{refutation, output } 0$': '$\text{bác bỏ, đầu ra } 0$'
+'$\mathrm{inc}(0)$': '$\mathrm{inc}(0)$'
+'$\mathrm{dec}(0, 1)$': '$\mathrm{dec}(0, 1)$'

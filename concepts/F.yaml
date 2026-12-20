@@ -4802,7 +4802,7 @@
     vi: công thức Σ₁
   forms:
     en: [$\Sigma_1$ formulas, Σ₁ formula, Σ₁ formulas]
-    vi: [các công thức Σ₁]
+    vi: [các công thức Σ₁, công thức $\Sigma_1$, các công thức $\Sigma_1$]
   home: F5/09-incompleteness-theorems/01-ginc-sigma-one
   prerequisites: [delta-zero-formula, standard-model-of-arithmetic]
 - id: sigma-one-completeness
@@ -4811,6 +4811,7 @@
     vi: tính Σ₁-đầy đủ
   forms:
     en: [Σ₁-completeness]
+    vi: [tính $\Sigma_1$-đầy đủ]
   home: F5/09-incompleteness-theorems/01-ginc-sigma-one
   prerequisites: [sigma-one-formula, robinson-arithmetic]
 - id: undecidable-theory
