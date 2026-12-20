@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.07pt" height="183.04pt" viewBox="0 0 183.07 183.04">
-<!-- figure c5-eym-gauge from figs/C5/c5-eym-gauge.py, function gauge; no label -->
-<metadata id="m3-figure">{"name": "c5-eym-gauge", "source": "figs/C5/c5-eym-gauge.py", "function": "gauge", "labels": [], "sha256": "22befc0634eb1f208e215fa763e263edd71319ce85269ebb7944006f34bed642", "alt": "Three closed curves around the origin of the plane. The square with corners at plus and minus 1 is the ball of the max norm. The circle of radius 1 inside it is the ball of the 2-norm. The diamond with corners on the axes at distance 1 is the ball of the 1-norm. A shaded box from minus y to y, with y = (0.8, 0.45) inside the circle, lies inside the circle."}</metadata>
+<!-- figure c5-eym-gauge from figs/C5/c5-eym-gauge.py, function gauge; fig:eym-gauge -->
+<metadata id="m3-figure">{"name": "c5-eym-gauge", "source": "figs/C5/c5-eym-gauge.py", "function": "gauge", "labels": ["fig:eym-gauge"], "sha256": "22befc0634eb1f208e215fa763e263edd71319ce85269ebb7944006f34bed642", "alt": "Three closed curves around the origin of the plane. The square with corners at plus and minus 1 is the ball of the max norm. The circle of radius 1 inside it is the ball of the 2-norm. The diamond with corners on the axes at distance 1 is the ball of the 1-norm. A shaded box from minus y to y, with y = (0.8, 0.45) inside the circle, lies inside the circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -94,7 +94,7 @@ Forming $G$ costs about $n^2 p = 2 \cdot 10^8$ operations, and its eigenvalues c
 :::
 
 ::: solution exr:eym-two-norm-unique
-$A - B = \operatorname{diag}(2 - b, 1)$ has the 2-norm $\max(\lvert 2 - b \rvert, 1)$. This equals $\sigma_2 = 1$, the least error by @thm:eym-mirsky-approximation, exactly when $1 \le b \le 3$. The Frobenius error $\sqrt{(2 - b)^2 + 1}$ is least only for $b = 2$, that is for $B = A_1$. The theorem @thm:eym-frobenius-unique claims uniqueness in the Frobenius norm only, and there $\sigma_1 = 2 > \sigma_2 = 1$ gives the single best $B = A_1$. In the 2-norm the best approximation need not be unique.
+$A - B = \operatorname{diag}(2 - b, 1)$ has the 2-norm $\max(\lvert 2 - b \rvert, 1)$. This equals $\sigma_2 = 1$, the least error by @thm:eym-mirsky-approximation, exactly when $1 \le b \le 3$. The Frobenius error $\sqrt{(2 - b)^2 + 1}$ is least only for $b = 2$, that is for $B = A_1$. @thm:eym-frobenius-unique claims uniqueness in the Frobenius norm only, and there $\sigma_1 = 2 > \sigma_2 = 1$ gives the single best $B = A_1$. In the 2-norm the best approximation need not be unique.
 :::
 
 ::: solution exr:eym-standardize

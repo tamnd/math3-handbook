@@ -2820,7 +2820,7 @@
   forms:
     en: [loadings, loading vector]
     vi: [các véc tơ tải]
-  home: C5/03-principal-components/02-eym-svd
+  home: C5/03-pca/02-eym-svd
   prerequisites: [principal-direction, svd]
 - id: scree-plot
   term:
@@ -2828,19 +2828,19 @@
     vi: biểu đồ scree
   forms:
     en: [scree plots]
-  home: C5/03-principal-components/03-eym-choose
+  home: C5/03-pca/03-eym-choose
   prerequisites: [explained-variance]
 - id: parallel-analysis
   term:
     en: parallel analysis
     vi: phân tích song song
-  home: C5/03-principal-components/03-eym-choose
+  home: C5/03-pca/03-eym-choose
   prerequisites: [scree-plot, sample-covariance]
 - id: eckart-young-mirsky-theorem
   term:
     en: Eckart-Young-Mirsky theorem
     vi: định lý Eckart-Young-Mirsky
-  home: C5/03-principal-components/04-eym-milestone
+  home: C5/03-pca/04-eym-milestone
   prerequisites: [low-rank-approximation, unitarily-invariant-norm, symmetric-gauge-function]
 - id: symmetric-gauge-function
   term:
@@ -2849,13 +2849,13 @@
   forms:
     en: [symmetric gauge functions]
     vi: [các hàm cỡ đối xứng]
-  home: C5/03-principal-components/04-eym-milestone
+  home: C5/03-pca/04-eym-milestone
   prerequisites: [norm, unitarily-invariant-norm]
 - id: double-centring
   term:
     en: double centring
     vi: định tâm kép
-  home: C5/03-principal-components/06-eym-mds
+  home: C5/03-pca/06-eym-mds
   prerequisites: [centred-data]
 - id: classical-mds
   term:
@@ -2864,7 +2864,7 @@
   forms:
     en: [classical scaling, classical MDS]
     vi: [co giãn cổ điển]
-  home: C5/03-principal-components/06-eym-mds
+  home: C5/03-pca/06-eym-mds
   prerequisites: [double-centring, spectral-decomposition, positive-semidefinite]
 - id: biplot
   term:
@@ -2872,7 +2872,7 @@
     vi: biểu đồ kép
   forms:
     en: [biplots]
-  home: C5/03-principal-components/07-eym-beyond
+  home: C5/03-pca/07-eym-beyond
   prerequisites: [principal-score, principal-loading]
 - id: probabilistic-pca
   term:
@@ -2881,5 +2881,5 @@
   forms:
     en: [probabilistic PCA]
     vi: [PCA xác suất]
-  home: C5/03-principal-components/07-eym-beyond
+  home: C5/03-pca/07-eym-beyond
   prerequisites: [principal-direction, multivariate-normal-distribution, maximum-likelihood-estimator]

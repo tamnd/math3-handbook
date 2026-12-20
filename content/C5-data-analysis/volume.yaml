@@ -9,7 +9,7 @@ lean_lib: C5
 chapters:
   - 01-data-as-matrices
   - 02-linear-models
-  - 03-principal-components
+  - 03-pca
   - 04-ridge-lasso
   - 05-classification
   - 06-model-selection

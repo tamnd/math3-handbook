@@ -2,7 +2,7 @@
 title: Beyond principal components
 ---
 
-This section shows three uses and limits of the method. The biplot draws rows and variables in one picture. The probabilistic model turns principal components into a statistical model with a likelihood. One outlier shows that the method is not robust.
+This section shows three uses and limits of the method. The biplot draws rows and variables in one picture. The probabilistic model turns principal components into a statistical model with a likelihood. One outlier shows how far a single bad row can move the components.
 
 ## The biplot
 
@@ -20,7 +20,7 @@ The biplot of the 342 standardized penguins: each bird at $g_i$, with one mark f
 
 Since $Z^{\mathsf T} Z / (n - 1)$ is the correlation matrix $R$, we have $H H^{\mathsf T} \approx R$. Each $h_j$ has length at most 1, and $h_j$ holds the correlations of variable $j$ with the two scores. In @fig:eym-penguins the arrows of flipper length and body mass almost coincide. Their inner product 0.870 is close to the correlation 0.871. For the bills the picture is worse: the inner product is $-0.134$ against the correlation $-0.235$, because much of their variation lies in the dropped components.
 
-The first axis is size: flipper, mass and bill length point right, and the large Gentoo birds sit there. The second axis is the bill. Bill length and depth both point up, and the Chinstrap birds, with long and deep bills, sit at the top. So the second component, which Kaiser's rule and parallel analysis drop, separates a species. A rule for $k$ answers one question, and a biplot may answer another.
+The first axis is size: flipper, mass and bill length point right, and the large Gentoo birds sit there. The second axis is the bill. Bill length and depth both point up, and the Chinstrap birds, with long bills of large depth, sit at the top. So the second component, which Kaiser's rule and parallel analysis drop, separates a species. A rule for $k$ answers one question, and a biplot may answer another.
 
 ## Probabilistic principal components
 
@@ -54,7 +54,7 @@ Fifty simulated points from a normal law with the standard deviations 2 and 0.6 
 
 One point in 51 turns the first direction by 22.8 degrees. The second variance grows from 0.28 to 2.31, so the outlier also invents a second dimension. A single row can move the components as far as it likes, so the breakdown point of the method is 0.
 
-Two families of methods address this. Robust principal components replace $S$ by a robust estimate of the covariance, or they split the data matrix into a part of low rank and a sparse part of gross errors. The split uses the nuclear norm of @cor:eym-nuclear as a convex stand-in for the rank, and Chapter 12 of this volume states it. Independent component analysis asks for more than uncorrelated scores. It seeks directions in which the scores are independent and far from normal, and it often starts from the whitened principal scores.
+Two families of methods address this. The first is robust principal component analysis. It replaces $S$ by an estimate of the covariance that outliers move little, or it splits the data matrix into a part of low rank and a sparse part of gross errors. The split uses the nuclear norm of @cor:eym-nuclear as a convex stand-in for the rank, and Chapter 12 of this volume states it. The second, independent component analysis, asks for more than uncorrelated scores. It seeks directions in which the scores are independent and far from normal, and it often starts from the whitened principal scores.
 
 The volume C12 Mathematics of Machine Learning takes these ideas further, for example with kernels in place of the inner products of @prop:eym-gram-trick. The volume C30 Topological Data Analysis meets classical scaling again when it draws data whose shape matters more than its coordinates.
 

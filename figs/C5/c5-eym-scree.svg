@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.75pt" height="165.04pt" viewBox="0 0 298.75 165.04">
-<!-- figure c5-eym-scree from figs/C5/c5-eym-scree.py, function scree; no label -->
-<metadata id="m3-figure">{"name": "c5-eym-scree", "source": "figs/C5/c5-eym-scree.py", "function": "scree", "labels": [], "sha256": "703b5b43740c3b04a5c67b9cb82b3a66ffe9a84ec23ceb9bc3f31d963095ba93", "alt": "A plot of 30 accent dots, the variances of the digit components against their number. They fall fast from 179 to 59 over the first six and then slowly to about 5. A grey dashed curve, the parallel analysis curve, falls slowly from 47 to 30 and crosses the dots between components 9 and 10. A grey horizontal line at 18.8, Kaiser's line, crosses them between components 14 and 15."}</metadata>
+<!-- figure c5-eym-scree from figs/C5/c5-eym-scree.py, function scree; fig:eym-scree -->
+<metadata id="m3-figure">{"name": "c5-eym-scree", "source": "figs/C5/c5-eym-scree.py", "function": "scree", "labels": ["fig:eym-scree"], "sha256": "703b5b43740c3b04a5c67b9cb82b3a66ffe9a84ec23ceb9bc3f31d963095ba93", "alt": "A plot of 30 accent dots, the variances of the digit components against their number. They fall fast from 179 to 59 over the first six and then slowly to about 5. A grey dashed curve, the parallel analysis curve, falls slowly from 47 to 30 and crosses the dots between components 9 and 10. A grey horizontal line at 18.8, Kaiser's line, crosses them between components 14 and 15."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

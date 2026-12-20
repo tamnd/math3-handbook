@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="153.95pt" height="226.24pt" viewBox="0 0 153.95 226.24">
-<!-- figure c5-eym-outlier from figs/C5/c5-eym-outlier.py, function outlier; no label -->
-<metadata id="m3-figure">{"name": "c5-eym-outlier", "source": "figs/C5/c5-eym-outlier.py", "function": "outlier", "labels": [], "sha256": "a1b2026cd99ae0364ce9c051129bb7b371d4a284c1372c41a5a5b4d8ff81257c", "alt": "A scatter plot of 50 grey dots in a thin cloud along a line rising at about 30 degrees, and one accent dot far below at (2, -12). A solid line through the cloud at 33 degrees is the first direction without the outlier. A dashed line at 56 degrees, turned toward the outlier, is the first direction with it."}</metadata>
+<!-- figure c5-eym-outlier from figs/C5/c5-eym-outlier.py, function outlier; fig:eym-outlier -->
+<metadata id="m3-figure">{"name": "c5-eym-outlier", "source": "figs/C5/c5-eym-outlier.py", "function": "outlier", "labels": ["fig:eym-outlier"], "sha256": "a1b2026cd99ae0364ce9c051129bb7b371d4a284c1372c41a5a5b4d8ff81257c", "alt": "A scatter plot of 50 grey dots in a thin cloud along a line rising at about 30 degrees, and one accent dot far below at (2, -12). A solid line through the cloud at 33 degrees is the first direction without the outlier. A dashed line at 56 degrees, turned toward the outlier, is the first direction with it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

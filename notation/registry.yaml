@@ -1951,7 +1951,7 @@ symbols:
         meaning: the increment function of a one-step method, as Phi(t, y; h)
       - scope: F5/06-halting-problem
         meaning: the universal function of one argument, Phi_1(e, x)
-      - scope: C5/03-principal-components
+      - scope: C5/03-pca
         meaning: a symmetric gauge function, a norm on R^nu that is invariant under permutations and changes of sign
   - latex: '\operatorname{Gamma}(.)'
     meaning: the gamma distribution with the shape alpha and the rate lambda
@@ -2728,7 +2728,7 @@ symbols:
     local:
       - scope: C3/05-singular-value-decomposition
         meaning: the upper bidiagonal matrix of the Golub-Kahan reduction
-      - scope: C5/03-principal-components
+      - scope: C5/03-pca
         meaning: the double centred matrix -JDJ/2 of a matrix D of squared distances
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
@@ -4986,6 +4986,9 @@ symbols:
     meaning: the n by k matrix V_k with the orthonormal Arnoldi or Lanczos vectors v_1, ..., v_k as columns
     concept: arnoldi-iteration
     volume: C3
+    local:
+      - scope: C5/03-pca
+        meaning: the p by k matrix of the first k loadings
   - latex: '\tilde{H}_{.}'
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration
@@ -5771,10 +5774,6 @@ symbols:
     concept: complete-orthonormal-system
     volume: N7
   # C5 Data Analysis, Chapter 3
-  - latex: 'V_k'
-    meaning: the p by k matrix of the first k loadings
-    concept: principal-loading
-    volume: C5
   - latex: '\lVert . \rVert_*'
     meaning: the nuclear norm of a matrix, the sum of its singular values
     concept: schatten-norm

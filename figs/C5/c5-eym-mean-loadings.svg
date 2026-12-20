@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.49pt" height="56.13pt" viewBox="0 0 379.49 56.13">
-<!-- figure c5-eym-mean-loadings from figs/C5/c5-eym-mean-loadings.py, function mean_loadings; no label -->
-<metadata id="m3-figure">{"name": "c5-eym-mean-loadings", "source": "figs/C5/c5-eym-mean-loadings.py", "function": "mean_loadings", "labels": [], "sha256": "6b3c00a6ac47d3f1b25bbf8863427ae7b76472a231ba87e44e2fb1876a5e559f", "alt": "Seven small grey squares of 8 by 8 cells. The first is the mean digit, a blurred dark ring with a lighter centre, wider at the top. The other six are the loadings, mid-grey on average with darker and lighter patches. The first loading is dark in the middle column and light on the left and right edges. The second is dark at the top and light in the lower middle. The later ones show finer patterns of patches."}</metadata>
+<!-- figure c5-eym-mean-loadings from figs/C5/c5-eym-mean-loadings.py, function mean_loadings; fig:eym-mean-loadings -->
+<metadata id="m3-figure">{"name": "c5-eym-mean-loadings", "source": "figs/C5/c5-eym-mean-loadings.py", "function": "mean_loadings", "labels": ["fig:eym-mean-loadings"], "sha256": "6b3c00a6ac47d3f1b25bbf8863427ae7b76472a231ba87e44e2fb1876a5e559f", "alt": "Seven small grey squares of 8 by 8 cells. The first is the mean digit, a blurred dark ring with a lighter centre, wider at the top. The other six are the loadings, mid-grey on average with darker and lighter patches. The first loading is dark in the middle column and light on the left and right edges. The second is dark at the top and light in the lower middle. The later ones show finer patterns of patches."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

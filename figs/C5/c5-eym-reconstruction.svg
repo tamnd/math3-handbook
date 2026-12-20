@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="65.57pt" viewBox="0 0 377.37 65.57">
-<!-- figure c5-eym-reconstruction from figs/C5/c5-eym-reconstruction.py, function reconstruction; no label -->
-<metadata id="m3-figure">{"name": "c5-eym-reconstruction", "source": "figs/C5/c5-eym-reconstruction.py", "function": "reconstruction", "labels": [], "sha256": "230d0b77dc9c1bad6e3f279a50b25d9472a19bbeb400821722bc687ab015850d", "alt": "Six grey squares of 8 by 8 cells. The first is a handwritten zero, a dark oval ring. The next five are its reconstructions from 1, 2, 5, 10 and 20 components. With 1 component the picture is close to the blurred mean digit. With 2 the ring appears, with 5 and 10 its shape sharpens, and with 20 it is close to the zero."}</metadata>
+<!-- figure c5-eym-reconstruction from figs/C5/c5-eym-reconstruction.py, function reconstruction; fig:eym-reconstruction -->
+<metadata id="m3-figure">{"name": "c5-eym-reconstruction", "source": "figs/C5/c5-eym-reconstruction.py", "function": "reconstruction", "labels": ["fig:eym-reconstruction"], "sha256": "230d0b77dc9c1bad6e3f279a50b25d9472a19bbeb400821722bc687ab015850d", "alt": "Six grey squares of 8 by 8 cells. The first is a handwritten zero, a dark oval ring. The next five are its reconstructions from 1, 2, 5, 10 and 20 components. With 1 component the picture is close to the blurred mean digit. With 2 the ring appears, with 5 and 10 its shape sharpens, and with 20 it is close to the zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

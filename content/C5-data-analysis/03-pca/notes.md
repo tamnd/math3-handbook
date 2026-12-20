@@ -12,7 +12,7 @@ I. Schoenberg characterized the Euclidean distance matrices in 1935 [@schoenberg
 
 ## Where it goes
 
-Chapter 4 of this volume uses the principal directions to read ridge regression as shrinkage along them. Chapter 12 completes a matrix of low rank from a few of its entries, with the nuclear norm of @cor:eym-nuclear as the convex stand-in for the rank. It also states robust principal components as low rank plus sparse. C4, Chapter 12, studies the benign nonconvex problems of @sec:eym-choose in general. The volume C12 Mathematics of Machine Learning takes principal components further, for example with kernels, and C30 Topological Data Analysis meets classical scaling again.
+Chapter 4 of this volume uses the principal directions to read ridge regression as shrinkage along them. Chapter 12 completes a matrix of low rank from a few of its entries, with the nuclear norm of @cor:eym-nuclear as the convex stand-in for the rank. It also splits a data matrix into a part of low rank and a sparse part of gross errors. C4, Chapter 12, studies the benign nonconvex problems of @sec:eym-choose in general. The volume C12 Mathematics of Machine Learning takes principal components further, for example with kernels, and C30 Topological Data Analysis meets classical scaling again.
 
 ## Other books
 

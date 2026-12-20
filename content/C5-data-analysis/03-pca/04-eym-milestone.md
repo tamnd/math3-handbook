@@ -66,7 +66,7 @@ $$ \lVert A - B \rVert = \Phi(\sigma(A - B)) \ge \Phi(\sigma_{k+1}, \dots, \sigm
 
 This is the **Eckart-Young-Mirsky theorem**. C. Eckart and G. Young proved the Frobenius case in 1936 [@eckart1936], and L. Mirsky proved the general case in 1960 [@mirsky1960]. In words: the best approximation of rank $k$ in every unitarily invariant norm is the truncated SVD, and its error is the norm of the tail $(\sigma_{k+1}, \dots, \sigma_\nu)$ of the singular values. For the max norm of $\sigma$ this is $\sigma_{k+1}$, and for the 2-norm of $\sigma$ it is $(\sigma_{k+1}^2 + \dots + \sigma_\nu^2)^{1/2}$. These are the two cases of @thm:eckart-young, which A1 proved by other means.
 
-Mirsky's perturbation theorem @thm:svdc-mirsky gives the bound in one line. Put $E = B - A$, so $A + E = B$. Then $\lVert A - B \rVert \ge \lVert \Sigma(A) - \Sigma(B) \rVert$. The diagonal of $\Sigma(A) - \Sigma(B)$ has the entries $\sigma_i(A) - \sigma_i(B)$ for $i \le k$ and $\sigma_i(A)$ for $i > k$. So @prop:eym-gauge-monotone and a permutation give $\lVert A - B \rVert \ge \Phi(\sigma_{k+1}, \dots, \sigma_\nu, 0, \dots, 0)$. Both proofs rest on the same idea: the singular values move by no more than the norm of the change.
+The perturbation result of Mirsky, @thm:svdc-mirsky, gives the bound in one line. Put $E = B - A$, so $A + E = B$. Then $\lVert A - B \rVert \ge \lVert \Sigma(A) - \Sigma(B) \rVert$. The diagonal of $\Sigma(A) - \Sigma(B)$ has the entries $\sigma_i(A) - \sigma_i(B)$ for $i \le k$ and $\sigma_i(A)$ for $i > k$. So @prop:eym-gauge-monotone and a permutation give $\lVert A - B \rVert \ge \Phi(\sigma_{k+1}, \dots, \sigma_\nu, 0, \dots, 0)$. Both proofs rest on the same idea: the singular values move by no more than the norm of the change.
 
 ## Two corollaries
 

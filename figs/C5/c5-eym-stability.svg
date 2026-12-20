@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.45pt" height="176.68pt" viewBox="0 0 356.45 176.68">
-<!-- figure c5-eym-stability from figs/C5/c5-eym-stability.py, function stability; no label -->
-<metadata id="m3-figure">{"name": "c5-eym-stability", "source": "figs/C5/c5-eym-stability.py", "function": "stability", "labels": [], "sha256": "ffd90d14c1f2e52b0afb47c20a8befdbd3e53ef376406b2b4a570721ed7e04e6", "alt": "Two panels, each with 200 thin line segments through the origin. On the left, with the variances 4 and 1, the segments form a narrow fan around the horizontal axis, all within 15 degrees of it. On the right, with the variances 1.2 and 1, the segments point in all directions, though more of them lie near the horizontal."}</metadata>
+<!-- figure c5-eym-stability from figs/C5/c5-eym-stability.py, function stability; fig:eym-stability -->
+<metadata id="m3-figure">{"name": "c5-eym-stability", "source": "figs/C5/c5-eym-stability.py", "function": "stability", "labels": ["fig:eym-stability"], "sha256": "ffd90d14c1f2e52b0afb47c20a8befdbd3e53ef376406b2b4a570721ed7e04e6", "alt": "Two panels, each with 200 thin line segments through the origin. On the left, with the variances 4 and 1, the segments form a narrow fan around the horizontal axis, all within 15 degrees of it. On the right, with the variances 1.2 and 1, the segments point in all directions, though more of them lie near the horizontal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
