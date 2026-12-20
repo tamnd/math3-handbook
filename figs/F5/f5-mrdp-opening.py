@@ -38,8 +38,8 @@ def opening(c):
     for name, ((x, y), top, bottom) in BOXES.items():
         fill = tint("accent", 0.7) if name == "mrdp" else tint("accent", 0.9)
         c.rounded_rect(x, y, x + BW, y + BH, 0.15, color="ink", width=0.5, fill=fill)
-        c.label((x + BW / 2, y + 0.62), top, pos="center", size="footnotesize")
-        c.label((x + BW / 2, y + 0.27), bottom, pos="center", size="scriptsize", color="muted")
+        c.label((x + BW / 2, y + 0.68), top, pos="center", size="footnotesize")
+        c.label((x + BW / 2, y + 0.21), bottom, pos="center", size="scriptsize", color="muted")
     c.arrow(mid("pell", "right"), mid("exp", "left"), width=0.6)
     for name in ("exp", "bounded"):
         c.arrow(mid(name, "right"), mid("mrdp", "left"), width=0.6)

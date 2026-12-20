@@ -10,8 +10,8 @@ from mhb.figlib import FULL, figure, tint
 Y0, Y1 = 1900, 1990
 SX = 0.11
 # level of the words of each event (above the axis when positive), and the side of the leader they go to
-LEVEL = {1900: (0.55, "right"), 1952: (1.35, "left"), 1953: (-0.55, "left"), 1961: (0.55, "right"),
-         1970: (-0.55, "right"), 1976: (1.35, "right"), 1984: (-1.35, "right")}
+LEVEL = {1900: (0.55, "right"), 1952: (1.35, "left"), 1953: (-0.55, "left"), 1961: (1.35, "right"),
+         1970: (-1.35, "right"), 1976: (0.55, "right"), 1984: (-0.55, "right")}
 assert sorted(LEVEL) == [y for y, _, _ in EVENTS]
 
 ALT = ("A horizontal time line from 1900 to 1990 with seven marks: 1900 Hilbert's tenth problem, 1952 Robinson's "
