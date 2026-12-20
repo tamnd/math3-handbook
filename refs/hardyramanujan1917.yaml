@@ -1,0 +1,9 @@
+key: hardyramanujan1917
+type: article
+authors: [Godfrey H. Hardy, Srinivasa Ramanujan]
+title: The normal number of prime factors of a number n
+journal: Quarterly Journal of Pure and Applied Mathematics
+volume: 48
+year: 1917
+pages: 76-92
+note: Proves that almost every integer n has about ln ln n prime factors. This is the paper on the normal order, not the paper on partitions (hardyramanujan1918).

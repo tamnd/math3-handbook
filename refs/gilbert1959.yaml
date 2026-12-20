@@ -1,0 +1,12 @@
+key: gilbert1959
+type: article
+authors: [E. N. Gilbert]
+title: Random graphs
+journal: The Annals of Mathematical Statistics
+volume: 30
+number: 4
+year: 1959
+pages: 1141-1144
+doi: 10.1214/aoms/1177706098
+open: true
+note: Joins each pair of n labelled points by a line with probability p, independently, and estimates the probability that the graph is connected. This is the model G(n, p); the enumeration of labelled graphs is gilbert1956.

@@ -1,0 +1,11 @@
+key: lee2017
+type: article
+authors: [Choongbum Lee]
+title: Ramsey numbers of degenerate graphs
+journal: Annals of Mathematics
+volume: 185
+number: 3
+year: 2017
+pages: 791-829
+doi: 10.4007/annals.2017.185.3.2
+note: Proves the conjecture of Burr and Erdős that the Ramsey number of a d-degenerate graph is linear in its number of vertices, with dependent random choice as a tool. The book on smooth manifolds is lee2013.
