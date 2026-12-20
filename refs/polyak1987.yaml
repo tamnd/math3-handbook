@@ -1,0 +1,10 @@
+key: polyak1987
+type: book
+authors: [Boris T. Polyak]
+title: Introduction to Optimization
+publisher: Optimization Software, Publications Division
+address: New York
+year: 1987
+isbn: 978-0-911575-14-9
+open: false
+note: Translated from the Russian edition of 1983. Treats gradient descent, the heavy ball method, Newton's method and methods for constrained problems, each with its rate of convergence, and the effect of errors in the gradient.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="162.69pt" height="209.19pt" viewBox="0 0 162.69 209.19">
 <!-- figure d3-kcon-lowpoint from figs/D3/d3-kcon-lowpoint.py, function lowpoint; fig:kcon-lowpoint -->
-<metadata id="m3-figure">{"name": "d3-kcon-lowpoint", "source": "figs/D3/d3-kcon-lowpoint.py", "function": "lowpoint", "labels": ["fig:kcon-lowpoint"], "sha256": "8127554833e66710d7954054cae2823cacd80eb58a666cd01fd17feca6f38d27", "alt": "A tree drawn downwards from a at the top: a, b, c, d, e in a column, then e has three children f, g and k; g leads down to h, i, j and k to l. Each dot has its name and two numbers, its step in the search and its low-point. Dashed curves join c to a, e and f to c, j to g, and l to e."}</metadata>
+<metadata id="m3-figure">{"name": "d3-kcon-lowpoint", "source": "figs/D3/d3-kcon-lowpoint.py", "function": "lowpoint", "labels": ["fig:kcon-lowpoint"], "sha256": "ff00993ce9049f92009a12603ad008847010711e0fd0c19e9c19ca6a7b6a33ca", "alt": "A tree drawn downwards from a at the top: a, b, c, d, e in a column, then e has three children f, g and k; g leads down to h, i, j and k to l. Each dot has its name and two numbers, its step in the search and its low-point. Dashed curves join c to a, e and f to c, j to g, and l to e."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -159,34 +159,34 @@
 <use xlink:href="#glyph-0-6" x="87.611" y="81.877"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="74.321" y="105.929"/>
+<use xlink:href="#glyph-0-9" x="72.965" y="98.069"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="80.871" y="105.929"/>
-<use xlink:href="#glyph-0-2" x="84.562" y="105.929"/>
+<use xlink:href="#glyph-0-10" x="79.515" y="98.069"/>
+<use xlink:href="#glyph-0-2" x="83.207" y="98.069"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="87.635" y="105.929"/>
+<use xlink:href="#glyph-0-6" x="86.28" y="98.069"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-11" x="9.403" y="130.283"/>
+<use xlink:href="#glyph-0-11" x="8.358" y="138.199"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-12" x="17.604" y="130.283"/>
-<use xlink:href="#glyph-0-2" x="21.296" y="130.283"/>
+<use xlink:href="#glyph-0-12" x="16.559" y="138.199"/>
+<use xlink:href="#glyph-0-2" x="20.251" y="138.199"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="24.368" y="130.283"/>
+<use xlink:href="#glyph-0-6" x="23.324" y="138.199"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="74.321" y="129.95"/>
+<use xlink:href="#glyph-0-13" x="43.456" y="129.95"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-14" x="82.204" y="129.95"/>
-<use xlink:href="#glyph-0-2" x="85.896" y="129.95"/>
+<use xlink:href="#glyph-0-14" x="51.34" y="129.95"/>
+<use xlink:href="#glyph-0-2" x="55.032" y="129.95"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-14" x="88.969" y="129.95"/>
+<use xlink:href="#glyph-0-14" x="58.104" y="129.95"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-15" x="73.304" y="155.097"/>

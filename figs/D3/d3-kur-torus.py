@@ -77,4 +77,4 @@ def torus(c):
         if n == 2:
             c.arrow((p[0], p[1] - 0.05), (q[0], q[1] - 0.05), color="muted", width=style.VECTOR)
     for x, y, i in INSIDE:
-        c.point((x, y), str(i), pos=112, r=2.4, size="small")
+        c.point((x, y), str(i), pos="below" if y < 1e-9 else 112, r=2.4, size="small")

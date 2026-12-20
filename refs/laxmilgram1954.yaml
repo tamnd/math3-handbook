@@ -1,0 +1,11 @@
+key: laxmilgram1954
+type: incollection
+authors: [Peter D. Lax, Arthur N. Milgram]
+title: Parabolic equations
+booktitle: Contributions to the Theory of Partial Differential Equations, Annals of Mathematics Studies 33
+publisher: Princeton University Press, Princeton
+year: 1954
+pages: 167-190
+doi: 10.1515/9781400882182-010
+open: false
+note: Proves the existence of solutions of parabolic equations by a lemma on bounded coercive bilinear forms on a Hilbert space, now the Lax-Milgram theorem. Crossref lists the digital edition of the book under 1955.

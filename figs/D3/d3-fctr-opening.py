@@ -32,4 +32,4 @@ def opening(c):
         for u, v in m:
             edge(c, POS[u], POS[v], color=f"series{r + 1}", width=style.CURVE, dash=DASH[r])
     for v, p in POS.items():
-        c.point(p, str(v), pos="below right" if v == 5 else "auto", r=2.4)
+        c.point(p, str(v), pos="below" if v == 5 else "auto", r=2.4)

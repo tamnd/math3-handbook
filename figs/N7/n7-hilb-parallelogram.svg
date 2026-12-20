@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="191.84pt" height="106.44pt" viewBox="0 0 191.84 106.44">
+<!-- figure n7-hilb-parallelogram from figs/N7/n7-hilb-parallelogram.py, function parallelogram; fig:hilb-parallelogram -->
+<metadata id="m3-figure">{"name": "n7-hilb-parallelogram", "source": "figs/N7/n7-hilb-parallelogram.py", "function": "parallelogram", "labels": ["fig:hilb-parallelogram"], "sha256": "d2a3014681157e94696fc314ef1dee8c8f214ae5dcc71817a770475d94475356", "alt": "A parallelogram with one corner at the origin, the side x along the horizontal axis to (2, 0), and the side y to (1, 3/2). The two diagonals are dashed: x + y from the origin to (3, 3/2), and x - y from the tip of y to the tip of x."}</metadata>
+<defs>
+<g>
+<g id="glyph-0-0">
+<path d="M 1.58 -2.45 L 1.88 -1.67 L 1.12 -0.58 C 1.05 -0.45 0.95 -0.42 0.91 -0.42 C 0.84 -0.42 0.75 -0.44 0.69 -0.47 C 0.62 -0.5 0.53 -0.52 0.45 -0.52 C 0.28 -0.52 0.16 -0.39 0.16 -0.22 C 0.16 -0.02 0.44 0.08 0.62 0.08 C 0.89 0.08 1.08 -0.05 1.42 -0.53 L 1.98 -1.33 L 2.28 -0.36 C 2.39 -0.05 2.47 0.08 2.73 0.08 C 3.02 0.08 3.36 -0.08 3.61 -0.48 C 3.58 -0.55 3.5 -0.62 3.42 -0.64 C 3.2 -0.38 3.11 -0.31 3.02 -0.31 C 2.95 -0.31 2.89 -0.41 2.83 -0.61 L 2.41 -1.88 L 3 -2.77 C 3.12 -2.95 3.31 -2.98 3.38 -2.98 C 3.44 -2.98 3.55 -2.95 3.61 -2.91 C 3.67 -2.86 3.8 -2.81 3.88 -2.81 C 3.98 -2.81 4.12 -2.98 4.12 -3.16 C 4.12 -3.36 3.91 -3.48 3.73 -3.48 C 3.33 -3.48 3.08 -3.34 2.69 -2.78 L 2.3 -2.2 L 2.06 -2.91 C 1.94 -3.31 1.84 -3.48 1.64 -3.48 C 1.47 -3.48 0.88 -3.16 0.61 -2.95 C 0.61 -2.86 0.64 -2.77 0.7 -2.7 C 0.8 -2.75 1.06 -2.88 1.23 -2.88 C 1.33 -2.88 1.41 -2.86 1.45 -2.78 C 1.48 -2.72 1.53 -2.59 1.58 -2.45 Z M 1.58 -2.45 "/>
+</g>
+<g id="glyph-0-1">
+<path d="M 2.56 0 C 2.72 -0.25 3.69 -1.73 3.91 -2.25 C 4.03 -2.53 4.12 -2.81 4.12 -3.11 C 4.12 -3.33 4.02 -3.48 3.7 -3.48 C 3.48 -3.48 3.33 -3.38 3.33 -3.19 C 3.33 -3.14 3.36 -3.06 3.38 -3.03 C 3.5 -2.84 3.55 -2.67 3.55 -2.55 C 3.55 -2.2 3.22 -1.61 2.95 -1.19 C 2.95 -1.19 2.55 -0.52 2.34 -0.22 L 2.3 -0.25 C 2.23 -1.17 2.19 -1.91 1.95 -2.89 C 1.84 -3.31 1.73 -3.48 1.53 -3.48 C 1.34 -3.48 0.77 -3.16 0.48 -2.95 C 0.5 -2.86 0.53 -2.77 0.59 -2.7 C 0.69 -2.75 0.95 -2.88 1.11 -2.88 C 1.22 -2.88 1.3 -2.86 1.33 -2.78 C 1.38 -2.72 1.41 -2.59 1.45 -2.45 C 1.69 -1.64 1.94 0.28 1.84 0.48 C 1.52 1.02 1.19 1.38 1.08 1.38 C 1 1.38 0.84 1.27 0.8 1.23 C 0.75 1.19 0.59 1.11 0.52 1.11 C 0.36 1.11 0.16 1.28 0.16 1.52 C 0.16 1.78 0.5 1.86 0.64 1.86 C 1.06 1.86 1.69 1.34 2.2 0.55 Z M 2.56 0 "/>
+</g>
+<g id="glyph-0-2">
+<path d="M 2.38 0.05 C 2.47 0.14 2.67 0.14 2.77 0.05 L 2.77 -1.86 L 4.67 -1.86 C 4.77 -1.95 4.77 -2.16 4.67 -2.25 L 2.77 -2.25 L 2.77 -4.16 C 2.67 -4.25 2.47 -4.25 2.38 -4.16 L 2.38 -2.25 L 0.47 -2.25 C 0.38 -2.16 0.38 -1.95 0.47 -1.86 L 2.38 -1.86 Z M 2.38 0.05 "/>
+</g>
+<g id="glyph-0-3">
+<path d="M 0.47 -2.25 C 0.38 -2.16 0.38 -1.95 0.47 -1.86 L 4.67 -1.86 C 4.77 -1.95 4.77 -2.16 4.67 -2.25 Z M 0.47 -2.25 "/>
+</g>
+</g>
+<clipPath id="clip-0">
+<path clip-rule="nonzero" d="M 0.42 0 L 191.26 0 L 191.26 103 L 0.42 103 Z M 0.42 0 "/>
+</clipPath>
+<clipPath id="clip-1">
+<path clip-rule="nonzero" d="M 111 82 L 138 82 L 138 105.88 L 111 105.88 Z M 111 82 "/>
+</clipPath>
+<clipPath id="clip-2">
+<path clip-rule="nonzero" d="M 0.42 0 L 78 0 L 78 105.88 L 0.42 105.88 Z M 0.42 0 "/>
+</clipPath>
+<clipPath id="clip-3">
+<path clip-rule="nonzero" d="M 0.42 0 L 191.26 0 L 191.26 105.88 L 0.42 105.88 Z M 0.42 0 "/>
+</clipPath>
+<clipPath id="clip-4">
+<path clip-rule="nonzero" d="M 52 0 L 140 0 L 140 105.88 L 52 105.88 Z M 52 0 "/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip-0)">
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 7.8 -93.01 L 131.81 -93.01 L 193.81 0 L 69.79 0 Z M 7.8 -93.01 " transform="matrix(0.995, 0, 0, -0.995, -3.962, 2.48)"/>
+</g>
+<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 7.8 -93.01 L 128.75 -93.01 " transform="matrix(0.995, 0, 0, -0.995, -3.962, 2.48)"/>
+<path fill="#1f2328" d="M 125.9 95 L 123.52 94.13 L 124.32 95 L 123.52 95.87 Z M 125.9 95 "/>
+<g clip-path="url(#clip-1)">
+<path fill="none" stroke-width="0.857" stroke="#1f2328" stroke-miterlimit="10" d="M 3.82 0 L 1.42 0.88 L 2.23 0 L 1.42 -0.88 Z M 3.82 0 " transform="matrix(0.995, 0, 0, -0.995, 122.106, 95)"/>
+</g>
+<g clip-path="url(#clip-2)">
+<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 7.8 -93.01 L 68.09 -2.55 " transform="matrix(0.995, 0, 0, -0.995, -3.962, 2.48)"/>
+</g>
+<path fill="#1f2328" stroke-width="0.857" stroke="#1f2328" stroke-miterlimit="10" d="M 3.82 0 L 1.42 0.88 L 2.23 0 L 1.42 -0.88 Z M 3.82 0 " transform="matrix(0.552, -0.828, -0.828, -0.552, 62.659, 6.686)"/>
+<g clip-path="url(#clip-3)">
+<path fill="none" stroke-width="0.897" stroke="#962c6a" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 7.8 -93.01 L 193.81 0 " transform="matrix(0.995, 0, 0, -0.995, -3.962, 2.48)"/>
+</g>
+<g clip-path="url(#clip-4)">
+<path fill="none" stroke-width="0.897" stroke="#962c6a" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 69.79 0 L 131.81 -93.01 " transform="matrix(0.995, 0, 0, -0.995, -3.962, 2.48)"/>
+</g>
+<path fill="#1f2328" d="M 5.18 95 C 5.18 94.23 4.56 93.61 3.79 93.61 C 3.03 93.61 2.41 94.23 2.41 95 C 2.41 95.77 3.03 96.39 3.79 96.39 C 4.56 96.39 5.18 95.77 5.18 95 Z M 5.18 95 "/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-0" x="63.318" y="102.336"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-1" x="27.124" y="43.663"/>
+</g>
+<g fill="#962c6a">
+<use xlink:href="#glyph-0-0" x="106.833" y="28.38"/>
+</g>
+<g fill="#962c6a">
+<use xlink:href="#glyph-0-2" x="112.883" y="28.38"/>
+</g>
+<g fill="#962c6a">
+<use xlink:href="#glyph-0-1" x="119.78" y="28.38"/>
+</g>
+<g fill="#962c6a">
+<use xlink:href="#glyph-0-0" x="116.381" y="72.689"/>
+</g>
+<g fill="#962c6a">
+<use xlink:href="#glyph-0-3" x="122.431" y="72.689"/>
+</g>
+<g fill="#962c6a">
+<use xlink:href="#glyph-0-1" x="129.328" y="72.689"/>
+</g>
+</svg>

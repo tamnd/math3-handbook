@@ -1,0 +1,12 @@
+key: landweber1951
+type: article
+authors: [L. Landweber]
+title: An iteration formula for Fredholm integral equations of the first kind
+journal: American Journal of Mathematics
+volume: 73
+number: 3
+year: 1951
+pages: 615-624
+doi: 10.2307/2372313
+open: false
+note: Solves an integral equation of the first kind Kx = b by the iteration x_{k+1} = x_k + t K^*(b - K x_k), which is gradient descent on the squared residual. Proves the convergence to the solution of least norm.

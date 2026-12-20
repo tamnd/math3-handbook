@@ -43,4 +43,4 @@ def walecki(c):
         for u, v in es:
             edge(c, pos[u], pos[v], color=f"series{i + 1}", width=style.CURVE * 1.6)
         for v, p in pos.items():
-            c.point(p, str(v), pos=("right", "below left", "below")[i] if v == 6 else "auto", r=2.4)
+            c.point(p, str(v), pos=("right", "below left", "above")[i] if v == 6 else "auto", r=2.4)

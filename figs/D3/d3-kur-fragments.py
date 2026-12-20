@@ -78,7 +78,7 @@ def fragments(a, b):
     for v in (3, 4, 5):
         edge(a, W, V[v], **S[2])
     a.point(W, color="series3", r=2.2)
-    a.label(W, "B_3", pos=-60, color="series3")
+    a.label((0.66, -0.15), "B_3", pos="center", color="series3")
     for i, (u, v) in enumerate(DIAG):
         bent(b, V[u], V[v], 0.35, **S[i])
     for c in (a, b):

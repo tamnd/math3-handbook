@@ -11,6 +11,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "D1"))
 from d1color import adjacency, proper, vertex  # noqa: E402
 
 from mhb.figlib import WIDE, figure, style  # noqa: E402
@@ -50,5 +51,6 @@ def mycielski(c):
         vertex(c, p, COL[v], r=0.13)
     for i in range(N):
         c.label(POS[i], f"v_{i + 1}", pos="below right", gap=6)
-        c.label(POS[N + i], f"u_{i + 1}", pos="left" if i == 0 else ("right" if i == N - 1 else "above left"), gap=7)
+        side = "above left" if i <= N // 2 else "above right"
+        c.label(POS[N + i], f"u_{i + 1}", pos="left" if i == 0 else ("right" if i == N - 1 else side), gap=7)
     c.label(POS[2 * N], "w", pos="above", gap=7)

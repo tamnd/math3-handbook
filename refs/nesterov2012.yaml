@@ -1,0 +1,12 @@
+key: nesterov2012
+type: article
+authors: [Yu. Nesterov]
+title: Efficiency of coordinate descent methods on huge-scale optimization problems
+journal: SIAM Journal on Optimization
+volume: 22
+number: 2
+year: 2012
+pages: 341-362
+doi: 10.1137/100802001
+open: false
+note: Proves the rates of random coordinate descent in expectation, with each coordinate chosen with a probability that depends on its Lipschitz constant, and gives an accelerated version.

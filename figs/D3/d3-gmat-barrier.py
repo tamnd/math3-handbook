@@ -38,4 +38,5 @@ def barrier(c):
     for u, v in INSIDE:
         edge(c, POS[u], POS[v], color=COLOR[u], width=style.CURVE)
     for v, p in POS.items():
-        c.point(p, v, pos="above" if v in S else "below", color=COLOR.get(v, "ink"), hollow=v in S, r=2.4)
+        lp = "above" if v in S else {"a": "left", "d": "right"}.get(v, "below")
+        c.point(p, v, pos=lp, color=COLOR.get(v, "ink"), hollow=v in S, r=2.4)

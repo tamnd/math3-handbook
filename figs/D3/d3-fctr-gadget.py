@@ -49,4 +49,4 @@ def gadget(c):
              color="ink" if o in KEPT else "muted")
         c.point(OPOS[o], o, pos="above" if OPOS[o][1] > 0 else "below", r=2.4)
     for i, p in IPOS.items():
-        c.point(p, i, pos="below", r=2.4, hollow=True)
+        c.point(p, i, pos="left" if i == "i_1" else "right", r=2.4, hollow=True)

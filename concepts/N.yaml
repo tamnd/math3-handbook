@@ -7671,3 +7671,61 @@
   home: N7/01-banach-spaces/07-bsp-isomorphism
   prerequisites: [normed-space, bounded-operator, isomorphism]
   mathlib: ContinuousLinearEquiv
+- id: parallelogram-law
+  term:
+    en: parallelogram law
+    vi: đẳng thức hình bình hành
+  home: N7/02-hilbert-spaces/02-hilb-parallelogram
+  prerequisites: [normed-space, inner-product-space]
+  mathlib: parallelogram_law_with_norm
+- id: riesz-frechet-theorem
+  term:
+    en: Riesz-Fréchet theorem
+    vi: định lý Riesz-Fréchet
+  home: N7/02-hilbert-spaces/04-hilb-riesz
+  prerequisites: [hilbert-space, linear-functional, bounded-operator]
+  mathlib: InnerProductSpace.toDual
+- id: complete-orthonormal-system
+  term:
+    en: complete orthonormal system
+    vi: hệ trực chuẩn đầy đủ
+  forms:
+    en: [complete orthonormal systems]
+    vi: [các hệ trực chuẩn đầy đủ]
+  home: N7/02-hilbert-spaces/05-hilb-orthonormal
+  prerequisites: [hilbert-space, orthonormal]
+  mathlib: HilbertBasis
+- id: parseval-identity
+  term:
+    en: Parseval's identity
+    vi: đẳng thức Parseval
+  home: N7/02-hilbert-spaces/05-hilb-orthonormal
+  prerequisites: [complete-orthonormal-system]
+  mathlib: HilbertBasis.tsum_inner_mul_inner
+- id: separable-hilbert-space
+  term:
+    en: separable Hilbert space
+    vi: không gian Hilbert khả ly
+  forms:
+    en: [separable Hilbert spaces]
+    vi: [các không gian Hilbert khả ly]
+  home: N7/02-hilbert-spaces/05-hilb-orthonormal
+  prerequisites: [hilbert-space, separable-space]
+  mathlib: none
+- id: coercive-bilinear-form
+  term:
+    en: coercive bilinear form
+    vi: dạng song tuyến tính cưỡng bức
+  forms:
+    en: [coercive bilinear forms]
+    vi: [các dạng song tuyến tính cưỡng bức]
+  home: N7/02-hilbert-spaces/07-hilb-lax-milgram
+  prerequisites: [bilinear-form, hilbert-space]
+  mathlib: IsCoercive
+- id: lax-milgram-theorem
+  term:
+    en: Lax-Milgram theorem
+    vi: định lý Lax-Milgram
+  home: N7/02-hilbert-spaces/07-hilb-lax-milgram
+  prerequisites: [coercive-bilinear-form, riesz-frechet-theorem, contraction]
+  mathlib: IsCoercive.continuousLinearEquivOfBilin

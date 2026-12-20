@@ -1,0 +1,12 @@
+key: barzilai1988
+type: article
+authors: [Jonathan Barzilai, Jonathan M. Borwein]
+title: Two-point step size gradient methods
+journal: IMA Journal of Numerical Analysis
+volume: 8
+number: 1
+year: 1988
+pages: 141-148
+doi: 10.1093/imanum/8.1.141
+open: false
+note: Chooses the step of gradient descent from the last two iterates and gradients, as a secant approximation of the inverse Hessian by a multiple of the identity. The values of f do not fall at every step, but the method is often much faster than a fixed step.

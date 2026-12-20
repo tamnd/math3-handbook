@@ -2507,6 +2507,9 @@ symbols:
     meaning: the generalized eigenspace of T for the eigenvalue λ
     concept: generalized-eigenspace
     volume: A2
+    local:
+      - scope: C4/06-gradient-descent
+        meaning: 'the gradient mapping G_t(x) = (x - P_C(x - t grad f(x)))/t of the projected gradient method'
   - latex: 'J_{.}(.)'
     meaning: the Jordan block of size k with eigenvalue λ
     concept: jordan-block
@@ -4091,6 +4094,8 @@ symbols:
     local:
       - scope: C3/12-conjugate-gradients
         meaning: 'the condition number $\lambda_n/\lambda_1$'
+      - scope: C4
+        meaning: 'the condition number L/mu of an L-smooth, mu-strongly convex function'
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -5575,6 +5580,19 @@ symbols:
     meaning: the face space of a simplicial complex K
     concept: finite-topological-space
     volume: G5
+  # N7 Functional Analysis, Chapter 2
+  - latex: 'H_0^1'
+    meaning: the space of the absolutely continuous functions f on [0, 1] with f' in L^2 and f(0) = f(1) = 0, with the inner product of the derivatives
+    concept: hilbert-space
+    volume: N7
+  - latex: 'P_M'
+    meaning: the orthogonal projection of a Hilbert space on a closed subspace M
+    concept: orthogonal-projection
+    volume: N7
+  - latex: '\psi_{j,k}'
+    meaning: the Haar function 2^{j/2} psi(2^j x - k) on [0, 1], with psi = 1 on [0, 1/2) and -1 on [1/2, 1)
+    concept: complete-orthonormal-system
+    volume: N7
   # C5 Data Analysis, Chapter 1
   - latex: 'D_s'
     meaning: the diagonal matrix of the column standard deviations of a data matrix
