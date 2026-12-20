@@ -69,7 +69,7 @@ def fundamental(c):
     c.path([(0.5, top), (0.5, math.sqrt(3) / 2)], color="muted", width=0.6, dash="dashed")
     c.path(arc, color="muted", width=0.6)
     c.axes(-0.75, 0.75, 0, 5.2, xlabel=r"\operatorname{Re}\tau", ylabel=r"\operatorname{Im}\tau",
-           xticks=(-0.5, 0, 0.5), yticks=(1, 2, 3, 4, 5), xticklabels=("-1/2", "0", "1/2"), over=0.1)
+           xticks=(-0.5, 0, 0.5), yticks=(1, 2, 3, 4, 5), xticklabels=("-1/2", "0", "1/2"), origin=(-0.75, 0), over=0.1)
     for a, z in ROOTS:
         col, hollow = STYLE[a]
         c.point((z.real, z.imag), color=col, hollow=hollow, r=1.5)
