@@ -83,7 +83,7 @@ $$ F(q_t, \theta) = \sum_z q_t(z) \log f(x, z; \theta) - \sum_z q_t(z) \log q_t(
 and the first sum is $Q(\theta \mid \theta_t)$ by @eq:gmm-q. In part 3, the first inequality is @prop:gmm-elbo, the second holds because $\theta_{t+1}$ maximizes $Q(\cdot \mid \theta_t)$ and so $F(q_t, \cdot)$ by part 2, and the equality is part 1.
 :::
 
-This is [[coordinate-descent|coordinate ascent]] on $F$, with the two blocks $q$ and $\theta$, and it is the view of Neal and Hinton [@neal1998]. Part 3 is a second proof of @thm:gmm-em-ascent. It also justifies variants that update $q$ for some points only, or raise $F$ without maximizing it.
+This is [[coordinate-descent|coordinate ascent]] on $F$ (@fig:gmm-elbo), with the two blocks $q$ and $\theta$, and it is the view of Neal and Hinton [@neal1998]. Part 3 is a second proof of @thm:gmm-em-ascent. It also justifies variants that update $q$ for some points only, or raise $F$ without maximizing it.
 
 ::: figure fig:gmm-elbo {fig=c5-gmm-elbo width=0.85}
 EM on the 299 waits with $k = 2$, started at the weights $\frac12$, the means 84 and 50, and both variances 192.30. The solid curve is $\ell$ as a function of the second mean $\mu_2$ with the other parameters fixed. The dashed curve is $F(q_0, \theta)$ along the same line, with $q_0$ the responsibilities at the start. It lies below $\ell$ and touches it at $\mu_2 = 50$, where $\ell = -1268.08$. Its top is at $\mu_2 = 58.81$, where $\ell = -1232.45$.

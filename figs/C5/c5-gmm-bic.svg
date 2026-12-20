@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.27pt" height="137.25pt" viewBox="0 0 375.27 137.25">
 <!-- figure c5-gmm-bic from figs/C5/c5-gmm-bic.py, function bicfig; fig:gmm-bic -->
-<metadata id="m3-figure">{"name": "c5-gmm-bic", "source": "figs/C5/c5-gmm-bic.py", "function": "bicfig", "labels": ["fig:gmm-bic"], "sha256": "f8872d56d2f6d137e4f546d3cf4e37329d67d2d7814f1c36c14f4e3a050547f0", "alt": "Two small plots of BIC against the number of components k from 1 to 5. Left, Old Faithful: BIC falls steeply from 2410 at k = 1 to 2152 at k = 2, then slowly to its least value 2112 at k = 4, ringed, and rises to 2125 at k = 5. Right, penguins: BIC falls from 3114 at k = 1 to 2583 at k = 2 and to its least value 2550 at k = 3, ringed, then rises to 2588 and 2594."}</metadata>
+<metadata id="m3-figure">{"name": "c5-gmm-bic", "source": "figs/C5/c5-gmm-bic.py", "function": "bicfig", "labels": ["fig:gmm-bic"], "sha256": "e2343043e99300995ecc6b61387e36ffd2ef6df8fd8e7dfed1cbe3c857287a41", "alt": "Two small plots of BIC against the number of components k from 1 to 5. Left, Old Faithful: BIC falls steeply from 2410 at k = 1 to 2152 at k = 2, then slowly to its least value 2112 at k = 4, ringed, and rises to 2125 at k = 5. Right, penguins: BIC falls from 3114 at k = 1 to 2583 at k = 2 and to its least value 2550 at k = 3, ringed, then rises to 2588 and 2594."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

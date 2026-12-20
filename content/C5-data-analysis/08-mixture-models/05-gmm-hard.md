@@ -43,7 +43,7 @@ We fit $k = 3$ full Gaussian components to the four [[standardized-data|standard
 | 2 | 0.1946 | 2 | 65 | 0 |
 | 3 | 0.3596 | 0 | 0 | 123 |
 
-The mixture misplaces 5 birds, and its adjusted Rand index with the species is 0.960 (@def:kmc-ari). k-means on the same data misplaces 29 birds, with the index 0.793. Within a species the bill length and the flipper length grow together, so the clusters are tilted ellipsoids, and k-means cuts them with flat walls.
+The mixture misplaces 5 birds (@fig:gmm-penguins), and its adjusted Rand index with the species is 0.960 (@def:kmc-ari). k-means on the same data misplaces 29 birds, with the index 0.793. Within a species the bill length and the flipper length grow together, so the clusters are tilted ellipsoids, and k-means cuts them with flat walls.
 
 ::: figure fig:gmm-penguins {fig=c5-gmm-penguins width=0.95}
 The 342 penguins by bill length and bill depth in mm, with the clusters of the Gaussian mixture with $k = 3$ fitted to the four standardized measurements. Each bird has the mark of the species that its cluster matches, as in Chapter 7. A ring marks the 5 birds whose cluster does not match their species, and a square marks the 8 birds whose largest responsibility is below 0.9.

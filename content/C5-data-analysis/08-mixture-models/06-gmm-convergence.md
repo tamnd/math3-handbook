@@ -65,13 +65,13 @@ for k := 1; k <= kmax; k++ {
 | penguins, $\ell_k$ | $-1516.15$ | $-1206.79$ | $-1146.43$ | $-1121.63$ | $-1081.30$ |
 | penguins, BIC | 3113.99 | 2582.79 | 2549.60 | 2587.50 | 2594.38 |
 
+In @fig:gmm-bic, BIC picks $k = 3$ for the penguins, the number of species. At $k = 5$ the floor is active: one component has the weight 0.0058, two birds, and a flat covariance.
+
 ::: figure fig:gmm-bic {fig=c5-gmm-bic width=0.95}
 BIC against the number $k$ of components, each fit the best of 20 runs. Left: the 221 measured eruptions of Old Faithful, with the least value 2111.68 at $k = 4$. Right: the 342 standardized penguins, with the least value 2549.60 at $k = 3$.
 :::
 
-In @fig:gmm-bic, BIC picks $k = 3$ for the penguins, the number of species. At $k = 5$ the floor is active: one component has the weight 0.0058, two birds, and a flat covariance.
-
-For Old Faithful BIC picks $k = 4$, and $k = 3$ is close. With $k = 3$ the short eruptions keep their component near $(84.49, 1.89)$, and the long eruptions split by the wait before them, with means near $(55.18, 4.56)$ and $(79.19, 3.84)$. With $k = 4$ a fourth component of weight 0.13 sits among the eruptions of middle duration, near $(79.5, 2.98)$. These components describe the density well, and none of them needs to be a physical kind of eruption.
+For Old Faithful BIC picks $k = 4$, and $k = 3$ is close. With $k = 3$ the short eruptions keep their component near $(84.49, 1.89)$, and the long eruptions split by the wait before them, with means near $(55.18, 4.56)$ and $(79.19, 3.84)$. With $k = 4$ a fourth component of weight 0.13 sits among the eruptions of middle duration, near $(79.5, 2.98)$. These components describe the density well, and none of them needs to be a physical type of eruption.
 
 ::: check chk:gmm-convergence
 1. Why does the largest likelihood never fall when $k$ grows?

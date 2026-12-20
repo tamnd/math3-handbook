@@ -1114,6 +1114,8 @@ symbols:
     local:
       - scope: C3/03-lu-cholesky
         meaning: the bound of Wilkinson for the growth factor of complete pivoting, as f(n)
+      - scope: C5/08-mixture-models
+        meaning: the density of a mixture, or the normal density
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -3974,6 +3976,8 @@ symbols:
         scope: N6/11-change-of-variables-rn
       - meaning: the sum of squared increments along a partition
         scope: P3/13-brownian-motion
+      - scope: C5/08-mixture-models
+        meaning: the expected complete-data log-likelihood Q(theta | theta') of the E step of EM
   - latex: 't_{.}'
     meaning: the upper alpha point t_{k,alpha} of the t distribution with k degrees of freedom
     concept: t-distribution
@@ -3988,6 +3992,8 @@ symbols:
     local:
       - scope: G5
         meaning: the free group F(S) on a set S
+      - scope: C5/08-mixture-models
+        meaning: the evidence lower bound F(q, theta) of a law q of the latent variables and parameters theta
   - latex: 'F_{.}'
     meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
     concept: f-distribution
@@ -5360,6 +5366,8 @@ symbols:
     local:
       - scope: G5/06-singular-homology
         meaning: the augmentation C_0(X) -> Z that sends each point to 1
+      - scope: C5/08-mixture-models
+        meaning: the variance floor of the EM algorithm
   - latex: 'G^{\mathrm{ab}}'
     meaning: the abelianization of a group G, its quotient by the commutator subgroup
     concept: abelianization
@@ -6372,6 +6380,8 @@ symbols:
     local:
       - meaning: the centring matrix I - (1/n) 1 1^T of a data matrix with n rows
         scope: C5
+      - scope: C5/08-mixture-models
+        meaning: the derivative of the EM map at its limit
   # G5 Algebraic Topology, Chapter 2
   - latex: '. \simeq_p .'
     meaning: the paths f and g are path homotopic
@@ -6834,15 +6844,11 @@ symbols:
     meaning: the weight pi_j of the j-th component of a finite mixture, positive with sum 1
     concept: mixture-model
     volume: C5
-  - latex: 'Q(. \mid .)'
-    meaning: the expected complete-data log-likelihood Q(theta | theta_t) of the E step of EM
-    concept: em-algorithm
-    volume: C5
-  - latex: 'F(., .)'
-    meaning: the evidence lower bound F(q, theta) of a law q of the latent variables and parameters theta
-    concept: evidence-lower-bound
-    volume: C5
   - latex: '\ell_c(.)'
     meaning: the complete-data log-likelihood of the data and the latent variables
     concept: complete-data-likelihood
+    volume: C5
+  - latex: '\tau^2'
+    meaning: the conditional variance of y given x in a normal pair
+    concept: bivariate-normal-distribution
     volume: C5
