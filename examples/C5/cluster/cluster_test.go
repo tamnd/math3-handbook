@@ -88,7 +88,7 @@ func TestRng(t *testing.T) {
 	}
 }
 
-// The objective never increases under Lloyd's algorithm (Theorem 7.1), here from 50 random starts on the penguins
+// The objective never increases under Lloyd's algorithm (Section 7.3), here from 50 random starts on the penguins
 // and on simulated blobs.
 func TestLloydNeverIncreases(t *testing.T) {
 	Z, _ := penguins(t)
@@ -108,7 +108,7 @@ func TestLloydNeverIncreases(t *testing.T) {
 	}
 }
 
-// Single linkage cut at k clusters is the minimum spanning tree with its k-1 longest edges removed (Theorem 7.4).
+// Single linkage cut at k clusters is the minimum spanning tree with its k-1 longest edges removed (Section 7.5).
 func TestSingleIsMSTCut(t *testing.T) {
 	for seed := uint64(1); seed <= 5; seed++ {
 		X, _ := Blobs(NewRng(seed), [][2]float64{{0, 0}, {4, 1}, {1, 4}}, []int{20, 25, 15}, 1.2)
@@ -193,6 +193,28 @@ func TestPenguins(t *testing.T) {
 	if k := ChooseGap(gap, se); k != 5 {
 		t.Errorf("the gap statistic chooses %d, want 5", k)
 	}
+}
+
+// The numbers of the computing exercises on the penguins: k = 2 on the standardized data, and k = 3 on the raw data.
+func TestPenguinExercises(t *testing.T) {
+	Z, y := penguins(t)
+	lab, _, W := KMeans(NewRng(1), Z, 2, 20, true)
+	near(t, "W(2)", W, 564.0535, 5e-5)
+	if got := Misplaced(lab, y); got != 68 {
+		t.Errorf("k = 2: %d birds misplaced, want 68", got)
+	}
+	near(t, "ARI with k = 2", ARI(lab, y), 0.6551, 5e-5)
+	ps, err := dataset.Penguins(dir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	X := dataset.PenguinMatrix(ps).X
+	lab, _, W = KMeans(NewRng(1), X, 3, 20, true)
+	near(t, "raw W(3)", W, 29178323.56, 5e-3)
+	if got := Misplaced(lab, y); got != 144 {
+		t.Errorf("raw data: %d birds misplaced, want 144", got)
+	}
+	near(t, "raw ARI", ARI(lab, y), 0.3191, 5e-5)
 }
 
 // The numbers of Section 7.5 on the iris data in cm.

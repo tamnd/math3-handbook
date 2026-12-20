@@ -88,7 +88,7 @@ The theorem follows from the lemmas by induction on the number of optimal cluste
 
 ## A test with a known optimum
 
-To compare seedings we need data whose optimum we know. The simulated data of @fig:kmc-plusplus have nine groups of 10, 15, ..., 50 points, 270 in all, uniform in discs of radius 1 around the points $(20 i, 20 j)$ for $i, j = 0, 1, 2$. The groups have $W^* = 130.36$, and two points of different groups are at least $D = 18.13$ apart.
+To compare seedings we need data whose optimum we know. The simulated data of @fig:kmc-plusplus have nine groups of 10 to 50 points in steps of 5, 270 in all, uniform in discs of radius 1 around the points $(20 i, 20 j)$ for $i, j = 0, 1, 2$. The groups have $W^* = 130.36$, and two points of different groups are at least $D = 18.13$ apart.
 
 The groups are the optimal partition for $k = 9$. Take a partition into at most nine clusters. If each cluster lies inside one group, then each group needs its own cluster, and the partition is the groups. Otherwise some cluster $C$ holds points of at least two groups. Let $q$ be the largest number of its points from one group. At least $|C|(|C| - q)$ ordered pairs of $C$ come from different groups, each with a squared distance of at least $D^2$. By @eq:kmc-pairs,
 $$ W(C) \ge \frac{1}{2 |C|} \, |C| (|C| - q) \, D^2 \ge \frac{D^2}{2} = 164.41 > W^* . $$
