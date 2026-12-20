@@ -39,7 +39,7 @@ For the second part, the mean of $Y$ is $A \bar{x} + c$, so $Y_c = Y - \mathbf{1
 $$ R_Y = (A D_s)^{-1} A S_X A (A D_s)^{-1} = D_s^{-1} A^{-1} A S_X A A^{-1} D_s^{-1} = R_X . $$
 :::
 
-The proposition needs $A$ positive. A negative $a_j$ changes the sign of row and column $j$ of $R$, and a matrix $A$ that is not diagonal mixes the variables. Exercise @exr:dmx-rescaled-copy looks at the sign.
+The proposition needs $A$ positive. A negative $a_j$ changes the sign of row and column $j$ of $R$, and a matrix $A$ that is not diagonal mixes the variables. @exr:dmx-rescaled-copy looks at the sign.
 
 ## Scaling changes the principal components
 

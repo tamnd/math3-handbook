@@ -114,7 +114,7 @@ Suppose that points $c, a_1, a_2, a_3$ in $\mathbb{R}^k$ have these distances. T
 :::
 
 ::: hint exr:dmx-schoenberg
-For one direction use Exercise @exr:dmx-gram-distance. For the other, factor $-\frac12 J D J = Y Y^{\mathsf T}$ with $Y \in \mathbb{R}^{n \times k}$, and show that the rows of $Y$ have the squared distances $d_{ij}$, using $d_{ii} = 0$.
+For one direction use @exr:dmx-gram-distance. For the other, factor $-\frac12 J D J = Y Y^{\mathsf T}$ with $Y \in \mathbb{R}^{n \times k}$, and show that the rows of $Y$ have the squared distances $d_{ij}$, using $d_{ii} = 0$.
 :::
 
 ::: hint exr:dmx-rubin

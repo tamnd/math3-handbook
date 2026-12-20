@@ -63,7 +63,7 @@ $$ d_M(x_i, x_j) = \lVert w_i - w_j \rVert_2 \quad \text{for all } i, j . $$
 For each orthogonal $Q$, the rows $Q w_i$ have the same two properties.
 :::
 
-The map from $X$ to $W$ is called **whitening**, because the result has the covariance of white noise. The proof is a case of @thm:dmx-mahalanobis-invariance with $A = L^{-1}$, and Exercise @exr:dmx-whitening asks for it. For Old Faithful,
+The map from $X$ to $W$ is called **whitening**, because the result has the covariance of white noise. The proof is a case of @thm:dmx-mahalanobis-invariance with $A = L^{-1}$, and @exr:dmx-whitening asks for it. For Old Faithful,
 $$ L = \begin{bmatrix} 14.543 & 0 \\ -0.838 & 0.887 \end{bmatrix} . $$
 The first whitened coordinate is the z-score of the wait. The second is what remains of the duration after the part that the wait predicts is removed, scaled to variance 1. @fig:dmx-whitening shows the data before and after.
 
@@ -119,7 +119,7 @@ $$ D = g \mathbf{1}^{\mathsf T} + \mathbf{1} g^{\mathsf T} - 2 G . $$ {#eq:dmx-g
 Expand the square: $d_{ij} = (x_i - x_j)^{\mathsf T}(x_i - x_j) = x_i^{\mathsf T} x_i + x_j^{\mathsf T} x_j - 2 x_i^{\mathsf T} x_j = g_i + g_j - 2 g_{ij}$. The matrix $g \mathbf{1}^{\mathsf T}$ has entry $g_i$ in row $i$ and column $j$, and $\mathbf{1} g^{\mathsf T}$ has entry $g_j$.
 :::
 
-The equation can be read the other way. Let $J = I - \frac1n \mathbf{1} \mathbf{1}^{\mathsf T}$, the matrix that centres a vector. Then $-\frac12 J D J = X_c X_c^{\mathsf T}$, the Gram matrix of the centred rows (Exercise @exr:dmx-gram-distance). So the distances fix the inner products of the centred points, and hence the points up to a rotation and a shift.
+The equation can be read the other way. Let $J = I - \frac1n \mathbf{1} \mathbf{1}^{\mathsf T}$, the matrix that centres a vector. Then $-\frac12 J D J = X_c X_c^{\mathsf T}$, the Gram matrix of the centred rows (@exr:dmx-gram-distance). So the distances fix the inner products of the centred points, and hence the points up to a rotation and a shift.
 
 ::: algorithm alg:dmx-gram-distance (Squared distances through the Gram matrix)
 **Input:** a matrix $X \in \mathbb{R}^{n \times p}$.
@@ -157,7 +157,7 @@ The product $X X^{\mathsf T}$ runs fast on modern machines, which is why librari
 
 ## A dissimilarity matrix with no points
 
-Take the star with one centre and three leaves, and let the dissimilarity of two vertices be the number of edges on the path between them. The centre is at distance 1 from each leaf, and two leaves are at distance 2. This is a metric, but no four points in any Euclidean space have these distances. Exercise @exr:dmx-star proves it by the triangle inequality. Another test uses the squares: for the matrix $D$ of squared path lengths, the matrix $-\frac12 J D J$ has the eigenvalues $2$, $2$, $0$ and $-\frac14$. A Gram matrix has no negative eigenvalue, so $D$ is not a matrix of squared distances of points. The theorem of Schoenberg says that this test is exact (Exercise @exr:dmx-schoenberg). Chapter 3 proves it and uses it to draw the 20 cities from their distances.
+Take the star with one centre and three leaves, and let the dissimilarity of two vertices be the number of edges on the path between them. The centre is at distance 1 from each leaf, and two leaves are at distance 2. This is a metric, but no four points in any Euclidean space have these distances. @exr:dmx-star proves it by the triangle inequality. Another test uses the squares: for the matrix $D$ of squared path lengths, the matrix $-\frac12 J D J$ has the eigenvalues $2$, $2$, $0$ and $-\frac14$. A Gram matrix has no negative eigenvalue, so $D$ is not a matrix of squared distances of points. The theorem of Schoenberg says that this test is exact (@exr:dmx-schoenberg). Chapter 3 proves it and uses it to draw the 20 cities from their distances.
 
 ::: check chk:dmx-distances
 1. Find the Euclidean, Manhattan and cosine values for $x = (1, 2, 2)$ and $y = (2, 0, 1)$.

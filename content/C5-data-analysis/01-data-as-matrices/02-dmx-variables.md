@@ -26,7 +26,7 @@ For each level $j$ choose an item $i_j$ with $c_{i_j} = j$. Rows $i_1, \ldots, i
 Delete column $j$ of $E$ and call the rest $E'$. The column $e_j$ equals $\mathbf{1} - E' \mathbf{1}$, so the column space of $[\mathbf{1} \ E']$ contains all columns of $E$. It is contained in the column space of $E$, so the two are equal and the rank is $k$. The matrix has $k$ columns, so they are independent.
 :::
 
-A [[design-matrix|design matrix]] for a linear model with an intercept and a categorical variable uses $k - 1$ indicators. The level whose column we drop is the reference level, and the coefficient of another level is the difference between its mean response and that of the reference. The fitted values do not depend on which level we drop, because the column space is the same. Exercise @exr:dmx-one-hot-rank asks for the rank when there are two categorical variables.
+A [[design-matrix|design matrix]] for a linear model with an intercept and a categorical variable uses $k - 1$ indicators. The level whose column we drop is the reference level, and the coefficient of another level is the difference between its mean response and that of the reference. The fitted values do not depend on which level we drop, because the column space is the same. @exr:dmx-one-hot-rank asks for the rank when there are two categorical variables.
 
 Some methods want the full matrix $E$. A distance between items does not have an intercept, so it uses all $k$ columns. If we drop one column, items at the reference level sit at distance 1 from all others, and items at two other levels sit at distance $\sqrt 2$ from each other. The dropped level then looks nearer to every other level.
 

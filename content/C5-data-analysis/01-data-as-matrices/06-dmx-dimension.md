@@ -14,7 +14,7 @@ $$ V_d = \frac{\pi^{d/2}}{\Gamma(d/2 + 1)} , $$
 with the [[gamma-function|gamma function]] $\Gamma$. The fraction $V_d / 2^d$ of the cube $[-1, 1]^d$ inside the ball decreases to 0 as $d \to \infty$, and $V_d \to 0$ as well.
 :::
 
-Exercise @exr:dmx-ball-volume proves the formula by induction on $d$ and the limits by Stirling's formula. The fractions are 0.785 in the plane, 0.524 in space, 0.164 for $d = 5$, 0.0025 for $d = 10$ and $2.5 \times 10^{-8}$ for $d = 20$. A point drawn uniformly from the cube in $\mathbb{R}^{20}$ almost never lands in the ball. It lies near the boundary and toward a corner, and a corner is at distance $\sqrt{d}$ from the centre while the faces are at distance 1.
+@exr:dmx-ball-volume proves the formula by induction on $d$ and the limits by Stirling's formula. The fractions are 0.785 in the plane, 0.524 in space, 0.164 for $d = 5$, 0.0025 for $d = 10$ and $2.5 \times 10^{-8}$ for $d = 20$. A point drawn uniformly from the cube in $\mathbb{R}^{20}$ almost never lands in the ball. It lies near the boundary and toward a corner, and a corner is at distance $\sqrt{d}$ from the centre while the faces are at distance 1.
 
 ## Distances concentrate
 
@@ -35,7 +35,7 @@ $$ \frac{D_{\max}}{D_{\min}} \le \sqrt{\frac{2\sigma^2 + \delta}{2\sigma^2 - \de
 Given $\varepsilon$, choose $\delta$ so small that the right side is at most $1 + \varepsilon$. Then $P(D_{\max}/D_{\min} > 1 + \varepsilon) \le n \tau^2/(d \delta^2)$, which tends to 0 as $d \to \infty$.
 :::
 
-The proof gives more than the limit. For coordinates uniform on $[0, 1]$, $2\sigma^2 = \frac16$ and $\tau^2 = \frac{7}{180}$, so the squared distances divided by $d$ have relative spread $\sqrt{7/180}/(1/6)/\sqrt{d} \approx 1.18/\sqrt{d}$. The ratio approaches 1 at the rate $1/\sqrt{d}$. The bound also allows $n$ to grow, as long as $n/d \to 0$, and Exercise @exr:dmx-distance-concentration improves this. @fig:dmx-concentration shows a simulation.
+The proof gives more than the limit. For coordinates uniform on $[0, 1]$, $2\sigma^2 = \frac16$ and $\tau^2 = \frac{7}{180}$, so the squared distances divided by $d$ have relative spread $\sqrt{7/180}/(1/6)/\sqrt{d} \approx 1.18/\sqrt{d}$. The ratio approaches 1 at the rate $1/\sqrt{d}$. The bound also allows $n$ to grow, as long as $n/d \to 0$, and @exr:dmx-distance-concentration improves this. @fig:dmx-concentration shows a simulation.
 
 ::: figure fig:dmx-concentration {fig=c5-dmx-concentration width=0.85}
 The ratio of the largest to the smallest distance from a random point to 100 other random points, all with coordinates uniform on $[0, 1]$, against the dimension $d$. The curve is the median over 50 trials and the band runs from the 10th to the 90th percentile. Both axes are logarithmic.
