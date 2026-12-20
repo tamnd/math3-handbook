@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="121.14pt" viewBox="0 0 378.07 121.14">
-<!-- figure n7-hahn-opening from figs/N7/n7-hahn-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "n7-hahn-opening", "source": "figs/N7/n7-hahn-opening.py", "function": "opening", "labels": [], "sha256": "68fc541ae63a0b78745386fe575efff43010643b4f19fe2d99731a342f43e563", "alt": "Three panels, each with the unit ball of a norm in the plane and the point (1, 0) marked. Left, the square on its corner for the norm with index 1; five lines pass through the corner (1, 0) with slopes from -1 to 1, and each leaves the square on one side. Middle, the circle, with the one vertical tangent line x = 1. Right, the square with sides parallel to the axes, with the one line x = 1 that contains its right side."}</metadata>
+<!-- figure n7-hahn-opening from figs/N7/n7-hahn-opening.py, function opening; fig:hahn-opening -->
+<metadata id="m3-figure">{"name": "n7-hahn-opening", "source": "figs/N7/n7-hahn-opening.py", "function": "opening", "labels": ["fig:hahn-opening"], "sha256": "3eabdebb8122611d0207882bdddb4749282e2020b8f98e4b87f5956f395c2101", "alt": "Three panels, each with the unit ball of a norm in the plane and the point (1, 0) marked. Left, the square on its corner for the norm with index 1; five lines pass through the corner (1, 0) with slopes from -1 to 1, and each leaves the square on one side. Middle, the circle, with the one vertical tangent line x = 1. Right, the square with sides parallel to the axes, with the one line x = 1 that contains its right side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -81,13 +81,13 @@
 </g>
 <path fill="#1f2328" d="M 86.92 51.4 C 86.92 50.59 86.25 49.92 85.43 49.92 C 84.61 49.92 83.95 50.59 83.95 51.4 C 83.95 52.22 84.61 52.89 85.43 52.89 C 86.25 52.89 86.92 52.22 86.92 51.4 Z M 86.92 51.4 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="88.521" y="59.548"/>
-<use xlink:href="#glyph-0-1" x="90.987" y="59.548"/>
-<use xlink:href="#glyph-0-2" x="94.207" y="59.548"/>
+<use xlink:href="#glyph-0-0" x="62.047" y="57.819"/>
+<use xlink:href="#glyph-0-1" x="64.512" y="57.819"/>
+<use xlink:href="#glyph-0-2" x="67.732" y="57.819"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="96.88" y="59.548"/>
-<use xlink:href="#glyph-0-4" x="100.1" y="59.548"/>
+<use xlink:href="#glyph-0-3" x="70.405" y="57.819"/>
+<use xlink:href="#glyph-0-4" x="73.625" y="57.819"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="46.459" y="113.13"/>

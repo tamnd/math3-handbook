@@ -59,7 +59,10 @@ def panel(c, name, caption):
         else:
             c.segment((1 - s * 1.3, 1.3), (1 + s * 1.3, -1.3), color=colour, width=0.7)
     c.point((1, 0), r=1.5)
-    c.label((1, 0), "(1, 0)", pos="below right", size="scriptsize", gap=2)
+    if name == "1":
+        c.label((0.78, -0.13), "(1, 0)", pos="left", size="scriptsize", gap=0)
+    else:
+        c.label((1, 0), "(1, 0)", pos="below right", size="scriptsize", gap=2)
     c.caption = caption
 
 
