@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:drc-homotopy
 1. $\mathbb{R}^n$ and each open ball are star-shaped. By @thm:drc-poincare-lemma, $H^0 \cong \mathbb{R}$ and $H^k = 0$ for $k \ge 1$.
-2. Let $i \colon S^2 \to \mathbb{R}^3 \setminus \{0\}$ be the inclusion and $r(x) = x / |x|$. Then $r \circ i = \mathrm{id}$, and $H(x, t) = (1 - t)x + t \, x/|x|$ is a homotopy from $\mathrm{id}$ to $i \circ r$ that misses $0$. By @thm:drc-homotopy-invariance, $i^*$ is an isomorphism. The form $(x \, dy \wedge dz + y \, dz \wedge dx + z \, dx \wedge dy) / |x|^3$ is closed and restricts to the area form.
+2. Let $i \colon S^2 \to \mathbb{R}^3 \setminus \{0\}$ be the inclusion and $r(x) = x / |x|$. Then $r \circ i = \mathrm{id}$, and $H(x, t) = (1 - h(t))x + h(t) \, x/|x|$, with the step $h$ of @eq:pou-step, is a homotopy from $\mathrm{id}$ to $i \circ r$ that misses $0$. By @thm:drc-homotopy-invariance, $i^*$ is an isomorphism. The form $(x \, dy \wedge dz + y \, dz \wedge dx + z \, dx \wedge dy) / |x|^3$ is closed and restricts to the area form.
 3. $i_{\partial_t}(t \, dt \wedge dx) = t \, dx$, so $K\omega = \int_0^1 t \, dt \; dx = \frac{1}{2} dx$. As a test of @eq:drc-homotopy-formula: $d\omega = 0$, $dK\omega = 0$, and $i_1^*\omega = i_0^*\omega = 0$, since $dt$ pulls back to $0$.
 :::
 
@@ -49,7 +49,7 @@ title: Solutions
 ::: answer chk:drc-link-g3
 1. $\chi = 1 - 1 + 0 = 0$, so $16 - 48 + F = 0$ and $F = 32$. As a test, each triangle has $3$ edges and each edge is on $2$ triangles, so $3F = 2E = 96$.
 2. $\chi(\Sigma_3) = -4$, so $\deg N = \frac{1}{2}\chi = -2$ by @eq:drc-gauss-map-degree.
-3. $\int_{T^2} K \, dA = 2\pi\chi(T^2) = 0$. By part 1 of @thm:drc-top-cohomology the class is $0$, so $K \, dA$ is exact. The positive curvature of the outer part and the negative curvature of the inner part cancel.
+3. $\int_{T^2} K \, dA = 2\pi\chi(T^2) = 0$. By @prop:drc-torus, which proves the injectivity in part 1 of @thm:drc-top-cohomology for $T^2$, the class is $0$, so $K \, dA$ is exact. The positive curvature of the outer part and the negative curvature of the inner part cancel.
 :::
 
 ::: solution exr:drc-two-circles
@@ -65,7 +65,7 @@ The lift of $F$ is $\theta \mapsto 3\theta$, so $F^*d\theta = 3 \, d\theta$ and 
 :::
 
 ::: solution exr:drc-punctured-plane
-1. $P^*\omega$ is closed, since $d$ commutes with pullback (@thm:dfm-pullback-d). The half-plane $(0, \infty) \times \mathbb{R}$ is convex, so $P^*\omega = dg$ by @thm:drc-poincare-lemma.
+1. $P^*\omega$ is closed, since $d$ commutes with pullback (@thm:dfm-pullback-d). The half-plane $(0, \infty) \times \mathbb{R}$ is convex, so star-shaped about $(1, 0)$, and $P^*\omega = dg$ by @thm:drc-poincare-lemma, with the primitive @eq:drc-ray-primitive centred at $(1, 0)$.
 2. Let $\tau(r, t) = (r, t + 2\pi)$. Since $P \circ \tau = P$, $d(g \circ \tau) = \tau^*P^*\omega = P^*\omega = dg$. So $g \circ \tau - g$ is constant on the connected half-plane. At $r = 1$ it is $\int_0^{2\pi} \frac{\partial g}{\partial t}(1, t) \, dt = \int_{S^1} \omega = 0$. So $f(P(r, t)) = g(r, t)$ defines a function $f$. It is smooth, since $P$ is a local diffeomorphism, and $P^*(df) = dg = P^*\omega$ gives $df = \omega$.
 3. The map $[\omega] \mapsto \int_{S^1} \omega$ is well defined, since exact forms have integral $0$ over closed curves (@prop:stk-exact-zero). It is linear, and onto since $d\theta$ has the integral $2\pi$. Parts 1 and 2 show that its kernel is $0$.
 :::
@@ -99,7 +99,7 @@ All four sets $U$, $V$ and the two parts of $U \cap V$ are connected cylinders. 
 ::: solution exr:drc-genus-two
 1. Let $W = T^2 \setminus \{p\}$ and $D$ a disc about $p$. Then $W \cap D = D \setminus \{p\}$, with the groups $\mathbb{R}, \mathbb{R}, 0$. The sequence starts $0 \to \mathbb{R} \to H^0(W) \oplus \mathbb{R} \to \mathbb{R}$, and $W$ is connected, so the last map is onto and the next $\delta$ is $0$. The rest is $0 \to H^1(T^2) \to H^1(W) \to H^1(D \setminus \{p\}) \xrightarrow{\delta} H^2(T^2) \to H^2(W) \to 0$. Let $\sigma = d\theta / 2\pi$ on the punctured disc. By @eq:drc-connecting, $\delta[\sigma]$ is the class of $d\rho_W \wedge \sigma$. In polar coordinates $\rho_W$ rises from $0$ near $p$ to $1$, so the integral is $1$. So $\delta \ne 0$, $\delta$ is onto $\mathbb{R}$, and $H^2(W) = 0$. Then $H^1(W) \to H^1(D \setminus \{p\})$ is $0$, so $H^1(W) \cong H^1(T^2) \cong \mathbb{R}^2$.
 2. Let $\bar{D}$ be a closed disc of radius $1$ about $p$, inside a disc $D_2$ of radius $2$. Choose a smooth increasing map $\phi$ of $(0, 2)$ onto $(1, 2)$ with $\phi(r) = r$ near $2$. The map $re^{i\theta} \mapsto \phi(r)e^{i\theta}$ on $D_2 \setminus \{p\}$, and the identity outside $D_2$, is a diffeomorphism of $T^2 \setminus \{p\}$ onto $T^2 \setminus \bar{D}$.
-3. $U$ and $V$ have the groups $\mathbb{R}, \mathbb{R}^2, 0$, and $U \cap V$ has $\mathbb{R}, \mathbb{R}, 0$. All are connected, so again the first $\delta$ is $0$. The sequence continues $0 \to H^1(\Sigma_2) \to \mathbb{R}^4 \to \mathbb{R} \xrightarrow{\delta} H^2(\Sigma_2) \to 0$. Since $H^2(\Sigma_2) \cong \mathbb{R}$, $\delta$ is onto and so one to one. Thus $\mathbb{R}^4 \to \mathbb{R}$ is $0$, and $H^1(\Sigma_2) \cong \mathbb{R}^4$. So $b_1(\Sigma_2) = 4$ and $b_2(\Sigma_2) = 1$.
+3. $U$ and $V$ have the groups $\mathbb{R}, \mathbb{R}^2, 0$, and $U \cap V$ has $\mathbb{R}, \mathbb{R}, 0$. All are connected, so again the first $\delta$ is $0$. The sequence continues $0 \to H^1(\Sigma_2) \to \mathbb{R}^4 \to \mathbb{R} \xrightarrow{\delta} H^2(\Sigma_2) \to 0$. So $\delta$ is onto, and $H^2(\Sigma_2) \ne 0$ gives $\delta \ne 0$. A nonzero linear map on $\mathbb{R}$ is one to one, so $H^2(\Sigma_2) \cong \mathbb{R}$. Thus $\mathbb{R}^4 \to \mathbb{R}$ is $0$, and $H^1(\Sigma_2) \cong \mathbb{R}^4$. So $b_1(\Sigma_2) = 4$ and $b_2(\Sigma_2) = 1$.
 :::
 
 ::: solution exr:drc-fixed-points
@@ -127,7 +127,7 @@ All four sets $U$, $V$ and the two parts of $U \cap V$ are connected cylinders. 
 :::
 
 ::: solution exr:drc-compute-degree
-1. For $z^2\bar{z} = |z|^2 z$, `Degree` finds one preimage with a positive sign: $3^{1/3} \approx 1.4422$ for $w = 3$, and $\approx 0.5848 + 1.1696i$ for $w = 1 + 2i$. The map stretches each ray, so the degree is $1$. For $(z^3 - 1)/(z^2 + 4)$ it finds three preimages with positive signs, for example $3.8686$ and $-0.4343 \pm 1.7809i$ for $w = 3$. The map is holomorphic, so $\det dF = |F'|^2 > 0$, and the degree is $3$.
+1. For $z^2\bar{z} = |z|^2 z$, `Degree` finds one preimage with a positive sign: $3^{1/3} \approx 1.4422$ for $w = 3$, and $\approx 0.5848 + 1.1696i$ for $w = 1 + 2i$. The map stretches each ray, so the degree is $1$. For $(z^3 - 1)/(z^2 + 4)$ it finds three preimages with positive signs, for example $3.8686$ and $-0.4343 \pm 1.7809i$ for $w = 3$. For $w = 1 + 2i$ they are $2.1975 + 1.6563i$, $-1.0099 + 1.9157i$ and $-0.1876 - 1.5719i$. The map is holomorphic, so $\det dF = |F'|^2 > 0$, and the degree is $3$.
 2. $F(z) = z(1 + 0.1/|z|^2)$ maps each ray into itself, with $r \mapsto r + 0.1/r$. For $w = 3$ the preimages are $0.0337$ with the sign $-1$ and $2.9663$ with the sign $+1$. For $w = 1 + 2i$ they are $0.0204 + 0.0408i$ and $0.9796 + 1.9592i$, again $-1$ and $+1$. For $w = 0.5i$ there is no preimage, since $r + 0.1/r \ge 2\sqrt{0.1} \approx 0.632$. Each count is $0$. The preimages of $\infty$ are $0$ and $\infty$. Near $0$, $F$ is close to $0.1/\bar{z}$, which reverses the orientation, and near $\infty$ it is close to $z$. So $\deg F = 0$.
 :::
 

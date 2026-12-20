@@ -15,7 +15,7 @@ Let $F(z) = z^3$ on the unit circle. Find $\deg F$ in two ways: by @eq:drc-degre
 :::
 
 ::: exercise exr:drc-punctured-plane {level=2}
-Prove $H^1(\mathbb{R}^2 \setminus \{0\}) \cong \mathbb{R}$ without @thm:drc-homotopy-invariance.
+Prove $H^1(\mathbb{R}^2 \setminus \{0\}) \cong \mathbb{R}$ without @ex:drc-punctured, using the primitive @eq:drc-ray-primitive on a half-plane.
 
 1. Let $\omega$ be a closed $1$-form on $\mathbb{R}^2 \setminus \{0\}$ with $\int_{S^1} \omega = 0$. Let $P(r, t) = (r\cos t, r\sin t)$ on $(0, \infty) \times \mathbb{R}$. Show that $P^*\omega = dg$ for a function $g$, with @thm:drc-poincare-lemma.
 2. Show that $g(r, t + 2\pi) = g(r, t)$, so that $g$ is the pullback of a function $f$ with $df = \omega$.
@@ -61,7 +61,7 @@ Let $\Sigma_2$ be the surface of genus $2$, the union of two open sets $U$ and $
 
 1. Show that the torus without a point has the Betti numbers $1, 2, 0$. Use Mayer-Vietoris for the torus as the union of the torus without a point and a small disc.
 2. Show that the torus without a closed disc has the same groups as the torus without a point.
-3. Use Mayer-Vietoris for $\Sigma_2 = U \cup V$ to prove $b_1(\Sigma_2) = 4$ and $b_2(\Sigma_2) = 1$. You may use $H^2(\Sigma_2) \cong \mathbb{R}$ from @thm:drc-top-cohomology.
+3. Use Mayer-Vietoris for $\Sigma_2 = U \cup V$ to prove $b_1(\Sigma_2) = 4$ and $b_2(\Sigma_2) = 1$. You may use $H^2(\Sigma_2) \ne 0$ (part 2 of @thm:drc-top-cohomology).
 :::
 
 ::: exercise exr:drc-fixed-points {level=3}
@@ -91,7 +91,7 @@ Bott and Tu prove finiteness, duality and the Künneth formula by one induction 
 ::: exercise exr:drc-compute-betti {level=2 compute=true}
 The package `examples/G4/cohomology` computes Betti numbers by @alg:drc-betti.
 
-1. Build the torus and the Klein bottle with the grid of the tests, with $3 \times 4$ squares, and compute their Betti numbers over both fields.
+1. Build the torus and the Klein bottle with the test helper `grid` on $3 \times 4$ squares (the tests use $3 \times 3$ and $4 \times 4$), and compute their Betti numbers over both fields.
 2. The octahedron has the $6$ vertices $\pm e_1, \pm e_2, \pm e_3$ and $8$ triangles. Compute its Betti numbers, and compare them with those of the tetrahedron.
 3. Compute the Betti numbers of the boundary of the $4$-simplex, a triangulation of $S^3$.
 :::

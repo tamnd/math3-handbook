@@ -51,7 +51,7 @@ Since $(G \circ F)^* = F^* \circ G^*$ on forms, the same holds on classes, and $
 
 ## The circle
 
-Chapter 8 found all the closed forms of the circle. Each $1$-form $\eta$ on $S^1$ is $c \, d\theta + df$, with $c = \frac{1}{2\pi} \int_{S^1} \eta$ (@prop:dfm-angle-form). In the language of this section this is the first nonzero de Rham group of positive degree.
+Chapter 8 found all the closed forms of the circle. Each $1$-form $\eta$ on $S^1$ is $c \, d\theta + df$, with $c = \frac{1}{2\pi} \int_{S^1} \eta$ (@prop:dfm-angle-form). In the language of this section this is the first de Rham group of positive degree that we compute.
 
 ::: proposition prop:drc-circle (The circle)
 The integral gives an isomorphism

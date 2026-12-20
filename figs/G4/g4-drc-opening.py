@@ -42,6 +42,31 @@ def flux(r, m=200):
 assert abs(flux(1.0) - 4 * math.pi) < 1e-3 and abs(flux(2.0) - 4 * math.pi) < 1e-3
 
 TOR = grid(torus, 0, TWO_PI, 0, TWO_PI, 36, 14)
+
+
+def hidden(p, eye, a=2.0, b=0.75):
+    """True when the ray from p toward the eye enters the solid torus, so that p is hidden."""
+    c = a * np.array([p[0], p[1], 0.0]) / math.hypot(p[0], p[1])
+    q = p + 0.02 * (p - c) / b
+    for s in np.linspace(0.02, 6.0, 300):
+        x = q + s * eye
+        if (math.hypot(x[0], x[1]) - a) ** 2 + x[2] ** 2 < b * b:
+            return True
+    return False
+
+
+def loop_on_top(ax, eye, pts, **style):
+    """Draw the visible runs of a loop on the torus, each as one path, after the surface."""
+    run = []
+    for p in pts:
+        if hidden(p, eye):
+            if len(run) > 1:
+                ax.path(run, **style)
+            run = []
+        else:
+            run.append(p)
+    if len(run) > 1:
+        ax.path(run, **style)
 SPH = grid(sphere, 0, TWO_PI, -math.pi / 2, math.pi / 2, 24, 12)
 SPTS = [sphere(u, v) for u, v in [(-2.1, 0.3), (0.0, 0.3), (-1.6, 1.1), (-0.4, 1.1), (-2.0, -0.25), (-0.1, -0.25)]]
 ALT = ("Three panels. On the left, a circle with sixteen evenly spaced ticks and the words integral of d theta "
@@ -62,10 +87,10 @@ def opening(a, b, c):
     a.label((0, 0), r"\textstyle\int_{S^1} d\theta = 2\pi", pos="center", size="footnotesize")
     s = Scene(b)
     s.surface(TOR, color="muted", edge="muted", width=0.05, k=(0.6, 0.9))
-    s.curve([torus(u, v) for u, v in LOOP_A[::20]], color="series1", width=1.1, bias=0.1)
-    s.curve([torus(u, v) for u, v in LOOP_B[::20]], color="series2", width=1.1, bias=0.1)
     s.draw()
-    b.label(torus(-2.2, math.pi / 2), "a", pos="above", color="series1")
+    loop_on_top(b, s.cam.eye, [torus(u, v) for u, v in LOOP_A[::20]], color="series1", width=1.1)
+    loop_on_top(b, s.cam.eye, [torus(u, v) for u, v in LOOP_B[::20]], color="series2", width=1.1)
+    b.label(np.array([2.42 * math.cos(-2.2), 2.42 * math.sin(-2.2), 0.62]), "a", pos="center", color="series1")
     b.label(torus(U_B, -0.6), "b", pos="below right", color="series2")
     s = Scene(c)
     s.surface(SPH, color="muted", edge="muted", width=0.05, k=(0.75, 0.92))

@@ -1,8 +1,9 @@
 """G4, Chapter 10, fig:drc-hairy-ball.
 
-Two panels. (a) The unit sphere with the image of the constant field e_1 of the plane under the inverse
-stereographic projection P(u) = (2u, |u|^2 - 1)/(|u|^2 + 1) from the north pole. The flow lines are the images of
-the lines u_2 = c, circles through the north pole; arrows show the field dP(e_1) at points of them. (b) The unit
+Two panels. (a) The unit sphere, drawn as its outline, with the image of the constant field e_1 of the plane
+under the inverse stereographic projection P(u) = (2u, |u|^2 - 1)/(|u|^2 + 1) from the north pole. The flow lines
+are the images of the lines u_2 = c, circles through the north pole, drawn on the front hemisphere; arrows show the
+field dP(e_1) at points of them. (b) The unit
 circle with the unit field v(x) = (-x_2, x_1) at eight points, and the arc t -> cos(pi t) x + sin(pi t) v(x),
 drawn a little outside the circle, that carries one point x to -x.
 
@@ -15,8 +16,9 @@ import math
 
 import numpy as np
 
-from g4kit import Scene, grid, sphere, stereo_north_inv
+from g4kit import Scene, stereo_north_inv
 from mhb.figlib import FULL, figure
+from mhb.figlib.tikz import tint
 
 NP = np.array([0.0, 0.0, 1.0])
 CS = (-1.6, -0.9, -0.4, 0.0, 0.4, 0.9, 1.6)
@@ -40,7 +42,6 @@ V0 = np.array([-X0[1], X0[0]])
 ARC = [math.cos(math.pi * t) * X0 + math.sin(math.pi * t) * V0 for t in np.linspace(0, 1, 41)]
 assert all(abs(np.linalg.norm(p) - 1) < 1e-12 for p in ARC)
 assert np.allclose(ARC[0], X0) and np.allclose(ARC[-1], -X0)
-SPH = grid(sphere, 0, 2 * math.pi, -math.pi / 2, math.pi / 2, 20, 10)
 ALT = ("Two panels. On the left, a sphere covered by circles that all pass through the north pole, with small "
        "arrows along them; the arrows shrink near the pole. On the right, a circle with eight tangent arrows "
        "pointing counterclockwise, and a half-circle arrow just outside it from one point to the opposite point.")
@@ -49,14 +50,23 @@ ALT = ("Two panels. On the left, a sphere covered by circles that all pass throu
 @figure("g4-drc-hairy-ball", size=(FULL, 2.4), panels=2, view=(-60, 20), share=False, alt=ALT)
 def hairy(a, b):
     s = Scene(a)
-    s.surface(SPH, color="muted", edge="muted", width=0.04, k=(0.75, 0.92))
+    eye, right, up = s.cam.eye, s.cam.right, s.cam.up
+    rim = [math.cos(t) * right + math.sin(t) * up for t in np.linspace(0, 2 * math.pi, 181)]
+    a.path(rim, color="ink", width=0.7, closed=True, fill=tint("muted", 0.9))
     for c in CS:
-        line = [stereo_north_inv((math.tan(w), c)) for w in np.linspace(-1.55, 1.55, 90)]
-        s.curve([1.005 * p for p in line], color="series1", width=0.5, bias=0.08)
+        line = [stereo_north_inv((math.tan(w), c)) for w in np.linspace(-1.55, 1.55, 180)]
+        run = []
+        for p in line + [-eye]:
+            if p @ eye > 0.0:
+                run.append(p)
+                continue
+            if len(run) > 1:
+                a.path(run, color="series1", width=0.5)
+            run = []
     for u in ARROWS:
         p = stereo_north_inv(u)
-        if p @ s.cam.eye > 0.1:
-            s.arrow(1.01 * p, 1.01 * p + 0.22 * dP(u), bias=0.2, color="series2", width=0.7)
+        if p @ eye > 0.1:
+            a.arrow(p, p + 0.22 * dP(u), color="series2", width=0.7)
     s.dot(NP, color="ink")
     s.draw()
     a.label(NP, "N", pos="above", gap=3)
@@ -68,4 +78,4 @@ def hairy(a, b):
         b.arrow(tuple(x), tuple(x + 0.38 * np.array([-x[1], x[0]])), color="series1", width=0.8)
     b.path([tuple(1.22 * p) for p in ARC], color="series2", width=0.9, arrow="->")
     b.point(tuple(X0), label="x", pos="right", color="series2")
-    b.point(tuple(-X0), label="-x", pos="left", color="series2")
+    b.point(tuple(-X0), label="-x", pos="above right", color="series2")

@@ -17,7 +17,7 @@ The **degree of a smooth map** $F \colon M \to N$ as above is the real number $\
 $$ \int_M F^*\omega = \deg F \int_N \omega \quad \text{for each } n\text{-form } \omega \text{ on } N . $$ {#eq:drc-degree}
 :::
 
-The definition uses part 1 of @thm:drc-top-cohomology, including the step that we did not prove. Three properties follow from the definition. First, $\deg(G \circ F) = \deg G \cdot \deg F$. Second, a diffeomorphism has the degree $1$ if it preserves the orientation and $-1$ if it reverses it, by @thm:stk-integral-well-defined. Third, smoothly homotopic maps have the same degree, by @thm:drc-homotopy-invariance.
+The definition uses part 1 of @thm:drc-top-cohomology, including the step that we did not prove. For $M = N = S^n$ this step holds by @thm:drc-spheres, so the antipodal map, the hairy ball theorem and the fundamental theorem of algebra do not depend on it. Three properties follow from the definition. First, $\deg(G \circ F) = \deg G \cdot \deg F$. Second, a diffeomorphism has the degree $1$ if it preserves the orientation and $-1$ if it reverses it, by @thm:stk-integral-well-defined. Third, smoothly homotopic maps have the same degree, by @thm:drc-homotopy-invariance.
 
 ## The signed count
 
@@ -96,7 +96,7 @@ $$ H(x, t) = \cos(\pi t) \, x + \sin(\pi t) \, v(x) $$
 has $|H(x, t)| = 1$, so it is a smooth homotopy in $S^n$ from the identity to the antipodal map. So $\deg a = \deg \mathrm{id} = 1$, and $(-1)^{n+1} = 1$ by @prop:drc-antipodal. So $n$ is odd.
 :::
 
-For $n = 2$ this is the **hairy ball theorem for even spheres** in its first case: each vector field on $S^2$ has a zero. @fig:drc-hairy-ball shows a field with one zero and the homotopy that a field without zeros would give. The proof uses no index theory, unlike the proof of G3 (@sec:drc-link-g3).
+For $n = 2$ this is the **hairy ball theorem for even spheres** in its first case: each vector field on $S^2$ has a zero. @fig:drc-hairy-ball shows a field with one zero and the homotopy that a field without zeros would give. The proof uses no index theory, unlike the proof of G3 (@thm:ggb-hairy-ball).
 
 ::: figure fig:drc-hairy-ball {fig=g4-drc-hairy-ball width=1.0}
 The hairy ball. (a) The image on $S^2$ of a constant field of the plane under the inverse of the stereographic projection from the north pole. Its flow lines are circles through the north pole, and it vanishes only there, with the index $2$. (b) On $S^1$ the unit field $v(x)$ has no zeros, and the arcs $t \mapsto \cos(\pi t) \, x + \sin(\pi t) \, v(x)$ carry each point to its antipode. On $S^2$ such a homotopy would make the antipodal map, of degree $-1$, homotopic to the identity.
@@ -112,7 +112,7 @@ Each complex polynomial $p(z) = z^n + c_{n-1} z^{n-1} + \dots + c_0$ with $n \ge
 For $t \in \mathbb{R}$ let $p_t(z) = z^n + t(c_{n-1} z^{n-1} + \dots + c_0)$, with $p_t(\infty) = \infty$. In the chart $u = 1/z$ near $\infty$ on both sides, $p_t$ is $u \mapsto u^n / (1 + t c_{n-1} u + \dots + t c_0 u^n)$, which is smooth in $(u, t)$ near $u = 0$. So $(z, t) \mapsto p_t(z)$ is a smooth homotopy of maps of $S^2$ from $z^n$ to $p$, and $\deg p = n \ge 1$. If $p$ had no root, it would miss the value $0$, and its degree would be $0$ by @prop:drc-degree-count.
 :::
 
-The second application is the Gauss map. Let $M \subset \mathbb{R}^{n+1}$ be a compact hypersurface with the outward normal $N \colon M \to S^n$ (@thm:stk-compact-hypersurface). The pullback of the volume form of $S^n$ by $N$ is the Gauss-Kronecker curvature $K$ times the volume form of $M$. So @eq:drc-degree gives
+The second application is the Gauss map. Let $M \subset \mathbb{R}^{n+1}$ be a compact connected hypersurface with the outward normal $N \colon M \to S^n$ (@thm:stk-jordan-brouwer). The pullback of the volume form of $S^n$ by $N$ is the Gauss-Kronecker curvature $K$ times the volume form of $M$. So @eq:drc-degree gives
 $$ \int_M K \, dV = \deg N \cdot \operatorname{Vol}(S^n) . $$ {#eq:drc-gauss-map}
 The total curvature is an integer multiple of the volume of the sphere. For a surface in $\mathbb{R}^3$, @sec:drc-link-g3 identifies the integer.
 

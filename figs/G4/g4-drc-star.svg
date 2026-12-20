@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.78pt" height="162.35pt" viewBox="0 0 342.78 162.35">
 <!-- figure g4-drc-star from figs/G4/g4-drc-star.py, function star; fig:drc-star -->
-<metadata id="m3-figure">{"name": "g4-drc-star", "source": "figs/G4/g4-drc-star.py", "function": "star", "labels": ["fig:drc-star"], "sha256": "68c085090ab62d1be2be49ee826a309e8be1219603ba0e521e2c0ed12e73043f", "alt": "Two panels. On the left, a five-pointed rounded star around a centre dot, with straight segments from the centre to eight points inside it. On the right, a ring between two circles, with a segment from the centre to a point of the ring, dashed where it crosses the hole."}</metadata>
+<metadata id="m3-figure">{"name": "g4-drc-star", "source": "figs/G4/g4-drc-star.py", "function": "star", "labels": ["fig:drc-star"], "sha256": "bdb885ef4140c600c7f34e54352147e5ffaa486f85960300ae605948e65fc639", "alt": "Two panels. On the left, a five-pointed rounded star around a centre dot, with straight segments from the centre to eight points inside it. On the right, a ring between two circles, with a segment from the centre to a point of the ring, dashed where it crosses the hole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -46,7 +46,7 @@
 <path fill="#b45309" d="M 98.76 85.25 C 98.76 84.59 98.22 84.06 97.57 84.06 C 96.91 84.06 96.38 84.59 96.38 85.25 C 96.38 85.91 96.91 86.44 97.57 86.44 C 98.22 86.44 98.76 85.91 98.76 85.25 Z M 98.76 85.25 "/>
 <path fill="#1f2328" d="M 74.35 72.12 C 74.35 71.19 73.59 70.43 72.66 70.43 C 71.73 70.43 70.98 71.19 70.98 72.12 C 70.98 73.05 71.73 73.81 72.66 73.81 C 73.59 73.81 74.35 73.05 74.35 72.12 Z M 74.35 72.12 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="64.508" y="81.57"/>
+<use xlink:href="#glyph-0-0" x="69.655" y="84.879"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="68.015" y="154.591"/>

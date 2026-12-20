@@ -17,7 +17,7 @@ The case $n = 1$ is @prop:drc-circle. Let $n \ge 2$, and assume the result for $
 3. Above degree $n$ all groups are $0$. The volume form has a positive integral, so it is not exact (@prop:stk-exact-zero), and its class spans the line $H^n(S^n)$.
 :::
 
-@fig:drc-staircase draws the case $n = 2$. Two consequences follow at once. First, $H^{n-1}(\mathbb{R}^n \setminus \{0\}) \cong \mathbb{R}$ for $n \ge 2$, by @eq:drc-punctured. Second, if $m \ne n$, the spheres $S^m$ and $S^n$ are not homotopy equivalent, since their de Rham groups differ. So $\mathbb{R}^m$ and $\mathbb{R}^n$ are not diffeomorphic. A diffeomorphism $F$ would map $\mathbb{R}^m \setminus \{0\}$ onto $\mathbb{R}^n \setminus \{F(0)\}$, and @eq:drc-punctured would give $H^*(S^{m-1}) \cong H^*(S^{n-1})$.
+@fig:drc-staircase draws the case $n = 2$. Two consequences follow at once. First, $H^{n-1}(\mathbb{R}^n \setminus \{0\}) \cong \mathbb{R}$ for $n \ge 2$, by @eq:drc-punctured. Second, if $m \ne n$, the spheres $S^m$ and $S^n$ are not homotopy equivalent, since their de Rham groups differ. By @eq:drc-punctured, the same holds for $\mathbb{R}^m \setminus \{0\}$ and $\mathbb{R}^n \setminus \{0\}$. The derivative of a diffeomorphism already shows that $\mathbb{R}^m$ and $\mathbb{R}^n$ are not diffeomorphic, but homotopy equivalence is a weaker relation.
 
 ## The torus
 
@@ -36,7 +36,7 @@ $H^0(T^2) \cong \mathbb{R}$. $H^1(T^2) \cong \mathbb{R}^2$, with the basis $[d\t
 
 The ring structure @eq:drc-wedge is visible here: $[d\theta] \wedge [d\varphi]$ spans $H^2(T^2)$, while $[d\theta] \wedge [d\theta] = 0$. @exr:drc-torus-mv computes $H^1(T^2)$ from the same cover.
 
-The same pattern holds for products in general. If $M$ and $N$ have finite good covers (@def:drc-good-cover), then the Künneth formula
+The same pattern holds for products in general. If $M$ and $N$ have finite good covers (@def:drc-good-cover, defined in @sec:drc-de-rham-theorem), then the Künneth formula
 $$ H^k(M \times N) \cong \bigoplus_{i + j = k} H^i(M) \otimes H^j(N) $$ {#eq:drc-kunneth}
 holds, with $[\omega] \otimes [\eta] \mapsto [\pi_M^*\omega \wedge \pi_N^*\eta]$. We do not prove it here [@bott1982, Section 5]. For the torus $T^n = (S^1)^n$ it gives $\dim H^k(T^n) = \binom{n}{k}$, with the basis of the classes $[d\theta^{i_1} \wedge \dots \wedge d\theta^{i_k}]$ for $i_1 < \dots < i_k$.
 
@@ -47,10 +47,24 @@ Let $M$ be a manifold. If $H^k(M)$ has finite dimension, the **Betti number** $b
 $$ \chi(M) = \sum_{k=0}^n (-1)^k b_k(M) . $$ {#eq:drc-euler-characteristic}
 :::
 
-So far: $b_0$ counts components, $\chi(S^n) = 1 + (-1)^n$, and $\chi(T^2) = 1 - 2 + 1 = 0$. The closed surface $\Sigma_g$ of genus $g$ is connected and orientable, with $b_0 = b_2 = 1$ and $b_1 = 2g$. For $g = 1$ this is @prop:drc-torus. For $g \ge 2$, write $\Sigma_g$ as $\Sigma_{g-1}$ and a torus, each without a disc, glued along a circle, and use Mayer-Vietoris (@exr:drc-genus-two). So $\chi(\Sigma_g) = 2 - 2g$, the value of G3 (@def:ggb-euler-characteristic). @sec:drc-link-g3 explains why the two definitions agree. @fig:drc-betti-table lists the Betti numbers that this chapter computes. On a compact manifold all the Betti numbers are finite (@sec:drc-de-rham-theorem).
+So far: $b_0$ counts components, $\chi(S^n) = 1 + (-1)^n$, and $\chi(T^2) = 1 - 2 + 1 = 0$. The closed surface $\Sigma_g$ of genus $g$ is connected and orientable, and @ex:drc-genus computes its Betti numbers.
+
+::: example ex:drc-genus (The surface of genus $g$)
+Let $S$ be a compact connected oriented surface with $H^2(S) \cong \mathbb{R}$, let $D$ be an open disc in $S$, and let $S^\circ$ be $S$ without a smaller closed disc in $D$. Then $S = S^\circ \cup D$, and $A = S^\circ \cap D$ is an annulus, with $H^1(A)$ spanned by $[\sigma]$, $\sigma = d\theta / 2\pi$.
+
+1. All three sets are connected, so in @eq:drc-mayer-vietoris the first $\delta$ is $0$. Since $H^1(D) = H^2(D) = H^2(A) = 0$, the sequence goes on with $0 \to H^1(S) \to H^1(S^\circ) \to H^1(A) \xrightarrow{\delta} H^2(S) \to H^2(S^\circ) \to 0$.
+2. By @eq:drc-connecting, $\delta[\sigma]$ is the class of $d\rho \wedge \sigma$, with $\rho$ a function of the radius that rises from $0$ to $1$ across $A$. Its integral is $\pm 1$, so $\delta \ne 0$ (@prop:stk-exact-zero).
+3. So $\delta$ is an isomorphism onto $H^2(S)$. Thus $H^1(S^\circ) \to H^1(A)$ is $0$, $H^1(S^\circ) \cong H^1(S)$, and $H^2(S^\circ) = 0$.
+
+Now let $g \ge 1$. Glue $U = \Sigma_{g-1}^\circ$ and $V = (T^2)^\circ$ along their annuli, so that $\Sigma_g = U \cup V$ and $U \cap V = A$. Again the first $\delta$ is $0$, and the sequence reads
+$$ 0 \to H^1(\Sigma_g) \to H^1(U) \oplus H^1(V) \to H^1(A) \xrightarrow{\delta} H^2(\Sigma_g) \to H^2(U) \oplus H^2(V) . $$
+Apply step 3 to $\Sigma_{g-1}$, with $H^2 \cong \mathbb{R}$ by induction, and to $T^2$ (@prop:drc-torus). Then the third map and the last group are $0$. So $b_1(\Sigma_g) = b_1(\Sigma_{g-1}) + 2$ and $H^2(\Sigma_g) \cong \mathbb{R}$. Induction from $\Sigma_0 = S^2$ (@thm:drc-spheres) gives $b_1(\Sigma_g) = 2g$, $b_2(\Sigma_g) = 1$ and $\chi(\Sigma_g) = 2 - 2g$.
+:::
+
+This is the value of G3 (@def:ggb-euler-characteristic). @sec:drc-link-g3 explains why the two definitions agree. @fig:drc-betti-table lists the Betti numbers that this chapter computes. On a compact manifold all the Betti numbers are finite (@sec:drc-de-rham-theorem).
 
 ::: figure fig:drc-betti-table {fig=g4-drc-betti-table width=1.0}
-The Betti numbers $b_0, b_1, b_2, b_3$ of six compact manifolds, drawn as bars, with the Euler characteristic under each: $S^1$, $S^2$, the torus $T^2$, the surface $\Sigma_2$ of genus $2$, the projective plane $\mathbb{R}P^2$ and $SO(3) \cong \mathbb{R}P^3$. For the orientable ones the row of bars is symmetric about the middle, as Poincaré duality says. $\mathbb{R}P^2$ is not orientable, and its row is not symmetric.
+The Betti numbers $b_0, b_1, b_2, b_3$ of six compact manifolds, drawn as bars, with the Euler characteristic under each: $S^1$, $S^2$, the torus $T^2$, the surface $\Sigma_2$ of genus $2$, the projective plane $\mathbb{R}P^2$ and $SO(3)$. The group $SO(3)$ is homeomorphic to $\mathbb{R}P^3$. For the orientable ones the row of bars is symmetric about the middle, as Poincaré duality says. $\mathbb{R}P^2$ is not orientable, and its row is not symmetric.
 :::
 
 ::: check chk:drc-spheres-tori

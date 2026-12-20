@@ -70,7 +70,7 @@ Let $n$ be odd. At $[p] = \pi(p)$, give $T_{[p]}\mathbb{R}P^n$ the orientation t
 Let $n$ be even, and suppose that $\mathbb{R}P^n$ has an orientation. Pull it back to $S^n$ by $\pi$, as in the proof of @prop:stk-mobius. Since $S^n$ is connected, the pullback is the outward orientation or its opposite. Since $\pi \circ a = \pi$, the map $a$ preserves the pullback, but $a$ reverses the orientation of $S^n$. This is a contradiction.
 :::
 
-By @thm:smf-so3, $SO(3)$ is diffeomorphic to $\mathbb{R}P^3$, so $SO(3)$ is orientable. Every Lie group is orientable, by a frame of left invariant vector fields (@exr:stk-lie-orientable). Chapter 12 returns to these fields.
+By @prop:smf-so3-ball, $SO(3)$ is homeomorphic to $\mathbb{R}P^3$. It is orientable, since every Lie group is orientable, by a frame of left invariant vector fields (@exr:stk-lie-orientable). Chapter 12 returns to these fields.
 
 The orientations of surfaces in N2 and G3 are special cases. A [[surface-orientation|surface orientation]] of a surface $S$ in $\mathbb{R}^3$ is a continuous unit normal $N$. It orients $T_pS$ by the bases $(v, w)$ with $\det(N, v, w) > 0$, and the positive charts of G3 are the positive charts of this orientation. @prop:stk-mobius, applied to the band of N2 with its edge removed, gives @prop:mobius-not-orientable, since an open subset of an orientable surface is orientable.
 

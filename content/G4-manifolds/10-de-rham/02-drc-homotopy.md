@@ -48,17 +48,17 @@ So $G^*\omega$ and $F^*\omega$ are cohomologous.
 The theorem is the **homotopy invariance** of de Rham cohomology. A smooth map $F \colon M \to N$ is a homotopy equivalence if there is a smooth map $G \colon N \to M$ with $G \circ F$ smoothly homotopic to $\mathrm{id}_M$ and $F \circ G$ smoothly homotopic to $\mathrm{id}_N$. Then $F^* \circ G^* = \mathrm{id}$ and $G^* \circ F^* = \mathrm{id}$, so $F^*$ is an isomorphism in each degree. Homotopy equivalent manifolds have isomorphic de Rham groups, even when their dimensions differ.
 
 ::: example ex:drc-punctured (The punctured space)
-Let $\iota \colon S^{n-1} \to \mathbb{R}^n \setminus \{0\}$ be the inclusion and $r(x) = x/|x|$. Then $r \circ \iota = \mathrm{id}$, and $\iota \circ r$ is smoothly homotopic to the identity by $H(x, t) = (1 - t) \, x/|x| + t \, x$, which is never $0$ since it is a positive multiple of $x$. So
+Let $\iota \colon S^{n-1} \to \mathbb{R}^n \setminus \{0\}$ be the inclusion and $r(x) = x/|x|$. Then $r \circ \iota = \mathrm{id}$, and $\iota \circ r$ is smoothly homotopic to the identity by $H(x, t) = (1 - h(t)) \, x/|x| + h(t) \, x$, with the step $h$ of @eq:pou-step. It is never $0$, since $h(t) \in [0, 1]$ makes it a positive multiple of $x$. So
 $$ H^k(\mathbb{R}^n \setminus \{0\}) \cong H^k(S^{n-1}) \quad \text{for each } k . $$ {#eq:drc-punctured}
 For $n = 2$, $H^1(\mathbb{R}^2 \setminus \{0\}) \cong H^1(S^1) \cong \mathbb{R}$, spanned by the class of the angle form. The annulus $1 < |x| < 2$ of @exr:df-annulus has the same groups, by the same homotopy.
 :::
 
 ## The Poincaré lemma
 
-A set $U \subseteq \mathbb{R}^n$ is star-shaped with respect to $0$ if $tx \in U$ for each $x \in U$ and each $t \in [0, 1]$. A ball, a convex set and a cone are star-shaped. The annulus is not. @fig:drc-star shows the rays along which the homotopy operator integrates.
+A set $U \subseteq \mathbb{R}^n$ is star-shaped with respect to $0$ if $tx \in U$ for each $x \in U$ and each $t \in [0, 1]$. A ball about $0$, a convex set that contains $0$, and a cone with vertex $0$ are star-shaped. The annulus is not. @fig:drc-star shows the rays along which the homotopy operator integrates.
 
 ::: figure fig:drc-star {fig=g4-drc-star width=1.0}
-The Poincaré lemma. (a) A star-shaped open set of $\mathbb{R}^2$ that is not convex, with the segments from the centre $0$ to several points. The primitive $f(x) = \int_0^1 \omega_{tx}(x) \, dt$ of a closed $1$-form integrates along these segments. (b) The annulus is not star-shaped: the segment from $0$ to a point leaves the set, and the angle form on it has no primitive.
+The Poincaré lemma. (a) A star-shaped open set of $\mathbb{R}^2$ that is not convex, with the segments from the centre $0$ to several points. The primitive $f(x) = \int_0^1 \omega_{tx}(x) \, dt$ of a closed $1$-form integrates along these segments. (b) The annulus is not star-shaped: the segment from $0$ to a point does not lie in the set, and the angle form on it has no primitive.
 :::
 
 ::: theorem thm:drc-poincare-lemma (Poincaré lemma)
@@ -71,7 +71,7 @@ Let $h$ be the smooth step of @eq:pou-step, with $h(t) = 0$ for $t \le 0$, $h(t)
 
 The proof gives an explicit primitive, $\omega = d(KH^*\omega)$. For a closed $1$-form $\omega = \sum_i a_i \, dx^i$ we have $H^*\omega = \sum_i a_i(h(t)x) \big( h(t) \, dx^i + h'(t) \, x^i \, dt \big)$, and the substitution $s = h(t)$ gives
 $$ KH^*\omega = \int_0^1 \sum_{i=1}^n a_i(h(t) x) \, x^i \, h'(t) \, dt = \int_0^1 \sum_{i=1}^n a_i(s x) \, x^i \, ds . $$ {#eq:drc-ray-primitive}
-This is the line integral of $\omega$ along the segment from $0$ to $x$, the cone operator of N2 in degree $1$. So @thm:drc-poincare-lemma proves @thm:poincare-lemma-forms of N2, which N2 stated without a proof. Each point of a manifold has a chart onto a ball, so each closed form of positive degree is exact near each point. The de Rham groups measure the failure to glue the local primitives.
+This is the line integral of $\omega$ along the segment from $0$ to $x$. The same substitution in each degree $k$ turns $KH^*\omega$ into the cone operator of N2. So @thm:drc-poincare-lemma proves @thm:poincare-lemma-forms of N2, which N2 stated without a proof. Each point of a manifold has a chart onto a ball, so each closed form of positive degree is exact near each point. The de Rham groups measure the failure to glue the local primitives.
 
 ::: check chk:drc-homotopy
 1. Find $H^k(\mathbb{R}^n)$ for each $k$, and $H^k$ of an open ball.

@@ -32,7 +32,7 @@ Indeed $d(\rho_U\sigma) = d\rho_U \wedge \sigma$, and $d\rho_U$ is $0$ outside $
 The connecting map of the cover $\{U, V\}$ is the linear map $\delta \colon H^k(U \cap V) \to H^{k+1}(M)$ given by $\delta[\sigma] = [\omega]$, with $\omega$ the form @eq:drc-connecting.
 :::
 
-It is a case of the connecting homomorphism of homological algebra. The class $[\omega]$ does not depend on the choices. Any lift of $\sigma$ differs from $(-\rho_V\sigma, \rho_U\sigma)$ by $\alpha(\tau)$ for a form $\tau$ on $M$, and this changes $\omega$ by the exact form $d\tau$. If $\sigma = d\lambda$ is exact, the pair $d(-\rho_V\lambda, \rho_U\lambda)$ is a lift of $\sigma$ whose $d$ is $0$. So then $\omega$ is exact, and $\delta[\sigma] = 0$.
+It is a case of the connecting homomorphism of homological algebra (@thm:exsq-long-exact). The class $[\omega]$ does not depend on the choices. Any lift of $\sigma$ differs from $(-\rho_V\sigma, \rho_U\sigma)$ by $\alpha(\tau)$ for a form $\tau$ on $M$, and this changes $\omega$ by the exact form $d\tau$. If $\sigma = d\lambda$ is exact, the pair $d(-\rho_V\lambda, \rho_U\lambda)$ is a lift of $\sigma$ whose $d$ is $0$. So then $\omega$ is exact, and $\delta[\sigma] = 0$.
 
 ## The long exact sequence
 

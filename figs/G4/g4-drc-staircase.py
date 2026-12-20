@@ -47,7 +47,7 @@ def staircase(ax):
             ax.label((x, y), str(d), pos="center", size="footnotesize")
             if j < 2:
                 ax.arrow((x + 0.45, y), (XS[j + 1] - 0.45, y), color="ink", width=0.6)
-                ax.label(((x + XS[j + 1]) / 2, y), r"\alpha" if j == 0 else r"\beta", pos="above",
+                ax.label(((x + XS[j + 1]) / 2, y), r"\alpha^*" if j == 0 else r"\beta^*", pos="above",
                          size="footnotesize", gap=1.5)
         if k < 2:
             col = "series2" if RANKS[3 * k + 2] else "muted"

@@ -76,4 +76,4 @@ def mv(a, b, c):
     c.path(bump + [(PI / 2, 0), (-PI / 2, 0)], color=None, fill=tint("series2", 0.8), closed=True)
     c.path(bump, color="series2", width=1.1)
     c.path([(PI / 2, 0), (3 * PI / 2, 0)], color="series2", width=1.1)
-    c.label((PI / 2 + 0.2, 0.55), r"\int_A = 1", pos="right", size="footnotesize")
+    c.label((0, max(drho(t) for t in TA[::20])), r"\int_A = 1", pos="above", size="footnotesize", gap=2)

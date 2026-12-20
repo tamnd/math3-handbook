@@ -50,7 +50,9 @@ def star(a, b):
     for q in ENDS:
         a.segment((0, 0), q, color="series2", width=0.7)
         a.point(q, r=1.2, color="series2")
-    a.point((0, 0), label="0", pos="below left")
+    a.point((0, 0))
+    m = 0.3 + math.pi / 8 + 5 * math.pi / 4
+    a.label((0.32 * math.cos(m), 0.32 * math.sin(m)), "0", pos="center")
     b.view(-2.2, 2.2, -2.2, 2.2)
     outer = [(1.6 * math.cos(p), 1.6 * math.sin(p)) for p in PH]
     inner = [(0.8 * math.cos(p), 0.8 * math.sin(p)) for p in PH[::-1]]

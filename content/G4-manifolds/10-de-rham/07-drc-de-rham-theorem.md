@@ -13,7 +13,7 @@ for each chain $c$ in $M$. A chain $z$ is a cycle if $\partial z = 0$ and a boun
 Let $\omega$ be closed and $z$ a cycle. By @eq:drc-chain-stokes, $\int_z (\omega + d\eta) = \int_z \omega + \int_{\partial z} \eta = \int_z \omega$, and $\int_{z + \partial c} \omega = \int_z \omega + \int_c d\omega = \int_z \omega$. So the integral depends only on the class $[\omega]$ and on the class of $z$ in the smooth singular homology $H_k(M; \mathbb{R})$, the cycles modulo the boundaries. The integrals $\int_z \omega$ over cycles are the periods of $\omega$.
 
 ::: figure fig:drc-chains {fig=g4-drc-chains width=1.0}
-Periods on the torus. (a) The torus with the two cycles $a$ and $b$ and a third loop $a + b$ that winds once in each direction. (b) The square $[0, 2\pi]^2$ of the angles, where the loops are segments. For the closed form $\omega = (2 + \cos\theta) \, d\theta - d\varphi$ the periods are $4\pi$ on $a$, $-2\pi$ on $b$, and their sum $2\pi$ on $a + b$.
+Periods on the torus. (a) The torus with the two cycles $a$ and $b$ and a third loop $a + b$ that winds once in each direction, each drawn at a homologous position. (b) The square $[0, 2\pi]^2$ of the angles, where the loops are segments. For the closed form $\omega = (2 + \cos\theta) \, d\theta - d\varphi$ the periods are $4\pi$ on $a$, $-2\pi$ on $b$, and their sum $2\pi$ on $a + b$.
 :::
 
 ## The de Rham map

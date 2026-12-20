@@ -24,7 +24,7 @@ Let $n \ge 1$. Then $H^0(\mathbb{R}P^n) \cong \mathbb{R}$, and $H^k(\mathbb{R}P^
 By @lem:drc-invariant and @thm:drc-spheres, only the degrees $0$ and $n$ can be nonzero. In degree $0$ the constants are invariant. In degree $n$, let $\mu$ be the volume form of $S^n$. The antipodal map preserves the orientation of $S^n$ for $n$ odd and reverses it for $n$ even (@prop:stk-projective). So $\int_{S^n} a^*\mu = (-1)^{n+1} \int_{S^n} \mu$. Since the integral is an isomorphism on $H^n(S^n)$, $a^*[\mu] = (-1)^{n+1}[\mu]$. The class is invariant exactly when $n$ is odd.
 :::
 
-So $b_0 = 1$ and $b_1 = b_2 = 0$ for $\mathbb{R}P^2$, and $\chi(\mathbb{R}P^2) = 1$, half of $\chi(S^2) = 2$. The rotation group $SO(3)$ is diffeomorphic to $\mathbb{R}P^3$ (@thm:smf-so3), so its Betti numbers are $1, 0, 0, 1$. @exr:drc-klein treats the Klein bottle in the same way, as a quotient of the torus.
+So $b_0 = 1$ and $b_1 = b_2 = 0$ for $\mathbb{R}P^2$, and $\chi(\mathbb{R}P^2) = 1$, half of $\chi(S^2) = 2$. The rotation group $SO(3)$ is homeomorphic to $\mathbb{R}P^3$ (@prop:smf-so3-ball), so by @thm:drc-de-rham its Betti numbers are $1, 0, 0, 1$. @exr:drc-klein treats the Klein bottle in the same way, as a quotient of the torus.
 
 ## The top degree
 
