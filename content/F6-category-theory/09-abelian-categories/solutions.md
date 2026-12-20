@@ -66,7 +66,7 @@ By @thm:abc-biproduct, $B$ is a coproduct with the injections $i_1$ and $i_2$. T
 3. Exact at the two inner places, since the image and the kernel of $x \mapsto 2x$ on $\mathbb{Z}/4$ are both $\{0, 2\}$.
 :::
 
-::: solution exr:abc-mono-cancel
+::: solution exr:abc-epi-cancel
 If $f$ is epi and $h f = 0 = 0 f$, then $h = 0$. Conversely, if $h f = h' f$, then $(h - h') f = 0$, so $h = h'$. A morphism $h$ factors through $Y \to 0$ exactly when $h = 0$, so $Y \to 0$ is a cokernel of $f$ exactly when each $h$ with $h f = 0$ is $0$. In $S_3$ the conjugates of $(1\,2)$ are the three transpositions, and they generate $S_3$. So the normal closure of $\{e, (1\,2)\}$ is $S_3$, and the cokernel is $S_3 \to 0$. The inclusion is not onto, so by @thm:cat-epi-grp it is not an epimorphism.
 :::
 

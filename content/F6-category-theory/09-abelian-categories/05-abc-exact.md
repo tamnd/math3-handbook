@@ -44,7 +44,7 @@ Let $F \colon \mathcal{A} \to \mathcal{B}$ be an additive functor between abelia
 
 A left exact functor sends each exact sequence $0 \to A \to B \to C$ to an exact sequence. Indeed $A \to B \to \operatorname{im}(B \to C) \to 0$ is short exact, and $\operatorname{im}(B \to C) \to C$ is mono. A left exact functor keeps monomorphisms, as the case $0 \to A \to B \to B/A \to 0$ shows. So $F(\operatorname{im}) \to F(C)$ is mono, and the kernel of $F(B) \to F(C)$ is $F(A)$. So a functor is left exact exactly when it keeps kernels. Dually, a functor is right exact exactly when it keeps cokernels.
 
-::: theorem thm:abc-hom-left-exact (Hom functors are left exact)
+::: theorem thm:abc-hom-left-exact (Hom-functors are left exact)
 Let $\mathcal{A}$ be abelian, and let $X$ be an object. If $0 \to A \xrightarrow{f} B \xrightarrow{g} C$ is exact, then
 $$ 0 \to \operatorname{Hom}(X, A) \xrightarrow{f_\ast} \operatorname{Hom}(X, B) \xrightarrow{g_\ast} \operatorname{Hom}(X, C) $$
 is an exact sequence of abelian groups, where $f_\ast(h) = f h$. If $A \xrightarrow{f} B \xrightarrow{g} C \to 0$ is exact, then $0 \to \operatorname{Hom}(C, X) \xrightarrow{g^\ast} \operatorname{Hom}(B, X) \xrightarrow{f^\ast} \operatorname{Hom}(A, X)$ is exact, where $g^\ast(h) = h g$. So $\operatorname{Hom}(X, -) \colon \mathcal{A} \to \mathsf{Ab}$ and $\operatorname{Hom}(-, X) \colon \mathcal{A}^{\mathrm{op}} \to \mathsf{Ab}$ are left exact.

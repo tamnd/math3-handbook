@@ -22,7 +22,7 @@ Decide at which places each sequence is exact. Each number $k$ over an arrow is 
 3. $\mathbb{Z}/4 \xrightarrow{2} \mathbb{Z}/4 \xrightarrow{2} \mathbb{Z}/4 \xrightarrow{2} \mathbb{Z}/4$.
 :::
 
-::: exercise exr:abc-mono-cancel {level=2}
+::: exercise exr:abc-epi-cancel {level=2}
 Let $\mathcal{C}$ be a preadditive category with a zero object, and let $f \colon X \to Y$. Show that $f$ is an epimorphism exactly when each $h$ with $h f = 0$ is $0$, and exactly when $Y \to 0$ is a cokernel of $f$. Then show that in $\mathsf{Grp}$ the inclusion of $\{e, (1\,2)\}$ in $S_3$ has the cokernel $S_3 \to 0$, but it is not an epimorphism (@thm:cat-epi-grp).
 :::
 

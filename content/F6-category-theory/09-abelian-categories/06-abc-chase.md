@@ -44,7 +44,7 @@ A map of two short exact sequences gives maps between the kernels and between th
 
 ::: theorem thm:abc-snake (The snake lemma)
 Let $R$ be a ring, and consider a commutative diagram of $R$-modules
-$$ \begin{array}{ccccccc} & & A & \xrightarrow{i} & B & \xrightarrow{p} & C & \to 0 \\ & & \downarrow a & & \downarrow b & & \downarrow c \\ 0 \to & & A' & \xrightarrow{i'} & B' & \xrightarrow{p'} & C' \end{array} $$
+$$ \begin{array}{cccccccc} & & A & \xrightarrow{i} & B & \xrightarrow{p} & C & \to 0 \\ & & \downarrow a & & \downarrow b & & \downarrow c \\ 0 \to & & A' & \xrightarrow{i'} & B' & \xrightarrow{p'} & C' \end{array} $$
 with exact rows. Then there is a homomorphism $\delta \colon \ker c \to \operatorname{coker} a$ such that
 $$ \ker a \to \ker b \to \ker c \xrightarrow{\delta} \operatorname{coker} a \to \operatorname{coker} b \to \operatorname{coker} c $$
 is exact, where the other maps come from $i$, $p$, $i'$ and $p'$. If $i$ is mono, then $\ker a \to \ker b$ is mono. If $p'$ is epi, then $\operatorname{coker} b \to \operatorname{coker} c$ is epi.
@@ -113,7 +113,7 @@ Consider a commutative diagram of $R$-modules with three rows $0 \to A_1 \to A_2
 Apply @thm:abc-snake to the map from the first row to the second, with the vertical maps $\alpha_j \colon A_j \to B_j$. Each $\alpha_j$ is mono, so its kernel is $0$, and its cokernel is $B_j \to C_j$. The maps between the cokernels are the maps $C_1 \to C_2 \to C_3$ of the third row, since the diagram commutes and $B_j \to C_j$ is epi. The six-term sequence is $0 \to 0 \to 0 \to C_1 \to C_2 \to C_3$, and it is exact at $C_2$. Exactness at $C_1$ says that $C_1 \to C_2$ is mono, since its kernel is the image of $\ker \alpha_3 = 0$. The map $B_2 \to B_3$ is epi, so $C_2 \to C_3$ is epi. So $0 \to C_1 \to C_2 \to C_3 \to 0$ is exact.
 :::
 
-For instance, let the first two rows both be $0 \to \mathbb{Z} \xrightarrow{i_1} \mathbb{Z}^2 \xrightarrow{p_2} \mathbb{Z} \to 0$, and let each map $\alpha_j$ be multiplication by $2$. The columns are $0 \to \mathbb{Z}^{n} \xrightarrow{2} \mathbb{Z}^{n} \to (\mathbb{Z}/2)^{n} \to 0$, and the lemma shows that $0 \to \mathbb{Z}/2 \to (\mathbb{Z}/2)^2 \to \mathbb{Z}/2 \to 0$ is exact.
+For instance, let the first two rows both be $0 \to \mathbb{Z} \xrightarrow{i_1} \mathbb{Z}^2 \xrightarrow{p_2} \mathbb{Z} \to 0$, and let each map $\alpha_j$ be multiplication by $2$. The columns are $0 \to \mathbb{Z}^{n} \xrightarrow{2} \mathbb{Z}^{n} \to (\mathbb{Z}/2)^{n} \to 0$ for $n = 1, 2, 1$, and the lemma shows that $0 \to \mathbb{Z}/2 \to (\mathbb{Z}/2)^2 \to \mathbb{Z}/2 \to 0$ is exact.
 
 ::: check chk:abc-chase
 1. In the five lemma, which hypothesis does part 1 not use?
