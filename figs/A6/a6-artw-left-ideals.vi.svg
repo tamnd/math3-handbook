@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.8pt" height="98.71pt" viewBox="0 0 370.8 98.71">
-<!-- figure a6-artw-left-ideals from figs/A6/a6-artw-left-ideals.py, function left_ideals; no label -->
-<metadata id="m3-figure">{"name": "a6-artw-left-ideals", "source": "figs/A6/a6-artw-left-ideals.py", "function": "left_ideals", "labels": [], "sha256": "8c9bac855760cf09c840776710c90eadc61aeedd579df8ee38e7d4dc63a2db29", "alt": "Left: the four points of the plane over F 2, at 0 0, 1 0, 0 1 and 1 1, with the three lines through 0 drawn in three colours. Right: the three left ideals of M 2 of F 2 with four elements, in the same colours: the matrices with rows a 0 and b 0, the matrices with rows 0 a and 0 b, and the matrices with rows a a and b b."}</metadata>
+<!-- figure a6-artw-left-ideals from figs/A6/a6-artw-left-ideals.py, function left_ideals; fig:artw-left-ideals -->
+<metadata id="m3-figure">{"name": "a6-artw-left-ideals", "source": "figs/A6/a6-artw-left-ideals.py", "function": "left_ideals", "labels": ["fig:artw-left-ideals"], "sha256": "8c9bac855760cf09c840776710c90eadc61aeedd579df8ee38e7d4dc63a2db29", "alt": "Left: the four points of the plane over F 2, at 0 0, 1 0, 0 1 and 1 1, with the three lines through 0 drawn in three colours. Right: the three left ideals of M 2 of F 2 with four elements, in the same colours: the matrices with rows a 0 and b 0, the matrices with rows 0 a and 0 b, and the matrices with rows a a and b b."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

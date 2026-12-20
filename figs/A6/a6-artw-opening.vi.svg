@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.36pt" height="190.54pt" viewBox="0 0 305.36 190.54">
-<!-- figure a6-artw-opening from figs/A6/a6-artw-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "a6-artw-opening", "source": "figs/A6/a6-artw-opening.py", "function": "opening", "labels": [], "sha256": "f59fe52dc501bc29ed208ee74212c51489c9c8c456eb01618accb0e01aaa194a", "alt": "A 6 by 6 grid of cells. Along the diagonal are four shaded blocks: a 1 by 1 block labelled epsilon of x, a 1 by 1 block labelled sgn of x, and two 2 by 2 blocks, each labelled rho of x. All other cells are empty. On the right: C of S 3 is isomorphic to C times C times M 2 of C, and 6 = 1 + 1 + 4."}</metadata>
+<!-- figure a6-artw-opening from figs/A6/a6-artw-opening.py, function opening; fig:artw-opening -->
+<metadata id="m3-figure">{"name": "a6-artw-opening", "source": "figs/A6/a6-artw-opening.py", "function": "opening", "labels": ["fig:artw-opening"], "sha256": "be6a5ea301cbb2abdd8ea29600c6f660f81f0ff8db7c88f53bff850a62adf374", "alt": "A 6 by 6 grid of cells. Along the diagonal are four shaded blocks: a 1 by 1 block labelled epsilon of x, a 1 by 1 block labelled sgn of x, and two 2 by 2 blocks, each labelled rho of x. All other cells are empty. On the right: C of S 3 is isomorphic to C times C times M 2 of C, and 6 = 1 + 1 + 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

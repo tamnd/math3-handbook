@@ -34,8 +34,8 @@ Let $C_3 = \langle x \rangle$. Show that $\mathbb{R}[C_3] \cong \mathbb{R} \time
 ::: exercise exr:artw-d4-q8 {level=2}
 Let $D_4 = \langle r, s \mid r^4 = s^2 = 1, \ srs^{-1} = r^{-1} \rangle$.
 
-1. Show that $D_4$ and $Q_8$ both have $5$ conjugacy classes, and deduce $\mathbb{C}[D_4] \cong \mathbb{C}[Q_8]$.
-2. Show that $\mathbb{R}[D_4] \cong \mathbb{R}^4 \times M_2(\mathbb{R})$. Use the central idempotents $\frac{1}{2}(1 \pm r^2)$, and send $r$ and $s$ to $\begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$ and $\begin{bmatrix} 1 & 0 \\ 0 & -1 \end{bmatrix}$.
+1. Show that $\mathbb{R}[D_4] \cong \mathbb{R}^4 \times M_2(\mathbb{R})$. Use the central idempotents $\frac{1}{2}(1 \pm r^2)$, and send $r$ and $s$ to $\begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$ and $\begin{bmatrix} 1 & 0 \\ 0 & -1 \end{bmatrix}$.
+2. Find a basis of the center of $\mathbb{R}[D_4]$, and check its dimension against part 1.
 :::
 
 ::: exercise exr:artw-center-mnd {level=2}
@@ -47,7 +47,10 @@ Show that $\mathbb{Q}[C_3 \times C_3] \cong \mathbb{Q} \times \mathbb{Q}(\zeta_3
 :::
 
 ::: exercise exr:artw-brauer-fails {level=2}
-Let $R = T_2(\mathbb{Q})$ and $L = \mathbb{Q} E_{12}$. Show that $L$ is a minimal left ideal with $L^2 = 0$, and that $L$ has no complement in ${}_R R$. Which hypothesis of @lem:artw-brauer fails?
+Let $R = T_3(\mathbb{Q})$ be the ring of upper triangular $3 \times 3$ matrices.
+
+1. Show that $\mathbb{Q} E_{11}$ and $\mathbb{Q} E_{13}$ are minimal left ideals of $R$.
+2. Which of them is $Re$ for an idempotent $e$, and which has a complement in ${}_R R$? Compare with @lem:artw-brauer.
 :::
 
 ::: exercise exr:artw-weyl-char-p {level=3}
@@ -60,7 +63,7 @@ Let $R \cong R_1 \times \dots \times R_r$ with each $R_i$ simple. Show that each
 
 ::: exercise exr:artw-dim8 {level=3}
 1. List the semisimple $\mathbb{C}$-algebras of dimension $8$ up to isomorphism.
-2. Which of them are $\mathbb{C}[G]$ for a group $G$ of order $8$, and for which groups?
+2. Show that $M_2(\mathbb{C})^2$ is not $\mathbb{C}[G]$ for any group $G$. Which of the other two is $\mathbb{C}[G]$ for an abelian group $G$?
 :::
 
 ::: exercise exr:artw-end-infinite {level=3}
@@ -71,11 +74,13 @@ Let $V$ be a vector space of countable infinite dimension over a field $k$, and 
 Let $A$ be an algebra of finite dimension over a field $k$.
 
 1. Show that the sum of two nilpotent two-sided ideals is nilpotent. Deduce that $A$ has a largest nilpotent two-sided ideal $N$.
-2. Show that $A/N$ has no nilpotent two-sided ideal other than $0$, and deduce that $A/N$ is semisimple.
-3. Find $N$ and $A/N$ for $A = T_2(k)$.
+2. Show that $A/N$ has no nilpotent two-sided ideal other than $0$. Deduce with @thm:artw-no-nilpotent that $A/N$ is semisimple.
+3. Find $N$ and $A/N$ for $A = T_2(k)$, and show that your $N$ is the largest nilpotent ideal.
 :::
 
 ::: exercise exr:artw-artin1927 {level=4 source=artin1927}
+Artin assumed both chain conditions on left ideals. This exercise shows how far the descending one goes without the other.
+
 1. Let $R$ be a left Artinian ring with no zero divisors, and $a \neq 0$. Use the chain $Ra \supseteq Ra^2 \supseteq \dots$ to show that $a$ has a left inverse. Deduce that $R$ is a division ring.
 2. Show that a left Artinian ring with no nilpotent element other than $0$ is a finite product of division rings.
 3. Show that $\mathbb{Z}$ has no zero divisors and is not a division ring. Which hypothesis fails?

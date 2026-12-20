@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.21pt" height="128.8pt" viewBox="0 0 378.21 128.8">
-<!-- figure a6-artw-two-sided from figs/A6/a6-artw-two-sided.py, function two_sided; no label -->
-<metadata id="m3-figure">{"name": "a6-artw-two-sided", "source": "figs/A6/a6-artw-two-sided.py", "function": "two_sided", "labels": [], "sha256": "2d581f2ae8d4a1927dd1698930ce3823cd829b10943ee8ac7894138d5df677c9", "alt": "Two diagrams of the same shape, joined by an arrow labelled I maps to M 2 of I. Left: the ideals Z, 2Z, 3Z, 4Z, 6Z and 12Z of the integers, with Z at the top and 12Z at the bottom, and a line from each ideal down to the largest ideals inside it. Right: the ideals M 2 of Z, M 2 of 2Z, and so on down to M 2 of 12Z."}</metadata>
+<!-- figure a6-artw-two-sided from figs/A6/a6-artw-two-sided.py, function two_sided; fig:artw-two-sided -->
+<metadata id="m3-figure">{"name": "a6-artw-two-sided", "source": "figs/A6/a6-artw-two-sided.py", "function": "two_sided", "labels": ["fig:artw-two-sided"], "sha256": "2d581f2ae8d4a1927dd1698930ce3823cd829b10943ee8ac7894138d5df677c9", "alt": "Two diagrams of the same shape, joined by an arrow labelled I maps to M 2 of I. Left: the ideals Z, 2Z, 3Z, 4Z, 6Z and 12Z of the integers, with Z at the top and 12Z at the bottom, and a line from each ideal down to the largest ideals inside it. Right: the ideals M 2 of Z, M 2 of 2Z, and so on down to M 2 of 12Z."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

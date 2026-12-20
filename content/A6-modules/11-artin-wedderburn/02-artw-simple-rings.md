@@ -4,7 +4,7 @@ title: Simple rings
 
 ## The two-sided ideals of a matrix ring
 
-In $M_2(\mathbb{Z})$ the matrices with even entries form a two-sided ideal $M_2(2\mathbb{Z})$. So $M_2(\mathbb{Z})$ is not simple. The proof of @thm:artw-matrix-simple shows that these are all the two-sided ideals: an ideal that contains a matrix contains each of its entries in each place.
+In $M_2(\mathbb{Z})$ the matrices with even entries form a two-sided ideal $M_2(2\mathbb{Z})$. So $M_2(\mathbb{Z})$ is not simple. The ideals $M_2(n\mathbb{Z})$ are all the two-sided ideals of $M_2(\mathbb{Z})$, by @prop:artw-matrix-ideals. The proof of @thm:artw-matrix-simple does not apply here, since $a_{kl}$ cannot be inverted over $\mathbb{Z}$.
 
 ::: proposition prop:artw-matrix-ideals (Two-sided ideals of a matrix ring)
 Let $R$ be a ring and $n \geq 1$. The two-sided ideals of $M_n(R)$ are the sets $M_n(I)$, where $I$ is a two-sided ideal of $R$, and different $I$ give different ideals. In particular $M_n(R)$ is simple exactly when $R$ is simple.

@@ -32,13 +32,13 @@ For example, $\mathbb{Q} \times M_2(\mathbb{Q})$ has two simple modules, $\mathb
 
 Finite rings show how much the theorem fixes. Let $R$ be a finite semisimple ring. Each $D_i$ is a finite division ring, so it is a field $\mathbb{F}_{q_i}$ by Wedderburn's theorem of 1905 (@exr:rng-wedderburn). Then $R \cong \prod M_{n_i}(\mathbb{F}_{q_i})$ and $|R| = \prod q_i^{n_i^2}$. For $|R| = 16$ write $q_i = 2^{f_i}$, so that $\sum f_i n_i^2 = 4$. A factor with $n_i = 2$ needs $f_i = 1$ and uses up the sum. So there are exactly six semisimple rings with $16$ elements:
 $$ M_2(\mathbb{F}_2) , \quad \mathbb{F}_{16} , \quad \mathbb{F}_8 \times \mathbb{F}_2 , \quad \mathbb{F}_4 \times \mathbb{F}_4 , \quad \mathbb{F}_4 \times \mathbb{F}_2^2 , \quad \mathbb{F}_2^4 . $$
-Only the first is not commutative. Rings such as $\mathbb{Z}/16$ or $\mathbb{F}_2[C_4]$ also have $16$ elements, and they are not on the list, since they have nonzero nilpotent elements ($4$ and $1 + x$).
+Only the first is not commutative. Rings such as $\mathbb{Z}/16$ or $\mathbb{F}_2[C_4]$ also have $16$ elements, and they are not on the list. They are commutative and have nonzero nilpotent elements ($4$ and $1 + x$), while each commutative ring on the list is a product of fields.
 
 A semisimple ring is left Artinian and right Artinian, since each factor $M_{n_i}(D_i)$ is. A simple ring is semisimple exactly when it is left Artinian: one direction is @lem:artw-minimal-semisimple, and the other is the first sentence of this paragraph. Then $r = 1$ and @thm:artw-artin-wedderburn is @thm:artw-wedderburn.
 
 ## Semisimple algebras
 
-Let $k$ be a field. A $k$-algebra $R$ of finite dimension over $k$ that is a semisimple ring is a **semisimple algebra**. In @thm:artw-artin-wedderburn the ring $E_i = \operatorname{End}_R(S_i)$ contains $k$ through the action of $k \subseteq R$, so each $D_i$ is a division algebra over $k$ of finite dimension. Counting dimensions in @eq:artw-product gives
+Let $k$ be a field. A $k$-algebra $R$ of finite dimension over $k$ that is a semisimple ring is a **semisimple algebra**. In @thm:artw-artin-wedderburn the ring $E_i = \operatorname{End}_R(S_i)$ contains $k$ through the action of $k \subseteq R$. Also $E_i \subseteq \operatorname{End}_k(S_i)$, and $S_i$ has finite dimension over $k$, so each $D_i$ is a division algebra over $k$ of finite dimension. The isomorphism @eq:artw-product is $k$-linear, and counting dimensions gives
 $$ \dim_k R = \sum_{i=1}^{r} n_i^2 \dim_k D_i . $$ {#eq:artw-dimension}
 
 ::: corollary cor:artw-closed (Semisimple algebras over an algebraically closed field)

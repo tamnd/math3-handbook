@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.31pt" height="141.95pt" viewBox="0 0 301.31 141.95">
-<!-- figure a6-artw-rq8 from figs/A6/a6-artw-rq8.py, function rq8; no label -->
-<metadata id="m3-figure">{"name": "a6-artw-rq8", "source": "figs/A6/a6-artw-rq8.py", "function": "rq8", "labels": [], "sha256": "0dee6a4a356239648d384e7580ab05a11c172875026bfb70729b970e1e36fd7e", "alt": "Left: four squares in a row, each labelled R, the image of e plus, which is 1 plus z over 2. Under each square is a sign pattern: i maps to plus or minus 1 and j maps to plus or minus 1, in the four ways. Right: a larger square labelled H and dim 4, the image of e minus, which is 1 minus z over 2. Under the picture: R of Q 8 is isomorphic to R to the 4 times H, and 8 = 1 + 1 + 1 + 1 + 4."}</metadata>
+<!-- figure a6-artw-rq8 from figs/A6/a6-artw-rq8.py, function rq8; fig:artw-rq8 -->
+<metadata id="m3-figure">{"name": "a6-artw-rq8", "source": "figs/A6/a6-artw-rq8.py", "function": "rq8", "labels": ["fig:artw-rq8"], "sha256": "0dee6a4a356239648d384e7580ab05a11c172875026bfb70729b970e1e36fd7e", "alt": "Left: four squares in a row, each labelled R, the image of e plus, which is 1 plus z over 2. Under each square is a sign pattern: i maps to plus or minus 1 and j maps to plus or minus 1, in the four ways. Right: a larger square labelled H and dim 4, the image of e minus, which is 1 minus z over 2. Under the picture: R of Q 8 is isomorphic to R to the 4 times H, and 8 = 1 + 1 + 1 + 1 + 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,9 +1,9 @@
 """A6, Chapter 11, fig:artw-dimensions. D_4 and Q_8 have the same complex group algebra C^4 x M_2(C).
 
-Each row lists the class sizes of the group, 1 + 1 + 2 + 2 + 2 = 8, and the block sizes of C[G], 1 + 1 + 1 + 1 + 4.
-The program builds D_4 and Q_8 as groups of permutations of 8 points, computes the conjugacy classes, checks that
-both have 5 classes of these sizes, that 8 as a sum of 5 squares with one term 1 is only 1 + 1 + 1 + 1 + 4, and that
-D_4 has 5 elements of order 2 while Q_8 has 1, so the groups are not isomorphic.
+Each row lists the class sizes of the group, 1 + 1 + 2 + 2 + 2 = 8, and the block sizes of C[G], 1 + 1 + 1 + 1 + 4. The
+program builds D_4 as a group of permutations of 4 points and Q_8 as one of 8 points, computes the conjugacy classes,
+checks that both have 5 classes of these sizes, that 8 as a sum of 5 squares with one term 1 is only 1 + 1 + 1 + 1 + 4,
+and that D_4 has 5 elements of order 2 while Q_8 has 1, so the groups are not isomorphic.
 """
 
 from itertools import product

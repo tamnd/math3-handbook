@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="28.85pt" viewBox="0 0 377.57 28.85">
-<!-- figure a6-artw-wedderburn-plan from figs/A6/a6-artw-wedderburn-plan.py, function plan; no label -->
-<metadata id="m3-figure">{"name": "a6-artw-wedderburn-plan", "source": "figs/A6/a6-artw-wedderburn-plan.py", "function": "plan", "labels": [], "sha256": "8e6a1ae6744b47ad837e72e99d59abd6cdca94b565abd21193de40d925470c7d", "alt": "Five boxes in a row joined by arrows. They read: L is a minimal left ideal of R; R is isomorphic to L to the n; End R of R is isomorphic to R op; End R of L to the n is isomorphic to M n of E; R is isomorphic to M n of E op. The last box is in the accent colour."}</metadata>
+<!-- figure a6-artw-wedderburn-plan from figs/A6/a6-artw-wedderburn-plan.py, function plan; fig:artw-wedderburn-plan -->
+<metadata id="m3-figure">{"name": "a6-artw-wedderburn-plan", "source": "figs/A6/a6-artw-wedderburn-plan.py", "function": "plan", "labels": ["fig:artw-wedderburn-plan"], "sha256": "8e6a1ae6744b47ad837e72e99d59abd6cdca94b565abd21193de40d925470c7d", "alt": "Five boxes in a row joined by arrows. They read: L is a minimal left ideal of R; R is isomorphic to L to the n; End R of R is isomorphic to R op; End R of L to the n is isomorphic to M n of E; R is isomorphic to M n of E op. The last box is in the accent colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

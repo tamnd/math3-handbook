@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="60.59pt" viewBox="0 0 377.76 60.59">
-<!-- figure a6-artw-qcn from figs/A6/a6-artw-qcn.py, function qcn; no label -->
-<metadata id="m3-figure">{"name": "a6-artw-qcn", "source": "figs/A6/a6-artw-qcn.py", "function": "qcn", "labels": [], "sha256": "91e946d0afa442ca673aca118932e9026ef98195bb825ff309a1d164d2064375", "alt": "A row of 12 unit squares split into six boxes of widths 1, 1, 2, 2, 2 and 4. Above the boxes are the divisors d = 1, 2, 3, 4, 6, 12, and inside them the fields Q, Q, Q of zeta 3, Q of i, Q of zeta 6 and Q of zeta 12. Below each box is its width phi of d. Boxes of the same width have the same colour."}</metadata>
+<!-- figure a6-artw-qcn from figs/A6/a6-artw-qcn.py, function qcn; fig:artw-qcn -->
+<metadata id="m3-figure">{"name": "a6-artw-qcn", "source": "figs/A6/a6-artw-qcn.py", "function": "qcn", "labels": ["fig:artw-qcn"], "sha256": "91e946d0afa442ca673aca118932e9026ef98195bb825ff309a1d164d2064375", "alt": "A row of 12 unit squares split into six boxes of widths 1, 1, 2, 2, 2 and 4. Above the boxes are the divisors d = 1, 2, 3, 4, 6, 12, and inside them the fields Q, Q, Q of zeta 3, Q of i, Q of zeta 6 and Q of zeta 12. Below each box is its width phi of d. Boxes of the same width have the same colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

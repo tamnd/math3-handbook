@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.6pt" height="99.24pt" viewBox="0 0 370.6 99.24">
-<!-- figure a6-artw-dimensions from figs/A6/a6-artw-dimensions.py, function dimensions; no label -->
-<metadata id="m3-figure">{"name": "a6-artw-dimensions", "source": "figs/A6/a6-artw-dimensions.py", "function": "dimensions", "labels": [], "sha256": "ab93fb6d205dc6b7787f0163a37768a0e98745252648efff173182de0c7dddb1", "alt": "Two rows, for D 4 and for Q 8. In each row, the left part shows the class sizes 1, 1, 2, 2, 2 as bars, and the right part shows the blocks of the complex group algebra: four 1 by 1 squares and one 2 by 2 square. The two rows look the same. A note says that D 4 has 5 elements of order 2 and Q 8 has 1."}</metadata>
+<!-- figure a6-artw-dimensions from figs/A6/a6-artw-dimensions.py, function dimensions; fig:artw-dimensions -->
+<metadata id="m3-figure">{"name": "a6-artw-dimensions", "source": "figs/A6/a6-artw-dimensions.py", "function": "dimensions", "labels": ["fig:artw-dimensions"], "sha256": "5dfbb8e19ed13d6ee00ce51f4bbc19d1d1fe8b62aa5e787c28c54399f6ce0f2b", "alt": "Two rows, for D 4 and for Q 8. In each row, the left part shows the class sizes 1, 1, 2, 2, 2 as bars, and the right part shows the blocks of the complex group algebra: four 1 by 1 squares and one 2 by 2 square. The two rows look the same. A note says that D 4 has 5 elements of order 2 and Q 8 has 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

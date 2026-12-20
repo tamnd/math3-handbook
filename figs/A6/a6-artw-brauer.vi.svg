@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="156.51pt" height="154.24pt" viewBox="0 0 156.51 154.24">
-<!-- figure a6-artw-brauer from figs/A6/a6-artw-brauer.py, function brauer; no label -->
-<metadata id="m3-figure">{"name": "a6-artw-brauer", "source": "figs/A6/a6-artw-brauer.py", "function": "brauer", "labels": [], "sha256": "f9555ce7c503532aebbeead752f17dbc7d76986c4df6976370c6011139e953c1", "alt": "Axes u and v for the first column of a matrix in L. Points e at 1 comma one half, a at 2 comma 1, and x at 3 halves comma minus 1 with x a at 3 comma minus 2. Dashed arrows from e to a and from x to x a are labelled times a. Right multiplication by a doubles every point of L."}</metadata>
+<!-- figure a6-artw-brauer from figs/A6/a6-artw-brauer.py, function brauer; fig:artw-brauer -->
+<metadata id="m3-figure">{"name": "a6-artw-brauer", "source": "figs/A6/a6-artw-brauer.py", "function": "brauer", "labels": ["fig:artw-brauer"], "sha256": "f9555ce7c503532aebbeead752f17dbc7d76986c4df6976370c6011139e953c1", "alt": "Axes u and v for the first column of a matrix in L. Points e at 1 comma one half, a at 2 comma 1, and x at 3 halves comma minus 1 with x a at 3 comma minus 2. Dashed arrows from e to a and from x to x a are labelled times a. Right multiplication by a doubles every point of L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

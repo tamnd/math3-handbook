@@ -8,4 +8,4 @@ year: 1878
 pages: 1-63
 doi: 10.1515/crll.1878.84.1
 open: false
-note: Proves the Cayley-Hamilton theorem for each size, and brings in the polynomial of least degree that kills a matrix.
+note: Proves the Cayley-Hamilton theorem for each size, and brings in the polynomial of least degree that kills a matrix. It also shows that the division algebras of finite dimension over the real numbers are the real numbers, the complex numbers and the quaternions.

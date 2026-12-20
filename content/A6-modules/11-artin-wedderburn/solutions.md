@@ -76,8 +76,8 @@ $\mathbb{R}[C_3] \cong \mathbb{R}[x]/(x^3 - 1)$, and $x^3 - 1 = (x - 1)(x^2 + x 
 :::
 
 ::: solution exr:artw-d4-q8
-1. The classes of $D_4$ are $\{1\}$, $\{r^2\}$, $\{r, r^3\}$, $\{s, sr^2\}$ and $\{sr, sr^3\}$. Those of $Q_8$ are $\{1\}$, $\{-1\}$, $\{\pm i\}$, $\{\pm j\}$ and $\{\pm k\}$. By @thm:artw-sum-of-squares, $8 = \sum n_i^2$ with $5$ terms forces $1 + 1 + 1 + 1 + 4$. So both are $\mathbb{C}^4 \times M_2(\mathbb{C})$.
-2. $r^2$ is central, so $e_\pm = \frac{1}{2}(1 \pm r^2)$ are central idempotents. In $\mathbb{R}[D_4] e_+$, $r^2 = 1$, and this is $\mathbb{R}[C_2 \times C_2] \cong \mathbb{R}^4$. The matrices $\rho(r)$ and $\rho(s)$ satisfy $\rho(r)^4 = \rho(s)^2 = I$ and $\rho(s)\rho(r)\rho(s)^{-1} = \rho(r)^{-1}$, and $\rho(r)^2 = -I$. So $\rho$ is defined on $\mathbb{R}[D_4] e_-$, a ring of dimension $4$. Its image contains $I$, $\rho(r)$, $\rho(s)$ and $\rho(rs) = \begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$, a basis of $M_2(\mathbb{R})$. So $\mathbb{R}[D_4] e_- \cong M_2(\mathbb{R})$.
+1. $r^2$ is central, so $e_\pm = \frac{1}{2}(1 \pm r^2)$ are central idempotents. In $\mathbb{R}[D_4] e_+$, $r^2 = 1$, and this is $\mathbb{R}[C_2 \times C_2] \cong \mathbb{R}^4$. The matrices $\rho(r)$ and $\rho(s)$ satisfy $\rho(r)^4 = \rho(s)^2 = I$ and $\rho(s)\rho(r)\rho(s)^{-1} = \rho(r)^{-1}$, and $\rho(r)^2 = -I$. So $\rho$ is defined on $\mathbb{R}[D_4] e_-$. Since $e_- r^2 = -e_-$, this ring is spanned by $e_-$, $e_- r$, $e_- s$, $e_- rs$, so its dimension is at most $4$. Its image contains $I$, $\rho(r)$, $\rho(s)$ and $\rho(rs) = \begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$, a basis of $M_2(\mathbb{R})$. So $\mathbb{R}[D_4] e_- \cong M_2(\mathbb{R})$.
+2. As in the proof of @thm:artw-sum-of-squares, the class sums form a basis of the center. The classes are $\{1\}$, $\{r^2\}$, $\{r, r^3\}$, $\{s, sr^2\}$ and $\{sr, sr^3\}$, so the basis is $1$, $r^2$, $r + r^3$, $s + sr^2$, $sr + sr^3$. The center of $\mathbb{R}^4 \times M_2(\mathbb{R})$ is $\mathbb{R}^4 \times \mathbb{R} I$, also of dimension $5$.
 :::
 
 ::: solution exr:artw-center-mnd
@@ -89,7 +89,8 @@ By @alg:artw-blocks, $C_3 \times C_3$ has $8$ elements of order $3$, so $a_3 = 8
 :::
 
 ::: solution exr:artw-brauer-fails
-$\begin{bmatrix} a & b \\ 0 & d \end{bmatrix} E_{12} = a E_{12}$, so $L$ is a left ideal, minimal since $\dim L = 1$. $E_{12}^2 = 0$, so $L^2 = 0$. If ${}_R R = L \oplus J$, write $1 = e + f$. Then $L = Re$ with $e^2 = e$, but $e \in \mathbb{Q} E_{12}$ has $e^2 = 0$, so $e = 0$ and $L = 0$, a contradiction. The hypothesis $L^2 \neq 0$ fails.
+1. For $A \in R$, $A E_{11} = a_{11} E_{11}$ and $A E_{13} = a_{11} E_{13}$, since $A$ is upper triangular. So both lines are left ideals, and they are minimal since they have dimension $1$.
+2. $\mathbb{Q} E_{11} = R E_{11}$ with $E_{11}^2 = E_{11}$, and $R(1 - E_{11})$ is a complement. For $L = \mathbb{Q} E_{13}$, $L^2 = 0$. By the argument at the start of @sec:artw-nilpotent, a left ideal with a complement is $Re$ with $e^2 = e \in L$, so $e = e^2 = 0$. So $L$ has no complement. The first line satisfies $L^2 \neq 0$, as @lem:artw-brauer needs, and the second shows that this condition cannot be dropped.
 :::
 
 ::: solution exr:artw-weyl-char-p
@@ -97,12 +98,12 @@ By induction $\partial X^m - X^m \partial = m X^{m-1}$. For $m = p$ this is $0$,
 :::
 
 ::: solution exr:artw-central-idempotents
-Let $I$ be a two-sided ideal and $e_i$ the identity of $R_i$. Then $e_i I \subseteq I \cap R_i$, a two-sided ideal of $R_i$, so it is $0$ or $R_i$. Since $x = \sum e_i x$, $I = \prod_{i \in S} R_i$ with $S = \{i : e_i I \neq 0\}$. A central idempotent $e$ has components $e e_i$ central and idempotent in the simple ring $R_i$, so $R_i e e_i$ is $0$ or $R_i$, and $e e_i$ is $0$ or $e_i$. So $e = \sum_{i \in S} e_i$, and it is not a sum of two orthogonal nonzero central idempotents exactly when $|S| = 1$.
+Let $I$ be a two-sided ideal and $e_i$ the identity of $R_i$. Then $e_i I \subseteq I \cap R_i$, a two-sided ideal of $R_i$, so it is $0$ or $R_i$. Since $x = \sum e_i x$, $I = \prod_{i \in S} R_i$ with $S = \{i : e_i I \neq 0\}$. A central idempotent $e$ has components $e e_i$ central and idempotent in the simple ring $R_i$, so $R_i e e_i$ is $0$ or $R_i$. In the second case $e_i = r e e_i$ for some $r$, and $e e_i = e_i (e e_i) = r (e e_i)^2 = r e e_i = e_i$, since $R_i$ has identity $e_i$. So $e e_i$ is $0$ or $e_i$. So $e = \sum_{i \in S} e_i$, and it is not a sum of two orthogonal nonzero central idempotents exactly when $|S| = 1$.
 :::
 
 ::: solution exr:artw-dim8
 1. By @cor:artw-closed, $8 = \sum n_i^2$ with $n_i \leq 2$. This gives $\mathbb{C}^8$, $\mathbb{C}^4 \times M_2(\mathbb{C})$ and $M_2(\mathbb{C})^2$.
-2. The three abelian groups $C_8$, $C_4 \times C_2$ and $C_2^3$ give $\mathbb{C}^8$. The groups $D_4$ and $Q_8$ have $5$ classes and give $\mathbb{C}^4 \times M_2(\mathbb{C})$. $M_2(\mathbb{C})^2$ never occurs, since the class $\{1\}$, or the trivial module, gives a factor $\mathbb{C}$.
+2. The trivial module gives a factor $\mathbb{C}$ of $\mathbb{C}[G]$, and $M_2(\mathbb{C})^2$ has none. An abelian $G$ gives a commutative $\mathbb{C}[G]$, so it is $\mathbb{C}^8$, which occurs for $C_8$, $C_4 \times C_2$ and $C_2^3$.
 :::
 
 ::: solution exr:artw-end-infinite
@@ -111,8 +112,8 @@ The rank of $gf$ and of $fg$ is at most the rank of $f$, and the rank of a sum i
 
 ::: solution exr:artw-wedderburn1908
 1. Let $I^a = 0$ and $J^b = 0$. A product of $a + b - 1$ elements of $I \cup J$ has at least $a$ factors in $I$ or at least $b$ in $J$. As $I$ and $J$ are two-sided, it lies in $I^a$ or $J^b$, so $(I + J)^{a + b - 1} = 0$. A nilpotent ideal $N$ of largest dimension then contains every nilpotent ideal.
-2. If $(I/N)^m = 0$, then $I^m \subseteq N$ and $I^{mt} = 0$ for $N^t = 0$, so $I \subseteq N$. If $L$ is a nilpotent left ideal of $A/N$, then $L \cdot (A/N)$ is a two-sided ideal with $(L \cdot (A/N))^m \subseteq L^m \cdot (A/N) = 0$, so $L = 0$. As $A/N$ has finite dimension, it is Artinian, and @thm:artw-no-nilpotent applies.
-3. $N = k E_{12}$, which is a two-sided ideal with $N^2 = 0$. The quotient is the diagonal, $A/N \cong k \times k$, which has no nilpotent ideal other than $0$.
+2. If $(I/N)^m = 0$, then $I^m \subseteq N$ and $I^{mt} = 0$ for $N^t = 0$, so $I \subseteq N$. By the remark after @thm:artw-no-nilpotent, $A/N$ then has no nilpotent left ideal other than $0$. As $A/N$ has finite dimension, it is Artinian, and @thm:artw-no-nilpotent applies.
+3. $N = k E_{12}$ is a two-sided ideal with $N^2 = 0$. Each element of a nilpotent ideal is nilpotent, and a nilpotent upper triangular matrix has diagonal $0$, so it lies in $k E_{12}$. Hence $N$ is the largest nilpotent ideal, and $A/N \cong k \times k$, the diagonal.
 :::
 
 ::: solution exr:artw-artin1927

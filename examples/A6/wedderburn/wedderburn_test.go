@@ -3,6 +3,8 @@ package wedderburn
 import (
 	"slices"
 	"testing"
+
+	"github.com/tamnd/math3-handbook/examples/A6/semisimple"
 )
 
 // cyclic returns C_n acting on 0, ..., n-1 by rotation.
@@ -206,6 +208,43 @@ func TestCyclicUpTo24(t *testing.T) {
 	}
 	if a, b := RealCyclic(3); a != 1 || b != 1 {
 		t.Errorf("R[C_3] = R^%d x C^%d, want R x C", a, b)
+	}
+}
+
+// Each check of AbelianQ, CyclicQ and RealCyclic catches a wrong input.
+func TestChecksCatchWrongInput(t *testing.T) {
+	sub := cyclicSubgroups([]int{2, 4})
+	want := map[int]int{1: 1, 2: 3, 4: 2}
+	if len(sub) != len(want) || sub[1] != 1 || sub[2] != 3 || sub[4] != 2 {
+		t.Errorf("cyclic subgroups of C_2 x C_4: %v, want %v", sub, want)
+	}
+	// AbelianQ: the blocks of C_2 x C_2 do not fit the subgroups of C_4.
+	c4 := degrees(cyclicSubgroups([]int{4}))
+	if sameDegrees(degrees(AbelianQ(2, 2)), c4) == nil {
+		t.Errorf("the degrees of Q[C_2 x C_2] pass against C_4")
+	}
+	if sameDegrees(degrees(AbelianQ(4)), c4) != nil {
+		t.Errorf("the degrees of Q[C_4] fail against C_4")
+	}
+	// CyclicQ: Q[C_2 x C_2] is not Q[C_4], whose Dims are 1, 1, 2.
+	dims, _ := semisimple.Dims(4, 0)
+	dims = slices.Sorted(slices.Values(dims))
+	if sameDegrees(degrees(AbelianQ(2, 2)), dims) == nil {
+		t.Errorf("the degrees of Q[C_2 x C_2] pass against Dims(4)")
+	}
+	if sameDegrees(degrees(AbelianQ(4)), []int{1, 1, 1, 1}) == nil {
+		t.Errorf("the degrees of Q[C_4] pass against 1, 1, 1, 1")
+	}
+	// RealCyclic: the number of real factors.
+	for _, c := range []struct{ n, a int }{{12, 1}, {12, 3}, {3, 2}, {1, 0}} {
+		if checkReal(c.n, c.a) == nil {
+			t.Errorf("R[C_%d] passes with %d real factors", c.n, c.a)
+		}
+	}
+	for _, c := range []struct{ n, a int }{{12, 2}, {3, 1}, {1, 1}} {
+		if err := checkReal(c.n, c.a); err != nil {
+			t.Errorf("R[C_%d] with %d real factors: %v", c.n, c.a, err)
+		}
 	}
 }
 

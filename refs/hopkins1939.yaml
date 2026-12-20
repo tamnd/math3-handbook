@@ -1,0 +1,12 @@
+key: hopkins1939
+type: article
+authors: [Charles Hopkins]
+title: Rings With Minimal Condition for Left Ideals
+journal: Annals of Mathematics
+volume: 40
+number: 3
+year: 1939
+pages: 712-730
+doi: 10.2307/1968951
+open: false
+note: Hopkins shows that a ring with identity and the minimum condition on left ideals also satisfies the maximum condition, so Artin's theory of rings needs only the minimum condition.

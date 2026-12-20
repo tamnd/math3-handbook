@@ -4,16 +4,16 @@ Written by `mhb figs --index --volume A6`; do not edit. Each picture is drawn fr
 
 | Figure | Program | Label | Used at |
 | --- | --- | --- | --- |
-| <img src="a6-artw-blocks.svg" width="220" alt="a6-artw-blocks"><br>a6-artw-blocks | [a6-artw-blocks.py `blocks`](a6-artw-blocks.py#L42) |  |  |
-| <img src="a6-artw-brauer.svg" width="220" alt="a6-artw-brauer"><br>a6-artw-brauer | [a6-artw-brauer.py `brauer`](a6-artw-brauer.py#L41) |  |  |
-| <img src="a6-artw-dimensions.svg" width="220" alt="a6-artw-dimensions"><br>a6-artw-dimensions | [a6-artw-dimensions.py `dimensions`](a6-artw-dimensions.py#L78) |  |  |
-| <img src="a6-artw-left-ideals.svg" width="220" alt="a6-artw-left-ideals"><br>a6-artw-left-ideals | [a6-artw-left-ideals.py `left_ideals`](a6-artw-left-ideals.py#L52) |  |  |
-| <img src="a6-artw-opening.svg" width="220" alt="a6-artw-opening"><br>a6-artw-opening | [a6-artw-opening.py `opening`](a6-artw-opening.py#L86) |  |  |
-| <img src="a6-artw-qcn.svg" width="220" alt="a6-artw-qcn"><br>a6-artw-qcn | [a6-artw-qcn.py `qcn`](a6-artw-qcn.py#L59) |  |  |
-| <img src="a6-artw-rq8.svg" width="220" alt="a6-artw-rq8"><br>a6-artw-rq8 | [a6-artw-rq8.py `rq8`](a6-artw-rq8.py#L89) |  |  |
-| <img src="a6-artw-two-sided.svg" width="220" alt="a6-artw-two-sided"><br>a6-artw-two-sided | [a6-artw-two-sided.py `two_sided`](a6-artw-two-sided.py#L65) |  |  |
-| <img src="a6-artw-wedderburn-plan.svg" width="220" alt="a6-artw-wedderburn-plan"><br>a6-artw-wedderburn-plan | [a6-artw-wedderburn-plan.py `plan`](a6-artw-wedderburn-plan.py#L37) |  |  |
-| <img src="a6-artw-weyl.svg" width="220" alt="a6-artw-weyl"><br>a6-artw-weyl | [a6-artw-weyl.py `weyl`](a6-artw-weyl.py#L46) |  |  |
+| <img src="a6-artw-blocks.svg" width="220" alt="a6-artw-blocks"><br>a6-artw-blocks | [a6-artw-blocks.py `blocks`](a6-artw-blocks.py#L42) | fig:artw-blocks | [A6-modules/11-artin-wedderburn/04-artw-artin-wedderburn.md:17](../../content/A6-modules/11-artin-wedderburn/04-artw-artin-wedderburn.md#L17) |
+| <img src="a6-artw-brauer.svg" width="220" alt="a6-artw-brauer"><br>a6-artw-brauer | [a6-artw-brauer.py `brauer`](a6-artw-brauer.py#L41) | fig:artw-brauer | [A6-modules/11-artin-wedderburn/05-artw-nilpotent.md:23](../../content/A6-modules/11-artin-wedderburn/05-artw-nilpotent.md#L23) |
+| <img src="a6-artw-dimensions.svg" width="220" alt="a6-artw-dimensions"><br>a6-artw-dimensions | [a6-artw-dimensions.py `dimensions`](a6-artw-dimensions.py#L78) | fig:artw-dimensions | [A6-modules/11-artin-wedderburn/06-artw-group-algebras.md:77](../../content/A6-modules/11-artin-wedderburn/06-artw-group-algebras.md#L77) |
+| <img src="a6-artw-left-ideals.svg" width="220" alt="a6-artw-left-ideals"><br>a6-artw-left-ideals | [a6-artw-left-ideals.py `left_ideals`](a6-artw-left-ideals.py#L52) | fig:artw-left-ideals | [A6-modules/11-artin-wedderburn/01-artw-matrix-rings.md:9](../../content/A6-modules/11-artin-wedderburn/01-artw-matrix-rings.md#L9) |
+| <img src="a6-artw-opening.svg" width="220" alt="a6-artw-opening"><br>a6-artw-opening | [a6-artw-opening.py `opening`](a6-artw-opening.py#L86) | fig:artw-opening | [A6-modules/11-artin-wedderburn/index.md:7](../../content/A6-modules/11-artin-wedderburn/index.md#L7) |
+| <img src="a6-artw-qcn.svg" width="220" alt="a6-artw-qcn"><br>a6-artw-qcn | [a6-artw-qcn.py `qcn`](a6-artw-qcn.py#L59) | fig:artw-qcn | [A6-modules/11-artin-wedderburn/06-artw-group-algebras.md:13](../../content/A6-modules/11-artin-wedderburn/06-artw-group-algebras.md#L13) |
+| <img src="a6-artw-rq8.svg" width="220" alt="a6-artw-rq8"><br>a6-artw-rq8 | [a6-artw-rq8.py `rq8`](a6-artw-rq8.py#L89) | fig:artw-rq8 | [A6-modules/11-artin-wedderburn/06-artw-group-algebras.md:55](../../content/A6-modules/11-artin-wedderburn/06-artw-group-algebras.md#L55) |
+| <img src="a6-artw-two-sided.svg" width="220" alt="a6-artw-two-sided"><br>a6-artw-two-sided | [a6-artw-two-sided.py `two_sided`](a6-artw-two-sided.py#L65) | fig:artw-two-sided | [A6-modules/11-artin-wedderburn/02-artw-simple-rings.md:23](../../content/A6-modules/11-artin-wedderburn/02-artw-simple-rings.md#L23) |
+| <img src="a6-artw-wedderburn-plan.svg" width="220" alt="a6-artw-wedderburn-plan"><br>a6-artw-wedderburn-plan | [a6-artw-wedderburn-plan.py `plan`](a6-artw-wedderburn-plan.py#L37) | fig:artw-wedderburn-plan | [A6-modules/11-artin-wedderburn/03-artw-wedderburn.md:15](../../content/A6-modules/11-artin-wedderburn/03-artw-wedderburn.md#L15) |
+| <img src="a6-artw-weyl.svg" width="220" alt="a6-artw-weyl"><br>a6-artw-weyl | [a6-artw-weyl.py `weyl`](a6-artw-weyl.py#L46) | fig:artw-weyl | [A6-modules/11-artin-wedderburn/02-artw-simple-rings.md:31](../../content/A6-modules/11-artin-wedderburn/02-artw-simple-rings.md#L31) |
 | <img src="a6-exsq-extensions.svg" width="220" alt="a6-exsq-extensions"><br>a6-exsq-extensions | [a6-exsq-extensions.py `extensions`](a6-exsq-extensions.py#L65) | fig:exsq-extensions | [A6-modules/02-exact-sequences/05-exsq-extensions.md:43](../../content/A6-modules/02-exact-sequences/05-exsq-extensions.md#L43) |
 | <img src="a6-exsq-five-chase.svg" width="220" alt="a6-exsq-five-chase"><br>a6-exsq-five-chase | [a6-exsq-five-chase.py `five_chase`](a6-exsq-five-chase.py#L39) | fig:exsq-five-chase | [A6-modules/02-exact-sequences/02-exsq-five.md:47](../../content/A6-modules/02-exact-sequences/02-exsq-five.md#L47) |
 | <img src="a6-exsq-index.svg" width="220" alt="a6-exsq-index"><br>a6-exsq-index | [a6-exsq-index.py `index`](a6-exsq-index.py#L30) | fig:exsq-index | [A6-modules/02-exact-sequences/06-exsq-index.md:18](../../content/A6-modules/02-exact-sequences/06-exsq-index.md#L18) |
@@ -109,13 +109,4 @@ Written by `mhb figs --index --volume A6`; do not edit. Each picture is drawn fr
 
 ## Figures no text uses
 
-- a6-artw-blocks
-- a6-artw-brauer
-- a6-artw-dimensions
-- a6-artw-left-ideals
-- a6-artw-opening
-- a6-artw-qcn
-- a6-artw-rq8
-- a6-artw-two-sided
-- a6-artw-wedderburn-plan
-- a6-artw-weyl
+None.

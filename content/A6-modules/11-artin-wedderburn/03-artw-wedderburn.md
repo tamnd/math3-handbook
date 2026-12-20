@@ -4,7 +4,7 @@ title: Wedderburn's theorem
 
 ## A simple Artinian ring is a matrix ring
 
-The matrix rings $M_n(D)$ are simple and left Artinian. Wedderburn proved in 1908 that for algebras of finite dimension there are no others [@wedderburn1908], and Artin extended this in 1927 to all rings with the minimum condition [@artin1927].
+The matrix rings $M_n(D)$ are simple and left Artinian. Wedderburn proved in 1908 that for algebras of finite dimension there are no others [@wedderburn1908], and Artin extended it in 1927 to rings with both chain conditions on left ideals [@artin1927]. Hopkins later showed that the descending chain condition is enough [@hopkins1939], as Chapter 12 explains. The proof below uses only that condition.
 
 ::: theorem thm:artw-wedderburn (Wedderburn's theorem)
 Let $R$ be a simple ring that is left Artinian. Then $R \cong M_n(D)$ for a division ring $D$ and an integer $n \geq 1$. The integer $n$ is unique, and $D$ is unique up to isomorphism.
@@ -32,15 +32,15 @@ Uniqueness. Let $R \cong M_n(D) \cong M_m(D')$. By @thm:artw-matrix-simple, $R$ 
 
 For $R = M_2(\mathbb{Q})$ the proof gives back what we know. The first column $L = C_1$ is a minimal left ideal, ${}_R R = C_1 \oplus C_2 \cong L^2$, and $E = \operatorname{End}_R(L) \cong \mathbb{Q}$. So $R \cong M_2(\mathbb{Q})$ with $n = 2$.
 
-Wedderburn's theorem answers a question of Chapter 9. A simple left Artinian ring is right Artinian too, since $M_n(D)$ is. A simple ring that is not Artinian, such as the Weyl algebra, is not a matrix ring over a division ring (@prop:artw-weyl-simple).
+Chapter 9 noted after @def:flen-left-artinian that the left and the right chain conditions can differ (@prop:flen-left-not-right). For simple rings they agree: a simple left Artinian ring is right Artinian too, since $M_n(D)$ is. A simple ring that is not Artinian, such as the Weyl algebra, is not a matrix ring over a division ring (@prop:artw-weyl-simple).
 
 ::: pitfall pit:artw-artinian-needed
-The Artinian condition cannot be dropped, and neither can simplicity. The Weyl algebra is simple and not Artinian. The ring $\mathbb{Z}/4$ is Artinian and not simple, and it is not a product of matrix rings over division rings, since its element $2$ is nilpotent and nonzero. Note that the theorem uses the left Artinian condition, not the condition on two-sided ideals: a simple ring has only two two-sided ideals, so that condition holds for each simple ring.
+The Artinian condition cannot be dropped, and neither can simplicity. The Weyl algebra is simple and not Artinian. The ring $\mathbb{Z}/4$ is Artinian and not simple, and it is not of the form $M_n(D)$. It is commutative, a commutative $M_n(D)$ is a field, and $\mathbb{Z}/4$ has the nonzero nilpotent $2$. Also $2\mathbb{Z}/4$ is a nonzero nilpotent ideal (@sec:artw-nilpotent). Note that the theorem uses the left Artinian condition, not the condition on two-sided ideals: a simple ring has only two two-sided ideals, so that condition holds for each simple ring.
 :::
 
 ## Quaternions over other rings
 
-Wedderburn's theorem also tells a matrix ring from a division ring by counting. Let $R$ be a simple ring that contains a field $k$ inside its center, with $\dim_k R = 4$. Its left ideals are subspaces, so $R$ is left Artinian, and $4 = n^2 \dim_k D$ by @thm:artw-wedderburn, so $R$ is a division ring ($n = 1$), or $R \cong M_2(k)$. A nonzero zero divisor rules out the first case.
+Wedderburn's theorem also tells a matrix ring from a division ring by counting. Let $R$ be a simple ring that contains a field $k$ inside its center, with $\dim_k R = 4$. Its left ideals are subspaces, so $R$ is left Artinian, and $R \cong M_n(D)$ by @thm:artw-wedderburn. The isomorphism is $k$-linear, because $k$ is central and goes to the scalar matrices of $Z(D)$. So $4 = n^2 \dim_k D$, and $R$ is a division ring ($n = 1$), or $R \cong M_2(k)$. A nonzero zero divisor rules out the first case.
 
 Let $\mathbb{H}_{\mathbb{Z}} = \{ a + bi + cj + dk : a, b, c, d \in \mathbb{Z} \}$, a subring of $\mathbb{H}$, and let $\mathbb{H}_m = \mathbb{H}_{\mathbb{Z}} / m \mathbb{H}_{\mathbb{Z}}$. For an odd prime $p$ the ring $\mathbb{H}_p$ is simple. Let $J \neq 0$ be an ideal and $x = a + bi + cj + dk \in J$, $x \neq 0$. Conjugation by $i$ fixes $1$ and $i$ and changes the signs of $j$ and $k$. So $x + ixi^{-1} = 2(a + bi)$ lies in $J$, and conjugation by $j$ then gives $4a, 4bi \in J$. In the same way $4cj, 4dk \in J$. One coefficient is nonzero, and $4$, $i$, $j$, $k$ are units, so $J$ contains a unit.
 
@@ -66,7 +66,7 @@ $$ \varphi = \varphi \circ \lambda(1) = \sum_i \varphi \circ \lambda(l_i) \circ 
 So $\lambda$ is onto.
 :::
 
-Rieffel's theorem gives a second proof of @thm:artw-wedderburn. Take $L$ minimal. Then $E$ is a division ring by Schur's lemma, and $L$ is a vector space over $E$. Suppose $x_1, x_2, \dots$ are linearly independent over $E$. Let $I_m$ be the set of $r \in R$ with $r x_1 = \dots = r x_m = 0$. These left ideals descend, and $I_m \neq I_{m+1}$: a basis of $L$ that contains all the $x_i$ gives an $E$-linear map that kills $x_1, \dots, x_m$ and not $x_{m+1}$, and by Rieffel's theorem it is some $\lambda(r)$. This contradicts the Artinian condition. So $L \cong E^n$ for some $n$, and by @thm:lmod-end-free
+Rieffel's theorem gives a second proof of @thm:artw-wedderburn. Take $L$ minimal. Then $E$ is a division ring by Schur's lemma, and $L$ is a vector space over $E$. Suppose $x_1, x_2, \dots$ are linearly independent over $E$. Let $I_m$ be the set of $r \in R$ with $r x_1 = \dots = r x_m = 0$. These left ideals descend. Extend $x_1, \dots, x_{m+1}$ to a basis of $L$. The $E$-linear map that kills $x_1, \dots, x_m$ and fixes the other basis vectors does not kill $x_{m+1}$. By Rieffel's theorem it is $\lambda(r)$ for some $r$, so $r \in I_m$ and $r \notin I_{m+1}$. This contradicts the Artinian condition. So $L \cong E^n$ for some $n$, and by @thm:lmod-end-free
 $$ R \cong \operatorname{End}_E(E^n) \cong M_n(E^{\mathrm{op}}) . $$
 
 ::: check chk:artw-wedderburn

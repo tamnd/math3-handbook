@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="251.79pt" height="154.54pt" viewBox="0 0 251.79 154.54">
-<!-- figure a6-artw-blocks from figs/A6/a6-artw-blocks.py, function blocks; no label -->
-<metadata id="m3-figure">{"name": "a6-artw-blocks", "source": "figs/A6/a6-artw-blocks.py", "function": "blocks", "labels": [], "sha256": "ea7e12174781d530fc80aa75fbda6525364e19fa7d0fd129bb4dca175bf51df7", "alt": "A 6 by 6 grid. Three square blocks on the diagonal are shaded: a 2 by 2 block labelled M 2 of D 1, a 1 by 1 block labelled D 2, and a 3 by 3 block labelled M 3 of D 3. The other cells are blank and stand for 0. On the right, the identity of each block is named e 1, e 2, e 3."}</metadata>
+<!-- figure a6-artw-blocks from figs/A6/a6-artw-blocks.py, function blocks; fig:artw-blocks -->
+<metadata id="m3-figure">{"name": "a6-artw-blocks", "source": "figs/A6/a6-artw-blocks.py", "function": "blocks", "labels": ["fig:artw-blocks"], "sha256": "ea7e12174781d530fc80aa75fbda6525364e19fa7d0fd129bb4dca175bf51df7", "alt": "A 6 by 6 grid. Three square blocks on the diagonal are shaded: a 2 by 2 block labelled M 2 of D 1, a 1 by 1 block labelled D 2, and a 3 by 3 block labelled M 3 of D 3. The other cells are blank and stand for 0. On the right, the identity of each block is named e 1, e 2, e 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

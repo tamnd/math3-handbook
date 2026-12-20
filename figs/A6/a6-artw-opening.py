@@ -1,10 +1,10 @@
-"""A6, Chapter 11, fig:artw-opening. The ring Q[S_3] acting on itself, as a 6 by 6 matrix in blocks 1, 1, 2, 2.
+"""A6, Chapter 11, fig:artw-opening. The ring C[S_3] acting on itself, as a 6 by 6 matrix in blocks 1, 1, 2, 2.
 
-The program builds Q[S_3] with exact fractions, and the central idempotents e_1 = (1/6) sum g,
-e_2 = (1/6) sum sgn(g) g and e_3 = 1 - e_1 - e_2. It takes the idempotent f = e_3 (1 + t)/2, with t = (0 1), and an
-element u = f g (e_3 - f) for which x -> x u maps R f onto R (e_3 - f). In the basis e_1, e_2, f, c f, u, c u (c the
-3-cycle) it checks that the left multiplication by each g is block diagonal with blocks 1, 1, 2, 2, and that the two
-2 by 2 blocks are equal. So C[S_3] = C x C x M_2(C), and 6 = 1 + 1 + 4.
+The program computes over Q, a subfield of C, so the result holds over C. It builds Q[S_3] with exact fractions, and the
+central idempotents e_1 = (1/6) sum g, e_2 = (1/6) sum sgn(g) g and e_3 = 1 - e_1 - e_2. It takes the idempotent f = e_3
+(1 + t)/2, with t = (0 1), and an element u = f g (e_3 - f) for which x -> x u maps R f onto R (e_3 - f). In the basis
+e_1, e_2, f, c f, u, c u (c the 3-cycle) it checks that the left multiplication by each g is block diagonal with blocks
+1, 1, 2, 2, and that the two 2 by 2 blocks are equal. So C[S_3] = C x C x M_2(C), and 6 = 1 + 1 + 4.
 """
 
 from fractions import Fraction as Fr

@@ -36,7 +36,7 @@ $$ \Phi(e_1) = (1, 0, 0) , \qquad \Phi(e_2) = (0, 1, 0) , \qquad \Phi(e_3) = (0,
 The matrices $I$, $\rho(t)$, $\rho(c)$, $\rho(tc)$ are linearly independent: as vectors $(a_{11}, a_{12}, a_{21}, a_{22})$ their determinant is $-3 \neq 0$. So $\rho$ maps $k[S_3]$ onto $M_2(k)$, and $\Phi(e_3 x) = (0, 0, \rho(x))$ fills the third factor. With $\Phi(e_1)$ and $\Phi(e_2)$, the map $\Phi$ is onto. Both sides have dimension $6$, so $\Phi$ is an isomorphism. The simple modules of the product are $k$, $k$ and $k^2$ (@thm:artw-artin-wedderburn), and they are the three modules above.
 :::
 
-Over $\mathbb{C}$ this is the picture of @fig:artw-opening. The proof also shows that $V$ is simple, since $M_2(k)$ acts on $k^2$ without invariant lines. The determinant $-3$ explains the condition on $k$: over $\mathbb{F}_3$ the proof fails, and $\mathbb{F}_3[S_3]$ is not semisimple.
+Over $\mathbb{C}$ this is the picture of @fig:artw-opening. The proof also shows that $V$ is simple, since $M_2(k)$ acts on $k^2$ without invariant lines. The idempotents need $1/6$, so they fail over $\mathbb{F}_2$ and $\mathbb{F}_3$. Over $\mathbb{F}_3$ the determinant $-3$ is also $0$, so the four matrices are no longer a basis. In fact $\mathbb{F}_2[S_3]$ and $\mathbb{F}_3[S_3]$ are not semisimple (@sec:artw-nilpotent).
 
 ## The quaternion group
 
@@ -67,7 +67,7 @@ The class sums $z_C = \sum_{g \in C} g$, one for each class $C$, form a basis of
 :::
 
 ::: proof
-By Maschke's theorem $\mathbb{C}[G]$ is a semisimple $\mathbb{C}$-algebra. By @cor:artw-closed it is $\prod_{i=1}^{r} M_{n_i}(\mathbb{C})$ for some $r$, with $|G| = \sum n_i^2$. The center of $M_n(\mathbb{C})$ is $\mathbb{C} I$ (@prop:rng-matrix-center), so the center of the product has dimension $r$. Let $x = \sum_g a_g g$. For $h \in G$, $hxh^{-1} = \sum_g a_g \, hgh^{-1}$. So $x$ is central exactly when $a_{hgh^{-1}} = a_g$ for all $g$ and $h$, that is, when $g \mapsto a_g$ is constant on each conjugacy class (@def:act-conjugacy-class). The class sums are a basis of these $x$, so $r$ is the number of classes.
+By Maschke's theorem $\mathbb{C}[G]$ is a semisimple $\mathbb{C}$-algebra. By @cor:artw-closed it is $\prod_{i=1}^{r} M_{n_i}(\mathbb{C})$ for some $r$, with $|G| = \sum n_i^2$. The center of $M_n(\mathbb{C})$ is $\mathbb{C} I$ (@prop:rng-matrix-center), so the center of the product has dimension $r$. Let $x = \sum_g a_g g$. For $h \in G$, $hxh^{-1} = \sum_g a_g \, hgh^{-1}$. Since $G$ spans $\mathbb{C}[G]$, $x$ is central exactly when it commutes with each $h \in G$. As $G$ is a basis, this holds exactly when $a_{hgh^{-1}} = a_g$ for all $g$ and $h$, that is, when $g \mapsto a_g$ is constant on each conjugacy class (@def:act-conjugacy-class). The class sums are a basis of these $x$, so $r$ is the number of classes.
 :::
 
 The trivial module gives one $n_i = 1$. For $S_3$, with $3$ classes, $6 = 1 + n_2^2 + n_3^2$ forces $1 + 1 + 4$. The groups $D_4$ and $Q_8$ both have $5$ classes, of sizes $1, 1, 2, 2, 2$. Then $8 = 1 + n_2^2 + \dots + n_5^2$ forces $8 = 1 + 1 + 1 + 1 + 4$, so
@@ -112,44 +112,37 @@ if g.CenterDim() != len(sums) {
 return sums
 ```
 
-For an abelian group $G = C_{n_1} \times \dots \times C_{n_k}$ the ring $\mathbb{Q}[G]$ is commutative, so all its factors are fields. Each factor $K$ is spanned by the image of $G$, a finite subgroup of $K^\times$. This subgroup is cyclic (@prop:fab-field-cyclic), say of order $d$, so $K \cong \mathbb{Q}(\zeta_d)$. Count the ring maps $\mathbb{Q}[G] \to \mathbb{C}$. They are the group maps $G \to \mathbb{C}^\times$, which send each generator of $C_{n_i}$ to an $n_i$-th root of unity. So they form a group isomorphic to $G$, and the maps with image of order $d$ are as many as the elements of order $d$. On the other side, each such map factors through one field $\mathbb{Q}(\zeta_d)$, which has $\varphi(d)$ embeddings in $\mathbb{C}$. So $\mathbb{Q}(\zeta_d)$ occurs $a_d$ times, where $a_d \varphi(d)$ is the number of elements of order $d$ in $G$.
+For an abelian group $G = C_{n_1} \times \dots \times C_{n_k}$ the ring $\mathbb{Q}[G]$ is commutative, so all its factors are fields. Each factor $K$ is spanned by the image of $G$, a finite subgroup of $K^\times$. This subgroup is cyclic (@prop:fab-field-cyclic), say of order $d$, so $K = \mathbb{Q}(\zeta)$ for a primitive $d$-th root of unity $\zeta \in K$. As $\Phi_d$ is irreducible (@thm:cycl-irreducible), $K \cong \mathbb{Q}(\zeta_d)$. Count the ring maps $\mathbb{Q}[G] \to \mathbb{C}$. They are the group maps $G \to \mathbb{C}^\times$, which send each generator of $C_{n_i}$ to an $n_i$-th root of unity. So they form a group isomorphic to $G$, and the maps with image of order $d$ are as many as the elements of order $d$. On the other side, each such map factors through one field $\mathbb{Q}(\zeta_d)$, which has $\varphi(d)$ embeddings in $\mathbb{C}$. So $\mathbb{Q}(\zeta_d)$ occurs $a_d$ times, where $a_d \varphi(d)$ is the number of elements of order $d$ in $G$.
 
 ::: algorithm alg:artw-blocks (Blocks of small group algebras)
 Input: an abelian group $G = C_{n_1} \times \dots \times C_{n_k}$, or $G = S_3$. Output: the factors of $\mathbb{Q}[G]$.
 
 1. if $G$ is abelian: for each $d$, let $a_d$ be the number of elements of order $d$ divided by $\varphi(d)$, and return the factors $\mathbb{Q}(\zeta_d)^{a_d}$
 2. if $G = S_3$: form $e_1 = \tfrac{1}{6} \sum_g g$, $e_2 = \tfrac{1}{6} \sum_g \operatorname{sgn}(g) g$ and $e_3 = 1 - e_1 - e_2$, and return the blocks $\mathbb{Q}[S_3] e_i$
-3. check that the dimensions add up to $|G|$
+3. check the result: for abelian $G$, $a_d$ is also the number of cyclic subgroups of order $d$, since each has $\varphi(d)$ generators; for $G = S_3$, the dimensions add up to $|G|$
 :::
 
-The function `AbelianQ` does step 1, and `CyclicQ` compares it with `Dims` of `examples/A6/semisimple`. For $C_3 \times C_3$ it returns $\mathbb{Q} \times \mathbb{Q}(\zeta_3)^4$, since $8$ elements have order $3$ and $\varphi(3) = 2$.
+The function `AbelianQ` does step 1. For $C_3 \times C_3$ it returns $\mathbb{Q} \times \mathbb{Q}(\zeta_3)^4$, since $8$ elements have order $3$ and $\varphi(3) = 2$. For step 3 it counts the cyclic subgroups separately and compares the two sorted lists of degrees $\varphi(d)$. `CyclicQ` compares the sorted degrees with those from `Dims` of `examples/A6/semisimple`.
 
 ```go file=examples/A6/wedderburn/wedderburn.go region=abelian
-count := map[int]int{} // count[d] = the number of elements of order d
 order := 1
 for _, n := range ns {
     order *= n
 }
+count := map[int]int{} // count[d] = the number of elements of order d
 for x := range order {
-    d, y := 1, x
-    for _, n := range ns {
-        a := y % n
-        y /= n
-        m := n / gcd(a, n) // the order of a in Z/n
-        d = d / gcd(d, m) * m
-    }
-    count[d]++
+    count[elemOrder(x, ns)]++
 }
-blocks, dim := map[int]int{}, 0
+blocks := map[int]int{}
 for d, c := range count {
     if c%phi(d) != 0 {
         panic("wedderburn: phi(d) does not divide the count")
     }
     blocks[d] = c / phi(d)
-    dim += blocks[d] * phi(d)
 }
-if dim != order {
-    panic("wedderburn: the dimensions do not add up to |G|")
+err := sameDegrees(degrees(blocks), degrees(cyclicSubgroups(ns)))
+if err != nil {
+    panic(err)
 }
 return blocks
 ```
