@@ -1,7 +1,7 @@
 ---
 title: Toán tử Laplace và hàm điều hòa
 source: content/N2-multivariable-calculus/06-higher-derivatives/06-hder-laplacian.md
-source_hash: "d15cec80"
+source_hash: "9e86acfb"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Một tổ hợp các đạo hàm riêng cấp hai xuất hiện khắp nơi tro
 ::: definition def:laplacian (Toán tử Laplace)
 Cho $U \subseteq \mathbb{R}^n$ mở và $f \colon U \to \mathbb{R}$ thuộc lớp $C^2$. **Toán tử Laplace** của $f$ là hàm
 $$ \Delta f = \frac{\partial^2 f}{\partial x_1^2} + \dots + \frac{\partial^2 f}{\partial x_n^2} = \operatorname{tr} H_f . $$
+:::
+
+::: lean def:laplacian
 :::
 
 ::: definition def:harmonic (Hàm điều hòa)

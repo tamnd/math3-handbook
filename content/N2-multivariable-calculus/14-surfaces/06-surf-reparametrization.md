@@ -39,6 +39,9 @@ $$ f\big( \mathbf{r}(\boldsymbol{\phi}(s, t)) \big) \, \big| \det D\boldsymbol{\
 By the change of variables theorem (@thm:change-of-variables), its integral over $\tilde{D}$ is the integral of $g$ over $\boldsymbol{\phi}(\tilde{D}) = D$.
 :::
 
+::: lean thm:surface-area-reparametrization
+:::
+
 The area element transforms as $d\tilde{S} = dS$: the factor $|\det D\boldsymbol{\phi}|$ of the lemma is the same factor by which $\boldsymbol{\phi}$ stretches the area of the parameter domain, and the change of variables theorem removes it.
 
 ## Flux

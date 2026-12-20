@@ -1,7 +1,7 @@
 ---
 title: Hàm thuần nhất và đồng nhất thức Euler
 source: content/N2-multivariable-calculus/05-chain-rule/05-chain-homogeneous.md
-source_hash: "cfbaa37e"
+source_hash: "e30f1cd1"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ Trước hết giả sử $f$ thuần nhất bậc $k$. Khi đó $f(t\mathbf{x})
 Ngược lại, giả sử có @eq:chain-euler. Đặt $\psi(t) = t^{-k} f(t\mathbf{x})$ với $t > 0$. Theo quy tắc tích và @eq:chain-euler tại điểm $t\mathbf{x}$,
 $$ \psi'(t) = -k t^{-k-1} f(t\mathbf{x}) + t^{-k} \, \nabla f(t\mathbf{x}) \cdot \mathbf{x} = t^{-k-1} \big( (t\mathbf{x}) \cdot \nabla f(t\mathbf{x}) - k f(t\mathbf{x}) \big) = 0 . $$
 Theo @prop:zero-derivative-constant, $\psi$ không đổi trên $(0, \infty)$, nên $\psi(t) = \psi(1) = f(\mathbf{x})$, tức là $f(t\mathbf{x}) = t^k f(\mathbf{x})$.
+:::
+
+::: lean prop:euler-homogeneous
 :::
 
 ::: example ex:chain-cobb-douglas (Đồng nhất thức Euler trong kinh tế học)

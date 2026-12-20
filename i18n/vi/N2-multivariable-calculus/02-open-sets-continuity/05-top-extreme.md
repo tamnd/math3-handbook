@@ -1,7 +1,7 @@
 ---
 title: Giá trị lớn nhất, nhỏ nhất và tính liên tục đều
 source: content/N2-multivariable-calculus/02-open-sets-continuity/05-top-extreme.md
-source_hash: "f3236ff0"
+source_hash: "5124a2b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $K \subseteq \mathbb{R}^n$ compact và khác rỗng, và cho $f \colon K \to
 Trước hết, $f$ bị chặn trên trên $K$. Nếu không, có các điểm $\mathbf{x}_k \in K$ với $f(\mathbf{x}_k) > k$. Vì $K$ compact, một dãy con $\mathbf{x}_{k_j}$ hội tụ tới một $\mathbf{x} \in K$ nào đó. Theo tính liên tục $f(\mathbf{x}_{k_j}) \to f(\mathbf{x})$, nhưng $f(\mathbf{x}_{k_j}) > k_j \to \infty$, mâu thuẫn.
 
 Đặt $M = \sup_{K} f$. Với mỗi $k$ có một $\mathbf{x}_k \in K$ với $f(\mathbf{x}_k) > M - 1/k$. Một dãy con hội tụ tới một $\mathbf{q} \in K$ nào đó, và khi đó $f(\mathbf{q}) = \lim f(\mathbf{x}_{k_j}) \ge M$. Vậy $f(\mathbf{q}) = M$. Áp dụng điều này cho $-f$ để được $\mathbf{p}$.
+:::
+
+::: lean thm:extreme-value-rn
 :::
 
 ::: example ex:top-extreme-sphere (Giá trị lớn nhất và nhỏ nhất trên mặt cầu đơn vị)

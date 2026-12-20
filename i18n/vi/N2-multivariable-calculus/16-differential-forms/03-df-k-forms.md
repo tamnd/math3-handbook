@@ -1,7 +1,7 @@
 ---
 title: Dạng bậc cao
 source: content/N2-multivariable-calculus/16-differential-forms/03-df-k-forms.md
-source_hash: "b06713a5"
+source_hash: "a592f3ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Ma trận này giữ lại các hàng $i_1, \dots, i_k$ của ma trận $n \time
 Cho $k \ge 1$. Một **dạng vi phân** bậc $k$, hay một $k$-dạng, trên $U$ là một biểu thức
 $$ \omega = \sum_{I} a_I \, dx_I , $$
 trong đó tổng chạy trên các danh sách tăng $I$ có độ dài $k$ và các hệ số $a_I$ là các hàm trên $U$. Tại một điểm $\mathbf{x}$, nó biến $k$ vectơ thành số $\omega(\mathbf{x})(\mathbf{v}_1, \dots, \mathbf{v}_k) = \sum_I a_I(\mathbf{x}) \, dx_I(\mathbf{v}_1, \dots, \mathbf{v}_k)$. Một $0$-dạng là một hàm trên $U$.
+:::
+
+::: lean def:k-form
 :::
 
 Có $\binom{n}{k}$ danh sách tăng có độ dài $k$, nên một $k$-dạng trên $\mathbb{R}^n$ có $\binom{n}{k}$ hệ số, và với $k > n$ thì $k$-dạng duy nhất là 0. Theo các quy tắc của định thức (@def:determinant), $\omega(\mathbf{x})$ tuyến tính theo từng vectơ, nó đổi dấu khi hai vectơ đổi chỗ cho nhau, và nó bằng 0 khi hai vectơ bằng nhau. Dạng $dx_1 \wedge \dots \wedge dx_n$ bậc $n$ cho định thức của $n$ vectơ, tức thể tích có dấu của hình hộp của chúng.

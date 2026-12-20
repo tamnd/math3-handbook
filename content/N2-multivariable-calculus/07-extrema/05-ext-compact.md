@@ -14,6 +14,9 @@ Let $K \subseteq \mathbb{R}^n$ be compact and not empty, and let $f \colon K \to
 The values exist by @thm:extreme-value-rn. Let $f(\mathbf{q})$ be the largest value. If $\mathbf{q}$ is an interior point of $K$ (@def:interior), there is a ball $B(\mathbf{q}, r) \subseteq K$. On this open ball, $f$ has a local maximum at $\mathbf{q}$, so $\nabla f(\mathbf{q}) = \mathbf{0}$ by @thm:fermat-rn. If $\mathbf{q}$ is not an interior point, each ball around $\mathbf{q}$ meets the complement of $K$, and it holds $\mathbf{q}$, a point of $K$. So $\mathbf{q} \in \partial K$ (@def:boundary). The same argument works for the smallest value.
 :::
 
+::: lean prop:ext-candidates
+:::
+
 This gives a method in three steps.
 
 1. Find the critical points of $f$ in the interior of $K$, and the values of $f$ there.

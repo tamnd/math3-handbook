@@ -1,7 +1,7 @@
 ---
 title: Ràng buộc bất đẳng thức
 source: content/N2-multivariable-calculus/09-lagrange/05-lag-inequality.md
-source_hash: "1c51ac4d"
+source_hash: "8a03c1c0"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $f$ và $g$ thuộc lớp $C^1$ trên một tập mở $U$ của $\mathbb{R}
 Một cực đại địa phương trên $D$ là một cực đại địa phương trên tập nhỏ hơn $\{g = c\}$, nên @thm:lagrange-one-constraint cho số $\lambda$. Giả sử $\lambda < 0$, và đi từ $\mathbf{a}$ vào trong miền theo $-\nabla g(\mathbf{a})$: đặt $\mathbf{x}(t) = \mathbf{a} - t \nabla g(\mathbf{a})$, $\psi(t) = g(\mathbf{x}(t))$ và $\varphi(t) = f(\mathbf{x}(t))$. Theo quy tắc dây chuyền,
 $$ \psi'(0) = -\lVert \nabla g(\mathbf{a}) \rVert^2 < 0 , \qquad \varphi'(0) = -\nabla f(\mathbf{a}) \cdot \nabla g(\mathbf{a}) = -\lambda \lVert \nabla g(\mathbf{a}) \rVert^2 > 0 . $$
 Một hàm có đạo hàm âm tại 0 thì nhỏ hơn giá trị của nó tại 0 với $t > 0$ nhỏ, và có đạo hàm dương thì lớn hơn. Vậy với $t > 0$ nhỏ, ta có $g(\mathbf{x}(t)) < c$, nên $\mathbf{x}(t)$ nằm trong $D$, và $f(\mathbf{x}(t)) > f(\mathbf{a})$. Điều này sai tại một cực đại địa phương trên $D$, nên $\lambda \ge 0$. Với cực tiểu, dùng $-f$.
+:::
+
+::: lean prop:lag-boundary-sign
 :::
 
 Dấu này có ý nghĩa đơn giản. Gradient $\nabla g$ hướng ra ngoài miền, vì $g$ tăng theo hướng của nó. Tại một cực đại trên mép, $f$ không được tăng khi đi vào trong miền, nên $\nabla f$ cũng hướng ra ngoài miền, hoặc bằng không.

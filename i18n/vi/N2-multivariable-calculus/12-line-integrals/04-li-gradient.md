@@ -1,7 +1,7 @@
 ---
 title: Định lý gradient
 source: content/N2-multivariable-calculus/12-line-integrals/04-li-gradient.md
-source_hash: "8e5fc7ab"
+source_hash: "2b19ae4f"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Tại hai đầu của khoảng, đạo hàm của $\boldsymbol{\gamma}$ là đ�
 Bây giờ cho $\boldsymbol{\gamma}$ trơn từng khúc với phân hoạch $t_0 < t_1 < \dots < t_k$. Áp dụng trường hợp thứ nhất cho mỗi khúc rồi cộng lại:
 $$ \int_{\boldsymbol{\gamma}} \nabla f \cdot d\mathbf{r} = \sum_{i=1}^k \big( f(\boldsymbol{\gamma}(t_i)) - f(\boldsymbol{\gamma}(t_{i-1})) \big) = f(\boldsymbol{\gamma}(t_k)) - f(\boldsymbol{\gamma}(t_0)) . $$
 Tổng này rút gọn liên tiếp: mỗi giá trị ở giữa được cộng một lần và trừ đi một lần. Nếu $\boldsymbol{\gamma}$ đóng, hai đầu bằng nhau, và kết quả bằng 0.
+:::
+
+::: lean thm:gradient-theorem
 :::
 
 @fig:li-gradient-contours cho thấy định lý hoạt động như thế nào. Gradient trực giao với các đường mức của $f$ và chỉ về phía các giá trị cao hơn. Trong mỗi khoảng thời gian ngắn, một đường cong nhận thêm $\nabla f \cdot \boldsymbol{\gamma}' \, dt$, đó là độ thay đổi của $f$ dọc theo khúc ngắn đó. Tổng lượng nhận thêm là độ thay đổi của $f$ từ điểm đầu đến điểm cuối, và nó không phụ thuộc vào đường đi giữa hai điểm đó.

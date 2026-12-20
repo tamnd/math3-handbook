@@ -10,6 +10,9 @@ To integrate a $k$-form we need a set of dimension $k$ with a direction. The sim
 Let $k \ge 1$. A **singular cube** of dimension $k$ in $U$, or a singular $k$-cube, is a smooth map $c \colon [0, 1]^k \to U$. Smooth means that $c$ extends to a smooth map on an open set that contains $[0, 1]^k$. A singular $0$-cube is a point of $U$. A **chain of cubes** is a formal sum $m_1 c_1 + \dots + m_r c_r$ of singular $k$-cubes with integer coefficients.
 :::
 
+::: lean def:singular-cube
+:::
+
 The word singular says that $c$ need not be one to one: the image can be a curve, or a point. A curve on $[0, 1]$ is a singular 1-cube, and a surface patch on the unit square is a singular 2-cube. The identity map $I^k$ of $[0, 1]^k$ is a singular $k$-cube in $\mathbb{R}^k$.
 
 ::: definition def:integral-form-cube (Integral of a form over a cube)

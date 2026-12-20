@@ -22,6 +22,9 @@ $$ \int_{\boldsymbol{\gamma}} \nabla f \cdot d\mathbf{r} = \sum_{i=1}^k \big( f(
 The sum telescopes: each inner value is added once and taken away once. If $\boldsymbol{\gamma}$ is closed, the two ends are equal, and the result is 0.
 :::
 
+::: lean thm:gradient-theorem
+:::
+
 @fig:li-gradient-contours shows the theorem at work. The gradient is orthogonal to the level curves of $f$ and points to higher values. A curve gains $\nabla f \cdot \boldsymbol{\gamma}' \, dt$ in each short time, which is the change of $f$ along that short piece. The total gain is the change of $f$ from the start to the end, and it does not depend on the path between them.
 
 ::: figure fig:li-gradient-contours {fig=n2-gradient-field-contours width=0.85}

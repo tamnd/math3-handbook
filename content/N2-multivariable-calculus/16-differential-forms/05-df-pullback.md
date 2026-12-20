@@ -41,6 +41,9 @@ Now let $\omega = a \, dy_I$. Then $\boldsymbol{\varphi}^{*} \omega = (a \circ \
 $$ d(\boldsymbol{\varphi}^{*} \omega) = d(a \circ \boldsymbol{\varphi}) \wedge d\varphi_{i_1} \wedge \dots \wedge d\varphi_{i_k} = \boldsymbol{\varphi}^{*}(da) \wedge \boldsymbol{\varphi}^{*}(dy_I) = \boldsymbol{\varphi}^{*}(da \wedge dy_I) = \boldsymbol{\varphi}^{*}(d\omega) . $$
 :::
 
+::: lean thm:pullback-commutes-d
+:::
+
 ## Change of variables
 
 Let $m = n$. A form of degree $n$ on $V$ is $g \, dy_1 \wedge \dots \wedge dy_n$. Part 3 of @prop:df-wedge-rules on the vectors $\mathbf{e}_1, \dots, \mathbf{e}_n$ gives $d\varphi_1 \wedge \dots \wedge d\varphi_n = \det D\boldsymbol{\varphi} \; dx_1 \wedge \dots \wedge dx_n$, and so

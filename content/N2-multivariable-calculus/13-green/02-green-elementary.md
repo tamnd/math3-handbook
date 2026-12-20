@@ -12,6 +12,9 @@ A set $D \subseteq \mathbb{R}^2$ is an **elementary region** if it has the three
 3. The boundary of $D$ is a piecewise $C^1$ closed curve.
 :::
 
+::: lean def:elementary-region
+:::
+
 A disc, a triangle, a rectangle and the region between the graphs of $y = x^2$ and $y = x$ for $0 \le x \le 1$ are elementary regions. @fig:green-elementary shows the last one described in both ways. An annulus is not one, because a vertical line through its hole meets it in two segments.
 
 ::: figure fig:green-elementary {fig=n2-green-elementary width=0.95}

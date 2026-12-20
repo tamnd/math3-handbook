@@ -13,6 +13,9 @@ where the coefficients $a_1, \dots, a_n$ are functions on $U$. The form is of cl
 $$ \omega(\mathbf{x})(\mathbf{v}) = a_1(\mathbf{x}) \, v_1 + a_2(\mathbf{x}) \, v_2 + \dots + a_n(\mathbf{x}) \, v_n . $$ {#eq:df-one-form-value}
 :::
 
+::: lean def:differential-1-form
+:::
+
 In particular $dx_i(\mathbf{v}) = v_i$: the form $dx_i$ takes a vector to its $i$-th coordinate. At each point, $\omega(\mathbf{x})$ is a linear function on $\mathbb{R}^n$, a row vector, where a vector field gives a column vector.
 
 The first example is the differential of a function. Let $f$ be of class $C^1$ on $U$. Its [differential]{.idx} is the 1-form

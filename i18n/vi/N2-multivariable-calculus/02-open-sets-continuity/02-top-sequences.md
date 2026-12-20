@@ -1,7 +1,7 @@
 ---
 title: Dãy trong $\mathbb{R}^n$
 source: content/N2-multivariable-calculus/02-open-sets-continuity/02-top-sequences.md
-source_hash: "5805dfbc"
+source_hash: "a41df1da"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Một dãy $(\mathbf{x}_k)$ trong $\mathbb{R}^n$ hội tụ tới $\mathbf{a}$ k
 Với mỗi $i$, @eq:rn-coordinate-bound cho $|x_{k,i} - a_i| \le \lVert \mathbf{x}_k - \mathbf{a} \rVert$. Vậy nếu $\mathbf{x}_k \to \mathbf{a}$, mỗi tọa độ hội tụ, theo định lý kẹp (@thm:squeeze). Ngược lại, chuẩn Euclid không vượt quá chuẩn 1 (@eq:rn-norm-inequalities), nên
 $$ \lVert \mathbf{x}_k - \mathbf{a} \rVert \le |x_{k,1} - a_1| + \dots + |x_{k,n} - a_n| . $$
 Nếu mỗi tọa độ hội tụ, vế phải là tổng của $n$ dãy dần tới 0, nên nó dần tới 0, và $\mathbf{x}_k \to \mathbf{a}$ theo định lý kẹp.
+:::
+
+::: lean prop:coordinatewise-convergence
 :::
 
 ::: example ex:top-sequence-limits (Giới hạn trong $\mathbb{R}^3$)

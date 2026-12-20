@@ -1,7 +1,7 @@
 ---
 title: Các lớp $C^k$ và $C^\infty$
 source: content/N2-multivariable-calculus/06-higher-derivatives/03-hder-classes.md
-source_hash: "de3d2642"
+source_hash: "8b44d7a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ Ta dùng quy nạp theo $k$; trường hợp $k = \infty$ suy ra từ các trư�
 2. Theo quy tắc dây chuyền ở dạng cổ điển (@eq:chain-classical), mỗi thành phần $g_l \circ \mathbf{f}$ có các đạo hàm riêng
 $$ \partial_i (g_l \circ \mathbf{f}) = \sum_{q=1}^{m} \big( (\partial_q g_l) \circ \mathbf{f} \big) \, \partial_i f_q . $$
 Ở đây $\partial_q g_l$ thuộc lớp $C^{k-1}$ trên $V$ và $\mathbf{f}$ thuộc lớp $C^{k-1}$, nên $(\partial_q g_l) \circ \mathbf{f}$ thuộc lớp $C^{k-1}$ theo giả thiết quy nạp. Các hàm $\partial_i f_q$ thuộc lớp $C^{k-1}$. Theo phần 1 với $k - 1$, tổng các tích thuộc lớp $C^{k-1}$. Vậy $g_l \circ \mathbf{f}$ thuộc lớp $C^k$.
+:::
+
+::: lean prop:hder-ck-rules
 :::
 
 Với các hàm thuộc lớp $C^k$, thứ tự lấy đạo hàm không quan trọng, với mọi thứ tự đến cấp $k$.

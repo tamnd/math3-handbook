@@ -11,6 +11,9 @@ Let $\mathbf{F} = (P, Q, R)$ be a vector field of class $C^1$ on an open set $U 
 $$ \operatorname{curl} \mathbf{F} = \Big( \frac{\partial R}{\partial y} - \frac{\partial Q}{\partial z}, \ \frac{\partial P}{\partial z} - \frac{\partial R}{\partial x}, \ \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \Big) \quad \text{on } U . $$ {#eq:sg-curl}
 :::
 
+::: lean def:curl
+:::
+
 ::: definition def:divergence (Divergence)
 Let $\mathbf{F} = (F_1, \dots, F_n)$ be a vector field of class $C^1$ on an open set $U \subseteq \mathbb{R}^n$. The [divergence]{.idx} of $\mathbf{F}$ is the function
 $$ \operatorname{div} \mathbf{F} = \frac{\partial F_1}{\partial x_1} + \dots + \frac{\partial F_n}{\partial x_n} \quad \text{on } U . $$

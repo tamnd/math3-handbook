@@ -38,6 +38,9 @@ Let $f \colon U \to \mathbb{R}$ be differentiable, and let $\boldsymbol{\gamma} 
 The function $t \mapsto f(\boldsymbol{\gamma}(t))$ is constant, so its derivative is 0. By @eq:chain-along-curve this derivative is $\nabla f(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t)$.
 :::
 
+::: lean prop:chain-gradient-level-set
+:::
+
 In @fig:chain-curve (a) the gradients of $f$ point across the ellipses, and the velocity of a curve along an ellipse would be orthogonal to them. Chapter 8 shows that near a point where $\nabla f \ne \mathbf{0}$, a level set in the plane is a curve, so such curves exist.
 
 ## Implicit differentiation

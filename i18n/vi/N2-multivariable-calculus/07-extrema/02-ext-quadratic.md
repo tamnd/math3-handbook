@@ -1,7 +1,7 @@
 ---
 title: Dạng toàn phương
 source: content/N2-multivariable-calculus/07-extrema/02-ext-quadratic.md
-source_hash: "244db435"
+source_hash: "49a8f351"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ Giả sử $D > 0$. Khi đó $ac > b^2 \ge 0$, nên $a \ne 0$. Với $(h, k) \ne
 Giả sử $D < 0$. Nếu $a \ne 0$, thì $a Q(1, 0) = a^2 > 0$ và $a Q(-b, a) = 0 + D a^2 < 0$, nên $Q$ nhận cả hai dấu. Nếu $a = 0$, thì $D = -b^2 < 0$ cho $b \ne 0$, và $Q(h, 1) = 2bh + c$ nhận cả hai dấu khi $h$ chạy trên $\mathbb{R}$.
 
 Giả sử $D = 0$. Nếu $a \ne 0$, thì $aQ(h, k) = (ah + bk)^2 \ge 0$, nên $Q$ cùng dấu với $a$ hoặc bằng 0, và $Q(-b, a) = 0$. Nếu $a = 0$, thì $b = 0$, nên $Q = ck^2$, dạng này có một dấu và bằng 0 tại $(1, 0)$.
+:::
+
+::: lean prop:ext-two-by-two-forms
 :::
 
 Các trị riêng cho cùng kết quả. Theo @thm:trace-det-eigenvalues, hai trị riêng của $A$ có tích là $D$ và tổng là $a + c$, tức là vết. Nếu $D > 0$, chúng cùng dấu, đó là dấu của vết, và cũng là dấu của $a$. Nếu $D < 0$, chúng trái dấu.

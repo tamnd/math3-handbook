@@ -6,6 +6,9 @@ title: Parametrized curves
 A **parametrized curve** in $\mathbb{R}^n$ is a continuous map $\boldsymbol{\gamma} \colon I \to \mathbb{R}^n$ on an interval $I$ of $\mathbb{R}$. Its coordinates are the functions $\gamma_1, \dots, \gamma_n \colon I \to \mathbb{R}$ with $\boldsymbol{\gamma}(t) = (\gamma_1(t), \dots, \gamma_n(t))$. The set $\boldsymbol{\gamma}(I)$ is the [trace]{.idx} of the curve.
 :::
 
+::: lean def:parametrized-curve
+:::
+
 When $I = [0, 1]$ a parametrized curve is a path in the sense of @def:path-connected. We say curve for short. The variable $t$ is the parameter; in many examples it is the time.
 
 A curve is more than its trace. The curves $(\cos t, \sin t)$ and $(\cos 2t, \sin 2t)$ for $0 \le t \le 2\pi$ have the same trace, the unit circle, but the second goes around twice and twice as fast. The curve $(\cos t, -\sin t)$ goes around in the other direction.

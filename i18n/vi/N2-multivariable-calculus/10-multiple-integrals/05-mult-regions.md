@@ -1,7 +1,7 @@
 ---
 title: Miền nằm giữa hai đồ thị
 source: content/N2-multivariable-calculus/10-multiple-integrals/05-mult-regions.md
-source_hash: "d225f3d3"
+source_hash: "d04387f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ Nếu $D$ thuộc loại 2, thì $\iint_D f \, dA = \int_c^d \int_{p(y)}^{q(y)} 
 Chọn $c$ và $d$ với $c \le g$ và $h \le d$ trên $[a, b]$; chúng tồn tại vì $g$ và $h$ bị chặn. Khi đó $D$ nằm trong hộp $Q = [a, b] \times [c, d]$. Hàm $f_D$ của @def:integral-over-region khả tích trên $Q$. Cố định $x$ trong $[a, b]$. Hàm $y \mapsto f_D(x, y)$ bằng $f(x, y)$ trên $[g(x), h(x)]$ và bằng 0 ở phần còn lại của $[c, d]$. Nó bị chặn, và liên tục trừ có thể tại hai điểm $g(x)$ và $h(x)$, nên nó khả tích theo @thm:mult-integrable-content-zero, với
 $$ \int_c^d f_D(x, y) \, dy = \int_{g(x)}^{h(x)} f(x, y) \, dy . $$
 Vậy các giả thiết của @thm:fubini-box thỏa mãn với $f_D$, $A = [a, b]$ và $B = [c, d]$, và định lý đó cho @eq:mult-fubini-type-1. Loại 2 được chứng minh tương tự, với vai trò của $x$ và $y$ đổi cho nhau.
+:::
+
+::: lean thm:fubini-region
 :::
 
 Với $f = 1$, định lý cho diện tích $v(D) = \int_a^b \big( h(x) - g(x) \big) dx$, công thức của N1 cho diện tích giữa hai đồ thị.

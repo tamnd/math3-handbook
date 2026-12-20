@@ -1,7 +1,7 @@
 ---
 title: Tập compact
 source: content/N2-multivariable-calculus/02-open-sets-continuity/03-top-compact.md
-source_hash: "9051fc22"
+source_hash: "d970995a"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Các số hạng nằm trong một hình lập phương $Q_0 = [-R, R]^n$ cạnh
 Chọn $k_1$ với $\mathbf{x}_{k_1} \in Q_1$, rồi $k_2 > k_1$ với $\mathbf{x}_{k_2} \in Q_2$, và cứ thế. Điều này làm được vì mỗi $Q_j$ chứa các số hạng có chỉ số lớn tùy ý. Với mỗi tọa độ $i$, các cạnh của các hình lập phương theo hướng $i$ tạo thành các khoảng đóng lồng nhau có độ dài dần tới 0. Theo @prop:reals-nested-intervals chúng có đúng một điểm chung $a_i$. Điểm $\mathbf{a} = (a_1, \dots, a_n)$ nằm trong mỗi hình lập phương $Q_j$. Hai điểm của một hình lập phương cạnh $s$ có khoảng cách không vượt quá $\sqrt{n} \, s$, độ dài đường chéo của nó. Vậy
 $$ \lVert \mathbf{x}_{k_j} - \mathbf{a} \rVert \le \sqrt{n} \, \frac{L}{2^j} \to 0 , $$
 và dãy con $(\mathbf{x}_{k_j})$ hội tụ tới $\mathbf{a}$.
+:::
+
+::: lean thm:bolzano-weierstrass-rn
 :::
 
 ::: figure fig:top-boxes-bw {fig=n2-boxes-bw width=0.65}

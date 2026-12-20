@@ -1,7 +1,7 @@
 ---
 title: Trường góc và số vòng quấn
 source: content/N2-multivariable-calculus/12-line-integrals/06-li-winding.md
-source_hash: "a596924f"
+source_hash: "394829db"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Mục này nghiên cứu một trường trên mặt phẳng bỏ đi gốc tọ
 ::: definition def:angle-field (Trường góc)
 **Trường góc** là trường vectơ trên $\mathbb{R}^2 \setminus \{\mathbf{0}\}$
 $$ \mathbf{A}(x, y) = \Big( \frac{-y}{x^2 + y^2}, \ \frac{x}{x^2 + y^2} \Big) . $$ {#eq:li-angle-field}
+:::
+
+::: lean def:angle-field
 :::
 
 Các mũi tên của nó đi quanh gốc tọa độ ngược chiều kim đồng hồ, và độ dài của chúng là $1/\lVert (x, y) \rVert$, nên chúng dài ở gần gốc tọa độ và ngắn ở xa (@fig:li-angle-field). Trường này thuộc lớp $C^1$, và nó đóng:

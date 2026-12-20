@@ -1,7 +1,7 @@
 ---
 title: Điểm tới hạn
 source: content/N2-multivariable-calculus/07-extrema/01-ext-critical.md
-source_hash: "68ae04b1"
+source_hash: "8833178c"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Cho $U \subseteq \mathbb{R}^n$ là tập mở, cho $f \colon U \to \mathbb{R}$, 
 Giả sử $f$ có cực đại địa phương tại $\mathbf{a}$, với số $\delta$. Vì $U$ mở, có một $r > 0$ sao cho $B(\mathbf{a}, r) \subseteq U$, và ta có thể lấy $r \le \delta$. Đặt $g(t) = f(\mathbf{a} + t\mathbf{e}_i)$ với $|t| < r$. Điểm $\mathbf{a} + t\mathbf{e}_i$ cách $\mathbf{a}$ một khoảng $|t|$, nên $g(t) \le g(0)$ với $|t| < r$. Vậy $g$ có cực đại địa phương tại điểm trong 0 của khoảng xác định của nó. Đạo hàm $g'(0)$ là giới hạn của $\big(f(\mathbf{a} + t\mathbf{e}_i) - f(\mathbf{a})\big)/t$, tức là $\partial_i f(\mathbf{a})$ (@def:partial-derivative). Theo quy tắc Fermat (@thm:fermat-extremum), $g'(0) = 0$. Đó là phần 1.
 
 Nếu $f$ khả vi tại $\mathbf{a}$, mọi đạo hàm riêng đều tồn tại tại đó, và chúng là các thành phần của $\nabla f(\mathbf{a})$ (@def:gradient). Theo phần 1, chúng đều bằng không. Khi đó $D_{\mathbf{u}} f(\mathbf{a}) = \nabla f(\mathbf{a}) \cdot \mathbf{u} = 0$. Tại một cực tiểu địa phương, áp dụng cùng lập luận cho $-f$.
+:::
+
+::: lean thm:fermat-rn
 :::
 
 Định lý cho một danh sách ngắn các ứng viên cho cực trị địa phương. Ta đặt tên cho các điểm đó, như trong N1.

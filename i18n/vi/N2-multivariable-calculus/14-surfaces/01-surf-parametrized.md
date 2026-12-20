@@ -1,7 +1,7 @@
 ---
 title: Mặt tham số hóa
 source: content/N2-multivariable-calculus/14-surfaces/01-surf-parametrized.md
-source_hash: "c7c0e814"
+source_hash: "09bf5565"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một đường cong có một tham số $t$, chạy trên một khoảng. Một
 Cho $D \subseteq \mathbb{R}^2$ là một tập đóng, bị chặn và đo được Jordan. Một **mặt tham số hóa** với miền tham số $D$ là một ánh xạ $\mathbf{r} \colon U \to \mathbb{R}^3$ thuộc lớp $C^1$ trên một tập mở $U$ chứa $D$, mà ta dùng các giá trị của nó trên $D$. Ta viết
 $$ \mathbf{r}(u, v) = \big( x(u, v), \ y(u, v), \ z(u, v) \big) , $$
 và ta gọi ảnh $S = \mathbf{r}(D)$ là mặt mà $\mathbf{r}$ tham số hóa.
+:::
+
+::: lean def:parametrized-surface
 :::
 
 Ta cũng gọi một mặt tham số hóa là một [mảnh]{.idx}, vì ảnh của nó thường là một mảnh của một mặt lớn hơn.

@@ -10,6 +10,9 @@ $$ \iint_S f \, dS = \iint_D f\big( \mathbf{r}(u, v) \big) \, \lVert \mathbf{r}_
 For a surface made of finitely many patches whose images meet only along their edges, it is the sum of the integrals over the patches.
 :::
 
+::: lean def:surface-integral-scalar
+:::
+
 The integrand on the right is continuous on $D$, so the integral exists. For $f = 1$ we get the area of @def:surface-area. The surface integral has the rules of the integrals of Chapter 10. It is linear in $f$, it is not negative when $f \ge 0$, and it lies between $\min f \cdot \operatorname{area}(S)$ and $\max f \cdot \operatorname{area}(S)$. We prove in @sec:surf-reparametrization that it does not depend on the patch.
 
 With the surface integral we define the same quantities as for a region of the plane. The [average value]{.idx} of $f$ on $S$ is $\iint_S f \, dS / \operatorname{area}(S)$. A shell with the density $\rho$ has the mass $M = \iint_S \rho \, dS$, and its centre of mass has the coordinates

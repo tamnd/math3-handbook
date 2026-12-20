@@ -1,7 +1,7 @@
 ---
 title: Hệ khung Frenet và độ xoắn
 source: content/N2-multivariable-calculus/03-curves/05-cur-frenet.md
-source_hash: "79eb099c"
+source_hash: "5d9a4941"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ $$ \mathbf{T}' = \kappa \mathbf{N} , \qquad \mathbf{N}' = -\kappa \mathbf{T} + \
 Phương trình thứ nhất là định nghĩa của $\mathbf{N}$, và phương trình thứ ba là định nghĩa của $\tau$. Với phương trình thứ hai ta viết $\mathbf{N}'$ trong cơ sở trực chuẩn, $\mathbf{N}' = (\mathbf{N}' \cdot \mathbf{T})\mathbf{T} + (\mathbf{N}' \cdot \mathbf{N})\mathbf{N} + (\mathbf{N}' \cdot \mathbf{B})\mathbf{B}$. Ta lấy đạo hàm các tích không đổi $\mathbf{N} \cdot \mathbf{T} = 0$, $\mathbf{N} \cdot \mathbf{N} = 1$ và $\mathbf{N} \cdot \mathbf{B} = 0$:
 $$ \mathbf{N}' \cdot \mathbf{T} = -\mathbf{N} \cdot \mathbf{T}' = -\kappa , \qquad \mathbf{N}' \cdot \mathbf{N} = 0 , \qquad \mathbf{N}' \cdot \mathbf{B} = -\mathbf{N} \cdot \mathbf{B}' = \tau . $$
 Đây là ba hệ số.
+:::
+
+::: lean thm:frenet-equations
 :::
 
 Dưới dạng ma trận, các phương trình nói rằng hệ khung quay theo một ma trận phản đối xứng:

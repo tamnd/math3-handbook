@@ -10,6 +10,9 @@ A weather map shows the wind with small arrows. At each place the arrow points w
 Let $U$ be an open set of $\mathbb{R}^n$. A **vector field** on $U$ is a map $\mathbf{F} \colon U \to \mathbb{R}^n$. It is continuous, or of class $C^1$, if the map $\mathbf{F}$ is continuous, or of class $C^1$.
 :::
 
+::: lean def:vector-field
+:::
+
 We draw a vector field by its arrows: at a point $\mathbf{p}$ we draw the vector $\mathbf{F}(\mathbf{p})$ with its tail at $\mathbf{p}$. The arrows of a real field are often too long for the picture, so we draw $c \, \mathbf{F}(\mathbf{p})$ with one fixed factor $c > 0$ for the whole picture. In the plane we write $\mathbf{F} = (P, Q)$, with two functions $P, Q \colon U \to \mathbb{R}$, and in space $\mathbf{F} = (P, Q, R)$.
 
 A vector field and a map $U \to \mathbb{R}^n$ are the same thing. The words show how we think of the map: a map sends a point to a point, and a vector field attaches an arrow to each point.

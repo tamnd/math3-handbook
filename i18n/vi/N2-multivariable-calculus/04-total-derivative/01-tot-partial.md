@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm riêng và đạo hàm theo hướng
 source: content/N2-multivariable-calculus/04-total-derivative/01-tot-partial.md
-source_hash: "6989a67e"
+source_hash: "c48d98aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Lấy một hàm hai biến $f$ và cố định giá trị $b$ của biến th�
 Cho $f \colon U \to \mathbb{R}$, cho $\mathbf{a} \in U$ và cho $1 \le i \le n$. **Đạo hàm riêng** của $f$ theo $x_i$ tại $\mathbf{a}$ là
 $$ \partial_i f(\mathbf{a}) = \lim_{t \to 0} \frac{f(\mathbf{a} + t\mathbf{e}_i) - f(\mathbf{a})}{t} , $$ {#eq:tot-partial}
 khi giới hạn tồn tại. Ta cũng viết $\frac{\partial f}{\partial x_i}(\mathbf{a})$, và với một hàm của $(x, y)$ ta viết $f_x$ và $f_y$ cho $\partial_1 f$ và $\partial_2 f$.
+:::
+
+::: lean def:partial-derivative
 :::
 
 Đặt $\varphi(t) = f(\mathbf{a} + t\mathbf{e}_i)$. Hàm một biến này thay đổi tọa độ thứ $i$ và giữ cố định các tọa độ khác, và @eq:tot-partial nói rằng $\partial_i f(\mathbf{a}) = \varphi'(0)$. Vậy mọi quy tắc của N1 đều áp dụng được. Để tính $\partial f / \partial x$, bạn coi $y$ và các biến khác là hằng số và lấy đạo hàm theo $x$.

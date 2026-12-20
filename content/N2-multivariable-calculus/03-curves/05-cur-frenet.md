@@ -42,6 +42,9 @@ $$ \mathbf{N}' \cdot \mathbf{T} = -\mathbf{N} \cdot \mathbf{T}' = -\kappa , \qqu
 These are the three coefficients.
 :::
 
+::: lean thm:frenet-equations
+:::
+
 In matrix form the equations say that the frame turns by a skew-symmetric matrix:
 $$ \frac{d}{ds} \begin{pmatrix} \mathbf{T} \\ \mathbf{N} \\ \mathbf{B} \end{pmatrix} = \begin{pmatrix} 0 & \kappa & 0 \\ -\kappa & 0 & \tau \\ 0 & -\tau & 0 \end{pmatrix} \begin{pmatrix} \mathbf{T} \\ \mathbf{N} \\ \mathbf{B} \end{pmatrix} . $$
 The matrix is skew-symmetric because the frame stays orthonormal. The curvature is the rate at which $\mathbf{T}$ turns toward $\mathbf{N}$, and the torsion is the rate at which $\mathbf{N}$ turns toward $\mathbf{B}$, a rotation about the tangent.

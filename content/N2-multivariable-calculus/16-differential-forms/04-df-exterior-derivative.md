@@ -47,6 +47,9 @@ $$ d(d\omega) = \sum_{j=1}^{n} \sum_{l=1}^{n} f_{jl} \, dx_l \wedge dx_j \wedge 
 The terms with $l = j$ are 0, because $dx_j \wedge dx_j = 0$. For $l \ne j$ the terms of $(j, l)$ and $(l, j)$ cancel: $f_{jl} = f_{lj}$ by Schwarz's theorem (@thm:schwarz), and $dx_j \wedge dx_l = -dx_l \wedge dx_j$.
 :::
 
+::: lean thm:d-squared-zero
+:::
+
 With @eq:df-grad-curl-div, the theorem on a function in $\mathbb{R}^3$ says $\operatorname{curl} \nabla f = \mathbf{0}$, and on a 1-form it says $\operatorname{div} \operatorname{curl} \mathbf{F} = 0$. These are @prop:curl-grad-zero and @prop:div-curl-zero, two cases of one theorem with one proof.
 
 ## Closed and exact forms

@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm riêng cấp hai và ma trận Hesse
 source: content/N2-multivariable-calculus/06-higher-derivatives/01-hder-hessian.md
-source_hash: "9cad1e49"
+source_hash: "39c4871c"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $n^2$ đạo hàm riêng cấp hai tại một điểm lấp đầy một ma tr�
 Cho $U \subseteq \mathbb{R}^n$ mở, $f \colon U \to \mathbb{R}$, và $\mathbf{a} \in U$. Giả sử các đạo hàm riêng $\partial_i f$ tồn tại gần $\mathbf{a}$ và mọi đạo hàm riêng cấp hai $\partial_j \partial_i f(\mathbf{a})$ tồn tại. **Ma trận Hesse** của $f$ tại $\mathbf{a}$ là ma trận cỡ $n \times n$
 $$ H_f(\mathbf{a}) = \begin{bmatrix} \partial_1 \partial_1 f(\mathbf{a}) & \cdots & \partial_n \partial_1 f(\mathbf{a}) \\ \vdots & & \vdots \\ \partial_1 \partial_n f(\mathbf{a}) & \cdots & \partial_n \partial_n f(\mathbf{a}) \end{bmatrix} , $$
 có phần tử ở hàng $i$ và cột $j$ là $\partial_j \partial_i f(\mathbf{a})$.
+:::
+
+::: lean def:hessian
 :::
 
 Hàng $i$ của $H_f(\mathbf{a})$ chứa các đạo hàm riêng của hàm $\partial_i f$, nên nó là gradient của $\partial_i f$ tại $\mathbf{a}$ viết thành một hàng. Vậy ma trận Hesse là ma trận Jacobi của gradient (@def:jacobian-matrix):

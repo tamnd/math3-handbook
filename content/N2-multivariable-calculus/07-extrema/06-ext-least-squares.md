@@ -28,6 +28,9 @@ So $\hat{\mathbf{x}}$ is a global minimum point. Conversely, a global minimum po
 2. If the columns of $A$ are independent, then $A\mathbf{h} \ne \mathbf{0}$ for $\mathbf{h} \ne \mathbf{0}$. So $\mathbf{h}^{\mathsf T}A^{\mathsf T}A\mathbf{h} = \lVert A\mathbf{h} \rVert^2 > 0$, and $A^{\mathsf T}A$ is positive definite. It is then invertible (@thm:ata-invertible), and the normal equations have exactly one solution. By the display in part 1, $E(\hat{\mathbf{x}} + \mathbf{h}) > E(\hat{\mathbf{x}})$ for $\mathbf{h} \ne \mathbf{0}$, so no other point gives the least value.
 :::
 
+::: lean prop:least-squares-minimum
+:::
+
 The proof does not use the second derivative test. For a polynomial of degree two, Taylor's formula is exact, and @eq:ext-lsq-expansion shows the whole function at once. The Hessian matrix $2A^{\mathsf T}A$ is positive semidefinite for every $A$. In @sec:ext-convex this means that $E$ is convex, and it explains why each critical point is a global minimum.
 
 ## Fitting a plane

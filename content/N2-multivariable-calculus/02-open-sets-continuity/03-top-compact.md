@@ -18,6 +18,9 @@ $$ \lVert \mathbf{x}_{k_j} - \mathbf{a} \rVert \le \sqrt{n} \, \frac{L}{2^j} \to
 and the subsequence $(\mathbf{x}_{k_j})$ converges to $\mathbf{a}$.
 :::
 
+::: lean thm:bolzano-weierstrass-rn
+:::
+
 ::: figure fig:top-boxes-bw {fig=n2-boxes-bw width=0.65}
 The proof of @thm:bolzano-weierstrass-rn in the plane. The square $Q_0$ is cut into four squares, and $Q_1$ is one that contains infinitely many terms of the sequence. Then $Q_1$ is cut into four, and so on. The nested squares $Q_0 \supseteq Q_1 \supseteq Q_2 \supseteq Q_3$ shrink to one point $\mathbf{a}$, the limit of a subsequence.
 :::

@@ -24,6 +24,9 @@ The proof of the sequential criterion of N1 (@thm:sequential-criterion) works wo
 The function $\mathbf{f} \colon D \to \mathbb{R}^m$ is continuous at $\mathbf{a} \in D$ if and only if $\mathbf{f}(\mathbf{x}_k) \to \mathbf{f}(\mathbf{a})$ for each sequence $(\mathbf{x}_k)$ in $D$ with $\mathbf{x}_k \to \mathbf{a}$. In the same way, $\lim_{\mathbf{x} \to \mathbf{a}} \mathbf{f}(\mathbf{x}) = \mathbf{L}$ if and only if $\mathbf{f}(\mathbf{x}_k) \to \mathbf{L}$ for each sequence in $D \setminus \{\mathbf{a}\}$ that converges to $\mathbf{a}$.
 :::
 
+::: lean prop:top-sequential-criterion
+:::
+
 ::: proposition prop:top-continuity-rules (Building continuous functions)
 1. A map $\mathbf{f} = (f_1, \dots, f_m) \colon D \to \mathbb{R}^m$ is continuous at $\mathbf{a}$ if and only if each component $f_i$ is.
 2. Sums, products and quotients (where the denominator is not 0) of continuous functions $D \to \mathbb{R}$ are continuous.

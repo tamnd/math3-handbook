@@ -1,7 +1,7 @@
 ---
 title: Định lý Stokes cho các hình lập phương
 source: content/N2-multivariable-calculus/16-differential-forms/06-df-stokes-cubes.md
-source_hash: "0c234590"
+source_hash: "0feab0e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:singular-cube (Hình lập phương kỳ dị)
 Cho $k \ge 1$. Một **hình lập phương kỳ dị** có số chiều $k$ trong $U$, hay một $k$-lập phương kỳ dị, là một ánh xạ trơn $c \colon [0, 1]^k \to U$. Trơn nghĩa là $c$ mở rộng được thành một ánh xạ trơn trên một tập mở chứa $[0, 1]^k$. Một $0$-lập phương kỳ dị là một điểm của $U$. Một **xích lập phương** là một tổng hình thức $m_1 c_1 + \dots + m_r c_r$ của các $k$-lập phương kỳ dị với các hệ số nguyên.
+:::
+
+::: lean def:singular-cube
 :::
 
 Từ kỳ dị nói rằng $c$ không nhất thiết là đơn ánh: ảnh có thể là một đường cong, hay một điểm. Một đường cong trên $[0, 1]$ là một 1-lập phương kỳ dị, và một mảnh mặt trên hình vuông đơn vị là một 2-lập phương kỳ dị. Ánh xạ đồng nhất $I^k$ của $[0, 1]^k$ là một $k$-lập phương kỳ dị trong $\mathbb{R}^k$.

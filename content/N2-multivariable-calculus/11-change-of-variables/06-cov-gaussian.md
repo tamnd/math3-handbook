@@ -30,6 +30,9 @@ $$ \int_{B(Q_a)} e^{-\mathbf{x} \cdot A\mathbf{x}} \, d\mathbf{x} = \frac{1}{\sq
 The parallelepipeds $B(Q_a)$ grow with $a$ and fill $\mathbb{R}^n$. Each of them lies in a cube $Q_b$, and each cube $Q_b$ lies in some $B(Q_a)$, because $B$ and $B^{-1}$ change lengths by at most the factors $\lVert B \rVert$ and $\lVert B^{-1} \rVert$. So as $a \to \infty$ the left side tends to the integral over $\mathbb{R}^n$, and the right side tends to $\pi^{n/2} / \sqrt{\det A}$ by @eq:cov-gauss-standard.
 :::
 
+::: lean prop:gaussian-integral-rn
+:::
+
 @fig:cov-ellipse-area shows the change of variables for $n = 2$. The level sets of $\mathbf{x} \cdot A\mathbf{x}$ are ellipses, with axes along the eigenvectors of $A$. The map $B$ sends circles to these ellipses, and the factor $1/\sqrt{\det A}$ is the area of the ellipse $\mathbf{x} \cdot A\mathbf{x} \le 1$ divided by $\pi$.
 
 ::: figure fig:cov-ellipse-area {fig=n2-ellipse-area width=0.85}

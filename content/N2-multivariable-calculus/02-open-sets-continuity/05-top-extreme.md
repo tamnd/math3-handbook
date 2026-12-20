@@ -14,6 +14,9 @@ First, $f$ is bounded above on $K$. If not, there are points $\mathbf{x}_k \in K
 Let $M = \sup_{K} f$. For each $k$ there is an $\mathbf{x}_k \in K$ with $f(\mathbf{x}_k) > M - 1/k$. A subsequence converges to some $\mathbf{q} \in K$, and then $f(\mathbf{q}) = \lim f(\mathbf{x}_{k_j}) \ge M$. So $f(\mathbf{q}) = M$. Apply this to $-f$ to get $\mathbf{p}$.
 :::
 
+::: lean thm:extreme-value-rn
+:::
+
 ::: example ex:top-extreme-sphere (Extreme values on the unit sphere)
 Let $S = \{\mathbf{x} \in \mathbb{R}^n : \lVert \mathbf{x} \rVert = 1\}$, the unit sphere. It is closed by @prop:top-preimages and bounded, so it is compact by @thm:heine-borel. Each continuous $f \colon S \to \mathbb{R}$ has a largest and a smallest value on $S$. The closed unit ball $\overline{B}(\mathbf{0}, 1)$ is compact too. So for an $m \times n$ matrix $A$, the function $\mathbf{x} \mapsto \lVert A\mathbf{x} \rVert$ has a largest value on it. This value is the operator norm $\lVert A \rVert$ of Chapter 1, and the theorem shows that the supremum in its definition is attained.
 

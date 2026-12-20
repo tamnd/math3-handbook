@@ -23,6 +23,9 @@ $$ \partial_i f(\mathbf{a}) = -\partial_n f(\mathbf{a}) \, \partial_i \varphi(\m
 So $\nabla f(\mathbf{a}) = \lambda \nabla g(\mathbf{a})$. The number $\lambda$ is unique because $\nabla g(\mathbf{a}) \ne \mathbf{0}$.
 :::
 
+::: lean thm:lagrange-one-constraint
+:::
+
 ::: definition def:lagrange-multiplier (Lagrange multiplier and Lagrange function)
 The number $\lambda$ of @eq:lag-rule is the **Lagrange multiplier** of $\mathbf{a}$. The **Lagrange function** of $f$ and the constraint $g = c$ is
 $$ L(\mathbf{x}, \lambda) = f(\mathbf{x}) - \lambda \big( g(\mathbf{x}) - c \big) , $$

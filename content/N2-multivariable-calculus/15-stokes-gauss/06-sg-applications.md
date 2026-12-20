@@ -14,6 +14,9 @@ Let $g$ be continuous on an open set $U \subseteq \mathbb{R}^3$, and suppose tha
 Suppose that $g(\mathbf{p}) > 0$ for a point $\mathbf{p}$ of $U$. By continuity there is a small cube $Q$ in $U$ around $\mathbf{p}$ on which $g > g(\mathbf{p})/2$. Then $\iiint_Q g \, dV \ge \frac{1}{2} g(\mathbf{p}) \operatorname{vol}(Q) > 0$, which is a contradiction. If $g(\mathbf{p}) < 0$, apply the same argument to $-g$.
 :::
 
+::: lean lem:sg-zero-integral
+:::
+
 ## Gauss's law
 
 We use units in which a point charge $q$ at the point $\mathbf{p}$ produces the electric field

@@ -39,6 +39,9 @@ Let $R = [a, b] \times [c, d]$, let $U$ be an open set that contains $R$, and le
 $$ \int_{\partial R} P \, dx + Q \, dy = \iint_R \Big( \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \Big) \, dA . $$ {#eq:green-formula}
 :::
 
+::: lean thm:green-rectangle
+:::
+
 The formula @eq:green-formula is **Green's theorem**. We prove it here for a rectangle and extend it to other regions in the next sections. @fig:green-rectangle shows the four sides and the idea of the proof.
 
 ::: proof

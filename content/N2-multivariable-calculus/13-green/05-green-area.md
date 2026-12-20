@@ -13,6 +13,9 @@ $$ \operatorname{area}(D) = \int_{\partial D} x \, dy = -\int_{\partial D} y \, 
 The fields $(0, x)$, $(-y, 0)$ and $\tfrac{1}{2}(-y, x)$ are of class $C^1$ on $\mathbb{R}^2$, and each has the scalar curl 1. By Green's theorem each line integral is $\iint_D 1 \, dA = \operatorname{area}(D)$.
 :::
 
+::: lean prop:area-line-integral
+:::
+
 ::: example ex:green-ellipse-area (The area of an ellipse)
 The ellipse $x^2/a^2 + y^2/b^2 = 1$ is the curve $(a\cos t, b\sin t)$ for $0 \le t \le 2\pi$, run counterclockwise. With the third formula,
 $$ \operatorname{area} = \frac{1}{2} \int_0^{2\pi} \big( a\cos t \cdot b\cos t - b\sin t \cdot (-a\sin t) \big) \, dt = \frac{1}{2} \int_0^{2\pi} ab \, dt = \pi ab . $$

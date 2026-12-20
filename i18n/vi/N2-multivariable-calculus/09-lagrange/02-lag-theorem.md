@@ -1,7 +1,7 @@
 ---
 title: Định lý Lagrange
 source: content/N2-multivariable-calculus/09-lagrange/02-lag-theorem.md
-source_hash: "b34cadab"
+source_hash: "1c4de0bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ \partial_i f(\mathbf{a}) + \partial_n f(\mathbf{a}) \, \partial_i \varphi(\ma
 Đặt $\lambda = \partial_n f(\mathbf{a}) / \partial_n g(\mathbf{a})$. Khi đó $\partial_n f(\mathbf{a}) = \lambda \, \partial_n g(\mathbf{a})$. Với $i < n$, đẳng thức vừa viết và @eq:lag-implicit-slope cho
 $$ \partial_i f(\mathbf{a}) = -\partial_n f(\mathbf{a}) \, \partial_i \varphi(\mathbf{b}) = -\lambda \, \partial_n g(\mathbf{a}) \, \partial_i \varphi(\mathbf{b}) = \lambda \, \partial_i g(\mathbf{a}) . $$
 Vậy $\nabla f(\mathbf{a}) = \lambda \nabla g(\mathbf{a})$. Số $\lambda$ là duy nhất vì $\nabla g(\mathbf{a}) \ne \mathbf{0}$.
+:::
+
+::: lean thm:lagrange-one-constraint
 :::
 
 ::: definition def:lagrange-multiplier (Nhân tử Lagrange và hàm Lagrange)

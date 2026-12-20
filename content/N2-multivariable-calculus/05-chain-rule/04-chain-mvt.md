@@ -40,6 +40,9 @@ $$ \lVert \mathbf{v} \rVert^2 = \mathbf{v} \cdot D\mathbf{f}(\mathbf{x}_\tau)(\m
 Divide by $\lVert \mathbf{v} \rVert > 0$.
 :::
 
+::: lean thm:mean-value-inequality
+:::
+
 The choice of $\mathbf{v}$ is the idea of the proof. Among all the components of $\mathbf{f}$ in different directions, the component in the direction of $\mathbf{f}(\mathbf{b}) - \mathbf{f}(\mathbf{a})$ carries the whole change, and for this one real function N1 applies. For the circle of @ex:chain-circle-no-mvt, $\lVert \mathbf{f}'(t) \rVert = 1$, and the theorem gives $\lVert \mathbf{f}(t) - \mathbf{f}(s) \rVert \le |t - s|$: a chord is not longer than its arc.
 
 If $U$ is convex, each segment between two points of $U$ lies in $U$, and the theorem holds for all pairs of points.

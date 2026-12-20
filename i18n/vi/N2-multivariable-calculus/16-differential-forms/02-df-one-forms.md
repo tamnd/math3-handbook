@@ -1,7 +1,7 @@
 ---
 title: Dạng bậc 1
 source: content/N2-multivariable-calculus/16-differential-forms/02-df-one-forms.md
-source_hash: "e8a76182"
+source_hash: "fc28b030"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Một **1-dạng** trên $U$ là một biểu thức
 $$ \omega = a_1 \, dx_1 + a_2 \, dx_2 + \dots + a_n \, dx_n , $$
 trong đó các hệ số $a_1, \dots, a_n$ là các hàm trên $U$. Dạng thuộc lớp $C^k$ nếu các hệ số của nó thuộc lớp đó. Tại một điểm $\mathbf{x} \in U$, dạng biến một vectơ $\mathbf{v} \in \mathbb{R}^n$ thành số
 $$ \omega(\mathbf{x})(\mathbf{v}) = a_1(\mathbf{x}) \, v_1 + a_2(\mathbf{x}) \, v_2 + \dots + a_n(\mathbf{x}) \, v_n . $$ {#eq:df-one-form-value}
+:::
+
+::: lean def:differential-1-form
 :::
 
 Đặc biệt, $dx_i(\mathbf{v}) = v_i$: dạng $dx_i$ biến một vectơ thành tọa độ thứ $i$ của nó. Tại mỗi điểm, $\omega(\mathbf{x})$ là một hàm tuyến tính trên $\mathbb{R}^n$, một vectơ hàng, trong khi một trường vectơ cho một vectơ cột.

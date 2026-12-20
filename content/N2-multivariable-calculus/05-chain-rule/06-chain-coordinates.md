@@ -67,6 +67,9 @@ $$ \det J_{\mathbf{Q}} = -\det \begin{bmatrix} \sin\varphi & \rho\cos\varphi \\ 
 By @eq:chain-det and @eq:chain-cylindrical, $\det J_{\mathbf{S}} = \det J_{\mathbf{C}}(\mathbf{Q}) \cdot \det J_{\mathbf{Q}} = \rho\sin\varphi \cdot \rho$.
 :::
 
+::: lean prop:chain-spherical-determinant
+:::
+
 The factor $\rho^2\sin\varphi$ has a picture. A small box with sides $\Delta\rho$, $\Delta\varphi$ and $\Delta\theta$ goes to a piece of a spherical shell with sides about $\Delta\rho$, $\rho\,\Delta\varphi$ along a meridian, and $\rho\sin\varphi\,\Delta\theta$ along a circle of latitude. That circle has the radius $\rho\sin\varphi$. The product of the three sides is $\rho^2\sin\varphi \, \Delta\rho \, \Delta\varphi \, \Delta\theta$.
 
 ::: check chk:chain-coordinates

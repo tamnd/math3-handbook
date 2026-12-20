@@ -1,7 +1,7 @@
 ---
 title: Diện tích bằng một tích phân đường
 source: content/N2-multivariable-calculus/13-green/05-green-area.md
-source_hash: "979d774c"
+source_hash: "d515ac5d"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $$ \operatorname{area}(D) = \int_{\partial D} x \, dy = -\int_{\partial D} y \, 
 
 ::: proof
 Các trường $(0, x)$, $(-y, 0)$ và $\tfrac{1}{2}(-y, x)$ thuộc lớp $C^1$ trên $\mathbb{R}^2$, và mỗi trường có rot vô hướng bằng 1. Theo định lý Green, mỗi tích phân đường bằng $\iint_D 1 \, dA = \operatorname{area}(D)$.
+:::
+
+::: lean prop:area-line-integral
 :::
 
 ::: example ex:green-ellipse-area (Diện tích của một elip)

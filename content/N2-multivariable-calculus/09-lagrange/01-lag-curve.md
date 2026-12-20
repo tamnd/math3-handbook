@@ -27,6 +27,9 @@ $$ \nabla f(\mathbf{a}) \cdot \boldsymbol{\gamma}'(0) = 0 . $$ {#eq:lag-velocity
 Take a local maximum; for a minimum, use $-f$. Choose $r > 0$ with $f(\mathbf{x}) \le f(\mathbf{a})$ for $\mathbf{x}$ in $S \cap B(\mathbf{a}, r)$. The curve is continuous at 0, so there is an $\eta$ in $(0, \delta)$ with $\boldsymbol{\gamma}(t)$ in $B(\mathbf{a}, r)$ for $|t| < \eta$. Then $\varphi(t) = f(\boldsymbol{\gamma}(t))$ satisfies $\varphi(t) \le \varphi(0)$ for $|t| < \eta$, so $\varphi$ has a local maximum at 0. By the chain rule (@thm:chain-rule-rn), $\varphi'(0) = \nabla f(\mathbf{a}) \cdot \boldsymbol{\gamma}'(0)$. By Fermat's rule in one variable (@thm:fermat-extremum), $\varphi'(0) = 0$.
 :::
 
+::: lean prop:lag-curve-velocity
+:::
+
 ## The gradients line up
 
 Now let the constraint be $g(x, y) = c$ in the plane, with $g$ of class $C^1$. Let $\boldsymbol{\gamma}$ be a curve in the set $g = c$ through $\mathbf{a}$, with $\boldsymbol{\gamma}(0) = \mathbf{a}$ and $\boldsymbol{\gamma}'(0) \ne \mathbf{0}$. Then $g(\boldsymbol{\gamma}(t)) = c$ for all $t$, and the chain rule gives
