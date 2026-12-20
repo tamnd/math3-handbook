@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.08pt" height="136.37pt" viewBox="0 0 375.08 136.37">
 <!-- figure p2-mle-kl from figs/P2/p2-mle-kl.py, function kl; fig:mle-kl -->
-<metadata id="m3-figure">{"name": "p2-mle-kl", "source": "figs/P2/p2-mle-kl.py", "function": "kl", "labels": ["fig:mle-kl"], "sha256": "3a1e509ad7a2ca3fe37682efa0c082683d44e021c72770c881955a6d564706c3", "alt": "Three curves against lambda from 0.2 to 3. The thick curve is the expected log-likelihood, with its peak at the true rate 1. A dotted curve for a sample of size 10 peaks at 1.20, and a dashed curve for size 100 peaks at 0.96, close to 1 and close to the thick curve."}</metadata>
+<metadata id="m3-figure">{"name": "p2-mle-kl", "source": "figs/P2/p2-mle-kl.py", "function": "kl", "labels": ["fig:mle-kl"], "sha256": "1118e22e2e58b4e3b6d2af53bad080096f4ca5affad3c1a0e9fbf4d681534698", "alt": "Three curves against lambda from 0.2 to 3. The thick curve is the expected log-likelihood, with its peak at the true rate 1. A dotted curve for a sample of size 10 peaks at 1.20, and a dashed curve for size 100 peaks at 0.96, close to 1 and close to the thick curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -169,14 +169,14 @@
 <use xlink:href="#glyph-2-10" x="328.876" y="49.237"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-7" x="312.414" y="103.809"/>
+<use xlink:href="#glyph-2-7" x="312.414" y="106.602"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-8" x="317.606" y="103.809"/>
+<use xlink:href="#glyph-2-8" x="317.606" y="106.602"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-9" x="324.034" y="103.809"/>
-<use xlink:href="#glyph-2-10" x="327.262" y="103.809"/>
-<use xlink:href="#glyph-2-10" x="330.49" y="103.809"/>
+<use xlink:href="#glyph-2-9" x="324.034" y="106.602"/>
+<use xlink:href="#glyph-2-10" x="327.262" y="106.602"/>
+<use xlink:href="#glyph-2-10" x="330.49" y="106.602"/>
 </g>
 </svg>

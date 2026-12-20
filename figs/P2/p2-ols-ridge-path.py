@@ -53,9 +53,9 @@ def ridge_path(a, b):
     a.axes(-2, 3, 0, 1.7, xlabel=r"\log_{10}\lambda", ylabel=r"\hat\beta_j", xticks=[-2, -1, 0, 1, 2, 3],
            yticks=[0.5, 1, 1.5], origin=(-2, 0), zero="", over=0.5)
     path = np.array([ridge(lam) for lam in LS])
-    for j, col in enumerate(("series1", "series2", "series3")):
+    for j, (col, gap) in enumerate(zip(("series1", "series2", "series3"), (2.2, 2.2, 0.5))):
         a.curve(list(zip(t, path[:, j])), color=col, width=style.CURVE)
-        a.label((-1.6, path[0, j]), rf"\hat\beta_{j + 1}", pos="above", size="scriptsize", color=col)
+        a.label((-1.6, path[0, j]), rf"\hat\beta_{j + 1}", pos="above", size="scriptsize", color=col, gap=gap)
     a.segment((-2, 1), (3, 1), color="muted", width=style.CONSTR, dash="dashed")
     b.axes(-2, 3, 0, 2.9, xlabel=r"\log_{10}\lambda", ylabel=r"\text{MSE}", xticks=[-2, -1, 0, 1, 2, 3],
            yticks=[1, 2], origin=(-2, 0), zero="", over=0.5)
@@ -64,7 +64,7 @@ def ridge_path(a, b):
     b.curve(list(zip(t, parts[:, 0])), color="series2", width=style.CONSTR)
     b.curve(list(zip(t, TOT)), color="ink", width=style.CURVE)
     b.label((2.6, 0), r"\text{variance}", pos="above", size="scriptsize", color="series1")
-    b.label((-1.5, 0), r"\text{bias}^2", pos="above", size="scriptsize", color="series2")
+    b.label((-1.3, 0), r"\text{bias}^2", pos="above", size="scriptsize", color="series2")
     b.label((2.1, 2.2), r"\text{total}", pos="left", size="scriptsize")
     a.caption = "the ridge path of one sample"
     b.caption = "exact mean squared error"

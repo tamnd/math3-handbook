@@ -40,5 +40,5 @@ def opening(a):
     a.segment((152, B[0] + B[1] * 152), (198, B[0] + B[1] * 198), color="accent", width=style.CURVE)
     a.point((MX, MY), color="ink", r=2.0)
     a.label((190, MY + SY / SX * (190 - MX)), r"\text{SD line}", pos="above left", size="scriptsize")
-    a.label((194, B[0] + B[1] * 194 - 1), r"\text{least squares line}", pos="below", size="scriptsize",
+    a.label((198, B[0] + B[1] * 198), r"\text{least squares line}", pos="right", size="scriptsize",
             color="accent")

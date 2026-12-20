@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.29pt" height="150.77pt" viewBox="0 0 374.29 150.77">
 <!-- figure p2-sdist-f-densities from figs/P2/p2-sdist-f-densities.py, function fdens; fig:sdist-f-densities -->
-<metadata id="m3-figure">{"name": "p2-sdist-f-densities", "source": "figs/P2/p2-sdist-f-densities.py", "function": "fdens", "labels": ["fig:sdist-f-densities"], "sha256": "cdac5140f74ab2e196adb1c8727e4a325580e89a11ed2e93f5e6287696b083d8", "alt": "Four density curves on x from 0 to 5. F(1, 10) rises steeply toward the vertical axis. F(3, 20) and F(10, 10) are humps below 1 with long right tails. F(30, 60) is a tall narrow hump near 1. Dots on the horizontal axis mark the upper 5 percent points 4.965, 3.098, 2.978 and 1.649."}</metadata>
+<metadata id="m3-figure">{"name": "p2-sdist-f-densities", "source": "figs/P2/p2-sdist-f-densities.py", "function": "fdens", "labels": ["fig:sdist-f-densities"], "sha256": "bb724a677dbff21c4e8b6a5c96a025b955e055a038577278d5170201a6b55d6a", "alt": "Four density curves on x from 0 to 5. F(1, 10) rises steeply toward the vertical axis. F(3, 20) and F(10, 10) are humps below 1 with long right tails. F(30, 60) is a tall narrow hump near 1. Dots on the horizontal axis mark the upper 5 percent points 4.965, 3.098, 2.978 and 1.649."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -136,17 +136,17 @@
 <use xlink:href="#glyph-1-10" x="48.524" y="59.01"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-7" x="22.998" y="83.129"/>
+<use xlink:href="#glyph-1-7" x="29.081" y="78.348"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-8" x="27.62" y="83.129"/>
-<use xlink:href="#glyph-1-2" x="30.452" y="83.129"/>
-<use xlink:href="#glyph-1-9" x="34.151" y="83.129"/>
+<use xlink:href="#glyph-1-8" x="33.703" y="78.348"/>
+<use xlink:href="#glyph-1-2" x="36.535" y="78.348"/>
+<use xlink:href="#glyph-1-9" x="40.234" y="78.348"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-1" x="37.222" y="83.129"/>
-<use xlink:href="#glyph-1-5" x="40.921" y="83.129"/>
-<use xlink:href="#glyph-1-10" x="44.62" y="83.129"/>
+<use xlink:href="#glyph-1-1" x="43.305" y="78.348"/>
+<use xlink:href="#glyph-1-5" x="47.004" y="78.348"/>
+<use xlink:href="#glyph-1-10" x="50.703" y="78.348"/>
 </g>
 <g fill="#0d9488">
 <use xlink:href="#glyph-1-7" x="136.057" y="119.542"/>

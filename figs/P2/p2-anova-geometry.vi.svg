@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="236.43pt" height="164.21pt" viewBox="0 0 236.43 164.21">
 <!-- figure p2-anova-geometry from figs/P2/p2-anova-geometry.py, function geometry; fig:anova-geometry -->
-<metadata id="m3-figure">{"name": "p2-anova-geometry", "source": "figs/P2/p2-anova-geometry.py", "function": "geometry", "labels": ["fig:anova-geometry"], "sha256": "ad72c6d90eb8ef608dedbab42a476d2be0d6e93824c932a21c00350e4550e434", "alt": "A horizontal plane, the treatment space. An arrow from the origin leaves the plane: the centred data vector. Its foot in the plane is a second arrow, the projection. A dashed segment from the foot up to the tip of the first arrow is the residual, at a right angle to the plane. The squared lengths are 133, 85 and 48."}</metadata>
+<metadata id="m3-figure">{"name": "p2-anova-geometry", "source": "figs/P2/p2-anova-geometry.py", "function": "geometry", "labels": ["fig:anova-geometry"], "sha256": "14f337c09dcc9c104e18dfd721f9d79020934c507073d54ee101bdffafe5364c", "alt": "A horizontal plane, the treatment space. An arrow from the origin leaves the plane: the centred data vector. Its foot in the plane is a second arrow, the projection. A dashed segment from the foot up to the tip of the first arrow is the residual, at a right angle to the plane. The squared lengths are 133, 85 and 48."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -132,16 +132,16 @@
 <use xlink:href="#glyph-0-10" x="144.153" y="158.068"/>
 </g>
 <g fill="#2c2c96">
-<use xlink:href="#glyph-1-0" x="181.513" y="107.51"/>
-<use xlink:href="#glyph-1-0" x="185.841" y="107.51"/>
-<use xlink:href="#glyph-1-1" x="190.169" y="107.51"/>
+<use xlink:href="#glyph-1-0" x="161.805" y="108.159"/>
+<use xlink:href="#glyph-1-0" x="166.133" y="108.159"/>
+<use xlink:href="#glyph-1-1" x="170.461" y="108.159"/>
 </g>
 <g fill="#2c2c96">
-<use xlink:href="#glyph-2-0" x="197.895" y="107.51"/>
+<use xlink:href="#glyph-2-0" x="178.187" y="108.159"/>
 </g>
 <g fill="#2c2c96">
-<use xlink:href="#glyph-2-1" x="206.149" y="107.51"/>
-<use xlink:href="#glyph-2-2" x="210.299" y="107.51"/>
+<use xlink:href="#glyph-2-1" x="186.441" y="108.159"/>
+<use xlink:href="#glyph-2-2" x="190.59" y="108.159"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="137.895" y="9.341"/>

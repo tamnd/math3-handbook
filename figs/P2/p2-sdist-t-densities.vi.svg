@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.92pt" height="155.16pt" viewBox="0 0 368.92 155.16">
 <!-- figure p2-sdist-t-densities from figs/P2/p2-sdist-t-densities.py, function densities; fig:sdist-t-densities -->
-<metadata id="m3-figure">{"name": "p2-sdist-t-densities", "source": "figs/P2/p2-sdist-t-densities.py", "function": "densities", "labels": ["fig:sdist-t-densities"], "sha256": "09a3dbd82a79f2b4b4244a7c42eadc1ec4e77666962e04acf81cd1e6167dd3ec", "alt": "Two panels. Left: four bell-shaped densities on x from -5 to 5; the normal one is the tallest at 0 and the t(1) one the lowest, with the heaviest tails. Right: the upper tail probabilities on a log scale from 1 to 10 to the -9; the normal tail falls fastest and the t(1) tail slowest, still near 0.05 at x = 6."}</metadata>
+<metadata id="m3-figure">{"name": "p2-sdist-t-densities", "source": "figs/P2/p2-sdist-t-densities.py", "function": "densities", "labels": ["fig:sdist-t-densities"], "sha256": "73bbea27d5d9794a25a4419f75ef3ec946911ce793b51caded4f0f79565a4a24", "alt": "Two panels. Left: four bell-shaped densities on x from -5 to 5; the normal one is the tallest at 0 and the t(1) one the lowest, with the heaviest tails. Right: the upper tail probabilities on a log scale from 1 to 10 to the -9; the normal tail falls fastest and the t(1) tail slowest, still near 0.05 at x = 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -326,16 +326,16 @@
 <use xlink:href="#glyph-1-9" x="361.603" y="62.153"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-10" x="317.788" y="115.509"/>
+<use xlink:href="#glyph-1-10" x="317.119" y="78.252"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="325.834" y="115.509"/>
-<use xlink:href="#glyph-1-3" x="328.656" y="115.509"/>
-<use xlink:href="#glyph-1-11" x="332.342" y="115.509"/>
+<use xlink:href="#glyph-1-8" x="325.165" y="78.252"/>
+<use xlink:href="#glyph-1-3" x="327.987" y="78.252"/>
+<use xlink:href="#glyph-1-11" x="331.673" y="78.252"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="335.402" y="115.509"/>
-<use xlink:href="#glyph-1-9" x="339.088" y="115.509"/>
+<use xlink:href="#glyph-1-5" x="334.733" y="78.252"/>
+<use xlink:href="#glyph-1-9" x="338.419" y="78.252"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="235.977" y="146.919"/>

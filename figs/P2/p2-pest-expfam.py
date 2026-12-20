@@ -38,4 +38,4 @@ def expfam(a):
     a.segment((E0, 0), (E0, 2), color="muted", width=style.CTRL, dash="dashed")
     a.point((E0, 2))
     a.label((E0, 0), r"\ln 2", pos="below", size="footnotesize", gap=2.6)
-    a.label((E0 + 0.5, 3), r"\text{slope } A'(\ln 2) = 2 = E\,X", pos="right", size="scriptsize")
+    a.label((E0 + 0.5, 2.8), r"\text{slope } A'(\ln 2) = 2 = E\,X", pos="right", size="scriptsize")

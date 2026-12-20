@@ -30,6 +30,6 @@ def scheffe(c):
         c.segment(-2.8 * u, 2.8 * u, color="muted", width=style.CONSTR)
         c.segment(W, p * u, color="muted", width=style.CTRL, dash="dotted")
         c.point(p * u, color="ink", r=1.3)
-    c.arrow((0, 0), W, color="ink", label=r"\mathbf{w}", pos="above right")
+    c.arrow((0, 0), W, color="ink", label=r"\mathbf{w}", pos="above")
     c.label((RAD * np.cos(-0.8), RAD * np.sin(-0.8)), r"\sqrt{\chi^2_{2,0.05}} = 2.45", pos="below right",
             size="scriptsize", color="accent")

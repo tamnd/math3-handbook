@@ -46,7 +46,7 @@ ALT = ("A tilted plane L through the origin with a line L_0 in it. An arrow y le
 @figure("p2-nlm-opening", size=(FULL, 2.5), view=(-62, 30), alt=ALT)
 def opening(c):
     c.polygon3([F(q) for q in PATCH], fill="series1", k=0.9, edge="muted")
-    c.label(F(PATCH[2]), "L", pos="below left", color="muted", size="footnotesize")
+    c.label(F(PATCH[2]), "L", pos="left", color="muted", size="footnotesize", gap=10)
     c.segment3(F(-0.7 * F1), F(4.6 * F1), color="muted", width=style.CTRL)
     c.label(F(4.6 * F1), "L_0", pos="below", color="muted", size="footnotesize")
     O = np.zeros(3)
@@ -56,7 +56,7 @@ def opening(c):
     c.segment3(F(YH), F(Y), color="ink", width=style.VECTOR, dash="dashed")
     c.segment3(F(Y0), F(Y), color="muted", width=style.CTRL, dash="dashed")
     c.segment3(F(Y0), F(YH), color="series2", width=style.VECTOR)
-    c.label(F((YH + Y) / 2), r"\operatorname{RSS} = 1.5", pos="right", size="footnotesize")
+    c.label(F(YH + 0.75 * (Y - YH)), r"\operatorname{RSS} = 1.5", pos="right", size="footnotesize")
     c.label(F((Y0 + Y) / 2), r"\operatorname{RSS}_0 = 2", pos="left", size="footnotesize", color="muted")
     s = 0.2
     for v, a, b in ((YH, unit(Y - YH), unit(-YH)), (Y0, unit(YH - Y0), unit(-Y0))):

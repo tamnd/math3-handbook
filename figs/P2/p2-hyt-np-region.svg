@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.07pt" height="183.04pt" viewBox="0 0 183.07 183.04">
 <!-- figure p2-hyt-np-region from figs/P2/p2-hyt-np-region.py, function np_region; fig:hyt-np-region -->
-<metadata id="m3-figure">{"name": "p2-hyt-np-region", "source": "figs/P2/p2-hyt-np-region.py", "function": "np_region", "labels": ["fig:hyt-np-region"], "sha256": "be1307787173460be079d2e6e116dfc3f0b05a0eade084085652a7871c500fcf", "alt": "The plane of two observations x1 and x2 from -4 to 4. Concentric circles about the origin are level sets of the likelihood ratio. The disc of radius 2.45 is shaded and marked accept; the outside is marked reject."}</metadata>
+<metadata id="m3-figure">{"name": "p2-hyt-np-region", "source": "figs/P2/p2-hyt-np-region.py", "function": "np_region", "labels": ["fig:hyt-np-region"], "sha256": "f31c19adc063a8d853b1241a0ec116f4259db3b7d755066118b5cf8282277392", "alt": "The plane of two observations x1 and x2 from -4 to 4. Concentric circles about the origin are level sets of the likelihood ratio. The disc of radius 2.45 is shaded and marked accept; the outside is marked reject."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -83,12 +83,12 @@
 <use xlink:href="#glyph-1-1" x="80.685" y="11.116"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="94.913" y="78.283"/>
-<use xlink:href="#glyph-2-1" x="98.536" y="78.283"/>
-<use xlink:href="#glyph-2-1" x="101.93" y="78.283"/>
-<use xlink:href="#glyph-2-2" x="105.323" y="78.283"/>
-<use xlink:href="#glyph-2-3" x="108.867" y="78.283"/>
-<use xlink:href="#glyph-2-4" x="112.982" y="78.283"/>
+<use xlink:href="#glyph-2-0" x="90.881" y="69.203"/>
+<use xlink:href="#glyph-2-1" x="94.504" y="69.203"/>
+<use xlink:href="#glyph-2-1" x="97.898" y="69.203"/>
+<use xlink:href="#glyph-2-2" x="101.291" y="69.203"/>
+<use xlink:href="#glyph-2-3" x="104.835" y="69.203"/>
+<use xlink:href="#glyph-2-4" x="108.95" y="69.203"/>
 </g>
 <g fill="#2c2c96">
 <use xlink:href="#glyph-2-5" x="142.574" y="165.38"/>
@@ -103,15 +103,15 @@
 <use xlink:href="#glyph-2-4" x="158.153" y="165.38"/>
 </g>
 <g fill="#2c2c96">
-<use xlink:href="#glyph-3-0" x="125.356" y="56.689"/>
+<use xlink:href="#glyph-3-0" x="125.976" y="62.391"/>
 </g>
 <g fill="#2c2c96">
-<use xlink:href="#glyph-3-1" x="130.565" y="56.689"/>
+<use xlink:href="#glyph-3-1" x="131.185" y="62.391"/>
 </g>
 <g fill="#2c2c96">
-<use xlink:href="#glyph-3-2" x="137.906" y="56.689"/>
-<use xlink:href="#glyph-3-3" x="141.593" y="56.689"/>
-<use xlink:href="#glyph-3-4" x="143.337" y="56.689"/>
-<use xlink:href="#glyph-3-5" x="147.024" y="56.689"/>
+<use xlink:href="#glyph-3-2" x="138.527" y="62.391"/>
+<use xlink:href="#glyph-3-3" x="142.214" y="62.391"/>
+<use xlink:href="#glyph-3-4" x="143.958" y="62.391"/>
+<use xlink:href="#glyph-3-5" x="147.645" y="62.391"/>
 </g>
 </svg>

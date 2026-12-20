@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.05pt" height="139.44pt" viewBox="0 0 380.05 139.44">
 <!-- figure p2-pest-capture from figs/P2/p2-pest-capture.py, function capture; fig:pest-capture -->
-<metadata id="m3-figure">{"name": "p2-pest-capture", "source": "figs/P2/p2-pest-capture.py", "function": "capture", "labels": ["fig:pest-capture"], "sha256": "ace6bfe41a2377b9609357c019f483cf5e55e1f40329c6027175ada65ed55a4c", "alt": "Two panels. On the left, bars of the hypergeometric probabilities of the number of tagged fish in the second catch, for 0 to 20, peaked near 8. On the right, a curve of the probability of seeing exactly 8 tagged fish against the population size N from 100 to 700, rising to a peak at N = 250 and falling slowly after it."}</metadata>
+<metadata id="m3-figure">{"name": "p2-pest-capture", "source": "figs/P2/p2-pest-capture.py", "function": "capture", "labels": ["fig:pest-capture"], "sha256": "6870b2da57ea805b94553defa363b82c4762dd3e8ea0bc787a5a84ff320cc904", "alt": "Two panels. On the left, bars of the hypergeometric probabilities of the number of tagged fish in the second catch, for 0 to 20, peaked near 8. On the right, a curve of the probability of seeing exactly 8 tagged fish against the population size N from 100 to 700, rising to a peak at N = 250 and falling slowly after it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -264,31 +264,31 @@
 <use xlink:href="#glyph-1-3" x="210.912" y="22.234"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-0" x="263.225" y="33.593"/>
+<use xlink:href="#glyph-4-0" x="267.008" y="33.593"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-1" x="259.113" y="35.031"/>
+<use xlink:href="#glyph-4-1" x="262.897" y="35.031"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-2" x="266.705" y="35.031"/>
+<use xlink:href="#glyph-4-2" x="270.488" y="35.031"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-3" x="273.137" y="35.031"/>
+<use xlink:href="#glyph-4-3" x="276.92" y="35.031"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-4" x="276.409" y="35.031"/>
+<use xlink:href="#glyph-4-4" x="280.192" y="35.031"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-5" x="282.646" y="35.031"/>
-<use xlink:href="#glyph-4-6" x="286.293" y="35.031"/>
+<use xlink:href="#glyph-4-5" x="286.429" y="35.031"/>
+<use xlink:href="#glyph-4-6" x="290.076" y="35.031"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-2" x="291.585" y="35.031"/>
+<use xlink:href="#glyph-4-2" x="295.369" y="35.031"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-7" x="298.017" y="35.031"/>
-<use xlink:href="#glyph-4-8" x="301.247" y="35.031"/>
-<use xlink:href="#glyph-4-9" x="304.477" y="35.031"/>
+<use xlink:href="#glyph-4-7" x="301.801" y="35.031"/>
+<use xlink:href="#glyph-4-8" x="305.031" y="35.031"/>
+<use xlink:href="#glyph-4-9" x="308.261" y="35.031"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="281.957" y="131.77"/>

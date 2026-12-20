@@ -33,6 +33,6 @@ def np_region(a):
     for r in (1.0, 2.0, 3.0, 3.8):
         a.circle((0, 0), r, color="muted", width=style.CONSTR, dash="dashed")
     a.circle((0, 0), RAD, color="accent", width=style.CURVE)
-    a.label((0.9, 0.9), r"\text{accept}", pos="center", size="footnotesize")
+    a.label((0.7, 1.35), r"\text{accept}", pos="center", size="footnotesize")
     a.label((3.2, -3.4), r"\text{reject}", pos="center", size="footnotesize", color="accent")
-    a.label((RAD * 0.71, RAD * 0.71), "r = 2.45", pos="above right", size="footnotesize", color="accent")
+    a.label((RAD * 0.71, RAD * 0.71), "r = 2.45", pos="right", size="footnotesize", color="accent")

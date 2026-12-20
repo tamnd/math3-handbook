@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="160.91pt" viewBox="0 0 377.37 160.91">
 <!-- figure p2-nlm-opening from figs/P2/p2-nlm-opening.py, function opening; fig:nlm-opening -->
-<metadata id="m3-figure">{"name": "p2-nlm-opening", "source": "figs/P2/p2-nlm-opening.py", "function": "opening", "labels": ["fig:nlm-opening"], "sha256": "7e99802aa0579abc3c67147cbe95fe3daa5d5bc326a078147c1c521fc8a07cfe", "alt": "A tilted plane L through the origin with a line L_0 in it. An arrow y leaves the plane. Its foot in the plane is y-hat, and its foot on the line is y-hat_0. The segment from y-hat_0 to y-hat lies in the plane and meets the line at a right angle, and the segment from y-hat to y meets the plane at a right angle."}</metadata>
+<metadata id="m3-figure">{"name": "p2-nlm-opening", "source": "figs/P2/p2-nlm-opening.py", "function": "opening", "labels": ["fig:nlm-opening"], "sha256": "19c29eaefda9eee3f9b60661c0e651bb342c827177198b89b0d7aee0e0089533", "alt": "A tilted plane L through the origin with a line L_0 in it. An arrow y leaves the plane. Its foot in the plane is y-hat, and its foot on the line is y-hat_0. The segment from y-hat_0 to y-hat lies in the plane and meets the line at a right angle, and the segment from y-hat to y meets the plane at a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -79,7 +79,7 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 268.56 -105.39 L 257.9 -102.56 " transform="matrix(0.998, 0, 0, -0.998, -2.113, 2.275)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 257.9 -102.56 L 252.23 -107.89 " transform="matrix(0.998, 0, 0, -0.998, -2.113, 2.275)"/>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="367.034" y="87.079"/>
+<use xlink:href="#glyph-0-0" x="358.629" y="81.278"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-0" x="317.04" y="137.933"/>
@@ -106,17 +106,17 @@
 <use xlink:href="#glyph-3-0" x="272.131" y="24.741"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-0" x="284.243" y="64.617"/>
-<use xlink:href="#glyph-4-1" x="288.914" y="64.617"/>
-<use xlink:href="#glyph-4-1" x="292.773" y="64.617"/>
+<use xlink:href="#glyph-4-0" x="284.243" y="48.628"/>
+<use xlink:href="#glyph-4-1" x="288.914" y="48.628"/>
+<use xlink:href="#glyph-4-1" x="292.773" y="48.628"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="298.842" y="64.617"/>
+<use xlink:href="#glyph-0-1" x="298.842" y="48.628"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="306.202" y="64.617"/>
-<use xlink:href="#glyph-0-3" x="309.902" y="64.617"/>
-<use xlink:href="#glyph-0-4" x="311.653" y="64.617"/>
+<use xlink:href="#glyph-0-2" x="306.202" y="48.628"/>
+<use xlink:href="#glyph-0-3" x="309.902" y="48.628"/>
+<use xlink:href="#glyph-0-4" x="311.653" y="48.628"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-4-0" x="237.519" y="73.191"/>

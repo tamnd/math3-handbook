@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.76pt" height="128.08pt" viewBox="0 0 373.76 128.08">
 <!-- figure p2-conj-jeffreys from figs/P2/p2-conj-jeffreys.py, function jeffreys; fig:conj-jeffreys -->
-<metadata id="m3-figure">{"name": "p2-conj-jeffreys", "source": "figs/P2/p2-conj-jeffreys.py", "function": "jeffreys", "labels": ["fig:conj-jeffreys"], "sha256": "27919a94190474fdccafe93a625a253fed67ed5354a09bb9276c509fb9a0ffa3", "alt": "Over p from 0 to 1, a dashed flat line at height 1 and a solid U-shaped curve, lowest at 0.64 in the middle and rising steeply near 0 and near 1."}</metadata>
+<metadata id="m3-figure">{"name": "p2-conj-jeffreys", "source": "figs/P2/p2-conj-jeffreys.py", "function": "jeffreys", "labels": ["fig:conj-jeffreys"], "sha256": "f9dfaed55029114b63289d12d3b4fe5a115cb4a353101876a515bdc931082702", "alt": "Over p from 0 to 1, a dashed flat line at height 1 and a solid U-shaped curve, lowest at 0.64 in the middle and rising steeply near 0 and near 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -158,33 +158,33 @@
 <use xlink:href="#glyph-1-6" x="9.135" y="25.815"/>
 </g>
 <g fill="#2c2c96">
-<use xlink:href="#glyph-2-0" x="162.365" y="111.778"/>
-<use xlink:href="#glyph-2-1" x="167.6" y="111.778"/>
-<use xlink:href="#glyph-2-2" x="171.579" y="111.778"/>
-<use xlink:href="#glyph-2-3" x="174.392" y="111.778"/>
+<use xlink:href="#glyph-2-0" x="97.013" y="111.778"/>
+<use xlink:href="#glyph-2-1" x="102.248" y="111.778"/>
+<use xlink:href="#glyph-2-2" x="106.227" y="111.778"/>
+<use xlink:href="#glyph-2-3" x="109.04" y="111.778"/>
 </g>
 <g fill="#2c2c96">
-<use xlink:href="#glyph-0-8" x="178.461" y="111.778"/>
+<use xlink:href="#glyph-0-8" x="113.109" y="111.778"/>
 </g>
 <g fill="#2c2c96">
-<use xlink:href="#glyph-3-0" x="182.817" y="107.504"/>
+<use xlink:href="#glyph-3-0" x="117.465" y="107.504"/>
 </g>
-<path fill="none" stroke-width="0.583" stroke="#2c2c96" stroke-miterlimit="10" d="M -57.55 73.18 L -54.77 73.18 " transform="matrix(0.993, 0, 0, -0.993, 239.961, 182.123)"/>
+<path fill="none" stroke-width="0.583" stroke="#2c2c96" stroke-miterlimit="10" d="M -57.55 73.18 L -54.77 73.18 " transform="matrix(0.993, 0, 0, -0.993, 174.609, 182.123)"/>
 <g fill="#2c2c96">
-<use xlink:href="#glyph-3-1" x="182.817" y="116.051"/>
-</g>
-<g fill="#2c2c96">
-<use xlink:href="#glyph-0-9" x="186.764" y="111.778"/>
+<use xlink:href="#glyph-3-1" x="117.465" y="116.051"/>
 </g>
 <g fill="#2c2c96">
-<use xlink:href="#glyph-3-0" x="191.393" y="107.504"/>
-</g>
-<path fill="none" stroke-width="0.583" stroke="#2c2c96" stroke-miterlimit="10" d="M -48.91 73.18 L -46.14 73.18 " transform="matrix(0.993, 0, 0, -0.993, 239.961, 182.123)"/>
-<g fill="#2c2c96">
-<use xlink:href="#glyph-3-1" x="191.393" y="116.051"/>
+<use xlink:href="#glyph-0-9" x="121.412" y="111.778"/>
 </g>
 <g fill="#2c2c96">
-<use xlink:href="#glyph-0-10" x="195.34" y="111.778"/>
+<use xlink:href="#glyph-3-0" x="126.041" y="107.504"/>
+</g>
+<path fill="none" stroke-width="0.583" stroke="#2c2c96" stroke-miterlimit="10" d="M -48.91 73.18 L -46.14 73.18 " transform="matrix(0.993, 0, 0, -0.993, 174.609, 182.123)"/>
+<g fill="#2c2c96">
+<use xlink:href="#glyph-3-1" x="126.041" y="116.051"/>
+</g>
+<g fill="#2c2c96">
+<use xlink:href="#glyph-0-10" x="129.988" y="111.778"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-4" x="165.659" y="87.78"/>

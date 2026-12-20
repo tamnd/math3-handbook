@@ -47,14 +47,14 @@ ALT = ("A tilted plane through the origin, labelled the column space of X, with 
 @figure("p2-ols-geometry", size=(FULL, 2.5), view=(-62, 30), alt=ALT)
 def geometry(c):
     c.polygon3([F(q) for q in PATCH], k=0.88, edge="muted")
-    c.label(F(PATCH[2]), r"\operatorname{col} X", pos="below left", color="muted", size="footnotesize")
+    c.label(F(PATCH[2]), r"\operatorname{col} X", pos="left", color="muted", size="footnotesize", gap=10)
     O = np.zeros(3)
     c.arrow3(F(O), F(ONE), color="muted", label=r"\mathbf{1}", pos="below")
     c.arrow3(F(O), F(XC), color="muted", label=r"\mathbf{x}", pos="below right")
     c.arrow3(F(O), F(YH), color="accent", label=r"\hat{\mathbf{y}} = H\mathbf{y}", pos="below")
     c.arrow3(F(O), F(Y), color="ink", label=r"\mathbf{y}", pos="above left")
     c.segment3(F(YH), F(Y), color="ink", width=style.VECTOR, dash="dashed")
-    c.label(F((YH + Y) / 2), r"\mathbf{e} = \mathbf{y} - \hat{\mathbf{y}}", pos="right", size="footnotesize")
+    c.label(F(YH + 0.75 * (Y - YH)), r"\mathbf{e} = \mathbf{y} - \hat{\mathbf{y}}", pos="right", size="footnotesize")
     s = 0.22
     d1, d2 = unit(E), unit(-YH)
     c.segment3(F(YH + s * d1), F(YH + s * (d1 + d2)), color="ink", width=style.CTRL)
