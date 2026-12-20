@@ -4,7 +4,8 @@ Two dots, R-Mod on the left and S-Mod on the right, with S = End_R(P)^op. An upp
 lower arrow P (x)_S - goes left. Under them: P goes to S, and S goes back to P; mu and nu are isomorphisms there first.
 The program checks the case R = M_2(Q), P = R E_11 (the first column), where S = E_11 R E_11 is Q. It computes, as
 spaces over Q, Hom_R(P, R) = E_11 R of dimension 2, End_R(P) = E_11 R E_11 of dimension 1, and checks that P^2 has the
-dimension 4 of R and that the columns E_11 and E_21 times P fill R, so that P is a generator.
+dimension 4 of R and that P E_11 + P E_12 = R, the image of P^2 -> R, (x, y) -> x E_11 + y E_12, so that P is a
+generator.
 """
 
 import numpy as np

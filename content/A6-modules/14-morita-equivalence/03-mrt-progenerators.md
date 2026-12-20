@@ -56,10 +56,10 @@ In $S = M_n(R)$ put $e = E_{11}$. Each matrix unit is $E_{ij} = E_{i1}E_{11}E_{1
 Let $\Lambda = T_2(k)$ be the ring of upper triangular $2 \times 2$ matrices over a field $k$, with basis $E_{11}$, $E_{12}$, $E_{22}$. The nonzero products $aE_{11}b$ of basis elements are $E_{11}$ and $E_{11}E_{11}E_{12} = E_{12}$, so $\Lambda E_{11}\Lambda = kE_{11} + kE_{12}$. The nonzero products $aE_{22}b$ are $E_{22}$ and $E_{12}E_{22}E_{22} = E_{12}$, so $\Lambda E_{22}\Lambda = kE_{12} + kE_{22}$. Neither ideal contains $1$. So the projective modules $\Lambda E_{11} = kE_{11}$ and $\Lambda E_{22} = kE_{12} + kE_{22}$ are not generators.
 :::
 
-The sum of the two modules of @ex:mrt-triangular-not-full is $\Lambda$, a generator. @fig:mrt-progenerator shows the summands of $\Lambda$ and of $M_2(k)$.
+The sum of the two modules of @ex:mrt-triangular-not-full is $\Lambda$, a generator. For $R = M_2(k)$ and $P = RE_{11}$, @fig:mrt-progenerator shows $R$ as a summand of $P^n$, here with $n = 2$.
 
 ::: figure fig:mrt-progenerator {fig=a6-mrt-progenerator width=0.9}
-Ideals $ReR$ drawn as sets of matrix places. Left: in $M_2(k)$ the idempotent $E_{11}$ is full, since $E_{i1}E_{11}E_{1j} = E_{ij}$ fills each place. Middle and right: in $T_2(k)$ the ideal of $E_{11}$ fills the first row and the ideal of $E_{22}$ fills the second column. Neither fills all three places.
+The generator $P = RE_{11}$ of $R = M_2(k)$, drawn as sets of matrix places. Left: $P$ is the first column. Middle: $x \mapsto xE_{12}$ maps $P$ onto the second column $RE_{22}$, and it is injective, so $RE_{22} \cong P$. Right: $R = RE_{11} \oplus RE_{22} \cong P^2$.
 :::
 
 ::: check chk:mrt-progenerators

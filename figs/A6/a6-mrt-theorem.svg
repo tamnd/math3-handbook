@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="307.08pt" height="116.7pt" viewBox="0 0 307.08 116.7">
 <!-- figure a6-mrt-theorem from figs/A6/a6-mrt-theorem.py, function theorem; fig:mrt-theorem -->
-<metadata id="m3-figure">{"name": "a6-mrt-theorem", "source": "figs/A6/a6-mrt-theorem.py", "function": "theorem", "labels": ["fig:mrt-theorem"], "sha256": "82adebcf55379a8b874581e525354d4afc257f7bde58c136b805496481642c4a", "alt": "Two dots, R-Mod on the left and S-Mod on the right. An upper arrow from left to right is marked Hom R of P, and a lower arrow from right to left is marked P tensor over S. Under the left dot stands P, under the right dot S, with a dashed arrow from P to S and one from S back to P, and the note that mu and nu are isomorphisms."}</metadata>
+<metadata id="m3-figure">{"name": "a6-mrt-theorem", "source": "figs/A6/a6-mrt-theorem.py", "function": "theorem", "labels": ["fig:mrt-theorem"], "sha256": "8f2d5154cd38f4ffa9f4f4f184e37488c211e25b29b1e49c4078176551326b94", "alt": "Two dots, R-Mod on the left and S-Mod on the right. An upper arrow from left to right is marked Hom R of P, and a lower arrow from right to left is marked P tensor over S. Under the left dot stands P, under the right dot S, with a dashed arrow from P to S and one from S back to P, and the note that mu and nu are isomorphisms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -71,10 +71,7 @@ func Glue(m MatModule) (Mat, error) {
     if err != nil {
         return nil, err
     }
-    d := c.D
-    if m.N*d != m.D {
-        return nil, fmt.Errorf("morita: dim N = %d is not %d dim E_11 N", m.D, m.N)
-    }
+    d := c.D // Check gives dim N = n d, as the E_ii are conjugate
     phi := Zero(m.D, m.D)
     for j := range m.N {
         col := Mul(m.P, m.E[j][0], b) // the image of block j

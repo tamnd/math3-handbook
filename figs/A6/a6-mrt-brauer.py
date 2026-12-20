@@ -42,7 +42,7 @@ def brauer(c):
     for k, d in enumerate(DIM):
         x = 1.8 * k
         col = "accent" if d in CENTRAL else "ink"
-        c.label((x, 0.5), rf"[{d}]", pos="center", color=col)
+        c.label((x, 0.5), rf"{d}", pos="center", color=col)
         for n, dim in zip((1, 2, 3), TABLE[d]):
             name = d if n == 1 else rf"M_{n}({d})"
             c.label((x, 0.5 - 0.4 * n), rf"{name}\ ({dim})", pos="center", size="footnotesize", color=col)
