@@ -2,11 +2,11 @@
 title: Where to go next
 ---
 
-You can now compute the fundamental group of a space from a cover by open sets or from its cells, and you can find all the covering spaces of a graph. You can compute the homology of a cell complex with the cellular chain complex, and its cohomology with the universal coefficient theorem. You can use the cup product to tell apart two spaces with the same groups, and Poincaré duality to find the cohomology of a closed manifold from half of it. You can count the fixed points of a map with its Lefschetz number. These skills open several roads.
+You can now compute the fundamental group of a space from a cover by open sets or from its cells, and you can find all the covering spaces of a graph. You can compute the homology of a cell complex with the cellular chain complex, and its cohomology with the universal coefficient theorem. You can use the cup product to tell apart two spaces with the same groups, and Poincaré duality to find the cohomology of a closed oriented manifold from half of it. You can count the fixed points of a map with its Lefschetz number. These skills open several roads.
 
 ## G6 Riemann Surfaces
 
-Chapter 4 unwrapped the circle with the maps $z \mapsto z^n$, and Section 5.6 sorted the closed surfaces by their genus. A Riemann surface is a surface on which a function such as the square root has one value at each point. G6 studies the branched coverings of the sphere by these surfaces, and the formula of Riemann and Hurwitz relates the Euler characteristics of Section 8.5 through such a covering. G6 also uses the intersection form of Section 11.6. Its milestone is the Riemann-Roch theorem. It needs N5 Complex Analysis and G4 Manifolds as well.
+Chapter 4 unwrapped the circle with the maps $z \mapsto z^n$, and Section 5.6 sorted the closed surfaces by their genus. A Riemann surface is a surface with a complex structure. The square root has one value at each point of its Riemann surface, which covers the plane minus 0 twice. G6 studies the branched coverings of the sphere by Riemann surfaces, and the formula of Riemann and Hurwitz relates the Euler characteristics of Section 8.5 through such a covering. G6 also uses the intersection form of Section 11.6. Its milestone is the Riemann-Roch theorem. It needs N5 Complex Analysis and G4 Manifolds as well.
 
 ## G9 Differential Topology
 
@@ -18,11 +18,11 @@ Chapter 2 defined the fundamental group, and Section 6.6 compared it with $H_1$.
 
 ## G11 Characteristic Classes
 
-Chapter 9 built cohomology, and Chapter 10 made it a ring. G11 gives each vector bundle classes in the cohomology of its base. These classes tell you, for example, that $\mathbb{R}P^2$ does not embed in $\mathbb{R}^3$. The first of these classes, the Stiefel-Whitney classes, are first computed in the ring $H^*(\mathbb{R}P^n; \mathbb{Z}/2)$ of Section 10.5. Its milestone is the signature theorem of Hirzebruch, which uses the intersection form of Section 11.6. G11 needs G8 Riemannian Geometry as well.
+Chapter 9 built cohomology, and Chapter 10 made it a ring. G11 gives each vector bundle classes in the cohomology of its base. These classes tell you, for example, that $\mathbb{R}P^2$ does not embed in $\mathbb{R}^3$. The Stiefel-Whitney classes are computed in the ring $H^*(\mathbb{R}P^n; \mathbb{Z}/2)$ of Section 10.5. Its milestone is the signature theorem of Hirzebruch, which uses the intersection form of Section 11.6. G11 needs G8 Riemannian Geometry as well.
 
 ## G16 Symplectic Geometry
 
-Section 11.6 defined the intersection form of a closed oriented manifold of even dimension. G16 studies the manifolds that carry a closed nondegenerate 2-form, such as the phase spaces of mechanics. The cohomology class of that form is a tool of Chapter 9, and the intersection form decides much of the topology of these manifolds. G16 needs G4 as well.
+G16 studies the manifolds that carry a symplectic form, a closed nondegenerate 2-form $\omega$, such as the phase spaces of mechanics. On a closed symplectic manifold $M$ of dimension $2n$, the class $[\omega]$ in $H^2(M; \mathbb{R})$ has $[\omega]^n \neq 0$ in the cup product ring of Chapter 10. So $S^4$ has no symplectic form, since $H^2(S^4; \mathbb{R}) = 0$. The intersection forms of Section 11.6, on surfaces and in dimension 4, come back there. G16 needs G4 as well.
 
 ## G17 Geometric Group Theory
 
@@ -30,15 +30,15 @@ Chapter 3 presented a group by generators and relations, and Section 4.6 found t
 
 ## G27 Dimension and Continua
 
-This book worked with CW complexes, which are tame. G27 studies spaces that are not, such as the Hawaiian earring, whose fundamental group is not free, and the pseudo-arc. It also proves that $\mathbb{R}^n$ has dimension $n$, which Section 7.6 began with invariance of domain. G27 needs only this book.
+This book worked with CW complexes, which are tame. G27 studies spaces that are not, such as the Hawaiian earring, whose fundamental group is not free, and the pseudo-arc. It also proves that $\mathbb{R}^n$ has dimension $n$, which Sections 7.4 and 7.6 began with the invariance of dimension and of domain. G27 needs only this book.
 
 ## C30 Topological Data Analysis
 
-Chapter 6 computed homology from a simplicial complex with matrices. C30 builds a simplicial complex from a cloud of points at each scale, and it follows the homology as the scale grows. This is persistent homology. The matrix reduction of Chapter 6 and the Smith normal form become its main algorithm. C30 needs C5 Data Analysis and P3 Probability Theory as well.
+Chapter 6 computed homology from a simplicial complex with matrices. C30 builds a simplicial complex from a cloud of points at each scale, and it follows the homology as the scale grows. This is persistent homology. The column reduction of the boundary matrices of Chapter 6, over a field, becomes its main algorithm. C30 needs C5 Data Analysis and P3 Probability Theory as well.
 
 ## D10 Structural Graph Theory and D23 Incidence Geometry and the Polynomial Method
 
-Section 5.6 sorted the closed surfaces, and D10 studies the graphs that can be drawn on each of them. D23 uses the Borsuk-Ulam theorem of Section 10.6 through the ham sandwich theorem: a polynomial cuts a set of points in space into equal parts. Both need D7 Extremal Combinatorics as well.
+Section 5.6 sorted the closed surfaces, and D10 studies the graphs that can be drawn on each of them. D23 uses the Borsuk-Ulam theorem of Section 10.6 through the ham sandwich theorem: the zero set of one polynomial cuts each of several finite sets of points into two halves. Both need D7 Extremal Combinatorics as well.
 
 ## F11 Homotopy Type Theory
 

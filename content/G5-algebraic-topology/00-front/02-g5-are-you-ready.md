@@ -4,7 +4,7 @@ title: Are you ready?
 
 This test checks the skills that this book uses from G1 Topology and A4 Rings, and from A3 Groups and A2 Advanced Linear Algebra in their closure. It has 15 questions. Do them with a pencil and no computer. Most people need about 45 minutes. The answers are at the back of the book, in @sec:g5-answers, and each answer names the section of G1, A3, A4 or A2 that teaches the skill.
 
-If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1 to 6 are needed from Chapter 1 on, and Question 7 from Chapter 2 on. Questions 8, 9 and 10 are needed for Chapter 3, and Questions 11, 12 and 15 for Chapter 6. Question 13 is needed for Chapter 7, and Question 14 for Chapters 9 and 10.
+If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1 to 6 are needed from Chapter 1 on, and Question 7 from Chapter 2 on. Questions 8 to 12 are needed for Chapter 3, and Question 15 for Chapter 6. Question 13 is needed for Chapter 7, and Question 14 for Chapters 9 and 10.
 
 ## Topology
 
