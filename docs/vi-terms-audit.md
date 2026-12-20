@@ -1364,3 +1364,30 @@ The vi text of the N7 front and back matter chose these words, with the N6 and A
 | condensed, liquid (vector spaces) | cô đặc, lỏng |
 | the closure of this book (its prerequisite books) | bao đóng các kiến thức cần có của cuốn sách này (as in T4) |
 | Link sections | các mục “Liên kết” |
+
+N7 Chapter 1 (normed and Banach spaces) chose these words. The registry gives không gian định chuẩn, không gian Banach, không gian các dãy dần về 0, chuẩn thương, không gian con có bù, không gian lồi chặt, lồi đều, cơ sở Schauder, hệ Faber-Schauder, tính chất xấp xỉ, đẳng cấu không gian định chuẩn and khả li.
+
+| English | Vietnamese |
+|---|---|
+| gap (between two functions), largest gap, root mean square gap | độ chênh, độ chênh lớn nhất, độ chênh căn trung bình bình phương |
+| right shift, multiplication operator | phép dịch phải, toán tử nhân |
+| running operators (of the book) | các toán tử được dùng xuyên suốt |
+| metric completion, tail bound | bổ sung đầy đủ mêtric, chặn phần đuôi |
+| the choice in a class | cách chọn đại diện trong một lớp |
+| compact ball theorem | định lý hình cầu compact |
+| infimum, span | cận dưới đúng, bao tuyến tính |
+| complement (linear algebra), range and kernel (of a projection) | phần bù, ảnh và hạt nhân |
+| modulo (a subspace) | theo môđulô |
+| max norm | chuẩn max |
+| corners (of a unit ball), corners (of a piecewise linear function) | đỉnh, điểm gãy |
+| flat piece, nearest point | mảnh phẳng, điểm gần nhất |
+| parallelogram law, Clarkson's inequalities | luật hình bình hành, bất đẳng thức Clarkson |
+| extreme point | điểm cực biên |
+| isometric isomorphism, isometry | đẳng cấu đẳng cự, phép đẳng cự |
+| linear bijection, bounded both ways | song ánh tuyến tính, bị chặn theo cả hai chiều |
+| hat function, hat coefficients, level (of hats) | hàm lều, hệ số lều, mức |
+| broken line, dyadic points, nodes | đường gấp khúc, các điểm nhị phân, các nút |
+| interpolant (Faber-Schauder) | hàm nội suy |
+| step functions | các hàm bậc thang |
+| golden section search | phép tìm kiếm lát cắt vàng |
+| instance (Lean) | thể hiện |
