@@ -39,7 +39,7 @@ $$ e_1 \approx 0.837565 , \qquad e_2 \approx 0.269594 , \qquad e_3 \approx -1.10
 The points of order 2 are $(e_i, -\tfrac12)$ (@fig:ctor-half-periods). The cubic takes the values $1, 1, -\tfrac12, \tfrac52, \tfrac1{16}, \tfrac{31}{16}$ at $\pm 1, \pm\tfrac12, \pm\tfrac14$, so it has no rational root, and $E(\mathbb{Q})[2] = \{O\}$.
 
 ::: figure fig:ctor-half-periods {fig=t4-ctor-half-periods width=0.95}
-Left: the period rectangle of $y^2 + y = x^3 - x$ with the half periods $\omega_1/2$, $(\omega_1 + \omega_2)/2$ and $\omega_2/2$. Right: the graph of $4X^3 - 4X + 1$ with its roots $e_3 < e_2 < e_1$, and an arrow from each half period to the value of $\wp$ there.
+Left: the period rectangle of $y^2 + y = x^3 - x$ with the half periods $\omega_1/2$, $(\omega_1 + \omega_2)/2$ and $\omega_2/2$, labelled with the values $e_1$, $e_2$, $e_3$ of $\wp$ there. Right: the graph of $4X^3 - 4X + 1$ with its roots $e_3 < e_2 < e_1$, in matching colours.
 :::
 
 ## The division polynomials on the torus

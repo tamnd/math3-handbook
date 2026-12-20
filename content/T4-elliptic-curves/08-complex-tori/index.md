@@ -5,7 +5,7 @@ title: Complex tori and the Weierstrass function
 Over $\mathbb{C}$ the curve $y^2 + y = x^3 - x$ is a parallelogram with opposite sides glued, and adding points is adding complex numbers. The point $(0, 0)$ sits at $z \approx 0.9296 + 1.2257i$, and $2(0, 0) = (1, 0)$ sits at $2z$, reduced by a period (@fig:ctor-opening).
 
 ::: figure fig:ctor-opening {fig=t4-ctor-opening width=0.95}
-Left: the period parallelogram of $y^2 + y = x^3 - x$, with sides $\omega_1 \approx 2.9935$ and $\omega_2 \approx 2.4514i$. The bottom edge and the middle line $\operatorname{Im} z = \omega_2/2$ are drawn thick. Right: the real points of the curve, the branch and the oval. The map $z \mapsto (\wp(z), \wp'(z))$, followed by a change of coordinates, takes the bottom edge onto the branch and the middle line onto the oval. It takes the marked point $z_P$ to $P = (0, 0)$ and $2z_P$ to $2P = (1, 0)$.
+Left: the period rectangle of $y^2 + y = x^3 - x$, with sides $\omega_1 \approx 2.9935$ and $\omega_2 \approx 2.4514i$. The bottom edge and the middle line through $\omega_2/2$ are drawn thick. Right: the real points of the curve, the branch and the oval. The map $z \mapsto (\wp(z), \wp'(z))$, followed by a change of coordinates, takes the bottom edge onto the branch and the middle line onto the oval. It takes the marked point $z_P$ to $P = (0, 0)$ and $2z_P$ to $2P = (1, 0)$.
 :::
 
 N5, Chapter 13, built the analysis: a lattice $\Lambda$ gives the Weierstrass function $\wp$, and $z \mapsto (\wp(z), \wp'(z))$ maps the torus $\mathbb{C}/\Lambda$ onto a cubic curve. This chapter goes the other way and turns that picture into a tool for arithmetic.
