@@ -1,7 +1,7 @@
 ---
 title: Phép chiếu trực giao
 source: content/N7-functional-analysis/02-hilbert-spaces/03-hilb-projection.md
-source_hash: "59cb7e21"
+source_hash: "d767cc20"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ Phép thử “$M^\perp = \{0\}$” là cách thông thường để chứng min
 ::: example ex:hilb-l2-hyperplanes (Hai siêu phẳng trong $\ell^2$)
 Cho $a = (2^{-k})_{k \ge 1}$, nên $\lVert a \rVert^2 = \sum 4^{-k} = \frac13$. Tập $M = \{ x \in \ell^2 : \langle a, x \rangle = 0 \}$ là một không gian con đóng, với $M^\perp = \overline{\operatorname{span} \{a\}} = \operatorname{span} \{a\}$ theo @prop:hilb-perp-perp. Phân tích của $e_1$ là $e_1 = (e_1 - \frac32 a) + \frac32 a$, vì $\langle a, e_1 \rangle / \lVert a \rVert^2 = \frac32$, và khoảng cách từ $e_1$ đến $M$ là $\frac32 \lVert a \rVert = \frac{\sqrt3}{2} \approx 0.866$.
 
-Bây giờ cho $D \subseteq c_{00}$ là tập các dãy hữu hạn với $\sum_k x_k = 0$. Nếu $y \perp D$, thì $y \perp e_1 - e_k$, nên $y_k = y_1$ với mọi $k$, và $y = 0$ vì $y \in \ell^2$. Vậy $D$ trù mật trong $\ell^2$, dù các vectơ có tổng $0$ tạo thành một mặt phẳng trong $\mathbb{R}^n$. @exr:hilb-dense-perp tìm thêm hai không gian con trù mật.
+Bây giờ cho $D \subseteq c_{00}$ là tập các dãy hữu hạn với $\sum_k x_k = 0$. Nếu $y \perp D$, thì $y \perp e_1 - e_k$, nên $y_k = y_1$ với mọi $k$, và $y = 0$ vì $y \in \ell^2$. Vậy $D$ trù mật trong $\ell^2$, dù trong $\mathbb{R}^n$ các vectơ có tổng $0$ tạo thành một siêu phẳng, một không gian con đóng và không trù mật. @exr:hilb-dense-perp tìm thêm hai không gian con trù mật.
 :::
 
 ## Xấp xỉ tốt nhất từ một hệ hữu hạn

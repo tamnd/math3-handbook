@@ -1,7 +1,7 @@
 ---
 title: Định lý Riesz-Fréchet
 source: content/N7-functional-analysis/02-hilbert-spaces/04-hilb-riesz.md
-source_hash: "74dd2ef9"
+source_hash: "67626b8e"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ Cùng ý tưởng đó biến một tích phân thành một vectơ. Cho $\ell(v
 $$ \langle u, v \rangle = \int_0^1 \Big( \frac12 - x \Big) v'(x) \, dx = \Big[ \Big( \frac12 - x \Big) v(x) \Big]_0^1 + \int_0^1 v = \ell(v) . $$
 Vậy $u$ là vectơ của $\ell$, và $\lVert \ell \rVert = \lVert u \rVert = \big( \int_0^1 (\frac12 - x)^2 \, dx \big)^{1/2} = \frac{1}{\sqrt{12}} \approx 0.289$. Hàm $u$ là nghiệm của $-u'' = 1$ với $u(0) = u(1) = 0$.
 
-Đây không phải là ngẫu nhiên. Cho $f \in L^2[0, 1]$, cho $\ell_f(v) = \int_0^1 f v$, và cho $u$ là vectơ của $\ell_f$. Khi đó @ex:hilb-green cho
+Đây không phải là ngẫu nhiên. Cho $f$ là một hàm thực trong $L^2[0, 1]$, cho $\ell_f(v) = \int_0^1 f v$, và cho $u$ là vectơ của $\ell_f$. Vì $H_0^1$ là một không gian Hilbert thực, tích trong của nó đối xứng, và @ex:hilb-green cho
 $$ u(x) = \langle G_x, u \rangle = \langle u, G_x \rangle = \ell_f(G_x) = \int_0^1 \big( \min(x, t) - x t \big) f(t) \, dt . $$
 Vế phải là $K f$, trong đó $K$ là toán tử của sợi dây trong @sec:bsp-examples, với nhân $\min(x, t) - x t$. Với $f = 1$, nó lại cho $u = \frac12 x (1 - x)$. @sec:hilb-lax-milgram dùng ý tưởng này cho phương trình $-u'' + u = f$.
 
