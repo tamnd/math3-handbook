@@ -5091,3 +5091,74 @@
     vi: [các không gian hữu hạn cực tiểu]
   home: G5/01-homotopy/07-htpy-finite
   prerequisites: [beat-point]
+
+# G5 Algebraic Topology, Chapter 2: The fundamental group.
+- id: topological-loop
+  term:
+    en: loop at a point
+    vi: vòng tại một điểm
+  forms:
+    en: [loops at a point]
+    vi: [các vòng tại một điểm]
+  home: G5/02-fundamental-group/01-fgrp-examples
+  prerequisites: [path-connected-space]
+- id: path-homotopy
+  term:
+    en: path homotopy
+    vi: đồng luân đường
+  forms:
+    en: [path homotopies, path homotopic, homotopic paths]
+    vi: [các đồng luân đường, đồng luân đường với nhau]
+  home: G5/02-fundamental-group/02-fgrp-path-homotopy
+  prerequisites: [homotopy-rel, topological-loop]
+  mathlib: Path.Homotopy
+- id: fundamental-group
+  term:
+    en: fundamental group
+    vi: nhóm cơ bản
+  forms:
+    en: [fundamental groups]
+    vi: [các nhóm cơ bản]
+  home: G5/02-fundamental-group/03-fgrp-group
+  prerequisites: [path-homotopy, group]
+  mathlib: FundamentalGroup
+- id: basepoint-change
+  term:
+    en: change of basepoint
+    vi: phép đổi điểm gốc
+  forms:
+    en: [changes of basepoint]
+    vi: [các phép đổi điểm gốc, đổi điểm gốc]
+  home: G5/02-fundamental-group/03-fgrp-group
+  prerequisites: [fundamental-group, group-isomorphism]
+  mathlib: FundamentalGroup.fundamentalGroupMulEquivOfPath
+- id: simply-connected-space
+  term:
+    en: simply connected space
+    vi: không gian đơn liên
+  forms:
+    en: [simply connected spaces]
+    vi: [các không gian đơn liên]
+  home: G5/02-fundamental-group/03-fgrp-group
+  prerequisites: [fundamental-group]
+  mathlib: SimplyConnectedSpace
+- id: induced-homomorphism
+  term:
+    en: induced homomorphism
+    vi: đồng cấu cảm sinh
+  forms:
+    en: [induced homomorphisms]
+    vi: [các đồng cấu cảm sinh]
+  home: G5/02-fundamental-group/04-fgrp-functor
+  prerequisites: [fundamental-group, group-homomorphism]
+  mathlib: FundamentalGroup.map
+- id: loop-degree
+  term:
+    en: degree of a loop
+    vi: bậc của một vòng
+  forms:
+    en: [degrees of loops]
+    vi: [bậc của vòng]
+  home: G5/02-fundamental-group/05-fgrp-circle
+  prerequisites: [topological-loop, path-homotopy]
+  mathlib: AddCircle.windingNumber
