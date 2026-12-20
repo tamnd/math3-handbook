@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="175.73pt" height="147.14pt" viewBox="0 0 175.73 147.14">
 <!-- figure t1-sqs-gaussian-division from figs/T1/t1-sqs-gaussian-division.py, function division; fig:sqs-gaussian-division -->
-<metadata id="m3-figure">{"name": "t1-sqs-gaussian-division", "source": "figs/T1/t1-sqs-gaussian-division.py", "function": "division", "labels": ["fig:sqs-gaussian-division"], "sha256": "c0bf3c4658e3931133c87267a56333c600b19ba7bf6ee46f1c604ea836bfdf10", "alt": "Part of the lattice of Gaussian integers, with x from 0 to 5 and y from 0 to 4. The quotient (27 + 23i) divided by (8 + i), about 3.68 + 2.42i, is a blue point. The nearest lattice point 4 + 2i is orange, with the unit square around it shaded. A short arrow joins them; its length is at most half the diagonal of the square."}</metadata>
+<metadata id="m3-figure">{"name": "t1-sqs-gaussian-division", "source": "figs/T1/t1-sqs-gaussian-division.py", "function": "division", "labels": ["fig:sqs-gaussian-division"], "sha256": "ea298d524b01c810953ec5e0aa6e9d60188da72c9d03b35f77a0d4bb3387847e", "alt": "Part of the lattice of Gaussian integers, with x from 0 to 5 and y from 0 to 4. The quotient (27 + 23i) divided by (8 + i), about 3.68 + 2.42i, is a blue point. The nearest lattice point 4 + 2i is orange, with the unit square around it shaded. A short arrow joins them; its length is at most half the diagonal of the square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -151,19 +151,19 @@
 <use xlink:href="#glyph-2-2" x="101.086" y="65.398"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-3" x="119.96" y="88.659"/>
+<use xlink:href="#glyph-2-3" x="103.099" y="102.44"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-4" x="125.237" y="88.659"/>
+<use xlink:href="#glyph-2-4" x="108.375" y="102.44"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-5" x="131.657" y="88.659"/>
+<use xlink:href="#glyph-2-5" x="114.796" y="102.44"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-6" x="136.42" y="88.659"/>
+<use xlink:href="#glyph-2-6" x="119.559" y="102.44"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-7" x="142.459" y="88.659"/>
-<use xlink:href="#glyph-2-8" x="145.683" y="88.659"/>
+<use xlink:href="#glyph-2-7" x="125.598" y="102.44"/>
+<use xlink:href="#glyph-2-8" x="128.822" y="102.44"/>
 </g>
 </svg>

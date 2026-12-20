@@ -594,6 +594,29 @@ G4 Chapter 10 (de Rham cohomology) chose these words. The registry gives đối 
 | homogeneous space | không gian thuần nhất |
 | oriented (surface) | đã định hướng |
 
+G4 Chapter 11 (distributions and the Frobenius theorem) chose these words. The registry gives phân bố trên đa tạp, đa tạp tích phân, đối hợp (phân bố đối hợp, tính đối hợp), phân bố khả tích, định lý Frobenius, phân lá, lá của phân lá, phân lá Reeb, cấu trúc tiếp xúc and định lý Chow.
+
+| English | Vietnamese |
+|---|---|
+| plane field, line field, field of $k$-planes | trường mặt phẳng, trường đường thẳng, trường các $k$-phẳng |
+| contact form, contact frame | dạng tiếp xúc, khung tiếp xúc |
+| contact planes | các mặt phẳng của cấu trúc tiếp xúc (mặt phẳng tiếp xúc stays tangent plane) |
+| nowhere zero, with no zero (form, field) | không triệt tiêu ở đâu |
+| flat chart, slice | bản đồ phẳng, lát |
+| gap (of four flows, of a parking loop) | độ hở (as in G4 Chapter 5) |
+| obstruction | vật cản |
+| total differential equation | phương trình vi phân toàn phần |
+| compatibility condition, defect | điều kiện tương thích, độ lệch |
+| integral surface, integrating factor | mặt tích phân, thừa số tích phân |
+| Kronecker foliation, Kronecker lines | phân lá Kronecker, các đường Kronecker |
+| solid torus, solid cylinder, boundary torus | xuyến đặc, hình trụ đặc, mặt xuyến biên |
+| holonomy | holonomy (as in G3) |
+| configuration space, heading, wheelbase | không gian cấu hình, hướng, khoảng cách trục |
+| iterated brackets, bracket-generating | các móc lặp, sinh bởi móc |
+| controllability, control theory, contact geometry | tính điều khiển được, lý thuyết điều khiển, hình học tiếp xúc |
+| bilinear covariant (Frobenius), complete system (Clebsch) | hiệp biến song tuyến tính, hệ đầy đủ |
+| ideal of forms, closed under $d$ | iđêan các dạng, đóng đối với $d$ |
+
 ### 5.5 Probability theory (P3)
 
 The P3 front matter chose these words. The chapters of P3 may make some of them registry concepts, and then the registry term rules.

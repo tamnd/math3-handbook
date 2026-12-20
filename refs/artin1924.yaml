@@ -1,0 +1,11 @@
+key: artin1924
+type: article
+authors: [Emil Artin]
+title: "Quadratische Körper im Gebiete der höheren Kongruenzen. I"
+journal: Mathematische Zeitschrift
+volume: 19
+year: 1924
+pages: 153-206
+doi: 10.1007/BF01181074
+open: false
+note: In German. Artin's thesis, with part II in the same volume (pages 207-246, DOI 10.1007/BF01181075). It treats the quadratic extensions of F_p(x) as analogues of quadratic number fields, defines their zeta functions, and states the analogue of the Riemann hypothesis, which it checks for many hyperelliptic curves.

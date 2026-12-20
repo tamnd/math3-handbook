@@ -35,4 +35,4 @@ def division(c):
     c.point((Q.real, Q.imag), color="series1", r=1.6)
     c.label((Q.real, Q.imag), r"\alpha/\beta", pos="above left", size="scriptsize", color="series1")
     c.point(k, color="series2", r=1.6)
-    c.label(k, r"\kappa = 4 + 2i", pos="below right", size="scriptsize", color="series2")
+    c.label((K.real, K.imag - 0.5), r"\kappa = 4 + 2i", pos="below", size="scriptsize", color="series2")

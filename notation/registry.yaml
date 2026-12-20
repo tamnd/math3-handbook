@@ -741,6 +741,8 @@ symbols:
     concept: significance-level-school
     volume: S22
     local:
+      - scope: T4/06-curves-finite-fields
+        meaning: a root of T^2 - aT + q, the polynomial of the Frobenius endomorphism of a curve over F_q
       - scope: C3/04-qr-least-squares
         meaning: the image alpha e_1 of x under the Householder reflection, alpha = -sign(x_1) ||x||_2
       - scope: C3/03-lu-cholesky
@@ -2712,6 +2714,8 @@ symbols:
         meaning: the set of the real points of a conic or a quadric q, the zeros of the polynomial q
       - scope: C4/04-lagrange-duality
         meaning: the normalizing sum of the Gibbs distributions, the sum of e^{<theta, f_k>} over the outcomes k, as Z(theta)
+      - scope: T4/06-curves-finite-fields
+        meaning: the zeta function exp(sum N_n T^n / n) of E over F_q, with N_n = #E(F_{q^n})
   # N3 Real Analysis, Chapter 1
   - latex: '\ell^p'
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
@@ -5454,6 +5458,15 @@ symbols:
     volume: T4
   - latex: '\bar{E}'
     meaning: the curve y^2 = x^3 - 2ax^2 + (a^2 - 4b)x paired with y^2 = x^3 + ax^2 + bx by the 2-isogeny
+    volume: T4
+  # T4 Elliptic Curves, Chapter 6
+  - latex: '\varphi'
+    meaning: the Frobenius endomorphism (x, y) -> (x^q, y^q) of an elliptic curve over F_q
+    concept: frobenius-endomorphism
+    volume: T4
+  - latex: 'a_p'
+    meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
+    concept: trace-of-frobenius
     volume: T4
   # N7 Functional Analysis, Chapter 1
   - latex: 'c_0'

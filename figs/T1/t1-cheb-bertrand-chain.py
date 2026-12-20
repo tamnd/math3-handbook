@@ -30,4 +30,4 @@ def plot(c):
         c.arc((m, 0), r, 0, 180, color="muted", width=0.6)
     for p, x in zip(CHAIN, xs):
         c.point((x, 0), color="accent", r=1.4)
-        c.label((x, 0), str(p), pos="below", size="scriptsize", math=False, color="accent", gap=3)
+        c.label((x, 0), str(p), pos="below", size="scriptsize", math=False, color="accent", gap=6)

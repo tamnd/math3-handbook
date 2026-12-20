@@ -39,6 +39,6 @@ def plot(c):
     for p, o in ORD.items():
         c.point((p, o), color="series1" if o == p - 1 else "series2", r=1.2)
     for p in (7, 31, 73, 127):
-        c.label((p, ORD[p]), str(p), pos="below right", size="tiny", math=False, color="series2")
+        c.label((p, ORD[p]), str(p), pos="below right" if p == 7 else "right", size="tiny", math=False, color="series2")
     c.label((200, 199), "p - 1", pos="right", size="tiny", math=False, color="series1")
     c.label((200, 99.5), "(p - 1)/2", pos="right", size="tiny", math=False, color="muted")

@@ -1,0 +1,12 @@
+key: weil1949
+type: article
+authors: [André Weil]
+title: Numbers of solutions of equations in finite fields
+journal: Bulletin of the American Mathematical Society
+volume: 55
+number: 5
+year: 1949
+pages: 497-508
+doi: 10.1090/S0002-9904-1949-09219-4
+open: true
+note: Counts the solutions of diagonal equations over finite fields with Gauss and Jacobi sums, and from these examples states the Weil conjectures on the zeta function of a variety over a finite field, rationality, a functional equation and the analogue of the Riemann hypothesis.
