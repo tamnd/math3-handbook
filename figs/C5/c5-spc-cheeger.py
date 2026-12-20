@@ -55,10 +55,10 @@ def cheeger(a, b):
            over=1.0)
     for v in (L2 / 2, math.sqrt(2 * L2)):
         a.segment((0, v), (34, v), color="muted", width=0.5, dash="dashed")
-    a.path([(j + 1, p) for j, p in enumerate(PHI)], color="accent", width=0.8)
+    a.path([(j + 1, p) for j, p in enumerate(PHI)], color="series1", width=0.8)
     a.point((18, PHI[B]), color="ink", hollow=True, r=3.2)
     for j, p in enumerate(PHI):
-        a.point((j + 1, p), color="accent", r=1.1)
+        a.point((j + 1, p), color="series1", r=1.1)
     a.caption = "the sweep on the karate club"
     ymax = math.sqrt(2 * XMAX)
     b.axes(0, XMAX, 0, ymax, xlabel=r"\lambda_2", ylabel=r"\varphi", xticks=[0.2, 0.4, 0.6], yticks=[0.5, 1],
