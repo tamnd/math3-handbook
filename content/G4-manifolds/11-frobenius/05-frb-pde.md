@@ -60,7 +60,7 @@ func SolveYX(f, g Slope, u0, a, b float64, n int) float64 {
 For $u_x = yu$, $u_y = xu$ both orders give $u(1, 0.5) = e^{0.5} \approx 1.6487$ to $10^{-10}$, with $200$ steps on each leg. For the contact planes, $z_x = y$ and $z_y = 0$, the condition reads $1 = 0$. Along $x$ first, the program gives $z(a, b) = 0$, and along $y$ first it gives $z(a, b) = ab$. @fig:frb-total-equation shows the solution surface of the first example.
 
 ::: figure fig:frb-total-equation {fig=g4-frb-total-equation width=1.0}
-The solution $u = e^{xy}$ of $u_x = yu$, $u_y = xu$ through $(0, 0, 1)$. (a) The surface over $\lvert x \rvert, \lvert y \rvert \le 1$, with small squares of the planes $du = yu \, dx + xu \, dy$ at a few points, which lie in the surface. (b) The two paths of the method from $(0, 0, 1)$ to the point over $(1, 0.5)$: along $x$ then $y$, and along $y$ then $x$. Both end at the height $e^{0.5}$.
+The solution $u = e^{xy}$ of $u_x = yu$, $u_y = xu$ through $(0, 0, 1)$. (a) The surface over $\lvert x \rvert, \lvert y \rvert \le 1$, with small squares of the planes $du = yu \, dx + xu \, dy$ at a few points, which are tangent to the surface. (b) The two paths of the method from $(0, 0, 1)$ to the point over $(1, 0.5)$: along $x$ then $y$, and along $y$ then $x$. Both end at the height $e^{0.5}$.
 :::
 
 ## Exact forms

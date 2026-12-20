@@ -14,6 +14,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "D1"))
 from d3kit import ring  # noqa: E402
 from d1color import adjacency, greedy, proper, vertex  # noqa: E402
 

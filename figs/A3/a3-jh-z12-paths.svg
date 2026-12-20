@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.56pt" height="154.04pt" viewBox="0 0 352.56 154.04">
 <!-- figure a3-jh-z12-paths from figs/A3/a3-jh-z12-paths.py, function z12; fig:jh-z12-paths -->
-<metadata id="m3-figure">{"name": "a3-jh-z12-paths", "source": "figs/A3/a3-jh-z12-paths.py", "function": "z12", "labels": ["fig:jh-z12-paths"], "sha256": "942666cd30735a8fe8dc0bed583f2e6afbe90768d3b1668f1d19b43eea2531fb", "alt": "Three copies of the lattice of the six subgroups of Z/12. In each copy one path from Z/12 at the top to the trivial subgroup at the bottom is coloured, with the factor groups on its steps. The paths go through the orders 6 and 3, through 6 and 2, and through 4 and 2, with the factors Z/2, Z/2, Z/3, then Z/2, Z/3, Z/2, then Z/3, Z/2, Z/2."}</metadata>
+<metadata id="m3-figure">{"name": "a3-jh-z12-paths", "source": "figs/A3/a3-jh-z12-paths.py", "function": "z12", "labels": ["fig:jh-z12-paths"], "sha256": "6e8b1c270fa07cd9a9fd4199fa7a548bfe7babecaf6f48add0a122d986542008", "alt": "Three copies of the lattice of the six subgroups of Z/12. In each copy one path from Z/12 at the top to the trivial subgroup at the bottom is coloured, with the factor groups on its steps. The paths go through the orders 6 and 3, through 6 and 2, and through 4 and 2, with the factors Z/2, Z/2, Z/3, then Z/2, Z/3, Z/2, then Z/3, Z/2, Z/2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -184,9 +184,9 @@
 <use xlink:href="#glyph-0-2" x="202.87" y="33.428"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-0" x="179.945" y="69.037"/>
-<use xlink:href="#glyph-0-1" x="185.005" y="69.037"/>
-<use xlink:href="#glyph-0-3" x="188.643" y="69.037"/>
+<use xlink:href="#glyph-0-0" x="178.903" y="75.83"/>
+<use xlink:href="#glyph-0-1" x="183.963" y="75.83"/>
+<use xlink:href="#glyph-0-3" x="187.601" y="75.83"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-0" x="146.037" y="104.645"/>

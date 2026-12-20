@@ -1,0 +1,15 @@
+# The labels of figs/F7/f7-indt-recursor.py in Vietnamese.
+"the parameters, implicit": "các tham số, ẩn"
+"the motive": "động cơ"
+"a case for nil": "trường hợp cho nil"
+"a case for cons": "trường hợp cho cons"
+"the major premise": "tiền đề chính"
+"arguments of cons": "các đối số của cons"
+"hypothesis for tail": "giả thiết cho tail"
+"motive at cons": "động cơ tại cons"
+'$\{ \mathrm{motive} : \mathrm{List} \,\alpha \to \mathrm{Sort} \,u \}$': '$\{ \mathrm{motive} : \mathrm{List} \,\alpha \to \mathrm{Sort} \,u \}$'
+'$\mathrm{motive} \,\mathrm{List.nil}$': '$\mathrm{motive} \,\mathrm{List.nil}$'
+'$( t : \mathrm{List} \,\alpha ) \to \mathrm{motive} \,t$': '$( t : \mathrm{List} \,\alpha ) \to \mathrm{motive} \,t$'
+'$( \mathrm{head} : \alpha ) \to ( \mathrm{tail} : \mathrm{List} \,\alpha )$': '$( \mathrm{head} : \alpha ) \to ( \mathrm{tail} : \mathrm{List} \,\alpha )$'
+'$\mathrm{motive} \,\mathrm{tail}$': '$\mathrm{motive} \,\mathrm{tail}$'
+'$\mathrm{motive} \,( \mathrm{List.cons} \,\mathrm{head} \,\mathrm{tail} )$': '$\mathrm{motive} \,( \mathrm{List.cons} \,\mathrm{head} \,\mathrm{tail} )$'

@@ -1,0 +1,25 @@
+code: C5
+title: Phân tích dữ liệu
+slug: data-analysis
+level: undergraduate
+year: 3
+budget: 400
+prerequisites: [P2, C3, C4, D3]
+lean_lib: C5
+chapters:
+  - 01-data-as-matrices
+  - 02-linear-models
+  - 03-principal-components
+  - 04-ridge-lasso
+  - 05-classification
+  - 06-model-selection
+  - 07-k-means
+  - 08-mixture-models
+  - 09-spectral-clustering
+  - 10-random-projections
+  - 11-kernel-methods
+  - 12-matrix-completion
+source: content/C5-data-analysis/volume.yaml
+source_hash: "235df1ec"
+translator: agent
+reviewed_by: ""

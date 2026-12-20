@@ -43,6 +43,6 @@ def cost(c):
         c.point(p, color="ink", hollow=True, r=1.8)
     for p in pts_s:
         c.point(p, color="accent", r=1.8)
-    c.text((11.1, 97.99), r"\texttt{Mathlib}", pos="left", size="footnotesize")
+    c.text((11.1, 97.99), r"\texttt{Mathlib}", pos="above left", size="footnotesize")
     c.text((3.75, 49.32), "with " + r"\texttt{exact?}", pos="above left", size="footnotesize", color="accent")
     c.text((6.0, 17), "import only", pos="above", size="footnotesize", color="muted")

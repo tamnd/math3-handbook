@@ -1,7 +1,7 @@
 ---
 title: Nhóm các phép quay
 source: content/G4-manifolds/01-smooth-manifolds/06-smf-rotations.md
-source_hash: "b03bdc75"
+source_hash: "0c9d0937"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Hai hệ số thác triển thành các hàm liên tục tại $\mathbf{v} = \ma
 Nhóm các phép quay như quả cầu đóng bán kính $\pi$. Tâm là phép đồng nhất $I$. Điểm $R_1$ là phép quay một góc $\pi/2$ quanh trục thẳng đứng, và $R_2$ là phép quay một góc $2\pi/3$ quanh một trục hướng về phía người đọc. Hai đầu của đường kính nét đứt là cùng một phép quay $R_3$, phép quay một góc $\pi$ quanh trục tọa độ thứ nhất.
 :::
 
-Quả cầu cho thấy một sự thật khó nhìn ra từ các ma trận. Bắt đầu tại $I$ và đi ra theo một đường kính tới biên. Bạn tới đầu đối diện và đi ngược về $I$. Vòng lặp các phép quay này, gồm các phép quay quanh một trục với góc từ $0$ tới $2\pi$, không thể co về $I$ trong $SO(3)$, trong khi cùng vòng lặp đó chạy hai lần thì co được. Đây là lý do của “mẹo thắt lưng” trong vật lý, và G5 chứng minh điều này bằng nhóm cơ bản của $\mathbb{R}P^3$.
+Quả cầu cho thấy một sự thật khó nhìn ra từ các ma trận. Bắt đầu tại $I$ và đi ra theo một đường kính tới biên. Bạn tới đầu đối diện và đi ngược về $I$. Vòng lặp các phép quay này, gồm các phép quay quanh một trục với góc từ $0$ tới $2\pi$, không thể co về $I$ trong $SO(3)$, trong khi cùng vòng lặp đó chạy hai lần thì co được. Đây là lý do của “mẹo thắt lưng” trong vật lý, và Chương 12 chứng minh điều này bằng cách nâng các vòng lặp qua phủ kép $S^3 \to SO(3)$.
 
 ## Các bản đồ Cayley
 

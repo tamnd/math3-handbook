@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="214.82pt" height="170.62pt" viewBox="0 0 214.82 170.62">
 <!-- figure f4-fla-basis-extension from figs/F4/f4-fla-basis-extension.py, function basis_extension; fig:fla-basis-extension -->
-<metadata id="m3-figure">{"name": "f4-fla-basis-extension", "source": "figs/F4/f4-fla-basis-extension.py", "function": "basis_extension", "labels": ["fig:fla-basis-extension"], "sha256": "25a4212f1e30a8338c22b8355cfe6fd891ad879d510390497110a99092ce4026", "alt": "Axes in space and a vertical plane through the origin, the kernel x + y = 0. Two arrows in the plane, k1 = (1, -1, 0) and k2 = (0, 0, 1). A third arrow v1 = (1, 0, 0) points out of the plane, along a dashed line C through the origin, which meets the plane only at the origin."}</metadata>
+<metadata id="m3-figure">{"name": "f4-fla-basis-extension", "source": "figs/F4/f4-fla-basis-extension.py", "function": "basis_extension", "labels": ["fig:fla-basis-extension"], "sha256": "1a5d9cd6562e615d36529cf19499810274dc75ce1b9cf0fee674578e177696fc", "alt": "Axes in space and a vertical plane through the origin, the kernel x + y = 0. Two arrows in the plane, k1 = (1, -1, 0) and k2 = (0, 0, 1). A third arrow v1 = (1, 0, 0) points out of the plane, along a dashed line C through the origin, which meets the plane only at the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -124,6 +124,6 @@
 <use xlink:href="#glyph-3-0" x="60.022" y="105.94"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="120.638" y="113.036"/>
+<use xlink:href="#glyph-2-2" x="114.329" y="113.997"/>
 </g>
 </svg>

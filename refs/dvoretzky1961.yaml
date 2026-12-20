@@ -1,0 +1,10 @@
+key: dvoretzky1961
+type: inproceedings
+authors: [Aryeh Dvoretzky, Paul Erdős, Shizuo Kakutani]
+title: Nonincrease everywhere of the Brownian motion process
+venue: Proceedings of the Fourth Berkeley Symposium on Mathematical Statistics and Probability, Volume 2
+publisher: University of California Press
+pages: 103-116
+year: 1961
+open: true
+note: Proves that almost every Brownian path has no point of increase. The method, which bounds the chance of a few small consecutive increments, gives a short proof of nowhere differentiability.

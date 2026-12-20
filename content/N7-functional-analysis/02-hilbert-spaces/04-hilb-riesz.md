@@ -68,7 +68,7 @@ The same idea turns an integral into a vector. Let $\ell(v) = \int_0^1 v$ on $H_
 $$ \langle u, v \rangle = \int_0^1 \Big( \frac12 - x \Big) v'(x) \, dx = \Big[ \Big( \frac12 - x \Big) v(x) \Big]_0^1 + \int_0^1 v = \ell(v) . $$
 So $u$ is the vector of $\ell$, and $\lVert \ell \rVert = \lVert u \rVert = \big( \int_0^1 (\frac12 - x)^2 \, dx \big)^{1/2} = \frac{1}{\sqrt{12}} \approx 0.289$. The function $u$ solves $-u'' = 1$ with $u(0) = u(1) = 0$.
 
-This is no accident. Let $f \in L^2[0, 1]$, let $\ell_f(v) = \int_0^1 f v$, and let $u$ be the vector of $\ell_f$. Then @ex:hilb-green gives
+This is no accident. Let $f$ be a real function in $L^2[0, 1]$, let $\ell_f(v) = \int_0^1 f v$, and let $u$ be the vector of $\ell_f$. Since $H_0^1$ is a real Hilbert space, its inner product is symmetric, and @ex:hilb-green gives
 $$ u(x) = \langle G_x, u \rangle = \langle u, G_x \rangle = \ell_f(G_x) = \int_0^1 \big( \min(x, t) - x t \big) f(t) \, dt . $$
 The right side is $K f$, where $K$ is the operator of the string of @sec:bsp-examples, with the kernel $\min(x, t) - x t$. For $f = 1$ it gives $u = \frac12 x (1 - x)$ again. @sec:hilb-lax-milgram uses this idea for the equation $-u'' + u = f$.
 

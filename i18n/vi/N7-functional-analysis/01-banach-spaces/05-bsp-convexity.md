@@ -30,14 +30,14 @@ Trong mỗi không gian, ta đưa ra các vectơ đơn vị $x \ne y$ với $\lV
 :::
 
 ::: example ex:bsp-l2-uniformly-convex (Không gian Hilbert)
-Chuẩn của $L^2(\mu)$ thỏa mãn luật hình bình hành $\lVert x + y \rVert^2 + \lVert x - y \rVert^2 = 2 \lVert x \rVert^2 + 2 \lVert y \rVert^2$. Với $\lVert x \rVert, \lVert y \rVert \le 1$ và $\lVert x - y \rVert \ge \varepsilon$, luật này cho
+Chuẩn của $L^2(\mu)$ thỏa mãn đẳng thức hình bình hành $\lVert x + y \rVert^2 + \lVert x - y \rVert^2 = 2 \lVert x \rVert^2 + 2 \lVert y \rVert^2$. Với $\lVert x \rVert, \lVert y \rVert \le 1$ và $\lVert x - y \rVert \ge \varepsilon$, luật này cho
 $$ \Big\lVert \frac{x + y}{2} \Big\rVert^2 \le 1 - \frac{\varepsilon^2}{4} , \qquad \delta = 1 - \sqrt{1 - \varepsilon^2/4} . $$
 Vậy $L^2(\mu)$, và cùng với nó $\ell^2$, là lồi đều. Điều tương tự đúng trong mỗi không gian có tích trong (Chương 2).
 :::
 
 ## Các bất đẳng thức Clarkson
 
-Với $p \ne 2$, luật hình bình hành không còn đúng, nhưng Clarkson đã tìm ra các bất đẳng thức đóng vai trò của nó.
+Với $p \ne 2$, đẳng thức hình bình hành không còn đúng, nhưng Clarkson đã tìm ra các bất đẳng thức đóng vai trò của nó.
 
 ::: proposition prop:bsp-clarkson (Clarkson)
 Với $1 < p < \infty$ và mỗi độ đo $\mu$, không gian $L^p(\mu)$ là lồi đều. Nói riêng, $\ell^p$ là lồi đều.

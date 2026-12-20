@@ -1,0 +1,10 @@
+# The labels of figs/F7/f7-indt-opening.py in Vietnamese.
+"declaration": "khai báo"
+"recursor": "hàm đệ quy nguyên thủy"
+'$\mathrm{inductive} \,\mathrm{Tree} \,( \alpha : \mathrm{Type} )$': '$\mathrm{inductive} \,\mathrm{Tree} \,( \alpha : \mathrm{Type} )$'
+'$\mid \mathrm{leaf} : \mathrm{Tree} \,\alpha$': '$\mid \mathrm{leaf} : \mathrm{Tree} \,\alpha$'
+'$\mid \mathrm{node} : \mathrm{Tree} \,\alpha \to \alpha \to \mathrm{Tree} \,\alpha \to \mathrm{Tree} \,\alpha$': '$\mid \mathrm{node} : \mathrm{Tree} \,\alpha \to \alpha \to \mathrm{Tree} \,\alpha \to \mathrm{Tree} \,\alpha$'
+'$\mathrm{Tree.rec} : \{ \alpha : \mathrm{Type} \} \to \{ \mathrm{motive} : \mathrm{Tree} \,\alpha \to \mathrm{Sort} \,u \}$': '$\mathrm{Tree.rec} : \{ \alpha : \mathrm{Type} \} \to \{ \mathrm{motive} : \mathrm{Tree} \,\alpha \to \mathrm{Sort} \,u \}$'
+'$\to \mathrm{motive} \,\mathrm{Tree.leaf}$': '$\to \mathrm{motive} \,\mathrm{Tree.leaf}$'
+'$\quad \mathrm{motive} \,l \to \mathrm{motive} \,r \to \mathrm{motive} \,( \mathrm{Tree.node} \,l \,a \,r ))$': '$\quad \mathrm{motive} \,l \to \mathrm{motive} \,r \to \mathrm{motive} \,( \mathrm{Tree.node} \,l \,a \,r ))$'
+'$\to ( t : \mathrm{Tree} \,\alpha ) \to \mathrm{motive} \,t$': '$\to ( t : \mathrm{Tree} \,\alpha ) \to \mathrm{motive} \,t$'

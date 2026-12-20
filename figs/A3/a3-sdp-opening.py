@@ -92,9 +92,9 @@ def opening(*panels):
             if r > 1:
                 q = (p[0] * (r + 0.36) / r, p[1] * (r + 0.36) / r)
             elif x == e:
-                q = (p[0], p[1] - 0.38)                # inside the inner triangle, clear of its edges
+                q = (p[0], p[1] - 0.62)                # inside the inner triangle, clear of its edges
             else:
-                t = math.atan2(p[1], p[0]) + (-1.45 if x == a else 1.45)
-                q = (p[0] + 0.45 * math.cos(t), p[1] + 0.45 * math.sin(t))
+                t = math.atan2(p[1], p[0]) + (1.31 if x == a else -1.31)     # below, between spoke and edge
+                q = (p[0] + 0.33 * math.cos(t), p[1] + 0.33 * math.sin(t))
             c.label(q, name(x), pos="center", size="footnotesize")
         c.caption = cap

@@ -1,7 +1,7 @@
 ---
 title: Quá trình Poisson
 source: content/P3-probability-theory/12-markov-processes/04-mkv-poisson.md
-source_hash: "e0118e3a"
+source_hash: "4a003caa"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Quá trình @eq:mkv-gaps là một quá trình Poisson cường độ $\lambda$.
 ::: proof
 Vectơ $(G_1, \ldots, G_{n+1})$ có mật độ $\lambda^{n+1} e^{-\lambda (g_1 + \cdots + g_{n+1})}$ trên $(0, \infty)^{n+1}$. Ánh xạ tuyến tính sang $(T_1, \ldots, T_{n+1})$ có định thức $1$, nên $(T_1, \ldots, T_{n+1})$ có mật độ $\lambda^{n+1} e^{-\lambda t_{n+1}}$ trên $\{0 < t_1 < \cdots < t_{n+1}\}$. Cố định $t > 0$. Trên biến cố $\{N_t = n\}$, tức là $\{T_n \le t < T_{n+1}\}$, viết $T_{n+1} = t + R$. Khi đó vectơ $(T_1, \ldots, T_n, R, G_{n+2}, G_{n+3}, \ldots, G_{n+m})$ có mật độ
 $$ \lambda^n e^{-\lambda t} \, \mathbf{1}_{\{0 < t_1 < \cdots < t_n < t\}} \cdot \lambda e^{-\lambda r} \cdot \prod_{j=2}^{m} \lambda e^{-\lambda g_{n+j}} $$ {#eq:mkv-poisson-density}
-với $r > 0$ và $g_{n+j} > 0$. Lấy tích phân theo mọi biến trừ $t_1, \ldots, t_n$ ta được $\mathbb{P}(N_t = n) = \lambda^n e^{-\lambda t} \cdot t^n / n!$, vì đơn hình $\{0 < t_1 < \cdots < t_n < t\}$ có thể tích $t^n / n!$. Vậy $N_t \sim \operatorname{Poisson}(\lambda t)$.
+với $r > 0$ và $g_{n+j} > 0$. Trước hết lấy tích phân theo $r$ và các $g_{n+j}$: mỗi thừa số $\lambda e^{-\lambda r}$ và $\lambda e^{-\lambda g_{n+j}}$ có tích phân bằng $1$. Còn lại mật độ $\lambda^n e^{-\lambda t}$ trên đơn hình $\{0 < t_1 < \cdots < t_n < t\}$. Sau đó lấy tích phân trên đơn hình, vốn có thể tích $t^n / n!$. Ta được $\mathbb{P}(N_t = n) = \lambda^n e^{-\lambda t} \cdot t^n / n!$. Vậy $N_t \sim \operatorname{Poisson}(\lambda t)$.
 
 Mật độ @eq:mkv-poisson-density là một tích. Vậy khi biết $N_t = n$, các thời gian $R, G_{n+2}, G_{n+3}, \ldots$ độc lập với phân phối $\operatorname{Exp}(\lambda)$, và độc lập với $(T_1, \ldots, T_n)$. Quá trình dịch có các thời điểm đến $R$, $R + G_{n+2}$, và cứ thế. Vậy nó được xây dựng theo @eq:mkv-gaps từ các khoảng cách mũ độc lập mới, và nó độc lập với $N_t$ và $(T_1, \ldots, T_{N_t})$. Các biến này xác định $N_s$ với mỗi $s \le t$, và chúng sinh ra $\mathcal{F}_t$. Điều này chứng minh khẳng định thứ hai. Phần 3 của @def:mkv-poisson-process suy ra từ đó, vì $N_t - N_s$ là số đếm đến thời điểm $t - s$ của quá trình dịch đi $s$. Với phần 2, áp dụng khẳng định thứ hai tại $t_{k-1}$: số gia cuối cùng độc lập với các số gia trước đó, vốn đo được đối với $\mathcal{F}_{t_{k-1}}$. Quy nạp theo $k$ hoàn tất chứng minh.
 :::

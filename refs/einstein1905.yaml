@@ -1,0 +1,11 @@
+key: einstein1905
+type: article
+authors: [Albert Einstein]
+title: "Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen"
+journal: Annalen der Physik
+volume: 17
+year: 1905
+pages: 549-560
+doi: 10.1002/andp.19053220806
+open: false
+note: In German. Shows that the displacement of a small particle in a liquid has a Gaussian law whose variance grows linearly in time, and links the rate to the number of molecules in a mole.

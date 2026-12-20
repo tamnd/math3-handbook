@@ -63,6 +63,6 @@ def mgf_curves(a, b):
     b.function(expo, -2, 0.99, ymax=6, color="ink", width=style.VECTOR)
     b.function(gamma2, -2, 0.99, ymax=6, color="accent", width=style.CURVE)
     b.label((-1.4, expo(-1.4)), r"1/(1 - t)", pos="above", size="scriptsize")
-    b.label((0.57, gamma2(0.57)), r"1/(1 - t)^2", pos="left", size="scriptsize", color="accent")
+    b.label((-0.08, 5.4), r"1/(1 - t)^2", pos="left", size="scriptsize", color="accent")
     b.point((0, 1), r=1.4)
     b.caption = r"$\operatorname{Exp}(1)$ and $\operatorname{Gamma}(2, 1)$"

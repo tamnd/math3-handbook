@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="189.99pt" height="178.84pt" viewBox="0 0 189.99 178.84">
 <!-- figure a3-jh-proof-diamond from figs/A3/a3-jh-proof-diamond.py, function diamond; fig:jh-proof-diamond -->
-<metadata id="m3-figure">{"name": "a3-jh-proof-diamond", "source": "figs/A3/a3-jh-proof-diamond.py", "function": "diamond", "labels": ["fig:jh-proof-diamond"], "sha256": "dbe3b09e880c39bb0d1957ae0a866ccd0398b580b1dee4beb1a0994af4f6fbad", "alt": "A diamond with G at the top, G_1 at the left, H_1 at the right and K, the intersection of G_1 and H_1, at the bottom. The sides from G to G_1 and from H_1 to K have one colour, and the sides from G to H_1 and from G_1 to K have another, for the isomorphic factor groups. Dashed lines run from G_1, from K and from H_1 down to the trivial group at the bottom."}</metadata>
+<metadata id="m3-figure">{"name": "a3-jh-proof-diamond", "source": "figs/A3/a3-jh-proof-diamond.py", "function": "diamond", "labels": ["fig:jh-proof-diamond"], "sha256": "d7a4571621a5bbde660d00913ec35d12305ba8f4423fdbb268d6c7159e2afcfb", "alt": "A diamond with G at the top, G_1 at the left, H_1 at the right and K, the intersection of G_1 and H_1, at the bottom. The sides from G to G_1 and from H_1 to K have one colour, and the sides from G to H_1 and from G_1 to K have another, for the isomorphic factor groups. Dashed lines run from G_1, from K and from H_1 down to the trivial group at the bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -161,25 +161,25 @@
 <use xlink:href="#glyph-1-0" x="161.834" y="60.601"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="98.606" y="103.494"/>
+<use xlink:href="#glyph-0-3" x="97.983" y="110.206"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="106.728" y="103.494"/>
+<use xlink:href="#glyph-0-4" x="106.105" y="110.206"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="114.102" y="103.494"/>
+<use xlink:href="#glyph-0-0" x="113.479" y="110.206"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="118.885" y="105.167"/>
+<use xlink:href="#glyph-1-0" x="118.262" y="111.878"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="123.929" y="103.494"/>
+<use xlink:href="#glyph-0-5" x="123.306" y="110.206"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="129.591" y="103.494"/>
+<use xlink:href="#glyph-0-2" x="128.968" y="110.206"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="134.96" y="105.167"/>
+<use xlink:href="#glyph-1-0" x="134.337" y="111.878"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="90.628" y="173.717"/>

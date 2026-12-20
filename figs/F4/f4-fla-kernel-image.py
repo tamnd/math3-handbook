@@ -32,7 +32,7 @@ def kernel_image(c):
     c.polygon3(PLANE, k=0.85, edge="accent")
     c.arrow3(O, V, color="accent", width=1.2, label=r"(1, -1, 5)", pos="right")
     c.label(PLANE[2], r"\ker T", pos="above", color="accent")
-    c.point(E, r"(1, 0, 0)", pos="below")
+    c.point(E, r"(1, 0, 0)", pos="right")
     ax = OFF
     c.arrow(ax + (-1.3, 0), ax + (1.8, 0), color="muted", width=0.5)
     c.arrow(ax + (0, -2.6), ax + (0, 3.4), color="muted", width=0.5)

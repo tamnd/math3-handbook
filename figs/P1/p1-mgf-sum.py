@@ -51,7 +51,7 @@ def mgf_sum(a, b):
     b.axes(-1.05, 0.7, 0, 6.6, xlabel="t", ylabel="", xticks=[-0.5, 0.5], yticks=[2, 4, 6], origin=(0, 0))
     b.function(m1, -1, 0.6, color="ink", width=style.VECTOR)
     b.function(m2, -1, 0.6, color="accent", width=style.CURVE)
-    b.label((0.6, m1(0.6)), r"1/(1 - t)", pos="left", size="scriptsize")
+    b.label((0.6, m1(0.6)), r"1/(1 - t)", pos="right", size="scriptsize")
     b.label((0.5, m2(0.5)), r"1/(1 - t)^2", pos="left", size="scriptsize", color="accent")
     b.point((0, 1), r=1.4)
     b.caption = "their mgfs"

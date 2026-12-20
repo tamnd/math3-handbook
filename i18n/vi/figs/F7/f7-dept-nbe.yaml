@@ -1,0 +1,11 @@
+# The labels of figs/F7/f7-dept-nbe.py in Vietnamese.
+'$\text{term}$': '$\text{hạng thức}$'
+'$\text{value}$': '$\text{giá trị}$'
+'$\text{neutral}$': '$\text{trung tính}$'
+'$\text{normal form}$': '$\text{dạng chuẩn tắc}$'
+'$\text{eval}$': '$\text{định giá}$'
+'$\text{apply to fresh } x$': '$\text{áp dụng cho } x \text{ mới}$'
+'$\text{quote}$': '$\text{đọc ngược}$'
+'$(\lambda f\,x.\,f\,(f\,x))\,(\lambda y.\,\mathrm{succ}\,y)$': '$(\lambda f\,x.\,f\,(f\,x))\,(\lambda y.\,\mathrm{succ}\,y)$'
+'$\mathrm{succ}\,(\mathrm{succ}\,x)$': '$\mathrm{succ}\,(\mathrm{succ}\,x)$'
+'$\lambda x.\,\mathrm{succ}\,(\mathrm{succ}\,x)$': '$\lambda x.\,\mathrm{succ}\,(\mathrm{succ}\,x)$'

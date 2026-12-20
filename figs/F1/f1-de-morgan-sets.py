@@ -38,7 +38,7 @@ def de_morgan(a, b, c):
     shade(c, CIRCLES, (True, False), k=0.88)     # outside B only: in B^c, not in A^c
     shade(c, CIRCLES, (False, True), k=0.88)     # outside A only
     for cv in (a, b, c):
-        outlines(cv, CIRCLES, BOX, names=("A", "B", "U"), name_at=((-0.55, 0.62), (1.72, 0.62), (2.27, 1.07)))
+        outlines(cv, CIRCLES, BOX, names=("A", "B", "U"), name_at=((-0.55, 0.45), (1.72, 0.45), (2.27, 1.07)))
     a.caption = r"$A \cup B$"
     b.caption = r"$(A \cup B)^{c}$"
     c.caption = r"$A^{c}$ and $B^{c}$; strong: $A^{c} \cap B^{c}$"

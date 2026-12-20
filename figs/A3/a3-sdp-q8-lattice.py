@@ -81,7 +81,7 @@ def lattices(left, right):
             c.point(p, color="series2" if key in mark else "ink", r=2.2 if key in mark else 1.6)
             side = "above" if p[1] == 3 else "below" if p[1] == 0 else "right" if p[0] >= 0 else "left"
             if c is left and p[1] == 1:
-                side = "below" if key != "r2" else "right"
+                side = {"r2": "below right", "r2s": "left", "rs": "right"}.get(key, "below")   # off the edges to e
             if c is left and key == "R":
                 side = "right"
             c.label(p, name[key], pos=side, size="scriptsize", color="series2" if key in mark else "ink")

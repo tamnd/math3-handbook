@@ -89,9 +89,10 @@ def cayley(a, b):
     for x, p in POS.items():
         a.point(p, r=1.8)
         r, t = math.hypot(*p), math.atan2(p[1], p[0])
-        t += -1.45 if x == C else 1.45             # beside an inner vertex, clear of its three edges
+        # beside e, and below the other two inner vertices (between spoke and edge), clear of all edges
+        t, d = (t + 1.45, 0.42) if x == E else ((t + 1.31, 0.33) if x == C else (t - 1.31, 0.33))
         q = (p[0] * (r + 0.34) / r, p[1] * (r + 0.34) / r) if r > 1 else \
-            (p[0] + 0.42 * math.cos(t), p[1] + 0.42 * math.sin(t))
+            (p[0] + d * math.cos(t), p[1] + d * math.sin(t))
         a.label(q, name(x), pos="center", size="footnotesize")
     a.caption = r"generators $(1\,2\,3)$ and $(1\,2)$"
     for i, x in enumerate(HEX):

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="167.44pt" height="164.73pt" viewBox="0 0 167.44 164.73">
 <!-- figure f1-clock-mod-7 from figs/F1/f1-clock-mod-7.py, function clock; fig:clock-mod-7 -->
-<metadata id="m3-figure">{"name": "f1-clock-mod-7", "source": "figs/F1/f1-clock-mod-7.py", "function": "clock", "labels": ["fig:clock-mod-7"], "sha256": "8a4b3c8a11ee0cca3e63d4063ac5073e860a3f87dd0edab3247a6e14c975c42b", "alt": "A circle with the hours 0 to 6, 0 at the top. Coloured arrows inside the circle go from 1 to 3, 3 to 2, 2 to 6, 6 to 4, 4 to 5 and 5 back to 1: the powers of 3 modulo 7."}</metadata>
+<metadata id="m3-figure">{"name": "f1-clock-mod-7", "source": "figs/F1/f1-clock-mod-7.py", "function": "clock", "labels": ["fig:clock-mod-7"], "sha256": "641089eff7de9911f48aa1c459bb6940d7ec117f1afd26150a8bfc9e306d80cf", "alt": "A circle with the hours 0 to 6, 0 at the top. Coloured arrows inside the circle go from 1 to 3, 3 to 2, 2 to 6, 6 to 4, 4 to 5 and 5 back to 1: the powers of 3 modulo 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -90,39 +90,39 @@
 <use xlink:href="#glyph-0-6" x="18.957" y="38.634"/>
 </g>
 <g fill="#962c8d">
-<use xlink:href="#glyph-1-0" x="117.262" y="59.601"/>
+<use xlink:href="#glyph-1-0" x="117.94" y="64.912"/>
 </g>
 <g fill="#962c8d">
-<use xlink:href="#glyph-2-0" x="120.494" y="56.994"/>
+<use xlink:href="#glyph-2-0" x="121.173" y="62.306"/>
 </g>
 <g fill="#962c8d">
-<use xlink:href="#glyph-1-0" x="100.848" y="131.413"/>
+<use xlink:href="#glyph-1-0" x="119.692" y="123.39"/>
 </g>
 <g fill="#962c8d">
-<use xlink:href="#glyph-2-1" x="104.08" y="128.806"/>
+<use xlink:href="#glyph-2-1" x="122.924" y="120.783"/>
 </g>
 <g fill="#962c8d">
-<use xlink:href="#glyph-1-0" x="126.359" y="99.465"/>
+<use xlink:href="#glyph-1-0" x="123.139" y="107.884"/>
 </g>
 <g fill="#962c8d">
-<use xlink:href="#glyph-2-2" x="129.591" y="96.858"/>
+<use xlink:href="#glyph-2-2" x="126.371" y="105.277"/>
 </g>
 <g fill="#962c8d">
-<use xlink:href="#glyph-1-0" x="43.58" y="59.601"/>
+<use xlink:href="#glyph-1-0" x="42.902" y="64.912"/>
 </g>
 <g fill="#962c8d">
-<use xlink:href="#glyph-2-3" x="46.812" y="56.994"/>
+<use xlink:href="#glyph-2-3" x="46.134" y="62.306"/>
 </g>
 <g fill="#962c8d">
-<use xlink:href="#glyph-1-0" x="59.995" y="131.418"/>
+<use xlink:href="#glyph-1-0" x="41.151" y="123.395"/>
 </g>
 <g fill="#962c8d">
-<use xlink:href="#glyph-2-4" x="63.227" y="128.811"/>
+<use xlink:href="#glyph-2-4" x="44.383" y="120.788"/>
 </g>
 <g fill="#962c8d">
-<use xlink:href="#glyph-1-0" x="34.483" y="99.467"/>
+<use xlink:href="#glyph-1-0" x="37.704" y="107.887"/>
 </g>
 <g fill="#962c8d">
-<use xlink:href="#glyph-2-5" x="37.715" y="96.861"/>
+<use xlink:href="#glyph-2-5" x="40.936" y="105.28"/>
 </g>
 </svg>

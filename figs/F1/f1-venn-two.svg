@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="73.62pt" viewBox="0 0 377.37 73.62">
 <!-- figure f1-venn-two from figs/F1/f1-venn-two.py, function venn_two; fig:venn-two -->
-<metadata id="m3-figure">{"name": "f1-venn-two", "source": "figs/F1/f1-venn-two.py", "function": "venn_two", "labels": ["fig:venn-two"], "sha256": "40d4836fd5c9dd5c6bd00d130fc396882a527db12c53e9c31964859fdbe79962", "alt": "Four panels, each a frame U with two overlapping circles A and B. (a) both circles shaded; (b) only the overlap shaded; (c) the part of A outside B shaded; (d) everything in the frame outside A shaded."}</metadata>
+<metadata id="m3-figure">{"name": "f1-venn-two", "source": "figs/F1/f1-venn-two.py", "function": "venn_two", "labels": ["fig:venn-two"], "sha256": "eec651d4dd4093773bea1e56d6a51af66b0e324bbdc3642c8e3052fe6af899c2", "alt": "Four panels, each a frame U with two overlapping circles A and B. (a) both circles shaded; (b) only the overlap shaded; (c) the part of A outside B shaded; (d) everything in the frame outside A shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -60,10 +60,10 @@
 </g>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 73.36 -27.3 C 73.36 -16.4 64.53 -7.57 53.63 -7.57 C 42.74 -7.57 33.9 -16.4 33.9 -27.3 C 33.9 -38.19 42.74 -47.03 53.63 -47.03 C 64.53 -47.03 73.36 -38.19 73.36 -27.3 Z M 73.36 -27.3 " transform="matrix(0.995, 0, 0, -0.995, -1.45, 0.541)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="15.409" y="18.47"/>
+<use xlink:href="#glyph-0-0" x="15.409" y="21.798"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="60.489" y="18.421"/>
+<use xlink:href="#glyph-0-1" x="60.489" y="21.749"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="70.879" y="9.53"/>
@@ -89,10 +89,10 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 149.67 -27.3 C 149.67 -16.4 140.84 -7.57 129.94 -7.57 C 119.05 -7.57 110.21 -16.4 110.21 -27.3 C 110.21 -38.19 119.05 -47.03 129.94 -47.03 C 140.84 -47.03 149.67 -38.19 149.67 -27.3 Z M 149.67 -27.3 " transform="matrix(0.995, 0, 0, -0.995, -1.45, 0.541)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 172.35 -27.3 C 172.35 -16.4 163.52 -7.57 152.62 -7.57 C 141.72 -7.57 132.89 -16.4 132.89 -27.3 C 132.89 -38.19 141.72 -47.03 152.62 -47.03 C 163.52 -47.03 172.35 -38.19 172.35 -27.3 Z M 172.35 -27.3 " transform="matrix(0.995, 0, 0, -0.995, -1.45, 0.541)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="113.888" y="18.47"/>
+<use xlink:href="#glyph-0-0" x="113.888" y="21.798"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="158.968" y="18.421"/>
+<use xlink:href="#glyph-0-1" x="158.968" y="21.749"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="169.358" y="9.53"/>
@@ -118,10 +118,10 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 248.69 -27.3 C 248.69 -16.4 239.85 -7.57 228.96 -7.57 C 218.06 -7.57 209.23 -16.4 209.23 -27.3 C 209.23 -38.19 218.06 -47.03 228.96 -47.03 C 239.85 -47.03 248.69 -38.19 248.69 -27.3 Z M 248.69 -27.3 " transform="matrix(0.995, 0, 0, -0.995, -1.45, 0.541)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 271.36 -27.3 C 271.36 -16.4 262.53 -7.57 251.63 -7.57 C 240.74 -7.57 231.91 -16.4 231.91 -27.3 C 231.91 -38.19 240.74 -47.03 251.63 -47.03 C 262.53 -47.03 271.36 -38.19 271.36 -27.3 Z M 271.36 -27.3 " transform="matrix(0.995, 0, 0, -0.995, -1.45, 0.541)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="212.395" y="18.47"/>
+<use xlink:href="#glyph-0-0" x="212.395" y="21.798"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="257.474" y="18.421"/>
+<use xlink:href="#glyph-0-1" x="257.474" y="21.749"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="267.865" y="9.53"/>
@@ -150,10 +150,10 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 370.38 -27.3 C 370.38 -16.4 361.55 -7.57 350.65 -7.57 C 339.75 -7.57 330.92 -16.4 330.92 -27.3 C 330.92 -38.19 339.75 -47.03 350.65 -47.03 C 361.55 -47.03 370.38 -38.19 370.38 -27.3 Z M 370.38 -27.3 " transform="matrix(0.995, 0, 0, -0.995, -1.45, 0.541)"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="310.901" y="18.47"/>
+<use xlink:href="#glyph-0-0" x="310.901" y="21.798"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="355.981" y="18.421"/>
+<use xlink:href="#glyph-0-1" x="355.981" y="21.749"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="366.372" y="9.53"/>

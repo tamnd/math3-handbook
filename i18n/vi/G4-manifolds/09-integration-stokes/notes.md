@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/G4-manifolds/09-integration-stokes/notes.md
-source_hash: "d61a85e1"
+source_hash: "19b76607"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Năm 1887, Jordan phát biểu và chứng minh định lý tách cho các đư�
 
 ## Đi tiếp từ đây
 
-Chương 10 xây dựng đối đồng điều de Rham, gồm các dạng đóng theo modulo các dạng khớp. Định lý Stokes cho các bất biến đầu tiên của nó: tích phân $\int_{S^1} d\theta = 2\pi$ cho thấy $H^1(S^1) \ne 0$, và diện tích $4\pi$ cho thấy $H^2(S^2) \ne 0$. Tích phân trên một đa tạp compact liên thông định hướng cho đẳng cấu $H^n(M) \cong \mathbb{R}$, và bậc của một ánh xạ giữa các đa tạp như vậy trở thành một số nguyên. Chương 12 xây dựng các dạng thể tích được bảo toàn bởi các phép tịnh tiến trái của một nhóm Lie, như trong @exr:stk-lie-orientable, và dùng chúng để tích phân trên $SO(3)$. G8, hình học Riemann, dùng định lý divergence của @sec:stk-riemannian với toán tử Laplace-Beltrami, và chứng minh định lý Gauss-Bonnet cho các mặt compact bằng dạng liên thông của @sec:stk-link-g3.
+Chương 10 xây dựng đối đồng điều de Rham, gồm các dạng đóng theo modulo các dạng khớp. Định lý Stokes cho các bất biến đầu tiên của nó: tích phân $\int_{S^1} d\theta = 2\pi$ cho thấy $H^1(S^1) \ne 0$, và diện tích $4\pi$ cho thấy $H^2(S^2) \ne 0$. Tích phân trên một đa tạp compact liên thông định hướng cho đẳng cấu $H^n(M) \cong \mathbb{R}$, và bậc của một ánh xạ giữa các đa tạp như vậy trở thành một số nguyên. Chương 12 xây dựng các dạng thể tích được bảo toàn bởi các phép tịnh tiến trái của một nhóm Lie, như trong @exr:stk-lie-orientable. G8, hình học Riemann, dùng định lý divergence của @sec:stk-riemannian với toán tử Laplace-Beltrami, và chứng minh định lý Gauss-Bonnet cho các mặt compact bằng dạng liên thông của @sec:stk-link-g3.
 
 ## Sách khác
 

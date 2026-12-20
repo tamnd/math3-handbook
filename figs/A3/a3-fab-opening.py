@@ -53,7 +53,8 @@ def opening(c):
                 c.point((x, y), r=2.4, color="series1")
             else:
                 c.point((x, y), r=1.0, color="muted")
-            c.label((x, y), str(k), pos="above right", size="scriptsize", color="series1" if k == 0 else "ink",
+            side = "below right" if (x, y) in ((0, 0), U) else "above right"   # clear of the edges going up
+            c.label((x, y), str(k), pos=side, size="scriptsize", color="series1" if k == 0 else "ink",
                     gap=1.2)
     c.arrow((0, 0), U, color="series2", width=1.0)
     c.arrow((0, 0), V, color="series2", width=1.0)

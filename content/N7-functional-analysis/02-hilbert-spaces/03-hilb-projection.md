@@ -71,7 +71,7 @@ The test "$M^\perp = \{0\}$" is the usual way to prove that a subspace is dense.
 ::: example ex:hilb-l2-hyperplanes (Two hyperplanes in $\ell^2$)
 Let $a = (2^{-k})_{k \ge 1}$, so $\lVert a \rVert^2 = \sum 4^{-k} = \frac13$. The set $M = \{ x \in \ell^2 : \langle a, x \rangle = 0 \}$ is a closed subspace, with $M^\perp = \overline{\operatorname{span} \{a\}} = \operatorname{span} \{a\}$ by @prop:hilb-perp-perp. The decomposition of $e_1$ is $e_1 = (e_1 - \frac32 a) + \frac32 a$, since $\langle a, e_1 \rangle / \lVert a \rVert^2 = \frac32$, and the distance from $e_1$ to $M$ is $\frac32 \lVert a \rVert = \frac{\sqrt3}{2} \approx 0.866$.
 
-Now let $D \subseteq c_{00}$ be the set of the finite sequences with $\sum_k x_k = 0$. If $y \perp D$, then $y \perp e_1 - e_k$, so $y_k = y_1$ for all $k$, and $y = 0$ since $y \in \ell^2$. So $D$ is dense in $\ell^2$, although the vectors with the sum $0$ form a plane in $\mathbb{R}^n$. @exr:hilb-dense-perp finds two more dense subspaces.
+Now let $D \subseteq c_{00}$ be the set of the finite sequences with $\sum_k x_k = 0$. If $y \perp D$, then $y \perp e_1 - e_k$, so $y_k = y_1$ for all $k$, and $y = 0$ since $y \in \ell^2$. So $D$ is dense in $\ell^2$, although in $\mathbb{R}^n$ the vectors with the sum $0$ form a hyperplane, a closed subspace that is not dense. @exr:hilb-dense-perp finds two more dense subspaces.
 :::
 
 ## Best approximation from a finite system

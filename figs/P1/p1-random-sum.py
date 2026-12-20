@@ -49,6 +49,6 @@ def random_sum(a, b):
     for h, p in enumerate(LAW):
         b.polygon([(h - 0.3, 0), (h + 0.3, 0), (h + 0.3, float(p)), (h - 0.3, float(p))],
                   fill=tint("accent", 0.55), color="accent", width=0.5)
-    b.polygon([(1.75, -0.06), (1.63, -0.09), (1.87, -0.09)], fill="ink", color="ink", width=0.4)
-    b.label((1.9, -0.075), r"\text{mean } \tfrac74", pos="right", size="scriptsize")
+    b.polygon([(1.75, -0.075), (1.63, -0.105), (1.87, -0.105)], fill="ink", color="ink", width=0.4)
+    b.label((1.9, -0.09), r"\text{mean } \tfrac74", pos="right", size="scriptsize")
     b.caption = r"$\mathbb{P}(H = h)$"

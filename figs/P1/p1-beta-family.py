@@ -39,7 +39,7 @@ def beta_family(p, q):
     p.label((0.96, beta_pdf(0.5, 0.5)(0.96)), r"a = \tfrac12", pos="left", size="scriptsize")
     p.label((1, 1), r"a = 1", pos="right", size="scriptsize")
     p.label((0.3, beta_pdf(2, 2)(0.3)), r"a = 2", pos="above left", size="scriptsize")
-    p.label((0.5, beta_pdf(8, 8)(0.5)), r"a = 8", pos="right", size="scriptsize")
+    p.label((0.5, beta_pdf(8, 8)(0.5)), r"a = 8", pos="above right", size="scriptsize")
     p.axes(0, 1, 0, 3.4, xlabel="x", ylabel="", xticks=[0.5, 1], yticks=[1, 2, 3], zero="0")
     p.caption = r"$\operatorname{Beta}(a, a)$"
     for (a, b), kw in (((2, 5), dict(color="accent", width=style.CURVE)),

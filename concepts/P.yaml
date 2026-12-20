@@ -2854,3 +2854,45 @@
     vi: hàng đợi M/M/1
   home: P3/12-markov-processes/07-mkv-queue
   prerequisites: [birth-death-chain, poisson-process]
+- id: gaussian-process
+  term:
+    en: Gaussian process
+    vi: quá trình Gauss
+  forms:
+    en: [Gaussian processes]
+  home: P3/13-brownian-motion/02-brown-definition
+  prerequisites: [gaussian-random-vector, covariance]
+  mathlib: ProbabilityTheory.IsGaussianProcess
+- id: brownian-motion
+  term:
+    en: Brownian motion
+    vi: chuyển động Brown
+  home: P3/13-brownian-motion/02-brown-definition
+  prerequisites: [gaussian-process, continuous-function]
+  mathlib: ProbabilityTheory.IsBrownianReal
+- id: schauder-functions
+  term:
+    en: Schauder functions
+    vi: các hàm Schauder
+  forms:
+    en: [Schauder function]
+  home: P3/13-brownian-motion/03-brown-levy
+  prerequisites: [continuous-function, uniform-convergence]
+- id: wiener-measure
+  term:
+    en: Wiener measure
+    vi: độ đo Wiener
+  home: P3/13-brownian-motion/03-brown-levy
+  prerequisites: [brownian-motion, image-measure]
+- id: brownian-scaling
+  term:
+    en: Brownian scaling
+    vi: phép co giãn Brown
+  home: P3/13-brownian-motion/04-brown-invariance
+  prerequisites: [brownian-motion]
+- id: quadratic-variation
+  term:
+    en: quadratic variation
+    vi: biến phân bậc hai
+  home: P3/13-brownian-motion/05-brown-paths
+  prerequisites: [brownian-motion, total-variation]

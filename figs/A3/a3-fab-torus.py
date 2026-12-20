@@ -51,7 +51,8 @@ def torus(left, right):
     for p in INSIDE:
         left.point(p, r=1.6, color="series1")
         a, b = f(*p)
-        left.label(p, f"{a},{b}", pos="above", size="tiny", gap=1.0)
+        side = {(0, 0): "below right", (1, 2): "left"}.get(tuple(p), "above")     # off the edge of the region
+        left.label(p, f"{a},{b}", pos=side, size="tiny", gap=1.0)
     left.caption = r"12 points of $\mathbb{Z}^2$, one in each coset of $L$"
     for a in range(2):
         for b in range(6):

@@ -42,8 +42,8 @@ def borel_cantelli_strong(a, b):
     a.curve(list(zip(x[keep], FRAC[IDX][keep])), color="ink", width=style.VECTOR)
     for m in OUT:
         if m >= 10:
-            a.segment((math.log10(m), 0.27), (math.log10(m), 0.29), color="accent", width=style.CONSTR)
-    a.label((math.log10(OUT[-1]), 0.27), "N", pos="below", size="scriptsize", color="accent")
+            a.segment((math.log10(m), 0.235), (math.log10(m), 0.255), color="accent", width=style.CONSTR)
+    a.label((math.log10(OUT[-1]), 0.235), "N", pos="below", size="scriptsize", color="accent")
     a.caption = "one run"
     b.axes(2.5, 4, -3, 0.5, xlabel=r"\log_{10} n", ylabel="", xticks=[3, 4], yticks=[-3, -2, -1, 0],
            yticklabels=["10^{-3}", "10^{-2}", "10^{-1}", "1"], origin=(2.5, -3), zero="", over=0.05)

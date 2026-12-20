@@ -52,7 +52,7 @@ The two coefficients extend to continuous functions at $\mathbf{v} = \mathbf{0}$
 The rotation group as the closed ball of radius $\pi$. The centre is the identity $I$. The point $R_1$ is the rotation by $\pi/2$ about the vertical axis, and $R_2$ is the rotation by $2\pi/3$ about an axis toward the reader. The two ends of the dashed diameter are one rotation $R_3$, the rotation by $\pi$ about the first coordinate axis.
 :::
 
-The ball shows a fact that is hard to see from the matrices. Start at $I$ and move out along a diameter to the boundary. You arrive at the opposite end and move back to $I$. This loop of rotations, the turns about one axis by angles from $0$ to $2\pi$, cannot be shrunk to $I$ in $SO(3)$, while the same loop run twice can. This is the reason for the "belt trick" of physics, and G5 proves it with the fundamental group of $\mathbb{R}P^3$.
+The ball shows a fact that is hard to see from the matrices. Start at $I$ and move out along a diameter to the boundary. You arrive at the opposite end and move back to $I$. This loop of rotations, the turns about one axis by angles from $0$ to $2\pi$, cannot be shrunk to $I$ in $SO(3)$, while the same loop run twice can. This is the reason for the "belt trick" of physics, and Chapter 12 proves it by lifting loops through the double cover $S^3 \to SO(3)$.
 
 ## The Cayley charts
 

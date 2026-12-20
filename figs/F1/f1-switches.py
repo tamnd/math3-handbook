@@ -26,7 +26,7 @@ def switch(c, x, y, closed, name):
     a = 0 if closed else math.radians(32)
     c.segment((x, y), (x + 0.62 * math.cos(a), y + 0.62 * math.sin(a)), width=1.1,
               color="accent" if closed else "ink")
-    c.label((x + 0.3, y + 0.32), name, pos="center")
+    c.label((x + 0.3, y + 0.32) if closed else (x + 0.1, y + 0.34), name, pos="center")
 
 
 def battery(c, x, y0, y1):

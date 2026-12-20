@@ -1,0 +1,13 @@
+key: shoenfield1959
+type: article
+authors: [J. R. Shoenfield]
+last_names: [Shoenfield]
+title: On degrees of unsolvability
+journal: Annals of Mathematics
+volume: 69
+number: 3
+year: 1959
+pages: 644-653
+doi: 10.2307/1970028
+open: false
+note: Proves that the sets computable in the jump of a set are the limits of functions computable in the set, and uses it to study the degrees below the halting problem.

@@ -1,0 +1,12 @@
+key: pierce2000
+type: article
+authors: [Benjamin C. Pierce, David N. Turner]
+title: Local type inference
+venue: ACM Transactions on Programming Languages and Systems
+volume: 22
+number: 1
+pages: 1-44
+year: 2000
+doi: 10.1145/345099.345100
+open: false
+note: Type inference for a language with subtyping and polymorphism by two modes, one that checks a term against a type and one that synthesizes its type, which made bidirectional checking widely known.

@@ -1,0 +1,9 @@
+key: donsker1951
+type: book
+authors: [Monroe D. Donsker]
+title: An invariance principle for certain probability limit theorems
+publisher: American Mathematical Society
+series: Memoirs of the American Mathematical Society 6
+year: 1951
+open: false
+note: Proves that the rescaled partial sums of independent variables with mean zero and finite variance converge in law to Brownian motion, so that limits of functionals of the walk can be found from any one walk.

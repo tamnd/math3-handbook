@@ -1,0 +1,11 @@
+key: borsuk1933
+type: article
+authors: [Karol Borsuk]
+title: Drei Sätze über die n-dimensionale euklidische Sphäre
+journal: Fundamenta Mathematicae
+volume: 20
+year: 1933
+pages: 177-190
+doi: 10.4064/fm-20-1-177-190
+open: true
+note: In German. Proves that each map of the sphere S^n to R^n takes the same value at two antipodal points, the theorem that Ulam had conjectured, and that a cover of S^n by n + 1 closed sets has a set that contains two antipodal points.

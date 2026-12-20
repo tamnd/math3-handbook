@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.76pt" height="113.88pt" viewBox="0 0 301.76 113.88">
 <!-- figure g1-sax-regular from figs/G1/g1-sax-regular.py, function regular; fig:sax-regular -->
-<metadata id="m3-figure">{"name": "g1-sax-regular", "source": "figs/G1/g1-sax-regular.py", "function": "regular", "labels": ["fig:sax-regular"], "sha256": "aa2ff65ca3cf127c5a9ea2fbc8bbea4fee3c4801fbe0f56ff7c46fe1df9d9b62", "alt": "Two boxes. Left: a point x in a dashed disc V, and a shaded closed set F in a dashed oval W; the disc and the oval do not meet. Right: the same picture, with the part of the box outside F shaded as U, and the disc V drawn with a solid edge for its closure, which lies inside U."}</metadata>
+<metadata id="m3-figure">{"name": "g1-sax-regular", "source": "figs/G1/g1-sax-regular.py", "function": "regular", "labels": ["fig:sax-regular"], "sha256": "ea5f250a4dedcf85104f9cec03ac3953704207ff7bdcebfac93cf67b8a0ae7d9", "alt": "Two boxes. Left: a point x in a dashed disc V, and a shaded closed set F in a dashed oval W; the disc and the oval do not meet. Right: the same picture, with the part of the box outside F shaded as U, and the disc V drawn with a solid edge for its closure, which lies inside U."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -73,8 +73,7 @@
 <use xlink:href="#glyph-3-1" x="68.833" y="106.627"/>
 <use xlink:href="#glyph-3-2" x="72.926" y="106.627"/>
 </g>
-<path fill="#dadcdf" d="M 164.37 91.59 L 296.87 91.59 L 296.87 4.63 L 164.37 4.63 Z M 164.37 91.59 "/>
-<path fill="#ffffff" d="M 290.66 91.59 L 292.28 91.36 L 293.78 90.74 L 295.05 89.78 L 296.04 88.48 L 296.67 86.98 L 296.87 85.39 L 296.87 10.83 L 296.67 9.21 L 296.04 7.71 L 295.05 6.44 L 293.78 5.45 L 292.28 4.83 L 290.66 4.63 L 170.57 4.63 L 168.96 4.83 L 167.46 5.45 L 166.18 6.44 L 165.19 7.71 L 164.57 9.21 L 164.37 10.83 L 164.37 85.39 L 164.57 86.98 L 165.19 88.48 L 166.18 89.78 L 167.46 90.74 L 168.96 91.36 L 170.57 91.59 Z M 290.66 91.59 "/>
+<path fill="#dadcdf" d="M 290.66 91.59 L 292.28 91.36 L 293.78 90.74 L 295.05 89.78 L 296.04 88.48 L 296.67 86.98 L 296.87 85.39 L 296.87 10.83 L 296.67 9.21 L 296.04 7.71 L 295.05 6.44 L 293.78 5.45 L 292.28 4.83 L 290.66 4.63 L 170.57 4.63 L 168.96 4.83 L 167.46 5.45 L 166.18 6.44 L 165.19 7.71 L 164.57 9.21 L 164.37 10.83 L 164.37 85.39 L 164.57 86.98 L 165.19 88.48 L 166.18 89.78 L 167.46 90.74 L 168.96 91.36 L 170.57 91.59 Z M 290.66 91.59 "/>
 <g clip-path="url(#clip-2)">
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 292.68 -89.12 L 294.3 -88.9 L 295.8 -88.27 L 297.08 -87.31 L 298.07 -86.01 L 298.69 -84.5 L 298.89 -82.91 L 298.89 -8.28 L 298.69 -6.66 L 298.07 -5.16 L 297.08 -3.88 L 295.8 -2.89 L 294.3 -2.27 L 292.68 -2.07 L 172.46 -2.07 L 170.85 -2.27 L 169.34 -2.89 L 168.07 -3.88 L 167.08 -5.16 L 166.45 -6.66 L 166.25 -8.28 L 166.25 -82.91 L 166.45 -84.5 L 167.08 -86.01 L 168.07 -87.31 L 169.34 -88.27 L 170.85 -88.9 L 172.46 -89.12 Z M 292.68 -89.12 " transform="matrix(0.999, 0, 0, -0.999, -1.709, 2.562)"/>
 </g>

@@ -1,0 +1,12 @@
+key: barendregt1992
+type: chapter
+authors: [Henk Barendregt]
+title: Lambda calculi with types
+booktitle: "Handbook of Logic in Computer Science, Volume 2: Background: Computational Structures"
+editors: [Samson Abramsky, Dov M. Gabbay, Thomas S. E. Maibaum]
+publisher: Oxford University Press
+pages: 117-309
+year: 1992
+isbn: 0-19-853761-1
+open: false
+note: A long survey of typed λ-calculi. Section 5 treats the λ-cube and pure type systems, with the generation lemma, subject reduction, the uniqueness of types and strong normalization for the systems of the cube.

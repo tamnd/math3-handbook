@@ -1,0 +1,10 @@
+# The labels of figs/F7/f7-indt-compile.py in Vietnamese.
+"Lean": "Lean"
+'$\mathrm{def} \,\mathrm{double} : \mathrm{Nat} \to \mathrm{Nat}$': '$\mathrm{def} \,\mathrm{double} : \mathrm{Nat} \to \mathrm{Nat}$'
+'$\mid n + 1 \Rightarrow \mathrm{double} \,n + 2$': '$\mid n + 1 \Rightarrow \mathrm{double} \,n + 2$'
+'$\mathrm{double} : = \mathrm{fun} \,x \Rightarrow \mathrm{Nat.brecOn} \,x \,\mathrm{double.\_f}$': '$\mathrm{double} : = \mathrm{fun} \,x \Rightarrow \mathrm{Nat.brecOn} \,x \,\mathrm{double.\_f}$'
+'$\mathrm{double.\_f} : = \mathrm{fun} \,x \,f \Rightarrow \mathrm{match} \,x \,\mathrm{with}$': '$\mathrm{double.\_f} : = \mathrm{fun} \,x \,f \Rightarrow \mathrm{match} \,x \,\mathrm{with}$'
+'$\mid 0 \Rightarrow \mathrm{fun} \,x \Rightarrow 0$': '$\mid 0 \Rightarrow \mathrm{fun} \,x \Rightarrow 0$'
+'$\mid n + 1 \Rightarrow \mathrm{fun} \,x \Rightarrow x.1 + 2$': '$\mid n + 1 \Rightarrow \mathrm{fun} \,x \Rightarrow x.1 + 2$'
+'$x : \mathrm{Nat.below}\,3 = (\mathrm{double}\,2, (\mathrm{double}\,1, (\mathrm{double}\,0, ()))) = (4, (2, (0, ())))$': '$x : \mathrm{Nat.below}\,3 = (\mathrm{double}\,2, (\mathrm{double}\,1, (\mathrm{double}\,0, ()))) = (4, (2, (0, ())))$'
+'$\mathrm{double}\,3 = x.1 + 2 = 4 + 2 = 6$': '$\mathrm{double}\,3 = x.1 + 2 = 4 + 2 = 6$'

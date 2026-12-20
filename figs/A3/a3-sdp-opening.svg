@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.45pt" height="164.2pt" viewBox="0 0 376.45 164.2">
 <!-- figure a3-sdp-opening from figs/A3/a3-sdp-opening.py, function opening; fig:sdp-opening -->
-<metadata id="m3-figure">{"name": "a3-sdp-opening", "source": "figs/A3/a3-sdp-opening.py", "function": "opening", "labels": ["fig:sdp-opening"], "sha256": "f50abbb98b9948b877b236ebefc477b621713b09193fc598b98cac2b973e5dee", "alt": "Two graphs with six vertices each: an inner triangle with arrows turning counterclockwise, an outer triangle, and three dashed spokes. On the left, for Z/3 x Z/2, the outer arrows also turn counterclockwise. On the right, for S_3, the outer arrows turn clockwise."}</metadata>
+<metadata id="m3-figure">{"name": "a3-sdp-opening", "source": "figs/A3/a3-sdp-opening.py", "function": "opening", "labels": ["fig:sdp-opening"], "sha256": "5d8483c3602e9730bb4395b966940207027bec708933c3a5553e50dec69e876a", "alt": "Two graphs with six vertices each: an inner triangle with arrows turning counterclockwise, an outer triangle, and three dashed spokes. On the left, for Z/3 x Z/2, the outer arrows also turn counterclockwise. On the right, for S_3, the outer arrows turn clockwise."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -130,13 +130,13 @@
 <path fill="#1f2328" d="M 123.8 111.48 C 123.8 110.5 123 109.7 122.02 109.7 C 121.03 109.7 120.23 110.5 120.23 111.48 C 120.23 112.46 121.03 113.27 122.02 113.27 C 123 113.27 123.8 112.46 123.8 111.48 Z M 123.8 111.48 "/>
 <path fill="#1f2328" d="M 157.29 130.83 C 157.29 129.85 156.49 129.05 155.5 129.05 C 154.52 129.05 153.71 129.85 153.71 130.83 C 153.71 131.82 154.52 132.62 155.5 132.62 C 156.49 132.62 157.29 131.82 157.29 130.83 Z M 157.29 130.83 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="83.703" y="75.16"/>
-<use xlink:href="#glyph-0-1" x="86.527" y="75.16"/>
-<use xlink:href="#glyph-0-2" x="90.215" y="75.16"/>
+<use xlink:href="#glyph-0-0" x="83.703" y="84.018"/>
+<use xlink:href="#glyph-0-1" x="86.527" y="84.018"/>
+<use xlink:href="#glyph-0-2" x="90.215" y="84.018"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="93.276" y="75.16"/>
-<use xlink:href="#glyph-0-3" x="96.964" y="75.16"/>
+<use xlink:href="#glyph-0-1" x="93.276" y="84.018"/>
+<use xlink:href="#glyph-0-3" x="96.964" y="84.018"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="83.703" y="9.263"/>
@@ -148,13 +148,13 @@
 <use xlink:href="#glyph-0-3" x="96.964" y="9.263"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="43.448" y="100.408"/>
-<use xlink:href="#glyph-0-4" x="46.272" y="100.408"/>
-<use xlink:href="#glyph-0-2" x="49.96" y="100.408"/>
+<use xlink:href="#glyph-0-0" x="56.537" y="125.373"/>
+<use xlink:href="#glyph-0-4" x="59.361" y="125.373"/>
+<use xlink:href="#glyph-0-2" x="63.049" y="125.373"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="53.021" y="100.408"/>
-<use xlink:href="#glyph-0-3" x="56.71" y="100.408"/>
+<use xlink:href="#glyph-0-1" x="66.111" y="125.373"/>
+<use xlink:href="#glyph-0-3" x="69.799" y="125.373"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="8.44" y="139.619"/>
@@ -166,13 +166,13 @@
 <use xlink:href="#glyph-0-3" x="21.702" y="139.619"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="123.929" y="100.408"/>
-<use xlink:href="#glyph-0-5" x="126.753" y="100.408"/>
-<use xlink:href="#glyph-0-2" x="130.441" y="100.408"/>
+<use xlink:href="#glyph-0-0" x="110.841" y="125.373"/>
+<use xlink:href="#glyph-0-5" x="113.664" y="125.373"/>
+<use xlink:href="#glyph-0-2" x="117.352" y="125.373"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="133.503" y="100.408"/>
-<use xlink:href="#glyph-0-3" x="137.191" y="100.408"/>
+<use xlink:href="#glyph-0-1" x="120.414" y="125.373"/>
+<use xlink:href="#glyph-0-3" x="124.102" y="125.373"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="158.938" y="139.619"/>
@@ -266,7 +266,7 @@
 <path fill="#1f2328" d="M 320.84 111.48 C 320.84 110.5 320.05 109.7 319.06 109.7 C 318.07 109.7 317.27 110.5 317.27 111.48 C 317.27 112.46 318.07 113.27 319.06 113.27 C 320.05 113.27 320.84 112.46 320.84 111.48 Z M 320.84 111.48 "/>
 <path fill="#1f2328" d="M 354.33 130.83 C 354.33 129.85 353.53 129.05 352.54 129.05 C 351.56 129.05 350.76 129.85 350.76 130.83 C 350.76 131.82 351.56 132.62 352.54 132.62 C 353.53 132.62 354.33 131.82 354.33 130.83 Z M 354.33 130.83 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="287.28" y="74.704"/>
+<use xlink:href="#glyph-0-6" x="287.28" y="83.562"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="281.618" y="9.263"/>
@@ -277,15 +277,15 @@
 <use xlink:href="#glyph-0-3" x="293.134" y="9.263"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="238.858" y="100.408"/>
-<use xlink:href="#glyph-0-4" x="241.682" y="100.408"/>
+<use xlink:href="#glyph-0-0" x="251.947" y="125.373"/>
+<use xlink:href="#glyph-0-4" x="254.771" y="125.373"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="246.686" y="100.408"/>
+<use xlink:href="#glyph-0-5" x="259.776" y="125.373"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="251.699" y="100.408"/>
-<use xlink:href="#glyph-0-3" x="255.387" y="100.408"/>
+<use xlink:href="#glyph-0-7" x="264.788" y="125.373"/>
+<use xlink:href="#glyph-0-3" x="268.476" y="125.373"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="206.355" y="139.619"/>
@@ -296,15 +296,15 @@
 <use xlink:href="#glyph-0-3" x="217.872" y="139.619"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="319.339" y="100.408"/>
-<use xlink:href="#glyph-0-4" x="322.163" y="100.408"/>
+<use xlink:href="#glyph-0-0" x="306.25" y="125.373"/>
+<use xlink:href="#glyph-0-4" x="309.074" y="125.373"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="327.168" y="100.408"/>
+<use xlink:href="#glyph-0-7" x="314.079" y="125.373"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="332.18" y="100.408"/>
-<use xlink:href="#glyph-0-3" x="335.868" y="100.408"/>
+<use xlink:href="#glyph-0-5" x="319.091" y="125.373"/>
+<use xlink:href="#glyph-0-3" x="322.78" y="125.373"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="356.852" y="139.619"/>

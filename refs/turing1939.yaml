@@ -1,0 +1,13 @@
+key: turing1939
+type: article
+authors: [A. M. Turing]
+last_names: [Turing]
+title: Systems of logic based on ordinals
+journal: Proceedings of the London Mathematical Society
+volume: s2-45
+number: 1
+year: 1939
+pages: 161-228
+doi: 10.1112/plms/s2-45.1.161
+open: false
+note: Introduces the oracle machine, a machine that may ask an oracle whether a number has a property, and iterates consistency statements along ordinal notations.

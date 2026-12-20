@@ -15,6 +15,7 @@ from mhb.figlib import FULL, figure, style, tint
 rng = np.random.default_rng(1913)
 LETTERS = [string.ascii_uppercase[k] for k in rng.integers(0, 26, 80)]
 HIT = 12
+H = 1.4
 LETTERS[4 * HIT:4 * HIT + 4] = list("MATH")
 BLOCKS = ["".join(LETTERS[4 * k:4 * k + 4]) for k in range(20)]
 assert [k for k, b in enumerate(BLOCKS) if b == "MATH"] == [HIT]
@@ -28,15 +29,15 @@ ALT = ("Two rows of 40 letters each, cut by thick lines into blocks of four. Und
 def monkey(c):
     for k, word in enumerate(BLOCKS):
         row, col = divmod(k, 10)
-        x0, y0 = 4.4 * col, -2.6 * row
+        x0, y0 = 4.4 * col, -3.0 * row
         if k == HIT:
-            c.polygon([(x0, y0), (x0 + 4, y0), (x0 + 4, y0 + 1), (x0, y0 + 1)], fill=tint("accent", 0.7),
+            c.polygon([(x0, y0), (x0 + 4, y0), (x0 + 4, y0 + H), (x0, y0 + H)], fill=tint("accent", 0.7),
                       color=None)
         for i, ch in enumerate(word):
-            c.text((x0 + i + 0.5, y0 + 0.5), ch, size="footnotesize")
+            c.text((x0 + i + 0.5, y0 + H / 2), ch, size="footnotesize")
             if i:
-                c.segment((x0 + i, y0), (x0 + i, y0 + 1), color="light", width=style.GRID)
-        c.polygon([(x0, y0), (x0 + 4, y0), (x0 + 4, y0 + 1), (x0, y0 + 1)], color="ink", width=style.VECTOR)
+                c.segment((x0 + i, y0), (x0 + i, y0 + H), color="light", width=style.GRID)
+        c.polygon([(x0, y0), (x0 + 4, y0), (x0 + 4, y0 + H), (x0, y0 + H)], color="ink", width=style.VECTOR)
         c.label((x0 + 2, y0), rf"A_{{{k + 1}}}", pos="below", size="scriptsize",
                 color="accent" if k == HIT else "ink")
-    c.text((44, -2.1), r"$\dots$", pos="right")
+    c.text((44, -2.3), r"$\dots$", pos="right")

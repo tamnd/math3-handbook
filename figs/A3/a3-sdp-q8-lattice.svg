@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.03pt" height="168.26pt" viewBox="0 0 368.03 168.26">
 <!-- figure a3-sdp-q8-lattice from figs/A3/a3-sdp-q8-lattice.py, function lattices; fig:sdp-q8-lattice -->
-<metadata id="m3-figure">{"name": "a3-sdp-q8-lattice", "source": "figs/A3/a3-sdp-q8-lattice.py", "function": "lattices", "labels": ["fig:sdp-q8-lattice"], "sha256": "81d68e978782e83d8147985fb9ab3989f1719806192ac22e5a66b9bc174f403c", "alt": "Left: the ten subgroups of D4 in four rows, from {e} at the bottom to D4 at the top; the nodes for &lt;r&gt; and &lt;s&gt; are coloured, and the only node below both of them is {e}. Right: the six subgroups of Q8; the node &lt;-1&gt; is coloured, and every path from {1} upward passes through it."}</metadata>
+<metadata id="m3-figure">{"name": "a3-sdp-q8-lattice", "source": "figs/A3/a3-sdp-q8-lattice.py", "function": "lattices", "labels": ["fig:sdp-q8-lattice"], "sha256": "66677c3b05ea2844ddcc6a6c3676b98ca5ea95a31a2dbdd6d40d89df375cd88f", "alt": "Left: the ten subgroups of D4 in four rows, from {e} at the bottom to D4 at the top; the nodes for &lt;r&gt; and &lt;s&gt; are coloured, and the only node below both of them is {e}. Right: the six subgroups of Q8; the node &lt;-1&gt; is coloured, and every path from {1} upward passes through it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -249,14 +249,14 @@
 <use xlink:href="#glyph-0-3" x="172.756" y="56.015"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="92.304" y="96.458"/>
-<use xlink:href="#glyph-0-2" x="94.797" y="96.458"/>
+<use xlink:href="#glyph-0-1" x="91.655" y="103.163"/>
+<use xlink:href="#glyph-0-2" x="94.148" y="103.163"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="97.435" y="93.854"/>
+<use xlink:href="#glyph-1-1" x="96.786" y="100.559"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="100.237" y="96.458"/>
+<use xlink:href="#glyph-0-3" x="99.588" y="103.163"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-1" x="3.795" y="103.294"/>
@@ -266,27 +266,27 @@
 <use xlink:href="#glyph-0-3" x="8.773" y="103.294"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="37.482" y="103.813"/>
-<use xlink:href="#glyph-0-2" x="39.975" y="103.813"/>
+<use xlink:href="#glyph-0-1" x="27.138" y="96.458"/>
+<use xlink:href="#glyph-0-2" x="29.631" y="96.458"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="42.613" y="101.209"/>
+<use xlink:href="#glyph-1-1" x="32.27" y="93.854"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="45.415" y="103.813"/>
+<use xlink:href="#glyph-0-5" x="35.072" y="96.458"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="47.894" y="103.813"/>
+<use xlink:href="#glyph-0-3" x="37.55" y="96.458"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="127.869" y="103.294"/>
-<use xlink:href="#glyph-0-2" x="130.362" y="103.294"/>
+<use xlink:href="#glyph-0-1" x="136.783" y="96.199"/>
+<use xlink:href="#glyph-0-2" x="139.276" y="96.199"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="133" y="103.294"/>
+<use xlink:href="#glyph-0-5" x="141.914" y="96.199"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="135.486" y="103.294"/>
+<use xlink:href="#glyph-0-3" x="144.4" y="96.199"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="162.875" y="103.813"/>

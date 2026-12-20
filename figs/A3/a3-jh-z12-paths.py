@@ -5,6 +5,8 @@ series is a path from the top to the bottom with a step of prime index each time
 checks that there are three, and draws one in each panel with the factors on its steps.
 """
 
+import math
+
 from mhb.figlib import FULL, figure
 
 N = 12
@@ -44,6 +46,9 @@ def z12(*cs):
             c.segment(a, b, color="series1", width=1.6)
             mid = ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2)
             side = "left" if mid[0] < 0 or (mid[0] == 0 and a[0] < 0) else "right"
+            if a[0] * b[0] < 0:                    # a step across the middle: put the label square to it
+                nx, ny = b[1] - a[1], a[0] - b[0]
+                side = math.degrees(math.atan2(ny, nx) if nx > 0 else math.atan2(-ny, -nx))
             c.label(mid, rf"\mathbb{{Z}}/{f[i]}", pos=side, size="scriptsize", color="series1")
         for d in DIVS:
             c.point(POS[d], color="ink", r=1.6)
