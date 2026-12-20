@@ -1588,10 +1588,10 @@
 - id: level-of-fill
   term:
     en: level of fill
-    vi: mức điền
+    vi: mức lấp đầy
   forms:
     en: [levels of fill, ILU(k)]
-    vi: [các mức điền, ILU(k)]
+    vi: [các mức lấp đầy, ILU(k)]
   home: C3/13-preconditioning/04-pcd-incomplete
   prerequisites: [incomplete-lu, matrix-graph]
 - id: modified-incomplete-cholesky

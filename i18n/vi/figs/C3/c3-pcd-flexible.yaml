@@ -1,0 +1,5 @@
+# The labels of figs/C3/c3-pcd-flexible.py in Vietnamese.
+'outer step': 'bước ngoài'
+'GMRES, ILU(0)': 'GMRES, ILU(0)'
+'FGMRES, inner ILU(0)': 'FGMRES, bên trong ILU(0)'
+'FGMRES, inner none': 'FGMRES, bên trong không có'
