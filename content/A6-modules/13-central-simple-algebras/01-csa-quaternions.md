@@ -2,7 +2,7 @@
 title: Quaternion algebras
 ---
 
-In this chapter $k$ is a field, and an algebra is an algebra over $k$ (@def:tnsm-algebra) of finite dimension, unless the text says otherwise. Hamilton's quaternions $\mathbb{H}$ (@sec:rng-examples) are a division ring of dimension $4$ over $\mathbb{R}$. This section builds such an algebra for each pair of nonzero $a, b$ in a field.
+In this chapter $k$ is a field, and an algebra is an algebra over $k$ (@def:tnsm-algebra) of finite dimension, unless the text says otherwise. This section builds an algebra like Hamilton's quaternions $\mathbb{H}$ (@sec:rng-examples) for each pair of nonzero $a, b \in k$.
 
 ## The algebra (a, b)
 

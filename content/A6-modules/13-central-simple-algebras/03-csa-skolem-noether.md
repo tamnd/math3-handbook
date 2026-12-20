@@ -67,8 +67,6 @@ Let $u = \frac{1}{2}(1 + i + j + ij)$. Then $N(u) = 1$, $u_0 = \frac{1}{2} = \co
 The unit quaternion $u = \frac{1}{2}(1 + i + j + ij)$ acts on the pure quaternions by $v \mapsto uv\bar u$. It is the rotation by $2\pi/3$ about the axis $w = \frac{1}{\sqrt 3}(i + j + ij)$. The arcs show $i \mapsto j \mapsto ij \mapsto i$ on the circle through the three tips.
 :::
 
-
-
 ::: check chk:csa-skolem-noether
 1. Find a unit $u$ in $\mathbb{H}$ with $uiu^{-1} = j$.
 2. Is the transpose map $X \mapsto X^{\mathsf{T}}$ an automorphism of $M_2(k)$?
