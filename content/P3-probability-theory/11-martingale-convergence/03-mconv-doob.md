@@ -76,6 +76,6 @@ $W_n = Z_n / m^n$ for twenty branching processes with $p_0 = p_1 = \frac14$, $p_
 
 ::: check chk:mconv-doob
 1. Does the fair walk $S_n$ satisfy the condition of @thm:mconv-doob? Does it converge?
-2. Let $X_n = \prod_{k \le n} \xi_k$ with i.i.d. $\xi_k \ge 0$ of mean $1$ that are not constant. Show that $X_n$ converges almost surely, and find the limit when $\mathbb{E}[\log \xi_1] < 0$.
+2. Let $X_n = \prod_{k \le n} \xi_k$ with i.i.d. $\xi_k \ge 0$ of mean $1$ that are not constant. Show that $X_n$ converges almost surely, and show that the limit is $0$.
 3. In @prop:mconv-not-l1, why does the limit not satisfy $\mathbb{E}[X_\infty] = \mathbb{E}[X_0]$?
 :::

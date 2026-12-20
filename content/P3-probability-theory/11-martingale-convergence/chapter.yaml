@@ -1,5 +1,5 @@
 title: Martingale convergence
 budget: 34
 concepts: [polya-urn, upcrossing, upcrossing-inequality, martingale-convergence-theorem, uniformly-integrable-martingale, closed-martingale, levy-upward-theorem, levy-zero-one-law, backward-martingale, kakutani-dichotomy]
-figures: [p3-mconv-opening, p3-mconv-upcrossings, p3-mconv-not-l1, p3-mconv-branching, p3-mconv-levy-upward, p3-mconv-zero-one, p3-mconv-kakutani]
+figures: [p3-mconv-opening, p3-mconv-upcrossings, p3-mconv-strategy, p3-mconv-polya-limit, p3-mconv-not-l1, p3-mconv-branching, p3-mconv-levy-upward, p3-mconv-zero-one, p3-mconv-backward, p3-mconv-kakutani]
 sources: [eggenbergerpolya1923, levy1937, doob1940, doob1953, definetti1937, kakutani1948, hewittsavage1955, williams1991, durrett2019, mathlib2026]

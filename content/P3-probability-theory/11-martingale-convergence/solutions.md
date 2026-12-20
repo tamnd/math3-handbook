@@ -18,7 +18,7 @@ title: Solutions
 
 ::: answer chk:mconv-doob
 1. No. $\mathbb{E}\lvert S_n \rvert$ grows like $\sqrt{2n / \pi}$, so it is not bounded. The walk does not converge, since each step changes it by $1$.
-2. $(X_n)$ is a nonnegative martingale (@prop:mart-examples), so it converges almost surely by @prop:mconv-supermartingale. Since $\log \xi_1 \le \xi_1 - 1$, the strong law gives $\frac1n \log X_n \to \mathbb{E}[\log \xi_1] < 0$. So $\log X_n \to -\infty$ and $X_n \to 0$.
+2. $(X_n)$ is a nonnegative martingale (@prop:mart-examples), so it converges almost surely by @prop:mconv-supermartingale. Since $\log x \le x - 1$ with equality only at $x = 1$, and $\xi_1$ is not constant, $\mathbb{E}[\log \xi_1] < \mathbb{E}[\xi_1] - 1 = 0$, where the value $-\infty$ is allowed. Let $Y_k = \max(\log \xi_k, -K)$. The $Y_1$ decrease to $\log \xi_1$ as $K$ grows and are at most $\xi_1 - 1$, so by monotone convergence $\mathbb{E}[Y_1] < 0$ for a large $K$. The strong law gives $\frac1n \sum_{k \le n} Y_k \to \mathbb{E}[Y_1]$, and $\log X_n \le \sum_{k \le n} Y_k$. So $\log X_n \to -\infty$ and $X_n \to 0$.
 3. The walk reaches $1$ almost surely, so $X_\infty = 1$ and $\mathbb{E}[X_\infty] = 1 \ne 0$. The convergence is not in $L^1$. The few walks that have not stopped are far below $0$, and they keep the mean at $0$.
 :::
 
@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:mconv-backward
 1. The outcomes with $S_3 = 1$ are $100$, $010$ and $001$, each with the probability $\frac18$. $X_1 = 1$ in one of them, so $\mathbb{E}[X_1 \mid S_3 = 1] = \frac13$.
 2. A backward martingale is $X_n = \mathbb{E}[X_0 \mid \mathcal{G}_n]$, closed by its first term, so @prop:mconv-cexp-ui applies. A forward martingale need not have a variable that closes it, as the walk stopped at $1$ shows.
-3. In the claim that $(X_k, S_n)$ and $(X_1, S_n)$ have the same law. A swap of $X_1$ and $X_k$ leaves the law of the sequence unchanged only when the $X_k$ are independent with one law.
+3. In the claim that $(X_k, S_n)$ and $(X_1, S_n)$ have the same law. A swap of $X_1$ and $X_k$ leaves the law of the sequence unchanged when the $X_k$ are independent with one law.
 :::
 
 ::: answer chk:mconv-likelihood

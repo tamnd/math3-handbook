@@ -2,7 +2,11 @@
 title: Backward martingales and the strong law
 ---
 
-Toss a fair coin three times, with $X_k = 1$ for heads, and suppose that you learn only $S_3 = 2$. Each of the three sequences $110$, $101$ and $011$ has the probability $\frac18$, and $X_1 = 1$ in two of them. So $\mathbb{E}[X_1 \mid S_3 = 2] = \frac23 = S_3 / 3$. The same symmetry gives $\mathbb{E}[X_1 \mid S_n] = S_n / n$ for each $n$. As $n$ grows, the condition $S_n$ forgets more about $X_1$, and the guess $S_n / n$ should tend to the mean. Here the σ-algebras decrease, and the martingale runs backward in time.
+Toss a fair coin three times, with $X_k = 1$ for heads, and suppose that you learn only $S_3 = 2$. Each of the three sequences $110$, $101$ and $011$ has the probability $\frac18$, and $X_1 = 1$ in two of them. So $\mathbb{E}[X_1 \mid S_3 = 2] = \frac23 = S_3 / 3$. The same symmetry gives $\mathbb{E}[X_1 \mid S_n] = S_n / n$ for each $n$. As $n$ grows, the condition $S_n$ forgets more about $X_1$, and the guess $S_n / n$ should tend to the mean. Here the σ-algebras decrease, and the martingale runs backward in time. @fig:mconv-backward draws this for four coins, and for long runs.
+
+::: figure fig:mconv-backward {fig=p3-mconv-backward width=1.0 panels=2}
+The backward filtration $\mathcal{G}_n = \sigma(S_n, X_{n+1}, X_{n+2}, \ldots)$ of fair coins. (a) The $16$ outcomes of four coins. In column $n$, two outcomes share a cell when they have the same $S_n$ and the same later coins, and each cell shows $\mathbb{E}[X_1 \mid \mathcal{G}_n] = S_n / n$. The cells grow with $n$. (b) $S_n / n$ for five runs from numpy seed $12$, for $n \le 10^4$, with the mean $\frac12$ dashed.
+:::
 
 ::: definition def:mconv-backward (Backward martingale)
 Let $\mathcal{G}_0 \supseteq \mathcal{G}_1 \supseteq \mathcal{G}_2 \supseteq \cdots$ be σ-algebras, and let $\mathcal{G}_\infty = \bigcap_n \mathcal{G}_n$. A sequence $(X_n)_{n \ge 0}$ of integrable variables is a **backward martingale** if each $X_n$ is $\mathcal{G}_n$-measurable and
@@ -41,7 +45,13 @@ By @thm:mconv-backward, $S_n / n \to L$ almost surely and in $L^1$. For each $k$
 
 Each event of $\mathcal{G}_\infty$ is exchangeable (@def:indep-exchangeable), since a permutation of $X_1, \ldots, X_n$ does not change $S_n$ or the later variables. So the Hewitt-Savage law (@thm:indep-hewitt-savage) also shows that $\mathcal{G}_\infty$ is trivial, and gives $L = \mu$ in a second way.
 
-The same method proves a theorem of de Finetti [@definetti1937]. Pólya's urn is not an i.i.d. sequence, but its draws are exchangeable: by @eq:mconv-mixture, given $M_\infty = \theta$ they are independent coins with the probability $\theta$ of red. De Finetti's theorem says that each infinite exchangeable sequence of $0$s and $1$s has this form, for some random $\Theta$ with values in $[0, 1]$. The proof applies @thm:mconv-backward to the exchangeable σ-algebras, and $\Theta = \lim_n S_n / n$. The coin with a random bias of Chapter 9 (@prop:cexp-random-bias) is the case where $\Theta$ is uniform, and it has the same law as the urn from one red and one blue ball.
+The same method proves a theorem of de Finetti [@definetti1937]. Pólya's urn is not an i.i.d. sequence, but its draws are exchangeable: by @eq:mconv-mixture, given $M_\infty = \theta$ they are independent coins with the probability $\theta$ of red. De Finetti's theorem says that each infinite exchangeable sequence of $0$s and $1$s has this form.
+
+::: proposition prop:mconv-de-finetti (De Finetti's theorem)
+Let $X_1, X_2, \ldots$ be random variables with values in $\{0, 1\}$ whose joint law does not change under finite permutations of the terms. Then there is a random variable $\Theta$ with values in $[0, 1]$ such that, given $\Theta = \theta$, the $X_k$ are independent with $\mathbb{P}(X_k = 1) = \theta$.
+:::
+
+We only sketch the proof. Let $\mathcal{E}_n$ be the σ-algebra of events that do not change under permutations of $X_1, \ldots, X_n$. The $\mathcal{E}_n$ decrease, and symmetry gives $\mathbb{E}[X_1 \mid \mathcal{E}_n] = S_n / n$. The proof applies @thm:mconv-backward to them, and $\Theta = \lim_n S_n / n$. The coin with a random bias of Chapter 9 (@prop:cexp-random-bias) is the case where $\Theta$ is uniform, and it has the same law as the urn from one red and one blue ball.
 
 ::: check chk:mconv-backward
 1. Check $\mathbb{E}[X_1 \mid S_3 = 1] = \frac13$ for three fair coins by listing the outcomes.

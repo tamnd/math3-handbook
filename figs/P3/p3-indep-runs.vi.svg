@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="385.24pt" height="150.77pt" viewBox="0 0 385.24 150.77">
 <!-- figure p3-indep-runs from figs/P3/p3-indep-runs.py, function runs; fig:indep-runs -->
-<metadata id="m3-figure">{"name": "p3-indep-runs", "source": "figs/P3/p3-indep-runs.py", "function": "runs", "labels": ["fig:indep-runs"], "sha256": "a38e649b8df15d0c983eab2878e2616ebeada661e825136abc87e2ca33941bc0", "alt": "Against log2 N from 1 to 20, two rising step curves with dashed mean curves beside them. The upper pair, for c = 0.8, keeps rising to about 39 events. The lower pair, for c = 1.2, rises to a few events and then stays flat."}</metadata>
+<metadata id="m3-figure">{"name": "p3-indep-runs", "source": "figs/P3/p3-indep-runs.py", "function": "runs", "labels": ["fig:indep-runs"], "sha256": "7e99523ab3a302e11f877a5f9083dd3583b85a4a1b0365ad16f57c2b0c111ea8", "alt": "Against log2 N from 1 to 20, two rising step curves with dashed mean curves beside them. The upper pair, for c = 0.8, keeps rising to about 39 events. The lower pair, for c = 1.2, rises to a few events and then stays flat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -144,14 +144,14 @@
 <use xlink:href="#glyph-3-1" x="362.342" y="58.922"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-8" x="315.442" y="130.331"/>
+<use xlink:href="#glyph-3-8" x="309.925" y="119.352"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-9" x="320.668" y="130.331"/>
+<use xlink:href="#glyph-3-9" x="315.151" y="119.352"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-2" x="328.033" y="130.331"/>
-<use xlink:href="#glyph-3-10" x="331.732" y="130.331"/>
-<use xlink:href="#glyph-3-3" x="333.482" y="130.331"/>
+<use xlink:href="#glyph-3-2" x="322.517" y="119.352"/>
+<use xlink:href="#glyph-3-10" x="326.216" y="119.352"/>
+<use xlink:href="#glyph-3-3" x="327.966" y="119.352"/>
 </g>
 </svg>

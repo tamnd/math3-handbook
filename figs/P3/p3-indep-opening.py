@@ -5,6 +5,7 @@ among them is marked. (b) The same sequence of N = 2^14 = 16384 tosses, drawn ag
 ends at toss n is a dot at height its length; the staircase is the longest run L_n of the first n tosses. The line
 log2 n is solid and the line 2 log2 n dashed: the staircase follows the first, and no run comes near the second. The
 program checks that L_n is within 4 of log2 n for n >= 64 and that no run is longer than 2 log2 n for n >= 16.
+Dots of one height in the same 0.04 bucket of log2 n overlap on the page, so only the first of them is drawn.
 """
 
 import math
@@ -58,7 +59,11 @@ def opening(a, b):
     a.caption = rf"the first $64$ tosses, longest run ${b64}$"
     b.axes(0, 14.6, 0, 29, xlabel=r"\log_2 n", ylabel="", xticks=[2, 4, 6, 8, 10, 12, 14], yticks=[5, 10, 15, 20, 25],
            origin=(0, 0), over=0.05)
-    b.points([(math.log2(n), r) for n, r in runs if n >= 2], color="muted", r=0.5)
+    dots = {}
+    for n, r in runs:
+        if n >= 2:
+            dots.setdefault((r, round(math.log2(n) / 0.04)), (math.log2(n), r))
+    b.points(list(dots.values()), color="muted", r=0.5)
     pts, last = [], None
     for n in range(1, N + 1):
         if stair[n - 1] != last:
