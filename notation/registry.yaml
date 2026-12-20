@@ -1153,6 +1153,8 @@ symbols:
     local:
       - meaning: the standard simplex of R^n, the points x >= 0 with x_1 + ... + x_n = 1
         scope: C4
+      - scope: F5/10-arithmetical-hierarchy
+        meaning: the relations that are both Sigma_n and Pi_n
   - latex: '. \sim .'
     meaning: two elements are equivalent under an equivalence relation
     concept: equivalence-relation
@@ -1318,6 +1320,8 @@ symbols:
     local:
       - scope: A5/04-separability-normality
         meaning: the formal derivative of a polynomial f over a field
+      - scope: F5/10-arithmetical-hierarchy
+        meaning: the jump of A, the numbers e with phi^A_e(e) defined
   - latex: ".'_{.}"
     meaning: a one-sided derivative, as f'_{+}(a) from the right and f'_{-}(a) from the left
     concept: derivative
@@ -3153,6 +3157,9 @@ symbols:
     meaning: the lattice of the set partitions of [n], ordered by refinement, as Pi_n
     concept: partition-lattice
     volume: D2
+    local:
+      - scope: F5/10-arithmetical-hierarchy
+        meaning: the relations with n alternating blocks of quantifiers, the first universal, in front of a decidable relation
   - latex: '\hat{0}'
     meaning: the least element of a poset; \hat{1} is the greatest element
     concept: graded-poset
@@ -5478,6 +5485,36 @@ symbols:
   - latex: '\Box .'
     meaning: the provability formula Prov_T at the numeral of the code of a sentence, as Box phi
     concept: provability-predicate
+    volume: F5
+  # F5 Computability, Chapter 10
+  - latex: '\Sigma_n'
+    meaning: the relations with n alternating blocks of quantifiers, the first existential, in front of a decidable relation
+    concept: sigma-n-relation
+    volume: F5
+  - latex: '\mathrm{Cof}'
+    meaning: the indices with a cofinite domain
+    volume: F5
+  - latex: '\varphi^A_e'
+    meaning: the partial function computed by oracle program e with the oracle A
+    concept: oracle-machine
+    volume: F5
+  - latex: 'W^A_e'
+    meaning: the domain of phi^A_e
+    concept: oracle-machine
+    volume: F5
+  - latex: '. \le_T .'
+    meaning: A is Turing reducible to B
+    volume: F5
+  - latex: '. \equiv_T .'
+    meaning: A <=_T B and B <=_T A, Turing equivalence
+    concept: turing-reducible
+    volume: F5
+  - latex: '\emptyset^{(n)}'
+    meaning: the n-th jump of the empty set
+    concept: turing-jump
+    volume: F5
+  - latex: '\mathrm{Tr}_{\Sigma_n}'
+    meaning: the codes of the true Sigma_n sentences
     volume: F5
   # C4 Optimization, Chapter 2
   - latex: '\operatorname{epi} .'

@@ -1,0 +1,13 @@
+key: gold1965
+type: article
+authors: [E. Mark Gold]
+last_names: [Gold]
+title: Limiting recursion
+journal: The Journal of Symbolic Logic
+volume: 30
+number: 1
+year: 1965
+pages: 28-48
+doi: 10.2307/2270580
+open: false
+note: Studies the functions that are limits of computable sequences of guesses, counts the changes of mind, and relates the classes to the hierarchy of Kleene and Mostowski.

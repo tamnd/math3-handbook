@@ -1,0 +1,12 @@
+key: post1948
+type: article
+authors: [Emil L. Post]
+last_names: [Post]
+title: "Degrees of recursive unsolvability: preliminary report"
+journal: Bulletin of the American Mathematical Society
+volume: 54
+number: 7
+year: 1948
+pages: 641-642
+open: true
+note: An abstract that defines the degrees of unsolvability, the jump of a set, and states the connection between the jumps of the empty set and Kleene's quantifier classes.

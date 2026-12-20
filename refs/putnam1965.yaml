@@ -1,0 +1,13 @@
+key: putnam1965
+type: article
+authors: [Hilary Putnam]
+last_names: [Putnam]
+title: Trial and error predicates and the solution to a problem of Mostowski
+journal: The Journal of Symbolic Logic
+volume: 30
+number: 1
+year: 1965
+pages: 49-57
+doi: 10.2307/2270581
+open: false
+note: Defines the trial and error predicates, decided by a procedure that may change its answer finitely often, and shows that they are the predicates computable in the halting set.

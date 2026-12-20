@@ -4953,3 +4953,80 @@
     en: [theorem of Tennenbaum]
   home: F5/09-incompleteness-theorems/07-ginc-tennenbaum
   prerequisites: [nonstandard-model, overspill, recursively-inseparable]
+- id: arithmetical-hierarchy
+  term:
+    en: arithmetical hierarchy
+    vi: phân cấp số học
+  forms:
+    en: [hierarchy of Kleene and Mostowski]
+  home: F5/10-arithmetical-hierarchy/01-ahier-classes
+  prerequisites: [sigma-n-relation]
+- id: sigma-n-relation
+  term:
+    en: $\Sigma_n$ relation
+    vi: quan hệ Σₙ
+  forms:
+    en: [$\Sigma_n$ relations, $\Sigma_n$ set, $\Sigma_n$ sets, $\Pi_n$ relation, $\Pi_n$ relations, $\Pi_n$ set, $\Pi_n$ sets, $\Delta_n$ relation, $\Delta_n$ relations, $\Delta_n$ set, $\Delta_n$ sets]
+    vi: [quan hệ Πₙ, quan hệ Δₙ, tập Σₙ, tập Πₙ, tập Δₙ]
+  home: F5/10-arithmetical-hierarchy/01-ahier-classes
+  prerequisites: [delta-zero-formula, decidable-set, sigma-one-formula, prenex-normal-form]
+- id: arithmetical-set
+  term:
+    en: arithmetical set
+    vi: tập số học
+  forms:
+    en: [arithmetical sets, arithmetical relation, arithmetical relations, arithmetical]
+    vi: [các tập số học]
+  home: F5/10-arithmetical-hierarchy/01-ahier-classes
+  prerequisites: [sigma-n-relation]
+- id: complete-set
+  term:
+    en: $\Gamma$-complete set
+    vi: tập Γ-đầy đủ
+  forms:
+    en: [$\Gamma$-complete, $\Sigma_n$-complete, $\Pi_n$-complete]
+    vi: [Γ-đầy đủ]
+  home: F5/10-arithmetical-hierarchy/02-ahier-index-sets
+  prerequisites: [sigma-n-relation, many-one-reduction]
+- id: oracle-machine
+  term:
+    en: oracle machine
+    vi: máy có lời sấm
+  forms:
+    en: [oracle machines, oracle program, oracle programs, oracle register machine]
+    vi: [chương trình có lời sấm]
+  home: F5/10-arithmetical-hierarchy/03-ahier-oracles
+  prerequisites: [register-program, kleene-t-predicate]
+- id: turing-reducible
+  term:
+    en: Turing reducible
+    vi: khả quy Turing
+  forms:
+    en: [Turing reduction, Turing reductions, Turing reducibility, computable in]
+    vi: [phép quy Turing]
+  home: F5/10-arithmetical-hierarchy/03-ahier-oracles
+  prerequisites: [oracle-machine, many-one-reduction]
+- id: use-principle
+  term:
+    en: use principle
+    vi: nguyên lý sử dụng
+  home: F5/10-arithmetical-hierarchy/03-ahier-oracles
+  prerequisites: [oracle-machine]
+- id: turing-jump
+  term:
+    en: Turing jump
+    vi: bước nhảy Turing
+  forms:
+    en: [jump of a set, the jump]
+    vi: [bước nhảy]
+  home: F5/10-arithmetical-hierarchy/04-ahier-jump
+  prerequisites: [oracle-machine, halting-set, one-one-reduction]
+- id: limit-computable
+  term:
+    en: limit computable
+    vi: tính được theo giới hạn
+  forms:
+    en: [limit computable function, limit computable set, limiting recursive]
+    vi: [hàm tính được theo giới hạn]
+  home: F5/10-arithmetical-hierarchy/06-ahier-limit
+  prerequisites: [decidable-set, indicator-function]

@@ -1,0 +1,13 @@
+key: kleene1955
+type: article
+authors: [S. C. Kleene]
+last_names: [Kleene]
+title: Hierarchies of number-theoretic predicates
+journal: Bulletin of the American Mathematical Society
+volume: 61
+number: 3
+year: 1955
+pages: 193-213
+doi: 10.1090/S0002-9904-1955-09896-3
+open: true
+note: Surveys the arithmetical, hyperarithmetical and analytical hierarchies, and the theorem that the hyperarithmetical predicates are the predicates in both the first existential and the first universal class of function quantifiers.
