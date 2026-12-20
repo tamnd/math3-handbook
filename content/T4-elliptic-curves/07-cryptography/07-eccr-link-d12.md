@@ -20,7 +20,7 @@ The function $L_x[\alpha, c]$ of @eq:eccr-subexp interpolates between the two en
 | Elliptic curve method | a prime factor $p$ of $n$ | $L_p[1/2, \sqrt{2}]$ |
 | Number field sieve | the factors of $n$ | $L_n[1/3, (64/9)^{1/3}]$ |
 
-The times of the last two lines hold with $c + o(1)$ in place of $c$, and the time of the number field sieve is heuristic. Here $(64/9)^{1/3} \approx 1.923$.
+The times of the last two lines hold with $c + o(1)$ in place of $c$, and $(64/9)^{1/3} \approx 1.923$. The time of ECM rests on an unproved hypothesis on smooth numbers in short intervals (@sec:eccr-ecm). The time of the number field sieve is heuristic. The $\sqrt{n}$ of rho assumes that its walk behaves like a random map. Only the bounds for double-and-add, for baby steps and giant steps, and for Pohlig-Hellman with baby steps are proved.
 
 The scale explains the key sizes of @fig:eccr-key-sizes. For a modulus $n$ of 3072 bits, dropping the $o(1)$, the number field sieve needs about $2^{139}$ steps. Rho on a curve of 256 bits needs about $2^{128}$. ECM on the same modulus, with $p$ of 1536 bits, would need about $2^{176}$, so it loses to the sieve for RSA. It wins when $n$ has a small factor: for $p$ of 128 bits it needs about $2^{41}$ steps, whatever the size of $n$.
 

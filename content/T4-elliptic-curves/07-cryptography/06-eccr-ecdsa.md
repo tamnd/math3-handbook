@@ -19,7 +19,7 @@ In the **elliptic curve digital signature algorithm**, the secret key is an inte
 A signature $(r, s)$ made by @def:eccr-ecdsa with the secret $d$ passes verification with the public key $Q = dG$.
 :::
 
-The proof is @exr:eccr-ecdsa-proof. Only the holder of $d$ can produce $s$, as far as anyone knows: a forger must in effect solve the discrete logarithm.
+The proof is @exr:eccr-ecdsa-proof. Only the holder of $d$ can produce $s$, as far as anyone knows: no forgery is known that is faster than solving the discrete logarithm.
 
 ::: example ex:eccr-ecdsa-small (A signature over $\mathbb{F}_{97}$)
 Take $y^2 = x^3 + x + 4$ over $\mathbb{F}_{97}$. It has 89 points, and 89 is prime, so $G = (0, 2)$ has order $N = 89$. Let $d = 13$, so $Q = 13G = (41, 75)$.
@@ -42,7 +42,7 @@ $$ k \equiv \frac{h_1 - h_2}{s_1 - s_2}, \qquad d \equiv \frac{s_1 k - h_1}{r} \
 The same $k$ gives the same $r$. By the definition, $s_1 k \equiv h_1 + rd$ and $s_2 k \equiv h_2 + rd$ modulo $N$. Subtract: $(s_1 - s_2)k \equiv h_1 - h_2 \not\equiv 0$. So $s_1 \not\equiv s_2$, and as $N$ is prime we may divide, which gives $k$. Then $rd \equiv s_1 k - h_1$, and $r \not\equiv 0$, which gives $d$.
 :::
 
-This is not a remote danger. In 2010 the signing keys of a games console were recovered this way, because its software used the same $k$ for every signature. Implementations now derive $k$ from $d$ and $h$ by a hash, so it is fixed per message but unpredictable.
+This is not a remote danger: signing keys have been recovered in practice from software that used the same $k$ for every signature. Many implementations now derive $k$ from $d$ and $h$ by a hash, so it is fixed per message but unpredictable.
 
 ## Curves in use
 
@@ -50,7 +50,7 @@ Two curves carry most of the elliptic curve traffic today.
 
 The curve P-256 of NIST is $y^2 = x^3 - 3x + b$ over $\mathbb{F}_p$ with
 $$ p = 2^{256} - 2^{224} + 2^{192} + 2^{96} - 1, $$ {#eq:eccr-p256}
-and a fixed $b$ of 256 bits [@fips1864]. The group $E(\mathbb{F}_p)$ has prime order $n$, so the cofactor is 1. The choice $a = -3$ saves a multiplication in the doubling formula of @eq:eccr-jacobian-double. The special shape of $p$ makes reduction modulo $p$ cheap.
+and a fixed $b$ of 256 bits [@fips1864]. The group $E(\mathbb{F}_p)$ has prime order $N$, so the cofactor is 1. The choice $a = -3$ saves a multiplication in the doubling formula of @eq:eccr-jacobian-double. The special shape of $p$ makes reduction modulo $p$ cheap.
 
 Curve25519 of Bernstein is $y^2 = x^3 + 486662x^2 + x$ over $\mathbb{F}_p$ with $p = 2^{255} - 19$ [@bernstein2006]. It is in Montgomery form, made for the ladder of @sec:eccr-scalar with $x$-coordinates only. Its group has $8\ell$ points, where
 $$ \ell = 2^{252} + 27742317777372353535851937790883648493 $$ {#eq:eccr-25519}

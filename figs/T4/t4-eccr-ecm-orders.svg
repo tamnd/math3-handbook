@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="168.03pt" viewBox="0 0 378.1 168.03">
 <!-- figure t4-eccr-ecm-orders from figs/T4/t4-eccr-ecm-orders.py, function orders; fig:eccr-ecm-orders -->
-<metadata id="m3-figure">{"name": "t4-eccr-ecm-orders", "source": "figs/T4/t4-eccr-ecm-orders.py", "function": "orders", "labels": ["fig:eccr-ecm-orders"], "sha256": "878e820d0b4181c51c92a4fd34db421232d29b4fcaa473a0f479c0d226cec9a5", "alt": "A bar chart. The horizontal axis runs over the orders 552 to 648 of curves over F_599, with ticks every 20. Each bar counts how many of the 1000 curves have that order; the tallest bar, at 576, counts 39. The bars of the 13-smooth orders, among them 560, 576, 588, 600, 624 and 640, are dark: 288 curves in all."}</metadata>
+<metadata id="m3-figure">{"name": "t4-eccr-ecm-orders", "source": "figs/T4/t4-eccr-ecm-orders.py", "function": "orders", "labels": ["fig:eccr-ecm-orders"], "sha256": "fcea592b72746026f4f88c798d906f0fe531e42415aca2cafa8e998c1554ad42", "alt": "A bar chart. The horizontal axis runs over the orders 552 to 648 of curves over F_599, with ticks every 20. Each bar counts how many of the 1000 curves have that order; the tallest bar, at 576, counts 39. The bars of the 13-smooth orders, among them 560, 576, 588, 600, 624 and 640, are dark: 288 curves in all."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -220,9 +220,9 @@
 <use xlink:href="#glyph-0-2" x="28.168" y="14.086"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="322.956" y="102.494"/>
-<use xlink:href="#glyph-0-5" x="326.641" y="102.494"/>
-<use xlink:href="#glyph-0-2" x="330.326" y="102.494"/>
+<use xlink:href="#glyph-0-1" x="322.956" y="93.334"/>
+<use xlink:href="#glyph-0-5" x="326.641" y="93.334"/>
+<use xlink:href="#glyph-0-2" x="330.326" y="93.334"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="114.76" y="10.795"/>

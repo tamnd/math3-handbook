@@ -34,7 +34,7 @@ How many curves does step 2 need? The orders spread over the interval of @thm:ec
 Each step roughly divides the number by $k$, so the chain has about $\log N$ links. It ends at a prime small enough for trial division. The list of the links, with the curves and the points, is an **elliptic curve primality proving** certificate. Anyone can check it with a few multiples per link, much faster than it was found.
 
 ::: example ex:eccr-ecpp-chain (A chain from $10^9 + 7$)
-Let $N = 1000000007$, the curve $y^2 = x^3 + 3x + 1$ and $P = (0, 1)$. A search with baby steps and giant steps in the Hasse interval (@alg:ecff-order) gives $m = 1000037829$ with $mP = O$. Here $m = 21 \cdot 47620849$, and $q = 47620849$ is above $(N^{1/4} + 1)^2 \approx 31979$. The point $21P$ is affine, and $q \cdot 21P = O$. So $N$ is prime once $q$ is.
+Let $N = 1000000007$, the curve $y^2 = x^3 + 3x + 1$ and $P = (0, 1)$. Steps 1 to 6 of @alg:ecff-order find $m = 1000037829$ with $mP = O$. The order of $P$ is $7q$, far above $4\sqrt{N}$, so $m = \#E(\mathbb{F}_N)$ by @prop:ecff-bsgs-order. Here $m = 21q$ with $q = 47620849$ prime, and $q$ is above $(N^{1/4} + 1)^2 \approx 31979$. The point $21P$ is affine, and $q \cdot 21P = O$. So $N$ is prime once $q$ is.
 
 The chain continues with the curves $y^2 = x^3 + ax + 1$ and $P = (0, 1)$ for other values of $a$, down to 37 (@fig:eccr-ecpp).
 :::

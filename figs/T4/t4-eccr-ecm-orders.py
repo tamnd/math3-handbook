@@ -70,6 +70,7 @@ def orders(c):
     for n, k in sorted(C.items()):
         box = [(X(n) - 0.04, 0), (X(n) + 0.04, 0), (X(n) + 0.04, Y(k)), (X(n) - 0.04, Y(k))]
         c.region(box, color="ink" if n in SMOOTH else "muted", k=0.1 if n in SMOOTH else 0.7)
-    c.label((X(640), Y(C[640])), "640", pos="above", size="footnotesize")
+    top = max(C[n] for n in range(637, 644))
+    c.label((X(640), Y(top) + 0.1), "640", pos="above", size="footnotesize")
     c.label((X(576), Y(C[576])), "576", pos="above", size="footnotesize")
     c.text((X(600), -0.8), r"order $\#E(\mathbb{F}_{599})$", pos="center", size="footnotesize")

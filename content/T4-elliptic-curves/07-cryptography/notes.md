@@ -6,9 +6,9 @@ title: Notes
 
 Diffie and Hellman proposed the exchange of keys in public in 1976, in the group $(\mathbb{Z}/p\mathbb{Z})^\times$ [@diffie1976]. Miller [@miller1986] and Koblitz [@koblitz1987] proposed curve groups in its place independently in 1985. Miller pointed out that index calculus has no known analogue on a curve.
 
-In 1985 Lenstra found the elliptic curve method of factoring, and published it in 1987 [@lenstra1987]. It came from Pollard's $p - 1$ method, with the group $(\mathbb{Z}/p\mathbb{Z})^\times$ replaced by a curve group whose order varies. Montgomery made it practical [@montgomery1987]. He introduced the curves $By^2 = x^3 + Ax^2 + x$ and the ladder on $x$-coordinates, and a second stage that allows one large prime in the order.
+In 1985 Lenstra found the elliptic curve method of factoring, and published it in 1987 [@lenstra1987]. It came from Pollard's $p - 1$ method, with the group $(\mathbb{Z}/p\mathbb{Z})^\times$ replaced by a curve group whose order varies. Montgomery made it practical [@montgomery1987]. He introduced the curves $By^2 = x^3 + Ax^2 + x$ and the ladder on $x$-coordinates, and a second stage that allows one large prime in the order. Brent also gave a second phase for ECM, and Pollard's $p - 1$ method already had one.
 
-Goldwasser and Kilian announced their primality proofs in 1986, and the full paper appeared in 1999 [@goldwasser1999]. Atkin and Morain replaced the count of points by curves with complex multiplication, and their method proves the primality of numbers with thousands of digits [@atkin1993]. Bernstein designed Curve25519 in 2006 for fast and safe exchange [@bernstein2006]. The NIST curves and ECDSA are fixed in FIPS 186 [@fips1864].
+Goldwasser and Kilian announced their primality proofs in 1986, and the full paper appeared in 1999 [@goldwasser1999]. Atkin and Morain replaced the count of points by curves with complex multiplication, and their method proves the primality of numbers with thousands of digits [@atkin1993]. Bernstein designed Curve25519 in 2006 for fast and safe exchange [@bernstein2006]. The NIST curves and ECDSA are fixed in FIPS 186 [@fips1864]. FIPS 186-4 was withdrawn in 2024 and replaced by FIPS 186-5, which keeps P-256 and ECDSA.
 
 ## Where it goes
 

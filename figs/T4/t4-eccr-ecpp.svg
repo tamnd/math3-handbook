@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.27pt" height="122.47pt" viewBox="0 0 367.27 122.47">
 <!-- figure t4-eccr-ecpp from figs/T4/t4-eccr-ecpp.py, function ecpp; fig:eccr-ecpp -->
-<metadata id="m3-figure">{"name": "t4-eccr-ecpp", "source": "figs/T4/t4-eccr-ecpp.py", "function": "ecpp", "labels": ["fig:eccr-ecpp"], "sha256": "97104e910aec22d07fb13462ac856ba0e7a6b1c241542621443a5704efe68baf", "alt": "Seven boxes in two rows joined by arrows. The top row runs left to right: 1000000007, 47620849, 2380373, 1189703; an arrow goes down to 10631, and the bottom row runs right to left: 10631, 197, 37. The arrows carry a = 3, k = 21; a = 2, k = 20; a = 2, k = 2; a = 4, k = 112; a = 2, k = 54; a = 1, k = 6."}</metadata>
+<metadata id="m3-figure">{"name": "t4-eccr-ecpp", "source": "figs/T4/t4-eccr-ecpp.py", "function": "ecpp", "labels": ["fig:eccr-ecpp"], "sha256": "16b0ff9580dbbd8971b8299827284052cd921a57e029a5c2109cd1f078a93f68", "alt": "Seven boxes in two rows joined by arrows. The top row runs left to right: 1000000007, 47620849, 2380373, 1189703; an arrow goes down to 10631, and the bottom row runs right to left: 10631, 197, 37. The arrows carry a = 3, k = 21; a = 2, k = 20; a = 2, k = 2; a = 4, k = 112; a = 2, k = 54; a = 1, k = 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

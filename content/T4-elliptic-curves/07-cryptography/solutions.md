@@ -37,7 +37,7 @@ title: Solutions
 ::: answer chk:eccr-ecdsa
 1. $h + rd = 50 + 793 = 843 \equiv 42 \pmod{89}$. Then $49 \cdot 42 = 2058 = 23 \cdot 89 + 11$, so $s = 11$.
 2. $w = s^{-1}$ would not exist. Also $s = 0$ means $h + rd \equiv 0$, which reveals $d = -h/r$, so the signer never sends it.
-3. The same $r$ means that $kG$ has the same $x$-coordinate, so the nonce $k$ was used twice, up to sign. Then @prop:eccr-nonce-reuse gives the secret key.
+3. The same $r$ means that $kG$ has the same $x$-coordinate, so the nonce $k$ was used twice, up to sign. Then @prop:eccr-nonce-reuse gives the secret key, with $-s_2$ in place of $s_2$ if the second nonce was $-k$.
 :::
 
 ::: answer chk:eccr-link-d12
@@ -89,7 +89,7 @@ Modulo 5 the curve has 8 points and $P$ has order 8, which divides $4! = 24$. Mo
 :::
 
 ::: solution exr:eccr-ladder-cost
-The ladder makes one addition and one doubling for each of the 256 digits, so 512 operations, whatever $n$ is. In the first pass $R_0 = O$, so two of them are trivial. Double-and-add makes 255 doublings and $s - 1$ additions. At best $s = 1$ and it makes 255 operations. On average $s - 1 \approx 127.5$, so about 383. At worst $s = 256$ and it makes 510. Double-and-add adds only at the digits 1, so its time reveals the number of digits 1, and the timing of each step reveals the digits. The ladder does the same work at every digit.
+The ladder makes one addition and one doubling for each of the 256 digits, so 512 operations, whatever $n$ is. In the first pass $R_0 = O$ and the digit is the leading 1, so the addition $R_0 + R_1 = P$ is trivial, but the doubling $2R_1 = 2P$ is not. So the ladder makes 511 real operations. Double-and-add makes 255 doublings and $s - 1$ additions. At best $s = 1$ and it makes 255 operations. On average $s - 1 \approx 127.5$, so about 383. At worst $s = 256$ and it makes 510. Double-and-add adds only at the digits 1, so its time reveals the number of digits 1, and the timing of each step reveals the digits. The ladder does the same work at every digit.
 :::
 
 ::: solution exr:eccr-nonce-numbers
@@ -125,7 +125,7 @@ If an inverse fails, the denominator $d$ has $\gcd(d, n) > 1$, and the first cas
 :::
 
 ::: solution exr:eccr-ecdsa-proof
-From $s \equiv k^{-1}(h + rd)$, we get $k \equiv s^{-1}(h + rd) = wh + wrd \equiv u_1 + u_2d \pmod N$. As $G$ has order $N$,
+Since $N$ is prime and $1 \leq s < N$, $s$ is invertible modulo $N$. From $s \equiv k^{-1}(h + rd)$, we get $k \equiv s^{-1}(h + rd) = wh + wrd \equiv u_1 + u_2d \pmod N$. As $G$ has order $N$,
 $$ X = u_1G + u_2Q = u_1G + u_2dG = (u_1 + u_2d)G = kG . $$
 Since $1 \leq k < N$ and $N$ is the order of $G$, $X = kG \neq O$, and $x(X) \bmod N = x(kG) \bmod N = r$. Also $1 \leq r, s < N$ by the signing step. So the signature passes.
 :::
@@ -141,7 +141,7 @@ Since $1 \leq k < N$ and $N$ is the order of $G$, $X = kG \neq O$, and $x(X) \bm
 :::
 
 ::: solution exr:eccr-ecm-fixed-order
-(a) By @prop:ecff-x3-minus-x, $\#E(\mathbb{F}_p) = p + 1$. The order of $P$ modulo $p$ divides the group order, so it divides $p + 1$ and hence $B!$. The discriminant of the curve is 64, prime to $p$. So @thm:eccr-ecm-works applies: step 4 meets a denominator $d$ with $\gcd(d, n) > 1$, or it reaches $Q = O$ modulo $n$.
+(a) By @prop:ecff-x3-minus-x, $\#E(\mathbb{F}_p) = p + 1$. The order of $P$ modulo $p$ divides the group order, so it divides $p + 1$ and hence $B!$. Here $4a^3 + 27b^2 = -4$, prime to $p$. So @thm:eccr-ecm-works applies: step 4 meets a denominator $d$ with $\gcd(d, n) > 1$, or it reaches $Q = O$ modulo $n$.
 
 (b) On this curve the order of $P$ divides $p + 1$, so the method finds $p$ only when $p + 1$ is smooth enough. That is a fixed condition on $p$, like the condition on $p - 1$ in Pollard's method, and it fails for most $p$. Random curves give orders spread over the interval of @thm:ecff-hasse, so each new curve is a new chance at a smooth order.
 :::

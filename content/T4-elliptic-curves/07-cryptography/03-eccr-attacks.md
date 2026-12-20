@@ -29,7 +29,7 @@ Let $S$ be a set of $n$ elements and $x_0 \in S$. Choose a map $f : S \to S$ uni
 $$ \mathbb{E}[T] = \sum_{k=1}^{n} \prod_{i=1}^{k-1} \left(1 - \frac{i}{n}\right) = \sqrt{\frac{\pi n}{2}} + O(1) . $$
 :::
 
-The sum comes from the fact that the first $k$ terms are distinct with probability $\prod_{i<k} (1 - i/n)$, as in @prop:prt-rho-birthday. The asymptotic is in [@knuth1997, Section 3.1]. The walk $f$ of the rho method is not a random map, but experiments show it behaves like one. So rho needs about $1.25\sqrt{n}$ steps and constant memory.
+The sum comes from the fact that the first $k$ terms are distinct with probability $\prod_{i<k} (1 - i/n)$, as in @prop:prt-rho-birthday. Random maps are treated in [@knuth1997, Section 3.1]. The sum is Knuth's function $Q(n)$, and its asymptotic is in [@knuth1968, Section 1.2.11.3]. The walk $f$ of the rho method is not a random map. Experiments show that walks of this kind come close to one, though the three-set walk is somewhat slower. So rho needs about $1.25\sqrt{n}$ steps and constant memory.
 
 ## Pohlig and Hellman
 
@@ -55,14 +55,14 @@ The Chinese remainder theorem gives $k = 52$, and indeed $52G = (6, 83)$.
 
 ## Special curves and key sizes
 
-Two kinds of curve have faster attacks. A bilinear map, the Weil pairing, sends $\langle G \rangle$ into the multiplicative group of $\mathbb{F}_{q^r}$, where $r$ is the least integer with $n \mid q^r - 1$. When $r$ is small, sieve methods in $\mathbb{F}_{q^r}^\times$ solve the problem; this is the MOV attack. A supersingular curve over $\mathbb{F}_p$ with $p \geq 5$ has $p + 1$ points (@sec:ecff-supersingular), so $n \mid p^2 - 1$ and $r \leq 2$. A curve over $\mathbb{F}_p$ with exactly $p$ points is called anomalous, and a $p$-adic lift solves its discrete logarithms in polynomial time. For example $y^2 = x^3 + x + 1$ has exactly 97 points over $\mathbb{F}_{97}$. Both attacks are in [@washington2008, Chapter 5], and standard curves avoid both cases.
+Two kinds of curve have faster attacks. A bilinear map, the Weil pairing, sends $\langle G \rangle$ into the multiplicative group of $\mathbb{F}_{q^r}$, where, for $n$ prime to $q$, $r$ is the least integer with $n \mid q^r - 1$. When $r$ is small, sieve methods in $\mathbb{F}_{q^r}^\times$ solve the problem; this is the MOV attack. A supersingular curve over $\mathbb{F}_p$ with $p \geq 5$ has $p + 1$ points (@sec:ecff-supersingular), so $n \mid p^2 - 1$ and $r \leq 2$. A curve over $\mathbb{F}_p$ with exactly $p$ points is called anomalous, and a $p$-adic lift solves its discrete logarithms in polynomial time. For example $y^2 = x^3 + x + 1$ has exactly 97 points over $\mathbb{F}_{97}$. Both attacks are in [@washington2008, Chapter 5], and standard curves avoid both cases.
 
-For the multiplicative group of a finite field, the index calculus combines smooth numbers into discrete logarithms in subexponential time. For a general curve over $\mathbb{F}_p$ no such method is known [@miller1986]. So the best attacks on a curve group of prime order $n$ take about $\sqrt{n}$ steps, and a curve of 256 bits gives $2^{128}$ steps.
+For the multiplicative group of a finite field, the index calculus combines [[smooth-number|smooth]] numbers into discrete logarithms in subexponential time. For a general curve over $\mathbb{F}_p$ no such method is known [@miller1986]. So the best attacks on a curve group of prime order $n$ take about $\sqrt{n}$ steps, and a curve of 256 bits gives $2^{128}$ steps.
 
 RSA (@prop:pc-rsa-correct) is broken by factoring $n$, and the number field sieve factors in subexponential time. So an RSA modulus must be much longer than a curve for the same work. @fig:eccr-key-sizes compares the sizes of the NIST table.
 
 ::: figure fig:eccr-key-sizes {fig=t4-eccr-key-sizes width=0.9}
-Key sizes in bits for the same security, on a logarithmic scale [@barker2020]. The security levels are 80, 112, 128, 192 and 256 bits. For them an RSA modulus needs 1024, 2048, 3072, 7680 and 15360 bits. A curve group needs 160, 224, 256, 384 and 512 bits. The curve sizes are twice the security level, from the $\sqrt{n}$ steps of rho.
+Key sizes in bits for the same security, on a logarithmic scale [@barker2020]. The security levels are 80, 112, 128, 192 and 256 bits. For them an RSA modulus needs 1024, 2048, 3072, 7680 and 15360 bits. A curve group needs at least 160, 224, 256, 384 and 512 bits. The curve sizes are twice the security level, from the $\sqrt{n}$ steps of rho.
 :::
 
 ## Choosing a curve

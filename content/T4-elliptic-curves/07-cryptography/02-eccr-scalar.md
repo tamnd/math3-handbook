@@ -103,7 +103,7 @@ Let $m_i = (d_{L-1} \dots d_i)_2$, and $m_L = 0$. After the pass of step 2 for t
 The proof is @exr:eccr-ladder-proof. It rests on $m_i = 2m_{i+1} + d_i$, which shows how both cases keep the pair of consecutive multiples. @fig:eccr-ladder traces $n = 11$.
 
 ::: figure fig:eccr-ladder {fig=t4-eccr-ladder width=0.85}
-The ladder for $11 = 1011_2$. The two registers hold consecutive multiples $(m, m + 1)$ of $P$: $(0, 1)$ at the start, then $(1, 2)$, $(2, 3)$, $(5, 6)$ and $(11, 12)$. A digit 0 doubles the left register and a digit 1 doubles the right one; the other register receives the sum.
+The ladder for $11 = 1011_2$. The two registers hold consecutive multiples $(m, m + 1)$ of $P$: $(0, 1)$ at the start, then $(1, 2)$, $(2, 3)$, $(5, 6)$ and $(11, 12)$. A digit 0 doubles $R_0$ and a digit 1 doubles $R_1$; the other register receives the sum.
 :::
 
 ```go file=examples/T4/ecc/scalar.go region=ladder

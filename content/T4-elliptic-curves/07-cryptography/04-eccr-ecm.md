@@ -32,7 +32,7 @@ Input: an integer $n$ with $\gcd(n, 6) = 1$ that is not a prime power, a bound $
 5. Return failure.
 :::
 
-The choice of $b$ puts $P$ on the curve without a square root modulo $n$. The next theorem says when the method succeeds on a curve.
+The choice of $b$ puts $P$ on the curve without a square root modulo $n$. The next theorem gives a condition under which step 4 must stop on a curve.
 
 ::: theorem thm:eccr-ecm-works (Why the factor appears)
 Let $n$, $a$, $b$ and $P$ be as in @alg:eccr-ecm, and let $p$ be a prime factor of $n$ with $p \nmid 4a^3 + 27b^2$. Suppose that the order of $P$ modulo $p$, in $E(\mathbb{F}_p)$, divides $B!$. Then step 4 stops with an inverse that fails for a denominator $d$ with $\gcd(d, n) > 1$, or it reaches $Q = O$ modulo $n$.
@@ -99,7 +99,7 @@ func ECMCurve(n *big.Int, a, x0, y0 int64, bound int) (*big.Int, int) {
 
 ## Running time
 
-The method finds $p$ when some curve has a smooth order $\#E(\mathbb{F}_p)$. @fig:eccr-ecm-orders shows how the orders spread for $p = 599$.
+The method usually finds $p$ once some curve has an order $\#E(\mathbb{F}_p)$ that divides $B!$. @fig:eccr-ecm-orders shows how the orders spread for $p = 599$.
 
 ::: figure fig:eccr-ecm-orders {fig=t4-eccr-ecm-orders width=0.95}
 The orders $\#E(\mathbb{F}_{599})$ of the 1000 curves $y^2 = x^3 + ax + b$ with $1 \leq a \leq 40$ and $1 \leq b \leq 25$, one bar for each order between 552 and 648. The bars of the 13-smooth orders, such as 640, are dark: 288 of the 1000 curves have one.
@@ -107,13 +107,13 @@ The orders $\#E(\mathbb{F}_{599})$ of the 1000 curves $y^2 = x^3 + ax + b$ with 
 
 To state the cost we use the function
 $$ L_x[\alpha, c] = \exp\left( (c + o(1)) (\ln x)^{\alpha} (\ln \ln x)^{1 - \alpha} \right) , $$ {#eq:eccr-subexp}
-for $0 \leq \alpha \leq 1$ and $c > 0$. For $\alpha = 0$ it is a power of $\ln x$, and for $\alpha = 1$ a power of $x$; values in between are called subexponential. The [[smooth-number|smooth]] numbers near $p$ have a density that can be estimated. With $B = L_p[1/2, 1/\sqrt{2}]$, one expects $L_p[1/2, 1/\sqrt{2}]$ curves, each costing about $B$ operations. The total is $L_p[1/2, \sqrt{2}]$ operations modulo $n$. Lenstra proved this under a hypothesis on smooth numbers in short intervals, which is still open [@lenstra1987].
+for $0 \leq \alpha \leq 1$ and $c > 0$. For $\alpha = 0$ it is a power of $\ln x$, and for $\alpha = 1$ a power of $x$; values in between are called subexponential. The smooth numbers near $p$ have a density that can be estimated. With $B = L_p[1/2, 1/\sqrt{2}]$, one expects $L_p[1/2, 1/\sqrt{2}]$ curves, each costing about $B$ operations. The total is $L_p[1/2, \sqrt{2}]$ operations modulo $n$. Lenstra proved this under a hypothesis on smooth numbers in short intervals, which is still open [@lenstra1987].
 
 The cost depends on $p$, the smallest prime factor, and on $n$ only through the cost of arithmetic modulo $n$. So the method is the first choice for factors that are small compared with $n$. Real implementations multiply by the prime powers up to $B$ in place of $2, 3, \dots, B$, and they add the second stage below.
 
 ## A second stage
 
-Stage one, the method of @alg:eccr-ecm, succeeds when the order of $P$ modulo $p$ divides $B!$. Often the order is smooth except for one prime $\ell$ a little above $B$. Montgomery added a second stage for this case [@montgomery1987]. Take a second bound $B_2 > B$ and the point $Q = B!P$ of stage one. If the order of $P$ modulo $p$ divides $B! \, \ell$ for a prime $\ell \leq B_2$, then $\ell Q$ is $O$ modulo $p$.
+Stage one, the method of @alg:eccr-ecm, stops on a curve when the order of $P$ modulo $p$ divides $B!$ (@thm:eccr-ecm-works). Often the order is smooth except for one prime $\ell$ a little above $B$. A second stage handles this case; Montgomery's paper gives the form used here [@montgomery1987]. Take a second bound $B_2 > B$ and the point $Q = B!P$ of stage one. If the order of $P$ modulo $p$ divides $B! \, \ell$ for a prime $\ell \leq B_2$, then $\ell Q$ is $O$ modulo $p$.
 
 Stage two computes $\ell Q$ for the primes $B < \ell \leq B_2$ in increasing order. Consecutive primes differ by small even numbers, so it stores $dQ$ for the even $d$ up to the largest gap. Then each new prime $\ell'$ after $\ell$ costs one addition,
 $$ \ell' Q = \ell Q + (\ell' - \ell) Q . $$ {#eq:eccr-stage-two}

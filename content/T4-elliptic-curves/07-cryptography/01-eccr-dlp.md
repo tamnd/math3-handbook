@@ -50,7 +50,7 @@ Bob computes $11A$ and also gets $(32, 28)$. Both have found $66G$, and neither 
 
 An eavesdropper, Eve, sees $E$, $G$, $A$ and $B$, and wants $abG$. If she can solve the discrete logarithm problem, she finds $a$ from $A$ and computes $aB$. Whether there is a faster way to get $abG$ from $A$ and $B$ is not known in general.
 
-Why move from $(\mathbb{Z}/p\mathbb{Z})^\times$ to curves? In $(\mathbb{Z}/p\mathbb{Z})^\times$, sieve methods find discrete logarithms in subexponential time, so $p$ must have thousands of bits. Miller observed that the sieve has no known analogue on a general curve [@miller1986]. Koblitz made the same proposal independently [@koblitz1987]. So a curve group of about $2^{256}$ elements gives the security of a much larger multiplicative group (@sec:eccr-attacks).
+Why move from $(\mathbb{Z}/p\mathbb{Z})^\times$ to curves? In $(\mathbb{Z}/p\mathbb{Z})^\times$, sieve methods find discrete logarithms in subexponential time (slower than any power of $\log p$ but faster than any power of $p$; see @eq:eccr-subexp), so $p$ must have thousands of bits. Miller observed that the sieve has no known analogue on a general curve [@miller1986]. Koblitz made the same proposal independently [@koblitz1987]. So a curve group of about $2^{256}$ elements gives the security of a much larger multiplicative group (@sec:eccr-attacks).
 
 The package `examples/T4/ecc` has a toy version of the exchange. Its group `Toy` is a curve over $\mathbb{F}_p$ with $p = 2^{61} - 1$, whose group order is a prime $N$ near $2^{61}$. Each party keeps a secret $d$, publishes $dG$, and takes the $x$-coordinate of $d$ times the other public key as the shared key.
 

@@ -4,8 +4,8 @@ A certificate of primality for 10^9 + 7 by the Goldwasser-Kilian criterion. Seve
 hold the primes 1000000007, 47620849, 2380373, 1189703, 10631, 197 and 37. The arrow from N to q carries the curve
 y^2 = x^3 + ax + 1 with P = (0, 1), given by a, and the cofactor k = m/q.
 
-The method: for each link the program checks that m = kq is the order of P on the curve modulo N (mP = O and kP
-affine, computed modulo N), that q exceeds (N^(1/4) + 1)^2, and that every number in the chain is prime by trial
+The method: for each link the program checks that mP = O and kP is affine modulo N,
+with m = kq, that q exceeds (N^(1/4) + 1)^2, and that every number in the chain is prime by trial
 division.
 """
 
