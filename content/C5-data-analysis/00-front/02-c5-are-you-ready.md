@@ -16,7 +16,7 @@ If you get 12 or more right, start with Chapter 1. If you miss a question, read 
 ## Statistics
 
 5. The numbers $2$, $4$ and $9$ are a sample from a normal distribution with the mean $\mu$ and the variance $\sigma^2$. Write the log-likelihood, and find the maximum likelihood estimates of $\mu$ and of $\sigma^2$.
-6. Let $X_1, \ldots, X_n$ be independent with the mean $\mu$ and the variance $\sigma^2$. Find the bias of the estimator $\hat\sigma^2 = \frac{1}{n}\sum_{i=1}^n (X_i - \overline{X})^2$ of $\sigma^2$.
+6. Let the $n$ variables $X_1$ to $X_n$ be independent with the mean $\mu$ and the variance $\sigma^2$. Find the bias of the estimator $\hat\sigma^2 = \frac{1}{n}\sum_{i=1}^n (X_i - \overline{X})^2$ of $\sigma^2$.
 7. Say in words how the bootstrap estimates the standard error of the mean of a sample of size $n$. What does the estimate come close to when the number of resamples is large?
 
 ## Numerical linear algebra
