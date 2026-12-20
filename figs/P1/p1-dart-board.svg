@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.96pt" height="165.66pt" viewBox="0 0 339.96 165.66">
 <!-- figure p1-dart-board from figs/P1/p1-dart-board.py, function dart; fig:ps-dart -->
-<metadata id="m3-figure">{"name": "p1-dart-board", "source": "figs/P1/p1-dart-board.py", "function": "dart", "labels": ["fig:ps-dart"], "sha256": "96c6e644c557aceaafc7886537dd2856ad67a39ab597a9851c458c1bca0f5290", "alt": "Two panels. (a) The unit square with a shaded disc in the middle and 400 random dots; the dots in the disc are in the accent. (b) The unit square with one point w and a small square of side epsilon around it."}</metadata>
+<metadata id="m3-figure">{"name": "p1-dart-board", "source": "figs/P1/p1-dart-board.py", "function": "dart", "labels": ["fig:ps-dart"], "sha256": "276afa18ac06a09e4dc7d5c94d83c720fa5edacaff4824b1ad3175ac1764b0d2", "alt": "Two panels. (a) The unit square with a shaded disc in the middle and 400 random dots; the dots in the disc are in the accent. (b) The unit square with one point w and a small square of side epsilon around it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -490,7 +490,7 @@
 <path fill="#6b7280" d="M 115.75 105.66 C 115.75 105.17 115.35 104.77 114.86 104.77 C 114.36 104.77 113.96 105.17 113.96 105.66 C 113.96 106.16 114.36 106.56 114.86 106.56 C 115.35 106.56 115.75 106.16 115.75 105.66 Z M 115.75 105.66 "/>
 <path fill="#6b7280" d="M 101.72 128.29 C 101.72 127.8 101.32 127.4 100.82 127.4 C 100.33 127.4 99.93 127.8 99.93 128.29 C 99.93 128.79 100.33 129.19 100.82 129.19 C 101.32 129.19 101.72 128.79 101.72 128.29 Z M 101.72 128.29 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="103.505" y="39.626"/>
+<use xlink:href="#glyph-0-0" x="105.541" y="49.114"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="3.808" y="140.466"/>

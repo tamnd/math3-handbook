@@ -50,5 +50,5 @@ def chebyshev(a, b):
     b.function(normal_tail, 0, 4, color="accent", width=style.CURVE)
     b.label((2.2, 1 / 2.2 ** 2), r"\tfrac{1}{k^2}", pos="above right", size="footnotesize", color="muted")
     b.label((1.0, normal_tail(1.0)), r"\text{normal}", pos="below left", size="scriptsize")
-    b.label((1.2, uniform_tail(1.2)), r"\text{uniform}", pos="above right", size="scriptsize")
+    b.label((1.2, uniform_tail(1.2)), r"\text{uniform}", pos="above right", size="scriptsize", halo=True)
     b.caption = r"$\mathbb{P}(|X - \mu| \ge k\sigma)$"

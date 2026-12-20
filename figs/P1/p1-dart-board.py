@@ -30,7 +30,7 @@ def dart(a, b):
     for p in DARTS:
         inside = p in INSIDE
         a.point(p, r=0.9, color="accent" if inside else "muted")
-    a.label((0.5 + R * 0.71, 0.5 + R * 0.71), "D", pos="above right", gap=7)
+    a.label((0.5 + R * 0.71, 0.5 + R * 0.71), "D", pos="right", gap=7)
     a.caption = r"$\mathbb{P}(D) = \text{area of } D \approx 0.28$"
     b.polygon(SQ, color="ink", width=0.8)
     w, e = (0.62, 0.38), 0.12

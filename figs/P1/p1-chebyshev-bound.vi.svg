@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.44pt" height="155.11pt" viewBox="0 0 377.44 155.11">
 <!-- figure p1-chebyshev-bound from figs/P1/p1-chebyshev-bound.py, function chebyshev; fig:exp-chebyshev-bound -->
-<metadata id="m3-figure">{"name": "p1-chebyshev-bound", "source": "figs/P1/p1-chebyshev-bound.py", "function": "chebyshev", "labels": ["fig:exp-chebyshev-bound"], "sha256": "596fafdef9573126b30019c6ef2d84702e73b02223fa66016b81abcb32daabfc", "alt": "Two panels. (a) The standard normal bell curve with the two tails beyond minus 1.5 and plus 1.5 shaded. (b) Three curves against k from 0 to 4: the bound 1 over k squared on top, the normal tail below it, and the uniform tail, a dashed line that reaches 0 at the square root of 3."}</metadata>
+<metadata id="m3-figure">{"name": "p1-chebyshev-bound", "source": "figs/P1/p1-chebyshev-bound.py", "function": "chebyshev", "labels": ["fig:exp-chebyshev-bound"], "sha256": "52dd7148f05b736f9dca205d7b7d47968fe14ec20607183a7cd9cf3bb6f1f922", "alt": "Two panels. (a) The standard normal bell curve with the two tails beyond minus 1.5 and plus 1.5 shaded. (b) Three curves against k from 0 to 4: the bound 1 over k squared on top, the normal tail below it, and the uniform tail, a dashed line that reaches 0 at the square root of 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -264,6 +264,7 @@
 <use xlink:href="#glyph-5-3" x="241.692" y="103.62"/>
 <use xlink:href="#glyph-5-4" x="244.861" y="103.62"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 272.58 86.21 L 261.3 86.21 C 260.75 86.21 260.31 86.65 260.31 87.2 L 260.31 93.23 C 260.31 93.79 260.75 94.23 261.3 94.23 L 272.58 94.23 C 273.13 94.23 273.57 93.79 273.57 93.23 L 273.57 87.2 C 273.57 86.65 273.13 86.21 272.58 86.21 Z M 272.58 86.21 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-5-5" x="261.796" y="92.651"/>
 <use xlink:href="#glyph-5-6" x="265.305" y="92.651"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="140.73pt" viewBox="0 0 376.97 140.73">
 <!-- figure p1-random-walk-graph from figs/P1/p1-random-walk-graph.py, function graph_walk; fig:random-walk-graph -->
-<metadata id="m3-figure">{"name": "p1-random-walk-graph", "source": "figs/P1/p1-random-walk-graph.py", "function": "graph_walk", "labels": ["fig:random-walk-graph"], "sha256": "29c5fd9d407a7727ad0082fb3891bdc7a3ce744d99b1427454ae3c4f23000142", "alt": "Two panels. (a) A graph of six numbered dots and eight lines; dot 2 has four lines, dots 3 and 4 have three, and the others two. (b) Six bars of the time spent at each vertex, each next to a dash at its degree over 16; the bars reach the dashes."}</metadata>
+<metadata id="m3-figure">{"name": "p1-random-walk-graph", "source": "figs/P1/p1-random-walk-graph.py", "function": "graph_walk", "labels": ["fig:random-walk-graph"], "sha256": "fbc6d5941201d81e10e0fe86e6a8243ff4106f4ccd123238f8e52e351dd21913", "alt": "Two panels. (a) A graph of six numbered dots and eight lines; dot 2 has four lines, dots 3 and 4 have three, and the others two. (b) Six bars of the time spent at each vertex, each next to a dash at its degree over 16; the bars reach the dashes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -172,19 +172,19 @@
 <use xlink:href="#glyph-0-1" x="65.677" y="57.281"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-3" x="71.396" y="63.585"/>
+<use xlink:href="#glyph-0-3" x="65.677" y="69.916"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="126.11" y="27.002"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-4" x="131.828" y="33.336"/>
+<use xlink:href="#glyph-0-4" x="131.206" y="27.624"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="126.11" y="100.133"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-4" x="131.828" y="93.769"/>
+<use xlink:href="#glyph-0-4" x="131.206" y="99.482"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="182.214" y="57.21"/>

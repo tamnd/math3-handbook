@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.1pt" height="140.43pt" viewBox="0 0 377.1 140.43">
 <!-- figure p1-beta-family from figs/P1/p1-beta-family.py, function beta_family; fig:cl-beta -->
-<metadata id="m3-figure">{"name": "p1-beta-family", "source": "figs/P1/p1-beta-family.py", "function": "beta_family", "labels": ["fig:cl-beta"], "sha256": "e6424e09d2b31930d01eb0ce1c006beaa0c2003abd274d8ded31a4ea19528ad4", "alt": "Two panels on 0 to 1. (a) Four symmetric curves: a U that rises to infinity at both ends, a flat line at 1, a hump of height 1.5 and a narrow hump of height about 3.1 at one half. (b) Two humps that are mirror images, one with its peak at one fifth and one with its peak at four fifths, with their means marked."}</metadata>
+<metadata id="m3-figure">{"name": "p1-beta-family", "source": "figs/P1/p1-beta-family.py", "function": "beta_family", "labels": ["fig:cl-beta"], "sha256": "f5472f632f07afc964d093178351dbdb7f71d3a04d10330731dbc7d2ef064d68", "alt": "Two panels on 0 to 1. (a) Four symmetric curves: a U that rises to infinity at both ends, a flat line at 1, a hump of height 1.5 and a narrow hump of height about 3.1 at one half. (b) Two humps that are mirror images, one with its peak at one fifth and one with its peak at four fifths, with their means marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -169,13 +169,13 @@
 <use xlink:href="#glyph-0-3" x="39.732" y="67.811"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="73.019" y="21.143"/>
+<use xlink:href="#glyph-0-0" x="72.369" y="15.75"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="78.096" y="21.143"/>
+<use xlink:href="#glyph-0-1" x="77.447" y="15.75"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="84.528" y="21.143"/>
+<use xlink:href="#glyph-0-4" x="83.878" y="15.75"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="170.392" y="107.874"/>
