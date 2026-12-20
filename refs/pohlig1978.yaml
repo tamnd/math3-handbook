@@ -1,0 +1,12 @@
+key: pohlig1978
+type: article
+authors: [Stephen C. Pohlig, Martin E. Hellman]
+title: An improved algorithm for computing logarithms over GF(p) and its cryptographic significance
+journal: IEEE Transactions on Information Theory
+volume: 24
+number: 1
+year: 1978
+pages: 106-110
+doi: 10.1109/TIT.1978.1055817
+open: false
+note: Reduces the discrete logarithm in a cyclic group to the prime factors of its order, so that the problem is only as hard as for the largest prime factor.

@@ -1,0 +1,12 @@
+key: miller1986
+type: inproceedings
+authors: [Victor S. Miller]
+title: Use of elliptic curves in cryptography
+booktitle: "Advances in Cryptology: CRYPTO '85 Proceedings"
+series: Lecture Notes in Computer Science 218
+publisher: Springer
+year: 1986
+pages: 417-426
+doi: 10.1007/3-540-39799-X_31
+open: false
+note: Proposes the key exchange in the group of an elliptic curve over a finite field, and argues that index calculus does not carry over to curves, so that smaller keys suffice.

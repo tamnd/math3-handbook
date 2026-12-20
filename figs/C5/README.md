@@ -14,6 +14,7 @@ Written by `mhb figs --index --volume C5`; do not edit. Each picture is drawn fr
 | <img src="c5-dmx-scatter-matrix.svg" width="220" alt="c5-dmx-scatter-matrix"><br>c5-dmx-scatter-matrix | [c5-dmx-scatter-matrix.py `scatter_matrix`](c5-dmx-scatter-matrix.py#L46) | fig:dmx-scatter-matrix | [C5-data-analysis/01-data-as-matrices/07-dmx-plots.md:11](../../content/C5-data-analysis/01-data-as-matrices/07-dmx-plots.md#L11) |
 | <img src="c5-dmx-table.svg" width="220" alt="c5-dmx-table"><br>c5-dmx-table | [c5-dmx-table.py `table`](c5-dmx-table.py#L31) | fig:dmx-table | [C5-data-analysis/01-data-as-matrices/01-dmx-opening.md:11](../../content/C5-data-analysis/01-data-as-matrices/01-dmx-opening.md#L11) |
 | <img src="c5-dmx-whitening.svg" width="220" alt="c5-dmx-whitening"><br>c5-dmx-whitening | [c5-dmx-whitening.py `whitening`](c5-dmx-whitening.py#L29) | fig:dmx-whitening | [C5-data-analysis/01-data-as-matrices/04-dmx-distances.md:70](../../content/C5-data-analysis/01-data-as-matrices/04-dmx-distances.md#L70) |
+| <img src="c5-front-chapter-graph.svg" width="220" alt="c5-front-chapter-graph"><br>c5-front-chapter-graph | [c5-front-chapter-graph.py `chapter_graph`](c5-front-chapter-graph.py#L150) | fig:c5-chapter-graph | [C5-data-analysis/00-front/01-c5-how-to-use.md:9](../../content/C5-data-analysis/00-front/01-c5-how-to-use.md#L9) |
 
 ## Figures no text uses
 

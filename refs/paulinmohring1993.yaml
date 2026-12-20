@@ -1,0 +1,15 @@
+key: paulinmohring1993
+type: chapter
+authors: [Christine Paulin-Mohring]
+last_names: [Paulin-Mohring]
+title: "Inductive definitions in the system Coq: rules and properties"
+booktitle: Typed Lambda Calculi and Applications, TLCA '93
+publisher: Springer
+series: Lecture Notes in Computer Science
+volume: 664
+pages: 328-345
+year: 1993
+doi: 10.1007/BFb0037116
+isbn: 3-540-56517-5
+open: false
+note: The rules for inductive definitions in Coq, with parameters and indices, the condition of strict positivity, and the elimination rules for the sorts of propositions and of sets.

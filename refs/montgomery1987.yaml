@@ -1,0 +1,12 @@
+key: montgomery1987
+type: article
+authors: [Peter L. Montgomery]
+title: Speeding the Pollard and elliptic curve methods of factorization
+journal: Mathematics of Computation
+volume: 48
+number: 177
+year: 1987
+pages: 243-264
+doi: 10.1090/S0025-5718-1987-0866113-7
+open: true
+note: Introduces the curves By^2 = x^3 + Ax^2 + x, the arithmetic on x-coordinates now called the Montgomery ladder, and a second stage for the p - 1 and elliptic curve methods.

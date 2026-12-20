@@ -1,0 +1,13 @@
+key: mendler1991
+type: article
+authors: [Nax Paul Mendler]
+last_names: [Mendler]
+title: Inductive types and type constraints in the second-order lambda calculus
+venue: Annals of Pure and Applied Logic
+volume: 51
+issue: 1-2
+pages: 159-172
+year: 1991
+doi: 10.1016/0168-0072(91)90069-X
+open: false
+note: Adds inductive types to the second-order lambda calculus, with a new form of recursion, and gives conditions on the types under which the terms stay strongly normalizing.

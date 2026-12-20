@@ -1,0 +1,4 @@
+# The labels of figs/C4/c4-gdes-frank-wolfe.py in Vietnamese.
+"(a)~the iterates": '(a)~các điểm lặp'
+"(b)~$f(x_k) - f^*$ and the gap": '(b)~$f(x_k) - f^*$ và khe Frank-Wolfe'
+'$\text{gap}$': '$\text{khe}$'

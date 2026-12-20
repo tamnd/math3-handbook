@@ -5,7 +5,7 @@ last_names: [GeoNames]
 title: GeoNames geographical database
 publisher: GeoNames
 year: 2026
-url: https://www.geonames.org/
+url: https://www.geonames.org
 accessed: 2026-12-20
 open: true
-note: A gazetteer of places with their coordinates, under the CC BY 4.0 licence. The file cities15000 gives the cities of C5.
+note: A gazetteer of more than 13 million places with coordinates. The file cities15000 lists the cities with more than 15000 people and the capitals. CC BY 4.0 licence.

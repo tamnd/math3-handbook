@@ -1,0 +1,5 @@
+title: Elliptic curve cryptography and Lenstra's factoring algorithm
+budget: 28
+concepts: [elliptic-discrete-logarithm, elliptic-diffie-hellman, montgomery-ladder, lenstra-ecm, ecpp, ecdsa]
+figures: [t4-eccr-opening, t4-eccr-exchange, t4-eccr-double-add, t4-eccr-ladder, t4-eccr-rho, t4-eccr-key-sizes, t4-eccr-ecm, t4-eccr-ecm-orders, t4-eccr-ecpp]
+sources: [diffie1976, koblitz1987, miller1986, pohlig1978, montgomery1987, lenstra1987, goldwasser1999, atkin1993, bernstein2006, fips1864, barker2020, washington2008, crandall2005, knuth1968, knuth1997, mathlib2026]

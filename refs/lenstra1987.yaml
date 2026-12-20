@@ -1,0 +1,12 @@
+key: lenstra1987
+type: article
+authors: [Hendrik W. Lenstra Jr.]
+title: Factoring integers with elliptic curves
+journal: Annals of Mathematics
+volume: 126
+number: 3
+year: 1987
+pages: 649-673
+doi: 10.2307/1971363
+open: false
+note: The elliptic curve method of factoring, with its expected running time L_p[1/2, sqrt(2)] under a hypothesis on smooth numbers in short intervals, and the comparison with Pollard's p - 1 method.

@@ -1,0 +1,10 @@
+key: blumhopcroftkannan2020
+type: book
+authors: [Avrim Blum, John Hopcroft, Ravindran Kannan]
+title: Foundations of Data Science
+publisher: Cambridge University Press
+year: 2020
+doi: 10.1017/9781108755528
+isbn: 978-1-108-48506-7
+open: true
+note: The geometry of high dimensions, the singular value decomposition, random walks, random graphs, clustering and streaming, with complete proofs. The authors give a free copy on their web pages.

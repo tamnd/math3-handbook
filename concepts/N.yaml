@@ -7729,3 +7729,83 @@
   home: N7/02-hilbert-spaces/07-hilb-lax-milgram
   prerequisites: [coercive-bilinear-form, riesz-frechet-theorem, contraction]
   mathlib: IsCoercive.continuousLinearEquivOfBilin
+- id: integral-operator
+  term:
+    en: integral operator
+    vi: toán tử tích phân
+  forms:
+    en: [integral operators]
+    vi: [các toán tử tích phân]
+  home: N7/03-bounded-operators/01-bop-examples
+  prerequisites: [bounded-operator, lebesgue-integral, lp-space]
+  mathlib: none
+- id: volterra-operator
+  term:
+    en: Volterra operator
+    vi: toán tử Volterra
+  forms:
+    en: [Volterra operators]
+    vi: [các toán tử Volterra]
+  home: N7/03-bounded-operators/01-bop-examples
+  prerequisites: [integral-operator]
+  mathlib: none
+- id: shift-operator
+  term:
+    en: shift operator
+    vi: toán tử dịch
+  forms:
+    en: [shift operators, right shift, left shift, right shifts, left shifts]
+    vi: [các toán tử dịch, dịch phải, dịch trái]
+  home: N7/03-bounded-operators/01-bop-examples
+  prerequisites: [bounded-operator, sequence-space]
+  mathlib: none
+- id: multiplication-operator
+  term:
+    en: multiplication operator
+    vi: toán tử nhân
+  forms:
+    en: [multiplication operators]
+    vi: [các toán tử nhân]
+  home: N7/03-bounded-operators/01-bop-examples
+  prerequisites: [bounded-operator, lp-space]
+  mathlib: none
+- id: invertible-operator
+  term:
+    en: invertible operator
+    vi: toán tử khả nghịch
+  forms:
+    en: [invertible operators]
+    vi: [các toán tử khả nghịch]
+  home: N7/03-bounded-operators/03-bop-inverse
+  prerequisites: [bounded-operator, operator-space]
+  mathlib: Units.isOpen
+- id: normed-dual-space
+  term:
+    en: dual of a normed space
+    vi: đối ngẫu của không gian định chuẩn
+  forms:
+    en: [duals of normed spaces]
+    vi: [các đối ngẫu của không gian định chuẩn]
+  home: N7/03-bounded-operators/04-bop-dual
+  prerequisites: [normed-space, linear-functional, operator-space]
+  mathlib: StrongDual
+- id: dual-norm-normed
+  term:
+    en: norm of a functional
+    vi: chuẩn của phiếm hàm
+  forms:
+    en: [norms of functionals]
+    vi: [các chuẩn của phiếm hàm]
+  home: N7/03-bounded-operators/04-bop-dual
+  prerequisites: [normed-dual-space, operator-norm]
+  mathlib: ContinuousLinearMap.opNorm
+- id: isometric-isomorphism
+  term:
+    en: isometric isomorphism
+    vi: đẳng cấu đẳng cự
+  forms:
+    en: [isometric isomorphisms, isometrically isomorphic]
+    vi: [các đẳng cấu đẳng cự, đẳng cự đẳng cấu]
+  home: N7/03-bounded-operators/07-bop-isometry
+  prerequisites: [isomorphism-normed, isometry]
+  mathlib: LinearIsometryEquiv

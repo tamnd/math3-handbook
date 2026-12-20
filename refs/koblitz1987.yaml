@@ -1,0 +1,12 @@
+key: koblitz1987
+type: article
+authors: [Neal Koblitz]
+title: Elliptic curve cryptosystems
+journal: Mathematics of Computation
+volume: 48
+number: 177
+year: 1987
+pages: 203-209
+doi: 10.1090/S0025-5718-1987-0866109-5
+open: true
+note: Proposes the groups of elliptic curves over finite fields for Diffie-Hellman and ElGamal, independently of Miller, and discusses curves over fields of characteristic 2 such as y^2 + y = x^3.

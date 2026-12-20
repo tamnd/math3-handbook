@@ -1,0 +1,13 @@
+key: godel1958
+type: article
+authors: [Kurt Gödel]
+last_names: [Gödel]
+title: Über eine bisher noch nicht benützte Erweiterung des finiten Standpunktes
+venue: Dialectica
+volume: 12
+issue: 3-4
+pages: 280-287
+year: 1958
+doi: 10.1111/j.1746-8361.1958.tb01464.x
+open: false
+note: The Dialectica interpretation. It reads each formula of intuitionistic arithmetic as a statement about the primitive recursive functionals of finite type, the terms of what is now called System T, and so reduces the consistency of arithmetic to the computation of these terms.

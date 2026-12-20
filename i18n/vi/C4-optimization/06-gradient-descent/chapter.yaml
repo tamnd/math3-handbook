@@ -1,0 +1,9 @@
+title: "Phương pháp hạ gradient và tốc độ hội tụ"
+budget: 34
+concepts: [descent-direction, step-size, first-order-method, sublinear-convergence, line-search, armijo-condition, projected-gradient-method, gradient-mapping, frank-wolfe-method, coordinate-descent]
+figures: [c4-gdes-opening, c4-gdes-step-sizes, c4-gdes-descent-lemma, c4-gdes-sublinear, c4-gdes-linear, c4-gdes-least-squares, c4-gdes-armijo, c4-gdes-projected, c4-gdes-frank-wolfe, c4-gdes-coordinate]
+sources: [cauchy1847, armijo1966, frank1956, polyak1963, polyak1987, nesterov2018, barzilai1988, landweber1951, goldstein1964, levitin1966, nesterov2012, wright2015, beck2017, boyd2004, nocedal2006, hansen2010]
+source: content/C4-optimization/06-gradient-descent/chapter.yaml
+source_hash: "dc76a100"
+translator: agent
+reviewed_by: ""
