@@ -15,7 +15,7 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $R_n$ | the number of red balls in Pólya's urn | @sec:mconv-polya |
-| $B_n$ | the number of blue balls in Pólya's urn | @sec:mconv-polya |
+| $B_n$ | the number of blue balls in Pólya's urn | @sec:mconv-zero-one |
 | $M_n$ | the fraction of red balls in Pólya's urn | @sec:mconv-polya |
 | $\beta_{r,b}$ | the beta density with the parameters $r$ and $b$ | @sec:mconv-polya |
 | $\Theta$ | the random bias whose law is $\beta_{r,b}$ | @sec:mconv-polya |

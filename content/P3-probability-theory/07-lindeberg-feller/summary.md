@@ -22,7 +22,7 @@ title: Summary
 | $L_n(\varepsilon)$ | Lindeberg's sum | @sec:lind-condition |
 | $K_n$ | the number of cycles of a random permutation of $n$ | @sec:lind-arrays |
 | $H_n$ | the harmonic number $\sum_{k \le n} 1/k$ | @sec:lind-arrays |
-| $\rho_n$ | Lyapunov's ratio $\sum_k \mathbb{E} \lvert X_{n,k} \rvert^3$ for a standardized array | @sec:lind-condition |
+| $\rho_n$ | Lyapunov's ratio $\sum_k \mathbb{E} \lvert X_{n,k} \rvert^3$ for a standardized array | @sec:lind-berry-esseen |
 | $N(\mu, \Sigma)$ | the Gaussian vector with the mean $\mu$ and the covariance $\Sigma$ | @sec:lind-multivariate |
 | $d_n$ | the distance $\sup_x \lvert F_n(x) - \Phi(x) \rvert$ | @sec:lind-examples |
 | $h_T$, $\omega_T$ | the smoothing density and its characteristic function | @sec:lind-berry-esseen |

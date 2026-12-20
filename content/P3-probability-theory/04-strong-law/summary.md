@@ -17,6 +17,6 @@ title: Summary
 | --- | --- | --- |
 | $S_n$ | the partial sum $X_1 + \cdots + X_n$ | @sec:slaw-random-series |
 | $Y_n$ | the truncation $X_n \mathbf{1}\{\lvert X_n \rvert \le c\}$ | @sec:slaw-three-series |
-| $\varepsilon_n$ | independent random signs, each $1$ or $-1$ with the probability $\frac12$ | @sec:slaw-three-series |
+| $\varepsilon_n$ | independent random signs, each $1$ or $-1$ with the probability $\frac12$ | @sec:slaw-random-series |
 | $N_t$ | the number of renewals by the time $t$ | @sec:slaw-uses |
 | $F_n(x)$ | the empirical distribution function of $X_1, \ldots, X_n$ | @sec:slaw-uses |

@@ -18,8 +18,8 @@ title: Summary
 | $\mathcal{F}_\tau$ | the σ-algebra of the past at the stopping time $\tau$ | @sec:mart-stopping |
 | $(H \cdot X)_n$ | the martingale transform of $X$ by $H$ | @sec:mart-transforms |
 | $\tau \wedge n$, $\tau \vee \sigma$ | the minimum and the maximum | @sec:mart-stopping |
-| $X_\tau$ | the value of $X$ at the stopping time $\tau$ | @sec:mart-optional-stopping |
-| $X^\tau$ | the process $X$ stopped at $\tau$, with $X^\tau_n = X_{\tau \wedge n}$ | @sec:mart-optional-stopping |
+| $X_\tau$ | the value of $X$ at the stopping time $\tau$ | @sec:mart-stopping |
+| $X^\tau$ | the process $X$ stopped at $\tau$, with $X^\tau_n = X_{\tau \wedge n}$ | @sec:mart-stopping |
 | $\rho$ | the ratio $q/p$ in the gambler's ruin | @sec:mart-optional-stopping |
 | $r_i$, $k_i$ | the ruin probability and the mean duration from $i$ | @sec:mart-optional-stopping |
 | $A_n$ | the compensator in the Doob decomposition | @sec:mart-doob |

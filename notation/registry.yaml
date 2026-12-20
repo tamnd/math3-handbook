@@ -274,6 +274,8 @@ symbols:
         scope: T1/08-pell
       - meaning: the norm a^2 - d b^2 of a + b sqrt(d)
         scope: A4/03-domains-fractions
+      - meaning: the normal law with the mean \mu and the variance \sigma^2, as N(\mu, \sigma^2)
+        scope: P3
       - meaning: the Gaussian vector with the mean \mu and the covariance \Sigma
         scope: P3/07-lindeberg-feller
       - meaning: the normal law with the mean 0 and the variance t
@@ -1012,6 +1014,8 @@ symbols:
         meaning: the wedge product of two differential forms
       - meaning: the wedge of two vectors, or the wedge product of a k-vector and an l-vector
         scope: A2/12-exterior-algebra
+      - meaning: the minimum of two numbers, as \tau \wedge n
+        scope: P3
   - latex: '. \vee .'
     meaning: or (inclusive), the disjunction of two statements
     concept: disjunction
@@ -1019,6 +1023,8 @@ symbols:
     local:
       - meaning: the wedge sum of two spaces, glued at a point
         scope: G1
+      - meaning: the maximum of two numbers, as \tau \vee \sigma
+        scope: P3
   - latex: '. \Rightarrow .'
     meaning: if ... then, the implication between two statements
     concept: implication
@@ -6024,9 +6030,11 @@ symbols:
     volume: P3
   # P3 Probability Theory, Chapter 4, symbol tables
   - latex: 'Y_n'
-    meaning: the truncation X_n \mathbf{1}\{\lvert X_n \rvert \le c\}
+    meaning: a second sequence of random variables, indexed by n
     volume: P3
     local:
+      - meaning: the truncation X_n \mathbf{1}\{\lvert X_n \rvert \le c\}
+        scope: P3/04-strong-law
       - meaning: the jump chain
         scope: P3/12-markov-processes
   - latex: '\varepsilon_n'
@@ -6061,32 +6069,39 @@ symbols:
     meaning: the tilted probability
     volume: P3
   - latex: 'W'
-    meaning: the weight e^{-\theta S_n + n\Lambda(\theta)}
+    meaning: a random variable that the chapter names W, as a weight or a waiting time
     volume: P3
     local:
+      - meaning: the weight e^{-\theta S_n + n\Lambda(\theta)}
+        scope: P3/08-large-deviations
       - meaning: the mean time in the system
         scope: P3/12-markov-processes
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
-    meaning: the square integrable \mathcal{G}-measurable variables
+    meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
     volume: P3
   - latex: '\mathbb{P}_Y'
     meaning: the law of Y
     volume: P3
   - latex: 'g_k'
-    meaning: the gain
+    meaning: the gain of the Kalman filter at step k
     volume: P3
   - latex: 'q'
-    meaning: the variance of the state noise
+    meaning: the probability 1 - p of a failure
     volume: P3
+    local:
+      - meaning: the variance of the state noise
+        scope: P3/09-conditional-expectations
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
     volume: P3
   - latex: '\rho'
-    meaning: the ratio q/p in the gambler's ruin
+    meaning: a ratio of two probabilities or two rates
     volume: P3
     local:
+      - meaning: the ratio q/p in the gambler's ruin
+        scope: P3/10-martingales
       - meaning: the load \lambda / \mu of a queue
         scope: P3/12-markov-processes
   - latex: 'k_i'
@@ -6115,8 +6130,11 @@ symbols:
     meaning: the σ-algebra of the dyadic intervals of length 2^{-n}
     volume: P3
   - latex: 'm'
-    meaning: the mean number of children
+    meaning: the mean of a law
     volume: P3
+    local:
+      - meaning: the mean number of children
+        scope: P3/11-martingale-convergence
   - latex: '\xi_k'
     meaning: independent factors \ge 0 of mean 1, as g_k(X_k)
     volume: P3
@@ -6147,10 +6165,13 @@ symbols:
     volume: P3
   # P3 Probability Theory, Chapter 13, symbol tables
   - latex: 'S_k'
-    meaning: the simple random walk
+    meaning: the partial sum X_1 + \dots + X_k of a sequence
     volume: P3
+    local:
+      - meaning: the simple random walk
+        scope: P3/13-brownian-motion
   - latex: '\widetilde{W}_n'
-    meaning: its polygon on [0, 1]
+    meaning: the polygon of the rescaled simple random walk on [0, 1]
     volume: P3
   - latex: '\mathcal{F}_t'
     meaning: the σ-algebra of the path up to t

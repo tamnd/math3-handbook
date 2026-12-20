@@ -18,9 +18,9 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\mathbb{E}[X]$ | the expectation, the integral $\int_\Omega X \, d\mathbb{P}$ | @sec:pexp-two-ways |
-| $\mathbf{1}_A$ | the indicator of the event $A$ | @sec:pexp-ui |
+| $\mathbf{1}_A$ | the indicator of the event $A$ | @sec:pexp-two-ways |
 | $L^p$ | the random variables $X$ with $\mathbb{E}\lvert X \rvert^p < \infty$ | @sec:pexp-modes |
-| $x^+$ | the positive part $\max(x, 0)$ | @sec:pexp-vitali |
+| $x^+$ | the positive part $\max(x, 0)$ | @sec:pexp-two-ways |
 | $\mathbb{Q}$ | a probability with a density $Z$ with respect to $\mathbb{P}$ | @sec:pexp-change-measure |
 | $d\mathbb{Q}/d\mathbb{P}$ | the density of $\mathbb{Q}$ with respect to $\mathbb{P}$ | @sec:pexp-change-measure |
 | $\mathbb{E}_\mathbb{Q}$ | the expectation under $\mathbb{Q}$ | @sec:pexp-change-measure |

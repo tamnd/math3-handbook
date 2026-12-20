@@ -34,7 +34,8 @@ title: Summary
 | $q(x, y)$, $q(x)$ | the rate of a jump from $x$ to $y$, and the rate out of $x$ | @sec:mkv-continuous-time |
 | $\Pi$, $Y_n$, $S_n$, $J_n$ | the jump matrix, the jump chain, the holding times and the jump times | @sec:mkv-continuous-time |
 | $e^{tQ}$ | the transition matrix $P(t)$ of a chain in continuous time | @sec:mkv-continuous-time |
-| $\pi$, $\Pi_\infty$ | a stationary law, and the matrix whose rows equal $\pi$ | @sec:mkv-kernels |
+| $\pi$ | a stationary law | @sec:mkv-kernels |
+| $\Pi_\infty$ | the matrix whose rows equal a stationary law $\pi$ | @sec:mkv-continuous-time |
 | $\lambda_k$, $\mu_k$ | the birth and death rates | @sec:mkv-continuous-time |
 | $\mu$, $\rho$ | the service rate and the load $\lambda / \mu$ of a queue | @sec:mkv-queue |
 | $L$, $W$ | the mean number in the system and the mean time in the system | @sec:mkv-queue |

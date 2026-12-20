@@ -6,11 +6,11 @@ You can now put a probability model on measure ground and compute with laws, exp
 
 ## P4 Stochastic Processes
 
-Chapters 12 and 13 took a first look at processes in time, and P4 builds on them. It proves the ergodic theorem for Markov chains, measures how fast a chain mixes by coupling and by the spectral gap, and treats renewal theory, branching processes and queues. Its milestone is Donsker's invariance principle, which Section 13.8 states: a rescaled random walk converges in law to Brownian motion in the space of continuous functions. Its main tools are the tightness of Chapter 5, the Gaussian processes of Chapter 13 and the martingales of Chapters 10 and 11.
+Chapters 12 and 13 took a first look at processes in time, and P4 builds on them. It proves the ergodic theorem for Markov chains, measures how fast a chain mixes by coupling and by the spectral gap, and treats renewal theory, branching processes and queues. Its milestone is Donsker's invariance principle, which @sec:brown-next states: a rescaled random walk converges in law to Brownian motion in the space of continuous functions. Its main tools are the tightness of Chapter 5, the Gaussian processes of Chapter 13 and the martingales of Chapters 10 and 11.
 
 ## D4 Probabilistic Method
 
-To show that a graph with some property exists, choose a graph at random and prove that the property holds with positive probability. D4 teaches this method. It uses the first and second moments of Chapter 2, the lemmas of Borel and Cantelli and the bounds on rare events of Chapter 8. Its exposure martingales and the bounded differences inequality come from Section 10.8. Its milestone is the theorem of Park and Pham (2022) on the thresholds of monotone properties. It needs D3 Graph Theory as well.
+To show that a graph with some property exists, choose a graph at random and prove that the property holds with positive probability. D4 teaches this method. It uses the first and second moments of Chapter 2, the lemmas of Borel and Cantelli of Chapter 3, and the bounds on rare events of Chapter 8. Its exposure martingales and the bounded differences inequality come from Section 10.8. Its milestone is the theorem of Park and Pham (2022) on the thresholds of monotone properties. It needs D3 Graph Theory as well.
 
 ## P7 Mathematical Statistics and P8 High-Dimensional Probability
 

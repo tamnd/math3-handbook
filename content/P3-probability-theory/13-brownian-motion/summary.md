@@ -16,7 +16,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $S_k$, $W_n(t)$, $\widetilde{W}_n$ | the simple random walk, its rescaled form, and its polygon on $[0, 1]$ | @sec:brown-scaling-walks |
+| $S_k$, $W_n(t)$ | the simple random walk and its rescaled form | @sec:brown-scaling-walks |
 | $B_t$ | a Brownian motion | @sec:brown-definition |
 | $N(0, t)$ | the normal law with the mean $0$ and the variance $t$ | @sec:brown-scaling-walks |
 | $\mu(t)$ | the mean function of a process | @sec:brown-definition |
@@ -25,10 +25,13 @@ title: Summary
 | $s_0$, $s_{n,k}$ | the Schauder functions | @sec:brown-levy |
 | $Z_0$, $Z_{n,k}$ | the normal coefficients of Lévy's series | @sec:brown-levy |
 | $F_n$ | the part of level $n$ of Lévy's series | @sec:brown-levy |
-| $\varphi$, $\Phi$ | the density and the distribution function of $N(0, 1)$ | @sec:brown-levy |
+| $\varphi$ | the density of $N(0, 1)$ | @sec:brown-levy |
+| $\Phi$ | the distribution function of $N(0, 1)$ | @sec:brown-martingales |
 | $C$, $\mathcal{C}$, $\mathbb{W}$ | the continuous paths, their coordinate σ-algebra, and the Wiener measure | @sec:brown-levy |
 | $\mathcal{F}_t$ | the σ-algebra of the path up to $t$ | @sec:brown-martingales |
-| $\mathcal{F}_{0+}$ | the germ σ-algebra at $0$ | @sec:brown-martingales |
-| $M_t$, $M_n$ | the maximum of $B$ on $[0, t]$, and the maximum of $S$ up to $n$ | @sec:brown-invariance |
+| $\mathcal{F}_{0+}$ | the germ σ-algebra at $0$ | @sec:brown-invariance |
+| $M_t$ | the maximum of $B$ on $[0, t]$ | @sec:brown-invariance |
+| $M_n$ | the maximum of $S$ up to $n$ | @sec:brown-martingales |
 | $Q(f, \pi)$, $\lvert \pi \rvert$ | the sum of squared increments along a partition, and its mesh | @sec:brown-paths |
 | $\tau$ | the exit time from an interval | @sec:brown-martingales |
+| $\widetilde{W}_n$ | the polygon of the rescaled simple random walk on $[0, 1]$ | @sec:brown-next |
