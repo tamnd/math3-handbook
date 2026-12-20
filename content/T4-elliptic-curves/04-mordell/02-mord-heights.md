@@ -51,7 +51,7 @@ On $y^2 + y = x^3 - x$ take $P = (0, 0)$. The multiples $nP$ for $n \leq 12$ hav
 So $h(5P) = \log 4$, the value the package below tests.
 :::
 
-The heights grow like a multiple of $n^2$: $h(13P) = 8.2271$ and $h(20P) = 20.3433$, against $0.0511 \cdot 20^2 = 20.44$ (@fig:mord-height-growth). The reason is that $x(2P)$ is a quotient of two polynomials of degree 4 in $x(P)$, so doubling multiplies $h$ by about 4.
+The heights grow like a multiple of $n^2$: $h(13P) = 8.2271$ and $h(20P) = 20.3433$, against $0.0511 \cdot 20^2 = 20.44$ (@fig:mord-height-growth). The reason is that $x(2P)$ is a quotient of two polynomials of degrees 4 and 3 in $x(P)$. In the numerator and denominator of $x(P)$ these become two binary quartic forms, so doubling multiplies $h$ by about 4.
 
 ::: figure fig:mord-height-growth {fig=t4-mord-height-growth width=0.85}
 The naive heights $h(nP)$ for $P = (0, 0)$ on $y^2 + y = x^3 - x$ and $1 \le n \le 20$, against the parabola $0.0511\,n^2$ of @sec:mord-canonical. The points scatter around the parabola by a bounded amount.

@@ -2,7 +2,7 @@
 title: Heights and Mordell's theorem
 ---
 
-On the curve $y^2 + y = x^3 - x$ of conductor 37, the point $P = (0, 0)$ has the multiples $2P = (1, 0)$, $3P = (-1, -1)$ and $4P = (2, -3)$ (@ex:glaw-37a-multiples). They go on without end: $5P = (\tfrac14, -\tfrac58)$, $6P = (6, 14)$, $7P = (-\tfrac59, \tfrac{8}{27})$. The points jump between the two real pieces of the curve (@fig:mord-opening).
+On the curve $y^2 + y = x^3 - x$ of conductor 37, the point $P = (0, 0)$ has the multiples $2P = (1, 0)$, $3P = (-1, -1)$ and $4P = (2, -3)$. These come from @ex:glaw-37a-multiples and @exr:glaw-37a-multiples. They go on without end: $5P = (\tfrac14, -\tfrac58)$, $6P = (6, 14)$, $7P = (-\tfrac59, \tfrac{8}{27})$. The points jump between the two real pieces of the curve (@fig:mord-opening).
 
 ::: figure fig:mord-opening {fig=t4-mord-opening width=0.95}
 The multiples $nP$ of $P = (0, 0)$ on $y^2 + y = x^3 - x$ for $n \le 12$, numbered on the real curve. Left: the points near the origin, on the oval and on the branch. Right: a wider view, which shows $6P = (6, 14)$ and $10P = (\tfrac{161}{16}, -\tfrac{2065}{64})$.

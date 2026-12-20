@@ -26,7 +26,7 @@ The function $c_P$ plays the part of the root of unity $\sigma(\alpha)/\alpha$ i
 
 The other half of the argument is the finiteness of $E(K)/2E(K)$. Over $K$ the curve is $y^2 = (x - e_1)(x - e_2)(x - e_3)$, and the map
 $$ P \mapsto (x - e_1, x - e_2) \in (K^\times/K^{\times 2})^2 $$
-generalizes $\alpha$. Suitably defined at the points of order 2, it is injective on $E(K)/2E(K)$. Its image lies in the classes with even valuation at every prime of $K$ that does not divide $2\Delta$. That subgroup is finite because the class group of $K$ is finite and its unit group is finitely generated. This volume does not prove these two facts of algebraic number theory. For the whole argument see [@silverman2009, Section VIII.1], and for the map over $\mathbb{Q}$ see Chapter 5.
+generalizes $\alpha$. Suitably defined at the points of order 2, it is injective on $E(K)/2E(K)$. Its image lies in the classes with even valuation at every prime of $K$ that does not divide $2\Delta$. That subgroup is finite because the class group of $K$ is finite and its unit group is finitely generated. This volume does not prove these two facts of algebraic number theory. For the whole argument see [@silverman2009, Section VIII.1 and Proposition X.1.4], and for the map over $\mathbb{Q}$ see Chapter 5.
 
 Granting this, $E(\mathbb{Q})/2E(\mathbb{Q})$ maps to a finite group with a finite kernel, so it is finite. This completes the proof of Mordell's theorem: the descent theorem applies with the naive height of the model @eq:mord-integral, as in @sec:mord-weak. The proof is complete in this volume for curves with a rational point of order 2, and otherwise it rests on the cited finiteness over $K$.
 

@@ -6,9 +6,9 @@ The naive height satisfies $h(2P) \approx 4h(P)$ only up to a bounded error. Né
 
 ## The limit
 
-Let $E$ be an elliptic curve over $\mathbb{Q}$ in the form @eq:mord-integral. Parts (b) and (c) of @thm:mord-height-lemmas give a constant $c = \max(\kappa, \kappa'')$ with
-$$ |h(2P) - 4h(P)| \leq c \quad \text{for all } P \in E(\mathbb{Q}) . $$ {#eq:mord-double-error}
-On any other Weierstrass model with rational coefficients the naive height differs from this one by a bounded amount, as shown before @lem:mord-shape. So @eq:mord-double-error holds on every model, with a constant $c$ that depends on the model.
+Let $E$ be an elliptic curve over $\mathbb{Q}$ in the form @eq:mord-integral. Parts (b) and (c) of @thm:mord-height-lemmas give a constant $c_E = \max(\kappa, \kappa'')$ with
+$$ |h(2P) - 4h(P)| \leq c_E \quad \text{for all } P \in E(\mathbb{Q}) . $$ {#eq:mord-double-error}
+On any other Weierstrass model with rational coefficients the naive height differs from this one by a bounded amount, as shown before @lem:mord-shape. So @eq:mord-double-error holds on every model, with a constant $c_E$ that depends on the model.
 
 ::: definition def:mord-canonical (Canonical height)
 Let $E$ be an elliptic curve over $\mathbb{Q}$ with the naive height $h$ of a Weierstrass model. The **canonical height** of $P \in E(\mathbb{Q})$ is
@@ -18,9 +18,9 @@ $$ \hat{h}(P) = \lim_{n \to \infty} \frac{h(2^nP)}{4^n} . $$
 It is also called the Néron-Tate height. Two models give naive heights that differ by a bounded amount, and division by $4^n$ removes it. So $\hat{h}$ depends only on the curve up to isomorphism over $\mathbb{Q}$.
 
 ::: proposition prop:mord-canonical-quadratic (The canonical height is a quadratic form)
-Let $E$ be an elliptic curve over $\mathbb{Q}$, with $c$ as in @eq:mord-double-error.
+Let $E$ be an elliptic curve over $\mathbb{Q}$, with $c_E$ as in @eq:mord-double-error.
 
-(a) The limit $\hat{h}(P)$ exists for every $P$, and $|\hat{h}(P) - h(P)| \leq c/3$.
+(a) The limit $\hat{h}(P)$ exists for every $P$, and $|\hat{h}(P) - h(P)| \leq c_E/3$.
 
 (b) $\hat{h}(2P) = 4\hat{h}(P)$, $\hat{h}(-P) = \hat{h}(P)$ and $\hat{h}(P) \geq 0$.
 
@@ -31,17 +31,17 @@ Let $E$ be an elliptic curve over $\mathbb{Q}$, with $c$ as in @eq:mord-double-e
 
 ::: proof
 *Part (a).* Put $a_n = h(2^nP)/4^n$. Apply @eq:mord-double-error to $2^nP$ and divide by $4^{n+1}$:
-$$ |a_{n+1} - a_n| \leq \frac{c}{4^{n+1}} . $$
-For $m > n$ the sum of these steps gives $|a_m - a_n| \leq c(4^{-n-1} + 4^{-n-2} + \dots) = c/(3 \cdot 4^n)$. So $(a_n)$ is a Cauchy sequence and converges. With $n = 0$ and $m \to \infty$ we get $|\hat{h}(P) - h(P)| \leq c/3$.
+$$ |a_{n+1} - a_n| \leq \frac{c_E}{4^{n+1}} . $$
+For $m > n$ the sum of these steps gives $|a_m - a_n| \leq c_E(4^{-n-1} + 4^{-n-2} + \dots) = c_E/(3 \cdot 4^n)$. So $(a_n)$ is a Cauchy sequence and converges. With $n = 0$ and $m \to \infty$ we get $|\hat{h}(P) - h(P)| \leq c_E/3$.
 
 *Part (b).* The sequence for $2P$ is $h(2^{n+1}P)/4^n = 4a_{n+1}$, so $\hat{h}(2P) = 4\hat{h}(P)$. The points $2^nP$ and $-2^nP$ have the same $x$, so $\hat{h}(-P) = \hat{h}(P)$. Each $a_n \geq 0$, so $\hat{h}(P) \geq 0$.
 
-*Part (c).* If $P$ has finite order, the points $2^nP$ form a finite set, so $h(2^nP)$ is bounded and $\hat{h}(P) = 0$. Conversely, let $\hat{h}(P) = 0$. By (b), $\hat{h}(2^kP) = 0$ for every $k$, and by (a), $h(2^kP) \leq c/3$. Only finitely many points have height at most $c/3$, by @prop:mord-finite-height applied to $x$. So $2^jP = 2^kP$ for some $j < k$, and $P$ has finite order.
+*Part (c).* If $P$ has finite order, the points $2^nP$ form a finite set, so $h(2^nP)$ is bounded and $\hat{h}(P) = 0$. Conversely, let $\hat{h}(P) = 0$. By (b), $\hat{h}(2^kP) = 0$ for every $k$, and by (a), $h(2^kP) \leq c_E/3$. Only finitely many points have height at most $c_E/3$, by @prop:mord-finite-height applied to $x$. So $2^jP = 2^kP$ for some $j < k$, and $P$ has finite order.
 
 *Part (d).* This needs an approximate parallelogram law for the naive height: $h(P + Q) + h(P - Q) - 2h(P) - 2h(Q)$ is bounded. Its proof counts digits as in @thm:mord-height-lemmas, in the formulas for $x(P + Q) + x(P - Q)$ and $x(P + Q)\,x(P - Q)$ in terms of $x(P)$ and $x(Q)$. We omit it and refer to [@silverman2009, Section VIII.9]. Granting the law, replace $P$ and $Q$ by $2^nP$ and $2^nQ$, divide by $4^n$ and let $n \to \infty$. The bounded error vanishes, and the exact law follows. Induction on $n$ with $Q = P$ gives $\hat{h}(nP) = n^2\hat{h}(P)$. Bilinearity of the pairing follows from the exact law by an algebraic argument given in the same source.
 :::
 
-By (d), $\hat{h}$ extends to a positive semidefinite quadratic form on $E(\mathbb{Q}) \otimes \mathbb{R} \cong \mathbb{R}^r$. It is in fact positive definite there, a further result that we do not prove [@silverman2009, Section VIII.9]. If $P_1, \dots, P_r$ generate $E(\mathbb{Q})$ modulo torsion, the determinant of the matrix $(\langle P_i, P_j \rangle)$ is the *regulator* of $E$. It measures the volume of the lattice of rational points, and it enters the conjecture of Birch and Swinnerton-Dyer.
+By (d), $\hat{h}$ extends to a positive semidefinite quadratic form on $E(\mathbb{Q}) \otimes \mathbb{R} \cong \mathbb{R}^r$. It is in fact positive definite there, a further result that we do not prove [@silverman2009, Section VIII.9]. If $P_1, \dots, P_r$ generate $E(\mathbb{Q})$ modulo torsion, the determinant of the matrix $(\tfrac12\langle P_i, P_j \rangle)$ is the *regulator* of $E$. The factor $\tfrac12$ makes the diagonal entries $\hat{h}(P_i)$, so for 37a the regulator is $0.0511$. It measures the volume of the lattice of rational points, and it enters the conjecture of Birch and Swinnerton-Dyer.
 
 Some books halve the naive height, since $x$ has degree 2 as a function on $E$. Their canonical height is half of ours, $0.0256$ for the curve of conductor 37.
 
@@ -61,11 +61,11 @@ Input: integers $a_1, \dots, a_6$ of a Weierstrass equation, a point $P \neq O$,
 6. return the recorded values
 :::
 
-The value at step $k$ is within $c/(3 \cdot 4^k)$ of $\hat{h}(P)$, by the proof of (a).
+The value at step $k$ is within $c_E/(3 \cdot 4^k)$ of $\hat{h}(P)$, by the proof of (a).
 
 ```go file=examples/T4/height/canonical.go region=canonical
 // Canonical lists h(2^k P)/4^k for k = 0, ..., n. These tend to the
-// canonical height of P, and the error at step k is at most c/(3 * 4^k).
+// canonical height of P, and the error at step k is at most c_E/(3 * 4^k).
 func Canonical(E *ellcurve.Curve[*big.Rat], P ellcurve.Point[*big.Rat], n int) ([]float64, error) {
     f, err := Duplication(E)
     if err != nil || !E.OnCurve(P) {
@@ -111,7 +111,7 @@ The convergence is uneven. The values stay near $0.051101$ for three steps and t
 The values $h(2^nP)/4^n$ for $P = (0, 0)$ on $y^2 + y = x^3 - x$ and $0 \le n \le 12$, against the limit $\hat{h}(P) = 0.0511114$. From $n = 4$ on, every value lies within $1.1 \times 10^{-5}$ of the limit.
 :::
 
-Part (d) explains the parabola of @fig:mord-height-growth: $h(nP) = \hat{h}(nP) + O(1) = 0.0511\,n^2 + O(1)$, with the error bounded by $c/3$.
+Part (d) explains the parabola of @fig:mord-height-growth: $h(nP) = \hat{h}(nP) + O(1) = 0.0511\,n^2 + O(1)$, with the error bounded by $c_E/3$.
 
 ::: check chk:mord-canonical
 1. Use @prop:mord-canonical-quadratic and the table to find $\hat{h}(2P)$ and $\hat{h}(3P)$ on the curve of conductor 37.

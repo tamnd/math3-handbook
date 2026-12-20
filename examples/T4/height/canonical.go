@@ -118,7 +118,7 @@ func (f Forms) DoubleX(X, Z, R *big.Int) (X2, Z2 *big.Int) {
 
 // region canonical
 // Canonical lists h(2^k P)/4^k for k = 0, ..., n. These tend to the
-// canonical height of P, and the error at step k is at most c/(3 * 4^k).
+// canonical height of P, and the error at step k is at most c_E/(3 * 4^k).
 func Canonical(E *ellcurve.Curve[*big.Rat], P ellcurve.Point[*big.Rat], n int) ([]float64, error) {
 	f, err := Duplication(E)
 	if err != nil || !E.OnCurve(P) {
