@@ -109,7 +109,7 @@ $\varphi_i' = d\varphi_i / d\lambda = -2 \lambda \sigma_i^{2} / (\sigma_i^{2} + 
 :::
 
 ::: solution exr:svdc-demmel-kahan
-Theo đặc trưng min-max, $\sigma_i(X Y) \le \lVert X \rVert_2 \sigma_i(Y)$ và $\sigma_i(Y X) \le \lVert X \rVert_2 \sigma_i(Y)$, và điều này cho khẳng định đầu tiên. Để nhân $d_k$ với $\alpha$, lấy $D_1$ có $\alpha$ ở các hàng $k, \dots, n$ và $D_2$ có $1/\alpha$ ở các cột $k + 1, \dots, n$, và các số 1 ở những chỗ khác. Để nhân $f_k$ với $\alpha$, lấy $D_2$ có $\alpha$ ở các cột $k + 1, \dots, n$ và $D_1$ có $1/\alpha$ ở các hàng $k + 1, \dots, n$. Mỗi phép điều chỉnh tỉ lệ làm mọi $\sigma_i$ thay đổi không quá $\max(\lvert \alpha \rvert, 1/\lvert \alpha \rvert)$ lần theo cả hai chiều. Áp dụng lần lượt $2n - 1$ phép điều chỉnh tỉ lệ và nhân các thừa số lại.
+Theo đặc trưng min-max, $\sigma_i(X Y) \le \lVert X \rVert_2 \sigma_i(Y)$ và $\sigma_i(Y X) \le \lVert X \rVert_2 \sigma_i(Y)$, và điều này cho khẳng định đầu tiên. Để nhân $d_k$ với $\alpha$, lấy $D_1$ có $\alpha$ ở các hàng $k, \dots, n$ và $D_2$ có $1/\alpha$ ở các cột $k + 1, \dots, n$, và các số 1 ở những chỗ khác. Để nhân $f_k$ theo cùng cách, lấy $D_2$ có $\alpha$ ở các cột $k + 1, \dots, n$ và $D_1$ có $1/\alpha$ ở các hàng $k + 1, \dots, n$. Mỗi phép điều chỉnh tỉ lệ làm mọi $\sigma_i$ thay đổi không quá $\max(\lvert \alpha \rvert, 1/\lvert \alpha \rvert)$ lần theo cả hai chiều. Áp dụng lần lượt $2n - 1$ phép điều chỉnh tỉ lệ và nhân các thừa số lại.
 :::
 
 ::: solution exr:svdc-history
