@@ -2398,6 +2398,9 @@ symbols:
     meaning: the integral of f over a box or a Jordan measurable set Q of R^n, as \int_Q f or \int_Q f(\mathbf{x}) \, d\mathbf{x}
     concept: multiple-integral
     volume: N2
+    local:
+      - meaning: the end of a functor H on the product of the opposite of C and C
+        scope: F6/11-kan-extensions
   - latex: '\iint_{.} .'
     meaning: the double integral of f over a set D of the plane, as \iint_D f \, dA
     concept: multiple-integral
@@ -3680,6 +3683,9 @@ symbols:
     meaning: the module of the homomorphisms of R-modules from M to N, as Hom_R(M, N)
     concept: module-homomorphism
     volume: A4
+    local:
+      - meaning: the coinduced G-set of an H-set X, the maps phi from G to X with phi(h g) = h phi(g)
+        scope: F6/11-kan-extensions
   - latex: '\operatorname{Ann}(.)'
     meaning: the annihilator of an element or a module, the scalars r with r m = 0
     concept: torsion-element

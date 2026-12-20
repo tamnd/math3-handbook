@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Kan constructed the extensions that carry his name in his 1958 paper on adjoint functors, by limits over comma categories as in @sec:kan-pointwise [@kan1958]. The induced representations of Frobenius are older instances, and @sec:kan-induced gives their analogue for $G$-sets.
+Kan constructed the extensions that carry his name in his 1958 paper on adjoint functors, by limits over the categories that are now called comma categories, as in @sec:kan-pointwise [@kan1958]. The induced representations of Frobenius are older instances, and @sec:kan-induced gives their analogue for $G$-sets.
 
 Gabriel and Ulmer studied Kan extensions and dense functors in their book on locally presentable categories [@gabrielulmer1971]. The density theorem of @sec:kan-density is one of their tools. Mac Lane gave the chapter on Kan extensions of his book the closing section "All concepts are Kan extensions", with the list of @sec:kan-adjoints [@maclane1998, Section X.7].
 

@@ -8,7 +8,7 @@ This section shows that each presheaf is a colimit of representable presheaves. 
 
 Let $\mathcal{C}$ be small, and let $P$ be a presheaf on $\mathcal{C}$ (@def:yon-presheaf). Let $\pi \colon \operatorname{el}(P) \to \mathcal{C}$ be the projection $(c, p) \mapsto c$ from the category of elements (@def:yon-elements). For each object $(c, p)$, the Yoneda lemma (@thm:yon-lemma) gives the transformation $\hat{p} \colon \mathsf{y}(c) \Rightarrow P$ with $\hat{p}_x(f) = P(f)(p)$ for $f \colon x \to c$. Let $f \colon (c', p') \to (c, p)$ be a morphism of $\operatorname{el}(P)$, so $P(f)(p) = p'$. For $g \colon x \to c'$,
 $$ \hat{p}_x(f \circ g) = P(g)(P(f)(p)) = P(g)(p') = \hat{p}'_x(g) . $$
-So $\hat{p} \circ \mathsf{y}(f) = \hat{p}'$, and the transformations $\hat{p}$ form a cocone over $\mathsf{y} \circ \pi$ with the vertex $P$.
+So $\hat{p} \circ \mathsf{y}(f) = \hat{p}'$, and the transformations $\hat{p}$ form a cocone over $\mathsf{y} \circ \pi$ with the apex $P$.
 
 ::: theorem thm:kan-density (Density theorem)
 Let $\mathcal{C}$ be small, and let $P$ be a presheaf on $\mathcal{C}$. The cocone $(\hat{p})$ is a colimit cocone, so

@@ -2,8 +2,9 @@
 
 (a) The functor K with K(x) = 0, K(y) = 1 and K(z) = 2. (b) The comma categories (K ↓ 0), (K ↓ 1) and (K ↓ 2), with
 their objects in ink. They have 1, 2 and 3 objects and 1, 2 and 5 morphisms. The category (K ↓ 1) is discrete, and
-(K ↓ 2) has the terminal object z, so (Lan_K F)(1) = F(x) ⊔ F(y) and (Lan_K F)(2) = F(z) for each F. The program
-computes Lan_K F and Ran_K F for an F with |F(x)| = 1 and |F(y)| = |F(z)| = 2, and finds the sizes 1, 3, 2 and 1, 2, 2.
+(K ↓ 2) has the terminal object z, so (Lan_K F)(1) = F(x) ⊔ F(y) and (Lan_K F)(2) = F(z) for each F. The program takes
+the F with F(x) = {0} and F(y) = F(z) = {0, 1}, where F(x ≤ z) sends 0 to 0 and F(y ≤ z) is the identity. It computes
+Lan_K F and Ran_K F and finds the sizes 1, 3, 2 and 1, 2, 2.
 """
 
 from itertools import product
