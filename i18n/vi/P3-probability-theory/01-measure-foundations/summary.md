@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P3-probability-theory/01-measure-foundations/summary.md
-source_hash: "ff5d96fb"
+source_hash: "7ea9661d"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,3 +17,14 @@ reviewed_by: ""
 - Mỗi phân phối trên $\mathbb{R}$ là tổng của một phần rời rạc, một phần liên tục tuyệt đối và một phần liên tục kỳ dị, và các phần này là duy nhất (@thm:pspace-lebesgue-decomposition-law).
 - Phép biến đổi phân vị $F^{-1}(U)$ lấy mẫu một phân phối bất kỳ từ một biến đều $U$ (@alg:pspace-quantile). Các chữ số nhị phân của một số đều, được chia cho vô hạn người chơi, cho một dãy các biến độc lập với các phân phối cho trước bất kỳ (@prop:pspace-quantile-sample).
 - P3 chứng minh trong trường hợp tổng quát các định lý giới hạn mà P1 đã chứng minh với các điều kiện bổ sung. Các phép tính vẫn như cũ, và nền tảng bên dưới chúng là lý thuyết độ đo của N6.
+
+## Ký hiệu
+
+| Ký hiệu | Ý nghĩa | Mục |
+| --- | --- | --- |
+| $(\Omega, \mathcal{F}, \mathbb{P})$ | một không gian xác suất | @sec:pspace-recall |
+| $(E, \mathcal{E})$ | một không gian đo được, nơi một phần tử ngẫu nhiên nhận giá trị | @sec:pspace-laws |
+| $\mu_X$ | phân phối của $X$, tức là xác suất $B \mapsto \mathbb{P}(X \in B)$ | @sec:pspace-laws |
+| $\sigma(X)$ | σ-đại số sinh bởi một phần tử ngẫu nhiên $X$ | @sec:pspace-generated |
+| $F^{-1}(u)$ | hàm phân vị, tức là $x$ nhỏ nhất với $F(x) \ge u$ | @sec:pspace-quantile |
+| $\lambda$ | độ đo Lebesgue trên $[0, 1)$ | @sec:pspace-three-models |

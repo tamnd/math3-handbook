@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/P3-probability-theory/00-front/01-p3-how-to-use.md
-source_hash: "510043a4"
+source_hash: "07530417"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Khi đọc xong cuốn sách, bạn có thể:
 
 Cuốn sách dành cho sinh viên năm thứ ba đại học đã học xong P1 Xác suất và N6 Độ đo. Nó cũng dành cho người lớn muốn học xác suất với chứng minh đầy đủ cùng nhiều mô phỏng và hình vẽ. Các cuốn P4 Quá trình ngẫu nhiên, P7 Thống kê toán học, P8 Xác suất nhiều chiều và N16 Lý thuyết ergodic bắt đầu từ cuốn sách này, và nhiều cuốn sách về sau trong giải tích, thống kê và tính toán cũng vậy.
 
-Bạn cần toàn bộ P1. Đó là không gian xác suất, biến ngẫu nhiên và phân phối của chúng, kỳ vọng và phương sai, các phân phối thông dụng và các hàm sinh. Đó cũng là kỳ vọng có điều kiện theo một biến ngẫu nhiên, luật yếu và luật mạnh số lớn với chứng minh trong các trường hợp riêng, định lý giới hạn trung tâm, và xích Markov trên một tập đếm được. Từ N6, bạn cần σ-đại số và định lý π-λ, độ đo Lebesgue và các độ đo của hàm phân phối, và hàm đo được. Bạn cũng cần tích phân và các định lý giới hạn của nó, độ đo tích với các định lý của Fubini và Tonelli, các không gian $L^p$, và định lý Radon-Nikodym. Từ N1 Giải tích, bạn cần định lý Taylor với phần dư và hàm lồi. Từ N3 Giải tích thực, bạn cần không gian mêtric và tập compact. Từ A1 Đại số tuyến tính, bạn cần tích trong, phép chiếu trực giao và ma trận xác định dương. Hãy làm bài kiểm tra @sec:p3-are-you-ready trước. Bài mất khoảng 45 phút. Mỗi đáp án ghi tên mục của P1 hoặc N6 dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
+Bạn cần toàn bộ P1. Đó là không gian xác suất, biến ngẫu nhiên và phân phối của chúng, kỳ vọng và phương sai, các phân phối thông dụng và các hàm sinh. Đó cũng là kỳ vọng có điều kiện theo một biến ngẫu nhiên, luật yếu và luật mạnh số lớn với chứng minh trong các trường hợp riêng, định lý giới hạn trung tâm, và xích Markov trên một tập đếm được. Từ N6, bạn cần σ-đại số và định lý π-λ, độ đo Lebesgue và các độ đo của hàm phân phối, và hàm đo được. Bạn cũng cần tích phân và các định lý giới hạn của nó, độ đo tích với các định lý của Fubini và Tonelli, các không gian $L^p$, và định lý Radon-Nikodym. Từ N1 Giải tích, bạn cần định lý Taylor với phần dư, hàm lồi và công thức Stirling. Từ N3 Giải tích thực, bạn cần không gian mêtric và tập compact, sự hội tụ đều và hàm Weierstrass. Từ A1 Đại số tuyến tính, bạn cần tích trong, phép chiếu trực giao, ma trận đối xứng và ma trận xác định dương, và hàm mũ của một ma trận. Từ D1 Toán rời rạc, bạn cần các chu trình của một hoán vị, các số Stirling loại một và nguyên lý phản xạ cho đường đi trên lưới. Hãy làm bài kiểm tra @sec:p3-are-you-ready trước. Bài mất khoảng 45 phút. Mỗi đáp án ghi tên mục của P1 hoặc N6 dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
 ## Một chương diễn ra thế nào
 
@@ -64,7 +64,7 @@ Hãy hỏi điều gì hỏng khi thiếu từng giả thiết. Các định lý
 
 ## Ký hiệu
 
-Một không gian xác suất là $(\Omega, \mathcal{F}, \mathbb{P})$, và $\mathbb{E}$ là kỳ vọng, như trong P1. σ-đại số sinh bởi một biến ngẫu nhiên $X$ là $\sigma(X)$, và phân phối của $X$ là $\mu_X$, ảnh của $\mathbb{P}$ qua $X$. Sự hội tụ hầu chắc chắn, theo xác suất và theo phân phối được viết $X_n \xrightarrow{\text{h.c.c.}} X$, $X_n \xrightarrow{\mathbb{P}} X$ và $X_n \xrightarrow{d} X$, như trong P1, và sự hội tụ trong $L^p$ được viết $X_n \xrightarrow{L^p} X$. Sự hội tụ yếu của các độ đo xác suất được viết $\mu_n \Rightarrow \mu$. Hàm đặc trưng của $X$ là $\varphi_X(t) = \mathbb{E}[e^{itX}]$, hàm sinh tích lũy của nó là $\Lambda(\theta) = \log \mathbb{E}[e^{\theta X}]$, và hàm tốc độ của định lý Cramér là $I$. Kỳ vọng có điều kiện của $X$ theo một σ-đại số $\mathcal{G}$ là $\mathbb{E}[X \mid \mathcal{G}]$. Một bộ lọc là $(\mathcal{F}_n)$, một thời điểm dừng là $\tau$, quá trình dừng tại $\tau$ là $X^\tau$, và σ-đại số của quá khứ tại $\tau$ là $\mathcal{F}_\tau$. Ma trận Q của một xích thời gian liên tục là $Q$, quá trình đếm của một quá trình Poisson là $N_t$, và chuyển động Brown là $B_t$. Phân phối chuẩn với trung bình $m$ và phương sai $\sigma^2$ là $N(m, \sigma^2)$, và hàm phân phối của $N(0, 1)$ là $\Phi$. Một tham chiếu như “P1, Định lý 10.4” hay “N6, Định lý 6.3” chỉ đến một phát biểu được đánh số trong P1 hoặc N6.
+Một không gian xác suất là $(\Omega, \mathcal{F}, \mathbb{P})$, và $\mathbb{E}$ là kỳ vọng, như trong P1. σ-đại số sinh bởi một biến ngẫu nhiên $X$ là $\sigma(X)$, và phân phối của $X$ là $\mu_X$, ảnh của $\mathbb{P}$ qua $X$. Sự hội tụ hầu chắc chắn, theo xác suất và theo phân phối được viết $X_n \xrightarrow{\text{h.c.c.}} X$, $X_n \xrightarrow{\mathbb{P}} X$ và $X_n \xrightarrow{d} X$, như trong P1, và sự hội tụ trong $L^p$ được viết $X_n \to X$ trong $L^p$. Sự hội tụ yếu của các độ đo xác suất được viết $\mu_n \Rightarrow \mu$. Hàm đặc trưng của $X$ là $\varphi_X(t) = \mathbb{E}[e^{itX}]$, hàm sinh tích lũy của nó là $\Lambda(\theta) = \log \mathbb{E}[e^{\theta X}]$, và hàm tốc độ của định lý Cramér là $I$. Kỳ vọng có điều kiện của $X$ theo một σ-đại số $\mathcal{G}$ là $\mathbb{E}[X \mid \mathcal{G}]$. Một bộ lọc là $(\mathcal{F}_n)$, một thời điểm dừng là $\tau$, quá trình dừng tại $\tau$ là $X^\tau$, và σ-đại số của quá khứ tại $\tau$ là $\mathcal{F}_\tau$. Ma trận Q của một xích thời gian liên tục là $Q$, quá trình đếm của một quá trình Poisson là $N_t$, và chuyển động Brown là $B_t$. Phân phối chuẩn với trung bình $m$ và phương sai $\sigma^2$ là $N(m, \sigma^2)$, và hàm phân phối của $N(0, 1)$ là $\Phi$. Một tham chiếu như “P1, Định lý 10.4” hay “N6, Định lý 6.3” chỉ đến một phát biểu được đánh số trong P1 hoặc N6.
 
 ## Bốn phần
 
@@ -78,6 +78,6 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các Phần I và III là p
 - Hướng tới P7 Thống kê toán học: phần cốt lõi, rồi Phần II, cùng các mục Liên kết của nó.
 - Hướng tới P8 Xác suất nhiều chiều: phần cốt lõi, rồi các Chương 5, 6 và 8.
 - Hướng tới N16 Lý thuyết ergodic: phần cốt lõi, rồi Chương 12.
-- Một khóa học một học kỳ: các Chương 1 đến 7 và 9 đến 11, bỏ qua các Mục 3.6, 5.6, 7.7, 9.6 và 11.8.
+- Một khóa học một học kỳ: các Chương 1 đến 7 và 9 đến 11, bỏ qua các Mục 3.6, 5.6, 7.7, 9.6 và 11.8. Hai chứng minh về sau dùng một kết quả của một mục mà lộ trình này bỏ qua. Mục 6.6 dùng @prop:wconv-ui-means của Mục 5.6, và phần 2 của @prop:cexp-gaussian dùng các phân phối có điều kiện chính quy của Mục 9.6. Bạn hãy đọc các phát biểu đó khi gặp chúng.
 
 Một số mục ở cuối một chương có chữ “Liên kết” trong tiêu đề. Chúng nối chương với P2 Thống kê, một cuốn sách không phải là kiến thức cần có của cuốn này. Ở đó cuốn sách cho thấy một định lý của chương được dùng thế nào trong thống kê, chẳng hạn các định lý của Slutsky và của Glivenko và Cantelli. Bạn có thể bỏ qua chúng, và không chương nào về sau cần đến chúng.

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P3-probability-theory/02-expectation-integral/summary.md
-source_hash: "ba619a08"
+source_hash: "bb01eb1e"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,3 +16,16 @@ reviewed_by: ""
 - Định lý Vitali: nếu $X_n \to X$ theo xác suất thì $X_n \to X$ trong $L^1$ khi và chỉ khi $(X_n)$ khả tích đều (@thm:pexp-vitali). Bổ đề Scheffé: với các biến không âm, hoặc với các hàm mật độ, hội tụ hầu khắp nơi cùng với hội tụ của các kỳ vọng cho hội tụ trong $L^1$, và với các hàm mật độ thì cho hội tụ theo biến phân toàn phần (@prop:pexp-scheffe).
 - Bốn kiểu hội tụ tạo thành một sơ đồ (@thm:pexp-modes): hội tụ hầu chắc chắn và hội tụ trong $L^p$ đều kéo theo hội tụ theo xác suất, và hội tụ theo xác suất kéo theo hội tụ theo phân phối. Các gai, dãy máy chữ và phép lật cho thấy không có mũi tên nào khác đúng. Hội tụ theo xác suất cho hội tụ hầu chắc chắn dọc theo một dãy con (@prop:pexp-subsequence), và nó đến từ khoảng cách $\mathbb{E}[\min(|X - Y|, 1)]$ (@prop:pexp-metric-probability).
 - Một hàm mật độ $Z \ge 0$ với $\mathbb{E}[Z] = 1$ xác định một xác suất mới $\mathbb{Q}(A) = \mathbb{E}[Z \mathbf{1}_A]$, với $\mathbb{E}_\mathbb{Q}[Y] = \mathbb{E}[YZ]$ (@prop:pexp-change-law). Phép nghiêng mũ $Z = e^{\theta X}/M(\theta)$ dời kỳ vọng của $X$ tới $M'(\theta)/M(\theta)$; Chương 8 dùng nó cho các biến cố hiếm.
+
+## Ký hiệu
+
+| Ký hiệu | Ý nghĩa | Mục |
+| --- | --- | --- |
+| $\mathbb{E}[X]$ | kỳ vọng, tức là tích phân $\int_\Omega X \, d\mathbb{P}$ | @sec:pexp-two-ways |
+| $\mathbf{1}_A$ | hàm chỉ thị của biến cố $A$ | @sec:pexp-two-ways |
+| $L^p$ | các biến ngẫu nhiên $X$ với $\mathbb{E}\lvert X \rvert^p < \infty$ | @sec:pexp-modes |
+| $x^+$ | phần dương $\max(x, 0)$ | @sec:pexp-two-ways |
+| $\mathbb{Q}$ | một xác suất có mật độ $Z$ đối với $\mathbb{P}$ | @sec:pexp-change-measure |
+| $d\mathbb{Q}/d\mathbb{P}$ | mật độ của $\mathbb{Q}$ đối với $\mathbb{P}$ | @sec:pexp-change-measure |
+| $\mathbb{E}_\mathbb{Q}$ | kỳ vọng dưới $\mathbb{Q}$ | @sec:pexp-change-measure |
+| $M(\theta)$ | hàm sinh mômen $\mathbb{E}[e^{\theta X}]$ | @sec:pexp-change-measure |

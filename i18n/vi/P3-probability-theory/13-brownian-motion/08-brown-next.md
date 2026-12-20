@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/P3-probability-theory/13-brownian-motion/08-brown-next.md
-source_hash: "4fde0355"
+source_hash: "5acebde1"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Ta phát biểu kết quả này mà không chứng minh [@donsker1951; @billing
 
 Cột mốc của cuốn sách này là sự hội tụ của các martingale khả tích đều (@thm:mconv-ui). Chuyển động Brown cho một ví dụ rõ ràng trong đó một martingale hội tụ nhưng không hội tụ trong $L^1$. Cố định $\theta \ne 0$ và đặt $X_t = \exp(\theta B_t - \theta^2 t / 2)$. Theo @prop:brown-martingales, $X$ là một martingale dương, và $\mathbb{E} X_t = 1$ với mọi $t$. Theo @prop:brown-lln,
 $$ \theta B_t - \frac{\theta^2 t}{2} = t \Big( \theta \frac{B_t}{t} - \frac{\theta^2}{2} \Big) \to -\infty , $$
-nên $X_t \to 0$ hầu chắc chắn. Trên các thời điểm nguyên, $(X_n)$ là một martingale dương hội tụ tới $0$ hầu chắc chắn, như @prop:mconv-supermartingale bảo đảm; ở đây giới hạn là $0$. Giới hạn có trung bình $0$, không phải $1$, nên sự hội tụ không xảy ra trong $L^1$. Theo @thm:mconv-ui, họ $(X_n)$ không khả tích đều. Phần lớn khối lượng của $X_t$ nằm trên các quỹ đạo hiếm mà $B_t$ gần $\theta t$, và tại đó nó lớn tới $e^{\theta^2 t / 2}$.
+nên $X_t \to 0$ hầu chắc chắn. Trên các thời điểm nguyên, $(X_n)$ là một martingale dương. @prop:mconv-supermartingale nói rằng một martingale như vậy hội tụ hầu chắc chắn, và ở đây giới hạn là $0$. Giới hạn có trung bình $0$, không phải $1$, nên sự hội tụ không xảy ra trong $L^1$. Theo @thm:mconv-ui, họ $(X_n)$ không khả tích đều. Phần lớn khối lượng của $X_t$ nằm trên các quỹ đạo hiếm mà $B_t$ gần $\theta t$, và tại đó nó lớn tới $e^{\theta^2 t / 2}$.
 
 Bài toán thoát của @prop:brown-exit đã dùng phía bên kia của định lý. Ở đó martingale dừng $B_{\tau \wedge N}$ bị chặn, do đó khả tích đều, và định lý dừng tùy chọn đúng tại $\tau$.
 

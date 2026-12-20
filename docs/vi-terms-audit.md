@@ -963,6 +963,18 @@ P3 Chapter 13 (Brownian motion) chose these words. The registry gives quá trìn
 | Lévy processes, diffusions, stochastic calculus, Itô's formula | các quá trình Lévy, các quá trình khuếch tán, giải tích ngẫu nhiên, công thức Itô |
 | pollen grains, molecular impacts, displacement | hạt phấn hoa, va chạm phân tử, độ dời |
 
+P3 back matter (where to go next, symbol tables) chose these words.
+
+| English | Vietnamese |
+| --- | --- |
+| Section (column of a symbol table) | Mục |
+| Further on (heading) | Xa hơn nữa |
+| Gibbs measure, phase transition | độ đo Gibbs, chuyển pha |
+| exposure martingale, bounded differences inequality | martingale lộ diện, bất đẳng thức hiệu bị chặn |
+| multiple recurrence theorem, spectral gap, coupling | định lý hồi quy bội, khe phổ, phép ghép cặp |
+| Donsker's invariance principle | nguyên lý bất biến Donsker |
+| one-semester path leaves out a section | lộ trình này bỏ qua một mục |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.

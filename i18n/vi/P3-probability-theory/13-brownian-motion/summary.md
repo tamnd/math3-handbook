@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P3-probability-theory/13-brownian-motion/summary.md
-source_hash: "f4ae56e2"
+source_hash: "b6c280d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,18 +18,24 @@ reviewed_by: ""
 
 ## Ký hiệu
 
-| Ký hiệu | Ý nghĩa |
-| --- | --- |
-| $S_k$, $W_n(t)$, $\widetilde{W}_n$ | bước ngẫu nhiên đơn giản, dạng co giãn của nó, và đường gấp khúc của nó trên $[0, 1]$ |
-| $B_t$ | một chuyển động Brown |
-| $N(0, t)$ | phân phối chuẩn với kỳ vọng $0$ và phương sai $t$ |
-| $\mu(t)$, $c(s, t)$ | hàm kỳ vọng và hàm hiệp phương sai của một quá trình |
-| $D_n$ | các điểm nhị phân $k 2^{-n}$ mức $n$ trong $[0, 1]$ |
-| $s_0$, $s_{n,k}$ | các hàm Schauder |
-| $Z_0$, $Z_{n,k}$, $F_n$ | các hệ số chuẩn của chuỗi Lévy, và phần mức $n$ của chuỗi |
-| $\varphi$, $\Phi$ | hàm mật độ và hàm phân phối của $N(0, 1)$ |
-| $C$, $\mathcal{C}$, $\mathbb{W}$ | các quỹ đạo liên tục, σ-đại số tọa độ của chúng, và độ đo Wiener |
-| $\mathcal{F}_t$, $\mathcal{F}_{0+}$ | σ-đại số của quỹ đạo đến thời điểm $t$, và σ-đại số mầm tại $0$ |
-| $M_t$, $M_n$ | cực đại của $B$ trên $[0, t]$, và cực đại của $S$ đến $n$ |
-| $Q(f, \pi)$, $\lvert \pi \rvert$ | tổng bình phương các số gia dọc theo một phân hoạch, và bước lưới của nó |
-| $\tau$ | thời điểm thoát khỏi một khoảng |
+| Ký hiệu | Ý nghĩa | Mục |
+| --- | --- | --- |
+| $S_k$, $W_n(t)$ | bước ngẫu nhiên đơn giản và dạng co giãn của nó | @sec:brown-scaling-walks |
+| $B_t$ | một chuyển động Brown | @sec:brown-definition |
+| $N(0, t)$ | phân phối chuẩn với kỳ vọng $0$ và phương sai $t$ | @sec:brown-scaling-walks |
+| $\mu(t)$ | hàm kỳ vọng của một quá trình | @sec:brown-definition |
+| $c(s, t)$ | hàm hiệp phương sai của một quá trình | @sec:brown-definition |
+| $D_n$ | các điểm nhị phân $k 2^{-n}$ mức $n$ trong $[0, 1]$ | @sec:brown-levy |
+| $s_0$, $s_{n,k}$ | các hàm Schauder | @sec:brown-levy |
+| $Z_0$, $Z_{n,k}$ | các hệ số chuẩn của chuỗi Lévy | @sec:brown-levy |
+| $F_n$ | phần mức $n$ của chuỗi Lévy | @sec:brown-levy |
+| $\varphi$ | hàm mật độ của $N(0, 1)$ | @sec:brown-levy |
+| $\Phi$ | hàm phân phối của $N(0, 1)$ | @sec:brown-martingales |
+| $C$, $\mathcal{C}$, $\mathbb{W}$ | các quỹ đạo liên tục, σ-đại số tọa độ của chúng, và độ đo Wiener | @sec:brown-levy |
+| $\mathcal{F}_t$ | σ-đại số của quỹ đạo đến thời điểm $t$ | @sec:brown-martingales |
+| $\mathcal{F}_{0+}$ | σ-đại số mầm tại $0$ | @sec:brown-invariance |
+| $M_t$ | cực đại của $B$ trên $[0, t]$ | @sec:brown-invariance |
+| $M_n$ | cực đại của $S$ đến $n$ | @sec:brown-martingales |
+| $Q(f, \pi)$, $\lvert \pi \rvert$ | tổng bình phương các số gia dọc theo một phân hoạch, và bước lưới của nó | @sec:brown-paths |
+| $\tau$ | thời điểm thoát khỏi một khoảng | @sec:brown-martingales |
+| $\widetilde{W}_n$ | đường gấp khúc của bước ngẫu nhiên đơn giản co giãn trên $[0, 1]$ | @sec:brown-next |
