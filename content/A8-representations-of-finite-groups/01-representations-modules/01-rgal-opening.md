@@ -22,13 +22,13 @@ We say that $V$ is a representation when $\rho$ is clear, and we write $gv$ for 
 
 Another basis gives other matrices for the same linear maps. If $P$ is the matrix that changes the coordinates, then the new matrices are $P\rho(g)P^{-1}$. For the triangle, take the basis $v_1, v_2$ of the plane, where $v_i$ is the vector from the center to the vertex $i$. Then $v_3 = -v_1 - v_2$, and each symmetry permutes $v_1, v_2, v_3$. So
 $$ r = \begin{pmatrix} 0 & -1 \\ 1 & -1 \end{pmatrix}, \quad r^2 = \begin{pmatrix} -1 & 1 \\ -1 & 0 \end{pmatrix}, \quad s_1 = \begin{pmatrix} 1 & -1 \\ 0 & -1 \end{pmatrix}, \quad s_2 = \begin{pmatrix} -1 & 0 \\ -1 & 1 \end{pmatrix}, \quad s_3 = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}. $$
-For example, $r v_1 = v_2$ and $r v_2 = v_3 = -v_1 - v_2$, which are the two columns of $r$. These matrices have integer entries, so they also define a representation of $S_3$ over $\mathbb{Q}$ and over every field.
+For example, $r v_1 = v_2$ and $r v_2 = v_3 = -v_1 - v_2$, which are the two columns of $r$. These matrices have integer entries, so they also define a representation of $S_3$ over $\mathbb{Q}$ and over every field. @fig:rgal-matrices shows them beside the permutation matrices $P(g)$.
 
 ::: figure fig:rgal-matrices {fig=a8-rgal-matrices width=0.95}
 The six elements of $S_3$ twice. The top row shows the $3 \times 3$ permutation matrices of the vertices, with a filled square for each entry $1$. The bottom row shows the $2 \times 2$ matrices in the basis $v_1, v_2$. Under each matrix is its trace: $3, 0, 0, 1, 1, 1$ on top and $2, -1, -1, 0, 0, 0$ below.
 :::
 
-The trace does not change with the basis, since $\operatorname{tr}(PAP^{-1}) = \operatorname{tr}(A)$. @fig:rgal-matrices compares the traces of the two representations, and they differ by $1$ at each element. @prop:rgal-sign-standard explains this: the representation of degree $3$ is the sum of the plane and a line on which $S_3$ does nothing. In Chapter 3 the function $g \mapsto \operatorname{tr}\rho(g)$ becomes the character of $\rho$, the main tool of the book.
+The trace does not change with the basis, since $\operatorname{tr}(PAP^{-1}) = \operatorname{tr}(A)$. The figure also gives the traces of the two representations, and they differ by $1$ at each element. @prop:rgal-sign-standard explains this: the representation of degree $3$ is the sum of the plane and a line on which $S_3$ does nothing. In Chapter 3 the function $g \mapsto \operatorname{tr}\rho(g)$ becomes the character of $\rho$, the main tool of the book.
 
 ## The question of the book
 

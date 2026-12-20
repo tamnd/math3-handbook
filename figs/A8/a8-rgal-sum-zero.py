@@ -32,15 +32,15 @@ ALT = ("The three axes in space, seen from above and to the side. The points e 1
        "z equals 0, and dashed segments join each e i to v i.")
 
 
-@figure("a8-rgal-sum-zero", size=(FULL, 2.3), view=(-20, 12), alt=ALT)
+@figure("a8-rgal-sum-zero", size=(FULL, 2.3), view=(-35, 16), alt=ALT)
 def sum_zero(c):
     c.axes3(length=1.35, color="muted")
     c.polygon3(E, fill="muted", k=0.85, opacity=0.6, edge="ink")
     c.polygon3(V, fill="accent", k=0.75, opacity=0.8, edge="accent")
     for i in range(3):
         c.segment3(E[i], V[i], color="muted", width=0.5, dash="dashed")
-        c.point(E[i], f"e_{i + 1}", pos=["above right", "below right", "right"][i], size="footnotesize")
-        c.point(V[i], f"v_{i + 1}", pos=["below", "left", "left"][i], color="accent", size="footnotesize")
+        c.point(E[i], f"e_{i + 1}", pos=[20, "below right", "right"][i], size="footnotesize")
+        c.point(V[i], f"v_{i + 1}", pos=["below", "above", "left"][i], color="accent", size="footnotesize")
     c.arrow3((0, 0, 0), 0.75 * ONE, color="ink")
     c.label(0.75 * ONE, "(1, 1, 1)", pos="above left", size="footnotesize")
-    c.point((0, 0, 0), "0", pos="below left", size="footnotesize")
+    c.point((0, 0, 0), "0", pos="left", size="footnotesize")

@@ -1,0 +1,10 @@
+key: burnside1911
+type: book
+authors: [William Burnside]
+title: Theory of Groups of Finite Order
+publisher: Cambridge University Press
+year: 1911
+edition: 2
+url: https://openlibrary.org/books/OL18375945M
+open: false
+note: The second edition, with xxiv and 512 pages against the 388 of the first. It adds the representations of a group by linear substitutions and the theory of group characters, and uses them to prove results on the groups themselves, such as the solvability of the groups of order p^a q^b.

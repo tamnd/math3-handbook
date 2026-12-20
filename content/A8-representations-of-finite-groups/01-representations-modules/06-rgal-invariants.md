@@ -6,7 +6,7 @@ title: Invariant vectors and linear characters
 The **invariant vectors** of a representation $V$ are the vectors of $V^G = \{v \in V : \rho(g)v = v \text{ for all } g \in G\}$.
 :::
 
-$V^G$ is a subrepresentation on which $G$ acts trivially. For a permutation representation $k^X$, the vector $v = \sum_x a_x e_x$ has $\rho(g)v = \sum_x a_{g^{-1}x} e_x$. So $v$ is invariant exactly when $a$ is constant on each orbit. The sums of the $e_x$ over the orbits form a basis of $(k^X)^G$, and $\dim (k^X)^G$ is the number of orbits. For the regular representation, $k[G]^G$ is the line of $\sum_{g} g$.
+$V^G$ is a subrepresentation, and each $g$ acts on it as the identity. For a permutation representation $k^X$, the vector $v = \sum_x a_x e_x$ has $\rho(g)v = \sum_x a_{g^{-1}x} e_x$. So $v$ is invariant exactly when $a$ is constant on each orbit. The sums of the $e_x$ over the orbits form a basis of $(k^X)^G$, and $\dim (k^X)^G$ is the number of orbits. For the regular representation, $k[G]^G$ is the line of $\sum_{g} g$.
 
 ::: theorem thm:rgal-hom-invariants (Intertwining maps are invariants)
 For representations $V$ and $W$ of $G$, $\operatorname{Hom}_G(V, W) = \operatorname{Hom}(V, W)^G$. So $\operatorname{Hom}_G(V, W) \cong (V^{*} \otimes W)^G$.

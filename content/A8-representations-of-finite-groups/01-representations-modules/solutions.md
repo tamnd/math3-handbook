@@ -59,8 +59,7 @@ $\det\rho(gh) = \det(\rho(g)\rho(h)) = \det\rho(g)\det\rho(h)$, and $\det\rho(g)
 :::
 
 ::: solution exr:rgal-regular-c3
-In the basis $1, g, g^2$, the element $g$ sends $1 \mapsto g \mapsto g^2 \mapsto 1$, so
-$\rho_{\mathrm{reg}}(g) = \begin{pmatrix} 0 & 0 & 1 \\ 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix}$, $\rho_{\mathrm{reg}}(g^2)$ is its square, and $\rho_{\mathrm{reg}}(1) = I$. The permutation $(1\ 2\ 3)$ sends $e_1 \mapsto e_2 \mapsto e_3 \mapsto e_1$, which gives the same matrices. So the linear map with $g^{j} \mapsto e_{j+1}$ is a bijective intertwining map.
+In the basis $1, g, g^2$, the element $g$ sends $1 \mapsto g \mapsto g^2 \mapsto 1$, so $\rho_{\mathrm{reg}}(g) = \begin{pmatrix} 0 & 0 & 1 \\ 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix}$, $\rho_{\mathrm{reg}}(g^2)$ is its square, and $\rho_{\mathrm{reg}}(1) = I$. The permutation $(1\ 2\ 3)$ sends $e_1 \mapsto e_2 \mapsto e_3 \mapsto e_1$, which gives the same matrices. So the linear map with $g^{j} \mapsto e_{j+1}$ is a bijective intertwining map.
 :::
 
 ::: solution exr:rgal-q8-check
@@ -102,7 +101,7 @@ Let $U \ne 0$ be a subrepresentation of $V_0$ and $w \in U$ with $w \ne 0$. The 
 :::
 
 ::: solution exr:rgal-cube-diagonals
-The test `TestCubeDiagonals` in `examples/A8/fingroup/fingroup_test.go` does this. It lists the $8$ vertices of $[-1, 1]^3$ and writes the two turns as permutations of the vertices. Then `Closure` finds $24$ rotations. Each diagonal is named by its vertex with first coordinate $1$, and a rotation sends the diagonal of $v$ to the diagonal of its image. `CheckRep` with the two $4 \times 4$ matrices of the generators returns all $24$ matrices and confirms a representation. The $24$ matrices are distinct, as @sec:rgal-examples proved. The traces, the numbers of fixed diagonals, are $4$ once (the identity), $2$ six times (the half turns about the axes through the midpoints of opposite edges), $1$ eight times (the third turns) and $0$ nine times (the six quarter turns and the three half turns about the face axes).
+The test `TestCubeDiagonals` in `examples/A8/fingroup/fingroup_test.go` does this. It lists the $8$ vertices of $[-1, 1]^3$ and writes the two turns as permutations of the vertices. Then `Closure` finds $24$ rotations. Each diagonal is named by its vertex with first coordinate $1$. A rotation sends the diagonal of $v$ to the diagonal of its image. `CheckRep` with the two $4 \times 4$ matrices of the generators returns all $24$ matrices and confirms a representation. The $24$ matrices are distinct, as @sec:rgal-examples proved. The traces are the numbers of fixed diagonals. The trace is $4$ once, at the identity, and $2$ six times, at the half turns about the axes through the midpoints of opposite edges. It is $1$ eight times, at the third turns, and $0$ nine times, at the six quarter turns and the three half turns about the face axes.
 :::
 
 ::: solution exr:rgal-lean-inverse
@@ -125,7 +124,7 @@ The first rewrite turns $\rho(g^{-1})\rho(g)$ into $\rho(g^{-1}g)$, the second t
 ::: solution exr:rgal-p-group
 1. Since $k$ has characteristic $p$, it holds $\mathbb{F}_p$. The span $W$ of the finitely many vectors $gv$ has dimension $d \ge 1$ over $\mathbb{F}_p$, so $|W| = p^d$. Each $\rho(h)$ is $\mathbb{F}_p$-linear and permutes the vectors $gv$, so it maps $W$ into itself, and $G$ acts on the set $W$.
 2. By A3, @prop:act-fixed-points-mod-p, $|W^G| \equiv |W| = p^d \equiv 0 \pmod p$. The vector $0$ is fixed, so $|W^G| \ge 1$ and then $|W^G| \ge p \ge 2$. So there is a fixed vector $w \ne 0$, and $w \in V^G$.
-3. If $V$ is irreducible, $V^G$ is a nonzero subrepresentation, so $V = V^G$, on which $G$ acts trivially. Then each line is a subrepresentation, so $\dim V = 1$ and $V$ is the trivial representation.
+3. If $V$ is irreducible, $V^G$ is a nonzero subrepresentation, so $V = V^G$, and each $g$ acts on $V$ as the identity. Then each line is a subrepresentation, so $\dim V = 1$ and $V$ is the trivial representation.
 :::
 
 ::: solution exr:rgal-faithful-cyclic

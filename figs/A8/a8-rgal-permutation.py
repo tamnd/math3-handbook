@@ -43,7 +43,7 @@ ALT = ("Two views of a cube with its four diagonals in four colors, labeled d 1 
        "turn, which keeps d 1 and permutes d 2, d 3, d 4 in a cycle.")
 
 COLS = ["series1", "series2", "series3", "series4"]
-EYE_AZ, EYE_EL = -8.0, 18.0
+EYE_AZ, EYE_EL = -4.0, 18.0
 
 
 def cube(c):
@@ -61,8 +61,8 @@ def cube(c):
     for i, d in enumerate(D):
         c.segment3(-d, d, color=COLS[i], width=1.0)
         q = c.camera.project(d)
-        ang = -10 if i == 0 else round(math.degrees(math.atan2(q[1], q[0])))
-        c.label(d, f"d_{i + 1}", pos=ang, color=COLS[i], size="footnotesize")
+        ang = {0: -10, 2: 185}.get(i, round(math.degrees(math.atan2(q[1], q[0]))))
+        c.label(d, f"d_{i + 1}", pos=ang, color=COLS[i], size="footnotesize", gap=9.0 if i == 2 else 2.2)
 
 
 def turn(c, axis, center, rho, a0, a1):
