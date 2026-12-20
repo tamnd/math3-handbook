@@ -36,8 +36,9 @@ Show that $\mathbf{1} = (1, 1, \ldots)$ followed by $e_1, e_2, \ldots$ is a Scha
 ::: exercise exr:bsp-c-c0-norms {level=2}
 Let $T \colon c \to c_0$ be the isomorphism in the proof of @prop:bsp-c-c0.
 
-1. Show that $\lVert T \rVert = 2$ and $\lVert T^{-1} \rVert = 2$.
-2. Let $S$ be any isomorphism of $c$ onto $c_0$. Show that $\lVert S \rVert \, \lVert S^{-1} \rVert > 1$.
+1. For $a > 0$ let $T_a x = (a L, x_1 - L, x_2 - L, \ldots)$, with $L = \lim x_n$, so $T_1 = T$. Show that $T_a$ is an isomorphism of $c$ onto $c_0$ with $\lVert T_a \rVert = \max(a, 2)$ and $\lVert T_a^{-1} \rVert = 1 + 1/a$.
+2. Show that $\lVert T_a \rVert \, \lVert T_a^{-1} \rVert \ge 3$, with equality for $a = 2$. Deduce that $d(c, c_0) \le 3$.
+3. Let $S$ be any isomorphism of $c$ onto $c_0$. Show that $\lVert S \rVert \, \lVert S^{-1} \rVert > 1$.
 :::
 
 ::: exercise exr:bsp-dist-c0 {level=2}
@@ -75,8 +76,8 @@ In the plane with $\lVert \cdot \rVert_1$, find all the points of the line throu
 Banach's thesis [@banach1922] takes as axioms the rules of a real vector space, a norm, and completeness. It then studies operations that are additive and continuous. Let $X$ and $Y$ be normed spaces and $F \colon X \to Y$ with $F(x + y) = F(x) + F(y)$ for all $x, y$.
 
 1. Show that $F(r x) = r F(x)$ for each rational $r$.
-2. If $F$ is continuous, show that $F$ is linear.
-3. If $\lVert F(x) \rVert \le B$ for $\lVert x \rVert \le 1$, show that $F$ is continuous.
+2. If $\lVert F(x) \rVert \le B$ for $\lVert x \rVert \le 1$, show that $F$ is continuous.
+3. If $F$ is continuous, show that $F$ is linear. Deduce that an additive map that is bounded on the unit ball is a bounded linear map.
 :::
 
 ::: exercise exr:bsp-clarkson-1936 {level=4 source=clarkson1936}

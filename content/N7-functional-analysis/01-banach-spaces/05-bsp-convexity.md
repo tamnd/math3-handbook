@@ -47,6 +47,10 @@ $$ \Big\lVert \frac{f + g}{2} \Big\rVert_p^q + \Big\lVert \frac{f - g}{2} \Big\r
 and the same steps give $\delta = 1 - (1 - (\varepsilon/2)^q)^{1/q}$.
 :::
 
+::: example ex:bsp-delta-numbers (The number $\delta$ for $\varepsilon = 1$)
+Take $\varepsilon = 1$. In $L^2(\mu)$, @ex:bsp-l2-uniformly-convex gives $\delta = 1 - \sqrt3/2 \approx 0.134$. In $L^4(\mu)$ the proof above gives $\delta = 1 - (15/16)^{1/4} \approx 0.0160$, which is smaller but still positive. The unit vectors $e_1$ and $e_2$ of $\ell^4$ have $\lVert e_1 - e_2 \rVert_4 = 2^{1/4} \ge 1$ and $\lVert \frac12 (e_1 + e_2) \rVert_4 = 2^{-3/4} \approx 0.595$, far below $1 - \delta$. In $\ell^1$ no $\delta > 0$ works. The unit vectors $x = e_1$ and $y = \frac12 (e_1 + e_2)$ have $\lVert x - y \rVert_1 = 1$, and their midpoint $(\frac34, \frac14, 0, \ldots)$ has the norm $1$.
+:::
+
 ## Nearest points
 
 ::: theorem thm:bsp-nearest-point (Nearest points)
@@ -61,10 +65,14 @@ Replace $C$ by $C - x$; then $x = 0$. Let $d = \inf_{z \in C} \lVert z \rVert$. 
 3. If $c' \in C$ also has $\lVert c' \rVert = d$ and $c' \ne c$, then strict convexity applied to $c/d$ and $c'/d$ gives $\lVert \frac12 (c + c') \rVert < d$, with $\frac12 (c + c') \in C$. This is impossible, so $c$ is unique.
 :::
 
-For a Hilbert space $X$ this is part 1 of @thm:lsp-projection. Without uniform convexity the theorem fails. In the plane with $\lVert \cdot \rVert_1$, each point $(t, t)$ with $0 \le t \le 1$ is at distance $1$ from $(1, 0)$, and so is nearest to it on the line through $(1, 1)$ (@exr:bsp-l1-nearest).
+For a Hilbert space $X$ this is part 1 of @thm:lsp-projection. Without uniform convexity the theorem fails. In the plane with $\lVert \cdot \rVert_1$, each point $(t, t)$ with $0 \le t \le 1$ is at distance $1$ from $(1, 0)$, and so is nearest to it on the line through $(1, 1)$ (@exr:bsp-l1-nearest). In $c_0$ even the existence fails.
+
+::: example ex:bsp-no-nearest (No nearest point in $c_0$)
+In $c_0$ let $\varphi(x) = \sum_{k \ge 1} 2^{-k} x_k$ and $C = \{ x \in c_0 : \varphi(x) = 1 \}$. Since $|\varphi(x)| \le \lVert x \rVert_\infty$, $\varphi$ is bounded, and $C$ is closed and convex. Each $x \in C$ has $\lVert x \rVert_\infty > 1$. Indeed, $1 = \varphi(x) \le \sum_k 2^{-k} |x_k| \le \lVert x \rVert_\infty$, and equality in the second step needs $|x_k| = \lVert x \rVert_\infty$ for each $k$. This fails, since $x \ne 0$ and $x_k \to 0$. But the point $x^{(n)}$ with the first $n$ terms equal to $t_n = 1/(1 - 2^{-n})$ and the rest $0$ lies in $C$, and $\lVert x^{(n)} \rVert_\infty = t_n \to 1$. So the distance from $0$ to $C$ is $1$, and no point of $C$ attains it.
+:::
 
 ::: check chk:bsp-convexity
-1. For $x = (1, 0)$ and $y = (0, 1)$ in the plane, find $\lVert \frac12 (x + y) \rVert_4$, and compare it with $\lVert \frac12 (x + y) \rVert_1$.
-2. Find $\delta$ for $\varepsilon = 1$ in $\ell^2$ and in $\ell^4$.
+1. For $x = (1, 0)$ and $y = (0, 1)$ in the plane, find $\lVert \frac34 x + \frac14 y \rVert_4$, and compare it with $\lVert \frac34 x + \frac14 y \rVert_1$.
+2. Find $\delta$ for $\varepsilon = \frac12$ in $\ell^2$ and in $\ell^4$.
 3. Which step of the proof of @thm:bsp-nearest-point uses that $C$ is convex?
 :::
