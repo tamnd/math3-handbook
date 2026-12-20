@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Bounded operators came from integral equations. Ivar Fredholm solved the equations of the second kind, $f - T_k f = g$ with a continuous kernel, as limits of finite linear systems in 1903 [@fredholm1903]. David Hilbert's communications of 1904 to 1910 began with integral equations [@hilbert1904]. The fourth, of 1906, turned them into forms in infinitely many variables, and called a form bounded when it stays bounded for $\sum x_i^2 \le 1$ [@hilbert1906]. Issai Schur proved the best constant $\pi$ in 1911, with the test of @prop:bop-schur [@schur1911].
+Bounded operators came from integral equations. Ivar Fredholm solved the equations of the second kind, $f - T_k f = g$ with a continuous kernel, as limits of finite linear systems in 1903 [@fredholm1903]. David Hilbert's communications of 1904 to 1910 began with integral equations [@hilbert1904]. The fourth, of 1906, turned them into forms in infinitely many variables, and called a form bounded when it stays bounded for $\sum x_i^2 \le 1$ [@hilbert1906]. In 1911 Issai Schur proved the test of @prop:bop-schur, and showed that $\pi$ is the best constant in Hilbert's inequality (@thm:bop-hilbert-inequality) [@schur1911].
 
 The first duals were found in 1907. Frigyes Riesz and Maurice Fréchet showed, independently, that each bounded linear functional on $L^2$ is an inner product [@riesz1907; @frechet1907]. Riesz described the dual of $C[a, b]$ by Stieltjes integrals in 1909 [@riesz1909], and the dual of $L^p$ by $L^q$ in 1910 [@riesz1910]. His paper of 1918 on the equations $x - K x = y$ worked in the normed space $C[a, b]$ with the norm of operators, and began the theory of compact operators [@riesz1918].
 

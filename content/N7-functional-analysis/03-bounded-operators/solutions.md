@@ -114,7 +114,7 @@ The function $x^{-1}$ on $[1, \infty)$ has the norm $1$. By the triangle inequal
 
 ::: solution exr:bop-bounded-below-open
 1. $\lVert A x \rVert \ge \lVert T x \rVert - \lVert (T - A) x \rVert \ge (c - \lVert A - T \rVert) \lVert x \rVert$. So the ball of radius $c$ about $T$ consists of operators bounded below.
-2. $\lVert (S - \lambda I) x \rVert \ge \lVert S x \rVert - |\lambda| \, \lVert x \rVert = (1 - |\lambda|) \lVert x \rVert$. Since $|\lambda| < 1$, $v \in \ell^2$ and $v \ne 0$. Also $S^* v = (\lambda, \lambda^2, \ldots) = \lambda v$. So $\langle (S - \lambda I) x, v \rangle = \langle x, S^* v - \lambda v \rangle = 0$. By @thm:bop-closed-range the range is closed. It does not contain $v$, since $\langle v, v \rangle \ne 0$.
+2. $\lVert (S - \lambda I) x \rVert \ge \lVert S x \rVert - |\lambda| \, \lVert x \rVert = (1 - |\lambda|) \lVert x \rVert$. Since $|\lambda| < 1$, $v \in \ell^2$ and $v \ne 0$. Let $y = (S - \lambda I) x$, so $y_1 = -\lambda x_1$ and $y_{k + 1} = x_k - \lambda x_{k + 1}$. The sum $\sum_k y_k \lambda^{k - 1}$ converges absolutely, and it telescopes to $-\lambda x_1 + \sum_{k \ge 1} (x_k \lambda^k - x_{k + 1} \lambda^{k + 1}) = 0$. Since $v_k = \overline{\lambda}^{k - 1}$, this sum is the inner product of $y$ and $v$, so $y$ is orthogonal to $v$. By @thm:bop-closed-range the range is closed. It does not contain $v$, since $\langle v, v \rangle \ne 0$.
 3. $S - \lambda I = -\lambda (I - S/\lambda)$ and $\lVert S/\lambda \rVert = 1/|\lambda| < 1$. So @prop:cmap-neumann makes it invertible.
 :::
 
