@@ -30,6 +30,6 @@ def opening(c):
     c.arrow((M, 3.95), (M + SD, 3.95), color="ink")
     c.text((M - SD, 3.95), "58.4", pos="left", size="footnotesize")
     c.text((M + SD, 3.95), "86.2", pos="right", size="footnotesize")
-    c.text((M, 0.1), "mean 72.3", pos="above right", size="footnotesize")
+    c.text((M, 0.1), "mean 72.3", pos="above right", size="footnotesize", halo=True)
     c.text((38, 4.45), r"\% per minute", pos="above right", size="footnotesize")
     c.text((112.3, 0.15), "minutes", pos="above left", size="footnotesize")

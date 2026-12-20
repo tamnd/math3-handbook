@@ -35,6 +35,6 @@ def power(c):
     c.segment((CUT, 0), (CUT, 9.2), color="ink", dash="dashed")
     c.text((0.5, 8.3), "p = 0.5", pos="above", size="footnotesize")
     c.text((0.6, 8.3), "p = 0.6", pos="above", size="footnotesize")
-    c.text((0.655, 4.0), "power 0.64", pos="right", size="footnotesize")
+    c.text((0.598, 3.2), "power 0.64", pos="right", size="footnotesize")
     c.segment((0.592, 0.4), (0.703, 2.0), color="ink", width=0.5)
     c.text((0.703, 2.1), "0.05 for p = 0.5", pos="right", size="footnotesize")

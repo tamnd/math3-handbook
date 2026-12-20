@@ -35,7 +35,7 @@ def bound(c):
     for k, g, o in zip(K, GW, OZ):
         c.point((k, g), hollow=True)
         c.point((k, o), color="ink")
-    c.text((1.45, 47), r"bound $100/k^2$", pos="right", size="footnotesize")
+    c.text((1.55, 50), r"bound $100/k^2$", pos="right", size="footnotesize")
     c.text((2.2, 85), "hollow: geyser waits", pos="right", size="footnotesize")
     c.text((2.2, 73), "filled: ozone", pos="right", size="footnotesize")
     c.text((0.9, 106), r"\% at least $k$ SDs away", pos="above right", size="footnotesize")

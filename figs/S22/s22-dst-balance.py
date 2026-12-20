@@ -16,7 +16,8 @@ def balance(c):
     c.segment((0, 0), (12, 0), width=0.9)
     for t in range(13):
         c.tick((t, 0), (0, 1))
-        c.label((t, 0), str(t), pos="below", size="footnotesize", gap=2.6)
+        if t != M:  # the wedge and its words "mean 5" name the point 5
+            c.label((t, 0), str(t), pos="below", size="footnotesize", gap=2.6)
     c.polygon([(M, 0), (M - 0.3, -0.9), (M + 0.3, -0.9)], fill="light", color="ink", width=0.5)
     for k, (x, d) in enumerate(zip(X, D)):
         c.point((x, 0.25))

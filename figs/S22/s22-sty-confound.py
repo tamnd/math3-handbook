@@ -35,7 +35,7 @@ def confound(a, b):
         c.helper((0, m), (sx, m))
         c.label((sx, m), rf"{m:g}\%", pos="right", size="footnotesize")
         c.text((s * sx / 2, 12), "smoke", pos="above", size="footnotesize")
-        c.text(((1 + s) * sx / 2, 4), "do not", pos="above", size="footnotesize")
+        c.text(((1 + s) * sx / 2, 4), "do not", pos="above", size="footnotesize", halo=True)
         for y in (0, 4, 8, 12):
             c.tick((0, y), (1, 0))
             c.label((0, y), f"{y}", pos="left", size="footnotesize", gap=2)
