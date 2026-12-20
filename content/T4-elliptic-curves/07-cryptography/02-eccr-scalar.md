@@ -58,6 +58,18 @@ func DoubleAdd(E *Curve, n *big.Int, P Point) (Point, int, int, error) {
 }
 ```
 
+## Signed digits
+
+On a curve, subtraction costs the same as addition, since $-(x, y) = (x, y')$ with $y' = -y$. So the digits may be $-1$, $0$ and $1$. A signed binary expansion $n = \sum_i d_i 2^i$ with $d_i \in \{-1, 0, 1\}$ drives the same loop, with $R \leftarrow R - P$ when $d_i = -1$.
+
+The useful expansion has no two adjacent nonzero digits. It is the non-adjacent form, and the digits come from the right. If $n$ is even, the digit is 0. If $n$ is odd, the digit is $d = 2 - (n \bmod 4)$, which is 1 or $-1$. In both cases one replaces $n$ by $(n - d)/2$ and continues:
+$$ d = \begin{cases} 0 , & n \text{ even} , \\ 2 - (n \bmod 4) , & n \text{ odd} , \end{cases} \qquad n \leftarrow \frac{n - d}{2} . $$ {#eq:eccr-naf}
+For odd $n$ the choice of $d$ makes $n - d$ divisible by 4. So the next digit is 0, and no two nonzero digits are adjacent.
+
+For $n = 255 = 11111111_2$, plain double-and-add makes 7 doublings and 7 additions. The signed form is $255 = 2^8 - 1$, so it makes 8 doublings and one subtraction. For $n = 1000$ the binary form has six digits 1, and the signed form $2^{10} - 2^5 + 2^3$ has three nonzero digits.
+
+After each nonzero digit comes a forced 0. At the other places a random $n$ gives a nonzero digit with probability $1/2$. So a nonzero digit is followed on average by one forced 0 and one more 0 before the next nonzero digit. One digit in three is nonzero, against one in two for plain binary. For $n$ of 256 bits this means about 85 additions in place of 128.
+
 ## Coordinates without division
 
 Each addition in the affine formulas of @prop:glaw-formulas needs one inversion in $\mathbb{F}_p$. An inversion by the extended Euclidean algorithm is many times slower than a multiplication. Projective coordinates remove it, as in Chapter 1: a point is a triple $(X : Y : Z)$, and $Z = 0$ is the point $O$.

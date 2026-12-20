@@ -43,12 +43,15 @@ func (g Group) Mul(n *big.Int, P Point) Point {
 	return R
 }
 
+// region ecdh
 // Public is the public key dG of the secret d.
 func (g Group) Public(d *big.Int) Point { return g.Mul(d, g.G) }
 
 // Shared is the x-coordinate of dQ, the key that the owner of d shares
 // with the owner of the public key Q. It is not secure in the toy group.
 func (g Group) Shared(d *big.Int, Q Point) *big.Int { return g.Mul(d, Q).X }
+
+// endregion
 
 // Hash is SHA-256 of the message, read as an integer and reduced modulo N.
 func (g Group) Hash(msg []byte) *big.Int {

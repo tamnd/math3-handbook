@@ -24,6 +24,8 @@ The times of the last two lines hold with $c + o(1)$ in place of $c$, and the ti
 
 The scale explains the key sizes of @fig:eccr-key-sizes. For a modulus $n$ of 3072 bits, dropping the $o(1)$, the number field sieve needs about $2^{139}$ steps. Rho on a curve of 256 bits needs about $2^{128}$. ECM on the same modulus, with $p$ of 1536 bits, would need about $2^{176}$, so it loses to the sieve for RSA. It wins when $n$ has a small factor: for $p$ of 128 bits it needs about $2^{41}$ steps, whatever the size of $n$.
 
+The two costs cross. For a modulus of 1024 bits the sieve needs about $2^{87}$ steps, and ECM needs as many when $p$ has about 454 bits. ECM is faster for smaller $p$, and the sieve for larger $p$. For 3072 bits the crossing is near 1018 bits. These figures drop the $o(1)$ and the cost of one step, so they show the shape of the comparison, not exact limits.
+
 The cost of one curve in ECM is also a count of D12 type. The steps $Q \leftarrow kQ$ for $k \leq B$ cost $O(\log k)$ group operations each, so $O(\log_2 B!)$ in all. By @prop:amz-log-factorial this is $O(B \log B)$ group operations.
 
 ::: check chk:eccr-link-d12

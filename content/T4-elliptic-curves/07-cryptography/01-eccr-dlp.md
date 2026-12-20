@@ -52,6 +52,19 @@ An eavesdropper, Eve, sees $E$, $G$, $A$ and $B$, and wants $abG$. If she can so
 
 Why move from $(\mathbb{Z}/p\mathbb{Z})^\times$ to curves? In $(\mathbb{Z}/p\mathbb{Z})^\times$, sieve methods find discrete logarithms in subexponential time, so $p$ must have thousands of bits. Miller observed that the sieve has no known analogue on a general curve [@miller1986]. Koblitz made the same proposal independently [@koblitz1987]. So a curve group of about $2^{256}$ elements gives the security of a much larger multiplicative group (@sec:eccr-attacks).
 
+The package `examples/T4/ecc` has a toy version of the exchange. Its group `Toy` is a curve over $\mathbb{F}_p$ with $p = 2^{61} - 1$, whose group order is a prime $N$ near $2^{61}$. Each party keeps a secret $d$, publishes $dG$, and takes the $x$-coordinate of $d$ times the other public key as the shared key.
+
+```go file=examples/T4/ecc/toy.go region=ecdh
+// Public is the public key dG of the secret d.
+func (g Group) Public(d *big.Int) Point { return g.Mul(d, g.G) }
+
+// Shared is the x-coordinate of dQ, the key that the owner of d shares
+// with the owner of the public key Q. It is not secure in the toy group.
+func (g Group) Shared(d *big.Int, Q Point) *big.Int { return g.Mul(d, Q).X }
+```
+
+This toy exchange is not secure. The rho method of @sec:eccr-attacks finds a secret in about $2^{31}$ steps, and the code takes more time for some secrets than for others.
+
 ::: pitfall
 The base point must have large prime order, or a large prime factor in its order. On the curve of @ex:eccr-f101 the point $(0, 1)$ is $55G$, of order $105/\gcd(55, 105) = 21$. An exchange based on $(0, 1)$ has only 21 possible keys.
 :::

@@ -56,6 +56,10 @@ Curve25519 of Bernstein is $y^2 = x^3 + 486662x^2 + x$ over $\mathbb{F}_p$ with 
 $$ \ell = 2^{252} + 27742317777372353535851937790883648493 $$ {#eq:eccr-25519}
 is prime, and the base point has $x = 9$ and order $\ell$. Its constants were chosen by a public rule, the least $A$ with the needed properties. This answers the doubt that hangs over curves whose constants come from an unexplained seed.
 
+A point need not be sent in full. Given $x$, the equation fixes $y^2 = c$ with $c = x^3 + ax + b$, so $y$ is one of two square roots. They are $y$ and $p - y$, one even and one odd. So $x$ and the parity of $y$ determine the point, in 32 bytes and one bit in place of 64 bytes. For P-256, $p \equiv 3 \pmod 4$, and the receiver finds a root as
+$$ z = c^{(p + 1)/4} \bmod p . $$ {#eq:eccr-sqrt}
+Indeed $c$ is a square, so $c^{(p - 1)/2} = 1$ by [[euler-criterion|Euler's criterion]] (@thm:qres-euler-criterion), and $z^2 = c \cdot c^{(p - 1)/2} = c$. The receiver keeps $z$ or $p - z$, the one with the parity that was sent. For the base point of P-256 the root $z$ is $y$ itself, which is odd.
+
 Here is the toy version in Go. Its group is a curve over the 61-bit prime $2^{61} - 1$, with a prime number of points.
 
 ```go file=examples/T4/ecc/toy.go region=ecdsa

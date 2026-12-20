@@ -29,7 +29,7 @@ title: Solutions
 :::
 
 ::: answer chk:eccr-ecpp
-1. $197^{1/4} \approx 3.746$, so $(197^{1/4} + 1)^2 \approx 22.5$. The prime 37 is larger, and $222P$ is $O$ while $6P$ is affine.
+1. $10631^{1/4} \approx 10.15$, so $(10631^{1/4} + 1)^2 \approx 124.4$. The prime 197 is larger, as the theorem needs.
 2. The proof uses that $P' \bmod p$ has order exactly $q$, from $P' \bmod p \neq O$ and $q(P' \bmod p) = O$. For composite $q$ the order could be a small proper divisor of $q$.
 3. The theorem checks its hypotheses by computations modulo $N$ that anyone can repeat. How $m$ was found plays no part in the proof.
 :::

@@ -109,7 +109,23 @@ To state the cost we use the function
 $$ L_x[\alpha, c] = \exp\left( (c + o(1)) (\ln x)^{\alpha} (\ln \ln x)^{1 - \alpha} \right) , $$ {#eq:eccr-subexp}
 for $0 \leq \alpha \leq 1$ and $c > 0$. For $\alpha = 0$ it is a power of $\ln x$, and for $\alpha = 1$ a power of $x$; values in between are called subexponential. The [[smooth-number|smooth]] numbers near $p$ have a density that can be estimated. With $B = L_p[1/2, 1/\sqrt{2}]$, one expects $L_p[1/2, 1/\sqrt{2}]$ curves, each costing about $B$ operations. The total is $L_p[1/2, \sqrt{2}]$ operations modulo $n$. Lenstra proved this under a hypothesis on smooth numbers in short intervals, which is still open [@lenstra1987].
 
-The cost depends on $p$, the smallest prime factor, and on $n$ only through the cost of arithmetic modulo $n$. So the method is the first choice for factors that are small compared with $n$. Real implementations multiply by the prime powers up to $B$ in place of $2, 3, \dots, B$, and add a second stage that allows one larger prime in the order [@montgomery1987].
+The cost depends on $p$, the smallest prime factor, and on $n$ only through the cost of arithmetic modulo $n$. So the method is the first choice for factors that are small compared with $n$. Real implementations multiply by the prime powers up to $B$ in place of $2, 3, \dots, B$, and they add the second stage below.
+
+## A second stage
+
+Stage one, the method of @alg:eccr-ecm, succeeds when the order of $P$ modulo $p$ divides $B!$. Often the order is smooth except for one prime $\ell$ a little above $B$. Montgomery added a second stage for this case [@montgomery1987]. Take a second bound $B_2 > B$ and the point $Q = B!P$ of stage one. If the order of $P$ modulo $p$ divides $B! \, \ell$ for a prime $\ell \leq B_2$, then $\ell Q$ is $O$ modulo $p$.
+
+Stage two computes $\ell Q$ for the primes $B < \ell \leq B_2$ in increasing order. Consecutive primes differ by small even numbers, so it stores $dQ$ for the even $d$ up to the largest gap. Then each new prime $\ell'$ after $\ell$ costs one addition,
+$$ \ell' Q = \ell Q + (\ell' - \ell) Q . $$ {#eq:eccr-stage-two}
+When $\ell' Q$ is $O$ modulo $p$, the points $\ell Q$ and $-(\ell' - \ell)Q$ agree modulo $p$. Their $x$-coordinates agree too, so the denominator of this addition is divisible by $p$.
+
+::: example ex:eccr-stage-two (A second stage on 1421681)
+Let $n = 1421681$, the curve $y^2 = x^3 + 2x + 1$ and $P = (0, 1)$, with $B = 10$ and $B_2 = 100$. Stage one gives $Q = 10!P = (821179, 293847)$ and no factor. The gaps between the primes from 11 to 97 are at most 8, so stage two stores $2Q$, $4Q$, $6Q$ and $8Q$. It steps through $11Q$, $13Q$, $17Q$ and so on by @eq:eccr-stage-two. At $53Q = 47Q + 6Q$ the denominator is $x(6Q) - x(47Q) \equiv 720426$, and $\gcd(720426, n) = 1009$. So $n = 1009 \cdot 1409$.
+
+Modulo 1009 the order of $P$ is $530 = 2 \cdot 5 \cdot 53$, so $Q$ has order 53 there. Modulo 1409 the order of $P$ is $482 = 2 \cdot 241$, out of reach of both stages.
+:::
+
+The saving is large. Stage two up to $B_2 = 100$ costs 29 group operations: 5 for $11Q$, 4 for the stored points and 20 additions. Raising $B$ from 10 to 100 in stage one would cost 673 more operations, for the steps $k = 11, \dots, 100$. Real implementations also avoid the inversions of stage two. In projective coordinates, a point that is $O$ modulo $p$ has a $Z$-coordinate divisible by $p$. So one multiplies the $Z$-coordinates of all the points $\ell Q$ modulo $n$ and takes one gcd at the end.
 
 ::: check chk:eccr-ecm
 1. In the example, why does the computation of $7!P$ not find 599?

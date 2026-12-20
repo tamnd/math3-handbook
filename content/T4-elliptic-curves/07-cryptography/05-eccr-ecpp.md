@@ -29,12 +29,22 @@ Goldwasser and Kilian turned the theorem into an algorithm [@goldwasser1999]. St
 3. Find a point $P$ with $kP \neq O$; then $q(kP) = O$. If a computation fails, $N$ is composite.
 4. Prove $q$ prime in the same way.
 
+How many curves does step 2 need? The orders spread over the interval of @thm:ecff-hasse. Let $k$ be the part of the order made of primes below a small bound, so that $q$ is near $N/k$. By the [[prime-number-theorem|prime number theorem]], a number of that size is prime with chance about $1/\ln N$, and more once its small factors are gone. So the search tries on the order of $\ln N$ curves, each with its own count of points.
+
 Each step roughly divides the number by $k$, so the chain has about $\log N$ links. It ends at a prime small enough for trial division. The list of the links, with the curves and the points, is an **elliptic curve primality proving** certificate. Anyone can check it with a few multiples per link, much faster than it was found.
 
 ::: example ex:eccr-ecpp-chain (A chain from $10^9 + 7$)
 Let $N = 1000000007$, the curve $y^2 = x^3 + 3x + 1$ and $P = (0, 1)$. A search with baby steps and giant steps in the Hasse interval (@alg:ecff-order) gives $m = 1000037829$ with $mP = O$. Here $m = 21 \cdot 47620849$, and $q = 47620849$ is above $(N^{1/4} + 1)^2 \approx 31979$. The point $21P$ is affine, and $q \cdot 21P = O$. So $N$ is prime once $q$ is.
 
 The chain continues with the curves $y^2 = x^3 + ax + 1$ and $P = (0, 1)$ for other values of $a$, down to 37 (@fig:eccr-ecpp).
+:::
+
+The search for a link is slow, but checking one is fast. The next example checks the last link by hand.
+
+::: example ex:eccr-ecpp-check (Checking the last link)
+The last link of @fig:eccr-ecpp proves 197 prime from 37. The curve is $y^2 = x^3 + x + 1$ modulo 197, with $P = (0, 1)$ and $k = 6$. Doubling $P$ uses the slope $1/2 \equiv 99$ and gives $2P = (148, 122)$. Then $3P = (72, 20)$, and $P' = 6P = (90, 83)$ is affine. Double-and-add along $37 = 100101_2$ gives $36P' = (90, 114)$. Since $83 + 114 = 197$, this is $-P'$, so $37P' = O$.
+
+Every inverse along the way existed. The bound is $(197^{1/4} + 1)^2 \approx 22.5 < 37$. So @thm:eccr-ecpp proves 197 prime once 37 is, and 37 is prime by trial division.
 :::
 
 ::: figure fig:eccr-ecpp {fig=t4-eccr-ecpp width=0.95}
@@ -44,7 +54,7 @@ A certificate for $10^9 + 7$ by @thm:eccr-ecpp. Each arrow from $N$ to $q$ carri
 Goldwasser and Kilian proved that their method runs in expected polynomial time for all but a vanishing fraction of primes. The costly step is the count of points. Atkin and Morain avoid it [@atkin1993]. They write $4N = t^2 + |D|s^2$ for a small discriminant $D < 0$, and then build a curve with exactly $N + 1 - t$ points over $\mathbb{F}_N$. The curve has complex multiplication by an order of discriminant $D$, and its construction uses the class polynomials of Chapter 10.
 
 ::: check chk:eccr-ecpp
-1. Check the bound of @thm:eccr-ecpp for the last link of @fig:eccr-ecpp, from 197 to 37.
+1. Check the bound of @thm:eccr-ecpp for the link of @fig:eccr-ecpp from 10631 to 197.
 2. Why must $q$ be prime in @thm:eccr-ecpp? Give the step of the proof that fails otherwise.
 3. In @ex:eccr-ecpp-chain, $m$ was found with $N$ assumed prime. Why does that not weaken the proof?
 :::

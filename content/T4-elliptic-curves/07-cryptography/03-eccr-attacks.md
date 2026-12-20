@@ -65,6 +65,17 @@ RSA (@prop:pc-rsa-correct) is broken by factoring $n$, and the number field siev
 Key sizes in bits for the same security, on a logarithmic scale [@barker2020]. For security levels of 80, 112, 128, 192 and 256 bits, an RSA modulus needs 1024, 2048, 3072, 7680 and 15360 bits, and a curve group needs 160, 224, 256, 384 and 512 bits. The curve sizes are twice the security level, from the $\sqrt{n}$ steps of rho.
 :::
 
+## Choosing a curve
+
+The attacks give a list of tests for a curve over $\mathbb{F}_p$ and its base point $G$.
+
+1. Count the points, by Schoof's algorithm or by complex multiplication. Require $\#E(\mathbb{F}_p) = hn$ with $n$ prime and the cofactor $h$ small. Then Pohlig-Hellman gains nothing, and rho needs about $\sqrt{n}$ steps.
+2. Require $n \nmid p^r - 1$ for all small $r$, against the MOV attack.
+3. Require $\#E(\mathbb{F}_p) \neq p$, against the anomalous attack.
+4. Take $G = hR$ for a point $R$, and try another $R$ if $G = O$. Then $G$ has order $n$, since $n$ is prime.
+
+The curve of @ex:eccr-f101 fails the first test. Its order $105 = 3 \cdot 5 \cdot 7$ has no large prime factor, and @ex:eccr-pohlig solves its logarithms through three small problems. P-256 has cofactor 1, and Curve25519 has cofactor 8 (@sec:eccr-ecdsa).
+
 ::: check chk:eccr-attacks
 1. A curve group has prime order $n \approx 2^{160}$. About how many group operations and how many stored points does baby steps and giant steps need?
 2. Pohlig-Hellman on a group of order $2^{10} \cdot q$, with $q$ prime: how many logarithms in a group of order 2 does it solve, and how many in a group of order $q$?
