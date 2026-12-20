@@ -7832,7 +7832,7 @@
     vi: tập hút
   forms:
     en: [absorbing sets, absorbing]
-    vi: [các tập hút]
+    vi: [các tập hút, hút]
   home: N7/04-hahn-banach/05-hahn-minkowski
   prerequisites: [convex-set]
   mathlib: Absorbent
@@ -7842,7 +7842,7 @@
     vi: tập cân
   forms:
     en: [balanced sets, balanced]
-    vi: [các tập cân]
+    vi: [các tập cân, cân]
   home: N7/04-hahn-banach/05-hahn-minkowski
   prerequisites: [convex-set]
   mathlib: Balanced
@@ -7866,17 +7866,17 @@
 - id: normed-bidual
   term:
     en: bidual of a normed space
-    vi: đối ngẫu thứ hai của không gian định chuẩn
+    vi: song đối ngẫu của không gian định chuẩn
   forms:
     en: [bidual, biduals of normed spaces]
-    vi: [đối ngẫu thứ hai]
+    vi: [song đối ngẫu, không gian song đối ngẫu]
   home: N7/04-hahn-banach/04-hahn-bidual
   prerequisites: [normed-dual-space, double-dual]
   mathlib: none
 - id: canonical-embedding-bidual
   term:
     en: canonical embedding into the bidual
-    vi: phép nhúng chính tắc vào đối ngẫu thứ hai
+    vi: phép nhúng chính tắc vào song đối ngẫu
   forms:
     en: [canonical embedding]
     vi: [phép nhúng chính tắc]
