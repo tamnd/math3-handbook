@@ -25,7 +25,7 @@ a contradiction. Last, at most $2^{L_T + 1} - 1$ strings have $C(x) \le L_T$, si
 @fig:kolm-chaitin draws the theorem. For each length $n$ the values $C(x)$ lie below $n + c$, and more than half of them lie at $n - 1$ or above (@thm:kolm-incompressible with $c = 1$). The theorems of $T$ about $C$ all lie below the line $L_T$, while the values of $C$ go on up.
 
 ::: figure fig:kolm-chaitin {fig=f5-kolm-chaitin width=0.9}
-The values of $C(x)$ against $n = |x|$. They lie below the line $n + c$, and at least half of the strings of each length lie above the line $n - 1$. A consistent c.e. theory $T \supseteq \mathsf{Q}$ proves "$C(x) > L$" only below the line $L_T$. Above it every true statement "$C(x) > L_T$" is unprovable in $T$.
+The values of $C(x)$ against $n = |x|$. They lie below the line $n + c$, and more than half of the strings of each length lie on or above the line $n - 1$. A consistent c.e. theory $T \supseteq \mathsf{Q}$ proves "$C(x) > L$" only below the line $L_T$. Above it every true statement "$C(x) > L_T$" is unprovable in $T$.
 :::
 
 ## Two kinds of incompleteness

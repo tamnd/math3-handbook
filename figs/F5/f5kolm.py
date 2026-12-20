@@ -98,9 +98,9 @@ def flips(n):
     return bits[:n]
 
 
-# ---------------------------------------------------------------------------------------------- Omega of V
+# ---------------------------------------------------------------------------------------------- Omega of H
 def weight_exp(e):
-    """The length of the program code(str_of(e)) of V for P_e, so its weight is 2 to minus this."""
+    """The length of the program code(str_of(e)) of H for P_e, so its weight is 2 to minus this."""
     return 2 * len(str_of(e)) + 1
 
 
@@ -116,7 +116,7 @@ def halt_time(e, limit):
 
 
 def omega_stages(stages):
-    """The lower approximations Omega_{V, s} for s = 0, ..., stages: the sum of 2^-(2|str(e)| + 1) over the e < s whose
+    """The lower approximations Omega_{H, s} for s = 0, ..., stages: the sum of 2^-(2|str(e)| + 1) over the e < s whose
     program P_e halts within s steps on the empty input (OmegaStages in omega.go), as exact fractions."""
     from fractions import Fraction
     enter = {}
@@ -150,6 +150,6 @@ def crossings(delta, w, start_state="q0", limit=10 ** 6):
     return seqs, t, heads
 
 
-def pal_word(x, n):
+def pal_word(x):
     """The palindrome x 0^(2n) x reversed, of length 4n when |x| = n."""
     return x + "0" * (2 * len(x)) + x[::-1]

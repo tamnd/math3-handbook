@@ -40,7 +40,7 @@ return CountRow{N: n, C: c, Short: len(seen), Bound: 1<<(n-c) - 1}
 `Count` runs the algorithm for every $n \le 16$ and $c \le n$, and the test checks each count against the bound and against `DescribeD`. For $n = 16$ and $c = 0$ it finds $256$ strings, the strings $uu$ with $|u| = 8$, against the bound $65535$. So $65280$ of the $65536$ strings of length $16$ have $C_D(x) \ge 16$. For $c = 4$ it finds $16$ strings, the strings $u^4$ with $|u| = 4$, against the bound $4095$. @fig:kolm-counting shows both sides.
 
 ::: figure fig:kolm-counting {fig=f5-kolm-counting width=1.0}
-Left: the $7$ strings of length less than $3$ and the $8$ strings of length $3$. Even if every short program printed a different string of length $3$, the string $111$ would be left. Right: for $n = 1, \dots, 16$, the bound $2^n - 1$ and the number of strings of length $n$ with $C_D(x) < n$, from `Count`, on a scale of powers of $2$.
+Left: the $7$ strings of length less than $3$ and the $8$ strings of length $3$. Even if every short program printed a different string of length $3$, the string $111$ would be left. Right: for $n = 1, \dots, 16$, the bound $2^n - 1$ and the number of strings of length $n$ with $C_D(x) < n$, from `Count`, where it is not zero, on a scale of powers of $2$.
 :::
 
 So a string drawn by $n$ fair coin flips is $c$-incompressible with probability more than $1 - 2^{-c}$. Kolmogorov proposed to call the incompressible strings random [@kolmogorov1965]. A pattern that a program can find, such as many more $0$s than $1$s, gives a short description.
