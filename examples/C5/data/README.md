@@ -43,7 +43,7 @@ The programs in `examples/C5` and `figs/C5` read the files in this folder. Each 
 - Source: the Breast Cancer Wisconsin (Diagnostic) data set of the UCI Machine Learning Repository (Street, Wolberg and Mangasarian 1993), file `wdbc.data`. DOI 10.24432/C5DW2B, https://archive.ics.uci.edu/dataset/17.
 - Licence: CC BY 4.0.
 - Size: 569 rows, 212 malignant and 357 benign.
-- One row: one tumour, with an id, the diagnosis `M` or `B`, and 30 measurements of the cell nuclei. These are the mean, the standard error and the largest value of 10 quantities.
+- One row: one tumour, with an id, the diagnosis `M` or `B`, and 30 measurements of the cell nuclei. These are the mean, the standard error and the mean of the three largest values of 10 quantities.
 - Changes: a header row was added, with the names of the file `wdbc.names`.
 - Note: the 30 measurements separate the two classes by a hyperplane, so the logistic fits of Chapter 5 use the 10 columns that end in `_mean`.
 - Chapters: 5 and 11.

@@ -110,7 +110,7 @@ Stirling's formula gives $\Gamma(d/2 + 1) \ge (d/(2e))^{d/2}$ for large $d$, so 
 ::: solution exr:dmx-star
 The triangles are of two kinds. For the centre and two leaves the sides are 1, 1 and 2, and $2 \le 1 + 1$. For three leaves the sides are 2, 2 and 2. So the triangle inequality holds.
 
-Suppose that points $c, a_1, a_2, a_3$ in $\mathbb{R}^k$ have these distances. Then $\lVert a_1 - a_2 \rVert = 2 = \lVert a_1 - c \rVert + \lVert c - a_2 \rVert$. Equality in the triangle inequality of the Euclidean norm holds only when $a_1 - c$ and $c - a_2$ point in the same direction, so $c$ lies on the segment from $a_1$ to $a_2$ at distance 1 from both, and $c = \frac12(a_1 + a_2)$. In the same way $c = \frac12(a_1 + a_3)$. Hence $a_2 = a_3$, against $\lVert a_2 - a_3 \rVert = 2$.
+Suppose that points $c, a_1, a_2, a_3$ in $\mathbb{R}^k$ have these distances. Then $\lVert a_1 - a_2 \rVert = 2 = \lVert a_1 - c \rVert + \lVert c - a_2 \rVert$. Equality in the triangle inequality of the Euclidean norm holds only when $a_1 - c$ and $c - a_2$ point in the same direction. So $c$ lies on the segment from $a_1$ to $a_2$ at distance 1 from both, and $c = \frac12(a_1 + a_2)$. In the same way $c = \frac12(a_1 + a_3)$. Hence $a_2 = a_3$, against $\lVert a_2 - a_3 \rVert = 2$.
 :::
 
 ::: hint exr:dmx-schoenberg
@@ -134,10 +134,13 @@ In grams the mass has the largest variance by far, and the first direction is th
 :::
 
 ::: solution exr:dmx-lean
-For real matrices the conjugate transpose $X^{\mathsf H}$ is the transpose, and `simpa` makes this rewrite.
+For real matrices the conjugate transpose $X^{\mathsf H}$ is the transpose, and `simpa` makes this rewrite. The lemma needs the real numbers as a star ordered ring, and the second import gives this instance.
 
 ```lean
 import Mathlib.LinearAlgebra.Matrix.PosDef
+import Mathlib.Algebra.Order.Star.Real
+
+open Matrix
 
 example {n p : ℕ} (X : Matrix (Fin n) (Fin p) ℝ) : (Xᵀ * X).PosSemidef := by
   simpa using Matrix.posSemidef_conjTranspose_mul_self X

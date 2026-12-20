@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.83pt" height="164.08pt" viewBox="0 0 290.83 164.08">
-<!-- figure c5-dmx-missing from figs/C5/c5-dmx-missing.py, function missing; no label -->
-<metadata id="m3-figure">{"name": "c5-dmx-missing", "source": "figs/C5/c5-dmx-missing.py", "function": "missing", "labels": [], "sha256": "1dbebe289ae526b435d259856fdb4e58a8b4aced66c39d8402c86038c592eb23", "alt": "A scatter plot of cars with weight from 1600 to 5100 pounds across and horsepower from 46 to 230 up. The grey points rise from light, weak cars to heavy, strong cars. Six accent points sit on a dashed horizontal line at 104.5, at weights from 1835 to 3035, above the grey cars of the same weight."}</metadata>
+<!-- figure c5-dmx-missing from figs/C5/c5-dmx-missing.py, function missing; fig:dmx-missing -->
+<metadata id="m3-figure">{"name": "c5-dmx-missing", "source": "figs/C5/c5-dmx-missing.py", "function": "missing", "labels": ["fig:dmx-missing"], "sha256": "1dbebe289ae526b435d259856fdb4e58a8b4aced66c39d8402c86038c592eb23", "alt": "A scatter plot of cars with weight from 1600 to 5100 pounds across and horsepower from 46 to 230 up. The grey points rise from light, weak cars to heavy, strong cars. Six accent points sit on a dashed horizontal line at 104.5, at weights from 1835 to 3035, above the grey cars of the same weight."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

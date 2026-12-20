@@ -25,7 +25,7 @@ def opening(c):
     c.axes(30, 62, 168, 235, xlabel=r"\text{bill (mm)}", ylabel=r"\text{flipper (mm)}",
            xticks=[35, 40, 45, 50, 55, 60], yticks=[180, 200, 220], origin=(30, 168), zero="", over=1.2)
     for x, s in zip(X, SP):
-        mark(c, (x[0], x[2]), PENGUIN_SPECIES.index(s), 0.25)
+        mark(c, (x[0], x[2]), PENGUIN_SPECIES.index(s), 0.2, 0.75)
     c.text((34.5, 207), "Adelie", color="series1", size="footnotesize")
     c.text((56.5, 186), "Chinstrap", color="series2", size="footnotesize")
     c.text((40.5, 226), "Gentoo", color="series3", size="footnotesize")

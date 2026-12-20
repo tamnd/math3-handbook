@@ -2,7 +2,7 @@
 title: The curse of dimensionality
 ---
 
-The penguins live in $\mathbb{R}^4$, a digit image in $\mathbb{R}^{64}$, and a gene expression profile in $\mathbb{R}^{20000}$. Pictures in the plane guide our thinking about distances, and in high dimensions several of these pictures are wrong. R. Bellman called the trouble the **curse of dimensionality** [@bellman1961]. He meant that a grid with 10 points along each axis has $10^d$ points, so filling a space with data takes a number of items that grows exponentially with $d$. This section shows two more faces of the curse.
+The penguins live in $\mathbb{R}^4$, a digit image in $\mathbb{R}^{64}$, and a gene expression profile in $\mathbb{R}^{20000}$. Pictures in the plane guide our thinking about distances, and in high dimensions several of these pictures are wrong. R. Bellman called the trouble the **curse of dimensionality** [@bellman1961]. He meant that a grid with 10 points along each axis has $10^d$ points, so filling a space with data takes a count of items that grows exponentially with $d$. This section shows two more faces of the curse.
 
 ## Most of a cube is in its corners
 

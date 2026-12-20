@@ -28,7 +28,7 @@ ALT = ("An 11 by 11 grid of coloured cells for the correlations of the wine meas
 @figure("c5-dmx-correlation", size=(FULL, 3.2), aspect="equal", alt=ALT)
 def correlation(c):
     for j in range(P):
-        c.text((-0.15, -j), f"{j + 1} {LABELS[j]}", pos="left", size="footnotesize")
+        c.text((-0.6, -j), f"{j + 1} {LABELS[j]}", pos="left", size="footnotesize")
         c.text((j, 0.75), str(j + 1), size="footnotesize")
         for k in range(P):
             r = R[j, k]

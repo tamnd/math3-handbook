@@ -1,11 +1,12 @@
 """C5, Chapter 1, fig:dmx-scatter-matrix. The scatterplot matrix of the four body measurements of the 342 penguins.
-Below the diagonal, panel (j, k) plots variable k across and variable j up, each scaled to its range, with one mark
-for each species as in fig:dmx-opening. The diagonal names the variables with their ranges, and above it each cell
-gives the sample correlation. The program checks the six correlations: -0.24, 0.66, 0.60, -0.58, -0.47 and 0.87."""
+Below the diagonal, panel (j, k) plots variable k across and variable j up, each scaled to its range, with one small
+filled mark for each species: Adelie dots, Chinstrap triangles, Gentoo squares. The diagonal names the variables with
+their ranges, and above it each cell gives the sample correlation. The program checks the six correlations: -0.24,
+0.66, 0.60, -0.58, -0.47 and 0.87."""
 
 import numpy as np
 
-from _dmx import PENGUIN_SPECIES, mark, penguins
+from _dmx import PENGUIN_SPECIES, penguins
 from mhb.figlib import WIDE, figure
 
 X, SP = penguins()
@@ -20,8 +21,21 @@ CELL, GAP = 1.0, 0.08
 
 ALT = ("A 4 by 4 grid of cells for bill length, bill depth, flipper length and body mass. The diagonal cells name "
        "the variables and their ranges. The six cells below the diagonal are scatter plots of the 342 birds with "
-       "three marks for the species. The six cells above give the correlations, from -0.58 to 0.87. Flipper length "
-       "and body mass lie close to a line.")
+       "a dot, a triangle or a square for the species. The six cells above give the correlations, from -0.58 to "
+       "0.87. Flipper length and body mass lie close to a line.")
+
+
+# Half the size of a mark in cell units, across and up: about 1.1 pt, for cells about 1.06 in wide and 0.85 in high.
+MX, MY = 0.0145, 0.018
+SHAPES = [[(np.cos(t), np.sin(t)) for t in np.arange(6) * np.pi / 3],
+          [(0, 1.15), (-1.0, -0.6), (1.0, -0.6)],
+          [(-0.85, -0.85), (0.85, -0.85), (0.85, 0.85), (-0.85, 0.85)]]
+
+
+def mark(c, p, k):
+    """A small filled mark for species k: a dot (a hexagon at this size), a triangle or a square. Each is one short
+    filled path, which keeps the file small with 2052 marks."""
+    c.polygon([(p[0] + MX * x, p[1] + MY * y) for x, y in SHAPES[k]], fill=f"series{k + 1}", color=None)
 
 
 def at(j, k, u, v):
@@ -45,4 +59,4 @@ def scatter_matrix(c):
                 c.text(at(j, k, 0.5, 0.5), f"{R[j, k]:.2f}".replace("-", "$-$"), size="small")
             else:
                 for u, s in zip(U, SP):
-                    mark(c, at(j, k, 0.04 + 0.92 * u[k], 0.04 + 0.92 * u[j]), PENGUIN_SPECIES.index(s), 0.012)
+                    mark(c, at(j, k, 0.04 + 0.92 * u[k], 0.04 + 0.92 * u[j]), PENGUIN_SPECIES.index(s))

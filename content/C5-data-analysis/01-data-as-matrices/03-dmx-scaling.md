@@ -21,7 +21,7 @@ Let $S$ be the sample covariance matrix of $X$, with positive diagonal. The **sa
 $$ R = D_s^{-1} S D_s^{-1} , \qquad r_{jk} = \frac{s_{jk}}{s_j s_k} . $$
 :::
 
-Its entry $r_{jk}$ is the sample version of the [[correlation]] of P1, and it lies in $[-1, 1]$ by the Cauchy–Schwarz inequality for the columns of $X_c$. The diagonal of $R$ is all ones. For the penguins, with the columns in the order bill length, bill depth, flipper length and body mass,
+Its entry $r_{jk}$ is the sample version of the [[correlation]] of P1, and it lies in $[-1, 1]$ by the Cauchy-Schwarz inequality for the columns of $X_c$. The diagonal of $R$ is all ones. For the penguins, with the columns in the order bill length, bill depth, flipper length and body mass,
 $$ R = \begin{bmatrix} 1 & -0.235 & 0.656 & 0.595 \\ -0.235 & 1 & -0.584 & -0.472 \\ 0.656 & -0.584 & 1 & 0.871 \\ 0.595 & -0.472 & 0.871 & 1 \end{bmatrix} . $$
 The strongest pair is the flipper and the mass, with $r_{34} = 0.871$.
 

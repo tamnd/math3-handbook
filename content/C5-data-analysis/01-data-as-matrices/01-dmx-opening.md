@@ -43,7 +43,7 @@ A few facts about the rows matter later.
 - The iris file is the corrected copy of Fisher's table in the UCI repository, the file of A1 Chapter 14 [@bezdek1999].
 - Of the 344 penguins, 342 have all four body measurements and 333 also have the sex.
 - Old Faithful comes from the R package MASS. At night the observers recorded some durations only as short, medium or long, and the file codes them as 2, 3 and 4 minutes. Every use of the durations keeps the 221 eruptions with a measured duration.
-- The breast cancer data has 212 malignant and 357 benign tumours. Its 30 columns are the mean, the standard error and the largest value of 10 quantities.
+- The breast cancer data has 212 malignant and 357 benign tumours. Its 30 columns are the mean, the standard error and the mean of the three largest values of 10 quantities.
 - The digits are the 1797 test images of Alpaydin and Kaynak, as counts of 8 by 8 blocks and as binary bitmaps of 32 by 32 pixels.
 - Six of the 398 cars of Auto MPG lack the horsepower (@sec:dmx-missing).
 - The karate club is Zachary's network of 34 members and 78 ties, as NetworkX distributes it. It has no weights.

@@ -9,7 +9,7 @@ Before we fit a model, we look at the data. A plot shows clusters, outliers, cur
 A [[scatter-plot|scatter plot]] shows two columns. The scatterplot matrix shows all $p(p - 1)/2$ pairs, in a $p \times p$ grid whose panel in row $j$ and column $k$ plots column $k$ across and column $j$ up. @fig:dmx-scatter-matrix shows the four penguin measurements.
 
 ::: figure fig:dmx-scatter-matrix {fig=c5-dmx-scatter-matrix width=0.95}
-The scatterplot matrix of the four measurements of the 342 penguins, with one mark for each species as in @fig:dmx-opening. Below the diagonal each panel plots two variables, each scaled to its range. The diagonal names the variables with their ranges, and above it each cell gives the sample correlation of the pair.
+The scatterplot matrix of the four measurements of the 342 penguins, with Adelie birds as dots, Chinstrap birds as triangles and Gentoo birds as squares. Below the diagonal each panel plots two variables, each scaled to its range. The diagonal names the variables with their ranges, and above it each cell gives the sample correlation of the pair.
 :::
 
 The panel of bill length and bill depth holds a surprise. Over all birds the correlation is $-0.235$, so longer bills seem to be shallower. Within each species it is positive: 0.391 for Adelie, 0.654 for Chinstrap and 0.643 for Gentoo. The Gentoo penguins have long and shallow bills, and they pull the overall correlation below 0. A correlation over a mixture of groups can have the opposite sign to the correlation inside every group. This is [Simpson's paradox]{.idx}, and the remedy is to look at the groups. The bill depth and the body mass show the same effect, with $-0.472$ overall and 0.576, 0.604 and 0.719 within the species.
@@ -36,7 +36,7 @@ Six pairs have $\lvert r \rvert > 0.5$. The fixed acidity correlates with the ci
 
 ## A plot is a projection
 
-Each panel of a scatterplot matrix is a projection of the $n$ points of $\mathbb{R}^p$ onto a coordinate plane. A projection maps distinct points to the same place, and two items far apart in $\mathbb{R}^p$ can lie on top of each other in every panel. Clusters can hide in this way. No plane shows everything when $p > 2$, but some planes show more than others. Chapter 3 chooses the plane that keeps the most variance, which is spanned by the first two principal directions (@thm:best-subspace), and @sec:dmx-scaling showed that its answer depends on the scaling of the columns.
+Each panel of a scatterplot matrix is a projection of the $n$ points of $\mathbb{R}^p$ onto a coordinate plane. A projection maps distinct points to the same place, and two items far apart in $\mathbb{R}^p$ can lie on top of each other in every panel. Clusters can hide in this way. No plane shows everything when $p > 2$, but some planes show more than others. Chapter 3 chooses the plane that keeps the most variance, the span of the first two principal directions (@thm:best-subspace). @sec:dmx-scaling showed that its answer depends on the scaling of the columns.
 
 This chapter has left out much. Tukey's book gives the stem and leaf display, the box plot and many ways to re-express a column. Robust estimates of a whole covariance matrix, as the minimum covariance determinant, protect the Mahalanobis distance against outliers. Multiple imputation fills each hole several times and so accounts for the uncertainty of the fill. Data that comes as a graph, as the karate club, needs other tools, and Chapter 9 gives them.
 

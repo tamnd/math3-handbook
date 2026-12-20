@@ -98,18 +98,19 @@ def whiten(X):
     return np.linalg.solve(L, (X - X.mean(0)).T).T
 
 
-def cross(c, p, s, color):
-    """A cross of half width s at p, the mark of the third series."""
+def cross(c, p, s, t, color):
+    """A cross of half width s and half height t at p, the mark of the third series. With aspect="auto" the units
+    across and up differ, and t = s would give a flat cross."""
     x, y = p
-    c.segment((x - s, y - s), (x + s, y + s), color=color, width=0.5)
-    c.segment((x - s, y + s), (x + s, y - s), color=color, width=0.5)
+    c.segment((x - s, y - t), (x + s, y + t), color=color, width=0.5)
+    c.segment((x - s, y + t), (x + s, y - t), color=color, width=0.5)
 
 
-def mark(c, p, k, s):
-    """The mark of series k + 1: a filled dot, a hollow dot, or a cross of half width s."""
+def mark(c, p, k, s, t):
+    """The mark of series k + 1: a filled dot, a hollow dot, or a cross of half width s and half height t."""
     if k == 0:
         c.point(p, color="series1", r=1.0)
     elif k == 1:
         c.point(p, color="series2", hollow=True, r=1.3)
     else:
-        cross(c, p, s, "series3")
+        cross(c, p, s, t, "series3")
