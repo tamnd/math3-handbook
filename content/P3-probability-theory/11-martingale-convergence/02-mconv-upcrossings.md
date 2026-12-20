@@ -63,7 +63,7 @@ The process $1 - H$ is predictable with values in $\{0, 1\}$, so $((1 - H) \cdot
 $$ (b - a) \, \mathbb{E}\big[U_n[a, b]\big] \le \mathbb{E}\big[(H \cdot Y)_n\big] \le \mathbb{E}[Y_n - Y_0] . \qquad \square $$
 :::
 
-This is the **upcrossing inequality**. The bound depends on the end point $X_n$ only. For the fair walk with $a = 0$ and $b = 2$, the bound at $n = 100$ is $\frac12 \mathbb{E}[S_{100}^+] = \frac14 \mathbb{E}\lvert S_{100} \rvert = 1.9897$, from the value $7.9589$ of Chapter 10. The Go function `WalkUpcrossings` runs $200\,000$ walks with seed $4$ and finds the mean $1.9875$. The walk moves in steps of $1$, so it never overshoots $a$ or $b$, and the bound is almost an equality. For $[-2, 2]$ the mean is $0.7445$ against the bound $1.2648$, since a walk from $0$ must first fall to $-2$.
+This is the **upcrossing inequality**. The bound depends on the end point $X_n$ only. For the fair walk with $a = 0$ and $b = 2$, the bound at $n = 100$ is $\frac12 \mathbb{E}[S_{100}^+] = \frac14 \mathbb{E}\lvert S_{100} \rvert = 1.9897$, from the value $7.9589$ of Chapter 10. The Go function `WalkUpcrossings` runs $200\,000$ walks with seed $4$ and finds the mean $1.9875$. Here the bound is an equality. The walk moves in steps of $1$, so it never overshoots $a$ or $b$, and at an even time an open trade ends at a point $\le 0$. For $[-2, 2]$ the mean is $0.7445$ against the bound $\frac14 \big(\mathbb{E}[(S_{100} + 2)^+] - 2\big) = 0.7648$.
 
 ::: check chk:mconv-upcrossings
 1. Count the upcrossings of $[0, 1]$ by $0, 2, -1, 1, 1, 0, 3, 1$.

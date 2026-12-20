@@ -82,5 +82,5 @@ For the urn, let $\tau$ be the first time with $M_n \ge \frac34$, and $\tau = \i
 ::: check chk:mconv-ui
 1. Is the martingale $X_n = \prod_{k \le n} \xi_k$ with i.i.d. $\xi_k = 0$ or $2$, each with the probability $\frac12$, uniformly integrable? Is it closed?
 2. Why does each bounded martingale converge in $L^1$?
-3. For the walk stopped at $1$, which of the three statements of @thm:mconv-ui fails first?
+3. For the walk stopped at $1$, which of the three statements of @thm:mconv-ui hold?
 :::

@@ -129,8 +129,9 @@ func Upcrossings(x []float64, a, b float64) int {
 // endregion
 
 // WalkUpcrossings runs runs fair walks of n steps from 0 and returns the mean
-// number of upcrossings of [a, b] and Doob's bound E[(S_n - a)^+] / (b - a),
-// which it computes exactly from the binomial law.
+// number of upcrossings of [a, b] and Doob's bound
+// (E[(S_n - a)^+] - (-a)^+) / (b - a), which it computes exactly from the
+// binomial law.
 func WalkUpcrossings(rng *rand.Rand, n int, a, b float64, runs int) (mean, bound float64) {
 	path := make([]float64, n+1)
 	total := 0
@@ -152,7 +153,7 @@ func WalkUpcrossings(rng *rand.Rand, n int, a, b float64, runs int) (mean, bound
 			bound += v * math.Exp(lchoose(n, j)-float64(n)*math.Ln2)
 		}
 	}
-	return float64(total) / float64(runs), bound / (b - a)
+	return float64(total) / float64(runs), (bound - math.Max(-a, 0)) / (b - a)
 }
 
 // StoppedWalk runs runs fair walks from 0, stopped at the first visit to 1,

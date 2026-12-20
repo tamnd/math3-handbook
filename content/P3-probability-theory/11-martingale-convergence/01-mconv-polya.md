@@ -8,7 +8,7 @@ and $(M_n)$ is a martingale with values in $[0, 1]$.
 
 ## The law of the draws
 
-Take a sequence of $n$ draws with $k$ red. The $i$-th red draw comes when the urn holds $r + i - 1$ red balls, and the $j$-th blue draw when it holds $b + j - 1$ blue balls. The numbers of balls run through $r + b, \ldots, r + b + n - 1$ in each order. So the sequence has the probability
+Take a sequence of $n$ draws with $k$ red. The $i$-th red draw comes when the urn holds $r + i - 1$ red balls, and the $j$-th blue draw when it holds $b + j - 1$ blue balls. The numbers of balls run through $r + b, \ldots, r + b + n - 1$ whatever the order of the draws. So the sequence has the probability
 $$ \frac{r (r + 1) \cdots (r + k - 1) \cdot b (b + 1) \cdots (b + n - k - 1)}{(r + b)(r + b + 1) \cdots (r + b + n - 1)} = \frac{B(r + k, \, b + n - k)}{B(r, b)} , $$
 where $B(x, y) = \Gamma(x) \Gamma(y) / \Gamma(x + y)$ is the beta function. It depends on $k$ only, so the draws are exchangeable, and
 $$ \mathbb{P}(R_n = r + k) = \binom{n}{k} \frac{B(r + k, \, b + n - k)}{B(r, b)} , \qquad k = 0, \ldots, n . $$ {#eq:mconv-beta-binomial}
@@ -55,7 +55,7 @@ The Go test checks that @eq:mconv-beta-binomial sums to $1$ and is uniform for $
 From @eq:mconv-beta-binomial, the law of $M_n$ tends to the beta law $\beta_{r,b}$ (@prop:mconv-polya). This says nothing about one run. Independent uniform variables $U_1, U_2, \ldots$ converge in law, and yet no path converges. The coin of @eq:mconv-mixture suggests more. Given $\Theta = \theta$, the strong law gives $R_n / n \to \theta$, so we expect $M_n \to \Theta$ along each run. @sec:mconv-doob proves the convergence from the martingale property, with no coin, and @prop:mconv-polya finds the law of the limit.
 
 ::: check chk:mconv-polya
-1. The urn holds $2$ red balls and $1$ blue ball. Find the probability that the first three draws are red, blue, red, and check it with @eq:mconv-beta-binomial.
+1. The urn holds $2$ red balls and $1$ blue ball. Find the probability that the first three draws are red, blue, red, and check it with the formula for one sequence.
 2. For $r = b = 1$, find $\mathbb{P}(M_2 = \frac12)$.
 3. Why are the draws of the urn not independent?
 :::

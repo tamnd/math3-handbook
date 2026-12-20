@@ -56,7 +56,9 @@ func TestUpcrossings(t *testing.T) {
 		}
 	}
 	m, bound := WalkUpcrossings(newRNG(4), 100, 0, 2, 200_000)
-	if m > bound {
+	// For a = 0 and even n the bound is an equality, so allow the noise of
+	// the sample mean.
+	if m > bound+0.02 {
 		t.Fatalf("mean %g above bound %g", m, bound)
 	}
 	near(t, "bound", bound, 7.9589/4, 1e-4)

@@ -32,7 +32,7 @@ HEIGHT = COUNT / (len(LAST) * W)
 assert np.abs(HEIGHT - 1).max() < 0.25 and abs(LAST.mean() - 0.5) < 0.01
 TIMES = list(range(0, 50)) + list(range(50, N + 1, 10))
 
-ALT = ("Two panels. (a) Twenty curves for the fraction of red balls. Each one moves a lot in the first draws and "
+ALT = ("Two panels. (a) Twenty curves for the fraction of red balls. Each one moves widely in the first draws and "
        "then flattens out at its own level between 0 and 1. (b) A histogram of the final fractions with roughly "
        "equal bars, under a flat line at height 1.")
 

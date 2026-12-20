@@ -2,6 +2,58 @@
 title: Solutions
 ---
 
+## Check yourself
+
+::: answer chk:mconv-polya
+1. Red has the probability $\frac23$, then blue $\frac14$ from $(3, 1)$, then red $\frac35$ from $(3, 2)$, so the sequence has the probability $\frac23 \cdot \frac14 \cdot \frac35 = \frac{1}{10}$. The formula for one sequence with $r = 2$, $b = 1$, $n = 3$ and $k = 2$ gives $B(4, 2) / B(2, 1) = \frac{1}{20} / \frac12 = \frac{1}{10}$. The three orders together give $\mathbb{P}(R_3 = 4) = \frac{3}{10}$, as in @eq:mconv-beta-binomial.
+2. $M_2 = \frac12$ means one red draw in two, so $\mathbb{P}(R_2 = 2) = \frac13$.
+3. Each draw changes the urn. For $r = b = 1$ the second draw is red with the probability $\frac23$ given a red first draw, but with the probability $\frac12$ in all.
+:::
+
+::: answer chk:mconv-upcrossings
+1. The path rises from $0$ to $2$, falls to $-1$, rises to $1$, falls to $0$ and rises to $3$. That is $3$ upcrossings.
+2. Here $b - a = 1$ and $(X_n + \frac12)^+ \le \frac32$, so $\mathbb{E}\big[U_n[-\frac12, \frac12]\big] \le \frac32$ for each $n$.
+3. During the last open trade, $X$ can fall far below $a$, and this loss has no bound. For $Y$ the open trade has gained $Y_n \ge 0$, so the bound holds with no loss term.
+:::
+
+::: answer chk:mconv-doob
+1. No. $\mathbb{E}\lvert S_n \rvert$ grows like $\sqrt{2n / \pi}$, so it is not bounded. The walk does not converge, since each step changes it by $1$.
+2. $(X_n)$ is a nonnegative martingale (@prop:mart-examples), so it converges almost surely by @prop:mconv-supermartingale. Since $\log \xi_1 \le \xi_1 - 1$, the strong law gives $\frac1n \log X_n \to \mathbb{E}[\log \xi_1] < 0$. So $\log X_n \to -\infty$ and $X_n \to 0$.
+3. The walk reaches $1$ almost surely, so $X_\infty = 1$ and $\mathbb{E}[X_\infty] = 1 \ne 0$. The convergence is not in $L^1$. The few walks that have not stopped are far below $0$, and they keep the mean at $0$.
+:::
+
+::: answer chk:mconv-ui
+1. $X_n = 2^n$ with the probability $2^{-n}$ and $X_n = 0$ otherwise. So $X_n \to 0$ almost surely, while $\mathbb{E}[X_n] = 1$. The convergence is not in $L^1$, so by @thm:mconv-ui the martingale is not uniformly integrable and not closed.
+2. If $\lvert X_n \rvert \le c$, then $\mathbb{E}[\lvert X_n \rvert ; \lvert X_n \rvert > K] = 0$ for $K \ge c$. So the martingale is uniformly integrable, and it converges in $L^1$ by @thm:mconv-ui.
+3. None of them holds. $X_n \to 1$ almost surely, but $\mathbb{E}[X_n] = 0$, so statement 2 fails. Then statements 1 and 3 fail too, since the three are equivalent.
+:::
+
+::: answer chk:mconv-levy-upward
+1. $\mathcal{D}_1$ has the atoms $[0, \frac12)$ and $[\frac12, 1)$. On the first, $\mathbb{E}[U^2 \mid \mathcal{D}_1] = 2 \int_0^{1/2} u^2 \, du = \frac{1}{12}$. On the second, it is $2 \int_{1/2}^1 u^2 \, du = \frac{7}{12} = 0.583333$, the value at $U = 0.7$.
+2. Then $\mathcal{F}_\infty = \mathcal{F}_0$, and the theorem says that the constant sequence $\mathbb{E}[X \mid \mathcal{F}_0]$ converges to itself. It says nothing new.
+3. For the $f$ that are constant on each dyadic interval of length $2^{-N}$, up to a null set. These are the $f$ measurable for $\mathcal{D}_N$.
+:::
+
+::: answer chk:mconv-zero-one
+1. After a blue draw the urn holds $1$ red and $2$ blue balls, so $M_\infty$ has the density $\beta_{1,2}(\theta) = 2(1 - \theta)$. Then $\mathbb{P}(A \mid \mathcal{F}_1) = \int_{1/2}^1 2(1 - \theta) \, d\theta = \frac14$.
+2. No. $A$ is a tail event, so it is independent of $\mathcal{F}_n = \sigma(X_1, \ldots, X_n)$. Then $\mathbb{P}(A \mid \mathcal{F}_n) = \mathbb{P}(A)$, which is $0$ or $1$.
+3. Here $\mathcal{F}_\infty = \sigma(X_1)$ and $\mathbb{P}(A \mid \mathcal{F}_n) = \mathbb{P}(A \mid X_1)$ for each $n$. This equals $1_A$ exactly when $A$ agrees almost surely with an event of $\sigma(X_1)$: $\emptyset$, $\Omega$, $\{X_1 = 1\}$ or $\{X_1 = 0\}$.
+:::
+
+::: answer chk:mconv-backward
+1. The outcomes with $S_3 = 1$ are $100$, $010$ and $001$, each with the probability $\frac18$. $X_1 = 1$ in one of them, so $\mathbb{E}[X_1 \mid S_3 = 1] = \frac13$.
+2. A backward martingale is $X_n = \mathbb{E}[X_0 \mid \mathcal{G}_n]$, closed by its first term, so @prop:mconv-cexp-ui applies. A forward martingale need not have a variable that closes it, as the walk stopped at $1$ shows.
+3. In the claim that $(X_k, S_n)$ and $(X_1, S_n)$ have the same law. A swap of $X_1$ and $X_k$ leaves the law of the sequence unchanged only when the $X_k$ are independent with one law.
+:::
+
+::: answer chk:mconv-likelihood
+1. $g_k(1) = 1 + 2\varepsilon_k$ and $g_k(0) = 1 - 2\varepsilon_k$, so $\rho_k = \frac12 \sqrt{1 + 2\varepsilon_k} + \frac12 \sqrt{1 - 2\varepsilon_k} = 1 - \frac12 \varepsilon_k^2 + O(\varepsilon_k^4)$. So $\prod_k \rho_k > 0$ exactly when $\sum_k \varepsilon_k^2 < \infty$.
+2. Each $g_k = 1$, so $L_n = 1$ and $L_\infty = 1$.
+3. $M_n \to 0$ almost surely but not in $L^1$, so $(M_n)$ is not uniformly integrable. Its mean sits on rare paths where $M_n$ is large. Fatou's lemma gives only $\mathbb{E}[M_\infty] \le 1$.
+:::
+
+## Exercises
+
 ::: solution exr:mconv-urn-one-two
 1. By @prop:mconv-polya, $M_\infty$ has the density $\beta_{1,2}(\theta) = 2(1 - \theta)$, so $\mathbb{E}[M_\infty] = \int_0^1 2\theta(1 - \theta) \, d\theta = \frac13$.
 2. $\int_{1/2}^1 2(1 - \theta) \, d\theta = \frac14$.

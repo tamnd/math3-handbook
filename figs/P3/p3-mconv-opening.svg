@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.82pt" height="155.08pt" viewBox="0 0 373.82 155.08">
 <!-- figure p3-mconv-opening from figs/P3/p3-mconv-opening.py, function opening; fig:mconv-opening -->
-<metadata id="m3-figure">{"name": "p3-mconv-opening", "source": "figs/P3/p3-mconv-opening.py", "function": "opening", "labels": ["fig:mconv-opening"], "sha256": "46aef3d39c47d96d4b9f33687d66cabc297c7d15227ba4d21d7563c7451bfa81", "alt": "Two panels. (a) Twenty curves for the fraction of red balls. Each one moves a lot in the first draws and then flattens out at its own level between 0 and 1. (b) A histogram of the final fractions with roughly equal bars, under a flat line at height 1."}</metadata>
+<metadata id="m3-figure">{"name": "p3-mconv-opening", "source": "figs/P3/p3-mconv-opening.py", "function": "opening", "labels": ["fig:mconv-opening"], "sha256": "a99ce07bb6e940fed12ebd601681ee10e1fcfd6f913b35c039c179c2015db2c7", "alt": "Two panels. (a) Twenty curves for the fraction of red balls. Each one moves widely in the first draws and then flattens out at its own level between 0 and 1. (b) A histogram of the final fractions with roughly equal bars, under a flat line at height 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

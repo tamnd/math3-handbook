@@ -23,7 +23,7 @@ Let $\xi_1, \xi_2, \ldots$ be independent with $\xi_k \ge 0$ and $\mathbb{E}[\xi
 :::
 
 ::: proof
-$(M_n)$ is a nonnegative martingale (@prop:mart-examples), so it converges almost surely by @prop:mconv-supermartingale. By Jensen's inequality $\rho_k \le \sqrt{\mathbb{E}[\xi_k]} = 1$, so the products $\prod_{k \le n} \rho_k$ decrease to $\rho = \prod_k \rho_k$. If some $\rho_k = 0$, then $\xi_k = 0$ almost surely and $M_n = 0$ for $n \ge k$. So let each $\rho_k > 0$, and let $N_n = \prod_{k \le n} \sqrt{\xi_k} / \rho_k$. This is a nonnegative martingale by part 3 of @prop:mart-examples, with $\mathbb{E}[N_n^2] = \prod_{k \le n} \rho_k^{-2}$.
+$(M_n)$ is a nonnegative martingale (@prop:mart-examples), so it converges almost surely by @prop:mconv-supermartingale. By Jensen's inequality $\rho_k \le \sqrt{\mathbb{E}[\xi_k]} = 1$, so the products $\prod_{k \le n} \rho_k$ decrease to $\rho = \prod_k \rho_k$. Each $\rho_k > 0$, since $\xi_k \ge 0$ and $\mathbb{E}[\xi_k] = 1$, so $\xi_k$ is not almost surely $0$. Let $N_n = \prod_{k \le n} \sqrt{\xi_k} / \rho_k$. This is a nonnegative martingale by part 3 of @prop:mart-examples, with $\mathbb{E}[N_n^2] = \prod_{k \le n} \rho_k^{-2}$.
 
 1. Now $\mathbb{E}[N_n^2] \le \rho^{-2}$, so by @prop:mconv-lp, $\mathbb{E}[\sup_n N_n^2] \le 4 \rho^{-2}$. Since $M_n = N_n^2 \prod_{k \le n} \rho_k^2 \le N_n^2$, the family $(M_n)$ is dominated by an integrable variable, and it is uniformly integrable (@prop:pexp-bounded-lp-ui). @thm:mconv-ui gives the convergence in $L^1$, so $\mathbb{E}[M_\infty] = \lim_n \mathbb{E}[M_n] = 1$.
 2. $N_n$ converges almost surely to a finite limit by @prop:mconv-supermartingale. So $\sqrt{M_n} = N_n \prod_{k \le n} \rho_k \to 0$ almost surely.
@@ -41,7 +41,7 @@ Let $\mathbb{P}$ and $\mathbb{Q}$ be two laws on $\mathbb{R}^{\mathbb{N}}$ under
 :::
 
 ::: proof
-Let $\mathcal{F}_n = \sigma(X_1, \ldots, X_n)$. Under $\mathbb{P}$, the factors $\xi_k = g_k(X_k)$ are independent with $\mathbb{E}[\xi_k] = 1$ and $\mathbb{E}\sqrt{\xi_k} = \rho_k$. For $A \in \mathcal{F}_n$, $\mathbb{Q}(A) = \mathbb{E}_{\mathbb{P}}[L_n ; A]$, since both sides are the product law of the first $n$ coordinates.
+Let $\mathcal{F}_n = \sigma(X_1, \ldots, X_n)$. Under $\mathbb{P}$, the factors $\xi_k = g_k(X_k)$ are independent with $\mathbb{E}[\xi_k] = 1$ and $\mathbb{E}\sqrt{\xi_k} = \rho_k$. For $A \in \mathcal{F}_n$, $\mathbb{Q}(A) = \mathbb{E}_{\mathbb{P}}[L_n ; A]$, since both sides are the product law of the first $n$ coordinates. This identity also makes $(L_n)$ a martingale for $(\mathcal{F}_n)$ under $\mathbb{P}$, since $\mathbb{E}_{\mathbb{P}}[L_{n+1} ; A] = \mathbb{Q}(A) = \mathbb{E}_{\mathbb{P}}[L_n ; A]$ for $A \in \mathcal{F}_n$.
 
 1. By @thm:mconv-kakutani, $L_n \to L_\infty$ in $L^1(\mathbb{P})$, so $L_n = \mathbb{E}_{\mathbb{P}}[L_\infty \mid \mathcal{F}_n]$ by @thm:mconv-ui. So $\mathbb{Q}(A) = \mathbb{E}_{\mathbb{P}}[L_\infty ; A]$ for $A$ in the π-system $\bigcup_n \mathcal{F}_n$. Both sides are probability measures in $A$, so they agree on the product σ-algebra (N6, @thm:salg-pi-lambda).
 2. By @thm:mconv-kakutani, $L_n \to 0$ $\mathbb{P}$-almost surely. Under $\mathbb{Q}$, the factors $1/g_k(X_k)$ are independent with the mean $\int g_k^{-1} \, d\nu_k = 1$ and $\int g_k^{-1/2} \, d\nu_k = \rho_k$. So $1/L_n \to 0$ $\mathbb{Q}$-almost surely, by the theorem again. The event $\{L_n \to 0\}$ has the probability $1$ under $\mathbb{P}$ and $0$ under $\mathbb{Q}$.
