@@ -102,11 +102,11 @@ The file `cities.csv` lists 20 large cities on six continents with their latitud
 
 It is not. The matrix $B$ has 10 positive eigenvalues, 9 negative ones and the zero eigenvalue for $\mathbf{1}$. By @thm:eym-torgerson no points in any $\mathbb{R}^k$ have these distances. The two largest eigenvalues hold 75.07 percent of the sum of the positive ones, and the three largest hold 95.42 percent. The test `TestCities` checks the signs and the share 75.07 percent.
 
+@fig:eym-cities draws the configuration $Y_2$. The continents appear in their places, but the map distorts. The plane cannot hold a sphere, so the method squeezes some pairs and stretches others. London and Lagos lie 5020 km apart on the Earth and only 668 km apart on the map. Sydney and Auckland, 2156 km apart, land 3575 km apart. In the right panel most pairs lie near the line of equality, and the squeezed ones fall far below it.
+
 ::: figure fig:eym-cities {fig=c5-eym-cities width=0.95}
 Classical scaling of the 20 cities from their squared great-circle distances on a sphere of radius 6371 km. Left: the configuration $Y_2$ in the plane, with the names. Right: the 190 distances in the plane against the great-circle distances, with the line of equality. London and Lagos, 5020 km apart, land 668 km apart. Sydney and Auckland, 2156 km apart, land 3575 km apart.
 :::
-
-@fig:eym-cities draws the configuration $Y_2$. The continents appear in their places, but the map distorts. The plane cannot hold a sphere, so the method squeezes some pairs and stretches others. London and Lagos lie 5020 km apart on the Earth and only 668 km apart on the map. Sydney and Auckland, 2156 km apart, land 3575 km apart. In the right panel most pairs lie near the line of equality, and the squeezed ones fall far below it.
 
 The chord distances, the straight lines through the Earth between the cities, behave differently. They are distances of points in $\mathbb{R}^3$. So $B$ has rank 3, and classical scaling in dimension 3 gives back the distances to $10^{-9}$ km.
 

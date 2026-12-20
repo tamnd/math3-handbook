@@ -16,11 +16,11 @@ The reconstruction of row $i$ from $k$ components is $\hat x_i = \bar x + V_k V_
 
 The loading vectors are the principal directions of A1. The word loading stresses that $v_{lj}$ says how much variable $l$ weighs in component $j$. Some books scale the loadings by $\sqrt{\lambda_j}$, and @sec:eym-beyond meets that scaling in the biplot. Each $v_j$ is fixed only up to its sign when the $\sigma_j$ are distinct. A program fixes the sign, for example by making the entry of largest modulus positive, and then turns $u_j$ with it.
 
+@fig:eym-mean-loadings draws the loadings of the digits as images. The first loading is dark in the middle column and light at the left and right edges. An image with a high first score has ink in the middle and little at the sides, like a one. The second loading is dark at the top and light in the lower middle. The later loadings show finer patterns, and they hold less variance.
+
 ::: figure fig:eym-mean-loadings {fig=c5-eym-mean-loadings width=0.95}
 The mean digit $\bar x$ (left) and the first six loadings $v_1, \dots, v_6$ of the digits, each drawn as an image of 8 by 8 pixels. The mean runs from white (0) to black (16), and a loading from white ($-0.4$) through grey (0) to black ($0.4$). The variances of the six components are 179.01, 163.72, 141.79, 101.10, 69.51 and 59.11.
 :::
-
-@fig:eym-mean-loadings draws the loadings of the digits as images. The first loading is dark in the middle column and light at the left and right edges. An image with a high first score has ink in the middle and little at the sides, like a one. The second loading is dark at the top and light in the lower middle. The later loadings show finer patterns, and they hold less variance.
 
 ::: proposition prop:eym-reconstruction-error (Error of the reconstruction)
 Let $1 \le k < r$, and let $A_k$ be the truncated SVD of rank $k$ of $A = X_c$ (@eq:svdc-ak). Then $X_c V_k V_k^{\mathsf T} = A_k$, and
@@ -33,11 +33,11 @@ Since $V^{\mathsf T} V_k$ is the $r \times k$ matrix with the identity on top an
 
 This is @thm:best-subspace again, with the reconstruction in place of the projection. The relative error of the whole data is $\lVert X_c - A_k \rVert_F / \lVert X_c \rVert_F$. Its square is the share of the variance that the first $k$ components do not hold.
 
+@fig:eym-reconstruction rebuilds one zero. Its first score is $-1.26$, small against its second score $-21.27$. So one component gives back almost the mean digit, and two components already draw the ring. With 20 components the error is a quarter of the distance from the mean.
+
 ::: figure fig:eym-reconstruction {fig=c5-eym-reconstruction width=0.95}
 The first image of the digits, a zero (left), and its reconstructions $\hat x$ from $k = 1, 2, 5, 10$ and 20 components. The relative errors $\lVert x - \hat x \rVert / \lVert x - \bar x \rVert$ are 1.00, 0.74, 0.48, 0.38 and 0.26. The first two scores of the image are $-1.26$ and $-21.27$.
 :::
-
-@fig:eym-reconstruction rebuilds one zero. Its first score is $-1.26$, small against its second score $-21.27$. So one component gives back almost the mean digit, and two components already draw the ring. With 20 components the error is a quarter of the distance from the mean.
 
 ## Why the program uses the SVD
 

@@ -14,11 +14,11 @@ A **biplot** draws the $n$ points $g_i$ and the $p$ arrows $h_j$ in one plane. K
 $$ \lVert Z - G H^{\mathsf T} \rVert_F^2 = (n - 1)(\lambda_3 + \lambda_4) = 161.54 , $$
 which is 11.84 percent of $\lVert Z \rVert_F^2 = 341 \cdot 4$.
 
+Since $Z^{\mathsf T} Z / (n - 1)$ is the correlation matrix $R$, we have $H H^{\mathsf T} \approx R$. Each $h_j$ has length at most 1, and $h_j$ holds the correlations of variable $j$ with the two scores. In @fig:eym-penguins the arrows of flipper length and body mass almost coincide. Their inner product 0.870 is close to the correlation 0.871. For the bills the picture is worse: the inner product is $-0.134$ against the correlation $-0.235$, because much of their variation lies in the dropped components.
+
 ::: figure fig:eym-penguins {fig=c5-eym-penguins width=0.85}
 The biplot of the 342 standardized penguins: each bird at $g_i$, with one mark for each species, and each variable as an arrow $h_j$. The loadings are $v_1 = (0.455, -0.400, 0.576, 0.548)$ and $v_2 = (0.597, 0.798, 0.002, 0.084)$ for bill length, bill depth, flipper length and body mass. The arrows are $(0.755, 0.525)$, $(-0.664, 0.701)$, $(0.956, 0.002)$ and $(0.910, 0.074)$. The two components hold 88.16 percent of the variance.
 :::
-
-Since $Z^{\mathsf T} Z / (n - 1)$ is the correlation matrix $R$, we have $H H^{\mathsf T} \approx R$. Each $h_j$ has length at most 1, and $h_j$ holds the correlations of variable $j$ with the two scores. In @fig:eym-penguins the arrows of flipper length and body mass almost coincide. Their inner product 0.870 is close to the correlation 0.871. For the bills the picture is worse: the inner product is $-0.134$ against the correlation $-0.235$, because much of their variation lies in the dropped components.
 
 The first axis is size: flipper, mass and bill length point right, and the large Gentoo birds sit there. The second axis is the bill. Bill length and depth both point up, and the Chinstrap birds, with long bills of large depth, sit at the top. So the second component, which Kaiser's rule and parallel analysis drop, separates a species. A rule for $k$ answers one question, and a biplot may answer another.
 
