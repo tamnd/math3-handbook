@@ -4715,8 +4715,8 @@
     en: distribution on a manifold
     vi: phân bố trên đa tạp
   forms:
-    en: [distribution, distributions, plane field, field of planes]
-    vi: [phân bố]
+    en: [distributions on a manifold, tangent distribution, tangent distributions, plane field, plane fields, field of planes]
+    vi: [các phân bố trên đa tạp]
   home: G4/11-frobenius/01-frb-plane-fields
   prerequisites: [tangent-bundle, vector-bundle, vector-field-on-manifold]
 - id: integral-manifold
@@ -4742,8 +4742,8 @@
     en: integrable distribution
     vi: phân bố khả tích
   forms:
-    en: [integrable]
-    vi: [khả tích]
+    en: [integrable distributions]
+    vi: [các phân bố khả tích]
   home: G4/11-frobenius/02-frb-involutive
   prerequisites: [distribution-on-manifold, integral-manifold]
 - id: contact-structure
@@ -4778,8 +4778,8 @@
     en: leaf of a foliation
     vi: lá của phân lá
   forms:
-    en: [leaf, leaves]
-    vi: [lá]
+    en: [leaves of a foliation, leaf of the foliation, leaves of the foliation]
+    vi: [các lá của phân lá]
   home: G4/11-frobenius/04-frb-foliations
   prerequisites: [foliation, integral-manifold]
 - id: reeb-foliation

@@ -43,7 +43,7 @@ title: Solutions
 ## Exercises
 
 ::: solution exr:frb-contact-forms
-For the first, $d\theta = -dx \wedge dy + dy \wedge dx = -2 \, dx \wedge dy$ and $\theta \wedge d\theta = -2 \, dx \wedge dy \wedge dz$. For the second, $d\theta = -dx \wedge dy$ and $\theta \wedge d\theta = -dx \wedge dy \wedge dz$. Both are contact forms. In polar coordinates $x \, dy - y \, dx = r^2 \, d\phi$, and a rotation about the $z$-axis adds a constant to $\phi$ and keeps $r$ and $z$. So it keeps the second form.
+For the first, $d\theta = -dx \wedge dy + dy \wedge dx = -2 \, dx \wedge dy$ and $\theta \wedge d\theta = -2 \, dx \wedge dy \wedge dz$. For the second, $d\theta = -dx \wedge dy$ and $\theta \wedge d\theta = -dx \wedge dy \wedge dz$. Both are contact forms. In polar coordinates $x \, dy - y \, dx = r^2 \, d\varphi$, and a rotation about the $z$-axis adds a constant to $\varphi$ and keeps $r$ and $z$. So it keeps the second form.
 :::
 
 ::: solution exr:frb-sphere-rank
@@ -81,7 +81,7 @@ With $f = g = u$ both sides of @eq:frb-compatibility are $u$. Along $x$, $u(x, 0
 :::
 
 ::: solution exr:frb-two-forms
-For $X$, $Y$ in $\mathcal{D}$, @eq:dfm-invariant-formula gives $d\theta^a(X, Y) = -\theta^a([X, Y])$. So $\mathcal{D}$ is involutive if and only if each $d\theta^a$ vanishes on $\mathcal{D}_p$ at each $p$. Take a basis of $T_pM$ whose dual basis has $e^{n-1} = \theta^1_p$ and $e^n = \theta^2_p$. Write $d\theta^a_p = \sum_{i < j < n-1} c^a_{ij} \, e^i \wedge e^j + \rho^a$, where each term of $\rho^a$ contains $e^{n-1}$ or $e^n$. Then $d\theta^a$ vanishes on $\mathcal{D}_p$ if and only if all $c^a_{ij} = 0$. Also $d\theta^a \wedge \theta^1 \wedge \theta^2 = \sum c^a_{ij} \, e^i \wedge e^j \wedge e^{n-1} \wedge e^n$, which is $0$ under the same condition. When it holds, $d\theta^a = \rho^a = \beta^a_1 \wedge \theta^1 + \beta^a_2 \wedge \theta^2$, which is @eq:frb-differential-ideal.
+For $X$, $Y$ in $\mathcal{D}$, @eq:dfm-invariant-formula gives $d\theta^a(X, Y) = -\theta^a([X, Y])$. So $\mathcal{D}$ is involutive if and only if each $d\theta^a$ vanishes on $\mathcal{D}_p$ at each $p$. Take a basis of $T_pM$ whose dual basis has $e^{n-1} = \theta^1_p$ and $e^n = \theta^2_p$. Write $d\theta^a_p = \sum_{i < j < n-1} c^a_{ij} \, e^i \wedge e^j + \rho^a$, where each term of $\rho^a$ contains $e^{n-1}$ or $e^n$. Then $d\theta^a$ vanishes on $\mathcal{D}_p$ if and only if all $c^a_{ij} = 0$. Also $d\theta^a \wedge \theta^1 \wedge \theta^2 = \sum c^a_{ij} \, e^i \wedge e^j \wedge e^{n-1} \wedge e^n$, since each term of $\rho^a$ dies in the product. The $4$-covectors $e^i \wedge e^j \wedge e^{n-1} \wedge e^n$ with $i < j < n - 1$ are independent, so this sum is $0$ exactly when all $c^a_{ij} = 0$. So both conditions of the exercise say the same thing. When it holds, $d\theta^a = \rho^a = \beta^a_1 \wedge \theta^1 + \beta^a_2 \wedge \theta^2$, which is @eq:frb-differential-ideal.
 :::
 
 ::: solution exr:frb-leaf-space

@@ -14,7 +14,7 @@ A flat chart. (a) The integral surfaces $u = c \, e^{xy}$ of the planes $du = yu
 Let $\mathcal{D}$ be a distribution of rank $k$ on $M$. A chart $(U, (x^i))$ is flat for $\mathcal{D}$ when $\mathcal{D}_q$ is spanned by $\partial/\partial x^1, \dots, \partial/\partial x^k$ at $q$, for each $q \in U$.
 :::
 
-In a flat chart the slices $x^{k+1} = c^{k+1}, \dots, x^n = c^n$ are integral manifolds. So a distribution with a flat chart at each point is integrable. On $\mathbb{R}^3 \setminus \{0\}$ the spherical angles and the radius, in this order, give flat charts for the planes $p^\perp$.
+In a flat chart the slices $x^{k+1} = c^{k+1}, \dots, x^n = c^n$ are integral manifolds. So a distribution with a flat chart at each point is integrable. On $\mathbb{R}^3 \setminus \{0\}$ the spherical angles and the radius, in this order, give flat charts for the planes $p^\perp$ away from the $z$-axis, and after a rotation near it.
 
 ::: theorem thm:frb-frobenius (The Frobenius theorem)
 For a distribution $\mathcal{D}$ of rank $k$ on $M$ the following are equivalent.
@@ -33,7 +33,7 @@ Let $k \ge 2$, and assume the result for rank $k - 1$. Take a local frame $X_1, 
 
 Step 1: $\mathcal{D}$ does not change along $y^1$. In the chart $X_1$ is constant, so $[X_1, X_j] = \partial X_j / \partial y^1$, the derivative of each component. Its component along $\partial/\partial y^1$ is $\partial(X_j y^1)/\partial y^1 = 0$. By involutivity $[X_1, X_j] = \sum_l c_j^l X_l$ with smooth $c_j^l$, and applying both sides to $y^1$ gives $c_j^1 = 0$. So for $j \ge 2$
 $$ \frac{\partial X_j}{\partial y^1} = \sum_{l \ge 2} c_j^l X_l . $$ {#eq:frb-frame-ode}
-Fix $u = (y^2, \dots, y^n)$, and let $W(t)$ be the $n \times (k-1)$ matrix with the columns $X_2, \dots, X_k$ at $(t, u)$. Then @eq:frb-frame-ode says $W' = W C$, with $C(t)$ the matrix $(c_j^l)$. Let $\Phi$ solve $\Phi' = \Phi C$ with $\Phi(0) = I$. Then $\Phi(t)$ is invertible, and $W(0)\Phi(t)$ solves the same linear equation as $W$ with the same value at $t = 0$. So $W(t) = W(0)\Phi(t)$, and the columns of $W(t)$ span the same space as those of $W(0)$.
+Fix $u = (y^2, \dots, y^n)$, and let $W(t)$ be the $n \times (k-1)$ matrix with the columns $X_2, \dots, X_k$ at $(t, u)$. Then @eq:frb-frame-ode says $W' = W C$, with $C(t)$ the matrix $(c_j^l)$. Let $\Phi$ solve $\Phi' = \Phi C$ with $\Phi(0) = I$. Then $\Phi(t)$ is invertible: $(\det\Phi)' = \operatorname{tr} C \det\Phi$ and $\det\Phi(0) = 1$, so $\det\Phi(t)$ is the exponential of the integral of $\operatorname{tr} C$, which is not $0$. And $W(0)\Phi(t)$ solves the same linear equation as $W$ with the same value at $t = 0$. So $W(t) = W(0)\Phi(t)$, and the columns of $W(t)$ span the same space as those of $W(0)$.
 
 Step 2: a distribution on a slice. Let $V = (-\varepsilon, \varepsilon)^{n-1}$, with the coordinates $u$. By Step 1 the span $\mathcal{E}_u$ of $X_2, \dots, X_k$ at $(t, u)$ does not depend on $t$. It lies in the span of $\partial/\partial y^2, \dots, \partial/\partial y^n$, so it is a distribution of rank $k - 1$ on $V$, with the local frame $X_2(0, u), \dots, X_k(0, u)$. It is involutive. Fields $Y$, $Z$ in $\mathcal{E}$ on $V$ extend to $U$ without dependence on $y^1$, and then they lie in $\mathcal{D}$. Their bracket in $U$ is the extension of their bracket in $V$. It lies in $\mathcal{D}$ and has no component along $\partial/\partial y^1$, so it lies in the span of $X_2, \dots, X_k$, which is $\mathcal{E}$.
 

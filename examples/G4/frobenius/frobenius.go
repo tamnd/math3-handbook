@@ -61,7 +61,7 @@ func FormInvolutive(theta forms.Form) bool {
 // region parking
 
 // Drive and Steer are the two motions of the car on R^2 x S^1 with the coordinates (x, y, phi):
-// drive is cos phi d/dx + sin phi d/dy and steer is d/dphi.
+// drive is V = cos phi d/dx + sin phi d/dy and steer is S = d/dphi.
 func Drive(p []float64) []float64 { return []float64{math.Cos(p[2]), math.Sin(p[2]), 0} }
 
 // Steer turns the car in place.
@@ -76,13 +76,13 @@ func DriveFlow(p []float64, t float64) []float64 {
 func SteerFlow(p []float64, t float64) []float64 { return []float64{p[0], p[1], p[2] + t} }
 
 // Park returns the gap of the four moves drive t, steer t, drive -t, steer -t from p. By @prop:vff-bracket-gap it
-// is t^2 [D, S](p) + O(t^3), and [D, S] = sin phi d/dx - cos phi d/dy is the sideways motion.
+// is t^2 [V, S](p) + O(t^3), and [V, S] = sin phi d/dx - cos phi d/dy is the sideways motion.
 func Park(p []float64, t float64) []float64 {
 	q := SteerFlow(DriveFlow(SteerFlow(DriveFlow(p, t), t), -t), -t)
 	return []float64{q[0] - p[0], q[1] - p[1], q[2] - p[2]}
 }
 
-// Sideways returns [D, S](p) = (sin phi, -cos phi, 0).
+// Sideways returns [V, S](p) = (sin phi, -cos phi, 0).
 func Sideways(p []float64) []float64 { return []float64{math.Sin(p[2]), -math.Cos(p[2]), 0} }
 
 // endregion

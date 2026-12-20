@@ -32,7 +32,7 @@ for c in CS:
             assert abs(u * math.exp(-x * y) - c) < 1e-12
     SURF.append(P)
 FLAT = [np.array([[[x, y, Z * c] for y in XS] for x in XS]) for c in CS]
-COLS = ("series1", "series2", "series3", "series4", "series1")
+COLS = ("series1", "series2", "series3", "series4", "series5")
 ALT = ("Two panels in space over a square. On the left, five stacked curved sheets, each bent like a saddle "
        "and the upper ones bent more, never touching each other. On the right, the same five sheets flattened "
        "into five parallel horizontal planes.")

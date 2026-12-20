@@ -2,7 +2,8 @@
 
 The foliation of R^3 minus 0 by spheres. (a) The spheres of radius 0.5, 1 and 1.5. The outer one is drawn as its
 back half, the middle one with a cap toward the eye cut away, so that the inner one shows. Small squares of the
-planes p^perp sit at points of the middle sphere. (b) A flat chart: the coordinates (u, v, r), with u the
+planes p^perp sit at points of the middle sphere. The middle sphere has a finer grid, so that the edge of the hole
+is smooth. (b) A flat chart: the coordinates (u, v, r), with u the
 longitude, v the latitude and r the radius, turn the pieces of the three spheres with |u|, |v| <= 0.6 into three
 parallel planes r = 0.5, 1, 1.5.
 
@@ -18,7 +19,8 @@ from g4kit import Scene, grid, patch, sphere, tangent_frame
 from mhb.figlib import FULL, figure
 
 RADII = (0.5, 1.0, 1.5)
-SPH = [grid(lambda u, v, r=r: sphere(u, v, r), 0, 2 * math.pi, -math.pi / 2, math.pi / 2, 24, 12) for r in RADII]
+SPH = [grid(lambda u, v, r=r: sphere(u, v, r), 0, 2 * math.pi, -math.pi / 2, math.pi / 2, n, n // 2)
+       for r, n in zip(RADII, (24, 48, 24))]
 for r in RADII:
     for u, v in ((0.3, 0.2), (2.0, -1.0), (-1.1, 0.7)):
         assert abs(np.linalg.norm(sphere(u, v, r)) - r) < 1e-12

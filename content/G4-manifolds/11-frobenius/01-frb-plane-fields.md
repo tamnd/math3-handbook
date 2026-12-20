@@ -11,14 +11,14 @@ The planes $\ker(dz - y \, dx)$. (a) Along the $x$-axis, where $y = 0$, all the 
 ## Distributions
 
 ::: definition def:frb-distribution (Distribution)
-Let $M$ be a smooth manifold of dimension $n$, and let $1 \le k \le n$. A **distribution** of rank $k$ on $M$ is a choice of a linear subspace $\mathcal{D}_p \subseteq T_pM$ of dimension $k$ at each $p \in M$, which is smooth in this sense. Each point of $M$ has a neighbourhood $U$ with smooth vector fields $X_1, \dots, X_k$ on $U$ that are a basis of $\mathcal{D}_q$ at each $q \in U$. Such fields are a local frame of $\mathcal{D}$. A vector field $X$ on an open set $U$ lies in $\mathcal{D}$ when $X_q \in \mathcal{D}_q$ for each $q \in U$.
+Let $M$ be a smooth manifold of dimension $n$, and let $1 \le k \le n$. A **distribution on a manifold** $M$, of rank $k$, is a choice of a linear subspace $\mathcal{D}_p \subseteq T_pM$ of dimension $k$ at each $p \in M$, which is smooth in this sense. Each point of $M$ has a neighbourhood $U$ with smooth vector fields $X_1, \dots, X_k$ on $U$ that are a basis of $\mathcal{D}_q$ at each $q \in U$. Such fields are a local frame of $\mathcal{D}$. A vector field $X$ on an open set $U$ lies in $\mathcal{D}$ when $X_q \in \mathcal{D}_q$ for each $q \in U$.
 :::
 
 The union of the spaces $\mathcal{D}_p$ is a subbundle of $TM$ of rank $k$, as in @sec:vbd-constructions, and each subbundle of $TM$ arises in this way. A distribution of rank $1$ is a field of lines, and one of rank $2$ is a field of planes. The word has nothing to do with the distributions of analysis.
 
 The examples of this chapter come from vector fields and from $1$-forms. A vector field $X$ with no zero spans a distribution of rank $1$. Let $\theta$ be a $1$-form on $M$ with no zero. Then $\ker\theta$ is a distribution of rank $n - 1$. To see this, write $\theta = a_1 dx^1 + \dots + a_n dx^n$ in a chart at $p$. Some $a_i(p) \ne 0$, say $a_n$, and then $a_n \ne 0$ near $p$. The fields
 $$ X_i = \frac{\partial}{\partial x^i} - \frac{a_i}{a_n} \frac{\partial}{\partial x^n} , \qquad 1 \le i \le n - 1 , $$ {#eq:frb-kernel-frame}
-are independent, since their first $n - 1$ components are those of $\partial/\partial x^i$, and $\theta(X_i) = 0$. So they are a local frame of $\ker\theta$. The same argument shows that the common kernel of $m$ independent $1$-forms is a distribution of rank $n - m$.
+are independent, since their first $n - 1$ components are those of $\partial/\partial x^i$, and $\theta(X_i) = 0$. So they are a local frame of $\ker\theta$. The same argument shows that the common kernel of $m$ independent $1$-forms is a distribution of rank $n - m$. Near each point some $m \times m$ minor of their coefficient matrix is invertible, and Cramer's rule gives a frame as above.
 
 ::: example ex:frb-four-fields (Four plane fields)
 1. On $\mathbb{R}^3$, $\ker dz$ has the global frame $\partial/\partial x$, $\partial/\partial y$.

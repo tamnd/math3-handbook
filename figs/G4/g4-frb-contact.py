@@ -51,14 +51,14 @@ def axes(s, o, L=0.7):
         e = np.zeros(3)
         e[k] = L
         s.arrow(o, o + e, color="muted", width=0.5)
-        s.ax.label(o + 1.18 * e, name, pos="center", color="muted", size="footnotesize")
+        s.ax.label(o + 1.3 * e, name, pos="center", color="muted", size="footnotesize")
 
 
 @figure("g4-frb-contact", size=(FULL, 2.3), panels=2, view=(-55, 24), share=False, alt=ALT)
 def contact(a, b):
     for ax, pts, col in ((a, A_PTS, "series1"), (b, B_PTS, "series2")):
         s = Scene(ax)
-        axes(s, (-1.4, -1.4, -0.9) if ax is b else (-2.6, -0.9, -0.6))
+        axes(s, (-1.5, -2.6, -0.9) if ax is b else (-2.6, -0.9, -0.6))
         d = np.array([1.0, 0, 0]) if ax is a else np.array([0, 1.0, 0])
         s.curve([-2.6 * d, 2.6 * d], color="ink", width=0.6, bias=-0.02)
         for p in pts:
@@ -68,5 +68,5 @@ def contact(a, b):
         s.draw()
         for p in pts:
             if ax is b:
-                ax.label(p + np.array([0.45, 0, 0]), f"y = {int(p[1])}", pos="right", size="scriptsize",
+                ax.label(p + np.array([0.45, 0.35 if p[1] == 1 else 0.0, 0]), f"y = {int(p[1])}", pos="right", size="scriptsize",
                          color="muted")

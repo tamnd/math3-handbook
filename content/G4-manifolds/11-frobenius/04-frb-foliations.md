@@ -5,13 +5,13 @@ title: Foliations
 The Frobenius theorem gives integral manifolds near each point. The spheres about $0$ show what happens when we glue them. Each sphere is an integral manifold of the planes $p^\perp$, it cannot be enlarged, and the spheres fill $\mathbb{R}^3 \setminus \{0\}$ without overlap. @fig:frb-spheres draws them. This section studies such decompositions of a manifold.
 
 ::: figure fig:frb-spheres {fig=g4-frb-spheres width=1.0}
-The foliation of $\mathbb{R}^3 \setminus \{0\}$ by spheres. (a) Three spheres about $0$, cut open, with the planes $p^\perp$ at points of the middle sphere. (b) A flat chart: the spherical angles and the radius turn a piece of the three spheres into three parallel planes.
+The foliation of $\mathbb{R}^3 \setminus \{0\}$ by spheres. (a) Three spheres about $0$, cut open, with the planes $p^\perp$ at points of the middle sphere. (b) A flat chart in longitude $u$, latitude $v$ and radius $r$: it turns a piece of the three spheres into three parallel planes.
 :::
 
 ## Leaves
 
 ::: definition def:frb-foliation (Foliation)
-A **foliation** of dimension $k$ of $M$ is a family of disjoint, connected, nonempty immersed submanifolds of dimension $k$, its **leaves**, whose union is $M$, with this property. Each point of $M$ has a chart $(U, (x^i))$ in which each leaf meets $U$ in a union of slices $x^{k+1} = c^{k+1}, \dots, x^n = c^n$.
+A **foliation** of dimension $k$ of $M$ is a family of disjoint, connected, nonempty immersed submanifolds of dimension $k$, the **leaves of the foliation**, whose union is $M$, with this property. Each point of $M$ has a chart $(U, (x^i))$ in which each leaf meets $U$ in a union of slices $x^{k+1} = c^{k+1}, \dots, x^n = c^n$.
 :::
 
 The tangent planes of the leaves of a foliation form a distribution. The charts of the definition are flat for it, so it is involutive by @thm:frb-frobenius. The converse needs the largest integral manifolds.
@@ -42,7 +42,7 @@ Let $\alpha \in \mathbb{R}$, and let $\mathcal{D}$ be the distribution on $T^2$ 
 :::
 
 ::: proof
-The image $L$ of a maximal integral curve $\gamma$ of $X$ is a connected integral manifold. Let $S$ be a connected integral manifold that meets $L$. The field $X$ is tangent to $S$, so it is a field on $S$ with no zero, and its integral curves in $S$ are integral curves of $X$ on $T^2$. So the set of points of $S$ on $L$ is open in $S$, and so is its complement. Since $S$ is connected, $S \subseteq L$. So $L$ is a leaf. The rest is @prop:vff-kronecker, together with @prop:sie-dense-line after the change of scale $t \mapsto 2\pi t$.
+The image $L$ of a maximal integral curve $\gamma$ of $X$ is a connected integral manifold. Let $S$ be a connected integral manifold that meets $L$. The field $X$ is tangent to $S$, so it is a field on $S$ with no zero, and its integral curves in $S$ are integral curves of $X$ on $T^2$. So the set of points of $S$ on $L$ is open in $S$, and so is its complement. Since $S$ is connected, $S \subseteq L$. So $L$ is a leaf. If $\alpha = a/b$ in lowest terms, $\gamma$ has period $2\pi b$ and gives an injective immersion of the circle $\mathbb{R}/2\pi b\mathbb{Z}$. Its domain is compact, so it is an embedding. The rest is @prop:vff-kronecker, together with @prop:sie-dense-line after the change of scale $t \mapsto 2\pi t$.
 :::
 
 For an irrational slope the leaf through $p$ comes back near $p$ infinitely often. A flat chart at $p$ meets it in infinitely many slices, a countable set, as @thm:frb-global-frobenius allows.

@@ -2,10 +2,10 @@ key: rashevsky1938
 type: article
 authors: [Petr Konstantinovich Rashevsky]
 title: Any two points of a totally nonholonomic space may be connected by an admissible line
-journal: Uchenye Zapiski Pedagogicheskogo Instituta imeni Libknekhta, Seriya Fiziko-Matematicheskikh Nauk
+journal: Uchenye Zapiski Moskovskogo Pedagogicheskogo Instituta imeni K. Libknekhta, Seriya Fiziko-Matematicheskaya
 volume: 2
 year: 1938
 pages: 83-94
-url: https://en.wikipedia.org/wiki/Chow%E2%80%93Rashevskii_theorem
+url: https://arxiv.org/abs/2307.03013
 open: false
 note: In Russian. Proves the connectivity theorem for distributions whose brackets span, independently of Chow.

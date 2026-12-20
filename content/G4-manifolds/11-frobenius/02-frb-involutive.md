@@ -43,7 +43,7 @@ The gap of four flows. (a) The rotation fields $L_z$ and $L_x$ lie in the planes
 ## The test with forms
 
 ::: proposition prop:frb-form-criterion (The criterion of the forms)
-Let $\theta$ be a $1$-form on $M$ with no zero. Then $\ker\theta$ is involutive if and only if $\theta \wedge d\theta = 0$. This holds if and only if, near each point, $d\theta = \beta \wedge \theta$ for a $1$-form $\beta$.
+Let $M$ have dimension $n \ge 2$, and let $\theta$ be a $1$-form on $M$ with no zero. Then $\ker\theta$ is involutive if and only if $\theta \wedge d\theta = 0$. This holds if and only if, near each point, $d\theta = \beta \wedge \theta$ for a $1$-form $\beta$.
 :::
 
 ::: proof
@@ -62,7 +62,7 @@ On a $3$-manifold $\theta \wedge d\theta$ is a multiple of a volume form in a ch
 A $1$-form $\theta$ on a $3$-manifold is a **contact form** when $\theta \wedge d\theta \ne 0$ at each point. Its field of planes $\ker\theta$ is then a **contact structure**.
 :::
 
-By @prop:frb-form-criterion a contact structure is as far from involutive as possible: no two fields in $\ker\theta$ have their bracket in $\ker\theta$ at a point where they are independent. On a manifold of dimension $2m + 1$ the condition is $\theta \wedge (d\theta)^m \ne 0$.
+By the proof of @prop:frb-form-criterion a contact structure is as far from involutive as possible, since $d\theta(X, Y) = -\theta([X, Y])$ at each point. No two fields in $\ker\theta$ have their bracket in $\ker\theta$ at a point where they are independent. On a manifold of dimension $2m + 1$ the condition is $\theta \wedge (d\theta)^m \ne 0$.
 
 ::: proposition prop:frb-contact (The contact planes)
 The $1$-form $\theta = dz - y \, dx$ on $\mathbb{R}^3$ is a contact form, with $\theta \wedge d\theta = dx \wedge dy \wedge dz$. So $\ker\theta$ is not involutive, and no surface is tangent to it near any point. The plane field $\mathcal{H}$ of @ex:frb-four-fields on $S^3$ is not involutive either.
