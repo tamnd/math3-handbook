@@ -10,7 +10,7 @@ A rational point of $C_{d_1, d_2}$ is also a real point, and a point over each f
 A curve given by polynomial equations with rational coefficients is **locally soluble** if it has a point over $\mathbb{R}$ and a point over $\mathbb{Q}_p$ for every prime $p$.
 :::
 
-The proofs of @thm:tdsc-descent-hom and @prop:tdsc-covering-point use only the field operations. So they hold over $\mathbb{R}$ and over $\mathbb{Q}_p$: the covering $C_{d_1, d_2}$ has a point over $K = \mathbb{R}$ or $K = \mathbb{Q}_p$ exactly when $(d_1, d_2)$ lies in $\delta(E(K))$, the image of the descent map over $K$. Each such image is a group.
+The proofs of @thm:tdsc-descent-hom and @prop:tdsc-covering-point use only the field operations. So they hold over $\mathbb{R}$ and over $\mathbb{Q}_p$. The covering $C_{d_1, d_2}$ has a point over $K = \mathbb{R}$ or $K = \mathbb{Q}_p$ exactly when $(d_1, d_2)$ lies in $\delta(E(K))$, the image of the descent map over $K$. Each such image is a group.
 
 ## The real test
 
@@ -63,7 +63,7 @@ The covering $C_{1,2}$ of $y^2 = x^3 - 4x$ modulo 8. Each cell is a pair of resi
 
 ## The Hasse principle
 
-A family of equations satisfies the **Hasse principle** if each locally soluble member has a rational point. For conics it holds. Legendre's theorem @thm:dio-legendre says that $ax^2 + by^2 + cz^2 = 0$ has a rational point when the signs are mixed and some numbers are squares modulo $|a|$, $|b|$ and $|c|$. These conditions are the real point and the $p$-adic points, written as congruences.
+A family of equations satisfies the **Hasse principle** if each locally soluble member has a rational point. For conics it holds. By Legendre's result @thm:dio-legendre, $ax^2 + by^2 + cz^2 = 0$ has a rational point when the signs are mixed and some numbers are squares modulo $|a|$, $|b|$ and $|c|$. These conditions are the real point and the $p$-adic points, written as congruences.
 
 A 2-covering is not a conic, but the intersection of two quadrics. For such curves the Hasse principle can fail. When it fails, the local tests leave a candidate whose covering has no rational point, and descent cannot decide the rank. @sec:tdsc-selmer measures this failure.
 
@@ -76,7 +76,7 @@ Input: distinct integers $e_1$, $e_2$, $e_3$.
 
 1. List the candidates $(d_1, d_2)$ of @thm:tdsc-image-finite, and the set $S$.
 2. Real test. Keep $(d_1, d_2)$ if some real $x$ with $f(x) \geq 0$ gives the signs of $d_1$ and $d_2$ to $\phi_1$ and $\phi_2$.
-3. For each $p \in S \cup \{2\}$, compute $\delta(E(\mathbb{Q}_p))$: try points with $x = a p^j$ for small integers $a$ and $j$, test $f(x)$ for a square by @prop:tdsc-local-test, and close the images under products until the group has 4 or 8 elements.
+3. For each $p \in S \cup \{2\}$, compute $\delta(E(\mathbb{Q}_p))$. Try points with $x = a p^j$ for small integers $a$ and $j$, and test $f(x)$ for a square by @prop:tdsc-local-test. Close the images under products until the group has 4 or 8 elements.
 4. Keep $(d_1, d_2)$ if its classes in $\mathbb{Q}_p^\times/\mathbb{Q}_p^{\times 2}$ lie in $\delta(E(\mathbb{Q}_p))$ for every $p$ of step 3.
 5. Return the kept pairs.
 :::

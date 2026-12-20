@@ -2,7 +2,7 @@
 title: The descent map
 ---
 
-Doubling a point is easy. Halving one is the hard direction: given $P$, is there a rational $Q$ with $2Q = P$? This section builds a map that answers the question with square roots alone.
+Doubling a point is easy. Halving one is the hard direction: given $P$, is there a rational $Q$ with $2Q = P$? This section builds a map that answers the question with nothing more than square roots.
 
 ## Square classes
 
