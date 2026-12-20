@@ -79,6 +79,14 @@ func Arithmetize(p regm.Program, limit int, input ...int) (*Arith, bool) {
 	for 1<<(K-1) <= need {
 		K++
 	}
+	return FromRun(p, tr, K), true
+}
+
+// FromRun builds the numbers of prop:mrdp-register in base B = 2^K from a
+// list of configurations tr, step 0 first. The list need not be a run of p:
+// the tests use this to feed Check numbers that come from no run.
+func FromRun(p regm.Program, tr []regm.Config, K int) *Arith {
+	n, s := len(p), len(tr)-1
 	B := pow(bi(2), K)
 	digits := func(f func(c regm.Config) int) *big.Int {
 		v := bi(0)
@@ -106,7 +114,7 @@ func Arithmetize(p regm.Program, limit int, input ...int) (*Arith, bool) {
 		}
 	}
 	// endregion arithmetize
-	return a, true
+	return a
 }
 
 // Masked reports a ≼ b: every binary digit 1 of a is a digit 1 of b.
@@ -136,6 +144,9 @@ func (a *Arith) Check(p regm.Program, input ...int) []string {
 	Bs := pow(B, a.S)
 	Bs1 := mul(Bs, B)
 	need(B.Cmp(pow(bi(2), a.K)) == 0 && h.Cmp(bi(int64(n+1))) > 0, "(1) base")
+	for j, x := range input {
+		need(h.Cmp(bi(int64(x))) > 0, "(1) x_%d < B/2", j+1)
+	}
 	need(add(bi(1), mul(sub(B, bi(1)), I)).Cmp(Bs1) == 0, "(2) I")
 	for j := range a.R {
 		need(Masked(a.R[j], mul(h1, I)), "(3) R_%d", j)

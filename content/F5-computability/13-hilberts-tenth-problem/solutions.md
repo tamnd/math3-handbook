@@ -25,13 +25,13 @@ title: Solutions
 ::: answer chk:mrdp-exponential
 1. Equation (7), with $t \equiv j \pmod{4y}$ from $b \equiv 1 \pmod{4y}$ in (5). Equation (6), with $s \equiv x_j \pmod u$ from $b \equiv a \pmod u$ in (5).
 2. Yes: $5 = 101_2$ and $13 = 1101_2$. Indeed $\binom{13}{5} = 1287$ is odd.
-3. The digits $\binom{n}{i}$ must be smaller than the base, or carries mix them, and they can be close to $2^n$.
+3. The digits $\binom{n}{i}$ must be smaller than the base, or carries mix them, and they can be up to $2^n$.
 :::
 
 ::: answer chk:mrdp-bounded
 1. Every prime $p \le Q$ divides $Q! = t$, and no prime divides both $t$ and $1 + kt$.
 2. $288 = 15 \cdot 19 + 3$.
-3. The proof needs one $Q$ that bounds $|P|$ at all the witnesses and exceeds them. Without $u$ there is no such $Q$. @cor:mrdp-bounded brings $u$ back as an unknown.
+3. It needs one $Q$ that exceeds $u$ and bounds $|P|$ at all the witnesses, so that the remainders modulo each $p > Q$ are witnesses $x_i \le u$. Without $u$ there is no such $Q$. @cor:mrdp-bounded then drops the bound by making $u$ an unknown.
 :::
 
 ::: answer chk:mrdp-theorem
@@ -71,7 +71,7 @@ Induction on $n$ with $x_{n + 1} = 2a x_n - x_{n - 1}$. Modulo $a - 1$, $2a \equ
 :::
 
 ::: solution exr:mrdp-power-two
-$a$ is not a power of $2$ exactly when $a = 0$ or $a$ has an odd factor at least $3$, that is, $a = (2x + 3)(y + 1)$. The powers of $2$ are $\{ a : \exists k \, a = 2^k \}$, Diophantine by @thm:mrdp-exponential and @prop:mrdp-closure.
+$a$ is not a power of $2$ exactly when $a = 0$ or $a$ has an odd factor at least $3$. So the set is $\{ 0 \} \cup \{ (2x + 3)(y + 1) : x, y \in \mathbb{N} \}$, a union of two Diophantine sets. The powers of $2$ are $\{ a : \exists k \, a = 2^k \}$, Diophantine by @thm:mrdp-exponential and @prop:mrdp-closure.
 :::
 
 ::: solution exr:mrdp-primes-bounded
@@ -99,9 +99,9 @@ $p(x_1, \dots, x_k) = 0$ has a solution in $\mathbb{N}$ exactly when $p(x_1 - 1,
 :::
 
 ::: solution exr:mrdp-matiyasevich1970
-The identity holds at $n = 0$, and the value at $n + 1$ is $F_{n + 2} F_n - F_{n + 1}^2$, minus the value at $n$. For the solutions use induction on $y$. If $y \le 1$, they are $(0, 1)$ and $(1, 1)$. If $y \ge 2$, then $1 \le x < y$, and $y > 2x$ would give $y(y - x) - x^2 > x^2 \ge 1$. So $(y - x, x)$ is a solution with $y - x \le x < y$, equal to $(F_n, F_{n + 1})$, and $(x, y) = (F_{n + 1}, F_{n + 2})$.
+The identity holds at $n = 0$, and the value at $n + 1$ is $F_{n + 2} F_n - F_{n + 1}^2$, which equals minus the value at $n$. For the solutions use induction on $y$. If $y \le 1$, they are $(0, 1)$ and $(1, 1)$. If $y \ge 2$, then $1 \le x < y$, and $y > 2x$ would give $y(y - x) - x^2 > x^2 \ge 1$. So $(y - x, x)$ is a solution with $y - x \le x < y$, equal to $(F_n, F_{n + 1})$, and $(x, y) = (F_{n + 1}, F_{n + 2})$.
 
-With $Q = \left(\begin{smallmatrix} 1 & 1 \\ 1 & 0 \end{smallmatrix}\right)$, $Q^n = F_n Q + F_{n - 1} \mathrm{Id}$, so $Q^{nl} \equiv F_{n - 1}^l \mathrm{Id} + l F_{n - 1}^{l - 1} F_n Q \pmod{F_n^2}$ and $F_{nl} \equiv l F_{n - 1}^{l - 1} F_n$. As in part 4 of @prop:mrdp-congruences, $F_n \mid F_m$ gives $m = nl$ for $n \ge 3$. Then $F_n^2 \mid F_m$ gives $F_n \mid l F_{n - 1}^{l - 1}$, so $F_n \mid l$.
+With $Q = \left(\begin{smallmatrix} 1 & 1 \\ 1 & 0 \end{smallmatrix}\right)$, $Q^n = F_n Q + F_{n - 1} \mathrm{Id}$, so $Q^{nl} \equiv F_{n - 1}^l \mathrm{Id} + l F_{n - 1}^{l - 1} F_n Q \pmod{F_n^2}$ and $F_{nl} \equiv l F_{n - 1}^{l - 1} F_n$. As in part 4 of @prop:mrdp-congruences, $F_n \mid F_m$ gives $m = nl$ for $n \ge 3$. Write $m = qn + r$ with $0 \le r < n$. If $q \ge 1$, the addition formula $F_{i + j} = F_i F_{j + 1} + F_{i - 1} F_j$ gives $F_m = F_{qn} F_{r + 1} + F_{qn - 1} F_r$. Here $F_n \mid F_{qn}$, and $\gcd(F_{qn}, F_{qn - 1}) = 1$ by the identity, so $F_n \mid F_r$. This holds for $q = 0$ too, and $F_r < F_n$ forces $r = 0$. Then $F_n^2 \mid F_m$ gives $F_n \mid l F_{n - 1}^{l - 1}$, so $F_n \mid l$.
 :::
 
 ::: solution exr:mrdp-davis1973
@@ -109,8 +109,7 @@ If $p = rs$ with $1 < r < p$, then $r \mid (p - 1)!$. If $p$ is prime, no factor
 :::
 
 ::: solution exr:mrdp-compute
-1. `CheckPell` finds no failure. It checks the equation, the bounds, the addition formulas, parts 1, 3, 4 and 5 of @prop:mrdp-congruences and @prop:mrdp-step-down, for every index up to $50$.
-
+1. `CheckPell` finds no failure. It checks the equation, the bounds, the addition formulas and parts 1, 3 and 4 of @prop:mrdp-congruences for every index up to $50$, and part 5 and @prop:mrdp-step-down modulo $x_m$ for $m \le 12$.
 2. `Check` passes for every even input, and $s = 3x/2 + 1$: each two decrements take three steps, and the last test of line 1 takes one.
 3. Condition (9) for $R_1$ fails, since the digits no longer follow the run.
 :::

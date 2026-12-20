@@ -50,7 +50,7 @@ Let $a \ge 2$ and $n, t \ge 0$.
 2. If $b \ge 2$ and $a \equiv b \pmod c$, then $x_n(a) \equiv x_n(b)$ and $y_n(a) \equiv y_n(b) \pmod c$.
 3. If $1 \le m \le a$, then $x_n - y_n (a - m) \equiv m^n \pmod{2am - m^2 - 1}$.
 4. If $n \ge 1$, then $y_n \mid y_t$ exactly when $n \mid t$, and $y_n^2 \mid y_t$ implies $y_n \mid t$.
-5. If $n \ge 1$ and $0 \le j \le 2n$, then $x_{2n \pm j} \equiv -x_j$ and $x_{4n \pm j} \equiv x_j \pmod{x_n}$.
+5. If $n \ge 1$, then $x_{2n + j} \equiv -x_j$ and $x_{4n + j} \equiv x_j \pmod{x_n}$ for every $j \ge 0$, and $x_{2n - j} \equiv -x_j$ and $x_{4n - j} \equiv x_j \pmod{x_n}$ for $0 \le j \le 2n$.
 :::
 
 ::: proof
@@ -58,7 +58,7 @@ For parts 1 to 3, both sides take the same values at $n = 0$ and $n = 1$, and bo
 
 For part 4, if $t = n l$ then $y_n \mid y_{nl}$ by induction on $l$, from $y_{n(l + 1)} = x_n y_{nl} + x_{nl} y_n$. Conversely, let $y_n \mid y_t$, and write $t = q n + r$ with $0 \le r < n$. Then $y_t = x_r y_{qn} + x_{qn} y_r$, so $y_n \mid x_{qn} y_r$. A prime dividing $y_n$ and $x_{qn}$ would divide $y_{qn}$ and $x_{qn}$, so $y_n \mid y_r$. As $y_r < y_n$, $y_r = 0$ and $r = 0$. For the second claim, let $t = nl$ and expand $(x_n + y_n \sqrt{d})^l$ by the binomial theorem. The terms with $y_n^3$ or a higher power drop out modulo $y_n^3$, so $y_{nl} \equiv l \, x_n^{l - 1} y_n \pmod{y_n^3}$. Now $y_n^2 \mid y_{nl}$ gives $y_n \mid l \, x_n^{l - 1}$, so $y_n \mid l$ and $y_n \mid t$.
 
-For part 5, the addition formulas give $x_{2n} = 2 x_n^2 - 1 \equiv -1$ and $y_{2n} = 2 x_n y_n \equiv 0 \pmod{x_n}$. So $x_{2n \pm j} = x_{2n} x_j \pm d \, y_{2n} y_j \equiv -x_j$. Using this twice, $x_{4n \pm j} = x_{2n + (2n \pm j)} \equiv -x_{2n \pm j} \equiv x_j$.
+For part 5, the addition formulas give $x_{2n} = 2 x_n^2 - 1 \equiv -1$ and $y_{2n} = 2 x_n y_n \equiv 0 \pmod{x_n}$. So $x_{2n + j} = x_{2n} x_j + d \, y_{2n} y_j \equiv -x_j$ for every $j \ge 0$, and $x_{2n - j} = x_{2n} x_j - d \, y_{2n} y_j \equiv -x_j$ for $j \le 2n$. Using the plus sign once more, $x_{4n \pm j} = x_{2n + (2n \pm j)} \equiv -x_{2n \pm j} \equiv x_j$.
 :::
 
 By part 5, $x_t \bmod x_n$ is periodic in $t$ with period $4n$. By part 2, the residues modulo $c$ depend only on $a \bmod c$ (@fig:mrdp-congruence).
@@ -89,7 +89,7 @@ The step-down lemma for $a = 2$ and $n = 3$, with $x_3 = 26$. Top: $j = 0, \dots
 Input: $a \ge 2$ and a bound $N$.
 
 1. Set $x_0 = 1$, $x_1 = a$, $y_0 = 0$, $y_1 = 1$, and compute $x_k, y_k$ for $k \le N$ by the recurrences, in big integers.
-2. Check $x_k^2 - d y_k^2 = 1$, the addition formulas, the bounds on $y_k$, parts 1, 3, 4 and 5 of @prop:mrdp-congruences and @prop:mrdp-step-down for all indices up to $N$.
+2. Check $x_k^2 - d y_k^2 = 1$, the addition formulas, the bounds on $y_k$, and parts 1, 3 and 4 of @prop:mrdp-congruences for all indices up to $N$. Check part 5 and @prop:mrdp-step-down modulo $x_m$ for each $m$ with $4m \le N$.
 :::
 
 ```go file=examples/F5/dioph/pell.go region=pell
@@ -100,7 +100,6 @@ for k := 2; k <= n; k++ {
 ```
 
 `CheckPell` runs the checks for every $a \le 20$ with $N = 50$ and finds no failure, and `TestShift` checks part 2. The numbers grow fast: $y_{20}(10)$ has $25$ digits.
-
 
 ::: check chk:mrdp-pell
 1. Compute $x_3(3)$ and $y_3(3)$, and check that they solve $x^2 - 8 y^2 = 1$.

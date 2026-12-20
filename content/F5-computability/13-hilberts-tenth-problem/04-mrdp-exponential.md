@@ -47,11 +47,10 @@ Product. Let $M = b (a + b y)^y + 1$, so $\gcd(b, M) = 1$ and there is $q$ with 
 $$ b^y \, y! \binom{q + y}{y} = \prod_{k = 1}^{y} (b q + b k) \equiv \prod_{k = 1}^{y} (a + b k) \pmod M , $$
 and the product is less than $M$. So it is the remainder of $b^y y! \binom{q + y}{y}$ modulo $M$, a Diophantine condition by the first two parts.
 
-Masking. Lucas's theorem says that $\binom{b}{a} \equiv \prod_i \binom{b_i}{a_i} \pmod 2$, where $a_i$ and $b_i$ are the binary digits [@lucas1878]. It follows from $(1 + X)^b \equiv \prod_i (1 + X^{2^i})^{b_i} \pmod 2$, since $(1 + X)^2 \equiv 1 + X^2$. The factor $\binom{0}{1}$ is $0$ and the others are $1$, so $a \preceq b$ exactly when $\binom{b}{a}$ is odd, that is, $\binom{b}{a} = 2w + 1$ for some $w$.
+Masking. This $a \preceq b$ is not the formula $x \preceq y$ of Chapter 9, which says $x \le y$. Lucas's theorem says that $\binom{b}{a} \equiv \prod_i \binom{b_i}{a_i} \pmod 2$, where $a_i$ and $b_i$ are the binary digits [@lucas1878]. It follows from $(1 + X)^b \equiv \prod_i (1 + X^{2^i})^{b_i} \pmod 2$, since $(1 + X)^2 \equiv 1 + X^2$. The factor $\binom{0}{1}$ is $0$ and the others are $1$, so $a \preceq b$ exactly when $\binom{b}{a}$ is odd, that is, $\binom{b}{a} = 2w + 1$ for some $w$.
 :::
 
 The Go package checks the three formulas against direct computation for $n \le 20$, $x \le 12$ and $a, b, y \le 6$, and checks $a \preceq b$ against the bitwise test for $a, b \le 64$.
-
 
 ::: check chk:mrdp-exponential
 1. In Step 1, which equation forces $j \equiv k \pmod{4y}$, and which forces $x_j \equiv x_i \pmod u$?

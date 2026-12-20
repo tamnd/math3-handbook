@@ -12,4 +12,4 @@ Chapter 14 asks how long a computation takes. The problem over $\mathbb{Q}$ is o
 
 ## Other books
 
-[@matiyasevich1993] is Matiyasevich's own book on the problem, with many refinements. [@mathlib2026] has `Dioph` with `Dioph.ex_dioph`, the Pell sequences `Pell.xn` and `Pell.yn` with `Pell.pell_eq`, and Matiyasevich's lemma `Pell.matiyasevic`. It proves that exponentiation is Diophantine as `Pell.eq_pow_of_pell` and `Dioph.pow_dioph`. It does not have @thm:mrdp-mrdp.
+[@matiyasevich1993] is Matiyasevich's own book on the problem, with many refinements. [@mathlib2026] has `Dioph` with `Dioph.ex_dioph`, the Pell sequences `Pell.xn` and `Pell.yn` with `Pell.pell_eq`, their Diophantine definitions `Dioph.xn_dioph` and `Dioph.pell_dioph`, and Matiyasevich's lemma `Pell.matiyasevic`. It proves that exponentiation is Diophantine as `Pell.eq_pow_of_pell` and `Dioph.pow_dioph`. It does not have @thm:mrdp-mrdp.

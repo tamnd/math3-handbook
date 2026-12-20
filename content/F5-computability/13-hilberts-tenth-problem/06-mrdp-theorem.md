@@ -18,7 +18,7 @@ $\wedge$, $\vee$ and $\exists z < t$. The first two are @prop:mrdp-closure, and 
 $\forall z < t \, \psi$. Let $\psi$ define the Diophantine relation $R(z, b)$, where $b$ lists the other free variables. Then $\forall z < t \, \psi$ holds exactly when $t = 0$, or there is $y$ with $y + 1 = t$ and $\forall z \le y \, R(z, b)$. The last relation is Diophantine by @cor:mrdp-bounded, and substituting the polynomial $t$ keeps it so.
 :::
 
-With @thm:mrdp-ce, the c.e. sets are exactly the Diophantine sets. Chapter 1 asked what a computer can do, and Chapter 6 found the halting problem; the answer now reaches back to a question about integers that Hilbert posed in 1900. By @thm:mrdp-tenth, no program decides whether a polynomial equation with integer coefficients has a solution. The proof took seventy years and four steps (@fig:mrdp-history).
+With @thm:mrdp-ce, the c.e. sets are exactly the Diophantine sets. This theorem is the milestone of the volume. Chapter 1 asked what a computer can do, and Chapter 6 found the halting problem; the answer now reaches back to a question about integers that Hilbert posed in 1900. By @thm:mrdp-tenth, no program decides whether a polynomial equation with integer coefficients has a solution. The proof took seventy years and four steps (@fig:mrdp-history).
 
 ::: figure fig:mrdp-history {fig=f5-mrdp-history width=1.0}
 A time line from Hilbert's problem of 1900 to the theorem. Davis's normal form came in 1953 and Julia Robinson's hypothesis in 1952. Davis, Putnam and Robinson proved in 1961 that c.e. sets are exponential Diophantine, and Matiyasevich proved the hypothesis in 1970. Later papers gave the prime polynomial in 1976 and the register proof in 1984.
@@ -35,7 +35,7 @@ Fix a run with $s$ steps and configurations $(\ell_t; r_{0, t}, \dots, r_{m, t})
 ::: proposition prop:mrdp-register (Arithmetization of a run)
 Let $I_1, \dots, I_n$ be a program in normal form with registers $R_0, \dots, R_m$, and let $x \in \mathbb{N}^k$, with $x_j = 0$ for $j = 0$ and $j > k$. The run on $x$ reaches line $n + 1$ exactly when there are $s$, $K$, $B$, $I$, $R_j$, $Z_j$, $L_i$, $M_i$ and $X_i$ with
 
-1. $B = 2^K$ and $B / 2 > n + 1$;
+1. $B = 2^K$, $B / 2 > n + 1$ and $B / 2 > x_j$ for every $j$;
 2. $1 + (B - 1) I = B^{s + 1}$;
 3. $R_j \preceq (B/2 - 1) I$;
 4. $L_i, Z_j, M_i, X_i \preceq I$;
@@ -49,7 +49,7 @@ Let $I_1, \dots, I_n$ be a program in normal form with registers $R_0, \dots, R_
 ::: proof
 If the run reaches line $n + 1$ after $s$ steps, take the numbers above with $B / 2 > n + 1$ and $B / 2 > x_j + s$ for all $j$, so every digit of $R_j$ is below $B/2$. Then each condition holds digit by digit. (2) sums a geometric series. (6) is $[\ell] + [r > 0] = 2 [\ell \wedge r > 0] + [\text{exactly one}]$. (7) says that bit $K - 1$ of the digit $r_{j, t} + B/2 - 1$ is set exactly when $r_{j, t} > 0$. (8) says where step $t + 1$ comes from, and (9) says that $r_{j, t + 1} + [\text{dec}] = r_{j, t} + [\text{inc}]$ and $r_{j, 0} = x_j$.
 
-We only sketch the converse; [@jonesmatiyasevich1984] has the details. By (2) the numbers have digits at the places $0, \dots, s$. By (4) and (5), each place $t$ has exactly one $i$ with digit $1$ in $L_i$; call it $\ell_t$. By (3) the digits of $R_j$ are below $B/2$, so the sums in (7) and (9) have no carries, and (1) does the same for (8). Then (7) makes $Z_j$ the indicator of $r_{j, t} > 0$, and (6) makes $M_i$ the indicator of $\ell_t = i$ and $r_{r, t} > 0$. By induction on $t$, with the invariant that $(\ell_t; r_{0, t}, \dots)$ is the configuration of the run at step $t$, (8) and (9) give step $t + 1$. By (5), line $n + 1$ is reached at step $s$.
+We only sketch the converse; [@jonesmatiyasevich1984] has the details. By (2) the numbers have digits at the places $0, \dots, s$. By (4) and (5), each place $t$ has exactly one $i$ with digit $1$ in $L_i$; call it $\ell_t$. By (3) the digits of $R_j$ are below $B/2$, and by (1) so is each $x_j$. So the sums in (7) and (9) have no carries, and (1) does the same for (8). Then (7) makes $Z_j$ the indicator of $r_{j, t} > 0$, and (6) makes $M_i$ the indicator of $\ell_t = i$ and $r_{r, t} > 0$. By induction on $t$, with the invariant that $(\ell_t; r_{0, t}, \dots)$ is the configuration of the run at step $t$, (8) and (9) give step $t + 1$. By (5), line $n + 1$ is reached at step $s$.
 :::
 
 ::: proof (Second proof of @thm:mrdp-mrdp)

@@ -130,10 +130,10 @@ func Binomial(n, k int) *big.Int {
 // r = (2x)^(x+1) + 1.
 func Factorial(x int) *big.Int {
 	r := add(pow(bi(int64(2*x)), x+1), bi(1))
-	c := new(big.Int).Binomial(r.Int64(), int64(x))
 	if !r.IsInt64() {
 		panic("dioph: r too large")
 	}
+	c := new(big.Int).Binomial(r.Int64(), int64(x))
 	return new(big.Int).Quo(pow(r, x), c)
 }
 

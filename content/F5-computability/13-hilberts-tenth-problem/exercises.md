@@ -10,7 +10,6 @@ Show that the set of odd composite numbers is Diophantine. Give one polynomial e
 Show that $x \le y$ is a Diophantine relation, and that so are $z = \max(x, y)$ and $z = \min(x, y)$.
 :::
 
-
 ::: exercise exr:mrdp-descent {level=1}
 The pair $(97, 56)$ solves $x^2 - 3 y^2 = 1$. Apply the descent step of @thm:mrdp-pell-solutions until you reach $(1, 0)$. Which index $n$ does $(97, 56)$ have?
 :::

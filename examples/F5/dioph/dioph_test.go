@@ -290,6 +290,29 @@ func TestRegister(t *testing.T) {
 	}
 }
 
+// TestRegisterCarry checks that the bound x_j < B/2 in condition (1) of
+// prop:mrdp-register is needed. EvenNormal never halts on the odd input 17,
+// yet with B = 16 the numbers of the false run
+// (1; 1), (2; 1), (3; 0), (1; 0), (4; 0) meet (2) to (9): in (9) the digit
+// x_1 = 17 carries 1 into place 1.
+func TestRegisterCarry(t *testing.T) {
+	if _, ok := Arithmetize(EvenNormal, 1000, 17); ok {
+		t.Fatal("EvenNormal halts on 17")
+	}
+	var tr []regm.Config
+	for _, c := range [][2]int{{1, 1}, {2, 1}, {3, 0}, {1, 0}, {4, 0}} {
+		tr = append(tr, regm.Config{L: c[0], R: []int{0, c[1], 0}})
+	}
+	a := FromRun(EvenNormal, tr, 4)
+	if a.S != 4 || a.B.Int64() != 16 {
+		t.Fatalf("s = %d, B = %v", a.S, a.B)
+	}
+	bad := a.Check(EvenNormal, 17)
+	if !slices.Equal(bad, []string{"(1) x_1 < B/2"}) {
+		t.Errorf("x = 17, B = 16: failing conditions %v, want only the bound on x_1", bad)
+	}
+}
+
 // TestRegisterSmall checks the numbers of exr:mrdp-register-small: the
 // program dec(1, 2) on the input 3.
 func TestRegisterSmall(t *testing.T) {
