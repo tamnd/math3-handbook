@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bây giờ bạn có thể chứng minh rằng một đối tượng tồn tại bằng cách chọn nó một cách ngẫu nhiên, với moment bậc nhất và bậc hai, phép xóa, bổ đề địa phương và chọn ngẫu nhiên phụ thuộc. Bạn có thể tìm các ngưỡng của các đồ thị con nhỏ và của tính liên thông trong $G(n, p)$, và kích thước của thành phần khổng lồ của nó. Bạn có thể chỉ ra rằng một hàm của nhiều lựa chọn độc lập gần trung bình của nó, và bạn có thể chặn xác suất để không biến cố nào của một họ xảy ra bằng các bất đẳng thức Harris và Janson. Bạn có thể tô màu một họ tập hợp với độ chênh lệch thấp, và biến một chứng minh ngẫu nhiên thành một thuật toán tất định. Bạn đã đọc chứng minh định lý Park và Pham về ngưỡng. Các kỹ năng này mở ra nhiều con đường.
+Bây giờ bạn có thể chứng minh rằng một đối tượng tồn tại bằng cách chọn nó một cách ngẫu nhiên, với mômen bậc nhất và bậc hai, phép xóa, bổ đề địa phương và chọn ngẫu nhiên phụ thuộc. Bạn có thể tìm các ngưỡng của các đồ thị con nhỏ và của tính liên thông trong $G(n, p)$, và kích thước của thành phần khổng lồ của nó. Bạn có thể chỉ ra rằng một hàm của nhiều lựa chọn độc lập gần trung bình của nó, và bạn có thể chặn xác suất để không biến cố nào của một họ xảy ra bằng các bất đẳng thức Harris và Janson. Bạn có thể tô màu một họ tập hợp với độ chênh lệch thấp, và biến một chứng minh ngẫu nhiên thành một thuật toán tất định. Bạn đã đọc chứng minh định lý Park và Pham về ngưỡng. Các kỹ năng này mở ra nhiều con đường.
 
 ## D7 Tổ hợp cực trị
 

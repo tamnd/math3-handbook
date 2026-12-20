@@ -1796,10 +1796,10 @@ The vi text of the D4 front and back matter chose these words, with the P1, P3, 
 | increasing property; increasing family; increasing event | tính chất tăng; họ tăng; biến cố tăng |
 | expectation threshold; critical probability | ngưỡng kỳ vọng; xác suất tới hạn |
 | logarithmic factor | thừa số lôgarit |
-| deletion method; first moment principle | phương pháp xóa; nguyên lý moment bậc nhất |
+| deletion method; first moment principle | phương pháp xóa; nguyên lý mômen bậc nhất |
 | coupling; pairwise independence | phép ghép cặp; tính độc lập từng đôi |
 | lemmas of Borel and Cantelli; Azuma and Hoeffding | các bổ đề Borel-Cantelli; bất đẳng thức Azuma-Hoeffding |
-| property B; sum-free set; dominating set | tính chất B; tập không chứa tổng; tập trội |
+| property B; sum-free set; dominating set | tính chất B; tập không chứa tổng; tập thống trị |
 | crossing lemma; giant component; connectivity | bổ đề giao cắt; thành phần khổng lồ; tính liên thông |
 | four functions theorem; product measure | định lý bốn hàm; độ đo tích |
 | hereditary discrepancy; choice number; independence number; clique number | độ chênh lệch di truyền; số chọn; số độc lập; số clique |
@@ -1820,3 +1820,20 @@ The vi text of the D4 front and back matter chose these words, with the P1, P3, 
 | Boolean Functions (D9); Information Theory (P5) | Hàm Boole; Lý thuyết thông tin |
 | lower tail; uniform variable; girth | đuôi dưới; biến đều; chu vi vòng |
 | complete 3-partite graph; Landau's condition; Landau's king theorem | đồ thị 3-phần đầy đủ; điều kiện Landau; định lý Landau về vua |
+
+D4 Chapter 1 (the first moment method) chose these words. The registry gives giải đấu k-nghịch lý, phương pháp mômen bậc nhất, siêu đồ thị, siêu đồ thị đều, tính chất B, giải đấu, đơn sắc, biến chỉ thị, tính tuyến tính của kỳ vọng, số Ramsey, mặt phẳng Fano, tô màu theo danh sách, số chọn and tập không chứa tổng. The front and back matter now say mômen and tập thống trị, as the registry does.
+
+| English | Vietnamese |
+|---|---|
+| count (noun); mean; outcome | số đếm; trung bình, kỳ vọng; kết cục |
+| union bound; averaging argument | cận hợp; lập luận lấy trung bình |
+| round robin; common winner; failing set | thi đấu vòng tròn; người thắng chung; tập thất bại |
+| transitive (sub)tournament; cyclic triangle | giải đấu (con) bắc cầu; tam giác vòng |
+| quadratic residue tournament; residue | giải đấu thặng dư bậc hai; thặng dư |
+| Paley coloring; random multiplier | cách tô Paley; số nhân ngẫu nhiên |
+| split (of the colors); bad vertex | cách chia; đỉnh xấu |
+| k-choosable; choosability | $k$-chọn được; tính chọn được |
+| up to a factor; sharpens; sharp | sai khác một thừa số; làm chặt; chặt |
+| bit mask; seed; generator | mặt nạ bit; hạt giống; bộ sinh |
+| local lemma; second moment | bổ đề địa phương; mômen bậc hai |
+| this volume | cuốn sách này |
