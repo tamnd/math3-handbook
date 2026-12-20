@@ -1,0 +1,12 @@
+key: levitin1966
+type: article
+authors: [E. S. Levitin, B. T. Polyak]
+title: Constrained minimization methods
+journal: USSR Computational Mathematics and Mathematical Physics
+volume: 6
+number: 5
+year: 1966
+pages: 1-50
+doi: 10.1016/0041-5553(66)90114-5
+open: false
+note: A long survey of methods for minimization on a set, with the rates of the projected gradient method and of the conditional gradient method for convex and strongly convex functions.

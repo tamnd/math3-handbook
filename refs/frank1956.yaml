@@ -1,0 +1,12 @@
+key: frank1956
+type: article
+authors: [Marguerite Frank, Philip Wolfe]
+title: An algorithm for quadratic programming
+journal: Naval Research Logistics Quarterly
+volume: 3
+number: 1-2
+year: 1956
+pages: 95-110
+doi: 10.1002/nav.3800030109
+open: false
+note: Minimizes a convex quadratic function over a polyhedron. Each step solves a linear program over the polyhedron and moves toward its solution. This is the method of Frank and Wolfe, or the conditional gradient method.

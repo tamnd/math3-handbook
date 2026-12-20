@@ -1,0 +1,12 @@
+key: goldstein1964
+type: article
+authors: [A. A. Goldstein]
+title: Convex programming in Hilbert space
+journal: Bulletin of the American Mathematical Society
+volume: 70
+number: 5
+year: 1964
+pages: 709-710
+doi: 10.1090/S0002-9904-1964-11178-2
+open: true
+note: Two pages. Proposes the gradient step followed by the projection onto a closed convex set, the projected gradient method, and states its convergence.

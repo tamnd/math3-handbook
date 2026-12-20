@@ -1,0 +1,12 @@
+key: beck2017
+type: book
+authors: [Amir Beck]
+title: First-Order Methods in Optimization
+publisher: SIAM
+address: Philadelphia
+series: MOS-SIAM Series on Optimization
+year: 2017
+isbn: 978-1-61197-498-0
+doi: 10.1137/1.9781611974997
+open: false
+note: A careful account of gradient methods with proofs of all the rates. Chapter 10 treats the proximal gradient method and the gradient mapping, Chapter 11 coordinate descent and Chapter 13 the conditional gradient method.
