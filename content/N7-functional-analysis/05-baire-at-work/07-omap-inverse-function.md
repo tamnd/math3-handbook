@@ -36,19 +36,19 @@ so $v(x) = -\sqrt3 \, x$ and $u(x) = -\sqrt3 \tan(\sqrt3 \, x)$. But $|v| < \fra
 The solutions $u(x) = -\sqrt{c} \tan(\sqrt{c} \, x)$ of $u' = -c - u^2$ with $u(0) = 0$. For $c = 1$ and $c = 2$ they are continuous on $[0, 1]$ and solve $u + V(u^2) = -c x$. For $c = 3$ the solution goes to $-\infty$ before the dashed line at $x = \pi / (2 \sqrt3)$.
 :::
 
-The corollary does not say how large the neighbourhoods are. Near $a = 0$ a direct argument gives a size. There $F(0) = 0$ and $D F(0) = I$, and the equation is $u = \Phi(u)$ with $\Phi(u) = g - V(u^2)$. Let $\lVert g \rVert_\infty < \frac14$, let $R = 2 \lVert g \rVert_\infty$, and let $K$ be the closed ball with center $0$ and radius $R$. For $u, w \in K$,
+The corollary does not say how large the neighbourhoods are. Near $a = 0$ a direct argument gives a size. There $F(0) = 0$ and $D F(0) = I$, and the equation is $u = \Phi(u)$ with $\Phi(u) = g - V(u^2)$. Let $\lVert g \rVert_\infty < \frac14$, let $R = 2 \lVert g \rVert_\infty$, and let $\bar B$ be the closed ball with center $0$ and radius $R$. For $u, w \in \bar B$,
 $$ \lVert \Phi(u) \rVert_\infty \le \lVert g \rVert_\infty + R^2 \le R , \qquad \lVert \Phi(u) - \Phi(w) \rVert_\infty \le \lVert u + w \rVert_\infty \lVert u - w \rVert_\infty \le 2 R \lVert u - w \rVert_\infty , $$
-and $2 R < 1$. The ball $K$ is complete, so by @thm:cmap-banach the equation has exactly one solution in $K$. The function $g(x) = -3 x$ above has the norm $3$, far outside this ball.
+and $2 R < 1$. The ball $\bar B$ is complete, so by @thm:cmap-banach the equation has exactly one solution in $\bar B$. The function $g(x) = -3 x$ above has the norm $3$, far outside this ball.
 
 ## Newton's method
 
 A Newton step from $u_k$ solves $D F(u_k)(u_{k+1} - u_k) = g - F(u_k)$. After the cancellation of $u_k + 2 V(u_k^2)$, this is the linear Volterra equation
 $$ u_{k+1} + V(2 u_k u_{k+1} - u_k^2) = g . $$
-On a grid, the trapezoid rule turns it into one pass from left to right. The equation at $x_i$ contains only the values at $x_0, \dots, x_i$. So each grid step solves one linear equation in one unknown, with the coefficient $1 + h \, a(x_i)$, which is not $0$ when $h \lVert a \rVert_\infty < 1$.
+On a grid, the trapezoid rule turns it into one pass from left to right. The equation at $x_i$ contains only the values at $x_0, \dots, x_i$. So each grid step solves one linear equation in one unknown, with the coefficient $1 + \tau \, a(x_i)$, which is not $0$ when $\tau \lVert a \rVert_\infty < 1$.
 
 ::: algorithm alg:omap-newton (Newton's method for the Volterra equation)
 1. given $g$, the number $m$ of grid steps and the number of Newton steps
-2. let $h = 1/m$, $x_i = i h$ and $u_0 = 0$
+2. let $\tau = 1/m$, $x_i = i \tau$ and $u_0 = 0$
 3. for each Newton step, let $a = u_k$, and compute $v = u_{k+1}$ at the grid points:
 4. | let $v(x_0) = g(0)$
 5. | for $i = 1, \dots, m$, replace $\int_0^{x_i} (2 a v - a^2)$ by its trapezoid sum, and solve the linear equation for $v(x_i)$
@@ -56,7 +56,7 @@ On a grid, the trapezoid rule turns it into one pass from left to right. The equ
 :::
 
 ```go file=examples/N7/baire/baire.go region=newton
-h := 1 / float64(m)
+tau := 1 / float64(m)
 a := make([]float64, m+1) // u_0 = 0
 iterates := [][]float64{a}
 for k := 0; k < steps; k++ {
@@ -65,10 +65,10 @@ for k := 0; k < steps; k++ {
     sum := 0.0 // the trapezoid sum of 2 a u - a^2 up to the last point
     for i := 1; i <= m; i++ {
         f0 := 2*a[i-1]*u[i-1] - a[i-1]*a[i-1]
-        sum += h / 2 * f0
-        // u_i + sum + (h/2)(2 a_i u_i - a_i^2) = g(x_i)
-        u[i] = (g(float64(i)*h) - sum + h/2*a[i]*a[i]) / (1 + h*a[i])
-        sum += h / 2 * (2*a[i]*u[i] - a[i]*a[i])
+        sum += tau / 2 * f0
+        // u_i + sum + (tau/2)(2 a_i u_i - a_i^2) = g(x_i)
+        u[i] = (g(float64(i)*tau) - sum + tau/2*a[i]*a[i]) / (1 + tau*a[i])
+        sum += tau / 2 * (2*a[i]*u[i] - a[i]*a[i])
     }
     iterates = append(iterates, u)
     a = u

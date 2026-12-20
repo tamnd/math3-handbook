@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="391.33pt" height="147.9pt" viewBox="0 0 391.33 147.9">
 <!-- figure n7-omap-quadrature from figs/N7/n7-omap-quadrature.py, function quadrature; fig:omap-quadrature -->
-<metadata id="m3-figure">{"name": "n7-omap-quadrature", "source": "figs/N7/n7-omap-quadrature.py", "function": "quadrature", "labels": ["fig:omap-quadrature"], "sha256": "988f6bfa1f3a35c4b00b153c50baf08f3355f81971527fdaa0fb743c60f5b361", "alt": "Two panels of stems. Left: the nine weights of the closed Newton-Cotes rule at the equally spaced nodes of the interval from 0 to 1, two of them negative, the one at the middle about -0.16, beside the nine positive Gauss weights at the Gauss nodes, all below 0.17. Right: the same for eleven points. The Newton-Cotes weights swing from about -0.44 to about 0.71, and the Gauss weights stay small and positive."}</metadata>
+<metadata id="m3-figure">{"name": "n7-omap-quadrature", "source": "figs/N7/n7-omap-quadrature.py", "function": "quadrature", "labels": ["fig:omap-quadrature"], "sha256": "5c154a7126edb9c607fead9cf8d8068c924647891cda7cb58a94dd460cc3e85d", "alt": "Two panels of stems. Left: the nine weights of the closed Newton-Cotes rule at the equally spaced nodes of the interval from 0 to 1, three of them negative, the one at the middle about -0.16, beside the nine positive Gauss weights at the Gauss nodes, all below 0.17. Right: the same for eleven points. The Newton-Cotes weights swing from about -0.44 to about 0.71, and the Gauss weights stay small and positive."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -13,13 +13,13 @@ title: Solutions
 ::: answer chk:omap-banach-steinhaus
 1. $\lVert T_n x \rVert = |x_n| \to 0$, so $T_n \to 0$ strongly. Since $T_n e_n = e_1$, $\lVert T_n \rVert = 1$, and there is no convergence in norm.
 2. Yes. Condition 1 of @prop:omap-quadrature holds with the bound $3$. For a polynomial $p$ of degree $d$, $Q_n p = \int_0^1 p$ for all $n \ge d$, so condition 2 holds.
-3. The functionals $J x$ are defined on $X^*$, and @thm:baire-uniform-boundedness needs a Banach space as their domain. $X^*$ is complete since $\mathbb{R}$ is complete.
+3. No. Its norms $n$ have no bound, so @prop:omap-weakly-bounded shows that it is not weakly bounded. Directly, $y_n = n^{-3/4}$ defines $y \in \ell^2$ with $\langle y, n e_n \rangle = n^{1/4}$.
 :::
 
 ::: answer chk:omap-open-mapping
 1. No. The set $x y = 1$ is closed, and its image $\mathbb{R} \setminus \{0\}$ is not closed.
 2. $\lVert x \rVert \le \sum_k \lVert x_k \rVert$, and the sum is less than $\sum_k 2^{1-k} = 2$, since each term is smaller than $2^{1-k}$.
-3. $T(B_X)$ is the open ellipse $a^2 + (b/0.8)^2 < 1$. It contains $B(0, 0.8)$ and no larger ball, so $\delta = 0.8$ and $c = 4/\delta = 5$. Each $y$ has the one preimage $T^{-1} y$, and $\lVert T^{-1} \rVert = 1.25$. So the smallest $c$ is $1.25$, and the proof loses a factor $4$.
+3. $T(B_X)$ is the open ellipse $a^2 + (b/0.5)^2 < 1$. It contains $B(0, 0.5)$ and no larger ball, so $\delta = 0.5$ and $c = 4/\delta = 8$. Each $y$ has the one preimage $T^{-1} y$, and $\lVert T^{-1} \rVert = 2$. So the smallest $c$ is $2$, and the proof loses a factor $4$.
 :::
 
 ::: answer chk:omap-bounded-inverse
@@ -53,7 +53,7 @@ The bound $\lVert T_k \rVert \le 2k$ holds as in @prop:omap-polynomials. Let $g(
 ::: solution exr:omap-projection-norms
 $(x, y) = (x - y, 0) + (y, y)$, so $P(x, y) = (x - y, 0)$, and $\lVert P(x, y) \rVert = |x - y|$ in each norm.
 
-- $\lVert \cdot \rVert_2$: the angle is $\theta = \frac{\pi}{4}$, so @eq:omap-angle gives $\lVert P \rVert = \sqrt2$, with equality at $(1, -1)/\sqrt2$.
+- $\lVert \cdot \rVert_2$: $|x - y| \le \sqrt2 \, \lVert (x, y) \rVert_2$ by the Cauchy-Schwarz inequality, with equality at $(1, -1)/\sqrt2$. So $\lVert P \rVert = \sqrt2$.
 - $\lVert \cdot \rVert_\infty$: $|x - y| \le 2$ for $|x|, |y| \le 1$, with equality at $(1, -1)$. So $\lVert P \rVert = 2$.
 - $\lVert \cdot \rVert_1$: $|x - y| \le |x| + |y|$, with equality at $(1, 0)$. So $\lVert P \rVert = 1$.
 
@@ -67,6 +67,14 @@ $|f(0)| \le \lVert f \rVert_\infty$ gives $\lVert f \rVert_b \le \lVert f \rVert
 ::: solution exr:omap-trapezoid
 1. The weights are positive with the sum $1$, so condition 1 of @prop:omap-quadrature holds. The rule is the mean of the left and the right Riemann sums with $n$ intervals, so $Q_n p \to \int_0^1 p$ for each polynomial, and condition 2 holds.
 2. On an interval $I$ of length $\frac1n$ the $9$-point rule has the weights $\frac1n w_j$, and the sum of their absolute values is $\frac1n \cdot 1.4512$. So $\sum_j |w_{n, j}| \le 1.4512$ for all $n$. For condition 2, let $p$ be a polynomial, let $c \in I$, and let $\omega$ be the modulus of continuity of $p$. The rule integrates the constant $p(c)$ exactly on $I$, so its error on $I$ is at most $(1.4512 + 1) \frac1n \, \omega(\frac1n)$. The sum over the $n$ intervals is at most $2.4512 \, \omega(\frac1n) \to 0$. The same estimate holds for each continuous $f$.
+:::
+
+::: solution exr:omap-derivative-closed
+Let $x \in [0, 1]$. Then $f_n(x) = f_n(0) + \int_0^x f_n'$, and $\big| \int_0^x f_n' - \int_0^x g \big| \le \lVert f_n' - g \rVert_\infty \to 0$. In the limit, $f(x) = f(0) + \int_0^x g$. Since $g$ is continuous, the fundamental theorem of calculus gives $f \in C^1[0, 1]$ and $f' = g$. So the graph of $D$ is closed.
+:::
+
+::: solution exr:omap-weakly-bounded
+Each $J x$ is a bounded functional on the dual $X^*$, which is a Banach space by @prop:bop-dual-complete. For each $f \in X^*$, $\sup_{x \in A} |(J x)(f)| = \sup_{x \in A} |f(x)| < \infty$. So @thm:baire-uniform-boundedness on $X^*$ gives $\sup_{x \in A} \lVert J x \rVert < \infty$. By @prop:hahn-bidual-isometry, $\lVert J x \rVert = \lVert x \rVert$, so $A$ is bounded. The proof needs the completeness of $X^*$, which holds since $\mathbb{R}$ is complete. The Baire argument takes place in $X^*$, so $X$ need not be complete. The norming functionals of @thm:hahn-norming enter through the equation $\lVert J x \rVert = \lVert x \rVert$.
 :::
 
 ::: solution exr:omap-inverse-closed
@@ -84,16 +92,16 @@ If the graph were closed, @thm:omap-closed-graph would make $f$ bounded. The gra
 :::
 
 ::: solution exr:omap-bilinear-c00
-For a fixed $y \in c_{00}$ with $y_k = 0$ for $k > N$, $|B(x, y)| \le \big( \sum_{k \le N} k |y_k| \big) \lVert x \rVert_\infty$, and in the same way for a fixed $x$. So $B$ is bounded in each variable. But $u_k = e_k / \sqrt{k}$ has $\lVert u_k \rVert_\infty \to 0$ and $B(u_k, u_k) = 1$, so $B$ is not continuous at $(0, 0)$. The space $c_{00}$ is not complete, so @prop:omap-bilinear does not apply.
+For a fixed $y \in c_{00}$ with $y_k = 0$ for $k > N$, $|b(x, y)| \le \big( \sum_{k \le N} k |y_k| \big) \lVert x \rVert_\infty$, and in the same way for a fixed $x$. So $b$ is bounded in each variable. But $u_k = e_k / \sqrt{k}$ has $\lVert u_k \rVert_\infty \to 0$ and $b(u_k, u_k) = 1$, so $b$ is not continuous at $(0, 0)$. The space $c_{00}$ is not complete, so @prop:omap-bilinear does not apply.
 :::
 
 ::: solution exr:omap-partial-sums
-1. $\lVert P_n x - x \rVert^2 = \sum_{k > n} x_k^2 \to 0$. Also $\lVert (I - P_n) x \rVert \le \lVert x \rVert$, and $(I - P_n) e_{n+1} = e_{n+1}$, so $\lVert I - P_n \rVert = 1$.
-2. In $c_0$, $\lVert P_n x - x \rVert_\infty = \sup_{k > n} |x_k| \to 0$, so yes. In $\ell^\infty$, $x = (1, 1, \ldots)$ has $\lVert P_n x - x \rVert_\infty = 1$ for all $n$, so no.
+1. $\lVert E_n x - x \rVert^2 = \sum_{k > n} x_k^2 \to 0$. Also $\lVert (I - E_n) x \rVert \le \lVert x \rVert$, and $(I - E_n) e_{n+1} = e_{n+1}$, so $\lVert I - E_n \rVert = 1$.
+2. In $c_0$, $\lVert E_n x - x \rVert_\infty = \sup_{k > n} |x_k| \to 0$, so yes. In $\ell^\infty$, $x = (1, 1, \ldots)$ has $\lVert E_n x - x \rVert_\infty = 1$ for all $n$, so no.
 :::
 
 ::: solution exr:omap-l1-incomplete
-If $\lVert \cdot \rVert_1$ were complete, then $\lVert f \rVert_1 \le \lVert f \rVert_\infty$ and @prop:omap-equivalent-norms would make the norms equivalent. The functions $x^n$ show that they are not. For an explicit sequence, let $f_n = 0$ on $[0, \frac12 - \frac1n]$, $f_n = 1$ on $[\frac12, 1]$, and $f_n$ linear between, for $n \ge 3$. Then $\lVert f_n - f_m \rVert_1 \le 1/\min(m, n)$, so the sequence is a Cauchy sequence. Its limit in $L^1[0, 1]$ is the indicator function of $[\frac12, 1]$. A continuous limit $f$ would equal this function almost everywhere, so $f = 0$ on $[0, \frac12)$ and $f = 1$ on $(\frac12, 1]$, which is impossible.
+If $\lVert \cdot \rVert_1$ were complete, then $\lVert f \rVert_1 \le \lVert f \rVert_\infty$ and @prop:omap-equivalent-norms would make the norms equivalent. The functions $x^n$ have $\lVert x^n \rVert_\infty = 1$ and $\lVert x^n \rVert_1 = 1/(n + 1)$, so they are not. For an explicit sequence, let $f_n = 0$ on $[0, \frac12 - \frac1n]$, $f_n = 1$ on $[\frac12, 1]$, and $f_n$ linear between, for $n \ge 3$. Then $\lVert f_n - f_m \rVert_1 \le 1/\min(m, n)$, so the sequence is a Cauchy sequence. Its limit in $L^1[0, 1]$ is the indicator function of $[\frac12, 1]$. A continuous limit $f$ would equal this function almost everywhere, so $f = 0$ on $[0, \frac12)$ and $f = 1$ on $(\frac12, 1]$, which is impossible.
 :::
 
 ::: solution exr:omap-lebesgue-compute

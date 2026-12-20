@@ -43,15 +43,15 @@ Let $D f = f'$ with $\operatorname{dom} D = C^1[0, 1]$, as an operator from $C[0
 :::
 
 ::: proof
-1. Let $f_n \in C^1[0, 1]$, $f_n \to f$ and $f_n' \to g$ uniformly. Then $f_n(x) = f_n(0) + \int_0^x f_n'$, and in the limit $f(x) = f(0) + \int_0^x g$. Since $g$ is continuous, $f \in C^1[0, 1]$ and $f' = g$.
+1. @exr:omap-derivative-closed asks you to prove this part.
 2. Let $f_n(x) = \sin(n x)/n$. Then $\lVert f_n \rVert_\infty \le 1/n$, and $\lVert D f_n \rVert_\infty = \lVert \cos(n x) \rVert_\infty = 1$.
 3. Let $p_n(x) = \sum_{k=0}^n x^k / k!$. Then $p_n \to e^x$ and $p_n' = p_{n-1} \to e^x$ uniformly on $[0, 1]$, but $e^x$ is not a polynomial.
 :::
 
-By part 1, the graph norm $\lVert f \rVert_\infty + \lVert f' \rVert_\infty$ of $D$ makes $C^1[0, 1]$ complete, as Section 5.3 used. @fig:omap-graph shows the functions of part 2. Small functions can have large derivatives, so $D$ is not a bounded operator. But a uniform limit of derivatives is the derivative of the limit, so $D$ is a closed operator. The closed graph theorem now shows that the domain matters. No closed operator on all of $C[0, 1]$ extends $D$, since the closed graph theorem would give a bound for it, and so for $D$. Part 3 shows that a smaller domain can lose the closedness. The closure of the graph of $D$ on the polynomials is the graph of $D$ on $C^1[0, 1]$. Indeed, for $f \in C^1[0, 1]$, @thm:sw-weierstrass gives polynomials $q_n \to f'$ uniformly, and $p_n(x) = f(0) + \int_0^x q_n$ has $p_n \to f$ and $p_n' = q_n \to f'$. An operator is closable if the closure of its graph is the graph of an operator, its closure.
+By part 1, the graph norm $\lVert f \rVert_\infty + \lVert f' \rVert_\infty$ of $D$ makes $C^1[0, 1]$ complete, as Section 5.3 used. @fig:omap-graph shows the functions of part 2. Small functions can have large derivatives, so $D$ is not a bounded operator. But by part 1, $D$ is a closed operator. The closed graph theorem now shows that the domain matters. No closed operator on all of $C[0, 1]$ extends $D$, since the closed graph theorem would give a bound for it, and so for $D$. Part 3 shows that a smaller domain can lose the closedness. The closure of the graph of $D$ on the polynomials is the graph of $D$ on $C^1[0, 1]$. Indeed, for $f \in C^1[0, 1]$, @thm:sw-weierstrass gives polynomials $q_n \to f'$ uniformly, and $p_n(x) = f(0) + \int_0^x q_n$ has $p_n \to f$ and $p_n' = q_n \to f'$. An operator is closable if the closure of its graph is the graph of an operator, its closure.
 
 ::: figure fig:omap-graph {fig=n7-omap-graph width=0.95}
-The functions $f_n(x) = \sin(n x)/n$ on $[0, \pi]$ for $n = 1, 4, 16$ (left) tend to $0$ uniformly. Their derivatives $\cos(n x)$ (right) keep the norm $1$.
+The functions $f_n(x) = \sin(n x)/n$ on $[0, \pi]$ for $n = 1, 4, 16$ (left) tend to $0$ uniformly. Their derivatives $\cos(n x)$ (right) keep the norm $1$. The picture uses $[0, \pi]$ in place of $[0, 1]$ to show the whole arch of $\sin x$ for $n = 1$.
 :::
 
 ## Matrices on $\ell^2$

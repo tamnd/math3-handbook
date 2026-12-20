@@ -7928,7 +7928,7 @@
     en: closed operator
     vi: toán tử đóng
   forms:
-    en: [closed operators, closed]
+    en: [closed operators, closed operator]
     vi: [các toán tử đóng]
   home: N7/05-baire-at-work/05-omap-closed-graph
   prerequisites: [normed-space, linear-map, graph-of-function, closed-set]

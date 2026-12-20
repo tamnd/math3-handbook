@@ -84,7 +84,7 @@ The rules $Q_n$ converge if and only if
 The rule $Q_n$ is a functional on $C[0, 1]$ with $|Q_n f| \le \sum_j |w_{n, j}| \, \lVert f \rVert_\infty$. Let $f$ be the piecewise linear function with $f(x_{n, j}) = \operatorname{sign} w_{n, j}$, constant on $[0, x_{n, 0}]$ and on $[x_{n, m_n}, 1]$. Then $\lVert f \rVert_\infty \le 1$ and $Q_n f = \sum_j |w_{n, j}|$. So $\lVert Q_n \rVert = \sum_j |w_{n, j}|$. The polynomials are dense in $C[0, 1]$ by @thm:sw-weierstrass, and @thm:omap-banach-steinhaus with $Y = \mathbb{R}$ and $T f = \int_0^1 f$ gives the result.
 :::
 
-If the weights are positive and $Q_n 1 = 1$, then $\sum_j |w_{n, j}| = Q_n 1 = 1$, and condition 1 holds. The Gauss rules have positive weights, and the rule with $n$ nodes is exact for the polynomials of degree less than $2n$ (@exr:omap-polya-1933). So the Gauss rules converge for each continuous $f$. The closed Newton-Cotes rule with $n + 1$ nodes uses the equally spaced nodes $j/n$, and it is exact for the polynomials of degree at most $n$. So it satisfies condition 2. Its weights come from the next algorithm.
+If the weights are positive and $Q_n 1 = 1$, then $\sum_j |w_{n, j}| = Q_n 1 = 1$, and condition 1 holds. The Gauss rules have positive weights, and the rule with $n$ nodes is exact for the polynomials of degree less than $2n$, as Chapter 6 of C1 shows. @exr:omap-polya-1933 draws the consequence for their convergence. The closed Newton-Cotes rule with $n + 1$ nodes uses the equally spaced nodes $j/n$, and it is exact for the polynomials of degree at most $n$. So it satisfies condition 2. Its weights come from the next algorithm.
 
 ::: algorithm alg:omap-weights (Newton-Cotes weights)
 1. given $n \ge 1$
@@ -137,22 +137,18 @@ The principle also applies to families that are not sequences of operators. A se
 Let $X$ be a normed space. Each weakly bounded set $A \subseteq X$ is bounded.
 :::
 
-::: proof
-Let $J \colon X \to X^{**}$ be the canonical embedding (@def:hahn-bidual). Each $J x$ is a bounded functional on the dual $X^*$, which is a Banach space by @prop:bop-dual-complete. For each $f \in X^*$, $\sup_{x \in A} |(J x)(f)| = \sup_{x \in A} |f(x)| < \infty$. So @thm:baire-uniform-boundedness on $X^*$ gives $\sup_{x \in A} \lVert J x \rVert < \infty$. By @prop:hahn-bidual-isometry, $\lVert J x \rVert = \lVert x \rVert$.
-:::
-
-The space $X$ need not be complete, since the Baire argument takes place in $X^*$. The norming functionals of @thm:hahn-norming enter through the equation $\lVert J x \rVert = \lVert x \rVert$. In particular, a sequence $(x_n)$ such that $f(x_n)$ converges for each $f \in X^*$ is bounded. For example, the unit vectors $e_n$ of $\ell^2$ have $f(e_n) \to 0$ for each $f \in (\ell^2)^*$, since $f(e_n) = \langle y, e_n \rangle = y_n$ for some $y \in \ell^2$ by @thm:hilb-riesz-frechet. They are bounded, as the proposition says, but no subsequence converges in norm, since $\lVert e_n - e_m \rVert = \sqrt2$ for $n \ne m$.
+@exr:omap-weakly-bounded asks you to prove the proposition with the canonical embedding of $X$ into $X^{**}$. In particular, a sequence $(x_n)$ such that $f(x_n)$ converges for each $f \in X^*$ is bounded. For example, the unit vectors $e_n$ of $\ell^2$ have $f(e_n) \to 0$ for each $f \in (\ell^2)^*$, since $f(e_n) = \langle y, e_n \rangle = y_n$ for some $y \in \ell^2$ by @thm:hilb-riesz-frechet. They are bounded, as the proposition says, but no subsequence converges in norm, since $\lVert e_n - e_m \rVert = \sqrt2$ for $n \ne m$.
 
 ::: proposition prop:omap-bilinear (Separately continuous bilinear maps)
-Let $X$ be a Banach space, let $Y$ and $Z$ be normed spaces, and let $B \colon X \times Y \to Z$ be bilinear. Let $x \mapsto B(x, y)$ be bounded for each $y$, and $y \mapsto B(x, y)$ be bounded for each $x$. Then there is a constant $C$ with $\lVert B(x, y) \rVert \le C \lVert x \rVert \lVert y \rVert$, and $B$ is continuous.
+Let $X$ be a Banach space, let $Y$ and $Z$ be normed spaces, and let $b \colon X \times Y \to Z$ be bilinear. Let $x \mapsto b(x, y)$ be bounded for each $y$, and $y \mapsto b(x, y)$ be bounded for each $x$. Then there is a constant $C$ with $\lVert b(x, y) \rVert \le C \lVert x \rVert \lVert y \rVert$, and $b$ is continuous.
 :::
 
 ::: proof
-For $\lVert y \rVert \le 1$ let $T_y x = B(x, y)$. For a fixed $x$, $\lVert T_y x \rVert \le \lVert B(x, \cdot) \rVert$ for all these $y$. By @thm:baire-uniform-boundedness, $C = \sup_{\lVert y \rVert \le 1} \lVert T_y \rVert$ is finite. So $\lVert B(x, y) \rVert \le C \lVert x \rVert$ for $\lVert y \rVert \le 1$, and the bound follows by scaling. Then $B(x, y) - B(x_0, y_0) = B(x - x_0, y) + B(x_0, y - y_0)$ tends to $0$ as $(x, y) \to (x_0, y_0)$.
+For $\lVert y \rVert \le 1$ let $T_y x = b(x, y)$. For a fixed $x$, $\lVert T_y x \rVert \le \lVert b(x, \cdot) \rVert$ for all these $y$. By @thm:baire-uniform-boundedness, $C = \sup_{\lVert y \rVert \le 1} \lVert T_y \rVert$ is finite. So $\lVert b(x, y) \rVert \le C \lVert x \rVert$ for $\lVert y \rVert \le 1$, and the bound follows by scaling. Then $b(x, y) - b(x_0, y_0) = b(x - x_0, y) + b(x_0, y - y_0)$ tends to $0$ as $(x, y) \to (x_0, y_0)$.
 :::
 
 ::: check chk:omap-banach-steinhaus
 1. On $\ell^2$ let $T_n x = x_n e_1$. Does $T_n$ converge strongly? In norm?
 2. A sequence of rules has $Q_n 1 = 1$, $\sum_j |w_{n, j}| \le 3$, and $Q_n$ is exact for the polynomials of degree at most $n$. Does it converge for each continuous $f$?
-3. Where does the proof of @prop:omap-weakly-bounded use that $X^*$ is complete?
+3. Is the set $\{ n e_n : n \ge 1 \}$ of $\ell^2$ weakly bounded?
 :::

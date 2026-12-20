@@ -6323,6 +6323,9 @@ symbols:
     meaning: the broken line through the points (m/2^n, f(m/2^n)), the Faber-Schauder interpolant of level n of f
     concept: faber-schauder-system
     volume: N7
+    local:
+      - meaning: the Lebesgue constant L_n, the norm of the n-th Fourier partial sum on C_{2 pi}
+        scope: N7/05-baire-at-work
   # T4 Elliptic Curves, Chapter 5
   - latex: 'S^{(2)}(.)'
     meaning: the 2-Selmer group S^(2)(E/Q) of an elliptic curve, the pairs whose 2-covering has points over R and every Q_p
@@ -6401,6 +6404,15 @@ symbols:
     local:
       - meaning: the centring matrix I - (1/n) 1 1^T of a data matrix with n rows
         scope: C5
+  # N7 Functional Analysis, Chapter 5
+  - latex: 'B_X'
+    meaning: the open unit ball of a normed space X, the x with ||x|| < 1
+    concept: open-ball
+    volume: N7
+  - latex: 'C_{2\pi}'
+    meaning: the space of the continuous functions f on [-pi, pi] with f(-pi) = f(pi), with the max norm
+    concept: continuous-function
+    volume: N7
   # G5 Algebraic Topology, Chapter 2
   - latex: '. \simeq_p .'
     meaning: the paths f and g are path homotopic

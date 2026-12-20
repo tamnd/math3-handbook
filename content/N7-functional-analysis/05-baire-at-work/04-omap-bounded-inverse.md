@@ -18,7 +18,7 @@ Let $X$ and $Y$ be Banach spaces, and let $T \in B(X, Y)$.
 
 Part 1 is the **bounded inverse theorem**, and part 2 is the converse of @thm:bop-closed-range promised in Chapter 3. Together they say that a one to one operator between Banach spaces has a closed range exactly when it is bounded below. When $T$ has a kernel, part 2 of @thm:omap-open-mapping chooses a good solution in each class $x + \ker T$. In the example of Section 5.3 the kernel of $D$ is the constants, and the best constant $\frac32$ comes from the best choice in each class $V g + C$.
 
-For example, let $\varphi \in C[0, 1]$, and let $(M_\varphi f)(x) = \varphi(x) f(x)$ on $L^2[0, 1]$. If the zeros of $\varphi$ form a null set, then $M_\varphi$ is one to one. If $|\varphi| \ge c > 0$ on $[0, 1]$, then $\lVert M_\varphi f \rVert \ge c \lVert f \rVert$, and the range is closed. If $\varphi(x_0) = 0$, then for each $\varepsilon > 0$ there is an interval $I$ about $x_0$ with $|\varphi| < \varepsilon$ on $I$. The function $f = \mathbb{1}_I / \sqrt{|I|}$ has $\lVert f \rVert = 1$ and $\lVert M_\varphi f \rVert \le \varepsilon$. So $M_\varphi$ is not bounded below, and by part 2 its range is not closed. The operator $M$ of Chapter 3 is the case $\varphi(x) = x$.
+For example, let $\varphi \in C[0, 1]$, and let $(M_\varphi f)(x) = \varphi(x) f(x)$ on $L^2[0, 1]$. If the zeros of $\varphi$ form a null set, then $M_\varphi$ is one to one. If $|\varphi| \ge c > 0$ on $[0, 1]$, then $\lVert M_\varphi f \rVert \ge c \lVert f \rVert$, and the range is closed. Now let the zeros of $\varphi$ form a null set, and let $\varphi(x_0) = 0$. Then for each $\varepsilon > 0$ there is an interval $I$ about $x_0$ with $|\varphi| < \varepsilon$ on $I$. The function $f = \mathbb{1}_I / \sqrt{|I|}$ has $\lVert f \rVert = 1$ and $\lVert M_\varphi f \rVert \le \varepsilon$. So $M_\varphi$ is not bounded below, and by part 2 its range is not closed. The operator $M$ of Chapter 3 is the case $\varphi(x) = x$.
 
 ## Comparing norms
 
@@ -32,7 +32,7 @@ Let $\lVert \cdot \rVert_a$ and $\lVert \cdot \rVert_b$ be norms on a vector spa
 The identity from $(X, \lVert \cdot \rVert_a)$ to $(X, \lVert \cdot \rVert_b)$ is a bounded bijection between Banach spaces. Its inverse is bounded by @thm:omap-bounded-inverse, so $\lVert x \rVert_a \le C' \lVert x \rVert_b$.
 :::
 
-On $C[0, 1]$ we have $\lVert f \rVert_1 \le \lVert f \rVert_\infty$. The functions $x^n$ have $\lVert x^n \rVert_\infty = 1$ and $\lVert x^n \rVert_1 = 1/(n + 1)$, so the norms are not equivalent. The max norm is complete, so the proposition decides the completeness of $\lVert \cdot \rVert_1$ on $C[0, 1]$, as @exr:omap-l1-incomplete asks you to check.
+On $C[0, 1]$ we have $\lVert f \rVert_1 \le \lVert f \rVert_\infty$, and the max norm is complete. So the proposition can decide the completeness of $\lVert \cdot \rVert_1$ on $C[0, 1]$, as @exr:omap-l1-incomplete asks you to check.
 
 ## The Fourier coefficients of an integrable function
 
@@ -53,7 +53,7 @@ The map $F$ is a one to one operator from $L^1[-\pi, \pi]$ into $c_0$, and it is
 The first part is the Riemann-Lebesgue lemma. The proof that $F$ is not onto finds no particular null sequence outside the range of $F$. The coefficients of functions in $L^1$ tend to $0$ at many rates, as @fig:omap-fourier shows.
 
 ::: figure fig:omap-fourier {fig=n7-omap-fourier width=0.7}
-The largest of $|a_k|$ and $|b_k|$ for three functions of $L^1[-\pi, \pi]$, on a logarithmic scale: $|t|$ (about $1/k^2$), the indicator function of $[0, \pi]$ (about $1/k$) and $|t|^{-1/2}$ (about $1/\sqrt{k}$). The null sequence $1 / \log(k + 1)$ tends to $0$ more slowly than all three.
+The largest of $|a_k|$ and $|b_k|$ for three functions of $L^1[-\pi, \pi]$, on a logarithmic scale: $|t|$ (about $1/k^2$), the indicator function of $[0, \pi]$ (about $1/k$) and $|t|^{-1/2}$ (about $1/\sqrt{k}$). The null sequence $1 / \log(k + 1)$ tends to $0$ more slowly than all three. The picture does not claim that this sequence lies outside the range.
 :::
 
 ## Each separable Banach space is a quotient of $\ell^1$

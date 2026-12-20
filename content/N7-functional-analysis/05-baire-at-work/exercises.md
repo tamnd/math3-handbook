@@ -7,7 +7,7 @@ Let $T_k p = k \big( p(1/k) - p(0) \big)$ as in @prop:omap-polynomials. Show tha
 :::
 
 ::: exercise exr:omap-projection-norms {level=1}
-Let $P$ be the projection of $\mathbb{R}^2$ onto the first axis along the line $y = x$. Find a formula for $P(x, y)$. Find $\lVert P \rVert$ for the norms $\lVert \cdot \rVert_\infty$ and $\lVert \cdot \rVert_1$, and compare with the value for $\lVert \cdot \rVert_2$ from @eq:omap-angle. Compare with @exr:hahn-projection-norm, which finds a projection of norm $1$ onto each line.
+Let $P$ be the projection of $\mathbb{R}^2$ onto the first axis along the line $y = x$. Find a formula for $P(x, y)$, and show that $\lVert P \rVert = \sqrt2$ for the Euclidean norm. Then find $\lVert P \rVert$ for the norms $\lVert \cdot \rVert_\infty$ and $\lVert \cdot \rVert_1$. Compare with @exr:hahn-projection-norm, which finds a projection of norm $1$ onto each line.
 :::
 
 ::: exercise exr:omap-c1-norms {level=1}
@@ -17,6 +17,14 @@ On $C^1[0, 1]$ let $\lVert f \rVert_a = \lVert f \rVert_\infty + \lVert f' \rVer
 ::: exercise exr:omap-trapezoid {level=2}
 1. The composite trapezoid rule with $n$ intervals has the nodes $j/n$ and the weights $\frac{1}{2n}, \frac{1}{n}, \dots, \frac{1}{n}, \frac{1}{2n}$. Show with @prop:omap-quadrature that it converges for each $f \in C[0, 1]$.
 2. Cut $[0, 1]$ into $n$ equal intervals, and apply the closed Newton-Cotes rule with $9$ nodes on each of them. Show that these composite rules converge for each $f \in C[0, 1]$, although some weights are negative.
+:::
+
+::: exercise exr:omap-derivative-closed {level=2}
+Prove part 1 of @prop:omap-derivative-closed. Let $f_n \in C^1[0, 1]$, $f_n \to f$ and $f_n' \to g$ uniformly. Show that $f \in C^1[0, 1]$ and $f' = g$, with the formula $f_n(x) = f_n(0) + \int_0^x f_n'$.
+:::
+
+::: exercise exr:omap-weakly-bounded {level=2}
+Prove @prop:omap-weakly-bounded. Let $J \colon X \to X^{**}$ be the canonical embedding (@def:hahn-bidual), and apply @thm:baire-uniform-boundedness to the functionals $J x$ with $x \in A$. Which space in the proof must be complete? Show that $X$ need not be complete.
 :::
 
 ::: exercise exr:omap-inverse-closed {level=2}
@@ -34,14 +42,14 @@ Let $X$ be a Banach space of infinite dimension, and let $f$ be the unbounded fu
 :::
 
 ::: exercise exr:omap-bilinear-c00 {level=2}
-On $c_{00}$ with the sup norm, let $B(x, y) = \sum_k k x_k y_k$. Show that $B$ is bounded in each variable, and that it is not continuous at $(0, 0)$. Which hypothesis of @prop:omap-bilinear fails?
+On $c_{00}$ with the sup norm, let $b(x, y) = \sum_k k x_k y_k$. Show that $b$ is bounded in each variable, and that it is not continuous at $(0, 0)$. Which hypothesis of @prop:omap-bilinear fails?
 :::
 
 ::: exercise exr:omap-partial-sums {level=2}
-Let $P_n x = (x_1, \dots, x_n, 0, 0, \ldots)$.
+Let $E_n x = (x_1, \dots, x_n, 0, 0, \ldots)$.
 
-1. Show that $P_n \to I$ strongly on $\ell^2$, and that $\lVert P_n - I \rVert = 1$ for each $n$.
-2. Does $P_n x \to x$ hold for each $x$ in $c_0$? In $\ell^\infty$?
+1. Show that $E_n \to I$ strongly on $\ell^2$, and that $\lVert E_n - I \rVert = 1$ for each $n$.
+2. Does $E_n x \to x$ hold for each $x$ in $c_0$? In $\ell^\infty$?
 :::
 
 ::: exercise exr:omap-l1-incomplete {level=2}

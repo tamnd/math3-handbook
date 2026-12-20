@@ -103,7 +103,7 @@ func AbsSum(w []*big.Rat) *big.Rat {
 // each as its values at the grid points i/m, i = 0, ..., m.
 func Newton(g func(float64) float64, m, steps int) [][]float64 {
 	// region newton
-	h := 1 / float64(m)
+	tau := 1 / float64(m)
 	a := make([]float64, m+1) // u_0 = 0
 	iterates := [][]float64{a}
 	for k := 0; k < steps; k++ {
@@ -112,10 +112,10 @@ func Newton(g func(float64) float64, m, steps int) [][]float64 {
 		sum := 0.0 // the trapezoid sum of 2 a u - a^2 up to the last point
 		for i := 1; i <= m; i++ {
 			f0 := 2*a[i-1]*u[i-1] - a[i-1]*a[i-1]
-			sum += h / 2 * f0
-			// u_i + sum + (h/2)(2 a_i u_i - a_i^2) = g(x_i)
-			u[i] = (g(float64(i)*h) - sum + h/2*a[i]*a[i]) / (1 + h*a[i])
-			sum += h / 2 * (2*a[i]*u[i] - a[i]*a[i])
+			sum += tau / 2 * f0
+			// u_i + sum + (tau/2)(2 a_i u_i - a_i^2) = g(x_i)
+			u[i] = (g(float64(i)*tau) - sum + tau/2*a[i]*a[i]) / (1 + tau*a[i])
+			sum += tau / 2 * (2*a[i]*u[i] - a[i]*a[i])
 		}
 		iterates = append(iterates, u)
 		a = u

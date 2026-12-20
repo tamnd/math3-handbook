@@ -50,7 +50,7 @@ for m in (9, 11):
     assert (w > 0).all() and abs(w.sum() - 1) < 1e-13
 
 ALT = ("Two panels of stems. Left: the nine weights of the closed Newton-Cotes rule at the equally spaced nodes of the "
-       "interval from 0 to 1, two of them negative, the one at the middle about -0.16, beside the nine positive Gauss "
+       "interval from 0 to 1, three of them negative, the one at the middle about -0.16, beside the nine positive Gauss "
        "weights at the Gauss nodes, all below 0.17. Right: the same for eleven points. The Newton-Cotes weights swing "
        "from about -0.44 to about 0.71, and the Gauss weights stay small and positive.")
 

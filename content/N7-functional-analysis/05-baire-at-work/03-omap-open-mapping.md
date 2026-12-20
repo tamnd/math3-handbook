@@ -28,7 +28,7 @@ Step 1 of the proof. Left: the closed convex sets $n K$ cover $Y$, so one of the
 :::
 
 ::: figure fig:omap-approximation {fig=n7-omap-approximation width=0.95}
-Step 2 of the proof, for $T(a, b) = (a, 0.8 \, b)$ on $\mathbb{R}^2$ with $\delta = 0.8$. Each correction $x_k$ is half as long as the one before, the partial sums $s_k$ converge to $x$, and $T s_k$ converges to $y$.
+Step 2 of the proof, for $T(a, b) = (a, 0.8 \, b)$ on $\mathbb{R}^2$. Each correction $x_k$ is half as long as the one before, the partial sums $s_k$ converge to $x$, and $T s_k$ converges to $y$.
 :::
 
 Step 1 finds a ball only in the closure of $T(B_X)$, since the theorem of Baire works with closed sets, and step 2 removes the closure. The image of the closed unit ball need not be closed. For $T a = \sum_k (1 - \frac1k) a_k$ on $\ell^1$, each $a$ with $\lVert a \rVert_1 \le 1$ has $|T a| \le \sum_k (1 - \frac1k) |a_k| < 1$, while $T e_k = 1 - \frac1k \to 1$. So the image of the closed unit ball is $(-1, 1)$.
@@ -48,5 +48,5 @@ Part 1 says the same thing near each point. If $g$ is close to $f_0'$, then $g =
 ::: check chk:omap-open-mapping
 1. Is the projection $(x, y) \mapsto x$ of $\mathbb{R}^2$ closed, that is, does it map closed sets to closed sets? Consider the set $x y = 1$.
 2. In step 2, why does $x$ lie in $2 B_X$ and not only in its closure?
-3. Let $T(a, b) = (a, 0.8 \, b)$ on $\mathbb{R}^2$ with the Euclidean norm. Find the largest $\delta$ with $B(0, \delta) \subseteq T(B_X)$. Compare the constant $c = 4/\delta$ of the proof with the smallest possible $c$.
+3. Let $T(a, b) = (a, 0.5 \, b)$ on $\mathbb{R}^2$ with the Euclidean norm. Find the largest $\delta$ with $B(0, \delta) \subseteq T(B_X)$. Compare the constant $c = 4/\delta$ of the proof with the smallest possible $c$.
 :::
