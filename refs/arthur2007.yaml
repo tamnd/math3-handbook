@@ -1,0 +1,11 @@
+key: arthur2007
+type: inproceedings
+authors: [David Arthur, Sergei Vassilvitskii]
+title: "k-means++: the advantages of careful seeding"
+venue: Proceedings of the Eighteenth Annual ACM-SIAM Symposium on Discrete Algorithms (SODA)
+publisher: Society for Industrial and Applied Mathematics
+pages: 1027-1035
+year: 2007
+url: https://theory.stanford.edu/~sergei/papers/kMeansPP-soda.pdf
+open: true
+note: Seeds k-means by sampling each centre with probability proportional to the squared distance to the nearest centre so far, and proves that the expected cost is at most 8(ln k + 2) times the optimum.

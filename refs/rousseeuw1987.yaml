@@ -1,0 +1,10 @@
+key: rousseeuw1987
+type: article
+authors: [Peter J. Rousseeuw]
+title: "Silhouettes: a graphical aid to the interpretation and validation of cluster analysis"
+journal: Journal of Computational and Applied Mathematics
+volume: 20
+year: 1987
+pages: 53-65
+doi: 10.1016/0377-0427(87)90125-7
+note: Defines the silhouette of a point from its mean distances to its own cluster and to the nearest other cluster, and the plot of the silhouettes of a partition.

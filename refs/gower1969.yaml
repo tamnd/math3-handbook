@@ -1,0 +1,11 @@
+key: gower1969
+type: article
+authors: [J. C. Gower, G. J. S. Ross]
+title: Minimum spanning trees and single linkage cluster analysis
+journal: Journal of the Royal Statistical Society, Series C (Applied Statistics)
+volume: 18
+number: 1
+year: 1969
+pages: 54-64
+doi: 10.2307/2346439
+note: Proves that single linkage clustering can be read off a minimum spanning tree of the points, and gives a program for it.
