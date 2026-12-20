@@ -12,6 +12,9 @@ $$ E_n(f) = \inf_{p \in P_n} \lVert f - p \rVert $$
 is the error of the best approximation of degree $n$. A polynomial $p^* \in P_n$ with $\lVert f - p^* \rVert = E_n(f)$ is a **best uniform approximation** of degree $n$ to $f$.
 :::
 
+::: lean def:sw-best-approximation
+:::
+
 The numbers $E_n(f)$ decrease as $n$ grows, since $P_n \subseteq P_{n+1}$, and they tend to $0$ by Weierstrass's theorem.
 
 ::: proposition prop:sw-best-exists (A best approximation exists)
@@ -73,6 +76,9 @@ and $c = e^{-1} + s - E = 1.26428$. @exr:sw-unique shows that the best approxima
 ::: definition def:sw-chebyshev-polynomial (Chebyshev polynomial)
 For $n \ge 0$ the **Chebyshev polynomial** $T_n$ is the function on $[-1, 1]$ with
 $$ T_n(\cos \theta) = \cos n\theta \qquad (0 \le \theta \le \pi) . $$
+:::
+
+::: lean def:sw-chebyshev-polynomial
 :::
 
 The formula $\cos (n + 1)\theta + \cos (n - 1)\theta = 2 \cos\theta \cos n\theta$ gives the recurrence

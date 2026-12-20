@@ -1,7 +1,7 @@
 ---
 title: Các hàm tách các tập đóng
 source: content/N3-real-analysis/05-continuous-maps/06-mcont-urysohn.md
-source_hash: "72007b5e"
+source_hash: "023cea24"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Khi đó $g$ là một ánh xạ liên tục từ $X$ vào $[0, 1]$, với $g(x)
 
 ::: proof
 Mẫu số dương tại mỗi điểm: nếu $d(x, A) + d(x, B) = 0$, thì cả hai khoảng cách đều bằng $0$, và theo @eq:mcont-zero-set điểm $x$ nằm trong $A \cap B$, mà tập này rỗng. Tử số và mẫu số liên tục theo @ex:mcont-distance, nên $g$ liên tục theo @prop:mcont-composition. Các giá trị nằm trong $[0, 1]$ vì tử số nhiều nhất bằng mẫu số. Cuối cùng, $g(x) = 0$ khi và chỉ khi $d(x, A) = 0$, và $g(x) = 1$ khi và chỉ khi $d(x, B) = 0$. Theo @eq:mcont-zero-set, đây là các điểm của $A$ và của $B$.
+:::
+
+::: lean prop:mcont-urysohn
 :::
 
 @fig:mcont-urysohn cho thấy các đường mức của $g$ với một hình vuông $A$ và một hình tròn $B$ của mặt phẳng. Hàm $a + (b - a) g$ liên tục, bằng $a$ trên $A$ và bằng $b$ trên $B$, với hai số $a$ và $b$ bất kỳ.
@@ -45,6 +48,9 @@ Cho $X$ là một không gian mêtric.
 1. Lấy $f(x) = d(x, A)$ khi $A$ khác rỗng, và $f = 1$ khi $A$ rỗng.
 2. Mỗi $U_n$ là mở theo @thm:mcont-open-preimage và chứa $A$. Một điểm nằm trong mọi $U_n$ có $d(x, A) = 0$, nên nó nằm trong $A$ theo @eq:mcont-zero-set.
 3. Khi $A$ hoặc $B$ rỗng, lấy $U = A$ và $V = X$, hoặc ngược lại. Trong trường hợp còn lại, lấy $U = \{ g < \tfrac12 \}$ và $V = \{ g > \tfrac12 \}$, với $g$ từ @prop:mcont-urysohn. Cả hai đều mở theo @thm:mcont-open-preimage, và chúng rời nhau.
+:::
+
+::: lean cor:mcont-closed-sets
 :::
 
 Phần 2 nói rằng mỗi tập đóng là một giao đếm được của các tập mở. Lấy phần bù, mỗi tập mở là một hợp đếm được của các tập đóng. Chương 9 và Chương 13 quay lại các tập thuộc những loại này.

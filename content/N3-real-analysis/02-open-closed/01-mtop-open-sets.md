@@ -8,6 +8,9 @@ In this chapter $(X, d)$ is a metric space, and balls are the open balls $B(x, r
 A set $U \subseteq X$ is an **open set** of $X$ when for each $x \in U$ there is a radius $r > 0$ with $B(x, r) \subseteq U$. We then also say that $U$ is **open** in $X$.
 :::
 
+::: lean def:mtop-open-set
+:::
+
 The radius may depend on the point. In $\mathbb{R}$ the interval $(0, 1)$ is open: for $x \in (0, 1)$ the radius $r = \min(x, 1 - x)$ works. The interval $[0, 1)$ is not open, since each ball $(-r, r)$ about $0$ contains negative numbers. The words "for each $x \in U$" also make the empty set open, since it has no points to check.
 
 ::: proposition prop:mtop-ball-open (Open balls are open)
@@ -18,6 +21,9 @@ For each $x \in X$ and $r > 0$, the ball $B(x, r)$ is an open set.
 Let $y \in B(x, r)$, and put $s = r - d(x, y)$, which is positive. For $z \in B(y, s)$ the triangle inequality gives
 $$ d(x, z) \le d(x, y) + d(y, z) < d(x, y) + s = r , $$
 so $z \in B(x, r)$. Thus $B(y, s) \subseteq B(x, r)$ (@fig:mtop-ball-is-open).
+:::
+
+::: lean prop:mtop-ball-open
 :::
 
 ::: figure fig:mtop-ball-is-open {fig=n3-mtop-ball-is-open width=0.5}
@@ -36,6 +42,9 @@ The proof uses the triangle inequality and nothing else, so it holds in each met
 
 ::: proof
 For part 1, the empty set has no points, and each ball of $X$ lies in $X$. For part 2, let $x$ lie in the union of a family of open sets $U_i$. Then $x \in U_i$ for some $i$, and some ball $B(x, r)$ lies in $U_i$, so it lies in the union. For part 3, let $x$ lie in $U_1 \cap \dots \cap U_n$. For each $k$ there is an $r_k > 0$ with $B(x, r_k) \subseteq U_k$. The radius $r = \min(r_1, \dots, r_n)$ is positive, and $B(x, r)$ lies in each $U_k$.
+:::
+
+::: lean thm:mtop-open-set-algebra
 :::
 
 The word "finitely" matters, since the minimum of infinitely many radii can be 0. In $\mathbb{R}$ the open intervals $(-1/n, 1/n)$ have the intersection $\{0\}$, which is not open. By part 2 each union of open balls is open. Conversely, each open set $U$ is a union of balls: for each $x \in U$ choose a ball $B(x, r_x) \subseteq U$, and $U$ is the union of these balls.

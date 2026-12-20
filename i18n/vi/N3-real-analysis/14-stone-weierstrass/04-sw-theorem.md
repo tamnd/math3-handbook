@@ -1,7 +1,7 @@
 ---
 title: Định lý Stone-Weierstrass
 source: content/N3-real-analysis/14-stone-weierstrass/04-sw-theorem.md
-source_hash: "5ef59951"
+source_hash: "02435a31"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $K$ là một không gian mêtric compact, và cho $A$ là một đại số
 Nếu $K$ chỉ có một điểm $x$, thì có một $g \in A$ với $g(x) \ne 0$. Mỗi $f \in C(K)$ là một bội hằng của $g$, nên $A = C(K)$.
 
 Cho $K$ có ít nhất hai điểm, và đặt $L = \overline A$. Theo @prop:sw-closure-algebra, $L$ là một đại số, và theo @prop:sw-square-root và @eq:sw-max-min, nó là một dàn. Theo @lem:sw-two-points, áp dụng cho $A$, tập $A \subseteq L$ nhận mọi giá trị $a$ và $b$ tại mọi cặp điểm $x \ne y$. Vậy @thm:sw-lattice áp dụng được cho $L$, và $L$ trù mật trong $C(K)$. Vì $L$ đóng, $L = C(K)$.
+:::
+
+::: lean thm:sw-stone-weierstrass
 :::
 
 Chứng minh có ba bước: phép lặp cho $\sqrt t$, đại số của @lem:sw-two-points, và lập luận compact của @thm:sw-lattice. Bước thứ nhất dùng những đa thức cụ thể của một biến, chứ không dùng định lý Weierstrass. Vậy ta có một chứng minh thứ ba của định lý đó.

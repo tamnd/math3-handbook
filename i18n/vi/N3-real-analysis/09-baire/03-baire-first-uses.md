@@ -1,7 +1,7 @@
 ---
 title: Những ứng dụng đầu tiên
 source: content/N3-real-analysis/09-baire/03-baire-first-uses.md
-source_hash: "3ffceb60"
+source_hash: "523151e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $X$ là một không gian mêtric đầy đủ khác rỗng, trong đó khô
 Giả sử $X$ đếm được, chẳng hạn $X = \{ a_1, a_2, a_3, \dots \}$, với một danh sách hữu hạn nếu $X$ hữu hạn. Mỗi tập $\{a_n\}$ không đâu trù mật, vì $a_n$ không phải là điểm cô lập (@ex:baire-nowhere-dense, phần 6). Vậy $X$ là một hợp đếm được của các tập không đâu trù mật, nghĩa là gầy trong chính nó. Điều này mâu thuẫn với phần 2 của @cor:baire-category.
 :::
 
+::: lean prop:baire-perfect-uncountable
+:::
+
 Đây là lập luận của @sec:cmpl-nested viết bằng ngôn ngữ phạm trù. Với $X = \mathbb{R}$, nó chứng minh lại rằng $\mathbb{R}$ không đếm được. Tập Cantor đóng trong $\mathbb{R}$, nên nó đầy đủ, và nó không có điểm cô lập. Mỗi điểm $x$ của $C$ có các chữ số tam phân $0$ và $2$ (@prop:cpt-cantor-digits), và đổi chữ số thứ $n$ cho một điểm của $C$ cách $x$ một khoảng $2 \cdot 3^{-n}$. Vậy mệnh đề chứng minh lại rằng $C$ không đếm được.
 
 Chứng minh cho nhiều hơn thế. Trong một không gian đầy đủ không có điểm cô lập, một tập đếm được là tập gầy, nên phần bù của nó là tập phần dư, và đặc biệt là trù mật. Điều này cũng đúng trong mỗi tập mở khác rỗng của không gian.
@@ -32,6 +35,9 @@ Tập $\mathbb{Q}$ không phải là một tập $G_\delta$ của $\mathbb{R}$. 
 Giả sử $\mathbb{Q} = \bigcap_n U_n$ với mỗi $U_n$ mở trong $\mathbb{R}$. Mỗi $U_n$ chứa $\mathbb{Q}$, nên nó trù mật. Với mỗi số hữu tỉ $q$, tập $V_q = \mathbb{R} \setminus \{q\}$ là mở và trù mật. Họ gồm tất cả các $U_n$ và tất cả các $V_q$ là đếm được, và giao của nó là
 $$ \bigcap_n U_n \cap \bigcap_{q \in \mathbb{Q}} V_q = \mathbb{Q} \setminus \mathbb{Q} = \varnothing . $$
 Điều này mâu thuẫn với @thm:baire-category, vì $\mathbb{R}$ đầy đủ. Khẳng định thứ hai suy ra bằng cách lấy phần bù.
+:::
+
+::: lean prop:baire-rationals
 :::
 
 Cùng chứng minh đó cho thấy một tập con đếm được trù mật của một không gian đầy đủ không có điểm cô lập không bao giờ là một tập $G_\delta$. Tập số hữu tỉ là một tập $F_\sigma$ gầy, còn tập số vô tỉ là một tập $G_\delta$ phần dư. Hai lớp tập trong @sec:baire-meagre hành xử khác nhau ở hai phía.
@@ -52,6 +58,9 @@ Cho $x \in G_n$, với $r$ như trong @eq:baire-small-variation, và cho $x' \in
 Giả sử $f$ liên tục tại $x$, và cho $n \ge 1$. Có một $r > 0$ với $d(f(y), f(x)) < \tfrac{1}{2n}$ khi $y \in B(x, r)$. Với $y, z \in B(x, r)$, bất đẳng thức tam giác cho $d(f(y), f(z)) < \tfrac1n$. Vậy $x \in G_n$ với mỗi $n$.
 
 Ngược lại, cho $x \in \bigcap_n G_n$, và cho $\varepsilon > 0$. Chọn $n$ với $\tfrac1n < \varepsilon$, và $r$ như trong @eq:baire-small-variation. Với $z = x$, ta được $d(f(y), f(x)) < \varepsilon$ khi $y \in B(x, r)$. Vậy $f$ liên tục tại $x$.
+:::
+
+::: lean thm:baire-continuity-points
 :::
 
 Chứng minh không dùng định lý Baire, và kết quả đúng trong mỗi không gian mêtric. Phần bù của nó là một khẳng định về các điểm gián đoạn: chúng tạo thành một tập $F_\sigma$, hợp của các tập đóng $X \setminus G_n$.
@@ -76,6 +85,9 @@ Không có ánh xạ $f \colon \mathbb{R} \to Y$, vào bất kỳ không gian m�
 
 ::: proof
 Với một ánh xạ như vậy, tập các điểm liên tục sẽ là $\mathbb{Q}$. Theo @thm:baire-continuity-points nó là một tập $G_\delta$, còn theo @prop:baire-rationals thì $\mathbb{Q}$ không phải.
+:::
+
+::: lean cor:baire-no-rational-continuity
 :::
 
 N1 đã đặt câu hỏi này trong @exr:cont-thomae-volterra. Vito Volterra trả lời nó năm 1881 bằng một chứng minh khác, trước khi định lý Baire ra đời [@oconnor2013v]. Định lý cho nhiều hơn thế. Nếu $f \colon \mathbb{R} \to Y$ liên tục tại mỗi điểm của một tập trù mật $D$ thì tập $\bigcap_n G_n$ các điểm liên tục của nó là một tập $G_\delta$ trù mật, nên nó là tập phần dư và không đếm được (@exr:baire-dense-g-delta). Một hàm liên tục trên một tập trù mật thì liên tục trên một tập lớn.

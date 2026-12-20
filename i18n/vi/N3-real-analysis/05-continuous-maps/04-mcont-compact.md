@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ liên tục trên các không gian compact
 source: content/N3-real-analysis/05-continuous-maps/04-mcont-compact.md
-source_hash: "659e4348"
+source_hash: "6bb14622"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $f \colon X \to Y$ liên tục, và cho $K \subseteq X$ compact. Khi đó $f
 
 ::: proof
 Cho $\mathcal{V}$ là một phủ mở của $f(K)$. Với mỗi $V \in \mathcal{V}$, nghịch ảnh $f^{-1}(V)$ là mở theo @thm:mcont-open-preimage, và các nghịch ảnh này phủ $K$. Vì $K$ compact, hữu hạn trong số chúng, $f^{-1}(V_1), \dots, f^{-1}(V_m)$, phủ $K$. Khi đó $V_1, \dots, V_m$ phủ $f(K)$.
+:::
+
+::: lean thm:mcont-compact-image
 :::
 
 Một chứng minh bằng dãy cũng ngắn như vậy. Một dãy của $f(K)$ có dạng $f(x_n)$ với $x_n \in K$. Một dãy con $x_{n_k}$ nào đó hội tụ tới một điểm $x \in K$, và khi đó $f(x_{n_k}) \to f(x)$ theo @prop:mcont-sequential.
@@ -29,6 +32,9 @@ $$ f(p) \le f(x) \le f(q) \quad \text{với mọi } x \in K . $$
 
 ::: proof
 Theo @thm:mcont-compact-image, tập $f(K)$ là một tập con compact của $\mathbb{R}$. Nó bị chặn và đóng theo @prop:cpt-closed-bounded, và nó khác rỗng. Cận trên đúng $M$ của nó là một giới hạn của các điểm của $f(K)$, nên nó nằm trong $f(K)$ theo @thm:mtop-closed-sequential. Vậy $M = f(q)$ với một $q \in K$ nào đó. Cận dưới đúng được xử lý theo cùng cách.
+:::
+
+::: lean thm:mcont-extreme-value
 :::
 
 Với $K = [a, b]$, đây là định lý giá trị lớn nhất nhỏ nhất của N1 (@thm:extreme-value). @fig:mcont-extreme-value minh họa nó cho một hàm tuyến tính trên một tập compact của mặt phẳng. Giá trị lớn nhất đạt tại nơi đường mức cuối cùng của hàm gặp tập.
@@ -51,6 +57,9 @@ Một tập compact $K$ của mặt phẳng, giới hạn bởi đường cong $
 3. Hàm $x \mapsto d(x, F)$ liên tục trên $K$, và nó dương trên đó: $d(x, F) = 0$ sẽ đặt $x$ vào bao đóng của $F$, mà bao đóng đó là $F$. Giá trị nhỏ nhất $r$ của nó trên $K$ là dương, và $d(x, y) \ge d(x, F) \ge r$.
 :::
 
+::: lean cor:mcont-nearest-point
+:::
+
 Phần 3 không còn đúng với hai tập đóng. Trong $\mathbb{R}^2$, trục $x$ và hypebol $xy = 1$ là đóng và rời nhau, và các điểm $(n, 0)$ và $(n, 1/n)$ cách nhau $1/n$.
 
 ## Ánh xạ ngược
@@ -63,6 +72,9 @@ Cho $K$ là một không gian mêtric compact và cho $f \colon K \to Y$ là m�
 
 ::: proof
 Ta chứng minh rằng $g = f^{-1}$ liên tục bằng (3) của @thm:mcont-open-preimage. Cho $F$ đóng trong $K$. Khi đó $F$ compact theo @prop:cpt-closed-subset, nên $f(F)$ compact theo @thm:mcont-compact-image, và nó đóng trong $Y$ theo @prop:cpt-closed-bounded. Nhưng $f(F)$ là nghịch ảnh $g^{-1}(F)$. Vậy nghịch ảnh của mỗi tập đóng qua $g$ là đóng, và $g$ liên tục.
+:::
+
+::: lean thm:mcont-compact-bijection
 :::
 
 Chứng minh cho thấy nhiều hơn: một ánh xạ liên tục từ một không gian compact biến các tập đóng thành các tập đóng (@exr:mcont-closed-map). Với $K = [a, b]$, định lý cho một chứng minh thứ hai của @thm:continuous-inverse trên các khoảng đóng. Nó cũng cho thấy rằng phép tham số hóa $t \mapsto (\cos t, \sin t)$ của đường tròn trở thành một phép đồng phôi khi ta dán hai đầu mút của $[0, 2\pi]$ lại với nhau. Câu hỏi tự kiểm tra tiếp theo làm điều này chính xác.

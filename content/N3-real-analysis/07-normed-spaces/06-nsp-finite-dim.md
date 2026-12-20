@@ -31,6 +31,9 @@ $$ \lVert Tx \rVert \le \sum_k |c_k| \, \lVert Te_k \rVert \le \Big( \max_k \lVe
 For part 4, let $A \subseteq V$ be closed and bounded. Its preimage under $\Phi$ is closed and bounded in $\mathbb{R}^n$, so it is compact by @thm:cpt-heine-borel. Its image $A$ under $\Phi$ is compact by @thm:mcont-compact-image. Compact sets are closed and bounded in each metric space, by @prop:cpt-closed-bounded.
 :::
 
+::: lean cor:nsp-finite-dim
+:::
+
 ## Riesz's lemma
 
 In infinite dimension part 4 fails. In $\ell^2$ the unit vectors $e_k$ have $d_2(e_j, e_k) = \sqrt 2$ for $j \ne k$, and so the closed unit ball is not compact (@prop:cpt-l2-ball). That proof uses the right angles between the $e_k$. A general normed space has no angles, and the next lemma replaces them.
@@ -42,6 +45,9 @@ Let $V$ be a normed space, let $Y$ be a closed subspace with $Y \ne V$, and let 
 ::: proof
 Take $v \in V$ outside $Y$, and let $d = \inf_{y \in Y} \lVert v - y \rVert$ be its distance from $Y$. Then $d > 0$: otherwise points of $Y$ come arbitrarily close to $v$, and $v$ lies in the closure of $Y$, which is $Y$. Since $d/\theta > d$, there is a $y_0 \in Y$ with $\lVert v - y_0 \rVert \le d/\theta$. Let $x = (v - y_0)/\lVert v - y_0 \rVert$, so $\lVert x \rVert = 1$. For $y \in Y$ the vector $y' = y_0 + \lVert v - y_0 \rVert \, y$ lies in $Y$, and
 $$ \lVert x - y \rVert = \frac{\lVert v - y' \rVert}{\lVert v - y_0 \rVert} \ge \frac{d}{d/\theta} = \theta . $$
+:::
+
+::: lean thm:nsp-riesz-lemma
 :::
 
 @fig:nsp-riesz-lemma shows the proof in the plane with the norm $\lVert \cdot \rVert_\infty$, where the unit sphere is a square.
@@ -56,6 +62,9 @@ The closed unit ball $\{ x \in V : \lVert x \rVert \le 1 \}$ of a normed space $
 
 ::: proof
 If $V$ is finite-dimensional, the ball is closed and bounded, and it is compact by @cor:nsp-finite-dim. Let $V$ be infinite-dimensional. Take any $x_1$ with $\lVert x_1 \rVert = 1$. Suppose that $x_1, \dots, x_n$ are chosen. Their sums with real coefficients form a finite-dimensional subspace $Y_n$, which is closed by @cor:nsp-finite-dim, and $Y_n \ne V$. Riesz's lemma with $\theta = \tfrac12$ gives $x_{n+1}$ with $\lVert x_{n+1} \rVert = 1$ and $\lVert x_{n+1} - y \rVert \ge \tfrac12$ for all $y \in Y_n$, in particular for $y = x_1, \dots, x_n$. The sequence $(x_n)$ in the unit ball has $\lVert x_n - x_m \rVert \ge \tfrac12$ for $m \ne n$, so no subsequence is a Cauchy sequence, and none converges. By @thm:cpt-sequential-equivalence the ball is not compact.
+:::
+
+::: lean cor:nsp-compact-ball
 :::
 
 So the closed bounded sets of $C[0, 1]$, $\ell^1$ and $c_0$ need not be compact, and a continuous function on such a set may have no maximum. Chapter 10 describes the compact sets of $C(K)$: by the Arzelà-Ascoli theorem, they are the closed, bounded and equicontinuous sets.

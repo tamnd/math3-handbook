@@ -12,6 +12,9 @@ where $\tfrac13 C_n$ is the set of the numbers $x/3$ with $x \in C_n$, and $\tfr
 The **Cantor set** is the set $C = \bigcap_{n \ge 0} C_n$.
 :::
 
+::: lean def:cpt-cantor-set
+:::
+
 ::: figure fig:cpt-cantor-steps {fig=n3-cpt-cantor-steps width=0.8}
 The first five stages $C_0, \dots, C_4$ of the Cantor set. Each stage keeps the two outer thirds of each interval of the stage before. The stage $C_n$ consists of $2^n$ closed intervals of length $3^{-n}$, and the Cantor set is what all stages have in common.
 :::
@@ -37,6 +40,9 @@ $$ s_{w'} - s_w \ge 2 \cdot 3^{-j} - \sum_{k = j+1}^{n} 2 \cdot 3^{-k} = 3^{-j} 
 so the intervals $I_w$ and $I_{w'}$ do not meet.
 
 For part 2, let $x = \sum_k a_k 3^{-k}$ with each $a_k \in \{0, 2\}$. For each $n$, the tail $\sum_{k > n} a_k 3^{-k}$ lies between $0$ and $3^{-n}$, so $x$ lies in $I_{a_1 \dots a_n} \subseteq C_n$. So $x \in C$. Conversely, let $x \in C$. For each $n$, $x$ lies in exactly one interval $I_{w_n}$ of $C_n$, with $w_n$ of length $n$, by part 1. The interval $I_{w_{n+1}}$ lies in the interval of $C_n$ named by the first $n$ letters of $w_{n+1}$, so that word is $w_n$. So the words $w_n$ extend one another, and they are the first $n$ letters of one sequence $(a_k)$. Since $x$ and $s_{w_n}$ both lie in $I_{w_n}$, we get $|x - s_{w_n}| \le 3^{-n}$, and so $x = \sum_k a_k 3^{-k}$. Two different sequences of digits 0 and 2 first differ at some place $j$, and then they name two disjoint intervals of $C_j$. So they give different numbers.
+:::
+
+::: lean prop:cpt-cantor-digits
 :::
 
 So the points of $C$ are the numbers whose ternary digits avoid $1$, where for an end such as $\tfrac13$ we take the form $0.0222\dots_3$. For example $\tfrac{1}{10} = 0.\overline{0022}_3$, with the block $0022$ repeated, so $\tfrac{1}{10} \in C$. The number $\tfrac12 = 0.111\dots_3$ has only this form, and it is not in $C$, as it lies in the first middle third. @fig:cpt-cantor-tree shows the digits as a tree: each point of $C$ is an infinite path from the root.

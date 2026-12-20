@@ -91,6 +91,9 @@ Use the Go package `examples/N3/editdist`, or write your own program, for these 
 In Mathlib, `hammingDist x y` is the Hamming distance of two functions `x y : ι → β` on a finite type `ι`; a word of length $n$ over the alphabet $\{0, 1\}$ is a function `Fin n → Bool`. Prove in Lean the triangle inequality and the symmetry of the Hamming distance for these words, and the fact that $d_H(u, u) = 0$.
 :::
 
+::: lean exr:ms-hamming-lean
+:::
+
 ::: exercise exr:ms-lp-spaces {level=3}
 Let $1 < p < \infty$, and let $q$ be given by $\tfrac1p + \tfrac1q = 1$. For a real sequence $x$ put $\lVert x \rVert_p = (\sum_k |x_k|^p)^{1/p}$, and let $\ell^p$ be the set of the sequences with $\lVert x \rVert_p$ finite.
 

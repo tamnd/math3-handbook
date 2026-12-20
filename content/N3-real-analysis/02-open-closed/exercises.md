@@ -69,6 +69,9 @@ Let $d(x, y) = |\arctan x - \arctan y|$ for real $x$ and $y$.
 In Mathlib, `IsClosed s` says that a set `s` of a metric space is closed, and `Filter.Tendsto x Filter.atTop (nhds a)` says that the sequence `x` converges to `a`. Prove in Lean that `Metric.closedBall a r` is closed, and that if `x n ∈ s` for all `n` and `x` converges to `a`, with `s` closed, then `a ∈ s`.
 :::
 
+::: lean exr:mtop-closed-lean
+:::
+
 ::: exercise exr:mtop-binary-compute {level=2 compute=true}
 1. For $n \le 12$, list the $2^n$ words of $\{0, 1\}^n$, and check that any two different words are at $d_\infty$ distance 1.
 2. Given a list $w_1, \dots, w_n$ of words of length $n$, let $v$ be the word whose letter $k$ differs from letter $k$ of $w_k$. Check on many random lists that $d_\infty(v, w_k) = 1$ for each $k$.

@@ -1,7 +1,7 @@
 ---
 title: Ba dạng của tính compact là một
 source: content/N3-real-analysis/04-compactness/04-cpt-equivalence.md
-source_hash: "f5c77001"
+source_hash: "27c8eedc"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bây giờ ta có ba tính chất của một tập $K$ của một không gian 
 
 ::: definition def:cpt-lebesgue-number (Số Lebesgue)
 Cho $\mathcal{U}$ là một phủ mở của một tập $K$ của một không gian mêtric. Một số $\delta > 0$ là một **số Lebesgue** của $\mathcal{U}$ khi với mỗi $x \in K$, hình cầu $B(x, \delta)$ nằm trong một phần tử nào đó của $\mathcal{U}$.
+:::
+
+::: lean def:cpt-lebesgue-number
 :::
 
 Mỗi số dương nhỏ hơn lại là một số Lebesgue. Một phủ không nhất thiết có số Lebesgue. Phủ của $(0, 1]$ bởi các khoảng $(1/n, 2)$ không có số Lebesgue nào: hình cầu $B(x, \delta)$ quanh một điểm $x < \delta$ chứa các điểm gần $0$ và không nằm trong $U_n$ nào.
@@ -22,6 +25,9 @@ Cho $K$ là một tập compact theo dãy của một không gian mêtric $X$. K
 Cho $\mathcal{U}$ là một phủ mở của $K$ không có số Lebesgue. Khi đó với mỗi $n$, số $1/n$ không thỏa mãn, nên có một điểm $x_n \in K$ có hình cầu $B(x_n, 1/n)$ không nằm trong phần tử nào của $\mathcal{U}$. Một dãy con $(x_{n_k})$ hội tụ về một điểm $x \in K$. Chọn một phần tử $U$ của $\mathcal{U}$ với $x \in U$, và $r > 0$ với $B(x, r) \subseteq U$.
 
 Chọn $k$ với $d(x_{n_k}, x) < r/2$ và $1/n_k < r/2$. Với $y \in B(x_{n_k}, 1/n_k)$, bất đẳng thức tam giác cho $d(y, x) < 1/n_k + r/2 < r$. Vậy $B(x_{n_k}, 1/n_k) \subseteq B(x, r) \subseteq U$, điều này mâu thuẫn với cách chọn $x_{n_k}$.
+:::
+
+::: lean thm:cpt-lebesgue-number
 :::
 
 @fig:cpt-lebesgue-number cho thấy một số Lebesgue của một phủ của một hình chữ nhật. Chương trình vẽ hình này tính, với mỗi điểm $x$ của một lưới mịn trên $K$, số $\max_i (r_i - |x - c_i|)$, trong đó $U_i$ là hình tròn tâm $c_i$ bán kính $r_i$. Hình cầu bán kính này quanh $x$ nằm trong hình tròn tốt nhất. Số nhỏ nhất trong các số này trên $K$ là số Lebesgue lớn nhất, và nó vào khoảng $0.14$.
@@ -50,12 +56,18 @@ Với một tập con $K$ của một không gian mêtric $X$, các điều sau 
 *(2) suy ra (1).* Cho $\mathcal{U}$ là một phủ mở của $K$. Theo @thm:cpt-lebesgue-number, nó có một số Lebesgue $\delta$. Theo phần đã chứng minh và @prop:cpt-net-inside, $K$ có một $\delta$-lưới hữu hạn $\{ s_1, \dots, s_m \}$ gồm các điểm của $K$. Mỗi hình cầu $B(s_j, \delta)$ nằm trong một phần tử $U_j$ nào đó của $\mathcal{U}$. Vì các hình cầu phủ $K$, các tập $U_1, \dots, U_m$ cũng vậy.
 :::
 
+::: lean thm:cpt-sequential-equivalence
+:::
+
 Chứng minh (3) suy ra (2) là phép chia đôi của N1 dưới một dạng mới. Ở đó, một khoảng được chia đôi, và nửa chứa vô hạn số hạng được giữ lại. Ở đây, một hình cầu bán kính $1/k$ chứa vô hạn số hạng được giữ lại. Tính đầy đủ của $K$ thay cho tính đầy đủ của $\mathbb{R}$.
 
 Trong một không gian đầy đủ $X$, một tập con là đầy đủ khi và chỉ khi nó đóng, theo @thm:cmpl-closed-subspace. Điều này cho một dạng của định lý thường dễ kiểm tra nhất.
 
 ::: corollary cor:cpt-closed-totally-bounded (Các tập compact của một không gian đầy đủ)
 Trong một không gian mêtric đầy đủ, một tập là compact khi và chỉ khi nó đóng và hoàn toàn bị chặn.
+:::
+
+::: lean cor:cpt-closed-totally-bounded
 :::
 
 Vậy trong một không gian đầy đủ, tính compact và các tập đóng bị chặn chỉ khác nhau ở khoảng cách giữa bị chặn và hoàn toàn bị chặn. @sec:cpt-heine-borel dùng điều này trong $\mathbb{R}^m$ và trong $\ell^2$.
@@ -70,6 +82,9 @@ Mỗi không gian mêtric compact $K$ là khả li.
 
 ::: proof
 Theo định lý, $K$ hoàn toàn bị chặn. Với mỗi $n \ge 1$, chọn một $(1/n)$-lưới hữu hạn $S_n$ gồm các điểm của $K$, theo @prop:cpt-net-inside. Hợp $D = \bigcup_n S_n$ là đếm được. Mỗi hình cầu $B(x, r)$ của $K$ chứa một điểm của $S_n$ với $1/n < r$, nên $D$ trù mật trong $K$.
+:::
+
+::: lean prop:cpt-separable
 :::
 
 Vậy một không gian không khả li, chẳng hạn $\ell^\infty$ theo @thm:mtop-linf-not-separable, thì không compact. Hệ quả thứ hai là một dạng của định lý giao Cantor không cần các đường kính, được chứng minh trong @sec:cpt-products.

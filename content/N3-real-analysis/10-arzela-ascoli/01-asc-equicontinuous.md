@@ -19,8 +19,14 @@ The family $\mathcal{F}$ is **equicontinuous** at the point $x_0 \in X$ when for
 $$ d_Y(f(x), f(x_0)) < \varepsilon \qquad \text{for all } f \in \mathcal{F} \text{ and all } x \in X \text{ with } d_X(x, x_0) < \delta . $$ {#eq:asc-equicontinuous-at}
 :::
 
+::: lean def:asc-equicontinuous-at
+:::
+
 ::: definition def:asc-equicontinuous (Equicontinuous family)
 The family $\mathcal{F}$ is an **equicontinuous family** when it is equicontinuous at each point of $X$.
+:::
+
+::: lean def:asc-equicontinuous
 :::
 
 The number $\delta$ in @eq:asc-equicontinuous-at may depend on $\varepsilon$ and on $x_0$, but not on $f$. Each map of an equicontinuous family is continuous. A sequence $(f_n)$ is equicontinuous when the family $\{ f_n : n \ge 1 \}$ is. When $\delta$ does not depend on $x_0$ either, we get the uniform form.
@@ -28,6 +34,9 @@ The number $\delta$ in @eq:asc-equicontinuous-at may depend on $\varepsilon$ and
 ::: definition def:asc-uniformly-equicontinuous (Uniformly equicontinuous family)
 The family $\mathcal{F}$ is **uniformly equicontinuous** when for each $\varepsilon > 0$ there is a $\delta > 0$ such that
 $$ d_Y(f(x), f(x')) < \varepsilon \qquad \text{for all } f \in \mathcal{F} \text{ and all } x, x' \in X \text{ with } d_X(x, x') < \delta . $$ {#eq:asc-uniformly-equicontinuous}
+:::
+
+::: lean def:asc-uniformly-equicontinuous
 :::
 
 In the words of @def:mcont-modulus, the family is uniformly equicontinuous exactly when $\sup_{f \in \mathcal{F}} \omega_f(\delta) \to 0$ as $\delta \to 0$. So the maps share one modulus of continuity. @fig:asc-equicontinuous-delta shows three functions with slopes at most $1$. A box of width $2\delta$ and height $2\varepsilon$, with $\delta = \varepsilon$, fits each graph at each point.
@@ -54,6 +63,9 @@ Let $L \ge 0$, and let each map $f \in \mathcal{F}$ satisfy $d_Y(f(x), f(x')) \l
 Let $\varepsilon > 0$ and $\delta = \varepsilon/(L + 1)$. If $d_X(x, x') < \delta$, then $d_Y(f(x), f(x')) \le L\delta < \varepsilon$ for each $f \in \mathcal{F}$. For differentiable functions on an interval, the mean value theorem gives $|f(x) - f(x')| \le L |x - x'|$.
 :::
 
+::: lean prop:asc-lipschitz-family
+:::
+
 Two families of this kind appear often. For each $g \in C[a, b]$ with $\lVert g \rVert_\infty \le 1$ the function $F_g(x) = \int_a^x g$ satisfies $|F_g(x) - F_g(x')| \le |x - x'|$. So the family of the functions $F_g$ is uniformly equicontinuous. And a solution of $y' = f(t, y)$ with $|f| \le M$ has slopes at most $M$, so the solutions of one such equation form a uniformly equicontinuous family. @sec:asc-peano uses this.
 
 ## Compact spaces
@@ -68,6 +80,9 @@ Let $K$ be a compact metric space, and let $\mathcal{F}$ be an equicontinuous fa
 Suppose not. Then there is an $\varepsilon > 0$ such that no $\delta$ satisfies @eq:asc-uniformly-equicontinuous. With $\delta = \tfrac1n$ we get points $x_n, x_n' \in K$ and maps $f_n \in \mathcal{F}$ with
 $$ d(x_n, x_n') < \tfrac1n \qquad \text{and} \qquad d(f_n(x_n), f_n(x_n')) \ge \varepsilon . $$
 The space $K$ is sequentially compact (@thm:cpt-sequential-equivalence), so a subsequence $x_{n_k}$ converges to a point $x \in K$. Then $x_{n_k}' \to x$ as well. Equicontinuity at $x$ gives a $\delta > 0$ with $d(f(z), f(x)) < \varepsilon/2$ for all $f \in \mathcal{F}$ and all $z$ with $d(z, x) < \delta$. For large $k$ both $x_{n_k}$ and $x_{n_k}'$ lie within $\delta$ of $x$, and the triangle inequality gives $d(f_{n_k}(x_{n_k}), f_{n_k}(x_{n_k}')) < \varepsilon$. This is a contradiction.
+:::
+
+::: lean thm:asc-uniform-equicontinuity
 :::
 
 The family $x^n$ shows that the theorem needs equicontinuity at each point of $K$, including the points where it is hardest. On $[0, q]$ with $q < 1$ these functions are equicontinuous, and so uniformly equicontinuous.

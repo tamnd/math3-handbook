@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ tuyến tính bị chặn
 source: content/N3-real-analysis/07-normed-spaces/05-nsp-operators.md
-source_hash: "a66f8147"
+source_hash: "948b32d2"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,11 +13,17 @@ Cho $V$ và $W$ là các không gian định chuẩn. Một ánh xạ tuyến t�
 $$ \lVert Tx \rVert \le M \lVert x \rVert \quad \text{với mọi } x \in V . $$
 :::
 
+::: lean def:nsp-bounded-operator
+:::
+
 Từ “bị chặn” nói về hình cầu đơn vị. Một ánh xạ tuyến tính bị chặn gửi hình cầu đơn vị vào hình cầu bán kính $M$, nhưng nó không phải là một hàm bị chặn trên $V$ trừ khi $T = 0$, vì $\lVert T(cx) \rVert = |c| \, \lVert Tx \rVert$.
 
 ::: definition def:nsp-operator-norm (Chuẩn toán tử)
 Cho $V$ và $W$ là các không gian định chuẩn. Các ánh xạ tuyến tính bị chặn $V \to W$ tạo thành **không gian các ánh xạ tuyến tính bị chặn** $L(V, W)$, và $L(V) = L(V, V)$. **Chuẩn toán tử** của $T \in L(V, W)$ là
 $$ \lVert T \rVert = \sup \{ \lVert Tx \rVert : x \in V, \ \lVert x \rVert \le 1 \} . $$
+:::
+
+::: lean def:nsp-operator-norm
 :::
 
 Với $x \ne 0$, vectơ $x/\lVert x \rVert$ có chuẩn $1$, nên $\lVert Tx \rVert \le \lVert T \rVert \, \lVert x \rVert$. Mỗi hằng số $M$ của @def:nsp-bounded-operator đều không nhỏ hơn $\lVert T \rVert$. Vậy $\lVert T \rVert$ là hằng số nhỏ nhất như vậy.
@@ -38,6 +44,9 @@ và $T$ bị chặn với $M = 2/\delta$.
 Với phần 2, tổng và bội của các ánh xạ tuyến tính là tuyến tính, và $\lVert (S + T)x \rVert \le \lVert Sx \rVert + \lVert Tx \rVert$ và $\lVert (cT)x \rVert = |c| \, \lVert Tx \rVert$. Lấy sup trên $\lVert x \rVert \le 1$. Ta được $\lVert S + T \rVert \le \lVert S \rVert + \lVert T \rVert$ và $\lVert cT \rVert = |c| \, \lVert T \rVert$. Nếu $\lVert T \rVert = 0$ thì $Tx = 0$ với mọi $x$. Cuối cùng, $\lVert STx \rVert \le \lVert S \rVert \, \lVert Tx \rVert \le \lVert S \rVert \, \lVert T \rVert \, \lVert x \rVert$.
 
 Với phần 3, cho $(T_n)$ là một dãy Cauchy trong $L(V, W)$. Với mỗi $x$, $\lVert T_n x - T_m x \rVert \le \lVert T_n - T_m \rVert \, \lVert x \rVert$, nên $(T_n x)$ là một dãy Cauchy của $W$ có giới hạn $Tx$. Ánh xạ $T$ là tuyến tính, vì $T_n(x + y) = T_n x + T_n y$ và $T_n(cx) = c T_n x$, và các phép toán liên tục theo @prop:nsp-operations. Cho $\varepsilon > 0$, và lấy $N$ với $\lVert T_n - T_m \rVert < \varepsilon$ khi $m, n \ge N$. Với $\lVert x \rVert \le 1$ và $m, n \ge N$, điều này cho $\lVert T_n x - T_m x \rVert < \varepsilon$. Cho $m \to \infty$: khi đó $\lVert T_n x - Tx \rVert \le \varepsilon$. Vậy $T_n - T$ bị chặn, $T = T_n - (T_n - T)$ bị chặn, và $\lVert T_n - T \rVert \le \varepsilon$ với $n \ge N$.
+:::
+
+::: lean thm:nsp-bounded-continuous
 :::
 
 Chứng minh phần 3 chính là chứng minh của @prop:nsp-uniformly-cauchy: hội tụ trong $L(V, W)$ là hội tụ đều trên hình cầu đơn vị của $V$.

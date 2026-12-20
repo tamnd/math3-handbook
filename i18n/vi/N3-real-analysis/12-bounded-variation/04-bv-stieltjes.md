@@ -1,7 +1,7 @@
 ---
 title: Tích phân Riemann-Stieltjes
 source: content/N3-real-analysis/12-bounded-variation/04-bv-stieltjes.md
-source_hash: "d23f2d97"
+source_hash: "66e1c8a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ $$ S(f, \alpha, P, t) = \sum_{i = 1}^{m} f(t_i) \, \big( \alpha(x_i) - \alpha(x_
 Hàm $\alpha$ là **hàm tích phân theo**. Ta viết $\Delta \alpha_i = \alpha(x_i) - \alpha(x_{i-1})$.
 :::
 
+::: lean def:bv-rs-sum
+:::
+
 ::: definition def:bv-rs-integral (Tích phân Riemann-Stieltjes)
 Hàm $f$ khả tích Riemann-Stieltjes theo $\alpha$ trên $[a, b]$ khi có một số $I$ với tính chất sau: với mỗi $\varepsilon > 0$ có $\delta > 0$ sao cho
 $$ |S(f, \alpha, P, t) - I| < \varepsilon $$
 với mỗi phân hoạch $P$ có $\operatorname{mesh}(P) < \delta$ (@def:mesh) và mỗi cách chọn điểm đánh dấu. Số $I$ là **tích phân Riemann-Stieltjes** $\int_a^b f \, d\alpha$.
+:::
+
+::: lean def:bv-rs-integral
 :::
 
 Giới hạn là duy nhất, như với dãy số. Với $\alpha(x) = x$, các tổng là các tổng Riemann, và theo @thm:riemann-sums-converge, tích phân là tích phân Riemann của N1. Các tổng tuyến tính theo $f$ và theo $\alpha$. Vậy nếu $\int f \, d\alpha$ và $\int g \, d\alpha$ tồn tại, thì $\int (f + g) \, d\alpha$ tồn tại và bằng tổng của chúng, và điều tương tự đúng với các bội hằng số và với tổng của các hàm tích phân theo. Một hàm tích phân theo là hằng số cho tích phân bằng $0$.

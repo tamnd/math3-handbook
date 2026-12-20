@@ -15,12 +15,18 @@ $$ V_a^b(f) = \sup_P V(f, P) , $$
 the supremum over all partitions $P$ of $[a, b]$. It is a number in $[0, \infty]$.
 :::
 
+::: lean def:bv-variation
+:::
+
 If we add a point $y$ between $x_{i-1}$ and $x_i$, the term $|f(x_i) - f(x_{i-1})|$ becomes $|f(y) - f(x_{i-1})| + |f(x_i) - f(y)|$, which is at least as large by the triangle inequality. So a refinement $Q$ of $P$ gives
 $$ V(f, Q) \ge V(f, P) . $$ {#eq:bv-refinement}
 The partition $\{a, b\}$ gives $V_a^b(f) \ge |f(b) - f(a)|$. For the function of @fig:bv-opening the partition at the four turning points gives the sum $6.08$, and each refinement keeps this value, since $f$ is monotone between the turning points. So $V_0^3(f) = 6.08$.
 
 ::: definition def:bv-bounded-variation (Bounded variation)
 A function $f \colon [a, b] \to \mathbb{R}$ has **bounded variation** when $V_a^b(f) < \infty$. We write $BV[a, b]$ for the set of these functions.
+:::
+
+::: lean def:bv-bounded-variation
 :::
 
 A function of bounded variation is bounded. For $x \in [a, b]$ the partition $\{a, x, b\}$ gives $|f(x) - f(a)| \le V_a^b(f)$, so $|f(x)| \le |f(a)| + V_a^b(f)$. The triangle inequality gives $V(f + g, P) \le V(f, P) + V(g, P)$ and $V(cf, P) = |c| \, V(f, P)$. So sums and multiples of functions of bounded variation have bounded variation, and $BV[a, b]$ is a vector space. Products are treated in @exr:bv-algebra.
@@ -38,6 +44,9 @@ $$ V_a^b(f) = \int_a^b |f'(x)| \, dx . $$ {#eq:bv-variation-integral}
 ::: proof
 1. For each partition, $V(f, P) \le \sum L (x_i - x_{i-1}) = L (b - a)$.
 2. By the fundamental theorem of calculus (@thm:ftc-second), $|f(x_i) - f(x_{i-1})| = \big| \int_{x_{i-1}}^{x_i} f' \big| \le \int_{x_{i-1}}^{x_i} |f'|$. We add over $i$ and get $V(f, P) \le \int_a^b |f'|$. For the reverse inequality, the mean value theorem (@thm:mean-value) gives a point $s_i \in (x_{i-1}, x_i)$ with $f(x_i) - f(x_{i-1}) = f'(s_i)(x_i - x_{i-1})$. So $V(f, P) = \sum |f'(s_i)| (x_i - x_{i-1})$ is at least the lower sum of $|f'|$ for $P$. The supremum of the lower sums over $P$ is $\int_a^b |f'|$, so $V_a^b(f) \ge \int_a^b |f'|$.
+:::
+
+::: lean prop:bv-lipschitz
 :::
 
 For example, $V_0^{2\pi}(\sin) = \int_0^{2\pi} |\cos x| \, dx = 4$. The sine rises by $1$, falls by $2$ and rises by $1$. The function $x^2 \sin(1/x)$ with the value $0$ at $0$ has the derivative $2x \sin(1/x) - \cos(1/x)$ for $x \ne 0$ and $0$ at $0$. The derivative is bounded by $3$ on $[0, 1]$, so the mean value theorem makes the function Lipschitz with constant $3$, and it has bounded variation on $[0, 1]$. The factor $x^2$ matters.
@@ -60,6 +69,9 @@ Let $a < c < b$. Then $V_a^b(f) = V_a^c(f) + V_c^b(f)$, with the usual rules for
 
 ::: proof
 A partition $P_1$ of $[a, c]$ and a partition $P_2$ of $[c, b]$ together form a partition $P$ of $[a, b]$ with $V(f, P) = V(f, P_1) + V(f, P_2)$. We take the supremum over $P_1$ and then over $P_2$, and get $V_a^b(f) \ge V_a^c(f) + V_c^b(f)$. Conversely, let $P$ be a partition of $[a, b]$, and let $Q = P \cup \{c\}$. By @eq:bv-refinement, $V(f, P) \le V(f, Q)$, and $Q$ splits into partitions of $[a, c]$ and $[c, b]$. So $V(f, P) \le V_a^c(f) + V_c^b(f)$, and so is the supremum.
+:::
+
+::: lean prop:bv-additive
 :::
 
 ## Computing the variation

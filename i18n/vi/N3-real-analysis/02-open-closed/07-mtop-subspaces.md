@@ -1,7 +1,7 @@
 ---
 title: Không gian con
 source: content/N3-real-analysis/02-open-closed/07-mtop-subspaces.md
-source_hash: "898cc3a1"
+source_hash: "be50b856"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một tập con $Y$ của một không gian mêtric $X$ là một không gian m�
 
 ::: definition def:mtop-relatively-open (Tập mở tương đối)
 Cho $Y \subseteq X$ với mêtric cảm sinh. Một tập $U \subseteq Y$ là **mở trong** $Y$, hay **mở tương đối** trong $Y$, khi nó là một tập mở của không gian mêtric $Y$. Một tập là đóng trong $Y$ khi phần bù của nó trong $Y$ là mở trong $Y$.
+:::
+
+::: lean def:mtop-relatively-open
 :::
 
 Một hình cầu của $Y$ là vết trên $Y$ của một hình cầu của $X$ có cùng tâm: $B_Y(y, r) = Y \cap B(y, r)$, vì cả hai tập đều chứa các điểm của $Y$ có khoảng cách tới $y$ nhỏ hơn $r$. Điều này cho các tập mở của $Y$ từ các tập mở của $X$.
@@ -22,6 +25,9 @@ Cho $Y \subseteq X$. Một tập $U \subseteq Y$ là mở trong $Y$ khi và ch�
 Nếu $V$ là mở trong $X$ và $y \in Y \cap V$, một hình cầu $B(y, r)$ nào đó nằm trong $V$, nên $B_Y(y, r) = Y \cap B(y, r)$ nằm trong $Y \cap V$. Vậy $Y \cap V$ là mở trong $Y$. Ngược lại, cho $U$ là mở trong $Y$. Với mỗi $y \in U$ chọn $r_y > 0$ với $B_Y(y, r_y) \subseteq U$, và cho $V$ là hợp của các hình cầu $B(y, r_y)$ của $X$. Khi đó $V$ là mở trong $X$, và $Y \cap V$ là hợp của các tập $Y \cap B(y, r_y) = B_Y(y, r_y)$, tức là $U$.
 
 Với các tập đóng, ta lấy phần bù: $Y \setminus (Y \cap V) = Y \cap (X \setminus V)$.
+:::
+
+::: lean prop:mtop-relatively-open
 :::
 
 ::: figure fig:mtop-relative-open {fig=n3-mtop-relative-open width=0.8}

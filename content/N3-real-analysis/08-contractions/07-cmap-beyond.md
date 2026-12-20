@@ -16,6 +16,9 @@ $$ g(f(p)) = d(f(p), f(f(p))) < d(p, f(p)) = g(p) , $$
 which contradicts the choice of $p$. So $f(p) = p$. If $q$ is a second fixed point, then $d(p, q) = d(f(p), f(q)) < d(p, q)$ unless $p = q$. The convergence of the iterates is @exr:cmap-edelstein-iterates.
 :::
 
+::: lean prop:cmap-edelstein
+:::
+
 The theorem gives no rate of convergence, and the iterates can be slow.
 
 ::: example ex:cmap-sine (Iterates of the sine)

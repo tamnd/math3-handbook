@@ -12,6 +12,9 @@ The continuous functions $f_n(x) = \tfrac{2}{\pi} \arctan(nx)$ on $[-1, 1]$ for 
 Let $X$ be a metric space. A function $f \colon X \to \mathbb{R}$ is of **Baire class one** when there are continuous functions $f_n \colon X \to \mathbb{R}$ with $f_n(x) \to f(x)$ for each $x \in X$.
 :::
 
+::: lean def:baire-class-one
+:::
+
 Baire called the continuous functions the functions of class zero. A continuous function is also of class one, with $f_n = f$ for each $n$.
 
 ::: example ex:baire-class-one (Functions of Baire class one)

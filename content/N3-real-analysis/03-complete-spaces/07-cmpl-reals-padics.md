@@ -20,6 +20,9 @@ Fix a prime $p$. By Chapter 1, the $p$-adic distance $|x - y|_p$ is a metric on 
 The completion of $\mathbb{Q}$ for the $p$-adic distance is the space $\mathbb{Q}_p$ of the **p-adic numbers**. The closed unit ball $\mathbb{Z}_p = \{ \xi \in \mathbb{Q}_p : |\xi|_p \le 1 \}$ is the set of the **p-adic integers**. Here $|\xi|_p$ is the distance from $\xi$ to $0$ in $\mathbb{Q}_p$.
 :::
 
+::: lean def:cmpl-p-adic-numbers
+:::
+
 The sum and the product of rational numbers extend to $\mathbb{Q}_p$ as for the real numbers. The sum of the classes of $(x_n)$ and $(y_n)$ is the class of $(x_n + y_n)$, and the product is the class of $(x_n y_n)$. With these operations $\mathbb{Q}_p$ is a field, and the rules $|\xi \eta|_p = |\xi|_p |\eta|_p$ and $|\xi + \eta|_p \le \max(|\xi|_p, |\eta|_p)$ hold there (@exr:cmpl-qp-field). In particular $\mathbb{Q}_p$ is an ultrametric space. The field $\mathbb{Q}_p$ differs from $\mathbb{R}$ in many ways. The last part of this section shows one: in $\mathbb{Q}_5$ the number $-1$ has a square root, so $\mathbb{Q}_5$ is not an ordered field.
 
 A $p$-adic integer has digits in base $p$, as a real number has decimal digits, with one change: the digits run to the left. For digits $c_k \in \{0, 1, \dots, p - 1\}$, the partial sums $s_n = c_0 + c_1 p + \dots + c_{n-1} p^{n-1}$ are integers with $|s_{n+1} - s_n|_p = |c_n p^n|_p \le p^{-n}$. By @prop:cmpl-geometric-steps they form a Cauchy sequence, so the series
@@ -42,6 +45,9 @@ $$ x_{k+1}^2 + 1 = 5^k (c + 2 x_k t) + t^2 5^{2k} . $$
 The last term is divisible by $5^{k+1}$, so we need $c + 2 x_k t \equiv 0 \pmod 5$. Since $2 x_k \equiv 4 \equiv -1 \pmod 5$, the condition is $c - t \equiv 0$, and $t$ is the remainder of $c$ modulo $5$. This gives $x_{k+1}$, and $x_{k+1} \equiv x_k \equiv 2 \pmod 5$. For $x_1 = 2$ we have $c = 1$, so $t = 1$ and $x_2 = 7$. Then $50 = 25 \cdot 2$ gives $t = 2$ and $x_3 = 57$, and $3250 = 125 \cdot 26$ gives $t = 1$ and $x_4 = 182$.
 
 By construction $|x_{k+1} - x_k|_5 \le 5^{-k}$, so $(x_k)$ is a Cauchy sequence by @prop:cmpl-geometric-steps, with a limit $\xi$ in $\mathbb{Q}_5$. Each $x_k$ is an integer, so $|x_k|_5 \le 1$ and $|\xi|_5 \le 1$. The product in $\mathbb{Q}_5$ is the class of the products, so $\xi^2 + 1$ is the limit of $x_k^2 + 1$. Since $|x_k^2 + 1|_5 \le 5^{-k} \to 0$, this limit is $0$, and $\xi^2 = -1$.
+:::
+
+::: lean prop:cmpl-hensel-five
 :::
 
 The digits of $\xi$ in base 5 are the numbers $t$ of the proof, as in @fig:cmpl-five-adic-digits:

@@ -13,6 +13,9 @@ The **Hausdorff distance** of $A, B \in \mathcal{K}(X)$ is
 $$ d_H(A, B) = \max \Big( \sup_{a \in A} d(a, B), \ \sup_{b \in B} d(b, A) \Big) . $$
 :::
 
+::: lean def:cmap-hausdorff-distance
+:::
+
 So $d_H(A, B) \le \varepsilon$ exactly when $A \subseteq B_\varepsilon$ and $B \subseteq A_\varepsilon$. Each set must lie close to the other, and one inclusion is not enough. In @fig:cmap-hausdorff-distance the disc lies close to the segment, while one end of the segment is far from the disc.
 
 ::: figure fig:cmap-hausdorff-distance {fig=n3-cmap-hausdorff-distance width=0.7}
@@ -29,6 +32,9 @@ Compact sets are bounded (@prop:cpt-closed-bounded), so $d_H(A, B)$ is finite. I
 For the triangle inequality, let $A, B, C \in \mathcal{K}(X)$ and $a \in A$. By @cor:mcont-nearest-point there is a $b \in B$ with $d(a, b) = d(a, B)$. Then
 $$ d(a, C) \le d(a, b) + d(b, C) \le d_H(A, B) + d_H(B, C) . $$
 The bound for $d(c, A)$ with $c \in C$ is the same, with the roles of $A$ and $C$ exchanged.
+:::
+
+::: lean prop:cmap-hausdorff-metric
 :::
 
 ::: example ex:cmap-hausdorff-cantor (The stages of the Cantor set)
@@ -52,11 +58,17 @@ $$ A = \{ x \in X : d(x, A_k) \to 0 \text{ as } k \to \infty \} . $$
 *Step 3: $A$ is compact.* The function $x \mapsto d(x, A_k)$ is a Lipschitz function with the constant $1$ (@prop:ms-distance-to-set-lipschitz). Let $y_m \in A$ with $y_m \to y$. Then $d(y, A_k) \le d(y, y_m) + d(y_m, A_k) \le d(y, y_m) + 2^{1-k}$ by Step 2, so $d(y, A_k) \to 0$, and $y \in A$. So $A$ is closed, and complete by @thm:cmpl-closed-subspace. Given $\varepsilon > 0$, take $k$ with $2^{1-k} < \varepsilon$, and a finite $\varepsilon$-net $N$ of the compact set $A_k$. Each point of $A$ lies within $2^{1-k}$ of $A_k$ by Step 2, so within $2\varepsilon$ of $N$. So $A$ is totally bounded, and compact by @cor:cpt-closed-totally-bounded. By Steps 1 and 2, $d_H(A_k, A) \le 2^{1-k} \to 0$.
 :::
 
+::: lean thm:cmap-hausdorff-complete
+:::
+
 ## Iterated function systems
 
 ::: definition def:cmap-ifs (Iterated function system)
 Let $X$ be a complete metric space. An **iterated function system** on $X$ is a finite list $f_1, \dots, f_m$ of contractions of $X$. Its Hutchinson operator sends a set $A \subseteq X$ to
 $$ H(A) = f_1(A) \cup f_2(A) \cup \cdots \cup f_m(A) . $$
+:::
+
+::: lean def:cmap-ifs
 :::
 
 ::: theorem thm:cmap-hutchinson (Hutchinson's theorem)

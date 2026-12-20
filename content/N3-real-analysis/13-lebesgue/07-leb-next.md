@@ -16,6 +16,9 @@ Let $f_n$ be Lebesgue integrable functions on $[a, b]$ with $f_n \to f$ almost e
 $$ \int_a^b f = \lim_{n \to \infty} \int_a^b f_n . $$
 :::
 
+::: lean thm:leb-dominated-convergence
+:::
+
 For the Riemann integral, Chapter 7 exchanged the limit and the integral under uniform convergence (@prop:nsp-integral-limit). The Lebesgue integral needs only convergence almost everywhere and a bound. For example, $\mathbf 1_{S_k}$ decreases to $\mathbf 1_S$, all are bounded by $1$, and the integrals $\frac12 + 2^{-k-1}$ tend to $\frac12 = \int_0^1 \mathbf 1_S$. The bound $g$ cannot be dropped: the functions $f_n = n \mathbf 1_{(0, 1/n)}$ tend to $0$ at each point of $[0, 1]$, but $\int_0^1 f_n = 1$ for all $n$.
 
 ## Completeness
@@ -24,6 +27,9 @@ For Lebesgue integrable functions, $d_1(f, g) = \int_a^b |f - g|$ is defined, an
 
 ::: theorem thm:leb-l1-complete (The space $L^1$ is complete)
 The space $L^1[a, b]$ with the metric $d_1$ is complete, and the classes of the step functions are dense in it. So $L^1[a, b]$ is a completion of the step functions with the distance $d_1$.
+:::
+
+::: lean thm:leb-l1-complete
 :::
 
 This answers @prop:leb-l1-not-complete. The Cauchy sequence $(\mathbf 1_{S_k})$ has the limit $\mathbf 1_S$ in $L^1[0, 1]$. By @thm:cmpl-completion-exists, any two completions of a metric space are isometric. So the Lebesgue integrable functions, up to equality almost everywhere, are the abstract completion of the step functions, with the integral extended by continuity. The Riemann integrable functions lie between the two, and they are not complete. @exr:leb-l1-complete outlines a proof of @thm:leb-l1-complete with @thm:leb-monotone-convergence.

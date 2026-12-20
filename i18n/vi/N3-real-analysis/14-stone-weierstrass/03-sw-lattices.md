@@ -1,7 +1,7 @@
 ---
 title: Các dàn hàm
 source: content/N3-real-analysis/14-stone-weierstrass/03-sw-lattices.md
-source_hash: "f45bd43f"
+source_hash: "7e4ec4ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $$ 0 \le |f(x)| - g_n(x) = M \big( \sqrt t - p_n(t) \big) \le \frac{2M}{n + 1} .
 Vậy $g_n \to |f|$ đều, và $|f| \in \overline A$. Với $f = 0$, khẳng định đúng vì $0 \in A$.
 
 Bây giờ cho $f \in \overline A$. Theo @prop:sw-closure-algebra, $\overline A$ là một đại số, và phần thứ nhất áp dụng cho $\overline A$ cho $|f| \in \overline{\overline A} = \overline A$.
+:::
+
+::: lean prop:sw-square-root
 :::
 
 Chứng minh cho ta một thuật toán. Trên một lưới điểm $t_i$ trong $[0, 1]$, ta chạy phép lặp tại mỗi điểm và ghi lại sai số lớn nhất.
@@ -70,6 +73,9 @@ Hai hàm $f$ và $g$ trên $[0, 1]$ (nét mảnh) và giá trị lớn nhất c�
 Một tập $L \subseteq C(K)$ là một **dàn hàm** khi $\max(f, g) \in L$ và $\min(f, g) \in L$ với mọi $f, g \in L$.
 :::
 
+::: lean def:sw-lattice
+:::
+
 Bằng quy nạp, một dàn chứa giá trị lớn nhất và giá trị nhỏ nhất của mỗi họ hữu hạn các phần tử của nó. Theo @prop:sw-square-root và @eq:sw-max-min, bao đóng của một đại số con của $C(K)$ là một dàn. Các đa thức trên $[0, 1]$ không tạo thành một dàn, nhưng bao đóng của chúng thì có.
 
 ## Dạng dàn của định lý
@@ -88,6 +94,9 @@ là mở, vì $h_y - f$ liên tục, và nó chứa $y$. Các tập $U_y$ phủ 
 Tập
 $$ V_x = \{ t \in K : g_x(t) < f(t) + \varepsilon \} $$
 là mở và chứa $x$. Hữu hạn tập trong số đó, $V_{x_1}, \dots, V_{x_k}$, phủ $K$. Đặt $g = \min(g_{x_1}, \dots, g_{x_k})$. Khi đó $g \in L$. Mỗi $g_{x_i}$ lớn hơn $f - \varepsilon$, nên $g > f - \varepsilon$. Mỗi $t$ nằm trong một $V_{x_i}$ nào đó, nên $g(t) \le g_{x_i}(t) < f(t) + \varepsilon$. Vậy $|f(t) - g(t)| < \varepsilon$ với mọi $t$. Hàm liên tục $|f - g|$ đạt giá trị lớn nhất trên $K$ (@thm:mcont-extreme-value), nên $\lVert f - g \rVert_\infty < \varepsilon$.
+:::
+
+::: lean thm:sw-lattice
 :::
 
 ::: figure fig:sw-proof-cover {fig=n3-sw-proof-cover width=0.85}

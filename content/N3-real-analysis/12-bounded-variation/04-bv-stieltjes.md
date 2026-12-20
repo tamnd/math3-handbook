@@ -12,10 +12,16 @@ $$ S(f, \alpha, P, t) = \sum_{i = 1}^{m} f(t_i) \, \big( \alpha(x_i) - \alpha(x_
 The function $\alpha$ is the **integrator**. We write $\Delta \alpha_i = \alpha(x_i) - \alpha(x_{i-1})$.
 :::
 
+::: lean def:bv-rs-sum
+:::
+
 ::: definition def:bv-rs-integral (Riemann-Stieltjes integral)
 The function $f$ is Riemann-Stieltjes integrable with respect to $\alpha$ on $[a, b]$ when there is a number $I$ with this property: for each $\varepsilon > 0$ there is $\delta > 0$ such that
 $$ |S(f, \alpha, P, t) - I| < \varepsilon $$
 for each partition $P$ with $\operatorname{mesh}(P) < \delta$ (@def:mesh) and each choice of tags. The number $I$ is the **Riemann-Stieltjes integral** $\int_a^b f \, d\alpha$.
+:::
+
+::: lean def:bv-rs-integral
 :::
 
 The limit is unique, as for sequences. For $\alpha(x) = x$ the sums are the Riemann sums, and by @thm:riemann-sums-converge the integral is the Riemann integral of N1. The sums are linear in $f$ and in $\alpha$. So if $\int f \, d\alpha$ and $\int g \, d\alpha$ exist, then $\int (f + g) \, d\alpha$ exists and is their sum, and the same holds for constant multiples and for sums of integrators. A constant integrator gives the integral $0$.

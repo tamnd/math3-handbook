@@ -1,7 +1,7 @@
 ---
 title: Các ánh xạ giữ nguyên khoảng cách
 source: content/N3-real-analysis/01-metric-spaces/07-ms-isometries.md
-source_hash: "69ddfa2f"
+source_hash: "26c1a31f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Hai không gian mêtric có thể là cùng một không gian dưới một hìn
 Cho $(X, d_X)$ và $(Y, d_Y)$ là các không gian mêtric. Một hàm $f \colon X \to Y$ là một **phép nhúng đẳng cự** khi
 $$ d_Y(f(x), f(x')) = d_X(x, x') \quad \text{với mọi } x, x' \in X . $$
 Một **phép đẳng cự** là một phép nhúng đẳng cự lên $Y$. Khi có một phép đẳng cự từ $X$ lên $Y$, hai không gian được gọi là đẳng cự với nhau.
+:::
+
+::: lean def:ms-isometry
 :::
 
 Một phép nhúng đẳng cự là đơn ánh: nếu $f(x) = f(x')$ thì $d_X(x, x') = 0$, nên $x = x'$. Do đó một phép đẳng cự là một song ánh, và ánh xạ ngược của nó là một phép đẳng cự từ $Y$ lên $X$. Hợp thành của hai phép nhúng đẳng cự là một phép nhúng đẳng cự. Mỗi tính chất của một không gian mêtric chỉ được phát biểu qua mêtric, như tính bị chặn hay đường kính của một tập, là như nhau với hai không gian đẳng cự.
@@ -47,6 +50,9 @@ $$ d_1(p, q) = a + b , \qquad d_2(p, q) = \sqrt{a^2 + b^2} , \qquad d_\infty(p, 
 Ba hàm này là **các mêtric tích** trên $X \times Y$.
 :::
 
+::: lean def:ms-product-metric
+:::
+
 ::: proposition prop:ms-product-metric (Các mêtric tích là mêtric)
 Các hàm $d_1$, $d_2$ và $d_\infty$ là các mêtric trên $X \times Y$, và
 $$ d_\infty \le d_2 \le d_1 \le 2\, d_\infty . $$ {#eq:ms-product-comparison}
@@ -60,6 +66,9 @@ $$ d_2(p, r) = \sqrt{a''^2 + b''^2} \le \sqrt{(a + a')^2 + (b + b')^2} \le \sqrt
 Bước cuối là bất đẳng thức tam giác của $d_2$ trong mặt phẳng (@prop:ms-euclidean-triangle) cho các vectơ $(a, b)$ và $(a', b')$.
 
 Phép so sánh đúng với hai số bất kỳ $a, b \ge 0$, như trong @eq:ms-plane-comparison: $\max(a, b)^2 \le a^2 + b^2 \le (a + b)^2$, và $a + b \le 2 \max(a, b)$.
+:::
+
+::: lean prop:ms-product-metric
 :::
 
 Tích với bất kỳ mêtric nào trong ba mêtric trên làm cho các ánh xạ $x \mapsto (x, y_0)$ là các phép nhúng đẳng cự của $X$ vào $X \times Y$, với mỗi $y_0 \in Y$ cố định. Với $X = Y = \mathbb{R}$, ba mêtric tích là các mêtric $d_1$, $d_2$ và $d_\infty$ của mặt phẳng. Cách xây dựng mở rộng cho $n$ thừa số với cùng các công thức, $\sum a_i$, $(\sum a_i^2)^{1/2}$ và $\max a_i$, và phép so sánh trở thành $d_\infty \le d_2 \le d_1 \le n\, d_\infty$.

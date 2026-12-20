@@ -19,6 +19,9 @@ $$ B_n \subseteq B_{n-1} \cap U_n , \qquad r_n \le 2^{1-n} . $$ {#eq:baire-neste
 The sets $B_n$ are nonempty, closed and nested, and their diameters are at most $2r_n \to 0$. Since $X$ is complete, they have a common point $x$ by Cantor's intersection theorem (@thm:cmpl-cantor-intersection). For each $n$, $x \in B_n \subseteq U_n$ by @eq:baire-nested, and $x \in B_1 \subseteq W$. So $W$ meets $\bigcap_n U_n$. Since $W$ was any nonempty open set, $\bigcap_n U_n$ is dense.
 :::
 
+::: lean thm:baire-category
+:::
+
 @fig:baire-nested-balls shows the construction in the plane, where each $U_n$ is the complement of a curve. The curves are closed and contain no disc, so their complements are dense open sets. Each new ball lies in the one before and misses the next curve.
 
 ::: figure fig:baire-nested-balls {fig=n3-baire-nested-balls width=0.8}
@@ -45,6 +48,9 @@ Let $X$ be a nonempty complete metric space.
 3. The set $A_n = F_n \setminus \operatorname{int} F_n$ is closed, as the intersection of $F_n$ with the closed set $X \setminus \operatorname{int} F_n$. Its interior is empty: an open set inside $A_n$ lies inside $F_n$, so inside $\operatorname{int} F_n$, and it also misses $\operatorname{int} F_n$. So each $A_n$ is nowhere dense. Let $V$ be the open set $X \setminus \overline{\bigcup_n \operatorname{int} F_n}$. Each point of $V$ lies in some $F_n$ and in no $\operatorname{int} F_n$, so it lies in some $A_n$. So $V \subseteq \bigcup_n A_n$ is meagre, and $V = \varnothing$ by part 2. This says that $\bigcup_n \operatorname{int} F_n$ is dense.
 :::
 
+::: lean cor:baire-category
+:::
+
 Part 3 is the form that most applications use. A complete space covered by countably many closed sets has a ball inside one of them. The uses in the next sections choose closed sets $F_n$ by a bound with the number $n$, and then part 3 gives a ball on which the bound holds.
 
 ## Baire spaces
@@ -53,6 +59,9 @@ The conclusion of @thm:baire-category speaks only of open sets and dense sets. I
 
 ::: definition def:baire-space (Baire space)
 A metric space $X$ is a **Baire space** when each countable intersection of dense open sets of $X$ is dense in $X$.
+:::
+
+::: lean def:baire-space
 :::
 
 So @thm:baire-category says that each complete metric space is a Baire space. The proofs of @prop:baire-residual-dense-open and @cor:baire-category use only this property, so the corollary holds in each nonempty Baire space.

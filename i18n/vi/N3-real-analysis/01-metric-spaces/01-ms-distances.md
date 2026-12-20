@@ -1,7 +1,7 @@
 ---
 title: Khoảng cách trên đường thẳng và trong mặt phẳng
 source: content/N3-real-analysis/01-metric-spaces/01-ms-distances.md
-source_hash: "9419dbd1"
+source_hash: "bcdf82c0"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,6 +63,9 @@ $$ q(t) = \sum_{k=1}^n (t a_k + b_k)^2 = A t^2 + 2 C t + B $$
 không nhỏ hơn 0. Lấy $t = -C/A$, nơi tam thức bậc hai $q$ đạt giá trị nhỏ nhất. Khi đó $q(-C/A) = B - C^2/A \ge 0$, nên $C^2 \le AB$. Lấy căn bậc hai ta được $|C| \le \sqrt{A}\sqrt{B}$.
 :::
 
+::: lean lem:ms-cauchy-schwarz-sums
+:::
+
 ::: proposition prop:ms-euclidean-triangle (Bất đẳng thức tam giác cho khoảng cách Euclid)
 Với mọi điểm $x$, $y$ và $z$ của $\mathbb{R}^n$, với $d_2(x, y) = \big( \sum_{k=1}^n (x_k - y_k)^2 \big)^{1/2}$,
 $$ d_2(x, z) \le d_2(x, y) + d_2(y, z) . $$
@@ -72,6 +75,9 @@ $$ d_2(x, z) \le d_2(x, y) + d_2(y, z) . $$
 Đặt $a_k = x_k - y_k$ và $b_k = y_k - z_k$, sao cho $a_k + b_k = x_k - z_k$. Theo @lem:ms-cauchy-schwarz-sums,
 $$ \sum (a_k + b_k)^2 = \sum a_k^2 + 2 \sum a_k b_k + \sum b_k^2 \le \sum a_k^2 + 2 \Big(\sum a_k^2\Big)^{1/2} \Big(\sum b_k^2\Big)^{1/2} + \sum b_k^2 . $$
 Vế phải là bình phương của $(\sum a_k^2)^{1/2} + (\sum b_k^2)^{1/2}$. Vậy $d_2(x, z)^2 \le \big(d_2(x, y) + d_2(y, z)\big)^2$, và lấy căn bậc hai hai vế ta được khẳng định.
+:::
+
+::: lean prop:ms-euclidean-triangle
 :::
 
 Các công thức đó định nghĩa $d_1$, $d_2$ và $d_\infty$ trên $\mathbb{R}^n$ với mỗi $n$, với tổng và giá trị lớn nhất lấy trên $n$ tọa độ. Các chứng minh ở trên vẫn đúng với mỗi $n$ mà không cần thay đổi. Thay cho @eq:ms-plane-comparison ta có $d_\infty \le d_2 \le d_1 \le n\, d_\infty$, vì một tổng của $n$ số hạng không quá $n$ lần số hạng lớn nhất.

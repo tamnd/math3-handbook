@@ -1,7 +1,7 @@
 ---
 title: Khoảng cách p-adic
 source: content/N3-real-analysis/01-metric-spaces/05-ms-p-adic.md
-source_hash: "1f39f74b"
+source_hash: "525c8818"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Số này không phụ thuộc vào cách chọn $a$ và $b$. Nếu $a/b = c/d$ 
 **Giá trị tuyệt đối p-adic** của một số hữu tỉ $x$ là
 $$ |x|_p = p^{-v_p(x)} \quad \text{với } x \ne 0 , \qquad |0|_p = 0 . $$
 **Khoảng cách p-adic** của hai số hữu tỉ $x$ và $y$ là $|x - y|_p$.
+:::
+
+::: lean def:ms-p-adic
 :::
 
 Vậy một số hữu tỉ là nhỏ theo nghĩa $p$-adic khi tử số của nó chia hết cho một lũy thừa bậc cao của $p$. Các lũy thừa $p, p^2, p^3, \dots$ có $|p^n|_p = p^{-n}$, dần tới 0, trong khi phân số $1/p^n$ có giá trị tuyệt đối lớn $p^n$.
@@ -46,6 +49,9 @@ $$ x + y = p^k \, \frac{ad + p^{l-k} bc}{bd} . $$
 Tử số $ad + p^{l-k} bc$ là một số nguyên và $p$ không chia hết $bd$, nên $v_p(x + y) \ge k = \min(v_p(x), v_p(y))$. Đây chính là bất đẳng thức. Nếu $k < l$ thì $p$ chia hết $p^{l-k} bc$ nhưng không chia hết $ad$, nên nó không chia hết tử số, và $v_p(x + y) = k$. Đó là trường hợp dấu bằng.
 :::
 
+::: lean prop:ms-p-adic-rules
+:::
+
 Theo quy tắc 3, với $x - y$ và $y - z$ thay cho $x$ và $y$,
 $$ |x - z|_p \le \max\big(|x - y|_p, |y - z|_p\big) \le |x - y|_p + |y - z|_p . $$
 Vậy khoảng cách $p$-adic là một mêtric trên $\mathbb{Q}$, và bất đẳng thức tam giác của nó đúng ở dạng mạnh hơn với giá trị lớn nhất.
@@ -62,6 +68,9 @@ Vậy các tổng riêng tiến gần $-1$ tùy ý theo khoảng cách 2-adic. C
 Một mêtric $d$ trên một tập $X$ là một **siêu mêtric** khi nó thỏa mãn **bất đẳng thức siêu mêtric**
 $$ d(x, z) \le \max\big( d(x, y), d(y, z) \big) \qquad \text{với mọi } x, y, z \in X . $$
 Một không gian mêtric với một siêu mêtric là một **không gian siêu mêtric**.
+:::
+
+::: lean def:ms-ultrametric
 :::
 
 Bất đẳng thức siêu mêtric kéo theo bất đẳng thức tam giác, vì giá trị lớn nhất của hai số không âm không quá tổng của chúng. Khoảng cách $p$-adic trên $\mathbb{Q}$ là một siêu mêtric, và mêtric rời rạc cũng vậy: nếu $x \ne z$ thì $y$ khác $x$ hoặc khác $z$, và giá trị lớn nhất ở vế phải bằng 1. Khoảng cách thông thường trên $\mathbb{R}$ thì không, vì $d(0, 2) = 2 > \max(d(0, 1), d(1, 2)) = 1$.
@@ -81,6 +90,9 @@ Cho $(X, d)$ là một không gian siêu mêtric.
 Với phần 1, cho $b \in B(a, r)$ và $x \in B(a, r)$. Khi đó $d(b, x) \le \max(d(b, a), d(a, x)) < r$, nên $x \in B(b, r)$. Điều này cho thấy $B(a, r) \subseteq B(b, r)$. Mặt khác $a \in B(b, r)$ theo tính đối xứng, nên cùng lập luận đó với $a$ và $b$ đổi chỗ cho bao hàm còn lại. Với các hình cầu đóng, thay $<$ bằng $\le$.
 
 Với phần 2, cho $B(a, r)$ và $B(b, s)$ có một điểm chung $c$, và cho $r \le s$. Theo phần 1, $B(a, r) = B(c, r)$ và $B(b, s) = B(c, s)$. Vì $r \le s$ nên $B(c, r) \subseteq B(c, s)$. Vậy $B(a, r) \subseteq B(b, s)$. Chứng minh cho các hình cầu đóng là tương tự.
+:::
+
+::: lean thm:ms-ultrametric-balls
 :::
 
 Trong các số nguyên với khoảng cách 2-adic, hình cầu đóng bán kính $2^{-k}$ quanh $a$ là tập các số nguyên $x$ sao cho $2^k$ chia hết $x - a$, tức là lớp $a + 2^k\mathbb{Z}$. Mỗi hình cầu như vậy tách thành hai hình cầu có bán kính bằng một nửa, quanh $a$ và quanh $a + 2^k$. Vậy các hình cầu tạo thành một cây nhị phân, như trong @fig:ms-p-adic-tree, và hai hình cầu lồng nhau khi một hình cầu nằm bên dưới hình cầu kia trong cây và rời nhau trong trường hợp ngược lại.

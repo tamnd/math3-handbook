@@ -12,6 +12,9 @@ Let $U \subseteq X$ be open, and let $f \colon U \to Y$ be differentiable. The d
 A map $f \colon U \to Y$ is a **$C^1$ map** when it is differentiable on $U$ and the map $Df \colon U \to L(X, Y)$ is continuous for the operator norm. We also say that $f$ is continuously differentiable, and write $f \in C^1(U, Y)$.
 :::
 
+::: lean def:bder-c1
+:::
+
 The continuity is for the operator norm: $\lVert Df(x) - Df(a) \rVert \to 0$ as $x \to a$. For $X = Y = \mathbb{R}$ the definition gives the functions with a continuous derivative. For $X = \mathbb{R}^n$ and $Y = \mathbb{R}^m$ the operator norm is equivalent to the max of the entries of the Jacobian matrix, so $f$ is $C^1$ exactly when its partial derivatives are continuous. The maps of the earlier sections are $C^1$.
 
 1. A bounded linear map $A$ has the constant derivative $A$.
@@ -51,6 +54,9 @@ $$ \lim_{\substack{x, x' \to a \\ x \ne x'}} \frac{\lVert f(x) - f(x') - A (x - 
 We then say that $f$ is strictly differentiable at $a$.
 :::
 
+::: lean def:bder-strict
+:::
+
 With $x' = a$, @eq:bder-strict is @eq:bder-frechet, so a strict derivative is a Fréchet derivative. The converse fails. The function $f(x) = x^2 \sin(1/x)$ with $f(0) = 0$ has $f'(0) = 0$, since $|f(x)| \le x^2$. Take $x_n = 1/(2\pi n)$ and $x_n' = 1/(2\pi n + \pi/2)$. Then $f(x_n) = 0$ and $f(x_n') = x_n'^2$, and
 $$ \frac{f(x_n) - f(x_n')}{x_n - x_n'} = -\frac{x_n'^2}{x_n - x_n'} = -\frac{2\pi n}{(2\pi n + \pi/2)(\pi/2)} \to -\frac{2}{\pi} . $$
 The secant slopes near $0$ do not tend to $f'(0) = 0$, so $f$ is not strictly differentiable at $0$. A strict derivative matters for injectivity. The function $x + 2 x^2 \sin(1/x)$ has derivative $1$ at $0$, but it is not injective on any interval about $0$ (@exr:bder-strict-needed).
@@ -64,6 +70,9 @@ $$ \lVert f(x) - f(x') \rVert \le (\lVert Df(a) \rVert + \varepsilon) \lVert x -
 Let $\varepsilon > 0$. By the continuity of $Df$ there is $\delta > 0$ with $B(a, \delta) \subseteq U$ and $\lVert Df(z) - Df(a) \rVert \le \varepsilon$ for $z \in B(a, \delta)$. The ball is convex, so for $x, x' \in B(a, \delta)$ the segment $[x', x]$ lies in it. The form @eq:bder-mean-value of the mean value inequality with $T = Df(a)$ gives
 $$ \lVert f(x) - f(x') - Df(a)(x - x') \rVert \le \varepsilon \lVert x - x' \rVert . $$
 This is @eq:bder-strict. The triangle inequality gives the Lipschitz bound.
+:::
+
+::: lean prop:bder-c1-strict
 :::
 
 The estimate in the proof is the form in which the inverse function theorem uses the hypothesis. Mathlib states its inverse function theorem for maps with a strict derivative, which is a weaker hypothesis than $C^1$.

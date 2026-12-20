@@ -8,12 +8,21 @@ Each set lies between an open set and a closed set. The largest open set inside 
 Let $A \subseteq X$. A point $x$ is an interior point of $A$ when some ball $B(x, r)$ lies inside $A$. The set of the interior points of $A$ is the **interior** of $A$, written $\operatorname{int} A$.
 :::
 
+::: lean def:mtop-interior
+:::
+
 ::: definition def:mtop-closure (Closure)
 Let $A \subseteq X$. The **closure** of $A$ is the set $\overline{A}$ of the points $x \in X$ with $d(x, A) = 0$. In other words, $x \in \overline{A}$ when each ball $B(x, r)$ contains a point of $A$.
 :::
 
+::: lean def:mtop-closure
+:::
+
 ::: definition def:mtop-boundary (Boundary)
 The **boundary** of $A \subseteq X$ is the set $\partial A = \overline{A} \setminus \operatorname{int} A$. A point $x$ lies in $\partial A$ when each ball about $x$ contains a point of $A$ and a point of $X \setminus A$.
+:::
+
+::: lean def:mtop-boundary
 :::
 
 The two forms of the closure agree, since $d(x, A) = \inf_{a \in A} d(x, a)$ is 0 exactly when there are points of $A$ as near to $x$ as we like (@def:ms-distance-to-set). The two forms of the boundary agree, since $x \notin \operatorname{int} A$ means that each ball about $x$ meets $X \setminus A$. For one set of the plane, @fig:mtop-interior-closure-boundary draws the three sets.
@@ -39,6 +48,9 @@ Part 4 follows from the definitions. A point $x$ is not in $\overline{A}$ exactl
 For part 3, let $x \in \operatorname{int} A$, with $B(x, r) \subseteq A$. Each point $y$ of $B(x, r)$ has a ball $B(y, s)$ inside $B(x, r)$ by @prop:mtop-ball-open, so $y$ is an interior point of $A$. Thus $B(x, r) \subseteq \operatorname{int} A$, and $\operatorname{int} A$ is open. If $U \subseteq A$ is open, each point of $U$ has a ball inside $U$, so inside $A$, and $U \subseteq \operatorname{int} A$.
 
 Part 2 follows from parts 3 and 4 by complements. The set $\overline{A}$ is the complement of the open set $\operatorname{int}(X \setminus A)$, so it is closed. If $F \supseteq A$ is closed, then $X \setminus F$ is an open set inside $X \setminus A$, so it lies in $\operatorname{int}(X \setminus A) = X \setminus \overline{A}$, and $\overline{A} \subseteq F$.
+:::
+
+::: lean thm:mtop-closure-limits
 :::
 
 By part 2 the closure of $A$ is the intersection of all the closed sets that contain $A$, and by part 3 the interior is the union of all the open sets inside $A$. The boundary $\partial A = \overline{A} \cap \overline{X \setminus A}$ is closed, as an intersection of two closed sets.

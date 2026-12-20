@@ -9,6 +9,9 @@ A sequence $(x_n)$ in $X$ is a **Cauchy sequence** when for each $\varepsilon > 
 $$ d(x_m, x_n) < \varepsilon \quad \text{for all } m, n \ge N . $$
 :::
 
+::: lean def:cmpl-cauchy
+:::
+
 For the usual distance on $\mathbb{R}$ this is the definition of N1 (@def:cauchy-sequence). In words, the tail of the sequence from $N$ on has a diameter of at most $\varepsilon$. In particular, all terms $x_n$ with $n \ge N$ lie in the ball of radius $\varepsilon$ about $x_N$, as in @fig:cmpl-cauchy-tail.
 
 ::: figure fig:cmpl-cauchy-tail {fig=n3-cmpl-cauchy-tail width=0.6}
@@ -33,6 +36,9 @@ For part 2, take $\varepsilon = 1$ and an $N$ that works for it. Then $d(x_n, x_
 For part 3, let $x_{n_k} \to x$ and $\varepsilon > 0$. Choose $N$ with $d(x_m, x_n) < \varepsilon/2$ for $m, n \ge N$, and then $k$ with $n_k \ge N$ and $d(x_{n_k}, x) < \varepsilon/2$. For $n \ge N$ we get $d(x_n, x) \le d(x_n, x_{n_k}) + d(x_{n_k}, x) < \varepsilon$.
 :::
 
+::: lean prop:cmpl-cauchy-bounded
+:::
+
 The converse of part 1 fails in many spaces, and this failure is the subject of the chapter.
 
 ::: example ex:cmpl-cauchy-examples (Cauchy sequences with and without limits)
@@ -54,6 +60,9 @@ Let $C \ge 0$ and $0 \le r < 1$, and let $d(x_n, x_{n+1}) \le C r^n$ for each $n
 For $m > n$ the triangle inequality, applied $m - n - 1$ times, and the sum of a geometric series give
 $$ d(x_n, x_m) \le \sum_{k=n}^{m-1} d(x_k, x_{k+1}) \le C \sum_{k=n}^{m-1} r^k < \frac{C r^n}{1 - r} . $$
 The right side tends to $0$ as $n \to \infty$, so for each $\varepsilon > 0$ some $N$ has $C r^N / (1 - r) < \varepsilon$, and then $d(x_n, x_m) < \varepsilon$ for $m > n \ge N$.
+:::
+
+::: lean prop:cmpl-geometric-steps
 :::
 
 The test needs a bound on the steps that sums to a finite number. Small steps are not enough: the partial sums $1 + \tfrac12 + \dots + \tfrac1n$ of the harmonic series have steps $\tfrac{1}{n+1} \to 0$, and they are not a Cauchy sequence of $\mathbb{R}$.

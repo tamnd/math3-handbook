@@ -1,7 +1,7 @@
 ---
 title: Xâu và mã
 source: content/N3-real-analysis/01-metric-spaces/04-ms-hamming.md
-source_hash: "2cc1a180"
+source_hash: "ca05058a"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Một từ có độ dài $n$ trên một bảng chữ cái $\Sigma$ là một d
 ::: definition def:ms-hamming-distance (Khoảng cách Hamming)
 Cho $\Sigma^n$ là tập các từ có độ dài $n$ trên bảng chữ cái $\Sigma$. **Khoảng cách Hamming** của hai từ $u$ và $v$ thuộc $\Sigma^n$ là số vị trí mà tại đó chúng khác nhau:
 $$ d_H(u, v) = \#\{ i : 1 \le i \le n, \ u_i \ne v_i \} . $$
+:::
+
+::: lean def:ms-hamming-distance
 :::
 
 Ví dụ, $d_H(\mathtt{karolin}, \mathtt{kathrin}) = 3$, vì hai từ khác nhau ở các vị trí 3, 4 và 5, và $d_H(\mathtt{1011101}, \mathtt{1001001}) = 2$. Khoảng cách Hamming là một mêtric trên $\Sigma^n$. Nó không nhỏ hơn 0, và nó bằng 0 chỉ khi hai từ trùng nhau ở mọi vị trí. Nó đối xứng. Với bất đẳng thức tam giác, lấy ba từ $u$, $v$ và $w$. Nếu $u_i \ne w_i$ tại một vị trí $i$ nào đó, thì $u_i \ne v_i$ hoặc $v_i \ne w_i$, vì nếu không thì $u_i = v_i = w_i$. Vậy tập các vị trí mà $u$ và $w$ khác nhau nằm trong hợp của hai tập: các vị trí mà $u$ và $v$ khác nhau và các vị trí mà $v$ và $w$ khác nhau. Đếm lại ta được $d_H(u, w) \le d_H(u, v) + d_H(v, w)$.
@@ -128,6 +131,9 @@ Cho $C$ là một mã nhị phân có khoảng cách tối thiểu ít nhất b�
 ::: proof
 Cho $r$ là từ nhận được, sao cho $d_H(c, r) \le e$. Với mỗi từ mã khác $c'$, bất đẳng thức tam giác cho
 $$ d_H(c', r) \ge d_H(c', c) - d_H(c, r) \ge (2e + 1) - e = e + 1 > d_H(c, r) . $$
+:::
+
+::: lean prop:ms-code-corrects
 :::
 
 Chứng minh chỉ dùng bất đẳng thức tam giác, nên nó đúng trong mọi không gian mêtric. Một mã tốt cần một khoảng cách tối thiểu lớn và nhiều từ mã, và định lý tiếp theo cho thấy hai mục tiêu này cạnh tranh nhau.

@@ -1,7 +1,7 @@
 ---
 title: Giới hạn từng điểm của các hàm liên tục
 source: content/N3-real-analysis/09-baire/05-baire-class-one.md
-source_hash: "51966749"
+source_hash: "863ebe97"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Các hàm liên tục $f_n(x) = \tfrac{2}{\pi} \arctan(nx)$ trên $[-1, 1]$ vớ
 
 ::: definition def:baire-class-one (Lớp Baire một)
 Cho $X$ là một không gian mêtric. Một hàm $f \colon X \to \mathbb{R}$ thuộc **lớp Baire một** khi có các hàm liên tục $f_n \colon X \to \mathbb{R}$ với $f_n(x) \to f(x)$ tại mỗi $x \in X$.
+:::
+
+::: lean def:baire-class-one
 :::
 
 Baire gọi các hàm liên tục là các hàm lớp không. Một hàm liên tục cũng thuộc lớp một, với $f_n = f$ cho mỗi $n$.

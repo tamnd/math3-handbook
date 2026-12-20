@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N3-real-analysis/14-stone-weierstrass/exercises.md
-source_hash: "3a30b439"
+source_hash: "739a84db"
 translator: agent
 reviewed_by: ""
 ---
@@ -139,4 +139,7 @@ Trong Mathlib, `polynomialFunctions s` là đại số con của các hàm liên
 2. bao đóng của `polynomialFunctions (Set.Icc (0 : ℝ) 1)` là toàn bộ không gian.
 
 Dùng `exists_polynomial_near_of_continuousOn` cho phần 1. Với phần 2, dùng `ContinuousMap.subalgebra_topologicalClosure_eq_top_of_separatesPoints` và `polynomialFunctions_separatesPoints`, như trong @thm:sw-stone-weierstrass.
+:::
+
+::: lean exr:sw-lean
 :::

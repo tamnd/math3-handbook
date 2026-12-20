@@ -1,7 +1,7 @@
 ---
 title: Bổ sung đầy đủ
 source: content/N3-real-analysis/03-complete-spaces/05-cmpl-completion.md
-source_hash: "b533096a"
+source_hash: "f5d34159"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Không gian $\mathbb{Q}$ không đầy đủ, nhưng nó nằm bên trong không
 
 ::: definition def:cmpl-completion (Bổ sung đầy đủ)
 Một **bổ sung đầy đủ** của một không gian mêtric $X$ là một không gian mêtric đầy đủ $\widehat{X}$ cùng với một phép nhúng đẳng cự $\iota \colon X \to \widehat{X}$ có ảnh $\iota(X)$ trù mật trong $\widehat{X}$.
+:::
+
+::: lean def:cmpl-completion
 :::
 
 Vậy $\mathbb{R}$, với phép bao hàm của $\mathbb{Q}$, là một bổ sung đầy đủ của $\mathbb{Q}$. Tổng quát hơn, nếu $X$ là một tập con của một không gian đầy đủ $Y$, thì bao đóng $\overline{X}$ là đầy đủ theo @thm:cmpl-closed-subspace, và $X$ trù mật trong nó. Vậy $\overline{X}$ với phép bao hàm là một bổ sung đầy đủ của $X$. Điều này cho các bổ sung đầy đủ của $(0, 1)$, là $[0, 1]$, và của $\{ 1/n : n \ge 1 \}$, là chính tập đó thêm điểm $0$. Một không gian đầy đủ là bổ sung đầy đủ của chính nó.
@@ -32,6 +35,9 @@ Nếu $(x_n)$ và $(y_n)$ là các dãy Cauchy trong $X$, thì các số thực 
 Theo bất đẳng thức tam giác đảo (@prop:ms-reverse-triangle), dùng hai lần,
 $$ |d(x_m, y_m) - d(x_n, y_n)| \le |d(x_m, y_m) - d(x_n, y_m)| + |d(x_n, y_m) - d(x_n, y_n)| \le d(x_m, x_n) + d(y_m, y_n) . $$
 Vế phải nhỏ hơn $\varepsilon$ khi $m$ và $n$ lớn. Vậy $(d(x_n, y_n))$ là một dãy Cauchy các số thực, và nó hội tụ theo tiêu chuẩn Cauchy.
+:::
+
+::: lean lem:cmpl-distance-limit
 :::
 
 Trên $\mathcal{C}$ định nghĩa quan hệ $(x_n) \sim (y_n)$ khi $d(x_n, y_n) \to 0$. Nó có tính phản xạ và đối xứng, và nó có tính bắc cầu theo bất đẳng thức tam giác $d(x_n, z_n) \le d(x_n, y_n) + d(y_n, z_n)$. Vậy nó là một quan hệ tương đương (@def:equivalence-relation). Cho $\widehat{X} = \mathcal{C}/{\sim}$ là tập thương (@def:quotient-set), và viết $[x_n]$ cho lớp của $(x_n)$. Với hai lớp, đặt
@@ -57,6 +63,9 @@ $$ d(x_k, x_l) = \widehat{d}(\iota(x_k), \iota(x_l)) < \tfrac1k + \widehat{d}(\x
 nên $(x_k)$ là một dãy Cauchy của $X$. Cho $\xi$ là lớp của nó. Theo @eq:cmpl-iota-limit, $\iota(x_k) \to \xi$, và do đó $\widehat{d}(\xi_k, \xi) < 1/k + \widehat{d}(\iota(x_k), \xi) \to 0$. Vậy $\xi_k \to \xi$.
 
 Phần 2 suy ra từ định lý thác triển của mục tiếp theo, và ta chứng minh nó ở đó.
+:::
+
+::: lean thm:cmpl-completion-exists
 :::
 
 Chứng minh cho thấy các điểm mới là gì. Lớp $\xi = [x_n]$ là giới hạn trong $\widehat{X}$ của các điểm $\iota(x_n)$, nên mỗi dãy Cauchy của $X$ hội tụ trong $\widehat{X}$ về lớp mà nó xác định. Không gian $X$ là đầy đủ khi và chỉ khi $\iota$ là toàn ánh, tức là khi mỗi lớp chứa một dãy hằng.

@@ -1,7 +1,7 @@
 ---
 title: Tập trù mật và không gian khả li
 source: content/N3-real-analysis/02-open-closed/05-mtop-dense.md
-source_hash: "e460121a"
+source_hash: "fd5f3157"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ N1 gọi một tập $D$ các số thực là trù mật khi mỗi khoảng $(x,
 Một tập $D \subseteq X$ là một **tập con trù mật** của $X$, hay là **trù mật** trong $X$, khi $\overline{D} = X$. Nói cách khác, mỗi hình cầu $B(x, r)$ của $X$ chứa một điểm của $D$, và mỗi điểm của $X$ là giới hạn của một dãy các điểm của $D$.
 :::
 
+::: lean def:mtop-dense
+:::
+
 Ba dạng này trùng nhau theo @def:mtop-closure và @thm:mtop-closure-limits. Một tập trù mật cho phép ta đạt tới mỗi điểm của $X$ như một giới hạn của các điểm của một tập nhỏ hơn, đơn giản hơn. Máy tính làm việc với một tập như vậy: nó lưu các số hữu tỉ có dạng nhị phân hữu hạn, và các số này trù mật trong $\mathbb{R}$.
 
 ::: definition def:mtop-separable (Không gian khả li)
 Một không gian mêtric là **khả li** khi nó có một tập con trù mật đếm được.
+:::
+
+::: lean def:mtop-separable
 :::
 
 ::: example ex:mtop-separable-spaces (Các không gian khả li)

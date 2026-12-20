@@ -1,7 +1,7 @@
 ---
 title: Phần trong, bao đóng và biên
 source: content/N3-real-analysis/02-open-closed/04-mtop-closure.md
-source_hash: "2d7444e5"
+source_hash: "8d5aa5ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,12 +12,21 @@ Mỗi tập nằm giữa một tập mở và một tập đóng. Tập mở l�
 Cho $A \subseteq X$. Một điểm $x$ là một điểm trong của $A$ khi một hình cầu $B(x, r)$ nào đó nằm trong $A$. Tập các điểm trong của $A$ là **phần trong** của $A$, ký hiệu là $\operatorname{int} A$.
 :::
 
+::: lean def:mtop-interior
+:::
+
 ::: definition def:mtop-closure (Bao đóng)
 Cho $A \subseteq X$. **Bao đóng** của $A$ là tập $\overline{A}$ các điểm $x \in X$ với $d(x, A) = 0$. Nói cách khác, $x \in \overline{A}$ khi mỗi hình cầu $B(x, r)$ chứa một điểm của $A$.
 :::
 
+::: lean def:mtop-closure
+:::
+
 ::: definition def:mtop-boundary (Biên)
 **Biên** của $A \subseteq X$ là tập $\partial A = \overline{A} \setminus \operatorname{int} A$. Một điểm $x$ thuộc $\partial A$ khi mỗi hình cầu quanh $x$ chứa một điểm của $A$ và một điểm của $X \setminus A$.
+:::
+
+::: lean def:mtop-boundary
 :::
 
 Hai dạng của bao đóng trùng nhau, vì $d(x, A) = \inf_{a \in A} d(x, a)$ bằng 0 khi và chỉ khi có các điểm của $A$ gần $x$ tùy ý (@def:ms-distance-to-set). Hai dạng của biên trùng nhau, vì $x \notin \operatorname{int} A$ có nghĩa là mỗi hình cầu quanh $x$ giao với $X \setminus A$. Với một tập của mặt phẳng, @fig:mtop-interior-closure-boundary vẽ ba tập đó.
@@ -43,6 +52,9 @@ Phần 4 suy ra từ các định nghĩa. Một điểm $x$ không thuộc $\ove
 Với phần 3, cho $x \in \operatorname{int} A$, với $B(x, r) \subseteq A$. Mỗi điểm $y$ của $B(x, r)$ có một hình cầu $B(y, s)$ nằm trong $B(x, r)$ theo @prop:mtop-ball-open, nên $y$ là một điểm trong của $A$. Vậy $B(x, r) \subseteq \operatorname{int} A$, và $\operatorname{int} A$ là mở. Nếu $U \subseteq A$ là mở, mỗi điểm của $U$ có một hình cầu nằm trong $U$, do đó nằm trong $A$, và $U \subseteq \operatorname{int} A$.
 
 Phần 2 suy ra từ phần 3 và phần 4 bằng cách lấy phần bù. Tập $\overline{A}$ là phần bù của tập mở $\operatorname{int}(X \setminus A)$, nên nó là đóng. Nếu $F \supseteq A$ là đóng, thì $X \setminus F$ là một tập mở nằm trong $X \setminus A$, nên nó nằm trong $\operatorname{int}(X \setminus A) = X \setminus \overline{A}$, và $\overline{A} \subseteq F$.
+:::
+
+::: lean thm:mtop-closure-limits
 :::
 
 Theo phần 2, bao đóng của $A$ là giao của mọi tập đóng chứa $A$, và theo phần 3, phần trong là hợp của mọi tập mở nằm trong $A$. Biên $\partial A = \overline{A} \cap \overline{X \setminus A}$ là đóng, vì nó là giao của hai tập đóng.

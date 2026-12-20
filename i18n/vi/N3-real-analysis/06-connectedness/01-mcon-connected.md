@@ -1,7 +1,7 @@
 ---
 title: Phép tách và tập liên thông
 source: content/N3-real-analysis/06-connectedness/01-mcon-connected.md
-source_hash: "51715394"
+source_hash: "64f2aa3a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ Một tập tách thành hai mảnh khi ta có thể đặt mỗi mảnh vào m�
 Một **phép tách** của một không gian mêtric $X$ là một cặp $(U, V)$ các tập mở của $X$ rời nhau và khác rỗng, với $U \cup V = X$.
 :::
 
+::: lean def:mcon-separation
+:::
+
 Hai tập của một phép tách là phần bù của nhau, nên mỗi tập vừa đóng vừa mở. Vậy một phép tách cũng chính là một tập $U$ vừa mở vừa đóng, với $U \ne \emptyset$ và $U \ne X$, cùng với phần bù $V = X \setminus U$ của nó.
 
 ::: definition def:mcon-connected (Tập liên thông)
 Một không gian mêtric $X$ là **liên thông** khi nó không có phép tách nào. Một tập con $A$ của một không gian mêtric là một **tập liên thông** khi $A$ với mêtric cảm sinh là một không gian liên thông.
+:::
+
+::: lean def:mcon-connected
 :::
 
 Không gian rỗng là liên thông, và mỗi không gian một điểm cũng vậy. Theo @prop:mtop-relatively-open, các tập mở của không gian con $A$ là các tập $A \cap U$ với $U$ mở trong $X$. Vậy $A$ không liên thông khi và chỉ khi có các tập mở $U$ và $V$ của $X$ với
@@ -47,6 +53,9 @@ Với một không gian mêtric $X$, các điều sau là tương đương.
 *(2) suy ra (3).* Các tập $\{ 0 \}$ và $\{ 1 \}$ là mở trong $\{ 0, 1 \}$, vì các hình cầu bán kính $\tfrac12$ quanh hai điểm chính là các điểm đó. Vậy $f^{-1}(\{ 0 \})$ và $f^{-1}(\{ 1 \})$ là mở theo @thm:mcont-open-preimage, và chúng là phần bù của nhau. Vậy $f^{-1}(\{ 0 \})$ vừa mở vừa đóng. Theo (2), nó là $X$ hoặc $\emptyset$, và $f$ là hằng.
 
 *(3) suy ra (1).* Cho $(U, V)$ là một phép tách. Ánh xạ bằng $0$ trên $U$ và bằng $1$ trên $V$ là liên tục, vì nghịch ảnh của mỗi tập con của $\{ 0, 1 \}$ là một trong các tập mở $\emptyset$, $U$, $V$ và $X$. Nó không phải là hằng, trái với (3).
+:::
+
+::: lean prop:mcon-two-values
 :::
 
 Phần 3 đúng với các ánh xạ vào một không gian bất kỳ với mêtric rời rạc. Một ánh xạ liên tục từ một không gian liên thông vào một không gian như vậy là hằng: nếu $f$ nhận hai giá trị, thì nghịch ảnh của một trong hai giá trị đó sẽ vừa mở vừa đóng.

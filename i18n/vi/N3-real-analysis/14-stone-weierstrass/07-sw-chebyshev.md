@@ -1,7 +1,7 @@
 ---
 title: Xấp xỉ tốt nhất
 source: content/N3-real-analysis/14-stone-weierstrass/07-sw-chebyshev.md
-source_hash: "3bffbc53"
+source_hash: "1b792c0e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 Cho $f \in C[a, b]$ và $n \ge 0$. Số
 $$ E_n(f) = \inf_{p \in P_n} \lVert f - p \rVert $$
 là sai số của xấp xỉ tốt nhất bậc $n$. Một đa thức $p^* \in P_n$ với $\lVert f - p^* \rVert = E_n(f)$ là một **xấp xỉ đều tốt nhất** bậc $n$ của $f$.
+:::
+
+::: lean def:sw-best-approximation
 :::
 
 Các số $E_n(f)$ giảm khi $n$ tăng, vì $P_n \subseteq P_{n+1}$, và chúng tiến tới $0$ theo định lý Weierstrass.
@@ -77,6 +80,9 @@ và $c = e^{-1} + s - E = 1.26428$. @exr:sw-unique cho thấy xấp xỉ tốt n
 ::: definition def:sw-chebyshev-polynomial (Đa thức Chebyshev)
 Với $n \ge 0$, **đa thức Chebyshev** $T_n$ là hàm trên $[-1, 1]$ với
 $$ T_n(\cos \theta) = \cos n\theta \qquad (0 \le \theta \le \pi) . $$
+:::
+
+::: lean def:sw-chebyshev-polynomial
 :::
 
 Công thức $\cos (n + 1)\theta + \cos (n - 1)\theta = 2 \cos\theta \cos n\theta$ cho hệ thức truy hồi

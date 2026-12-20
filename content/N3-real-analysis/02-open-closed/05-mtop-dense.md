@@ -8,10 +8,16 @@ N1 called a set $D$ of real numbers dense when each interval $(x, y)$ contains a
 A set $D \subseteq X$ is a **dense subset** of $X$, or is **dense** in $X$, when $\overline{D} = X$. In other words, each ball $B(x, r)$ of $X$ contains a point of $D$, and each point of $X$ is the limit of a sequence of points of $D$.
 :::
 
+::: lean def:mtop-dense
+:::
+
 The three forms agree by @def:mtop-closure and @thm:mtop-closure-limits. A dense set lets us reach each point of $X$ as a limit of points of a smaller, simpler set. A computer works with such a set: it stores the rational numbers with finite binary forms, which are dense in $\mathbb{R}$.
 
 ::: definition def:mtop-separable (Separable space)
 A metric space is **separable** when it has a countable dense subset.
+:::
+
+::: lean def:mtop-separable
 :::
 
 ::: example ex:mtop-separable-spaces (Separable spaces)

@@ -59,6 +59,9 @@ Let $B$ be the closed unit ball of $\ell^1$.
 In Mathlib, `IsCompact s` says that each open cover of the set `s` has a finite subcover, and `Bornology.IsBounded s` says that `s` is bounded. Prove in Lean that `Set.Icc (0 : ℝ) 1` is compact, with `isCompact_Icc`. Then show that a compact set of a metric space is closed and bounded, with `IsCompact.isClosed` and `IsCompact.isBounded`, and that a closed bounded set of $\mathbb{R}$ is compact, with `Metric.isCompact_of_isClosed_isBounded`.
 :::
 
+::: lean exr:cpt-compact-lean
+:::
+
 ::: exercise exr:cpt-lebesgue-fails {level=2}
 1. Show that the cover of $(0, 1]$ by the intervals $(1/n, 2)$ has no Lebesgue number.
 2. Let $A = \{ n : n \ge 2 \} \cup \{ n + 1/n : n \ge 2 \}$ in $\mathbb{R}$. Show that $A$ is closed. Cover each point of $A$ by an open interval that contains no other point of $A$, and show that this cover has no Lebesgue number.

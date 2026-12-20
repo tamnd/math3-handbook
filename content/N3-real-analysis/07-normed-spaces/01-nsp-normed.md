@@ -16,6 +16,9 @@ A [norm]{.idx} on a real vector space $V$ is a function $x \mapsto \lVert x \rVe
 A vector space with a norm is a **normed space**.
 :::
 
+::: lean def:nsp-normed-space
+:::
+
 The third property is the triangle inequality. The second gives $\lVert 0 \rVert = 0$ and $\lVert -x \rVert = \lVert x \rVert$.
 
 ::: proposition prop:nsp-norm-metric (The metric of a norm)
@@ -25,6 +28,9 @@ $$ d(x + z, y + z) = d(x, y) , \qquad d(cx, cy) = |c| \, d(x, y) , \qquad \big| 
 
 ::: proof
 The first property of the norm gives $d(x, y) \ge 0$, with equality only for $x = y$. Since $y - x = (-1)(x - y)$, the second property gives symmetry. Since $x - z = (x - y) + (y - z)$, the third gives the triangle inequality. The two rules for $d$ follow from $(x + z) - (y + z) = x - y$ and $cx - cy = c(x - y)$. Finally $\lVert x \rVert \le \lVert x - y \rVert + \lVert y \rVert$, and the same with $x$ and $y$ exchanged.
+:::
+
+::: lean prop:nsp-norm-metric
 :::
 
 So each normed space is a metric space, and all the notions of Chapters 2 to 6 apply to it: open sets, limits, Cauchy sequences, compact sets. A sequence $x_n$ converges to $x$ exactly when $\lVert x_n - x \rVert \to 0$. The last inequality of the proposition says that the norm is a Lipschitz function with the constant $1$.
@@ -53,6 +59,9 @@ $$ \lVert c_n x_n - c x \rVert \le |c_n| \, \lVert x_n - x \rVert + |c_n - c| \,
 The numbers $|c_n|$ are bounded, so the right side tends to $0$. Let $W$ be a subspace and let $x, y$ lie in its closure. By @thm:mtop-closure-limits there are $x_n \to x$ and $y_n \to y$ with $x_n, y_n \in W$. Then $x_n + y_n \in W$ and $c x_n \in W$ tend to $x + y$ and $c x$, which therefore lie in the closure.
 :::
 
+::: lean prop:nsp-operations
+:::
+
 ## Balls and equivalent norms
 
 In a normed space each ball is a copy of the unit ball. The map $y \mapsto x + r y$ sends $B(0, 1)$ onto $B(x, r)$, by the two rules of @prop:nsp-norm-metric. The unit ball also contains the segment between any two of its points: if $\lVert x \rVert, \lVert y \rVert < 1$ and $0 \le t \le 1$, then
@@ -68,6 +77,9 @@ Two norms on one space can give the same convergent sequences even when their ba
 ::: definition def:nsp-equivalent-norms (Equivalent norms)
 Two norms $\lVert \cdot \rVert$ and $\lVert \cdot \rVert'$ on a vector space $V$ are [equivalent norms]{.idx} when there are constants $a, b > 0$ with
 $$ a \lVert x \rVert \le \lVert x \rVert' \le b \lVert x \rVert \quad \text{for all } x \in V . $$
+:::
+
+::: lean def:nsp-equivalent-norms
 :::
 
 For equivalent norms the identity map of $V$ is a Lipschitz map in both directions. So the two norms give the same open sets, by @prop:mtop-equivalent-same-open, and the same convergent sequences and Cauchy sequences. In particular $V$ is complete for one norm exactly when it is complete for the other. On $\mathbb{R}^n$ the inequalities $\lVert x \rVert_\infty \le \lVert x \rVert_2 \le \lVert x \rVert_1 \le n \lVert x \rVert_\infty$ show that the three norms are equivalent, and @sec:nsp-finite-dim proves that all norms on $\mathbb{R}^n$ are equivalent.

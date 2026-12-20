@@ -1,7 +1,7 @@
 ---
 title: Hội tụ đều của ánh xạ
 source: content/N3-real-analysis/07-normed-spaces/02-nsp-uniform.md
-source_hash: "9c7b7d36"
+source_hash: "f5204e53"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ N1 đã định nghĩa sự hội tụ đều cho các hàm thực trên một t
 Cho $X$ là một tập, $(Y, d)$ là một không gian mêtric, và $f_n, f \colon X \to Y$. Dãy $(f_n)$ **hội tụ đều** tới $f$ trên $X$ khi với mỗi $\varepsilon > 0$ có một $N$ sao cho
 $$ d\big( f_n(x), f(x) \big) < \varepsilon \quad \text{với mọi } n \ge N \text{ và mọi } x \in X . $$
 Dãy [hội tụ điểm]{.idx} tới $f$ khi $f_n(x) \to f(x)$ trong $Y$ với mỗi $x \in X$.
+:::
+
+::: lean def:nsp-uniform-convergence
 :::
 
 Như trong N1, $N$ phụ thuộc vào $\varepsilon$ chứ không phụ thuộc vào $x$, và sự hội tụ đều kéo theo sự hội tụ điểm tới cùng giới hạn. Với các ánh xạ vào một không gian định chuẩn $Y$, điều kiện trở thành $\sup_{x \in X} \lVert f_n(x) - f(x) \rVert \to 0$. Với các hàm thực bị chặn, nó nói rằng $f_n \to f$ trong không gian $B(X)$ của Chương 1, và do đó trong không gian định chuẩn $B(X)$ của @ex:nsp-normed-spaces.
@@ -48,6 +51,9 @@ Cho $\varepsilon > 0$. Chọn $n$ với $d(f_n(x), f(x)) < \varepsilon/3$ với 
 $$ d\big( f(x), f(a) \big) \le d\big( f(x), f_n(x) \big) + d\big( f_n(x), f_n(a) \big) + d\big( f_n(a), f(a) \big) < \varepsilon . $$
 :::
 
+::: lean thm:nsp-uniform-limit
+:::
+
 Tính liên tục tại $a$ chỉ cần các giá trị gần $a$. Vậy định lý cũng đúng khi mỗi điểm của $X$ có một hình cầu trên đó $f_n \to f$ đều. Chuỗi hình học $\sum x^k$ hội tụ đều trên $[-r, r]$ với mỗi $r < 1$, vì phần dư sau số hạng $x^n$ không vượt quá $r^{n+1}/(1 - r)$ ở đó. Nó không hội tụ đều trên $(-1, 1)$, vì tổng $1/(1 - x)$ của nó không bị chặn ở đó. Mỗi điểm của $(-1, 1)$ nằm trong một $[-r, r]$ nào đó, nên tổng liên tục trên $(-1, 1)$.
 
 Để chỉ ra rằng một dãy hội tụ đều mà không biết giới hạn của nó, ta cần một điều kiện Cauchy.
@@ -55,6 +61,9 @@ Tính liên tục tại $a$ chỉ cần các giá trị gần $a$. Vậy định
 ::: definition def:nsp-uniformly-cauchy (Dãy Cauchy đều)
 Cho $X$ là một tập và $(Y, d)$ là một không gian mêtric. Một dãy ánh xạ $f_n \colon X \to Y$ là một **dãy Cauchy đều** khi với mỗi $\varepsilon > 0$ có một $N$ sao cho
 $$ d\big( f_n(x), f_m(x) \big) < \varepsilon \quad \text{với mọi } m, n \ge N \text{ và mọi } x \in X . $$
+:::
+
+::: lean def:nsp-uniformly-cauchy
 :::
 
 ::: proposition prop:nsp-uniformly-cauchy (Các dãy Cauchy đều thì hội tụ)
@@ -65,6 +74,9 @@ Cho $X$ là một tập và $Y$ là một không gian mêtric đầy đủ. Mộ
 Nếu $f_n \to f$ đều, lấy $N$ với $d(f_n(x), f(x)) < \varepsilon/2$ khi $n \ge N$, và dùng bất đẳng thức tam giác. Ngược lại, cho $(f_n)$ là Cauchy đều. Với mỗi $x$, dãy $(f_n(x))$ là một dãy Cauchy của $Y$, nên nó có một giới hạn $f(x)$ vì $Y$ đầy đủ. Cho $\varepsilon > 0$, và lấy $N$ như trong định nghĩa. Cố định $n \ge N$ và $x \in X$. Với mỗi $m \ge N$,
 $$ d\big( f_n(x), f(x) \big) \le d\big( f_n(x), f_m(x) \big) + d\big( f_m(x), f(x) \big) < \varepsilon + d\big( f_m(x), f(x) \big) . $$
 Số hạng cuối dần tới $0$ khi $m \to \infty$, nên $d(f_n(x), f(x)) \le \varepsilon$. Điều này đúng với mọi $n \ge N$ và mọi $x$, nên $f_n \to f$ đều.
+:::
+
+::: lean prop:nsp-uniformly-cauchy
 :::
 
 Chứng minh này là chứng minh của @thm:cmpl-bounded-functions với $\mathbb{R}$ được thay bằng $Y$. Các ánh xạ không cần bị chặn, và tính đầy đủ của $Y$ thay cho tính đầy đủ của $\mathbb{R}$. Đường cong Hilbert của @exr:mcont-hilbert-curve là một giới hạn đều kiểu này, của các ánh xạ từ $[0, 1]$ vào không gian đầy đủ $\mathbb{R}^2$.
