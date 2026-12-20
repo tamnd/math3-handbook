@@ -1,0 +1,12 @@
+key: quinlan1993
+type: web
+authors: [J. R. Quinlan]
+last_names: [Quinlan]
+title: Auto MPG
+publisher: UCI Machine Learning Repository
+year: 1993
+doi: 10.24432/C5859H
+url: https://archive.ics.uci.edu/dataset/9
+accessed: 2026-12-20
+open: true
+note: The fuel economy, engine data, weight and origin of 398 cars of the model years 1970 to 1982, with 6 horsepowers missing, under the CC BY 4.0 licence.

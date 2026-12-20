@@ -1,0 +1,12 @@
+key: alpaydin1998
+type: web
+authors: [E. Alpaydin, C. Kaynak]
+last_names: [Alpaydin, Kaynak]
+title: Optical Recognition of Handwritten Digits
+publisher: UCI Machine Learning Repository
+year: 1998
+doi: 10.24432/C50P49
+url: https://archive.ics.uci.edu/dataset/80
+accessed: 2026-12-20
+open: true
+note: Bitmaps of handwritten digits of 32 by 32 pixels and their counts in blocks of 4 by 4 pixels, the source of the digits of C5, under the CC BY 4.0 licence.

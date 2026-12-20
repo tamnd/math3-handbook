@@ -1,0 +1,12 @@
+key: cortez2009
+type: article
+authors: [Paulo Cortez, António Cerdeira, Fernando Almeida, Telmo Matos, José Reis]
+title: Modeling wine preferences by data mining from physicochemical properties
+journal: Decision Support Systems
+volume: 47
+number: 4
+year: 2009
+pages: 547-553
+doi: 10.1016/j.dss.2009.05.016
+open: false
+note: Predicts the quality grades of Vinho Verde wines from 11 chemical measurements. The red wine data is in the UCI repository, DOI 10.24432/C56S3T.

@@ -1,0 +1,12 @@
+key: schoenberg1935
+type: article
+authors: [Isaac J. Schoenberg]
+title: "Remarks to Maurice Fréchet's article \"Sur la définition axiomatique d'une classe d'espace distanciés vectoriellement applicable sur l'espace de Hilbert\""
+journal: Annals of Mathematics
+volume: 36
+number: 3
+year: 1935
+pages: 724-732
+doi: 10.2307/1968654
+open: false
+note: Proves that a matrix of squared distances comes from points of a Euclidean space exactly when a quadratic form built from it is positive semidefinite, the test behind classical multidimensional scaling.

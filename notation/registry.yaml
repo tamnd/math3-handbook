@@ -508,6 +508,8 @@ symbols:
         meaning: 'the remainder $L U - A$ of an incomplete factorization'
       - meaning: the resolvent cubic of a quartic
         scope: A5/10-computing-galois-groups
+      - scope: C5/01-data-as-matrices
+        meaning: the sample correlation matrix D_s^(-1) S D_s^(-1) of a data matrix
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -885,6 +887,9 @@ symbols:
     meaning: the discriminant b^2 - 4ac of the quadratic polynomial ax^2 + bx + c
     concept: discriminant
     volume: S15
+    local:
+      - scope: C5
+        meaning: the matrix of squared distances between the rows of a data matrix
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -4866,6 +4871,9 @@ symbols:
     meaning: the n by k matrix V_k with the orthonormal Arnoldi or Lanczos vectors v_1, ..., v_k as columns
     concept: arnoldi-iteration
     volume: C3
+    local:
+      - scope: C5/01-data-as-matrices
+        meaning: the volume V_d of the unit ball in R^d
   - latex: '\tilde{H}_{.}'
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration
@@ -5304,6 +5312,9 @@ symbols:
     meaning: the indices of the empty function, the e with W_e empty
     concept: index-set
     volume: F5
+    local:
+      - scope: C5/01-data-as-matrices
+        meaning: the one-hot encoding of a categorical variable
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -5564,3 +5575,24 @@ symbols:
     meaning: the face space of a simplicial complex K
     concept: finite-topological-space
     volume: G5
+  # C5 Data Analysis, Chapter 1
+  - latex: 'D_s'
+    meaning: the diagonal matrix of the column standard deviations of a data matrix
+    concept: standardized-data
+    volume: C5
+  - latex: 'Z'
+    meaning: the standardized data X_c D_s^(-1)
+    concept: standardized-data
+    volume: C5
+  - latex: 'd_M(., .)'
+    meaning: the Mahalanobis distance of two points for a positive definite covariance S
+    concept: mahalanobis-distance
+    volume: C5
+  - latex: 'G'
+    meaning: the Gram matrix X X^T of the rows of a data matrix
+    concept: dissimilarity-matrix
+    volume: C5
+  - latex: 'J'
+    meaning: the centring matrix I - (1/n) 1 1^T
+    concept: centred-data
+    volume: C5
