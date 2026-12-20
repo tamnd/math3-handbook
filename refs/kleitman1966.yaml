@@ -1,0 +1,12 @@
+key: kleitman1966
+type: article
+authors: [Daniel J. Kleitman]
+title: Families of non-disjoint subsets
+journal: Journal of Combinatorial Theory
+volume: 1
+number: 1
+year: 1966
+pages: 153-155
+doi: 10.1016/S0021-9800(66)80012-1
+open: false
+note: Proves that two increasing families of subsets of a finite set are positively correlated, and bounds the size of a union of intersecting families.

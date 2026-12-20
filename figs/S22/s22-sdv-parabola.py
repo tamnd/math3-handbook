@@ -26,4 +26,4 @@ def parabola(c):
     c.helper((5, 0), (5, 13.2))
     c.point((4, 14.2), hollow=True)
     c.text((5, 13.2), "mean", pos="below right", size="footnotesize")
-    c.text((4, 14.2), "median", pos="above left", size="footnotesize")
+    c.text((4, 14.2), "median", pos="below left", size="footnotesize")

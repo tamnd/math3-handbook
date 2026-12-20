@@ -27,7 +27,7 @@ def ready(a, b, c):
         n += 1
     check("sticks", n, 36)
     a.caption = "sticks"
-    clock(b, 4, 30, r=1.0, size="footnotesize")
+    clock(b, 4, 30, r=1.0, size="scriptsize")
     b.caption = "a clock"
     L, clips = 0.9, 5
     px1 = clips * L

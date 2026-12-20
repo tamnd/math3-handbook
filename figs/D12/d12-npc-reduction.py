@@ -26,8 +26,10 @@ def reduction(c):
     for x0, name in ((0.0, "A"), (3.6, "B")):
         c.rounded_rect(x0, 0.0, x0 + 1.3, 1.0, 0.25, color="ink", width=style.CTRL, fill=tint("accent", 0.8))
         c.rounded_rect(x0, -1.0, x0 + 1.3, 0.0, 0.25, color="ink", width=style.CTRL)
-        c.text((x0 - 0.08, 0.5), "yes", pos="left", size="footnotesize")
-        c.text((x0 - 0.08, -0.5), "no", pos="left", size="footnotesize")
+        # the words of B go on its right, away from the arrows of f
+        side, sx = ("left", x0 - 0.08) if name == "A" else ("right", x0 + 1.38)
+        c.text((sx, 0.5), "yes", pos=side, size="footnotesize")
+        c.text((sx, -0.5), "no", pos=side, size="footnotesize")
         c.label((x0 + 0.65, 1.05), r"\text{instances of } " + name, pos="above", size="footnotesize")
     for d in (A, B):
         for p, _ in d.values():

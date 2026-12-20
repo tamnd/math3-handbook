@@ -1,0 +1,12 @@
+key: shanno1970
+type: article
+authors: [D. F. Shanno]
+title: Conditioning of quasi-Newton methods for function minimization
+journal: Mathematics of Computation
+volume: 24
+number: 111
+year: 1970
+pages: 647-656
+doi: 10.1090/S0025-5718-1970-0274029-X
+open: true
+note: One of the four papers of 1970 that found the BFGS update. Shanno chooses the update in a family by the condition of the matrices.

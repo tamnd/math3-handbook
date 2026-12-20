@@ -1,0 +1,5 @@
+title: "The calculus of inductive constructions"
+budget: 24
+concepts: [calculus-of-inductive-constructions, typing-environment, mutual-inductive-type, nested-inductive-type, guard-condition]
+figures: [f7-cic-opening, f7-cic-family, f7-cic-conversion, f7-cic-nested, f7-cic-guard, f7-cic-kernel, f7-cic-trace, f7-cic-transitivity]
+sources: [coquand1988, coquand1990, paulinmohring1993, werner1994, gimenez1995, demoura2021, carneiro2019, abel2020]

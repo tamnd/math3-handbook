@@ -25,8 +25,8 @@ def which_way(a, b, c):
     mark(b, 3.6, 0, "146")
     mark(b, 2.6, 0, "145")
     hop(b, 0.4, 3.6, label="+100", height=0.8)
-    hop(b, 3.6, 2.6, label="-1", height=0.55, below=True)
-    b.path([(0, -1.0), (4.0, 1.3)], color=None)
+    hop(b, 3.6, 2.6, y=-0.62, label="-1", height=0.4, below=True)
+    b.path([(0, -1.3), (4.0, 1.3)], color=None)
     b.caption = "a nearby hundred"
     check("(c)", 527 + 386, 913)
     columns(c, ["527", "386"], "+", "913", carries={1: "1", 2: "1"}, size="large")

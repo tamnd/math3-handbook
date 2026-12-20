@@ -70,7 +70,7 @@ def k5_k33(a, b):
         cv.circle(m, 0.13, color="accent", width=1.2)
         for v, p in pos.items():
             cv.point(p, r=2.0)
-    for v, pos in (("a", "below left"), ("b", "below right"), ("c", "above"), ("d", "above"), ("e", "below")):
+    for v, pos in (("a", "below left"), ("b", "below right"), ("c", "above"), ("d", 30), ("e", "below")):
         a.label(K5[v], v, pos=pos, size="small")
     for v, ang in ANG.items():
         b.label(K33[v], f"{v[0]}_{v[1]}", pos=ang, size="small")

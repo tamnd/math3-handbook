@@ -1,0 +1,5 @@
+title: Covering spaces
+budget: 38
+concepts: [covering-space, covering-map, evenly-covered-set, map-lift, homotopy-lifting-property, path-lifting-property, lifting-criterion, deck-transformation, normal-covering, covering-space-action, universal-cover, semilocally-simply-connected, lens-space]
+figures: [g5-covr-opening, g5-covr-evenly-covered, g5-covr-zn, g5-covr-torus-plane, g5-covr-sphere-rp2, g5-covr-tree, g5-covr-galois, g5-covr-figure-eight-covers, g5-covr-folding, g5-covr-belt]
+sources: [poincare1895, tietze1908, nielsen1921, artin1925, schreier1927, reidemeister1935, hall1949, stallings1983, fulton1995, massey1991, stillwell1993, hatcher2002, mathlib2026]

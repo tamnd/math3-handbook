@@ -1,0 +1,5 @@
+title: "Degrees and the priority method of Friedberg and Muchnik"
+budget: 25
+concepts: [many-one-degree, productive-set, creative-set, simple-set, turing-degree, priority-method, finite-injury]
+figures: [f5-tdeg-opening, f5-tdeg-m-degrees, f5-tdeg-productive, f5-tdeg-back-and-forth, f5-tdeg-simple, f5-tdeg-degrees, f5-tdeg-finite-extension, f5-tdeg-requirements, f5-tdeg-injury, f5-tdeg-run]
+sources: [post1944, kleenepost1954, myhill1955, friedberg1957, muchnik1956, sacks1963, sacks1964, lachlan1966, yates1966, soare1987, soare2016, odifreddi1989, rogers1967, mathlib2026]

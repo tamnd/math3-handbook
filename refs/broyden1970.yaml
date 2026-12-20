@@ -1,0 +1,12 @@
+key: broyden1970
+type: article
+authors: [C. G. Broyden]
+title: "The convergence of a class of double-rank minimization algorithms 1: General considerations"
+journal: IMA Journal of Applied Mathematics
+volume: 6
+number: 1
+year: 1970
+pages: 76-90
+doi: 10.1093/imamat/6.1.76
+open: false
+note: One of the four papers of 1970 that found the BFGS update. Broyden studies a family of rank-two updates of the inverse Hessian.

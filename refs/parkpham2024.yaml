@@ -1,0 +1,13 @@
+key: parkpham2024
+type: article
+authors: [Jinyoung Park, Huy Pham]
+title: A proof of the Kahn-Kalai conjecture
+journal: Journal of the American Mathematical Society
+volume: 37
+number: 1
+year: 2024
+pages: 235-243
+doi: 10.1090/jams/1028
+url: https://arxiv.org/abs/2203.17207
+open: true
+note: Proves that the threshold of an increasing property is at most a constant times its expectation threshold times the logarithm of the size of a largest minimal element. The proof is a short counting argument on covers by random sets.

@@ -1,0 +1,10 @@
+key: vonneumann1937
+type: article
+authors: [John von Neumann]
+title: Some matrix-inequalities and metrization of matric-space
+journal: Tomsk University Review
+volume: 1
+year: 1937
+pages: 286-300
+open: false
+note: Proves the trace inequality for singular values and shows that the unitarily invariant norms are the symmetric gauge functions of the singular values. Reprinted in his Collected Works, volume 4, Pergamon, 1962.

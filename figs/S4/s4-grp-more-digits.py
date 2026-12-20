@@ -24,12 +24,12 @@ SC = 12.5 / 200000
 def more_digits(c):
     kid(c)
     X = line_with_ticks(c, 0, 200000, SC, 10000, every=10, size="normalsize")
-    rect(c, X(10000), 0.35, X(100000), 0.75, fill=LIGHT, width=0.5)
-    c.text(((X(10000) + X(100000)) / 2, 0.55), "five digits", size="normalsize")
-    rect(c, X(100000), 0.35, X(200000) + 0.3, 0.75, fill=FILL, width=0.5)
-    c.text(((X(100000) + X(200000)) / 2, 0.55), "six digits", size="normalsize")
+    rect(c, X(10000), 0.3, X(100000), 0.85, fill=LIGHT, width=0.5)
+    c.text(((X(10000) + X(100000)) / 2, 0.575), "five digits", size="normalsize")
+    rect(c, X(100000), 0.3, X(200000) + 0.3, 0.85, fill=FILL, width=0.5)
+    c.text(((X(100000) + X(200000)) / 2, 0.575), "six digits", size="normalsize")
     for v, pos in ((P5, "left"), (P6, "right")):
         c.circle((X(v), 0), 0.09, color=None, fill="accent")
-        c.segment((X(v), 0), (X(v), 1.05), color="accent", width=0.6)
-        c.label((X(v), 1.05), tex(v), pos="above " + pos, size="normalsize", color="accent", gap=1.0)
+        c.segment((X(v), 0), (X(v), 1.15), color="accent", width=0.6)
+        c.label((X(v), 1.15), tex(v), pos="above " + pos, size="normalsize", color="accent", gap=1.0)
     c.path([(-0.3, -0.8), (X(200000) + 0.5, 1.6)], color=None)

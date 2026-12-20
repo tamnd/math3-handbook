@@ -101,6 +101,7 @@ In each closed case the plane is star-shaped, so a potential exists by @thm:poin
 
 ::: solution exr:li-compute
 The file `examples/N2/lineint/lineint_test.go` does the three parts:
+
 ```go file=examples/N2/lineint/lineint_test.go region=samples
 rot := func(p Vec) Vec { return Vec{-p.Y, p.X} }
 for _, m := range []int{10, 100, 1000} {

@@ -1,0 +1,13 @@
+key: lovettmeka2015
+type: article
+authors: [Shachar Lovett, Raghu Meka]
+title: Constructive discrepancy minimization by walking on the edges
+journal: SIAM Journal on Computing
+volume: 44
+number: 5
+year: 2015
+pages: 1573-1582
+doi: 10.1137/130929400
+url: https://arxiv.org/abs/1203.5747
+open: true
+note: Gives a simple randomized algorithm that finds the partial colourings of Spencer's theorem by a random walk in a polytope.

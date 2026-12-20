@@ -1,0 +1,6 @@
+# The labels of figs/F7/f7-cic-guard.py in Vietnamese.
+'passes: k is a part of m': 'đạt: k là một phần của m'
+'$\mathrm{fix} \,f \,( m : \mathrm{nat} ) : \mathrm{nat} := \mathrm{match} \,m \,\mathrm{with} \,O \Rightarrow O \mid S \,k \Rightarrow f \,( S \,k ) \,\mathrm{end}$': '$\mathrm{fix} \,f \,( m : \mathrm{nat} ) : \mathrm{nat} := \mathrm{match} \,m \,\mathrm{with} \,O \Rightarrow O \mid S \,k \Rightarrow f \,( S \,k ) \,\mathrm{end}$'
+'refused: S k is not a part of m': 'bị từ chối: S k không phải một phần của m'
+'without the guard:': 'không có điều kiện canh:'
+'$\mathrm{fix} \;\mathrm{add} \,( n \,m : \mathrm{nat} ) \{ \mathrm{struct} \,m \,\} : \mathrm{nat} := \mathrm{match} \,m \,\mathrm{with} \,O \Rightarrow n \mid S \,k \Rightarrow S \,( \mathrm{add} \,n \,k ) \,\mathrm{end}$': '$\mathrm{fix} \;\mathrm{add} \,( n \,m : \mathrm{nat} ) \{ \mathrm{struct} \,m \,\} : \mathrm{nat} := \mathrm{match} \,m \,\mathrm{with} \,O \Rightarrow n \mid S \,k \Rightarrow S \,( \mathrm{add} \,n \,k ) \,\mathrm{end}$'

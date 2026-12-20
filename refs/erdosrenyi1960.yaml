@@ -1,0 +1,11 @@
+key: erdosrenyi1960
+type: article
+authors: [Paul Erdős, Alfréd Rényi]
+title: On the evolution of random graphs
+journal: Publications of the Mathematical Institute of the Hungarian Academy of Sciences
+volume: 5
+year: 1960
+pages: 17-61
+url: https://users.renyi.hu/~p_erdos/1960-10.pdf
+open: true
+note: Studies a random graph with n vertices and N edges as N grows, with the thresholds for small subgraphs, the giant component and connectivity.

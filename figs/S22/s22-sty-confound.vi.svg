@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.3pt" height="130.91pt" viewBox="0 0 378.3 130.91">
 <!-- figure s22-sty-confound from figs/S22/s22-sty-confound.py, function confound; fig:sty-confound -->
-<metadata id="m3-figure">{"name": "s22-sty-confound", "source": "figs/S22/s22-sty-confound.py", "function": "confound", "labels": ["fig:sty-confound"], "sha256": "b49ebe0e9ec6cc3651bb35cccb2581d8df259812b141d35616fe55db618b1351", "alt": "Two panels with bars on a scale from 0 to 12 percent. Left, the coffee drinkers: a bar of width 0.6 and height 12 for the smokers and a bar of width 0.4 and height 4 for the others; a dashed line at 8.8 percent. Right, the others: a bar of width 0.2 and height 12 for the smokers and a bar of width 0.8 and height 4; a dashed line at 5.6 percent."}</metadata>
+<metadata id="m3-figure">{"name": "s22-sty-confound", "source": "figs/S22/s22-sty-confound.py", "function": "confound", "labels": ["fig:sty-confound"], "sha256": "780a2e0429918a01c498a86de2a98c50339fc45d86ea99abd3d0ee92ea41d2ae", "alt": "Two panels with bars on a scale from 0 to 12 percent. Left, the coffee drinkers: a bar of width 0.6 and height 12 for the smokers and a bar of width 0.4 and height 4 for the others; a dashed line at 8.8 percent. Right, the others: a bar of width 0.2 and height 12 for the smokers and a bar of width 0.8 and height 4; a dashed line at 5.6 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -127,6 +127,7 @@
 <use xlink:href="#glyph-1-1" x="56.47" y="9.104"/>
 <use xlink:href="#glyph-1-2" x="60.695" y="9.104"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 146.95 56.09 L 112.3 56.09 C 111.75 56.09 111.3 56.54 111.3 57.09 L 111.3 65.53 C 111.3 66.08 111.75 66.52 112.3 66.52 L 146.95 66.52 C 147.5 66.52 147.95 66.08 147.95 65.53 L 147.95 57.09 C 147.95 56.54 147.5 56.09 146.95 56.09 Z M 146.95 56.09 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="112.794" y="63.139"/>
 <use xlink:href="#glyph-1-0" x="116.867" y="63.139"/>
@@ -210,6 +211,7 @@
 <use xlink:href="#glyph-1-1" x="225.36" y="9.104"/>
 <use xlink:href="#glyph-1-2" x="229.584" y="9.104"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 315.81 56.09 L 281.16 56.09 C 280.61 56.09 280.16 56.54 280.16 57.09 L 280.16 65.53 C 280.16 66.08 280.61 66.52 281.16 66.52 L 315.81 66.52 C 316.36 66.52 316.8 66.08 316.8 65.53 L 316.8 57.09 C 316.8 56.54 316.36 56.09 315.81 56.09 Z M 315.81 56.09 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="281.655" y="63.139"/>
 <use xlink:href="#glyph-1-0" x="285.728" y="63.139"/>

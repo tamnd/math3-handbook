@@ -1,0 +1,12 @@
+key: younghouseholder1938
+type: article
+authors: [Gale Young, Alston S. Householder]
+title: Discussion of a set of points in terms of their mutual distances
+journal: Psychometrika
+volume: 3
+number: 1
+year: 1938
+pages: 19-22
+doi: 10.1007/BF02287916
+open: false
+note: Shows that given distances come from points of a Euclidean space exactly when a matrix built from their squares is positive semidefinite, and that its rank is the least dimension.

@@ -1,0 +1,12 @@
+key: bollobaserdos1976
+type: article
+authors: [Béla Bollobás, Paul Erdős]
+title: Cliques in random graphs
+journal: Mathematical Proceedings of the Cambridge Philosophical Society
+volume: 80
+number: 3
+year: 1976
+pages: 419-427
+doi: 10.1017/S0305004100053056
+open: false
+note: Proves that the clique number of a random graph with edge probability 1/2 takes one of two values with probability tending to 1.

@@ -1,0 +1,14 @@
+key: gimenez1995
+type: inproceedings
+authors: [Eduardo Giménez]
+last_names: [Giménez]
+title: Codifying guarded definitions with recursive schemes
+booktitle: Types for Proofs and Programs, TYPES 1994
+series: Lecture Notes in Computer Science 996
+editors: [Peter Dybjer, Bengt Nordström, Jan Smith]
+publisher: Springer
+year: 1995
+pages: 39-59
+doi: 10.1007/3-540-60579-7_3
+open: false
+note: Defines the guard condition on fixpoints over inductive types in Coq, and translates each guarded definition into one by recursors.

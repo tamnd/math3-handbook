@@ -1,0 +1,11 @@
+key: spencer1977
+type: article
+authors: [Joel Spencer]
+title: Asymptotic lower bounds for Ramsey functions
+journal: Discrete Mathematics
+volume: 20
+year: 1977
+pages: 69-76
+doi: 10.1016/0012-365X(77)90044-9
+open: false
+note: Uses the local lemma to improve the lower bounds of Erdős for the Ramsey numbers R(k,k) and R(3,k) by constant factors.

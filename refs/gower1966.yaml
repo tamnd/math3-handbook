@@ -1,0 +1,12 @@
+key: gower1966
+type: article
+authors: [John C. Gower]
+title: Some distance properties of latent root and vector methods used in multivariate analysis
+journal: Biometrika
+volume: 53
+number: 3-4
+year: 1966
+pages: 325-338
+doi: 10.1093/biomet/53.3-4.325
+open: false
+note: Introduces principal coordinate analysis, classical scaling of a matrix of distances, and shows that it gives principal components when the distances are Euclidean distances of the rows of a data matrix.

@@ -1,0 +1,12 @@
+key: horn1965
+type: article
+authors: [John L. Horn]
+title: A rationale and test for the number of factors in factor analysis
+journal: Psychometrika
+volume: 30
+number: 2
+year: 1965
+pages: 179-185
+doi: 10.1007/BF02289447
+open: false
+note: Proposes parallel analysis, which keeps the components whose eigenvalues exceed those of random data of the same size.

@@ -1,0 +1,11 @@
+key: coquand1986
+type: inproceedings
+authors: [Thierry Coquand]
+last_names: [Coquand]
+title: An analysis of Girard's paradox
+venue: Proceedings of the First Annual IEEE Symposium on Logic in Computer Science (LICS 1986)
+publisher: IEEE Computer Society Press
+pages: 227-236
+year: 1986
+open: false
+note: Shows that the paradox of Girard also holds in weaker systems, among them the calculus of constructions with one more impredicative universe above the universe of propositions.

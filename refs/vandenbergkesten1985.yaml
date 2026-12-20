@@ -1,0 +1,12 @@
+key: vandenbergkesten1985
+type: article
+authors: [J. van den Berg, H. Kesten]
+title: Inequalities with applications to percolation and reliability
+journal: Journal of Applied Probability
+volume: 22
+number: 3
+year: 1985
+pages: 556-569
+doi: 10.2307/3213860
+open: false
+note: Proves the van den Berg-Kesten inequality for the disjoint occurrence of two increasing events.

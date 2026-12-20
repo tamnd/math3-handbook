@@ -48,7 +48,7 @@ def infinite(c):
             if w == v:
                 c.circle(p, 0.1, color=hue, width=1.2)
                 c.point(p, r=1.8, color=hue)
-                c.label(p, f"v_{i + 1}", pos="above", size="scriptsize")
+                c.label(p, f"v_{i + 1}", pos="below", size="scriptsize", gap=5)
             elif w in nxt:
                 c.point(p, r=1.8, color=hue)
             else:

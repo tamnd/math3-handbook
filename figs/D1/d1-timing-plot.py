@@ -53,7 +53,7 @@ def timing(c):
     for n, t in zip(N, MERGE):
         c.point(P(n, t), color="ink", r=1.8)
     c.label(P(N[-1], INSERTION[-1]), r"\text{insertion sort}", pos="left", size="footnotesize", color="accent", gap=6)
-    c.label(P(N[-1], MERGE[-1]), r"\text{merge sort}", pos="below left", size="footnotesize", gap=4)
+    c.label(P(N[-1], MERGE[-1]), r"\text{merge sort}", pos="below", size="footnotesize", gap=6)
     c.label(P(10 ** 4.3, C2 * 10 ** 8.6), "c n^2", pos="above left", size="footnotesize", color="muted")
     c.label(P(10 ** 4.3, C1 * 10 ** 4.3 * math.log2(10 ** 4.3)), r"c' n \log_2 n", pos="above left",
             size="footnotesize", color="muted")

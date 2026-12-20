@@ -1,0 +1,9 @@
+title: "Các thành phần chính và định lý Eckart-Young-Mirsky"
+budget: 32
+concepts: [principal-loading, scree-plot, parallel-analysis, eckart-young-mirsky-theorem, symmetric-gauge-function, double-centring, classical-mds, biplot, probabilistic-pca]
+figures: [c5-eym-opening, c5-eym-mean-loadings, c5-eym-reconstruction, c5-eym-scree, c5-eym-tail, c5-eym-gauge, c5-eym-stability, c5-eym-penguins, c5-eym-cities, c5-eym-outlier]
+sources: [alpaydin1998, fisher1936, anderson1935, bezdek1999, gorman2014, geonames, pearson1901, hotelling1933, eckart1936, mirsky1960, vonneumann1937, fan1951, cattell1966, kaiser1960, horn1965, davis1970, efron1979, torgerson1952, schoenberg1935, younghouseholder1938, gower1966, gabriel1971, tipping1999, jolliffe2002, jolliffe2016, hastie2009, hornjohnson2013, stewart1993]
+source: content/C5-data-analysis/03-pca/chapter.yaml
+source_hash: "a80cc878"
+translator: agent
+reviewed_by: ""

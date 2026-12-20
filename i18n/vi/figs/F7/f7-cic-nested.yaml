@@ -1,0 +1,11 @@
+# The labels of figs/F7/f7-cic-nested.py in Vietnamese.
+'nested': 'lồng'
+'mutual': 'tương hỗ'
+'$\mathrm{mutual}$': '$\mathrm{mutual}$'
+'$\mid \mathrm{node} : \mathrm{RoseList} \to \mathrm{Rose}$': '$\mid \mathrm{node} : \mathrm{RoseList} \to \mathrm{Rose}$'
+'$\mid \mathrm{nil} : \mathrm{RoseList}$': '$\mid \mathrm{nil} : \mathrm{RoseList}$'
+'$\mid \mathrm{cons} : \mathrm{Rose} \to \mathrm{RoseList} \to \mathrm{RoseList}$': '$\mid \mathrm{cons} : \mathrm{Rose} \to \mathrm{RoseList} \to \mathrm{RoseList}$'
+'nil to nil, cons to cons': 'nil thành nil, cons thành cons'
+'$\mathrm{inductive} \;\mathrm{Rose}$': '$\mathrm{inductive} \;\mathrm{Rose}$'
+'$\mid \mathrm{node} : \mathrm{List} \;\mathrm{Rose} \to \mathrm{Rose}$': '$\mid \mathrm{node} : \mathrm{List} \;\mathrm{Rose} \to \mathrm{Rose}$'
+'$\mathrm{inductive} \;\mathrm{RoseList}$': '$\mathrm{inductive} \;\mathrm{RoseList}$'

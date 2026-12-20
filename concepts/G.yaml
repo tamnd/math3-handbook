@@ -5227,3 +5227,226 @@
     vi: [dán ô]
   home: G5/03-van-kampen/05-svk-cells
   prerequisites: [adjunction-space]
+- id: covering-space
+  term:
+    en: covering space
+    vi: không gian phủ
+  forms:
+    en: [covering spaces]
+    vi: [các không gian phủ]
+  home: G5/04-covering-spaces/02-covr-lifting
+  prerequisites: [covering-map]
+- id: covering-map
+  term:
+    en: covering map
+    vi: ánh xạ phủ
+  forms:
+    en: [covering maps]
+    vi: [các ánh xạ phủ, phép phủ]
+  home: G5/04-covering-spaces/02-covr-lifting
+  prerequisites: [evenly-covered-set, homeomorphism]
+  mathlib: IsCoveringMap
+- id: evenly-covered-set
+  term:
+    en: evenly covered
+    vi: được phủ đều
+  forms:
+    en: [evenly covered set, evenly covered sets]
+    vi: [tập được phủ đều]
+  home: G5/04-covering-spaces/02-covr-lifting
+  prerequisites: [homeomorphism, open-set]
+  mathlib: IsEvenlyCovered
+- id: map-lift
+  term:
+    en: lift of a map
+    vi: phép nâng của một ánh xạ
+  forms:
+    en: [lift, lifts, lifts of maps]
+    vi: [phép nâng, các phép nâng]
+  home: G5/04-covering-spaces/02-covr-lifting
+  prerequisites: [covering-map]
+- id: homotopy-lifting-property
+  term:
+    en: homotopy lifting property
+    vi: tính chất nâng đồng luân
+  forms:
+    en: [homotopy lifting, lifting of homotopies]
+    vi: [nâng đồng luân]
+  home: G5/04-covering-spaces/02-covr-lifting
+  prerequisites: [map-lift, homotopy]
+  mathlib: IsCoveringMap.liftHomotopy
+- id: path-lifting-property
+  term:
+    en: path lifting property
+    vi: tính chất nâng đường
+  forms:
+    en: [path lifting, lifting of paths]
+    vi: [nâng đường]
+  home: G5/04-covering-spaces/02-covr-lifting
+  prerequisites: [homotopy-lifting-property, path-connected-space]
+  mathlib: IsCoveringMap.liftPath
+- id: lifting-criterion
+  term:
+    en: lifting criterion
+    vi: tiêu chuẩn nâng
+  forms:
+    en: [lifting criteria]
+    vi: [tiêu chuẩn nâng ánh xạ]
+  home: G5/04-covering-spaces/03-covr-criterion
+  prerequisites: [map-lift, induced-homomorphism, locally-path-connected]
+  mathlib: IsCoveringMap.existsUnique_continuousMap_lifts_of_range_le
+- id: deck-transformation
+  term:
+    en: deck transformation
+    vi: phép biến đổi phủ
+  forms:
+    en: [deck transformations, deck group, deck groups]
+    vi: [các phép biến đổi phủ, nhóm biến đổi phủ]
+  home: G5/04-covering-spaces/04-covr-deck
+  prerequisites: [covering-map, homeomorphism]
+  mathlib: deck
+- id: normal-covering
+  term:
+    en: normal covering space
+    vi: không gian phủ chuẩn tắc
+  forms:
+    en: [normal covering spaces, normal covering, regular covering space]
+    vi: [phủ chuẩn tắc]
+  home: G5/04-covering-spaces/04-covr-deck
+  prerequisites: [deck-transformation, normal-subgroup]
+- id: covering-space-action
+  term:
+    en: covering space action
+    vi: tác động phủ
+  forms:
+    en: [covering space actions]
+    vi: [các tác động phủ]
+  home: G5/04-covering-spaces/04-covr-deck
+  prerequisites: [group-action, orbit-space, covering-map]
+  mathlib: ProperlyDiscontinuousSMul
+- id: universal-cover
+  term:
+    en: universal cover
+    vi: phủ phổ dụng
+  forms:
+    en: [universal covers, universal covering space]
+    vi: [không gian phủ phổ dụng]
+  home: G5/04-covering-spaces/05-covr-classification
+  prerequisites: [covering-space, simply-connected-space, semilocally-simply-connected]
+- id: semilocally-simply-connected
+  term:
+    en: semilocally simply connected
+    vi: nửa địa phương đơn liên
+  forms:
+    en: [semilocally simply connected space, semilocally simply connected spaces]
+    vi: [không gian nửa địa phương đơn liên]
+  home: G5/04-covering-spaces/05-covr-classification
+  prerequisites: [simply-connected-space, fundamental-group]
+- id: lens-space
+  term:
+    en: lens space
+    vi: không gian thấu kính
+  forms:
+    en: [lens spaces]
+    vi: [các không gian thấu kính]
+  home: G5/04-covering-spaces/04-covr-deck
+  prerequisites: [covering-space-action, orbit-space]
+- id: cw-complex
+  term:
+    en: CW complex
+    vi: CW phức
+  forms:
+    en: [CW complexes, CW structure]
+    vi: [các CW phức]
+  home: G5/05-cw-complexes-surfaces/02-cw-complexes
+  prerequisites: [cell-attachment, final-topology, hausdorff-space]
+- id: cw-skeleton
+  term:
+    en: n-skeleton of a CW complex
+    vi: khung n chiều của CW phức
+  forms:
+    en: [$n$-skeleton, n-skeleton, $n$-skeleta, n-skeleta]
+    vi: [khung n chiều]
+  home: G5/05-cw-complexes-surfaces/02-cw-complexes
+  prerequisites: [cw-complex]
+- id: characteristic-map
+  term:
+    en: characteristic map
+    vi: ánh xạ đặc trưng
+  forms:
+    en: [characteristic maps]
+    vi: [các ánh xạ đặc trưng]
+  home: G5/05-cw-complexes-surfaces/02-cw-complexes
+  prerequisites: [cw-complex, cell-attachment]
+- id: attaching-map
+  term:
+    en: attaching map
+    vi: ánh xạ dán
+  forms:
+    en: [attaching maps]
+    vi: [các ánh xạ dán]
+  home: G5/05-cw-complexes-surfaces/02-cw-complexes
+  prerequisites: [cw-complex, cell-attachment]
+- id: cw-subcomplex
+  term:
+    en: subcomplex of a CW complex
+    vi: phức con của CW phức
+  forms:
+    en: [subcomplex, subcomplexes]
+    vi: [phức con]
+  home: G5/05-cw-complexes-surfaces/02-cw-complexes
+  prerequisites: [cw-complex]
+- id: complex-projective-space
+  term:
+    en: complex projective space
+    vi: không gian xạ ảnh phức
+  forms:
+    en: [complex projective spaces]
+    vi: [các không gian xạ ảnh phức]
+  home: G5/05-cw-complexes-surfaces/02-cw-complexes
+  prerequisites: [quotient-topology, cw-complex]
+- id: closed-manifold
+  term:
+    en: closed manifold
+    vi: đa tạp đóng
+  forms:
+    en: [closed manifolds, closed surface, closed surfaces]
+    vi: [các đa tạp đóng, mặt đóng]
+  home: G5/05-cw-complexes-surfaces/05-cw-surfaces
+  prerequisites: [topological-manifold, top-compact-space]
+- id: klein-bottle
+  term:
+    en: Klein bottle
+    vi: chai Klein
+  forms:
+    en: [Klein bottles]
+    vi: [các chai Klein]
+  home: G5/05-cw-complexes-surfaces/05-cw-surfaces
+  prerequisites: [quotient-topology, closed-manifold]
+- id: surface-word
+  term:
+    en: word of a polygon
+    vi: từ của một đa giác
+  forms:
+    en: [words of polygons, word of the polygon]
+    vi: [các từ của đa giác]
+  home: G5/05-cw-complexes-surfaces/05-cw-surfaces
+  prerequisites: [quotient-topology, closed-manifold]
+- id: connected-sum
+  term:
+    en: connected sum
+    vi: tổng liên thông
+  forms:
+    en: [connected sums]
+    vi: [các tổng liên thông]
+  home: G5/05-cw-complexes-surfaces/05-cw-surfaces
+  prerequisites: [closed-manifold, adjunction-space]
+- id: surface-classification-theorem
+  term:
+    en: classification theorem for surfaces
+    vi: định lý phân loại mặt
+  forms:
+    en: [classification of closed surfaces]
+    vi: [phân loại mặt]
+  home: G5/05-cw-complexes-surfaces/06-cw-classification
+  prerequisites: [closed-manifold, surface-word, connected-sum]

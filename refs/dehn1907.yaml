@@ -1,0 +1,11 @@
+key: dehn1907
+type: incollection
+authors: [Max Dehn, Poul Heegaard]
+title: Analysis situs
+booktitle: Encyklopädie der mathematischen Wissenschaften mit Einschluss ihrer Anwendungen, Band III, Teil 1, Hälfte 1
+publisher: Teubner
+address: Leipzig
+year: 1907
+pages: 153-220
+open: true
+note: In German. A survey of topology for the encyclopedia of Klein. It builds complexes from cells, states the classification of closed surfaces, and gives a normal form for the polygon of a surface by cutting and pasting.

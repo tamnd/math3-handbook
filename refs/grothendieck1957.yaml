@@ -1,0 +1,11 @@
+key: grothendieck1957
+type: article
+authors: [Alexander Grothendieck]
+title: Sur quelques points d'algèbre homologique
+journal: Tôhoku Mathematical Journal (2)
+volume: 9
+year: 1957
+pages: 119-221
+doi: 10.2748/tmj/1178244839
+open: true
+note: In French, in two parts. The paper that gives the name abelian category, states the axioms AB3 to AB5 on infinite sums and filtered colimits, and uses them to build derived functors of sheaves.

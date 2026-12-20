@@ -1,0 +1,12 @@
+key: erdos1963
+type: article
+authors: [Paul Erdős]
+title: On a problem in graph theory
+journal: The Mathematical Gazette
+volume: 47
+number: 361
+year: 1963
+pages: 220-223
+doi: 10.2307/3613396
+open: false
+note: Shows with random tournaments that for each k there is a tournament in which every k players are beaten by one other player.

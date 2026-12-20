@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.13pt" height="171.38pt" viewBox="0 0 300.13 171.38">
 <!-- figure s22-sdv-bound from figs/S22/s22-sdv-bound.py, function bound; fig:sdv-bound -->
-<metadata id="m3-figure">{"name": "s22-sdv-bound", "source": "figs/S22/s22-sdv-bound.py", "function": "bound", "labels": ["fig:sdv-bound"], "sha256": "89a19880cf716419827423abf3aa0687fbb7b576e04a7aacb167c7a9aafa152d", "alt": "A graph of percent against k from 1 to 3.2. A falling curve shows the Chebyshev bound 100 over k squared, from 100 at k = 1 to about 11 at k = 3. Hollow points for the geyser waits and filled points for the ozone readings all lie well below the curve."}</metadata>
+<metadata id="m3-figure">{"name": "s22-sdv-bound", "source": "figs/S22/s22-sdv-bound.py", "function": "bound", "labels": ["fig:sdv-bound"], "sha256": "2ad8d925905af8e890770b68f1468b98db0b2919fdeb1922d4a0b08868414864", "alt": "A graph of percent against k from 1 to 3.2. A falling curve shows the Chebyshev bound 100 over k squared, from 100 at k = 1 to about 11 at k = 3. Hollow points for the geyser waits and filled points for the ozone readings all lie well below the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -169,23 +169,23 @@
 <use xlink:href="#glyph-1-5" x="10.967" y="24.647"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="76.558" y="96.736"/>
+<use xlink:href="#glyph-2-0" x="86.331" y="92.64"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="80.553" y="96.736"/>
-<use xlink:href="#glyph-2-2" x="84.555" y="96.736"/>
-<use xlink:href="#glyph-2-3" x="88.772" y="96.736"/>
-<use xlink:href="#glyph-2-4" x="93.077" y="96.736"/>
+<use xlink:href="#glyph-2-1" x="90.325" y="92.64"/>
+<use xlink:href="#glyph-2-2" x="94.328" y="92.64"/>
+<use xlink:href="#glyph-2-3" x="98.545" y="92.64"/>
+<use xlink:href="#glyph-2-4" x="102.849" y="92.64"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="99.08" y="96.736"/>
-<use xlink:href="#glyph-1-5" x="102.773" y="96.736"/>
-<use xlink:href="#glyph-1-5" x="106.466" y="96.736"/>
-<use xlink:href="#glyph-1-7" x="110.158" y="96.736"/>
-<use xlink:href="#glyph-1-8" x="114.328" y="96.736"/>
+<use xlink:href="#glyph-1-0" x="108.853" y="92.64"/>
+<use xlink:href="#glyph-1-5" x="112.545" y="92.64"/>
+<use xlink:href="#glyph-1-5" x="116.238" y="92.64"/>
+<use xlink:href="#glyph-1-7" x="119.931" y="92.64"/>
+<use xlink:href="#glyph-1-8" x="124.1" y="92.64"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="118.171" y="93.757"/>
+<use xlink:href="#glyph-3-0" x="127.944" y="89.662"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-5" x="149.853" y="44.455"/>

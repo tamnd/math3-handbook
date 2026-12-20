@@ -1,0 +1,12 @@
+key: erdosrenyi1959b
+type: article
+authors: [Paul Erdős, Alfréd Rényi]
+title: On random graphs I
+journal: Publicationes Mathematicae Debrecen
+volume: 6
+number: 3-4
+year: 1959
+pages: 290-297
+doi: 10.5486/pmd.1959.6.3-4.12
+open: true
+note: Takes a graph with n labelled vertices and N edges chosen uniformly, and finds the number of edges at which it becomes connected. The paper on Cantor's series is erdosrenyi1959.

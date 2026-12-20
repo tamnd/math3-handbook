@@ -1,0 +1,12 @@
+key: lachlan1966
+type: article
+authors: [Alistair H. Lachlan]
+last_names: [Lachlan]
+title: Lower bounds for pairs of recursively enumerable degrees
+journal: Proceedings of the London Mathematical Society
+volume: 16
+year: 1966
+pages: 537-569
+doi: 10.1112/plms/s3-16.1.537
+open: false
+note: Builds a minimal pair of recursively enumerable degrees, independently of Yates.

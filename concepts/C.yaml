@@ -2882,60 +2882,236 @@
 - id: one-hot-encoding
   term:
     en: one-hot encoding
+    vi: mã hóa one-hot
   forms:
     en: [one-hot encodings]
+    vi: [các mã hóa one-hot]
   home: C5/01-data-as-matrices/02-dmx-variables
   prerequisites: [data-matrix, indicator-variable]
 - id: standardized-data
   term:
     en: standardized data
+    vi: dữ liệu chuẩn hóa
+  forms:
+    vi: [dữ liệu đã chuẩn hóa]
   home: C5/01-data-as-matrices/03-dmx-scaling
   prerequisites: [centred-data, standard-deviation]
 - id: correlation-matrix-data
   term:
     en: sample correlation matrix
+    vi: ma trận tương quan mẫu
   forms:
     en: [sample correlation matrices]
+    vi: [các ma trận tương quan mẫu]
   home: C5/01-data-as-matrices/03-dmx-scaling
   prerequisites: [sample-covariance, correlation]
 - id: mahalanobis-distance
   term:
     en: Mahalanobis distance
+    vi: khoảng cách Mahalanobis
   forms:
     en: [Mahalanobis distances]
+    vi: [các khoảng cách Mahalanobis]
   home: C5/01-data-as-matrices/04-dmx-distances
   prerequisites: [sample-covariance, positive-semidefinite]
 - id: whitening
   term:
     en: whitening
+    vi: phép làm trắng
   forms:
     en: [whitened data]
+    vi: [làm trắng, dữ liệu đã làm trắng]
   home: C5/01-data-as-matrices/04-dmx-distances
   prerequisites: [mahalanobis-distance, cholesky-factorization]
 - id: cosine-similarity
   term:
     en: cosine similarity
+    vi: độ tương đồng cosin
+  forms:
+    vi: [tương đồng cosin]
   home: C5/01-data-as-matrices/04-dmx-distances
   prerequisites: [euclidean-norm]
 - id: dissimilarity-matrix
   term:
     en: dissimilarity matrix
+    vi: ma trận bất tương đồng
   forms:
     en: [dissimilarity matrices, distance matrix of data]
+    vi: [các ma trận bất tương đồng, ma trận khoảng cách của dữ liệu]
   home: C5/01-data-as-matrices/04-dmx-distances
   prerequisites: [data-matrix, euclidean-norm]
 - id: missing-data
   term:
     en: missing data
+    vi: dữ liệu bị thiếu
   forms:
     en: [missing values]
+    vi: [giá trị bị thiếu, các giá trị bị thiếu]
   home: C5/01-data-as-matrices/05-dmx-missing
   prerequisites: [data-matrix]
 - id: curse-of-dimensionality
   term:
     en: curse of dimensionality
+    vi: lời nguyền của số chiều
   home: C5/01-data-as-matrices/06-dmx-dimension
   prerequisites: [euclidean-norm]
+- id: principal-loading
+  term:
+    en: loading
+    vi: vectơ tải
+  forms:
+    en: [loadings, loading vector]
+    vi: [các vectơ tải]
+  home: C5/03-pca/02-eym-svd
+  prerequisites: [principal-direction, svd]
+- id: scree-plot
+  term:
+    en: scree plot
+    vi: biểu đồ scree
+  forms:
+    en: [scree plots]
+  home: C5/03-pca/03-eym-choose
+  prerequisites: [explained-variance]
+- id: parallel-analysis
+  term:
+    en: parallel analysis
+    vi: phân tích song song
+  home: C5/03-pca/03-eym-choose
+  prerequisites: [scree-plot, sample-covariance]
+- id: eckart-young-mirsky-theorem
+  term:
+    en: Eckart-Young-Mirsky theorem
+    vi: định lý Eckart-Young-Mirsky
+  home: C5/03-pca/04-eym-milestone
+  prerequisites: [low-rank-approximation, unitarily-invariant-norm, symmetric-gauge-function]
+- id: symmetric-gauge-function
+  term:
+    en: symmetric gauge function
+    vi: hàm cỡ đối xứng
+  forms:
+    en: [symmetric gauge functions]
+    vi: [các hàm cỡ đối xứng]
+  home: C5/03-pca/04-eym-milestone
+  prerequisites: [norm, unitarily-invariant-norm]
+- id: double-centring
+  term:
+    en: double centring
+    vi: quy tâm kép
+  home: C5/03-pca/06-eym-mds
+  prerequisites: [centred-data]
+- id: classical-mds
+  term:
+    en: classical multidimensional scaling
+    vi: phép co giãn đa chiều cổ điển
+  forms:
+    en: [classical scaling, classical MDS]
+    vi: [co giãn cổ điển]
+  home: C5/03-pca/06-eym-mds
+  prerequisites: [double-centring, spectral-decomposition, positive-semidefinite]
+- id: biplot
+  term:
+    en: biplot
+    vi: biểu đồ kép
+  forms:
+    en: [biplots]
+  home: C5/03-pca/07-eym-beyond
+  prerequisites: [principal-score, principal-loading]
+- id: probabilistic-pca
+  term:
+    en: probabilistic principal component analysis
+    vi: phân tích thành phần chính xác suất
+  forms:
+    en: [probabilistic PCA]
+    vi: [PCA xác suất]
+  home: C5/03-pca/07-eym-beyond
+  prerequisites: [principal-direction, multivariate-normal-distribution, maximum-likelihood-estimator]
+- id: newton-method-minimization
+  term:
+    en: Newton's method for minimization
+    vi: phương pháp Newton cho bài toán cực tiểu
+  forms:
+    en: [damped Newton method, Newton step]
+    vi: [phương pháp Newton tắt dần, bước Newton]
+  home: C4/08-newton-quasi-newton/01-qnwt-newton
+  prerequisites: [newton-method, hessian-matrix]
+- id: newton-decrement
+  term:
+    en: Newton decrement
+    vi: độ giảm Newton
+  home: C4/08-newton-quasi-newton/02-qnwt-damped
+  prerequisites: [newton-method-minimization]
+- id: trust-region-method
+  term:
+    en: trust region method
+    vi: phương pháp vùng tin cậy
+  forms:
+    en: [trust region, trust region methods]
+    vi: [vùng tin cậy, các phương pháp vùng tin cậy]
+  home: C4/08-newton-quasi-newton/03-qnwt-modified
+  prerequisites: [newton-method-minimization]
+- id: secant-equation
+  term:
+    en: secant equation
+    vi: phương trình cát tuyến
+  home: C4/08-newton-quasi-newton/04-qnwt-bfgs
+  prerequisites: [newton-method-minimization]
+- id: quasi-newton-method
+  term:
+    en: quasi-Newton method
+    vi: phương pháp tựa Newton
+  forms:
+    en: [quasi-Newton methods]
+    vi: [các phương pháp tựa Newton]
+  home: C4/08-newton-quasi-newton/04-qnwt-bfgs
+  prerequisites: [secant-equation]
+- id: bfgs-method
+  term:
+    en: BFGS method
+    vi: phương pháp BFGS
+  forms:
+    en: [BFGS update]
+    vi: [cập nhật BFGS]
+  home: C4/08-newton-quasi-newton/04-qnwt-bfgs
+  prerequisites: [quasi-newton-method]
+- id: wolfe-conditions
+  term:
+    en: Wolfe conditions
+    vi: điều kiện Wolfe
+  forms:
+    en: [curvature condition]
+    vi: [điều kiện độ cong]
+  home: C4/08-newton-quasi-newton/04-qnwt-bfgs
+  prerequisites: [armijo-condition, line-search]
+- id: superlinear-rate
+  term:
+    en: superlinear convergence
+    vi: hội tụ siêu tuyến tính
+  forms:
+    en: [superlinearly convergent]
+    vi: [hội tụ với tốc độ siêu tuyến tính]
+  home: C4/08-newton-quasi-newton/04-qnwt-bfgs
+  prerequisites: [order-of-convergence]
+- id: limited-memory-bfgs
+  term:
+    en: L-BFGS
+    vi: L-BFGS
+  forms:
+    en: [limited-memory BFGS]
+    vi: [BFGS bộ nhớ hạn chế]
+  home: C4/08-newton-quasi-newton/05-qnwt-lbfgs
+  prerequisites: [bfgs-method]
+- id: gauss-newton-method
+  term:
+    en: Gauss-Newton method
+    vi: phương pháp Gauss-Newton
+  home: C4/08-newton-quasi-newton/06-qnwt-gauss-newton
+  prerequisites: [jacobian-matrix, least-squares-solution]
+- id: levenberg-marquardt-method
+  term:
+    en: Levenberg-Marquardt method
+    vi: phương pháp Levenberg-Marquardt
+  home: C4/08-newton-quasi-newton/06-qnwt-gauss-newton
+  prerequisites: [gauss-newton-method, trust-region-method]
 # Chapter 2 Linear models in practice
 - id: basis-expansion
   term:

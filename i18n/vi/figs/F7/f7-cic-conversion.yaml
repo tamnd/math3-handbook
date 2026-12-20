@@ -1,0 +1,10 @@
+# The labels of figs/F7/f7-cic-conversion.py in Vietnamese.
+'$\mathrm{Nat.succ} \equiv \lambda ( x : \mathrm{Nat} ) . \,\mathrm{Nat.succ} \,x$': '$\mathrm{Nat.succ} \equiv \lambda ( x : \mathrm{Nat} ) . \,\mathrm{Nat.succ} \,x$'
+'$\delta \,\mathrm{Nat.add}$': '$\delta \,\mathrm{Nat.add}$'
+'$\mathrm{Nat.add} \,x \,1 \to ( \lambda ( n \,m : \mathrm{Nat} ) . \,\mathrm{Nat.rec} \,M \,n \,S \,m ) \,x \,1$': '$\mathrm{Nat.add} \,x \,1 \to ( \lambda ( n \,m : \mathrm{Nat} ) . \,\mathrm{Nat.rec} \,M \,n \,S \,m ) \,x \,1$'
+'$\to \mathrm{Nat.rec} \,M \,x \,S \,1$': '$\to \mathrm{Nat.rec} \,M \,x \,S \,1$'
+'$\iota \,\mathrm{Nat.rec}$': '$\iota \,\mathrm{Nat.rec}$'
+'$\to S \,0 \,( \mathrm{Nat.rec} \,M \,x \,S \,0 )$': '$\to S \,0 \,( \mathrm{Nat.rec} \,M \,x \,S \,0 )$'
+'$\to \mathrm{Nat.succ} \,( \mathrm{Nat.rec} \,M \,x \,S \,0 )$': '$\to \mathrm{Nat.succ} \,( \mathrm{Nat.rec} \,M \,x \,S \,0 )$'
+'$\to \mathrm{Nat.succ} \,x$': '$\to \mathrm{Nat.succ} \,x$'
+'$M = \lambda ( \_ : \mathrm{Nat} ) . \,\mathrm{Nat},\quad S = \lambda ( k \,\mathit{ih} : \mathrm{Nat} ) . \,\mathrm{Nat.succ} \,\mathit{ih}$': '$M = \lambda ( \_ : \mathrm{Nat} ) . \,\mathrm{Nat},\quad S = \lambda ( k \,\mathit{ih} : \mathrm{Nat} ) . \,\mathrm{Nat.succ} \,\mathit{ih}$'

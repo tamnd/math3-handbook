@@ -25,7 +25,7 @@ def opening(a, b, c):
         kid(k)
     road(a, 0.0, 4.2, 0.0, 0.5)
     car(a, (1.0, 0.0), 1.3)
-    sign(a, 3.0, 0.3, f"\\text{{Farm }} {FARM_KM}\\ \\text{{km}}", w=1.9)
+    sign(a, 3.0, 0.3, f"\\text{{Farm }} {FARM_KM}\\ \\text{{km}}", w=3.0)
     a.caption = "how far?"
     dial(b, 3000, 100, 1000, APPLES_G, at=(0.0, 0.0), R=1.25, name=lambda g: f"{g // 1000}\\ \\text{{kg}}", sweep=270)
     rect(b, -1.25, 1.55, 1.25, 1.7, fill="white")

@@ -1,0 +1,11 @@
+key: hahn1927
+type: article
+authors: [Hans Hahn]
+title: "Über lineare Gleichungssysteme in linearen Räumen"
+journal: Journal für die reine und angewandte Mathematik
+volume: 157
+year: 1927
+pages: 214-229
+doi: 10.1515/crll.1927.157.214
+open: false
+note: In German. Proves that a bounded linear functional on a subspace of a normed space extends to the whole space with the same norm, by transfinite induction, and finds when a system of linear equations for a functional has a solution of a given norm. Verified through Crossref.

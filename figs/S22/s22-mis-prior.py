@@ -30,6 +30,6 @@ def prior(c):
     c.function(lambda x: 100 * float(wrong(F(x) / 100, F(4, 5))), 1, 50, color="accent", n=120)
     c.point((10, 36), color="accent")
     c.helper((10, 0), (10, 36))
-    c.text((10, 36), "0.36", pos="right", size="footnotesize")
+    c.text((10, 36), "0.36", pos=20, size="footnotesize")
     c.text((30, 100 * float(wrong(F(3, 10), F(1, 5)))), "power 0.2", pos="above right", size="footnotesize")
     c.text((30, 100 * float(wrong(F(3, 10), F(4, 5)))), "power 0.8", pos="above right", size="footnotesize")

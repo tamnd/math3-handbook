@@ -26,6 +26,8 @@ def areas(a, b):
     area_under(b, phi, -3.6, -1, sy=SY)
     area_under(b, phi, 1, 3.6, sy=SY)
     b.function(f, -3.6, 3.6, color="accent")
-    b.label((-1.6, 0.3), "0.1587", pos="above left", size="footnotesize")
-    b.label((1.6, 0.3), "0.1587", pos="above right", size="footnotesize")
+    b.segment((-2.6, 0.56), (-1.7, 0.22), color="muted", width=0.4)
+    b.segment((2.6, 0.56), (1.7, 0.22), color="muted", width=0.4)
+    b.label((-2.8, 0.75), "0.1587", size="footnotesize")
+    b.label((2.8, 0.75), "0.1587", size="footnotesize")
     b.caption = r"$\Phi(-1) = 1 - \Phi(1)$"

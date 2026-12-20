@@ -28,8 +28,8 @@ def thousand(a, b):
     for k in range(10):
         w = flat(a, x, 0.0, U)
         x += w + 0.08
-    a.text((x / 2, 1.35), "10 hundreds", pos="center", size="normalsize")
+    a.text((x / 2, 1.6), "10 hundreds", pos="center", size="normalsize")
     a.caption = "ten flats"
     w = big_cube(b, 0.0, 0.0, U)
-    b.text((w / 2, 1.35), "1000", pos="center", size="normalsize")
+    b.text((w / 2, 1.6), "1000", pos="center", size="normalsize")
     b.caption = "a big cube"

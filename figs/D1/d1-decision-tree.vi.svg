@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.21pt" height="129.72pt" viewBox="0 0 320.21 129.72">
 <!-- figure d1-decision-tree from figs/D1/d1-decision-tree.py, function decision_tree; fig:decision-tree -->
-<metadata id="m3-figure">{"name": "d1-decision-tree", "source": "figs/D1/d1-decision-tree.py", "function": "decision_tree", "labels": ["fig:decision-tree"], "sha256": "de8d96fa6daf698d057b573b9a2d31975d610c1ad61d76bcb1d44bc9901bb77e", "alt": "A binary tree of boxes. The root asks a &lt;= b. Its yes branch asks b &lt;= c; yes gives the leaf a b c, no asks a &lt;= c, with the leaves a c b for yes and c a b for no. The no branch of the root asks a &lt;= c; yes gives b a c, no asks b &lt;= c, with the leaves b c a and c b a. The tree has six leaves and height 3."}</metadata>
+<metadata id="m3-figure">{"name": "d1-decision-tree", "source": "figs/D1/d1-decision-tree.py", "function": "decision_tree", "labels": ["fig:decision-tree"], "sha256": "83d5cdb1589126988d2528134df2b8197aad26b77c85427992fb79096030befe", "alt": "A binary tree of boxes. The root asks a &lt;= b. Its yes branch asks b &lt;= c; yes gives the leaf a b c, no asks a &lt;= c, with the leaves a c b for yes and c a b for no. The no branch of the root asks a &lt;= c; yes gives b a c, no asks b &lt;= c, with the leaves b c a and c b a. The tree has six leaves and height 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -94,59 +94,59 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 316.52 -125.24 L 317.43 -125.12 L 318.28 -124.76 L 319.01 -124.22 L 319.58 -123.48 L 319.92 -122.63 L 320.04 -121.72 L 320.04 -112.87 L 319.92 -111.97 L 319.58 -111.12 L 319.01 -110.38 L 318.28 -109.84 L 317.43 -109.48 L 316.52 -109.36 L 287.12 -109.36 L 286.22 -109.48 L 285.37 -109.84 L 284.63 -110.38 L 284.06 -111.12 L 283.72 -111.97 L 283.58 -112.87 L 283.58 -121.72 L 283.72 -122.63 L 284.06 -123.48 L 284.63 -124.22 L 285.37 -124.76 L 286.22 -125.12 L 287.12 -125.24 Z M 316.52 -125.24 " transform="matrix(0.998, 0, 0, -0.998, -2.062, 2.258)"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="91.937" y="30.994"/>
-<use xlink:href="#glyph-0-1" x="95.34" y="30.994"/>
+<use xlink:href="#glyph-0-0" x="85.348" y="27.494"/>
+<use xlink:href="#glyph-0-1" x="88.751" y="27.494"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-2" x="192.251" y="30.187"/>
-<use xlink:href="#glyph-0-3" x="196.322" y="30.187"/>
-<use xlink:href="#glyph-0-4" x="200.599" y="30.187"/>
-<use xlink:href="#glyph-0-5" x="204.606" y="30.187"/>
-<use xlink:href="#glyph-0-6" x="208.915" y="30.187"/>
+<use xlink:href="#glyph-0-2" x="198.811" y="25.681"/>
+<use xlink:href="#glyph-0-3" x="202.882" y="25.681"/>
+<use xlink:href="#glyph-0-4" x="207.159" y="25.681"/>
+<use xlink:href="#glyph-0-5" x="211.166" y="25.681"/>
+<use xlink:href="#glyph-0-6" x="215.476" y="25.681"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="29.247" y="67.358"/>
-<use xlink:href="#glyph-0-1" x="32.65" y="67.358"/>
+<use xlink:href="#glyph-0-0" x="26.08" y="64.339"/>
+<use xlink:href="#glyph-0-1" x="29.482" y="64.339"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-2" x="87.767" y="66.551"/>
-<use xlink:href="#glyph-0-3" x="91.838" y="66.551"/>
-<use xlink:href="#glyph-0-4" x="96.115" y="66.551"/>
-<use xlink:href="#glyph-0-5" x="100.122" y="66.551"/>
-<use xlink:href="#glyph-0-6" x="104.432" y="66.551"/>
+<use xlink:href="#glyph-0-2" x="90.934" y="62.526"/>
+<use xlink:href="#glyph-0-3" x="95.005" y="62.526"/>
+<use xlink:href="#glyph-0-4" x="99.282" y="62.526"/>
+<use xlink:href="#glyph-0-5" x="103.289" y="62.526"/>
+<use xlink:href="#glyph-0-6" x="107.599" y="62.526"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="77.996" y="103.722"/>
-<use xlink:href="#glyph-0-1" x="81.399" y="103.722"/>
+<use xlink:href="#glyph-0-0" x="75.819" y="101.127"/>
+<use xlink:href="#glyph-0-1" x="79.222" y="101.127"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-2" x="122.605" y="102.915"/>
-<use xlink:href="#glyph-0-3" x="126.675" y="102.915"/>
-<use xlink:href="#glyph-0-4" x="130.953" y="102.915"/>
-<use xlink:href="#glyph-0-5" x="134.96" y="102.915"/>
-<use xlink:href="#glyph-0-6" x="139.269" y="102.915"/>
+<use xlink:href="#glyph-0-2" x="124.782" y="99.315"/>
+<use xlink:href="#glyph-0-3" x="128.852" y="99.315"/>
+<use xlink:href="#glyph-0-4" x="133.13" y="99.315"/>
+<use xlink:href="#glyph-0-5" x="137.137" y="99.315"/>
+<use xlink:href="#glyph-0-6" x="141.446" y="99.315"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="196.392" y="67.358"/>
-<use xlink:href="#glyph-0-1" x="199.795" y="67.358"/>
+<use xlink:href="#glyph-0-0" x="193.225" y="64.339"/>
+<use xlink:href="#glyph-0-1" x="196.628" y="64.339"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-2" x="254.941" y="66.551"/>
-<use xlink:href="#glyph-0-3" x="259.012" y="66.551"/>
-<use xlink:href="#glyph-0-4" x="263.289" y="66.551"/>
-<use xlink:href="#glyph-0-5" x="267.296" y="66.551"/>
-<use xlink:href="#glyph-0-6" x="271.606" y="66.551"/>
+<use xlink:href="#glyph-0-2" x="258.08" y="62.526"/>
+<use xlink:href="#glyph-0-3" x="262.151" y="62.526"/>
+<use xlink:href="#glyph-0-4" x="266.428" y="62.526"/>
+<use xlink:href="#glyph-0-5" x="270.435" y="62.526"/>
+<use xlink:href="#glyph-0-6" x="274.744" y="62.526"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="245.142" y="103.722"/>
-<use xlink:href="#glyph-0-1" x="248.545" y="103.722"/>
+<use xlink:href="#glyph-0-0" x="242.965" y="101.127"/>
+<use xlink:href="#glyph-0-1" x="246.367" y="101.127"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-2" x="289.75" y="102.915"/>
-<use xlink:href="#glyph-0-3" x="293.821" y="102.915"/>
-<use xlink:href="#glyph-0-4" x="298.098" y="102.915"/>
-<use xlink:href="#glyph-0-5" x="302.105" y="102.915"/>
-<use xlink:href="#glyph-0-6" x="306.414" y="102.915"/>
+<use xlink:href="#glyph-0-2" x="291.928" y="99.315"/>
+<use xlink:href="#glyph-0-3" x="295.998" y="99.315"/>
+<use xlink:href="#glyph-0-4" x="300.276" y="99.315"/>
+<use xlink:href="#glyph-0-5" x="304.283" y="99.315"/>
+<use xlink:href="#glyph-0-6" x="308.592" y="99.315"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="135.755" y="12.597"/>

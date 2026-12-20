@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.78pt" height="164.18pt" viewBox="0 0 296.78 164.18">
 <!-- figure s22-sdv-parabola from figs/S22/s22-sdv-parabola.py, function parabola; fig:sdv-parabola -->
-<metadata id="m3-figure">{"name": "s22-sdv-parabola", "source": "figs/S22/s22-sdv-parabola.py", "function": "parabola", "labels": ["fig:sdv-parabola"], "sha256": "96ae39d3f8b5271cc554b97541d74c0e7e0e01d0eb161e6adef105e47525e0cc", "alt": "The graph of the mean square deviation Q of c for the list 1, 2, 4, 7, 11, for c from 0 to 12. It is a parabola with its lowest point 13.2 at c = 5, the mean. At the median 4 its value is 14.2."}</metadata>
+<metadata id="m3-figure">{"name": "s22-sdv-parabola", "source": "figs/S22/s22-sdv-parabola.py", "function": "parabola", "labels": ["fig:sdv-parabola"], "sha256": "93731605319fc5420f8826338ecbc95437e6ace1f3ca9e712f673ff581cfeb03", "alt": "The graph of the mean square deviation Q of c for the list 1, 2, 4, 7, 11, for c from 0 to 12. It is a parabola with its lowest point 13.2 at c = 5, the mean. At the median 4 its value is 14.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -157,14 +157,14 @@
 <use xlink:href="#glyph-2-7" x="157.476" y="131.718"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="74.193" y="115.734"/>
-<use xlink:href="#glyph-2-1" x="76.699" y="115.734"/>
-<use xlink:href="#glyph-2-2" x="79.65" y="115.734"/>
-<use xlink:href="#glyph-2-3" x="83.861" y="115.734"/>
-<use xlink:href="#glyph-2-4" x="88.159" y="115.734"/>
+<use xlink:href="#glyph-2-0" x="74.193" y="129.198"/>
+<use xlink:href="#glyph-2-1" x="76.699" y="129.198"/>
+<use xlink:href="#glyph-2-2" x="79.65" y="129.198"/>
+<use xlink:href="#glyph-2-3" x="83.861" y="129.198"/>
+<use xlink:href="#glyph-2-4" x="88.159" y="129.198"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-8" x="94.107" y="115.734"/>
-<use xlink:href="#glyph-2-9" x="98.048" y="115.734"/>
+<use xlink:href="#glyph-2-8" x="94.107" y="129.198"/>
+<use xlink:href="#glyph-2-9" x="98.048" y="129.198"/>
 </g>
 </svg>

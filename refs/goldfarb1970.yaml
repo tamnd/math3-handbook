@@ -1,0 +1,12 @@
+key: goldfarb1970
+type: article
+authors: [Donald Goldfarb]
+title: A family of variable-metric methods derived by variational means
+journal: Mathematics of Computation
+volume: 24
+number: 109
+year: 1970
+pages: 23-26
+doi: 10.1090/S0025-5718-1970-0258249-6
+open: true
+note: One of the four papers of 1970 that found the BFGS update. Goldfarb obtains it as the least change of the matrix in a weighted norm that satisfies the secant equation.

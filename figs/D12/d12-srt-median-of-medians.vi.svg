@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="264.54pt" height="122.25pt" viewBox="0 0 264.54 122.25">
 <!-- figure d12-srt-median-of-medians from figs/D12/d12-srt-median-of-medians.py, function mom; fig:srt-median-of-medians -->
-<metadata id="m3-figure">{"name": "d12-srt-median-of-medians", "source": "figs/D12/d12-srt-median-of-medians.py", "function": "mom", "labels": ["fig:srt-median-of-medians"], "sha256": "8dcc509943abc40ac25b36d8f6cadfd9283ab47660eddb9446b31e55beaeefff", "alt": "Nine columns of five dots, each column sorted upward, and the columns ordered by their middle dots. The middle dot of the middle column is ringed and marked x. A shaded box covers the lower three dots of the five left columns, marked at most x; another shaded box covers the upper three dots of the five right columns, marked at least x. An arrow in each column points upward, to larger keys."}</metadata>
+<metadata id="m3-figure">{"name": "d12-srt-median-of-medians", "source": "figs/D12/d12-srt-median-of-medians.py", "function": "mom", "labels": ["fig:srt-median-of-medians"], "sha256": "2555d295706b084d8634a63b3ae34bc6d05859c7bb067d5023689de76cbd6bbc", "alt": "Nine columns of five dots, each column sorted upward, and the columns ordered by their middle dots. The middle dot of the middle column is ringed and marked x. A shaded box covers the lower three dots of the five left columns, marked at most x; another shaded box covers the upper three dots of the five right columns, marked at least x. An arrow in each column points upward, to larger keys."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -126,7 +126,7 @@
 <path fill="#1f2328" d="M 199.75 31.92 C 199.75 31.05 199.04 30.34 198.17 30.34 C 197.29 30.34 196.58 31.05 196.58 31.92 C 196.58 32.8 197.29 33.5 198.17 33.5 C 199.04 33.5 199.75 32.8 199.75 31.92 Z M 199.75 31.92 "/>
 <path fill="#1f2328" d="M 199.75 11.13 C 199.75 10.25 199.04 9.54 198.17 9.54 C 197.29 9.54 196.58 10.25 196.58 11.13 C 196.58 12 197.29 12.71 198.17 12.71 C 199.04 12.71 199.75 12 199.75 11.13 Z M 199.75 11.13 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="117.413" y="50.246"/>
+<use xlink:href="#glyph-0-0" x="119.526" y="48.133"/>
 </g>
 <g fill="#96612c">
 <use xlink:href="#glyph-0-1" x="4.044" y="75.537"/>

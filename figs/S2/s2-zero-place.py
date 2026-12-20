@@ -7,7 +7,7 @@ from mhb.figlib.school import kid
 
 from s2kit import check, place_chart
 
-COLW = (2.1, 1.4, 1.1)
+COLW = (1.9, 1.4, 1.3)
 
 
 @figure("s2-zero-place", size=(FULL, 1.75), panels=3)

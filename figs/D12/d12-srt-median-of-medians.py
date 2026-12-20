@@ -44,7 +44,7 @@ def mom(c):
             if (g, r) == (4, 2):
                 c.circle(p, 0.09, color="ink", width=style.CTRL, fill="white")
             c.point(p, color="ink", r=1.6)
-    c.label((4 * D, 2 * D), "x", pos="above right", size="footnotesize", gap=1)
+    c.label((4 * D, 2 * D), "x", pos="above right", size="footnotesize", gap=4)
     c.label((-0.25, D), r"\le x", pos="left", size="footnotesize", color="accent")
     c.label((8 * D + 0.25, 3 * D), r"\ge x", pos="right", size="footnotesize", color="accent")
     c.arrow((9 * D + 0.25, 0), (9 * D + 0.25, 4 * D), color="muted", width=style.CTRL)

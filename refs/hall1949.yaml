@@ -1,0 +1,11 @@
+key: hall1949
+type: article
+authors: [Marshall Hall Jr.]
+title: Subgroups of finite index in free groups
+journal: Canadian Journal of Mathematics
+volume: 1
+year: 1949
+pages: 187-190
+doi: 10.4153/CJM-1949-017-2
+open: false
+note: Gives the recursion for the number of subgroups of index n in a free group of finite rank, by counting the transitive actions on n points.
