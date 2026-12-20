@@ -1,0 +1,5 @@
+title: Representations and modules over the group algebra
+budget: 24
+concepts: [group-representation, degree-of-representation, trivial-representation, sign-representation, permutation-representation, regular-representation, standard-representation-symmetric, intertwining-map, equivalent-representations, subrepresentation, irreducible-representation, faithful-representation, dual-representation, tensor-product-representations, hom-representation, invariant-vectors, linear-character]
+figures: [a8-rgal-opening, a8-rgal-matrices, a8-rgal-cyclic, a8-rgal-regular, a8-rgal-sum-zero, a8-rgal-permutation, a8-rgal-d4-square, a8-rgal-dictionary, a8-rgal-dual, a8-rgal-triangular]
+sources: [frobenius1896b, hawkins1971, burnside1897, noether1929, schur1905, serre1977, fultonharris1991, jamesliebeck2001, mathlib2026]

@@ -4895,3 +4895,165 @@
     vi: [vành cơ bản]
   home: A6/14-morita-equivalence/06-mrt-basic
   prerequisites: [principal-indecomposable-module, morita-equivalence]
+- id: group-representation
+  term:
+    en: representation of a group
+    vi: biểu diễn của nhóm
+  forms:
+    en: [representation, representations, linear representation, linear representations, representations of a group]
+    vi: [biểu diễn, biểu diễn tuyến tính]
+  home: A8/01-representations-modules/01-rgal-opening
+  prerequisites: [group, vector-space, general-linear-group, group-homomorphism]
+  mathlib: Representation
+- id: degree-of-representation
+  term:
+    en: degree of a representation
+    vi: bậc của biểu diễn
+  forms:
+    en: [degree of the representation, degrees of representations]
+    vi: [bậc của một biểu diễn]
+  home: A8/01-representations-modules/01-rgal-opening
+  prerequisites: [group-representation]
+- id: trivial-representation
+  term:
+    en: trivial representation
+    vi: biểu diễn tầm thường
+  forms:
+    en: [trivial representations]
+    vi: [các biểu diễn tầm thường]
+  home: A8/01-representations-modules/02-rgal-examples
+  prerequisites: [group-representation]
+  mathlib: Representation.trivial
+- id: sign-representation
+  term:
+    en: sign representation
+    vi: biểu diễn dấu
+  forms:
+    en: [sign representations]
+    vi: [các biểu diễn dấu]
+  home: A8/01-representations-modules/02-rgal-examples
+  prerequisites: [group-representation, permutation-sign]
+- id: permutation-representation
+  term:
+    en: permutation representation
+    vi: biểu diễn hoán vị
+  forms:
+    en: [permutation representations]
+    vi: [các biểu diễn hoán vị]
+  home: A8/01-representations-modules/02-rgal-examples
+  prerequisites: [group-representation, group-action, permutation-matrix]
+  mathlib: Representation.ofMulAction
+- id: regular-representation
+  term:
+    en: regular representation
+    vi: biểu diễn chính quy
+  forms:
+    en: [left regular representation, regular representations]
+    vi: [biểu diễn chính quy trái]
+  home: A8/01-representations-modules/02-rgal-examples
+  prerequisites: [permutation-representation, group-algebra]
+- id: standard-representation-symmetric
+  term:
+    en: standard representation of a symmetric group
+    vi: biểu diễn chuẩn của nhóm đối xứng
+  forms:
+    en: [standard representation, standard representations]
+    vi: [biểu diễn chuẩn]
+  home: A8/01-representations-modules/02-rgal-examples
+  prerequisites: [permutation-representation, symmetric-group]
+- id: intertwining-map
+  term:
+    en: intertwining map
+    vi: ánh xạ đan xen
+  forms:
+    en: [intertwining maps, intertwiner, intertwiners, G-linear map, G-linear maps]
+    vi: [ánh xạ G-tuyến tính]
+  home: A8/01-representations-modules/03-rgal-intertwiners
+  prerequisites: [group-representation, linear-map]
+  mathlib: Representation.IntertwiningMap
+- id: equivalent-representations
+  term:
+    en: equivalent representations
+    vi: các biểu diễn tương đương
+  forms:
+    en: [equivalent representation, equivalence of representations]
+    vi: [biểu diễn tương đương]
+  home: A8/01-representations-modules/03-rgal-intertwiners
+  prerequisites: [intertwining-map]
+- id: subrepresentation
+  term:
+    en: subrepresentation
+    vi: biểu diễn con
+  forms:
+    en: [subrepresentations]
+    vi: [các biểu diễn con]
+  home: A8/01-representations-modules/03-rgal-intertwiners
+  prerequisites: [group-representation]
+- id: irreducible-representation
+  term:
+    en: irreducible representation
+    vi: biểu diễn bất khả quy
+  forms:
+    en: [irreducible representations, irreducible]
+    vi: [bất khả quy]
+  home: A8/01-representations-modules/03-rgal-intertwiners
+  prerequisites: [subrepresentation]
+  mathlib: Representation.IsIrreducible
+- id: faithful-representation
+  term:
+    en: faithful representation
+    vi: biểu diễn trung thành
+  forms:
+    en: [faithful representations]
+    vi: [các biểu diễn trung thành]
+  home: A8/01-representations-modules/03-rgal-intertwiners
+  prerequisites: [group-representation, group-kernel]
+- id: dual-representation
+  term:
+    en: dual representation
+    vi: biểu diễn đối ngẫu
+  forms:
+    en: [dual representations, contragredient representation]
+    vi: [biểu diễn phản bộ]
+  home: A8/01-representations-modules/05-rgal-constructions
+  prerequisites: [group-representation, dual-space, dual-module]
+  mathlib: Representation.dual
+- id: tensor-product-representations
+  term:
+    en: tensor product of representations
+    vi: tích tenxơ của các biểu diễn
+  forms:
+    en: [tensor products of representations]
+    vi: [tích tenxơ của hai biểu diễn]
+  home: A8/01-representations-modules/05-rgal-constructions
+  prerequisites: [group-representation, tensor-product, kronecker-product]
+  mathlib: Representation.tprod
+- id: hom-representation
+  term:
+    en: representation on a Hom space
+    vi: biểu diễn trên không gian Hom
+  forms:
+    en: [representations on Hom spaces]
+    vi: [các biểu diễn trên không gian Hom]
+  home: A8/01-representations-modules/05-rgal-constructions
+  prerequisites: [group-representation, hom-space]
+  mathlib: Representation.linHom
+- id: invariant-vectors
+  term:
+    en: invariant vectors of a representation
+    vi: vectơ bất biến của biểu diễn
+  forms:
+    en: [invariant vectors, invariant vector, fixed vectors, space of invariants]
+    vi: [vectơ bất biến, không gian các bất biến]
+  home: A8/01-representations-modules/06-rgal-invariants
+  prerequisites: [group-representation, subrepresentation]
+  mathlib: Representation.invariants
+- id: linear-character
+  term:
+    en: linear character
+    vi: đặc trưng tuyến tính
+  forms:
+    en: [linear characters, one-dimensional representation, one-dimensional representations]
+    vi: [biểu diễn một chiều]
+  home: A8/01-representations-modules/06-rgal-invariants
+  prerequisites: [group-representation, group-homomorphism, abelianization]

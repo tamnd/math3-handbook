@@ -1544,6 +1544,8 @@ symbols:
         scope: G4/10-de-rham
       - meaning: the Euler characteristic of a word and of a closed surface
         scope: G5/05-cw-complexes-surfaces
+      - scope: A8
+        meaning: a character of a group G, as \chi(g); in Chapter 1 a linear character
   - latex: "\\chi'(.)"
     meaning: the chromatic index of a graph G, the least k for which G has a proper edge coloring with k colors
     concept: chromatic-index
@@ -2101,6 +2103,8 @@ symbols:
         meaning: the first characteristic polynomial of a linear multistep method, as \rho(\zeta)
       - scope: G4/12-lie-groups
         meaning: the rotation v -> q v q-bar of a unit quaternion q, the double cover of SO(3), as \rho(q)
+      - scope: A8
+        meaning: a representation of a group G on a vector space V, as \rho(g)
   # P1 Probability, Chapter 10
   - latex: '\xrightarrow{\mathbb{P}}'
     meaning: the sequence converges in probability
@@ -3632,6 +3636,9 @@ symbols:
     meaning: the module of the homomorphisms of R-modules from M to N, as Hom_R(M, N)
     concept: module-homomorphism
     volume: A4
+    local:
+      - scope: A8
+        meaning: the intertwining maps from V to W, as Hom_G(V, W)
   - latex: '\operatorname{Ann}(.)'
     meaning: the annihilator of an element or a module, the scalars r with r m = 0
     concept: torsion-element
@@ -6437,3 +6444,12 @@ symbols:
     meaning: the connected sum of two closed surfaces
     concept: connected-sum
     volume: G5
+  # A8 Representations of Finite Groups, Chapter 1
+  - latex: '\mathrm{GL}(.)'
+    meaning: the group of the invertible linear maps of a vector space V
+    concept: general-linear-group
+    volume: A8
+  - latex: 'V^G'
+    meaning: the invariant vectors of a representation V of G
+    concept: invariant-vectors
+    volume: A8
