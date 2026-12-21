@@ -15,7 +15,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:symr-young-modules
-1. Một tabloid có hình dạng $(3, 2)$ được xác định bởi hàng thứ hai của nó, nên $\dim M^{(3, 2)} = \binom{5}{2} = 10$. Tabloid được $(1\ 2)$ giữ cố định khi hàng thứ hai của nó là $\{1, 2\}$ hoặc một cặp lấy từ $\{3, 4, 5\}$. Vậy $\xi^{(3, 2)}((1\ 2)) = 1 + 3 = 4$.
+1. Một tabloid có dạng $(3, 2)$ được xác định bởi hàng thứ hai của nó, nên $\dim M^{(3, 2)} = \binom{5}{2} = 10$. Tabloid được $(1\ 2)$ giữ cố định khi hàng thứ hai của nó là $\{1, 2\}$ hoặc một cặp lấy từ $\{3, 4, 5\}$. Vậy $\xi^{(3, 2)}((1\ 2)) = 1 + 3 = 4$.
 2. Ở đây $\xi^{(n - 1, 1)} = \pi$, đặc trưng hoán vị của $S_n$ trên $n$ điểm. Với $n \ge 2$, $S_n$ đưa một cặp điểm phân biệt bất kỳ tới mọi cặp như thế khác, nên tác động này bắc cầu kép. Theo @thm:indr-doubly-transitive, $\chi = \pi - 1$ bất khả quy.
 3. Một tabloid được $\sigma$ giữ cố định thì mỗi chu trình của $\sigma$ nằm trọn trong một hàng. Một chu trình dài hơn $\lambda_1$ không vừa với hàng nào, nên không có tabloid nào bất động.
 :::
@@ -45,8 +45,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:symr-alternating
-1. Các phân hoạch của $8$ thành các phần lẻ phân biệt là $(7, 1)$ và $(5, 3)$. Móc có độ dài $7$ có tay $3$ và chân $3$, và móc tiếp theo có độ dài $1$ là một ô. Vậy $(7, 1)$ cho $(4, 2, 1, 1)$. Tương tự $(5, 3)$ cho $(3, 3, 2)$. Cả hai đều tự liên hợp.
-2. Các phân hoạch của $7$ thành các phần lẻ phân biệt chỉ có $(7)$, nên $(4, 1, 1, 1)$ là phân hoạch tự liên hợp duy nhất của $7$. $14$ phân hoạch còn lại của $7$ tạo thành $7$ cặp. Vậy $A_7$ có $7 + 2 = 9$ đặc trưng bất khả quy.
+1. Các phân hoạch của $8$ thành các phần lẻ đôi một khác nhau là $(7, 1)$ và $(5, 3)$. Móc có độ dài $7$ có tay $3$ và chân $3$, và móc tiếp theo có độ dài $1$ là một ô. Vậy $(7, 1)$ cho $(4, 2, 1, 1)$. Tương tự $(5, 3)$ cho $(3, 3, 2)$. Cả hai đều tự liên hợp.
+2. Các phân hoạch của $7$ thành các phần lẻ đôi một khác nhau chỉ có $(7)$, nên $(4, 1, 1, 1)$ là phân hoạch tự liên hợp duy nhất của $7$. $14$ phân hoạch còn lại của $7$ tạo thành $7$ cặp. Vậy $A_7$ có $7 + 2 = 9$ đặc trưng bất khả quy.
 3. Phân hoạch $(3, 2, 1)$ tự liên hợp, nên $\chi^{(3, 2, 1)} = \varepsilon\chi^{(3, 2, 1)}$ theo @prop:symr-conjugate. Tại $(1\ 2)$ điều này nói rằng $\chi^{(3, 2, 1)}((1\ 2)) = -\chi^{(3, 2, 1)}((1\ 2))$, nên giá trị đó bằng $0$.
 :::
 
@@ -63,7 +63,7 @@ với $8$ phần tử. Lớp của $\sigma$ có $120/8 = 15$ phần tử.
 :::
 
 ::: solution exr:symr-dim-m32
-Một tabloid có hình dạng $(3, 2)$ được xác định bởi hàng thứ hai của nó, là một tập gồm $2$ trong $5$ số. Vậy $\dim M^{(3, 2)} = \binom{5}{2} = 10$. Một tabloid được $\sigma$ giữ cố định đúng khi hàng thứ hai của nó là hợp của các chu trình của $\sigma$. Ta đếm các hợp có tổng độ dài $2$ như vậy theo thứ tự $1$, $(1\ 2)$, $(1\ 2)(3\ 4)$, $(1\ 2\ 3)$, $(1\ 2\ 3)(4\ 5)$, $(1\ 2\ 3\ 4)$, $(1\ 2\ 3\ 4\ 5)$.
+Một tabloid có dạng $(3, 2)$ được xác định bởi hàng thứ hai của nó, là một tập gồm $2$ trong $5$ số. Vậy $\dim M^{(3, 2)} = \binom{5}{2} = 10$. Một tabloid được $\sigma$ giữ cố định đúng khi hàng thứ hai của nó là hợp của các chu trình của $\sigma$. Ta đếm các hợp có tổng độ dài $2$ như vậy theo thứ tự $1$, $(1\ 2)$, $(1\ 2)(3\ 4)$, $(1\ 2\ 3)$, $(1\ 2\ 3)(4\ 5)$, $(1\ 2\ 3\ 4)$, $(1\ 2\ 3\ 4\ 5)$.
 
 - Với $1$, cả $10$ cặp.
 - Với $(1\ 2)$, cặp $\{1, 2\}$ và $3$ cặp lấy từ $\{3, 4, 5\}$, nên có $4$.
@@ -171,7 +171,7 @@ Sau bước $i$, cột chứa các số có mức $1, \dots, i$ ở các vị tr
 :::
 
 ::: solution exr:symr-unique-orbits
-Vì $\varepsilon\operatorname{Ind}_{S_{\lambda'}}1 = \operatorname{Ind}_{S_{\lambda'}}\operatorname{Res}\varepsilon$, luật thuận nghịch cho $\langle \xi^\lambda, \varepsilon\xi^{\lambda'} \rangle = \langle \operatorname{Res}_{S_{\lambda'}}\xi^\lambda, \varepsilon \rangle$. Đặc trưng $\operatorname{Res}_{S_{\lambda'}}\xi^\lambda$ là đặc trưng hoán vị của $S_{\lambda'}$ trên các tabloid có hình dạng $\lambda$. Nó là tổng của các $\operatorname{Ind}_K^{S_{\lambda'}}1$ trên các quỹ đạo, trong đó $K$ là nhóm con ổn định của một tabloid trong quỹ đạo. Theo luật thuận nghịch, $\langle \operatorname{Ind}_K 1, \varepsilon \rangle = \langle 1, \operatorname{Res}_K\varepsilon \rangle_K$, bằng $1$ khi $\varepsilon$ tầm thường trên $K$ và bằng $0$ nếu ngược lại.
+Vì $\varepsilon\operatorname{Ind}_{S_{\lambda'}}1 = \operatorname{Ind}_{S_{\lambda'}}\operatorname{Res}\varepsilon$, luật thuận nghịch cho $\langle \xi^\lambda, \varepsilon\xi^{\lambda'} \rangle = \langle \operatorname{Res}_{S_{\lambda'}}\xi^\lambda, \varepsilon \rangle$. Đặc trưng $\operatorname{Res}_{S_{\lambda'}}\xi^\lambda$ là đặc trưng hoán vị của $S_{\lambda'}$ trên các tabloid có dạng $\lambda$. Nó là tổng của các $\operatorname{Ind}_K^{S_{\lambda'}}1$ trên các quỹ đạo, trong đó $K$ là nhóm con ổn định của một tabloid trong quỹ đạo. Theo luật thuận nghịch, $\langle \operatorname{Ind}_K 1, \varepsilon \rangle = \langle 1, \operatorname{Res}_K\varepsilon \rangle_K$, bằng $1$ khi $\varepsilon$ tầm thường trên $K$ và bằng $0$ nếu ngược lại.
 
 Lấy một cách điền $s$ của $\lambda$, và cho $S_{\lambda'}$ là nhóm các hoán vị đưa mỗi cột của $s$ lên chính nó. Các cột có độ dài $\lambda'_1, \lambda'_2, \dots$, nên nhóm này liên hợp với nhóm con Young $S_{\lambda'}$, và cảm sinh từ nhóm nào cũng cho cùng một đặc trưng. Nhóm con ổn định của một tabloid $\{t\}$ trong nhóm này là nhóm các hoán vị đưa mỗi tập (hàng $i$ của $t$) $\cap$ (cột $j$ của $s$) lên chính nó. Nếu một trong các tập này có hai số, thì $K$ chứa chuyển vị của chúng và $\varepsilon$ không tầm thường trên $K$. Nếu không, $K = 1$. Vậy tích trong bằng số quỹ đạo của các tabloid $\{t\}$ mà không có hai số nào trong cùng một hàng của $t$ nằm trong cùng một cột của $s$.
 

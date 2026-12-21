@@ -8,7 +8,7 @@ reviewed_by: ""
 
 - Các lớp của $S_n$ tương ứng với các phân hoạch của $n$, nên $S_n$ có $p(n)$ đặc trưng bất khả quy. Một hoán vị có kiểu chu trình $\lambda$ có tâm hóa tử cấp $z_\lambda = \prod_k k^{m_k} m_k!$ (@prop:symr-class-count, @prop:symr-centralizer-order).
 - Môđun hoán vị Young $M^\lambda = \operatorname{Ind}_{S_\lambda}^{S_n} 1$ được dựng trên các tabloid, và đặc trưng $\xi^\lambda$ của nó đếm số cách xếp các chu trình vào các hàng (@def:symr-young-subgroup, @def:symr-tabloid, @def:symr-permutation-module).
-- $\mu \trianglerighteq \lambda$ đúng khi $\lambda' \trianglerighteq \mu'$. Nếu các hàng của một cách điền $\lambda$ gặp các cột của một cách điền $\mu$ tại nhiều nhất một số, thì $\mu \trianglerighteq \lambda$ (@prop:symr-dominance-transpose, @lem:symr-row-column).
+- $\mu \trianglerighteq \lambda$ đúng khi $\lambda' \trianglerighteq \mu'$. Nếu các hàng của một cách điền của $\lambda$ gặp các cột của một cách điền của $\mu$ tại nhiều nhất một số, thì $\mu \trianglerighteq \lambda$ (@prop:symr-dominance-transpose, @lem:symr-row-column).
 - Các lớp kép $S_\nu \backslash S_n / S_\lambda$ tương ứng với các ma trận có tổng hàng $\lambda$ và tổng cột $\nu$ (@lem:symr-double-cosets).
 - $\xi^\lambda$ và $\varepsilon\xi^{\lambda'}$ có chung đúng một đặc trưng bất khả quy $\chi^\lambda$, và các đặc trưng này là tất cả các đặc trưng bất khả quy của $S_n$. $\chi^{\lambda'} = \varepsilon\chi^\lambda$ (@thm:symr-unique-common, @thm:symr-irreducibles, @prop:symr-conjugate).
 - $\xi^\lambda = \chi^\lambda + \sum_{\mu \triangleright \lambda} m_{\lambda\mu}\chi^\mu$, nên quá trình Gram-Schmidt theo thứ tự từ điển giảm dần cho ra bảng, và mọi đặc trưng của $S_n$ đều nhận giá trị nguyên (@prop:symr-triangular, @prop:symr-gram, @cor:symr-rational).

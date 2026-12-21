@@ -77,5 +77,5 @@ Các bậc $1, 3, 2, 3, 1$ của các đặc trưng này là số cách điền 
 ::: check chk:symr-opening
 1. Liệt kê $11$ phân hoạch của $6$ và cho một hoán vị có mỗi kiểu chu trình.
 2. Tính $z_{(3, 1^3)}$, và cỡ của lớp của $(1\ 2\ 3)$ trong $S_6$.
-3. Tìm liên hợp của $(4, 2, 1)$.
+3. Tìm phân hoạch liên hợp của $(4, 2, 1)$.
 :::

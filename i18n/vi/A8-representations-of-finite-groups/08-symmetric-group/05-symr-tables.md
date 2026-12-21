@@ -79,7 +79,7 @@ $$ \chi^{(3, 1, 1)} = 6, 0, -2, 0, 0, 0, 1 . $$
 Ba hàng còn lại là $\varepsilon\chi^{(3, 2)}$, $\varepsilon\chi^{(4, 1)}$ và $\varepsilon$, theo @prop:symr-conjugate. @fig:symr-s5-table cho toàn bộ bảng. Các bậc là $1, 4, 5, 6, 5, 4, 1$, và $1 + 16 + 25 + 36 + 25 + 16 + 1 = 120$.
 
 ::: figure fig:symr-s5-table {fig=a8-symr-s5-table width=0.95}
-Bảng đặc trưng của $S_5$, với một hàng cho mỗi phân hoạch và một cột cho mỗi lớp, lớp của $1$ đứng đầu. Các phần tử dương được tô một màu và các phần tử âm được tô một màu khác, với màu đậm hơn cho giá trị lớn hơn. Các hàng của $\lambda$ và $\lambda'$ khác nhau ở dấu trong ba cột lẻ, và hàng của $(3, 1, 1)$ bằng $0$ ở đó.
+Bảng đặc trưng của $S_5$, với một hàng cho mỗi phân hoạch và một cột cho mỗi lớp, lớp của $1$ đứng đầu. Các phần tử dương được tô một màu và các phần tử âm được tô một màu khác, với màu đậm hơn cho giá trị lớn hơn. Các hàng của $\lambda$ và $\lambda'$ khác nhau ở dấu trong ba cột của các lớp lẻ, và hàng của $(3, 1, 1)$ bằng $0$ ở đó.
 :::
 
 Hàng $\chi^{(3, 1, 1)}$ thu hẹp về $A_5$ thành tổng của hai đặc trưng bậc $3$ (@cor:mck-index-two), và $\chi^{(3, 1, 1)}$ là bình phương ngoài của $\chi^{(4, 1)}$, theo công thức của @prop:chor-sym-alt.

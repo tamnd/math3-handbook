@@ -24,7 +24,7 @@ Các cạnh của dàn cũng xuất hiện trong các bảng. Thu hẹp các đ�
 
 Hai tổng trên tầng $n$ của dàn báo trước các kết quả về sau. Thứ nhất,
 $$ \sum_\lambda (f^\lambda)^2 = n! . $$
-Với $n = 5$, đây là $1 + 16 + 25 + 36 + 25 + 16 + 1 = 120$. Một khi đã biết $\chi^\lambda(1) = f^\lambda$, đẳng thức này chính là @cor:chor-sum-squares, và Chương 9 cũng chứng minh nó từ dàn trong Mục 9.5. Thứ hai, các tổng $\sum_\lambda f^\lambda$ bằng $1, 2, 4, 10, 26$ với $n = 1, \dots, 5$. Đây là số các hoán vị $\sigma \in S_n$ với $\sigma^2 = 1$. Với $n = 4$, có phép đồng nhất, $6$ phép chuyển vị và $3$ tích của hai phép chuyển vị rời nhau, tổng cộng $10$. Chương 10 chứng minh điều này trong Mục 10.4, cùng với sự kiện từ Chương 9 rằng mỗi biểu diễn bất khả quy của $S_n$ có thể viết bằng các ma trận hữu tỉ.
+Với $n = 5$, đây là $1 + 16 + 25 + 36 + 25 + 16 + 1 = 120$. Một khi đã biết $\chi^\lambda(1) = f^\lambda$, đẳng thức này chính là @cor:chor-sum-squares, và Chương 9 cũng chứng minh nó từ dàn trong Mục 9.5. Thứ hai, các tổng $\sum_\lambda f^\lambda$ bằng $1, 2, 4, 10, 26$ với $n = 1, \dots, 5$. Đây là số các hoán vị $\sigma \in S_n$ với $\sigma^2 = 1$. Với $n = 4$, có phép đồng nhất, $6$ phép chuyển vị và $3$ tích của hai phép chuyển vị rời nhau, tổng cộng $10$. Chương 10 chứng minh điều này trong Mục 10.4, dùng sự kiện từ Chương 9 rằng mỗi biểu diễn bất khả quy của $S_n$ có thể viết bằng các ma trận hữu tỉ.
 
 ::: check chk:symr-lattice
 1. Tính $f^{(3, 2, 1)}$ từ hệ thức truy hồi và các số ứng với $n = 5$.

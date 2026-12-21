@@ -17,7 +17,7 @@ Quan hệ này là **thứ tự trội**. Ta viết $\mu \triangleright \lambda$
 Quan hệ này có tính phản xạ và bắc cầu. Nó phản đối xứng, vì các tổng riêng xác định các phần. Vậy nó là một thứ tự bộ phận. Phân hoạch $(n)$ trội hơn mọi phân hoạch khác, và mọi phân hoạch khác trội hơn $(1^n)$. Với $n \le 5$ hai phân hoạch bất kỳ đều so sánh được, nhưng với $n = 6$ các tổng riêng của $(4, 1, 1)$ là $4, 5, 6$ và các tổng riêng của $(3, 3)$ là $3, 6, 6$. Không phân hoạch nào trội hơn phân hoạch kia. Điều tương tự đúng với $(4, 1^{n - 4})$ và $(3, 3, 1^{n - 6})$, nên thứ tự này không toàn phần với $n \ge 6$. @fig:symr-dominance vẽ thứ tự này trên $11$ phân hoạch của $6$.
 
 ::: figure fig:symr-dominance {fig=a8-symr-dominance width=0.95}
-Biểu đồ Hasse của thứ tự trội trên các phân hoạch của $6$, với $(6)$ ở bên trái và $(1^6)$ ở bên phải. Một cạnh nối $\mu$ bên trái với $\lambda$ bên phải khi $\mu \triangleright \lambda$ và không có gì ở giữa chúng. Các cặp $(4, 1, 1)$, $(3, 3)$ và $(3, 1^3)$, $(2^3)$ nằm chồng lên nhau, vì chúng không so sánh được. Phép liên hợp lật hình từ trái sang phải.
+Biểu đồ Hasse của thứ tự trội trên các phân hoạch của $6$, với $(6)$ ở bên trái và $(1^6)$ ở bên phải. Một cạnh nối $\mu$ bên trái với $\lambda$ bên phải khi $\mu \triangleright \lambda$ và không có gì ở giữa chúng. Các cặp $(4, 1, 1)$, $(3, 3)$ và $(3, 1^3)$, $(2^3)$ nằm trên dưới nhau, vì chúng không so sánh được. Phép liên hợp lật hình từ trái sang phải.
 :::
 
 Thứ tự từ điển mở rộng thứ tự trội. Thật vậy, cho $\mu \triangleright \lambda$, và cho $i$ là chỉ số đầu tiên với $\mu_i \ne \lambda_i$. Các tổng riêng trùng nhau trước $i$, và $\mu_1 + \dots + \mu_i \ge \lambda_1 + \dots + \lambda_i$, nên $\mu_i > \lambda_i$. Tính đối xứng của @fig:symr-dominance là kết quả tiếp theo.
@@ -48,7 +48,7 @@ Một cách điền $t$ của $(3, 2, 1)$ ở bên trái và một cách điền
 :::
 
 ::: proof
-Cố định $i$. $i$ hàng đầu tiên của $t$ chứa $\lambda_1 + \dots + \lambda_i$ số. Cột $c$ của $s$ chứa nhiều nhất một số từ mỗi hàng của $t$, nên nhiều nhất $i$ số trong các số này. Nó cũng chứa tổng cộng nhiều nhất $\mu'_c$ số. Đếm các ô trong $i$ hàng đầu tiên của $\mu$ theo từng cột cho $\sum_c \min(\mu'_c, i) = \mu_1 + \dots + \mu_i$. Vậy
+Cố định $i$. Khi đó $i$ hàng đầu tiên của $t$ chứa $\lambda_1 + \dots + \lambda_i$ số. Cột $c$ của $s$ chứa nhiều nhất một số từ mỗi hàng của $t$, nên nhiều nhất $i$ số trong các số này. Nó cũng chứa tổng cộng nhiều nhất $\mu'_c$ số. Đếm các ô trong $i$ hàng đầu tiên của $\mu$ theo từng cột cho $\sum_c \min(\mu'_c, i) = \mu_1 + \dots + \mu_i$. Vậy
 $$ \lambda_1 + \dots + \lambda_i \le \sum_c \min(\mu'_c, i) = \mu_1 + \dots + \mu_i . $$ {#eq:symr-row-column}
 Điều này chứng minh phần 1. Bây giờ cho $\mu = \lambda$. Khi đó hai đầu của @eq:symr-row-column bằng nhau với mỗi $i$. Vậy với mỗi $i$, cột $c$ của $s$ chứa đúng $\min(\lambda'_c, i)$ số từ $i$ hàng đầu tiên của $t$. Trừ đi trường hợp $i - 1$: cột $c$ chứa một số từ hàng $i$ của $t$ đúng khi $\min(\lambda'_c, i) - \min(\lambda'_c, i - 1) = 1$, tức là khi $i \le \lambda'_c$. Điều này đúng khi và chỉ khi $c \le \lambda_i$.
 :::
