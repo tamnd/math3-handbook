@@ -22,7 +22,7 @@ Let $a$ be the antipodal map of $S^n$, $n \ge 1$.
 Let $f_d(z) = z^d$ on $S^1$.
 
 1. Compute $L(f_d)$ by the Hopf trace formula, with a cellular structure on which $f_d$ is cellular.
-2. Find the cellular structure with $|d - 1|$ vertices at the fixed points for $d \ge 2$, and the matrices of $f_d$ on it.
+2. Find a cellular structure with $|d - 1|$ vertices at the fixed points for $d \ge 2$, and the matrices of $f_d$ on it.
 3. Show that each map homotopic to $f_d$ with $d \neq 1$ has a fixed point.
 :::
 
