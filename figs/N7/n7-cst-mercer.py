@@ -43,5 +43,5 @@ def mercer(c):
         c.function(lambda x, n=n: partial(n, x), 0, 1, n=400, color="ink", width=0.5)
     c.label((0.3, 0.21), "x(1 - x)", pos="above left", size="scriptsize", color="accent", gap=2)
     c.label((0.8, partial(1, 0.8)), "N = 1", pos="below left", size="scriptsize", gap=2)
-    c.line((0.66, partial(8, 0.66)), (0.8, 0.25), color="muted")
+    c.segment((0.66, partial(8, 0.66)), (0.8, 0.25), color="muted", width=0.4)
     c.label((0.8, 0.25), "N = 8", pos="right", size="scriptsize", gap=2)
