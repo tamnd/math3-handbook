@@ -1,7 +1,7 @@
 ---
 title: Bổ đề giao cắt
 source: content/D4-probabilistic-method/02-alterations/05-altr-crossing.md
-source_hash: "dd6cc76d"
+source_hash: "39ce247e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một hình vẽ của đồ thị $G$ đặt mỗi đỉnh tại một điểm 
 **Số giao cắt** $\operatorname{cr}(G)$ của một đồ thị $G$ là số giao điểm nhỏ nhất trong một hình vẽ tốt của $G$.
 :::
 
-Một hình vẽ tốt không có giao điểm là một hình vẽ của một đồ thị phẳng đã vẽ, nên $\operatorname{cr}(G) = 0$ đúng khi $G$ phẳng.
+Một hình vẽ tốt không có giao điểm là một hình vẽ của một đồ thị phẳng đã vẽ, nên $\operatorname{cr}(G) = 0$ đúng khi $G$ phẳng. Một hình vẽ có ít giao điểm nhất luôn có thể sửa thành hình vẽ tốt, bằng cách đổi chỗ các đoạn của hai cạnh tại một điểm mà chúng gặp nhau.
 
 ::: figure fig:altr-crossing {fig=d4-altr-crossing width=1}
 Hai hình vẽ của $K_6$ với các cạnh thẳng. (a) Trên một lục giác đều, mỗi tập bốn đỉnh cho một giao điểm, nên có $\binom{6}{4} = 15$ giao điểm. (b) Trên hai tam giác, một tam giác nằm trong tam giác kia và hơi xoay đi, có 3 giao điểm, vẽ bằng các chấm màu nhấn.

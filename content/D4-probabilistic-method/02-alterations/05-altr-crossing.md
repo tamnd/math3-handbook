@@ -10,7 +10,7 @@ A drawing of a graph $G$ puts each vertex at its own point of the plane, and eac
 The **crossing number** $\operatorname{cr}(G)$ of a graph $G$ is the least number of crossings in a good drawing of $G$.
 :::
 
-A good drawing with no crossing is a drawing of a plane graph, so $\operatorname{cr}(G) = 0$ exactly when $G$ is planar.
+A good drawing with no crossing is a drawing of a plane graph, so $\operatorname{cr}(G) = 0$ exactly when $G$ is planar. A drawing with the least number of crossings can always be made good, by exchanging pieces of two edges at a point where they meet.
 
 ::: figure fig:altr-crossing {fig=d4-altr-crossing width=1}
 Two drawings of $K_6$ with straight edges. (a) On a regular hexagon, each set of four vertices gives one crossing, so there are $\binom{6}{4} = 15$ crossings. (b) On two triangles, one inside the other and turned a little, there are 3 crossings, shown as accent dots.
