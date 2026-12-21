@@ -70,7 +70,7 @@ Each class has one element. Two different rows agree in two places and differ in
 ::: solution exr:ctab-centralizers
 For $D_5$, with $\varphi^2 = \varphi + 1$ and $(\varphi - 1)^2 = 2 - \varphi$: the column of $1$ gives $1 + 1 + 4 + 4 = 10$. The column of $r$ gives $1 + 1 + (2 - \varphi) + (\varphi + 1) = 5$, and so does the column of $r^2$. The column of $s$ gives $1 + 1 = 2$. The class sizes are $10/10, 10/5, 10/5, 10/2 = 1, 2, 2, 5$.
 
-For $A_4$: the column of $1$ gives $1 + 1 + 1 + 9 = 12$. The columns of $(1\ 2\ 3)$ and $(1\ 3\ 2)$ give $1 + |\omega|^2 + |\omega^2|^2 + 0 = 3$. The column of $(1\ 2)(3\ 4)$ gives $1 + 1 + 1 + 1 = 4$. The class sizes are $1, 4, 3, 4$.
+For $A_4$: the column of $1$ gives $1 + 1 + 1 + 9 = 12$. The columns of $(1\ 2\ 3)$ and $(1\ 3\ 2)$ give $1 + |\omega|^2 + |\omega^2|^2 + 0 = 3$. The column of $(1\ 2)(3\ 4)$ gives $1 + 1 + 1 + 1 = 4$. In the column order $1, (1\ 2\ 3), (1\ 2)(3\ 4), (1\ 3\ 2)$ of @fig:ctab-a4 the class sizes are $1, 4, 3, 4$.
 :::
 
 ::: solution exr:ctab-s3-last-row
@@ -121,7 +121,7 @@ For $C_2 \times S_3$ the degrees are $1, 1, 2$ twice, that is $1, 1, 1, 1, 2, 2$
 :::
 
 ::: solution exr:ctab-gl2f3-compute
-The test file builds the group from `groups.Book()`, and `characters.ClassesOf` computes its classes. Order the classes as $1$; $8$ of order $3$; $12$ of order $2$; $6$ of order $8$; $6$ of order $4$; $6$ more of order $8$; $8$ of order $6$; and $-I$. Then `Table` returns the following rows, and `Check` passes.
+The test file builds the group from `groups.Book()`, and `characters.ClassesOf` computes its classes. Order the classes as $1$; $8$ of order $3$; $12$ of order $2$; $6$ of order $8$; $6$ of order $4$; $6$ more of order $8$; $8$ of order $6$; and $-I$. `Table` returns these rows, here reordered to put the five lifts first,, and `Check` passes.
 
 | | $1$ | $3$ | $2$ | $8$ | $4$ | $8'$ | $6$ | $-I$ |
 |---|---|---|---|---|---|---|---|---|

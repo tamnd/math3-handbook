@@ -4,10 +4,9 @@ title: The table of A5
 
 ## The classes
 
-The group $A_5$ has $60$ elements: the identity, $15$ products of two transpositions, $20$ $3$-cycles and $24$ $5$-cycles. The first three sets are classes of $A_5$, since their centralizers in $S_5$ contain an odd permutation. For example, $(1\ 2)$ commutes with $(1\ 2)(3\ 4)$, and $(4\ 5)$ commutes with $(1\ 2\ 3)$. The centralizer of $g = (1\ 2\ 3\ 4\ 5)$ in $S_5$ has $120/24 = 5$ elements, so it is $\langle g \rangle \subseteq A_5$. By @prop:alt-class-split the $5$-cycles split into two classes of $12$. Let $K$ be the class of $g$, and $K'$ the class of $g^2 = (1\ 3\ 5\ 2\ 4)$. This gives @eq:alt-a5-classes:
-$$ 60 = 1 + 15 + 20 + 12 + 12 . $$
+The group $A_5$ has $60$ elements: the identity, $15$ products of two transpositions, $20$ $3$-cycles and $24$ $5$-cycles. The first three sets are classes of $A_5$, since their centralizers in $S_5$ contain an odd permutation. For example, $(1\ 2)$ commutes with $(1\ 2)(3\ 4)$, and $(4\ 5)$ commutes with $(1\ 2\ 3)$. The centralizer of $g = (1\ 2\ 3\ 4\ 5)$ in $S_5$ has $120/24 = 5$ elements, so it is $\langle g \rangle \subseteq A_5$. By @prop:alt-class-split the $5$-cycles split into two classes of $12$. Let $K$ be the class of $g$, and $K'$ the class of $g^2 = (1\ 3\ 5\ 2\ 4)$. This is the class equation @eq:alt-a5-classes of A3.
 
-So $g$ and $g^2$ are not conjugate in $A_5$. Conjugation by $(1\ 2)$ maps $A_5$ to itself and $K$ to $K'$. Indeed, if it mapped $K$ to $K$, then every element of $S_5 = A_5 \cup (1\ 2)A_5$ would map $K$ to $K$, and $K$ would be the whole class of $g$ in $S_5$. The five classes give five irreducible characters, with $\sum \chi(1)^2 = 60$.
+So $g$ and $g^2$ are not conjugate in $A_5$ (A3, @ex:alt-classes-a5). Conjugation by $(1\ 2)$ maps $A_5$ to itself and $K$ to $K'$. Indeed, if it mapped $K$ to $K$, then every element of $S_5 = A_5 \cup (1\ 2)A_5$ would map $K$ to $K$, and $K$ would be the whole class of $g$ in $S_5$. The five classes give five irreducible characters, with $\sum \chi(1)^2 = 60$.
 
 ## Three rows from geometry
 
@@ -33,7 +32,7 @@ The permutation character $\pi$ of $A_5$ on $\{1, \dots, 5\}$ takes the values $
 
 The degrees so far give $1 + 9 + 9 + 16 = 35$, so the last degree is $5$. By Section 4.2, the last row is $\chi_5(g) = -\frac{1}{5}(1 + 3\chi_3(g) + 3\chi_3'(g) + 4\chi_4(g))$ for $g \ne 1$. At $(1\ 2)(3\ 4)$ this is $-\frac{1}{5}(1 - 3 - 3) = 1$, and at $(1\ 2\ 3)$ it is $-\frac{1}{5}(1 + 4) = -1$. On $K$ and $K'$ it is $-\frac{1}{5}(1 + 3 - 4) = 0$, since $\chi_3 + \chi_3' = 1$ there. So $\chi_5 = 5, 1, -1, 0, 0$.
 
-The symmetric square gives a second view of $\chi_5$. By @prop:chor-sym-alt, $\operatorname{Sym}^2$ of $\chi_3$ has the values $\frac{1}{2}(\chi_3(h)^2 + \chi_3(h^2))$. Since $g^2 \in K'$ and $(g^2)^2 = g^4 \in K$, this gives $6, 2, 0, 1, 1$. Its inner product with $1$ is $\frac{1}{60}(6 + 30 + 12 + 12) = 1$, and $\operatorname{Sym}^2\chi_3 - 1 = \chi_5$. So $\chi_5$ is the representation on the quadratic forms on $\mathbb{R}^3$ with trace $0$.
+The symmetric square gives a second view of $\chi_5$. By @prop:chor-sym-alt, $\operatorname{Sym}^2$ of $\chi_3$ has the values $\frac{1}{2}(\chi_3(h)^2 + \chi_3(h^2))$. Since $g^2 \in K'$ and $(g^2)^2 = g^4 \in K$, this gives $6, 2, 0, 1, 1$. Its inner product with $1$ is $\frac{1}{60}(6 + 30 + 12 + 12) = 1$, and $\operatorname{Sym}^2\chi_3 - 1 = \chi_5$. So $\chi_5$ is the character of the representation on the quadratic forms on $\mathbb{R}^3$ with trace $0$.
 
 ::: theorem thm:ctab-a5 (The table of A5)
 The character table of $A_5$ is the following, with $\varphi = (1 + \sqrt{5})/2$.

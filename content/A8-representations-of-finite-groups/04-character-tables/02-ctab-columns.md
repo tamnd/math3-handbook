@@ -14,7 +14,7 @@ $$ \sum_{\chi \in \operatorname{Irr}(G)} \chi(g)\overline{\chi(h)} = \begin{case
 :::
 
 ::: proof
-Let $X$ be the table, let $D$ be the diagonal matrix with the entries $|C_1|, \dots, |C_r|$, and let $X^*$ be the conjugate transpose of $X$. The row relation above says $XDX^* = |G|I$. So $X$ is invertible, and its inverse is $|G|^{-1}DX^*$. A left inverse of a square matrix is also a right inverse, so $DX^*X = |G|I$. The entry $(k, l)$ of this equation reads
+Let $X$ be the table, let $D$ be the diagonal matrix with the entries $|C_1|, \dots, |C_r|$, and let $X^*$ be the conjugate transpose of $X$. The row relation above says $XDX^* = |G|I$. So $X$ is invertible, and $|G|^{-1}DX^*$ is a right inverse of $X$. A right inverse of a square matrix is also a left inverse, so $DX^*X = |G|I$. The entry $(k, l)$ of this equation reads
 $$ |C_k|\sum_{i=1}^{r}\overline{\chi_i(g_k)}\chi_i(g_l) = |G|\,\delta_{kl} . $$
 By @prop:act-class-size, $|G|/|C_k| = |C_G(g_k)|$. Take $g = g_l$ and $h = g_k$. Since both sides depend only on the classes of $g$ and $h$, this proves the theorem.
 :::

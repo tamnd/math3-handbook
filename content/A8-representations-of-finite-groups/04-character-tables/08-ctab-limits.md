@@ -25,7 +25,7 @@ For $S_4$ the chain $1 \subset V_4 \subset A_4 \subset S_4$ has the factors of o
 
 The table does not determine the group. By @prop:ctab-d4-q8, $D_4$ and $Q_8$ have the same table. In the matching of the classes, the reflection $s$ of order $2$ stands under the same column as $j$ of order $4$. So the table does not give the orders of the elements. It does not give the number of elements of order $2$, and it does not give the subgroups that are not normal.
 
-What is missing is the power map, the map that sends the class of $g$ to the class of $g^l$. In $D_4$ the square of each reflection is $1$, and in $Q_8$ the square of $j$ is $-1$. The two power maps differ, and with them the two tables differ. Printed tables of large groups, such as the Atlas of finite groups, record the power maps with the table. The algorithm of Section 4.7 computes them in step 1.
+What is missing is the power map, the map that sends the class of $g$ to the class of $g^l$. In $D_4$ the square of each reflection is $1$, and in $Q_8$ the square of $j$ is $-1$. The two power maps differ, so the tables together with their power maps tell $D_4$ and $Q_8$ apart. Printed tables of large groups, such as the Atlas of finite groups, record the power maps with the table. The algorithm of Section 4.7 computes them in step 1.
 
 ## Two groups of matrices
 

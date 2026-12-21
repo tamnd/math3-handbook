@@ -6963,7 +6963,7 @@ symbols:
     volume: A8
   # A8 Representations of Finite Groups, Chapter 4
   - latex: '\tilde{\chi}'
-    meaning: the lift chi composed with the quotient map G -> G/N of a character chi of G/N
+    meaning: the lift psi composed with the quotient map G -> G/N of a character psi of G/N
     concept: lifted-character
     volume: A8
   - latex: 'U_{.}'

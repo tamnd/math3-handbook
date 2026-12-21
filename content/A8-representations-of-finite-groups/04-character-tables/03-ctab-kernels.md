@@ -89,7 +89,7 @@ The derived subgroup is $G' = \bigcap_{\chi(1) = 1}\ker\chi$, the intersection o
 :::
 
 ::: proof
-By @prop:rgal-linear-abelianization, every linear character has $G'$ in its kernel, and lifting is a bijection from the linear characters of $G/G'$ to those of $G$. The group $G/G'$ is abelian, so all its irreducible characters are linear by @thm:rgal-abelian-degree-one, and there are $|G/G'|$ of them by @cor:chor-sum-squares. This proves the count. By @thm:ctab-normal-subgroups for the group $G/G'$ and its normal subgroup $1$, the kernels of the characters $\psi$ of $G/G'$ meet in $1$. If $\chi = \psi \circ \pi$, then $\ker\chi = \pi^{-1}(\ker\psi)$. So the kernels of the linear characters of $G$ meet in $\pi^{-1}(1) = G'$.
+By @prop:rgal-linear-abelianization, every linear character has $G'$ in its kernel, and lifting is a bijection from the linear characters of $G/G'$ to those of $G$. The group $G/G'$ is abelian, so all its irreducible characters are linear by @thm:rgal-abelian-degree-one, and there are $|G/G'|$ of them by @cor:chor-sum-squares. This proves the count. By @thm:ctab-normal-subgroups for the group $G/G'$ and its normal subgroup $1$, the kernels of the characters $\psi$ of $G/G'$ meet in $1$ (the intersection of all of them is $1$). If $\chi = \psi \circ \pi$, then $\ker\chi = \pi^{-1}(\ker\psi)$. So the kernels of the linear characters of $G$ meet in $\pi^{-1}(1) = G'$.
 :::
 
 For $S_4$ the linear characters are $1$ and $\operatorname{sgn}$, so $S_4' = A_4$ and $|S_4 : S_4'| = 2$. The row $\chi_3$ has $|\chi_3(g)| = 3$ only at $g = 1$, so $Z(S_4) = 1$.
