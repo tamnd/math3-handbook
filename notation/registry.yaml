@@ -6693,7 +6693,7 @@ symbols:
     volume: N7
   - latex: '\operatorname{ba}(.)'
     meaning: the space of the bounded additive set functions that vanish on the null sets of a measure mu, with the total variation norm
-    concept: normed-dual-space
+    concept: signed-measure
     volume: N7
   # G5 Algebraic Topology, Chapter 2
   - latex: '. \simeq_p .'

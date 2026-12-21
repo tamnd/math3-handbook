@@ -65,14 +65,14 @@ For a step function on $[0, 1]$ the norming function is again a step function, a
 m := float64(len(f))
 n := 0.0
 for _, v := range f {
-	n += math.Pow(math.Abs(v), p)
+    n += math.Pow(math.Abs(v), p)
 }
 n = math.Pow(n/m, 1/p)
 g := make([]float64, len(f))
 pair := 0.0
 for i, v := range f {
-	g[i] = math.Copysign(math.Pow(math.Abs(v)/n, p-1), v)
-	pair += v * g[i] / m
+    g[i] = math.Copysign(math.Pow(math.Abs(v)/n, p-1), v)
+    pair += v * g[i] / m
 }
 return g, pair
 ```

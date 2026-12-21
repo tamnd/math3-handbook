@@ -39,7 +39,7 @@ Let $1 < p < \infty$, and let
 $$ \varphi(f) = \int_0^1 \Big( \int_0^t f(s) \, ds \Big) dt \qquad (f \in L^p[0, 1]) . $$
 Since $\big| \int_0^t f \big| \le \lVert f \rVert_1 \le \lVert f \rVert_p$, $\varphi$ is bounded. The proof of @thm:refl-lp-dual evaluates $\varphi$ on indicators. For $A = [0, x]$,
 $$ F(x) = \nu([0, x]) = \int_0^1 \min(t, x) \, dt = x - \tfrac12 x^2 . $$
-By @thm:ldiff-ftc the density is $g = F' $, so $g(s) = 1 - s$. Fubini's theorem confirms that $\varphi(f) = \int_0^1 f(s) (1 - s) \, ds$, since the point $s$ lies in $[0, t]$ for $t \in [s, 1]$. By @prop:refl-holder-norm,
+By @thm:ldiff-ftc the density is $g = F'$, so $g(s) = 1 - s$. Fubini's theorem confirms that $\varphi(f) = \int_0^1 f(s) (1 - s) \, ds$, since the point $s$ lies in $[0, t]$ for $t \in [s, 1]$. By @prop:refl-holder-norm,
 $$ \lVert \varphi \rVert = \lVert 1 - s \rVert_q = (q + 1)^{-1/q} . $$
 For $p = 2$ this is $3^{-1/2} \approx 0.577$.
 :::

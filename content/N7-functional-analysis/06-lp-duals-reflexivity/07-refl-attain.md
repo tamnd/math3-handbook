@@ -65,10 +65,10 @@ Let $w$ be a step function on $[0, 1]$, and let $\varphi_w(f) = \int_0^1 f w$ on
 h := 1 / (2 * float64(n))
 norm, value := 0.0, 0.0
 for j := 0; j < m; j++ {
-	t := (float64(j) + 0.5) / float64(m)
-	w := step(cuts, vals, t)
-	norm += math.Abs(w) / float64(m)
-	value += sgnMean(cuts, vals, t-h, t+h) * w / float64(m)
+    t := (float64(j) + 0.5) / float64(m)
+    w := step(cuts, vals, t)
+    norm += math.Abs(w) / float64(m)
+    value += sgnMean(cuts, vals, t-h, t+h) * w / float64(m)
 }
 return norm, value
 ```

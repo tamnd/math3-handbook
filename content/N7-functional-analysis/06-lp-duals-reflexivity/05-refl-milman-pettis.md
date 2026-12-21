@@ -43,19 +43,19 @@ For $\ell^p$ in the plane the modulus has no simple formula when $p < 2$, but a 
 ```go file=examples/N7/lpdual/lpdual.go region=modulus
 best := 1.0
 for k := 0; k < K; k++ {
-	t := 2 * math.Pi * float64(k) / float64(K)
-	x := unit(p, t)
-	lo, hi := 0.0, math.Pi // the distance from x grows with the turn u
-	for range 60 {
-		mid := (lo + hi) / 2
-		if norm(p, sub(x, unit(p, t+mid))) < eps {
-			lo = mid
-		} else {
-			hi = mid
-		}
-	}
-	y := unit(p, t+hi)
-	best = math.Min(best, 1-norm(p, mid2(x, y)))
+    t := 2 * math.Pi * float64(k) / float64(K)
+    x := unit(p, t)
+    lo, hi := 0.0, math.Pi // the distance from x grows with the turn u
+    for range 60 {
+        mid := (lo + hi) / 2
+        if norm(p, sub(x, unit(p, t+mid))) < eps {
+            lo = mid
+        } else {
+            hi = mid
+        }
+    }
+    y := unit(p, t+hi)
+    best = math.Min(best, 1-norm(p, mid2(x, y)))
 }
 return best
 ```
