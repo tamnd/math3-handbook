@@ -1,0 +1,12 @@
+key: tseng2001
+type: article
+authors: [P. Tseng]
+title: Convergence of a block coordinate descent method for nondifferentiable minimization
+journal: Journal of Optimization Theory and Applications
+volume: 109
+number: 3
+year: 2001
+pages: 475-494
+doi: 10.1023/A:1017501703105
+open: false
+note: Proves that cyclic block coordinate descent converges to a stationary point for a smooth function plus a separable nondifferentiable one, which covers the lasso.

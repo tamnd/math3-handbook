@@ -1656,6 +1656,8 @@ symbols:
         meaning: the quasi-Newton approximation H_k to the inverse of the Hessian matrix at step k
       - scope: C4/10-proximal-methods
         meaning: hard thresholding H_lambda(v), equal to v when |v| > lambda and to 0 otherwise
+      - scope: C5/04-ridge-lasso
+        meaning: the hat matrix H_lambda = X (X^T X + lambda I)^{-1} X^T of ridge regression
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -4002,6 +4004,8 @@ symbols:
         scope: P3/01-measure-foundations
       - meaning: the rate of a Poisson process, or the arrival rate of a queue
         scope: P3/12-markov-processes
+      - scope: C5/04-ridge-lasso
+        meaning: the weight of the penalty of ridge regression, of the lasso and of the elastic net
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -6444,6 +6448,9 @@ symbols:
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
     volume: C4
+    local:
+      - scope: C5/04-ridge-lasso
+        meaning: the smallest weight of the lasso with the solution 0, ||X^T y||_inf / n, for the loss with the factor 1/(2n)
   - latex: 'u_{.}'
     meaning: the scaled multiplier u_k = y_k/rho of ADMM
     concept: admm
@@ -7232,4 +7239,9 @@ symbols:
   - latex: '\operatorname{subG}(.)'
     meaning: the sub-Gaussian random variables with the variance proxy sigma^2, as subG(sigma^2)
     concept: sub-gaussian-random-variable
+    volume: C5
+  # C5 Data Analysis, Chapter 4
+  - latex: '\operatorname{df}(.)'
+    meaning: the effective degrees of freedom of a linear fit, the trace of its hat matrix, as df(lambda) for ridge regression
+    concept: effective-degrees-of-freedom
     volume: C5

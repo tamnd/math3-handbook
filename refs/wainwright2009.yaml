@@ -1,0 +1,12 @@
+key: wainwright2009
+type: article
+authors: [Martin J. Wainwright]
+title: "Sharp thresholds for high-dimensional and noisy sparsity recovery using l1-constrained quadratic programming (Lasso)"
+journal: IEEE Transactions on Information Theory
+volume: 55
+number: 5
+year: 2009
+pages: 2183-2202
+doi: 10.1109/TIT.2009.2016018
+open: false
+note: Proves that the lasso recovers the signs of a sparse vector under the irrepresentable condition and a lower bound on the smallest nonzero entry, and finds the sharp number of rows, of the order s log(p - s), for Gaussian designs.

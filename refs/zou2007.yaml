@@ -1,0 +1,12 @@
+key: zou2007
+type: article
+authors: [Hui Zou, Trevor Hastie, Robert Tibshirani]
+title: On the "degrees of freedom" of the lasso
+journal: The Annals of Statistics
+volume: 35
+number: 5
+year: 2007
+pages: 2173-2192
+doi: 10.1214/009053607000000127
+open: true
+note: Shows that the number of nonzero coefficients of the lasso is an unbiased estimate of its degrees of freedom in the sense of Stein, which gives Cp, AIC and BIC for the lasso path.

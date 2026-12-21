@@ -3605,3 +3605,45 @@
     vi: [phác thảo]
   home: C5/10-random-projections/06-jll-sketch
   prerequisites: [subspace-embedding, least-squares-solution, residual]
+- id: effective-degrees-of-freedom
+  term:
+    en: effective degrees of freedom
+    vi: số bậc tự do hiệu dụng
+  home: C5/04-ridge-lasso/02-rgl-ridge
+  prerequisites: [ridge-regression, hat-matrix, trace, singular-value]
+- id: regularization-path
+  term:
+    en: regularization path
+    vi: đường chính quy hóa
+  forms:
+    en: [lasso path]
+    vi: [đường lasso]
+  home: C5/04-ridge-lasso/05-rgl-path
+  prerequisites: [lasso, ridge-regression]
+- id: least-angle-regression
+  term:
+    en: least angle regression
+    vi: hồi quy góc nhỏ nhất
+  forms:
+    en: [LARS]
+    vi: [LARS]
+  home: C5/04-ridge-lasso/05-rgl-path
+  prerequisites: [regularization-path, lasso, subdifferential]
+- id: restricted-eigenvalue-condition
+  term:
+    en: restricted eigenvalue condition
+    vi: điều kiện giá trị riêng hạn chế
+  home: C5/04-ridge-lasso/07-rgl-recovery
+  prerequisites: [lasso, eigenvalue, positive-definite]
+- id: irrepresentable-condition
+  term:
+    en: irrepresentable condition
+    vi: điều kiện không biểu diễn được
+  home: C5/04-ridge-lasso/07-rgl-recovery
+  prerequisites: [lasso, least-squares-solution]
+- id: elastic-net
+  term:
+    en: elastic net
+    vi: lưới đàn hồi
+  home: C5/04-ridge-lasso/07-rgl-recovery
+  prerequisites: [lasso, ridge-regression, soft-thresholding]
