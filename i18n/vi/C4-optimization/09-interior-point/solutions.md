@@ -17,7 +17,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ipm-barrier
-Bài toán tách được. Theo mỗi tọa độ, $t x - \log(1 - x) - \log(1 + x)$ có đạo hàm $t + 1/(1 - x) - 1/(1 + x)$, đạo hàm này triệt tiêu khi $t(1 - x^2) + 2x = 0$. Nghiệm trong $(-1, 1)$ là $x = (1 - \sqrt{1 + t^2})/t$, và $x^*(t)$ có giá trị này ở cả hai tọa độ. Tại $t = 1$ giá trị đó là $1 - \sqrt 2 \approx -0.414$, nên $f(x^*(1)) = 2 - 2\sqrt 2 \approx -0.828$. Với $p^* = -2$ khoảng cách là $1.172 \le 4$. Với $t$ lớn, $\sqrt{1 + t^2} = t + 1/(2t) + O(t^{-3})$, nên $x = -1 + 1/t + O(t^{-2})$.
+Bài toán tách được. Theo mỗi tọa độ, $t x - \log(1 - x) - \log(1 + x)$ có đạo hàm $t + 1/(1 - x) - 1/(1 + x)$, đạo hàm này triệt tiêu khi $t(1 - x^2) + 2x = 0$. Nghiệm trong $(-1, 1)$ là $x = (1 - \sqrt{1 + t^2})/t$, và $x^*(t)$ có giá trị này ở cả hai tọa độ. Tại $t = 1$ giá trị đó là $1 - \sqrt 2 \approx -0.414$, nên $f(x^*(1)) = 2 - 2\sqrt 2 \approx -0.828$. Với $p^* = -2$ khe là $1.172 \le 4$. Với $t$ lớn, $\sqrt{1 + t^2} = t + 1/(2t) + O(t^{-3})$, nên $x = -1 + 1/t + O(t^{-2})$.
 :::
 
 ::: answer chk:ipm-self-concordance
@@ -29,7 +29,7 @@ Bài toán tách được. Theo mỗi tọa độ, $t x - \log(1 - x) - \log(1 +
 :::
 
 ::: answer chk:ipm-primal-dual
-Ở đây $r_p = 1 - 2 = -1$, $r_d = (1, 2) - (1, 1) = (0, 1)$ và $\mu = 1$. Với $x = s = e$ hàng thứ ba trở thành $\Delta x_j + \Delta s_j = -1$, và hàng thứ hai cho $\Delta s = (-\Delta y, 1 - \Delta y)$. Vậy $\Delta x = (-1 + \Delta y, -2 + \Delta y)$, và $\Delta x_1 + \Delta x_2 = -1$ cho $\Delta y = 1$, $\Delta x = (0, -1)$ và $\Delta s = (-1, 0)$. Bước đầy đủ cho $x = (1, 0)$, $y = 1$, $s = (0, 1)$, điểm này chấp nhận được cho cả hai bài toán với $\langle x, s \rangle = 0$, nên nó là điểm tối ưu. Do đó $\mu_a = 0$ và $\sigma = 0$. Số hạng $\Delta X^a \Delta S^a e$ bằng $0$, nên bước hiệu chỉnh trùng với bước afin. Bước 7 dừng ở $0.99$ quãng đường, tại $x = (1, 0.01)$, $s = (0.01, 1)$ và $y = 0.99$, với $\mu = 0.01$ và $r_p = -0.01$.
+Ở đây $r_p = 1 - 2 = -1$, $r_d = (1, 2) - (1, 1) = (0, 1)$ và $\mu = 1$. Với $x = s = e$ hàng thứ ba trở thành $\Delta x_j + \Delta s_j = -1$, và hàng thứ hai cho $\Delta s = (-\Delta y, 1 - \Delta y)$. Vậy $\Delta x = (-1 + \Delta y, -2 + \Delta y)$, và $\Delta x_1 + \Delta x_2 = -1$ cho $\Delta y = 1$, $\Delta x = (0, -1)$ và $\Delta s = (-1, 0)$. Bước trọn cho $x = (1, 0)$, $y = 1$, $s = (0, 1)$, điểm này chấp nhận được cho cả hai bài toán với $\langle x, s \rangle = 0$, nên nó là điểm tối ưu. Do đó $\mu_a = 0$ và $\sigma = 0$. Số hạng $\Delta X^a \Delta S^a e$ bằng $0$, nên bước hiệu chỉnh trùng với bước afin. Bước 7 dừng ở $0.99$ quãng đường, tại $x = (1, 0.01)$, $s = (0.01, 1)$ và $y = 0.99$, với $\mu = 0.01$ và $r_p = -0.01$.
 :::
 
 ::: answer chk:ipm-conic
@@ -105,7 +105,7 @@ Tại $\alpha = 1$ tổng theo $j$ là $n \sigma \mu$, vì $\langle \Delta x, \D
 :::
 
 ::: solution exr:ipm-fiacco-mccormick
-1. Trên $(-\infty, 0)$ hàm $u \mapsto -1/u$ có các đạo hàm $1/u^2 > 0$ và $-2/u^3 > 0$, nên nó lồi và tăng, và mỗi $-1/g_i$ lồi theo @prop:cvxf-composition. 2. Ở đây $B(x) = 1/x + 1/(1 - x)$, và $x_r$ là nghiệm của $1 - r/x^2 + r/(1 - x)^2 = 0$. Vậy $x_r^2 = r / \big( 1 + r/(1 - x_r)^2 \big)$. Với $r$ nhỏ nghiệm này nhỏ, nên $x_r^2 = r (1 + O(r))$ và $x_r \approx \sqrt r$. Điểm cực tiểu của $x + r \varphi$ là $x^*(1/r) \approx r$. 3. Gradient của $-1/g_i$ là $\nabla g_i / g_i^2$, nên điều kiện dừng của $f + rB$ là $\nabla f + \sum_i \lambda_i \nabla g_i = 0$ với $\lambda_i = r / g_i^2 > 0$. Như trong @thm:ipm-central-path-gap, $\lambda$ chấp nhận được đối ngẫu và khe đối ngẫu là $-\sum_i \lambda_i g_i = r B(x_r)$. Trong ví dụ này khe đó xấp xỉ $r/\sqrt r = \sqrt r$, và nói chung nó không biết trước được. Hàm logarit cho khe đối ngẫu đúng bằng $m r$, tuyến tính theo $r$ và không phụ thuộc vào bài toán.
+1. Trên $(-\infty, 0)$ hàm $u \mapsto -1/u$ có các đạo hàm $1/u^2 > 0$ và $-2/u^3 > 0$, nên nó lồi và tăng, và mỗi $-1/g_i$ lồi theo @prop:cvxf-composition. 2. Ở đây $B(x) = 1/x + 1/(1 - x)$, và $x_r$ là nghiệm của $1 - r/x^2 + r/(1 - x)^2 = 0$. Vậy $x_r^2 = r / \big( 1 + r/(1 - x_r)^2 \big)$. Với $r$ nhỏ nghiệm này nhỏ, nên $x_r^2 = r (1 + O(r))$ và $x_r \approx \sqrt r$. Điểm cực tiểu của $x + r \varphi$ là $x^*(1/r) \approx r$. 3. Gradient của $-1/g_i$ là $\nabla g_i / g_i^2$, nên điều kiện dừng của $f + rB$ là $\nabla f + \sum_i \lambda_i \nabla g_i = 0$ với $\lambda_i = r / g_i^2 > 0$. Như trong @thm:ipm-central-path-gap, $\lambda$ chấp nhận được đối ngẫu và khe đối ngẫu là $-\sum_i \lambda_i g_i = r B(x_r)$. Trong ví dụ này khe đó xấp xỉ $r/\sqrt r = \sqrt r$, và nói chung không biết trước được giá trị này. Hàm logarit cho khe đối ngẫu đúng bằng $m r$, tuyến tính theo $r$ và không phụ thuộc vào bài toán.
 :::
 
 ::: solution exr:ipm-diet-compute
@@ -122,11 +122,11 @@ Với bài toán của `TestBarrierCounts`, khi việc định tâm dừng tại
 | $50$ | $6$ | $40$ |
 | $100$ | $6$ | $48$ |
 
-Với $\kappa = 10$ các lần định tâm lần lượt cần $4$, $10$, $8$, $7$, $7$ rồi $5$ bước, và với $\kappa = 100$ chúng cần $4$, $11$, $12$, $7$, $7$ và $7$ bước. Tổng số bước gần như không đổi trên một khoảng rộng của $\kappa$, và $\kappa = 50$ tốt nhất ở đây. Một $\kappa$ lớn tiết kiệm số lần định tâm, nhưng mỗi lần định tâm tốn thêm vài bước. Cận của @thm:ipm-self-concordant-newton cho phép $375$ bước cho mỗi đơn vị của khoảng cách ban đầu trong một lần định tâm, nhiều hơn rất nhiều so với mọi số trong bảng.
+Với $\kappa = 10$ các lần định tâm lần lượt cần $4$, $10$, $8$, $7$, $7$ rồi $5$ bước, và với $\kappa = 100$ chúng cần $4$, $11$, $12$, $7$, $7$ và $7$ bước. Tổng số bước gần như không đổi trên một khoảng rộng của $\kappa$, và $\kappa = 50$ tốt nhất ở đây. Một $\kappa$ lớn tiết kiệm số lần định tâm, nhưng mỗi lần định tâm tốn thêm vài bước. Cận của @thm:ipm-self-concordant-newton cho phép $375$ bước cho mỗi đơn vị của khe ban đầu trong một lần định tâm, nhiều hơn rất nhiều so với mọi số trong bảng.
 :::
 
 ::: solution exr:ipm-lean-neg-log
-Đổi dấu một hàm lõm chặt cho ta một hàm lồi ngặt, nên `strictConcaveOn_log_Ioi.neg` chứng minh được điều này.
+Đổi dấu một hàm lõm ngặt cho ta một hàm lồi ngặt, nên `strictConcaveOn_log_Ioi.neg` chứng minh được điều này.
 ```lean
 import Mathlib
 theorem ipm_neg_log_strictConvex :

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Mỗi lần định tâm của phương pháp hàm chắn là một lần chạy phương pháp Newton tắt dần. Cận của @thm:qnwt-damped cho các bước của nó chứa các hằng số $\mu$, $M$ và $L$ của ma trận Hesse, và các hằng số này phụ thuộc vào hệ tọa độ. Một hàm chắn không có các hằng số như vậy: ma trận Hesse của nó bùng nổ tại biên. Y. Nesterov và A. Nemirovski đã tìm ra lớp hàm thích hợp [@nesterov1994]. Điều kiện của lớp này gắn đạo hàm bậc ba với đạo hàm bậc hai, và cả hai vế thay đổi theo cùng một cách khi đổi hệ tọa độ.
+Mỗi lần định tâm của phương pháp hàm chắn là một lần chạy phương pháp Newton tắt dần. Cận của @thm:qnwt-damped cho các bước của nó chứa các hằng số $\mu$, $M$ và $L$ của ma trận Hesse, và các hằng số này phụ thuộc vào hệ tọa độ. Một hàm chắn không có các hằng số như vậy: ma trận Hesse của nó tiến ra vô cùng tại biên. Y. Nesterov và A. Nemirovski đã tìm ra lớp hàm thích hợp [@nesterov1994]. Điều kiện của lớp này gắn đạo hàm bậc ba với đạo hàm bậc hai, và cả hai vế thay đổi theo cùng một cách khi đổi hệ tọa độ.
 
 ::: definition def:ipm-self-concordant (Hàm tự tương hợp)
 Cho $f$ lồi và thuộc lớp $C^3$ trên một tập lồi mở $D \subseteq \mathbb{R}^n$. Khi đó $f$ là **tự tương hợp** nếu với mọi $x \in D$ và $v \in \mathbb{R}^n$, hàm $\phi(s) = f(x + sv)$ thỏa mãn
@@ -14,7 +14,7 @@ $$ \lvert \phi'''(s) \rvert \le 2 \, \phi''(s)^{3/2} $$ {#eq:ipm-self-concordant
 với mọi $s$ sao cho $x + sv \in D$.
 :::
 
-Các hàm tuyến tính và các hàm bậc hai lồi là tự tương hợp, vì $\phi''' = 0$. Với $\phi(s) = -\log s$ ta được $\phi'' = 1/s^2$ và $\phi''' = -2/s^3$, nên @eq:ipm-self-concordant đúng với dấu bằng. Hằng số $2$ là một sự chọn thang đo, được chọn để $-\log$ thỏa mãn nó một cách chính xác. Hàm $e^s$ không tự tương hợp, vì $\phi'''/\phi''^{3/2} = e^{-s/2}$ không bị chặn (@exr:ipm-log-self-concordant).
+Các hàm tuyến tính và các hàm bậc hai lồi là tự tương hợp, vì $\phi''' = 0$. Với $\phi(s) = -\log s$ ta được $\phi'' = 1/s^2$ và $\phi''' = -2/s^3$, nên @eq:ipm-self-concordant đúng với dấu bằng. Hằng số $2$ chỉ là một cách chọn thang đo, chọn sao cho $-\log$ thỏa mãn nó đúng với dấu bằng. Hàm $e^s$ không tự tương hợp, vì $\phi'''/\phi''^{3/2} = e^{-s/2}$ không bị chặn (@exr:ipm-log-self-concordant).
 
 ::: proposition prop:ipm-self-concordant-calculus (Các quy tắc cho tính tự tương hợp)
 1. Nếu $f$ tự tương hợp và $a \ge 1$ thì $a f$ tự tương hợp.
@@ -45,9 +45,9 @@ Kế hoạch chứng minh gồm ba bước [@boyd2004, Section 9.6]. Cho $p$ là
 2. Với $\lambda \le \eta$, cận của bước 1 tại $s = 1$ qua phép thử. Cùng phép lấy tích phân đó cho gradient cho $\lambda(x + p) \le \lambda^2 / (1 - \lambda)^2 \le 2 \lambda^2$, vì $\lambda \le \frac14$.
 3. Phần 1 chỉ có thể đúng cho nhiều nhất $(f(x_0) - p^*)/\gamma$ bước. Trong phần 2, số $2\lambda$ được bình phương ở mỗi bước, bắt đầu từ dưới $\frac12$, và $f(x) - p^* \le \lambda(x)^2$ khi $\lambda(x) \le 0.68$.
 
-Cận này không chứa số chiều hay bất kỳ hằng số nào của $f$. Nó chỉ phụ thuộc vào $\alpha$, $\beta$ và khoảng cách ban đầu. Với $\alpha = 0.1$ và $\beta = 0.8$, hệ số $1/\gamma = (20 - 8\alpha)/\big(\alpha \beta (1 - 2\alpha)^2\big)$ bằng $375$, cao hơn nhiều so với các số đếm trong thực hành. Trong các lần chạy của @exr:ipm-barrier-counts-compute trên một quy hoạch tuyến tính với $100$ ràng buộc, mỗi lần định tâm tốn từ $1$ đến $12$ bước Newton.
+Cận này không chứa số chiều hay bất kỳ hằng số nào của $f$. Nó chỉ phụ thuộc vào $\alpha$, $\beta$ và khe ban đầu. Với $\alpha = 0.1$ và $\beta = 0.8$, hệ số $1/\gamma = (20 - 8\alpha)/\big(\alpha \beta (1 - 2\alpha)^2\big)$ bằng $375$, cao hơn nhiều so với các số đếm trong thực hành. Trong các lần chạy của @exr:ipm-barrier-counts-compute trên một quy hoạch tuyến tính với $100$ ràng buộc, mỗi lần định tâm tốn từ $1$ đến $12$ bước Newton.
 
-Định lý áp dụng cho mỗi lần định tâm của một quy hoạch tuyến tính. Tại tâm cũ $x^*(t)$, hàm mới $\kappa t f + \varphi$ vượt giá trị nhỏ nhất của nó nhiều nhất $m(\kappa - 1 - \log \kappa)$. Với $\kappa = 1 + 1/\sqrt m$, lượng này nhỏ hơn $\frac12$, nên mỗi lần định tâm tốn một số bị chặn các bước Newton. Khoảng $\sqrt m \log (m/(t_0 \varepsilon))$ lần định tâm là đủ, và tổng số bước Newton là $O(\sqrt m \log (m/(t_0 \varepsilon)))$ [@boyd2004, Section 11.5]. @sec:ipm-path-following chứng minh trực tiếp một cận dạng này cho các quy hoạch tuyến tính.
+Định lý áp dụng cho mỗi lần định tâm của một quy hoạch tuyến tính. Tại tâm cũ $x^*(t)$, hàm mới $\kappa t f + \varphi$ vượt giá trị nhỏ nhất của nó nhiều nhất $m(\kappa - 1 - \log \kappa)$. Với $\kappa = 1 + 1/\sqrt m$, lượng này nhỏ hơn $\frac12$, nên mỗi lần định tâm tốn một số bước Newton bị chặn. Khoảng $\sqrt m \log (m/(t_0 \varepsilon))$ lần định tâm là đủ, và tổng số bước Newton là $O(\sqrt m \log (m/(t_0 \varepsilon)))$ [@boyd2004, Section 11.5]. @sec:ipm-path-following chứng minh trực tiếp một cận dạng này cho các quy hoạch tuyến tính.
 
 ## Ellipsoid Dikin
 
@@ -56,7 +56,7 @@ $$ (y - x)^{\mathsf T} \nabla^2 \varphi(x) (y - x) = \sum_i \Big( \frac{a_i^{\ma
 Nếu tổng này nhỏ hơn $1$ thì mỗi số hạng nhỏ hơn $1$, và $b_i - a_i^{\mathsf T} y = s_i - a_i^{\mathsf T}(y - x) > 0$. Vậy $y$ chấp nhận được chặt. @fig:ipm-self-concordance cho thấy các ellipsoid như vậy.
 
 ::: figure fig:ipm-self-concordance {fig=c4-ipm-self-concordance width=0.75}
-Các ellipse $(y - x)^{\mathsf T} \nabla^2 \varphi(x) (y - x) < 1$ của hàm chắn của tứ giác trong @fig:ipm-central-path, tại tâm giải tích, tại điểm $(1.5, 0.9)$ gần cạnh $3x + y = 6$, và tại $(0.25, 1.75)$ gần góc $(0, 2)$. Mỗi ellipse nằm trong tứ giác và mỏng theo các hướng của các cạnh ở gần.
+Các elip $(y - x)^{\mathsf T} \nabla^2 \varphi(x) (y - x) < 1$ của hàm chắn của tứ giác trong @fig:ipm-central-path, tại tâm giải tích, tại điểm $(1.5, 0.9)$ gần cạnh $3x + y = 6$, và tại $(0.25, 1.75)$ gần góc $(0, 2)$. Mỗi elip nằm trong tứ giác và mỏng theo các hướng của các cạnh ở gần.
 :::
 
 Bước Newton có độ dài $\lambda(x)$ trong chuẩn của ma trận Hesse. Vậy với $\lambda(x) < 1$, bước Newton trọn vẫn ở trong miền xác định, và đây là một lý do khiến pha thuần của định lý hoạt động.

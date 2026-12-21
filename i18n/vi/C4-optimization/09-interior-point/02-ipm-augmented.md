@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Phương pháp phạt đưa sai số ràng buộc $h(x_\rho) \approx \nu^* / \rho$ về không bằng cách làm cho $\rho$ lớn. Nếu biết $\nu^*$, ta có thể dịch chuyển hàm phạt thay vào đó, và một $\rho$ cố định là đủ.
+Phương pháp phạt đưa sai số ràng buộc $h(x_\rho) \approx \nu^* / \rho$ về không bằng cách làm cho $\rho$ lớn. Nếu biết $\nu^*$, thay vào đó ta có thể dịch chuyển hàm phạt, và một $\rho$ cố định là đủ.
 
 ::: definition def:ipm-augmented-lagrangian (Hàm Lagrange tăng cường)
 Với bài toán cực tiểu hóa $f(x)$ với ràng buộc $h(x) = 0$, **hàm Lagrange tăng cường** với tham số phạt $\rho > 0$ là

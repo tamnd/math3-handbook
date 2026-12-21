@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Xét bài toán @eq:kkt-problem chỉ với các ràng buộc đẳng thức: cực tiểu hóa $f(x)$ với ràng buộc $h(x) = 0$, trong đó $h = (h_1, \dots, h_p)$ ánh xạ $\mathbb{R}^n$ vào $\mathbb{R}^p$. Một phương pháp phạt bỏ ràng buộc đi và thay vào đó tính một cái giá cho sự vi phạm nó.
+Xét bài toán @eq:kkt-problem chỉ với các ràng buộc đẳng thức: cực tiểu hóa $f(x)$ với ràng buộc $h(x) = 0$, trong đó $h = (h_1, \dots, h_p)$ ánh xạ $\mathbb{R}^n$ vào $\mathbb{R}^p$. Một phương pháp phạt bỏ ràng buộc đi và thay vào đó tính một cái giá cho việc vi phạm ràng buộc.
 
 ::: definition def:ipm-quadratic-penalty (Hàm phạt bậc hai)
 Với $\rho > 0$, hàm phạt bậc hai của bài toán là
@@ -59,7 +59,7 @@ Giới hạn của phương trình gradient là $\nabla f(\bar x) + J(\bar x)^{\
 
 Vậy $\bar x$ thỏa mãn các điều kiện @eq:kkt-conditions với nhân tử $\nu^*$, và $h(x_k)$ xấp xỉ $\nu^* / \rho_k$. Để đáp ứng ràng buộc với dung sai $\varepsilon$, phương pháp cần $\rho$ cỡ $\lVert \nu^* \rVert / \varepsilon$. Một $\rho$ lớn có cái giá của nó.
 
-::: proposition prop:ipm-penalty-conditioning (Tham số phạt lớn làm điều kiện xấu)
+::: proposition prop:ipm-penalty-conditioning (Tham số phạt lớn gây điều kiện xấu)
 Cho $H$ là một ma trận đối xứng cỡ $n \times n$, cho $J$ là một ma trận cỡ $p \times n$ có hạng $p < n$ với giá trị kỳ dị nhỏ nhất $s_p > 0$, và cho $\rho > 0$. Cho $\lambda_1 \ge \dots \ge \lambda_n$ là các trị riêng của $H + \rho J^{\mathsf T} J$. Khi đó $\lambda_p \ge \rho s_p^2 - \lVert H \rVert$, và $\lambda_{p+1}, \dots, \lambda_n$ nằm trong $[-\lVert H \rVert, \lVert H \rVert]$.
 :::
 

@@ -12,7 +12,7 @@ Mỗi bước của các phương pháp trong @sec:ipm-path-following và @sec:i
 
 ### Ba dạng của hệ Newton
 
-Ma trận của @eq:ipm-newton-system không đối xứng, và phần lớn các phần tử của nó bằng không. Hai phép khử làm nó nhỏ lại. Hàng thứ ba cho $\Delta s = X^{-1}(r_c - S \Delta x)$, và với $D = X S^{-1}$ hàng thứ hai trở thành hệ tăng cường
+Ma trận của @eq:ipm-newton-system không đối xứng, và phần lớn các phần tử của nó bằng không. Hai phép khử làm nó nhỏ lại. Hàng thứ ba cho $\Delta s = X^{-1}(r_c - S \Delta x)$, và với $D = X S^{-1}$ hàng thứ hai trở thành hệ mở rộng
 $$ \begin{bmatrix} -D^{-1} & A^{\mathsf T} \\ A & 0 \end{bmatrix} \begin{bmatrix} \Delta x \\ \Delta y \end{bmatrix} = \begin{bmatrix} r_d - X^{-1} r_c \\ r_p \end{bmatrix} . $$
 Ma trận của nó là đối của một hệ điểm yên ngựa @eq:pcd-saddle của C3, với khối xác định dương $D^{-1}$ và $B = -A$. Nó có $n$ trị riêng âm và $m$ trị riêng dương, nên nó cần một phân tích $LDL^{\mathsf T}$ với chọn trụ đối xứng (@def:luc-ldlt, @thm:luc-bunch-kaufman-growth) hoặc một phương pháp lặp cho ma trận không xác định. Hàng thứ nhất cho $\Delta x = D(A^{\mathsf T} \Delta y - r_d + X^{-1} r_c)$. Thay biểu thức này vào $A \Delta x = r_p$ để được hệ phương trình chuẩn
 $$ A D A^{\mathsf T} \Delta y = r_p - A S^{-1} (r_c - X r_d) . $$ {#eq:ipm-normal-equations}

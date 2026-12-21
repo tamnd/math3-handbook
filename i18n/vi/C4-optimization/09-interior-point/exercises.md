@@ -83,7 +83,7 @@ Lấy một quy hoạch tuyến tính ngẫu nhiên "cực tiểu hóa $\langle 
 :::
 
 ::: exercise exr:ipm-lean-neg-log {level=2 lean=true}
-Hàm chắn của $(0, \infty)$ lồi ngặt. Chứng minh điều đó trong Lean từ tính lõm chặt của logarit, `strictConcaveOn_log_Ioi`.
+Hàm chắn của $(0, \infty)$ lồi ngặt. Chứng minh điều đó trong Lean từ tính lõm ngặt của logarit, `strictConcaveOn_log_Ioi`.
 ```lean
 import Mathlib
 theorem ipm_neg_log_strictConvex :

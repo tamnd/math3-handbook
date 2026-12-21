@@ -13,7 +13,7 @@ với $f$ và $g_i$ lồi và khả vi hai lần. Giả sử điều kiện Slat
 ::: definition def:ipm-log-barrier (Hàm chắn logarit)
 **Hàm chắn logarit** của các ràng buộc của @eq:ipm-problem là
 $$ \varphi(x) = - \sum_{i=1}^m \log \big( -g_i(x) \big) \quad \text{for } x \in D^\circ , $$
-và $\varphi(x) = +\infty$ với các $x$ khác. Với một đa diện $Ax \le b$ có các hàng $a_i^{\mathsf T}$ của $A$, nó là $\varphi(x) = -\sum_i \log (b_i - a_i^{\mathsf T} x)$.
+và $\varphi(x) = +\infty$ với các $x$ khác. Với một đa diện $Ax \le b$, trong đó $a_i^{\mathsf T}$ là các hàng của $A$, nó là $\varphi(x) = -\sum_i \log (b_i - a_i^{\mathsf T} x)$.
 :::
 
 Số $s_i = b_i - a_i^{\mathsf T} x$ là biến bù của ràng buộc $i$. Khi $x$ dịch chuyển tới một điểm của biên, một biến bù nào đó tiến tới $0$, và $\varphi(x) \to +\infty$.

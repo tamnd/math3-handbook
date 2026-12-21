@@ -16,7 +16,7 @@ và theo cùng cách đó $r_d^+ = (1 - \alpha_d) r_d$ khi $y$ và $s$ di chuy�
 
 ## Phương pháp dự báo-hiệu chỉnh
 
-Tại một điểm $(x, y, s)$, bước afin là nghiệm của @eq:ipm-newton-system với $\sigma = 0$. Nó nhắm tới nghiệm của quy hoạch tuyến tính, và việc nó có thể đi xa tới đâu cho biết $\mu$ có thể giảm bao nhiêu trong bước này. Nếu nó có thể đi xa thì mục tiêu nhỏ. Bước afin trọn cho các tích $(x_j + \Delta x_j^a)(s_j + \Delta s_j^a) = \Delta x_j^a \Delta s_j^a$, chứ không phải $0$, và bước hiệu chỉnh loại bỏ số hạng bậc hai này.
+Tại một điểm $(x, y, s)$, bước afin là nghiệm của @eq:ipm-newton-system với $\sigma = 0$. Nó nhắm tới nghiệm của quy hoạch tuyến tính, và việc nó có thể đi xa tới đâu cho biết $\mu$ có thể giảm bao nhiêu trong bước này. Nếu nó có thể đi xa thì ta chọn mục tiêu nhỏ. Bước afin trọn cho các tích $(x_j + \Delta x_j^a)(s_j + \Delta s_j^a) = \Delta x_j^a \Delta s_j^a$, chứ không phải $0$, và bước hiệu chỉnh loại bỏ số hạng bậc hai này.
 
 ::: algorithm alg:ipm-primal-dual (Phương pháp dự báo-hiệu chỉnh của Mehrotra)
 Đầu vào: $A$, $b$, $c$, một điểm với $x > 0$ và $s > 0$, và một dung sai $\varepsilon > 0$.
@@ -57,7 +57,7 @@ x, y, s = step(x, ap, dx), step(y, ad, dy), step(s, ad, ds)
 
 Trên bài toán khẩu phần của Chương 5 ở dạng chuẩn, với $n = 5$ và điểm xuất phát $x = s = e$, $y = 0$, các độ đo đối ngẫu là
 $$ \mu_0, \dots, \mu_6 = 1, \ 0.332, \ 4.89 \cdot 10^{-3}, \ 4.89 \cdot 10^{-5}, \ 4.89 \cdot 10^{-7}, \ 4.89 \cdot 10^{-9}, \ 4.89 \cdot 10^{-11} . $$
-Hai thành phần đầu của $x$ đi từ $(1, 1)$ tới $(0.963, 1.940)$ rồi tới $(0.998, 2.0016)$, và khe $\langle c, x \rangle - \langle b, y \rangle$ ở cuối là $2.6 \cdot 10^{-10}$. Các nhân tử $y$ tiến tới $(1, 1, 0)$, nghiệm đối ngẫu của Chương 5 (`TestDiet`). Từ bước thứ ba trở đi, $\mu$ giảm theo hệ số $100$ ở mỗi bước. Đây là tác dụng của bước $0.99$ tới biên: bước này gần với bước afin, bước sẽ làm $\mu$ gần như bằng không, và còn lại hệ số $0.01$.
+Hai thành phần đầu của $x$ đi từ $(1, 1)$ tới $(0.963, 1.940)$ rồi tới $(0.998, 2.0016)$, và khe $\langle c, x \rangle - \langle b, y \rangle$ ở cuối là $2.6 \cdot 10^{-10}$. Các nhân tử $y$ tiến tới $(1, 1, 0)$, nghiệm đối ngẫu của Chương 5 (`TestDiet`). Từ bước thứ ba trở đi, $\mu$ giảm theo hệ số $100$ ở mỗi bước. Đây là tác dụng của bước $0.99$ tới biên: bước này gần với bước afin, vốn sẽ làm $\mu$ gần như bằng không, và còn lại hệ số $0.01$.
 
 Trên $100$ bài toán ngẫu nhiên với $5$ hàng và $10$ cột, phương pháp đi từ $8$ đến $14$ bước. Các giá trị tối ưu của nó khớp với các giá trị của phương pháp đơn hình chính xác của Chương 5 với sai số tương đối dưới $10^{-8}$ (`TestRandomLPs`). @fig:ipm-counts cho thấy số bước tăng như thế nào theo kích thước.
 
