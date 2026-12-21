@@ -1,0 +1,5 @@
+title: "Duals of $L^p$ spaces and reflexivity"
+budget: 32
+concepts: [reflexive-banach-space, modulus-of-convexity, milman-pettis-theorem]
+figures: [n7-refl-opening, n7-refl-holder-equality, n7-refl-density, n7-refl-bidual, n7-refl-uniform-convex, n7-refl-modulus, n7-refl-not-attained, n7-refl-no-nearest]
+sources: [riesz1910, helly1912, hahn1927, banach1932, clarkson1936, milman1938, pettis1939, james1951, yosidahewitt1952, james1964, goebelkirk1990, albiackalton2016, folland1999, brezis2011, mathlib2026]

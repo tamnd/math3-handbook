@@ -1,0 +1,12 @@
+key: james1964
+type: article
+authors: [Robert C. James]
+title: Characterizations of reflexivity
+journal: Studia Mathematica
+volume: 23
+number: 3
+year: 1964
+pages: 205-216
+doi: 10.4064/sm-23-3-205-216
+open: true
+note: Proves that a Banach space is reflexive when each bounded functional attains its norm on the closed unit ball, first for separable spaces and then in general.
