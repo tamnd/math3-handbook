@@ -55,4 +55,6 @@ def rungelenz(c):
     c.arrow((x, y), (x + w[0], y + w[1]), color="muted", width=style.VECTOR,
             label=r"\mathbf{v} \times \mathbf{M}", pos="above")
     c.arrow((x + w[0], y + w[1]), (x + w[0] - x / r, y + w[1] - y / r), color="muted", width=style.VECTOR)
+    c.label((x + w[0] - x / (2 * r), y + w[1] - y / (2 * r)), r"-\mathbf{x}/|\mathbf{x}|", pos="above",
+            color="muted", size="footnotesize", gap=7)
     c.label((float(ORBIT[0][0]) + 0.44, 0), r"\mathbf{A}", pos="right", color="accent", size="footnotesize")

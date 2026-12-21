@@ -51,6 +51,6 @@ def areal(c):
         arc = [(float(q[0]), float(q[1])) for q in ORBIT[s:s + STEP + 1]]
         c.region([(0.0, 0.0)] + arc, color="accent", k=0.25, edge="accent")
     c.path([tuple(q) for q in conic(P, ECC, th)], color="ink", width=style.VECTOR)
-    c.point((0, 0), "F", pos="below", color="ink", r=2.0)
+    c.point((0, 0), "F", pos=-30, color="ink", r=2.0, gap=5)
     q = ORBIT[STARTS[0] + STEP // 2]
     c.label((float(q[0]) * 0.55, float(q[1]) * 0.55), r"\tfrac{1}{2} M \Delta t", pos="center", size="footnotesize")

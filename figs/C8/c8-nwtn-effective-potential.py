@@ -41,9 +41,9 @@ def effective(c):
     c.path([(float(r), -1 / r) for r in RS if -1 / r > -0.7], color="ink", width=style.CTRL, dash="dashed")
     c.segment((R1, E), (R2, E), color="ink", width=style.VECTOR)
     for r in (R1, R2):
-        c.segment((r, 0), (r, E), color="muted", width=style.CONSTR, dash="dashed")
+        c.segment((r, -0.09), (r, E), color="muted", width=style.CONSTR, dash="dashed")
         c.point((r, E), color="ink", r=1.8)
-    c.label((R2, E), r"E = -0.28", pos="right", size="footnotesize", gap=4)
+    c.label(((R1 + R2) / 2, E), r"E = -0.28", pos="above", size="footnotesize", gap=3)
     c.label((4.6, ueff(4.6)), r"U_{\mathrm{eff}}", pos="above", size="footnotesize", gap=3)
     c.label((4.6, -1 / 4.6), r"U = -1/r", pos="below", size="footnotesize", gap=3)
     c.point((M2, ueff(M2)), color="ink", r=1.4)

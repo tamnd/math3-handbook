@@ -41,10 +41,10 @@ def panel(c, path, dots, name):
     for k in (2, 4, 6):
         q = dots[k]
         c.arrow(tuple(q), (q[0], q[1] - 0.55), color="ink", width=style.VECTOR)
-    c.text((-2.2, 2.5), name, pos="right")
+    c.label((-2.2, 2.5), name, pos="right")
 
 
 @figure("c8-nwtn-galilean", size=(5.3, 1.9), panels=2, alt=ALT)
 def galilean(a, b):
-    panel(a, [pos(t) for t in FINE], X, "frame K")
-    panel(b, [pos(t) - U * t for t in FINE], XP, "frame K'")
+    panel(a, [pos(t) for t in FINE], X, "K")
+    panel(b, [pos(t) - U * t for t in FINE], XP, "K'")

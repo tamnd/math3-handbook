@@ -803,6 +803,8 @@ symbols:
         scope: P3/12-markov-processes
       - scope: D4/03-second-moment
         meaning: the sum of the probabilities of the events A_i, the mean of their count
+      - scope: C8/01-newton-two-body
+        meaning: the reduced mass m_1 m_2/(m_1 + m_2) of two bodies
 
   # S22 Chapter 5
   - latex: 'z'
@@ -1492,6 +1494,8 @@ symbols:
         meaning: the eccentricity of a conic, the ratio PF / dist(P, d) of the distances to the focus and to the directrix
       - scope: A8
         meaning: the averaging element (1/|G|) sum_g g of the group algebra k[G]
+      - scope: C8/01-newton-two-body
+        meaning: the eccentricity of a Kepler orbit
   - latex: '\limsup .'
     meaning: the limit superior of a sequence, the limit of the suprema of its tails
     concept: limit-superior
@@ -1574,6 +1578,8 @@ symbols:
         meaning: the output function, the content of R_0 in the last configuration coded in s
       - scope: G4/12-lie-groups
         meaning: the unitary group of n \times n complex matrices, as U(2)
+      - scope: C8/01-newton-two-body
+        meaning: the potential energy, as U(r) for a central field
   - latex: '\int_{.}^{.} .'
     meaning: the Riemann integral of f from a to b, as \int_a^b f or \int_a^b f(x) \, dx
     concept: riemann-integral
@@ -2691,6 +2697,9 @@ symbols:
     meaning: the angle field (-y, x)/(x^2 + y^2) on the plane without the origin
     concept: angle-field
     volume: N2
+    local:
+      - scope: C8/01-newton-two-body
+        meaning: the Runge-Lenz vector x' x M - k x/|x| of the Kepler problem
   - latex: 'w(., .)'
     meaning: the winding number of a closed curve around a point
     concept: winding-number
@@ -4079,6 +4088,8 @@ symbols:
     local:
       - scope: G5/09-cohomology
         meaning: the class in H^1(S^1) that gives the degree of each loop
+      - scope: C8/01-newton-two-body
+        meaning: the eccentric anomaly of an elliptic orbit; in Binet's equation, 1/r as a function of the angle
   - latex: '\operatorname{ulp}(.)'
     meaning: the unit in the last place of x, the gap from |x| to the next larger floating point number
     concept: unit-in-the-last-place
@@ -4139,6 +4150,8 @@ symbols:
     local:
       - scope: T4/04-mordell
         meaning: the point (0, 0) of order 2 on y^2 = x^3 + ax^2 + bx
+      - scope: C8/01-newton-two-body
+        meaning: the kinetic energy of a system of points; also the period of a periodic motion
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -4414,6 +4427,8 @@ symbols:
         meaning: the Kreiss constant K(A), the supremum of (|z| - 1) ||(zI - A)^(-1)|| over |z| > 1
       - scope: F5/12-kolmogorov-complexity
         meaning: the prefix-free complexity K(x) of a binary string x
+      - scope: C8/01-newton-two-body
+        meaning: the complete elliptic integral of the first kind, as K(k)
   - latex: 'B_{.}'
     meaning: the Bernoulli number with index k, as B_k
     concept: bernoulli-number
@@ -6001,6 +6016,9 @@ symbols:
     meaning: 'the preconditioner'
     concept: preconditioner
     volume: C3
+    local:
+      - scope: C8/01-newton-two-body
+        meaning: the length of the angular momentum vector
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -6470,6 +6488,8 @@ symbols:
         meaning: the one-hot encoding of a categorical variable
       - scope: C5/09-spectral-clustering
         meaning: the Laplacian of the weights between the groups, the perturbation of the block Laplacian
+      - scope: C8/01-newton-two-body
+        meaning: the total energy T + U of a motion
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -7171,6 +7191,8 @@ symbols:
     local:
       - scope: G5/02-fundamental-group
         meaning: the map from the real line onto the circle, p(x) = (cos 2 pi x, sin 2 pi x)
+      - scope: C8/01-newton-two-body
+        meaning: the parameter M^2/(mk) of a Kepler orbit
   # G5 Algebraic Topology, Chapter 3
   - latex: 'D_\infty'
     meaning: the infinite dihedral group Z/2 * Z/2
@@ -7185,6 +7207,8 @@ symbols:
         scope: P3
       - scope: G5/07-exact-sequences-excision
         meaning: the map x -> (i_* x, -j_* x) of the Mayer-Vietoris sequence in homology
+      - scope: C8/01-newton-two-body
+        meaning: the angle from one nearest point of an orbit to the next
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -7391,6 +7415,8 @@ symbols:
     local:
       - meaning: the mean number of children
         scope: P3/11-martingale-convergence
+      - scope: C8/01-newton-two-body
+        meaning: the mass of a point
   - latex: '\xi_k'
     meaning: independent factors \ge 0 of mean 1, as g_k(X_k)
     volume: P3
@@ -7465,6 +7491,8 @@ symbols:
         meaning: the k by d matrix of independent standard normal numbers of a random projection
       - scope: C4/11-stochastic-gradient
         meaning: 'a bound on the root mean square of the stochastic gradients'
+      - scope: C8/01-newton-two-body
+        meaning: the gravitational constant
   # G5 Algebraic Topology, Chapter 4
   - latex: '\tilde{X}'
     meaning: a covering space of X
@@ -7963,3 +7991,16 @@ symbols:
     meaning: the support of a module M, the primes p with M_p nonzero
     concept: module-support
     volume: A7
+  # C8 Classical Mechanics, Chapter 1
+  - latex: '\mathbf{M}'
+    meaning: the angular momentum m x x x' of a point about the origin
+    concept: angular-momentum
+    volume: C8
+  - latex: 'U_{\mathrm{eff}}'
+    meaning: the effective potential U(r) + M^2/(2 m r^2) of a central field
+    concept: effective-potential
+    volume: C8
+  - latex: '\ell'
+    meaning: the mean anomaly n(t - t_0) of an elliptic orbit
+    concept: kepler-equation
+    volume: C8

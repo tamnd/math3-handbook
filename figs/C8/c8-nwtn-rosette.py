@@ -40,7 +40,7 @@ ALT = ("Two panels. On the left a curve winds round a dot at the center many tim
 
 @figure("c8-nwtn-rosette", size=(5.3, 2.5), panels=2, alt=ALT)
 def rosette(a, b):
-    a.path([(float(x), float(y)) for x, y in PATH[:, :2]], color="accent", width=style.VECTOR)
+    a.path([(float(x), float(y)) for x, y in PATH[::10, :2]], color="accent", width=style.VECTOR)
     a.point((0, 0), color="ink", r=1.8)
     a.label((0, 2.1), r"U = -1/r - 0.05/r^2", pos="above", size="footnotesize")
     th = np.linspace(-math.pi, math.pi, 721)

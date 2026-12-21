@@ -2,15 +2,13 @@
 title: Newton's equations and the two-body problem
 ---
 
-Why do the planets move on ellipses with the sun at a focus? Kepler found the ellipses in the observations of Mars, and Newton explained them by one law of motion and one law of force. Start a body at the distance $1$ from a center that attracts it with the force $1/r^2$, and push it sideways with the speed $1.2$. A computer follows the motion step by step, and the steps fall on an ellipse, as in @fig:nwtn-opening. This chapter proves that they must.
+Why do the planets move on ellipses with the sun at a focus? Start a body at the distance $1$ from a center that attracts it with the force $1/r^2$, and push it sideways with the speed $1.2$. A computer follows the motion step by step, and the steps fall on an ellipse, as in @fig:nwtn-opening. This chapter proves that they must.
 
 ::: figure fig:nwtn-opening {fig=c8-nwtn-opening width=0.8}
 The running orbit of the chapter. A unit mass starts at $\mathbf{x}_0 = (1, 0)$ with the velocity $\mathbf{v}_0 = (0, 1.2)$ in the field $-\mathbf{x}/\lvert \mathbf{x} \rvert^3$. The dots are steps of the Runge-Kutta method. The curve is the ellipse $r = 1.44/(1 + 0.44 \cos\theta)$ with the focus $F$ at the center. The dots lie on it to $10^{-6}$.
 :::
 
-The chapter starts from Newton's equations, a system of differential equations of second order. The theorems of N4 give a unique motion for each initial position and velocity. Three quantities stay constant along every motion of a closed system: the linear momentum, the angular momentum and the total energy. In a central field the angular momentum keeps the motion in a plane and gives Kepler's law of areas. The energy then reduces the motion to one degree of freedom, a problem that N4 solved in the phase plane.
-
-Two bodies that attract each other move like one body around a fixed center. For the force $1/r^2$ a third constant appears, the Runge-Lenz vector. It points to the nearest point of the orbit, and it gives the orbit with no integration at all. Bertrand's theorem says that only two central forces close all their bounded orbits. The chapter ends with time on the orbit, through Kepler's equation and Newton's method.
+Newton's equations are a system of differential equations of second order, and N4 gives a unique motion for each initial state. In a central field the angular momentum keeps the motion in a plane, and the energy reduces it to one degree of freedom. Two bodies move like one body around a fixed center. For the force $1/r^2$ the Runge-Lenz vector gives the orbit with no integration. The chapter ends with Kepler's equation for the time on the orbit.
 
 ## Goals
 
