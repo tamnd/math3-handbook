@@ -10,7 +10,7 @@ The Gaussian is its own transform, so @thm:ftr-inversion only confirms that $(e^
 $$ e^{-|x|} = \int_{-\infty}^{\infty} \frac{2}{1 + 4\pi^2 \xi^2} \, e^{2\pi i x \xi} \, d\xi . $$ {#eq:ftr-exp-inverted}
 Put $\xi = \frac{t}{2\pi}$ and $x = -2\pi s$. The result is $\int \frac{1}{\pi(1 + t^2)} e^{-2\pi i s t} \, dt = e^{-2\pi |s|}$, the Cauchy row of @ex:ftr-four. Section 5.1 took that row from the residue theorem (@ex:res-cauchy-fourier); here it follows from the row of $e^{-|x|}$ with no contour. In general, if $f$ and $\hat f$ are integrable, then the transform of $\hat f$ is $f(-x)$ almost everywhere, so every row of the table gives a second row.
 
-The box $\chi = \mathbb{1}_{[-1/2, 1/2]}$ is different. Its transform $\frac{\sin \pi \xi}{\pi \xi}$ is not integrable, and it cannot be: by part 2 of @thm:ftr-inversion, $\chi$ would then agree almost everywhere with a continuous function. The inversion integral still converges as an improper integral. We give $\chi$ the value $\frac12$ at $\pm \frac12$.
+The box $\chi = \mathbf{1}_{[-1/2, 1/2]}$ is different. Its transform $\frac{\sin \pi \xi}{\pi \xi}$ is not integrable, and it cannot be: by part 2 of @thm:ftr-inversion, $\chi$ would then agree almost everywhere with a continuous function. The inversion integral still converges as an improper integral. We give $\chi$ the value $\frac12$ at $\pm \frac12$.
 
 ::: proposition prop:ftr-dirichlet-integral (Inversion for the box)
 For every real $x$,
@@ -76,10 +76,10 @@ For $n = 1$ this is $\frac{2}{1 + 4\pi^2 \xi^2}$. At $\xi = 0$ it is $2$, $2\pi$
 :::
 
 The second transform is that of the unit ball $B$. It needs the Bessel functions $J_\nu(z) = \sum_{k \ge 0} \frac{(-1)^k (z/2)^{2k + \nu}}{k! \, \Gamma(k + \nu + 1)}$ for $\nu > -1$ and $z > 0$. The indicator of $B$ is radial, so its transform is radial (@prop:ftr-radial). For $\xi \ne 0$,
-$$ \widehat{\mathbb{1}_B}(\xi) = |\xi|^{-n/2} J_{n/2}(2\pi |\xi|) . $$ {#eq:ftr-ball}
+$$ \widehat{\mathbf{1}_B}(\xi) = |\xi|^{-n/2} J_{n/2}(2\pi |\xi|) . $$ {#eq:ftr-ball}
 We state this without proof. Stein and Weiss derive it from the transform of a general radial function [@steinweiss1971, Chapter IV], and the facts on $J_\nu$ used here are in [@watson1922] and [@olver2026, Chapter 10].
 
-Two checks are easy. For $n = 1$, $J_{1/2}(z) = \sqrt{2/(\pi z)} \sin z$, and @eq:ftr-ball gives $\frac{\sin 2\pi \xi}{\pi \xi}$, the transform of $\mathbb{1}_{[-1, 1]}$ by part 3 of @prop:ftr-rules. As $\xi \to 0$ the first term of the series gives $\frac{\pi^{n/2}}{\Gamma(n/2 + 1)}$, the volume of $B$.
+Two checks are easy. For $n = 1$, $J_{1/2}(z) = \sqrt{2/(\pi z)} \sin z$, and @eq:ftr-ball gives $\frac{\sin 2\pi \xi}{\pi \xi}$, the transform of $\mathbf{1}_{[-1, 1]}$ by part 3 of @prop:ftr-rules. As $\xi \to 0$ the first term of the series gives $\frac{\pi^{n/2}}{\Gamma(n/2 + 1)}$, the volume of $B$.
 
 For the disc ($n = 2$) the transform at $(\rho, 0)$ is $\int_{-1}^{1} 2\sqrt{1 - x^2} \cos(2\pi \rho x) \, dx$, by integrating first along the chords $x_1 = x$. Poisson's integral for $J_1$ [@olver2026, Section 10.9] turns this into $\frac{J_1(2\pi\rho)}{\rho}$, and the Go package checks the agreement at $25$ points. @fig:ftr-ball shows this transform. Its first zero is at $\rho = \frac{j_{1,1}}{2\pi} = 0.6098$, with $j_{1,1} = 3.8317060$ the first positive zero of $J_1$. Its least value is $-0.4156$, near $\rho = 0.817$.
 

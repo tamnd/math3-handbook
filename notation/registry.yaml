@@ -2308,6 +2308,8 @@ symbols:
         meaning: the third point of the line through P and Q on a cubic
       - scope: N8
         meaning: the convolution of two integrable functions on the circle, the mean of f(theta - t) g(t) over the circle
+      - scope: N8/05-fourier-transform
+        meaning: the convolution of two integrable functions on R^n, the integral of f(x - y) g(y) dy
   - latex: '\operatorname{Cov}(.)'
     meaning: the covariance of X and Y
     concept: covariance
@@ -4690,6 +4692,8 @@ symbols:
         meaning: the Fourier coefficient of a function f on G at a representation rho, the sum of f(g) rho(g), as \hat{f}(\rho)
       - scope: N8
         meaning: the n-th Fourier coefficient of f on the circle, as \hat f(n)
+      - scope: N8/05-fourier-transform
+        meaning: the Fourier transform of f in L^1(R^n), the integral of f(x) e^{-2 pi i x.xi} dx, as \hat f(\xi)
   - latex: '\mathbf{P}(.)'
     meaning: the projective space of a vector space V, the set of its subspaces of dimension 1
     concept: projective-space
@@ -7933,6 +7937,15 @@ symbols:
   - latex: '\operatorname{Si}'
     meaning: the sine integral, Si(x) the integral of sin(t)/t from 0 to x
     concept: gibbs-phenomenon
+    volume: N8
+  # N8 Fourier Analysis, Chapter 5
+  - latex: '\mathcal{S}(.)'
+    meaning: the Schwartz space of rapidly decreasing smooth functions on R^n, as S(R^n)
+    concept: schwartz-space
+    volume: N8
+  - latex: '\check{f}'
+    meaning: the inverse Fourier transform of g, the integral of g(xi) e^{2 pi i x.xi} d xi, as \check g
+    concept: fourier-inversion-formula
     volume: N8
   # A7 Commutative Algebra, Chapter 1
   - latex: '\operatorname{Spec} .'
