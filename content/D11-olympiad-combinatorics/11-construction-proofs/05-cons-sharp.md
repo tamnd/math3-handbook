@@ -2,7 +2,7 @@
 title: When the bound and the example meet
 ---
 
-Most problems that ask for a greatest or a least value have the form of @sec:cons-bound-and-example: an argument that no object does better than some value, and an example that reaches it. In the problems of this section both halves are hard, and the example tells us which argument to look for. The construction shows where the slack is zero, and the proof of the bound must be exact at those places.
+Most problems that ask for a greatest or a least value have the form of @sec:cons-bound-and-example. In the problems of this section both halves are hard, and the example tells us which argument to look for. The construction shows where the slack is zero, and the proof of the bound must be exact at those places.
 
 ## Ninja paths
 
@@ -66,7 +66,7 @@ If $r + 1 < 2^c$, then $n + 1 = 2^c + (r + 1)$ and this is the claim for $n + 1$
 The step above also showed $M_n \ge c + 1$ for every $n$. The largest number in the last row is the most red circles on a ninja path, so some path has at least $\lfloor \log_2 n \rfloor + 1$ red circles.
 :::
 
-The example and the bound fit together with no room to spare. For the example, a short computation gives $S_n = c n + 2r + 1$ with equality for each $n$ up to 40. So each inequality in the proof is an equality for the example. The case $n = 4$ in @exr:cons-japanese-four is a small test of both halves.
+For the example, a short computation gives $S_n = c n + 2r + 1$ with equality for each $n$ up to 40. So each inequality in the proof is an equality for the example. The case $n = 4$ in @exr:cons-japanese-four is a small test of both halves.
 
 ## Stones at distance root 5
 
@@ -101,7 +101,7 @@ In each cycle, consecutive sites, and also the last and the first, are at distan
 We show that this is always possible and that each cycle gets at most one red stone. Ben places a stone only in the cycle of the red stone of the turn before. So a cycle with no red stone is empty. When Amy places the first red stone in a cycle, the opposite site is free, and Ben takes it. After that, the two sites left in the cycle are at distance $\sqrt{5}$ from the red stone, so Amy can never use them. So Amy places at most one stone in each of the 100 cycles.
 :::
 
-The two halves of the proof meet the same number in different ways. Amy uses half of the board, and Ben makes each red stone cost four sites. In @exr:cons-stones-small the same two strategies work on a smaller board.
+Amy uses half of the board, and Ben makes each red stone cost four sites. In @exr:cons-stones-small the same two strategies work on a smaller board.
 
 ::: check chk:cons-sharp
 1. In the example of @prop:cons-japanese for $n = 12$, where is the red circle of row 12?
