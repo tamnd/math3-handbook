@@ -2,7 +2,7 @@
 title: The bootstrap for prediction
 ---
 
-The bootstrap of P2 Chapter 9 draws new data sets from the data themselves. This section uses it to estimate a prediction error, shows why the plain estimate is too small, and counts the rows that a bootstrap sample leaves out.
+This section uses the bootstrap of P2 Chapter 9 to estimate a prediction error, and shows why the plain estimate is too small.
 
 ## The plain bootstrap estimate
 

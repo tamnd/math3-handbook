@@ -40,7 +40,7 @@ Cross-validation assumes that the rows are independent draws, so that a held-out
 - Time order. If the rows are measurements over time, a random fold lets the fit use the future to predict the past. Hold out blocks of time, and fit only on earlier blocks.
 - Groups. If several rows come from one patient, one car model or one wine maker, a random fold puts rows of one group on both sides. Assign whole groups to the folds.
 
-In both cases a random split gives an error estimate that is too small, for the same reason as above: the fit has seen something close to the row that it predicts.
+In both cases a random split gives too small an estimate, because the fit has seen rows close to the row that it predicts.
 
 ::: check chk:msel-pitfalls
 1. A program standardizes all 1199 training wines and then runs 10-fold cross-validation. Which rows took part in the standardization of the first fold that should not have?

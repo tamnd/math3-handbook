@@ -14,7 +14,7 @@ $$ \operatorname{Err}_{\text{in}} = \frac{1}{n} \sum_{i=1}^n E\big[(y^0_i - \hat
 The **optimism of the training error** is $\operatorname{op} = \operatorname{Err}_{\text{in}} - \overline{\operatorname{err}}$, and its mean $\omega = E\,\operatorname{op}$ over $y$ is the expected optimism.
 :::
 
-The in-sample error asks for new responses at the old points, not for new points. It is the right target when the design is fixed, as in a designed experiment, and it is a good guide for the choice of a model in general.
+The in-sample error asks for new responses at the old points, not for new points. It is the right target for a fixed design, and a good guide for the choice of a model in general.
 
 ::: theorem thm:msel-optimism (The optimism is a covariance)
 If each $\hat y_i$ has a finite second moment, then

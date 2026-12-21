@@ -18,7 +18,7 @@ C. Ambroise and G. McLachlan showed in 2002 that published error rates of classi
 
 Chapter 8 on mixture models chooses the number of components by BIC. A mixture with too many components lies on the boundary of the larger model, where the regularity conditions of @thm:msel-bic-consistent fail, so the theorem does not cover that use. Chapter 11 on kernel methods chooses the width of a kernel and the weight of the penalty with held-out data, and kernel ridge regression is a linear smoother, so @thm:msel-smoother-loocv and GCV apply to it. Chapter 12 holds back observed entries of a matrix to choose the weight of the nuclear norm.
 
-The classification of Chapter 5 uses the error rate. The ideas of this chapter carry over: the training error rate is optimistic, cross-validation estimates the test error rate, and the selection must stay inside the folds.
+For the classification of Chapter 5 the same ideas hold with the error rate as the loss.
 
 ## Other books
 

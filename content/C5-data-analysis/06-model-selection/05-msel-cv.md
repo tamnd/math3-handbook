@@ -11,7 +11,7 @@ Split the rows $1, \dots, n$ into $k$ folds of nearly equal size, and let $\kapp
 $$ \operatorname{CV} = \frac{1}{n} \sum_{i=1}^n L\big(y_i, \hat f^{-\kappa(i)}(x_i)\big) . $$ {#eq:msel-kfold}
 :::
 
-With $k = n$ each fold is one row, and CV is the leave-one-out error of P2. Each fit uses $n(k-1)/k$ rows, so CV estimates the test error of a fit to fewer rows than we have. With $k = 5$ or $k = 10$ this bias is small, and the $k$ fits cost much less than $n$ fits.
+With $k = n$ each fold is one row, and CV is the leave-one-out error of P2. Each fit uses $n(k-1)/k$ rows, so CV estimates the test error of a fit to fewer rows than we have. With $k = 5$ or $k = 10$ this bias is small, and $k$ fits cost less than $n$.
 
 ::: algorithm alg:msel-kfold (k-fold cross-validation)
 Input: the data, the number of folds $k$, a seed, and a fitting rule.

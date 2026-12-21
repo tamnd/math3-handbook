@@ -2,7 +2,7 @@
 title: The best fit is not the best model
 ---
 
-A model is for new data. This section fixes the two errors that the chapter compares, the error on the data used for the fit and the error on new data, and shows how far apart they can be.
+A model is for new data. This section defines the error on the training data and the error on new data, and shows how far apart they can be.
 
 ## Training cars and test cars
 
@@ -39,7 +39,7 @@ A fit that follows the noise of its training data, so that a simpler fit of the 
 
 ## What the rest of the chapter does
 
-The test set chose degree 2. But a test set that has chosen a model can no longer measure it honestly, as @sec:rgl-choose already noted for the wines. And often there is no test set to spare: the data are few, and every row is needed for the fit. So the rest of the chapter estimates the test error from the training data. It first asks where the error comes from (@sec:msel-bias-variance).
+The test set chose degree 2. But a test set that has chosen a model can no longer measure it honestly, as @sec:rgl-choose already noted for the wines. And often there is no test set to spare: the data are few, and every row is needed for the fit. So the rest of the chapter estimates the test error from the training data.
 
 ::: check chk:msel-opening
 1. A model predicts every car by the mean fuel economy of the training cars. Is its training error larger or smaller than that of the line?

@@ -91,7 +91,7 @@ The leave-one-out fit of $k$-nearest neighbours at $x_i$ uses the $k$ nearest ot
 The identity is a polynomial identity in three real variables, so `ring` proves it. The proof passed with the Mathlib of the handbook.
 
 ```lean
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.Ring
 
 example (y c m : ℝ) :

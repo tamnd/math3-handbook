@@ -45,7 +45,7 @@ Let the k-nearest neighbour fit at the design point $x_i$ use $x_i$ itself and i
 Prove in Lean, with Mathlib, the identity of the proof of @thm:msel-bias-variance.
 
 ```lean
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.Ring
 
 example (y c m : ℝ) :
