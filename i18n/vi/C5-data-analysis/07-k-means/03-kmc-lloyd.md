@@ -1,7 +1,7 @@
 ---
 title: "Thuật toán Lloyd"
 source: content/C5-data-analysis/07-k-means/03-kmc-lloyd.md
-source_hash: "a6d8ebf7"
+source_hash: "d0742c59"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 **Thuật toán Lloyd** bắt đầu từ các tâm $M = (m_1, \dots, m_k)$ và lặp lại hai bước. Bước gán đặt mỗi điểm vào cụm của một tâm gần nhất. Một điểm giữ nhãn cũ khi tâm cũ của nó nằm trong số các tâm gần nhất, và nếu không thì nó nhận chỉ số nhỏ nhất của một tâm gần nhất. Bước cập nhật dời mỗi tâm về trung bình của cụm của nó, và tâm của một cụm rỗng đứng yên. Thuật toán dừng khi một bước gán không đổi nhãn nào.
 :::
 
-Quy tắc khi hòa quan trọng cho chứng minh dưới đây: một điểm chỉ đổi cụm khi một tâm khác gần hơn thực sự. Tâm của một cụm rỗng đứng yên, nên nó có thể giành lại điểm ở một bước sau.
+Quy tắc khi hòa quan trọng cho chứng minh dưới đây: một điểm chỉ đổi cụm khi một tâm khác gần hơn thực sự.
 
 ::: algorithm alg:kmc-lloyd (Thuật toán Lloyd)
 1. $\ell \leftarrow$ các nhãn của phân hoạch Voronoi của các điểm theo $M$ (@def:kmc-voronoi)
@@ -23,7 +23,7 @@ Quy tắc khi hòa quan trọng cho chứng minh dưới đây: một điểm ch
 6. | $\ell \leftarrow \ell'$
 :::
 
-Mỗi bước tốn $O(nkp)$ phép toán, cho $nk$ khoảng cách trong bước gán. Hàm `Lloyd` của gói `cluster` thực hiện các dòng 1 đến 6. Nó ghi lại hàm mục tiêu sau mỗi bước cập nhật, và nó dừng sau một số bước cho trước nếu các nhãn vẫn còn thay đổi.
+Mỗi bước tốn $O(nkp)$ phép toán, cho $nk$ khoảng cách trong bước gán. Hàm `Lloyd` của gói `cluster` thực hiện các dòng 1 đến 6.
 
 ```go file=examples/C5/cluster/kmeans.go region=kmc-lloyd
 M = M0
@@ -73,7 +73,7 @@ $$ \varphi(M') = W(\mathcal{C}) + \sum_{j : C_j \ne \emptyset} |C_j| \, \lVert m
 Nếu không cụm nào rỗng, tổng này dương khi $M' \ne M$.
 :::
 
-Cận $k^n$ lớn hơn rất nhiều so với thực tế. Trên @fig:kmc-lloyd, thuật toán dừng sau bốn bước. Phép kiểm thử `TestLloydNeverIncreases` kiểm tra phần 1 trên các con chim cánh cụt và trên dữ liệu mô phỏng.
+Cận $k^n$ lớn hơn rất nhiều so với thực tế. Trên @fig:kmc-lloyd, thuật toán dừng sau bốn bước.
 
 Định lý không nói gì về chất lượng của điểm dừng. Phân hoạch cuối cùng là một điểm bất động của hai bước: mỗi cụm nằm trong ô Voronoi của trung bình của chính nó. Nhiều phân hoạch có tính chất này. Phần 3 cần giả thiết của nó. Một điểm cách đều hai tâm có thể được chuyển sang tâm kia mà không tốn chi phí, và khi đó một dịch chuyển nhỏ của tâm đó làm giảm $\varphi$ (@exr:kmc-lloyd-ties).
 
@@ -85,7 +85,7 @@ Cận $k^n$ lớn hơn rất nhiều so với thực tế. Trên @fig:kmc-lloyd,
 Thuật toán Lloyd trên 100 điểm, 25 điểm quanh mỗi góc của hình chữ nhật có các góc $(0, 0)$ và $(6, 5)$. Trái: từ điểm khởi đầu $(0, -0.5)$, $(0, 0.5)$, $(0, 5)$, $(6, 2.5)$, thuật toán dừng sau một bước tại $W = 377.35$. Hai tâm chia nhóm dưới bên trái, và một cụm chứa cả hai nhóm bên phải (các hình vuông xám). Phải: mỗi nhóm một cụm, với $W = 76.67$, giá trị nhỏ nhất mà các lần chạy tìm được. Các chấm lớn là các tâm cuối cùng.
 :::
 
-Cách chữa là bắt đầu lại. Từ 200 lần khởi đầu tại $k$ điểm phân biệt chọn đều từ dữ liệu, 133 lần chạy đạt được bốn nhóm, với $W = 76.67$. 67 lần còn lại dừng trong khoảng từ 364.21 đến 529.88. Hàm `KMeans` chạy thuật toán từ nhiều điểm khởi đầu và giữ lần chạy có $W$ nhỏ nhất. Nếu mỗi lần chạy thất bại với xác suất $67/200$, độc lập với nhau, thì cả mười lần chạy đều thất bại với xác suất $(67/200)^{10} \approx 1.8 \cdot 10^{-5}$. Phép kiểm thử `TestLloydRuns` kiểm tra các số đếm này và các con số của @fig:kmc-lloyd.
+Cách chữa là bắt đầu lại. Từ 200 lần khởi đầu tại $k$ điểm phân biệt chọn đều từ dữ liệu, 133 lần chạy đạt được bốn nhóm, với $W = 76.67$. 67 lần còn lại dừng trong khoảng từ 364.21 đến 529.88. Hàm `KMeans` chạy thuật toán từ nhiều điểm khởi đầu và giữ lần chạy có $W$ nhỏ nhất. Nếu mỗi lần chạy thất bại với xác suất $67/200$, độc lập với nhau, thì cả mười lần chạy đều thất bại với xác suất $(67/200)^{10} \approx 1.8 \cdot 10^{-5}$.
 
 Khởi động lại có hiệu quả khi một lần chạy tốt là phổ biến. Với nhiều cụm có kích thước khác nhau, một cách khởi đầu chọn đều thường đặt hai tâm vào một nhóm lớn và không tâm nào vào một nhóm nhỏ, và khi đó phần lớn các lần chạy thất bại. @sec:kmc-plusplus chọn điểm khởi đầu cẩn thận hơn.
 

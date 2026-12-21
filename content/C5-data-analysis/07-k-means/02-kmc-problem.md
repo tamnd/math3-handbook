@@ -74,9 +74,9 @@ In @fig:kmc-voronoi the centres are not the means of their cells, and moving the
 
 ## The whole problem is hard
 
-For given centres the best partition is easy to find (@prop:kmc-voronoi), and so are the best centres for a given partition (@prop:kmc-mean). The whole problem is hard. Dasgupta proved that the k-means problem with $k = 2$ is NP-hard when the dimension $p$ is part of the input [@dasgupta2008]. Aloise, Deshpande, Hansen and Popat gave a short proof of the same fact [@aloise2009]. An earlier proof by Drineas, Frieze, Kannan, Vempala and Vinay was not valid. So no program is known that finds $W_2$ in time polynomial in $n$ and $p$ for all data.
+Dasgupta proved that the k-means problem with $k = 2$ is NP-hard when the dimension $p$ is part of the input [@dasgupta2008]. Aloise, Deshpande, Hansen and Popat gave a short proof of the same fact [@aloise2009]. So no program is known that finds $W_2$ in time polynomial in $n$ and $p$ for all data.
 
-Some special cases are easy. On the line, $p = 1$, each Voronoi cell is an interval, so an optimal cluster is a run of consecutive points in sorted order. Dynamic programming over the sorted points then finds $W_k$ in $O(k n^2)$ operations. In practice, programs use the fast local search of the next section.
+Some special cases are easy. On the line, $p = 1$, each Voronoi cell is an interval, so an optimal cluster is a run of consecutive points in sorted order. Dynamic programming over the sorted points then finds $W_k$ in $O(k n^2)$ operations.
 
 ::: check chk:kmc-problem
 1. Three points on the line sit at 0, 1 and 5. Find $W$ of the partition $\{0, 1\}, \{5\}$ in two ways, by the mean and by @eq:kmc-pairs.

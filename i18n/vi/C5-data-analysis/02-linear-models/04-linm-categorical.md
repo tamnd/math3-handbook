@@ -1,7 +1,7 @@
 ---
 title: "Biến dự báo phân loại và tương tác"
 source: content/C5-data-analysis/02-linear-models/04-linm-categorical.md
-source_hash: "41071a37"
+source_hash: "01d693a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Cho một biến dự báo phân loại có $G$ mức với các biến chỉ th
 
 Phần 2 là một lời cảnh báo. Không có các biến chỉ thị, các đường thẳng gặp nhau tại gốc của $x$, mà một khối lượng không có gốc tự nhiên nào. Với các xe, mô hình này cho $\mathrm{RSS} = 7157.6$, và với khối lượng đo từ 3000 pound nó cho 7019.6. Có các biến chỉ thị thì $x d_g - c\, d_g$ vẫn ở trong không gian cột, và mô hình khớp không thay đổi.
 
-Vậy một mô hình có một tương tác giữ lại các hiệu ứng chính, tức là các cột mà nó dùng tích của chúng. Quy tắc này là thứ bậc của một mô hình. Các hệ số của các biến chỉ thị trong @eq:linm-full là các hiệu tại $x = 0$, một chiếc xe không có khối lượng. Quy tâm $x$ biến chúng thành các hiệu tại khối lượng trung bình. Phép kiểm thử `TestInteraction` kiểm tra cả hai phần trên các xe. Với hai biến dự báo dạng số, cùng quy tắc ấy vẫn đúng, và quy tâm cả hai trước khi lấy tích giữ cho số điều kiện nhỏ.
+Vậy một mô hình có một tương tác giữ lại các hiệu ứng chính, tức là các cột mà nó dùng tích của chúng. Quy tắc này là thứ bậc của một mô hình. Các hệ số của các biến chỉ thị trong @eq:linm-full là các hiệu tại $x = 0$, một chiếc xe không có khối lượng. Quy tâm $x$ biến chúng thành các hiệu tại khối lượng trung bình. Với hai biến dự báo dạng số, cùng quy tắc ấy vẫn đúng, và quy tâm cả hai trước khi lấy tích giữ cho số điều kiện nhỏ.
 
 ::: check chk:linm-categorical
 1. Mô hình đầy đủ của mức tiết kiệm nhiên liệu theo khối lượng và ba khu vực có bao nhiêu cột, và tại sao không phải bảy?

@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/C5-data-analysis/02-linear-models/notes.md
-source_hash: "2f9cd05f"
+source_hash: "2fbb0a16"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,8 +15,6 @@ Spline đi vào hồi quy qua lý thuyết xấp xỉ. Công thức truy hồi c
 P. J. Huber đặt nền móng cho thống kê vững với bài báo năm 1964 [@huber1964]. Ông tìm ước lượng vị trí tốt nhất trong trường hợp xấu nhất ở gần mô hình chuẩn, và tìm được $\rho_c$ (@exr:linm-huber). F. R. Hampel định nghĩa điểm sụp đổ trong luận án năm 1968 và trong một bài báo năm 1971 [@hampel1971], và năm 1984 P. J. Rousseeuw đề xuất các ước lượng trung vị bình phương tối thiểu và bình phương tối thiểu cắt tỉa, có điểm sụp đổ gần $1/2$ trong hồi quy [@rousseeuw1984].
 
 R. Koenker và G. Bassett định nghĩa các phân vị hồi quy năm 1978 [@koenker1978]. Phương pháp độ lệch tuyệt đối nhỏ nhất thì cũ hơn: năm 1757 R. J. Boscovich đã dùng nó để khớp một đường thẳng với các phép đo hình dạng của Trái Đất [@stigler1986].
-
-Dữ liệu là dữ liệu của Chương 1. J. R. Quinlan dùng chúng năm 1993 để kiểm tra các phương pháp dự báo mức tiết kiệm nhiên liệu [@quinlan1993].
 
 ## Đi tiếp từ đây
 

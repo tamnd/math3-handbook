@@ -20,11 +20,11 @@ A1 proved that $S$ is positive semidefinite (@thm:covariance-psd), and that its 
 $$ \bar{x} = (43.92,\ 17.15,\ 200.92,\ 4201.75), \qquad \operatorname{diag}(S) = (29.81,\ 3.90,\ 197.73,\ 643131) . $$
 The variance of the body mass is more than 3000 times that of any other column, because grams are small units. @sec:dmx-scaling returns to this.
 
-The first column of $X_c$ tells how much longer than average the bill of each bird is. A positive entry $s_{34} = 9824$ says that birds with long flippers tend to be heavy. Whether two numbers like these are comparable depends on the units, and much of this chapter is about that question.
+A positive entry $s_{34} = 9824$ says that birds with long flippers tend to be heavy.
 
 ## The nine data sets
 
-Nine public data sets run through C5, and the table below lists them. Each is a CSV file in `examples/C5/data/`, whose README records the source, the licence, the date of the copy, the changes made and a checksum of each file. The Go package `examples/C5/dataset` loads all nine, and its tests check the sizes in the table.
+Nine public data sets run through C5, and the table below lists them. Each is a CSV file in `examples/C5/data/`, whose README records the source, the licence, the date of the copy, the changes made and a checksum of each file. The Go package `examples/C5/dataset` loads all nine.
 
 | data | rows | variables | source | licence |
 | --- | --- | --- | --- | --- |

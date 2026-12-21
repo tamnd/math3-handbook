@@ -1,7 +1,7 @@
 ---
 title: "Giá trị bị thiếu"
 source: content/C5-data-analysis/01-data-as-matrices/05-dmx-missing.md
-source_hash: "d4dda6de"
+source_hash: "e014f6f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Với mã lực của Auto MPG, $m = 392$ và $n = 398$. Phương sai quan sát 
 Mã lực theo khối lượng của 398 chiếc xe của Auto MPG. Sáu chiếc xe không có mã lực được điền bằng trung bình 104.47 và nằm trên đường nét đứt. Ba chiếc nhẹ nhất trong số đó, nặng 1835, 2046 và 2320 lb, nằm phía trên gần như mọi chiếc xe có khối lượng tương tự, nên các điểm được điền này nằm lệch khỏi đám mây điểm.
 :::
 
-Các điểm được điền nằm trên một đường nằm ngang, và ba chiếc xe nhẹ nằm xa xu hướng của những chiếc xe khác. Hệ số tương quan của mã lực và khối lượng giảm từ 0.8645 xuống 0.8606. Với 6 lỗ hổng trong 398 hàng, thiệt hại là nhỏ. Với nhiều lỗ hổng, điền khuyết bằng trung bình làm các khoảng tin cậy quá hẹp và các hệ số tương quan quá yếu, và @exr:dmx-mean-imputation chỉ ra rằng trung bình là giá trị điền hằng làm co phương sai nhiều nhất.
+Hệ số tương quan của mã lực và khối lượng giảm từ 0.8645 xuống 0.8606. Với 6 lỗ hổng trong 398 hàng, thiệt hại là nhỏ. Với nhiều lỗ hổng, điền khuyết bằng trung bình làm các khoảng tin cậy quá hẹp và các hệ số tương quan quá yếu, và @exr:dmx-mean-imputation chỉ ra rằng trung bình là giá trị điền hằng làm co phương sai nhiều nhất.
 
 Một cách điền tốt hơn dùng các cột khác. Đường bình phương tối thiểu của mã lực theo khối lượng, khớp trên 392 chiếc xe đầy đủ, là $\widehat{\mathrm{hp}} = -12.18 + 0.03918 \cdot \mathrm{weight}$. Nó điền sáu lỗ hổng bằng 68.0, 100.5, 59.7, 101.6, 78.7 và 106.7, nên những chiếc Renault nhẹ nhận công suất thấp. Phép điền khuyết bằng hồi quy này đúng trung bình dưới MAR khi biết khối lượng. Nó vẫn đặt các điểm được điền trên một đường thẳng, nên nó cũng làm co độ phân tán. Chương 8 điền các lỗ hổng bằng EM, phương pháp tính đến điều này, và Chương 12 điền cả một ma trận có nhiều lỗ hổng từ giả thiết rằng nó có hạng thấp.
 

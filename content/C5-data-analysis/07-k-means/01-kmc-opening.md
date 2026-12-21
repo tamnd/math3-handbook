@@ -30,7 +30,7 @@ Cluster 3 holds all the Gentoo birds and no others. Clusters 1 and 2 split the A
 
 The means of the clusters in the original units show what the program found. Cluster 1 has the mean bill length 38.2 mm, bill depth 18.1 mm, flipper length 188.4 mm and body mass 3584.7 g. Cluster 2 has 47.5 mm, 18.8 mm, 196.9 mm and 3902.0 g, and cluster 3 has 47.5 mm, 15.0 mm, 217.2 mm and 5076.0 g. So the Gentoo birds are large, with long flippers and shallow bills. The Chinstrap birds have the long bills of the Gentoo birds and the bill depths of the Adelie birds.
 
-With $k = 2$ the same method puts all 151 Adelie and all 68 Chinstrap birds in one cluster and the 123 Gentoo birds in the other. This answer is not wrong. The Adelie and Chinstrap birds are more alike than either is like the Gentoo birds, and a coarse look sees two groups.
+With $k = 2$ the same method puts all 151 Adelie and all 68 Chinstrap birds in one cluster and the 123 Gentoo birds in the other.
 
 ::: check chk:kmc-opening
 1. Find the number of partitions of four points into two nonempty clusters, and list them for the points $a, b, c, d$.

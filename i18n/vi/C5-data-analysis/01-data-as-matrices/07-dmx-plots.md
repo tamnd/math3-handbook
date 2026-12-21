@@ -1,12 +1,12 @@
 ---
 title: "Nhìn vào dữ liệu"
 source: content/C5-data-analysis/01-data-as-matrices/07-dmx-plots.md
-source_hash: "206de566"
+source_hash: "8702bc55"
 translator: agent
 reviewed_by: ""
 ---
 
-Trước khi khớp một mô hình, ta nhìn vào dữ liệu. Một biểu đồ cho thấy các cụm, các điểm ngoại lai, các đường cong và các lỗi mã hóa mà một con số tóm tắt che giấu. J. W. Tukey đã biến việc nhìn này thành một phương pháp riêng, phân tích dữ liệu khám phá [@tukey1977]. Một màn hình có hai chiều, nên mỗi biểu đồ của một bảng có $p > 2$ cột chỉ cho thấy một phần của bảng. Mục này đưa ra ba biểu đồ cho thấy nhiều hơn một cặp cột cùng một lúc.
+Trước khi khớp một mô hình, ta nhìn vào dữ liệu. Một biểu đồ cho thấy các cụm, các điểm ngoại lai, các đường cong và các lỗi mã hóa mà một con số tóm tắt che giấu. J. W. Tukey đã biến việc nhìn này thành một phương pháp riêng, phân tích dữ liệu khám phá [@tukey1977]. Một màn hình có hai chiều, nên mỗi biểu đồ của một bảng có $p > 2$ cột chỉ cho thấy một phần của bảng.
 
 ## Ma trận biểu đồ phân tán
 
@@ -40,9 +40,9 @@ Sáu cặp có $\lvert r \rvert > 0.5$. Độ axit cố định tương quan thu
 
 ## Một biểu đồ là một phép chiếu
 
-Mỗi ô của một ma trận biểu đồ phân tán là một phép chiếu $n$ điểm của $\mathbb{R}^p$ lên một mặt phẳng tọa độ. Một phép chiếu đưa những điểm phân biệt về cùng một chỗ, và hai đối tượng cách xa nhau trong $\mathbb{R}^p$ có thể chồng lên nhau trong mọi ô. Các cụm có thể ẩn đi theo cách này. Không mặt phẳng nào cho thấy mọi thứ khi $p > 2$, nhưng có những mặt phẳng cho thấy nhiều hơn những mặt phẳng khác. Chương 3 chọn mặt phẳng giữ được nhiều phương sai nhất, tức không gian sinh bởi hai hướng chính đầu tiên (@thm:best-subspace). @sec:dmx-scaling đã chỉ ra rằng câu trả lời của nó phụ thuộc vào cách co giãn các cột.
+Mỗi ô của một ma trận biểu đồ phân tán là một phép chiếu $n$ điểm của $\mathbb{R}^p$ lên một mặt phẳng tọa độ. Một phép chiếu đưa những điểm phân biệt về cùng một chỗ, và hai đối tượng cách xa nhau trong $\mathbb{R}^p$ có thể chồng lên nhau trong mọi ô. Các cụm có thể ẩn đi theo cách này. Không mặt phẳng nào cho thấy mọi thứ khi $p > 2$, nhưng có những mặt phẳng cho thấy nhiều hơn những mặt phẳng khác. Chương 3 chọn mặt phẳng giữ được nhiều phương sai nhất, tức không gian sinh bởi hai hướng chính đầu tiên (@thm:best-subspace).
 
-Chương này đã bỏ qua nhiều điều. Cuốn sách của Tukey đưa ra biểu đồ thân và lá, biểu đồ hộp và nhiều cách biểu diễn lại một cột. Các ước lượng vững của cả một ma trận hiệp phương sai, như định thức hiệp phương sai nhỏ nhất, bảo vệ khoảng cách Mahalanobis trước các điểm ngoại lai. Điền khuyết bội điền mỗi lỗ hổng nhiều lần và nhờ đó tính đến độ bất định của giá trị điền. Dữ liệu đến dưới dạng một đồ thị, như câu lạc bộ karate, cần những công cụ khác, và Chương 9 đưa ra chúng.
+Chương này đã bỏ qua nhiều điều. Các ước lượng vững của cả một ma trận hiệp phương sai, như định thức hiệp phương sai nhỏ nhất, bảo vệ khoảng cách Mahalanobis trước các điểm ngoại lai. Điền khuyết bội điền mỗi lỗ hổng nhiều lần và nhờ đó tính đến độ bất định của giá trị điền. Dữ liệu đến dưới dạng một đồ thị, như câu lạc bộ karate, cần những công cụ khác, và Chương 9 đưa ra chúng.
 
 ::: check chk:dmx-plots
 1. Một ma trận biểu đồ phân tán của 6 cột có bao nhiêu ô bên dưới đường chéo?
