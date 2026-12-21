@@ -1,0 +1,9 @@
+key: serre1966
+type: book
+authors: [Jean-Pierre Serre]
+title: Algèbres de Lie semi-simples complexes
+publisher: W. A. Benjamin
+address: New York
+year: 1966
+open: false
+note: Short lecture notes that go from Cartan subalgebras and root systems to the theorem that builds a semisimple algebra from its Cartan matrix by generators and relations. Springer published the English translation, Complex Semisimple Lie Algebras, in 1987.
