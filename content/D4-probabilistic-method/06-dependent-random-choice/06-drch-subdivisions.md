@@ -31,7 +31,7 @@ The survey of Fox and Sudakov takes $t = \log n / (2 \log (1/\varepsilon))$, whi
 @fig:drch-subdivision-embed shows the embedding step for $k = 4$. The 1-subdivision of $K_4$ has $4 + 6 = 10$ vertices, so each pair of $U$ needs 10 common neighbors.
 
 ::: figure fig:drch-subdivision-embed {fig=d4-drch-subdivision-embed width=1}
-A graph with a set $U = \{u_1, \dots, u_4\}$ and 12 more vertices $w_1, \dots, w_{12}$, in which $u_i$ is adjacent to every $w_j$ with $j \ne i$. Each pair of $U$ has 10 common neighbors. The six pairs of $U$, in lexicographic order, take the middle vertices $w_3, w_2, w_5, w_1, w_6, w_7$, and the thick edges form the 1-subdivision of $K_4$.
+A graph with a set $U = \{u_1, \dots, u_4\}$ and 12 more vertices $w_1, \dots, w_{12}$ on the bottom row, from left to right, in which $u_i$ is adjacent to every $w_j$ with $j \ne i$. Each pair of $U$ has 10 common neighbors. The six pairs of $U$, in lexicographic order, take the middle vertices $w_3, w_2, w_5, w_1, w_6, w_7$, and the thick edges form the 1-subdivision of $K_4$.
 :::
 
 ## How good is the bound?

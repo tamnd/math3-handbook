@@ -23,7 +23,7 @@ Change @lem:drch-embedding so that every $r$ vertices of $U$ have at least $a + 
 :::
 
 ::: exercise exr:drch-kst-compare {level=2}
-For $s = 2$ and $t = 2, 3, 10$, compute three constants $c$ in bounds of the form $c \, n^{3/2}$ for $\operatorname{ex}(n, K_{2,t})$: the constant of @prop:drch-kst-again, the constant $h = 2 + t$ of @thm:drch-turan-bipartite, and the constant $\frac{1}{2} (t - 1)^{1/2}$ of @thm:tur-kst, without its linear term. Which is best?
+For $s = 2$ and $t = 2, 3, 10$, compute three constants $c$ in bounds of the form $c \, n^{3/2}$ for $\operatorname{ex}(n, K_{2,t})$. Use the constant of @prop:drch-kst-again, the constant $h = 2 + t$ of @thm:drch-turan-bipartite, and the constant $\frac{1}{2} (t - 1)^{1/2}$ of @thm:tur-kst without its linear term. Which is best?
 :::
 
 ::: exercise exr:drch-ramsey-families {level=2}

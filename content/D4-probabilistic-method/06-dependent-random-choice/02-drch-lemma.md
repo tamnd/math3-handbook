@@ -91,7 +91,7 @@ for i, v := range a {
 
 The tests use random bipartite graphs with 100 vertices in each part and ten seeds. They check that $A = N(T)$, that $U \subseteq A$, and that every pair of $U$ has at least $m$ common neighbors. A second test checks that the mean of $\lvert U \rvert$ over 40 seeds is at least @eq:drch-bipartite.
 
-@fig:drch-sizes compares the program with @eq:drch-bipartite over a range of densities. The mean of $\lvert U \rvert$ stays above the bound. The bound subtracts $\binom{n}{2} (m/n)^t$, as if every pair were bad. In these graphs few pairs are bad, so the deletion step removes almost nothing.
+@fig:drch-sizes compares a Python version of `Choose` with @eq:drch-bipartite over a range of densities. The mean of $\lvert U \rvert$ stays above the bound. The bound subtracts $\binom{n}{2} (m/n)^t$, as if every pair were bad. In these graphs few pairs are bad, so the deletion step removes almost nothing.
 
 ::: figure fig:drch-sizes {fig=d4-drch-sizes width=1}
 Random bipartite graphs with $n = 200$ vertices in each part and edge probability $p$, with $r = 2$, $m = 10$ and $t = 3$, the best $t$ for every $p$ here. The curve is the bound @eq:drch-bipartite with $e = p n^2$. The dots are the mean of $\lvert U \rvert$ over 20 runs (seeds 1 to 20), from $6.85$ at $p = 0.3$ to $104$ at $p = 0.8$.

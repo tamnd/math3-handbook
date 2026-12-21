@@ -155,7 +155,7 @@ example {V : Type*} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRe
   exact h
 ```
 
-The code was checked with Lean 4.36.0 and Mathlib. In the last statement, divide both sides by $n^{t+1}$, and write $t$ for $t + 1$. With $2e = nd$, the second statement becomes $\sum_v (d(v)/n)^t \ge d^t / n^{t-1}$. This is the step $\mathbb{E} \lvert A \rvert \ge d^t / n^{t-1}$ in the proof of @thm:drch-lemma, for $t \ge 1$.
+The code was checked with Lean 4.36.0 and Mathlib. Divide the last inequality by $n^{t+1}$, put $2e = nd$ and write $t$ for $t + 1$; it becomes $\sum_v (d(v)/n)^t \ge d^t / n^{t-1}$. This is the step $\mathbb{E} \lvert A \rvert \ge d^t / n^{t-1}$ in the proof of @thm:drch-lemma, for $t \ge 1$.
 :::
 
 ::: solution exr:drch-compute-t

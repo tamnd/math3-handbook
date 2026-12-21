@@ -138,6 +138,7 @@ func Subsets(n, r int, fn func(pos []int) bool) {
 // Choose picks t vertices of pool uniformly at random, with repetition, and takes their common neighborhood A.
 // Then it goes through the r-subsets of A in order. When an r-subset has fewer than m common neighbors and all
 // its vertices are still in the set, it removes the last of them. It returns T, A and the set U that remains.
+// It needs r >= 1, and a nonempty pool when t > 0.
 func Choose(g *Graph, pool []int, t, r, m int, rng *rand.Rand) (tset, a, u []int) {
 	// region choose
 	tset = make([]int, t)

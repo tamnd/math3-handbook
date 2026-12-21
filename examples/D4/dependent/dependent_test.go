@@ -16,13 +16,34 @@ func part(from, n int) []int {
 
 func TestSubsets(t *testing.T) {
 	count := 0
+	var prev []int
 	Subsets(6, 3, func(pos []int) bool {
 		count++
+		for i := 1; i < len(pos); i++ {
+			if pos[i-1] >= pos[i] {
+				t.Fatalf("subset %v is not increasing", pos)
+			}
+		}
+		if prev != nil && !less(prev, pos) {
+			t.Fatalf("subset %v does not come after %v", pos, prev)
+		}
+		prev = append(prev[:0], pos...)
 		return true
 	})
 	if count != 20 {
 		t.Fatalf("C(6, 3) = %d subsets, want 20", count)
 	}
+}
+
+// less reports whether p comes before q in lexicographic order. Since the subsets come in strictly increasing
+// order, they are distinct.
+func less(p, q []int) bool {
+	for i := range p {
+		if p[i] != q[i] {
+			return p[i] < q[i]
+		}
+	}
+	return false
 }
 
 func TestChooseRich(t *testing.T) {
@@ -67,24 +88,20 @@ func TestChooseRich(t *testing.T) {
 
 func TestChooseAgainstLemma(t *testing.T) {
 	// A bipartite graph with 100 vertices on each side and p = 0.7 (seed 1), with t = 3, r = 2 and m = 10.
-	// Some outcome has X - Y at least the bound, and |U| >= X - Y, so the best of 40 seeds reaches the bound.
-	// With these seeds the mean of |U| is also above the bound.
+	// The lemma bounds the mean of |A| - Z, and |U| >= |A| - Z. The test checks this bound on these seeds:
+	// the mean of |U| over 40 seeds must reach it.
 	g := RandomBipartite(100, 0.7, rand.New(rand.NewPCG(1, 2)))
 	bound := BipartiteBound(100, g.Edges(), 2, 10, 3)
 	if bound < 20 {
 		t.Fatalf("the bound %.2f is too small for a useful test", bound)
 	}
-	sum, best := 0, 0
+	sum := 0
 	for seed := uint64(1); seed <= 40; seed++ {
 		_, _, u := Choose(g, part(100, 100), 3, 2, 10, rand.New(rand.NewPCG(seed, 2)))
 		if !Rich(g, u, 2, 10) {
 			t.Fatalf("seed %d: U is not rich", seed)
 		}
 		sum += len(u)
-		best = max(best, len(u))
-	}
-	if float64(best) < bound {
-		t.Fatalf("best |U| = %d is below the bound %.2f", best, bound)
 	}
 	if mean := float64(sum) / 40; mean < bound {
 		t.Fatalf("mean |U| = %.2f is below the bound %.2f", mean, bound)

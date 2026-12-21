@@ -17,7 +17,7 @@ Let $H$ be a bipartite graph with $n$ vertices and maximum degree $\Delta \ge 1$
 $$ r(H) \le \Delta \, 2^{\Delta + 3} \, n \le 2^{2 \Delta + 3} \, n . $$
 :::
 
-The proof is due to Fox and Sudakov [@foxsudakov2009], as in [@foxsudakov2011, Theorem 6.1]. It proves a statement on dense graphs, and the color with more edges gives the theorem.
+The proof is due to Fox and Sudakov [@foxsudakov2009], as in [@foxsudakov2011, Theorem 6.1 and Corollary 6.2]. It proves a statement on dense graphs, and the color with more edges gives the theorem.
 
 ::: proof
 Write $d = \Delta$. Since $H$ has an edge, $n \ge 2$. We prove the following claim. Let $0 < \varepsilon \le 1$, and let $G$ be a graph with $N \ge 8d \, \varepsilon^{-d} n$ vertices and at least $\varepsilon \binom{N}{2}$ edges. Then $G$ contains $H$.

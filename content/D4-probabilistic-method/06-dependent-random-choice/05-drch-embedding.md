@@ -21,7 +21,7 @@ If $b_j$ has no neighbors, then $S = \emptyset$ and $N(S) = V(G)$. The proof sti
 @fig:drch-embedding shows the lemma for the 6-cycle. Here $a = b = 3$ and $r = 2$, so each pair of $U$ needs $6$ common neighbors.
 
 ::: figure fig:drch-embedding {fig=d4-drch-embedding width=1}
-(a) The 6-cycle $H$ as a bipartite graph, with $A = \{a_1, a_2, a_3\}$ and $B = \{b_1, b_2, b_3\}$. (b) A graph with a set $U = \{u_1, u_2, u_3\}$ and 8 more vertices $w_1, \dots, w_8$, in which each pair of $U$ has exactly 6 common neighbors. The map sends $a_i$ to $u_i$, and $b_1, b_2, b_3$ to $w_1, w_2, w_3$, the first unused common neighbors of the images of their neighbors.
+(a) The 6-cycle $H$ as a bipartite graph, with $A = \{a_1, a_2, a_3\}$ and $B = \{b_1, b_2, b_3\}$. (b) A graph with a set $U = \{u_1, u_2, u_3\}$ and 8 more vertices $w_1, \dots, w_8$ on the bottom row, from left to right, in which each pair of $U$ has exactly 6 common neighbors. The map sends $a_i$ to $u_i$, and $b_1, b_2, b_3$ to $w_1, w_2, w_3$, the first unused common neighbors of the images of their neighbors.
 :::
 
 ## The embedding as a program
