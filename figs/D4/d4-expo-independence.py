@@ -86,5 +86,5 @@ def independence(c):
         c.region([(k - 0.35, 0), (k + 0.35, 0), (k + 0.35, h), (k - 0.35, h)], color="series1", edge="series1",
                  width=0.5)
         c.label((k, h), "%.2f" % h, pos="above", size="footnotesize")
-    c.brace((MEAN - HALF_WIDTH, 0.95), (MEAN + HALF_WIDTH, 0.95), label=r"\mathbb{E}\,\alpha \pm 12.18",
+    c.brace((MEAN - HALF_WIDTH, 0.95), (MEAN + HALF_WIDTH, 0.95), label=r"\bar{\alpha} \pm 12.18",
             size="footnotesize")

@@ -117,6 +117,24 @@ func TestExposurePath(t *testing.T) {
 	if math.Abs((a[1]+b[1])/2-mean) > 1e-12 {
 		t.Fatalf("children %v and %v do not average to %v", a[1], b[1], mean)
 	}
+	// The marked path of ex:expo-clique-four, along the edges {1, 2}, {1, 3}, {1, 4} and {3, 4}.
+	marked, _ := NewGraph(4)
+	marked.Toggle(0, 1)
+	marked.Toggle(0, 2)
+	marked.Toggle(0, 3)
+	marked.Toggle(2, 3)
+	path, _ := ExposurePath(marked, 0.5, omega)
+	exact := []float64{151.0 / 64, 81.0 / 32, 11.0 / 4, 19.0 / 8, 11.0 / 4, 5.0 / 2, 3}
+	for i, v := range exact {
+		if math.Abs(path[i]-v) > 1e-12 {
+			t.Fatalf("marked path %v: want %v", path, exact)
+		}
+	}
+	for _, p := range []float64{-0.1, 1.1, math.NaN()} {
+		if _, err := ExposurePath(marked, p, omega); err != ErrProb {
+			t.Fatalf("p = %v: want ErrProb, got %v", p, err)
+		}
+	}
 	big, _ := NewGraph(8)
 	if _, err := ExposurePath(big, 0.5, omega); err != ErrSize {
 		t.Fatalf("8 vertices: want ErrSize, got %v", err)

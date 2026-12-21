@@ -24,6 +24,9 @@ const MaxExposure = 7
 // ErrSize is the error for a graph that is too large or has a negative size.
 var ErrSize = errors.New("martingale: number of vertices out of range")
 
+// ErrProb is the error for an edge probability outside [0, 1].
+var ErrProb = errors.New("martingale: edge probability out of range")
+
 // Graph is a simple graph on the vertices 0, ..., N-1. Bit u of Adj[v] is set when uv is an edge.
 type Graph struct {
 	N   int
@@ -191,10 +194,13 @@ func ChromaticNumber(g Graph) (int, error) {
 // region exposure
 // ExposurePath gives the edge exposure martingale X_0, ..., X_m of f for G(n, p) along the graph g, where n = g.N,
 // m = C(n, 2) and the edges come in the order of Edges: X_i is the mean of f over G(n, p) given that the first i
-// edges agree with g. The vertex exposure martingale at vertex i is X_{C(i, 2)}. It needs n <= MaxExposure.
+// edges agree with g. The vertex exposure martingale at vertex i is X_{C(i, 2)}. It needs n <= MaxExposure and 0 <= p <= 1.
 func ExposurePath(g Graph, p float64, f func(Graph) float64) ([]float64, error) {
 	if g.N < 0 || g.N > MaxExposure {
 		return nil, ErrSize
+	}
+	if !(p >= 0 && p <= 1) {
+		return nil, ErrProb
 	}
 	edges := Edges(g.N)
 	m := len(edges)

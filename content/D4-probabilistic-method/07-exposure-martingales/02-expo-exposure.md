@@ -59,10 +59,13 @@ The program needs $2^N$ values, so it stops at $n = 7$, with $N = 21$.
 ```go file=examples/D4/martingale/martingale.go region=exposure
 // ExposurePath gives the edge exposure martingale X_0, ..., X_m of f for G(n, p) along the graph g, where n = g.N,
 // m = C(n, 2) and the edges come in the order of Edges: X_i is the mean of f over G(n, p) given that the first i
-// edges agree with g. The vertex exposure martingale at vertex i is X_{C(i, 2)}. It needs n <= MaxExposure.
+// edges agree with g. The vertex exposure martingale at vertex i is X_{C(i, 2)}. It needs n <= MaxExposure and 0 <= p <= 1.
 func ExposurePath(g Graph, p float64, f func(Graph) float64) ([]float64, error) {
     if g.N < 0 || g.N > MaxExposure {
         return nil, ErrSize
+    }
+    if !(p >= 0 && p <= 1) {
+        return nil, ErrProb
     }
     edges := Edges(g.N)
     m := len(edges)
@@ -101,7 +104,7 @@ func ExposurePath(g Graph, p float64, f func(Graph) float64) ([]float64, error) 
 }
 ```
 
-The test `TestExposurePath` runs it for the clique number on $G(4, 1/2)$. It checks that the path starts at the mean, ends at $\omega$, and moves by at most 1 at each step.
+The test `TestExposurePath` runs it for the clique number on $G(4, 1/2)$. It checks that the path starts at the mean, ends at $\omega$, and moves by at most 1 at each step. It also checks the exact path of @fig:expo-exposure.
 
 ## Lipschitz functions of graphs
 

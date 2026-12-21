@@ -39,7 +39,7 @@ func Length(a []float64) int {
 }
 ```
 
-`TestKnown` checks three fixed lists, and `TestAgainstQuadratic` compares `Length` with the quadratic dynamic program on 200 random lists (seed 1). `TestOneValue` checks in 100 random cases (seed 2) that a change of one of 500 values changes the length by at most 1.
+`TestKnown` checks the identity order, the reversed order, the empty list and a list with ties, and `TestAgainstQuadratic` compares `Length` with the quadratic dynamic program on 200 random lists (seed 1). `TestOneValue` checks in 100 random cases (seed 2) that a change of one of 500 values changes the length by at most 1.
 
 ## The size of the mean
 
@@ -63,7 +63,7 @@ Vershik and Kerov [@vershik1977] and Logan and Shepp [@logan1977] proved that $\
 
 ## A window of the size $n^{1/4}$
 
-The bounded differences inequality applies to $L_n$. Let $U_1, \dots, U_n$ be independent and uniform on $[0, 1]$. Their values are distinct with probability 1, and their ranks form a uniform random permutation, so the length of a longest increasing subsequence of $U_1, \dots, U_n$ has the law of $L_n$. A change of one $U_i$ changes this length by at most 1. So @thm:expo-bounded-differences gives $\mathbb{P}(|L_n - \mathbb{E} L_n| \ge u) \le 2 e^{-2u^2/n}$. This is small only for $u$ of the size $\sqrt{n}$, the size of $L_n$ itself. Talagrand's inequality does better, because $L_n$ is certifiable.
+The bounded differences inequality applies to $L_n$. Let $U_1, \dots, U_n$ be independent and uniform on $[0, 1]$. Their values are distinct with probability 1, and their ranks form a uniform random permutation, so the length of a longest increasing subsequence of $U_1, \dots, U_n$ has the law of $L_n$. A change of one $U_i$ changes this length by at most 1. The space of the $U_i$ is not finite, but the general form [@mcdiarmid1989], or the discretization in the proof of @thm:expo-lis, gives $\mathbb{P}(|L_n - \mathbb{E} L_n| \ge u) \le 2 e^{-2u^2/n}$. This is small only for $u$ of the size $\sqrt{n}$, the size of $L_n$ itself. Talagrand's inequality does better, because $L_n$ is certifiable.
 
 ::: theorem thm:expo-lis (Concentration of the longest increasing subsequence)
 Let $n \ge 1$, let $m_n$ be the median of @prop:expo-lis-size, and let $0 < s \le n^{1/4}$. Then

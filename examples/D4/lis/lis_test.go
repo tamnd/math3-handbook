@@ -90,14 +90,15 @@ func TestScan(t *testing.T) {
 	want := []struct {
 		n            int
 		mean, median float64
-	}{{1000, 57.875, 58}, {10000, 192.2425, 192}, {100000, 621.245, 621}}
+		sd           float64
+	}{{1000, 57.875, 58, 2.52}, {10000, 192.2425, 192, 4.14}, {100000, 621.245, 621, 6.34}}
 	last := math.Inf(1)
 	for _, w := range want {
 		mean, median, sd := Stats(w.n, 400, uint64(w.n))
 		quarter, sixth := sd/math.Pow(float64(w.n), 0.25), sd/math.Pow(float64(w.n), 1.0/6)
 		t.Logf("n = %d: mean %.4f, median %.0f, sd %.2f, sd/n^(1/4) %.3f, sd/n^(1/6) %.3f", w.n, mean, median, sd,
 			quarter, sixth)
-		if math.Abs(mean-w.mean) > 0.00005 || median != w.median || quarter >= last || sixth < 0.7 || sixth > 1 {
+		if math.Abs(mean-w.mean) > 0.00005 || median != w.median || math.Abs(sd-w.sd) > 0.005 || quarter >= last || sixth < 0.7 || sixth > 1 {
 			t.Fatalf("n = %d: mean %.3f, median %v, sd/n^(1/4) %.3f, sd/n^(1/6) %.3f", w.n, mean, median, quarter,
 				sixth)
 		}

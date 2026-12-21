@@ -21,10 +21,10 @@ $$ \mathbb{P}\big( |\alpha(G) - \mathbb{E}\alpha(G)| \ge \lambda \sqrt{n - 1} \b
 The function $\alpha$ is vertex Lipschitz. Let $H$ and $H'$ agree on every pair that does not contain $v$, and let $I$ be an independent set of $H$ of size $\alpha(H)$. Then $I \setminus \{v\}$ is independent in $H'$, so $\alpha(H') \ge \alpha(H) - 1$, and by symmetry $|\alpha(H) - \alpha(H')| \le 1$. Part 2 of @cor:expo-graph-lipschitz bounds each tail by $e^{-2\lambda^2}$, and the two tails add.
 :::
 
-@fig:expo-independence shows how weak the proposition is for $p = 1/2$. The complement of $G(n, 1/2)$ is again $G(n, 1/2)$, so $\alpha(G)$ has the law of the clique number. By @thm:smm-clique-two-point of Chapter 3 it takes one of two values whp for most $n$. The proposition gives a window of the size $\sqrt{n}$ for a quantity of the size $2\log_2 n$. Its value is that it holds for every $p$.
+@fig:expo-independence shows how weak the proposition is for $p = 1/2$. The complement of $G(n, 1/2)$ is again $G(n, 1/2)$, so $\alpha(G)$ has the law of the clique number. By @thm:smm-clique-two-point of Chapter 3 it takes one of two values whp for all large $n$. The proposition gives a window of the size $\sqrt{n}$ for a quantity of the size $2\log_2 n$. Its value is that it holds for every $p$.
 
 ::: figure fig:expo-independence {fig=d4-expo-independence width=1}
-The law of the independence number $\alpha$ of $G(100, 1/2)$ from 400 samples (seed 9): 2, 306, 89 and 3 graphs have $\alpha = 8, 9, 10, 11$, and the sample mean is 9.2325. The bracket has the half width $\lambda \sqrt{99} = 12.18$ for $\lambda = 1.2239$, centered at the sample mean. Outside the same window around $\mathbb{E}\alpha$ the proposition allows probability at most 0.1.
+The law of the independence number $\alpha$ of $G(100, 1/2)$ from 400 samples (seed 9): 2, 306, 89 and 3 graphs have $\alpha = 8, 9, 10, 11$, and the sample mean is $\bar{\alpha} = 9.2325$. The bracket has the half width $\lambda \sqrt{99} = 12.18$ for $\lambda = 1.2239$, centered at the sample mean. Outside the same window around $\mathbb{E}\alpha$ the proposition allows probability at most 0.1.
 :::
 
 ## Large sets in the cube

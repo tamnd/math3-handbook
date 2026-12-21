@@ -7,7 +7,7 @@ title: Solutions
 ::: answer chk:expo-opening
 1. Here $\sqrt{n - 1} = \sqrt{399} \approx 19.97$, so the interval is $\mathbb{E}[\chi(G)] \pm 39.95$. It holds with probability at least $1 - 2e^{-2} \approx 0.729$.
 2. The mean is $\binom{400}{3} p^3$ with $p = 400^{-0.9}$, which is about $0.998$. A Poisson count with this mean is 0 with probability about $e^{-1} \approx 0.37$, so a large part of the samples should have no triangle. All 1000 samples have $\chi = 3$, so many of them need an odd cycle longer than a triangle.
-3. The step $X_i - X_{i-1}$ is the mean over the unexposed part of the difference of $f$ at two graphs that differ only at the edges of vertex $i$. Each such difference is at most 1, so their mean is at most 1.
+3. The step $Y_i - Y_{i-1}$ is the mean over the unexposed part of the difference of $f$ at two graphs that differ only at the edges of vertex $i$. Each such difference is at most 1, so their mean is at most 1.
 :::
 
 ::: answer chk:expo-exposure
@@ -84,7 +84,7 @@ If $X(y) \ge s$, choose $s$ positions with distinct values of $y$. Each $z$ that
 :::
 
 ::: solution exr:expo-lis-compute
-The test `TestScan` in `examples/D4/lis/lis_test.go` does this computation with `Stats(n, 400, n)`. The sample $k$ uses the generator `rand.NewPCG(n, k)`, so the seed is $n$. The test checks the means and medians below, that the spread divided by $n^{1/4}$ falls, and that the spread divided by $n^{1/6}$ lies between $0.7$ and $1$.
+The test `TestScan` in `examples/D4/lis/lis_test.go` does this computation with `Stats(n, 400, n)`. The sample $k$ uses the generator `rand.NewPCG(n, k)`, so the seed is $n$. The test checks the means, medians and spreads below, that the spread divided by $n^{1/4}$ falls, and that the spread divided by $n^{1/6}$ lies between $0.7$ and $1$.
 
 | $n$ | mean | median | sd | sd$/n^{1/4}$ | sd$/n^{1/6}$ |
 | --- | --- | --- | --- | --- | --- |
