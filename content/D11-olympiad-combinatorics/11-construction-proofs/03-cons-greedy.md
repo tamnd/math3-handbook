@@ -2,7 +2,7 @@
 title: Greedy choices
 ---
 
-A greedy construction makes the best choice at each step and never goes back. It is fast and easy to describe. The work is in the proof. We must show that the greedy rule never gets stuck and that its result is good enough. Sometimes the rule fails, and then a small example shows where.
+A greedy construction makes the best choice at each step and never goes back. The work is in the proof. We must show that the greedy rule never gets stuck and that its result is good enough. Sometimes the rule fails, and then a small example shows where.
 
 ## Egyptian fractions
 
@@ -48,7 +48,7 @@ $$
 \frac{5}{121} = \frac{1}{25} + \frac{1}{757} + \frac{1}{763309} + \frac{1}{873960180913} + \frac{1}{1527612795642093418846225},
 $$
 
-while $5/121 = 1/33 + 1/121 + 1/363$ uses three terms and small denominators. The greedy method proves that an expansion exists. It does not find the best one.
+while $5/121 = 1/33 + 1/121 + 1/363$ uses three terms and small denominators.
 
 The program in examples/D11/debruijn runs the method with exact fractions of any size. The rest r is a fraction a/b in lowest terms, and $\lceil b/a \rceil$ is computed as $\lfloor (b + a - 1)/a \rfloor$.
 
@@ -61,8 +61,6 @@ for r.Sign() > 0 {
     r.Sub(r, new(big.Rat).SetFrac(big.NewInt(1), n))
 }
 ```
-
-The tests run it on every fraction with a denominator up to 60. Each time the denominators increase, the sum is right, and there are at most $p$ terms.
 
 ## When greedy fails
 

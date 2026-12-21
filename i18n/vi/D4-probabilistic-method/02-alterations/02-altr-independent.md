@@ -1,12 +1,12 @@
 ---
 title: Tập độc lập
 source: content/D4-probabilistic-method/02-alterations/02-altr-independent.md
-source_hash: "3ba52f97"
+source_hash: "876d23c2"
 translator: agent
 reviewed_by: ""
 ---
 
-Một đồ thị có ít cạnh thì có một [[independent-set|tập độc lập]] lớn. Một tập đỉnh ngẫu nhiên là một khởi đầu tốt: nếu nó đủ nhỏ, nó chứa ít cạnh. Sau đó ta bỏ một đầu mút của mỗi cạnh nằm trong tập, và phần còn lại là độc lập.
+Một đồ thị có ít cạnh thì có một [[independent-set|tập độc lập]] lớn: một tập đỉnh ngẫu nhiên nhỏ chứa ít cạnh, và ta bỏ một đầu mút của mỗi cạnh đó.
 
 ::: theorem thm:altr-independent (Tập độc lập bằng phép xóa)
 Cho $G$ là một đồ thị có $n$ đỉnh và bậc trung bình $d \ge 1$. Khi đó
@@ -27,7 +27,7 @@ Một đồ thị có 16 đỉnh và 24 cạnh, nên $d = 3$. (a) Một tập ng
 
 D3 đã chứng minh một cận tốt hơn. Theo định lý Caro và Wei (@thm:tur-caro-wei),
 $$ \alpha(G) \ge \sum_{v} \frac{1}{\deg(v) + 1} \ge \frac{n}{d + 1} , $$
-và bước thứ hai là @cor:tur-independence. Với $d$ lớn, cận này gần gấp đôi cận của @thm:altr-independent. Hợp của $n/(d + 1)$ bản sao rời nhau của $K_{d + 1}$ cho thấy $n/(d + 1)$ là tốt nhất có thể. Định lý Turán (@thm:tur-turan) là cùng điều đó cho đồ thị bù. Một đồ thị không có $K_{r + 1}$ có nhiều nhất bằng số cạnh của đồ thị Turán, và đồ thị bù của đồ thị Turán là hợp của các clique.
+và bước thứ hai là @cor:tur-independence. Với $d$ lớn, cận này gần gấp đôi cận của @thm:altr-independent. Hợp của $n/(d + 1)$ bản sao rời nhau của $K_{d + 1}$ cho thấy $n/(d + 1)$ là tốt nhất có thể.
 
 Vậy tại sao lại dùng chứng minh yếu hơn? Nó chỉ cần trung bình của hai số đếm, và nó áp dụng được ở những nơi chưa biết lập luận thứ tự nào. @exr:altr-hypergraph-independent cho phiên bản với các tập ba đỉnh, và chứng minh về chu vi vòng ở @sec:altr-girth loại bỏ các chu trình theo cùng cách.
 

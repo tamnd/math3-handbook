@@ -2,7 +2,7 @@
 title: Projective planes by computer
 ---
 
-The cross product makes the projective plane easy to program. A point and a line are both a vector of three numbers, and one function computes both the join of two points and the meet of two lines. The package examples/G2/projective does this over $\mathbb{F}_p$ for a prime $p$, where each computation is exact. Over $\mathbb{Q}$ the same functions work with vectors of integers, since the cross product of two integer vectors is an integer vector.
+The cross product makes the projective plane easy to program. A point and a line are both a vector of three numbers, and one function computes both the join of two points and the meet of two lines. The package examples/G2/projective does this over $\mathbb{F}_p$ for a prime $p$, where each computation is exact.
 
 ## Join and meet
 
@@ -61,8 +61,6 @@ Each point has exactly one scaled vector. If $z \ne 0$ it is $(x, y, 1)$. If $z 
 
 The list has $p^2 + p + 1$ entries, as @thm:rpp-counts demands. The functions Points, Lines and LineOf of the package follow these steps. The lines need no separate list, since by @sec:rpp-duality a line has coordinates of the same kind as a point.
 
-The tests check, for $p = 2$, $3$, $5$ and $7$, that there are $p^2 + p + 1$ points, that each line has $p + 1$ points, and that the cross product of any two distinct points is a line through both. For $p = 2$ they check that each point lies on three lines, as in the Fano plane.
-
 ## Checking the theorems
 
 A configuration of Pappus is two lines $\ell$ and $m$, three points of $\ell$ and three points of $m$, none of them the common point. The program computes the three points $C_{ij}$ with four cross products each, and tests them with the determinant.
@@ -81,7 +79,7 @@ func (pl Plane) Pappus(a, b [3]Vec) bool {
 
 The test runs through all pairs of lines of $\mathbf{P}^2(\mathbb{F}_3)$ and $\mathbf{P}^2(\mathbb{F}_5)$, with all ordered triples of points on each. That is $2808$ configurations over $\mathbb{F}_3$ and $1674000$ over $\mathbb{F}_5$. Over $\mathbb{F}_7$ it takes the lines $z = 0$ and $y = 0$, with $44100$ configurations. Pappus's theorem holds in each. A second test checks Desargues's theorem for all pairs of triangles in perspective from the point $[0 : 0 : 1]$: $2160$ of them over $\mathbb{F}_3$ and $612000$ over $\mathbb{F}_5$.
 
-These checks prove nothing new, since @thm:rpp-desargues and @thm:rpp-pappus cover all fields. They test the program. A search of the same kind, with far more cleverness, showed that no plane of order $10$ exists [@lam1991].
+These checks prove nothing new, since @thm:rpp-desargues and @thm:rpp-pappus cover all fields. They test the program.
 
 ::: check chk:rpp-compute
 1. Scale the vector $(2, 4, 3)$ of $\mathbb{F}_5^3$ so that its last nonzero coordinate is $1$.

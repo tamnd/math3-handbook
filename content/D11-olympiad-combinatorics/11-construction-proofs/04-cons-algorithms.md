@@ -2,7 +2,7 @@
 title: Algorithms that prove existence
 ---
 
-To show that an object exists, we can describe a procedure that builds it and prove that the procedure works. The proof has the two parts of every algorithm. Each step must be allowed, and the procedure must end at the object that we want. Large numbers are no obstacle: the procedure only has to exist, and nobody has to run it.
+To show that an object exists, we can describe a procedure that builds it and prove that the procedure works. The proof has the two parts of every algorithm. Each step must be allowed, and the procedure must end at the object that we want.
 
 ## Six boxes of coins
 
@@ -58,7 +58,7 @@ Now we compare $A$ with $P_{16}$. As $2010 < 2^{11}$, we get $A < 2^{11 \cdot 20
 The number $A$ is divisible by 4, since 2010 is even and the exponent is at least 2. A type 2 move on $B_4$ removes one coin from $B_4$ and swaps the empty boxes $B_5$ and $B_6$. Use $P_{16} - A/4$ such moves to reach $(0, 0, 0, A/4, 0, 0)$. Then $A/4$ type 1 moves on $B_4$ give $(0, 0, 0, 0, A/2, 0)$, and $A/2$ type 1 moves on $B_5$ give $(0, 0, 0, 0, 0, A)$.
 :::
 
-The proof is an algorithm with two parts. The lemmas make more coins than we need, and the last part brings it down to the exact number. The coins of the first box drive the rounds of a lemma, in the same way as the counter of a loop. @exr:cons-boxes-finite shows that every sequence of moves must stop, so the large numbers come from the order of the moves and not from a process that runs forever.
+The coins of the first box drive the rounds of a lemma, in the same way as the counter of a loop. @exr:cons-boxes-finite shows that every sequence of moves must stop, so the large numbers come from the order of the moves and not from a process that runs forever.
 
 ## The cards of the magician
 
@@ -93,8 +93,6 @@ Case 1: some change $n, n + 1$ has a card $z$ of its third box with $2 \le z \le
 
 Case 2: for every change, the third box holds no card from 2 to 99. Suppose that two cards from 2 to 99 lie in different boxes. Then some change $t, t + 1$ has $2 \le t < t + 1 \le 99$, say from $X$ to $Y$, and the third box $Z$ is a subset of $\{1, 100\}$. If 1 is in $Z$, the cards 1 and 2 form a change, and its third box holds $t$ or $t + 1$, a card from 2 to 99. If 100 is in $Z$, the cards 99 and 100 form a change with the same problem. Both contradict Case 2. So the cards 2 to 99 lie in one box. The other two boxes are not empty and use only the cards 1 and 100, so one holds 1 and the other holds 100. This is one of the six placements of the second family.
 :::
-
-The figure script also counts the good placements of the cards 1 to $n$ by trying all of them, and finds 12 for each $n$ from 4 to 10. For $n = 3$ the two families coincide and there are 6.
 
 ::: check chk:cons-algorithms
 1. With only type 1 moves, why can $B_6$ never hold more than 63 coins?

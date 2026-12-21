@@ -1,0 +1,9 @@
+key: frobenius1900
+type: article
+authors: [Georg Frobenius]
+title: Über die Charaktere der symmetrischen Gruppe
+journal: Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin
+year: 1900
+pages: 516-534
+open: false
+note: In German. Computes the characters of the symmetric group, with one character for each partition of n, and gives their values as coefficients of products of power sums times a difference product.

@@ -35,7 +35,7 @@ Let $H = (V, E)$ be $k$-uniform with $|E| < 2^{k-1}$. Color each point red or bl
 $$
 \mathbb{E} X = |E| \, 2^{1-k} < 1.
 $$
-By @eq:fmm-first-moment, $P(X = 0) > 0$. So some coloring has no monochromatic edge, and $H$ has property B.
+By @eq:fmm-first-moment, $\mathbb{P}(X = 0) > 0$. So some coloring has no monochromatic edge, and $H$ has property B.
 :::
 
 The proof gives more than a coloring. A random coloring is good with probability at least $1 - |E| \, 2^{1-k}$. If we draw colorings until one is good, the number of draws has a geometric law, with the mean at most $1/(1 - |E| \, 2^{1-k})$.
@@ -75,7 +75,7 @@ Choose $k$-subsets $F_1, \dots, F_m$ of $V$, each uniform among all $\binom{v}{k
 
 Fix a coloring $\chi$ of $V$ with $a$ red points and $v - a$ blue points. A uniform $k$-subset is monochromatic under $\chi$ with probability $f(a)/\binom{v}{k}$, where $f(a) = \binom{a}{k} + \binom{v-a}{k}$. By Pascal's rule, $f(a + 1) - f(a) = \binom{a}{k-1} - \binom{v-a-1}{k-1}$. For $a < u$ we have $a \le u - 1 < u \le v - a - 1$, so $f(a + 1) \le f(a)$. Since $f(a) = f(v - a)$, the least value of $f$ is $f(u) = 2\binom{u}{k}$. So each $F_i$ is monochromatic under $\chi$ with probability at least $p$, and
 $$
-P(\text{no } F_i \text{ is monochromatic under } \chi) \le (1 - p)^m \le e^{-pm}.
+\mathbb{P}(\text{no } F_i \text{ is monochromatic under } \chi) \le (1 - p)^m \le e^{-pm}.
 $$
 There are $2^v$ colorings. By the union bound (@thm:union-bound), the probability that some coloring is good for all $F_i$ is at most $2^v e^{-pm}$. This is less than 1 when $m > v \ln 2/p$. Take $m = \lfloor v \ln 2/p \rfloor + 1$. Then some choice of $F_1, \dots, F_m$ has no good coloring. The distinct sets among them form a $k$-uniform hypergraph with at most $m$ edges and without property B, so $m(k) \le m$.
 

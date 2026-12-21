@@ -8,7 +8,7 @@ Chapter 1 colored the edges of $K_n$ at random. When the mean number of monochro
 (a) A random 2-coloring of $K_8$, with red edges solid and blue edges dashed. Two sets of four vertices span monochromatic copies of $K_4$, drawn thick. (b) One hollow vertex of each copy is removed. The coloring of the $K_6$ that remains has no monochromatic $K_4$.
 :::
 
-This repair step is the deletion method. A random object is allowed to have a few faults, and a change after the random choice removes them. The chapter uses it for Ramsey numbers, independent sets, graphs of large girth, dominating sets, crossings of drawings, incidences of points and lines, and codes. In each case the change costs a little, and the mean tells us how little.
+This repair step is the deletion method. In each section the change costs a little, and the mean tells us how little.
 
 ## Goals
 

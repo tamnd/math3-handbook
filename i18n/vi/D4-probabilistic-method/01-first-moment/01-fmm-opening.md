@@ -1,7 +1,7 @@
 ---
 title: Giải đấu không có tập thống trị nhỏ
 source: content/D4-probabilistic-method/01-first-moment/01-fmm-opening.md
-source_hash: "f9e7e99d"
+source_hash: "1b16ed46"
 translator: agent
 reviewed_by: ""
 ---
@@ -117,11 +117,11 @@ Chọn một giải đấu ngẫu nhiên trên các đấu thủ $1, \dots, n$: 
 
 Cố định $K$ và một đấu thủ $v \notin K$. Đấu thủ $v$ thắng cả $K$ với xác suất $2^{-k}$, vì biến cố này phụ thuộc vào $k$ trận giữa $v$ và $K$. Với các đấu thủ phân biệt $v, w \notin K$, các tập trận này rời nhau, nên các biến cố là độc lập. Do đó
 $$
-P(A_K) = \prod_{v \notin K} \left(1 - 2^{-k}\right) = \left(1 - 2^{-k}\right)^{n-k}.
+\mathbb{P}(A_K) = \prod_{v \notin K} \left(1 - 2^{-k}\right) = \left(1 - 2^{-k}\right)^{n-k}.
 $$
 Có $\binom{n}{k}$ tập $K$. Theo cận hợp (@thm:union-bound),
 $$
-P\Big(\bigcup_K A_K\Big) \le \sum_K P(A_K) = \binom{n}{k} \left(1 - 2^{-k}\right)^{n-k} < 1.
+\mathbb{P}\Big(\bigcup_K A_K\Big) \le \sum_K \mathbb{P}(A_K) = \binom{n}{k} \left(1 - 2^{-k}\right)^{n-k} < 1.
 $$
 Vậy với xác suất dương, không biến cố $A_K$ nào xảy ra, và có một kết quả tung đồng xu là một giải đấu có tính chất $S_k$.
 

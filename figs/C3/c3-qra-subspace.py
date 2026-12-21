@@ -37,7 +37,7 @@ def subspace(c):
     c.segment3(O, (0, 0, 1.0), color="muted", width=0.4)
     c.label((0, 0, 1.0), "e_3", pos="above", size="footnotesize")
     c.label((s, 0, 0), "e_1", pos="below", size="footnotesize")
-    c.label((0, s, 0), "e_2", pos="right", size="footnotesize")
+    c.label((0, s, 0), "e_2", pos="above right", size="footnotesize")
     for j, col in ((0, "ink"), (1, "accent")):
         tips = [X[:, j] for X in QS]
         c.arrow3(O, tips[0], color="muted")
@@ -47,4 +47,4 @@ def subspace(c):
         c.arrow3(O, tips[-1], color=col)
         if j == 1:
             c.label(tips[0], "k = 0", pos="right", size="scriptsize")
-        c.label(tips[-1], f"q_{j + 1}", pos="above right", size="footnotesize")
+        c.label(tips[-1], f"q_{j + 1}", pos="above right", size="footnotesize", halo=True)  # the dotted path ends here

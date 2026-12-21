@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- The first moment method: for a count $X$ of events, $\mathbb{E} X = \sum_i P(A_i)$ with no independence, $P(X > 0) \le \mathbb{E} X$, and $X$ takes values on both sides of its mean.
+- The first moment method: for a count $X$ of events, $\mathbb{E} X = \sum_i \mathbb{P}(A_i)$ with no independence, $\mathbb{P}(X > 0) \le \mathbb{E} X$, and $X$ takes values on both sides of its mean.
 - Erdős: a tournament on $n$ players with property $S_k$ exists when $\binom{n}{k} (1 - 2^{-k})^{n-k} < 1$, in particular when $n \ge 2k^2 2^k$. Property $S_2$ needs 7 players, and $Q_7$ has it.
 - Ramsey numbers: $k! > (k/e)^k$ sharpens Erdős's bound to $R(k,k) > (1 + o(1)) k 2^{k/2}/(e\sqrt 2)$.
 - Property B: a $k$-uniform hypergraph with fewer than $2^{k-1}$ edges has a coloring with no monochromatic edge, so $m(k) \ge 2^{k-1}$. Random edges give $m(k) < k^2 2^k$, and the Fano plane gives $m(3) = 7$.

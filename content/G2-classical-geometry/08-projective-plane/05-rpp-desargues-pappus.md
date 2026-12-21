@@ -24,7 +24,7 @@ $$(a - c) - (a - b) = b - c,$$
 so the three vectors are linearly dependent, and $P$, $Q$, $R$ lie on one line by @thm:rpp-collinear-det.
 :::
 
-The proof is almost free of computation, because a good choice of vectors does the work. @fig:rpp-desargues shows the ten points and ten lines of the configuration. Each of the ten points lies on three of the lines, and each line holds three of the points.
+@fig:rpp-desargues shows the ten points and ten lines of the configuration. Each of the ten points lies on three of the lines, and each line holds three of the points.
 
 ::: figure fig:rpp-desargues {fig=g2-rpp-desargues width=0.6}
 Desargues's theorem. The triangles $ABC$ and $A'B'C'$ are in perspective from $O$. The pairs of corresponding sides meet at $P$, $Q$ and $R$, and these points lie on one line, drawn in colour.
@@ -88,7 +88,7 @@ and on $A_j B_i$ by the same computation with $i$ and $j$ exchanged. The two lin
 Pappus's theorem. The points $A_1$, $A_2$, $A_3$ lie on one line and $B_1$, $B_2$, $B_3$ on another. The segments $A_i B_j$ and $A_j B_i$ cross at three points, and these lie on one line, drawn in colour.
 :::
 
-The computation used $s_i t_j = t_j s_i$, in the middle of the displayed identity. Pappus of Alexandria stated the theorem about the year $320$ for the real plane [@heath1921]. We call the statement of @thm:rpp-pappus **Pappus's theorem** also in other planes.
+The computation used $s_i t_j = t_j s_i$, in the middle of the displayed identity. We call the statement of @thm:rpp-pappus **Pappus's theorem** also in other planes.
 
 ::: definition def:rpp-pappian (Pappian plane)
 A projective plane is Pappian if the statement of @thm:rpp-pappus holds in it for all lines $\ell \ne m$ and all such points.
@@ -102,7 +102,7 @@ Gerhard Hessenberg proved this in 1905 with incidence only [@hessenberg1905]. We
 
 ## Coordinates that do not commute
 
-The construction of $\mathbf{P}^2(F)$ needs less than a field. A division ring is a ring in which $1 \ne 0$ and each nonzero element has an inverse, while the product need not commute. William Rowan Hamilton found the quaternions in 1844 [@hamilton1844]. They are the expressions $a + bi + cj + dk$ with real $a$, $b$, $c$, $d$, multiplied by the rules
+The construction of $\mathbf{P}^2(F)$ needs less than a field. A division ring is a ring in which $1 \ne 0$ and each nonzero element has an inverse, while the product need not commute. The quaternions are the expressions $a + bi + cj + dk$ with real $a$, $b$, $c$, $d$, multiplied by the rules
 $$i^2 = j^2 = k^2 = -1, \quad ij = k = -ji, \quad jk = i = -kj, \quad ki = j = -ik.$$
 They form a division ring in which $ij \ne ji$.
 

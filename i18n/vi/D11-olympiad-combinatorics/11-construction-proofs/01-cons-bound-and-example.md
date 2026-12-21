@@ -1,12 +1,12 @@
 ---
 title: Một cận và một ví dụ
 source: content/D11-olympiad-combinatorics/11-construction-proofs/01-cons-bound-and-example.md
-source_hash: "8ce9a866"
+source_hash: "1d3b0208"
 translator: agent
 reviewed_by: ""
 ---
 
-Một bài toán hỏi số lớn nhất có một tính chất nào đó gồm hai nửa. Giả sử câu trả lời là $N$. Cận chứng tỏ rằng không đối tượng nào có nhiều hơn $N$. Ví dụ là một đối tượng có đúng $N$. Không nửa nào là đủ nếu thiếu nửa kia. Một cận không có ví dụ có thể quá rộng rãi, và một ví dụ không có cận có thể quá nhỏ. Hai nửa thường dùng các ý tưởng khác nhau, và một lần thử có thể thất bại ở bất kỳ nửa nào.
+Một bài toán hỏi số lớn nhất có một tính chất nào đó gồm hai nửa. Giả sử câu trả lời là $N$. Cận chứng tỏ rằng không đối tượng nào có nhiều hơn $N$. Ví dụ là một đối tượng có đúng $N$. Một cận không có ví dụ có thể quá rộng rãi, và một ví dụ không có cận có thể quá nhỏ.
 
 ## Quân vua trên bàn cờ
 
@@ -52,7 +52,7 @@ Hai số kề nhau trong danh sách này chênh nhau $m$ hoặc $m - 1$. Cột �
 Bây giờ cho $n < m^2$. Giữ lại góc trên bên trái $n \times n$ của bàn cờ cho $m^2$, cùng các quân xe của nó. Một số hàng của góc này mất quân xe của chúng, và một số cột cũng vậy. Số quân xe của góc này bằng $n$ trừ số hàng trống, và cũng bằng $n$ trừ số cột trống. Vậy góc có số hàng trống bằng số cột trống. Ghép chúng thành từng cặp, và đặt một quân xe mới tại giao điểm của mỗi cặp. Kết quả là một cách đặt hòa bình $n$ quân xe. Mỗi hình vuông $m \times m$ của nó là một hình vuông $m \times m$ của bàn cờ lớn, và nó chứa một quân xe của bàn cờ lớn, mà ta đã giữ lại. Ở đây ta cần $m \le n$, điều này đúng vì $m - 1 = k \ge 1$ và $n > (m - 1)^2 \ge m - 1$.
 :::
 
-Phía bên phải của @fig:cons-opening cho thấy ví dụ với $m = 3$. Các quân xe leo lên theo các bước ba cột, và mỗi nhóm ba hàng gặp mỗi khối ba cột. Cận cho ta biết cần nhắm tới điều gì: $k$ khối của cận không bao giờ được phép trống tất cả, nên các quân xe của $m$ hàng liên tiếp bất kỳ phải được rải đều.
+Phía bên phải của @fig:cons-opening cho thấy ví dụ với $m = 3$. Các quân xe leo lên theo các bước ba cột, và mỗi nhóm ba hàng gặp mỗi khối ba cột.
 
 Trường hợp $n = m^2$ cũng cho thấy cách tìm một ví dụ. Chứng minh của cận dùng $k$ hàng liên tiếp và các khối $k$ cột. Trong một ví dụ mà cận chính xác, mọi tập $m$ hàng liên tiếp phải gặp mọi khối $m$ cột liên tiếp. Hàng và cột đóng vai trò như nhau, điều này gợi ý việc đổi chỗ $i$ và $j$.
 

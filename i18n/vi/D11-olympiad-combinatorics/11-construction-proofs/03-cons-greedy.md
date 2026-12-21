@@ -1,12 +1,12 @@
 ---
 title: Lựa chọn tham lam
 source: content/D11-olympiad-combinatorics/11-construction-proofs/03-cons-greedy.md
-source_hash: "3eca1b39"
+source_hash: "e409bc0c"
 translator: agent
 reviewed_by: ""
 ---
 
-Một phép xây dựng tham lam đưa ra lựa chọn tốt nhất ở mỗi bước và không bao giờ quay lại. Nó nhanh và dễ mô tả. Phần việc nằm ở chứng minh. Ta phải chứng tỏ rằng quy tắc tham lam không bao giờ bị kẹt và kết quả của nó đủ tốt. Đôi khi quy tắc thất bại, và khi đó một ví dụ nhỏ cho thấy chỗ thất bại.
+Một phép xây dựng tham lam đưa ra lựa chọn tốt nhất ở mỗi bước và không bao giờ quay lại. Phần việc nằm ở chứng minh. Ta phải chứng tỏ rằng quy tắc tham lam không bao giờ bị kẹt và kết quả của nó đủ tốt. Đôi khi quy tắc thất bại, và khi đó một ví dụ nhỏ cho thấy chỗ thất bại.
 
 ## Phân số Ai Cập
 
@@ -52,7 +52,7 @@ $$
 \frac{5}{121} = \frac{1}{25} + \frac{1}{757} + \frac{1}{763309} + \frac{1}{873960180913} + \frac{1}{1527612795642093418846225},
 $$
 
-trong khi $5/121 = 1/33 + 1/121 + 1/363$ dùng ba số hạng và các mẫu số nhỏ. Phương pháp tham lam chứng minh rằng một cách khai triển tồn tại. Nó không tìm ra cách tốt nhất.
+trong khi $5/121 = 1/33 + 1/121 + 1/363$ dùng ba số hạng và các mẫu số nhỏ.
 
 Chương trình trong examples/D11/debruijn chạy phương pháp với các phân số chính xác có kích thước bất kỳ. Phần còn lại r là một phân số a/b ở dạng tối giản, và $\lceil b/a \rceil$ được tính bằng $\lfloor (b + a - 1)/a \rfloor$.
 
@@ -65,8 +65,6 @@ for r.Sign() > 0 {
     r.Sub(r, new(big.Rat).SetFrac(big.NewInt(1), n))
 }
 ```
-
-Các kiểm thử chạy nó trên mọi phân số có mẫu số đến 60. Mỗi lần, các mẫu số tăng dần, tổng đúng, và có nhiều nhất $p$ số hạng.
 
 ## Khi thuật toán tham lam thất bại
 

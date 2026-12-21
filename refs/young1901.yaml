@@ -1,0 +1,12 @@
+key: young1901
+type: article
+authors: [Alfred Young]
+title: On Quantitative Substitutional Analysis
+journal: Proceedings of the London Mathematical Society
+volume: s1-33
+number: 1
+year: 1900
+pages: 97-145
+doi: 10.1112/plms/s1-33.1.97
+open: false
+note: The first paper of the series on quantitative substitutional analysis. Introduces the arrays now called Young tableaux, and builds from their rows and columns elements of the group algebra of the symmetric group.

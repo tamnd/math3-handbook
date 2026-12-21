@@ -23,11 +23,11 @@ First we find a prime $p \equiv 2 \pmod 3$ with $p > |b|$ for all $b \in B$. Let
 
 Choose $x$ uniformly from $\{1, \dots, p - 1\}$. Fix $b \in B$. Since $0 < |b| < p$, the residue of $b$ is nonzero, and $x \mapsto xb$ is a bijection of the nonzero residues modulo $p$. So the residue of $xb$ is uniform among them, and
 $$
-P(xb \bmod p \in C) = \frac{k + 1}{3k + 1} > \frac13.
+\mathbb{P}(xb \bmod p \in C) = \frac{k + 1}{3k + 1} > \frac13.
 $$
 Let $A_x = \{b \in B : xb \bmod p \in C\}$. By @eq:fmm-mean-count,
 $$
-\mathbb{E}|A_x| = \sum_{b \in B} P(xb \bmod p \in C) = n \, \frac{k + 1}{3k + 1} > \frac{n}{3},
+\mathbb{E}|A_x| = \sum_{b \in B} \mathbb{P}(xb \bmod p \in C) = n \, \frac{k + 1}{3k + 1} > \frac{n}{3},
 $$
 and by @prop:dp-first-moment some $x$ has $|A_x| \ge \mathbb{E}|A_x| > n/3$.
 

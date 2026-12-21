@@ -1,7 +1,7 @@
 ---
 title: Xây dựng bằng quy nạp
 source: content/D11-olympiad-combinatorics/11-construction-proofs/02-cons-induction.md
-source_hash: "7a58f6ee"
+source_hash: "0235446f"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ for i := 0; i < d; i++ {
 }
 ```
 
-Mã có một công thức ngắn, mà @exr:cons-gray-formula chứng minh. Lấy dạng nhị phân của $t$ và cùng dạng đó dịch đi một vị trí, rồi kết hợp chúng từng bit một: hai bit bằng nhau cho 0, và hai bit khác nhau cho 1. Kết quả là từ ở vị trí $t$ của $G_d$, đếm từ 0. F. Gray ở Phòng thí nghiệm Bell Telephone xin cấp bằng sáng chế cho mã này năm 1947 cho truyền thông điều chế xung mã, và được cấp năm 1953. Ý tưởng này còn cũ hơn.
+Mã có một công thức ngắn, mà @exr:cons-gray-formula chứng minh. Lấy dạng nhị phân của $t$ và cùng dạng đó dịch đi một vị trí, rồi kết hợp chúng từng bit một: hai bit bằng nhau cho 0, và hai bit khác nhau cho 1. Kết quả là từ ở vị trí $t$ của $G_d$, đếm từ 0.
 
 ## Các từ trên một vòng tròn
 
@@ -55,7 +55,7 @@ Một danh sách thứ hai đòi hỏi nhiều hơn. Viết $2^k$ bit quanh mộ
 Cho $k \ge 1$. Một dãy de Bruijn bậc $k$ là một dãy bit $b_1, b_2, \dots, b_{2^k}$ sao cho $2^k$ từ $b_i b_{i+1} \dots b_{i+k-1}$, với $i = 1, \dots, 2^k$, đều khác nhau. Các chỉ số được lấy theo modulo $2^k$, nên dãy được đọc quanh một vòng tròn.
 :::
 
-Thử từng bit một thì chậm, và một lựa chọn sớm có thể chặn phần cuối. Phương pháp là biến câu hỏi thành một câu hỏi về đồ thị. Đồ thị có một mũi tên cho mỗi từ độ dài $k$, và một chu trình Euler dùng mỗi mũi tên một lần.
+Thử từng bit một thì chậm, và một lựa chọn sớm có thể chặn phần cuối. Đồ thị có một mũi tên cho mỗi từ độ dài $k$, và một chu trình Euler dùng mỗi mũi tên một lần.
 
 Ta cần đồ thị có mũi tên. Một đa đồ thị có hướng có các đỉnh và các mũi tên. Mỗi mũi tên đi từ một đỉnh đến một đỉnh, có thể là chính nó, và hai mũi tên có thể nối cùng một cặp. Bậc ra của một đỉnh là số mũi tên rời khỏi nó, và bậc vào của nó là số mũi tên đi vào nó. Một khuyên cộng thêm một vào mỗi bậc. Một chu trình Euler là một hành trình khép kín dọc theo các mũi tên, theo hướng của chúng, dùng mỗi mũi tên đúng một lần. Ta gọi đa đồ thị là liên thông khi nó liên thông sau khi ta bỏ qua các hướng.
 
@@ -69,7 +69,7 @@ Chứng minh của @thm:euler-trail dùng được với một thay đổi. Ta d
 Bỏ các mũi tên của $C$. Tại mỗi đỉnh, $C$ dùng số mũi tên vào bằng số mũi tên ra, nên bậc vào vẫn bằng bậc ra. Mỗi thành phần có một mũi tên có một chu trình Euler theo quy nạp, và nó có một đỉnh chung với $C$, như trong chứng minh của @thm:euler-trail. Chèn mỗi chu trình này vào $C$ tại một đỉnh chung.
 :::
 
-Bây giờ là đồ thị cho các từ. Với $k \ge 2$, đồ thị de Bruijn $D_k$ có $2^{k-1}$ từ độ dài $k - 1$ làm đỉnh. Mỗi từ $x = x_1 x_2 \dots x_k$ độ dài $k$ là một mũi tên từ $x_1 \dots x_{k-1}$ đến $x_2 \dots x_k$. Nói cách khác: một mũi tên bỏ bit đầu tiên của một đỉnh và thêm một bit vào cuối. Phía bên trái của @fig:cons-de-bruijn cho thấy $D_3$.
+Bây giờ là đồ thị cho các từ. Với $k \ge 2$, đồ thị de Bruijn $D_k$ có $2^{k-1}$ từ độ dài $k - 1$ làm đỉnh. Mỗi từ $x = x_1 x_2 \dots x_k$ độ dài $k$ là một mũi tên từ $x_1 \dots x_{k-1}$ đến $x_2 \dots x_k$. Phía bên trái của @fig:cons-de-bruijn cho thấy $D_3$.
 
 ::: figure fig:cons-de-bruijn {fig=d11-cons-de-bruijn}
 Trái: đồ thị de Bruijn $D_3$. Các đỉnh của nó là bốn từ 2 bit, và mỗi từ 3 bit là một mũi tên từ hai bit đầu đến hai bit cuối của nó. Mỗi đỉnh có hai mũi tên ra và hai mũi tên vào. Phải: vòng tròn $00010111$. Các từ 3 bit bắt đầu tại tám vị trí, đọc theo chiều kim đồng hồ, được viết ở bên ngoài, và chúng là tám từ 3 bit.
@@ -121,7 +121,7 @@ for len(stack) > 0 {
 }
 ```
 
-Đầu ra được sinh theo thứ tự ngược, như trong D1, và chương trình đảo ngược nó. Với $k = 3$ nó trả về $01011100$. Vòng tròn trong @fig:cons-de-bruijn đọc là $00010111$, chính là cùng vòng tròn đó bắt đầu từ một vị trí khác. Các kiểm thử kiểm tra rằng $2^k$ cửa sổ đều khác nhau với mỗi $k$ đến 16.
+Đầu ra được sinh theo thứ tự ngược, như trong D1, và chương trình đảo ngược nó. Với $k = 3$ nó trả về $01011100$. Vòng tròn trong @fig:cons-de-bruijn đọc là $00010111$, chính là cùng vòng tròn đó bắt đầu từ một vị trí khác.
 
 Đồ thị $D_k$ có nhiều chu trình Euler, nên có nhiều dãy de Bruijn. Với $k = 3$, có hai dãy bắt đầu bằng $000$, cụ thể là $00010111$ và $00011101$. N. G. de Bruijn đếm chúng năm 1946 [@debruijn1946], và @exr:cons-de-bruijn-count yêu cầu tìm số đếm của ông.
 

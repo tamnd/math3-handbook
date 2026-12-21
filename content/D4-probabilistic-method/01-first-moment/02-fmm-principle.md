@@ -6,17 +6,17 @@ The proof of @thm:fmm-erdos-tournament has a pattern that this volume uses again
 
 ## Counts and their means
 
-Let $A_1, \dots, A_m$ be events in a probability space, and let $X = \mathbf{1}_{A_1} + \dots + \mathbf{1}_{A_m}$ be the number of them that occur. Each [[indicator-variable|indicator]] has the mean $\mathbb{E}\,\mathbf{1}_{A_i} = P(A_i)$. By linearity of expectation (@thm:linearity-expectation, and @thm:linearity-expectation-finite on a finite space),
+Let $A_1, \dots, A_m$ be events in a probability space, and let $X = \mathbf{1}_{A_1} + \dots + \mathbf{1}_{A_m}$ be the number of them that occur. Each [[indicator-variable|indicator]] has the mean $\mathbb{E}\,\mathbf{1}_{A_i} = \mathbb{P}(A_i)$. By linearity of expectation (@thm:linearity-expectation, and @thm:linearity-expectation-finite on a finite space),
 $$
-\mathbb{E} X = P(A_1) + \dots + P(A_m).
+\mathbb{E} X = \mathbb{P}(A_1) + \dots + \mathbb{P}(A_m).
 $$ {#eq:fmm-mean-count}
 This holds for any events, independent or not, and we never need the law of $X$.
 
 A random variable on a finite space takes a value at least its mean and a value at most its mean (@prop:dp-first-moment). The same holds on any probability space where $\mathbb{E} X$ exists. For a count we have a sharper form. A count takes its values in $\{0, 1, 2, \dots\}$, so $X > 0$ means $X \ge 1$, and Markov's inequality (@thm:markov-inequality) gives
 $$
-P(X > 0) = P(X \ge 1) \le \mathbb{E} X.
+\mathbb{P}(X > 0) = \mathbb{P}(X \ge 1) \le \mathbb{E} X.
 $$ {#eq:fmm-first-moment}
-So if $\mathbb{E} X < 1$, then $P(X = 0) > 0$, and some outcome has none of the events $A_i$. The union bound (@thm:union-bound) is @eq:fmm-first-moment for the count of the events that occur.
+So if $\mathbb{E} X < 1$, then $\mathbb{P}(X = 0) > 0$, and some outcome has none of the events $A_i$. The union bound (@thm:union-bound) is @eq:fmm-first-moment for the count of the events that occur.
 
 ::: remark rem:fmm-method
 The **first moment method** proves that an object with a property exists in four steps. First, choose a probability space of objects. Second, write the number of bad features of a random object as a sum of indicators $X$. Third, compute $\mathbb{E} X$ with @eq:fmm-mean-count. Fourth, conclude from $\mathbb{E} X < 1$ that some object has no bad feature, or from $\mathbb{E} X \ge t$ that some object has at least $t$ good features. The word "first" refers to the first moment $\mathbb{E} X$; Chapter 3 uses the second moment $\mathbb{E} X^2$.
@@ -76,6 +76,6 @@ The known values are $R(3,3) = 6$ and $R(4,4) = 18$, and $43 \le R(5,5) \le 46$.
 
 ::: check chk:fmm-principle
 1. Let $X$ count the fixed points of a random permutation of $\{1, \dots, n\}$. What is $\mathbb{E} X$?
-2. A count $X$ has $\mathbb{E} X = 0.3$. What does @eq:fmm-first-moment say about $P(X = 0)$?
+2. A count $X$ has $\mathbb{E} X = 0.3$. What does @eq:fmm-first-moment say about $\mathbb{P}(X = 0)$?
 3. What is the mean number of monochromatic triangles in a random coloring of $K_5$? Does it prove $R(3,3) > 5$?
 :::
