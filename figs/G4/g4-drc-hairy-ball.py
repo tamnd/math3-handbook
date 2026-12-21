@@ -69,7 +69,7 @@ def hairy(a, b):
             a.arrow(p, p + 0.22 * dP(u), color="series2", width=0.7)
     s.dot(NP, color="ink")
     s.draw()
-    a.label(NP, "N", pos="above", gap=3)
+    a.label(NP, "N", pos="above", gap=3, halo=True)
     b.view(-1.7, 1.7, -1.5, 1.5)
     b.circle((0, 0), 1, color="ink", width=0.9)
     for k in range(8):

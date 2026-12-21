@@ -80,5 +80,5 @@ def orthogonal(a, b):
     s.draw()
     for o, M, col, name in ((left, A, "series1", "A"), (right, D @ A, "series2", "DA")):
         for k in range(3):
-            b.label(o + 1.12 * M[:, k], rf"{name}\mathbf{{e}}_{k + 1}", pos="center", color=col, size="scriptsize")
+            b.label(o + 1.12 * M[:, k], rf"{name}\mathbf{{e}}_{k + 1}", pos="center", color=col, size="scriptsize", halo=True)
         b.point(o, r=1.0)

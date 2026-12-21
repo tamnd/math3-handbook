@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="135.87pt" viewBox="0 0 378.07 135.87">
 <!-- figure g4-dfm-opening from figs/G4/g4-dfm-opening.py, function opening; fig:dfm-opening -->
-<metadata id="m3-figure">{"name": "g4-dfm-opening", "source": "figs/G4/g4-dfm-opening.py", "function": "opening", "labels": ["fig:dfm-opening"], "sha256": "53338c8bf5c493b288b28e01e689ff45a3ce6e0ff8717c745b420d0d423978d2", "alt": "Three panels. On the left, parallel curved level lines bend across the plane, and an arrow from a point crosses two of them. In the middle, a sphere carries five small tangent squares, each with a curved arrow that turns the same way. On the right, a square divided into sixteen equal cells, each with the same counterclockwise curved arrow."}</metadata>
+<metadata id="m3-figure">{"name": "g4-dfm-opening", "source": "figs/G4/g4-dfm-opening.py", "function": "opening", "labels": ["fig:dfm-opening"], "sha256": "01b5e76f1f8e49ac3f44a8a760021b1b273c830bf6453d6050a83744e883c54b", "alt": "Three panels. On the left, parallel curved level lines bend across the plane, and an arrow from a point crosses two of them. In the middle, a sphere carries five small tangent squares, each with a curved arrow that turns the same way. On the right, a square divided into sixteen equal cells, each with the same counterclockwise curved arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -89,6 +89,7 @@
 <path fill="none" stroke-width="0.857" stroke="#b45309" stroke-miterlimit="10" d="M 3.81 0 L 1.42 0.87 L 2.23 0 L 1.42 -0.87 Z" transform="matrix(0.83, -0.553, -0.553, -0.83, 78.983, 23.336)"/>
 </g>
 <path fill="#1f2328" d="M 53.04 41.56 C 53.04 40.79 52.41 40.17 51.64 40.17 C 50.88 40.17 50.25 40.79 50.25 41.56 C 50.25 42.33 50.88 42.95 51.64 42.95 C 52.41 42.95 53.04 42.33 53.04 41.56 Z"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 48.7 43.52 L 43.19 43.52 C 42.64 43.52 42.19 43.96 42.19 44.51 L 42.19 51.3 C 42.19 51.85 42.64 52.29 43.19 52.29 L 48.7 52.29 C 49.25 52.29 49.69 51.85 49.69 51.3 L 49.69 44.51 C 49.69 43.96 49.25 43.52 48.7 43.52 Z"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="43.684" y="48.909"/>
 </g>

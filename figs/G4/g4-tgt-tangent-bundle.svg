@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.95pt" height="183.63pt" viewBox="0 0 334.95 183.63">
 <!-- figure g4-tgt-tangent-bundle from figs/G4/g4-tgt-tangent-bundle.py, function tangent_bundle; fig:tgt-tangent-bundle -->
-<metadata id="m3-figure">{"name": "g4-tgt-tangent-bundle", "source": "figs/G4/g4-tgt-tangent-bundle.py", "function": "tangent_bundle", "labels": ["fig:tgt-tangent-bundle"], "sha256": "21f5ec874d7a7edf9460ee2de598a1e63d872cdee67cd7b62ff52bcbb857591a", "alt": "Two panels. On the left, a circle in the plane with twelve tangent lines, one at each of twelve equally spaced points, and a short arrow along each line; the lines cross each other. On the right, an upright cylinder with twelve vertical lines on it, one above each point, and a wavy closed curve around the cylinder."}</metadata>
+<metadata id="m3-figure">{"name": "g4-tgt-tangent-bundle", "source": "figs/G4/g4-tgt-tangent-bundle.py", "function": "tangent_bundle", "labels": ["fig:tgt-tangent-bundle"], "sha256": "bb049f8f02cbc3b6b82297cc80389fa6f3ae58cd6e388777ca4fd129796fdf35", "alt": "Two panels. On the left, a circle in the plane with twelve tangent lines, one at each of twelve equally spaced points, and a short arrow along each line; the lines cross each other. On the right, an upright cylinder with twelve vertical lines on it, one above each point, and a wavy closed curve around the cylinder."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -359,6 +359,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="83.477" y="82.813"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 128.82 22.06 L 121.24 22.06 C 120.69 22.06 120.24 22.51 120.24 23.05 L 120.24 30.69 C 120.24 31.24 120.69 31.69 121.24 31.69 L 128.82 31.69 C 129.37 31.69 129.82 31.24 129.82 30.69 L 129.82 23.05 C 129.82 22.51 129.37 22.06 128.82 22.06 Z"/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-2-0" x="121.734" y="28.453"/>
 </g>
@@ -1460,6 +1461,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="246.533" y="159.489"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 310.79 104.58 L 302.91 104.58 C 302.36 104.58 301.92 105.02 301.92 105.57 L 301.92 112.38 C 301.92 112.93 302.36 113.37 302.91 113.37 L 310.79 113.37 C 311.34 113.37 311.79 112.93 311.79 112.38 L 311.79 105.57 C 311.79 105.02 311.34 104.58 310.79 104.58 Z"/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-3" x="303.411" y="111.861"/>
 </g>

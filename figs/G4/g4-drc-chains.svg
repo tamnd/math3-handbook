@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.29pt" height="166.37pt" viewBox="0 0 376.29 166.37">
 <!-- figure g4-drc-chains from figs/G4/g4-drc-chains.py, function chains; fig:drc-chains -->
-<metadata id="m3-figure">{"name": "g4-drc-chains", "source": "figs/G4/g4-drc-chains.py", "function": "chains", "labels": ["fig:drc-chains"], "sha256": "316bb324987d1fc211f072581ed5c31de6c70d89d5bab92f303718f259a4eb32", "alt": "Two panels. On the left, a torus with three loops: a around the hole, b around the tube, and a + b winding once each way. On the right, a square of side 2 pi with a horizontal segment a, a vertical segment b and a diagonal segment a + b, labelled with the periods 4 pi, minus 2 pi and 2 pi."}</metadata>
+<metadata id="m3-figure">{"name": "g4-drc-chains", "source": "figs/G4/g4-drc-chains.py", "function": "chains", "labels": ["fig:drc-chains"], "sha256": "6a35b4f754165b4c88e80561c3e828b2a750369ba9082aa7529f970f75284926", "alt": "Two panels. On the left, a torus with three loops: a around the hole, b around the tube, and a + b winding once each way. On the right, a square of side 2 pi with a horizontal segment a, a vertical segment b and a diagonal segment a + b, labelled with the periods 4 pi, minus 2 pi and 2 pi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -768,6 +768,7 @@
 <use xlink:href="#glyph-0-9" x="362.318" y="67.767"/>
 <use xlink:href="#glyph-0-7" x="366.472" y="67.767"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 346.23 81.22 L 312.53 81.22 C 311.98 81.22 311.54 81.66 311.54 82.21 L 311.54 88.88 C 311.54 89.43 311.98 89.87 312.53 89.87 L 346.23 89.87 C 346.78 89.87 347.22 89.43 347.22 88.88 L 347.22 82.21 C 347.22 81.66 346.78 81.22 346.23 81.22 Z"/>
 <g fill="#0d9488">
 <use xlink:href="#glyph-2-3" x="313.026" y="88.248"/>
 </g>

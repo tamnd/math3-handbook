@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.32pt" height="169.01pt" viewBox="0 0 354.32 169.01">
 <!-- figure g4-tgt-differential from figs/G4/g4-tgt-differential.py, function differential; fig:tgt-differential -->
-<metadata id="m3-figure">{"name": "g4-tgt-differential", "source": "figs/G4/g4-tgt-differential.py", "function": "differential", "labels": ["fig:tgt-differential"], "sha256": "44f786688eafbdd65c4e848afbf47f76553e04b40123cca2e935e24aa53e6986", "alt": "Two panels. On the left, a shaded sphere with a curve gamma through a point p in its lower front part, a flat square of the tangent plane at p, and an arrow along the curve at p. On the right, the plane of the stereographic chart with a dashed unit circle, the image curve, and the image arrow at the image point."}</metadata>
+<metadata id="m3-figure">{"name": "g4-tgt-differential", "source": "figs/G4/g4-tgt-differential.py", "function": "differential", "labels": ["fig:tgt-differential"], "sha256": "f505510b4bb0f7845f76e2398219f812876ea193752a5b0f9e520914de504075", "alt": "Two panels. On the left, a shaded sphere with a curve gamma through a point p in its lower front part, a flat square of the tangent plane at p, and an arrow along the curve at p. On the right, the plane of the stereographic chart with a dashed unit circle, the image curve, and the image arrow at the image point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -980,6 +980,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="83.715" y="133.987"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 115.22 92.12 L 96.63 92.12 C 96.09 92.12 95.64 92.56 95.64 93.11 L 95.64 102.7 C 95.64 103.25 96.09 103.69 96.63 103.69 L 115.22 103.69 C 115.77 103.69 116.21 103.25 116.21 102.7 L 116.21 93.11 C 116.21 92.56 115.77 92.12 115.22 92.12 Z"/>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-1" x="97.13" y="100.109"/>
 </g>
@@ -991,6 +992,7 @@
 <use xlink:href="#glyph-0-3" x="107.41" y="100.109"/>
 <use xlink:href="#glyph-0-4" x="111.555" y="100.109"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 42.6 133.74 L 37.27 133.74 C 36.72 133.74 36.28 134.18 36.28 134.73 L 36.28 141.75 C 36.28 142.3 36.72 142.74 37.27 142.74 L 42.6 142.74 C 43.15 142.74 43.59 142.3 43.59 141.75 L 43.59 134.73 C 43.59 134.18 43.15 133.74 42.6 133.74 Z"/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-1" x="37.763" y="139.163"/>
 </g>

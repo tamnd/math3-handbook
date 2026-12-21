@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.29pt" height="183.83pt" viewBox="0 0 331.29 183.83">
 <!-- figure g4-tgt-double-cover from figs/G4/g4-tgt-double-cover.py, function double_cover; fig:tgt-double-cover -->
-<metadata id="m3-figure">{"name": "g4-tgt-double-cover", "source": "figs/G4/g4-tgt-double-cover.py", "function": "double_cover", "labels": ["fig:tgt-double-cover"], "sha256": "67cb7d08718dfb7463394a87c6faafe6b0b2e646531e374e5731b687b167c8f8", "alt": "Two panels. On the left, a half transparent sphere with a small disc about a point p on its upper left front and a smaller disc about the opposite point minus p at the back, each with an arrow on its boundary circle. On the right, the plane of the affine chart with two nested closed curves about one point, the outer one from the disc at p and the inner one from the disc at minus p; their arrows turn in opposite senses."}</metadata>
+<metadata id="m3-figure">{"name": "g4-tgt-double-cover", "source": "figs/G4/g4-tgt-double-cover.py", "function": "double_cover", "labels": ["fig:tgt-double-cover"], "sha256": "a70ddb5b5fddb674a36f41394a0f9d1a827b6a63a8b7b1117e2107cb98ed5c43", "alt": "Two panels. On the left, a half transparent sphere with a small disc about a point p on its upper left front and a smaller disc about the opposite point minus p at the back, each with an arrow on its boundary circle. On the right, the plane of the affine chart with two nested closed curves about one point, the outer one from the disc at p and the inner one from the disc at minus p; their arrows turn in opposite senses."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -1555,6 +1555,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="19.79" y="49.03"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 151.05 113.43 L 139.07 113.43 C 138.52 113.43 138.07 113.88 138.07 114.43 L 138.07 121.48 C 138.07 122.04 138.52 122.48 139.07 122.48 L 151.05 122.48 C 151.61 122.48 152.05 122.04 152.05 121.48 L 152.05 114.43 C 152.05 113.88 151.61 113.43 151.05 113.43 Z"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="139.562" y="118.895"/>
 </g>

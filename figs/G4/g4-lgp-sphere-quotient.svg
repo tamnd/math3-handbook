@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.23pt" height="157.45pt" viewBox="0 0 369.23 157.45">
 <!-- figure g4-lgp-sphere-quotient from figs/G4/g4-lgp-sphere-quotient.py, function sphere_quotient; fig:lgp-sphere-quotient -->
-<metadata id="m3-figure">{"name": "g4-lgp-sphere-quotient", "source": "figs/G4/g4-lgp-sphere-quotient.py", "function": "sphere_quotient", "labels": ["fig:lgp-sphere-quotient"], "sha256": "5f25c3e44be48a533a84b799a2ff5f0a7cd564b25b8c786693f9d88a4e6fdee7", "alt": "Two panels, each a faint sphere. On the left, four small frames of three arrows stand on the sphere at four points, each with one arrow pointing straight out of the sphere. On the right, six frames stand at one point: they share the outward arrow, and their other arrows fan around it in the tangent plane."}</metadata>
+<metadata id="m3-figure">{"name": "g4-lgp-sphere-quotient", "source": "figs/G4/g4-lgp-sphere-quotient.py", "function": "sphere_quotient", "labels": ["fig:lgp-sphere-quotient"], "sha256": "2da273b2923cd3c3d26a8a83bcfcff55fb12cca033005461407ad72408763022", "alt": "Two panels, each a faint sphere. On the left, four small frames of three arrows stand on the sphere at four points, each with one arrow pointing straight out of the sphere. On the right, six frames stand at one point: they share the outward arrow, and their other arrows fan around it in the tangent plane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -1175,6 +1175,7 @@
 <path fill="#b45309" d="M 3.37 0 L 0.74 0.96 L 1.61 0 L 0.74 -0.95 Z" transform="matrix(-0.971, -0.222, -0.222, 0.971, 321.611, 50.854)"/>
 </g>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 330.88 55.32 L 325.98 55.32 C 325.43 55.32 324.98 55.77 324.98 56.32 L 324.98 60.88 C 324.98 61.43 325.43 61.87 325.98 61.87 L 330.88 61.87 C 331.43 61.87 331.87 61.43 331.87 60.88 L 331.87 56.32 C 331.87 55.77 331.43 55.32 330.88 55.32 Z"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-4-0" x="326.474" y="60.302"/>
 </g>
@@ -1187,6 +1188,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="361.927" y="42.486"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 353.39 78.41 L 341.31 78.41 C 340.76 78.41 340.32 78.86 340.32 79.41 L 340.32 86.44 C 340.32 86.99 340.76 87.43 341.31 87.43 L 353.39 87.43 C 353.94 87.43 354.39 86.99 354.39 86.44 L 354.39 79.41 C 354.39 78.86 353.94 78.41 353.39 78.41 Z"/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-0" x="341.808" y="84.475"/>
 </g>

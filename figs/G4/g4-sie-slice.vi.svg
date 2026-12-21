@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.05pt" height="128.45pt" viewBox="0 0 377.05 128.45">
 <!-- figure g4-sie-slice from figs/G4/g4-sie-slice.py, function slice_chart; fig:sie-slice -->
-<metadata id="m3-figure">{"name": "g4-sie-slice", "source": "figs/G4/g4-sie-slice.py", "function": "slice_chart", "labels": ["fig:sie-slice"], "sha256": "04113ac46e13cefe64f460aca22ea7ea8ebc62913ce86199b9ad602c401c426d", "alt": "Two panels. On the left, a unit circle drawn thick inside an annulus with a polar grid of circles and rays; one ray to the left is dashed, the cut of the chart. On the right, a long rectangle with a straight grid and a thick horizontal segment through its middle, the image of the circle."}</metadata>
+<metadata id="m3-figure">{"name": "g4-sie-slice", "source": "figs/G4/g4-sie-slice.py", "function": "slice_chart", "labels": ["fig:sie-slice"], "sha256": "1797796f1c99ca99dc5c95da985336f6008a9a3d5965637e4346ef6d1a15e8f3", "alt": "Two panels. On the left, a unit circle drawn thick inside an annulus with a polar grid of circles and rays; one ray to the left is dashed, the cut of the chart. On the right, a long rectangle with a straight grid and a thick horizontal segment through its middle, the image of the circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -53,6 +53,7 @@
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 41.05 -46.29 L 8.36 -32.74 " transform="matrix(0.996, 0, 0, -0.996, -1.578, 2.215)"/>
 <path fill="none" stroke-width="0.797" stroke="#b45309" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 39.69 -53.04 L 4.31 -53.04 " transform="matrix(0.996, 0, 0, -0.996, -1.578, 2.215)"/>
 <path fill="none" stroke-width="1.295" stroke="#1d4ed8" stroke-miterlimit="10" d="M 92.75 -53.04 C 92.75 -33.5 76.91 -17.66 57.37 -17.66 C 37.84 -17.66 22 -33.5 22 -53.04 C 22 -72.58 37.84 -88.41 57.37 -88.41 C 76.91 -88.41 92.75 -72.58 92.75 -53.04 Z M 92.75 -53.04 " transform="matrix(0.996, 0, 0, -0.996, -1.578, 2.215)"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 90.9 18.39 L 82.82 18.39 C 82.27 18.39 81.83 18.84 81.83 19.38 L 81.83 27.05 C 81.83 27.6 82.27 28.04 82.82 28.04 L 90.9 28.04 C 91.45 28.04 91.89 27.6 91.89 27.05 L 91.89 19.38 C 91.89 18.84 91.45 18.39 90.9 18.39 Z M 90.9 18.39 "/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-0" x="83.318" y="26.473"/>
 </g>

@@ -68,7 +68,7 @@ def opening(a, b, c):
         a.path([(k / 2 - y * y / 4, y) for y in ys], color="series1", width=0.7)
     a.arrow(P, P + V, color="series2", width=1.0)
     a.point(P, r=1.4)
-    a.label(P, "p", pos="below left", gap=2.5, size="footnotesize")
+    a.label(P, "p", pos="below left", gap=2.5, size="footnotesize", halo=True)
     a.label(P + 0.55 * V, "v", pos="above left", gap=3.0, color="series2", size="footnotesize", halo=True)
     s = Scene(b)
     s.surface(S, color="muted", edge="muted", width=0.05, k=(0.75, 0.92), opacity=0.6)

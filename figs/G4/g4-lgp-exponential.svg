@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.44pt" height="169.28pt" viewBox="0 0 377.44 169.28">
 <!-- figure g4-lgp-exponential from figs/G4/g4-lgp-exponential.py, function exponential; fig:lgp-exponential -->
-<metadata id="m3-figure">{"name": "g4-lgp-exponential", "source": "figs/G4/g4-lgp-exponential.py", "function": "exponential", "labels": ["fig:lgp-exponential"], "sha256": "68f92aed5b52094a7b8aa27cd584581a0f82fe3d922ea2fd567f8a66cf29485f", "alt": "Two panels, each a ball drawn by three circles. On the left, three diameters through the centre, each with an arrow. On the right, one diameter: an arrow runs from the centre to the surface, a dotted arc outside the ball jumps to the opposite point, and a second arrow runs from there back to the centre."}</metadata>
+<metadata id="m3-figure">{"name": "g4-lgp-exponential", "source": "figs/G4/g4-lgp-exponential.py", "function": "exponential", "labels": ["fig:lgp-exponential"], "sha256": "9597ed95ac20bcae1c3b1abfd191a416cf171b7bd811fa43e1002c06a8b3e5ad", "alt": "Two panels, each a ball drawn by three circles. On the left, three diameters through the centre, each with an arrow. On the right, one diameter: an arrow runs from the centre to the surface, a dotted arc outside the ball jumps to the opposite point, and a second arrow runs from there back to the centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -461,6 +461,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="96.59" y="83.792"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 178.09 73.63 L 160.45 73.63 C 159.9 73.63 159.46 74.08 159.46 74.62 L 159.46 80.16 C 159.46 80.71 159.9 81.16 160.45 81.16 L 178.09 81.16 C 178.64 81.16 179.08 80.71 179.08 80.16 L 179.08 74.62 C 179.08 74.08 178.64 73.63 178.09 73.63 Z"/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-1" x="160.947" y="79.573"/>
 </g>
@@ -470,6 +471,7 @@
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-3" x="172.899" y="79.573"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 26.28 69.71 L 3.5 69.71 C 2.95 69.71 2.5 70.15 2.5 70.7 L 2.5 76.24 C 2.5 76.79 2.95 77.23 3.5 77.23 L 26.28 77.23 C 26.83 77.23 27.27 76.79 27.27 76.24 L 27.27 70.7 C 27.27 70.15 26.83 69.71 26.28 69.71 Z"/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-1" x="3.993" y="75.649"/>
 </g>

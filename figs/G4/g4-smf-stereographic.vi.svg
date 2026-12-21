@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.42pt" height="142.71pt" viewBox="0 0 377.42 142.71">
 <!-- figure g4-smf-stereographic from figs/G4/g4-smf-stereographic.py, function stereo; fig:smf-stereographic -->
-<metadata id="m3-figure">{"name": "g4-smf-stereographic", "source": "figs/G4/g4-smf-stereographic.py", "function": "stereo", "labels": ["fig:smf-stereographic"], "sha256": "c65aab2a45d09702cc3b058c6d1b7b12502e38dccb72261085174de237e173e5", "alt": "Two panels. On the left, a pale sphere sits on a grey square of the plane through its equator. A line from the north pole N passes through a point p of the sphere and meets the plane at the point phi N of p; a line from the south pole S through p meets the plane at phi S of p, nearer the centre. On the right, the same in a section: a unit circle, a horizontal axis, the poles N and S, and the two lines through p, which meet the axis at the distances r and 1 over r from the centre."}</metadata>
+<metadata id="m3-figure">{"name": "g4-smf-stereographic", "source": "figs/G4/g4-smf-stereographic.py", "function": "stereo", "labels": ["fig:smf-stereographic"], "sha256": "bd7b5f1ee03ced014a01977542b86b3255ae99aa52864546ddee3cb9bf91b095", "alt": "Two panels. On the left, a pale sphere sits on a grey square of the plane through its equator. A line from the north pole N passes through a point p of the sphere and meets the plane at the point phi N of p; a line from the south pole S through p meets the plane at phi S of p, nearer the centre. On the right, the same in a section: a unit circle, a horizontal axis, the poles N and S, and the two lines through p, which meet the axis at the distances r and 1 over r from the centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -783,6 +783,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="95.771" y="98.883"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 132.24 33.37 L 126.16 33.37 C 125.62 33.37 125.17 33.81 125.17 34.36 L 125.17 41.88 C 125.17 42.43 125.62 42.87 126.16 42.87 L 132.24 42.87 C 132.79 42.87 133.23 42.43 133.23 41.88 L 133.23 34.36 C 133.23 33.81 132.79 33.37 132.24 33.37 Z"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="126.662" y="39.252"/>
 </g>
@@ -848,6 +849,7 @@
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-6" x="353.632" y="68.323"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 296.38 62.9 L 283.13 62.9 C 282.58 62.9 282.14 63.35 282.14 63.9 L 282.14 73.29 C 282.14 73.84 282.58 74.28 283.13 74.28 L 296.38 74.28 C 296.93 74.28 297.38 73.84 297.38 73.29 L 297.38 63.9 C 297.38 63.35 296.93 62.9 296.38 62.9 Z"/>
 <g fill="#0d9488">
 <use xlink:href="#glyph-0-7" x="283.628" y="70.918"/>
 <use xlink:href="#glyph-0-8" x="287.789" y="70.918"/>

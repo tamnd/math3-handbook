@@ -55,7 +55,7 @@ def tangent_bundle(a, b):
         a.point(p)
     a.label((0, 0), "S^1", pos="center")
     a.label((math.cos(TH[1]), math.sin(TH[1])) + 0.45 * dtheta(TH[1]), r"\partial_\theta", pos="above right",
-            color="series1", size="footnotesize")
+            color="series1", size="footnotesize", halo=True)
     s = Scene(b)
     s.surface(C, color="series4", edge="series4", width=0.05, k=(0.35, 0.85), opacity=0.55)
     for t in TH:
@@ -66,4 +66,4 @@ def tangent_bundle(a, b):
     s.draw()
     b.label((1.0, 0, H), r"T_pS^1", pos="above", size="footnotesize")
     b.label((math.cos(-1.9), math.sin(-1.9), -H), r"S^1 \times \mathbb{R}", pos="below")
-    b.label((math.cos(-0.6), math.sin(-0.6), f(-0.6)), "X", pos="right", color="series1")
+    b.label((math.cos(-0.6), math.sin(-0.6), f(-0.6)), "X", pos="right", color="series1", halo=True)

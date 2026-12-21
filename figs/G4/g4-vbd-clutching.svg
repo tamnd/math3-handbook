@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.59pt" height="162.38pt" viewBox="0 0 336.59 162.38">
 <!-- figure g4-vbd-clutching from figs/G4/g4-vbd-clutching.py, function clutching; fig:vbd-clutching -->
-<metadata id="m3-figure">{"name": "g4-vbd-clutching", "source": "figs/G4/g4-vbd-clutching.py", "function": "clutching", "labels": ["fig:vbd-clutching"], "sha256": "43e976da1c41b769902bddfa9678e820ea34480d592f2668677ef0806e55cfff", "alt": "Two panels. On the left, a sphere with its equator and, at twelve points of the equator, a blue arrow and an orange arrow; both lie along the sphere and point up and down along it in opposite ways at most points. On the right, a circle with an arrow at each of twelve points; going once round the circle, the arrows turn round twice."}</metadata>
+<metadata id="m3-figure">{"name": "g4-vbd-clutching", "source": "figs/G4/g4-vbd-clutching.py", "function": "clutching", "labels": ["fig:vbd-clutching"], "sha256": "3a49788377ff7a06411465e7c97c4628baa53ce147da2e71d7a41efde943b3bd", "alt": "Two panels. On the left, a sphere with its equator and, at twelve points of the equator, a blue arrow and an orange arrow; both lie along the sphere and point up and down along it in opposite ways at most points. On the right, a circle with an arrow at each of twelve points; going once round the circle, the arrows turn round twice."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -1662,9 +1662,11 @@
 <path fill="#1d4ed8" stroke-width="0.794" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.31 -0.81 Z" transform="matrix(0.878, -0.471, -0.471, -0.878, 82.071, 86.012)"/>
 </g>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 68.98 5.43 L 61.51 5.43 C 60.96 5.43 60.52 5.88 60.52 6.42 L 60.52 12.63 C 60.52 13.18 60.96 13.62 61.51 13.62 L 68.98 13.62 C 69.53 13.62 69.97 13.18 69.97 12.63 L 69.97 6.42 C 69.97 5.88 69.53 5.43 68.98 5.43 Z"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="62.006" y="12.055"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 67.66 130.62 L 62.84 130.62 C 62.29 130.62 61.84 131.06 61.84 131.61 L 61.84 137.91 C 61.84 138.46 62.29 138.9 62.84 138.9 L 67.66 138.9 C 68.2 138.9 68.65 138.46 68.65 137.91 L 68.65 131.61 C 68.65 131.06 68.2 130.62 67.66 130.62 Z"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="63.332" y="137.332"/>
 </g>

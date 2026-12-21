@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.59pt" height="157.73pt" viewBox="0 0 290.59 157.73">
 <!-- figure g4-smf-projective from figs/G4/g4-smf-projective.py, function projective; fig:smf-projective -->
-<metadata id="m3-figure">{"name": "g4-smf-projective", "source": "figs/G4/g4-smf-projective.py", "function": "projective", "labels": ["fig:smf-projective"], "sha256": "593cb36dad0982277babcc88ba4a9729992e4c28a54fdbfa05c60b86292ca065", "alt": "A view in space of the coordinate axes and three small squares: a piece of the plane x equals 1, a piece of y equals 1 and a piece of z equals 1. A line l through the origin crosses all three squares, and a dot marks each crossing. A dashed line l prime through the origin lies in the plane x equals 0."}</metadata>
+<metadata id="m3-figure">{"name": "g4-smf-projective", "source": "figs/G4/g4-smf-projective.py", "function": "projective", "labels": ["fig:smf-projective"], "sha256": "1f32d894281f09d145b980e661062403ad5216282e10b6f9570c996f424fe8ac", "alt": "A view in space of the coordinate axes and three small squares: a piece of the plane x equals 1, a piece of y equals 1 and a piece of z equals 1. A line l through the origin crosses all three squares, and a dot marks each crossing. A dashed line l prime through the origin lies in the plane x equals 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -91,6 +91,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="230.47" y="22.281"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 151.34 61.02 L 132.4 61.02 C 131.85 61.02 131.41 61.47 131.41 62.02 L 131.41 68.48 C 131.41 69.02 131.85 69.47 132.4 69.47 L 151.34 69.47 C 151.89 69.47 152.34 69.02 152.34 68.48 L 152.34 62.02 C 152.34 61.47 151.89 61.02 151.34 61.02 Z M 151.34 61.02 "/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-2-0" x="132.898" y="67.96"/>
 </g>

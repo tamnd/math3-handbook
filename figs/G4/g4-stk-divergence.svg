@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.21pt" height="138.5pt" viewBox="0 0 377.21 138.5">
 <!-- figure g4-stk-divergence from figs/G4/g4-stk-divergence.py, function divergence; fig:stk-divergence -->
-<metadata id="m3-figure">{"name": "g4-stk-divergence", "source": "figs/G4/g4-stk-divergence.py", "function": "divergence", "labels": ["fig:stk-divergence"], "sha256": "e916ffb77a3fb75c9fb177d5eb597df7cabb183c6c805a87cfb2515d261d1a59", "alt": "Three panels. On the left, a sphere with arrows that run from the south pole up to the north pole, and a darker cap at the top bounded by a circle. In the middle, a falling straight line, the graph of minus two z. On the right, a curve that dips to minus two pi at zero, with dots on the curve and a mark at 0.3."}</metadata>
+<metadata id="m3-figure">{"name": "g4-stk-divergence", "source": "figs/G4/g4-stk-divergence.py", "function": "divergence", "labels": ["fig:stk-divergence"], "sha256": "240bb23476484fc87f4af0d16037d5af838bab527cddbc3071cf522c1690ed69", "alt": "Three panels. On the left, a sphere with arrows that run from the south pole up to the north pole, and a darker cap at the top bounded by a circle. In the middle, a falling straight line, the graph of minus two z. On the right, a curve that dips to minus two pi at zero, with dots on the curve and a mark at 0.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -928,26 +928,32 @@
 <path d="M 358.17 41.21 C 358.17 40.39 357.5 39.72 356.68 39.72 C 355.86 39.72 355.2 40.39 355.2 41.21 C 355.2 42.03 355.86 42.7 356.68 42.7 C 357.5 42.7 358.17 42.03 358.17 41.21 Z"/>
 </g>
 <path fill="#1f2328" d="M 332.6 103.29 C 332.6 102.3 331.8 101.5 330.81 101.5 C 329.82 101.5 329.02 102.3 329.02 103.29 C 329.02 104.28 329.82 105.08 330.81 105.08 C 331.8 105.08 332.6 104.28 332.6 103.29 Z"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 371.34 26.44 L 366.95 26.44 C 366.4 26.44 365.96 26.88 365.96 27.43 L 365.96 32.43 C 365.96 32.98 366.4 33.43 366.95 33.43 L 371.34 33.43 C 371.89 33.43 372.33 32.98 372.33 32.43 L 372.33 27.43 C 372.33 26.88 371.89 26.44 371.34 26.44 Z"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="367.446" y="31.849"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 279.66 27.6 L 269.83 27.6 C 269.28 27.6 268.84 28.04 268.84 28.59 L 268.84 34.43 C 268.84 34.97 269.28 35.42 269.83 35.42 L 279.66 35.42 C 280.21 35.42 280.65 34.97 280.65 34.43 L 280.65 28.59 C 280.65 28.04 280.21 27.6 279.66 27.6 Z"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="270.326" y="33.914"/>
 <use xlink:href="#glyph-2-1" x="275.472" y="33.914"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 335.88 27.6 L 325.75 27.6 C 325.2 27.6 324.75 28.04 324.75 28.59 L 324.75 34.5 C 324.75 35.05 325.2 35.5 325.75 35.5 L 335.88 35.5 C 336.42 35.5 336.87 35.05 336.87 34.5 L 336.87 28.59 C 336.87 28.04 336.42 27.6 335.88 27.6 Z"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-3" x="326.245" y="33.93"/>
 <use xlink:href="#glyph-2-5" x="329.938" y="33.93"/>
 <use xlink:href="#glyph-2-6" x="331.685" y="33.93"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 363.32 27.6 L 358.63 27.6 C 358.09 27.6 357.64 28.04 357.64 28.59 L 357.64 34.43 C 357.64 34.97 358.09 35.42 358.63 35.42 L 363.32 35.42 C 363.87 35.42 364.31 34.97 364.31 34.43 L 364.31 28.59 C 364.31 28.04 363.87 27.6 363.32 27.6 Z"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="359.131" y="33.914"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 314.11 107.1 L 299.59 107.1 C 299.04 107.1 298.6 107.54 298.6 108.09 L 298.6 114.02 C 298.6 114.57 299.04 115.02 299.59 115.02 L 314.11 115.02 C 314.66 115.02 315.11 114.57 315.11 114.02 L 315.11 108.09 C 315.11 107.54 314.66 107.1 314.11 107.1 Z"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="300.085" y="113.434"/>
 <use xlink:href="#glyph-2-2" x="305.231" y="113.434"/>
 <use xlink:href="#glyph-2-7" x="308.924" y="113.434"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 314.85 26.86 L 310.16 26.86 C 309.61 26.86 309.17 27.3 309.17 27.86 L 309.17 33.77 C 309.17 34.32 309.61 34.77 310.16 34.77 L 314.85 34.77 C 315.39 34.77 315.84 34.32 315.84 33.77 L 315.84 27.86 C 315.84 27.3 315.39 26.86 314.85 26.86 Z"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-3" x="310.659" y="33.195"/>
 </g>
