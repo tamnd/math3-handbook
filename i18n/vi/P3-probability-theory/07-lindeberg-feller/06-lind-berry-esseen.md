@@ -1,7 +1,7 @@
 ---
 title: Định lý Berry-Esseen
 source: content/P3-probability-theory/07-lindeberg-feller/06-lind-berry-esseen.md
-source_hash: "6ad18c86"
+source_hash: "bf4b070c"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,8 +61,6 @@ $$ \eta_T \ge \Delta_T(x_1) \ge \Big( \frac{\eta}{2} - \varepsilon \Big)(1 - q) 
 Vì $1 - \cos Ty \le 2$, $q \le 2 \int_h^\infty \frac{2}{\pi T y^2} \, dy = \frac{4}{\pi T h}$, và $\frac{3\eta}{2} q \le \frac{6 \eta}{\pi T h} = \frac{12 m}{\pi T}$. Cho $\varepsilon \to 0$: $\eta \le 2 \eta_T + 24m/(\pi T)$. Nếu ngược lại $\Delta(x_0) \le -\eta + \varepsilon$, cùng các bước với $s \le 0$, $x_1 = x_0 - h$, và các dấu đảo ngược cho cùng cận đó.
 :::
 
-Số hạng $24m/(\pi T)$ là cái giá của việc làm trơn. Một $T$ lớn làm nó nhỏ, nhưng khi đó tích phân phủ nhiều phần hơn của đường thẳng, nơi $\varphi$ và $\gamma$ có thể khác nhau nhiều hơn. Chứng minh của định lý chọn $T$ cỡ $\sqrt{n}$.
-
 ## Định lý
 
 ::: theorem thm:lind-berry-esseen (Định lý Berry-Esseen)
@@ -86,7 +84,7 @@ $$ \frac{1}{\pi} \int_{-T}^{T} \frac{\lvert \varphi(t/\sqrt{n})^n - e^{-t^2/2} \
 Vì $\rho \ge 1$ và $n \ge 10$, ta có $\frac{2}{\pi n} \le \frac{2}{\pi \sqrt{10}} \cdot \frac{\rho}{\sqrt{n}}$. Ba hằng số là $0.3761$, $0.2013$ và $2.2858$, và tổng của chúng là $2.8632 < 3$.
 :::
 
-Hằng số $3$ không phải là tốt nhất. Chứng minh bị mất mát ở mỗi bước: nhân làm trơn không phải là nhân tốt nhất, cận cho $\lvert \varphi \rvert$ còn thô, và các số hạng sai số được cộng dồn. Chứng minh đầu tiên của Esseen cho $7.59$ [@esseen1942]. Với nhiều công sức hơn hẳn, Shevtsova giảm nó xuống $0.4748$ [@shevtsova2011], và P1 trích dẫn kết quả của bà. Không có hằng số nào nhỏ hơn $0.4097$ đúng với mọi phân phối. Trong ví dụ, tỉ số $d_n \sigma^3 \sqrt{n}/\rho$ ở gần $0.31$ với $p = 0.1$ và gần $0.40$ với đồng xu cân đối.
+Hằng số $3$ không phải là tốt nhất. Chứng minh đầu tiên của Esseen cho $7.59$ [@esseen1942]. Với nhiều công sức hơn hẳn, Shevtsova giảm nó xuống $0.4748$ [@shevtsova2011], và P1 trích dẫn kết quả của bà. Không có hằng số nào nhỏ hơn $0.4097$ đúng với mọi phân phối.
 
 Cùng phương pháp áp dụng được cho các số hạng độc lập có phân phối khác nhau. Khi đó $\rho/(\sigma^3 \sqrt{n})$ được thay bởi tỉ số Lyapunov $\rho_n = \sum_k \mathbb{E} \lvert X_{n,k} \rvert^3$ của @def:lind-lyapunov với $\delta = 1$. Feller chứng minh cận $6 \rho_n$ ở dạng này [@feller1971]. Với các chu trình của @ex:lind-cycles-clt, tỉ số $d_n/\rho_n$ bằng $0.3254$, $0.3007$, $0.2873$, $0.2773$ và $0.2756$ với $n = 10, 10^2, \ldots, 10^5$. Vậy sai số của xấp xỉ chuẩn cho số chu trình vào khoảng $0.28 \rho_n$, và $\rho_n$ bằng $0.29$ với $n = 10^5$. @fig:lind-opening cho thấy cả hai.
 

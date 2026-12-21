@@ -1,12 +1,12 @@
 ---
 title: Ánh xạ con mèo
 source: content/N10-dynamical-systems/04-structural-stability/03-sst-cat-map.md
-source_hash: "aa767845"
+source_hash: "2e1149aa"
 translator: agent
 reviewed_by: ""
 ---
 
-Các ánh xạ của @sec:sst-persistence có hữu hạn điểm tuần hoàn, và tính ổn định của chúng là một mệnh đề về các điểm này. Một ánh xạ có vô hạn điểm tuần hoàn, tất cả đều hyperbolic và trù mật, cũng có thể ổn định. Ví dụ đầu tiên là một ánh xạ tuyến tính của mặt xuyến, kéo giãn theo một hướng và co lại theo một hướng khác tại mọi điểm. Arnold và Avez vẽ tác động của nó lên hình một con mèo, và từ đó nó được gọi là ánh xạ con mèo.
+Một ánh xạ có vô hạn điểm tuần hoàn, tất cả đều hyperbolic và trù mật, cũng có thể ổn định. Ví dụ đầu tiên là một ánh xạ tuyến tính của mặt xuyến, kéo giãn theo một hướng và co lại theo một hướng khác tại mọi điểm.
 
 ## Một ánh xạ tuyến tính của mặt xuyến
 
@@ -19,7 +19,7 @@ $$ A = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix} , \qquad A^{-1} = \begin{pma
 
 Vì $\det A = \pm 1$, nghịch đảo $A^{-1}$ cũng có các phần tử nguyên, nên $f_A$ là một vi phôi của mặt xuyến với nghịch đảo $f_{A^{-1}}$. Phép nâng của nó là ánh xạ tuyến tính $A$, và đạo hàm của nó tại mọi điểm là $A$. Với ánh xạ con mèo, vết bằng $3$ và định thức bằng $1$, nên các trị riêng là
 $$ \lambda = \frac{3 + \sqrt5}{2} = 2.618 , \qquad \lambda^{-1} = \frac{3 - \sqrt5}{2} = 0.382 , $$
-với các vectơ riêng $e_u = (1, s)$ và $e_s = (1, -1/s)$, trong đó $s = (\sqrt5 - 1)/2 = 0.618$. Vậy mọi điểm đều hyperbolic theo nghĩa đạo hàm kéo giãn $e_u$ theo hệ số $\lambda$ và co $e_s$ theo hệ số $\lambda^{-1}$. @fig:sst-cat-map cho thấy $A$ tác động lên hình vuông như thế nào: nó trượt hình vuông thành một hình bình hành có diện tích $1$, và phép dán cắt hình bình hành này thành các mảnh rồi đặt chúng trở lại.
+với các vectơ riêng $e_u = (1, s)$ và $e_s = (1, -1/s)$, trong đó $s = (\sqrt5 - 1)/2 = 0.618$. Vậy mọi điểm đều hyperbolic theo nghĩa đạo hàm kéo giãn $e_u$ theo hệ số $\lambda$ và co $e_s$ theo hệ số $\lambda^{-1}$. @fig:sst-cat-map cho thấy $A$ tác động lên hình vuông như thế nào.
 
 ::: figure fig:sst-cat-map {fig=n10-sst-cat-map panels=2 width=1.0}
 Ánh xạ con mèo. (a) Hình vuông đơn vị (màu xám) và ảnh của nó qua $A$, hình bình hành có các đỉnh $(0, 0)$, $(2, 1)$, $(3, 2)$ và $(1, 1)$. (b) Các đường thẳng $x = 1$, $x = 2$ và $y = 1$ cắt hình bình hành thành bốn mảnh; được dời trở lại bằng các vectơ nguyên, chúng lát lại hình vuông. Đó là $f_A$ trên $T^2$.
@@ -27,7 +27,7 @@ với các vectơ riêng $e_u = (1, s)$ và $e_s = (1, -1/s)$, trong đó $s = (
 
 ## Các điểm tuần hoàn
 
-Một điểm tuần hoàn của $f_A$ là một nghiệm của $A^k x \equiv x$ modulo $\mathbb{Z}^2$. Đếm các nghiệm là một câu hỏi về lưới.
+Một điểm tuần hoàn của $f_A$ là một nghiệm của $A^k x \equiv x$ modulo $\mathbb{Z}^2$.
 
 ::: lemma lem:sst-lattice-count (Đếm bằng một định thức)
 Cho $B$ là một ma trận nguyên $2 \times 2$ với $\det B \ne 0$. Số các điểm $x \in T^2$ với $Bx \in \mathbb{Z}^2$ là $|\det B|$.
@@ -51,9 +51,9 @@ Cho $x = (a/N, b/N)$ với các số nguyên $a, b$ và $N \ge 1$. Tập hữu h
 Theo @lem:sst-lattice-count với $B = A^k - I$, số điểm bất động của $f_A^k$ là $|\det(A^k - I)| = |(\lambda^k - 1)(\lambda^{-k} - 1)| = \lambda^k + \lambda^{-k} - 2$. Vết $t_k = \lambda^k + \lambda^{-k}$ của $A^k$ thỏa $t_0 = 2$, $t_1 = 3$ và $t_{k+1} = 3t_k - t_{k-1}$, vì $\lambda$ và $\lambda^{-1}$ là các nghiệm của $z^2 = 3z - 1$. Điều này cho $t_k = 3, 7, 18, 47, 123$. Đạo hàm của $f_A^k$ là $A^k$, và nó là hyperbolic.
 :::
 
-Với $k = 1$, điểm bất động duy nhất là $0$, và với $k = 2$, bốn điểm có chu kỳ nguyên tố $2$ tạo thành hai quỹ đạo (@exr:sst-cat-period-two). Số đếm tăng như $\lambda^k$, nên $f_A$ có số điểm tuần hoàn chu kỳ lớn tăng theo hàm mũ, trái với các ánh xạ của @thm:sst-interval.
+Với $k = 1$, điểm bất động duy nhất là $0$, và với $k = 2$, bốn điểm có chu kỳ nguyên tố $2$ tạo thành hai quỹ đạo (@exr:sst-cat-period-two).
 
-Lưới $G_N$ là một hình ảnh hữu hạn của mặt xuyến. Một ảnh số $N \times N$ điểm ảnh, khi được dịch chuyển bởi $f_A$, bị xáo trộn, và nó trở lại sau chu kỳ của $f_A$ trên $G_N$, tức là $k$ nhỏ nhất với $A^k \equiv I$ modulo $N$. Ma trận $A$ là bình phương của $M = \left(\begin{smallmatrix} 1 & 1 \\ 1 & 0 \end{smallmatrix}\right)$, có các lũy thừa là
+Một ảnh số $N \times N$ điểm ảnh, khi được dịch chuyển bởi $f_A$, bị xáo trộn, và nó trở lại sau chu kỳ của $f_A$ trên $G_N$, tức là $k$ nhỏ nhất với $A^k \equiv I$ modulo $N$. Ma trận $A$ là bình phương của $M = \left(\begin{smallmatrix} 1 & 1 \\ 1 & 0 \end{smallmatrix}\right)$, có các lũy thừa là
 $$ M^k = \begin{pmatrix} F_{k+1} & F_k \\ F_k & F_{k-1} \end{pmatrix} $$
 với các số Fibonacci $F_0 = 0$, $F_1 = 1$, $F_{k+1} = F_k + F_{k-1}$. Vậy $M^k \equiv I$ modulo $N$ đúng khi $F_k \equiv 0$ và $F_{k+1} \equiv 1$, và cấp của $M$ modulo $N$ là chu kỳ $\pi(N)$ của các số Fibonacci modulo $N$, chu kỳ Pisano. Cấp của $A = M^2$ là $\pi(N)/2$ khi $\pi(N)$ chẵn, và là $\pi(N)$ trong trường hợp ngược lại. @alg:sst-cat-period theo dõi các quỹ đạo trên lưới, và @fig:sst-cat-periods vẽ kết quả.
 
@@ -111,7 +111,7 @@ Tập ổn định và tập không ổn định của $0$ cắt nhau tại mộ
 
 ## Ổn định cấu trúc
 
-Chứng minh định lý Hartman-Grobman trong Chương 2 so sánh một ánh xạ tuyến tính hyperbolic $A$ của $\mathbb{R}^n$ với một nhiễu $A + F$, trong đó $F$ bị chặn và có hằng số Lipschitz nhỏ. Một ánh xạ của mặt xuyến gần $f_A$ có một phép nâng đúng dạng này, với $F$ tuần hoàn. Cùng ánh xạ co đó dựng nên phép liên hợp, và phép liên hợp cũng tuần hoàn.
+Chứng minh định lý Hartman-Grobman trong Chương 2 so sánh một ánh xạ tuyến tính hyperbolic $A$ của $\mathbb{R}^n$ với một nhiễu $A + F$, trong đó $F$ bị chặn và có hằng số Lipschitz nhỏ. Một ánh xạ của mặt xuyến gần $f_A$ có một phép nâng dạng này với $F$ tuần hoàn, và cùng ánh xạ co đó dựng nên một phép liên hợp tuần hoàn.
 
 ::: theorem thm:sst-cat-map (Ánh xạ con mèo là ổn định cấu trúc)
 Mọi tự đẳng cấu hyperbolic của xuyến $f_A$ đều ổn định cấu trúc. Chính xác hơn, có một $\varepsilon > 0$ sao cho mọi vi phôi $C^1$ $g$ của $T^2$ với $d_1(f_A, g) < \varepsilon$ đều liên hợp với $f_A$ qua một phép đồng phôi $h$ của $T^2$ với $h \circ g = f_A \circ h$. Phép liên hợp $h$ có một phép nâng dạng $I + u$ với $u$ bị chặn và tuần hoàn.
@@ -125,9 +125,9 @@ Cho $P \subseteq C_b$ là tập các ánh xạ tuần hoàn trong $C_b$, một k
 Theo cách tương tự, @lem:hgr-unique với $f = A$ và $g = G$ cho $K = I + v$, $v$ tuần hoàn, với $K \circ A = G \circ K$. Hợp thành $H \circ K = I + v + u \circ K$ là $I$ cộng một ánh xạ bị chặn, và $H \circ K \circ A = H \circ G \circ K = A \circ H \circ K$. Ánh xạ đồng nhất cũng thỏa phương trình này, nên theo tính duy nhất trong @lem:hgr-unique, với cả hai nhiễu bằng $0$, $H \circ K = I$. Tương tự $K \circ H \circ G = K \circ A \circ H = G \circ K \circ H$, và tính duy nhất với cả hai nhiễu bằng $\Phi$ cho $K \circ H = I$. Vậy $h$ là một phép đồng phôi của $T^2$ với nghịch đảo cảm sinh bởi $K$.
 :::
 
-Phép liên hợp gần ánh xạ đồng nhất: $\lVert u \rVert_\infty \le \lVert T(0) \rVert_\infty / (1 - \kappa)$, trong đó $\kappa < 1$ là hằng số co, và $T(0)$ chỉ được dựng từ $\Phi$, nên $u \to 0$ khi $g \to f_A$. Chứng minh không dùng gì về ánh xạ con mèo ngoài tính hyperbolic của $A$ và các phần tử nguyên của $A$ và $A^{-1}$.
+Phép liên hợp gần ánh xạ đồng nhất: $\lVert u \rVert_\infty \le \lVert T(0) \rVert_\infty / (1 - \kappa)$, trong đó $\kappa < 1$ là hằng số co, và $T(0)$ chỉ được dựng từ $\Phi$, nên $u \to 0$ khi $g \to f_A$.
 
-Một phép liên hợp gần ánh xạ đồng nhất là duy nhất, vì một lý do đáng được tách riêng. Các điểm khác nhau của mặt xuyến bị ánh xạ con mèo kéo xa nhau, theo thời gian tiến hoặc lùi.
+Một phép liên hợp gần ánh xạ đồng nhất là duy nhất, vì ánh xạ con mèo kéo các điểm khác nhau của mặt xuyến ra xa nhau, theo thời gian tiến hoặc lùi.
 
 ::: definition def:sst-expansive (Ánh xạ giãn cách)
 Một phép đồng phôi $f$ của một không gian mêtric compact $X$ là một **ánh xạ giãn cách** nếu có một $c > 0$ sao cho với hai điểm bất kỳ $x \ne y$ của $X$ có một $n \in \mathbb{Z}$ với $d(f^n(x), f^n(y)) > c$. Số $c$ là một hằng số giãn cách của $f$.

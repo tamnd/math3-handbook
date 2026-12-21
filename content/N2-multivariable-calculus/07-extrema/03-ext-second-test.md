@@ -22,7 +22,7 @@ So $f$ has a strict local minimum at $\mathbf{a}$.
 3. Since $H$ is indefinite, there are vectors $\mathbf{u}$ and $\mathbf{v}$ with $\mathbf{u}^{\mathsf T} H \mathbf{u} > 0$ and $\mathbf{v}^{\mathsf T} H \mathbf{v} < 0$. Put $\varphi(t) = f(\mathbf{a} + t\mathbf{u})$ for small $|t|$. By the chain rule, $\varphi'(0) = \nabla f(\mathbf{a}) \cdot \mathbf{u} = 0$, and by @eq:hder-second-along-segment, $\varphi''(0) = \mathbf{u}^{\mathsf T} H \mathbf{u} > 0$. The test of N1 (@thm:second-derivative-test) gives a strict local minimum of $\varphi$ at 0, so $f(\mathbf{a} + t\mathbf{u}) > f(\mathbf{a})$ for small $t \ne 0$. In the same way, $f(\mathbf{a} + t\mathbf{v}) < f(\mathbf{a})$ for small $t \ne 0$. So each ball around $\mathbf{a}$ holds larger and smaller values than $f(\mathbf{a})$.
 :::
 
-The proof of part 1 needs the uniform bound $m$. Without it, the form could be positive in each direction but tend to zero on a sequence of directions, and the remainder could win. @exr:ext-second-test-full gives a second proof, with the Lagrange form of the remainder.
+@exr:ext-second-test-full gives a second proof, with the Lagrange form of the remainder.
 
 The theorem says nothing when $H$ is semidefinite and not definite. Then some eigenvalue is 0, and the terms of order three and higher decide. @sec:ext-saddle shows what can happen.
 

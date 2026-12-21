@@ -2,7 +2,7 @@
 title: Uses
 ---
 
-A 0-1 law turns a question of the form "what is the probability?" into the question "is it $0$ or $1$?". Then a rough bound, or a simulation that points one way, can settle the answer. This section shows three uses: a random series, percolation and normal numbers.
+This section shows three uses of the 0-1 laws: a random series, percolation and normal numbers.
 
 ## A random series
 
@@ -19,11 +19,11 @@ Let $\varepsilon_1, \varepsilon_2, \ldots$ be independent fair signs, $\pm 1$ wi
 For $a = 1$ each sequence of partial sums seems to settle, at a different value for each seed. For $a = \frac12$ the partial sums keep moving by about $1$ or more.
 :::
 
-The event $\{\sum_n \varepsilon_n / n^a \text{ converges}\}$ is a tail event of the signs, so its probability is $0$ or $1$ by @thm:indep-kolmogorov-01. The table suggests $1$ for $a = 1$ and $0$ for $a = \frac12$. Chapter 4 proves this: for independent centred terms with $\sum_n \operatorname{Var}(X_n) < \infty$ the series converges almost surely. So $\sum_n \varepsilon_n / n^a$ converges almost surely for $a > \frac12$. For $a \le \frac12$ it diverges almost surely, by the three series theorem of Chapter 4. The sum is not a tail variable, and the table shows that it depends on the sample. Its law is a subject of Chapter 4.
+The event $\{\sum_n \varepsilon_n / n^a \text{ converges}\}$ is a tail event of the signs, so its probability is $0$ or $1$ by @thm:indep-kolmogorov-01. The table suggests $1$ for $a = 1$ and $0$ for $a = \frac12$. Chapter 4 proves this: for independent centred terms with $\sum_n \operatorname{Var}(X_n) < \infty$ the series converges almost surely. So $\sum_n \varepsilon_n / n^a$ converges almost surely for $a > \frac12$. For $a \le \frac12$ it diverges almost surely, by the three series theorem of Chapter 4. The law of the sum is a subject of Chapter 4.
 
 ## Percolation
 
-In bond percolation on the square lattice $\mathbb{Z}^2$, each edge between two neighbouring points is open with probability $p$ and closed otherwise, independently. An open cluster is a set of points joined by open edges. Broadbent and Hammersley introduced the model in 1957 for the flow of a fluid through a porous material [@broadbent1957].
+In bond percolation on the square lattice $\mathbb{Z}^2$, each edge between two neighbouring points is open with probability $p$ and closed otherwise, independently. An open cluster is a set of points joined by open edges.
 
 ::: example ex:indep-percolation (Crossing a box)
 The program opens each edge of an $L \times L$ grid of points with probability $p$ and asks whether an open path joins the left side to the right side. It uses a union-find structure on the points. With seed $8$ and $400$ samples for each pair $(p, L)$, it finds these fractions of crossings:
@@ -73,7 +73,7 @@ The probability of an infinite cluster is nondecreasing in $p$, so there is a cr
 
 Let $U$ be uniform on $[0, 1)$ with the binary digits $D_1, D_2, \ldots$, which are independent fair bits by @prop:pspace-three-models. The number $U$ is normal in base $2$ when each block of $k$ digits appears in the digits of $U$ with the frequency $2^{-k}$, for each $k$. The event that $U$ is normal in base $2$ is a tail event of the digits. A change of finitely many digits changes each count of blocks by a bounded amount, and this does not change the frequencies. So the probability of normality is $0$ or $1$.
 
-The 0-1 law does not decide which. The strong law does: Borel showed in 1909 that almost every number is normal [@borel1909], with the argument of P1, @cor:lln-frequency and @exr:lln-borel-normal. So the probability is $1$, and yet no one knows whether $\sqrt 2$ or $\pi$ is normal in base $2$. The 0-1 law speaks about almost every sequence, and it says nothing about one given number.
+The 0-1 law does not decide which. The strong law does: Borel showed in 1909 that almost every number is normal [@borel1909], with the argument of P1, @cor:lln-frequency and @exr:lln-borel-normal. So the probability is $1$, and yet no one knows whether $\sqrt 2$ or $\pi$ is normal in base $2$.
 
 ::: check chk:indep-uses
 1. Is the event $\{\sum_n \varepsilon_n / n \le 1\}$ a tail event of the signs? Why does its probability lie strictly between $0$ and $1$?

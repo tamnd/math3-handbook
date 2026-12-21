@@ -1,12 +1,12 @@
 ---
 title: Định lý Vitali và bổ đề Scheffé
 source: content/P3-probability-theory/02-expectation-integral/05-pexp-vitali.md
-source_hash: "85001ddf"
+source_hash: "bf6402dd"
 translator: agent
 reviewed_by: ""
 ---
 
-Tính khả tích đều chính là điều kiện biến hội tụ theo xác suất thành hội tụ của các kỳ vọng. Trước khi phát biểu định lý, ta xét một trường hợp mà khoảng cách theo trung bình tính được chính xác.
+Tính khả tích đều chính là điều kiện biến hội tụ theo xác suất thành hội tụ của các kỳ vọng.
 
 ::: example ex:pexp-coin-mean (Tỉ lệ mặt ngửa, xét theo trung bình)
 Cho $\bar X_n$ là tỉ lệ mặt ngửa trong $n$ lần tung một đồng xu cân đối. Luật yếu số lớn của P1 nói rằng $\bar X_n \to \frac12$ theo xác suất. Các biến bị chặn bởi $1$, nên họ này khả tích đều. Khoảng cách theo trung bình $\mathbb{E}|\bar X_n - \frac12|$, tính bằng cách lấy tổng theo phân phối nhị thức, là
@@ -43,10 +43,10 @@ $$ \mathbb{E}|X_n - X| \le \varepsilon + \mathbb{E}\big[|X_n - X| \mathbf{1}_{A_
 Vì $X_n \to X$ theo xác suất nên $\mathbb{P}(A_n) < \delta$ với mọi $n$ đủ lớn, và khi đó vế phải nhỏ hơn $3\varepsilon$. Cuối cùng, $|\mathbb{E}[X_n] - \mathbb{E}[X]| \le \mathbb{E}|X_n - X|$.
 :::
 
-Định lý Vitali chứa định lý hội tụ bị trội, nhờ phần 2 của @prop:pexp-bounded-lp-ui, và nó lại chỉ cần hội tụ theo xác suất. Với các gai, $X_n \to 0$ hầu chắc chắn, nhưng $\mathbb{E}|X_n - 0| = 1$ không tiến tới $0$: định lý nói rằng họ này không thể khả tích đều, điều ta đã thấy trong @ex:pexp-ui-three-families. Với các gai nhỏ hơn, $\mathbb{E}|X_n| = 1/\sqrt{n} \to 0$, đúng như định lý dự đoán.
+Định lý Vitali chứa định lý hội tụ bị trội, nhờ phần 2 của @prop:pexp-bounded-lp-ui, và nó chỉ cần hội tụ theo xác suất. Với các gai, $X_n \to 0$ hầu chắc chắn và $\mathbb{E}|X_n - 0| = 1$, nên họ này không khả tích đều, như @ex:pexp-ui-three-families đã cho thấy. Với các gai nhỏ hơn, $\mathbb{E}|X_n| = 1/\sqrt{n} \to 0$, đúng như định lý dự đoán.
 
 ::: pitfall pit:pexp-vitali-means (Kỳ vọng hội tụ không kéo theo tính khả tích đều)
-Sự hội tụ của các kỳ vọng $\mathbb{E}[X_n] \to \mathbb{E}[X]$ yếu hơn khẳng định 2. Đặt $X_n = n \, \mathbf{1}\{U < 1/n\} - n \, \mathbf{1}\{U > 1 - 1/n\}$. Khi đó $\mathbb{E}[X_n] = 0$ với mọi $n$ và $X_n \to 0$ hầu chắc chắn, nhưng $\mathbb{E}|X_n| = 2$. Hai gai ngược dấu triệt tiêu nhau trong kỳ vọng. Với các biến không âm, sự triệt tiêu này không xảy ra được, và bổ đề Scheffé dưới đây làm cho nhận xét này trở nên chính xác.
+Sự hội tụ của các kỳ vọng $\mathbb{E}[X_n] \to \mathbb{E}[X]$ yếu hơn khẳng định 2. Đặt $X_n = n \, \mathbf{1}\{U < 1/n\} - n \, \mathbf{1}\{U > 1 - 1/n\}$. Khi đó $\mathbb{E}[X_n] = 0$ với mọi $n$ và $X_n \to 0$ hầu chắc chắn, nhưng $\mathbb{E}|X_n| = 2$: hai gai ngược dấu triệt tiêu nhau trong kỳ vọng. Với các biến không âm, điều này không xảy ra được, theo bổ đề Scheffé dưới đây.
 :::
 
 ## Bổ đề Scheffé
@@ -65,7 +65,7 @@ $$ \sup_{A} |P_n(A) - P(A)| = \frac12 \int |f_n - f| \, d\mu \to 0 . $$ {#eq:pex
 2. Khẳng định thứ nhất là phần 1 trên không gian đo $(S, \mu)$, với $\int f_n \, d\mu = \int f \, d\mu = 1$; chứng minh trên không dùng $\mu(S) = 1$, mà chỉ dùng việc $f$ khả tích. Với một biến cố $A$, $P_n(A) - P(A) = \int_A (f_n - f) \, d\mu$. Đại lượng này lớn nhất khi $A = \{f_n > f\}$, và khi đó nó bằng $\int (f_n - f)^+ \, d\mu$. Vì $\int (f_n - f) \, d\mu = 0$, phần dương và phần âm có tích phân bằng nhau, mỗi tích phân bằng $\frac12 \int |f_n - f| \, d\mu$. Chặn tương tự cũng đúng cho $P(A) - P_n(A)$.
 :::
 
-Vế trái của @eq:pexp-total-variation là [[total-variation-distance]] giữa $P_n$ và $P$, như trong P1, Chương 12. Nó kiểm soát xác suất của mọi biến cố cùng một lúc, nên nó mạnh hơn nhiều so với hội tụ theo phân phối của P1. Chương 5 nghiên cứu kiểu hội tụ yếu hơn này, và đó là tất cả những gì định lý giới hạn trung tâm cho ta.
+Vế trái của @eq:pexp-total-variation là [[total-variation-distance]] giữa $P_n$ và $P$, như trong P1, Chương 12. Nó kiểm soát xác suất của mọi biến cố cùng một lúc, nên nó mạnh hơn nhiều so với hội tụ theo phân phối, và hội tụ theo phân phối là tất cả những gì định lý giới hạn trung tâm cho ta.
 
 ::: example ex:pexp-scheffe-normal (Hai phân phối chuẩn)
 Hàm mật độ của phân phối chuẩn với kỳ vọng $\frac1n$ và phương sai $1$ tiến tới hàm mật độ chuẩn tắc tại mọi điểm. Khoảng cách $\int |f_n - f| \, dx$ bằng $2\big(2\Phi(\frac{1}{2n}) - 1\big)$, trong đó $\Phi$ là hàm phân phối chuẩn tắc. Chương trình tính khoảng cách này từ công thức trên và bằng công thức trung điểm trên $[-12, 12]$ với $200\,000$ ô; hai kết quả khớp nhau tới $10^{-6}$.

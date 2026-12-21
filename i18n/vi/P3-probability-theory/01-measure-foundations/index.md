@@ -1,7 +1,7 @@
 ---
 title: Không gian xác suất, biến ngẫu nhiên và phân phối trên nền lý thuyết độ đo
 source: content/P3-probability-theory/01-measure-foundations/index.md
-source_hash: "9ec33967"
+source_hash: "218144ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,9 +12,7 @@ Tung một đồng xu cân đối hết lần này đến lần khác, và hỏi
 Biến cố “mặt ngửa đầu tiên xuất hiện ở một vị trí chẵn” trong ba mô hình của một đồng xu cân đối, với 1 là mặt ngửa. (a) Trong cây của $\{0, 1\}^{\mathbb{N}}$, nó là tập các nhánh bắt đầu bằng $01$, $0001$, $000001$, và cứ thế tiếp tục. (b) Trong mô hình chữ số nhị phân, nó là hợp của các khoảng $[\frac14, \frac12)$, $[\frac1{16}, \frac18)$, và cứ thế tiếp tục, có tổng độ dài $\frac13$. (c) Trong một mô phỏng, nó là một tần suất, ổn định dần quanh $\frac13$.
 :::
 
-P1 đã xây dựng xác suất trên một σ-đại số, và N6 đã xây dựng độ đo và tích phân. Chương này ghép hai thứ đó lại và cố định ngôn ngữ của cuốn sách. Một không gian xác suất là một không gian độ đo có khối lượng $1$. Một biến ngẫu nhiên là một ánh xạ đo được, và phân phối của nó là ảnh của xác suất qua ánh xạ đó. Hai mô hình có cùng phân phối thì cho cùng một câu trả lời với mỗi câu hỏi về biến đó. Vì vậy trong phần lớn cuốn sách, không gian xác suất lùi về phía sau, và các phân phối bước lên phía trước.
-
-Chương này thêm bốn công cụ mà P1 chưa cần. Một phần tử ngẫu nhiên có thể nhận giá trị trong một không gian đo được bất kỳ: một dãy, một vectơ hay một hàm liên tục. σ-đại số của một biến ngẫu nhiên chứa các biến cố mà biến đó quyết định, và bổ đề Doob-Dynkin nói rằng một biến được quyết định bởi các biến cố này là một hàm của biến thứ nhất. Mỗi phân phối trên đường thẳng là một hỗn hợp của một phân phối rời rạc, một phân phối có hàm mật độ và một phân phối kỳ dị như phân phối Cantor. Cuối cùng, chỉ một số có phân phối đều cũng cho ra cả một dãy các biến độc lập với những phân phối tùy ý ta muốn. Một chương trình Go thực hiện từng bước này, với các hạt giống cố định và những con số mà các bài kiểm thử kiểm tra.
+P1 đã xây dựng xác suất trên một σ-đại số, và N6 đã xây dựng độ đo và tích phân. Chương này ghép hai thứ đó lại và cố định ngôn ngữ của cuốn sách. Một không gian xác suất là một không gian độ đo có khối lượng $1$. Một biến ngẫu nhiên là một ánh xạ đo được, và phân phối của nó là ảnh của xác suất qua ánh xạ đó. Mỗi phương pháp của chương có một chương trình Go, với các hạt giống cố định và những con số mà các bài kiểm thử kiểm tra.
 
 ## Mục tiêu
 

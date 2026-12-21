@@ -1,14 +1,14 @@
 ---
 title: Điều gì thay đổi và điều gì không
 source: content/P3-probability-theory/01-measure-foundations/07-pspace-plan.md
-source_hash: "0ebddb68"
+source_hash: "bd375355"
 translator: agent
 reviewed_by: ""
 ---
 
 Cho $X_1, X_2, \ldots$ độc lập, mỗi biến có hàm mật độ $2 x^{-3}$ trên $[1, \infty)$. Khi đó $\mathbb{E}[X_1] = \int_1^\infty 2 x^{-2} \, dx = 2$, nhưng $\mathbb{E}[X_1^2] = \int_1^\infty 2 x^{-1} \, dx = \infty$. Các trung bình lũy tiến $(X_1 + \cdots + X_n)/n$ có hội tụ về $2$ không? Luật mạnh số lớn của P1 (@thm:strong-law-fourth-moment) cần mômen bậc bốn hữu hạn, và luật yếu số lớn của P1 cần phương sai hữu hạn. Vậy P1 không cho câu trả lời, dù mỗi $X_k$ đều có trung bình hữu hạn. Chương 4 chứng minh rằng câu trả lời là có, với xác suất $1$. Chứng minh đó cần các công cụ của chương này: một dãy vô hạn các biến độc lập trên một không gian xác suất, và các biến cố mà toàn bộ dãy quyết định.
 
-Đây là khuôn mẫu của cả cuốn sách. P1 đã chứng minh nhiều định lý giới hạn dưới các điều kiện phụ, như mômen bậc bốn hữu hạn hoặc hàm sinh mômen, hoặc đã phát biểu chúng và để phần chứng minh lại về sau. P3 bỏ các điều kiện phụ đó và đưa ra các chứng minh còn thiếu. Các phép tính của P1 vẫn giữ nguyên. Trung bình là một tổng hoặc một tích phân, phương sai của một tổng các biến độc lập là tổng các phương sai, và một phân phối được xác định bởi hàm phân phối của nó. Điều thay đổi là nền móng bên dưới chúng. Biến cố là các tập của một σ-đại số, kỳ vọng là các tích phân của N6, và giới hạn của các biến ngẫu nhiên là các biến ngẫu nhiên.
+Đây là khuôn mẫu của cả cuốn sách. P1 đã chứng minh nhiều định lý giới hạn dưới các điều kiện phụ, như mômen bậc bốn hữu hạn hoặc hàm sinh mômen, hoặc đã phát biểu chúng và để phần chứng minh lại về sau. P3 bỏ các điều kiện phụ đó và đưa ra các chứng minh còn thiếu. Các phép tính của P1 không đổi. Điều thay đổi là nền móng bên dưới chúng: biến cố là các tập của một σ-đại số, kỳ vọng là các tích phân của N6, và giới hạn của các biến ngẫu nhiên là các biến ngẫu nhiên.
 
 ## Con đường
 
@@ -31,8 +31,6 @@ Con đường của cuốn sách. Mỗi hàng nối một phát biểu của P1,
 | Đẳng thức Wald (@thm:wald-identity) | một số đếm $N$ độc lập với các số hạng | Chương 10 và 11: định lý dừng tùy chọn, sự hội tụ martingale |
 | Sự hội tụ của xích (@thm:markov-convergence) | thời gian rời rạc | Chương 12: hạch Markov, quá trình Poisson, xích trong thời gian liên tục |
 | Mô phỏng chuyển động Brown (P1, Chương 13) | bước ngẫu nhiên với các bước nhỏ | Chương 13: cách dựng của Lévy và các tính chất đầu tiên |
-
-Các Chương 1 đến 4 đặt nền móng và chứng minh luật mạnh số lớn. Các Chương 5 đến 8 nghiên cứu các giới hạn theo phân phối: hội tụ yếu, hàm đặc trưng, định lý giới hạn trung tâm và độ lệch lớn. Các Chương 9 đến 11 nghiên cứu phép lấy điều kiện và martingale. Các Chương 12 và 13 là cái nhìn đầu tiên về các quá trình trong thời gian liên tục.
 
 ## Chương này đã cho gì
 

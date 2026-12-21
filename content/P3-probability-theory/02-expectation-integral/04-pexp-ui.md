@@ -2,7 +2,7 @@
 title: Uniform integrability
 ---
 
-The last section measured the mass above a level $K$. For one integrable variable this mass tends to $0$ as $K$ grows. For a family we ask that it tends to $0$ at one rate for all members. A simulation computes the tail means and shows the three possible outcomes.
+The last section measured the mass above a level $K$. For one integrable variable this mass tends to $0$ as $K$ grows. For a family we ask that it tends to $0$ at one rate for all members.
 
 ::: example ex:pexp-ui-three-families (Tail means of three families)
 Take three families indexed by $n \ge 1$: the spikes $n \, \mathbf{1}\{U < 1/n\}$, the smaller spikes $\sqrt{n} \, \mathbf{1}\{U < 1/n\}$, and the Pareto variables with $\mathbb{P}(X_n > x) = x^{-a}$ for $x \ge 1$, where $a = 1 + 1/n$. For $n = 1, 2, 4, \ldots, 1024$ the program draws $200\,000$ values of $X_n$ with the seeds $10$, $11$ and $12$, and it takes the largest tail mean $\mathbb{E}[|X_n| \mathbf{1}\{|X_n| > K\}]$ over $n$. The exact values are in brackets.
@@ -47,10 +47,8 @@ for _, x := range xs {
 return s / float64(len(xs))
 ```
 
-The package computes all the levels in one pass over the sorted absolute values, with the sums of the largest values. This gives the same numbers as the algorithm.
-
 ::: pitfall pit:pexp-ui-simulation (A simulation cannot see a heavy tail)
-The Pareto variable with $n = 1024$ has the mean $1025$, but half of this mean comes from the values above $2^{1024}$, about $10^{308}$, which have the probability $2^{-1025}$. No sample of a practical size contains such a value, so the sample mean is far too small. The empirical tail mean is a good test for a family that the theory has already made plausible, and it is no proof. A result of uniform integrability comes from a bound, as in the propositions below.
+The Pareto variable with $n = 1024$ has the mean $1025$, but half of this mean comes from the values above $2^{1024}$, about $10^{308}$, which have the probability $2^{-1025}$. No sample of a practical size contains such a value, so the sample mean is far too small. The empirical tail mean is a test and not a proof: uniform integrability comes from a bound, as in the propositions below.
 :::
 
 ## Two equivalent forms
@@ -76,8 +74,6 @@ Part 1 is not enough without part 2: the spikes have $\mathbb{E}|X_n| = 1$ for e
 
 ## Sufficient conditions
 
-Three simple conditions give uniform integrability. The first two explain why the smaller spikes passed the test and the spikes failed.
-
 ::: proposition prop:pexp-bounded-lp-ui (Sufficient conditions for uniform integrability)
 1. A finite family of integrable random variables is uniformly integrable.
 2. If $|X_i| \le Y$ for each $i$ and $\mathbb{E}[Y] < \infty$, then $(X_i)$ is uniformly integrable.
@@ -93,7 +89,7 @@ The smaller spikes have $\mathbb{E}[X_n^2] = n \cdot \frac1n = 1$, so part 3 app
 
 ## The criterion of de la Vallée Poussin
 
-Part 3 replaces $|x|^p$ with a function that grows faster than $|x|$. Each such function works, and some such function always exists for a uniformly integrable family. This is the **de la Vallée Poussin criterion**.
+Part 3 replaces $|x|^p$ with a function that grows faster than $|x|$. Each such function works, and a uniformly integrable family always has one. This is the **de la Vallée Poussin criterion**.
 
 ::: theorem thm:pexp-vallee-poussin (The de la Vallée Poussin criterion)
 A family $(X_i)_{i \in I}$ is uniformly integrable if and only if there is a function $G : [0, \infty) \to [0, \infty)$ with $G(x)/x \to \infty$ as $x \to \infty$ and
@@ -112,8 +108,6 @@ for each $i$. As $M$ is arbitrary, the tail means tend to $0$ uniformly.
 ::: figure fig:pexp-vallee-poussin {fig=p3-pexp-vallee-poussin width=1.0 panels=2}
 The criterion of de la Vallée Poussin. (a) Two test functions $G(x) = x \log(1 + x)$ and $G(x) = x^2$ above the line $y = x$, with $G(x)/x \to \infty$. (b) The means $\mathbb{E}[G(X_n)]$ against $n$: $\log(1 + n)$ for the spikes $n \, \mathbf{1}\{U < 1/n\}$ with $G(x) = x \log(1 + x)$, which grows, and $1$ for the smaller spikes $\sqrt{n} \, \mathbf{1}\{U < 1/n\}$ with $G(x) = x^2$.
 :::
-
-The criterion shows that uniform integrability is a little more than a bound on the mean, and a little less than a bound on a higher moment. A family with $\sup_n \mathbb{E}[|X_n| \log(1 + |X_n|)] < \infty$ is uniformly integrable, and it can still have $\sup_n \mathbb{E}|X_n|^p = \infty$ for each $p > 1$.
 
 ::: check chk:pexp-ui
 1. Is the family $X_n = \log(n) \, \mathbf{1}\{U < 1/n\}$, $n \ge 2$, uniformly integrable? Which proposition do you use?

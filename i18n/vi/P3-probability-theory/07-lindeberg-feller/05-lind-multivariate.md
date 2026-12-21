@@ -1,7 +1,7 @@
 ---
 title: Vectơ Gauss và định lý giới hạn trung tâm trong R^d
 source: content/P3-probability-theory/07-lindeberg-feller/05-lind-multivariate.md
-source_hash: "4d68d143"
+source_hash: "f9069c40"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ $$ \lvert PZ \rvert^2 = \sum_{i=1}^{k-1} \langle u_i, Z \rangle^2 \sim \chi^2(k 
 theo sự kiện được phát biểu sau @def:cl-chi-squared. @exr:lind-chi-squared chứng minh lại điều này bằng hàm sinh mômen.
 :::
 
-Chứng minh cho thấy $k - 1$ đến từ đâu. Các số đếm thỏa mãn $\sum_i O_i = n$, nên $\langle q, Y_n \rangle = \sum_i (O_i - n p_i)/\sqrt{n} = 0$, và $Y_n$ nằm trong siêu phẳng $q^\perp$ có số chiều $k - 1$. Phân phối giới hạn không có hàm mật độ trên $\mathbb{R}^k$, và đây là lý do định nghĩa bằng hàm đặc trưng là định nghĩa đúng.
+Chứng minh cho thấy $k - 1$ đến từ đâu. Các số đếm thỏa mãn $\sum_i O_i = n$, nên $\langle q, Y_n \rangle = \sum_i (O_i - n p_i)/\sqrt{n} = 0$, và $Y_n$ nằm trong siêu phẳng $q^\perp$ có số chiều $k - 1$.
 
 ::: check chk:lind-multivariate
 1. Cho $X \sim N(0, \Sigma)$ với $\Sigma$ trong @ex:lind-correlated-pair. Tìm phân phối của $X_1 - X_2$, và một số $c$ sao cho $X_1$ và $X_2 - cX_1$ độc lập.

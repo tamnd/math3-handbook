@@ -2,7 +2,8 @@
 
 A line is a set {p + t v : t in F_3} with v nonzero. Lines with the same direction v (up to a nonzero factor) are
 parallel; each class has three lines, which cover the nine points without overlap. Each line is drawn as in
-fig:fld-opening: the real line, reduced mod 3 into the square. The program builds all lines as sets of points and
+fig:fld-opening: the real line, reduced mod 3 into the square; each piece is straight and is drawn as one segment
+between its ends. The program builds all lines as sets of points and
 checks that there are 12 lines, 4 classes of 3, that two points lie on one line, and that two lines of different
 classes meet in one point.
 """
@@ -45,6 +46,14 @@ def wrapped(p, v, lo=-0.5):
     return [a for a in out if len(a) > 1 and np.ptp(a, axis=0).max() > 1e-9]
 
 
+def straight(piece):
+    """The two ends of a piece of a wrapped line, after a check that every sample of it lies on their segment."""
+    a, b = piece[0], piece[-1]
+    off = (piece[:, 0] - a[0]) * (b[1] - a[1]) - (piece[:, 1] - a[1]) * (b[0] - a[0])
+    assert np.abs(off).max() < 1e-9
+    return np.array([a, b])
+
+
 ALT = ("Four small three by three grids of points. In each grid three parallel lines are drawn in three colours, "
        "and each point lies on exactly one of them. The directions are horizontal, vertical, the diagonal of "
        "slope 1, and the direction of slope 2, whose lines wrap around the square.")
@@ -58,7 +67,7 @@ def plane_lines(*cs):
             p = min(L)
             assert line(p, v) == L
             for piece in wrapped(p, v):
-                c.path(piece, color=col, width=style.CURVE)
+                c.path(straight(piece), color=col, width=style.CURVE)
             for q in L:
                 c.point(q, color=col, r=2.0)
         c.caption = f"direction $({v[0]}, {v[1]})$"

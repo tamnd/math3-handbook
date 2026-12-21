@@ -2,7 +2,7 @@
 title: Examples and failures
 ---
 
-This section applies @thm:lind-lindeberg-feller to the arrays of @sec:lind-arrays. Two of them satisfy Lindeberg's condition. The other two fail it in different ways, and their sums have other limits.
+This section applies @thm:lind-lindeberg-feller to the arrays of @sec:lind-arrays.
 
 ## Cycles, records and weighted signs
 
@@ -52,7 +52,7 @@ Let $Y_k = \pm k$ with the probability $1/(2k^2)$ each, and $Y_k = 0$ otherwise,
 In fact $S_n / \sqrt{n} \to 0$ almost surely. Since $\sum_k \mathbb{P}(Y_k \ne 0) = \sum_k 1/k^2 < \infty$, the first lemma of Borel and Cantelli (@thm:borel-cantelli-first) says that almost surely only finitely many $Y_k$ are not $0$. On that event $S_n$ is constant for large $n$, and $S_n / \sqrt{n} \to 0$.
 :::
 
-The variance of $S_n$ is $n$, but it sits on events of small probability. The right scale for $S_n$ is not $s_n$ here. When the variance is infinite, there is no $s_n$ at all. @sec:lind-stable shows that sums of Pareto variables then need the scale $n^{1/\alpha}$, and their limits are stable laws, not normal ones.
+The variance of $S_n$ is $n$, but it sits on events of small probability, so $s_n$ is not the right scale here. When the variance is infinite, there is no $s_n$ at all, and @sec:lind-stable shows that sums of Pareto variables need the scale $n^{1/\alpha}$ and converge to stable laws, not normal ones.
 
 ::: check chk:lind-examples
 1. For $a_k = 1/\sqrt{k}$, decide whether $S_n / s_n \Rightarrow Z$.

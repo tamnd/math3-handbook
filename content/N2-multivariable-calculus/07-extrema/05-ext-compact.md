@@ -41,7 +41,7 @@ With $c = \cos\theta \in [-1, 1]$ this is $p(c) = 2 - c^2 - c$. Its derivative $
 The function $x^2 + 2y^2 - x$ on the closed unit disc. (a) The graph, scaled by $1/2$ in height, with the boundary curve. The minimum $-\tfrac14$ is at an interior point, and the maximum $\tfrac94$ is at two points of the boundary. (b) The level curves are ellipses around $(\tfrac12, 0)$. The dashed ellipse $f = \tfrac94$ touches the circle at the two points of the maximum.
 :::
 
-The gradient at a point of the maximum is not zero: at $(-\tfrac12, \tfrac{\sqrt3}{2})$ it is $(-2, 2\sqrt3)$, which points out of the disc, along the radius. The function would grow further outside, but the disc stops it. Chapter 9 turns this observation into the method of Lagrange multipliers.
+The gradient at a point of the maximum is not zero: at $(-\tfrac12, \tfrac{\sqrt3}{2})$ it is $(-2, 2\sqrt3)$, which points out of the disc, along the radius. Chapter 9 turns this observation into the method of Lagrange multipliers.
 
 ## Coercive functions
 
@@ -59,7 +59,7 @@ Let $f \colon \mathbb{R}^n \to \mathbb{R}$ be continuous and coercive. Then $f$ 
 Take any point $\mathbf{p}$, and put $M = f(\mathbf{p})$. Choose $R$ with $f(\mathbf{x}) > M$ for $\lVert \mathbf{x} \rVert > R$. Then $\lVert \mathbf{p} \rVert \le R$. The closed ball $\overline{B}(\mathbf{0}, R)$ is compact, so $f$ takes a least value on it at some $\mathbf{q}$ (@thm:extreme-value-rn). Then $f(\mathbf{q}) \le f(\mathbf{p}) = M$, and outside the ball $f > M \ge f(\mathbf{q})$. So $f(\mathbf{q})$ is the least value of $f$ on $\mathbb{R}^n$. A global minimum is a local minimum on the open set $\mathbb{R}^n$, so it is a critical point by @thm:fermat-rn.
 :::
 
-So for a coercive differentiable function the global minimum is the critical point with the least value. You find all the critical points and compare their values, with no boundary to check.
+So for a coercive differentiable function the global minimum is the critical point with the least value, and there is no boundary to check.
 
 ::: example ex:ext-coercive (A coercive function with two minima)
 Let $f(x, y) = x^4 + y^4 - 4xy$. Put $r = \lVert (x, y) \rVert$. Since $(a + b)^2 \le 2(a^2 + b^2)$, we get $r^4 = (x^2 + y^2)^2 \le 2(x^4 + y^4)$. Also $|4xy| \le 2(x^2 + y^2) = 2r^2$. So $f \ge \tfrac12 r^4 - 2r^2$, which tends to $\infty$, and $f$ is coercive.

@@ -1,7 +1,7 @@
 ---
 title: Phân phối trên đường thẳng
 source: content/P3-probability-theory/01-measure-foundations/05-pspace-line.md
-source_hash: "4fda5f90"
+source_hash: "b55d7a30"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Khoảng $30$ phần trăm các giá trị bằng đúng $1$. Không giá trị 
 
 ## Hàm phân phối
 
-P1 đã chỉ ra rằng hàm phân phối $F(x) = \mathbb{P}(X \le x)$ xác định phân phối của một biến ngẫu nhiên (P1, @thm:cdf-determines-distribution), và @thm:pspace-law-unique đã giải thích lý do bằng định lý π-λ. N6 cho chiều ngược lại, cho phép ta dựng các phân phối từ các hàm.
+Hàm phân phối $F(x) = \mathbb{P}(X \le x)$ xác định phân phối của một biến ngẫu nhiên (P1, @thm:cdf-determines-distribution, và @thm:pspace-law-unique). N6 cho chiều ngược lại, cho phép ta dựng các phân phối từ các hàm.
 
 Nhắc lại (N6, @thm:omeas-stieltjes). Cho $F \colon \mathbb{R} \to [0, 1]$ không giảm và liên tục bên phải, với $F(x) \to 0$ khi $x \to -\infty$ và $F(x) \to 1$ khi $x \to \infty$. Khi đó có đúng một xác suất $\mu$ trên các tập Borel của $\mathbb{R}$ với $\mu((-\infty, x]) = F(x)$ với mọi $x$.
 
@@ -155,7 +155,7 @@ $$ \nu(B') = \int_{B'} h \, d\nu + \int_{B'} h \, d\gamma = \int_{B'} h \, d\nu 
 Vậy $\int_{B'} (1 - h) \, d\nu = 0$. Vì $1 - h > 0$ trên $B'$, điều này cho $\nu(B') = 0$. Vậy $\mu_{ac}$ liên tục tuyệt đối, và $\mu = \mu_d + \mu_{ac} + \mu_{sc}$.
 :::
 
-Mẹo cộng $\gamma$ vào $\nu$ đến từ chứng minh của von Neumann cho định lý Radon-Nikodym. Nó biến một câu hỏi về hai độ đo thành một đạo hàm Radon-Nikodym duy nhất. Cùng chứng minh đó áp dụng được cho các phân phối trên $\mathbb{R}^n$, với phân phối chuẩn tắc của $\mathbb{R}^n$ đóng vai trò $\gamma$.
+Cùng chứng minh đó áp dụng được cho các phân phối trên $\mathbb{R}^n$, với phân phối chuẩn tắc của $\mathbb{R}^n$ đóng vai trò $\gamma$.
 
 ::: example ex:pspace-mixed-parts (Các phần của phân phối hỗn hợp)
 Với phân phối hỗn hợp, $\mu_d$ là khối lượng $0.3$ tại $1$. Phần $\mu_{ac}$ có hàm mật độ $0.2$ trên $[0, 2]$. Phần $\mu_{sc}$ là $0.3$ lần phân phối Cantor dời đến $[2, 3]$, và nó tập trung trên tập có độ đo không $2 + K$. Bạn có thể đọc các phần này từ $F$. Bước nhảy $F(1) - F(1-) = 0.5 - 0.2 = 0.3$ là nguyên tử. Hệ số góc $0.2$ trên $(0, 2)$ là hàm mật độ. Mức tăng $F(3) - F(2) = 0.3$ xảy ra trên $2 + K$, nơi $F$ không có độ dốc.

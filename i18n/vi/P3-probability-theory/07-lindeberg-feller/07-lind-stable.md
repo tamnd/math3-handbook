@@ -1,12 +1,12 @@
 ---
 title: Phương sai vô hạn và phân phối ổn định
 source: content/P3-probability-theory/07-lindeberg-feller/07-lind-stable.md
-source_hash: "b8a8c555"
+source_hash: "080156d6"
 translator: agent
 reviewed_by: ""
 ---
 
-Mọi định lý cho đến giờ đều cần phương sai hữu hạn. Mục này cho thấy điều gì xảy ra khi không có chúng. Các tổng vẫn hội tụ theo phân phối sau một phép đổi thang đo, nhưng thang đo là $n^{1/\alpha}$ thay vì $\sqrt{n}$, và các giới hạn là những phân phối mới.
+Mọi định lý cho đến giờ đều cần phương sai hữu hạn. Không có chúng, các tổng vẫn hội tụ theo phân phối sau một phép đổi thang đo, nhưng thang đo là $n^{1/\alpha}$ thay vì $\sqrt{n}$, và các giới hạn là những phân phối mới.
 
 ## Tổng của các biến Pareto
 
@@ -48,7 +48,7 @@ Số hạng hiệu chỉnh giảm như $n^{1 - 2/\alpha}$, tức là $n^{-1/3}$ 
 Cho $\mu$ là một phân phối trên $\mathbb{R}$ không phải là một khối lượng điểm. Khi đó $\mu$ là một **phân phối ổn định** nếu, với $X, X_1, X_2, \ldots$ độc lập có phân phối $\mu$ và với mỗi $n \ge 1$, tồn tại $a_n > 0$ và $b_n \in \mathbb{R}$ sao cho $X_1 + \cdots + X_n$ có phân phối của $a_n X + b_n$.
 :::
 
-Các phân phối chuẩn là ổn định, với $a_n = \sqrt{n}$. Phân phối có hàm đặc trưng $e^{-c \lvert t \rvert^\alpha}$, $0 < \alpha \le 2$, là ổn định với $a_n = n^{1/\alpha}$ và $b_n = 0$, vì $(e^{-c \lvert t \rvert^\alpha})^n = e^{-c \lvert n^{1/\alpha} t \rvert^\alpha}$. Nó được gọi là phân phối ổn định đối xứng với chỉ số $\alpha$. Với $\alpha = 2$ nó là một phân phối chuẩn, và với $\alpha = 1$ nó là một phân phối Cauchy (@prop:chf-table). Có thể chứng minh rằng với mọi phân phối ổn định, $a_n = n^{1/\alpha}$ với một $\alpha \in (0, 2]$ nào đó [@feller1971]. @fig:lind-stable cho thấy các hàm mật độ, mà ta tính từ @prop:chf-density. Trong mọi phân phối ổn định, chỉ có ba phân phối có hàm mật độ dạng đóng bằng các hàm sơ cấp: phân phối chuẩn, phân phối Cauchy, và phân phối Lévy một phía với $\alpha = 1/2$.
+Các phân phối chuẩn là ổn định, với $a_n = \sqrt{n}$. Phân phối có hàm đặc trưng $e^{-c \lvert t \rvert^\alpha}$, $0 < \alpha \le 2$, là ổn định với $a_n = n^{1/\alpha}$ và $b_n = 0$, vì $(e^{-c \lvert t \rvert^\alpha})^n = e^{-c \lvert n^{1/\alpha} t \rvert^\alpha}$. Nó được gọi là phân phối ổn định đối xứng với chỉ số $\alpha$. Với $\alpha = 2$ nó là một phân phối chuẩn, và với $\alpha = 1$ nó là một phân phối Cauchy (@prop:chf-table). Có thể chứng minh rằng với mọi phân phối ổn định, $a_n = n^{1/\alpha}$ với một $\alpha \in (0, 2]$ nào đó [@feller1971]. @fig:lind-stable cho thấy các hàm mật độ, mà ta tính từ @prop:chf-density.
 
 ::: figure fig:lind-stable {fig=p3-lind-stable width=1.0 panels=2}
 Các phân phối ổn định đối xứng có hàm đặc trưng $e^{-\lvert t \rvert^\alpha}$. (a) Các hàm mật độ với $\alpha = 0.5$, $1$, $1.5$ và $2$, được tính bằng công thức nghịch đảo của @prop:chf-density. Với $\alpha$ nhỏ hơn, đỉnh cao hơn và đuôi nặng hơn. (b) Đuôi $\log_{10} \mathbb{P}(X > x)$ theo $\log_{10} x$ với $\alpha = 1$ và $1.5$, cùng các đường thẳng có độ dốc $-\alpha$ (nét đứt). Đuôi chuẩn rơi ra ngoài khung hình.
@@ -62,7 +62,7 @@ Cho $X$ có hàm đặc trưng $e^{-c \lvert t \rvert^\alpha}$ với $c > 0$ và
 Nếu $\mathbb{E} X^2 < \infty$ thì $\mathbb{E} X = 0$ do tính đối xứng, và @cor:chf-second-order cho $(1 - \varphi(t))/t^2 \to \mathbb{E} X^2 / 2 < \infty$ khi $t \to 0$. Nhưng $1 - e^{-c \lvert t \rvert^\alpha} \ge c \lvert t \rvert^\alpha / 2$ với $t$ nhỏ, và $\lvert t \rvert^{\alpha - 2} \to \infty$. Nếu $\mathbb{E} \lvert X \rvert < \infty$ thì $\lvert 1 - \varphi(t) \rvert \le \lvert t \rvert \, \mathbb{E} \lvert X \rvert$, vì $\lvert e^{iu} - 1 \rvert \le \lvert u \rvert$. Với $\alpha < 1$ điều này mâu thuẫn với cùng cận dưới đó, vì $\lvert t \rvert^{\alpha - 1} \to \infty$.
 :::
 
-Chính xác hơn, $\mathbb{P}(X > x)$ giảm như $x^{-\alpha}$, như trong khung (b), và do đó $\mathbb{E} \lvert X \rvert^p < \infty$ khi và chỉ khi $p < \alpha$. Phân phối Cauchy, với $\alpha = 1$, cũng có $\mathbb{E} \lvert X \rvert = \infty$. Vì vậy một phân phối ổn định với $\alpha < 2$ không bao giờ là giới hạn trong định lý giới hạn trung tâm.
+Chính xác hơn, $\mathbb{P}(X > x)$ giảm như $x^{-\alpha}$, như trong khung (b), và do đó $\mathbb{E} \lvert X \rvert^p < \infty$ khi và chỉ khi $p < \alpha$.
 
 ## Một phân phối Pareto một phía
 
@@ -89,7 +89,7 @@ Một phân phối $\mu$ thuộc **miền hấp dẫn** của một phân phối
 
 Một phân phối $\mu$ là một **phân phối khả phân vô hạn** nếu, với mỗi $n$, nó là phân phối của tổng của $n$ biến độc lập có cùng phân phối. Các phân phối chuẩn, các phân phối Poisson và các phân phối ổn định là khả phân vô hạn, chẳng hạn $e^{\lambda(e^{it} - 1)} = (e^{(\lambda/n)(e^{it} - 1)})^n$. Phân phối đều trên $[-1, 1]$ thì không, vì hàm đặc trưng $\sin t / t$ của nó có các không điểm, trong khi hàm đặc trưng của một phân phối khả phân vô hạn không có không điểm nào. Các phân phối khả phân vô hạn chính là các giới hạn của các tổng theo hàng $X_{n,1} + \cdots + X_{n,k_n} - b_n$, trong đó các số hạng của mỗi hàng độc lập và nhỏ đều theo xác suất, và $b_n$ là các hằng số. Ở đây các số hạng không cần được định tâm, và tổng các phương sai của chúng không cần bằng $1$. Giới hạn Poisson của P1, cho tổng của $n$ biến Bernoulli với tham số $\lambda/n$, là một ví dụ. Lévy và Khinchin đã mô tả tất cả các phân phối này [@gnedenkokolmogorov1954]: hàm đặc trưng là $e^{\psi(t)}$ với
 $$ \psi(t) = i b t - \frac{\sigma^2 t^2}{2} + \int_{\mathbb{R} \setminus \{0\}} \big( e^{itx} - 1 - itx \mathbf{1}\{\lvert x \rvert \le 1\} \big) \, \nu(dx) , $$ {#eq:lind-levy-khinchin}
-trong đó $b \in \mathbb{R}$, $\sigma^2 \ge 0$, và $\nu$ là một độ đo với $\int \min(1, x^2) \, \nu(dx) < \infty$. Phần chuẩn là $\sigma^2$, và $\nu$ mô tả các bước nhảy. Với phân phối ổn định đối xứng có chỉ số $\alpha < 2$, $\sigma^2 = 0$ và $\nu(dx) = c \lvert x \rvert^{-\alpha - 1} dx$, như @eq:lind-pareto-chf gợi ý. Chương 12 gặp quá trình Poisson, có các số gia mang phân phối Poisson, và Tập P4 nghiên cứu các quá trình có số gia khả phân vô hạn.
+trong đó $b \in \mathbb{R}$, $\sigma^2 \ge 0$, và $\nu$ là một độ đo với $\int \min(1, x^2) \, \nu(dx) < \infty$. Phần chuẩn là $\sigma^2$, và $\nu$ mô tả các bước nhảy. Với phân phối ổn định đối xứng có chỉ số $\alpha < 2$, $\sigma^2 = 0$ và $\nu(dx) = c \lvert x \rvert^{-\alpha - 1} dx$, như @eq:lind-pareto-chf gợi ý.
 
 ::: check chk:lind-stable
 1. Trong @ex:lind-symmetric-pareto với $\alpha = 1$, phân phối giới hạn của $S_n / n$ là gì? $S_n / n$ có hội tụ hầu chắc chắn không?
