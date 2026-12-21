@@ -38,14 +38,14 @@ Dấu bằng đòi hỏi $\lambda_l = 1$ với mọi $l$, tức là $B = I$, t�
 
 Khi mỗi $\gamma_{ij}$ bằng 0 hoặc 1, bước M cho trung bình mẫu và [[sample-covariance|ma trận hiệp phương sai mẫu]] của mỗi cụm, với số chia $N_j$.
 
-Một thành phần trên ít hơn $p + 1$ điểm phân biệt có $\hat\Sigma_j$ kỳ dị. Ngưỡng xử lý trường hợp này: sau bước M, ta viết $\hat\Sigma_j = U \Lambda U^{\mathsf T}$ và nâng mỗi trị riêng nhỏ hơn $\varepsilon$ lên $\varepsilon$. @exr:gmm-m-step-calculus cũng chứng tỏ rằng ma trận này cực đại hóa $Q_j$ trên các ma trận hiệp phương sai có mọi trị riêng ít nhất là $\varepsilon$, nên @thm:gmm-em-ascent vẫn đúng.
+Một thành phần trên ít hơn $p + 1$ điểm phân biệt có $\hat\Sigma_j$ kỳ dị. Ngưỡng sàn xử lý trường hợp này: sau bước M, ta viết $\hat\Sigma_j = U \Lambda U^{\mathsf T}$ và nâng mỗi trị riêng nhỏ hơn $\varepsilon$ lên $\varepsilon$. @exr:gmm-m-step-calculus cũng chứng tỏ rằng ma trận này cực đại hóa $Q_j$ trên các ma trận hiệp phương sai có mọi trị riêng ít nhất là $\varepsilon$, nên @thm:gmm-em-ascent vẫn đúng.
 
 ## Thuật toán
 
 Các mật độ có thể bị tràn dưới, nên bước E dùng $a_{ij} = \log \pi_j + \log f(x_i; \mu_j, \Sigma_j)$ tính từ [[cholesky-factorization|nhân tử Cholesky]] của $\Sigma_j$, dùng [[log-sum-exp|log-sum-exp]] $\ell_i = \log \sum_j e^{a_{ij}}$ với $a_{ij}$ lớn nhất được rút ra trước, và $\gamma_{ij} = e^{a_{ij} - \ell_i}$.
 
 ::: algorithm alg:gmm-em (EM cho một hỗn hợp Gauss)
-1. đầu vào: các điểm $x_1, \dots, x_n$, một điểm khởi đầu $\theta_0$, ngưỡng $\varepsilon$, một dung sai $\tau$ và một cận $T$ cho số bước
+1. đầu vào: các điểm $x_1, \dots, x_n$, một điểm khởi đầu $\theta_0$, ngưỡng sàn $\varepsilon$, một dung sai $\tau$ và một cận $T$ cho số bước
 2. bước E: tính $\gamma_{ij}$ và $\ell_0 = \ell(\theta_0)$ từ $\theta_0$ bằng log-sum-exp
 3. với $t = 1, \dots, T$:
 4. | bước M: tính $\hat\pi_j$, $\hat\mu_j$ và $\hat\Sigma_j$ theo @eq:gmm-m-step, và nâng mỗi trị riêng nhỏ hơn $\varepsilon$ của mỗi $\hat\Sigma_j$ lên $\varepsilon$

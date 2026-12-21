@@ -14,7 +14,7 @@ C. F. J. Wu đã tìm ra các điều kiện để các giới hạn của EM l�
 Giả sử các tham số chạy trên một tập mở $\Theta \subseteq \mathbb{R}^d$, $f(x, z; \theta)$ khả vi theo $\theta$ với mọi $z$, và $Q(\theta \mid \theta')$ liên tục theo cả hai đối số. Giả thiết rằng với mọi $\theta' \in \Theta$ bước M có một điểm cực đại của $Q(\cdot \mid \theta')$ trong $\Theta$, và tập $\{\theta \in \Theta : \ell(\theta) \ge \ell(\theta_0)\}$ là compact. Khi đó mọi điểm giới hạn $\theta^*$ của một dãy EM $\theta_0, \theta_1, \dots$ là một [[critical-point|điểm tới hạn]] của $\ell$, và $\ell(\theta_t)$ tăng đến $\ell(\theta^*)$.
 :::
 
-@exr:gmm-wu cho chứng minh. Một điểm tới hạn có thể là một [[local-maximum|cực đại địa phương]] hoặc một điểm yên ngựa, thậm chí là một cực tiểu địa phương nếu lần chạy rơi đúng vào nó. Định lý không nói rằng dãy $\theta_t$ hội tụ. Wu còn chứng minh rằng dãy hội tụ khi các điểm tới hạn có cùng giá trị giới hạn của $\ell$ chỉ gồm một điểm, hoặc tạo thành một tập rời rạc và $\lVert \theta_{t+1} - \theta_t \rVert \to 0$.
+@exr:gmm-wu cho chứng minh. Một điểm tới hạn có thể là một [[local-maximum|cực đại địa phương]] hoặc một điểm yên ngựa, thậm chí là một cực tiểu địa phương nếu lần chạy rơi đúng vào nó. Định lý không nói rằng dãy $\theta_t$ hội tụ. Wu còn chứng minh rằng dãy hội tụ khi tập các điểm tới hạn tại đó $\ell$ bằng giá trị giới hạn chỉ gồm một điểm, hoặc tạo thành một tập rời rạc và $\lVert \theta_{t+1} - \theta_t \rVert \to 0$.
 
 Với một hỗn hợp Gauss thì không có tập compact như vậy, theo phần 1 của @thm:gmm-unbounded: một dãy có thể tiến tới một gai nhọn, nơi $\Sigma_j$ trở nên kỳ dị. Ngưỡng sàn chặn $\ell$, nhưng tập của định lý vẫn có thể không compact, chẳng hạn khi một trọng số dần về 0. Có ngưỡng sàn thì tập tham số cũng không còn mở, nên một giới hạn bị ngưỡng sàn giữ lại không nhất thiết là điểm tới hạn của $\ell$. Vì vậy ta kiểm tra từng lần khớp, và @alg:gmm-bic loại bỏ các lần khớp bị ngưỡng sàn giữ lại.
 
@@ -22,10 +22,10 @@ Với một hỗn hợp Gauss thì không có tập compact như vậy, theo ph�
 
 Gần một giới hạn $\theta^*$, ánh xạ EM $\theta_t \mapsto \theta_{t+1}$ hành xử như phần tuyến tính của nó:
 $$ \theta_{t+1} - \theta^* \approx J (\theta_t - \theta^*) , $$
-trong đó $J$ là đạo hàm của ánh xạ tại $\theta^*$. Dempster, Laird và Rubin đã chứng minh rằng khi thông tin quan sát $-\nabla^2 \ell(\theta^*)$ xác định dương, các trị riêng của $J$ nằm trong $[0, 1)$ và đo phần thông tin mà các biến ẩn che giấu [@dempster1977]. Sai số co lại xấp xỉ theo trị riêng lớn nhất sau mỗi bước. Vì vậy EM có [[order-of-convergence|bậc hội tụ]] 1, và tốc độ của nó kém khi các thành phần chồng lên nhau (@fig:gmm-convergence).
+trong đó $J$ là đạo hàm của ánh xạ tại $\theta^*$. Dempster, Laird và Rubin đã chứng minh rằng khi thông tin quan sát $-\nabla^2 \ell(\theta^*)$ xác định dương, các trị riêng của $J$ nằm trong $[0, 1)$ và đo phần thông tin mà các biến ẩn che giấu [@dempster1977]. Sau mỗi bước, sai số co lại theo hệ số xấp xỉ bằng trị riêng lớn nhất. Vì vậy EM có [[order-of-convergence|bậc hội tụ]] 1, và tốc độ của nó kém khi các thành phần chồng lên nhau (@fig:gmm-convergence).
 
 ::: figure fig:gmm-convergence {fig=c5-gmm-convergence width=0.85}
-Dữ liệu mô phỏng: 200 điểm từ $\mathcal{N}(0, 1)$ và 200 điểm từ $\mathcal{N}(\Delta, 1)$, hạt giống 20261221. Khoảng chênh $\ell^* - \ell(\theta_t)$ trên thang logarit theo bước $t$ của EM với $k = 2$, khởi đầu từ các trọng số $\frac12$, các trung bình $\bar x \pm s$ và cả hai phương sai bằng $s^2$. Với $\Delta = 4$ khoảng chênh co lại khoảng 0.55 mỗi bước và xuống dưới $10^{-6}$ sau 26 bước. Với $\Delta = 1.5$ nó co lại khoảng 0.9986 mỗi bước và cần 2288 bước.
+Dữ liệu mô phỏng: 200 điểm từ $\mathcal{N}(0, 1)$ và 200 điểm từ $\mathcal{N}(\Delta, 1)$, hạt giống 20261221. Khoảng chênh $\ell^* - \ell(\theta_t)$ trên thang logarit theo bước $t$ của EM với $k = 2$, khởi đầu từ các trọng số $\frac12$, các trung bình $\bar x \pm s$ và cả hai phương sai bằng $s^2$. Với $\Delta = 4$ khoảng chênh co lại theo hệ số khoảng 0.55 mỗi bước và xuống dưới $10^{-6}$ sau 26 bước. Với $\Delta = 1.5$ nó co lại theo hệ số khoảng 0.9986 mỗi bước và cần 2288 bước.
 :::
 
 Với $\Delta = 4$ kết quả khớp gần với sự thật. Với $\Delta = 1.5$ các bướu hòa vào nhau, và kết quả khớp xa sự thật. EM chậm thường là dấu hiệu của một hàm hợp lý phẳng.
@@ -36,7 +36,7 @@ Với $\Delta = 4$ kết quả khớp gần với sự thật. Với $\Delta = 1
 
 ## Chọn số thành phần
 
-Một $k$ lớn hơn không bao giờ làm giảm hợp lý lớn nhất, nên hàm hợp lý không thể chọn $k$. Chương 6 nghiên cứu các tiêu chuẩn tính phí cho các tham số, chẳng hạn tiêu chuẩn thông tin Bayes của Schwarz [@schwarz1978],
+Một $k$ lớn hơn không bao giờ làm giảm giá trị hợp lý lớn nhất, nên hàm hợp lý không thể chọn $k$. Chương 6 nghiên cứu các tiêu chuẩn tính phí cho các tham số, chẳng hạn tiêu chuẩn thông tin Bayes của Schwarz [@schwarz1978],
 $$ \mathrm{BIC} = -2 \ell(\hat\theta) + d \log n , $$ {#eq:gmm-bic}
 trong đó $\hat\theta$ là kết quả khớp, $d$ là số tham số tự do @eq:gmm-params và $n$ là số điểm. Giá trị nhỏ hơn thì tốt hơn. Mỗi tham số thêm vào phải nâng $\ell$ lên hơn $\frac12 \log n$ thì mới bù được chi phí của nó.
 
@@ -79,10 +79,10 @@ Trong @fig:gmm-bic, BIC chọn $k = 3$ cho dữ liệu chim cánh cụt, đúng 
 BIC theo số thành phần $k$, mỗi lần khớp là lần tốt nhất trong 20 lần chạy không bị ngưỡng sàn giữ lại. Trái: 221 lần phun đã đo của Old Faithful, với giá trị nhỏ nhất 2111.68 tại $k = 4$. Phải: 342 con chim cánh cụt đã chuẩn hóa, với giá trị nhỏ nhất 2549.60 tại $k = 3$.
 :::
 
-Với Old Faithful BIC chọn $k = 4$, với $k = 3$ ở sát bên, và các thành phần này mô tả mật độ chứ không phải các kiểu phun có thật về mặt vật lý.
+Với Old Faithful BIC chọn $k = 4$, và $k = 3$ theo sát ngay sau, và các thành phần này mô tả mật độ, nhưng không phải là các kiểu phun có thật về mặt vật lý.
 
 ::: check chk:gmm-convergence
-1. Vì sao hợp lý lớn nhất không bao giờ giảm khi $k$ tăng?
+1. Vì sao giá trị hợp lý lớn nhất không bao giờ giảm khi $k$ tăng?
 2. Với $n = 221$, một tham số thêm vào phải nâng $\ell$ lên bao nhiêu để làm giảm BIC?
 3. EM cần 2000 bước trên một tập dữ liệu. Điều này gợi ý gì về các thành phần?
 :::

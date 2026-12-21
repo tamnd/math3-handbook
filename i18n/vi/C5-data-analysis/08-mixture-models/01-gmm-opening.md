@@ -1,5 +1,5 @@
 ---
-title: "Hai loại lần phun"
+title: "Hai loại phun trào"
 source: content/C5-data-analysis/08-mixture-models/01-gmm-opening.md
 source_hash: "50e45e4b"
 translator: agent
@@ -31,7 +31,7 @@ Với các tham số đã khớp và một thời gian chờ 65 phút, xác su�
 Bài toán thật không có cả loại lẫn tham số. Thuật toán EM luân phiên giữa hai bài toán dễ, và @sec:gmm-em chứng minh rằng mỗi vòng đều nâng hàm hợp lý.
 
 ::: check chk:gmm-opening
-1. Trong mô hình @eq:gmm-two với các giá trị đã khớp, bao nhiêu phần các lần phun có thời gian chờ thuộc loại dài?
+1. Trong mô hình @eq:gmm-two với các giá trị đã khớp, bao nhiêu phần trăm số lần phun có thời gian chờ thuộc loại dài?
 2. Vì sao một đường cong chuẩn đơn lẻ khớp kém với các thời gian chờ, dù nó có đúng trung bình và phương sai?
 3. Thời gian chờ 54 phút nằm tại trung bình của loại ngắn. Xác suất để nó đến từ loại ngắn có bằng 1 không? Vì sao có hoặc vì sao không?
 :::

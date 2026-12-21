@@ -14,7 +14,7 @@ $$ f(x) = \sum_{j=1}^{k} \pi_j f_j(x) $$ {#eq:gmm-mixture}
 là một **hỗn hợp hữu hạn** với các thành phần $f_j$ và các trọng số $\pi_j$. Một **mô hình hỗn hợp** là một họ các mật độ như vậy trong đó mỗi $f_j$ chạy qua một họ có tham số.
 :::
 
-Một hỗn hợp là luật của một phép thử hai giai đoạn. Trước hết rút một nhãn $z \in \{1, \dots, k\}$ với $P(z = j) = \pi_j$. Sau đó rút $x$ từ $f_z$. Cặp $(x, z)$ có mật độ đồng thời $\pi_z f_z(x)$, và lấy tổng theo $z$ cho @eq:gmm-mixture dưới dạng [[marginal-distribution|mật độ biên]] của $x$. Nhãn là một **biến ẩn**: nó là một phần của mô hình, và nó không được quan sát.
+Một hỗn hợp là phân phối của một phép thử hai giai đoạn. Trước hết rút một nhãn $z \in \{1, \dots, k\}$ với $P(z = j) = \pi_j$. Sau đó rút $x$ từ $f_z$. Cặp $(x, z)$ có mật độ đồng thời $\pi_z f_z(x)$, và lấy tổng theo $z$ cho @eq:gmm-mixture dưới dạng [[marginal-distribution|mật độ biên]] của $x$. Nhãn là một **biến ẩn**: nó là một phần của mô hình, và nó không được quan sát.
 
 ::: definition def:gmm-gaussian-mixture (Hỗn hợp Gauss)
 Một **hỗn hợp Gauss** với $k$ thành phần trên $\mathbb{R}^p$ có mật độ
@@ -69,7 +69,7 @@ Với phần 2, cho $\Sigma$ có mọi trị riêng đều ít nhất là $\vare
 Hàm log hợp lý của các thời gian chờ cho hỗn hợp $\frac12 \mathcal{N}(72.31, 13.87^2) + \frac12 \mathcal{N}(80, s^2)$ theo $s$ trên thang logarit. Nó nhỏ nhất, bằng $-1362.98$, gần $s = 0.26$, và sau đó tăng không bị chặn khi $s \to 0$. Đường nét đứt là log hợp lý $-1157.54$ của phép khớp ở @sec:gmm-opening, và đường cong vượt qua nó tại $s = 3.3 \cdot 10^{-8}$.
 :::
 
-Một gai nhọn trên một điểm là một mô hình tồi cho dữ liệu đã làm tròn đến số phút nguyên. Ta có thể chặn dưới các trị riêng, như trong phần 2, thêm một tiên nghiệm phạt các phương sai nhỏ, hoặc khởi động EM ở xa các gai nhọn. Chương này làm cách thứ nhất và cách thứ ba. Mọi phép khớp đều đặt một ngưỡng sàn $\varepsilon = 10^{-6}$ lên các trị riêng. Trong các phép khớp mà bài viết giữ lại, ngưỡng này không có hiệu lực. @exr:gmm-waits-bic cho thấy một phép khớp mà ở đó ngưỡng có hiệu lực, và @sec:gmm-convergence loại bỏ các phép khớp như vậy.
+Một gai nhọn trên một điểm là một mô hình tồi cho dữ liệu đã làm tròn đến số phút nguyên. Ta có thể chặn dưới các trị riêng, như trong phần 2, thêm một tiên nghiệm phạt các phương sai nhỏ, hoặc khởi động EM ở xa các gai nhọn. Chương này làm cách thứ nhất và cách thứ ba. Mọi phép khớp đều đặt một ngưỡng sàn $\varepsilon = 10^{-6}$ lên các trị riêng. Trong các phép khớp mà chương này giữ lại, ngưỡng này không có hiệu lực. @exr:gmm-waits-bic cho thấy một phép khớp mà ở đó ngưỡng có hiệu lực, và @sec:gmm-convergence loại bỏ các phép khớp như vậy.
 
 ## Độ trách nhiệm
 

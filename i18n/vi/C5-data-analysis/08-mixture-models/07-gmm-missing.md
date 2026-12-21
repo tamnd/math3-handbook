@@ -106,4 +106,4 @@ Ma trận $J$ của định lý cho tốc độ hội tụ. Phần tử góc tr�
 
 ## Liên kết: EM và entropy tương đối {#sec:gmm-link-p3 link=P3}
 
-Các chứng minh của @sec:gmm-em dùng các tổng trên một tập hữu hạn các giá trị ẩn. Với entropy tương đối của P3, đẳng thức $\ell(\theta) - F(q, \theta) = D(q \,\|\, f(\cdot \mid x; \theta))$ đúng với mọi biến ẩn, rời rạc, liên tục hay hỗn hợp, và chứng minh tính đi lên vẫn như cũ.
+Các chứng minh của @sec:gmm-em dùng các tổng trên một tập hữu hạn các giá trị ẩn. Với entropy tương đối của P3, đẳng thức $\ell(\theta) - F(q, \theta) = D(q \,\|\, f(\cdot \mid x; \theta))$ đúng với mọi biến ẩn, rời rạc, liên tục hay hỗn hợp, và chứng minh rằng hàm hợp lý không giảm vẫn như cũ.

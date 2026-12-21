@@ -21,12 +21,12 @@ Hãy đếm số tham số tự do của một hỗn hợp Gauss có $k$ thành 
 ::: exercise exr:gmm-one-normal-bounded {level=2}
 Khiếm khuyết của @thm:gmm-unbounded cần hai thành phần. Cho $x_1, \dots, x_n \in \mathbb{R}^p$ có trung bình $\bar x$ và ma trận hiệp phương sai $S$ với số chia $n$.
 
-1. Hãy dùng @thm:gmm-m-step với $k = 1$ để chứng tỏ rằng khi $S$ xác định dương, log hợp lý của một luật chuẩn không vượt quá $-\frac{n}{2} \big( \log\det(2\pi S) + p \big)$.
+1. Hãy dùng @thm:gmm-m-step với $k = 1$ để chứng tỏ rằng khi $S$ xác định dương, log hợp lý của một phân phối chuẩn không vượt quá $-\frac{n}{2} \big( \log\det(2\pi S) + p \big)$.
 2. Hãy chứng tỏ rằng khi các điểm nằm trong một siêu phẳng, log hợp lý này không bị chặn trên.
 :::
 
 ::: exercise exr:gmm-elbo-kl {level=2}
-Cho $Z$ có luật $q$ và đặt $Y = f(x, Z; \theta) / q(Z)$. Hãy chứng minh bất đẳng thức $F(q, \theta) \le \ell(\theta)$ của @prop:gmm-elbo bằng bất đẳng thức Jensen (@thm:jensen) áp dụng cho $\log Y$. Cách này cần thêm điều gì cho trường hợp đẳng thức?
+Cho $Z$ có phân phối $q$ và đặt $Y = f(x, Z; \theta) / q(Z)$. Hãy chứng minh bất đẳng thức $F(q, \theta) \le \ell(\theta)$ của @prop:gmm-elbo bằng bất đẳng thức Jensen (@thm:jensen) áp dụng cho $\log Y$. Cách này cần thêm điều gì cho trường hợp đẳng thức?
 :::
 
 ::: exercise exr:gmm-label-switching {level=2}
@@ -105,5 +105,5 @@ theorem gmm_log_le_sub_one (x : ℝ) (hx : 0 < x) : Real.log x ≤ x - 1 := by
 ## Cùng trao đổi
 
 - BIC chọn bốn thành phần cho Old Faithful. Bạn có báo cáo với một nhà địa chất rằng có bốn kiểu phun không?
-- Hàm hợp lý của một hỗn hợp Gauss không bị chặn, vậy mà EM vẫn cho các kết quả khớp hợp lý. Lỗi nằm ở nguyên lý hợp lý cực đại, hay ở mô hình của dữ liệu đã làm tròn?
+- Hàm hợp lý của một hỗn hợp Gauss không bị chặn, vậy mà EM vẫn cho các kết quả khớp có ý nghĩa. Lỗi nằm ở nguyên lý hợp lý cực đại, hay ở mô hình của dữ liệu đã làm tròn?
 - Một cuộc khảo sát bị thiếu 30 phần trăm câu trả lời cho một câu hỏi. Khi nào bạn sẽ tin ước lượng EM?

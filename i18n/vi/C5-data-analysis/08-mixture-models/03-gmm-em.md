@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Thuật toán EM dùng được cho mọi mô hình có một biến ẩn, nên ta phát biểu nó ở dạng tổng quát. Viết $x$ cho toàn bộ dữ liệu quan sát được và $z$ cho toàn bộ các biến ẩn, nhận giá trị trong một tập hữu hạn $\mathcal{Z}$. Mô hình cho một mật độ đồng thời $f(x, z; \theta)$, và ta giả sử rằng $f(x, z; \theta) > 0$ với mọi $z$ và mọi $\theta$. Với một hỗn hợp, điều này đúng khi mọi trọng số $\pi_j$ đều dương, và ta chọn chúng như vậy. Dữ liệu có mật độ
 $$ f(x; \theta) = \sum_{z \in \mathcal{Z}} f(x, z; \theta) , $$
-và hàm log hợp lý là $\ell(\theta) = \log f(x; \theta)$. [[conditional-density|Luật có điều kiện]] của $z$ khi biết dữ liệu là $f(z \mid x; \theta) = f(x, z; \theta) / f(x; \theta)$.
+và hàm log hợp lý là $\ell(\theta) = \log f(x; \theta)$. [[conditional-density|Phân phối có điều kiện]] của $z$ khi biết dữ liệu là $f(z \mid x; \theta) = f(x, z; \theta) / f(x; \theta)$.
 
 ## Hợp lý của dữ liệu đầy đủ
 
@@ -18,7 +18,7 @@ và hàm log hợp lý là $\ell(\theta) = \log f(x; \theta)$. [[conditional-den
 
 Với một mẫu $x_1, \dots, x_n$ từ một hỗn hợp Gauss, $z = (z_1, \dots, z_n)$ chứa các nhãn, nên $\mathcal{Z}$ có $k^n$ phần tử. Các cặp $(x_i, z_i)$ độc lập, nên
 $$ \ell_c(\theta; z) = \sum_{i=1}^{n} \sum_{j=1}^{k} [z_i = j] \big( \log \pi_j + \log f(x_i; \mu_j, \Sigma_j) \big) , $$ {#eq:gmm-complete}
-trong đó $[z_i = j]$ bằng 1 khi $z_i = j$ và bằng 0 trong trường hợp ngược lại. Nó tách thành một bài toán cho các trọng số và một bài toán cho mỗi thành phần, đó là bài toán dễ thứ nhất của @sec:gmm-opening. Luật có điều kiện của $z$ khi biết $x$ là một tích theo các điểm, với các thừa số $P(z_i = j \mid x_i) = \gamma_{ij}$ của @def:gmm-responsibility.
+trong đó $[z_i = j]$ bằng 1 khi $z_i = j$ và bằng 0 trong trường hợp ngược lại. Nó tách thành một bài toán cho các trọng số và một bài toán cho mỗi thành phần, đó là bài toán dễ thứ nhất của @sec:gmm-opening. Phân phối có điều kiện của $z$ khi biết $x$ là một tích theo các điểm, với các thừa số $P(z_i = j \mid x_i) = \gamma_{ij}$ của @def:gmm-responsibility.
 
 ## Kỳ vọng và cực đại hóa
 
@@ -47,14 +47,14 @@ Với mọi $\theta$ và $z$, $\log f(x, z; \theta) = \ell(\theta) + \log f(z \m
 $$ Q(\theta \mid \theta_t) = \ell(\theta) + H(\theta \mid \theta_t) , \qquad H(\theta \mid \theta_t) = \sum_{z \in \mathcal{Z}} f(z \mid x; \theta_t) \log f(z \mid x; \theta) . $$
 Trừ đẳng thức này tại $\theta = \theta_t$ khỏi đẳng thức tại $\theta = \theta_{t+1}$:
 $$ \ell(\theta_{t+1}) - \ell(\theta_t) = \big( Q(\theta_{t+1} \mid \theta_t) - Q(\theta_t \mid \theta_t) \big) + \big( H(\theta_t \mid \theta_t) - H(\theta_{t+1} \mid \theta_t) \big) . $$
-Ngoặc cuối cùng là $\sum_z f(z \mid x; \theta_t) \log \frac{f(z \mid x; \theta_t)}{f(z \mid x; \theta_{t+1})}$, tức [[kullback-leibler-divergence|độ phân kỳ Kullback-Leibler]] $D\big( f(\cdot \mid x; \theta_t) \,\|\, f(\cdot \mid x; \theta_{t+1}) \big)$ của @def:mle-kl. Bất đẳng thức Gibbs (@thm:mle-gibbs) nói rằng nó ít nhất là 0, với dấu bằng chỉ khi hai luật có điều kiện bằng nhau.
+Ngoặc cuối cùng là $\sum_z f(z \mid x; \theta_t) \log \frac{f(z \mid x; \theta_t)}{f(z \mid x; \theta_{t+1})}$, tức [[kullback-leibler-divergence|độ phân kỳ Kullback-Leibler]] $D\big( f(\cdot \mid x; \theta_t) \,\|\, f(\cdot \mid x; \theta_{t+1}) \big)$ của @def:mle-kl. Bất đẳng thức Gibbs (@thm:mle-gibbs) nói rằng nó ít nhất là 0, với dấu bằng chỉ khi hai phân phối có điều kiện bằng nhau.
 :::
 
-Vì vậy $\ell(\theta_t)$ không bao giờ giảm, và nó hội tụ khi $\ell$ bị chặn trên, như dưới ngưỡng của @thm:gmm-unbounded.
+Vì vậy $\ell(\theta_t)$ không bao giờ giảm, và nó hội tụ khi $\ell$ bị chặn trên, như khi có ngưỡng sàn của @thm:gmm-unbounded.
 
 ## Cận dưới của bằng chứng
 
-Cho $q$ là một hàm khối xác suất bất kỳ trên $\mathcal{Z}$ với $q(z) > 0$ với mọi $z$.
+Cho $q$ là một hàm khối xác suất bất kỳ trên $\mathcal{Z}$ sao cho $q(z) > 0$ với mọi $z$.
 
 ::: definition def:gmm-elbo (Cận dưới của bằng chứng)
 **Cận dưới của bằng chứng**, hay **ELBO**, của $q$ và $\theta$ là
@@ -96,5 +96,5 @@ EM trên 299 thời gian chờ với $k = 2$, khởi đầu tại các trọng s
 ::: check chk:gmm-em
 1. Với một hỗn hợp có $n = 299$ và $k = 2$, $\mathcal{Z}$ có bao nhiêu phần tử, và bước E tính bao nhiêu độ trách nhiệm?
 2. Bất đẳng thức nào của P2 chứng minh @thm:gmm-em-ascent?
-3. Nếu $q$ là luật có điều kiện của $z$ khi biết $x$ ứng với $\theta_t$, thì $F(q, \theta_t)$ bằng bao nhiêu?
+3. Nếu $q$ là phân phối có điều kiện của $z$ khi biết $x$ ứng với $\theta_t$, thì $F(q, \theta_t)$ bằng bao nhiêu?
 :::

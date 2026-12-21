@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Lịch sử
 
-K. Pearson khớp hỗn hợp đầu tiên của hai đường cong chuẩn vào năm 1894, cho một tổ chức đồ lệch của 1000 con cua ở Naples do W. F. R. Weldon đo. Ông khớp năm mômen và giải bằng tay một phương trình bậc chín [@pearson1894]. S. Yakowitz và J. Spragins chứng minh vào năm 1968 rằng các hỗn hợp hữu hạn của các phân phối chuẩn là khả định [@yakowitz1968].
+K. Pearson khớp hỗn hợp đầu tiên của hai đường cong chuẩn vào năm 1894, cho một biểu đồ tần suất bị lệch của 1000 con cua ở Naples do W. F. R. Weldon đo. Ông khớp năm mômen và giải bằng tay một phương trình bậc chín [@pearson1894]. S. Yakowitz và J. Spragins chứng minh vào năm 1968 rằng các hỗn hợp hữu hạn của các phân phối chuẩn là khả định [@yakowitz1968].
 
 A. Dempster, N. Laird và D. Rubin đưa ra dạng tổng quát vào năm 1977, đặt tên cho nó, chứng minh rằng hàm hợp lý không bao giờ giảm, và cho tốc độ hội tụ theo lượng thông tin bị thiếu [@dempster1977]. Chứng minh của họ về sự hội tụ của các tham số có một lỗ hổng. C. F. J. Wu tìm ra lỗ hổng ấy và đưa ra các điều kiện đúng vào năm 1983 [@wu1983]. R. Neal và G. Hinton đọc EM như phép tăng theo tọa độ trên một hàm duy nhất vào năm 1998, điều này biện minh cho các biến thể tăng dần và thưa [@neal1998].
 

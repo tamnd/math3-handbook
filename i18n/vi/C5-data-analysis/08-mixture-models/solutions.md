@@ -9,9 +9,9 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:gmm-opening
-1. Kiểu phun dài có trọng số 0.6924, nên chiếm khoảng 69 phần trăm số lần phun.
+1. Loại phun dài có trọng số 0.6924, nên chiếm khoảng 69 phần trăm số lần phun.
 2. Một mật độ chuẩn có một bướu, tại trung bình của nó. Trung bình 72.31 nằm trong thung lũng giữa hai bướu của các thời gian chờ, nơi có ít thời gian chờ rơi vào, và đường cong quá thấp ở cả hai bướu.
-3. Không. Kiểu phun dài cũng có mật độ dương tại 54. Độ trách nhiệm là $0.3076 f(54; 54.20, 4.95^2) / f(54) = 0.997$, gần 1 nhưng nhỏ hơn 1.
+3. Không. Loại phun dài cũng có mật độ dương tại 54. Độ trách nhiệm là $0.3076 f(54; 54.20, 4.95^2) / f(54) = 0.997$, gần 1 nhưng nhỏ hơn 1.
 :::
 
 ::: answer chk:gmm-mixtures
@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:gmm-convergence
-1. Một kết quả khớp với $k$ thành phần cũng là một kết quả khớp với $k + 1$ thành phần, khi thêm một thành phần có trọng số 0. Vậy hợp lý lớn nhất trên họ lớn hơn ít nhất cũng lớn bằng.
+1. Một kết quả khớp với $k$ thành phần cũng là một kết quả khớp với $k + 1$ thành phần, khi thêm một thành phần có trọng số 0. Vậy giá trị hợp lý lớn nhất trên họ lớn hơn ít nhất cũng bằng giá trị trên họ nhỏ hơn.
 2. Bằng $\frac12 \log 221 = 2.70$.
 3. Rằng các thành phần chồng lên nhau và hàm hợp lý phẳng theo một hướng nào đó, nên các tham số được xác định kém.
 :::
@@ -79,7 +79,7 @@ Hàm logarit là hàm lõm, nên bất đẳng thức Jensen cho $E \log Y \le \
 
 ::: solution exr:gmm-label-switching
 1. $\pi f(x; \mu, \sigma^2) + (1 - \pi) f(x; \mu, \sigma^2) = f(x; \mu, \sigma^2)$ với mọi $\pi$. Vậy cả một đoạn tham số cho cùng một mật độ, và mô hình không khả định ở đó, kể cả khi bỏ qua thứ tự của các thành phần. Dữ liệu không thể ước lượng $\pi$ tại một điểm như vậy.
-2. Trung bình có các trọng số $\frac12, \frac12$, cả hai trung bình bằng $\frac12(\mu_1 + \mu_2)$ và cả hai phương sai bằng $\frac12(\sigma_1^2 + \sigma_2^2)$. Hai thành phần của nó bằng nhau, nên nó là một luật chuẩn. Với các thời gian chờ, luật này là $\mathcal{N}(67.28, 40.44)$, có một bướu nằm trong thung lũng của dữ liệu. Các lần chạy trả về $\theta$ và $\theta^\sigma$ mô tả cùng một kết quả khớp, nên phải ghép các thành phần với nhau, chẳng hạn bằng cách sắp xếp các trung bình, trước khi lấy bất kỳ trung bình nào.
+2. Trung bình có các trọng số $\frac12, \frac12$, cả hai trung bình bằng $\frac12(\mu_1 + \mu_2)$ và cả hai phương sai bằng $\frac12(\sigma_1^2 + \sigma_2^2)$. Hai thành phần của nó bằng nhau, nên nó là một phân phối chuẩn. Với các thời gian chờ, phân phối này là $\mathcal{N}(67.28, 40.44)$, có một bướu nằm trong thung lũng của dữ liệu. Các lần chạy trả về $\theta$ và $\theta^\sigma$ mô tả cùng một kết quả khớp, nên phải ghép các thành phần với nhau, chẳng hạn bằng cách sắp xếp các trung bình, trước khi lấy bất kỳ trung bình nào.
 :::
 
 ::: solution exr:gmm-weights-lagrange
@@ -125,7 +125,7 @@ Chương trình in ra các giá trị của bảng trong @sec:gmm-convergence. V
 :::
 
 ::: solution exr:gmm-waits-bic
-Các giá trị log hợp lý là $-1210.49$, $-1157.54$, $-1156.28$ và $-1150.34$, và các giá trị BIC là 2432.38, 2343.59, 2358.17 và 2363.39, nên $k = 2$ có BIC nhỏ nhất. Tại $k = 4$ quy tắc loại bỏ 3 trong 20 lần chạy. Mỗi lần kết thúc tại $\ell = -1141.51$, với các trọng số 0.0636, 0.2594, 0.6736 và 0.0033 và các trung bình 49.52, 55.96, 80.59 và 108.00. Các phương sai là 1.04, 27.27, 48.06 và $10^{-6}$. Thành phần cuối cùng nằm trên thời gian chờ dài nhất, 108 phút, chỉ xuất hiện một lần. Trọng số của nó là $1/299 < 2/299$ và phương sai của nó nằm ở ngưỡng sàn: đó là gai nhọn của phần 1 trong @thm:gmm-unbounded. BIC của nó là 2345.72. Với ngưỡng sàn $10^{-7}$, phương sai giảm xuống $10^{-7}$. Cái gai chứa một điểm và có một trị riêng, nên $\ell$ tăng thêm $\frac12 \log 10 = 1.15$ và BIC giảm $\log 10 = 2.30$ xuống 2343.41, thấp hơn giá trị với $k = 2$. Không có quy tắc, việc chọn $k$ sẽ phụ thuộc vào ngưỡng sàn.
+Các giá trị log hợp lý là $-1210.49$, $-1157.54$, $-1156.28$ và $-1150.34$, và các giá trị BIC là 2432.38, 2343.59, 2358.17 và 2363.39, nên $k = 2$ có BIC nhỏ nhất. Tại $k = 4$ quy tắc loại bỏ 3 trong 20 lần chạy. Mỗi lần kết thúc tại $\ell = -1141.51$, với các trọng số 0.0636, 0.2594, 0.6736 và 0.0033 và các trung bình 49.52, 55.96, 80.59 và 108.00. Các phương sai là 1.04, 27.27, 48.06 và $10^{-6}$. Thành phần cuối cùng nằm trên thời gian chờ dài nhất, 108 phút, chỉ xuất hiện một lần. Trọng số của nó là $1/299 < 2/299$ và phương sai của nó nằm ở ngưỡng sàn: đó là gai nhọn của phần 1 trong @thm:gmm-unbounded. BIC của nó là 2345.72. Với ngưỡng sàn $10^{-7}$, phương sai giảm xuống $10^{-7}$. Gai nhọn chứa một điểm và có một trị riêng, nên $\ell$ tăng thêm $\frac12 \log 10 = 1.15$ và BIC giảm $\log 10 = 2.30$ xuống 2343.41, thấp hơn giá trị với $k = 2$. Không có quy tắc, việc chọn $k$ sẽ phụ thuộc vào ngưỡng sàn.
 :::
 
 ::: solution exr:gmm-penguins-doubt
