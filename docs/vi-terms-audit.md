@@ -1953,6 +1953,18 @@ N7 Chapter 10 (the spectral theorem for compact self-adjoint operators) chose th
 | Green operator; energy form; regular (problem); weight | toán tử Green; dạng năng lượng; chính quy; trọng |
 | second difference matrix; bump function | ma trận sai phân cấp hai; hàm dạng bướu |
 
+N7 Chapter 11 (Banach algebras and Gelfand theory) chose these words. The registry gives đại số Wiener, bổ đề Wiener, đại số Banach, định lý Gelfand-Mazur, đặc trưng, không gian đặc trưng, không gian các iđêan tối đại, biến đổi Gelfand, đại số Banach có phép đối hợp, C*-đại số, định lý Gelfand-Naimark giao hoán and phép tính hàm liên tục. An ideal is iđêan, as in A7, and the N registry entry for the maximal ideal space now spells it that way too.
+
+| English | Vietnamese |
+|---|---|
+| unit (of an algebra); invertible; inverse | phần tử đơn vị; khả nghịch; nghịch đảo |
+| norming functional; division algebra; disc algebra | phiếm hàm đạt chuẩn; đại số chia; đại số đĩa |
+| radical; zero divisor; matrix units; state | căn; ước của không; các ma trận sơ cấp; trạng thái |
+| normed ring; closed bidisc; evaluation | vành định chuẩn; song đĩa đóng; phép lấy giá trị |
+| essential supremum; translate; completion | cận trên cốt yếu; tịnh tiến; bổ sung đầy đủ |
+| Tauberian theorem; Pontryagin duality; critical line | định lý Tauber; đối ngẫu Pontryagin; đường tới hạn |
+| indicator function; polar decomposition; positive square root | hàm chỉ thị; phân tích cực; căn bậc hai dương |
+
 ### 5.10 Probabilistic method (D4)
 
 The vi text of the D4 front and back matter chose these words, with the P1, P3, D3 and F2 words where they exist. The D4 chapters will make many of these words concepts, and then the registry term rules.

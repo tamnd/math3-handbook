@@ -8535,10 +8535,10 @@
 - id: maximal-ideal-space
   term:
     en: maximal ideal space
-    vi: không gian các ideal tối đại
+    vi: không gian các iđêan tối đại
   forms:
     en: [maximal ideal spaces]
-    vi: [không gian ideal tối đại]
+    vi: [không gian iđêan tối đại]
   home: N7/11-banach-algebras/03-gelf-characters
   prerequisites: [character-space]
 - id: gelfand-transform
