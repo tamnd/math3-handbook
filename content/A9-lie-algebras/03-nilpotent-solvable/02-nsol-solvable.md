@@ -28,13 +28,13 @@ In A3 a group is solvable when it has a subnormal series with abelian factors (@
 5. By Chapter 1, $[\mathfrak{gl}_2, \mathfrak{gl}_2] = \mathfrak{sl}_2$. So the derived series of $\mathfrak{gl}_2$ is $\mathfrak{gl}_2, \mathfrak{sl}_2, \mathfrak{sl}_2, \dots$, and $\mathfrak{gl}_2$ is not solvable when the characteristic is not $2$.
 :::
 
-To decide whether a Lie algebra of matrices is solvable, we compute its derived series. The bracket is bilinear, so $[A, A]$ is spanned by the brackets of the basis vectors of $A$.
+The bracket is bilinear, so $[A, A]$ is spanned by the brackets of the basis vectors of $A$.
 
 ::: algorithm alg:nsol-derived-series (The derived series of a Lie algebra of matrices)
 Input: matrices $x_1, \dots, x_m$ in $\mathfrak{gl}_n(\mathbb{Q})$ whose span $L$ is a Lie algebra. Output: the dimensions of $L^{(0)}, L^{(1)}, \dots$, up to the first term that is $0$ or equal to the term before.
 
 1. Row reduce the $x_j$, read as vectors of length $n^2$, and keep a basis $B$ of $L$.
-2. Form the brackets $[b, b']$ for all pairs $b, b'$ in $B$, and row reduce them to a basis $B'$ of $[L^{(i)}, L^{(i)}]$.
+2. Form the brackets $[b, b']$ for all pairs $b, b'$ in $B$, and row reduce them to a basis $B'$ of $[L^{(i)}, L^{(i)}]$, where $B$ is a basis of $L^{(i)}$.
 3. Record $|B'|$. If $B'$ is empty or $|B'| = |B|$, stop. Otherwise replace $B$ by $B'$ and go to step 2.
 :::
 
@@ -68,8 +68,6 @@ Let $L$ be a Lie algebra.
 ::: pitfall
 Part 4 needs ideals. In $\mathfrak{sl}_2$ the lines $k e$ and $k f$ are abelian subalgebras, so both are solvable. But a subalgebra that contains $e$ and $f$ contains $h = [e, f]$, so the smallest subalgebra that contains both lines is $\mathfrak{sl}_2$, which is not solvable.
 :::
-
-Part 4 gives every Lie algebra a largest solvable ideal.
 
 ::: proposition prop:nsol-radical (The radical)
 Let $L$ be a Lie algebra of finite dimension. Then $L$ has a solvable ideal that contains every solvable ideal of $L$, and only one.

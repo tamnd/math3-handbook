@@ -8,7 +8,7 @@ The bracket of two upper triangular $3 \times 3$ matrices has zeros on the diago
 The shapes of $\mathfrak{b}_3$ and of the terms of its derived series. The shaded cells are the entries that may be nonzero. There are $6$ cells for $\mathfrak{b}_3$, $3$ cells above the diagonal for $[\mathfrak{b}_3, \mathfrak{b}_3]$, the corner cell for the next term, and no cell at the end.
 :::
 
-Engel's theorem says that a Lie algebra of nilpotent matrices is strictly upper triangular in a suitable basis. Lie's theorem says that over $\mathbb{C}$ a solvable Lie algebra of matrices is upper triangular in a suitable basis. At the end, the radical splits off a semisimple quotient.
+Engel's theorem says that a Lie algebra of nilpotent matrices is strictly upper triangular in a suitable basis. Lie's theorem says that over $\mathbb{C}$ a solvable Lie algebra of matrices is upper triangular in a suitable basis.
 
 ## Goals
 

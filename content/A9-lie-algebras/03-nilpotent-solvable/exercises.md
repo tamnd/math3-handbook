@@ -25,8 +25,8 @@ In $\mathfrak{sl}_2$ with the basis $e, h, f$, write the matrices of $\operatorn
 This exercise is the analogue of @prop:nsol-solvable-closed for nilpotent algebras. Let $L$ be a Lie algebra.
 
 1. Show that $K^i \subseteq L^i$ for a subalgebra $K$, and that $\pi(L^i) = \pi(L)^i$ for a homomorphism $\pi$. Conclude that subalgebras and quotients of a nilpotent algebra are nilpotent.
-2. Show that part 3 of @prop:nsol-solvable-closed fails for nilpotent algebras: in $\mathfrak{b}_2$, the ideal $I = kE_{12}$ and the quotient $\mathfrak{b}_2/I$ are nilpotent.
-3. Let $L = \mathfrak{b}_2$. Find all ideals $I$ of $L$ with $I \subseteq Z(L)$. Check that $L/I$ is not nilpotent for each of them, as @prop:nsol-center requires.
+2. Show that part 3 of @prop:nsol-solvable-closed fails for nilpotent algebras: in $\mathfrak{b}_2$, the ideal $J = kE_{12}$ and the quotient $\mathfrak{b}_2/J$ are nilpotent.
+3. Let $L = \mathfrak{b}_2$. Find all ideals $J$ of $L$ with $J \subseteq Z(L)$. Check that $L/J$ is not nilpotent for each of them, as @prop:nsol-center requires.
 :::
 
 ::: exercise exr:nsol-center {level=2}
@@ -64,7 +64,7 @@ For each algebra in the list of @prop:nsol-dim-three, find the dimensions of the
 :::
 
 ::: exercise exr:nsol-compute-series {level=2 compute=true}
-Use the Go functions `DerivedSeries`, `LowerCentralSeries`, `Borel` and `StrictUpper` of @alg:nsol-derived-series and @alg:nsol-lower-central. Find the dimensions of the two series of $\mathfrak{b}_n$ and of $\mathfrak{n}_n$ for $n = 3, 4, 5, 6$. Check the table of @fig:nsol-series-table. For which $n$ is the derived length of $\mathfrak{n}_n$ smaller than its lower central length?
+Use the Go functions `DerivedSeries`, `LowerCentralSeries`, `Borel` and `StrictUpper` of @alg:nsol-derived-series and @alg:nsol-lower-central. Find the dimensions of the two series of $\mathfrak{b}_n$ and of $\mathfrak{n}_n$ for $n = 3, 4, 5, 6$. Check the table of @fig:nsol-series-table. Here the derived length of $L$ is the least $d$ with $L^{(d)} = 0$, and the lower central length is the least $c$ with $L^c = 0$. For which $n$ is the derived length of $\mathfrak{n}_n$ smaller than its lower central length?
 :::
 
 ::: exercise exr:nsol-lean {level=2 lean=true}
@@ -115,9 +115,9 @@ Let $V$ be a vector space of finite dimension over $k$. A set $W$ of linear maps
 :::
 
 ::: exercise exr:nsol-vector-fields {level=4 source=hawkins2000}
-A polynomial vector field on the line is $f\,\partial$, with $f \in \mathbb{C}[x]$ and $\partial = d/dx$. The bracket is $[f\,\partial, g\,\partial] = (fg' - f'g)\,\partial$.
+A polynomial vector field on the line is $p\,\partial$, with $p \in \mathbb{C}[x]$ and $\partial = d/dx$. The bracket is $[p\,\partial, q\,\partial] = (pq' - p'q)\,\partial$.
 
 1. Show that this bracket makes the vector fields a Lie algebra of infinite dimension.
 2. Show that $e = \partial$, $h = -2x\,\partial$ and $f = -x^2\,\partial$ span a copy of $\mathfrak{sl}_2$.
-3. Prove Lie's result: every subalgebra of finite dimension has dimension at most $3$. Hint: look at the degrees of the polynomials $f$ in a subalgebra.
+3. Prove Lie's result: every subalgebra of finite dimension has dimension at most $3$. Hint: look at the degrees of the polynomials $p$ in a subalgebra.
 :::

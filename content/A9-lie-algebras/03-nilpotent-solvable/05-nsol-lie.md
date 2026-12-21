@@ -4,7 +4,7 @@ title: Lie's theorem
 
 Each $x \in \mathfrak{b}_n$ has $x e_1 = x_{11} e_1$, so $e_1$ is a common eigenvector. Lie's theorem says that over $\mathbb{C}$ every solvable Lie algebra of matrices has one. A common eigenvector of a Lie algebra $L \subseteq \mathfrak{gl}(V)$ is a vector $v \ne 0$ with $xv \in kv$ for every $x \in L$. Then $xv = \lambda(x) v$ for a function $\lambda \colon L \to k$, and $\lambda$ is linear, since $(sx + ty)v = (s\lambda(x) + t\lambda(y))v$.
 
-The proof has the shape of the proof of @thm:nsol-engel-common, with an eigenvalue in place of $0$. Its main step is the next lemma, and characteristic $0$ enters in its last line.
+The main step of the proof is the next lemma, and characteristic $0$ enters in its last line.
 
 ::: lemma lem:nsol-invariance (The invariance lemma)
 Let $k$ be a field of characteristic $0$, let $L$ be a subalgebra of $\mathfrak{gl}(V)$, let $I$ be an ideal of $L$, and let $\lambda \colon I \to k$ be linear. Then the space
@@ -56,7 +56,7 @@ The last step of the proof of @thm:nsol-lie. Inside $V$, the space $W$ on which 
 Let $L$ have basis $x, y$ with $[x, y] = y$, and let it act on itself by $\operatorname{ad}$. In the basis $x, y$,
 
 $$
-\operatorname{ad} x = \begin{pmatrix} 0 & 0 \\ 0 & 1 \end{pmatrix}, \qquad \operatorname{ad} y = \begin{pmatrix} 0 & 0 \\ -1 & 0 \end{pmatrix},
+\operatorname{ad} x = \begin{pmatrix} 0 & 0 \\ 0 & 1 \end{pmatrix}, \qquad \operatorname{ad} y = \begin{pmatrix} 0 & 0 \\ -1 & 0 \end{pmatrix}.
 $$
 
 Here $[L, L] = \mathbb{C} y$ has codimension $1$, so $K = \mathbb{C} y$. The common eigenvector $w = y$ of $K$ has $\lambda(y) = 0$. The space $W$ is the kernel of $\operatorname{ad} y$, the line $\mathbb{C} y$. It is invariant under $\operatorname{ad} x$, as the lemma says, since $[x, y] = y$. So $z = x$ has the eigenvector $v = y$ in $W$ with eigenvalue $1$. The common eigenvector is $y$, with $\lambda(x) = 1$ and $\lambda(y) = 0$.
@@ -82,8 +82,6 @@ In step 6, $q(z)u \ne 0$, since $q$ has smaller degree than $m$, and $(z - c)q(z
 
 The tests run it on $\mathfrak{b}_n$ acting on $\mathbb{Q}^n$, on @ex:nsol-lie-r2 and on $\operatorname{ad} \mathfrak{b}_3$. On $\mathfrak{sl}_2$ it stops in step 2.
 
-Lie's theorem gives a basis in which $L$ is triangular, as @cor:nsol-strict-triangular did for nilpotent operators.
-
 ::: corollary cor:nsol-triangular (Solvable algebras are triangular)
 Let $V$ have dimension $n \ge 1$ over $\mathbb{C}$.
 
@@ -106,7 +104,7 @@ Let $L$ be a solvable Lie algebra of finite dimension over $\mathbb{C}$. Then $[
 By @cor:nsol-triangular, part 1, applied to the solvable algebra $\operatorname{ad} L \subseteq \mathfrak{gl}(L)$, there is a basis of $L$ in which every $\operatorname{ad} x$ is upper triangular. The bracket of two upper triangular matrices is strictly upper triangular, as in @sec:nsol-opening, and $\operatorname{ad}[x, y] = [\operatorname{ad} x, \operatorname{ad} y]$. So $\operatorname{ad}_L u$ is strictly upper triangular, so nilpotent, for every $u \in [L, L]$. The restriction of $\operatorname{ad}_L u$ to $[L, L]$ is then nilpotent too. By @thm:nsol-engel, $[L, L]$ is nilpotent.
 :::
 
-For example $[\mathfrak{b}_n, \mathfrak{b}_n] = \mathfrak{n}_n$ is nilpotent. The converse holds over every field. If $[L, L]$ is nilpotent, it is solvable by @prop:nsol-nilpotent-solvable. Also $L/[L, L]$ is abelian, so $L$ is solvable by @prop:nsol-solvable-closed. The last corollary is about modules, the representations of Chapter 1.
+For example $[\mathfrak{b}_n, \mathfrak{b}_n] = \mathfrak{n}_n$ is nilpotent. The converse holds over every field. If $[L, L]$ is nilpotent, it is solvable by @prop:nsol-nilpotent-solvable. Also $L/[L, L]$ is abelian, so $L$ is solvable by @prop:nsol-solvable-closed.
 
 ::: corollary cor:nsol-irreducible-one (Irreducible modules of solvable algebras)
 Let $L$ be a solvable Lie algebra over $\mathbb{C}$, and let $V$ be an irreducible $L$-module of finite dimension. Then $\dim V = 1$.

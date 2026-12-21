@@ -2,13 +2,11 @@
 title: The radical and semisimple algebras
 ---
 
-Every Lie algebra $L$ of finite dimension has a largest solvable ideal $\operatorname{Rad} L$ (@def:nsol-radical). This section looks at the algebras with no solvable part, which the rest of the volume studies. The field $k$ is any field until the examples, which are over $\mathbb{C}$.
+The field $k$ is any field until the examples, which are over $\mathbb{C}$.
 
 ::: definition def:nsol-semisimple (Semisimple Lie algebra)
 A Lie algebra $L$ of finite dimension is a **semisimple Lie algebra** when $L \ne 0$ and $\operatorname{Rad} L = 0$.
 :::
-
-So $L$ is semisimple when it is not $0$ and its only solvable ideal is $0$.
 
 ::: example ex:nsol-semisimple-examples (Semisimple or not)
 1. Let $L$ be simple, as in Chapter 1: $L$ is not abelian, and its only ideals are $0$ and $L$. Then $[L, L]$ is a nonzero ideal, so $[L, L] = L$ and $L^{(i)} = L$ for all $i$. So $L$ is not solvable, and $\operatorname{Rad} L$ is $0$. Thus each simple Lie algebra is semisimple. In particular $\mathfrak{sl}_2$ is semisimple when $k$ has characteristic other than $2$.
@@ -27,8 +25,6 @@ Let $L$ be a Lie algebra of finite dimension that is not solvable. Then $L/\oper
 ::: proof
 Write $R = \operatorname{Rad} L$. Since $L$ is not solvable, $R \ne L$, so $L/R \ne 0$. Let $\bar{J}$ be a solvable ideal of $L/R$. By the correspondence of ideals in Chapter 1, $\bar{J} = J/R$ for an ideal $J$ of $L$ that contains $R$. Both $R$ and $J/R$ are solvable, so $J$ is solvable by part 3 of @prop:nsol-solvable-closed. So $J \subseteq R$, and $\bar{J} = 0$.
 :::
-
-The next test for semisimplicity looks only at abelian ideals. Chapter 4 uses it with the Killing form.
 
 ::: proposition prop:nsol-no-abelian (No abelian ideals)
 Let $L \ne 0$ be a Lie algebra of finite dimension. Then $L$ is semisimple if and only if $L$ has no nonzero abelian ideal.
@@ -54,15 +50,13 @@ It is linear and onto, with kernel $\mathbb{C}I$. It respects brackets, since $I
 The algebra $\mathfrak{gl}_2$ as a box of dimension $4$, cut into the radical $\mathbb{C}I$ of dimension $1$ and the subalgebra $\mathfrak{sl}_2$ of dimension $3$. An arrow labelled $\pi$ maps $\mathfrak{gl}_2$ onto $\mathfrak{sl}_2$ and sends $\mathbb{C}I$ to $0$.
 :::
 
-The splitting of $\mathfrak{gl}_2$ is a case of a general theorem of Levi. Let $L$ be a Lie algebra of finite dimension over a field of characteristic $0$. Then Levi's theorem says that $L$ has a subalgebra $S$ with $L = S \oplus \operatorname{Rad} L$ as vector spaces. Such an $S$ maps onto $L/\operatorname{Rad} L$ with kernel $S \cap \operatorname{Rad} L = 0$, so $S$ is isomorphic to $L/\operatorname{Rad} L$. By @prop:nsol-quotient-semisimple, $S$ is $0$ or semisimple. We state the theorem without proof. A proof is in [@jacobson1962]. The preface of [@humphreys1972] lists it among the topics that the book leaves to a second course. Chapter 5 comes back to it with Weyl's theorem on complete reducibility.
+The splitting of $\mathfrak{gl}_2$ is a case of a general theorem of Levi. Let $L$ be a Lie algebra of finite dimension over a field of characteristic $0$. Then Levi's theorem says that $L$ has a subalgebra $S$ with $L = S \oplus \operatorname{Rad} L$ as vector spaces. Such an $S$ maps onto $L/\operatorname{Rad} L$ with kernel $S \cap \operatorname{Rad} L = 0$, so $S$ is isomorphic to $L/\operatorname{Rad} L$. By @prop:nsol-quotient-semisimple, $S$ is $0$ or semisimple. We state the theorem without proof. A proof is in [@jacobson1962]. Chapter 5 comes back to it with Weyl's theorem on complete reducibility.
 
 The subalgebra $S$ need not commute with $\operatorname{Rad} L$, as the next example shows. So $L$ need not be the direct sum of $S$ and $\operatorname{Rad} L$ as Lie algebras.
 
 ::: example ex:nsol-levi-affine (A Levi splitting that is not a product)
 In $\mathfrak{gl}_3$ over $\mathbb{C}$, let $L$ be the set of matrices with a block $a \in \mathfrak{sl}_2$ in the top left corner. The entries in column $3$ above the diagonal are free, and all other entries are $0$. Let $V$ be the span of $E_{13}$ and $E_{23}$, and let $S$ be the copy of $\mathfrak{sl}_2$ in the block. For $a \in S$, the bracket $[a, E_{i3}]$ is the column $a e_i$ placed in column $3$, and $[E_{13}, E_{23}] = 0$. So $V$ is an abelian ideal, and $L/V \cong \mathfrak{sl}_2$. As in @ex:nsol-radical-gl2, $\operatorname{Rad} L = V$, and $L = S \oplus V$. But $[E_{11} - E_{22}, E_{13}] = E_{13}$, so $S$ acts on $V$ as on the natural module $\mathbb{C}^2$, and $[S, V] = V$.
 :::
-
-So Engel and Lie describe the solvable part, and Levi's theorem splits off a semisimple part. Chapters 4 and 5 study the semisimple part with the Killing form.
 
 ::: check chk:nsol-semisimple
 1. Is the algebra $L_\mu$ of @prop:nsol-dim-three semisimple? Give its radical.

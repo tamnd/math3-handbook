@@ -34,14 +34,12 @@ The three steps of the proof. Left: inside $L$, a maximal subalgebra $K$ and an 
 Take $L = \mathfrak{n}_3$ acting on $V = k^3$. The span $K$ of $E_{23}$ and $E_{13}$ is a subalgebra of dimension $2$, so it is maximal. It is an ideal, since $[E_{12}, E_{23}] = E_{13}$ and $[E_{12}, E_{13}] = 0$. A vector $w = (w_1, w_2, w_3)$ has $E_{23} w = w_3 e_2$ and $E_{13} w = w_3 e_1$. So $W$ is the plane $w_3 = 0$, spanned by $e_1$ and $e_2$. The element $y = E_{12}$ maps $W$ into $W$, by $e_1 \mapsto 0$ and $e_2 \mapsto e_1$. Its kernel in $W$ is $k e_1$. So $v = e_1$ is killed by all of $\mathfrak{n}_3$.
 :::
 
-Applied again and again, the theorem gives a basis in which every element of $L$ is strictly upper triangular.
-
 ::: corollary cor:nsol-strict-triangular (A flag moved down by nilpotent operators)
 Let $V$ have dimension $n \ge 1$ and let $L \subseteq \mathfrak{gl}(V)$ be as in @thm:nsol-engel-common. Then there is a flag $0 = V_0 \subset V_1 \subset \dots \subset V_n = V$ (A2, @def:inv-flag) with $x V_i \subseteq V_{i-1}$ for every $x \in L$ and every $i \ge 1$. In a basis $v_1, \dots, v_n$ with $V_i = \operatorname{span}(v_1, \dots, v_i)$, every element of $L$ has a strictly upper triangular matrix. In particular $L$ is a nilpotent Lie algebra.
 :::
 
 ::: proof
-Induction on $n$. The theorem gives $v_1 \ne 0$ killed by $L$, and we put $V_1 = k v_1$. If $n = 1$ we are done. Otherwise each $x \in L$ induces $\bar{x}$ on $V/V_1$, and $\bar{x}$ is nilpotent. The maps $\bar{x}$ form a subalgebra of $\mathfrak{gl}(V/V_1)$, the image of $L$ under a homomorphism. By induction there is a flag $\bar{V}_1 \subset \dots \subset \bar{V}_{n-1}$ of $V/V_1$ with $\bar{x} \bar{V}_i \subseteq \bar{V}_{i-1}$. Let $V_{i+1}$ be the preimage of $\bar{V}_i$ in $V$. Then $\dim V_{i+1} = i + 1$ and $x V_{i+1} \subseteq V_i$. So in the basis $L \subseteq \mathfrak{n}_n$, and then $L^i \subseteq \mathfrak{n}_n^i$ for all $i$, by induction. So $L$ is nilpotent by @ex:nsol-nilpotent-examples.
+Induction on $n$. The theorem gives $v_1 \ne 0$ killed by $L$, and we put $V_1 = k v_1$. If $n = 1$ we are done. Otherwise each $x \in L$ induces $\bar{x}$ on $V/V_1$, and $\bar{x}$ is nilpotent. The maps $\bar{x}$ form a subalgebra of $\mathfrak{gl}(V/V_1)$, the image of $L$ under a homomorphism. By induction there is a flag $\bar{V}_1 \subset \dots \subset \bar{V}_{n-1}$ of $V/V_1$ with $\bar{x} \bar{V}_i \subseteq \bar{V}_{i-1}$. Let $V_{i+1}$ be the preimage of $\bar{V}_i$ in $V$. Then $\dim V_{i+1} = i + 1$ and $x V_{i+1} \subseteq V_i$. Pick $v_i \in V_i$ outside $V_{i-1}$. In the basis $v_1, \dots, v_n$ every element of $L$ lies in $\mathfrak{n}_n$, and then $L^i \subseteq \mathfrak{n}_n^i$ for all $i$, by induction. So $L$ is nilpotent by @ex:nsol-nilpotent-examples.
 :::
 
 @fig:nsol-flag shows the flag for $n = 3$.
@@ -50,7 +48,7 @@ Induction on $n$. The theorem gives $v_1 \ne 0$ killed by $L$, and we put $V_1 =
 The flag $0 = V_0 \subset V_1 \subset V_2 \subset V_3 = V$ of @cor:nsol-strict-triangular for $\dim V = 3$, drawn as four nested boxes. Each element of $L$ moves every step $V_i$ into the step $V_{i-1}$ below it, shown by the three arrows.
 :::
 
-Now we pass from Lie algebras of matrices to an abstract $L$, through the adjoint maps. The next result is **Engel's theorem**.
+The next result is **Engel's theorem**.
 
 ::: theorem thm:nsol-engel (Engel's theorem)
 Let $L$ be a Lie algebra of finite dimension over a field $k$. Then $L$ is nilpotent exactly when every element of $L$ is ad-nilpotent.
@@ -59,8 +57,6 @@ Let $L$ be a Lie algebra of finite dimension over a field $k$. Then $L$ is nilpo
 ::: proof
 If $L^n = 0$, then $(\operatorname{ad} x)^n y \in L^n = 0$ for all $x$ and $y$, as in @sec:nsol-nilpotent. For the converse we use induction on $\dim L$. If $L = 0$ there is nothing to prove. Let $L \ne 0$ and let every $\operatorname{ad} x$ be nilpotent. The maps $\operatorname{ad} x$ form a subalgebra $\operatorname{ad} L$ of $\mathfrak{gl}(L)$, the image of the homomorphism $\operatorname{ad}$ of Chapter 1, and its elements are nilpotent. By @thm:nsol-engel-common with $V = L$, there is $z \ne 0$ in $L$ with $[x, z] = 0$ for all $x$. So $Z(L) \ne 0$, and $L/Z(L)$ has smaller dimension. For $x \in L$, the map $\operatorname{ad}(x + Z(L))$ on $L/Z(L)$ is induced by $\operatorname{ad} x$, so it is nilpotent. By induction $L/Z(L)$ is nilpotent, and by @prop:nsol-center, part 2, so is $L$.
 :::
-
-For example, each element of $\mathfrak{n}_n$ is ad-nilpotent by @lem:nsol-ad-of-nilpotent, which proves again that $\mathfrak{n}_n$ is nilpotent. In $\mathfrak{b}_2$ the element $E_{11}$ is not ad-nilpotent, so $\mathfrak{b}_2$ is not nilpotent.
 
 ::: pitfall
 A nilpotent Lie algebra of matrices need not consist of nilpotent matrices: the diagonal matrices form an abelian, so nilpotent, Lie algebra, and $I$ is not nilpotent. What Engel's theorem asks is that each $\operatorname{ad} x$ is nilpotent. It also asks this of every element, not of a basis. @sec:nsol-limits shows that $\mathfrak{sl}_2$ has a basis of nilpotent matrices, and $\mathfrak{sl}_2$ is not nilpotent.

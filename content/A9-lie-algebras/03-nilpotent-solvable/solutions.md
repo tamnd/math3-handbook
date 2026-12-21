@@ -18,7 +18,7 @@ title: Solutions
 
 ::: answer chk:nsol-nilpotent
 1. $L^1 = ky$ and $L^2 = [L, ky] = ky$, since $[x, y] = y$. The series stays at $ky$, so $L$ is not nilpotent.
-2. No. $[E_{11} - E_{22}, E_{12}] = 2E_{12}$, so $(\operatorname{ad}(E_{11} - E_{22}))^j E_{12} = 2^j E_{12} \ne 0$ for all $j$.
+2. No, when the characteristic is not $2$. Then $[E_{11} - E_{22}, E_{12}] = 2E_{12}$, so $(\operatorname{ad}(E_{11} - E_{22}))^j E_{12} = 2^j E_{12} \ne 0$ for all $j$. In characteristic $2$, $E_{11} - E_{22} = E_{11} + E_{22}$ is the identity, so $\operatorname{ad}(E_{11} - E_{22}) = 0$ and the element is ad-nilpotent.
 3. The identity $I$, or any nonzero scalar matrix: $\operatorname{ad} I = 0$, but $I^j = I \ne 0$.
 :::
 
@@ -79,7 +79,7 @@ The maps $\operatorname{ad} e$ and $\operatorname{ad} f$ are strictly triangular
 
 ::: solution exr:nsol-solvable-closed
 1. $K^0 = K \subseteq L = L^0$, and if $K^i \subseteq L^i$, then $K^{i+1} = [K, K^i] \subseteq [L, L^i] = L^{i+1}$. For a homomorphism $\pi$, $\pi([A, B]) = [\pi A, \pi B]$ for subspaces $A$ and $B$, so by induction $\pi(L^{i+1}) = [\pi L, \pi(L^i)] = [\pi L, (\pi L)^i] = (\pi L)^{i+1}$. If $L^n = 0$, then $K^n = 0$ and $(\pi L)^n = 0$. A quotient $L/I$ is the image of the map $L \to L/I$.
-2. $I = kE_{12}$ is abelian, so nilpotent. In $\mathfrak{b}_2/I$ every bracket lies in $I$, so the quotient is abelian of dimension $2$ and nilpotent. But $\mathfrak{b}_2$ is not nilpotent, by @exr:nsol-b2.
+2. $J = kE_{12}$ is abelian, so nilpotent. In $\mathfrak{b}_2/J$ every bracket lies in $J$, so the quotient is abelian of dimension $2$ and nilpotent. But $\mathfrak{b}_2$ is not nilpotent, by @exr:nsol-b2.
 3. $Z(\mathfrak{b}_2) = kI$, by @exr:nsol-center. Every subspace of $Z(L)$ is an ideal, so the ideals are $0$ and $kI$. The quotient $L/0 = \mathfrak{b}_2$ is not nilpotent. In $L/kI$ the classes $\bar{E}_{11}$ and $\bar{E}_{12}$ form a basis, and $[\bar{E}_{11}, \bar{E}_{12}] = \bar{E}_{12} \ne 0$. So $L/kI$ is the algebra with $[x, y] = y$, which is not nilpotent. This agrees with @prop:nsol-center, part 2: if $L/kI$ were nilpotent, then $L/Z(L)$ would be nilpotent, and so would $L$.
 :::
 
@@ -87,7 +87,7 @@ The maps $\operatorname{ad} e$ and $\operatorname{ad} f$ are strictly triangular
 1. Let $z \in Z(\mathfrak{n}_n)$. The matrix $zE_{i,i+1}$ has column $i$ of $z$ in column $i + 1$ and $0$ elsewhere. The matrix $E_{i,i+1}z$ has row $i + 1$ of $z$ in row $i$ and $0$ elsewhere. Compare the entries $(r, i+1)$ with $r \ne i$: $z_{ri} = 0$. The entry $(i, i+1)$ gives $z_{ii} = z_{i+1,i+1}$, and both are $0$. So columns $1$ to $n - 1$ of $z$ are $0$. In the same way, comparing row $i$ gives that rows $2$ to $n$ are $0$. So $z \in kE_{1n}$. Conversely $E_{ij}E_{1n} = 0$ and $E_{1n}E_{ij} = 0$ for $i < j$, since $j \ne 1$ and $i \ne n$.
 2. Let $z \in Z(\mathfrak{b}_n)$. For $j \ne i$, the entry $(i, j)$ of $[E_{ii}, z]$ is $z_{ij}$, so $z$ is diagonal. Then $[z, E_{i,i+1}] = (z_{ii} - z_{i+1,i+1})E_{i,i+1} = 0$, so all diagonal entries are equal and $z \in kI$. The scalar matrices are central.
 3. $\mathfrak{b}_2$ has $Z(\mathfrak{b}_2) = kI \ne 0$ and is not nilpotent.
-4. By the rule of levels and @ex:nsol-nilpotent-examples, $\mathfrak{n}_n^i = N_{i+1}$. The last nonzero term is $N_{n-1} = kE_{1n} = Z(\mathfrak{n}_n)$. In $L = \mathfrak{n}_3 \oplus kc$ with $c$ central, $L^1 = kE_{13}$ and $L^2 = 0$. The last nonzero term is $kE_{13}$, but $Z(L)$ is the span of $E_{13}$ and $c$.
+4. By the rule of levels and @ex:nsol-nilpotent-examples, $\mathfrak{n}_n^i \subseteq N_{i+1}$. For the converse use induction on $i$, from $\mathfrak{n}_n^0 = N_1$. If $\mathfrak{n}_n^i = N_{i+1}$, a unit $E_{ab}$ of level at least $i + 2$ is $[E_{a,a+1}, E_{a+1,b}]$ with $E_{a+1,b} \in N_{i+1}$. So $N_{i+2} \subseteq \mathfrak{n}_n^{i+1}$, and $\mathfrak{n}_n^i = N_{i+1}$ for all $i$. The last nonzero term is $N_{n-1} = kE_{1n} = Z(\mathfrak{n}_n)$. In $L = \mathfrak{n}_3 \oplus kc$ with $c$ central, $L^1 = kE_{13}$ and $L^2 = 0$. The last nonzero term is $kE_{13}$, but $Z(L)$ is the span of $E_{13}$ and $c$.
 :::
 
 ::: solution exr:nsol-ad-of-nilpotent
@@ -155,8 +155,8 @@ The name `LieAlgebra.isNilpotent_iff_forall` is @thm:nsol-engel in Mathlib. The 
 
 ::: solution exr:nsol-engel-common
 1. For $a \in K$, $\operatorname{ad} a$ maps $L$ into $L$ and $K$ into $K$, so it acts on $L/K \ne 0$. By @lem:nsol-ad-of-nilpotent, $\operatorname{ad} a$ is nilpotent on $\mathfrak{gl}(V)$, so it is nilpotent on $L/K$. The image of $K$ in $\mathfrak{gl}(L/K)$ is a Lie algebra of nilpotent maps of dimension at most $\dim K < \dim L$. By induction it kills some nonzero class $y + K$. So $y \notin K$ and $[a, y] \in K$ for all $a \in K$.
-2. If $L = 0$, every vector works. Otherwise take $K_1 = kx$ for some $x \ne 0$. If $K_i \ne L$, part 1 gives $y \notin K_i$ with $[y, K_i] \subseteq K_i$. Then $K_{i+1} = K_i + ky$ is closed under brackets, and $K_i$ is an ideal of it. The dimension goes up by $1$ at each step, so the chain reaches $L$.
-3. $W_0 = V \ne 0$. Let $W_i \ne 0$ and $K_{i+1} = K_i + ky$. For $w \in W_i$ and $a \in K_i$, $a(yw) = y(aw) - [y, a]w = 0$, since $[y, a] \in K_i$. So $y$ maps $W_i$ into $W_i$. It is nilpotent there, so it kills some $w \ne 0$ in $W_i$. This $w$ is killed by $K_i$ and by $y$, so $w \in W_{i+1}$. At the end $W_m \ne 0$, and every nonzero vector of $W_m$ is killed by $L$.
+2. If $L \ne 0$, take $K_1 = kx$ for some $x \ne 0$. If $K_i \ne L$, part 1 gives $y \notin K_i$ with $[y, K_i] \subseteq K_i$. Then $K_{i+1} = K_i + ky$ is closed under brackets, and $K_i$ is an ideal of it. The dimension goes up by $1$ at each step, so the chain reaches $L$.
+3. If $L = 0$, every nonzero vector works. Otherwise $W_0 = V \ne 0$. Let $W_i \ne 0$ and $K_{i+1} = K_i + ky$. For $w \in W_i$ and $a \in K_i$, $a(yw) = y(aw) - [y, a]w = 0$, since $[y, a] \in K_i$. So $y$ maps $W_i$ into $W_i$. It is nilpotent there, so it kills some $w \ne 0$ in $W_i$. This $w$ is killed by $K_i$ and by $y$, so $w \in W_{i+1}$. At the end $W_m \ne 0$, and every nonzero vector of $W_m$ is killed by $L$.
 :::
 
 ::: solution exr:nsol-invariance
@@ -189,7 +189,7 @@ For @thm:nsol-engel-common, let $W = L \subseteq \mathfrak{gl}(V)$, a set of nil
 :::
 
 ::: solution exr:nsol-vector-fields
-1. Let $D_f$ be the map $h \mapsto fh'$ of $\mathbb{C}[x]$. Then $D_f D_g h - D_g D_f h = f(gh')' - g(fh')' = (fg' - f'g)h'$, so $[D_f, D_g] = D_{fg' - f'g}$. The map $f\,\partial \mapsto D_f$ is linear and one to one, since $D_f(x) = f$. So the bracket matches the commutator of maps, and the Jacobi identity holds. The fields $x^j\,\partial$ are independent, so the dimension is infinite.
+1. Let $D_p$ be the map $u \mapsto pu'$ of $\mathbb{C}[x]$. Then $D_p D_q u - D_q D_p u = p(qu')' - q(pu')' = (pq' - p'q)u'$, so $[D_p, D_q] = D_{pq' - p'q}$. The map $p\,\partial \mapsto D_p$ is linear and one to one, since $D_p(x) = p$. So the bracket matches the commutator of maps, and the Jacobi identity holds. The fields $x^j\,\partial$ are independent, so the dimension is infinite.
 2. $[e, h] = [\partial, -2x\,\partial] = -2\,\partial = -2e$, $[e, f] = [\partial, -x^2\,\partial] = -2x\,\partial = h$, and $[h, f] = [-2x\,\partial, -x^2\,\partial] = 2(2x^2 - x^2)\,\partial = 2x^2\,\partial = -2f$. These are the brackets of $\mathfrak{sl}_2$, and $e, h, f$ are independent.
-3. Let $L$ be a subalgebra of dimension $n$, and let $D$ be the set of the degrees of the polynomials $f$ with $f\,\partial \in L$ and $f \ne 0$. Row reduction by leading terms gives a basis with distinct degrees, so $D$ has $n$ elements. If $f = x^a + \dots$ and $g = x^b + \dots$, then $fg' - f'g = (b - a)x^{a+b-1} + \dots$. So if $a, b \in D$ and $a \ne b$, then $a + b - 1 \in D$. Let $m$ be the largest element of $D$. If some $a \in D$ has $2 \le a < m$, then $a + m - 1 > m$ lies in $D$, which is impossible. So $D \subseteq \{0, 1, m\}$, and $n \le 3$.
+3. Let $L$ be a subalgebra of dimension $n$, and let $D$ be the set of the degrees of the polynomials $p$ with $p\,\partial \in L$ and $p \ne 0$. Row reduction by leading terms gives a basis with distinct degrees, so $D$ has $n$ elements. If $p = x^a + \dots$ and $q = x^b + \dots$, then $pq' - p'q = (b - a)x^{a+b-1} + \dots$. So if $a, b \in D$ and $a \ne b$, then $a + b - 1 \in D$. Let $m$ be the largest element of $D$. If some $a \in D$ has $2 \le a < m$, then $a + m - 1 > m$ lies in $D$, which is impossible. So $D \subseteq \{0, 1, m\}$, and $n \le 3$.
 :::

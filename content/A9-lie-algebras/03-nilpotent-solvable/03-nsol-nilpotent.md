@@ -24,7 +24,7 @@ So $L$ is nilpotent when all brackets $[x_1, [x_2, [\dots, [x_n, y] \dots]]]$ va
 1. An abelian Lie algebra has $L^1 = 0$, so it is nilpotent.
 2. In $\mathfrak{n}_n$, the rule of levels gives $L^i \subseteq N_{i+1}$, and $N_n = 0$. So $\mathfrak{n}_n$ is nilpotent with $L^{n-1} = 0$. For $n = 3$ this is the Heisenberg algebra of Chapter 1, with $[E_{12}, E_{23}] = E_{13}$ and $E_{13}$ central.
 3. Take $L = \mathfrak{b}_2$, with basis $E_{11}, E_{22}, E_{12}$. The brackets are $[E_{11}, E_{12}] = E_{12}$, $[E_{22}, E_{12}] = -E_{12}$ and $[E_{11}, E_{22}] = 0$. So $L^1 = k E_{12}$ and $L^2 = [L, k E_{12}] = k E_{12}$ again. The lower central series stays at $k E_{12}$, and $\mathfrak{b}_2$ is not nilpotent. Its derived series is $\mathfrak{b}_2, k E_{12}, 0$, so it is solvable.
-4. In the same way $[\mathfrak{b}_n, \mathfrak{n}_n] = \mathfrak{n}_n$ for $n \ge 2$, since $[E_{ii}, E_{ij}] = E_{ij}$ for $i < j$. So $\mathfrak{b}_n$ is not nilpotent.
+4. In the same way $[\mathfrak{b}_n, \mathfrak{n}_n] = \mathfrak{n}_n$ for $n \ge 2$, since $[E_{ii}, E_{ij}] = E_{ij}$ for $i < j$. So $\mathfrak{b}_n$ is not nilpotent for $n \ge 2$.
 :::
 
 ::: algorithm alg:nsol-lower-central (The lower central series of a Lie algebra of matrices)
@@ -40,7 +40,7 @@ As before, equal dimensions mean that the series is constant from there on, and 
 ```go file=examples/A9/series/series.go region=lower-central
 ```
 
-Comparing the two series term by term gives the link between the two notions. It follows A3, @prop:solv-nilpotent-solvable.
+The next proposition follows A3, @prop:solv-nilpotent-solvable.
 
 ::: proposition prop:nsol-nilpotent-solvable (Nilpotent algebras are solvable)
 Let $L$ be a Lie algebra. Then $L^{(i)} \subseteq L^i$ for all $i$. So every nilpotent Lie algebra is solvable.
@@ -50,13 +50,11 @@ Let $L$ be a Lie algebra. Then $L^{(i)} \subseteq L^i$ for all $i$. So every nil
 For $i = 0$ both sides are $L$. If $L^{(i)} \subseteq L^i$, then $L^{(i+1)} = [L^{(i)}, L^{(i)}] \subseteq [L, L^i] = L^{i+1}$. If $L^n = 0$, then $L^{(n)} = 0$.
 :::
 
-The converse fails: $\mathfrak{b}_2$ is solvable and not nilpotent. @fig:nsol-series-table lists both series for $\mathfrak{b}_n$ and $\mathfrak{n}_n$. The derived series of $\mathfrak{n}_n$ runs through $N_1, N_2, N_4, N_8, \dots$, since $[N_a, N_a] = N_{2a}$, so it falls much faster than the lower central series $N_1, N_2, N_3, \dots$.
+The converse fails: $\mathfrak{b}_2$ is solvable and not nilpotent. @fig:nsol-series-table lists both series for $\mathfrak{b}_n$ and $\mathfrak{n}_n$. The derived series of $\mathfrak{n}_n$ runs through $N_1, N_2, N_4, N_8, \dots$. Indeed $[N_a, N_a] = N_{2a}$, since each unit $E_{ij}$ of level at least $2a$ is $[E_{i,i+a}, E_{i+a,j}]$, a bracket of two units in $N_a$. So this series falls much faster than the lower central series $N_1, N_2, N_3, \dots$.
 
 ::: figure fig:nsol-series-table {fig=a9-nsol-series-table width=0.95}
 The dimensions of the two series of $\mathfrak{b}_n$ and $\mathfrak{n}_n$ for $n = 3, 4, 5, 6$, as computed by @alg:nsol-derived-series and @alg:nsol-lower-central. A shaded cell ends in $0$, so it belongs to a solvable or a nilpotent algebra. The lower central series of $\mathfrak{b}_n$ stops at $\mathfrak{n}_n$, of dimension $n(n-1)/2$.
 :::
-
-The center of a nonzero nilpotent algebra is never $0$, and nilpotency passes from $L/Z(L)$ up to $L$.
 
 ::: proposition prop:nsol-center (The center of a nilpotent algebra)
 Let $L$ be a Lie algebra.
@@ -72,7 +70,7 @@ Let $L$ be a Lie algebra.
 
 Part 1 fails for solvable algebras. In the algebra with $[x, y] = y$, an element $ax + by$ commutes with $x$ only if $b = 0$, and with $y$ only if $a = 0$. So the center is $0$.
 
-In a nilpotent $L$, each $\operatorname{ad} x$ is a nilpotent operator on $L$, since $(\operatorname{ad} x)^n y \in L^n$. This property of single elements gets a name.
+In a nilpotent $L$, each $\operatorname{ad} x$ is a nilpotent operator on $L$, since $(\operatorname{ad} x)^n y \in L^n$.
 
 ::: definition def:nsol-ad-nilpotent (Ad-nilpotent element)
 An element $x$ of a Lie algebra $L$ is an **ad-nilpotent element** when $\operatorname{ad} x \colon L \to L$ is a nilpotent operator (A2, @def:minp-nilpotent).
