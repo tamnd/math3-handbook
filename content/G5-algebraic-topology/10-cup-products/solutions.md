@@ -123,7 +123,7 @@ example {M : Type*} [AddCommGroup M] [Module ℤ M] (x y : M) :
       -(ExteriorAlgebra.ι ℤ y * ExteriorAlgebra.ι ℤ x) := by
   have h := ExteriorAlgebra.ι_sq_zero (R := ℤ) (x + y)
   simp only [map_add, add_mul, mul_add, ExteriorAlgebra.ι_sq_zero, zero_add, add_zero] at h
-  exact eq_neg_of_add_eq_zero_left h
+  exact eq_neg_of_add_eq_zero_right h
 ```
 :::
 
