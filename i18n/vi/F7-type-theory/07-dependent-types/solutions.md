@@ -173,5 +173,5 @@ example : p.fst = 3 := rfl
 example : p.snd = 2 := rfl
 ```
 
-Hạng thức `p.snd` có kiểu `Fin (p.fst + 1)`, theo quy tắc $\Sigma\mathrm{E}_2$. Vậy mệnh đề thứ hai là một đẳng thức trong kiểu đó, và chữ số `2` được tinh chế thành một hạng thức của `Fin (p.fst + 1)`. Cả hai chứng minh đều là `rfl`, nên hạt nhân quyết định mỗi mệnh đề bằng phép chuyển đổi. Nó mở `p` theo quy tắc δ và co phép chiếu của cặp. Khi đó `p.fst` trở thành `3`, và kiểu của `2` trở thành `Fin (3 + 1)`, kiểu này tính ra `Fin 4`.
+Hạng thức `p.snd` có kiểu `Fin (p.fst + 1)`, theo quy tắc $\Sigma\mathrm{E}_2$. Vậy mệnh đề thứ hai là một đẳng thức trong kiểu đó, và chữ số `2` được tinh chế thành một hạng thức của `Fin (p.fst + 1)`. Cả hai chứng minh đều là `rfl`, nên nhân kiểm tra quyết định mỗi mệnh đề bằng phép chuyển đổi. Nó mở `p` theo quy tắc δ và co phép chiếu của cặp. Khi đó `p.fst` trở thành `3`, và kiểu của `2` trở thành `Fin (3 + 1)`, kiểu này tính ra `Fin 4`.
 :::

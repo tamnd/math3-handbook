@@ -112,7 +112,7 @@ Ba quy luật hiện ra trong bảng. Ở chỗ cả hai chiến lược đều 
 
 Một ngôn ngữ lập trình cố định một chiến lược, và nó không rút gọn bên dưới một $\lambda$: một hàm là một giá trị, và thân của nó chỉ chạy khi hàm được gọi. Gọi theo giá trị rút gọn đối số về một giá trị trước khi gọi, giống thứ tự áp dụng; phần lớn các ngôn ngữ làm việc theo cách này, và mã mà Lean biên dịch cũng vậy. Gọi theo tên truyền đối số chưa được rút gọn, giống thứ tự chuẩn tắc. Haskell dùng gọi theo nhu cầu, tức là gọi theo tên nhưng các bản sao của một đối số dùng chung một phép rút gọn, để đối số được rút gọn nhiều nhất một lần.
 
-Hạt nhân của Lean và các tactic của nó cũng rút gọn các hạng thức. Một hạng thức ở dạng chuẩn tắc đầu yếu nếu nó là một phép λ-trừu tượng hóa, hoặc nó có dạng $x M_1 \dots M_n$ với một biến $x$ và $n \ge 0$. Hàm `whnf` của Lean dừng tại một hạng thức như vậy, và không rút gọn bên trong một λ hay bên trong các đối số. Lệnh `#reduce` rút gọn về dạng chuẩn tắc đầy đủ.
+Nhân kiểm tra của Lean và các tactic của nó cũng rút gọn các hạng thức. Một hạng thức ở dạng chuẩn tắc đầu yếu nếu nó là một phép λ-trừu tượng hóa, hoặc nó có dạng $x M_1 \dots M_n$ với một biến $x$ và $n \ge 0$. Hàm `whnf` của Lean dừng tại một hạng thức như vậy, và không rút gọn bên trong một λ hay bên trong các đối số. Lệnh `#reduce` rút gọn về dạng chuẩn tắc đầy đủ.
 
 ```lean
 import Lean
