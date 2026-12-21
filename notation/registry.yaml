@@ -309,6 +309,8 @@ symbols:
         scope: P3/07-lindeberg-feller
       - meaning: the normal law with the mean 0 and the variance t
         scope: P3/13-brownian-motion
+      - scope: G5/12-lefschetz
+        meaning: the Nielsen number of a map f, the number of the classes of fixed points with a nonzero index
       - scope: G5/04-covering-spaces
         meaning: the normalizer N(H) of a subgroup H in the fundamental group
       - scope: D4/05-local-lemma
@@ -1534,6 +1536,8 @@ symbols:
         meaning: the lens space L(m, r), the orbit space of S^3 by Z/m
       - scope: T4/12-bsd-modularity
         meaning: the L-function L(E, s) of an elliptic curve E over Q
+      - scope: G5/12-lefschetz
+        meaning: the Lefschetz number of a map f of X to itself, the alternating sum of the traces of f_* on rational homology
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -7545,6 +7549,11 @@ symbols:
   - latex: 'Q_M'
     meaning: the intersection form of a closed oriented manifold M of even dimension
     concept: intersection-form
+    volume: G5
+  # G5 Algebraic Topology, Chapter 12
+  - latex: '\operatorname{St}'
+    meaning: the open star St v of a vertex v of a simplicial complex, the points whose coordinate x_v is positive
+    concept: open-star
     volume: G5
   # C5 Data Analysis, Chapter 9
   - latex: '\operatorname{RatioCut}(.)'

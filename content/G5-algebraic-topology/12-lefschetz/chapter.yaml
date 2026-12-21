@@ -1,0 +1,5 @@
+title: The Lefschetz fixed point theorem
+budget: 32
+concepts: [lefschetz-number, simplex-carrier, simplicial-map, open-star, simplicial-approximation, simplicial-approximation-theorem, lefschetz-fixed-point-theorem, fixed-point-property, nielsen-number]
+figures: [g5-lef-opening, g5-lef-rotation, g5-lef-star, g5-lef-simplicial-approximation, g5-lef-rp2, g5-lef-cat-map, g5-lef-periodic, g5-lef-flow, g5-lef-counts]
+sources: [brouwer1911, alexander1915, lefschetz1926, hopf1927, hopf1929, artin1965, smale1967, hatcher2002, brown1971, manning1971, mathlib2026]
