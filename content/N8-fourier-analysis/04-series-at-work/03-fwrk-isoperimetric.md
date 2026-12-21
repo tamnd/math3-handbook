@@ -24,7 +24,7 @@ The series converges absolutely, since $|n| \, |c_n|^2 \le n^2 |c_n|^2$. Take im
 The terms with $n$ and $-n$ have a picture. The pair $c_n e^{in\theta} + c_{-n} e^{-in\theta}$ runs $|n|$ times around an ellipse with the semi-axes $|c_n| + |c_{-n}|$ and $\big| |c_n| - |c_{-n}| \big|$, and its signed area is $n \pi (|c_n|^2 - |c_{-n}|^2)$. So @eq:fwrk-area says that $\mathcal{A}(z)$ is the sum of the signed areas of these ellipses. @fig:fwrk-curve shows a curve and its first ellipses. For the ellipse $z = a \cos\theta + i b \sin\theta$ itself, $c_{\pm 1} = \frac{a \pm b}{2}$ and the other coefficients vanish, so $\mathcal{A}(z) = \pi \big( \frac{(a + b)^2}{4} - \frac{(a - b)^2}{4} \big) = \pi a b$.
 
 ::: figure fig:fwrk-curve {fig=n8-fwrk-curve panels=2 width=1.0}
-(a)~The closed curve $z = e^{i\theta} + 0.3 e^{-i\theta} + 0.15 i e^{2i\theta} + 0.05 e^{-2i\theta} + 0.03 e^{3i\theta} + 0.08 e^{-3i\theta}$ (solid), its partial sum $S_1 z$, an ellipse (dashed), and $S_2 z$ (dotted). The curve has $L = 6.74076$ and $A = 2.92733$, so $4\pi A/L^2 = 0.80958$. (b)~The ellipses of the pairs $n = \pm 2$ and $n = \pm 3$, enlarged, with the signed areas $0.12566$ and $-0.05184$. Added to the area $2.85885$ of $S_1 z$, they give $A$.
+(a)~The closed curve $z = e^{i\theta} + 0.3 e^{-i\theta} + 0.15 i e^{2i\theta} + 0.05 e^{-2i\theta} + 0.03 e^{3i\theta} + 0.08 e^{-3i\theta}$ (solid), its partial sum $S_1 z$, an ellipse (dashed), and $S_2 z$ (dotted). The curve has $L = 6.80456$ and $A = 2.93268$, so $4\pi A/L^2 = 0.79593$. (b)~The ellipses of the pairs $n = \pm 2$ and $n = \pm 3$, enlarged five times, with the signed areas $0.12566$ and $-0.05184$. Added to the area $2.85885$ of $S_1 z$, they give $A$.
 :::
 
 ## The inequality

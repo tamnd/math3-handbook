@@ -66,7 +66,7 @@ For $n \ge 2$ the first gives $a^n |\cos(b^n \theta_0)| \le C_1 (n + b(n - 1)) b
 The proof never chooses a difference quotient. It uses only the shape of the coefficients: they live on the sparse frequencies $b^k$, and the kernel $T_{b^n - 1}$ cuts the series between two of them. The Fejér means would not do, since $\hat F_N(m) < 1$ for $m \ne 0$ and so $F_N * g$ is never a partial sum. The method follows Stein and Shakarchi [@steinshakarchi2003a, Chapter 4]. The example $\sum 2^{-k} \cos(3^k \pi x)$ of N3, with $ab = \frac32$, is covered. @fig:fwrk-weierstrass draws it with two zooms.
 
 ::: figure fig:fwrk-weierstrass {fig=n8-fwrk-weierstrass panels=3 width=1.0}
-The Weierstrass function $W(x) = \sum_{k \ge 0} 2^{-k} \cos(3^k \pi x)$, summed through $k = 14$. (a)~On $[-1, 1]$. (b)~On the box of width $\frac29$ around $x = 0.3$ marked in (a). (c)~On the box of width $\frac{2}{81}$ marked in (b). Each zoom by the factor $9$ shrinks the heights by about $4$, and the graph stays as rough as before.
+The Weierstrass function $W(x) = \sum_{k \ge 0} 2^{-k} \cos(3^k \pi x)$, summed through $k = 14$. (a)~On $[-1, 1]$. (b)~On the box of width $\frac29$ around $x = 0.3$ marked in (a). (c)~On the box of width $\frac{2}{81}$ marked in (b). The heights of the three views are $4.00$, $1.52$ and $0.43$. Each zoom by the factor $9$ shrinks the height by less than $4$, and the graph stays as rough as before.
 :::
 
 At $ab = 1$ the bound $n (ab)^{-n} = n$ no longer tends to $0$, and the factor $\log N$ of @prop:fwrk-vallee-poussin costs the theorem. Hardy proved in 1916 that $W$ has no finite derivative at any point for every real $b > 1$ with $ab \ge 1$, by a finer argument [@hardy1916]. We state his theorem without proof.

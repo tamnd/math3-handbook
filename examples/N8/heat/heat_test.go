@@ -181,9 +181,9 @@ func TestSquareHeat(t *testing.T) {
 			}
 		}
 	}
-	// Exercise exr:fwrk-cos3: e^{-9t} < 0.01 after t = log(100)/9 = 0.51170,
+	// Exercise exr:fwrk-cos3: e^{-9t} < 0.01 after t = log(100)/9 = 0.51169,
 	// against log 100 = 4.60517 for cos theta.
-	want(t, "cos 3 theta time", math.Log(100)/9, 0.51170, 5)
+	want(t, "cos 3 theta time", math.Log(100)/9, 0.51169, 5)
 	want(t, "cos theta time", math.Log(100), 4.60517, 5)
 }
 
