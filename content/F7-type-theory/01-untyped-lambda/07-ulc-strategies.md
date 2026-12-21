@@ -73,7 +73,7 @@ Applicative order fails on $(\lambda x.y)\,\Omega$ because it reduces an argumen
 If $M$ has a normal form $N$, then the reduction of $M$ in normal order is finite and ends at $N$.
 :::
 
-We do not prove this theorem here. The usual proof goes through the standardization theorem of Curry [@curry1958]: if $M \twoheadrightarrow_\beta N$, then there is a reduction from $M$ to $N$ that works from left to right: after each step, no later step contracts a copy of a redex that was to the left of the redex of that step. Takahashi gives a short proof of both theorems with parallel reduction [@takahashi1995], and Barendregt gives the classical proofs [@barendregt1984, Chapters 11 and 13].
+We do not prove this theorem here. The usual proof goes through the standardization theorem of Curry [@curry1958]. It says that if $M \twoheadrightarrow_\beta N$, then there is a reduction from $M$ to $N$ that works from left to right. This means that after each step, no later step contracts a copy of a redex that was to the left of the redex of that step. Takahashi gives a short proof of both theorems with parallel reduction [@takahashi1995], and Barendregt gives the classical proofs [@barendregt1984, Chapters 11 and 13].
 
 ## Twenty terms
 

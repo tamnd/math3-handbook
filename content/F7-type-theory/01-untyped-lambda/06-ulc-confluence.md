@@ -141,7 +141,7 @@ By induction on the size of $M$.
 Left, the triangle property: from $M \Rightarrow N$ follows $N \Rightarrow M^*$, so every parallel reduct of $M$ meets $M^*$ in one more parallel step. Right, the four parallel reducts of $(\lambda x.x x)((\lambda y.y)z)$, which all reach $M^* = z z$ in one parallel step.
 :::
 
-The function `TriangleCounterexample` of the package checks the triangle property on all terms of size at most $8$ whose free variables are among $\{ z \}$, closed terms included, and `ExampleTriangleCounterexample` prints, for each size $n$, the number of such terms of size $n$, the number of pairs $M \Rightarrow N$ checked so far, and whether no pair fails:
+The function `TriangleCounterexample` of the package checks the triangle property on all terms of size at most $8$ whose free variables are among $\{ z \}$, closed terms included. The function `ExampleTriangleCounterexample` prints, for each size $n$, the number of such terms of size $n$, the number of pairs $M \Rightarrow N$ checked so far, and whether no pair fails:
 
 ```text
 1 1 1 true

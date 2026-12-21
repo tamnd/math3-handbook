@@ -1,7 +1,7 @@
 ---
 title: Các chiến lược
 source: content/F7-type-theory/01-untyped-lambda/07-ulc-strategies.md
-source_hash: "1a33157f"
+source_hash: "dbd6d07f"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ Thứ tự áp dụng thất bại trên $(\lambda x.y)\,\Omega$ vì nó rút g�
 Nếu $M$ có một dạng chuẩn tắc $N$, thì phép rút gọn của $M$ theo thứ tự chuẩn tắc là hữu hạn và kết thúc tại $N$.
 :::
 
-Ta không chứng minh định lý này ở đây. Chứng minh thông thường đi qua định lý tiêu chuẩn hóa của Curry [@curry1958]: nếu $M \twoheadrightarrow_\beta N$, thì có một phép rút gọn từ $M$ tới $N$ làm việc từ trái sang phải: sau mỗi bước, không bước nào về sau co một bản sao của một redex nằm bên trái redex của bước đó. Takahashi đưa ra một chứng minh ngắn của cả hai định lý bằng phép rút gọn song song [@takahashi1995], và Barendregt đưa ra các chứng minh cổ điển [@barendregt1984, Chapters 11 and 13].
+Ta không chứng minh định lý này ở đây. Chứng minh thông thường đi qua định lý tiêu chuẩn hóa của Curry [@curry1958]. Định lý này nói rằng nếu $M \twoheadrightarrow_\beta N$, thì có một phép rút gọn từ $M$ tới $N$ làm việc từ trái sang phải. Điều đó có nghĩa là sau mỗi bước, không bước nào về sau co một bản sao của một redex nằm bên trái redex của bước đó. Takahashi đưa ra một chứng minh ngắn của cả hai định lý bằng phép rút gọn song song [@takahashi1995], và Barendregt đưa ra các chứng minh cổ điển [@barendregt1984, Chapters 11 and 13].
 
 ## Hai mươi hạng thức
 
