@@ -54,12 +54,18 @@ func TestTrapezoidError(t *testing.T) {
 
 // alg:ftr-table: the five pairs of Section 5.7 agree with the quadrature at
 // xi = 0, 0.25, ..., 2.25.
+// Section 5.7: the largest errors of the table are 1.7e-6, 1.7e-7, below
+// 1e-14, 6.4e-5 = 2/(pi A) and 3.3e-7.
 func TestTable(t *testing.T) {
-	tol := []float64{1e-5, 2e-7, 1e-12, 1e-4, 1e-5}
+	want := []float64{1.67e-6, 1.67e-7, 0, 6.37e-5, 3.33e-7}
+	tol := []float64{1e-8, 1e-9, 1e-14, 1e-7, 1e-9}
 	for i, e := range Table() {
-		if e > tol[i] {
+		if math.Abs(e-want[i]) > tol[i] {
 			t.Errorf("%s: error %.3e", Pairs[i].Name, e)
 		}
+	}
+	if math.Abs(2/(math.Pi*10000)-6.37e-5) > 1e-7 {
+		t.Error("2/(pi A)")
 	}
 	if CauchyHat(0.5) != math.Exp(-math.Pi) {
 		t.Error("e^{-2 pi |xi|} at 1/2")
@@ -156,5 +162,18 @@ func TestExpRn(t *testing.T) {
 	}
 	if math.Abs(ExpTransformRn(2, 0)-2*math.Pi) > 1e-13 || math.Abs(ExpTransformRn(3, 0)-8*math.Pi) > 1e-13 {
 		t.Error("values at 0")
+	}
+}
+
+// Section 5.7: the inversion integral of the box over [-100, 100] is 0.9980,
+// 0.4995 and 0.00068 at x = 0, 1/2 and 1.
+func TestDirichlet(t *testing.T) {
+	want := []float64{0.9980, 0.4995, 0.00068}
+	digits := []int{4, 4, 5}
+	for i, x := range []float64{0, 0.5, 1} {
+		v := real(Inverse(Sinc, x, 100, 200000))
+		if round(v, digits[i]) != want[i] {
+			t.Errorf("x = %v: %.6f", x, v)
+		}
 	}
 }
