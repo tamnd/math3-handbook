@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.06pt" height="166.98pt" viewBox="0 0 364.06 166.98">
 <!-- figure c5-mcp-phase from figs/C5/c5-mcp-phase.py, function phase; fig:mcp-phase -->
-<metadata id="m3-figure">{"name": "c5-mcp-phase", "source": "figs/C5/c5-mcp-phase.py", "function": "phase", "labels": ["fig:mcp-phase"], "sha256": "ad36fc0e1b7852bb7fbaf3eeddddf715c9811bc4c174e577d751aa218df18634", "alt": "A grid of cells, the fraction observed from 0.1 to 0.9 across and the rank from 1 to 6 up. Dark cells, where all five matrices are recovered, fill the right side, and blank cells, with no recovery, the left. The border between them moves right as the rank grows, from 0.3 for rank 1 to 0.9 for rank 6. A dashed curve, the number of degrees of freedom, runs from 0.07 to 0.36, to the left of the border."}</metadata>
+<metadata id="m3-figure">{"name": "c5-mcp-phase", "source": "figs/C5/c5-mcp-phase.py", "function": "phase", "labels": ["fig:mcp-phase"], "sha256": "e9f337f338044dbc92357bf33418a5b3fa7871a2ad24cbedafafdb30c6270d10", "alt": "A grid of cells, the fraction observed from 0.1 to 0.9 across and the rank from 1 to 6 up. Dark cells, where all five matrices are recovered, fill the right side, and blank cells, with no recovery, the left. The border between them moves right as the rank grows, from 0.5 for rank 1 to 0.9 for rank 6. A dashed curve, the number of degrees of freedom, runs from about 0.03 to 0.39, to the left of the border."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

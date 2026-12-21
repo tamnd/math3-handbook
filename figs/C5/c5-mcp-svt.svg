@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.44pt" height="154.31pt" viewBox="0 0 373.44 154.31">
 <!-- figure c5-mcp-svt from figs/C5/c5-mcp-svt.py, function svt; fig:mcp-svt -->
-<metadata id="m3-figure">{"name": "c5-mcp-svt", "source": "figs/C5/c5-mcp-svt.py", "function": "svt", "labels": ["fig:mcp-svt"], "sha256": "0533043ae4b7c788df83fc34b1987e92764d76bbe05b58e51e6b36a916a5ec50", "alt": "Three sequences over the index from 1 to 64. The singular values fall from 309 to near 0. A dashed line marks the threshold 106. Hard thresholding keeps the first 33 values and sets the rest to zero. Soft thresholding moves the first 33 down by 106, from 203 to near 0, and sets the rest to zero."}</metadata>
+<metadata id="m3-figure">{"name": "c5-mcp-svt", "source": "figs/C5/c5-mcp-svt.py", "function": "svt", "labels": ["fig:mcp-svt"], "sha256": "10799823c67c9c7a56eef9ec648748728b46fcae569296009753936ec07d58d9", "alt": "Three sequences over the index from 1 to 64. The singular values fall from 309 to near 0. A dashed line marks the threshold 106. Hard thresholding keeps the first 33 values and sets the rest to zero. Soft thresholding moves the first 33 down by 106, from 203 to near 0, and sets the rest to zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

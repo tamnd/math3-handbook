@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.25pt" height="169.45pt" viewBox="0 0 349.25 169.45">
-<!-- figure c5-mcp-coherent from figs/C5/c5-mcp-coherent.py, function coherent; no label -->
-<metadata id="m3-figure">{"name": "c5-mcp-coherent", "source": "figs/C5/c5-mcp-coherent.py", "function": "coherent", "labels": [], "sha256": "183464c01a618552a5c7c9d5699ffc8d92efd6b0234791c365f1bda0d75eb055", "alt": "Two grids of 10 by 10 cells with dots in the observed cells, about half of them. On the left only the top left cell is dark, and it has no dot, so every observed cell is blank. On the right every cell is blue or orange in a pattern of rows and columns, and the dots are spread over all rows and columns."}</metadata>
+<!-- figure c5-mcp-coherent from figs/C5/c5-mcp-coherent.py, function coherent; fig:mcp-coherent -->
+<metadata id="m3-figure">{"name": "c5-mcp-coherent", "source": "figs/C5/c5-mcp-coherent.py", "function": "coherent", "labels": ["fig:mcp-coherent"], "sha256": "3d5ad3db47d03328940985667c4f1d77a46e707d9c676caadec767774c8d52fc", "alt": "Two grids of 10 by 10 cells with dots in the observed cells, about half of them. On the left only the top left cell is dark, and it has no dot, so every observed cell is blank. On the right every cell is blue or orange in a pattern of rows and columns, and the dots are spread over all rows and columns."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
