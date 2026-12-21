@@ -1,0 +1,12 @@
+key: okounkovvershik1996
+type: article
+authors: [Andrei Okounkov, Anatoly Vershik]
+title: "A new approach to representation theory of symmetric groups"
+journal: Selecta Mathematica (New Series)
+volume: 2
+number: 4
+year: 1996
+pages: 581-605
+doi: 10.1007/BF02433451
+open: false
+note: Builds the representations of the symmetric groups from the branching rule and the Jucys-Murphy elements, whose eigenvalues on the Gelfand-Tsetlin basis are the contents of the boxes.

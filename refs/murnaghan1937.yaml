@@ -1,0 +1,12 @@
+key: murnaghan1937
+type: article
+authors: [Francis D. Murnaghan]
+title: "On the representations of the symmetric group"
+journal: American Journal of Mathematics
+volume: 59
+number: 3
+year: 1937
+pages: 437-488
+doi: 10.2307/2371574
+open: false
+note: Computes the characters of the symmetric group by a recursion that removes hooks from the diagram, the rule now named after Murnaghan and Nakayama.
