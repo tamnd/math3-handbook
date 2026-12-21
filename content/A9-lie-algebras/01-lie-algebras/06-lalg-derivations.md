@@ -7,9 +7,7 @@ Section 1.2 found the product rule $(fg)' = f'g + fg'$ for the map $z \mapsto [x
 ## Derivations and inner derivations
 
 ::: definition def:lalg-derivation (Derivation)
-A **derivation of a Lie algebra** $L$ is a linear map $D : L \to L$ with
-$$ D[x, y] = [Dx, y] + [x, Dy] \qquad \text{for all } x, y \in L . $$
-We write $\operatorname{Der} L$ for the set of derivations of $L$.
+A **derivation of a Lie algebra** $L$ is a linear map $D : L \to L$ with $D[x, y] = [Dx, y] + [x, Dy]$ for all $x, y \in L$. We write $\operatorname{Der} L$ for the set of derivations of $L$.
 :::
 
 $\operatorname{Der} L$ is a subspace of $\mathfrak{gl}(L)$. It is not closed under composition, as $(fg)'' = f''g + 2f'g' + fg''$ shows, but the bracket removes the extra term.

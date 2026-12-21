@@ -39,8 +39,7 @@ When $Z(L) = 0$, the adjoint representation is injective, so $L$ is a Lie algebr
 ## Modules
 
 ::: definition def:lalg-module (Lie module)
-A **Lie module** over a Lie algebra $L$ is a vector space $V$ with a bilinear map $L \times V \to V$, $(x, v) \mapsto x \cdot v$, such that
-$$ [x, y] \cdot v = x \cdot (y \cdot v) - y \cdot (x \cdot v) \qquad \text{for all } x, y \in L, \ v \in V . $$
+A **Lie module** over a Lie algebra $L$ is a vector space $V$ with a bilinear map $L \times V \to V$, $(x, v) \mapsto x \cdot v$, such that $[x, y] \cdot v = x \cdot (y \cdot v) - y \cdot (x \cdot v)$ for all $x, y \in L$ and $v \in V$.
 :::
 
 We also say $L$-module, and we write $xv$ for $x \cdot v$. A representation $\rho$ on $V$ and a module on $V$ are the same thing, with $xv = \rho(x)v$. A submodule of $V$ is a subspace $W$ with $xW \subseteq W$ for all $x \in L$. A homomorphism of modules is a linear map $\varphi : V \to W$ with $\varphi(xv) = x\varphi(v)$.
@@ -49,7 +48,7 @@ We also say $L$-module, and we write $xv$ for $x \cdot v$. A representation $\rh
 An **irreducible Lie module** over $L$ is a nonzero Lie module $V$ whose only submodules are $0$ and $V$.
 :::
 
-The submodules of the adjoint module are the subspaces $I$ with $[L, I] \subseteq I$, which are the ideals. So the adjoint module of a simple Lie algebra, such as $\mathfrak{sl}_2$ by @thm:lalg-sl2-simple, is irreducible. The natural module $k^2$ of $\mathfrak{sl}_2$ is irreducible over every field. Take $v = (a, b) \ne 0$ in a submodule $W$. Then $ev = (b, 0)$ and $fv = (0, a)$ lie in $W$. If $b \ne 0$, then $\mathbf{e}_1 \in W$, and $f\mathbf{e}_1 = \mathbf{e}_2 \in W$. If $a \ne 0$, then $\mathbf{e}_2 \in W$, and $e\mathbf{e}_2 = \mathbf{e}_1 \in W$. Either way $W = k^2$. Chapter 2 finds all irreducible modules of $\mathfrak{sl}_2$ over $\mathbb{C}$, one for each dimension.
+The submodules of the adjoint module are the subspaces $I$ with $[L, I] \subseteq I$, which are the ideals. So the adjoint module of a simple Lie algebra, such as $\mathfrak{sl}_2$ by @thm:lalg-sl2-simple, is irreducible. The natural module $k^2$ of $\mathfrak{sl}_2$ is irreducible over every field. For $v = (a, b) \ne 0$ in a submodule $W$, $ev = (b, 0)$ and $fv = (0, a)$ lie in $W$, so $W$ contains $\mathbf{e}_1$ or $\mathbf{e}_2$. Since $f\mathbf{e}_1 = \mathbf{e}_2$ and $e\mathbf{e}_2 = \mathbf{e}_1$, $W = k^2$. Chapter 2 finds all irreducible modules of $\mathfrak{sl}_2$ over $\mathbb{C}$, one for each dimension.
 
 ## New modules from old
 

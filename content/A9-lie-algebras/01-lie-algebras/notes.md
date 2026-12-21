@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Sophus Lie studied continuous groups of transformations from the 1870s on. He found that their infinitesimal transformations close up under a bracket. The three volumes he wrote with Friedrich Engel set out the theory, with the bracket and its rules and the low dimensional cases [@lie1888]. Wilhelm Killing took the algebra of the infinitesimal transformations as the object of study, without the groups. In four papers from 1888 to 1890 he studied the structure of these algebras and found the simple ones over $\mathbb{C}$ [@killing1888]. The words "Lie algebra" came in the 1930s; before that the objects were infinitesimal groups. Hawkins traces the growth of the subject from Lie and Killing to Cartan and Weyl [@hawkins2000]. Stillwell builds the theory from matrix groups and the exponential, as Section 1.8 does [@stillwell2008].
+Sophus Lie studied continuous groups of transformations from the 1870s on. He found that their infinitesimal transformations close up under a bracket. The three volumes he wrote with Friedrich Engel set out the theory, with the bracket and its rules and the low dimensional cases [@lie1888]. Wilhelm Killing took the algebra of the infinitesimal transformations as the object of study, without the groups. In four papers from 1888 to 1890 he studied the structure of these algebras and found the simple ones over $\mathbb{C}$ [@killing1888]. The words "Lie algebra" came in the 1930s; before that the objects were infinitesimal groups. Hawkins traces the subject from Lie and Killing to Cartan and Weyl [@hawkins2000], and Stillwell builds it from matrix groups [@stillwell2008].
 
 ## Where it goes
 
@@ -14,4 +14,4 @@ In Mathlib [@mathlib2026], a Lie algebra is a `LieRing` with a `LieAlgebra` stru
 
 ## Other books
 
-[@humphreys1972, Chapter 1] covers the definitions, the classical algebras, ideals, homomorphisms, derivations and representations in fourteen pages. [@erdmannwildon2006, Chapter 3] classifies the Lie algebras of dimension at most $3$ over $\mathbb{C}$, the subject of @exr:lalg-dim-three. [@fultonharris1991] starts from the groups and treats $\mathfrak{sl}_2$ and $\mathfrak{sl}_3$ at length before the general theory. [@hall2015, Chapter 3] defines the Lie algebra of a matrix Lie group by the exponential, as in Section 1.8, and proves that it is closed under the bracket.
+[@humphreys1972, Chapter 1] covers this chapter in fourteen pages. [@erdmannwildon2006, Chapter 3] classifies the Lie algebras of dimension at most $3$ over $\mathbb{C}$, the subject of @exr:lalg-dim-three. [@fultonharris1991] starts from the groups, and [@hall2015, Chapter 3] defines the Lie algebra of a matrix Lie group by the exponential, as in Section 1.8.

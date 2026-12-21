@@ -17,9 +17,7 @@ For every real or complex $n \times n$ matrix $X$, $\det e^{X} = e^{\operatornam
 :::
 
 ::: proof
-By @thm:inv-triangularization over $\mathbb{C}$, $X = PTP^{-1}$ with $T$ upper triangular with the eigenvalues $\lambda_1, \dots, \lambda_n$ on its diagonal. The argument of @thm:exp-diagonal, with $T$ in the place of the diagonal matrix, gives $e^{X} = Pe^{T}P^{-1}$. Since $T^k$ is upper triangular with the diagonal entries $\lambda_i^k$, $e^{T}$ is upper triangular with the diagonal entries $e^{\lambda_i}$. By @prop:triangular-det,
-$$ \det e^{X} = \det e^{T} = e^{\lambda_1} \cdots e^{\lambda_n} = e^{\lambda_1 + \dots + \lambda_n} = e^{\operatorname{tr} T} = e^{\operatorname{tr} X} , $$
-since similar matrices have the same determinant and the same trace.
+By @thm:inv-triangularization over $\mathbb{C}$, $X = PTP^{-1}$ with $T$ upper triangular with the eigenvalues $\lambda_1, \dots, \lambda_n$ on its diagonal. The argument of @thm:exp-diagonal, with $T$ in the place of the diagonal matrix, gives $e^{X} = Pe^{T}P^{-1}$. Since $T^k$ is upper triangular with the diagonal entries $\lambda_i^k$, $e^{T}$ is upper triangular with the diagonal entries $e^{\lambda_i}$. By @prop:triangular-det, $\det e^{X} = \det e^{T} = e^{\lambda_1 + \dots + \lambda_n} = e^{\operatorname{tr} X}$, since similar matrices have the same determinant and the same trace.
 :::
 
 So $\det e^{tX} = e^{t \operatorname{tr} X}$, and the curves $e^{tX}$ with $X \in \mathfrak{sl}_n$ stay in $SL_n(\mathbb{R})$.
@@ -58,7 +56,7 @@ $$ C_2 = \tfrac12 \sum_m A_m^2 + \sum_{m < m'} A_m A_{m'} = (X^2 + Y^2) + (XY - 
 Put $R(t) = \sum_{k \ge 3} t^{k - 3} C_k$. Its entries converge for all $t$, as those of $C(t)$ do, so they are continuous and bounded on $[-1, 1]$.
 :::
 
-So the four steps along $X$, $Y$, $-X$ and $-Y$ do not close up. The gap is $t^2 [X, Y]$ up to terms of order $t^3$ (@fig:lalg-group-commutator). If $X$ and $Y$ are tangent vectors of a group $G$ in the list above, then $C(t) \in G$ for all $t$. The curve $s \mapsto C(\sqrt{s})$ for $s \ge 0$ has the value $I + s[X, Y] + s^{3/2} R(\sqrt{s})$, and its tangent vector at $s = 0$ is $[X, Y]$. So the bracket of two tangent vectors is again a tangent vector.
+So the four steps along $X$, $Y$, $-X$ and $-Y$ do not close up. The gap is $t^2 [X, Y]$ up to terms of order $t^3$ (@fig:lalg-group-commutator). If $X$ and $Y$ are tangent vectors of a group $G$ above, then $C(t) \in G$, and the curve $s \mapsto C(\sqrt{s})$ has the tangent vector $[X, Y]$ at $s = 0$. So the bracket of two tangent vectors is again a tangent vector.
 
 ::: figure fig:lalg-group-commutator {fig=a9-lalg-group-commutator width=0.85}
 The point $\mathbf{e}_1$ moved by $e^{-tY}$, $e^{-tX}$, $e^{tY}$ and $e^{tX}$ in turn, for $X = L_1$, $Y = L_2$ and $t = 0.5$, seen from the positive $x$ axis. It ends at $C(t)\mathbf{e}_1 = (0.972, 0.226, 0.065)$, a gap of $0.237$, near the predicted $t^2 L_3 \mathbf{e}_1 = 0.25\,\mathbf{e}_2$.

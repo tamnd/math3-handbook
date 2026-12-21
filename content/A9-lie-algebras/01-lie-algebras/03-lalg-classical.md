@@ -37,9 +37,9 @@ Over every field, $\dim \mathfrak{gl}_n = n^2$ and $\dim \mathfrak{sl}_n = n^2 -
 :::
 
 ::: proof
-The matrix units give $\dim \mathfrak{gl}_n = n^2$. The trace is a linear map $\mathfrak{gl}_n \to k$, and it is onto since $\operatorname{tr} E_{11} = 1$. Its kernel $\mathfrak{sl}_n$ has dimension $n^2 - 1$.
+The matrix units give $\dim \mathfrak{gl}_n = n^2$. The trace maps $\mathfrak{gl}_n$ onto $k$, so its kernel $\mathfrak{sl}_n$ has dimension $n^2 - 1$.
 
-By the remark before the statement, $\dim \mathfrak{sp}(V, \beta)$ is the dimension of the symmetric $2m \times 2m$ matrices. Such a matrix is fixed by its entries on and above the diagonal, which number $2m(2m + 1)/2 = m(2m + 1)$. In the same way $\dim \mathfrak{so}(V, \beta)$ is the dimension of the skew-symmetric $n \times n$ matrices. If $1 + 1 \ne 0$, the rule $a_{ii} = -a_{ii}$ forces $a_{ii} = 0$, so such a matrix is fixed by its $n(n - 1)/2$ entries above the diagonal.
+By the remark before the statement, $\mathfrak{sp}(V, \beta)$ has the dimension $2m(2m + 1)/2 = m(2m + 1)$ of the symmetric $2m \times 2m$ matrices. Outside characteristic $2$, a skew-symmetric matrix has zero diagonal, so $\mathfrak{so}(V, \beta)$ has dimension $n(n - 1)/2$.
 :::
 
 For $x$ with rows $(a, b)$ and $(c, d)$, $J_1 x$ has rows $(c, d)$ and $(-a, -b)$, and it is symmetric exactly when $d = -a$. So $\mathfrak{sp}_2 = \mathfrak{sl}_2$.

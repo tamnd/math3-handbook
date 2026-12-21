@@ -2,14 +2,12 @@
 title: Summary
 ---
 
-- A Lie algebra is a vector space with a bilinear bracket, $[x, x] = 0$ and the Jacobi identity (@def:lalg-lie-algebra). The Jacobi identity holds once it holds on the triples of a basis (@prop:lalg-jacobi-basis).
-- Every associative algebra is a Lie algebra under $ab - ba$ (@prop:lalg-associative). In dimension $2$ there are two algebras, the abelian one and $[x, y] = y$ (@prop:lalg-dim-two).
+- A Lie algebra has a bilinear bracket with $[x, x] = 0$ and the Jacobi identity (@def:lalg-lie-algebra), which a basis can test (@prop:lalg-jacobi-basis). Associative algebras give Lie algebras (@prop:lalg-associative), and dimension $2$ has two (@prop:lalg-dim-two).
 - The classical algebras $\mathfrak{gl}_n$, $\mathfrak{sl}_n$, $\mathfrak{so}_n$ and $\mathfrak{sp}_{2n}$ have dimensions $n^2$, $n^2 - 1$, $n(n - 1)/2$ and $n(2n + 1)$ (@prop:lalg-classical-dimensions). The real $\mathfrak{so}_3$ is $\mathbb{R}^3$ with the cross product (@prop:lalg-so3-cross).
-- Ideals give quotients. $[\mathfrak{gl}_n, \mathfrak{gl}_n] = \mathfrak{sl}_n$ and $Z(\mathfrak{gl}_n) = kI$ (@prop:lalg-derived-gl). $\mathfrak{sl}_2$ is simple outside characteristic $2$ (@thm:lalg-sl2-simple).
+- $[\mathfrak{gl}_n, \mathfrak{gl}_n] = \mathfrak{sl}_n$ and $Z(\mathfrak{gl}_n) = kI$ (@prop:lalg-derived-gl). $\mathfrak{sl}_2$ is simple outside characteristic $2$ (@thm:lalg-sl2-simple).
 - The isomorphism theorems hold (@thm:lalg-isomorphism). Over $\mathbb{C}$, $\mathfrak{so}_3 \cong \mathfrak{sl}_2$ and $\mathfrak{so}_4 \cong \mathfrak{sl}_2 \times \mathfrak{sl}_2$ (@prop:lalg-so4).
-- The derivations form a Lie algebra (@prop:lalg-der-subalgebra), with the inner derivations as an ideal. A linear system finds them.
-- $\operatorname{ad}$ is a representation (@prop:lalg-adjoint). Modules have submodules, quotients, sums, duals and tensor products (@prop:lalg-new-modules).
-- $\det e^{X} = e^{\operatorname{tr} X}$ (@prop:lalg-det-exp), and the classical algebras are the tangent vectors of the matrix groups. The group commutator is $I + t^2 [X, Y]$ up to order $t^3$ (@prop:lalg-group-commutator).
+- The derivations form a Lie algebra (@prop:lalg-der-subalgebra). $\operatorname{ad}$ is a representation (@prop:lalg-adjoint), and modules have duals and tensor products (@prop:lalg-new-modules).
+- The classical algebras are the tangent vectors of the matrix groups (@prop:lalg-det-exp), and the group commutator is $I + t^2 [X, Y]$ up to order $t^3$ (@prop:lalg-group-commutator).
 
 ## Symbols
 

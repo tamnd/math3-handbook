@@ -47,7 +47,7 @@ For $n \ge 1$ and every field $k$, $[\mathfrak{gl}_n, \mathfrak{gl}_n] = \mathfr
 ::: proof
 Every bracket has trace $0$, so $[\mathfrak{gl}_n, \mathfrak{gl}_n] \subseteq \mathfrak{sl}_n$. For the other inclusion, let $i \ne j$. By @eq:lalg-matrix-units, $[E_{ii}, E_{ij}] = E_{ij}$ and $[E_{ij}, E_{ji}] = E_{ii} - E_{jj}$. The units $E_{ij}$ with $i \ne j$ and the differences $E_{ii} - E_{i+1, i+1}$ are $n^2 - 1$ independent matrices of trace $0$, so they span $\mathfrak{sl}_n$.
 
-Scalar matrices are central. Conversely, let $x$ commute with every $E_{ij}$. The product $x E_{ij}$ has the column $i$ of $x$ in column $j$ and zeros elsewhere. The product $E_{ij} x$ has the row $j$ of $x$ in row $i$ and zeros elsewhere. For $i \ne j$, compare the entries off the place $(i, j)$: column $i$ of $x$ is $0$ outside row $i$, and row $j$ of $x$ is $0$ outside column $j$. Compare the entries at $(i, j)$: $x_{ii} = x_{jj}$. So $x$ is diagonal with equal diagonal entries.
+Scalar matrices are central. Conversely, let $x$ commute with every $E_{ij}$, $i \ne j$. The product $x E_{ij}$ has column $i$ of $x$ in column $j$, and $E_{ij} x$ has row $j$ of $x$ in row $i$, with zeros elsewhere. So column $i$ of $x$ is $0$ outside row $i$, and $x_{ii} = x_{jj}$. So $x$ is diagonal with equal diagonal entries.
 :::
 
 When the characteristic of $k$ does not divide $n$, $\mathfrak{gl}_n = \mathfrak{sl}_n \oplus kI$ is a sum of ideals (@exr:lalg-gl-split).

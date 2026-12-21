@@ -34,8 +34,7 @@ Every Lie algebra of dimension $1$ is abelian, since $[ax, bx] = ab[x, x] = 0$.
 ## Structure constants
 
 ::: definition def:lalg-structure-constants (Structure constants)
-Let $x_1, \dots, x_n$ be a basis of a Lie algebra $L$. The **structure constants** of $L$ in this basis are the scalars $c_{ij}^{k}$ with
-$$ [x_i, x_j] = \sum_{k=1}^{n} c_{ij}^{k} x_k \qquad (1 \le i, j \le n) . $$
+Let $x_1, \dots, x_n$ be a basis of a Lie algebra $L$. The **structure constants** of $L$ in this basis are the scalars $c_{ij}^{k}$ with $[x_i, x_j] = \sum_{k=1}^{n} c_{ij}^{k} x_k$ for $1 \le i, j \le n$.
 :::
 
 By bilinearity the constants fix the bracket. Rule 1 gives $c_{ii}^{k} = 0$ and $c_{ji}^{k} = -c_{ij}^{k}$, and rule 2 is a system of equations of degree $2$ in them. The cross product has $c_{12}^{3} = c_{23}^{1} = c_{31}^{2} = 1$, the negatives for the swapped pairs, and $0$ for the rest.
