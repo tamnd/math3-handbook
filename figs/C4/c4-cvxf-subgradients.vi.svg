@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.08pt" height="143.23pt" viewBox="0 0 336.08 143.23">
 <!-- figure c4-cvxf-subgradients from figs/C4/c4-cvxf-subgradients.py, function subgradients; fig:cvxf-subgradients -->
-<metadata id="m3-figure">{"name": "c4-cvxf-subgradients", "source": "figs/C4/c4-cvxf-subgradients.py", "function": "subgradients", "labels": ["fig:cvxf-subgradients"], "sha256": "72746e71c7ffed36a010f0ef11c587eb71a795e723ae04faa8aa90dff6642fe8", "alt": "Two panels. (a) The V-shaped graph of |x| with five thin lines through the origin, from slope -1 to slope 1, all on or below the V. (b) The parabola x squared over two with its tangent line at x = 1, the only line through that point that stays below the parabola."}</metadata>
+<metadata id="m3-figure">{"name": "c4-cvxf-subgradients", "source": "figs/C4/c4-cvxf-subgradients.py", "function": "subgradients", "labels": ["fig:cvxf-subgradients"], "sha256": "ffae5452b6b677c1668bedf74a7855f6f44e3ce4cc7c2d6d6e51065e41bd08ec", "alt": "Two panels. (a) The V-shaped graph of |x| with five thin lines through the origin, from slope -1 to slope 1, all on or below the V. (b) The parabola x squared over two with its tangent line at x = 1, the only line through that point that stays below the parabola."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -176,6 +176,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="66.807" y="47.377"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 71.75 79.6 L 67.07 79.6 C 66.53 79.6 66.08 80.04 66.08 80.59 L 66.08 86.5 C 66.08 87.04 66.53 87.49 67.07 87.49 L 71.75 87.49 C 72.3 87.49 72.74 87.04 72.74 86.5 L 72.74 80.59 C 72.74 80.04 72.3 79.6 71.75 79.6 Z M 71.75 79.6 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="67.568" y="85.922"/>
 </g>

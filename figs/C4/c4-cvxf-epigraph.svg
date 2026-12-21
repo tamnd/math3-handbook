@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.92pt" height="164.83pt" viewBox="0 0 377.92 164.83">
 <!-- figure c4-cvxf-epigraph from figs/C4/c4-cvxf-epigraph.py, function epigraph; fig:cvxf-epigraph -->
-<metadata id="m3-figure">{"name": "c4-cvxf-epigraph", "source": "figs/C4/c4-cvxf-epigraph.py", "function": "epigraph", "labels": ["fig:cvxf-epigraph"], "sha256": "f9ee5bd3f60562393a8afa4a788aa6018530a67d3c648c4fd55af6436cf79c6a", "alt": "Two panels. (a) A parabola with its lowest point at height one half, and the region above it tinted. (b) A curve shaped like the letter W, with zeros at -1 and 1 and the height 1 at 0, and the region above it tinted. A dashed segment joins the two zeros; its midpoint, the origin, lies outside the tinted region."}</metadata>
+<metadata id="m3-figure">{"name": "c4-cvxf-epigraph", "source": "figs/C4/c4-cvxf-epigraph.py", "function": "epigraph", "labels": ["fig:cvxf-epigraph"], "sha256": "b6bc423a7b99642805f0ec0f714aec9994f8de90109bceb168f5378e15045b7a", "alt": "Two panels. (a) A parabola with its lowest point at height one half, and the region above it tinted. (b) A curve shaped like the letter W, with zeros at -1 and 1 and the height 1 at 0, and the region above it tinted. A dashed segment joins the two zeros; its midpoint, the origin, lies outside the tinted region."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -253,18 +253,18 @@
 <use xlink:href="#glyph-1-2" x="271.8" y="46.033"/>
 </g>
 <g fill="#422c96">
-<use xlink:href="#glyph-0-6" x="264.596" y="77.536"/>
+<use xlink:href="#glyph-0-6" x="283.813" y="78.5"/>
 </g>
 <g fill="#422c96">
-<use xlink:href="#glyph-0-2" x="269.513" y="77.536"/>
-<use xlink:href="#glyph-0-7" x="272.702" y="77.536"/>
-<use xlink:href="#glyph-0-3" x="276.867" y="77.536"/>
+<use xlink:href="#glyph-0-2" x="288.731" y="78.5"/>
+<use xlink:href="#glyph-0-7" x="291.919" y="78.5"/>
+<use xlink:href="#glyph-0-3" x="296.084" y="78.5"/>
 </g>
 <g fill="#422c96">
-<use xlink:href="#glyph-0-4" x="282.537" y="77.536"/>
+<use xlink:href="#glyph-0-4" x="301.754" y="78.5"/>
 </g>
 <g fill="#422c96">
-<use xlink:href="#glyph-0-8" x="290.831" y="77.536"/>
+<use xlink:href="#glyph-0-8" x="310.049" y="78.5"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="230.272" y="155.043"/>

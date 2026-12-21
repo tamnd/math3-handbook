@@ -57,6 +57,6 @@ def opening(c):
     for cv in LEVELS:
         p, q = ends(cv)
         c.segment(p, q, color="ink" if cv == 4 else "muted", width=0.8 if cv == 4 else 0.5)
-        c.label(q, f"c = {cv}", pos="left", size="footnotesize")
-    c.point((2, 1), label="(2, 1)", pos="below right", color="accent")
-    c.point((1, 2), label="(1, 2)", pos="above left", hollow=True)
+        c.label(q, f"c = {cv}", pos="right", size="footnotesize")
+    c.point((2, 1), label="(2, 1)", pos="below left", color="accent")
+    c.point((1, 2), label="(1, 2)", pos="above right", hollow=True)
