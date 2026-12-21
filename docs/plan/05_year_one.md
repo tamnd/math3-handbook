@@ -10,12 +10,12 @@ The page budgets are those of the roadmap ([roadmap/](roadmap/README.md)). A vol
 
 | Volume | Title | Level | Prerequisites (roadmap) | Pages | Chapters | Pages in chapters | Pages of apparatus | Figures planned |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| F1 | Proofs | 1 | none | 350 | 12 | 300 | 50 | 94 |
+| F1 | Proofs | 1 | none | 363 | 12 | 348 | 15 | 94 |
 | N1 | Calculus | 1 | none | 550 | 17 | 470 | 80 | 148 |
 | N2 | Multivariable Calculus | 1 | N1, A1 | 500 | 16 | 425 | 75 | 136 |
 | D1 | Discrete Mathematics | 1 | F1 | 450 | 16 | 394 | 56 | 123 |
 | P1 | Probability | 1 | N1, D1 | 450 | 13 | 393 | 57 | 120 |
-| Total | | | | 2,300 | 74 | 1,982 | 318 | 621 |
+| Total | | | | 2,313 | 74 | 2,030 | 283 | 621 |
 
 A chapter has 20 to 34 pages, inside the range of [writing.md](../writing.md). The apparatus share is 14 to 15 percent of each volume; the solutions of the ★ and ★★ exercises take most of it.
 
@@ -40,7 +40,7 @@ The reader has finished school algebra and trigonometry. F1 teaches the reader t
 
 ## 2. F1 Proofs
 
-**Place in the map.** Code F1, shelf F (foundations), undergraduate, year 1. Prerequisites: S24 Precalculus (the end of the school shelf). Budget 350 pages, 12 chapters. In `volumes.json` F1 requires no volume (the edge to S24 has no Lean import). F1 is the entry to the university volumes: D2 sends each reader who has finished school here first.
+**Place in the map.** Code F1, shelf F (foundations), undergraduate, year 1. Prerequisites: S24 Precalculus (the end of the school shelf). Budget 363 pages, 12 chapters. In `volumes.json` F1 requires no volume (the edge to S24 has no Lean import). F1 is the entry to the university volumes: D2 sends each reader who has finished school here first.
 
 **The reader and the outcome.** The reader knows school algebra and has seen few or no proofs. At the end the reader can: read a proof line by line and say why each line holds; write proofs by direct argument, contrapositive, contradiction, cases and induction; work with sets, functions, relations, equivalence classes and quotients; prove the basic facts of divisibility, primes and congruences; compare the sizes of infinite sets; and read a short Lean proof, change it, and write a Lean proof of five to ten lines with the tactics of chapter 12.
 
@@ -48,7 +48,7 @@ The reader has finished school algebra and trigonometry. F1 teaches the reader t
 
 **Parts.** Part I Logic and proof (chapters 1 to 3). Part II Sets, functions and relations (chapters 4 to 6). Part III Numbers (chapters 7 to 9 and 11). Part IV Infinity and practice (chapters 10 and 12).
 
-**F1.C1 Statements and connectives.** 20 pages.
+**F1.C1 Statements and connectives.** 36 pages.
 
 - Sections:
   - 1.1 Statements and their truth values: what a mathematical statement is, and what it is not.
@@ -63,7 +63,7 @@ The reader has finished school algebra and trigonometry. F1 teaches the reader t
 - Algorithms: `examples/F1/truthtable/`: a Go program that parses a formula and prints its truth table over all 2^n rows (`alg:truth-table`).
 - Lean: module `Math3/F1/Ch01Statements.lean`. D7 does not apply: Lean's `Prop`, `Not`, `And`, `Or` and `Iff` are the book's notions. Mathlib names: `not_and_or`, `not_or`, `not_not`, `imp_iff_not_or`, `not_imp_not`, `Classical.em`.
 
-**F1.C2 Quantifiers.** 22 pages.
+**F1.C2 Quantifiers.** 28 pages.
 
 - Sections:
   - 2.1 Predicates and their domains: open sentences, truth sets.
@@ -92,7 +92,7 @@ The reader has finished school algebra and trigonometry. F1 teaches the reader t
 - Exercises: ★ parity facts; the square of an odd number is odd. ★★ no rational square roots of 3 and of 6; no positive integers a, b with 2^a = 3^b. ★★★ √2 + √3 is not rational; the product of four consecutive integers plus one is a square. ★★★★ there are irrational numbers a and b with a^b rational, by the two-case proof (Jarden, 1953). (Lean) parity proofs with `omega` and with `rcases`.
 - Lean: module `Math3/F1/Ch03Proofs.lean`. The book's theorem `thm:no-rational-square-two` is `¬ ∃ q : ℚ, q ^ 2 = 2`, proved in `Math3.F1` by the parity argument, with a bridge remark to `irrational_sqrt_two`. Mathlib names: `Even`, `Odd`, `Nat.even_or_odd`, `Int.even_or_odd`, `irrational_sqrt_two`, `Nat.Prime.irrational_sqrt`, `Classical.byContradiction`.
 
-**F1.C4 Sets.** 24 pages.
+**F1.C4 Sets.** 25 pages.
 
 - Sections:
   - 4.1 Sets, elements and the notation {x | P x}.
@@ -137,7 +137,7 @@ The reader has finished school algebra and trigonometry. F1 teaches the reader t
 - Exercises: ★ test the properties of given relations. ★★ there are five equivalence relations on a set of three elements; the classes of a congruence. ★★★ the rationals as a quotient of pairs (a, b) with b ≠ 0, and the proof that addition is well defined; a maximal element that is not greatest. ★★★★ each partial order on a finite set extends to a total order, and the statement for all sets (Szpilrajn, 1930). (Lean) prove that a given relation is an equivalence.
 - Lean: module `Math3/F1/Ch06Relations.lean`. D7 applies to the integers from pairs: the book defines `Math3.F1.IntPair` as the quotient of `ℕ × ℕ` by (a, b) ~ (c, d) iff a + d = b + c, with addition, and the bridge `Math3.F1.intPairEquiv : IntPair ≃ ℤ` (`@[book_bridge "def:int-pair"]`). Mathlib names: `Equivalence`, `Setoid`, `Quotient`, `Quotient.mk`, `Quotient.sound`, `Quotient.exact`, `PartialOrder`, `LinearOrder`, `upperBounds`, `IsLUB`, `IsLUB.unique`.
 
-**F1.C7 Induction and recursion.** 28 pages.
+**F1.C7 Induction and recursion.** 30 pages.
 
 - Sections:
   - 7.1 The natural numbers and the principle of induction; the book's ℕ contains 0, stated once here for all volumes.
@@ -153,7 +153,7 @@ The reader has finished school algebra and trigonometry. F1 teaches the reader t
 - Algorithms: `examples/F1/recursion/`: factorial, Fibonacci by recursion and by iteration, and Pascal's triangle, with a count of calls that shows the cost of naive recursion (`alg:fib-iter`).
 - Lean: module `Math3/F1/Ch07Induction.lean`. D7 does not apply: `Nat.choose` is defined by Pascal's rule, as in the book. Mathlib names: `Nat.rec`, `Nat.le_induction`, `Nat.strong_induction_on`, `Nat.find`, `Nat.find_spec`, `Nat.find_min`, `WellFounded.induction`, `Finset.sum_range_succ`, `Finset.sum_range_id_mul_two`, `geom_sum_eq`, `Nat.factorial`, `Nat.fib`, `Nat.fib_add_two`, `Nat.choose`, `Nat.choose_succ_succ`, `add_pow`.
 
-**F1.C8 The integers and division.** 26 pages.
+**F1.C8 The integers and division.** 27 pages.
 
 - Sections:
   - 8.1 The integers: the rules of arithmetic and of order, listed as the axioms that the book uses.
@@ -168,7 +168,7 @@ The reader has finished school algebra and trigonometry. F1 teaches the reader t
 - Algorithms: `examples/F1/euclid/`: gcd and the extended algorithm (`alg:euclid`, `alg:extended-euclid`); `examples/F1/base/`: conversion between bases.
 - Lean: module `Math3/F1/Ch08Division.lean`. D7 applies to Euclid's algorithm: the book defines `Math3.F1.euclidGcd : ℕ → ℕ → ℕ` by the recursion of the text, with a termination proof, and the bridge `euclidGcd_eq_gcd` to `Nat.gcd`. Mathlib names: `Int.ediv_emod_unique`, `Int.emod_nonneg`, `Int.emod_lt_of_pos`, `Nat.div_add_mod`, `Nat.gcd`, `Int.gcd`, `Nat.gcd_rec`, `Nat.gcd_comm`, `Nat.lcm`, `Nat.gcd_mul_lcm`, `Nat.xgcd`, `Nat.gcd_eq_gcd_ab`, `Int.gcd_eq_gcd_ab`, `Nat.Coprime`, `Nat.digits`, `Nat.ofDigits_digits`, `Nat.digits_lt_base`.
 
-**F1.C9 Primes and congruences.** 26 pages.
+**F1.C9 Primes and congruences.** 27 pages.
 
 - Sections:
   - 9.1 Primes and Euclid's lemma.
@@ -215,7 +215,7 @@ The reader has finished school algebra and trigonometry. F1 teaches the reader t
 - Exercises: ★ addition is associative, from the axioms. ★★ multiplication is commutative; the order on ℤ from pairs is well defined. ★★★ a rational has a decimal expansion that repeats, and conversely; ℚ has no least upper bound for the set of prop:rationals-gap. ★★★★ the Peano axioms determine ℕ up to a unique isomorphism (Dedekind, *Was sind und was sollen die Zahlen?*, 1888). (Lean) addition on a home-made `MyNat` type.
 - Lean: module `Math3/F1/Ch11NumberSystems.lean`. D7 applies: the book defines `Math3.F1.MyNat` (the Peano type of the text) with the bridge `myNatEquiv : MyNat ≃ ℕ` that respects addition and multiplication, and `Math3.F1.RatPair`, the quotient of pairs, with the bridge `ratPairEquiv : RatPair ≃ ℚ`. `prop:rationals-gap` is proved in `Math3.F1`. Mathlib names: `Nat.rec`, `Nat.add_succ`, `Quotient`, `Rat`, `Rat.num_div_den`, `IsLUB`.
 
-**F1.C12 Reading and writing proofs, with Lean.** 22 pages.
+**F1.C12 Reading and writing proofs, with Lean.** 25 pages.
 
 - Sections:
   - 12.1 How to read a proof: find the goal, find the plan, check each step, test on an example.
@@ -228,6 +228,8 @@ The reader has finished school algebra and trigonometry. F1 teaches the reader t
 - Figures (7): `f1-proof-outline` (a proof as a tree of goals); `f1-lean-infoview` (the infoview at three moments of a proof); `f1-tactic-goals` (how `intro`, `apply` and `rcases` change the goal); `f1-draft-and-final` (a first draft of a proof beside the final text); `f1-fault-gallery` (five wrong proofs, each fault marked); `f1-mathlib-search` (the path from a statement to a Mathlib lemma); `f1-statement-intent` (a true Lean theorem whose statement says less than its name suggests).
 - Exercises: ★ find the fault in a given proof. ★★ rewrite a poor proof in good form. ★★★ formalize in Lean three theorems of chapters 7 to 9 from a given statement. ★★★★ a formal proof of the infinitude of primes without Mathlib's lemma (Euclid, *Elements*, Book IX, Proposition 20). Most exercises of this chapter are (Lean).
 - Lean: module `Math3/F1/Ch12Practice.lean`; the exercises go to `Math3.Exercises.F1` with `sorry` and their solutions to `Math3.Solutions.F1` (D6). The appendix "How to read Lean" of F1 is the reference for all later volumes.
+
+Budget change (2026-12-21, tamnd/math3-handbook#2507). Planned figures, exercises and proofs exceed the first estimate; trims done in tamnd/math3-handbook#2601 and #2621. The last build has 407 pages, 393 of them without the Lean boxes. The trims cut 835 units, about 1.6 pages at 530 units a page, so the volume now takes about 391.3 pages, and the volume budget goes from 350 to 363 pages (391.3 / 1.08, rounded up). Chapter 1, which uses 29.1 pages, goes from 40 to 36, and Chapter 2, which uses 23.2, from 30 to 28. Chapter 4 (26.0 pages) goes from 24 to 25, Chapter 7 (32.0) from 28 to 30, Chapter 8 (28.5) from 26 to 27, Chapter 9 (28.2) from 26 to 27 and Chapter 12 (26.0) from 24 to 25, so that each is within 8 percent of its budget. The chapter budgets still sum to 348 pages, and the apparatus room is the other 15. Earlier changes had moved the chapter budgets away from the entries above; the entries of the chapters changed here give the new budgets.
 
 ## 3. N1 Calculus
 
