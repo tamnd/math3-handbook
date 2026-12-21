@@ -10,7 +10,7 @@ E. Fix and J. L. Hodges proposed the nearest neighbour rule in a report for the 
 
 ## Where it goes
 
-The next chapter chooses the penalty $\lambda$ and the number $k$ by cross-validation. Chapter 11 of this volume builds curved boundaries with kernels and the support vector machine. The volume C12 Mathematics of Machine Learning bounds the test error of a classifier by its training error and the size of its class of rules, and its neural networks end with the softmax function of @def:clf-softmax.
+The next chapter chooses the penalty $\lambda$ and the number $k$ by cross-validation. Chapter 11 of this volume builds curved boundaries with kernels and the support vector machine. The volume C12 Mathematics of Machine Learning bounds the test error of a classifier by its training error and the size of its class of rules. Its neural networks end with the softmax function of @def:clf-softmax.
 
 ## Other books
 

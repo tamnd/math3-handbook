@@ -52,11 +52,11 @@ Suppose the classes are not separated. For a unit vector $b$, let $g(b) = \max_i
 
 Under separation, $\ell(\beta + t b)$ tends to its supremum as $t \to \infty$. Under complete separation that supremum is 0, the value of a model that gives every point its own class with probability 1.
 
+In @fig:clf-separation the direction $b = (-2, 1, 1)$ has $x_1 + x_2 - 2$ at most $-0.46$ on class 0 and at least $0.93$ on class 1. Along it, $\ell(t b)$ is $-27.73$, $-6.40$, $-1.86$, $-0.31$ and $-0.028$ at $t = 0, 1, 2, 4, 8$. No finite $\beta$ is best.
+
 ::: figure fig:clf-separation {fig=c5-clf-separation width=0.95}
 Left: two simulated classes of 20 points each (seed 20260503), normal with covariance $0.25 I$ and means $(0, 0)$ (filled) and $(2, 2)$ (hollow). The line $x_1 + x_2 = 2$ separates them completely. Right: the log-likelihood $\ell(t b)$ with $b = (-2, 1, 1)$ rises from $-27.73$ at $t = 0$ towards 0 and never attains it.
 :::
-
-In @fig:clf-separation the direction $b = (-2, 1, 1)$ has $x_1 + x_2 - 2$ at most $-0.46$ on class 0 and at least $0.93$ on class 1. Along it, $\ell(t b)$ is $-27.73$, $-6.40$, $-1.86$, $-0.31$ and $-0.028$ at $t = 0, 1, 2, 4, 8$. No finite $\beta$ is best.
 
 The tumours give a real case. With all 30 measurements, the iterates of @sec:clf-irls classify all 400 training tumours correctly, so they separate the classes completely. By @thm:clf-logistic-existence, the maximum likelihood estimate does not exist for the 30 measurements. Thirty numbers per tumour give enough room to pass a hyperplane between 153 malignant and 247 benign points.
 
@@ -64,11 +64,11 @@ The tumours give a real case. With all 30 measurements, the iterates of @sec:clf
 
 With the 10 mean measurements, standardized as in @sec:clf-opening, the classes are not separated and the estimate exists. The largest coefficients are 12.95 for the area, $-11.76$ for the radius and 5.36 for the perimeter. These three measure the size of the same nucleus, and they are close to collinear. Their large coefficients of opposite sign mostly cancel, and none of them has a meaning by itself. The coefficient 1.61 of the texture is easier to read: one standard deviation more texture, with the other measurements fixed, multiplies the odds of malignancy by $e^{1.61} \approx 5.0$. The intercept is 0.96 and the coefficient of the concave points is 2.03.
 
-::: figure fig:clf-logistic {fig=c5-clf-logistic width=0.95}
-The fitted probability $\sigma(\eta)$ of malignancy against the linear predictor $\eta = x^T \hat\beta$ of the 10 mean measurements. The ticks are the 169 test tumours, malignant at the top and benign at the bottom. The rule $\eta > 0$ calls 9 benign tumours malignant and 3 malignant tumours benign.
-:::
-
 The fitted classifier makes 12 errors on the 169 test tumours and 24 on the 400 training tumours. In @fig:clf-logistic most tumours lie far from $\eta = 0$, where the probability is close to 0 or 1. The errors fall in the band where the curve rises.
+
+::: figure fig:clf-logistic {fig=c5-clf-logistic width=0.95}
+The fitted probability $\sigma(\eta)$ of malignancy against the linear predictor $\eta = x^T \hat\beta$ of the 10 mean measurements. The ticks are the 169 test tumours, malignant at the top and benign at the bottom; 14 malignant tumours with $\eta > 15$ lie beyond the right edge. The rule $\eta > 0$ calls 9 benign tumours malignant and 3 malignant tumours benign.
+:::
 
 ::: check chk:clf-logistic
 1. If $p = 0.8$, what are the odds and the log odds?

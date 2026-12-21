@@ -37,14 +37,14 @@ So it is the probability that a random positive scores above a random negative, 
 ::: proof
 Number the groups of equal scores $g = 1, 2, \dots$ in the order of falling score, and let group $g$ have $a_g$ positives and $b_g$ negatives. Let $P_g$ be the number of positives in the groups before $g$. The segment of group $g$ starts at the height $P_g / n_1$ and ends at $(P_g + a_g) / n_1$, over a width $b_g / n_0$. The area under it is a trapezoid,
 $$ \frac{b_g}{n_0} \cdot \frac{P_g + a_g / 2}{n_1} = \frac{1}{n_0 n_1} \Big( b_g P_g + \tfrac12 a_g b_g \Big) . $$
-Here $b_g P_g$ is the number of pairs of a negative in group $g$ and a positive with a higher score, and $a_g b_g$ is the number of pairs of a negative and a positive both in group $g$. Each pair of a positive and a negative is counted once, at the group of its negative. Summing over $g$ gives @eq:clf-auc.
+Here $b_g P_g$ is the number of pairs of a negative in group $g$ and a positive with a higher score. Also, $a_g b_g$ is the number of pairs of a negative and a positive both in group $g$. Each pair of a positive and a negative is counted once, at the group of its negative. Summing over $g$ gives @eq:clf-auc.
 :::
 
 The sum in @eq:clf-auc is the Mann-Whitney statistic divided by $n_0 n_1$. An AUC of 1 means that every positive scores above every negative, and 1/2 is the value of a score with no information. The AUC does not change when an increasing function is applied to the scores, so it measures the ranking and not the probabilities.
 
 ## Four classifiers on the test tumours
 
-We fit LDA, QDA, the logistic model and 15-NN on the 10 mean measurements of the 400 training tumours, and score the 169 test tumours, 59 malignant and 110 benign. The scores are the posterior $\hat p(x)$ for LDA and QDA, the linear predictor for the logistic model and the malignant fraction for 15-NN. Each rule uses the threshold $1/2$ on its probability.
+We fit LDA, QDA, the logistic model and 15-NN on the 10 mean measurements of the 400 training tumours, and score the 169 test tumours, 59 malignant and 110 benign. The scores are the posterior $\hat p(x)$ for LDA and QDA, the linear predictor for the logistic model and the malignant fraction for 15-NN. Each rule uses the threshold $1/2$ on its probability. The table gives the errors at that threshold, and @fig:clf-roc draws all thresholds.
 
 | Classifier | Errors | Sensitivity | Specificity | AUC |
 |---|---|---|---|---|
@@ -58,6 +58,8 @@ The ROC curves of LDA, QDA, the logistic model and 15-NN on the 169 test tumours
 :::
 
 LDA makes the fewest errors and QDA has the largest AUC. The differences are a tumour or two. With an error rate near 0.06 on 169 tumours, the standard error of the rate is about $\sqrt{0.06 \cdot 0.94 / 169} = 0.018$, three tumours. The test set cannot rank these four classifiers.
+
+The curves answer two questions of screening. To catch all 59 malignant test tumours, LDA and the logistic model must also flag 31 of the 110 benign ones, QDA 28 and 15-NN 48. If at most 5 benign tumours may be flagged, LDA and QDA catch 56 of the 59 malignant ones, the logistic model 55 and 15-NN 53. These thresholds are read off the test set, so the counts are optimistic, as the choice of $k$ in @sec:clf-knn was.
 
 For screening, a doctor would move along the curve towards a higher sensitivity, as @prop:clf-cost-threshold says for unequal costs. That proposition needs good probabilities, not only a good ranking. A classifier is calibrated if, among the points to which it gives the probability $0.8$, about 80 percent are positive. The AUC does not see calibration, and 15-NN, whose probabilities take only 16 values, is a poor guide to it.
 

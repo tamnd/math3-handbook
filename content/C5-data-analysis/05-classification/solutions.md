@@ -78,6 +78,10 @@ $$ \sum_{k, l} a_k \, p_{ik} (\delta_{kl} - p_{il}) \, a_l = \sum_k p_{ik} a_k^2
 the variance of $a_Y$ when $P(Y = k) = p_{ik}$. It is at least 0. In matrix form, $\operatorname{diag}(p) - p p^T = E[e_Y e_Y^T] - E[e_Y] E[e_Y]^T$, the covariance matrix of $e_Y$.
 :::
 
+::: solution exr:clf-first-step-midpoint
+The least squares intercept is $a = \bar r - b^T \bar x$. Here $\bar r = 4 n_1 / n - 2 = 0$ and $\bar x = (\hat\mu_0 + \hat\mu_1) / 2$. So the first step calls class 1 when $b^T \big( x - \frac12 (\hat\mu_0 + \hat\mu_1) \big) > 0$. By @prop:clf-first-step and $W = (n - 2) \hat\Sigma$, the slopes are $b = c' \hat\Sigma^{-1} d$ with $c' > 0$. So the rule is $w^T x - \frac12 (\hat\mu_1 + \hat\mu_0)^T w > 0$ with $w = \hat\Sigma^{-1} d$. This is the LDA rule of @eq:clf-lda-odds, whose term $\log (\hat\pi_1 / \hat\pi_0)$ is 0 for equal sizes.
+:::
+
 ::: solution exr:clf-auc-small
 In falling order the groups are 0.9 (positive), 0.8 (positive), 0.7 (negative), 0.6 (two positives and one negative), 0.3 (positive), 0.2 and 0.1 (negatives), with $n_1 = 5$ and $n_0 = 4$. The curve goes up to $(0, 0.4)$, across to $(0.25, 0.4)$, diagonally to $(0.5, 0.8)$, up to $(0.5, 1)$ and across to $(1, 1)$. The areas are $0.1 + 0.15 + 0.25 + 0.25 = 0.75$. By pairs, the positives beat $4, 4, 2.5, 2.5, 2$ negatives, with the sum 15, and $15 / 20 = 0.75$.
 :::
@@ -120,7 +124,7 @@ The design rows are $(1, -1)$, $(1, 0)$, $(1, 0)$, $(1, 1)$. The vector $b = (0,
 :::
 
 ::: solution exr:clf-auc-ranks
-The rank of a score is the number of smaller scores plus $(t + 1)/2$, where $t$ counts the scores equal to it, itself included. For a positive $i$, split these counts into negatives and positives. The negatives give $N_i = \#\{\text{negatives below}\} + \frac12 \#\{\text{negatives tied}\}$, and the sum of the $N_i$ is the pair count $n_0 n_1 \cdot \mathrm{AUC}$ of @eq:clf-auc. The positives give the rank of $i$ among the positives alone, and these ranks have the sum $n_1 (n_1 + 1)/2$.
+The rank of a score is the number of smaller scores plus $(t + 1)/2$, where $t$ counts the scores equal to it, itself included. For a positive $i$, split these counts into negatives and positives. The negatives give $N_i = \#\{\text{negatives below}\} + \frac12 \#\{\text{negatives tied}\}$, and the sum of the $N_i$ is the pair count $n_0 n_1 \cdot \mathrm{AUC}$ of @eq:clf-auc. The positives give the rank of $i$ within the positives only, and these ranks have the sum $n_1 (n_1 + 1)/2$.
 :::
 
 ::: solution exr:clf-cover-hart

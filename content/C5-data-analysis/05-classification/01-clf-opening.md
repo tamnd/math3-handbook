@@ -2,7 +2,7 @@
 title: Benign or malignant
 ---
 
-The Wisconsin diagnostic data of Street, Wolberg and Mangasarian describe 569 breast tumours, 212 malignant and 357 benign [@street1993]. A thin needle took cells from each tumour, and a program measured the cell nuclei in an image. For 10 quantities, such as the radius, the texture, the area and the concave points, a measure of the number of concave parts of the outline, the data give the mean over the nuclei, the standard error and the mean of the three largest values. So each tumour has 30 measurements. Most of the chapter uses the 10 means; @sec:clf-logistic and @sec:clf-irls also use all 30.
+The Wisconsin diagnostic data of Street, Wolberg and Mangasarian describe 569 breast tumours, 212 malignant and 357 benign [@street1993]. A thin needle took cells from each tumour, and a program measured the cell nuclei in an image. There are 10 quantities, such as the radius, the texture, the area and the concave points, a measure of the number of concave parts of the outline. For each, the data give the mean over the nuclei, the standard error and the mean of the three largest values. So each tumour has 30 measurements. Most of the chapter uses the 10 means; @sec:clf-logistic and @sec:clf-irls also use all 30.
 
 ## Classifiers and test errors
 
@@ -12,7 +12,7 @@ The error of $g$ on its own training data is optimistic. The rule that copies th
 
 ## A rule with one measurement
 
-The simplest rule compares one measurement with a threshold. Among the 10 means, the mean concave points separates the training tumours best: the rule "malignant when the mean concave points exceeds 0.04846" makes 37 errors on the 400 training tumours, and no other threshold on any of the 10 means makes fewer. @fig:clf-opening draws the threshold as a dashed line.
+The simplest rule compares one measurement with a threshold. Among the 10 means, the mean concave points separates the training tumours best. The rule "malignant when the mean concave points exceeds 0.04846" makes 37 errors on the 400 training tumours. No other threshold on any of the 10 means makes fewer. @fig:clf-opening draws the threshold as a dashed line.
 
 On the 169 test tumours the rule makes 13 errors. They are of two kinds. A table that counts the test points of each class by the class that the rule assigns is the **confusion matrix** of the rule. For this rule it is:
 

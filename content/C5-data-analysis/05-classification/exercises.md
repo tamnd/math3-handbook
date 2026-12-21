@@ -30,6 +30,10 @@ Prove the converse in @prop:clf-concave: if $X$ does not have full column rank, 
 Prove @prop:clf-softmax-hessian. For the semidefiniteness, show that for one point the matrix $\operatorname{diag}(p) - p p^T$ is the covariance matrix of a random unit vector $e_Y$ with $P(Y = k) = p_k$.
 :::
 
+::: exercise exr:clf-first-step-midpoint {level=2}
+In @prop:clf-first-step, let the two classes have equal sizes, $n_0 = n_1$. Show that the rule of the first IRLS step from $\beta = 0$ calls $x$ class 1 exactly when LDA does.
+:::
+
 ::: exercise exr:clf-auc-small {level=2}
 Five positives have the scores 0.9, 0.8, 0.6, 0.6, 0.3 and four negatives have 0.7, 0.6, 0.2, 0.1. Draw the ROC curve, and find the AUC both by @alg:clf-roc and by counting pairs.
 :::

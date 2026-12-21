@@ -44,11 +44,11 @@ Input: training points $x_i \in \mathbb{R}^p$ with classes $y_i \in \{1, \dots, 
 
 Fitting costs $O(n p^2 + K p^3)$ operations, and each new point costs $O(K p^2)$. The condition on $n_k$ makes each $\hat\Sigma_k$ positive definite. The function `FitGaussian` of the package `classify` does steps 1 to 3, and `Predict` does steps 4 and 5.
 
+In @fig:clf-lda-qda the covariances differ, so the Bayes boundary is a conic, and QDA follows its bend. On 2000 new points from the same law (seed 20260602), LDA makes 420 errors and QDA 360.
+
 ::: figure fig:clf-lda-qda {fig=c5-clf-lda-qda width=0.95}
 Two simulated classes (seed 20260502), 100 points each: class 0 (filled) is normal with mean $(0, 0)$ and covariance $I$, class 1 (hollow) is normal with mean $(2, 1)$ and a covariance stretched along a diagonal. The straight line is the LDA boundary and the curve is the QDA boundary. LDA misplaces 38 of the 200 training points and QDA 31.
 :::
-
-In @fig:clf-lda-qda the covariances differ, so the Bayes boundary is a conic, and QDA follows its bend. On 2000 new points from the same law (seed 20260602), LDA makes 420 errors and QDA 360.
 
 On the tumours we take the 10 mean measurements and the split of @sec:clf-opening. LDA makes 9 errors on the 169 test tumours and QDA makes 10. On the training set QDA makes fewer errors, 24 against 29, since it has more parameters to fit them. With all 30 measurements, LDA makes 7 test errors and QDA 8.
 
@@ -86,13 +86,13 @@ Since $\bar x = (n_0 \hat\mu_0 + n_1 \hat\mu_1) / n$, we have $\hat\mu_0 - \bar 
 
 Fisher gives a direction and no threshold; LDA adds the threshold $c$ of @eq:clf-lda-odds from the priors. On the tumours the program finds the Fisher direction and the LDA normal parallel to 15 digits.
 
-The penguins show the use of the directions as a picture. We take the 342 penguins with bill length, bill depth, flipper length and body mass, standardized, in three species. The nonzero eigenvalues are $\lambda_1 = 15.02$ and $\lambda_2 = 2.32$, and the other two are zero up to rounding, as @thm:clf-fisher says for $K = 3$.
+The penguins show the use of the directions as a picture. We take the 342 penguins with bill length, bill depth, flipper length and body mass, standardized, in three species. The nonzero eigenvalues are $\lambda_1 = 15.02$ and $\lambda_2 = 2.32$, and the other two are zero up to rounding, as @thm:clf-fisher says for $K = 3$. @fig:clf-fisher plots the penguins on the two directions.
 
 ::: figure fig:clf-fisher {fig=c5-clf-fisher width=0.95}
 The 342 penguins on their two discriminant coordinates: Adelie (filled), Chinstrap (hollow) and Gentoo (crosses). The first coordinate ($\lambda_1 = 15.02$) puts the Gentoo far to the left. The second ($\lambda_2 = 2.32$) puts the Chinstrap above the Adelie. LDA misplaces 4 of the 342 penguins, which are circled.
 :::
 
-The first direction is $w_1 = (-0.48, 2.05, -1.21, -1.04)$ on the standardized measurements, a deep bill against a long flipper and a heavy body: the Gentoo have shallow bills and long flippers. The second is $w_2 = (2.28, 0.04, -0.19, -1.37)$, a long bill on a light body, which marks the Chinstrap. LDA fitted to all 342 penguins misplaces 4: one Adelie called a Chinstrap and three Chinstraps called Adelie.
+We scale each direction so that the pooled variance within the species along it is 1. The first direction is then $w_1 = (-0.48, 2.05, -1.21, -1.04)$ on the standardized measurements, a bill of large depth against a long flipper and a heavy body: the Gentoo have shallow bills and long flippers. The second is $w_2 = (2.28, 0.04, -0.19, -1.37)$, a long bill on a light body, which marks the Chinstrap. LDA fitted to all 342 penguins misplaces 4: one Adelie called a Chinstrap and three Chinstraps called Adelie.
 
 ::: check chk:clf-lda
 1. With three classes in the plane and a common covariance, what does the set of boundaries look like?

@@ -34,11 +34,11 @@ $$ x > 1 + \tfrac12 \log \tfrac73 = 1.4236 . $$
 The boundary lies to the right of the midpoint 1, because class 0 is more frequent. With the standard normal distribution function $\Phi$, the Bayes error is
 $$ R^* = 0.7 \, \big( 1 - \Phi(1.4236) \big) + 0.3 \, \Phi(1.4236 - 2) = 0.0541 + 0.0847 = 0.1387 . $$
 
+@fig:clf-bayes also shows 200 simulated pairs: for each, a uniform number below 0.3 makes the class 1, and then $X$ is drawn from its class. The Bayes classifier misplaces 22 of the 200, a rate of 0.11, close to $R^*$ for a sample of this size.
+
 ::: figure fig:clf-bayes {fig=c5-clf-bayes width=0.95}
 Two Gaussian classes on the line: $0.7 f_0$ with $f_0$ the normal density of mean 0 and $0.3 f_1$ with $f_1$ the normal density of mean 2, both of variance 1. The Bayes classifier calls class 1 to the right of the dashed line $x = 1.4236$. The shaded area under the smaller curve is the Bayes error 0.1387. The ticks below are 200 simulated pairs (seed 20260501), 158 of class 0 under the axis and 42 of class 1 above it; the Bayes classifier misplaces 22 of them.
 :::
-
-@fig:clf-bayes also shows 200 simulated pairs: for each, a uniform number below 0.3 makes the class 1, and then $X$ is drawn from its class. The Bayes classifier misplaces 22 of the 200, a rate of 0.11, close to $R^*$ for a sample of this size.
 
 We never know $\pi_k$ and $f_k$. The methods of this chapter estimate the Bayes classifier in three ways: by estimating each $f_k$ (@sec:clf-lda), by estimating $p_k(x)$ directly (@sec:clf-logistic), or by voting among nearby training points (@sec:clf-knn).
 

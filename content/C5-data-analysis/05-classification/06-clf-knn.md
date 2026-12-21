@@ -24,11 +24,11 @@ There is nothing to fit, but each new point costs $O(n p)$ operations for the di
 
 ## The choice of k
 
-::: figure fig:clf-knn {fig=c5-clf-knn width=0.95}
-The k-NN regions for $k = 1$, 5 and 25 (left to right) on simulated data (seed 20260504): 100 points of class 0 (filled), normal with mean $(0, 0)$ and covariance $I$, and 100 of class 1 (hollow), normal with mean $(1.5, 1.5)$ and covariance $I$. The shaded part is called class 1. The dashed line is the Bayes boundary $x_1 + x_2 = 1.5$.
-:::
-
 @fig:clf-knn shows the effect of $k$. With $k = 1$ the boundary winds around every training point, and the training error is 0. As $k$ grows the boundary becomes smoother and nearer to the Bayes boundary. On 2000 new points from the same law (seed 20260604), the test errors are 407 for $k = 1$, 326 for $k = 5$ and 304 for $k = 25$, and the training errors are 0, 21 and 24. The Bayes error of this law is $\Phi(-1.5/\sqrt 2) = 0.1444$, about 289 errors in 2000.
+
+::: figure fig:clf-knn {fig=c5-clf-knn width=0.95}
+The k-NN regions for $k = 1$, 5 and 25 (left to right) on simulated data (seed 20260504). Class 0 has 100 points (filled), normal with mean $(0, 0)$ and covariance $I$, and class 1 has 100 (hollow), normal with mean $(1.5, 1.5)$ and covariance $I$. The shaded part is called class 1. The dashed line is the Bayes boundary $x_1 + x_2 = 1.5$.
+:::
 
 A small $k$ follows the noise of the training set, and a large $k$ averages over regions where $p(x)$ changes. In the limit $k = n$ the rule calls every point the majority class. Even $k = 1$ is not hopeless, as Cover and Hart showed.
 
@@ -41,7 +41,7 @@ We do not prove the limit here; @exr:clf-cover-hart derives the bounds from it. 
 
 ## Scaling and dimension
 
-Distances depend on the units. On the 10 mean measurements of the tumours in their raw units, the area runs from 143.5 to 2501 and the smoothness from 0.05 to 0.16, so the area decides almost every distance. On the test tumours, k-NN makes these errors:
+Distances depend on the units. On the 10 mean measurements of the tumours in their raw units, the area runs from 143.5 to 2501 and the smoothness from 0.05 to 0.16. So the area decides almost every distance. On the test tumours, k-NN makes these errors:
 
 | $k$ | 1 | 3 | 5 | 9 | 15 | 25 | 51 |
 |---|---|---|---|---|---|---|---|
