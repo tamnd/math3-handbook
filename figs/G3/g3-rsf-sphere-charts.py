@@ -56,4 +56,4 @@ def charts(*axs):
         s.surface(P, color="accent", edge="accent", width=0.06, k=(0.3, 0.75), skip=lambda i, j: CENTRE[i, j, k] <= 0)
         s.curve(circle(k), color="ink", width=0.6)
         s.draw()
-        ax.label((0, 0, -1.0), name, pos="below")
+        ax.label((0, 0, -1.0), name, pos="below", gap=4)

@@ -78,5 +78,5 @@ def par(c):
     c.path([tuple(evolute(s)) for s in S], color="muted", width=0.6, dash="dashed")
     c.label(tuple(parallel(-0.5)[90]), "t = -0.5", pos="above right", size="footnotesize")
     c.label(tuple(point(math.pi / 2 + 0.6)), "t = 0", pos="above left", size="footnotesize")
-    c.label(tuple(parallel(0.5)[200]), "t = 0.5", pos="below", size="footnotesize")
+    c.label(tuple(parallel(0.5)[200]), "t = 0.5", pos="below", size="footnotesize", halo=True)
     c.label(tuple(parallel(1.7)[180]), "t = 1.7", pos="below", size="footnotesize")

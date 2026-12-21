@@ -106,6 +106,6 @@ def sphere_field(a, b):
                 if len(run) > 1:
                     b.path(run, color="accent", width=0.8)
                 run = []
-    b.point((0, 0), label=r"\mathbf{n}", pos="below right")
+    b.point((0, 0), label=r"\mathbf{n}", pos="below right", halo=True)
     b.label((1.1, 0), "u", pos="right")
     b.label((0, 1.1), "v", pos="above")

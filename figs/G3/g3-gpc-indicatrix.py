@@ -67,4 +67,4 @@ def indicatrix(a, b):
     eq = [np.array([math.cos(u), math.sin(u), 0.0]) for u in np.linspace(0, 2 * math.pi, 241)]
     draw_split(b, eq, cam, "muted", 0.5)
     draw_split(b, list(IND[::100]) + [IND[0]], cam, "accent", 1.2)
-    b.label(tang(0.8), r"\mathbf{T}", pos="above right", color="accent")
+    b.label(tang(0.8), r"\mathbf{T}", pos="above right", color="accent", halo=True)
