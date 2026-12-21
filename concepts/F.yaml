@@ -5398,6 +5398,33 @@
     en: [independent checkers]
   home: F7/12-lean-kernel/06-lkern-print-axioms
   prerequisites: [proof-kernel, de-bruijn-criterion]
+- id: relative-consistency
+  term:
+    en: relative consistency
+    vi: tính phi mâu thuẫn tương đối
+  forms:
+    en: [relatively consistent]
+    vi: [phi mâu thuẫn tương đối]
+  home: F7/13-strength/01-tstr-ways
+  prerequisites: [consistent-theory, peano-arithmetic]
+- id: consistency-strength
+  term:
+    en: consistency strength
+    vi: độ mạnh phi mâu thuẫn
+  home: F7/13-strength/01-tstr-ways
+  prerequisites: [relative-consistency, incompleteness-theorem]
+- id: canonicity
+  term:
+    en: canonicity
+    vi: tính chính tắc
+  home: F7/13-strength/02-tstr-canonicity
+  prerequisites: [normal-form, inductive-type, definitional-equality]
+- id: set-model-of-type-theory
+  term:
+    en: set model
+    vi: mô hình tập hợp
+  home: F7/13-strength/03-tstr-set-model
+  prerequisites: [pi-type, typed-term, function]
 - id: many-one-reduction
   term:
     en: many-one reduction

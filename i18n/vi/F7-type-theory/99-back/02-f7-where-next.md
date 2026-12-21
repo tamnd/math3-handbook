@@ -1,12 +1,12 @@
 ---
 title: Đi tiếp đến đâu
 source: content/F7-type-theory/99-back/02-f7-where-next.md
-source_hash: "f311e193"
+source_hash: "ed4c1579"
 translator: agent
 reviewed_by: ""
 ---
 
-Giờ bạn có thể viết các λ-hạng thức, gán kiểu cho chúng, và chứng minh rằng các hạng thức có kiểu không có phép rút gọn vô hạn nào, bằng phương pháp của Tait cho các kiểu đơn giản và bằng các ứng viên khả quy của Girard cho Hệ F. Bạn có thể biến một chứng minh thành một chương trình và ngược lại, khử các phép cắt khỏi một phép suy dẫn dãy, và đọc ra một định lý tự do từ một kiểu đa hình. Bạn đã dựng các bộ kiểm tra kiểu cho các kiểu phụ thuộc, viết các hàm đệ quy nguyên thủy của các kiểu quy nạp, và theo phép tính các cấu trúc quy nạp xuống tới hạt nhân của Lean. Bạn biết Lean kiểm tra gì và tin vào gì, và lý thuyết kiểu của nó mạnh tới đâu. Các kỹ năng này mở ra nhiều con đường.
+Giờ bạn có thể viết các λ-hạng thức, gán kiểu cho chúng, và chứng minh rằng các hạng thức có kiểu không có phép rút gọn vô hạn nào, bằng phương pháp của Tait cho các kiểu đơn giản và bằng các ứng viên khả quy của Girard cho Hệ F. Bạn có thể biến một chứng minh thành một chương trình và ngược lại, khử các phép cắt khỏi một phép suy dẫn dãy, và đọc ra một định lý tự do từ một kiểu đa hình. Bạn đã dựng các bộ kiểm tra kiểu cho các kiểu phụ thuộc, viết các hàm đệ quy nguyên thủy của các kiểu quy nạp, và theo phép tính các cấu trúc quy nạp xuống tới nhân kiểm tra của Lean. Bạn biết Lean kiểm tra gì và tin vào gì, và lý thuyết kiểu của nó mạnh tới đâu. Các kỹ năng này mở ra nhiều con đường.
 
 ## F13 Lý thuyết chứng minh
 
@@ -14,11 +14,15 @@ Các Chương 4 và 6 đã chứng minh định lý khử phép cắt cho logic 
 
 ## F11 Lý thuyết kiểu đồng luân
 
-Chương 11 đã đọc một chứng minh của một đẳng thức như một đường, và đã phát biểu tiên đề univalence. F11 xây dựng toán học trên cách đọc đó: các kiểu hành xử như các không gian, các kiểu quy nạp bậc cao như đường tròn là các kiểu có các đường làm hàm tạo, và các nhóm đồng luân của các mặt cầu được tính bằng các chương trình. Cột mốc của nó là định lý treo Freudenthal. Nó cũng cần G5.
+Chương 11 đã đọc một chứng minh của một đẳng thức như một đường, và đã phát biểu tiên đề đơn trị. F11 xây dựng toán học trên cách đọc đó: các kiểu hành xử như các không gian, các kiểu quy nạp bậc cao như đường tròn là các kiểu có các đường làm hàm tạo, và các nhóm đồng luân của các mặt cầu được tính bằng các chương trình. Cột mốc của nó là định lý treo Freudenthal. Nó cũng cần G5.
 
 ## F24 Hình thức hóa quy mô lớn
 
-Chương 12 đã đọc hạt nhân của Lean và các tiên đề mà một định lý dùng. F24 nói về đầu bên kia: một dự án lớn về toán học hình thức được thiết kế, lập kế hoạch và kiểm tra thế nào, với Mathlib là ví dụ chính. Nó cũng cần A10 Đại số đồng điều.
+Chương 12 đã đọc nhân kiểm tra của Lean và các tiên đề mà một định lý dùng. F24 nói về đầu bên kia: một dự án lớn về toán học hình thức được thiết kế, lập kế hoạch và kiểm tra thế nào, với Mathlib là ví dụ chính. Nó cũng cần A10 Đại số đồng điều.
+
+## F3 Lý thuyết tập hợp
+
+Các mục Liên kết của các Chương 10 và 13 đã nêu tên ZFC, phân cấp tích lũy và các bản số không đạt tới được, và Chương 13 đã đặt các lý thuyết kiểu của cuốn sách này giữa các lý thuyết tập hợp. F3 phát triển các khái niệm này từ các tiên đề: các số thứ tự và các bản số, tiên đề chọn, và phân cấp tích lũy, trong đó tầng tại một bản số không đạt tới được là một mô hình của ZFC. Chương cuối của nó đọc các tập hợp trong Lean.
 
 ## F6 Lý thuyết phạm trù
 

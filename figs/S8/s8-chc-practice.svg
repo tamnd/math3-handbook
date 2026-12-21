@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.67pt" height="133.68pt" viewBox="0 0 313.67 133.68">
 <!-- figure s8-chc-practice from figs/S8/s8-chc-dice.py, function practice; fig:chc-practice -->
-<metadata id="m3-figure">{"name": "s8-chc-practice", "source": "figs/S8/s8-chc-dice.py", "function": "practice", "labels": ["fig:chc-practice"], "sha256": "2ef8fcc074b946e53b8af239009a9b5bd2d93948b5ca78c0a998b784d6423f6d"}</metadata>
+<metadata id="m3-figure">{"name": "s8-chc-practice", "source": "figs/S8/s8-chc-dice.py", "function": "practice", "labels": ["fig:chc-practice"], "sha256": "cf462268d99c40a31439447dd391b6ed57288c10c4a37ca057b0fc08b95983a2"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

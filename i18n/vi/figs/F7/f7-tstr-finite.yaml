@@ -1,0 +1,5 @@
+# The labels of figs/F7/f7-tstr-finite.py in Vietnamese.
+'constant 0, 00': 'hằng 0, 00'
+'swap, 10': 'hoán đổi, 10'
+'identity, 01': 'đồng nhất, 01'
+'constant 1, 11': 'hằng 1, 11'

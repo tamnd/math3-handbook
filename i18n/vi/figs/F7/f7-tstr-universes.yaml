@@ -1,0 +1,8 @@
+# The labels of figs/F7/f7-tstr-universes.py in Vietnamese.
+'two truth values': 'hai giá trị chân lý'
+'the finite sets, no $\mathbb{N}$': 'các tập hữu hạn, không có $\mathbb{N}$'
+'closed under $\Pi$ and W-types': 'đóng với $\Pi$ và các kiểu W'
+'$\kappa_0 < \kappa_1$ inaccessible': '$\kappa_0 < \kappa_1$ không đạt tới được'
+'$\texttt{Prop} = \{\emptyset, \{\emptyset\}\}$': '$\texttt{Prop} = \{\emptyset, \{\emptyset\}\}$'
+'$\texttt{Type 0} = V_{\kappa_0}$': '$\texttt{Type 0} = V_{\kappa_0}$'
+'$\texttt{Type 1} = V_{\kappa_1}$': '$\texttt{Type 1} = V_{\kappa_1}$'

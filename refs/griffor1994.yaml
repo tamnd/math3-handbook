@@ -1,0 +1,13 @@
+key: griffor1994
+type: article
+authors: [Edward Griffor, Michael Rathjen]
+last_names: [Griffor, Rathjen]
+title: The strength of some Martin-Löf type theories
+journal: Archive for Mathematical Logic
+volume: 33
+number: 5
+pages: 347-385
+year: 1994
+doi: 10.1007/BF01278464
+open: false
+note: Measures the proof-theoretic strength of Martin-Löf type theories with universes and W-types. The theory with one universe and W-types proves the consistency of the subsystem of second-order arithmetic with Δ¹₂ comprehension and bar induction.

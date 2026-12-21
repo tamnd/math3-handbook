@@ -1,0 +1,14 @@
+key: smith1988
+type: article
+authors: [Jan M. Smith]
+last_names: [Smith]
+title: The independence of Peano's fourth axiom from Martin-Löf's type theory without universes
+journal: Journal of Symbolic Logic
+volume: 53
+number: 3
+pages: 840-845
+year: 1988
+doi: 10.2307/2274575
+publisher: Cambridge University Press
+open: false
+note: Shows that Martin-Löf type theory with no universe does not prove Peano's fourth axiom, that 0 is not a successor.

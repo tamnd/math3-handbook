@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="131.71pt" height="114.77pt" viewBox="0 0 131.71 114.77">
 <!-- figure s8-mile-grid from figs/S8/s8-mile.py, function grid; fig:s8-mile-grid -->
-<metadata id="m3-figure">{"name": "s8-mile-grid", "source": "figs/S8/s8-mile.py", "function": "grid", "labels": ["fig:s8-mile-grid"], "sha256": "78e1125b7ad7a5e4f20833d384c3bf2829ecace2088b8a4f293d21d8a3aba713"}</metadata>
+<metadata id="m3-figure">{"name": "s8-mile-grid", "source": "figs/S8/s8-mile.py", "function": "grid", "labels": ["fig:s8-mile-grid"], "sha256": "5ae010decf53b4bff331c7ce2a9cc737e2e0f3c60e450be7d0198043aa08a73a"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

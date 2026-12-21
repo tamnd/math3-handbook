@@ -1,0 +1,9 @@
+title: "Nhân kiểm tra của Lean và ba tiên đề của nó"
+budget: 28
+concepts: [kernel-expression, delta-reduction, zeta-reduction, structure-eta, diaconescu-theorem, axiom-dependency, independent-checker]
+figures: [f7-lkern-opening, f7-lkern-expr, f7-lkern-defeq, f7-lkern-lazy, f7-lkern-quot, f7-lkern-diaconescu, f7-lkern-axioms, f7-lkern-export, f7-lkern-trust]
+sources: [debruijn1970, diaconescu1975, demoura2015, demoura2021, carneiro2019, carneiro2024, leanreference2026, goodman1978, avigad2024tpil]
+source: content/F7-type-theory/12-lean-kernel/chapter.yaml
+source_hash: "06cb0b4c"
+translator: agent
+reviewed_by: ""

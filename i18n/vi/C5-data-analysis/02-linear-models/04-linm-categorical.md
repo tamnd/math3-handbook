@@ -1,7 +1,7 @@
 ---
 title: "Biến dự báo phân loại và tương tác"
 source: content/C5-data-analysis/02-linear-models/04-linm-categorical.md
-source_hash: "f1965e1e"
+source_hash: "41071a37"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,7 @@ $$ \hat y = 43.732 + 0.971\, d_{\mathrm E} + 2.327\, d_{\mathrm J} - 7.027\, x ,
 
 Mô hình @eq:linm-additive khớp các đường thẳng song song. Để các hệ số góc có thể khác nhau, ta thêm các cột $x d_{\mathrm E}$ và $x d_{\mathrm J}$. Một **số hạng tương tác** là một cột bằng tích của hai cột của ma trận thiết kế. Nó cho phép tác động của một biến dự báo phụ thuộc vào biến kia. P2 đã dùng một số hạng như vậy cho hai đường thẳng (@ex:ols-interaction), và [[interaction-effect|hiệu ứng tương tác]] của hai nhân tố là cùng một ý tưởng (@def:anova-interaction). Mô hình đầy đủ có sáu cột, $\mathbf{1}, d_{\mathrm E}, d_{\mathrm J}, x, x d_{\mathrm E}, x d_{\mathrm J}$, và khớp các đường thẳng của @fig:linm-interaction:
 $$ \hat y = 43.148 + 1.125\, d_{\mathrm E} + 11.112\, d_{\mathrm J} - 6.854\, x + 0.004\, x d_{\mathrm E} - 3.865\, x d_{\mathrm J} , \qquad \mathrm{RSS} = 6982.8 . $$ {#eq:linm-full}
+
 | khu vực | số xe | đường thẳng | khối lượng trong dữ liệu |
 | --- | --- | --- | --- |
 | Mỹ | 245 | $43.148 - 6.854\, x$ | 1800 đến 5140 pound |

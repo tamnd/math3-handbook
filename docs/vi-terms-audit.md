@@ -1806,6 +1806,24 @@ N7 Chapter 4 (the Hahn-Banach theorem) chose these words. The registry gives phi
 | convex conjugate; subdifferential; optimal control | liên hợp lồi; dưới vi phân; điều khiển tối ưu |
 | well defined | xác định tốt |
 
+N7 Chapter 5 (Baire category at work) chose these words. The registry gives định lý Banach-Steinhaus, định lý ánh xạ mở cho không gian Banach, định lý toán tử ngược bị chặn, toán tử đóng, định lý đồ thị đóng and định lý Hellinger-Toeplitz.
+
+| English | Vietnamese |
+|---|---|
+| at work (chapter title) | trong thực hành |
+| uniformly bounded; pointwise bounded; bounded below | bị chặn đều; bị chặn theo từng điểm; bị chặn dưới |
+| converges strongly; converges in norm | hội tụ mạnh; hội tụ theo chuẩn |
+| graph norm; closable; domain | chuẩn đồ thị; đóng được; miền xác định |
+| secant; slope; difference quotient | cát tuyến; hệ số góc; tỉ sai phân |
+| quadrature rule; nodes; weights | công thức cầu phương; nút; trọng số |
+| trapezoid rule; Simpson's rule; Gauss rule; closed Newton-Cotes rule | công thức hình thang; công thức Simpson; công thức Gauss; công thức Newton-Cotes đóng |
+| Dirichlet kernel; Fejér kernel; Lebesgue constant | nhân Dirichlet; nhân Fejér; hằng số Lebesgue |
+| condensation of singularities | sự ngưng tụ các điểm kỳ dị |
+| separately continuous bilinear map | ánh xạ song tuyến tính liên tục theo từng biến |
+| successive approximation; local inverse; iterates | phép xấp xỉ liên tiếp; nghịch đảo địa phương; các phần tử lặp |
+| position operator; null set; step function | toán tử vị trí; tập có độ đo không; hàm bậc thang |
+| the numerical analysis volume C1 | cuốn C1 về giải tích số |
+
 ### 5.10 Probabilistic method (D4)
 
 The vi text of the D4 front and back matter chose these words, with the P1, P3, D3 and F2 words where they exist. The D4 chapters will make many of these words concepts, and then the registry term rules.
@@ -1874,3 +1892,42 @@ D4 Chapter 2 (alterations and deletion) chose these words. The registry gives ph
 | triangle-free process; the nibble | quá trình không chứa tam giác; kỹ thuật nibble |
 | multigraph; multiplicity; bisector line | đa đồ thị; bội; đường trung trực |
 | falling power | lũy thừa giảm |
+
+### 5.11 Type theory (F7)
+
+F7 Chapter 11 (identity types) chose these words. The registry gives kiểu đồng nhất, quy nạp đường, tiên đề K, mô hình grupoit, kiểu co rút được, tiên đề đơn trị, lý thuyết kiểu đồng luân, hàm khử and dạng chuẩn tắc. The kernel is nhân kiểm tra (registry proof-kernel); Chapters 1 to 10 still say hạt nhân in places, and the univalence axiom is tiên đề đơn trị.
+
+| English | Vietnamese |
+|---|---|
+| eliminator; recursor; motive | hàm khử; hàm đệ quy nguyên thủy; động cơ |
+| normal form; weak head normal form | dạng chuẩn tắc; dạng chuẩn tắc đầu yếu |
+| based path induction; transport | quy nạp đường có gốc; vận chuyển |
+| groupoid; endpoint; base point; loop | grupoit; đầu mút; điểm gốc; vòng |
+| fiber; center (of contraction) | thớ; tâm (co rút) |
+| heterogeneous equality; stuck (term) | đẳng thức không thuần nhất; bị kẹt |
+| trace; intensional; extensional | vết; nội hàm; ngoại diên |
+| canonicity; h-level; mere proposition | tính chính tắc; mức h; mệnh đề thuần |
+| higher inductive type; cubical type theory | kiểu quy nạp bậc cao; lý thuyết kiểu lập phương |
+| univalent foundations; Rezk completion | nền tảng đơn trị; đầy đủ hóa Rezk |
+| formation, introduction, elimination, computation rule | quy tắc hình thành, đưa vào, khử, tính toán |
+| sort (Sort); the kernel checks | loại; nhân kiểm tra xét |
+
+F7 Chapter 12 (the Lean kernel) chose these words. The front and back matter now say nhân kiểm tra for the kernel. Tactic stays chiến thuật and elaborator stays bộ tinh chế, as in Chapters 1 to 10.
+
+| English | Vietnamese |
+|---|---|
+| parser; tactic; type class; coercion; notation | bộ phân tích cú pháp; chiến thuật; lớp kiểu; phép ép kiểu; ký pháp |
+| elaborator; metaprogram; tag; unification | bộ tinh chế; siêu chương trình; thẻ; phép hợp nhất |
+| literal; raw literal; binder; locally nameless | literal; literal thô; toán tử ràng buộc; locally nameless |
+| local context; level parameter; instantiated | ngữ cảnh cục bộ; tham số cấp; được cụ thể hóa |
+| reducibility hint; regular (hint); height | gợi ý rút gọn; thông thường; độ cao |
+| opaque constant; unfold; quick test; heuristic | hằng mờ; mở; phép kiểm tra nhanh; quy tắc kinh nghiệm |
+| mutual inductive block; nested inductive type; nested occurrence | khối quy nạp tương hỗ; kiểu quy nạp lồng; lần xuất hiện lồng |
+| large elimination; minor premise | phép khử lớn; tiền đề phụ |
+| well-founded recursion; measure; fuel | đệ quy có cơ sở; số đo; nhiên liệu |
+| export (noun); export file; export format | bản xuất; tệp xuất; định dạng xuất |
+| strongly connected components; chain of uses | thành phần liên thông mạnh; chuỗi các lần dùng |
+| Boolean topos; choice function; axiom of extensionality | topos Boole; hàm chọn; tiên đề ngoại diên |
+| toolchain; header; replay; spine; fragment | bộ công cụ; phần đầu tệp; chạy lại; xương sống; mảnh |
+| compiler; cache; metadata; ill-typed | trình biên dịch; bộ nhớ đệm; siêu dữ liệu; định kiểu sai |
+| verified kernel; reference manual | nhân kiểm tra đã được kiểm chứng; tài liệu tham khảo |

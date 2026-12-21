@@ -1,0 +1,15 @@
+key: aczel1978
+type: inproceedings
+authors: [Peter Aczel]
+last_names: [Aczel]
+title: The type theoretic interpretation of constructive set theory
+booktitle: "Logic Colloquium '77"
+publisher: North-Holland
+series: Studies in Logic and the Foundations of Mathematics
+volume: 96
+pages: 55-66
+year: 1978
+doi: 10.1016/S0049-237X(08)71989-X
+isbn: 978-0-444-85178-9
+open: false
+note: Interprets the constructive set theory CZF in Martin-Löf type theory with a universe and W-types, with a set as a well-founded tree whose branches are indexed by a small type, and equality of sets defined by recursion on the two trees.
