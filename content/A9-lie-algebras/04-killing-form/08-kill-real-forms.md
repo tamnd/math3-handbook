@@ -30,7 +30,7 @@ The real Lie algebras $\mathfrak{sl}_2(\mathbb{R})$ and $\mathfrak{so}_3$ are no
 The signatures $(2, 1)$ and $(0, 3)$ differ, so the algebras are not isomorphic by @prop:kill-iso. The basis $e$, $h$, $f$ of $\mathfrak{sl}_2(\mathbb{R})$ is a complex basis of its complexification, with the brackets of $\mathfrak{sl}_2(\mathbb{C})$. For $\mathfrak{so}_3$ the isomorphism is in the next example.
 :::
 
-::: example ex:kill-same-complexification (The complexification of so_3)
+::: example ex:kill-same-complexification (The complexification of $\mathfrak{so}_3$)
 Let $e_1, e_2, e_3$ be the basis of $\mathfrak{so}_3$ with $[e_1, e_2] = e_3$, $[e_2, e_3] = e_1$, $[e_3, e_1] = e_2$. In the complexification put $h' = 2ie_3$, $e' = e_1 + ie_2$ and $f' = -e_1 + ie_2$. They form a complex basis, and
 $$ \begin{aligned} [h', e'] &= 2i[e_3, e_1] - 2[e_3, e_2] = 2ie_2 + 2e_1 = 2e', \\ [h', f'] &= -2i[e_3, e_1] - 2[e_3, e_2] = -2ie_2 + 2e_1 = -2f', \\ [e', f'] &= i[e_1, e_2] - i[e_2, e_1] = 2ie_3 = h' . \end{aligned} $$
 So $e \mapsto e'$, $h \mapsto h'$, $f \mapsto f'$ is an isomorphism from $\mathfrak{sl}_2(\mathbb{C})$. The Killing form agrees: $\kappa(h', h') = (2i)^2 \cdot (-2) = 8$. The factor $i$ turns a negative square into a positive one.

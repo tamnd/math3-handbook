@@ -14,7 +14,7 @@ Let $a$ and $b$ be $n \times n$ matrices over $k$. The linear map $z \mapsto azb
 The trace of a linear map is the sum, over a basis, of the coefficient of each basis vector in its own image. The basis is $E_{ij}$. The entry $(i, j)$ of $aE_{ij}b$ is $a_{ii}b_{jj}$, and the sum over $i$ and $j$ is $\operatorname{tr} a \operatorname{tr} b$. The entry $(i, j)$ of $aE_{ji}b$ is $a_{ij}b_{ij}$, and the sum is $\sum_{i,j} a_{ij}b_{ij} = \operatorname{tr}(ab^{\mathsf T})$.
 :::
 
-::: proposition prop:kill-sl-n (The Killing forms of gl_n and sl_n)
+::: proposition prop:kill-sl-n (The Killing forms of $\mathfrak{gl}_n$ and $\mathfrak{sl}_n$)
 Let $k$ be any field.
 
 1. On $\mathfrak{gl}_n$, $\kappa(x, y) = 2n\operatorname{tr}(xy) - 2\operatorname{tr} x \operatorname{tr} y$.
@@ -33,7 +33,7 @@ For $n = 2$ part 2 gives the form $4\operatorname{tr}(xy)$ of Section 4.1. Part 
 The Killing form of $\mathfrak{gl}_2$ over $\mathbb{R}$. Left: its matrix in the basis $E_{11}$, $E_{12}$, $E_{21}$, $E_{22}$, with the six nonzero entries shaded. Right: the plane of the diagonal matrices $\operatorname{diag}(a, d)$, where $\kappa(x, x) = 2(a - d)^2$. The thick line is the radical, the line of the identity. On each of the two thin lines $a - d = 1$ and $a - d = -1$, $\kappa(x, x) = 2$.
 :::
 
-::: example ex:kill-sl3 (The Killing form of sl_3)
+::: example ex:kill-sl3 (The Killing form of $\mathfrak{sl}_3$)
 On $\mathfrak{sl}_3$, $\kappa(x, y) = 6\operatorname{tr}(xy)$. We use the basis of the six $E_{ij}$ with $i \neq j$, and $h_1 = E_{11} - E_{22}$, $h_2 = E_{22} - E_{33}$. Then $\kappa(E_{ij}, E_{ji}) = 6$, $\kappa(h_1, h_1) = \kappa(h_2, h_2) = 12$ and $\kappa(h_1, h_2) = -6$. The other values are $0$. So the matrix has three blocks for the pairs $E_{ij}$, $E_{ji}$ and one for $h_1$, $h_2$ (@fig:kill-gram-sl3), and
 $$ \det = \begin{vmatrix} 0 & 6 \\ 6 & 0 \end{vmatrix}^3 \begin{vmatrix} 12 & -6 \\ -6 & 12 \end{vmatrix} = (-36)^3 \cdot 108 = -5038848 = -3 \cdot 6^8 . $$
 So $\kappa$ is nondegenerate exactly when the characteristic of $k$ is neither $2$ nor $3$.
@@ -47,7 +47,7 @@ The $8 \times 8$ matrix of $\kappa$ on $\mathfrak{sl}_3$ in the basis $E_{12}$, 
 
 Write $\mathfrak{so}_n$ for the skew-symmetric $n \times n$ matrices, and $\mathfrak{sp}_{2n}$ for the $2n \times 2n$ matrices $x$ with $x^{\mathsf T}J + Jx = 0$. Here $J$ has the blocks $0$, $I_n$ in its upper rows and $-I_n$, $0$ in its lower rows. So $J^{\mathsf T} = -J = J^{-1}$.
 
-::: proposition prop:kill-classical (The Killing forms of so_n and sp_2n)
+::: proposition prop:kill-classical (The Killing forms of $\mathfrak{so}_n$ and $\mathfrak{sp}_{2n}$)
 Let the characteristic of $k$ be other than $2$.
 
 1. On $\mathfrak{so}_n$, $\kappa(x, y) = (n - 2)\operatorname{tr}(xy)$.

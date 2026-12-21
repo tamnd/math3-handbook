@@ -52,7 +52,7 @@ For part 3, $L = I \oplus I^{\perp}$ by @lem:kill-split, so the quotient map $L 
 
 The converse of part 2 fails: the algebra $L$ of @exr:kill-affine has $[L, L] = L$ and is not semisimple.
 
-::: example ex:kill-so4 (The two ideals of so_4)
+::: example ex:kill-so4 (The two ideals of $\mathfrak{so}_4$)
 Let $k = \mathbb{C}$. For $a \neq b$ put $M_{ab} = E_{ba} - E_{ab}$ in $\mathfrak{so}_4$, and
 $$ P_1 = M_{23}, \quad P_2 = M_{31}, \quad P_3 = M_{12}, \qquad Q_1 = M_{14}, \quad Q_2 = M_{24}, \quad Q_3 = M_{34} . $$
 For $(i, j, l)$ equal to $(1, 2, 3)$, $(2, 3, 1)$ or $(3, 1, 2)$, multiplication of the matrices gives

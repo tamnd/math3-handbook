@@ -2,7 +2,7 @@
 title: A form from traces
 ---
 
-## The form on sl_2
+## The form on $\mathfrak{sl}_2$
 
 In $\mathfrak{sl}_2$ over a field $k$ we use the basis $e = E_{12}$, $h = E_{11} - E_{22}$, $f = E_{21}$ with $[h, e] = 2e$, $[h, f] = -2f$ and $[e, f] = h$. In this basis, in this order, column $j$ of $\operatorname{ad} x$ holds the bracket of $x$ with the $j$-th basis vector:
 $$ \operatorname{ad} e = \begin{bmatrix} 0 & -2 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{bmatrix}, \qquad \operatorname{ad} h = \begin{bmatrix} 2 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & -2 \end{bmatrix}, \qquad \operatorname{ad} f = \begin{bmatrix} 0 & 0 & 0 \\ -1 & 0 & 0 \\ 0 & 2 & 0 \end{bmatrix} . $$
@@ -14,7 +14,7 @@ The $2 \times 2$ matrices themselves give a second form, $\operatorname{tr}(xy)$
 
 ## The same form on solvable algebras
 
-::: example ex:kill-b2 (The form on b_2)
+::: example ex:kill-b2 (The form on $\mathfrak{b}_2$)
 Let $\mathfrak{b}_2$ have the basis $E_{11}$, $E_{22}$, $E_{12}$ over a field $k$. For $x = x_{11}E_{11} + x_{22}E_{22} + x_{12}E_{12}$,
 $$ [x, E_{11}] = -x_{12}E_{12}, \qquad [x, E_{22}] = x_{12}E_{12}, \qquad [x, E_{12}] = (x_{11} - x_{22})E_{12} . $$
 So the image of $\operatorname{ad} x$ lies in the line of $E_{12}$, and $\operatorname{ad} x \operatorname{ad} y$ multiplies $E_{12}$ by $(x_{11} - x_{22})(y_{11} - y_{22})$. This number is the trace:
