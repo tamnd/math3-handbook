@@ -7,7 +7,7 @@ Sections 10.1 to 10.5 are read without the rest of Chapter 10 on one path, so th
 sections as a separate unit. It also checks that no arrow crosses a box.
 """
 
-from mhb.figlib import FULL, figure, lang, tint
+from mhb.figlib import FULL, figure, tint
 from mhb.figlib.tikz import text_size
 
 TITLES = {1: "1 Lie algebras", 2: r"2 Modules of $\mathfrak{sl}_2$", 3: "3 Solvable", 4: "4 Killing form",
@@ -121,13 +121,12 @@ ALT = ("Twelve boxes, one for each chapter, in four rows. The top row holds Chap
 
 @figure("a9-front-chapter-graph", size=(FULL, 2.2), alt=ALT)
 def chapter_graph(c):
-    part = "Phần" if lang() == "vi" else "Part"
     for ch, title in TITLES.items():
         x, y, w, col = X[ch], Y[ch], BW[ch], COLOR[PART[ch]]
         c.rounded_rect(x - w / 2, y - BH / 2, x + w / 2, y + BH / 2, 0.12, color=col, width=0.6,
                        fill=tint(col, 0.88))
         c.text((x, y + 0.19), title, size="footnotesize")
-        c.text((x, y - 0.19), f"{part} {PART[ch]}", size="footnotesize", color="muted")
+        c.text((x, y - 0.19), f"Part {PART[ch]}", size="footnotesize", color="muted")
     for a, b in ARROWS:
         p, q = ends(a, b)
         c.arrow(p, q, width=0.6)
