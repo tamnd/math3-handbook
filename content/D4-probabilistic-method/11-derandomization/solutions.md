@@ -119,7 +119,7 @@ The code was checked with Lean 4.36.0 and Mathlib.
 :::
 
 ::: solution exr:drnd-compute-cut
-A run with the generator PCG of Go, seeded with $(2026, 1)$, gave graphs with 94.0 edges in the mean and largest cuts of 63.8 edges in the mean; the largest cut needs a search of $2^{19}$ cuts, since the side of one vertex can be fixed. As fractions of the largest cut, `MaxCut` reached 0.944 in the mean and 0.844 at the lowest, `EnumerationCut` 0.886 and 0.828, and the best of 20 random cuts 0.857 and 0.793. All methods are far above the guarantee $m/2$, which is about $0.74$ of the largest cut here. The method of conditional expectations does best, and the search of the pairwise independent space does better than 20 random cuts.
+A run with the generator PCG of Go, seeded with $(2026, 1)$, gave graphs with 94.0 edges in the mean and largest cuts of 63.8 edges in the mean. The largest cut needs a search of $2^{19}$ cuts, since the side of one vertex can be fixed. As fractions of the largest cut, `MaxCut` reached 0.944 in the mean and 0.844 at the lowest. `EnumerationCut` reached 0.886 and 0.828, and the best of 20 random cuts 0.857 and 0.793. All methods are far above the guarantee $m/2$, which is about $0.74$ of the largest cut here. The method of conditional expectations does best, and the search of the pairwise independent space does better than 20 random cuts.
 :::
 
 ::: solution exr:drnd-three-wise

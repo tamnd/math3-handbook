@@ -20,7 +20,7 @@ A **small sample space** is a sample space with few points, often a number polyn
 
 Let $B_1, \dots, B_b$ be independent uniform bits. For a nonempty set $S \subseteq [b]$ let
 $$ Y_S = \sum_{i \in S} B_i \bmod 2 , $$ {#eq:drnd-parity}
-the parity of the bits in $S$.
+the parity of the bits in $S$. @fig:drnd-pairwise lists these bits for $b = 3$.
 
 ::: proposition prop:drnd-pairwise-bits (Pairwise independent bits)
 Let $b \ge 1$. The $2^b - 1$ bits $Y_S$, for the nonempty sets $S \subseteq [b]$, are pairwise independent, and each is uniform on $\{0, 1\}$. Their sample space has $2^b$ points. For $b \ge 2$ they are not 3-wise independent.
@@ -83,7 +83,7 @@ for r := range space {
 }
 ```
 
-The test checks that for $p = 7$ and $k = 3$ each triple of variables takes each triple of values in exactly one row. For $n$ variables, take a prime $p \ge n$ and use $X_0, \dots, X_{n-1}$. A. Joffe gave this construction in 1974 [@joffe1974].
+The test checks that for $p = 7$ and $k = 3$ each triple of variables takes each triple of values in exactly one row. For $n$ variables, take a prime $p \ge n$ and use $X_0, \dots, X_{n-1}$. A. Joffe gave this construction in 1974 [@joffe1974]. @fig:drnd-polynomials shows the space for $p = 5$ and $k = 2$.
 
 ::: figure fig:drnd-polynomials {fig=d4-drnd-polynomials width=1}
 The space of @thm:drnd-polynomial-space for $p = 5$ and $k = 2$: the 25 lines $f(x) = a_0 + a_1 x$ over $\mathbb{F}_5$. (a) The 5 lines with $f(1) = 2$, drawn as their values at $x = 0, \dots, 4$; at each other point they take each value once. (b) The number of lines with $(f(1), f(3)) = (u, v)$, for each $u, v \in \mathbb{F}_5$: each of the 25 cells holds 1.

@@ -72,7 +72,7 @@ for y, o := range owner {
 }
 ```
 
-The test plays 300 random boards with the sum of @eq:drnd-es-condition less than $1/2$, against a random Maker and a greedy Maker; Breaker never loses. The strict bound is needed: on the points $\{0, 1, 2\}$ with the winning sets $\{0, 1\}$ and $\{0, 2\}$ the sum is $1/2$, and Maker wins by claiming 0 first. If Breaker moves first, $\Phi_0 < 1$ is enough (@exr:drnd-breaker-first).
+The test plays 300 random boards with the sum of @eq:drnd-es-condition less than $1/2$, against a random Maker and a greedy Maker; Breaker never loses. The strict bound is needed: on the points $\{0, 1, 2\}$ with the winning sets $\{0, 1\}$ and $\{0, 2\}$ the sum is $1/2$, and Maker wins by claiming 0 first. If Breaker moves first, $\Phi_0 < 1$ is enough (@exr:drnd-breaker-first). @fig:drnd-game and @fig:drnd-potential show two games.
 
 ::: figure fig:drnd-game {fig=d4-drnd-game width=1}
 The Maker-Breaker game on the 15 edges of $K_6$, with the edge sets of the 15 copies of $K_4$ as winning sets, so $\Phi_0 = 15/64$. Maker claims a point of largest weight, and Breaker plays @alg:drnd-breaker; ties go to the first edge in lexicographic order. (a) The end: the 8 edges of Maker solid, the 7 edges of Breaker dashed. (b) The potential after each move. It rises to $21/64$ after the first move of Maker and is 0 from move 8 on, when every $K_4$ holds an edge of Breaker.

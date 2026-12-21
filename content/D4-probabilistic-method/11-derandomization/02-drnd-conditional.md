@@ -18,7 +18,7 @@ Each event $A(a_1, \dots, a_j)$ of the method has positive probability $\prod_{i
 $$ M_{j-1} = \sum_{a \colon \mathbb{P}(\omega_j = a) > 0} \mathbb{P}(\omega_j = a) \, \mathbb{E}[X \mid A \cap \{\omega_j = a\}] . $$ {#eq:drnd-average}
 The weights have the sum 1, so the largest conditional mean is at least $M_{j-1}$. Hence $M_0 \le M_1 \le \dots \le M_n$. The last event is the one point $\omega^* = (a_1, \dots, a_n)$, so $M_n = X(\omega^*)$, and
 $$ X(\omega^*) \ge \mathbb{E} X . $$ {#eq:drnd-end}
-In the same way, the form that minimizes gives $X(\omega^*) \le \mathbb{E} X$. If $X$ counts bad events and $\mathbb{E} X < 1$, it ends at a point with $X = 0$.
+In the same way, the form that minimizes gives $X(\omega^*) \le \mathbb{E} X$. If $X$ counts bad events and $\mathbb{E} X < 1$, it ends at a point with $X = 0$. @fig:drnd-tree shows the method on a small formula.
 
 ::: figure fig:drnd-tree {fig=d4-drnd-tree width=1}
 The tree of partial assignments for the formula with the clauses $x_1 \lor x_2 \lor x_3$, $\neg x_1 \lor x_2$, $\neg x_2 \lor \neg x_3$ and $\neg x_1 \lor x_3$. Each node shows the conditional mean of the number $X$ of satisfied clauses, given the values on the path from the root; the left child sets the next variable to 1. The root has $\mathbb{E} X = 25/8$. The method follows the thick path $x_1 = 0$, $x_2 = 1$, $x_3 = 0$, through the means $7/2$, $7/2$ and 4, and it satisfies all 4 clauses.
@@ -71,7 +71,7 @@ Let $k \ge 1$, and let $\varphi$ be a formula of $k$-SAT with $n$ variables and 
 
 ::: algorithm alg:drnd-max-sat (Most clauses by conditional expectations)
 1. for $j = 1, \dots, n$: let $w_+ = w_- = 0$
-2. for each clause $C$ with a literal on $x_j$ and no true literal on $x_1, \dots, x_{j-1}$: let $u$ be the number of its literals on $x_{j+1}, \dots, x_n$, and add $2^{-u}$ to $w_+$ if $C$ holds $x_j$, and to $w_-$ if $C$ holds $\neg x_j$
+2. take each clause $C$ with a literal on $x_j$ and no true literal on $x_1, \dots, x_{j-1}$. Let $u$ be the number of its literals on $x_{j+1}, \dots, x_n$. Add $2^{-u}$ to $w_+$ if $C$ holds $x_j$, and to $w_-$ if $C$ holds $\neg x_j$
 3. set $x_j$ true if $w_+ \ge w_-$, and false otherwise
 4. return the assignment
 :::
@@ -82,7 +82,7 @@ $$ \mathbb{P}(C \text{ satisfied} \mid x_1, \dots, x_j) = \begin{cases} 1 & \tex
 The conditional mean of $X$ is the sum of these numbers. The value of $x_j$ changes only the terms of the clauses of step 2. Take such a clause $C$ with its $u$. When the literal of $x_j$ in $C$ is true, @eq:drnd-clause-mean gives 1, and when it is false, it gives $1 - 2^{-u}$. So the value true gives a conditional mean larger by $w_+ - w_-$, and step 3 is the method. By @eq:drnd-end the assignment satisfies at least $(1 - 2^{-k}) m$ clauses. Step 2 reads the $km$ literals once for each $j$, so the time is $O(knm)$.
 :::
 
-If $m < 2^k$, then $(1 - 2^{-k}) m > m - 1$, so the assignment satisfies all clauses. For clauses of different lengths the proof gives at least $\sum_C (1 - 2^{-\lvert C \rvert})$ satisfied clauses. The function `MaxSat` keeps the weights as integers, multiplied by $2^L$ for the length $L$ of the longest clause.
+If $m < 2^k$, then $(1 - 2^{-k}) m > m - 1$, so the assignment satisfies all clauses. For clauses of different lengths the proof gives at least $\sum_C (1 - 2^{-\lvert C \rvert})$ satisfied clauses. The function `MaxSat` keeps the weights as integers, multiplied by $2^L$ for the length $L$ of the longest clause. @fig:drnd-maxsat shows it on random formulas.
 
 ::: figure fig:drnd-maxsat {fig=d4-drnd-maxsat width=1}
 The fraction of clauses that @alg:drnd-max-sat satisfies in random formulas of 3-SAT with $n = 50$ variables and $m = 50r$ clauses, for $r = 1, \dots, 10$. Each clause has 3 random different variables, each negated with probability $1/2$ (seed 2026). The dots give the mean of 20 formulas and the bars the range. The dashed line is $7/8$, the mean for a random assignment. All 200 fractions lie above it; the lowest is $0.924$, at $m = 500$.
@@ -94,7 +94,7 @@ In @fig:drnd-maxsat the fraction falls toward $7/8$ as $m/n$ grows, but it stays
 
 Chapter 1 computed the mean number of monochromatic $K_k$ in a random coloring of $K_n$ (@eq:fmm-ramsey-mean). The method reaches it.
 
-::: proposition prop:drnd-ramsey-coloring (Colorings of K_n by conditional expectations)
+::: proposition prop:drnd-ramsey-coloring (Colorings of $K_n$ by conditional expectations)
 Let $2 \le k \le n$. An algorithm colors the edges of $K_n$ red and blue with at most $\binom{n}{k} 2^{1 - \binom{k}{2}}$ monochromatic copies of $K_k$, in time $O\big( k^3 \binom{n}{k} \big)$. For a fixed $k$ this time is $O(n^k)$.
 :::
 
@@ -106,7 +106,7 @@ The color of $e_{j+1}$ changes this number only for the sets that contain the ed
 
 In plain words, a red edge raises the chance of the sets that are red so far and kills those that are blue so far. So the edge becomes red unless the red sets, weighted by $2^{-f}$, outweigh the blue ones.
 
-If $\binom{n}{k} 2^{1 - \binom{k}{2}} < 1$, the coloring has no monochromatic $K_k$, and it shows $R(k, k) > n$. For $n$ near $2^{k/2}$ the time is about $n^k = 2^{k^2/2}$; no construction in time polynomial in $n$ of such colorings is known.
+If $\binom{n}{k} 2^{1 - \binom{k}{2}} < 1$, the coloring has no monochromatic $K_k$, and it shows $R(k, k) > n$. For $n$ near $2^{k/2}$ the time is about $n^k = 2^{k^2/2}$; no construction in time polynomial in $n$ of such colorings is known. @fig:drnd-ramsey shows the counts for $k = 4$.
 
 ::: figure fig:drnd-ramsey {fig=d4-drnd-ramsey width=1}
 The number of monochromatic $K_4$ in the coloring of $K_n$ that the method of @prop:drnd-ramsey-coloring finds, for $n = 4, \dots, 24$, with the edges in lexicographic order and a tie to red. The curve is the bound $\binom{n}{4}/32$. The method finds no monochromatic $K_4$ for $n \le 10$. At $n = 17$ it finds 23, against the bound $74.375$; at $n = 24$ it finds 180, against $332.0625$.
