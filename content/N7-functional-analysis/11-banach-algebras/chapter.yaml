@@ -1,0 +1,5 @@
+title: "Banach algebras and Gelfand theory"
+budget: 32
+concepts: [banach-algebra, banach-algebra-character, character-space, maximal-ideal-space, gelfand-transform, gelfand-mazur-theorem, banach-star-algebra, c-star-algebra, commutative-c-star-algebra, wiener-algebra, wiener-lemma, continuous-functional-calculus]
+figures: [n7-gelf-opening, n7-gelf-algebras, n7-gelf-units, n7-gelf-characters, n7-gelf-circle, n7-gelf-transform, n7-gelf-disc, n7-gelf-functional-calculus, n7-gelf-tauberian]
+sources: [wiener1932, gelfand1941, gelfandnaimark1943, stone1937, debranges1959, rickart1958, mathlib2026]
