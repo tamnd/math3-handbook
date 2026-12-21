@@ -16,7 +16,7 @@ with the computation rule $\mathrm{rec}_{z.C}(x.y.c,\ (a, b)) \to c[x := a, y :=
 When $x$ is not free in $B$, the Σ-type is the product $A \times B$. The type of the second projection uses the first. For $p : \Sigma n{:}\mathrm{Nat}.\,\mathrm{Vec}\,n$, $\mathrm{snd}\,p : \mathrm{Vec}\,(\mathrm{fst}\,p)$. @fig:dept-sigma draws a Σ-type as a family of types.
 
 ::: figure fig:dept-sigma {fig=f7-dept-sigma width=1.0}
-The Σ-type $(n : \mathrm{Nat}) \times \mathrm{Fin}\,(n + 1)$ as a family of fibres over $\mathrm{Nat}$. Over each $n$ stands the type $\mathrm{Fin}\,(n + 1)$, drawn as a column of its $n + 1$ terms. A term of the Σ-type is a point of one column: the pair $(3, 2)$ lies in the column over $3$, and $\mathrm{fst}$ goes down to its base point.
+The Σ-type $(n : \mathrm{Nat}) \times \mathrm{Fin}\,(n + 1)$ as a family of fibers over $\mathrm{Nat}$. Over each $n$ stands the type $\mathrm{Fin}\,(n + 1)$, drawn as a column of its $n + 1$ terms. A term of the Σ-type is a point of one column: the pair $(3, 2)$ lies in the column over $3$, and $\mathrm{fst}$ goes down to its base point.
 :::
 
 The eliminator $\Sigma\mathrm{E}$ defines a function on all pairs by its value on $(x, y)$, with a type $C$ that can depend on the pair.

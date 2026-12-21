@@ -10,7 +10,7 @@ Awodey and Warren read the identity types in the homotopy theory of model catego
 
 ## Where it goes
 
-Chapter 10 states the rule that lets `Eq` eliminate from `Prop` into every sort, and the proof irrelevance that gives UIP in Lean. Chapter 12 reads the three axioms of Lean, `propext`, `Quot.sound` and `Classical.choice`, which the proofs of Section 11.7 depend on. F11 Homotopy Type Theory starts from the identity type, the h-levels and the univalence axiom of this chapter, and adds higher inductive types.
+Chapter 12 reads the three axioms of Lean, `propext`, `Quot.sound` and `Classical.choice`. `#print axioms` lists all three for the theorem of Section 11.7, though its argument uses none of them. F11 Homotopy Type Theory starts from the identity type, the h-levels and the univalence axiom of this chapter, and adds higher inductive types. The Lean side of this chapter rests on two rules of Chapter 10: the one that lets `Eq` eliminate from `Prop` into every sort, and the proof irrelevance that gives UIP.
 
 ## Other books
 

@@ -2,7 +2,7 @@
 title: "The identity type and a glimpse of univalence"
 ---
 
-Chapter 8 declared equality as an inductive family with one constructor, and Chapter 9 checked it in a kernel. This chapter asks what a proof of $a = b$ is, and gives two answers. In Lean a proof of an equation is a proposition with no content: any two proofs are equal. In the type theory of Martin-Löf a proof of an equation can carry information, and the right picture is a path between two points of a space. @fig:idty-opening shows the picture.
+Chapter 8 declared equality as an inductive family with one constructor, and Chapter 9 checked it in a kernel. This chapter asks what a proof of $a = b$ is, and gives two answers. In Lean a proof of an equation carries no content: an equation is a proposition, and any two of its proofs are equal. In the type theory of Martin-Löf a proof of an equation can carry information, and the right picture is a path between two points of a space. @fig:idty-opening shows the picture.
 
 ::: figure fig:idty-opening {fig=f7-idty-opening width=1.0}
 Two points $a$ and $b$ of a space with a hole, and two paths $p$ and $q$ from $a$ to $b$. Each path is a proof of $\mathrm{Id}_A(a, b)$. On the left the two paths go round the same side of the hole, and a homotopy, drawn as the shaded band, moves $p$ to $q$: it is a proof of $\mathrm{Id}_{\mathrm{Id}_A(a, b)}(p, q)$. On the right they go round different sides, and no homotopy joins them.
