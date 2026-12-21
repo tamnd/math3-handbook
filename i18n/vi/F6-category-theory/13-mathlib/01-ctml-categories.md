@@ -1,7 +1,7 @@
 ---
 title: Phạm trù trong Lean
 source: content/F6-category-theory/13-mathlib/01-ctml-categories.md
-source_hash: "7e0eb59c"
+source_hash: "97d337c0"
 translator: agent
 reviewed_by: ""
 ---
@@ -95,5 +95,5 @@ Chứng minh `rfl` nghĩa là hai vế bằng nhau theo định nghĩa. Phạm t
 ::: check chk:ctml-categories
 1. Các vật và các cấu xạ của `Category.{2, 3} C` sống trong những vũ trụ nào?
 2. Hãy viết $k \circ (h \circ g)$ theo ký hiệu của Lean, với ít dấu ngoặc nhất.
-3. Với `f : (3 : ℕ) ⟶ 5` trong phạm trù của tiền thứ tự ℕ, `leOfHom f` chứng minh điều gì?
+3. Với `f : (3 : ℕ) ⟶ 5` trong phạm trù của tiền thứ tự $\mathbb{N}$, `leOfHom f` chứng minh điều gì?
 :::

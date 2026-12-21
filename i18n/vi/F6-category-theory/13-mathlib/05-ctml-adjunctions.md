@@ -1,7 +1,7 @@
 ---
 title: Phép liên hợp, bổ đề Yoneda và định lý hàm tử liên hợp
 source: content/F6-category-theory/13-mathlib/05-ctml-adjunctions.md
-source_hash: "430b957c"
+source_hash: "ec9222ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ gửi một phép biến đổi tự nhiên `η` tới `η.app (op X) (𝟙 X)`.
 Đây là phần 1 của @thm:yon-lemma, với $\alpha \mapsto \alpha_X(1_X)$ và nghịch đảo của nó $\alpha^x_Y(f) = F(f)(x)$. Trong Mathlib, chứng minh rằng hai ánh xạ là nghịch đảo của nhau là `ext` rồi đến `simp`, với tính tự nhiên của `η` ở dạng `NatTrans.naturality_apply`.
 :::
 
-$\operatorname{Hom}(-, X)$ của cuốn sách là `yoneda.obj X`, $F(X)$ của cuốn sách là `F.obj (op X)`, và cấu xạ $f \colon Y \to X$ của cuốn sách xuất hiện trong `Cᵒᵖ` dưới dạng `f.op`. Ba trường hợp riêng của bổ đề: với `F = yoneda.obj X'`, nó cho song ánh giữa các phép biến đổi tự nhiên của các tiền bó biểu diễn được và các cấu xạ `X ⟶ X'`, tức phép nhúng Yoneda của @thm:yon-embedding. Với tiền bó của một tiền thứ tự, nó nói rằng `U ≤ V` khi và chỉ khi mọi `W ≤ U` đều thỏa `W ≤ V`. Với phạm trù một vật của một vị nhóm, nó nói rằng các ánh xạ giữa các $M$-tập phải từ $M$ tới một $M$-tập phải $S$ tương ứng với các phần tử của $S$.
+$\operatorname{Hom}(-, X)$ của cuốn sách là `yoneda.obj X`, $F(X)$ của cuốn sách là `F.obj (op X)`, và cấu xạ $f \colon Y \to X$ của cuốn sách xuất hiện trong `Cᵒᵖ` dưới dạng `f.op`. Ba ví dụ của bổ đề: với `F = yoneda.obj X'`, nó cho song ánh giữa các phép biến đổi tự nhiên của các tiền bó biểu diễn được và các cấu xạ `X ⟶ X'`, tức phép nhúng Yoneda của @thm:yon-embedding. Với tiền bó của một tiền thứ tự, nó nói rằng `U ≤ V` khi và chỉ khi mọi `W ≤ U` đều thỏa `W ≤ V`. Với phạm trù một vật của một vị nhóm, nó nói rằng các ánh xạ giữa các $M$-tập phải từ $M$ tới một $M$-tập phải $S$ tương ứng với các phần tử của $S$.
 
 ## Định lý hàm tử liên hợp tổng quát
 
