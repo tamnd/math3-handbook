@@ -1,0 +1,12 @@
+key: alonlinial1989
+type: article
+authors: [Noga Alon, Nathan Linial]
+title: Cycles of length 0 modulo k in directed graphs
+journal: Journal of Combinatorial Theory, Series B
+volume: 47
+number: 1
+year: 1989
+pages: 114-119
+doi: 10.1016/0095-8956(89)90071-3
+open: false
+note: Shows with the local lemma that a directed graph with minimum out-degree delta and maximum in-degree Delta has a directed cycle of length divisible by k when e(Delta delta + 1)(1 - 1/k)^delta < 1.
