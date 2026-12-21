@@ -58,7 +58,7 @@ def ellipse(a, b):
     b.axes(-2.2, 2.2, -2.2, 2.2, xticks=(-1, 1), yticks=(-1, 1), xticklabels=("", ""), yticklabels=("", ""))
     for p, t, pos in (((-1, 0), "-1", "below left"), ((1, 0), "1", "above right"), ((0, -1), "-1", "below left"),
                       ((0, 1), "1", "above right")):
-        b.label(p, t, pos=pos, size="footnotesize", gap=2.6)
+        b.label(p, t, pos=pos, size="footnotesize", gap=2.6, halo=p == (-1, 0))  # the outer ellipse passes by -1
     b.region([tuple(p) for p in E1], k=0.8)
     for r in (0.5, 1.0, 1.5):
         b.path([tuple(p) for p in circle(r) @ B.T], color="accent", width=0.8 if r == 1 else 0.5)

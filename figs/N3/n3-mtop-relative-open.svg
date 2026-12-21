@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="172.48pt" height="104.47pt" viewBox="0 0 172.48 104.47">
 <!-- figure n3-mtop-relative-open from figs/N3/n3-mtop-relative-open.py, function relopen; fig:mtop-relative-open -->
-<metadata id="m3-figure">{"name": "n3-mtop-relative-open", "source": "figs/N3/n3-mtop-relative-open.py", "function": "relopen", "labels": ["fig:mtop-relative-open"], "sha256": "dc146e8f22dc3aa2946d1e8641b2e430262aff7327b409411969bb4da9f7dab8", "alt": "A number line from -1 to 1.5. The space Y = [0, 1] is a thick grey segment with filled ends. Above the line, a dashed open interval from -1 to 1 with hollow ends. On Y, the part from 0, filled, to 1, hollow, is drawn in colour: the trace [0, 1). Below the line, a shorter coloured piece from 0 to 1/2 marks the ball of Y about 0, next to a dashed interval from -1/2 to 1/2."}</metadata>
+<metadata id="m3-figure">{"name": "n3-mtop-relative-open", "source": "figs/N3/n3-mtop-relative-open.py", "function": "relopen", "labels": ["fig:mtop-relative-open"], "sha256": "4f6cfd6c0f4af97fe53d69658ecacbd4359af4ea83dafedaa6bdb7b1a77a3800", "alt": "A number line from -1 to 1.5. The space Y = [0, 1] is a thick grey segment with filled ends. Above the line, a dashed open interval from -1 to 1 with hollow ends. On Y, the part from 0, filled, to 1, hollow, is drawn in colour: the trace [0, 1). Below the line, a shorter coloured piece from 0 to 1/2 marks the ball of Y about 0, next to a dashed interval from -1/2 to 1/2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -48,15 +48,15 @@
 <path clip-rule="nonzero" d="M 153 41 L 169.8 41 L 169.8 58 L 153 58 Z M 153 41 "/>
 </clipPath>
 </defs>
+<path fill="none" stroke-width="3.188" stroke="#6b7280" stroke-miterlimit="10" d="M 180.34 -47.06 L 232.64 -47.06 " transform="matrix(0.995, 0, 0, -0.995, -103.857, 2.543)"/>
+<path fill="none" stroke-width="1.594" stroke="#1d4ed8" stroke-miterlimit="10" d="M 180.34 -47.06 L 232.64 -47.06 " transform="matrix(0.995, 0, 0, -0.995, -103.857, 2.543)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 120.16 -47.06 L 266.66 -47.06 " transform="matrix(0.995, 0, 0, -0.995, -103.857, 2.543)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.94 L 1.68 0 L 0.82 -0.94 Z M 3.4 0 " transform="matrix(-0.995, 0, 0, 0.995, 17.245, 49.361)"/>
 <path fill="#1f2328" d="M 163.29 49.36 L 160.73 48.43 L 161.58 49.36 L 160.73 50.29 Z M 163.29 49.36 "/>
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0.995, 0, 0, -0.995, 159.908, 49.361)"/>
 </g>
-<path fill="none" stroke-width="3.188" stroke="#6b7280" stroke-miterlimit="10" d="M 180.34 -47.06 L 232.64 -47.06 " transform="matrix(0.995, 0, 0, -0.995, -103.857, 2.543)"/>
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 128.04 -23.53 L 232.64 -23.53 " transform="matrix(0.995, 0, 0, -0.995, -103.857, 2.543)"/>
-<path fill="none" stroke-width="1.594" stroke="#1d4ed8" stroke-miterlimit="10" d="M 180.34 -47.06 L 232.64 -47.06 " transform="matrix(0.995, 0, 0, -0.995, -103.857, 2.543)"/>
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 154.21 -75.83 L 206.48 -75.83 " transform="matrix(0.995, 0, 0, -0.995, -103.857, 2.543)"/>
 <path fill="none" stroke-width="1.793" stroke="#b45309" stroke-miterlimit="10" d="M 180.34 -75.83 L 206.48 -75.83 " transform="matrix(0.995, 0, 0, -0.995, -103.857, 2.543)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 128.04 -49.04 L 128.04 -45.07 " transform="matrix(0.995, 0, 0, -0.995, -103.857, 2.543)"/>

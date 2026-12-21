@@ -65,7 +65,7 @@ def square_root(a, b):
     b.point((1, 0), color="ink", r=1.5)
     b.point((-1, 0), color="ink", r=1.5)
     b.label((1, 0), "1", pos="below right", size="scriptsize")
-    b.label((-1, 0), "-1", pos="below left", size="scriptsize")
-    b.label((1.05, 0.75), "V", pos="above right", size="scriptsize")
-    b.label((-1.05, 0.75), "-V", pos="above left", size="scriptsize")
+    b.label((-1, 0), "-1", pos="below left", size="scriptsize", halo=True)  # inside the dashed circle
+    b.label((1.12, 0.82), "V", pos="above right", size="scriptsize")
+    b.label((-1.12, 0.82), "-V", pos="above left", size="scriptsize")
     b.caption = "$V = \\sqrt{U}$ misses the disc about $-1$"

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.08pt" height="158.49pt" viewBox="0 0 333.08 158.49">
 <!-- figure n5-rmt-square-root from figs/N5/n5-rmt-square-root.py, function square_root; fig:rmt-square-root -->
-<metadata id="m3-figure">{"name": "n5-rmt-square-root", "source": "figs/N5/n5-rmt-square-root.py", "function": "square_root", "labels": ["fig:rmt-square-root"], "sha256": "62b8291853472349e2f521c1aab0c2dbabd7d8824bb6fd2a69134cd6bac2dee0", "alt": "Two panels. On the left, a shaded ring around the origin with a gap on the negative real axis, so that it is shaped like the letter C, and the dot 1. On the right, a smaller curved region on the right of the origin, its mirror image on the left, lighter, and a dashed circle about -1 inside the mirror image."}</metadata>
+<metadata id="m3-figure">{"name": "n5-rmt-square-root", "source": "figs/N5/n5-rmt-square-root.py", "function": "square_root", "labels": ["fig:rmt-square-root"], "sha256": "038e4a99eb464e44c40f47ab72599577b2c888dd2aaec002ea7b433b06365337", "alt": "Two panels. On the left, a shaded ring around the origin with a gap on the negative real axis, so that it is shaped like the letter C, and the dot 1. On the right, a smaller curved region on the right of the origin, its mirror image on the left, lighter, and a dashed circle about -1 inside the mirror image."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -285,16 +285,17 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-2" x="303.065" y="84.762"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 221.77 79.05 L 213.05 79.05 C 212.5 79.05 212.05 79.49 212.05 80.04 L 212.05 85.27 C 212.05 85.82 212.5 86.27 213.05 86.27 L 221.77 86.27 C 222.32 86.27 222.77 85.82 222.77 85.27 L 222.77 80.04 C 222.77 79.49 222.32 79.05 221.77 79.05 Z M 221.77 79.05 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-3" x="213.542" y="84.762"/>
 <use xlink:href="#glyph-2-2" x="218.046" y="84.762"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="304.958" y="45.711"/>
+<use xlink:href="#glyph-2-4" x="307.586" y="43.084"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="210.321" y="45.711"/>
-<use xlink:href="#glyph-2-4" x="214.825" y="45.711"/>
+<use xlink:href="#glyph-2-3" x="207.693" y="43.084"/>
+<use xlink:href="#glyph-2-4" x="212.197" y="43.084"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="201.814" y="150.56"/>
