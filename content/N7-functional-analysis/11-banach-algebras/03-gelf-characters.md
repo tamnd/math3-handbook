@@ -70,7 +70,7 @@ Let $\varphi$ be a character, and $J = \ker \varphi$. Suppose that for each $s \
 So the space $K$ can be read off the algebra $C(K)$. @fig:gelf-characters shows the copy of $K = [0, 1]$ in the dual. Each functional $\varphi$ is drawn as the point $(\varphi(u_1), \varphi(u_2))$, with $u_1(s) = s$ and $u_2(s) = s^2$.
 
 ::: figure fig:gelf-characters {fig=n7-gelf-characters width=0.95}
-Left: the space $K = [0, 1]$ with a point $s$. Right: the functionals on $C[0, 1]$ drawn by their values at $u_1(s) = s$ and $u_2(s) = s^2$. The characters $\delta_s$ give the arc $(s, s^2)$, a copy of $K$. The functional $u \mapsto \int_0^1 u \, ds$ has norm $1$ and gives the point $(\frac12, \frac13)$ off the arc. It is not a character.
+Left: the functions $u_1(s) = s$ and $u_2(s) = s^2$ on $K = [0, 1]$, with a point $s$. Right: the functionals on $C[0, 1]$ drawn by their values at $u_1$ and $u_2$. The characters $\delta_s$ give the arc $(s, s^2)$, a copy of $K$. The functional $u \mapsto \int_0^1 u \, ds$ has norm $1$ and gives the point $(\frac12, \frac13)$ off the arc. It is not a character.
 :::
 
 The integral is not multiplicative, since $\int_0^1 s^2 \, ds = \frac13$ and $\big( \int_0^1 s \, ds \big)^2 = \frac14$. In the figure, the multiplicative condition $\varphi(u_2) = \varphi(u_1)^2$ is the parabola itself.
