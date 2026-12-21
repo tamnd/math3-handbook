@@ -12,7 +12,7 @@ where $P_{\Omega^\perp}$ keeps the hidden entries and sets the others to zero. T
 
 The images are alike. The principal components of Chapter 3 showed that a few directions hold much of their spread. So we expect $X$ to be close to a matrix of low rank. A matrix of rank $r$ and size $n \times p$ is $A B^{\mathsf T}$ with $A$ of size $n \times r$ and $B$ of size $p \times r$, and it has $r(n + p - r)$ free numbers (@exr:mcp-degrees). For the digits and $r = 20$ this is 36820, less than the 57646 numbers that we observe. Counting does not prove that the hidden entries are fixed, but it makes the hope reasonable.
 
-**Matrix completion** is the problem of finding the hidden entries of a matrix from the observed ones, under the assumption that the matrix has low rank or is close to a matrix of low rank. @fig:mcp-error compares the column means with soft-impute of @sec:mcp-soft-impute, run on the centred columns. At $f = 0.3, 0.5$ and $0.7$ soft-impute has the errors 0.458, 0.406 and 0.367, and the column means 0.559, 0.555 and 0.554.
+**Matrix completion** is the problem of finding the hidden entries of a matrix from the observed ones, under the assumption that the matrix has low rank or is close to a matrix of low rank. @fig:mcp-error compares the column means with soft-impute of @sec:mcp-soft-impute, run on the centred columns. At $f = 0.3, 0.5$ and $0.7$ soft-impute has the errors 0.458, 0.406 and 0.366, and the column means 0.559, 0.555 and 0.554.
 
 ::: figure fig:mcp-error {fig=c5-mcp-error width=0.8}
 The relative error @eq:mcp-test-error on the hidden entries of the digits against the fraction observed, for the column means (dashed) and for soft-impute at the last penalty of its path.

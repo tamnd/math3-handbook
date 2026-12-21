@@ -37,9 +37,9 @@ Two $10 \times 10$ matrices of rank one, with dots on the 47 observed entries. (
 The difference between the two matrices is how far their row and column spaces are from the coordinate vectors.
 
 ::: definition def:mcp-incoherence (Coherence)
-Let $\mathcal{U}$ be a subspace of $\mathbb{R}^n$ of dimension $r \ge 1$, with the orthogonal projection $P_{\mathcal U}$. Its **coherence** is
+Let $\mathcal{U}$ be a subspace of $\mathbb{R}^n$ of dimension $r \ge 1$, with the orthogonal projection $P_{\mathcal U}$. Its coherence is
 $$ \mu(\mathcal{U}) = \frac{n}{r} \max_{1 \le i \le n} \lVert P_{\mathcal U} e_i \rVert^2 . $$
-It satisfies $1 \le \mu(\mathcal{U}) \le n / r$. A subspace with small coherence is **incoherent**.
+It satisfies $1 \le \mu(\mathcal{U}) \le n / r$. A subspace with small coherence is **incoherent**, and a small coherence of the row and column spaces of a matrix is called **incoherence**.
 :::
 
 The bounds hold because $\sum_i \lVert P_{\mathcal U} e_i \rVert^2 = \operatorname{tr} P_{\mathcal U} = r$, so the largest term is at least $r / n$, and $\lVert P_{\mathcal U} e_i \rVert \le 1$. The span of $e_1$ has the largest coherence $n$. The span of $(1, \dots, 1)$, which holds the columns of $x y^{\mathsf T}$, has the smallest coherence 1.

@@ -20,7 +20,7 @@ The value of $\lambda$ needs no tuning, and a constant fraction of the entries m
 $$ L \leftarrow \mathcal{D}_{1/\rho}(M - S + W / \rho) , \qquad S \leftarrow S_{\lambda / \rho}(M - L + W / \rho) , \qquad W \leftarrow W + \rho (M - L - S) , $$
 with the singular values thresholded for $L$ and the entries for $S$. The function `RPCA` of the package `complete` uses $\rho = n^2 / (4 \lVert M \rVert_1)$ and stops when $\lVert M - L - S \rVert_F \le 10^{-7} \lVert M \rVert_F$.
 
-@fig:mcp-rpca shows a simulated example. $L_0 = A B^{\mathsf T}$ is $30 \times 30$ of rank 2, with $A$ and $B$ of standard normal entries of the seed 21. Each entry of $S_0$ is $\pm 10$ with probability $0.1$, by the uniform numbers of the seed 22, and 86 entries are wrong. After 41 rounds both parts have relative errors below $10^{-6}$, $L$ has rank 2, and $S$ has the support of $S_0$. With the probability $0.15$, 143 entries are wrong, and the method fails: its $L$ has rank 4.
+@fig:mcp-rpca shows a simulated example. $L_0 = A B^{\mathsf T}$ is $30 \times 30$ of rank 2, with $A$ and $B$ of standard normal entries of the seed 21. Each entry of $S_0$ is $\pm 10$ with probability $0.1$, by the uniform numbers of the seed 22, and 86 entries are wrong. After 41 rounds both parts have relative errors below $10^{-6}$, $L$ has rank 2, and $S$ has the support of $S_0$. With the probability $0.15$, 143 entries are wrong. The method still finds both parts to relative errors below $10^{-5}$, but it needs 629 rounds.
 
 ::: figure fig:mcp-rpca {fig=c5-mcp-rpca width=0.95}
 Simulated robust PCA: $M = L_0 + S_0$ with $L_0$ of rank 2 and 86 entries of $S_0$ equal to $\pm 10$, and the parts $L$ and $S$ of principal component pursuit. Blue is positive and orange negative.
@@ -32,7 +32,7 @@ The masks of this chapter hide entries completely at random. The ratings of a fi
 
 Nonnegative matrix factorization writes a matrix with nonnegative entries as $W H$ with $W \ge 0$ and $H \ge 0$ entrywise. On images the columns of $W$ are parts, such as strokes, and not signed patterns as in principal components. The constraint makes the problem harder, and no convex relaxation of this chapter applies.
 
-The volume Mathematics of Machine Learning treats factorizations as models that learn, and asks when gradient descent on $U V^{\mathsf T}$ prefers solutions of low nuclear norm with no penalty. The volume Randomized Numerical Linear Algebra replaces the full SVD in each step of soft-impute by the randomized SVD of @prop:svdc-randomized [@halko2011], which needs only products with $P_\Omega(Y) + P_{\Omega^\perp}(Z) = P_\Omega(Y - Z) + Z$, a sparse matrix plus the factors of $Z$.
+The volume Mathematics of Machine Learning treats factorizations as models that learn, and asks when gradient descent on $U V^{\mathsf T}$ prefers solutions of low nuclear norm with no penalty. The volume Randomized Numerical Linear Algebra replaces the full SVD in each step of soft-impute by the randomized SVD of @prop:svdc-randomized [@halko2011]. That method needs only products with $P_\Omega(Y) + P_{\Omega^\perp}(Z) = P_\Omega(Y - Z) + Z$, a sparse matrix plus the factors of $Z$.
 
 ::: check chk:mcp-beyond
 1. Why can principal component pursuit not tell $L_0 = e_1 e_1^{\mathsf T}$, $S_0 = 0$ from $L_0 = 0$, $S_0 = e_1 e_1^{\mathsf T}$?

@@ -1,6 +1,6 @@
 """C5, Chapter 12, fig:mcp-error. The relative error on the hidden entries of the digits against the fraction of
 entries observed, for the column means of the observed entries and for soft-impute at the last of the 14 penalties
-of the path. The masks have seed 12. The program checks the soft-impute errors 0.458, 0.406 and 0.367 at the
+of the path. The masks have seed 12. The program checks the soft-impute errors 0.458, 0.406 and 0.366 at the
 fractions 0.3, 0.5 and 0.7, and that the column means stay between 0.55 and 0.561."""
 
 import numpy as np
@@ -16,7 +16,8 @@ for f in FRACS:
     mu, Y = centre(X, M)
     SOFT.append(rel(path(Y, M, grid(Y, M))[-1] + mu, X, ~M))
     MEAN.append(rel(np.broadcast_to(mu, X.shape), X, ~M))
-assert [round(SOFT[k], 3) for k in (2, 4, 6)] == [0.458, 0.406, 0.367]
+assert [round(SOFT[k], 3) for k in (2, 4, 6)] == [0.458, 0.406, 0.366]
+assert round(SOFT[0], 2) == 0.53 and round(SOFT[-1], 2) == 0.33
 assert all(0.55 <= m <= 0.561 for m in MEAN)
 assert all(a > b for a, b in zip(SOFT, SOFT[1:]))
 

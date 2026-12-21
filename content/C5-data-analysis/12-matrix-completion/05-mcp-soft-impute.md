@@ -82,7 +82,7 @@ Along the path all 14 runs together take 257 steps, and the warm starts make mos
 The root mean square error of soft-impute on the hidden and on the observed entries of the digits at $f = \frac12$ along the path, against $\lambda$ on a log scale. The dashed line is the column means.
 :::
 
-A simulated matrix behaves differently. Let $M = A B^{\mathsf T}$ of size $200 \times 200$ and rank 5, with $A$ and $B$ of standard normal entries drawn with the seed 5, and observe it with the mask of seed 6 at $q = 0.4$. This keeps 16015 entries, eight times the $5 \cdot 395 = 1975$ degrees of freedom. Along the path $\lambda_{\max} 0.7^j$ the relative error of the whole matrix is $1.0 \times 10^{-2}$ at $j = 14$ and $3.7 \times 10^{-5}$ at $j = 30$. As $\lambda \to 0$ the solutions approach a solution of @eq:mcp-nuclear-min, and the small error says that here this solution is $M$.
+A simulated matrix behaves differently. Let $M = A B^{\mathsf T}$ of size $200 \times 200$ and rank 5, with $A$ and $B$ of standard normal entries drawn with the seed 5, and observe it with the mask of seed 6 at $q = 0.4$. This keeps 16015 entries, eight times the $5 \cdot 395 = 1975$ degrees of freedom. Along the path $\lambda_{\max} 0.7^j$, with $\varepsilon = 10^{-12}$, the relative error of the whole matrix is $1.0 \times 10^{-2}$ at $j = 14$ and $3.7 \times 10^{-5}$ at $j = 30$. As $\lambda \to 0$ the solutions approach a solution of @eq:mcp-nuclear-min, and the small error says that here this solution is $M$.
 
 ::: check chk:mcp-soft-impute
 1. Show that $Z = 0$ is a fixed point of soft-impute when $\lambda \ge \lVert P_\Omega(Y) \rVert_2$.

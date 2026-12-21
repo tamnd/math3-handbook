@@ -1,0 +1,13 @@
+key: candes2010
+type: article
+authors: [Emmanuel J. Candès, Terence Tao]
+title: "The power of convex relaxation: near-optimal matrix completion"
+journal: IEEE Transactions on Information Theory
+volume: 56
+number: 5
+year: 2010
+pages: 2053-2080
+doi: 10.1109/TIT.2010.2044061
+url: https://arxiv.org/abs/0903.1476
+open: true
+note: Shows that of the order of n r log n samples are necessary for matrix completion, and that nuclear norm minimization comes within a power of log n of this count.

@@ -1,0 +1,13 @@
+key: candes2009
+type: article
+authors: [Emmanuel J. Candès, Benjamin Recht]
+title: Exact matrix completion via convex optimization
+journal: Foundations of Computational Mathematics
+volume: 9
+number: 6
+year: 2009
+pages: 717-772
+doi: 10.1007/s10208-009-9045-5
+url: https://arxiv.org/abs/0805.4471
+open: true
+note: Proves that nuclear norm minimization recovers an incoherent low rank matrix from a number of random entries of the order of n^1.2 r log n, by a dual certificate.

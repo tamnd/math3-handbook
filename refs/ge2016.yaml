@@ -1,0 +1,10 @@
+key: ge2016
+type: inproceedings
+authors: [Rong Ge, Jason D. Lee, Tengyu Ma]
+title: Matrix completion has no spurious local minimum
+venue: Advances in Neural Information Processing Systems 29 (NIPS 2016)
+publisher: Curran Associates
+year: 2016
+url: https://papers.nips.cc/paper/2016/hash/7fb8ceb3bd59c7956b1df66729296a4c-Abstract.html
+open: true
+note: Proves that the factored objective for completing a symmetric positive semidefinite incoherent matrix, with a regularizer on the rows of the factor, has all local minima global with high probability.
