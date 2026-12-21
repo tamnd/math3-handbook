@@ -1,0 +1,12 @@
+key: singleton1964
+type: article
+authors: [Richard C. Singleton]
+title: Maximum distance q-nary codes
+journal: IEEE Transactions on Information Theory
+volume: 10
+number: 2
+year: 1964
+pages: 116-118
+doi: 10.1109/tit.1964.1053661
+open: false
+note: "Proves that a code of length n with q^k words has minimum distance at most n - k + 1, and studies the codes that meet this bound."

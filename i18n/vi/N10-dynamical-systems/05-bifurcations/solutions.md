@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N10-dynamical-systems/05-bifurcations/solutions.md
-source_hash: "3621faec"
+source_hash: "8e39c6f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -168,7 +168,7 @@ Với dạng chuẩn đã cắt cụt $r \mapsto (1 + \beta) r + d r^3$, $\varph
 Nhân ra, $\mu x(1 - x) = x$ là $x(\mu(1 - x) - 1) = 0$. Thừa số thứ hai triệt tiêu khi và chỉ khi $1 - x = 1/\mu$. Chứng minh dưới đây đi theo hướng này. Nó đã được kiểm tra bằng Lean 4 và Mathlib.
 
 ```lean
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.LinearCombination

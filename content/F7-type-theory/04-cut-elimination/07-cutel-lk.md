@@ -35,7 +35,7 @@ R→   ⇒ ¬¬p → p
 
 ## Search decides classical truth
 
-Every rule of LK has a property that LJ lacks: a truth assignment refutes the conclusion if and only if it refutes some premise. For $\mathrm{L}{\to}$, the conclusion fails under $v$ if all of $\Gamma$ and $A \to B$ are true and all of $\Delta$ false; then $A$ is false or $B$ is true, and so the left premise or the right premise fails. The other rules are checked in the same way. So the order of the rules does not matter, and a search never has to go back.
+Every rule of LK has a property that LJ lacks: a truth assignment refutes the conclusion if and only if it refutes some premise. For $\mathrm{L}{\to}$, the conclusion fails under $v$ if all of $\Gamma$ and $A \to B$ are true and all of $\Delta$ false. Then $A$ is false or $B$ is true, and so the left premise or the right premise fails. The other rules are checked in the same way. So the order of the rules does not matter, and a search never has to go back.
 
 ::: algorithm alg:cutel-lk (Search in LK)
 Input: a sequent $\Gamma \Rightarrow \Delta$. Output: a derivation in LK, or a truth assignment that refutes the sequent.
@@ -77,7 +77,7 @@ A sequent $\Gamma \Rightarrow \Delta$ is derivable in LK if and only if it holds
 :::
 
 ::: proof
-Each premise of a rule has one connective less than its conclusion, so the search stops. Each rule is sound, since a refutation of the conclusion refutes a premise, so a derivable sequent holds under every assignment. If the search ends at a sequent of atoms in step 3, the assignment refutes that sequent: it makes every atom on the left true and every atom on the right false, and $\bot$ is not on the left. A refutation of a premise is a refutation of the conclusion, so the assignment goes down the branch to $\Gamma \Rightarrow \Delta$. So if the sequent holds under every assignment, the search can return no assignment, and it returns a derivation.
+Each premise of a rule has one connective less than its conclusion, so the search stops. Each rule is sound, since a refutation of the conclusion refutes a premise, so a derivable sequent holds under every assignment. If the search ends at a sequent of atoms in step 3, the assignment refutes that sequent. It makes every atom on the left true and every atom on the right false, and $\bot$ is not on the left. A refutation of a premise is a refutation of the conclusion, so the assignment goes down the branch to $\Gamma \Rightarrow \Delta$. So if the sequent holds under every assignment, the search can return no assignment, and it returns a derivation.
 :::
 
 The test `TestLK` runs the search on $2000$ random formulas and checks that it derives exactly the tautologies of the truth table. On $p \to q$ it prints `no derivation; refuted by p = 1, q = 0`.

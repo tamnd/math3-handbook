@@ -1,0 +1,12 @@
+key: gallager1962
+type: article
+authors: [Robert G. Gallager]
+title: Low-density parity-check codes
+journal: IEEE Transactions on Information Theory
+volume: 8
+number: 1
+year: 1962
+pages: 21-28
+doi: 10.1109/tit.1962.1057683
+open: false
+note: Defines low-density parity-check codes from sparse check matrices and gives iterative decoders for them.

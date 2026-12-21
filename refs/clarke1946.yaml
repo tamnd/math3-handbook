@@ -1,0 +1,12 @@
+key: clarke1946
+type: article
+authors: [R. D. Clarke]
+title: An application of the Poisson distribution
+journal: Journal of the Institute of Actuaries
+volume: 72
+number: 3
+pages: 481
+year: 1946
+doi: 10.1017/S0020268100035435
+open: false
+note: Divides 144 square kilometres of south London into 576 squares of a quarter square kilometre and counts the flying bombs that hit each. The 537 hits give 229, 211, 93, 35, 7 and 1 squares with 0, 1, 2, 3, 4 and 5 or more hits, against 226.74, 211.39, 98.54, 30.62, 7.14 and 1.57 under the Poisson law, with a chi-square of 1.17 on 4 degrees of freedom.

@@ -1,0 +1,20 @@
+code: C8
+title: Classical Mechanics
+slug: classical-mechanics
+level: undergraduate
+year: 4
+budget: 400
+prerequisites: [N4, G4]
+lean_lib: C8
+chapters:
+  - 01-newton-two-body
+  - 02-lagrangian-mechanics
+  - 03-variational-principles
+  - 04-small-oscillations
+  - 05-symmetry-noether
+  - 06-rigid-bodies
+  - 07-hamiltonian-mechanics
+  - 08-canonical-transformations
+  - 09-hamilton-jacobi
+  - 10-liouville-arnold
+  - 11-perturbation-kam

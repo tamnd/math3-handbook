@@ -1,7 +1,7 @@
 ---
 title: Tính hợp lưu
 source: content/F7-type-theory/01-untyped-lambda/06-ulc-confluence.md
-source_hash: "11168661"
+source_hash: "f5bcf40e"
 translator: agent
 reviewed_by: ""
 ---
@@ -145,7 +145,7 @@ Bằng quy nạp theo kích thước của $M$.
 Trái, tính chất tam giác: từ $M \Rightarrow N$ suy ra $N \Rightarrow M^*$, nên mọi kết quả rút gọn song song của $M$ gặp $M^*$ sau thêm một bước song song. Phải, bốn kết quả rút gọn song song của $(\lambda x.x x)((\lambda y.y)z)$, tất cả đều đạt tới $M^* = z z$ trong một bước song song.
 :::
 
-Hàm `TriangleCounterexample` của gói kiểm tra tính chất tam giác trên mọi hạng thức có kích thước nhiều nhất $8$ mà các biến tự do nằm trong $\{ z \}$, kể cả các hạng thức đóng, và `ExampleTriangleCounterexample` in ra, với mỗi kích thước $n$, số các hạng thức như vậy có kích thước $n$, số các cặp $M \Rightarrow N$ đã kiểm tra tới lúc đó, và việc không có cặp nào thất bại:
+Hàm `TriangleCounterexample` của gói kiểm tra tính chất tam giác trên mọi hạng thức có kích thước nhiều nhất $8$ mà các biến tự do nằm trong $\{ z \}$, kể cả các hạng thức đóng. Hàm `ExampleTriangleCounterexample` in ra, với mỗi kích thước $n$, số các hạng thức như vậy có kích thước $n$, số các cặp $M \Rightarrow N$ đã kiểm tra tới lúc đó, và việc không có cặp nào thất bại:
 
 ```text
 1 1 1 true

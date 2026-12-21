@@ -1,0 +1,12 @@
+key: plotkin1960
+type: article
+authors: [Morris Plotkin]
+title: Binary codes with specified minimum distance
+journal: IEEE Transactions on Information Theory
+volume: 6
+number: 4
+year: 1960
+pages: 445-450
+doi: 10.1109/tit.1960.1057584
+open: false
+note: Proves an upper bound on the size of a binary code whose minimum distance is more than half its length.

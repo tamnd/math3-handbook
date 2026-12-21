@@ -12,7 +12,7 @@ assert [round(v, 1) for v in vals] == [100.0, 110.0, 121.0, 133.1]
 @figure("s18-dbl-percents", size=(3.6, 2.6), alt="Four bars for the years 0 to 3, with heights 100, 110, 121 and 133.1. A dashed line at height 130 lies a little below the top of the last bar.")
 def percents(c):
     c.axes(0, 4.8, 0, 7.4, xlabel=r"\text{year}", ylabel="", xticks=[1, 2, 3, 4], xticklabels=["0", "1", "2", "3"], yticks=[1, 2, 3, 4, 5, 6, 7],
-           yticklabels=["20", "40", "60", "80", "100", "120", "140"])
+           yticklabels=["20", "40", "60", "80", "100", "120", "140"], halo=True)
     for n, v in enumerate(vals):
         h, n = v / U, n + 1
         c.region([(n - 0.4, 0), (n + 0.4, 0), (n + 0.4, h), (n - 0.4, h)], color="series1", k=0.6, edge="series1")

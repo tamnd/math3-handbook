@@ -1,0 +1,12 @@
+key: berlekamp1978
+type: article
+authors: [Elwyn R. Berlekamp, Robert J. McEliece, Henk C. A. van Tilborg]
+title: On the inherent intractability of certain coding problems (Corresp.)
+journal: IEEE Transactions on Information Theory
+volume: 24
+number: 3
+year: 1978
+pages: 384-386
+doi: 10.1109/tit.1978.1055873
+open: false
+note: "Proves that maximum likelihood decoding of a general linear code, and the computation of its weight distribution, are NP-hard problems."

@@ -118,7 +118,7 @@ For part 1, `cliqueFree_of_card_lt` gives the first statement, and the second fo
 import Mathlib.Combinatorics.SimpleGraph.Clique
 import Mathlib.Combinatorics.SimpleGraph.DegreeSum
 import Mathlib.Algebra.Order.Chebyshev
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 
 open SimpleGraph Finset
 

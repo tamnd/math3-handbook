@@ -1,0 +1,12 @@
+key: durrett2016
+type: book
+authors: [Richard Durrett]
+title: Essentials of Stochastic Processes
+edition: 3
+publisher: Springer
+series: Springer Texts in Statistics
+year: 2016
+isbn: 978-3-319-45613-3
+doi: 10.1007/978-3-319-45614-0
+open: false
+note: A first course in stochastic processes with many examples. It covers Markov chains in discrete and continuous time, Poisson processes, renewal processes, queues, martingales and option pricing, with few measure-theoretic details.

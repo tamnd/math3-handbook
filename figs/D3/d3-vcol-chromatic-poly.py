@@ -31,7 +31,7 @@ ALT = ("Three curves on axes with k from about -0.3 to 2.8. All pass through 0 a
 
 @figure("d3-vcol-chromatic-poly", size=(WIDE * 0.8, 2.2), alt=ALT)
 def chromatic_poly(c):
-    c.axes(-0.3, 2.8, -1.5, 1.5, xlabel="k", ylabel="P(G, k)", xticks=[1, 2], yticks=[-1, 1])
+    c.axes(-0.3, 2.8, -1.5, 1.5, xlabel="k", ylabel="P(G, k)", xticks=[1, 2], yticks=[-1, 1], halo=True)
     for i, (name, _, _, f) in enumerate(CURVES):
         c.function(f, -0.3, 2.8, n=400, ymax=1.5, color=f"series{i + 1}", dash=style.SERIES_DASH[i])
     c.label((1.86, 1.45), "C_4", pos="left", color="series1")

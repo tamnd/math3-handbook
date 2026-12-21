@@ -1,0 +1,11 @@
+key: bourbaki1968
+type: book
+authors: [Nicolas Bourbaki]
+title: "Groupes et algèbres de Lie, Chapitres 4-6"
+publisher: Hermann
+series: Éléments de mathématique
+address: Paris
+year: 1968
+url: https://catalogue.bnf.fr/ark:/12148/cb32930442v
+open: false
+note: The reference for Coxeter groups, Tits systems and root systems. Its tables give each irreducible root system with its Cartan matrix, its numbering of the simple roots, its highest root and its Weyl group. Springer reprinted it in 2007.

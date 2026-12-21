@@ -803,6 +803,8 @@ symbols:
         scope: P3/12-markov-processes
       - scope: D4/03-second-moment
         meaning: the sum of the probabilities of the events A_i, the mean of their count
+      - scope: D4/09-janson
+        meaning: the sum of the probabilities P(A_i) of the events B_i \subseteq R of Janson's setting, the mean of their count
 
   # S22 Chapter 5
   - latex: 'z'
@@ -1349,6 +1351,8 @@ symbols:
         scope: D2/11-coefficient-asymptotics
       - scope: D4/03-second-moment
         meaning: the indices i and j may give dependent events A_i and A_j, as i \sim j
+      - scope: D4/09-janson
+        meaning: the sets B_i and B_j of Janson's setting meet and i \ne j, as i \sim j
   - latex: 'a \equiv b \pmod{n}'
     meaning: a is congruent to b modulo n, that is, n divides a - b
     concept: equivalence-relation
@@ -1711,6 +1715,8 @@ symbols:
         meaning: the Euler characteristic of a finite chain complex or Delta complex, the alternating sum of the ranks c_n
       - scope: G5/08-cellular-homology
         meaning: the Euler characteristic of a finite CW complex, the alternating sum of the numbers c_n of its n-cells
+      - scope: D4/10-discrepancy
+        meaning: the sum chi(S) of the colors of the points of a set S under a coloring chi of the points with +1 and -1
   - latex: "\\chi'(.)"
     meaning: the chromatic index of a graph G, the least k for which G has a proper edge coloring with k colors
     concept: chromatic-index
@@ -1740,6 +1746,8 @@ symbols:
         meaning: hard thresholding H_lambda(v), equal to v when |v| > lambda and to 0 otherwise
       - scope: C5/04-ridge-lasso
         meaning: the hat matrix H_lambda = X (X^T X + lambda I)^{-1} X^T of ridge regression
+      - scope: N8
+        meaning: the heat kernel on the circle H_t, the sum over n of e^{-n^2 t} e^{in theta}
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -2086,6 +2094,8 @@ symbols:
         meaning: the Turán graph T_r(n), the complete r-partite graph on n vertices with parts of almost equal sizes
       - scope: T4/09-isogenies
         meaning: the Tate module T_l(E) of an elliptic curve E at a prime l, the inverse limit of the groups E[l^k]
+      - scope: N8
+        meaning: the de la Vallee Poussin kernel T_N(t) = 2F_{2N+1}(t) - F_N(t)
   - latex: 'S_{.}(.)'
     meaning: Simpson's rule with n panels for the integral of f, n even, as S_n(f)
     concept: simpson-rule
@@ -2103,6 +2113,8 @@ symbols:
         meaning: the k by k symmetric tridiagonal Lanczos matrix T_k with the alpha_j on the diagonal and the beta_j beside it
       - scope: C3/11-gmres
         meaning: the k by k tridiagonal matrix T_k of the Lanczos process or of the Lanczos biorthogonalization
+      - scope: N8
+        meaning: the de la Vallee Poussin kernel T_N = 2F_{2N+1} - F_N
       - scope: N7/10-compact-spectral-theorem
         meaning: the Green operator T_G f(t) = integral of G(t, s) f(s) w(s) ds of a Sturm-Liouville problem
   - latex: 'R_{.}'
@@ -2563,6 +2575,8 @@ symbols:
         meaning: the n-th homology H_n(C) of a chain complex, the singular homology H_n(X) of a space, the relative homology H_n(X, A) of a pair, and the homology H_n(X; G) with coefficients in G
       - scope: T4/10-complex-multiplication
         meaning: the Hilbert class polynomial of D
+      - scope: N8
+        meaning: the heat kernel on the circle H_t(theta), the sum over n of e^{-n^2 t} e^{in theta}
   - latex: '\partial^{.}'
     meaning: the partial derivative of the multi-index alpha
     concept: multi-index
@@ -2582,6 +2596,8 @@ symbols:
         scope: P3/08-large-deviations
       - scope: D4/03-second-moment
         meaning: the sum of P(A_i and A_j) over the ordered pairs (i, j) with i \sim j
+      - scope: D4/09-janson
+        meaning: the sum of P(A_i and A_j) over the ordered pairs (i, j) of Janson's setting with i \sim j
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -3174,7 +3190,7 @@ symbols:
     volume: N3
     local:
       - scope: N8/03-l2-theory
-        meaning: the complex two-sided sequences \ell^2(Z) with the sum of |c_n|^2 finite
+        meaning: the complex two-sided sequences with the sum of |c_n|^p finite, used here for p = 2 as \ell^2(Z)
   - latex: 'd_H(u, v)'
     meaning: the Hamming distance of two words of the same length, the number of places where they differ
     concept: hamming-distance
@@ -3288,6 +3304,8 @@ symbols:
       - meaning: the numerical abscissa omega(A), the largest real part of a point of the field of values of A
         scope: C3/06-eigenvalue-perturbation
       - scope: D4/03-second-moment
+        meaning: the clique number of a graph G, the largest size of a clique, as omega(G)
+      - scope: D4/09-janson
         meaning: the clique number of a graph G, the largest size of a clique, as omega(G)
   - latex: '\lambda(.)'
     meaning: the Liouville function (-1)^Omega(n)
@@ -3875,6 +3893,8 @@ symbols:
         meaning: the class number of a discriminant D
       - scope: A8/09-young-tableaux
         meaning: the hook length h(i, j) of the box (i, j) of a Young diagram, the boxes to its right and below it plus one
+      - scope: D4/10-discrepancy
+        meaning: the binary entropy function h(alpha) = -alpha log_2 alpha - (1 - alpha) log_2 (1 - alpha)
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -6670,6 +6690,8 @@ symbols:
     concept: active-constraint
     volume: C4
     local:
+      - scope: N8
+        meaning: the signed area of a closed curve z(theta) = x + iy, half the integral of x y' - y x'
       - meaning: the disc algebra of the continuous functions on the closed unit disc that are holomorphic inside
         scope: N7/11-banach-algebras
   - latex: '\mathcal{L}(.)'
@@ -7189,6 +7211,8 @@ symbols:
         scope: P3
       - scope: G5/07-exact-sequences-excision
         meaning: the map x -> (i_* x, -j_* x) of the Mayer-Vietoris sequence in homology
+      - scope: D4/11-derandomization
+        meaning: the potential of a position of a Maker-Breaker game, the sum of 2^{-f(A)} over the alive winning sets
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -7812,6 +7836,9 @@ symbols:
     meaning: a positive definite kernel, a symmetric function whose Gram matrices are positive semidefinite
     concept: positive-definite-kernel
     volume: C5
+    local:
+      - scope: A7/02-localization
+        meaning: the residue field of a prime p, A_p/pA_p
   - latex: '\mathcal{H}_{.}'
     meaning: the reproducing kernel Hilbert space of a kernel k, as H_k
     concept: reproducing-kernel-hilbert-space
@@ -7956,3 +7983,53 @@ symbols:
     meaning: the nilradical of a commutative ring A, the set of its nilpotent elements
     concept: nilradical
     volume: A7
+  # A7 Commutative Algebra, Chapter 2
+  - latex: 'S^{-1}A'
+    meaning: the localization of a ring A at a multiplicative set S
+    concept: ring-localization
+    volume: A7
+  - latex: 'A_f'
+    meaning: the localization of A at the powers of f
+    concept: ring-localization
+    volume: A7
+  - latex: 'A_{\mathfrak{p}}'
+    meaning: the localization of A at the complement of a prime p
+    concept: ring-localization
+    volume: A7
+  - latex: '\operatorname{Supp} .'
+    meaning: the support of a module M, the primes p with M_p nonzero
+    concept: module-support
+    volume: A7
+  # D4 Probabilistic Method, Chapter 10
+  - latex: '\operatorname{disc}(.)'
+    meaning: the discrepancy of a set system, the least over all colorings of the largest absolute set sum
+    concept: discrepancy
+    volume: D4
+    local:
+      - meaning: the discriminant of a polynomial f, as disc(f)
+        scope: T4/02-group-law
+      - meaning: the discriminant of a polynomial f, as disc(f)
+        scope: T4/04-mordell
+      - meaning: the discriminant of an order O of an imaginary quadratic field, as disc(O)
+        scope: T4/10-complex-multiplication
+  - latex: '\operatorname{herdisc}(.)'
+    meaning: the hereditary discrepancy of a set system, the largest discrepancy of a restriction
+    concept: hereditary-discrepancy
+    volume: D4
+  - latex: '\operatorname{lindisc}(.)'
+    meaning: the linear discrepancy of a set system, the worst error of rounding a vector in [-1, 1]^n to signs
+    concept: hereditary-discrepancy
+    volume: D4
+  # A9 Lie Algebras, Chapter 3
+  - latex: 'L^{(i)}'
+    meaning: the i-th term of the derived series of a Lie algebra L, with L^(0) = L and L^(i+1) = [L^(i), L^(i)]
+    concept: lie-derived-series
+    volume: A9
+  - latex: 'L^{i}'
+    meaning: the i-th term of the lower central series of a Lie algebra L, with L^0 = L and L^{i+1} = [L, L^i]
+    concept: lie-lower-central-series
+    volume: A9
+  - latex: '\operatorname{Rad} L'
+    meaning: the radical of a Lie algebra L of finite dimension, its largest solvable ideal
+    concept: lie-radical
+    volume: A9

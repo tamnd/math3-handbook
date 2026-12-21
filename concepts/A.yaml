@@ -5877,3 +5877,168 @@
   home: A7/01-prime-spectrum/07-prsp-dimension
   prerequisites: [prime-chain]
   mathlib: Ideal.primeHeight
+- id: ring-localization
+  term:
+    en: localization of a ring
+    vi: địa phương hóa của một vành
+  forms:
+    en: [localizations of rings, localization at a prime ideal, localization at an element]
+    vi: [địa phương hóa tại một iđêan nguyên tố, địa phương hóa tại một phần tử]
+  home: A7/02-localization/01-lclz-opening
+  prerequisites: [multiplicative-set, ring-of-fractions]
+  mathlib: Localization
+- id: total-ring-of-fractions
+  term:
+    en: total ring of fractions
+    vi: vành các thương toàn phần
+  forms:
+    en: [total rings of fractions]
+    vi: [các vành thương toàn phần]
+  home: A7/02-localization/02-lclz-examples
+  prerequisites: [ring-localization]
+  mathlib: FractionRing
+- id: extended-ideal
+  term:
+    en: extended ideal
+    vi: iđêan mở rộng
+  forms:
+    en: [extended ideals, extension of an ideal]
+    vi: [mở rộng của một iđêan]
+  home: A7/02-localization/03-lclz-ideals
+  prerequisites: [ring-localization]
+  mathlib: Ideal.map
+- id: contracted-ideal
+  term:
+    en: contracted ideal
+    vi: iđêan co
+  forms:
+    en: [contracted ideals, contraction of an ideal]
+    vi: [co của một iđêan]
+  home: A7/02-localization/03-lclz-ideals
+  prerequisites: [ring-localization]
+  mathlib: Ideal.comap
+- id: local-property
+  term:
+    en: local property
+    vi: tính chất địa phương
+  forms:
+    en: [local properties]
+    vi: [các tính chất địa phương]
+  home: A7/02-localization/05-lclz-local
+  prerequisites: [ring-localization, localized-module]
+- id: module-annihilator
+  term:
+    en: annihilator of a module
+    vi: linh hóa tử của một môđun
+  forms:
+    en: [annihilators of modules]
+    vi: [các linh hóa tử của môđun]
+  home: A7/02-localization/06-lclz-support
+  prerequisites: [torsion-element]
+  mathlib: Module.annihilator
+- id: module-support
+  term:
+    en: support of a module
+    vi: giá của một môđun
+  forms:
+    en: [supports of modules]
+    vi: [các giá của môđun]
+  home: A7/02-localization/06-lclz-support
+  prerequisites: [localized-module, prime-spectrum]
+  mathlib: Module.support
+- id: residue-field-of-prime
+  term:
+    en: residue field of a prime ideal
+    vi: trường thặng dư của một iđêan nguyên tố
+  forms:
+    en: [residue fields of prime ideals]
+    vi: [các trường thặng dư của iđêan nguyên tố]
+  home: A7/02-localization/07-lclz-fibres
+  prerequisites: [ring-localization, local-ring]
+  mathlib: Ideal.ResidueField
+- id: ring-map-fibre
+  term:
+    en: fibre of a ring homomorphism
+    vi: thớ của một đồng cấu vành
+  forms:
+    en: [fibres of ring homomorphisms]
+    vi: [các thớ của đồng cấu vành]
+  home: A7/02-localization/07-lclz-fibres
+  prerequisites: [prime-spectrum, residue-field-of-prime]
+- id: lie-derived-series
+  term:
+    en: derived series of a Lie algebra
+    vi: dãy dẫn xuất của đại số Lie
+  home: A9/03-nilpotent-solvable/02-nsol-solvable
+  prerequisites: [derived-series]
+  mathlib: LieAlgebra.derivedSeries
+- id: solvable-lie-algebra
+  term:
+    en: solvable Lie algebra
+    vi: đại số Lie giải được
+  forms:
+    en: [solvable Lie algebras]
+    vi: [các đại số Lie giải được]
+  home: A9/03-nilpotent-solvable/02-nsol-solvable
+  prerequisites: [lie-derived-series, solvable-group]
+  mathlib: LieAlgebra.IsSolvable
+- id: lie-radical
+  term:
+    en: radical of a Lie algebra
+    vi: căn của đại số Lie
+  forms:
+    en: [solvable radical]
+    vi: [căn giải được]
+  home: A9/03-nilpotent-solvable/02-nsol-solvable
+  prerequisites: [solvable-lie-algebra]
+  mathlib: LieAlgebra.radical
+- id: lie-lower-central-series
+  term:
+    en: lower central series of an algebra
+    vi: dãy tâm dưới của đại số Lie
+  home: A9/03-nilpotent-solvable/03-nsol-nilpotent
+  prerequisites: [lower-central-series]
+  mathlib: LieModule.lowerCentralSeries
+- id: nilpotent-lie-algebra
+  term:
+    en: nilpotent Lie algebra
+    vi: đại số Lie lũy linh
+  forms:
+    en: [nilpotent Lie algebras]
+    vi: [các đại số Lie lũy linh]
+  home: A9/03-nilpotent-solvable/03-nsol-nilpotent
+  prerequisites: [lie-lower-central-series, nilpotent-group]
+  mathlib: LieRing.IsNilpotent
+- id: ad-nilpotent-element
+  term:
+    en: ad-nilpotent element
+    vi: phần tử ad-lũy linh
+  forms:
+    en: [ad-nilpotent, ad-nilpotent elements]
+    vi: [ad-lũy linh]
+  home: A9/03-nilpotent-solvable/03-nsol-nilpotent
+  prerequisites: [nilpotent-operator]
+- id: engel-theorem
+  term:
+    en: Engel's theorem
+    vi: định lý Engel
+  home: A9/03-nilpotent-solvable/04-nsol-engel
+  prerequisites: [nilpotent-lie-algebra, ad-nilpotent-element, flag]
+  mathlib: LieAlgebra.isNilpotent_iff_forall
+- id: lie-theorem-solvable
+  term:
+    en: Lie's theorem
+    vi: định lý Lie
+  home: A9/03-nilpotent-solvable/05-nsol-lie
+  prerequisites: [solvable-lie-algebra, eigenvector, triangularizable]
+  mathlib: LieModule.exists_nontrivial_weightSpace_of_isSolvable
+- id: semisimple-lie-algebra
+  term:
+    en: semisimple Lie algebra
+    vi: đại số Lie nửa đơn
+  forms:
+    en: [semisimple Lie algebras]
+    vi: [các đại số Lie nửa đơn]
+  home: A9/03-nilpotent-solvable/08-nsol-semisimple
+  prerequisites: [lie-radical]
+  mathlib: LieAlgebra.HasTrivialRadical

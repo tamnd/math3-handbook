@@ -39,7 +39,7 @@ The judgement $\Gamma \vdash M : A$ uses the sign $\vdash$ of F2, where $\Gamma 
 
 The condition $x \notin \operatorname{dom}(\Gamma)$ in ${\to}\mathrm{I}$ costs nothing, since terms are taken up to α-equivalence: the bound variable of $\lambda x{:}A.M$ can be renamed to a variable outside $\operatorname{dom}(\Gamma)$ before the rule is applied. So $x : o \vdash \lambda x{:}o \to o.x : (o \to o) \to o \to o$ is derived as the judgement for $\lambda x'{:}o \to o.x'$.
 
-@fig:stlc-rules sets out the three rules. Each rule has one form of term below the line, so the last rule of a derivation of $\Gamma \vdash M : A$ is fixed by the form of $M$. The rules are syntax-directed. This is what makes the checker of F4 an algorithm: to find the type of $M$, apply the one rule that fits $M$, and find the types of the parts of $M$ in the same way.
+@fig:stlc-rules sets out the three rules. Each rule has one form of term below the line, so the last rule of a derivation of $\Gamma \vdash M : A$ is fixed by the form of $M$. The rules are syntax-directed. This is what makes the checker of F4 an algorithm. To find the type of $M$, apply the one rule that fits $M$, and find the types of the parts of $M$ in the same way.
 
 ::: figure fig:stlc-rules {fig=f7-stlc-rules width=1.0}
 The three rules of the simply typed λ-calculus. Each box has the premises above the line and the conclusion below it. The form of the term in the conclusion, a variable, a $\lambda$ or an application, picks the rule; the type of the conclusion is built from the types of the premises.
@@ -47,7 +47,7 @@ The three rules of the simply typed λ-calculus. Each box has the premises above
 
 Here is the derivation of $\vdash \lambda f{:}o \to o.\lambda x{:}o.f(f x) : (o \to o) \to o \to o$, with $\Gamma$ for the context $f : o \to o, x : o$:
 $$ \dfrac{\dfrac{\dfrac{\dfrac{}{\Gamma \vdash f : o \to o}\ \mathrm{var} \qquad \dfrac{\dfrac{}{\Gamma \vdash f : o \to o}\ \mathrm{var} \quad \dfrac{}{\Gamma \vdash x : o}\ \mathrm{var}}{\Gamma \vdash f x : o}\ {\to}\mathrm{E}}{\Gamma \vdash f(f x) : o}\ {\to}\mathrm{E}}{f : o \to o \vdash \lambda x{:}o.f(f x) : o \to o}\ {\to}\mathrm{I}}{\vdash \lambda f{:}o \to o.\lambda x{:}o.f(f x) : (o \to o) \to o \to o}\ {\to}\mathrm{I} $$
-Read from the bottom, each step takes the one rule that fits the term: ${\to}\mathrm{I}$ twice for the two $\lambda$, which moves $f$ and $x$ into the context, then ${\to}\mathrm{E}$ for each application and var for each variable. The derivation has the shape of the tree of the term, as @fig:stlc-opening shows.
+Read from the bottom, each step takes the one rule that fits the term. The rule ${\to}\mathrm{I}$ is used twice for the two $\lambda$, which moves $f$ and $x$ into the context, then ${\to}\mathrm{E}$ for each application and var for each variable. The derivation has the shape of the tree of the term, as @fig:stlc-opening shows.
 
 ::: algorithm alg:stlc-check (Type checking in the style of Church)
 Input: a context $\Gamma$ and a term $M$ in the style of Church. Output: a derivation of $\Gamma \vdash M : A$ for some $A$, or the rule that fails.
@@ -120,7 +120,7 @@ In the style of Church a term carries the types of its bound variables, and @pro
 @fig:stlc-church-curry shows one term in both styles. The Curry-style term has the type $\alpha \to \beta \to \alpha$, with type variables, and every type that it has is of the form $A \to B \to A$. Lean works in the style of Church: in `fun (x : Nat) => x` the type of the bound variable is part of the term. But Lean also lets the user leave the type out, as in `fun x => x + 1`, and then the elaborator finds the type, as @sec:stlc-inference does for Curry-style terms. Chapter 5 adds the types $\forall \alpha.\,A$ that let one Church-style term stand for all the types $A \to A$ of the identity at once.
 
 ::: figure fig:stlc-church-curry {fig=f7-stlc-church-curry width=1.0}
-One term in two styles. Left, in the style of Church, $\lambda x{:}o.\lambda y{:}o \to o.x$ has exactly one type, $o \to (o \to o) \to o$. Right, its erasure $\lambda x.\lambda y.x$ in the style of Curry has the most general type $\alpha \to \beta \to \alpha$, its principal type in the sense of @sec:stlc-inference, and each of its types is obtained by putting types for $\alpha$ and $\beta$; the Church type on the left is the case $\alpha := o$, $\beta := o \to o$.
+One term in two styles. Left, in the style of Church, $\lambda x{:}o.\lambda y{:}o \to o.x$ has exactly one type, $o \to (o \to o) \to o$. Right, its erasure $\lambda x.\lambda y.x$ in the style of Curry has the most general type $\alpha \to \beta \to \alpha$, its principal type in the sense of @sec:stlc-inference. Each of its types is obtained by putting types for $\alpha$ and $\beta$. The Church type on the left is the case $\alpha := o$, $\beta := o \to o$.
 :::
 
 ## Products and sums

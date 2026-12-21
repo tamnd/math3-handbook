@@ -14,7 +14,7 @@ for x in (-3, 0, 2, 3, 5):
 
 @figure("s17-rfn-bottom", size=(4.0, 3.2), aspect="auto", alt="The graph of x^2/(x - 1) with the dotted lines x = 1, y = x + 1 and y = 4. The left branch has its highest point at the origin, where it touches the x-axis. The right branch has its lowest point at (2, 4), where the dotted line y = 4 touches it.")
 def bottom(a):
-    a.axes(-4, 6, -8, 11, xticks=[-2, 1, 2, 4], yticks=[-5, 4], xticklabels=["-2", "", "2", "4"], yticklabels=["-5", ""])
+    a.axes(-4, 6, -8, 11, xticks=[-2, 1, 2, 4], yticks=[-5, 4], xticklabels=["-2", "", "2", "4"], yticklabels=["-5", ""], halo=True)
     a.label((1, 0), "1", pos="below right", size="footnotesize", gap=2.6)
     a.label((0, 4), "4", pos="left", size="footnotesize", gap=2.6, halo=True)
     a.segment((1, -8), (1, 11), dash="dotted")
