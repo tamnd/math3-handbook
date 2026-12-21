@@ -5057,3 +5057,86 @@
     vi: [biểu diễn một chiều]
   home: A8/01-representations-modules/06-rgal-invariants
   prerequisites: [group-representation, group-homomorphism, abelianization]
+- id: group-character
+  term:
+    en: character of a representation
+    vi: đặc trưng của biểu diễn
+  forms:
+    en: [character, characters, characters of representations]
+    vi: [đặc trưng, các đặc trưng]
+  home: A8/03-characters-orthogonality/01-chor-opening
+  prerequisites: [group-representation, trace]
+  mathlib: Representation.character
+- id: irreducible-character
+  term:
+    en: irreducible character
+    vi: đặc trưng bất khả quy
+  forms:
+    en: [irreducible characters]
+    vi: [các đặc trưng bất khả quy]
+  home: A8/03-characters-orthogonality/01-chor-opening
+  prerequisites: [group-character, irreducible-representation]
+- id: class-function
+  term:
+    en: class function
+    vi: hàm lớp
+  forms:
+    en: [class functions]
+    vi: [các hàm lớp]
+  home: A8/03-characters-orthogonality/02-chor-constructions
+  prerequisites: [conjugacy-class, group-character]
+- id: character-inner-product
+  term:
+    en: inner product of characters
+    vi: tích trong của các đặc trưng
+  forms:
+    en: [inner product of class functions, inner products of characters]
+    vi: [tích trong của các hàm lớp]
+  home: A8/03-characters-orthogonality/03-chor-orthogonality
+  prerequisites: [class-function, hermitian-inner-product]
+- id: orthogonality-relations
+  term:
+    en: orthogonality relations
+    vi: hệ thức trực giao
+  forms:
+    en: [first orthogonality relation, row orthogonality]
+    vi: [các hệ thức trực giao]
+  home: A8/03-characters-orthogonality/03-chor-orthogonality
+  prerequisites: [character-inner-product, irreducible-character, schur-lemma]
+  mathlib: FDRep.char_orthonormal
+- id: regular-character
+  term:
+    en: regular character
+    vi: đặc trưng chính quy
+  forms:
+    en: [regular characters]
+    vi: [các đặc trưng chính quy]
+  home: A8/03-characters-orthogonality/04-chor-decompose
+  prerequisites: [regular-representation, group-character]
+- id: class-sum
+  term:
+    en: class sum
+    vi: tổng lớp
+  forms:
+    en: [class sums]
+    vi: [các tổng lớp]
+  home: A8/03-characters-orthogonality/06-chor-centre
+  prerequisites: [conjugacy-class, group-algebra]
+- id: central-character
+  term:
+    en: central character
+    vi: đặc trưng trung tâm
+  forms:
+    en: [central characters]
+    vi: [các đặc trưng trung tâm]
+  home: A8/03-characters-orthogonality/06-chor-centre
+  prerequisites: [class-sum, irreducible-character, schur-lemma]
+- id: virtual-character
+  term:
+    en: virtual character
+    vi: đặc trưng ảo
+  forms:
+    en: [virtual characters, generalized character, generalized characters]
+    vi: [các đặc trưng ảo]
+  home: A8/03-characters-orthogonality/07-chor-virtual
+  prerequisites: [group-character, irreducible-character]
