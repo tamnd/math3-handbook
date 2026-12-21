@@ -16,7 +16,7 @@ title: Summary
 | --- | --- | --- |
 | $\mu_n$, $e_n$ | the nonzero eigenvalues of a compact self-adjoint operator and orthonormal eigenvectors | @sec:cst-theorem |
 | $R_T(x)$ | the Rayleigh quotient $\langle x, T x \rangle / \langle x, x \rangle$ | @sec:cst-min-max |
-| $\mu_n^+$, $e_n^+$ | the positive eigenvalues in decreasing order and their eigenvectors | @sec:cst-min-max |
+| $\mu_n^{+}$, $e_n^+$ | the positive eigenvalues in decreasing order and their eigenvectors | @sec:cst-min-max |
 | $f(T)$ | a function of a compact self-adjoint operator | @sec:cst-functions |
 | $s_n(T)$ | the singular values of a compact operator | @sec:cst-functions |
 | $\tilde e_n$ | the vectors $T e_n / s_n$ of the Schmidt expansion | @sec:cst-functions |
