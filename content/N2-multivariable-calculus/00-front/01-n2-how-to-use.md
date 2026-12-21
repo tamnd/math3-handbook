@@ -43,7 +43,7 @@ Each chapter has the same parts.
 1. A figure and a problem that the chapter solves.
 2. Goals: what you can do after the chapter.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
-4. The sections. Each section gives definitions, theorems with full proofs, and examples The book has $100$ sections, $155$ worked examples and $139$ figures. A box with the name "Pitfall" names an error that is easy to make, such as the belief that a function with all its partial derivatives at a point is continuous there.
+4. The sections. Each section gives definitions, theorems with full proofs, and examples. The book has $100$ sections, $155$ worked examples and $139$ figures. A box with the name "Pitfall" names an error that is easy to make, such as the belief that a function with all its partial derivatives at a point is continuous there.
 5. Algorithms. Six algorithms are written in pseudocode and as programs in the language Go. They are arc length in Section 3.2, gradient descent in Section 7.7, and Newton's method in $\mathbb{R}^n$ in Section 8.7. Then come two methods to compute multiple integrals in Section 10.7, and the shoelace formula in Section 13.5. The programs are in the folder `examples/N2` of the source of the book, in nine packages with tests that check the numbers of the text.
 6. Boxes with the name "In Lean". Some theorems of the book are also proved in Lean, a computer program that checks every step of a proof. The box gives the name of the theorem in Lean and its statement as Lean reads it. Each chapter has such boxes, $84$ in all. You can skip these boxes. F1, Chapter 12 teaches how to read them.
 7. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
