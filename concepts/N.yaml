@@ -8183,10 +8183,10 @@
 - id: approximate-eigenvalue
   term:
     en: approximate eigenvalue
-    vi: giá trị riêng xấp xỉ
+    vi: trị riêng xấp xỉ
   forms:
     en: [approximate eigenvalues, approximate eigenvector, approximate eigenvectors]
-    vi: [các giá trị riêng xấp xỉ, vectơ riêng xấp xỉ, các vectơ riêng xấp xỉ]
+    vi: [các trị riêng xấp xỉ, vectơ riêng xấp xỉ, các vectơ riêng xấp xỉ]
   home: N7/08-spectrum/03-sptr-spectrum
   prerequisites: [spectrum-of-operator, bounded-below]
   mathlib: none

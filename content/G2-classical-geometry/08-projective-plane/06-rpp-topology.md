@@ -34,13 +34,13 @@ Two lines do separate $\mathbb{RP}^2$. For the lines $z = 0$ and $x = 0$, the co
 
 ## The Möbius band
 
-Take the band $|y| \le \frac{1}{2}$ in the disc, around the diameter $y = 0$. Its ends are two arcs of the boundary circle, and the gluing $(x, y) \mapsto (-x, -y)$ maps one end onto the other with a half turn. A strip whose ends are glued with a half turn is a Möbius band. August Ferdinand Möbius described this surface with one side in 1865 [@mobius1865].
+Take the band $|y| \le \frac{1}{2}$ in the disc, around the diameter $y = 0$. Its ends are two arcs of the boundary circle, and the gluing $(x, y) \mapsto (-x, -y)$ maps one end onto the other with a half turn. A strip whose ends are glued with a half turn is a Möbius band.
 
 So each line of $\mathbb{RP}^2$ has a neighbourhood that is a Möbius band. Walk once along the line $y = 0$ with a small arrow pointing to the side $y > 0$. When you come back, the arrow points to the side $y < 0$. So the line has only one side, which explains @prop:rpp-line-not-separating again. A surface that holds a Möbius band is not orientable, so $\mathbb{RP}^2$ is not orientable. The rest of the disc is the two caps $|y| \ge \frac{1}{2}$, and the gluing joins them along their boundary arcs into one disc. So $\mathbb{RP}^2$ is a Möbius band and a disc glued along their boundary circles.
 
 ## A conic and its inside
 
-The conic $x^2 + y^2 = z^2$ is the unit circle in the chart $z \ne 0$. It misses the line $z = 0$. Its inside, the points with $x^2 + y^2 < z^2$, is an open disc of the chart. Its outside, the points with $x^2 + y^2 > z^2$, holds the whole line $z = 0$, and it is a Möbius band. So a conic does separate $\mathbb{RP}^2$, but its two sides have different shapes. Chapter 9 shows that all nondegenerate real conics with a point look alike in $\mathbb{RP}^2$, so each of them has a disc inside and a Möbius band outside. The hyperbola and the parabola of the plane are such conics that meet the line at infinity.
+The conic $x^2 + y^2 = z^2$ is the unit circle in the chart $z \ne 0$. It misses the line $z = 0$. Its inside, the points with $x^2 + y^2 < z^2$, is an open disc of the chart. Its outside, the points with $x^2 + y^2 > z^2$, holds the whole line $z = 0$, and it is a Möbius band. So a conic does separate $\mathbb{RP}^2$, but its two sides have different shapes. Chapter 9 shows that all nondegenerate real conics with a point look alike in $\mathbb{RP}^2$, so each of them has a disc inside and a Möbius band outside.
 
 ::: check chk:rpp-topology
 1. In the disc model, which point is glued to the boundary point $(\frac{3}{5}, \frac{4}{5})$?

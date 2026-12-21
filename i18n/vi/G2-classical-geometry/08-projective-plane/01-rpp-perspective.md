@@ -1,7 +1,7 @@
 ---
 title: Hình vẽ phối cảnh
 source: content/G2-classical-geometry/08-projective-plane/01-rpp-perspective.md
-source_hash: "6863db64"
+source_hash: "81daa2a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Ta thêm các điểm tụ vào chính mặt phẳng. Nhắc lại từ @sec:hax
 Cho $A$ là một mặt phẳng afin. Một **điểm ở vô cực** của $A$ là một lớp các đường thẳng song song của $A$. **Đường thẳng ở vô cực** là tập mọi điểm ở vô cực. Mặt phẳng mở rộng $\bar{A}$ có các điểm là các điểm của $A$ và các điểm ở vô cực. Các đường thẳng của nó là đường thẳng ở vô cực và, với mỗi đường thẳng $\ell$ của $A$, tập $\bar{\ell}$ gồm các điểm của $\ell$ cùng với lớp của $\ell$.
 :::
 
-Vậy mỗi đường thẳng $\ell$ của $A$ nhận một điểm mới, phương của nó, và các đường thẳng song song nhận cùng một điểm mới. Hai đường thẳng $\bar{\ell}$ và $\bar{m}$ trước đây song song nay gặp nhau tại điểm chung ở vô cực của chúng. Hai đường thẳng đã gặp nhau tại một điểm của $A$ có các phương khác nhau, nên chúng vẫn gặp nhau tại đúng một điểm. Mỗi đường thẳng $\bar{\ell}$ gặp đường thẳng ở vô cực tại lớp của $\ell$. Trong $\bar{A}$, hai đường thẳng phân biệt bất kỳ gặp nhau tại đúng một điểm. Ta chứng minh điều này bằng các tiên đề trong @thm:rpp-affine-completion.
+Hai đường thẳng $\bar{\ell}$ và $\bar{m}$ trước đây song song nay gặp nhau tại điểm chung ở vô cực của chúng. Hai đường thẳng đã gặp nhau tại một điểm của $A$ thuộc các lớp khác nhau, nên chúng vẫn gặp nhau tại đúng một điểm. Mỗi đường thẳng $\bar{\ell}$ gặp đường thẳng ở vô cực tại lớp của $\ell$. Trong $\bar{A}$, hai đường thẳng phân biệt bất kỳ gặp nhau tại đúng một điểm. Ta chứng minh điều này bằng các tiên đề trong @thm:rpp-affine-completion.
 
 ::: example ex:rpp-slope (Điểm ở vô cực của một đường thẳng)
 Trong $\mathbb{R}^2$, một lớp đường thẳng song song được xác định bởi một hệ số góc $m$, hoặc bởi phương thẳng đứng. Các đường thẳng $y = 2x + 1$ và $y = 2x - 3$ có chung điểm ở vô cực với hệ số góc $2$. Đường thẳng ở vô cực của $\mathbb{R}^2$ có một điểm ứng với mỗi số thực $m$ và thêm một điểm cho các đường thẳng thẳng đứng.

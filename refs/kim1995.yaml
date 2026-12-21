@@ -1,0 +1,12 @@
+key: kim1995
+type: article
+authors: [Jeong Han Kim]
+title: The Ramsey number R(3, t) has order of magnitude t^2/log t
+journal: Random Structures & Algorithms
+volume: 7
+number: 3
+year: 1995
+pages: 173-207
+doi: 10.1002/rsa.3240070302
+open: false
+note: Proves R(3, t) >= c t^2/log t by a semi-random construction that builds a triangle-free graph in many small random steps, the right order of magnitude.

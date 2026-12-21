@@ -1,7 +1,7 @@
 ---
 title: Nhắc lại về không gian xác suất
 source: content/P3-probability-theory/01-measure-foundations/02-pspace-recall.md
-source_hash: "d4e47fe3"
+source_hash: "4dc964ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,11 +14,11 @@ $$ \mathbb{P}(\{1, 2\}) = \mathbb{Q}(\{1, 2\}) = \tfrac12 , \qquad \mathbb{P}(\{
 trong khi $\mathbb{P}(\{1\}) = \frac14$ và $\mathbb{Q}(\{1\}) = \frac12$. Hai xác suất trùng nhau trên một họ sinh ra σ-đại số, nhưng chúng khác nhau.
 :::
 
-Họ $\{ \{1, 2\}, \{1, 3\} \}$ không đóng với phép giao, và đó chính là chỗ hỏng. Các nửa đường thẳng thì đóng với phép giao, vì $(-\infty, x] \cap (-\infty, y] = (-\infty, \min(x, y)]$. Mục này nhắc lại các kết quả của N6 biến nhận xét đó thành một chứng minh. Trước hết, mục này nhắc lại chính không gian xác suất, cùng với các biến cố không đáng kể của nó.
+Họ $\{ \{1, 2\}, \{1, 3\} \}$ không đóng với phép giao, và đó chính là chỗ hỏng. Các nửa đường thẳng thì đóng với phép giao, vì $(-\infty, x] \cap (-\infty, y] = (-\infty, \min(x, y)]$. Mục này nhắc lại các kết quả của N6 biến nhận xét đó thành một chứng minh.
 
 ## Không gian xác suất và biến cố không đáng kể
 
-Một không gian xác suất $(\Omega, \mathcal{F}, \mathbb{P})$ gồm một tập $\Omega$, một [[sigma-algebra]] $\mathcal{F}$ các tập con của $\Omega$ và một hàm cộng tính đếm được $\mathbb{P} \colon \mathcal{F} \to [0, 1]$ với $\mathbb{P}(\Omega) = 1$ (P1, @def:probability-space). Theo ngôn ngữ của N6, đó là một không gian độ đo có tổng khối lượng $1$. Mọi kết quả của N6 về không gian độ đo đều áp dụng được cho nó, và cuốn sách gọi chúng theo tên khi dùng.
+Một không gian xác suất $(\Omega, \mathcal{F}, \mathbb{P})$ gồm một tập $\Omega$, một [[sigma-algebra]] $\mathcal{F}$ các tập con của $\Omega$ và một hàm cộng tính đếm được $\mathbb{P} \colon \mathcal{F} \to [0, 1]$ với $\mathbb{P}(\Omega) = 1$ (P1, @def:probability-space). Theo ngôn ngữ của N6, đó là một không gian độ đo có tổng khối lượng $1$.
 
 Một biến cố $N$ với $\mathbb{P}(N) = 0$ là một *biến cố không đáng kể*. Một tính chất của các kết quả đúng *hầu chắc chắn*, viết tắt là h.c.c., nếu tập các kết quả mà tại đó tính chất không đúng được chứa trong một biến cố không đáng kể. Đây là khái niệm “hầu khắp nơi” của N6, và của N3 với độ đo Lebesgue ([[almost-everywhere]]), nói theo ngôn ngữ xác suất. Trong @ex:pspace-first-head-even, mặt ngửa xuất hiện hầu chắc chắn: dãy toàn số không là kết quả duy nhất không có mặt ngửa, và nó là một biến cố không đáng kể.
 
@@ -42,13 +42,13 @@ Nếu $A \cup M = A' \cup M'$, với $M \subseteq N$ và $M' \subseteq N'$, thì
 Một tập $\bar{\mathbb{P}}$-không đáng kể $A \cup M$ có $\mathbb{P}(A) = 0$, nên nó nằm trong biến cố không đáng kể $A \cup N$, và các tập con của nó thuộc $\mathcal{N}$. Mọi mở rộng $\mathbb{Q}$ của $\mathbb{P}$ đều có $\mathbb{P}(A) \le \mathbb{Q}(A \cup M) \le \mathbb{P}(A \cup N) = \mathbb{P}(A)$. Điều này chứng minh phần 3.
 :::
 
-Bổ sung đầy đủ của các tập Borel của $[0, 1]$ theo $\lambda$ là σ-đại số các tập đo được Lebesgue. Nó lớn hơn nhiều. Vì [[cantor-set]] $K$ có độ đo $0$ và có nhiều điểm như $[0, 1]$, nó có $2^{\mathfrak{c}}$ tập con, và tất cả các tập con đó đều đo được Lebesgue. Chỉ có $\mathfrak{c}$ tập Borel, nên phần lớn các tập con của $K$ không phải là tập Borel. Phần lớn cuốn sách làm việc trên một không gian có thể đầy đủ hoặc không. Các kết quả không thay đổi, vì một biến cố và phiên bản của nó trong bổ sung đầy đủ chỉ sai khác nhau một tập không đáng kể. Chương 13 cần một không gian đầy đủ ở một chỗ, và sẽ nói rõ điều đó tại chỗ ấy.
+Bổ sung đầy đủ của các tập Borel của $[0, 1]$ theo $\lambda$ là σ-đại số các tập đo được Lebesgue. Phần lớn cuốn sách làm việc trên một không gian có thể đầy đủ hoặc không. Các kết quả không thay đổi, vì một biến cố và phiên bản của nó trong bổ sung đầy đủ chỉ sai khác nhau một tập không đáng kể. Chương 13 cần một không gian đầy đủ ở một chỗ, và sẽ nói rõ điều đó tại chỗ ấy.
 
 ## Định lý π-λ
 
 Một họ $\mathcal{P}$ các tập con của $\Omega$ là một *π-hệ* nếu nó đóng với phép giao hữu hạn. Một họ $\mathcal{L}$ là một *λ-hệ*, hay hệ Dynkin, nếu nó chứa $\Omega$, chứa $B \setminus A$ mỗi khi nó chứa các tập $A \subseteq B$, và chứa hợp của mỗi dãy tăng các tập của nó. Hai thuật ngữ này lấy từ N6, Mục 2.5, và định lý π-λ của N6 (@thm:salg-pi-lambda) nối chúng với nhau: nếu một λ-hệ chứa một π-hệ $\mathcal{P}$ thì nó chứa σ-đại số $\sigma(\mathcal{P})$ sinh bởi $\mathcal{P}$.
 
-Hai xác suất cho ta ngay một λ-hệ: các biến cố mà trên đó chúng trùng nhau. Các quy tắc cho $B \setminus A$ và cho hợp tăng chính là quy tắc $\mathbb{P}(B \setminus A) = \mathbb{P}(B) - \mathbb{P}(A)$ và tính liên tục của xác suất (P1, @thm:continuity-of-probability). Đó là toàn bộ chứng minh của định lý tiếp theo, dạng của N6, @thm:salg-uniqueness mà cuốn sách dùng.
+Định lý tiếp theo là dạng của N6, @thm:salg-uniqueness mà cuốn sách dùng.
 
 ::: theorem thm:pspace-law-unique (Một xác suất được xác định bởi giá trị trên một π-hệ)
 Cho $\mu$ và $\nu$ là các xác suất trên một không gian đo được $(E, \mathcal{E})$, và cho $\mathcal{P}$ là một π-hệ với $\sigma(\mathcal{P}) = \mathcal{E}$. Nếu $\mu(A) = \nu(A)$ với mọi $A \in \mathcal{P}$ thì $\mu = \nu$ trên $\mathcal{E}$. Nói riêng:
@@ -64,7 +64,7 @@ Cho $\mu$ và $\nu$ là các xác suất trên một không gian đo được $(
 Với phần 1, các nửa đường thẳng $(-\infty, x]$ cùng với $\emptyset$ tạo thành một π-hệ. Chúng sinh ra các tập Borel của $\mathbb{R}$: từ chúng ta được $(a, b] = (-\infty, b] \setminus (-\infty, a]$, khoảng mở $(a, b)$ là hợp của các $(a, b - \frac1k]$, và mỗi tập mở là một hợp đếm được các khoảng mở có đầu mút hữu tỉ. Phần 2 cũng vậy, với các tập $(-\infty, x_1] \times \cdots \times (-\infty, x_n]$, đóng với phép giao bằng cách lấy $x_i$ nhỏ hơn ở mỗi tọa độ. Với phần 3, các tập trụ của @eq:pspace-cylinder cùng với $\emptyset$ tạo thành một π-hệ, vì hai tập trụ hoặc rời nhau hoặc lồng nhau, và theo định nghĩa chúng sinh ra σ-đại số tích.
 :::
 
-Chứng minh không dùng việc các độ đo có khối lượng $1$, mà chỉ dùng việc chúng hữu hạn và trùng nhau trên $E$. @exr:pspace-intervals yêu cầu dạng với các khoảng $(a, b]$. Định lý này là lý do một xác suất thường chỉ được cho trên một họ nhỏ các tập. Hàm phân phối, hàm phân phối đồng thời và xác suất của các tập trụ là những họ như vậy.
+Chứng minh không dùng việc các độ đo có khối lượng $1$, mà chỉ dùng việc chúng hữu hạn và trùng nhau trên $E$. @exr:pspace-intervals yêu cầu dạng với các khoảng $(a, b]$.
 
 ::: example ex:pspace-law-from-halflines (Một phân phối xác định từ các nửa đường thẳng)
 Cho $U$ có phân phối đều trên $(0, 1)$, và đặt $X = -\ln U$. Khi đó $\mathbb{P}(X \le x) = \mathbb{P}(U \ge e^{-x}) = 1 - e^{-x}$ với $x \ge 0$, và bằng $0$ với $x < 0$. Đây là hàm phân phối của phân phối mũ với cường độ $1$. Theo @thm:pspace-law-unique, phân phối của $X$ là phân phối mũ trên mọi tập Borel, chứ không chỉ trên các nửa đường thẳng. Chẳng hạn $\mathbb{P}(X \in \mathbb{Q}) = 0$, và $\mathbb{P}(X \in K) = \int_K e^{-x} \, dx$ với tập Cantor $K$, giá trị này bằng $0$. Không tập nào trong hai tập đó là một nửa đường thẳng hay một hợp hữu hạn các khoảng, vậy mà định lý vẫn cho ta xác suất của chúng.

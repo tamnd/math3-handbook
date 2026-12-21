@@ -1900,6 +1900,27 @@ N7 Chapter 7 (weak and weak-star topologies and the Banach-Alaoglu theorem) chos
 | the sum telescopes; diagonal sequence | tổng thu gọn lại; dãy đường chéo |
 | characters of a commutative Banach algebra; locally convex spaces | các đặc trưng của một đại số Banach giao hoán; các không gian lồi địa phương |
 
+N7 Chapter 8 (adjoints and the spectrum of a bounded operator) chose these words. The registry gives toán tử liên hợp trong không gian Hilbert, toán tử liên hợp trong không gian Banach, phổ của toán tử, tập giải, giải thức của toán tử, phổ điểm, phổ liên tục, phổ dư, trị riêng xấp xỉ (forms: vectơ riêng xấp xỉ), miền giá trị số của toán tử, công thức bán kính phổ (form: công thức Gelfand) and định lý ánh xạ phổ. This pull request changes the new registry word “giá trị riêng xấp xỉ” to “trị riêng xấp xỉ”, the word of section 2 and N7 Chapters 1 to 7.
+
+| English | Vietnamese |
+|---|---|
+| resolvent identity; Neumann series bound | đẳng thức giải thức; cận của chuỗi Neumann |
+| adjoint of a linear map (A2); adjoint of a matrix | ánh xạ liên hợp; ma trận liên hợp |
+| Riesz vector; inner product space | vectơ Riesz; không gian tích trong |
+| unitarily equivalent; two-sided sequence; weights | tương đương unita; dãy hai phía; trọng số |
+| block upper triangular; diagonal entry | tam giác trên theo khối; phần tử đường chéo |
+| level curves; mean (of $h$ on a circle) | các đường mức; giá trị trung bình |
+| Hardy space; Blaschke product; inner function; radial limits | không gian Hardy; tích Blaschke; hàm trong; giới hạn theo bán kính |
+| zeros (of a function); boundary point; unit circle; open unit disc | không điểm; điểm biên; đường tròn đơn vị; đĩa đơn vị mở |
+| extends to (holomorphic); invariant under $S$ | thác triển thành; bất biến đối với $S$ |
+| left inverse; right inverse; identity map | nghịch đảo trái; nghịch đảo phải; ánh xạ đồng nhất |
+| complex Banach algebra with a unit; normed ring; C*-algebra | đại số Banach phức có đơn vị; vành định chuẩn; C*-đại số |
+| spectral theorem; Wiener's lemma; Gelfand's formula | định lý phổ; bổ đề Wiener; công thức Gelfand |
+| “the shift $c I$” (adding $c I$) | việc cộng thêm $c I$ (to keep phép dịch for $S$) |
+| locate (the spectrum) | định vị, khoanh vùng |
+| up to rounding; discretize | sai khác một sai số làm tròn; rời rạc hóa |
+| minor axis; filled ellipse; flat (ellipse) | trục nhỏ; hình elip đặc; suy biến |
+
 ### 5.10 Probabilistic method (D4)
 
 The vi text of the D4 front and back matter chose these words, with the P1, P3, D3 and F2 words where they exist. The D4 chapters will make many of these words concepts, and then the registry term rules.
@@ -2002,6 +2023,21 @@ D4 Chapter 4 (random graphs G(n, p)) chose these words. The registry gives đồ
 | geometric skips; non-edges; closed under isomorphism | các bước nhảy hình học; các cặp không phải là cạnh; đóng với phép đẳng cấu |
 | witness; back and forth method; local obstacle | nhân chứng; phương pháp tiến lùi; vật cản địa phương |
 | union-find | union-find (kept in English) |
+
+D4 Chapter 5 (the Lovász local lemma) chose these words. The registry gives đồ thị phụ thuộc của các biến cố, bổ đề địa phương Lovász, thuật toán Moser-Tardos (thuật toán lấy mẫu lại), độc lập toàn phần, mệnh đề tuyển (mệnh đề in prose), literal, dạng chuẩn hội, phép gán chân trị, thỏa được, chỉ số sắc số danh sách and bậc ra. The figure sidecar of d4-lll-ramsey now says mômen, as the registry does.
+
+| English | Vietnamese |
+|---|---|
+| bad event; good point; weight (of an event) | biến cố xấu; điểm tốt; trọng số |
+| symmetric local lemma; lopsided local lemma; Shearer's bound | bổ đề địa phương đối xứng; bổ đề địa phương lệch; cận của Shearer |
+| negative dependence; near (events); neighbor (in a dependency graph) | phụ thuộc âm; gần nhau; đỉnh kề |
+| resampling; log (of a run); witness tree; proper tree | lấy mẫu lại; nhật ký; cây chứng kiến; cây hợp lệ |
+| setting (of the algorithm); run (of the algorithm) | khung cảnh; lần chạy |
+| ring of blocks; violated clause; assignment | vòng các khối; mệnh đề bị vi phạm; phép gán |
+| list assignment; L-coloring; clash | phép gán danh sách; $L$-tô màu; xung đột |
+| out-neighbor; in-neighbor; even cycle | đỉnh ra kề; đỉnh vào kề; chu trình chẵn |
+| arithmetic progression; van der Waerden number | cấp số cộng; số van der Waerden |
+| Latin transversal; semi-random method; backtracking search | tập ngang Latinh; phương pháp nửa ngẫu nhiên; tìm kiếm quay lui |
 
 ### 5.11 Type theory (F7)
 

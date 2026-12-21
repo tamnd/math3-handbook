@@ -15,7 +15,7 @@ An **isometry** is an isometric embedding that is onto $Y$. When there is an iso
 
 An isometric embedding is injective: if $f(x) = f(x')$, then $d_X(x, x') = 0$, so $x = x'$. An isometry is thus a bijection, and its inverse is an isometry from $Y$ onto $X$. The composite of two isometric embeddings is an isometric embedding. Each property of a metric space that is stated in terms of the metric only, such as being bounded or the diameter of a set, is the same for two isometric spaces.
 
-An isometric embedding $f \colon X \to Y$ makes $X$ an isometric copy of the subspace $f(X)$ of $Y$. So a space that seems new is often a subspace of a known one up to isometry. By @exr:ms-kuratowski, each metric space is isometric to a subspace of a space $B(X)$ of bounded functions.
+An isometric embedding $f \colon X \to Y$ makes $X$ an isometric copy of the subspace $f(X)$ of $Y$. By @exr:ms-kuratowski, each metric space is isometric to a subspace of a space $B(X)$ of bounded functions.
 
 ## The isometries of the line
 
@@ -67,7 +67,7 @@ The comparison holds for any two numbers $a, b \ge 0$, as in @eq:ms-plane-compar
 ::: lean prop:ms-product-metric
 :::
 
-The product with any of the three metrics makes the maps $x \mapsto (x, y_0)$ isometric embeddings of $X$ in $X \times Y$, for each fixed $y_0 \in Y$. For $X = Y = \mathbb{R}$ the three product metrics are the metrics $d_1$, $d_2$ and $d_\infty$ of the plane. The construction extends to $n$ factors with the same formulas, $\sum a_i$, $(\sum a_i^2)^{1/2}$ and $\max a_i$, and the comparison becomes $d_\infty \le d_2 \le d_1 \le n\, d_\infty$.
+The product with any of the three metrics makes the maps $x \mapsto (x, y_0)$ isometric embeddings of $X$ in $X \times Y$, for each fixed $y_0 \in Y$. The construction extends to $n$ factors with the same formulas, $\sum a_i$, $(\sum a_i^2)^{1/2}$ and $\max a_i$, and the comparison becomes $d_\infty \le d_2 \le d_1 \le n\, d_\infty$.
 
 ## Metrics with the same balls up to a factor
 

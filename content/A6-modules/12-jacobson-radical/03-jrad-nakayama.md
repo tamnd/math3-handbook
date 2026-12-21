@@ -4,7 +4,7 @@ title: Nakayama's lemma
 
 ## The lemma
 
-For a two-sided ideal $I$ and a left module $M$, the set $IM$ of finite sums $\sum a_i m_i$ with $a_i \in I$ is a submodule (@sec:lmod-carry-over). The lemma says that $J(R)M$ is smaller than $M$ when $M \neq 0$ is finitely generated.
+For a two-sided ideal $I$ and a left module $M$, the set $IM$ of finite sums $\sum a_i m_i$ with $a_i \in I$ is a submodule (@sec:lmod-carry-over).
 
 ::: theorem thm:jrad-nakayama (Nakayama's lemma)
 Let $M$ be a finitely generated left $R$-module, and $J = J(R)$.

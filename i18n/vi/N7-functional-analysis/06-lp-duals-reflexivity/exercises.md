@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N7-functional-analysis/06-lp-duals-reflexivity/exercises.md
-source_hash: "ee337e21"
+source_hash: "6a618779"
 translator: agent
 reviewed_by: ""
 ---
@@ -160,7 +160,7 @@ Cho $0 < p < 1$, và cho $L^p[0, 1]$ là không gian các lớp hàm đo đượ
 :::
 
 ::: exercise exr:refl-riesz1910 {level=4 source=riesz1910}
-Riesz tìm ra đối ngẫu của $L^p[a, b]$ năm 1910 bằng tích phân của một hàm và các hiệu của nó, không dùng độ đo [@riesz1910]. Bài tập này đi theo con đường của ông trên $[0, 1]$. Cho $1 < p < \infty$, cho $\varphi \in L^p[0, 1]^*$, và đặt $F(x) = \varphi(\mathbf{1}_{[0, x]})$.
+Riesz tìm ra đối ngẫu của $L^p[a, b]$ năm 1910 bằng tích phân của một hàm và các hiệu của nó, không dùng độ đo [@riesz1910]. Bài tập này đi theo con đường của ông trên $[0, 1]$. Cho $1 < p < \infty$, gọi $q$ là số mũ liên hợp của $p$, cho $\varphi \in L^p[0, 1]^*$, và đặt $F(x) = \varphi(\mathbf{1}_{[0, x]})$.
 
 1. Cho $0 = x_0 < x_1 < \dots < x_m = 1$, và đặt $\Delta F_i = F(x_i) - F(x_{i - 1})$ và $\Delta x_i = x_i - x_{i - 1}$. Chứng minh rằng
 $$ \sum_{i=1}^m \frac{|\Delta F_i|^q}{(\Delta x_i)^{q - 1}} \le \lVert \varphi \rVert^q . $$

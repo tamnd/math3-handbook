@@ -156,7 +156,7 @@ Let $0 < p < 1$, and let $L^p[0, 1]$ be the space of the classes of measurable $
 :::
 
 ::: exercise exr:refl-riesz1910 {level=4 source=riesz1910}
-Riesz found the dual of $L^p[a, b]$ in 1910 with the integral of a function and its differences, without measures [@riesz1910]. This exercise follows his route on $[0, 1]$. Let $1 < p < \infty$, let $\varphi \in L^p[0, 1]^*$, and let $F(x) = \varphi(\mathbf{1}_{[0, x]})$.
+Riesz found the dual of $L^p[a, b]$ in 1910 with the integral of a function and its differences, without measures [@riesz1910]. This exercise follows his route on $[0, 1]$. Let $1 < p < \infty$, let $q$ be the conjugate exponent of $p$, let $\varphi \in L^p[0, 1]^*$, and let $F(x) = \varphi(\mathbf{1}_{[0, x]})$.
 
 1. Let $0 = x_0 < x_1 < \dots < x_m = 1$, and let $\Delta F_i = F(x_i) - F(x_{i - 1})$ and $\Delta x_i = x_i - x_{i - 1}$. Show that
 $$ \sum_{i=1}^m \frac{|\Delta F_i|^q}{(\Delta x_i)^{q - 1}} \le \lVert \varphi \rVert^q . $$

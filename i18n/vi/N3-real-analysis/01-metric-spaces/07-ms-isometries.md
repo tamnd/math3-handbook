@@ -1,7 +1,7 @@
 ---
 title: Các ánh xạ giữ nguyên khoảng cách
 source: content/N3-real-analysis/01-metric-spaces/07-ms-isometries.md
-source_hash: "26c1a31f"
+source_hash: "c9a081f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Một **phép đẳng cự** là một phép nhúng đẳng cự lên $Y$. Khi c
 
 Một phép nhúng đẳng cự là đơn ánh: nếu $f(x) = f(x')$ thì $d_X(x, x') = 0$, nên $x = x'$. Do đó một phép đẳng cự là một song ánh, và ánh xạ ngược của nó là một phép đẳng cự từ $Y$ lên $X$. Hợp thành của hai phép nhúng đẳng cự là một phép nhúng đẳng cự. Mỗi tính chất của một không gian mêtric chỉ được phát biểu qua mêtric, như tính bị chặn hay đường kính của một tập, là như nhau với hai không gian đẳng cự.
 
-Một phép nhúng đẳng cự $f \colon X \to Y$ biến $X$ thành một bản sao đẳng cự của không gian con $f(X)$ của $Y$. Vì vậy một không gian có vẻ mới thường là một không gian con của một không gian đã biết, sai khác một phép đẳng cự. Theo @exr:ms-kuratowski, mỗi không gian mêtric đẳng cự với một không gian con của một không gian $B(X)$ các hàm bị chặn.
+Một phép nhúng đẳng cự $f \colon X \to Y$ biến $X$ thành một bản sao đẳng cự của không gian con $f(X)$ của $Y$. Theo @exr:ms-kuratowski, mỗi không gian mêtric đẳng cự với một không gian con của một không gian $B(X)$ các hàm bị chặn.
 
 ## Các phép đẳng cự của đường thẳng
 
@@ -71,7 +71,7 @@ Phép so sánh đúng với hai số bất kỳ $a, b \ge 0$, như trong @eq:ms-
 ::: lean prop:ms-product-metric
 :::
 
-Tích với bất kỳ mêtric nào trong ba mêtric trên làm cho các ánh xạ $x \mapsto (x, y_0)$ là các phép nhúng đẳng cự của $X$ vào $X \times Y$, với mỗi $y_0 \in Y$ cố định. Với $X = Y = \mathbb{R}$, ba mêtric tích là các mêtric $d_1$, $d_2$ và $d_\infty$ của mặt phẳng. Cách xây dựng mở rộng cho $n$ thừa số với cùng các công thức, $\sum a_i$, $(\sum a_i^2)^{1/2}$ và $\max a_i$, và phép so sánh trở thành $d_\infty \le d_2 \le d_1 \le n\, d_\infty$.
+Tích với bất kỳ mêtric nào trong ba mêtric trên làm cho các ánh xạ $x \mapsto (x, y_0)$ là các phép nhúng đẳng cự của $X$ vào $X \times Y$, với mỗi $y_0 \in Y$ cố định. Cách xây dựng mở rộng cho $n$ thừa số với cùng các công thức, $\sum a_i$, $(\sum a_i^2)^{1/2}$ và $\max a_i$, và phép so sánh trở thành $d_\infty \le d_2 \le d_1 \le n\, d_\infty$.
 
 ## Các mêtric có cùng hình cầu sai khác một hệ số
 

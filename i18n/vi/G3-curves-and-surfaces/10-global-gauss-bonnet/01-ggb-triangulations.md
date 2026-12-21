@@ -1,12 +1,12 @@
 ---
 title: Miền chính quy và phép tam giác phân
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/01-ggb-triangulations.md
-source_hash: "5887f978"
+source_hash: "d27763e6"
 translator: agent
 reviewed_by: ""
 ---
 
-Định lý Gauss-Bonnet địa phương đúng cho một miền đơn: một miền có một đường cong biên, nằm cùng phần bên trong của nó trong một bản đồ. Một mặt cầu không phải là một miền đơn, một dải quanh một mặt xuyến cũng không. Để xét chúng, ta cắt chúng thành các mảnh, mỗi mảnh là một miền đơn có ba góc. Mục này cho biết ta cắt những miền nào và một phép cắt thành tam giác là gì. Trong suốt chương, $S$ là một mặt đã định hướng, với ánh xạ Gauss $\mathbf{N}$.
+Định lý Gauss-Bonnet địa phương đúng cho một miền đơn: một miền có một đường cong biên, nằm cùng phần bên trong của nó trong một bản đồ. Một mặt cầu không phải là một miền đơn, một dải quanh một mặt xuyến cũng không. Để xét chúng, ta cắt chúng thành các mảnh, mỗi mảnh là một miền đơn có ba góc. Trong suốt chương, $S$ là một mặt đã định hướng, với ánh xạ Gauss $\mathbf{N}$.
 
 ## Miền chính quy
 
@@ -14,7 +14,7 @@ reviewed_by: ""
 Một **miền chính quy** của $S$ là một [[compact-set|tập compact]] $R \subseteq S$ có biên trong $S$ là hợp của hữu hạn đường cong đóng đơn rời nhau, mỗi đường là một đa giác cong (@def:lgb-curvilinear-polygon). Biên có thể rỗng.
 :::
 
-Một mặt compact là một miền chính quy có biên rỗng. Một miền đơn là một miền chính quy có một đường cong biên. Một dải đóng giữa hai vĩ tuyến của một mặt cầu là một miền chính quy có hai đường cong biên, và một mặt xuyến bỏ đi hai đĩa nhỏ cũng vậy. Một nửa mặt phẳng đóng không phải là một miền chính quy, vì nó không compact. Nửa mặt cầu trên đóng bỏ đi cực bắc cũng không: nó không compact, và biên của nó có một điểm không nằm trên đường cong nào.
+Một mặt compact là một miền chính quy có biên rỗng. Một miền đơn là một miền chính quy có một đường cong biên. Một dải đóng giữa hai vĩ tuyến của một mặt cầu là một miền chính quy có hai đường cong biên, và một mặt xuyến bỏ đi hai đĩa nhỏ cũng vậy. Một nửa mặt phẳng đóng không phải là một miền chính quy, vì nó không compact.
 
 Ta định hướng mỗi đường cong biên sao cho $R$ nằm bên trái nó, như trong @def:lgb-simple-region: tại mỗi điểm của một cạnh, vectơ $\mathbf{N} \times \boldsymbol{\alpha}'$ hướng vào trong $R$. Với định hướng này, các đường cong tạo thành [biên định hướng dương]{.idx} của $R$. Trên dải giữa hai vĩ tuyến của mặt cầu đơn vị, với pháp tuyến hướng ra ngoài, vĩ tuyến dưới chạy về phía đông và vĩ tuyến trên chạy về phía tây.
 
@@ -32,11 +32,11 @@ Một **phép tam giác phân** của một miền chính quy $R$ là một tậ
 Các đỉnh và các cạnh của phép tam giác phân là các đỉnh và các cạnh của các tam giác của nó. Ta viết $V$, $E$ và $F$ cho số đỉnh, số cạnh và số tam giác.
 :::
 
-Điều kiện 2 cấm một đỉnh của một tam giác nằm ở giữa một cạnh của tam giác khác, và cấm hai tam giác có hai cạnh chung. Điều kiện 3 nói rằng các tam giác khớp với nhau như các mặt của một khối đa diện kín, trừ dọc theo biên của $R$. Vì một tam giác nằm trong ảnh của một bản đồ, một phép tam giác phân của một mặt compact cần nhiều tam giác: một mặt cầu không phải là ảnh của một bản đồ, nên nó không phải là một tam giác.
+Điều kiện 2 cấm một đỉnh của một tam giác nằm ở giữa một cạnh của tam giác khác, và cấm hai tam giác có hai cạnh chung.
 
-Hai tam giác có một cạnh chung đi qua cạnh đó theo hai chiều ngược nhau, khi mỗi tam giác mang biên định hướng dương của nó. Mỗi tam giác nằm bên trái biên của nó, và hai tam giác nằm ở hai phía của cạnh, nên nhìn từ phía mà $\mathbf{N}$ hướng tới, một tam giác đi theo cạnh một chiều và tam giác kia đi theo chiều ngược lại. Đây là sự kiện mà toàn bộ chương dựa vào. @fig:ggb-proof trong @sec:ggb-theorem cho thấy điều này.
+Hai tam giác có một cạnh chung đi qua cạnh đó theo hai chiều ngược nhau, khi mỗi tam giác mang biên định hướng dương của nó. Mỗi tam giác nằm bên trái biên của nó, và hai tam giác nằm ở hai phía của cạnh, nên nhìn từ phía mà $\mathbf{N}$ hướng tới, một tam giác đi theo cạnh một chiều và tam giác kia đi theo chiều ngược lại. @fig:ggb-proof trong @sec:ggb-theorem cho thấy điều này.
 
-Câu hỏi đầu tiên là phép tam giác phân có tồn tại không. Chúng tồn tại, và có thể làm mịn tùy ý. Định lý được Radó chứng minh cho các mặt tôpô năm 1925 [@rado1925]. Với một miền chính quy của một mặt trơn, ta còn có thể đòi hỏi các cạnh là các đường cong trơn, như ta làm ở đây. Ta phát biểu định lý và không chứng minh.
+Phép tam giác phân tồn tại, và có thể làm mịn tùy ý. Định lý được Radó chứng minh cho các mặt tôpô năm 1925 [@rado1925]. Với một miền chính quy của một mặt trơn, ta còn có thể đòi hỏi các cạnh là các đường cong trơn, như ta làm ở đây. Ta phát biểu định lý và không chứng minh.
 
 ::: theorem thm:ggb-triangulations-exist (Sự tồn tại của phép tam giác phân)
 Cho $R$ là một miền chính quy của $S$, cho $\{W_j\}$ là một họ các tập mở của $S$ phủ $R$, và cho $P$ là một tập hữu hạn các điểm của $R$ không nằm trên biên của nó. Khi đó $R$ có một phép tam giác phân trong đó mỗi tam giác nằm trong một tập $W_j$ nào đó, mỗi đỉnh của một đường cong biên của $R$ là một đỉnh, và mỗi điểm của $P$ nằm bên trong một tam giác, không nằm trên cạnh nào.

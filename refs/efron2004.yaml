@@ -1,0 +1,12 @@
+key: efron2004
+type: article
+authors: [Bradley Efron, Trevor Hastie, Iain Johnstone, Robert Tibshirani]
+title: Least angle regression
+journal: The Annals of Statistics
+volume: 32
+number: 2
+year: 2004
+pages: 407-499
+doi: 10.1214/009053604000000067
+open: true
+note: Defines least angle regression, which moves the coefficients along the direction of equal angle with the active predictors, and shows that a small change of it gives the whole lasso path at the cost of one least squares fit. With discussion.

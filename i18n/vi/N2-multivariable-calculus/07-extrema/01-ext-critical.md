@@ -1,7 +1,7 @@
 ---
 title: Điểm tới hạn
 source: content/N2-multivariable-calculus/07-extrema/01-ext-critical.md
-source_hash: "8833178c"
+source_hash: "035ce7aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Nếu $f$ khả vi tại $\mathbf{a}$, mọi đạo hàm riêng đều tồn t�
 Cho $U \subseteq \mathbb{R}^n$ là tập mở, và cho $f \colon U \to \mathbb{R}$ khả vi tại $\mathbf{a} \in U$. Điểm $\mathbf{a}$ là một **điểm tới hạn** của $f$ khi $\nabla f(\mathbf{a}) = \mathbf{0}$. Khi đó giá trị $f(\mathbf{a})$ là một giá trị tới hạn của $f$.
 :::
 
-Vậy một điểm tại đó $f$ khả vi và có cực trị địa phương là một điểm tới hạn. Để tìm các điểm tới hạn, bạn giải hệ $n$ phương trình $\partial_1 f = 0, \dots, \partial_n f = 0$ với $n$ ẩn. Hệ này thường không tuyến tính, và không có phương pháp tổng quát. Hãy phân tích thành nhân tử khi có thể, và dùng một phương trình để khử một ẩn khỏi các phương trình còn lại.
+Để tìm các điểm tới hạn, bạn giải hệ $n$ phương trình $\partial_1 f = 0, \dots, \partial_n f = 0$ với $n$ ẩn. Hệ này thường không tuyến tính, và không có phương pháp tổng quát. Hãy phân tích thành nhân tử khi có thể, và dùng một phương trình để khử một ẩn khỏi các phương trình còn lại.
 
 ::: example ex:ext-four-critical (Bốn điểm tới hạn)
 Cho $f(x, y) = x^3 - 3x + y^3 - 3y$ trên $\mathbb{R}^2$. Khi đó
@@ -45,8 +45,6 @@ $$ f(1, 1) = -4, \qquad f(-1, -1) = 4, \qquad f(1, -1) = f(-1, 1) = 0 . $$
 
 Không điểm nào trong bốn điểm này là cực trị toàn cục: $f(x, 0) = x^3 - 3x$ dần tới $\infty$ khi $x \to \infty$ và dần tới $-\infty$ khi $x \to -\infty$.
 :::
-
-Các đường mức giúp phân biệt các loại điểm tới hạn. Gần một cực tiểu hay cực đại địa phương, chúng là những đường cong đóng nhỏ bao quanh điểm đó. Gần hai điểm còn lại, đường mức đi qua điểm đó tự cắt, và bốn miền giữa các nhánh của nó lần lượt nằm trên và dưới giá trị tới hạn.
 
 ::: example ex:ext-box (Chiếc hộp có diện tích bề mặt nhỏ nhất)
 Một chiếc hộp hở, không có nắp, có thể tích 32. Đáy của nó có kích thước $x$ nhân $y$, và chiều cao của nó là $z = 32/(xy)$. Diện tích của đáy và bốn mặt bên là

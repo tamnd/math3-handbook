@@ -2,7 +2,7 @@
 title: The p-adic distance
 ---
 
-On the line, two integers are close when their difference is small. Number theory often uses another notion: two integers are close when their difference is divisible by a high power of a fixed prime $p$. In base 10 the numbers 1984 and 3984 agree in their last three digits, since $10^3$ divides their difference. With a prime in place of 10, this idea gives a metric on the rational numbers that is unlike any of the earlier ones.
+On the line, two integers are close when their difference is small. Number theory often uses another notion: two integers are close when their difference is divisible by a high power of a fixed prime $p$. In base 10 the numbers 1984 and 3984 agree in their last three digits, since $10^3$ divides their difference. With a prime in place of 10, this idea gives a metric on the rational numbers.
 
 ## The p-adic valuation and absolute value
 
@@ -71,9 +71,9 @@ A metric space with an ultrametric is an **ultrametric space**.
 
 The ultrametric inequality implies the triangle inequality, since the maximum of two nonnegative numbers is at most their sum. The $p$-adic distance on $\mathbb{Q}$ is an ultrametric, and so is the discrete metric: if $x \ne z$, then $y$ differs from $x$ or from $z$, and the maximum on the right is 1. The usual distance on $\mathbb{R}$ is not, since $d(0, 2) = 2 > \max(d(0, 1), d(1, 2)) = 1$.
 
-The geometry of an ultrametric space is strange to the eye trained on the plane. In it each triangle is isosceles, with the two equal sides at least as long as the third. Indeed, let $x$, $y$ and $z$ be three points, and say $d(x, y) \ne d(y, z)$, with $d(x, y) < d(y, z)$. The ultrametric inequality gives $d(x, z) \le d(y, z)$. It also gives $d(y, z) \le \max(d(y, x), d(x, z))$, and the maximum cannot be $d(x, y)$, which is less than $d(y, z)$. So $d(y, z) \le d(x, z)$, and $d(x, z) = d(y, z)$. Two of the three sides are always equal, and the third is not longer.
+In an ultrametric space each triangle is isosceles, with the two equal sides at least as long as the third. Indeed, let $x$, $y$ and $z$ be three points, and say $d(x, y) \ne d(y, z)$, with $d(x, y) < d(y, z)$. The ultrametric inequality gives $d(x, z) \le d(y, z)$. It also gives $d(y, z) \le \max(d(y, x), d(x, z))$, and the maximum cannot be $d(x, y)$, which is less than $d(y, z)$. So $d(y, z) \le d(x, z)$, and $d(x, z) = d(y, z)$. Two of the three sides are always equal, and the third is not longer.
 
-The balls of an ultrametric space are stranger still. For a point $a$ of a metric space and $r > 0$, @sec:ms-balls calls the set $B(a, r) = \{x \in X : d(a, x) < r\}$ the open ball, and the set $\overline{B}(a, r)$ of the points with $d(a, x) \le r$ the closed ball, of radius $r$ about $a$.
+For a point $a$ of a metric space and $r > 0$, @sec:ms-balls calls the set $B(a, r) = \{x \in X : d(a, x) < r\}$ the open ball, and the set $\overline{B}(a, r)$ of the points with $d(a, x) \le r$ the closed ball, of radius $r$ about $a$.
 
 ::: theorem thm:ms-ultrametric-balls (Balls in an ultrametric space)
 Let $(X, d)$ be an ultrametric space.

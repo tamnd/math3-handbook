@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/P3-probability-theory/03-independence-zero-one/notes.md
-source_hash: "6db75bb6"
+source_hash: "ef96e7fc"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,11 +16,11 @@ Các bit độc lập đôi một tạo từ một vài bit ngẫu nhiên trở 
 
 ## Đi tiếp từ đây
 
-Chương 4 chứng minh luật mạnh số lớn trong trường hợp tổng quát và định lý ba chuỗi Kolmogorov, định lý này quyết định sự hội tụ của chuỗi ngẫu nhiên trong @ex:indep-sign-series. Các biến cố của chúng là biến cố đuôi, nên chương này nói rằng xác suất bằng $0$ hoặc $1$, còn Chương 4 nói là giá trị nào. Chương 9 định nghĩa kỳ vọng có điều kiện, và các luật 0-1 trở lại trong Chương 11 dưới dạng các định lý về martingale. Luật 0-1 Lévy nói rằng $\mathbb{P}(A \mid X_1, \ldots, X_n) \to \mathbf{1}_A$, và nó cho một chứng minh thứ hai của luật Kolmogorov. Chứng minh luật mạnh bằng martingale ngược dùng luật Hewitt-Savage để chỉ ra rằng giới hạn là một hằng số. Chương 13 phát biểu luật 0-1 Blumenthal cho chuyển động Brown, một luật 0-1 cho phần đầu của quỹ đạo. P4 chứng minh định lý mở rộng Kolmogorov.
+Chương 4 chứng minh luật mạnh số lớn trong trường hợp tổng quát và định lý ba chuỗi Kolmogorov, định lý này quyết định sự hội tụ của chuỗi ngẫu nhiên trong @ex:indep-sign-series. Chương 9 định nghĩa kỳ vọng có điều kiện, và các luật 0-1 trở lại trong Chương 11 dưới dạng các định lý về martingale. Luật 0-1 Lévy nói rằng $\mathbb{P}(A \mid X_1, \ldots, X_n) \to \mathbf{1}_A$, và nó cho một chứng minh thứ hai của luật Kolmogorov. Chứng minh luật mạnh bằng martingale ngược dùng luật Hewitt-Savage để chỉ ra rằng giới hạn là một hằng số. Chương 13 phát biểu luật 0-1 Blumenthal cho chuyển động Brown, một luật 0-1 cho phần đầu của quỹ đạo. P4 chứng minh định lý mở rộng Kolmogorov.
 
 ## Sách khác
 
-Rick Durrett (2019) trình bày tính độc lập, các bổ đề Borel và Cantelli, và cả hai luật 0-1 trong chương thứ hai và chương thứ tư của ông [@durrett2019, Sections 2.1, 2.3, 2.5 and 4.1]. Chuỗi mặt ngửa liên tiếp dài nhất là một trong các ví dụ của ông. David Williams (1991) trình bày ngắn gọn và rõ ràng bổ đề π-hệ, tính độc lập và luật Kolmogorov [@williams1991, Chapter 4]. Patrick Billingsley (1995) dựng các dãy vô hạn biến độc lập trên khoảng đơn vị và chứng minh cả hai bổ đề và luật 0-1 với nhiều ví dụ về chuỗi liên tiếp [@billingsley1995, Sections 4 and 5].
+Rick Durrett (2019) trình bày tính độc lập, các bổ đề Borel và Cantelli, và cả hai luật 0-1 trong chương thứ hai và chương thứ tư của ông [@durrett2019, Sections 2.1, 2.3, 2.5 and 4.1]. David Williams (1991) trình bày ngắn gọn và rõ ràng bổ đề π-hệ, tính độc lập và luật Kolmogorov [@williams1991, Chapter 4]. Patrick Billingsley (1995) dựng các dãy vô hạn biến độc lập trên khoảng đơn vị và chứng minh cả hai bổ đề và luật 0-1 với nhiều ví dụ về chuỗi liên tiếp [@billingsley1995, Sections 4 and 5].
 
 ## Lean
 

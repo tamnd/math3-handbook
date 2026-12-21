@@ -30,7 +30,7 @@ The theorem gives a short list of candidates for the local extrema. We give its 
 Let $U \subseteq \mathbb{R}^n$ be open, and let $f \colon U \to \mathbb{R}$ be differentiable at $\mathbf{a} \in U$. The point $\mathbf{a}$ is a **critical point** of $f$ when $\nabla f(\mathbf{a}) = \mathbf{0}$. The value $f(\mathbf{a})$ is then a critical value of $f$.
 :::
 
-So a point where $f$ is differentiable and has a local extremum is a critical point. To find the critical points, you solve the system of $n$ equations $\partial_1 f = 0, \dots, \partial_n f = 0$ in $n$ unknowns. The system is often not linear, and there is no general method. Factor where you can, and use one equation to remove one unknown from the others.
+To find the critical points, you solve the system of $n$ equations $\partial_1 f = 0, \dots, \partial_n f = 0$ in $n$ unknowns. The system is often not linear, and there is no general method. Factor where you can, and use one equation to remove one unknown from the others.
 
 ::: example ex:ext-four-critical (Four critical points)
 Let $f(x, y) = x^3 - 3x + y^3 - 3y$ on $\mathbb{R}^2$. Then
@@ -41,8 +41,6 @@ Here $f(x, y) = g(x) + g(y)$ with $g(t) = t^3 - 3t$, and $g$ has a local minimum
 
 None of the four points is a global extremum: $f(x, 0) = x^3 - 3x$ tends to $\infty$ as $x \to \infty$ and to $-\infty$ as $x \to -\infty$.
 :::
-
-The level curves tell the kinds of critical points apart. Near a local minimum or maximum they are small closed curves around the point. Near the other two points, the level curve through the point crosses itself, and the four regions between its branches lie alternately above and below the critical value.
 
 ::: example ex:ext-box (A box with the least surface)
 An open box, without a lid, has the volume 32. Its base is $x$ by $y$, and its height is $z = 32/(xy)$. The area of its base and four sides is

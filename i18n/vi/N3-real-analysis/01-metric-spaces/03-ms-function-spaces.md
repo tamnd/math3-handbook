@@ -1,12 +1,12 @@
 ---
 title: Không gian dãy và không gian hàm
 source: content/N3-real-analysis/01-metric-spaces/03-ms-function-spaces.md
-source_hash: "a72b06f7"
+source_hash: "b619527b"
 translator: agent
 reviewed_by: ""
 ---
 
-Một điểm của $\mathbb{R}^n$ là một danh sách $n$ số. Một dãy số thực $x = (x_1, x_2, x_3, \dots)$ là một danh sách không bao giờ kết thúc, và một hàm trên một khoảng là một danh sách có một mục cho mỗi điểm của khoảng đó. Ba khoảng cách của @sec:ms-distances có các dạng tương tự cho các danh sách dài hơn này, với tổng được thay bằng chuỗi hay tích phân và giá trị lớn nhất được thay bằng cận trên đúng. Vấn đề mới duy nhất là một chuỗi có thể phân kỳ và một cận trên đúng có thể bằng vô cùng. Vì vậy mỗi không gian dưới đây chỉ chứa các dãy hay các hàm mà khoảng cách là hữu hạn.
+Ba khoảng cách của @sec:ms-distances có các dạng tương tự cho các dãy số thực $x = (x_1, x_2, x_3, \dots)$ và cho các hàm trên một khoảng, với tổng được thay bằng chuỗi hay tích phân và giá trị lớn nhất được thay bằng cận trên đúng. Vấn đề mới duy nhất là một chuỗi có thể phân kỳ và một cận trên đúng có thể bằng vô cùng. Vì vậy mỗi không gian dưới đây chỉ chứa các dãy hay các hàm mà khoảng cách là hữu hạn.
 
 ## Ba không gian dãy
 
@@ -49,8 +49,6 @@ $$ \Big( \sum_{k=1}^n (x_k - z_k)^2 \Big)^{1/2} \le \Big( \sum_{k=1}^n (x_k - y_
 Cho $n \to \infty$. Vế trái dần tới $d_2(x, z)$, vì hàm căn bậc hai liên tục, và cận ở vế phải không phụ thuộc vào $n$. Vậy $d_2(x, z) \le d_2(x, y) + d_2(y, z)$. Tính dương và tính đối xứng thấy rõ từ công thức.
 :::
 
-Chứng minh này có một khuôn mẫu lặp lại trong giải tích. Chứng minh một bất đẳng thức cho các tổng hữu hạn, nhận xét rằng cận không phụ thuộc vào số các số hạng, rồi chuyển qua giới hạn. Các bất đẳng thức dạng $\le$ được giữ nguyên qua giới hạn; các bất đẳng thức ngặt thì không nhất thiết.
-
 ## Hàm bị chặn và khoảng cách đều
 
 Cho $X$ là một tập bất kỳ, và cho $B(X)$ là tập các hàm bị chặn $f \colon X \to \mathbb{R}$. N1 đã định nghĩa chuẩn đều $\lVert f \rVert_X = \sup_{x \in X} |f(x)|$ của một hàm bị chặn (@def:uniform-norm) và dùng nó để đo sự hội tụ đều. Ở đây ta viết $\lVert f \rVert_\infty$ cho nó, như với dãy. Khoảng cách đều giữa hai hàm bị chặn là
@@ -69,9 +67,9 @@ Với mỗi tập $X$, khoảng cách đều $d_\infty$ là một mêtric trên 
 Hiệu của hai hàm bị chặn là bị chặn, nên $d_\infty(f, g)$ là một số hữu hạn, và nó không nhỏ hơn 0. Nếu $d_\infty(f, g) = 0$ thì $|f(x) - g(x)| \le 0$ với mỗi $x$, nên $f = g$. Tính đối xứng đúng vì $|f(x) - g(x)| = |g(x) - f(x)|$. Với bất đẳng thức tam giác, áp dụng quy tắc $\lVert u + v \rVert_\infty \le \lVert u \rVert_\infty + \lVert v \rVert_\infty$ của @prop:fs-norm-rules cho $u = f - g$ và $v = g - h$, có tổng bằng $f - h$.
 :::
 
-Với $X = \{1, 2, 3, \dots\}$, một hàm trên $X$ là một dãy, và $B(X)$ là $\ell^\infty$. Với $X = \{1, \dots, n\}$, $B(X)$ là $\mathbb{R}^n$ với $d_\infty$. Vậy $B(X)$ chứa các ví dụ trước với khoảng cách cực đại. Nó là không gian lớn nhất trong chương này, và @exr:ms-kuratowski chỉ ra rằng mỗi không gian mêtric nằm bên trong một không gian thuộc loại này.
+Với $X = \{1, 2, 3, \dots\}$, một hàm trên $X$ là một dãy, và $B(X)$ là $\ell^\infty$. Với $X = \{1, \dots, n\}$, $B(X)$ là $\mathbb{R}^n$ với $d_\infty$. Vậy $B(X)$ chứa các ví dụ trước với khoảng cách cực đại.
 
-Trong ngôn ngữ của $B(X)$, một dãy các hàm bị chặn $f_n$ hội tụ đều tới $f$ trên $X$ khi và chỉ khi $d_\infty(f_n, f) \to 0$, theo @prop:fs-uniform-norm. Vậy sự hội tụ đều, mà N1 xem như một khái niệm riêng, là sự hội tụ của một dãy điểm trong một không gian mêtric. Chương 2 định nghĩa sự hội tụ trong mỗi không gian mêtric, và Chương 7 nghiên cứu không gian các hàm liên tục với mêtric này.
+Trong ngôn ngữ của $B(X)$, một dãy các hàm bị chặn $f_n$ hội tụ đều tới $f$ trên $X$ khi và chỉ khi $d_\infty(f_n, f) \to 0$, theo @prop:fs-uniform-norm. Vậy sự hội tụ đều, mà N1 xem như một khái niệm riêng, là sự hội tụ của một dãy điểm trong một không gian mêtric.
 
 ## Khoảng cách $L^1$
 

@@ -1,0 +1,5 @@
+title: The Lovász local lemma
+budget: 30
+concepts: [event-dependency-graph, lovasz-local-lemma, moser-tardos-algorithm]
+figures: [d4-lll-opening, d4-lll-dependency, d4-lll-region, d4-lll-ksat, d4-lll-ramsey, d4-lll-vdw, d4-lll-list, d4-lll-resampling, d4-lll-witness-tree, d4-lll-resample-count]
+sources: [erdoslovasz1975, spencer1977, shearer1985, beck1991, erdosspencer1991, alonlinial1989, mosertardos2010, molloy2002, alon2016]

@@ -1,7 +1,7 @@
 ---
 title: Mặt phẳng xạ ảnh
 source: content/G2-classical-geometry/08-projective-plane/index.md
-source_hash: "64e8eb5f"
+source_hash: "8384d265"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,9 +12,9 @@ Hãy vẽ một sàn nhà lát gạch vuông như một họa sĩ nhìn thấy n
 Một sàn nhà lát gạch vuông theo phối cảnh. Các cạnh chạy ra xa người nhìn gặp nhau tại điểm $V$ của đường chân trời. Các đường chéo của những viên gạch, một đường được vẽ bằng màu, gặp nhau tại điểm $W$. Không điểm nào của sàn được vẽ trên đường chân trời.
 :::
 
-Chương này thêm các điểm đó vào mặt phẳng. Kết quả là mặt phẳng xạ ảnh, trong đó hai đường thẳng bất kỳ gặp nhau tại đúng một điểm. Ta dựng nó theo hai cách. Cách thứ nhất dùng tọa độ: một điểm là một đường thẳng qua gốc của $F^3$ với một trường $F$. Khi đó tích có hướng của A1 tìm đường thẳng qua hai điểm và điểm chung của hai đường thẳng. Cách thứ hai dùng tiên đề, như Chương 1 đã làm với mặt phẳng afin. Các tiên đề có những mô hình hữu hạn, và mô hình nhỏ nhất là mặt phẳng Fano với bảy điểm.
+Chương này thêm các điểm đó vào mặt phẳng. Kết quả là mặt phẳng xạ ảnh, trong đó hai đường thẳng bất kỳ gặp nhau tại đúng một điểm. Ta dựng nó theo hai cách: bằng tọa độ, trong đó một điểm là một đường thẳng qua gốc của $F^3$ với một trường $F$, và bằng tiên đề, như Chương 1 đã làm với mặt phẳng afin. Các tiên đề có những mô hình hữu hạn, và mô hình nhỏ nhất là mặt phẳng Fano với bảy điểm.
 
-Các tiên đề đối xử với điểm và đường thẳng như nhau, nên mỗi định lý có một định lý đối ngẫu, với vai trò của điểm và đường thẳng được đổi cho nhau. Khi đó hai định lý về các cấu hình điểm và đường thẳng, định lý Desargues và định lý Pappus, phân biệt các mặt phẳng trên trường với các mặt phẳng khác. Định lý Pappus đúng khi và chỉ khi phép nhân các tọa độ giao hoán. Cuối chương, ta xem mặt phẳng xạ ảnh thực như một mặt, và ta kiểm tra các định lý bằng chương trình trên mọi cấu hình của một mặt phẳng nhỏ.
+Các tiên đề đối xử với điểm và đường thẳng như nhau, nên mỗi định lý có một định lý đối ngẫu, với vai trò của điểm và đường thẳng được đổi cho nhau. Khi đó hai định lý về các cấu hình điểm và đường thẳng, định lý Desargues và định lý Pappus, phân biệt các mặt phẳng trên trường với các mặt phẳng khác. Định lý Pappus đúng khi và chỉ khi phép nhân các tọa độ giao hoán.
 
 ## Mục tiêu
 

@@ -1,12 +1,12 @@
 ---
 title: Các hệ Morse-Smale
 source: content/N10-dynamical-systems/04-structural-stability/06-sst-morse-smale.md
-source_hash: "2524ef23"
+source_hash: "07fe3238"
 translator: agent
 reviewed_by: ""
 ---
 
-Trên một mặt, một dòng ổn định có hữu hạn điểm cân bằng và quỹ đạo tuần hoàn, tất cả đều hyperbolic, và không có đường nối yên ngựa. Trong số chiều cao hơn, một đa tạp ổn định và một đa tạp không ổn định có thể gặp nhau mà không dễ vỡ, miễn là chúng gặp nhau một cách hoành. Mục này phát biểu các điều kiện một cách tổng quát, kiểm tra chúng cho một dòng gradient trên mặt xuyến, và giải thích vì sao các hệ ổn định vẫn có thể phức tạp.
+Trong số chiều cao hơn, một đa tạp ổn định và một đa tạp không ổn định có thể gặp nhau mà không dễ vỡ, miễn là chúng gặp nhau một cách hoành.
 
 ## Các điều kiện
 
@@ -47,9 +47,9 @@ Không phải mọi dòng gradient đều là Morse-Smale. Dựng đứng một 
 Một dòng Morse-Smale trên một đa tạp compact, và một vi phôi Morse-Smale của một đa tạp compact, là ổn định cấu trúc.
 :::
 
-Định lý là của Palis và Smale [@palis1970], và nó được phát biểu ở đây không có chứng minh. Chứng minh mở rộng chứng minh của Peixoto cho @thm:sst-peixoto. Gần mỗi điểm cân bằng và mỗi quỹ đạo tuần hoàn, định lý Hartman-Grobman cho một phép liên hợp. Tính hoành cho phép mở rộng nó dọc theo các đa tạp ổn định và không ổn định, từ các điểm đẩy về phía các điểm hút, trong khi các đa tạp của một hệ gần đó vẫn hoành. Trong mặt phẳng và trên các mặt định hướng được, các dòng Morse-Smale là trù mật, theo định lý Peixoto.
+Định lý là của Palis và Smale [@palis1970], và nó được phát biểu ở đây không có chứng minh. Chứng minh mở rộng chứng minh của Peixoto cho @thm:sst-peixoto. Gần mỗi điểm cân bằng và mỗi quỹ đạo tuần hoàn, định lý Hartman-Grobman cho một phép liên hợp. Tính hoành cho phép mở rộng nó dọc theo các đa tạp ổn định và không ổn định, từ các điểm đẩy về phía các điểm hút, trong khi các đa tạp của một hệ gần đó vẫn hoành.
 
-Trong số chiều cao hơn thì không, và các hệ ổn định có thể phức tạp hơn nhiều. Ánh xạ con mèo ổn định cấu trúc theo @thm:sst-cat-map, nhưng các điểm tuần hoàn của nó trù mật, nên mọi điểm đều không lang thang và nó không phải là Morse-Smale. Nó là ví dụ đơn giản nhất của một vi phôi hyperbolic tại mọi điểm. Anosov [@anosov1967] chứng minh rằng mọi vi phôi và dòng như vậy đều ổn định cấu trúc, trong đó có các dòng trắc địa của các mặt có độ cong âm. Một điểm đồng luân hoành (@sec:stm-homoclinic) còn tồn tại qua một thay đổi nhỏ của một ánh xạ, và Chương 9 chỉ ra rằng gần nó có một móng ngựa với vô hạn điểm tuần hoàn. Vậy các ánh xạ có một điểm đồng luân hoành tạo thành một tập mở, và không ánh xạ nào trong số đó là Morse-Smale. Bài tổng quan của Smale [@smale1967] đề xuất tính hyperbolic của tập các điểm không lang thang, chứ không phải tính hữu hạn, làm điều kiện cho tính ổn định, và chương trình này định hình ngành trong những thập kỷ tiếp theo.
+Trong số chiều cao hơn, các hệ Morse-Smale không trù mật, và các hệ ổn định có thể phức tạp hơn nhiều. Ánh xạ con mèo ổn định cấu trúc theo @thm:sst-cat-map, nhưng các điểm tuần hoàn của nó trù mật, nên mọi điểm đều không lang thang và nó không phải là Morse-Smale. Nó là ví dụ đơn giản nhất của một vi phôi hyperbolic tại mọi điểm. Anosov [@anosov1967] chứng minh rằng mọi vi phôi và dòng như vậy đều ổn định cấu trúc. Một điểm đồng luân hoành (@sec:stm-homoclinic) còn tồn tại qua một thay đổi nhỏ của một ánh xạ, và Chương 9 chỉ ra rằng gần nó có một móng ngựa với vô hạn điểm tuần hoàn. Vậy các ánh xạ có một điểm đồng luân hoành tạo thành một tập mở, và không ánh xạ nào trong số đó là Morse-Smale. Bài tổng quan của Smale [@smale1967] đề xuất tính hyperbolic của tập các điểm không lang thang, chứ không phải tính hữu hạn, làm điều kiện cho tính ổn định.
 
 ::: check chk:sst-morse-smale
 1. Tìm các điểm tới hạn của $V(x, y) = \cos 2\pi x$ trên mặt xuyến. Chúng có không suy biến không?

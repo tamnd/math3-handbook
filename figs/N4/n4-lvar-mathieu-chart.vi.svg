@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="180.04pt" viewBox="0 0 302.5 180.04">
 <!-- figure n4-lvar-mathieu-chart from figs/N4/n4-lvar-mathieu-chart.py, function chart; fig:lvar-mathieu-chart -->
-<metadata id="m3-figure">{"name": "n4-lvar-mathieu-chart", "source": "figs/N4/n4-lvar-mathieu-chart.py", "function": "chart", "labels": ["fig:lvar-mathieu-chart"], "sha256": "b050a68945e54fe66423734dc135473b15b44289a2f97b855ffc8d966e708d17", "alt": "The plane with a from minus 1 to 10 across and q from 0 to 4 up. Shaded tongues of instability rise from the points a = 0, 1, 4 and 9 of the bottom axis and widen upward; the one from 0 covers the left edge. Between them white regions of stability narrow as q grows. Three dots sit near the bottom: one in the tongue at a = 1, and two at a = minus 0.1, one in the white region and one just inside the shaded part."}</metadata>
+<metadata id="m3-figure">{"name": "n4-lvar-mathieu-chart", "source": "figs/N4/n4-lvar-mathieu-chart.py", "function": "chart", "labels": ["fig:lvar-mathieu-chart"], "sha256": "b472a5a68d8463e3e8d1e5e4ebab8c5b21ab5eb435374ac32b76f072f650f2c9", "alt": "The plane with a from minus 1 to 10 across and q from 0 to 4 up. Shaded tongues of instability rise from the points a = 0, 1, 4 and 9 of the bottom axis and widen upward; the one from 0 covers the left edge. Between them white regions of stability narrow as q grows. Three dots sit near the bottom: one in the tongue at a = 1, and two at a = minus 0.1, one in the white region and one just inside the shaded part."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -82,6 +82,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="33.03" y="61.538"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 37.21 21.24 L 32.54 21.24 C 31.99 21.24 31.54 21.69 31.54 22.23 L 31.54 28.07 C 31.54 28.62 31.99 29.07 32.54 29.07 L 37.21 29.07 C 37.76 29.07 38.2 28.62 38.2 28.07 L 38.2 22.23 C 38.2 21.69 37.76 21.24 37.21 21.24 Z M 37.21 21.24 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="33.03" y="27.565"/>
 </g>

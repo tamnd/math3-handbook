@@ -1,12 +1,12 @@
 ---
 title: Các dòng trong mặt phẳng
 source: content/N10-dynamical-systems/04-structural-stability/05-sst-peixoto.md
-source_hash: "5d597465"
+source_hash: "490e15fb"
 translator: agent
 reviewed_by: ""
 ---
 
-Với các dòng, các câu hỏi giống như với các ánh xạ, với một thay đổi trong điều được coi là “cùng một động lực”. Mục này đưa ra khái niệm đúng và chỉ ra hai cách mà một dòng phẳng có thể không ổn định. Sau đó nó phát biểu định lý Andronov, Pontryagin và Peixoto, liệt kê mọi cách như vậy trên một mặt.
+Với các dòng, các câu hỏi giống như với các ánh xạ, nhưng điều được coi là “cùng một động lực” thay đổi. Mục này đưa ra khái niệm đúng, chỉ ra hai cách mà một dòng phẳng có thể không ổn định, và phát biểu định lý Andronov, Pontryagin và Peixoto.
 
 ## Sự tương đương của các dòng
 
@@ -20,7 +20,7 @@ Một phép tương đương ánh xạ điểm cân bằng thành điểm cân b
 Một quỹ đạo của một dòng phẳng nằm trong đa tạp không ổn định của một điểm yên ngựa $p$ và trong đa tạp ổn định của một điểm yên ngựa $q$ là một **đường nối yên ngựa**. Khi $p = q$, nó là một quỹ đạo đồng luân.
 :::
 
-Một đường nối yên ngựa là một quỹ đạo có giới hạn $\alpha$ và giới hạn $\omega$ là các điểm yên ngựa. Một phép tương đương ánh xạ nó thành một quỹ đạo cùng loại. Hình mở đầu @fig:sst-opening gợi ý vì sao các đường nối yên ngựa dễ vỡ. Đa tạp không ổn định của một điểm yên ngựa và đa tạp ổn định của điểm yên ngựa kia là hai đường cong trong mặt phẳng, và một thay đổi nhỏ đẩy chúng ra xa nhau.
+Giới hạn $\alpha$ và giới hạn $\omega$ của một đường nối yên ngựa là các điểm yên ngựa, nên một phép tương đương ánh xạ nó thành một đường nối yên ngựa.
 
 ::: proposition prop:sst-saddle-connection (Một đường nối yên ngựa bị đứt)
 Với mỗi $\varepsilon \in \mathbb{R}$, hệ
@@ -38,11 +38,9 @@ $$ y = \varepsilon \cosh t \gamma(t) , \qquad y = -\varepsilon \cosh t \, \big( 
 cắt đường thẳng $x = 0$ tại $y = \frac{\pi}{2}\varepsilon$ và tại $y = -\frac{\pi}{2}\varepsilon$. Chúng là cùng một quỹ đạo chỉ khi $\varepsilon = 0$, khi cả hai đều là $y = 0$. Một phép tương đương từ dòng ứng với $\varepsilon = 0$ tới dòng ứng với $\varepsilon \ne 0$ sẽ ánh xạ đường nối yên ngựa thành một đường nối yên ngựa, và không có đường nào như vậy.
 :::
 
-Khe hở giữa hai nhánh tại $x = 0$ là $\pi\varepsilon$, còn thay đổi của trường vectơ là $\varepsilon$ theo khoảng cách $C^1$, trên mọi miền bị chặn. Với $\varepsilon > 0$, nhánh không ổn định đi phía trên nhánh ổn định, và với $\varepsilon < 0$ thì đi phía dưới, như trong @fig:sst-opening. Các quỹ đạo giữa hai nhánh đổi phía. Với $\varepsilon > 0$, một quỹ đạo bắt đầu hơi phía trên điểm yên ngựa bên trái, gần đường ổn định $x = -1$ của nó, kết thúc gần đường thẳng $x = 1$ phía trên điểm yên ngựa bên phải. Với $\varepsilon < 0$, nó kết thúc phía dưới.
+Khe hở giữa hai nhánh tại $x = 0$ là $\pi\varepsilon$, còn thay đổi của trường vectơ là $\varepsilon$ theo khoảng cách $C^1$, trên mọi miền bị chặn. Với $\varepsilon > 0$, nhánh không ổn định đi phía trên nhánh ổn định, và với $\varepsilon < 0$ thì đi phía dưới, như trong @fig:sst-opening.
 
 ## Một tâm bị phá vỡ
-
-Một tâm của một hệ tuyến tính được bao quanh bởi các quỹ đạo đóng. Một thay đổi nhỏ của ma trận biến nó thành một điểm tiêu, và các quỹ đạo đóng biến mất.
 
 ::: proposition prop:sst-center (Một tâm không ổn định)
 Với $\varepsilon \in \mathbb{R}$ cho
@@ -60,7 +58,7 @@ Trong tọa độ cực, hệ là $r' = \varepsilon r$, $\theta' = 1$, nên $r(t
 Họ @eq:sst-center-family. (a) Với $\varepsilon = -0.1$, một điểm tiêu ổn định: hai quỹ đạo xoắn vào từ bán kính $1$ trong bốn vòng. (b) Với $\varepsilon = 0$, một tâm: các đường tròn bán kính $0.3$, $0.6$ và $0.9$. (c) Với $\varepsilon = 0.1$, một điểm tiêu không ổn định: hai quỹ đạo xoắn ra tới bán kính $1$ trong bốn vòng.
 :::
 
-Điều tương tự xảy ra với các tâm phi tuyến. Các chu trình Lotka-Volterra của N4 bao quanh một tâm, và thêm sự cạnh tranh giữa các con mồi phá hủy tất cả chúng (@pit:phpl-lv-fragile). Trong @prop:lzn-center-fails, một số hạng phi tuyến cỡ $\varepsilon$ biến một tâm thành một điểm tiêu; ở đó phép tuyến tính hóa vẫn là một tâm, còn ở đây chính phần tuyến tính thay đổi.
+Điều tương tự xảy ra với các tâm phi tuyến: thêm sự cạnh tranh giữa các con mồi phá hủy mọi chu trình Lotka-Volterra của N4 (@pit:phpl-lv-fragile), và trong @prop:lzn-center-fails một số hạng phi tuyến cỡ $\varepsilon$ biến một tâm thành một điểm tiêu.
 
 ## Định lý Andronov, Pontryagin và Peixoto
 
@@ -76,9 +74,9 @@ Cho $X$ là một trường vectơ $C^1$ trên một mặt đóng định hướ
 Các trường ổn định cấu trúc tạo thành một tập mở và trù mật theo khoảng cách $C^1$.
 :::
 
-Định lý được phát biểu ở đây không có chứng minh. Andronov và Pontryagin [@andronov1937] công bố trường hợp hình tròn năm 1937. Ở đó, với một trường có hữu hạn điểm cân bằng, mọi tập giới hạn là một điểm cân bằng, một quỹ đạo tuần hoàn hoặc các điểm cân bằng được nối bởi các quỹ đạo (@cor:pbt-general). Peixoto [@peixoto1962] chứng minh định lý trên các mặt đóng định hướng được năm 1962, kể cả tính trù mật. Trên hình tròn, điều kiện 3 suy ra từ 1 và 2. Trên mặt xuyến thì không: một dòng có hệ số góc vô tỉ không có điểm cân bằng, không có quỹ đạo tuần hoàn và không có đường nối yên ngựa, nhưng mọi điểm đều không lang thang và mọi quỹ đạo đều trù mật.
+Định lý, do Andronov và Pontryagin [@andronov1937] cho hình tròn và Peixoto [@peixoto1962] cho các mặt, được phát biểu ở đây không có chứng minh. Trên hình tròn, với một trường có hữu hạn điểm cân bằng, mọi tập giới hạn là một điểm cân bằng, một quỹ đạo tuần hoàn hoặc các điểm cân bằng được nối bởi các quỹ đạo (@cor:pbt-general), và điều kiện 3 suy ra từ 1 và 2. Trên mặt xuyến thì không: một dòng có hệ số góc vô tỉ không có điểm cân bằng, không có quỹ đạo tuần hoàn và không có đường nối yên ngựa, nhưng mọi điểm đều không lang thang và mọi quỹ đạo đều trù mật.
 
-Các điều kiện là điển hình theo nghĩa của câu cuối. Một trường vectơ điển hình thỏa chúng, và một trường vi phạm chúng có thể được đưa, bằng một thay đổi nhỏ tùy ý, thành một trường thỏa chúng. Chứng minh chiều “nếu” dựng phép tương đương từng mảnh một, gần các điểm cân bằng bằng định lý Hartman-Grobman, gần các quỹ đạo tuần hoàn bằng các ánh xạ Poincaré của chúng, và ở giữa thì dọc theo các quỹ đạo. Chứng minh tính trù mật loại bỏ các đường nối yên ngựa bằng các phép xoay nhỏ của trường, như trong @prop:sst-saddle-connection.
+Chứng minh chiều “nếu” dựng phép tương đương từng mảnh một, gần các điểm cân bằng bằng định lý Hartman-Grobman, gần các quỹ đạo tuần hoàn bằng các ánh xạ Poincaré của chúng, và ở giữa thì dọc theo các quỹ đạo. Chứng minh tính trù mật loại bỏ các đường nối yên ngựa bằng các phép xoay nhỏ của trường, như trong @prop:sst-saddle-connection.
 
 Với các chân dung pha của N4, Chương 11, định lý cho một phép thử. Con lắc $x'' = -\sin x$ có các tâm tại $(2k\pi, 0)$, và các đường phân lưu nối các điểm yên ngựa tại $(\pm\pi, 0)$, nên nó không đạt hai lần. Con lắc tắt dần (@ex:lyap-damped-pendulum) có một điểm hút tại $0$ và các điểm yên ngựa tại $(\pm\pi, 0)$, và các đường phân lưu đi tới các điểm hút, nên phần này của chân dung pha của nó còn nguyên qua các thay đổi nhỏ. Một hệ gradient không có quỹ đạo tuần hoàn (@prop:phpl-gradient-no-cycle), và @sec:sst-morse-smale chỉ ra khi nào nó ổn định.
 

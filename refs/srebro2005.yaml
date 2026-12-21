@@ -1,0 +1,11 @@
+key: srebro2005
+type: inproceedings
+authors: [Nathan Srebro, Jason D. M. Rennie, Tommi S. Jaakkola]
+title: Maximum-margin matrix factorization
+venue: Advances in Neural Information Processing Systems 17 (NIPS 2004)
+publisher: MIT Press
+pages: 1329-1336
+year: 2005
+url: https://proceedings.neurips.cc/paper_files/paper/2004/hash/e0688d13958a19e087e123148555e4b4-Abstract.html
+open: true
+note: Penalizes a factorization by the trace norm, written as the least sum of the squared norms of the factors, and fits it to collaborative prediction by semidefinite programming.

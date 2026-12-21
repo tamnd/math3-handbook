@@ -44,7 +44,8 @@ def quintic(*cs):
     c.point((CRIT, k * f(CRIT)), color="series3", r=1.4)
     c.label((-CRIT, k * f(-CRIT)), r"\approx 5.03", pos="above", size="scriptsize")
     c.label((CRIT, k * f(CRIT)), r"\approx -1.03", pos="below", size="scriptsize")
-    d.axes(-1.9, 1.7, -1.9, 1.9, xlabel=r"\mathrm{Re}", ylabel=r"\mathrm{Im}", xticks=[-1, 1], yticks=())
+    d.axes(-1.9, 1.7, -1.9, 1.9, xlabel=r"\mathrm{Re}", ylabel=r"\mathrm{Im}", xticks=[-1, 1], yticks=(),
+           halo=True)
     for x in REAL:
         d.point((x, 0), color="series2", r=1.8)
     a, b = CPLX[1].real, CPLX[1].imag

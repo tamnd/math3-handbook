@@ -1,0 +1,12 @@
+key: gowers1998
+type: article
+authors: [W. T. Gowers]
+title: A new proof of Szemerédi's theorem for arithmetic progressions of length four
+journal: Geometric and Functional Analysis
+volume: 8
+number: 3
+year: 1998
+pages: 529-551
+doi: 10.1007/s000390050065
+open: false
+note: Proves Szemerédi's theorem for progressions of length four by Fourier analysis. Its proof of a form of the Balog-Szemerédi theorem is an early use of dependent random choice.

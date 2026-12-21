@@ -4460,3 +4460,50 @@
     vi: [các đồ thị Rado, đồ thị ngẫu nhiên đếm được]
   home: D4/04-random-graphs/07-gnp-beyond
   prerequisites: [graph-isomorphism, countable-set]
+# D4 Probabilistic Method, Chapter 5
+- id: event-dependency-graph
+  term:
+    en: dependency graph of events
+    vi: đồ thị phụ thuộc của các biến cố
+  forms:
+    en: [dependency graphs of events]
+    vi: [các đồ thị phụ thuộc của các biến cố]
+  home: D4/05-local-lemma/01-lll-opening
+  prerequisites: [mutually-independent, simple-graph]
+- id: lovasz-local-lemma
+  term:
+    en: Lovász local lemma
+    vi: bổ đề địa phương Lovász
+  forms:
+    en: [local lemma, the local lemma]
+    vi: [bổ đề địa phương]
+  home: D4/05-local-lemma/02-lll-statement
+  prerequisites: [event-dependency-graph, conditional-probability]
+- id: moser-tardos-algorithm
+  term:
+    en: Moser-Tardos algorithm
+    vi: thuật toán Moser-Tardos
+  forms:
+    en: [resampling algorithm, the resampling algorithm]
+    vi: [thuật toán lấy mẫu lại]
+  home: D4/05-local-lemma/06-lll-moser-tardos
+  prerequisites: [lovasz-local-lemma, independent-random-variables, expectation]
+# D4 Probabilistic Method, Chapter 6
+- id: dependent-random-choice
+  term:
+    en: dependent random choice
+    vi: lựa chọn ngẫu nhiên phụ thuộc
+  forms:
+    en: [dependent random choices]
+    vi: [các lựa chọn ngẫu nhiên phụ thuộc]
+  home: D4/06-dependent-random-choice/01-drch-opening
+  prerequisites: [neighbourhood, bipartite-graph, probabilistic-method]
+- id: graph-ramsey-number
+  term:
+    en: Ramsey number of a graph
+    vi: số Ramsey của đồ thị
+  forms:
+    en: [graph Ramsey number, graph Ramsey numbers, Ramsey numbers of graphs]
+    vi: [số Ramsey của các đồ thị]
+  home: D4/06-dependent-random-choice/04-drch-ramsey
+  prerequisites: [ramsey-number, edge-coloring, monochromatic, subgraph]

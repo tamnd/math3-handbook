@@ -14,7 +14,7 @@ import numpy as np
 
 from apmkit import refine, shoelace, standard_lift
 
-from mhb.figlib import FULL, figure, style, tint
+from mhb.figlib import FILL, FULL, figure, style, tint
 from n10tick import halo_ticks
 
 K = 0.97
@@ -52,7 +52,7 @@ ALT = ("Two panels of the (theta, r) plane. (a) A disc left of the point (pi, 0)
 def draw(c, imgs, fixed):
     for k, P in enumerate(imgs):
         c.path([tuple(p) for p in P], color="accent" if k else "ink", closed=True, width=style.VECTOR,
-               fill="accent!12" if k else tint("ink", 0.92))
+               fill="accent!12" if k else tint("ink", 0.92), layer=FILL)
         m = P.mean(axis=0)
         c.label(tuple(m), "D" if k == 0 else "TD" if k == 1 else f"T^{k}D", pos="center", size="footnotesize", halo=True)
     c.point(fixed, r=1.6)

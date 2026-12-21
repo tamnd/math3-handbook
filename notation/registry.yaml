@@ -229,6 +229,8 @@ symbols:
         scope: C4
       - scope: G5/04-covering-spaces
         meaning: the pure braid group on n strands, as P_n
+      - scope: C5/12-matrix-completion
+        meaning: the sampling operator P_Omega, which keeps the entries in Omega and sets the others to zero
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -280,6 +282,8 @@ symbols:
         scope: T4
       - scope: F5/12-kolmogorov-complexity
         meaning: the Kolmogorov complexity C(x) of a binary string x, the length of a shortest program of U for x
+      - scope: D4/05-local-lemma
+        meaning: the event resampled at the step t of a run of the resampling algorithm, as C(t)
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -303,6 +307,10 @@ symbols:
         scope: P3/13-brownian-motion
       - scope: G5/04-covering-spaces
         meaning: the normalizer N(H) of a subgroup H in the fundamental group
+      - scope: D4/05-local-lemma
+        meaning: the set of the out-neighbors of a vertex v of a directed graph, the heads of the arcs from v, as N^+(v)
+      - meaning: the common neighborhood of a set S of vertices, the vertices adjacent to every vertex of S, with N(empty set) = V(G)
+        scope: D4/06-dependent-random-choice
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -854,6 +862,8 @@ symbols:
         meaning: the image alpha e_1 of x under the Householder reflection, alpha = -sign(x_1) ||x||_2
       - scope: C3/03-lu-cholesky
         meaning: the constant (1 + sqrt(17))/8, about 0.6404, of Bunch-Kaufman pivoting
+      - scope: C5/04-ridge-lasso
+        meaning: the share of the 1-norm in the penalty of the elastic net
 
   # S22 Chapter 11
 
@@ -1162,6 +1172,8 @@ symbols:
         meaning: the density of a mixture, or the normal density
       - scope: D4/03-second-moment
         meaning: the mean number of cliques of size k in G(n, 1/2), as f(k)
+      - scope: C5/12-matrix-completion
+        meaning: the penalized objective of soft-impute
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -1557,6 +1569,8 @@ symbols:
         meaning: 'the point $(b + a)/(b - a)$ outside the interval'
       - scope: C3/03-lu-cholesky
         meaning: the estimate of the 1-norm of B = A^(-1) in Hager's method
+      - scope: C5/04-ridge-lasso
+        meaning: the constant of the irrepresentable condition of the lasso
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -1564,6 +1578,8 @@ symbols:
     local:
       - scope: G4
         meaning: the vector space of the smooth sections of a vector bundle E
+      - scope: D4/05-local-lemma
+        meaning: the set of the neighbors of the event A_i in a dependency graph of events, as Gamma(i)
   # D1 Discrete Mathematics, Chapter 1
   - latex: '[n]'
     meaning: the set {1, 2, ..., n} of the first n positive integers
@@ -1673,6 +1689,8 @@ symbols:
         meaning: the quasi-Newton approximation H_k to the inverse of the Hessian matrix at step k
       - scope: C4/10-proximal-methods
         meaning: hard thresholding H_lambda(v), equal to v when |v| > lambda and to 0 otherwise
+      - scope: C5/04-ridge-lasso
+        meaning: the hat matrix H_lambda = X (X^T X + lambda I)^{-1} X^T of ridge regression
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -1724,6 +1742,8 @@ symbols:
         scope: F5/05-lambda-calculus
       - scope: F5/12-kolmogorov-complexity
         meaning: Chaitin's Omega, the halting probability of the universal prefix-free machine V
+      - scope: C5/12-matrix-completion
+        meaning: the set of observed positions of a matrix
   - latex: '\mathcal{F}'
     meaning: a σ-algebra on the sample space, the family of events
     concept: sigma-algebra
@@ -2427,6 +2447,8 @@ symbols:
         meaning: the tail function of a family of functions at the level M
       - scope: F7/02-simple-types
         meaning: the type with type variables of a pure term M, from which its type equations start
+      - scope: D4/05-local-lemma
+        meaning: the witness tree of the step t of a run of the resampling algorithm, as tau(t)
   # N2 Multivariable Calculus, Chapter 4
   - latex: '\partial_i f(.)'
     meaning: the partial derivative of f with respect to the i-th variable at a point
@@ -3156,6 +3178,8 @@ symbols:
         meaning: the measure of a set under a measure
       - meaning: the mean function of a process
         scope: P3/13-brownian-motion
+      - scope: C5/12-matrix-completion
+        meaning: the coherence of a subspace
   - latex: '\omega(.)'
     meaning: the number of the distinct prime factors of n
     volume: T1
@@ -3514,6 +3538,8 @@ symbols:
         meaning: the within-cluster sum of squares of a partition or of one cluster
       - scope: A8/06-mackey-theory
         meaning: the principal series character induced from B
+      - scope: D4/05-local-lemma
+        meaning: the van der Waerden number W(2, k), the least n such that every 2-coloring of {1, ..., n} has a monochromatic k-term arithmetic progression, as W(k)
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -4062,6 +4088,8 @@ symbols:
         scope: P3/12-markov-processes
       - meaning: the penalty of kernel ridge regression
         scope: C5/11-kernel-methods
+      - scope: C5/04-ridge-lasso
+        meaning: the weight of the penalty of ridge regression, of the lasso and of the elastic net
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -4153,6 +4181,10 @@ symbols:
         meaning: the free group F(S) on a set S
       - scope: C5/08-mixture-models
         meaning: the evidence lower bound F(q, theta) of a law q of the latent variables and parameters theta
+      - scope: C5/12-matrix-completion
+        meaning: the objective of alternating least squares in the factors
+      - scope: C5/04-ridge-lasso
+        meaning: the objective of the lasso, F(b) = ||y - X b||^2/(2n) + lambda ||b||_1
   - latex: 'F_{.}'
     meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
     concept: f-distribution
@@ -4474,6 +4506,8 @@ symbols:
     local:
       - scope: N7
         meaning: the spectral radius of a bounded operator T, the largest |z| over the z in its spectrum, as r(T)
+      - scope: D4/06-dependent-random-choice
+        meaning: the Ramsey number of a graph H, the least N such that every 2-coloring of the edges of K_N has a monochromatic copy of H, as r(H)
   - latex: '\operatorname{BetaBin}(.)'
     meaning: the beta-binomial law with m trials and the parameters a and b
     concept: beta-binomial-distribution
@@ -4618,6 +4652,8 @@ symbols:
         meaning: 'the condition number L/mu of an L-smooth, mu-strongly convex function'
       - scope: C4/11-stochastic-gradient
         meaning: 'the ratio $L/\mu$ with the constant $L$ of the terms'
+      - scope: C5/04-ridge-lasso
+        meaning: the constant of the restricted eigenvalue condition of the lasso
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -6553,6 +6589,9 @@ symbols:
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
     volume: C4
+    local:
+      - scope: C5/04-ridge-lasso
+        meaning: the smallest weight of the lasso with the solution 0, ||X^T y||_inf / n, for the loss with the factor 1/(2n)
   - latex: 'u_{.}'
     meaning: the scaled multiplier u_k = y_k/rho of ADMM
     concept: admm
@@ -7564,3 +7603,17 @@ symbols:
     meaning: the number of paths from the empty diagram to lambda in Young's lattice, as f^lambda
     concept: young-diagram
     volume: A8
+  # C5 Data Analysis, Chapter 12
+  - latex: '\mathcal{D}_{.}(.)'
+    meaning: the singular value thresholding of a matrix A at lambda, which soft thresholds its singular values
+    concept: singular-value-thresholding
+    volume: C5
+  # C5 Data Analysis, Chapter 4
+  - latex: '\operatorname{df}(.)'
+    meaning: the effective degrees of freedom of a linear fit, the trace of its hat matrix, as df(lambda) for ridge regression
+    concept: effective-degrees-of-freedom
+    volume: C5
+  - latex: '\beta^*'
+    meaning: the true coefficients of a sparse linear model, with the support S of size k
+    concept: lasso
+    volume: C5

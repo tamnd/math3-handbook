@@ -55,7 +55,8 @@ ALT = ("The complex plane with the real axis from 0 to 21 and the imaginary axis
 @figure("c1-flp-wilkinson", size=(FULL, 1.9), aspect="auto", alt=ALT)
 def wilkinson(c):
     c.axes(0, 21.3, -3.3, 3.3, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[5, 10, 15, 20],
-           yticks=[-3, -2, -1, 1, 2, 3], origin=(0, 0), grid=True, over=0.4)
+           yticks=[-3, -2, -1, 1, 2, 3], origin=(0, 0), grid=True, over=0.4,
+           bare=["x10"])  # the computed root 10.1 - 0.64i sits on the number 10
     for k in range(1, 21):
         c.point((k, 0), color="ink", hollow=True, r=2.2)
     for r, i in ROOTS:

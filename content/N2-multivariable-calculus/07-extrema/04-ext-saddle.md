@@ -23,15 +23,13 @@ By @thm:second-derivative-test-rn, a critical point with an indefinite Hessian m
 
 ## Degenerate critical points
 
-At a degenerate critical point the terms of order three or four decide. The examples below are all at the origin, where each function has the gradient $\mathbf{0}$.
+In the examples below, the origin is a degenerate critical point, and the terms of order three or four decide.
 
 ::: example ex:ext-same-hessian (Three functions with the same Hessian matrix)
 The functions
 $$ x^2 + y^4, \qquad x^2 - y^4, \qquad x^2 + y^3 $$
 all have the Hessian matrix $\operatorname{diag}(2, 0)$ at the origin. The first is positive except at the origin, so it has a strict minimum there. The second is $-y^4 < 0$ on the $y$-axis and $x^2 > 0$ on the $x$-axis, so the origin is a saddle point. The third is $y^3$ on the $y$-axis, which takes both signs, so the origin is again a saddle point. The second derivatives cannot tell these three cases apart.
 :::
-
-The Hessian matrix can even be zero. Then $x^4 + y^4$ has a strict minimum, $-x^4 - y^4$ a strict maximum, and $x^4 - y^4$ a saddle point at the origin.
 
 ::: example ex:ext-monkey-saddle (The monkey saddle)
 Let $f(x, y) = x^3 - 3xy^2$. Its gradient is $(3x^2 - 3y^2, \ -6xy)$, which is zero only at the origin, and all its second partial derivatives are zero there. In polar coordinates $x = r\cos\theta$ and $y = r\sin\theta$,
@@ -45,7 +43,7 @@ The monkey saddle $x^3 - 3xy^2 = r^3 \cos 3\theta$. (a) The graph over the unit 
 
 ## Lines are not enough
 
-To show that a critical point is a strict local minimum, it is tempting to check each line through it. If $f$ has a strict minimum at $\mathbf{a}$ along each line through $\mathbf{a}$, must $f$ have a strict local minimum at $\mathbf{a}$? An example of Peano shows that the answer is no.
+If $f$ has a strict minimum at $\mathbf{a}$ along each line through $\mathbf{a}$, must $f$ have a strict local minimum at $\mathbf{a}$? An example of Peano shows that the answer is no.
 
 ::: example ex:ext-peano (A minimum on each line, but no minimum)
 Let

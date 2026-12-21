@@ -58,7 +58,7 @@ For random variables this is the definition of [[independent-random-variables]] 
 
 ## A π-system is enough
 
-The rectangles of @ex:indep-two-dice form a π-system: the intersection of two of them is again one of them. Chapter 1 showed that a probability is fixed by its values on a π-system that generates the σ-algebra (@thm:pspace-law-unique). The same argument, with the π-λ theorem of N6 (@thm:salg-pi-lambda), proves that independence is fixed on a π-system.
+The rectangles of @ex:indep-two-dice form a π-system. Chapter 1 showed that a probability is fixed by its values on a π-system that generates the σ-algebra (@thm:pspace-law-unique). The same argument, with the π-λ theorem of N6 (@thm:salg-pi-lambda), proves that independence is fixed on a π-system.
 
 ::: theorem thm:indep-pi-system (Independence is checked on π-systems)
 Let $(\mathcal{P}_i)_{i \in I}$ be classes of events, each a π-system. If the classes $\mathcal{P}_i$ are independent, then the σ-algebras $\sigma(\mathcal{P}_i)$ are independent.
@@ -78,7 +78,7 @@ So $\mathcal{D}$ is a Dynkin system, or λ-system (@def:salg-dynkin). It contain
 So the classes $\sigma(\mathcal{P}_{j_0})$ and $\mathcal{P}_j$ for $j \ne j_0$ are independent. Each class is still a π-system, so the same step applies to the next index of $J$. After $|J|$ steps each $\mathcal{P}_j$ is replaced by $\sigma(\mathcal{P}_j)$.
 :::
 
-The hypothesis is needed for each finite subfamily, and not only for the whole family $J$. In step 1 of the proof the smaller family gives $\Omega \in \mathcal{D}$. If $\Omega$ lies in each $\mathcal{P}_i$, as for the rectangles, the condition for the whole family contains the conditions for the smaller ones.
+The hypothesis is needed for each finite subfamily, since step 1 of the proof uses the smaller family. If $\Omega$ lies in each $\mathcal{P}_i$, as for the rectangles, the condition for the whole family contains the conditions for the smaller ones.
 
 The events $\{X \le x\}$, $x \in \mathbb{R}$, form a π-system that generates $\sigma(X)$. So the theorem gives the criterion of P1 for independence in terms of distribution functions, @exr:indep-joint-cdf: real random variables $X_1, \ldots, X_n$ are independent if and only if
 $$ \mathbb{P}(X_1 \le x_1, \ldots, X_n \le x_n) = \prod_{k=1}^{n} \mathbb{P}(X_k \le x_k) \quad \text{for all } x_1, \ldots, x_n \in \mathbb{R} . $$
@@ -86,7 +86,7 @@ For the coin tosses of Chapter 1, the cylinders $\{X_1 = b_1, \ldots, X_n = b_n\
 
 ## Blocks of an independent family
 
-An independent sequence can be cut into blocks, as in the monkey example of P1 (@ex:cp-monkey). Each block gives a σ-algebra. The next theorem says that these σ-algebras are again independent. It is used in almost every proof of this chapter.
+An independent sequence can be cut into blocks, as in the monkey example of P1 (@ex:cp-monkey). Each block gives a σ-algebra.
 
 @fig:indep-grouping shows such blocks for twelve variables.
 

@@ -2,7 +2,7 @@
 title: Classical sequents
 ---
 
-Gentzen gave two calculi in [@gentzen1935]: LJ for intuitionistic logic and LK for classical logic. The difference is small. In LK a sequent has a multiset of formulas on the right as well, and the rules are those of LJ with the right side free. This section gives LK in the form of Kleene, called G3cp in [@troelstra2000], shows that a search in it decides classical truth, and draws from this a short proof of cut elimination for LK.
+Gentzen gave two calculi in [@gentzen1935]: LJ for intuitionistic logic and LK for classical logic. In LK a sequent has a multiset of formulas on the right as well, and the rules are those of LJ with the right side free. This section gives LK in the form of Kleene, called G3cp in [@troelstra2000], shows that a search in it decides classical truth, and draws from this a short proof of cut elimination for LK.
 
 ## The calculus LK
 

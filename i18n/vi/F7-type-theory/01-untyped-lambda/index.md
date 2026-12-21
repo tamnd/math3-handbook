@@ -1,7 +1,7 @@
 ---
 title: "Phép tính λ không định kiểu"
 source: content/F7-type-theory/01-untyped-lambda/index.md
-source_hash: "bc2edb81"
+source_hash: "372a2a3d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Trong F4 mọi hàm đều được viết bằng `fun`, và Lean tính toán v�
 Đồ thị rút gọn của $(\lambda x.xx)((\lambda y.y)z)$. Mỗi hộp là một hạng thức mà hạng thức trên cùng đạt tới, và mỗi mũi tên là một bước của quy tắc. Một số đường đi mất hai bước và một số mất ba bước, nhưng mọi đường đi đều kết thúc tại $zz$, hạng thức duy nhất không có bước nào đi ra.
 :::
 
-Chương này định nghĩa các hạng thức cùng các biến tự do và ràng buộc của chúng, và phép đổi tên các biến ràng buộc làm cho hai hạng thức là như nhau. Nó định nghĩa phép thế với phép đổi tên ngăn một biến tự do bị bắt, rồi viết cùng các hạng thức đó bằng chỉ số de Bruijn, các số thay cho các biến ràng buộc, đó là cách Lean và mọi chương trình của tập này lưu trữ chúng. Nó định nghĩa phép rút gọn β và phép rút gọn η, và các hạng thức có và không có dạng chuẩn tắc. Định lý chính là định lý Church-Rosser: hai phép rút gọn của một hạng thức luôn có thể được nối lại, nên một hạng thức có nhiều nhất một dạng chuẩn tắc. Chứng minh dùng khai triển đầy đủ $M^*$ của một hạng thức, phép co mọi redex của nó cùng một lúc. Các mục cuối so sánh thứ tự co các redex, và nói vì sao một phép tính trong đó mọi hạng thức đều có thể được áp dụng cho chính nó không thể dùng làm một logic. Gói Go `examples/F7/ulc` phân tích cú pháp các hạng thức, dịch chúng sang chỉ số, thực hiện phép thế, rút gọn với một vết được in ra và tính $M^*$, để mọi phép rút gọn trong văn bản đều có thể được kiểm tra trên máy tính.
+Chương này định nghĩa các hạng thức, các biến tự do và ràng buộc của chúng, và tương đương α. Nó định nghĩa phép thế với phép đổi tên ngăn một biến tự do bị bắt, rồi viết các hạng thức bằng chỉ số de Bruijn, như cách Lean và mọi chương trình của tập này lưu trữ chúng. Nó định nghĩa phép rút gọn β, phép rút gọn η và dạng chuẩn tắc. Định lý chính là định lý Church-Rosser: hai phép rút gọn của một hạng thức luôn có thể được nối lại, nên một hạng thức có nhiều nhất một dạng chuẩn tắc. Chứng minh dùng khai triển đầy đủ $M^*$ của một hạng thức, phép co mọi redex của nó cùng một lúc. Các mục cuối so sánh thứ tự co các redex, và nói vì sao một phép tính trong đó mọi hạng thức đều có thể được áp dụng cho chính nó không thể dùng làm một logic. Gói Go `examples/F7/ulc` cho phép kiểm tra mọi phép rút gọn trong văn bản trên máy tính.
 
 ## Mục tiêu
 

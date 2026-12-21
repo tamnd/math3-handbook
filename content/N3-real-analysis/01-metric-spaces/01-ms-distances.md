@@ -16,7 +16,7 @@ The triangle inequality $d(x, z) \le d(x, y) + d(y, z)$ as a detour. (a) The way
 
 ## Three distances in the plane
 
-A point of the plane is a pair $x = (x_1, x_2)$ of real numbers. There are several natural ways to measure the distance between two points $x$ and $y$ of the plane. Each way combines the two differences $|x_1 - y_1|$ and $|x_2 - y_2|$ of the coordinates.
+A point of the plane is a pair $x = (x_1, x_2)$ of real numbers. Each distance below between two points $x$ and $y$ combines the two differences $|x_1 - y_1|$ and $|x_2 - y_2|$ of the coordinates.
 
 The [Euclidean distance]{.idx} is the length of the segment from $x$ to $y$, by the theorem of Pythagoras:
 $$ d_2(x, y) = \sqrt{(x_1 - y_1)^2 + (x_2 - y_2)^2} . $$
@@ -80,7 +80,7 @@ The same formulas define $d_1$, $d_2$ and $d_\infty$ on $\mathbb{R}^n$ for each 
 
 ## The three rules
 
-All the distances so far obey the same three rules. Nothing else about the line or the plane entered the proofs in N1 that limits are unique or that a convergent sequence is bounded. So the next section takes the three rules as the definition of a distance on any set, and then finds examples far from the plane.
+All the distances so far obey the same three rules. Nothing else about the line or the plane entered the proofs in N1 that limits are unique or that a convergent sequence is bounded. So the next section takes the three rules as the definition of a distance on any set.
 
 ::: check chk:ms-distances
 1. Compute $d_1$, $d_2$ and $d_\infty$ for the points $(-1, 3)$ and $(2, -1)$ of the plane.

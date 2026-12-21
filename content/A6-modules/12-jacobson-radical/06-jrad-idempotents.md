@@ -34,7 +34,7 @@ Input: a ring $R$, a test for membership in a nil ideal $N$, an element $a$ with
 3. check that $a^2 = a$, and return $e = a$
 :::
 
-The function `Lift` of `examples/A6/radical` works over any type with the ring operations it needs. The tests run it in $\mathbb{Z}/72$, $\mathbb{Z}/100$ and the $2 \times 2$ matrices over $\mathbb{Z}/4$. They also show that it rejects an $a$ with $a^2 - a \notin N$, a wrong membership test, such as $N = \{0, 6\}$, since the first step leaves the class, and a bound $s$ that is too small.
+The function `Lift` of `examples/A6/radical` works over any type with the ring operations it needs. The tests run it in $\mathbb{Z}/72$, $\mathbb{Z}/100$ and the $2 \times 2$ matrices over $\mathbb{Z}/4$.
 
 ```go file=examples/A6/radical/radical.go region=lift
 for range maxSteps {

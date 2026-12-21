@@ -2,7 +2,7 @@
 title: The cat map
 ---
 
-The maps of @sec:sst-persistence have finitely many periodic points, and their stability is a statement about these points. A map with infinitely many periodic points, all of them hyperbolic and dense, can also be stable. The first example is a linear map of the torus, which stretches in one direction and shrinks in another at every point. Arnold and Avez drew its action on the picture of a cat, and it has been called the cat map since.
+A map with infinitely many periodic points, all of them hyperbolic and dense, can also be stable. The first example is a linear map of the torus, which stretches in one direction and shrinks in another at every point.
 
 ## A linear map of the torus
 
@@ -15,7 +15,7 @@ $$ A = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix} , \qquad A^{-1} = \begin{pma
 
 Since $\det A = \pm 1$, the inverse $A^{-1}$ also has integer entries, so $f_A$ is a diffeomorphism of the torus with the inverse $f_{A^{-1}}$. Its lift is the linear map $A$, and its derivative at every point is $A$. For the cat map the trace is $3$ and the determinant $1$, so the eigenvalues are
 $$ \lambda = \frac{3 + \sqrt5}{2} = 2.618 , \qquad \lambda^{-1} = \frac{3 - \sqrt5}{2} = 0.382 , $$
-with the eigenvectors $e_u = (1, s)$ and $e_s = (1, -1/s)$, where $s = (\sqrt5 - 1)/2 = 0.618$. So every point is hyperbolic in the sense that the derivative expands $e_u$ by $\lambda$ and contracts $e_s$ by $\lambda^{-1}$. @fig:sst-cat-map shows how $A$ acts on the square: it shears the square into a parallelogram of area $1$, which the gluing cuts into pieces and puts back.
+with the eigenvectors $e_u = (1, s)$ and $e_s = (1, -1/s)$, where $s = (\sqrt5 - 1)/2 = 0.618$. So every point is hyperbolic in the sense that the derivative expands $e_u$ by $\lambda$ and contracts $e_s$ by $\lambda^{-1}$. @fig:sst-cat-map shows how $A$ acts on the square.
 
 ::: figure fig:sst-cat-map {fig=n10-sst-cat-map panels=2 width=1.0}
 The cat map. (a) The unit square (grey) and its image under $A$, the parallelogram with the corners $(0, 0)$, $(2, 1)$, $(3, 2)$ and $(1, 1)$. (b) The lines $x = 1$, $x = 2$ and $y = 1$ cut the parallelogram into four pieces; moved back by integer vectors, they tile the square again. This is $f_A$ on $T^2$.
@@ -23,7 +23,7 @@ The cat map. (a) The unit square (grey) and its image under $A$, the parallelogr
 
 ## Periodic points
 
-A periodic point of $f_A$ is a solution of $A^k x \equiv x$ modulo $\mathbb{Z}^2$. Counting the solutions is a question about lattices.
+A periodic point of $f_A$ is a solution of $A^k x \equiv x$ modulo $\mathbb{Z}^2$.
 
 ::: lemma lem:sst-lattice-count (Counting by a determinant)
 Let $B$ be a $2 \times 2$ integer matrix with $\det B \ne 0$. The number of points $x \in T^2$ with $Bx \in \mathbb{Z}^2$ is $|\det B|$.
@@ -47,9 +47,9 @@ Let $x = (a/N, b/N)$ with integers $a, b$ and $N \ge 1$. The finite set $G_N$ of
 By @lem:sst-lattice-count with $B = A^k - I$, the number of fixed points of $f_A^k$ is $|\det(A^k - I)| = |(\lambda^k - 1)(\lambda^{-k} - 1)| = \lambda^k + \lambda^{-k} - 2$. The trace $t_k = \lambda^k + \lambda^{-k}$ of $A^k$ satisfies $t_0 = 2$, $t_1 = 3$ and $t_{k+1} = 3t_k - t_{k-1}$, since $\lambda$ and $\lambda^{-1}$ are the roots of $z^2 = 3z - 1$. This gives $t_k = 3, 7, 18, 47, 123$. The derivative of $f_A^k$ is $A^k$, which is hyperbolic.
 :::
 
-For $k = 1$ the only fixed point is $0$, and for $k = 2$ the four points of prime period $2$ form two orbits (@exr:sst-cat-period-two). The count grows like $\lambda^k$, so $f_A$ has exponentially many periodic points of large period, in contrast with the maps of @thm:sst-interval.
+For $k = 1$ the only fixed point is $0$, and for $k = 2$ the four points of prime period $2$ form two orbits (@exr:sst-cat-period-two).
 
-The grid $G_N$ is a finite picture of the torus. A digital image of $N \times N$ pixels, moved by $f_A$, is scrambled, and it returns after the period of $f_A$ on $G_N$, the least $k$ with $A^k \equiv I$ modulo $N$. The matrix $A$ is the square of $M = \left(\begin{smallmatrix} 1 & 1 \\ 1 & 0 \end{smallmatrix}\right)$, whose powers are
+A digital image of $N \times N$ pixels, moved by $f_A$, is scrambled, and it returns after the period of $f_A$ on $G_N$, the least $k$ with $A^k \equiv I$ modulo $N$. The matrix $A$ is the square of $M = \left(\begin{smallmatrix} 1 & 1 \\ 1 & 0 \end{smallmatrix}\right)$, whose powers are
 $$ M^k = \begin{pmatrix} F_{k+1} & F_k \\ F_k & F_{k-1} \end{pmatrix} $$
 with the Fibonacci numbers $F_0 = 0$, $F_1 = 1$, $F_{k+1} = F_k + F_{k-1}$. So $M^k \equiv I$ modulo $N$ exactly when $F_k \equiv 0$ and $F_{k+1} \equiv 1$, and the order of $M$ modulo $N$ is the period $\pi(N)$ of the Fibonacci numbers modulo $N$, the Pisano period. The order of $A = M^2$ is $\pi(N)/2$ when $\pi(N)$ is even, and $\pi(N)$ otherwise. @alg:sst-cat-period follows the orbits on the grid, and @fig:sst-cat-periods plots the result.
 
@@ -107,7 +107,7 @@ The stable and unstable sets of $0$ cross each other at a dense set of points (@
 
 ## Structural stability
 
-The proof of the Hartman-Grobman theorem in Chapter 2 compared a hyperbolic linear map $A$ of $\mathbb{R}^n$ with a perturbation $A + F$, where $F$ is bounded with a small Lipschitz constant. A map of the torus near $f_A$ has a lift of exactly this form, with a periodic $F$. The same contraction builds the conjugacy, and it is periodic too.
+The proof of the Hartman-Grobman theorem in Chapter 2 compared a hyperbolic linear map $A$ of $\mathbb{R}^n$ with a perturbation $A + F$, where $F$ is bounded with a small Lipschitz constant. A map of the torus near $f_A$ has a lift of this form with $F$ periodic, and the same contraction builds a periodic conjugacy.
 
 ::: theorem thm:sst-cat-map (The cat map is structurally stable)
 Every hyperbolic toral automorphism $f_A$ is structurally stable. More precisely, there is an $\varepsilon > 0$ such that every $C^1$ diffeomorphism $g$ of $T^2$ with $d_1(f_A, g) < \varepsilon$ is conjugate to $f_A$ by a homeomorphism $h$ of $T^2$ with $h \circ g = f_A \circ h$. The conjugacy $h$ has a lift of the form $I + u$ with $u$ bounded and periodic.
@@ -121,9 +121,9 @@ Let $P \subseteq C_b$ be the set of the periodic maps in $C_b$, a closed subspac
 In the same way, @lem:hgr-unique with $f = A$ and $g = G$ gives $K = I + v$, $v$ periodic, with $K \circ A = G \circ K$. The composite $H \circ K = I + v + u \circ K$ is $I$ plus a bounded map, and $H \circ K \circ A = H \circ G \circ K = A \circ H \circ K$. The identity also satisfies this equation, so by the uniqueness in @lem:hgr-unique, with both perturbations $0$, $H \circ K = I$. Likewise $K \circ H \circ G = K \circ A \circ H = G \circ K \circ H$, and uniqueness with both perturbations $\Phi$ gives $K \circ H = I$. So $h$ is a homeomorphism of $T^2$ with the inverse induced by $K$.
 :::
 
-The conjugacy is near the identity: $\lVert u \rVert_\infty \le \lVert T(0) \rVert_\infty / (1 - \kappa)$, where $\kappa < 1$ is the contraction constant, and $T(0)$ is built from $\Phi$ only, so $u \to 0$ as $g \to f_A$. The proof used nothing about the cat map but the hyperbolicity of $A$ and the integer entries of $A$ and $A^{-1}$.
+The conjugacy is near the identity: $\lVert u \rVert_\infty \le \lVert T(0) \rVert_\infty / (1 - \kappa)$, where $\kappa < 1$ is the contraction constant, and $T(0)$ is built from $\Phi$ only, so $u \to 0$ as $g \to f_A$.
 
-A conjugacy near the identity is unique, for a reason that is worth isolating. Points of the torus that are different are pulled apart by the cat map, forwards or backwards in time.
+A conjugacy near the identity is unique, because the cat map pulls different points of the torus apart, forwards or backwards in time.
 
 ::: definition def:sst-expansive (Expansive map)
 A homeomorphism $f$ of a compact metric space $X$ is an **expansive map** if there is a $c > 0$ such that for any two points $x \ne y$ of $X$ there is an $n \in \mathbb{Z}$ with $d(f^n(x), f^n(y)) > c$. The number $c$ is an expansive constant of $f$.

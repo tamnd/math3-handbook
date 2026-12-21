@@ -1,14 +1,14 @@
 ---
 title: Dạng toàn phương
 source: content/N2-multivariable-calculus/07-extrema/02-ext-quadratic.md
-source_hash: "49a8f351"
+source_hash: "9c804db9"
 translator: agent
 reviewed_by: ""
 ---
 
 Gần một điểm tới hạn $\mathbf{a}$, công thức Taylor cấp hai (@thm:taylor-second-order-rn) cho
 $$ f(\mathbf{a} + \mathbf{h}) = f(\mathbf{a}) + \tfrac12 \, \mathbf{h}^{\mathsf T} H_f(\mathbf{a}) \, \mathbf{h} + o(\lVert \mathbf{h} \rVert^2) , $$ {#eq:ext-taylor-critical}
-vì số hạng tuyến tính $\nabla f(\mathbf{a}) \cdot \mathbf{h}$ bằng không. Vậy với $\mathbf{h}$ nhỏ, dấu của $f(\mathbf{a} + \mathbf{h}) - f(\mathbf{a})$ trước hết phụ thuộc vào dấu của dạng toàn phương $\mathbf{h}^{\mathsf T} H \mathbf{h}$. Mục này nhắc lại từ A1 cách tìm dấu của một dạng toàn phương, và bổ sung một sự kiện từ giải tích.
+vì số hạng tuyến tính $\nabla f(\mathbf{a}) \cdot \mathbf{h}$ bằng không. Vậy với $\mathbf{h}$ nhỏ, dấu của $f(\mathbf{a} + \mathbf{h}) - f(\mathbf{a})$ trước hết phụ thuộc vào dấu của dạng toàn phương $\mathbf{h}^{\mathsf T} H \mathbf{h}$.
 
 ## Bốn loại
 
@@ -20,7 +20,7 @@ Vậy dấu của các trị riêng cho biết loại của $A$. Ma trận là x
 
 ## Một chặn đều
 
-Với một biến, $f''(a) > 0$ là một số dương. Trong $\mathbb{R}^n$, dạng toàn phương dương theo mỗi hướng, và ta cần một chặn đúng cho mọi hướng cùng một lúc. Tính compact cho ta chặn đó.
+Với một biến, $f''(a) > 0$ là một số dương. Trong $\mathbb{R}^n$, ta cần một chặn đúng cho mọi hướng cùng một lúc, và tính compact cho ta chặn đó.
 
 ::: lemma lem:ext-definite-bound (Một dạng xác định dương bị chặn dưới)
 Cho $A$ là một ma trận đối xứng xác định dương cỡ $n \times n$. Khi đó có một $m > 0$ sao cho

@@ -1,7 +1,7 @@
 ---
 title: Độc lập đôi một không phải là độc lập toàn phần
 source: content/P3-probability-theory/03-independence-zero-one/03-indep-pairwise.md
-source_hash: "075d4f9f"
+source_hash: "5345c536"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ return bits.OnesCount(s&x) & 1 // the parity of the bits of x in S
 
 ## Phương sai vẫn cộng được
 
-Tính độc lập đôi một không thể thay cho tính độc lập toàn phần trong một tích của ba biến cố trở lên. Với hai biến một lúc thì nó đủ, và phương sai của một tổng chỉ cần các cặp.
+Phương sai của một tổng chỉ cần các cặp biến.
 
 ::: proposition prop:indep-variance-pairwise (Phương sai cộng được khi độc lập đôi một)
 Cho $X_1, \ldots, X_n$ độc lập đôi một với phương sai hữu hạn. Khi đó
