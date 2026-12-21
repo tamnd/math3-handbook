@@ -3172,7 +3172,7 @@ symbols:
     volume: N3
     local:
       - scope: N8/03-l2-theory
-        meaning: the complex two-sided sequences \ell^2(Z) with the sum of |c_n|^2 finite
+        meaning: the complex two-sided sequences with the sum of |c_n|^p finite, used here for p = 2 as \ell^2(Z)
   - latex: 'd_H(u, v)'
     meaning: the Hamming distance of two words of the same length, the number of places where they differ
     concept: hamming-distance
