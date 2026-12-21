@@ -22,7 +22,7 @@ $$ \kappa(x, y) = (x_{11} - x_{22})(y_{11} - y_{22}) . $$
 The matrix of $\kappa$ has rank $1$. Its radical is the plane $x_{11} = x_{22}$, spanned by $I$ and $E_{12}$ (@fig:kill-b2).
 :::
 
-::: figure fig:kill-b2 {fig=a9-kill-b2 width=0.9}
+::: figure fig:kill-b2 {fig=a9-kill-b2 width=0.8}
 Left: the matrix of $\kappa$ on $\mathfrak{b}_2$ in the basis $E_{11}$, $E_{22}$, $E_{12}$, with four nonzero entries. Right: the plane of the coordinates $x_{11}$ and $x_{22}$. On the line $x_{11} = x_{22}$, the radical, $\kappa(x, x) = (x_{11} - x_{22})^2$ is $0$. On each of the two thin lines on the two sides it is $1$.
 :::
 

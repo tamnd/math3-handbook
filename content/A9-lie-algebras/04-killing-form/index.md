@@ -4,7 +4,7 @@ title: The Killing form and Cartan's criteria
 
 Each element $x$ of a Lie algebra $L$ acts on $L$ by the linear map $\operatorname{ad} x$. For two elements, the number $\operatorname{tr}(\operatorname{ad} x \operatorname{ad} y)$ is a symmetric bilinear form on $L$. We can compute it from a table of brackets (@fig:kill-opening).
 
-::: figure fig:kill-opening {fig=a9-kill-opening width=0.8}
+::: figure fig:kill-opening {fig=a9-kill-opening width=0.55}
 The matrix of the form $\kappa(x, y) = \operatorname{tr}(\operatorname{ad} x \operatorname{ad} y)$ on $\mathfrak{sl}_2$ in the basis $e$, $h$, $f$. Its three nonzero entries are shaded. The determinant is $-128$.
 :::
 

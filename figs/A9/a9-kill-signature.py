@@ -48,6 +48,7 @@ def ring(rho, z, a0, a1, n=60):
 R = 1 / math.sqrt(2)
 V, TOP = math.sqrt(1 / 8), 0.95      # the height of a vertex, and the height where the drawing cuts the sheets
 RIM = math.sqrt(TOP ** 2 - 1 / 8)
+TH = math.degrees(math.asin(TOP * SI / CO / RIM))   # the angle on the rim where the outline meets it
 assert abs(8 * (TOP ** 2 - RIM ** 2) - 1) < 1e-12
 
 
@@ -69,12 +70,12 @@ ALT = ("Two surfaces in space with three axes each. Left, named so_3: a sphere a
        "the axes p and q between them. No sheet meets the plane of p and q.")
 
 
-def axes(c, names, up, low, side, start):
-    c.arrow(proj((0, 0, start)), proj((0, 0, up)), color="muted", width=0.5)
-    c.arrow(proj((side[0], 0, 0)), proj((1.15, 0, 0)), color="muted", width=0.5)
-    c.arrow(proj((0, -side[1], 0)), proj((0, -1.9, 0)), color="muted", width=0.5)
-    c.label(proj((1.15, 0, 0)), names[0], pos="right", size="footnotesize")
-    c.label(proj((0, -1.9, 0)), names[1], pos="left", size="footnotesize")
+def axes(c, names, len1, len2, up, start):
+    """Two axes in the horizontal plane, drawn from the distance start on, and the end of the vertical axis."""
+    for name, a, n, pos in ((names[0], -120, len1, "left"), (names[1], -30, len2, "right")):
+        d = (math.cos(math.radians(a)), math.sin(math.radians(a)))
+        c.arrow(proj((start * d[0], start * d[1], 0)), proj((n * d[0], n * d[1], 0)), color="muted", width=0.5)
+        c.label(proj((n * d[0], n * d[1], 0)), name, pos=pos, size="footnotesize")
     c.label(proj((0, 0, up)), names[2], pos="above", size="footnotesize")
 
 
@@ -84,20 +85,24 @@ def signature(left, right):
     c.circle((0, 0), R, fill=tint("accent", 0.85), color="accent", width=1.0)
     c.path(ring(R, 0, 0, 180), color="accent", width=0.6, dash="dashed")
     c.path(ring(R, 0, 180, 360), color="accent", width=0.6)
-    axes(c, ("u_1", "u_2", "u_3"), 1.15, 0, (R, R), R * CO)
+    axes(c, ("u_1", "u_2", "u_3"), 1.7, 1.25, 1.15, R)
+    c.arrow(proj((0, 0, R)), proj((0, 0, 1.15)), color="muted", width=0.5)
     c.point((0, 0), color="ink", r=1.2)
     c.label((-1.25, 1.0), r"\mathfrak{so}_3", pos="right", size="footnotesize")
     c = right
     lower = outline(-1)
-    c.path(lower + ring(RIM, -TOP, 0, -180)[1:-1], closed=True, fill=tint("accent", 0.85), color=None)
+    c.path(lower + ring(RIM, -TOP, TH, -180 - TH)[1:-1], closed=True, fill=tint("accent", 0.85), color=None)
     c.path(lower, color="accent", width=1.0)
-    c.path(ring(RIM, -TOP, 180, 360), color="accent", width=0.8)
-    c.path(ring(RIM, -TOP, 0, 180), color="accent", width=0.6, dash="dashed")
+    c.path(ring(RIM, -TOP, TH, -180 - TH), color="accent", width=0.8)
+    c.path(ring(RIM, -TOP, TH, 180 - TH), color="accent", width=0.6, dash="dashed")
     upper = outline(1)
-    c.path(upper + ring(RIM, TOP, 0, 180)[1:-1], closed=True, fill=tint("accent", 0.85), color=None)
+    c.path(upper + ring(RIM, TOP, -TH, 180 + TH)[1:-1], closed=True, fill=tint("accent", 0.85), color=None)
     c.path(ring(RIM, TOP, 0, 360, 120), closed=True, fill=tint("accent", 0.93), color="accent", width=0.8)
     c.path(upper, color="accent", width=1.0)
-    axes(c, ("p", "q", "r"), 1.35, 0, (0, 0), 0)
-    c.segment(proj((-1.0, 0, 0)), (0, 0), color="muted", width=0.5)
+    axes(c, ("p", "q", "r"), 1.6, 1.25, 1.35, 0)
+    low, front = upper[60][1], TOP * CO - RIM * SI   # behind the front of the upper sheet the axis r is dashed
+    c.segment((0, 0), (0, low), color="muted", width=0.5)
+    c.segment((0, low), (0, front), color="muted", width=0.5, dash="dashed")
+    c.arrow((0, front), proj((0, 0, 1.35)), color="muted", width=0.5)
     c.point((0, 0), color="ink", r=1.2)
     c.label((-1.45, 1.0), r"\mathfrak{sl}_2(\mathbb{R})", pos="center", size="footnotesize")

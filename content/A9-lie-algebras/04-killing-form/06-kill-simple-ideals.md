@@ -64,7 +64,7 @@ $$ \mathfrak{so}_4 = I \oplus I^{\perp} \cong \mathfrak{sl}_2 \times \mathfrak{s
 By @cor:kill-ideals the ideals of $\mathfrak{so}_4$ are $0$, $I$, $I^{\perp}$ and $\mathfrak{so}_4$.
 :::
 
-::: figure fig:kill-simple-ideals {fig=a9-kill-simple-ideals width=0.95}
+::: figure fig:kill-simple-ideals {fig=a9-kill-simple-ideals width=0.9}
 The matrix of $\kappa$ on $\mathfrak{so}_4$ in the basis $X_1, X_2, X_3, Y_1, Y_2, Y_3$. It is diagonal with the six entries $-2$. The two shaded $3 \times 3$ blocks are the ideals $I$ and $I^{\perp}$, two copies of $\mathfrak{sl}_2$. At the right are the matrices of $2X_1$ and $2Y_1$.
 :::
 

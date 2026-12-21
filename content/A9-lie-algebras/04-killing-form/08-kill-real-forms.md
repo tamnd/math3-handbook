@@ -19,7 +19,7 @@ Let $k = \mathbb{R}$. A subspace $U$ of $L$ on which $\kappa_L(x, x) > 0$ for $x
 We write the signature as the pair (number of positive squares, number of negative squares), as in A2 (@def:form-signature). For $\mathfrak{sl}_2(\mathbb{R})$, the vectors $h$, $e + f$ and $e - f$ are orthogonal for $\kappa$, with the values $8$, $8$ and $-8$. For $\mathfrak{so}_3$ we have $\kappa(u, u) = -2|u|^2$. So the signatures are $(2, 1)$ and $(0, 3)$ (@fig:kill-signature).
 
 ::: figure fig:kill-signature {fig=a9-kill-signature width=0.95}
-The surfaces $\kappa(x, x) = -1$. Left: in $\mathfrak{so}_3$ with coordinates $u_1, u_2, u_3$ it is $2(u_1^2 + u_2^2 + u_3^2) = 1$, a sphere of radius $1/\sqrt2$. Right: in $\mathfrak{sl}_2(\mathbb{R})$, for $x = ph + q(e + f) + r(e - f)$, it is $8(r^2 - p^2 - q^2) = 1$, a hyperboloid with two sheets around the $r$ axis.
+The surfaces $\kappa(x, x) = -1$. Left (a): in $\mathfrak{so}_3$ with coordinates $u_1, u_2, u_3$ it is $2(u_1^2 + u_2^2 + u_3^2) = 1$, a sphere of radius $1/\sqrt2$. Right (b): in $\mathfrak{sl}_2(\mathbb{R})$, for $x = ph + q(e + f) + r(e - f)$, it is $8(r^2 - p^2 - q^2) = 1$, a hyperboloid with two sheets around the $r$ axis.
 :::
 
 ::: corollary cor:kill-real-forms (Two real algebras with one complexification)

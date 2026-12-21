@@ -29,7 +29,7 @@ By @lem:kill-sandwich the four terms have the traces $n\operatorname{tr}(xy)$, $
 
 For $n = 2$ part 2 gives the form $4\operatorname{tr}(xy)$ of Section 4.1. Part 1 shows that the identity lies in the radical on $\mathfrak{gl}_n$: $\kappa(I, y) = 2n\operatorname{tr} y - 2n\operatorname{tr} y = 0$. On $\mathfrak{gl}_2$, outside characteristic $2$, the form has rank $3$, and its radical is the line of $I$ (@fig:kill-gl2).
 
-::: figure fig:kill-gl2 {fig=a9-kill-gl2 width=0.95}
+::: figure fig:kill-gl2 {fig=a9-kill-gl2 width=0.85}
 The Killing form of $\mathfrak{gl}_2$ over $\mathbb{R}$. Left: its matrix in the basis $E_{11}$, $E_{12}$, $E_{21}$, $E_{22}$, with the six nonzero entries shaded. Right: the plane of the diagonal matrices $\operatorname{diag}(a, d)$, where $\kappa(x, x) = 2(a - d)^2$. The thick line is the radical, the line of the identity. On each of the two thin lines $a - d = 1$ and $a - d = -1$, $\kappa(x, x) = 2$.
 :::
 
@@ -39,7 +39,7 @@ $$ \det = \begin{vmatrix} 0 & 6 \\ 6 & 0 \end{vmatrix}^3 \begin{vmatrix} 12 & -6
 So $\kappa$ is nondegenerate exactly when the characteristic of $k$ is neither $2$ nor $3$.
 :::
 
-::: figure fig:kill-gram-sl3 {fig=a9-kill-gram-sl3 width=0.7}
+::: figure fig:kill-gram-sl3 {fig=a9-kill-gram-sl3 width=0.55}
 The $8 \times 8$ matrix of $\kappa$ on $\mathfrak{sl}_3$ in the basis $E_{12}$, $E_{13}$, $E_{21}$, $E_{23}$, $E_{31}$, $E_{32}$, $h_1$, $h_2$. The ten nonzero entries are shaded and printed, and the other $54$ entries are $0$.
 :::
 
@@ -68,7 +68,7 @@ In part 2, $T\sigma(z) = xyJz^{\mathsf T}J - xJz^{\mathsf T}Jy - yJz^{\mathsf T}
 
 The constants of the three families are in @fig:kill-constants. For $n = 2$ the constant of $\mathfrak{so}_n$ is $0$, since $\mathfrak{so}_2$ is abelian. On $\mathfrak{so}_3$, with $[e_1, e_2] = e_3$, $[e_2, e_3] = e_1$ and $[e_3, e_1] = e_2$, @exr:kill-so3 finds $\kappa(u, v) = -2\, u \cdot v$, with determinant $-8$.
 
-::: figure fig:kill-constants {fig=a9-kill-constants width=0.85}
+::: figure fig:kill-constants {fig=a9-kill-constants width=0.8}
 The constants $c$ with $\kappa(x, y) = c\operatorname{tr}(xy)$, for $n$ from $2$ to $6$: $2n$ for $\mathfrak{sl}_n$, $n - 2$ for $\mathfrak{so}_n$ and $2n + 2$ for $\mathfrak{sp}_{2n}$. Each constant is written next to its point.
 :::
 

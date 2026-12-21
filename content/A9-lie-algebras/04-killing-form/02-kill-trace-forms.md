@@ -60,7 +60,7 @@ Let $x \in I^{\perp}$, $y \in L$ and $u \in I$. Then $([x, y], u) = (x, [y, u]) 
 
 An ideal can meet its orthogonal space: for $\kappa$ on $\mathfrak{b}_2$, the ideal $I = \operatorname{rad} \kappa$ has $I^{\perp} = \mathfrak{b}_2$. @fig:kill-perp shows an ideal of $\mathfrak{gl}_2$ that does not meet its orthogonal space.
 
-::: figure fig:kill-perp {fig=a9-kill-perp width=0.85}
+::: figure fig:kill-perp {fig=a9-kill-perp width=0.5}
 The invariant form $\operatorname{tr}(xy)$ on the diagonal matrices $\operatorname{diag}(a, b)$ in $\mathfrak{gl}_2$ over $\mathbb{R}$, drawn as the plane with coordinates $a$ and $b$. The line $a = b$ is the ideal $\mathbb{R}I$. The line $a + b = 0$ is the diagonal part of $(\mathbb{R}I)^{\perp} = \mathfrak{sl}_2$, and it contains $h$. The marked points are $I$ and $h$.
 :::
 
