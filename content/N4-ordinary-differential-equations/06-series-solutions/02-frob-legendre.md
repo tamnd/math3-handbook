@@ -4,7 +4,7 @@ title: Legendre's equation
 
 The equation
 $$ (1 - t^2) y'' - 2t y' + \lambda y = 0 $$ {#eq:frob-legendre}
-with a real parameter $\lambda$ is **Legendre's equation**. It comes from the Laplace equation in spherical coordinates, where $t = \cos \theta$ is the cosine of the angle to the axis, and N9 derives it there. Its points $\pm 1$ are singular, the poles of the sphere. At $0$ it has the ordinary point of @def:frob-ordinary-point, and this section solves it there by a series.
+with a real parameter $\lambda$ is **Legendre's equation**. It comes from the Laplace equation in spherical coordinates, where $t = \cos \theta$ is the cosine of the angle to the axis, and N9 derives it there. This section solves it by a series at the ordinary point $0$ (@def:frob-ordinary-point).
 
 ## The recurrence
 
@@ -22,7 +22,7 @@ $$ y(t) = t + \frac{t^3}{3} + \frac{t^5}{5} + \cdots = \frac12 \ln \frac{1 + t}{
 This second solution tends to infinity at both ends of $(-1, 1)$. It is $Q_0$, the companion of the function $Q_1$ of @ex:lvar-legendre-q.
 :::
 
-The example shows the general rule. If the series does not terminate, its coefficients behave for large $k$ like a constant times $1/k$, and the solution has a logarithmic singularity at $1$ or at $-1$. We do not prove this here. In the applications $t = \cos \theta$ runs over all of $[-1, 1]$, and only the polynomial solutions stay bounded there. Chapter 8 returns to this as an eigenvalue problem: the values $\lambda = n(n + 1)$ are the eigenvalues.
+In general, if the series does not terminate, its coefficients behave for large $k$ like a constant times $1/k$, and the solution has a logarithmic singularity at $1$ or at $-1$. We do not prove this here. In the applications $t = \cos \theta$ runs over all of $[-1, 1]$, and only the polynomial solutions stay bounded there. Chapter 8 returns to this as an eigenvalue problem: the values $\lambda = n(n + 1)$ are the eigenvalues.
 
 ## The Legendre polynomials
 
@@ -39,7 +39,7 @@ For $n = 0, 1, 2, \dots$ the **Legendre polynomials** $P_n$ are the polynomial s
 
 The first six are
 $$ \begin{aligned} P_0 &= 1 , & P_1 &= t , & P_2 &= \tfrac12 (3t^2 - 1) , \\ P_3 &= \tfrac12 (5t^3 - 3t) , & P_4 &= \tfrac18 (35 t^4 - 30 t^2 + 3) , & P_5 &= \tfrac18 (63 t^5 - 70 t^3 + 15 t) . \end{aligned} $$
-$P_n$ has the parity of $n$ and degree $n$. @fig:frob-legendre draws them. Each $P_n$ has $n$ zeros in $(-1, 1)$, and $|P_n| \le 1$ there.
+$P_n$ has the parity of $n$ and degree $n$, and $|P_n| \le 1$ on $[-1, 1]$. @fig:frob-legendre draws them.
 
 ::: figure fig:frob-legendre {fig=n4-frob-legendre width=0.9}
 The Legendre polynomials $P_0$ to $P_5$ on $[-1, 1]$. All of them have the value $1$ at $t = 1$ and the value $(-1)^n$ at $t = -1$. $P_n$ has $n$ simple zeros in $(-1, 1)$, and the zeros of $P_n$ and $P_{n+1}$ alternate.
@@ -66,8 +66,6 @@ Its test checks $P_5$ above and $P_4(0) = \frac38$.
 
 ## Rodrigues' formula
 
-There is a closed form for $P_n$ as a derivative.
-
 ::: proposition prop:frob-rodrigues (Rodrigues' formula)
 For $n \ge 0$,
 $$ P_n(t) = \frac{1}{2^n \, n!} \, \frac{d^n}{dt^n} (t^2 - 1)^n . $$ {#eq:frob-rodrigues}
@@ -85,7 +83,6 @@ For $v = u^{(n)}$ this is $(t^2 - 1) v'' + 2t v' - n(n + 1) v = 0$, which is @eq
 
 The term $(1 - t^2) y'' - 2t y'$ is the derivative $\big( (1 - t^2) y' \big)'$, so Legendre's equation can be written
 $$ \big( (1 - t^2) P_n' \big)' + n(n + 1) P_n = 0 . $$ {#eq:frob-legendre-selfadjoint}
-This form gives an integral relation between different $P_n$.
 
 ::: theorem thm:frob-legendre-orthogonal (Orthogonality of the Legendre polynomials)
 For $m \ne n$,
@@ -103,7 +100,7 @@ The left side is the derivative of $(1 - t^2)(P_n' P_m - P_m' P_n)$, by the prod
 
 With Rodrigues' formula and integration by parts one finds the norms,
 $$ \int_{-1}^{1} P_n(t)^2 \, dt = \frac{2}{2n + 1} , $$ {#eq:frob-legendre-norm}
-in @exr:frob-legendre-norm. In the language of A2 the $P_n$ are an orthogonal basis of the polynomials for the inner product $\langle f, g \rangle = \int_{-1}^1 f g \, dt$. The $P_n$ arise from $1, t, t^2, \dots$ by the Gram-Schmidt process, up to factors, since $P_n$ has degree $n$ and is orthogonal to all polynomials of lower degree. A polynomial $f$ of degree $N$ is $\sum_{n \le N} c_n P_n$ with $c_n = \frac{2n + 1}{2} \int_{-1}^1 f P_n \, dt$.
+in @exr:frob-legendre-norm. In the language of A2 the $P_n$ are an orthogonal basis of the polynomials for the inner product $\langle f, g \rangle = \int_{-1}^1 f g \, dt$. A polynomial $f$ of degree $N$ is $\sum_{n \le N} c_n P_n$ with $c_n = \frac{2n + 1}{2} \int_{-1}^1 f P_n \, dt$.
 
 ::: check chk:frob-legendre
 1. Use @eq:frob-legendre-recurrence to find $P_3$ from $a_1 = 1$, and normalize it.

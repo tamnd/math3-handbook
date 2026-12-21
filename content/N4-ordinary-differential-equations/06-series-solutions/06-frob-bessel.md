@@ -4,7 +4,7 @@ title: Bessel's equation
 
 The equation
 $$ x^2 y'' + x y' + (x^2 - \nu^2) \, y = 0 , \qquad x > 0 , $$ {#eq:frob-bessel}
-with a constant $\nu \ge 0$ is **Bessel's equation** of order $\nu$. For this equation it is usual to write $x$ for the variable. It appears whenever the Laplace operator is separated in polar or cylindrical coordinates: for the vibrating drum of @sec:frob-bessel-zeros, for heat in a cylinder and for waves in a pipe. Its only singular point in $\mathbb{R}$ is $0$, a regular singular point by @ex:frob-singular-kinds, with the indicial polynomial $F(r) = r^2 - \nu^2$ and the exponents $\pm \nu$.
+with a constant $\nu \ge 0$ is **Bessel's equation** of order $\nu$. For this equation it is usual to write $x$ for the variable. It appears whenever the Laplace operator is separated in polar or cylindrical coordinates, for example for the vibrating drum of @sec:frob-bessel-zeros. Its only singular point in $\mathbb{R}$ is $0$, a regular singular point by @ex:frob-singular-kinds, with the indicial polynomial $F(r) = r^2 - \nu^2$ and the exponents $\pm \nu$.
 
 ## The Bessel functions of the first kind
 
@@ -41,7 +41,7 @@ A bounded function and an unbounded function are not multiples of each other, so
 $$ J_{-n}(x) = \sum_{l \ge 0} \frac{(-1)^{n + l}}{(n + l)! \, l!} \Big( \frac{x}{2} \Big)^{2l + n} = (-1)^n J_n(x) . $$
 :::
 
-For non-integer $\nu$ whose exponents $\pm\nu$ differ by an integer, that is for $\nu = \frac12, \frac32, \dots$, the theorem gives two independent solutions without a logarithm. This is the case $c = 0$ of @prop:frob-log-case: the odd coefficients vanish, and the step $k = 2\nu$, which is odd, has $0$ on both sides. For an integer $\nu = n$ the theorem gives only one solution, and the second needs a logarithm.
+For non-integer $\nu$ whose exponents $\pm\nu$ differ by an integer, that is for $\nu = \frac12, \frac32, \dots$, the theorem gives two independent solutions without a logarithm. This is the case $c = 0$ of @prop:frob-log-case: the odd coefficients vanish, and the step $k = 2\nu$, which is odd, has $0$ on both sides.
 
 The case $\nu = \frac12$ is elementary. @exr:lvar-normal-form found the solutions $x^{-1/2} \sin x$ and $x^{-1/2} \cos x$, and the series gives the factors.
 
@@ -60,8 +60,6 @@ The sum over $m$ is $\sqrt{2/(\pi x)} \sin x$.
 
 ## Recurrences
 
-The Bessel functions of neighbouring orders are tied by derivatives.
-
 ::: proposition prop:frob-bessel-recurrence (Recurrences of the Bessel functions)
 For real $\nu$ and $x > 0$,
 $$ \big( x^\nu J_\nu(x) \big)' = x^\nu J_{\nu - 1}(x) , \qquad \big( x^{-\nu} J_\nu(x) \big)' = -x^{-\nu} J_{\nu + 1}(x) . $$ {#eq:frob-bessel-derivative}
@@ -78,15 +76,13 @@ $$ \frac{(-1)^m \, x^{2m - 1}}{2^{2m + \nu - 1} (m - 1)! \, \Gamma(m + \nu + 1)}
 the term $m - 1$ of $-x^{-\nu} J_{\nu + 1}$. Expanding the derivatives in @eq:frob-bessel-derivative gives $J_\nu' + \frac{\nu}{x} J_\nu = J_{\nu - 1}$ and $J_\nu' - \frac{\nu}{x} J_\nu = -J_{\nu + 1}$. The sum and the difference of these two equations are @eq:frob-bessel-three-term. For $\nu = 0$ the second gives $J_0' = -J_1$.
 :::
 
-The first relation of @eq:frob-bessel-three-term computes $J_{n+1}$ from $J_n$ and $J_{n-1}$. With @prop:frob-bessel-half it gives all $J_{n + 1/2}$ in terms of $\sin$, $\cos$ and powers of $x$. @fig:frob-bessel-j draws $J_0$, $J_1$ and $J_2$. They oscillate like damped waves, and the zeros of $J_0$ and $J_1$ alternate.
+The first relation of @eq:frob-bessel-three-term computes $J_{n+1}$ from $J_n$ and $J_{n-1}$. With @prop:frob-bessel-half it gives all $J_{n + 1/2}$ in terms of $\sin$, $\cos$ and powers of $x$. @fig:frob-bessel-j draws $J_0$, $J_1$ and $J_2$.
 
 ::: figure fig:frob-bessel-j {fig=n4-frob-bessel-j width=0.9}
 The Bessel functions $J_0$ (solid), $J_1$ (dashed) and $J_2$ (dotted) for $0 \le x \le 20$. $J_0(0) = 1$, while $J_n$ starts like $(x/2)^n / n!$ for $n \ge 1$. The amplitudes decay like $x^{-1/2}$, and the distance of consecutive zeros tends to $\pi$.
 :::
 
 ## The generating function
-
-The functions $J_n$ of integer order are the coefficients of one function of two variables.
 
 ::: example ex:frob-generating (The generating function)
 For $x > 0$ and $z \ne 0$,
@@ -96,8 +92,6 @@ $$ \sum_{m \ge 0} \frac{(-1)^m}{m! \, (n + m)!} \Big( \frac{x}{2} \Big)^{n + 2m}
 For $n < 0$, replacing $z$ by $-1/z$ leaves the left side unchanged, so the coefficient of $z^{n}$ is $(-1)^n J_{-n} = J_n$. With $z = 1$ the left side is $1$. The odd terms cancel in pairs, since $J_{-n} = -J_n$ for odd $n$, and
 $$ 1 = J_0(x) + 2 J_2(x) + 2 J_4(x) + 2 J_6(x) + \cdots . $$ {#eq:frob-bessel-sum}
 :::
-
-[@watson1922, Section 2.1] takes @eq:frob-generating as the definition of $J_n$, and derives the series and the equation from it.
 
 ## Computing $J_n$
 

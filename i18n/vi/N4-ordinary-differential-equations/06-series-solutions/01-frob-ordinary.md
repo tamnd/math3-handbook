@@ -1,12 +1,12 @@
 ---
 title: Nghiệm dạng chuỗi lũy thừa
 source: content/N4-ordinary-differential-equations/06-series-solutions/01-frob-ordinary.md
-source_hash: "0fda378c"
+source_hash: 61ebe7cc
 translator: agent
 reviewed_by: ""
 ---
 
-Chương 5 đã chứng minh rằng một phương trình tuyến tính với các hệ số liên tục có nghiệm trên toàn bộ khoảng, nhưng không cho công thức nào của các nghiệm đó. Khi các hệ số là chuỗi lũy thừa, các nghiệm cũng là chuỗi lũy thừa, và hệ số của chúng suy ra từ một hệ thức truy hồi. Mục này tìm hệ thức truy hồi và chứng minh rằng chuỗi hội tụ xa ít nhất bằng các chuỗi của các hệ số.
+Chương 5 đã chứng minh rằng một phương trình tuyến tính với các hệ số liên tục có nghiệm trên toàn bộ khoảng, nhưng không cho công thức nào của các nghiệm đó. Khi các hệ số là chuỗi lũy thừa, các nghiệm cũng là chuỗi lũy thừa, và hệ số của chúng suy ra từ một hệ thức truy hồi.
 
 ## Hệ thức truy hồi
 
@@ -79,13 +79,13 @@ for k := 0; k+2 < n; k++ {
 }
 ```
 
-Với phương trình Airy, $p = 0$ và $q = -t$. Với $60$ hệ số và các giá trị ban đầu của $\mathrm{Ai}$ từ @ex:foe-airy, các bài kiểm thử của gói tìm được $\mathrm{Ai}(1) = 0.135292416312881$ và $\mathrm{Ai}(-2) = 0.227407428201686$, với mọi chữ số đều đúng. Một chuỗi hội tụ với mọi $t$ vẫn cần nhiều số hạng hơn khi $|t|$ lớn hơn. @fig:frob-partial-sums so sánh các tổng riêng với nghiệm tính bằng phương pháp Runge-Kutta.
+Với phương trình Airy, $p = 0$ và $q = -t$. Với $60$ hệ số và các giá trị ban đầu của $\mathrm{Ai}$ từ @ex:foe-airy, các bài kiểm thử của gói tìm được $\mathrm{Ai}(1) = 0.135292416312881$ và $\mathrm{Ai}(-2) = 0.227407428201686$, với mọi chữ số đều đúng. @fig:frob-partial-sums so sánh các tổng riêng với nghiệm tính bằng phương pháp Runge-Kutta.
 
 ::: figure fig:frob-partial-sums {fig=n4-frob-partial-sums width=0.9}
 Các tổng riêng của chuỗi của $\mathrm{Ai}$ tới bậc $6$, $12$ và $24$ (nét mảnh, chấm, đứt), so với $\mathrm{Ai}$ tính bằng phương pháp Runge-Kutta (nét liền), với $-8 \le t \le 3$. Mỗi tổng riêng gần $\mathrm{Ai}$ ở gần $0$ và rời khỏi nó ở một khoảng cách tăng theo bậc. Các tổng riêng bậc $6$, $12$ và $24$ cách $\mathrm{Ai}$ không quá $0.02$ cho tới khoảng $t = -1.7$, $-2.8$ và $-4.5$.
 :::
 
-Khi $|t|$ lớn, các số hạng của chuỗi lúc đầu tăng rồi sau đó giảm, và chúng đổi dấu xen kẽ khi $t < 0$. Một tổng của các số hạng lớn cho một kết quả nhỏ sẽ mất chữ số trong số học dấu phẩy động. Vậy chuỗi tốt ở gần $0$, và ở xa thì các phương pháp khác thay thế: tích phân số phương trình, hoặc các dạng tiệm cận của @sec:frob-hermite-airy.
+Khi $|t|$ lớn, các số hạng của chuỗi lúc đầu tăng rồi sau đó giảm, đổi dấu xen kẽ khi $t < 0$, và một tổng của các số hạng lớn cho một kết quả nhỏ sẽ mất chữ số trong số học dấu phẩy động. Vậy chuỗi tốt ở gần $0$, và ở xa thì các phương pháp khác thay thế: tích phân số phương trình, hoặc các dạng tiệm cận của @sec:frob-hermite-airy.
 
 ::: check chk:frob-ordinary
 1. Tìm các điểm kỳ dị của $t(1 - t) y'' + (1 - 2t) y' + y = 0$.

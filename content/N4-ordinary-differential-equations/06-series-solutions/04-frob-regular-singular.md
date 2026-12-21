@@ -8,7 +8,7 @@ At a singular point the solutions need not be analytic. The Euler-Cauchy equatio
 
 Multiply @eq:frob-second-order by $t^2$. If $t p(t)$ and $t^2 q(t)$ are analytic at $0$, we may write the equation as
 $$ t^2 y'' + t \, \tilde p(t) \, y' + \tilde q(t) \, y = 0 , \qquad \tilde p(t) = \sum_m \tilde p_m t^m , \quad \tilde q(t) = \sum_m \tilde q_m t^m , $$ {#eq:frob-regular-form}
-with analytic $\tilde p = t p$ and $\tilde q = t^2 q$. For constant $\tilde p$ and $\tilde q$ this is the Euler-Cauchy equation. In general it is an Euler-Cauchy equation plus terms that are smaller by a factor $t$ near $0$.
+with analytic $\tilde p = t p$ and $\tilde q = t^2 q$. For constant $\tilde p$ and $\tilde q$ this is the Euler-Cauchy equation, and in general the other terms are smaller by a factor $t$ near $0$.
 
 ::: definition def:frob-regular-singular (Regular and irregular singular points)
 A singular point $t_0$ of $y'' + p(t) y' + q(t) y = 0$ is a **regular singular point** if $(t - t_0) p(t)$ and $(t - t_0)^2 q(t)$ are analytic at $t_0$. A singular point that is not regular is an **irregular singular point**.
@@ -26,7 +26,7 @@ $$ t^2 y'' + t \, p(t) \, y' + q(t) \, y = 0 . $$ {#eq:frob-regular}
 3. The equation $t^2 y'' + (3t - 1) y' + y = 0$ has $t p(t) = (3t - 1)/t$, which is not analytic at $0$. The point $0$ is an irregular singular point.
 :::
 
-At an irregular singular point a series can fail completely. For the third equation try $y = \sum_k a_k t^k$. The coefficient of $t^k$ is $k(k - 1) a_k + 3k a_k - (k + 1) a_{k+1} + a_k$, so $(k + 1) a_{k+1} = (k + 1)^2 a_k$ and $a_k = k! \, a_0$. The series $\sum_k k! \, t^k$ satisfies the equation term by term, but it converges only at $t = 0$. Such divergent series still carry information about the solutions near the singular point, and N23 treats them as asymptotic expansions.
+At an irregular singular point a series can fail completely. For the third equation try $y = \sum_k a_k t^k$. The coefficient of $t^k$ is $k(k - 1) a_k + 3k a_k - (k + 1) a_{k+1} + a_k$, so $(k + 1) a_{k+1} = (k + 1)^2 a_k$ and $a_k = k! \, a_0$. The series $\sum_k k! \, t^k$ satisfies the equation term by term, but it converges only at $t = 0$.
 
 ## The indicial equation
 
@@ -45,7 +45,7 @@ The quadratic equation $F(r) = r(r - 1) + p_0 r + q_0 = 0$ with $p_0 = p(0)$ and
 ::: lean def:frob-indicial
 :::
 
-The indicial equation of @eq:frob-regular is the equation @eq:lvar-indicial of the Euler-Cauchy equation $t^2 y'' + p_0 t y' + q_0 y = 0$, in which the coefficients are frozen at their values at $0$. So the exponents give the powers of the Euler-Cauchy equation that @eq:frob-regular resembles near $0$. The sum of the roots is $1 - p_0$, and their product is $q_0$.
+The indicial equation of @eq:frob-regular is the equation @eq:lvar-indicial of the Euler-Cauchy equation $t^2 y'' + p_0 t y' + q_0 y = 0$, in which the coefficients are frozen at their values at $0$. The sum of the roots is $1 - p_0$, and their product is $q_0$.
 
 For a root $r$ the relation @eq:frob-frobenius-recurrence determines $a_k$ from $a_0, \dots, a_{k-1}$ as long as $F(r + k) \ne 0$. It fails if $r + k$ is the other root for some $k \ge 1$, that is, if the two roots differ by a positive integer. This leads to three cases for the roots $r_1$ and $r_2$, with $r_1 \ge r_2$ when they are real:
 

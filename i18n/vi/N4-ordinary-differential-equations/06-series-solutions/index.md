@@ -1,7 +1,7 @@
 ---
 title: "Nghiệm chuỗi, điểm kỳ dị chính quy và phương trình Bessel"
 source: content/N4-ordinary-differential-equations/06-series-solutions/index.md
-source_hash: "a6fde0de"
+source_hash: "93cc3437"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Gõ vào một mặt trống và gảy một sợi dây, chúng nghe khác nhau 
 Ba dạng dao động của một mặt trống tròn, nhìn từ trên xuống: dạng dao động thấp nhất $J_0(j_{0,1} r)$ (trái), dạng dao động $J_1(j_{1,1} r) \cos\theta$ (giữa) và dạng dao động $J_0(j_{0,2} r)$ (phải), trên đĩa đơn vị. Hai sắc độ đánh dấu nơi màng ở trên và ở dưới vị trí nghỉ của nó tại một thời điểm, và các đường là các đường nút, nơi màng đứng yên. Đường tròn nút bên trong của dạng dao động bên phải có bán kính $j_{0,1}/j_{0,2} = 0.4357$.
 :::
 
-Chương này giải các phương trình tuyến tính cấp hai bằng chuỗi lũy thừa. Tại một điểm thường, các hệ số giải tích, và các nghiệm là các chuỗi lũy thừa mà hệ số được suy ra từ một hệ thức truy hồi. Một chứng minh bằng chuỗi trội cho thấy các chuỗi hội tụ xa đúng như chuỗi của các hệ số. Phương trình Legendre, phương trình Hermite và phương trình Airy thuộc loại này, và hai phương trình đầu có các nghiệm đa thức với những giá trị đặc biệt của một tham số, với một tính trực giao mà Chương 8 đặt vào một lý thuyết tổng quát.
+Chương này giải các phương trình tuyến tính cấp hai bằng chuỗi lũy thừa. Tại một điểm thường, các hệ số giải tích, và các nghiệm là các chuỗi lũy thừa mà hệ số được suy ra từ một hệ thức truy hồi. Phương trình Legendre, phương trình Hermite và phương trình Airy thuộc loại này, và hai phương trình đầu có các nghiệm đa thức với những giá trị đặc biệt của một tham số.
 
 Tại một điểm kỳ dị chính quy, phương trình gần với một phương trình Euler-Cauchy, và các nghiệm là một lũy thừa $t^r$ nhân với một chuỗi, trong đó $r$ là một nghiệm của phương trình chỉ số. Đó là phương pháp Frobenius. Khi hai nghiệm của phương trình chỉ số sai khác một số nguyên, nghiệm thứ hai có thể cần một logarit. Phương trình Bessel là ví dụ chính: các nghiệm $J_\nu$ của nó đến từ phương pháp này cùng với hàm gamma, và các nghiệm thứ hai $Y_n$ với cấp nguyên chứa một logarit. Mục cuối đếm các không điểm của $J_\nu$ bằng định lý so sánh Sturm, phát biểu độ lớn của $J_\nu$ khi $x$ lớn, và tìm các âm của mặt trống.
 

@@ -1,14 +1,14 @@
 ---
 title: Phương trình Legendre
 source: content/N4-ordinary-differential-equations/06-series-solutions/02-frob-legendre.md
-source_hash: "71b89bda"
+source_hash: "282cc133"
 translator: agent
 reviewed_by: ""
 ---
 
 Phương trình
 $$ (1 - t^2) y'' - 2t y' + \lambda y = 0 $$ {#eq:frob-legendre}
-với một tham số thực $\lambda$ là **phương trình Legendre**. Nó xuất phát từ phương trình Laplace trong tọa độ cầu, trong đó $t = \cos \theta$ là cosin của góc với trục, và N9 suy ra nó ở đó. Các điểm $\pm 1$ của nó là kỳ dị, đó là hai cực của mặt cầu. Tại $0$ nó có điểm thường theo @def:frob-ordinary-point, và mục này giải nó ở đó bằng một chuỗi.
+với một tham số thực $\lambda$ là **phương trình Legendre**. Nó xuất phát từ phương trình Laplace trong tọa độ cầu, trong đó $t = \cos \theta$ là cosin của góc với trục, và N9 suy ra nó ở đó. Mục này giải nó bằng một chuỗi tại điểm thường $0$ (@def:frob-ordinary-point).
 
 ## Hệ thức truy hồi
 
@@ -26,7 +26,7 @@ $$ y(t) = t + \frac{t^3}{3} + \frac{t^5}{5} + \cdots = \frac12 \ln \frac{1 + t}{
 Nghiệm thứ hai này dần tới vô cùng ở cả hai đầu của $(-1, 1)$. Nó là $Q_0$, người bạn đồng hành của hàm $Q_1$ trong @ex:lvar-legendre-q.
 :::
 
-Ví dụ cho thấy quy luật chung. Nếu chuỗi không dừng, các hệ số của nó khi $k$ lớn hành xử như một hằng số nhân $1/k$, và nghiệm có một kỳ dị loga tại $1$ hoặc tại $-1$. Ở đây ta không chứng minh điều này. Trong các ứng dụng, $t = \cos \theta$ chạy khắp $[-1, 1]$, và chỉ các nghiệm đa thức là bị chặn ở đó. Chương 8 quay lại điều này như một bài toán trị riêng: các giá trị $\lambda = n(n + 1)$ là các trị riêng.
+Tổng quát, nếu chuỗi không dừng, các hệ số của nó khi $k$ lớn hành xử như một hằng số nhân $1/k$, và nghiệm có một kỳ dị loga tại $1$ hoặc tại $-1$. Ở đây ta không chứng minh điều này. Trong các ứng dụng, $t = \cos \theta$ chạy khắp $[-1, 1]$, và chỉ các nghiệm đa thức là bị chặn ở đó. Chương 8 quay lại điều này như một bài toán trị riêng: các giá trị $\lambda = n(n + 1)$ là các trị riêng.
 
 ## Các đa thức Legendre
 
@@ -43,7 +43,7 @@ Với $n = 0, 1, 2, \dots$, các **đa thức Legendre** $P_n$ là các nghiệm
 
 Sáu đa thức đầu tiên là
 $$ \begin{aligned} P_0 &= 1 , & P_1 &= t , & P_2 &= \tfrac12 (3t^2 - 1) , \\ P_3 &= \tfrac12 (5t^3 - 3t) , & P_4 &= \tfrac18 (35 t^4 - 30 t^2 + 3) , & P_5 &= \tfrac18 (63 t^5 - 70 t^3 + 15 t) . \end{aligned} $$
-$P_n$ có cùng tính chẵn lẻ với $n$ và có bậc $n$. @fig:frob-legendre vẽ các đa thức này. Mỗi $P_n$ có $n$ không điểm trong $(-1, 1)$, và $|P_n| \le 1$ ở đó.
+$P_n$ có cùng tính chẵn lẻ với $n$, có bậc $n$, và $|P_n| \le 1$ trên $[-1, 1]$. @fig:frob-legendre vẽ các đa thức này.
 
 ::: figure fig:frob-legendre {fig=n4-frob-legendre width=0.9}
 Các đa thức Legendre từ $P_0$ tới $P_5$ trên $[-1, 1]$. Tất cả có giá trị $1$ tại $t = 1$ và giá trị $(-1)^n$ tại $t = -1$. $P_n$ có $n$ không điểm đơn trong $(-1, 1)$, và các không điểm của $P_n$ và $P_{n+1}$ xen kẽ nhau.
@@ -70,8 +70,6 @@ Bài kiểm thử của nó kiểm tra $P_5$ ở trên và $P_4(0) = \frac38$.
 
 ## Công thức Rodrigues
 
-Có một dạng đóng của $P_n$ dưới dạng một đạo hàm.
-
 ::: proposition prop:frob-rodrigues (Công thức Rodrigues)
 Với $n \ge 0$,
 $$ P_n(t) = \frac{1}{2^n \, n!} \, \frac{d^n}{dt^n} (t^2 - 1)^n . $$ {#eq:frob-rodrigues}
@@ -89,7 +87,6 @@ Với $v = u^{(n)}$, đây là $(t^2 - 1) v'' + 2t v' - n(n + 1) v = 0$, tức @
 
 Số hạng $(1 - t^2) y'' - 2t y'$ là đạo hàm $\big( (1 - t^2) y' \big)'$, nên phương trình Legendre có thể viết thành
 $$ \big( (1 - t^2) P_n' \big)' + n(n + 1) P_n = 0 . $$ {#eq:frob-legendre-selfadjoint}
-Dạng này cho một hệ thức tích phân giữa các $P_n$ khác nhau.
 
 ::: theorem thm:frob-legendre-orthogonal (Tính trực giao của các đa thức Legendre)
 Với $m \ne n$,
@@ -107,7 +104,7 @@ Theo quy tắc tích, vế trái là đạo hàm của $(1 - t^2)(P_n' P_m - P_m
 
 Với công thức Rodrigues và tích phân từng phần, ta tìm được các chuẩn,
 $$ \int_{-1}^{1} P_n(t)^2 \, dt = \frac{2}{2n + 1} , $$ {#eq:frob-legendre-norm}
-trong @exr:frob-legendre-norm. Theo ngôn ngữ của A2, các $P_n$ là một cơ sở trực giao của các đa thức với tích trong $\langle f, g \rangle = \int_{-1}^1 f g \, dt$. Các $P_n$ thu được từ $1, t, t^2, \dots$ bằng quá trình Gram-Schmidt, sai khác các thừa số, vì $P_n$ có bậc $n$ và trực giao với mọi đa thức bậc thấp hơn. Một đa thức $f$ bậc $N$ bằng $\sum_{n \le N} c_n P_n$ với $c_n = \frac{2n + 1}{2} \int_{-1}^1 f P_n \, dt$.
+trong @exr:frob-legendre-norm. Theo ngôn ngữ của A2, các $P_n$ là một cơ sở trực giao của các đa thức với tích trong $\langle f, g \rangle = \int_{-1}^1 f g \, dt$. Một đa thức $f$ bậc $N$ bằng $\sum_{n \le N} c_n P_n$ với $c_n = \frac{2n + 1}{2} \int_{-1}^1 f P_n \, dt$.
 
 ::: check chk:frob-legendre
 1. Dùng @eq:frob-legendre-recurrence để tìm $P_3$ từ $a_1 = 1$, và chuẩn hóa nó.
