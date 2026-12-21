@@ -46,7 +46,7 @@ def project(a, b):
     a.caption = r"$2i \le j \iff i \le \lfloor j/2 \rfloor$"
     for j in B:
         b.point((0.5 * j, 0.0), color="ink")
-        b.label((0.5 * j, 0.0), str(j), pos="below", size="scriptsize")
+        b.label((0.5 * j, -0.1), str(j), pos="below", size="scriptsize")
         if counit[j] == j:
             b.point((0.5 * j, 0.0), color="series3", hollow=True, r=4.0)
         else:

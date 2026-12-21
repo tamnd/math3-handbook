@@ -49,7 +49,7 @@ def triangle(c, ext, cell):
     d.obj("E", (2.2, 0.65), r"\mathcal{E}")
     d.arr("C", "D", "K", side="right")
     d.arr("C", "E", "F")
-    d.arr("D", "E", ext, side="right", dash="dashed")
+    d.arr("D", "E", ext, side="right", dash="dashed", offset=0.06)
     c.label((0.65, 0.65), cell, color="accent", size="footnotesize", pos="center")
 
 

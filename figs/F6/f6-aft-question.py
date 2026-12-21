@@ -52,7 +52,7 @@ def question(a, b):
         d.obj(f"o{k}", (0.0, y), t)
     for k in range(4, 0, -1):
         d.arr(f"o{k}", f"o{k - 1}", "", color="muted")
-    a.label((0.0, 1.5), r"\vdots", pos="center", size="small", color="muted")
+    a.label((-0.3, 1.475), r"\vdots", pos="center", size="small", color="muted")
     a.label((0.0, 2.85), r"\vdots", pos="center", size="small", color="muted")
     d.obj("one", (2.4, 1.2), r"\ast")
     a.label((2.4, 0.75), r"\mathbf{1}", pos="center", size="small")

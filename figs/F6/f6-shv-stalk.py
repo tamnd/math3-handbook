@@ -28,14 +28,14 @@ ALT = ("Left: the V-shaped graph of the absolute value, and a second graph that 
 
 @figure("f6-shv-stalk", size=(FULL, 2.0), panels=2, alt=ALT)
 def stalk(a, b):
-    a.axes(-1.3, 1.3, -0.3, 2.0, xticks=[-1, -0.5, 0.5, 1], yticks=[1], xticklabels=["-1", "-1/2", "1/2", "1"])
+    a.axes(-1.3, 1.3, -0.6, 2.0, xticks=[-1, -0.5, 0.5, 1], yticks=[1], xticklabels=["-1", "-1/2", "1/2", "1"])
     a.function(h, -1.2, 1.2, color="series2", width=2.2)
     a.function(abs, -1.2, 1.2, color="series1")
-    a.segment((-0.5, -0.2), (0.5, -0.2), color="series3", width=2.0)
+    a.segment((-0.5, -0.5), (0.5, -0.5), color="series3", width=2.0)
     a.label((1.2, 1.9), "h", pos="left", color="series2")
     a.label((1.2, 1.2), r"|x|", pos="right", color="series1")
     a.caption = r"$|x|$ and $h$: the same germ at $0$"
-    b.axes(-1.3, 1.3, -0.3, 2.0, xticks=[-1, 1], yticks=[1])
+    b.axes(-1.3, 1.3, -0.6, 2.0, xticks=[-1, 1], yticks=[1])
     b.function(abs, -1.2, 1.2, color="series1")
     b.function(lambda x: x * x, -1.2, 1.2, color="series2")
     b.point((0, 0), color="ink")
