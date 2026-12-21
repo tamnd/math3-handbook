@@ -1,5 +1,5 @@
 title: "Convergence and summability: the Dirichlet and Fejér kernels"
-budget: 30
+budget: 37
 concepts: [dirichlet-kernel, localization-principle, dini-test, dirichlet-jordan-test, approximate-identity, cesaro-mean, fejer-kernel, fejer-theorem, abel-mean, gibbs-phenomenon]
 figures: [n8-fejr-opening, n8-fejr-dirichlet, n8-fejr-lebesgue, n8-fejr-localization, n8-fejr-good-kernel, n8-fejr-fejer, n8-fejr-fejer-means, n8-fejr-poisson, n8-fejr-gibbs, n8-fejr-divergence]
 sources: [dirichlet1829, duboisreymond1876, dini1880, jordan1881, wilbraham1848, gibbs1899, fejer1900, fejer1910, kolmogorov1923, carleson1966, tauber1897, katznelson2004, korner1988, steinshakarchi2003a, trefethen2019, mathlib2026]
