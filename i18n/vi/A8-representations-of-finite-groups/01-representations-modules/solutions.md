@@ -68,7 +68,7 @@ Trong cơ sở $1, g, g^2$, phần tử $g$ biến $1 \mapsto g \mapsto g^2 \map
 
 ::: solution exr:rgal-q8-check
 1. $I_i^2 = \operatorname{diag}(-1, -1)$, $J^2 = -I$ và $K^2 = \operatorname{diag}(i^2, i^2) = -I$. Các tích là $I_iJ = \begin{pmatrix} 0 & i \\ i & 0 \end{pmatrix} = K$ và $JI_i = \begin{pmatrix} 0 & -i \\ -i & 0 \end{pmatrix} = -K$.
-2. Các ma trận $\pm I$ và $\pm I_i$ là ma trận chéo và phân biệt, còn $\pm J$ và $\pm K$ có đường chéo bằng không và các phần tử phân biệt. Từ phần 1, $JK = I_i$, $KJ = -I_i$, $KI_i = J$ và $I_iK = -J$. Các quy tắc này, cùng với các bình phương, cho mọi tích trong $Q_8$, và các ma trận tuân theo cùng các quy tắc, nên ánh xạ là một đồng cấu. Nó là đơn ánh vì tám ma trận phân biệt.
+2. Các ma trận $\pm I$ và $\pm I_i$ là ma trận chéo và phân biệt, còn $\pm J$ và $\pm K$ có đường chéo bằng không và các hệ số khác nhau. Từ phần 1, $JK = I_i$, $KJ = -I_i$, $KI_i = J$ và $I_iK = -J$. Các quy tắc này, cùng với các bình phương, cho mọi tích trong $Q_8$, và các ma trận tuân theo cùng các quy tắc, nên ánh xạ là một đồng cấu. Nó là đơn ánh vì tám ma trận phân biệt.
 3. Một đường thẳng bất biến là một đường thẳng riêng của $I_i = \operatorname{diag}(i, -i)$, nên nó là đường thẳng của $e_1$ hoặc của $e_2$. Nhưng $J$ đổi chỗ hai đường thẳng này.
 :::
 
@@ -79,7 +79,7 @@ Trong cơ sở $1, g, g^2$, phần tử $g$ biến $1 \mapsto g \mapsto g^2 \map
 :::
 
 ::: solution exr:rgal-dual-tensor-hom
-1. Trong các cơ sở, $g$ biến ma trận $m \times n$ $F$ thành $\sigma(g)F\rho(g^{-1})$. Hệ số của $E_{ij}$ trong $\sigma(g)E_{ij}\rho(g^{-1})$ là $\sigma(g)_{ii}\rho(g^{-1})_{jj}$. Lấy tổng theo $i$ và $j$ được $\operatorname{tr}\sigma(g) \cdot \operatorname{tr}\rho(g^{-1})$.
+1. Trong các cơ sở, $g$ biến ma trận $F$ cỡ $m \times n$ thành $\sigma(g)F\rho(g^{-1})$. Hệ số của $E_{ij}$ trong $\sigma(g)E_{ij}\rho(g^{-1})$ là $\sigma(g)_{ii}\rho(g^{-1})_{jj}$. Lấy tổng theo $i$ và $j$ được $\operatorname{tr}\sigma(g) \cdot \operatorname{tr}\rho(g^{-1})$.
 2. Cho $e_1, \dots, e_n$ là một cơ sở với cơ sở đối ngẫu $e_i^{*}$, và $t = \sum_i e_i^{*} \otimes e_i$. Khi đó $\Phi(t)(v) = \sum_i e_i^{*}(v)e_i = v$, nên $\Phi(t) = \operatorname{id}$. Vì $g\operatorname{id} = \rho(g)\rho(g)^{-1} = \operatorname{id}$ và $\Phi$ là một song ánh đan xen, nên $gt = t$.
 :::
 
@@ -100,12 +100,12 @@ Cho $U \ne 0$ là một biểu diễn con của $V_0$ và $w \in U$ với $w \ne
 :::
 
 ::: solution exr:rgal-lift-s4
-1. Một biểu diễn $\rho$ có $N \subseteq \ker\rho$ thì không đổi trên các lớp ghép của $N$, nên $\bar\rho(gN) = \rho(g)$ xác định tốt, và nó là một đồng cấu vì $\rho$ là một đồng cấu. Phép này là nghịch đảo của phép nâng. Hai biểu diễn có cùng không gian và cùng tập các ánh xạ $\rho(g)$, nên chúng có cùng các biểu diễn con, và biểu diễn này bất khả quy khi và chỉ khi biểu diễn kia bất khả quy.
+1. Một biểu diễn $\rho$ có $N \subseteq \ker\rho$ thì không đổi trên các lớp kề của $N$, nên $\bar\rho(gN) = \rho(g)$ xác định tốt, và nó là một đồng cấu vì $\rho$ là một đồng cấu. Phép này là nghịch đảo của phép nâng. Hai biểu diễn có cùng không gian và cùng tập các ánh xạ $\rho(g)$, nên chúng có cùng các biểu diễn con, và biểu diễn này bất khả quy khi và chỉ khi biểu diễn kia bất khả quy.
 2. Ánh xạ $S_4 \to S_3$ biến $(1\ 2)$ thành một phép chuyển vị, $(1\ 2\ 3)$ thành một $3$-chu trình, $(1\ 2)(3\ 4)$ thành $1$, và $(1\ 2\ 3\ 4)$ thành một phép chuyển vị, vì nó đổi chỗ $\{12|34\}$ và $\{14|23\}$ và giữ nguyên $\{13|24\}$. Các vết là $0$, $-1$, $2$ và $0$. $V$ không trung thành, vì hạt nhân của nó là $V_4$. Theo phần 1 và @prop:rgal-s3-irreducible, nó bất khả quy.
 :::
 
 ::: solution exr:rgal-cube-diagonals
-Phép kiểm thử `TestCubeDiagonals` trong `examples/A8/fingroup/fingroup_test.go` làm việc này. Nó liệt kê $8$ đỉnh của $[-1, 1]^3$ và viết hai phép quay thành các hoán vị của các đỉnh. Sau đó `Closure` tìm ra $24$ phép quay. Mỗi đường chéo được gọi theo đỉnh có tọa độ thứ nhất bằng $1$ của nó. Một phép quay biến đường chéo của $v$ thành đường chéo của ảnh của $v$. `CheckRep` với hai ma trận $4 \times 4$ của các phần tử sinh trả về cả $24$ ma trận và xác nhận một biểu diễn. $24$ ma trận này phân biệt, như @sec:rgal-examples đã chứng minh. Các vết là số đường chéo được giữ cố định. Vết bằng $4$ một lần, tại phép đồng nhất, và bằng $2$ sáu lần, tại các phép quay nửa vòng quanh các trục đi qua trung điểm của hai cạnh đối nhau. Vết bằng $1$ tám lần, tại các phép quay một phần ba vòng, và bằng $0$ chín lần, tại sáu phép quay một phần tư vòng và ba phép quay nửa vòng quanh các trục qua tâm các mặt.
+Phép kiểm thử `TestCubeDiagonals` trong `examples/A8/fingroup/fingroup_test.go` làm việc này. Nó liệt kê $8$ đỉnh của $[-1, 1]^3$ và viết hai phép quay thành các hoán vị của các đỉnh. Sau đó `Closure` tìm ra $24$ phép quay. Mỗi đường chéo được gọi tên theo đỉnh của nó có tọa độ thứ nhất bằng $1$. Một phép quay biến đường chéo của $v$ thành đường chéo chứa ảnh của đỉnh đó. `CheckRep` với hai ma trận $4 \times 4$ của các phần tử sinh trả về cả $24$ ma trận và xác nhận một biểu diễn. $24$ ma trận này phân biệt, như @sec:rgal-examples đã chứng minh. Các vết là số đường chéo được giữ cố định. Vết bằng $4$ một lần, tại phép đồng nhất, và bằng $2$ sáu lần, tại các phép quay nửa vòng quanh các trục đi qua trung điểm của hai cạnh đối nhau. Vết bằng $1$ tám lần, tại các phép quay một phần ba vòng, và bằng $0$ chín lần, tại sáu phép quay một phần tư vòng và ba phép quay nửa vòng quanh các trục qua tâm các mặt.
 :::
 
 ::: solution exr:rgal-lean-inverse
@@ -150,5 +150,5 @@ Cho $\rho$ trung thành và bất khả quy. Theo @thm:rgal-abelian-degree-one, 
 ::: solution exr:rgal-q8-real
 1. Cho $U \ne 0$ là một biểu diễn con và $u \in U$ với $u \ne 0$. Khi đó $u, iu, ju, ku \in U$. Phép nhân bên phải với $u$ là một ánh xạ $\mathbb{R}$-tuyến tính khả nghịch của $\mathbb{H}$, vì $u$ có nghịch đảo $\bar u/|u|^2$, và nó biến cơ sở $1, i, j, k$ thành $u, iu, ju, ku$. Vậy bốn vectơ này sinh ra $\mathbb{H}$, và $U = \mathbb{H}$.
 2. Một phép nhân bên phải $x \mapsto xq$ giao hoán với các phép nhân bên trái, vì phép nhân có tính kết hợp, nên nó là một ánh xạ đan xen. Ngược lại, cho $f$ là một ánh xạ đan xen và $q = f(1)$. Khi đó $f(i) = f(i \cdot 1) = iq$, $f(j) = jq$ và $f(k) = kq$, nên $f(x) = xq$ theo tính tuyến tính. Các phép nhân bên phải tạo thành một vành đẳng cấu với $\mathbb{H}^{\mathrm{op}} \cong \mathbb{H}$ (qua $x \mapsto \bar x$), một vành chia không giao hoán. Bổ đề Schur trên $\mathbb{R}$ cho một vành chia, không phải lúc nào cũng là $\mathbb{R}$.
-3. Theo A6, @prop:artw-rq8, $\mathbb{R}[Q_8] \cong \mathbb{R}^4 \times \mathbb{H}$, có năm môđun đơn: bốn môđun một chiều và $\mathbb{H}$. Theo @thm:rgal-modules, $Q_8$ có năm biểu diễn bất khả quy trên $\mathbb{R}$: bốn đặc trưng tuyến tính với $i, j \mapsto \pm 1$, và biểu diễn $\mathbb{H}$ bậc $4$ của phần 1.
+3. Theo A6, @prop:artw-rq8, $\mathbb{R}[Q_8] \cong \mathbb{R}^4 \times \mathbb{H}$, có năm môđun đơn: bốn môđun có số chiều $1$ và $\mathbb{H}$. Theo @thm:rgal-modules, $Q_8$ có năm biểu diễn bất khả quy trên $\mathbb{R}$: bốn đặc trưng tuyến tính với $i, j \mapsto \pm 1$, và biểu diễn $\mathbb{H}$ bậc $4$ của phần 1.
 :::

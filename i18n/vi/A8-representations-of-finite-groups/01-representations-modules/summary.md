@@ -11,7 +11,7 @@ reviewed_by: ""
 - Ánh xạ đan xen dùng để so sánh các biểu diễn (@def:rgal-intertwining), và hạt nhân và ảnh của chúng là các biểu diễn con (@prop:rgal-kernel-image). Mặt phẳng của tam giác là bất khả quy (@prop:rgal-s3-irreducible), và tính bất khả quy phụ thuộc vào trường.
 - Các biểu diễn của $G$ trên $k$ là các $k[G]$-môđun, với ánh xạ đan xen là đồng cấu và biểu diễn bất khả quy là môđun đơn (@thm:rgal-modules). Theo bổ đề Schur, các biểu diễn bất khả quy của một nhóm abel hữu hạn trên $\mathbb{C}$ có bậc $1$ (@thm:rgal-abelian-degree-one), và tâm tác động bằng vô hướng.
 - Biểu diễn đối ngẫu tác động bằng $\rho(g^{-1})^{\mathsf{T}}$ (@def:rgal-dual), tích tensor tác động bằng tích Kronecker (@def:rgal-tensor), và $\operatorname{Hom}(V, W) \cong V^{*} \otimes W$ (@prop:rgal-dual-tensor-hom).
-- $\operatorname{Hom}_G(V, W) = \operatorname{Hom}(V, W)^G$ (@thm:rgal-hom-invariants). Các đặc trưng tuyến tính phân tích qua $G/G'$ (@prop:rgal-linear-abelianization), và $S_n$ có đúng hai đặc trưng tuyến tính là biểu diễn tầm thường và biểu diễn dấu (@prop:rgal-sign-standard).
+- $\operatorname{Hom}_G(V, W) = \operatorname{Hom}(V, W)^G$ (@thm:rgal-hom-invariants). Các đặc trưng tuyến tính phân tích qua $G/G'$ (@prop:rgal-linear-abelianization), và $S_n$ có đúng biểu diễn tầm thường và biểu diễn dấu (@prop:rgal-sign-standard).
 - $S_3$ có các biểu diễn bất khả quy bậc $1, 1, 2$ và $D_4$ có các biểu diễn bất khả quy bậc $1, 1, 1, 1, 2$. Trên $\mathbb{F}_2$, phép trượt của $C_2$ có một đường thẳng bất biến không có phần bù bất biến.
 
 ## Ký hiệu

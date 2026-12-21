@@ -116,7 +116,7 @@ Cho $C_2 \times C_2 = \langle a, b \rangle$ và xét các biểu diễn bậc $2
 Schur phát biểu bổ đề của ông cho ma trận. Cho $\rho$ và $\sigma$ là các biểu diễn ma trận bất khả quy của $G$ trên $\mathbb{C}$, có bậc $m$ và $n$.
 
 1. Cho $P$ là một ma trận $n \times m$ thỏa $\sigma(g)P = P\rho(g)$ với mọi $g$. Chứng minh rằng $P = 0$ hoặc $m = n$ và $P$ khả nghịch, và $P = cI$ khi $\sigma = \rho$.
-2. Với mọi ma trận $n \times m$ $X$, chứng minh rằng $P = \sum_g \sigma(g)X\rho(g^{-1})$ thỏa điều kiện của phần 1.
+2. Với mọi ma trận $X$ cỡ $n \times m$, chứng minh rằng $P = \sum_g \sigma(g)X\rho(g^{-1})$ thỏa điều kiện của phần 1.
 3. Suy ra $\sum_g \sigma(g)_{ij}\rho(g^{-1})_{kl} = 0$ với mọi $i, j, k, l$ khi $\rho$ và $\sigma$ không tương đương, và $\sum_g \rho(g)_{ij}\rho(g^{-1})_{kl} = \tfrac{|G|}{m}\delta_{il}\delta_{jk}$.
 :::
 
@@ -124,6 +124,6 @@ Schur phát biểu bổ đề của ông cho ma trận. Cho $\rho$ và $\sigma$ 
 Cho $Q_8$ tác động trên các quaternion $\mathbb{H} = \mathbb{R}^4$ bằng phép nhân bên trái.
 
 1. Chứng minh rằng biểu diễn thực bậc $4$ này bất khả quy trên $\mathbb{R}$.
-2. Chứng minh rằng các ánh xạ đan xen $\mathbb{H} \to \mathbb{H}$ là các phép nhân bên phải $x \mapsto xq$, nên chúng tạo thành một vành chia khác $\mathbb{R}$.
+2. Chứng minh rằng các ánh xạ đan xen $\mathbb{H} \to \mathbb{H}$ là các phép nhân bên phải $x \mapsto xq$, nên chúng tạo thành một vành chia không phải là $\mathbb{R}$.
 3. Dùng A6, @prop:artw-rq8, để liệt kê các biểu diễn bất khả quy của $Q_8$ trên $\mathbb{R}$.
 :::

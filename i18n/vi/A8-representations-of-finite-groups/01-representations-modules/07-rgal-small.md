@@ -14,7 +14,7 @@ Theo @thm:rgal-abelian-degree-one, một biểu diễn bất khả quy của $C_
 
 ## Nhóm $S_3$
 
-Cho $V$ là một biểu diễn bất khả quy của $S_3$. Nếu $\dim V = 1$ thì $V$ là biểu diễn tầm thường hoặc biểu diễn dấu, theo @prop:rgal-sign-standard. Bây giờ cho $\dim V \ge 2$, và viết $s = s_1$, sao cho $rs = sr^{-1}$. Cho $v$ là một vectơ riêng của $\rho(r)$, với $\rho(r)v = \lambda v$ và $\lambda^3 = 1$, và đặt $w = \rho(s)v$. Khi đó
+Cho $V$ là một biểu diễn bất khả quy của $S_3$. Nếu $\dim V = 1$ thì $V$ là biểu diễn tầm thường hoặc biểu diễn dấu, theo @prop:rgal-sign-standard. Bây giờ cho $\dim V \ge 2$, và viết $s = s_1$; khi đó $rs = sr^{-1}$. Cho $v$ là một vectơ riêng của $\rho(r)$, với $\rho(r)v = \lambda v$ và $\lambda^3 = 1$, và đặt $w = \rho(s)v$. Khi đó
 $$ \rho(r)w = \rho(rs)v = \rho(sr^{-1})v = \lambda^{-1}w, \qquad \rho(s)w = \rho(s^2)v = v. $$
 Vậy không gian $U$ sinh bởi $v$ và $w$ là một biểu diễn con, và $U = V$ vì $V$ bất khả quy. Vì $\dim V \ge 2$, các vectơ $v$ và $w$ là một cơ sở. Nếu $\lambda = 1$ thì $r$ tác động như $I$ và $s$ đổi chỗ $v$ và $w$, nên đường thẳng của $v + w$ là một biểu diễn con, điều này không thể xảy ra. Vậy $\lambda$ là $\omega$ hoặc $\omega^2$, và
 $$ r \mapsto \begin{pmatrix} \lambda & 0 \\ 0 & \lambda^{-1} \end{pmatrix}, \qquad s \mapsto \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}. $$

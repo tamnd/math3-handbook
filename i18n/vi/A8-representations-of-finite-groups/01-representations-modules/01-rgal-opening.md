@@ -109,6 +109,6 @@ Các phép kiểm thử của gói dựng $S_4$ từ $(0\ 1)$ và $(0\ 1\ 2\ 3)$
 
 ::: check chk:rgal-opening
 1. Tính $s_1 r$ bằng các ma trận trong cơ sở chuẩn, và kiểm tra rằng nó giữ nguyên đỉnh $2$.
-2. Tìm vết của mỗi ma trận $3 \times 3$ $P(g)$, và cho biết vết ấy đếm cái gì.
+2. Tìm vết của mỗi ma trận $P(g)$ cỡ $3 \times 3$, và cho biết vết ấy đếm cái gì.
 3. $g \mapsto \det P(g)$ có là một đồng cấu $S_3 \to \mathbb{R}^{\times}$ không? Nó nhận những giá trị nào?
 :::

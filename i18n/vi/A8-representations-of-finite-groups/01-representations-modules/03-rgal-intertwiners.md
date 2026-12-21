@@ -12,7 +12,7 @@ reviewed_by: ""
 Cho $(V, \rho)$ và $(W, \sigma)$ là các biểu diễn của $G$ trên $k$. Một **ánh xạ đan xen** là một ánh xạ tuyến tính $f: V \to W$ với $f\rho(g) = \sigma(g)f$ cho mọi $g \in G$. Chúng tạo thành một không gian con $\operatorname{Hom}_G(V, W)$ của $\operatorname{Hom}(V, W)$. Nếu một ánh xạ đan xen là song ánh, thì $V$ và $W$ là **các biểu diễn tương đương**, và ta viết $V \cong W$.
 :::
 
-Trong các cơ sở, hai biểu diễn ma trận $\rho$ và $\sigma$ bậc $n$ là tương đương khi có một ma trận khả nghịch $P$ với $\sigma(g) = P\rho(g)P^{-1}$ cho mọi $g$. Vậy hai dạng ma trận của tam giác trong @sec:rgal-opening là tương đương. Hai biểu diễn bậc $1$ chỉ tương đương khi chúng bằng nhau, vì các ma trận $1 \times 1$ giao hoán với nhau. Chẳng hạn, các biểu diễn $g \mapsto \omega$ và $g \mapsto \omega^2$ của $C_3$, với $\omega = e^{2\pi i/3}$, không tương đương.
+Trong các cơ sở, hai biểu diễn ma trận $\rho$ và $\sigma$ bậc $n$ là tương đương khi có cùng một ma trận khả nghịch $P$ với $\sigma(g) = P\rho(g)P^{-1}$ cho mọi $g$. Vậy hai dạng ma trận của tam giác trong @sec:rgal-opening là tương đương. Hai biểu diễn bậc $1$ chỉ tương đương khi chúng bằng nhau, vì các ma trận $1 \times 1$ giao hoán với nhau. Chẳng hạn, các biểu diễn $g \mapsto \omega$ và $g \mapsto \omega^2$ của $C_3$, với $\omega = e^{2\pi i/3}$, không tương đương.
 
 ::: definition def:rgal-subrepresentation (Biểu diễn con)
 Một **biểu diễn con** của $(V, \rho)$ là một không gian con $U$ với $\rho(g)U \subseteq U$ cho mọi $g \in G$.

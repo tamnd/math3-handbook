@@ -52,7 +52,7 @@ Cho $n \ge 2$ và cho $k$ là một trường có $1 + 1 \ne 0$.
 2. Cả $L$ và $V_0$ đều là biểu diễn con. Một vectơ $a(1, \dots, 1)$ của $L$ có tổng các tọa độ bằng $na$, và tổng này bằng $0$ chỉ khi $a = 0$, vì $n \ne 0$ trong $k$. Vậy $L \cap V_0 = 0$, và $\dim L + \dim V_0 = 1 + (n - 1) = n$.
 :::
 
-Điều này giải thích @fig:rgal-matrices. Vết của $P(g)$ là vết trên $L$, bằng $1$, cộng với vết trên $V_0$, chính là mặt phẳng của tam giác. Khi đặc số chia hết $n$, vectơ $(1, \dots, 1)$ nằm trong $V_0$, và tổng không còn là tổng trực tiếp.
+Điều này giải thích @fig:rgal-matrices. Vết của $P(g)$ là vết trên $L$, bằng $1$, cộng với vết trên $V_0$, và không gian này chính là mặt phẳng của tam giác. Khi đặc số chia hết $n$, vectơ $(1, \dots, 1)$ nằm trong $V_0$, và tổng không còn là tổng trực tiếp.
 
 ::: check chk:rgal-invariants
 1. Tìm $\dim (k^X)^G$ khi $S_3$ tác động trên $6$ cặp có thứ tự $(i, j)$ gồm hai phần tử khác nhau của $\{1, 2, 3\}$.

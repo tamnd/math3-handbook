@@ -14,7 +14,7 @@ Các phép dựng của đại số tuyến tính tạo ra biểu diễn mới t
 **Biểu diễn đối ngẫu** của $V$ là không gian đối ngẫu $V^{*} = \operatorname{Hom}(V, k)$ với $(\rho^{*}(g)\alpha)(v) = \alpha(\rho(g^{-1})v)$.
 :::
 
-Phần tử nghịch đảo cần có để giữ đúng thứ tự của tích: $\rho^{*}(g)\rho^{*}(h)\alpha$ gửi $v$ tới $\alpha(\rho(h^{-1})\rho(g^{-1})v) = \alpha(\rho((gh)^{-1})v)$, nên $\rho^{*}(g)\rho^{*}(h) = \rho^{*}(gh)$. Là một không gian vectơ, $V^{*}$ chính là môđun đối ngẫu của A6, @def:hadj-dual-module, trên trường $k$. Trong cơ sở đối ngẫu $e_1^{*}, \dots, e_n^{*}$, ma trận của $\rho^{*}(g)$ là $\rho(g^{-1})^{\mathsf{T}}$. Thật vậy, $(\rho^{*}(g)e_j^{*})(e_i) = e_j^{*}(\rho(g^{-1})e_i)$ là phần tử ở vị trí $(j, i)$ của $\rho(g^{-1})$.
+Phần tử nghịch đảo cần có để giữ đúng thứ tự của tích: $\rho^{*}(g)\rho^{*}(h)\alpha$ biến $v$ thành $\alpha(\rho(h^{-1})\rho(g^{-1})v) = \alpha(\rho((gh)^{-1})v)$, nên $\rho^{*}(g)\rho^{*}(h) = \rho^{*}(gh)$. Là một không gian vectơ, $V^{*}$ chính là môđun đối ngẫu của A6, @def:hadj-dual-module, trên trường $k$. Trong cơ sở đối ngẫu $e_1^{*}, \dots, e_n^{*}$, ma trận của $\rho^{*}(g)$ là $\rho(g^{-1})^{\mathsf{T}}$. Thật vậy, $(\rho^{*}(g)e_j^{*})(e_i) = e_j^{*}(\rho(g^{-1})e_i)$ là phần tử ở vị trí $(j, i)$ của $\rho(g^{-1})$.
 
 Biểu diễn $g \mapsto \omega$ của $C_3$ có đối ngẫu là $g \mapsto \omega^{-1} = \omega^2$, và đối ngẫu này không tương đương với nó (@fig:rgal-dual). Mặt phẳng thực của phép quay một góc $120^\circ$ bằng đối ngẫu của nó, vì một ma trận quay $R$ có $(R^{-1})^{\mathsf{T}} = R$.
 
