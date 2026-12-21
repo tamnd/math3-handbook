@@ -3,7 +3,7 @@
 w is the square wave and g is 1 on (pi/4, 3pi/4) and 0 elsewhere on (-pi, pi]. Both are 1 near pi/2. For the
 indicator of (a, b), S_N = (b - a)/(2 pi) + sum_{n <= N} (sin n(x - a) - sin n(x - b))/(pi n). The program checks this
 form against the coefficients by a midpoint rule, and that S_N w - S_N g at pi/2 is smaller for N = 80 than for
-N = 20 and below 0.02 there, while at 0.1 and at -pi/2 it stays near w - g = 1 and -1.
+N = 20 and below 0.02 there, while at 0.4 and at -pi/2 it stays near w - g = 1 and -1.
 """
 
 import math
@@ -40,7 +40,7 @@ assert abs(diff(80, -PI / 2) + 1) < 0.02 and abs(diff(80, 0.4) - 1) < 0.05
 
 ALT = ("Two panels. Left: the square wave w and the function g, which is 1 between pi/4 and 3pi/4, with their partial "
        "sums S_20; near pi/2 the two partial sums almost coincide. Right: the difference S_N w - S_N g for N = 20 and "
-       "80; between pi/4 and 3pi/4 it is close to 0, elsewhere it follows the step w - g, and the larger N stays "
+       "80; between pi/4 and 3pi/4 it is close to 0, away from the jumps it follows the step w - g, and the larger N stays "
        "closer.")
 
 

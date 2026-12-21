@@ -66,11 +66,11 @@ In the language of N7 Chapter 5, $S_N$ has the norm $L_N$ on $C(\mathbb{T})$, by
 Two results, stated without proof, bound what can be said at points.
 
 ::: remark rem:fejr-kolmogorov (Kolmogorov's example, stated)
-There is an $f \in L^1(\mathbb{T})$ whose Fourier series diverges at almost every point. Andrey Kolmogorov found it in 1923, while still a student [@kolmogorov1923], and in 1926 he improved it to a series that diverges at every point. Katznelson's book gives a proof [@katznelson2004].
+There is an $f \in L^1(\mathbb{T})$ whose Fourier series diverges at almost every point. Andrey Kolmogorov found it in 1923, while still a student [@kolmogorov1923], and in 1926 he improved it to a series that diverges at every point. Katznelson's book gives a proof [@katznelson2004, Chapter II].
 :::
 
 ::: remark rem:fejr-carleson (Carleson's theorem, stated)
-If $f \in L^2(\mathbb{T})$, then $S_N f \to f$ almost everywhere. This was Luzin's problem, and Lennart Carleson solved it in 1966 [@carleson1966]. In particular the Fourier series of every continuous function converges almost everywhere. So the set where the series of the function of @thm:fejr-divergent diverges has measure $0$.
+If $f \in L^2(\mathbb{T})$, then $S_N f \to f$ almost everywhere. This was Lusin's problem, and Lennart Carleson solved it in 1966 [@carleson1966]. In particular the Fourier series of every continuous function converges almost everywhere. So the set where the series of the function of @thm:fejr-divergent diverges has measure $0$.
 :::
 
 ::: check chk:fejr-divergence

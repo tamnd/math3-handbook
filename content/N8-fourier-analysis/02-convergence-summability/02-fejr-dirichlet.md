@@ -23,7 +23,7 @@ $$ S_N f(\theta) = \sum_{n=-N}^{N} \frac{1}{2\pi} \int_{-\pi}^{\pi} f(s) e^{in(\
 Then put $t = \theta - s$ and use the period $2\pi$.
 
 Part 2. For $t \notin 2\pi\mathbb{Z}$ the geometric sum gives
-$$ D_N(t) = e^{-iNt} \, \frac{e^{i(2N+1)t} - 1}{e^{it} - 1} = \frac{e^{i(N + \frac12)t} - e^{-i(N + \frac12)t}}{e^{it/2} - e^{-it/2}} = \frac{\sin \big( (N + \frac12) t \big)}{\sin \frac{t}{2}} , $$
+$$ D_N(t) = e^{-iNt} \, \frac{e^{i(2N+1)t} - 1}{e^{it} - 1} = \frac{e^{i(N + \frac12)t} - e^{-i(N + \frac12)t}}{e^{it/2} - e^{-it/2}} = \frac{\sin \big( (N + \frac12) t \big)}{\sin \frac{t}{2}} . $$
 At $t = 2\pi k$ all $2N + 1$ terms are $1$.
 
 Part 3. The terms for $\pm n$ add up to $2 \cos nt$, whose mean is $0$.
@@ -71,7 +71,7 @@ The tests check $D_N(0) = 2N + 1$ and $F_N(0) = N + 1$, the closed forms against
 
 The Lebesgue constant of order $N$ is the mean of $|D_N|$,
 $$ L_N = \lVert D_N \rVert_1 = \frac{1}{2\pi} \int_{-\pi}^{\pi} |D_N(t)| \, dt . $$
-By part 1, $|S_N f(\theta)| \le L_N \lVert f \rVert_\infty$, and N3 showed that $f \mapsto S_N f(0)$ has the norm $L_N$ on $C(\mathbb{T})$ (@prop:baire-lebesgue-constants).
+By part 1, $|S_N f(\theta)| \le L_N \lVert f \rVert_\infty$, and N3 showed that $f \mapsto S_N f(0)$ has the norm $L_N$ on real $C(\mathbb{T})$, and so on $C(\mathbb{T})$ (@prop:baire-lebesgue-constants).
 
 ::: example ex:fejr-lebesgue-bounds (The size of $L_N$)
 For $N \ge 1$,

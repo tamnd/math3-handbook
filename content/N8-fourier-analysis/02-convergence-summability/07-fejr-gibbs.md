@@ -69,7 +69,7 @@ for step := 0; step < 50; step++ {
 return x, Square(n, x)
 ```
 
-The tests find the peaks $1.18233$, $1.17901$ and $1.17898$ for $N = 9$, $99$ and $999$, within $10^{-12}$ of $\frac{\pi}{N + 1}$, and $\frac{2}{\pi} \operatorname{Si}(\pi) = 1.17898$ by Simpson's rule.
+The tests find the peaks $1.18233$, $1.17901$ and $1.17898$ for $N = 9$, $99$ and $999$, at places within $10^{-12}$ of $\frac{\pi}{N + 1}$, and $\frac{2}{\pi} \operatorname{Si}(\pi) = 1.17898$ by Simpson's rule.
 
 ## Other jumps, and the Fejér means
 

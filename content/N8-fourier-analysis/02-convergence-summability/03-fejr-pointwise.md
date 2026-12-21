@@ -27,7 +27,7 @@ since $h(\theta - t) = 0$ for $|t| < \delta$. Part 1, applied to $t \mapsto h(\t
 Part 2 is the **Riemann localization principle** [@riemann1867]. Each $\hat f(n)$ depends on all the values of $f$, but whether the series converges at $\theta$, and to what, depends only on $f$ near $\theta$. @fig:fejr-localization shows it for the square wave $w$ and the function $g$ that is $1$ on $(\frac{\pi}{4}, \frac{3\pi}{4})$ and $0$ elsewhere.
 
 ::: figure fig:fejr-localization {fig=n8-fejr-localization width=0.95}
-(a) The square wave $w$ and the function $g$ equal to $1$ on $(\frac{\pi}{4}, \frac{3\pi}{4})$, with $S_{20} w$ and $S_{20} g$. Near $\frac{\pi}{2}$ the two functions agree. (b) The difference $S_N w - S_N g$ for $N = 20$ and $N = 80$. Near $\frac{\pi}{2}$ it tends to $0$; elsewhere it tends to $w - g$.
+(a) The square wave $w$ and the function $g$ equal to $1$ on $(\frac{\pi}{4}, \frac{3\pi}{4})$, with $S_{20} w$ and $S_{20} g$. Near $\frac{\pi}{2}$ the two functions agree. (b) The difference $S_N w - S_N g$ for $N = 20$ and $N = 80$. Near $\frac{\pi}{2}$ it tends to $0$; away from the jumps it tends to $w - g$.
 :::
 
 ## Dini's test

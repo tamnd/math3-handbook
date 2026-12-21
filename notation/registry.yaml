@@ -637,6 +637,8 @@ symbols:
         meaning: the reflection of the unit sphere in the great circle C
       - scope: G2
         meaning: the reflection in the line \ell, as \sigma_\ell
+      - scope: N8
+        meaning: the N-th Fejér mean of f, the mean of the partial sums S_0 f, ..., S_N f, as \sigma_N f
   - latex: '\Sigma'
     meaning: the matrix of the singular values in the SVD
     concept: svd
@@ -1240,6 +1242,8 @@ symbols:
         meaning: the empirical distribution function of the first n values of a sample
       - meaning: the part of level n of Lévy's series
         scope: P3/13-brownian-motion
+      - scope: N8
+        meaning: the Fejér kernel of order N, the mean of D_0, ..., D_N
   - latex: '\binom{.}{.}'
     meaning: the binomial coefficient n choose k
     concept: binomial-coefficient
@@ -1898,6 +1902,8 @@ symbols:
         meaning: the dihedral group of order 2n, the rotation group of a regular n-gon in space
       - meaning: the dyadic points k 2^{-n} of level n in [0, 1]
         scope: P3/13-brownian-motion
+      - scope: N8
+        meaning: the Dirichlet kernel of order N, the sum of e^{int} over |n| <= N
   - latex: '\operatorname{Sur}(., .)'
     meaning: the number of surjections from an n-set onto a k-set, as \operatorname{Sur}(n, k)
     concept: surjection-count
@@ -6594,6 +6600,9 @@ symbols:
     meaning: the average of f over the ball B(x, r), as a function of x
     concept: lebesgue-differentiation-theorem
     volume: N6
+    local:
+      - scope: N8
+        meaning: the Abel mean of the Fourier series of f, the convolution P_r * f with the Poisson kernel
   - latex: 'Mf'
     meaning: the Hardy-Littlewood maximal function of f
     concept: hardy-littlewood-maximal-function
@@ -6872,6 +6881,8 @@ symbols:
     local:
       - meaning: the Lebesgue constant L_n, the norm of the n-th Fourier partial sum on C_{2 pi}
         scope: N7/05-baire-at-work
+      - scope: N8
+        meaning: the Lebesgue constant L_N of order N, the mean of |D_N| over the circle
   # T4 Elliptic Curves, Chapter 5
   - latex: 'S^{(2)}(.)'
     meaning: the 2-Selmer group S^(2)(E/Q) of an elliptic curve, the pairs whose 2-covering has points over R and every Q_p
@@ -7751,22 +7762,6 @@ symbols:
     concept: softmax-function
     volume: C5
   # N8 Fourier Analysis, Chapter 2
-  - latex: 'D_N'
-    meaning: the Dirichlet kernel of order N, the sum of e^{int} over |n| <= N
-    concept: dirichlet-kernel
-    volume: N8
-  - latex: 'L_N'
-    meaning: the Lebesgue constant of order N, the mean of |D_N| over the circle
-    concept: dirichlet-kernel
-    volume: N8
-  - latex: 'F_N'
-    meaning: the Fejér kernel of order N, the mean of D_0, ..., D_N
-    concept: fejer-kernel
-    volume: N8
-  - latex: '\sigma_N f'
-    meaning: the N-th Fejér mean of f, the mean of the partial sums S_0 f, ..., S_N f
-    concept: cesaro-mean
-    volume: N8
   - latex: '\operatorname{Si}'
     meaning: the sine integral, Si(x) the integral of sin(t)/t from 0 to x
     concept: gibbs-phenomenon

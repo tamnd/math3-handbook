@@ -16,7 +16,7 @@ The same words apply to a family $(K_r)_{0 \le r < 1}$, with $r \to 1$ in place 
 
 If every $K_n \ge 0$, property 2 follows from property 1 with $A = 1$. The Dirichlet kernels fail properties 2 and 3.
 
-N5 Section 8.4 met such a family, the Poisson kernels $P_r$ (@prop:harm-kernel-properties), and promised that the pattern returns for Fourier series. N6 proved it on $\mathbb{R}^n$ for dilations (@prop:ldiff-approximate-identity). The next theorem is the form on the circle.
+N5 Section 8.3 met such a family, the Poisson kernels $P_r$ (@prop:harm-kernel-properties), and Section 8.4 promised that the pattern returns for Fourier series. N6 proved it on $\mathbb{R}^n$ for dilations (@prop:ldiff-approximate-identity). The next theorem is the form on the circle.
 
 For a function $f$ on the circle and a real $t$, write $\tau_t f(\theta) = f(\theta - t)$, and $\lVert g \rVert_p = \big( \frac{1}{2\pi} \int_{-\pi}^{\pi} |g|^p \big)^{1/p}$.
 

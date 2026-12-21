@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.9pt" height="147.93pt" viewBox="0 0 358.9 147.93">
 <!-- figure n8-fejr-localization from figs/N8/n8-fejr-localization.py, function localization; fig:fejr-localization -->
-<metadata id="m3-figure">{"name": "n8-fejr-localization", "source": "figs/N8/n8-fejr-localization.py", "function": "localization", "labels": ["fig:fejr-localization"], "sha256": "bc57acbd9ce9ddabf230f3e2feb60d5d5cd10e19bbb18bd6118c8f2c6de17500", "alt": "Two panels. Left: the square wave w and the function g, which is 1 between pi/4 and 3pi/4, with their partial sums S_20; near pi/2 the two partial sums almost coincide. Right: the difference S_N w - S_N g for N = 20 and 80; between pi/4 and 3pi/4 it is close to 0, elsewhere it follows the step w - g, and the larger N stays closer."}</metadata>
+<metadata id="m3-figure">{"name": "n8-fejr-localization", "source": "figs/N8/n8-fejr-localization.py", "function": "localization", "labels": ["fig:fejr-localization"], "sha256": "c3634a018dea682ad38aaec53d889cc3f0741035116c97c42a60c0c4b9261090", "alt": "Two panels. Left: the square wave w and the function g, which is 1 between pi/4 and 3pi/4, with their partial sums S_20; near pi/2 the two partial sums almost coincide. Right: the difference S_N w - S_N g for N = 20 and 80; between pi/4 and 3pi/4 it is close to 0, away from the jumps it follows the step w - g, and the larger N stays closer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

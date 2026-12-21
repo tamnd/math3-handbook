@@ -93,7 +93,7 @@ The partial sums are $0, -1, 1, -2, 2, \dots$; by induction $s_{2k} = k$ and $s_
 
 ::: solution exr:fejr-vallee-poussin
 1. By part 2 of @prop:fejr-fejer-formula, for $|n| \le N + 1$, $\hat T_N(n) = 2 \big( 1 - \frac{|n|}{2N + 2} \big) - \big( 1 - \frac{|n|}{N + 1} \big)^+ = 1$, where $x^+ = \max(x, 0)$. Then $T_N * e^{ik\theta} = \hat T_N(k) e^{ik\theta} = e^{ik\theta}$ for $|k| \le N + 1$.
-2. The mean of $T_N$ is $2 - 1 = 1$, the mean of $|T_N|$ is at most $2 + 1 = 3$, and $\int_{\delta \le |t| \le \pi} |T_N| \le 2 \int_{\delta \le |t|} F_{2N+1} + \int_{\delta \le |t|} F_N \to 0$. At $t = \pi$, $F_{2N+1}(\pi) = 0$ while $F_N(\pi) > 0$ for even $N$, so $T_N(\pi) < 0$ for even $N$.
+2. The mean of $T_N$ is $2 - 1 = 1$, the mean of $|T_N|$ is at most $2 + 1 = 3$, and $\int_{\delta \le |t| \le \pi} |T_N| \le 2 \int_{\delta \le |t|} F_{2N+1} + \int_{\delta \le |t|} F_N \to 0$. At $t = \frac{\pi}{N + 1}$, part 3 of @prop:fejr-fejer-formula gives $F_{2N+1}(t) = 0$, since $\sin \big( (N + 1) t \big) = \sin \pi = 0$. It also gives $F_N(t) = \frac{1}{(N + 1) \sin^2 (\pi / (2N + 2))} > 0$. So $T_N \big( \frac{\pi}{N + 1} \big) < 0$ for every $N$.
 3. $T_N * P = P$, so $T_N * f - f = T_N * (f - P) - (f - P)$, and its sup norm is at most $3 \lVert f - P \rVert_\infty + \lVert f - P \rVert_\infty$.
 :::
 
@@ -147,5 +147,5 @@ example {T : ℝ} [Fact (0 < T)] (f : C(AddCircle T, ℂ)) (h : Summable (fourie
   simpa [smul_eq_mul] using has_pointwise_sum_fourier_series_of_summable h x
 ```
 
-The proof in Mathlib follows the second consequence of Fejér's theorem: the series converges uniformly to a continuous function with the coefficients of $f$, which must be $f$.
+The proof in Mathlib uses the same uniqueness argument, but takes uniqueness from the completeness of the Fourier basis in $L^2$ (`hasSum_fourier_series_L2`), not from Fejér's theorem.
 :::
