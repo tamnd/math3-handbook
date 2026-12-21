@@ -150,7 +150,7 @@ def plot(ax):
             for run, on in runs(loop):
                 ax.path(run, color=col, width=1.3 if on else 0.7, dash="solid" if on else "dashed")
     ax.point(proj(X), r=2.0)
-    ax.label(proj(X), "x", pos="right")
+    ax.label(proj(X), "x", pos="right", halo=True)
     ax.point(proj(-X), r=2.0, hollow=True)
     ax.label(proj(-X), "-x", pos="above left")
     ax.arrow((1.25, 0.15), (2.15, 0.15), label="f", pos="above")

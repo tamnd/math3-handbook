@@ -120,7 +120,7 @@ def plot(a, b):
     if len(cur) > 1:
         a.curve(cur, color="ink", width=1.3)
     a.point((0, 0), "C_1", pos="below", r=1.8, size="footnotesize")
-    a.label(C2_AT, "C_2", pos="center", size="footnotesize", color="muted")
+    a.label(C2_AT, "C_2", pos="center", size="footnotesize", color="muted", halo=True)
     a.label((-0.8 * (R + r), 0.8 * (R + r)), "T_2", pos="center", size="footnotesize", color="accent")
 
     b.region([(0, 0), (1, 0), (1, 1), (0, 1)], color="accent")

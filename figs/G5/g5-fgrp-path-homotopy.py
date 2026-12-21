@@ -50,7 +50,7 @@ def plot(a, b):
     a.label((0, 0.5), "x_0", pos="left")
     a.label((1, 0.5), "x_1", pos="right")
     a.arrow((1.5, 0.1), (1.5, 0.9), color="muted", width=0.5, label="t", pos="right", at=0.5)
-    a.arrow((0.1, -0.3), (0.9, -0.3), color="muted", width=0.5, label="s", pos="below", at=0.5)
+    a.arrow((0.1, -0.45), (0.9, -0.45), color="muted", width=0.5, label="s", pos="below", at=0.5)
     b.region([(-1.9, -1.0), (1.9, -1.0), (1.9, 1.55), (-1.9, 1.55)], color="accent", k=0.93)
     b.circle(HOLE, RH, color="ink", width=0.6, fill="white")
     for t in (0.25, 0.5, 0.75):

@@ -92,7 +92,7 @@ def plot(a, b):
     for k in range(3):
         q = coil(k / 3)
         a.segment(screen(q), screen(one), color="muted", width=0.4, dash="dashed")
-        a.point(screen(q), names[k], pos="right", r=1.6)
+        a.point(screen(q), names[k], pos="right", r=1.6, halo=True)
     a.point(screen(one), "1", pos="below right", r=1.6)
     a.label(screen(base(0.5)), "S^1", pos="left")
     a.arrow(screen(base(0.5)) + np.array([-0.55, 1.9]), screen(base(0.5)) + np.array([-0.55, 0.5]), width=0.7,

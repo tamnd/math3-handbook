@@ -78,7 +78,7 @@ def plot(c):
     split(c, [p(t) for t in np.linspace(0, 1, 241)], 1.2, "accent")
     for k in (0, 1, 2):
         c.segment(screen(h(k)), screen(X0), color="muted", width=0.4, dash="dashed")
-        c.point(screen(h(k)), str(k), pos="right", r=1.6)
+        c.point(screen(h(k)), str(k), pos="right", r=1.6, halo=True)
     c.point(screen(X0), "x_0", pos="below right", r=1.6)
     c.label(screen(h(2.45)), "\\mathbb{R}", pos="above")
     c.label(screen(h(1.83)), "\\tilde{f}", pos="below")

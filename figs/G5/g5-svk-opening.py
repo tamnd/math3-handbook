@@ -82,7 +82,7 @@ def eight(c, first):
         c.arrow(mid, nxt, color="accent", width=1.1)
         c.label((cx - sgn * 0.0, 0), str(k + 1), pos="center", size="footnotesize")
         c.label((cx, R), "a" if sgn < 0 else "b", pos="above", size="footnotesize")
-    c.point((0, 0), "x_0", pos="below", r=1.8)
+    c.point((0, 0), "x_0", pos="below", r=1.8, halo=True)
 
 
 @figure("g5-svk-opening", size=(FULL * 0.95, 1.55), panels=3, ratios=(1.6, 1.6, 1.0), alt=ALT)
@@ -106,5 +106,5 @@ def plot(a, b, c):
     c.path([P[LL] + (d, d), P[UL] + (d, -d), P[UR] + (-d, -d)], color="ink", width=1.5)
     for v in P.values():
         c.point(v, r=1.8, color="accent")
-    c.label(P[LR] + np.array([-0.35, 0.35]), r"a \cdot b", pos="center", size="footnotesize", color="accent")
-    c.label(P[UL] + np.array([0.35, -0.35]), r"b \cdot a", pos="center", size="footnotesize")
+    c.label(P[LR] + np.array([-0.35, 0.35]), r"a \cdot b", pos="center", size="footnotesize", color="accent", halo=True)
+    c.label(P[UL] + np.array([0.35, -0.35]), r"b \cdot a", pos="center", size="footnotesize", halo=True)

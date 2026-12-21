@@ -60,7 +60,7 @@ def plot(c):
     pts = [tuple(p) for p in PTS]
     c.path(pts, closed=True, fill=tint("accent", 0.15), color="accent", width=1.3)
     c.circle(tuple(X), NR, color="muted", width=0.6, dash="dashed")
-    c.point(tuple(X), "x", pos="right")
+    c.point(tuple(X), "x", pos="right", halo=True)
     c.label(tuple(C(math.radians(130)) * 1.12), "C", pos="center", color="accent")
     c.label(tuple(W1), "W_1", pos="center")
     c.label(tuple(W2), "W_2", pos="center")

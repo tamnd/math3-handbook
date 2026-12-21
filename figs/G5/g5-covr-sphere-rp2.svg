@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.47pt" height="139.33pt" viewBox="0 0 271.47 139.33">
 <!-- figure g5-covr-sphere-rp2 from figs/G5/g5-covr-sphere-rp2.py, function plot; fig:covr-sphere-rp2 -->
-<metadata id="m3-figure">{"name": "g5-covr-sphere-rp2", "source": "figs/G5/g5-covr-sphere-rp2.py", "function": "plot", "labels": ["fig:covr-sphere-rp2"], "sha256": "031f3d458609ff9b62e7be63db9c6c05e469587a31d6f17667e415fb83992bd7", "alt": "Two pictures of a sphere. In the first, three pairs of opposite points, each pair joined by a dashed segment through the centre, and a shaded cap V at the top with a fainter shaded cap -V at the bottom, behind. In the second, a thick half circle runs on the front of the sphere from the north pole x to the south pole -x."}</metadata>
+<metadata id="m3-figure">{"name": "g5-covr-sphere-rp2", "source": "figs/G5/g5-covr-sphere-rp2.py", "function": "plot", "labels": ["fig:covr-sphere-rp2"], "sha256": "c02cc9a9947af029488fefdd52b3809e40b119425ee65d8b113da3d16ceb4d34", "alt": "Two pictures of a sphere. In the first, three pairs of opposite points, each pair joined by a dashed segment through the centre, and a shaded cap V at the top with a fainter shaded cap -V at the bottom, behind. In the second, a thick half circle runs on the front of the sphere from the north pole x to the south pole -x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -138,7 +138,7 @@
 <path fill="#1f2328" d="M 212.38 10.22 C 212.38 9.34 211.67 8.63 210.79 8.63 C 209.92 8.63 209.21 9.34 209.21 10.22 C 209.21 11.1 209.92 11.81 210.79 11.81 C 211.67 11.81 212.38 11.1 212.38 10.22 Z M 212.38 10.22 "/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 219.84 -108.97 C 219.84 -108.08 219.12 -107.37 218.24 -107.37 C 217.36 -107.37 216.65 -108.08 216.65 -108.97 C 216.65 -109.85 217.36 -110.56 218.24 -110.56 C 219.12 -110.56 219.84 -109.85 219.84 -108.97 Z M 219.84 -108.97 " transform="matrix(0.995, 0, 0, -0.995, -6.403, 1.137)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="214.737" y="18.08"/>
+<use xlink:href="#glyph-3-0" x="201.122" y="12.135"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-1" x="195.339" y="111.494"/>

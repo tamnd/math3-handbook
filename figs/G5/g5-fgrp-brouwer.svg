@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177.5pt" height="161.76pt" viewBox="0 0 177.5 161.76">
 <!-- figure g5-fgrp-brouwer from figs/G5/g5-fgrp-brouwer.py, function plot; fig:fgrp-brouwer -->
-<metadata id="m3-figure">{"name": "g5-fgrp-brouwer", "source": "figs/G5/g5-fgrp-brouwer.py", "function": "plot", "labels": ["fig:fgrp-brouwer"], "sha256": "2c0011d37da5d95624e9d8a29422700fb4ec3a4c3e7164d3516453511eebd864", "alt": "A disc. Inside it a point g(x) and a point x; a ray starts at g(x), passes through x and meets the circle at the point r(x). On the circle a point y, with a dashed segment from g(y) inside the disc to y, which is its own image r(y)."}</metadata>
+<metadata id="m3-figure">{"name": "g5-fgrp-brouwer", "source": "figs/G5/g5-fgrp-brouwer.py", "function": "plot", "labels": ["fig:fgrp-brouwer"], "sha256": "1047446a7b1a24103363e3fe4d5fd9c48d11f8f76a3ab6c4bbe3a48a57e6254a", "alt": "A disc. Inside it a point g(x) and a point x; a ray starts at g(x), passes through x and meets the circle at the point r(x). On the circle a point y, with a dashed segment from g(y) inside the disc to y, which is its own image r(y)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -72,14 +72,14 @@
 <use xlink:href="#glyph-0-3" x="35.791" y="17.848"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="96.127" y="96.183"/>
+<use xlink:href="#glyph-0-0" x="84.041" y="95.222"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="101.036" y="96.183"/>
-<use xlink:href="#glyph-0-5" x="104.219" y="96.183"/>
+<use xlink:href="#glyph-0-1" x="88.95" y="95.222"/>
+<use xlink:href="#glyph-0-5" x="92.133" y="95.222"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="109.047" y="96.183"/>
+<use xlink:href="#glyph-0-3" x="96.961" y="95.222"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="3.477" y="30.117"/>

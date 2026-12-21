@@ -57,7 +57,7 @@ def plot(a, b):
         m = (p + q) / 2
         u = (q - p) * 0.12 * e
         a.arrow(m - u, m + u, color="accent", width=1.2)
-        a.label(m * 1.16, w, pos="center", size="footnotesize")
+        a.label(m * 1.16, w, pos="center", size="footnotesize", halo=True)
     for p in CORNERS:
         a.point(p, r=2.0)
     a.label((0, 0), "e", pos="center", size="footnotesize")
@@ -74,5 +74,5 @@ def plot(a, b):
         pts = loop @ rot.T
         b.path(pts, color="accent", width=1.2)
         b.arrow(pts[38], pts[42], color="accent", width=1.2)
-        b.label(0.75 * np.array([np.cos(th), np.sin(th)]), w, pos="center", size="footnotesize")
+        b.label(0.75 * np.array([np.cos(th), np.sin(th)]), w, pos="center", size="footnotesize", halo=True)
     b.view(-1.0, 1.0, -1.0, 1.0)

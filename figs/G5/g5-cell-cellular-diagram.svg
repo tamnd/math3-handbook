@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="235.08pt" height="169.27pt" viewBox="0 0 235.08 169.27">
 <!-- figure g5-cell-cellular-diagram from figs/G5/g5-cell-cellular-diagram.py, function plot; fig:cell-cellular-diagram -->
-<metadata id="m3-figure">{"name": "g5-cell-cellular-diagram", "source": "figs/G5/g5-cell-cellular-diagram.py", "function": "plot", "labels": ["fig:cell-cellular-diagram"], "sha256": "026889a0cb31178abd419862c583dfa3dcefc9448a7d1ca43d21e7637075e6db", "alt": "A commutative diagram. A middle row of three relative homology groups of the skeleta, H n plus one of the pair X n plus one, X n, then H n of X n, X n minus one, then H n minus one of X n minus one, X n minus two, joined by d n plus one and d n. Three diagonal exact sequences cross the row, through H n of X n above and H n minus one of X n minus one below, with the zero groups at their ends and H n of X at the top."}</metadata>
+<metadata id="m3-figure">{"name": "g5-cell-cellular-diagram", "source": "figs/G5/g5-cell-cellular-diagram.py", "function": "plot", "labels": ["fig:cell-cellular-diagram"], "sha256": "4a94b5066dd7f9fb07afcf5205258fbb7b8c41211127c15fc71608c4b4a96916", "alt": "A commutative diagram. A middle row of three relative homology groups of the skeleta, H n plus one of the pair X n plus one, X n, then H n of X n, X n minus one, then H n minus one of X n minus one, X n minus two, joined by d n plus one and d n. Three diagonal exact sequences cross the row, through H n of X n above and H n minus one of X n minus one below, with the zero groups at their ends and H n of X at the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -60,7 +60,7 @@
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0.816, 0.571, 0.571, -0.816, 104.601, 90.934)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 187.97 -103.12 L 212.38 -120.22 " transform="matrix(0.996, 0, 0, -0.996, -62.124, 2.545)"/>
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0.816, 0.571, 0.571, -0.816, 147.985, 121.302)"/>
-<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 101.74 -91.14 L 126.91 -73.53 " transform="matrix(0.996, 0, 0, -0.996, -62.124, 2.545)"/>
+<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 101.85 -91.05 L 126.91 -73.53 " transform="matrix(0.996, 0, 0, -0.996, -62.124, 2.545)"/>
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0.816, -0.571, -0.571, -0.816, 62.885, 76.704)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 143.46 -61.91 L 168.55 -44.36 " transform="matrix(0.996, 0, 0, -0.996, -62.124, 2.545)"/>
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0.816, -0.571, -0.571, -0.816, 104.348, 47.661)"/>
@@ -70,7 +70,7 @@
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0.816, -0.571, -0.571, -0.816, 147.985, 137.559)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 230.8 -121.75 L 254.95 -104.85 " transform="matrix(0.996, 0, 0, -0.996, -62.124, 2.545)"/>
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0.816, -0.571, -0.571, -0.816, 190.378, 107.894)"/>
-<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 117.5 -97.2 L 155.65 -97.2 " transform="matrix(0.996, 0, 0, -0.996, -62.124, 2.545)"/>
+<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 120.73 -97.2 L 155.65 -97.2 " transform="matrix(0.996, 0, 0, -0.996, -62.124, 2.545)"/>
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0.996, 0, 0, -0.996, 91.208, 99.329)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 200.64 -97.2 L 236.64 -97.2 " transform="matrix(0.996, 0, 0, -0.996, -62.124, 2.545)"/>
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0.996, 0, 0, -0.996, 171.847, 99.329)"/>
@@ -321,14 +321,14 @@
 <use xlink:href="#glyph-1-0" x="131.736" y="125.099"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="35.211" y="85.51"/>
+<use xlink:href="#glyph-2-1" x="35.917" y="78.505"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="38.997" y="87.385"/>
+<use xlink:href="#glyph-1-0" x="39.702" y="80.381"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="41.8" y="87.385"/>
-<use xlink:href="#glyph-1-2" x="45.657" y="87.385"/>
+<use xlink:href="#glyph-1-1" x="42.506" y="80.381"/>
+<use xlink:href="#glyph-1-2" x="46.362" y="80.381"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="184.02" y="123.355"/>
@@ -341,14 +341,14 @@
 <use xlink:href="#glyph-1-2" x="193.064" y="125.23"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="68.319" y="109.42"/>
+<use xlink:href="#glyph-2-2" x="69.927" y="109.42"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="72.14" y="111.295"/>
+<use xlink:href="#glyph-1-0" x="73.748" y="111.295"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="74.943" y="111.295"/>
-<use xlink:href="#glyph-1-2" x="78.8" y="111.295"/>
+<use xlink:href="#glyph-1-1" x="76.552" y="111.295"/>
+<use xlink:href="#glyph-1-2" x="80.409" y="111.295"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-2" x="153.342" y="109.42"/>
