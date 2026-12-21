@@ -12,7 +12,7 @@ $$ \hat\mu(n) = \int_{\mathbb{T}} e^{-in\theta} \, d\mu(\theta) , \qquad n \in \
 There is no factor $\frac{1}{2\pi}$. If $d\mu = f(\theta) \, d\theta / 2\pi$ with $f \in L^1(\mathbb{T})$, then $\hat\mu(n) = \hat f(n)$. The coefficients are bounded, with $|\hat\mu(n)| \le |\nu_1|(\mathbb{T}) + |\nu_2|(\mathbb{T})$, and $|\hat\mu(n)| \le \mu(\mathbb{T}) = \hat\mu(0)$ for a positive $\mu$. They need not tend to $0$. The Dirac measure $\delta_a$ has $\hat\delta_a(n) = e^{-ina}$, of modulus $1$ for every $n$, so the Riemann-Lebesgue lemma (@thm:fser-riemann-lebesgue) fails for measures. @fig:ltwo-measure shows a measure with two atoms.
 
 ::: figure fig:ltwo-measure {fig=n8-ltwo-measure width=0.95}
-Left: the measure $\mu = \delta_0 + \delta_{\pi/2}$, two atoms of mass $1$. Right: $|\hat\mu(n)| = |1 + (-i)^n|$ for $|n| \le 12$. The values $2, \sqrt 2, 0, \sqrt 2$ repeat with period $4$ and do not decay.
+(a) The measure $\mu = \delta_0 + \delta_{\pi/2}$, two atoms of mass $1$. (b) The moduli $|\hat\mu(n)| = |1 + (-i)^n|$ for $|n| \le 12$. The values $2, \sqrt 2, 0, \sqrt 2$ repeat with period $4$ and do not decay.
 :::
 
 The coefficients determine the measure, as they determine an integrable function (@thm:fser-uniqueness).
@@ -61,7 +61,7 @@ On the real continuous functions, $\Lambda$ is a positive linear functional, and
 The sequence $c_n = (1 - \frac{|n|}{4})^{+}$, equal to $0$ for $|n| \ge 4$, has $\sum_n c_n e^{in\theta} = F_3(\theta)$, the Fejér kernel of @def:fejr-fejer-kernel. Since $F_3 \ge 0$, the sequence is positive definite, with $d\mu = F_3(\theta) \, d\theta / 2\pi$ (@fig:ltwo-herglotz). Similarly the coefficients $r^{|n|}$ of the Poisson kernel give a positive definite sequence (@exr:ltwo-poisson-positive).
 
 ::: figure fig:ltwo-herglotz {fig=n8-ltwo-herglotz width=0.95}
-Left: the positive definite sequence $c_n = (1 - |n|/4)^{+}$ for $|n| \le 6$. Right: its measure has the density $F_3 \ge 0$, with $F_3(0) = 4$ and zeros at $\pm \pi/2$ and $\pi$.
+(a) The positive definite sequence $c_n = (1 - |n|/4)^{+}$ for $|n| \le 6$. (b) Its measure has the density $F_3 \ge 0$, with $F_3(0) = 4$ and zeros at $\pm \pi/2$ and $\pi$.
 :::
 
 ::: check chk:ltwo-measures

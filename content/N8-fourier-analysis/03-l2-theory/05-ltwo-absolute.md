@@ -35,7 +35,7 @@ $$ \sum_{n \in \mathbb{Z}} |\hat f(n)| = 2 \hat f(0) = \frac{2}{2\pi} \int_{-\pi
 @fig:ltwo-holder compares these partial sums with those of the square wave, which grow like $\frac{2}{\pi} \log N$.
 
 ::: figure fig:ltwo-holder {fig=n8-ltwo-holder width=0.95}
-Left: $|\theta|^{0.6}$ on $[-\pi, \pi]$, Hölder of order $0.6$. Right: the partial sums $\sum_{|n| \le N} |\hat f(n)|$ for $N$ up to $1000$, on a logarithmic $N$-axis. For $|\theta|^{0.6}$ they increase to $\pi^{0.6}/0.8 \approx 2.4843$ (dashed). For the square wave they grow without bound, like $\frac{2}{\pi} \log N$.
+(a) The function $|\theta|^{0.6}$ on $[-\pi, \pi]$, Hölder of order $0.6$. (b) The partial sums $\sum_{|n| \le N} |\hat f(n)|$ for $N$ up to $1000$, on a logarithmic $N$-axis. For $|\theta|^{0.6}$ they increase to $\pi^{0.6}/0.8 \approx 2.4843$ (dashed). For the square wave they grow without bound, like $\frac{2}{\pi} \log N$.
 :::
 
 The Wiener algebra has an inverse property that Wiener proved in his work on Tauberian theorems [@wiener1932]. If $\sum |\hat f(n)| < \infty$ and $f(\theta) \ne 0$ for every $\theta$, then $1/f$ also has an absolutely convergent Fourier series. This is Wiener's lemma. The coefficients of $1/f$ have no finite formula in terms of the $\hat f(n)$, so a direct estimate is out of reach. Gelfand's proof [@gelfand1941] finds the maximal ideals of the Wiener algebra, which are the point evaluations, and is given in N7 Chapter 11. @exr:ltwo-wiener-inverse checks the lemma for $2 + \cos \theta$.

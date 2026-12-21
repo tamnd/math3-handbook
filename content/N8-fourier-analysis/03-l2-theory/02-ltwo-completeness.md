@@ -25,7 +25,7 @@ The proof needs only that the Fejér kernels are good kernels (@def:fejr-good-ke
 @fig:ltwo-fejer compares the two errors for the square wave $f$. The error of $S_N f$ is the energy of the coefficients with $|n| > N$. The coefficients of $f - \sigma_N f$ are $\frac{|n|}{N + 1} \hat f(n)$ for $|n| \le N$ and $\hat f(n)$ for $|n| > N$, so its error is larger.
 
 ::: figure fig:ltwo-fejer {fig=n8-ltwo-fejer width=0.95}
-The square wave $f$. Left: the errors $\lVert f - S_N f \rVert_2$ (accent) and $\lVert f - \sigma_N f \rVert_2$ (ink) for $N = 1, \dots, 40$. At $N = 1$ they are $0.4352$ and $0.6262$. Right: the same errors times $\sqrt N$, up to $N = 400$, which tend to $\frac{2}{\pi} \approx 0.6366$ and $\frac{2\sqrt2}{\pi} \approx 0.9003$.
+(a) The errors $\lVert f - S_N f \rVert_2$ (dots) and $\lVert f - \sigma_N f \rVert_2$ (circles) for the square wave $f$ and $N = 1, \dots, 40$. At $N = 1$ they are $0.4352$ and $0.6262$. (b) The same errors times $\sqrt N$, up to $N = 400$, which tend to $\frac{2}{\pi} \approx 0.6366$ and $\frac{2\sqrt2}{\pi} \approx 0.9003$.
 :::
 
 So for the square wave both errors decay like $N^{-1/2}$, and the Fejér mean loses a factor close to $\sqrt2$. In return it converges uniformly for continuous $f$, which $S_N f$ does not (@thm:fejr-divergent).

@@ -45,7 +45,7 @@ Each threshold can be read from the decay of the coefficients. The square wave h
 The triangle wave has $|\hat f(n)| = \frac{2}{\pi n^2}$ for odd $n$, with terms of the order $n^{2s - 4}$. It lies in $H^s(\mathbb{T})$ exactly for $s < \frac32$. It lies in $H^1(\mathbb{T})$ since its derivative, the square wave, is in $L^2$, and it does not lie in $H^2(\mathbb{T})$ since that derivative jumps. The Poisson kernel $P_{1/2}$ has $\hat P_{1/2}(n) = 2^{-|n|}$ (part 1 of @prop:fejr-poisson-good), so it lies in every $H^s(\mathbb{T})$. @fig:ltwo-sobolev shows the three functions.
 
 ::: figure fig:ltwo-sobolev {fig=n8-ltwo-sobolev width=0.95}
-Left: the square wave, the triangle wave and the Poisson kernel $P_{1/2}$ on $[-\pi, \pi]$. Right: their coefficients $|\hat f(n)|$ for $n = 1, \dots, 41$, on logarithmic scales. The slopes $-1$ and $-2$ give the thresholds $s < \frac12$ and $s < \frac32$. The coefficients $2^{-n}$ of $P_{1/2}$ fall faster than every power, and $P_{1/2}$ lies in every $H^s(\mathbb{T})$.
+(a) The square wave, the triangle wave and the Poisson kernel $P_{1/2}$ on $[-\pi, \pi]$. (b) Their coefficients $|\hat f(n)|$ for $n = 1, \dots, 41$, on logarithmic scales. The slopes $-1$ and $-2$ give the thresholds $s < \frac12$ and $s < \frac32$. The coefficients $2^{-n}$ of $P_{1/2}$ fall faster than every power, and $P_{1/2}$ lies in every $H^s(\mathbb{T})$.
 :::
 
 The norm can be computed from the coefficients, truncated at $|n| \le N$.

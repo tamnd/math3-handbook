@@ -17,7 +17,7 @@ The map $f \mapsto \hat f$ is linear. It preserves norms by @thm:ltwo-parseval-f
 This is the **Riesz-Fischer theorem for the circle** [@riesz1907a; @fischer1907]. The name of @thm:lsp-riesz-fischer comes from it: the completeness of $L^2$ is the step that produces $f$. With @thm:hilb-parseval, it says that $L^2(\mathbb{T})$ and $\ell^2(\mathbb{Z})$ are two forms of one Hilbert space. A computation in one space can be done in the other, as @fig:ltwo-isometry shows.
 
 ::: figure fig:ltwo-isometry {fig=n8-ltwo-isometry width=0.95}
-Left: the square wave $f$ in $L^2(\mathbb{T})$, with energy $\lVert f \rVert_2^2 = 1$. Right: its sequence $|\hat f(n)|$ in $\ell^2(\mathbb{Z})$ for $|n| \le 15$, with $|\hat f(n)| = \frac{2}{\pi |n|}$ for odd $n$. The squares of these numbers add up to $1$. The sum of the numbers themselves diverges.
+(a) The square wave $f$ in $L^2(\mathbb{T})$, with energy $\lVert f \rVert_2^2 = 1$. (b) Its sequence $|\hat f(n)|$ in $\ell^2(\mathbb{Z})$ for $|n| \le 15$, with $|\hat f(n)| = \frac{2}{\pi |n|}$ for odd $n$. The squares of these numbers add up to $1$. The sum of the numbers themselves diverges.
 :::
 
 The square wave shows what the theorem adds to Chapter 1. Its coefficients $\frac{2}{\pi i n}$, for odd $n$, have $\sum |\hat f(n)| = \infty$, so @thm:fser-absolute-convergence does not apply. They are square summable, with $\sum |\hat f(n)|^2 = 1$ by @eq:ltwo-slope. So the series converges to the square wave in $L^2(\mathbb{T})$, with the error $\lVert f - S_N f \rVert_2$ of @fig:ltwo-fejer. The convergence at points needs Chapter 2.
