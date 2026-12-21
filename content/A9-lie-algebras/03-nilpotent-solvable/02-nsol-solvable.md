@@ -11,7 +11,7 @@ Let $L$ be a Lie algebra. Put $L^{(0)} = L$ and $L^{(i+1)} = [L^{(i)}, L^{(i)}]$
 By the remark above and induction on $i$, each $L^{(i)}$ is an ideal of $L$. The chain goes down, since $L^{(1)} \subseteq L$, and if $L^{(i)} \subseteq L^{(i-1)}$ then $L^{(i+1)} = [L^{(i)}, L^{(i)}] \subseteq [L^{(i-1)}, L^{(i-1)}] = L^{(i)}$. Also $(L^{(i)})^{(j)} = L^{(i + j)}$ for all $i$ and $j$, by induction on $j$. It copies the derived series of a group in A3 (@def:solv-derived-series). @fig:nsol-derived-b3 shows the series of $\mathfrak{b}_3$ from @ex:nsol-b3-derived, with the brackets that make each term.
 
 ::: figure fig:nsol-derived-b3 {fig=a9-nsol-derived-b3 width=0.9}
-The derived series of $\mathfrak{b}_3$, with dimensions $6$, $3$, $1$ and $0$. Each box lists a basis of one term. The arrows name the brackets that give the basis of the next term: $[E_{11}, E_{12}] = E_{12}$, $[E_{22}, E_{23}] = E_{23}$ and $[E_{12}, E_{23}] = E_{13}$.
+The derived series of $\mathfrak{b}_3$, with dimensions $6$, $3$, $1$ and $0$. Each row lists a basis of one term, one box for each vector. The arrows name the brackets that give the basis of the next term: $[E_{11}, E_{12}] = E_{12}$, $[E_{22}, E_{23}] = E_{23}$ and $[E_{12}, E_{23}] = E_{13}$.
 :::
 
 ::: definition def:nsol-solvable (Solvable Lie algebra)

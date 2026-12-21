@@ -53,7 +53,7 @@ For $i = 0$ both sides are $L$. If $L^{(i)} \subseteq L^i$, then $L^{(i+1)} = [L
 The converse fails: $\mathfrak{b}_2$ is solvable and not nilpotent. @fig:nsol-series-table lists both series for $\mathfrak{b}_n$ and $\mathfrak{n}_n$. The derived series of $\mathfrak{n}_n$ runs through $N_1, N_2, N_4, N_8, \dots$, since $[N_a, N_a] = N_{2a}$, so it falls much faster than the lower central series $N_1, N_2, N_3, \dots$.
 
 ::: figure fig:nsol-series-table {fig=a9-nsol-series-table width=0.95}
-The dimensions of the two series of $\mathfrak{b}_n$ and $\mathfrak{n}_n$ for $n = 3, 4, 5, 6$, as computed by @alg:nsol-derived-series and @alg:nsol-lower-central. A row that ends in $0$ belongs to a solvable or a nilpotent algebra. The lower central series of $\mathfrak{b}_n$ stops at $\mathfrak{n}_n$, of dimension $n(n-1)/2$.
+The dimensions of the two series of $\mathfrak{b}_n$ and $\mathfrak{n}_n$ for $n = 3, 4, 5, 6$, as computed by @alg:nsol-derived-series and @alg:nsol-lower-central. A shaded cell ends in $0$, so it belongs to a solvable or a nilpotent algebra. The lower central series of $\mathfrak{b}_n$ stops at $\mathfrak{n}_n$, of dimension $n(n-1)/2$.
 :::
 
 The center of a nonzero nilpotent algebra is never $0$, and nilpotency passes from $L/Z(L)$ up to $L$.
