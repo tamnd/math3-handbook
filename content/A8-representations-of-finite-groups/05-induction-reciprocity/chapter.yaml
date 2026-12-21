@@ -1,0 +1,5 @@
+title: Induction and Frobenius reciprocity
+budget: 28
+concepts: [restricted-representation, induced-character, frobenius-reciprocity, permutation-character, permutation-rank, doubly-transitive-action, artin-induction-theorem, brauer-induction-theorem]
+figures: [a8-indr-opening, a8-indr-blocks, a8-indr-reciprocity, a8-indr-permutation, a8-indr-rank, a8-indr-lines, a8-indr-s4-a4, a8-indr-f20, a8-indr-f20-table, a8-indr-artin]
+sources: [frobenius1898, artin1931b, brauer1947, burnside1911, serre1977, fultonharris1991, jamesliebeck2001, isaacs1976, mathlib2026]

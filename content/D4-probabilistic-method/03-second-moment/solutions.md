@@ -25,7 +25,7 @@ title: Solutions
 ::: answer chk:smm-subset-sums
 1. The sums of $\{2, 3, 4\}$ are 0, 2, 3, 4, 5, 6, 7 and 9, all different, so yes. For $\{2, 3, 5\}$ we have $2 + 3 = 5$, so no.
 2. Each subset has the probability $2^{-k}$. Since the sums are different, each value is the sum of at most one subset.
-3. For $k = 10$ the bound is $2045 / (3 \sqrt{30}) \approx 124.5$, while the counting bound is $1023/10 = 102.3$. The true value is 309 for the sets of Conway and Guy, and no better set is known.
+3. For $k = 10$ the bound is $2045 / (3 \sqrt{30}) \approx 124.5$, while the counting bound is $1023/10 = 102.3$. The sets of Conway and Guy give 309, and no better set is known.
 :::
 
 ::: answer chk:smm-k4

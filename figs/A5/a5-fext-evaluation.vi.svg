@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.67pt" height="117.44pt" viewBox="0 0 377.67 117.44">
 <!-- figure a5-fext-evaluation from figs/A5/a5-fext-evaluation.py, function evaluation; fig:fext-evaluation -->
-<metadata id="m3-figure">{"name": "a5-fext-evaluation", "source": "figs/A5/a5-fext-evaluation.py", "function": "evaluation", "labels": ["fig:fext-evaluation"], "sha256": "102153db5746cf4604a51e2bfbd7aca3659b200b598f105a633164ed5a0be59c", "alt": "Two ovals. The left oval is K of x, with a shaded oval inside it marked m, holding the dots m and x m. Two more dots, f and f plus x m, lie outside the shaded part. The right oval is L, with a shaded oval inside marked K of alpha, holding the dots 0 and f of alpha. Arrows go from m and x m to 0, and from f and f plus x m to f of alpha."}</metadata>
+<metadata id="m3-figure">{"name": "a5-fext-evaluation", "source": "figs/A5/a5-fext-evaluation.py", "function": "evaluation", "labels": ["fig:fext-evaluation"], "sha256": "b4c113846d2ff567b87b6b1f6a2901318d7285d5ed64ae145dba351f06d83d7f", "alt": "Two ovals. The left oval is K of x, with a shaded oval inside it marked m, holding the dots m and x m. Two more dots, f and f plus x m, lie outside the shaded part. The right oval is L, with a shaded oval inside marked K of alpha, holding the dots 0 and f of alpha. Arrows go from m and x m to 0, and from f and f plus x m to f of alpha."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -143,16 +143,16 @@
 <use xlink:href="#glyph-1-8" x="275.3" y="79.127"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="304.288" y="36.387"/>
+<use xlink:href="#glyph-1-6" x="316.748" y="45.298"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="308.952" y="36.387"/>
+<use xlink:href="#glyph-1-0" x="321.412" y="45.298"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="311.784" y="36.387"/>
+<use xlink:href="#glyph-1-4" x="324.244" y="45.298"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="316.241" y="36.387"/>
+<use xlink:href="#glyph-1-2" x="328.701" y="45.298"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="187.324" y="16.14"/>

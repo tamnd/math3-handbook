@@ -4344,7 +4344,7 @@
 - id: second-moment-method
   term:
     en: second moment method
-    vi: phương pháp mô-men bậc hai
+    vi: phương pháp mômen bậc hai
   forms:
     en: [second-moment method]
   home: D4/03-second-moment/01-smm-opening

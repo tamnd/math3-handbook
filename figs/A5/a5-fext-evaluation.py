@@ -51,7 +51,7 @@ def evaluation(c):
     for k, p in src.items():
         c.point(p, names[k], pos="below" if k in ("g", "m") else "above", r=1.8, size="footnotesize")
     c.point(dst["0"], "0", pos="below", r=1.8, size="footnotesize")
-    c.point(dst["fa"], r"f(\alpha)", pos="above", r=1.8, size="footnotesize")
+    c.point(dst["fa"], r"f(\alpha)", pos="right", r=1.8, size="footnotesize")
     for k, d in (("m", "0"), ("xm", "0"), ("f", "fa"), ("g", "fa")):
         (x0, y0), (x1, y1) = src[k], dst[d]
         c.path([(x0 + 0.12, y0), ((x0 + x1) / 2, (y0 + y1) / 2 + BEND[k]), (x1 - 0.12, y1)], smooth=True,

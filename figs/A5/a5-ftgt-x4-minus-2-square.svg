@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="199.76pt" height="202.97pt" viewBox="0 0 199.76 202.97">
-<!-- figure a5-ftgt-x4-minus-2-square from figs/A5/a5-ftgt-x4-minus-2-square.py, function square; no label -->
-<metadata id="m3-figure">{"name": "a5-ftgt-x4-minus-2-square", "source": "figs/A5/a5-ftgt-x4-minus-2-square.py", "function": "square", "labels": [], "sha256": "7518813ae90679b473ff448ab19af7b5a8ab621bbab2353661b3607909fe7fc3", "alt": "Four points on a circle at the corners of a square: delta on the positive real axis, i delta on the positive imaginary axis, minus delta and minus i delta. A curved arrow marks sigma, the quarter turn. Four dashed lines through the centre are the axes of the reflections: the real axis for tau, the imaginary axis for sigma squared tau, the line y equals x for sigma tau and the line y equals minus x for sigma cubed tau."}</metadata>
+<!-- figure a5-ftgt-x4-minus-2-square from figs/A5/a5-ftgt-x4-minus-2-square.py, function square; fig:ftgt-x4-minus-2-square -->
+<metadata id="m3-figure">{"name": "a5-ftgt-x4-minus-2-square", "source": "figs/A5/a5-ftgt-x4-minus-2-square.py", "function": "square", "labels": ["fig:ftgt-x4-minus-2-square"], "sha256": "7518813ae90679b473ff448ab19af7b5a8ab621bbab2353661b3607909fe7fc3", "alt": "Four points on a circle at the corners of a square: delta on the positive real axis, i delta on the positive imaginary axis, minus delta and minus i delta. A curved arrow marks sigma, the quarter turn. Four dashed lines through the centre are the axes of the reflections: the real axis for tau, the imaginary axis for sigma squared tau, the line y equals x for sigma tau and the line y equals minus x for sigma cubed tau."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,12 @@
+key: renegar1988
+type: article
+authors: [James Renegar]
+title: A polynomial-time algorithm, based on Newton's method, for linear programming
+journal: Mathematical Programming
+volume: 40
+number: 1-3
+year: 1988
+pages: 59-93
+doi: 10.1007/BF01580724
+open: false
+note: The first path-following method for linear programs, with Newton steps near the central path and a number of steps of order the square root of the number of constraints times the bit length.

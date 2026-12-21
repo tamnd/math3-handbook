@@ -362,6 +362,8 @@ symbols:
         meaning: the Mersenne number 2^p - 1
       - scope: N7/03-bounded-operators
         meaning: the multiplication operator M_g f = g f by a bounded function g
+      - scope: C4/10-proximal-methods
+        meaning: the Moreau envelope M_{lambda f} of f with the parameter lambda
   - latex: 'C_{.}'
     meaning: the cofactor (-1)^{i+j} M_{ij} of a square matrix
     concept: cofactor
@@ -440,6 +442,9 @@ symbols:
     meaning: the eigenspace N(A - \lambda I) of an eigenvalue \lambda, as E_\lambda
     concept: eigenspace
     volume: A1
+    local:
+      - scope: C4/10-proximal-methods
+        meaning: the energy E_k of Nesterov's method from Chapter 7
   - latex: '\operatorname{diag}(.)'
     meaning: the diagonal matrix with the listed diagonal entries
     concept: diagonalizable
@@ -737,6 +742,8 @@ symbols:
     concept: normal-curve
     volume: S22
     local:
+      - scope: C4/09-interior-point
+        meaning: the duality measure <x, s>/n of a primal-dual point
       - scope: S22/03-standard-deviation
         meaning: the mean of a list that is a whole population
       - scope: C3/05-singular-value-decomposition
@@ -970,6 +977,8 @@ symbols:
     concept: discriminant
     volume: S15
     local:
+      - scope: C4/09-interior-point
+        meaning: the diagonal matrix X S^(-1) of the normal equations
       - scope: C5
         meaning: the matrix of squared distances between the rows of a data matrix
       - scope: C5/09-spectral-clustering
@@ -1639,6 +1648,8 @@ symbols:
         meaning: the k by k upper Hessenberg matrix H_k = V_k^T A V_k of k Arnoldi steps
       - scope: C4/08-newton-quasi-newton
         meaning: the quasi-Newton approximation H_k to the inverse of the Hessian matrix at step k
+      - scope: C4/10-proximal-methods
+        meaning: hard thresholding H_lambda(v), equal to v when |v| > lambda and to 0 otherwise
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -1778,6 +1789,8 @@ symbols:
         meaning: the Mostowski collapse of a well-founded extensional relation
       - meaning: a stationary law
         scope: P3/12-markov-processes
+      - scope: A8/05-induction-reciprocity
+        meaning: the permutation character of an action of G on a finite set, pi(g) the number of points that g fixes
   - latex: '\tan .'
     meaning: the tangent, sin x / cos x
     concept: tangent-function
@@ -1893,6 +1906,8 @@ symbols:
     concept: golden-ratio
     volume: D1
     local:
+      - scope: C4/09-interior-point
+        meaning: the restriction phi(s) = f(x + s v) of a function f to a line
       - meaning: a test function, the chance phi(x) that a randomized test rejects at the data x
         scope: P2/06-hypothesis-tests
       - scope: T4/04-mordell
@@ -2052,6 +2067,8 @@ symbols:
     concept: standard-deviation
     volume: P1
     local:
+      - scope: C4/09-interior-point
+        meaning: the centering parameter, with the target sigma mu
       - scope: C3/12-conjugate-gradients
         meaning: 'the rate $(\sqrt{\kappa} - 1)/(\sqrt{\kappa} + 1)$'
       - scope: C3/03-lu-cholesky
@@ -2756,6 +2773,8 @@ symbols:
     local:
       - scope: C4/06-gradient-descent
         meaning: 'the gradient mapping G_t(x) = (x - P_C(x - t grad f(x)))/t of the projected gradient method'
+      - scope: C4/10-proximal-methods
+        meaning: 'the gradient mapping G_{1/L}(x) = L (x - prox_{g/L}(x - grad f(x)/L)) of the proximal gradient method'
   - latex: 'J_{.}(.)'
     meaning: the Jordan block of size k with eigenvalue λ
     concept: jordan-block
@@ -3332,6 +3351,8 @@ symbols:
     local:
       - meaning: the Lie derivative along a vector field, as L_X
         scope: G4
+      - scope: C4/10-proximal-methods
+        meaning: the augmented Lagrangian L_rho(x, z, y) of the ADMM problem, and L_0 its Lagrange function
   - latex: '\operatorname{At}(.)'
     meaning: the set of the atoms of a Boolean algebra
     concept: boolean-atom
@@ -3929,6 +3950,9 @@ symbols:
     meaning: the angle between b and the range of A in a least squares problem
     concept: least-squares-solution
     volume: C3
+    local:
+      - scope: C4/09-interior-point
+        meaning: the width of the neighbourhood N_2(theta) of the central path
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -4039,6 +4063,8 @@ symbols:
         meaning: 'the sequence t_k of Nesterov''s method, t_0 = 1 and t_{k+1} = (1 + sqrt(1 + 4 t_k^2))/2'
       - scope: C5/09-spectral-clustering
         meaning: the point t_i of vertex i in the spectral embedding
+      - scope: C4/10-proximal-methods
+        meaning: 'the sequence t_k of FISTA, t_0 = 1 and t_{k+1} = (1 + sqrt(1 + 4 t_k^2))/2'
   - latex: 'F(.)'
     meaning: the F distribution F(m, n) with m and n degrees of freedom
     concept: f-distribution
@@ -4461,6 +4487,8 @@ symbols:
         scope: G2/12-erlangen
       - scope: G5/06-singular-homology
         meaning: the rank r_n of the boundary homomorphism of degree n
+      - scope: C4/10-proximal-methods
+        meaning: the primal residual r_k = A x_k + B z_k - c of ADMM
   - latex: '\mathrm{O}^+(2,1)'
     meaning: the subgroup of the Lorentz group that keeps the upper sheet of the hyperboloid, the isometry group of H^2
     concept: lorentz-group
@@ -4492,6 +4520,8 @@ symbols:
     concept: klein-model
     volume: G2
     local:
+      - scope: C4/09-interior-point
+        meaning: the factor by which the penalty or the barrier parameter grows
       - scope: C3/12-conjugate-gradients
         meaning: 'the condition number $\lambda_n/\lambda_1$'
       - scope: C4
@@ -5495,6 +5525,9 @@ symbols:
     meaning: 'the associator of a monoidal category, from $(A \otimes B) \otimes C$ to $A \otimes (B \otimes C)$'
     concept: monoidal-category
     volume: F6
+    local:
+      - scope: C4/10-proximal-methods
+        meaning: the step alpha_k of the subgradient method at step k
   # F6 Category Theory, Chapter 11
   - latex: '\operatorname{Lan}_{.} .'
     meaning: the left Kan extension of a functor F along a functor K
@@ -5623,6 +5656,8 @@ symbols:
         meaning: the Voronoi cell of the centre m_j, the points with no nearer centre
       - scope: A8
         meaning: the isotypic component of type W of a representation V, as V_W
+      - scope: C4/10-proximal-methods
+        meaning: the energy V_k of the convergence proof of ADMM
   - latex: '\tilde{H}_{.}'
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration
@@ -5655,6 +5690,8 @@ symbols:
     local:
       - scope: C4/08-newton-quasi-newton
         meaning: the step s_k = x_{k+1} - x_k of a quasi-Newton method
+      - scope: C4/10-proximal-methods
+        meaning: the dual residual s_k = rho A^T B (z_k - z_{k-1}) of ADMM
   - latex: '\tilde{T}_{.}'
     meaning: the (k + 1) by k tridiagonal matrix of the relation A V_k = V_{k+1} tilde T_k of Lanczos or of the biorthogonalization
     concept: lanczos-biorthogonalization
@@ -6339,6 +6376,31 @@ symbols:
     meaning: the reduced cost of the variable x_j, c_j - <A_j, y> with the multipliers y of the basis
     concept: reduced-cost
     volume: C4
+  # C4 Optimization, Chapter 9
+  - latex: '\vartheta'
+    meaning: the parameter of a self-concordant barrier, which bounds the duality gap by vartheta/t
+    concept: self-concordant-function
+    volume: C4
+  # C4 Optimization, Chapter 10
+  - latex: 'x^\circ'
+    meaning: the vector x° with few nonzero entries that generates the data b of a lasso
+    volume: C4
+  - latex: '\operatorname{prox}_{.}'
+    meaning: the proximal operator prox_{lambda f} of lambda f, the minimizer of f(x) + ||x - v||^2/(2 lambda)
+    concept: proximal-operator
+    volume: C4
+  - latex: 'S_{.}'
+    meaning: soft thresholding at lambda, S_lambda(v) = sign(v) max(|v| - lambda, 0)
+    concept: soft-thresholding
+    volume: C4
+  - latex: '\lambda_{\max}'
+    meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
+    concept: lasso
+    volume: C4
+  - latex: 'u_{.}'
+    meaning: the scaled multiplier u_k = y_k/rho of ADMM
+    concept: admm
+    volume: C4
   # N6 Measure, Chapter 11
   - latex: 'S^{n-1}'
     meaning: the unit sphere of R^n, the vectors of length 1
@@ -6399,6 +6461,8 @@ symbols:
     concept: frobenius-endomorphism
     volume: T4
     local:
+      - scope: C4/09-interior-point
+        meaning: the logarithmic barrier -sum_i log(-g_i)
       - meaning: the density of N(0, 1)
         scope: P3/13-brownian-motion
   - latex: 'a_p'
@@ -6767,6 +6831,8 @@ symbols:
         scope: P3/10-martingales
       - meaning: the load \lambda / \mu of a queue
         scope: P3/12-markov-processes
+      - scope: C4/10-proximal-methods
+        meaning: the parameter rho > 0 of the augmented Lagrangian in ADMM
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -7064,6 +7130,19 @@ symbols:
   - latex: '\hat{f}(.)'
     meaning: the Fourier transform of a function f on a finite group at a representation rho, as hat f(rho)
     concept: group-fourier-transform
+    volume: A8
+  # A8 Representations of Finite Groups, Chapter 5
+  - latex: '\operatorname{Ind}_H^G'
+    meaning: induction from a subgroup H to G, of a representation or of a class function
+    concept: induced-character
+    volume: A8
+  - latex: '\operatorname{Res}^G_H'
+    meaning: restriction from G to a subgroup H, of a representation or of a class function
+    concept: restricted-representation
+    volume: A8
+  - latex: '\psi^{\circ}'
+    meaning: the function psi on H extended to G by 0 outside H
+    concept: induced-character
     volume: A8
   # C5 Data Analysis, Chapter 8
   - latex: '\pi_{.}'

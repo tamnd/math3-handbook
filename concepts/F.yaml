@@ -4484,10 +4484,10 @@
 - id: restriction-map
   term:
     en: restriction map
-    vi: ánh xạ hạn chế
+    vi: ánh xạ thu hẹp
   forms:
     en: [restriction maps]
-    vi: [các ánh xạ hạn chế]
+    vi: [các ánh xạ thu hẹp]
   home: F6/12-sheaves/02-shv-presheaves
   prerequisites: [presheaf-section]
 - id: sheaf

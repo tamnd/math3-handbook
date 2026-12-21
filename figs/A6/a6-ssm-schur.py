@@ -34,7 +34,7 @@ def panel(c, x0, f, color):
 @figure("a6-ssm-schur", size=(FULL, 1.6), alt=ALT)
 def schur(c):
     panel(c, 0.0, [3, 3, 3, 3], "muted")
-    c.label((3.0, YS[3]), "0", pos="right", size="footnotesize")
+    c.label((3.0, YS[3]), "0", pos="above right", size="footnotesize")
     c.label((1.5, -1.0), "f = 0", pos="below", size="footnotesize")
     panel(c, 6.0, BIJ, "accent")
     c.label((7.5, -1.0), r"f \text{ bijective}", pos="below", size="footnotesize", color="accent")

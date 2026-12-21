@@ -1312,6 +1312,22 @@ F6 Chapter 11 (Kan extensions) chose these words. The registry gives mở rộng
 | full subposet; permutation module | tập sắp thứ tự bộ phận con đầy; môđun hoán vị |
 | cone point, apex; compatible family | đỉnh nón, đỉnh; họ tương thích |
 
+F6 Chapter 12 (presheaves and sheaves) chose these words. The registry gives phạm trù các tập mở, lát cắt của tiền bó, ánh xạ thu hẹp, bó, tiên đề dán, thớ, mầm, không gian étalé, bó hằng, bó hằng địa phương, bó hóa, bó chọc trời, ảnh trực tiếp của bó and ảnh ngược của bó. The registry vi of restriction-map was ánh xạ hạn chế; it now says ánh xạ thu hẹp, as the rule for restriction asks.
+
+| English | Vietnamese |
+|---|---|
+| span space; span of sets | không gian span; span tập hợp |
+| cover; empty cover; basic open set | phủ; phủ rỗng; tập mở cơ sở |
+| compatible family; agree on overlaps; locality | họ tương thích; trùng nhau trên các phần giao; tính địa phương |
+| sheet (of an étalé space); lift (of an arc); lift (of a path) | tầng; phần nâng; phép nâng |
+| presheaf quotient; presheaf cokernel; sheaf cohomology | tiền bó thương; đối hạt nhân tiền bó; đối đồng điều bó |
+| helix; open arc; winding number | đường xoắn ốc; cung mở; số vòng quấn |
+| index category; filtered category; forgetful functor | phạm trù chỉ số; phạm trù lọc; hàm tử quên |
+| push forward; pull back; double colimit | đẩy tới; kéo lùi; đối giới hạn kép |
+| coherent sheaves; schemes; spectral sequence | bó mạch lạc; lược đồ; dãy phổ |
+| unit (of a ring); proper ideal; ring homomorphism | phần tử khả nghịch; iđêan thực sự; đồng cấu vành |
+| Talk about it | Cùng trao đổi |
+
 ### 5.7 Modules (A6)
 
 The A6 front matter chose these words. They are not registry concepts. When the A6 chapters make some of them registry concepts, the registry term rules.
@@ -1892,6 +1908,23 @@ D4 Chapter 2 (alterations and deletion) chose these words. The registry gives ph
 | triangle-free process; the nibble | quá trình không chứa tam giác; kỹ thuật nibble |
 | multigraph; multiplicity; bisector line | đa đồ thị; bội; đường trung trực |
 | falling power | lũy thừa giảm |
+
+D4 Chapter 3 (the second moment method) chose these words. The registry gives phương pháp mômen bậc hai (the registry had mô-men; it now says mômen, as every other entry does), với xác suất cao, bất đẳng thức Paley-Zygmund, tập có tổng tập con phân biệt and tập trung tại hai điểm.
+
+| English | Vietnamese |
+|---|---|
+| least largest element; Conway and Guy sets | phần tử lớn nhất tối thiểu; các tập của Conway và Guy |
+| spread; samples; true value | độ phân tán; mẫu; giá trị thực |
+| 4-set (of vertices); k-set; spans a copy | tập 4 đỉnh; tập $k$ phần tử; sinh ra một bản sao |
+| clique of size k; color class; branch and bound | clique có $k$ đỉnh; lớp màu; nhánh và cận |
+| densest part; dense part; pendant edge | phần đặc nhất; phần đặc; cạnh treo |
+| small subgraphs; automorphism; overlap | đồ thị con nhỏ; tự đẳng cấu; phần giao |
+| binomial law; normal law; Poisson law | phân phối nhị thức; phân phối chuẩn; phân phối Poisson |
+| central limit theorem; method of moments; Janson inequalities | định lý giới hạn trung tâm; phương pháp mômen; các bất đẳng thức Janson |
+| almost all; exponentially small; in probability | hầu hết; nhỏ theo hàm mũ; theo xác suất |
+| counted with multiplicity; normal order | tính cả bội; bậc chuẩn |
+| run of heads; tails; toss | chuỗi mặt ngửa liên tiếp; mặt sấp; lần tung |
+| identity; transposition; cycle of length 2 | phép đồng nhất; phép chuyển vị; chu trình độ dài 2 |
 
 ### 5.11 Type theory (F7)
 
