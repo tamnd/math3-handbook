@@ -1,7 +1,7 @@
 ---
 title: Hình học như một nhóm
 source: content/G2-classical-geometry/12-erlangen/01-erl-program.md
-source_hash: "d312b352"
+source_hash: "af6693eb"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,13 +12,13 @@ Mỗi chương của tập này cố định một tập điểm và một nhóm
 Một **hình học Klein** là một cặp $(X, G)$ gồm một tập $X$ và một nhóm $G$ tác động (@def:act-action) bắc cầu (@def:act-fixed-points) lên $X$. Các phần tử của $X$ là các điểm của nó, và một hình là một tập con của $X$. Hai hình $F$ và $F'$ bằng nhau khi $F' = g \cdot F$ với một $g$ nào đó thuộc $G$.
 :::
 
-Vì $G$ là một nhóm, quan hệ bằng nhau là một quan hệ tương đương: phần tử đơn vị cho $F = 1 \cdot F$, phần tử nghịch đảo đảo chiều $F' = g \cdot F$, và tích nối hai quan hệ bằng nhau. Các lớp là các quỹ đạo của $G$ trên tập các hình. Ta đòi hỏi $G$ đưa mỗi điểm tới mỗi điểm, để không điểm nào đặc biệt. Một hình học có một điểm đặc biệt, như mặt phẳng với các phép quay quanh $0$, là một hình học nhỏ hơn nằm trong một hình học thuần nhất.
+Vì $G$ là một nhóm, quan hệ bằng nhau là một quan hệ tương đương: phần tử đơn vị cho $F = 1 \cdot F$, phần tử nghịch đảo đảo chiều $F' = g \cdot F$, và tích nối hai quan hệ bằng nhau. Các lớp là các quỹ đạo của $G$ trên tập các hình. Ta đòi hỏi $G$ đưa mỗi điểm tới mỗi điểm, để không điểm nào đặc biệt.
 
 ::: definition def:erl-invariant (Bất biến)
 Cho $(X, G)$ là một hình học Klein, và cho $\mathcal{F}$ là một tập các hình, hoặc các danh sách điểm, sao cho $g \cdot F$ thuộc $\mathcal{F}$ với mỗi $F$ thuộc $\mathcal{F}$ và $g$ thuộc $G$. Một **bất biến** trên $\mathcal{F}$ là một ánh xạ $f$ từ $\mathcal{F}$ tới một tập nào đó với $f(g \cdot F) = f(F)$ với mọi $g$ và $F$. Nó là một **bất biến đầy đủ** khi $f(F) = f(F')$ kéo theo $F$ và $F'$ bằng nhau. Một tính chất của các hình là bất biến khi ánh xạ tới $\{\text{đúng}, \text{sai}\}$ mà nó xác định là một bất biến.
 :::
 
-Một bất biến đầy đủ phân loại các hình: nó không đổi trên mỗi quỹ đạo và nhận các giá trị khác nhau trên các quỹ đạo khác nhau. Một định lý của hình học là một mệnh đề về các tính chất bất biến.
+Một bất biến đầy đủ phân loại các hình: nó không đổi trên mỗi quỹ đạo và nhận các giá trị khác nhau trên các quỹ đạo khác nhau.
 
 ::: example ex:erl-triangles (Tam giác trong bốn hình học)
 Cho $\mathcal{F}$ là tập các bộ ba $(A, B, C)$ gồm các điểm của mặt phẳng không cùng nằm trên một đường thẳng.

@@ -1,7 +1,7 @@
 ---
 title: Chương trình Erlangen của Klein và định lý ba phép phản xạ
 source: content/G2-classical-geometry/12-erlangen/index.md
-source_hash: "13890a88"
+source_hash: "818e1692"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Tập sách này đã nghiên cứu mặt phẳng Euclid (Chương 2), mặt ph�
 Một tam giác $T$ và các ảnh của nó qua ba nhóm. Trái: các chuyển động Euclid giữ độ dài và góc. Giữa: các ánh xạ afin giữ các đường thẳng song song và trung điểm của các cạnh. Phải: các ánh xạ xạ ảnh giữ các đường thẳng, nhưng một trung điểm có thể rời khỏi vị trí chính giữa.
 :::
 
-Năm 1872 Felix Klein đề nghị định nghĩa một hình học qua nhóm của nó. Một tính chất là hình học khi nhóm giữ nó, và hai hình học so sánh với nhau như các nhóm của chúng so sánh với nhau. Chương này làm chính xác ý tưởng đó và dùng nó theo ba cách. Thứ nhất, một định lý chứng minh cho một nhóm lớn hơn thì đúng cho mỗi nhóm nhỏ hơn, và một chứng minh có thể đưa hình về một vị trí đơn giản trước khi bắt đầu. Thứ hai, mặt phẳng hyperbolic và mặt phẳng eliptic đều sống trong mặt phẳng xạ ảnh: mỗi mặt phẳng là hình học của các ánh xạ xạ ảnh giữ một cônic, và khoảng cách đến từ một tỉ số kép. Thứ ba, một chứng minh duy nhất của định lý ba phép phản xạ đúng trên mặt cầu, trong mặt phẳng hyperbolic và, qua bản đồ afin, trong mặt phẳng Euclid. Nó mở rộng thành định lý Cartan-Dieudonné trong mọi số chiều.
+Năm 1872 Felix Klein đề nghị định nghĩa một hình học qua nhóm của nó. Một tính chất là hình học khi nhóm giữ nó, và hai hình học so sánh với nhau như các nhóm của chúng so sánh với nhau. Chương này làm chính xác ý tưởng đó và dùng nó theo ba cách. Thứ nhất, một định lý chứng minh cho một nhóm lớn hơn thì đúng cho mỗi nhóm nhỏ hơn, và một chứng minh có thể đưa hình về một vị trí đơn giản trước khi bắt đầu. Thứ hai, mặt phẳng hyperbolic và mặt phẳng eliptic đều sống trong mặt phẳng xạ ảnh: mỗi mặt phẳng là hình học của các ánh xạ xạ ảnh giữ một cônic, và khoảng cách đến từ một tỉ số kép. Thứ ba, một chứng minh duy nhất của định lý ba phép phản xạ đúng trên mặt cầu, trong mặt phẳng hyperbolic và, qua bản đồ afin, trong mặt phẳng Euclid.
 
 ## Mục tiêu
 

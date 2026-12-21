@@ -8,7 +8,7 @@ In a Klein geometry the group is the main object, and the set of points can be r
 A **homogeneous space** of a group $G$ is a set $X$ with a transitive action of $G$. For a subgroup $H$ of $G$, the group acts on the set $G / H$ of the left cosets of $H$ by $g \cdot (g' H) = (g g') H$.
 :::
 
-So a Klein geometry is a homogeneous space with a name for its figures. The next theorem says that each homogeneous space is a set of cosets.
+So a Klein geometry is a homogeneous space with a name for its figures.
 
 ::: theorem thm:erl-homogeneous (A homogeneous space is a set of cosets)
 Let $G$ act transitively on $X$, let $x$ lie in $X$, and let $H = G_x$ be its stabilizer (@def:act-stabilizer).
@@ -24,7 +24,7 @@ Let $G$ act transitively on $X$, let $x$ lie in $X$, and let $H = G_x$ be its st
 3. The coset $g K$ is $g \cdot K$, so the orbit of $K$ is all of $G / K$. Further $g K = K$ exactly when $g$ lies in $K$.
 :::
 
-By part 2 the stabilizers of all points are conjugate, so one subgroup $H$ describes them all. Part 3 says that each pair of a group and a subgroup gives a homogeneous space. For the three metric planes of this volume we take the base point $o$: the origin of $\mathbb{R}^2$, and the point $e_3 = (0, 0, 1)$ of $S^2$ and of $\mathbf{H}^2$.
+By part 2 the stabilizers of all points are conjugate, so one subgroup $H$ describes them all. For the three metric planes of this volume we take the base point $o$: the origin of $\mathbb{R}^2$, and the point $e_3 = (0, 0, 1)$ of $S^2$ and of $\mathbf{H}^2$.
 
 ::: example ex:erl-three-quotients (Three planes as quotients)
 1. By @prop:ipl-semidirect, the stabilizer of $0$ in $\mathrm{E}(2)$ is $\mathrm{O}(2)$, so $\mathrm{E}^2 = \mathrm{E}(2) / \mathrm{O}(2)$.
@@ -32,7 +32,7 @@ By part 2 the stabilizers of all points are conjugate, so one subgroup $H$ descr
 3. By @lem:hyb-transitive, $\mathbf{H}^2 = \mathrm{O}^+(2,1) / \mathrm{O}(2)$, with the same block matrices $\operatorname{diag}(Q, 1)$.
 :::
 
-The three stabilizers are the same group $\mathrm{O}(2)$, acting in the same way on the directions at the base point. Near its base point an observer cannot tell the three planes apart by the motions that fix the point. The difference lies in the motions that move it: translations of the plane commute, but rotations of the sphere about two axes do not. @fig:erl-homogeneous shows the stabilizer at work.
+The three stabilizers are the same group $\mathrm{O}(2)$, acting in the same way on the directions at the base point. The difference lies in the motions that move it: translations of the plane commute, but rotations of the sphere about two axes do not. @fig:erl-homogeneous shows the stabilizer at work.
 
 ::: figure fig:erl-homogeneous {fig=g2-erl-homogeneous width=1.0}
 The stabilizer $\mathrm{O}(2)$ of the base point $o$ in $\mathrm{E}^2$, on $S^2$ and in $\mathbf{H}^2$ (drawn in the Klein model). It moves a point $y$ along the circle of the points at the distance $d(o, y) = 0.8$ from $o$, and it fixes no other point than $o$.
@@ -40,7 +40,7 @@ The stabilizer $\mathrm{O}(2)$ of the base point $o$ in $\mathrm{E}^2$, on $S^2$
 
 ## Invariants of pairs and of four points
 
-A metric geometry has its distance as an invariant of pairs. The next result says that the distance is all that two points know of each other. In the projective plane pairs have no invariant at all, and the first invariant appears for four points on a line.
+A metric geometry has its distance as an invariant of pairs.
 
 ::: proposition prop:erl-invariants-pairs (Invariants of pairs and of four points)
 1. In each of the geometries $\mathrm{E}^2$, $S^2$ and $\mathbf{H}^2$, two pairs of points $(x, y)$ and $(x', y')$ are congruent exactly when $d(x, y) = d(x', y')$.
