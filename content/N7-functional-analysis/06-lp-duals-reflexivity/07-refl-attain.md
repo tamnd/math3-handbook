@@ -47,7 +47,7 @@ Conversely, let $z \in \ker f$ be a nearest point, and let $d = \lVert x_0 - z \
 In a reflexive space each point has a nearest point in each kernel. For $C[0, 1]$ and the $\varphi$ above, let $f_0(t) = 2 - 4t$. Then $\varphi(f_0) = 1$, so the distance from $f_0$ to $\ker \varphi$ is $1$, and no point of $\ker \varphi$ is at the distance $1$. The proof gives the points $n_k = f_0 - c_k h_k$ of $\ker \varphi$, with $c_k = 1 / \varphi(h_k)$ and $\lVert f_0 - n_k \rVert = c_k \to 1$. @fig:refl-no-nearest shows them.
 
 ::: figure fig:refl-no-nearest {fig=n7-refl-no-nearest width=0.8}
-The function $f_0(t) = 2 - 4t$ and the points $n_k = f_0 - c_k h_k$ of $\ker \varphi$ in $C[0, 1]$ for $k = 2, 4, 8$. Their distances to $f_0$ are $\frac43$, $\frac87$ and $\frac{16}{15}$. The distance $1$ is not attained.
+The function $f_0(t) = 2 - 4t$ and the points $n_k = f_0 - c_k h_k$ of $\ker \varphi$ in $C[0, 1]$ for $k = 2, 4, 8$. Their distances to $f_0$ are $\frac43$, $\frac87$ and $\frac{16}{15}$. The shaded band holds the functions at the distance at most $1$ from $f_0$, and no $n_k$ lies in it.
 :::
 
 ## Near-maximizers on $C[0, 1]$

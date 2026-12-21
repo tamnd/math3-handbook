@@ -26,6 +26,24 @@ So reflexivity does not depend on the choice of an equivalent norm. The spaces $
 
 With @thm:refl-subspace, a Banach space with a closed subspace isomorphic to $c_0$ or to $\ell^1$ is not reflexive. For example, let $v_k$ be the continuous function on $[0, 1]$ that is $1$ at the midpoint of $[\frac1{k+1}, \frac1k]$, $0$ outside this interval, and linear on its two halves. The map $x \mapsto \sum_k x_k v_k$ keeps the norm from $c_0$ to $C[0, 1]$, since the $v_k$ have disjoint supports. So $C[0, 1]$ contains an isometric copy of $c_0$, and this proves again that $C[0, 1]$ is not reflexive.
 
+## Functions with a derivative in $L^p$
+
+The two results give reflexive spaces that are not $L^p$ spaces. In the next example, @eq:refl-sobolev-iso controls the norm of a function and of its derivative together.
+
+::: example ex:refl-sobolev (Functions with a derivative in $L^p$)
+Let $1 \le p < \infty$, and let $W^{1,p}$ be the space of the absolutely continuous functions $f$ on $[0, 1]$ with $f' \in L^p[0, 1]$, with the norm $\lVert f \rVert_p + \lVert f' \rVert_p$. We show that $W^{1,p}$ is reflexive for $1 < p < \infty$, and not for $p = 1$.
+
+Let $T f$ be the function on $[0, 2]$ that is $f$ on $[0, 1]$ and $f'(t - 1)$ on $(1, 2]$. Then $\lVert T f \rVert_p^p = \lVert f \rVert_p^p + \lVert f' \rVert_p^p$. Since $a + b \le 2^{1 - 1/p} (a^p + b^p)^{1/p}$ for $a, b \ge 0$,
+$$ 2^{1/p - 1} \big( \lVert f \rVert_p + \lVert f' \rVert_p \big) \le \lVert T f \rVert_p \le \lVert f \rVert_p + \lVert f' \rVert_p . $$ {#eq:refl-sobolev-iso}
+So $T$ is an isomorphism of $W^{1,p}$ onto its image in $L^p[0, 2]$.
+
+The image is closed. Let $T f_n \to h$ in $L^p[0, 2]$, and let $g(t) = h(t + 1)$ for $t \in [0, 1]$. Then $f_n \to h$ and $f_n' \to g$ in $L^p[0, 1]$, and so in $L^1[0, 1]$, by Hölder's inequality. By @thm:ldiff-ftc, $f_n(x) = f_n(0) + \int_0^x f_n'$. We integrate over $x \in [0, 1]$ and find that the numbers $f_n(0)$ converge to some $c$. So $f_n$ converges uniformly to $f(x) = c + \int_0^x g$, which is absolutely continuous with $f' = g$. Hence $h = T f$ almost everywhere.
+
+For $1 < p < \infty$ the space $L^p[0, 2]$ is reflexive (@prop:refl-ellp). By @thm:refl-subspace the image of $T$ is reflexive, and by @prop:refl-isomorphic so is $W^{1,p}$.
+
+For $p = 1$ let $(V g)(x) = \int_0^x g$. Then $V$ maps $L^1[0, 1]$ into $W^{1,1}$, with $(V g)' = g$ and $\lVert V g \rVert_1 \le \lVert g \rVert_1$. So $\lVert g \rVert_1 \le \lVert V g \rVert \le 2 \lVert g \rVert_1$, and the image of $V$ is complete, so closed. If $W^{1,1}$ were reflexive, this image would be reflexive, and so would $L^1[0, 1]$, against @thm:refl-not-reflexive.
+:::
+
 ## Duals
 
 ::: theorem thm:refl-dual-reflexive (A space and its dual)

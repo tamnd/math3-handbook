@@ -63,7 +63,7 @@ For $c_0$ this is @prop:refl-c0-bidual. The other three spaces are separable. In
 
 The dual of $\ell^1$ is $\ell^\infty$, and the dual of $L^1[0, 1]$ is $L^\infty[0, 1]$, by @thm:refl-l1-dual. Neither is separable, by @prop:bsp-ellinfty-nonseparable.
 
-On $C[0, 1]$, let $\delta_t(u) = u(t)$. For $s \ne t$ there is a continuous $u$ with $\lVert u \rVert_\infty = 1$, $u(s) = 1$ and $u(t) = -1$, so $\lVert \delta_s - \delta_t \rVert = 2$. The open balls of the radius $1$ about the $\delta_t$ are disjoint, and there are uncountably many of them. A dense set meets each of them, so it is not countable.
+On $C[0, 1]$, let $\operatorname{ev}_t(u) = u(t)$. For $s \ne t$ there is a continuous $u$ with $\lVert u \rVert_\infty = 1$, $u(s) = 1$ and $u(t) = -1$, so $\lVert \operatorname{ev}_s - \operatorname{ev}_t \rVert = 2$. The open balls of the radius $1$ about the $\operatorname{ev}_t$ are disjoint, and there are uncountably many of them. A dense set meets each of them, so it is not countable.
 :::
 
 The space $\ell^\infty$ is not reflexive either. Section 6.6 proves this, with $L^\infty[0, 1]$, from the theorem that a space is reflexive exactly when its dual is.

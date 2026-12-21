@@ -2303,6 +2303,8 @@ symbols:
         scope: N6/08-lp-spaces
       - meaning: the characteristic function of a random variable X or of a law \mu, as \varphi_X(t) = \mathbb{E}[e^{itX}]
         scope: P3
+      - meaning: the functional f -> the integral of f g on L^p, for a g in L^q, as \varphi_g
+        scope: N7/06-lp-duals-reflexivity
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -4016,6 +4018,9 @@ symbols:
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
     volume: C3
+    local:
+      - meaning: the norming function of f in L^p, abs(f)^(p-1) sgn f divided by the norm of f to the power p - 1
+        scope: N7/06-lp-duals-reflexivity
   # C3 Numerical Linear Algebra, Chapter 6
   - latex: '\operatorname{dep}(.)'
     meaning: the departure from normality of a matrix A, the Frobenius norm of the strictly upper part of a Schur form
@@ -6676,6 +6681,19 @@ symbols:
   - latex: 'C_{2\pi}'
     meaning: the space of the continuous functions f on [-pi, pi] with f(-pi) = f(pi), with the max norm
     concept: continuous-function
+    volume: N7
+  # N7 Functional Analysis, Chapter 6
+  - latex: '\delta_X(.)'
+    meaning: the modulus of convexity of a normed space X, the infimum of 1 - ||(x + y)/2|| over the x, y in the unit ball with ||x - y|| >= epsilon
+    concept: modulus-of-convexity
+    volume: N7
+  - latex: 'W^{1,p}'
+    meaning: the space of the absolutely continuous f on [0, 1] with f' in L^p, with the norm ||f||_p + ||f'||_p
+    concept: lp-space
+    volume: N7
+  - latex: '\operatorname{ba}(.)'
+    meaning: the space of the bounded additive set functions that vanish on the null sets of a measure mu, with the total variation norm
+    concept: normed-dual-space
     volume: N7
   # G5 Algebraic Topology, Chapter 2
   - latex: '. \simeq_p .'
