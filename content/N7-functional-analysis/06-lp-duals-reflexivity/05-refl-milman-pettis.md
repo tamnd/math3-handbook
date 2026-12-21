@@ -72,7 +72,7 @@ The modulus of convexity $\delta_X(\varepsilon)$ of $\ell^p$ in the plane, compu
 
 ## The Milman-Pettis theorem
 
-In a uniformly convex space, two vectors of the unit ball on which a functional of the norm $1$ is close to $1$ are close to each other. Their midpoint has a norm close to $1$, so it is not deep below the sphere, and @def:refl-modulus bounds their distance.
+In a uniformly convex space, two vectors of the unit ball on which a functional of the norm $1$ is close to $1$ are close to each other. Their midpoint has a norm close to $1$, so it is not far below the sphere, and @def:refl-modulus bounds their distance.
 
 ::: theorem thm:refl-milman-pettis (Uniformly convex spaces are reflexive)
 Each uniformly convex Banach space is reflexive.
