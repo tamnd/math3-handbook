@@ -1840,6 +1840,27 @@ N7 Chapter 5 (Baire category at work) chose these words. The registry gives đ�
 | position operator; null set; step function | toán tử vị trí; tập có độ đo không; hàm bậc thang |
 | the numerical analysis volume C1 | cuốn C1 về giải tích số |
 
+N7 Chapter 6 (duals of $L^p$ spaces and reflexivity) chose these words. The registry gives không gian Banach phản xạ (forms: không gian phản xạ, tính phản xạ), môđun lồi, định lý Milman-Pettis, độ đo có dấu, độ đo đếm, biến phân toàn phần and đối chiều. The registry name định lý toán tử ngược bị chặn (as in N7 Chapter 5) replaces “định lý nghịch đảo bị chặn” in this chapter.
+
+| English | Vietnamese |
+|---|---|
+| norming function; norming functional | hàm chuẩn hóa; phiếm hàm đạt chuẩn (as in N7 Chapter 4) |
+| in proportion; case of equality | tỉ lệ với nhau; trường hợp dấu bằng |
+| pairing; bilinear pairing | giá trị ghép cặp; phép ghép cặp song tuyến tính (as in N7 Chapter 3) |
+| set function; bounded additive set functions | hàm tập; các hàm tập cộng tính bị chặn |
+| null sets; $\mu$-null sets | các tập có độ đo không; các tập có độ đo $\mu$ bằng không |
+| isometric to; isometric copy; linear isometry | đẳng cự với; bản sao đẳng cự; phép đẳng cự tuyến tính |
+| attains its norm; near-maximizer; nearest point | đạt chuẩn của nó; điểm gần đạt cực đại; điểm gần nhất |
+| proper (closed) subspace; equivalent norm | không gian con (đóng) thực sự; chuẩn tương đương |
+| James's space; James's theorem; Helly's lemma; Clarkson's theorem | không gian James; định lý James; bổ đề Helly; định lý Clarkson |
+| Riemann's rearrangement theorem; Goldstine's theorem | định lý sắp xếp lại của Riemann; định lý Goldstine |
+| difference quotient; integrand; iterated integral | tỉ sai phân (as in N7 Chapter 5); hàm dưới dấu tích phân; tích phân lặp |
+| dyadic partition of level $n$; Lebesgue point | phân hoạch nhị phân cấp $n$; điểm Lebesgue |
+| regular hexagon; side; corner; outer normal | lục giác đều; cạnh; đỉnh; pháp tuyến ngoài |
+| how round (a ball is); depth; disc | độ tròn; độ sâu; hình tròn |
+| annihilator; quotient map; disjoint supports | linh hóa tử; ánh xạ thương; giá rời nhau |
+| algebraic dual; maximal independent subfamily | đối ngẫu đại số; họ con độc lập tối đại |
+
 ### 5.10 Probabilistic method (D4)
 
 The vi text of the D4 front and back matter chose these words, with the P1, P3, D3 and F2 words where they exist. The D4 chapters will make many of these words concepts, and then the registry term rules.
