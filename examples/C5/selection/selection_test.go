@@ -477,3 +477,67 @@ func TestRidgeCV(t *testing.T) {
 		rounds(t, c.name+" test error", w.TestError(rd.Coef(lams[i])), 3, c.testErr)
 	}
 }
+
+// Numbers that the text and the solutions quote besides those above.
+func TestQuoted(t *testing.T) {
+	c := cars(t)
+	lo := math.Inf(1)
+	for _, i := range c.Train {
+		lo = math.Min(lo, c.HP[i])
+	}
+	if lo != 46 {
+		t.Errorf("smallest training horsepower %g", lo)
+	}
+	tr2, _ := c.Errors(2)
+	rounds(t, "training error, degree 2", tr2, 1, 22.8)
+	var inside []int
+	for _, i := range c.Test {
+		if c.HP[i] <= 200 {
+			inside = append(inside, i)
+		}
+	}
+	if len(inside) != 332 {
+		t.Errorf("%d test cars up to 200 hp", len(inside))
+	}
+	rounds(t, "test error up to 200 hp, degree 2", c.MSE(c.Poly(c.Train, 2), inside), 1, 19.6)
+	rounds(t, "test error up to 200 hp, degree 12", c.MSE(c.Poly(c.Train, 12), inside), 0, 1786)
+	all := make([]int, len(c.Y))
+	for i := range all {
+		all[i] = i
+	}
+	rss := func(d int) float64 { return c.MSE(c.Poly(all, d), all) * float64(len(all)) }
+	rounds(t, "RSS drop from degree 2 to 7, percent", 100*(rss(2)-rss(7))/rss(2), 1, 4.8)
+	rounds(t, "P(chi^2_1 > 2)", math.Erfc(1), 3, 0.157)
+	rounds(t, "log 100", math.Log(100), 2, 4.61)
+	rounds(t, "2 sigma^2 12 / 1199", 2*0.416*12/1199, 3, 0.008)
+	rounds(t, "2 sigma^2 / 1199", 2*0.416/1199, 5, 0.00069)
+	left := math.Pow(1-1.0/50, 50)
+	rounds(t, "(1 - 1/50)^50", left, 3, 0.364)
+	rounds(t, "cars left out", 50*left, 1, 18.2)
+	rounds(t, "distinct cars", 50*(1-left), 1, 31.8)
+	// Over the design points the mean variance of degree d is sigma^2 (d + 1) / n.
+	x := Simulated()
+	for d := 0; d <= 12; d++ {
+		X := linmodel.Powers(x, d)
+		h := linmodel.FitQR(X, make([]float64, len(x))).Hat
+		s := 0.0
+		for _, v := range h {
+			s += v
+		}
+		if math.Abs(s-float64(d+1)) > 1e-8 {
+			t.Errorf("degree %d: trace of the hat matrix %g", d, s)
+		}
+	}
+	w, err := shrink.LoadWines(data)
+	if err != nil {
+		t.Fatal(err)
+	}
+	f := Folds(w.Fit.N, KFolds, FoldSeed)
+	size := make([]int, KFolds)
+	for _, j := range f {
+		size[j]++
+	}
+	if w.Fit.N != 1199 || size[0] != 120 {
+		t.Errorf("%d training wines, first fold %d", w.Fit.N, size[0])
+	}
+}

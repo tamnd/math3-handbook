@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.09pt" height="154.51pt" viewBox="0 0 302.09 154.51">
-<!-- figure c5-msel-pitfall from figs/C5/c5-msel-pitfall.py, function pitfall; no label -->
-<metadata id="m3-figure">{"name": "c5-msel-pitfall", "source": "figs/C5/c5-msel-pitfall.py", "function": "pitfall", "labels": [], "sha256": "23e5f7266c36dec561eb7594a8c18eb82ce7a64e01f1f3c8f11e2f429386dd48", "alt": "Error rate against the number of selected features m on a logarithmic scale, m = 1, 2, 5, 10, 20, 50 and 100. A dotted line at 0.5 is the true error. With the features chosen inside the folds the estimate stays near 0.5 for every m. With the features chosen once on all rows the estimate falls from 0.307 at m = 1 to 0.010 at m = 100."}</metadata>
+<!-- figure c5-msel-pitfall from figs/C5/c5-msel-pitfall.py, function pitfall; fig:msel-pitfall -->
+<metadata id="m3-figure">{"name": "c5-msel-pitfall", "source": "figs/C5/c5-msel-pitfall.py", "function": "pitfall", "labels": ["fig:msel-pitfall"], "sha256": "5428226ab8beb8227b99b43443bf455f7d2365716d3ad217ab5ef7824f6099b0", "alt": "Error rate against the number of selected features m on a logarithmic scale, m = 1, 2, 5, 10, 20, 50 and 100. A dotted line at 0.5 is the true error. With the features chosen inside the folds the estimate stays near 0.5 for every m. With the features chosen once on all rows the estimate falls from 0.307 at m = 1 to 0.010 at m = 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -206,37 +206,37 @@
 <use xlink:href="#glyph-3-0" x="182.345" y="29.537"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-0" x="130.437" y="111.531"/>
-<use xlink:href="#glyph-3-1" x="133.536" y="111.531"/>
-<use xlink:href="#glyph-3-2" x="137.087" y="111.531"/>
-<use xlink:href="#glyph-3-1" x="139.185" y="111.531"/>
+<use xlink:href="#glyph-3-0" x="161.888" y="103.393"/>
+<use xlink:href="#glyph-3-1" x="164.986" y="103.393"/>
+<use xlink:href="#glyph-3-2" x="168.538" y="103.393"/>
+<use xlink:href="#glyph-3-1" x="170.635" y="103.393"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-3" x="142.792" y="111.531"/>
-<use xlink:href="#glyph-3-4" x="146.192" y="111.531"/>
-<use xlink:href="#glyph-3-5" x="148.703" y="111.531"/>
-<use xlink:href="#glyph-3-6" x="150.856" y="111.531"/>
-<use xlink:href="#glyph-3-7" x="154.86" y="111.531"/>
+<use xlink:href="#glyph-3-3" x="174.242" y="103.393"/>
+<use xlink:href="#glyph-3-4" x="177.643" y="103.393"/>
+<use xlink:href="#glyph-3-5" x="180.153" y="103.393"/>
+<use xlink:href="#glyph-3-6" x="182.306" y="103.393"/>
+<use xlink:href="#glyph-3-7" x="186.311" y="103.393"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-6" x="161.153" y="111.531"/>
-<use xlink:href="#glyph-3-11" x="165.157" y="111.531"/>
-<use xlink:href="#glyph-3-4" x="169.376" y="111.531"/>
-<use xlink:href="#glyph-3-0" x="171.886" y="111.531"/>
-<use xlink:href="#glyph-3-5" x="174.985" y="111.531"/>
-<use xlink:href="#glyph-3-8" x="177.138" y="111.531"/>
-<use xlink:href="#glyph-3-1" x="181.158" y="111.531"/>
+<use xlink:href="#glyph-3-6" x="192.603" y="103.393"/>
+<use xlink:href="#glyph-3-11" x="196.607" y="103.393"/>
+<use xlink:href="#glyph-3-4" x="200.826" y="103.393"/>
+<use xlink:href="#glyph-3-0" x="203.337" y="103.393"/>
+<use xlink:href="#glyph-3-5" x="206.435" y="103.393"/>
+<use xlink:href="#glyph-3-8" x="208.588" y="103.393"/>
+<use xlink:href="#glyph-3-1" x="212.608" y="103.393"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-4" x="186.695" y="111.531"/>
-<use xlink:href="#glyph-3-9" x="189.206" y="111.531"/>
-<use xlink:href="#glyph-3-1" x="193.48" y="111.531"/>
+<use xlink:href="#glyph-3-4" x="218.146" y="103.393"/>
+<use xlink:href="#glyph-3-9" x="220.656" y="103.393"/>
+<use xlink:href="#glyph-3-1" x="224.931" y="103.393"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-10" x="199.018" y="111.531"/>
-<use xlink:href="#glyph-3-6" x="201.481" y="111.531"/>
-<use xlink:href="#glyph-3-2" x="205.485" y="111.531"/>
-<use xlink:href="#glyph-3-8" x="207.583" y="111.531"/>
-<use xlink:href="#glyph-3-0" x="211.603" y="111.531"/>
+<use xlink:href="#glyph-3-10" x="230.468" y="103.393"/>
+<use xlink:href="#glyph-3-6" x="232.931" y="103.393"/>
+<use xlink:href="#glyph-3-2" x="236.936" y="103.393"/>
+<use xlink:href="#glyph-3-8" x="239.033" y="103.393"/>
+<use xlink:href="#glyph-3-0" x="243.053" y="103.393"/>
 </g>
 </svg>

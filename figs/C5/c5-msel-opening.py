@@ -36,4 +36,4 @@ def opening(c):
     for d, v in zip(DEGREES, TE):
         c.point((d, math.log10(v)), color="series2", r=1.3)
     c.text((10.5, 1.45), "training", pos="above", color="series1", size="footnotesize")
-    c.text((9.2, math.log10(TE[8])), "test", pos="left", color="series2", size="footnotesize", gap=5)
+    c.text((9.0, 6.2), "test", pos="left", color="series2", size="footnotesize", gap=5)

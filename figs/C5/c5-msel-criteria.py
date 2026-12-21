@@ -35,5 +35,5 @@ def criteria(c):
         c.point((d, v), color="series2", r=1.2)
     c.point((D[ia], AIC[ia]), color="series1", r=2.0)
     c.point((D[ib], BIC[ib]), color="series2", r=2.0)
-    c.text((9.5, AIC[8]), "AIC", pos="below", color="series1", size="footnotesize", gap=4)
-    c.text((9.5, BIC[8]), "BIC", pos="above", color="series2", size="footnotesize", gap=4)
+    c.text((10, AIC[9]), "AIC", pos="right", color="series1", size="footnotesize", gap=5)
+    c.text((10, BIC[9]), "BIC", pos="right", color="series2", size="footnotesize", gap=5)

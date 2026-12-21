@@ -36,4 +36,4 @@ def pitfall(c):
         c.point((x, a), color="series1", r=1.4)
         c.point((x, b), color="series2", r=1.4)
     c.text((1.0, 0.53), "selection inside the folds", pos="above", color="series1", size="footnotesize")
-    c.text((0.85, 0.16), "selection outside the folds", pos="right", color="series2", size="footnotesize")
+    c.text((1.1, 0.2), "selection outside the folds", pos="right", color="series2", size="footnotesize")

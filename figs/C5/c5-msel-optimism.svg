@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.07pt" height="159.77pt" viewBox="0 0 293.07 159.77">
-<!-- figure c5-msel-optimism from figs/C5/c5-msel-optimism.py, function optimism; no label -->
-<metadata id="m3-figure">{"name": "c5-msel-optimism", "source": "figs/C5/c5-msel-optimism.py", "function": "optimism", "labels": [], "sha256": "a1d1c21d661424af2597953485c588026b9a5d4308a00b995ef99f2d8817bf17", "alt": "Three curves against the effective degrees of freedom of ridge regression, from 0 to 11. The training error falls from 0.656 to 0.412. The test error falls from 0.634 to 0.430 at 8.07 degrees of freedom and then rises a little to 0.436. Mallows's Cp lies above the training error, close to the test error, and is least at 10.2 degrees of freedom."}</metadata>
+<!-- figure c5-msel-optimism from figs/C5/c5-msel-optimism.py, function optimism; fig:msel-optimism -->
+<metadata id="m3-figure">{"name": "c5-msel-optimism", "source": "figs/C5/c5-msel-optimism.py", "function": "optimism", "labels": ["fig:msel-optimism"], "sha256": "74ea3dc236aa2a9419f5db9d8f099a5797fc5d261cba62cc50467fca0db32e76", "alt": "Three curves against the effective degrees of freedom of ridge regression, from 0 to 11. The training error falls from 0.656 to 0.412. The test error falls from 0.634 to 0.430 at 8.07 degrees of freedom and then rises a little to 0.436. Mallows's Cp lies above the training error, close to the test error, and is least at 10.2 degrees of freedom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -188,7 +188,7 @@
 <use xlink:href="#glyph-3-0" x="58.075" y="52.982"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-3-8" x="118.838" y="85.992"/>
-<use xlink:href="#glyph-3-9" x="123.971" y="85.992"/>
+<use xlink:href="#glyph-3-8" x="125.422" y="105.207"/>
+<use xlink:href="#glyph-3-9" x="130.555" y="105.207"/>
 </g>
 </svg>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.4pt" height="164.12pt" viewBox="0 0 294.4 164.12">
-<!-- figure c5-msel-opening from figs/C5/c5-msel-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "c5-msel-opening", "source": "figs/C5/c5-msel-opening.py", "function": "opening", "labels": [], "sha256": "a1e390aa59471f3ac16e6eb237f5d3a8b8313bf1bb12e0a5dac17e1419745791", "alt": "Two curves against the degree of the polynomial, 1 to 12, with the error on a logarithmic scale from 10 to 10^9. The training error falls at every step, from 25.4 to 17.2. The test error falls from 24.5 at degree 1 to 19.1 at degree 2, then rises at every step: 5268 at degree 8 and 6.6 times 10^8 at degree 12."}</metadata>
+<!-- figure c5-msel-opening from figs/C5/c5-msel-opening.py, function opening; fig:msel-opening -->
+<metadata id="m3-figure">{"name": "c5-msel-opening", "source": "figs/C5/c5-msel-opening.py", "function": "opening", "labels": ["fig:msel-opening"], "sha256": "6d7c5268aad0d41d68b7e3f2c93e9414eee3c55ad74be7a2516c10a59c3a8209", "alt": "Two curves against the degree of the polynomial, 1 to 12, with the error on a logarithmic scale from 10 to 10^9. The training error falls at every step, from 25.4 to 17.2. The test error falls from 24.5 at degree 1 to 19.1 at degree 2, then rises at every step: 5268 at degree 8 and 6.6 times 10^8 at degree 12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -264,19 +264,19 @@
 <use xlink:href="#glyph-2-3" x="32.119" y="22.188"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-3-0" x="189.832" y="151.507"/>
-<use xlink:href="#glyph-3-1" x="192.337" y="151.507"/>
-<use xlink:href="#glyph-3-2" x="195.286" y="151.507"/>
-<use xlink:href="#glyph-3-3" x="198.909" y="151.507"/>
-<use xlink:href="#glyph-3-4" x="201.058" y="151.507"/>
-<use xlink:href="#glyph-3-3" x="205.354" y="151.507"/>
-<use xlink:href="#glyph-3-4" x="207.503" y="151.507"/>
-<use xlink:href="#glyph-3-5" x="211.8" y="151.507"/>
+<use xlink:href="#glyph-3-0" x="205.96" y="137.568"/>
+<use xlink:href="#glyph-3-1" x="208.465" y="137.568"/>
+<use xlink:href="#glyph-3-2" x="211.414" y="137.568"/>
+<use xlink:href="#glyph-3-3" x="215.037" y="137.568"/>
+<use xlink:href="#glyph-3-4" x="217.185" y="137.568"/>
+<use xlink:href="#glyph-3-3" x="221.482" y="137.568"/>
+<use xlink:href="#glyph-3-4" x="223.63" y="137.568"/>
+<use xlink:href="#glyph-3-5" x="227.927" y="137.568"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-0" x="177.315" y="90.174"/>
-<use xlink:href="#glyph-3-6" x="179.82" y="90.174"/>
-<use xlink:href="#glyph-3-7" x="183.364" y="90.174"/>
-<use xlink:href="#glyph-3-0" x="186.456" y="90.174"/>
+<use xlink:href="#glyph-3-0" x="173.734" y="69.197"/>
+<use xlink:href="#glyph-3-6" x="176.24" y="69.197"/>
+<use xlink:href="#glyph-3-7" x="179.783" y="69.197"/>
+<use xlink:href="#glyph-3-0" x="182.875" y="69.197"/>
 </g>
 </svg>
