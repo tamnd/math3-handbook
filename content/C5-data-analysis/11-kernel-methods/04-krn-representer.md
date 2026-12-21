@@ -2,7 +2,7 @@
 title: The representer theorem
 ---
 
-The RKHS of the Gaussian kernel has infinite dimension. A fit in it still needs only $n$ numbers for $n$ data points, because the part of a function orthogonal to the data cannot help.
+The RKHS of the Gaussian kernel has infinite dimension. A fit in it still needs only $n$ numbers for $n$ data points, because the part of a function orthogonal to the data cannot help. This is the **representer theorem**.
 
 ## The theorem
 

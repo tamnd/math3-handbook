@@ -83,38 +83,38 @@ Input: the Gram matrix $K$, the labels $y$, the bound $C$, a tolerance $\tau > 0
 
 ```go file=examples/C5/kernel/smo.go region=krn-svm-smo
 for ; steps < maxSteps; steps++ {
-	i, j := -1, -1
-	for k := 0; k < n; k++ {
-		if up(y[k], lam[k], C) && (i < 0 || y[k]*G[k] > y[i]*G[i]) {
-			i = k
-		}
-		if low(y[k], lam[k], C) && (j < 0 || y[k]*G[k] < y[j]*G[j]) {
-			j = k
-		}
-	}
-	gap := y[i]*G[i] - y[j]*G[j]
-	if gap <= tol {
-		break
-	}
-	t := math.Inf(1)
-	if a := K[i][i] + K[j][j] - 2*K[i][j]; a > 0 {
-		t = gap / a
-	}
-	if y[i] > 0 {
-		t = math.Min(t, C-lam[i])
-	} else {
-		t = math.Min(t, lam[i])
-	}
-	if y[j] > 0 {
-		t = math.Min(t, lam[j])
-	} else {
-		t = math.Min(t, C-lam[j])
-	}
-	lam[i] += y[i] * t
-	lam[j] -= y[j] * t
-	for k := 0; k < n; k++ {
-		G[k] -= t * y[k] * (K[k][i] - K[k][j])
-	}
+    i, j := -1, -1
+    for k := 0; k < n; k++ {
+        if up(y[k], lam[k], C) && (i < 0 || y[k]*G[k] > y[i]*G[i]) {
+            i = k
+        }
+        if low(y[k], lam[k], C) && (j < 0 || y[k]*G[k] < y[j]*G[j]) {
+            j = k
+        }
+    }
+    gap := y[i]*G[i] - y[j]*G[j]
+    if gap <= tol {
+        break
+    }
+    t := math.Inf(1)
+    if a := K[i][i] + K[j][j] - 2*K[i][j]; a > 0 {
+        t = gap / a
+    }
+    if y[i] > 0 {
+        t = math.Min(t, C-lam[i])
+    } else {
+        t = math.Min(t, lam[i])
+    }
+    if y[j] > 0 {
+        t = math.Min(t, lam[j])
+    } else {
+        t = math.Min(t, C-lam[j])
+    }
+    lam[i] += y[i] * t
+    lam[j] -= y[j] * t
+    for k := 0; k < n; k++ {
+        G[k] -= t * y[k] * (K[k][i] - K[k][j])
+    }
 }
 ```
 

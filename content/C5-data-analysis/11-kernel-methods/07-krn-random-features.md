@@ -47,10 +47,10 @@ Input: the width $\sigma$, the number $D$ of features, a seed, the points $x_1, 
 
 ```go file=examples/C5/kernel/rff.go region=krn-rff
 for i, x := range X {
-	Z[i] = make([]float64, D)
-	for j, w := range f.W {
-		Z[i][j] = c * math.Cos(Linear(w, x)+f.B[j])
-	}
+    Z[i] = make([]float64, D)
+    for j, w := range f.W {
+        Z[i][j] = c * math.Cos(Linear(w, x)+f.B[j])
+    }
 }
 ```
 

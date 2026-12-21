@@ -2081,6 +2081,8 @@ symbols:
         meaning: the projection x to (x_1 + i x_2)/(1 + x_3) of the hyperboloid to the Poincaré disc
       - scope: N6/11-change-of-variables-rn
         meaning: the surface measure on the unit sphere S^{n-1} of R^n
+      - scope: C5/11-kernel-methods
+        meaning: the width of the Gaussian kernel
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -3245,6 +3247,8 @@ symbols:
         scope: P3/08-large-deviations
       - meaning: the continuous paths
         scope: P3/13-brownian-motion
+      - meaning: the bound on the multipliers of the support vector machine
+        scope: C5/11-kernel-methods
   # N3 Real Analysis, Chapter 5
   - latex: '\omega_f(.)'
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
@@ -3996,6 +4000,8 @@ symbols:
         scope: P3/01-measure-foundations
       - meaning: the rate of a Poisson process, or the arrival rate of a queue
         scope: P3/12-markov-processes
+      - meaning: the penalty of kernel ridge regression
+        scope: C5/11-kernel-methods
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
