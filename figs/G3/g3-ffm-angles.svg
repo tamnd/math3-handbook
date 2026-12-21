@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240.22pt" height="136.47pt" viewBox="0 0 240.22 136.47">
 <!-- figure g3-ffm-angles from figs/G3/g3-ffm-angles.py, function angles; fig:ffm-angles -->
-<metadata id="m3-figure">{"name": "g3-ffm-angles", "source": "figs/G3/g3-ffm-angles.py", "function": "angles", "labels": ["fig:ffm-angles"], "sha256": "abc7dfc2d179b98a77cbbb4b0382eb8776a21d63a1c2e61546542406b977ed7a", "alt": "A curved surface like a saddle, with a flat parallelogram touching it at a point p. Two curves on the surface cross at p. Two arrows start at p along the curves and lie in the flat piece, and an arc between them marks the angle theta."}</metadata>
+<metadata id="m3-figure">{"name": "g3-ffm-angles", "source": "figs/G3/g3-ffm-angles.py", "function": "angles", "labels": ["fig:ffm-angles"], "sha256": "66c34f27257fcb835d7411a37ba5107e34be050a16fafddb03610f9795dc89f4", "alt": "A curved surface like a saddle, with a flat parallelogram touching it at a point p. Two curves on the surface cross at p. Two arrows start at p along the curves and lie in the flat piece, and an arc between them marks the angle theta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -475,9 +475,9 @@
 <path fill="#1f2328" stroke-width="0.825" stroke="#1f2328" stroke-miterlimit="10" d="M 3.67 0 L 1.37 0.85 L 2.15 0 L 1.37 -0.84 Z M 3.67 0 " transform="matrix(0.976, 0.197, 0.197, -0.976, 171.166, 63.704)"/>
 <path fill="#1f2328" d="M 138.47 56.59 L 138.27 55.61 L 137.71 54.79 L 136.89 54.25 L 135.93 54.05 L 134.94 54.25 L 134.12 54.79 L 133.59 55.61 L 133.39 56.59 L 133.59 57.55 L 134.12 58.37 L 134.94 58.94 L 135.93 59.11 L 136.89 58.94 L 137.71 58.37 L 138.27 57.55 Z M 138.47 56.59 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="150.76" y="58.583"/>
+<use xlink:href="#glyph-0-0" x="154.713" y="58.273"/>
 </g>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 150.38 -57.15 L 150.44 -56.86 L 150.5 -56.58 L 150.55 -56.02 L 150.58 -55.73 L 150.61 -55.45 L 150.61 -55.16 L 150.64 -54.85 L 150.61 -54.57 L 150.61 -54 L 150.55 -53.43 L 150.52 -53.15 L 150.46 -52.87 L 150.41 -52.58 L 150.35 -52.3 L 150.3 -52.02 L 150.24 -51.73 L 150.15 -51.45 L 150.07 -51.16 L 149.98 -50.91 L 149.87 -50.63 " transform="matrix(0.996, 0, 0, -0.996, -2.206, 2.01)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 154.29 -57.94 L 154.35 -57.57 L 154.43 -57.18 L 154.49 -56.81 L 154.52 -56.41 L 154.55 -56.04 L 154.57 -55.65 L 154.6 -55.28 L 154.6 -54.11 L 154.57 -53.74 L 154.55 -53.35 L 154.49 -52.98 L 154.46 -52.58 L 154.4 -52.22 L 154.32 -51.85 L 154.26 -51.45 L 154.18 -51.08 L 154.06 -50.71 L 153.98 -50.34 L 153.75 -49.61 L 153.61 -49.24 " transform="matrix(0.996, 0, 0, -0.996, -2.206, 2.01)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="159.404" y="70.109"/>
 </g>

@@ -87,7 +87,7 @@ def convex(a, b, c):
     for t in (T1, T2):
         tangent_line(b, dented, t, 0.5, 0.5, color="muted", width=0.7, dash="dashed")
     for t, lab, pos in ((T0, "s_0", "below"), (T1, "s_1", "above"), (T2, "s_2", "below")):
-        b.point(dented(t), lab, pos=pos, size="footnotesize", r=1.3)
+        b.point(dented(t), lab, pos=pos, size="footnotesize", r=1.3, halo=True)
     c.axes(0, SX, (KD.min() - 0.1) * SY, 2.0 * SY, xlabel="", ylabel=r"\kappa_s", xticks=[SX / 2, SX], xticklabels=[
            r"\tfrac12", "1"], yticks=[-2 * SY, SY], yticklabels=["-2", "1"])
     c.label((SX + 0.35, 0), "s/L", pos="above right", size="footnotesize")

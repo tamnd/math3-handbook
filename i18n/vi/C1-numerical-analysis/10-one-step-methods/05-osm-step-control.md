@@ -1,12 +1,12 @@
 ---
 title: Ước lượng sai số và điều khiển cỡ bước
 source: content/C1-numerical-analysis/10-one-step-methods/05-osm-step-control.md
-source_hash: "90c7b8e4"
+source_hash: "3e19a932"
 translator: agent
 reviewed_by: ""
 ---
 
-Một bước cố định là một lựa chọn kém khi nghiệm thay đổi tốc độ. Một vệ tinh ở gần một hành tinh chuyển động nhanh và rẽ gấp, còn ở xa thì trôi chậm. Một bước đủ nhỏ cho phần nhanh sẽ lãng phí công sức ở phần chậm. Một chương trình tốt chọn bước trong khi chạy, sao cho mỗi bước tạo ra một sai số gần với một dung sai do người dùng cho. Để làm điều này, nó cần một ước lượng rẻ cho sai số địa phương.
+Một bước cố định là một lựa chọn kém khi nghiệm thay đổi tốc độ. Một bước đủ nhỏ cho phần nhanh sẽ lãng phí công sức ở phần chậm. Một chương trình tốt chọn bước trong khi chạy, sao cho mỗi bước tạo ra một sai số gần với một dung sai do người dùng cho. Để làm điều này, nó cần một ước lượng rẻ cho sai số địa phương.
 
 ## Hai cách ước lượng
 
@@ -70,15 +70,15 @@ h = hnew
 
 Một con tàu vũ trụ có khối lượng không đáng kể chuyển động trong mặt phẳng của Trái Đất và Mặt Trăng. Trong hệ tọa độ quay cùng hai thiên thể, với Trái Đất tại $(-\mu, 0)$ và Mặt Trăng tại $(\nu, 0)$, $\nu = 1 - \mu$, vị trí của nó thỏa
 $$ \begin{aligned} y_1'' &= y_1 + 2 y_2' - \nu \frac{y_1 + \mu}{D_1} - \mu \frac{y_1 - \nu}{D_2} , & D_1 &= ((y_1 + \mu)^{2} + y_2^{2})^{3/2} , \\ y_2'' &= y_2 - 2 y_1' - \nu \frac{y_2}{D_1} - \mu \frac{y_2}{D_2} , & D_2 &= ((y_1 - \nu)^{2} + y_2^{2})^{3/2} , \end{aligned} $$ {#eq:osm-arenstorf}
-với $\mu = 0.012277471$. R. Arenstorf đã tìm ra các quỹ đạo tuần hoàn của bài toán này. Với $y(0) = (0.994, 0)$ và $y'(0) = (0, -2.00158510637908)$, quỹ đạo khép kín sau chu kỳ $T = 17.0652165601580$ [@hairer1993, Section II.0]. Dưới dạng một hệ cấp một, nó nằm trong $\mathbb{R}^{4}$.
+với $\mu = 0.012277471$. R. Arenstorf đã tìm ra các quỹ đạo tuần hoàn của bài toán này. Với $y(0) = (0.994, 0)$ và $y'(0) = (0, -2.00158510637908)$, quỹ đạo khép kín sau chu kỳ $T = 17.0652165601580$ [@hairer1993, Section II.0].
 
-@fig:osm-arenstorf cho thấy quỹ đạo và các bước của cặp Dormand-Prince với $\mathrm{tol} = 10^{-6}$. Chương trình cần 134 bước được chấp nhận và 40 bước bị loại, tổng cộng 1,045 lần tính $f$. Các bước dồn lại gần Mặt Trăng, nơi con tàu rẽ gấp. Trong 134 bước, có 35 bước bắt đầu trong khoảng cách 0.1 tính từ Mặt Trăng, nhưng chúng chỉ phủ 1.7 phần trăm chu kỳ.
+@fig:osm-arenstorf cho thấy quỹ đạo và các bước của cặp Dormand-Prince với $\mathrm{tol} = 10^{-6}$. Chương trình cần 134 bước được chấp nhận và 40 bước bị loại, tổng cộng 1,045 lần tính $f$. Trong 134 bước, có 35 bước bắt đầu trong khoảng cách 0.1 tính từ Mặt Trăng, nhưng chúng chỉ phủ 1.7 phần trăm chu kỳ.
 
 ::: figure fig:osm-arenstorf {fig=c1-osm-arenstorf width=0.9}
 Quỹ đạo Arenstorf trong một chu kỳ, trong hệ tọa độ quay cùng Trái Đất (chấm bên trái) và Mặt Trăng (chấm bên phải). Đường cong được tính bằng cặp Dormand-Prince với $\mathrm{tol} = 10^{-12}$. Các điểm là 135 điểm mà cặp này chấp nhận với $\mathrm{tol} = 10^{-6}$: dày đặc gần Mặt Trăng, thưa thớt trên các vòng lớn.
 :::
 
-@fig:osm-step-sizes cho thấy các cỡ bước theo $t$. Với $\mathrm{tol} = 10^{-6}$, bước nằm giữa $0.09$ và $0.3$ trên các vòng lớn, và giảm xuống ở mỗi lần đi qua gần Trái Đất. Gần Mặt Trăng, ở đầu và cuối chu kỳ, nó giảm đến khoảng $10^{-3}$. Bước lớn nhất gấp hơn 200 lần bước nhỏ nhất. Các bước bị loại xuất hiện ở nơi bước phải giảm nhanh: tại các chỗ giảm, và gần Mặt Trăng ở cuối chu kỳ. Với $\mathrm{tol} = 10^{-10}$, đường cong có cùng hình dạng, dịch xuống khoảng 6 lần, và không có bước nào bị loại. Thừa số 6 gần với $10^{4/5} = 6.3$, như mô hình $\mathrm{err} \approx C h^{5}$ dự đoán.
+@fig:osm-step-sizes cho thấy các cỡ bước theo $t$. Với $\mathrm{tol} = 10^{-6}$, bước nằm giữa $0.09$ và $0.3$ trên các vòng lớn, và giảm xuống ở mỗi lần đi qua gần Trái Đất. Gần Mặt Trăng, ở đầu và cuối chu kỳ, nó giảm đến khoảng $10^{-3}$. Bước lớn nhất gấp hơn 200 lần bước nhỏ nhất. Với $\mathrm{tol} = 10^{-10}$, đường cong có cùng hình dạng, dịch xuống khoảng 6 lần, và không có bước nào bị loại. Thừa số 6 gần với $10^{4/5} = 6.3$, như mô hình $\mathrm{err} \approx C h^{5}$ dự đoán.
 
 ::: figure fig:osm-step-sizes {fig=c1-osm-step-sizes width=0.8}
 Các cỡ bước do cặp Dormand-Prince chọn trên quỹ đạo Arenstorf, theo $t$, trên thang lôgarit, với $\mathrm{tol} = 10^{-6}$ (màu đen) và $\mathrm{tol} = 10^{-10}$ (màu nhấn). Các chấm rỗng đánh dấu các bước bị loại của lần chạy thứ nhất. Các bước nhỏ ở cả hai đầu chu kỳ, gần Mặt Trăng, và giảm xuống tại các lần đi qua gần Trái Đất.

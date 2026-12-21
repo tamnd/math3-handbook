@@ -2,7 +2,7 @@
 title: Conservative fields
 ---
 
-The gradient theorem makes line integrals of gradients easy. This section asks which fields are gradients. There is a test with partial derivatives that each gradient passes. On a set without holes, each field that passes the test is a gradient. The next section shows a field that passes the test on a set with a hole and is not a gradient.
+This section asks which fields are gradients. Each gradient passes a test with partial derivatives, and on a set without holes each field that passes the test is a gradient. The next section shows a field that passes the test on a set with a hole and is not a gradient.
 
 ## Potentials and path independence
 
@@ -55,7 +55,7 @@ So $\partial f / \partial x_i (\mathbf{x}) = F_i(\mathbf{x})$. The partial deriv
 ::: lean thm:conservative-iff-path-independent
 :::
 
-The proof of "2 implies 1" is the proof of the first fundamental theorem (@thm:ftc-first) in several variables. The potential is an integral with a variable end. @fig:li-path-independence compares a field that has path-independent line integrals with one that does not.
+The proof of "2 implies 1" is the proof of the first fundamental theorem (@thm:ftc-first) in several variables. @fig:li-path-independence compares a field that has path-independent line integrals with one that does not.
 
 ::: figure fig:li-path-independence {fig=n2-path-independence width=0.9}
 Two curves from $O = (0, 0)$ to $P = (1, 2)$: the segment $\boldsymbol{\gamma}_1$, and the path $\boldsymbol{\gamma}_2$ along the $x$-axis to $(1, 0)$ and then up. On the left $\mathbf{F} = (y, x)$, the gradient of $xy$, and both line integrals are $2$. On the right $\mathbf{F} = (-y, x)$, and the line integral along $\boldsymbol{\gamma}_1$ is $0$, but along $\boldsymbol{\gamma}_2$ it is $2$.
@@ -103,7 +103,7 @@ A [[convex-set|convex set]] is star-shaped with respect to each of its points. S
 (a) The inside of a five-pointed star is star-shaped with respect to its centre $\mathbf{c}$: the segment from $\mathbf{c}$ to each point of the star stays in the star. It is not convex. (b) A ring is not star-shaped. For each point $\mathbf{c}$ of the ring there is a point $\mathbf{x}$ on the other side of the hole, and the segment from $\mathbf{c}$ to $\mathbf{x}$ crosses the hole.
 :::
 
-The proof of the converse defines the potential as an integral along the segments from $\mathbf{c}$, and differentiates it with respect to the end point. For this we need to differentiate an integral with respect to a variable that is not the variable of integration.
+The proof of the converse differentiates an integral along the segments from $\mathbf{c}$ with respect to the end point, a variable that is not the variable of integration.
 
 ::: lemma lem:li-differentiate-under (Differentiation under the integral)
 Let $V \subseteq \mathbb{R}^n$ be open and let $\varphi \colon [0, 1] \times V \to \mathbb{R}$ be continuous. Suppose that the partial derivative $\partial \varphi / \partial x_i$ with respect to the $i$-th coordinate of $\mathbf{x} \in V$ exists and is continuous on $[0, 1] \times V$. Then $h(\mathbf{x}) = \int_0^1 \varphi(t, \mathbf{x}) \, dt$ has the partial derivative

@@ -1,13 +1,13 @@
 ---
 title: "Gói quà, sơn và xếp chồng"
 source: content/S7-shapes-area-and-volume/11-nets-and-surface-area/05-nets-wrap-and-paint.md
-source_hash: "448b65a7"
+source_hash: "164cdcd4"
 translator: agent
 reviewed_by: ""
 ---
 
 
-Diện tích toàn phần cho bạn biết cần bao nhiêu giấy để gói một món quà, bao nhiêu sơn để phủ một bức tường, và bao nhiêu bìa để làm một cái hộp. Trong mục này, bạn giải những bài toán như vậy. Trước khi cộng, hãy luôn hỏi xem bạn cần những mặt nào.
+Trước khi cộng, hãy luôn hỏi xem bạn cần những mặt nào.
 
 ## Không phải mặt nào cũng cần
 

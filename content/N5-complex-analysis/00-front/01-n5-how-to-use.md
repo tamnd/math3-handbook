@@ -66,5 +66,5 @@ You can read the book in order. Chapters 1 to 6 are the core, and every path sta
 - To the Riemann mapping theorem: the core, then Chapters 7, 9 and 10. Section 9.9 also uses Chapter 8, and you can skip it.
 - For physics and engineering: the core, then Chapters 8 and 9.
 - To T3 Analytic Number Theory and T4 Elliptic Curves: the core, then Chapters 11, 12 and 13. Chapter 12 also uses Section 8.6, and Chapter 13 uses Sections 9.1 and 9.2.
-- To G6 Riemann Surfaces: the core, then Chapters 9 to 13. Chapter 12 also uses Section 8.6.
+- To G6 Riemann Surfaces: the core, then Chapters 7 to 13.
 - A course of one semester: Chapters 1 to 7, 9 and 10.

@@ -12,7 +12,7 @@ The two theorems also work together. Peano's theorem (@sec:asc-peano) needed a c
 
 ## What the book used
 
-The proofs of this chapter used most of the book. Compactness gave the finite covers in @thm:sw-lattice and the existence of a best approximation. Completeness and Dini's theorem gave the limit of the iteration for $\sqrt t$. The separability of $C(K)$ extends the example of $C[a, b]$ in @ex:mtop-separable-spaces to all compact metric spaces. Each of these is a property of a metric space, not of the real line.
+The proofs of this chapter used most of the book. Compactness gave the finite covers in @thm:sw-lattice and the existence of a best approximation. Completeness and Dini's theorem gave the limit of the iteration for $\sqrt t$. Each of these is a property of a metric space, not of the real line.
 
 ## Where it goes
 

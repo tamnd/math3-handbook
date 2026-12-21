@@ -2,7 +2,7 @@
 title: The differential equation
 ---
 
-The functions $\wp$ and $\wp'$ are not independent. The square of $\wp'$ is a cubic polynomial in $\wp$, and every elliptic function is a rational expression in the two. This section proves both facts. They turn the analysis of elliptic functions into the algebra of one cubic equation.
+The functions $\wp$ and $\wp'$ are not independent. The square of $\wp'$ is a cubic polynomial in $\wp$, and every elliptic function is a rational expression in the two. They turn the analysis of elliptic functions into the algebra of one cubic equation.
 
 ## The equation
 
@@ -65,7 +65,7 @@ Now collect the factors. Take one point $a$ from each pair $\{ a, -a \}$ of non-
 So $f/g$ is elliptic, and its zeros and poles can only be lattice points. If it were not constant, it would have a pole at $0$ and, by @thm:ell-zeros-poles, a zero in the fundamental parallelogram as well. That zero would have to be at $0$ too, which is impossible. So $f/g$ is a constant $c$, and $f = c \, g$ is a rational function of $\wp$.
 :::
 
-The proof is constructive. The only data it needs are the zeros and the poles of $f$. For example, $\wp(2z)$ is even and elliptic, so it is a rational function of $\wp(z)$; @exr:ell-duplication finds it. The odd function $\wp'(z)^{-1}$ equals $\wp' \cdot \frac{1}{\wp'^2} = \wp' \cdot \frac{1}{4\wp^3 - g_2\wp - g_3}$, a form @eq:ell-rational-in-wp with $R_1 = 0$.
+The proof is constructive: it needs only the zeros and the poles of $f$. For example, $\wp(2z)$ is even and elliptic, so it is a rational function of $\wp(z)$; @exr:ell-duplication finds it. The odd function $\wp'(z)^{-1}$ equals $\wp' \cdot \frac{1}{\wp'^2} = \wp' \cdot \frac{1}{4\wp^3 - g_2\wp - g_3}$, a form @eq:ell-rational-in-wp with $R_1 = 0$.
 
 ::: check chk:ell-differential-equation
 For the square lattice $\mathbb{Z} + \mathbb{Z} i$ we found $e_2 = 0$ and $e_3 = -e_1$. (a) Express $g_2$ and $g_3$ in terms of $e_1$. (b) With $e_1 \approx 6.8752$ from @fig:ell-wp-real, compute $g_2$. (c) What is $\wp''$ at the half period $\frac12$?

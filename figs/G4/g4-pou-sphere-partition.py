@@ -97,6 +97,6 @@ def sphere_partition(a, b):
             s.curve(front(s, circle(z * 1.004)), color="ink", width=0.5, bias=0.2)
         s.dot(N * 1.01, r=0.035)
         s.draw()
-        ax.label(N, "N", pos="above")
+        ax.label(N, "N", pos="above", halo=True)
         ax.label(SP, "S", pos="below")
         ax.label((0, 0, 1.25), lab, pos="above right", color=name)

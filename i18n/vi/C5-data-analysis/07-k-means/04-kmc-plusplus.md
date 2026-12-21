@@ -1,7 +1,7 @@
 ---
 title: "k-means++"
 source: content/C5-data-analysis/07-k-means/04-kmc-plusplus.md
-source_hash: "ce087e8d"
+source_hash: "d204d451"
 translator: agent
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ Thay $D(x_a)^2$ bằng cận của nó. Trong phần thứ nhất, chặn giá t
 Các nhóm là phân hoạch tối ưu với $k = 9$. Lấy một phân hoạch thành nhiều nhất chín cụm. Nếu mỗi cụm nằm trong một nhóm, thì mỗi nhóm cần một cụm riêng, và phân hoạch chính là các nhóm. Nếu không, có một cụm $C$ chứa điểm của ít nhất hai nhóm. Cho $q$ là số điểm lớn nhất của nó thuộc cùng một nhóm. Có ít nhất $|C|(|C| - q)$ cặp có thứ tự của $C$ đến từ hai nhóm khác nhau, mỗi cặp có bình phương khoảng cách ít nhất $\Delta^2$. Theo @eq:kmc-pairs,
 $$ W(C) \ge \frac{1}{2 |C|} \, |C| (|C| - q) \, \Delta^2 \ge \frac{\Delta^2}{2} = 164.41 > W^* . $$
 
-@fig:kmc-plusplus chạy thuật toán Lloyd 100 lần từ các điểm khởi tạo đều và 100 lần từ các điểm khởi tạo k-means++. Các điểm khởi tạo đều đạt tối ưu trong 4 lần chạy. Tỉ số trung bình của chúng so với $W^*$ là 63.56, và tệ nhất là 176.34. Các điểm khởi tạo k-means++ đạt tối ưu trong 94 lần chạy, với tỉ số trung bình 2.16 và tệ nhất 22.57. Các điểm khởi tạo của k-means++ có chi phí trung bình $4.29 W^*$ trước khi thuật toán Lloyd bắt đầu, thấp hơn nhiều so với cận $8 (\ln 9 + 2) = 33.58$ của @thm:kmc-plusplus. Các điểm khởi tạo đều có chi phí trung bình $243.65 W^*$. Phép kiểm thử `TestKnownOptimum` kiểm tra các số này.
+@fig:kmc-plusplus chạy thuật toán Lloyd 100 lần từ các điểm khởi tạo đều và 100 lần từ các điểm khởi tạo k-means++. Các điểm khởi tạo đều đạt tối ưu trong 4 lần chạy. Tỉ số trung bình của chúng so với $W^*$ là 63.56, và tệ nhất là 176.34. Các điểm khởi tạo k-means++ đạt tối ưu trong 94 lần chạy, với tỉ số trung bình 2.16 và tệ nhất 22.57. Các điểm khởi tạo của k-means++ có chi phí trung bình $4.29 W^*$ trước khi thuật toán Lloyd bắt đầu, thấp hơn nhiều so với cận $8 (\ln 9 + 2) = 33.58$ của @thm:kmc-plusplus. Các điểm khởi tạo đều có chi phí trung bình $243.65 W^*$.
 
 ::: figure fig:kmc-plusplus {fig=c5-kmc-plusplus width=0.8}
 Tỉ số $W / W^*$ của chi phí cuối cùng của thuật toán Lloyd so với tối ưu, cho 100 lần chạy từ các điểm khởi tạo đều và 100 lần chạy từ các điểm khởi tạo k-means++, trên thang logarit. Mỗi hộp trải trên nửa giữa của các tỉ số, với trung vị là một đường kẻ và các râu kéo tới tỉ số nhỏ nhất và lớn nhất. Các chấm là 100 tỉ số. Các trung vị là 57.67 và 1.

@@ -2,7 +2,7 @@
 title: The well-ordering principle
 ---
 
-Take any set of natural numbers that has at least one element. Examples are the set of the years in which you have seen snow, the set of the even numbers above 1000, and the set $\{14, 9, 3, 10, 6, 5\}$. Each of these sets has a smallest element. For the last set it is 3. This seems too plain to need a proof, but it fails for other number systems: the positive rational numbers have no smallest element, since $q / 2$ is smaller than $q$. This section proves that each nonempty set of natural numbers has a least element, and shows that this fact is induction in another form.
+Take any set of natural numbers that has at least one element, such as the set of the even numbers above 1000. It has a smallest element. This seems too plain to need a proof, but it fails for other number systems: the positive rational numbers have no smallest element, since $q / 2$ is smaller than $q$. This section proves that each nonempty set of natural numbers has a least element, and shows that this fact is induction in another form.
 
 ## Least elements
 
@@ -25,7 +25,7 @@ A set has at most one least element: if $m$ and $m'$ are both least elements, th
 (a) A nonempty set of natural numbers has a least element. (b) The set $\{1, \tfrac12, \tfrac13, \dots\}$ of rational numbers has no least element: its elements crowd towards 0, which is not in the set.
 :::
 
-The set of @fig:least-element (b) is a non-example. It is a set of positive rational numbers, it is not empty, and for each element $1/n$ the element $1/(n + 1)$ is smaller. The integers $\mathbb{Z}$ have no least element either, since $z - 1 < z$.
+In the set of @fig:least-element (b), for each element $1/n$ the element $1/(n + 1)$ is smaller. The integers $\mathbb{Z}$ have no least element either, since $z - 1 < z$.
 
 ::: theorem thm:well-ordering (The well-ordering principle)
 Each nonempty subset of $\mathbb{N}$ has a least element.
@@ -72,7 +72,7 @@ $$ b' \sqrt{2} = a\sqrt{2} - b\sqrt{2} = \frac{a^2}{b} - a = 2b - a , $$
 since $a^2 = 2b^2$. The number $2b - a$ is a positive integer, since $a < 2b$. So $b' \in D$ and $b' < b$, which contradicts the choice of $b$ as the least element of $D$. So $\sqrt{2}$ is not rational.
 :::
 
-The proof of @thm:no-rational-square-two in Chapter 3 used even and odd numbers. It also wrote $\sqrt{2} = p/q$ with $p$ and $q$ not both even, by cancelling 2 until the cancelling stops; the well-ordering principle is the reason that it stops. The proof here never uses even and odd numbers. It takes a fraction for $\sqrt{2}$ and makes a fraction with a smaller denominator, and the well-ordering principle stops this from going on for ever. @exr:ind-sqrt-three uses the same idea for $\sqrt{3}$.
+The proof of @thm:no-rational-square-two in Chapter 3 used even and odd numbers. It also wrote $\sqrt{2} = p/q$ with $p$ and $q$ not both even, by cancelling 2 until the cancelling stops; the well-ordering principle is the reason that it stops. The proof here takes a fraction for $\sqrt{2}$ and makes a fraction with a smaller denominator, and the well-ordering principle stops this from going on for ever. @exr:ind-sqrt-three uses the same idea for $\sqrt{3}$.
 
 ::: example ex:ind-prime-divisor (A prime divisor)
 We prove that each $n \geq 2$ has a prime divisor. Assume not, and let $n$ be the least counterexample. Then $n$ is not prime, since a prime divides itself. So $n = ab$ with $2 \leq a < n$. Since $a < n$, the number $a$ is not a counterexample, so $a$ has a prime divisor $p$. Then $p$ divides $a$, and $a$ divides $n$, so $p$ divides $n$. This contradicts the choice of $n$.

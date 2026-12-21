@@ -1,0 +1,12 @@
+key: guruswamirudra2008
+type: article
+authors: [Venkatesan Guruswami, Atri Rudra]
+title: "Explicit Codes Achieving List Decoding Capacity: Error-Correction With Optimal Redundancy"
+journal: IEEE Transactions on Information Theory
+volume: 54
+number: 1
+year: 2008
+pages: 135-150
+doi: 10.1109/tit.2007.911222
+open: false
+note: "Proves that folded Reed-Solomon codes can be list decoded from a fraction 1 - R - ε of errors in polynomial time, for large alphabets."

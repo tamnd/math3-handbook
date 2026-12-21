@@ -12,7 +12,7 @@ Pafnuty Chebyshev began the study of best uniform approximation in 1854, in a me
 
 ## Where it goes
 
-N5 Complex Analysis proves Runge's theorem: on a compact set with a connected complement, each function that is holomorphic near the set is a uniform limit of polynomials in $z$. N7 Functional Analysis describes the dual space of $C(K)$ by measures, and uses it for density proofs in the style of de Branges. G1 Topology proves the Stone-Weierstrass theorem on compact Hausdorff spaces. N8 Fourier Analysis proves Fejér's theorem, a constructive form of @cor:sw-trigonometric. C1 Numerical Analysis uses the Chebyshev points for interpolation, and the Chebyshev series and the Remez algorithm for the approximation of functions in floating point arithmetic.
+N7 Functional Analysis describes the dual space of $C(K)$ by measures, and uses it for density proofs in the style of de Branges. C1 Numerical Analysis uses the Chebyshev points for interpolation, and the Chebyshev series and the Remez algorithm for the approximation of functions in floating point arithmetic.
 
 ## Other books
 

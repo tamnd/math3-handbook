@@ -4,13 +4,13 @@ title: Phase portraits
 
 In this chapter $W$ is an open set in $\mathbb{R}^2$ and $\mathbf{f} = (f, g) \colon W \to \mathbb{R}^2$ is of class $C^1$. We study the autonomous system
 $$ x' = f(x, y) , \qquad y' = g(x, y) . $$ {#eq:phpl-system}
-Through each point of $W$ passes exactly one orbit (@def:exu-orbit), and two orbits are equal or disjoint (@prop:exu-orbits-disjoint). The phase portrait of the system is the picture of $W$ cut into its orbits. This section shows how to sketch it by hand and how a program draws it.
+Through each point of $W$ passes exactly one orbit (@def:exu-orbit), and two orbits are equal or disjoint (@prop:exu-orbits-disjoint). The phase portrait of the system is the picture of $W$ cut into its orbits.
 
 ## Three kinds of orbits
 
 Let $\mathbf{x}$ be a maximal solution of @eq:phpl-system. If $\mathbf{x}$ is constant, its orbit is an equilibrium, a point $\mathbf{p}$ with $\mathbf{f}(\mathbf{p}) = \mathbf{0}$. If $\mathbf{x}(t_1) = \mathbf{x}(t_2)$ for some $t_1 < t_2$ and $\mathbf{x}$ is not constant, then by @exr:exu-periodic the solution is periodic and its orbit is a closed curve. Otherwise $\mathbf{x}$ is injective, and its orbit is a curve that never returns to a point it has passed. So there are three kinds of orbits: points, closed curves and injective curves. A closed orbit cannot shrink to a point or cross itself, since the field does not vanish on it.
 
-In the plane a closed orbit is a strong constraint. It is a simple closed curve, so by the Jordan curve theorem (@thm:jordan-curve) it cuts the plane into an inside and an outside. An orbit that starts inside stays inside, since it cannot cross the closed orbit. This is the reason why planar systems are much simpler than systems in $\mathbb{R}^3$, and it is behind most results of this chapter and the next.
+In the plane a closed orbit is a strong constraint. It is a simple closed curve, so by the Jordan curve theorem (@thm:jordan-curve) it cuts the plane into an inside and an outside. An orbit that starts inside stays inside, since it cannot cross the closed orbit.
 
 ## Drawing a portrait by hand
 
@@ -30,11 +30,11 @@ $$ x' = y , \qquad y' = x - x^3 - \tfrac14 y . $$ {#eq:phpl-duffing}
 Step 1: $y = 0$ and $x - x^3 = 0$ give the equilibria $(0, 0)$ and $(\pm 1, 0)$. Step 2: the Jacobian matrix is $\begin{pmatrix} 0 & 1 \\ 1 - 3x^2 & -\frac14 \end{pmatrix}$. At $(0, 0)$ its determinant is $-1$, so the origin is a saddle, with the eigenvalues $0.883$ and $-1.133$. At $(\pm 1, 0)$ the trace is $-\frac14$ and the determinant is $2$, so both are stable foci, with the eigenvalues $-0.125 \pm 1.409 i$. Step 3: the nullcline of $x'$ is the axis $y = 0$, and that of $y'$ is the cubic $y = 4(x - x^3)$. Step 4: above the axis $x$ increases and below it $x$ decreases; above the cubic $y$ decreases and below it $y$ increases. Step 5: the energy $E = \frac12 y^2 - \frac12 x^2 + \frac14 x^4$ satisfies $\frac{d}{dt} E = -\frac14 y^2 \le 0$, so it decreases along each orbit. The two separatrices that enter the saddle divide the plane into the orbits that end at $(1, 0)$ and those that end at $(-1, 0)$.
 :::
 
-The friction makes every orbit lose energy, and the separatrices into the saddle wind out between the two families. A sketch by hand can show this only roughly. @fig:phpl-duffing shows the portrait drawn by the program below.
+A sketch by hand shows the separatrices only roughly. @fig:phpl-duffing shows the portrait drawn by the program below.
 
 ## A portrait drawn by a program
 
-A program draws a portrait by following orbits from many initial points. It must stop each orbit at some time. An orbit that leaves the window no longer matters, and an orbit that approaches an equilibrium moves slower and slower and would use many steps for nothing.
+A program draws a portrait by following orbits from many initial points. It must stop each orbit at some time. An orbit that leaves the window no longer matters, and one that approaches an equilibrium slows down and would waste steps.
 
 ::: algorithm alg:phpl-portrait (A phase portrait from a grid)
 1. input: the field $\mathbf{f}$, a window $[x_0, x_1] \times [y_0, y_1]$, the grid sizes $n_x$, $n_y$, a step $h > 0$, a number $N$ of steps and a speed $\varepsilon > 0$
@@ -64,7 +64,7 @@ for k := 0; k < n; k++ {
 return pts
 ```
 
-The test of the speed does not prove that the orbit tends to an equilibrium. It only says that the orbit is slow, and the program leaves the conclusion to the reader of the picture.
+The test of the speed only says that the orbit is slow, not that it tends to an equilibrium.
 
 ::: figure fig:phpl-duffing {fig=n4-phpl-duffing width=1.0}
 The portrait of the damped Duffing system @eq:phpl-duffing on $[-2, 2] \times [-1.6, 1.6]$. Orbits from a grid (grey) spiral into the foci $(\pm 1, 0)$ (dots). The two separatrices that enter the saddle $(0, 0)$ (accent) wind between the orbits that end at $(1, 0)$ and those that end at $(-1, 0)$. The two that leave the saddle (dashed) end at the foci.

@@ -2,11 +2,11 @@
 title: Nets of a cube
 ---
 
-Cut a cube box along some of its edges and open it out flat. You get six squares that hang together. In this section you learn which patterns of six squares fold back into a cube.
+Cut a cube box along some of its edges and open it out flat. You get six squares that hang together.
 
 ## Open a cube
 
-A flat shape that folds up into a solid, with no gaps and no overlaps, is a **net** of the solid. @fig:nets-fold (a) shows a net of a cube. It looks like a cross. The square in the middle is the bottom of the cube. Fold the four squares round it up, and they make the front, the back, the left and the right. The last square folds over to make the top.
+A flat shape that folds up into a solid, with no gaps and no overlaps, is a **net** of the solid. @fig:nets-fold (a) shows a net of a cube. The square in the middle is the bottom of the cube. Fold the four squares round it up, and they make the front, the back, the left and the right. The last square folds over to make the top.
 
 ::: figure fig:nets-fold {fig=s7-nets-fold width=0.65}
 (a) A net of a cube in the shape of a cross. Each square has the name of the face that it makes. (b) The cube after you fold it. You can see the top, the front and the right.
@@ -40,7 +40,7 @@ Look at pattern (b) of @fig:nets-not. It is a row of four squares, with one squa
 
 ## Which faces are opposite?
 
-The numbers on a die are on a cube. The numbers on opposite faces always add up to 7: 1 is opposite 6, 2 is opposite 5, and 3 is opposite 4. Look at @fig:nets-dice. The nets have some numbers on them. Use @prop:nets-opposite to find the missing numbers.
+The numbers on a die are on a cube. The numbers on opposite faces always add up to 7: 1 is opposite 6, 2 is opposite 5, and 3 is opposite 4. Look at @fig:nets-dice. Use @prop:nets-opposite to find the missing numbers.
 
 ::: figure fig:nets-dice {fig=s7-nets-dice width=0.7}
 Two nets of a die. (a) A cross with the numbers 1, 2 and 3 on it. (b) A row of four with one square above the second square and one square below the third, with the numbers 1, 2 and 4 on it. The other squares are empty.
@@ -58,7 +58,7 @@ There are 35 different patterns of six squares, joined edge to edge. We count a 
 The 11 nets of a cube. In the first row there are six nets with a row of four squares. In the second row there are three nets with a row of three squares in the middle, one net with two rows of three, and one net with three rows of two.
 :::
 
-Look at the nets in the first row. Each one has a row of four squares, which go round the cube as the front, the right, the back and the left. One square goes above the row and one goes below it, as the top and the bottom. There are 6 ways to place them.
+Look at the nets in the first row. Each one has a row of four squares, which go round the cube as the front, the right, the back and the left. One square goes above the row and one goes below it, as the top and the bottom.
 
 ::: figure fig:nets-not {fig=s7-nets-not width=0.85}
 Four patterns of six squares. (a) Two rows of three. (b) A row of four with a square above the first square and a square below the third. (c) A row of five with one square above. (d) A row of four with two squares above it, side by side.

@@ -1,12 +1,12 @@
 ---
 title: Phân thớ pháp và các ống
 source: content/G4-manifolds/06-vector-bundles/05-vbd-normal.md
-source_hash: "97a1fce8"
+source_hash: "45228a7f"
 translator: agent
 reviewed_by: ""
 ---
 
-Lấy một đường cong đóng trong $\mathbb{R}^3$ và một đĩa nhỏ tại mỗi điểm của nó, vuông góc với đường cong. Các đĩa lấp đầy một ống mỏng quanh đường cong, và các đĩa khác nhau không gặp nhau. Đĩa tại một điểm nằm trong mặt phẳng của các vectơ pháp tuyến tại điểm đó. Các mặt phẳng này tạo thành một phân thớ trên đường cong, và ống là một bản sao của tập các vectơ có độ dài nhỏ hơn bán kính. Mục này làm cho hình ảnh đó trở nên chính xác.
+Lấy một đường cong đóng trong $\mathbb{R}^3$ và một đĩa nhỏ tại mỗi điểm của nó, vuông góc với đường cong. Các đĩa lấp đầy một ống mỏng quanh đường cong, và các đĩa khác nhau không gặp nhau. Đĩa tại một điểm nằm trong mặt phẳng của các vectơ pháp tuyến tại điểm đó. Các mặt phẳng này tạo thành một phân thớ trên đường cong, và ống là một bản sao của tập các vectơ có độ dài nhỏ hơn bán kính.
 
 ## Phân thớ pháp
 
@@ -66,8 +66,6 @@ Không gian toàn phần $NM$ là một đa tạp có số chiều $m + (n - m) 
 
 Vậy $E$ là một vi phôi địa phương song ánh từ $NM_\varepsilon$ lên $U_\varepsilon$. Ánh xạ ngược của nó trơn, vì gần mỗi điểm nó là nghịch đảo địa phương của định lý hàm ngược.
 :::
-
-Chứng minh cho nhiều hơn những gì định lý phát biểu. Nhờ tính đơn ánh, điểm $p$ của bước 4 là điểm duy nhất của $M$ gần $x$ nhất, nên ánh xạ điểm gần nhất $U_\varepsilon \to M$, $x \mapsto p$, trơn. Nó là một phép co rút: nó giữ nguyên các điểm của $M$. Định lý cũng đúng với $M$ không compact, với một hàm dương $\varepsilon(p)$ thay cho hằng số, nhờ một phân hoạch đơn vị.
 
 ## Ống của một đường cong đóng
 

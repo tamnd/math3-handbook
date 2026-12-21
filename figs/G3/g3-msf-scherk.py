@@ -80,14 +80,14 @@ ALT = ("Two panels. Left: a saddle shaped surface over a square that rises steep
 @figure("g3-msf-scherk", size=(FULL, 2.1), panels=2, share=False, ratios=(1, 1.4), view=(-30, 35), alt=ALT)
 def scherk(a, b):
     s = Scene(a)
-    piece(s, 0, 0, 60)
+    piece(s, 0, 0, 34)
     d = math.pi / 2 - 0.05
     for sg in (1, -1):
         s.curve([np.array([-d, -sg * d, 0]), np.array([d, sg * d, 0])], color="ink", width=0.9, bias=0.02)
     s.draw()
     s = Scene(b)
     for cx, cy in CENTRES:
-        piece(s, cx, cy, 40)
+        piece(s, cx, cy, 20)
     for x, y in CORNERS:
         s.curve([np.array([x, y, z]) for z in np.linspace(-CUT, CUT, 13)], color="ink", width=0.9, bias=0.02)
     s.draw()

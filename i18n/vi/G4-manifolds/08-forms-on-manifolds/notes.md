@@ -1,14 +1,14 @@
 ---
 title: Ghi chú
 source: content/G4-manifolds/08-forms-on-manifolds/notes.md
-source_hash: "69cca5eb"
+source_hash: "132c531c"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Năm 1844, Grassmann xây dựng đại số của các đại lượng mở rộng, với một phép nhân các đường thẳng và mặt phẳng đổi dấu khi đổi chỗ các thừa số [@grassmann1844]. Cuốn sách của ông khó đọc, và trong nhiều thập kỷ ít nhà toán học theo được nó. Các tensor thay phiên và tích ngoài của @sec:dfm-alternating là các phép nhân của ông dưới dạng hiện đại.
+Năm 1844, Grassmann xây dựng đại số của các đại lượng mở rộng, với một phép nhân các đường thẳng và mặt phẳng đổi dấu khi đổi chỗ các thừa số [@grassmann1844]. Các tensor thay phiên và tích ngoài của @sec:dfm-alternating là các phép nhân của ông dưới dạng hiện đại.
 
 Tích phân bội dẫn tới các dạng theo một con đường khác. Trong một phép đổi biến, phần tử $dx \, dy$ thay đổi theo định thức Jacobi, kể cả dấu của nó, như trong @eq:dfm-top-change. Năm 1887, Poincaré nghiên cứu tích phân kép của các hàm hai biến phức, cùng với các điều kiện để một tích phân như vậy chỉ phụ thuộc vào biên của nó [@poincare1887]. Các điều kiện này là những trường hợp đầu tiên của mệnh đề nói rằng các dạng đóng là khớp trên một quả cầu.
 

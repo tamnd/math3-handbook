@@ -1,7 +1,7 @@
 ---
 title: Điểm kỳ dị chính quy
 source: content/N4-ordinary-differential-equations/06-series-solutions/04-frob-regular-singular.md
-source_hash: "a1b25497"
+source_hash: "92c46e8d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Tại một điểm kỳ dị, các nghiệm không nhất thiết giải tích.
 
 Nhân @eq:frob-second-order với $t^2$. Nếu $t p(t)$ và $t^2 q(t)$ giải tích tại $0$, ta có thể viết phương trình thành
 $$ t^2 y'' + t \, \tilde p(t) \, y' + \tilde q(t) \, y = 0 , \qquad \tilde p(t) = \sum_m \tilde p_m t^m , \quad \tilde q(t) = \sum_m \tilde q_m t^m , $$ {#eq:frob-regular-form}
-với $\tilde p = t p$ và $\tilde q = t^2 q$ giải tích. Khi $\tilde p$ và $\tilde q$ là hằng, đây là phương trình Euler-Cauchy. Trong trường hợp tổng quát, nó là một phương trình Euler-Cauchy cộng với các số hạng nhỏ hơn một thừa số $t$ ở gần $0$.
+với $\tilde p = t p$ và $\tilde q = t^2 q$ giải tích. Khi $\tilde p$ và $\tilde q$ là hằng, đây là phương trình Euler-Cauchy, và trong trường hợp tổng quát các số hạng còn lại nhỏ hơn một thừa số $t$ ở gần $0$.
 
 ::: definition def:frob-regular-singular (Điểm kỳ dị chính quy và không chính quy)
 Một điểm kỳ dị $t_0$ của $y'' + p(t) y' + q(t) y = 0$ là một **điểm kỳ dị chính quy** nếu $(t - t_0) p(t)$ và $(t - t_0)^2 q(t)$ giải tích tại $t_0$. Một điểm kỳ dị không phải là điểm kỳ dị chính quy là một **điểm kỳ dị không chính quy**.
@@ -30,7 +30,7 @@ $$ t^2 y'' + t \, p(t) \, y' + q(t) \, y = 0 . $$ {#eq:frob-regular}
 3. Phương trình $t^2 y'' + (3t - 1) y' + y = 0$ có $t p(t) = (3t - 1)/t$, không giải tích tại $0$. Điểm $0$ là một điểm kỳ dị không chính quy.
 :::
 
-Tại một điểm kỳ dị không chính quy, một chuỗi có thể thất bại hoàn toàn. Với phương trình thứ ba, thử $y = \sum_k a_k t^k$. Hệ số của $t^k$ là $k(k - 1) a_k + 3k a_k - (k + 1) a_{k+1} + a_k$, nên $(k + 1) a_{k+1} = (k + 1)^2 a_k$ và $a_k = k! \, a_0$. Chuỗi $\sum_k k! \, t^k$ thỏa phương trình theo từng số hạng, nhưng nó chỉ hội tụ tại $t = 0$. Những chuỗi phân kỳ như vậy vẫn mang thông tin về các nghiệm gần điểm kỳ dị, và N23 xem chúng như các khai triển tiệm cận.
+Tại một điểm kỳ dị không chính quy, một chuỗi có thể thất bại hoàn toàn. Với phương trình thứ ba, thử $y = \sum_k a_k t^k$. Hệ số của $t^k$ là $k(k - 1) a_k + 3k a_k - (k + 1) a_{k+1} + a_k$, nên $(k + 1) a_{k+1} = (k + 1)^2 a_k$ và $a_k = k! \, a_0$. Chuỗi $\sum_k k! \, t^k$ thỏa phương trình theo từng số hạng, nhưng nó chỉ hội tụ tại $t = 0$.
 
 ## Phương trình chỉ số
 
@@ -49,7 +49,7 @@ Phương trình bậc hai $F(r) = r(r - 1) + p_0 r + q_0 = 0$ với $p_0 = p(0)$
 ::: lean def:frob-indicial
 :::
 
-Phương trình chỉ số của @eq:frob-regular là phương trình @eq:lvar-indicial của phương trình Euler-Cauchy $t^2 y'' + p_0 t y' + q_0 y = 0$, trong đó các hệ số được cố định tại giá trị của chúng ở $0$. Vậy các số mũ cho các lũy thừa của phương trình Euler-Cauchy mà @eq:frob-regular giống ở gần $0$. Tổng hai nghiệm là $1 - p_0$, và tích của chúng là $q_0$.
+Phương trình chỉ số của @eq:frob-regular là phương trình @eq:lvar-indicial của phương trình Euler-Cauchy $t^2 y'' + p_0 t y' + q_0 y = 0$, trong đó các hệ số được cố định tại giá trị của chúng ở $0$. Tổng hai nghiệm là $1 - p_0$, và tích của chúng là $q_0$.
 
 Với một nghiệm $r$, hệ thức @eq:frob-frobenius-recurrence xác định $a_k$ từ $a_0, \dots, a_{k-1}$ chừng nào $F(r + k) \ne 0$. Nó thất bại nếu $r + k$ là nghiệm kia với một $k \ge 1$ nào đó, tức là nếu hai nghiệm sai khác nhau một số nguyên dương. Điều này dẫn tới ba trường hợp cho các nghiệm $r_1$ và $r_2$, với $r_1 \ge r_2$ khi chúng thực:
 

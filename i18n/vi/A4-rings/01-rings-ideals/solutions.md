@@ -72,7 +72,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:rng-kernel-product
-Mỗi tọa độ là một phép rút gọn, tôn trọng tổng và tích, và $\varphi(1) = (1, 1)$. Vậy $\varphi$ là một đồng cấu vành. Hạt nhân là tập các số nguyên chia hết cho $6$ và cho $4$, tức là $\operatorname{lcm}(4, 6)\mathbb{Z} = 12\mathbb{Z}$. Như một ánh xạ của các nhóm cộng, $\varphi$ dán các lớp ghép của $12\mathbb{Z}$, nên ảnh của nó có $12$ phần tử theo A3. Đích có $24$ phần tử, nên $\varphi$ không toàn ánh. Ví dụ, $(1, 0)$ không nằm trong ảnh, vì $a \equiv 1 \pmod 6$ làm $a$ lẻ còn $a \equiv 0 \pmod 4$ làm $a$ chẵn.
+Mỗi tọa độ là một phép rút gọn, tôn trọng tổng và tích, và $\varphi(1) = (1, 1)$. Vậy $\varphi$ là một đồng cấu vành. Hạt nhân là tập các số nguyên chia hết cho $6$ và cho $4$, tức là $\operatorname{lcm}(4, 6)\mathbb{Z} = 12\mathbb{Z}$. Như một ánh xạ của các nhóm cộng, $\varphi$ dán các lớp kề của $12\mathbb{Z}$, nên ảnh của nó có $12$ phần tử theo A3. Đích có $24$ phần tử, nên $\varphi$ không toàn ánh. Ví dụ, $(1, 0)$ không nằm trong ảnh, vì $a \equiv 1 \pmod 6$ làm $a$ lẻ còn $a \equiv 0 \pmod 4$ làm $a$ chẵn.
 :::
 
 ::: solution exr:rng-square-of-sum

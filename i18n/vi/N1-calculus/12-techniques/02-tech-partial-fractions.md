@@ -1,7 +1,7 @@
 ---
 title: Phân thức đơn giản
 source: content/N1-calculus/12-techniques/02-tech-partial-fractions.md
-source_hash: "acf9359f"
+source_hash: "f87a3ba4"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Hàm hữu tỉ $f(x) = \frac{3x + 1}{(x - 1)(x + 2)}$ (đậm) và hai phần �
 
 Để tách $f(x) = \frac{3x + 1}{(x - 1)(x + 2)}$, ta tìm các số $A$ và $B$ sao cho
 $$ \frac{3x + 1}{(x - 1)(x + 2)} = \frac{A}{x - 1} + \frac{B}{x + 2} \quad\text{với mọi } x \ne 1, -2 . $$
-Nhân với $(x - 1)(x + 2)$, ta được $3x + 1 = A(x + 2) + B(x - 1)$ với $x \ne 1, -2$. Cả hai vế là đa thức, nên chúng bằng nhau tại mọi $x$, vì hai đa thức trùng nhau tại vô hạn điểm thì bằng nhau. Tại $x = 1$ ta được $4 = 3A$, và tại $x = -2$ ta được $-5 = -3B$. Vậy $A = \tfrac43$ và $B = \tfrac53$. Mẹo này có một cái tên, quy tắc che: $A$ là giá trị tại 1 của $f$ khi che đi thừa số $(x - 1)$. Bây giờ bảng cho, chẳng hạn,
+Nhân với $(x - 1)(x + 2)$, ta được $3x + 1 = A(x + 2) + B(x - 1)$ với $x \ne 1, -2$. Hai đa thức trùng nhau tại vô hạn điểm thì bằng nhau, nên đẳng thức này đúng tại mọi $x$. Tại $x = 1$ ta được $4 = 3A$, và tại $x = -2$ ta được $-5 = -3B$. Vậy $A = \tfrac43$ và $B = \tfrac53$. Mẹo này có một cái tên, quy tắc che: $A$ là giá trị tại 1 của $f$ khi che đi thừa số $(x - 1)$. Bây giờ bảng cho, chẳng hạn,
 $$ \int_2^4 \frac{3x + 1}{(x - 1)(x + 2)} \, dx = \Big[ \tfrac43 \ln(x - 1) + \tfrac53 \ln(x + 2) \Big]_2^4 = \tfrac43 \ln 3 + \tfrac53 \ln \tfrac32 \approx 2.1406 . $$
 
 ## Định lý
@@ -34,8 +34,6 @@ với mọi $x$ có $Q(x) \ne 0$.
 ::: lean thm:partial-fractions
 :::
 
-Chứng minh tách ra từng phần đơn giản một. Mỗi bước là quy tắc che.
-
 ::: proof
 Ta quy nạp theo bậc của $Q$. Nếu $\deg Q = 0$ thì $Q = 1$ và $P = 0$, và tổng rỗng thỏa mãn. Cho $\deg Q \ge 1$, và giả sử khẳng định đúng với mọi mẫu số có bậc nhỏ hơn.
 
@@ -48,15 +46,15 @@ $$ \frac{P}{Q} = \frac{B x + C}{S^n} + \frac{P_1}{S^{n-1} R} , $$
 và $\deg P_1 < \deg Q - 2$, là bậc của $S^{n-1} R$. Giả thiết quy nạp kết thúc chứng minh.
 :::
 
-Các số $A_{ik}$, $B_{jk}$ và $C_{jk}$ là duy nhất, nhưng ta không cần điều này. Trong thực hành, bạn tìm chúng bằng quy tắc che, hoặc bằng cách đồng nhất hệ số, hoặc bằng cách thay các giá trị của $x$. Nếu $\deg P \ge \deg Q$, trước hết hãy chia: $P = Q U + P_0$ với $\deg P_0 < \deg Q$, nên $P/Q = U + P_0/Q$, và đa thức $U$ có một nguyên hàm theo quy tắc lũy thừa. Định lý giả thiết rằng $Q$ là tích của các thừa số thực bậc nhất và các thừa số bậc hai bất khả quy. Mọi đa thức thực đều có một phân tích như vậy. Điều này suy ra từ định lý cơ bản của đại số, nói rằng mọi đa thức khác hằng đều có một nghiệm phức. Tập sách về giải tích phức chứng minh định lý đó.
+Các số $A_{ik}$, $B_{jk}$ và $C_{jk}$ là duy nhất. Trong thực hành, bạn tìm chúng bằng quy tắc che, hoặc bằng cách đồng nhất hệ số, hoặc bằng cách thay các giá trị của $x$. Nếu $\deg P \ge \deg Q$, trước hết hãy chia: $P = Q U + P_0$ với $\deg P_0 < \deg Q$, nên $P/Q = U + P_0/Q$, và đa thức $U$ có một nguyên hàm theo quy tắc lũy thừa. Định lý giả thiết rằng $Q$ là tích của các thừa số thực bậc nhất và các thừa số bậc hai bất khả quy. Mọi đa thức thực đều có một phân tích như vậy. Điều này suy ra từ định lý cơ bản của đại số, nói rằng mọi đa thức khác hằng đều có một nghiệm phức. Tập sách về giải tích phức chứng minh định lý đó.
 
 ## Lấy tích phân các phần đơn giản
 
 Có hai loại phần đơn giản. Với loại thứ nhất, bảng cho, trên mỗi khoảng không chứa $a$,
 $$ \int \frac{dx}{x - a} = \ln \lvert x - a \rvert , \qquad \int \frac{dx}{(x - a)^k} = -\frac{1}{(k - 1)(x - a)^{k-1}} \quad (k \ge 2) . $$
-Ở đây $\int f$ không có cận nghĩa là một nguyên hàm của $f$, như ở phổ thông. Với loại thứ hai, viết $S = x^2 + px + q = (x + p/2)^2 + d^2$, và tách tử số thành $Bx + C = \tfrac B2 (2x + p) + (C - \tfrac{Bp}{2})$. Vì $S' = 2x + p$, mảnh thứ nhất là $\tfrac B2 S'/S^k$, và các quy tắc 2 và 3 của @sec:tech-table lấy tích phân nó: được $\tfrac B2 \ln S$ khi $k = 1$, và $\tfrac B2 S^{1-k}/(1 - k)$ khi $k \ge 2$. Với mảnh thứ hai, phép đổi biến $u = (x + p/2)/d$ cho
+Ở đây $\int f$ không có cận nghĩa là một nguyên hàm của $f$. Với loại thứ hai, viết $S = x^2 + px + q = (x + p/2)^2 + d^2$, và tách tử số thành $Bx + C = \tfrac B2 (2x + p) + (C - \tfrac{Bp}{2})$. Vì $S' = 2x + p$, mảnh thứ nhất là $\tfrac B2 S'/S^k$, và các quy tắc 2 và 3 của @sec:tech-table lấy tích phân nó: được $\tfrac B2 \ln S$ khi $k = 1$, và $\tfrac B2 S^{1-k}/(1 - k)$ khi $k \ge 2$. Với mảnh thứ hai, phép đổi biến $u = (x + p/2)/d$ cho
 $$ \int \frac{dx}{S^k} = \frac{1}{d^{2k-1}} \int \frac{du}{(1 + u^2)^k} . $$
-Khi $k = 1$, đây là $\frac1d \arctan \frac{x + p/2}{d}$. Khi $k \ge 2$, tích phân từng phần hạ $k$ đi một (@exr:tech-quadratic-recursion). Kết quả này đáng được đặt tên.
+Khi $k = 1$, đây là $\frac1d \arctan \frac{x + p/2}{d}$. Khi $k \ge 2$, tích phân từng phần hạ $k$ đi một (@exr:tech-quadratic-recursion).
 
 ::: corollary cor:tech-rational-antiderivative (Nguyên hàm của hàm hữu tỉ)
 Cho $P/Q$ là một hàm hữu tỉ, với $Q$ như trong @thm:partial-fractions. Trên mỗi khoảng không chứa nghiệm của $Q$, nó có một nguyên hàm là tổng của một hàm hữu tỉ, các bội của $\ln \lvert x - a \rvert$ và $\ln(x^2 + px + q)$, và các bội của $\arctan$ của các hàm bậc nhất.

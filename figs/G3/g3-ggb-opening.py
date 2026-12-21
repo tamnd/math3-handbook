@@ -19,7 +19,7 @@ from ggbkit import closed, defects, draw_mesh, euler, genus_surface, implicit_k,
 from mhb.figlib import FULL, figure
 
 MESHES = []
-for g, h in ((0, 0.3), (1, 0.24), (2, 0.24)):
+for g, h in ((0, 0.4), (1, 0.3), (2, 0.3)):
     f, box = genus_surface(g)
     V, T = implicit_mesh(f, box, h)
     chi = euler(V, T)
@@ -39,6 +39,6 @@ def opening(*axes):
     low = min(axes[0].camera.project(V)[:, 1].min() for V, _, _, _ in MESHES) - 0.3
     for ax, (V, T, signs, chi), text in zip(axes, MESHES, TEXT):
         s = Scene(ax)
-        draw_mesh(s, V, T, colors=["series1" if p else "series2" for p in signs], k=(0.35, 0.85))
+        draw_mesh(s, V, T, colors=["series1" if p else "series2" for p in signs], k=(0.35, 0.85), cull=True)
         s.draw()
         ax.label((ax.camera.project(V)[:, 0].mean(), low), text, pos="center", size="footnotesize")

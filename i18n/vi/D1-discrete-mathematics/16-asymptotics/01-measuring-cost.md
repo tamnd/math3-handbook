@@ -1,12 +1,12 @@
 ---
 title: Cách đo chi phí
 source: content/D1-discrete-mathematics/16-asymptotics/01-measuring-cost.md
-source_hash: "1d11d47c"
+source_hash: "1a2f8530"
 translator: agent
 reviewed_by: ""
 ---
 
-Một thuật toán là một danh sách hữu hạn các chỉ thị biến một đầu vào thành một đầu ra. Các Chương 10 đến 13 đã đưa ra một vài thuật toán: tìm kiếm theo chiều rộng, thuật toán Kruskal, tô màu tham lam. Để so sánh hai thuật toán cho cùng một nhiệm vụ, ta cần một thước đo chi phí của chúng không phụ thuộc vào máy tính hay vào ngôn ngữ lập trình. Mục này thiết lập một thước đo như vậy.
+Một thuật toán là một danh sách hữu hạn các chỉ thị biến một đầu vào thành một đầu ra. Để so sánh hai thuật toán cho cùng một nhiệm vụ, ta cần một thước đo chi phí của chúng không phụ thuộc vào máy tính hay vào ngôn ngữ lập trình.
 
 ## Các bước
 
@@ -34,7 +34,7 @@ Tìm kiếm theo chiều rộng (@alg:bfs) trên một đồ thị có $n$ đỉ
 
 ## Tìm kiếm nhị phân
 
-Nếu danh sách đã được sắp xếp, ta có thể làm tốt hơn nhiều so với tìm kiếm tuyến tính. So sánh $x$ với phần tử ở giữa. Nếu $x$ lớn hơn, thì $x$ chỉ có thể nằm ở nửa bên phải, và ngược lại thì chỉ ở nửa bên trái. Một phép so sánh chia đôi phần danh sách còn phải tìm.
+Nếu danh sách đã được sắp xếp, ta có thể làm tốt hơn nhiều so với tìm kiếm tuyến tính. So sánh $x$ với phần tử ở giữa. Nếu $x$ lớn hơn, thì $x$ chỉ có thể nằm ở nửa bên phải, và ngược lại thì chỉ ở nửa bên trái.
 
 ::: algorithm alg:binary-search (Tìm kiếm nhị phân)
 Đầu vào: các số $a_0 \le a_1 \le \dots \le a_{n-1}$ và một số $x$.
@@ -95,12 +95,12 @@ Bây giờ ta đếm số vòng. Gọi $L = \mathit{hi} - \mathit{lo}$ là độ
 Với một danh sách đã sắp xếp gồm một triệu cái tên, tìm kiếm nhị phân cần nhiều nhất $\lfloor \log_2 10^6 \rfloor + 1 = 20$ phép so sánh, còn tìm kiếm tuyến tính có thể cần một triệu. Trong @exr:asy-binary-cost, bạn chỉ ra rằng một số lần tìm kiếm cần đủ cả $\lfloor \log_2 n \rfloor + 1$ vòng.
 
 ::: pitfall pit:asy-mid-overflow (Tính phần tử ở giữa)
-Dòng 3 tính $\mathit{lo} + \lfloor (\mathit{hi} - \mathit{lo})/2 \rfloor$ chứ không phải $\lfloor (\mathit{lo} + \mathit{hi})/2 \rfloor$. Trong toán học, hai biểu thức này bằng nhau. Trong một chương trình với các số nguyên có kích thước cố định, tổng $\mathit{lo} + \mathit{hi}$ có thể vượt quá số nguyên lớn nhất khi danh sách dài, còn $\mathit{hi} - \mathit{lo}$ thì không. Lỗi này đã tồn tại trong các thư viện được dùng rộng rãi suốt nhiều năm.
+Dòng 3 tính $\mathit{lo} + \lfloor (\mathit{hi} - \mathit{lo})/2 \rfloor$ chứ không phải $\lfloor (\mathit{lo} + \mathit{hi})/2 \rfloor$. Trong toán học, hai biểu thức này bằng nhau. Trong một chương trình với các số nguyên có kích thước cố định, tổng $\mathit{lo} + \mathit{hi}$ có thể vượt quá số nguyên lớn nhất khi danh sách dài, còn $\mathit{hi} - \mathit{lo}$ thì không.
 :::
 
 ## Bước và giây
 
-Một số đếm các bước dự đoán thời gian tăng như thế nào, nhưng không dự đoán bản thân thời gian. Thừa số hằng giữa số bước và số giây phụ thuộc vào máy, vào trình biên dịch và vào bộ nhớ. Mục 4 đo thời gian chạy của hai chương trình Go và so sánh các số đo với các số đếm. Với các đầu vào lớn, tốc độ tăng của số đếm quyết định thuật toán nào nhanh hơn, và các Mục 2 và 3 đưa ra các công cụ để so sánh tốc độ tăng.
+Một số đếm các bước dự đoán thời gian tăng như thế nào, nhưng không dự đoán bản thân thời gian. Mục 4 đo thời gian chạy của hai chương trình Go và so sánh các số đo với các số đếm. Với các đầu vào lớn, tốc độ tăng của số đếm quyết định thuật toán nào nhanh hơn, và các Mục 2 và 3 đưa ra các công cụ để so sánh tốc độ tăng.
 
 ::: check chk:asy-cost
 1. Tìm kiếm tuyến tính thực hiện bao nhiêu phép so sánh trong trường hợp tốt nhất? Trong trường hợp xấu nhất khi $x$ có trong danh sách?

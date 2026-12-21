@@ -1,0 +1,12 @@
+key: luczak1991
+type: article
+authors: [Tomasz Łuczak]
+title: A note on the sharp concentration of the chromatic number of random graphs
+journal: Combinatorica
+volume: 11
+number: 3
+year: 1991
+pages: 295-297
+doi: 10.1007/BF01205080
+open: false
+note: Shows that for p = n^(-alpha) with alpha > 5/6 the chromatic number of G(n, p) takes one of two values with high probability.

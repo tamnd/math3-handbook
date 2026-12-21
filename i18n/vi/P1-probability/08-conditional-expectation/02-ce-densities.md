@@ -1,7 +1,7 @@
 ---
 title: Mật độ có điều kiện
 source: content/P1-probability/08-conditional-expectation/02-ce-densities.md
-source_hash: "77d9841b"
+source_hash: "59178c5a"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Thương của một số không âm cho một số dương là không âm, và 
 
 Các công thức của Mục 1 đúng với tích phân thay cho tổng. Quy tắc nhân là $f_{X,Y}(x, y) = f_X(x) \, f_{Y \mid X}(y \mid x)$. Lấy tích phân theo $x$ để được công thức xác suất toàn phần cho mật độ,
 $$ f_Y(y) = \int_{-\infty}^{\infty} f_{Y \mid X}(y \mid x) \, f_X(x) \, dx , $$
-và chia để được công thức Bayes, $f_{X \mid Y}(x \mid y) = f_{Y \mid X}(y \mid x) \, f_X(x) / f_Y(y)$ với $f_Y(y) > 0$. Một lần nữa, một mô hình thường cho $f_X$ và $f_{Y \mid X}$ trước, và quy tắc nhân dựng nên mật độ đồng thời.
+và chia để được công thức Bayes, $f_{X \mid Y}(x \mid y) = f_{Y \mid X}(y \mid x) \, f_X(x) / f_Y(y)$ với $f_Y(y) > 0$.
 
 ::: example ex:ce-density-examples (Các mật độ có điều kiện)
 1. Hai chiếc xe buýt: $f_X(x) = e^{-x}$ với $x > 0$ và $f_{Y \mid X}(y \mid x) = e^{-(y - x)}$ với $y > x$. Theo chiều ngược lại, $f_Y(y) = \int_0^y e^{-y} \, dx = y e^{-y}$ với $y > 0$, nên $f_{X \mid Y}(x \mid y) = \frac{e^{-y}}{y e^{-y}} = \frac1y$ với $0 < x < y$. Khi biết chiếc xe buýt thứ hai đến vào thời điểm $y$, chiếc thứ nhất đã đến vào một thời điểm đều trong $(0, y)$.
@@ -55,7 +55,7 @@ và chia để được công thức Bayes, $f_{X \mid Y}(x \mid y) = f_{Y \mid 
 
 ## Cặp hỗn hợp và công thức Bayes
 
-Biến mà ta lấy điều kiện theo có thể liên tục trong khi biến kia rời rạc, và cùng các quy tắc vẫn đúng với một tổng ở một phía và một tích phân ở phía kia. Đây là một trường hợp kinh điển. Một đồng xu có xác suất mặt ngửa $P$ chưa biết, và ta mô hình hóa sự không biết của mình bằng một $P$ đều trên $(0, 1)$. Khi biết $P = p$, ta tung đồng xu $n$ lần, và số lần mặt ngửa $K$ có phân phối nhị thức với $n$ phép thử và xác suất $p$. Giả sử cả $n$ lần tung đều ra mặt ngửa. Theo công thức xác suất toàn phần,
+Biến mà ta lấy điều kiện theo có thể liên tục trong khi biến kia rời rạc, và cùng các quy tắc vẫn đúng với một tổng ở một phía và một tích phân ở phía kia. Một đồng xu có xác suất mặt ngửa $P$ chưa biết, và ta mô hình hóa sự không biết của mình bằng một $P$ đều trên $(0, 1)$. Khi biết $P = p$, ta tung đồng xu $n$ lần, và số lần mặt ngửa $K$ có phân phối nhị thức với $n$ phép thử và xác suất $p$. Giả sử cả $n$ lần tung đều ra mặt ngửa. Theo công thức xác suất toàn phần,
 $$ \mathbb{P}(K = n) = \int_0^1 p^n \, dp = \frac{1}{n + 1} , $$
 và theo công thức Bayes, mật độ có điều kiện của $P$ khi biết $K = n$ là $p^n \cdot 1 / \frac{1}{n+1} = (n + 1) p^n$ trên $(0, 1)$. Lần tung tiếp theo ra mặt ngửa với xác suất có điều kiện
 $$ \int_0^1 p \, (n + 1) p^n \, dp = \frac{n + 1}{n + 2} . $$

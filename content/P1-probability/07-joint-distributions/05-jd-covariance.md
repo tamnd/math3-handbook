@@ -6,7 +6,7 @@ Roll two dice. Let $X$ be the red number and $S$ the sum of both numbers. When $
 
 ## The expectation of a product
 
-Chapter 4 promised the rule $\mathbb{E}[XY] = \mathbb{E}[X] \, \mathbb{E}[Y]$ for independent variables. We prove it now with part 1 of @thm:exp-general-agrees.
+Chapter 4 promised the rule $\mathbb{E}[XY] = \mathbb{E}[X] \, \mathbb{E}[Y]$ for independent variables.
 
 ::: theorem thm:expectation-product-independent (Expectation of a product of independent variables)
 Let $X$ and $Y$ be independent and integrable. Then $XY$ is integrable, and
@@ -31,7 +31,7 @@ With @prop:jd-functions-independent, also $\mathbb{E}[g(X) h(Y)] = \mathbb{E}[g(
 
 ## Covariance
 
-The difference $\mathbb{E}[XY] - \mathbb{E}[X] \, \mathbb{E}[Y]$ measures how far $X$ and $Y$ are from this rule. It is 0 for independent variables.
+The difference $\mathbb{E}[XY] - \mathbb{E}[X] \, \mathbb{E}[Y]$ measures how far $X$ and $Y$ are from this rule.
 
 ::: definition def:covariance (Covariance)
 Let $X$ and $Y$ have finite second moments, $\mathbb{E}[X^2] < \infty$ and $\mathbb{E}[Y^2] < \infty$. The **covariance** of $X$ and $Y$ is
@@ -71,8 +71,6 @@ By part 2 and part 3 of @prop:jd-covariance-rules, applied in each of the two pl
 $$ \operatorname{Var}\Big( \sum_i X_i \Big) = \operatorname{Cov}\Big( \sum_i X_i, \sum_j X_j \Big) = \sum_{i} \sum_{j} \operatorname{Cov}(X_i, X_j) . $$
 The terms with $i = j$ are the variances. The terms with $i \ne j$ come in pairs, $\operatorname{Cov}(X_i, X_j) = \operatorname{Cov}(X_j, X_i)$. Independent variables are uncorrelated by part 4 of @prop:jd-covariance-rules.
 :::
-
-For two variables: $\operatorname{Var}(X + Y) = \operatorname{Var}(X) + \operatorname{Var}(Y) + 2 \operatorname{Cov}(X, Y)$. The variance of a sum depends on the joint law only through the covariance.
 
 ::: example ex:jd-negative-binomial-variance (The variance of the negative binomial law)
 Let $N_r$ be the trial of the $r$-th success in independent trials with the success probability $p$, so that $N_r \sim \operatorname{NegBin}(r, p)$. By @ex:jd-geometric-gaps, $N_r = G_1 + \cdots + G_r$ with independent $G_i \sim \operatorname{Geom}(p)$, and each has the variance $(1 - p)/p^2$ (@prop:dl-geometric-mean-variance). By @thm:variance-of-sum,
@@ -117,7 +115,7 @@ Let $X$ and $Y$ have finite second moments and positive variances. Then $-1 \le 
 Apply @thm:cauchy-schwarz-expectation to $X' = X - \mathbb{E}[X]$ and $Y' = Y - \mathbb{E}[Y]$. It gives $\operatorname{Cov}(X, Y)^2 \le \operatorname{Var}(X) \operatorname{Var}(Y)$, so $\rho^2 \le 1$. If $|\rho| = 1$, there is equality, so $Y' = t X'$ with the probability 1 for some $t$ (here $b \ne 0$ in the theorem, since $\operatorname{Var}(Y) > 0$). Then $Y = tX + (\mathbb{E}[Y] - t\,\mathbb{E}[X])$, and $\operatorname{Cov}(X, Y) = t \operatorname{Var}(X)$ has the sign of $t$. Conversely, if $Y = aX + b$, then $\operatorname{Cov}(X, Y) = a \operatorname{Var}(X)$ and $\operatorname{Var}(Y) = a^2 \operatorname{Var}(X)$, so $\rho = a / |a|$.
 :::
 
-For the die and the sum, $\operatorname{Var}(S) = 2 \cdot \frac{35}{12}$ and $\rho(X, S) = \frac{35/12}{\sqrt{35/12 \cdot 35/6}} = \frac{1}{\sqrt2} \approx 0.71$. @fig:jd-correlation-gallery shows clouds of points with several correlations. The correlation measures how close the cloud is to a line. It does not measure the slope of the line.
+For the die and the sum, $\operatorname{Var}(S) = 2 \cdot \frac{35}{12}$ and $\rho(X, S) = \frac{35/12}{\sqrt{35/12 \cdot 35/6}} = \frac{1}{\sqrt2} \approx 0.71$. @fig:jd-correlation-gallery shows clouds of points with several correlations. The correlation measures how close the cloud is to a line, not the slope of the line.
 
 ::: figure fig:jd-correlation-gallery {fig=p1-correlation-gallery width=1}
 200 simulated pairs from bivariate normal laws (@sec:jd-bivariate-normal) with the correlations $-0.9$, $-0.5$, $0$, $0.5$ and $0.9$. The closer $|\rho|$ is to 1, the closer the cloud is to a line. The sign gives the direction of the line.

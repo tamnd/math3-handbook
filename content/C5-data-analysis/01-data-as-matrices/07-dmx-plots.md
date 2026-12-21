@@ -2,7 +2,7 @@
 title: Looking at data
 ---
 
-Before we fit a model, we look at the data. A plot shows clusters, outliers, curves and coding errors that a summary number hides. J. W. Tukey made this looking into a method of its own, exploratory data analysis [@tukey1977]. A screen has two dimensions, so each plot of a table with $p > 2$ columns shows only part of it. This section gives three plots that show more than one pair of columns at once.
+Before we fit a model, we look at the data. A plot shows clusters, outliers, curves and coding errors that a summary number hides. J. W. Tukey made this looking into a method of its own, exploratory data analysis [@tukey1977]. A screen has two dimensions, so each plot of a table with $p > 2$ columns shows only part of it.
 
 ## The scatterplot matrix
 
@@ -36,9 +36,9 @@ Six pairs have $\lvert r \rvert > 0.5$. The fixed acidity correlates with the ci
 
 ## A plot is a projection
 
-Each panel of a scatterplot matrix is a projection of the $n$ points of $\mathbb{R}^p$ onto a coordinate plane. A projection maps distinct points to the same place, and two items far apart in $\mathbb{R}^p$ can lie on top of each other in every panel. Clusters can hide in this way. No plane shows everything when $p > 2$, but some planes show more than others. Chapter 3 chooses the plane that keeps the most variance, the span of the first two principal directions (@thm:best-subspace). @sec:dmx-scaling showed that its answer depends on the scaling of the columns.
+Each panel of a scatterplot matrix is a projection of the $n$ points of $\mathbb{R}^p$ onto a coordinate plane. A projection maps distinct points to the same place, and two items far apart in $\mathbb{R}^p$ can lie on top of each other in every panel. Clusters can hide in this way. No plane shows everything when $p > 2$, but some planes show more than others. Chapter 3 chooses the plane that keeps the most variance, the span of the first two principal directions (@thm:best-subspace).
 
-This chapter has left out much. Tukey's book gives the stem and leaf display, the box plot and many ways to re-express a column. Robust estimates of a whole covariance matrix, as the minimum covariance determinant, protect the Mahalanobis distance against outliers. Multiple imputation fills each hole several times and so accounts for the uncertainty of the fill. Data that comes as a graph, as the karate club, needs other tools, and Chapter 9 gives them.
+This chapter has left out much. Robust estimates of a whole covariance matrix, as the minimum covariance determinant, protect the Mahalanobis distance against outliers. Multiple imputation fills each hole several times and so accounts for the uncertainty of the fill. Data that comes as a graph, as the karate club, needs other tools, and Chapter 9 gives them.
 
 ::: check chk:dmx-plots
 1. How many panels below the diagonal does a scatterplot matrix of 6 columns have?

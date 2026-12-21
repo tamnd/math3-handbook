@@ -46,7 +46,7 @@ def inversion(c):
     c.circle((0, 1.6), 0.3, color="ink", width=0.8)
     c.circle((IMC.real, IMC.imag), IMR, color="ink", width=0.8, dash="dashed")
     c.helper((0, 0), (P1.real, P1.imag))
-    c.point((0, 0), "O", pos="below left")
+    c.point((0, 0), "O", pos="below left", halo=True)
     c.point((P.real, P.imag), "P", pos="above left")
     c.point((P1.real, P1.imag), "P'", pos="left")
     c.point((2, 0), "2", pos="right")

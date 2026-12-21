@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.74pt" height="131.45pt" viewBox="0 0 377.74 131.45">
 <!-- figure g2-sph-reflections from figs/G2/g2-sph-reflections.py, function reflections; fig:sph-reflections -->
-<metadata id="m3-figure">{"name": "g2-sph-reflections", "source": "figs/G2/g2-sph-reflections.py", "function": "reflections", "labels": ["fig:sph-reflections"], "sha256": "761061b9c3c5731ef3b0959f44c7d8475c4c92e5e882d71690669f74b29ca6ce", "alt": "Three panels, each a sphere with a shaded triangle XYZ. Left: a second triangle, the image of XYZ under an isometry f, and a great circle, the mirror sigma 1, that swaps f of X and X. Middle: the image of that triangle under sigma 1 has the corner X in common with XYZ, and a second mirror through X swaps its next corner with Y. Right: the triangle now shares the side XY with XYZ and is its mirror image in the great circle through X and Y, which is the third mirror."}</metadata>
+<metadata id="m3-figure">{"name": "g2-sph-reflections", "source": "figs/G2/g2-sph-reflections.py", "function": "reflections", "labels": ["fig:sph-reflections"], "sha256": "c733da01555fdff1ec5f763fc391bf74920d501825f5823ed15963cfc7754344", "alt": "Three panels, each a sphere with a shaded triangle XYZ. Left: a second triangle, the image of XYZ under an isometry f, and a great circle, the mirror sigma 1, that swaps f of X and X. Middle: the image of that triangle under sigma 1 has the corner X in common with XYZ, and a second mirror through X swaps its next corner with Y. Right: the triangle now shares the side XY with XYZ and is its mirror image in the great circle through X and Y, which is the third mirror."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -119,6 +119,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="229.942" y="101.763"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 183.79 27.31 L 175.93 27.31 C 175.39 27.31 174.94 27.76 174.94 28.3 L 174.94 35.09 C 174.94 35.64 175.39 36.08 175.93 36.08 L 183.79 36.08 C 184.34 36.08 184.79 35.64 184.79 35.09 L 184.79 28.3 C 184.79 27.76 184.34 27.31 183.79 27.31 Z M 183.79 27.31 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="176.43" y="34.578"/>
 </g>

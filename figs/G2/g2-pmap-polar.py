@@ -31,4 +31,4 @@ def polar(c):
     c.point((0, 0), "O", pos="below")
     c.point(P, "P", pos="right")
     c.point(T1, "T_1", pos="above right")
-    c.point(T2, "T_2", pos="left")
+    c.point(T2, "T_2", pos="left", halo=True)

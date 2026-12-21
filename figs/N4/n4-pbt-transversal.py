@@ -47,8 +47,8 @@ def transversal(a, b):
     for s in SS:
         p = Z + s * V
         a.arrow(tuple(p), tuple(p + 0.28 * F(p) / np.linalg.norm(F(p))), color="ink", width=style.VECTOR)
-    a.point(tuple(Z), "z", pos="above left", color="ink", r=1.8)
-    a.label(tuple(ends[1]), "L", pos="above", color="accent", size="footnotesize")
+    a.point(tuple(Z), "z", pos="above left", color="ink", r=1.8, halo=True)
+    a.label(tuple(ends[1]), "L", pos="above", color="accent", size="footnotesize", halo=True)
 
     box = (-2.4, 2.4, -2.4, 2.4)
     frame(b, *box)

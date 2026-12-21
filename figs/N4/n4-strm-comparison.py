@@ -35,7 +35,7 @@ H_IN = 1.9
 def comparison(c):
     c.view(-0.5, 6.9, -1.4, 1.45)
     c.axes(0, 6.7, -1.25, 1.3, xlabel="t", ylabel="y", xticks=[math.pi, 2 * math.pi], xticklabels=[r"\pi", r"2\pi"],
-           yticks=[-1, 1], over=0.3)
+           yticks=[-1, 1], over=0.3, halo=True)
     c.path([(float(t), math.sin(t)) for t in TS], color="series1", width=style.CURVE)
     c.path([(float(t), math.sin(2 * t)) for t in TS], color="series2", width=style.VECTOR, dash="dashed")
     for z in Z1:

@@ -2,7 +2,7 @@
 title: Differential forms on manifolds
 ---
 
-A $1$-form on a manifold is a covector field, as in Chapter 7. Panel (a) of @fig:dfm-opening draws the differential $df$ of a function on the plane as the stack of its level lines. The value $(df)_p(v)$ counts the lines that $v$ crosses. A $2$-form puts an alternating $2$-tensor on each tangent space. Panel (b) draws one on $S^2$ as a field of small squares, each with a sense of turning. This section makes the picture precise.
+A $1$-form on a manifold is a covector field, as in Chapter 7. Panel (a) of @fig:dfm-opening draws the differential $df$ of a function on the plane as the stack of its level lines. A $2$-form puts an alternating $2$-tensor on each tangent space. Panel (b) draws one on $S^2$ as a field of small squares, each with a sense of turning.
 
 ## The bundle of alternating tensors
 
@@ -46,7 +46,7 @@ The area form of $S^2$ in two charts. (a) The cell $\pi/3 \le \varphi \le \pi/2$
 
 In the stereographic chart $(u, v) = \varphi_N(x, y, z)$ of @eq:smf-stereographic the same form is
 $$ \omega = -\frac{4}{(1 + u^2 + v^2)^2} \, du \wedge dv , $$ {#eq:dfm-area-stereo}
-which @ex:dfm-stereo-pullback proves. The density $4/(1 + u^2 + v^2)^2$ is large near the origin, the image of the south pole, and small far out, where the chart squeezes the region near the north pole. The sign is $-$: seen from outside the sphere, the chart turns clockwise.
+which @ex:dfm-stereo-pullback proves. The sign is $-$: seen from outside the sphere, the chart turns clockwise.
 
 ## Forms on the torus
 

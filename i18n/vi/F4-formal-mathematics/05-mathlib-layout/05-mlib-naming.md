@@ -1,12 +1,12 @@
 ---
 title: Các quy ước đặt tên
 source: content/F4-formal-mathematics/05-mathlib-layout/05-mlib-naming.md
-source_hash: "94b3ca29"
+source_hash: "6077d163"
 translator: agent
 reviewed_by: ""
 ---
 
-Không ai học thuộc được tên của 270 000 định lý. Nhưng trong Mathlib, tên của một định lý được tạo ra từ phát biểu của nó theo các quy tắc cố định, nên bạn thường đoán được một tên mà bạn chưa từng thấy, và đọc ra một phát biểu từ một tên. Các quy tắc này là các quy ước đặt tên.
+Trong Mathlib, tên của một định lý được tạo ra từ phát biểu của nó theo các quy tắc cố định, nên bạn thường đoán được một tên mà bạn chưa từng thấy, và đọc ra một phát biểu từ một tên.
 
 ::: definition def:mlib-naming-convention (Quy ước đặt tên) {lean="none: a rule for writers and reviewers, not a declaration"}
 Các **quy ước đặt tên** của Mathlib là các quy tắc cho một khai báo tên của nó từ loại và phát biểu của nó. Một định lý nhận một tên dạng `snake_case` gồm các từ cho các ký hiệu trong kết luận của nó, đọc từ trái sang phải, tiếp theo là `_of_` và các từ cho các giả thiết của nó.
@@ -23,7 +23,7 @@ Kiểu chữ hoa thường của một tên cho biết khai báo là loại gì.
 
 ## Ký hiệu thành từ
 
-Trong tên của một định lý, mỗi ký hiệu của phát biểu trở thành một từ. Bảng cho các từ thường gặp.
+Bảng cho các từ ứng với các ký hiệu thường gặp.
 
 | Ký hiệu | Từ | Ký hiệu | Từ | Ký hiệu | Từ |
 | --- | --- | --- | --- | --- | --- |

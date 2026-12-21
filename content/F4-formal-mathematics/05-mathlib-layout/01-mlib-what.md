@@ -2,7 +2,7 @@
 title: What Mathlib is
 ---
 
-A proof assistant without a library can check proofs, but each user must first define the real numbers, prove the laws of arithmetic, and build linear algebra from the start. A library does this work once, for all users.
+A proof assistant without a library can check proofs, but each user must first define the real numbers and build linear algebra from the start. A library does this work once, for all users.
 
 **Mathlib** is the library of mathematics of Lean 4. It is one repository on GitHub, written and reviewed by a community of volunteers, and it holds definitions, theorems with their proofs, and tactics. The project math3-lean of this book depends on Mathlib at a fixed version, the pin: tag `v4.36.0`, commit `fc4f59e5` of 2026-11-16. Each number in this chapter was counted at the pin.
 
@@ -52,7 +52,7 @@ One library has a cost and a benefit. The cost: each change must keep all 8712 f
 
 ## How a change gets in
 
-A change to Mathlib follows the path of @fig:mlib-review. The author works on a branch and opens a pull request on GitHub. A program of continuous integration, CI, builds the whole library with the change, runs the linters of Section 5.6, and runs the tests. Reviewers comment, and the author changes the branch until they agree. A maintainer then approves the change. In 2025 Mathlib had about 30 maintainers, each for some areas, and a reviewer who is not a maintainer can write "maintainer merge" to ask one to look [@baanen2025]. The last step is a bot, bors, which builds the change again on top of the current master branch and merges it only if the build succeeds.
+A change to Mathlib follows the path of @fig:mlib-review. The author works on a branch and opens a pull request on GitHub. A program of continuous integration, CI, builds the whole library with the change, runs the linters of Section 5.6, and runs the tests. Reviewers comment, and the author changes the branch until they agree. A maintainer then approves the change. In 2025 Mathlib had about 30 maintainers, each for some areas [@baanen2025]. The last step is a bot, bors, which builds the change again on top of the current master branch and merges it only if the build succeeds.
 
 ::: figure fig:mlib-review {fig=f4-mlib-review width=1.0}
 The path of a change to Mathlib. CI builds the library and runs the linters and tests on each version of the pull request. A request for changes sends the author back to the branch. After a maintainer approves, the bot bors builds the change on top of master once more, and merges it.
@@ -62,7 +62,7 @@ The paper of 2025 counts about 1500 open pull requests at a time [@baanen2025]. 
 
 ## The pin
 
-Mathlib changes each day, and a lemma that you use today can get a new name next month. A project therefore fixes one version, as math3-lean does with its pin, and moves to a new one when it chooses. The listings of this book compile at the pin. With a later version, most still compile, and the others fail with a message that names the change (Section 5.6).
+Mathlib changes each day, so a project fixes one version, as math3-lean does with its pin, and moves to a new one when it chooses. The listings of this book compile at the pin. With a later version, most still compile, and the others fail with a message that names the change (Section 5.6).
 
 ::: check chk:mlib-what
 1. Why does the program of this section skip the names for which `isInternalDetail` is true?

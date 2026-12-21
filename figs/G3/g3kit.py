@@ -141,9 +141,11 @@ class Scene:
     def depth(self, p):
         return float(self.cam.depth(np.asarray(p, float)))
 
-    def surface(self, P, color="accent", edge="muted", width=0.1, k=(0.35, 0.9), skip=None, opacity=None):
+    def surface(self, P, color="accent", edge="muted", width=0.1, k=(0.35, 0.9), skip=None, opacity=None, cull=0):
         """The quadrilaterals of the grid P (shape (m, n, 3)). skip(i, j) True leaves out a face. opacity below 1
-        lets the faces behind show through."""
+        lets the faces behind show through. cull = 1 (or -1) leaves out the faces whose normal
+        (q2 - q0) x (q3 - q1) (or its negative) points away from the eye: on a closed surface seen from outside, with
+        that normal pointing out, they are hidden in any case."""
         from mhb.figlib.tikz import tint
         m, n = P.shape[0] - 1, P.shape[1] - 1
         for i in range(m):
@@ -152,6 +154,8 @@ class Scene:
                     continue
                 q = np.array([P[i, j], P[i + 1, j], P[i + 1, j + 1], P[i, j + 1]])
                 nn = np.cross(q[2] - q[0], q[3] - q[1])
+                if cull and cull * (nn @ self.cam.eye) < 0:
+                    continue
                 ln = np.linalg.norm(nn)
                 s = abs(nn @ self.light) / ln if ln > 0 else 0.5
                 fill = tint(color, k[1] - (k[1] - k[0]) * s)
@@ -162,6 +166,17 @@ class Scene:
         pts = np.asarray(pts, float)
         for a, b in zip(pts[:-1], pts[1:]):
             self.items.append((self.depth((a + b) / 2) + bias, "path", ([a, b], style)))
+
+    def curve_front(self, pts, normals, bias=0.03, margin=0.0, **style):
+        """The pieces of a curve on a closed surface drawn with cull, where the outer unit normal at both ends of the
+        piece points toward the eye (n . eye > -margin). The other pieces are hidden by the surface, and the culled
+        faces cannot hide them. A small margin keeps the pieces just past the outline, so that a curve along the
+        outline does not break up."""
+        pts = np.asarray(pts, float)
+        ok = [float(np.asarray(nv, float) @ self.cam.eye) > -margin for nv in normals]
+        for a, b, oa, ob in zip(pts[:-1], pts[1:], ok[:-1], ok[1:]):
+            if oa and ob:
+                self.items.append((self.depth((a + b) / 2) + bias, "path", ([a, b], style)))
 
     def arrow(self, p, q, bias=0.05, **style):
         p, q = np.asarray(p, float), np.asarray(q, float)

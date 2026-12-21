@@ -85,7 +85,7 @@ def reflections(a, b, c):
     tri(b, T1, False)
     mirror(b, T1[1] - Y, r"\sigma_2", _on(unit(T1[1] - Y)))
     for p, s, w in zip(T, "XYZ", ("above", "above", "right")):
-        V.point(b, p, s, pos=w)
+        V.point(b, p, s, pos=w, halo=s == "X")
 
     tri(c, T, True)
     tri(c, T2, False)

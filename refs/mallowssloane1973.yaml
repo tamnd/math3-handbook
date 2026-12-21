@@ -1,0 +1,12 @@
+key: mallowssloane1973
+type: article
+authors: [Colin L. Mallows, Neil J. A. Sloane]
+title: An upper bound for self-dual codes
+journal: Information and Control
+volume: 22
+number: 2
+year: 1973
+pages: 188-200
+doi: 10.1016/s0019-9958(73)90273-8
+open: false
+note: "Proves the upper bound 4⌊n/24⌋ + 4 on the minimum distance of a binary self-dual code with all weights divisible by 4, with the invariant theory of weight enumerators."

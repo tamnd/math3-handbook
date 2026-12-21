@@ -3,7 +3,7 @@ title: Formal Mathematics
 slug: formal-mathematics
 level: undergraduate
 year: 2
-budget: 350
+budget: 367
 prerequisites: [F1, A1]
 lean_lib: F4
 chapters:

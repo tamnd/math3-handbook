@@ -11,7 +11,7 @@ The **nullcline** of $x'$ for the system @eq:phpl-system is the set $\{ f = 0 \}
 ::: lean def:phpl-nullcline
 :::
 
-The equilibria are the points where the two nullclines meet. On the nullcline of $x'$ the field $(0, g)$ is vertical, and on the nullcline of $y'$ it is horizontal. Chapter 1 used the same idea for one equation, where the isocline of slope $0$ is the curve on which solutions are flat.
+The equilibria are the points where the two nullclines meet. On the nullcline of $x'$ the field $(0, g)$ is vertical, and on the nullcline of $y'$ it is horizontal.
 
 Let $U$ be the set of the points of $W$ that lie on neither nullcline. It is open, and on each connected component $R$ of $U$ the functions $f$ and $g$ have no zero. By the intermediate value theorem along paths in $R$, each of them keeps one sign on $R$. So in $R$ the field points into one open quadrant: to the upper right where $f > 0$ and $g > 0$, to the upper left where $f < 0$ and $g > 0$, and so on. Along each orbit in $R$ both coordinates are monotone.
 
@@ -45,7 +45,7 @@ An orbit in the lower region moves to the upper right. It enters $L$ or the righ
 The nullclines $x + 2y = 3$ of $x'$ (dashed) and $x + y = 2$ of $y'$ (dotted) for the competing species @eq:phpl-competition, with arrows for the direction of the field in each of the four regions. Grey orbits run to the nodes $(3, 0)$ and $(0, 2)$. The separatrices into the saddle $(1, 1)$ (accent) divide the quadrant between them.
 :::
 
-The analysis used no numbers beyond the equilibria and the signs. It does not say how fast the orbits move or where the separatrix lies exactly. A program finds the separatrix, as in @pit:phpl-grid-misses.
+The signs do not say how fast the orbits move or where the separatrix lies exactly. A program finds the separatrix, as in @pit:phpl-grid-misses.
 
 ::: check chk:phpl-nullclines
 1. Find the nullclines of $x' = y - x^2$, $y' = x - 2$ and their point of intersection.

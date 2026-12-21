@@ -49,7 +49,7 @@ The topics below appear in more than one volume. Their homes are fixed now so th
 | p-adic numbers | T2 | T5 recalls them and builds local fields |
 | Group cohomology and Galois cohomology of a profinite group | A10 (chapter 6) | T6 adds the cohomology of local and global fields and Tate duality; A11 and G19 recall A10 |
 | Hodge decomposition | G6 (surfaces) | G15 (compact Kähler manifolds) with `generalizes` |
-| Brownian motion | P4 | P6 recalls it |
+| Brownian motion | P3 | P4 constructs it in general and proves the strong Markov property; P6 recalls it |
 | Elliptic curve | T4 | T10, T12 and C9 recall it; G7 meets plane cubics as examples without the group law |
 | Geometric Satake equivalence | A12 | X4 recalls it |
 | Bun_G of a curve | G23 | X4 recalls it |

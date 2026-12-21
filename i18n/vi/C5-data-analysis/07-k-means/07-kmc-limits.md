@@ -1,7 +1,7 @@
 ---
 title: "Những gì phân cụm không làm được"
 source: content/C5-data-analysis/07-k-means/07-kmc-limits.md
-source_hash: "630de854"
+source_hash: "0ff733cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Thiên lệch của k-means suy ra từ @prop:kmc-voronoi. Một phân hoạch t
 Hai vành, mỗi vành 150 điểm, bán kính 1 và 3, với nhiễu chuẩn độ lệch chuẩn 0.1 theo bán kính. Trái: k-means với $k = 2$ (tốt nhất trong 20 lần chạy) chia mặt phẳng thành nửa trái và nửa phải, và hai tâm của nó là các chấm lớn. Chỉ số Rand hiệu chỉnh so với các vành là $-0.0012$. Phải: liên kết đơn cắt ở hai cụm tìm ra hai vành, với chỉ số 1.
 :::
 
-Đây không phải là một thất bại của phép tìm kiếm. Hai nửa có $W = 1005.77$, và hai vành có $W$ lớn hơn, vì vành ngoài có độ phân tán lớn quanh trung bình của nó. Vậy chính bài toán k-means ưa hai nửa hơn. Liên kết đơn tìm ra các vành, vì cạnh dài nhất của cây khung nhỏ nhất, dài 1.4506, nối hai vành, và cạnh dài tiếp theo là 0.5145. Nhưng liên kết đơn sẽ thất bại với hai vành được nối bởi vài điểm, do hiện tượng xâu chuỗi của @sec:kmc-hierarchical. Phép kiểm thử `TestRings` kiểm tra các số này.
+Đây không phải là một thất bại của phép tìm kiếm. Hai nửa có $W = 1005.77$, và hai vành có $W$ lớn hơn, vì vành ngoài có độ phân tán lớn quanh trung bình của nó. Vậy chính bài toán k-means ưa hai nửa hơn. Liên kết đơn tìm ra các vành, vì cạnh dài nhất của cây khung nhỏ nhất, dài 1.4506, nối hai vành, và cạnh dài tiếp theo là 0.5145. Nhưng liên kết đơn sẽ thất bại với hai vành được nối bởi vài điểm, do hiện tượng xâu chuỗi của @sec:kmc-hierarchical.
 
 Tổng bình phương có một thiên lệch thứ hai. Nó tính mỗi điểm như nhau, nên một nhóm lớn có độ phân tán lớn phải trả nhiều hơn hẳn một nhóm nhỏ và chặt. Khi các nhóm khác nhau nhiều về kích thước hay độ phân tán, k-means thường tách nhóm lớn và gộp nhóm nhỏ vào một phần của nó. Các nhóm thuôn dài thất bại theo cùng cách, như các dải của @fig:kmc-linkage đã cho thấy với liên kết Ward.
 

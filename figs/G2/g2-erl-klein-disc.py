@@ -76,7 +76,7 @@ def discs(a, b):
     # P sits in the gap between two of its lines, a little away from the point.
     for c, q in ((a, P), (b, poincare(P))):
         c.point(q)
-        c.label(q, "P", pos=150, gap=4.5)
+        c.label(q, "P", pos=150, gap=4.5, halo=True)
     mid = (L[0] + L[1]) / 2
     a.label(mid, "L", pos="above left")
     b.label(ARCS[3][40], "L", pos="above left")

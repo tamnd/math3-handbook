@@ -2,7 +2,7 @@
 title: LaSalle's invariance principle
 ---
 
-For the damped pendulum $x_1' = x_2$, $x_2' = -\sin x_1 - b x_2$ the energy has $\dot E = -b x_2^2$, which vanishes on the whole $x_1$ axis. So $E$ is not a strict Lyapunov function, and @thm:lyap-asymptotic does not apply. @fig:lyap-opening shows what happens all the same: the energy decreases with flat steps, at the moments when the solution crosses the $x_1$ axis. A solution cannot stay on the axis, since the field crosses it except at the equilibria. So the energy keeps falling, and the solution tends to $\mathbf{0}$. LaSalle's invariance principle turns this argument into a theorem: a solution tends to the part of the set $\dot V = 0$ where a whole orbit can stay.
+For the damped pendulum $x_1' = x_2$, $x_2' = -\sin x_1 - b x_2$ the energy has $\dot E = -b x_2^2$, which vanishes on the whole $x_1$ axis, so @thm:lyap-asymptotic does not apply. In @fig:lyap-opening the energy decreases all the same, with flat steps when the solution crosses the $x_1$ axis. A solution cannot stay on the axis, since the field crosses it except at the equilibria. So the energy keeps falling, and the solution tends to $\mathbf{0}$. LaSalle's invariance principle turns this argument into a theorem: a solution tends to the part of the set $\dot V = 0$ where a whole orbit can stay.
 
 ## Limit points of a solution
 

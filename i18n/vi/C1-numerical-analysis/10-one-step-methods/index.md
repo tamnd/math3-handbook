@@ -1,18 +1,18 @@
 ---
 title: "Phương pháp một bước cho phương trình vi phân thường: Euler và Runge-Kutta"
 source: content/C1-numerical-analysis/10-one-step-methods/index.md
-source_hash: "52e88955"
+source_hash: "49ce940b"
 translator: agent
 reviewed_by: ""
 ---
 
-Giải $y' = y$, $y(0) = 1$ đến $t = 1$ bằng ba phương pháp và nhiều cỡ bước, rồi so sánh với $e$. @fig:osm-opening cho thấy các sai số. Phương pháp Euler thu thêm một chữ số khi bước giảm 10 lần. Phương pháp Heun thu thêm hai chữ số, và phương pháp Runge-Kutta cổ điển thu thêm bốn. Với 1,024 bước, phương pháp Euler có sai số $1.3 \cdot 10^{-3}$, và phương pháp Runge-Kutta có sai số $2 \cdot 10^{-14}$, gần mức làm tròn. Mỗi bước Runge-Kutta tốn bốn lần tính vế phải, còn một bước Euler tốn một lần, nên sự khác biệt không nằm ở chi phí. Nó nằm ở bậc của phương pháp, chủ đề của chương này.
+Giải $y' = y$, $y(0) = 1$ đến $t = 1$ bằng ba phương pháp và nhiều cỡ bước, rồi so sánh với $e$. @fig:osm-opening cho thấy các sai số. Phương pháp Euler thu thêm một chữ số khi bước giảm 10 lần. Phương pháp Heun thu thêm hai chữ số, và phương pháp Runge-Kutta cổ điển thu thêm bốn. Mỗi bước Runge-Kutta tốn bốn lần tính vế phải, còn một bước Euler tốn một lần, nên sự khác biệt không nằm ở chi phí. Nó nằm ở bậc của phương pháp, chủ đề của chương này.
 
 ::: figure fig:osm-opening {fig=c1-osm-opening width=0.8}
 Sai số tại $t = 1$ của $y' = y$, $y(0) = 1$ theo bước $h = 2^{-1}, \dots, 2^{-12}$, trên các thang lôgarit: phương pháp Euler, phương pháp Heun và phương pháp Runge-Kutta cổ điển (RK4). Các đường có hệ số góc 1, 2 và 4. Với $h = 2^{-10}$, các sai số là $1.3 \cdot 10^{-3}$, $4.3 \cdot 10^{-7}$ và $2.0 \cdot 10^{-14}$.
 :::
 
-N1 đã giới thiệu phương pháp Euler và phương pháp Heun, và chứng minh rằng sai số của phương pháp Euler không vượt quá một hằng số nhân với $h$. Ở đây ta đặt các phương pháp này vào một khung chung. Một phương pháp một bước tính giá trị tiếp theo chỉ từ giá trị hiện tại. Ta định nghĩa sai số địa phương và bậc của nó, và chứng minh một lần cho mọi phương pháp rằng một phương pháp bậc $p$ có sai số toàn cục cỡ $h^{p}$. Sau đó ta dựng các phương pháp bậc cao: các phương pháp Taylor, vốn lấy đạo hàm của $f$, và các phương pháp Runge-Kutta, vốn tính $f$ tại nhiều điểm trong mỗi bước. Một cặp phương pháp Runge-Kutta tự ước lượng sai số của nó, và điều này cho phép chương trình tự chọn bước. Các phương pháp ẩn giải một phương trình ở mỗi bước; chúng mở đầu cho việc nghiên cứu các bài toán cứng ở Chương 12. Chương kết thúc với dáng điệu trên những khoảng thời gian dài, ở đó bậc không nói lên toàn bộ câu chuyện.
+N1 đã giới thiệu phương pháp Euler và phương pháp Heun, và chứng minh rằng sai số của phương pháp Euler không vượt quá một hằng số nhân với $h$. Ở đây ta đặt các phương pháp này vào một khung chung. Một phương pháp một bước tính giá trị tiếp theo chỉ từ giá trị hiện tại. Ta định nghĩa sai số địa phương và bậc của nó, và chứng minh một lần cho mọi phương pháp rằng một phương pháp bậc $p$ có sai số toàn cục cỡ $h^{p}$. Sau đó ta dựng các phương pháp bậc cao: các phương pháp Taylor, vốn lấy đạo hàm của $f$, và các phương pháp Runge-Kutta, vốn tính $f$ tại nhiều điểm trong mỗi bước. Các phương pháp ẩn giải một phương trình ở mỗi bước; chúng mở đầu cho việc nghiên cứu các bài toán cứng ở Chương 12.
 
 Các chương trình nằm trong `examples/C1/ode/`, và các chương trình vẽ hình nằm trong `figs/C1/`. Chương 11 tiếp tục với các phương pháp đa bước, vốn dùng nhiều giá trị trước đó.
 

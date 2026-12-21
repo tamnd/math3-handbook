@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.28pt" height="158.34pt" viewBox="0 0 302.28 158.34">
 <!-- figure n4-lvar-opening from figs/N4/n4-lvar-opening.py, function opening; fig:lvar-opening -->
-<metadata id="m3-figure">{"name": "n4-lvar-opening", "source": "figs/N4/n4-lvar-opening.py", "function": "opening", "labels": ["fig:lvar-opening"], "sha256": "90e590da8147d984481c2e41159202ebfd0023ba51e63b7962c7326d43bfcdf0", "alt": "A curve that oscillates about the time axis from 0 to 60. Its amplitude starts at 1 and grows steadily to about 12, inside a thin exponential envelope. A dashed cosine curve of amplitude 1 oscillates with the same frequency and does not grow."}</metadata>
+<metadata id="m3-figure">{"name": "n4-lvar-opening", "source": "figs/N4/n4-lvar-opening.py", "function": "opening", "labels": ["fig:lvar-opening"], "sha256": "fb9f11d95a2b7aa84f02a0150b7f06a83abaf0035263adf5aa6e53abf6927f4d", "alt": "A curve that oscillates about the time axis from 0 to 60. Its amplitude starts at 1 and grows steadily to about 12, inside a thin exponential envelope. A dashed cosine curve of amplitude 1 oscillates with the same frequency and does not grow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -69,36 +69,45 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 20.84 -108.34 L 23.81 -108.34 " transform="matrix(0.996, 0, 0, -0.996, -1.695, -1.197)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 20.84 -57.15 L 23.81 -57.15 " transform="matrix(0.996, 0, 0, -0.996, -1.695, -1.197)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 20.84 -31.55 L 23.81 -31.55 " transform="matrix(0.996, 0, 0, -0.996, -1.695, -1.197)"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 284.97 82.81 L 281.27 82.81 C 280.72 82.81 280.28 83.26 280.28 83.8 L 280.28 89.89 C 280.28 90.45 280.72 90.89 281.27 90.89 L 284.97 90.89 C 285.52 90.89 285.96 90.45 285.96 89.89 L 285.96 83.8 C 285.96 83.26 285.52 82.81 284.97 82.81 Z M 284.97 82.81 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="281.766" y="89.311"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 23.46 1.98 L 17.64 1.98 C 17.09 1.98 16.65 2.43 16.65 2.98 L 16.65 9.98 C 16.65 10.52 17.09 10.97 17.64 10.97 L 23.46 10.97 C 24 10.97 24.45 10.52 24.45 9.98 L 24.45 2.98 C 24.45 2.43 24 1.98 23.46 1.98 Z M 23.46 1.98 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="18.139" y="7.391"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 109.03 84 L 100.66 84 C 100.11 84 99.66 84.45 99.66 84.99 L 99.66 90.91 C 99.66 91.45 100.11 91.9 100.66 91.9 L 109.03 91.9 C 109.58 91.9 110.02 91.45 110.02 90.91 L 110.02 84.99 C 110.02 84.45 109.58 84 109.03 84 Z M 109.03 84 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="101.151" y="90.329"/>
 <use xlink:href="#glyph-1-1" x="104.842" y="90.329"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 193.32 84 L 184.95 84 C 184.4 84 183.96 84.45 183.96 84.99 L 183.96 90.91 C 183.96 91.45 184.4 91.9 184.95 91.9 L 193.32 91.9 C 193.87 91.9 194.31 91.45 194.31 90.91 L 194.31 84.99 C 194.31 84.45 193.87 84 193.32 84 Z M 193.32 84 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="185.443" y="90.329"/>
 <use xlink:href="#glyph-1-1" x="189.134" y="90.329"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 277.64 84 L 269.27 84 C 268.72 84 268.28 84.45 268.28 84.99 L 268.28 90.92 C 268.28 91.47 268.72 91.91 269.27 91.91 L 277.64 91.91 C 278.19 91.91 278.63 91.47 278.63 90.92 L 278.63 84.99 C 278.63 84.45 278.19 84 277.64 84 Z M 277.64 84 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="269.764" y="90.337"/>
 <use xlink:href="#glyph-1-1" x="273.455" y="90.337"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 16.76 128.24 L 3.25 128.24 C 2.7 128.24 2.25 128.68 2.25 129.23 L 2.25 135.14 C 2.25 135.69 2.7 136.13 3.25 136.13 L 16.76 136.13 C 17.31 136.13 17.75 135.69 17.75 135.14 L 17.75 129.23 C 17.75 128.68 17.31 128.24 16.76 128.24 Z M 16.76 128.24 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="3.741" y="134.567"/>
 <use xlink:href="#glyph-1-5" x="8.885" y="134.567"/>
 <use xlink:href="#glyph-1-1" x="12.575" y="134.567"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 16.76 102.74 L 6.94 102.74 C 6.39 102.74 5.95 103.18 5.95 103.73 L 5.95 109.66 C 5.95 110.21 6.39 110.65 6.94 110.65 L 16.76 110.65 C 17.31 110.65 17.75 110.21 17.75 109.66 L 17.75 103.73 C 17.75 103.18 17.31 102.74 16.76 102.74 Z M 16.76 102.74 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="7.432" y="109.076"/>
 <use xlink:href="#glyph-1-6" x="12.575" y="109.076"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 16.76 51.76 L 12.08 51.76 C 11.53 51.76 11.09 52.2 11.09 52.75 L 11.09 58.68 C 11.09 59.23 11.53 59.67 12.08 59.67 L 16.76 59.67 C 17.31 59.67 17.75 59.23 17.75 58.68 L 17.75 52.75 C 17.75 52.2 17.31 51.76 16.76 51.76 Z M 16.76 51.76 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-6" x="12.575" y="58.094"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 16.76 26.27 L 8.39 26.27 C 7.84 26.27 7.39 26.72 7.39 27.27 L 7.39 33.18 C 7.39 33.73 7.84 34.17 8.39 34.17 L 16.76 34.17 C 17.31 34.17 17.75 33.73 17.75 33.18 L 17.75 27.27 C 17.75 26.72 17.31 26.27 16.76 26.27 Z M 16.76 26.27 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="8.885" y="32.603"/>
 <use xlink:href="#glyph-1-1" x="12.575" y="32.603"/>

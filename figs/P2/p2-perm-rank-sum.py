@@ -25,7 +25,9 @@ ALT = ("Two rows. The top row is a scale of waits from 0 to 6.5 with 27 dots, ho
 
 @figure("p2-perm-rank-sum", size=(FULL, 1.7), aspect="auto", alt=ALT)
 def ranks(a):
-    a.number_line(0, 6, step=1, y=2.0, over=0.4, arrows="->")
+    a.number_line(0, 6, step=1, y=2.0, over=0.4, arrows="->", labels=False)
+    for x in range(7):
+        a.label((x, 2.0), str(x), pos="below", size="footnotesize", gap=3, halo=True)
     a.label((6.5, 2.0), r"\text{wait}", pos="right", size="footnotesize")
     a.segment((0, 0), (6.5, 0), color="ink", width=style.AXIS)
     for r in (1, 5, 10, 15, 20, 25, 27):

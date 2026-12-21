@@ -1,7 +1,7 @@
 ---
 title: Phân phối đồng thời
 source: content/P1-probability/07-joint-distributions/index.md
-source_hash: "8c854e0b"
+source_hash: "74f0ec90"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,9 +12,7 @@ Năm 1889, Joseph Bertrand đặt ra một câu hỏi đơn giản [@bertrand188
 Ba cách vẽ một dây cung ngẫu nhiên của đường tròn đơn vị, mỗi cách 40 dây cung. Một dây cung được tô đậm khi nó dài hơn cạnh $\sqrt3$ của tam giác nội tiếp. (a) Hai đầu mút, mỗi đầu mút có phân phối đều trên đường tròn: tỉ lệ dây cung dài là $\frac13$. (b) Một hướng có phân phối đều và một khoảng cách đến tâm có phân phối đều trên $[0, 1]$: tỉ lệ là $\frac12$. (c) Một trung điểm có phân phối đều trong hình tròn: tỉ lệ là $\frac14$.
 :::
 
-Không có lỗi nào trong các chứng minh. Cụm từ “ngẫu nhiên” không mô tả một phép thử duy nhất. Mỗi phương pháp trong hình lấy hai số ngẫu nhiên: hai góc, hoặc một góc và một khoảng cách, hoặc hai tọa độ của một điểm. Câu trả lời phụ thuộc vào cách hai số này được phân phối cùng nhau, và ba phương pháp dùng ba phân phối đồng thời khác nhau. Để nói về một dây cung ngẫu nhiên, ta phải nói rõ ta muốn nói đến phân phối đồng thời nào.
-
-Chương này nghiên cứu nhiều biến ngẫu nhiên cùng lúc. Một cặp $(X, Y)$ có một phân phối đồng thời, cho bởi một hàm khối xác suất đồng thời hoặc một mật độ đồng thời, và từ đó ta lấy lại được phân phối của $X$ và của $Y$, tức là các phân phối biên. Với các biến độc lập, phân phối của $X + Y$ là một tích chập và các phương sai cộng lại với nhau. Hiệp phương sai và hệ số tương quan đo mức độ hai biến cùng biến thiên. Cuối chương, ta đổi biến trong mặt phẳng, điều này giải quyết các câu trả lời của Bertrand, và ta gặp phân phối chuẩn hai chiều.
+Cụm từ “ngẫu nhiên” không mô tả một phép thử duy nhất. Mỗi phương pháp trong hình lấy hai số ngẫu nhiên: hai góc, hoặc một góc và một khoảng cách, hoặc hai tọa độ của một điểm. Câu trả lời phụ thuộc vào cách hai số này được phân phối cùng nhau, và ba phương pháp dùng ba phân phối đồng thời khác nhau. Để nói về một dây cung ngẫu nhiên, ta phải nói rõ ta muốn nói đến phân phối đồng thời nào.
 
 ## Mục tiêu
 

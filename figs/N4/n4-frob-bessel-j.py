@@ -88,7 +88,7 @@ H_IN = 2.2
 @figure("n4-frob-bessel-j", size=(WIDE, H_IN), aspect="auto", alt=ALT)
 def bessel_j(c):
     c.view(-0.8, 21.5, -0.55, 1.15)
-    c.axes(0, 20.5, -0.5, 1.05, xlabel="x", ylabel="y", xticks=[5, 10, 15], yticks=[-0.5, 0.5, 1])
+    c.axes(0, 20.5, -0.5, 1.05, xlabel="x", ylabel="y", xticks=[5, 10, 15], yticks=[-0.5, 0.5, 1], halo=True)
     pts = lambda n: [(float(x), float(y)) for x, y in zip(XS[::4], J[n][::4])]
     c.path(pts(2), color="series3", width=style.VECTOR, dash="dotted")
     c.path(pts(1), color="series2", width=style.VECTOR, dash="dashed")

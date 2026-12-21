@@ -2,11 +2,11 @@
 title: The method of Frobenius
 ---
 
-The previous section found the exponents and the recurrence for the coefficients. This section proves that the series converge, so that they give solutions, and finds the form of the second solution in the cases where the recurrence fails.
+This section proves that the series converge, so that they give solutions, and finds the form of the second solution in the cases where the recurrence fails.
 
 ## Convergence
 
-A solution of the form @eq:frob-ansatz, with the coefficients from @eq:frob-frobenius-recurrence and an exponent $r$ that is a root of the indicial equation, is a **Frobenius series**. The method of Frobenius is the computation of such solutions. For $t > 0$ the factor $t^r$ is $e^{r \ln t}$, so the solutions are defined on the right of the singular point. On the left the same method works with $|t|^r$ in place of $t^r$, since $s = -t$ turns @eq:frob-regular into an equation of the same form.
+A solution of the form @eq:frob-ansatz, with the coefficients from @eq:frob-frobenius-recurrence and an exponent $r$ that is a root of the indicial equation, is a **Frobenius series**. The method of Frobenius is the computation of such solutions. The solutions are defined on the right of the singular point. On the left the same method works with $|t|^r$ in place of $t^r$, since $s = -t$ turns @eq:frob-regular into an equation of the same form.
 
 ::: theorem thm:frob-frobenius (Theorem of Frobenius)
 Let $0$ be a regular singular point of @eq:frob-regular, where the series of $p$ and $q$ converge for $|t| < R$. Let $r_1 \ge r_2$ be the real roots of the indicial equation.
@@ -29,7 +29,7 @@ and comparing the coefficients of $t^k$ shows that its Taylor coefficients satis
 Inside the radius of convergence the computation that led to @eq:frob-frobenius-recurrence is valid: $t^r h(t)$ may be differentiated term by term, and the products with $p$ and $q$ are Cauchy products. So the coefficient of each power $t^{r+k}$ in $t^2 y'' + t p y' + q y$ is the left side of @eq:frob-frobenius-recurrence, which is $0$. In the second case $y_1 / y_2 = t^{d} h_1(t) / h_2(t)$, where $h_1(0) = h_2(0) = 1$. Near $0$ this quotient behaves like $t^d$ with $d > 0$, so it is not constant, and the two solutions are linearly independent.
 :::
 
-The convergence holds on the whole disc where $p$ and $q$ converge. In particular, if $p$ and $q$ are polynomials, the Frobenius series converge for all $t$. For complex roots $\alpha \pm i \beta$ the same proof applies with complex coefficients, and the real and imaginary parts of $t^{\alpha + i\beta} h(t)$ form a fundamental system.
+If $p$ and $q$ are polynomials, the Frobenius series converge for all $t$. For complex roots $\alpha \pm i \beta$ the same proof applies with complex coefficients, and the real and imaginary parts of $t^{\alpha + i\beta} h(t)$ form a fundamental system.
 
 ## The logarithmic case
 

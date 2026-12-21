@@ -4,15 +4,11 @@ title: Notes
 
 ## History
 
-Joseph Bertrand put his chord problem near the start of his book on probability in 1889 [@bertrand1889]. For him the three answers showed that "a chord at random" has no meaning until the way of choosing it is given. The problem became the standard warning against the words "at random" for infinite sets. In 1973 Edwin Jaynes argued that a physical problem, such as straws thrown on a circle, fixes the answer $\frac12$ by its invariance under turns, changes of scale and small moves [@jaynes1973].
+Joseph Bertrand put his chord problem near the start of his book on probability in 1889 [@bertrand1889]. For him the three answers showed that "a chord at random" has no meaning until the way of choosing it is given. The problem became the standard warning against the words "at random" for infinite sets.
 
 Irénée-Jules Bienaymé proved in 1853 that the variance of a sum of independent errors is the sum of their variances [@bienayme1853]. He used it to bound the error of a mean, as in @ex:jd-sample-mean.
 
-Francis Galton studied the heights of parents and children in 1886 [@galton1886]. He saw elliptic level curves in the joint table and the regression of the children toward the mean.
-
 Augustin-Louis Cauchy proved his inequality for sums in 1821, and Hermann Amandus Schwarz proved a form for integrals in 1888 [@steele2004, Chapter 1]. The proof of @thm:cauchy-schwarz-expectation with a quadratic in $t$ follows Schwarz.
-
-George Box and Mervin Muller published their method for normal random numbers in 1958 [@boxmuller1958]. It turns the polar form of the normal pair (@sec:jd-change-of-variables) into an algorithm.
 
 ## Where it goes
 

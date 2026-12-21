@@ -8277,3 +8277,415 @@
     vi: [định lý điểm bất động của Schauder]
   home: N7/09-compact-fredholm/08-fred-fixed-point
   prerequisites: [brouwer-fixed-point-theorem, convex-set, banach-space, relatively-compact]
+- id: fourier-series
+  term:
+    en: Fourier series
+    vi: chuỗi Fourier
+  forms:
+    vi: [các chuỗi Fourier]
+  home: N8/01-fourier-series/03-fser-coefficients
+  prerequisites: [fourier-coefficient, trigonometric-polynomial, lebesgue-integral]
+  mathlib: fourierBasis
+- id: partial-sum-fourier
+  term:
+    en: partial sum of a Fourier series
+    vi: tổng riêng của chuỗi Fourier
+  forms:
+    en: [partial sum of the Fourier series, partial sums of a Fourier series, partial sums of the Fourier series]
+    vi: [các tổng riêng của chuỗi Fourier]
+  home: N8/01-fourier-series/03-fser-coefficients
+  prerequisites: [fourier-series, partial-sum]
+  mathlib: none
+- id: riemann-lebesgue-lemma
+  term:
+    en: Riemann-Lebesgue lemma
+    vi: bổ đề Riemann-Lebesgue
+  home: N8/01-fourier-series/05-fser-riemann-lebesgue
+  prerequisites: [fourier-coefficient, lp-space]
+  mathlib: none
+- id: convolution-on-circle
+  term:
+    en: convolution on the circle
+    vi: tích chập trên đường tròn
+  forms:
+    en: [convolutions on the circle]
+    vi: [các tích chập trên đường tròn]
+  home: N8/01-fourier-series/06-fser-convolution
+  prerequisites: [convolution-of-functions, lp-space]
+  mathlib: none
+- id: dirichlet-kernel
+  term:
+    en: Dirichlet kernel
+    vi: nhân Dirichlet
+  forms:
+    en: [Dirichlet kernels]
+    vi: [các nhân Dirichlet]
+  home: N8/02-convergence-summability/02-fejr-dirichlet
+  prerequisites: [fourier-coefficient, convolution-of-functions, trigonometric-polynomial]
+- id: localization-principle
+  term:
+    en: Riemann localization principle
+    vi: nguyên lý địa phương hóa Riemann
+  forms:
+    en: [localization principle]
+    vi: [nguyên lý địa phương hóa]
+  home: N8/02-convergence-summability/03-fejr-pointwise
+  prerequisites: [dirichlet-kernel, lebesgue-integrable]
+- id: dini-test
+  term:
+    en: Dini's test
+    vi: tiêu chuẩn Dini
+  forms:
+    en: [Dini test]
+    vi: []
+  home: N8/02-convergence-summability/03-fejr-pointwise
+  prerequisites: [dirichlet-kernel, lebesgue-integrable]
+- id: dirichlet-jordan-test
+  term:
+    en: Dirichlet-Jordan test
+    vi: tiêu chuẩn Dirichlet-Jordan
+  forms:
+    en: [test of Dirichlet and Jordan]
+    vi: [tiêu chuẩn của Dirichlet và Jordan]
+  home: N8/02-convergence-summability/03-fejr-pointwise
+  prerequisites: [dirichlet-kernel, bounded-variation]
+- id: approximate-identity
+  term:
+    en: approximate identity
+    vi: đơn vị xấp xỉ
+  forms:
+    en: [approximate identities, good kernel, good kernels]
+    vi: [các đơn vị xấp xỉ, nhân tốt, các nhân tốt]
+  home: N8/02-convergence-summability/04-fejr-good-kernels
+  prerequisites: [convolution-of-functions, continuous-function, uniform-convergence]
+- id: cesaro-mean
+  term:
+    en: Cesàro mean
+    vi: trung bình Cesàro
+  forms:
+    en: [Cesàro means, Cesaro mean, Cesaro means]
+    vi: [các trung bình Cesàro]
+  home: N8/02-convergence-summability/05-fejr-fejer
+  prerequisites: [partial-sum, convergent-series]
+- id: fejer-kernel
+  term:
+    en: Fejér kernel
+    vi: nhân Fejér
+  forms:
+    en: [Fejér kernels, Fejer kernel]
+    vi: [các nhân Fejér]
+  home: N8/02-convergence-summability/05-fejr-fejer
+  prerequisites: [cesaro-mean, dirichlet-kernel, approximate-identity]
+- id: fejer-theorem
+  term:
+    en: Fejér's theorem
+    vi: định lý Fejér
+  forms:
+    en: [Fejer's theorem, theorem of Fejér]
+    vi: [định lý của Fejér]
+  home: N8/02-convergence-summability/05-fejr-fejer
+  prerequisites: [fejer-kernel, approximate-identity, continuous-function, uniform-convergence]
+- id: abel-mean
+  term:
+    en: Abel mean
+    vi: trung bình Abel
+  forms:
+    en: [Abel means]
+    vi: [các trung bình Abel]
+  home: N8/02-convergence-summability/06-fejr-abel
+  prerequisites: [power-series, poisson-kernel, poisson-integral]
+- id: gibbs-phenomenon
+  term:
+    en: Gibbs phenomenon
+    vi: hiện tượng Gibbs
+  forms:
+    en: [Gibbs-Wilbraham phenomenon]
+    vi: []
+  home: N8/02-convergence-summability/07-fejr-gibbs
+  prerequisites: [dirichlet-kernel, uniform-convergence, fejer-kernel]
+- id: wirtinger-inequality
+  term:
+    en: Wirtinger's inequality
+    vi: bất đẳng thức Wirtinger
+  forms:
+    en: [Wirtinger inequality, inequality of Wirtinger]
+    vi: [bất đẳng thức của Wirtinger]
+  home: N8/04-series-at-work/02-fwrk-wirtinger
+  prerequisites: [fourier-series, parseval-identity, derivative]
+  mathlib: none
+- id: weyl-criterion
+  term:
+    en: Weyl's criterion
+    vi: tiêu chuẩn Weyl
+  forms:
+    en: [Weyl criterion, criterion of Weyl]
+    vi: [tiêu chuẩn của Weyl]
+  home: N8/04-series-at-work/04-fwrk-weyl
+  prerequisites: [trigonometric-polynomial, fejer-theorem, riemann-integral]
+  mathlib: none
+- id: heat-kernel-circle
+  term:
+    en: heat kernel on the circle
+    vi: nhân nhiệt trên đường tròn
+  forms:
+    en: [heat kernels on the circle]
+    vi: [các nhân nhiệt trên đường tròn]
+  home: N8/04-series-at-work/06-fwrk-heat-kernel
+  prerequisites: [heat-equation, fourier-series, approximate-identity]
+  mathlib: none
+- id: vallee-poussin-kernel
+  term:
+    en: de la Vallée Poussin kernel
+    vi: nhân de la Vallée Poussin
+  forms:
+    en: [de la Vallée Poussin kernels, de la Vallee Poussin kernel]
+    vi: [các nhân de la Vallée Poussin]
+  home: N8/04-series-at-work/07-fwrk-nowhere
+  prerequisites: [fejer-kernel, approximate-identity]
+# N7 Functional Analysis, Chapter 10: The spectral theorem for compact self-adjoint operators.
+- id: compact-spectral-theorem
+  term:
+    en: spectral theorem for compact self-adjoint operators
+    vi: định lý phổ cho toán tử tự liên hợp compact
+  forms:
+    en: [spectral theorem for compact operators]
+    vi: [định lý phổ cho toán tử compact]
+  home: N7/10-compact-spectral-theorem/02-cst-theorem
+  prerequisites: [compact-operator, self-adjoint-operator, eigenvalue, spectral-decomposition]
+  mathlib: ContinuousLinearMap.orthogonalComplement_iSup_eigenspaces_eq_bot
+- id: min-max-principle-compact
+  term:
+    en: min-max principle for compact operators
+    vi: nguyên lý min-max cho toán tử compact
+  forms:
+    en: [min-max principle]
+    vi: [nguyên lý min-max]
+  home: N7/10-compact-spectral-theorem/03-cst-min-max
+  prerequisites: [compact-spectral-theorem, rayleigh-quotient]
+  mathlib: none
+- id: hilbert-schmidt-operator
+  term:
+    en: Hilbert-Schmidt operator
+    vi: toán tử Hilbert-Schmidt
+  forms:
+    en: [Hilbert-Schmidt operators]
+    vi: [các toán tử Hilbert-Schmidt]
+  home: N7/10-compact-spectral-theorem/05-cst-hilbert-schmidt
+  prerequisites: [compact-operator, complete-orthonormal-system, singular-value]
+  mathlib: none
+- id: mercer-kernel
+  term:
+    en: Mercer kernel
+    vi: hạch Mercer
+  forms:
+    en: [Mercer kernels]
+    vi: [các hạch Mercer]
+  home: N7/10-compact-spectral-theorem/06-cst-mercer
+  prerequisites: [integral-operator, positive-semidefinite, positive-operator]
+  mathlib: none
+- id: mercer-theorem
+  term:
+    en: Mercer's theorem
+    vi: định lý Mercer
+  forms:
+    en: [theorem of Mercer]
+    vi: [định lý của Mercer]
+  home: N7/10-compact-spectral-theorem/06-cst-mercer
+  prerequisites: [mercer-kernel, compact-spectral-theorem]
+  mathlib: none
+- id: trace-class-operator
+  term:
+    en: trace class operator
+    vi: toán tử lớp vết
+  forms:
+    en: [trace class operators, trace class]
+    vi: [các toán tử lớp vết, lớp vết]
+  home: N7/10-compact-spectral-theorem/06-cst-mercer
+  prerequisites: [singular-value, hilbert-schmidt-operator, trace]
+  mathlib: none
+- id: hilbert-schmidt-theorem
+  term:
+    en: Hilbert-Schmidt theorem
+    vi: định lý Hilbert-Schmidt
+  forms:
+    en: [theorem of Hilbert and Schmidt]
+    vi: [định lý của Hilbert và Schmidt]
+  home: N7/10-compact-spectral-theorem/07-cst-integral-equations
+  prerequisites: [compact-spectral-theorem, integral-operator]
+  mathlib: none
+# N7 Functional Analysis, Chapter 11: Banach algebras and Gelfand theory.
+- id: wiener-algebra
+  term:
+    en: Wiener algebra
+    vi: đại số Wiener
+  forms:
+    en: [Wiener algebras]
+    vi: [các đại số Wiener]
+  home: N7/11-banach-algebras/01-gelf-examples
+  prerequisites: [fourier-coefficient, cauchy-product, banach-space]
+- id: wiener-lemma
+  term:
+    en: Wiener's lemma
+    vi: bổ đề Wiener
+  forms:
+    en: [lemma of Wiener]
+    vi: [bổ đề của Wiener]
+  home: N7/11-banach-algebras/01-gelf-examples
+  prerequisites: [wiener-algebra]
+- id: banach-algebra
+  term:
+    en: Banach algebra
+    vi: đại số Banach
+  forms:
+    en: [Banach algebras]
+    vi: [các đại số Banach]
+  home: N7/11-banach-algebras/02-gelf-algebras
+  prerequisites: [banach-space, bounded-operator]
+  mathlib: NormedAlgebra
+- id: gelfand-mazur-theorem
+  term:
+    en: Gelfand-Mazur theorem
+    vi: định lý Gelfand-Mazur
+  forms:
+    en: [theorem of Gelfand and Mazur]
+    vi: [định lý của Gelfand và Mazur]
+  home: N7/11-banach-algebras/02-gelf-algebras
+  prerequisites: [banach-algebra, spectrum-of-operator]
+  mathlib: NormedRing.algEquivComplexOfComplete
+- id: banach-algebra-character
+  term:
+    en: character of a Banach algebra
+    vi: đặc trưng của đại số Banach
+  forms:
+    en: [character, characters of a Banach algebra]
+    vi: [đặc trưng]
+  home: N7/11-banach-algebras/03-gelf-characters
+  prerequisites: [banach-algebra]
+- id: character-space
+  term:
+    en: character space
+    vi: không gian đặc trưng
+  forms:
+    en: [character spaces]
+    vi: [các không gian đặc trưng]
+  home: N7/11-banach-algebras/03-gelf-characters
+  prerequisites: [banach-algebra-character, weak-star-topology, banach-alaoglu-theorem]
+  mathlib: WeakDual.characterSpace
+- id: maximal-ideal-space
+  term:
+    en: maximal ideal space
+    vi: không gian các iđêan tối đại
+  forms:
+    en: [maximal ideal spaces]
+    vi: [không gian iđêan tối đại]
+  home: N7/11-banach-algebras/03-gelf-characters
+  prerequisites: [character-space]
+- id: gelfand-transform
+  term:
+    en: Gelfand transform
+    vi: biến đổi Gelfand
+  forms:
+    en: [Gelfand transforms]
+    vi: [các biến đổi Gelfand]
+  home: N7/11-banach-algebras/04-gelf-transform
+  prerequisites: [character-space, top-compact-space]
+  mathlib: WeakDual.gelfandTransform
+- id: banach-star-algebra
+  term:
+    en: Banach *-algebra
+    vi: đại số Banach có phép đối hợp
+  forms:
+    en: [Banach *-algebras]
+    vi: [các đại số Banach có phép đối hợp]
+  home: N7/11-banach-algebras/05-gelf-c-star
+  prerequisites: [banach-algebra, hilbert-adjoint]
+- id: c-star-algebra
+  term:
+    en: C*-algebra
+    vi: C*-đại số
+  forms:
+    en: [C*-algebras]
+    vi: [các C*-đại số]
+  home: N7/11-banach-algebras/05-gelf-c-star
+  prerequisites: [banach-star-algebra]
+  mathlib: CStarRing
+- id: commutative-c-star-algebra
+  term:
+    en: commutative Gelfand-Naimark theorem
+    vi: định lý Gelfand-Naimark giao hoán
+  forms:
+    en: [Gelfand-Naimark theorem for commutative C*-algebras]
+    vi: [định lý Gelfand-Naimark cho C*-đại số giao hoán]
+  home: N7/11-banach-algebras/05-gelf-c-star
+  prerequisites: [c-star-algebra, gelfand-transform, separates-points, hausdorff-space]
+  mathlib: gelfandStarTransform
+- id: continuous-functional-calculus
+  term:
+    en: continuous functional calculus
+    vi: phép tính hàm liên tục
+  forms:
+    en: [continuous functional calculi]
+    vi: [phép tính hàm liên tục của toán tử]
+  home: N7/11-banach-algebras/06-gelf-functional-calculus
+  prerequisites: [commutative-c-star-algebra, normal-operator, spectral-mapping]
+  mathlib: cfc
+- id: riesz-fischer-circle
+  term:
+    en: Riesz-Fischer theorem for the circle
+    vi: định lý Riesz-Fischer trên đường tròn
+  forms:
+    en: [Riesz-Fischer theorem on the circle]
+    vi: []
+  home: N8/03-l2-theory/03-ltwo-riesz-fischer
+  prerequisites: [fourier-coefficient, lp-space, complete-orthonormal-system, parseval-identity, unitary-operator]
+  mathlib: fourierBasis_repr
+- id: sobolev-space-circle
+  term:
+    en: Sobolev space on the circle
+    vi: không gian Sobolev trên đường tròn
+  forms:
+    en: [Sobolev spaces on the circle]
+    vi: [các không gian Sobolev trên đường tròn]
+  home: N8/03-l2-theory/04-ltwo-sobolev
+  prerequisites: [fourier-coefficient, lp-space, hilbert-space, absolutely-continuous-function]
+  mathlib: none
+- id: bernstein-absolute-convergence
+  term:
+    en: Bernstein's theorem on absolute convergence
+    vi: định lý Bernstein về hội tụ tuyệt đối
+  forms:
+    en: [Bernstein's theorem on absolutely convergent Fourier series]
+    vi: []
+  home: N8/03-l2-theory/05-ltwo-absolute
+  prerequisites: [holder-continuous, fourier-series, parseval-identity, absolute-convergence]
+  mathlib: none
+- id: fourier-stieltjes-coefficient
+  term:
+    en: Fourier-Stieltjes coefficient
+    vi: hệ số Fourier-Stieltjes
+  forms:
+    en: [Fourier-Stieltjes coefficients]
+    vi: [các hệ số Fourier-Stieltjes]
+  home: N8/03-l2-theory/06-ltwo-measures
+  prerequisites: [radon-measure, signed-measure, fourier-coefficient]
+  mathlib: none
+- id: positive-definite-sequence
+  term:
+    en: positive definite sequence
+    vi: dãy xác định dương
+  forms:
+    en: [positive definite sequences]
+    vi: [các dãy xác định dương]
+  home: N8/03-l2-theory/06-ltwo-measures
+  prerequisites: [positive-definite, fourier-stieltjes-coefficient]
+  mathlib: none
+- id: herglotz-theorem
+  term:
+    en: Herglotz's theorem
+    vi: định lý Herglotz
+  forms:
+    en: [theorem of Herglotz, Herglotz theorem]
+    vi: [định lý của Herglotz]
+  home: N8/03-l2-theory/06-ltwo-measures
+  prerequisites: [positive-definite-sequence, fourier-stieltjes-coefficient, positive-linear-functional, radon-measure, weak-star-topology, fejer-kernel]
+  mathlib: none

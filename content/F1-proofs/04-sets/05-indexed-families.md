@@ -12,15 +12,13 @@ For the intersection we require that $I$ is not empty.
 
 The union of a family matches the quantifier "there exists", and the intersection matches "for all", from Chapter 2. When $I = \{1, 2\}$, the union of the family is $A_1 \cup A_2$, and the intersection is $A_1 \cap A_2$. So the definition extends the operations of @sec:set-operations. When $I = \{1, 2, 3, \dots\}$ we also write $\bigcup_{n=1}^{\infty} A_n$ and $\bigcap_{n=1}^{\infty} A_n$. The sign $\infty$ on top says only that the index runs through all the positive integers.
 
-Why do we need $I \neq \varnothing$ for the intersection? If $I$ is empty, then the statement "$x \in A_i$ for all $i \in I$" holds vacuously for every object $x$. The intersection would then hold every object, and @sec:russell-paradox shows that such a collection is not a set. Inside a universal set $U$ we can agree that the empty intersection is $U$, but we do not need this.
+Why do we need $I \neq \varnothing$ for the intersection? If $I$ is empty, then the statement "$x \in A_i$ for all $i \in I$" holds vacuously for every object $x$. The intersection would then hold every object, and @sec:russell-paradox shows that such a collection is not a set.
 
 ::: example ex:sets-finite-family (A family of three sets)
 Let $A_1 = \{1, 2\}$, $A_2 = \{2, 3, 4\}$ and $A_3 = \{3, 4, 5, 6\}$, a family with $I = \{1, 2, 3\}$. The union is $\{1, 2, 3, 4, 5, 6\}$. The intersection is empty: no number is in all three sets. Yet any two consecutive sets of the family meet, as $A_1 \cap A_2 = \{2\}$ and $A_2 \cap A_3 = \{3, 4\}$. An element must pass every test to be in the intersection.
 :::
 
 ## Families of intervals
-
-Infinite families give the most interesting results. Here are two of them, with intervals of the number line.
 
 ::: example ex:sets-union-intervals (A union of intervals)
 For $n = 2, 3, 4, \dots$ let $A_n = (\tfrac1n, 1]$. We claim
@@ -44,7 +42,7 @@ $$ \bigcap_{n=1}^{\infty} \left(0, \tfrac1n\right) = \varnothing . $$
 Suppose that some $x$ lies in the intersection. Then $x \in B_1$, so $x > 0$. Take an integer $n > 1/x$. Then $\tfrac1n < x$, so $x \notin B_n$, and $x$ is not in the intersection after all. This is a contradiction, so the intersection is empty.
 :::
 
-@fig:indexed-intersection shows the bars $B_n$. Each positive number leaves the bars at some point: the number $x = 0.3$ is in $B_1$, $B_2$ and $B_3$, but not in $B_4 = (0, 0.25)$. Compare this with a finite part of the family. For each $N$, the intersection $B_1 \cap \dots \cap B_N$ is $B_N = (0, \tfrac1N)$, which is not empty. So each finite part of the family has a nonempty intersection, while the whole family has an empty one. Infinite families can behave in ways that finite ones cannot.
+@fig:indexed-intersection shows the bars $B_n$. Each positive number leaves the bars at some point: the number $x = 0.3$ is in $B_1$, $B_2$ and $B_3$, but not in $B_4 = (0, 0.25)$. Compare this with a finite part of the family. For each $N$, the intersection $B_1 \cap \dots \cap B_N$ is $B_N = (0, \tfrac1N)$, which is not empty. So each finite part of the family has a nonempty intersection, while the whole family has an empty one.
 
 ::: figure fig:indexed-intersection {fig=f1-indexed-intersection width=0.9}
 The intervals $B_n = (0, \tfrac1n)$ for $n = 1$ to $7$, open at both ends. The dashed line at $x = 0.3$ meets $B_1$, $B_2$ and $B_3$, but not $B_4$, since $\tfrac14 < 0.3$. No number lies in all the bars.

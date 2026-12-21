@@ -1,18 +1,16 @@
 ---
 title: Chế độ hạng thức
 source: content/F4-formal-mathematics/03-tactic-and-term-proofs/03-tac-terms.md
-source_hash: "0c67f273"
+source_hash: "0b92b9c2"
 translator: agent
 reviewed_by: ""
 ---
 
-Một chứng minh bằng tactic dựng nên một hạng thức. Bạn cũng có thể tự viết hạng thức đó, không cần `by`. Với một chứng minh ngắn đi theo hình dạng của mệnh đề, hạng thức thường ngắn hơn các tactic, và nó nói cùng một điều. Mục này đưa ra các dạng hạng thức bạn dùng nhiều nhất trong chứng minh.
+Một chứng minh bằng tactic dựng nên một hạng thức. Bạn cũng có thể tự viết hạng thức đó, không cần `by`. Mục này đưa ra các dạng hạng thức bạn dùng nhiều nhất trong chứng minh.
 
 ::: definition def:tac-term-proof (Chứng minh bằng hạng thức) {lean="none: a form of Lean source, not a declaration"}
 Một **chứng minh bằng hạng thức** của một mệnh đề $B$ là một hạng thức có kiểu $B$, viết trực tiếp sau `:=` và không do một danh sách tactic tạo ra. Bên trong nó, một phần vẫn có thể được cho bởi một tactic, dưới dạng `by tac`.
 :::
-
-Ranh giới giữa hai dạng không rõ nét. Một chứng minh bằng hạng thức có thể chứa một khối `by` cho một phần, và một chứng minh bằng tactic có thể chứa một hạng thức sau `exact`. Các tên gọi cho biết chứng minh bắt đầu bằng gì: bằng một hạng thức, hay bằng `by`.
 
 ## Cặp và hàm
 

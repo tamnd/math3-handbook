@@ -62,7 +62,7 @@ DASH = ["solid", "dashed", "dotted", "dash dot"]
 @figure("n4-strm-eigenfunctions", size=(WIDE, H_IN), aspect="auto", alt=ALT)
 def eigenfunctions(c):
     c.view(-0.08, 1.12, -1.75, 1.85)
-    c.axes(0, 1.06, -1.6, 1.7, xlabel="t", ylabel="y", xticks=[0.5, 1], yticks=[-1, 1], over=0.06)
+    c.axes(0, 1.06, -1.6, 1.7, xlabel="t", ylabel="y", xticks=[0.5, 1], yticks=[-1, 1], over=0.06, halo=True)
     for k, (ts, y) in enumerate(MODES):
         c.path(list(zip(ts.tolist(), y.tolist())), color=COL[k], width=style.CURVE if k == 0 else style.VECTOR,
                dash=DASH[k])

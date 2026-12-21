@@ -56,7 +56,7 @@ DASH = ["solid", "dashed", "solid", "dashed"]
 @figure("n4-frob-hermite", size=(WIDE, H_IN), aspect="auto", alt=ALT)
 def hermite_fig(c):
     c.view(-4.9, 5.0, -1.12, 1.05)
-    c.axes(-4.6, 4.7, -0.95, 0.95, xlabel="t", ylabel="u", xticks=[-4, -2, 2, 4], yticks=[-0.5, 0.5])
+    c.axes(-4.6, 4.7, -0.95, 0.95, xlabel="t", ylabel="u", xticks=[-4, -2, 2, 4], yticks=[-0.5, 0.5], halo=True)
     for n in range(4):
         c.path([(float(t), float(y)) for t, y in zip(TS, u(n, TS))], color=COLORS[n], width=style.VECTOR,
                dash=DASH[n])

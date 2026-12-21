@@ -1,0 +1,12 @@
+key: gemmellsudan1992
+type: article
+authors: [Peter Gemmell, Madhu Sudan]
+title: Highly resilient correctors for polynomials
+journal: Information Processing Letters
+volume: 43
+number: 4
+year: 1992
+pages: 169-174
+doi: 10.1016/0020-0190(92)90195-2
+open: false
+note: Gives the account of the Welch-Berlekamp decoder that finds a polynomial of low degree from values with errors by solving one linear system.

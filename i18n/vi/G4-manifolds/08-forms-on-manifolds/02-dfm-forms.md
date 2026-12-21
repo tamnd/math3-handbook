@@ -1,12 +1,12 @@
 ---
 title: Dạng vi phân trên đa tạp
 source: content/G4-manifolds/08-forms-on-manifolds/02-dfm-forms.md
-source_hash: "82f32fa3"
+source_hash: "a016d52d"
 translator: agent
 reviewed_by: ""
 ---
 
-Một $1$-dạng trên một đa tạp là một trường đối vectơ, như trong Chương 7. Hình (a) của @fig:dfm-opening vẽ vi phân $df$ của một hàm trên mặt phẳng thành chồng các đường mức của nó. Giá trị $(df)_p(v)$ đếm số đường mà $v$ cắt qua. Một $2$-dạng đặt một $2$-tensor thay phiên lên mỗi không gian tiếp xúc. Hình (b) vẽ một dạng như vậy trên $S^2$ thành một trường các ô vuông nhỏ, mỗi ô có một chiều quay. Mục này làm cho hình ảnh đó trở nên chính xác.
+Một $1$-dạng trên một đa tạp là một trường đối vectơ, như trong Chương 7. Hình (a) của @fig:dfm-opening vẽ vi phân $df$ của một hàm trên mặt phẳng thành chồng các đường mức của nó. Một $2$-dạng đặt một $2$-tensor thay phiên lên mỗi không gian tiếp xúc. Hình (b) vẽ một dạng như vậy trên $S^2$ thành một trường các ô vuông nhỏ, mỗi ô có một chiều quay.
 
 ## Phân thớ các tensor thay phiên
 
@@ -50,7 +50,7 @@ Dạng diện tích của $S^2$ trong hai bản đồ. (a) Ô $\pi/3 \le \varphi
 
 Trong bản đồ chiếu nổi $(u, v) = \varphi_N(x, y, z)$ của @eq:smf-stereographic, cùng dạng đó là
 $$ \omega = -\frac{4}{(1 + u^2 + v^2)^2} \, du \wedge dv , $$ {#eq:dfm-area-stereo}
-như @ex:dfm-stereo-pullback chứng minh. Mật độ $4/(1 + u^2 + v^2)^2$ lớn gần gốc tọa độ, ảnh của cực nam, và nhỏ ở xa, nơi bản đồ nén vùng gần cực bắc. Dấu là $-$: nhìn từ bên ngoài mặt cầu, bản đồ quay theo chiều kim đồng hồ.
+như @ex:dfm-stereo-pullback chứng minh. Dấu là $-$: nhìn từ bên ngoài mặt cầu, bản đồ quay theo chiều kim đồng hồ.
 
 ## Các dạng trên mặt xuyến
 

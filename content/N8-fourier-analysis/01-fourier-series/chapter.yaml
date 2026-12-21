@@ -1,0 +1,5 @@
+title: "Fourier series of periodic functions"
+budget: 27
+concepts: [fourier-series, partial-sum-fourier, riemann-lebesgue-lemma, convolution-on-circle]
+figures: [n8-fser-opening, n8-fser-circle, n8-fser-coefficients, n8-fser-poisson, n8-fser-modulation, n8-fser-riemann-lebesgue, n8-fser-convolution, n8-fser-triangle, n8-fser-cosine-series]
+sources: [euler1748, fourier1822, dirichlet1829, riemann1867, cantor1872, lebesgue1906, steinshakarchi2003a, katznelson2004, folland1999, mathlib2026]

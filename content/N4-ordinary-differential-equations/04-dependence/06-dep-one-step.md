@@ -82,8 +82,6 @@ Indeed, the step from $k$ to $k + 1$ multiplies this bound by $1 + a$ and adds $
 ::: lean prop:dep-discrete-gronwall
 :::
 
-The bound has the same shape as @eq:dep-gronwall-affine, with $ka$ in place of $L(t - a)$. The continuous version follows from the discrete one by a limit, and the discrete one is the tool for methods.
-
 ## The global error
 
 ::: theorem thm:dep-global-error (The global error of a one-step method)
@@ -100,7 +98,7 @@ So $e_{k+1} \le (1 + h\Lambda) e_k + C h^{p+1}$. @prop:dep-discrete-gronwall wit
 ::: lean thm:dep-global-error
 :::
 
-With an exact start, a method of order $p$ has a global error of at most a constant times $h^p$ on a fixed interval. Halving the step divides the error by about $2^p$. The constant contains the factor $e^{\Lambda (T - t_0)}$, as in @thm:dep-continuous, and on a long interval it may be huge. The theorem says nothing about the step that makes the error small. It says how the error falls when the step falls.
+With an exact start, a method of order $p$ has a global error of at most a constant times $h^p$ on a fixed interval. Halving the step divides the error by about $2^p$. The constant contains the factor $e^{\Lambda (T - t_0)}$, as in @thm:dep-continuous, and on a long interval it may be huge.
 
 The global Lipschitz condition is too strong for most equations, but the proof of @lem:dep-near removes it. Take a compact tube of radius $r$ about the graph of $\mathbf{x}$ and a constant $\Lambda$ for $\boldsymbol{\Phi}$ on it. While the points $\mathbf{y}_k$ stay in the tube the proof gives @eq:dep-global-error, and for small $h$ this bound is less than $r$, so by induction all points stay in the tube.
 
@@ -146,7 +144,7 @@ For the spring $x' = v$, $v' = -x$ on $[0, 2]$ with $(x, v)(0) = (1, 0)$ the pro
 | 40 | 1.041 | 2.013 | 4.013 | 5.025 |
 | 80 | 1.021 | 2.007 | 4.007 | 5.019 |
 
-The measured orders tend to $1$, $2$, $4$ and $5$ as $n$ grows. For small $n$ the next term of the error, of the size $h^{p+1}$, still matters. A measured order that does not settle near an integer is a sign of an error in the program, or of a field that is not smooth enough.
+The measured orders tend to $1$, $2$, $4$ and $5$ as $n$ grows. For small $n$ the next term of the error, of the size $h^{p+1}$, still matters.
 
 @fig:dep-order compares the three methods of Chapter 1 by their cost. The work of a method is the number of evaluations of $\mathbf{f}$: one per step for Euler's method, two for Heun's method and four for the Runge-Kutta method. In logarithmic scales the error against the work is a line of slope $-p$. For the pendulum on $[0, 10]$, the Runge-Kutta method with $1600$ evaluations is more accurate than Euler's method with $6400$ evaluations, by a factor of more than $10^5$. A method of high order costs more per step but less for a given accuracy, as long as the solution is smooth.
 

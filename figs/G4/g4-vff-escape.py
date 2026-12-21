@@ -35,7 +35,7 @@ ALT = ("A graph with the time t across and x upward. Seven curves cross the vert
 def escape(a):
     a.view(-3.2, 3.2, -YMAX - 0.2, YMAX + 0.4)
     a.axes(-3, 3, -YMAX, YMAX, xlabel="t", ylabel="x", xticks=[-2, -1, 1, 2], yticks=[-2, 2],
-           xticklabels=["-2", "-1", "", ""])
+           xticklabels=["-2", "-1", "", ""], halo=True)
     # the labels 1 and 2 go above the axis, where no curve passes
     for t in (1, 2):
         a.label((t, 0), str(t), pos="above right", size="footnotesize", gap=2.6)

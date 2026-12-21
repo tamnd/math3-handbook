@@ -1,16 +1,16 @@
 ---
 title: Phương pháp Frobenius
 source: content/N4-ordinary-differential-equations/06-series-solutions/05-frob-method.md
-source_hash: "6f0580eb"
+source_hash: "cf35a00f"
 translator: agent
 reviewed_by: ""
 ---
 
-Mục trước đã tìm các số mũ và hệ thức truy hồi cho các hệ số. Mục này chứng minh rằng các chuỗi hội tụ, để chúng cho các nghiệm, và tìm dạng của nghiệm thứ hai trong những trường hợp hệ thức truy hồi thất bại.
+Mục này chứng minh rằng các chuỗi hội tụ, để chúng cho các nghiệm, và tìm dạng của nghiệm thứ hai trong những trường hợp hệ thức truy hồi thất bại.
 
 ## Sự hội tụ
 
-Một nghiệm có dạng @eq:frob-ansatz, với các hệ số từ @eq:frob-frobenius-recurrence và một số mũ $r$ là nghiệm của phương trình chỉ số, là một **chuỗi Frobenius**. Phương pháp Frobenius là việc tính những nghiệm như vậy. Với $t > 0$, thừa số $t^r$ là $e^{r \ln t}$, nên các nghiệm xác định ở bên phải điểm kỳ dị. Ở bên trái, cùng phương pháp đó áp dụng được với $|t|^r$ thay cho $t^r$, vì $s = -t$ biến @eq:frob-regular thành một phương trình cùng dạng.
+Một nghiệm có dạng @eq:frob-ansatz, với các hệ số từ @eq:frob-frobenius-recurrence và một số mũ $r$ là nghiệm của phương trình chỉ số, là một **chuỗi Frobenius**. Phương pháp Frobenius là việc tính những nghiệm như vậy. Các nghiệm xác định ở bên phải điểm kỳ dị. Ở bên trái, cùng phương pháp đó áp dụng được với $|t|^r$ thay cho $t^r$, vì $s = -t$ biến @eq:frob-regular thành một phương trình cùng dạng.
 
 ::: theorem thm:frob-frobenius (Định lý Frobenius)
 Cho $0$ là một điểm kỳ dị chính quy của @eq:frob-regular, trong đó các chuỗi của $p$ và $q$ hội tụ khi $|t| < R$. Cho $r_1 \ge r_2$ là các nghiệm thực của phương trình chỉ số.
@@ -33,7 +33,7 @@ và so sánh các hệ số của $t^k$ cho thấy các hệ số Taylor của n
 Bên trong bán kính hội tụ, phép tính dẫn tới @eq:frob-frobenius-recurrence là hợp lệ: $t^r h(t)$ có thể được lấy đạo hàm từng số hạng, và các tích với $p$ và $q$ là tích Cauchy. Vậy hệ số của mỗi lũy thừa $t^{r+k}$ trong $t^2 y'' + t p y' + q y$ là vế trái của @eq:frob-frobenius-recurrence, tức là $0$. Trong trường hợp thứ hai, $y_1 / y_2 = t^{d} h_1(t) / h_2(t)$, trong đó $h_1(0) = h_2(0) = 1$. Gần $0$ thương này hành xử như $t^d$ với $d > 0$, nên nó không phải hằng, và hai nghiệm độc lập tuyến tính.
 :::
 
-Sự hội tụ đúng trên toàn bộ đĩa mà trên đó $p$ và $q$ hội tụ. Nói riêng, nếu $p$ và $q$ là đa thức thì các chuỗi Frobenius hội tụ với mọi $t$. Với các nghiệm phức $\alpha \pm i \beta$, cùng chứng minh đó áp dụng được với các hệ số phức, và phần thực và phần ảo của $t^{\alpha + i\beta} h(t)$ tạo thành một hệ nghiệm cơ bản.
+Nếu $p$ và $q$ là đa thức thì các chuỗi Frobenius hội tụ với mọi $t$. Với các nghiệm phức $\alpha \pm i \beta$, cùng chứng minh đó áp dụng được với các hệ số phức, và phần thực và phần ảo của $t^{\alpha + i\beta} h(t)$ tạo thành một hệ nghiệm cơ bản.
 
 ## Trường hợp có logarit
 

@@ -63,7 +63,7 @@ def angle(a, b):
     a.label(np.zeros(2), "s = 0", pos="below right", size="footnotesize")
     b.axes(-3.6 * SX, 3.6 * SX, 0, 6.5 * SY, xlabel="s", ylabel=r"\theta", xticks=[-3 * SX, -2 * SX, -1 * SX, SX,
            3 * SX], xticklabels=["-3", "-2", "-1", "1", "3"], yticks=[math.pi * SY],
-           yticklabels=[r"\pi"])
+           yticklabels=[r"\pi"], halo=True)
     ss = np.linspace(-3.5, 3.5, 200)
     b.path([(SX * s, SY * s * s / 2) for s in ss if s * s / 2 <= 6.4], color="accent", width=1.1)
     b.segment((-3.6 * SX, math.pi * SY), (3.6 * SX, math.pi * SY), color="muted", width=0.6, dash="dashed")

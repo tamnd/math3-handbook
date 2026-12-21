@@ -1,0 +1,12 @@
+key: cox1958
+type: article
+authors: [David R. Cox]
+title: The regression analysis of binary sequences
+journal: Journal of the Royal Statistical Society, Series B
+volume: 20
+number: 2
+year: 1958
+pages: 215-232
+doi: 10.1111/j.2517-6161.1958.tb00292.x
+open: false
+note: The logistic model for a binary response, with the log odds linear in the explanatory variables, and its fit by maximum likelihood.

@@ -1,0 +1,12 @@
+key: ambroise2002
+type: article
+authors: [Christophe Ambroise, Geoffrey J. McLachlan]
+title: "Selection bias in gene extraction on the basis of microarray gene-expression data"
+journal: Proceedings of the National Academy of Sciences of the USA
+volume: 99
+number: 10
+year: 2002
+pages: 6562-6566
+doi: 10.1073/pnas.102102699
+open: true
+note: Shows that when the genes are selected on all tissues before cross-validation, the cross-validated error of a classifier can be near zero even for data without signal, and that the selection must be repeated inside each fold.

@@ -1,12 +1,12 @@
 ---
 title: Các phương trình Maxwell
 source: content/G4-manifolds/08-forms-on-manifolds/07-dfm-maxwell.md
-source_hash: "c2897134"
+source_hash: "593c28fc"
 translator: agent
 reviewed_by: ""
 ---
 
-Một trường điện $E$ và một trường từ $B$ trong không gian là hai trường vectơ trên $\mathbb{R}^3$ thay đổi theo thời gian $t$. Bốn phương trình Maxwell liên hệ chúng với mật độ điện tích $\rho$ và mật độ dòng điện $J$. Trong giải tích vectơ, bốn phương trình trông khác nhau. Trong ngôn ngữ các dạng, $E$ và $B$ là một $2$-dạng duy nhất trên $\mathbb{R}^4$, và bốn phương trình trở thành hai: $dF = 0$ và $d{\star}F = j$. @fig:dfm-maxwell cho thấy dạng này dưới dạng một bảng, cùng đạo hàm của nó.
+Một trường điện $E$ và một trường từ $B$ trong không gian là hai trường vectơ trên $\mathbb{R}^3$ thay đổi theo thời gian $t$. Bốn phương trình Maxwell liên hệ chúng với mật độ điện tích $\rho$ và mật độ dòng điện $J$. Trong ngôn ngữ các dạng, $E$ và $B$ là một $2$-dạng duy nhất trên $\mathbb{R}^4$, và bốn phương trình trở thành hai: $dF = 0$ và $d{\star}F = j$. @fig:dfm-maxwell cho thấy dạng này dưới dạng một bảng, cùng đạo hàm của nó.
 
 Ta dùng hệ đơn vị trong đó tốc độ ánh sáng và các hằng số của chân không bằng $1$. Các tọa độ của $\mathbb{R}^4$ là $(t, x, y, z)$, và $E \cdot dx$ là ký hiệu cho $E_x \, dx + E_y \, dy + E_z \, dz$.
 
@@ -16,11 +16,11 @@ Dạng trường điện từ. (a) Các thành phần $F_{\mu\nu} = F(e_\mu, e_\
 
 ## Trường như một 2-dạng
 
-Trong @sec:dfm-exterior-derivative, một trường vectơ $B$ trên $\mathbb{R}^3$ cho dạng thông lượng $\Phi_B$, và một trường vectơ $E$ cho dạng công $\omega_E = E \cdot dx$. Thông lượng của $B$ qua một mặt nhỏ và công của $E$ dọc theo một đường đi nhỏ là những gì các dụng cụ đo được. Trên $\mathbb{R}^4$, hai dạng này gộp thành một dạng.
+Trong @sec:dfm-exterior-derivative, một trường vectơ $B$ trên $\mathbb{R}^3$ cho dạng thông lượng $\Phi_B$, và một trường vectơ $E$ cho dạng công $\omega_E = E \cdot dx$. Trên $\mathbb{R}^4$, hai dạng này gộp thành một dạng.
 
 **Dạng trường điện từ** của các trường $E$ và $B$ là $2$-dạng trên $\mathbb{R}^4$
 $$ F = B_x \, dy \wedge dz + B_y \, dz \wedge dx + B_z \, dx \wedge dy + (E \cdot dx) \wedge dt . $$ {#eq:dfm-maxwell-form}
-Sáu thành phần của nó là ba thành phần của $B$ và ba thành phần của $E$, như trong hình (a) của @fig:dfm-maxwell. Không gian $\Lambda^2((\mathbb{R}^4)^*)$ có số chiều $\binom{4}{2} = 6$ theo @prop:dfm-wedge-basis, nên mỗi $2$-dạng trên $\mathbb{R}^4$ là dạng trường của đúng một cặp $(E, B)$. Một phép đổi tọa độ không gian và thời gian tác động lên $F$ bằng kéo lùi, và nó trộn $E$ với $B$. Một người quan sát đang chuyển động thấy một phần của một trường điện thuần túy như một trường từ.
+Sáu thành phần của nó là ba thành phần của $B$ và ba thành phần của $E$, như trong hình (a) của @fig:dfm-maxwell. Không gian $\Lambda^2((\mathbb{R}^4)^*)$ có số chiều $\binom{4}{2} = 6$ theo @prop:dfm-wedge-basis, nên mỗi $2$-dạng trên $\mathbb{R}^4$ là dạng trường của đúng một cặp $(E, B)$.
 
 ::: proposition prop:dfm-maxwell (Các phương trình Maxwell thuần nhất)
 Cho $E$ và $B$ là các trường trơn trên một tập mở của $\mathbb{R}^4$, và cho $F$ là dạng trường của chúng. Khi đó
@@ -45,7 +45,7 @@ Theo @eq:dfm-maxwell-df với $E$ và $B$ được thay thế như vậy, $d{\st
 $$ \operatorname{div} E = \rho , \qquad \operatorname{curl} B - \partial_t E = J . $$
 Đây là định luật Gauss và định luật Ampère với hiệu chỉnh của Maxwell. Vì $d^2 = 0$, phương trình $d{\star}F = j$ buộc $dj = 0$. Một phép tính ngắn cho
 $$ dj = -(\partial_t \rho + \operatorname{div} J) \, dx \wedge dy \wedge dz \wedge dt , $$ {#eq:dfm-charge}
-nên $dj = 0$ là định luật bảo toàn điện tích, $\partial_t \rho + \operatorname{div} J = 0$. Số hạng $\partial_t E$, dòng điện dịch của Maxwell, làm cho các phương trình tương thích với định luật này. Ông đưa nó vào trong các năm 1861 và 1862, ở Phần III của bài “On Physical Lines of Force”, từ một mô hình cơ học của môi trường.
+nên $dj = 0$ là định luật bảo toàn điện tích, $\partial_t \rho + \operatorname{div} J = 0$. Số hạng $\partial_t E$, dòng điện dịch của Maxwell, làm cho các phương trình tương thích với định luật này.
 
 Một điện tích điểm tĩnh $q$ tại gốc tọa độ có trường $E = q \, p / (4\pi r^3)$ và $B = 0$. Tại một thời điểm cố định, phần không gian của ${\star}F$ là dạng thông lượng của $E$, tức là $q \sigma / 4\pi$ với $\sigma$ là dạng đóng của @prop:dfm-area-form-closed. Tích phân của nó trên mỗi mặt cầu tâm gốc tọa độ bằng $q$, do diện tích $4\pi$ của $S^2$.
 
@@ -55,7 +55,7 @@ Trên toàn bộ $\mathbb{R}^4$, vốn là hình sao, dạng đóng $F$ là kh�
 $$ dA = \Phi_{\operatorname{curl} \vec{A}} + \big( (-\nabla\phi - \partial_t \vec{A}) \cdot dx \big) \wedge dt , $$
 nên $B = \operatorname{curl} \vec{A}$ và $E = -\nabla\phi - \partial_t \vec{A}$. Đây là thế vô hướng và [[vector-potential|thế vectơ]] của N2. Thế không duy nhất. Với mỗi hàm $f$ trên $\mathbb{R}^4$, thế $A + df$ cho cùng một trường, vì $d(df) = 0$. Phép thay đổi $A$ này là một phép biến đổi chuẩn. Gói kiểm tra cả $dF = 0$ với $F = dA$ lẫn sự tự do chuẩn trong $20$ phép thử của nó.
 
-Trên một tập mở không phải hình sao, một $F$ đóng không nhất thiết có thế. Một đơn cực từ cường độ $g$ tại gốc tọa độ sẽ có $B = g \, p / r^3$ và $E = 0$. Khi đó $F = g \sigma$ trên $(\mathbb{R}^3 \setminus \{0\}) \times \mathbb{R}$, đóng nhưng không khớp, theo @sec:dfm-closed-exact. Trong vật lý, một trường như vậy được mô tả bởi hai thế, mỗi thế xác định ngoài một nửa của trục $z$, được dán trên phần giao bằng một phép biến đổi chuẩn.
+Trên một tập mở không phải hình sao, một $F$ đóng không nhất thiết có thế. Một đơn cực từ cường độ $g$ tại gốc tọa độ sẽ có $B = g \, p / r^3$ và $E = 0$. Khi đó $F = g \sigma$ trên $(\mathbb{R}^3 \setminus \{0\}) \times \mathbb{R}$, đóng nhưng không khớp, theo @sec:dfm-closed-exact.
 
 ::: check chk:dfm-maxwell
 1. Viết dạng trường $F$ của các trường hằng $E = (0, 0, 1)$ và $B = (0, 0, 2)$. $dF = 0$ không?

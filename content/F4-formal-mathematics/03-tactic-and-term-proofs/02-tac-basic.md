@@ -148,7 +148,7 @@ hx : 0 < x
 ⊢ False
 ```
 
-Then `h2 : x ≤ x / 2` comes from `h` at $\varepsilon = x/2$, and `linarith` finds the contradiction with $0 < x$. The tactic `push Not` was called `push_neg` in earlier versions of Mathlib. In the version of this book, `push_neg` still works but gives a warning that asks for `push Not`.
+Then `h2 : x ≤ x / 2` comes from `h` at $\varepsilon = x/2$, and `linarith` finds the contradiction with $0 < x$.
 
 The term of `by_contra` is `Classical.byContradiction fun hx => ?m`, or `Decidable.byContradiction` when the statement has a decision procedure; here the order on `ℝ` has one, by classical logic. The term of the rest of this proof is long. `show_term` prints 200 lines for it, almost all of them the steps that `linarith` and `ring` found. A short tactic can stand for a long term.
 
@@ -229,7 +229,7 @@ The table lists the tactics of this section with the piece of term that each one
 | `specialize h a` | any | `h a` in the place of `h` |
 | `induction n` | `P n` | an application of `Nat.rec` |
 
-The tactics `rw` and `calc` are in Section 3.5, and the tactics that search, such as `simp`, `linarith` and `omega`, are in Chapter 7. Their terms are not short, but the idea is the same: a tactic writes a term with holes, and the holes are the new goals.
+The tactics `rw` and `calc` are in Section 3.5, and the tactics that search, such as `simp`, `linarith` and `omega`, are in Chapter 7.
 
 ::: check chk:tac-basic
 1. Which goals are left after `apply h` when `h : p → q → r` and the target is `r`?

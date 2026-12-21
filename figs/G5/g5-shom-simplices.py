@@ -48,7 +48,7 @@ def draw(c, V, n, shade=None, hidden=()):
         c.segment(V[i], V[j], color="ink", width=0.8, dash=dash)
         c.arrow(V[i] + 0.45 * (V[j] - V[i]), V[i] + 0.58 * (V[j] - V[i]), width=0.8)
     for i in range(n + 1):
-        c.point(V[i], f"e_{i}", pos=POS[i], r=1.8, size="footnotesize")
+        c.point(V[i], f"e_{i}", pos=POS[i], r=1.8, size="footnotesize", halo=True)
 
 
 @figure("g5-shom-simplices", size=(FULL * 0.95, 1.35), panels=4, ratios=(0.35, 1.1, 1.1, 1.3), alt=ALT)

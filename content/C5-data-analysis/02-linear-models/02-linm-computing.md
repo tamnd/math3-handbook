@@ -10,9 +10,9 @@ The matrix $X^{\mathsf T} X$ has the singular values $\sigma_j^2$, so $\kappa_2(
 $$ u \Bigl( \frac{\kappa}{\cos\theta} + \kappa^2 \tan\theta \Bigr) , $$ {#eq:linm-qr-error}
 where $\theta$ is the angle between $y$ and the column space of $X$. When the fit is close, $\theta$ is small and QR loses about $\log_{10} \kappa$ digits, half as many as the normal equations.
 
-For the cars with the design $[\mathbf{1} \ \text{weight} \ \text{hp}]$, the weight in pounds, $\kappa_2(X) = 11474$. The fit is not close: $\sin\theta = \lVert r \rVert / \lVert y \rVert = 0.171$. Then $u \kappa / \cos\theta = 1.3 \cdot 10^{-12}$ and $u \kappa^2 \tan\theta = 2.5 \cdot 10^{-9}$, so the second term of @eq:linm-qr-error rules, and both methods have a bound near $u\kappa^2$. The test `TestQRNormalAgree` checks that the two fits agree to a relative $10^{-9}$, and in the Go program they agree to $6.6 \cdot 10^{-16}$.
+For the cars with the design $[\mathbf{1} \ \text{weight} \ \text{hp}]$, the weight in pounds, $\kappa_2(X) = 11474$. The fit is not close: $\sin\theta = \lVert r \rVert / \lVert y \rVert = 0.171$. Then $u \kappa / \cos\theta = 1.3 \cdot 10^{-12}$ and $u \kappa^2 \tan\theta = 2.5 \cdot 10^{-9}$, so the second term of @eq:linm-qr-error rules, and both methods have a bound near $u\kappa^2$. In the Go program the two fits agree to $6.6 \cdot 10^{-16}$.
 
-The difference matters when $\kappa$ is large. @sec:linm-basis meets designs with $\kappa > 10^{10}$, where the normal equations give no correct digit, so the package fits by QR.
+@sec:linm-basis meets designs with $\kappa > 10^{10}$, where the normal equations give no correct digit, so the package fits by QR.
 
 ::: algorithm alg:linm-qr-fit (Least squares by Householder QR)
 **Input:** $X \in \mathbb{R}^{n \times p}$ of rank $p$, with $n \ge p$, and $y \in \mathbb{R}^n$.

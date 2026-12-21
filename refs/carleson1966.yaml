@@ -1,0 +1,11 @@
+key: carleson1966
+type: article
+authors: [Lennart Carleson]
+title: On convergence and growth of partial sums of Fourier series
+journal: Acta Mathematica
+volume: 116
+year: 1966
+pages: 135-157
+doi: 10.1007/BF02392815
+open: true
+note: Proves that the Fourier series of a square integrable function converges almost everywhere.

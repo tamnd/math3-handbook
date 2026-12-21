@@ -1,14 +1,14 @@
 ---
 title: Ghi chú
 source: content/F1-proofs/04-sets/notes.md
-source_hash: "ad868b1c"
+source_hash: "ef5c2c66"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Georg Cantor xây dựng lý thuyết tập hợp trong khoảng từ năm 1874 đến năm 1897. Ông đến với nó từ một câu hỏi về sự hội tụ của chuỗi lượng giác, câu hỏi đã dẫn ông tới việc nghiên cứu các tập hợp điểm trên đường thẳng và so sánh các tập hợp vô hạn. Bản trình bày cuối cùng của ông về lý thuyết này mở đầu bằng một mô tả về tập hợp: sự gom lại thành một tổng thể những đối tượng xác định và phân biệt của trực giác hay của tư duy chúng ta [@cantor1895]. @def:set của chúng ta gần với mô tả đó. Chương 10 kể lại cách Cantor so sánh các tập hợp vô hạn.
+Georg Cantor xây dựng lý thuyết tập hợp trong khoảng từ năm 1874 đến năm 1897. Ông đến với nó từ một câu hỏi về sự hội tụ của chuỗi lượng giác, câu hỏi đã dẫn ông tới việc nghiên cứu các tập hợp điểm trên đường thẳng và so sánh các tập hợp vô hạn. Bản trình bày cuối cùng của ông về lý thuyết này mở đầu bằng một mô tả về tập hợp: sự gom lại thành một tổng thể những đối tượng xác định và phân biệt của trực giác hay của tư duy chúng ta [@cantor1895]. @def:set của chúng ta gần với mô tả đó.
 
 Các luật ở @sec:set-algebra có trước lý thuyết tập hợp. George Boole viết ra các luật của “và”, “hoặc” và “không” vào năm 1847 và năm 1854, dưới dạng một đại số của các lớp, và Augustus De Morgan phát biểu các luật mang tên ông trong cùng những năm đó. Năm 1880, John Venn vẽ các lớp của một đại số như vậy thành những đường cong đóng chồng lên nhau [@venn1880]. Ông cũng chỉ ra cách vẽ bốn lớp trở lên bằng những đường cong không phải là đường tròn.
 

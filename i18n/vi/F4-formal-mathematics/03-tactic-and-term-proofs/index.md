@@ -1,7 +1,7 @@
 ---
 title: Chứng minh bằng tactic và chứng minh bằng hạng thức
 source: content/F4-formal-mathematics/03-tactic-and-term-proofs/index.md
-source_hash: "e5bec9e9"
+source_hash: "7385fd1b"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một chứng minh ở hai dạng. Bên trái là một kịch bản tactic cho 
 
 Chương này bắt đầu với trạng thái tactic, tức các mục tiêu mà khung infoview hiển thị. Sau đó nó đi qua các tactic cơ bản, và với mỗi tactic, nó cho biết hạng thức mà tactic đó dựng nên. Mục 3.3 viết chứng minh trực tiếp dưới dạng hạng thức, và Mục 3.4 chuyển qua lại giữa hai dạng bằng `show_term` và `exact?`. Đẳng thức có một mục riêng, vì `rw` là tactic bạn dùng nhiều nhất và hạng thức của nó khó thấy nhất. Mục 3.6 cho một chứng minh dài một cấu trúc mà bạn đọc được. Mục cuối hỏi Lean tin vào cái gì khi nó chấp nhận một chứng minh: nhân kiểm tra, ba tiên đề, và không gì khác.
 
-Hãy học chương này với Lean đang mở. Trong mỗi đoạn mã, hãy đặt con trỏ sau từng tactic và so sánh khung infoview với văn bản. Các mục tiêu trong văn bản đến từ `trace_state`, lệnh in các mục tiêu vào phần thông báo; khung infoview cho thấy cùng nội dung đó.
+Hãy học chương này với Lean đang mở. Trong mỗi đoạn mã, hãy đặt con trỏ sau từng tactic và so sánh khung infoview với văn bản.
 
 ## Mục tiêu
 

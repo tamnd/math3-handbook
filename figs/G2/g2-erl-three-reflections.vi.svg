@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.15pt" height="131.03pt" viewBox="0 0 374.15 131.03">
 <!-- figure g2-erl-three-reflections from figs/G2/g2-erl-three-reflections.py, function three; fig:erl-three-reflections -->
-<metadata id="m3-figure">{"name": "g2-erl-three-reflections", "source": "figs/G2/g2-erl-three-reflections.py", "function": "three", "labels": ["fig:erl-three-reflections"], "sha256": "04bc25db360165717a3e3a660a8eab08c71de6fec439a088b3d5fd01752384f9", "alt": "Three panels: a sphere, a plane and a disc. In each, a small shaded triangle T0 has a corner at the base point o, and an outlined triangle f of T0 has its corner f of o at the distance 1 to the right. The first mirror m1 crosses halfway between o and f of o. The mirrors m2 and m3 pass through o: m3 is the horizontal line through o and f of o, and m2 is a steep line through o. On the sphere the mirrors are great circles, and in the disc they are chords."}</metadata>
+<metadata id="m3-figure">{"name": "g2-erl-three-reflections", "source": "figs/G2/g2-erl-three-reflections.py", "function": "three", "labels": ["fig:erl-three-reflections"], "sha256": "4b100b1f831750ee52f120b0bbe98a92ccd8377dccd028b0412fa16b33e8ffcd", "alt": "Three panels: a sphere, a plane and a disc. In each, a small shaded triangle T0 has a corner at the base point o, and an outlined triangle f of T0 has its corner f of o at the distance 1 to the right. The first mirror m1 crosses halfway between o and f of o. The mirrors m2 and m3 pass through o: m3 is the horizontal line through o and f of o, and m2 is a steep line through o. On the sphere the mirrors are great circles, and in the disc they are chords."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -127,7 +127,7 @@
 <use xlink:href="#glyph-1-2" x="147.667" y="53.087"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="164.828" y="64.918"/>
+<use xlink:href="#glyph-2-0" x="176.605" y="64.918"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="202.406" y="67.509"/>
@@ -178,7 +178,7 @@
 <use xlink:href="#glyph-1-2" x="282.62" y="50.639"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="313.034" y="62.442"/>
+<use xlink:href="#glyph-2-0" x="324.811" y="62.442"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="350.585" y="65.989"/>

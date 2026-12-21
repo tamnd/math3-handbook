@@ -73,7 +73,7 @@ H_IN = 2.9
 @figure("n4-foe-opening", size=(WIDE, H_IN), aspect="auto", alt=ALT)
 def opening(c):
     c.view(T0 - 0.2, T1 + 0.6, Y0 - 0.2, Y1 + 0.4)
-    c.axes(T0, T1, Y0, Y1, xlabel="t", ylabel="y", xticks=[-2, 2, 4, 6], yticks=[-3, -2, -1, 1, 2, 3])
+    c.axes(T0, T1, Y0, Y1, xlabel="t", ylabel="y", xticks=[-2, 2, 4, 6], yticks=[-3, -2, -1, 1, 2, 3], halo=True)
     half = 0.13
     for i in range(int(2 * T0), int(2 * T1) + 1):
         for j in range(int(2 * Y0), int(2 * Y1) + 1):
@@ -89,4 +89,4 @@ def opening(c):
         pts = [p for p in pts if Y0 - 0.2 <= p[1] <= Y1 + 0.4]
         acc = y0 == C
         c.curve(pts, color="accent" if acc else "ink", width=style.CURVE if acc else style.VECTOR)
-    c.label((5.2, -math.sqrt(5.2)), r"y = -\sqrt{t}", pos="above right", color="muted", size="footnotesize")
+    c.label((5.2, -math.sqrt(5.2)), r"y = -\sqrt{t}", pos="below", color="muted", size="footnotesize", halo=True)

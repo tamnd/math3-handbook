@@ -68,6 +68,6 @@ def sphere_quotient(a, b):
         frame(s, B, widths=(0.8 if k == 0 else 0.55, 0.45, 0.8))
     s.dot(U, r=0.022, bias=0.25)
     s.draw()
-    b.label(U, "u", pos="below left", size="footnotesize")
+    b.label(U, "u", pos="below left", size="footnotesize", halo=True)
     b.label(U + L * U, r"A\mathbf{e}_3", pos="above", size="scriptsize")
-    b.label(U + L * FIBRE[0][:, 0], r"A\mathbf{e}_1", pos="right", color="series1", size="scriptsize")
+    b.label(U + L * FIBRE[0][:, 0], r"A\mathbf{e}_1", pos="right", color="series1", size="scriptsize", halo=True)

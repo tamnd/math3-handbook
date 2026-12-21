@@ -2,7 +2,7 @@
 title: Minimization and steepest descent
 ---
 
-A ball on a curved surface rolls downhill and comes to rest at the lowest point. For a symmetric positive definite matrix there is a surface whose lowest point is the solution of $Ax = b$. We can solve the system by walking downhill, with only products with $A$. This view leads to conjugate gradients; its simplest form is steepest descent.
+For a symmetric positive definite matrix there is a surface whose lowest point is the solution of $Ax = b$. We can solve the system by walking downhill, with only products with $A$. This view leads to conjugate gradients; its simplest form is steepest descent.
 
 ## The quadratic
 
@@ -86,8 +86,6 @@ Level sets of $f$ for a $2 \times 2$ matrix with the eigenvalues 1 and 8, rotate
 ::: pitfall pit:itm-descent-residual
 Steepest descent makes $f$, and so the A-norm of the error, smaller at every step. It need not make the residual smaller. For $A = \operatorname{diag}(1, 100)$ and $e_0 = (1, 0.001)$, the first step multiplies $\lVert e \rVert_A$ by 0.70 but $\lVert r \rVert_2$ by about 4.9 (@exr:itm-cg-monotone).
 :::
-
-The fix for the zigzag is not to choose a better step length but a better direction. After the first step, the next direction should not undo the progress made along the earlier ones. This is the idea of conjugate directions.
 
 ::: check chk:itm-descent
 1. Find $f$, $x^{*}$ and $f(x^{*})$ for $A = \operatorname{diag}(2, 4)$ and $b = (2, 4)$.

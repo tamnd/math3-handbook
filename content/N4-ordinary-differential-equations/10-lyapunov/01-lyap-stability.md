@@ -2,7 +2,7 @@
 title: Stable and unstable equilibria
 ---
 
-An equilibrium is a solution that does not move. The question of this chapter is what happens to the solutions that start near it. Chapter 1 answered it for one equation by the sign of $f$ on the phase line (@thm:foe-phase-line), and Chapter 2 answered it for linear systems by the eigenvalues. This section states the definitions for a general system and shows by examples that the two natural properties, staying near and coming back, are different. In this chapter $\mathbf{f}$ is of class $C^1$ on an open set $W \subseteq \mathbb{R}^n$, and $\mathbf{p} \in W$ is an equilibrium of $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ (@eq:exu-autonomous), so $\mathbf{f}(\mathbf{p}) = \mathbf{0}$. We write $\varphi_t$ for the flow (@def:exu-flow), $\lVert \cdot \rVert$ for the Euclidean norm, and $B_r = \{ \mathbf{x} : \lVert \mathbf{x} - \mathbf{p} \rVert < r \}$ for the open ball about $\mathbf{p}$.
+An equilibrium is a solution that does not move. The question of this chapter is what happens to the solutions that start near it. This section states the definitions for a general system and shows by examples that the two natural properties, staying near and coming back, are different. In this chapter $\mathbf{f}$ is of class $C^1$ on an open set $W \subseteq \mathbb{R}^n$, and $\mathbf{p} \in W$ is an equilibrium of $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ (@eq:exu-autonomous), so $\mathbf{f}(\mathbf{p}) = \mathbf{0}$. We write $\varphi_t$ for the flow (@def:exu-flow), $\lVert \cdot \rVert$ for the Euclidean norm, and $B_r = \{ \mathbf{x} : \lVert \mathbf{x} - \mathbf{p} \rVert < r \}$ for the open ball about $\mathbf{p}$.
 
 ## The definitions
 
@@ -15,7 +15,7 @@ An equilibrium that is not stable is an **unstable equilibrium**.
 ::: lean def:lyap-stable
 :::
 
-Some books say "stable in the sense of Lyapunov". The definition asks for each $\varepsilon$, small or large. It is enough to check it for small $\varepsilon$, since a $\delta$ that works for $\varepsilon$ also works for every larger one. Unstable means the negation: there is an $\varepsilon > 0$ such that every ball $B_\delta$ contains a point whose solution leaves $B_\varepsilon$ at some time $t \ge 0$, or ceases to exist. One solution that leaves is enough, even if all others stay.
+Some books say "stable in the sense of Lyapunov". It is enough to check the definition for small $\varepsilon$, since a $\delta$ that works for $\varepsilon$ also works for every larger one. Unstable means the negation: there is an $\varepsilon > 0$ such that every ball $B_\delta$ contains a point whose solution leaves $B_\varepsilon$ at some time $t \ge 0$, or ceases to exist. One solution that leaves is enough, even if all others stay.
 
 ::: definition def:lyap-asymptotic (Asymptotically stable equilibrium)
 The point $\mathbf{p}$ is an **asymptotically stable equilibrium** if it is stable and there is an $\eta > 0$ such that $\varphi_t(\boldsymbol{\xi}) \to \mathbf{p}$ as $t \to \infty$ for every $\boldsymbol{\xi} \in B_\eta$.
@@ -58,7 +58,7 @@ Every solution tends to $\mathbf{p}$. The radius solves $r' = r(1 - r)$, so $r(t
 But $\mathbf{p}$ is not stable. Take $\varepsilon = 1$ and any $\delta > 0$, and start at $r = 1$ with a small angle $\theta(0) \in (0, \delta)$. The solution stays on the unit circle, and its angle increases from $\theta(0)$ to $2\pi$. On the way it passes the angle $\pi$, the point $(-1, 0)$, at the distance $2$ from $\mathbf{p}$.
 :::
 
-Panel (c) of @fig:lyap-definitions shows this flow. In the definition of asymptotic stability both conditions are needed. Vinograd gave an example of the same kind on the whole plane, with the origin as its only equilibrium. Such examples are rare in applications, but they show that a proof of asymptotic stability must prove stability as well.
+Panel (c) of @fig:lyap-definitions shows this flow. Vinograd gave an example of the same kind on the whole plane, with the origin as its only equilibrium. Such examples show that a proof of asymptotic stability must prove stability as well.
 
 ::: check chk:lyap-stability
 1. Is $0$ a stable equilibrium of $x' = 0$? Is it asymptotically stable?

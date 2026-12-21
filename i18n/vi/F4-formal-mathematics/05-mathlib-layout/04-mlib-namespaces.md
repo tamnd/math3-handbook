@@ -1,7 +1,7 @@
 ---
 title: Không gian tên và ký hiệu dấu chấm
 source: content/F4-formal-mathematics/05-mathlib-layout/04-mlib-namespaces.md
-source_hash: "e25876b1"
+source_hash: "125f6eb8"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ Nat.succ_le_iff {m n : ℕ} : m.succ ≤ n ↔ m < n
 π : ℝ
 ```
 
-Nhiều tệp Mathlib có một lệnh `open` gần đầu tệp, như `open Cardinal Submodule Module Function` trong tệp của định lý hạng và số khuyết. Hãy mở ít không gian tên trong các tệp của riêng bạn. Hai không gian tên được mở có thể chứa cùng một tên ngắn, và khi đó tên ngắn bị nhập nhằng.
+Hãy mở ít không gian tên trong các tệp của riêng bạn. Hai không gian tên được mở có thể chứa cùng một tên ngắn, và khi đó tên ngắn bị nhập nhằng.
 
 ## Section và biến
 
@@ -141,7 +141,7 @@ LT.lt.trans h h' : a < c
 f.ker : Submodule ℝ V
 ```
 
-Lean in `h.le` thành `LT.lt.le h`, dạng đã được elaborate của nó, nhưng in `f.ker` trở lại với dấu chấm. Bộ in dùng ký hiệu dấu chấm cho một số hạng thức và không dùng cho các hạng thức khác; hai dạng có cùng nghĩa. Các chứng minh `rfl` đúng theo nghĩa của ký hiệu: hai vế là cùng một hạng thức. Trong Mathlib, `LT.lt.le` là một bí danh (alias) của `le_of_lt`, được khai báo trong `Mathlib/Order/Basic.lean` bởi dòng
+Lean in `h.le` thành `LT.lt.le h`, dạng đã được elaborate của nó, nhưng in `f.ker` trở lại với dấu chấm. Các chứng minh `rfl` đúng theo nghĩa của ký hiệu: hai vế là cùng một hạng thức. Trong Mathlib, `LT.lt.le` là một bí danh (alias) của `le_of_lt`, được khai báo trong `Mathlib/Order/Basic.lean` bởi dòng
 
 ```text
 @[to_dual self] alias LT.lt.le := le_of_lt

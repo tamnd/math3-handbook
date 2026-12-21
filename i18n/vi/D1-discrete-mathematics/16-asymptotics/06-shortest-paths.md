@@ -1,12 +1,12 @@
 ---
 title: Đường đi ngắn nhất
 source: content/D1-discrete-mathematics/16-asymptotics/06-shortest-paths.md
-source_hash: "e3e9e5ad"
+source_hash: "e671ebe5"
 translator: agent
 reviewed_by: ""
 ---
 
-Một bản đồ đường sá là một đồ thị mà các cạnh có độ dài. Để tìm tuyến đường ngắn nhất từ một thị trấn đến mọi thị trấn khác, tìm kiếm theo chiều rộng là không đủ: nó đếm cạnh, mà một tuyến đường có nhiều cạnh hơn vẫn có thể ngắn hơn. Năm 1956, E. W. Dijkstra tìm ra một phương pháp giải bài toán này sau khoảng hai mươi phút suy nghĩ, và ông công bố nó vào năm 1959 [@dijkstra1959]. Ngày nay nó vẫn là nền tảng của các trình lập lộ trình.
+Một bản đồ đường sá là một đồ thị mà các cạnh có độ dài. Để tìm tuyến đường ngắn nhất từ một thị trấn đến mọi thị trấn khác, tìm kiếm theo chiều rộng là không đủ: nó đếm cạnh, mà một tuyến đường có nhiều cạnh hơn vẫn có thể ngắn hơn. Năm 1956, E. W. Dijkstra tìm ra một phương pháp giải bài toán này, và ông công bố nó vào năm 1959 [@dijkstra1959].
 
 ## Khoảng cách có trọng số
 

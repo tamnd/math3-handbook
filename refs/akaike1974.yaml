@@ -1,0 +1,12 @@
+key: akaike1974
+type: article
+authors: [Hirotugu Akaike]
+title: "A new look at the statistical model identification"
+journal: IEEE Transactions on Automatic Control
+volume: 19
+number: 6
+year: 1974
+pages: 716-723
+doi: 10.1109/TAC.1974.1100705
+open: false
+note: Proposes the minimum information theoretic criterion, minus twice the maximized log-likelihood plus twice the number of parameters, as an estimate of the expected Kullback-Leibler divergence of the fitted model from the truth. This is AIC.

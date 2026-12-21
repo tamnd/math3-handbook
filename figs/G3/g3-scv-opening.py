@@ -65,7 +65,7 @@ def opening(left, right):
         left.point(p, r=1.4)
     right.axes(0, 4.1, -0.9, 2.4, xlabel="t", ylabel="", xticks=[1, 2, 3, 4],
                xticklabels=[r"\pi", r"2\pi", r"3\pi", r"4\pi"], yticks=[-0.5 * SY, 0.5 * SY, 1 * SY],
-               yticklabels=["-0.5", "0.5", "1"])
+               yticklabels=["-0.5", "0.5", "1"], halo=True)
     ts = np.linspace(0, 4 * math.pi, 300)
     right.path([(SX * t, SY * kappa(t)) for t in ts], color="series1", width=1.1)
     right.path([(SX * t, SY * tau(t)) for t in ts], color="series2", width=1.1, dash="dashed")

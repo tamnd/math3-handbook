@@ -1,7 +1,7 @@
 ---
 title: Công thức phương sai có điều kiện
 source: content/P1-probability/08-conditional-expectation/04-ce-variance.md
-source_hash: "c2e45a11"
+source_hash: "35cb9fce"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ $$ \operatorname{Var}(Y) = \mathbb{E}[v(X)] + \mathbb{E}[g(X)^2] - \mathbb{E}[g(
 ::: lean thm:total-variance
 :::
 
-Hai số hạng có tên trong thống kê. $\mathbb{E}[\operatorname{Var}(Y \mid X)]$ là phương sai trong nhóm, và $\operatorname{Var}(\mathbb{E}[Y \mid X])$ là phương sai giữa các nhóm. Phương pháp phân tích phương sai so sánh hai phần này.
+Hai số hạng có tên trong thống kê. $\mathbb{E}[\operatorname{Var}(Y \mid X)]$ là phương sai trong nhóm, và $\operatorname{Var}(\mathbb{E}[Y \mid X])$ là phương sai giữa các nhóm.
 
 Cả hai số hạng đều không âm, nên định lý cho hai bất đẳng thức. Thứ nhất, $\operatorname{Var}(\mathbb{E}[Y \mid X]) \le \operatorname{Var}(Y)$: các kỳ vọng có điều kiện phân tán ít hơn $Y$. Đẳng thức xảy ra đúng khi $\mathbb{E}[\operatorname{Var}(Y \mid X)] = 0$, tức là khi $Y$ là một hàm của $X$ với xác suất 1 (@exr:ce-variance-zero). Thứ hai, $\mathbb{E}[\operatorname{Var}(Y \mid X)] \le \operatorname{Var}(Y)$: tính trung bình, hiểu biết về $X$ làm $Y$ bớt bất định.
 

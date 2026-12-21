@@ -2,7 +2,7 @@
 title: Successive over-relaxation
 ---
 
-At each point Gauss-Seidel moves $x_i$ towards the value that makes equation $i$ hold. Because the error is smooth, the neighbours are wrong by about the same amount as the point itself, and the move falls short. The method creeps towards the answer in many small steps in the same direction. The remedy, found by Frankel and by Young around 1950 [@frankel1950; @young1954], is to go further than Gauss-Seidel says.
+At each point Gauss-Seidel moves $x_i$ towards the value that makes equation $i$ hold. Because the error is smooth, the neighbours are wrong by about the same amount as the point itself, and the move falls short. The remedy, found by Frankel and by Young around 1950 [@frankel1950; @young1954], is to go further than Gauss-Seidel says.
 
 ## The method
 
@@ -93,7 +93,7 @@ $$ t^{2} - \omega \mu t + (\omega - 1) = 0 . $$
 Its discriminant $\omega^{2} \mu^{2} - 4(\omega - 1)$ vanishes at $\omega_\mu = 2 / (1 + \sqrt{1 - \mu^{2}})$. For $\omega \ge \omega_\mu$ the two roots are complex conjugate, with the product $\omega - 1$, so $\lvert \lambda \rvert = \lvert t \rvert^{2} = \omega - 1$. For $\omega < \omega_\mu$ the roots are real, and the larger one is $t = \frac{1}{2} \bigl( \omega\mu + \sqrt{\omega^{2}\mu^{2} - 4(\omega - 1)} \bigr)$. This root grows with $\mu$, so $\rho(G_\omega)$ is given by $\mu = \bar{\mu}$, and $\omega_{\bar{\mu}}$ is the largest of the $\omega_\mu$. On $[\omega_{\bar{\mu}}, 2)$ every eigenvalue has $\lvert \lambda \rvert \le \omega - 1$, with equality for $\mu = \bar{\mu}$, so $\rho(G_\omega) = \omega - 1$ increases there. On $(0, \omega_{\bar{\mu}})$ the root $t^{2}$ decreases as $\omega$ grows, which is a calculus exercise [@young1954, Section 4]. So the least value is at $\omega_{\bar{\mu}}$, which is @eq:itm-omega-opt with $\sqrt{1 - \cos^{2} \pi h} = \sin \pi h$.
 :::
 
-The relation holds for every consistently ordered matrix whose Jacobi eigenvalues are real, and Young proved it in this generality in his thesis of 1950 [@young1954]. @fig:itm-sor-omega shows $\rho(G_\omega)$ for $h = 1/16$. The curve has a sharp corner at $\omega_{\mathrm{opt}} \approx 1.67$. To the left of it the curve is steep, and to the right it is the straight line $\omega - 1$.
+The relation holds for every consistently ordered matrix whose Jacobi eigenvalues are real, and Young proved it in this generality in his thesis of 1950 [@young1954]. @fig:itm-sor-omega shows $\rho(G_\omega)$ for $h = 1/16$. The curve has a sharp corner at $\omega_{\mathrm{opt}} \approx 1.67$.
 
 ::: figure fig:itm-sor-omega {fig=c1-itm-sor-omega width=0.8}
 The spectral radius of SOR against $\omega$ for the model problem with $h = 1/16$. The curve is Young's formula from @prop:itm-optimal-omega, and the dots are the largest eigenvalues of $G_\omega$ computed with numpy for $m = 15$. At $\omega = 1$ (Gauss-Seidel) the radius is $\cos^{2}(\pi/16) \approx 0.96$; at $\omega_{\mathrm{opt}} \approx 1.67$ (dashed) it is about $0.67$.
@@ -103,7 +103,7 @@ Since the curve is steep on the left, it is better to guess $\omega$ a little to
 
 For small $h$, $\sin \pi h \approx \pi h$, and
 $$ \rho(G_{\omega_{\mathrm{opt}}}) \approx 1 - 2\pi h . $$
-The gap $1 - \rho$ is of order $h$ for SOR and of order $h^{2}$ for Gauss-Seidel. @fig:itm-spectral-radius shows the three gaps on log scales. The SOR line has slope 1 and the other two have slope 2. For $h = 1/1{,}000$ one step of optimal SOR is worth about $2/(\pi h) \approx 640$ Gauss-Seidel steps.
+The gap $1 - \rho$ is of order $h$ for SOR and of order $h^{2}$ for Gauss-Seidel. @fig:itm-spectral-radius shows the three gaps on log scales. For $h = 1/1{,}000$ one step of optimal SOR is worth about $2/(\pi h) \approx 640$ Gauss-Seidel steps.
 
 ::: figure fig:itm-spectral-radius {fig=c1-itm-spectral-radius width=0.8}
 The gap $1 - \rho$ against $h$ on log scales for Jacobi ($1 - \cos \pi h$), Gauss-Seidel ($1 - \cos^{2} \pi h$) and SOR with $\omega_{\mathrm{opt}}$ ($1 - \rho \approx 2\pi h$). The points are computed eigenvalues for $m = 3$, 7 and 15. The slopes are 2, 2 and 1, so the steps grow like $h^{-2}$ for the first two methods and like $h^{-1}$ for SOR.

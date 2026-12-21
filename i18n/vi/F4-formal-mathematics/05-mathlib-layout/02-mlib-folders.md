@@ -1,7 +1,7 @@
 ---
 title: Các thư mục
 source: content/F4-formal-mathematics/05-mathlib-layout/02-mlib-folders.md
-source_hash: "4e09f538"
+source_hash: "af400ae4"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Các chương của A1 ở bên trái, nối với các thư mục của Mathlib
 
 ## Mô-đun của một tên
 
-Tài liệu của Mathlib trên web có một trang cho mỗi mô-đun, và mỗi khai báo trên trang có một liên kết tới mã nguồn của nó. Trong Lean, môi trường biết mô-đun của mỗi khai báo. Hàm này hỏi điều đó:
+Trong Lean, môi trường biết mô-đun của mỗi khai báo. Hàm này hỏi điều đó:
 
 ```lean
 open Lean in

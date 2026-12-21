@@ -30,15 +30,15 @@ ALT = ("Size against the cut point c from 6 to 10. Dots at 0.377, 0.172, 0.055, 
 @figure("p2-hyt-randomized", size=(FULL, 2.0), aspect="auto", alt=ALT)
 def randomized(a):
     a.axes(6, 10.4, 0, 0.4, xlabel="c", ylabel="", xticks=[6, 7, 8, 9, 10], yticks=[0.05, 0.1, 0.2, 0.3, 0.4],
-           origin=(6, 0), zero="", over=0.03)
+           origin=(6, 0), zero="", over=0.03, halo=True)
     pts = [(c, tail(c)) for c in range(6, 11)]
     a.path(pts, color="accent", width=style.CURVE)
     a.segment((6, 0.05), (10.4, 0.05), color="muted", width=style.CONSTR, dash="dashed")
     for c, v in pts:
         a.point((c, v), color="ink")
-    a.label((6, tail(6)), "0.377", pos="right", size="footnotesize")
-    a.label((7, tail(7)), "0.172", pos="above right", size="footnotesize")
-    a.label((8, tail(8)), "0.055", pos="above right", size="footnotesize")
-    a.label((9, tail(9)), "0.011", pos="above right", size="footnotesize")
+    a.label((6, tail(6)), "0.377", pos="right", size="footnotesize", halo=True)
+    a.label((7, tail(7)), "0.172", pos="above right", size="footnotesize", halo=True)
+    a.label((8, tail(8)), "0.055", pos="above right", size="footnotesize", halo=True)
+    a.label((9, tail(9)), "0.011", pos="above right", size="footnotesize", halo=True)
     a.point((SSTAR, 0.05), color="accent", r=2.2)
-    a.label((SSTAR, 0.05), r"\gamma = 0.893", pos="below left", size="footnotesize", color="accent")
+    a.label((SSTAR, 0.05), r"\gamma = 0.893", pos="below left", size="footnotesize", color="accent", halo=True)

@@ -75,10 +75,10 @@ def loop(s, pts, col):
 
 def sphere(s, cap):
     for d in range(0, 360, 30):
-        s.curve([ball(math.radians(d), v) for v in np.linspace(-math.pi / 2, math.pi / 2, 49)], color="light",
+        s.curve([ball(math.radians(d), v) for v in np.linspace(-math.pi / 2, math.pi / 2, 25)], color="light",
                 width=0.3, bias=0)
     for d in range(-60, 61, 30):
-        s.curve([ball(u, math.radians(d)) for u in TS], color="light", width=0.3, bias=0)
+        s.curve([ball(u, math.radians(d)) for u in TS[::2]], color="light", width=0.3, bias=0)
     if cap is not None:
         s.surface(grid(ball, 0, 2 * math.pi, cap, math.pi / 2, 40, 6), color="muted", edge="muted", width=0.03,
                   k=(0.35, 0.7))

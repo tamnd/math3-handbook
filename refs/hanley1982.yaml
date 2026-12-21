@@ -1,0 +1,12 @@
+key: hanley1982
+type: article
+authors: [James A. Hanley, Barbara J. McNeil]
+title: The meaning and use of the area under a receiver operating characteristic (ROC) curve
+journal: Radiology
+volume: 143
+number: 1
+year: 1982
+pages: 29-36
+doi: 10.1148/radiology.143.1.7063747
+open: false
+note: The area under the ROC curve is the probability that a random positive scores above a random negative, the Wilcoxon statistic, with its standard error.

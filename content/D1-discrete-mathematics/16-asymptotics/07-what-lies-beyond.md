@@ -2,7 +2,7 @@
 title: What lies beyond
 ---
 
-Merge sort makes $O(n \log n)$ comparisons. Can a cleverer method do better? To answer such a question, we must speak about all algorithms at once, also those that nobody has found yet. For sorting by comparisons this is possible, and the answer is no. For many other problems the question is open, and this section ends with the most famous of these questions.
+Merge sort makes $O(n \log n)$ comparisons. Can a cleverer method do better? To answer such a question, we must speak about all algorithms at once, also those that nobody has found yet. For sorting by comparisons this is possible, and the answer is no. For many other problems the question is open.
 
 ## Decision trees
 
@@ -50,9 +50,9 @@ Complexity theory makes this difference precise. A decision problem asks a quest
 
 A coloring with 3 colors is a certificate for "this graph is 3-colorable": to check it, you look at each edge once. A Hamiltonian cycle is a certificate for "this graph has a Hamiltonian cycle". So both problems lie in NP. Every problem in P also lies in NP, since the algorithm can check a yes without any certificate.
 
-In 1971 S. Cook proved that some problems in NP are the hardest ones [@cook1971]: if one of them lies in P, then every problem in NP does. Such problems are called [NP-complete]{.idx}. A year later R. Karp showed that 21 well-known problems are NP-complete [@karp1972], among them the 3-coloring of graphs and the Hamiltonian cycle. Thousands more are known today.
+In 1971 S. Cook proved that some problems in NP are the hardest ones [@cook1971]: if one of them lies in P, then every problem in NP does. Such problems are called [NP-complete]{.idx}. A year later R. Karp showed that 21 well-known problems are NP-complete [@karp1972], among them the 3-coloring of graphs and the Hamiltonian cycle.
 
-Whether P equals NP is open. Most researchers believe that P is not NP, so that no NP-complete problem has an algorithm that runs in polynomial time. The Clay Mathematics Institute offers a prize of one million dollars for a proof either way. C2 Algorithms treats these classes with precise models of computation, and it proves that problems are NP-complete.
+Whether P equals NP is open. Most researchers believe that P is not NP, so that no NP-complete problem has an algorithm that runs in polynomial time. C2 Algorithms treats these classes with precise models of computation, and it proves that problems are NP-complete.
 
 ::: check chk:asy-beyond
 1. What is $\lceil \log_2 n! \rceil$ for $n = 6$? Does merge sort reach it?

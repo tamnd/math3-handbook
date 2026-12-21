@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.96pt" height="156.56pt" viewBox="0 0 298.96 156.56">
 <!-- figure g2-pmap-harmonic from figs/G2/g2-pmap-harmonic.py, function harmonic; fig:pmap-harmonic -->
-<metadata id="m3-figure">{"name": "g2-pmap-harmonic", "source": "figs/G2/g2-pmap-harmonic.py", "function": "harmonic", "labels": ["fig:pmap-harmonic"], "sha256": "2432c949eea5d088fea9033ec668a6c8f445a7e6b4960bfb108ab08827ae7f00", "alt": "Four points P, Q, R, S in general position, with the six lines that join them. The lines PQ and RS meet at A, the lines PS and QR meet at B. The line AB is drawn in colour. The diagonal PR meets it at C and the diagonal QS meets it at D."}</metadata>
+<metadata id="m3-figure">{"name": "g2-pmap-harmonic", "source": "figs/G2/g2-pmap-harmonic.py", "function": "harmonic", "labels": ["fig:pmap-harmonic"], "sha256": "6abb9f33a065dd52d44aeb6ee5ead9c3adb5eaf54eece0edb3212f12daee12b5", "alt": "Four points P, Q, R, S in general position, with the six lines that join them. The lines PQ and RS meet at A, the lines PS and QR meet at B. The line AB is drawn in colour. The diagonal PR meets it at C and the diagonal QS meets it at D."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -56,6 +56,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="161.641" y="150.777"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 157.95 99.55 L 151.6 99.55 C 151.05 99.55 150.61 99.99 150.61 100.54 L 150.61 107.47 C 150.61 108.02 151.05 108.46 151.6 108.46 L 157.95 108.46 C 158.5 108.46 158.95 108.02 158.95 107.47 L 158.95 100.54 C 158.95 99.99 158.5 99.55 157.95 99.55 Z M 157.95 99.55 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="152.1" y="106.884"/>
 </g>

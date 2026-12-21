@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Georg Cantor created the theory of sets between 1874 and 1897. He came to it from a question about the convergence of trigonometric series, which led him to study sets of points of the line and to compare infinite sets. His last account of the theory opens with a description of a set: a collection of definite and separate objects of our intuition or our thought into a whole [@cantor1895]. Our @def:set is close to it. Chapter 10 tells how Cantor compared infinite sets.
+Georg Cantor created the theory of sets between 1874 and 1897. He came to it from a question about the convergence of trigonometric series, which led him to study sets of points of the line and to compare infinite sets. His last account of the theory opens with a description of a set: a collection of definite and separate objects of our intuition or our thought into a whole [@cantor1895]. Our @def:set is close to it.
 
 The laws of @sec:set-algebra are older than the theory of sets. George Boole wrote the laws of "and", "or" and "not" in 1847 and 1854 as an algebra of classes, and Augustus De Morgan stated the laws that carry his name in the same years. John Venn drew the classes of such an algebra as overlapping closed curves in 1880 [@venn1880]. He also showed how to draw four and more classes with curves that are not circles.
 

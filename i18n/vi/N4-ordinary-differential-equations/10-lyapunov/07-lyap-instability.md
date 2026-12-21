@@ -1,12 +1,12 @@
 ---
 title: "Tính không ổn định và việc tìm hàm Lyapunov"
 source: content/N4-ordinary-differential-equations/10-lyapunov/07-lyap-instability.md
-source_hash: "9e76f750"
+source_hash: 9d75b87b
 translator: agent
 reviewed_by: ""
 ---
 
-Một hàm Lyapunov chứng minh tính ổn định. Để chứng minh tính không ổn định, ta cần một hàm tăng dọc theo các nghiệm gần $\mathbf{p}$, ít nhất là trong một miền mà các nghiệm có thể đi vào từ những điểm gần $\mathbf{p}$ tùy ý. Định lý Chetaev phát biểu chính xác điều này. Phần cuối của mục so sánh các miền nằm trong miền hút mà các phương pháp của chương này cho ta với một phép tính trực tiếp.
+Để chứng minh tính không ổn định, ta cần một hàm tăng dọc theo các nghiệm gần $\mathbf{p}$, ít nhất là trong một miền mà các nghiệm có thể đi vào từ những điểm gần $\mathbf{p}$ tùy ý. Định lý Chetaev phát biểu chính xác điều này. Phần cuối của mục so sánh các miền nằm trong miền hút mà các phương pháp của chương này cho ta với một phép tính trực tiếp.
 
 ## Định lý Chetaev
 

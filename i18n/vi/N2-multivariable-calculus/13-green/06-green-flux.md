@@ -1,7 +1,7 @@
 ---
 title: Lưu số và thông lượng
 source: content/N2-multivariable-calculus/13-green/06-green-flux.md
-source_hash: "b1819959"
+source_hash: "2e504e27"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Một trường có thể làm bánh guồng quay mà không chảy theo vòng t
 
 ## Thông lượng
 
-Để đo lượng chất lỏng đi qua một đường cong, ta cần vectơ pháp tuyến của đường cong. Với một đường cong chạy ngược chiều kim đồng hồ quanh một miền, vectơ pháp tuyến đơn vị hướng ra ngoài miền là $\mathbf{T}$ quay một phần tư vòng theo chiều kim đồng hồ:
+Với một đường cong chạy ngược chiều kim đồng hồ quanh một miền, vectơ pháp tuyến đơn vị hướng ra ngoài miền là $\mathbf{T}$ quay một phần tư vòng theo chiều kim đồng hồ:
 $$ \mathbf{n} = (T_2, -T_1) . $$
 Thật vậy, theo @def:positively-oriented-boundary, $\mathbf{T}$ quay ngược chiều kim đồng hồ hướng vào trong miền, nên $\mathbf{n}$ là vectơ ngược hướng với vectơ đó.
 
@@ -66,8 +66,6 @@ Với trường xuyên tâm $\mathbf{F} = (x, y)$, ta có $\operatorname{div} \m
 
 Với trường quay $\mathbf{G} = (-y, x)$, vai trò đổi ngược: $\operatorname{div} \mathbf{G} = 0$ và $\operatorname{curl} \mathbf{G} = 2$. Trên đường tròn, trường bằng $r\mathbf{T}$, nên thông lượng bằng 0 và lưu số bằng $2\pi r^2$.
 :::
-
-Trong Chương 15, cả hai dạng của định lý Green trở thành các định lý trong không gian. Dạng lưu số trở thành định lý Stokes, cho một mặt và đường cong biên của nó, và dạng thông lượng trở thành định lý Gauss, cho một khối và mặt biên của nó.
 
 ::: check chk:green-flux
 1. Tính $\operatorname{div} \mathbf{F}$ và $\operatorname{curl} \mathbf{F}$ với $\mathbf{F} = (x^2 - y, \ xy)$.

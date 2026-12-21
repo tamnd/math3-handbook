@@ -8,7 +8,7 @@ Which continuous functions can polynomials approximate, and on which spaces? Wei
 The function $|x|$ on $[-1, 1]$ (grey) and the polynomials $p_n(x^2)$ for $n = 1$, $2$ and $3$, of degrees $2$, $4$ and $8$. Here $p_n$ are the polynomials of N1 that tend to $\sqrt t$ on $[0, 1]$. The largest errors are $0.5$, $0.2590$ and $0.1761$, at $x = \pm 1$, $x = \pm 0.539$ and $x = \pm 0.376$.
 :::
 
-Marshall Stone turned this idea into a theorem about any compact metric space $K$ in 1937. A set of continuous functions on $K$ that is closed under sums, products and scalar multiples is dense in $C(K)$ as soon as it separates points and vanishes at no point. The proof uses $|x|$ to make maxima and minima of functions, and compactness to make finitely many of them enough. The theorem covers polynomials in several variables, trigonometric polynomials on the circle and many other algebras of functions.
+Marshall Stone turned this idea into a theorem about any compact metric space $K$ in 1937. A set of continuous functions on $K$ that is closed under sums, products and scalar multiples is dense in $C(K)$ as soon as it separates points and vanishes at no point. The proof uses $|x|$ to make maxima and minima of functions, and compactness to make finitely many of them enough.
 
 The last part of the chapter asks a sharper question. For a fixed degree $n$, which polynomial is closest to $f$? Chebyshev answered in 1854: the error of the best polynomial takes its largest absolute value $n + 2$ times, with alternating signs. This leads to the Chebyshev polynomials and to the exchange algorithm of Remez, which computes the best approximation. The chapter ends with a look back at the book.
 

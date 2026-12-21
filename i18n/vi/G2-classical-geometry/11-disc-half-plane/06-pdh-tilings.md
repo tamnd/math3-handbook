@@ -1,7 +1,7 @@
 ---
 title: Đường horocycle và các phép lát
 source: content/G2-classical-geometry/11-disc-half-plane/06-pdh-tilings.md
-source_hash: "c51a0db7"
+source_hash: "3c5345d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ $$0 = -\cos \frac{\pi}{p} \cos \theta + \sin \frac{\pi}{p} \sin \theta \cosh R,$
 nên $\cot \theta = \tan(\pi/p) \cosh R = \cot(\pi/q)$, và $\theta = \pi/q$. Vậy đa giác có các góc $2\pi/q$. Các phép quay quanh $0$ một góc $2\pi/p$ và các phép phản xạ qua các cạnh của nó sinh ra một nhóm các phép đẳng cự. Định lý đa giác của Poincaré [@poincare1882; @ratcliffe2019] chứng tỏ rằng các ảnh của đa giác dưới nhóm này phủ kín $\mathbb{D}$ và chỉ gặp nhau ở các cạnh và các đỉnh. Ở đây ta không chứng minh định lý đó. @fig:pdh-opening cho thấy trường hợp $\{7, 3\}$.
 :::
 
-Với $\{7, 3\}$ công thức cho $\cosh R = \cot(\pi/7) \cot(\pi/3) \approx 1.199$, nên $R \approx 0.621$ và các đỉnh nằm trên $|z| = \tanh(R/2) \approx 0.301$. Mỗi viên lát có diện tích $5\pi - 14\pi/3 = \pi/3$. Cùng phép đếm góc trên mặt cầu cho $1/p + 1/q > 1/2$ và năm khối Platon, còn trong mặt phẳng $1/p + 1/q = 1/2$ cho ba phép lát $\{3, 6\}$, $\{4, 4\}$ và $\{6, 3\}$. Trong mặt phẳng hyperbolic có vô hạn phép lát, mỗi phép ứng với một cặp có $1/p + 1/q < 1/2$.
+Với $\{7, 3\}$ công thức cho $\cosh R = \cot(\pi/7) \cot(\pi/3) \approx 1.199$, nên $R \approx 0.621$ và các đỉnh nằm trên $|z| = \tanh(R/2) \approx 0.301$. Mỗi viên lát có diện tích $5\pi - 14\pi/3 = \pi/3$. Trong mặt phẳng, cùng phép đếm góc cho $1/p + 1/q = 1/2$ và ba phép lát $\{3, 6\}$, $\{4, 4\}$ và $\{6, 3\}$.
 
 ## Phép lát modula {#sec:pdh-complex link=N5}
 
@@ -82,7 +82,7 @@ Các tích $s_2 s_1(z) = z + 1$ và $s_3 s_1(z) = -1/z$ có ma trận nguyên v�
 Phép lát $\mathbb{U}$ bởi tam giác $\Delta$ có các góc $\pi/2$, $\pi/3$ và $0$ (màu nhấn) cùng các ảnh của nó qua các phép phản xạ qua các cạnh. Mỗi viên lát có diện tích $\pi/6$.
 :::
 
-Giải tích phức gặp mô hình đĩa từ một phía khác. Các song ánh chỉnh hình của $\mathbb{D}$ là các ánh xạ của @thm:conf-disc-automorphisms, và đó là các phép đẳng cự của @thm:pdh-disc-isometries giữ nguyên hướng. Khoảng cách của @def:conf-hyperbolic-distance chính là khoảng cách của ta, vì $d(z, w) = d(0, \varphi_w(z)) = 2 \operatorname{artanh} |\varphi_w(z)|$. Khi đó bổ đề Schwarz-Pick (@thm:conf-schwarz-pick) nói rằng một ánh xạ chỉnh hình từ $\mathbb{D}$ vào chính nó không làm tăng khoảng cách hyperbolic.
+Các song ánh chỉnh hình của $\mathbb{D}$ là các ánh xạ của @thm:conf-disc-automorphisms, và đó là các phép đẳng cự của @thm:pdh-disc-isometries giữ nguyên hướng. Khoảng cách của @def:conf-hyperbolic-distance chính là khoảng cách của ta, vì $d(z, w) = d(0, \varphi_w(z)) = 2 \operatorname{artanh} |\varphi_w(z)|$. Khi đó bổ đề Schwarz-Pick (@thm:conf-schwarz-pick) nói rằng một ánh xạ chỉnh hình từ $\mathbb{D}$ vào chính nó không làm tăng khoảng cách hyperbolic.
 
 ::: check chk:pdh-tilings
 1. Tìm đường horocycle của $\mathbb{U}$ có tâm $0$ đi qua $i$.

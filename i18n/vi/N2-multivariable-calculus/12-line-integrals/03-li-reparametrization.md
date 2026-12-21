@@ -1,12 +1,12 @@
 ---
 title: Đổi tham số
 source: content/N2-multivariable-calculus/12-line-integrals/03-li-reparametrization.md
-source_hash: "88001cbf"
+source_hash: "ad094b4a"
 translator: agent
 reviewed_by: ""
 ---
 
-Một đường cong là một ánh xạ, nhưng trong hầu hết các bài toán, ta quan tâm đến đường mà nó vạch ra và chiều mà nó chạy. Đường tròn $(\cos t, \sin t)$ với $0 \le t \le 2\pi$ và đường tròn $(\cos 2u, \sin 2u)$ với $0 \le u \le \pi$ vạch ra cùng một đường theo cùng một chiều, với tốc độ khác nhau. Mục này cho thấy một tích phân đường không nhìn thấy tốc độ. Nó chỉ nhìn thấy chiều thông qua một dấu.
+Đường tròn $(\cos t, \sin t)$ với $0 \le t \le 2\pi$ và đường tròn $(\cos 2u, \sin 2u)$ với $0 \le u \le \pi$ vạch ra cùng một đường theo cùng một chiều, với tốc độ khác nhau. Một tích phân đường không nhìn thấy tốc độ, và nó chỉ nhìn thấy chiều thông qua một dấu.
 
 ## Tham số hóa lại
 
@@ -38,7 +38,7 @@ Với phần 3, hàm dưới dấu tích phân là $f(\boldsymbol{\gamma}(\varph
 ::: lean thm:line-integral-reparametrization
 :::
 
-Vậy tích phân đường của một trường vectơ phụ thuộc vào vết và vào một chiều, mà ta gọi là một định hướng của đường cong. Tích phân đường của một hàm chỉ phụ thuộc vào vết. @fig:li-reversal cho thấy lý do. Khi chiều thay đổi, mỗi vectơ vận tốc quay ngược lại và mỗi tích vô hướng $\mathbf{F} \cdot \boldsymbol{\gamma}'$ đổi dấu, nhưng tốc độ $\lVert \boldsymbol{\gamma}' \rVert$ giữ nguyên.
+Vậy tích phân đường của một trường vectơ phụ thuộc vào vết và vào một chiều, mà ta gọi là một định hướng của đường cong. Còn tích phân đường của một hàm chỉ phụ thuộc vào vết. @fig:li-reversal cho thấy lý do: khi chiều thay đổi, mỗi vectơ vận tốc quay ngược lại và mỗi tích vô hướng $\mathbf{F} \cdot \boldsymbol{\gamma}'$ đổi dấu, nhưng tốc độ $\lVert \boldsymbol{\gamma}' \rVert$ không đổi.
 
 ::: figure fig:li-reversal {fig=n2-reversal width=0.85}
 Trường quay $\mathbf{F}(x, y) = (-y, x)$ dọc theo nửa trên của đường tròn đơn vị, đi theo hai chiều. Tại ba điểm, vận tốc (ngắn, màu đen) và trường (dài, có màu) xuất phát từ đường cong. Ở bên trái, đường cong chạy ngược chiều kim đồng hồ từ $(1, 0)$ đến $(-1, 0)$, mỗi vận tốc chỉ dọc theo $\mathbf{F}$, và tích phân đường bằng $\pi$. Ở bên phải, cùng nửa đường tròn đó chạy theo chiều kim đồng hồ, mỗi vận tốc chỉ ngược với $\mathbf{F}$, và tích phân đường bằng $-\pi$.
@@ -52,7 +52,7 @@ cùng giá trị như với $(\cos t, \sin t)$, $0 \le t \le \pi$, trong @fig:li
 
 ## Đường đi có định hướng và tổng
 
-Nhờ @thm:line-integral-reparametrization, ta có thể cho một đường cong bằng vết và chiều của nó, và không cần đặt tên cho một tham số. “Đoạn thẳng từ $\mathbf{p}$ đến $\mathbf{q}$” nghĩa là một phép tham số hóa bất kỳ theo chiều đó. Ta dùng $\boldsymbol{\gamma}(t) = \mathbf{p} + t(\mathbf{q} - \mathbf{p})$ với $0 \le t \le 1$. “Đường tròn đơn vị, ngược chiều kim đồng hồ” nghĩa là $(\cos t, \sin t)$ với $0 \le t \le 2\pi$, hoặc một phép tham số hóa bất kỳ chạy một vòng theo cùng chiều. Với một đường cong đóng, đôi khi ta viết $\oint_{\boldsymbol{\gamma}} \mathbf{F} \cdot d\mathbf{r}$ để chỉ rằng đường cong là đóng.
+Nhờ @thm:line-integral-reparametrization, ta có thể cho một đường cong bằng vết và chiều của nó. “Đoạn thẳng từ $\mathbf{p}$ đến $\mathbf{q}$” nghĩa là một phép tham số hóa bất kỳ theo chiều đó, chẳng hạn $\boldsymbol{\gamma}(t) = \mathbf{p} + t(\mathbf{q} - \mathbf{p})$ với $0 \le t \le 1$. “Đường tròn đơn vị, ngược chiều kim đồng hồ” nghĩa là $(\cos t, \sin t)$ với $0 \le t \le 2\pi$, hoặc một phép tham số hóa bất kỳ chạy một vòng theo cùng chiều. Với một đường cong đóng, đôi khi ta viết $\oint_{\boldsymbol{\gamma}} \mathbf{F} \cdot d\mathbf{r}$.
 
 Theo @prop:li-rules, tích phân dọc theo một đường đi gồm nhiều khúc bằng tổng các tích phân dọc theo các khúc, mỗi khúc với chiều riêng của nó. Một đường đi chạy dọc theo một khúc rồi quay lại dọc theo chính khúc đó không đóng góp gì, theo phần 2 của định lý.
 

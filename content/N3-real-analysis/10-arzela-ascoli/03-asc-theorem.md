@@ -40,7 +40,7 @@ We choose infinite sets of indices $S_1 \supseteq S_2 \supseteq S_3 \supseteq \c
 Let $n_k$ be the $k$-th element of $S_k$. Since $S_{k+1} \subseteq S_k$, the $k$-th element of $S_k$ is at most the $k$-th element of $S_{k+1}$, which is less than its $(k+1)$-th element. So $n_k < n_{k+1}$. Fix $j$. For $k \ge j$ we have $n_k \in S_k \subseteq S_j$. So $(n_k)_{k \ge j}$ is an increasing sequence in $S_j$, and $(f_{n_k}(d_j))_{k \ge j}$ is a subsequence of a convergent sequence. It converges.
 :::
 
-@fig:asc-diagonal shows the choice. Row $k$ lists $S_k$, each row is part of the one above, and the subsequence runs down the diagonal.
+@fig:asc-diagonal shows the choice.
 
 ::: figure fig:asc-diagonal {fig=n3-asc-diagonal width=0.75}
 The diagonal argument with the sets $S_k = \{ 2^k j - 1 : j \ge 1 \}$. Along row $k$ the values converge at $d_1, \dots, d_k$. The circled $k$-th entry of row $k$ gives the indices $1, 7, 23, 63, 159, \dots$ of the diagonal subsequence. From place $k$ on, these indices lie in row $k$, so the values converge at each $d_k$.
@@ -60,7 +60,7 @@ $$ |f_n(x) - f_k(x)| \le |f_n(x) - f_n(d_i)| + |f_n(d_i) - f_k(d_i)| + |f_k(d_i)
 So $(f_n)$ is a Cauchy sequence in $C(K)$. This space is complete (@thm:nsp-ck-banach), so the sequence converges in it.
 :::
 
-@fig:asc-grid-proof shows the three steps of @eq:asc-three-steps. The first and the last steps are short by equicontinuity, and the middle one is short at the finitely many points $d_i$.
+@fig:asc-grid-proof shows the three steps of @eq:asc-three-steps.
 
 ::: figure fig:asc-grid-proof {fig=n3-asc-grid-proof width=0.65}
 The proof of @lem:asc-dense-convergence. The intervals of radius $\delta$ about the points $d_1, \dots, d_5$ cover $[0, 1]$, as the bars below the axis show. The functions $f_n$ and $f_m$ are close at each $d_i$. At a point $x$ near $d_5$, the dashed lines join $f_n(x)$ to $f_n(d_5)$, then to $f_m(d_5)$, then to $f_m(x)$. Each step is shorter than $\varepsilon/3$.
@@ -93,7 +93,7 @@ For the last claim, a compact set is closed and relatively compact. A closed set
 ::: lean thm:asc-arzela-ascoli
 :::
 
-The proof of 1 implies 2 shows that a relatively compact set of $C(K)$ is even uniformly equicontinuous. With @prop:asc-uniform-bound, the conditions 2 and 3 are equivalent directly. The theorem and its proof hold for maps $K \to \mathbb{R}^m$, with the norm $\lVert f \rVert_\infty = \max_{x \in K} |f(x)|$ for a norm $|\cdot|$ on $\mathbb{R}^m$. The only change is that @prop:asc-diagonal uses @prop:cpt-rm-sequential in place of @thm:bolzano-weierstrass.
+The theorem and its proof hold for maps $K \to \mathbb{R}^m$, with the norm $\lVert f \rVert_\infty = \max_{x \in K} |f(x)|$ for a norm $|\cdot|$ on $\mathbb{R}^m$. The only change is that @prop:asc-diagonal uses @prop:cpt-rm-sequential in place of @thm:bolzano-weierstrass.
 
 ::: example ex:asc-compact-sets (Compact sets of functions)
 1. Let $L, R \ge 0$. The set of the $f \in C[a, b]$ with $|f(a)| \le R$ and $|f(x) - f(x')| \le L|x - x'|$ for all $x, x'$ is compact. It is equicontinuous by @prop:asc-lipschitz-family, and bounded since $|f(x)| \le R + L(b - a)$. It is closed, since uniform limits keep both inequalities.
@@ -101,7 +101,7 @@ The proof of 1 implies 2 shows that a relatively compact set of $C(K)$ is even u
 3. The closed unit ball of $C[0, 1]$ is closed and bounded but not equicontinuous, since it contains the functions $x^n$ (@ex:asc-equicontinuous). So it is not compact, as @cor:nsp-compact-ball says.
 :::
 
-@fig:asc-opening in the chapter introduction shows both cases. The functions $\sin(nx)$ have no common $\delta$, and no subsequence converges uniformly. The functions $\sin(x + n)$ have slopes at most $1$, so a subsequence converges, as the theorem says.
+@fig:asc-opening shows both cases: the functions $\sin(nx)$ have no common $\delta$, while the functions $\sin(x + n)$ have slopes at most $1$, so a subsequence converges.
 
 ::: pitfall
 The theorem needs a compact space $K$. On $\mathbb{R}$, let $f$ be a continuous function that vanishes outside $[0, 1]$ and has $f(\tfrac12) = 1$, with slopes at most $2$. Its translates $f_n(x) = f(x - 2n)$ form a bounded and uniformly equicontinuous family in the space $C_b(\mathbb{R})$ of @thm:nsp-ck-banach. But $\lVert f_n - f_m \rVert_\infty = 1$ for $n \ne m$, so no subsequence converges uniformly. The bumps escape to infinity, and no finite set of points controls them.

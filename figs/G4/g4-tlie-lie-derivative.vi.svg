@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.89pt" height="160.44pt" viewBox="0 0 373.89 160.44">
 <!-- figure g4-tlie-lie-derivative from figs/G4/g4-tlie-lie-derivative.py, function lie_derivative; fig:tlie-lie-derivative -->
-<metadata id="m3-figure">{"name": "g4-tlie-lie-derivative", "source": "figs/G4/g4-tlie-lie-derivative.py", "function": "lie_derivative", "labels": ["fig:tlie-lie-derivative"], "sha256": "32e82985f65bb8d99eaa65be35419e9d5d0f06382c7350a73d11be8ccb8267fc", "alt": "Two panels. On the left, an arc of the unit circle from a point p on the right, with three equal horizontal arrows at three points of the arc, and three arrows at p that turn downwards. On the right, the point p with arrows of length one that turn clockwise; their tips lie on a circle, and a short downward arrow at the first tip is the velocity of the tips."}</metadata>
+<metadata id="m3-figure">{"name": "g4-tlie-lie-derivative", "source": "figs/G4/g4-tlie-lie-derivative.py", "function": "lie_derivative", "labels": ["fig:tlie-lie-derivative"], "sha256": "b9594f168c0c0ffba1d466fb16b93f59557b5cac8575d749bd451df4d04d80a8", "alt": "Two panels. On the left, an arc of the unit circle from a point p on the right, with three equal horizontal arrows at three points of the arc, and three arrows at p that turn downwards. On the right, the point p with arrows of length one that turn clockwise; their tips lie on a circle, and a short downward arrow at the first tip is the velocity of the tips."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -120,6 +120,7 @@
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 342.37 -67.3 L 342.37 -97.76 " transform="matrix(0.997, 0, 0, -0.997, -1.465, 2.232)"/>
 <path fill="#1f2328" stroke-width="0.889" stroke="#1f2328" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0, 0.997, 0.997, 0, 339.717, 97.572)"/>
 <path fill="#1f2328" d="M 274.34 69.29 C 274.34 68.36 273.59 67.61 272.66 67.61 C 271.72 67.61 270.97 68.36 270.97 69.29 C 270.97 70.23 271.72 70.98 272.66 70.98 C 273.59 70.98 274.34 70.23 274.34 69.29 Z M 274.34 69.29 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 360.39 58.39 L 343.73 58.39 C 343.18 58.39 342.74 58.84 342.74 59.39 L 342.74 65.3 C 342.74 65.85 343.18 66.3 343.73 66.3 L 360.39 66.3 C 360.93 66.3 361.38 65.85 361.38 65.3 L 361.38 59.39 C 361.38 58.84 360.93 58.39 360.39 58.39 Z M 360.39 58.39 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="344.23" y="64.729"/>
 </g>
@@ -129,6 +130,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="356.191" y="64.729"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 326.35 97.48 L 304.26 97.48 C 303.71 97.48 303.27 97.93 303.27 98.47 L 303.27 104.41 C 303.27 104.95 303.71 105.4 304.26 105.4 L 326.35 105.4 C 326.9 105.4 327.34 104.95 327.34 104.41 L 327.34 98.47 C 327.34 97.93 326.9 97.48 326.35 97.48 Z M 326.35 97.48 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="304.754" y="103.822"/>
 </g>
@@ -140,6 +142,7 @@
 <use xlink:href="#glyph-0-7" x="320.409" y="103.822"/>
 <use xlink:href="#glyph-0-8" x="322.156" y="103.822"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 329.57 128.73 L 312.91 128.73 C 312.37 128.73 311.92 129.17 311.92 129.72 L 311.92 135.62 C 311.92 136.17 312.37 136.61 312.91 136.61 L 329.57 136.61 C 330.12 136.61 330.56 136.17 330.56 135.62 L 330.56 129.72 C 330.56 129.17 330.12 128.73 329.57 128.73 Z M 329.57 128.73 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="313.411" y="135.046"/>
 </g>

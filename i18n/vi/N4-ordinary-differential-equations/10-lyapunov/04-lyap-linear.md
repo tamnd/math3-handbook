@@ -1,7 +1,7 @@
 ---
 title: "Hệ tuyến tính và phương trình Lyapunov"
 source: content/N4-ordinary-differential-equations/10-lyapunov/04-lyap-linear.md
-source_hash: "6b30fab0"
+source_hash: "c049ae7b"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Bước từ 3 suy ra 1 nói nhiều hơn: chỉ một ma trận xác định d�
 
 ## Lại nói về tuyến tính hóa
 
-Định lý của Chương 9 về các điểm cân bằng hút nói rằng $\mathbf{p}$ ổn định tiệm cận khi mọi trị riêng của $D\mathbf{f}(\mathbf{p})$ có phần thực âm. Phương trình Lyapunov cho một chứng minh thứ hai, với một hàm Lyapunov tường minh. Ta viết $\lVert P \rVert$ cho [[operator-norm|chuẩn toán tử]].
+Phương trình Lyapunov cho một chứng minh thứ hai của định lý của Chương 9 về các điểm cân bằng hút, với một hàm Lyapunov tường minh. Ta viết $\lVert P \rVert$ cho [[operator-norm|chuẩn toán tử]].
 
 ::: corollary cor:lyap-linearization (Một hàm Lyapunov bậc hai từ tuyến tính hóa)
 Cho $\mathbf{f}$ thuộc lớp $C^1$ trên tập mở $W \subseteq \mathbb{R}^n$, cho $\mathbf{p} \in W$ là một điểm cân bằng, và giả sử mọi trị riêng của $A = D\mathbf{f}(\mathbf{p})$ có phần thực âm. Cho $P$ là nghiệm của $A^{\mathsf T} P + PA = -I$. Khi đó $V(\mathbf{x}) = (\mathbf{x} - \mathbf{p})^{\mathsf T} P (\mathbf{x} - \mathbf{p})$ là một hàm Lyapunov chặt của $\mathbf{f}$ trên một hình cầu $B_\rho$ nào đó tâm $\mathbf{p}$, và $\mathbf{p}$ ổn định tiệm cận.
@@ -124,7 +124,7 @@ for i := 0; i < n; i++ {
 }
 ```
 
-Các phép kiểm thử đối chiếu `Solve` với @ex:lyap-equation-2x2 và với con lắc của @ex:lyap-pendulum-quadratic. Chúng cũng dùng ma trận $\begin{pmatrix} -1 & 2 & 0 \\ 0 & -1 & 2 \\ 0 & 0 & -1 \end{pmatrix}$, với nghiệm $P = \begin{pmatrix} \frac12 & \frac12 & \frac12 \\ \frac12 & \frac32 & 2 \\ \frac12 & 2 & \frac92 \end{pmatrix}$ và phần dư dưới $10^{-12}$. Với điểm yên ngựa $\operatorname{diag}(2, -1)$, chúng kiểm tra rằng $P$ không xác định dương, và với tâm có các trị riêng $\pm i$, rằng phương pháp báo một hệ suy biến. Phương pháp cần cỡ $n^6$ phép toán, chấp nhận được khi $n$ nhỏ. Với $n$ lớn có những phương pháp cỡ $n^3$, trước hết đưa $A$ về dạng tam giác.
+Các phép kiểm thử đối chiếu `Solve` với @ex:lyap-equation-2x2 và với con lắc của @ex:lyap-pendulum-quadratic. Chúng cũng dùng ma trận $\begin{pmatrix} -1 & 2 & 0 \\ 0 & -1 & 2 \\ 0 & 0 & -1 \end{pmatrix}$, với nghiệm $P = \begin{pmatrix} \frac12 & \frac12 & \frac12 \\ \frac12 & \frac32 & 2 \\ \frac12 & 2 & \frac92 \end{pmatrix}$ và phần dư dưới $10^{-12}$. Với điểm yên ngựa $\operatorname{diag}(2, -1)$, chúng kiểm tra rằng $P$ không xác định dương, và với tâm có các trị riêng $\pm i$, rằng phương pháp báo một hệ suy biến.
 
 ::: check chk:lyap-linear
 1. Giải $A^{\mathsf T} P + PA = -I$ với $A = \operatorname{diag}(-1, -3)$.

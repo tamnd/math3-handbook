@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.66pt" height="133.01pt" viewBox="0 0 302.66 133.01">
 <!-- figure g5-fgrp-path-homotopy from figs/G5/g5-fgrp-path-homotopy.py, function plot; fig:fgrp-path-homotopy -->
-<metadata id="m3-figure">{"name": "g5-fgrp-path-homotopy", "source": "figs/G5/g5-fgrp-path-homotopy.py", "function": "plot", "labels": ["fig:fgrp-path-homotopy"], "sha256": "aaee7d10ea67c394f3f5ea1e0e0deee02ba66a90ec3efdd25cbc1ad1088f5650", "alt": "Two pictures. On the left a square: the bottom side is marked f, the top side g, the left side x_0 and the right side x_1. On the right two points x_0 and x_1 in the plane, joined by a lower path f and an upper path g, with three dashed paths between them. A small round hole lies above all the paths."}</metadata>
+<metadata id="m3-figure">{"name": "g5-fgrp-path-homotopy", "source": "figs/G5/g5-fgrp-path-homotopy.py", "function": "plot", "labels": ["fig:fgrp-path-homotopy"], "sha256": "973284f81d777a6036968c15dbb3d745c9733850fc003a764591fa7d61012086", "alt": "Two pictures. On the left a square: the bottom side is marked f, the top side g, the left side x_0 and the right side x_1. On the right two points x_0 and x_1 in the plane, joined by a lower path f and an upper path g, with three dashed paths between them. A small round hole lies above all the paths."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -39,38 +39,38 @@
 </g>
 </g>
 </defs>
-<path fill="#e9efdf" d="M 15.61 71.28 L 56.29 71.28 L 56.29 30.59 L 15.61 30.59 Z M 15.61 71.28 "/>
-<path fill="none" stroke-width="1.196" stroke="#6e962c" stroke-miterlimit="10" d="M 23.95 -69.82 L 64.94 -69.82 " transform="matrix(0.993, 0, 0, -0.993, -8.17, 1.979)"/>
-<path fill="none" stroke-width="1.196" stroke="#6e962c" stroke-miterlimit="10" d="M 23.95 -28.83 L 64.94 -28.83 " transform="matrix(0.993, 0, 0, -0.993, -8.17, 1.979)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 23.95 -69.82 L 23.95 -28.83 " transform="matrix(0.993, 0, 0, -0.993, -8.17, 1.979)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 64.94 -69.82 L 64.94 -28.83 " transform="matrix(0.993, 0, 0, -0.993, -8.17, 1.979)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 85.44 -65.71 L 85.44 -35.49 " transform="matrix(0.993, 0, 0, -0.993, -8.17, 1.979)"/>
-<path fill="#6b7280" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.93 Z M 3.4 0 " transform="matrix(0, -0.993, -0.993, 0, 76.636, 38.751)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 28.07 -82.09 L 58.28 -82.09 " transform="matrix(0.993, 0, 0, -0.993, -8.17, 1.979)"/>
-<path fill="#6b7280" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0.993, 0, 0, -0.993, 48.137, 83.465)"/>
+<path fill="#e9efdf" d="M 15.61 68.21 L 56.29 68.21 L 56.29 27.53 L 15.61 27.53 Z M 15.61 68.21 "/>
+<path fill="none" stroke-width="1.196" stroke="#6e962c" stroke-miterlimit="10" d="M 23.95 -66.73 L 64.94 -66.73 " transform="matrix(0.993, 0, 0, -0.993, -8.17, 1.979)"/>
+<path fill="none" stroke-width="1.196" stroke="#6e962c" stroke-miterlimit="10" d="M 23.95 -25.74 L 64.94 -25.74 " transform="matrix(0.993, 0, 0, -0.993, -8.17, 1.979)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 23.95 -66.73 L 23.95 -25.74 " transform="matrix(0.993, 0, 0, -0.993, -8.17, 1.979)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 64.94 -66.73 L 64.94 -25.74 " transform="matrix(0.993, 0, 0, -0.993, -8.17, 1.979)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 85.44 -62.65 L 85.44 -32.43 " transform="matrix(0.993, 0, 0, -0.993, -8.17, 1.979)"/>
+<path fill="#6b7280" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.93 Z M 3.4 0 " transform="matrix(0, -0.993, -0.993, 0, 76.636, 35.712)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 28.07 -85.18 L 58.28 -85.18 " transform="matrix(0.993, 0, 0, -0.993, -8.17, 1.979)"/>
+<path fill="#6b7280" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0.993, 0, 0, -0.993, 48.137, 86.532)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="33.328" y="81.342"/>
+<use xlink:href="#glyph-0-0" x="33.328" y="78.303"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="33.506" y="24.601"/>
+<use xlink:href="#glyph-0-1" x="33.506" y="21.562"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="4.411" y="51.927"/>
+<use xlink:href="#glyph-0-2" x="4.411" y="48.861"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="8.505" y="53.797"/>
+<use xlink:href="#glyph-1-0" x="8.505" y="50.73"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="60.168" y="51.951"/>
+<use xlink:href="#glyph-0-2" x="60.168" y="48.884"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="64.263" y="53.82"/>
+<use xlink:href="#glyph-1-1" x="64.263" y="50.753"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-3" x="80.512" y="53.39"/>
+<use xlink:href="#glyph-0-3" x="80.512" y="50.323"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-4" x="34.356" y="91.248"/>
+<use xlink:href="#glyph-0-4" x="34.356" y="94.287"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="39.87" y="124.939"/>

@@ -63,15 +63,15 @@ DIFF = J0 - FORM
 @figure("n4-frob-bessel-asymptotic", size=(FULL, H_IN), panels=2, aspect="auto", alt=ALT)
 def bessel_asymptotic(a, b):
     a.view(-0.6, 13.2, -0.6, 1.3)
-    a.axes(0, 12.5, -0.55, 1.2, xlabel="x", ylabel="y", xticks=[4, 8], yticks=[-0.5, 0.5, 1])
+    a.axes(0, 12.5, -0.55, 1.2, xlabel="x", ylabel="y", xticks=[4, 8], yticks=[-0.5, 0.5, 1], halo=True)
     sel = XS <= 12.0
     a.path([(float(x), float(y)) for x, y in zip(XS[sel], FORM[sel]) if abs(y) <= 1.2], color="series2",
            width=style.VECTOR, dash="dashed")
     a.path([(float(x), float(y)) for x, y in zip(XS[sel], J0[sel])], color="series1", width=style.CURVE)
-    a.label((0.4, 1.0), "J_0", pos="right", color="series1", size="footnotesize")
+    a.label((0.4, 1.0), "J_0", pos="right", color="series1", size="footnotesize", halo=True)
     a.caption = r"$J_0$ and its form"
     b.view(1.0, 32.0, -0.021, 0.021)
-    b.axes(3, 30.5, -0.02, 0.02, xlabel="x", ylabel="", xticks=[10, 20], yticks=[-0.01, 0.01], origin=(3.0, 0.0), zero="")
+    b.axes(3, 30.5, -0.02, 0.02, xlabel="x", ylabel="", xticks=[10, 20], yticks=[-0.01, 0.01], origin=(3.0, 0.0), zero="", halo=True)
     sel = XS >= 3.0
     b.path([(float(x), float(y)) for x, y in zip(XS[sel], DIFF[sel])], color="series1", width=style.VECTOR)
     b.caption = r"the difference"

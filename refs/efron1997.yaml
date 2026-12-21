@@ -1,0 +1,12 @@
+key: efron1997
+type: article
+authors: [Bradley Efron, Robert Tibshirani]
+title: "Improvements on cross-validation: the .632+ bootstrap method"
+journal: Journal of the American Statistical Association
+volume: 92
+number: 438
+year: 1997
+pages: 548-560
+doi: 10.1080/01621459.1997.10474007
+open: false
+note: Defines the .632+ estimator, which raises the weight of the leave-one-out bootstrap error when the fit overfits, measured by the no-information error rate.

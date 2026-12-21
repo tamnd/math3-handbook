@@ -1,7 +1,7 @@
 ---
 title: Nhóm các phép quay
 source: content/G4-manifolds/01-smooth-manifolds/06-smf-rotations.md
-source_hash: "0c9d0937"
+source_hash: "a628ebda"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,8 +30,6 @@ Vết cho ta $\cos\theta$, và do đó cho $\theta \in [0, \pi]$. Từ @eq:smf-r
 
 ## Quả cầu bán kính $\pi$
 
-Bổ đề gợi ý một hình ảnh. Đưa phép quay $R(\mathbf{n}, \theta)$ tới vectơ $\theta\mathbf{n}$, có độ dài $\theta \le \pi$. Mỗi phép quay có góc nhỏ hơn $\pi$ nhận được một điểm của quả cầu mở bán kính $\pi$, và mỗi phép quay có góc $\pi$ nhận được hai điểm đối nhau của mặt cầu biên.
-
 ::: proposition prop:smf-so3-ball (Nhóm các phép quay như một quả cầu)
 Cho $\bar B$ là quả cầu đóng bán kính $\pi$ trong $\mathbb{R}^3$, và định nghĩa $F \colon \bar B \to SO(3)$ bởi $F(\mathbf{v}) = R(\mathbf{v}/\lVert \mathbf{v} \rVert, \lVert \mathbf{v} \rVert)$ và $F(\mathbf{0}) = I$.
 
@@ -50,13 +48,11 @@ Hai hệ số thác triển thành các hàm liên tục tại $\mathbf{v} = \ma
 3. Cho $G(\mathbf{v}) = \big( \sin(\lVert \mathbf{v} \rVert/2) \, \mathbf{v}/\lVert \mathbf{v} \rVert, \ \cos(\lVert \mathbf{v} \rVert/2) \big)$, với $G(\mathbf{0}) = (0, 0, 0, 1)$. Nó là một phép đồng phôi từ $\bar B$ lên bán cầu trên đóng $\{ \mathbf{x} \in S^3 : x^4 \ge 0 \}$, với nghịch đảo $\mathbf{x} \mapsto 2\arccos(x^4) \, (x^1, x^2, x^3)/\lVert (x^1, x^2, x^3) \rVert$, và $(0, 0, 0, 1) \mapsto \mathbf{0}$. Với $\lVert \mathbf{v} \rVert = \pi$, nó cho $G(-\mathbf{v}) = -G(\mathbf{v})$, một điểm của xích đạo $x^4 = 0$. Mỗi đường thẳng qua $0$ trong $\mathbb{R}^4$ cắt bán cầu trên đóng tại một điểm, hoặc tại hai điểm đối nhau của xích đạo. Vậy $\mathbb{R}P^3$ là bán cầu trên đóng với các điểm đối nhau của xích đạo được dán lại, như với $\mathbb{R}P^2$ trong @sec:smf-four-examples. Qua $G$, đây là $\bar B/{\sim}$.
 :::
 
-@fig:smf-so3-ball cho thấy hình ảnh này. Gần một phép quay có góc nhỏ hơn $\pi$, quả cầu mở là một bản đồ tốt. Gần một phép quay có góc $\pi$, một lân cận nhỏ gồm hai nửa quả cầu ở hai đầu đối nhau của một đường kính, được dán dọc theo mặt phẳng của chúng qua tâm quả cầu. Vậy tại đó hình ảnh này không phải là một bản đồ, và ta cần các bản đồ khác.
+@fig:smf-so3-ball cho thấy quả cầu này. Gần một phép quay có góc nhỏ hơn $\pi$, quả cầu mở là một bản đồ tốt. Gần một phép quay có góc $\pi$, một lân cận nhỏ gồm hai nửa quả cầu ở hai đầu đối nhau của một đường kính, được dán dọc theo mặt phẳng của chúng qua tâm quả cầu. Vậy tại đó hình ảnh này không phải là một bản đồ, và ta cần các bản đồ khác.
 
 ::: figure fig:smf-so3-ball {fig=g4-smf-so3-ball width=0.55}
 Nhóm các phép quay như quả cầu đóng bán kính $\pi$. Tâm là phép đồng nhất $I$. Điểm $R_1$ là phép quay một góc $\pi/2$ quanh trục thẳng đứng, và $R_2$ là phép quay một góc $2\pi/3$ quanh một trục hướng về phía người đọc. Hai đầu của đường kính nét đứt là cùng một phép quay $R_3$, phép quay một góc $\pi$ quanh trục tọa độ thứ nhất.
 :::
-
-Quả cầu cho thấy một sự thật khó nhìn ra từ các ma trận. Bắt đầu tại $I$ và đi ra theo một đường kính tới biên. Bạn tới đầu đối diện và đi ngược về $I$. Vòng lặp các phép quay này, gồm các phép quay quanh một trục với góc từ $0$ tới $2\pi$, không thể co về $I$ trong $SO(3)$, trong khi cùng vòng lặp đó chạy hai lần thì co được. Đây là lý do của “mẹo thắt lưng” trong vật lý, và Chương 12 chứng minh điều này bằng cách nâng các vòng lặp qua phủ kép $S^3 \to SO(3)$.
 
 ## Các bản đồ Cayley
 
@@ -96,8 +92,6 @@ Cho $A \in SO(3)$. Nếu góc của nó nhỏ hơn $\pi$, thì $A \in V_I$. Trá
 $$ \operatorname{tr}(B^{\mathsf T} A) = \operatorname{tr}\big( 4 (\mathbf{e}_i \cdot \mathbf{n}) \, \mathbf{e}_i\mathbf{n}^{\mathsf T} - 2\mathbf{e}_i\mathbf{e}_i^{\mathsf T} - 2\mathbf{n}\mathbf{n}^{\mathsf T} + I \big) = 4(n^i)^2 - 1 > -1 , $$
 nên $B^{\mathsf T} A$ có góc nhỏ hơn $\pi$, và $A \in V_B$.
 :::
-
-Chương 3 chứng minh nhiều hơn: $SO(3)$ là một đa tạp con của $\mathbb{R}^9$, và cấu trúc này chính là cấu trúc của định lý. Chương 12 biến $SO(3)$ thành ví dụ đầu tiên của một nhóm Lie.
 
 ## Tính toán với các phép quay
 

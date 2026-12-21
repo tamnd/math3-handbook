@@ -1,7 +1,7 @@
 ---
 title: Phép dán
 source: content/G4-manifolds/06-vector-bundles/07-vbd-clutching.md
-source_hash: "1216a5bd"
+source_hash: "58065c68"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Ngược lại, nếu $E$ là một phân thớ hạng $k$ trên $S^2$ với cá
 
 Với hai tập, điều kiện đối chu trình chỉ đòi hỏi $g_{NS} = g_{SN}^{-1}$, nên mỗi ánh xạ trơn $c$ cho một phân thớ. Vòng hằng $c = I$ cho phân thớ tầm thường. Với $k = 2$, các vòng $R_m(\theta)$, tức phép quay một góc $m\theta$ với một số nguyên $m$, cho các phân thớ $E_{R_m}$ hạng $2$. Với phân thớ tiếp xúc cùng các tầm thường hóa tọa độ, @eq:vbd-ts2-transition cho hàm dán
 $$ c_{TS^2}(\theta) = I - 2\mathbf{u}\mathbf{u}^{\mathsf T} = \begin{pmatrix} -\cos 2\theta & -\sin 2\theta \\ -\sin 2\theta & \cos 2\theta \end{pmatrix} . $$ {#eq:vbd-ts2-clutching}
-Đây là phép phản xạ qua đường thẳng trực giao với $\mathbf{u}$. Trên đường tròn $\lVert \mathbf{u} \rVert = r$, hàm chuyển bằng $r^{-2}$ nhân với cùng ma trận đó.
+Trên đường tròn $\lVert \mathbf{u} \rVert = r$, hàm chuyển bằng $r^{-2}$ nhân với cùng ma trận đó.
 
 ## Số vòng quấn của một vòng ma trận
 
@@ -56,7 +56,7 @@ Phần đầu là @ex:vbd-winding-examples. Trên đường tròn bán kính $r$
 (a) Mặt cầu với vectơ tọa độ $\partial/\partial u^1$ của $\varphi_N$ (xanh lam) và của $\varphi_S$ (cam) tại mười hai điểm trên xích đạo. Hai khung được dán bởi @eq:vbd-ts2-clutching. (b) Cột thứ nhất của $c_{TS^2}(\theta)$, vẽ tại điểm $(\cos\theta, \sin\theta)$ với mười hai giá trị của $\theta$. Nó quay hai vòng khi điểm đi một vòng.
 :::
 
-Máy tính đọc số vòng quấn từ các mẫu. Bước góc từ một mẫu sang mẫu kế tiếp được lấy trong $(-\pi, \pi]$, và các bước được cộng lại.
+Máy tính đọc số vòng quấn từ các mẫu.
 
 ::: algorithm alg:vbd-clutching (Số vòng quấn của một vòng ma trận)
 Đầu vào: một vòng $A$ gồm các ma trận $2 \times 2$ khả nghịch, và số mẫu $n$.
@@ -130,11 +130,11 @@ Bây giờ ta co xích đạo về các cực. Với $0 \le s \le 1$, đặt
 $$ A_s(\theta) = b\big( \varphi_S^{-1}((1 - s)\mathbf{u}) \big) \, a\big( \varphi_N^{-1}((1 - s)\mathbf{u}) \big)^{-1} , \qquad \mathbf{u} = (\cos\theta, \sin\theta) . $$
 Điểm $\varphi_S^{-1}((1 - s)\mathbf{u})$ di chuyển từ xích đạo đến $N$, nơi $b$ xác định, và $\varphi_N^{-1}((1 - s)\mathbf{u})$ di chuyển đến $S$, nơi $a$ xác định. Do đó $A_s(\theta)$ khả nghịch và trơn theo $(s, \theta)$. Tại $s = 0$, cả hai điểm đều là điểm $\mathbf{u}$ của xích đạo, và $A_0 = c_{TS^2}$ theo @eq:vbd-frame-split. Tại $s = 1$, vòng $A_1(\theta) = b(N) \, a(S)^{-1}$ là hằng. Theo @lem:vbd-winding-homotopy, $w(c_{TS^2}) = w(A_1) = 0$. Điều này mâu thuẫn với @prop:vbd-clutching-degree, nên không có khung toàn cục nào.
 
-Lập luận này còn cho thấy nhiều hơn. Nếu một phân thớ trên $S^2$ với các tầm thường hóa trên hai chỏm là tầm thường, thì hàm dán của nó có thể biến dạng về một vòng hằng, và số vòng quấn của nó bằng $0$. Do đó $E_{R_m}$ không tầm thường khi $m \ne 0$. Người ta có thể chứng minh rằng các lớp đẳng cấu của các phân thớ có định hướng hạng $2$ trên $S^2$ tương ứng với các số nguyên, thông qua số vòng quấn của một hàm dán có định thức dương [@steenrod1951]. Nếu ta thay bản đồ $\varphi_S$ bằng cách hợp với phép phản xạ $(u^1, u^2) \mapsto (u^1, -u^2)$, thì hàm dán của $TS^2$ trở thành một vòng các phép quay với số vòng quấn $-2$ (@exr:vbd-clutching-ts2). Con số $2$, sai khác một dấu do các bản đồ quyết định, không phải là ngẫu nhiên: nó là đặc trưng Euler của $S^2$, mà Chương 10 sẽ gặp lại.
+Lập luận này còn cho thấy nhiều hơn. Nếu một phân thớ trên $S^2$ với các tầm thường hóa trên hai chỏm là tầm thường, thì hàm dán của nó có thể biến dạng về một vòng hằng, và số vòng quấn của nó bằng $0$. Do đó $E_{R_m}$ không tầm thường khi $m \ne 0$. Người ta có thể chứng minh rằng các lớp đẳng cấu của các phân thớ có định hướng hạng $2$ trên $S^2$ tương ứng với các số nguyên, thông qua số vòng quấn của một hàm dán có định thức dương [@steenrod1951]. Nếu ta thay bản đồ $\varphi_S$ bằng cách hợp với phép phản xạ $(u^1, u^2) \mapsto (u^1, -u^2)$, thì hàm dán của $TS^2$ trở thành một vòng các phép quay với số vòng quấn $-2$ (@exr:vbd-clutching-ts2).
 
 ## Phân thớ đường thẳng trên đường tròn
 
-Đường tròn là hai cung dán với nhau tại hai chỗ, và một phân thớ đường thẳng trên nó được xác định bởi hai dấu. Định lý tiếp theo nói rằng chỉ có hai phân thớ đường thẳng trên $S^1$.
+Đường tròn là hai cung dán với nhau tại hai chỗ, và một phân thớ đường thẳng trên nó được xác định bởi hai dấu.
 
 ::: theorem thm:vbd-line-bundles-circle (Phân thớ đường thẳng trên đường tròn)
 Mỗi phân thớ đường thẳng trơn trên $S^1$ đẳng cấu với mặt trụ $E_0$ hoặc với dải Möbius $E_1$, và không đẳng cấu với cả hai.
@@ -152,7 +152,7 @@ Với dải Möbius, lấy $\Phi_j$ từ @eq:vbd-mobius-chart với các góc c�
 Giả sử $\epsilon(L) = -1$. Phân thớ $\mathrm{Hom}(E_1, L)$ có các hàm chuyển $g^L_{j, j+1} / g^{E_1}_{j, j+1}$, theo @sec:vbd-constructions, với các dấu $\epsilon_j(L) \, \epsilon_j(E_1)$. Tích của chúng là $(-1)(-1) = 1$, nên $\mathrm{Hom}(E_1, L)$ tầm thường, và nó có một lát cắt $F$ không triệt tiêu tại điểm nào. Khi đó $F$ là một đồng cấu phân thớ $E_1 \to L$ là đẳng cấu trên mỗi thớ, nên là một đẳng cấu theo @lem:vbd-fibrewise-iso.
 :::
 
-Vậy tích dấu $\epsilon(L)$ là một bất biến đầy đủ của các phân thớ đường thẳng trên đường tròn. Tích tensor của các phân thớ đường thẳng nhân các tích dấu với nhau, vì các hàm chuyển nhân với nhau. Do đó ta lại có $E_1 \otimes E_1 \cong E_0$, và các phân thớ đường thẳng trên $S^1$ tạo thành một nhóm hai phần tử với phép toán $\otimes$. Chương 9 sẽ gặp lại dấu này, dưới dạng tính định hướng được của một phân thớ.
+Vậy tích dấu $\epsilon(L)$ là một bất biến đầy đủ của các phân thớ đường thẳng trên đường tròn. Tích tensor của các phân thớ đường thẳng nhân các tích dấu với nhau, vì các hàm chuyển nhân với nhau. Do đó ta lại có $E_1 \otimes E_1 \cong E_0$, và các phân thớ đường thẳng trên $S^1$ tạo thành một nhóm hai phần tử với phép toán $\otimes$.
 
 ::: check chk:vbd-clutching
 1. Số vòng quấn của vòng $\theta \mapsto \operatorname{diag}(e^{\cos\theta}, 1) \, R_3(\theta)$ là bao nhiêu?

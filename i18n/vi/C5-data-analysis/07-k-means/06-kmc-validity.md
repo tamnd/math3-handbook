@@ -1,12 +1,12 @@
 ---
 title: "Bao nhiêu cụm, và tốt đến đâu"
 source: content/C5-data-analysis/07-k-means/06-kmc-validity.md
-source_hash: "d43aaa19"
+source_hash: "014ed541"
 translator: agent
 reviewed_by: ""
 ---
 
-Mọi phương pháp của chương này đều trả về các cụm với bất kỳ $k$ nào, kể cả với dữ liệu hoàn toàn không có nhóm. Mục này hỏi dữ liệu ủng hộ bao nhiêu cụm, và các cụm khớp với các lớp đã biết tốt đến đâu.
+Mọi phương pháp của chương này đều trả về các cụm với bất kỳ $k$ nào, kể cả với dữ liệu hoàn toàn không có nhóm.
 
 ## Khuỷu
 
@@ -51,7 +51,7 @@ Tibshirani, Walther và Hastie so sánh $\log W_k$ với giá trị của nó tr
 $$ \operatorname{Gap}(k) = \frac{1}{B} \sum_{b=1}^{B} \log W^{*b}_k - \log W_k . $$ {#eq:kmc-gap}
 Cho $\mathrm{sd}_k$ là độ lệch chuẩn của $B$ giá trị $\log W^{*b}_k$, với số chia $B$, và cho $s_k = \mathrm{sd}_k \sqrt{1 + 1/B}$. Quy tắc chọn $k$ nhỏ nhất với $\operatorname{Gap}(k) \ge \operatorname{Gap}(k + 1) - s_{k+1}$.
 
-Thống kê khoảng cách đo xem $W_k$ giảm trên dữ liệu nhanh hơn bao nhiêu so với trên các điểm đều. Với chim cánh cụt, với $B = 20$, thống kê khoảng cách tăng từ 0.52 tại $k = 1$ lên 1.36 tại $k = 3$ và 1.58 tại $k = 5$, rồi đi ngang. Quy tắc chọn $k = 5$. Lựa chọn này mong manh. Các giá trị với $k = 5, \dots, 8$ cách nhau không quá 0.02, cỡ một sai số chuẩn. Với 10 lần chạy k-means cho mỗi lần khớp thay vì 20, quy tắc chọn 6.
+Với chim cánh cụt, với $B = 20$, thống kê khoảng cách tăng từ 0.52 tại $k = 1$ lên 1.36 tại $k = 3$ và 1.58 tại $k = 5$, rồi đi ngang. Quy tắc chọn $k = 5$. Lựa chọn này mong manh. Các giá trị với $k = 5, \dots, 8$ cách nhau không quá 0.02, cỡ một sai số chuẩn. Với 10 lần chạy k-means cho mỗi lần khớp thay vì 20, quy tắc chọn 6.
 
 ::: figure fig:kmc-elbow {fig=c5-kmc-elbow width=0.95}
 Ba cách chọn $k$ cho 342 con chim cánh cụt đã chuẩn hóa. Trái: tổng bình phương trong cụm nhỏ nhất $W_k$. Giữa: hệ số silhouette, lớn nhất tại $k = 2$ (khoanh tròn). Phải: thống kê khoảng cách với các thanh dài một sai số chuẩn $s_k$, với $B = 20$ tập tham chiếu đều. Quy tắc của Tibshirani, Walther và Hastie chọn $k = 5$ (khoanh tròn).
@@ -81,11 +81,11 @@ với $\operatorname{ARI} = 1$ khi mẫu số bằng 0.
 5. trả về $(I - E) / \bigl( \frac12 (R + K) - E \bigr)$
 :::
 
-Hàm `ARI` của gói `cluster` theo đúng các dòng này trong $O(n + rs)$ phép toán, với bảng các $n_{ab}$ ở dòng 1. Phép kiểm thử `TestARISelf` kiểm tra rằng chỉ số của một phân hoạch với chính nó bằng 1, kể cả khi các nhãn được đổi tên.
+Hàm `ARI` của gói `cluster` theo đúng các dòng này trong $O(n + rs)$ phép toán, với bảng các $n_{ab}$ ở dòng 1.
 
 ## Tìm lại các loài
 
-Với $k = 3$, k-means tìm ra ba loài chim cánh cụt, chỉ xếp sai 29 con, với $\operatorname{ARI} = 0.7928$. Với $k = 2$, chỉ số là 0.6551, vì các con Adelie và Chinstrap chung một cụm. Với hoa diên vĩ, các phép cắt ở ba cụm có chỉ số 0.5638 với liên kết đơn và 0.6423 với liên kết đầy đủ. Liên kết trung bình có 0.7592, liên kết Ward 0.7312 và k-means 0.7302. Phép kiểm thử `TestPenguins` kiểm tra các số về chim cánh cụt trong mục này và trong @sec:kmc-opening.
+Với $k = 3$, k-means tìm ra ba loài chim cánh cụt, chỉ xếp sai 29 con, với $\operatorname{ARI} = 0.7928$. Với $k = 2$, chỉ số là 0.6551, vì các con Adelie và Chinstrap chung một cụm. Với hoa diên vĩ, các phép cắt ở ba cụm có chỉ số 0.5638 với liên kết đơn và 0.6423 với liên kết đầy đủ. Liên kết trung bình có 0.7592, liên kết Ward 0.7312 và k-means 0.7302.
 
 Chỉ số đo sự đồng ý với một tập lớp. Một phép phân cụm có chỉ số thấp vẫn có thể tìm ra một cấu trúc thật mà các lớp không ghi lại, chẳng hạn giới tính của chim.
 

@@ -34,7 +34,7 @@ For the conservative system @eq:phpl-conservative:
 ::: lean thm:phpl-energy
 :::
 
-At a point $c$ with $V''(c) > 0$ the linear system is a center, and the linear type decides nothing (step 2 of the recipe in @sec:phpl-portraits). The energy decides. A level set $E = e$ is the set of the points $y = \pm\sqrt{2(e - V(x))}$ for the $x$ with $V(x) \le e$. Think of a ball that rolls on the graph of $V$ with the total energy $e$. It moves where $V(x) \le e$ and turns back where $V(x) = e$. If it sits in a well, between two turning points, it rolls back and forth for ever.
+At a point $c$ with $V''(c) > 0$ the linear system is a center, and the linear type decides nothing (step 2 of the recipe in @sec:phpl-portraits). The energy decides. A level set $E = e$ is the set of the points $y = \pm\sqrt{2(e - V(x))}$ for the $x$ with $V(x) \le e$. Think of a ball that rolls on the graph of $V$ with the total energy $e$. It moves where $V(x) \le e$ and turns back where $V(x) = e$.
 
 ::: proposition prop:phpl-period (Motion in a well)
 Let $a < b$ be points of $I$ with $V(a) = V(b) = e$, $V(x) < e$ for $a < x < b$, and $V'(a) < 0 < V'(b)$. Then the set
@@ -83,7 +83,7 @@ The level $E = 0$ of the saddle meets the axis at the roots $-1.4415$ and $2.774
 (a) The potential $V(x) = \frac14 x^4 - \frac13 x^3 - x^2$ with the energy levels of the orbits below. (b) The portrait of $x'' = -V'(x)$: level curves of $E = \frac12 y^2 + V(x)$ around the centers $(-1, 0)$ and $(2, 0)$ (dots) and around both. The figure eight $E = 0$ (accent) joins the saddle $(0, 0)$ to itself and meets the axis at $-1.4415$ and $2.7749$.
 :::
 
-Near a separatrix the period grows without bound. Close to the saddle $V(x) \approx -x^2$, and the part of @eq:phpl-period near $x = 0$ behaves like $\int dx / \sqrt{2(e + x^2)}$, which grows like $\log(1/|e|)$ as $e \to 0$. The orbit spends more and more time near the saddle.
+Near a separatrix the period grows without bound. Close to the saddle $V(x) \approx -x^2$, and the part of @eq:phpl-period near $x = 0$ behaves like $\int dx / \sqrt{2(e + x^2)}$, which grows like $\log(1/|e|)$ as $e \to 0$.
 
 ::: check chk:phpl-conservative
 1. Find the potential, the equilibria and their types for $x'' = -x + x^3$.

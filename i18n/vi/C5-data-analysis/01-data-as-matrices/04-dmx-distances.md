@@ -1,20 +1,20 @@
 ---
 title: "Khoảng cách và độ tương đồng"
 source: content/C5-data-analysis/01-data-as-matrices/04-dmx-distances.md
-source_hash: "c9e1331f"
+source_hash: "ea3fe3ac"
 translator: agent
 reviewed_by: ""
 ---
 
-Nhiều phương pháp trong tập này hỏi hai đối tượng gần nhau đến đâu. Phép phân cụm xếp các đối tượng gần nhau vào một nhóm, một bộ phân loại láng giềng gần nhất chép nhãn của đối tượng gần nhất, còn phép co giãn đa chiều vẽ các đối tượng sao cho khoảng cách trên giấy khớp với những khoảng cách đã cho. Mỗi phương pháp này cần một khoảng cách giữa các hàng của $X$, và việc chọn khoảng cách là một phần của mô hình.
+Nhiều phương pháp trong tập này hỏi hai đối tượng gần nhau đến đâu. Mỗi phương pháp này cần một khoảng cách giữa các hàng của $X$, và việc chọn khoảng cách là một phần của mô hình.
 
 ## Ba khoảng cách
 
 Cho $x$ và $y$ là hai hàng của $X$, viết thành các vectơ trong $\mathbb{R}^p$. Khoảng cách Euclid là [[euclidean-norm|chuẩn Euclid]] $\lVert x - y \rVert_2$, còn khoảng cách Manhattan là $\lVert x - y \rVert_1 = \sum_j \lvert x_j - y_j \rvert$. Với $x$ và $y$ khác không, **độ tương đồng cosin** là
 $$ \cos(x, y) = \frac{x^{\mathsf T} y}{\lVert x \rVert_2 \lVert y \rVert_2} . $$
-Nó là cosin của góc giữa hai vectơ, nên nó nằm trong $[-1, 1]$ và không đổi khi ta nhân $x$ hoặc $y$ với một số dương. Dữ liệu văn bản, nơi mỗi hàng đếm các từ của một tài liệu, thường dùng nó, vì một tài liệu dài và một tài liệu ngắn về cùng một chủ đề chỉ theo cùng một hướng.
+Nó là cosin của góc giữa hai vectơ, nên nó nằm trong $[-1, 1]$ và không đổi khi ta nhân $x$ hoặc $y$ với một số dương.
 
-Hai con chim cánh cụt đầu tiên của tệp là $x = (39.1, 18.7, 181, 3750)$ và $y = (39.5, 17.4, 186, 3800)$. Khoảng cách Euclid của chúng là 50.27 và khoảng cách Manhattan là 56.7, và trong cả hai, 50 g khối lượng đóng góp gần như toàn bộ. Độ tương đồng cosin của chúng là $0.9999997$, vì cả hai vectơ đều chỉ gần như dọc theo trục khối lượng, như mọi con chim cánh cụt khác. Sau khi chuẩn hóa, khoảng cách Euclid là 0.754, và cả bốn số đo đều đóng góp. Như trong @sec:dmx-scaling, một khoảng cách trên các cột thô đo cột có các con số lớn nhất.
+Hai con chim cánh cụt đầu tiên của tệp là $x = (39.1, 18.7, 181, 3750)$ và $y = (39.5, 17.4, 186, 3800)$. Khoảng cách Euclid của chúng là 50.27 và khoảng cách Manhattan là 56.7, và trong cả hai, 50 g khối lượng đóng góp gần như toàn bộ. Độ tương đồng cosin của chúng là $0.9999997$, vì cả hai vectơ đều chỉ gần như dọc theo trục khối lượng, như mọi con chim cánh cụt khác. Sau khi chuẩn hóa, khoảng cách Euclid là 0.754, và cả bốn số đo đều đóng góp.
 
 ## Khoảng cách Mahalanobis
 
@@ -30,7 +30,7 @@ Nếu $S$ là hiệp phương sai mẫu và ta chỉ giữ lại đường chéo
 
 221 lần phun của mạch nước phun Old Faithful có thời lượng đo được cho một ma trận $221 \times 2$ gồm thời gian chờ trước một lần phun và thời lượng của lần phun đó, cả hai đều tính bằng phút. Trung bình là $\bar{x} = (72.16, 3.49)$, và
 $$ S = \begin{bmatrix} 211.51 & -12.19 \\ -12.19 & 1.489 \end{bmatrix} , \qquad r_{12} = -0.687 . $$
-Một lần phun dài có xu hướng đi sau một lần chờ ngắn. @fig:dmx-mahalanobis vẽ dữ liệu theo điểm z, với các đường tròn khoảng cách Euclid 1 và 2 và các đường elip khoảng cách Mahalanobis 1 và 2 quanh trung bình.
+@fig:dmx-mahalanobis vẽ dữ liệu theo điểm z, với các đường tròn khoảng cách Euclid 1 và 2 và các đường elip khoảng cách Mahalanobis 1 và 2 quanh trung bình.
 
 ::: figure fig:dmx-mahalanobis {fig=c5-dmx-mahalanobis width=0.85}
 221 lần phun đo được của Old Faithful theo điểm z của thời gian chờ và thời lượng. Các đường tròn nét đứt có khoảng cách Euclid 1 và 2 tới trung bình, còn các đường elip có khoảng cách Mahalanobis 1 và 2. Hai điểm A và B có cùng khoảng cách Euclid 2 tới trung bình. A đi ngược với tương quan và có khoảng cách Mahalanobis 3.57, còn B đi thuận theo nó và có 1.54.
@@ -39,8 +39,6 @@ Một lần phun dài có xu hướng đi sau một lần chờ ngắn. @fig:dmx
 Theo điểm z, hai điểm $A = (\sqrt 2, \sqrt 2)$ và $B = (\sqrt 2, -\sqrt 2)$ đều nằm ở khoảng cách Euclid 2 tới trung bình. Một lần chờ dài theo sau là một lần phun dài là điều bất thường trong dữ liệu này, còn một lần chờ dài theo sau là một lần phun ngắn thì phổ biến. Khoảng cách Mahalanobis nhìn thấy điều đó: $d_M(A, \bar{x}) = 3.57$ và $d_M(B, \bar{x}) = 1.54$. Lần phun xa trung bình nhất theo $d_M$ là một lần chờ 94 phút theo sau là thời lượng 4.42 phút, tại $d_M = 2.89$.
 
 Trong 221 lần phun, 47 lần nằm trong khoảng cách Mahalanobis 1 tới trung bình và 205 lần trong khoảng cách 2. Với dữ liệu chuẩn trong mặt phẳng, tỷ lệ nằm trong khoảng cách $r$ là $1 - e^{-r^2/2}$, cho 39 và 86 phần trăm. Dữ liệu có 21 và 93 phần trăm. Các lần phun tạo thành hai cụm, và ít lần nằm gần trung bình, ở giữa hai cụm. Chương 8 khớp một hỗn hợp của hai luật chuẩn với dữ liệu này.
-
-Khoảng cách Mahalanobis không phụ thuộc vào đơn vị hay vào bất kỳ phép đổi biến tuyến tính khả nghịch nào khác.
 
 ::: theorem thm:dmx-mahalanobis-invariance (Tính bất biến afin của khoảng cách Mahalanobis)
 Cho $X \in \mathbb{R}^{n \times p}$ có ma trận hiệp phương sai mẫu $S_X$ xác định dương. Cho $A \in \mathbb{R}^{p \times p}$ khả nghịch, cho $b \in \mathbb{R}^p$, và cho $Y$ có các hàng $y_i = A x_i + b$. Khi đó $S_Y = A S_X A^{\mathsf T}$ xác định dương, và với mọi $x, x' \in \mathbb{R}^p$
@@ -101,8 +99,6 @@ for _, v := range z {
 }
 return math.Sqrt(s)
 ```
-
-Các phép kiểm thử của gói kiểm tra định lý trên Old Faithful. Chúng ánh xạ dữ liệu bằng một ma trận khả nghịch cố định đổi thời gian chờ sang giờ và trộn hai cột, so sánh các khoảng cách trước và sau, và kiểm tra rằng dữ liệu đã làm trắng có hiệp phương sai $I$.
 
 ## Ma trận Gram và ma trận khoảng cách
 

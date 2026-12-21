@@ -1,12 +1,12 @@
 ---
 title: "Hồi quy vững"
 source: content/C5-data-analysis/02-linear-models/06-linm-robust.md
-source_hash: "5db81dc9"
+source_hash: "b45d4043"
 translator: agent
 reviewed_by: ""
 ---
 
-Bình phương tối thiểu cho mỗi xe một lực kéo tỉ lệ với phần dư của nó, nên một lỗi đánh máy biến 18 dặm trên một galông thành 180 sẽ đẩy đường thẳng đi rất xa. Mục này phát biểu điều đó một cách chính xác và đưa ra một mô hình khớp chống lại nó.
+Bình phương tối thiểu cho mỗi xe một lực kéo tỉ lệ với phần dư của nó, nên một lỗi đánh máy biến 18 dặm trên một galông thành 180 sẽ đẩy đường thẳng đi rất xa.
 
 ## Sự sụp đổ
 
@@ -16,7 +16,7 @@ $$ \varepsilon^*(T, Z) = \min \Bigl\{ \frac{m}{n} : \sup_{Z_m} \lVert T(Z_m) - T
 Nếu $T(Z_m)$ không xác định với một $Z_m$ nào đó, cận trên đúng được lấy là $\infty$.
 :::
 
-Nó là tỉ lệ nhỏ nhất của các điểm xấu có thể đưa ước lượng đi xa bao nhiêu tùy ý. Với một hồi quy, một điểm là một cặp $(x_i, y_i)$.
+Với một hồi quy, một điểm là một cặp $(x_i, y_i)$.
 
 ::: theorem thm:linm-breakdown (Điểm sụp đổ của bình phương tối thiểu và của trung vị)
 1. Cho $X$ có hạng $p$ và có một cột toàn số một. Ước lượng bình phương tối thiểu có $\varepsilon^* = 1/n$ tại mọi tập dữ liệu. Nếu $y_i$ được thay bằng $y_i + t$, thì $\hat\beta$ thay đổi một lượng $t\,(X^{\mathsf T} X)^{-1} x_i$.
@@ -45,8 +45,6 @@ $$ \rho_c(r) = \begin{cases} \frac12 r^2 , & \lvert r \rvert \le c , \\ c \lvert
 ::: figure fig:linm-huber {fig=c5-linm-huber width=0.85}
 Ba hàm tổn thất của một phần dư $r$: hàm tổn thất bình phương $r^2/2$, hàm tổn thất tuyệt đối $\lvert r \rvert$ (nét đứt), và hàm tổn thất Huber $\rho_1$ với $c = 1$. Hàm tổn thất Huber đi theo parabol giữa các đường nét đứt tại $\pm 1$ và bên ngoài chúng là một đường thẳng song song với hàm tổn thất tuyệt đối, thấp hơn nó nửa đơn vị.
 :::
-
-Một phần dư vượt quá $c$ kéo với lực $c$ và không hơn.
 
 ::: proposition prop:linm-huber-convex (Hàm tổn thất Huber là lồi)
 Hàm $\rho_c$ là [[convex-function|lồi]] và khả vi liên tục, với đạo hàm $\psi_c$, không giảm và bị chặn bởi $c$. Với mọi $X$ và $y$, hàm $F(\beta) = \sum_i \rho_c(y_i - x_i^{\mathsf T} \beta)$ là lồi, và $\beta$ cực tiểu hóa $F$ khi và chỉ khi
@@ -127,7 +125,7 @@ Dữ liệu thứ nhất, trong @fig:linm-robust, được mô phỏng bằng m�
 Dữ liệu mô phỏng: 35 điểm gần đường thẳng $y = 2 + 0.5x$ (xám) và năm điểm ngoại lai gần $y = 0$ (rỗng). Đường bình phương tối thiểu $2.43 + 0.283\, x$ (nét đứt) bị kéo xuống về phía các điểm ngoại lai và nằm dưới phần lớn các điểm xám ở bên phải. Đường Huber $1.90 + 0.470\, x$ (màu nhấn) đi theo các điểm xám.
 :::
 
-Các phần dư bình phương tối thiểu cho $s = 1.051$ và $c = 1.413$. IRLS đạt tới đường Huber sau 7 bước, và hàm mục tiêu giảm từ 51.622 xuống 43.303, 42.985 và 42.983 trong ba bước đầu. Phép kiểm thử `TestIRLSDescent` kiểm tra rằng nó không bao giờ tăng. Năm điểm ngoại lai kết thúc với trọng số giữa 0.21 và 0.25, và cả 35 điểm tốt giữ trọng số 1.
+Các phần dư bình phương tối thiểu cho $s = 1.051$ và $c = 1.413$. IRLS đạt tới đường Huber sau 7 bước, và hàm mục tiêu giảm từ 51.622 xuống 43.303, 42.985 và 42.983 trong ba bước đầu. Năm điểm ngoại lai kết thúc với trọng số giữa 0.21 và 0.25, và cả 35 điểm tốt giữ trọng số 1.
 
 Với mức tiết kiệm nhiên liệu theo khối lượng của các xe, $c = 4.908$, và IRLS cho $45.016 - 7.354\, x$ sau 9 bước, so với $46.217 - 7.647\, x$ của bình phương tối thiểu. Thay đổi là nhỏ, như các khoảng cách Cook đã dự đoán. Trong 88 xe có trọng số IRLS $w_i$ dưới 1, có 12 xe có trọng số dưới 0.5, thấp nhất là Mazda GLC với 0.287 và VW Dasher diesel với 0.316.
 

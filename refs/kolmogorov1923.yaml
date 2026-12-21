@@ -1,0 +1,11 @@
+key: kolmogorov1923
+type: article
+authors: [Andrey Kolmogorov]
+title: Une série de Fourier-Lebesgue divergente presque partout
+journal: Fundamenta Mathematicae
+volume: 4
+year: 1923
+pages: 324-328
+url: http://eudml.org/doc/213617
+open: true
+note: In French. An integrable function whose Fourier series diverges almost everywhere.

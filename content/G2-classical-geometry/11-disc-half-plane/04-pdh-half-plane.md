@@ -2,7 +2,7 @@
 title: The half-plane
 ---
 
-A Möbius map sends the unit circle to a generalized circle, and the disc to one side of it. If the image circle is a line, the disc goes to a half-plane, and the hyperbolic plane gets a second picture. In this picture the isometries are the real matrices.
+A Möbius map that sends the unit circle to a line sends the disc to a half-plane. This gives a second picture of the hyperbolic plane, in which the isometries are the real matrices.
 
 ::: definition def:pdh-half-plane (Half-plane model)
 Let $\mathbb{U} = \{ z \in \mathbb{C} : \operatorname{Im} z > 0 \}$ and let $\psi(z) = i (1 + z)/(1 - z)$. The **half-plane model** is $\mathbb{U}$ with the distance $d(\psi z, \psi w) = d(z, w)$ of $\mathbb{D}$ and with the images of the lines of $\mathbb{D}$ as its lines.
@@ -76,8 +76,6 @@ An isometry $T$ of the first kind maps $p$ and $q$ to $0$ and $\infty$. For real
 $$(ia, ib; 0, \infty) = \frac{0 - ia}{0 - ib} = \frac{a}{b},$$
 and $d(ia, ib) = |\ln(b/a)|$.
 :::
-
-Chapter 12 finds a formula of the same kind in the Klein model, with a factor $1/2$, as the distance that a conic gives to its inside.
 
 ::: check chk:pdh-half-plane
 1. Find $d(i, 1 + i)$ in $\mathbb{U}$.

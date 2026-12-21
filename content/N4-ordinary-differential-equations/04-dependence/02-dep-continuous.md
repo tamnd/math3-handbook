@@ -6,7 +6,7 @@ N3 proved that the solution of an initial value problem moves only a little when
 
 ## Two equations and two starts
 
-Let $U \subseteq \mathbb{R} \times \mathbb{R}^n$ be open, and let $\mathbf{f}$ and $\mathbf{g}$ be continuous on $U$. We compare a solution of $\mathbf{x}' = \mathbf{f}(t, \mathbf{x})$ with a solution of $\mathbf{y}' = \mathbf{g}(t, \mathbf{y})$. The second equation is a model of an error in the first: a constant of nature that is known to three digits, or a term that the model leaves out. A numerical method also solves a slightly different equation, as @sec:dep-one-step shows.
+Let $U \subseteq \mathbb{R} \times \mathbb{R}^n$ be open, and let $\mathbf{f}$ and $\mathbf{g}$ be continuous on $U$. We compare a solution of $\mathbf{x}' = \mathbf{f}(t, \mathbf{x})$ with a solution of $\mathbf{y}' = \mathbf{g}(t, \mathbf{y})$. The second equation is a model of an error in the first. A numerical method, for example, solves a slightly different equation, as @sec:dep-one-step shows.
 
 ::: theorem thm:dep-continuous (Continuous dependence on the data)
 Let $J$ be an interval with $t_0 \in J$, and let $\mathbf{x}, \mathbf{y} \colon J \to \mathbb{R}^n$ solve $\mathbf{x}' = \mathbf{f}(t, \mathbf{x})$ and $\mathbf{y}' = \mathbf{g}(t, \mathbf{y})$. Let $D \subseteq U$ contain the graphs of $\mathbf{x}$ and $\mathbf{y}$, and let $L > 0$ and $\varepsilon \ge 0$ be numbers with
@@ -32,7 +32,7 @@ Two special cases are worth a name. With $\mathbf{g} = \mathbf{f}$ we may take $
 $$ \lVert \mathbf{x}(t) - \mathbf{y}(t) \rVert \le \lVert \mathbf{x}(t_0) - \mathbf{y}(t_0) \rVert \, e^{L|t - t_0|} . $$ {#eq:dep-two-starts}
 With $\mathbf{x}(t_0) = \mathbf{y}(t_0)$ only the second term remains: an error $\varepsilon$ in the field gives an error of at most $\varepsilon (e^{L|t - t_0|} - 1)/L$ in the solution. For small $L|t - t_0|$ this is about $\varepsilon |t - t_0|$, the error of a constant drift. N3 had the bound $\big( \lVert \mathbf{x}(t_0) - \mathbf{y}(t_0) \rVert + \varepsilon (t - t_0) \big) e^{L(t - t_0)}$. Since $e^{Lx} - 1 = \int_0^x L e^{Ls} \, ds \le L x e^{Lx}$, the bound @eq:dep-continuous is never larger.
 
-The constant $L$ needs to hold only on the set $D$ where the two solutions run, and $D$ does not need to be convex. A smaller set gives a smaller $L$ and a better bound. But the theorem asks for the graphs of both solutions in advance, and we often know only one of them. The lemma of the next part removes this gap.
+The constant $L$ needs to hold only on the set $D$ where the two solutions run, and $D$ does not need to be convex. But the theorem asks for the graphs of both solutions in advance, and we often know only one of them. The lemma of the next part removes this gap.
 
 @fig:dep-tube shows the theorem at work for the equation $y' = \sin y + \cos t$, with $L = 1$. Five solutions start in an interval of length $0.2$, and @eq:dep-two-starts keeps them in a tube about the middle one whose width grows like $0.2 e^t$. The true spread first grows a little and then shrinks. The bound only allows for growth at the largest rate.
 
@@ -84,7 +84,7 @@ The continuity holds on each compact interval of time, but the constants depend 
 
 ## Parameters
 
-Many equations contain numbers that are known only roughly: a rate of growth, a mass, a coefficient of friction. Let $P \subseteq \mathbb{R}^m$ be open, and consider
+Let $P \subseteq \mathbb{R}^m$ be open, and consider
 $$ \mathbf{x}' = \mathbf{f}(t, \mathbf{x}, \boldsymbol{\mu}) , \qquad \mathbf{x}(t_0) = \boldsymbol{\xi} , $$ {#eq:dep-parameter-system}
 where $\mathbf{f}$ is continuous on an open set $V \subseteq \mathbb{R} \times \mathbb{R}^n \times P$ and locally Lipschitz in $(\mathbf{x}, \boldsymbol{\mu})$. Let $\mathbf{x}(t; \boldsymbol{\xi}, \boldsymbol{\mu})$ be the maximal solution. The trick is to treat the parameter as a further unknown that does not change.
 
@@ -98,7 +98,7 @@ $$ \mathbf{x}' = \mathbf{f}(t, \mathbf{x}, \mathbf{m}) , \qquad \mathbf{m}' = \m
 for the unknown $(\mathbf{x}, \mathbf{m})$ in $\mathbb{R}^{n + m}$ has a continuous right side that is locally Lipschitz in $(\mathbf{x}, \mathbf{m})$. Its solution with the initial value $(\boldsymbol{\eta}, \boldsymbol{\nu})$ is $(\mathbf{x}(t; \boldsymbol{\eta}, \boldsymbol{\nu}), \boldsymbol{\nu})$, since $\mathbf{m}$ stays equal to $\boldsymbol{\nu}$. Use the norm $\lVert \mathbf{x} \rVert + \lVert \mathbf{m} \rVert$ on $\mathbb{R}^{n + m}$, and apply @lem:dep-near to this system. It gives the existence on $[t_0, t_1]$ and the bound $\lVert \mathbf{x}(t; \boldsymbol{\eta}, \boldsymbol{\nu}) - \mathbf{x}(t; \boldsymbol{\xi}, \boldsymbol{\mu}) \rVert \le \big( \lVert \boldsymbol{\eta} - \boldsymbol{\xi} \rVert + \lVert \boldsymbol{\nu} - \boldsymbol{\mu} \rVert \big) e^{L(t_1 - t_0)}$.
 :::
 
-The same trick removes the time from the right side. For the unknown $(\tau, \mathbf{x})$ the autonomous system $\tau' = 1$, $\mathbf{x}' = \mathbf{f}(\tau, \mathbf{x})$ has the solution $(t_0 + t, \mathbf{x}(t_0 + t))$ for the start $(t_0, \boldsymbol{\xi})$. Its flow contains the solutions for all initial times at once. For the flow of this system to be continuous we need a field that is locally Lipschitz in $(\tau, \mathbf{x})$, which holds when $\mathbf{f}$ is of class $C^1$. Then @prop:dep-flow-continuous says that the solution depends continuously on $(t, t_0, \boldsymbol{\xi})$ together. The cost of the trick is one more dimension, and the gain is that each theorem about autonomous systems applies to all systems.
+The same trick removes the time from the right side. For the unknown $(\tau, \mathbf{x})$ the autonomous system $\tau' = 1$, $\mathbf{x}' = \mathbf{f}(\tau, \mathbf{x})$ has the solution $(t_0 + t, \mathbf{x}(t_0 + t))$ for the start $(t_0, \boldsymbol{\xi})$. Its flow contains the solutions for all initial times at once. For the flow of this system to be continuous we need a field that is locally Lipschitz in $(\tau, \mathbf{x})$, which holds when $\mathbf{f}$ is of class $C^1$. Then @prop:dep-flow-continuous says that the solution depends continuously on $(t, t_0, \boldsymbol{\xi})$ together.
 
 ::: example ex:dep-parameter-growth (A rate of growth)
 For $x' = \mu x$, $x(0) = \xi$, the solution is $x(t; \xi, \mu) = \xi e^{\mu t}$. It is continuous in $(t, \xi, \mu)$, as the proposition says. With $\xi = 1$, an error of $0.01$ in $\mu = 1$ changes $x(t)$ by about $0.01\, t e^t$: by about $0.03$ at $t = 1$ and by about $7.4$ at $t = 5$. On a long interval a small error in a parameter gives a large error in the solution, and the factor $t$ in front of $e^t$ is a first sign of the secular terms of @sec:dep-differentiable.

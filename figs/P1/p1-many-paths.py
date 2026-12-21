@@ -19,7 +19,7 @@ FRAC = np.cumsum(rng.random((RUNS, N)) < 0.5, axis=1) / n
 assert (np.abs(FRAC[:, N0 - 1:] - 0.5) < 0.25).all()
 for m in (100, 500, 1000, 2000):
     assert (np.abs(FRAC[:, m - 1] - 0.5) > 1 / (2 * math.sqrt(0.1 * m))).sum() <= 4
-IDX = np.arange(N0 - 1, N, 4)
+IDX = np.arange(N0 - 1, N, 5)
 F0 = 100  # the funnel is drawn from n = 100, where its half width is 0.158
 
 ALT = ("Forty thin curves against n from 0 to 2000, with values between 0.2 and 0.8. They start spread out and "

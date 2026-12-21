@@ -50,7 +50,7 @@ def desargues(c):
     c.point(O, "O", pos="left")
     for k in DIR:
         c.point(X[k], k, pos="above left" if k != "C" else "below left", color="series1")
-        c.point(Y[k], k + "'", pos="above left" if k != "C" else "below left", color="series2")
+        c.point(Y[k], k + "'", pos="above left" if k != "C" else "below left", color="series2", halo=k == "B")
     c.point(P, "P", pos="right")
     c.point(Q, "Q", pos="right")
     c.point(R, "R", pos="right")

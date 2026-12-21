@@ -45,14 +45,14 @@ H_IN = 2.2
 @figure("n4-foe-bernoulli", size=(2 * HALF, H_IN), panels=2, share=False, aspect="auto", alt=ALT)
 def bernoulli(a, b):
     a.view(-0.3, 4.6, -1.4, 3.6)
-    a.axes(0, 4, -1.2, 3.2, xlabel="t", ylabel="w", xticks=[1, 2, 3, 4], yticks=[-1, 1, 2, 3])
+    a.axes(0, 4, -1.2, 3.2, xlabel="t", ylabel="w", xticks=[1, 2, 3, 4], yticks=[-1, 1, 2, 3], halo=True)
     a.segment((0, -1), (4, 3), color="muted", width=style.CTRL, dash="dashed")
     for y0 in STARTS:
         a.function(w_of(y0), 0, 4, n=200, color="accent" if y0 < 0 else "ink",
                    width=style.CURVE if y0 < 0 else style.VECTOR)
     a.caption = r"$w' + w = t$"
     b.view(-0.3, 4.6, -3.4, 2.8)
-    b.axes(0, 4, -3.2, 2.4, xlabel="t", ylabel="y", xticks=[1, 2, 3, 4], yticks=[-3, -2, -1, 1, 2])
+    b.axes(0, 4, -3.2, 2.4, xlabel="t", ylabel="y", xticks=[1, 2, 3, 4], yticks=[-3, -2, -1, 1, 2], halo=True)
     for y0 in STARTS:
         w = w_of(y0)
         end = POLE.get(y0, 4.0) - (1e-3 if y0 < 0 else 0)

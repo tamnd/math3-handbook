@@ -1,12 +1,12 @@
 ---
 title: Tập bản đồ trơn
 source: content/G4-manifolds/01-smooth-manifolds/03-smf-atlases.md
-source_hash: "19dc64cb"
+source_hash: "b7f6b87d"
 translator: agent
 reviewed_by: ""
 ---
 
-Một đa tạp tôpô có các bản đồ, và ta muốn làm vi tích phân trong đó. Một hàm $f$ trên $M$ nên được gọi là trơn gần $p$ khi $f \circ \varphi^{-1}$ trơn với một bản đồ $(U, \varphi)$ tại $p$. Để điều này có nghĩa, câu trả lời không được phụ thuộc vào bản đồ. Nếu $(V, \psi)$ là một bản đồ thứ hai tại $p$, thì $f \circ \psi^{-1} = (f \circ \varphi^{-1}) \circ (\varphi \circ \psi^{-1})$ gần $\psi(p)$. Vậy ta cần phép đổi bản đồ $\varphi \circ \psi^{-1}$ là trơn. Mục này biến đòi hỏi đó thành một định nghĩa.
+Một đa tạp tôpô có các bản đồ, và ta muốn làm vi tích phân trong đó. Một hàm $f$ trên $M$ nên được gọi là trơn gần $p$ khi $f \circ \varphi^{-1}$ trơn với một bản đồ $(U, \varphi)$ tại $p$. Để điều này có nghĩa, câu trả lời không được phụ thuộc vào bản đồ. Nếu $(V, \psi)$ là một bản đồ thứ hai tại $p$, thì $f \circ \psi^{-1} = (f \circ \varphi^{-1}) \circ (\varphi \circ \psi^{-1})$ gần $\psi(p)$. Vậy ta cần phép đổi bản đồ $\varphi \circ \psi^{-1}$ là trơn.
 
 ## Ánh xạ chuyển
 
@@ -21,7 +21,7 @@ Các tập $\varphi(U \cap V)$ và $\psi(U \cap V)$ mở trong $\mathbb{R}^n$, v
 Hai bản đồ $(U, \varphi)$ và $(V, \psi)$ của một đa tạp tôpô là **tương thích trơn** khi $U \cap V = \emptyset$, hoặc cả hai ánh xạ chuyển $\psi \circ \varphi^{-1}$ và $\varphi \circ \psi^{-1}$ đều trơn. Khi đó mỗi ánh xạ chuyển là một [[diffeomorphism|vi phôi]] giữa các tập mở của $\mathbb{R}^n$.
 :::
 
-Cần cả hai chiều. Ánh xạ $t \mapsto t^3$ từ $\mathbb{R}$ lên $\mathbb{R}$ trơn và là một phép đồng phôi, nhưng nghịch đảo của nó không trơn tại $0$. Ta sẽ trở lại với nó ở dưới.
+Cần cả hai chiều. Ánh xạ $t \mapsto t^3$ từ $\mathbb{R}$ lên $\mathbb{R}$ trơn và là một phép đồng phôi, nhưng nghịch đảo của nó không trơn tại $0$.
 
 ::: proposition prop:smf-stereographic-transition (Ánh xạ chuyển của các bản đồ chiếu nổi)
 Các bản đồ chiếu nổi $\varphi_N$ và $\varphi_S$ của $S^2$ chồng lên nhau trên $S^2 \setminus \{ N, S \}$, có ảnh là $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$. Ánh xạ chuyển là
@@ -37,7 +37,7 @@ $$ \frac{1}{r^4} \begin{pmatrix} r^2 - 2(u^1)^2 & -2u^1u^2 \\ -2u^1u^2 & r^2 - 2
 với định thức $\big( (r^2 - 2(u^1)^2)(r^2 - 2(u^2)^2) - 4(u^1u^2)^2 \big)/r^8 = (r^4 - 2r^4)/r^8 = -1/r^4$.
 :::
 
-Ánh xạ $\iota$ là phép nghịch đảo qua đường tròn đơn vị. @fig:smf-transition cho thấy nó làm gì với một lưới cực. Mỗi tia từ $0$ đi vào chính nó, đường tròn bán kính $r$ đi vào đường tròn bán kính $1/r$, và đường tròn đơn vị đứng yên. Dấu của định thức Jacobi là âm: $\iota$ đảo hướng. Ta gặp lại dấu này ở Chương 9, nơi nó buộc ta chọn cẩn thận các bản đồ của một định hướng.
+Ánh xạ $\iota$ là phép nghịch đảo qua đường tròn đơn vị. @fig:smf-transition cho thấy nó làm gì với một lưới cực. Mỗi tia từ $0$ đi vào chính nó, đường tròn bán kính $r$ đi vào đường tròn bán kính $1/r$, và đường tròn đơn vị đứng yên. Dấu của định thức Jacobi là âm: $\iota$ đảo hướng.
 
 ::: figure fig:smf-transition {fig=g4-smf-transition width=0.9}
 Ánh xạ chuyển $\mathbf{u} \mapsto \mathbf{u}/\lVert \mathbf{u} \rVert^2$ của hai bản đồ chiếu nổi. (a) Một lưới cực với các bán kính $0.5$, $1$ và $2$ và một hình quạt được tô bóng. (b) Ảnh của nó: các đường tròn bán kính $0.5$ và $2$ đổi chỗ cho nhau, các tia và đường tròn đơn vị đứng yên, và hình quạt chuyển ra ngoài đường tròn đơn vị.
@@ -108,7 +108,7 @@ Các ánh xạ $\varphi(t) = t$ và $\psi(t) = t^3$ là các bản đồ của $
 Ánh xạ $\psi$ là một song ánh liên tục của $\mathbb{R}$ với nghịch đảo liên tục $t \mapsto t^{1/3}$, nên nó là một phép đồng phôi, và $(\mathbb{R}, \psi)$ là một bản đồ. Một tập bản đồ chỉ có một bản đồ là một tập bản đồ trơn, vì ánh xạ chuyển từ một bản đồ sang chính nó là ánh xạ đồng nhất. Ánh xạ chuyển $\varphi \circ \psi^{-1}(t) = t^{1/3}$ có tỉ sai phân $h^{1/3}/h = h^{-2/3}$ tại $0$, không bị chặn khi $h \to 0$. Vậy nó không khả vi tại $0$, và hai bản đồ không tương thích. Theo @thm:smf-maximal-atlas, hai tập bản đồ cực đại là khác nhau.
 :::
 
-@fig:smf-cube-root cho thấy hai ánh xạ chuyển. Hàm căn bậc ba có tiếp tuyến thẳng đứng tại $0$. Hai cấu trúc là hai tập bản đồ khác nhau, nhưng chúng cho cùng một đa tạp nếu không kể đến việc đổi tên. Chương 2 chứng minh rằng ánh xạ $t \mapsto t^{1/3}$ là một vi phôi từ $\mathbb{R}$ với bản đồ $\psi$ sang $\mathbb{R}$ với bản đồ $\varphi$. Vậy hai đa tạp là như nhau sai khác một vi phôi, giống như hai bản của một cuốn sách đánh số trang khác nhau vẫn là cùng một cuốn sách.
+@fig:smf-cube-root cho thấy hai ánh xạ chuyển. Hàm căn bậc ba có tiếp tuyến thẳng đứng tại $0$. Hai cấu trúc là hai tập bản đồ khác nhau. Chương 2 chứng minh rằng ánh xạ $t \mapsto t^{1/3}$ là một vi phôi từ $\mathbb{R}$ với bản đồ $\psi$ sang $\mathbb{R}$ với bản đồ $\varphi$, nên hai đa tạp là như nhau sai khác một vi phôi.
 
 ::: figure fig:smf-cube-root {fig=g4-smf-cube-root width=0.8}
 Các ánh xạ chuyển của các bản đồ $\varphi(t) = t$ và $\psi(t) = t^3$ của $\mathbb{R}$. (a) $\psi \circ \varphi^{-1}(t) = t^3$ trơn. (b) $\varphi \circ \psi^{-1}(t) = t^{1/3}$ có tiếp tuyến thẳng đứng tại $0$, nên nó không trơn.
@@ -152,11 +152,11 @@ Trong tôpô này, mỗi $U_\alpha$ là mở. Ánh xạ $\varphi_\alpha$ liên t
 Còn lại phải kiểm tra các điều kiện của một đa tạp. $M$ là Euclid địa phương, nhờ các bản đồ. Nó Hausdorff: hai điểm cùng nằm trong một $U_\alpha$ có các lân cận rời nhau trong $U_\alpha$, vốn đồng phôi với một tập mở của $\mathbb{R}^n$, và hai điểm nằm trong các tập rời nhau $U_\alpha$ và $U_\beta$ được tách bởi chính các tập đó. Nó đếm được thứ hai: mỗi $U_\alpha$ có một cơ sở đếm được, vì nó đồng phôi với một tập mở của $\mathbb{R}^n$, và đếm được tập $U_\alpha$ phủ $M$. Cuối cùng, các bản đồ tương thích trơn theo điều kiện 3.
 :::
 
-Điều kiện 5 cho tính Hausdorff, và điều kiện 4 cho cơ sở đếm được. Trên đường thẳng có hai gốc, điều kiện 5 không thỏa với các điểm $0_1$ và $0_2$.
+Trên đường thẳng có hai gốc, điều kiện 5 không thỏa với các điểm $0_1$ và $0_2$.
 
 ## Kiểm tra một tập bản đồ bằng máy tính
 
-Một chứng minh rằng các ánh xạ chuyển là trơn mới là phép thử thật sự. Dù vậy, một phép thử bằng máy tính tìm ra lỗi rất nhanh, chẳng hạn một dấu sai trong một bản đồ hay một miền sai. Gói `examples/G4/atlas` mô tả một bản đồ của $S^2$ bằng bốn hàm: một phép thử cho các điểm của miền, ánh xạ $\varphi$, nghịch đảo $\varphi^{-1}$, và một phép thử cho các điểm của ảnh.
+Một phép thử tập bản đồ bằng máy tính tìm ra lỗi rất nhanh, chẳng hạn một dấu sai trong một bản đồ hay một miền sai. Gói `examples/G4/atlas` mô tả một bản đồ của $S^2$ bằng bốn hàm: một phép thử cho các điểm của miền, ánh xạ $\varphi$, nghịch đảo $\varphi^{-1}$, và một phép thử cho các điểm của ảnh.
 
 ::: algorithm alg:smf-transition (Kiểm tra các ánh xạ chuyển của một tập bản đồ)
 Đầu vào: hai bản đồ $(U, \varphi)$ và $(V, \psi)$ của $S^2$, một hình vuông $[-L, L]^2$, một cỡ lưới $n$ và một lề $m > 0$.

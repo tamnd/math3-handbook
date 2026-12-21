@@ -2,7 +2,7 @@
 title: Centring, scaling and correlation
 ---
 
-The four penguin columns have different units. A bill is a few centimetres long, a flipper is about 20 centimetres, and a body mass is a few kilograms written in grams. In @sec:dmx-opening the variance of the mass was 643131 g², and the variance of the bill depth was 3.90 mm². These numbers cannot be compared, and a method that adds them, as principal component analysis does, gives a result that depends on the units.
+The four penguin columns have different units. In @sec:dmx-opening the variance of the mass was 643131 g², and the variance of the bill depth was 3.90 mm². These numbers cannot be compared, and a method that adds them, as principal component analysis does, gives a result that depends on the units.
 
 ## Standardized data
 
@@ -14,7 +14,7 @@ $$ Z = X_c D_s^{-1} , \qquad z_{ij} = \frac{x_{ij} - \bar{x}_j}{s_j} . $$
 The entry $z_{ij}$ is the z-score of item $i$ in variable $j$.
 :::
 
-Each column of $Z$ has mean 0 and variance 1, and it has no unit. A z-score of 2 says that the item lies 2 standard deviations above the mean of its column. The first penguin of the file has a flipper of 181 mm and a mass of 3750 g, so its z-scores are $(181 - 200.92)/14.06 = -1.42$ and $(3750 - 4201.75)/801.95 = -0.56$.
+Each column of $Z$ has mean 0 and variance 1, and it has no unit. The first penguin of the file has a flipper of 181 mm and a mass of 3750 g, so its z-scores are $(181 - 200.92)/14.06 = -1.42$ and $(3750 - 4201.75)/801.95 = -0.56$.
 
 ::: definition def:dmx-correlation-matrix (Sample correlation matrix)
 Let $S$ be the sample covariance matrix of $X$, with positive diagonal. The **sample correlation matrix** of $X$ is
@@ -43,13 +43,13 @@ The proposition needs $A$ positive. A negative $a_j$ changes the sign of row and
 
 ## Scaling changes the principal components
 
-The covariance does see units, and so does everything built from its eigenvectors. A1 warned about this (@pit:pca-units). The penguins show how large the effect is. @fig:dmx-scaling draws the first [[principal-direction|principal direction]] of the raw data and of the standardized data.
+The covariance does see units, and so does everything built from its eigenvectors. A1 warned about this (@pit:pca-units). @fig:dmx-scaling draws the first [[principal-direction|principal direction]] of the raw data and of the standardized data.
 
 ::: figure fig:dmx-scaling {fig=c5-dmx-scaling width=0.85}
 The four entries of the first principal direction of the penguins. Left, from the covariance of the raw data, where the body mass in grams takes 99.99 percent of the variance. Right, from the covariance of the standardized data, which is the correlation matrix, where all four measurements take part and the first component has 68.84 percent of the variance.
 :::
 
-For the raw data the first direction is $(0.0040, -0.0012, 0.0153, 0.9999)$. It is almost the mass axis, and its eigenvalue is 99.99 percent of the trace of $S$. PCA of the raw data reports that the penguins vary in mass and in nothing else. Write the mass in kilograms instead, and the first direction becomes $(0.265, -0.078, 0.960, 0.048)$, with 91.97 percent of the variance. Now the flipper length dominates, because its variance of 197.7 mm² is the largest number in the new $S$.
+For the raw data the first direction is $(0.0040, -0.0012, 0.0153, 0.9999)$. It is almost the mass axis, and its eigenvalue is 99.99 percent of the trace of $S$. Write the mass in kilograms instead, and the first direction becomes $(0.265, -0.078, 0.960, 0.048)$, with 91.97 percent of the variance. Now the flipper length dominates, because its variance of 197.7 mm² is the largest number in the new $S$.
 
 The standardized data has covariance $R$. Its eigenvalues are 2.7538, 0.7725, 0.3652 and 0.1085, and their sum is 4. The shares are 68.84, 19.31, 9.13 and 2.71 percent. The first direction is $(0.455, -0.400, 0.576, 0.548)$: a large bird has a long bill, a long flipper and a high mass, and a shallow bill. This answer does not change if we measure in inches or pounds, by @prop:dmx-correlation-scaling.
 
@@ -97,7 +97,7 @@ The program keeps $\bar{x}$ and $s$, because a new item must be scaled with the 
 
 ## Robust scaling
 
-The mean and the standard deviation move with a single bad value. Suppose that the mass of the first penguin was typed as 37500 g instead of 3750 g. The standard deviation of the mass rises from 802 g to 1971 g, and the correlation of the flipper and the mass falls from 0.871 to 0.283. One typo in 342 rows hides the strongest relation in the data.
+The mean and the standard deviation move with a single bad value. Suppose that the mass of the first penguin was typed as 37500 g instead of 3750 g. The standard deviation of the mass rises from 802 g to 1971 g, and the correlation of the flipper and the mass falls from 0.871 to 0.283.
 
 The [[median-absolute-deviation|median absolute deviation]] of P2 (@def:desc-mad) resists such values. Robust scaling replaces the mean by the median $m_j$ of column $j$ and the standard deviation by $1.4826 \cdot \operatorname{MAD}_j$:
 $$ z_{ij} = \frac{x_{ij} - m_j}{1.4826 \cdot \operatorname{MAD}_j} . $$

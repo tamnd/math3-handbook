@@ -1,0 +1,11 @@
+key: capalbo2002
+type: inproceedings
+authors: [Michael Capalbo, Omer Reingold, Salil Vadhan, Avi Wigderson]
+title: Randomness conductors and constant-degree lossless expanders
+booktitle: Proceedings of the 34th Annual ACM Symposium on Theory of Computing (STOC)
+publisher: ACM
+pages: 659-668
+year: 2002
+doi: 10.1145/509907.510003
+open: false
+note: "Constructs explicit bipartite graphs of constant left degree in which small sets have almost as many neighbours as edges, the lossless expanders."

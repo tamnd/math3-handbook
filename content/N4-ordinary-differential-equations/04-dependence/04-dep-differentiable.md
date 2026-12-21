@@ -2,7 +2,7 @@
 title: Differentiable dependence
 ---
 
-The last section found a candidate for the derivative of a solution with respect to its initial value, under the assumption that the derivative exists. This section proves that it exists when $D_{\mathbf{x}} \mathbf{f}$ is continuous. The proof is a second use of the method of @lem:dep-near: compare two solutions, but now with the linear approximation, and bound the remainder by Grönwall's inequality.
+This section proves that the derivative found in the last section exists when $D_{\mathbf{x}} \mathbf{f}$ is continuous. The proof is a second use of the method of @lem:dep-near: compare two solutions, but now with the linear approximation, and bound the remainder by Grönwall's inequality.
 
 ## The theorem
 
@@ -69,7 +69,7 @@ $$ Z' = D_{\mathbf{x}} \mathbf{f}\big(t, \mathbf{x}(t), \boldsymbol{\mu}\big) Z 
 The system $\mathbf{x}' = \mathbf{f}(t, \mathbf{x}, \mathbf{m})$, $\mathbf{m}' = \mathbf{0}$ has a right side of class $C^1$ in $(\mathbf{x}, \mathbf{m})$, with the Jacobian matrix $\begin{bmatrix} A(t) & B(t) \\ 0 & 0 \end{bmatrix}$, where $A = D_{\mathbf{x}} \mathbf{f}$ and $B = D_{\boldsymbol{\mu}} \mathbf{f}$ along the solution. By @thm:dep-differentiable its solution is of class $C^1$ in the initial value $(\boldsymbol{\xi}, \boldsymbol{\mu})$. The derivative with respect to the initial value of $\mathbf{m}$ is the right block column $\begin{bmatrix} Z \\ W \end{bmatrix}$ of the solution of the variational equation, with the initial value $\begin{bmatrix} 0 \\ I \end{bmatrix}$. The variational equation gives $W' = 0$, so $W = I$, and then $Z' = AZ + B$.
 :::
 
-The equation @eq:dep-parameter-variational is the variational equation with a source term. Its solution, by the variation of constants of Chapter 2 in the constant case and of Chapter 5 in general, is an integral of the source along the solution, carried forward by the linear flow.
+The equation @eq:dep-parameter-variational is the variational equation with a source term.
 
 ::: example ex:dep-secular (A wrong frequency)
 The oscillator $x'' = -\omega^2 x$ with $x(0) = 1$, $x'(0) = 0$ has the solution $x(t; \omega) = \cos \omega t$. Its derivative in $\omega$ is

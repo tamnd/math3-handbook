@@ -2,7 +2,7 @@
 title: Robust regression
 ---
 
-Least squares gives each car a pull in proportion to its residual, so a typing error that turns 18 miles per gallon into 180 moves the line far. This section makes this precise and gives a fit that resists it.
+Least squares gives each car a pull in proportion to its residual, so a typing error that turns 18 miles per gallon into 180 moves the line far.
 
 ## Breakdown
 
@@ -12,7 +12,7 @@ $$ \varepsilon^*(T, Z) = \min \Bigl\{ \frac{m}{n} : \sup_{Z_m} \lVert T(Z_m) - T
 If $T(Z_m)$ is not defined for some $Z_m$, the supremum is taken as $\infty$.
 :::
 
-It is the smallest fraction of bad points that can carry the estimate as far as we like. For a regression a point is a pair $(x_i, y_i)$.
+For a regression a point is a pair $(x_i, y_i)$.
 
 ::: theorem thm:linm-breakdown (The breakdown of least squares and of the median)
 1. Let $X$ have rank $p$ and a column of ones. The least squares estimator has $\varepsilon^* = 1/n$ at every data set. If $y_i$ is replaced by $y_i + t$, then $\hat\beta$ changes by $t\,(X^{\mathsf T} X)^{-1} x_i$.
@@ -41,8 +41,6 @@ Its derivative is $\psi_c(r) = \max(-c, \min(c, r))$.
 ::: figure fig:linm-huber {fig=c5-linm-huber width=0.85}
 Three losses of a residual $r$: the squared loss $r^2/2$, the absolute loss $\lvert r \rvert$ (dashed), and the Huber loss $\rho_1$ with $c = 1$. The Huber loss follows the parabola between the dashed lines at $\pm 1$ and outside them is a straight line parallel to the absolute loss, half a unit below it.
 :::
-
-A residual beyond $c$ pulls with the force $c$ and no more.
 
 ::: proposition prop:linm-huber-convex (The Huber loss is convex)
 The function $\rho_c$ is [[convex-function|convex]] and continuously differentiable, with the derivative $\psi_c$, which is nondecreasing and bounded by $c$. For every $X$ and $y$, the function $F(\beta) = \sum_i \rho_c(y_i - x_i^{\mathsf T} \beta)$ is convex, and $\beta$ minimizes $F$ if and only if
@@ -123,7 +121,7 @@ The first data, in @fig:linm-robust, are simulated by a linear congruential gene
 Simulated data: 35 points near the line $y = 2 + 0.5x$ (grey) and five outliers near $y = 0$ (hollow). The least squares line $2.43 + 0.283\, x$ (dashed) is pulled down toward the outliers and lies below most grey points on the right. The Huber line $1.90 + 0.470\, x$ (accent) stays with the grey points.
 :::
 
-The least squares residuals give $s = 1.051$ and $c = 1.413$. IRLS reaches the Huber line in 7 steps, and the objective falls from 51.622 to 43.303, 42.985 and 42.983 in the first three. The test `TestIRLSDescent` checks that it never rises. The five outliers end with weights between 0.21 and 0.25, and all 35 good points keep the weight 1.
+The least squares residuals give $s = 1.051$ and $c = 1.413$. IRLS reaches the Huber line in 7 steps, and the objective falls from 51.622 to 43.303, 42.985 and 42.983 in the first three. The five outliers end with weights between 0.21 and 0.25, and all 35 good points keep the weight 1.
 
 For the fuel economy in the weight of the cars, $c = 4.908$, and IRLS gives $45.016 - 7.354\, x$ in 9 steps, against $46.217 - 7.647\, x$ for least squares. The change is small, as the Cook's distances predicted. Of the 88 cars with an IRLS weight $w_i$ below 1, 12 have a weight below 0.5, the lowest being the Mazda GLC with 0.287 and the VW Dasher diesel with 0.316.
 

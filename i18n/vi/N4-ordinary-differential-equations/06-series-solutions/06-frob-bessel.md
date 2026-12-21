@@ -1,14 +1,14 @@
 ---
 title: Phương trình Bessel
 source: content/N4-ordinary-differential-equations/06-series-solutions/06-frob-bessel.md
-source_hash: "cf28f775"
+source_hash: "3dea63bb"
 translator: agent
 reviewed_by: ""
 ---
 
 Phương trình
 $$ x^2 y'' + x y' + (x^2 - \nu^2) \, y = 0 , \qquad x > 0 , $$ {#eq:frob-bessel}
-với một hằng số $\nu \ge 0$ là **phương trình Bessel** cấp $\nu$. Với phương trình này người ta thường viết $x$ cho biến. Nó xuất hiện mỗi khi toán tử Laplace được tách biến trong tọa độ cực hoặc tọa độ trụ: với mặt trống rung của @sec:frob-bessel-zeros, với nhiệt trong một hình trụ và với sóng trong một ống. Điểm kỳ dị duy nhất của nó trong $\mathbb{R}$ là $0$, một điểm kỳ dị chính quy theo @ex:frob-singular-kinds, với đa thức chỉ số $F(r) = r^2 - \nu^2$ và các số mũ $\pm \nu$.
+với một hằng số $\nu \ge 0$ là **phương trình Bessel** cấp $\nu$. Với phương trình này người ta thường viết $x$ cho biến. Nó xuất hiện mỗi khi toán tử Laplace được tách biến trong tọa độ cực hoặc tọa độ trụ, chẳng hạn với mặt trống rung của @sec:frob-bessel-zeros. Điểm kỳ dị duy nhất của nó trong $\mathbb{R}$ là $0$, một điểm kỳ dị chính quy theo @ex:frob-singular-kinds, với đa thức chỉ số $F(r) = r^2 - \nu^2$ và các số mũ $\pm \nu$.
 
 ## Các hàm Bessel loại một
 
@@ -45,7 +45,7 @@ Một hàm bị chặn và một hàm không bị chặn không phải là bội
 $$ J_{-n}(x) = \sum_{l \ge 0} \frac{(-1)^{n + l}}{(n + l)! \, l!} \Big( \frac{x}{2} \Big)^{2l + n} = (-1)^n J_n(x) . $$
 :::
 
-Với $\nu$ không nguyên mà các số mũ $\pm\nu$ sai khác một số nguyên, tức là với $\nu = \frac12, \frac32, \dots$, định lý cho hai nghiệm độc lập không chứa logarit. Đây là trường hợp $c = 0$ của @prop:frob-log-case: các hệ số lẻ triệt tiêu, và bước $k = 2\nu$, là một số lẻ, có $0$ ở cả hai vế. Với $\nu = n$ nguyên, định lý chỉ cho một nghiệm, và nghiệm thứ hai cần một logarit.
+Với $\nu$ không nguyên mà các số mũ $\pm\nu$ sai khác một số nguyên, tức là với $\nu = \frac12, \frac32, \dots$, định lý cho hai nghiệm độc lập không chứa logarit. Đây là trường hợp $c = 0$ của @prop:frob-log-case: các hệ số lẻ triệt tiêu, và bước $k = 2\nu$, là một số lẻ, có $0$ ở cả hai vế.
 
 Trường hợp $\nu = \frac12$ là sơ cấp. @exr:lvar-normal-form đã tìm ra các nghiệm $x^{-1/2} \sin x$ và $x^{-1/2} \cos x$, và chuỗi cho các thừa số.
 
@@ -64,8 +64,6 @@ Tổng theo $m$ là $\sqrt{2/(\pi x)} \sin x$.
 
 ## Các hệ thức truy hồi
 
-Các hàm Bessel có cấp kề nhau được nối với nhau qua các đạo hàm.
-
 ::: proposition prop:frob-bessel-recurrence (Các hệ thức truy hồi của hàm Bessel)
 Với $\nu$ thực và $x > 0$,
 $$ \big( x^\nu J_\nu(x) \big)' = x^\nu J_{\nu - 1}(x) , \qquad \big( x^{-\nu} J_\nu(x) \big)' = -x^{-\nu} J_{\nu + 1}(x) . $$ {#eq:frob-bessel-derivative}
@@ -82,15 +80,13 @@ $$ \frac{(-1)^m \, x^{2m - 1}}{2^{2m + \nu - 1} (m - 1)! \, \Gamma(m + \nu + 1)}
 tức là số hạng thứ $m - 1$ của $-x^{-\nu} J_{\nu + 1}$. Khai triển các đạo hàm trong @eq:frob-bessel-derivative cho $J_\nu' + \frac{\nu}{x} J_\nu = J_{\nu - 1}$ và $J_\nu' - \frac{\nu}{x} J_\nu = -J_{\nu + 1}$. Tổng và hiệu của hai phương trình này là @eq:frob-bessel-three-term. Với $\nu = 0$, phương trình thứ hai cho $J_0' = -J_1$.
 :::
 
-Hệ thức đầu của @eq:frob-bessel-three-term tính $J_{n+1}$ từ $J_n$ và $J_{n-1}$. Cùng với @prop:frob-bessel-half, nó cho mọi $J_{n + 1/2}$ theo $\sin$, $\cos$ và các lũy thừa của $x$. @fig:frob-bessel-j vẽ $J_0$, $J_1$ và $J_2$. Chúng dao động như các sóng tắt dần, và các không điểm của $J_0$ và $J_1$ xen kẽ nhau.
+Hệ thức đầu của @eq:frob-bessel-three-term tính $J_{n+1}$ từ $J_n$ và $J_{n-1}$. Cùng với @prop:frob-bessel-half, nó cho mọi $J_{n + 1/2}$ theo $\sin$, $\cos$ và các lũy thừa của $x$. @fig:frob-bessel-j vẽ $J_0$, $J_1$ và $J_2$.
 
 ::: figure fig:frob-bessel-j {fig=n4-frob-bessel-j width=0.9}
 Các hàm Bessel $J_0$ (nét liền), $J_1$ (nét đứt) và $J_2$ (nét chấm) với $0 \le x \le 20$. $J_0(0) = 1$, còn $J_n$ bắt đầu như $(x/2)^n / n!$ với $n \ge 1$. Biên độ giảm như $x^{-1/2}$, và khoảng cách giữa hai không điểm liên tiếp dần tới $\pi$.
 :::
 
 ## Hàm sinh
-
-Các hàm $J_n$ cấp nguyên là các hệ số của một hàm hai biến.
 
 ::: example ex:frob-generating (Hàm sinh)
 Với $x > 0$ và $z \ne 0$,
@@ -100,8 +96,6 @@ $$ \sum_{m \ge 0} \frac{(-1)^m}{m! \, (n + m)!} \Big( \frac{x}{2} \Big)^{n + 2m}
 Với $n < 0$, thay $z$ bởi $-1/z$ không làm vế trái thay đổi, nên hệ số của $z^{n}$ là $(-1)^n J_{-n} = J_n$. Với $z = 1$ vế trái bằng $1$. Các số hạng lẻ triệt tiêu từng cặp, vì $J_{-n} = -J_n$ với $n$ lẻ, và
 $$ 1 = J_0(x) + 2 J_2(x) + 2 J_4(x) + 2 J_6(x) + \cdots . $$ {#eq:frob-bessel-sum}
 :::
-
-[@watson1922, Section 2.1] lấy @eq:frob-generating làm định nghĩa của $J_n$, và suy ra chuỗi và phương trình từ đó.
 
 ## Tính $J_n$
 

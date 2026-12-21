@@ -1,0 +1,11 @@
+key: fejer1910
+type: article
+authors: [Lipót Fejér]
+title: Lebesguesche Konstanten und divergente Fourierreihen
+journal: Journal für die reine und angewandte Mathematik
+volume: 138
+year: 1910
+pages: 22-53
+doi: 10.1515/crll.1910.138.22
+open: false
+note: In German. Finds the growth of the Lebesgue constants of Fourier series, and builds continuous functions with divergent Fourier series from blocks of trigonometric polynomials.

@@ -2,7 +2,7 @@
 title: Lattices and periods
 ---
 
-A function $f$ on $\mathbb{C}$ has the period $\omega$ if $f(z + \omega) = f(z)$ for all $z$. The exponential function has the period $2\pi i$, and all its periods are the multiples $2\pi i n$. This section describes the sets of periods that a function can have when the periods point in two directions, and the surface on which such a function lives.
+A function $f$ on $\mathbb{C}$ has the period $\omega$ if $f(z + \omega) = f(z)$ for all $z$. The exponential function has the period $2\pi i$, and all its periods are the multiples $2\pi i n$.
 
 ## Lattices
 
@@ -12,7 +12,7 @@ $$ \Lambda = \mathbb{Z} \omega_1 + \mathbb{Z} \omega_2 = \{ m \omega_1 + n \omeg
 The pair $(\omega_1, \omega_2)$ is a basis of $\Lambda$.
 :::
 
-A lattice is a subgroup of the additive group $\mathbb{C}$. The condition on $\omega_2 / \omega_1$ excludes sets like $\mathbb{Z} + \mathbb{Z} \sqrt2$, whose points lie on the real line and come arbitrarily close to $0$. The points of a lattice keep a distance from each other, and the next lemma makes this precise. We write
+A lattice is a subgroup of the additive group $\mathbb{C}$. The condition on $\omega_2 / \omega_1$ excludes sets like $\mathbb{Z} + \mathbb{Z} \sqrt2$, whose points lie on the real line and come arbitrarily close to $0$. We write
 $$ A = |\operatorname{Im}(\bar\omega_1 \omega_2)| , \qquad h = \frac{A}{\max(|\omega_1|, |\omega_2|)} . $$ {#eq:ell-height}
 The number $A$ is the area of the parallelogram with sides $\omega_1$ and $\omega_2$, and $A > 0$ by the independence.
 
@@ -67,7 +67,7 @@ The minimum exists, since only finitely many $\omega$ come near $z - w$ by @lem:
 Left: a fundamental parallelogram whose sides with equal arrows are identified. Right: the surface that the gluing gives. The bottom side becomes the outer circle, the left side becomes a small circle around the tube, and the four corners become one point.
 :::
 
-The projection $z \mapsto [z]$ is continuous, and it maps the compact set $\bar P_a$ onto the torus, so the torus is compact. An elliptic function $f$ for $\Lambda$ defines a function $[z] \mapsto f(z)$ on the torus, with values in $\mathbb{C} \cup \{ \infty \}$. Near each point the projection is a bijection from a small disc onto a neighbourhood in the torus. Through these discs the torus becomes a Riemann surface, and the elliptic functions for $\Lambda$ are the meromorphic functions on it. We do not need this language. We need its consequence: an elliptic function behaves like a function on a compact set.
+The projection $z \mapsto [z]$ is continuous, and it maps the compact set $\bar P_a$ onto the torus, so the torus is compact. An elliptic function $f$ for $\Lambda$ defines a function $[z] \mapsto f(z)$ on the torus, with values in $\mathbb{C} \cup \{ \infty \}$. Near each point the projection is a bijection from a small disc onto a neighbourhood in the torus. Through these discs the torus becomes a Riemann surface, and the elliptic functions for $\Lambda$ are the meromorphic functions on it.
 
 The arithmetic of the torus comes from $\mathbb{C}$. The sum $[z] + [w] = [z + w]$ does not depend on the choice of the points in the classes, so $\mathbb{C} / \Lambda$ is an abelian group. @sec:ell-curves finds this group law again on a cubic curve.
 

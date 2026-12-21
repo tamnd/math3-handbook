@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="209.29pt" height="200.96pt" viewBox="0 0 209.29 200.96">
 <!-- figure g5-covr-opening from figs/G5/g5-covr-opening.py, function plot; fig:covr-opening -->
-<metadata id="m3-figure">{"name": "g5-covr-opening", "source": "figs/G5/g5-covr-opening.py", "function": "plot", "labels": ["fig:covr-opening"], "sha256": "c0cf3d18fc6c75c1801e7acb14e3ed1245e3588481e5d176b0ab1687d8b02c08", "alt": "A helix above a flat circle drawn as an ellipse. A short arc U of the circle is thick, and above it four short thick arcs of the helix lie one above the other, a stack over U. The points 0, 1 and 2 of the helix lie straight above the point x_0 of the circle. The part of the helix from 0 to 1 is thick and is the lift of the loop omega_1. An arrow p points down from the helix to the circle."}</metadata>
+<metadata id="m3-figure">{"name": "g5-covr-opening", "source": "figs/G5/g5-covr-opening.py", "function": "plot", "labels": ["fig:covr-opening"], "sha256": "768fdb2b60642de187a91bf5bfcd7820f48a69bada2bca6bf7d3bfa5e380ece9", "alt": "A helix above a flat circle drawn as an ellipse. A short arc U of the circle is thick, and above it four short thick arcs of the helix lie one above the other, a stack over U. The points 0, 1 and 2 of the helix lie straight above the point x_0 of the circle. The part of the helix from 0 to 1 is thick and is the lift of the loop omega_1. An arrow p points down from the helix to the circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -121,12 +121,15 @@
 <path fill="#1f2328" d="M 195.38 74.42 C 195.38 73.54 194.66 72.83 193.79 72.83 C 192.91 72.83 192.2 73.54 192.2 74.42 C 192.2 75.3 192.91 76.01 193.79 76.01 C 194.66 76.01 195.38 75.3 195.38 74.42 Z M 195.38 74.42 "/>
 <path fill="#1f2328" d="M 195.38 51.62 C 195.38 50.74 194.66 50.03 193.79 50.03 C 192.91 50.03 192.2 50.74 192.2 51.62 C 192.2 52.5 192.91 53.21 193.79 53.21 C 194.66 53.21 195.38 52.5 195.38 51.62 Z M 195.38 51.62 "/>
 <path fill="#1f2328" d="M 195.38 173.21 C 195.38 172.34 194.66 171.62 193.79 171.62 C 192.91 171.62 192.2 172.34 192.2 173.21 C 192.2 174.09 192.91 174.8 193.79 174.8 C 194.66 174.8 195.38 174.09 195.38 173.21 Z M 195.38 173.21 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 203.32 92.96 L 198.17 92.96 C 197.62 92.96 197.18 93.4 197.18 93.95 L 197.18 100.48 C 197.18 101.03 197.62 101.48 198.17 101.48 L 203.32 101.48 C 203.87 101.48 204.31 101.03 204.31 100.48 L 204.31 93.95 C 204.31 93.4 203.87 92.96 203.32 92.96 Z M 203.32 92.96 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="198.666" y="99.897"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 203.32 70.2 L 198.17 70.2 C 197.62 70.2 197.18 70.65 197.18 71.2 L 197.18 77.64 C 197.18 78.19 197.62 78.63 198.17 78.63 L 203.32 78.63 C 203.87 78.63 204.31 78.19 204.31 77.64 L 204.31 71.2 C 204.31 70.65 203.87 70.2 203.32 70.2 Z M 203.32 70.2 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="198.666" y="77.125"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 203.32 47.39 L 198.17 47.39 C 197.62 47.39 197.18 47.84 197.18 48.39 L 197.18 54.85 C 197.18 55.4 197.62 55.84 198.17 55.84 L 203.32 55.84 C 203.87 55.84 204.31 55.4 204.31 54.85 L 204.31 48.39 C 204.31 47.84 203.87 47.39 203.32 47.39 Z M 203.32 47.39 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="198.666" y="54.336"/>
 </g>
@@ -142,6 +145,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="177.973" y="33.068"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 67.98 53.88 L 58.48 53.88 C 57.93 53.88 57.49 54.32 57.49 54.87 L 57.49 63.79 C 57.49 64.34 57.93 64.79 58.48 64.79 L 67.98 64.79 C 68.53 64.79 68.97 64.34 68.97 63.79 L 68.97 54.87 C 68.97 54.32 68.53 53.88 67.98 53.88 Z M 67.98 53.88 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="63.599" y="61.39"/>
 </g>

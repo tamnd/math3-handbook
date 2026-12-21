@@ -2,7 +2,7 @@
 title: A table of antiderivatives
 ---
 
-By the second form of the fundamental theorem (@thm:ftc-second), $\int_a^b f = [G]_a^b$ when $f$ is integrable on $[a, b]$ and $G$ is an antiderivative of $f$ on an interval that contains $[a, b]$. So a table of antiderivatives is a table of integrals. At school such a table is a list of rules to learn. Here each entry is a claim about a derivative, and we prove it. The table uses functions from Chapter 16: the exponential function $e^x = \exp x$ (@def:exp), the natural logarithm $\ln$ (@def:log), the sine and the cosine (@def:sin, @def:cos), and the tangent and the arctangent (@def:tan, @def:arctan).
+By the second form of the fundamental theorem (@thm:ftc-second), $\int_a^b f = [G]_a^b$ when $f$ is integrable on $[a, b]$ and $G$ is an antiderivative of $f$ on an interval that contains $[a, b]$. So a table of antiderivatives is a table of integrals. Here each entry is a claim about a derivative, and we prove it. The table uses functions from Chapter 16: the exponential function $e^x = \exp x$ (@def:exp), the natural logarithm $\ln$ (@def:log), the sine and the cosine (@def:sin, @def:cos), and the tangent and the arctangent (@def:tan, @def:arctan).
 
 | $f(x)$ | an antiderivative $G(x)$ | interval | reason |
 | --- | --- | --- | --- |
@@ -38,8 +38,7 @@ The chain rule turns each entry into a family of entries.
 3. If $g$ is differentiable on an interval and $r \ne -1$, then $g^{r+1}/(r + 1)$ is an antiderivative of $g^r g'$, where $g > 0$ when $r$ is not an integer.
 
 The third rule is substitution (@thm:substitution) read backwards, and so are the other two. Integration by parts (@thm:integration-by-parts) gives one more entry: for $\ln x = 1 \cdot \ln x$ take $g' = 1$. Then
-$$ \int_1^x \ln t \, dt = \big[ t \ln t \big]_1^x - \int_1^x t \cdot \frac1t \, dt = x \ln x - x + 1 , $$
-and this is how you find the last row of the table if you do not know it.
+$$ \int_1^x \ln t \, dt = \big[ t \ln t \big]_1^x - \int_1^x t \cdot \frac1t \, dt = x \ln x - x + 1 . $$
 
 ::: example ex:tech-table (Integrals from the table)
 1. By rule 1 with $a = 2$, $\int_0^1 e^{2x} \, dx = \big[ \tfrac12 e^{2x} \big]_0^1 = \tfrac12 (e^2 - 1) \approx 3.1945$.
@@ -55,7 +54,7 @@ Two methods can give antiderivatives that look different. For $2 \sin x \cos x$,
 
 ## Functions with no formula for an antiderivative
 
-Each continuous function has an antiderivative, namely its integral function (@cor:ftc-antiderivative-exists). But the antiderivative need not be a formula built from the functions of the table. Joseph Liouville proved in the 1830s that $e^{-x^2}$, $\sin x / x$ and $1/\ln x$ have no antiderivative built from rational functions, $\exp$, $\ln$, the trigonometric functions and their inverses by sums, products, quotients and compositions. We do not prove this. It means that the methods of this chapter have a limit. For such functions we compute particular integrals by other means, as in @sec:tech-gaussian for $e^{-x^2}$ over the whole line. Chapter 13 computes the others numerically.
+Each continuous function has an antiderivative, namely its integral function (@cor:ftc-antiderivative-exists). But the antiderivative need not be a formula built from the functions of the table. Joseph Liouville proved in the 1830s that $e^{-x^2}$, $\sin x / x$ and $1/\ln x$ have no antiderivative built from rational functions, $\exp$, $\ln$, the trigonometric functions and their inverses by sums, products, quotients and compositions. We do not prove this. For such functions we compute particular integrals by other means, as in @sec:tech-gaussian for $e^{-x^2}$ over the whole line. Chapter 13 computes the others numerically.
 
 ::: check chk:tech-table
 1. Compute $\int_0^1 \frac{dx}{2x + 1}$ and $\int_0^{\pi/2} \cos(2x) \, dx$.

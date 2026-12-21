@@ -12,7 +12,7 @@ The rational function $f(x) = \frac{3x + 1}{(x - 1)(x + 2)}$ (dark) and its two 
 
 To split $f(x) = \frac{3x + 1}{(x - 1)(x + 2)}$, we look for numbers $A$ and $B$ with
 $$ \frac{3x + 1}{(x - 1)(x + 2)} = \frac{A}{x - 1} + \frac{B}{x + 2} \quad\text{for all } x \ne 1, -2 . $$
-We multiply by $(x - 1)(x + 2)$ and get $3x + 1 = A(x + 2) + B(x - 1)$ for $x \ne 1, -2$. Both sides are polynomials, so they agree at all $x$, since two polynomials that agree at infinitely many points are equal. At $x = 1$ we get $4 = 3A$, and at $x = -2$ we get $-5 = -3B$. So $A = \tfrac43$ and $B = \tfrac53$. The trick has a name, the cover-up rule: $A$ is the value at 1 of $f$ with the factor $(x - 1)$ covered. Now the table gives, for example,
+We multiply by $(x - 1)(x + 2)$ and get $3x + 1 = A(x + 2) + B(x - 1)$ for $x \ne 1, -2$. Two polynomials that agree at infinitely many points are equal, so this holds at all $x$. At $x = 1$ we get $4 = 3A$, and at $x = -2$ we get $-5 = -3B$. So $A = \tfrac43$ and $B = \tfrac53$. The trick has a name, the cover-up rule: $A$ is the value at 1 of $f$ with the factor $(x - 1)$ covered. Now the table gives, for example,
 $$ \int_2^4 \frac{3x + 1}{(x - 1)(x + 2)} \, dx = \Big[ \tfrac43 \ln(x - 1) + \tfrac53 \ln(x + 2) \Big]_2^4 = \tfrac43 \ln 3 + \tfrac53 \ln \tfrac32 \approx 2.1406 . $$
 
 ## The theorem
@@ -30,8 +30,6 @@ for all $x$ with $Q(x) \ne 0$.
 ::: lean thm:partial-fractions
 :::
 
-The proof splits off one simple part at a time. Each step is the cover-up rule.
-
 ::: proof
 We use induction on the degree of $Q$. If $\deg Q = 0$, then $Q = 1$ and $P = 0$, and the empty sum works. Let $\deg Q \ge 1$, and suppose the claim for all denominators of smaller degree.
 
@@ -44,15 +42,15 @@ $$ \frac{P}{Q} = \frac{B x + C}{S^n} + \frac{P_1}{S^{n-1} R} , $$
 and $\deg P_1 < \deg Q - 2$, the degree of $S^{n-1} R$. The induction hypothesis finishes the proof.
 :::
 
-The numbers $A_{ik}$, $B_{jk}$ and $C_{jk}$ are unique, but we do not need this. In practice you find them with the cover-up rule, or by comparing coefficients, or by putting in values of $x$. If $\deg P \ge \deg Q$, first divide: $P = Q U + P_0$ with $\deg P_0 < \deg Q$, so $P/Q = U + P_0/Q$, and the polynomial $U$ has an antiderivative by the power rule. The theorem assumes that $Q$ is a product of real linear and irreducible quadratic factors. Each real polynomial has such a factorization. This follows from the fundamental theorem of algebra, which says that each nonconstant polynomial has a complex root. The volume on complex analysis proves it.
+The numbers $A_{ik}$, $B_{jk}$ and $C_{jk}$ are unique. In practice you find them with the cover-up rule, or by comparing coefficients, or by putting in values of $x$. If $\deg P \ge \deg Q$, first divide: $P = Q U + P_0$ with $\deg P_0 < \deg Q$, so $P/Q = U + P_0/Q$, and the polynomial $U$ has an antiderivative by the power rule. The theorem assumes that $Q$ is a product of real linear and irreducible quadratic factors. Each real polynomial has such a factorization. This follows from the fundamental theorem of algebra, which says that each nonconstant polynomial has a complex root. The volume on complex analysis proves it.
 
 ## Integrating the simple parts
 
 There are two kinds of simple parts. For the first kind the table gives, on each interval without $a$,
 $$ \int \frac{dx}{x - a} = \ln \lvert x - a \rvert , \qquad \int \frac{dx}{(x - a)^k} = -\frac{1}{(k - 1)(x - a)^{k-1}} \quad (k \ge 2) . $$
-Here $\int f$ without limits means an antiderivative of $f$, as at school. For the second kind, write $S = x^2 + px + q = (x + p/2)^2 + d^2$, and split the numerator as $Bx + C = \tfrac B2 (2x + p) + (C - \tfrac{Bp}{2})$. Since $S' = 2x + p$, the first piece is $\tfrac B2 S'/S^k$, and rules 2 and 3 of @sec:tech-table integrate it: to $\tfrac B2 \ln S$ for $k = 1$, and to $\tfrac B2 S^{1-k}/(1 - k)$ for $k \ge 2$. For the second piece the substitution $u = (x + p/2)/d$ gives
+Here $\int f$ without limits means an antiderivative of $f$. For the second kind, write $S = x^2 + px + q = (x + p/2)^2 + d^2$, and split the numerator as $Bx + C = \tfrac B2 (2x + p) + (C - \tfrac{Bp}{2})$. Since $S' = 2x + p$, the first piece is $\tfrac B2 S'/S^k$, and rules 2 and 3 of @sec:tech-table integrate it: to $\tfrac B2 \ln S$ for $k = 1$, and to $\tfrac B2 S^{1-k}/(1 - k)$ for $k \ge 2$. For the second piece the substitution $u = (x + p/2)/d$ gives
 $$ \int \frac{dx}{S^k} = \frac{1}{d^{2k-1}} \int \frac{du}{(1 + u^2)^k} . $$
-For $k = 1$ this is $\frac1d \arctan \frac{x + p/2}{d}$. For $k \ge 2$, integration by parts lowers $k$ by one (@exr:tech-quadratic-recursion). The result is worth a name.
+For $k = 1$ this is $\frac1d \arctan \frac{x + p/2}{d}$. For $k \ge 2$, integration by parts lowers $k$ by one (@exr:tech-quadratic-recursion).
 
 ::: corollary cor:tech-rational-antiderivative (Antiderivatives of rational functions)
 Let $P/Q$ be a rational function, with $Q$ as in @thm:partial-fractions. On each interval without a zero of $Q$, it has an antiderivative that is a sum of a rational function, of multiples of $\ln \lvert x - a \rvert$ and $\ln(x^2 + px + q)$, and of multiples of $\arctan$ of linear functions.

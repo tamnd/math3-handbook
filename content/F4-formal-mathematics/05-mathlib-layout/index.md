@@ -8,7 +8,7 @@ The proofs of Chapters 1 to 4 used lemmas such as `Nat.succ_le_iff`, `mul_comm` 
 The top folders of Mathlib at the pin of this book, with areas in proportion to the number of files. Algebra and category theory are the largest. The folder of linear algebra, which holds most of A1, is coloured. The 15 smallest folders, from `FieldTheory` down, share one rectangle. A long name is cut in two lines.
 :::
 
-Section 5.1 says what Mathlib is, how large it is, how it grew, and how a change gets into it. Section 5.2 is a tour of the folders, with a map from the chapters of A1 to the folders that hold their content. Section 5.3 reads the imports of one file and the import graph of the library, with a Go program that computes the depth of each file. Section 5.4 explains namespaces and dot notation, which make the long names short. Section 5.5 gives the naming conventions, and Section 5.6 gives the rules of style that keep the library uniform.
+Section 5.1 says what Mathlib is and how a change gets into it, and Section 5.2 is a tour of its folders. Section 5.3 reads the import graph, with a Go program that computes the depth of each file. Section 5.4 explains namespaces and dot notation, Section 5.5 the naming conventions, and Section 5.6 the rules of style.
 
 ## Goals
 

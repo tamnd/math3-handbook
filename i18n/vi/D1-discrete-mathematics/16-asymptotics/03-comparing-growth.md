@@ -1,7 +1,7 @@
 ---
 title: So sánh tốc độ tăng
 source: content/D1-discrete-mathematics/16-asymptotics/03-comparing-growth.md
-source_hash: "d48e03f3"
+source_hash: "780a5a7c"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Thời gian chạy của các thuật toán được dựng từ một vài lo�
 
 ## Chậm hơn và nhanh hơn
 
-Để nói rằng một hàm tăng nhanh hơn nhiều so với một hàm khác, ta dùng một khái niệm giới hạn. Một dãy $u(n)$ *tiến tới 0*, viết là $u(n) \to 0$, nếu với mỗi số thực $\delta > 0$ có một $n_0$ với $|u(n)| < \delta$ với mọi $n \ge n_0$. N1 nghiên cứu giới hạn một cách tổng quát; ở đây ta chỉ cần trường hợp này. Ta nói rằng $g$ tăng nhanh hơn $f$ khi $f(n)/g(n) \to 0$, với $g(n) \ne 0$ khi $n$ lớn.
+Để nói rằng một hàm tăng nhanh hơn nhiều so với một hàm khác, ta dùng một khái niệm giới hạn. Một dãy $u(n)$ *tiến tới 0*, viết là $u(n) \to 0$, nếu với mỗi số thực $\delta > 0$ có một $n_0$ với $|u(n)| < \delta$ với mọi $n \ge n_0$. Ta nói rằng $g$ tăng nhanh hơn $f$ khi $f(n)/g(n) \to 0$, với $g(n) \ne 0$ khi $n$ lớn.
 
 Nếu $g$ tăng nhanh hơn $f$, thì $f(n) = O(g(n))$: lấy $\delta = 1$, ta có $|f(n)| < |g(n)|$ khi $n$ lớn. Nhưng $g(n)$ không là $O(f(n))$. Thật vậy, nếu $|g(n)| \le C |f(n)|$ với $n \ge n_1$, thì $|f(n)/g(n)| \ge 1/C$ với các $n$ đó, và điều này mâu thuẫn với $f(n)/g(n) \to 0$ khi lấy $\delta = 1/C$.
 
@@ -44,7 +44,7 @@ Chứng minh được để lại cho @exr:asy-growth-proof.
 ::: lean prop:growth-hierarchy
 :::
 
-Phương pháp của @exr:asy-growth-proof cũng cho thấy $(\log_2 n)^k / n^{\varepsilon} \to 0$ với mỗi số thực $\varepsilon > 0$: trong phần 3, dùng $c = 2^{\varepsilon}$ ở phần 1. Điều này dùng các lũy thừa thực, mà N1 định nghĩa. Vậy một lôgarit tăng chậm hơn mọi lũy thừa dương, dù nhỏ đến đâu. Các đường cong của @fig:growth-curves cho thấy danh sách này với $n$ nhỏ. Với $n$ nhỏ, thứ tự có thể khác, như $2^3 < 3^2$ cho thấy, và mệnh đề chỉ nói về $n$ lớn.
+Phương pháp của @exr:asy-growth-proof cũng cho thấy $(\log_2 n)^k / n^{\varepsilon} \to 0$ với mỗi số thực $\varepsilon > 0$: trong phần 3, dùng $c = 2^{\varepsilon}$ ở phần 1. Điều này dùng các lũy thừa thực, mà N1 định nghĩa. Các đường cong của @fig:growth-curves cho thấy danh sách này với $n$ nhỏ. Với $n$ nhỏ, thứ tự có thể khác, như $2^3 < 3^2$ cho thấy, và mệnh đề chỉ nói về $n$ lớn.
 
 ## Lôgarit
 
@@ -73,7 +73,7 @@ $n!$ tăng nhanh đến đâu? Phần 2 của @prop:growth-hierarchy đặt nó 
 $$ \tfrac{n}{2} \log_2 \tfrac{n}{2} \le \log_2 n! \le n \log_2 n . $$ {#eq:asy-log-factorial}
 Vì $\frac{n}{2} \log_2 \frac{n}{2} = \frac{n}{2} (\log_2 n - 1) \ge \frac{n}{4} \log_2 n$ khi $n \ge 4$, điều này cho $\log_2 n! = \Theta(n \log n)$.
 
-Giải tích cho một kết quả sắc hơn nhiều, công thức Stirling [@stirling1730]: $n! / \bigl( \sqrt{2 \pi n} \, (n/e)^n \bigr)$ tiến tới 1. Vậy $\log_2 n! = n \log_2 n - n \log_2 e + O(\log n)$. Chứng minh của nó cần giải tích, và chương này không dùng đến nó.
+Giải tích cho một kết quả sắc hơn nhiều, công thức Stirling [@stirling1730]: $n! / \bigl( \sqrt{2 \pi n} \, (n/e)^n \bigr)$ tiến tới 1. Vậy $\log_2 n! = n \log_2 n - n \log_2 e + O(\log n)$.
 
 ::: check chk:asy-growth
 1. Xếp theo thứ tự tốc độ tăng: $n^2$, $\sqrt{n}$, $(1.01)^n$, $n^{100}$, $\log_2 n$, $n!$.

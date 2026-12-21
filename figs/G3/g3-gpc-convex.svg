@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.57pt" height="115.06pt" viewBox="0 0 376.57 115.06">
 <!-- figure g3-gpc-convex from figs/G3/g3-gpc-convex.py, function convex; fig:gpc-convex -->
-<metadata id="m3-figure">{"name": "g3-gpc-convex", "source": "figs/G3/g3-gpc-convex.py", "function": "convex", "labels": ["fig:gpc-convex"], "sha256": "c169f8ca5f1d2aa663bc27c60626af857b8cf534a7fccc78d5fb304362ec32f3", "alt": "Three panels. Left: an egg-shaped closed curve with one tangent line; the curve lies on one side of it. Middle: a closed curve with a dent at the top; the tangent line at the bottom of the dent cuts through the curve, and two short parallel lines touch the curve at its highest and its lowest point. Right: two graphs of curvature against s over L; the solid one stays positive, the dashed one dips below zero once."}</metadata>
+<metadata id="m3-figure">{"name": "g3-gpc-convex", "source": "figs/G3/g3-gpc-convex.py", "function": "convex", "labels": ["fig:gpc-convex"], "sha256": "e5971d17d556f14b1a9a4ff66eb27d1bfbfa97d3c289af3024a42994dbb68814", "alt": "Three panels. Left: an egg-shaped closed curve with one tangent line; the curve lies on one side of it. Middle: a closed curve with a dent at the top; the tangent line at the bottom of the dent cuts through the curve, and two short parallel lines touch the curve at its highest and its lowest point. Right: two graphs of curvature against s over L; the solid one stays positive, the dashed one dips below zero once."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -76,18 +76,21 @@
 <path fill="#1f2328" d="M 174.66 25.11 C 174.66 24.4 174.09 23.83 173.38 23.83 C 172.67 23.83 172.09 24.4 172.09 25.11 C 172.09 25.82 172.67 26.39 173.38 26.39 C 174.09 26.39 174.66 25.82 174.66 25.11 Z M 174.66 25.11 "/>
 <path fill="#1f2328" d="M 179.98 72.54 C 179.98 71.84 179.4 71.26 178.69 71.26 C 177.98 71.26 177.41 71.84 177.41 72.54 C 177.41 73.25 177.98 73.83 178.69 73.83 C 179.4 73.83 179.98 73.25 179.98 72.54 Z M 179.98 72.54 "/>
 <path fill="#1f2328" d="M 194.48 20.33 C 194.48 19.62 193.91 19.05 193.2 19.05 C 192.49 19.05 191.92 19.62 191.92 20.33 C 191.92 21.04 192.49 21.62 193.2 21.62 C 193.91 21.62 194.48 21.04 194.48 20.33 Z M 194.48 20.33 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 176.74 28.18 L 170.02 28.18 C 169.47 28.18 169.03 28.62 169.03 29.16 L 169.03 35.34 C 169.03 35.89 169.47 36.33 170.02 36.33 L 176.74 36.33 C 177.29 36.33 177.73 35.89 177.73 35.34 L 177.73 29.16 C 177.73 28.62 177.29 28.18 176.74 28.18 Z M 176.74 28.18 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="170.512" y="33.13"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="172.995" y="34.79"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 182.05 61.37 L 175.33 61.37 C 174.79 61.37 174.34 61.82 174.34 62.36 L 174.34 68.49 C 174.34 69.04 174.79 69.48 175.33 69.48 L 182.05 69.48 C 182.6 69.48 183.04 69.04 183.04 68.49 L 183.04 62.36 C 183.04 61.82 182.6 61.37 182.05 61.37 Z M 182.05 61.37 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="175.826" y="66.325"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="178.309" y="67.985"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 196.56 23.4 L 189.84 23.4 C 189.29 23.4 188.85 23.84 188.85 24.39 L 188.85 30.52 C 188.85 31.06 189.29 31.5 189.84 31.5 L 196.56 31.5 C 197.11 31.5 197.55 31.06 197.55 30.52 L 197.55 24.39 C 197.55 23.84 197.11 23.4 196.56 23.4 Z M 196.56 23.4 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="190.335" y="28.35"/>
 </g>

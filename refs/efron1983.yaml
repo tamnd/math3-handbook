@@ -1,0 +1,12 @@
+key: efron1983
+type: article
+authors: [Bradley Efron]
+title: "Estimating the error rate of a prediction rule: improvement on cross-validation"
+journal: Journal of the American Statistical Association
+volume: 78
+number: 382
+year: 1983
+pages: 316-331
+doi: 10.1080/01621459.1983.10477973
+open: false
+note: Studies the optimism of the apparent error rate of a prediction rule and estimates it by the bootstrap. Defines the .632 estimator, which mixes the apparent error with the error on the rows left out of each bootstrap sample.

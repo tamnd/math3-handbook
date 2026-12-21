@@ -1,12 +1,12 @@
 ---
 title: Các đại số hàm
 source: content/N3-real-analysis/14-stone-weierstrass/02-sw-algebras.md
-source_hash: "81169487"
+source_hash: "45e9f29b"
 translator: agent
 reviewed_by: ""
 ---
 
-Từ đây trở đi, $K$ là một không gian mêtric compact và $C(K)$ là không gian Banach các hàm thực liên tục trên $K$, với chuẩn max $\lVert f \rVert_\infty$ (@thm:nsp-ck-banach). Các đa thức trên $[a, b]$ có ba tính chất mà các chứng minh của @sec:sw-theorem dùng đến. Tổng và tích của các đa thức là đa thức, bội hằng của đa thức là đa thức, và đa thức $x$ nhận các giá trị khác nhau tại các điểm khác nhau. Marshall Stone hỏi những tập hàm nào trên $K$ có các tính chất này thì trù mật trong $C(K)$.
+Từ đây trở đi, $K$ là một không gian mêtric compact và $C(K)$ là không gian Banach các hàm thực liên tục trên $K$, với chuẩn max $\lVert f \rVert_\infty$ (@thm:nsp-ck-banach). Tổng, tích và bội hằng của các đa thức trên $[a, b]$ là đa thức, và đa thức $x$ nhận các giá trị khác nhau tại các điểm khác nhau. Marshall Stone hỏi những tập hàm nào trên $K$ có các tính chất này thì trù mật trong $C(K)$.
 
 ## Các đại số con của C(K)
 
@@ -60,8 +60,6 @@ Việc một đại số có tách điểm hay không phụ thuộc vào $K$. @f
 :::
 
 ## Hai giá trị tại hai điểm
-
-Hai điều kiện trên cho mỗi cặp giá trị tại mỗi cặp điểm.
 
 ::: lemma lem:sw-two-points (Nội suy tại hai điểm)
 Cho $A$ là một đại số con của $C(K)$ tách điểm và không triệt tiêu tại điểm nào. Cho $x_1 \ne x_2$ là các điểm của $K$, và cho $c_1, c_2 \in \mathbb{R}$. Khi đó có một $f \in A$ với $f(x_1) = c_1$ và $f(x_2) = c_2$.

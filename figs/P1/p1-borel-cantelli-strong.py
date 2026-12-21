@@ -35,7 +35,7 @@ ALT = ("Two panels. (a) A wiggly curve against the logarithm of n from 1 to 1000
 @figure("p1-borel-cantelli-strong", size=(FULL, 2.4), panels=2, share=False, aspect="auto", alt=ALT)
 def borel_cantelli_strong(a, b):
     a.axes(0, 4, 0.3, 0.7, xlabel=r"\log_{10} n", ylabel="", xticks=[0, 1, 2, 3, 4], yticks=[0.4, 0.5, 0.6],
-           origin=(0, 0.3), zero="", over=0.08)
+           origin=(0, 0.3), zero="", over=0.08, halo=True)
     a.region([(0, 0.5 - EPS), (4, 0.5 - EPS), (4, 0.5 + EPS), (0, 0.5 + EPS)], color="muted", k=0.8)
     x = np.log10(IDX + 1)
     keep = np.abs(FRAC[IDX] - 0.5) <= 0.2
@@ -46,12 +46,12 @@ def borel_cantelli_strong(a, b):
     a.label((math.log10(OUT[-1]), 0.235), "N", pos="below", size="scriptsize", color="accent")
     a.caption = "one run"
     b.axes(2.5, 4, -3, 0.5, xlabel=r"\log_{10} n", ylabel="", xticks=[3, 4], yticks=[-3, -2, -1, 0],
-           yticklabels=["10^{-3}", "10^{-2}", "10^{-1}", "1"], origin=(2.5, -3), zero="", over=0.05)
+           yticklabels=["10^{-3}", "10^{-2}", "10^{-1}", "1"], origin=(2.5, -3), zero="", over=0.05, halo=True)
     b.function(lambda t: math.log10(625) - t, 2.5, 4, color="muted", width=style.VECTOR)
     b.function(lambda t: math.log10(C2) - 2 * t, 2.95, 4, color="accent", width=style.CURVE)
     b.segment((math.log10(1875), -3), (math.log10(1875), math.log10(625 / 1875)), color="muted",
               width=style.CONSTR, dash="dotted")
-    b.label((3.75, math.log10(625) - 3.75), r"625/n", pos="above", size="scriptsize", color="muted")
+    b.label((3.75, math.log10(625) - 3.75), r"625/n", pos="above", size="scriptsize", color="muted", halo=True)
     b.label((3.6, math.log10(C2) - 7.2), r"3K/(\varepsilon^4 n^2)", pos="below left", size="scriptsize",
-            color="accent")
+            color="accent", halo=True)
     b.caption = "two bounds"

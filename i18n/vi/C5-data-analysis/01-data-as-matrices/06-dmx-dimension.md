@@ -1,7 +1,7 @@
 ---
 title: "Lời nguyền của số chiều"
 source: content/C5-data-analysis/01-data-as-matrices/06-dmx-dimension.md
-source_hash: "a7e84d77"
+source_hash: "ce92b26e"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Chứng minh cho nhiều hơn giới hạn. Với các tọa độ phân phối 
 Tỷ số giữa khoảng cách lớn nhất và khoảng cách nhỏ nhất từ một điểm ngẫu nhiên tới 100 điểm ngẫu nhiên khác, tất cả có tọa độ phân phối đều trên $[0, 1]$, theo số chiều $d$. Đường cong là trung vị qua 50 lần thử, và dải chạy từ phân vị thứ 10 đến phân vị thứ 90. Cả hai trục đều theo thang lôgarit.
 :::
 
-Tỷ số trung vị là 16.5 với $d = 2$, 2.56 với $d = 10$, 1.34 với $d = 100$ và 1.09 với $d = 1000$. Trong mặt phẳng, điểm xa nhất trong 100 điểm thường xa gấp 16 lần điểm gần nhất. Trong $\mathbb{R}^{1000}$, điểm xa nhất chỉ xa hơn điểm gần nhất 9 phần trăm, và từ “gần nhất” đã mất gần hết ý nghĩa của nó.
+Tỷ số trung vị là 16.5 với $d = 2$, 2.56 với $d = 10$, 1.34 với $d = 100$ và 1.09 với $d = 1000$.
 
 ## Điều này có nghĩa gì cho các láng giềng gần nhất
 

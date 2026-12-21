@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="211.8pt" height="183.34pt" viewBox="0 0 211.8 183.34">
 <!-- figure g2-ipl-three-point from figs/G2/g2-ipl-three-point.py, function three_point; fig:ipl-three-point -->
-<metadata id="m3-figure">{"name": "g2-ipl-three-point", "source": "figs/G2/g2-ipl-three-point.py", "function": "three_point", "labels": ["fig:ipl-three-point"], "sha256": "5ab1205a68a34be797cc9637c7d0189fd983d02973f180498724f29acab0ec19", "alt": "Three points A', B' and C', with a circle about each. The circles about A' and B' are grey and cross at two points: X' above the line A'B' and X'' below it, its mirror image. The circle about C' is coloured and passes through X' and not through X''."}</metadata>
+<metadata id="m3-figure">{"name": "g2-ipl-three-point", "source": "figs/G2/g2-ipl-three-point.py", "function": "three_point", "labels": ["fig:ipl-three-point"], "sha256": "4b099b65e1d5f853f10e8325108d874b3e4673d582475adf5feae6a4193ad02c", "alt": "Three points A', B' and C', with a circle about each. The circles about A' and B' are grey and cross at two points: X' above the line A'B' and X'' below it, its mirror image. The circle about C' is coloured and passes through X' and not through X''."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -61,6 +61,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="92.853" y="42.544"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 149.47 61.02 L 138.84 61.02 C 138.29 61.02 137.84 61.47 137.84 62.02 L 137.84 68.96 C 137.84 69.5 138.29 69.95 138.84 69.95 L 149.47 69.95 C 150.02 69.95 150.46 69.5 150.46 68.96 L 150.46 62.02 C 150.46 61.47 150.02 61.02 149.47 61.02 Z M 149.47 61.02 "/>
 <g fill="#6e962c">
 <use xlink:href="#glyph-0-3" x="139.334" y="68.442"/>
 </g>

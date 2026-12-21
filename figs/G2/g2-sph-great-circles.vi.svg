@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.47pt" height="162.18pt" viewBox="0 0 342.47 162.18">
 <!-- figure g2-sph-great-circles from figs/G2/g2-sph-great-circles.py, function great_circles; fig:sph-great-circles -->
-<metadata id="m3-figure">{"name": "g2-sph-great-circles", "source": "figs/G2/g2-sph-great-circles.py", "function": "great_circles", "labels": ["fig:sph-great-circles"], "sha256": "8715d562d6d4b481e70b9c86483e2ad6dde8aa55b3ef5461e31e8379f37a07ad", "alt": "Two panels. Left: a sphere with two great circles, drawn in two colours, that cross at a front point u and at the hidden antipodal point minus u; their poles n and m are marked. Right: a sphere with two points x and y, the shorter arc of the great circle through them, and the two radii from the centre 0 to x and to y with the angle between them marked d."}</metadata>
+<metadata id="m3-figure">{"name": "g2-sph-great-circles", "source": "figs/G2/g2-sph-great-circles.py", "function": "great_circles", "labels": ["fig:sph-great-circles"], "sha256": "257ea6794d40470b3e483dc551511a83fe42fae3129d0a3c49710d7c955f4a5b", "alt": "Two panels. Left: a sphere with two great circles, drawn in two colours, that cross at a front point u and at the hidden antipodal point minus u; their poles n and m are marked. Right: a sphere with two points x and y, the shorter arc of the great circle through them, and the two radii from the centre 0 to x and to y with the angle between them marked d."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -85,6 +85,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="39.283" y="17.303"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 111.54 18.53 L 104.18 18.53 C 103.63 18.53 103.19 18.97 103.19 19.52 L 103.19 24.52 C 103.19 25.06 103.63 25.51 104.18 25.51 L 111.54 25.51 C 112.09 25.51 112.53 25.06 112.53 24.52 L 112.53 19.52 C 112.53 18.97 112.09 18.53 111.54 18.53 Z M 111.54 18.53 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="104.674" y="23.931"/>
 </g>

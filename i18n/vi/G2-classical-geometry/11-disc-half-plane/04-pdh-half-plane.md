@@ -1,12 +1,12 @@
 ---
 title: Nửa mặt phẳng
 source: content/G2-classical-geometry/11-disc-half-plane/04-pdh-half-plane.md
-source_hash: "322aa221"
+source_hash: "c0a3cb22"
 translator: agent
 reviewed_by: ""
 ---
 
-Một ánh xạ Möbius biến đường tròn đơn vị thành một đường tròn suy rộng, và biến đĩa thành một phía của đường tròn suy rộng đó. Nếu đường tròn ảnh là một đường thẳng, đĩa đi tới một nửa mặt phẳng, và mặt phẳng hyperbolic có thêm một hình vẽ thứ hai. Trong hình vẽ này, các phép đẳng cự là các ma trận thực.
+Một ánh xạ Möbius biến đường tròn đơn vị thành một đường thẳng thì biến đĩa thành một nửa mặt phẳng. Điều này cho mặt phẳng hyperbolic một hình vẽ thứ hai, trong đó các phép đẳng cự là các ma trận thực.
 
 ::: definition def:pdh-half-plane (Mô hình nửa mặt phẳng)
 Đặt $\mathbb{U} = \{ z \in \mathbb{C} : \operatorname{Im} z > 0 \}$ và đặt $\psi(z) = i (1 + z)/(1 - z)$. **Mô hình nửa mặt phẳng** là $\mathbb{U}$ với khoảng cách $d(\psi z, \psi w) = d(z, w)$ của $\mathbb{D}$ và với ảnh của các đường thẳng của $\mathbb{D}$ làm các đường thẳng của nó.
@@ -80,8 +80,6 @@ Một phép đẳng cự $T$ loại thứ nhất biến $p$ và $q$ thành $0$ v
 $$(ia, ib; 0, \infty) = \frac{0 - ia}{0 - ib} = \frac{a}{b},$$
 và $d(ia, ib) = |\ln(b/a)|$.
 :::
-
-Chương 12 tìm một công thức cùng loại trong mô hình Klein, với một thừa số $1/2$, dưới dạng khoảng cách mà một đường cônic cho phần bên trong của nó.
 
 ::: check chk:pdh-half-plane
 1. Tìm $d(i, 1 + i)$ trong $\mathbb{U}$.

@@ -37,7 +37,7 @@ def projection(c):
     c.polygon3(PLANE, k=0.88, edge="muted")
     c.segment3((-0.6, 0, 0), (3.4, 0, 0), color="muted", width=style.VECTOR)
     c.text((3.4, 0, 0), "constants", pos="right", size="footnotesize", color="muted")
-    c.text((-0.6, 3.0, 0), "functions of $X$", pos="left", size="footnotesize", color="accent")
+    c.text((-0.6, 3.0, 0), "functions of $X$", pos="left", size="footnotesize", color="accent", halo=True)
     c.segment3(Y, CE, color="accent", width=style.CURVE)
     c.segment3(CE, M, color="accent", width=style.VECTOR, dash="dashed")
     c.segment3(Y, M, color="muted", width=style.GRID, dash="dashed")

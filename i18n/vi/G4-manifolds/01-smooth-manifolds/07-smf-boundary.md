@@ -1,12 +1,12 @@
 ---
 title: Đa tạp có biên
 source: content/G4-manifolds/01-smooth-manifolds/07-smf-boundary.md
-source_hash: "494355e6"
+source_hash: "c9560dd5"
 translator: agent
 reviewed_by: ""
 ---
 
-Đĩa đóng không phải là một đa tạp: một điểm trên đường tròn mép của nó không có lân cận nào đồng phôi với một tập mở của $\mathbb{R}^2$. Nhưng nó gần là một đa tạp. Gần một điểm mép, nó trông như một mảnh của nửa mặt phẳng. Định lý Stokes ở Chương 9 cần những không gian như vậy, vì nó liên hệ một tích phân trên một miền với một tích phân trên mép của miền đó. Mục này mở rộng các định nghĩa để cho phép có mép.
+Đĩa đóng không phải là một đa tạp: một điểm trên đường tròn mép của nó không có lân cận nào đồng phôi với một tập mở của $\mathbb{R}^2$. Gần một điểm mép, nó trông như một mảnh của nửa mặt phẳng. Định lý Stokes ở Chương 9 cần những không gian như vậy, vì nó liên hệ một tích phân trên một miền với một tích phân trên mép của miền đó.
 
 ## Nửa không gian
 

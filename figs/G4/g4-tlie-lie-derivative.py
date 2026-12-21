@@ -89,7 +89,7 @@ def lie_derivative(a, b):
     for t in TS:
         b.arrow(P, P + carried(t), color=COL[t], width=0.8)
         b.label(P + carried(t), f"t = {t:g}", pos={0.0: "above right", 0.5: "left", 1.0: "below right"}[t], gap=4.0,
-                size="footnotesize")
+                size="footnotesize", halo=True)
     b.arrow(P + carried(0.0), P + carried(0.0) + 0.5 * LIE, color="ink", width=1.1)
     b.label(P + carried(0.0) + 0.3 * LIE, r"(\mathcal{L}_X Y)_p", pos="right", size="footnotesize")
     b.point(P, label="p", pos="left", size="footnotesize")

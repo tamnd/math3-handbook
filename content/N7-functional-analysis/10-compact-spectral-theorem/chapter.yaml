@@ -1,0 +1,5 @@
+title: "The spectral theorem for compact self-adjoint operators"
+budget: 32
+concepts: [compact-spectral-theorem, min-max-principle-compact, hilbert-schmidt-operator, mercer-kernel, mercer-theorem, trace-class-operator, hilbert-schmidt-theorem]
+figures: [n7-cst-opening, n7-cst-eigenvalues, n7-cst-quadratic-form, n7-cst-steps, n7-cst-rayleigh, n7-cst-volterra, n7-cst-mercer, n7-cst-min-kernel, n7-cst-weyl, n7-cst-green]
+sources: [hilbert1904, schmidt1907, mercer1909, weyl1912, fischer1905, courant1920, riesznagy1955, lax2002, brezis2011, mathlib2026]

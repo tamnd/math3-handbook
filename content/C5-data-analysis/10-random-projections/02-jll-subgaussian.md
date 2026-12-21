@@ -7,7 +7,7 @@ Each entry of $Gx$ is a sum $\sum_j g_j x_j$ of independent terms. For a sign ma
 ## The definition
 
 ::: definition def:jll-subgaussian (Sub-Gaussian random variable)
-Let $\sigma \ge 0$. A random variable $X$ is **sub-Gaussian** with the variance proxy $\sigma^2$ when $\operatorname{E} X = 0$ and
+Let $\sigma \ge 0$. A random variable $X$ is **sub-Gaussian** with the **variance proxy** $\sigma^2$ when $\operatorname{E} X = 0$ and
 $$ \operatorname{E} e^{tX} \le e^{\sigma^2 t^2 / 2} \quad \text{for every } t \in \mathbb{R} . $$ {#eq:jll-subgaussian}
 We write $X \in \operatorname{subG}(\sigma^2)$.
 :::

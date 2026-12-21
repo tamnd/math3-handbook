@@ -1,12 +1,12 @@
 ---
 title: Hàm gamma, tích Wallis và công thức Stirling
 source: content/N1-calculus/12-techniques/07-tech-gamma-stirling.md
-source_hash: "73785c31"
+source_hash: "4f9a224e"
 translator: agent
 reviewed_by: ""
 ---
 
-Giai thừa $n! = 1 \cdot 2 \cdots n$ được định nghĩa cho các số nguyên. Liệu $(\tfrac12)!$ có một giá trị tự nhiên không? Euler trả lời bằng một tích phân suy rộng. Cùng một nhóm ý tưởng cho hai công thức cổ điển, cho $\pi$ và cho $n!$.
+Giai thừa $n! = 1 \cdot 2 \cdots n$ được định nghĩa cho các số nguyên. Liệu $(\tfrac12)!$ có một giá trị tự nhiên không? Euler trả lời bằng một tích phân suy rộng.
 
 ## Hàm gamma
 
@@ -22,7 +22,7 @@ $\Gamma(1) = 1$, và $\Gamma(n + 1) = n \, \Gamma(n)$ với mọi số nguyên $
 :::
 
 ::: proof
-$\Gamma(1) = \int_0^\infty e^{-t} \, dt = 1$ theo @ex:tech-exponential-tail. Cho $n \ge 1$. Với $n \ge 1$ hàm dưới dấu tích phân $t^n e^{-t}$ liên tục trên $[0, \infty)$, nên tích phân chỉ suy rộng tại $\infty$. Tích phân từng phần trên $[0, b]$, với $f(t) = t^n$ và $g(t) = -e^{-t}$:
+$\Gamma(1) = \int_0^\infty e^{-t} \, dt = 1$ theo @ex:tech-exponential-tail. Cho $n \ge 1$. Hàm dưới dấu tích phân $t^n e^{-t}$ liên tục trên $[0, \infty)$, nên tích phân chỉ suy rộng tại $\infty$. Tích phân từng phần trên $[0, b]$, với $f(t) = t^n$ và $g(t) = -e^{-t}$:
 $$ \int_0^b t^n e^{-t} \, dt = \big[ -t^n e^{-t} \big]_0^b + n \int_0^b t^{n-1} e^{-t} \, dt = -b^n e^{-b} + n \int_0^b t^{n-1} e^{-t} \, dt . $$
 Khi $b \to \infty$, $b^n e^{-b} \to 0$ theo @prop:exp-dominates-polynomials, và các tích phân dần tới $\Gamma(n + 1)$ và $\Gamma(n)$. Với $n = 1$ tích phân cuối là $\int_0^b e^{-t} \, dt$, và giới hạn lại là $\Gamma(1)$. Vậy $\Gamma(n + 1) = n \, \Gamma(n)$, và quy nạp từ $\Gamma(1) = 1 = 0!$ cho $\Gamma(n + 1) = n!$.
 :::
@@ -95,7 +95,7 @@ Do đó $C^2/2 = \pi$, và $C = \sqrt{2\pi}$. Cuối cùng $\frac{n!}{\sqrt{2\pi
 Tỉ số $n! / \big( \sqrt{2\pi n} \, (n/e)^n \big)$ với $n = 1, \dots, 20$ (các chấm). Nó bắt đầu tại $e/\sqrt{2\pi} \approx 1.0844$ và giảm về 1. Đường cong nét đứt là cận trên $e^{1/(12n)}$ của @exr:tech-stirling-bounds. Tại $n = 10$ tỉ số khoảng $1.00837$, nên công thức lệch ít hơn 1 phần trăm.
 :::
 
-Công thức có sai số tương đối, không phải sai số tuyệt đối. Tại $n = 10$, $10! = 3628800$, và $\sqrt{20\pi} (10/e)^{10} \approx 3598696$. Hiệu khoảng 30000, nhưng nhỏ hơn 1 phần trăm của $10!$. Sai số tương đối gần với $\frac{1}{12n}$, và @exr:tech-stirling-bounds chứng minh cận $e^{1/(12n)}$. Công thức Stirling trả lời các câu hỏi về độ lớn của các hệ số nhị thức và của các xác suất. Chẳng hạn, $\binom{2n}{n} \approx \frac{4^n}{\sqrt{\pi n}}$ (@exr:tech-central-binomial), nên xác suất được đúng $n$ lần mặt ngửa trong $2n$ lần tung một đồng xu cân đối là khoảng $1/\sqrt{\pi n}$.
+Công thức có sai số tương đối, không phải sai số tuyệt đối. Tại $n = 10$, $10! = 3628800$, và $\sqrt{20\pi} (10/e)^{10} \approx 3598696$. Hiệu khoảng 30000, nhưng nhỏ hơn 1 phần trăm của $10!$. Sai số tương đối gần với $\frac{1}{12n}$, và @exr:tech-stirling-bounds chứng minh cận $e^{1/(12n)}$. Theo công thức Stirling, $\binom{2n}{n} \approx \frac{4^n}{\sqrt{\pi n}}$ (@exr:tech-central-binomial), nên xác suất được đúng $n$ lần mặt ngửa trong $2n$ lần tung một đồng xu cân đối là khoảng $1/\sqrt{\pi n}$.
 
 ::: check chk:tech-gamma-stirling
 1. Tính $\Gamma(4)$ và $\int_0^\infty t^3 e^{-2t} \, dt$.

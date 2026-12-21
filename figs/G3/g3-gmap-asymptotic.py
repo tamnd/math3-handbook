@@ -46,7 +46,7 @@ US = np.concatenate([[0], np.cumsum((np.array(IG[1:]) + np.array(IG[:-1])) / 2 *
 
 
 def asym(u0, sign):
-    return [torus(u0 + sign * (u - US[NS // 2]), v) for u, v in zip(US, VS)]
+    return [torus(u0 + sign * (u - US[NS // 2]), v) for u, v in zip(US[::8], VS[::8])]
 
 
 for sign in (1, -1):
@@ -70,20 +70,20 @@ ALT = ("Two panels. Left: a saddle surface covered by two families of straight l
 def asymptotic(a, b):
     s = Scene(a)
     disc = lambda r, t: sadd(r * math.cos(t), r * math.sin(t))
-    s.surface(grid(disc, 0, 1, 0, 2 * math.pi, 10, 48), color="muted", edge="muted", width=0.02, k=(0.5, 0.93))
+    s.surface(grid(disc, 0, 1, 0, 2 * math.pi, 8, 36), color="muted", edge="muted", width=0.02, k=(0.5, 0.93))
     for c in np.linspace(-0.875, 0.875, 8):
         h = math.sqrt(1 - c * c)
-        s.curve([sadd(c, t) for t in np.linspace(-h, h, 21)], color="series1", width=0.8, bias=0.05)
-        s.curve([sadd(t, c) for t in np.linspace(-h, h, 21)], color="series2", width=0.8, bias=0.05)
+        s.curve([sadd(c, t) for t in np.linspace(-h, h, 13)], color="series1", width=0.8, bias=0.05)
+        s.curve([sadd(t, c) for t in np.linspace(-h, h, 13)], color="series2", width=0.8, bias=0.05)
     s.draw()
     s = Scene(b)
-    s.surface(grid(torus, 0, 2 * math.pi, -math.pi / 2, math.pi / 2, 60, 12), color="light", edge="light",
+    s.surface(grid(torus, 0, 2 * math.pi, -math.pi / 2, math.pi / 2, 40, 10), color="light", edge="light",
               width=0.02, k=(0.75, 0.97))
-    s.surface(grid(torus, 0, 2 * math.pi, math.pi / 2, 3 * math.pi / 2, 60, 12), color="muted", edge="muted",
+    s.surface(grid(torus, 0, 2 * math.pi, math.pi / 2, 3 * math.pi / 2, 40, 10), color="muted", edge="muted",
               width=0.02, k=(0.45, 0.85))
     for u0 in np.linspace(0, 2 * math.pi, 13)[:-1]:
         s.curve(asym(u0, 1), color="series1", width=0.7, bias=0.05)
         s.curve(asym(u0, -1), color="series2", width=0.7, bias=0.05)
     for v in (math.pi / 2, -math.pi / 2):
-        s.curve([torus(u, v) for u in np.linspace(0, 2 * math.pi, 145)], color="ink", width=0.8, bias=0.06)
+        s.curve([torus(u, v) for u in np.linspace(0, 2 * math.pi, 97)], color="ink", width=0.8, bias=0.06)
     s.draw()

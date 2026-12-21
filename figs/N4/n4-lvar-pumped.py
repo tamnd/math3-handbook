@@ -45,7 +45,7 @@ def pumped(c):
     c.view(-0.8, 21.2, -3.2, top + 1.2)
     c.axes(0, 6 * math.pi + 1.0, -2.5, top, xlabel="t", ylabel="y",
            xticks=[2 * math.pi, 4 * math.pi, 6 * math.pi], xticklabels=[r"2\pi", r"4\pi", r"6\pi"],
-           yticks=[-2, 2, 4, 6, 8, 10])
+           yticks=[-2, 2, 4, 6, 8, 10], halo=True)
     c.path([(float(t), float(u)) for t, u in zip(TS[::5], U[::5]) if u < top + 1], color="series2",
            width=style.VECTOR, dash="dashed")
     c.path([(float(t), float(s)) for t, s in zip(TS[::5], S[::5])], color="series1", width=style.CURVE)

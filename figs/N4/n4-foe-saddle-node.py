@@ -35,7 +35,7 @@ H_IN = 2.3
 @figure("n4-foe-saddle-node", size=(WIDE, H_IN), aspect="auto", alt=ALT)
 def saddle_node(c):
     c.view(-2.4, 1.9, -1.75, 1.85)
-    c.axes(-2.2, 1.4, -1.6, 1.6, xlabel="r", ylabel="y", xticks=[-2, -1, 1], yticks=[-1, 1], origin=(0, 0))
+    c.axes(-2.2, 1.4, -1.6, 1.6, xlabel="r", ylabel="y", xticks=[-2, -1, 1], yticks=[-1, 1], origin=(0, 0), halo=True)
     ys = [k / 100 for k in range(0, 149)]
     c.curve([(-y * y, -y) for y in ys], color="accent")
     c.curve([(-y * y, y) for y in ys], color="accent", dash="dashed")
@@ -49,5 +49,5 @@ def saddle_node(c):
             c.arrow((x, m - d), (x, m + d), color="ink", width=style.CURVE)
         for e in eq:
             c.point((x, e), color="ink", hollow=(e > 0 or r == 0), r=2.2)
-    c.label((-1.0, -1.0), r"\text{sink}", pos="below left", size="footnotesize")
-    c.label((-1.0, 1.0), r"\text{source}", pos="above left", size="footnotesize")
+    c.label((-1.0, -1.0), r"\text{sink}", pos="above left", size="footnotesize", halo=True)
+    c.label((-1.0, 1.0), r"\text{source}", pos="below left", size="footnotesize", halo=True)

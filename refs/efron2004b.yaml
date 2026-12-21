@@ -1,0 +1,12 @@
+key: efron2004b
+type: article
+authors: [Bradley Efron]
+title: "The estimation of prediction error: covariance penalties and cross-validation"
+journal: Journal of the American Statistical Association
+volume: 99
+number: 467
+year: 2004
+pages: 619-632
+doi: 10.1198/016214504000000692
+open: false
+note: Shows that the optimism of the training error is twice the sum of the covariances of the fitted values with the responses, and compares these covariance penalties, among them Mallows's Cp and AIC, with cross-validation. With discussion.

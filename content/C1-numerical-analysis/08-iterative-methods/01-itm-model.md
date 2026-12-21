@@ -56,8 +56,6 @@ Non-example: the matrix $\frac{1}{h^{2}} \operatorname{tridiag}(-1, 2, -1)$ with
 
 ## Eigenvalues and eigenvectors
 
-The model problem is one of the few large matrices whose eigenvalues we know in closed form.
-
 ::: proposition prop:itm-laplacian-eigen (Eigenvalues of the discrete Laplacian)
 Let $h = 1/(m + 1)$.
 
@@ -76,7 +74,7 @@ For $j = 1$ the first term is $\sin 0 = 0$, and for $j = m$ the last term is $\s
 3. Both matrices are symmetric with positive eigenvalues, so they are positive definite, and $\kappa_2$ is the largest eigenvalue over the smallest. For $A_1$ this is $\sin^{2}(m\pi h/2) / \sin^{2}(\pi h/2)$. Since $m\pi h/2 = \pi/2 - \pi h/2$, the numerator is $\cos^{2}(\pi h/2)$, and the quotient is $\cot^{2}(\pi h/2)$. For $A_2$ the quotient is $2\lambda_m / 2\lambda_1$, the same number. Finally $\cot x \approx 1/x$ for small $x$.
 :::
 
-@fig:itm-eigenvectors shows three eigenvectors for $m = 7$. The smooth vectors, with small $k$, have small eigenvalues. The vector with $k = m$ changes sign from each point to the next and has the largest eigenvalue. In the language of Chapter 5, the eigenvectors are the discrete sine waves, and the index $k$ is a frequency.
+@fig:itm-eigenvectors shows three eigenvectors for $m = 7$. In the language of Chapter 5, the eigenvectors are the discrete sine waves, and the index $k$ is a frequency.
 
 ::: figure fig:itm-eigenvectors {fig=c1-itm-eigenvectors width=0.95}
 The eigenvectors $v_1$, $v_2$ and $v_7$ of $A_1$ for $m = 7$, $h = 1/8$: the grid values (accent) lie on the curves $\sin(k\pi x)$, and the hollow points are the boundary values 0. Under each panel is $\lambda_k h^{2} = 4 \sin^{2}(k\pi/16)$. The smooth vector has the smallest eigenvalue, and the vector that zigzags from point to point has the largest.

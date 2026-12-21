@@ -1,0 +1,5 @@
+# The labels of figs/C5/c5-msel-opening.py in Vietnamese.
+"$\\text{degree}$": "$\\text{bậc}$"
+"$\\text{mean squared error}$": "$\\text{sai số bình phương trung bình}$"
+"training": "huấn luyện"
+"test": "kiểm tra"

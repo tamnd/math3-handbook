@@ -37,7 +37,7 @@ The space $\ell^\infty$ of the bounded sequences is the space $C_b(\mathbb{N})$ 
 
 ## Moments
 
-The numbers $\int_a^b g(x) x^k \, dx$ for $k = 0, 1, 2, \dots$ are the moments of $g$. They determine a continuous function.
+The numbers $\int_a^b g(x) x^k \, dx$ for $k = 0, 1, 2, \dots$ are the moments of $g$.
 
 ::: proposition prop:sw-moments (A continuous function is determined by its moments)
 Let $g \in C[a, b]$ with $\int_a^b g(x) x^k \, dx = 0$ for all $k \ge 0$. Then $g = 0$.
@@ -54,8 +54,6 @@ So $\int_a^b g^2 = 0$. If $g(x_0) \ne 0$ for some $x_0$, the continuous function
 Let $C[0, \infty]$ be the space of the continuous functions $f$ on $[0, \infty)$ that have a finite limit $f(\infty)$ at $\infty$, with the norm $\lVert f \rVert_\infty = \sup_{x \ge 0} |f(x)|$. The substitution $t = e^{-x}$ maps $[0, \infty)$ onto $(0, 1]$. For $f \in C[0, \infty]$, put $g(t) = f(-\ln t)$ for $0 < t \le 1$ and $g(0) = f(\infty)$. Then $g \in C[0, 1]$, and $\lVert g \rVert_\infty = \lVert f \rVert_\infty$. Polynomials in $t$ correspond to the exponential sums
 $$ \sum_{k=0}^{n} c_k e^{-kx} . $$
 By Weierstrass's theorem for $g$, each $f \in C[0, \infty]$ is a uniform limit on $[0, \infty)$ of exponential sums. @exr:sw-exponentials uses this for the integrals $\int_0^\infty f(x) e^{-sx} \, dx$.
-
-In each of these applications the work was to check two conditions on points. The theorem gives no formula for the approximating functions and no rate of convergence. The next section asks for the best approximation of a given degree.
 
 ::: check chk:sw-applications
 1. Show that $\{ (x, y) : x^2 + y^2 \le 1 \}$ is compact, and name an algebra that is dense in its space of continuous functions.

@@ -1,7 +1,7 @@
 ---
 title: Phân thớ chính tắc
 source: content/G4-manifolds/06-vector-bundles/06-vbd-tautological.md
-source_hash: "81684d27"
+source_hash: "2ec06aa0"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,13 +50,11 @@ Với $n \ge 1$, mỗi lát cắt liên tục của $\gamma^1_n$ đều có mộ
 Cho $s$ là một lát cắt liên tục, và viết $s[\mathbf{x}] = ([\mathbf{x}], \lambda(\mathbf{x})\,\mathbf{x})$ với $\mathbf{x} \in S^n$. Khi đó $\lambda(\mathbf{x}) = \langle s[\mathbf{x}], \mathbf{x} \rangle$, với thành phần thứ hai của $s$, nên $\lambda$ là một hàm liên tục trên $S^n$. Hai điểm $\mathbf{x}$ và $-\mathbf{x}$ cho cùng một đường thẳng, nên $\lambda(-\mathbf{x})(-\mathbf{x}) = \lambda(\mathbf{x})\,\mathbf{x}$, và $\lambda(-\mathbf{x}) = -\lambda(\mathbf{x})$. Nối $\mathbf{x}$ với $-\mathbf{x}$ bằng một đường đi trong $S^n$, tập này liên thông khi $n \ge 1$. Dọc theo đường đi, $\lambda$ đi từ $\lambda(\mathbf{x})$ đến $-\lambda(\mathbf{x})$, nên nó bằng $0$ tại một điểm nào đó, theo định lý giá trị trung gian. Tại điểm đó $s$ bằng không. Theo @thm:vbd-frame-trivial, một phân thớ đường thẳng tầm thường có một lát cắt không có không điểm.
 :::
 
-Theo nghĩa này, các lát cắt của $\gamma^1_n$ là các hàm lẻ trên $S^n$. Cùng lập luận đó với $n = 1$ chính là lập luận của @ex:vbd-mobius-section.
-
 ## Đa tạp Grassmann
 
 Phân thớ $\gamma^k(\mathbb{R}^n)$ trên $\mathrm{Gr}(k, \mathbb{R}^n)$ là một phân thớ con của $\mathrm{Gr}(k, \mathbb{R}^n) \times \mathbb{R}^n$ có hạng $k$. Trên bản đồ $U_Q$ của một phân tách $\mathbb{R}^n = P \oplus Q$, một không gian con $S$ là đồ thị của một ánh xạ tuyến tính $A \colon P \to Q$, theo @eq:smf-grassmann-graph. Với một cơ sở $\mathbf{e}_1, \dots, \mathbf{e}_k$ của $P$, các vectơ $s_i(S) = \mathbf{e}_i + A\mathbf{e}_i$ là một cơ sở của $S$, và chúng trơn theo $S$, vì các phần tử của $A$ là các tọa độ bản đồ. Vậy $s_1, \dots, s_k$ là một khung địa phương của $\gamma^k(\mathbb{R}^n)$ trên $U_Q$. Các phần bù trực giao $S^\perp$ tạo thành một phân thớ con thứ hai, có hạng $n - k$, và $\gamma^k(\mathbb{R}^n) \oplus (\gamma^k(\mathbb{R}^n))^\perp$ là phân thớ tầm thường $\mathrm{Gr}(k, \mathbb{R}^n) \times \mathbb{R}^n$, như với $TM$ và $NM$ trong @prop:vbd-normal-subbundle.
 
-Các phân thớ chính tắc là phổ dụng theo nghĩa sau. Cho $M \subseteq \mathbb{R}^n$ là một đa tạp con nhúng có số chiều $k$. Ánh xạ Gauss $G \colon M \to \mathrm{Gr}(k, \mathbb{R}^n)$, $G(p) = T_pM$, là trơn, và $G^*\gamma^k(\mathbb{R}^n) \cong TM$, vì cả hai đều có thớ $T_pM$ tại $p$. Tương tự, $G^*(\gamma^k(\mathbb{R}^n))^\perp \cong NM$. Với một mặt trong $\mathbb{R}^3$, mặt phẳng $T_pM$ được xác định bởi pháp tuyến đơn vị của nó sai khác dấu, và $G$ là ánh xạ Gauss của G3, đọc trong $\mathbb{R}P^2 = \mathrm{Gr}(1, \mathbb{R}^3)$ thông qua đường thẳng pháp. Mỗi phân thớ vectơ trên một đa tạp compact là kéo lùi của một $\gamma^k(\mathbb{R}^n)$ nào đó, với $n$ lớn, bởi một ánh xạ duy nhất sai khác đồng luân khi $n$ đủ lớn. Đây là khởi đầu của lý thuyết các lớp đặc trưng, trong [@milnorstasheff1974].
+Các phân thớ chính tắc là phổ dụng theo nghĩa sau. Cho $M \subseteq \mathbb{R}^n$ là một đa tạp con nhúng có số chiều $k$. Ánh xạ Gauss $G \colon M \to \mathrm{Gr}(k, \mathbb{R}^n)$, $G(p) = T_pM$, là trơn, và $G^*\gamma^k(\mathbb{R}^n) \cong TM$, vì cả hai đều có thớ $T_pM$ tại $p$. Tương tự, $G^*(\gamma^k(\mathbb{R}^n))^\perp \cong NM$. Mỗi phân thớ vectơ trên một đa tạp compact là kéo lùi của một $\gamma^k(\mathbb{R}^n)$ nào đó, với $n$ lớn, bởi một ánh xạ duy nhất sai khác đồng luân khi $n$ đủ lớn. Đây là khởi đầu của lý thuyết các lớp đặc trưng, trong [@milnorstasheff1974].
 
 ::: check chk:vbd-tautological
 1. Cho biết hàm chuyển $g_{12}$ của $\gamma^1_2$, như trong @eq:vbd-tautological-transition, tại điểm $[1 : -2 : 3]$.

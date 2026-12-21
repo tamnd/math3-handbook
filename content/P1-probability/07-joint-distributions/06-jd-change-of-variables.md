@@ -2,11 +2,11 @@
 title: Functions of two variables and Bertrand's paradox
 ---
 
-A dart lands at the point $(X, Y)$, where $X$ and $Y$ are independent and standard normal, as in @fig:jd-joint-density-surface. How far from the centre does it land? The distance $R = \sqrt{X^2 + Y^2}$ and the angle $\Theta$ of the point are two new random variables, functions of the pair $(X, Y)$. In this section we find their joint law. For one variable, @thm:density-transform gave the density of $g(X)$ for a monotone $g$, with the factor $|h'|$ of the inverse $h$. In the plane the factor is a determinant. Then we come back to Bertrand's chords.
+A dart lands at the point $(X, Y)$, where $X$ and $Y$ are independent and standard normal, as in @fig:jd-joint-density-surface. The distance $R = \sqrt{X^2 + Y^2}$ and the angle $\Theta$ of the point are two new random variables, functions of the pair $(X, Y)$. In this section we find their joint law. For one variable, @thm:density-transform gave the density of $g(X)$ for a monotone $g$, with the factor $|h'|$ of the inverse $h$. In the plane the factor is a determinant. Then we come back to Bertrand's chords.
 
 ## The change of variables in the plane {#sec:jd-plane-link link=N2}
 
-This part uses the change of variables in double integrals from N2, Chapter 11. We state the formula, justify it for linear maps and polar coordinates, and point to N2 for the proof. Nothing later in P1 depends on this part.
+This part uses the change of variables in double integrals from N2, Chapter 11. Nothing later in P1 depends on this part.
 
 Let $D$ and $E$ be open sets of the plane, and let $T : D \to E$ be a bijection with the inverse $S : E \to D$. Write $S(u, v) = (x(u, v), y(u, v))$, and assume that $T$ and $S$ have continuous partial derivatives. The Jacobian of $S$ is the determinant
 $$ J_S(u, v) = \frac{\partial x}{\partial u} \frac{\partial y}{\partial v} - \frac{\partial x}{\partial v} \frac{\partial y}{\partial u} . $$
@@ -56,7 +56,7 @@ Now we come back to the chords of @fig:jd-bertrand-chords. Let the circle be the
 2. A distance on a radius. Choose a uniform direction, and on the radius in this direction a distance $d$ uniform on $[0, 1]$; take the chord perpendicular to the radius at that point. Then $\mathbb{P}(d < \frac12) = \frac12$.
 3. A midpoint. Choose a point $M$ uniform in the disc, and take the chord with the midpoint $M$. Its distance from the centre is $|M|$, and $|M| < \frac12$ means that $M$ is in the disc of the radius $\frac12$. The probability is the ratio of the areas, $\frac{\pi/4}{\pi} = \frac14$.
 
-The three answers are correct, for three different experiments. The package `examples/P1/bertrand` draws chords by the three methods. Here is the second one:
+The package `examples/P1/bertrand` draws chords by the three methods. Here is the second one:
 
 ```go file=examples/P1/bertrand/bertrand.go region=radius
 d := r.Float64() // the distance of the chord from the centre

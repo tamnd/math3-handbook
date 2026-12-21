@@ -1,7 +1,7 @@
 ---
 title: Định lý gradient
 source: content/N2-multivariable-calculus/12-line-integrals/04-li-gradient.md
-source_hash: "2b19ae4f"
+source_hash: "809adadf"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Tổng này rút gọn liên tiếp: mỗi giá trị ở giữa được cộng
 ::: lean thm:gradient-theorem
 :::
 
-@fig:li-gradient-contours cho thấy định lý hoạt động như thế nào. Gradient trực giao với các đường mức của $f$ và chỉ về phía các giá trị cao hơn. Trong mỗi khoảng thời gian ngắn, một đường cong nhận thêm $\nabla f \cdot \boldsymbol{\gamma}' \, dt$, đó là độ thay đổi của $f$ dọc theo khúc ngắn đó. Tổng lượng nhận thêm là độ thay đổi của $f$ từ điểm đầu đến điểm cuối, và nó không phụ thuộc vào đường đi giữa hai điểm đó.
+@fig:li-gradient-contours cho thấy định lý hoạt động như thế nào. Gradient trực giao với các đường mức của $f$ và chỉ về phía các giá trị cao hơn. Trong mỗi khoảng thời gian ngắn, một đường cong nhận thêm $\nabla f \cdot \boldsymbol{\gamma}' \, dt$, đó là độ thay đổi của $f$ dọc theo khúc ngắn đó.
 
 ::: figure fig:li-gradient-contours {fig=n2-gradient-field-contours width=0.85}
 Trường gradient của $f(x, y) = \frac{x^2}{2} + y^2$ cùng với các đường mức của $f$. Hai đường cong chạy từ $A = (1, 0)$, nơi $f = 0.5$, đến $B = (-1, \sqrt{1.5})$, nơi $f = 2$. Các mũi tên của $\nabla f$ cắt các đường mức theo góc vuông. Dọc theo mỗi đường cong, tích phân đường của $\nabla f$ bằng $f(B) - f(A) = 1.5$.
@@ -54,7 +54,7 @@ Cho $g$ liên tục trên $(0, \infty)$, cho $h$ là một nguyên hàm của $g
 Hàm $r(\mathbf{x}) = \lVert \mathbf{x} \rVert = \sqrt{x_1^2 + \dots + x_n^2}$ thuộc lớp $C^1$ trên $\mathbb{R}^n \setminus \{\mathbf{0}\}$ với $\partial r / \partial x_i = x_i / r$, nên $\nabla r = \mathbf{x} / \lVert \mathbf{x} \rVert$. Theo quy tắc dây chuyền, $\nabla (h \circ r) = h'(r) \, \nabla r = g(\lVert \mathbf{x} \rVert) \, \mathbf{x} / \lVert \mathbf{x} \rVert = \mathbf{F}$. Gradient này liên tục, nên $f$ thuộc lớp $C^1$, và @thm:gradient-theorem cho công.
 :::
 
-Với lực hấp dẫn, $g(r) = -GMm/r^2$ và $h(r) = GMm/r$. Một vật khối lượng $m$ di chuyển từ khoảng cách $r_1$ đến khoảng cách $r_2$ tính từ tâm Trái Đất nhận công $GMm(1/r_2 - 1/r_1)$, dọc theo mọi đường đi. Nếu $r_2 < r_1$, công dương: vật rơi xuống và tăng tốc. Hàm $-h(r) = -GMm/r$ là thế năng trong vật lý. Các nhà vật lý đặt một dấu trừ trước thế, để lực chỉ về phía thế năng thấp hơn.
+Với lực hấp dẫn, $g(r) = -GMm/r^2$ và $h(r) = GMm/r$. Một vật khối lượng $m$ di chuyển từ khoảng cách $r_1$ đến khoảng cách $r_2$ tính từ tâm Trái Đất nhận công $GMm(1/r_2 - 1/r_1)$, dọc theo mọi đường đi. Nếu $r_2 < r_1$, công dương: vật rơi xuống và tăng tốc. Hàm $-h(r) = -GMm/r$ là thế năng trong vật lý.
 
 ::: remark rem:li-energy (Bảo toàn năng lượng)
 Cho một hạt khối lượng $m$ chuyển động dọc theo một đường cong $\boldsymbol{\gamma}$ thuộc lớp $C^2$ dưới tác dụng của một lực $\mathbf{F} = \nabla f$, sao cho định luật Newton $m \boldsymbol{\gamma}'' = \nabla f(\boldsymbol{\gamma})$ được thỏa mãn. Công từ thời điểm $a$ đến thời điểm $b$ là

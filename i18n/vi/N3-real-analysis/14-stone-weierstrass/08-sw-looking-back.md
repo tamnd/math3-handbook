@@ -1,7 +1,7 @@
 ---
 title: Nhìn lại
 source: content/N3-real-analysis/14-stone-weierstrass/08-sw-looking-back.md
-source_hash: "b78fcbb4"
+source_hash: "dc58041d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Hai định lý cũng làm việc cùng nhau. Định lý Peano (@sec:asc-peano)
 
 ## Những gì cuốn sách đã dùng
 
-Các chứng minh của chương này dùng phần lớn cuốn sách. Tính compact cho các phủ hữu hạn trong @thm:sw-lattice và sự tồn tại của một xấp xỉ tốt nhất. Tính đầy đủ và định lý Dini cho giới hạn của phép lặp cho $\sqrt t$. Tính khả li của $C(K)$ mở rộng ví dụ $C[a, b]$ trong @ex:mtop-separable-spaces sang mọi không gian mêtric compact. Mỗi điều trên là một tính chất của không gian mêtric, chứ không phải của đường thẳng thực.
+Các chứng minh của chương này dùng phần lớn cuốn sách. Tính compact cho các phủ hữu hạn trong @thm:sw-lattice và sự tồn tại của một xấp xỉ tốt nhất. Tính đầy đủ và định lý Dini cho giới hạn của phép lặp cho $\sqrt t$. Mỗi điều trên là một tính chất của không gian mêtric, chứ không phải của đường thẳng thực.
 
 ## Đi tiếp từ đây
 

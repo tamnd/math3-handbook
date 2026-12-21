@@ -53,7 +53,7 @@ Lấy $n = 6$. Bộ ba $(3, 4, 5)$ cho $(6 \cdot 4/2, \ 72/2) = (12, 36)$. Bộ 
 | $(-3, -4, 5)$ | $(-3, 9)$ | $(-3, -4, -5)$ | $(12, -36)$ |
 | $(-4, -3, 5)$ | $(-2, 8)$ | $(-4, -3, -5)$ | $(18, -72)$ |
 
-Các công thức cộng @eq:glaw-short-add cho $P + T_1 = (12, 36)$, $P + T_2 = (-2, -8)$ và $P + T_3 = (18, -72)$. Vậy tám điểm là $\pm P$ và $\pm(P + T_i)$, tức lớp ghép $\pm P + E_6[2]$. @fig:cnum-bijection vẽ hai ánh xạ.
+Các công thức cộng @eq:glaw-short-add cho $P + T_1 = (12, 36)$, $P + T_2 = (-2, -8)$ và $P + T_3 = (18, -72)$. Vậy tám điểm là $\pm P$ và $\pm(P + T_i)$, tức lớp kề $\pm P + E_6[2]$. @fig:cnum-bijection vẽ hai ánh xạ.
 
 ::: figure fig:cnum-bijection {fig=t4-cnum-bijection width=0.95}
 Trái: tam giác có các cạnh góc vuông $a = 3$, $b = 4$ và cạnh huyền $c = 5$, diện tích 6. Phải: đường cong $y^2 = x^3 - 36x$ với điểm $(12, 36)$. Mũi tên phía trên là ánh xạ @eq:cnum-to-point, $x = nb/(c - a)$ và $y = 2n^2/(c - a)$. Mũi tên phía dưới là ánh xạ ngược @eq:cnum-to-triangle.

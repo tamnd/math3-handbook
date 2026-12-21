@@ -1,7 +1,7 @@
 ---
 title: Cônic và mặt bậc hai qua các dạng toàn phương
 source: content/G2-classical-geometry/06-conics-quadrics/index.md
-source_hash: "c00a4e60"
+source_hash: "cbf5a52c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cầm một chiếc đèn pin chiếu vào tường. Ánh sáng lấp đầy m�
 Một mặt nón kép bị cắt bởi bốn mặt phẳng. (a) Một mặt phẳng vuông góc với trục cho một đường tròn. (b) Một mặt phẳng nghiêng cho một elip. (c) Một mặt phẳng song song với một đường thẳng của mặt nón cho một parabol. (d) Một mặt phẳng dốc cắt cả hai nửa của mặt nón và cho hai nhánh của một hypebol.
 :::
 
-Người Hy Lạp nghiên cứu các đường cong này như những thiết diện của một mặt nón. Trong tọa độ, mỗi đường là tập không điểm của một đa thức bậc $2$ theo $x$ và $y$. Một đa thức như vậy là một dạng toàn phương theo $(x, y, 1)$, nên nó có một ma trận đối xứng $3 \times 3$. Khi đó đại số tuyến tính của A1 và A2 làm phần việc còn lại: định lý phổ tìm các trục, và ký số tìm loại. Trong không gian, cùng phương pháp đó cho mười bảy loại mặt bậc hai.
+Trong tọa độ, mỗi đường cong này là tập không điểm của một đa thức bậc $2$ theo $x$ và $y$. Một đa thức như vậy là một dạng toàn phương theo $(x, y, 1)$, nên nó có một ma trận đối xứng $3 \times 3$. Khi đó đại số tuyến tính của A1 và A2 làm phần việc còn lại: định lý phổ tìm các trục, và ký số tìm loại. Trong không gian, cùng phương pháp đó cho mười bảy loại mặt bậc hai.
 
 ## Mục tiêu
 

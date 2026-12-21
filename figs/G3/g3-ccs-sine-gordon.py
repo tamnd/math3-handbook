@@ -151,7 +151,7 @@ ALT = ("Three panels. Left: a graph of an S-shaped curve against u that rises fr
 def sine_gordon(a, b, c):
     a.aspect = "auto"
     a.axes(-5, 5, 0, 7.4, xlabel="u", ylabel=r"\theta", xticks=[-4, -2, 2, 4],
-           yticks=[math.pi, 2 * math.pi], yticklabels=[r"\pi", r"2\pi"], origin=(0, 0))
+           yticks=[math.pi, 2 * math.pi], yticklabels=[r"\pi", r"2\pi"], origin=(0, 0), halo=True)
     a.path([(u, kink(u, 0)) for u in np.linspace(-5, 5, 201)], color="accent", width=1.1)
     a.path([(-5, math.pi), (5, math.pi)], color="muted", width=0.4, dash="dashed")
     b.camera = Camera(AZ, 15)
@@ -160,10 +160,10 @@ def sine_gordon(a, b, c):
     S = XR[::step, ::step]
     s.surface(S, color="accent", edge="accent", width=0.05, k=(0.35, 0.85))
     for k in range(0, N + 1, 2 * step):
-        s.curve(XR[k, :], color="ink", width=0.4, bias=0.01)
-        s.curve(XR[:, k], color="ink", width=0.4, bias=0.01)
+        s.curve(XR[k, ::step], color="ink", width=0.4, bias=0.01)
+        s.curve(XR[::step, k], color="ink", width=0.4, bias=0.01)
     s.draw()
     s = Scene(c)
-    s.surface(grid(kuen, -4.5, 4.5, 0.1, math.pi - 0.1, 90, 48), color="accent", edge="accent", width=0.03,
+    s.surface(grid(kuen, -4.5, 4.5, 0.1, math.pi - 0.1, 60, 32), color="accent", edge="accent", width=0.03,
               k=(0.3, 0.9))
     s.draw()

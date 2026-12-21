@@ -1,7 +1,7 @@
 ---
 title: Các tactic cơ bản
 source: content/F4-formal-mathematics/03-tactic-and-term-proofs/02-tac-basic.md
-source_hash: "44e28b65"
+source_hash: "de907cca"
 translator: agent
 reviewed_by: ""
 ---
@@ -152,7 +152,7 @@ hx : 0 < x
 ⊢ False
 ```
 
-Rồi `h2 : x ≤ x / 2` đến từ `h` tại $\varepsilon = x/2$, và `linarith` tìm ra mâu thuẫn với $0 < x$. Tactic `push Not` từng được gọi là `push_neg` trong các phiên bản trước của Mathlib. Trong phiên bản của cuốn sách này, `push_neg` vẫn chạy nhưng đưa ra một cảnh báo yêu cầu dùng `push Not`.
+Rồi `h2 : x ≤ x / 2` đến từ `h` tại $\varepsilon = x/2$, và `linarith` tìm ra mâu thuẫn với $0 < x$.
 
 Hạng thức của `by_contra` là `Classical.byContradiction fun hx => ?m`, hoặc `Decidable.byContradiction` khi mệnh đề có một thủ tục quyết định; ở đây thứ tự trên `ℝ` có một thủ tục như vậy, nhờ logic cổ điển. Hạng thức của phần còn lại của chứng minh này dài. `show_term` in ra 200 dòng cho nó, gần như tất cả là các bước mà `linarith` và `ring` tìm ra. Một tactic ngắn có thể đại diện cho một hạng thức dài.
 
@@ -233,7 +233,7 @@ Bảng liệt kê các tactic của mục này cùng mẩu hạng thức mà m�
 | `specialize h a` | bất kỳ | `h a` ở chỗ của `h` |
 | `induction n` | `P n` | một phép áp dụng `Nat.rec` |
 
-Các tactic `rw` và `calc` ở Mục 3.5, và các tactic tìm kiếm, như `simp`, `linarith` và `omega`, ở Chương 7. Hạng thức của chúng không ngắn, nhưng ý tưởng vẫn vậy: một tactic viết một hạng thức có lỗ, và các lỗ là các mục tiêu mới.
+Các tactic `rw` và `calc` ở Mục 3.5, và các tactic tìm kiếm, như `simp`, `linarith` và `omega`, ở Chương 7.
 
 ::: check chk:tac-basic
 1. Những mục tiêu nào còn lại sau `apply h` khi `h : p → q → r` và đích là `r`?

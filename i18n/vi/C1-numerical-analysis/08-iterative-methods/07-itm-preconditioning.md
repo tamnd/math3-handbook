@@ -1,12 +1,12 @@
 ---
 title: Tiền điều kiện
 source: content/C1-numerical-analysis/08-iterative-methods/07-itm-preconditioning.md
-source_hash: "d5425298"
+source_hash: "89406bdc"
 translator: agent
 reviewed_by: ""
 ---
 
-Phương pháp gradient liên hợp cần khoảng $\sqrt{\kappa}$ bước, và bài toán mẫu có $\kappa \approx 0.4/h^{2}$. Ta không thể thay đổi bài toán, nhưng ta có thể thay đổi hệ. Nếu $M \approx A$ và áp dụng $M^{-1}$ với chi phí thấp, thì $M^{-1} A x = M^{-1} b$ có cùng nghiệm và có ma trận gần với ma trận đơn vị. Lựa chọn $M = A$ cần một bước, nhưng bước đó là một lần giải với $A$; lựa chọn $M = I$ không thay đổi gì. Các bộ tiền điều kiện tốt nằm ở giữa, và trong các tính toán lớn, chúng quan trọng hơn việc chọn phương pháp Krylov.
+Phương pháp gradient liên hợp cần khoảng $\sqrt{\kappa}$ bước, và bài toán mẫu có $\kappa \approx 0.4/h^{2}$. Nếu $M \approx A$ và áp dụng $M^{-1}$ với chi phí thấp, thì $M^{-1} A x = M^{-1} b$ có cùng nghiệm và có ma trận gần với ma trận đơn vị. Lựa chọn $M = A$ cần một bước, nhưng bước đó là một lần giải với $A$; lựa chọn $M = I$ không thay đổi gì. Các bộ tiền điều kiện tốt nằm ở giữa, và trong các tính toán lớn, chúng quan trọng hơn việc chọn phương pháp Krylov.
 
 ## Phương pháp gradient liên hợp có tiền điều kiện
 
@@ -74,7 +74,7 @@ Số bước gradient liên hợp để giảm phần dư $10^{8}$ lần trên b
 
 Một bước IC(0) tốn khoảng $26n$ flop so với $16n$, nên khối lượng tính toán giảm khoảng $1.5$ lần với $m = 128$. Các bộ tiền điều kiện tốt hơn giữ nhiều phần lấp đầy hơn hoặc thay đổi đường chéo, như phân tích Cholesky không đầy đủ có hiệu chỉnh, điều này làm cho $\hat{\kappa}$ có bậc $h^{-1}$ [@saad2003]. Các bộ tiền điều kiện [đa lưới]{.idx} làm cho nó không phụ thuộc vào $h$.
 
-@fig:itm-work tổng hợp cả chương. Nó cho thấy khối lượng tính toán $W$, tính bằng flop, để giảm phần dư $10^{8}$ lần trên bài toán mẫu theo $n = m^{2}$. Jacobi, Gauss-Seidel và phân tích Cholesky băng tăng như $n^{2}$. SOR tối ưu, phương pháp gradient liên hợp và IC(0) tăng như $n^{3/2}$. Với $n = 16{,}384$, các phương pháp lặp nhanh rẻ hơn phân tích Cholesky khoảng bốn lần, và khoảng cách tăng theo $n$. Trong ba chiều, nó tăng nhanh hơn nhiều.
+@fig:itm-work tổng hợp cả chương. Nó cho thấy khối lượng tính toán $W$, tính bằng flop, để giảm phần dư $10^{8}$ lần trên bài toán mẫu theo $n = m^{2}$. Jacobi, Gauss-Seidel và phân tích Cholesky băng tăng như $n^{2}$. SOR tối ưu, phương pháp gradient liên hợp và IC(0) tăng như $n^{3/2}$. Với $n = 16{,}384$, các phương pháp lặp nhanh rẻ hơn phân tích Cholesky khoảng bốn lần, và khoảng cách tăng theo $n$.
 
 ::: figure fig:itm-work {fig=c1-itm-work width=0.85}
 Khối lượng tính toán $W$ tính bằng flop để giảm phần dư của bài toán mẫu $10^{8}$ lần, theo $n = m^{2}$ với $m = 16, 32, 64, 128$, trên các thang logarit. Số bước của SOR, phương pháp gradient liên hợp và IC(0) được đo; số bước của Jacobi và Gauss-Seidel được dự đoán từ bán kính phổ. Một bước tốn $6n$ (Jacobi, Gauss-Seidel), $8n$ (SOR), $16n$ (gradient liên hợp) hoặc $26n$ flop (IC(0)). Phân tích Cholesky băng tốn khoảng $n m^{2} + 4nm$ flop.

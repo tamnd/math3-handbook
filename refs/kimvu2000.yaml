@@ -1,0 +1,12 @@
+key: kimvu2000
+type: article
+authors: [Jeong Han Kim, Van H. Vu]
+title: Concentration of multivariate polynomials and its applications
+journal: Combinatorica
+volume: 20
+number: 3
+year: 2000
+pages: 417-434
+doi: 10.1007/s004930070014
+open: false
+note: Proves concentration for polynomials of independent bounded variables, such as subgraph counts in random graphs, in terms of the expected partial derivatives.

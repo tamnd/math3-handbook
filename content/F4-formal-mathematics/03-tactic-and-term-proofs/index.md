@@ -10,7 +10,7 @@ One proof in two forms. On the left, a tactic script for $(p \to q) \to (q \to r
 
 The chapter starts with the tactic state, the goals that the infoview shows. Then it goes through the basic tactics, and for each it gives the term that it builds. Section 3.3 writes proofs as terms directly, and Section 3.4 moves between the two forms with `show_term` and `exact?`. Equality gets a section of its own, since `rw` is the tactic that you use most and its term is the least clear. Section 3.6 gives a long proof a structure that you can read. The last section asks what Lean trusts when it accepts a proof: the kernel, three axioms, and nothing else.
 
-Do the chapter with Lean open. In each listing, put the cursor after each tactic and compare the infoview with the text. The goals in the text come from `trace_state`, which prints the goals in the messages; the infoview shows the same text.
+Do the chapter with Lean open. In each listing, put the cursor after each tactic and compare the infoview with the text.
 
 ## Goals
 

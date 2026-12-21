@@ -27,12 +27,12 @@ ALT = ("The plane of two observations x1 and x2 from -4 to 4. Concentric circles
 
 @figure("p2-hyt-np-region", size=(FULL, 2.6), aspect="equal", alt=ALT)
 def np_region(a):
-    a.axes(-4.2, 4.2, -4.2, 4.2, xlabel="x_1", ylabel="x_2", xticks=(), yticks=(), zero="", over=0.4)
+    a.axes(-4.2, 4.2, -4.2, 4.2, xlabel="x_1", ylabel="x_2", xticks=(), yticks=(), zero="", over=0.4, halo=True)
     pts = [(RAD * math.cos(2 * math.pi * i / 144), RAD * math.sin(2 * math.pi * i / 144)) for i in range(144)]
     a.region(pts, color="accent", k=style.REGION)
     for r in (1.0, 2.0, 3.0, 3.8):
         a.circle((0, 0), r, color="muted", width=style.CONSTR, dash="dashed")
     a.circle((0, 0), RAD, color="accent", width=style.CURVE)
-    a.label((0.7, 1.35), r"\text{accept}", pos="center", size="footnotesize")
-    a.label((3.2, -3.4), r"\text{reject}", pos="center", size="footnotesize", color="accent")
-    a.label((RAD * 0.71, RAD * 0.71), "r = 2.45", pos="right", size="footnotesize", color="accent")
+    a.label((0.7, 1.35), r"\text{accept}", pos="center", size="footnotesize", halo=True)
+    a.label((3.2, -3.4), r"\text{reject}", pos="center", size="footnotesize", color="accent", halo=True)
+    a.label((RAD * 0.71, RAD * 0.71), "r = 2.45", pos="right", size="footnotesize", color="accent", halo=True)

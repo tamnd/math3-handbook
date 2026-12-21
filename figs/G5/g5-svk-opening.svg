@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.61pt" height="96.8pt" viewBox="0 0 350.61 96.8">
 <!-- figure g5-svk-opening from figs/G5/g5-svk-opening.py, function plot; fig:svk-opening -->
-<metadata id="m3-figure">{"name": "g5-svk-opening", "source": "figs/G5/g5-svk-opening.py", "function": "plot", "labels": ["fig:svk-opening"], "sha256": "a41373153bb563b4304348f2b156b195ffb14ed79343d5bd993913466a898772", "alt": "Three pictures. The first two show a figure eight, two circles that touch at a point x zero. In the first a loop runs round the left circle, marked 1, and then round the right circle, marked 2. In the second the order is the other way. The third shows a square with arrows on its sides: a on the bottom and top, b on the left and right. A thick path goes along the bottom and up the right side, a second thick path goes up the left side and along the top, and grey paths between them fill the square."}</metadata>
+<metadata id="m3-figure">{"name": "g5-svk-opening", "source": "figs/G5/g5-svk-opening.py", "function": "plot", "labels": ["fig:svk-opening"], "sha256": "3122ffaa012df20bcaa54072661076506dc1dab0901951a38bb607f461f69892", "alt": "Three pictures. The first two show a figure eight, two circles that touch at a point x zero. In the first a loop runs round the left circle, marked 1, and then round the right circle, marked 2. In the second the order is the other way. The third shows a square with arrows on its sides: a on the bottom and top, b on the left and right. A thick path goes along the bottom and up the right side, a second thick path goes up the left side and along the top, and grey paths between them fill the square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -87,6 +87,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="78.831" y="13.731"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 58.7 47.3 L 50.31 47.3 C 49.77 47.3 49.32 47.74 49.32 48.29 L 49.32 55.15 C 49.32 55.7 49.77 56.15 50.31 56.15 L 58.7 56.15 C 59.24 56.15 59.69 55.7 59.69 55.15 L 59.69 48.29 C 59.69 47.74 59.24 47.3 58.7 47.3 Z M 58.7 47.3 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="50.811" y="52.717"/>
 </g>
@@ -121,6 +122,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="167.917" y="13.731"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 199.94 47.3 L 191.56 47.3 C 191.01 47.3 190.56 47.74 190.56 48.29 L 190.56 55.15 C 190.56 55.7 191.01 56.15 191.56 56.15 L 199.94 56.15 C 200.49 56.15 200.93 55.7 200.93 55.15 L 200.93 48.29 C 200.93 47.74 200.49 47.3 199.94 47.3 Z M 199.94 47.3 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="192.054" y="52.717"/>
 </g>
@@ -171,6 +173,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="343.123" y="39.707"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 336.77 49.58 L 323.52 49.58 C 322.97 49.58 322.53 50.03 322.53 50.57 L 322.53 57.2 C 322.53 57.75 322.97 58.2 323.52 58.2 L 336.77 58.2 C 337.32 58.2 337.76 57.75 337.76 57.2 L 337.76 50.57 C 337.76 50.03 337.32 49.58 336.77 49.58 Z M 336.77 49.58 "/>
 <g fill="#6e962c">
 <use xlink:href="#glyph-0-1" x="324.019" y="56.624"/>
 </g>
@@ -180,6 +183,7 @@
 <g fill="#6e962c">
 <use xlink:href="#glyph-0-3" x="332.816" y="56.624"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 302.91 15.75 L 289.66 15.75 C 289.11 15.75 288.67 16.19 288.67 16.74 L 288.67 23.37 C 288.67 23.92 289.11 24.36 289.66 24.36 L 302.91 24.36 C 303.46 24.36 303.9 23.92 303.9 23.37 L 303.9 16.74 C 303.9 16.19 303.46 15.75 302.91 15.75 Z M 302.91 15.75 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="290.158" y="22.791"/>
 </g>

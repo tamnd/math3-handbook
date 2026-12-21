@@ -1,0 +1,12 @@
+key: efron1986
+type: article
+authors: [Bradley Efron]
+title: "How biased is the apparent error rate of a prediction rule?"
+journal: Journal of the American Statistical Association
+volume: 81
+number: 394
+year: 1986
+pages: 461-470
+doi: 10.1080/01621459.1986.10478291
+open: false
+note: Writes the expected optimism of the apparent error rate of a prediction rule as a sum of covariances between the fitted values and the responses, for general fits and losses.

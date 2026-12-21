@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="203.49pt" height="176.26pt" viewBox="0 0 203.49 176.26">
 <!-- figure g5-exc-opening from figs/G5/g5-exc-opening.py, function plot; fig:exc-opening -->
-<metadata id="m3-figure">{"name": "g5-exc-opening", "source": "figs/G5/g5-exc-opening.py", "function": "plot", "labels": ["fig:exc-opening"], "sha256": "78f1cc9b1240b8383290de40ab19896430140151e6149b0c24b43f887c4f00c8", "alt": "A sphere drawn as a circle, with two horizontal circles at heights one half and minus one half drawn as ellipses. The band between them is tinted and marked U cap V. The cap U is everything above the lower circle, and the cap V is everything below the upper circle. The equator is drawn in colour with an arrow, a cycle that runs once round the band."}</metadata>
+<metadata id="m3-figure">{"name": "g5-exc-opening", "source": "figs/G5/g5-exc-opening.py", "function": "plot", "labels": ["fig:exc-opening"], "sha256": "711888f4de9460e39bb2dd21626e1b20952524d2c2adcc2cad12ae21901d9ddb", "alt": "A sphere drawn as a circle, with two horizontal circles at heights one half and minus one half drawn as ellipses. The band between them is tinted and marked U cap V. The cap U is everything above the lower circle, and the cap V is everything below the upper circle. The equator is drawn in colour with an arrow, a cycle that runs once round the band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -70,9 +70,11 @@
 <g fill="#6e962c">
 <use xlink:href="#glyph-0-1" x="119.529" y="124.277"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 91.7 16.8 L 84.66 16.8 C 84.11 16.8 83.66 17.25 83.66 17.8 L 83.66 24.66 C 83.66 25.2 84.11 25.65 84.66 25.65 L 91.7 25.65 C 92.25 25.65 92.69 25.2 92.69 24.66 L 92.69 17.8 C 92.69 17.25 92.25 16.8 91.7 16.8 Z M 91.7 16.8 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="85.151" y="24.07"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 91.6 149.89 L 84.75 149.89 C 84.2 149.89 83.76 150.34 83.76 150.89 L 83.76 157.76 C 83.76 158.31 84.2 158.75 84.75 158.75 L 91.6 158.75 C 92.15 158.75 92.59 158.31 92.59 157.76 L 92.59 150.89 C 92.59 150.34 92.15 149.89 91.6 149.89 Z M 91.6 149.89 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="85.249" y="157.158"/>
 </g>

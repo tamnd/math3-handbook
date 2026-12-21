@@ -1,0 +1,12 @@
+key: burtonpemantle1993
+type: article
+authors: [Robert Burton, Robin Pemantle]
+title: Local characteristics, entropy and limit theorems for spanning trees and domino tilings via transfer-impedances
+journal: The Annals of Probability
+volume: 21
+number: 3
+year: 1993
+pages: 1329-1371
+doi: 10.1214/aop/1176989121
+open: false
+note: Proves the transfer current theorem, which gives the probability that given edges lie in a uniform spanning tree as a determinant, and with it the negative correlation of two edges.

@@ -15,7 +15,7 @@ By @thm:cnq-affine-classification the type of a conic is given by two signatures
 4. return the type with this signature pair in the table of @thm:cnq-affine-classification
 :::
 
-The function `Classify` of the package does these steps, with the table of the theorem as a map from signature pairs to types. The tests check the nine normal forms, the same forms moved by two affine maps, and the conic $xy - 1$, whose matrix has only zeros on the diagonal.
+The function `Classify` of the package does these steps, with the table of the theorem as a map from signature pairs to types.
 
 ## The conic through five points
 

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/N1-calculus/12-techniques/notes.md
-source_hash: "0bb9dc26"
+source_hash: "4aa6ff1f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Gottfried Wilhelm Leibniz và Johann Bernoulli đã viết về việc tích ph�
 
 John Wallis tìm ra tích của mình vào năm 1656 trong *Arithmetica Infinitorum* [@wallis1656]. Ông biết diện tích dưới $(1 - x^2)^n$ với các số nguyên $n$, tức là các $W_{2n+1}$ của chúng ta, và ông muốn tìm diện tích của một phần tư hình tròn, tức là trường hợp $n = \frac12$. Ông đoán giá trị bằng phép nội suy giữa các trường hợp đã biết, không có chứng minh theo nghĩa của chúng ta. Tích của ông là tích vô hạn đầu tiên cho $\pi$ chỉ dùng các số hữu tỉ.
 
-Leonhard Euler chứng minh trong một bài báo viết năm 1734 rằng $H_n - \ln n$ dần tới một hằng số, và ông tính hằng số đó tới năm chữ số thập phân [@euler1740]. Về sau ông dùng phép so sánh một tổng với một tích phân để tính nhiều hằng số như vậy. Đến nay vẫn chưa biết $\gamma$ có phải là số hữu tỉ hay không. [@havil2003] kể câu chuyện về $\gamma$. Colin Maclaurin phát biểu tiêu chuẩn tích phân trong *Treatise of Fluxions* năm 1742, và Augustin-Louis Cauchy cho nó dạng của @thm:integral-test.
+Leonhard Euler chứng minh trong một bài báo viết năm 1734 rằng $H_n - \ln n$ dần tới một hằng số, và ông tính hằng số đó tới năm chữ số thập phân [@euler1740]. [@havil2003] kể câu chuyện về $\gamma$. Colin Maclaurin phát biểu tiêu chuẩn tích phân trong *Treatise of Fluxions* năm 1742, và Augustin-Louis Cauchy cho nó dạng của @thm:integral-test.
 
 Euler tìm ra hàm gamma trong hai bức thư gửi Christian Goldbach vào các năm 1729 và 1730. Ban đầu ông viết nó dưới dạng một tích vô hạn, rồi sau đó dưới dạng một tích phân, gần với @eq:tech-gamma [@davis1959]. Adrien-Marie Legendre đặt cho nó tên gọi và chữ cái $\Gamma$ vào đầu thế kỷ 19.
 
@@ -20,7 +20,7 @@ Abraham de Moivre nghiên cứu các hệ số nhị thức cho các câu hỏi 
 
 ## Đi tiếp từ đây
 
-Chương 13 tính các tích phân không có nguyên hàm dưới dạng biểu thức đóng, chẳng hạn $\int_0^1 e^{-x^2} \, dx$, bằng các quy tắc số và các chặn sai số. Các hình thang trong chứng minh của @thm:stirling trở lại ở đó dưới dạng công thức hình thang. Chương 14 chứng minh phép lấy đạo hàm dưới dấu tích phân cho các họ tổng quát hơn, bằng hội tụ đều. Chương 15 đưa ra các chuỗi Taylor sinh ra các chuỗi tiệm cận cho $H_n$ và cho $\ln n!$, và công thức Euler và Maclaurin làm mịn @thm:integral-test thành một khai triển. Tập sách về giải tích phức tính các tích phân như $\int_0^\infty \frac{\sin x}{x} \, dx = \frac\pi2$ bằng thặng dư, và nghiên cứu $\Gamma$ như một hàm của biến phức. Tập sách về xác suất dùng @thm:gaussian-integral cho luật chuẩn và công thức Stirling cho định lý giới hạn trung tâm của luật nhị thức. Tập sách về độ đo và tích phân thay phần lớn các tích phân suy rộng bằng tích phân Lebesgue và biến các giới hạn của chương này thành một trường hợp của một định lý tổng quát.
+Chương 13 tính các tích phân không có nguyên hàm dưới dạng biểu thức đóng, chẳng hạn $\int_0^1 e^{-x^2} \, dx$, bằng các quy tắc số và các chặn sai số. Chương 14 chứng minh phép lấy đạo hàm dưới dấu tích phân cho các họ tổng quát hơn, bằng hội tụ đều. Chương 15 đưa ra các chuỗi Taylor sinh ra các chuỗi tiệm cận cho $H_n$ và cho $\ln n!$, và công thức Euler và Maclaurin làm mịn @thm:integral-test thành một khai triển. Tập sách về giải tích phức tính các tích phân như $\int_0^\infty \frac{\sin x}{x} \, dx = \frac\pi2$ bằng thặng dư, và nghiên cứu $\Gamma$ như một hàm của biến phức. Tập sách về xác suất dùng @thm:gaussian-integral cho luật chuẩn và công thức Stirling cho định lý giới hạn trung tâm của luật nhị thức. Tập sách về độ đo và tích phân thay phần lớn các tích phân suy rộng bằng tích phân Lebesgue.
 
 ## Sách khác
 

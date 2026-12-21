@@ -4,7 +4,7 @@ title: Strong induction
 
 A post office sells stamps of 4 cents and 5 cents. Which amounts of postage can you pay exactly? Try the first few: 8 is $4 + 4$, 9 is $4 + 5$, 10 is $5 + 5$, 12 is $4 + 4 + 4$, 13 is $4 + 4 + 5$, and so on. The amounts 11 cents, 7 cents and 6 cents are not possible. From 12 on, every amount seems to work.
 
-Try to prove this by induction. To pay $k + 1$ cents, the amount $k$ cents does not help much: you cannot add one cent. But the amount $k - 3$ helps: pay $k - 3$ cents, and add one stamp of 4 cents. So the proof of the claim for $k + 1$ wants the claim for $k - 3$, an earlier number, but not the one before it. Ordinary induction gives you only $P(k)$. This section shows that you may assume $P$ for all the earlier numbers at once.
+Try to prove this by induction. To pay $k + 1$ cents, the amount $k$ cents does not help much: you cannot add one cent. But the amount $k - 3$ helps: pay $k - 3$ cents, and add one stamp of 4 cents. Ordinary induction gives you only $P(k)$. This section shows that you may assume $P$ for all the earlier numbers at once.
 
 ## The principle
 

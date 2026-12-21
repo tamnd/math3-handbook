@@ -30,7 +30,7 @@ H_IN = 2.6
 @figure("n4-dep-lorenz", size=(HALF, H_IN), aspect="auto", alt=ALT)
 def lorenz_fig(c):
     c.view(-23, 24, -4, 53)
-    c.axes(-20, 20, 0, 48, xlabel="x", ylabel="z", xticks=[-10, 10], yticks=[10, 20, 30, 40], zero="")
+    c.axes(-20, 20, 0, 48, xlabel="x", ylabel="z", xticks=[-10, 10], yticks=[10, 20, 30, 40], zero="", halo=True)
     pts = [(float(x), float(z)) for x, z in zip(XS[::2, 0], XS[::2, 2])]   # every 2nd of the checked points
     for k in range(0, len(pts) - 1, 1000):
         c.path(pts[k:k + 1001], color="ink", width=0.3)

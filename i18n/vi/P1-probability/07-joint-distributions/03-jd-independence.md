@@ -1,12 +1,12 @@
 ---
 title: Các biến ngẫu nhiên độc lập
 source: content/P1-probability/07-joint-distributions/03-jd-independence.md
-source_hash: "27bb1f68"
+source_hash: "2956749d"
 translator: agent
 reviewed_by: ""
 ---
 
-Gieo một con xúc xắc đỏ và một con xúc xắc xanh. Số trên con xúc xắc đỏ không cho biết gì về số trên con xúc xắc xanh: mỗi cặp trong 36 cặp có xác suất $\frac{1}{36} = \frac16 \cdot \frac16$. Trong bảng của hàm khối xác suất đồng thời, mỗi ô là tích của hai giá trị ở lề của nó. Hãy so sánh với các đồng xu của @sec:jd-joint-densities: ở đó ô $(0, 3)$ trống, nhưng cả hai giá trị ở lề đều dương. Số mặt ngửa trong hai lần tung đầu cho ta biết một điều về tổng số mặt ngửa. Mục này biến cụm từ “không cho biết gì” thành một định nghĩa.
+Gieo một con xúc xắc đỏ và một con xúc xắc xanh. Số trên con xúc xắc đỏ không cho biết gì về số trên con xúc xắc xanh: mỗi cặp trong 36 cặp có xác suất $\frac{1}{36} = \frac16 \cdot \frac16$. Trong bảng của hàm khối xác suất đồng thời, mỗi ô là tích của hai giá trị ở lề của nó. Hãy so sánh với các đồng xu của @sec:jd-joint-densities: ở đó ô $(0, 3)$ trống, nhưng cả hai giá trị ở lề đều dương. Số mặt ngửa trong hai lần tung đầu cho ta biết một điều về tổng số mặt ngửa.
 
 ## Định nghĩa
 
@@ -18,7 +18,7 @@ với mọi tập Borel $B_1, \ldots, B_n \subseteq \mathbb{R}$. Một họ vô 
 
 Lấy $B_i = \mathbb{R}$ với các chỉ số nằm ngoài một tập $I$: khi đó công thức tích đúng cho các biến có chỉ số trong $I$. Vậy các biến cố $\{X_1 \in B_1\}, \ldots, \{X_n \in B_n\}$ độc lập toàn phần theo nghĩa của @def:mutually-independent, với mỗi cách chọn các tập Borel.
 
-Chương 3 dùng một điều kiện trông có vẻ yếu hơn, chỉ với các nửa đường thẳng $B_i = (-\infty, x_i]$. Định lý tiếp theo chứng tỏ rằng hai điều kiện là tương đương. Một nửa của chứng minh cần một định lý duy nhất của N6.
+Chương 3 dùng một điều kiện trông có vẻ yếu hơn, chỉ với các nửa đường thẳng $B_i = (-\infty, x_i]$. Định lý tiếp theo chứng tỏ rằng hai điều kiện là tương đương.
 
 ::: theorem thm:jd-independence-criterion (Tính độc lập qua hàm phân phối)
 Các biến ngẫu nhiên $X_1, \ldots, X_n$ độc lập khi và chỉ khi hàm phân phối đồng thời của chúng là tích của các hàm phân phối biên:
@@ -37,8 +37,6 @@ Vậy phân phối đồng thời $\mu_{X,Y}$ và tích của hai phân phối b
 Các tọa độ $U$ và $V$ của @ex:jd-min-max-cdf độc lập và có phân phối đều, vì $F_{U,V}(s, t) = st$. Với các phân phối bất kỳ trên đường thẳng, luôn có các biến độc lập với các phân phối này, kể cả một dãy vô hạn: @thm:cp-coin-tossing cho ý tưởng, và N6 cho chứng minh.
 
 ## Hàm khối xác suất và mật độ phân tích được thành tích
-
-Với các biến rời rạc và với các biến có mật độ đồng thời, tính độc lập là một tính chất của hàm khối xác suất hoặc của mật độ. Điều này cho ta phép kiểm tra trong thực hành.
 
 ::: theorem thm:independence-product-density (Tính độc lập và tích của các phân phối biên)
 1. Các biến ngẫu nhiên rời rạc $X$ và $Y$ độc lập khi và chỉ khi $p_{X,Y}(x, y) = p_X(x) \, p_Y(y)$ với mọi $x$ và $y$.
@@ -69,8 +67,6 @@ Trường hợp thứ ba là một cái bẫy. Công thức “2” trông như 
 :::
 
 ## Hàm của các biến độc lập
-
-Nếu $X$ và $Y$ độc lập thì $X^2$ và $e^Y$ cũng vậy: một biến cố về $X^2$ là một biến cố về $X$.
 
 ::: proposition prop:jd-functions-independent (Hàm của các biến độc lập)
 Cho $X_1, \ldots, X_n$ độc lập, và cho $g_1, \ldots, g_n : \mathbb{R} \to \mathbb{R}$ là các hàm sao cho mỗi $g_i^{-1}(B)$ là một tập Borel khi $B$ là tập Borel, chẳng hạn khi $g_i$ liên tục hoặc đơn điệu. Khi đó $g_1(X_1), \ldots, g_n(X_n)$ độc lập. Nếu các biến là rời rạc thì ngoài ra, với $1 \le k < n$, mọi hàm của $(X_1, \ldots, X_k)$ độc lập với mọi hàm của $(X_{k+1}, \ldots, X_n)$.

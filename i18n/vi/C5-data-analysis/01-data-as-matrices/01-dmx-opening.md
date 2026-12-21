@@ -1,7 +1,7 @@
 ---
 title: "Một bảng về chim cánh cụt"
 source: content/C5-data-analysis/01-data-as-matrices/01-dmx-opening.md
-source_hash: "5d52cd20"
+source_hash: "f081eaa7"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,11 +24,11 @@ A1 đã chứng minh rằng $S$ nửa xác định dương (@thm:covariance-psd)
 $$ \bar{x} = (43.92,\ 17.15,\ 200.92,\ 4201.75), \qquad \operatorname{diag}(S) = (29.81,\ 3.90,\ 197.73,\ 643131) . $$
 Phương sai của khối lượng cơ thể lớn hơn 3000 lần phương sai của bất kỳ cột nào khác, vì gam là đơn vị nhỏ. @sec:dmx-scaling quay lại điều này.
 
-Cột thứ nhất của $X_c$ cho biết mỏ của mỗi con chim dài hơn trung bình bao nhiêu. Một phần tử dương $s_{34} = 9824$ nói rằng những con chim có vây dài thường nặng. Hai con số như thế có so sánh được với nhau hay không là tùy vào đơn vị, và phần lớn chương này xoay quanh câu hỏi đó.
+Một phần tử dương $s_{34} = 9824$ nói rằng những con chim có vây dài thường nặng.
 
 ## Chín tập dữ liệu
 
-Chín tập dữ liệu công khai xuyên suốt C5, và bảng dưới đây liệt kê chúng. Mỗi tập là một tệp CSV trong `examples/C5/data/`, và tệp README ở đó ghi nguồn, giấy phép, ngày sao chép, các thay đổi đã thực hiện và một mã kiểm tra của mỗi tệp. Gói Go `examples/C5/dataset` nạp cả chín tập, và các phép kiểm thử của nó kiểm tra các kích thước trong bảng.
+Chín tập dữ liệu công khai xuyên suốt C5, và bảng dưới đây liệt kê chúng. Mỗi tập là một tệp CSV trong `examples/C5/data/`, và tệp README ở đó ghi nguồn, giấy phép, ngày sao chép, các thay đổi đã thực hiện và một mã kiểm tra của mỗi tệp. Gói Go `examples/C5/dataset` nạp cả chín tập.
 
 | dữ liệu | hàng | biến | nguồn | giấy phép |
 | --- | --- | --- | --- | --- |

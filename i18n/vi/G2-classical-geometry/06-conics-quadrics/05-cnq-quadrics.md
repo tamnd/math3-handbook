@@ -1,12 +1,12 @@
 ---
 title: Mặt bậc hai trong không gian
 source: content/G2-classical-geometry/06-conics-quadrics/05-cnq-quadrics.md
-source_hash: "11d14047"
+source_hash: "9b476b15"
 translator: agent
 reviewed_by: ""
 ---
 
-Quay elip $x^2/4 + z^2 = 1$ quanh trục $z$. Nó quét ra một mặt kín có hình hạt đậu lăng, với phương trình $(x^2 + y^2)/4 + z^2 = 1$. Quay hypebol $x^2 - z^2 = 1$ quanh cùng trục đó, và bạn được một mặt có eo, $x^2 + y^2 - z^2 = 1$. Cả hai phương trình đều có bậc $2$ theo ba biến. Phương pháp của @sec:cnq-affine dùng được cho mọi phương trình như vậy với thêm một biến: các ma trận lớn lên thành $3 \times 3$ và $4 \times 4$, và danh sách các loại tăng từ chín lên mười bảy.
+Quay elip $x^2/4 + z^2 = 1$ quanh trục $z$, và bạn được mặt kín $(x^2 + y^2)/4 + z^2 = 1$. Quay hypebol $x^2 - z^2 = 1$ quanh cùng trục đó, và bạn được một mặt có eo, $x^2 + y^2 - z^2 = 1$. Cả hai phương trình đều có bậc $2$ theo ba biến. Phương pháp của @sec:cnq-affine dùng được cho mọi phương trình như vậy với thêm một biến: các ma trận lớn lên thành $3 \times 3$ và $4 \times 4$, và danh sách các loại tăng từ chín lên mười bảy.
 
 ::: definition def:cnq-quadric (Mặt bậc hai)
 Một **mặt bậc hai** là một đa thức
@@ -86,7 +86,7 @@ Thật vậy $w \cdot u_{\pm} = z |w|^2 / (1 + z^2) = z$, và $|u_{\pm}|^2 = (z^
 Bây giờ là các họ đường sinh thẳng. Cho $R_\varphi$ là phép quay của $\mathbb{R}^2$ một góc $\varphi$. Qua điểm $(\cos\varphi, \sin\varphi, 0)$ của đường tròn eo, cho $L_\varphi$ là đường thẳng có phương $(-\sin\varphi, \cos\varphi, 1)$, và $M_\varphi$ là đường thẳng có phương $(\sin\varphi, -\cos\varphi, 1)$. Điểm của $L_\varphi$ ở độ cao $z$ là $(R_\varphi(1, z), z)$, và điểm của $M_\varphi$ ở độ cao $z$ là $(R_\varphi(1, -z), z)$. Cả hai nằm trên mặt, vì $|(1, \pm z)|^2 = 1 + z^2$. Một điểm $(w, z)$ của mặt có $|w|^2 = 1 + z^2$, nên có đúng một phép quay $R_\varphi$ đưa $(1, z)$ về $w$, và điểm đó nằm trên đúng một đường thẳng $L_\varphi$. Vậy các đường thẳng $L_\varphi$ tạo thành một họ đường sinh thẳng, và tương tự các đường thẳng $M_\varphi$ tạo thành một họ đường sinh thẳng thứ hai. Không đường thẳng $L_\varphi$ nào là một đường thẳng $M_\psi$: cả hai cắt mặt phẳng $z = 0$ tại một điểm, nên $\psi = \varphi$, và phương của chúng khác nhau. Vì có đúng hai đường thẳng của mặt đi qua mỗi điểm, chúng là các đường thẳng $L_\varphi$ và $M_\psi$ của điểm đó.
 :::
 
-@fig:cnq-rulings cho thấy cả hai họ đường sinh thẳng. Hai đường thẳng của cùng một họ trên mặt hyperboloid không bao giờ cắt nhau, và hai đường thẳng của hai họ khác nhau thì cắt nhau hoặc song song (@exr:cnq-ruling-meet). Một tháp làm mát hay một tháp nước có thể có hình dạng một mặt hyperboloid một tầng, và khi đó khung của nó có thể dựng từ các thanh thép thẳng.
+@fig:cnq-rulings cho thấy cả hai họ đường sinh thẳng. Hai đường thẳng của cùng một họ trên mặt hyperboloid không bao giờ cắt nhau, và hai đường thẳng của hai họ khác nhau thì cắt nhau hoặc song song (@exr:cnq-ruling-meet).
 
 ::: figure fig:cnq-rulings {fig=g2-cnq-rulings width=1.0}
 Các đường thẳng trên mặt bậc hai. (a) Mười sáu đường thẳng của mỗi họ đường sinh thẳng của mặt hyperboloid $x^2 + y^2 - z^2 = 1$, đi qua các điểm cách đều nhau của đường tròn eo. (b) Các đường thẳng $x = \lambda$, $z = \lambda y$ và $y = \mu$, $z = \mu x$ trên mặt yên ngựa $z = xy$.

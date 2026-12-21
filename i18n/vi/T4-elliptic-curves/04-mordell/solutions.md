@@ -108,7 +108,7 @@ Các giá trị với $n = 0, \dots, 12$ là $0$, $0$, $0.0433217$, $0.0502949$,
 :::
 
 ::: solution exr:mord-descent-m
-Cho $Q_1, \dots, Q_k$ là các đại diện của các lớp ghép của $m\Gamma$, đặt $\kappa' = \max_i \kappa_{-Q_i}$ và $B = \kappa + \kappa'$. Viết $P_j = Q_{i_j} + mP_{j+1}$. Khi đó
+Cho $Q_1, \dots, Q_k$ là các đại diện của các lớp kề của $m\Gamma$, đặt $\kappa' = \max_i \kappa_{-Q_i}$ và $B = \kappa + \kappa'$. Viết $P_j = Q_{i_j} + mP_{j+1}$. Khi đó
 $$ m^2h(P_{j+1}) \leq h(mP_{j+1}) + \kappa = h(P_j - Q_{i_j}) + \kappa \leq 2h(P_j) + B . $$
 Nếu $h(P_j) > B$, bất đẳng thức này cho $h(P_{j+1}) < 3h(P_j)/m^2 \leq \tfrac34 h(P_j)$. Vậy các độ cao giảm ngặt, và các $P_j$ là những điểm phân biệt của tập $\{R : h(R) \leq h(P)\}$, tập này hữu hạn theo (a). Vậy quá trình dừng tại một $P_n$ nào đó với $h(P_n) \leq B$. Khi đó $P = Q_{i_0} + mQ_{i_1} + \dots + m^{n-1}Q_{i_{n-1}} + m^nP_n$. Vậy các $Q_i$ và tập hữu hạn các điểm có độ cao nhiều nhất là $B$ sinh ra $\Gamma$.
 :::

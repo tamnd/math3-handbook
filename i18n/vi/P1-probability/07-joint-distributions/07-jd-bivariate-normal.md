@@ -1,7 +1,7 @@
 ---
 title: Phân phối chuẩn hai chiều
 source: content/P1-probability/07-joint-distributions/07-jd-bivariate-normal.md
-source_hash: "b6a77628"
+source_hash: "2849785b"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $$ f_\rho(x, y) = \frac{1}{2\pi\sqrt{1 - \rho^2}} \exp\Big( -\frac{x^2 - 2\rho x
 Tổng quát hơn, với $\mu_1, \mu_2 \in \mathbb{R}$ và $\sigma_1, \sigma_2 > 0$, vectơ $(\mu_1 + \sigma_1 X, \ \mu_2 + \sigma_2 Y)$ có phân phối chuẩn hai chiều với các trung bình $\mu_1, \mu_2$, các độ lệch chuẩn $\sigma_1, \sigma_2$ và hệ số tương quan $\rho$.
 :::
 
-Với $\rho = 0$, mật độ là $\varphi(x) \varphi(y)$, với mật độ chuẩn tắc $\varphi(t) = e^{-t^2/2} / \sqrt{2\pi}$: đây là mũi phi tiêu của @fig:jd-joint-density-surface. Mệnh đề tiếp theo giải thích vì sao ta dùng chữ “hệ số tương quan”.
+Với $\rho = 0$, mật độ là $\varphi(x) \varphi(y)$, với mật độ chuẩn tắc $\varphi(t) = e^{-t^2/2} / \sqrt{2\pi}$: đây là mũi phi tiêu của @fig:jd-joint-density-surface.
 
 ::: proposition prop:jd-bivariate-normal (Các tính chất của phân phối chuẩn hai chiều)
 Cho $-1 < \rho < 1$ và $s = \sqrt{1 - \rho^2}$.
@@ -42,7 +42,7 @@ theo phần 1. Vậy $f_\rho$ là một mật độ đồng thời của $(Z_1, 
 ::: lean prop:jd-bivariate-normal
 :::
 
-Phần 3 là cách máy tính tạo các cặp chuẩn hai chiều: hai số chuẩn độc lập, rồi một bước tuyến tính. Theo phần 2 và các quy tắc của hiệp phương sai, phân phối tổng quát của @def:bivariate-normal có các phân phối biên $\mathcal{N}(\mu_1, \sigma_1^2)$ và $\mathcal{N}(\mu_2, \sigma_2^2)$, và hệ số tương quan $\rho$.
+Theo phần 2 và các quy tắc của hiệp phương sai, phân phối tổng quát của @def:bivariate-normal có các phân phối biên $\mathcal{N}(\mu_1, \sigma_1^2)$ và $\mathcal{N}(\mu_2, \sigma_2^2)$, và hệ số tương quan $\rho$.
 
 ## Không tương quan nghĩa là độc lập
 

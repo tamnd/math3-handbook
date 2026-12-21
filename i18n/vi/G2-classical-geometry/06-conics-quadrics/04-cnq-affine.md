@@ -1,7 +1,7 @@
 ---
 title: Phân loại afin
 source: content/G2-classical-geometry/06-conics-quadrics/04-cnq-affine.md
-source_hash: "e968497a"
+source_hash: "10229ed6"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,8 +33,6 @@ Mỗi cônic của bảng có ma trận đường chéo, hoặc gần như vậy
 :::
 
 Loại của một cônic dễ tìm từ các định thức. Nếu $\det A > 0$, cônic là một elip, một elip ảo hoặc một điểm. Nếu $\det A < 0$, nó là một hypebol hoặc hai đường thẳng cắt nhau. Nếu $\det A = 0$, nó là một parabol hoặc một trong ba kiểu đường thẳng song song. Trong mỗi trường hợp, $\det \hat A = 0$ chọn ra cônic suy biến, như trong @prop:cnq-degenerate-det. Chỉ elip và elip ảo cần đến ký số để phân biệt, và dấu của $a_{11} \det \hat A$ làm được việc đó: nó âm với elip.
-
-Trên $\mathbb{C}$ có ít loại hơn. Mỗi số phức khác không là một bình phương, nên một ma trận phức đối xứng tương đẳng với $\operatorname{diag}(1, \dots, 1, 0, \dots, 0)$, và chỉ hạng của nó là quan trọng. Elip, elip ảo và hypebol trở thành một loại, vì cả ba có $\operatorname{rank} A = 2$ và $\operatorname{rank} \hat A = 3$. Có năm loại phức, mỗi loại ứng với một cặp hạng có thể có.
 
 ## Elip là ảnh của một đường tròn
 

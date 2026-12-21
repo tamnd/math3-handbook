@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.62pt" height="146.37pt" viewBox="0 0 375.62 146.37">
 <!-- figure g3-egr-orange from figs/G3/g3-egr-orange.py, function orange; fig:egr-orange -->
-<metadata id="m3-figure">{"name": "g3-egr-orange", "source": "figs/G3/g3-egr-orange.py", "function": "orange", "labels": ["fig:egr-orange"], "sha256": "a1f6c87b0427990edf432e3682991372a521fe2f844961bab6685e22299f671a", "alt": "Two panels. Left: a ball divided by eight meridians into segments like those of an orange, in two alternating colours. Right: the eight segments laid flat in a row; each is a pointed lens shape, and neighbouring lenses touch only at their widest point, on a horizontal line."}</metadata>
+<metadata id="m3-figure">{"name": "g3-egr-orange", "source": "figs/G3/g3-egr-orange.py", "function": "orange", "labels": ["fig:egr-orange"], "sha256": "23958352167daba7b33506ead1022a87e85b0213dd636074f06c2ba204754171", "alt": "Two panels. Left: a ball divided by eight meridians into segments like those of an orange, in two alternating colours. Right: the eight segments laid flat in a row; each is a pointed lens shape, and neighbouring lenses touch only at their widest point, on a horizontal line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

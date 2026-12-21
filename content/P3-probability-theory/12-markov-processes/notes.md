@@ -8,7 +8,7 @@ Andrei Markov introduced chains in 1906, to show that the law of large numbers d
 
 ## Where it goes
 
-Chapter 13 builds Brownian motion, a Markov process in continuous time with continuous paths, and proves its strong Markov property. P4 studies chains in continuous time on infinite sets, explosion, renewal processes, networks of queues and diffusions. N16 proves the ergodic theorem, which gives the time averages of a stationary chain.
+Chapter 13 builds Brownian motion, a Markov process in continuous time with continuous paths, and proves its Markov property at fixed times. P4 proves its strong Markov property. P4 also studies chains in continuous time on infinite sets, explosion, renewal processes and networks of queues, and P6 studies diffusions. N16 proves the ergodic theorem, which gives the time averages of a stationary chain.
 
 ## Further reading
 

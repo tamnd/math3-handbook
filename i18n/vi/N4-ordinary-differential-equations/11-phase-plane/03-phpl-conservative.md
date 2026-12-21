@@ -1,7 +1,7 @@
 ---
 title: "Hệ bảo toàn"
 source: content/N4-ordinary-differential-equations/11-phase-plane/03-phpl-conservative.md
-source_hash: "c6a68495"
+source_hash: "125cf6da"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Với hệ bảo toàn @eq:phpl-conservative:
 ::: lean thm:phpl-energy
 :::
 
-Tại một điểm $c$ có $V''(c) > 0$, hệ tuyến tính là một tâm, và loại tuyến tính không quyết định được gì (bước 2 của công thức trong @sec:phpl-portraits). Năng lượng quyết định. Một tập mức $E = e$ là tập các điểm $y = \pm\sqrt{2(e - V(x))}$ với các $x$ có $V(x) \le e$. Hãy nghĩ tới một hòn bi lăn trên đồ thị của $V$ với năng lượng toàn phần $e$. Nó chuyển động nơi $V(x) \le e$ và quay lại nơi $V(x) = e$. Nếu nó nằm trong một giếng, giữa hai điểm quay lại, nó lăn qua lăn lại mãi mãi.
+Tại một điểm $c$ có $V''(c) > 0$, hệ tuyến tính là một tâm, và loại tuyến tính không quyết định được gì (bước 2 của công thức trong @sec:phpl-portraits). Năng lượng quyết định. Một tập mức $E = e$ là tập các điểm $y = \pm\sqrt{2(e - V(x))}$ với các $x$ có $V(x) \le e$. Hãy nghĩ tới một hòn bi lăn trên đồ thị của $V$ với năng lượng toàn phần $e$. Nó chuyển động nơi $V(x) \le e$ và quay lại nơi $V(x) = e$.
 
 ::: proposition prop:phpl-period (Chuyển động trong một giếng)
 Cho $a < b$ là các điểm của $I$ với $V(a) = V(b) = e$, $V(x) < e$ với $a < x < b$, và $V'(a) < 0 < V'(b)$. Khi đó tập
@@ -87,7 +87,7 @@ Mức $E = 0$ của điểm yên ngựa gặp trục tại các nghiệm $-1.441
 (a) Thế năng $V(x) = \frac14 x^4 - \frac13 x^3 - x^2$ với các mức năng lượng của các quỹ đạo ở hình dưới. (b) Chân dung pha của $x'' = -V'(x)$: các đường mức của $E = \frac12 y^2 + V(x)$ quanh các tâm $(-1, 0)$ và $(2, 0)$ (chấm) và quanh cả hai. Hình số tám $E = 0$ (màu nhấn) nối điểm yên ngựa $(0, 0)$ với chính nó và gặp trục tại $-1.4415$ và $2.7749$.
 :::
 
-Gần một đường phân lưu, chu kỳ tăng không bị chặn. Gần điểm yên ngựa $V(x) \approx -x^2$, và phần của @eq:phpl-period gần $x = 0$ có dáng điệu như $\int dx / \sqrt{2(e + x^2)}$, đại lượng này tăng như $\log(1/|e|)$ khi $e \to 0$. Quỹ đạo dành ngày càng nhiều thời gian gần điểm yên ngựa.
+Gần một đường phân lưu, chu kỳ tăng không bị chặn. Gần điểm yên ngựa $V(x) \approx -x^2$, và phần của @eq:phpl-period gần $x = 0$ có dáng điệu như $\int dx / \sqrt{2(e + x^2)}$, đại lượng này tăng như $\log(1/|e|)$ khi $e \to 0$.
 
 ::: check chk:phpl-conservative
 1. Tìm thế năng, các điểm cân bằng và loại của chúng cho $x'' = -x + x^3$.

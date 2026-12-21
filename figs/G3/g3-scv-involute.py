@@ -73,6 +73,6 @@ def involute(a, b):
         u = (e - p) / np.linalg.norm(e - p)
         b.segment(p - 0.25 * u, e + 0.5 * u, color="muted", width=0.5)
         b.point(e, r=1.0, color="accent")
-    b.point((0, 1), "(0, 1)", pos="below")
+    b.point((0, 1), "(0, 1)", pos="below", halo=True)
     b.label((1.9, 1.805), r"y = x^2/2", pos="right", size="footnotesize")
     b.label(ev(1.15), r"\text{evolute}", pos="above", size="footnotesize")

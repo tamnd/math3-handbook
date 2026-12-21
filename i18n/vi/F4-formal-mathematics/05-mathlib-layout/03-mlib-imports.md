@@ -1,12 +1,12 @@
 ---
 title: Import và đồ thị import
 source: content/F4-formal-mathematics/05-mathlib-layout/03-mlib-imports.md
-source_hash: "03c7c7c9"
+source_hash: "ec4453f8"
 translator: agent
 reviewed_by: ""
 ---
 
-Một tệp Lean chỉ dùng được một khai báo nếu tệp khai báo nó được import, trực tiếp hoặc qua các tệp khác. Dòng `import Mathlib` của các chương trước import tệp `Mathlib.lean`, tệp này import từng tệp trong 8712 tệp của thư viện. Mục này xem xét các import của một tệp, đồ thị mà các import của mọi tệp tạo thành, và cái giá của một import.
+Một tệp Lean chỉ dùng được một khai báo nếu tệp khai báo nó được import, trực tiếp hoặc qua các tệp khác. Dòng `import Mathlib` của các chương trước import tệp `Mathlib.lean`, tệp này import từng tệp trong 8712 tệp của thư viện.
 
 ## Phần đầu của một tệp
 
@@ -64,7 +64,7 @@ Một đường đi trong một đồ thị không có chu trình không bao gi�
 
 ## Đếm đồ thị
 
-Chương trình `examples/F4/mathlibstats` đọc một bản checkout của Mathlib và tính đồ thị import. Hàm `Imports` của nó đọc phần đầu của mỗi tệp: nó bỏ qua các chú thích và các từ `module`, `public` và `meta`, và dừng ở dòng đầu tiên không phải là một import. Sau đó mỗi tệp được thăm một lần: độ sâu của nó được tính từ độ sâu của các import của nó, rồi được lưu lại. Một tệp được gặp lại trong khi nó vẫn đang được thăm thì nằm trên một chu trình.
+Chương trình `examples/F4/mathlibstats` đọc một bản checkout của Mathlib và tính đồ thị import. Hàm `Imports` của nó đọc phần đầu của mỗi tệp: nó bỏ qua các chú thích và các từ `module`, `public` và `meta`, và dừng ở dòng đầu tiên không phải là một import.
 
 ::: algorithm alg:mlib-count (Độ sâu trong đồ thị import)
 1. cho các tệp của một thư viện, mỗi tệp cùng các import của nó
@@ -129,13 +129,13 @@ mean depth 77.7, deepest Mathlib.NumberTheory.ModularForms.DimensionFormulas.Lev
 depth of Mathlib.LinearAlgebra.FiniteDimensional.Lemmas 85, files it needs 1394
 ```
 
-Trung bình một tệp có ít hơn ba import từ thư viện, nhưng các chuỗi thì dài. @fig:mlib-import-depth cho thấy có bao nhiêu tệp ở mỗi độ sâu. Dưới độ sâu 6 là 41 tệp của `Tactic`, `Lean` và `Util`, phần lớn là linter. Ở độ sâu 6 là `Mathlib.Init`, tệp import các linter, để mỗi tệp ở trên nó đều có chúng. 193 tệp chỉ import `Mathlib.Init`, trong đó 109 tệp là tactic, tạo ra đỉnh nhọn ở độ sâu 7. Một nửa thư viện nằm giữa độ sâu 54 và độ sâu 98. Tệp sâu nhất là về dạng modular, thứ dùng đại số, giải tích và tôpô cùng một lúc.
+Trung bình một tệp có ít hơn ba import từ thư viện, nhưng các chuỗi thì dài. @fig:mlib-import-depth cho thấy có bao nhiêu tệp ở mỗi độ sâu. Dưới độ sâu 6 là 41 tệp của `Tactic`, `Lean` và `Util`, phần lớn là linter. Ở độ sâu 6 là `Mathlib.Init`, tệp import các linter, để mỗi tệp ở trên nó đều có chúng. 193 tệp chỉ import `Mathlib.Init`, trong đó 109 tệp là tactic, tạo ra đỉnh nhọn ở độ sâu 7. Một nửa thư viện nằm giữa độ sâu 54 và độ sâu 98.
 
 ::: figure fig:mlib-import-depth {fig=f4-mlib-import-depth width=0.9}
 Số tệp của Mathlib ở mỗi độ sâu của đồ thị import, tại phiên bản cố định. Đường nét đứt là độ sâu trung bình, 77.7. Cột có màu chứa tệp của định lý hạng và số khuyết, ở độ sâu 85. Tệp sâu nhất có độ sâu 178.
 :::
 
-Tệp của định lý hạng và số khuyết có độ sâu 85, gần mức trung bình, và nó cần 1394 tệp, kể cả chính nó. @fig:mlib-imports-slice cho thấy hai tầng đầu tiên bên dưới nó. Bốn import dẫn tới mười hai tệp nữa, từ số chiều của một mô-đun trên một vành tới một tactic xét các trường hợp trên các số bị chặn.
+@fig:mlib-imports-slice cho thấy hai tầng đầu tiên bên dưới tệp của định lý hạng và số khuyết. Bốn import dẫn tới mười hai tệp nữa, từ số chiều của một mô-đun trên một vành tới một tactic xét các trường hợp trên các số bị chặn.
 
 ::: figure fig:mlib-imports-slice {fig=f4-mlib-imports-slice width=0.85}
 Tệp `FiniteDimensional.Lemmas`, bốn import của nó, và mười hai tệp mà các import này import. Tiền tố `Mathlib.LinearAlgebra.` được lược khỏi các tên. Bên dưới các tầng này, tệp cần tổng cộng 1394 tệp.

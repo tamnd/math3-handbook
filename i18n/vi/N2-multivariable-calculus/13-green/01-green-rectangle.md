@@ -1,18 +1,16 @@
 ---
 title: Định lý Green cho hình chữ nhật
 source: content/N2-multivariable-calculus/13-green/01-green-rectangle.md
-source_hash: "36011d03"
+source_hash: "e797133c"
 translator: agent
 reviewed_by: ""
 ---
 
-Trong chương này, một trường vectơ trong mặt phẳng là một ánh xạ $\mathbf{F} = (P, Q)$ từ một tập mở $U \subseteq \mathbb{R}^2$ vào $\mathbb{R}^2$. Ta nhắc lại tích phân đường của Chương 12. Nếu $\boldsymbol{\gamma}(t) = (x(t), y(t))$ với $a \le t \le b$ là một đường cong $C^1$ từng khúc trong $U$ và $\mathbf{F}$ liên tục, thì
+Trong chương này, một trường vectơ trong mặt phẳng là một ánh xạ $\mathbf{F} = (P, Q)$ từ một tập mở $U \subseteq \mathbb{R}^2$ vào $\mathbb{R}^2$. Nếu $\boldsymbol{\gamma}(t) = (x(t), y(t))$ với $a \le t \le b$ là một đường cong $C^1$ từng khúc trong $U$ và $\mathbf{F}$ liên tục, thì
 $$ \int_{\boldsymbol{\gamma}} \mathbf{F} \cdot d\mathbf{r} = \int_{\boldsymbol{\gamma}} P \, dx + Q \, dy = \int_a^b \big( P(\boldsymbol{\gamma}(t)) \, x'(t) + Q(\boldsymbol{\gamma}(t)) \, y'(t) \big) \, dt . $$ {#eq:green-line-integral}
 Theo @thm:line-integral-reparametrization, số này không đổi qua một phép tham số hóa lại giữ chiều, và nó đổi dấu khi ta chạy đường cong theo chiều ngược lại. Một đường cong gồm nhiều khúc có tích phân bằng tổng các tích phân trên các khúc. Ta cũng viết $\int_{\boldsymbol{\gamma}} P \, dx$ cho tích phân với $Q = 0$, và $\int_{\boldsymbol{\gamma}} Q \, dy$ cho tích phân với $P = 0$.
 
 ## Định hướng của biên
-
-Biên của một khoảng $[a, b]$ là cặp điểm $a$ và $b$, và định lý cơ bản của giải tích gán cho chúng các dấu $+$ và $-$. Biên của một miền của mặt phẳng là một đường cong, và dấu trở thành một chiều trên đường cong.
 
 ::: definition def:positively-oriented-boundary (Biên định hướng dương)
 Cho $D \subseteq \mathbb{R}^2$ là một tập đóng và bị chặn có biên là hợp của hữu hạn đường cong đóng $C^1$ từng khúc không cắt nhau. Một chiều trên mỗi đường cong này là một **biên định hướng dương** của $D$ nếu $D$ nằm bên trái của mỗi đường cong. Nghĩa là, tại mỗi điểm $\mathbf{p}$ của một đường cong mà tại đó vận tốc $\mathbf{v}$ của nó tồn tại và khác $\mathbf{0}$, các điểm $\mathbf{p} + s(-v_2, v_1)$ nằm trong $D$ với mọi $s > 0$ đủ nhỏ. Ta viết $\partial D$ cho biên với chiều này, và $\int_{\partial D}$ cho tổng các tích phân đường trên các đường cong của nó.
@@ -34,7 +32,7 @@ Cho $\mathbf{F} = (P, Q)$ là một trường vectơ thuộc lớp $C^1$ trên m
 $$ \operatorname{curl} \mathbf{F} = \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \quad \text{trên } U . $$
 :::
 
-Với $\mathbf{F} = (-y, x)$, ta được $\operatorname{curl} \mathbf{F} = 1 - (-1) = 2$. Trường này quay quanh gốc tọa độ ngược chiều kim đồng hồ. Với một trường gradient $\mathbf{F} = \nabla f$ với $f$ thuộc lớp $C^2$, ta được $\operatorname{curl} \mathbf{F} = f_{yx} - f_{xy} = 0$ theo tính đối xứng của các đạo hàm cấp hai. Trong @sec:green-flux, ta thấy rằng rot vô hướng đo mức độ trường quay quanh mỗi điểm.
+Với $\mathbf{F} = (-y, x)$, ta được $\operatorname{curl} \mathbf{F} = 1 - (-1) = 2$. Với một trường gradient $\mathbf{F} = \nabla f$ với $f$ thuộc lớp $C^2$, ta được $\operatorname{curl} \mathbf{F} = f_{yx} - f_{xy} = 0$ theo tính đối xứng của các đạo hàm cấp hai. Trong @sec:green-flux, ta thấy rằng rot vô hướng đo mức độ trường quay quanh mỗi điểm.
 
 ## Định lý cho hình chữ nhật
 
@@ -46,7 +44,7 @@ $$ \int_{\partial R} P \, dx + Q \, dy = \iint_R \Big( \frac{\partial Q}{\partia
 ::: lean thm:green-rectangle
 :::
 
-Công thức @eq:green-formula là **định lý Green**. Ở đây ta chứng minh nó cho một hình chữ nhật và mở rộng nó cho các miền khác trong các mục tiếp theo. @fig:green-rectangle cho thấy bốn cạnh và ý tưởng của chứng minh.
+Công thức @eq:green-formula là **định lý Green**. @fig:green-rectangle cho thấy bốn cạnh và ý tưởng của chứng minh.
 
 ::: proof
 Ta chứng minh hai công thức
@@ -66,8 +64,6 @@ Hai dấu khác nhau vì cạnh dưới, nơi $y$ nhỏ, chạy theo chiều $x$
 ::: figure fig:green-rectangle {fig=n2-green-rectangle width=0.75}
 Hình chữ nhật $R = [a, b] \times [c, d]$ và biên định hướng dương của nó, với một mũi tên trên mỗi cạnh. Một dải đứng tại $x$ gặp cạnh dưới tại $(x, c)$ và cạnh trên tại $(x, d)$. Dọc theo dải, định lý cơ bản cho $P(x, d) - P(x, c) = \int_c^d P_y(x, y) \, dy$.
 :::
-
-Chứng minh cần $\mathbf{F}$ thuộc lớp $C^1$ trên một tập mở chứa $R$. Khi đó các đạo hàm riêng cũng tồn tại trên các cạnh của $R$, và chúng liên tục trên $R$, nên các tích phân của chúng tồn tại.
 
 ::: example ex:green-rectangle-check (Hai vế của công thức)
 Cho $R = [0, 2] \times [0, 1]$ và $\mathbf{F} = (y^2, 3xy)$. Khi đó $\operatorname{curl} \mathbf{F} = 3y - 2y = y$, và

@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/S7-shapes-area-and-volume/11-nets-and-surface-area/notes.md
-source_hash: "2786ca94"
+source_hash: "7e5623b5"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,4 +17,4 @@ Họa sĩ Albrecht Dürer đã vẽ hình khai triển của các khối hình t
 
 ## Dành cho người lớn đọc sách cùng trẻ
 
-Nhiều trẻ thấy khó hình dung trong đầu cách một hình phẳng gấp lại. Nghiên cứu cho thấy kỹ năng này phát triển khi trẻ gấp và mở những đồ vật thật, và nói về những gì trẻ nhìn thấy [@clements2014]. Các sách hướng dẫn giảng dạy gợi ý rằng trẻ nên dựng các khối hình từ hình khai triển, và tìm diện tích toàn phần bằng cách đếm ô vuông trước khi dùng công thức [@vandewalle2019]. Hãy để trẻ cắt mở những cái hộp trong bếp. Hãy bảo trẻ đoán xem những ô vuông nào sẽ gặp nhau trước khi gấp.
+Nhiều trẻ thấy khó hình dung trong đầu cách một hình phẳng gấp lại. Nghiên cứu cho thấy kỹ năng này phát triển khi trẻ gấp và mở những đồ vật thật, và nói về những gì trẻ nhìn thấy [@clements2014]. Các sách hướng dẫn giảng dạy gợi ý rằng trẻ nên dựng các khối hình từ hình khai triển, và tìm diện tích toàn phần bằng cách đếm ô vuông trước khi dùng công thức [@vandewalle2019]. Hãy bảo trẻ đoán xem những ô vuông nào sẽ gặp nhau trước khi gấp.

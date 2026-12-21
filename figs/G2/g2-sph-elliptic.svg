@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.47pt" height="162.18pt" viewBox="0 0 342.47 162.18">
 <!-- figure g2-sph-elliptic from figs/G2/g2-sph-elliptic.py, function elliptic; fig:sph-elliptic -->
-<metadata id="m3-figure">{"name": "g2-sph-elliptic", "source": "figs/G2/g2-sph-elliptic.py", "function": "elliptic", "labels": ["fig:sph-elliptic"], "sha256": "05c419aef5b572e80e71e92ff38af63b1c9206d21ff7c3c5b2c7ffe4e149690f", "alt": "Two panels. Left: a sphere with two great circles that cross at a front point u and at the hidden point minus u, and a point x joined to its antipode minus x by a dotted line through the centre. Right: a disc, the upper half of the sphere seen from above. Two opposite points P and P prime of its rim are joined by a dotted line to show that they are glued. Two lines, each a curve from a point of the rim to the opposite point, cross once inside the disc."}</metadata>
+<metadata id="m3-figure">{"name": "g2-sph-elliptic", "source": "figs/G2/g2-sph-elliptic.py", "function": "elliptic", "labels": ["fig:sph-elliptic"], "sha256": "3f22076e996ff1f3df84ad8022078b84a115d5203ac2febcda8d5f9f3f8ec759", "alt": "Two panels. Left: a sphere with two great circles that cross at a front point u and at the hidden point minus u, and a point x joined to its antipode minus x by a dotted line through the centre. Right: a disc, the upper half of the sphere seen from above. Two opposite points P and P prime of its rim are joined by a dotted line to show that they are glued. Two lines, each a curve from a point of the rim to the opposite point, cross once inside the disc."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -101,6 +101,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="219.334" y="131.7"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 322.91 10.5 L 313.82 10.5 C 313.27 10.5 312.83 10.95 312.83 11.5 L 312.83 18.43 C 312.83 18.97 313.27 19.41 313.82 19.41 L 322.91 19.41 C 323.46 19.41 323.91 18.97 323.91 18.43 L 323.91 11.5 C 323.91 10.95 323.46 10.5 322.91 10.5 Z M 322.91 10.5 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="314.316" y="17.911"/>
 </g>

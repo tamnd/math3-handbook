@@ -1,12 +1,12 @@
 ---
 title: Mathlib là gì
 source: content/F4-formal-mathematics/05-mathlib-layout/01-mlib-what.md
-source_hash: "7c1ab8b2"
+source_hash: "372a5788"
 translator: agent
 reviewed_by: ""
 ---
 
-Một trợ lý chứng minh không có thư viện vẫn kiểm tra được chứng minh, nhưng mỗi người dùng trước hết phải định nghĩa số thực, chứng minh các luật số học, và xây dựng đại số tuyến tính từ đầu. Một thư viện làm việc này một lần, cho mọi người dùng.
+Một trợ lý chứng minh không có thư viện vẫn kiểm tra được chứng minh, nhưng mỗi người dùng trước hết phải định nghĩa số thực và xây dựng đại số tuyến tính từ đầu. Một thư viện làm việc này một lần, cho mọi người dùng.
 
 **Mathlib** là thư viện toán học của Lean 4. Nó là một kho mã trên GitHub, do một cộng đồng tình nguyện viên viết và duyệt, và nó chứa các định nghĩa, các định lý cùng chứng minh của chúng, và các tactic. Dự án math3-lean của cuốn sách này phụ thuộc vào Mathlib ở một phiên bản cố định: tag `v4.36.0`, commit `fc4f59e5` ngày 2026-11-16. Mỗi con số trong chương này được đếm tại phiên bản cố định đó.
 
@@ -56,7 +56,7 @@ Một thư viện duy nhất có một cái giá và một lợi ích. Cái giá
 
 ## Một thay đổi đi vào như thế nào
 
-Một thay đổi cho Mathlib đi theo đường đi của @fig:mlib-review. Tác giả làm việc trên một nhánh và mở một pull request trên GitHub. Một chương trình tích hợp liên tục, CI, dựng toàn bộ thư viện cùng thay đổi, chạy các linter của Mục 5.6, và chạy các bài kiểm thử. Người duyệt nhận xét, và tác giả sửa nhánh cho tới khi họ đồng ý. Sau đó một người bảo trì phê duyệt thay đổi. Năm 2025 Mathlib có khoảng 30 người bảo trì, mỗi người phụ trách một số lĩnh vực, và một người duyệt không phải người bảo trì có thể viết “maintainer merge” để nhờ một người bảo trì xem [@baanen2025]. Bước cuối cùng là một bot, bors, dựng lại thay đổi trên nhánh master hiện tại và chỉ hợp nhất nó nếu việc dựng thành công.
+Một thay đổi cho Mathlib đi theo đường đi của @fig:mlib-review. Tác giả làm việc trên một nhánh và mở một pull request trên GitHub. Một chương trình tích hợp liên tục, CI, dựng toàn bộ thư viện cùng thay đổi, chạy các linter của Mục 5.6, và chạy các bài kiểm thử. Người duyệt nhận xét, và tác giả sửa nhánh cho tới khi họ đồng ý. Sau đó một người bảo trì phê duyệt thay đổi. Năm 2025 Mathlib có khoảng 30 người bảo trì, mỗi người phụ trách một số lĩnh vực [@baanen2025]. Bước cuối cùng là một bot, bors, dựng lại thay đổi trên nhánh master hiện tại và chỉ hợp nhất nó nếu việc dựng thành công.
 
 ::: figure fig:mlib-review {fig=f4-mlib-review width=1.0}
 Đường đi của một thay đổi cho Mathlib. CI dựng thư viện và chạy các linter và bài kiểm thử trên mỗi phiên bản của pull request. Một yêu cầu sửa đổi đưa tác giả trở lại nhánh. Sau khi một người bảo trì phê duyệt, bot bors dựng thay đổi trên master một lần nữa, và hợp nhất nó.
@@ -66,7 +66,7 @@ Bài báo năm 2025 đếm được khoảng 1500 pull request đang mở cùng 
 
 ## Phiên bản cố định
 
-Mathlib thay đổi mỗi ngày, và một bổ đề bạn dùng hôm nay có thể có tên mới vào tháng sau. Vì vậy một dự án cố định một phiên bản, như math3-lean làm với phiên bản cố định của nó, và chuyển sang phiên bản mới khi nó chọn. Các đoạn mã của cuốn sách này biên dịch được tại phiên bản cố định. Với một phiên bản sau, phần lớn vẫn biên dịch được, và số còn lại thất bại với một thông báo nêu tên thay đổi (Mục 5.6).
+Mathlib thay đổi mỗi ngày, nên một dự án cố định một phiên bản, như math3-lean làm với phiên bản cố định của nó, và chuyển sang phiên bản mới khi nó chọn. Các đoạn mã của cuốn sách này biên dịch được tại phiên bản cố định. Với một phiên bản sau, phần lớn vẫn biên dịch được, và số còn lại thất bại với một thông báo nêu tên thay đổi (Mục 5.6).
 
 ::: check chk:mlib-what
 1. Vì sao chương trình của mục này bỏ qua các tên mà `isInternalDetail` đúng?

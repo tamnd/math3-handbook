@@ -2,7 +2,7 @@
 title: Equality and rewriting
 ---
 
-Most steps of a computation replace a term by an equal one. In Lean these steps are rewrites, and `rw` is the tactic that you use most. This section opens it: it shows that equality is an inductive type of Chapter 2, and that a rewrite is one use of its eliminator.
+Most steps of a computation replace a term by an equal one. In Lean these steps are rewrites, done by `rw`. This section opens it: it shows that equality is an inductive type of Chapter 2, and that a rewrite is one use of its eliminator.
 
 ## The type Eq
 
@@ -148,7 +148,7 @@ example (a b : ℝ) (hab : 0 ≤ a) (h : a ≤ b) : a * a ≤ b * b :=
     _ ≤ b * b := mul_le_mul_of_nonneg_left h (hab.trans h)
 ```
 
-The first step multiplies `a ≤ b` on the right by `a ≥ 0`, and the second multiplies it on the left by `b ≥ 0`, where `hab.trans h : 0 ≤ b` comes from transitivity. A `calc` block is a term, so this proof has no `by`. It is the form of proof that is closest to a computation on paper.
+The first step multiplies `a ≤ b` on the right by `a ≥ 0`, and the second multiplies it on the left by `b ≥ 0`, where `hab.trans h : 0 ≤ b` comes from transitivity. A `calc` block is a term, so this proof has no `by`.
 
 ::: check chk:tac-rewrite
 1. The goal is `f (a + a) = f (2 * a)`, and `h : a + a = 2 * a`. What is the motive of `rw [h]`, and what is the new goal?

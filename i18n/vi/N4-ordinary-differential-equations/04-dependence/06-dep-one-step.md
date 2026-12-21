@@ -1,7 +1,7 @@
 ---
 title: Sai số của một phương pháp một bước
 source: content/N4-ordinary-differential-equations/04-dependence/06-dep-one-step.md
-source_hash: "35d26605"
+source_hash: "ec82854f"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,8 +86,6 @@ Thật vậy, bước từ $k$ sang $k + 1$ nhân chặn này với $1 + a$ và 
 ::: lean prop:dep-discrete-gronwall
 :::
 
-Chặn này có cùng dạng với @eq:dep-gronwall-affine, với $ka$ thay cho $L(t - a)$. Phiên bản liên tục suy ra từ phiên bản rời rạc bằng một giới hạn, và phiên bản rời rạc là công cụ cho các phương pháp số.
-
 ## Sai số toàn cục
 
 ::: theorem thm:dep-global-error (Sai số toàn cục của một phương pháp một bước)
@@ -104,7 +102,7 @@ Vậy $e_{k+1} \le (1 + h\Lambda) e_k + C h^{p+1}$. @prop:dep-discrete-gronwall 
 ::: lean thm:dep-global-error
 :::
 
-Với một điểm xuất phát chính xác, một phương pháp cấp $p$ có sai số toàn cục không quá một hằng số nhân $h^p$ trên một khoảng cố định. Chia đôi bước sẽ chia sai số cho khoảng $2^p$. Hằng số chứa thừa số $e^{\Lambda (T - t_0)}$, như trong @thm:dep-continuous, và trên một khoảng dài nó có thể rất lớn. Định lý không nói gì về bước làm cho sai số nhỏ. Nó nói sai số giảm như thế nào khi bước giảm.
+Với một điểm xuất phát chính xác, một phương pháp cấp $p$ có sai số toàn cục không quá một hằng số nhân $h^p$ trên một khoảng cố định. Chia đôi bước sẽ chia sai số cho khoảng $2^p$. Hằng số chứa thừa số $e^{\Lambda (T - t_0)}$, như trong @thm:dep-continuous, và trên một khoảng dài nó có thể rất lớn.
 
 Điều kiện Lipschitz toàn cục quá mạnh với hầu hết các phương trình, nhưng chứng minh của @lem:dep-near bỏ được nó. Lấy một ống compact bán kính $r$ quanh đồ thị của $\mathbf{x}$ và một hằng số $\Lambda$ cho $\boldsymbol{\Phi}$ trên ống đó. Chừng nào các điểm $\mathbf{y}_k$ còn ở trong ống, chứng minh cho @eq:dep-global-error, và với $h$ nhỏ chặn này nhỏ hơn $r$, nên theo quy nạp mọi điểm ở lại trong ống.
 
@@ -150,7 +148,7 @@ Với lò xo $x' = v$, $v' = -x$ trên $[0, 2]$ với $(x, v)(0) = (1, 0)$ chư�
 | 40 | 1.041 | 2.013 | 4.013 | 5.025 |
 | 80 | 1.021 | 2.007 | 4.007 | 5.019 |
 
-Các cấp đo được dần tới $1$, $2$, $4$ và $5$ khi $n$ tăng. Với $n$ nhỏ, số hạng tiếp theo của sai số, cỡ $h^{p+1}$, vẫn còn đáng kể. Một cấp đo được không ổn định gần một số nguyên là dấu hiệu của một lỗi trong chương trình, hoặc của một trường không đủ trơn.
+Các cấp đo được dần tới $1$, $2$, $4$ và $5$ khi $n$ tăng. Với $n$ nhỏ, số hạng tiếp theo của sai số, cỡ $h^{p+1}$, vẫn còn đáng kể.
 
 @fig:dep-order so sánh ba phương pháp của Chương 1 theo chi phí của chúng. Khối lượng tính toán của một phương pháp là số lần tính $\mathbf{f}$: một lần mỗi bước với phương pháp Euler, hai lần với phương pháp Heun và bốn lần với phương pháp Runge-Kutta. Trên thang lôgarit, sai số theo khối lượng tính toán là một đường thẳng có hệ số góc $-p$. Với con lắc trên $[0, 10]$, phương pháp Runge-Kutta với $1600$ lần tính chính xác hơn phương pháp Euler với $6400$ lần tính, hơn $10^5$ lần. Một phương pháp cấp cao tốn nhiều hơn cho mỗi bước nhưng tốn ít hơn cho một độ chính xác cho trước, chừng nào nghiệm còn trơn.
 

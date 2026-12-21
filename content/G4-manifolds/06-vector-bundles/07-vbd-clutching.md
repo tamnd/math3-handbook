@@ -16,7 +16,7 @@ Conversely, if $E$ is a bundle of rank $k$ over $S^2$ with local trivializations
 
 With two sets the cocycle condition only asks $g_{NS} = g_{SN}^{-1}$, so each smooth map $c$ gives a bundle. The constant loop $c = I$ gives the trivial bundle. For $k = 2$ the loops $R_m(\theta)$, the rotation by the angle $m\theta$ for an integer $m$, give bundles $E_{R_m}$ of rank $2$. For the tangent bundle with the coordinate trivializations, @eq:vbd-ts2-transition gives the clutching function
 $$ c_{TS^2}(\theta) = I - 2\mathbf{u}\mathbf{u}^{\mathsf T} = \begin{pmatrix} -\cos 2\theta & -\sin 2\theta \\ -\sin 2\theta & \cos 2\theta \end{pmatrix} . $$ {#eq:vbd-ts2-clutching}
-This is the reflection in the line orthogonal to $\mathbf{u}$. On the circle $\lVert \mathbf{u} \rVert = r$ the transition function is $r^{-2}$ times the same matrix.
+On the circle $\lVert \mathbf{u} \rVert = r$ the transition function is $r^{-2}$ times the same matrix.
 
 ## The winding number of a loop of matrices
 
@@ -52,7 +52,7 @@ The first part is @ex:vbd-winding-examples. On the circle of radius $r$ the matr
 (a) The sphere with the coordinate vector $\partial/\partial u^1$ of $\varphi_N$ (blue) and of $\varphi_S$ (orange) at twelve points of the equator. The two frames are glued by @eq:vbd-ts2-clutching. (b) The first column of $c_{TS^2}(\theta)$, drawn at the point $(\cos\theta, \sin\theta)$ for twelve values of $\theta$. It turns twice as the point goes once round.
 :::
 
-The computer reads the winding number from samples. The step of the angle from one sample to the next is taken in $(-\pi, \pi]$, and the steps are added.
+The computer reads the winding number from samples.
 
 ::: algorithm alg:vbd-clutching (The winding number of a loop of matrices)
 Input: a loop $A$ of invertible $2 \times 2$ matrices, and a number $n$ of samples.
@@ -126,11 +126,11 @@ Now shrink the equator to the poles. For $0 \le s \le 1$ let
 $$ A_s(\theta) = b\big( \varphi_S^{-1}((1 - s)\mathbf{u}) \big) \, a\big( \varphi_N^{-1}((1 - s)\mathbf{u}) \big)^{-1} , \qquad \mathbf{u} = (\cos\theta, \sin\theta) . $$
 The point $\varphi_S^{-1}((1 - s)\mathbf{u})$ moves from the equator to $N$, where $b$ is defined, and $\varphi_N^{-1}((1 - s)\mathbf{u})$ moves to $S$, where $a$ is defined. So $A_s(\theta)$ is invertible and smooth in $(s, \theta)$. At $s = 0$ both points are the point $\mathbf{u}$ of the equator, and $A_0 = c_{TS^2}$ by @eq:vbd-frame-split. At $s = 1$ the loop $A_1(\theta) = b(N) \, a(S)^{-1}$ is constant. By @lem:vbd-winding-homotopy, $w(c_{TS^2}) = w(A_1) = 0$. This contradicts @prop:vbd-clutching-degree, so there is no global frame.
 
-The same argument shows more. If a bundle over $S^2$ with trivializations over the two caps is trivial, its clutching function can be deformed to a constant loop, and its winding number is $0$. So $E_{R_m}$ is not trivial for $m \ne 0$. One can show that the isomorphism classes of oriented bundles of rank $2$ over $S^2$ correspond to the integers, through the winding number of a clutching function with positive determinant [@steenrod1951]. If we change the chart $\varphi_S$ by the reflection $(u^1, u^2) \mapsto (u^1, -u^2)$, the clutching function of $TS^2$ becomes a loop of rotations with the winding number $-2$ (@exr:vbd-clutching-ts2). The number $2$, up to the sign that the charts fix, is no accident: it is the Euler characteristic of $S^2$, which Chapter 10 meets again.
+The same argument shows more. If a bundle over $S^2$ with trivializations over the two caps is trivial, its clutching function can be deformed to a constant loop, and its winding number is $0$. So $E_{R_m}$ is not trivial for $m \ne 0$. One can show that the isomorphism classes of oriented bundles of rank $2$ over $S^2$ correspond to the integers, through the winding number of a clutching function with positive determinant [@steenrod1951]. If we change the chart $\varphi_S$ by the reflection $(u^1, u^2) \mapsto (u^1, -u^2)$, the clutching function of $TS^2$ becomes a loop of rotations with the winding number $-2$ (@exr:vbd-clutching-ts2).
 
 ## Line bundles over the circle
 
-The circle is two arcs glued at two places, and a line bundle over it is fixed by two signs. The next theorem says that there are only two line bundles over $S^1$.
+The circle is two arcs glued at two places, and a line bundle over it is fixed by two signs.
 
 ::: theorem thm:vbd-line-bundles-circle (Line bundles over the circle)
 Each smooth line bundle over $S^1$ is isomorphic to the cylinder $E_0$ or to the Möbius band $E_1$, and not to both.
@@ -148,7 +148,7 @@ For the Möbius band, take $\Phi_j$ from @eq:vbd-mobius-chart with the angles of
 Suppose that $\epsilon(L) = -1$. The bundle $\mathrm{Hom}(E_1, L)$ has the transition functions $g^L_{j, j+1} / g^{E_1}_{j, j+1}$, by @sec:vbd-constructions, with the signs $\epsilon_j(L) \, \epsilon_j(E_1)$. Their product is $(-1)(-1) = 1$, so $\mathrm{Hom}(E_1, L)$ is trivial, and it has a section $F$ with no zero. Then $F$ is a bundle homomorphism $E_1 \to L$ that is an isomorphism on each fibre, and an isomorphism by @lem:vbd-fibrewise-iso.
 :::
 
-So the sign product $\epsilon(L)$ is a complete invariant of line bundles over the circle. The tensor product of line bundles multiplies it, since the transition functions multiply. So $E_1 \otimes E_1 \cong E_0$ again, and the line bundles over $S^1$ form a group with two elements under $\otimes$. Chapter 9 meets this sign again, as the orientability of a bundle.
+So the sign product $\epsilon(L)$ is a complete invariant of line bundles over the circle. The tensor product of line bundles multiplies it, since the transition functions multiply. So $E_1 \otimes E_1 \cong E_0$ again, and the line bundles over $S^1$ form a group with two elements under $\otimes$.
 
 ::: check chk:vbd-clutching
 1. What is the winding number of the loop $\theta \mapsto \operatorname{diag}(e^{\cos\theta}, 1) \, R_3(\theta)$?
