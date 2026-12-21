@@ -2,7 +2,7 @@
 title: Integral equations
 ---
 
-In an integral equation the unknown is a function, and it appears under an integral sign. Two forms are standard. In the first, the integral runs over a fixed interval. In the second, its upper end is the variable.
+In an integral equation the unknown is a function that appears under an integral sign. In the two standard forms, the integral runs over a fixed interval, or its upper end is the variable.
 
 ::: definition def:cmap-integral-equation (Integral equations of the second kind)
 Let $g \in C[a, b]$ and $\lambda \in \mathbb{R}$. Let $k$ be a continuous function on the square $[a, b]^2$. The **integral equation** of Fredholm for the unknown $f \in C[a, b]$ is
@@ -12,7 +12,7 @@ $$ f(t) = g(t) + \lambda \int_a^t k(t, s) f(s) \, ds \qquad (a \le t \le b) . $$
 The function $k$ is the [kernel]{.idx} of the equation.
 :::
 
-The words "second kind" mean that the unknown also appears outside the integral. In an equation of the first kind, such as $\int_a^b k(x, y) f(y) \, dy = g(x)$, it does not, and these equations behave much worse.
+The words "second kind" mean that the unknown also appears outside the integral. Equations of the first kind, such as $\int_a^b k(x, y) f(y) \, dy = g(x)$, behave much worse.
 
 ## Fredholm equations with a small kernel
 
@@ -20,7 +20,7 @@ Let $K$ be the integral operator $Kf(x) = \int_a^b k(x, y) f(y) \, dy$ on $C[a, 
 $$ \lVert K \rVert \le \max_{x} \int_a^b |k(x, y)| \, dy \le M (b - a) , \qquad M = \max |k| . $$
 The equation @eq:cmap-fredholm is $f - \lambda K f = g$, the equation @eq:cmap-linear with $T = \lambda K$. So by @prop:cmap-neumann it has exactly one solution when $|\lambda| \, \lVert K \rVert < 1$, and the solution is
 $$ f = \sum_{n = 0}^\infty \lambda^n K^n g = g + \lambda K g + \lambda^2 K^2 g + \cdots . $$
-Each term is an integral of $g$ against an iterated kernel, and the iterates $f_{n+1} = g + \lambda K f_n$ compute the partial sums.
+The iterates $f_{n+1} = g + \lambda K f_n$ compute the partial sums.
 
 ::: example ex:cmap-fredholm (A kernel of rank one)
 Take $k(x, y) = xy$ on $[0, 1]^2$ and $g = 1$, so the equation is $f(x) = 1 + \lambda \int_0^1 x y f(y) \, dy$. Here $\lVert K \rVert = \tfrac12$, so the contraction principle gives a solution for $|\lambda| < 2$. The equation says that $f(x) = 1 + \lambda c x$, with the number $c = \int_0^1 y f(y) \, dy$. Put this form into the definition of $c$:
@@ -28,13 +28,13 @@ $$ c = \int_0^1 y (1 + \lambda c y) \, dy = \tfrac12 + \tfrac{\lambda c}{3} , \q
 So for each $\lambda \ne 3$ there is exactly one solution, $f(x) = 1 + 3 \lambda x / \big( 2 (3 - \lambda) \big)$. The terms of the series are $K^n 1 = x/(2 \cdot 3^{n-1})$ for $n \ge 1$, so the Neumann series converges for $|\lambda| < 3$, beyond the range $|\lambda| < 2$ of the contraction principle.
 :::
 
-The example shows the limits of the method. The condition $|\lambda| \, \lVert K \rVert < 1$ is sufficient and not necessary, and for $|\lambda| > 3$ a solution exists while the series diverges. Fredholm found the solution for all $\lambda$ outside a discrete set by other means, and N7 treats his theory.
+So the condition $|\lambda| \, \lVert K \rVert < 1$ is sufficient and not necessary, and for $|\lambda| > 3$ a solution exists while the series diverges. Fredholm found the solution for all $\lambda$ outside a discrete set by other means, and N7 treats his theory.
 
 ## Volterra equations
 
 For a Volterra equation the method works for every $\lambda$. Let $V$ be the Volterra operator with the kernel $k$:
 $$ Vf(t) = \int_a^t k(t, s) f(s) \, ds . $$
-The norm of $\lambda V$ can be large. Its powers are small, since each application of $V$ adds a factor $t - a$ and a factor from the integral of a power.
+The norm of $\lambda V$ can be large, but its powers are small.
 
 ::: theorem thm:cmap-volterra (Volterra equations)
 Let $k$ be continuous on the triangle $\Delta$, with $M = \max_\Delta |k|$. Then $V$ is a bounded linear map of $C[a, b]$, and

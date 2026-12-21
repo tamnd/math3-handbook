@@ -1,12 +1,12 @@
 ---
 title: Phương trình tích phân
 source: content/N3-real-analysis/08-contractions/03-cmap-integral-equations.md
-source_hash: "65a2d353"
+source_hash: "0d774eed"
 translator: agent
 reviewed_by: ""
 ---
 
-Trong một phương trình tích phân, ẩn là một hàm, và nó xuất hiện dưới một dấu tích phân. Có hai dạng chuẩn. Ở dạng thứ nhất, tích phân chạy trên một đoạn cố định. Ở dạng thứ hai, cận trên của nó là biến số.
+Trong một phương trình tích phân, ẩn là một hàm xuất hiện dưới một dấu tích phân. Ở hai dạng chuẩn, tích phân chạy trên một đoạn cố định, hoặc có cận trên là biến số.
 
 ::: definition def:cmap-integral-equation (Phương trình tích phân loại hai)
 Cho $g \in C[a, b]$ và $\lambda \in \mathbb{R}$. Cho $k$ là một hàm liên tục trên hình vuông $[a, b]^2$. **Phương trình tích phân** Fredholm với ẩn $f \in C[a, b]$ là
@@ -16,7 +16,7 @@ $$ f(t) = g(t) + \lambda \int_a^t k(t, s) f(s) \, ds \qquad (a \le t \le b) . $$
 Hàm $k$ là [nhân]{.idx} của phương trình.
 :::
 
-Chữ “loại hai” có nghĩa là ẩn cũng xuất hiện bên ngoài tích phân. Trong một phương trình loại một, chẳng hạn $\int_a^b k(x, y) f(y) \, dy = g(x)$, ẩn không xuất hiện bên ngoài, và các phương trình này hành xử tệ hơn nhiều.
+Chữ “loại hai” có nghĩa là ẩn cũng xuất hiện bên ngoài tích phân. Các phương trình loại một, chẳng hạn $\int_a^b k(x, y) f(y) \, dy = g(x)$, hành xử tệ hơn nhiều.
 
 ## Phương trình Fredholm với nhân nhỏ
 
@@ -24,7 +24,7 @@ Cho $K$ là toán tử tích phân $Kf(x) = \int_a^b k(x, y) f(y) \, dy$ trên $
 $$ \lVert K \rVert \le \max_{x} \int_a^b |k(x, y)| \, dy \le M (b - a) , \qquad M = \max |k| . $$
 Phương trình @eq:cmap-fredholm là $f - \lambda K f = g$, tức là phương trình @eq:cmap-linear với $T = \lambda K$. Vậy theo @prop:cmap-neumann, nó có đúng một nghiệm khi $|\lambda| \, \lVert K \rVert < 1$, và nghiệm là
 $$ f = \sum_{n = 0}^\infty \lambda^n K^n g = g + \lambda K g + \lambda^2 K^2 g + \cdots . $$
-Mỗi số hạng là một tích phân của $g$ với một nhân lặp, và các bước lặp $f_{n+1} = g + \lambda K f_n$ tính các tổng riêng.
+Các bước lặp $f_{n+1} = g + \lambda K f_n$ tính các tổng riêng.
 
 ::: example ex:cmap-fredholm (Một nhân hạng một)
 Lấy $k(x, y) = xy$ trên $[0, 1]^2$ và $g = 1$, nên phương trình là $f(x) = 1 + \lambda \int_0^1 x y f(y) \, dy$. Ở đây $\lVert K \rVert = \tfrac12$, nên nguyên lý ánh xạ co cho một nghiệm khi $|\lambda| < 2$. Phương trình nói rằng $f(x) = 1 + \lambda c x$, với số $c = \int_0^1 y f(y) \, dy$. Thay dạng này vào định nghĩa của $c$:
@@ -32,13 +32,13 @@ $$ c = \int_0^1 y (1 + \lambda c y) \, dy = \tfrac12 + \tfrac{\lambda c}{3} , \q
 Vậy với mỗi $\lambda \ne 3$ có đúng một nghiệm, $f(x) = 1 + 3 \lambda x / \big( 2 (3 - \lambda) \big)$. Các số hạng của chuỗi là $K^n 1 = x/(2 \cdot 3^{n-1})$ với $n \ge 1$, nên chuỗi Neumann hội tụ khi $|\lambda| < 3$, vượt ra ngoài miền $|\lambda| < 2$ của nguyên lý ánh xạ co.
 :::
 
-Ví dụ cho thấy giới hạn của phương pháp. Điều kiện $|\lambda| \, \lVert K \rVert < 1$ là đủ chứ không cần, và với $|\lambda| > 3$ có nghiệm trong khi chuỗi phân kỳ. Fredholm tìm ra nghiệm với mọi $\lambda$ nằm ngoài một tập rời rạc bằng những cách khác, và N7 trình bày lý thuyết của ông.
+Vậy điều kiện $|\lambda| \, \lVert K \rVert < 1$ là đủ chứ không cần, và với $|\lambda| > 3$ có nghiệm trong khi chuỗi phân kỳ. Fredholm tìm ra nghiệm với mọi $\lambda$ nằm ngoài một tập rời rạc bằng những cách khác, và N7 trình bày lý thuyết của ông.
 
 ## Phương trình Volterra
 
 Với một phương trình Volterra, phương pháp dùng được với mọi $\lambda$. Cho $V$ là toán tử Volterra với nhân $k$:
 $$ Vf(t) = \int_a^t k(t, s) f(s) \, ds . $$
-Chuẩn của $\lambda V$ có thể lớn. Các lũy thừa của nó thì nhỏ, vì mỗi lần áp dụng $V$ thêm vào một thừa số $t - a$ và một thừa số từ tích phân của một lũy thừa.
+Chuẩn của $\lambda V$ có thể lớn, nhưng các lũy thừa của nó thì nhỏ.
 
 ::: theorem thm:cmap-volterra (Phương trình Volterra)
 Cho $k$ liên tục trên tam giác $\Delta$, với $M = \max_\Delta |k|$. Khi đó $V$ là một ánh xạ tuyến tính bị chặn của $C[a, b]$, và
