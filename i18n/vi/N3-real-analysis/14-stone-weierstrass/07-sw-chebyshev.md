@@ -1,7 +1,7 @@
 ---
 title: Xấp xỉ tốt nhất
 source: content/N3-real-analysis/14-stone-weierstrass/07-sw-chebyshev.md
-source_hash: "1b792c0e"
+source_hash: "c8de9c2e"
 translator: agent
 reviewed_by: ""
 ---
@@ -103,7 +103,7 @@ Cho $n \ge 1$. Mỗi đa thức bậc $n$ có hệ số cao nhất bằng $1$, $
 Viết $p = x^n - r$ với $r \in P_{n-1}$. Khi đó $\max |p| = \lVert x^n - r \rVert \ge E_{n-1}(x^n)$. Đa thức $r_0 = x^n - 2^{1-n} T_n$ thuộc $P_{n-1}$, vì các số hạng bậc cao nhất triệt tiêu nhau. Sai số $x^n - r_0 = 2^{1-n} T_n$ nhận các giá trị $\pm 2^{1-n}$ với dấu xen kẽ tại $n + 1 = (n - 1) + 2$ điểm $\cos(k\pi/n)$. Theo @thm:sw-equioscillation, $r_0$ là một xấp xỉ tốt nhất bậc $n - 1$, và $E_{n-1}(x^n) = 2^{1-n}$.
 :::
 
-Vậy $2^{1-n} T_n$ là đa thức bậc $n$ có hệ số cao nhất bằng $1$ nằm gần $0$ nhất trên $[-1, 1]$. Trong công thức sai số của phép nội suy đa thức tại các điểm $x_0, \dots, x_n$ có xuất hiện tích $(x - x_0) \cdots (x - x_n)$. Tích này có bậc $n + 1$ và hệ số cao nhất bằng $1$, và chuẩn của nó nhỏ nhất khi các $x_i$ là các nghiệm của $T_{n+1}$. Vì lý do này, phép nội suy tại các điểm đó cho kết quả gần với xấp xỉ tốt nhất, như bảng dưới đây cho thấy.
+Trong công thức sai số của phép nội suy đa thức tại các điểm $x_0, \dots, x_n$ có xuất hiện tích $(x - x_0) \cdots (x - x_n)$. Tích này có bậc $n + 1$ và hệ số cao nhất bằng $1$, và chuẩn của nó nhỏ nhất khi các $x_i$ là các nghiệm của $T_{n+1}$. Vì lý do này, phép nội suy tại các điểm đó cho kết quả gần với xấp xỉ tốt nhất, như bảng dưới đây cho thấy.
 
 ## Thuật toán Remez
 
@@ -156,8 +156,6 @@ Chương trình lưu $p$ bằng các hệ số của nó trong cơ sở $T_0, \d
 ::: figure fig:sw-remez-error {fig=n3-sw-remez-error width=0.85}
 Sai số $e^x - p_3^*(x)$ của xấp xỉ tốt nhất bậc $3$ của $e^x$ trên $[-1, 1]$, với $p_3^*(x) = 0.99458 + 0.99567x + 0.54297x^2 + 0.17953x^3$. Nó nhận các giá trị $\pm 0.0055284$ (các đường nét đứt) tại năm điểm $-1$, $-0.6822$, $0.0495$, $0.7317$ và $1$, với dấu xen kẽ.
 :::
-
-Trong bảng này, đa thức nội suy tại các nghiệm của $T_{n+1}$ không kém xấp xỉ tốt nhất quá $1.34$ lần, và nó không cần phép lặp nào. Trong thực tế, như vậy thường là đủ tốt.
 
 ::: check chk:sw-chebyshev
 1. Tìm xấp xỉ tốt nhất bậc $0$ của $x^2$ trên $[-1, 2]$, và các điểm dao động đều.

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/N3-real-analysis/14-stone-weierstrass/notes.md
-source_hash: "da4aa836"
+source_hash: "6e89d514"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Pafnuty Chebyshev mở đầu việc nghiên cứu xấp xỉ đều tốt nhấ
 
 ## Đi tiếp từ đây
 
-N5 Giải tích phức chứng minh định lý Runge: trên một tập compact có phần bù liên thông, mỗi hàm chỉnh hình gần tập đó là giới hạn đều của các đa thức theo $z$. N7 Giải tích hàm mô tả không gian đối ngẫu của $C(K)$ bằng các độ đo, và dùng nó cho các chứng minh tính trù mật theo kiểu de Branges. G1 Tôpô chứng minh định lý Stone-Weierstrass trên các không gian Hausdorff compact. N8 Giải tích Fourier chứng minh định lý Fejér, một dạng kiến thiết của @cor:sw-trigonometric. C1 Giải tích số dùng các điểm Chebyshev cho phép nội suy, và dùng chuỗi Chebyshev cùng thuật toán Remez để xấp xỉ các hàm trong số học dấu phẩy động.
+N7 Giải tích hàm mô tả không gian đối ngẫu của $C(K)$ bằng các độ đo, và dùng nó cho các chứng minh tính trù mật theo kiểu de Branges. C1 Giải tích số dùng các điểm Chebyshev cho phép nội suy, và dùng chuỗi Chebyshev cùng thuật toán Remez để xấp xỉ các hàm trong số học dấu phẩy động.
 
 ## Sách khác
 
