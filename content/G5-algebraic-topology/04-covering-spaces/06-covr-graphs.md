@@ -2,7 +2,7 @@
 title: Coverings of graphs
 ---
 
-A3 drew a Schreier graph for each subgroup of a free group and said that it is a covering space of a bouquet of circles. This section proves that claim. Then the classification gives the Nielsen-Schreier theorem for all subgroups, a test for membership in a subgroup, a count of the subgroups of a given index, and the braid groups.
+A3 drew a Schreier graph for each subgroup of a free group and said that it is a covering space of a bouquet of circles. This section proves that claim. Then the classification gives the Nielsen-Schreier theorem, a membership test, a count of subgroups and the braid groups.
 
 ## Schreier graphs are covering spaces
 
