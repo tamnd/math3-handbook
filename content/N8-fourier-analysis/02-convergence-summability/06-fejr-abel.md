@@ -11,7 +11,7 @@ $$ A_r f(\theta) = \sum_{n \in \mathbb{Z}} r^{|n|} \hat f(n) e^{in\theta} . $$ {
 
 Here the Fourier series is read as $\sum_{n \ge 0} a_n$ with $a_0 = \hat f(0)$ and $a_n = \hat f(n) e^{in\theta} + \hat f(-n) e^{-in\theta}$, whose partial sums are the $S_N f(\theta)$. Since $|\hat f(n)| \le \lVert f \rVert_1$, @eq:fejr-abel-mean converges absolutely for $r < 1$.
 
-For Grandi's series $1 - 1 + 1 - \dots$ the Abel mean is $\sum (-1)^n r^n = \frac{1}{1 + r}$, which tends to $\frac12$, the Cesàro sum. For $\sum (-1)^n n$ the Abel mean is $-\frac{r}{(1 + r)^2}$, with the limit $-\frac14$; this series has no Cesàro sum (@exr:fejr-abel-not-cesaro).
+For Grandi's series $1 - 1 + 1 - \dots$ the Abel mean is $\sum (-1)^n r^n = \frac{1}{1 + r}$, which tends to $\frac12$, the Cesàro sum.
 
 ## The Poisson kernel is a good kernel
 
@@ -71,7 +71,7 @@ $$ \sum_n a_n r^n - s = (1 - r)^2 \sum_n (n + 1) (\sigma_n - s) r^n . $$
 Let $\varepsilon > 0$ and choose $K$ with $|\sigma_n - s| < \varepsilon$ for $n > K$. The terms with $n > K$ contribute at most $\varepsilon (1 - r)^2 \sum (n + 1) r^n = \varepsilon$. The terms with $n \le K$ are a polynomial in $r$ times $(1 - r)^2$, which tends to $0$ as $r \to 1$.
 :::
 
-The series $\sum (-1)^n n$ shows that the converse fails. Conditions under which a summable series converges are called Tauberian, after Tauber's theorem of 1897 [@tauber1897] (@exr:fejr-tauber). The next algorithm computes both means, the Abel mean by Horner's rule.
+The converse fails (@exr:fejr-abel-not-cesaro). Conditions under which a summable series converges are called Tauberian, after Tauber's theorem of 1897 [@tauber1897] (@exr:fejr-tauber). @alg:fejr-means computes both means.
 
 ::: algorithm alg:fejr-means (Cesàro and Abel means)
 1. given the terms $a_0, \dots, a_{M-1}$ and a number $r \in [0, 1)$

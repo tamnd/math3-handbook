@@ -10,11 +10,9 @@ The series is Cesàro summable to $s$ if $\sigma_N \to s$. For an integrable $f$
 
 If $s_N \to s$, then $\sigma_N \to s$. Given $\varepsilon > 0$, choose $K$ with $|s_k - s| < \varepsilon$ for $k > K$. Then
 $$ |\sigma_N - s| \le \frac{1}{N + 1} \sum_{k=0}^{K} |s_k - s| + \varepsilon , $$
-and the first term tends to $0$. The converse fails: for Grandi's series $1 - 1 + 1 - \dots$ the partial sums are $1, 0, 1, 0, \dots$, and $\sigma_N \to \frac12$.
+and the first term tends to $0$. The converse fails (@exr:fejr-grandi).
 
 ## The Fejér kernel
-
-By @prop:fejr-dirichlet-formula, $\sigma_N f$ is a convolution, with the mean of the Dirichlet kernels as its kernel.
 
 ::: definition def:fejr-fejer-kernel (Fejér kernel)
 For $N \ge 0$ the **Fejér kernel** is
@@ -42,7 +40,7 @@ At $t = 0$, part 2 gives $\sum_n \big( 1 - \frac{|n|}{N + 1} \big) = (2N + 1) - 
 Part 4. Part 3 shows $F_N \ge 0$, and the mean is the coefficient of $e^{i0t}$ in part 2, which is $1$. By part 2 and the triangle inequality, $F_N(t) \le F_N(0) = N + 1$. By part 3, $\sin^2 \le 1$ in the numerator, and $|\sin \frac{t}{2}| \ge \frac{|t|}{\pi}$ for $|t| \le \pi$, which gives the second bound.
 :::
 
-@fig:fejr-fejer compares the two kernels. The side waves of $F_N$ are positive and tend to $0$.
+@fig:fejr-fejer compares the two kernels.
 
 ::: figure fig:fejr-fejer {fig=n8-fejr-fejer width=0.95}
 The Dirichlet kernel $D_N$ (thin) and the Fejér kernel $F_N$ (thick) for (a) $N = 5$ and (b) $N = 10$. The peaks are $2N + 1$ and $N + 1$. The Fejér kernel is positive, and away from $0$ it is small.
@@ -80,7 +78,7 @@ N7 Section 5.2 proved part 1 by the Banach-Steinhaus theorem. The maps $\sigma_N
 
 ## Lebesgue points
 
-By part 4 of @prop:fejr-fejer-formula, $F_N$ is at most $N + 1$ and decays like $t^{-2}$, the shape of the kernels in N6. This gives convergence at Lebesgue points. Extend $f$ from $[-\pi, \pi)$ to a periodic function on $\mathbb{R}$, which is locally integrable; a point $\theta$ is a Lebesgue point of $f$ if it is one of this extension in the sense of @def:ldiff-lebesgue-point.
+By part 4 of @prop:fejr-fejer-formula, $F_N$ is at most $N + 1$ and decays like $t^{-2}$, the shape of the kernels in N6. Extend $f$ from $[-\pi, \pi)$ to a periodic function on $\mathbb{R}$, which is locally integrable; a point $\theta$ is a Lebesgue point of $f$ if it is one of this extension in the sense of @def:ldiff-lebesgue-point.
 
 ::: corollary cor:fejr-lebesgue-points (Convergence at Lebesgue points)
 Let $f \in L^1(\mathbb{T})$. At every Lebesgue point $\theta$ of $f$, $\sigma_N f(\theta) \to f(\theta)$. So $\sigma_N f \to f$ almost everywhere.
@@ -101,7 +99,7 @@ So $\limsup_N |\sigma_N f(\theta) - f(\theta)| \le (\frac{1}{\pi} + 4\pi) \varep
 :::
 
 ::: remark rem:fejr-maximal (The maximal Fejér mean)
-The same splitting, with $|f(\theta - t)|$ in place of $|f(\theta - t) - f(\theta)|$, gives $\sup_N |\sigma_N f(\theta)| \le (\frac{1}{\pi} + 4\pi) \, Mg(\theta)$ for $|\theta| \le \pi$, where $Mg$ is the maximal function of N6 for $g$, the periodic $f$ times the indicator of $[-2\pi, 2\pi]$. With @thm:ldiff-maximal-inequality, the scheme of N6 proves the corollary without Lebesgue points.
+The same splitting with $|f|$ bounds $\sup_N |\sigma_N f|$ by a multiple of the maximal function of N6, so with @thm:ldiff-maximal-inequality the scheme of N6 proves the corollary without Lebesgue points.
 :::
 
 ::: check chk:fejr-fejer

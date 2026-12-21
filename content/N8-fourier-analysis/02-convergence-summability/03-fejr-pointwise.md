@@ -2,7 +2,7 @@
 title: Convergence at a point
 ---
 
-This section shows that $S_N f(\theta)$ depends only on $f$ near $\theta$, and gives two conditions near $\theta$ for convergence. All rest on the Riemann-Lebesgue lemma of Chapter 1: $\hat g(n) \to 0$ as $|n| \to \infty$ for integrable $g$. With $\hat g(\pm n)$ it gives $\int_{-\pi}^{\pi} g(t) \sin Nt \, dt \to 0$ and $\int_{-\pi}^{\pi} g(t) \cos Nt \, dt \to 0$ as $N \to \infty$.
+The results of this section rest on the Riemann-Lebesgue lemma of Chapter 1: $\hat g(n) \to 0$ as $|n| \to \infty$ for integrable $g$. With $\hat g(\pm n)$ it gives $\int_{-\pi}^{\pi} g(t) \sin Nt \, dt \to 0$ and $\int_{-\pi}^{\pi} g(t) \cos Nt \, dt \to 0$ as $N \to \infty$.
 
 ## Localization
 
@@ -24,7 +24,7 @@ $$ S_N f(\theta) - S_N g(\theta) = \frac{1}{2\pi} \int_{-\pi}^{\pi} h(\theta - t
 since $h(\theta - t) = 0$ for $|t| < \delta$. Part 1, applied to $t \mapsto h(\theta - t)$, shows that this tends to $0$.
 :::
 
-Part 2 is the **Riemann localization principle** [@riemann1867]. Each $\hat f(n)$ depends on all the values of $f$, but whether the series converges at $\theta$, and to what, depends only on $f$ near $\theta$. @fig:fejr-localization shows it for the square wave $w$ and the function $g$ that is $1$ on $(\frac{\pi}{4}, \frac{3\pi}{4})$ and $0$ elsewhere.
+Part 2 is the **Riemann localization principle** [@riemann1867]. @fig:fejr-localization shows it for the square wave $w$ and the function $g$ that is $1$ on $(\frac{\pi}{4}, \frac{3\pi}{4})$ and $0$ elsewhere.
 
 ::: figure fig:fejr-localization {fig=n8-fejr-localization width=0.95}
 (a) The square wave $w$ and the function $g$ equal to $1$ on $(\frac{\pi}{4}, \frac{3\pi}{4})$, with $S_{20} w$ and $S_{20} g$. Near $\frac{\pi}{2}$ the two functions agree. (b) The difference $S_N w - S_N g$ for $N = 20$ and $N = 80$. Near $\frac{\pi}{2}$ it tends to $0$; away from the jumps it tends to $w - g$.
@@ -57,7 +57,7 @@ The sawtooth $v(\theta) = \theta$ on $(-\pi, \pi)$ is Lipschitz with $K = 1$ at 
 
 ## The test of Dirichlet and Jordan
 
-A function of bounded variation can be far from Lipschitz, and Dini's test may fail for it. The second test asks for bounded variation near $\theta$ instead. Its proof needs a bound on the integrals of $D_N$ over intervals.
+The second test asks for bounded variation near $\theta$ instead. Its proof needs a bound on the integrals of $D_N$ over intervals.
 
 ::: lemma lem:fejr-dirichlet-integrals (Integrals of the Dirichlet kernel are bounded)
 The number $M = \sup \big\{ \big| \int_a^b D_N(t) \, dt \big| : N \ge 0, \ 0 \le a \le b \le \pi \big\}$ is finite.
@@ -89,7 +89,7 @@ with $M$ from @lem:fejr-dirichlet-integrals.
 Step 3: the limit. Let $\varepsilon > 0$. By Step 1 there is $\delta \in (0, \eta]$ with $\psi_1(\delta) \le \varepsilon$ and $\psi_2(\delta) \le \varepsilon$. Step 2, applied to $\psi_1$ and to $\psi_2$ on $[0, \delta]$, gives $\big| \frac{1}{2\pi} \int_0^\delta \varphi D_N \big| \le \frac{\varepsilon M}{\pi}$. Extend $\varphi$ to $[-\pi, 0)$ by $0$. Part 1 of @prop:fejr-localization gives $\int_\delta^\pi \varphi D_N \to 0$. So by @eq:fejr-symmetric, $\limsup_N |S_N f(\theta) - c| \le \frac{\varepsilon M}{\pi}$ for every $\varepsilon > 0$.
 :::
 
-This is the **Dirichlet-Jordan test**. Dirichlet proved it in 1829 for functions with finitely many maxima, minima and jumps [@dirichlet1829], and Jordan extended it to bounded variation in 1881, when he introduced the notion [@jordan1881]. For a complex valued $f$, apply it to the real and imaginary parts. A function of bounded variation on $[-\pi, \pi]$, like the square wave, has a Fourier series that converges everywhere to the mean of the one-sided limits.
+This is the **Dirichlet-Jordan test**. Dirichlet proved it in 1829 for functions with finitely many maxima, minima and jumps [@dirichlet1829], and Jordan extended it to bounded variation in 1881, when he introduced the notion [@jordan1881]. For a complex valued $f$, apply it to the real and imaginary parts.
 
 ::: check chk:fejr-pointwise
 1. Let $f = 0$ on $(-1, 1)$, extended in any integrable way to the circle. What is $\lim_N S_N f(0)$?

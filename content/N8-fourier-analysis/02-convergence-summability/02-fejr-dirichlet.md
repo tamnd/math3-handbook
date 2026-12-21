@@ -18,18 +18,12 @@ Let $f$ be integrable on the circle and $N \ge 0$.
 :::
 
 ::: proof
-Part 1. Put the integral for $\hat f(n)$ into the finite sum:
-$$ S_N f(\theta) = \sum_{n=-N}^{N} \frac{1}{2\pi} \int_{-\pi}^{\pi} f(s) e^{in(\theta - s)} \, ds = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(s) D_N(\theta - s) \, ds . $$
-Then put $t = \theta - s$ and use the period $2\pi$.
-
-Part 2. For $t \notin 2\pi\mathbb{Z}$ the geometric sum gives
-$$ D_N(t) = e^{-iNt} \, \frac{e^{i(2N+1)t} - 1}{e^{it} - 1} = \frac{e^{i(N + \frac12)t} - e^{-i(N + \frac12)t}}{e^{it/2} - e^{-it/2}} = \frac{\sin \big( (N + \frac12) t \big)}{\sin \frac{t}{2}} . $$
-At $t = 2\pi k$ all $2N + 1$ terms are $1$.
+Parts 1 and 2 are the formula $S_N f = D_N * f$ of Chapter 1 and @eq:baire-dirichlet-kernel.
 
 Part 3. The terms for $\pm n$ add up to $2 \cos nt$, whose mean is $0$.
 :::
 
-@fig:fejr-dirichlet shows $D_5$ and $D_{10}$. The peak at $0$ has the height $2N + 1$, between the zeros $\pm \frac{2\pi}{2N + 1}$. Outside it the kernel oscillates between the envelopes $\pm 1 / \sin \frac{t}{2}$, and these side waves do not shrink as $N$ grows.
+@fig:fejr-dirichlet shows $D_5$ and $D_{10}$, and @alg:fejr-kernels computes the kernels.
 
 ::: figure fig:fejr-dirichlet {fig=n8-fejr-dirichlet width=0.95}
 The Dirichlet kernels $D_5$ and $D_{10}$ on $[-\pi, \pi]$, with the peaks $11$ and $21$ at $0$ and the envelope $\pm 1/\sin \frac{t}{2}$ (dashed). Both have mean $1$, and both take negative values.
@@ -84,14 +78,12 @@ Let $a = 1/(N + \frac12)$. On $[0, a]$ the integrand is at most $N + \frac12$, s
 @alg:omap-lebesgue of N7, repeated in the package, gives $L_{10} = 2.2234$ and $L_{100} = 3.1388$. The difference $L_N - \frac{4}{\pi^2} \log N$ is close to $1.27$ at $N = 100$ and $N = 1000$, so $\frac{4}{\pi^2}$ is the right constant (@fig:fejr-lebesgue).
 
 ::: figure fig:fejr-lebesgue {fig=n8-fejr-lebesgue width=0.95}
-The Lebesgue constants $L_N$ for $N = 1, \dots, 100$ (dots) against $\frac{4}{\pi^2} \log N$ and $\frac{4}{\pi^2} \log N + 1.27$ (curves). At $N = 10$, $L_{10} = 2.2234$, and at $N = 100$, $L_{100} = 3.1388$.
+The Lebesgue constants $L_N$ for $N = 1, \dots, 100$ (dots) against $\frac{4}{\pi^2} \log N$ and $\frac{4}{\pi^2} \log N + 1.27$ (curves).
 :::
 
 ## Why the Dirichlet kernel fails
 
-Since $L_N \to \infty$, the uniform boundedness principle gives a continuous function whose partial sums are unbounded at $0$. This is the proof of @cor:baire-fourier-divergence.
-
-Section 2.4 shows that three properties force convergence: mean $1$, a common bound for the means of $|K_N|$, and mass that leaves each set $\delta \le |t| \le \pi$. The Dirichlet kernel has the first only. When $S_N f(\theta)$ converges, the waves of $D_N$ cancel against a function that varies little, as Section 2.3 shows.
+Section 2.4 shows that three properties force convergence: mean $1$, a common bound for the means of $|K_N|$, and mass that leaves each set $\delta \le |t| \le \pi$. The Dirichlet kernel has the first only.
 
 ::: check chk:fejr-dirichlet
 1. Write $D_1(t) = 1 + 2 \cos t$ and find its zeros in $[-\pi, \pi]$. Check them against the zeros $\frac{2\pi j}{2N + 1}$ of the closed form.

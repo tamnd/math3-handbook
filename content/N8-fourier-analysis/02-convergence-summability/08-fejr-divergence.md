@@ -2,7 +2,7 @@
 title: Divergence
 ---
 
-N3 showed by Baire's theorem that some continuous function has a series divergent at $0$ (@cor:baire-fourier-divergence). This section builds one by hand. It follows Fejér [@fejer1910]; the first example was du Bois-Reymond's [@duboisreymond1876].
+This section builds by hand a continuous function whose series diverges at $0$. It follows Fejér [@fejer1910]; the first example was du Bois-Reymond's [@duboisreymond1876].
 
 We add blocks that are small in the sup norm but have large partial sums at $0$. Each block is built from
 $$ Q_n(\theta) = \sum_{k=1}^{n} \frac{\sin k\theta}{k} , $$
@@ -59,18 +59,16 @@ $$ S_{m_q} f(0) = \frac{1}{q^2} \sum_{k=1}^{n_q} \frac1k \ge \frac{\log (n_q + 1
 
 ## The partial sums as operators
 
-In the language of N7 Chapter 5, $S_N$ has the norm $L_N$ on $C(\mathbb{T})$, by @prop:baire-lebesgue-constants and a translation. On $L^1(\mathbb{T})$ it has the same norm: $\lVert D_N * f \rVert_1 \le L_N \lVert f \rVert_1$ by Tonelli's theorem, and $S_N F_M = \sigma_M D_N \to D_N$ uniformly as $M \to \infty$, with $\lVert F_M \rVert_1 = 1$. Since $L_N \to \infty$, the Banach-Steinhaus theorem (@thm:omap-banach-steinhaus) gives an $f \in L^1(\mathbb{T})$ whose partial sums do not converge in $L^1$. In $L^2$ they always converge: $S_N f$ is the orthogonal projection of $f$ on the span of $e^{in\theta}$ with $|n| \le N$, and the system is complete (@thm:hilb-trig-complete). For $1 < p < \infty$ they converge in $L^p$ too, a consequence of M. Riesz's theorem, which Chapter 6 states.
+On $L^1(\mathbb{T})$, as on $C(\mathbb{T})$, $S_N$ has the norm $L_N$: $\lVert D_N * f \rVert_1 \le L_N \lVert f \rVert_1$ by Tonelli's theorem, and $S_N F_M = \sigma_M D_N \to D_N$ uniformly as $M \to \infty$, with $\lVert F_M \rVert_1 = 1$. Since $L_N \to \infty$, the Banach-Steinhaus theorem (@thm:omap-banach-steinhaus) gives an $f \in L^1(\mathbb{T})$ whose partial sums do not converge in $L^1$. In $L^2$ they always converge: $S_N f$ is the orthogonal projection of $f$ on the span of $e^{in\theta}$ with $|n| \le N$, and the system is complete (@thm:hilb-trig-complete). For $1 < p < \infty$ they converge in $L^p$ too, a consequence of M. Riesz's theorem, which Chapter 6 states.
 
 ## Almost everywhere
-
-Two results, stated without proof, bound what can be said at points.
 
 ::: remark rem:fejr-kolmogorov (Kolmogorov's example, stated)
 There is an $f \in L^1(\mathbb{T})$ whose Fourier series diverges at almost every point. Andrey Kolmogorov found it in 1923, while still a student [@kolmogorov1923], and in 1926 he improved it to a series that diverges at every point. Katznelson's book gives a proof [@katznelson2004, Chapter II].
 :::
 
 ::: remark rem:fejr-carleson (Carleson's theorem, stated)
-If $f \in L^2(\mathbb{T})$, then $S_N f \to f$ almost everywhere. This was Lusin's problem, and Lennart Carleson solved it in 1966 [@carleson1966]. In particular the Fourier series of every continuous function converges almost everywhere. So the set where the series of the function of @thm:fejr-divergent diverges has measure $0$.
+If $f \in L^2(\mathbb{T})$, then $S_N f \to f$ almost everywhere. This was Lusin's problem, and Lennart Carleson solved it in 1966 [@carleson1966]. In particular the Fourier series of every continuous function converges almost everywhere.
 :::
 
 ::: check chk:fejr-divergence

@@ -16,18 +16,16 @@ The sawtooth $v$ is $v(\theta) = \theta$ on $(-\pi, \pi)$, extended with period 
 $$ S_N v(\theta) = 2 \sum_{k=1}^{N} (-1)^{k+1} \frac{\sin k\theta}{k} = 2 \Big( \sin\theta - \frac{\sin 2\theta}{2} + \frac{\sin 3\theta}{3} - \cdots \Big) . $$ {#eq:fejr-sawtooth-sum}
 At the jump $\theta = \pi$ the sum is $0$ again, the mean of $\pi$ and $-\pi$.
 
-Both waves suggest a rule: the series converges to $f(\theta)$ where $f$ is continuous, and to the mean of the two sides at a jump. Section 2.3 proves this rule for all functions of bounded variation. Near a jump the convergence is not uniform: the overshoot of @fig:fejr-opening stays near $9$ percent of the jump for all $N$ (Section 2.7).
+Both waves suggest a rule: the series converges to $f(\theta)$ where $f$ is continuous, and to the mean of the two sides at a jump. Section 2.3 proves this rule for all functions of bounded variation.
 
 ## Continuity is not enough
 
-Dirichlet proved convergence in 1829 for functions with finitely many jumps, maxima and minima [@dirichlet1829], and for decades it was open whether every continuous function has a convergent Fourier series. N3 showed that it does not. By @cor:baire-fourier-divergence, the continuous functions whose partial sums at $0$ are unbounded form a residual set of $C(\mathbb{T})$. The proof by Baire's theorem shows that such functions exist, and even that they are typical, but it names none of them. Du Bois-Reymond found the first example in 1876 [@duboisreymond1876]. Section 2.8 builds one by hand, following a simpler construction of Fejér.
+For decades it was open whether every continuous function has a convergent Fourier series. N3 showed that it does not. By @cor:baire-fourier-divergence, the continuous functions whose partial sums at $0$ are unbounded form a residual set of $C(\mathbb{T})$. The proof by Baire's theorem shows that such functions exist, and even that they are typical, but it names none of them. Du Bois-Reymond found the first example in 1876 [@duboisreymond1876]. Section 2.8 builds one by hand, following a simpler construction of Fejér.
 
 So convergence must come from more than continuity. Two ways out are studied here.
 
 1. Ask for more of $f$ near the point: a Hölder condition (Dini's test of Section 2.3), or bounded variation (the Dirichlet-Jordan test).
 2. Ask less of the series: replace $S_N f$ by an average of $S_0 f, \dots, S_N f$ (Section 2.5), or by the sum $\sum_n r^{|n|} \hat f(n) e^{in\theta}$ with $r \to 1$ (Section 2.6). These averages converge for every continuous $f$.
-
-Both ways rest on the formula $S_N f = D_N * f$ of Section 2.2 and on the good kernels of Section 2.4.
 
 ::: check chk:fejr-examples
 1. Put $\theta = \frac{\pi}{2}$ in @eq:fejr-square-sum. Which series do you get, and what should its sum be if the rule above holds?

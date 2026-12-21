@@ -2,7 +2,7 @@
 title: The Gibbs phenomenon
 ---
 
-The Fourier series of the square wave $w$ converges at every point (@thm:fejr-jordan), but near the jump at $0$ the partial sums overshoot $1$, as @fig:fejr-opening shows. The peak moves towards the jump and tends to a value of the sine integral
+Near the jump at $0$ the partial sums of the square wave $w$ overshoot $1$ (@fig:fejr-opening). The peak moves towards the jump and tends to a value of the sine integral
 $$ \operatorname{Si}(x) = \int_0^x \frac{\sin u}{u} \, du . $$
 Since $\operatorname{Si}' (x) = \frac{\sin x}{x}$, $\operatorname{Si}$ increases on $[0, \pi]$, decreases on $[\pi, 2\pi]$, and so on; its largest value on $[0, \infty)$ is $\operatorname{Si}(\pi) = 1.85194$, and $\operatorname{Si}(x) \to \frac{\pi}{2}$ as $x \to \infty$. Since $\hat w(n) = 0$ for even $n$, $S_{2m} w = S_{2m-1} w$, so we take $N = 2m - 1$.
 

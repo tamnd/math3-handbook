@@ -2,7 +2,7 @@
 title: Good kernels
 ---
 
-What must a kernel do so that its convolutions with $f$ converge to $f$? Three properties are enough.
+Three properties make the convolutions with $f$ converge to $f$.
 
 ::: definition def:fejr-good-kernel (Approximate identity)
 A sequence $(K_n)_{n \ge 0}$ of integrable functions on the circle is an **approximate identity**, or a sequence of **good kernels**, if
@@ -14,7 +14,7 @@ A sequence $(K_n)_{n \ge 0}$ of integrable functions on the circle is an **appro
 The same words apply to a family $(K_r)_{0 \le r < 1}$, with $r \to 1$ in place of $n \to \infty$.
 :::
 
-If every $K_n \ge 0$, property 2 follows from property 1 with $A = 1$. The Dirichlet kernels fail properties 2 and 3.
+If every $K_n \ge 0$, property 2 follows from property 1 with $A = 1$.
 
 N5 Section 8.3 met such a family, the Poisson kernels $P_r$ (@prop:harm-kernel-properties), and Section 8.4 promised that the pattern returns for Fourier series. N6 proved it on $\mathbb{R}^n$ for dilations (@prop:ldiff-approximate-identity). The next theorem is the form on the circle.
 
@@ -50,7 +50,7 @@ $$ K_n * f(\theta) - c = \frac{1}{2\pi} \int_0^\pi K_n(t) \varphi(t) \, dt , \qq
 with $\varphi(t) = f(\theta + t) + f(\theta - t) - 2c$. Now $\varphi(t) \to 0$ as $t \to 0+$ and $|\varphi| \le 4 \lVert f \rVert_\infty$, and the argument of part 1 applies.
 :::
 
-@fig:fejr-good-kernel shows good kernels from N3. Landau's kernels of @eq:sw-landau use $1 - t^2$ on $[-1, 1]$; on the circle $\cos^2 \frac{t}{2}$ takes its place.
+On the circle $\cos^2 \frac{t}{2}$ takes the place of the $1 - t^2$ of Landau's kernels (@eq:sw-landau, @fig:fejr-good-kernel).
 
 ::: example ex:fejr-landau-kernel (Landau's kernels on the circle)
 Let $V_n(t) = \kappa_n \cos^{2n} \frac{t}{2}$, with $\kappa_n > 0$ chosen so that $V_n$ has mean $1$. In the integral for the mean, put $s = \sin \frac{t}{2}$. Then $dt = 2 \, ds / \sqrt{1 - s^2} \ge 2 \, ds$, so with $c_n$ from @eq:sw-landau,
