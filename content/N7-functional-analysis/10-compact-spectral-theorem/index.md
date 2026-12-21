@@ -8,8 +8,6 @@ A symmetric matrix has an orthonormal basis of eigenvectors, and in this basis i
 The first four modes $\sin(n \pi x)$ of the string on $[0, 1]$, for $n = 1, 2, 3, 4$. The mode $n$ has $n - 1$ zeros inside the interval, and the string is fixed at $0$ and $1$.
 :::
 
-The eigenvalues are maxima of minima of the quotient $\langle x, T x \rangle / \lVert x \rVert^2$, so a test function gives a bound. Functions of the operator are defined term by term. A continuous kernel of positive type is the sum of its eigenfunction series, and sums such as $\sum 1/n^2$ come out of $K$.
-
 ## Goals
 
 After this chapter you can:

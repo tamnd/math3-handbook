@@ -22,7 +22,7 @@ So each test vector gives a lower bound for $\mu_1^+$. For $K$ take $f(x) = x (1
 $$ K f(x) = \frac{x - 2 x^3 + x^4}{12} , \qquad \langle f, f \rangle = \frac{1}{30} , \qquad \langle f, K f \rangle = \frac{17}{5040} . $$
 Thus $R_K(f) = 17/168 = 0.1011905$, while $\mu_1 = 1/\pi^2 = 0.1013212$. The bound is low by $0.13$ percent, since $f$ lies close to the eigenvector $e_1 = \sqrt2 \sin(\pi x)$: the other eigenvectors carry less than $0.15$ percent of $\lVert f \rVert^2$. @fig:cst-rayleigh compares the two functions.
 
-::: figure fig:cst-rayleigh {fig=n7-cst-rayleigh width=0.7}
+::: figure fig:cst-rayleigh {fig=n7-cst-rayleigh width=0.6}
 The test function $4 x (1 - x)$ (solid) and the first eigenfunction $\sin(\pi x)$ of $K$ (dashed), scaled to agree at $x = \frac12$. The two curves differ by at most $0.06$, and $4 x (1 - x)$ lies above $\sin(\pi x)$.
 :::
 
@@ -73,7 +73,7 @@ For $K$ the program uses the polynomials $\varphi_j = x^j (1 - x)$, $j = 1, \dot
 | 3 | 0.010800077 | 0.011257909 |
 | 4 | 0.005806609 | 0.006332574 |
 
-Each $\rho_j$ is below $\mu_j$. The first bound is correct to seven digits, and the bounds get worse as $j$ grows, since polynomials of low degree cannot follow the zeros of $\sin(j \pi x)$.
+Each $\rho_j$ is below $\mu_j$. The first bound is correct to six digits (error $5 \cdot 10^{-8}$), and the bounds get worse as $j$ grows, since polynomials of low degree cannot follow the zeros of $\sin(j \pi x)$.
 
 The eigenvalues of $C$ come from Jacobi's method. Each plane rotation $J$ puts a zero in the place $(p, q)$ of $J^{\mathsf T} B J$, and it lowers the sum of the squares of the entries off the diagonal by $2 b_{pq}^2$.
 

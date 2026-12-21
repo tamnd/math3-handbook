@@ -29,7 +29,7 @@ This is the **Hilbert-Schmidt theorem**. It is the Fredholm alternative of Chapt
 
 For $K$ and $g(x) = x$ the solution has a closed form. If $f - \lambda K f = x$, then $f = x + \lambda K f$ is continuous, so $-f'' = \lambda f$ with $f(0) = 0$ and $f(1) = 1$. So $f = \sin(\sqrt\lambda \, x)/\sin\sqrt\lambda$ when $\sin\sqrt\lambda \ne 0$. On the other side, $\langle e_n, x \rangle = \sqrt2 (-1)^{n+1}/(n \pi)$, and @eq:cst-solution gives
 $$ \frac{\sin(\sqrt\lambda \, x)}{\sin\sqrt\lambda} = x + \sum_{n=1}^{\infty} \frac{2 \lambda (-1)^{n+1} \sin(n \pi x)}{n \pi (n^2 \pi^2 - \lambda)} . $$
-For $\lambda = 1$ and $x = \frac12$ the left side is $0.569747$, and the partial sum with $7$ terms is $0.569689$. At $\lambda = n^2 \pi^2$ the coefficient $\langle e_n, x \rangle$ is not $0$, so there is no solution, and indeed $\sin\sqrt\lambda = 0$ there.
+At $\lambda = n^2 \pi^2$ the coefficient $\langle e_n, x \rangle$ is not $0$, so there is no solution, and indeed $\sin\sqrt\lambda = 0$ there.
 
 ## Weyl's law for the string
 
@@ -43,15 +43,15 @@ For $t \ge 0$, $N(t) = \lfloor \sqrt{t} / \pi \rfloor$. In particular $N(t) / \s
 The eigenvalues are $n^2 \pi^2$ for $n \ge 1$, and $n^2 \pi^2 \le t$ exactly when $n \le \sqrt{t}/\pi$. Then $\sqrt t/\pi - 1 < N(t) \le \sqrt t/\pi$.
 :::
 
-@fig:cst-weyl shows the counting function as a staircase under the line $\sqrt t/\pi$. For a string of length $L$, $N(t) \sim L \sqrt t / \pi$, so the eigenvalues hear the length.
+@fig:cst-weyl shows the counting function as a staircase under the line $\sqrt t/\pi$.
 
-::: figure fig:cst-weyl {fig=n7-cst-weyl width=0.75}
+::: figure fig:cst-weyl {fig=n7-cst-weyl width=0.6}
 The counting function $N(t)$ of the eigenvalues of the string for $0 \le t \le 400$ (staircase), with a step at each $n^2 \pi^2$, against the curve $\sqrt{t}/\pi$ (dashed). The staircase stays less than $1$ below the curve.
 :::
 
 Weyl proved the same law for a membrane. Let $\Omega$ be a bounded domain in the plane with area $|\Omega|$, and let $N(t)$ count the eigenvalues $\lambda \le t$ of $-\Delta u = \lambda u$ with $u = 0$ on the boundary. Then
 $$ N(t) \sim \frac{|\Omega|}{4 \pi} \, t \quad \text{as } t \to \infty . $$ {#eq:cst-weyl}
-We state it without proof (@weyl1912). The inverse of $-\Delta$ is again a compact self-adjoint integral operator, and Weyl compared $\Omega$ with unions of small squares by the min-max principle of Section 10.3. @exr:cst-weyl-square checks the law on a square.
+We state it without proof [@weyl1912]. The inverse of $-\Delta$ is again a compact self-adjoint integral operator, and Weyl compared $\Omega$ with unions of small squares by the min-max principle of Section 10.3. @exr:cst-weyl-square checks the law on a square.
 
 ::: check chk:cst-integral-equations
 1. For which $\lambda$ does $f - \lambda K f = \sin(2 \pi x)$ have a solution? Find it.

@@ -94,7 +94,7 @@ Let $T \in B(H)$ be compact and self-adjoint, with $H$ separable.
 
 1. Show that $x \mapsto \langle x, T x \rangle$ attains its supremum on the closed unit ball. Use @prop:fred-weak-to-norm and the weak sequential compactness of the ball (Chapter 7).
 2. If the supremum is positive, show that it is attained at a unit vector, and that this vector is an eigenvector.
-3. Deduce that a compact self-adjoint operator with no eigenvalue other than $0$ is $0$. Show that the operator $M f(x) = x f(x)$ on $L^2[0, 1]$ is self-adjoint, not $0$, and has no eigenvalue, so compactness cannot be dropped.
+3. Deduce that a compact self-adjoint operator with no eigenvalue other than $0$ is $0$. The operator $M f(x) = x f(x)$ on $L^2[0, 1]$ is self-adjoint (@sec:sptr-self-adjoint) and has no eigenvalue (@ex:sptr-multiplication-no-eigenvalue). Show that $\sup \{ \langle f, M f \rangle : \lVert f \rVert \le 1 \} = 1$ is not attained, so part 1 fails for $M$.
 :::
 
 ::: exercise exr:cst-trace-basis {level=3}

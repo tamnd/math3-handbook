@@ -6,8 +6,8 @@ For $K$ the series @eq:cst-kernel-expansion reads
 $$ \min(x, y) - x y = \sum_{n=1}^{\infty} \frac{2 \sin(n \pi x) \sin(n \pi y)}{n^2 \pi^2} . $$
 On the diagonal $y = x$ the left side is $x (1 - x)$, with the integral $\frac16$, and the right side has the integral $\sum_n 1/(n^2 \pi^2)$. Agreement on the diagonal would give $\sum_n 1/n^2 = \pi^2/6$. But @eq:cst-kernel-expansion holds in $L^2([0, 1]^2)$, and the diagonal has measure $0$. @fig:cst-mercer shows that the partial sums do tend to $x (1 - x)$ there, and Mercer's theorem proves it.
 
-::: figure fig:cst-mercer {fig=n7-cst-mercer width=0.75}
-The partial sums $\sum_{n \le N} 2 \sin^2(n \pi x)/(n^2 \pi^2)$ on $[0, 1]$ for $N = 1, 2, 4, 8$ (thin), below the function $x (1 - x)$ (thick). Each added term is $\ge 0$, so the partial sums increase with $N$. For $N = 8$ the gap is at most $0.017$.
+::: figure fig:cst-mercer {fig=n7-cst-mercer width=0.6}
+The partial sums $\sum_{n \le N} 2 \sin^2(n \pi x)/(n^2 \pi^2)$ on $[0, 1]$ for $N = 1, 2, 4, 8$ (thin), below the function $x (1 - x)$ (thick). Each added term is $\ge 0$, so the partial sums increase with $N$. For $N = 8$ the gap is about $0.016$.
 :::
 
 ## Positive kernels
@@ -69,7 +69,7 @@ $$ V V^* y = \sum_n s_n^2 \, \langle \tilde e_n, y \rangle \, \tilde e_n . $$
 This is the expansion @eq:cst-expansion of $V V^*$, and the $\tilde e_n$ are its eigenfunctions with the eigenvalues $s_n^2$. The kernel $\min(x, y)$ is a Mercer kernel by @eq:cst-gram-kernels, so @thm:cst-mercer gives the uniform expansion, and @eq:cst-trace gives the trace $\int_0^1 x \, dx = \frac12$.
 :::
 
-The trace gives $\sum_n 1/((n - \frac12)^2 \pi^2) = \frac12$, which is the sum $\sum_n 1/(2n - 1)^2 = \pi^2/8$ of Section 10.5 again. The eigenvalues of $V^* V$ and $V V^*$ agree, but their eigenfunctions differ: cosines for $V^* V$, sines for $V V^*$.
+The eigenvalues of $V^* V$ and $V V^*$ agree, but their eigenfunctions differ: cosines for $V^* V$, sines for $V V^*$.
 
 ## Trace class operators
 
@@ -79,7 +79,7 @@ The operators of Mercer's theorem have $\sum_n s_n < \infty$. This class has a n
 A compact operator $T \colon H_1 \to H_2$ between Hilbert spaces is a **trace class operator** if $\sum_n s_n(T) < \infty$. If $T \in B(H)$ is positive and of trace class, its trace is $\operatorname{tr} T = \sum_n \mu_n$.
 :::
 
-A trace class operator is a Hilbert-Schmidt operator, since $\sum_n s_n^2 \le s_1 \sum_n s_n$. By @thm:cst-mercer each Mercer kernel gives a trace class operator, whose trace is the integral of the diagonal, such as $\operatorname{tr} K = \frac16$. @exr:cst-trace-basis computes the trace of a positive operator in any complete orthonormal system.
+Between separable spaces, a trace class operator is a Hilbert-Schmidt operator, since $\sum_n s_n^2 \le s_1 \sum_n s_n$. By @thm:cst-mercer each Mercer kernel gives a trace class operator, whose trace is the integral of the diagonal, such as $\operatorname{tr} K = \frac16$. @exr:cst-trace-basis computes the trace of a positive operator in any complete orthonormal system.
 
 ::: check chk:cst-mercer
 1. Is the kernel $k(x, y) = x - y$ a Mercer kernel on $[0, 1]^2$? Is $k(x, y) = x y$?

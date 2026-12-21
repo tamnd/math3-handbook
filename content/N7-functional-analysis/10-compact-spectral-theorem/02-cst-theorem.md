@@ -26,7 +26,7 @@ $$ \lVert T x_n - \mu x_n \rVert^2 = \lVert T x_n \rVert^2 - 2 \mu \langle x_n, 
 Since $T$ is compact and $(x_n)$ is bounded, a further subsequence has $T x_{n_k} \to y$. Then $\mu x_{n_k} \to y$ too, so $\lVert y \rVert = |\mu| > 0$. By continuity, $T y = \lim T(\mu x_{n_k}) = \mu y$. So $\mu$ is an eigenvalue with the eigenvector $y$.
 :::
 
-For $K$ the proposition gives the eigenvalue $\lVert K \rVert = 1/\pi^2$ of @exr:bop-k-norm. The hypotheses matter. The Volterra operator $V$ is compact but not self-adjoint, and it has no eigenvalue at all (@ex:sptr-volterra-no-eigenvalue).
+For $K$ the proposition gives the eigenvalue $\lVert K \rVert = 1/\pi^2$ of @exr:bop-k-norm. For complex scalars there is a second route. By @thm:sptr-self-adjoint the end points of $W(T)$ lie in $\sigma(T)$, and by @prop:sptr-numerical-norm the one of larger modulus is $\lVert T \rVert$ or $-\lVert T \rVert$. For $T \ne 0$, part 1 of @thm:fred-spectrum makes it an eigenvalue.
 
 ## Step 2: invariant complements
 
@@ -72,9 +72,9 @@ For part 3, let $P x = \sum_n \langle e_n, x \rangle e_n$, the orthogonal projec
 For part 4, let $T x = \mu x$ with $\mu \ne 0$. Then $x = T x / \mu$ lies in $E$ by @eq:cst-expansion, and the inner product of @eq:cst-expansion with $e_m$ gives $(\mu_m - \mu) \langle e_m, x \rangle = 0$. So $x$ is a combination of the finitely many $e_m$ with $\mu_m = \mu$.
 :::
 
-This is the **spectral theorem for compact self-adjoint operators**. It holds with no assumption that $H$ is separable. The sequence $(\mu_n)$ lists each nonzero eigenvalue as often as the dimension of its eigenspace, which is finite. This is part 1 of @thm:fred-spectrum again, now with a proof for real scalars too. @fig:cst-steps shows the four steps in $\mathbb{R}^3$.
+This is the **spectral theorem for compact self-adjoint operators**. It holds with no assumption that $H$ is separable. The sequence $(\mu_n)$ lists each nonzero eigenvalue as often as the dimension of its eigenspace, which is finite. This is parts 1 and 2 of @thm:fred-spectrum again, now with a proof for real scalars too. @fig:cst-steps shows the four steps in $\mathbb{R}^3$.
 
-::: figure fig:cst-steps {fig=n7-cst-steps width=0.7}
+::: figure fig:cst-steps {fig=n7-cst-steps width=0.5}
 The four steps for a symmetric $3 \times 3$ matrix. Step 1 finds the eigenvector $e_1$ of the eigenvalue of largest modulus. Step 2 passes to the plane $H_1 = \{e_1\}^\perp$ (shaded), which the matrix maps into itself. Step 3 repeats Step 1 in $H_1$ and finds $e_2$, and then $e_3$ spans the line $H_2 = \{e_1, e_2\}^\perp$ (dashed). Step 4 sums the components.
 :::
 
@@ -88,7 +88,7 @@ The closed subspace $\ker T$ is separable, so it has a countable complete orthon
 
 ## The sines again
 
-For $K$ the eigenvectors are $e_n = \sqrt2 \sin(n \pi x)$. They form a complete orthonormal system of $L^2[0, 1]$ (@exr:hilb-cosine), so $\ker K = \{0\}$ by part 3 of @thm:cst-spectral. In this basis $K$ is the diagonal matrix with the entries $1/(n^2 \pi^2)$, as Chapter 3 promised, and @eq:cst-string-expansion holds for each $f \in L^2[0, 1]$.
+For $K$ the eigenvectors are the multiples of $e_n = \sqrt2 \sin(n \pi x)$, and $\ker K = \{0\}$. Let $K f = 0$, and let $u$ be of class $C^2$ with $u(0) = u(1) = 0$. Then $u = K(-u'')$, so $\langle u, f \rangle = \langle -u'', K f \rangle = 0$, and these $u$ are dense. So the $e_n$ form a complete orthonormal system of $L^2[0, 1]$ by @cor:cst-eigenbasis and part 4 of @thm:cst-spectral. In this basis $K$ is the diagonal matrix with the entries $1/(n^2 \pi^2)$, as Chapter 3 promised, and @eq:cst-string-expansion holds for each $f \in L^2[0, 1]$.
 
 @thm:cst-spectral also keeps the promises of A2, Chapter 9 and Section 14.6, and of N3, Chapter 10: the spectral theorem of matrices holds for compact self-adjoint operators, with eigenvalues that tend to $0$.
 

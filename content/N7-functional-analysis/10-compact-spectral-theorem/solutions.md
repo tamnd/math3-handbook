@@ -154,7 +154,7 @@ $$ \sum_{n = N+1}^{P} \mu_n |e_n(x)| \, |e_n(y)| \le \Big( \sum_{n > N} \mu_n |e
 $$ \langle x_n, T x_n \rangle - \langle x, T x \rangle = \langle x_n, T x_n - T x \rangle + \langle x_n - x, T x \rangle \to 0 , $$
 since the first term is at most $\lVert T x_n - T x \rVert$, and the second tends to $0$ by weak convergence. So $\langle x, T x \rangle = s$.
 2. Let $s > 0$. Then $x \ne 0$, and $\langle x/\lVert x \rVert, T x / \lVert x \rVert \rangle = s/\lVert x \rVert^2 \le s$, so $\lVert x \rVert = 1$. For each $y$ and real $t$, $\varphi(t) = \langle x + t y, T(x + t y) \rangle - s \lVert x + t y \rVert^2 \le 0$, with $\varphi(0) = 0$. So $\varphi'(0) = 2 \operatorname{Re} \langle y, T x - s x \rangle = 0$. With $y = T x - s x$ this gives $T x = s x$.
-3. By part 2, $\langle x, T x \rangle \le 0$ on the ball, and the same for $-T$. So $\langle x, T x \rangle = 0$ for each $x$, and $\lVert T \rVert = 0$ by @prop:sptr-numerical-norm. The operator $M$ is self-adjoint, since $\langle f, M g \rangle = \int_0^1 x \overline{f} g = \langle M f, g \rangle$, and $\lVert M \rVert = 1$. If $M f = \mu f$, then $(x - \mu) f(x) = 0$ for almost every $x$, so $f = 0$. The step that fails is part 1: $M$ is not compact.
+3. By part 2, $\langle x, T x \rangle \le 0$ on the ball, and the same for $-T$. So $\langle x, T x \rangle = 0$ for each $x$, and $\lVert T \rVert = 0$ by @prop:sptr-numerical-norm. For $M$, $\langle f, M f \rangle = \int_0^1 x |f|^2 \le \lVert f \rVert^2 \le 1$. For $f = \sqrt{n}$ on $[1 - 1/n, 1]$ and $0$ elsewhere, $\langle f, M f \rangle = 1 - 1/(2n)$, so the supremum is $1$. If $\langle f, M f \rangle = 1$ with $\lVert f \rVert \le 1$, then $\int_0^1 (1 - x) |f|^2 \le \lVert f \rVert^2 - 1 \le 0$, so $f = 0$ almost everywhere, a contradiction. So the supremum is not attained, and part 1 fails since $M$ is not compact.
 :::
 
 ::: solution exr:cst-trace-basis
@@ -183,7 +183,7 @@ Since $\varphi_{\varepsilon, i} \ge 0$ with the integral $1$, the double integra
 ::: solution exr:cst-compute
 1. The program of @alg:cst-kernel gives these values. For $n = 1000$ they come from the closed form of part 3, which agrees with the program for $n = 10$ and $100$.
 
-| $n$ | $\rho_1$ | $\rho_2$ | $\rho_3$ | sum |
+| $n$ | $\nu_1$ | $\nu_2$ | $\nu_3$ | sum |
 |---|---|---|---|---|
 | 10 | 0.10215865 | 0.02618034 | 0.01212960 | 0.165 |
 | 100 | 0.10132952 | 0.02533863 | 0.01126625 | 0.16665 |
@@ -193,8 +193,8 @@ Since $\varphi_{\varepsilon, i} \ge 0$ with the integral $1$, the double integra
 The errors are positive, and $n^2$ times the error is $0.08375$, $0.08334$ and $0.08333$ for $j = 1$. So the error is close to $1/(12 n^2)$.
 2. The sum of all eigenvalues is the trace of the matrix, $\frac1n \sum_{i=1}^{n-1} x_i (1 - x_i) = \frac16 - \frac{1}{6 n^2}$. This is the trapezoid rule for $\int_0^1 x (1 - x) \, dx$, with its error $-\frac{1}{6 n^2}$.
 3. At the end nodes the kernel is $0$. For the interior nodes, $a_{ij} = \frac1n k(x_i, x_j) = \frac{1}{n^3} \min(i, j) (n - \max(i, j))$. The second difference matrix $D$ of size $n - 1$, with $2$ on the diagonal and $-1$ beside it, has the inverse $\min(i, j)(n - \max(i, j))/n$. So $a = (n^2 D)^{-1}$. $D$ has the eigenvalues $4 \sin^2(j \pi/(2 n))$, so
-$$ \rho_j = \frac{1}{4 n^2 \sin^2(j \pi / (2 n))} = \frac{1}{j^2 \pi^2} + \frac{1}{12 n^2} + O\Big( \frac{j^2}{n^4} \Big) . $$
-This explains part 1: each low eigenvalue is too large by about $1/(12 n^2)$. The largest eigenvalues of $D$ are near $4$, so the high $\rho_j$ are near $1/(4 n^2)$, far below $1/(j^2 \pi^2)$. These make the sum come out lower than $\frac16$.
+$$ \nu_j = \frac{1}{4 n^2 \sin^2(j \pi / (2 n))} = \frac{1}{j^2 \pi^2} + \frac{1}{12 n^2} + O\Big( \frac{j^2}{n^4} \Big) . $$
+This explains part 1: each low eigenvalue is too large by about $1/(12 n^2)$. The largest eigenvalues of $D$ are near $4$, so the high $\nu_j$ are near $1/(4 n^2)$, far below $1/(j^2 \pi^2)$. These make the sum come out lower than $\frac16$.
 :::
 
 ::: solution exr:cst-lean

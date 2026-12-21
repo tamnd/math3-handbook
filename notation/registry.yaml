@@ -2097,6 +2097,8 @@ symbols:
         meaning: the k by k symmetric tridiagonal Lanczos matrix T_k with the alpha_j on the diagonal and the beta_j beside it
       - scope: C3/11-gmres
         meaning: the k by k tridiagonal matrix T_k of the Lanczos process or of the Lanczos biorthogonalization
+      - scope: N7/10-compact-spectral-theorem
+        meaning: the Green operator T_G f(t) = integral of G(t, s) f(s) w(s) ds of a Sturm-Liouville problem
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -2114,6 +2116,8 @@ symbols:
         meaning: the k by k upper triangular matrix R_k of the rotated tilde H_k in GMRES
       - scope: A8/09-young-tableaux
         meaning: the row group R_t of a tableau t, the permutations that keep each row of t as a set
+      - scope: N7/10-compact-spectral-theorem
+        meaning: the Rayleigh quotient R_T(x) = <x, T x> / ||x||^2 of a self-adjoint operator T
   - latex: 'o(.)'
     meaning: a function that is small compared with g near a point, as f(x) = o(g(x)) for x \to a
     concept: little-o-at-point
@@ -7082,6 +7086,10 @@ symbols:
     volume: N7
   - latex: 'L^2_{.}'
     meaning: the space L^2[a, b] with the weight w, with the inner product the integral of conj(f) g w
+    volume: N7
+  - latex: '\mu_{.}^{+}'
+    meaning: the positive eigenvalues of a compact self-adjoint operator in decreasing order, as mu_n^+
+    concept: min-max-principle-compact
     volume: N7
   # G5 Algebraic Topology, Chapter 2
   - latex: '. \simeq_p .'

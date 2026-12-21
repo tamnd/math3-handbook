@@ -26,8 +26,8 @@ The eigenvalues $\mu_n = 1/(n^2 \pi^2)$ of $K$ for $n = 1, \dots, 12$, as dots o
 
 ## Matrices and the plan
 
-For a real symmetric $n \times n$ matrix $A$ there is an orthonormal basis $v_1, \dots, v_n$ of eigenvectors, with real eigenvalues $\lambda_1, \dots, \lambda_n$. This is the [[spectral-decomposition|spectral theorem for symmetric matrices]] of A1 (@thm:spectral-real). In the basis the matrix is diagonal:
-$$ A x = \sum_{k=1}^{n} \lambda_k \langle v_k, x \rangle \, v_k . $$
+For a real symmetric $n \times n$ matrix $A$ there is an orthonormal basis $v_1, \dots, v_n$ of eigenvectors, with real eigenvalues $\alpha_1, \dots, \alpha_n$. This is the [[spectral-decomposition|spectral theorem for symmetric matrices]] of A1 (@thm:spectral-real). In the basis the matrix is diagonal:
+$$ A x = \sum_{k=1}^{n} \alpha_k \langle v_k, x \rangle \, v_k . $$
 A2 extends this to normal operators (@thm:spec-complex). The proofs use the dimension: the characteristic polynomial has a root, or $\langle x, A x \rangle$ has a maximum on the compact unit sphere.
 
 For $K$ the same formula would read

@@ -32,12 +32,12 @@ ALT = ("For t from 0 to 400, a staircase that is 0 up to t = pi^2, about 9.9, an
 @figure("n7-cst-weyl", size=(3.4, 2.0), aspect="auto", alt=ALT)
 def weyl(c):
     c.axes(0, 440, 0, 7, xlabel="t", ylabel="", xticks=[100, 200, 300, 400], yticks=[2, 4, 6], over=0.35)
-    c.function(lambda t: math.sqrt(t) / math.pi, 0, 410, n=300, color="ink", width=0.8, dash="dashed")
+    c.function(lambda t: math.sqrt(t) / math.pi, 0, 400, n=300, color="ink", width=0.8, dash="dashed")
     pts, level, x = [(0, 0)], 0, 0
     for lam in STEPS:
         pts += [(lam, level), (lam, level + 1)]
         level += 1
-    pts.append((410, level))
+    pts.append((400, level))
     c.curve(pts, color="accent", width=1.1)
     c.label((300, math.sqrt(300) / math.pi), r"\sqrt t / \pi", pos="above left", size="scriptsize", gap=3)
-    c.label((410, level), "N(t)", pos="below left", size="scriptsize", color="accent", gap=3)
+    c.label((400, level), "N(t)", pos="below left", size="scriptsize", color="accent", gap=3)

@@ -18,7 +18,7 @@ The number $\lVert T \rVert_{\mathrm{HS}} \ge 0$ is the Hilbert-Schmidt norm of 
 
 The sum does not depend on the system $(u_n)$. Let $(v_m)$ be a countable complete orthonormal system of $H_2$. By @thm:hilb-parseval, applied twice, and since a double series of terms $\ge 0$ can be summed in either order,
 $$ \sum_n \lVert T u_n \rVert^2 = \sum_n \sum_m |\langle v_m, T u_n \rangle|^2 = \sum_m \sum_n |\langle T^* v_m, u_n \rangle|^2 = \sum_m \lVert T^* v_m \rVert^2 . $$
-The right side does not depend on $(u_n)$, and $\lVert T^* \rVert_{\mathrm{HS}} = \lVert T \rVert_{\mathrm{HS}}$. The middle sum is the sum of the squared moduli of the matrix entries of $T$, as in the Frobenius norm of A1.
+The right side does not depend on $(u_n)$, and $\lVert T^* \rVert_{\mathrm{HS}} = \lVert T \rVert_{\mathrm{HS}}$.
 
 ::: proposition prop:cst-hs-compact (Hilbert-Schmidt operators are compact)
 Let $T \in B(H_1, H_2)$ be a Hilbert-Schmidt operator. Then:
@@ -72,7 +72,6 @@ The first term $1/\pi^4$ is $92.4$ percent of $1/90$, so the bound $1/\sqrt{90}$
 
 For $V$ the kernel is the indicator of the triangle $y < x$, with $\lVert V \rVert_{\mathrm{HS}}^2 = \frac12$, its area. By @prop:cst-volterra-norm the squared singular values are $1/((n - \frac12)^2 \pi^2) = 4/((2n - 1)^2 \pi^2)$, so
 $$ \sum_{n=1}^{\infty} \frac{1}{(2n - 1)^2} = \frac{\pi^2}{8} . $$
-The condition $\sum_n s_n^2 < \infty$ is weaker than $\sum_n s_n < \infty$: the diagonal operator on $\ell^2$ with the entries $1/n$ is a Hilbert-Schmidt operator, but the sum of its singular values is infinite.
 
 ::: check chk:cst-hilbert-schmidt
 1. Is the identity on $\ell^2$ a Hilbert-Schmidt operator? Is it compact?

@@ -51,7 +51,6 @@ def quadratic_form(a, b):
     a.arrow((0, 0), tuple(V2), color="ink", width=0.9)
     a.label(tuple(0.55 * V1), "v_1", pos="below right", gap=2)
     a.label(tuple(0.55 * V2), "v_2", pos="below left", gap=2)
-    a.label(tuple(3 * V1), "3", pos="above right", size="scriptsize", gap=2)
     b.axes(0, 3.4, -1.4, 3.4, xlabel=r"\theta", ylabel="", xticks=[], yticks=[-1, 1, 3], over=0.06)
     b.function(q, 0, math.pi, n=200, color="accent", width=1.1)
     b.point((math.pi / 4, 3), color="accent")

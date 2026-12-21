@@ -10,7 +10,7 @@ Mercer proved in 1909 that a continuous kernel of positive type is the uniform s
 
 ## Where it goes
 
-Chapter 11 defines functions of a normal element of a C*-algebra, and so extends @eq:cst-function from the eigenvalues of a compact operator to the whole spectrum. N12 proves the spectral theorem for self-adjoint operators that are not compact, and for unbounded ones such as $-d^2/dx^2$, with an integral over the spectrum in place of the sum. The singular values lead to the Schatten classes, in which the Hilbert-Schmidt and the trace class operators are the cases of the exponents $2$ and $1$. Mercer kernels return as reproducing kernels in statistics and machine learning, and the expansion of @prop:cst-min-kernel is the Karhunen-Loève expansion of Brownian motion.
+Chapter 11 defines functions of a normal element of a C*-algebra, and so extends @eq:cst-function from the eigenvalues of a compact operator to the whole spectrum. N12 proves the spectral theorem for self-adjoint operators that are not compact, and for unbounded ones such as $-d^2/dx^2$, with an integral over the spectrum in place of the sum.
 
 ## Other books
 

@@ -2,7 +2,7 @@
 
 On y = x the series of the kernel of K reads x(1 - x) = sum_n 2 sin^2(n pi x)/(n^2 pi^2). The program checks that
 the partial sums for N = 1, 2, 4, 8 increase with N and stay below x(1 - x), that the sum to 20000 terms is within
-2e-5 of x(1 - x), and that the gap for N = 8 is at most 0.017.
+2e-5 of x(1 - x), and that the largest gap for N = 8 is about 0.016.
 """
 
 import math
@@ -20,10 +20,13 @@ def partial(n, x):
 
 
 NS = [1, 2, 4, 8]
+GAPS = []
 for x in XS:
     vals = [partial(n, x) for n in NS]
     assert all(a <= b + 1e-15 for a, b in zip(vals, vals[1:]))
-    assert vals[-1] <= x * (1 - x) + 1e-15 and x * (1 - x) - vals[-1] <= 0.017
+    assert vals[-1] <= x * (1 - x) + 1e-15
+    GAPS.append(x * (1 - x) - vals[-1])
+assert 0.0155 < max(GAPS) < 0.0165
 for x in XS[::20]:
     assert abs(partial(20000, x) - x * (1 - x)) < 2e-5
 
@@ -39,4 +42,6 @@ def mercer(c):
     for n in NS:
         c.function(lambda x, n=n: partial(n, x), 0, 1, n=400, color="ink", width=0.5)
     c.label((0.3, 0.21), "x(1 - x)", pos="above left", size="scriptsize", color="accent", gap=2)
-    c.label((0.5, partial(1, 0.5)), "N = 1", pos="below", size="scriptsize", gap=2)
+    c.label((0.8, partial(1, 0.8)), "N = 1", pos="below left", size="scriptsize", gap=2)
+    c.line((0.66, partial(8, 0.66)), (0.8, 0.25), color="muted")
+    c.label((0.8, 0.25), "N = 8", pos="right", size="scriptsize", gap=2)
