@@ -1,0 +1,12 @@
+key: weil1967
+type: article
+authors: [André Weil]
+title: Über die Bestimmung Dirichletscher Reihen durch Funktionalgleichungen
+journal: Mathematische Annalen
+volume: 168
+number: 1
+year: 1967
+pages: 149-156
+doi: 10.1007/BF01361551
+open: false
+note: Shows that a Dirichlet series whose twists all have the right functional equations comes from a modular form of weight 2 on Gamma_0(N), and so gives the precise form, with the conductor, of the conjecture that elliptic curves over the rationals are modular.

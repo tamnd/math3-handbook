@@ -2,7 +2,7 @@
 title: Rejection sampling
 ---
 
-The inverse transform needs the quantile function, and many laws do not have one in a usable form. The density of the $\operatorname{Beta}(2, 4)$ law is the polynomial $20 x (1 - x)^3$, but its distribution function is a polynomial of degree 5, and its inverse has no formula. Rejection sampling needs only the density, and a simpler law above it. The idea is old: John von Neumann described it in 1951, in the same paper as his middle-square generator [@vonneumann1951].
+The inverse transform needs the quantile function, and many laws do not have one in a usable form. The density of the $\operatorname{Beta}(2, 4)$ law is the polynomial $20 x (1 - x)^3$, but its distribution function is a polynomial of degree 5, and its inverse has no formula. Rejection sampling needs only the density, and a simpler law above it.
 
 ## The sampler
 
@@ -14,7 +14,7 @@ The function $M g$ is the envelope. Since $f$ and $g$ both integrate to 1, $M \g
 Let $f$, $g$ and $M$ satisfy @eq:sim-envelope. The **rejection sampler** for $f$ with the proposal $g$ repeats these steps: draw $Y$ with the density $g$ and $V$ uniform on $[0, 1]$, independent of $Y$ and of all earlier draws. If $V M g(Y) \le f(Y)$, the sampler accepts and returns $X = Y$. Otherwise it rejects and starts again. Its cost $N$ is the number of rounds up to the first acceptance.
 :::
 
-The picture behind the method is the area under a graph. The point $(Y, V M g(Y))$ is uniform under the graph of $M g$: its first coordinate has the density $g$, and given the first coordinate, its height is uniform up to $M g(Y)$. The test keeps the points under the graph of $f$. These points are uniform under $f$, and the first coordinate of a uniform point under the graph of $f$ has the density $f$. @fig:rejection shows the points.
+The point $(Y, V M g(Y))$ is uniform under the graph of $M g$: its first coordinate has the density $g$, and given the first coordinate, its height is uniform up to $M g(Y)$. The test keeps the points under the graph of $f$. These points are uniform under $f$, and the first coordinate of a uniform point under the graph of $f$ has the density $f$. @fig:rejection shows the points.
 
 ::: figure fig:rejection {fig=p1-rejection width=1}
 Rejection sampling of $\operatorname{Beta}(2, 4)$, with $f(x) = 20 x (1 - x)^3$, from the uniform density $g = 1$ on $[0, 1]$ with $M = 2.109375$, the largest value of $f$. (a) 600 proposals $(Y, V M)$. The 279 points under $f$ are accepted (filled), the others are rejected (hollow). The expected number of acceptances is $600 / M \approx 284$. (b) The histogram of the accepted values of $10^4$ proposals, against $f$.
@@ -42,8 +42,6 @@ $$ \mathbb{P}(N = k, \ X \le x) = \Big( 1 - \frac1M \Big)^{k-1} \frac{F(x)}{M} =
 Sum over $k \ge 1$: $\mathbb{P}(X \le x) = F(x)$, which is part 2. Then the last display reads $\mathbb{P}(N = k, X \le x) = \mathbb{P}(N = k) \mathbb{P}(X \le x)$, and this is the independence of $N$ and $X$ (@thm:jd-independence-criterion).
 :::
 
-Part 3 has a use. The time that a rejection sampler takes says nothing about the value that it returns, so a slow round does not bias the sample.
-
 ::: algorithm alg:rejection (Rejection sampling)
 Input: the target density $f$, a proposal density $g$ with a sampler, and $M$ with $f \le M g$. Output: one sample of $f$, and the number of rounds.
 
@@ -64,11 +62,11 @@ $$ \frac{f(x)}{g(x)} = \sqrt{\frac2\pi} \, e^{x - x^2/2} = \sqrt{\frac2\pi} \, e
 is largest at $x = 1$, so $M = \sqrt{2e/\pi} \approx 1.3155$. The test is $V \le e^{-(Y - 1)^2/2}$. Then a random sign, $+$ or $-$ with the probability $\frac12$ each, turns $|Z|$ into $Z$. The acceptance rate is $1/M \approx 0.760$. The test of the package finds $0.7590$ in $10^5$ samples, and the samples pass the test of @sec:sim-testing against $\Phi$.
 :::
 
-Rejection also works when $f$ is known only up to a constant. Let $\tilde f = c f$ with an unknown $c > 0$, and let $\tilde f \le \tilde M g$. The test $V \tilde M g(Y) \le \tilde f(Y)$ is the test of @def:rejection-sampler with $M = \tilde M / c$, so the sampler is correct. Only the cost $\tilde M / c$ is unknown, and a run measures it. Bayesian statistics meets such densities all the time: the density of a parameter given the data is a known function divided by an integral that is hard to compute. @sec:sim-metropolis treats them with Markov chains.
+Rejection also works when $f$ is known only up to a constant. Let $\tilde f = c f$ with an unknown $c > 0$, and let $\tilde f \le \tilde M g$. The test $V \tilde M g(Y) \le \tilde f(Y)$ is the test of @def:rejection-sampler with $M = \tilde M / c$, so the sampler is correct. Only the cost $\tilde M / c$ is unknown, and a run measures it. @sec:sim-metropolis treats such densities with Markov chains.
 
 ## Uniform points and the cost of dimension
 
-To draw a uniform point in a region $A$ inside a box $B$, draw uniform points in $B$ until one lies in $A$. This is rejection with $f$ and $g$ the uniform densities of $A$ and $B$, and $M = \operatorname{vol}(B) / \operatorname{vol}(A)$. For the unit disk in the square $[-1, 1]^2$, the acceptance rate is $\frac{\pi}{4} \approx 0.785$.
+To draw a uniform point in a region $A$ inside a box $B$, draw uniform points in $B$ until one lies in $A$. This is rejection with $f$ and $g$ the uniform densities of $A$ and $B$, and $M = \operatorname{vol}(B) / \operatorname{vol}(A)$.
 
 In high dimension the same idea fails. For the unit ball in the cube $[-1, 1]^{10}$ the acceptance rate is about $0.0025$, and in 20 dimensions it is about $2.5 \cdot 10^{-8}$, because most of the volume of the cube lies in its corners. The Metropolis algorithm of @sec:sim-metropolis is the usual way out.
 

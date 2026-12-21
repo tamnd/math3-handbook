@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="174.24pt" height="169.45pt" viewBox="0 0 174.24 169.45">
 <!-- figure s22-sty-nonresponse from figs/S22/s22-sty-nonresponse.py, function nonresponse; fig:sty-nonresponse -->
-<metadata id="m3-figure">{"name": "s22-sty-nonresponse", "source": "figs/S22/s22-sty-nonresponse.py", "function": "nonresponse", "labels": ["fig:sty-nonresponse"], "sha256": "4be39ef7f3fb22a353c0223a281c5886eda7ca7bf8bcf307a2e135cda7539ef7", "alt": "A band in the square with the response rate r from 0 to 1 across and the share p from 0 to 1 up. The band is bounded below by the line p = 0.41 r and above by the line p = 0.41 r + 1 - r, so it starts as the whole interval from 0 to 1 at r = 0 and closes to the point 0.41 at r = 1. A vertical segment at r = 0.24 marks the band from 0.10 to 0.86."}</metadata>
+<metadata id="m3-figure">{"name": "s22-sty-nonresponse", "source": "figs/S22/s22-sty-nonresponse.py", "function": "nonresponse", "labels": ["fig:sty-nonresponse"], "sha256": "2d70f59b64d7b0fae78174f481ccf16097d075e90e9eccfc6dcd02f4933676ed", "alt": "A band in the square with the response rate r from 0 to 1 across and the share p from 0 to 1 up. The band is bounded below by the line p = 0.41 r and above by the line p = 0.41 r + 1 - r, so it starts as the whole interval from 0 to 1 at r = 0 and closes to the point 0.41 at r = 1. A vertical segment at r = 0.24 marks the band from 0.10 to 0.86."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -48,11 +48,11 @@
 <path clip-rule="nonzero" d="M 6 98 L 141 98 L 141 168.81 L 6 168.81 Z M 6 98 "/>
 </clipPath>
 </defs>
+<path fill="#eddfef" d="M 20.57 156.15 L 126.04 112.91 L 20.57 50.68 Z M 20.57 156.15 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 87.76 -157.41 L 228.19 -157.41 " transform="matrix(0.996, 0, 0, -0.996, -66.809, -0.578)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.94 L 1.68 0 L 0.82 -0.93 Z M 3.4 0 " transform="matrix(0.996, 0, 0, -0.996, 158.844, 156.148)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 87.76 -157.41 L 87.76 -16.98 " transform="matrix(0.996, 0, 0, -0.996, -66.809, -0.578)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.93 L 1.68 0 L 0.82 -0.94 Z M 3.4 0 " transform="matrix(0, -0.996, -0.996, 0, 20.571, 17.876)"/>
-<path fill="#eddfef" d="M 20.57 156.15 L 126.04 112.91 L 20.57 50.68 Z M 20.57 156.15 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 113.19 -158.91 L 113.19 -155.91 " transform="matrix(0.996, 0, 0, -0.996, -66.809, -0.578)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 140.71 -158.91 L 140.71 -155.91 " transform="matrix(0.996, 0, 0, -0.996, -66.809, -0.578)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 193.69 -158.91 L 193.69 -155.91 " transform="matrix(0.996, 0, 0, -0.996, -66.809, -0.578)"/>
@@ -97,10 +97,10 @@
 <use xlink:href="#glyph-1-5" x="12.599" y="53.08"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="49.889" y="155.208"/>
-<use xlink:href="#glyph-0-3" x="54.04" y="155.208"/>
-<use xlink:href="#glyph-0-4" x="56.004" y="155.208"/>
-<use xlink:href="#glyph-0-2" x="60.155" y="155.208"/>
+<use xlink:href="#glyph-0-2" x="27.442" y="141.672"/>
+<use xlink:href="#glyph-0-3" x="31.593" y="141.672"/>
+<use xlink:href="#glyph-0-4" x="33.557" y="141.672"/>
+<use xlink:href="#glyph-0-2" x="37.708" y="141.672"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="49.889" y="61.508"/>

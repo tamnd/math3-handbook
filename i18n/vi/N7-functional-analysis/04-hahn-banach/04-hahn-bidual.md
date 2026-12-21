@@ -1,7 +1,7 @@
 ---
 title: Song đối ngẫu
 source: content/N7-functional-analysis/04-hahn-banach/04-hahn-bidual.md
-source_hash: "88c5b630"
+source_hash: "1623de66"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Chương 1 đã phát biểu rằng mọi không gian định chuẩn đều có
 
 Cho $X$ là một không gian định chuẩn. Song đối ngẫu $X^{**}$ là đối ngẫu của $X^*$, nên nó là một không gian Banach theo @prop:bop-dual-complete. Gọi $\widehat{X}$ là bao đóng của $J(X)$ trong $X^{**}$. Khi đó $\widehat{X}$ là một không gian con đóng của một không gian Banach, nên nó là một không gian Banach. Ánh xạ $J \colon X \to \widehat{X}$ bảo toàn chuẩn theo @prop:hahn-bidual-isometry, và $J(X)$ trù mật trong $\widehat{X}$ theo định nghĩa của nó. Vậy $(\widehat{X}, J)$ là một bổ sung đầy đủ của $X$ theo nghĩa của @thm:bsp-completion. Phần duy nhất của định lý đó cho thấy nó trùng, sai khác một đẳng cấu đẳng cự, với bổ sung đầy đủ bằng dãy Cauchy.
 
-Chẳng hạn, cho $X = c_{00}$ với chuẩn sup. Đối ngẫu của nó là $\ell^1$, theo Mục 4.1 và Chương 3, nên $X^{**} = \ell^\infty$. Như trong @ex:hahn-bidual-c0, $J(c_{00})$ là $c_{00}$ nằm trong $\ell^\infty$. Bao đóng của nó trong $\ell^\infty$ là $c_0$, bổ sung đầy đủ của $c_{00}$.
+Chẳng hạn, cho $X = c_{00}$ với chuẩn sup. Đối ngẫu của nó là $\ell^1$, theo @sec:bop-dual, nên $X^{**} = \ell^\infty$. Như trong @ex:hahn-bidual-c0, $J(c_{00})$ là $c_{00}$ nằm trong $\ell^\infty$. Bao đóng của nó trong $\ell^\infty$ là $c_0$, bổ sung đầy đủ của $c_{00}$.
 
 ::: check chk:hahn-bidual
 1. Cho $X = \mathbb{R}^2$ với $\lVert \cdot \rVert_1$. Đồng nhất $X^*$ với $\mathbb{R}^2$ và $\lVert \cdot \rVert_\infty$, và $X^{**}$ với $\mathbb{R}^2$ và $\lVert \cdot \rVert_1$, qua phép ghép cặp $\langle a, x \rangle$. Trong các tọa độ này, $J$ là gì?

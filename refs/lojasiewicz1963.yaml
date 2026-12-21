@@ -1,0 +1,12 @@
+key: lojasiewicz1963
+type: inproceedings
+authors: [Stanisław Łojasiewicz]
+title: Une propriété topologique des sous-ensembles analytiques réels
+booktitle: Les Équations aux Dérivées Partielles (Paris, 1962)
+publisher: Éditions du Centre National de la Recherche Scientifique
+series: Colloques Internationaux du CNRS
+volume: 117
+pages: 87-89
+year: 1963
+open: false
+note: Proves that a real analytic function f satisfies |f(x) - f(a)|^θ ≤ C‖∇f(x)‖ near each point a, with an exponent θ in [1/2, 1), and deduces that a gradient curve of bounded length converges. MR0160856.

@@ -51,7 +51,7 @@ This maximum is never negative. For $v = (1, \frac12)$ we get $p_C(v) = \frac32$
 :::
 
 ::: figure fig:hahn-gauge {fig=n7-hahn-gauge width=0.5}
-The triangle $C$ with the corners $(-1, -1)$, $(2, -1)$ and $(-1, 2)$ is the level set $p_C \le 1$. The level sets $p_C = \frac12$ and $p_C = \frac32$ are the triangles $\frac12 C$ and $\frac32 C$. The point $v = (1, \frac12)$ lies on $p_C = \frac32$, and the ray from $0$ through $v$ meets the boundary of $C$ at $(\frac23, \frac13)$.
+The triangle $C$ with the corners $(-1, -1)$, $(2, -1)$ and $(-1, 2)$ is the sublevel set $p_C \le 1$. The level sets $p_C = \frac12$ and $p_C = \frac32$ are the boundaries of the triangles $\frac12 C$ and $\frac32 C$. The point $v = (1, \frac12)$ lies on $p_C = \frac32$, and the ray from $0$ through $v$ meets the boundary of $C$ at $(\frac23, \frac13)$.
 :::
 
 ## Computing the gauge of a polygon

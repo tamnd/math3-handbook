@@ -64,7 +64,7 @@ def klee(a, b):
     for p, q in zip(X, X[1:]):
         a.arrow3(scaled(p), scaled(q), color="accent", width=1.1)
     a.point(scaled(X[0]))
-    a.text(scaled(X[0]), "start", pos="below", size="footnotesize")
+    a.text(scaled(X[0]), "start", pos="left", size="footnotesize")
     a.point(scaled(X[-1]), color="accent")
     a.text(scaled(X[-1]), "end", pos="above", size="footnotesize", color="accent")
     a.caption = r"$n = 3$: 7 pivots, 8 vertices"

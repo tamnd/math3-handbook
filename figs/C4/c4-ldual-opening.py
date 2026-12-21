@@ -43,6 +43,6 @@ def opening(c):
     c.line((0, 4.5), (1, 3.5), color="ink", width=0.7)
     c.line((0, 5), (1, 3), color="muted", width=0.7, dash="dashed")
     c.point((1.25, 3.25), color="ink")
-    c.point((0, 4.5), label="q(1) = 4.5", pos="left", size="footnotesize")
+    c.point((0, 4.5), label="q(1) = 4.5", pos="below left", size="footnotesize")
     c.point((0, 5), label="p^* = 5", pos="above right", color="accent", size="footnotesize")
     c.label((6.0, 6.0), "(g(x), f(x))", pos="above right", size="footnotesize")

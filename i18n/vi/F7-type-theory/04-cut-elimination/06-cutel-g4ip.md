@@ -1,12 +1,12 @@
 ---
 title: Một phép tính không có vòng lặp
 source: content/F7-type-theory/04-cut-elimination/06-cutel-g4ip.md
-source_hash: "b4108d88"
+source_hash: "c6d4b954"
 translator: agent
 reviewed_by: ""
 ---
 
-Một phép tìm kiếm trong LJ có thể chạy mãi mãi, và chứng minh của @prop:cutel-decidable chỉ dừng nó được bằng một cận tăng như $s \cdot 2^s$. Mục này đưa ra phép tính G4ip của Dyckhoff [@dyckhoff1992], cũng được Hudelmaier tìm ra [@hudelmaier1993], trong đó mọi tiền đề nhỏ hơn kết luận của nó. Một phép tìm kiếm trong phép tính này dừng trên mọi dãy suy diễn, không cần cận và không cần kiểm tra vòng lặp, và đó là phép tìm kiếm mà tactic `itauto` của Lean thực hiện.
+Một phép tìm kiếm trong LJ có thể chạy mãi mãi, và chứng minh của @prop:cutel-decidable chỉ dừng nó được bằng một cận tăng như $s \cdot 2^s$. Mục này đưa ra phép tính G4ip của Dyckhoff [@dyckhoff1992], cũng được Hudelmaier tìm ra [@hudelmaier1993], trong đó mọi tiền đề nhỏ hơn kết luận của nó. Một phép tìm kiếm trong phép tính này dừng trên mọi dãy suy diễn, không cần cận và không cần kiểm tra vòng lặp.
 
 ## Chỗ LJ lặp
 
@@ -64,7 +64,7 @@ Hàm `ToLJ` là nửa đầu của chứng minh, và `Eliminate` sau đó tạo 
 
 ## Bộ chứng minh
 
-Bộ chứng minh thử các quy tắc theo một thứ tự tiết kiệm công sức. Một quy tắc là *khả nghịch* nếu các tiền đề của nó suy dẫn được mỗi khi kết luận của nó suy dẫn được; khi đó phép tìm kiếm có thể áp dụng nó và không bao giờ phải quay lại. Trong G4ip, mọi quy tắc đều khả nghịch trừ $\mathrm{R}{\vee}_1$, $\mathrm{R}{\vee}_2$ và $\mathrm{L}{\to}{\to}$, và tiền đề phải của $\mathrm{L}{\to}{\to}$ suy dẫn được mỗi khi kết luận của nó suy dẫn được [@dyckhoff1992]. Vì vậy chỉ ba quy tắc này cần thử lại lần thứ hai.
+Bộ chứng minh thử các quy tắc theo một thứ tự tiết kiệm công sức: một quy tắc khả nghịch (@sec:cutel-structural) có thể được áp dụng mà không bao giờ phải quay lại. Trong G4ip, mọi quy tắc đều khả nghịch trừ $\mathrm{R}{\vee}_1$, $\mathrm{R}{\vee}_2$ và $\mathrm{L}{\to}{\to}$, và tiền đề phải của $\mathrm{L}{\to}{\to}$ suy dẫn được mỗi khi kết luận của nó suy dẫn được [@dyckhoff1992]. Vì vậy chỉ ba quy tắc này cần thử lại lần thứ hai.
 
 ::: algorithm alg:cutel-g4ip (Tìm kiếm trong G4ip)
 Đầu vào: một dãy suy diễn $\Gamma \Rightarrow C$. Đầu ra: một phép suy dẫn trong G4ip, hoặc một nhánh mà trên đó phép tìm kiếm thất bại.

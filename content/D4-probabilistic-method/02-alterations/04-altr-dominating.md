@@ -2,8 +2,6 @@
 title: Dominating sets
 ---
 
-A company wants to place servers at some nodes of a network, so that each node holds a server or is linked to a node that holds one. How few servers are enough?
-
 ::: definition def:altr-dominating-set (Dominating set)
 A set $D$ of vertices of a graph $G$ is a **dominating set** if each vertex of $G$ is in $D$ or has a neighbor in $D$. The [domination number]{.idx} $\gamma(G)$ is the least size of a dominating set of $G$.
 :::
@@ -37,7 +35,7 @@ $$ \gamma(Q_7) \le \frac{128 (1 + \ln 8)}{8} \approx 49.3 , $$
 and $\gamma(Q_7) \le 49$. The lower bound is $n / (\Delta + 1) = 16$, and 16 is the truth. The Hamming code of length 7 has 16 words, and each word of $\{0, 1\}^7$ is at Hamming distance at most 1 from exactly one of them. So the random method loses a factor of about 3 on this graph, which has much more structure than a general graph.
 :::
 
-The random method is also an algorithm. It has the steps of the proof.
+The proof is also an algorithm.
 
 ::: algorithm alg:altr-dominating (Random dominating set)
 1. put each vertex into $X$ with probability $p = \ln(\delta + 1)/(\delta + 1)$, independently
@@ -126,7 +124,7 @@ $$ u_{i + 1} \le u_i \left( 1 - \frac{\delta + 1}{n} \right) , \qquad u_i \le n 
 After step $i$, each later step dominates at least one new vertex, so the method stops after at most $i + u_i$ steps. Take $i = \lceil n \ln(\delta + 1)/(\delta + 1) \rceil$. Then $u_i \le n/(\delta + 1)$, and the size of $D$ is at most $i + u_i < 1 + n \ln(\delta + 1)/(\delta + 1) + n/(\delta + 1)$.
 :::
 
-So the greedy method meets the bound of @thm:altr-dominating up to one vertex, and the proof is close to the random one. In both proofs the term $n \ln(\delta + 1)/(\delta + 1)$ pays for a set that dominates all but $n/(\delta + 1)$ vertices, and the term $n/(\delta + 1)$ pays for the rest. @fig:altr-dominating-greedy compares the two methods on random graphs. In practice the greedy sets are smaller.
+So the greedy method meets the bound of @thm:altr-dominating up to one vertex, and the proof is close to the random one. @fig:altr-dominating-greedy compares the two methods on random graphs. In practice the greedy sets are smaller.
 
 ::: figure fig:altr-dominating-greedy {fig=d4-altr-dominating-greedy width=1}
 Dominating sets of graphs $G(400, q)$, as a part of $n$, against the minimum degree $\delta$. The curve is the bound of @thm:altr-dominating. The hollow dots give the mean size of the random method over 20 runs, and the filled dots the size of the greedy method. The seeds are fixed in the program of the figure.

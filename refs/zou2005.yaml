@@ -1,0 +1,12 @@
+key: zou2005
+type: article
+authors: [Hui Zou, Trevor Hastie]
+title: Regularization and variable selection via the elastic net
+journal: Journal of the Royal Statistical Society, Series B
+volume: 67
+number: 2
+year: 2005
+pages: 301-320
+doi: 10.1111/j.1467-9868.2005.00503.x
+open: false
+note: Adds a squared 2-norm penalty to the lasso. The elastic net keeps groups of correlated predictors together and can select more predictors than there are observations.

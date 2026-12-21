@@ -1,7 +1,7 @@
 ---
 title: Desargues và Pappus
 source: content/G2-classical-geometry/08-projective-plane/05-rpp-desargues-pappus.md
-source_hash: "ba31843d"
+source_hash: "7053ce4e"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $$(a - c) - (a - b) = b - c,$$
 nên ba vectơ phụ thuộc tuyến tính, và $P$, $Q$, $R$ nằm trên một đường thẳng theo @thm:rpp-collinear-det.
 :::
 
-Chứng minh gần như không cần tính toán, vì một cách chọn vectơ tốt đã làm hết phần việc. @fig:rpp-desargues cho thấy mười điểm và mười đường thẳng của cấu hình. Mỗi điểm trong mười điểm nằm trên ba đường thẳng, và mỗi đường thẳng chứa ba điểm.
+@fig:rpp-desargues cho thấy mười điểm và mười đường thẳng của cấu hình. Mỗi điểm trong mười điểm nằm trên ba đường thẳng, và mỗi đường thẳng chứa ba điểm.
 
 ::: figure fig:rpp-desargues {fig=g2-rpp-desargues width=0.6}
 Định lý Desargues. Các tam giác $ABC$ và $A'B'C'$ phối cảnh từ $O$. Các cặp cạnh tương ứng gặp nhau tại $P$, $Q$ và $R$, và các điểm này nằm trên một đường thẳng, vẽ bằng màu.
@@ -92,7 +92,7 @@ và nằm trên $A_j B_i$ theo cùng phép tính với $i$ và $j$ đổi chỗ.
 Định lý Pappus. Các điểm $A_1$, $A_2$, $A_3$ nằm trên một đường thẳng và $B_1$, $B_2$, $B_3$ nằm trên một đường thẳng khác. Các đoạn thẳng $A_i B_j$ và $A_j B_i$ cắt nhau tại ba điểm, và các điểm này nằm trên một đường thẳng, vẽ bằng màu.
 :::
 
-Phép tính đã dùng $s_i t_j = t_j s_i$, ở giữa đẳng thức hiển thị. Pappus thành Alexandria phát biểu định lý vào khoảng năm $320$ cho mặt phẳng thực [@heath1921]. Ta cũng gọi phát biểu của @thm:rpp-pappus là **định lý Pappus** trong các mặt phẳng khác.
+Phép tính đã dùng $s_i t_j = t_j s_i$, ở giữa đẳng thức hiển thị. Ta cũng gọi phát biểu của @thm:rpp-pappus là **định lý Pappus** trong các mặt phẳng khác.
 
 ::: definition def:rpp-pappian (Mặt phẳng Pappus)
 Một mặt phẳng xạ ảnh là mặt phẳng Pappus nếu phát biểu của @thm:rpp-pappus đúng trong nó với mọi đường thẳng $\ell \ne m$ và mọi điểm như vậy.
@@ -106,7 +106,7 @@ Gerhard Hessenberg chứng minh điều này vào năm 1905 chỉ bằng quan h�
 
 ## Tọa độ không giao hoán
 
-Việc xây dựng $\mathbf{P}^2(F)$ cần ít hơn một trường. Một vành chia là một vành trong đó $1 \ne 0$ và mỗi phần tử khác không có nghịch đảo, còn phép nhân có thể không giao hoán. William Rowan Hamilton tìm ra các quaternion vào năm 1844 [@hamilton1844]. Chúng là các biểu thức $a + bi + cj + dk$ với $a$, $b$, $c$, $d$ thực, nhân theo các quy tắc
+Việc xây dựng $\mathbf{P}^2(F)$ cần ít hơn một trường. Một vành chia là một vành trong đó $1 \ne 0$ và mỗi phần tử khác không có nghịch đảo, còn phép nhân có thể không giao hoán. Các quaternion là các biểu thức $a + bi + cj + dk$ với $a$, $b$, $c$, $d$ thực, nhân theo các quy tắc
 $$i^2 = j^2 = k^2 = -1, \quad ij = k = -ji, \quad jk = i = -kj, \quad ki = j = -ik.$$
 Chúng tạo thành một vành chia trong đó $ij \ne ji$.
 

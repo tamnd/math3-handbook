@@ -25,5 +25,5 @@ def nonresponse(c):
     c.helper((1, 0), (1, lo(1)))
     c.helper((0, PR), (1, PR))
     c.segment((R0, lo(R0)), (R0, hi(R0)), color="ink", width=1.2)
-    c.point((R0, lo(R0)), "0.10", pos="below right")
+    c.point((R0, lo(R0)), "0.10", pos="above left")   # in the band: below the dot is the r-axis
     c.point((R0, hi(R0)), "0.86", pos="above right")

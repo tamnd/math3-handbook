@@ -55,7 +55,7 @@ def reduction(c):
     top = 2.7
     c.view(-4.7, 1.2, -0.25, 2.9)
     c.axes(-4.5, 1.0, 0, 2.6, xlabel=r"\operatorname{Re}\tau", ylabel=r"\operatorname{Im}\tau",
-           xticks=(-4, -3, -2, -1, 0, 1), yticks=(1, 2), over=0.12)
+           xticks=(-4, -3, -2, -1, 0, 1), yticks=(1, 2), over=0.12, halo=("y1",))
     arc = [(math.cos(math.radians(t)), math.sin(math.radians(t))) for t in range(60, 121)]
     c.region([(0.5, top)] + arc + [(-0.5, top)], color="muted")
     c.arc((0, 0), 1, 0, 180, color="muted", width=0.4, dash="dashed")
@@ -65,7 +65,7 @@ def reduction(c):
             c.arrow(p, q, color=col, dash=dash)
         for p in pts:
             c.point(p, color=col)
-    c.label((SOLID[0].real, SOLID[0].imag), "[21, 34, 14]", pos="above left", size="small")
+    c.label((SOLID[0].real, SOLID[0].imag), "[21, 34, 14]", pos="above left", size="small", halo=True)
     c.label((SOLID[2].real, SOLID[2].imag), "[1, 8, 21]", pos="above", size="small")
     c.label((SOLID[3].real, SOLID[3].imag), r"\sqrt{-5}", pos="above right", size="small")
     c.label((DASHED[0].real, DASHED[0].imag), "[3, 4, 3]", pos="below right", size="small")

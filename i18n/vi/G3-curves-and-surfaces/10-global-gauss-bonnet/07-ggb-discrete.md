@@ -1,7 +1,7 @@
 ---
 title: Khối đa diện và lưới tam giác
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/07-ggb-discrete.md
-source_hash: "ff95d934"
+source_hash: "a1876544"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Các khuyết góc của một khối đa diện lồi cộng lại bằng $4\pi
 Một mặt có $n_f$ cạnh là một đa giác lồi, nên các góc của nó cộng lại bằng $(n_f - 2)\pi$. Cộng trên mọi mặt. Với $\sum_f n_f = 2E$, tổng của mọi góc của các mặt là $2\pi E - 2\pi F$. Các khuyết góc cộng lại bằng $2\pi V$ trừ tổng này, tức là $2\pi(V - E + F) = 4\pi$ theo @thm:ggb-euler-polyhedra.
 :::
 
-Định lý này cổ hơn công thức Euler. Nó nằm trong một bản thảo của Descartes từ khoảng năm 1630, chỉ được biết đến qua một bản chép tay mà Leibniz làm, và được công bố hai thế kỷ sau đó [@federico1982]. @exr:ggb-euler-from-descartes chạy chứng minh theo chiều ngược lại: một chứng minh trực tiếp của định lý Descartes cho một chứng minh của công thức Euler.
+Định lý này cổ hơn công thức Euler: nó nằm trong một bản thảo của Descartes từ khoảng năm 1630 [@federico1982]. @exr:ggb-euler-from-descartes chạy chứng minh theo chiều ngược lại: một chứng minh trực tiếp của định lý Descartes cho một chứng minh của công thức Euler.
 
 Các khuyết góc không nhất thiết dương. Một khối đa diện không lồi có thể có một góc tại đó các mặt có tổng góc lớn hơn $2\pi$, một góc yên ngựa với khuyết góc âm, như các góc ở mặt trong của lỗ của một khung tranh. Mỗi góc lồi của một khối đa diện lồi có khuyết góc dương, vì các góc của các mặt tại một góc lồi cộng lại nhỏ hơn $2\pi$.
 
@@ -41,9 +41,9 @@ $$ \sum_{i=1}^{V} D_i = 2\pi(V - E + F) . $$ {#eq:ggb-discrete-gauss-bonnet}
 Các góc của mỗi tam giác cộng lại bằng $\pi$, nên các góc tại mọi đỉnh cộng lại bằng $\pi F$, và $\sum_i D_i = 2\pi V - \pi F$. Mỗi tam giác có ba cạnh và mỗi cạnh nằm trong hai tam giác, nên $3F = 2E$, và $\pi F = 2\pi E - 2\pi F$. Do đó $\sum_i D_i = 2\pi V - 2\pi E + 2\pi F$.
 :::
 
-Chứng minh chỉ dài ba dòng, và nó không dùng giới hạn nào. Nó là bản song sinh rời rạc của chứng minh của @thm:ggb-gauss-bonnet-region: ở đó các góc cũng được xếp theo đỉnh, và phép đếm $3F = 2E_i + E_b$ làm nốt phần còn lại. Với các lưới của mặt của các khối đặc có $g$ lỗ dưới đây, phép đếm cho $\chi = 2 - 2g$, như với một mặt trơn giống $g$, và tổng là $4\pi(1 - g)$.
+Chứng minh này là bản song sinh rời rạc của chứng minh của @thm:ggb-gauss-bonnet-region: ở đó các góc cũng được xếp theo đỉnh, và phép đếm $3F = 2E_i + E_b$ làm nốt phần còn lại.
 
-Định lý cho thấy một điều mà Chương 6 tìm thấy bằng thực nghiệm. Thương $D_i/A_i$ xấp xỉ $K$ tại một đỉnh chỉ trên các lưới có một mẫu đều đặn, nhưng tổng các $D_i$ là chính xác trên mọi lưới đóng, dù thô hay không đều đến đâu. Độ cong toàn phần của một mặt là một tính chất của hình dạng của nó như một tổng thể, và một lưới giữ được nó.
+Định lý cho thấy một điều mà Chương 6 tìm thấy bằng thực nghiệm. Thương $D_i/A_i$ xấp xỉ $K$ tại một đỉnh chỉ trên các lưới có một mẫu đều đặn, nhưng tổng các $D_i$ là chính xác trên mọi lưới đóng, dù thô hay không đều đến đâu.
 
 ## Kiểm tra bằng máy tính
 

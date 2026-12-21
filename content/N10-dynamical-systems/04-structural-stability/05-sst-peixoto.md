@@ -2,7 +2,7 @@
 title: Flows in the plane
 ---
 
-For flows the questions are the same as for maps, with one change in what counts as "the same dynamics". This section gives the right notion and shows two ways in which a planar flow can fail to be stable. It then states the theorem of Andronov, Pontryagin and Peixoto, which lists all the ways on a surface.
+For flows the questions are the same as for maps, but what counts as "the same dynamics" changes. This section gives the right notion, shows two ways in which a planar flow can fail to be stable, and states the theorem of Andronov, Pontryagin and Peixoto.
 
 ## Equivalence of flows
 
@@ -16,7 +16,7 @@ An equivalence maps equilibria to equilibria, since these are the orbits that ar
 An orbit of a planar flow that lies in the unstable manifold of a saddle $p$ and in the stable manifold of a saddle $q$ is a **saddle connection**. When $p = q$, it is a homoclinic orbit.
 :::
 
-A saddle connection is an orbit whose $\alpha$-limit and $\omega$-limit are saddles. An equivalence maps it to an orbit of the same kind. The opening figure @fig:sst-opening suggests why saddle connections are fragile. The unstable manifold of one saddle and the stable manifold of the other are two curves in the plane, and a small change moves them apart.
+The $\alpha$-limit and $\omega$-limit of a saddle connection are saddles, so an equivalence maps it to a saddle connection.
 
 ::: proposition prop:sst-saddle-connection (A saddle connection breaks)
 For each $\varepsilon \in \mathbb{R}$ the system
@@ -34,11 +34,9 @@ $$ y = \varepsilon \cosh t \gamma(t) , \qquad y = -\varepsilon \cosh t \, \big( 
 which cross the line $x = 0$ at $y = \frac{\pi}{2}\varepsilon$ and at $y = -\frac{\pi}{2}\varepsilon$. They are the same orbit only for $\varepsilon = 0$, when both are $y = 0$. An equivalence from the flow for $\varepsilon = 0$ to the flow for $\varepsilon \ne 0$ would map the saddle connection to a saddle connection, and there is none.
 :::
 
-The gap between the two branches at $x = 0$ is $\pi\varepsilon$, and the change of the vector field is $\varepsilon$ in the $C^1$ distance, on any bounded region. For $\varepsilon > 0$ the unstable branch passes above the stable branch, and for $\varepsilon < 0$ below it, as in @fig:sst-opening. The orbits between the two branches change sides. For $\varepsilon > 0$ an orbit that starts slightly above the left saddle, near its stable line $x = -1$, ends near the line $x = 1$ above the right saddle. For $\varepsilon < 0$ it ends below.
+The gap between the two branches at $x = 0$ is $\pi\varepsilon$, and the change of the vector field is $\varepsilon$ in the $C^1$ distance, on any bounded region. For $\varepsilon > 0$ the unstable branch passes above the stable branch, and for $\varepsilon < 0$ below it, as in @fig:sst-opening.
 
 ## A centre breaks
-
-A centre of a linear system is surrounded by closed orbits. A small change of the matrix turns it into a focus, and the closed orbits disappear.
 
 ::: proposition prop:sst-center (A centre is not stable)
 For $\varepsilon \in \mathbb{R}$ let
@@ -56,7 +54,7 @@ In polar coordinates the system is $r' = \varepsilon r$, $\theta' = 1$, so $r(t)
 The family @eq:sst-center-family. (a) For $\varepsilon = -0.1$ a stable focus: two orbits spiral in from radius $1$ in four turns. (b) For $\varepsilon = 0$ a centre: circles of the radii $0.3$, $0.6$ and $0.9$. (c) For $\varepsilon = 0.1$ an unstable focus: two orbits spiral out to radius $1$ in four turns.
 :::
 
-The same happens for nonlinear centres. The Lotka-Volterra cycles of N4 surround a centre, and adding competition among the prey destroys all of them (@pit:phpl-lv-fragile). In @prop:lzn-center-fails a nonlinear term of size $\varepsilon$ turns a centre into a focus; there the linearization stays a centre, and here the linear part itself changes.
+The same happens for nonlinear centres: adding competition among the prey destroys all the Lotka-Volterra cycles of N4 (@pit:phpl-lv-fragile), and in @prop:lzn-center-fails a nonlinear term of size $\varepsilon$ turns a centre into a focus.
 
 ## The theorem of Andronov, Pontryagin and Peixoto
 
@@ -72,9 +70,9 @@ Let $X$ be a $C^1$ vector field on a closed orientable surface, or on a closed d
 The structurally stable fields form an open and dense set in the $C^1$ distance.
 :::
 
-The theorem is stated here without proof. Andronov and Pontryagin [@andronov1937] announced the case of the disc in 1937. There, for a field with finitely many equilibria, every limit set is an equilibrium, a periodic orbit or equilibria joined by orbits (@cor:pbt-general). Peixoto [@peixoto1962] proved the theorem on closed orientable surfaces in 1962, including the density. On the disc, condition 3 follows from 1 and 2. On the torus it does not: a flow of irrational slope has no equilibria, no periodic orbits and no saddle connections, but every point is nonwandering and every orbit is dense.
+The theorem, due to Andronov and Pontryagin [@andronov1937] for the disc and to Peixoto [@peixoto1962] for surfaces, is stated here without proof. On the disc, for a field with finitely many equilibria, every limit set is an equilibrium, a periodic orbit or equilibria joined by orbits (@cor:pbt-general), and condition 3 follows from 1 and 2. On the torus it does not: a flow of irrational slope has no equilibria, no periodic orbits and no saddle connections, but every point is nonwandering and every orbit is dense.
 
-The conditions are generic in the sense of the last sentence. A typical vector field satisfies them, and a field that violates them can be moved by an arbitrarily small change into one that satisfies them. The proof of "if" builds the equivalence piece by piece, near the equilibria by the Hartman-Grobman theorem, near the periodic orbits by their Poincaré maps, and in between along the orbits. The proof of density removes saddle connections by small turns of the field, as in @prop:sst-saddle-connection.
+The proof of "if" builds the equivalence piece by piece, near the equilibria by the Hartman-Grobman theorem, near the periodic orbits by their Poincaré maps, and in between along the orbits. The proof of density removes saddle connections by small turns of the field, as in @prop:sst-saddle-connection.
 
 For the portraits of N4, Chapter 11, the theorem gives a test. The pendulum $x'' = -\sin x$ has centres at $(2k\pi, 0)$, and the separatrices join the saddles at $(\pm\pi, 0)$, so it fails twice. The damped pendulum (@ex:lyap-damped-pendulum) has a sink at $0$ and saddles at $(\pm\pi, 0)$, and the separatrices go to sinks, so this part of its portrait survives small changes. A gradient system has no periodic orbits (@prop:phpl-gradient-no-cycle), and @sec:sst-morse-smale shows when it is stable.
 

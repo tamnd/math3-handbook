@@ -113,11 +113,11 @@ Choose a random tournament on the players $1, \dots, n$: each game is won by eit
 
 Fix $K$ and a player $v \notin K$. The player $v$ beats all of $K$ with probability $2^{-k}$, since this event depends on the $k$ games between $v$ and $K$. For distinct players $v, w \notin K$ these sets of games are disjoint, so the events are independent. Hence
 $$
-P(A_K) = \prod_{v \notin K} \left(1 - 2^{-k}\right) = \left(1 - 2^{-k}\right)^{n-k}.
+\mathbb{P}(A_K) = \prod_{v \notin K} \left(1 - 2^{-k}\right) = \left(1 - 2^{-k}\right)^{n-k}.
 $$
 There are $\binom{n}{k}$ sets $K$. By the union bound (@thm:union-bound),
 $$
-P\Big(\bigcup_K A_K\Big) \le \sum_K P(A_K) = \binom{n}{k} \left(1 - 2^{-k}\right)^{n-k} < 1.
+\mathbb{P}\Big(\bigcup_K A_K\Big) \le \sum_K \mathbb{P}(A_K) = \binom{n}{k} \left(1 - 2^{-k}\right)^{n-k} < 1.
 $$
 So with positive probability no event $A_K$ occurs, and some outcome of the coins is a tournament with property $S_k$.
 

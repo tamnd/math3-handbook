@@ -1,12 +1,12 @@
 ---
 title: Các hệ quả của khử cắt
 source: content/F7-type-theory/04-cut-elimination/05-cutel-consequences.md
-source_hash: "6a25e795"
+source_hash: "c308410f"
 translator: agent
 reviewed_by: ""
 ---
 
-Một phép suy dẫn không có cắt dựng dãy suy diễn cuối của nó từ các phần của các công thức của nó và không từ gì khác. Mục này rút ra bốn hệ quả: tính chất công thức con, tính phi mâu thuẫn cùng với tính chất tuyển, tính quyết định được, và định lý nội suy của Craig. Chương 3 đã chứng minh ba hệ quả đầu từ các hạng thức chứng minh chuẩn tắc; ở đây chúng đến từ dạng của các quy tắc, và các chứng minh ngắn hơn.
+Một phép suy dẫn không có cắt dựng dãy suy diễn cuối của nó từ các phần của các công thức của nó và không từ gì khác. Mục này rút ra bốn hệ quả: tính chất công thức con, tính phi mâu thuẫn cùng với tính chất tuyển, tính quyết định được, và định lý nội suy của Craig. Chương 3 đã chứng minh ba hệ quả đầu từ các hạng thức chứng minh chuẩn tắc; ở đây chúng đến từ dạng của các quy tắc.
 
 ## Tính chất công thức con
 
@@ -18,7 +18,7 @@ Mọi công thức trong một phép suy dẫn trong LJ là một công thức c
 Với mỗi quy tắc của LJ, mọi công thức của một tiền đề là một công thức con của một công thức của kết luận: các quy tắc phải và các quy tắc trái cho $\wedge$ và $\vee$ thay một công thức bằng các phần của nó, và các tiền đề của $\mathrm{L}{\to}$ có $A$ ở bên phải và $B$ ở bên trái, cả hai đều là phần của $A \to B$. Quy nạp theo chiều cao cho khẳng định với toàn bộ phép suy dẫn.
 :::
 
-Cùng với @thm:cutel-hauptsatz, một dãy suy diễn suy dẫn được trong LJ + Cut có một phép suy dẫn trong đó mọi công thức là một công thức con của dãy suy diễn cuối. Đây là nghĩa mà theo đó một chứng minh qua các bổ đề luôn có thể được thay bằng một chứng minh trực tiếp.
+Cùng với @thm:cutel-hauptsatz, một dãy suy diễn suy dẫn được trong LJ + Cut có một phép suy dẫn trong đó mọi công thức là một công thức con của dãy suy diễn cuối.
 
 ## Tính phi mâu thuẫn và tính chất tuyển
 
@@ -51,8 +51,6 @@ Bây giờ với mỗi dãy suy diễn suy dẫn được $T$, ta dựng một p
 
 Vậy $S$ suy dẫn được khi và chỉ khi nó có một phép suy dẫn có chiều cao không quá $s \cdot 2^s$. Mỗi dãy suy diễn là kết luận của hữu hạn thể hiện của các quy tắc, nên có hữu hạn phép suy dẫn như vậy, và một phép tìm kiếm qua tất cả chúng quyết định được câu hỏi.
 :::
-
-Cận này lớn, và phép tìm kiếm mà nó cho thì chậm. @sec:cutel-g4ip đưa ra một phép tính trong đó mọi phép tìm kiếm tự dừng.
 
 ## Nội suy
 

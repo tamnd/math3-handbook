@@ -12,7 +12,7 @@ Năm 1898, Frobenius định nghĩa các đặc trưng cảm sinh bằng công t
 
 ## Đi tiếp từ đây
 
-Chương 6 tính $\operatorname{Res}\operatorname{Ind}\psi$ bằng các lớp kề kép, đó là lý thuyết Mackey, và đưa ra một phép thử để $\operatorname{Ind}\psi$ bất khả quy. Chương 7 dùng các đặc trưng cảm sinh để chứng minh định lý của Frobenius về các nhóm có một nhóm con chỉ giao mỗi liên hợp khác của nó tại phần tử đơn vị. Chương 8 dựng các đặc trưng của các nhóm đối xứng từ các đặc trưng hoán vị, được cảm sinh từ các tích của các nhóm đối xứng nhỏ hơn.
+Chương 6 tính $\operatorname{Res}\operatorname{Ind}\psi$ bằng các lớp kép, đó là lý thuyết Mackey, và đưa ra một phép thử để $\operatorname{Ind}\psi$ bất khả quy. Chương 7 dùng các đặc trưng cảm sinh để chứng minh định lý của Frobenius về các nhóm có một nhóm con chỉ giao mỗi liên hợp khác của nó tại phần tử đơn vị. Chương 8 dựng các đặc trưng của các nhóm đối xứng từ các đặc trưng hoán vị, được cảm sinh từ các tích của các nhóm đối xứng nhỏ hơn.
 
 Trong Mathlib [@mathlib2026], biểu diễn cảm sinh là `Representation.ind`, với hàm tử `Rep.indFunctor` và phép thu hẹp `Rep.resFunctor`. Dạng môđun của @thm:indr-frobenius-reciprocity là `Rep.indResHomEquiv` và `Rep.indResAdjunction`. Mô hình hàm của Mục 5.7 là phép đối cảm sinh, và `Rep.indCoindIso` cùng `Rep.coindResAdjunction` cho cặp liên hợp thứ hai. Tính bắc cầu bội là `MulAction.IsMultiplyPretransitive`, và đặc trưng của một tích tensor là `Representation.char_tensor`. @thm:indr-induced-character, @thm:indr-doubly-transitive, @thm:indr-artin và @thm:indr-brauer chưa có trong Mathlib.
 

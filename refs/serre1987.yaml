@@ -1,0 +1,12 @@
+key: serre1987
+type: article
+authors: [Jean-Pierre Serre]
+title: "Sur les représentations modulaires de degré 2 de Gal(Q-bar/Q)"
+journal: Duke Mathematical Journal
+volume: 54
+number: 1
+year: 1987
+pages: 179-230
+doi: 10.1215/S0012-7094-87-05413-5
+open: false
+note: Conjectures that every odd irreducible two-dimensional representation of the Galois group over a finite field comes from a modular form of a predicted level, and shows that its epsilon part would turn Frey's curve into a proof of Fermat's last theorem.

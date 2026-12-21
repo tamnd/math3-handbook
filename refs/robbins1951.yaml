@@ -1,0 +1,12 @@
+key: robbins1951
+type: article
+authors: [Herbert Robbins, Sutton Monro]
+title: A stochastic approximation method
+journal: The Annals of Mathematical Statistics
+volume: 22
+number: 3
+year: 1951
+pages: 400-407
+doi: 10.1214/aoms/1177729586
+open: true
+note: Finds the root of a function that can only be observed with noise by the steps x_{n+1} = x_n - a_n y_n, and proves convergence in mean square when the steps have an infinite sum and a finite sum of squares.

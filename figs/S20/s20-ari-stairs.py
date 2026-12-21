@@ -25,6 +25,8 @@ def stairs(c):
     c.region(pts + [(pts[-1][0], 0)], color="accent", k=0.85, edge=None)
     c.path(pts, color="ink", width=1.0)
     c.segment((-0.6, 0), (pts[-1][0], 0), color="ink")
-    c.brace((-0.04, 0), (-0.04, r * U), r"17.5\text{ cm}", size="scriptsize")
+    c.brace((-0.04, 0), (-0.04, r * U))
+    # the label of the short brace goes level with the top of the first step, clear of the floor line
+    c.label((-0.04, r * U), r"17.5\text{ cm}", pos="left", gap=6, size="scriptsize")
     c.brace((pts[-1][0] + 0.1, H * U), (pts[-1][0] + 0.1, 0), r"315\text{ cm}", size="footnotesize")
     c.text((-0.6, 0), "floor", pos="below right", size="scriptsize")

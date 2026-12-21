@@ -2,7 +2,7 @@
 title: The distance to singularity
 ---
 
-The matrix of the opening is close to a singular matrix: change its last entry by $10^{-10}$ and the rows become equal. Its condition number is large. This is no accident. The condition number measures exactly how close a matrix is to the singular matrices.
+The matrix of the opening is close to a singular matrix: change its last entry by $10^{-10}$ and the rows become equal. Its large condition number is no accident. The condition number measures exactly how close a matrix is to the singular matrices.
 
 ## The theorem of Gastinel and Kahan
 
@@ -40,7 +40,7 @@ For the matrix of the opening with $\delta = 10^{-10}$, the singular values are 
 The plane of the matrices $A + s E_1 + t E_2$ through $A = \operatorname{diag}(2, 0.5)$, with $E_1 = e_2 e_2^{\mathsf T}$ and $E_2 = (e_1 e_2^{\mathsf T} + e_2 e_1^{\mathsf T})/\sqrt2$. The singular matrices of the plane form the parabola $s = t^2/4 - 0.5$. The disc of radius $\sigma_2 = 0.5$ about $A$ touches it only at its vertex, the matrix $A - \sigma_2 u_2 v_2^{\mathsf T} = \operatorname{diag}(2, 0)$.
 :::
 
-The theorem says that the condition number is a geometric quantity: it is the reciprocal of the relative distance to the nearest singular matrix. Chapter 6 meets the same idea for eigenvalues: an eigenvalue with a large condition number belongs to a matrix that is close to a matrix with a double eigenvalue.
+Chapter 6 links condition and distance in the same way for eigenvalues: an eigenvalue with a large condition number belongs to a matrix that is close to a matrix with a double eigenvalue.
 
 ::: check chk:cond-distance
 1. Find the 2-norm distance from $\operatorname{diag}(3, 0.01)$ to the singular matrices, and a nearest singular matrix.

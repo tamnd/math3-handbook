@@ -48,7 +48,7 @@ The points $[x : y : z]$ with $z \ne 0$ have a unique representative with $z = 1
 The **affine chart** $z \ne 0$ of $\mathbf{P}^2(F)$ is the map $F^2 \to \mathbf{P}^2(F)$, $(x, y) \mapsto [x : y : 1]$. Its image is the complement of the line $z = 0$, which is the line at infinity of the chart. The charts $x \ne 0$ and $y \ne 0$ are defined in the same way.
 :::
 
-The chart maps the line $ax + by + c = 0$ of $F^2$ into the line $[a : b : c]$, which has one more point $[b : -a : 0]$ on the line at infinity. Parallel lines of $F^2$ have proportional $(a, b)$, so they share this point. So the plane $\mathbf{P}^2(F)$ is the extended plane of $F^2$ from @def:rpp-point-at-infinity. The three charts cover $\mathbf{P}^2(F)$, since a point has at least one nonzero coordinate. Each point lies in the finite part of some chart. This is why no point of $\mathbf{P}^2(F)$ is special.
+The chart maps the line $ax + by + c = 0$ of $F^2$ into the line $[a : b : c]$, which has one more point $[b : -a : 0]$ on the line at infinity. Parallel lines of $F^2$ have proportional $(a, b)$, so they share this point. So the plane $\mathbf{P}^2(F)$ is the extended plane of $F^2$ from @def:rpp-point-at-infinity. The three charts cover $\mathbf{P}^2(F)$, since a point has at least one nonzero coordinate, so no point of $\mathbf{P}^2(F)$ is special.
 
 ::: example ex:rpp-chart-change (A conic in two charts)
 In the chart $z \ne 0$ the hyperbola $xy = 1$ has the homogeneous equation $xy = z^2$. It meets the line $z = 0$ where $xy = 0$, at $[1 : 0 : 0]$ and $[0 : 1 : 0]$. These are the points at infinity of its two asymptotes. In the chart $x \ne 0$, with $x = 1$, the same curve is $y = z^2$, a parabola through the point $(y, z) = (0, 0)$.

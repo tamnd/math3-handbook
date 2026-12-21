@@ -2,7 +2,7 @@
 title: The five color theorem
 ---
 
-We now return to the question of the chapter: how many colors does a map need? By @cor:col-degree-five every planar graph has a vertex of degree at most 5. Remove it, color the rest, and put it back. This simple plan gives six colors. With one more idea, a swap of two colors along a chain, it gives five.
+We now return to the question of the chapter: how many colors does a map need? Remove a vertex of degree at most 5, color the rest, and put it back. This plan gives six colors, and with a swap of two colors along a chain it gives five.
 
 ## Six colors
 
@@ -16,7 +16,7 @@ We use induction on the number $n$ of vertices. A graph with at most 6 vertices 
 
 ## Kempe chains
 
-For five colors the same plan works, except when $v$ has exactly five neighbours and they use all five colors. Then we change the coloring of $G - v$ to free a color. The tool comes from A. B. Kempe, who used it in 1879 in an attempt to prove that four colors suffice [@kempe1879].
+For five colors the plan fails only when $v$ has five neighbours with five different colors. Then we change the coloring of $G - v$ to free a color, with a tool that A. B. Kempe used in 1879 in an attempt to prove that four colors suffice [@kempe1879].
 
 ::: definition def:col-kempe-chain (Kempe chain)
 Let $c$ be a coloring of a graph $G$, and let $i \ne j$ be two colors. Let $G_{ij}$ be the subgraph of $G$ induced by the vertices of color $i$ or $j$. A **Kempe chain** in the colors $i$ and $j$ is a connected component of $G_{ij}$. For a vertex $u$ of color $i$ or $j$, the Kempe chain of $u$ is the component of $G_{ij}$ that contains $u$.
@@ -53,22 +53,20 @@ Suppose next that $v_3 \in K$. Then $G - v$ has a path $P$ from $v_1$ to $v_3$ w
 The step of the proof of the five color theorem. The vertex $v$ is not colored yet, and its neighbours $v_1, \dots, v_5$ have the colors 1 to 5. (a) The Kempe chain of $v_1$ in the colors 1 and 3, drawn thick, does not reach $v_3$. (b) After the swap of 1 and 3 on that chain, no neighbour of $v$ has color 1, and $v$ takes it. (c) In another graph the chain of $v_1$ reaches $v_3$. With $v$ it closes a cycle, shaded, that has $v_2$ inside and $v_4$ outside, so the chain of $v_2$ in the colors 2 and 4 cannot reach $v_4$.
 :::
 
-The proof is an algorithm. It removes vertices of degree at most 5 one at a time, and then puts them back in the reverse order, each time with at most one swap along a chain. @exr:col-five-color asks you to write it out in full.
+The proof is an algorithm: it removes vertices of degree at most 5 one at a time and puts them back in reverse order, each time with at most one swap along a chain. @exr:col-five-color asks you to write it out in full.
 
 ## Four colors
-
-For maps the first question was about four colors, and four is the right answer.
 
 ::: theorem thm:four-color (The four color theorem)
 Every planar graph is 4-colorable.
 :::
 
-Kempe's proof of 1879 was accepted for eleven years, until P. J. Heawood found a graph on which it fails. The first correct proof came from K. Appel and W. Haken in 1976 [@appel1977]. It reduces the theorem to 1936 configurations, each checked by a computer. The notes tell the rest of the story.
+Kempe's proof of 1879 was accepted for eleven years, until P. J. Heawood found a graph on which it fails. The first correct proof, by K. Appel and W. Haken in 1976 [@appel1977], reduces the theorem to 1936 configurations, each checked by a computer.
 
 Mathlib has no planar graphs yet, so this book records the four color theorem in Lean as a statement, `def FourColorTheorem : Prop`, without a proof. The bound four is best possible, since $K_4$ is planar and needs four colors, as does the map of @fig:map-coloring.
 
 ::: pitfall pit:col-kempe-error (Two swaps at once can fail)
-Kempe tried to prove four colors in the same way. In the hard case, $v$ has degree 5 and its neighbours use four colors, one of them twice. Kempe made two swaps along two chains, one after the other, each of which frees a color by itself. But the first swap can change the second chain, and Heawood's example shows that the two swaps together can leave no color free. When you use Kempe chains, recompute each chain after each swap.
+Kempe tried to prove four colors in the same way. In the hard case, $v$ has degree 5 and its neighbours use four colors, one of them twice, and Kempe made two swaps along two chains, each of which frees a color by itself. But the first swap can change the second chain, and Heawood's example shows that together the swaps can leave no color free. Recompute each chain after each swap.
 :::
 
 ::: check chk:col-five-colors

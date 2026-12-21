@@ -1,0 +1,12 @@
+key: sun2018
+type: article
+authors: [Ju Sun, Qing Qu, John Wright]
+title: A geometric analysis of phase retrieval
+journal: Foundations of Computational Mathematics
+volume: 18
+number: 5
+year: 2018
+pages: 1131-1198
+doi: 10.1007/s10208-017-9365-9
+open: false
+note: Proves that with enough random measurements the least squares function of phase retrieval has no spurious local minima, its global minima are the signal up to a phase, and its other critical points are strict saddles.

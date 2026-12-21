@@ -2,7 +2,7 @@
 title: Spaces of sequences and of functions
 ---
 
-A point of $\mathbb{R}^n$ is a list of $n$ numbers. A real sequence $x = (x_1, x_2, x_3, \dots)$ is a list that never ends, and a function on an interval is a list with one entry for each point of the interval. The three distances of @sec:ms-distances have analogues for these longer lists, with sums replaced by series or integrals and maxima by suprema. The only new problem is that a series can diverge and a supremum can be infinite. So each space below contains only the sequences or functions for which the distance is finite.
+The three distances of @sec:ms-distances have analogues for real sequences $x = (x_1, x_2, x_3, \dots)$ and for functions on an interval, with sums replaced by series or integrals and maxima by suprema. The only new problem is that a series can diverge and a supremum can be infinite. So each space below contains only the sequences or functions for which the distance is finite.
 
 ## Three spaces of sequences
 
@@ -45,8 +45,6 @@ $$ \Big( \sum_{k=1}^n (x_k - z_k)^2 \Big)^{1/2} \le \Big( \sum_{k=1}^n (x_k - y_
 Let $n \to \infty$. The left side tends to $d_2(x, z)$, since the square root is continuous, and the bound on the right does not depend on $n$. So $d_2(x, z) \le d_2(x, y) + d_2(y, z)$. Positivity and symmetry are clear from the formula.
 :::
 
-The proof has a pattern that recurs in analysis. Prove an inequality for finite sums, note that the bound does not depend on the number of terms, and pass to the limit. Inequalities of the form $\le$ survive limits; strict inequalities need not.
-
 ## Bounded functions and the uniform distance
 
 Let $X$ be any set, and let $B(X)$ be the set of the bounded functions $f \colon X \to \mathbb{R}$. N1 defined the uniform norm $\lVert f \rVert_X = \sup_{x \in X} |f(x)|$ of a bounded function (@def:uniform-norm) and used it to measure uniform convergence. Here we write $\lVert f \rVert_\infty$ for it, as for sequences. The uniform distance between two bounded functions is
@@ -65,9 +63,9 @@ For each set $X$, the uniform distance $d_\infty$ is a metric on $B(X)$.
 The difference of two bounded functions is bounded, so $d_\infty(f, g)$ is a finite number, and it is at least 0. If $d_\infty(f, g) = 0$, then $|f(x) - g(x)| \le 0$ for each $x$, so $f = g$. Symmetry holds since $|f(x) - g(x)| = |g(x) - f(x)|$. For the triangle inequality, apply the rule $\lVert u + v \rVert_\infty \le \lVert u \rVert_\infty + \lVert v \rVert_\infty$ of @prop:fs-norm-rules to $u = f - g$ and $v = g - h$, whose sum is $f - h$.
 :::
 
-For $X = \{1, 2, 3, \dots\}$ a function on $X$ is a sequence, and $B(X)$ is $\ell^\infty$. For $X = \{1, \dots, n\}$, $B(X)$ is $\mathbb{R}^n$ with $d_\infty$. So $B(X)$ contains the earlier examples with the maximum distance. It is the largest space in this chapter, and @exr:ms-kuratowski shows that each metric space sits inside one of its kind.
+For $X = \{1, 2, 3, \dots\}$ a function on $X$ is a sequence, and $B(X)$ is $\ell^\infty$. For $X = \{1, \dots, n\}$, $B(X)$ is $\mathbb{R}^n$ with $d_\infty$. So $B(X)$ contains the earlier examples with the maximum distance.
 
-In the language of $B(X)$, a sequence of bounded functions $f_n$ converges uniformly to $f$ on $X$ exactly when $d_\infty(f_n, f) \to 0$, by @prop:fs-uniform-norm. So uniform convergence, which N1 treated as a separate notion, is the convergence of a sequence of points in one metric space. Chapter 2 defines convergence in each metric space, and Chapter 7 studies the space of continuous functions with this metric.
+In the language of $B(X)$, a sequence of bounded functions $f_n$ converges uniformly to $f$ on $X$ exactly when $d_\infty(f_n, f) \to 0$, by @prop:fs-uniform-norm. So uniform convergence, which N1 treated as a separate notion, is the convergence of a sequence of points in one metric space.
 
 ## The $L^1$ distance
 

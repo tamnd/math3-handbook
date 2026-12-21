@@ -53,7 +53,7 @@ ALT = ("The square with corners (1, 0), (0, 1), (-1, 0) and (0, -1), the unit ba
 @figure("c3-luc-hager", size=(WIDE * 0.8, 2.6), alt=ALT)
 def hager_fig(c):
     c.axes(-1.45, 1.45, -1.45, 1.45, xlabel="x_1", ylabel="x_2", xticks=[-1, 1], yticks=[-1, 1], zero="",
-           yticklabels=["", ""], over=0.12)
+           yticklabels=["", ""], over=0.12, halo=["x-1"])
     for t in (1, 2, 3):
         a, b = [float(t * v) for v in V[0]], [float(t * v) for v in V[1]]
         c.path([(a[0], a[1]), (b[0], b[1]), (-a[0], -a[1]), (-b[0], -b[1])], color="muted", width=0.5,

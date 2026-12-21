@@ -8,7 +8,7 @@ Take the matrix with the rows $(1, 1)$ and $(1, 1 + 10^{-10})$. Its two rows are
 The lines $x_1 + x_2 = 2$ and $x_1 + 1.2 x_2 = 2.2$ cross at $(1, 1)$. When the right side of the second line changes from $2.2$ to $2.4$ (dashed), the crossing moves to $(0, 2)$. Here $\delta = 0.2$ and $\kappa_\infty(A) = (2 + \delta)^2/\delta = 24.2$. With $\delta = 10^{-10}$ the lines could not be told apart in the picture, and $\kappa_\infty(A) \approx 4 \cdot 10^{10}$.
 :::
 
-No algorithm is to blame here. The problem itself magnifies changes of its data, and the condition number $\kappa(A) = \lVert A \rVert \, \lVert A^{-1} \rVert$ measures by how much. This chapter makes that measure precise. It needs norms of vectors and of matrices in more variety than A1 and A2 used, so it starts with them. Then it finds the condition numbers of the basic problems of linear algebra. It proves that $1/\kappa(A)$ is the relative distance from $A$ to the nearest singular matrix. It then measures changes entry by entry, which leads to Skeel's condition number and to the scaling of rows. The last section draws the condition numbers of two famous families of matrices.
+No algorithm is to blame here. The problem itself magnifies changes of its data, and the condition number $\kappa(A) = \lVert A \rVert \, \lVert A^{-1} \rVert$ measures by how much. This chapter makes that measure precise. It needs norms of vectors and of matrices in more variety than A1 and A2 used, so it starts with them.
 
 The programs are in `examples/C3/mat/` and `examples/C3/norms/`, and each figure is drawn by a program in `figs/C3/` that checks its numbers.
 

@@ -10,7 +10,7 @@ Five triangles of a triangulation around an inner vertex $\mathbf{v}$, drawn fla
 
 ## The theorem for a region
 
-Let $R$ be a regular region of the oriented surface $S$, with the positively oriented boundary curves $C_1, \dots, C_n$. We write $\int_{C_i} \kappa_g\,ds$ for the sum of the integrals of the geodesic curvature over the sides of $C_i$, and $\theta_1, \dots, \theta_m$ for the exterior angles at all the vertices of all the curves $C_i$.
+In the next theorem, $\int_{C_i} \kappa_g\,ds$ is the sum of the integrals of the geodesic curvature over the sides of $C_i$, and $\theta_1, \dots, \theta_m$ are the exterior angles at all the vertices of all the curves $C_i$.
 
 ::: theorem thm:ggb-gauss-bonnet-region (The Gauss-Bonnet theorem for a region)
 Let $R$ be a regular region of an oriented surface $S$, with the positively oriented boundary curves $C_1, \dots, C_n$ and the exterior angles $\theta_1, \dots, \theta_m$ at their vertices. Let $\mathcal{T}$ be a triangulation of $R$. Then
@@ -38,11 +38,9 @@ $$ \sum_{i=1}^{n} \int_{C_i} \kappa_g\,ds + \iint_R K\,dA + 2\pi E - 2\pi V + \s
 which is @eq:ggb-gauss-bonnet-region.
 :::
 
-The left side of @eq:ggb-gauss-bonnet-region does not mention $\mathcal{T}$. @sec:ggb-consequences uses this remark again and again. If $R$ is a simple region, the left side is $2\pi$ by the local theorem, so every triangulation of a simple region has $\chi = 1$.
+The left side of @eq:ggb-gauss-bonnet-region does not mention $\mathcal{T}$. If $R$ is a simple region, the left side is $2\pi$ by the local theorem, so every triangulation of a simple region has $\chi = 1$.
 
 ## The theorem for a compact surface
-
-A compact surface $S$ is a regular region of itself with no boundary curves. Then the first and the last sums in @eq:ggb-gauss-bonnet-region are empty.
 
 ::: theorem thm:ggb-gauss-bonnet (The global Gauss-Bonnet theorem)
 Let $S$ be a compact oriented surface, and let $\mathcal{T}$ be a triangulation of $S$. Then
@@ -53,7 +51,7 @@ $$ \iint_S K\,dA = 2\pi\chi(\mathcal{T}) . $$ {#eq:ggb-gauss-bonnet}
 This is @thm:ggb-gauss-bonnet-region for $R = S$, which has $n = 0$ boundary curves and $m = 0$ vertices on them.
 :::
 
-The statement @eq:ggb-gauss-bonnet is the **global Gauss-Bonnet theorem**. Its left side is the total curvature of @def:gcv-total-curvature, a number computed from the shape of $S$. Its right side is $2\pi$ times an integer that we found by counting. If we bend $S$, the curvature moves from place to place, but its total stays the same.
+The statement @eq:ggb-gauss-bonnet is the **global Gauss-Bonnet theorem**. Its left side is the total curvature of @def:gcv-total-curvature, a number computed from the shape of $S$. Its right side is $2\pi$ times an integer that we found by counting.
 
 ::: example ex:ggb-ellipsoid (The ellipsoid)
 Let $S$ be the ellipsoid $x^2/a^2 + y^2/b^2 + z^2/c^2 = 1$. The radial projection $\mathbf{p} \mapsto \mathbf{p}/\lVert \mathbf{p} \rVert$ maps $S$ onto the unit sphere, and its inverse maps the four triangles of the tetrahedron on $S^2$ to four triangles on $S$ that form a triangulation with $\chi = 2$. So $\iint_S K\,dA = 4\pi$ for all $a, b, c > 0$. A long thin ellipsoid has a large $K$ near its two ends and a small $K$ along its middle, and the two parts always add up to $4\pi$.

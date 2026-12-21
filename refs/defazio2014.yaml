@@ -1,0 +1,10 @@
+key: defazio2014
+type: inproceedings
+authors: [Aaron Defazio, Francis Bach, Simon Lacoste-Julien]
+title: "SAGA: a fast incremental gradient method with support for non-strongly convex composite objectives"
+venue: Advances in Neural Information Processing Systems 27 (NIPS 2014)
+publisher: Curran Associates
+year: 2014
+url: https://proceedings.neurips.cc/paper_files/paper/2014/hash/937964195d6fb3a55cd7cc578165f058-Abstract.html
+open: true
+note: Introduces SAGA, which keeps the last gradient of each term in a table and uses an unbiased correction by the table, with linear rates for strongly convex finite sums and a proximal step for a nonsmooth part.

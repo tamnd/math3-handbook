@@ -1,0 +1,12 @@
+key: burrerdos1975
+type: incollection
+authors: [S. A. Burr, P. Erdős]
+title: On the magnitude of generalized Ramsey numbers for graphs
+booktitle: Infinite and Finite Sets, Vol. I
+series: Colloquia Mathematica Societatis János Bolyai
+volume: 10
+publisher: North-Holland
+year: 1975
+pages: 214-240
+open: false
+note: Asks whether the Ramsey number of a d-degenerate graph with n vertices is at most c(d) n, the conjecture of Burr and Erdős.

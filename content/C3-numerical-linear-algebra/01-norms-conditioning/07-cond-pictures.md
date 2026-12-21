@@ -2,7 +2,7 @@
 title: Ill-conditioned matrices in pictures
 ---
 
-Two families of matrices appear again and again as examples of bad conditioning: the Hilbert matrices and the Vandermonde matrices. Both come from the monomials $1, x, x^2, \dots$, which look more and more alike on an interval as the degree grows. This section computes their condition numbers and shows how fast they grow.
+Two families of matrices appear again and again as examples of bad conditioning: the Hilbert matrices and the Vandermonde matrices. Both come from the monomials $1, x, x^2, \dots$, which look more and more alike on an interval as the degree grows.
 
 ## The Hilbert matrix
 
@@ -90,7 +90,7 @@ So the trouble is in the monomial basis, not in the nodes. The interpolating pol
 
 This section links the chapter to the integrals of N6. The proof of @thm:cond-holder used only Young's inequality @eq:cond-young and a sum. Replace the sum by an integral and the same proof gives Hölder's inequality for functions: for measurable functions $f$ and $g$ on a measure space and conjugate exponents $1 < p, q < \infty$,
 $$ \int |f g| \le \Big( \int |f|^p \Big)^{1/p} \Big( \int |g|^q \Big)^{1/q} . $$ {#eq:cond-holder-integral}
-When the two integrals on the right are finite and positive, normalize $f$ and $g$ so that they are 1, apply @eq:cond-young at each point to $a = |f|$ and $b = |g|$, and integrate. As for vectors, the inequality gives Minkowski's inequality, and so the norms $\lVert f \rVert_p = (\int |f|^p)^{1/p}$ of the spaces $L^p$. The dual norm of @def:cond-dual-norm also carries over: for $1 < p < \infty$ every continuous linear functional on $L^p$ is $f \mapsto \int f g$ for a function $g$ in $L^q$, and its norm is $\lVert g \rVert_q$. Our vectors are the case of a measure space with $n$ points, each of mass 1. In this way the $p$-norms of this chapter are a finite model of the function spaces that N6 builds.
+When the two integrals on the right are finite and positive, normalize $f$ and $g$ so that they are 1, apply @eq:cond-young at each point to $a = |f|$ and $b = |g|$, and integrate. As for vectors, the inequality gives Minkowski's inequality, and so the norms $\lVert f \rVert_p = (\int |f|^p)^{1/p}$ of the spaces $L^p$. The dual norm of @def:cond-dual-norm also carries over: for $1 < p < \infty$ every continuous linear functional on $L^p$ is $f \mapsto \int f g$ for a function $g$ in $L^q$, and its norm is $\lVert g \rVert_q$. Our vectors are the case of a measure space with $n$ points, each of mass 1, so the $p$-norms of this chapter are a finite model of the function spaces that N6 builds.
 
 ::: check chk:cond-pictures
 1. Use @eq:cond-hilbert-two to solve $H_2 x = (1, 0)$ and $H_2 x = (1, 1)$.

@@ -1,0 +1,12 @@
+key: mazumder2010
+type: article
+authors: [Rahul Mazumder, Trevor Hastie, Robert Tibshirani]
+title: Spectral regularization algorithms for learning large incomplete matrices
+journal: Journal of Machine Learning Research
+volume: 11
+number: 80
+year: 2010
+pages: 2287-2322
+url: https://www.jmlr.org/papers/v11/mazumder10a.html
+open: true
+note: Introduces soft-impute, which fills the missing entries and soft thresholds the singular values, proves that it decreases the penalized objective, and runs it along a path of penalties with warm starts.

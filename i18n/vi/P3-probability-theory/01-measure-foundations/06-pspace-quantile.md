@@ -1,12 +1,12 @@
 ---
 title: Tạo ra các biến ngẫu nhiên
 source: content/P3-probability-theory/01-measure-foundations/06-pspace-quantile.md
-source_hash: "9de82554"
+source_hash: "7822190b"
 translator: agent
 reviewed_by: ""
 ---
 
-Một chương trình mô phỏng một phân phối cần một cách biến các số đều thành các giá trị của phân phối đó. P1 đã đưa ra một cách, phép biến đổi phân vị. Mục này chạy nó trên một bảng, trên một công thức và trên phân phối hỗn hợp của Mục 1.5. Sau đó mục chỉ ra rằng một số đều là đủ để tạo ra cả một dãy độc lập.
+P1 đã biến các số đều thành các giá trị của một phân phối cho trước bằng phép biến đổi phân vị. Mục này chạy nó trên một bảng, trên một công thức và trên phân phối hỗn hợp của Mục 1.5, rồi tạo ra cả một dãy độc lập từ một số đều.
 
 ::: example ex:pspace-heads-table (Số mặt ngửa trong ba lần tung, rút từ một bảng)
 Số mặt ngửa trong ba lần tung nhận các giá trị $0, 1, 2, 3$ với các xác suất $1/8, 3/8, 3/8, 1/8$. Các tổng tích lũy là $1/8, 1/2, 7/8, 1$. Để rút một giá trị, lấy $u$ đều trong $(0, 1)$ và trả về giá trị đầu tiên có tổng tích lũy đạt tới $u$. Vậy $u = 0.3$ cho $1$, và $u = 0.9$ cho $3$. Với $n = 100000$ lần rút và hạt giống $2$, mẫu có trung bình $1.4947$ (chính xác $1.5$), phương sai $0.7506$ (chính xác $0.75$), và tỉ lệ $0.4968$ các giá trị lớn hơn hoặc bằng $2$ (chính xác $0.5$).
@@ -27,7 +27,7 @@ Phép biến đổi phân vị của phân phối hỗn hợp trong Mục 1.5. (
 2. Cho $\mu_1, \mu_2, \ldots$ là các phân phối trên $\mathbb{R}$. Trên không gian $[0, 1)$ với các tập Borel và độ đo Lebesgue, có các biến ngẫu nhiên độc lập $X_1, X_2, \ldots$ sao cho $X_n$ có phân phối $\mu_n$ với mỗi $n$.
 :::
 
-Phần thứ nhất là P1, @thm:quantile-transform, và N6 chứng minh lại nó trong @prop:omeas-quantile. Chứng minh của nó chỉ dài một dòng. Hàm $F^{-1}$ không giảm, nên nó là hàm Borel. Theo quy tắc đổi chỗ, $\mathbb{P}(F^{-1}(U) \le x) = \mathbb{P}(U \le F(x)) = F(x)$. Phần thứ hai cần một ý tưởng mới, và ta chứng minh nó sau thuật toán.
+Phần thứ nhất là P1, @thm:quantile-transform, và N6 chứng minh lại nó trong @prop:omeas-quantile. Hàm $F^{-1}$ không giảm, nên nó là hàm Borel. Theo quy tắc đổi chỗ, $\mathbb{P}(F^{-1}(U) \le x) = \mathbb{P}(U \le F(x)) = F(x)$. Phần thứ hai cần một ý tưởng mới, và ta chứng minh nó sau thuật toán.
 
 ::: algorithm alg:pspace-quantile (Lấy mẫu một phân phối bằng phép biến đổi phân vị)
 1. Rút $u$ đều trong $(0, 1)$. Nếu bộ sinh cho $u = 0$, rút lại.
@@ -103,7 +103,7 @@ Cố định $n$ và $\ell$. Lấy các khoảng nhị phân $I_1, \ldots, I_n$ 
 Bây giờ cho $F_n$ là hàm phân phối của $\mu_n$, và đặt $X_n = F_n^{-1}(U_n)$. Theo phần 1, $X_n$ có phân phối $\mu_n$. Các $X_n$ là hàm của các $U_n$ độc lập, mỗi biến là hàm của chỉ một $U_n$, nên chúng độc lập (P1, @prop:jd-functions-independent).
 :::
 
-Vậy không gian $[0, 1)$ với độ đo Lebesgue mang được mọi dãy phân phối độc lập mà ta cần cho đến Chương 13, nơi chuyển động Brown cần cả một họ biến có lực lượng continuum. Một chương trình làm điều tương tự với một dòng bit ngẫu nhiên. Trong cả hai trường hợp, không gian là một công cụ, còn các định lý nói về các phân phối.
+Vậy không gian $[0, 1)$ với độ đo Lebesgue mang được mọi dãy phân phối độc lập mà ta cần cho đến Chương 13, nơi chuyển động Brown cần cả một họ biến có lực lượng continuum.
 
 ::: pitfall pit:pspace-split-precision (Một số dấu phẩy động chỉ có hữu hạn chữ số)
 Một bộ sinh trả về một số dấu phẩy động với $53$ chữ số nhị phân ngẫu nhiên. Khi chia cho $m$ người chơi, mỗi người nhận $\lfloor 53/m \rfloor$ hoặc $\lceil 53/m \rceil$ chữ số, nên các giá trị của người đó là bội của khoảng $2^{-53/m}$. Với $m = 2$, số này là $2^{-26} \approx 1.5 \times 10^{-8}$, vẫn ổn. Với $m = 20$, mười ba người nhận $3$ chữ số và bảy người nhận $2$ chữ số, nên các biến “đều” chỉ nhận tám hoặc bốn giá trị. Một chương trình cần nhiều biến độc lập thì rút một số mới cho mỗi biến. Cách chia của @eq:pspace-deal là một chứng minh, không phải một phương pháp cho máy tính.

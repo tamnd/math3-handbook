@@ -1,7 +1,7 @@
 ---
 title: Hình cầu, tập bị chặn và đường kính
 source: content/N3-real-analysis/01-metric-spaces/06-ms-balls.md
-source_hash: "b797ad10"
+source_hash: "d4816bfb"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,8 +21,6 @@ $$ \overline{B}(x, r) = \{ y \in X : d(x, y) \le r \} . $$
 Mỗi hình cầu chứa tâm $x$ của nó, vì $d(x, x) = 0 < r$. Trong $\mathbb{R}$, hình cầu mở $B(x, r)$ là khoảng $(x - r, x + r)$ và hình cầu đóng là $[x - r, x + r]$. Trong mặt phẳng, các hình cầu bán kính 1 quanh gốc tọa độ là ba tập của @fig:ms-opening, mỗi tập ứng với một trong các mêtric $d_1$, $d_2$ và $d_\infty$. Trong một không gian con $Y$ của $X$, hình cầu quanh một điểm $y$ của $Y$ là hình cầu của $X$ thu hẹp lại trên $Y$: nó là $B(y, r) \cap Y$. Ví dụ, trong $[0, 1]$ xem như một không gian con của $\mathbb{R}$, hình cầu mở bán kính $\tfrac12$ quanh $0$ là $[0, \tfrac12)$.
 
 ## Một bộ sưu tập hình cầu
-
-Với các mêtric khác, hình cầu có những hình dạng khác xa hình tròn, và các hình dạng đó cho biết nhiều điều về một mêtric.
 
 ::: example ex:ms-ball-gallery (Hình cầu theo nhiều mêtric)
 1. Theo mêtric rời rạc, $B(x, r) = \{x\}$ khi $r \le 1$ và $B(x, r) = X$ khi $r > 1$. Hình cầu đóng $\overline{B}(x, 1)$ là toàn bộ $X$, trong khi hình cầu mở cùng bán kính là $\{x\}$.
@@ -70,7 +68,7 @@ Một tập khác rỗng là bị chặn khi và chỉ khi đường kính của
 
 ## Khoảng cách từ một điểm đến một tập
 
-Khoảng cách từ một thị trấn tới bờ biển, hay từ một điểm tới một đường thẳng trong mặt phẳng, là một khoảng cách từ một điểm đến một tập. Đó là khoảng cách nhỏ nhất từ điểm đó tới một điểm của tập, nếu có một khoảng cách nhỏ nhất.
+Khoảng cách từ một điểm đến một tập là khoảng cách nhỏ nhất từ điểm đó tới một điểm của tập, nếu có một khoảng cách nhỏ nhất.
 
 ::: definition def:ms-distance-to-set (Khoảng cách từ một điểm đến một tập)
 Cho $A$ là một tập khác rỗng của một không gian mêtric $X$, và $x \in X$. **Khoảng cách đến một tập** $A$ từ điểm $x$ là
@@ -105,7 +103,7 @@ Với mỗi $a \in A$, bất đẳng thức tam giác cho $d(x, A) \le d(x, a) \
 ::: lean prop:ms-distance-to-set-lipschitz
 :::
 
-Với $A = \{z\}$, đây là @prop:ms-reverse-triangle. Trong ngôn ngữ của N1, hàm $x \mapsto d(x, A)$ thỏa mãn một điều kiện Lipschitz với hằng số 1. Chương 5 dùng hàm này để xây dựng các hàm liên tục nhận các giá trị cho trước trên hai tập đóng rời nhau.
+Với $A = \{z\}$, đây là @prop:ms-reverse-triangle. Trong ngôn ngữ của N1, hàm $x \mapsto d(x, A)$ thỏa mãn một điều kiện Lipschitz với hằng số 1.
 
 ::: check chk:ms-balls
 1. Mô tả hình cầu mở $B(0, 1)$ của $\mathbb{R}$ với mêtric $|\arctan x - \arctan y|$.

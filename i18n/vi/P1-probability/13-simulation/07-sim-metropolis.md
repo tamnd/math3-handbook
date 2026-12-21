@@ -1,24 +1,22 @@
 ---
 title: Xích Markov và thuật toán Metropolis
 source: content/P1-probability/13-simulation/07-sim-metropolis.md
-source_hash: "5e3fd108"
+source_hash: "a16ec707"
 translator: agent
 reviewed_by: ""
 ---
 
-Các bộ lấy mẫu cho đến giờ đều tạo ra các mẫu độc lập. Với nhiều phân phối, việc này quá khó. Có thể kể phân phối vị trí của một nghìn nguyên tử trong một chất khí, và phân phối của các tham số của một mô hình khi biết dữ liệu. Mỗi phân phối như vậy có một mật độ mà một chương trình tính được, sai khác một hằng số. Không gian có số chiều cao, và không ai biết một hàm bao tốt cho phép loại bỏ. Năm 1953, Nicholas Metropolis, Arianna Rosenbluth, Marshall Rosenbluth, Augusta Teller và Edward Teller tìm ra một lối đi vòng qua khó khăn này trên một trong những máy tính đầu tiên [@metropolis1953]. Hãy từ bỏ tính độc lập. Hãy dựng một xích Markov có phân phối dừng là phân phối đích, và chạy nó. Định lý ergodic của Chương 12 lo phần còn lại.
+Các bộ lấy mẫu cho đến giờ đều tạo ra các mẫu độc lập. Với nhiều phân phối, việc này quá khó. Một phân phối như vậy có một mật độ mà một chương trình tính được, sai khác một hằng số. Không gian có số chiều cao, và không ai biết một hàm bao tốt cho phép loại bỏ. Năm 1953, Nicholas Metropolis, Arianna Rosenbluth, Marshall Rosenbluth, Augusta Teller và Edward Teller tìm ra một lối đi vòng qua khó khăn này trên một trong những máy tính đầu tiên [@metropolis1953]. Hãy từ bỏ tính độc lập. Hãy dựng một xích Markov có phân phối dừng là phân phối đích, và chạy nó. Định lý ergodic của Chương 12 lo phần còn lại.
 
 ## Mô phỏng một xích
 
-@alg:markov-simulate mô phỏng một xích Markov với một ma trận chuyển cho trước: ở mỗi bước, nó lấy trạng thái tiếp theo từ hàng của trạng thái hiện tại, bằng phương pháp bảng của @sec:sim-discrete. Với một xích tối giản trên một tập hữu hạn có phân phối dừng $\pi$, định lý ergodic (@thm:markov-ergodic) nói rằng với mỗi hàm $f$,
-$$ \frac1n \sum_{t=0}^{n-1} f(X_t) \to \sum_{i} \pi(i) f(i) \quad \text{với xác suất 1} . $$
-Vậy đường đi của xích là một nguồn mẫu của $\pi$. Nếu xích còn không tuần hoàn, thì phân phối của $X_n$ hội tụ đến $\pi$ (@thm:markov-convergence), và một trạng thái ở cuối đường đi gần với một mẫu của $\pi$.
+@alg:markov-simulate mô phỏng một xích Markov bằng phương pháp bảng của @sec:sim-discrete. Với một xích tối giản trên một tập hữu hạn, các trung bình dọc theo đường đi hội tụ đến các trung bình theo phân phối dừng $\pi$ (@thm:markov-ergodic), nên đường đi là một nguồn mẫu của $\pi$.
 
-Câu hỏi là làm sao dựng một xích có một phân phối dừng cho trước. Cân bằng chi tiết cho câu trả lời: một phân phối $\pi$ với $\pi(i) P(i, j) = \pi(j) P(j, i)$ với mọi $i, j$ là phân phối dừng của $P$ (@prop:detailed-balance-stationary).
+Cân bằng chi tiết cho một cách dựng xích có một phân phối dừng cho trước: một phân phối $\pi$ với $\pi(i) P(i, j) = \pi(j) P(j, i)$ với mọi $i, j$ là phân phối dừng của $P$ (@prop:detailed-balance-stationary).
 
 ## Xích Metropolis
 
-Cho $S$ là một tập hữu hạn và $\pi$ là một phân phối trên $S$ với $\pi(i) > 0$ với mọi $i$. Cho $Q$ là một ma trận chuyển đối xứng trên $S$: $Q(i, j) = Q(j, i)$. Ta gọi $Q$ là đề xuất. Nó là một cách di chuyển đơn giản, chẳng hạn một bước đến một láng giềng ngẫu nhiên, và nó không biết gì về $\pi$.
+Cho $S$ là một tập hữu hạn và $\pi$ là một phân phối trên $S$ với $\pi(i) > 0$ với mọi $i$. Cho $Q$ là một ma trận chuyển đối xứng trên $S$: $Q(i, j) = Q(j, i)$. Ta gọi $Q$ là đề xuất.
 
 ::: algorithm alg:metropolis (Thuật toán Metropolis)
 Đầu vào: một phân phối $\pi$ trên $S$, đã biết sai khác một thừa số hằng, một đề xuất đối xứng $Q$, một điểm xuất phát $x_0$ và một số bước $n$. Đầu ra: một đường đi $x_0, x_1, \dots, x_n$.
@@ -30,7 +28,7 @@ Cho $S$ là một tập hữu hạn và $\pi$ là một phân phối trên $S$ v
 5. Trả về $x_0, x_1, \dots, x_n$.
 :::
 
-Bước 3 chấp nhận với xác suất $\min\big(1, \pi(j) / \pi(i)\big)$. Một bước đi lên đến một trạng thái có xác suất cao hơn luôn được chấp nhận. Một bước đi xuống được chấp nhận với tỉ số của hai xác suất. Thuật toán chỉ dùng các tỉ số giữa các giá trị của $\pi$, nên một thừa số hằng của $\pi$ bị triệt tiêu. Đây là tính chất làm cho phương pháp hữu ích: hằng số của một phân phối trên một tập khổng lồ là một tổng trên cả tập, và không ai tính được nó.
+Bước 3 chấp nhận với xác suất $\min\big(1, \pi(j) / \pi(i)\big)$. Thuật toán chỉ dùng các tỉ số giữa các giá trị của $\pi$, nên một thừa số hằng của $\pi$ bị triệt tiêu.
 
 ::: theorem thm:metropolis-stationary (Xích Metropolis có phân phối dừng π)
 Đường đi của @alg:metropolis là một xích Markov với ma trận chuyển
@@ -52,7 +50,7 @@ Nếu $Q(i, j) > 0$, thì $P(i, j) > 0$, vì $\pi(j) > 0$. Vậy mỗi đường
 
 ## Một xích trên đường thẳng thực
 
-Cùng thuật toán đó chạy được trên đường thẳng thực, với một mật độ $f$ thay cho $\pi$. Từ trạng thái $x$, đề xuất $y = x + w (2V' - 1)$, một điểm đều trong $[x - w, x + w]$. Đề xuất này đối xứng: mật độ của $y$ khi biết $x$ là $\frac1{2w}$ trên $|y - x| \le w$, bằng mật độ của $x$ khi biết $y$. Chấp nhận $y$ với xác suất $\min(1, f(y) / f(x))$. Chứng minh của @thm:metropolis-stationary với tích phân thay cho tổng cho thấy $f$ là mật độ dừng: nếu $X_0$ có mật độ $f$, thì $X_1$ cũng vậy. Ta dùng điều này mà không chứng minh.
+Cùng thuật toán đó chạy được trên đường thẳng thực, với một mật độ $f$ thay cho $\pi$. Từ trạng thái $x$, đề xuất $y = x + w (2V' - 1)$, một điểm đều trong $[x - w, x + w]$. Đề xuất này đối xứng. Chấp nhận $y$ với xác suất $\min(1, f(y) / f(x))$. Chứng minh của @thm:metropolis-stationary với tích phân thay cho tổng cho thấy $f$ là mật độ dừng. Ta dùng điều này mà không chứng minh.
 
 ::: example ex:sim-two-humps (Một ví dụ mẫu: một mật độ có hai bướu)
 Cho $f(x) \propto e^{-(x - 2)^2/2} + e^{-(x + 2)^2/2}$, hỗn hợp của $\mathcal N(-2, 1)$ và $\mathcal N(2, 1)$ với các trọng số bằng nhau. Trung bình của nó là 0 và $\mathbb{E}[X^2] = 1 + 4 = 5$. Phép thử của gói chạy $2 \cdot 10^5$ bước từ $x_0 = 0$ với ba cỡ bước $w$, và bỏ đi 1000 trạng thái đầu tiên.
@@ -74,11 +72,11 @@ Xích Metropolis cho mật độ có hai bướu tại $-2$ và $2$, với các 
 
 ## Khoảng sai số cho một xích
 
-Các trạng thái của một xích phụ thuộc nhau, nên sai số chuẩn $s_n / \sqrt n$ của @def:monte-carlo-estimator sai đối với trung bình của chúng. Chương 12 đã phát biểu một định lý giới hạn trung tâm cho các xích, trong đó phương sai chứa các tương quan giữa $f(X_t)$ và $f(X_{t+s})$ với mọi độ trễ $s$. Với một xích di chuyển chậm, các tương quan này dương và lớn, và sai số thực lớn gấp nhiều lần $s_n / \sqrt n$.
+Các trạng thái của một xích phụ thuộc nhau, nên sai số chuẩn $s_n / \sqrt n$ của @def:monte-carlo-estimator sai đối với trung bình của chúng. Với một xích di chuyển chậm, các tương quan giữa $f(X_t)$ và $f(X_{t+s})$ dương và lớn, và sai số thực lớn gấp nhiều lần $s_n / \sqrt n$.
 
 Một cách khắc phục đơn giản là phương pháp trung bình theo lô. Cắt đường đi độ dài $n$ thành $b$ lô có độ dài $n / b$, chẳng hạn $b = 20$. Nếu các lô dài hơn nhiều so với thời gian xích cần để quên trạng thái của nó, thì các trung bình của chúng gần như độc lập. Khi đó sai số chuẩn của $b$ trung bình lô, tức là độ lệch chuẩn mẫu của chúng chia cho $\sqrt b$, là một khoảng sai số trung thực. Hàm `BatchMeans` của gói tính nó.
 
-Với các lần chạy của @ex:sim-two-humps, sai số chuẩn ngây thơ $s_n / \sqrt n$ là $0.0050$ cho cả hai cỡ bước. Với 20 lô, khoảng sai số là $0.0250$ với $w = 2.5$, lớn gấp năm lần, và $0.0957$ với $w = 0.5$, lớn gấp mười chín lần. Vậy trung bình $0.145$ của xích chậm nằm trong phạm vi hai sai số chuẩn trung thực của nó tính từ trung bình thực 0, còn khoảng sai số ngây thơ sẽ coi nó là một thất bại rõ ràng. Các trung bình lô của xích chậm dao động giữa hai bướu, và khoảng sai số rộng, đúng như nó phải thế.
+Với các lần chạy của @ex:sim-two-humps, sai số chuẩn ngây thơ $s_n / \sqrt n$ là $0.0050$ cho cả hai cỡ bước. Với 20 lô, khoảng sai số là $0.0250$ với $w = 2.5$, lớn gấp năm lần, và $0.0957$ với $w = 0.5$, lớn gấp mười chín lần. Vậy trung bình $0.145$ của xích chậm nằm trong phạm vi hai sai số chuẩn trung thực của nó tính từ trung bình thực 0, còn khoảng sai số ngây thơ sẽ coi nó là một thất bại rõ ràng.
 
 ::: pitfall pit:sim-mcmc-no-mixing (Một xích chưa trộn đều)
 Một xích có thể trông ổn định mà vẫn sai. Dời các bướu của @ex:sim-two-humps đến $-4$ và $4$, lấy $w = 0.5$ và xuất phát tại $x_0 = 4$. Trong 100 lần chạy, mỗi lần $10^4$ bước, 88 lần chạy không bao giờ vào nửa trái của đường thẳng, và các tổ chức đồ của chúng trông như một phân phối chuẩn tốt quanh 4. Không có gì trong một đường đi như vậy cho thấy bướu còn lại. Với $w = 2.5$, 99 trong 100 lần chạy đã vượt qua. Hãy chạy nhiều xích từ các điểm xuất phát khác nhau, so sánh các trung bình của chúng, và ưu tiên các đề xuất có thể vượt qua các khoảng trống giữa các vùng có mật độ cao.

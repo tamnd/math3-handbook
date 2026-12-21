@@ -8,13 +8,13 @@ Least squares is older than the calculus of several variables in its modern form
 
 The signs of a quadratic form, which decide the second derivative test, were sorted out in the nineteenth century. Sylvester proved in 1852 that the numbers of positive and of negative squares in a form do not depend on the choice of variables [@sylvester1852]. This law of inertia makes the kinds of @sec:ext-quadratic well defined. In the calculus of Genocchi of 1884, Peano added notes with counterexamples to the textbooks of the time [@genocchi1884]. Among them is a criticism of the claim that a minimum along each line through a point gives a minimum at the point, the claim refuted by @ex:ext-peano.
 
-Cauchy proposed gradient descent in a note of 1847, as a method to solve systems of equations: he made the sum of the squares of the equations smaller step by step [@cauchy1847]. The method came back with the computers of the twentieth century. Rosenbrock introduced his curved valley in 1960 as a hard test for such methods [@rosenbrock1960], and Armijo published the backtracking rule in 1966 [@armijo1966].
+Cauchy proposed gradient descent in a note of 1847, as a method to solve systems of equations: he made the sum of the squares of the equations smaller step by step [@cauchy1847]. Rosenbrock introduced his curved valley in 1960 as a hard test for such methods [@rosenbrock1960], and Armijo published the backtracking rule in 1966 [@armijo1966].
 
-The mountain pass argument of @exr:ext-mountain-pass goes back to Courant, who used minimax over paths for unstable minimal surfaces in his book of 1950 [@courant1950]. Ambrosetti and Rabinowitz proved the version in infinite dimensions in 1973 [@ambrosetti1973]. It became a standard tool for finding solutions of nonlinear differential equations as saddle points of an energy.
+The mountain pass argument of @exr:ext-mountain-pass goes back to Courant, who used minimax over paths for unstable minimal surfaces in his book of 1950 [@courant1950]. Ambrosetti and Rabinowitz proved the version in infinite dimensions in 1973 [@ambrosetti1973].
 
 ## Where it goes
 
-Chapter 8 uses the Hessian matrix again in Newton's method in $\mathbb{R}^n$, which solves $\nabla f = \mathbf{0}$ in a few steps where gradient descent needs thousands. Chapter 9 finds the extrema of a function on a curve or a surface, such as the boundary circle of @ex:ext-disc, with Lagrange multipliers. The volumes on optimization take up convex functions and gradient descent, with its many variants, at full length. The second derivative test returns in the study of the equilibria of mechanical systems, where a minimum of the energy is a stable state.
+Chapter 8 uses the Hessian matrix again in Newton's method in $\mathbb{R}^n$, which solves $\nabla f = \mathbf{0}$ in a few steps where gradient descent needs thousands. Chapter 9 finds the extrema of a function on a curve or a surface, such as the boundary circle of @ex:ext-disc, with Lagrange multipliers. The volumes on optimization take up convex functions and gradient descent at full length.
 
 ## Other books
 

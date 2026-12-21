@@ -1,7 +1,7 @@
 ---
 title: Độc lập đại số
 source: content/A5-galois-theory/11-algebraic-closure/04-aclo-independence.md
-source_hash: "2ded3bcc"
+source_hash: "3f1f3603"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,8 +25,6 @@ Vậy các phần tử độc lập đại số hành xử đúng như các bi�
 4. Các phần tử $x + y$ và $xy$ của $\mathbb{Q}(x, y)$ độc lập. Chúng là các hệ số của $(T - x)(T - y)$, và @exr:aclo-symmetric-independent chứng minh tính độc lập của chúng bằng cách so sánh các bậc siêu việt.
 5. Trên $\mathbb{Q}$, mọi danh sách chứa một số đại số đều phụ thuộc: nếu $\alpha$ là một nghiệm của $m$ thì $f = m(x_i)$, với $x_i$ là biến ứng với $\alpha$, là một đa thức khác không triệt tiêu. Vậy $\sqrt 2$ và $\pi$ phụ thuộc.
 :::
-
-Người ta chưa biết $e$ và $\pi$ có độc lập đại số trên $\mathbb{Q}$ hay không. Người ta thậm chí chưa biết $e + \pi$ có vô tỉ hay không. Năm 1996, Nesterenko chứng minh $\pi$ và $e^\pi$ độc lập, nhưng những kết quả như vậy rất hiếm.
 
 ## Ghép thêm một phần tử
 
@@ -71,7 +69,7 @@ Hai kết quả nói rằng “đại số trên $K(S)$” hành xử giống nh
 3. Nếu $t \in \operatorname{cl}(S)$ thì $t \in \operatorname{cl}(S_0)$ với một $S_0 \subseteq S$ hữu hạn, vì một đa thức có hữu hạn hệ số.
 4. Tính chất trao đổi của @prop:aclo-exchange.
 
-Bao tuyến tính trong một không gian vectơ có cùng bốn tính chất này, và các chứng minh ở mục sau chỉ dùng chúng. Vì vậy mục sau có thể đi theo chứng minh rằng mọi cơ sở của một không gian vectơ có cùng số phần tử (@thm:dimension-well-defined) với cùng chiến lược.
+Bao tuyến tính trong một không gian vectơ có cùng bốn tính chất này, và mục sau chỉ dùng chúng, đi theo chứng minh rằng mọi cơ sở của một không gian vectơ có cùng số phần tử (@thm:dimension-well-defined).
 
 ::: check chk:aclo-independence
 1. Chỉ ra rằng $x^2$ và $y^3$ độc lập đại số trong $\mathbb{Q}(x, y)$, còn $x^2$, $y^3$ và $xy$ thì không.

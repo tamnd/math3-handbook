@@ -36,7 +36,7 @@ Such an increasing sequence of σ-algebras is a filtration, the subject of Chapt
 
 ## The Doob-Dynkin lemma
 
-In @ex:pspace-dice-partition, the variable $Y$ is constant on each cell of $X$, and so it is a function of $X$. The next result says that this holds in general: a real variable that $\sigma(X)$ decides is a measurable function of $X$. It is called the **Doob-Dynkin lemma**. @fig:pspace-doob-dynkin shows the idea.
+In @ex:pspace-dice-partition, the variable $Y$ is constant on each cell of $X$, and so it is a function of $X$. The **Doob-Dynkin lemma** says that this holds in general. @fig:pspace-doob-dynkin shows the idea.
 
 ::: figure fig:pspace-doob-dynkin {fig=p3-pspace-doob-dynkin width=0.9}
 A variable $Y$ that is $\sigma(X)$-measurable is constant on each cell of $X$, so it factors through the values of $X$: $Y = g(X)$. Here $X$ has the three values of @fig:pspace-partition, and $g(-1) = g(1) = 1$, $g(0) = 0$ gives $Y = |X|$.
@@ -58,9 +58,7 @@ For the converse, assume that $Y$ is $\sigma(X)$-measurable. We go in three step
 *Limits.* In general, let $h_n(y) = \max(-n, \min(n, 2^{-n} \lfloor 2^n y \rfloor))$. Each $h_n$ is a Borel function with finitely many values, and $h_n(y) \to y$ for each real $y$. The variable $Y_n = h_n(Y)$ is simple and $\sigma(X)$-measurable, so $Y_n = g_n(X)$ with $g_n$ measurable, by the second step. Let $L$ be the set of the $e \in E$ for which $g_n(e)$ converges in $\mathbb{R}$. It is in $\mathcal{E}$, by the argument of @ex:pspace-limits. Put $g = \lim_n g_n$ on $L$ and $g = 0$ off $L$. Then $g$ is measurable. For each $\omega$, the sequence $g_n(X(\omega)) = Y_n(\omega)$ converges to $Y(\omega)$, so $X(\omega) \in L$ and $g(X(\omega)) = Y(\omega)$.
 :::
 
-The proof never used the probability $\mathbb{P}$, and the same holds for a $Y$ with values in $\mathbb{R}^n$, coordinate by coordinate (@exr:pspace-doob-dynkin-vector). The function $g$ is not unique. Its values off the range of $X$ are free, and they do not matter. Mathlib states the lemma for values in a standard Borel space as `Measurable.exists_eq_measurable_comp`, and @exr:pspace-lean checks it in Lean.
-
-The lemma links two views of conditioning. P1, Chapter 8 defined $\mathbb{E}[Y \mid X]$ for a discrete $X$ as a function $g(X)$ of $X$. Chapter 9 defines $\mathbb{E}[Y \mid \mathcal{G}]$ for a σ-algebra $\mathcal{G}$ as a $\mathcal{G}$-measurable variable. With $\mathcal{G} = \sigma(X)$, the lemma says that the two are the same kind of object: a $\sigma(X)$-measurable variable is a function of $X$.
+The proof never used the probability $\mathbb{P}$, and the same holds for a $Y$ with values in $\mathbb{R}^n$, coordinate by coordinate (@exr:pspace-doob-dynkin-vector). The function $g$ is not unique, since its values off the range of $X$ are free. @exr:pspace-lean checks the lemma in Lean.
 
 ::: example ex:pspace-sum-max (What a pair decides)
 Let $X_1$ and $X_2$ be the scores of two dice, $S = X_1 + X_2$ and $M = \max(X_1, X_2)$. Is $M$ a function of $S$? No: $S = 7$ for $(1, 6)$, with $M = 6$, and for $(3, 4)$, with $M = 4$. So $M$ is not $\sigma(S)$-measurable, and by the lemma there is no $g$ with $M = g(S)$. Is the pair $(X_1, X_2)$, up to order, a function of $(S, M)$? Yes: the smaller score is $S - M$. So $\sigma(S, M) = \sigma(\min(X_1, X_2), \max(X_1, X_2))$. This σ-algebra has $21$ cells, the unordered pairs of scores. It is smaller than $\sigma(X_1, X_2)$, which has $36$ cells.

@@ -1,0 +1,12 @@
+key: bickel2009
+type: article
+authors: [Peter J. Bickel, Ya'acov Ritov, Alexandre B. Tsybakov]
+title: Simultaneous analysis of Lasso and Dantzig selector
+journal: The Annals of Statistics
+volume: 37
+number: 4
+year: 2009
+pages: 1705-1732
+doi: 10.1214/08-AOS620
+open: true
+note: Introduces the restricted eigenvalue condition and proves under it that the prediction error of the lasso is of the order s log p / n for a vector with s nonzero entries, and the same for the Dantzig selector.

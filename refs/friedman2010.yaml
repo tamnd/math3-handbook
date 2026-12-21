@@ -1,0 +1,12 @@
+key: friedman2010
+type: article
+authors: [Jerome Friedman, Trevor Hastie, Robert Tibshirani]
+title: Regularization paths for generalized linear models via coordinate descent
+journal: Journal of Statistical Software
+volume: 33
+number: 1
+year: 2010
+pages: 1-22
+doi: 10.18637/jss.v033.i01
+open: true
+note: Computes the lasso and the elastic net for linear and logistic models by cyclic coordinate descent with warm starts along a decreasing grid of the penalty weight, the method of the R package glmnet.

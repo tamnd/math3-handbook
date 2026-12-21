@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="259.64pt" height="158.22pt" viewBox="0 0 259.64 158.22">
 <!-- figure c3-qra-subspace from figs/C3/c3-qra-subspace.py, function subspace; fig:qra-subspace -->
-<metadata id="m3-figure">{"name": "c3-qra-subspace", "source": "figs/C3/c3-qra-subspace.py", "function": "subspace", "labels": ["fig:qra-subspace"], "sha256": "037ea5d7686a5e312e1d1379618c6c5ce61ee84263c9854b37cea206ae32ec4b", "alt": "A picture in space. A grey horizontal square is the plane of e_1 and e_2. From the origin come two grey arrows for k = 0, pointing well out of the square, with dotted lines down to it. Dotted paths lead from their tips through the tips for k = 1 and 2 to a black and an accent arrow for k = 3, which lie almost in the square."}</metadata>
+<metadata id="m3-figure">{"name": "c3-qra-subspace", "source": "figs/C3/c3-qra-subspace.py", "function": "subspace", "labels": ["fig:qra-subspace"], "sha256": "e26a634c41a3e4728b4d8ee2cb3c9d69ea4c6bbb5fb8d3b22dccb2103b59277f", "alt": "A picture in space. A grey horizontal square is the plane of e_1 and e_2. From the origin come two grey arrows for k = 0, pointing well out of the square, with dotted lines down to it. Dotted paths lead from their tips through the tips for k = 1 and 2 to a black and an accent arrow for k = 3, which lie almost in the square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -85,11 +85,12 @@
 <use xlink:href="#glyph-1-1" x="168.492" y="143.226"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="198.986" y="84.039"/>
+<use xlink:href="#glyph-0-0" x="198.365" y="78.223"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="201.667" y="85.705"/>
+<use xlink:href="#glyph-1-2" x="201.046" y="79.889"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 182.6 118.54 L 174.94 118.54 C 174.39 118.54 173.95 118.99 173.95 119.54 L 173.95 125.95 C 173.95 126.5 174.39 126.95 174.94 126.95 L 182.6 126.95 C 183.15 126.95 183.59 126.5 183.59 125.95 L 183.59 119.54 C 183.59 118.99 183.15 118.54 182.6 118.54 Z M 182.6 118.54 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="175.432" y="123.569"/>
 </g>
@@ -105,6 +106,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-2" x="128.383" y="31.451"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 190.39 69.89 L 182.72 69.89 C 182.18 69.89 181.73 70.33 181.73 70.88 L 181.73 77.29 C 181.73 77.84 182.18 78.29 182.72 78.29 L 190.39 78.29 C 190.93 78.29 191.38 77.84 191.38 77.29 L 191.38 70.88 C 191.38 70.33 190.93 69.89 190.39 69.89 Z M 190.39 69.89 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="183.218" y="74.91"/>
 </g>

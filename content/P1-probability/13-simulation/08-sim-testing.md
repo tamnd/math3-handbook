@@ -2,18 +2,18 @@
 title: Testing a generator and a sampler
 ---
 
-Each method of this chapter is correct for ideal uniform numbers, and each program can still be wrong. The generator can be weak, the sampler can have a bug, an envelope can be too low (@pit:sim-wrong-envelope). Tests find such faults. They compare the output of a program with the law that it should have. A test can show that a sampler is wrong. It can never show that a sampler is right; it can only fail to find a fault. This section gives two tests of a sampler and one famous failure of a generator.
+Each method of this chapter is correct for ideal uniform numbers, and each program can still be wrong. The generator can be weak, the sampler can have a bug, an envelope can be too low (@pit:sim-wrong-envelope). Tests find such faults. They compare the output of a program with the law that it should have.
 
 ## The chi-squared statistic
 
-Let a sampler draw $n$ values, each in one of $k$ cells, such as the faces of a die or the values of a discrete law. The law says that a value falls in the cell $i$ with the probability $p_i$. Let $O_i$ be the number of values in the cell $i$, the observed count, and $E_i = n p_i$ the expected count.
+Let a sampler draw $n$ values, each in one of $k$ cells. The law says that a value falls in the cell $i$ with the probability $p_i$. Let $O_i$ be the number of values in the cell $i$, the observed count, and $E_i = n p_i$ the expected count.
 
 ::: definition def:sim-chi-squared (Chi-squared statistic)
 The **chi-squared statistic** of the counts $O_1, \dots, O_k$ against the probabilities $p_1, \dots, p_k$ is
 $$ X^2 = \sum_{i=1}^{k} \frac{(O_i - E_i)^2}{E_i} , \qquad E_i = n p_i . $$
 :::
 
-A large $X^2$ says that some counts are far from their expected values, measured in the natural scale of each cell. How large is large? The mean of $X^2$ is easy.
+A large $X^2$ says that some counts are far from their expected values, measured in the natural scale of each cell. The mean of $X^2$ is easy.
 
 ::: proposition prop:sim-chi-squared-mean (The mean of the statistic)
 If the $n$ values are independent and each falls in the cell $i$ with the probability $p_i > 0$, then $\mathbb{E}[X^2] = k - 1$.
@@ -24,7 +24,7 @@ Each $O_i$ is the number of successes in $n$ independent trials with the probabi
 $$ \mathbb{E}[X^2] = \sum_{i=1}^{k} \frac{n p_i (1 - p_i)}{n p_i} = \sum_{i=1}^{k} (1 - p_i) = k - 1 . $$
 :::
 
-The mean is $k - 1$ and not $k$ because the counts add up to $n$: once $k - 1$ of them are known, the last one is fixed. Karl Pearson proved in 1900 that the law of $X^2$ tends to the chi-squared law with $k - 1$ degrees of freedom, $\chi^2(k - 1)$ of @def:cl-chi-squared, as $n \to \infty$ [@pearson1900]. We state this without proof. The approximation is good when each $E_i$ is at least 5. The 95 percent points of these laws, the numbers $c$ with $\mathbb{P}(\chi^2(k - 1) > c) = 0.05$, are:
+Karl Pearson proved in 1900 that the law of $X^2$ tends to the chi-squared law with $k - 1$ degrees of freedom, $\chi^2(k - 1)$ of @def:cl-chi-squared, as $n \to \infty$ [@pearson1900]. We state this without proof. The approximation is good when each $E_i$ is at least 5. The 95 percent points of these laws, the numbers $c$ with $\mathbb{P}(\chi^2(k - 1) > c) = 0.05$, are:
 
 | $k - 1$ | 1 | 2 | 3 | 4 | 5 | 9 |
 |---|---:|---:|---:|---:|---:|---:|
@@ -36,7 +36,7 @@ The test rejects the law at the level $0.05$ when $X^2 > c$. A correct sampler f
 
 For a continuous law there are no cells. Chapter 3 compared a sample $x_1, \dots, x_n$ with $F$ through the empirical distribution function $F_n(x) = \frac1n \#\{k : x_k \le x\}$ and the distance
 $$ D_n = \sup_x |F_n(x) - F(x)| , $$
-which a program computes from the sorted sample (@fig:rv-ecdf). The function `KS` of `examples/P1/sampling` computes it. The test needs to know how large $D_n$ is for a correct sampler, and the inverse transform answers a part of this question.
+which a program computes from the sorted sample (@fig:rv-ecdf). The function `KS` of `examples/P1/sampling` computes it.
 
 ::: proposition prop:sim-ks-free (The law of the distance does not depend on F)
 Let $X_1, \dots, X_n$ be independent with a continuous distribution function $F$. Then the law of $D_n$ is the same for all such $F$: it is the law of $\sup_{0 \le t \le 1} |G_n(t) - t|$, where $G_n$ is the empirical distribution function of $n$ independent uniform variables on $(0, 1)$.
@@ -54,23 +54,23 @@ We state this without proof. Since $K(1.36) \approx 0.95$, the Kolmogorov-Smirno
 | rejection from the exponential | $\mathcal N(0, 1)$ | $0.00173$ |
 | Box-Muller, first coordinate | $\mathcal N(0, 1)$ | $0.00142$ |
 
-The test needs a fixed law. Sometimes the parameters of $F$, such as the mean and the variance of a normal law, are estimated from the same sample. Then $D_n$ is smaller than the table says, and the bound $1.36 / \sqrt n$ is too generous.
+The test needs a fixed law. If the parameters of $F$ are estimated from the same sample, then $D_n$ is smaller than the table says, and the bound $1.36 / \sqrt n$ is too generous.
 
 ## The quantile-quantile plot
 
 A number such as $D_n$ says how far a sample is from a law, but not in which way. A picture shows it. Sort the sample, $x_{(1)} \le \dots \le x_{(n)}$, and plot the points
 $$ \Big( F^{-1}\Big( \frac{k - \frac12}{n} \Big), \ x_{(k)} \Big) , \qquad k = 1, \dots, n . $$
-The $k$-th smallest of $n$ values should be near the quantile of the order $\frac{k - 1/2}{n}$, so for a sample from $F$ the points lie near the line $y = x$. This is the quantile-quantile plot, or Q-Q plot (@fig:qq-plot). The shape of a departure tells its kind. A convex curve, above the line at both ends, means a long right tail and a short left tail. The law is skewed to the right. An S-shaped curve means tails that are too heavy or too light on both sides. A line with another slope means a wrong scale.
+The $k$-th smallest of $n$ values should be near the quantile of the order $\frac{k - 1/2}{n}$, so for a sample from $F$ the points lie near the line $y = x$. This is the quantile-quantile plot, or Q-Q plot (@fig:qq-plot). The shape of a departure tells its kind. A convex curve, above the line at both ends, means a long right tail and a short left tail. An S-shaped curve means tails that are too heavy or too light on both sides. A line with another slope means a wrong scale.
 
 ::: figure fig:qq-plot {fig=p1-qq-plot width=0.9}
 Quantile-quantile plots against $\mathcal N(0, 1)$, with the line $y = x$ (dashed). (a) 200 Box-Muller samples: the points follow the line. (b) 200 samples $E - 1$ with $E \sim \operatorname{Exp}(1)$, of the mean 0 and the variance 1. The left end stays above $-1$, and the right end rises far above the line, the sign of a long right tail.
 :::
 
-For a law with an unknown location and scale, the plot against $\mathcal N(0, 1)$ is still a line, of the slope $\sigma$ and the intercept $\mu$ (@thm:normal-affine). So the Q-Q plot also checks the shape of a law when its parameters are unknown.
+For a law with an unknown location and scale, the plot against $\mathcal N(0, 1)$ is still a line, of the slope $\sigma$ and the intercept $\mu$ (@thm:normal-affine).
 
 ## A bad generator: RANDU
 
-Tests of a sampler assume a good generator. Tests of a generator check that its numbers behave like independent uniform numbers: the frequencies of values, of pairs, of triples, the lengths of runs, the gaps between repeats, and many more. Donald Knuth collected such tests in 1969 [@knuth1997]. George Marsaglia published the Diehard suite in 1995, and Pierre L'Ecuyer and Richard Simard the TestU01 library in 2007 [@lecuyer2007]. Its largest battery, BigCrush, runs 106 tests. The generators of Go pass it.
+Tests of a sampler assume a good generator. Tests of a generator check that its numbers behave like independent uniform numbers. Donald Knuth collected such tests in 1969 [@knuth1997]. George Marsaglia published the Diehard suite in 1995, and Pierre L'Ecuyer and Richard Simard the TestU01 library in 2007 [@lecuyer2007]. The generators of Go pass it.
 
 A famous failure shows why the tests look at triples. The IBM System/360 computers of the 1960s came with a library that contained the generator RANDU:
 $$ x_{k+1} = 65539 \, x_k \bmod 2^{31} , \qquad u_k = \frac{x_k}{2^{31}} , $$
@@ -89,13 +89,13 @@ since $2^{32}$ is a multiple of $2^{31}$. So $x_{k+2} = 65539^2 x_k \equiv 6 x_{
 $$ 9 u_k - 6 u_{k+1} + u_{k+2} \in \mathbb{Z} \quad \text{for all } k . $$ {#eq:sim-randu-planes}
 Each triple $(u_k, u_{k+1}, u_{k+2})$ lies on a plane $9x - 6y + z = c$ with an integer $c$. The left side of @eq:sim-randu-planes lies strictly between $-6$ and $10$, so $c$ is one of the 15 integers from $-5$ to 9. @exr:sim-randu-planes shows that all 15 planes occur.
 
-The test of the package runs $10^6$ triples from the seed 1. Every triple satisfies @eq:sim-randu-planes, and all 15 values of $c$ occur. @fig:bad-generator shows the triples. From a general direction the cube looks evenly filled. From a direction inside the planes, the 15 planes show as 15 lines with nothing between them.
+The test of the package runs $10^6$ triples from the seed 1. Every triple satisfies @eq:sim-randu-planes, and all 15 values of $c$ occur. @fig:bad-generator shows the triples.
 
 ::: figure fig:bad-generator {fig=p1-bad-generator width=1}
 3000 triples $(u_{3k}, u_{3k+1}, u_{3k+2})$ of RANDU from the seed 1. (a) The cube from a general direction: the points look evenly scattered. (b) The same points seen along the planes $9x - 6y + z = c$: they lie on 15 planes, with empty space between them.
 :::
 
-A simulation in three dimensions with RANDU sees a lattice in place of a cloud. Physicists used RANDU for years, and results that depended on triples were wrong. Every linear congruential generator has a lattice of this kind, by a theorem of Marsaglia (1968) [@marsaglia1968], but a good multiplier makes the planes many and close together.
+A simulation in three dimensions with RANDU sees a lattice in place of a cloud. Every linear congruential generator has a lattice of this kind, by a theorem of Marsaglia (1968) [@marsaglia1968], but a good multiplier makes the planes many and close together.
 
 ::: pitfall pit:sim-tests-not-proof (Passing tests is not a proof)
 A sampler can pass the chi-squared test and the Kolmogorov-Smirnov test with $10^5$ samples and still be wrong. The fault can be in a far tail, in the dependence between consecutive samples, or at a parameter that the tests did not try. RANDU passes the chi-squared test of single values and of pairs, and it fails only when the test looks at triples. Prove the sampler correct, as this chapter does, and then test the program, as the examples do.

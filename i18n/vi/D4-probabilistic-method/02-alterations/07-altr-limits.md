@@ -1,7 +1,7 @@
 ---
 title: Giới hạn của phép xóa
 source: content/D4-probabilistic-method/02-alterations/07-altr-limits.md
-source_hash: "b6d5e192"
+source_hash: "58c7daa4"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Với $k \ge 11$ ta có $k - 2 > k/2$, nên $n^{2/3} > k / (26 \ln k)$. Do đó
 $$ R(3, k) > \frac{n}{2} > \frac{1}{2 \cdot 26^{3/2}} \left( \frac{k}{\ln k} \right)^{3/2} > \frac{1}{300} \left( \frac{k}{\ln k} \right)^{3/2} . $$
 :::
 
-Số mũ $3/2$ đến từ sự cân bằng trong chứng minh. Các tam giác buộc $p \le c \, n^{-2/3}$, và sau đó các tập độc lập buộc $k \ge c' \, n^{2/3} \ln n$. Nếu không có phép xóa, kỳ vọng của số tam giác phải nhỏ hơn 1. Điều đó buộc $p$ có cấp nhiều nhất là $1/n$, và khi đó một đồ thị ngẫu nhiên có các tập độc lập với cỡ tuyến tính, nên ta không được cận hữu ích nào.
+Số mũ $3/2$ đến từ sự cân bằng trong chứng minh. Các tam giác buộc $p \le c \, n^{-2/3}$, và sau đó các tập độc lập buộc $k \ge c' \, n^{2/3} \ln n$.
 
 ## Những cận tốt hơn
 

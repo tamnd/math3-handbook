@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N7-functional-analysis/06-lp-duals-reflexivity/solutions.md
-source_hash: "f5ed0497"
+source_hash: "e9069c34"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:refl-examples
 1. Cho $f = \mathbf{1}_{[0, 1/2]}$. Khi đó $\lVert f \rVert_p = 2^{-1/p}$ và $|f|^{p - 1} \operatorname{sgn} f = f$. Vậy $u_f = 2^{(p - 1)/p} f = 2^{1/q} \mathbf{1}_{[0, 1/2]}$.
-2. Ở đây $q = \frac43$, và $\lVert \varphi_g \rVert = \lVert g \rVert_{4/3} = \big( \int_0^1 t^{8/3} \, dt \big)^{3/4} = (\frac{3}{11})^{3/4}$. Chuẩn này đạt được tại hàm chuẩn hóa của $g$ trong $L^4$. Vì $q - 1 = \frac13$, hàm đó là $u_g = t^{2/3} / (\frac{3}{11})^{1/4}$.
+2. Ở đây $q = \frac43$, và $\lVert \varphi_g \rVert = \lVert g \rVert_{4/3} = \big( \int_0^1 t^{8/3} \, dt \big)^{3/4} = (\frac{3}{11})^{3/4}$. Chuẩn này đạt được tại $u_g \in L^4$, hàm chuẩn hóa của $g$ xem như một vectơ của $L^{4/3}$. Vì $q - 1 = \frac13$, hàm đó là $u_g = t^{2/3} / (\frac{3}{11})^{1/4}$.
 3. Một hàm với $\int |f|^p \, d\mu < \infty$ có $f(a) = 0$, nên $L^p(\mu) = \{ 0 \}$. Đối ngẫu của nó là $\{ 0 \}$, và $L^q(\mu) = \{ 0 \}$ cũng vậy. Vậy $g \mapsto \varphi_g$ là một phép đẳng cự, và không có mâu thuẫn nào.
 :::
 

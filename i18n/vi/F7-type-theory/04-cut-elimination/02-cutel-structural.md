@@ -1,14 +1,14 @@
 ---
 title: Các quy tắc cấu trúc
 source: content/F7-type-theory/04-cut-elimination/02-cutel-structural.md
-source_hash: "296e410a"
+source_hash: "8d92be8c"
 translator: agent
 reviewed_by: ""
 ---
 
 Phép tính của Gentzen có ba quy tắc không nhắc đến phép nối nào, gọi là các *quy tắc cấu trúc*. Phép hoán đổi thay đổi thứ tự các công thức ở bên trái, và LJ không cần nó, vì các vế trái của LJ là các đa tập. Hai quy tắc còn lại là phép làm yếu và phép co:
 $$ \dfrac{\Gamma \Rightarrow C}{\Gamma, A \Rightarrow C}\ \mathrm{W} \qquad\qquad \dfrac{\Gamma, A, A \Rightarrow C}{\Gamma, A \Rightarrow C}\ \mathrm{C} $$
-Phép làm yếu thêm một giả thiết không được dùng đến, và phép co dùng một giả thiết hai lần. Mục này chỉ ra rằng LJ không cần chúng như các quy tắc: hễ tiền đề suy dẫn được trong LJ thì kết luận cũng vậy, với một phép suy dẫn không cao hơn. Sau đó mục này thêm vào quy tắc mà phần còn lại của chương bàn đến, đó là phép cắt.
+Phép làm yếu thêm một giả thiết không được dùng đến, và phép co dùng một giả thiết hai lần. Mục này chỉ ra rằng LJ không cần chúng như các quy tắc, rồi thêm vào quy tắc mà phần còn lại của chương bàn đến, đó là phép cắt.
 
 Một quy tắc là *chấp nhận được* trong LJ nếu kết luận của nó suy dẫn được hễ các tiền đề của nó suy dẫn được. Nó là *chấp nhận được bảo toàn chiều cao* nếu, thêm vào đó, một phép suy dẫn chiều cao $h$ của tiền đề cho một phép suy dẫn của kết luận có chiều cao nhiều nhất là $h$.
 
@@ -133,8 +133,6 @@ func Contract(d *Deriv, a *P) *Deriv {
     return mk(g, c, LImp, a, p0, p1)
 }
 ```
-
-Chứng minh của phép co cần các phép nghịch đảo bảo toàn chiều cao: giả thiết quy nạp áp dụng được cho phép suy dẫn đã nghịch đảo chỉ vì nó không cao hơn tiền đề. Điều tương tự sẽ đúng trong chứng minh của Hauptsatz.
 
 ## Quy tắc cắt
 

@@ -1,0 +1,5 @@
+title: Representations of the symmetric group
+budget: 26
+concepts: [young-diagram, young-subgroup, tabloid, young-permutation-module, dominance-order]
+figures: [a8-symr-opening, a8-symr-partitions, a8-symr-tabloids, a8-symr-dominance, a8-symr-row-column, a8-symr-conjugate, a8-symr-gram, a8-symr-s5-table, a8-symr-young-lattice, a8-symr-alternating]
+sources: [frobenius1900, young1901, james1978, sagan2001, fultonharris1991, mathlib2026]

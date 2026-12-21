@@ -1,7 +1,7 @@
 ---
 title: Biến cố đuôi và luật 0-1 Kolmogorov
 source: content/P3-probability-theory/03-independence-zero-one/05-indep-tail.md
-source_hash: "86af4752"
+source_hash: "1881e9c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Các biến cố chuỗi liên tiếp $A_n$ của @ex:indep-run-events dùng cá
 
 ## Luật 0-1 Kolmogorov
 
-Định lý sau đây là **luật 0-1 Kolmogorov**. Nó nói rằng các biến cố chuỗi liên tiếp ở trên, và mọi biến cố đuôi của các biến độc lập, hoặc chắc chắn xảy ra hoặc không thể xảy ra.
+Định lý sau đây là **luật 0-1 Kolmogorov**.
 
 ::: theorem thm:indep-kolmogorov-01 (Luật 0-1 Kolmogorov)
 Cho $X_1, X_2, \ldots$ là các phần tử ngẫu nhiên độc lập. Khi đó mỗi biến cố đuôi $A$ có $\mathbb{P}(A) = 0$ hoặc $\mathbb{P}(A) = 1$. Điều tương tự đúng cho σ-đại số đuôi của các σ-đại số độc lập $\mathcal{F}_1, \mathcal{F}_2, \ldots$.
@@ -57,8 +57,6 @@ Kế hoạch là chỉ ra rằng $\mathcal{T}$ độc lập với chính nó. Kh
 Với các σ-đại số $\mathcal{F}_k$, cùng chứng minh đó vẫn đúng, với $\sigma(\mathcal{F}_1 \cup \cdots \cup \mathcal{F}_n)$ đóng vai trò $\mathcal{G}_n$.
 :::
 
-Như vậy bổ đề thứ hai của Borel và Cantelli cho các biến cố độc lập toàn phần có một dạng yếu hơn không cần tính toán: $\mathbb{P}(\limsup A_n)$ bằng $0$ hoặc $1$. Luật 0-1 không nói là giá trị nào. Đó là việc của các bổ đề, của luật mạnh hoặc của chương sau.
-
 ::: proposition prop:indep-tail-constant (Các biến đuôi là hằng số)
 Cho $Y$ là một biến đuôi của một dãy độc lập, nhận giá trị trong $[-\infty, \infty]$. Khi đó có một hằng số $c \in [-\infty, \infty]$ với $Y = c$ hầu chắc chắn.
 :::
@@ -67,14 +65,14 @@ Cho $Y$ là một biến đuôi của một dãy độc lập, nhận giá trị
 Với mỗi $y \in \mathbb{R}$, biến cố $\{Y \le y\}$ là một biến cố đuôi, nên $F(y) = \mathbb{P}(Y \le y)$ bằng $0$ hoặc $1$. Hàm $F$ không giảm. Đặt $c = \inf\{y \in \mathbb{R} : F(y) = 1\}$, với $\inf \varnothing = \infty$. Nếu $c$ hữu hạn thì $F(y) = 0$ với $y < c$ và $F(y) = 1$ với $y > c$. Do đó $\mathbb{P}(Y \le c - 1/k) = 0$ và $\mathbb{P}(Y \le c + 1/k) = 1$ với mỗi $k$, và theo tính liên tục, $\mathbb{P}(Y < c) = 0$ và $\mathbb{P}(Y \le c) = 1$. Vậy $Y = c$ hầu chắc chắn. Nếu $c = \infty$ thì $\mathbb{P}(Y \le k) = 0$ với mỗi $k$, và $Y = \infty$ hầu chắc chắn. Nếu $c = -\infty$ thì $\mathbb{P}(Y \le -k) = 1$ với mỗi $k$, và $Y = -\infty$ hầu chắc chắn.
 :::
 
-Với một dãy độc lập, $\limsup_n X_n$ và $\limsup_n \frac1n (X_1 + \cdots + X_n)$ là các hằng số. Mỗi hằng số đó có thể bằng $\pm \infty$. Chuỗi liên tiếp dài nhất của @prop:indep-longest-run cho biến đuôi $\lim_n L_n / \log_2 n$, ở những nơi giới hạn tồn tại, và mệnh đề chỉ nói rằng nó là một hằng số. Các bổ đề nói rằng hằng số đó bằng $1$.
+Với một dãy độc lập, $\limsup_n X_n$ và $\limsup_n \frac1n (X_1 + \cdots + X_n)$ là các hằng số, có thể bằng $\pm \infty$. Với biến đuôi $\lim_n L_n / \log_2 n$ của @prop:indep-longest-run, ở những nơi giới hạn tồn tại, @prop:indep-tail-constant chỉ nói rằng nó là một hằng số, còn các bổ đề nói rằng hằng số đó bằng $1$.
 
 ## Bán kính của một chuỗi lũy thừa ngẫu nhiên
 
 Một chuỗi lũy thừa $\sum_n a_n z^n$ có bán kính hội tụ $R = 1 / \limsup_n |a_n|^{1/n}$, theo công thức Cauchy-Hadamard ([[radius-of-convergence]]). Với các hệ số ngẫu nhiên $X_n$, bán kính là một biến đuôi của dãy, như trong mục 1 của danh sách trên. Vì vậy nếu các $X_n$ độc lập thì mọi mẫu đều cho cùng một bán kính. Một mô phỏng và một phép tính cho thấy đó là bán kính nào.
 
 ::: example ex:indep-radius (Các hệ số chuẩn)
-Cho $X_1, X_2, \ldots$ là các biến chuẩn tắc độc lập. Chương trình ước lượng bán kính bằng $R_N = 1 / \max_{N/2 < j \le N} |X_j|^{1/j}$, giá trị lớn nhất trên nửa sau của các số hạng. Với $N = 10^4$ và hai mươi hạt giống từ $101$ đến $120$, các ước lượng nằm giữa $0.9997$ và $0.9998$. Hình vẽ $R_N$ theo $\log_{10} N$ cho hai mươi mẫu.
+Cho $X_1, X_2, \ldots$ là các biến chuẩn tắc độc lập. Chương trình ước lượng bán kính bằng $R_N = 1 / \max_{N/2 < j \le N} |X_j|^{1/j}$, giá trị lớn nhất trên nửa sau của các số hạng. Với $N = 10^4$ và hai mươi hạt giống từ $101$ đến $120$, các ước lượng nằm giữa $0.9997$ và $0.9998$.
 :::
 
 ```go file=examples/P3/zeroone/zeroone.go region=radius

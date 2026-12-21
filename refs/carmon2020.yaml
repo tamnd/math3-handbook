@@ -1,0 +1,12 @@
+key: carmon2020
+type: article
+authors: [Yair Carmon, John C. Duchi, Oliver Hinder, Aaron Sidford]
+title: Lower bounds for finding stationary points I
+journal: Mathematical Programming
+volume: 184
+number: 1-2
+year: 2020
+pages: 71-120
+doi: 10.1007/s10107-019-01406-y
+open: false
+note: Builds smooth functions in high dimension on which every deterministic or randomized method needs of the order ε^(-2) gradients to find a point with ‖∇f‖ ≤ ε, so gradient descent is optimal among first-order methods for this task.

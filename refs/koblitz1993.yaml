@@ -1,0 +1,14 @@
+key: koblitz1993
+type: book
+authors: [Neal Koblitz]
+title: Introduction to Elliptic Curves and Modular Forms
+edition: 2
+publisher: Springer
+address: New York
+series: Graduate Texts in Mathematics
+number: 97
+year: 1993
+isbn: 978-1-4612-6942-7
+doi: 10.1007/978-1-4612-0909-6
+open: false
+note: "A course built round the congruent number problem. Chapter I treats the curves y^2 = x^3 - n^2 x and their torsion, Chapter II their L-functions, Chapter III modular forms, and Chapter IV forms of half-integer weight and Tunnell's theorem."

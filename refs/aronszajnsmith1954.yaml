@@ -1,0 +1,12 @@
+key: aronszajnsmith1954
+type: article
+authors: [Nachman Aronszajn, Kennan T. Smith]
+title: Invariant Subspaces of Completely Continuous Operators
+journal: Annals of Mathematics
+volume: 60
+number: 2
+year: 1954
+pages: 345-350
+doi: 10.2307/1969637
+open: false
+note: Proves that each compact operator on a complex Banach space of infinite dimension has a closed invariant subspace other than 0 and the whole space.

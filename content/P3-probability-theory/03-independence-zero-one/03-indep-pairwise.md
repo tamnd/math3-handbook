@@ -58,7 +58,7 @@ return bits.OnesCount(s&x) & 1 // the parity of the bits of x in S
 
 ## Variances still add
 
-Pairwise independence cannot replace mutual independence in a product of three or more events. For two variables at a time it is enough, and the variance of a sum needs only pairs.
+The variance of a sum needs only pairs of the variables.
 
 ::: proposition prop:indep-variance-pairwise (Variances add under pairwise independence)
 Let $X_1, \ldots, X_n$ be pairwise independent with finite variances. Then

@@ -1,7 +1,7 @@
 ---
 title: Tính điều kiện theo thành phần
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/06-cond-componentwise.md
-source_hash: "ee27f391"
+source_hash: "80193e74"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ $$ \lVert A^{-1} D^{-1} \rVert_\infty = \lVert\, |A^{-1}| \, |D^{-1}| e \,\rVert
 Do đó $\kappa_\infty(DA) = 1 \cdot \operatorname{cond}(A)$.
 :::
 
-Phép co giãn này được gọi là **cân bằng hóa** hàng: các hàng được co giãn để chúng có cùng chuẩn. Trong thực hành, người ta co giãn các hàng và thường cả các cột, và làm tròn các hệ số co giãn tới lũy thừa của 2, để bản thân phép co giãn không gây sai số làm tròn. Thủ tục LAPACK `xGEEQUB` tính các hệ số co giãn kiểu này. Định lý giải thích vì sao cân bằng hóa hàng giúp một phân tích theo chuẩn $\infty$: sau đó, $\kappa_\infty$ là số Skeel, số này không phụ thuộc vào phép co giãn. Thuật toán dưới đây tính $\operatorname{cond}(A)$ và ma trận đã cân bằng hóa.
+Phép co giãn này được gọi là **cân bằng hóa** hàng: các hàng được co giãn để chúng có cùng chuẩn. Trong thực hành, người ta co giãn các hàng và thường cả các cột, và làm tròn các hệ số co giãn tới lũy thừa của 2, để bản thân phép co giãn không gây sai số làm tròn. Thủ tục LAPACK `xGEEQUB` tính các hệ số co giãn kiểu này. Thuật toán dưới đây tính $\operatorname{cond}(A)$ và ma trận đã cân bằng hóa.
 
 ::: algorithm alg:cond-skeel (Số điều kiện Skeel và cân bằng hóa hàng)
 1. tính $X = A^{-1}$ bằng LU với chọn trụ một phần

@@ -2,7 +2,7 @@
 title: Strategies
 ---
 
-A term can have many redexes. A strategy chooses the redex of the next step. By @thm:ulc-church-rosser, two strategies that reach a normal form reach the same one, but one strategy can reach it while another runs for ever. This section compares the two main strategies, and states the theorem that one of them always finds the normal form when there is one.
+A strategy chooses the redex of the next step. By @thm:ulc-church-rosser, two strategies that reach a normal form reach the same one, but one strategy can reach it while another runs for ever. This section compares the two main strategies.
 
 ## Normal order and applicative order
 
@@ -73,7 +73,7 @@ Applicative order fails on $(\lambda x.y)\,\Omega$ because it reduces an argumen
 If $M$ has a normal form $N$, then the reduction of $M$ in normal order is finite and ends at $N$.
 :::
 
-We do not prove this theorem here. The usual proof goes through the standardization theorem of Curry [@curry1958]: if $M \twoheadrightarrow_\beta N$, then there is a reduction from $M$ to $N$ that works from left to right: after each step, no later step contracts a copy of a redex that was to the left of the redex of that step. Takahashi gives a short proof of both theorems with parallel reduction [@takahashi1995], and Barendregt gives the classical proofs [@barendregt1984, Chapters 11 and 13]. By @prop:ulc-unique-normal-form, the end of the reduction is the normal form $N$ of $M$; the theorem adds that normal order reaches it.
+We do not prove this theorem here. The usual proof goes through the standardization theorem of Curry [@curry1958]: if $M \twoheadrightarrow_\beta N$, then there is a reduction from $M$ to $N$ that works from left to right: after each step, no later step contracts a copy of a redex that was to the left of the redex of that step. Takahashi gives a short proof of both theorems with parallel reduction [@takahashi1995], and Barendregt gives the classical proofs [@barendregt1984, Chapters 11 and 13].
 
 ## Twenty terms
 
@@ -106,7 +106,7 @@ Three patterns show in the table. Where both strategies stop, they give the same
 
 ## Strategies in programming languages
 
-A programming language fixes a strategy, and it does not reduce under a $\lambda$: a function is a value, and its body runs only when the function is called. Call by value reduces the argument to a value before the call, like applicative order; most languages work in this way, and so does the code that Lean compiles. Call by name passes the argument unreduced, like normal order. Haskell uses call by need, which is call by name where the copies of an argument share one reduction, so that the argument is reduced at most once.
+A programming language fixes a strategy, and it does not reduce under a $\lambda$: a function is a value, and its body runs only when the function is called. Call by value reduces the argument to a value before the call, like applicative order; most languages work in this way, and so does the code that Lean compiles. Call by name passes the argument unreduced, like normal order.
 
 Lean's kernel and its tactics also reduce terms. A term is in weak head normal form if it is a λ-abstraction, or it has the form $x M_1 \dots M_n$ with a variable $x$ and $n \ge 0$. The function `whnf` of Lean stops at such a term, and does not reduce inside a λ or inside the arguments. The command `#reduce` reduces to the full normal form.
 

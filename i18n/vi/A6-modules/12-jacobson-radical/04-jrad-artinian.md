@@ -1,14 +1,12 @@
 ---
 title: Căn của một vành Artin
 source: content/A6-modules/12-jacobson-radical/04-jrad-artinian.md
-source_hash: "aeb27b31"
+source_hash: "88a7be83"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Căn là lũy linh
-
-Trong các ví dụ của Mục 12.2, căn của các vành hữu hạn đều lũy linh, còn căn $(x)$ của $k[[x]]$, một vành không Artin, thậm chí không nil. Điều kiện dây chuyền giảm giải thích sự khác biệt này.
 
 ::: theorem thm:jrad-artinian-nilpotent (Căn của một vành Artin là lũy linh)
 Cho $R$ là một vành Artin trái và $J = J(R)$. Khi đó $J^k = 0$ với một $k$ nào đó. Vậy $J$ là iđêan trái lũy linh lớn nhất của $R$, và cũng là iđêan trái nil lớn nhất.
@@ -20,7 +18,7 @@ Dây chuyền iđêan trái $J \supseteq J^2 \supseteq J^3 \supseteq \cdots$ d�
 Một iđêan trái lũy linh là nil, và một iđêan trái nil nằm trong $J$ theo @prop:jrad-nil-in-radical. Vì $J$ lũy linh, nó là iđêan trái lớn nhất thuộc cả hai loại.
 :::
 
-Vậy trong một vành Artin trái, căn gồm các phần tử lũy linh. Mỗi môđun đơn bị $J$ linh hóa, nên các $R$-môđun đơn chính là các $R/J$-môđun đơn. Định lý tiếp theo cho thấy $R/J$ là nửa đơn, nên Chương 11 liệt kê chúng.
+Mỗi môđun đơn bị $J$ linh hóa, nên các $R$-môđun đơn chính là các $R/J$-môđun đơn. Định lý tiếp theo cho thấy $R/J$ là nửa đơn, nên Chương 11 liệt kê chúng.
 
 ## Thương là nửa đơn
 
@@ -63,8 +61,6 @@ Cho $A$ là một đại số hữu hạn chiều trên một trường $k$.
 :::
 
 Phần 2 không còn đúng trong đặc số $p$. Trong $\mathbb{F}_2[C_2]$, ánh xạ $L_1$ là ánh xạ đồng nhất của một mặt phẳng, với vết $2 = 0$, và $L_g$ hoán đổi cơ sở $1, g$, với vết $0$. Vậy mọi vết đều bằng không, trong khi $J = \mathbb{F}_2(1 + g)$ là một đường thẳng.
-
-Mệnh đề cho ta một cách tính $J(A)$.
 
 ::: algorithm alg:jrad-radical (Căn của một đại số nhỏ)
 Đầu vào: một đại số $A$ trên $\mathbb{Q}$ hoặc trên một trường nhỏ $\mathbb{F}_p$, cho bởi các hằng số cấu trúc $e_i e_j = \sum_l c_{ijl} e_l$. Đầu ra: một cơ sở của $J(A)$.
@@ -117,7 +113,7 @@ for _, x := range all {
 }
 ```
 
-Cả hai hàm kết thúc bằng bước 3, và các phép thử cho thấy phép kiểm tra loại bỏ một tập không phải iđêan, một tập không phải không gian con và toàn bộ đại số. Với $T_4(\mathbb{Q})$, chương trình tìm được $\dim J = 6$. Với nhóm đối xứng $S_3$, nó tìm được $\dim J(\mathbb{F}_3[S_3]) = 4$, và $J(\mathbb{F}_2[S_3])$ có số chiều $1$, sinh bởi tổng các phần tử của nhóm. Vậy thương nửa đơn $\mathbb{F}_2[S_3]/J$ có số chiều $5$, và $\mathbb{F}_3[S_3]/J$ có số chiều $2$.
+Với $T_4(\mathbb{Q})$, chương trình tìm được $\dim J = 6$. Với nhóm đối xứng $S_3$, nó tìm được $\dim J(\mathbb{F}_3[S_3]) = 4$, và $J(\mathbb{F}_2[S_3])$ có số chiều $1$, sinh bởi tổng các phần tử của nhóm. Vậy thương nửa đơn $\mathbb{F}_2[S_3]/J$ có số chiều $5$, và $\mathbb{F}_3[S_3]/J$ có số chiều $2$.
 
 ::: check chk:jrad-artinian
 1. Tìm $k$ nhỏ nhất với $J^k = 0$ cho $R = \mathbb{Z}/72$, và các môđun đơn của $R$.

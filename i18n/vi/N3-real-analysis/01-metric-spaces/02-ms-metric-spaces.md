@@ -1,7 +1,7 @@
 ---
 title: Không gian mêtric
 source: content/N3-real-analysis/01-metric-spaces/02-ms-metric-spaces.md
-source_hash: "7db93c1d"
+source_hash: "5d12ffbc"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Một **không gian mêtric** là một cặp $(X, d)$ gồm một tập $X$ và
 
 Một mêtric còn được gọi là một **hàm khoảng cách**. Khi mêtric đã rõ từ ngữ cảnh, ta viết $X$ cho không gian mêtric $(X, d)$. Một tập có thể mang nhiều mêtric, và khi đó ta phải gọi tên mêtric: mặt phẳng với $d_1$ và mặt phẳng với $d_2$ là hai không gian mêtric khác nhau trên cùng một tập.
 
-Các ví dụ đầu tiên là các ví dụ của @sec:ms-distances. Đường thẳng $\mathbb{R}$ với $d(x, y) = |x - y|$ là một không gian mêtric, và khi ta nói về $\mathbb{R}$ như một không gian mêtric thì ta hiểu là mêtric này. Không gian $\mathbb{R}^n$ với $d_1$, với $d_2$ hay với $d_\infty$ là một không gian mêtric, theo @prop:ms-euclidean-triangle và lập luận trước nó. Khi ta nói về $\mathbb{R}^n$ như một không gian mêtric mà không gọi tên mêtric, ta hiểu là $d_2$.
+Đường thẳng $\mathbb{R}$ với $d(x, y) = |x - y|$ là một không gian mêtric, và khi ta nói về $\mathbb{R}$ như một không gian mêtric thì ta hiểu là mêtric này. Không gian $\mathbb{R}^n$ với $d_1$, với $d_2$ hay với $d_\infty$ là một không gian mêtric, theo @prop:ms-euclidean-triangle và lập luận trước nó. Khi ta nói về $\mathbb{R}^n$ như một không gian mêtric mà không gọi tên mêtric, ta hiểu là $d_2$.
 
 ::: example ex:ms-metric-from-injection (Một mêtric từ một hàm đơn ánh)
 Cho $f \colon X \to \mathbb{R}$ là một hàm đơn ánh trên một tập $X$ (@def:injective), và đặt $d_f(x, y) = |f(x) - f(y)|$. Đây là một mêtric trên $X$. Tính đối xứng và bất đẳng thức tam giác đến từ đường thẳng. Tính dương cần tính đơn ánh: $d_f(x, y) = 0$ có nghĩa là $f(x) = f(y)$, và điều đó buộc $x = y$.
@@ -39,11 +39,9 @@ Trên mỗi tập có một mêtric bỏ qua mọi cấu trúc.
 Cho $X$ là một tập bất kỳ, và đặt $d(x, y) = 0$ khi $x = y$ và $d(x, y) = 1$ khi $x \ne y$. Đây là **mêtric rời rạc** trên $X$. Tính dương và tính đối xứng đúng theo định nghĩa. Với bất đẳng thức tam giác, cho $x \ne z$, sao cho vế trái $d(x, z)$ bằng 1. Khi đó $y$ khác $x$ hoặc khác $z$, nên ít nhất một số hạng ở vế phải bằng 1.
 :::
 
-Mêtric rời rạc có ích như một phép thử. Một mệnh đề về mọi không gian mêtric phải đúng với nó, và nó thường là chỗ đầu tiên mà một phỏng đoán vội vàng sai. Trong đó, hai điểm khác nhau bất kỳ có khoảng cách 1, nên không có dãy các điểm khác nhau nào có thể tiến gần tới một điểm.
+Mêtric rời rạc có ích như một phép thử cho các mệnh đề về mọi không gian mêtric. Trong đó, hai điểm khác nhau bất kỳ có khoảng cách 1, nên không có dãy các điểm khác nhau nào có thể tiến gần tới một điểm.
 
 ## Không gian con
-
-Một phần của một không gian mêtric tự nó là một không gian mêtric, với cùng các khoảng cách.
 
 ::: definition def:ms-subspace-metric (Không gian con)
 Cho $(X, d)$ là một không gian mêtric và $Y \subseteq X$. Thu hẹp của $d$ lên $Y \times Y$ là một mêtric trên $Y$, gọi là **mêtric cảm sinh**. Tập $Y$ với mêtric này là một **không gian con mêtric** của $X$, hay gọi tắt là một không gian con.
@@ -56,7 +54,7 @@ Ba quy tắc đúng với các điểm của $Y$ vì chúng đúng với mọi �
 
 ## Khoảng cách theo đường tròn lớn
 
-Mặt cầu đơn vị $S^2$ là tập các điểm $u = (u_1, u_2, u_3)$ của $\mathbb{R}^3$ với $u_1^2 + u_2^2 + u_3^2 = 1$. Một con tàu hay một chiếc máy bay đi trên bề mặt Trái Đất không dùng dây cung xuyên qua lòng Trái Đất. Đường ngắn nhất của nó chạy dọc theo một đường tròn lớn, đường tròn cắt ra từ mặt cầu bởi một mặt phẳng đi qua tâm.
+Mặt cầu đơn vị $S^2$ là tập các điểm $u = (u_1, u_2, u_3)$ của $\mathbb{R}^3$ với $u_1^2 + u_2^2 + u_3^2 = 1$. Trên bề mặt Trái Đất, đường ngắn nhất giữa hai nơi chạy dọc theo một đường tròn lớn, đường tròn cắt ra từ mặt cầu bởi một mặt phẳng đi qua tâm.
 
 Với $u$ và $w$ thuộc $S^2$, đặt $u \cdot w = u_1 w_1 + u_2 w_2 + u_3 w_3$. Theo @lem:ms-cauchy-schwarz-sums, $|u \cdot w| \le 1$, nên ta có thể định nghĩa
 $$ d(u, w) = \arccos (u \cdot w) \in [0, \pi] . $$ {#eq:ms-great-circle}
@@ -100,7 +98,7 @@ Bất đẳng thức tam giác cho $d(x, z) \le d(x, y) + d(y, z)$, nên $d(x, z
 ::: lean prop:ms-reverse-triangle
 :::
 
-Nói bằng lời: hai điểm gần nhau có khoảng cách gần như bằng nhau tới mỗi điểm thứ ba. Đây là dấu hiệu đầu tiên cho thấy hàm $x \mapsto d(x, z)$ liên tục, và @sec:ms-balls chứng minh điều tương tự cho khoảng cách tới một tập.
+Bất đẳng thức tam giác đảo là dấu hiệu đầu tiên cho thấy hàm $x \mapsto d(x, z)$ liên tục, và @sec:ms-balls chứng minh điều tương tự cho khoảng cách tới một tập.
 
 ::: check chk:ms-metric-spaces
 1. Quyết định xem $d(x, y) = (x - y)^2$ có phải là một mêtric trên $\mathbb{R}$ không. Thử bất đẳng thức tam giác với $x = 0$, $y = 1$ và $z = 2$.

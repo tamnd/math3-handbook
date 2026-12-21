@@ -44,8 +44,9 @@ ALT = ("Five nested closed curves, long and thin, bent like a banana around a da
 @figure("c4-kkt-rosenbrock", size=(WIDE, 2.9), alt=ALT)
 def rosenbrock(c):
     c.view(X0, X1, Y0, Y1)
-    c.axes(-1.5, 1.7, -0.6, 2.3, xlabel="x", ylabel="y", xticks=[-1, 1], yticks=[1, 2])
+    c.axes(-1.5, 1.7, -0.6, 2.3, xlabel="x", ylabel="y", xticks=[-1, 1], yticks=[1, 2],
+           halo=("x-1", "x1", "0"))
     c.function(lambda x: x * x, -1.55, 1.55, color="muted", width=0.6, dash="dashed")
     for cv in LEVELS:
         c.polygon(level(cv), color="accent", width=1.0 if cv == 0.5 else 0.7)
-    c.point((1, 1), label="(1, 1)", pos="right", color="ink")
+    c.point((1, 1), label="(1, 1)", pos="right", color="ink", halo=True)

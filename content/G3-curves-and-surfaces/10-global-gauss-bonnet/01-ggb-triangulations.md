@@ -2,7 +2,7 @@
 title: Regular regions and triangulations
 ---
 
-The local Gauss-Bonnet theorem holds for a simple region: a region with one boundary curve that lies with its inside in one chart. A sphere is not a simple region, and neither is a band around a torus. To reach them we cut them into pieces, each a simple region with three corners. This section says which regions we cut and what a cut into triangles is. Throughout the chapter $S$ is an oriented surface, with the Gauss map $\mathbf{N}$.
+The local Gauss-Bonnet theorem holds for a simple region: a region with one boundary curve that lies with its inside in one chart. A sphere is not a simple region, and neither is a band around a torus. To reach them we cut them into pieces, each a simple region with three corners. Throughout the chapter $S$ is an oriented surface, with the Gauss map $\mathbf{N}$.
 
 ## Regular regions
 
@@ -10,7 +10,7 @@ The local Gauss-Bonnet theorem holds for a simple region: a region with one boun
 A **regular region** of $S$ is a [[compact-set|compact set]] $R \subseteq S$ whose boundary in $S$ is the union of finitely many disjoint simple closed curves, each a curvilinear polygon (@def:lgb-curvilinear-polygon). The boundary may be empty.
 :::
 
-A compact surface is a regular region with an empty boundary. A simple region is a regular region with one boundary curve. A closed band between two latitudes of a sphere is a regular region with two boundary curves, and so is a torus with two small discs removed. A closed half plane is not a regular region, since it is not compact. Neither is the closed upper hemisphere with its north pole removed: it is not compact, and its boundary has a point that is not on a curve.
+A compact surface is a regular region with an empty boundary. A simple region is a regular region with one boundary curve. A closed band between two latitudes of a sphere is a regular region with two boundary curves, and so is a torus with two small discs removed. A closed half plane is not a regular region, since it is not compact.
 
 We orient each boundary curve so that $R$ lies on its left, as in @def:lgb-simple-region: at each point of a side, the vector $\mathbf{N} \times \boldsymbol{\alpha}'$ points into $R$. With this orientation the curves form the [positively oriented boundary]{.idx} of $R$. On the band between two latitudes of the unit sphere, with the outward normal, the lower latitude runs to the east and the upper one runs to the west.
 
@@ -28,11 +28,11 @@ A **triangulation** of a regular region $R$ is a finite set $\mathcal{T}$ of tri
 The vertices and the edges of the triangulation are those of its triangles. We write $V$, $E$ and $F$ for the numbers of vertices, edges and triangles.
 :::
 
-Condition 2 forbids a vertex of one triangle in the middle of an edge of another, and it forbids two triangles with two common edges. Condition 3 says that the triangles fit together like the faces of a closed polyhedron, except along the boundary of $R$. Since a triangle lies in the image of a chart, a triangulation of a compact surface needs several triangles: a sphere is not the image of one chart, and so it is not a triangle.
+Condition 2 forbids a vertex of one triangle in the middle of an edge of another, and it forbids two triangles with two common edges.
 
-Two triangles with a common edge run through it in opposite directions, when each of them carries its positively oriented boundary. Each triangle lies on the left of its boundary, and the two triangles lie on the two sides of the edge, so seen from the side to which $\mathbf{N}$ points, one of them runs the edge one way and the other runs it back. This is the fact on which the whole chapter rests. @fig:ggb-proof in @sec:ggb-theorem shows it.
+Two triangles with a common edge run through it in opposite directions, when each of them carries its positively oriented boundary. Each triangle lies on the left of its boundary, and the two triangles lie on the two sides of the edge, so seen from the side to which $\mathbf{N}$ points, one of them runs the edge one way and the other runs it back. @fig:ggb-proof in @sec:ggb-theorem shows it.
 
-The first question is whether triangulations exist. They do, and they can be made as fine as we like. The theorem was proved for topological surfaces by Radó in 1925 [@rado1925]. For a regular region of a smooth surface one can also ask that the edges be smooth curves, as we do. We state the theorem and do not prove it.
+Triangulations exist, and they can be made as fine as we like. The theorem was proved for topological surfaces by Radó in 1925 [@rado1925]. For a regular region of a smooth surface one can also ask that the edges be smooth curves, as we do. We state the theorem and do not prove it.
 
 ::: theorem thm:ggb-triangulations-exist (Triangulations exist)
 Let $R$ be a regular region of $S$, let $\{W_j\}$ be a family of open sets of $S$ that cover $R$, and let $P$ be a finite set of points of $R$ that are not on its boundary. Then $R$ has a triangulation in which each triangle lies in one of the sets $W_j$, each vertex of a boundary curve of $R$ is a vertex, and each point of $P$ lies inside a triangle, not on an edge.

@@ -1,12 +1,12 @@
 ---
 title: Sự tồn tại và tính duy nhất của bao đóng đại số
 source: content/A5-galois-theory/11-algebraic-closure/02-aclo-closure.md
-source_hash: "3a2f4519"
+source_hash: "724ce950"
 translator: agent
 reviewed_by: ""
 ---
 
-Trường $\overline{\mathbb{Q}}$ được tìm thấy bên trong $\mathbb{C}$. Một trường như $\mathbb{F}_p$ hay $\mathbb{F}_p(t)$ không nằm trong một trường đóng đại số nào đã biết, nên ta phải dựng một trường như vậy. Mục này dựng nó từ một vành đa thức có một biến cho mỗi đa thức, rồi chỉ ra rằng kết quả là duy nhất sai khác một đẳng cấu.
+Một trường như $\mathbb{F}_p$ hay $\mathbb{F}_p(t)$ không nằm trong một trường đóng đại số nào đã biết, nên ta phải dựng một trường như vậy. Mục này dựng nó và chỉ ra rằng nó là duy nhất sai khác một đẳng cấu.
 
 ## Bao đóng đại số
 
@@ -14,7 +14,7 @@ Trường $\overline{\mathbb{Q}}$ được tìm thấy bên trong $\mathbb{C}$. 
 Cho $K$ là một trường. Một **bao đóng đại số** của $K$ là một mở rộng $L/K$ sao cho $L$ đại số trên $K$ và $L$ đóng đại số. Ta viết $\overline{K}$ cho một bao đóng đại số của $K$.
 :::
 
-Hai điều kiện kéo về hai hướng ngược nhau. Điều kiện đại số trên $K$ giữ cho $L$ nhỏ, còn điều kiện đóng đại số làm cho $L$ lớn. Theo @prop:aclo-qbar-closed, $\overline{\mathbb{Q}}$ là một bao đóng đại số của $\mathbb{Q}$. Trường $\mathbb{C}$ là một bao đóng đại số của $\mathbb{R}$, vì $[\mathbb{C} : \mathbb{R}] = 2$. Nhưng $\mathbb{C}$ không phải là một bao đóng đại số của $\mathbb{Q}$, vì $\pi$ không đại số trên $\mathbb{Q}$. Tổng quát hơn, nếu $L/K$ là một mở rộng bất kỳ với $L$ đóng đại số thì các phần tử của $L$ đại số trên $K$ tạo thành một bao đóng đại số của $K$, cũng theo @prop:aclo-qbar-closed.
+Theo @prop:aclo-qbar-closed, $\overline{\mathbb{Q}}$ là một bao đóng đại số của $\mathbb{Q}$. Trường $\mathbb{C}$ là một bao đóng đại số của $\mathbb{R}$, vì $[\mathbb{C} : \mathbb{R}] = 2$, nhưng không phải của $\mathbb{Q}$, vì $\pi$ không đại số trên $\mathbb{Q}$.
 
 ## Phép dựng của Artin
 
@@ -44,7 +44,7 @@ Theo @prop:rquo-maximal-exists, $I$ nằm trong một iđêan tối đại $\mat
 Phép dựng của Artin với $K = \mathbb{Q}$. Trái: vành $R$ có một biến $x_f$ cho mỗi đa thức monic $f$, chẳng hạn $x^2 - 2$, $x^2 + 1$ và $x^3 - x - 1$, và iđêan $I$ được sinh bởi các phần tử $f(x_f)$. Phải: trong trường $E_1 = R/\mathfrak{m}$, lớp $\bar x_f$ là một nghiệm của $f$, nên mọi đa thức hữu tỉ đều có một nghiệm trong $E_1$.
 :::
 
-Trường $E_1$ đã phụ thuộc vào một lựa chọn, đó là iđêan tối đại $\mathfrak{m}$, có được từ bổ đề Zorn. Vậy chứng minh không mô tả $\overline{K}$ một cách cụ thể. Với $K = \mathbb{Q}$, nó cho một trường đẳng cấu với $\overline{\mathbb{Q}}$, theo định lý tiếp theo, nhưng nó không đặt trường đó vào bên trong $\mathbb{C}$. Có thể chỉ ra rằng $E_1$ đã đóng đại số, nên bước 2 là không cần thiết, nhưng chứng minh điều đó dài hơn.
+Iđêan tối đại $\mathfrak{m}$ có được từ bổ đề Zorn, nên chứng minh không mô tả $\overline{K}$ một cách cụ thể. Có thể chỉ ra rằng $E_1$ đã đóng đại số, nhưng chứng minh điều đó dài hơn.
 
 ::: pitfall pit:aclo-one-polynomial (Nghiệm của từng đa thức một là không đủ)
 Lấy trường phân rã của hết đa thức này đến đa thức khác thì được với một trường đếm được, vì các đa thức của nó có thể liệt kê được (@exr:aclo-countable-construction). Với một trường như $\mathbb{Q}(t_r : r \in \mathbb{R})$, các đa thức không thể liệt kê thành một dãy, và một xích các trường phân rã đánh chỉ số bởi $\mathbb{N}$ không bao giờ đạt tới tất cả chúng. Vành $R$ xử lý tất cả chúng cùng một lúc.
@@ -73,13 +73,13 @@ Giả sử $M \neq L$, và cho $\alpha \in L \setminus M$. Nó đại số trên
 Với khẳng định cuối, lấy $C = L'$ và cho $\sigma$ là phép bao hàm $K \to L'$. Trường $L'$ đại số trên $K$, nên phần 2 áp dụng được.
 :::
 
-Đẳng cấu trong định lý không duy nhất. Lấy $K = \mathbb{R}$ và $L = L' = \mathbb{C}$. Cả ánh xạ đồng nhất lẫn phép liên hợp phức đều là các đẳng cấu trên $\mathbb{R}$. Với $K = \mathbb{Q}$, có không đếm được tự đẳng cấu của $\overline{\mathbb{Q}}$ trên $\mathbb{Q}$ (@exr:aclo-galois-qbar). Vì vậy ta nói “một” bao đóng đại số, và $\overline{K}$ chỉ gọi tên nó sai khác một đẳng cấu mà ta không cố định.
+Đẳng cấu trong định lý không duy nhất. Với $K = \mathbb{R}$ và $L = L' = \mathbb{C}$, cả ánh xạ đồng nhất lẫn phép liên hợp phức đều là các đẳng cấu trên $\mathbb{R}$, và $\overline{\mathbb{Q}}$ có không đếm được tự đẳng cấu trên $\mathbb{Q}$ (@exr:aclo-galois-qbar). Vì vậy $\overline{K}$ chỉ gọi tên một bao đóng đại số sai khác một đẳng cấu mà ta không cố định.
 
-Phần 1 có một ứng dụng riêng. Mọi mở rộng đại số của $K$ đều nhúng được vào $\overline{K}$ trên $K$. Vậy ta có thể xem mọi mở rộng đại số của $K$ là các trường con của một trường duy nhất. Với $K = \mathbb{Q}$, mọi trường số đều nhúng được vào $\overline{\mathbb{Q}}$, và do đó vào $\mathbb{C}$.
+Theo phần 1, mọi mở rộng đại số của $K$ đều nhúng được vào $\overline{K}$ trên $K$, nên ta có thể xem tất cả chúng là các trường con của một trường duy nhất.
 
 ## Bao đóng đại số của một trường hữu hạn
 
-Với $K = \mathbb{F}_p$, bao đóng có thể được mô tả qua các trường con hữu hạn của nó. Công cụ chính là @thm:ffld-subfields: các trường con của $\mathbb{F}_{p^n}$ là các $\mathbb{F}_{p^m}$ với $m \mid n$.
+Với $K = \mathbb{F}_p$, bao đóng được mô tả qua các trường con hữu hạn của nó, với công cụ chính là @thm:ffld-subfields.
 
 ::: proposition prop:aclo-fpbar (Bao đóng đại số của $\mathbb{F}_p$)
 Cho $\Omega$ là một bao đóng đại số của $\mathbb{F}_p$.
@@ -103,13 +103,11 @@ Trái: xích $\mathbb{F}_p \subset \mathbb{F}_{p^2} \subset \mathbb{F}_{p^6} \su
 
 Mệnh đề cũng giúp đếm phần tử. Một phần tử của $\Omega$ có bậc đúng bằng 6 trên $\mathbb{F}_2$ khi nó nằm trong $\mathbb{F}_{64}$ nhưng không nằm trong trường con thực sự nào trong các trường $\mathbb{F}_8$, $\mathbb{F}_4$ và $\mathbb{F}_2$. Vì $\mathbb{F}_8 \cap \mathbb{F}_4 = \mathbb{F}_2$, có $64 - 8 - 4 + 2 = 54$ phần tử như vậy. Mỗi đa thức bậc sáu bất khả quy trên $\mathbb{F}_2$ có 6 phần tử trong số đó làm nghiệm, nên có $54/6 = 9$ đa thức bậc sáu bất khả quy.
 
-Trường $\Omega$ vô hạn, như mọi trường đóng đại số. Nó đếm được, vì là một hợp đếm được của các tập hữu hạn (@prop:card-countable-union). Mọi phần tử khác không của nó đều là căn của đơn vị, vì mỗi $a \in \mathbb{F}_{p^m}$ khác không có $a^{p^m - 1} = 1$.
+Trường $\Omega$ đếm được, vì là một hợp đếm được của các tập hữu hạn (@prop:card-countable-union), và mọi phần tử khác không của nó đều là căn của đơn vị, vì mỗi $a \in \mathbb{F}_{p^m}$ khác không có $a^{p^m - 1} = 1$.
 
 ## Hướng tới lý thuyết Galois vô hạn
 
-Chương 12 nghiên cứu các tự đẳng cấu của một bao đóng đại số. Với $\Omega = \overline{\mathbb{F}}_p$, ánh xạ Frobenius $\operatorname{Fr}(a) = a^p$ là một tự đẳng cấu của $\Omega$ trên $\mathbb{F}_p$. Hạn chế của nó lên mỗi $\mathbb{F}_{p^n}$ sinh ra nhóm cyclic $\operatorname{Gal}(\mathbb{F}_{p^n}/\mathbb{F}_p)$ cấp $n$ (@thm:ffld-galois-cyclic). Nhưng các lũy thừa của $\operatorname{Fr}$ không phải là tất cả các tự đẳng cấu của $\Omega$. Chương 12 tìm phần còn lại, và hóa ra nhóm đó là nhóm các số nguyên profinite $\widehat{\mathbb{Z}}$.
-
-Với $\overline{\mathbb{Q}}$, nhóm các tự đẳng cấu trên $\mathbb{Q}$ hạn chế toàn ánh lên $\operatorname{Gal}(L/\mathbb{Q})$ với mọi mở rộng Galois hữu hạn $L/\mathbb{Q}$ trong $\overline{\mathbb{Q}}$, theo @thm:aclo-uniqueness. Phép liên hợp phức là một phần tử của nó. Vậy mọi nhóm Galois hữu hạn trên $\mathbb{Q}$ là một nhóm thương của nó. Nhóm này là đối tượng chính của lý thuyết số đại số, và nó còn rất xa mới được hiểu rõ.
+Chương 12 nghiên cứu các tự đẳng cấu của một bao đóng đại số. Với $\Omega = \overline{\mathbb{F}}_p$, ánh xạ Frobenius $\operatorname{Fr}(a) = a^p$ là một tự đẳng cấu của $\Omega$ trên $\mathbb{F}_p$, và thu hẹp của nó lên mỗi $\mathbb{F}_{p^n}$ sinh ra $\operatorname{Gal}(\mathbb{F}_{p^n}/\mathbb{F}_p)$ (@thm:ffld-galois-cyclic). Nhưng các lũy thừa của $\operatorname{Fr}$ không phải là tất cả các tự đẳng cấu của $\Omega$, như Chương 12 chỉ ra.
 
 ::: check chk:aclo-closure
 1. $\mathbb{C}$ có phải là một bao đóng đại số của $\mathbb{Q}(i)$ không? $\overline{\mathbb{Q}}$ thì sao?

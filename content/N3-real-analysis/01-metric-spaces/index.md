@@ -8,7 +8,7 @@ A delivery robot in a city of square blocks drives along the streets. For the ro
 The points of the plane at distance at most 1 from the origin, for three ways to measure the distance from $(x, y)$ to $(0, 0)$. The ways are the sum $|x| + |y|$ (the square on its corner, $d_1$), the length $\sqrt{x^2 + y^2}$ (the disc, $d_2$) and the maximum $\max(|x|, |y|)$ (the square, $d_\infty$). The point $q = (0.6, 0.6)$ is within distance 1 of the origin in the second and the third way, and not in the first.
 :::
 
-So the question "which points are near this one?" has no single answer. It depends on the distance we choose, and @fig:ms-opening shows three answers for the plane. In N1 the distance between two real numbers was $|x - y|$, and every definition of a limit used it. This chapter collects many other distances, between points of the plane, points of a sphere, sequences, functions, words and rational numbers. It then extracts the three rules that all of them obey. A set with a function that obeys these rules is a metric space, and the rest of the volume does analysis in metric spaces.
+So the question "which points are near this one?" has no single answer. It depends on the distance we choose, and @fig:ms-opening shows three answers for the plane. This chapter collects many distances, between points of the plane, points of a sphere, sequences, functions, words and rational numbers. It then extracts the three rules that all of them obey. A set with a function that obeys these rules is a metric space, and the rest of the volume does analysis in metric spaces.
 
 ## Goals
 

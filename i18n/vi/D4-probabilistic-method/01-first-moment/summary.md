@@ -1,12 +1,12 @@
 ---
 title: Tóm tắt
 source: content/D4-probabilistic-method/01-first-moment/summary.md
-source_hash: "f0c25c88"
+source_hash: "5556c097"
 translator: agent
 reviewed_by: ""
 ---
 
-- Phương pháp mômen bậc nhất: với một số đếm $X$ các biến cố, $\mathbb{E} X = \sum_i P(A_i)$ mà không cần tính độc lập, $P(X > 0) \le \mathbb{E} X$, và $X$ nhận giá trị ở cả hai phía của trung bình của nó.
+- Phương pháp mômen bậc nhất: với một số đếm $X$ các biến cố, $\mathbb{E} X = \sum_i \mathbb{P}(A_i)$ mà không cần tính độc lập, $\mathbb{P}(X > 0) \le \mathbb{E} X$, và $X$ nhận giá trị ở cả hai phía của trung bình của nó.
 - Erdős: một giải đấu trên $n$ đấu thủ có tính chất $S_k$ tồn tại khi $\binom{n}{k} (1 - 2^{-k})^{n-k} < 1$, nói riêng khi $n \ge 2k^2 2^k$. Tính chất $S_2$ cần 7 đấu thủ, và $Q_7$ có tính chất này.
 - Số Ramsey: $k! > (k/e)^k$ làm chặt cận của Erdős thành $R(k,k) > (1 + o(1)) k 2^{k/2}/(e\sqrt 2)$.
 - Tính chất B: một siêu đồ thị $k$-đều có ít hơn $2^{k-1}$ cạnh thì có một cách tô màu không có cạnh đơn sắc nào, nên $m(k) \ge 2^{k-1}$. Các cạnh ngẫu nhiên cho $m(k) < k^2 2^k$, và mặt phẳng Fano cho $m(3) = 7$.

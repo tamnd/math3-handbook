@@ -8,9 +8,7 @@ Where does a function of several variables take its largest and its smallest val
 The function $x^3 - 3x + y^3 - 3y$ on $[-2, 2]^2$. (a) The graph, scaled by $1/4$ in height, with the four critical points. (b) The level curves. Near the minimum $(1, 1)$ and the maximum $(-1, -1)$ they are closed curves around the point. Through the two other critical points passes the level curve $f = 0$, which crosses itself there.
 :::
 
-This chapter first finds the candidates. At an interior extremum the gradient is zero, by Fermat's rule along each axis. The Hessian matrix is symmetric, and the definiteness of its quadratic form, a topic of A1, decides in most cases between a minimum, a maximum and a saddle. In two variables this becomes a test with the determinant. When the Hessian matrix is singular, the test is silent, and we study the degenerate cases by hand. On a compact set the extreme value theorem of Chapter 2 gives a largest and a smallest value, and we find them among the critical points and on the boundary.
-
-Two applications end the chapter. Least squares, which A1 solved with projections, is a minimum problem, and calculus gives the normal equations again. For a convex function each critical point is a global minimum, and the method of gradient descent walks downhill to it, step by step.
+The chapter first finds the candidates: at an interior extremum the gradient is zero. The quadratic form of the Hessian matrix, whose definiteness is a topic of A1, then decides in most cases between a minimum, a maximum and a saddle, and we study the degenerate cases by hand. On a compact set we find the largest and the smallest value among the critical points and on the boundary. Two applications end the chapter: least squares, where calculus gives the normal equations again, and convex functions, which gradient descent minimizes step by step.
 
 ## Goals
 

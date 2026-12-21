@@ -1,7 +1,7 @@
 ---
 title: Định lý Hopkins-Levitzki
 source: content/A6-modules/12-jacobson-radical/05-jrad-hopkins.md
-source_hash: "82c7813e"
+source_hash: "48846735"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Các tầng của $R = \mathbb{F}_2[C_4]$, với $u = g - 1$. Mỗi hộp là m�
 
 ## Phiên bản cho môđun không đúng
 
-Trên một vành không Artin, một môđun Artin không nhất thiết là Noether. Nhóm Prüfer $\mathbb{Z}(p^\infty)$ là một $\mathbb{Z}$-môđun Artin nhưng không Noether (@prop:flen-prufer). Điều này không mâu thuẫn với định lý, vì $\mathbb{Z}$ không Artin. Vành $\mathbb{Z}$ là Noether, nên chiều ngược lại cũng không đúng: một vành Noether có những môđun Noether không Artin, chẳng hạn chính $\mathbb{Z}$. Định lý cần điều kiện dây chuyền trên vành.
+Trên một vành không Artin, một môđun Artin không nhất thiết là Noether. Nhóm Prüfer $\mathbb{Z}(p^\infty)$ là một $\mathbb{Z}$-môđun Artin nhưng không Noether (@prop:flen-prufer). Điều này không mâu thuẫn với định lý, vì $\mathbb{Z}$ không Artin. Vành $\mathbb{Z}$ là Noether, nên chiều ngược lại cũng không đúng: một vành Noether có những môđun Noether không Artin, chẳng hạn chính $\mathbb{Z}$.
 
 ::: check chk:jrad-hopkins
 1. Tìm độ dài của $\mathbb{Z}/72$ từ các tầng $R/J$, $J/J^2$ và $J^2$ của nó.

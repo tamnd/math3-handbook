@@ -8100,3 +8100,180 @@
   home: N7/07-weak-topologies/07-wtop-krein-milman
   prerequisites: [extreme-point-convex, closed-convex-hull, weak-star-topology, hahn-banach-separation]
   mathlib: closure_convexHull_extremePoints
+- id: hilbert-adjoint
+  term:
+    en: Hilbert space adjoint
+    vi: toán tử liên hợp trong không gian Hilbert
+  forms:
+    en: [Hilbert space adjoints, Hilbert adjoint]
+    vi: [các toán tử liên hợp trong không gian Hilbert]
+  home: N7/08-spectrum/02-sptr-adjoint
+  prerequisites: [bounded-operator, hilbert-space, riesz-frechet-theorem, adjoint-operator]
+  mathlib: ContinuousLinearMap.adjoint
+- id: banach-adjoint
+  term:
+    en: Banach space adjoint
+    vi: toán tử liên hợp trong không gian Banach
+  forms:
+    en: [Banach space adjoints]
+    vi: [các toán tử liên hợp trong không gian Banach]
+  home: N7/08-spectrum/02-sptr-adjoint
+  prerequisites: [bounded-operator, banach-space, dual-map]
+  mathlib: none
+- id: spectrum-of-operator
+  term:
+    en: spectrum of an operator
+    vi: phổ của toán tử
+  forms:
+    en: [spectrum of the operator, spectra of operators]
+    vi: [phổ của các toán tử]
+  home: N7/08-spectrum/03-sptr-spectrum
+  prerequisites: [bounded-operator, banach-space, eigenvalue, bounded-inverse-theorem]
+  mathlib: spectrum
+- id: resolvent-set
+  term:
+    en: resolvent set
+    vi: tập giải
+  forms:
+    en: [resolvent sets]
+    vi: [các tập giải]
+  home: N7/08-spectrum/03-sptr-spectrum
+  prerequisites: [bounded-operator, banach-space]
+  mathlib: resolventSet
+- id: resolvent-of-operator
+  term:
+    en: resolvent of an operator
+    vi: giải thức của toán tử
+  forms:
+    en: [resolvent of the operator, resolvents of operators]
+    vi: [giải thức của các toán tử]
+  home: N7/08-spectrum/03-sptr-spectrum
+  prerequisites: [resolvent-set, neumann-series]
+  mathlib: resolvent
+- id: point-spectrum
+  term:
+    en: point spectrum
+    vi: phổ điểm
+  forms:
+    en: []
+    vi: []
+  home: N7/08-spectrum/03-sptr-spectrum
+  prerequisites: [spectrum-of-operator, eigenvalue]
+  mathlib: none
+- id: continuous-spectrum
+  term:
+    en: continuous spectrum
+    vi: phổ liên tục
+  forms:
+    en: []
+    vi: []
+  home: N7/08-spectrum/03-sptr-spectrum
+  prerequisites: [spectrum-of-operator]
+  mathlib: none
+- id: residual-spectrum
+  term:
+    en: residual spectrum
+    vi: phổ dư
+  forms:
+    en: []
+    vi: []
+  home: N7/08-spectrum/03-sptr-spectrum
+  prerequisites: [spectrum-of-operator]
+  mathlib: none
+- id: approximate-eigenvalue
+  term:
+    en: approximate eigenvalue
+    vi: trị riêng xấp xỉ
+  forms:
+    en: [approximate eigenvalues, approximate eigenvector, approximate eigenvectors]
+    vi: [các trị riêng xấp xỉ, vectơ riêng xấp xỉ, các vectơ riêng xấp xỉ]
+  home: N7/08-spectrum/03-sptr-spectrum
+  prerequisites: [spectrum-of-operator, bounded-below]
+  mathlib: none
+- id: numerical-range
+  term:
+    en: numerical range of an operator
+    vi: miền giá trị số của toán tử
+  forms:
+    en: [numerical range of the operator, numerical ranges of operators]
+    vi: [miền giá trị số của các toán tử]
+  home: N7/08-spectrum/06-sptr-self-adjoint
+  prerequisites: [bounded-operator, hilbert-space, inner-product]
+  mathlib: none
+- id: spectral-radius-formula
+  term:
+    en: spectral radius formula
+    vi: công thức bán kính phổ
+  forms:
+    en: [Gelfand's formula, Gelfand formula]
+    vi: [công thức Gelfand]
+  home: N7/08-spectrum/05-sptr-radius
+  prerequisites: [spectral-radius, spectrum-of-operator, resolvent-of-operator]
+  mathlib: spectrum.pow_nnNorm_pow_one_div_tendsto_nhds_spectralRadius
+- id: spectral-mapping
+  term:
+    en: spectral mapping theorem
+    vi: định lý ánh xạ phổ
+  forms:
+    en: [spectral mapping theorem for polynomials]
+    vi: [định lý ánh xạ phổ cho đa thức]
+  home: N7/08-spectrum/05-sptr-radius
+  prerequisites: [spectrum-of-operator, polynomial]
+  mathlib: none
+- id: finite-rank-operator
+  term:
+    en: finite rank operator
+    vi: toán tử hạng hữu hạn
+  forms:
+    en: [finite rank operators, operator of finite rank, operators of finite rank]
+    vi: [các toán tử hạng hữu hạn]
+  home: N7/09-compact-fredholm/02-fred-compact
+  prerequisites: [bounded-operator, compact-operator]
+- id: schauder-theorem-adjoint
+  term:
+    en: Schauder's theorem on the adjoint
+    vi: định lý Schauder về toán tử liên hợp
+  home: N7/09-compact-fredholm/03-fred-schauder
+  prerequisites: [compact-operator, dual-space, relatively-compact]
+- id: riesz-schauder-theory
+  term:
+    en: Riesz-Schauder theory
+    vi: lý thuyết Riesz-Schauder
+  home: N7/09-compact-fredholm/04-fred-riesz
+  prerequisites: [compact-operator, banach-space]
+- id: fredholm-alternative
+  term:
+    en: Fredholm alternative
+    vi: định lý luân phiên Fredholm
+  home: N7/09-compact-fredholm/05-fred-alternative
+  prerequisites: [riesz-schauder-theory, schauder-theorem-adjoint, integral-equation]
+  mathlib: IsCompactOperator.hasEigenvalue_or_mem_resolventSet
+- id: fredholm-operator
+  term:
+    en: Fredholm operator
+    vi: toán tử Fredholm
+  forms:
+    en: [Fredholm operators]
+    vi: [các toán tử Fredholm]
+  home: N7/09-compact-fredholm/07-fred-index
+  prerequisites: [bounded-operator, kernel, codimension]
+  mathlib: ContinuousLinearMap.IsFredholm
+- id: fredholm-index
+  term:
+    en: index of a Fredholm operator
+    vi: chỉ số của toán tử Fredholm
+  forms:
+    en: [Fredholm index, indices of Fredholm operators]
+    vi: [chỉ số Fredholm]
+  home: N7/09-compact-fredholm/07-fred-index
+  prerequisites: [fredholm-operator, quotient-space]
+  mathlib: LinearMap.index
+- id: schauder-fixed-point-theorem
+  term:
+    en: Schauder fixed point theorem
+    vi: định lý điểm bất động Schauder
+  forms:
+    en: [Schauder's fixed point theorem]
+    vi: [định lý điểm bất động của Schauder]
+  home: N7/09-compact-fredholm/08-fred-fixed-point
+  prerequisites: [brouwer-fixed-point-theorem, convex-set, banach-space, relatively-compact]

@@ -1,7 +1,7 @@
 ---
 title: Cực trị toàn cục trên tập compact
 source: content/N2-multivariable-calculus/07-extrema/05-ext-compact.md
-source_hash: "3e90a3ac"
+source_hash: "645c78ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Với $c = \cos\theta \in [-1, 1]$, biểu thức này là $p(c) = 2 - c^2 - c$.
 Hàm $x^2 + 2y^2 - x$ trên hình tròn đơn vị đóng. (a) Đồ thị, co theo chiều cao với tỉ lệ $1/2$, cùng đường cong biên. Giá trị nhỏ nhất $-\tfrac14$ đạt tại một điểm trong, và giá trị lớn nhất $\tfrac94$ đạt tại hai điểm của biên. (b) Các đường mức là các elip bao quanh $(\tfrac12, 0)$. Elip nét đứt $f = \tfrac94$ tiếp xúc với đường tròn tại hai điểm đạt giá trị lớn nhất.
 :::
 
-Gradient tại một điểm đạt giá trị lớn nhất không bằng không: tại $(-\tfrac12, \tfrac{\sqrt3}{2})$ nó bằng $(-2, 2\sqrt3)$, hướng ra ngoài hình tròn, dọc theo bán kính. Hàm số sẽ còn tăng nữa ở bên ngoài, nhưng hình tròn chặn nó lại. Chương 9 biến nhận xét này thành phương pháp nhân tử Lagrange.
+Gradient tại một điểm đạt giá trị lớn nhất không bằng không: tại $(-\tfrac12, \tfrac{\sqrt3}{2})$ nó bằng $(-2, 2\sqrt3)$, hướng ra ngoài hình tròn, dọc theo bán kính. Chương 9 biến nhận xét này thành phương pháp nhân tử Lagrange.
 
 ## Hàm bức
 
@@ -63,7 +63,7 @@ Cho $f \colon \mathbb{R}^n \to \mathbb{R}$ liên tục và bức. Khi đó $f$ c
 Lấy một điểm $\mathbf{p}$ bất kỳ, và đặt $M = f(\mathbf{p})$. Chọn $R$ sao cho $f(\mathbf{x}) > M$ với $\lVert \mathbf{x} \rVert > R$. Khi đó $\lVert \mathbf{p} \rVert \le R$. Quả cầu đóng $\overline{B}(\mathbf{0}, R)$ là compact, nên $f$ đạt một giá trị nhỏ nhất trên đó tại một điểm $\mathbf{q}$ nào đó (@thm:extreme-value-rn). Khi đó $f(\mathbf{q}) \le f(\mathbf{p}) = M$, và bên ngoài quả cầu $f > M \ge f(\mathbf{q})$. Vậy $f(\mathbf{q})$ là giá trị nhỏ nhất của $f$ trên $\mathbb{R}^n$. Một cực tiểu toàn cục là một cực tiểu địa phương trên tập mở $\mathbb{R}^n$, nên nó là một điểm tới hạn theo @thm:fermat-rn.
 :::
 
-Vậy với một hàm khả vi bức, cực tiểu toàn cục là điểm tới hạn có giá trị nhỏ nhất. Bạn tìm mọi điểm tới hạn và so sánh các giá trị của chúng, không cần kiểm tra biên nào.
+Vậy với một hàm khả vi bức, cực tiểu toàn cục là điểm tới hạn có giá trị nhỏ nhất, và không cần kiểm tra biên nào.
 
 ::: example ex:ext-coercive (Một hàm bức có hai cực tiểu)
 Cho $f(x, y) = x^4 + y^4 - 4xy$. Đặt $r = \lVert (x, y) \rVert$. Vì $(a + b)^2 \le 2(a^2 + b^2)$, ta được $r^4 = (x^2 + y^2)^2 \le 2(x^4 + y^4)$. Ngoài ra $|4xy| \le 2(x^2 + y^2) = 2r^2$. Vậy $f \ge \tfrac12 r^4 - 2r^2$, biểu thức này dần tới $\infty$, và $f$ là bức.

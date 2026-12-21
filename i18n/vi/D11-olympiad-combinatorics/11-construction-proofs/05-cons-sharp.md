@@ -1,12 +1,12 @@
 ---
 title: Khi cận và ví dụ gặp nhau
 source: content/D11-olympiad-combinatorics/11-construction-proofs/05-cons-sharp.md
-source_hash: "af2d675b"
+source_hash: "ad8298e6"
 translator: agent
 reviewed_by: ""
 ---
 
-Phần lớn các bài toán hỏi giá trị lớn nhất hay nhỏ nhất có dạng của @sec:cons-bound-and-example: một lập luận rằng không đối tượng nào làm tốt hơn một giá trị nào đó, và một ví dụ đạt được giá trị đó. Trong các bài toán của mục này, cả hai nửa đều khó, và ví dụ cho ta biết nên tìm lập luận nào. Phép xây dựng cho thấy chỗ nào không còn dư địa, và chứng minh cận phải chính xác tại những chỗ đó.
+Phần lớn các bài toán hỏi giá trị lớn nhất hay nhỏ nhất có dạng của @sec:cons-bound-and-example. Trong các bài toán của mục này, cả hai nửa đều khó, và ví dụ cho ta biết nên tìm lập luận nào. Phép xây dựng cho thấy chỗ nào không còn dư địa, và chứng minh cận phải chính xác tại những chỗ đó.
 
 ## Đường đi ninja
 
@@ -70,7 +70,7 @@ Nếu $r + 1 < 2^c$, thì $n + 1 = 2^c + (r + 1)$ và đây là khẳng định 
 Bước trên cũng cho thấy $M_n \ge c + 1$ với mọi $n$. Số lớn nhất trong hàng cuối là số hình tròn đỏ nhiều nhất trên một đường đi ninja, nên có một đường đi có ít nhất $\lfloor \log_2 n \rfloor + 1$ hình tròn đỏ.
 :::
 
-Ví dụ và cận khớp nhau, không còn chút dư địa nào. Với ví dụ, một phép tính ngắn cho $S_n = c n + 2r + 1$, với đẳng thức xảy ra với mỗi $n$ đến 40. Vậy mỗi bất đẳng thức trong chứng minh đều là đẳng thức với ví dụ. Trường hợp $n = 4$ trong @exr:cons-japanese-four là một kiểm tra nhỏ cho cả hai nửa.
+Với ví dụ, một phép tính ngắn cho $S_n = c n + 2r + 1$, với đẳng thức xảy ra với mỗi $n$ đến 40. Vậy mỗi bất đẳng thức trong chứng minh đều là đẳng thức với ví dụ. Trường hợp $n = 4$ trong @exr:cons-japanese-four là một kiểm tra nhỏ cho cả hai nửa.
 
 ## Những viên đá ở khoảng cách căn 5
 
@@ -105,7 +105,7 @@ Trong mỗi chu trình, các vị trí liên tiếp, và cả vị trí cuối v
 Ta chứng tỏ rằng điều này luôn làm được và mỗi chu trình nhận nhiều nhất một viên đá đỏ. Ben chỉ đặt đá trong chu trình của viên đá đỏ ở lượt ngay trước. Vậy một chu trình không có đá đỏ thì trống. Khi Amy đặt viên đá đỏ đầu tiên vào một chu trình, vị trí đối diện còn trống, và Ben lấy nó. Sau đó, hai vị trí còn lại trong chu trình cách viên đá đỏ $\sqrt{5}$, nên Amy không bao giờ dùng được chúng. Vậy Amy đặt nhiều nhất một viên đá trong mỗi chu trình trong 100 chu trình.
 :::
 
-Hai nửa của chứng minh gặp cùng một số theo những cách khác nhau. Amy dùng một nửa bàn, và Ben khiến mỗi viên đá đỏ tốn bốn vị trí. Trong @exr:cons-stones-small, cùng hai chiến lược đó hoạt động trên một bàn nhỏ hơn.
+Amy dùng một nửa bàn, và Ben khiến mỗi viên đá đỏ tốn bốn vị trí. Trong @exr:cons-stones-small, cùng hai chiến lược đó hoạt động trên một bàn nhỏ hơn.
 
 ::: check chk:cons-sharp
 1. Trong ví dụ của @prop:cons-japanese với $n = 12$, hình tròn đỏ của hàng 12 ở đâu?

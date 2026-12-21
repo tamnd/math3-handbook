@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:fmm-principle
 1. Each point is fixed with probability $1/n$, so $\mathbb{E} X = n \cdot 1/n = 1$.
-2. $P(X > 0) \le 0.3$, so $P(X = 0) \ge 0.7$.
+2. $\mathbb{P}(X > 0) \le 0.3$, so $\mathbb{P}(X = 0) \ge 0.7$.
 3. $\binom{5}{3} \cdot 2 \cdot 2^{-3} = 2.5$. It does not prove $R(3,3) > 5$, since the mean is not below 1. The bound is still true: the pentagon and its complement show it.
 :::
 
@@ -42,7 +42,7 @@ title: Solutions
 
 ::: answer chk:fmm-limits
 1. $4!/2^3 = 3$.
-2. Yes. Let $X = 10\,000$ with probability $0.01$ and $X = 0$ otherwise. Then $\mathbb{E} X = 100$ and $P(X = 0) = 0.99$.
+2. Yes. Let $X = 10\,000$ with probability $0.01$ and $X = 0$ otherwise. Then $\mathbb{E} X = 100$ and $\mathbb{P}(X = 0) = 0.99$.
 3. $H$ is $K_4$ with a pendant vertex, so it contains $K_4$. If $X > 0$, then $G$ contains $H$ and so $K_4$, and $Y > 0$. So the event $\{X > 0\}$ lies inside $\{Y > 0\}$.
 :::
 
@@ -111,7 +111,7 @@ Let $t$ be the least integer above $2 \log_2 n + 1$; if $t > n$ there is nothing
 :::
 
 ::: solution exr:fmm-local-coloring
-*Hint.* Color the points by fair coins, and let $A_e$ be the event that the edge $e$ is monochromatic, with $P(A_e) = 2^{1-k}$. The event $A_e$ is independent of the events of the edges that do not meet $e$. Prove by induction on $|S|$ that $P(A_e \mid \bigcap_{f \in S} \overline{A_f}) \le 1/(d+1)$ for every set $S$ of edges with $e \notin S$, splitting $S$ into the edges that meet $e$ and the others. Then $P(\bigcap_e \overline{A_e}) \ge (1 - 1/(d+1))^{|E|} > 0$. Chapter 5 proves this local lemma in full.
+*Hint.* Color the points by fair coins, and let $A_e$ be the event that the edge $e$ is monochromatic, with $\mathbb{P}(A_e) = 2^{1-k}$. The event $A_e$ is independent of the events of the edges that do not meet $e$. Prove by induction on $|S|$ that $\mathbb{P}(A_e \mid \bigcap_{f \in S} \overline{A_f}) \le 1/(d+1)$ for every set $S$ of edges with $e \notin S$, splitting $S$ into the edges that meet $e$ and the others. Then $\mathbb{P}(\bigcap_e \overline{A_e}) \ge (1 - 1/(d+1))^{|E|} > 0$. Chapter 5 proves this local lemma in full.
 :::
 
 ::: solution exr:fmm-compute-s2

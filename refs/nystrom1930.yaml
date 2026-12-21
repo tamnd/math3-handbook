@@ -1,0 +1,11 @@
+key: nystrom1930
+type: article
+authors: [Evert J. Nyström]
+title: Über die praktische Auflösung von Integralgleichungen mit Anwendungen auf Randwertaufgaben
+journal: Acta Mathematica
+volume: 54
+year: 1930
+pages: 185-204
+doi: 10.1007/BF02547521
+open: false
+note: In German. Replaces the integral of a Fredholm equation of the second kind by a quadrature rule, solves the linear system for the values at the nodes, and interpolates with the equation itself, the method of Section 9.5.

@@ -1,12 +1,12 @@
 ---
 title: Đổi xác suất
 source: content/P3-probability-theory/02-expectation-integral/07-pexp-change-measure.md
-source_hash: "0751e810"
+source_hash: "a6f75008"
 translator: agent
 reviewed_by: ""
 ---
 
-Một hàm mật độ trên không gian mẫu biến một xác suất thành một xác suất khác. Trường hợp đơn giản nhất biến một đồng xu cân đối thành một đồng xu lệch, và khi đó một mô phỏng các lần tung đồng xu cân đối tính được các kỳ vọng cho đồng xu lệch.
+Một hàm mật độ trên không gian mẫu biến một xác suất thành một xác suất khác, chẳng hạn một đồng xu cân đối thành một đồng xu lệch.
 
 ::: example ex:pexp-reweight-coin (Một đồng xu lệch từ các lần tung đồng xu cân đối)
 Tung một đồng xu cân đối $10$ lần và gọi $H$ là số mặt ngửa. Gán cho kết quả trọng số
@@ -37,7 +37,7 @@ $$ \mathbb{Q}(A) = \mathbb{E}\big[Z \mathbf{1}_A\big] , \qquad A \in \mathcal{F}
 Ta viết $Z = d\mathbb{Q}/d\mathbb{P}$, và $\mathbb{E}_\mathbb{Q}$ cho kỳ vọng theo $\mathbb{Q}$. Việc chuyển từ $\mathbb{P}$ sang $\mathbb{Q}$ là một **phép đổi xác suất**.
 :::
 
-$\mathbb{Q}$ là một xác suất: $\mathbb{Q}(\Omega) = \mathbb{E}[Z] = 1$, và tính cộng tính đếm được suy ra từ định lý hội tụ đơn điệu cho chuỗi. Đây là độ đo có mật độ của N6 (@prop:mct-density-measure) trên một không gian xác suất. Nó có tính chất: $\mathbb{P}(A) = 0$ kéo theo $\mathbb{Q}(A) = 0$. Định lý của Radon và Nikodym (N6, @thm:radn-radon-nikodym) cho chiều ngược lại: mọi xác suất $\mathbb{Q}$ trên $\mathcal{F}$ có tính chất này đều có một hàm mật độ $Z$, duy nhất hầu chắc chắn.
+$\mathbb{Q}$ là một xác suất: $\mathbb{Q}(\Omega) = \mathbb{E}[Z] = 1$, và tính cộng tính đếm được suy ra từ định lý hội tụ đơn điệu cho chuỗi. Đây là độ đo có mật độ của N6 (@prop:mct-density-measure), và $\mathbb{P}(A) = 0$ kéo theo $\mathbb{Q}(A) = 0$. Định lý của Radon và Nikodym (N6, @thm:radn-radon-nikodym) cho chiều ngược lại: mọi xác suất $\mathbb{Q}$ trên $\mathcal{F}$ có tính chất này đều có một hàm mật độ $Z$, duy nhất hầu chắc chắn.
 
 ::: proposition prop:pexp-change-law (Kỳ vọng sau một phép đổi xác suất)
 Cho $\mathbb{Q}$ có hàm mật độ $Z$ đối với $\mathbb{P}$.
@@ -65,10 +65,10 @@ Một đồng xu cân đối được gán lại trọng số để thành một
 
 Hàm mật độ trong @ex:pexp-reweight-coin có một dạng đặc biệt. Với $\theta = \log\frac{p}{1 - p}$, nó bằng $Z = e^{\theta H} / \mathbb{E}[e^{\theta H}]$, vì $\mathbb{E}[e^{\theta H}] = \big(\frac{1 + e^\theta}{2}\big)^{10}$. Tổng quát, cho $X$ là một biến ngẫu nhiên có hàm sinh mômen $M(\theta) = \mathbb{E}[e^{\theta X}]$ hữu hạn trong một lân cận của một $\theta$ nào đó. Phép nghiêng mũ của $\mathbb{P}$ theo $X$ là phép đổi xác suất với hàm mật độ
 $$ Z_\theta = \frac{e^{\theta X}}{M(\theta)} . $$ {#eq:pexp-tilt}
-Theo phần 1 của @prop:pexp-change-law, kỳ vọng của $X$ theo xác suất đã nghiêng là $\mathbb{E}[X e^{\theta X}] / M(\theta) = M'(\theta)/M(\theta)$, trong đó việc lấy đạo hàm dưới dấu tích phân hợp lệ nhờ định lý hội tụ bị trội ở gần một điểm trong. Vậy phép nghiêng dời kỳ vọng của $X$ tới một giá trị ta chọn. Chương 8 dùng ý tưởng này để chứng minh định lý Cramér: nó nghiêng xác suất sao cho một giá trị hiếm của trung bình mẫu trở thành giá trị điển hình, và trả giá cho điều đó bằng hàm mật độ.
+Theo phần 1 của @prop:pexp-change-law, kỳ vọng của $X$ theo xác suất đã nghiêng là $\mathbb{E}[X e^{\theta X}] / M(\theta) = M'(\theta)/M(\theta)$, trong đó việc lấy đạo hàm dưới dấu tích phân hợp lệ nhờ định lý hội tụ bị trội ở gần một điểm trong. Vậy phép nghiêng dời kỳ vọng của $X$ tới một giá trị ta chọn. Chương 8 dùng điều này để chứng minh định lý Cramér: nó nghiêng xác suất sao cho một giá trị hiếm của trung bình mẫu trở thành điển hình, và trả giá cho điều đó bằng hàm mật độ.
 
 ::: pitfall pit:pexp-singular-sequences (Dãy vô hạn không có hàm mật độ)
-Với $n$ lần tung, hàm mật độ là $Z_n = (2p)^{H_n} (2(1 - p))^{n - H_n}$, và nó là một hàm mật độ với mọi $n$. Với dãy vô hạn các lần tung thì không có hàm mật độ. Theo luật mạnh số lớn, $H_n/n \to \frac12$ hầu chắc chắn theo $\mathbb{P}$ và $H_n/n \to p$ hầu chắc chắn theo $\mathbb{Q}$, nên biến cố $\{H_n/n \to p\}$ có xác suất $0$ theo $\mathbb{P}$ và $1$ theo $\mathbb{Q}$. Hai phân phối này kỳ dị lẫn nhau. Các trọng số cho thấy điều này trong một mô phỏng: $\mathbb{E}[Z_n^2] = 1.16^n$, bằng $4.41$ khi $n = 10$ và khoảng $2.8 \times 10^6$ khi $n = 100$, nên trung bình có trọng số trở nên vô dụng với các lượt dài.
+Với $n$ lần tung, hàm mật độ là $Z_n = (2p)^{H_n} (2(1 - p))^{n - H_n}$, còn với dãy vô hạn các lần tung thì không có hàm mật độ. Theo luật mạnh số lớn, $H_n/n \to \frac12$ hầu chắc chắn theo $\mathbb{P}$ và $H_n/n \to p$ hầu chắc chắn theo $\mathbb{Q}$, nên biến cố $\{H_n/n \to p\}$ có xác suất $0$ theo $\mathbb{P}$ và $1$ theo $\mathbb{Q}$. Hai phân phối này kỳ dị lẫn nhau. Các trọng số cho thấy điều này trong một mô phỏng: $\mathbb{E}[Z_n^2] = 1.16^n$, bằng $4.41$ khi $n = 10$ và khoảng $2.8 \times 10^6$ khi $n = 100$, nên trung bình có trọng số trở nên vô dụng với các lượt dài.
 :::
 
 ::: check chk:pexp-change-measure

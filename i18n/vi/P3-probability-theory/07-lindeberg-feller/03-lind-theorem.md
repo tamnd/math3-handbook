@@ -1,7 +1,7 @@
 ---
 title: Định lý Lindeberg-Feller
 source: content/P3-probability-theory/07-lindeberg-feller/03-lind-theorem.md
-source_hash: "55af79eb"
+source_hash: "725949a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ $$ \frac{t^2}{2} - o(1) \le \frac{t^2}{2} \big(1 - L_n(\varepsilon)\big) + \frac
 Điều này đúng với mọi $t$, nên $L_n(\varepsilon) \to 0$.
 :::
 
-Phần 2 cần điều kiện Feller. Không có nó, một số hạng lớn có thể có phân phối chuẩn chính xác, và khi đó tổng có phân phối chuẩn vì một lý do chẳng liên quan gì tới điều kiện Lindeberg. @sec:lind-examples đưa ra một mảng như vậy. Chứng minh của phần 1 chỉ dùng cận @eq:lind-sum-bound và các tích. Với điều kiện Lyapunov cho $\delta = 1$, cùng các bước đó cho cận tường minh $\lvert \varphi_{S_n}(t) - e^{-t^2/2} \rvert \le (\lvert t \rvert^3/6) \sum_k \mathbb{E} \lvert X_{n,k} \rvert^3 + t^4 m_n / 8$ khi $t^2 m_n \le 4$. Điều kiện này làm cho mỗi thừa số $1 - t^2 \sigma_{n,k}^2/2$ có giá trị tuyệt đối không vượt quá $1$.
+Phần 2 cần điều kiện Feller. Không có nó, một số hạng lớn có thể có phân phối chuẩn chính xác, và khi đó tổng có phân phối chuẩn vì một lý do chẳng liên quan gì tới điều kiện Lindeberg. @sec:lind-examples đưa ra một mảng như vậy.
 
 ## Chứng minh bằng phép thay của Lindeberg
 
@@ -86,8 +86,6 @@ Nếu một mảng tam giác thỏa mãn điều kiện Lindeberg, thì $\mathbb
 $$ \mathbb{P}(S_n \le x) \le \mathbb{E} f(S_n) \le \Phi(x + \delta) + \frac{\lVert g''' \rVert}{\delta^3} \Big( \frac{\varepsilon}{6} + 0.27 \sqrt{m_n} \Big) + \frac{\lVert g'' \rVert}{\delta^2} L_n(\varepsilon) . $$
 Ở đây $m_n \to 0$ theo @prop:lind-lyapunov-implies và $L_n(\varepsilon) \to 0$. Vì $\varepsilon$ tùy ý, $\limsup_n \mathbb{P}(S_n \le x) \le \Phi(x + \delta)$. Hàm $y \mapsto g((y - x + \delta)/\delta)$ nằm giữa $\mathbf{1}\{y \le x - \delta\}$ và $\mathbf{1}\{y \le x\}$, và cùng các bước đó cho $\liminf_n \mathbb{P}(S_n \le x) \ge \Phi(x - \delta)$. Cho $\delta \to 0$, và dùng @prop:wconv-cdf.
 :::
-
-Chứng minh bằng phép thay còn có một công dụng thứ hai. Nó chặn trực tiếp $\mathbb{E} f(S)$ với mỗi $f$ có ba đạo hàm bị chặn, và với vài thay đổi nhỏ, nó áp dụng được cho các hàm trơn của nhiều biến độc lập, chứ không chỉ cho tổng của chúng.
 
 ::: check chk:lind-theorem
 1. Trong phần 1 của chứng minh @thm:lind-lindeberg-feller, điều kiện Lindeberg được dùng ở đâu, và điều kiện Feller ở đâu?

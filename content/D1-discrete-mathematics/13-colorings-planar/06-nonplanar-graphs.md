@@ -2,7 +2,7 @@
 title: Graphs that are not planar
 ---
 
-Three houses each need a line to each of three utilities: water, gas and power. Can the nine lines be laid in the plane without crossings? The graph of this puzzle is the complete bipartite graph $K_{3,3}$, and people have tried the puzzle for more than a century. Every attempt leaves at least one crossing, as in @fig:k5-k33. To prove that no attempt can succeed, we need a property of all planar graphs, and Euler's formula provides one.
+Three houses each need a line to each of three utilities: water, gas and power. Can the nine lines be laid in the plane without crossings? The graph of this puzzle is the complete bipartite graph $K_{3,3}$, and every attempt leaves a crossing, as in @fig:k5-k33. To prove that no attempt can succeed, we use Euler's formula.
 
 ::: figure fig:k5-k33 {fig=d1-k5-k33 width=0.9}
 Drawings of $K_5$ and $K_{3,3}$ with one crossing each, ringed. (a) $K_5$: a triangle with one vertex inside and one below; one edge goes around the outside, and one edge must still cross a side of the triangle. (b) $K_{3,3}$: a hexagon whose corners alternate between the two parts, with one long diagonal inside, one around the outside, and the third one crossing the one inside.
@@ -32,15 +32,11 @@ The complete graph $K_5$ and the complete bipartite graph $K_{3,3}$ are not plan
 The graph $K_5$ is connected with $v = 5$ and $e = 10$. But $3v - 6 = 9 < 10$, so @eq:col-planar-edges fails, and $K_5$ is not planar. The graph $K_{3,3}$ is connected with $v = 6$ and $e = 9$, and it has no triangle, since it is bipartite and a triangle is an odd cycle. But $2v - 4 = 8 < 9$, so $K_{3,3}$ is not planar.
 :::
 
-So the three houses cannot all be served without a crossing.
-
 ::: pitfall pit:col-edge-bound-one-way (The edge bound is not a test for planarity)
-@prop:planar-edge-bound says that a planar graph has few edges. It does not say that a graph with few edges is planar. The graph $K_{3,3}$ has $9 \le 3 \cdot 6 - 6$ edges and is not planar. The bound can prove that a graph is not planar; it can never prove that a graph is planar. For that you need a drawing.
+@prop:planar-edge-bound does not say that a graph with few edges is planar: $K_{3,3}$ has $9 \le 3 \cdot 6 - 6$ edges and is not planar. The bound can only prove that a graph is not planar; to prove that it is planar you need a drawing.
 :::
 
 ## A vertex of small degree
-
-The bound on the number of edges gives a bound on the smallest degree, and this is what the coloring proofs need.
 
 ::: corollary cor:col-degree-five (A vertex of degree at most five)
 Every planar graph with at least one vertex has a vertex of degree at most 5.
@@ -52,23 +48,23 @@ Let $H$ be a connected component of the graph. If $H$ has at most 6 vertices, ea
 
 ## Kuratowski's theorem
 
-If a graph is planar, so is each of its subgraphs, since a drawing of the graph contains a drawing of the subgraph. So a graph that contains $K_5$ or $K_{3,3}$ as a subgraph is not planar. More is true. A subdivision of a graph $H$ replaces the edges of $H$ by paths whose inner vertices are new and distinct. A drawing of a subdivision gives a drawing of $H$: read each path as one arc. So a graph that contains a subdivision of $K_5$ or of $K_{3,3}$ is not planar. In 1930 K. Kuratowski proved that these are the only obstacles [@kuratowski1930].
+Every subgraph of a planar graph is planar, since a drawing of the graph contains a drawing of the subgraph. A subdivision of a graph $H$ replaces the edges of $H$ by paths whose inner vertices are new and distinct. A drawing of a subdivision gives a drawing of $H$: read each path as one arc. So a graph that contains $K_5$ or $K_{3,3}$, or a subdivision of one of them, is not planar. In 1930 K. Kuratowski proved that these are the only obstacles [@kuratowski1930].
 
 ::: theorem thm:col-kuratowski (Kuratowski's theorem)
 A graph is planar if and only if it has no subgraph that is a subdivision of $K_5$ or of $K_{3,3}$.
 :::
 
-We do not prove the theorem; the proof is in [@diestel2017, Section 4.4]. The Petersen graph is not planar, since it has a subgraph that is a subdivision of $K_{3,3}$. @exr:col-petersen-nonplanar asks you for a shorter proof by counting.
+For a proof see [@diestel2017, Section 4.4]. The Petersen graph is not planar, since it has a subgraph that is a subdivision of $K_{3,3}$. @exr:col-petersen-nonplanar asks you for a shorter proof by counting.
 
 ## The Platonic solids
 
-A convex solid gives a plane graph. Put the solid on a table, and look into it from a point close above its top face. You see its corners and edges as a drawing, and the top face becomes the outer face. @fig:platonic-graphs shows the five Platonic solids drawn this way.
+A convex solid gives a plane graph: look into it from just above its top face, and its corners and edges appear as a drawing with the top face as the outer face. @fig:platonic-graphs shows the five Platonic solids drawn this way.
 
 ::: figure fig:platonic-graphs {fig=d1-platonic-graphs width=1.0}
 The five Platonic solids as plane graphs. Each face of the solid is a face of the drawing, and the outer face is the face nearest to the eye. Below each drawing is Euler's formula $v - e + f = 2$ for it.
 :::
 
-In a Platonic solid every face is a regular polygon with $p$ sides, and $q$ faces meet at each corner. So the graph is $q$-regular and every face has length $p$. Euler's formula then allows only five pairs $(p, q)$, and @exr:col-platonic asks you to prove this. This is why there are exactly five Platonic solids.
+In a Platonic solid every face is a regular polygon with $p$ sides, and $q$ faces meet at each corner. So the graph is $q$-regular and every face has length $p$. Euler's formula then allows only five pairs $(p, q)$, which is why there are exactly five Platonic solids; @exr:col-platonic asks you to prove this.
 
 ::: check chk:col-nonplanar
 1. Use @prop:planar-edge-bound to show that $K_6$ is not planar.

@@ -1,7 +1,7 @@
 ---
 title: Căn Jacobson và bổ đề Nakayama
 source: content/A6-modules/12-jacobson-radical/index.md
-source_hash: "82240127"
+source_hash: "0319d92a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Vành $T_3(k)$ các ma trận tam giác trên cấp $3 \times 3$ trên một tr�
 Trái: một ma trận của $T_3(k)$. Ba phần tử phía trên đường chéo, tô màu nhấn, tạo thành căn $J$. Phải: thương $T_3(k)/J$ giữ lại ba phần tử trên đường chéo, và nó là tích $k \times k \times k$.
 :::
 
-Căn cũng cho bổ đề Nakayama: một môđun hữu hạn sinh $M$ với $J(R) M = M$ thì bằng $0$. Đó là một phát biểu ngắn với nhiều ứng dụng. Các phần tử sinh của $M/J(R)M$ nâng lên thành các phần tử sinh của $M$, và trên một vành địa phương, mọi tập sinh tối tiểu đều có cùng số phần tử.
+Căn cũng cho bổ đề Nakayama: một môđun hữu hạn sinh $M$ với $J(R) M = M$ thì bằng $0$. Các phần tử sinh của $M/J(R)M$ nâng lên thành các phần tử sinh của $M$, và trên một vành địa phương, mọi tập sinh tối tiểu đều có cùng số phần tử.
 
 ## Mục tiêu
 

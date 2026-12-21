@@ -1,12 +1,12 @@
 ---
 title: Định lý năm màu
 source: content/D1-discrete-mathematics/13-colorings-planar/07-five-colors.md
-source_hash: "785767b2"
+source_hash: "ed38f298"
 translator: agent
 reviewed_by: ""
 ---
 
-Bây giờ ta trở lại câu hỏi của chương: một bản đồ cần bao nhiêu màu? Theo @cor:col-degree-five mỗi đồ thị phẳng có một đỉnh bậc nhiều nhất 5. Bỏ đỉnh đó đi, tô màu phần còn lại, rồi đặt nó trở lại. Kế hoạch đơn giản này cho sáu màu. Với thêm một ý tưởng, phép đổi hai màu dọc theo một xích, nó cho năm màu.
+Bây giờ ta trở lại câu hỏi của chương: một bản đồ cần bao nhiêu màu? Bỏ một đỉnh bậc nhiều nhất 5 đi, tô màu phần còn lại, rồi đặt nó trở lại. Kế hoạch này cho sáu màu, và với phép đổi hai màu dọc theo một xích nó cho năm màu.
 
 ## Sáu màu
 
@@ -20,7 +20,7 @@ Ta dùng quy nạp theo số đỉnh $n$. Một đồ thị có nhiều nhất 6
 
 ## Xích Kempe
 
-Với năm màu cùng kế hoạch đó vẫn dùng được, trừ khi $v$ có đúng năm đỉnh kề và chúng dùng cả năm màu. Khi đó ta thay đổi cách tô màu $G - v$ để giải phóng một màu. Công cụ này đến từ A. B. Kempe, người đã dùng nó năm 1879 trong một lần thử chứng minh rằng bốn màu là đủ [@kempe1879].
+Với năm màu kế hoạch đó chỉ thất bại khi $v$ có năm đỉnh kề với năm màu khác nhau. Khi đó ta thay đổi cách tô màu $G - v$ để giải phóng một màu, bằng một công cụ mà A. B. Kempe đã dùng năm 1879 trong một lần thử chứng minh rằng bốn màu là đủ [@kempe1879].
 
 ::: definition def:col-kempe-chain (Xích Kempe)
 Cho $c$ là một cách tô màu một đồ thị $G$, và cho $i \ne j$ là hai màu. Cho $G_{ij}$ là đồ thị con của $G$ cảm sinh bởi các đỉnh có màu $i$ hoặc $j$. Một **xích Kempe** theo các màu $i$ và $j$ là một thành phần liên thông của $G_{ij}$. Với một đỉnh $u$ có màu $i$ hoặc $j$, xích Kempe của $u$ là thành phần liên thông của $G_{ij}$ chứa $u$.
@@ -57,22 +57,20 @@ Tiếp theo giả sử $v_3 \in K$. Khi đó $G - v$ có một đường đi $P$
 Bước của chứng minh định lý năm màu. Đỉnh $v$ chưa được tô, và các đỉnh kề $v_1, \dots, v_5$ của nó có các màu từ 1 tới 5. (a) Xích Kempe của $v_1$ theo các màu 1 và 3, được vẽ đậm, không tới được $v_3$. (b) Sau khi đổi 1 và 3 trên xích đó, không đỉnh kề nào của $v$ có màu 1, và $v$ nhận màu đó. (c) Trong một đồ thị khác, xích của $v_1$ tới được $v_3$. Cùng với $v$ nó khép thành một chu trình, được tô bóng, có $v_2$ ở bên trong và $v_4$ ở bên ngoài, nên xích của $v_2$ theo các màu 2 và 4 không thể tới được $v_4$.
 :::
 
-Chứng minh là một thuật toán. Nó lần lượt bỏ từng đỉnh bậc nhiều nhất 5, rồi đặt chúng trở lại theo thứ tự ngược lại, mỗi lần với nhiều nhất một phép đổi dọc theo một xích. @exr:col-five-color yêu cầu bạn viết nó ra đầy đủ.
+Chứng minh là một thuật toán: nó lần lượt bỏ từng đỉnh bậc nhiều nhất 5 rồi đặt chúng trở lại theo thứ tự ngược lại, mỗi lần với nhiều nhất một phép đổi dọc theo một xích. @exr:col-five-color yêu cầu bạn viết nó ra đầy đủ.
 
 ## Bốn màu
-
-Với bản đồ, câu hỏi đầu tiên là về bốn màu, và bốn là câu trả lời đúng.
 
 ::: theorem thm:four-color (Định lý bốn màu)
 Mỗi đồ thị phẳng tô được bằng 4 màu.
 :::
 
-Chứng minh năm 1879 của Kempe được chấp nhận trong mười một năm, cho tới khi P. J. Heawood tìm ra một đồ thị mà trên đó nó sai. Chứng minh đúng đầu tiên đến từ K. Appel và W. Haken năm 1976 [@appel1977]. Nó quy định lý về 1936 cấu hình, mỗi cấu hình được máy tính kiểm tra. Phần ghi chú kể nốt câu chuyện.
+Chứng minh năm 1879 của Kempe được chấp nhận trong mười một năm, cho tới khi P. J. Heawood tìm ra một đồ thị mà trên đó nó sai. Chứng minh đúng đầu tiên, của K. Appel và W. Haken năm 1976 [@appel1977], quy định lý về 1936 cấu hình, mỗi cấu hình được máy tính kiểm tra.
 
 Mathlib chưa có đồ thị phẳng, nên cuốn sách này ghi lại định lý bốn màu trong Lean như một phát biểu, `def FourColorTheorem : Prop`, không có chứng minh. Cận bốn là tốt nhất có thể, vì $K_4$ là phẳng và cần bốn màu, cũng như bản đồ của @fig:map-coloring.
 
 ::: pitfall pit:col-kempe-error (Hai phép đổi cùng lúc có thể thất bại)
-Kempe đã thử chứng minh bốn màu theo cùng cách đó. Trong trường hợp khó, $v$ có bậc 5 và các đỉnh kề của nó dùng bốn màu, một màu dùng hai lần. Kempe thực hiện hai phép đổi dọc theo hai xích, lần lượt từng phép, mỗi phép tự nó giải phóng một màu. Nhưng phép đổi thứ nhất có thể làm thay đổi xích thứ hai, và ví dụ của Heawood cho thấy hai phép đổi cùng nhau có thể không để lại màu trống nào. Khi bạn dùng xích Kempe, hãy tính lại mỗi xích sau mỗi phép đổi.
+Kempe đã thử chứng minh bốn màu theo cùng cách đó. Trong trường hợp khó, $v$ có bậc 5 và các đỉnh kề của nó dùng bốn màu, một màu dùng hai lần, và Kempe thực hiện hai phép đổi dọc theo hai xích, mỗi phép tự nó giải phóng một màu. Nhưng phép đổi thứ nhất có thể làm thay đổi xích thứ hai, và ví dụ của Heawood cho thấy hai phép đổi cùng nhau có thể không để lại màu trống nào. Hãy tính lại mỗi xích sau mỗi phép đổi.
 :::
 
 ::: check chk:col-five-colors
