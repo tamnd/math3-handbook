@@ -1,0 +1,7 @@
+# The labels of figs/C5/c5-gmm-steps.py in Vietnamese.
+"$\\text{wait}$": "$\\text{thời gian chờ}$"
+"$\\text{duration}$": "$\\text{thời lượng}$"
+"(a)~start, $\\ell = -1262.39$": "(a)~ban đầu, $\\ell = -1262.39$"
+"(b)~3 steps, $\\ell = -1108.49$": "(b)~3 bước, $\\ell = -1108.49$"
+"(c)~10 steps, $\\ell = -1054.88$": "(c)~10 bước, $\\ell = -1054.88$"
+"(d)~21 steps, $\\ell = -1046.39$": "(d)~21 bước, $\\ell = -1046.39$"
