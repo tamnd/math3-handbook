@@ -20,7 +20,7 @@ title: Summary
 | $\mathfrak{so}(V, \beta)$, $\mathfrak{so}_n$ | the orthogonal Lie algebra | @sec:lalg-classical |
 | $\mathfrak{sp}(V, \beta)$, $\mathfrak{sp}_{2n}$ | the symplectic Lie algebra | @sec:lalg-classical |
 | $\mathfrak{b}_n$, $\mathfrak{n}_n$ | the upper and strictly upper triangular matrices | @sec:lalg-classical |
-| $e$, $h$, $f$ | the standard basis of $\mathfrak{sl}_2$ | @sec:lalg-classical |
+| $e$, $h$ | two elements of the standard basis $e$, $h$, $f$ of $\mathfrak{sl}_2$ | @sec:lalg-classical |
 | $\hat{\mathbf{v}}$ | the matrix of $\mathfrak{so}_3$ with $\hat{\mathbf{v}} \mathbf{w} = \mathbf{v} \times \mathbf{w}$ | @sec:lalg-classical |
 | $L/I$ | the quotient Lie algebra | @sec:lalg-ideals |
 | $Z(L)$ | the center of $L$ | @sec:lalg-ideals |

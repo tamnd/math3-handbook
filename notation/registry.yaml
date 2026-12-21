@@ -6232,6 +6232,9 @@ symbols:
     meaning: the Lie algebra of SO(n), the skew-symmetric n \times n matrices with the commutator
     concept: lie-algebra-of-group
     volume: G4
+    local:
+      - scope: A9
+        meaning: the orthogonal Lie algebra so(V, beta) of the x with beta(xv, w) + beta(v, xw) = 0, for a symmetric form beta
   - latex: '\mathfrak{su}(.)'
     meaning: the Lie algebra of SU(n), the skew-Hermitian n \times n matrices of trace 0
     concept: lie-algebra-of-group
@@ -8034,6 +8037,7 @@ symbols:
   - latex: '\operatorname{Rad} L'
     meaning: the radical of a Lie algebra L of finite dimension, its largest solvable ideal
     concept: lie-radical
+    volume: A9
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
     meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx
@@ -8046,10 +8050,6 @@ symbols:
   - latex: '\mathfrak{sl}_n'
     meaning: the special linear Lie algebra of the n \times n matrices of trace 0
     concept: special-linear-lie-algebra
-    volume: A9
-  - latex: '\mathfrak{so}(., .)'
-    meaning: the orthogonal Lie algebra so(V, beta) of the x with beta(xv, w) + beta(v, xw) = 0, for a symmetric form beta
-    concept: orthogonal-lie-algebra
     volume: A9
   - latex: '\mathfrak{so}_n'
     meaning: the orthogonal Lie algebra of the skew-symmetric n \times n matrices, x^T = -x
