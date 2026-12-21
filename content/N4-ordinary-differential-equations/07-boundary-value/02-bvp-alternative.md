@@ -27,6 +27,9 @@ If the homogeneous problem has only the zero solution, then $M c = 0$ only for $
 If the homogeneous problem has a solution $z \ne 0$, then $\det M = 0$, and the range of $M$ is a subspace of $\mathbb{R}^2$ of dimension at most $1$. Take $g = 0$ and a vector $(\gamma_1, \gamma_2)$ outside this range. Then $y_p = 0$, and @eq:bvp-matrix has no solution. If $y$ solves @eq:bvp-full, then $L(y + c z) = g$ and $B_j(y + c z) = B_j y = \gamma_j$ for each $c$, and these functions are different for different $c$. The two cases exclude each other, since in the first the solution of the homogeneous problem is unique.
 :::
 
+::: lean thm:bvp-alternative
+:::
+
 The two cases are the **Fredholm alternative for boundary value problems**. The name comes from integral equations, where Fredholm proved the same statement for $f - \lambda K f = g$ with an integral operator $K$, as in N3, Chapter 10. The next section shows that a boundary value problem in the first case is equivalent to such an integral equation.
 
 The theorem reduces the question of existence to a question about the homogeneous problem. For @ex:bvp-three-cases with $b = \pi$, the homogeneous problem has the solution $\sin t$, which explains the second and third cases there. The size of the space of homogeneous solutions depends on the conditions.
@@ -58,6 +61,9 @@ since $y$ and $z$ vanish at both ends. This proves that the condition is necessa
 For the converse, let $y_p$ solve $y'' + q y = g$ with $y_p(a) = y_p'(a) = 0$. Since $z(a) = 0$ and $z \ne 0$, uniqueness gives $z'(a) \ne 0$ and $z'(b) \ne 0$. Let $w$ solve the equation $w'' + q w = 0$ with $w(a) = 1$, $w'(a) = 0$. Its Wronskian with $z$ at $a$ is $z(a) w'(a) - z'(a) w(a) = -z'(a) \ne 0$, so $z$, $w$ is a fundamental system, and the solutions of $y'' + q y = g$ are $y_p + c z + d w$. The condition $y(a) = 0$ gives $d = 0$, and then $y(b) = y_p(b) + c z(b) = y_p(b)$. So a solution exists exactly when $y_p(b) = 0$. The computation of the first part, applied to $y_p$, gives
 $$ \int_a^b g z \, dt = \big[ y_p' z - y_p z' \big]_a^b = -y_p(b) \, z'(b) , $$
 and since $z'(b) \ne 0$, $y_p(b) = 0$ holds exactly when @eq:bvp-solvability holds.
+:::
+
+::: lean prop:bvp-solvability
 :::
 
 ::: example ex:bvp-alternative (Resonance on a string)

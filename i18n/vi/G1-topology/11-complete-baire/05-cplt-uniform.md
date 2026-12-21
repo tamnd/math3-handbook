@@ -1,7 +1,7 @@
 ---
 title: Không gian đều
 source: content/G1-topology/11-complete-baire/05-cplt-uniform.md
-source_hash: "262fc276"
+source_hash: "57330efe"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,8 +20,14 @@ Một **cấu trúc đều** trên một tập $X$ là một [[set-filter|bộ l
 Một tập $X$ cùng với một cấu trúc đều là một **không gian đều**.
 :::
 
+::: lean def:cplt-uniform-space
+:::
+
 ::: definition def:cplt-entourage (Lân cận đều)
 Các phần tử của một cấu trúc đều $\mathcal{U}$ là các **lân cận đều** của nó. Với một lân cận đều $U$ và $x \in X$, đặt $U[x] = \{ y : (x, y) \in U \}$.
+:::
+
+::: lean def:cplt-entourage
 :::
 
 Đọc $(x, y) \in U$ là “$x$ và $y$ là $U$-gần nhau”. Điều kiện 3 là bất đẳng thức tam giác: hai bước cỡ $V$ tạo thành nhiều nhất một bước cỡ $U$ (@fig:cplt-entourage). Một không gian đều có một tôpô: một tập $N$ là một lân cận của $x$ khi $U[x] \subseteq N$ với một lân cận đều $U$ nào đó. @exr:cplt-uniform-topology kiểm tra các tiên đề. Một ánh xạ $f \colon X \to Y$ giữa các không gian đều là liên tục đều khi với mỗi lân cận đều $V$ của $Y$, tập $\{ (x, x') : (f(x), f(x')) \in V \}$ là một lân cận đều của $X$.
@@ -36,6 +42,9 @@ Cho $(X, d)$ là một không gian mêtric, và đặt $U_\varepsilon = \{ (x, y
 
 ::: proof
 Các tập $U_\varepsilon$ tạo thành một cơ sở lọc, vì $U_\varepsilon \cap U_\delta = U_{\min(\varepsilon, \delta)}$. Mỗi tập chứa $\Delta_X$, mỗi tập đối xứng, và $U_{\varepsilon/2} \circ U_{\varepsilon/2} \subseteq U_\varepsilon$ theo bất đẳng thức tam giác. Tập $U_\varepsilon[x]$ là hình cầu $B(x, \varepsilon)$, nên các lân cận chính là các lân cận của mêtric. Điều kiện trên $f$ nói rằng: với mỗi $\varepsilon > 0$ có một $\delta > 0$ sao cho $d(f(x), f(x')) < \varepsilon$ khi $d(x, x') < \delta$. Đây là [[uniformly-continuous-map|tính liên tục đều]].
+:::
+
+::: lean prop:cplt-metric-uniform
 :::
 
 Các mêtric tương đương có thể cho các cấu trúc đều khác nhau. Trên $(0, 1)$, mêtric $\rho$ của Mục 1 làm ánh xạ $h$ liên tục đều, còn mêtric thông thường thì không. Vậy cấu trúc đều mang nhiều thông tin hơn tôpô và ít hơn mêtric.
@@ -56,6 +65,9 @@ Một dãy $(x_n)$ trong một không gian mêtric là một dãy Cauchy khi v�
 Một bộ lọc $\mathcal{F}$ trên một không gian đều $X$ là một **bộ lọc Cauchy** khi với mỗi lân cận đều $U$ có một $A \in \mathcal{F}$ với $A \times A \subseteq U$. Không gian $X$ là đầy đủ khi mỗi bộ lọc Cauchy đều hội tụ.
 :::
 
+::: lean def:cplt-cauchy-filter
+:::
+
 Một bộ lọc hội tụ là một bộ lọc Cauchy. Cho $\mathcal{F} \to x$ (@def:fil-filter-limit), và cho $U$ là một lân cận đều. Lấy một lân cận đều đối xứng $V$ với $V \circ V \subseteq U$, chẳng hạn $W \cap W^{-1}$ với một $W$ thỏa $W \circ W \subseteq U$. Khi đó $A = V[x]$ là một lân cận của $x$, nên $A \in \mathcal{F}$, và hai điểm bất kỳ của $A$ là $V \circ V$-gần nhau.
 
 ::: proposition prop:cplt-metric-complete (Hai nghĩa của đầy đủ)
@@ -64,6 +76,9 @@ Một không gian mêtric là đầy đủ theo nghĩa không gian đều khi v�
 
 ::: proof
 Cho không gian là đầy đủ theo nghĩa không gian đều, và cho $(x_n)$ là một dãy Cauchy. Các phần đuôi của dãy tạo thành một cơ sở lọc, và bộ lọc của nó là một bộ lọc Cauchy. Bộ lọc này hội tụ tới một $x$ nào đó, nên mỗi hình cầu quanh $x$ chứa một phần đuôi, và $x_n \to x$. Ngược lại, giả sử mỗi dãy Cauchy đều hội tụ, và cho $\mathcal{F}$ là một bộ lọc Cauchy. Chọn $A_n \in \mathcal{F}$ với $A_n \times A_n \subseteq U_{1/n}$, và $x_n \in A_1 \cap \dots \cap A_n$. Với $m \ge n$, các điểm $x_m$ và $x_n$ nằm trong $A_n$, nên $d(x_m, x_n) < 1/n$, và $x_n \to x$ với một $x$ nào đó. Mỗi điểm của $A_n$ nằm cách $x_n$ không quá $1/n$, nên $A_n \subseteq B(x, 1/n + d(x_n, x))$, và hình cầu này thuộc $\mathcal{F}$. Bán kính của nó dần tới $0$, nên mỗi hình cầu quanh $x$ thuộc $\mathcal{F}$, và $\mathcal{F} \to x$.
+:::
+
+::: lean prop:cplt-metric-complete
 :::
 
 Vậy một nhóm tôpô có các bộ lọc Cauchy riêng và tính đầy đủ riêng, không cần đến mêtric. Nhóm $\mathbb{Q}$ với phép cộng không đầy đủ, và bổ sung đầy đủ của nó là $\mathbb{R}$. Tôpô của một không gian đều có tính chất tách của @def:ury-completely-regular, và nó là một tôpô $T_1$ khi và chỉ khi giao của các lân cận đều là $\Delta_X$. Ngược lại, mỗi không gian chính quy hoàn toàn có một cấu trúc đều sinh ra tôpô của nó [@engelking1989]. @fig:cplt-classes cho thấy ba loại cấu trúc.

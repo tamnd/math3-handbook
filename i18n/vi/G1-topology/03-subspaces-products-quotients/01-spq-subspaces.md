@@ -1,7 +1,7 @@
 ---
 title: Không gian con
 source: content/G1-topology/03-subspaces-products-quotients/01-spq-subspaces.md
-source_hash: "ee20eaef"
+source_hash: "b68b940c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ N3 cho mỗi tập con $Y$ của một không gian mêtric các tập mở riên
 
 ::: definition def:spq-subspace (Không gian con)
 Cho $X$ là một không gian tôpô và $A \subseteq X$. **Tôpô con** trên $A$ là họ các tập $U \cap A$ với $U$ mở trong $X$. Với tôpô này, $A$ là một không gian con của $X$.
+:::
+
+::: lean def:spq-subspace
 :::
 
 Các tập này tạo thành một tôpô trên $A$. Các tập $\varnothing \cap A$ và $X \cap A$ là $\varnothing$ và $A$. Với các hợp và các giao hữu hạn,
@@ -28,6 +31,9 @@ Phép bao hàm $\iota \colon A \to X$ là liên tục, vì $\iota^{-1}(U) = U \c
 
 ::: theorem thm:spq-subspace-universal (Ánh xạ vào một không gian con)
 Cho $A$ là một không gian con của $X$ với phép bao hàm $\iota \colon A \to X$. Một ánh xạ $g \colon Z \to A$ là liên tục đúng khi $\iota \circ g \colon Z \to X$ là liên tục.
+:::
+
+::: lean thm:spq-subspace-universal
 :::
 
 Định lý cho ta hai quy tắc mà ta dùng liên tục. Nếu $f \colon X \to Y$ liên tục và $A \subseteq X$, thì thu hẹp $f|_A = f \circ \iota$ là liên tục. Nếu $f(X) \subseteq B \subseteq Y$, thì ánh xạ $f$ với tập đích thu lại thành $B$ là liên tục, vì hợp của nó với phép bao hàm của $B$ là $f$. Chẳng hạn, $x \mapsto (\cos x, \sin x)$ liên tục từ $\mathbb{R}$ vào không gian con $S^1$ của mặt phẳng, vì các tọa độ của nó liên tục.

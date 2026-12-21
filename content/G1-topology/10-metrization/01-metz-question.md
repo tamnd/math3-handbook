@@ -8,6 +8,9 @@ Chapter 1 met topologies that come from a metric and topologies that do not (@ex
 A topological space $(X, \mathcal{T})$ is **metrizable** when there is a metric $d$ on $X$ whose open sets are exactly the sets of $\mathcal{T}$. Such a metric is compatible with $\mathcal{T}$.
 :::
 
+::: lean def:metz-metrizable
+:::
+
 A metrizable space has many compatible metrics. If $d$ is one, then $2d$ and $\min(d, 1)$ are others, since they have the same open sets. So a metric is extra structure, and metrizability is a property of the topology. A homeomorphism carries a compatible metric to a compatible metric, so a space homeomorphic to a metrizable space is metrizable.
 
 ::: example ex:metz-first (Metrizable spaces)
@@ -27,6 +30,9 @@ A metrizable space $X$ is Hausdorff, normal and first countable. Also these thre
 
 ::: proof
 Fix a compatible metric $d$. For $x \ne y$ put $r = d(x, y)$; the balls $B(x, r/2)$ and $B(y, r/2)$ are disjoint, so $X$ is Hausdorff. It is normal by @thm:sax-metric-normal. Each open set $U$ that contains $x$ contains a ball $B(x, r)$, and so contains $B(x, 2^{-n})$ when $2^{-n} < r$. So the balls $B(x, 2^{-n})$ form a countable neighbourhood basis at $x$. The last statement is part 2 of @thm:sax-second-countable.
+:::
+
+::: lean prop:metz-necessary
 :::
 
 Each property in @prop:metz-necessary gives a test. A space that fails one of them is not metrizable. @fig:metz-necessary places three such spaces.

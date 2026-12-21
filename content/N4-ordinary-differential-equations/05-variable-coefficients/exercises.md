@@ -59,6 +59,9 @@ Compute $\Delta$ for the Mathieu equation with $a = 1$ and $q = 0.05, 0.1, 0.2, 
 Prove in Lean that $\det \begin{bmatrix} e^t & e^{2t} \\ e^t & 2e^{2t} \end{bmatrix} = e^{3t}$ for all real $t$, the Wronskian of @exr:lvar-wronskian-exp.
 :::
 
+::: lean exr:lvar-lean
+:::
+
 ::: exercise exr:lvar-normal-form {level=3}
 Let $p$ be of class $C^1$. Show that the substitution $y = u \exp\big(-\frac12 \int p\big)$ turns $y'' + p y' + q y = 0$ into
 $$ u'' + \Big( q - \frac{p'}{2} - \frac{p^2}{4} \Big) u = 0 . $$

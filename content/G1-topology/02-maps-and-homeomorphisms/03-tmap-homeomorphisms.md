@@ -8,6 +8,9 @@ Two spaces are the same for topology when a bijection matches their open sets. N
 A **homeomorphism** $f \colon X \to Y$ is a bijection such that $f$ and its inverse $f^{-1}$ are continuous. Then $X$ and $Y$ are **homeomorphic**, and we write $X \cong Y$.
 :::
 
+::: lean def:tmap-homeomorphism
+:::
+
 A bijection $f$ is a homeomorphism exactly when, for each $U \subseteq X$, the set $f(U)$ is open in $Y$ exactly when $U$ is open in $X$: the preimage of $U$ under $f^{-1}$ is $f(U)$. So $f$ carries the topology of $X$ onto the topology of $Y$. The inverse of a homeomorphism and the composite of two homeomorphisms are homeomorphisms, by @prop:tmap-composition, so $\cong$ is reflexive, symmetric and transitive. A [[topological-property]] is now a property of spaces that each homeomorphism keeps, such as being discrete, having a countable basis, or being metrizable.
 
 ::: example ex:tmap-interval-line (An interval and the line)
@@ -49,6 +52,9 @@ Often a space sits inside another one as a copy.
 
 ::: definition def:tmap-embedding (Embedding)
 A map $f \colon X \to Y$ is an **embedding** when it is injective and continuous, and the bijection $f \colon X \to f(X)$ is a homeomorphism, with the subspace topology on $f(X)$.
+:::
+
+::: lean def:tmap-embedding
 :::
 
 The inclusion of a subset $A \subseteq X$ is an embedding. For a continuous $g \colon \mathbb{R} \to \mathbb{R}$, the map $x \mapsto (x, g(x))$ is an embedding of $\mathbb{R}$ onto the graph of $g$, since its inverse is the restriction of the projection $(x, y) \mapsto x$. The map $w$ of @ex:tmap-wrap is injective and continuous, and it is not an embedding.

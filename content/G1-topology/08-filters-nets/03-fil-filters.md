@@ -10,6 +10,9 @@ Recall from F3 (@def:club-filter) that a filter on a set $X$ is a family $\mathc
 A **filter base** on $X$ is a nonempty family $\mathcal{B}$ of nonempty subsets of $X$ such that the intersection of two members of $\mathcal{B}$ contains a member of $\mathcal{B}$. The filter *generated* by $\mathcal{B}$ is the family of the sets $A \subseteq X$ that contain a member of $\mathcal{B}$.
 :::
 
+::: lean def:fil-filter-base
+:::
+
 The generated family is a filter. It contains $X$, and not $\emptyset$, since the members of $\mathcal{B}$ are not empty. A superset of a set that contains $B$ contains $B$. If $A \supseteq B$ and $A' \supseteq B'$ with $B, B' \in \mathcal{B}$, then $A \cap A'$ contains $B \cap B'$, which contains a member of $\mathcal{B}$. These are filter bases:
 
 - for a sequence $(x_n)$, the tails $T_n = \{ x_m : m \ge n \}$, since $T_n \cap T_m \supseteq T_{\max(n, m)}$;
@@ -22,6 +25,9 @@ The generated family is a filter. It contains $X$, and not $\emptyset$, since th
 The **neighbourhood filter** of a point $x$ is the family $\mathcal{N}(x)$ of the neighbourhoods of $x$.
 :::
 
+::: lean def:fil-neighbourhood-filter
+:::
+
 It is a filter by properties 1 to 3 of the family $\mathcal{N}(x)$ in @def:tsp-neighbourhood: each neighbourhood holds $x$, so none is empty. The open sets about $x$ form a filter base that generates it. So does a neighbourhood basis at $x$, as the balls $B(x, 1/n)$ in a metric space. @fig:fil-neighbourhood-filter draws a few members.
 
 ::: figure fig:fil-neighbourhood-filter {fig=g1-fil-neighbourhood-filter width=0.9}
@@ -30,6 +36,9 @@ Members of the neighbourhood filter of a point $x$ of the plane. (a) Three discs
 
 ::: definition def:fil-filter-limit (Limit of a filter)
 A filter $\mathcal{F}$ on $X$ **converges** to $x$, written $\mathcal{F} \to x$, when $\mathcal{N}(x) \subseteq \mathcal{F}$. A point $x$ is a *cluster point* of $\mathcal{F}$ when each neighbourhood of $x$ meets each member of $\mathcal{F}$, that is, when $x \in \overline{A}$ for each $A \in \mathcal{F}$.
+:::
+
+::: lean def:fil-filter-limit
 :::
 
 A filter converges to $x$ when each neighbourhood of $x$ is large. A filter base $\mathcal{B}$ converges to $x$ when its filter does, that is, when each neighbourhood of $x$ contains a member of $\mathcal{B}$. A sequence converges to $x$ exactly when its tails converge to $x$: both say that each neighbourhood contains all the terms from some index on. Three facts follow from the definition.
@@ -44,6 +53,9 @@ A point $x$ is a cluster point of a filter $\mathcal{F}$ exactly when some filte
 
 ::: proof
 Let $x$ be a cluster point. The sets $N \cap A$ with $N \in \mathcal{N}(x)$ and $A \in \mathcal{F}$ are not empty, and $(N \cap A) \cap (N' \cap A') = (N \cap N') \cap (A \cap A')$ is again of this form. So they form a filter base. Its filter $\mathcal{G}$ contains each $A = X \cap A$ and each $N = N \cap X$, so $\mathcal{G} \supseteq \mathcal{F}$ and $\mathcal{G} \to x$. Conversely, if $\mathcal{G} \supseteq \mathcal{F}$ converges to $x$, then $x$ is a cluster point of $\mathcal{G}$, and so of the smaller family $\mathcal{F}$.
+:::
+
+::: lean lem:fil-cluster-finer
 :::
 
 This is @thm:fil-cluster-subnet in the language of filters, with a finer filter for a subnet. The proof is shorter, since it needs no new index set.
@@ -68,6 +80,9 @@ The three theorems of the last section have filter forms, and the proofs need no
 2. The map $f$ is continuous at $x$ when for each $V \in \mathcal{N}(f(x))$ some neighbourhood $U$ of $x$ has $U \subseteq f^{-1}(V)$, that is, when $f^{-1}(V) \in \mathcal{N}(x)$. This says $\mathcal{N}(f(x)) \subseteq f(\mathcal{N}(x))$. If $\mathcal{F} \supseteq \mathcal{N}(x)$, then $f(\mathcal{F}) \supseteq f(\mathcal{N}(x)) \supseteq \mathcal{N}(f(x))$.
 
 3. Let $X$ be a Hausdorff space, and let $\mathcal{F}$ converge to $x$ and to $y \ne x$. Disjoint open sets $U \ni x$ and $V \ni y$ are in $\mathcal{F}$, and so is $U \cap V = \emptyset$, which is false. Conversely, if no disjoint open sets separate $x \ne y$, then the sets $N \cap M$ with $N \in \mathcal{N}(x)$ and $M \in \mathcal{N}(y)$ are not empty and form a filter base. Its filter contains $\mathcal{N}(x)$ and $\mathcal{N}(y)$, so it converges to both points.
+:::
+
+::: lean thm:fil-closure-filters
 :::
 
 ## Filters in Mathlib

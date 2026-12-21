@@ -1,7 +1,7 @@
 ---
 title: Tập mở như các tiên đề
 source: content/G1-topology/01-spaces-and-bases/01-tsp-axioms.md
-source_hash: "673165f5"
+source_hash: "39aa6452"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $X$ là một tập. Một **tôpô** trên $X$ là một họ $\mathcal{T}$
 3. Giao của hai phần tử của $\mathcal{T}$ thuộc $\mathcal{T}$.
 
 Một **không gian tôpô** là một cặp $(X, \mathcal{T})$, và các phần tử của $\mathcal{T}$ là các **tập mở** của nó.
+:::
+
+::: lean def:tsp-topology
 :::
 
 Bằng quy nạp, tính chất 3 cho giao của hữu hạn tập mở. Ta viết $X$ cho không gian khi tôpô đã rõ. Theo @thm:mtop-open-set-algebra, các tập mở của một không gian mêtric tạo thành một tôpô, tôpô của mêtric đó. Trong $\mathbb{R}$, đây là tôpô chuẩn. Tính chất 3 không mở rộng được cho các họ vô hạn: trong $\mathbb{R}$, giao của các khoảng mở $(-1/n, 1/n)$ là $\{0\}$, và tập này không mở.

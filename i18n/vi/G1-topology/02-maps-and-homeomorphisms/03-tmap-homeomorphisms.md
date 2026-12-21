@@ -1,7 +1,7 @@
 ---
 title: Phép đồng phôi
 source: content/G1-topology/02-maps-and-homeomorphisms/03-tmap-homeomorphisms.md
-source_hash: "2674a70c"
+source_hash: "150f45c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Hai không gian là như nhau về mặt tôpô khi có một song ánh khớp c
 
 ::: definition def:tmap-homeomorphism (Phép đồng phôi)
 Một **phép đồng phôi** $f \colon X \to Y$ là một song ánh sao cho $f$ và ánh xạ ngược $f^{-1}$ của nó đều liên tục. Khi đó $X$ và $Y$ là **đồng phôi**, và ta viết $X \cong Y$.
+:::
+
+::: lean def:tmap-homeomorphism
 :::
 
 Một song ánh $f$ là phép đồng phôi đúng khi, với mỗi $U \subseteq X$, tập $f(U)$ mở trong $Y$ đúng khi $U$ mở trong $X$: nghịch ảnh của $U$ qua $f^{-1}$ là $f(U)$. Vậy $f$ chuyển tôpô của $X$ thành tôpô của $Y$. Ánh xạ ngược của một phép đồng phôi và hợp của hai phép đồng phôi là các phép đồng phôi, theo @prop:tmap-composition, nên $\cong$ có tính phản xạ, đối xứng và bắc cầu. Giờ đây một [[topological-property]] là một tính chất của các không gian mà mọi phép đồng phôi đều giữ nguyên, chẳng hạn tính rời rạc, việc có một cơ sở đếm được, hay tính mêtric hóa được.
@@ -53,6 +56,9 @@ Thường thì một không gian nằm trong một không gian khác như một 
 
 ::: definition def:tmap-embedding (Phép nhúng)
 Một ánh xạ $f \colon X \to Y$ là một **phép nhúng** khi nó là đơn ánh liên tục, và song ánh $f \colon X \to f(X)$ là một phép đồng phôi, với tôpô con trên $f(X)$.
+:::
+
+::: lean def:tmap-embedding
 :::
 
 Phép bao hàm của một tập con $A \subseteq X$ là một phép nhúng. Với một ánh xạ liên tục $g \colon \mathbb{R} \to \mathbb{R}$, ánh xạ $x \mapsto (x, g(x))$ là một phép nhúng của $\mathbb{R}$ lên đồ thị của $g$, vì ánh xạ ngược của nó là thu hẹp của phép chiếu $(x, y) \mapsto x$. Ánh xạ $w$ của @ex:tmap-wrap là đơn ánh liên tục, nhưng không phải là một phép nhúng.

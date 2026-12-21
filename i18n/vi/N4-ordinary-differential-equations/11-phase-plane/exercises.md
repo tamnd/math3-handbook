@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N4-ordinary-differential-equations/11-phase-plane/exercises.md
-source_hash: "73744f42"
+source_hash: "a960abd5"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,6 +92,9 @@ Vẽ chân dung pha của một hệ phẳng do bạn chọn, cùng với các �
 
 ::: exercise exr:phpl-lean {level=2 lean=true}
 Chứng minh trong Lean, bằng `HasDerivAt` và `ring`, rằng năng lượng $H(x, y) = \frac12 y^2 - \cos x$ của con lắc có đạo hàm $0$ dọc theo mỗi nghiệm của $x' = y$, $y' = -\sin x$, và suy ra rằng nó không đổi dọc theo mỗi nghiệm xác định trên $\mathbb{R}$.
+:::
+
+::: lean exr:phpl-lean
 :::
 
 ::: exercise exr:phpl-lv-logistic {level=3}

@@ -1,7 +1,7 @@
 ---
 title: Dán các không gian
 source: content/G1-topology/03-subspaces-products-quotients/04-spq-gluing.md
-source_hash: "cf4fc29d"
+source_hash: "d65dcf32"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ reviewed_by: ""
 Cho $X$ và $Y$ là các không gian với các điểm được chọn $x_0 \in X$ và $y_0 \in Y$. **Tổng nêm** $X \vee Y$ là thương của $X \sqcup Y$ dán $x_0$ với $y_0$ và không dán gì khác.
 :::
 
+::: lean def:spq-wedge
+:::
+
 Tổng nêm $S^1 \vee S^1$ là hình số tám của @fig:spq-wedge (a). Trong mặt phẳng, các đường tròn bán kính $1$ quanh $(-1, 0)$ và $(1, 0)$ chỉ gặp nhau tại gốc tọa độ, và hợp của chúng là một bản sao của $S^1 \vee S^1$. Ánh xạ từ $S^1 \sqcup S^1$ lên nó là liên tục và đóng, vì hợp rời của hai tập compact là compact. Một tổng nêm của $n$ đường tròn là một bó $n$ vòng tại một điểm. Phép dán tổng quát gắn một không gian vào một không gian khác dọc theo một ánh xạ.
 
 ::: definition def:spq-adjunction (Không gian dán)
 Cho $X$ và $Y$ là các không gian, cho $A \subseteq X$ đóng, và cho $f \colon A \to Y$ liên tục. **Không gian dán** $X \cup_f Y$ là thương của $X \sqcup Y$ theo quan hệ tương đương nhỏ nhất trong đó $a \sim f(a)$ với mỗi $a \in A$.
+:::
+
+::: lean def:spq-adjunction
 :::
 
 Các lớp là các tập $\{ y \} \cup f^{-1}(y)$ với $y \in Y$, và các điểm đơn lẻ của $X \setminus A$. Hai trường hợp ta đã biết. Nếu $A = \{ x_0 \}$ và $f(x_0) = y_0$, không gian dán là tổng nêm $X \vee Y$. Nếu $Y$ chỉ có một điểm, nó là không gian co $X/A$. Vì $A$ đóng, ánh xạ từ $Y$ vào $X \cup_f Y$ là một phép nhúng, điều mà ta không chứng minh ở đây. Vậy $Y$ nằm bên trong không gian mới, và $X \setminus A$ được dán vào nó dọc theo mép. Chẳng hạn, gắn hình tròn $D^2$ vào đường tròn dọc theo ánh xạ $z \mapsto z^2$ trên biên của nó, viết theo số phức, cho mặt phẳng xạ ảnh của @sec:spq-quotients.

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G1-topology/04-connected-spaces/exercises.md
-source_hash: "90b8932e"
+source_hash: "734ba2cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ Trong Mathlib, một tập `s` là liên thông khi `IsConnected s` đúng. Ch�
 
 1. Ảnh của một tập liên thông qua một ánh xạ liên tục là liên thông.
 2. Cho `s i` là một tập con liên thông của `X i` với mỗi `i`. Khi đó tập tích `Set.univ.pi s` là liên thông.
+:::
+
+::: lean exr:tcon-lean
 :::
 
 ::: exercise exr:tcon-products-proof {level=3}

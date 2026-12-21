@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F7-type-theory/11-identity-types/notes.md
-source_hash: "6ded7d86"
+source_hash: "15e20f76"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Awodey và Warren đọc các kiểu đồng nhất trong lý thuyết đồng l
 
 ## Đi tiếp từ đây
 
-Chương 10 phát biểu quy tắc cho phép `Eq` khử từ `Prop` vào mọi loại, và tính không phân biệt chứng minh cho ra UIP trong Lean. Chương 12 đọc ba tiên đề của Lean, `propext`, `Quot.sound` và `Classical.choice`, mà các chứng minh của Mục 11.7 phụ thuộc vào. F11 Lý thuyết kiểu đồng luân bắt đầu từ kiểu đồng nhất, các mức h và tiên đề đơn trị của chương này, và thêm các kiểu quy nạp bậc cao.
+Chương 12 đọc ba tiên đề của Lean, `propext`, `Quot.sound` và `Classical.choice`. `#print axioms` liệt kê cả ba cho định lý của Mục 11.7, dù lập luận của nó không dùng tiên đề nào trong số đó. F11 Lý thuyết kiểu đồng luân bắt đầu từ kiểu đồng nhất, các mức h và tiên đề đơn trị của chương này, và thêm các kiểu quy nạp bậc cao. Phần Lean của chương này dựa trên hai quy tắc của Chương 10: quy tắc cho phép `Eq` khử từ `Prop` vào mọi loại, và tính không phân biệt chứng minh cho ra UIP.
 
 ## Sách khác
 

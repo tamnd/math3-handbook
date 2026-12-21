@@ -1,7 +1,7 @@
 ---
 title: Các dạng khác của tính compact
 source: content/G1-topology/05-compact-spaces/04-tcpt-variants.md
-source_hash: "4bb7d05b"
+source_hash: "cb17129b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Với không gian mêtric, N3 đã chứng minh rằng tính compact qua phủ v
 Một không gian tôpô $X$ là **compact theo điểm tụ** khi mỗi tập con vô hạn của $X$ có một điểm giới hạn trong $X$.
 :::
 
+::: lean def:tcpt-limit-point-compact
+:::
+
 ::: definition def:tcpt-countably-compact (Không gian compact đếm được)
 Một không gian tôpô $X$ là **compact đếm được** khi mỗi phủ mở đếm được của $X$ có một phủ con hữu hạn.
+:::
+
+::: lean def:tcpt-countably-compact
 :::
 
 Một không gian là compact theo dãy khi mỗi dãy trong nó có một dãy con hội tụ, như trong @def:cpt-sequentially-compact, với sự hội tụ theo nghĩa của @def:tsp-convergence.
@@ -32,6 +38,9 @@ Cho $X$ là một không gian tôpô.
 2. Cho $A$ là một tập vô hạn không có điểm giới hạn nào. Lấy các điểm phân biệt $b_1, b_2, \dots$ của $A$, và cho $B$ là tập các điểm đó. Khi đó $B$ cũng không có điểm giới hạn nào, nên nó đóng, và mỗi $b_n$ có một tập mở $V_n$ với $V_n \cap B = \{ b_n \}$. Các tập $X \setminus B$ và $V_1, V_2, \dots$ tạo thành một phủ mở đếm được, và không phần hữu hạn nào của nó phủ $B$.
 3. Cho $U_1, U_2, \dots$ là một phủ mở không có phủ con hữu hạn, và chọn $x_n \notin U_1 \cup \dots \cup U_n$ như trên. Mỗi điểm nằm trong một $U_N$ nào đó, và khi đó nó khác $x_n$ với mọi $n \ge N$. Vậy không điểm nào bằng vô hạn số hạng, và tập $A$ các điểm $x_n$ là vô hạn. Cho $x$ là một điểm giới hạn của $A$, và lấy $N$ với $x \in U_N$. Tập hữu hạn $F = \{ x_1, \dots, x_{N - 1} \} \setminus \{ x \}$ là đóng, vì các điểm là đóng trong một không gian Hausdorff. Vậy $U_N \setminus F$ là một tập mở chứa $x$, và nó không chứa điểm nào của $A$ ngoài $x$. Điều này không thể xảy ra với một điểm giới hạn của $A$.
 4. Theo @thm:cpt-sequential-equivalence và các phần 1 và 2, chỉ cần chứng minh rằng một không gian mêtric compact theo điểm tụ là compact theo dãy. Nếu một dãy nhận một giá trị nào đó vô hạn lần thì nó có một dãy con hằng. Nếu không, tập các giá trị của nó vô hạn và có một điểm giới hạn $x$. Mỗi hình cầu $B(x, 1/k)$ chứa vô hạn số hạng, nên ta có thể chọn $n_1 < n_2 < \cdots$ với $d(x_{n_k}, x) < 1/k$.
+:::
+
+::: lean thm:tcpt-variants
 :::
 
 @fig:tcpt-variants vẽ bốn dạng cùng các mũi tên của định lý, và một ví dụ trên mỗi mũi tên không đúng. Cho $Y = \{ a, b \}$ với tôpô thô, và cho $X = \mathbb{N} \times Y$. Mỗi tập con khác rỗng của $X$ có một điểm giới hạn: điểm $(n, b)$ là một điểm giới hạn của mỗi tập chứa $(n, a)$, và $(n, a)$ là một điểm giới hạn của mỗi tập chứa $(n, b)$. Nhưng các tập $\{ n \} \times Y$ tạo thành một phủ mở đếm được không có phủ con hữu hạn. Vậy $X$ compact theo điểm tụ nhưng không compact đếm được. Phần 3 cho thấy một ví dụ như vậy không thể là một không gian Hausdorff.

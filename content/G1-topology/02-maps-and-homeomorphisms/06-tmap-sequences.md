@@ -12,6 +12,9 @@ Let $f \colon X \to Y$ be continuous at $x$, and let $x_n \to x$ in $X$ (@def:ts
 Let $V$ be a neighbourhood of $f(x)$. Some neighbourhood $U$ of $x$ has $f(U) \subseteq V$. There is an $N$ with $x_n \in U$ for $n \ge N$, and then $f(x_n) \in V$ for $n \ge N$.
 :::
 
+::: lean prop:tmap-sequential
+:::
+
 The converse fails. Its proof in N3 uses the balls of radius $1/n$ about a point, a countable family of neighbourhoods that shrink to the point. Some spaces have no such family.
 
 ::: example ex:tmap-cocountable (A map that keeps limits and is not continuous)

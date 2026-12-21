@@ -1,0 +1,9 @@
+title: "Mô hình hỗn hợp và thuật toán EM"
+budget: 26
+concepts: [mixture-model, latent-variable, gaussian-mixture-model, label-switching, responsibility-of-component, complete-data-likelihood, em-algorithm, evidence-lower-bound]
+figures: [c5-gmm-opening, c5-gmm-unbounded, c5-gmm-elbo, c5-gmm-steps, c5-gmm-responsibilities, c5-gmm-hard, c5-gmm-penguins, c5-gmm-convergence, c5-gmm-bic, c5-gmm-missing]
+sources: [azzalini1990, gorman2014, quinlan1993, pearson1894, dempster1977, wu1983, neal1998, rubin1976, schwarz1978, mclachlan2000, bishop2006, hastie2009]
+source: content/C5-data-analysis/08-mixture-models/chapter.yaml
+source_hash: "c9ecba99"
+translator: agent
+reviewed_by: ""

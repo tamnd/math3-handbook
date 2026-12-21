@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.07pt" height="155.13pt" viewBox="0 0 379.07 155.13">
 <!-- figure p3-pexp-tilt from figs/P3/p3-pexp-tilt.py, function tilt; fig:pexp-tilt -->
-<metadata id="m3-figure">{"name": "p3-pexp-tilt", "source": "figs/P3/p3-pexp-tilt.py", "function": "tilt", "labels": ["fig:pexp-tilt"], "sha256": "9ffb1e74ed3e01c6f9d0b8f6d2733524df44f7ffc31ff8d3fb9db0683ca725ae"}</metadata>
+<metadata id="m3-figure">{"name": "p3-pexp-tilt", "source": "figs/P3/p3-pexp-tilt.py", "function": "tilt", "labels": ["fig:pexp-tilt"], "sha256": "9ffb1e74ed3e01c6f9d0b8f6d2733524df44f7ffc31ff8d3fb9db0683ca725ae", "alt": "Two panels. (a) Eleven dots for the density Z at H = 0, ..., 10 on a log scale, rising along a line from about 0.006 to about 29, crossing the dashed level 1 between 6 and 7. (b) Two sets of bars over 0 to 10: the binomial law with p = 1/2, centred at 5, and the binomial law with p = 0.7, centred at 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

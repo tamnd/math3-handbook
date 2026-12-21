@@ -1,7 +1,7 @@
 ---
 title: "Điểm cân bằng ổn định và không ổn định"
 source: content/N4-ordinary-differential-equations/10-lyapunov/01-lyap-stability.md
-source_hash: "6fb3f28d"
+source_hash: "4b6ec4df"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ $$ \lVert \varphi_t(\boldsymbol{\xi}) - \mathbf{p} \rVert < \varepsilon \qquad \
 Một điểm cân bằng không ổn định được gọi là một **điểm cân bằng không ổn định**.
 :::
 
+::: lean def:lyap-stable
+:::
+
 Một số sách nói “ổn định theo nghĩa Lyapunov”. Định nghĩa đòi hỏi điều kiện với mỗi $\varepsilon$, nhỏ hay lớn. Chỉ cần kiểm tra nó với $\varepsilon$ nhỏ, vì một $\delta$ dùng được cho $\varepsilon$ cũng dùng được cho mọi số lớn hơn. Không ổn định nghĩa là phủ định: có một $\varepsilon > 0$ sao cho mọi hình cầu $B_\delta$ chứa một điểm mà nghiệm của nó rời khỏi $B_\varepsilon$ tại một thời điểm $t \ge 0$ nào đó, hoặc không còn tồn tại. Chỉ cần một nghiệm rời đi, kể cả khi mọi nghiệm khác ở lại.
 
 ::: definition def:lyap-asymptotic (Điểm cân bằng ổn định tiệm cận)
 Điểm $\mathbf{p}$ là một **điểm cân bằng ổn định tiệm cận** nếu nó ổn định và có một $\eta > 0$ sao cho $\varphi_t(\boldsymbol{\xi}) \to \mathbf{p}$ khi $t \to \infty$ với mọi $\boldsymbol{\xi} \in B_\eta$.
+:::
+
+::: lean def:lyap-asymptotic
 :::
 
 Riêng điều kiện thứ hai nói rằng $\mathbf{p}$ hút các điểm ở gần nó. Với một hệ tuyến tính $\mathbf{x}' = A\mathbf{x}$, A1 gọi hệ là ổn định khi mọi nghiệm dần tới $\mathbf{0}$ (@def:stable). Theo ngôn ngữ của chương này, điều đó nói rằng $\mathbf{0}$ là một điểm cân bằng ổn định tiệm cận. Theo @cor:jor-stability, điều này xảy ra đúng khi mọi trị riêng của $A$ có phần thực âm.

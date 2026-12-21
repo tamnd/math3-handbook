@@ -14,6 +14,9 @@ is autonomous, as in Chapter 1: the right side does not depend on $t$. It is a s
 For $\boldsymbol{\xi} \in W$ let $J(\boldsymbol{\xi})$ be the maximal interval of the solution of @eq:exu-autonomous with $\mathbf{x}(0) = \boldsymbol{\xi}$, and let $\varphi_t(\boldsymbol{\xi})$ be the value of this solution at the time $t \in J(\boldsymbol{\xi})$. The map $(t, \boldsymbol{\xi}) \mapsto \varphi_t(\boldsymbol{\xi})$, on the set $\Omega$ of the pairs with $\boldsymbol{\xi} \in W$ and $t \in J(\boldsymbol{\xi})$, is the **flow** of @eq:exu-autonomous. The map $\varphi_t$ is the time-$t$ map.
 :::
 
+::: lean def:exu-flow
+:::
+
 So $t \mapsto \varphi_t(\boldsymbol{\xi})$ is the maximal solution through $\boldsymbol{\xi}$, and $\boldsymbol{\xi} \mapsto \varphi_t(\boldsymbol{\xi})$ moves all points by the time $t$. The time-$t$ map is defined on the points $\boldsymbol{\xi}$ with $t \in J(\boldsymbol{\xi})$. When all solutions exist for all time, $\Omega = \mathbb{R} \times W$, and each $\varphi_t$ is defined on all of $W$.
 
 ::: example ex:exu-flow-quadratic (The flow of $x' = x^2$)
@@ -83,6 +86,9 @@ The tests of the program check the rotation $x' = -y$, $y' = x$, whose time-$t$ 
 The **orbit** of a point $\boldsymbol{\xi} \in W$ is the set $\{ \varphi_t(\boldsymbol{\xi}) : t \in J(\boldsymbol{\xi}) \}$ of the points of its maximal solution. The parts with $t \ge 0$ and with $t \le 0$ are the forward and the backward orbit.
 :::
 
+::: lean def:exu-orbit
+:::
+
 The orbit forgets the time: it is the image of the solution, not its graph. The graph lies in $\mathbb{R} \times W$, and the orbit lies in $W$. In the plane, the phase portraits of Chapter 2 show orbits, with an arrow for the direction of time. An equilibrium, a point with $\mathbf{f}(\boldsymbol{\xi}) = \mathbf{0}$, has the constant solution, and its orbit is the single point $\boldsymbol{\xi}$.
 
 ::: proposition prop:exu-orbits-disjoint (Orbits do not cross)
@@ -99,6 +105,9 @@ The proposition is the reason why orbits in a portrait never cross. A solution c
 
 ::: definition def:exu-invariant (Invariant set)
 A set $S \subseteq W$ is an **invariant set** of @eq:exu-autonomous if the orbit of each point of $S$ lies in $S$: $\varphi_t(\boldsymbol{\xi}) \in S$ for all $\boldsymbol{\xi} \in S$ and $t \in J(\boldsymbol{\xi})$. It is positively invariant if this holds for $t \ge 0$.
+:::
+
+::: lean def:exu-invariant
 :::
 
 Each orbit is invariant, and so is each union of orbits. An equilibrium is invariant, and so is the set of the points whose solutions tend to it as $t \to \infty$. The complement of an invariant set is invariant, since orbits are equal or disjoint. For the linear saddle of Chapter 2 the two eigenlines are invariant, and the four open quadrants between them are invariant too. For the models of two populations in Chapters 9 and 11 the open quadrant $x > 0$, $y > 0$ is invariant, and this says that the populations stay positive. Positive invariance is weaker. A closed disc into which the field points at each point of its edge is positively invariant (@exr:exu-sublevel): solutions can enter it but not leave it.

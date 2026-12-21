@@ -30,7 +30,7 @@ ALT = ("Two panels. Left: two circles of points, the clock Z mod 4 with points 0
        "equal to 0 and y equal to 3, where 4y is 0, are shaded in the accent colour.")
 
 
-def clock(c, centre, n, r):
+def clock(c, centre, n, r, inner=()):
     pts = {}
     c.circle(centre, r, color="light", width=0.5)
     for k in range(n):
@@ -38,15 +38,16 @@ def clock(c, centre, n, r):
         p = (centre[0] + r * math.cos(t), centre[1] + r * math.sin(t))
         pts[k] = p
         c.point(p, r=2.0)
-        c.label((centre[0] + (r + 0.22) * math.cos(t), centre[1] + (r + 0.22) * math.sin(t)), str(k), pos="center",
-                gap=0, size="scriptsize")
+        s = r - 0.2 if k in inner else r + 0.22     # inside the circle where the arrows pass outside
+        c.label((centre[0] + s * math.cos(t), centre[1] + s * math.sin(t)), str(k), pos="center", gap=0,
+                size="scriptsize")
     return pts
 
 
 @figure("a6-hadj-cyclic", size=(FULL, 2.0), panels=2, alt=ALT)
 def cyclic(a, b):
-    left = clock(a, (0.0, 0.0), M, 0.7)
-    right = clock(a, (2.6, 0.0), N, 0.7)
+    left = clock(a, (0.0, 0.0), M, 0.7, inner=(1,))
+    right = clock(a, (2.6, 0.0), N, 0.7, inner=(4, 5))
     for x, y in IMAGE.items():
         p, q = left[x], right[y]
         d = ((q[0] - p[0]) ** 2 + (q[1] - p[1]) ** 2) ** 0.5

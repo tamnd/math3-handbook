@@ -1,7 +1,7 @@
 ---
 title: Không gian con và tích
 source: content/G1-topology/06-countability-separation/04-sax-products.md
-source_hash: "3fd62c75"
+source_hash: "f743583d"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Phần lớn các tính chất của chương này chuyển sang không gian con
 
 ::: proof
 Ta chứng minh một vài phần; các phần còn lại tương tự, và @exr:sax-subspace-regular cùng @exr:sax-closed-subspace-normal xét hai trong số đó. Với một tích $X = \prod_i X_i$ các không gian chính quy, cho $x \in U$ với $U$ mở. Khi đó $U$ chứa một tập cơ sở $\prod_i U_i$ chứa $x$ với $U_i = X_i$ với mọi $i$ ở ngoài một tập hữu hạn $J$. Với $i \in J$, chọn một tập mở $V_i$ với $x_i \in V_i \subseteq \overline{V_i} \subseteq U_i$, và đặt $V_i = X_i$ với $i \notin J$. Theo @prop:spq-product-closure, bao đóng của $\prod_i V_i$ là $\prod_i \overline{V_i}$, tập này nằm trong $U$. Vậy $X$ chính quy theo @prop:sax-regular-nbhd. Với một tích đếm được các không gian thỏa tiên đề đếm được thứ hai có các cơ sở đếm được $\mathcal{B}_i$, các tích $\prod_i B_i$ với $B_i \in \mathcal{B}_i$ cho hữu hạn $i$ và $B_i = X_i$ cho mọi $i$ khác tạo thành một cơ sở đếm được.
+:::
+
+::: lean prop:sax-products
 :::
 
 Tính khả li không chuyển sang không gian con, còn tính chuẩn tắc và tính chất Lindelöf không chuyển sang tích. Một lập luận đếm cho thấy cả ba điều đó. Nó so sánh các tập con của một tập rời rạc đóng với các tập con của một tập đếm được trù mật.

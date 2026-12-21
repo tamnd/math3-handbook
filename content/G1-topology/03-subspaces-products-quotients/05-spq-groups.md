@@ -8,6 +8,9 @@ Many spaces carry a group operation, and the operation is continuous. The line a
 A **topological group** is a group $G$ with a topology such that the multiplication $G \times G \to G$, $(g, h) \mapsto g h$, is continuous for the product topology, and the inverse $G \to G$, $g \mapsto g^{-1}$, is continuous.
 :::
 
+::: lean def:spq-topological-group
+:::
+
 Examples are $(\mathbb{R}^n, +)$, the nonzero reals under multiplication, the circle $S^1 = \{ z \in \mathbb{C} : |z| = 1 \}$ under multiplication, and the group $GL_n(\mathbb{R})$ of invertible matrices as a subspace of $\mathbb{R}^{n^2}$. In $GL_n(\mathbb{R})$ the entries of a product are polynomials in the entries of the factors, and the entries of the inverse are quotients of polynomials by the determinant, which is not zero. Each group is a topological group with the discrete topology. A subgroup of a topological group, with the subspace topology, is again one, by @thm:spq-subspace-universal.
 
 For $g \in G$ the left translation $x \mapsto g x$ is continuous, as the composite of $x \mapsto (g, x)$ and the multiplication. Its inverse is the translation by $g^{-1}$, so it is a homeomorphism of $G$. It sends the identity $e$ to $g$. So a topological group looks the same near each point: the neighbourhoods of $g$ are the sets $g N$ with $N$ a neighbourhood of $e$.
@@ -18,6 +21,9 @@ A group $G$ acts on a space $X$ by homeomorphisms when each $g \in G$ gives a ho
 Let a group $G$ act on a space $X$ by homeomorphisms. The **orbit space** $X/G$ is the set of the orbits with the quotient topology.
 :::
 
+::: lean def:spq-orbit-space
+:::
+
 The quotient map of an orbit space has a property that general quotient maps lack.
 
 ::: proposition prop:spq-orbit-open (The orbit map is open)
@@ -26,6 +32,9 @@ Let $G$ act on $X$ by homeomorphisms. The quotient map $q \colon X \to X/G$ is o
 
 ::: proof
 Let $U$ be open in $X$. The union of the orbits that meet $U$ is $q^{-1}(q(U)) = \bigcup_{g \in G} g \cdot U$, a union of open sets, since each $x \mapsto g \cdot x$ is a homeomorphism. So $q(U)$ is open in $X/G$.
+:::
+
+::: lean prop:spq-orbit-open
 :::
 
 The first example is the circle again. The group $\mathbb{Z}$ acts on $\mathbb{R}$ by the translations $x \mapsto x + n$, and the orbit space is $\mathbb{R}/\mathbb{Z}$.

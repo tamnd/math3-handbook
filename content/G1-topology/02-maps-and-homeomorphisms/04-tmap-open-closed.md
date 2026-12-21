@@ -8,8 +8,14 @@ A continuous map pulls open sets back to open sets. The maps that push open sets
 A map $f \colon X \to Y$ is an **open map** when $f(U)$ is open in $Y$ for each open set $U$ of $X$.
 :::
 
+::: lean def:tmap-open-map
+:::
+
 ::: definition def:tmap-closed-map (Closed map)
 A map $f \colon X \to Y$ is a **closed map** when $f(F)$ is closed in $Y$ for each closed set $F$ of $X$.
+:::
+
+::: lean def:tmap-closed-map
 :::
 
 Images keep unions, $f(\bigcup_i U_i) = \bigcup_i f(U_i)$, so $f$ is open when $f(B)$ is open for each $B$ in a basis of $X$. Images do not keep intersections or complements, and this is why open and closed maps differ, while for preimages the two notions agree.
@@ -20,6 +26,9 @@ For a continuous bijection $f \colon X \to Y$ these are equivalent: $f$ is a hom
 
 ::: proof
 The inverse $g = f^{-1}$ has $g^{-1}(U) = f(U)$ for each $U \subseteq X$. So $g$ is continuous exactly when $f(U)$ is open for each open $U$, that is, when $f$ is open. By (2) of @thm:tmap-equivalent-forms, $g$ is continuous exactly when $f(F)$ is closed for each closed $F$, that is, when $f$ is closed.
+:::
+
+::: lean prop:tmap-open-bijection
 :::
 
 ::: example ex:tmap-projection (The projection of the plane)

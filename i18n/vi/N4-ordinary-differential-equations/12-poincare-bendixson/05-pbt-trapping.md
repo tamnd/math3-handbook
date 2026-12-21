@@ -1,7 +1,7 @@
 ---
 title: "Miền bẫy"
 source: content/N4-ordinary-differential-equations/12-poincare-bendixson/05-pbt-trapping.md
-source_hash: "76c33694"
+source_hash: "434ff5a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:pbt-trapping (Miền bẫy)
 Một **miền bẫy** của @eq:pbt-system là một tập compact $K \subseteq W$ bất biến dương: $\varphi_t(\boldsymbol{\xi})$ tồn tại và nằm trong $K$ với mọi $\boldsymbol{\xi} \in K$ và $t \ge 0$.
+:::
+
+::: lean def:pbt-trapping
 :::
 
 Chỉ cần kiểm tra trên biên.

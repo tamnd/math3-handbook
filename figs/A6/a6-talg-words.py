@@ -34,7 +34,7 @@ def words(c):
                 color = "accent" if hot else "muted"
                 c.segment((p[0], p[1] - 0.16), (q[0], q[1] + 0.16), color=color, width=0.9 if hot else 0.5)
                 mid = ((p[0] + q[0]) / 2, (p[1] + q[1]) / 2)
-                c.label(mid, a, pos="left" if a == "x" else "right", size="scriptsize", color=color)
+                c.label(mid, a, pos="above left" if a == "x" else "above right", size="scriptsize", color=color)
     for k, level in enumerate(LEVELS):
         for i, w in enumerate(level):
             color = "accent" if w in PATH else "ink"

@@ -4461,6 +4461,142 @@
   home: F6/11-kan-extensions/06-kan-coends
   prerequisites: [functor-category, coequalizer, categorical-colimit]
   mathlib: CategoryTheory.Limits.coend
+# F6 Chapter 12: Presheaves and sheaves on a topological space
+- id: open-set-category
+  term:
+    en: category of open sets
+    vi: phạm trù các tập mở
+  forms:
+    en: [categories of open sets]
+    vi: [phạm trù tập mở]
+  home: F6/12-sheaves/02-shv-presheaves
+  prerequisites: [topological-space, top-open-set, preorder]
+  mathlib: TopologicalSpace.Opens
+- id: presheaf-section
+  term:
+    en: section of a presheaf
+    vi: lát cắt của tiền bó
+  forms:
+    en: [sections of a presheaf]
+    vi: [các lát cắt của tiền bó]
+  home: F6/12-sheaves/02-shv-presheaves
+  prerequisites: [presheaf, open-set-category]
+- id: restriction-map
+  term:
+    en: restriction map
+    vi: ánh xạ hạn chế
+  forms:
+    en: [restriction maps]
+    vi: [các ánh xạ hạn chế]
+  home: F6/12-sheaves/02-shv-presheaves
+  prerequisites: [presheaf-section]
+- id: sheaf
+  term:
+    en: sheaf
+    vi: bó
+  forms:
+    en: [sheaves, sheaf of sets, sheaves of sets]
+    vi: [các bó]
+  home: F6/12-sheaves/03-shv-sheaves
+  prerequisites: [presheaf, open-cover, gluing-axiom]
+  mathlib: TopCat.Sheaf
+- id: gluing-axiom
+  term:
+    en: gluing axiom
+    vi: tiên đề dán
+  forms:
+    en: [gluing axioms]
+    vi: [các tiên đề dán]
+  home: F6/12-sheaves/03-shv-sheaves
+  prerequisites: [presheaf-section, restriction-map, open-cover]
+  mathlib: TopCat.Presheaf.IsSheafUniqueGluing
+- id: stalk
+  term:
+    en: stalk
+    vi: thớ
+  forms:
+    en: [stalks]
+    vi: [các thớ]
+  home: F6/12-sheaves/04-shv-stalks
+  prerequisites: [presheaf, top-neighbourhood, filtered-colimit]
+  mathlib: TopCat.Presheaf.stalk
+- id: germ
+  term:
+    en: germ
+    vi: mầm
+  forms:
+    en: [germs]
+    vi: [các mầm]
+  home: F6/12-sheaves/04-shv-stalks
+  prerequisites: [stalk, presheaf-section]
+  mathlib: TopCat.Presheaf.germ
+- id: etale-space
+  term:
+    en: étalé space
+    vi: không gian étalé
+  forms:
+    en: [étalé spaces, etale space, etale spaces]
+    vi: [các không gian étalé]
+  home: F6/12-sheaves/05-shv-etale
+  prerequisites: [stalk, germ, homeomorphism]
+- id: sheafification
+  term:
+    en: sheafification
+    vi: bó hóa
+  forms:
+    en: [sheafifications, sheaf associated with a presheaf]
+    vi: [bó liên kết với tiền bó]
+  home: F6/12-sheaves/06-shv-sheafification
+  prerequisites: [sheaf, etale-space, reflective-subcategory]
+  mathlib: TopCat.Presheaf.sheafify
+- id: constant-sheaf
+  term:
+    en: constant sheaf
+    vi: bó hằng
+  forms:
+    en: [constant sheaves]
+    vi: [các bó hằng]
+  home: F6/12-sheaves/05-shv-etale
+  prerequisites: [etale-space, top-component]
+- id: locally-constant-sheaf
+  term:
+    en: locally constant sheaf
+    vi: bó hằng địa phương
+  forms:
+    en: [locally constant sheaves]
+    vi: [các bó hằng địa phương]
+  home: F6/12-sheaves/05-shv-etale
+  prerequisites: [constant-sheaf, open-cover]
+- id: skyscraper-sheaf
+  term:
+    en: skyscraper sheaf
+    vi: bó chọc trời
+  forms:
+    en: [skyscraper sheaves]
+    vi: [các bó chọc trời]
+  home: F6/12-sheaves/06-shv-sheafification
+  prerequisites: [sheaf, stalk]
+  mathlib: skyscraperSheaf
+- id: direct-image-sheaf
+  term:
+    en: direct image of a sheaf
+    vi: ảnh trực tiếp của bó
+  forms:
+    en: [direct image sheaf, direct images of sheaves]
+    vi: [bó ảnh trực tiếp]
+  home: F6/12-sheaves/07-shv-images
+  prerequisites: [sheaf, continuous-map]
+  mathlib: TopCat.Presheaf.pushforward
+- id: inverse-image-sheaf
+  term:
+    en: inverse image of a sheaf
+    vi: ảnh ngược của bó
+  forms:
+    en: [inverse image sheaf, inverse images of sheaves]
+    vi: [bó ảnh ngược]
+  home: F6/12-sheaves/07-shv-images
+  prerequisites: [direct-image-sheaf, sheafification, adjunction]
+  mathlib: TopCat.Presheaf.pullback
 # F5 Chapter 2: Turing machines
 - id: turing-machine-model
   term:

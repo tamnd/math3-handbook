@@ -1,0 +1,4 @@
+# The labels of figs/C5/c5-spc-graphs.py in Vietnamese.
+"(a)~$\\varepsilon = 0.3$: 134 edges": "(a)~$\\varepsilon = 0.3$: 134 cạnh"
+"(b)~5 nearest: 175 edges": "(b)~5 láng giềng gần nhất: 175 cạnh"
+"(c)~Gaussian, $\\sigma = 0.1$": "(c)~Gauss, $\\sigma = 0.1$"

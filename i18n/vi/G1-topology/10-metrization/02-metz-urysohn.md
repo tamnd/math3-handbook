@@ -1,7 +1,7 @@
 ---
 title: Định lý mêtric hóa Urysohn
 source: content/G1-topology/10-metrization/02-metz-urysohn.md
-source_hash: "93d3cdd2"
+source_hash: "f6c50f52"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Một không gian thỏa tiên đề đếm được thứ hai là một không 
 Cho $W$ mở và $x \in W$. Chọn $B' \in \mathcal{B}$ với $x \in B' \subseteq W$. Theo @prop:sax-regular-nbhd có một tập mở $O$ với $x \in O$ và $\overline{O} \subseteq B'$. Chọn $B \in \mathcal{B}$ với $x \in B \subseteq O$. Khi đó $\overline{B} \subseteq \overline{O} \subseteq B'$, nên $(B, B')$ là một cặp tốt, và hàm $f_n$ của nó có $f_n(x) = 1$ và $f_n = 0$ bên ngoài $B'$, do đó bên ngoài $W$. Theo @lem:metz-embedding ánh xạ $F = (f_n)_n$ nhúng $X$ vào $[0, 1]^{\mathbb{N}}$. Khối lập phương là khả mêtric, chẳng hạn với mêtric $\sum_n 2^{-n} |s_n - t_n|$ của Mục 3, và mọi không gian con của nó cũng vậy.
 :::
 
+::: lean thm:metz-urysohn
+:::
+
 @fig:metz-hilbert-cube cho thấy hai bước của chứng minh. Khối lập phương Hilbert $H$ của @def:cpt-hilbert-cube đồng phôi với $[0, 1]^{\mathbb{N}}$, nên định lý đặt $X$ vào bên trong $H$.
 
 ::: figure fig:metz-hilbert-cube {fig=g1-metz-hilbert-cube width=1.0}
@@ -48,6 +51,9 @@ Với một không gian chính quy $X$, các tính chất sau tương đương.
 
 ::: proof
 Định lý cho thấy 1 kéo theo 3. Một không gian con của $[0, 1]^{\mathbb{N}}$ là khả mêtric. Khối lập phương thỏa tiên đề đếm được thứ hai theo @prop:sax-products, và mọi không gian con của nó cũng vậy, nên nó khả li. Vậy 3 kéo theo 2. Một không gian khả mêtric khả li thì thỏa tiên đề đếm được thứ hai theo @prop:metz-necessary, nên 2 kéo theo 1.
+:::
+
+::: lean cor:metz-separable
 :::
 
 Vậy trong các không gian chính quy, các không gian thỏa tiên đề đếm được thứ hai đúng là các không gian khả mêtric khả li. Một không gian khả mêtric không nhất thiết thỏa tiên đề đếm được thứ hai: một không gian rời rạc không đếm được là khả mêtric, và các điểm của nó tạo thành một họ không đếm được các tập mở rời nhau. Mục 5 bỏ điều kiện đếm được khỏi định lý.

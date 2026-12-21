@@ -1,7 +1,7 @@
 ---
 title: "Hàm Lyapunov"
 source: content/N4-ordinary-differential-equations/10-lyapunov/02-lyap-functions.md
-source_hash: "f5c1c17c"
+source_hash: "b3dd0dfc"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ Cho $\mathbf{p}$ là một điểm cân bằng của $\mathbf{x}' = \mathbf{f}(\
 
 1. $V(\mathbf{p}) = 0$ và $V(\mathbf{x}) > 0$ với mọi $\mathbf{x} \in U$ mà $\mathbf{x} \ne \mathbf{p}$, và
 2. $\dot V(\mathbf{x}) \le 0$ với mọi $\mathbf{x} \in U$.
+:::
+
+::: lean def:lyap-function
 :::
 
 Điều kiện 1 nói rằng $V$ có một cực tiểu chặt tại $\mathbf{p}$ với giá trị $0$. Một hàm có cực tiểu chặt tại $\mathbf{p}$ trở thành một hàm $V$ như vậy khi ta trừ đi giá trị của nó tại $\mathbf{p}$, và $\dot V$ không thay đổi. Tập $U$ có thể nhỏ: chỉ dáng điệu gần $\mathbf{p}$ là quan trọng.

@@ -53,6 +53,9 @@ In Mathlib, a set `s` is connected when `IsConnected s` holds. Prove these two f
 2. Let `s i` be a connected subset of `X i` for each `i`. Then the product set `Set.univ.pi s` is connected.
 :::
 
+::: lean exr:tcon-lean
+:::
+
 ::: exercise exr:tcon-products-proof {level=3}
 Let $(X_i)_{i \in I}$ be nonempty spaces and let $X = \prod_i X_i$ be not empty.
 

@@ -18,7 +18,7 @@ Daniel Kubert viết ra, từ dạng chuẩn Tate, các họ đường cong cho 
 
 Chương 4 chứng minh định lý Mordell rằng $E(\mathbb{Q})$ hữu hạn sinh, nên $E(\mathbb{Q}) \cong E(\mathbb{Q})_{\mathrm{tors}} \times \mathbb{Z}^r$, và chương này tính thừa số thứ nhất. Các độ cao của Chương 4 làm chính xác lý do mẫu số của $nP$ tăng, như trong @fig:tors-filtration.
 
-Chương 6 chứng minh chặn Hasse $|\#\tilde{E}(\mathbb{F}_p) - p - 1| \leq 2\sqrt{p}$ cho các nhóm được dùng trong @sec:tors-reduction. Chương 8 chỉ ra rằng mọi đường cong trên $\mathbb{C}$ đều đến từ một dàn, điều này hoàn tất phép đếm $\#E[n] = n^2$ của @sec:tors-division. Chương 9 đặt cặp Weil lên $E[n]$ và nghiên cứu tác động Galois trên nó.
+Chương 6 chứng minh chặn Hasse $|\#\tilde{E}(\mathbb{F}_p) - p - 1| \leq 2\sqrt{p}$ cho các nhóm được dùng trong @sec:tors-reduction. Chương 8 chỉ ra rằng mọi đường cong trên $\mathbb{C}$ đều đến từ một dàn, điều này hoàn tất phép đếm $\#E[n] = n^2$ của @sec:tors-division. Chương 9 đặt cặp ghép Weil lên $E[n]$ và nghiên cứu tác động Galois trên nó.
 
 ## Sách khác
 

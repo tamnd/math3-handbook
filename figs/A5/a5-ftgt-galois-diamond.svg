@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="341.47pt" height="154.24pt" viewBox="0 0 341.47 154.24">
-<!-- figure a5-ftgt-galois-diamond from figs/A5/a5-ftgt-galois-diamond.py, function diamond; no label -->
-<metadata id="m3-figure">{"name": "a5-ftgt-galois-diamond", "source": "figs/A5/a5-ftgt-galois-diamond.py", "function": "diamond", "labels": [], "sha256": "2600b4a5ccba81595d1deae75a23cfd1b9ae8f9d01aba99e34eed3a293639199", "alt": "Four boxes at the corners of a diamond. Top: (a) L is the splitting field of a separable polynomial over K. Right: (c) the automorphism group has order [L:K]. Bottom: (d) the fixed field of Aut(L/K) is K. Left: (b) L/K is normal and separable. Arrows run from (a) to (c), from (c) to (d), from (d) to (b) and from (b) back to (a), so all four conditions are equivalent."}</metadata>
+<!-- figure a5-ftgt-galois-diamond from figs/A5/a5-ftgt-galois-diamond.py, function diamond; fig:ftgt-galois-diamond -->
+<metadata id="m3-figure">{"name": "a5-ftgt-galois-diamond", "source": "figs/A5/a5-ftgt-galois-diamond.py", "function": "diamond", "labels": ["fig:ftgt-galois-diamond"], "sha256": "2600b4a5ccba81595d1deae75a23cfd1b9ae8f9d01aba99e34eed3a293639199", "alt": "Four boxes at the corners of a diamond. Top: (a) L is the splitting field of a separable polynomial over K. Right: (c) the automorphism group has order [L:K]. Bottom: (d) the fixed field of Aut(L/K) is K. Left: (b) L/K is normal and separable. Arrows run from (a) to (c), from (c) to (d), from (d) to (b) and from (b) back to (a), so all four conditions are equivalent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

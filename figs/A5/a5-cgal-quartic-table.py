@@ -72,7 +72,7 @@ def tree(c):
     for m in (m0, m3, m1):
         edge(c, top, m)
     l1, l2 = (-3.9, low), (-2.1, low)
-    edge(c, m0, l1, r"\Delta\text{ not a square}", "left")
+    edge(c, m0, l1, r"\Delta\text{ not a square}", "left", dx=-0.1)
     edge(c, m0, l2, r"\Delta\text{ a square}", "right")
     leaf(c, *l1, "S_4", 24, r"x^4-x-1")
     leaf(c, *l2, "A_4", 12, r"x^4+8x+12")

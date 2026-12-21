@@ -22,6 +22,9 @@ $$ \frac{(A + B)^k}{k!} = \sum_{j = 0}^{k} \frac{A^j}{j!} \cdot \frac{B^{k - j}}
 and $\sum_k (A + B)^k/k!$ is the Cauchy product of the two series $\sum_j A^j/j!$ and $\sum_m B^m/m!$. Both converge absolutely. The proof of @thm:cauchy-product works without change for absolutely convergent series of matrices, with the norm in place of the absolute value and $\lVert XY \rVert \le \lVert X \rVert \lVert Y \rVert$ in place of $|xy| = |x||y|$. So the Cauchy product converges to the product of the sums, $e^A e^B$.
 :::
 
+::: lean lem:lsys-exp-commute
+:::
+
 For each $s$ and $t$ the matrices $sA$ and $tA$ commute, so the lemma gives
 $$ e^{(s + t)A} = e^{sA} e^{tA}, \qquad e^{tA} e^{-tA} = e^{0} = I . $$ {#eq:lsys-group}
 So each $e^{tA}$ is invertible, with the inverse $e^{-tA}$. The family $t \mapsto e^{tA}$ turns sums of times into products of matrices, as $e^{ta}$ does for numbers. @pit:dyn-exp-sum showed that the lemma fails without $AB = BA$.
@@ -41,6 +44,9 @@ $$ \frac{e^{(t + h)A} - e^{tA}}{h} = e^{tA} \, \frac{e^{hA} - I}{h} = \frac{e^{h
 and the right sides tend to $e^{tA}A$ and $Ae^{tA}$. Multiplication by the fixed matrix $e^{tA}$ is continuous, so the limits exist and are equal.
 :::
 
+::: lean prop:lsys-exp-derivative
+:::
+
 ## Existence and uniqueness
 
 ::: theorem thm:lsys-exp-solution (The solution of $\mathbf{x}' = A\mathbf{x}$)
@@ -55,6 +61,9 @@ By @prop:lsys-exp-derivative and the chain rule, $\mathbf{x}'(t) = Ae^{(t - t_0)
 Let $\mathbf{y}$ be a solution on $J$ with $\mathbf{y}(t_0) = \mathbf{x}_0$, and put $\mathbf{z}(t) = e^{-(t - t_0)A}\mathbf{y}(t)$. The product rule holds for a matrix function times a vector function, with the factors in their order, since each entry is a sum of products of real functions. So
 $$ \mathbf{z}'(t) = -Ae^{-(t - t_0)A}\mathbf{y}(t) + e^{-(t - t_0)A}A\mathbf{y}(t) = \mathbf{0} , $$
 because $A$ commutes with $e^{-(t - t_0)A}$. Each entry of $\mathbf{z}$ has the derivative $0$ on the interval $J$, so $\mathbf{z}$ is constant, $\mathbf{z}(t) = \mathbf{z}(t_0) = \mathbf{x}_0$. Multiply by $e^{(t - t_0)A}$: $\mathbf{y}(t) = \mathbf{x}(t)$.
+:::
+
+::: lean thm:lsys-exp-solution
 :::
 
 The proof needs neither the theorem of Picard and Lindelöf nor a Lipschitz constant, and it gives more than that theorem: the solution exists for all $t$. A nonlinear system can lose its solutions in finite time, as $y' = y^2$ does, and Chapter 3 studies when this happens. A linear system can not: by @eq:lsys-exp-bound, $\lVert \mathbf{x}(t) \rVert \le e^{|t - t_0| \lVert A \rVert} \lVert \mathbf{x}_0 \rVert$, so a solution grows at most exponentially.

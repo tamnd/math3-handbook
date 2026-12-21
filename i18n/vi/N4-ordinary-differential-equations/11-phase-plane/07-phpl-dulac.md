@@ -1,7 +1,7 @@
 ---
 title: "Loại trừ các quỹ đạo tuần hoàn"
 source: content/N4-ordinary-differential-equations/11-phase-plane/07-phpl-dulac.md
-source_hash: "c98e69e8"
+source_hash: "46c14191"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ \frac{d}{dt} V(\mathbf{x}(t)) = \nabla V(\mathbf{x}(t)) \cdot \mathbf{x}'(t) 
 Nếu $\mathbf{x}'(t_0) = \mathbf{0}$ với một $t_0$ nào đó, thì $\mathbf{x}(t_0)$ là một điểm cân bằng, và theo tính duy nhất $\mathbf{x}$ là hằng. Vậy với một nghiệm không phải là điểm cân bằng, đạo hàm âm tại mọi thời điểm, và $V(\mathbf{x}(t))$ giảm ngặt. Nếu một nghiệm như vậy có một chu kỳ $T > 0$, thì $V(\mathbf{x}(T)) = V(\mathbf{x}(0))$, mâu thuẫn với tính giảm ngặt.
 :::
 
+::: lean prop:phpl-gradient-no-cycle
+:::
+
 Chứng minh không dùng mặt phẳng, và kết quả đúng trong $\mathbb{R}^n$. Để nhận ra một hệ gradient, hãy nhớ lại từ N2 rằng trên một tập mở hình sao, một trường thuộc lớp $C^1$ là một gradient khi và chỉ khi rot vô hướng của nó bằng $0$ (@prop:li-conservative-closed, @thm:poincare-lemma). Vậy khi $W$ là hình sao, hệ @eq:phpl-system là một hệ gradient khi và chỉ khi $\partial f / \partial y = \partial g / \partial x$ trên $W$.
 
 ::: example ex:phpl-gradient (Một hệ gradient và một hệ bảo toàn)
@@ -38,6 +41,9 @@ Vậy $\operatorname{div} \mathbf{f} = \partial f / \partial x + \partial g / \p
 Cho $D \subseteq W$ mở. Một hàm $B \colon D \to \mathbb{R}$ thuộc lớp $C^1$ là một **hàm Dulac** của $\mathbf{f}$ trên $D$ nếu
 $$ \operatorname{div} (B \mathbf{f}) = \frac{\partial (B f)}{\partial x} + \frac{\partial (B g)}{\partial y} $$
 $\ge 0$ tại mọi điểm của $D$ hoặc $\le 0$ tại mọi điểm của $D$, và không đồng nhất bằng $0$ trên bất kỳ tập con mở khác rỗng nào của $D$.
+:::
+
+::: lean def:phpl-dulac
 :::
 
 Hằng số $B = 1$ là một hàm Dulac trên $D$ khi $\operatorname{div} \mathbf{f}$ có một dấu ở đó. Điều kiện về các tập con mở cho phép $\operatorname{div}(B \mathbf{f})$ triệt tiêu trên một đường cong hoặc tại một vài điểm.

@@ -90,6 +90,9 @@ Draw the portrait of a planar system of your choice, with its nullclines and its
 Prove in Lean, with `HasDerivAt` and `ring`, that the energy $H(x, y) = \frac12 y^2 - \cos x$ of the pendulum has the derivative $0$ along each solution of $x' = y$, $y' = -\sin x$, and deduce that it is constant along each solution defined on $\mathbb{R}$.
 :::
 
+::: lean exr:phpl-lean
+:::
+
 ::: exercise exr:phpl-lv-logistic {level=3}
 Consider the prey with a logistic term, $x' = x(a - e x - b y)$, $y' = y(-c + d x)$ with $a, b, c, d, e > 0$ and $a d > c e$.
 

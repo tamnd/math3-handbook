@@ -4340,3 +4340,41 @@
     vi: [các số giao cắt]
   home: D4/02-alterations/05-altr-crossing
   prerequisites: [planar-graph]
+# D4 Probabilistic Method, Chapter 3
+- id: second-moment-method
+  term:
+    en: second moment method
+    vi: phương pháp mô-men bậc hai
+  forms:
+    en: [second-moment method]
+  home: D4/03-second-moment/01-smm-opening
+  prerequisites: [first-moment-method, variance]
+- id: with-high-probability
+  term:
+    en: with high probability
+    vi: với xác suất cao
+  forms:
+    en: [whp, asymptotically almost surely]
+  home: D4/03-second-moment/01-smm-opening
+  prerequisites: [probability-measure]
+- id: paley-zygmund-inequality
+  term:
+    en: Paley-Zygmund inequality
+    vi: bất đẳng thức Paley-Zygmund
+  home: D4/03-second-moment/02-smm-paley
+  prerequisites: [expectation, variance]
+- id: distinct-subset-sums
+  term:
+    en: set with distinct subset sums
+    vi: tập có tổng tập con phân biệt
+  forms:
+    en: [sets with distinct subset sums, distinct subset sums]
+    vi: [các tập có tổng tập con phân biệt]
+  home: D4/03-second-moment/04-smm-subset-sums
+  prerequisites: [subset]
+- id: two-point-concentration
+  term:
+    en: two-point concentration
+    vi: tập trung tại hai điểm
+  home: D4/03-second-moment/06-smm-clique
+  prerequisites: [clique, with-high-probability]

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G1-topology/01-spaces-and-bases/exercises.md
-source_hash: "bc65c703"
+source_hash: "65da3043"
 translator: agent
 reviewed_by: ""
 ---
@@ -102,4 +102,7 @@ Dùng chương trình của @alg:tsp-count và @alg:tsp-orbit.
 
 ::: exercise exr:tsp-lean {level=2 lean=true}
 Trong Mathlib, `IsOpen s` nói rằng một tập `s` là mở, `nhds x` là họ các lân cận của `x`, và `closure s` là bao đóng. Hãy chứng minh trong Lean rằng một tập là mở đúng khi nó là một lân cận của mỗi điểm của nó, và $\overline{A \cup B} = \overline{A} \cup \overline{B}$.
+:::
+
+::: lean exr:tsp-lean
 :::

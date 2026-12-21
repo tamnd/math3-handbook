@@ -1,7 +1,7 @@
 ---
 title: Định thức Wronski và công thức Abel
 source: content/N4-ordinary-differential-equations/05-variable-coefficients/03-lvar-wronskian.md
-source_hash: "383768a0"
+source_hash: "720ebd0c"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Theo @thm:lvar-dimension, $n$ nghiệm tạo thành một hệ nghiệm cơ bả
 $$ W(t) = \det \big[ \mathbf{x}_1(t) \; \cdots \; \mathbf{x}_n(t) \big] . $$
 Định thức Wronski của $n$ hàm $y_1, \dots, y_n \colon J \to \mathbb{R}$ thuộc lớp $C^{n-1}$ là
 $$ W(y_1, \dots, y_n)(t) = \det \begin{bmatrix} y_1(t) & \cdots & y_n(t) \\ y_1'(t) & \cdots & y_n'(t) \\ \vdots & & \vdots \\ y_1^{(n-1)}(t) & \cdots & y_n^{(n-1)}(t) \end{bmatrix} . $$ {#eq:lvar-wronskian-scalar}
+:::
+
+::: lean def:lvar-wronskian
 :::
 
 Dạng thứ hai là dạng thứ nhất áp dụng cho các vectơ $(y_k, y_k', \dots, y_k^{(n-1)})$, chính là các trạng thái của hệ đồng hành. Với hai hàm, $W(y_1, y_2) = y_1 y_2' - y_1' y_2$. Với $n$ vectơ trong $\mathbb{R}^n$, định thức là thể tích có dấu của hình hộp mà chúng căng nên, nên $W(t)$ là thể tích có dấu của hình hộp căng bởi các vectơ nghiệm tại thời điểm $t$.
@@ -32,6 +35,9 @@ $$ W(y_1, \dots, y_n)(t) = W(y_1, \dots, y_n)(s) \exp \Big( -\int_s^t p_{n-1}(r)
 Khẳng định thứ nhất là @lem:dep-det của Chương 4, bổ đề lấy đạo hàm định thức theo từng hàng. Với khẳng định thứ hai, các vectơ $(y_k, \dots, y_k^{(n-1)})$ là nghiệm của hệ đồng hành. Ma trận đồng hành có các phần tử $1$ ở trên đường chéo và hàng cuối $(-p_0, \dots, -p_{n-1})$, nên phần tử khác không duy nhất trên đường chéo của nó là $-p_{n-1}$ và vết của nó là $-p_{n-1}$.
 :::
 
+::: lean thm:lvar-abel
+:::
+
 Với một phương trình cấp hai $y'' + p(t) y' + q(t) y = 0$, công thức có dạng
 $$ y_1 y_2' - y_1' y_2 = C \exp\Big( -\int p \Big) , $$ {#eq:lvar-abel-two}
 và đây là dạng mà Abel đã tìm ra (@exr:lvar-abel-direct). Hệ số $q$ không xuất hiện. Nói riêng, nếu $p = 0$, như với $y'' + q(t) y = 0$, thì định thức Wronski của hai nghiệm là hằng.
@@ -42,6 +48,9 @@ Cho $\mathbf{x}_1, \dots, \mathbf{x}_n$ là các nghiệm của @eq:lvar-homogen
 
 ::: proof
 Hàm mũ trong @eq:lvar-abel không có không điểm, nên $W(t) = 0$ tại một $t$ kéo theo $W = 0$ ở mọi nơi. Theo @thm:lvar-dimension, các nghiệm là một cơ sở đúng khi các giá trị của chúng tại một điểm là một cơ sở của $\mathbb{R}^n$, tức là khi $W$ không triệt tiêu tại đó. Với một phương trình cấp $n$, áp dụng điều này cho hệ đồng hành.
+:::
+
+::: lean prop:lvar-wronskian-zero
 :::
 
 ::: example ex:lvar-airy-wronskian (Định thức Wronski của các hàm Airy)

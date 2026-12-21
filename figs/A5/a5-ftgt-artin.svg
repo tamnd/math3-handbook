@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.37pt" height="125.18pt" viewBox="0 0 305.37 125.18">
-<!-- figure a5-ftgt-artin from figs/A5/a5-ftgt-artin.py, function system; no label -->
-<metadata id="m3-figure">{"name": "a5-ftgt-artin", "source": "figs/A5/a5-ftgt-artin.py", "function": "system", "labels": [], "sha256": "fdf15aa40bee32fff06d98b0d36a429c512b25be8ddcc111a70773aca67beddf", "alt": "A grid of 3 rows and 4 columns. The rows are labelled sigma 1, sigma 2, sigma 3 and the columns w 1 to w 4; the cell in row i and column j holds sigma i of w j. To its right a column of four unknowns x 1 to x 4, then an equals sign and a column of three zeros. Below: 3 equations, 4 unknowns, so there is a solution that is not zero."}</metadata>
+<!-- figure a5-ftgt-artin from figs/A5/a5-ftgt-artin.py, function system; fig:ftgt-artin -->
+<metadata id="m3-figure">{"name": "a5-ftgt-artin", "source": "figs/A5/a5-ftgt-artin.py", "function": "system", "labels": ["fig:ftgt-artin"], "sha256": "fdf15aa40bee32fff06d98b0d36a429c512b25be8ddcc111a70773aca67beddf", "alt": "A grid of 3 rows and 4 columns. The rows are labelled sigma 1, sigma 2, sigma 3 and the columns w 1 to w 4; the cell in row i and column j holds sigma i of w j. To its right a column of four unknowns x 1 to x 4, then an equals sign and a column of three zeros. Below: 3 equations, 4 unknowns, so there is a solution that is not zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

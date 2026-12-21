@@ -61,7 +61,7 @@ For $f : A \to B$ there is a term $\mathrm{ap}_f : \Pi x\,y{:}A.\,\mathrm{Id}_A(
 The term is $\mathrm{J}$ with the motive $\mathrm{Id}_B(f\,x, f\,y)$ and the base case $\mathrm{refl}_{f\,x}$. For the first path, fix $p$ and use based induction on $q$: in the base case both sides reduce to $\mathrm{ap}_f(p)$, since $\mathrm{trans}(p, \mathrm{refl}_y) \equiv p$ and $\mathrm{ap}_f(\mathrm{refl}_y) \equiv \mathrm{refl}_{f\,y}$. For the second, use induction on $p$: both sides reduce to $\mathrm{refl}_{f\,x}$. ∎
 :::
 
-So $f$ is a functor of the groupoids, and Lean's name for $\mathrm{ap}_f$ is `congrArg f`. The last operation moves a term along a path, from the fibre over one point of a family to the fibre over the other.
+So $f$ is a functor of the groupoids, and Lean's name for $\mathrm{ap}_f$ is `congrArg f`. The last operation moves a term along a path, from the fiber over one point of a family to the fiber over the other.
 
 ::: definition def:idty-transport (Transport)
 Let $P : A \to \mathrm{Type}$ be a family. **Transport along a path** is the term
@@ -81,10 +81,10 @@ For $u : P\,x$, $p : \mathrm{Id}_A(x, y)$ and $q : \mathrm{Id}_A(y, z)$:
 Part 1 is the computation rule. For part 2, fix $p$ and use based induction on $q$; in the base case both sides reduce to $\mathrm{transport}^P(p, u)$. For each path of part 3, use induction on $p$ with $u$ or $v$ in the motive; in the base case both sides reduce to $u$ or to $v$. ∎
 :::
 
-@fig:idty-transport draws a family over $A$ as a column of fibres. The point $u$ in the fibre over $x$ moves along $p$ to the fibre over $y$. Transport is the rule of Leibniz, that equals may be put for equals, as a function: a proof that $x$ has the property $P$ becomes a proof that $y$ has it.
+@fig:idty-transport draws a family over $A$ as a column of fibers. The point $u$ in the fiber over $x$ moves along $p$ to the fiber over $y$. Transport is the rule of Leibniz, that equals may be put for equals, as a function: a proof that $x$ has the property $P$ becomes a proof that $y$ has it.
 
 ::: figure fig:idty-transport {fig=f7-idty-transport width=1.0}
-Transport in a family. Below, the base type $A$ with a path $p$ from $x$ to $y$. Above, the family $P$, with the fibre $P\,x$ over $x$ and the fibre $P\,y$ over $y$. The point $u$ of $P\,x$ moves along the lift of $p$ to the point $\mathrm{transport}^P(p, u)$ of $P\,y$.
+Transport in a family. Below, the base type $A$ with a path $p$ from $x$ to $y$. Above, the family $P$, with the fiber $P\,x$ over $x$ and the fiber $P\,y$ over $y$. The point $u$ of $P\,x$ moves along the lift of $p$ to the point $\mathrm{transport}^P(p, u)$ of $P\,y$.
 :::
 
 ## The laws in the kernel
@@ -124,7 +124,7 @@ Lean has transport under three names. `cast : α = β → α → β` is transpor
 
 and the first law of @prop:idty-transport holds by `rfl` for each of them.
 
-Transport also explains `HEq`, the heterogeneous equality of Lean. For `a : α` and `b : β` the type `a = b` is not well formed unless $\alpha \equiv \beta$, but `HEq a b` is, with the type `@HEq : {α : Sort u_1} → α → {β : Sort u_1} → β → Prop`. Its one constructor is `HEq.refl a : HEq a a`. For `e : α = β`, the theorem `cast_eq_iff_heq` makes `cast e a = b` and `HEq a b` equivalent, and `heq_iff_eq` makes `HEq a b` and `a = b` equivalent when the types are the same. Lean 4.36.0 prints `HEq a b` as `a ≍ b`. In a type theory with paths one writes the same thing as a path over a path: a path from `transport h a` to `b` in the fibre over the end point.
+Transport also explains `HEq`, the heterogeneous equality of Lean. For `a : α` and `b : β` the type `a = b` is not well formed unless $\alpha \equiv \beta$, but `HEq a b` is, with the type `@HEq : {α : Sort u_1} → α → {β : Sort u_1} → β → Prop`. Its one constructor is `HEq.refl a : HEq a a`. For `e : α = β`, the theorem `cast_eq_iff_heq` makes `cast e a = b` and `HEq a b` equivalent, and `heq_iff_eq` makes `HEq a b` and `a = b` equivalent when the types are the same. Lean 4.36.0 prints `HEq a b` as `a ≍ b`. In a type theory with paths one writes the same thing as a path over a path: a path from `transport h a` to `b` in the fiber over the end point.
 
 ::: check chk:idty-groupoid
 1. With $\mathrm{trans}$ defined by induction on its second path, which of $\mathrm{trans}(p, \mathrm{refl})$ and $\mathrm{trans}(\mathrm{refl}, p)$ reduces to $p$ for a variable $p$?

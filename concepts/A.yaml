@@ -5021,10 +5021,10 @@
 - id: tensor-product-representations
   term:
     en: tensor product of representations
-    vi: tích tenxơ của các biểu diễn
+    vi: tích tensor của các biểu diễn
   forms:
     en: [tensor products of representations]
-    vi: [tích tenxơ của hai biểu diễn]
+    vi: [tích tensor của hai biểu diễn]
   home: A8/01-representations-modules/05-rgal-constructions
   prerequisites: [group-representation, tensor-product, kronecker-product]
   mathlib: Representation.tprod

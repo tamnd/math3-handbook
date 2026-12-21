@@ -12,6 +12,9 @@ $$ \langle f, g \rangle_w = \int_a^b f(t) \, \overline{g(t)} \, w(t) \, dt , $$ 
 with the norm $\| f \|_w = \langle f, f \rangle_w^{1/2}$.
 :::
 
+::: lean def:strm-weighted
+:::
+
 It is an [[inner-product]] in the sense of A2: it is linear in $f$, it satisfies $\langle g, f \rangle_w = \overline{\langle f, g \rangle_w}$, and $\langle f, f \rangle_w = \int |f|^2 w \, dt > 0$ for a continuous $f \ne 0$, since the integrand is continuous, not negative and positive at some point. Since $w$ lies between two positive constants $m_w$ and $M_w$,
 $$ m_w \int_a^b |f|^2 \, dt \le \| f \|_w^2 \le M_w \int_a^b |f|^2 \, dt , $$
 so the weighted norm and the plain norm of the integral are comparable. For a string, $\| y \|_w^2 = \int y^2 \rho / T \, dt$ measures the kinetic energy of a mode. We allow complex values here because the first proof needs them. All coefficients are real, so the real and imaginary parts of a solution are solutions, and from the next section on we work with real functions only.
@@ -31,6 +34,9 @@ The product rule gives $\big( p (y' z - y z') \big)' = (p y')' z + p y' z' - p y
 At the end $a$ the vectors $\big( y(a), p(a) y'(a) \big)$ and $\big( z(a), p(a) z'(a) \big)$ are both orthogonal to the nonzero vector $(\cos\alpha, -\sin\alpha)$. So they lie on one line through $0$ in the plane, and the determinant $y(a) \, p(a) z'(a) - p(a) y'(a) \, z(a)$ is $0$. The same holds at $b$.
 :::
 
+::: lean prop:strm-lagrange
+:::
+
 The identity @eq:strm-lagrange is **Lagrange's identity** for the operator $L$. The function $p (y' z - y z')$ is $p$ times the Wronskian of $z$ and $y$. Chapter 7 met the same identity as @eq:bvp-lagrange, for the operator $(P y')' + Q y$ there. The last statement of the proposition says that $L$ is symmetric for the plain inner product of the integral:
 $$ \int_a^b (L y) \, z \, dt = \int_a^b y \, (L z) \, dt $$
 for all $y$ and $z$ of class $C^2$ that meet the conditions. For complex $z$ we apply this to $\bar z$, which also meets the conditions since the angles are real.
@@ -47,6 +53,9 @@ $$ 0 = \int_a^b \big( \bar y \, L y - y \, L \bar y \big) \, dt = (\lambda - \ba
 The integral is positive, so $\lambda = \bar\lambda$.
 
 Now let $L y = \lambda w y$ and $L z = \mu w z$ with real $\lambda \ne \mu$. We may take $y$ and $z$ real, since the real or the imaginary part of an eigenfunction is a real eigenfunction. Then @eq:strm-green gives $0 = \int (z L y - y L z) \, dt = (\lambda - \mu) \int y z w \, dt$, so $\langle y, z \rangle_w = 0$.
+:::
+
+::: lean thm:strm-real-orthogonal
 :::
 
 The weight enters the orthogonality. For @ex:strm-euler the theorem says

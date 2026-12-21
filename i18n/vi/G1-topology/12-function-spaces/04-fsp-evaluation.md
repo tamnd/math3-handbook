@@ -1,7 +1,7 @@
 ---
 title: Phép định giá và luật mũ
 source: content/G1-topology/12-function-spaces/04-fsp-evaluation.md
-source_hash: "d62de63c"
+source_hash: "838fad39"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một không gian ánh xạ có ích khi ta tính toán được với các đi�
 Cho $X$ và $Y$ là các không gian tôpô. **Ánh xạ định giá** là $\operatorname{ev} \colon C(X, Y) \times X \to Y$, $\operatorname{ev}(f, x) = f(x)$.
 :::
 
+::: lean def:fsp-evaluation
+:::
+
 Với mỗi $f$ cố định, ánh xạ $x \mapsto f(x)$ liên tục. Với mỗi $x$ cố định, ánh xạ $f \mapsto f(x)$ liên tục, vì $V(\{ x \}, U)$ là mở. Muốn liên tục theo cả hai biến cùng lúc, ta cần một điều kiện trên $X$.
 
 ::: theorem thm:fsp-evaluation (Phép định giá liên tục)
@@ -20,6 +23,9 @@ Nếu $X$ là một không gian Hausdorff compact địa phương thì $\operato
 
 ::: proof
 Cho $(f, x) \in C(X, Y) \times X$, và cho $W$ là một tập mở của $Y$ với $f(x) \in W$. Tập $f^{-1}(W)$ mở và chứa $x$. Theo @lem:cplt-lch-closures, có một tập mở $V \ni x$ với $\overline{V}$ compact và $\overline{V} \subseteq f^{-1}(W)$. Khi đó $V(\overline{V}, W) \times V$ là một lân cận mở của $(f, x)$. Với $(g, y)$ thuộc lân cận này, $g(y) \in g(\overline{V}) \subseteq W$. Vậy $\operatorname{ev}$ ánh xạ lân cận này vào $W$.
+:::
+
+::: lean thm:fsp-evaluation
 :::
 
 Điều kiện này cần thiết: với $X = \mathbb{Q}$ và $Y = \mathbb{R}$, phép định giá không liên tục (@exr:fsp-eval-rationals). Cho $f \colon X \times Y \to Z$ là một ánh xạ hai biến. Với mỗi $x$, gọi $\hat{f}(x) \colon Y \to Z$ là ánh xạ $y \mapsto f(x, y)$. Vậy $\hat{f}$ gửi một điểm của $X$ thành một ánh xạ, và $\hat{f}(x)(y) = f(x, y)$.
@@ -36,6 +42,9 @@ Cho $X$, $Y$ và $Z$ là các không gian tôpô và $f \colon X \times Y \to Z$
 2. Ánh xạ $f$ là hợp của $\hat{f} \times \mathrm{id}_Y \colon X \times Y \to C(Y, Z) \times Y$ với $\operatorname{ev}$, và $\operatorname{ev}$ liên tục theo @thm:fsp-evaluation.
 :::
 
+::: lean thm:fsp-exponential-law
+:::
+
 Vậy khi $Y$ là không gian Hausdorff compact địa phương, ánh xạ $f \mapsto \hat{f}$ là một song ánh từ $C(X \times Y, Z)$ lên $C(X, C(Y, Z))$. Nếu viết $Z^Y$ cho tập các ánh xạ, đẳng thức này thành $Z^{X \times Y} = (Z^Y)^X$, giống như với lũy thừa của các số. Đó là lý do của tên gọi (@fig:fsp-curry). Trong khoa học máy tính, $\hat{f}$ được gọi là dạng *curry* của $f$, theo tên Haskell Curry.
 
 ::: figure fig:fsp-curry {fig=g1-fsp-curry width=0.75}
@@ -50,6 +59,9 @@ Viết $I = [0, 1]$.
 Cho $f, g \colon X \to Y$ liên tục. Một **đồng luân** từ $f$ đến $g$ là một ánh xạ liên tục $H \colon X \times I \to Y$ với $H(x, 0) = f(x)$ và $H(x, 1) = g(x)$ với mọi $x$. Hai ánh xạ $f$ và $g$ là **đồng luân với nhau** khi có một đồng luân từ $f$ đến $g$.
 :::
 
+::: lean def:fsp-homotopy
+:::
+
 Khi $t$ chạy từ $0$ đến $1$, các ánh xạ $H_t = H(\cdot, t)$ biến dạng $f$ thành $g$ (@fig:fsp-homotopy). Ví dụ, hai ánh xạ bất kỳ $f, g \colon X \to \mathbb{R}^n$ đồng luân với nhau nhờ $H(x, t) = (1 - t) f(x) + t g(x)$.
 
 ::: figure fig:fsp-homotopy {fig=g1-fsp-homotopy width=0.9}
@@ -62,6 +74,9 @@ Cho $X$ là một không gian Hausdorff compact địa phương và $Y$ là mộ
 
 ::: proof
 Đổi chỗ hai thừa số: một ánh xạ $H \colon X \times I \to Y$ là một ánh xạ $(t, x) \mapsto H(x, t)$ trên $I \times X$. Theo phần 1 của @thm:fsp-exponential-law, một đồng luân $H$ cho đường đi liên tục $t \mapsto H_t$ trong $C(X, Y)$ từ $f$ đến $g$. Ngược lại, cho $\gamma \colon I \to C(X, Y)$ là một đường đi từ $f$ đến $g$. Theo phần 2, với $X$ là thừa số compact địa phương, ánh xạ $(t, x) \mapsto \gamma(t)(x)$ liên tục, và nó là một đồng luân từ $f$ đến $g$. Câu cuối suy ra từ @def:tcon-path-component.
+:::
+
+::: lean prop:fsp-homotopy-paths
 :::
 
 Nửa đầu của chứng minh không cần điều kiện nào trên $X$. Khi $X$ là không gian Hausdorff compact địa phương, mệnh đề này chỉ ra lần nữa rằng quan hệ đồng luân là một quan hệ tương đương, vì $\simeq$ là một quan hệ tương đương. Một chứng minh trực tiếp dán các đồng luân lại với nhau, và nó đúng với mọi $X$. G5 nghiên cứu các lớp đồng luân của các vòng, và nhóm mà chúng lập thành.

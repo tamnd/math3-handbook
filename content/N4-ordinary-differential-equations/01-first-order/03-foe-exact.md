@@ -16,6 +16,9 @@ $$ F_t = M \qquad\text{and}\qquad F_y = N \qquad \text{on } U . $$
 Such a function $F$ is a potential of the equation.
 :::
 
+::: lean def:foe-exact
+:::
+
 In the language of N2, the equation is exact if the field $(M, N)$ is a [[conservative-field]], and then $F$ is a [[potential-function]] of it (@def:conservative-field). The solutions lie on the level curves of the potential.
 
 ::: proposition prop:foe-exact-levels (Solutions of an exact equation)
@@ -27,6 +30,9 @@ Let $M + N y' = 0$ be exact on $U$ with the potential $F$.
 
 ::: proof
 Part 1 follows from @eq:foe-chain: the derivative of $t \mapsto F(t, y(t))$ is $M + N y'$, and a function on an interval is constant if and only if its derivative is zero. For part 2, apply the implicit function theorem (@thm:implicit-function-two-variables) to $G = F - F(t_0, y_0)$, with $G_y(t_0, y_0) = N(t_0, y_0) \ne 0$. It gives intervals $I \ni t_0$ and $K \ni y_0$ and a $C^1$ function $\varphi \colon I \to K$ such that the level set in $I \times K$ is the graph of $\varphi$. By part 1, $\varphi$ is a solution. If $y$ is a second solution with $y(t_0) = y_0$, then $y(t) \in K$ for $t$ near $t_0$, and $F(t, y(t)) = F(t_0, y_0)$ by part 1. So $y(t) = \varphi(t)$ near $t_0$.
+:::
+
+::: lean prop:foe-exact-levels
 :::
 
 The proof of uniqueness used no Lipschitz condition. It used the potential, which is a conserved quantity. Chapter 3 calls such a function a first integral, and finds the orbits of the pendulum in this way.

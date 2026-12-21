@@ -1,7 +1,7 @@
 ---
 title: "Hệ bảo toàn"
 source: content/N4-ordinary-differential-equations/11-phase-plane/03-phpl-conservative.md
-source_hash: "90c997e1"
+source_hash: "c6a68495"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một hạt trên một đường thẳng chịu một lực chỉ phụ thuộc
 Cho $I$ là một khoảng mở và $V \colon I \to \mathbb{R}$ thuộc lớp $C^2$. Phương trình $x'' = -V'(x)$, hay hệ
 $$ x' = y , \qquad y' = -V'(x) $$ {#eq:phpl-conservative}
 trên $W = I \times \mathbb{R}$, được gọi là một **hệ bảo toàn**, và $V$ được gọi là **thế năng** của nó. Hàm $E(x, y) = \tfrac12 y^2 + V(x)$ là năng lượng của nó.
+:::
+
+::: lean def:phpl-conservative
 :::
 
 Mỗi lực liên tục $F$ trên $I$ có một thế năng, $V(x) = -\int_{x_0}^x F(s) \, ds$, nên mỗi phương trình $x'' = F(x)$ với $F$ thuộc lớp $C^1$ là bảo toàn. Con lắc $x'' = -\sin x$ có $V = -\cos x$, và lò xo $x'' = -x - x^3$ có $V = \tfrac12 x^2 + \tfrac14 x^4$.
@@ -30,6 +33,9 @@ Với hệ bảo toàn @eq:phpl-conservative:
 2. Đặt $u(t) = x(-t)$ và $v(t) = -y(-t)$. Khi đó $u'(t) = -x'(-t) = -y(-t) = v(t)$ và $v'(t) = y'(-t) = -V'(x(-t)) = -V'(u(t))$.
 
 3. Trường triệt tiêu nơi $y = 0$ và $V'(x) = 0$. Ma trận Jacobi tại $(c, 0)$ là $\begin{pmatrix} 0 & 1 \\ -V''(c) & 0 \end{pmatrix}$, với đa thức đặc trưng $\lambda^2 + V''(c)$. Nếu $V''(c) < 0$, các nghiệm của nó là thực và trái dấu.
+:::
+
+::: lean thm:phpl-energy
 :::
 
 Tại một điểm $c$ có $V''(c) > 0$, hệ tuyến tính là một tâm, và loại tuyến tính không quyết định được gì (bước 2 của công thức trong @sec:phpl-portraits). Năng lượng quyết định. Một tập mức $E = e$ là tập các điểm $y = \pm\sqrt{2(e - V(x))}$ với các $x$ có $V(x) \le e$. Hãy nghĩ tới một hòn bi lăn trên đồ thị của $V$ với năng lượng toàn phần $e$. Nó chuyển động nơi $V(x) \le e$ và quay lại nơi $V(x) = e$. Nếu nó nằm trong một giếng, giữa hai điểm quay lại, nó lăn qua lăn lại mãi mãi.

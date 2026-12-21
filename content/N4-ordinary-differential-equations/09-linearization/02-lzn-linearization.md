@@ -16,6 +16,9 @@ $$ \mathbf{y}' = A \mathbf{y} , \qquad A = D\mathbf{f}(\mathbf{p}) , $$ {#eq:lzn
 is the **linearization** of the system at $\mathbf{p}$.
 :::
 
+::: lean def:lzn-linearization
+:::
+
 In the plane the type of the linearization follows from the trace and the determinant of $A$ by @thm:lsys-classification. The rest of the chapter asks when this type is also the type of the nonlinear system near $\mathbf{p}$.
 
 ::: example ex:lzn-pendulum-linear (The pendulum, linearized)

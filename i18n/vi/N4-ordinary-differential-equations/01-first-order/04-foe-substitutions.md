@@ -1,7 +1,7 @@
 ---
 title: Phép đổi biến
 source: content/N4-ordinary-differential-equations/01-first-order/04-foe-substitutions.md
-source_hash: "3638f48c"
+source_hash: "7688c12f"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ y' = F\Big( \frac{y}{t} \Big) , $$ {#eq:foe-homogeneous}
 với $F$ liên tục trên một khoảng, là một **phương trình đẳng cấp** cấp một. Nó được xét trên một tập mà ở đó $t \ne 0$.
 :::
 
+::: lean def:foe-homogeneous
+:::
+
 Vế phải không đổi khi cả $t$ và $y$ đều được nhân với cùng một số $\lambda \ne 0$. Vậy trường các hệ số góc như nhau dọc theo mỗi tia từ gốc tọa độ, và một phép co giãn $(t, y) \mapsto (\lambda t, \lambda y)$ biến nghiệm thành nghiệm. Một phương trình $M + N y' = 0$ trong đó $M$ và $N$ là các đa thức thuần nhất cùng bậc $d$ thuộc loại này. Chia cho $t^d$ để thấy điều đó.
 
 ::: proposition prop:foe-homogeneous (Phép đổi biến v = y/t)
@@ -25,6 +28,9 @@ $$ t \, v' = F(v) - v . $$ {#eq:foe-homogeneous-v}
 
 ::: proof
 Từ $y = tv$ ta được $y' = v + t v'$. Vậy $y' = F(y/t)$ đúng khi và chỉ khi $v + t v' = F(v)$.
+:::
+
+::: lean prop:foe-homogeneous
 :::
 
 ::: example ex:foe-homogeneous (Một phương trình đẳng cấp)
@@ -43,6 +49,9 @@ $$ y' + p(t) \, y = q(t) \, y^n $$ {#eq:foe-bernoulli}
 là một **phương trình Bernoulli**.
 :::
 
+::: lean def:foe-bernoulli
+:::
+
 Với $n = 0$ hoặc $n = 1$, phương trình là tuyến tính. Với các $n$ khác thì không, nhưng lũy thừa $y^{1 - n}$ thỏa mãn một phương trình tuyến tính.
 
 ::: proposition prop:foe-bernoulli (Phép đổi biến w = y^{1-n})
@@ -54,6 +63,9 @@ $$ w' + (1 - n) \, p(t) \, w = (1 - n) \, q(t) . $$ {#eq:foe-bernoulli-linear}
 Quy tắc dây chuyền cho $w' = (1 - n) y^{-n} y'$. Nếu $y$ là nghiệm của @eq:foe-bernoulli thì
 $$ w' = (1 - n) y^{-n} \big( q y^n - p y \big) = (1 - n) \big( q - p \, y^{1 - n} \big) = (1 - n) (q - p w) , $$
 đó chính là @eq:foe-bernoulli-linear. Ngược lại, nếu $w$ là nghiệm của @eq:foe-bernoulli-linear thì $y = w^{1/(1 - n)}$, và cùng phép tính đọc theo chiều ngược lại cho @eq:foe-bernoulli, vì $y^{-n} \ne 0$.
+:::
+
+::: lean prop:foe-bernoulli
 :::
 
 Với $n$ nguyên, cùng chứng minh đó đúng cho các nghiệm âm, và cho mỗi nghiệm trên một khoảng mà ở đó $y \ne 0$. Nếu $n > 0$ thì hàm $y = 0$ cũng là một nghiệm, và phép đổi biến không thấy nó.
@@ -80,6 +92,9 @@ $$ y' = q_0(t) + q_1(t) \, y + q_2(t) \, y^2 $$ {#eq:foe-riccati}
 là một **phương trình Riccati**.
 :::
 
+::: lean def:foe-riccati
+:::
+
 Với $q_2 = 0$, phương trình là tuyến tính, và với $q_0 = 0$, nó là một phương trình Bernoulli với $n = 2$. Nói chung không có công thức cho các nghiệm, và phương trình $y' = y^2 - t$ của @fig:foe-opening là một ví dụ. Nhưng hai phép đổi biến làm cho phương trình trở thành tuyến tính.
 
 ::: theorem thm:foe-riccati-linear (Phương trình Riccati trở thành tuyến tính)
@@ -99,6 +114,9 @@ Vậy $y$ là một nghiệm khi và chỉ khi $-v'/v^2 = (q_1 + 2 q_2 y_1)/v + 
 2. Đặt $z = q_2 y = -u'/u$. Khi đó $z' = -u''/u + (u'/u)^2 = -u''/u + z^2$. Mặt khác, $y$ là một nghiệm khi và chỉ khi
 $$ z' = q_2' y + q_2 y' = \frac{q_2'}{q_2} z + q_0 q_2 + q_1 z + z^2 . $$
 So sánh hai biểu thức của $z'$. Hàm $y$ là một nghiệm khi và chỉ khi $-u''/u = (q_1 + q_2'/q_2) z + q_0 q_2$, và với $z = -u'/u$, đây là @eq:foe-riccati-second chia cho $-u$.
+:::
+
+::: lean thm:foe-riccati-linear
 :::
 
 Phần thứ nhất nói rằng một nghiệm cho mọi nghiệm khác qua hai phép lấy tích phân, vì @eq:foe-riccati-known là một phương trình tuyến tính cấp một. Phần thứ hai nối các phương trình Riccati với các phương trình tuyến tính cấp hai, chủ đề của Chương 5 và Chương 6. Các không điểm của $u$ là các điểm mà tại đó $y$ dần tới vô cực.

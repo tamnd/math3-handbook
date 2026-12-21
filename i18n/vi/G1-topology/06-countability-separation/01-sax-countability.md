@@ -1,7 +1,7 @@
 ---
 title: Các tiên đề đếm được
 source: content/G1-topology/06-countability-separation/01-sax-countability.md
-source_hash: "a5a31aa3"
+source_hash: "95feb8e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Trong một không gian mêtric, các hình cầu $B(x, 1/n)$ quanh một điể
 Một họ $\mathcal{B}_x$ các lân cận của một điểm $x$ là một cơ sở lân cận tại $x$ khi mỗi lân cận của $x$ chứa một tập của $\mathcal{B}_x$. Một không gian $X$ là một **không gian thỏa tiên đề đếm được thứ nhất** khi mỗi điểm của $X$ có một cơ sở lân cận đếm được.
 :::
 
+::: lean def:sax-first-countable
+:::
+
 ::: definition def:sax-second-countable (Không gian thỏa tiên đề đếm được thứ hai)
 Một không gian là một **không gian thỏa tiên đề đếm được thứ hai** khi tôpô của nó có một cơ sở đếm được (@def:tsp-basis).
+:::
+
+::: lean def:sax-second-countable
 :::
 
 Một không gian mêtric thỏa tiên đề đếm được thứ nhất, với các hình cầu $B(x, 1/n)$. Không gian $\mathbb{R}^n$ thỏa tiên đề đếm được thứ hai: các hình cầu có tâm hữu tỉ và bán kính hữu tỉ tạo thành một cơ sở đếm được. Một không gian con của một không gian thỏa tiên đề đếm được thứ hai cũng thỏa tiên đề đếm được thứ hai, vì các vết $B \cap A$ của một cơ sở đếm được tạo thành một cơ sở của không gian con $A$ (@def:spq-subspace).
@@ -22,6 +28,9 @@ N3 gọi một không gian mêtric là khả li khi nó có một tập con đ�
 
 ::: definition def:sax-lindelof (Không gian Lindelöf)
 Một không gian $X$ là một **không gian Lindelöf** khi mỗi phủ mở của $X$ có một phủ con đếm được.
+:::
+
+::: lean def:sax-lindelof
 :::
 
 Một không gian compact là một không gian Lindelöf, và một không gian đếm được cũng vậy. Một tập không đếm được với tôpô rời rạc thì không: phủ bởi các tập $\{ x \}$ không có phủ con đếm được nào.
@@ -40,6 +49,9 @@ Cho $X$ là một không gian thỏa tiên đề đếm được thứ nhất.
 2. Một ánh xạ liên tục giữ nguyên giới hạn theo @prop:tmap-sequential. Ngược lại, giả sử $f$ giữ nguyên giới hạn, và cho $F \subseteq Y$ là đóng. Cho $x \in \overline{f^{-1}(F)}$. Theo phần 1, có các $x_n \in f^{-1}(F)$ với $x_n \to x$. Khi đó $f(x_n) \to f(x)$, và $f(x) \in \overline{F} = F$ theo nửa đầu của phần 1. Vậy $x \in f^{-1}(F)$, và $f^{-1}(F)$ đóng. Theo @thm:tmap-equivalent-forms, $f$ liên tục.
 :::
 
+::: lean thm:sax-sequence-lemma
+:::
+
 Đường thẳng đối đếm được của @ex:tmap-cocountable không thỏa tiên đề đếm được thứ nhất, vì phần 2 không đúng với nó. Phần 1 cũng không đúng: $0$ nằm trong bao đóng của $\mathbb{R} \setminus \{ 0 \}$, và theo @prop:tsp-cocountable-sequences, không dãy điểm khác không nào hội tụ tới $0$.
 
 ::: theorem thm:sax-second-countable (Không gian thỏa tiên đề đếm được thứ hai)
@@ -49,6 +61,9 @@ Cho $X$ là một không gian thỏa tiên đề đếm được thứ nhất.
 
 ::: proof
 Phần 1 là @exr:sax-second-countable-proof. Với phần 2, một không gian mêtric khả li thỏa tiên đề đếm được thứ hai theo @exr:mtop-countable-base, và phần 1 cho các phép kéo theo còn lại. Còn phải chứng minh rằng một không gian mêtric Lindelöf là khả li. Với mỗi $n \ge 1$, các hình cầu $B(x, 1/n)$ với $x \in X$ phủ $X$, nên đếm được hình cầu trong số đó phủ $X$. Cho $D_n$ là tập các tâm của chúng, và cho $D$ là hợp của mọi tập $D_n$. Khi đó $D$ đếm được. Cho $y \in X$ và $\varepsilon > 0$, và lấy $n$ với $1/n < \varepsilon$. Có một hình cầu $B(c, 1/n)$ với $c \in D_n$ chứa $y$, nên $d(c, y) < \varepsilon$. Vậy $D$ trù mật.
+:::
+
+::: lean thm:sax-second-countable
 :::
 
 Đường thẳng Sorgenfrey $\mathbb{R}_{\ell}$ của @ex:tsp-sorgenfrey có các khoảng $[a, b)$ làm một cơ sở. Nó cho thấy phần 2 không đúng khi không có mêtric.

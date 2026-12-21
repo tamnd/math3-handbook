@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G1-topology/11-complete-baire/exercises.md
-source_hash: "9aa504e6"
+source_hash: "b1de3df1"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Chứng minh rằng một không gian con mở của một không gian Baire là
 
 ::: exercise exr:cplt-lean {level=2 lean=true}
 Trong Lean với Mathlib, chứng minh rằng trong một không gian Baire, giao đếm được của các tập mở trù mật là trù mật, và một tập con $G_\delta$ của một không gian Ba Lan là không gian Ba Lan. In ra các tiên đề mà các chứng minh sử dụng.
+:::
+
+::: lean exr:cplt-lean
 :::
 
 ::: exercise exr:cplt-uniform-topology {level=3}

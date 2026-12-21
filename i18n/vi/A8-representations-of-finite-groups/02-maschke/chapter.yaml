@@ -1,0 +1,9 @@
+title: "Định lý Maschke"
+budget: 24
+concepts: [completely-reducible-representation, maschke-theorem, averaging-operator, invariant-inner-product, unitary-representation, unitary-trick, group-fourier-transform]
+figures: [a8-msk-opening, a8-msk-average, a8-msk-converse, a8-msk-ellipse, a8-msk-eigen, a8-msk-isotypic, a8-msk-regular, a8-msk-dft, a8-msk-real-complex, a8-msk-fields]
+sources: [maschke1898, maschke1899, moore1898, hurwitz1897, weyl1925, schur1905, serre1977, fultonharris1991, jamesliebeck2001, mathlib2026]
+source: content/A8-representations-of-finite-groups/02-maschke/chapter.yaml
+source_hash: "60b61125"
+translator: agent
+reviewed_by: ""

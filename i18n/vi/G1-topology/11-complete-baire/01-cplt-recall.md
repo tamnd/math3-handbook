@@ -1,7 +1,7 @@
 ---
 title: Tính đầy đủ không phải là một tính chất tôpô
 source: content/G1-topology/11-complete-baire/01-cplt-recall.md
-source_hash: "c1627efa"
+source_hash: "e492ef72"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,12 +28,18 @@ Khoảng $(0, 1)$ nhìn như đồ thị $\Gamma$ của $f(x) = 1/(x (1 - x))$, 
 Một không gian tôpô $X$ là **khả mêtric đầy đủ** khi nó có một mêtric tương thích đầy đủ.
 :::
 
+::: lean def:cplt-completely-metrizable
+:::
+
 Một không gian đồng phôi với một không gian khả mêtric đầy đủ thì khả mêtric đầy đủ, nên đây là một tính chất tôpô. Mỗi không gian mêtric đầy đủ là khả mêtric đầy đủ, và $(0, 1)$ cũng vậy. Một không gian con đóng của một không gian khả mêtric đầy đủ là khả mêtric đầy đủ, theo @thm:cmpl-closed-subspace. Không gian $\mathbb{Q}$ khả mêtric và không khả mêtric đầy đủ (@prop:cplt-rationals).
 
 Tính chất Baire là một tính chất tôpô. Một tập mở và trù mật trong $X$ không phụ thuộc vào việc chọn mêtric tương thích. Vậy @thm:baire-category cho kết quả sau.
 
 ::: corollary cor:cplt-baire (Không gian khả mêtric đầy đủ là không gian Baire)
 Trong một không gian khả mêtric đầy đủ, mỗi giao đếm được các tập mở trù mật là trù mật.
+:::
+
+::: lean cor:cplt-baire
 :::
 
 ::: check chk:cplt-recall

@@ -32,10 +32,16 @@ $$ L y = y'' + p(t) y' + q(t) y = g(t) , \qquad a \le t \le b , $$ {#eq:bvp-line
 together with two conditions $B_1 y = \gamma_1$ and $B_2 y = \gamma_2$, where $\gamma_1, \gamma_2$ are numbers and each $B_j$ is a linear form in the four values $y(a)$, $y'(a)$, $y(b)$, $y'(b)$, and $B_1$, $B_2$ are linearly independent. A solution is a function $y$ of class $C^2$ on $[a, b]$ that satisfies the equation and both conditions. The problem is homogeneous when $g = 0$ and $\gamma_1 = \gamma_2 = 0$. A nonlinear boundary value problem replaces the equation by $y'' = f(t, y, y')$.
 :::
 
+::: lean def:bvp-problem
+:::
+
 ::: definition def:bvp-separated (Separated boundary conditions)
 The conditions of a boundary value problem are **separated boundary conditions** when the first involves only the end $a$ and the second only the end $b$:
 $$ \alpha_0 \, y(a) + \alpha_1 \, y'(a) = \gamma_a , \qquad \beta_0 \, y(b) + \beta_1 \, y'(b) = \gamma_b , $$ {#eq:bvp-separated}
 with $(\alpha_0, \alpha_1) \ne (0, 0)$ and $(\beta_0, \beta_1) \ne (0, 0)$. They are Dirichlet conditions when $\alpha_1 = \beta_1 = 0$, which fix the values at the ends, and Neumann conditions when $\alpha_0 = \beta_0 = 0$, which fix the slopes.
+:::
+
+::: lean def:bvp-separated
 :::
 
 The other separated conditions, with both coefficients nonzero, are often called Robin conditions. In the rod, $u'(1) + h u(1) = 0$ with $h > 0$ says that the end gives heat to the air at a rate proportional to its temperature. The periodic conditions $y(a) = y(b)$ and $y'(a) = y'(b)$ are not separated, since each of them involves both ends. They describe a ring, where $a$ and $b$ are the same point.

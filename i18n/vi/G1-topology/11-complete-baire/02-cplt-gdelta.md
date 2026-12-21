@@ -1,7 +1,7 @@
 ---
 title: Tập $G_\delta$
 source: content/G1-topology/11-complete-baire/02-cplt-gdelta.md
-source_hash: "066e64d8"
+source_hash: "cd49830d"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Với $x \in U$ ta có $d(x, F) > 0$, vì $F$ đóng. Vậy $g(x) = 1/d(x, F)$ l
 Cho $(x_n)$ là một dãy Cauchy theo $\rho$. Nó là một dãy Cauchy theo $d$, nên $x_n \to x$ với một $x \in X$ nào đó. Các số $g(x_n)$ tạo thành một dãy Cauchy trong $\mathbb{R}$, nên chúng bị chặn bởi một số $M$ nào đó. Khi đó $d(x_n, F) \ge 1/M$ với mỗi $n$, và $d(x, F) \ge 1/M$, vì $d(\cdot, F)$ liên tục. Vậy $x \in U$, và $x_n \to x$ trong $U$. Hai mêtric có cùng các dãy hội tụ, nên $\rho(x_n, x) \to 0$.
 :::
 
+::: lean thm:cplt-open-subset
+:::
+
 Số hạng $|g(x) - g(y)|$ lớn với hai điểm gần $F$ nằm ở các khoảng cách khác nhau tới nó. Một dãy chạy ra biên của $U$ không còn là một dãy Cauchy (@fig:cplt-open-subset).
 
 ::: figure fig:cplt-open-subset {fig=g1-cplt-open-subset width=0.9}
@@ -34,6 +37,9 @@ Một tập con $G_\delta$ của một không gian khả mêtric đầy đủ l�
 Cho $d$ là một mêtric tương thích đầy đủ trên $X$, và cho $G = \bigcap_n U_n$ với mỗi $U_n$ mở. Ta có thể giả sử $U_n \ne X$; cho $F_n = X \setminus U_n$ và $g_n(x) = 1/d(x, F_n)$ trên $G$. Đặt
 $$ \rho(x, y) = d(x, y) + \sum_{n \ge 1} 2^{-n} \min \bigl( |g_n(x) - g_n(y)|, 1 \bigr) . $$
 Như trong @thm:metz-countable-product và @thm:cplt-open-subset, $\rho$ là một mêtric trên $G$ cho tôpô của $G$, vì mỗi $g_n$ liên tục trên $G$. Cho $(x_k)$ là một dãy Cauchy theo $\rho$. Nó là Cauchy theo $d$, nên $x_k \to x$ trong $X$. Với mỗi $n$ các số $g_n(x_k)$ tạo thành một dãy Cauchy, nên chúng bị chặn, và như trên $x \in U_n$. Vậy $x \in G$, và $\rho(x_k, x) \to 0$.
+:::
+
+::: lean thm:cplt-alexandrov
 :::
 
 Điều ngược lại đúng trong mọi không gian mêtric.
@@ -54,6 +60,9 @@ Tập $\mathbb{P} = \mathbb{R} \setminus \mathbb{Q}$ các số vô tỉ là kh�
 
 ::: proof
 Tập $\mathbb{P}$ là giao của đếm được tập mở $\mathbb{R} \setminus \{ q \}$ với $q \in \mathbb{Q}$. Áp dụng @thm:cplt-alexandrov.
+:::
+
+::: lean thm:cplt-irrationals
 :::
 
 ::: proposition prop:cplt-rationals (Các số hữu tỉ)

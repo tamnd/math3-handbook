@@ -1,7 +1,7 @@
 ---
 title: Tính liên tục
 source: content/G1-topology/02-maps-and-homeomorphisms/01-tmap-continuity.md
-source_hash: "5a79cedf"
+source_hash: "23acac89"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trong suốt chương này, $X$, $Y$ và $Z$ là các không gian tôpô (@def:t
 
 ::: definition def:tmap-continuous (Ánh xạ liên tục)
 Một ánh xạ $f \colon X \to Y$ là **liên tục** khi $f^{-1}(V)$ mở trong $X$ với mỗi tập mở $V$ của $Y$.
+:::
+
+::: lean def:tmap-continuous
 :::
 
 Khi $X$ và $Y$ là các không gian mêtric với tôpô mêtric của chúng, đây chính là tính liên tục của N3, theo @thm:mcont-open-preimage, định lý về tính liên tục qua các tập mở. Vì vậy mỗi ánh xạ mà N3 chứng minh là liên tục, chẳng hạn một đa thức theo các tọa độ trên $\mathbb{R}^n$, cũng liên tục ở đây.
@@ -24,6 +27,9 @@ N3 cũng định nghĩa tính liên tục tại một điểm. Thay các hình c
 
 ::: definition def:tmap-continuous-at (Tính liên tục tại một điểm)
 Một ánh xạ $f \colon X \to Y$ là liên tục tại $x \in X$ khi với mỗi lân cận $V$ của $f(x)$ có một lân cận $U$ của $x$ với $f(U) \subseteq V$.
+:::
+
+::: lean def:tmap-continuous-at
 :::
 
 ::: theorem thm:tmap-equivalent-forms (Các dạng của tính liên tục)
@@ -43,6 +49,9 @@ Với một ánh xạ $f \colon X \to Y$, các khẳng định sau là tương �
 (3) suy ra (1). Cho $V$ mở trong $Y$ và cho $x \in f^{-1}(V)$. Khi đó $V$ là một lân cận của $f(x)$, nên có một lân cận $U$ của $x$ với $f(U) \subseteq V$. Chọn một tập mở $O_x$ với $x \in O_x \subseteq U$. Khi đó $O_x \subseteq f^{-1}(V)$, và $f^{-1}(V)$ là hợp của các tập mở $O_x$, nên nó mở.
 
 (1) suy ra (4), vì mỗi phần tử của một cơ sở đều mở. (4) suy ra (1): mỗi tập mở $V$ là một hợp $\bigcup_i B_i$ của các phần tử của $\mathcal{B}$, nên $f^{-1}(V) = \bigcup_i f^{-1}(B_i)$ mở.
+:::
+
+::: lean thm:tmap-equivalent-forms
 :::
 
 Dạng (4) nghĩa là ta chỉ cần kiểm tra một ít tập mở. Với một ánh xạ $f \colon X \to \mathbb{R}$, các khoảng mở tạo thành một cơ sở, nên $f$ liên tục khi mỗi $f^{-1}((a, b))$ mở. @exr:tmap-closure-image cho thêm một dạng: $f$ liên tục đúng khi $f(\overline{A}) \subseteq \overline{f(A)}$ với mỗi $A \subseteq X$ (@def:tsp-closure).

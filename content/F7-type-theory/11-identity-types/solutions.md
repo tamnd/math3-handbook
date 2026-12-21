@@ -6,7 +6,7 @@ title: Solutions
 
 ::: answer chk:idty-why
 1. The equation $n + 0 = n$. The addition recurses on its second argument, so $n + 0$ reduces to $n$ by an ι-step, and the two sides are convertible. The term $0 + n$ is stuck when $n$ is a variable.
-2. The motive `fun x _ => P x`, which ignores the proof and gives the type of the fibre at `x`.
+2. The motive `fun x _ => P x`, which ignores the proof and gives the type of the fiber at `x`.
 :::
 
 ::: answer chk:idty-rules
@@ -25,7 +25,7 @@ title: Solutions
 :::
 
 ::: answer chk:idty-homotopy
-1. The centre is $\star$, the one constructor of $\mathrm{Unit}$. For each $x : \mathrm{Unit}$, induction on $x$ reduces the path to $\mathrm{Id}(\star, \star)$, which has $\mathrm{refl}_\star$.
+1. The center is $\star$, the one constructor of $\mathrm{Unit}$. For each $x : \mathrm{Unit}$, induction on $x$ reduces the path to $\mathrm{Id}(\star, \star)$, which has $\mathrm{refl}_\star$.
 2. To `true`. Its first component is $\mathrm{transport}^{\lambda X.\,X}(\mathrm{refl}_{\mathrm{Bool}}, \cdot)$, which is the identity by the computation rule.
 :::
 
@@ -99,7 +99,7 @@ A closed type is a groupoid $G$, a closed term is an object, and $\mathrm{Id}_G(
 :::
 
 ::: solution exr:idty-hott-paths
-Each path is proved by induction on $p$, and at $p = \mathrm{refl}_a$ the left side reduces to $q$ by @prop:idty-transport. For the first, the right side $\mathrm{trans}(q, \mathrm{refl}_a)$ reduces to $q$, and $\mathrm{refl}_q$ proves it. For the second, the right side is $\mathrm{trans}(\mathrm{refl}_a, q)$, which is stuck, and the left unit law of @thm:idty-groupoid gives the path. For the third, the right side reduces to $\mathrm{trans}(\mathrm{refl}_a, q)$, and the left unit law again finishes. The HoTT book proves the same three paths in Lemma 2.11.2, with the composition written in the order of diagrams.
+Each path is proved by induction on $p$, and at $p = \mathrm{refl}_a$ the left side reduces to $q$ by @prop:idty-transport. For the first, the right side $\mathrm{trans}(q, \mathrm{refl}_a)$ reduces to $q$, and $\mathrm{refl}_q$ proves it. For the second, the right side $\mathrm{trans}(\mathrm{sym}(\mathrm{refl}_a), q)$ reduces to $\mathrm{trans}(\mathrm{refl}_a, q)$, since $\mathrm{sym}(\mathrm{refl}_a) \equiv \mathrm{refl}_a$, and this term is stuck, and the left unit law of @thm:idty-groupoid gives the path. For the third, the right side reduces to $\mathrm{trans}(\mathrm{refl}_a, q)$, and the left unit law again finishes. The HoTT book proves the same three paths in Lemma 2.11.2, with the composition written in the order of diagrams.
 :::
 
 ::: solution exr:idty-compute-laws

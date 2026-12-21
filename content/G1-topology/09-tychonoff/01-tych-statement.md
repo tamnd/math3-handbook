@@ -8,6 +8,9 @@ Let $(X_i)_{i \in I}$ be a family of spaces, and give $\prod_{i \in I} X_i$ the 
 A product of compact spaces is compact.
 :::
 
+::: lean thm:tych-tychonoff
+:::
+
 Section 2 gives the proof. If some $X_i$ is empty, the product is empty and so compact. In the other case the product is not empty, but this already needs the axiom of choice: a point of $\prod_i X_i$ is a choice function for the family $(X_i)$.
 
 ## The finite case and its limits

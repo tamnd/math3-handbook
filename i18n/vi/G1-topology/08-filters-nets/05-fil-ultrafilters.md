@@ -1,7 +1,7 @@
 ---
 title: Siêu lọc và tính compact
 source: content/G1-topology/08-filters-nets/05-fil-ultrafilters.md
-source_hash: "0ac63ad7"
+source_hash: "39a58dec"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,8 +22,14 @@ Một siêu lọc hội tụ tới mỗi điểm tụ của nó.
 Cho $x$ là một điểm tụ của $\mathcal{U}$, và cho $N$ là một lân cận của $x$. Nếu $N \notin \mathcal{U}$ thì $X \setminus N \in \mathcal{U}$, và $N$ không gặp phần tử này. Điều này sai, nên $N \in \mathcal{U}$, và $\mathcal{U} \to x$.
 :::
 
+::: lean lem:fil-ultra-cluster
+:::
+
 ::: proposition prop:fil-image-ultrafilter (Ảnh của siêu lọc)
 Cho $f \colon X \to Y$ là một ánh xạ và $\mathcal{U}$ là một siêu lọc trên $X$. Khi đó $f(\mathcal{U})$ là một siêu lọc trên $Y$.
+:::
+
+::: lean prop:fil-image-ultrafilter
 :::
 
 Chứng minh là @exr:fil-image-ultra. Chương 9 dùng sự kiện này với các phép chiếu của một tích lên các nhân tử của nó.
@@ -32,6 +38,9 @@ Các lưới ứng với các siêu lọc có một tên riêng.
 
 ::: definition def:fil-universal-net (Lưới phổ dụng)
 Một lưới trong $X$ là một **lưới phổ dụng** khi với mỗi $A \subseteq X$, nó cuối cùng nằm trong $A$ hoặc cuối cùng nằm trong $X \setminus A$.
+:::
+
+::: lean def:fil-universal-net
 :::
 
 Một lưới là phổ dụng khi và chỉ khi bộ lọc các phần đuôi của nó là một siêu lọc, vì bộ lọc các phần đuôi chứa các tập mà lưới cuối cùng nằm trong. Một lưới là hằng kể từ một chỉ số nào đó thì phổ dụng. Một dãy phổ dụng là hằng kể từ một chỉ số nào đó (@exr:fil-universal-sequence), nên lưới phổ dụng cần các tập chỉ số lớn hơn. Theo @lem:fil-ultra-cluster và phần 1 của @thm:fil-nets-filters, một lưới phổ dụng hội tụ tới mỗi điểm tụ của nó. Năm 1950, J. L. Kelley chứng tỏ rằng mỗi lưới có một lưới con phổ dụng [@kelley1950conv]; @exr:fil-universal-subnet đưa ra chứng minh, chứng minh này lấy một siêu lọc chứa bộ lọc các phần đuôi.
@@ -56,6 +65,9 @@ Với một không gian $X$, các phát biểu sau là tương đương.
 (3) kéo theo (1). Đây là @exr:fil-compact-proof. Chứng minh bắt đầu từ một họ các tập đóng có tính chất giao hữu hạn và mở rộng bộ lọc mà họ đó sinh ra thành một siêu lọc.
 :::
 
+::: lean thm:fil-compact-ultrafilters
+:::
+
 Bước từ (3) tới (1) dùng sự tồn tại của siêu lọc, và do đó dùng tiên đề chọn. Bước từ (1) tới (3) không cần phép chọn nào.
 
 *Hình vuông là compact.* Phát biểu 3 cho một chứng minh rằng $[0, 1]^2$ compact. Cho $\mathcal{U}$ là một siêu lọc trên hình vuông. Cắt hình vuông thành bốn hình vuông cạnh $\tfrac12$, mỗi hình vuông có cạnh trái và cạnh dưới và không có cạnh phải và cạnh trên, trừ trên các cạnh ngoài của $[0, 1]^2$. Bốn phần này rời nhau và phủ hình vuông, nên đúng một phần trong số đó thuộc $\mathcal{U}$. Cắt phần này thành bốn theo cùng cách, và cứ thế tiếp tục. Các bao đóng của các hình vuông được chọn lồng nhau và đóng, với cạnh $2^{-k}$, nên chúng gặp nhau tại một điểm $x$. Một hình cầu $B(x, r)$ chứa mỗi hình vuông được chọn với $\sqrt{2} \cdot 2^{-k} < r$, nên nó thuộc $\mathcal{U}$, và $\mathcal{U} \to x$. @fig:fil-compact cho thấy bốn bước.
@@ -74,6 +86,9 @@ Một không gian $X$ compact khi và chỉ khi mỗi lưới trong $X$ có mộ
 Cho $X$ compact và cho $(x_d)$ là một lưới trong $X$. Theo @thm:fil-compact-ultrafilters, bộ lọc các phần đuôi của nó có một điểm tụ $x$. Theo phần 1 của @thm:fil-nets-filters, $x$ là một điểm tụ của lưới, và @thm:fil-cluster-subnet cho một lưới con hội tụ tới $x$.
 
 Ngược lại, giả sử mỗi lưới có một lưới con hội tụ, và cho $\mathcal{F}$ là một bộ lọc trên $X$. Lưới của $\mathcal{F}$ có một lưới con hội tụ, nên nó có một điểm tụ $x$ theo @thm:fil-cluster-subnet. Theo các phần 1 và 2 của @thm:fil-nets-filters, $x$ là một điểm tụ của $\mathcal{F}$. Vậy mỗi bộ lọc có một điểm tụ, và $X$ compact theo @thm:fil-compact-ultrafilters.
+:::
+
+::: lean thm:fil-compact-nets
 :::
 
 So sánh điều này với @prop:tcpt-omega-one: không gian $[0, \omega_1)$ compact theo dãy mà không compact. Mỗi dãy trong nó có một dãy con hội tụ, nhưng lưới $(\alpha)_{\alpha < \omega_1}$ không có điểm tụ nào trong $[0, \omega_1)$. Với mỗi $\beta < \omega_1$, lân cận $[0, \beta + 1)$ của $\beta$ không chứa $x_\alpha$ nào với $\alpha > \beta$. Vậy lưới không có lưới con hội tụ nào.

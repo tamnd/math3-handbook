@@ -15,6 +15,9 @@ $$ \Phi(t + T) = \Phi(t) M , \qquad M = \Phi(T) . $$ {#eq:lvar-shift}
 The matrix $M = \Phi(T, 0)$ is the **monodromy matrix** of the $T$-periodic system @eq:lvar-homogeneous.
 :::
 
+::: lean def:lvar-monodromy
+:::
+
 The solution with $\mathbf{x}(0) = \boldsymbol{\xi}$ has $\mathbf{x}(T) = M\boldsymbol{\xi}$, and by @eq:lvar-shift $\mathbf{x}(kT) = M^k \boldsymbol{\xi}$ for each integer $k$. So the map that records the state once in each period, at the times $0, T, 2T, \dots$, is the linear map $M$. For $t = kT + \tau$ with $0 \le \tau < T$ we have $\mathbf{x}(t) = \Phi(\tau) M^k \boldsymbol{\xi}$, and the matrices $\Phi(\tau)$ and $\Phi(\tau)^{-1}$ are bounded on $[0, T]$. So the behaviour of all solutions for large $t$ is the behaviour of the powers $M^k$.
 
 The matrix $M$ depends on the start time. With $\Phi(t + s, s)$ in place of $\Phi(t, 0)$ we get $M_s = \Phi(s, 0) M \Phi(s, 0)^{-1}$, a matrix similar to $M$. So its eigenvalues, its trace and its determinant do not depend on $s$. By Abel's formula
@@ -64,6 +67,9 @@ The factor $P(t)$ is bounded, with a bounded inverse, so the growth of the solut
 The eigenvalues $\rho$ of the monodromy matrix are the **Floquet multipliers** of the periodic system. A complex number $\mu$ with $e^{\mu T} = \rho$ is a **Floquet exponent** that belongs to $\rho$.
 :::
 
+::: lean def:lvar-floquet-multiplier
+:::
+
 The exponents are fixed only up to multiples of $2\pi i/T$, but their real parts $\frac1T \ln |\rho|$ are fixed. The eigenvalues of the matrix $B$ of @thm:lvar-floquet are exponents, since $e^{TB} = M$. By @eq:lvar-det-m the product of the multipliers is $\exp \int_0^T \operatorname{tr} A$, and the sum of the exponents is $\frac1T \int_0^T \operatorname{tr} A$ up to a multiple of $2\pi i/T$.
 
 ::: proposition prop:lvar-floquet-solution (Floquet solutions)
@@ -74,6 +80,9 @@ with a function $\mathbf{p}$ of period $T$. In particular, a multiplier $1$ give
 
 ::: proof
 By @eq:lvar-shift, $\mathbf{x}(t + T) = \Phi(t) M \mathbf{v} = \rho \Phi(t)\mathbf{v} = \rho \, \mathbf{x}(t)$. Let $\mathbf{p}(t) = e^{-\mu t}\mathbf{x}(t)$. Then $\mathbf{p}(t + T) = e^{-\mu t} e^{-\mu T} \rho \, \mathbf{x}(t) = \mathbf{p}(t)$. For $\rho = -1$, $\mathbf{x}(t + 2T) = \mathbf{x}(t)$.
+:::
+
+::: lean prop:lvar-floquet-solution
 :::
 
 @fig:lvar-floquet shows a Floquet solution with a real multiplier $\rho > 1$: a periodic function times a growing exponential.
@@ -94,6 +103,9 @@ For the $T$-periodic system @eq:lvar-homogeneous:
 
 ::: proof
 By the remark after @def:lvar-monodromy, a solution is bounded on $[0, \infty)$ or tends to $\mathbf{0}$ exactly when the sequence $M^k \boldsymbol{\xi}$ does. So all solutions are bounded, or all tend to $\mathbf{0}$, exactly when the powers $M^k$ are bounded, or tend to $0$. Write $M = S J S^{-1}$ (@cor:jor-complex). By @prop:jor-power the entries of $J_m(\rho)^k$ are $\binom{k}{j} \rho^{k-j}$ for $0 \le j < m$. These tend to $0$ for all $j$ when $|\rho| < 1$, which gives part 1 with part 2 of @cor:jor-stability. When $|\rho| = 1$ they stay bounded for $m = 1$, and the entry $k \rho^{k-1}$ is unbounded for $m \ge 2$. When $|\rho| > 1$ the diagonal entries $\rho^k$ are unbounded. This gives part 2. For part 3 take the solution of @prop:lvar-floquet-solution, which has $\mathbf{x}(kT) = \rho^k \mathbf{x}(0)$.
+:::
+
+::: lean prop:lvar-multiplier-stability
 :::
 
 For a constant matrix $A$ the multipliers are $e^{T\lambda}$ for the eigenvalues $\lambda$ of $A$, and $|e^{T\lambda}| < 1$ exactly when $\operatorname{Re} \lambda < 0$. It is tempting to conclude that a periodic system is stable when each frozen matrix $A(t)$ has eigenvalues with negative real parts. The next example shows that this is false.

@@ -30,6 +30,9 @@ Let $C \subseteq \mathbb{R}^n$ be convex and $X$ a space. Show that any two cont
 In Lean with Mathlib, prove that evaluation $C(X, Y) \times X \to Y$ is continuous for a locally compact space $X$, that a continuous map $X \times Y \to Z$ gives a continuous map $X \to C(Y, Z)$, and the converse for a locally compact $Y$. Print the axioms that the proofs use.
 :::
 
+::: lean exr:fsp-lean
+:::
+
 ::: exercise exr:fsp-closure-dense {level=3}
 Show that $C([0, 1], \mathbb{R})$ is dense in $\mathbb{R}^{[0, 1]}$ with the pointwise topology.
 :::

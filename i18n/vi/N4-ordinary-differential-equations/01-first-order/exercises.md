@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N4-ordinary-differential-equations/01-first-order/exercises.md
-source_hash: "f9148c32"
+source_hash: "f5b20c22"
 translator: agent
 reviewed_by: ""
 ---
@@ -108,4 +108,7 @@ Phát biểu các sự kiện sau trong Lean 4 với Mathlib, trong đó `HasDer
 2. Nó có giá trị $1$ tại $t = 0$.
 3. Với mỗi hằng số $c$, hàm $t \mapsto c \, e^{2t}$ là nghiệm của $y' = 2y$.
 4. Tích $e^{-t} \cdot e^{t}$ có đạo hàm $0$ tại mỗi $t$, phép tính đằng sau thừa số tích phân $e^{-t}$ trong @prop:foe-integrating-factor.
+:::
+
+::: lean exr:foe-lean
 :::

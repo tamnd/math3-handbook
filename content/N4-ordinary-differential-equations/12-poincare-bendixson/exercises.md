@@ -82,6 +82,9 @@ Compute the van der Pol cycle for $\mu = 0.1, 0.5, 1, 2, 5, 10$ with the Go pack
 Prove in Lean that the constant function $r(t) = 1$ solves $r' = r(1 - r^2)$, with `norm_num` for the value of the field and `hasDerivAt_const`. Then prove that a fixed point $\mathbf{p}$ of a flow $\varphi \colon \mathbb{R} \to \alpha \to \alpha$ on a topological space lies in its own $\omega$-limit set `omegaLimit atTop ϕ {p}` of Mathlib.
 :::
 
+::: lean exr:pbt-lean
+:::
+
 ::: exercise exr:pbt-semistable {level=3}
 Consider $r' = r (1 - r)^2$, $\theta' = 1$.
 

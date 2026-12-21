@@ -1,0 +1,12 @@
+key: gabay1976
+type: article
+authors: [Daniel Gabay, Bertrand Mercier]
+title: A dual algorithm for the solution of nonlinear variational problems via finite element approximation
+journal: Computers & Mathematics with Applications
+volume: 2
+number: 1
+year: 1976
+pages: 17-40
+doi: 10.1016/0898-1221(76)90003-1
+open: false
+note: The other paper that introduced ADMM, with a proof of convergence for the splitting of a variational problem by its dual.

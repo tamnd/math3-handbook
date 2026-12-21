@@ -8,6 +8,9 @@ To use @thm:pbt-poincare-bendixson we need a solution that stays in a compact se
 A **trapping region** for @eq:pbt-system is a compact set $K \subseteq W$ that is positively invariant: $\varphi_t(\boldsymbol{\xi})$ exists and lies in $K$ for all $\boldsymbol{\xi} \in K$ and $t \ge 0$.
 :::
 
+::: lean def:pbt-trapping
+:::
+
 It is enough to check the boundary.
 
 ::: lemma lem:pbt-boundary (Checking the boundary)

@@ -1,0 +1,12 @@
+key: yakowitz1968
+type: article
+authors: [Sidney J. Yakowitz, John D. Spragins]
+title: "On the identifiability of finite mixtures"
+journal: The Annals of Mathematical Statistics
+volume: 39
+number: 1
+year: 1968
+pages: 209-214
+doi: 10.1214/aoms/1177698520
+open: true
+note: Shows that a family of finite mixtures is identifiable if and only if the component distributions are linearly independent, and deduces that finite mixtures of multivariate normal laws are identifiable.

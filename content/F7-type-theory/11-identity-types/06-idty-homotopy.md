@@ -10,7 +10,7 @@ $$ \mathrm{isContr}(A) = \Sigma c{:}A.\,\Pi x{:}A.\,\mathrm{Id}_A(c, x). $$
 It is a proposition if it has a term of $\mathrm{isProp}(A) = \Pi x\,y{:}A.\,\mathrm{Id}_A(x, y)$, and a set if it has a term of $\mathrm{isSet}(A) = \Pi x\,y{:}A.\,\mathrm{isProp}(\mathrm{Id}_A(x, y))$.
 :::
 
-A contractible type has one point up to a path, with the centre $c$ and a path to every point. A proposition has at most one point up to a path, so a proposition with a point is contractible. A set is a type whose identity types are propositions. So $\mathrm{isSet}(A)$ is UIP for $A$, in the form of @def:idty-uip. These are the first three h-levels: $A$ has level $n + 1$ when each identity type $\mathrm{Id}_A(x, y)$ has level $n$, and the contractible types have level 0. @fig:idty-hlevels draws the three levels. By Hedberg's theorem, `Nat` and `Bool` are sets, and the universe of the groupoid model is not.
+A contractible type has one point up to a path, with the center $c$ and a path to every point. A proposition has at most one point up to a path, so a proposition with a point is contractible. A set is a type whose identity types are propositions. So $\mathrm{isSet}(A)$ is UIP for $A$, in the form of @def:idty-uip. These are the first three h-levels: $A$ has level $n + 1$ when each identity type $\mathrm{Id}_A(x, y)$ has level $n$, and the contractible types have level 0. @fig:idty-hlevels draws the three levels. By Hedberg's theorem, `Nat` and `Bool` are sets, and the universe of the groupoid model is not.
 
 ::: figure fig:idty-hlevels {fig=f7-idty-hlevels width=1.0}
 The first three h-levels. A contractible type is one point with a path to each point. A proposition, such as the empty type or a single point, is contractible as soon as it has a point. A set may have many points, and between two points there is at most one path up to a homotopy. A type outside the three levels, such as the universe of the groupoid model, has two different loops at one point.
@@ -80,6 +80,6 @@ n = 3: 0/0 0/1 0/8 6/27
 The counts are $n!$ on the diagonal and 0 off it, as the test `TestEquivCounts` checks up to 4. So $\mathrm{Bool} \simeq \mathrm{Bool}$ has two elements, and by univalence $\mathrm{Id}(\mathrm{Bool}, \mathrm{Bool})$ has two elements up to paths, as in the groupoid model. Section 11.7 turns this into a proof that Lean refutes univalence.
 
 ::: check chk:idty-homotopy
-1. Give the centre and the paths that make $\mathrm{Unit}$ contractible.
+1. Give the center and the paths that make $\mathrm{Unit}$ contractible.
 2. What does $\mathrm{idtoeqv}(\mathrm{refl}_{\mathrm{Bool}})$ send `true` to?
 :::
