@@ -2,7 +2,7 @@
 title: Smoothness and decay
 ---
 
-The square wave has a jump and coefficients of size $1/n$. The triangle wave is continuous with two corners, and its coefficients have the size $1/n^2$. This section explains the pattern: each derivative of $f$ gains one power of $n$ in the decay of $\hat f(n)$.
+Each derivative of $f$ gains one power of $n$ in the decay of $\hat f(n)$.
 
 ## Derivatives
 
@@ -36,8 +36,6 @@ The triangle wave is continuous and piecewise $C^1$, with the derivative equal t
 
 ## Jumps
 
-A function with jumps is not continuous on $\mathbb{T}$, and the derivative rule picks up a term at each jump.
-
 ::: example ex:fser-jumps (The coefficients of a function with jumps)
 Let $-\pi < t_1 < \dots < t_m = \pi$, and let $f$ on $\mathbb{T}$ agree on each open arc $(t_{j-1}, t_j)$ with a function that is $C^1$ on the closed arc, where $t_0 = -\pi$. Let $J_j = f(t_j^+) - f(t_j^-)$ be the jump at $t_j$, where at $t_m = \pi$ the value $f(\pi^+)$ means $f(-\pi^+)$. Integrating by parts on each arc, as in the proof of @prop:fser-derivative, now leaves boundary terms. At $t_j$ they combine to $J_j e^{-i n t_j} / (i n)$, and for $n \ne 0$
 $$ 2\pi \hat f(n) = \frac{1}{i n} \Big( \sum_{j = 1}^{m} J_j e^{-i n t_j} + \int_{-\pi}^{\pi} f'(\theta) e^{-i n \theta} \, d\theta \Big) . $$ {#eq:fser-jumps}
@@ -47,7 +45,7 @@ For the square wave, $J = 2$ at $0$ and $J = -2$ at $\pi$, and $f' = 0$. So $2\p
 By the Riemann-Lebesgue lemma of the next section, the integral in @eq:fser-jumps tends to $0$. So a single jump $J \ne 0$ gives $|n \hat f(n)| \to |J| / 2\pi$, and the coefficients are of exact order $1/n$. @fig:fser-coefficients compares the three rates: a jump, a corner, and a function with derivatives of all orders.
 
 ::: figure fig:fser-coefficients {fig=n8-fser-coefficients width=0.6}
-The sizes $|\hat f(n)|$ on logarithmic scales. The square wave has $2/(\pi n)$ for odd $n$ (filled dots, slope $-1$). The triangle wave has $2/(\pi n^2)$ for odd $n$ (hollow dots, slope $-2$). The smooth function $e^{\cos \theta}$ has the coefficients $0.565$, $0.136$, $0.0222$, $0.00274$, $0.000271$ and $0.0000225$ for $n = 1, \dots, 6$, below every line of fixed slope.
+The sizes $|\hat f(n)|$ on logarithmic scales. The square wave has $2/(\pi n)$ for odd $n$ (filled dots, slope $-1$). The triangle wave has $2/(\pi n^2)$ for odd $n$ (hollow dots, slope $-2$). The smooth function $e^{\cos \theta}$ has the coefficients $0.565$, $0.136$, $0.0222$, $0.00274$, $0.000271$ and $0.0000225$ for $n = 1, \dots, 6$, falling faster than every power of $n$.
 :::
 
 Since $e^{\cos \theta}$ is $C^k$ for every $k$, @eq:fser-decay bounds its coefficients by a constant times $|n|^{-k}$ for every $k$.

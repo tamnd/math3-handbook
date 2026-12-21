@@ -2,8 +2,6 @@
 title: Uniqueness and absolute convergence
 ---
 
-Two questions remain from Section 1.1. Do the coefficients determine the function? And when does the series converge to it?
-
 ## Uniqueness
 
 ::: theorem thm:fser-uniqueness (Uniqueness of coefficients)
@@ -21,8 +19,6 @@ for almost every $\theta$. Take absolute values, integrate in $\theta$, and chan
 $$ \lVert f * h_\delta - f \rVert_1 \le \frac{1}{2\pi} \int_{-\delta}^{\delta} \lVert f(\cdot - \varphi) - f \rVert_1 \, h_\delta(\varphi) \, d\varphi \le \sup_{|\varphi| \le \delta} \lVert f(\cdot - \varphi) - f \rVert_1 . $$
 By @lem:fser-translation the right side tends to $0$ as $\delta \to 0$. Since $f * h_\delta = 0$, the left side is $\lVert f \rVert_1$ for every $\delta$. So $\lVert f \rVert_1 = 0$.
 :::
-
-N7 proved the same statement in the real form, as the part "one to one" of @prop:omap-fourier-not-onto. That proof integrated $f$ once and used the Lebesgue differentiation theorem; the proof here smooths $f$ by a convolution instead.
 
 ## Absolute convergence
 
@@ -60,7 +56,7 @@ Put $\theta = 0$ in @eq:fser-triangle-sum: $0 = \frac{\pi}{2} - \frac{4}{\pi} \s
 
 N7 found the second sum from Parseval's identity for the sawtooth (@prop:hilb-basel). Here it comes from convergence at a point. The error of the partial sum is
 $$ |\theta| - S_N(\theta) = -\frac{4}{\pi} \sum_{k \text{ odd}, \, k > N} \frac{\cos k\theta}{k^2} , $$
-and its size is largest at $\theta = 0$ and $\theta = \pm \pi$, where all the cosines are $\pm 1$. So the sup error is $\frac{4}{\pi} \big( \frac{\pi^2}{8} - \sum_{k \text{ odd}, \, k \le N} k^{-2} \big)$. It is $\frac{\pi}{2} - \frac{4}{\pi} \approx 0.2976$ for $N = 1$, $0.1052$ for $N = 5$ and $0.0635$ for $N = 10$. @fig:fser-triangle shows the sums and their errors.
+and its size is largest at $\theta = 0$ and $\theta = \pm \pi$, where all the cosines are $\pm 1$. So the sup error is $\frac{4}{\pi} \big( \frac{\pi^2}{8} - \sum_{k \text{ odd}, \, k \le N} k^{-2} \big)$. @fig:fser-triangle shows the sums and their errors.
 
 ::: figure fig:fser-triangle {fig=n8-fser-triangle width=0.95}
 Left: the triangle wave $|\theta|$ (black) and its partial sums $S_1$ (dashed), $S_5$ (dotted) and $S_{10}$ (solid). Right: the errors $|\theta| - S_N$ in the same styles. Each is largest in size at $0$ and at $\pm\pi$, with the sup errors $0.2976$, $0.1052$ and $0.0635$. Since the even coefficients are $0$, $S_{10} = S_9$.
@@ -81,8 +77,6 @@ for n := 1; n <= N; n++ {
 }
 ```
 
-The test of the Go package evaluates $S_1$, $S_5$ and $S_{10}$ of the triangle wave on a grid and confirms the three sup errors.
-
 ## The cosine series
 
 N3 proved that $\sum \cos(k x)/k^2$ converges uniformly on $[0, 2\pi]$, and promised its sum (@ex:nsp-cosine-series). Here it is.
@@ -99,7 +93,7 @@ Also $2\pi \hat g(0) = \int_0^{2\pi} g = \frac{\pi^3}{3} - \pi^3 + \frac{2\pi^3}
 $$ g(x) = \sum_{n \ne 0} \frac{e^{i n x}}{2 n^2} = \sum_{k = 1}^{\infty} \frac{\cos k x}{k^2} . $$
 :::
 
-At $x = 0$ the formula gives $\sum 1/k^2 = \pi^2/6$ once more. At $x = \pi$ it gives $\sum (-1)^k / k^2 = \pi^2/6 - \pi^2/2 + \pi^2/4 = -\pi^2/12$. @fig:fser-cosine-series shows the closed form with the band of N3.
+@fig:fser-cosine-series shows the closed form with the band of N3.
 
 ::: figure fig:fser-cosine-series {fig=n8-fser-cosine-series width=0.6}
 The sum $\frac{\pi^2}{6} - \frac{\pi x}{2} + \frac{x^2}{4}$ of $\sum \cos(k x)/k^2$ on $[0, 2\pi]$ (solid), in the band of half width $t_2 = \pi^2/6 - \frac54 \approx 0.395$ of the M-test. The partial sum $s_2 = \cos x + \frac14 \cos 2x$ (dashed) stays in the band and touches its lower edge at $0$ and $2\pi$, where every cosine is $1$.

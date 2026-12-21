@@ -2,7 +2,7 @@
 title: Convolution on the circle
 ---
 
-N6 defined the convolution of two integrable functions on $\mathbb{R}^n$ (@def:fub-convolution). On the circle the same integral runs over one period, with the measure $d\varphi / 2\pi$. The coefficients turn it into a product.
+N6 defined the [[convolution-of-functions|convolution]] of two integrable functions on $\mathbb{R}^n$ (@def:fub-convolution). On the circle the same integral runs over one period, with the measure $d\varphi / 2\pi$.
 
 ::: definition def:fser-convolution (Convolution on the circle)
 Let $f, g \in L^1(\mathbb{T})$. The **convolution on the circle** of $f$ and $g$ is
@@ -44,7 +44,7 @@ In the same way, N5 defined the Poisson integral of $g$ on the circle as $P[g](r
 
 ## Smoothing
 
-A convolution is at least as smooth as its smoother factor. Let $0 < \delta < \pi$, and let the hat $h_\delta$ be $\frac{2\pi}{\delta} (1 - |\theta|/\delta)$ for $|\theta| < \delta$ and $0$ elsewhere on $[-\pi, \pi]$. It is continuous, $h_\delta \ge 0$, and its mean is $\hat h_\delta(0) = 1$. For $n \ne 0$,
+Let $0 < \delta < \pi$, and let the hat $h_\delta$ be $\frac{2\pi}{\delta} (1 - |\theta|/\delta)$ for $|\theta| < \delta$ and $0$ elsewhere on $[-\pi, \pi]$. It is continuous, $h_\delta \ge 0$, and its mean is $\hat h_\delta(0) = 1$. For $n \ne 0$,
 $$ \hat h_\delta(n) = \frac{1}{\delta} \int_{-\delta}^{\delta} \Big( 1 - \frac{|\theta|}{\delta} \Big) \cos n\theta \, d\theta = \Big( \frac{\sin(n \delta / 2)}{n \delta / 2} \Big)^2 , $$ {#eq:fser-hat}
 by an integration by parts. Then $f * h_\delta$ is a mean of the values of $f$ on $[\theta - \delta, \theta + \delta]$, with the most weight at $\theta$. Since $h_\delta$ is bounded, part 4 shows that it is continuous for every $f \in L^1(\mathbb{T})$. @fig:fser-convolution shows it for a step function.
 
@@ -52,7 +52,7 @@ by an integration by parts. Then $f * h_\delta$ is a mean of the values of $f$ o
 Left: the hat $h_\delta$ for $\delta = 0.5$, with the peak $2\pi/\delta \approx 12.57$ and the mean $1$. Right: the step $f = \mathbf{1}_{(-\pi/2, \pi/2)}$ and $f * h_\delta$. The convolution is $1$ on $[-\pi/2 + \delta, \pi/2 - \delta]$ and $0$ for $\pi/2 + \delta \le |\theta| \le \pi$. On each ramp it passes through $\frac12$ at the jump of $f$, and it is $\frac18$ at $\pi/2 + \delta/2$.
 :::
 
-The coefficients of $f * h_\delta$ are $\hat f(n) \hat h_\delta(n)$. By @eq:fser-hat they are at most $4 |\hat f(n)| / (n \delta)^2$, so the smoothing shows as faster decay. Section 1.7 uses $f * h_\delta$ to approximate $f$ in $L^1$ by continuous functions with the same zero coefficients.
+The coefficients of $f * h_\delta$ are $\hat f(n) \hat h_\delta(n)$. By @eq:fser-hat they are at most $4 |\hat f(n)| / (n \delta)^2$, so the smoothing shows as faster decay.
 
 ## Computing a convolution
 
@@ -86,7 +86,7 @@ for j := range out {
 }
 ```
 
-Steps 4 to 6 give $w_j = \frac{1}{M} \sum_k x_{j-k} y_k$, by the orthogonality of the discrete exponentials. The function `dft` of the package is the direct sum, with $M^2$ terms, and a fast transform needs about $M \log M$ operations. With $M = 1024$ samples, the test of the package recovers the values $1$ at $0$, about $\frac12$ at $\pi/2$ and about $\frac18$ at $\pi/2 + \delta/2$ of @fig:fser-convolution.
+Steps 4 to 6 give $w_j = \frac{1}{M} \sum_k x_{j-k} y_k$, by the orthogonality of the discrete exponentials.
 
 ::: check chk:fser-convolution
 1. Let $f$ be the square wave. Find $e_2 * f$ and $e_1 * f$.

@@ -2,11 +2,9 @@
 title: Functions on the circle
 ---
 
-A function with the period $2\pi$ is fixed by its values on any interval of length $2\pi$. It is cleaner to view it as a function on a space where the period is built in.
-
 ## The circle and its measure
 
-Let $\mathbb{T} = \mathbb{R} / 2\pi\mathbb{Z}$, the real line with two numbers identified when they differ by a multiple of $2\pi$. The map $\theta \mapsto e^{i \theta}$ identifies $\mathbb{T}$ with the circle group $\{z \in \mathbb{C} : |z| = 1\}$ of N6. A function on $\mathbb{T}$ is the same as a function on $\mathbb{R}$ with the period $2\pi$, and we use both views. @fig:fser-circle shows one function in both.
+Let $\mathbb{T} = \mathbb{R} / 2\pi\mathbb{Z}$, the real line with two numbers identified when they differ by a multiple of $2\pi$. The map $\theta \mapsto e^{i \theta}$ identifies $\mathbb{T}$ with the circle group $\{z \in \mathbb{C} : |z| = 1\}$ of N6. A function on $\mathbb{T}$ is the same as a [[periodic-function|function on $\mathbb{R}$ with the period $2\pi$]], and we use both views. @fig:fser-circle shows one function in both.
 
 ::: figure fig:fser-circle {fig=n8-fser-circle width=0.9}
 The function $f(\theta) = 1 + 0.5 \cos \theta + 0.3 \sin 2\theta$. Left: on $[-\pi, \pi]$, where the two end values agree, $f(-\pi) = f(\pi) = 0.5$. Right: on the circle, drawn as the radius $1 + 0.4 f(\theta)$ in the direction $e^{i \theta}$. The two end points of the interval become one point of the circle.
@@ -43,7 +41,7 @@ The right side tends to $0$ as $a \to 0$, by @prop:lsp-translation.
 :::
 
 ::: pitfall
-The lemma fails for $p = \infty$. Let $f$ be the square wave and $0 < a < \pi$. On $(0, a)$ the translate $f(\theta - a)$ is $-1$ while $f(\theta) = 1$, so $\lVert f(\cdot - a) - f \rVert_\infty = 2$ for every such $a$. In the sup norm only the continuous functions have continuous translation, since a continuous function on $\mathbb{T}$ is uniformly continuous.
+The lemma fails for $p = \infty$. Let $f$ be the square wave and $0 < a < \pi$. On $(0, a)$ the translate $f(\theta - a)$ is $-1$ while $f(\theta) = 1$, so $\lVert f(\cdot - a) - f \rVert_\infty = 2$ for every such $a$.
 :::
 
 ::: check chk:fser-circle

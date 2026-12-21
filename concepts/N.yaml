@@ -8295,12 +8295,14 @@
     vi: [các tổng riêng của chuỗi Fourier]
   home: N8/01-fourier-series/03-fser-coefficients
   prerequisites: [fourier-series, partial-sum]
+  mathlib: none
 - id: riemann-lebesgue-lemma
   term:
     en: Riemann-Lebesgue lemma
     vi: bổ đề Riemann-Lebesgue
   home: N8/01-fourier-series/05-fser-riemann-lebesgue
   prerequisites: [fourier-coefficient, lp-space]
+  mathlib: none
 - id: convolution-on-circle
   term:
     en: convolution on the circle
@@ -8310,3 +8312,4 @@
     vi: [các tích chập trên đường tròn]
   home: N8/01-fourier-series/06-fser-convolution
   prerequisites: [convolution-of-functions, lp-space]
+  mathlib: none

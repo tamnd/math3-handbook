@@ -20,7 +20,7 @@ The **Fourier series** of $f \in L^1(\mathbb{T})$ is the formal series $\sum_{n 
 $$ f \sim \sum_{n \in \mathbb{Z}} \hat f(n) e^{i n \theta} . $$
 :::
 
-The series is formal, and says nothing yet about convergence. To speak of convergence we sum symmetrically.
+To speak of convergence we sum symmetrically.
 
 ::: definition def:fser-partial-sum (Partial sum)
 Let $f \in L^1(\mathbb{T})$ and $N \ge 0$. The **partial sum of the Fourier series** of $f$ of order $N$ is the trigonometric polynomial
@@ -28,7 +28,7 @@ $$ S_N f(\theta) = \sum_{n = -N}^{N} \hat f(n) e^{i n \theta} . $$ {#eq:fser-par
 The series converges at $\theta$ when $S_N f(\theta)$ converges as $N \to \infty$.
 :::
 
-By @thm:hilb-parseval and @thm:hilb-trig-complete, $S_N f \to f$ in $L^2(\mathbb{T})$ for each $f \in L^2(\mathbb{T})$, and $\lVert f \rVert_2^2 = \sum |\hat f(n)|^2$. Convergence at a point, uniformly or in $L^1$ is the subject of Chapters 2 to 4.
+By @thm:hilb-parseval and @thm:hilb-trig-complete, $S_N f \to f$ in $L^2(\mathbb{T})$ for each $f \in L^2(\mathbb{T})$, and $\lVert f \rVert_2^2 = \sum |\hat f(n)|^2$.
 
 The real form of the series groups the terms for $n$ and $-n$. Put
 $$ a_n = \hat f(n) + \hat f(-n) = \frac{1}{\pi} \int_{-\pi}^{\pi} f(\theta) \cos n \theta \, d\theta , \qquad b_n = i \big( \hat f(n) - \hat f(-n) \big) = \frac{1}{\pi} \int_{-\pi}^{\pi} f(\theta) \sin n \theta \, d\theta . $$ {#eq:fser-real-form}
@@ -80,7 +80,7 @@ for n := -N; n <= N; n++ {
 }
 ```
 
-The rule is exact for a trigonometric polynomial $P = \sum_{|m| < M/2} p_m e_m$. Indeed $\frac{1}{M} \sum_j e^{i (m - n) \theta_j}$ is $1$ when $M$ divides $m - n$ and $0$ otherwise, as a finite geometric series shows. For $|m|, |n| < M/2$ the only such $m$ is $n$. For other functions the rule has an error. The test of the Go package computes the coefficients of the square wave with $M = 1024$ samples, with the value $0$ at the jumps, and finds $|c_1| = 0.63662$. @exr:fser-dft-square finds the error for $n \le 50$.
+The rule is exact for a trigonometric polynomial $P = \sum_{|m| < M/2} p_m e_m$. Indeed $\frac{1}{M} \sum_j e^{i (m - n) \theta_j}$ is $1$ when $M$ divides $m - n$ and $0$ otherwise, as a finite geometric series shows. For $|m|, |n| < M/2$ the only such $m$ is $n$. For other functions the rule has an error. @exr:fser-dft-square finds the error for $n \le 50$.
 
 ## The Poisson kernel
 
@@ -98,7 +98,7 @@ $$ \hat P_r(n) = \sum_{m \in \mathbb{Z}} r^{|m|} \frac{1}{2\pi} \int_{-\pi}^{\pi
 The case $n = 0$ is the mean. The closed form has the numerator $1 - r^2 > 0$ and the denominator $|1 - r e^{i\theta}|^2 > 0$.
 :::
 
-@fig:fser-poisson shows $P_r$ for three values of $r$. Its peak $P_r(0) = (1 + r)/(1 - r)$ grows as $r \to 1$, while its mean stays $1$ and its coefficients $r^{|n|}$ all tend to $1$.
+@fig:fser-poisson shows $P_r$ for three values of $r$, with the peak $P_r(0) = (1 + r)/(1 - r)$.
 
 ::: figure fig:fser-poisson {fig=n8-fser-poisson width=0.95}
 Left: the Poisson kernel $P_r$ on $[-\pi, \pi]$ for $r = 0.5$, $0.8$ and $0.95$, with the peaks $3$, $9$ and $39$ at $\theta = 0$. Each has the mean $1$. Right: its coefficients $r^{|n|}$ for $|n| \le 10$. As $r$ grows, the kernel concentrates at $0$ and the coefficients flatten towards $1$.
@@ -119,7 +119,7 @@ Let $f \in L^1(\mathbb{T})$, $a \in \mathbb{R}$ and $k \in \mathbb{Z}$. For all 
 For 1, substitute $\theta = \varphi + a$ and use @eq:fser-shift: $\hat g(n) = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(\varphi) e^{-i n (\varphi + a)} \, d\varphi = e^{-i n a} \hat f(n)$. For 2, $e^{i k \theta} e^{-i n \theta} = e^{-i (n - k) \theta}$. For 3, take the conjugate of the integral for $\hat f(-n)$. For 4, substitute $\theta = -\varphi$, which maps $[-\pi, \pi]$ onto itself.
 :::
 
-So a translation keeps the sizes $|\hat f(n)|$ and turns the phases, and a modulation moves the coefficients along $\mathbb{Z}$. @fig:fser-modulation shows both for a Poisson kernel. A real $f$ has $\hat f(-n) = \overline{\hat f(n)}$. An even $f$ has $\hat f(-n) = \hat f(n)$, so $b_n = 0$ and its series is a cosine series. An odd $f$ has $\hat f(-n) = -\hat f(n)$, so $a_n = 0$ and its series is a sine series. The triangle wave is real and even, and its coefficients are real. The square wave and the sawtooth are real and odd, and their coefficients are imaginary.
+So a translation keeps the sizes $|\hat f(n)|$ and turns the phases, and a modulation moves the coefficients along $\mathbb{Z}$. @fig:fser-modulation shows both for a Poisson kernel. An even $f$ has $\hat f(-n) = \hat f(n)$, so $b_n = 0$ and its series is a cosine series. An odd $f$ has $\hat f(-n) = -\hat f(n)$, so $a_n = 0$ and its series is a sine series. The triangle wave is real and even, and its coefficients are real. The square wave and the sawtooth are real and odd, and their coefficients are imaginary.
 
 ::: figure fig:fser-modulation {fig=n8-fser-modulation width=0.95}
 Left: $f = P_{0.6}$ and its translate $f(\theta - \pi/2)$. Right: the sizes of the coefficients for $|n| \le 8$. The function and its translate have the same sizes $0.6^{|n|}$ (filled dots). The modulation $e^{4 i \theta} f$ has the sizes $0.6^{|n - 4|}$ (hollow dots), the same values moved $4$ places to the right.

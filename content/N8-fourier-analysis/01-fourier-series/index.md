@@ -4,7 +4,7 @@ title: "Fourier series of periodic functions"
 
 Can a function with a jump be a sum of sines? The square wave is $-1$ on $(-\pi, 0)$ and $1$ on $(0, \pi)$, and it repeats with period $2\pi$. Each sine is smooth, yet the sums
 $$ S_N(\theta) = \frac{4}{\pi} \Big( \sin \theta + \frac{\sin 3\theta}{3} + \dots + \frac{\sin N\theta}{N} \Big) \qquad (N \text{ odd}) $$
-come closer to the steps as $N$ grows, as @fig:fser-opening shows. Fourier claimed in 1807 that every periodic function is such a sum. Mathematicians spent the next century finding out what the claim means and when it is true.
+come closer to the steps as $N$ grows, as @fig:fser-opening shows.
 
 ::: figure fig:fser-opening {fig=n8-fser-opening width=0.95}
 Left: the square wave on $[-\pi, \pi]$ (black) and the partial sums $S_1$, $S_3$ and $S_5$ of its Fourier series. Each sum is $0$ at the jump $\theta = 0$. Right: the sawtooth $\theta$ on $(-\pi, \pi)$ and the partial sum $S_5$ of its series, which drops back to $0$ at $\pm \pi$.

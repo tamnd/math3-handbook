@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Leonhard Euler's Introductio of 1748 treated the sine and the cosine as functions of a real variable and wrote them with the exponential, as $e^{i v} = \cos v + i \sin v$ [@euler1748].
+Leonhard Euler's Introductio of 1748 treated the sine and the cosine as functions of a real variable and wrote them with the exponential, as $e^{i v} = \cos v + i \sin v$ [@euler1748, Chapter 8].
 
 In 1807 Joseph Fourier claimed in a memoir to the Paris Academy that an arbitrary function on an interval is a sum of sines and cosines. His book of 1822 solves the heat equation in a ring, a sphere and a cube with such series, and it finds the coefficients by integrals [@fourier1822]. Fourier gave no general proof that the series converges. @exr:fser-heat-ring follows his first series.
 

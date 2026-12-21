@@ -2259,6 +2259,8 @@ symbols:
         meaning: the Dirichlet convolution of two arithmetic functions, the sum of f(d) g(n/d) over the divisors d of n
       - scope: T4
         meaning: the third point of the line through P and Q on a cubic
+      - scope: N8
+        meaning: the convolution of two integrable functions on the circle, the mean of f(theta - t) g(t) over the circle
   - latex: '\operatorname{Cov}(.)'
     meaning: the covariance of X and Y
     concept: covariance
@@ -2901,6 +2903,9 @@ symbols:
   - latex: '\mathbb{T}'
     meaning: the circle group of the complex numbers of modulus 1
     volume: A3
+    local:
+      - scope: N8
+        meaning: the circle R/2piZ with the measure dtheta/2pi
   - latex: 'V_4'
     meaning: the Klein four-group
     concept: klein-four-group
@@ -4611,6 +4616,8 @@ symbols:
     local:
       - scope: A8
         meaning: the Fourier coefficient of a function f on G at a representation rho, the sum of f(g) rho(g), as \hat{f}(\rho)
+      - scope: N8
+        meaning: the n-th Fourier coefficient of f on the circle, as \hat f(n)
   - latex: '\mathbf{P}(.)'
     meaning: the projective space of a vector space V, the set of its subspaces of dimension 1
     concept: projective-space
@@ -4899,6 +4906,8 @@ symbols:
         meaning: the start error e_0 = (x_0 - abar)^2 of SGD on the mean example
       - scope: A8/09-young-tableaux
         meaning: the polytabloid e_t = kappa_t {t} of a tableau t, the signed sum of the tabloids of the column permutations of t
+      - scope: N8
+        meaning: the wave e^{i n theta} on the circle, as e_n
   - latex: '\operatorname{Res}(.)'
     meaning: the resultant of two polynomials f and g, as Res(f, g)
     concept: resultant
@@ -6638,6 +6647,8 @@ symbols:
     local:
       - scope: A8/08-symmetric-group
         meaning: the Young subgroup S_lambda of the permutations that keep each block of the partition lambda
+      - scope: N8
+        meaning: the partial sum of order N of the Fourier series of f, the sum of hat f(n) e^{i n theta} over |n| <= N, as S_N f
   - latex: '\lambda_{\max}'
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
@@ -7739,8 +7750,3 @@ symbols:
     meaning: the softmax function of a vector, with the entries e^{eta_k} divided by their sum
     concept: softmax-function
     volume: C5
-  # N8 Fourier Analysis, Chapter 1
-  - latex: 'S_N f'
-    meaning: the partial sum of order N of the Fourier series of f, the sum of hat f(n) e^{i n theta} over |n| <= N
-    concept: partial-sum-fourier
-    volume: N8
