@@ -27,11 +27,9 @@ So the resolvent has a complex derivative, with values in $B(X)$.
 We turn the operators into numbers. Fix $x \in X$ and a bounded functional $f \in X^*$, and put $g(z) = f(R(z) x)$ on the resolvent set. Write $z = s + i t$ with $s, t$ real. A function $h$ of $z$ satisfies the Cauchy-Riemann equations if $\partial h/\partial t = i \, \partial h/\partial s$.
 
 ::: lemma lem:sptr-cauchy-riemann (The resolvent satisfies the Cauchy-Riemann equations)
-Let $U$ be the resolvent set of $T$.
-
-1. The function $g(z) = f(R(z) x)$ has continuous partial derivatives on $U$, with
+1. The function $g(z) = f(R(z) x)$ has continuous partial derivatives on the resolvent set of $T$, with
 $$ \frac{\partial g}{\partial s} = - f \big( R(z)^2 x \big) , \qquad \frac{\partial g}{\partial t} = - i \, f \big( R(z)^2 x \big) = i \, \frac{\partial g}{\partial s} . $$
-2. Let $h$ have continuous partial derivatives on an open set $W$, with $\partial h/\partial t = i \, \partial h/\partial s$. Let $0 < r_1 < r_2$, and let $W$ contain the closed annulus $r_1 \le |z| \le r_2$. Then the means
+2. Let $h$ have continuous partial derivatives on an open set $\Omega$, with $\partial h/\partial t = i \, \partial h/\partial s$. Let $0 < r_1 < r_2$, and let $\Omega$ contain the closed annulus $r_1 \le |z| \le r_2$. Then the means
 $$ m(r) = \frac{1}{2 \pi} \int_0^{2\pi} h(r e^{i\theta}) \, d\theta $$
 are equal for $r = r_1$ and $r = r_2$.
 :::
@@ -41,10 +39,10 @@ For part 1, apply $f$ to @eq:sptr-resolvent-identity, at $z = w + \tau$ and at $
 $$ \frac{g(w + \tau) - g(w)}{\tau} = - f \big( R(w + \tau) R(w) x \big) , \qquad \frac{g(w + i \tau) - g(w)}{\tau} = - i \, f \big( R(w + i \tau) R(w) x \big) . $$
 By the continuity of $R$, these tend to $- f(R(w)^2 x)$ and to $- i f(R(w)^2 x)$. The partial derivatives are continuous, since $|f(R(z)^2 x) - f(R(w)^2 x)| \le \lVert f \rVert \lVert R(z)^2 - R(w)^2 \rVert \lVert x \rVert$.
 
-For part 2, the open set $W' = W \setminus \{0\}$ contains the annulus $A = \{ z : r_1 \le |z| \le r_2 \}$. Let $\varphi(z) = h(z)/z$ on $W'$. The function $1/z$ satisfies the Cauchy-Riemann equations, and the product rule gives $\partial_t \varphi = (\partial_t h)/z + h \, \partial_t (1/z) = i \, \partial_s \varphi$. Take the field $(P, Q) = (- i \varphi, \varphi)$ on $W'$. Its curl is
+For part 2, the open set $\Omega' = \Omega \setminus \{0\}$ contains the annulus $\Gamma = \{ z : r_1 \le |z| \le r_2 \}$. Let $\varphi(z) = h(z)/z$ on $\Omega'$. The function $1/z$ satisfies the Cauchy-Riemann equations, and the product rule gives $\partial_t \varphi = (\partial_t h)/z + h \, \partial_t (1/z) = i \, \partial_s \varphi$. Take the field $(P, Q) = (- i \varphi, \varphi)$ on $\Omega'$. Its curl is
 $$ \frac{\partial Q}{\partial s} - \frac{\partial P}{\partial t} = \partial_s \varphi + i \, \partial_t \varphi = \partial_s \varphi - \partial_s \varphi = 0 . $$
 On the circle $C_r$ run counterclockwise, $z = r e^{i\theta}$, $ds = - r \sin\theta \, d\theta$ and $dt = r \cos\theta \, d\theta$. So $P \, ds + Q \, dt = - i \varphi (ds + i \, dt) = - i \varphi \cdot i z \, d\theta = h \, d\theta$. Apply Green's theorem (@thm:green-general) to the real and the imaginary parts of the field, on the annulus, as in @eq:green-annulus:
-$$ 2 \pi \, m(r_2) - 2 \pi \, m(r_1) = \int_{C_{r_2}} P \, ds + Q \, dt - \int_{C_{r_1}} P \, ds + Q \, dt = \iint_A 0 \, dA = 0 . $$
+$$ 2 \pi \, m(r_2) - 2 \pi \, m(r_1) = \int_{C_{r_2}} P \, ds + Q \, dt - \int_{C_{r_1}} P \, ds + Q \, dt = \iint_\Gamma 0 \, dA = 0 . $$
 :::
 
 The mean $m(r)$ is the average of $h$ over the circle with respect to the angle $\theta$. It is not the contour integral $\int h \, dz$ of N5, but part 2 plays the same part for means as Cauchy's theorem on an annulus plays for contour integrals. @fig:sptr-circles shows the circles for a matrix.

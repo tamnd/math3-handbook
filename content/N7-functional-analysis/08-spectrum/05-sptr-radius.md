@@ -35,13 +35,13 @@ $$ r(T) = \lim_{n \to \infty} \lVert T^n \rVert^{1/n} = \inf_{n \ge 1} \lVert T^
 ::: proof
 By the remark above, $r(T) \le \lVert T^n \rVert^{1/n}$ for each $n \ge 1$. So $r(T) \le \inf_n \lVert T^n \rVert^{1/n} \le \liminf_n \lVert T^n \rVert^{1/n}$. It remains to show that $\limsup_n \lVert T^n \rVert^{1/n} \le \rho$ for each $\rho > r(T)$.
 
-Fix $x \in X$, $f \in X^*$ and $n \ge 0$. The resolvent set contains the open set $W = \{ z : |z| > r(T) \}$. On $W$ let $h(z) = z^{n+1} f(R(z) x)$. By @lem:sptr-cauchy-riemann and the product rule, $h$ satisfies the Cauchy-Riemann equations on $W$. Let $r > \lVert T \rVert$ and $r > \rho$. For $|z| = r$, @eq:sptr-neumann gives the series
+Fix $x \in X$, $f \in X^*$ and $n \ge 0$. The resolvent set contains the open set $\Omega = \{ z : |z| > r(T) \}$. On $\Omega$ let $h(z) = z^{n+1} f(R(z) x)$. By @lem:sptr-cauchy-riemann and the product rule, $h$ satisfies the Cauchy-Riemann equations on $\Omega$. Let $r > \lVert T \rVert$ and $r > \rho$. For $|z| = r$, @eq:sptr-neumann gives the series
 $$ h(z) = \sum_{k=0}^{\infty} f(T^k x) \, z^{n-k} , $$
 which converges uniformly on the circle, since $|f(T^k x)| \le \lVert f \rVert \lVert T \rVert^k \lVert x \rVert$. The mean of $z^{n-k}$ on the circle is $1$ for $k = n$ and $0$ for $k \ne n$. So the mean of $h$ on the circle of radius $r$ is $f(T^n x)$.
 
 By part 2 of @lem:sptr-cauchy-riemann, the mean of $h$ on the circle of radius $\rho$ is also $f(T^n x)$. The resolvent is continuous on this circle, so $C_\rho = \max_{|z| = \rho} \lVert R(z) \rVert$ is finite. Thus
 $$ |f(T^n x)| \le \rho^{n+1} \max_{|z| = \rho} |f(R(z) x)| \le C_\rho \, \rho^{n+1} \lVert f \rVert \lVert x \rVert . $$
-Take the largest value over the $f$ with $\lVert f \rVert \le 1$. By the complex form of @cor:hahn-separates-points it is $\lVert T^n x \rVert$, so $\lVert T^n \rVert \le C_\rho \rho^{n+1}$. Then $\lVert T^n \rVert^{1/n} \le (C_\rho \rho)^{1/n} \rho \to \rho$.
+Take the largest value over the $f$ with $\lVert f \rVert \le 1$. By the complex form of @cor:hahn-separates-points (@exr:hahn-complex-real) it is $\lVert T^n x \rVert$, so $\lVert T^n \rVert \le C_\rho \rho^{n+1}$. Then $\lVert T^n \rVert^{1/n} \le (C_\rho \rho)^{1/n} \rho \to \rho$.
 :::
 
 This is the **spectral radius formula** of Gelfand. For a matrix it is @thm:man-gelfand, and this keeps the promise of A2, Section 14.6.
@@ -83,7 +83,7 @@ for n := 1; n <= nmax; n++ {
 }
 ```
 
-For $A = \begin{pmatrix} 1/2 & 1 \\ 0 & 1/2 \end{pmatrix}$ the spectral radius is $\frac12$. The estimates are $e_{10} \approx 0.675$, $e_{100} \approx 0.527$ and $e_{400} \approx 0.509$. They decrease slowly, since $A^n$ has the entry $n \, 2^{1-n}$ above the diagonal, and $n^{1/n} \to 1$ slowly.
+For $A = \begin{pmatrix} 1/2 & 1 \\ 0 & 1/2 \end{pmatrix}$ the spectral radius is $\frac12$. The estimates are $e_{10} \approx 0.675$, $e_{100} \approx 0.527$ and $e_{400} \approx 0.508$. They decrease slowly, since $A^n$ has the entry $n \, 2^{1-n}$ above the diagonal, and $n^{1/n} \to 1$ slowly.
 
 ::: check chk:sptr-radius
 1. Find $\sigma(T^2 + T)$ for the right shift $T = S$, and for $T = M$.

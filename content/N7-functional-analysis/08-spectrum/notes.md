@@ -8,7 +8,7 @@ Hilbert studied quadratic forms in infinitely many variables in 1906, in the fou
 
 Toeplitz defined the numerical range of a matrix in 1918 and proved that its boundary is convex [@toeplitz1918]. Hausdorff completed the proof that the numerical range is convex in 1919 [@hausdorff1919]. Von Neumann gave the axioms of an abstract Hilbert space in 1930, and built the spectral theory of self-adjoint operators on it, unbounded ones included [@vonneumann1930].
 
-Gelfand proved in 1941 that the spectrum of each element of a complex normed ring is not empty, and that the spectral radius is the limit of $\lVert a^n \rVert^{1/n}$ [@gelfand1941]. Beurling described the invariant subspaces of the shift on the Hardy space in 1949 [@beurling1949].
+Gelfand proved in 1941 that the spectrum of each element of a complex normed ring is not empty, and that the spectral radius is the limit of $\lVert a^n \rVert^{1/n}$ [@gelfand1941]. Rickart gave an elementary proof in 1958 that the spectrum is not empty, with no complex function theory [@rickart1958]. Beurling described the invariant subspaces of the shift on the Hardy space in 1949 [@beurling1949].
 
 ## Where it goes
 

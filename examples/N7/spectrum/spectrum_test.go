@@ -35,6 +35,15 @@ func TestRadiusEstimates(t *testing.T) {
 	for _, n := range []int{10, 100, 400} {
 		t.Logf("n = %d: %.5f", n, e[n-1])
 	}
+	// A^n is 2^{-n} times the matrix with the rows (1, 2n) and (0, 1),
+	// whose largest singular value is n + sqrt(n^2 + 1).
+	for n := 1; n <= 400; n++ {
+		m := float64(n)
+		want := 0.5 * math.Pow(m+math.Sqrt(m*m+1), 1/m)
+		if math.Abs(e[n-1]-want) > 1e-9 {
+			t.Errorf("estimate %v at n = %d, want %v", e[n-1], n, want)
+		}
+	}
 	if math.Abs(e[399]-0.5) > 0.01 {
 		t.Errorf("estimate %v at n = 400, want near 1/2", e[399])
 	}

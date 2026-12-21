@@ -22,7 +22,7 @@ The norm in the figure is the operator norm for the Euclidean norm on $\mathbb{C
 1. given a complex $n \times n$ matrix $A$ and points $z_1, \dots, z_m$
 2. for $k = 1, \dots, m$: invert $z_k - A$ by Gauss-Jordan elimination with partial pivoting
 3. if a pivot has modulus below $10^{-14}$, return $r_k = \infty$
-4. otherwise return $r_k = \lVert (z_k - A)^{-1} \rVert$, the largest singular value, from the power method on $B^* B$ with $B = (z_k - A)^{-1}$
+4. otherwise return $r_k = \lVert (z_k - A)^{-1} \rVert$, the largest singular value, from the power method on $B^* B$, where $B$ is $(z_k - A)^{-1}$ divided by its largest entry modulus, which is multiplied back at the end
 :::
 
 ```go file=examples/N7/spectrum/spectrum.go region=resolvent

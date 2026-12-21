@@ -14,7 +14,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $T^*$ | the Hilbert space adjoint of $T$ | @sec:sptr-adjoint |
+| $T^{*}$ | the Hilbert space adjoint of $T$ | @sec:sptr-adjoint |
 | $T'$ | the Banach space adjoint, the dual map of $T$ | @sec:sptr-adjoint |
 | $\sigma(T)$ | the spectrum of $T$ | @sec:sptr-spectrum |
 | $R(z)$ | the resolvent $(z - T)^{-1}$ | @sec:sptr-spectrum |

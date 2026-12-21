@@ -51,7 +51,7 @@ Let $m$ be the order of $h$ at $0$, and let $a_1, a_2, \dots$ be the other zeros
 
 The quotient $h/B_N$ has removable singularities at the zeros of $B_N$, by @prop:cif-factor. The finite product $B_N$ is continuous on $\overline{\mathbb{D}}$ and has modulus $1$ on the circle. So $\delta_r = \min_{|z| = r} |B_N(z)| \to 1$ as $r \to 1$. For $r$ close to $1$, on the circle $|z| = r$ we have $|h/B_N| \le c/\delta_r$, and by the maximum modulus principle (@cor:cif-maximum-boundary) the same bound holds on the disc $|z| \le r$. Let $r \to 1$. Then $|h/B_N| \le c$ on $\mathbb{D}$.
 
-Let $N \to \infty$. Off the zeros of $B$, $h/B_N \to h/B$, so $|h/B| \le c$ there. Near a zero $a$ of order $k$, @prop:cif-factor writes $h = (z - a)^k h_1$ and $B = (z - a)^k B_1$ with $h_1(a) \ne 0$ and $B_1(a) \ne 0$. So $u = h/B$ extends to a holomorphic function on $\mathbb{D}$ with no zeros, and $|u| \le c$ by continuity. Finally, $|h| = |B| |u| \le |u|$, since $|B| < 1$. So $\sup |u| \ge c$.
+Let $N \to \infty$. Off the zeros of $B$, $h/B_N \to h/B$, so $|h/B| \le c$ there. Near a zero $a$ of order $k$, @prop:cif-factor writes $h = (z - a)^k h_1$ and $B = (z - a)^k B_1$ with $h_1(a) \ne 0$ and $B_1(a) \ne 0$. So $u = h/B$ extends to a holomorphic function on $\mathbb{D}$ with no zeros, and $|u| \le c$ by continuity. Finally, $|h| = |B| |u| \le |u|$, since $|B| \le 1$ on $\mathbb{D}$, with $B = 1$ when $h$ has no zeros. So $\sup |u| \ge c$.
 :::
 
 This keeps the promise of N5, Section 11.8: the Blaschke product carries the zeros of $h$, and the factor $u$ has no zeros and the same bound. For an inner function $u$ of @thm:sptr-beurling, the factor $u/B$ is bounded and has no zeros.

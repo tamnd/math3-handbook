@@ -23,12 +23,12 @@ with the foci $i$ and $1$. The entry $2$ above the diagonal is the length of the
 The numerical range of the upper triangular matrix $A$ with the diagonal $i$, $1$ and the entry $2$ above it: a filled ellipse with the foci $i$ and $1$ (dots) and the minor axis $2$. The boundary points (small circles) come from @alg:sptr-numerical-range with $24$ angles.
 :::
 
-The boundary of $W(A)$ comes from Hermitian matrices. For an angle $t$, let $H_t = \frac12 (e^{-it} A + e^{it} A^*)$, which is self-adjoint. Then $\operatorname{Re} (e^{-it} \langle x, A x \rangle) = \langle x, H_t x \rangle$. By the [[rayleigh-quotient|Rayleigh quotient]] of A1, the largest value of $\langle x, H_t x \rangle$ on unit vectors is the largest eigenvalue $\lambda_t$ of $H_t$, attained at an eigenvector $x_t$. So $W(A)$ lies in the half-plane $\operatorname{Re} (e^{-it} w) \le \lambda_t$, and the point $\langle x_t, A x_t \rangle$ lies on its edge.
+The boundary of $W(A)$ comes from Hermitian matrices. For an angle $t$, let $G_t = \frac12 (e^{-it} A + e^{it} A^*)$, which is self-adjoint. Then $\operatorname{Re} (e^{-it} \langle x, A x \rangle) = \langle x, G_t x \rangle$. By the [[rayleigh-quotient|Rayleigh quotient]] of A1, the largest value of $\langle x, G_t x \rangle$ on unit vectors is the largest eigenvalue $\mu_t$ of $G_t$, attained at an eigenvector $x_t$. So $W(A)$ lies in the half-plane $\operatorname{Re} (e^{-it} w) \le \mu_t$, and the point $\langle x_t, A x_t \rangle$ lies on its edge.
 
 ::: algorithm alg:sptr-numerical-range (The boundary of the numerical range)
 1. given a complex $n \times n$ matrix $A$ and a number $m$ of angles
-2. for $k = 0, \dots, m - 1$: set $t = 2 \pi k/m$ and $H_t = \frac12 (e^{-it} A + e^{it} A^*)$
-3. find a unit eigenvector $x$ of the largest eigenvalue of $H_t$, by the power method on $H_t + c I$, where $c$ is the Frobenius norm of $H_t$
+2. for $k = 0, \dots, m - 1$: set $t = 2 \pi k/m$ and $G_t = \frac12 (e^{-it} A + e^{it} A^*)$
+3. find a unit eigenvector $x$ of the largest eigenvalue of $G_t$, by the power method on $G_t + c I$, where $c$ is the Frobenius norm of $G_t$
 4. return $p_k = \langle x, A x \rangle$
 :::
 
@@ -42,7 +42,7 @@ for k := 0; k < m; k++ {
 }
 ```
 
-The shift $c I$ makes all eigenvalues of $H_t + c I$ at least $0$, so the power method finds the largest one. For the Jordan block with the rows $(0, 1)$ and $(0, 0)$, the points $p_k$ have the modulus $\frac12$ up to rounding.
+The shift $c I$ makes all eigenvalues of $G_t + c I$ at least $0$, so the power method finds the largest one. For the Jordan block with the rows $(0, 1)$ and $(0, 0)$, the points $p_k$ have the modulus $\frac12$ up to rounding.
 
 ## Self-adjoint operators
 

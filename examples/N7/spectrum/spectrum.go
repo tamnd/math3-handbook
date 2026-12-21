@@ -97,6 +97,10 @@ func start(n int) []complex128 {
 // eigenvalues are at least 0, and returns a unit vector for the largest one.
 func topVector(h Matrix, c float64) []complex128 {
 	x := start(len(h))
+	r0 := length(x)
+	for i := range x {
+		x[i] /= complex(r0, 0)
+	}
 	prev := -1.0
 	for it := 0; it < 5000; it++ {
 		y := apply(h, x)
@@ -119,11 +123,26 @@ func topVector(h Matrix, c float64) []complex128 {
 	return x
 }
 
-// Norm returns the largest singular value of a.
+// Norm returns the largest singular value of a. It first divides a by its
+// largest entry modulus m, so that the entries of b* b do not underflow.
 func Norm(a Matrix) float64 {
-	h := Mul(Adjoint(a), a)
-	x := topVector(h, 0)
-	return length(apply(a, x))
+	m := 0.0
+	for _, row := range a {
+		for _, v := range row {
+			m = math.Max(m, cmplx.Abs(v))
+		}
+	}
+	if m == 0 {
+		return 0
+	}
+	b := zeros(len(a))
+	for i, row := range a {
+		for j, v := range row {
+			b[i][j] = v / complex(m, 0)
+		}
+	}
+	x := topVector(Mul(Adjoint(b), b), 0)
+	return m * length(apply(b, x))
 }
 
 // Inverse returns the inverse of a, and false if a is singular.

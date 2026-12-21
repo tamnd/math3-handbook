@@ -48,8 +48,8 @@ title: Solutions
 
 ::: solution exr:sptr-integral-adjoint
 1. The function $\overline{g(x)} k(x, y) f(y)$ is integrable on $[0, 1]^2$, since $|k|$ is bounded and $\lVert g \rVert_1 \lVert f \rVert_1 \le \lVert g \rVert \lVert f \rVert$. By Fubini's theorem,
-$$ \langle g, K f \rangle = \int_0^1 \overline{ \Big( \int_0^1 \overline{k(x, y)} \, g(x) \, dx \Big) } f(y) \, dy . $$
-So $(K^* g)(y) = \int_0^1 \overline{k(x, y)} \, g(x) \, dx$, the integral operator with the kernel $(y, x) \mapsto \overline{k(x, y)}$. Renaming the variables, the kernel of $K^*$ at $(x, y)$ is $\overline{k(y, x)}$.
+$$ \langle g, T_k f \rangle = \int_0^1 \overline{ \Big( \int_0^1 \overline{k(x, y)} \, g(x) \, dx \Big) } f(y) \, dy . $$
+So $(T_k^* g)(y) = \int_0^1 \overline{k(x, y)} \, g(x) \, dx$, the integral operator with the kernel $(y, x) \mapsto \overline{k(x, y)}$. Renaming the variables, the kernel of $T_k^*$ at $(x, y)$ is $\overline{k(y, x)}$.
 2. By @ex:sptr-volterra-adjoint, $(V f)(x) + (V^* f)(x) = \int_0^x f + \int_x^1 f = \int_0^1 f = \langle 1, f \rangle$.
 3. $\langle f, (V + V^*) f \rangle = \langle f, \langle 1, f \rangle 1 \rangle = \langle 1, f \rangle \langle f, 1 \rangle = |\langle 1, f \rangle|^2$. Also $\langle f, V^* f \rangle = \langle V f, f \rangle$, the conjugate of $\langle f, V f \rangle$. So the left side is $2 \operatorname{Re} \langle f, V f \rangle$, and $\operatorname{Re} w \ge 0$ for each $w \in W(V)$.
 :::
@@ -62,7 +62,7 @@ So $(K^* g)(y) = \int_0^1 \overline{k(x, y)} \, g(x) \, dx$, the integral operat
 
 ::: solution exr:sptr-isometry
 1. By the polarization identity of A2, $\langle T x, T y \rangle$ is a combination of the numbers $\lVert T (x + i^k y) \rVert^2 = \lVert x + i^k y \rVert^2$, $k = 0, 1, 2, 3$. So $\langle T x, T y \rangle = \langle x, y \rangle$, that is, $\langle x, T^* T y \rangle = \langle x, y \rangle$ for all $x$, and $T^* T = I$.
-2. Let $P = T T^*$. Then $P^* = P$ and $P^2 = T (T^* T) T^* = P$. So $\langle P z, y - P y \rangle = \langle z, P y - P^2 y \rangle = 0$, and $P$ is the orthogonal projection onto its range. The range lies in $T(H)$, and $P T x = T (T^* T) x = T x$, so it is $T(H)$. This set is closed, since $T$ keeps distances and $H$ is complete.
+2. Let $P = T T^*$. Then $P^* = P$ and $P^2 = T (T^* T) T^* = P$. So $\langle P u, y - P y \rangle = \langle u, P y - P^2 y \rangle = 0$, and $P$ is the orthogonal projection onto its range. The range lies in $T(H)$, and $P T x = T (T^* T) x = T x$, so it is $T(H)$. This set is closed, since $T$ keeps distances and $H$ is complete.
 3. A unitary $T$ is onto. Conversely, if $T(H) = H$, then $T T^* = I$ by part 2, and $T^* T = I$ by part 1.
 4. $S^* S = I$, so $\sigma(S^* S) = \{1\}$. $S S^*$ is the projection onto $\{ x : x_1 = 0 \}$, which is neither $\{0\}$ nor $\ell^2$. By the first check of Section 8.3, $\sigma(S S^*) = \{0, 1\}$.
 :::
@@ -76,7 +76,7 @@ So $(K^* g)(y) = \int_0^1 \overline{k(x, y)} \, g(x) \, dx$, the integral operat
 ::: solution exr:sptr-dual-spectrum
 Let $A = z - T$, so $A' = z - T'$. If $A$ has the bounded inverse $B$, then $B' A' = (A B)' = I$ and $A' B' = (B A)' = I$, so $z \notin \sigma(T')$.
 
-Conversely, let $A'$ have a bounded inverse. For $x \in X$ with $x \ne 0$, part 2 of @thm:hahn-norming gives $h \in X^*$ with $\lVert h \rVert = 1$ and $h(x) = \lVert x \rVert$. Let $g = (A')^{-1} h$. Then $\lVert x \rVert = g(A x) \le \lVert (A')^{-1} \rVert \lVert A x \rVert$. So $A$ is bounded below, and its range is closed by @thm:bop-closed-range. If the range $M$ were not all of $X$, take $x_0 \notin M$. Since $M$ is closed, $\operatorname{dist}(x_0, M) > 0$, and @prop:hahn-distance gives $g \in M^0$ with $g(x_0) > 0$. Then $A' g = g \circ A = 0$, against the injectivity of $A'$. So $A$ is onto, and its inverse is bounded by @thm:bop-closed-range. Thus $z \notin \sigma(T)$.
+Conversely, let $A'$ have a bounded inverse. For $x \in X$ with $x \ne 0$, part 2 of @thm:hahn-norming, in its complex form (@exr:hahn-complex-real), gives $h \in X^*$ with $\lVert h \rVert = 1$ and $h(x) = \lVert x \rVert$. Let $g = (A')^{-1} h$. Then $\lVert x \rVert = g(A x) \le \lVert (A')^{-1} \rVert \lVert A x \rVert$. So $A$ is bounded below, and its range is closed by @thm:bop-closed-range. If the range $N$ were not all of $X$, take $x_0 \notin N$. Since $N$ is closed, $\operatorname{dist}(x_0, N) > 0$, and the complex form of @prop:hahn-distance (@exr:hahn-complex-real) gives $g \in N^0$ with $g(x_0) \ne 0$. Then $A' g = g \circ A = 0$, against the injectivity of $A'$. So $A$ is onto, and its inverse is bounded by @thm:bop-closed-range. Thus $z \notin \sigma(T)$.
 :::
 
 ::: solution exr:sptr-multiplication-continuous
@@ -86,40 +86,47 @@ Conversely, let $A'$ have a bounded inverse. For $x \in X$ with $x \ne 0$, part 
 :::
 
 ::: solution exr:sptr-weighted-shift
-For $n \ge 1$, $W^n e_j = c_j e_{j+n}$ with $c_j = a_j a_{j+1} \cdots a_{j+n-1}$. Distinct $j$ go to distinct unit vectors, so $\lVert W^n x \rVert^2 = \sum_j c_j^2 |x_j|^2$, and $\lVert W^n \rVert = \sup_j c_j$.
+For $n \ge 1$, $Z^n e_j = c_j e_{j+n}$ with $c_j = a_j a_{j+1} \cdots a_{j+n-1}$. Distinct $j$ go to distinct unit vectors, so $\lVert Z^n x \rVert^2 = \sum_j c_j^2 |x_j|^2$, and $\lVert Z^n \rVert = \sup_j c_j$.
 
-1. Here $c_j = 1/(j (j+1) \cdots (j + n - 1)) \le 1/n!$, with equality at $j = 1$. So $\lVert W^n \rVert = 1/n!$, and $r(W) = \lim (1/n!)^{1/n} = 0$ by @thm:sptr-gelfand. With @thm:sptr-nonempty, $\sigma(W) = \{0\}$. If $W x = 0$, then $x_k / k = 0$ for all $k$, so $0$ is not an eigenvalue. Since $\sigma(W) = \{0\}$, $W$ has no eigenvalues. The range lies in $\{ y : y_1 = 0 \}$, which is not dense, so $0 \in \sigma_r(W)$.
-2. Among $n$ consecutive weights $2, 1, 2, 1, \ldots$ there are $\lceil n/2 \rceil$ twos when the first one is a $2$, and $\lfloor n/2 \rfloor$ otherwise. So $\lVert W^n \rVert = 2^{\lceil n/2 \rceil}$, and $r(W) = \lim 2^{\lceil n/2 \rceil / n} = \sqrt2$.
+1. Here $c_j = 1/(j (j+1) \cdots (j + n - 1)) \le 1/n!$, with equality at $j = 1$. So $\lVert Z^n \rVert = 1/n!$, and $r(Z) = \lim (1/n!)^{1/n} = 0$ by @thm:sptr-gelfand. With @thm:sptr-nonempty, $\sigma(Z) = \{0\}$. If $Z x = 0$, then $x_k / k = 0$ for all $k$, so $0$ is not an eigenvalue. Since $\sigma(Z) = \{0\}$, $Z$ has no eigenvalues. The range lies in $\{ y : y_1 = 0 \}$, which is not dense, so $0 \in \sigma_r(Z)$.
+2. Among $n$ consecutive weights $2, 1, 2, 1, \ldots$ there are $\lceil n/2 \rceil$ twos when the first one is a $2$, and $\lfloor n/2 \rfloor$ otherwise. So $\lVert Z^n \rVert = 2^{\lceil n/2 \rceil}$, and $r(Z) = \lim 2^{\lceil n/2 \rceil / n} = \sqrt2$.
+:::
+
+::: solution exr:sptr-bilateral-shift
+1. $\lVert U x \rVert^2 = \sum_k |x_{k-1}|^2 = \lVert x \rVert^2$, and the shift $(L x)_k = x_{k+1}$ satisfies $U L = L U = I$. So $U$ is a bijection that keeps the norm. For all $x$ and $y$, $\langle y, U x \rangle = \sum_k \overline{y_k} \, x_{k-1} = \sum_k \overline{y_{k+1}} \, x_k = \langle L y, x \rangle$. So $U^* = L = U^{-1}$, and $U$ is unitary.
+2. Since $\lVert U \rVert = 1$, @thm:sptr-closed-bounded puts $\sigma(U)$ in the closed unit disc. Let $|z| < 1$. Then $- U (I - z U^*) = z U U^* - U = z - U$. Since $\lVert z U^* \rVert = |z| < 1$, the factor $I - z U^*$ is invertible by @prop:cmap-neumann, and $U$ is invertible. So $z \notin \sigma(U)$.
+3. Let $U x = z x$. Then $x_{k-1} = z x_k$ for all $k$. If $z = 0$, then $x = 0$. Otherwise $x_k = z^{-k} x_0$, so $|x_k| = |z|^{-k} |x_0|$. These moduli do not tend to $0$ as $k \to \infty$ or as $k \to -\infty$, unless $x_0 = 0$. So $x = 0$.
+4. $((z - U) x)_k = z x_k - x_{k-1}$. For $2 \le k \le n$ this is $(z^{1-k} - z^{1-k})/\sqrt{n} = 0$. At $k = 1$ it is $1/\sqrt{n}$, at $k = n + 1$ it is $- z^{-n}/\sqrt{n}$, and it is $0$ elsewhere. So $\lVert (z - U) x \rVert = \sqrt{2/n}$, while $\lVert x \rVert = 1$. Thus each $z$ on the circle is an approximate eigenvalue, and $\sigma(U)$ is the circle by part 2. A unitary operator is normal, so $U$ has no residual spectrum by @thm:sptr-normal-radius. With part 3, $\sigma(U) = \sigma_c(U)$. The right shift $S$ on $\ell^2$ has the whole closed disc as its spectrum, and the open disc is its residual spectrum. On $\ell^2(\mathbb{Z})$ the shift is onto, and the open disc leaves the spectrum.
 :::
 
 ::: solution exr:sptr-jordan-three
-1. Let $U = \operatorname{diag}(1, e^{it}, e^{2it})$. The only entries of $U^* J U$ that are not $0$ are $e^{-i(j-1)t} \, e^{ijt} = e^{it}$ at the places $(j, j+1)$, so $U^* J U = e^{it} J$. Since $\langle x, U^* J U x \rangle = \langle U x, J U x \rangle$ and $U$ maps the unit sphere onto itself, $W(e^{it} J) = W(J)$, that is, $e^{it} W(J) = W(J)$. The set $W(J)$ is compact, as the continuous image of the unit sphere, it is convex by @exr:cip-numerical-range, and it contains $0 = \langle e_1, J e_1 \rangle$. Let $R$ be its largest modulus. Then it contains the circle of radius $R$, and each point of the disc of radius $R$ lies on a chord of that circle. So $W(J)$ is the closed disc of radius $R$.
-2. By rotation, $R$ is the largest value of $\operatorname{Re} \langle x, J x \rangle = \langle x, \frac12 (J + J^*) x \rangle$ on unit vectors, which is the largest eigenvalue of $H = \frac12 (J + J^*)$ by the Rayleigh quotient. The matrix $H$ has $\frac12$ next to the diagonal and $0$ elsewhere, and $\det(\lambda - H) = \lambda^3 - \frac12 \lambda$. So $R = 1/\sqrt2 = \frac{\sqrt2}{2}$.
+1. Let $D = \operatorname{diag}(1, e^{it}, e^{2it})$. The only entries of $D^* J D$ that are not $0$ are $e^{-i(j-1)t} \, e^{ijt} = e^{it}$ at the places $(j, j+1)$, so $D^* J D = e^{it} J$. Since $\langle x, D^* J D x \rangle = \langle D x, J D x \rangle$ and $D$ maps the unit sphere onto itself, $W(e^{it} J) = W(J)$, that is, $e^{it} W(J) = W(J)$. The set $W(J)$ is compact, as the continuous image of the unit sphere, it is convex by @exr:cip-numerical-range, and it contains $0 = \langle e_1, J e_1 \rangle$. Let $s$ be its largest modulus. Then it contains the circle of radius $s$, and each point of the disc of radius $s$ lies on a chord of that circle. So $W(J)$ is the closed disc of radius $s$.
+2. By rotation, $s$ is the largest value of $\operatorname{Re} \langle x, J x \rangle = \langle x, \frac12 (J + J^*) x \rangle$ on unit vectors, which is the largest eigenvalue of $G = \frac12 (J + J^*)$ by the Rayleigh quotient. The matrix $G$ has $\frac12$ next to the diagonal and $0$ elsewhere, and $\det(\lambda - G) = \lambda^3 - \frac12 \lambda$. So $s = 1/\sqrt2 = \frac{\sqrt2}{2}$.
 :::
 
 ::: solution exr:sptr-products
-1. Since $(1 - A B) C = 1$, $C - A B C = 1$, and
-$$ (1 - B A)(1 + B C A) = 1 - B A + B (C - A B C) A = 1 - B A + B A = 1 . $$
-In the same way $C (1 - A B) = 1$ gives $(1 + B C A)(1 - B A) = 1 - B A + B (C - C A B) A = 1$.
-2. For $z \ne 0$, $z - A B = z \big( 1 - (A/z) B \big)$ and $z - B A = z \big( 1 - B (A/z) \big)$. By part 1, applied to $A/z$ and $B$ and also to $B$ and $A/z$, one has a bounded inverse exactly when the other has. So the two spectra agree off $0$.
-3. Suppose $A B - B A = I$. Then $z - A B = (z - 1) - B A$, so $\sigma(A B) = K + 1$ with $K = \sigma(B A)$. By part 2, $K \cup \{0\} = (K + 1) \cup \{0\}$, and $K$ is compact and not empty by @thm:sptr-nonempty. Let $z \in K$ have the greatest real part $s$. Then $z + 1 \in K \cup \{0\}$, and $z + 1 \notin K$, so $z + 1 = 0$ and $s = -1$. Now let $w \in K$ have the least real part $q \le -1$. Then $w \ne 0$, so $w = v + 1$ with $v \in K$, and $\operatorname{Re} v = q - 1 < q$. This contradicts the choice of $w$.
+1. Since $(I - A C) E = I$, $E - A C E = I$, and
+$$ (I - C A)(I + C E A) = I - C A + C (E - A C E) A = I - C A + C A = I . $$
+In the same way $E (I - A C) = I$ gives $(I + C E A)(I - C A) = I - C A + C (E - E A C) A = I$.
+2. For $z \ne 0$, $z - A C = z \big( I - (A/z) C \big)$ and $z - C A = z \big( I - C (A/z) \big)$. By part 1, applied to $A/z$ and $C$ and also to $C$ and $A/z$, one has a bounded inverse exactly when the other has. So the two spectra agree off $0$.
+3. Suppose $A C - C A = I$. Then $z - A C = (z - 1) - C A$, so $\sigma(A C) = \Lambda + 1$ with $\Lambda = \sigma(C A)$. By part 2, $\Lambda \cup \{0\} = (\Lambda + 1) \cup \{0\}$, and $\Lambda$ is compact and not empty by @thm:sptr-nonempty. Let $z \in \Lambda$ have the greatest real part $s$. Then $z + 1 \in \Lambda \cup \{0\}$, and $z + 1 \notin \Lambda$, so $z + 1 = 0$ and $s = -1$. Now let $w \in \Lambda$ have the least real part $q \le -1$. Then $w \ne 0$, so $w = v + 1$ with $v \in \Lambda$, and $\operatorname{Re} v = q - 1 < q$. This contradicts the choice of $w$.
 :::
 
 ::: solution exr:sptr-radius-rules
-1. $(A B)^n = A (B A)^{n-1} B$, so $\lVert (A B)^n \rVert^{1/n} \le (\lVert A \rVert \lVert B \rVert)^{1/n} \big( \lVert (B A)^{n-1} \rVert^{1/(n-1)} \big)^{(n-1)/n}$. If $A = 0$ or $B = 0$, both radii are $0$. Otherwise the right side tends to $r(B A)$, so $r(A B) \le r(B A)$, and the other inequality follows by symmetry.
-2. Since $A B = B A$, $(A B)^n = A^n B^n$, and $\lVert (A B)^n \rVert^{1/n} \le \lVert A^n \rVert^{1/n} \lVert B^n \rVert^{1/n} \to r(A) r(B)$. For the sum, let $a > r(A)$ and $b > r(B)$. By @thm:sptr-gelfand there is $C$ with $\lVert A^k \rVert \le C a^k$ and $\lVert B^k \rVert \le C b^k$ for all $k \ge 0$. The binomial theorem holds for commuting operators, so
-$$ \lVert (A + B)^n \rVert \le \sum_{k=0}^{n} \binom{n}{k} \lVert A^k \rVert \lVert B^{n-k} \rVert \le C^2 (a + b)^n . $$
-So $r(A + B) \le a + b$, and $r(A + B) \le r(A) + r(B)$.
-3. $A = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$ and $B = \begin{pmatrix} 0 & 0 \\ 1 & 0 \end{pmatrix}$ have $A^2 = B^2 = 0$, so $r(A) = r(B) = 0$. The sum has the eigenvalues $\pm 1$, and $A B = \begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}$, so $r(A + B) = r(A B) = 1$.
+1. $(A C)^n = A (C A)^{n-1} C$, so $\lVert (A C)^n \rVert^{1/n} \le (\lVert A \rVert \lVert C \rVert)^{1/n} \big( \lVert (C A)^{n-1} \rVert^{1/(n-1)} \big)^{(n-1)/n}$. If $A = 0$ or $C = 0$, both radii are $0$. Otherwise the right side tends to $r(C A)$, so $r(A C) \le r(C A)$, and the other inequality follows by symmetry.
+2. Since $A C = C A$, $(A C)^n = A^n C^n$, and $\lVert (A C)^n \rVert^{1/n} \le \lVert A^n \rVert^{1/n} \lVert C^n \rVert^{1/n} \to r(A) r(C)$. For the sum, let $a > r(A)$ and $c > r(C)$. By @thm:sptr-gelfand there is $m$ with $\lVert A^k \rVert \le m a^k$ and $\lVert C^k \rVert \le m c^k$ for all $k \ge 0$. The binomial theorem holds for commuting operators, so
+$$ \lVert (A + C)^n \rVert \le \sum_{k=0}^{n} \binom{n}{k} \lVert A^k \rVert \lVert C^{n-k} \rVert \le m^2 (a + c)^n . $$
+So $r(A + C) \le a + c$, and $r(A + C) \le r(A) + r(C)$.
+3. $A = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$ and $C = \begin{pmatrix} 0 & 0 \\ 1 & 0 \end{pmatrix}$ have $A^2 = C^2 = 0$, so $r(A) = r(C) = 0$. The sum has the eigenvalues $\pm 1$, and $A C = \begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}$, so $r(A + C) = r(A C) = 1$.
 :::
 
 ::: solution exr:sptr-self-adjoint
 1. $\langle x, (z - T) x \rangle = z \lVert x \rVert^2 - \langle x, T x \rangle$, and $\langle x, T x \rangle$ is real. So the imaginary part is $t \lVert x \rVert^2$, and by the Cauchy-Schwarz inequality $|t| \lVert x \rVert^2 \le \lVert x \rVert \lVert (z - T) x \rVert$.
 2. For a unit vector $x$, $c = \langle x, T x \rangle \in [a, b]$, and $\lVert (z - T) x \rVert \ge |\langle x, (z - T) x \rangle| = |z - c| \ge \operatorname{dist}(z, [a, b])$. Scale to all $x$.
 3. Let $d = \operatorname{dist}(z, [a, b]) > 0$. By part 2, $z - T$ is one to one, and its range is closed by @thm:bop-closed-range. Its adjoint is $\overline{z} - T$, and $\operatorname{dist}(\overline{z}, [a, b]) = d$, so the adjoint is one to one, and the range of $z - T$ is dense by @prop:sptr-kernel-range. So $z - T$ is onto, with an inverse of norm at most $1/d$.
-4. The form $[x, y] = \langle x, P y \rangle$ is conjugate linear in $x$, linear in $y$, has $[y, x] = \overline{[x, y]}$ since $P^* = P$, and $[x, x] \ge 0$. Choose $c$ with $|c| = 1$ and $c [x, y] = |[x, y]|$. For real $t$,
-$$ 0 \le [x + t c y, x + t c y] = [x, x] + 2 t \, |[x, y]| + t^2 [y, y] . $$
-If $[y, y] > 0$, the discriminant of this quadratic is at most $0$. If $[y, y] = 0$, the linear function of $t$ cannot change sign, so $[x, y] = 0$. In both cases $|[y, x]|^2 \le [x, x] [y, y]$. Take unit vectors $x_n$ with $\langle x_n, T x_n \rangle \to b$, so that $[x_n, x_n] \to 0$, and $y = P x_n$:
+4. The form $[x, y] = \langle x, P y \rangle$ is conjugate linear in $x$, linear in $y$, has $[y, x] = \overline{[x, y]}$ since $P^* = P$, and $[x, x] \ge 0$. Choose $\gamma$ with $|\gamma| = 1$ and $\gamma [x, y] = |[x, y]|$. For real $\tau$,
+$$ 0 \le [x + \tau \gamma y, x + \tau \gamma y] = [x, x] + 2 \tau \, |[x, y]| + \tau^2 [y, y] . $$
+If $[y, y] > 0$, the discriminant of this quadratic is at most $0$. If $[y, y] = 0$, the linear function of $\tau$ cannot change sign, so $[x, y] = 0$. In both cases $|[y, x]|^2 \le [x, x] [y, y]$. Take unit vectors $x_n$ with $\langle x_n, T x_n \rangle \to b$, so that $[x_n, x_n] \to 0$, and $y = P x_n$:
 $$ \lVert P x_n \rVert^4 = |[P x_n, x_n]|^2 \le [x_n, x_n] \, \langle P x_n, P^2 x_n \rangle \le [x_n, x_n] \, \lVert P \rVert^3 \to 0 . $$
 So $(b - T) x_n \to 0$, $b$ is an approximate eigenvalue, and $b \in \sigma(T)$. For $a$, apply this to $-T$, whose greatest value is $-a$.
 :::
@@ -128,6 +135,17 @@ So $(b - T) x_n \to 0$, $b$ is an approximate eigenvalue, and $b \in \sigma(T)$.
 1. Since $\sigma(T)$ is closed, $z \in \sigma(T)$, and $\operatorname{dist}(z_n, \sigma(T)) \le |z_n - z|$. By @eq:sptr-distance, $\lVert R(z_n) \rVert \ge 1/|z_n - z| \to \infty$.
 2. Such $y_n$ exist by the definition of the norm. Write $(z - T) x_n = (z - z_n) x_n + (z_n - T) x_n$, where $(z_n - T) x_n = y_n / \lVert R(z_n) y_n \rVert$. So $\lVert (z - T) x_n \rVert \le |z - z_n| + 2/\lVert R(z_n) \rVert \to 0$.
 3. $\lVert (z - S) x \rVert \ge \big| \lVert S x \rVert - |z| \lVert x \rVert \big| = |1 - |z|| \, \lVert x \rVert$. So an approximate eigenvalue of $S$ lies on the circle, and by @prop:sptr-boundary so does each boundary point of $\sigma(S)$. Thus $\sigma(S) \cap \mathbb{D}$ is open, and it is closed in $\mathbb{D}$. It contains $0$, since $S$ is not onto. The disc $\mathbb{D}$ is connected, so $\mathbb{D} \subseteq \sigma(S)$. Since $\sigma(S)$ is closed and $\lVert S \rVert = 1$, $\sigma(S) = \overline{\mathbb{D}}$.
+:::
+
+::: solution exr:sptr-numerical-range-operators
+1. Let $\lVert f \rVert = 1$. Then $\langle f, M f \rangle = \int_0^1 x |f(x)|^2 \, dx$ and $1 - \langle f, M f \rangle = \int_0^1 (1 - x) |f(x)|^2 \, dx$. Since $x > 0$ and $1 - x > 0$ for $0 < x < 1$, each integral is $0$ only if $f = 0$ almost everywhere. So both integrals are positive, and $W(M) \subseteq (0, 1)$. Let $0 < t < 1$, and take $n$ with $I = [t - \frac{1}{2n}, t + \frac{1}{2n}] \subseteq [0, 1]$. For $f = \sqrt{n} \, \mathbb{1}_I$, $\lVert f \rVert = 1$ and $\langle f, M f \rangle = n \int_I x \, dx = t$. So $W(M) = (0, 1)$, which is not closed. Its closure is $[0, 1] = \sigma(M)$, and the values $a = 0$ and $b = 1$ of @thm:sptr-self-adjoint are not attained.
+2. Since $(S x)_k = x_{k-1}$ with $x_0 = 0$ and $(S^* x)_k = x_{k+1}$,
+$$ \langle x, T x \rangle = \sum_{k \ge 2} \overline{x_k} \, x_{k-1} + \sum_{k \ge 1} \overline{x_k} \, x_{k+1} = \sum_{k \ge 1} \overline{x_{k+1}} \, x_k + \overline{\sum_{k \ge 1} \overline{x_{k+1}} \, x_k} , $$
+which is $2 \operatorname{Re} \sum_{k \ge 1} \overline{x_{k+1}} \, x_k$. By $2 p q \le p^2 + q^2$,
+$$ |\langle x, T x \rangle| \le \sum_{k \ge 1} 2 |x_k| |x_{k+1}| \le \sum_{k \ge 1} \big( |x_k|^2 + |x_{k+1}|^2 \big) \le 2 \lVert x \rVert^2 . $$
+If $|\langle x, T x \rangle| = 2 \lVert x \rVert^2$, then the middle inequality is an equality, so $|x_k| = |x_{k+1}|$ for all $k$. Then $|x_k|$ is constant, so it is $0$, since $x \in \ell^2$. So $|\langle x, T x \rangle| < 2$ for a unit vector $x$.
+3. By part 2, $\langle u, T u \rangle = 2 \sum_{k=1}^{n-1} \frac1n = \frac{2 (n - 1)}{n}$. For $v$ each term changes its sign, since $(-1)^{k+1} (-1)^k = -1$, so $\langle v, T v \rangle = - \frac{2 (n - 1)}{n}$. Let $n \ge 2$. Then $u$ and $v$ are linearly independent, so $x_s = ((1 - s) u + s v)/\lVert (1 - s) u + s v \rVert$ is a unit vector for $0 \le s \le 1$, and it depends continuously on $s$. The function $s \mapsto \langle x_s, T x_s \rangle$ is continuous and real, since $T$ is self-adjoint. By the intermediate value theorem it takes each value between $- \frac{2(n - 1)}{n}$ and $\frac{2(n - 1)}{n}$. Let $n \to \infty$. With part 2, $W(T) = (-2, 2)$.
+4. By part 3, the numbers $a$ and $b$ of @thm:sptr-self-adjoint are $-2$ and $2$, so both lie in $\sigma(T)$. A unit eigenvector $x$ for $\pm 2$ would give $\langle x, T x \rangle = \pm 2$, against part 2. So $\pm 2$ are not eigenvalues. By @thm:sptr-normal-radius, $T$ has no residual spectrum, so $\pm 2$ lie in $\sigma_c(T)$.
 :::
 
 ::: solution exr:sptr-toeplitz-hausdorff

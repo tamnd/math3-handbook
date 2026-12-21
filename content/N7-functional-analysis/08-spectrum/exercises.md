@@ -3,9 +3,9 @@ title: Exercises
 ---
 
 ::: exercise exr:sptr-integral-adjoint {level=1}
-Let $k$ be continuous on $[0, 1]^2$, and let $(K f)(x) = \int_0^1 k(x, y) f(y) \, dy$ on $L^2[0, 1]$.
+Let $k$ be continuous on $[0, 1]^2$, and let $(T_k f)(x) = \int_0^1 k(x, y) f(y) \, dy$ on $L^2[0, 1]$.
 
-1. Show that $K^*$ is the integral operator with the kernel $\overline{k(y, x)}$.
+1. Show that $T_k^*$ is the integral operator with the kernel $\overline{k(y, x)}$.
 2. Show that $(V + V^*) f = \langle 1, f \rangle \, 1$ for the Volterra operator $V$, where $1$ is the constant function.
 3. Deduce that $2 \operatorname{Re} \langle f, V f \rangle = |\langle 1, f \rangle|^2$, so that $W(V)$ lies in the half-plane $\operatorname{Re} z \ge 0$.
 :::
@@ -48,10 +48,19 @@ Let $g$ be continuous on $[0, 1]$, and let $M_g f = g f$ on $L^2[0, 1]$.
 :::
 
 ::: exercise exr:sptr-weighted-shift {level=2}
-Let $(a_k)$ be a bounded sequence of positive numbers, and let $W x = (0, a_1 x_1, a_2 x_2, \ldots)$ on $\ell^2$.
+Let $(a_k)$ be a bounded sequence of positive numbers, and let $Z x = (0, a_1 x_1, a_2 x_2, \ldots)$ on $\ell^2$.
 
-1. For $a_k = 1/k$, show that $\lVert W^n \rVert = 1/n!$, that $\sigma(W) = \{ 0 \}$, and that $W$ has no eigenvalues. Which part of the spectrum contains $0$?
-2. For the weights $2, 1, 2, 1, \ldots$, find $\lVert W^n \rVert$ and $r(W)$.
+1. For $a_k = 1/k$, show that $\lVert Z^n \rVert = 1/n!$, that $\sigma(Z) = \{ 0 \}$, and that $Z$ has no eigenvalues. Which part of the spectrum contains $0$?
+2. For the weights $2, 1, 2, 1, \ldots$, find $\lVert Z^n \rVert$ and $r(Z)$.
+:::
+
+::: exercise exr:sptr-bilateral-shift {level=2}
+Let $\ell^2(\mathbb{Z})$ be the Hilbert space of the two-sided sequences $(x_k)_{k \in \mathbb{Z}}$ with $\sum_k |x_k|^2 < \infty$, and let $(U x)_k = x_{k-1}$.
+
+1. Show that $U$ is unitary, and that $U^*$ is the shift $(U^* x)_k = x_{k+1}$.
+2. Show that $\sigma(U)$ lies on the unit circle. For $|z| < 1$, write $z - U = - U (I - z U^*)$.
+3. Show that $U$ has no eigenvalues.
+4. Let $|z| = 1$, and let $x$ have the entries $z^{-k}/\sqrt{n}$ for $1 \le k \le n$ and $0$ elsewhere. Compute $\lVert (z - U) x \rVert$, and deduce that $\sigma(U) = \sigma_c(U)$ is the unit circle. Compare with @prop:sptr-shift.
 :::
 
 ::: exercise exr:sptr-jordan-three {level=2}
@@ -62,19 +71,19 @@ Let $J$ be the $3 \times 3$ matrix with the entries $1$ directly above the diago
 :::
 
 ::: exercise exr:sptr-products {level=3}
-Let $A, B \in B(X)$ for a complex Banach space $X \ne \{0\}$.
+Let $A, C \in B(X)$ for a complex Banach space $X \ne \{0\}$.
 
-1. Let $1 - A B$ have the inverse $C$. Show that $1 + B C A$ is the inverse of $1 - B A$.
-2. Deduce that $\sigma(A B) \cup \{ 0 \} = \sigma(B A) \cup \{ 0 \}$.
-3. Show that $A B - B A \ne I$. Assume the contrary, and compare the points of the nonempty compact set $\sigma(B A)$ with the least and the greatest real part.
+1. Let $I - A C$ have the inverse $E$. Show that $I + C E A$ is the inverse of $I - C A$.
+2. Deduce that $\sigma(A C) \cup \{ 0 \} = \sigma(C A) \cup \{ 0 \}$.
+3. Show that $A C - C A \ne I$. Assume the contrary, and compare the points of the nonempty compact set $\sigma(C A)$ with the least and the greatest real part.
 :::
 
 ::: exercise exr:sptr-radius-rules {level=3}
-Let $A, B \in B(X)$ for a complex Banach space $X$.
+Let $A, C \in B(X)$ for a complex Banach space $X$.
 
-1. Show that $r(A B) = r(B A)$, with Gelfand's formula.
-2. Let $A B = B A$. Show that $r(A B) \le r(A) r(B)$ and $r(A + B) \le r(A) + r(B)$. For the sum, bound $\lVert (A + B)^n \rVert$ by the binomial theorem.
-3. Find $2 \times 2$ matrices $A$ and $B$ with $r(A) = r(B) = 0$ and $r(A + B) = r(A B) = 1$.
+1. Show that $r(A C) = r(C A)$, with Gelfand's formula.
+2. Let $A C = C A$. Show that $r(A C) \le r(A) r(C)$ and $r(A + C) \le r(A) + r(C)$. For the sum, bound $\lVert (A + C)^n \rVert$ by the binomial theorem.
+3. Find $2 \times 2$ matrices $A$ and $C$ with $r(A) = r(C) = 0$ and $r(A + C) = r(A C) = 1$.
 :::
 
 ::: exercise exr:sptr-self-adjoint {level=3}
@@ -92,6 +101,15 @@ Prove @prop:sptr-boundary. Let $z$ be a boundary point of $\sigma(T)$, and let $
 1. Show that $\lVert R(z_n) \rVert \to \infty$.
 2. Choose unit vectors $y_n$ with $\lVert R(z_n) y_n \rVert \ge \frac12 \lVert R(z_n) \rVert$, and let $x_n = R(z_n) y_n / \lVert R(z_n) y_n \rVert$. Show that $(z - T) x_n \to 0$.
 3. For the right shift $S$ on $\ell^2$, show that $\lVert (z - S) x \rVert \ge |1 - |z|| \, \lVert x \rVert$. Deduce that the boundary of $\sigma(S)$ lies on the unit circle, and that $\sigma(S) = \overline{\mathbb{D}}$, since $0 \in \sigma(S)$.
+:::
+
+::: exercise exr:sptr-numerical-range-operators {level=3}
+For an operator, $W(T)$ need not be closed.
+
+1. Show that $W(M) = (0, 1)$ for the multiplication $M$ on $L^2[0, 1]$. For $0 < t < 1$, use the function $\sqrt{n} \, \mathbb{1}_I$ for an interval $I$ of length $1/n$ with the midpoint $t$.
+2. Let $T = S + S^*$ on $\ell^2$. Show that $\langle x, T x \rangle = 2 \operatorname{Re} \sum_{k \ge 1} \overline{x_{k+1}} \, x_k$, and that $|\langle x, T x \rangle| < 2$ for each unit vector $x$.
+3. Let $u$ have the entries $1/\sqrt{n}$ for $k \le n$ and $0$ elsewhere, and let $v_k = (-1)^k u_k$. Find $\langle u, T u \rangle$ and $\langle v, T v \rangle$. Deduce that $W(T) = (-2, 2)$. Use the unit vectors on a path from $u$ to $v$.
+4. Deduce that $-2$ and $2$ lie in $\sigma(T)$ but are not eigenvalues of $T$.
 :::
 
 ::: exercise exr:sptr-toeplitz-hausdorff {level=4 source=toeplitz1918}
