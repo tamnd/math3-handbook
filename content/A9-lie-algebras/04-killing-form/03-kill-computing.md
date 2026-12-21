@@ -6,8 +6,6 @@ In this section $k$ is any field, and we name its characteristic where it matter
 
 ## The general linear algebra
 
-The maps $\operatorname{ad} x$ on matrices are built from left and right products. One trace is enough for all of them.
-
 ::: lemma lem:kill-sandwich (The trace of a two-sided product)
 Let $a$ and $b$ be $n \times n$ matrices over $k$. The linear map $z \mapsto azb$ on the $n \times n$ matrices has the trace $\operatorname{tr} a \operatorname{tr} b$. The map $z \mapsto az^{\mathsf T}b$ has the trace $\operatorname{tr}(ab^{\mathsf T})$.
 :::
@@ -29,16 +27,14 @@ $$ \operatorname{ad} x \operatorname{ad} y \, z = x(yz - zy) - (yz - zy)x = xyz 
 By @lem:kill-sandwich the four terms have the traces $n\operatorname{tr}(xy)$, $\operatorname{tr} x \operatorname{tr} y$, $\operatorname{tr} y \operatorname{tr} x$ and $n\operatorname{tr}(yx)$. With the signs this is part 1. Now $\mathfrak{sl}_n$ is an ideal of $\mathfrak{gl}_n$, so by @prop:kill-ideal-restriction its Killing form is the restriction of the form of part 1, where the traces of $x$ and $y$ are $0$.
 :::
 
-For $n = 2$ part 2 gives the form $4\operatorname{tr}(xy)$ of Section 4.1. Part 1 shows that the identity lies in the radical on $\mathfrak{gl}_n$: $\kappa(I, y) = 2n\operatorname{tr} y - 2n\operatorname{tr} y = 0$. On $\mathfrak{gl}_2$ in the basis $E_{11}$, $E_{12}$, $E_{21}$, $E_{22}$ the matrix of $\kappa$ is
-$$ \begin{bmatrix} 2 & 0 & 0 & -2 \\ 0 & 0 & 4 & 0 \\ 0 & 4 & 0 & 0 \\ -2 & 0 & 0 & 2 \end{bmatrix} . $$
-Outside characteristic $2$ it has rank $3$, so the radical is the line of $E_{11} + E_{22} = I$ (@fig:kill-gl2).
+For $n = 2$ part 2 gives the form $4\operatorname{tr}(xy)$ of Section 4.1. Part 1 shows that the identity lies in the radical on $\mathfrak{gl}_n$: $\kappa(I, y) = 2n\operatorname{tr} y - 2n\operatorname{tr} y = 0$. On $\mathfrak{gl}_2$, outside characteristic $2$, the form has rank $3$, and its radical is the line of $I$ (@fig:kill-gl2).
 
 ::: figure fig:kill-gl2 {fig=a9-kill-gl2 width=0.95}
-The Killing form of $\mathfrak{gl}_2$ over $\mathbb{R}$. Left: its matrix, with the six nonzero entries shaded. Right: the plane of the diagonal matrices $\operatorname{diag}(a, d)$, where $\kappa(x, x) = 2(a - d)^2$. The thick line is the radical, the line of the identity. On each of the two thin lines $a - d = 1$ and $a - d = -1$, $\kappa(x, x) = 2$.
+The Killing form of $\mathfrak{gl}_2$ over $\mathbb{R}$. Left: its matrix in the basis $E_{11}$, $E_{12}$, $E_{21}$, $E_{22}$, with the six nonzero entries shaded. Right: the plane of the diagonal matrices $\operatorname{diag}(a, d)$, where $\kappa(x, x) = 2(a - d)^2$. The thick line is the radical, the line of the identity. On each of the two thin lines $a - d = 1$ and $a - d = -1$, $\kappa(x, x) = 2$.
 :::
 
 ::: example ex:kill-sl3 (The Killing form of sl_3)
-On $\mathfrak{sl}_3$, $\kappa(x, y) = 6\operatorname{tr}(xy)$. We use the basis of the six $E_{ij}$ with $i \neq j$, and $h_1 = E_{11} - E_{22}$, $h_2 = E_{22} - E_{33}$. Since $\operatorname{tr}(E_{ij}E_{kl})$ is $1$ when $j = k$ and $i = l$, and $0$ otherwise, $\kappa(E_{ij}, E_{ji}) = 6$. The products $h_iE_{jl}$ with $j \ne l$ have trace $0$. Last, $\kappa(h_1, h_1) = \kappa(h_2, h_2) = 12$ and $\kappa(h_1, h_2) = -6$. So the matrix has three blocks for the pairs $E_{ij}$, $E_{ji}$ and one for $h_1$, $h_2$ (@fig:kill-gram-sl3), and
+On $\mathfrak{sl}_3$, $\kappa(x, y) = 6\operatorname{tr}(xy)$. We use the basis of the six $E_{ij}$ with $i \neq j$, and $h_1 = E_{11} - E_{22}$, $h_2 = E_{22} - E_{33}$. Then $\kappa(E_{ij}, E_{ji}) = 6$, $\kappa(h_1, h_1) = \kappa(h_2, h_2) = 12$ and $\kappa(h_1, h_2) = -6$. The other values are $0$. So the matrix has three blocks for the pairs $E_{ij}$, $E_{ji}$ and one for $h_1$, $h_2$ (@fig:kill-gram-sl3), and
 $$ \det = \begin{vmatrix} 0 & 6 \\ 6 & 0 \end{vmatrix}^3 \begin{vmatrix} 12 & -6 \\ -6 & 12 \end{vmatrix} = (-36)^3 \cdot 108 = -5038848 = -3 \cdot 6^8 . $$
 So $\kappa$ is nondegenerate exactly when the characteristic of $k$ is neither $2$ nor $3$.
 :::
@@ -70,7 +66,7 @@ In part 1, $T\sigma(z) = -xyz^{\mathsf T} + xz^{\mathsf T}y + yz^{\mathsf T}x - 
 In part 2, $T\sigma(z) = xyJz^{\mathsf T}J - xJz^{\mathsf T}Jy - yJz^{\mathsf T}Jx + Jz^{\mathsf T}Jyx$. The first term has the trace $\operatorname{tr}(xyJJ^{\mathsf T}) = \operatorname{tr}(xy)$. The second has $-\operatorname{tr}(xJ(Jy)^{\mathsf T}) = -\operatorname{tr}(xJy^{\mathsf T}J^{\mathsf T}) = \operatorname{tr}(xJy^{\mathsf T}J) = \operatorname{tr}(xy)$, and the third has $\operatorname{tr}(yx)$ in the same way. The fourth has $\operatorname{tr}(J(Jyx)^{\mathsf T}) = \operatorname{tr}((yx)^{\mathsf T}J^{\mathsf T}J) = \operatorname{tr}(yx)$. The sum is $4\operatorname{tr}(xy)$, and $\kappa_L(x, y) = \tfrac12(4n + 4)\operatorname{tr}(xy)$.
 :::
 
-The constants of the three families are in @fig:kill-constants. For $n = 2$ the first is $0$, and $\mathfrak{so}_2$ has dimension $1$ and is abelian. For $\mathfrak{sp}_2 = \mathfrak{sl}_2$ both propositions give $4$. On $\mathfrak{so}_3$, with $[e_1, e_2] = e_3$, $[e_2, e_3] = e_1$ and $[e_3, e_1] = e_2$, @exr:kill-so3 finds $\kappa(u, v) = -2\, u \cdot v$, with determinant $-8$.
+The constants of the three families are in @fig:kill-constants. For $n = 2$ the constant of $\mathfrak{so}_n$ is $0$, since $\mathfrak{so}_2$ is abelian. On $\mathfrak{so}_3$, with $[e_1, e_2] = e_3$, $[e_2, e_3] = e_1$ and $[e_3, e_1] = e_2$, @exr:kill-so3 finds $\kappa(u, v) = -2\, u \cdot v$, with determinant $-8$.
 
 ::: figure fig:kill-constants {fig=a9-kill-constants width=0.85}
 The constants $c$ with $\kappa(x, y) = c\operatorname{tr}(xy)$, for $n$ from $2$ to $6$: $2n$ for $\mathfrak{sl}_n$, $n - 2$ for $\mathfrak{so}_n$ and $2n + 2$ for $\mathfrak{sp}_{2n}$. Each constant is written next to its point.
@@ -90,7 +86,7 @@ Input: structure constants $c_{ij}^l$ of a Lie algebra with a basis $x_1, \dots,
 3. Return the matrix of the sums.
 :::
 
-This takes $d^4$ products. The Go package runs it over $\mathbb{Q}$, with `c[i][a][b]` for $c_{ia}^{b}$.
+The Go package runs this over $\mathbb{Q}$, with `c[i][a][b]` for $c_{ia}^{b}$.
 
 ```go file=examples/A9/killing/killing.go region=gram
 t := new(big.Rat)
@@ -106,7 +102,7 @@ for i := range d {
 return k
 ```
 
-The tests of the package find the determinants $-128$ for $\mathfrak{sl}_2$, $-5038848$ for $\mathfrak{sl}_3$ and $-8$ for $\mathfrak{so}_3$. They also find $4096$ for $\mathfrak{so}_4$ in the basis of the $E_{ij} - E_{ji}$ with $i < j$. There $\kappa = 2\operatorname{tr}(xy)$ is $-4$ on each basis vector, and $(-4)^6 = 4096$.
+The tests of the package find the determinants $-128$ for $\mathfrak{sl}_2$, $-5038848$ for $\mathfrak{sl}_3$ and $-8$ for $\mathfrak{so}_3$. They also find $4096$ for $\mathfrak{so}_4$ in the basis of the $E_{ij} - E_{ji}$ with $i < j$.
 
 ::: check chk:kill-computing
 1. Find $\kappa(h, h)$ in $\mathfrak{sl}_n$ for $h = E_{11} - E_{22}$ and $n \ge 2$.

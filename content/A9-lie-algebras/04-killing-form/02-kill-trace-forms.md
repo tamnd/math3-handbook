@@ -11,7 +11,7 @@ Let $V$ be a module over a Lie algebra $L$. The **trace form** of $V$ is the bil
 $$ \beta_V(x, y) = \operatorname{tr}(x_V y_V) . $$
 :::
 
-It is symmetric, since $\operatorname{tr}(ab) = \operatorname{tr}(ba)$. For an algebra of matrices $L \subseteq \mathfrak{gl}_n$ and the natural module $k^n$, it is $\operatorname{tr}(xy)$. Choose a basis of $V \oplus W$ from bases of $V$ and $W$. Then $x_{V \oplus W}$ has two diagonal blocks, so $\beta_{V \oplus W} = \beta_V + \beta_W$.
+It is symmetric, since $\operatorname{tr}(ab) = \operatorname{tr}(ba)$. For an algebra of matrices $L \subseteq \mathfrak{gl}_n$ and the natural module $k^n$, it is $\operatorname{tr}(xy)$.
 
 ::: definition def:kill-killing-form (Killing form)
 The **Killing form** of a Lie algebra $L$ is the trace form of the adjoint module:
@@ -19,7 +19,7 @@ $$ \kappa(x, y) = \operatorname{tr}(\operatorname{ad} x \operatorname{ad} y) \qq
 We write $\kappa_L$ when more than one Lie algebra is in play.
 :::
 
-So Section 4.1 computed $\kappa$ on $\mathfrak{sl}_2$, $\mathfrak{b}_2$ and $\mathfrak{n}_3$. On $\mathfrak{sl}_2$ the module $k^2$ has the trace form $\operatorname{tr}(xy)$, and the adjoint module has $4\operatorname{tr}(xy)$.
+So Section 4.1 computed $\kappa$ on $\mathfrak{sl}_2$, $\mathfrak{b}_2$ and $\mathfrak{n}_3$.
 
 ## Invariance
 
@@ -42,9 +42,7 @@ $$ \beta_V([x, y], z) = \operatorname{tr}(abc) - \operatorname{tr}(bac), \qquad 
 Move the factor $b$ from the front of $bac$ to the end: $\operatorname{tr}(bac) = \operatorname{tr}(acb)$. So the two sides are equal. The symmetry was shown above.
 :::
 
-::: example ex:kill-invariance-use (Invariance finds zeros)
-Invariance gives values of $\kappa$ on $\mathfrak{sl}_2$ without traces, when $k$ has characteristic $0$. From @eq:kill-skew with $y = h$, $\kappa([h, e], e) + \kappa(e, [h, e]) = 4\kappa(e, e) = 0$. In the same way $2\kappa(e, h) = \kappa([h, e], h) = -\kappa(e, [h, h]) = 0$. Also $\kappa(h, h) = \kappa([e, f], h) = \kappa(e, [f, h]) = 2\kappa(e, f)$. So all values follow from the one number $\kappa(e, f) = 4$. @exr:kill-invariant uses this for every invariant form on $\mathfrak{sl}_2$.
-:::
+Invariance finds values of $\kappa$ without traces. On $\mathfrak{sl}_2$ in characteristic $0$, @eq:kill-skew with $y = h$ gives $4\kappa(e, e) = 0$. Also $\kappa(h, h) = \kappa([e, f], h) = \kappa(e, [f, h]) = 2\kappa(e, f)$. @exr:kill-invariant finds every invariant form on $\mathfrak{sl}_2$ in this way.
 
 ## The orthogonal space of an ideal
 
@@ -60,7 +58,7 @@ Let $(\ ,\ )$ be a symmetric invariant bilinear form on $L$, and let $I$ be an i
 Let $x \in I^{\perp}$, $y \in L$ and $u \in I$. Then $([x, y], u) = (x, [y, u]) = 0$, since $[y, u] \in I$. So $[x, y] \in I^{\perp}$. For $I = L$ this is the claim on the radical.
 :::
 
-A subspace and its orthogonal space can meet, and they can even be equal. For $\kappa$ on $\mathfrak{b}_2$, the ideal $I = \operatorname{rad} \kappa$ has $I^{\perp} = \mathfrak{b}_2 \supseteq I$. @fig:kill-perp shows an ideal of $\mathfrak{gl}_2$ that does not meet its orthogonal space.
+An ideal can meet its orthogonal space: for $\kappa$ on $\mathfrak{b}_2$, the ideal $I = \operatorname{rad} \kappa$ has $I^{\perp} = \mathfrak{b}_2$. @fig:kill-perp shows an ideal of $\mathfrak{gl}_2$ that does not meet its orthogonal space.
 
 ::: figure fig:kill-perp {fig=a9-kill-perp width=0.85}
 The invariant form $\operatorname{tr}(xy)$ on the diagonal matrices $\operatorname{diag}(a, b)$ in $\mathfrak{gl}_2$ over $\mathbb{R}$, drawn as the plane with coordinates $a$ and $b$. The line $a = b$ is the ideal $\mathbb{R}I$. The line $a + b = 0$ is the diagonal part of $(\mathbb{R}I)^{\perp} = \mathfrak{sl}_2$, and it contains $h$. The marked points are $I$ and $h$.

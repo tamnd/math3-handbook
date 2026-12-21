@@ -10,7 +10,7 @@ Put $\kappa(x, y) = \operatorname{tr}(\operatorname{ad} x \operatorname{ad} y)$.
 $$ \operatorname{ad} e \operatorname{ad} f = \begin{bmatrix} 2 & 0 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 0 \end{bmatrix}, \qquad (\operatorname{ad} h)^2 = \begin{bmatrix} 4 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 4 \end{bmatrix} . $$
 So $\kappa(e, f) = 4$ and $\kappa(h, h) = 8$. The products $(\operatorname{ad} e)^2$, $(\operatorname{ad} f)^2$, $\operatorname{ad} e \operatorname{ad} h$ and $\operatorname{ad} h \operatorname{ad} f$ have zero diagonal, so the other values are $0$. The matrix of $\kappa$ is the one of @fig:kill-opening, with determinant $-4 \cdot 8 \cdot 4 = -128$.
 
-The $2 \times 2$ matrices themselves give a second form, $\operatorname{tr}(xy)$. It has $\operatorname{tr}(ef) = 1$ and $\operatorname{tr}(h^2) = 2$, and its other values on the basis are $0$. So $\kappa(x, y) = 4\operatorname{tr}(xy)$ on all of $\mathfrak{sl}_2$. The two traces come from two different modules, of dimensions $3$ and $2$, and still they agree up to the factor $4$. For the element with rows $(a, b)$ and $(c, -a)$ we get $\kappa(x, x) = 8(a^2 + bc)$.
+The $2 \times 2$ matrices themselves give a second form, $\operatorname{tr}(xy)$. It has $\operatorname{tr}(ef) = 1$ and $\operatorname{tr}(h^2) = 2$, and its other values on the basis are $0$. So $\kappa(x, y) = 4\operatorname{tr}(xy)$ on all of $\mathfrak{sl}_2$. The two traces come from two different modules, of dimensions $3$ and $2$, and still they agree up to the factor $4$.
 
 ## The same form on solvable algebras
 
@@ -34,7 +34,7 @@ In the Heisenberg algebra $\mathfrak{n}_3$, with $x = E_{12}$, $y = E_{23}$, $z 
 | $\mathfrak{b}_2$ | $3$ | $1$ | yes | no |
 | $\mathfrak{sl}_2$ | $3$ | $3$ | no | yes |
 
-The three algebras have the same dimension, and $\kappa$ tells them apart. The form has the largest rank on the semisimple one. This leads to the question of the chapter: does $\kappa$ see whether an algebra is semisimple? Section 4.5 answers it with yes in characteristic $0$. The answer needs the solvable case first, and there the radical of $\kappa$ also has a meaning.
+The form has the largest rank on the semisimple algebra. This leads to the question of the chapter: does $\kappa$ see whether an algebra is semisimple? Section 4.5 answers it with yes in characteristic $0$.
 
 ::: check chk:kill-opening
 1. Check that $(\operatorname{ad} e)^2$ has trace $0$ on $\mathfrak{sl}_2$, and give its one nonzero entry.

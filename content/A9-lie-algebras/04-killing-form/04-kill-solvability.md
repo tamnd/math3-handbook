@@ -2,11 +2,9 @@
 title: Cartan's criterion for solvability
 ---
 
-From here on $k$ is a subfield of $\mathbb{C}$. We ask when a Lie algebra $L$ of operators is solvable. Lie's theorem says that such an $L$ is triangular over $\mathbb{C}$. In a triangular basis, an element of $[L, L]$ is strictly triangular, so its product with any element of $L$ has trace $0$. Cartan's criterion says that these zero traces are enough.
+From here on $k$ is a subfield of $\mathbb{C}$. We ask when a Lie algebra $L$ of operators is solvable. Lie's theorem says that a solvable $L$ is triangular over $\mathbb{C}$. In a triangular basis, an element of $[L, L]$ is strictly triangular, so its product with any element of $L$ has trace $0$. Cartan's criterion says that these zero traces are enough.
 
 ## The trace lemma
-
-A nilpotent operator $x$ has $\operatorname{tr}(xy) = 0$ for every $y$ that commutes with it, since $xy$ is nilpotent. For the converse we need enough operators $y$ to test with. The lemma names a set of them.
 
 ::: lemma lem:kill-trace-lemma (The trace lemma)
 Let $V$ be a vector space of finite dimension over $\mathbb{C}$, and let $A \subseteq B$ be subspaces of $\mathfrak{gl}(V)$. Put
@@ -15,7 +13,7 @@ If $x \in M$ and $\operatorname{tr}(xy) = 0$ for all $y \in M$, then $x$ is nilp
 :::
 
 ::: proof
-We may take $V \neq 0$. By @thm:minp-jordan-chevalley, $x = s + n$ with $s$ diagonalizable, $n$ nilpotent and $sn = ns$. Choose a basis of $V$ in which $s = \operatorname{diag}(a_1, \dots, a_m)$. We show that every $a_i$ is $0$. Let $E \subseteq \mathbb{C}$ be the span of $a_1, \dots, a_m$ over $\mathbb{Q}$. It is enough to show that every $\mathbb{Q}$-linear map $f \colon E \to \mathbb{Q}$ is $0$, since a vector space $E \neq 0$ of finite dimension has a nonzero one.
+We may take $V \neq 0$. By @thm:minp-jordan-chevalley, $x = s + n$ with $s$ diagonalizable, $n$ nilpotent and $sn = ns$. Choose a basis of $V$ in which $s = \operatorname{diag}(a_1, \dots, a_m)$. We show that every $a_i$ is $0$. Let $E \subseteq \mathbb{C}$ be the span of $a_1, \dots, a_m$ over $\mathbb{Q}$. It is enough to show that every $\mathbb{Q}$-linear map $f \colon E \to \mathbb{Q}$ is $0$.
 
 *The test operator.* Given $f$, put $y = \operatorname{diag}(f(a_1), \dots, f(a_m))$ in the same basis. For the matrix units,
 $$ [s, E_{ij}] = (a_i - a_j)E_{ij}, \qquad [y, E_{ij}] = (f(a_i) - f(a_j))E_{ij} . $$ {#eq:kill-test}
@@ -28,7 +26,7 @@ $$ 0 = \operatorname{tr}(xy) = \operatorname{tr}(sy) = \sum_{i=1}^{m} a_i f(a_i)
 The numbers $f(a_i)$ are rational. So we can apply the $\mathbb{Q}$-linear map $f$ to this sum and get $\sum_i f(a_i)^2 = 0$. Hence $f(a_i) = 0$ for all $i$, and $f = 0$ on $E$.
 :::
 
-The map $f$ replaces complex conjugation, which would give $\sum_i |a_i|^2 = 0$ in the same way. For the conjugate matrix $y = \bar{s}$ the proof also works, since $\overline{a_i} - \overline{a_j}$ depends only on $a_i - a_j$. We use $f$ because it works in every algebraically closed field of characteristic $0$.
+The map $f$ does the work of complex conjugation, and it exists in every field of characteristic $0$.
 
 ::: example ex:kill-trace-lemma (A test operator)
 Let $x = \operatorname{diag}(\sqrt2, 1, -1 - \sqrt2)$. The space $E$ has the basis $1, \sqrt2$ over $\mathbb{Q}$. Take $f$ with $f(1) = 0$ and $f(\sqrt2) = 1$. Then $y = \operatorname{diag}(1, 0, -1)$, and $\operatorname{tr}(xy) = 1 + 2\sqrt2 \neq 0$. Applying $f$ to this trace gives $2 = 1^2 + 0^2 + (-1)^2$, the sum of squares of the proof.
@@ -45,9 +43,7 @@ This theorem is **Cartan's criterion for solvability**.
 ::: proof
 We show that every $x \in [L, L]$ is nilpotent. Then $[L, L]$ is a nilpotent Lie algebra by @cor:nsol-strict-triangular, so it is solvable by @prop:nsol-nilpotent-solvable. Since $L/[L, L]$ is abelian, $L$ is solvable by @prop:nsol-solvable-closed.
 
-First let $k = \mathbb{C}$. Use @lem:kill-trace-lemma with $A = [L, L]$ and $B = L$. Then $M = \{z : [z, L] \subseteq [L, L]\}$ contains $L$, and so it contains $x$. We have to show $\operatorname{tr}(xz) = 0$ for every $z \in M$. This does not follow at once, since $M$ can be larger than $L$. But $x$ is a sum of brackets $[u, v]$ with $u, v \in L$, and the trace form on $\mathfrak{gl}(V)$ is invariant:
-$$ \operatorname{tr}([u, v]z) = \operatorname{tr}(u[v, z]) = \operatorname{tr}([v, z]u) . $$
-Here $[v, z] = -[z, v] \in [L, L]$ and $u \in L$, so the hypothesis says that this is $0$. By the lemma $x$ is nilpotent.
+First let $k = \mathbb{C}$. Use @lem:kill-trace-lemma with $A = [L, L]$ and $B = L$. Then $M = \{z : [z, L] \subseteq [L, L]\}$ contains $L$, and so it contains $x$. We have to show $\operatorname{tr}(xz) = 0$ for every $z \in M$. Here $M$ can be larger than $L$. But $x$ is a sum of brackets $[u, v]$ with $u, v \in L$, and the trace form on $\mathfrak{gl}(V)$ is invariant: $\operatorname{tr}([u, v]z) = \operatorname{tr}(u[v, z])$. Here $[v, z] = -[z, v] \in [L, L]$ and $u \in L$, so the hypothesis says that this is $0$. By the lemma $x$ is nilpotent.
 
 Now let $k$ be any subfield of $\mathbb{C}$. A basis of $V$ makes $L$ a Lie algebra of matrices over $k$. Let $L' \subseteq \mathfrak{gl}_m(\mathbb{C})$ be the set of all complex linear combinations of elements of $L$. It is a Lie algebra, and $[L', L']$ is the complex span of $[L, L]$, since the bracket is bilinear. For the same reason $\operatorname{tr}(xy) = 0$ for $x \in [L', L']$ and $y \in L'$. By the first case each $x \in [L, L] \subseteq [L', L']$ is nilpotent.
 :::
@@ -76,14 +72,10 @@ Let $L$ be a solvable Lie algebra over $k \subseteq \mathbb{C}$, and let $V$ be 
 We may take $V \neq 0$. The image of $L$ in $\mathfrak{gl}(V)$ is solvable by @prop:nsol-solvable-closed. In a basis of $V$ it is a Lie algebra of matrices over $k$. Let $L' \subseteq \mathfrak{gl}_m(\mathbb{C})$ be its complex span. The derived series of $L'$ consists of the complex spans of the terms of the derived series of the image, so $L'$ is solvable. By @cor:nsol-triangular there is an invertible complex matrix $P$ such that every matrix of $P^{-1}L'P$ is upper triangular. The commutator of two upper triangular matrices is strictly upper triangular. So for $x \in [L, L]$ and $y \in L$, the matrix $P^{-1}x_Vy_VP$ is the product of a strictly upper triangular and an upper triangular matrix. Its diagonal is $0$, and $\beta_V(x, y) = 0$. The last claim is this for $V = L$, with @cor:kill-solvable-killing.
 :::
 
-::: example ex:kill-solvability (Three uses)
-1. On $\mathfrak{b}_2$ we have $[\mathfrak{b}_2, \mathfrak{b}_2] = kE_{12}$, and $E_{12} \in \operatorname{rad} \kappa$ by @ex:kill-b2. So $\kappa$ vanishes on $[L, L] \times L$, as it must, but not on $L \times L$.
-2. On $\mathfrak{sl}_2$ we have $[L, L] = L$ and $\kappa \neq 0$. So $\mathfrak{sl}_2$ is not solvable.
-3. Solvable is not the same as $\kappa = 0$, as item 1 shows. Every nilpotent algebra has $\kappa = 0$, by @exr:kill-heisenberg, which also gives an algebra with $\kappa = 0$ that is not nilpotent.
-:::
+On $\mathfrak{b}_2$ the form $\kappa$ vanishes on $[L, L] \times L$, as it must, but not on $L \times L$. So a solvable algebra can have $\kappa \neq 0$. Every nilpotent algebra has $\kappa = 0$ (@exr:kill-heisenberg).
 
 ::: pitfall
-In the trace lemma, characteristic $0$ is needed. Let $K$ be an algebraically closed field of characteristic $p > 0$, $V = K^p$, $A = 0$ and $B = \mathfrak{gl}(V)$. Then $M$ is the line of the scalar matrices. The identity lies in $M$, and $\operatorname{tr}(I \cdot cI) = pc = 0$ for all $c$. But $I$ is not nilpotent.
+The trace lemma fails in characteristic $p > 0$. Take $V = K^p$, $A = 0$ and $B = \mathfrak{gl}(V)$. Then $M$ is the line of the scalar matrices, and $\operatorname{tr}(I \cdot cI) = pc = 0$ for all $c$. But $I$ is not nilpotent.
 :::
 
 ::: check chk:kill-solvability

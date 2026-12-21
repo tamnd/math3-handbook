@@ -33,12 +33,12 @@ The signatures $(2, 1)$ and $(0, 3)$ differ, so the algebras are not isomorphic 
 ::: example ex:kill-same-complexification (The complexification of so_3)
 Let $e_1, e_2, e_3$ be the basis of $\mathfrak{so}_3$ with $[e_1, e_2] = e_3$, $[e_2, e_3] = e_1$, $[e_3, e_1] = e_2$. In the complexification put $h' = 2ie_3$, $e' = e_1 + ie_2$ and $f' = -e_1 + ie_2$. They form a complex basis, and
 $$ \begin{aligned} [h', e'] &= 2i[e_3, e_1] - 2[e_3, e_2] = 2ie_2 + 2e_1 = 2e', \\ [h', f'] &= -2i[e_3, e_1] - 2[e_3, e_2] = -2ie_2 + 2e_1 = -2f', \\ [e', f'] &= i[e_1, e_2] - i[e_2, e_1] = 2ie_3 = h' . \end{aligned} $$
-So $e \mapsto e'$, $h \mapsto h'$, $f \mapsto f'$ is an isomorphism from $\mathfrak{sl}_2(\mathbb{C})$. The Killing form agrees: $\kappa(h', h') = (2i)^2 \cdot (-2) = 8$. The factor $i$ turned a negative square into a positive one, and this is why the signature is lost over $\mathbb{C}$.
+So $e \mapsto e'$, $h \mapsto h'$, $f \mapsto f'$ is an isomorphism from $\mathfrak{sl}_2(\mathbb{C})$. The Killing form agrees: $\kappa(h', h') = (2i)^2 \cdot (-2) = 8$. The factor $i$ turns a negative square into a positive one.
 :::
 
 ## Computing the signature
 
-The symmetric elimination of A2 (@alg:form-inertia) finds the signature with rational arithmetic only. We state it with orthogonal spaces.
+The symmetric elimination of A2 (@alg:form-inertia) finds the signature with rational arithmetic only.
 
 ::: algorithm alg:kill-signature (The signature of a symmetric form)
 Input: the symmetric matrix over $\mathbb{Q}$ of a form in a basis $x_1, \dots, x_d$. Output: the numbers of positive, negative and zero diagonal entries in an orthogonal basis.
@@ -71,10 +71,6 @@ for len(a) > 0 {
 return plus, minus, len(a)
 ```
 
-::: example ex:kill-signature-run (The run on sl_2)
-In the basis $e$, $h$, $f$ the first pivot is $x_2 = h$ with the value $8$. It is orthogonal to $e$ and $f$, so what is left is the matrix with rows $(0, 4)$ and $(4, 0)$. It has zero diagonal, so $e$ becomes $e + f$, with the value $8$. Then $f$ becomes $f - \frac{4}{8}(e + f) = \frac12(f - e)$, with the value $\frac14 \cdot (-8) = -2$. The signs are $+, +, -$.
-:::
-
 The Go package gives the table below. The last row takes the complex algebra $\mathfrak{sl}_2(\mathbb{C})$ as a real algebra of dimension $6$, with the basis $e, h, f, ie, ih, if$.
 
 | Real Lie algebra | dimension | signature of $\kappa$ |
@@ -88,9 +84,9 @@ The Go package gives the table below. The last row takes the complex algebra $\m
 
 ## Negative definite Killing forms
 
-For $n \ge 3$, the form $\kappa(x, x) = (n - 2)\operatorname{tr}(x^2) = -(n - 2)\sum_{i,j} x_{ij}^2$ on $\mathfrak{so}_n$ over $\mathbb{R}$ is negative definite, as the table shows for $n = 3, 4, 5$. Let $L$ be any real Lie algebra whose Killing form is negative definite. Then $L$ is semisimple, or $0$, and $-\kappa$ is an inner product on $L$. By @eq:kill-skew each $\operatorname{ad} x$ is a skew-symmetric matrix in an orthonormal basis for $-\kappa$. So $\operatorname{ad} x$ is diagonalizable over $\mathbb{C}$ with imaginary eigenvalues. For $x \neq 0$ it is never nilpotent, since $\operatorname{tr}((\operatorname{ad} x)^2) = \kappa(x, x) < 0$. In $\mathfrak{sl}_2(\mathbb{R})$ the element $e$ has a nilpotent $\operatorname{ad} e$, which is a second reason why it is not $\mathfrak{so}_3$.
+For $n \ge 3$, the form $\kappa(x, x) = (n - 2)\operatorname{tr}(x^2) = -(n - 2)\sum_{i,j} x_{ij}^2$ on $\mathfrak{so}_n$ over $\mathbb{R}$ is negative definite. Let $L$ be any real Lie algebra whose Killing form is negative definite. Then $L$ is semisimple, or $0$, and $-\kappa$ is an inner product on $L$. By @eq:kill-skew each $\operatorname{ad} x$ is a skew-symmetric matrix in an orthonormal basis for $-\kappa$. So $\operatorname{ad} x$ is diagonalizable over $\mathbb{C}$ with imaginary eigenvalues. For $x \neq 0$ it is not nilpotent, since $\operatorname{tr}((\operatorname{ad} x)^2) = \kappa(x, x) < 0$. In $\mathfrak{sl}_2(\mathbb{R})$ the map $\operatorname{ad} e$ is nilpotent.
 
-A real Lie algebra $L$ is called a real form of a complex Lie algebra $M$ when $L_{\mathbb{C}} \cong M$. So $\mathfrak{sl}_2(\mathbb{C})$ has the real forms $\mathfrak{sl}_2(\mathbb{R})$ and $\mathfrak{so}_3$, and $\mathfrak{so}_4$ is a real form of $\mathfrak{sl}_2(\mathbb{C}) \times \mathfrak{sl}_2(\mathbb{C})$. Cartan classified the real forms of all simple complex Lie algebras. This book does not use his classification. From Chapter 5 on we work over $\mathbb{C}$.
+A real Lie algebra $L$ is called a real form of a complex Lie algebra $M$ when $L_{\mathbb{C}} \cong M$. So $\mathfrak{sl}_2(\mathbb{C})$ has the real forms $\mathfrak{sl}_2(\mathbb{R})$ and $\mathfrak{so}_3$. Cartan classified the real forms of all simple complex Lie algebras. This book does not use his classification. From Chapter 5 on we work over $\mathbb{C}$.
 
 ::: check chk:kill-real-forms
 1. Find the signature of $\kappa$ on $\mathfrak{so}_3 \times \mathfrak{sl}_2(\mathbb{R})$.

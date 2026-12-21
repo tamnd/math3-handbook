@@ -6223,3 +6223,52 @@
   home: A9/01-lie-algebras/07-lalg-representations
   prerequisites: [lie-module]
   mathlib: LieModule.IsIrreducible
+- id: trace-form
+  term:
+    en: trace form
+    vi: dạng vết
+  forms:
+    en: [trace forms, trace form of a representation]
+    vi: [các dạng vết, dạng vết của một biểu diễn]
+  home: A9/04-killing-form/02-kill-trace-forms
+  prerequisites: [bilinear-form]
+  mathlib: LieModule.traceForm
+- id: invariant-bilinear-form
+  term:
+    en: invariant bilinear form
+    vi: dạng song tuyến bất biến
+  forms:
+    en: [invariant bilinear forms, invariant form, invariant forms, associative bilinear form]
+    vi: [các dạng song tuyến bất biến, dạng bất biến]
+  home: A9/04-killing-form/02-kill-trace-forms
+  prerequisites: [bilinear-form]
+- id: killing-form
+  term:
+    en: Killing form
+    vi: dạng Killing
+  forms:
+    en: [Killing forms]
+    vi: [các dạng Killing]
+  home: A9/04-killing-form/02-kill-trace-forms
+  prerequisites: [trace-form, invariant-bilinear-form]
+  mathlib: killingForm
+- id: cartan-solvability-criterion
+  term:
+    en: Cartan's criterion for solvability
+    vi: tiêu chuẩn Cartan cho tính giải được
+  forms:
+    en: [Cartan's criterion for solvable Lie algebras]
+    vi: [tiêu chuẩn giải được của Cartan]
+  home: A9/04-killing-form/04-kill-solvability
+  prerequisites: [trace-form, solvable-lie-algebra, engel-theorem]
+  mathlib: LieAlgebra.isSolvable_of_killingForm_apply_lie_eq_zero
+- id: cartan-semisimplicity-criterion
+  term:
+    en: Cartan's criterion for semisimplicity
+    vi: tiêu chuẩn Cartan cho tính nửa đơn
+  forms:
+    en: [Cartan's criterion for semisimple Lie algebras]
+    vi: [tiêu chuẩn nửa đơn của Cartan]
+  home: A9/04-killing-form/05-kill-semisimplicity
+  prerequisites: [killing-form, semisimple-lie-algebra, nondegenerate-form]
+  mathlib: LieAlgebra.hasTrivialRadical_iff_isKilling

@@ -2,7 +2,7 @@
 title: Simple ideals
 ---
 
-A Lie algebra is simple when it is not abelian and has no ideals other than $0$ and itself (Chapter 1). Each simple algebra is semisimple (@ex:nsol-semisimple-examples). This section shows that the simple algebras are the building blocks of all semisimple ones. We keep $k \subseteq \mathbb{C}$.
+A Lie algebra is simple when it is not abelian and has no ideals other than $0$ and itself (Chapter 1). Each simple algebra is semisimple (@ex:nsol-semisimple-examples). We keep $k \subseteq \mathbb{C}$.
 
 ## Splitting off an ideal
 
@@ -30,9 +30,7 @@ Every simple ideal of $L$ is one of the $L_i$. For $i \neq j$, $[L_i, L_j] = 0$ 
 *The last claim.* For $i \neq j$, $[L_i, L_j] \subseteq L_i \cap L_j = 0$. So for $x \in L_i$ and $y \in L_j$ the map $\operatorname{ad} y$ sends $L$ into $L_j$, and $\operatorname{ad} x$ sends $L_j$ to $0$. Thus $\operatorname{ad} x \operatorname{ad} y = 0$, and $\kappa(x, y) = 0$.
 :::
 
-The decomposition is unique as a set of subspaces of $L$, not only up to isomorphism. This is different from vector spaces, where a plane is a direct sum of two lines in many ways.
-
-The converse of the theorem also holds. Let $L = L_1 \oplus \dots \oplus L_m$ with $m \ge 1$ and simple ideals $L_i$. As in the last part of the proof, $\kappa(L_i, L_j) = 0$ for $i \neq j$. On $L_i$, $\kappa$ is the Killing form of $L_i$, which is nondegenerate, since a simple algebra is semisimple. So the matrix of $\kappa$ has invertible blocks on the diagonal and zeros elsewhere. Hence $\kappa$ is nondegenerate, and $L$ is semisimple.
+Conversely, let $L = L_1 \oplus \dots \oplus L_m$ with $m \ge 1$ and simple ideals $L_i$. As in the last part of the proof, $\kappa(L_i, L_j) = 0$ for $i \neq j$. On $L_i$, $\kappa$ is the Killing form of $L_i$, which is nondegenerate. So $\kappa$ is nondegenerate, and $L$ is semisimple.
 
 ## All ideals and all quotients
 
@@ -52,7 +50,7 @@ For part 2, $[L_i, L_i]$ is a nonzero ideal of the simple algebra $L_i$, so $[L_
 For part 3, $L = I \oplus I^{\perp}$ by @lem:kill-split, so the quotient map $L \to L/I$ restricts to a bijective homomorphism $I^{\perp} \to L/I$. Since $I \neq L$, $I^{\perp} \neq 0$, and it is semisimple.
 :::
 
-Part 2 gives a test. An algebra with $[L, L] \neq L$ is not semisimple, which again excludes $\mathfrak{gl}_n$ and all solvable $L \neq 0$. The converse fails: the algebra $L$ of @ex:kill-affine has $[L, L] = L$.
+The converse of part 2 fails: the algebra $L$ of @exr:kill-affine has $[L, L] = L$ and is not semisimple.
 
 ::: example ex:kill-so4 (The two ideals of so_4)
 Let $k = \mathbb{C}$. For $a \neq b$ put $M_{ab} = E_{ba} - E_{ab}$ in $\mathfrak{so}_4$, and
@@ -70,9 +68,7 @@ By @cor:kill-ideals the ideals of $\mathfrak{so}_4$ are $0$, $I$, $I^{\perp}$ an
 The matrix of $\kappa$ on $\mathfrak{so}_4$ in the basis $X_1, X_2, X_3, Y_1, Y_2, Y_3$. It is diagonal with the six entries $-2$. The two shaded $3 \times 3$ blocks are the ideals $I$ and $I^{\perp}$, two copies of $\mathfrak{sl}_2$. At the right are the matrices of $2X_1$ and $2Y_1$.
 :::
 
-::: example ex:kill-gl-split (The general linear algebra)
-The algebra $\mathfrak{gl}_n$ is not semisimple, but in characteristic $0$ it splits: $\mathfrak{gl}_n = \mathfrak{sl}_n \oplus kI$, since $x = (x - \frac{\operatorname{tr} x}{n}I) + \frac{\operatorname{tr} x}{n}I$. Both summands are ideals. The Killing form is $2n\operatorname{tr}(xy)$ on the first and $0$ on the second. Its radical is the center $kI$.
-:::
+The algebra $\mathfrak{gl}_n$ is not semisimple, but it splits too. In characteristic $0$, $\mathfrak{gl}_n = \mathfrak{sl}_n \oplus kI$, a sum of two ideals. The second is the center and the radical of $\kappa$.
 
 ::: check chk:kill-simple-ideals
 1. A semisimple algebra $L$ has dimension $6$ and an ideal of dimension $3$. How many simple ideals does it have, and how many ideals? Use that no semisimple algebra has dimension $1$ or $2$.

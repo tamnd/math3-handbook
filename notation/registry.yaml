@@ -581,6 +581,9 @@ symbols:
     meaning: the orthogonal complement of a subspace
     concept: orthogonal-complement
     volume: A1
+    local:
+      - scope: A9
+        meaning: the orthogonal space of a subspace U of a Lie algebra under a symmetric invariant form
   - latex: 'P'
     meaning: the projection matrix on a subspace
     concept: projection-matrix
@@ -4816,6 +4819,8 @@ symbols:
         meaning: 'the ratio $L/\mu$ with the constant $L$ of the terms'
       - scope: C5/04-ridge-lasso
         meaning: the constant of the restricted eigenvalue condition of the lasso
+      - scope: A9
+        meaning: the Killing form of a Lie algebra, tr(ad x ad y)
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -8095,4 +8100,13 @@ symbols:
   - latex: 'f'
     meaning: the element E_21 of sl_2, with [h, f] = -2f and [e, f] = h
     concept: special-linear-lie-algebra
+    volume: A9
+  # A9 Lie Algebras, Chapter 4
+  - latex: '\beta_V'
+    meaning: the trace form of a module V of a Lie algebra, tr(x_V y_V)
+    concept: trace-form
+    volume: A9
+  - latex: '\operatorname{rad} \kappa'
+    meaning: the radical of the Killing form, the elements orthogonal to the whole Lie algebra
+    concept: killing-form
     volume: A9
