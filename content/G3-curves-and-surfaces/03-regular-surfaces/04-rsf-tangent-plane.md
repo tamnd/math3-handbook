@@ -12,6 +12,9 @@ A [curve on a surface]{.idx} $S$ is a smooth map $\boldsymbol{\alpha} \colon (-\
 Let $S$ be a regular surface and $\mathbf{p} \in S$. A vector $\mathbf{w} \in \mathbb{R}^3$ is a [tangent vector]{.idx} of $S$ at $\mathbf{p}$ when $\mathbf{w} = \boldsymbol{\alpha}'(0)$ for a curve $\boldsymbol{\alpha}$ on $S$ with $\boldsymbol{\alpha}(0) = \mathbf{p}$. The set of tangent vectors at $\mathbf{p}$ is the **tangent plane** $T_{\mathbf{p}}S$.
 :::
 
+::: lean def:rsf-tangent-plane
+:::
+
 This is the [[tangent-space-level-set|tangent space]] of N2 (@def:tangent-space-level-set), with smooth curves in place of curves of class $C^1$. The next theorem shows that the name "plane" is right.
 
 ::: theorem thm:rsf-tangent-plane (The tangent plane in a chart)
@@ -24,6 +27,9 @@ Let $(a, b) \in \mathbb{R}^2$. The curve $\boldsymbol{\alpha}(t) = \mathbf{x}(\m
 Conversely let $\boldsymbol{\alpha}$ be a curve on $S$ with $\boldsymbol{\alpha}(0) = \mathbf{p}$. Take $W$ and $\mathbf{G}$ of @lem:rsf-smooth-inverse. For small $t$ the point $\boldsymbol{\alpha}(t)$ lies in $W \cap S$, so $\boldsymbol{\beta}(t) = \mathbf{G}(\boldsymbol{\alpha}(t))$ is a smooth curve in $U$ with $\mathbf{x}(\boldsymbol{\beta}(t)) = \boldsymbol{\alpha}(t)$. If $\boldsymbol{\beta}(t) = (u(t), v(t))$, the chain rule gives
 $$ \boldsymbol{\alpha}'(0) = u'(0)\,\mathbf{x}_u(\mathbf{q}) + v'(0)\,\mathbf{x}_v(\mathbf{q}) \in d\mathbf{x}_{\mathbf{q}}(\mathbb{R}^2) . $$ {#eq:rsf-velocity}
 The definition of $T_{\mathbf{p}}S$ does not mention a chart, so the plane is the same for every chart.
+:::
+
+::: lean thm:rsf-tangent-plane
 :::
 
 @fig:rsf-tangent-plane shows a curve on a surface and its velocity in the tangent plane. The curve $\boldsymbol{\beta} = (u(t), v(t))$ of the proof is the curve $\boldsymbol{\alpha}$ in coordinates, and @eq:rsf-velocity says that its velocity has the coordinates $(u'(0), v'(0))$ in the basis $\mathbf{x}_u$, $\mathbf{x}_v$ of $T_{\mathbf{p}}S$. The affine plane $\mathbf{p} + T_{\mathbf{p}}S$ is the plane that touches $S$ at $\mathbf{p}$. It is the [[tangent-plane|tangent plane]] of a graph in N2, and the plane of @def:surf-tangent-plane for a patch.
@@ -40,6 +46,9 @@ Let $S = F^{-1}(c)$ as in @thm:rsf-level-set. Then $T_{\mathbf{p}}S = \nabla F(\
 For a curve $\boldsymbol{\alpha}$ on $S$ through $\mathbf{p}$, $F(\boldsymbol{\alpha}(t)) = c$ for all $t$, so $\nabla F(\mathbf{p}) \cdot \boldsymbol{\alpha}'(0) = 0$. So $T_{\mathbf{p}}S \subseteq \nabla F(\mathbf{p})^\perp$. Both are planes, since $\nabla F(\mathbf{p}) \ne \mathbf{0}$, so they are equal. This is also @prop:tangent-space-kernel.
 :::
 
+::: lean cor:rsf-level-tangent
+:::
+
 A unit vector orthogonal to $T_{\mathbf{p}}S$ is a [unit normal]{.idx} of $S$ at $\mathbf{p}$. There are two, and in a chart they are
 $$ \pm \frac{\mathbf{x}_u \times \mathbf{x}_v}{\lVert \mathbf{x}_u \times \mathbf{x}_v \rVert} . $$ {#eq:rsf-unit-normal}
 For a level set they are $\pm \nabla F/\lVert \nabla F \rVert$. On the sphere $S^2$ the unit normals at $\mathbf{p}$ are $\pm\mathbf{p}$, since $\nabla(x^2 + y^2 + z^2) = 2\mathbf{p}$, and $T_{\mathbf{p}}S^2 = \mathbf{p}^\perp$.
@@ -50,6 +59,9 @@ For a level set they are $\pm \nabla F/\lVert \nabla F \rVert$. On the sphere $S
 Let $\boldsymbol{\varphi} \colon A \to S_2$ be a smooth map on an open set $A$ of a regular surface $S_1$, and let $\mathbf{p} \in A$. The **differential of the map** at $\mathbf{p}$ is the map $d\boldsymbol{\varphi}_{\mathbf{p}} \colon T_{\mathbf{p}}S_1 \to T_{\boldsymbol{\varphi}(\mathbf{p})}S_2$ with
 $$ d\boldsymbol{\varphi}_{\mathbf{p}}(\boldsymbol{\alpha}'(0)) = (\boldsymbol{\varphi} \circ \boldsymbol{\alpha})'(0) $$
 for each curve $\boldsymbol{\alpha}$ on $S_1$ with $\boldsymbol{\alpha}(0) = \mathbf{p}$.
+:::
+
+::: lean def:rsf-differential
 :::
 
 ::: proposition prop:rsf-differential (The differential is linear)

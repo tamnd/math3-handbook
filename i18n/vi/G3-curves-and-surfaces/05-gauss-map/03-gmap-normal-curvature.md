@@ -1,7 +1,7 @@
 ---
 title: "Độ cong pháp tuyến"
 source: content/G3-curves-and-surfaces/05-gauss-map/03-gmap-normal-curvature.md
-source_hash: "375dee3b"
+source_hash: "1bac6342"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Trong chương này $\mathbf{N}$ là pháp tuyến của mặt, nên ta viết $
 **Độ cong pháp tuyến** của $\boldsymbol{\alpha}$ tại $\mathbf{p}$ là thành phần của gia tốc của nó theo pháp tuyến của mặt,
 $$ k_n = \langle \boldsymbol{\alpha}''(0), \mathbf{N}(\mathbf{p}) \rangle = \kappa \cos\theta , $$ {#eq:gmap-kn}
 trong đó $\theta$ là góc giữa $\mathbf{n}$ và $\mathbf{N}(\mathbf{p})$. Khi $\kappa = 0$ ta có $k_n = 0$.
+:::
+
+::: lean def:gmap-normal-curvature
 :::
 
 Độ cong pháp tuyến là độ cong của đường cong khi nhìn từ bên cạnh, theo phương $\mathbf{T}$: gia tốc của nó được chiếu lên đường thẳng của $\mathbf{N}$. Phần còn lại của $\boldsymbol{\alpha}''$ nằm trong mặt phẳng tiếp xúc, và Chương 8 nghiên cứu nó dưới tên độ cong trắc địa. Giống như $\mathbf{N}$, số $k_n$ đổi dấu theo định hướng.
@@ -36,6 +39,9 @@ $$ \langle \mathbf{o} - \mathbf{c}, \mathbf{n} \rangle = \frac{\cos\theta}{k_n} 
 Vậy $\mathbf{o} - \mathbf{c}$ trực giao với mặt phẳng của đường tròn. Mỗi điểm $\mathbf{q}$ của đường tròn có $\lVert \mathbf{q} - \mathbf{o} \rVert^2 = \rho^2 + \lVert \mathbf{c} - \mathbf{o} \rVert^2$, và
 $$ \lVert \mathbf{c} - \mathbf{o} \rVert^2 = \frac{1}{\kappa^2} - \frac{2\cos\theta}{\kappa k_n} + \frac{1}{k_n^2} = \frac{1}{k_n^2} - \frac{1}{\kappa^2} , $$
 cũng nhờ $\cos\theta = k_n/\kappa$. Vậy $\lVert \mathbf{q} - \mathbf{o} \rVert^2 = R^2$.
+:::
+
+::: lean thm:gmap-meusnier
 :::
 
 Mặt cầu của định lý là mặt cầu Meusnier tại $\mathbf{p}$ theo phương $\mathbf{T}$. Cả hai phần của khẳng định thường được gọi là **định lý Meusnier**. Bán kính cong $1/\kappa = \cos\theta / k_n$ của một đường cong lớn nhất khi $\theta = 0$, tức là khi mặt phẳng mật tiếp của nó chứa $\mathbf{N}$. Một mặt phẳng nghiêng khỏi $\mathbf{N}$ một góc $\theta$ cắt mặt theo một đường cong cong hơn, với hệ số $1/\cos\theta$.

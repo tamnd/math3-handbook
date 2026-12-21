@@ -55,6 +55,9 @@ $$ K = -\frac{1}{2EG} \left[ E_{vv} + G_{uu} - \frac{E_v^2}{2E} - \frac{E_vG_v}{
 On the other side, let $W = \sqrt{EG}$. Then $W_v/W = \frac12(E_v/E + G_v/G)$, so $(E_v/W)_v = \frac1W\big(E_{vv} - \frac{E_v^2}{2E} - \frac{E_vG_v}{2G}\big)$. In the same way $(G_u/W)_u = \frac1W\big(G_{uu} - \frac{E_uG_u}{2E} - \frac{G_u^2}{2G}\big)$. Their sum times $-1/(2W)$ is the bracket above times $-1/(2EG)$.
 :::
 
+::: lean thm:egr-orthogonal
+:::
+
 ::: theorem thm:egr-isothermal (K in isothermal coordinates)
 If $E = G = \lambda$ and $F = 0$, then
 $$ K = -\frac{\Delta (\log\lambda)}{2\lambda} , \qquad \Delta = \frac{\partial^2}{\partial u^2} + \frac{\partial^2}{\partial v^2} . $$ {#eq:egr-isothermal}
@@ -62,6 +65,9 @@ $$ K = -\frac{\Delta (\log\lambda)}{2\lambda} , \qquad \Delta = \frac{\partial^2
 
 ::: proof
 Here $\sqrt{EG} = \lambda$, $E_v/\lambda = (\log\lambda)_v$ and $G_u/\lambda = (\log\lambda)_u$. So @eq:egr-orthogonal is $K = -\frac{1}{2\lambda}\big( (\log\lambda)_{vv} + (\log\lambda)_{uu} \big)$.
+:::
+
+::: lean thm:egr-isothermal
 :::
 
 By @thm:ffm-isothermal-existence each point has a chart with isothermal coordinates, so the [[laplacian|Laplacian]] formula applies on any surface. In particular, an isothermal chart has $K = 0$ exactly where $\log\lambda$ satisfies $\Delta(\log\lambda) = 0$, so the flat metrics among them come from the [[harmonic-function|harmonic functions]].
@@ -82,6 +88,9 @@ Input: functions $E$, $F$, $G$ on $U$, a point $(u, v)$ and a step $h$.
 1. Evaluate $E$, $F$, $G$ at the nine points $(u + ih, v + jh)$ with $i, j \in \{ -1, 0, 1 \}$.
 2. Compute the first derivatives by central differences, and $E_{vv}$, $G_{uu}$ and $F_{uv}$ by the second differences $(a_{+} - 2a_0 + a_{-})/h^2$ and $(a_{++} - a_{+-} - a_{-+} + a_{--})/(4h^2)$.
 3. Return the value of @eq:egr-brioschi.
+:::
+
+::: lean alg:egr-brioschi
 :::
 
 ```go file=examples/G3/surface/intrinsic.go region=brioschi

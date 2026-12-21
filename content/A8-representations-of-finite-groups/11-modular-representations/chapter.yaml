@@ -1,0 +1,5 @@
+title: A first look at modular representations
+budget: 24
+concepts: [modular-representation, p-regular-element, brauer-character, reduction-of-representation, decomposition-matrix, cartan-matrix-group, block-of-group-algebra]
+figures: [a8-modr-opening, a8-modr-jordan, a8-modr-loewy, a8-modr-regular-classes, a8-modr-lift, a8-modr-decomposition, a8-modr-cartan, a8-modr-blocks, a8-modr-defect, a8-modr-map]
+sources: [brauernesbitt1941, curtis1999, alperin1986, webb2016, serre1977, mathlib2026]

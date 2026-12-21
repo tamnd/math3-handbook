@@ -1,7 +1,7 @@
 ---
 title: Định lý phạm trù Baire
 source: content/N3-real-analysis/09-baire/02-baire-theorem.md
-source_hash: "85b5af9e"
+source_hash: "b62f7fe9"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Các tập $B_n$ khác rỗng, đóng và lồng nhau, và đường kính của
 ::: lean thm:baire-category
 :::
 
-@fig:baire-nested-balls minh họa cách dựng trong mặt phẳng, ở đó mỗi $U_n$ là phần bù của một đường cong. Các đường cong là tập đóng và không chứa hình tròn nào, nên phần bù của chúng là các tập mở trù mật. Mỗi hình cầu mới nằm trong hình cầu trước và không giao với đường cong tiếp theo.
+@fig:baire-nested-balls minh họa cách dựng trong mặt phẳng, ở đó mỗi $U_n$ là phần bù của một đường cong. Các đường cong là tập đóng và không chứa hình tròn nào, nên phần bù của chúng là các tập mở trù mật.
 
 ::: figure fig:baire-nested-balls {fig=n3-baire-nested-balls width=0.8}
 Chứng minh của @thm:baire-category trong mặt phẳng, với $U_n$ là phần bù của đường cong $C_n$. (a) Hình cầu $B_1$ không giao với đường cong $C_1$, và hình cầu $B_2$ bên trong nó không giao với $C_2$. (b) Hình vuông nét đứt của (a), phóng to: $B_3$ nằm trong $B_2$ và không giao với $C_3$, và $B_4$ nằm trong $B_3$ và không giao với $C_4$. Mỗi bán kính nhỏ hơn một nửa bán kính trước, nên các hình cầu thu lại về một điểm, điểm này không nằm trên đường cong nào.
@@ -55,7 +55,7 @@ Cho $X$ là một không gian mêtric đầy đủ khác rỗng.
 ::: lean cor:baire-category
 :::
 
-Phần 3 là dạng mà phần lớn các ứng dụng dùng. Một không gian đầy đủ được phủ bởi đếm được các tập đóng thì có một hình cầu nằm trong một tập trong số đó. Các ứng dụng ở những mục sau chọn các tập đóng $F_n$ bằng một cận phụ thuộc số $n$, rồi phần 3 cho một hình cầu trên đó cận ấy đúng.
+Phần 3 là dạng mà phần lớn các ứng dụng dùng. Các ứng dụng ở những mục sau chọn các tập đóng $F_n$ bằng một cận phụ thuộc số $n$, rồi phần 3 cho một hình cầu trên đó cận ấy đúng.
 
 ## Không gian Baire
 
@@ -76,11 +76,11 @@ Vậy @thm:baire-category nói rằng mỗi không gian mêtric đầy đủ là
 3. Khoảng $(0, 1)$ với khoảng cách $|x - y|$ không đầy đủ. Ánh xạ $h(t) = \tan(\pi t - \tfrac{\pi}{2})$ là một song ánh liên tục lên $\mathbb{R}$ có nghịch đảo liên tục. Nó biến tập mở thành tập mở và tập trù mật thành tập trù mật, theo cả hai chiều. Vậy $(0, 1)$ là một không gian Baire, vì $\mathbb{R}$ là một không gian Baire.
 :::
 
-Ví dụ 3 cho thấy tính chất Baire là một tính chất của các tập mở, còn tính đầy đủ phụ thuộc vào mêtric. Một định lý của Alexandroff, được chứng minh trong Chương 1 của [@kechris1995], nói rằng mỗi tập con $G_\delta$ của một không gian mêtric đầy đủ có một mêtric đầy đủ với cùng các tập mở. Vậy mỗi tập như vậy là một không gian Baire.
+Ví dụ 3 cho thấy tính chất Baire là một tính chất của các tập mở, còn tính đầy đủ phụ thuộc vào mêtric.
 
 ## Phạm trù và kích thước
 
-Theo ngôn ngữ của Baire, một tập gầy thuộc phạm trù thứ nhất, và một tập không gầy thuộc phạm trù thứ hai. Định lý nói rằng một không gian đầy đủ khác rỗng thuộc phạm trù thứ hai trong chính nó, và điều này giải thích tên gọi của định lý. Một tập gầy là nhỏ, và một tập phần dư là lớn, theo một nghĩa khác với kích thước tính bằng cách đếm. Tập Cantor không đếm được và gầy. Chương 13 giới thiệu một nghĩa thứ ba, các tập có độ đo không. Hai nghĩa này không trùng nhau, và sách của Oxtoby so sánh chúng [@oxtoby1980].
+Theo ngôn ngữ của Baire, một tập gầy thuộc phạm trù thứ nhất, và một tập không gầy thuộc phạm trù thứ hai. Định lý nói rằng một không gian đầy đủ khác rỗng thuộc phạm trù thứ hai trong chính nó, và điều này giải thích tên gọi của định lý. Một tập gầy là nhỏ, và một tập phần dư là lớn, theo một nghĩa khác với kích thước tính bằng cách đếm. Chương 13 giới thiệu một nghĩa thứ ba, các tập có độ đo không. Hai nghĩa này không trùng nhau, và sách của Oxtoby so sánh chúng [@oxtoby1980].
 
 ::: check chk:baire-theorem
 1. Trong chứng minh của @thm:baire-category, vì sao dùng các hình cầu đóng $B_n$ mà không dùng các hình cầu mở $B(c_n, r_n)$?

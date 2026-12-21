@@ -20,6 +20,9 @@ Now let $\boldsymbol{\alpha} \colon [0, \ell] \to S$ be a closed curvilinear pol
 Let $\boldsymbol{\alpha}$ be a closed curvilinear polygon on an oriented surface, with $\boldsymbol{\alpha}(0) = \boldsymbol{\alpha}(\ell) = \mathbf{p}$. The **holonomy angle** of $\boldsymbol{\alpha}$ is the number $\Delta$, defined up to a multiple of $2\pi$, such that parallel transport along $\boldsymbol{\alpha}$ maps each tangent vector at $\mathbf{p}$ to the same vector turned by $\Delta$ in $T_{\mathbf{p}}S$.
 :::
 
+::: lean def:lgb-holonomy
+:::
+
 In the plane a parallel field is constant, so every closed curve has the holonomy angle $0$. On a surface the holonomy angle measures how far the surface is from a plane inside the curve.
 
 ## The holonomy theorem
@@ -69,6 +72,9 @@ Input: a chart $\mathbf{x}$, a closed curve given as pieces $t \mapsto (u(t), v(
 1. Start with $\mathbf{w} = \mathbf{x}_u/\lVert \mathbf{x}_u \rVert$ at the first point.
 2. On each piece, take $n$ steps of the classical Runge-Kutta method for @eq:lgb-transport-ode, with $\mathbf{N}'$ from central differences. After each step, take away the normal part of $\mathbf{w}$ at the new point and restore its length.
 3. Return the angle from the first vector $\mathbf{w}_0$ to the last vector $\mathbf{w}_1$, as $\operatorname{atan2}(\mathbf{N} \cdot (\mathbf{w}_0 \times \mathbf{w}_1), \ \mathbf{w}_0 \cdot \mathbf{w}_1)$.
+:::
+
+::: lean alg:lgb-holonomy
 :::
 
 ```go file=examples/G3/holonomy/holonomy.go region=transport

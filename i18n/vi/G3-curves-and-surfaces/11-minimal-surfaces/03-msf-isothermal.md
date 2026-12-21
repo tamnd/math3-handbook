@@ -1,7 +1,7 @@
 ---
 title: "Tọa độ đẳng nhiệt"
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/03-msf-isothermal.md
-source_hash: "6b351a39"
+source_hash: "161310ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Vậy $\mathbf{x}$ là cực tiểu khi và chỉ khi ba hàm tọa độ của 
 Lấy đạo hàm $\langle \mathbf{x}_u, \mathbf{x}_u \rangle = \langle \mathbf{x}_v, \mathbf{x}_v \rangle$ theo $u$, và $\langle \mathbf{x}_u, \mathbf{x}_v \rangle = 0$ theo $v$:
 $$ \langle \mathbf{x}_{uu}, \mathbf{x}_u \rangle = \langle \mathbf{x}_{uv}, \mathbf{x}_v \rangle , \qquad \langle \mathbf{x}_{uv}, \mathbf{x}_v \rangle + \langle \mathbf{x}_u, \mathbf{x}_{vv} \rangle = 0 . $$
 Gộp lại chúng cho $\langle \mathbf{x}_{uu} + \mathbf{x}_{vv}, \mathbf{x}_u \rangle = 0$. Tương tự $\langle \mathbf{x}_{uu} + \mathbf{x}_{vv}, \mathbf{x}_v \rangle = 0$. Vậy $\Delta\mathbf{x}$ là một bội của $N$, và bội đó là $\langle \Delta\mathbf{x}, N \rangle = e + g$. Với $E = G = \lambda^2$ và $F = 0$, @eq:msf-mean nói rằng $H = (e + g)/(2\lambda^2)$. Điều này cho @eq:msf-laplace. Vì $\lambda \ne 0$, ta có $H = 0$ khi và chỉ khi $\Delta\mathbf{x} = \mathbf{0}$.
+:::
+
+::: lean thm:msf-harmonic
 :::
 
 Định lý cho một chứng minh thứ hai rằng mặt Enneper là cực tiểu: các tọa độ $u - u^3/3 + uv^2$, $v - v^3/3 + vu^2$ và $u^2 - v^2$ của nó là điều hòa. Nó cũng cho phần thứ hai của câu chuyện về @prop:ffm-helicoid-catenoid.

@@ -1,0 +1,11 @@
+key: coxlittleoshea2015
+type: book
+authors: [David A. Cox, John Little, Donal O'Shea]
+title: "Ideals, Varieties, and Algorithms: An Introduction to Computational Algebraic Geometry and Commutative Algebra"
+publisher: Springer
+series: Undergraduate Texts in Mathematics
+year: 2015
+edition: 4
+doi: 10.1007/978-3-319-16721-3
+open: false
+note: Chapter 2 treats monomial orders, the division algorithm, Gröbner bases and Buchberger's algorithm. Chapter 3 treats elimination, Chapter 4 the algebra and geometry of ideals with the Nullstellensatz, and Chapter 9 the dimension of a variety through Hilbert functions.

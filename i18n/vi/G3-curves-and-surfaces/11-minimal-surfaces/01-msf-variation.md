@@ -1,7 +1,7 @@
 ---
 title: "Biến phân thứ nhất của diện tích"
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/01-msf-variation.md
-source_hash: "93d85348"
+source_hash: "d6d1b8f2"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cho $D \subseteq U$ là một tập mở bị chặn có bao đóng $\overline D
 $$ \mathbf{x}^t(u, v) = \mathbf{x}(u, v) + t \, \varphi(u, v) \, N(u, v) , \qquad (u, v) \in \overline D , \quad t \in (-\varepsilon, \varepsilon) . $$ {#eq:msf-variation}
 Hàm diện tích của nó là
 $$ A(t) = \iint_D \lVert \mathbf{x}^t_u \times \mathbf{x}^t_v \rVert \, du \, dv . $$
+:::
+
+::: lean def:msf-normal-variation
 :::
 
 Với $t = 0$ ánh xạ $\mathbf{x}^0$ là $\mathbf{x}$, và $A(0)$ là diện tích của $\mathbf{x}(D)$ theo @def:ffm-area. Nếu $\varphi = 0$ gần biên của $D$, thì mọi ánh xạ $\mathbf{x}^t$ có cùng một đường cong biên, như với một màng xà phòng có khung dây cố định. Một biến phân loại này được vẽ trong @fig:msf-variation.
@@ -54,6 +57,9 @@ $$ \Big\lvert A(t) - A(0) + 2t \iint_D H \varphi \sqrt{EG - F^2} \, du \, dv \Bi
 với một hằng số $C'$. Chia cho $t$ và cho $t \to 0$.
 :::
 
+::: lean thm:msf-first-variation
+:::
+
 ::: example ex:msf-sphere-variation (Một mặt cầu lớn dần)
 Trên mặt cầu bán kính $r$ tâm tại gốc tọa độ, lấy pháp tuyến hướng ra ngoài $N = \mathbf{x}/r$ và $\varphi = 1$. Khi đó $N_u = \mathbf{x}_u / r$, nên $e = -E/r$, $f = -F/r$, $g = -G/r$, và $H = -1/r$. Biến phân $\mathbf{x}^t = (1 + t/r)\mathbf{x}$ là mặt cầu bán kính $r + t$. Công thức cho $A'(0) = -2 \cdot (-1/r) \cdot 4\pi r^2 = 8\pi r$, chính là đạo hàm của $4\pi(r + t)^2$ tại $t = 0$.
 :::
@@ -64,6 +70,9 @@ Dấu trong @eq:msf-first-variation có một ý nghĩa. Vectơ $HN$ không ph�
 
 ::: definition def:msf-minimal-surface (Mặt cực tiểu)
 Một mặt chính quy là một **mặt cực tiểu** nếu độ cong trung bình của nó bằng $0$ tại mọi điểm. Một tham số hóa $\mathbf{x}$ là cực tiểu nếu $H = 0$ trên miền xác định của nó.
+:::
+
+::: lean def:msf-minimal-surface
 :::
 
 Điều kiện $H = 0$ không phụ thuộc vào việc chọn pháp tuyến đơn vị, nên nó được định nghĩa trên mọi mặt chính quy, kể cả các mặt không định hướng được. Cái tên đến từ định lý tiếp theo: các mặt cực tiểu là các điểm tới hạn của diện tích. Nhiều mặt trong số đó không có diện tích nhỏ nhất với biên của chúng (@sec:msf-plateau), nên ở đây “cực tiểu” có nghĩa là “tới hạn”.
@@ -91,6 +100,9 @@ $$ (1 + h_y^2) \, h_{xx} - 2 h_x h_y \, h_{xy} + (1 + h_x^2) \, h_{yy} = 0 . $$ 
 
 ::: proof
 Bản đồ $\mathbf{x}(x, y) = (x, y, h)$ có $\mathbf{x}_x = (1, 0, h_x)$ và $\mathbf{x}_y = (0, 1, h_y)$. Vậy $E = 1 + h_x^2$, $F = h_x h_y$, $G = 1 + h_y^2$ và $EG - F^2 = W^2$, và $\mathbf{x}_x \times \mathbf{x}_y = (-h_x, -h_y, 1)$ cho $N$. Các đạo hàm cấp hai là $(0, 0, h_{xx})$, $(0, 0, h_{xy})$ và $(0, 0, h_{yy})$, nên $e = h_{xx}/W$, $f = h_{xy}/W$ và $g = h_{yy}/W$ theo @lem:gmap-second-form-coefficients. Đặt các giá trị này vào @eq:msf-mean.
+:::
+
+::: lean prop:msf-minimal-equation
 :::
 
 Phương trình @eq:msf-minimal-equation là **phương trình mặt cực tiểu**. Vế trái $M$ của nó cũng bằng $W^3 \operatorname{div}(\nabla h / W)$, dạng mà Lagrange tìm ra làm điều kiện cho diện tích tới hạn (@exr:msf-graph-equation). Các hàm afin $h = a + bx + cy$ là nghiệm, và đồ thị của chúng là các mặt phẳng. Lagrange không tìm được nghiệm nào khác, và Meusnier tìm ra những nghiệm đầu tiên không phải mặt phẳng: mặt dây xích và mặt đinh ốc của @sec:msf-examples.

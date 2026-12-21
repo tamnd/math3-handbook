@@ -1,7 +1,7 @@
 ---
 title: "Bài toán Plateau"
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/06-msf-plateau.md
-source_hash: "2b3c1515"
+source_hash: "a414f509"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Plateau làm nhiều thí nghiệm như vậy và công bố chúng năm 1873 [@
 
 ::: definition def:msf-plateau-problem (Bài toán Plateau)
 **Bài toán Plateau** hỏi, với một đường cong đóng đơn $\Gamma$ cho trước trong $\mathbb{R}^3$, về một mặt cực tiểu dạng đĩa có biên $\Gamma$.
+:::
+
+::: lean def:msf-plateau-problem
 :::
 
 Với một đường cong nằm trong một mặt phẳng, câu trả lời là miền phẳng bên trong nó. Với một đường cong trong không gian, nói chung không có công thức nào. Douglas và Radó giải bài toán năm 1930 và 1931 ở dạng sau [@douglas1931; @rado1930].
@@ -38,6 +41,9 @@ Hàm $t/\cosh t$ tăng từ $0$ tới giá trị lớn nhất của nó tại ng
 1. Tìm nghiệm $t^*$ của $t\tanh t = 1$ trong $[0.5, 2]$ bằng phương pháp chia đôi, và đặt $c^* = t^*/\cosh t^*$.
 2. Nếu $c > c^*$, báo rằng không có mặt dây xích nào nối hai vòng tròn.
 3. Ngược lại tìm các nghiệm $t_1 \le t^* \le t_2$ của @eq:msf-rings bằng phương pháp chia đôi trong $[0, t^*]$ và trong $[t^*, 50]$, và trả về $a_1 = c/t_1$ và $a_2 = c/t_2$.
+:::
+
+::: lean alg:msf-catenoid
 :::
 
 ```go file=examples/G3/minimal/minimal.go region=catenoid
@@ -119,6 +125,9 @@ Với $p = q = 0$ đây là trung bình của bốn điểm lân cận, công th
 1. Trong mỗi lượt quét, đi qua các điểm bên trong theo thứ tự, và thay $h_{ij}$ bằng vế phải của @eq:msf-relax với các giá trị hiện tại của các điểm lân cận.
 2. Ghi lại thay đổi lớn nhất của một giá trị trong lượt quét.
 3. Trả về lưới và danh sách các thay đổi.
+:::
+
+::: lean alg:msf-relax
 :::
 
 ```go file=examples/G3/minimal/minimal.go region=relax

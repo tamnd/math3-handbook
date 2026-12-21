@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G3-curves-and-surfaces/03-regular-surfaces/exercises.md
-source_hash: "7a89e169"
+source_hash: "c1fa7e05"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,6 +85,9 @@ example (u v : ℝ) :
 ```
 
 Đường thẳng với $t$ cố định là đường sinh nào của @prop:rsf-hyperboloid-ruled?
+:::
+
+::: lean exr:rsf-lean
 :::
 
 ::: exercise exr:rsf-two-orientations {level=3}

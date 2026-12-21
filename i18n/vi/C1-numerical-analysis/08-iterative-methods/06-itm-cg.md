@@ -1,12 +1,12 @@
 ---
 title: Phương pháp gradient liên hợp
 source: content/C1-numerical-analysis/08-iterative-methods/06-itm-cg.md
-source_hash: "75ffbff5"
+source_hash: "33eff785"
 translator: agent
 reviewed_by: ""
 ---
 
-Trong @fig:itm-zigzag, phương pháp gradient liên hợp đến tâm của các ellipse sau hai bước, trong khi phương pháp đường dốc nhất đi zíc zắc. Trong $n$ chiều, nó cần nhiều nhất $n$ bước trong số học chính xác, và Hestenes và Stiefel đã trình bày nó vào năm 1952 như một phương pháp trực tiếp [@hestenes1952]. Với các hệ thưa lớn, điều quan trọng là sai số thường đã nhỏ từ rất lâu trước bước $n$.
+Trong $n$ chiều, phương pháp gradient liên hợp cần nhiều nhất $n$ bước trong số học chính xác, và Hestenes và Stiefel đã trình bày phương pháp này vào năm 1952 như một phương pháp trực tiếp [@hestenes1952]. Với các hệ thưa lớn, điều quan trọng là sai số thường đã nhỏ từ rất lâu trước bước $n$.
 
 ## Phương pháp
 
@@ -46,7 +46,7 @@ $$ \lVert e_k \rVert_A = \min_{p \in \mathcal{P}_k} \lVert p(A) e_0 \rVert_A \le
 $$ \lVert p(A) e_0 \rVert_A^{2} = \sum_i \lambda_i c_i^{2} p(\lambda_i)^{2} \le \max_i p(\lambda_i)^{2} \sum_i \lambda_i c_i^{2} = \max_i p(\lambda_i)^{2} \, \lVert e_0 \rVert_A^{2} . $$
 :::
 
-Vậy phương pháp gradient liên hợp tốt bằng đa thức tốt nhất với $p(0) = 1$ nhỏ trên các trị riêng. Phương pháp tự tìm ra đa thức này: nó không cần biết các trị riêng. Hệ quả đầu tiên là sự kết thúc sau hữu hạn bước.
+Vậy phương pháp gradient liên hợp tốt bằng đa thức tốt nhất với $p(0) = 1$ nhỏ trên các trị riêng. Hệ quả đầu tiên là sự kết thúc sau hữu hạn bước.
 
 ::: corollary cor:itm-cg-distinct (Ít trị riêng phân biệt)
 Nếu $A$ chỉ có $d$ trị riêng phân biệt $\mu_1, \dots, \mu_d$ thì phương pháp gradient liên hợp cho $x_d = x^{*}$ trong số học chính xác.

@@ -1,7 +1,7 @@
 ---
 title: Chỉ số quay
 source: content/G3-curves-and-surfaces/02-global-plane-curves/02-gpc-rotation-index.md
-source_hash: "b26ef373"
+source_hash: "f5016346"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Một đường cong đóng chính quy $\boldsymbol{\gamma} : [a, b] \to \mathbb
 **Chỉ số quay** của một đường cong phẳng đóng chính quy $\boldsymbol{\gamma}$ thuộc lớp $C^1$ trên $[a, b]$ là số nguyên
 $$ n_{\boldsymbol{\gamma}} = \frac{\theta(b) - \theta(a)}{2\pi} , $$
 trong đó $\theta$ là một hàm góc của $\boldsymbol{\gamma}$.
+:::
+
+::: lean def:gpc-rotation-index
 :::
 
 ::: theorem thm:gpc-rotation-integer (Các tính chất của chỉ số quay)

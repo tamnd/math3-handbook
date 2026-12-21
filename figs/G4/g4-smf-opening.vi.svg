@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.36pt" height="111.72pt" viewBox="0 0 377.36 111.72">
 <!-- figure g4-smf-opening from figs/G4/g4-smf-opening.py, function opening; fig:smf-opening -->
-<metadata id="m3-figure">{"name": "g4-smf-opening", "source": "figs/G4/g4-smf-opening.py", "function": "opening", "labels": ["fig:smf-opening"], "sha256": "e7b0c1c1a07603d667bd92e12f8561e894ec7ba578e2d658cf09f221acf99f72", "alt": "Four panels in a row. A shaded sphere labelled S squared. A shaded torus labelled T squared. A disc labelled R P 2 whose boundary carries arrows that show opposite points glued, with one pair of opposite points marked p and minus p. A ball drawn as a circle with an equator, labelled S O 3, with an arrow from the centre and a dashed diameter whose two ends are marked as the same rotation."}</metadata>
+<metadata id="m3-figure">{"name": "g4-smf-opening", "source": "figs/G4/g4-smf-opening.py", "function": "opening", "labels": ["fig:smf-opening"], "sha256": "efc6f155ec4d7b9f344c16cd32412acf2d39b32fa0ffcfbf2ce0a0463d946859", "alt": "Four panels in a row. A shaded sphere labelled S squared. A shaded torus labelled T squared. A disc labelled R P 2 whose boundary carries arrows that show opposite points glued, with one pair of opposite points marked p and minus p. A ball drawn as a circle with an equator, labelled S O 3, with an arrow from the centre and a dashed diameter whose two ends are marked as the same rotation."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -2058,6 +2058,7 @@
 <path d="M 344.16 -51.22 L 345.92 -51.19 "/>
 <path d="M 342.4 -51.22 L 344.16 -51.22 "/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 356.07 22.34 L 346.86 22.34 C 346.3 22.34 345.86 22.79 345.86 23.34 L 345.86 29.44 C 345.86 29.99 346.3 30.43 346.86 30.43 L 356.07 30.43 C 356.62 30.43 357.06 29.99 357.06 29.44 L 357.06 23.34 C 357.06 22.79 356.62 22.34 356.07 22.34 Z"/>
 <g fill="#86198f">
 <use xlink:href="#glyph-0-6" x="347.351" y="28.853"/>
 </g>

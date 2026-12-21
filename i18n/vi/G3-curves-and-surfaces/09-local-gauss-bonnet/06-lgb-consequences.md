@@ -1,7 +1,7 @@
 ---
 title: Hệ quả
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/06-lgb-consequences.md
-source_hash: "3106c135"
+source_hash: "8a710f65"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $S$ là một mặt định hướng với $K \le 0$ tại mọi điểm. Kh
 Cho $P$ là một đa giác trắc địa có hai đỉnh và các góc ngoài $\theta_1$ và $\theta_2$, cả hai nằm trong $(-\pi, \pi)$. Theo @thm:lgb-gauss-bonnet với $\kappa_g = 0$ trên các cạnh,
 $$ \iint_P K\,dA = 2\pi - \theta_1 - \theta_2 > 0 , $$
 nhưng $K \le 0$ trên $P$, nên tích phân không vượt quá $0$.
+:::
+
+::: lean prop:lgb-no-digon
 :::
 
 @fig:lgb-digon cho thấy sự tương phản. Mệnh đề không nói rằng hai đường trắc địa từ một điểm không bao giờ gặp lại nhau nơi $K \le 0$. Trên một mặt trụ, đường thẳng đứng và một đường xoắn ốc qua một điểm gặp lại nhau sau khi đường xoắn ốc đi được một vòng (@exr:lgb-cylinder-geodesics). Nhưng hai cung đó không bao một miền đơn: đường cong mà chúng tạo thành đi vòng quanh mặt trụ.

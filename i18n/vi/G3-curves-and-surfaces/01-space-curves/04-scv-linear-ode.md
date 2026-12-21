@@ -1,7 +1,7 @@
 ---
 title: Phương trình vi phân tuyến tính
 source: content/G3-curves-and-surfaces/01-space-curves/04-scv-linear-ode.md
-source_hash: "360f7575"
+source_hash: "c52f3ff6"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,6 +62,9 @@ Với một vế phải không tuyến tính, nghiệm có thể dừng lại tr
 
 ::: theorem thm:scv-picard-lindelof (Định lý Picard và Lindelöf cho hệ)
 Cho $U \subseteq \mathbb{R}^n$ mở, $J$ là một khoảng mở và $\mathbf{f} : J \times U \to \mathbb{R}^n$ liên tục, với $\lVert \mathbf{f}(s, \mathbf{x}) - \mathbf{f}(s, \mathbf{y}) \rVert \le L \lVert \mathbf{x} - \mathbf{y} \rVert$ với mọi $s \in J$ và $\mathbf{x}, \mathbf{y} \in U$. Với mỗi $s_0 \in J$ và $X_0 \in U$, có một khoảng $[s_0 - h, s_0 + h]$ với $h > 0$ trên đó $X' = \mathbf{f}(s, X)$, $X(s_0) = X_0$ có đúng một nghiệm. Nếu $\mathbf{f}$ thuộc lớp $C^k$ với $k \ge 1$ thì nghiệm là một hàm lớp $C^k$ theo $s$, $s_0$ và $X_0$ cùng lúc.
+:::
+
+::: lean thm:scv-picard-lindelof
 :::
 
 Phần thứ nhất có chứng minh của @thm:picard-lindelof, với độ dài của vectơ thay cho giá trị tuyệt đối, và các chặn của Bước 3 ở trên. Phần thứ hai, sự phụ thuộc trơn vào các giá trị ban đầu, cần nhiều công sức hơn; cuốn N4 chứng minh nó. Cuốn sách này dùng định lý trong Chương 8, nơi các đường trắc địa là nghiệm của một hệ không tuyến tính, và sự phụ thuộc trơn làm cho ánh xạ mũ trơn. Trong Mathlib, giả thiết của định lý là cấu trúc `IsPicardLindelof`.

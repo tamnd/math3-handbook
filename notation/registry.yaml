@@ -284,6 +284,8 @@ symbols:
         meaning: the Kolmogorov complexity C(x) of a binary string x, the length of a shortest program of U for x
       - scope: D4/05-local-lemma
         meaning: the event resampled at the step t of a run of the resampling algorithm, as C(t)
+      - meaning: the number of integer points of x^2 + 4y^2 + 8z^2 = m, Tunnell's first count for even n, as C(m)
+        scope: T4/11-congruent-numbers
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -401,6 +403,8 @@ symbols:
         meaning: the 2-covering C_{d_1,d_2} of an elliptic curve, an intersection of two quadrics in projective 3-space
       - scope: F5/12-kolmogorov-complexity
         meaning: the complexity C_M(x) for a machine M, or the stage-s approximation C_s(x) from above
+      - scope: A8/09-young-tableaux
+        meaning: the column group C_t of a tableau t, the permutations that keep each column of t as a set
   - latex: '\operatorname{adj} .'
     meaning: the adjugate of a square matrix, the transpose of the matrix of its cofactors
     concept: adjugate
@@ -467,6 +471,8 @@ symbols:
     local:
       - scope: C4/10-proximal-methods
         meaning: the energy E_k of Nesterov's method from Chapter 7
+      - meaning: the congruent number curve y^2 = x^3 - n^2 x, as E_n
+        scope: T4/11-congruent-numbers
   - latex: '\operatorname{diag}(.)'
     meaning: the diagonal matrix with the listed diagonal entries
     concept: diagonalizable
@@ -761,6 +767,8 @@ symbols:
         scope: C3/04-qr-least-squares
       - meaning: the essential supremum of X_1
         scope: P3/08-large-deviations
+      - meaning: the 2-Selmer rank of E_n, with 2^(s + 2) elements in the 2-Selmer group
+        scope: T4/11-congruent-numbers
 
   # S22 Chapter 4
   - latex: '\mu'
@@ -1013,6 +1021,8 @@ symbols:
         meaning: the matrix of squared distances between the rows of a data matrix
       - scope: C5/09-spectral-clustering
         meaning: the diagonal matrix of the degrees of a weighted graph
+      - scope: A8/11-modular-representations
+        meaning: the decomposition matrix of G at p
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -1411,6 +1421,8 @@ symbols:
         scope: F6
       - scope: C4
         meaning: the segment of the points (1 - t) x + t y with 0 <= t <= 1
+      - scope: A8/11-modular-representations
+        meaning: the span of the commutators ab - ba in an algebra A, as [A, A]
   - latex: '(., .)'
     meaning: the open interval from a to b
     concept: interval
@@ -1518,6 +1530,8 @@ symbols:
         scope: P3/05-weak-convergence
       - scope: G5/04-covering-spaces
         meaning: the lens space L(m, r), the orbit space of S^3 by Z/m
+      - scope: T4/12-bsd-modularity
+        meaning: the L-function L(E, s) of an elliptic curve E over Q
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -1703,6 +1717,8 @@ symbols:
         meaning: the number of the prime factors of n, counted with their multiplicity
       - scope: D4/03-second-moment
         meaning: the number of the prime factors of n, counted with their multiplicity
+      - scope: A8/09-young-tableaux
+        meaning: the limit shape of a random Young diagram under the Plancherel measure, as Omega(u)
   - latex: '\Theta(.)'
     meaning: a sequence that is both O(g(n)) and \Omega(g(n))
     concept: big-theta-notation
@@ -1900,6 +1916,8 @@ symbols:
         meaning: the complexity K_M(x) for a prefix-free machine M
       - scope: A8/06-mackey-theory
         meaning: the intersection K_s = K n sHs^-1 in the Mackey formula
+      - scope: A8/09-young-tableaux
+        meaning: the Kostka number K_{lambda mu}, the number of semistandard tableaux of shape lambda and content mu
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -2055,6 +2073,8 @@ symbols:
         meaning: the right translation h -> hg of a Lie group, as R_g, and the plane rotation by the angle theta, as R_theta
       - scope: C3/11-gmres
         meaning: the k by k upper triangular matrix R_k of the rotated tilde H_k in GMRES
+      - scope: A8/09-young-tableaux
+        meaning: the row group R_t of a tableau t, the permutations that keep each row of t as a set
   - latex: 'o(.)'
     meaning: a function that is small compared with g near a point, as f(x) = o(g(x)) for x \to a
     concept: little-o-at-point
@@ -2349,6 +2369,8 @@ symbols:
         scope: P3
       - meaning: the functional f -> the integral of f g on L^p, for a g in L^q, as \varphi_g
         scope: N7/06-lp-duals-reflexivity
+      - scope: A8/11-modular-representations
+        meaning: the Brauer character of a k[G]-module V, as \varphi_V
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -2379,6 +2401,8 @@ symbols:
         scope: D3/09-directed-graphs
       - meaning: the space of the bounded linear maps from X to Y, with the operator norm, as B(X, Y); B(X) = B(X, X)
         scope: N7
+      - meaning: the number of integer points of x^2 + 2y^2 + 32z^2 = m, Tunnell's second count, as B(m)
+        scope: T4/11-congruent-numbers
   - latex: '\overline{B}(\mathbf{a}, r)'
     meaning: the closed ball of radius r around a point a of R^n
     concept: closed-ball
@@ -2625,6 +2649,10 @@ symbols:
         scope: F7/04-cut-elimination
       - scope: C5/09-spectral-clustering
         meaning: the sum w(A, B) of the weights w_ij with i in A and j in B
+      - meaning: the root number w(E) = +-1 of an elliptic curve E, the sign in the functional equation of its L-function
+        scope: T4/11-congruent-numbers
+      - scope: T4/12-bsd-modularity
+        meaning: the root number w(E) of E, the sign of its functional equation
   # A2 Advanced Linear Algebra, Chapter 4
   - latex: '. \oplus \dots \oplus .'
     meaning: the direct sum of several spaces, internal or external
@@ -3212,6 +3240,8 @@ symbols:
         scope: F7/06-girard-normalization
       - meaning: the cumulant generating function \log \mathbb{E}[e^{\theta X}] of a random variable
         scope: P3/08-large-deviations
+      - scope: T4/12-bsd-modularity
+        meaning: the completed L-function \Lambda(E, s) = (sqrt(N)/(2 pi))^s Gamma(s) L(E, s)
   # T1 Elementary Number Theory, Chapter 6
   - latex: 'r_2(.)'
     meaning: the number of pairs of integers (x, y) with x^2 + y^2 = n
@@ -3315,6 +3345,8 @@ symbols:
         scope: P3/13-brownian-motion
       - meaning: the bound on the multipliers of the support vector machine
         scope: C5/11-kernel-methods
+      - scope: A8/11-modular-representations
+        meaning: the Cartan matrix of k[G]
   # N3 Real Analysis, Chapter 5
   - latex: '\omega_f(.)'
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
@@ -3383,6 +3415,8 @@ symbols:
     local:
       - scope: F5/03-primitive-recursion
         meaning: the Ackermann-Péter function, A(0, n) = n + 1, A(m + 1, 0) = A(m, 1), A(m + 1, n + 1) = A(m, A(m + 1, n))
+      - meaning: the number of integer points of x^2 + 2y^2 + 8z^2 = m, Tunnell's first count, as A(m)
+        scope: T4/11-congruent-numbers
   - latex: 'A_{.}(.)'
     meaning: the Eulerian polynomial
     concept: eulerian-number
@@ -3563,6 +3597,8 @@ symbols:
         meaning: the tower function, t(0) = 1 and t(j) = 2^t(j-1)
       - scope: P2
         meaning: the t distribution t(k) with k degrees of freedom
+      - scope: A8/09-young-tableaux
+        meaning: the number t(i, j) in the box (i, j) of a tableau t
   # D3 Graph Theory, Chapter 5
   - latex: '\operatorname{col}(.)'
     meaning: the coloring number of the graph G, one more than the largest least degree of a subgraph
@@ -3768,6 +3804,8 @@ symbols:
         scope: P3/08-large-deviations
       - scope: T4/10-complex-multiplication
         meaning: the class number of a discriminant D
+      - scope: A8/09-young-tableaux
+        meaning: the hook length h(i, j) of the box (i, j) of a Young diagram, the boxes to its right and below it plus one
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -3811,6 +3849,9 @@ symbols:
     meaning: the quaternions a + bi + cj + dk with real a, b, c, d
     concept: division-ring
     volume: A4
+    local:
+      - meaning: the upper half-plane, the complex numbers with positive imaginary part
+        scope: T4/12-bsd-modularity
   - latex: '(a)'
     meaning: the principal ideal generated by a
     concept: principal-ideal
@@ -4259,6 +4300,8 @@ symbols:
         meaning: the axioms of a declaration d of Lean, the axioms that its closure under dependencies uses
       - scope: C5/07-k-means
         meaning: the distance of a point x to the nearest centre chosen so far
+      - meaning: the number of integer points of x^2 + 4y^2 + 32z^2 = m, Tunnell's second count for even n, as D(m)
+        scope: T4/11-congruent-numbers
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -4852,6 +4895,8 @@ symbols:
         meaning: the number of edges of a graph H, as e_H
       - scope: C4/11-stochastic-gradient
         meaning: the start error e_0 = (x_0 - abar)^2 of SGD on the mean example
+      - scope: A8/09-young-tableaux
+        meaning: the polytabloid e_t = kappa_t {t} of a tableau t, the signed sum of the tabloids of the column permutations of t
   - latex: '\operatorname{Res}(.)'
     meaning: the resultant of two polynomials f and g, as Res(f, g)
     concept: resultant
@@ -6761,6 +6806,39 @@ symbols:
     meaning: the binary quadratic form a x^2 + b x y + c y^2
     concept: binary-quadratic-form
     volume: T4
+  # T4 Elliptic Curves, Chapter 11
+  - latex: '\mathcal{T}_{.}'
+    meaning: the set of the triples (a, b, c) of rationals with a^2 + b^2 = c^2 and ab/2 = n, as \mathcal{T}_n
+    concept: congruent-number-curve
+    volume: T4
+  - latex: 'E^{(.)}'
+    meaning: the quadratic twist dy^2 = x^3 + ax + b of an elliptic curve E by d, as E^{(d)}
+    concept: quadratic-twist
+    volume: T4
+  # T4 Elliptic Curves, Chapter 12
+  - latex: 'N'
+    meaning: the conductor of an elliptic curve over Q
+    concept: curve-conductor
+    volume: T4
+  - latex: 'r_{\mathrm{an}}'
+    meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
+    concept: analytic-rank
+    volume: T4
+  - latex: 'R_E'
+    meaning: the regulator of E, the determinant of the height pairing on a basis of E(Q) modulo torsion
+    volume: T4
+  - latex: '\Gamma_0(N)'
+    meaning: the congruence subgroup of the matrices in SL_2(Z) with lower left entry divisible by N
+    concept: congruence-subgroup
+    volume: T4
+  - latex: 'M_2(\Gamma_0(N))'
+    meaning: the space of the modular forms of weight 2 for Gamma_0(N)
+    concept: modular-form
+    volume: T4
+  - latex: 'S_2(\Gamma_0(N))'
+    meaning: the space of the cusp forms of weight 2 for Gamma_0(N)
+    concept: cusp-form
+    volume: T4
   # N7 Functional Analysis, Chapter 1
   - latex: 'c_0'
     meaning: the space of the real sequences that tend to 0, with the sup norm
@@ -7122,6 +7200,8 @@ symbols:
       - meaning: the variance of the state noise
         scope: P3/09-conditional-expectations
       - scope: T4/10-complex-multiplication
+        meaning: the number e^(2 pi i tau)
+      - scope: T4/12-bsd-modularity
         meaning: the number e^(2 pi i tau)
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
@@ -7589,6 +7669,10 @@ symbols:
     meaning: the random Fourier features of a point x, a vector in R^D whose inner products approximate the Gaussian kernel
     concept: random-fourier-features
     volume: C5
+  # A8 Representations of Finite Groups, Chapter 11
+  - latex: 'J_j'
+    meaning: the module k[x]/((x - 1)^j) of C_p, a Jordan block of size j
+    volume: A8
   # A8 Representations of Finite Groups, Chapter 8
   - latex: '\lambda'''
     meaning: the conjugate partition of lambda, with the column lengths of the diagram of lambda as its parts
@@ -7616,6 +7700,19 @@ symbols:
   - latex: 'f^{.}'
     meaning: the number of paths from the empty diagram to lambda in Young's lattice, as f^lambda
     concept: young-diagram
+    volume: A8
+  # A8 Representations of Finite Groups, Chapter 9
+  - latex: 'S^\lambda'
+    meaning: the Specht module of S_n for the partition lambda, spanned by the polytabloids of shape lambda, as S^lambda
+    concept: specht-module
+    volume: A8
+  - latex: '\kappa_{.}'
+    meaning: the signed column sum of a tableau t, the sum of sign(q) q over the column group of t, as kappa_t
+    concept: polytabloid
+    volume: A8
+  - latex: '\operatorname{ht}(.)'
+    meaning: the height of a border strip gamma, its number of rows minus one
+    concept: border-strip
     volume: A8
   # C5 Data Analysis, Chapter 12
   - latex: '\mathcal{D}_{.}(.)'

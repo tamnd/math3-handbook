@@ -1,7 +1,7 @@
 ---
 title: Định lý bốn đỉnh
 source: content/G3-curves-and-surfaces/02-global-plane-curves/06-gpc-four-vertex.md
-source_hash: "11dc1354"
+source_hash: "61636a79"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Dọc theo một đường cong đóng, độ cong đạt một giá trị lớn
 
 ::: definition def:gpc-vertex (Đỉnh)
 Một **đỉnh của đường cong** phẳng chính quy $\boldsymbol{\beta}$ thuộc lớp $C^3$ là một điểm $\boldsymbol{\beta}(s)$ tại đó $\kappa_s'(s) = 0$.
+:::
+
+::: lean def:gpc-vertex
 :::
 
 Với một tham số chính quy bất kỳ $t$, $d\kappa_s/dt = (d\kappa_s/ds)\,(ds/dt)$ với $ds/dt > 0$, nên các đỉnh là các không điểm của $d\kappa_s/dt$. Trên một đường tròn, mọi điểm đều là đỉnh. Một đường cong đóng có ít nhất hai đỉnh, tại đó $\kappa_s$ đạt giá trị lớn nhất và giá trị nhỏ nhất (@thm:extreme-value).
@@ -31,6 +34,9 @@ $$ \int_0^L \kappa_s'(s)\,ds = 0 , \qquad \int_0^L \kappa_s'(s)\,\boldsymbol{\be
 Tích phân thứ nhất là $\kappa_s(L) - \kappa_s(0) = 0$. Với tích phân thứ hai, lấy tích phân từng phần:
 $$ \int_0^L \kappa_s'\,\boldsymbol{\beta}\,ds = \big[ \kappa_s\boldsymbol{\beta} \big]_0^L - \int_0^L \kappa_s\,\mathbf{T}\,ds = -\int_0^L \kappa_s\,\mathbf{T}\,ds . $$
 Vì $J$ tuyến tính và $J^2 = -I$, $(J\mathbf{T})' = J\mathbf{T}' = \kappa_s J^2\mathbf{T} = -\kappa_s\mathbf{T}$. Vậy tích phân cuối cùng bằng $-\big[ J\mathbf{T} \big]_0^L = \mathbf{0}$.
+:::
+
+::: lean lem:gpc-moment
 :::
 
 ## Đường oval

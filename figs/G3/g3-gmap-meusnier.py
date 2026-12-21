@@ -87,6 +87,6 @@ def meusnier(a, b):
     for th, col in zip(ANG, COL):
         c, sn = math.cos(math.radians(th)), math.sin(math.radians(th))
         b.path([(0, 0), (-2 * c * sn, 2 * c * c)], color=col, width=1.1)
-        b.label((-2 * c * sn, 2 * c * c), f"{th}^\\circ", pos="above left" if th else "above", size="footnotesize")
+        b.label((-2 * c * sn, 2 * c * c), f"{th}^\\circ", pos="above left" if th else "above", size="footnotesize", halo=True)
     b.point((0, 0), r"\mathbf{p}", pos="below")
     b.point((0, 1), r"\mathbf{p} + \mathbf{N}/k_n", pos="right")

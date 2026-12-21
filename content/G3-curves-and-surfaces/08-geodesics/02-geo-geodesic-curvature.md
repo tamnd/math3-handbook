@@ -14,6 +14,9 @@ $$ \kappa_g = \langle \boldsymbol{\alpha}'', \mathbf{N} \times \mathbf{T} \rangl
 For a regular curve with any parameter, $\kappa_g$ at a point is the geodesic curvature at that point of the reparametrization by arc length in the same direction.
 :::
 
+::: lean def:geo-geodesic-curvature
+:::
+
 On a plane with the normal $\mathbf{N} = (0, 0, 1)$, the vector $\mathbf{N} \times \mathbf{T}$ is $J\mathbf{T}$, and $\kappa_g$ is the signed curvature $\kappa_s$ of @def:gpc-signed-curvature. So the geodesic curvature has a sign, like $\kappa_s$. It changes sign when we change $\mathbf{N}$ or the direction of the curve.
 
 ::: theorem thm:geo-curvature-split (The curvature splits in two)
@@ -26,6 +29,9 @@ The geodesic curvature depends only on the first fundamental form and the orient
 Since $\langle \mathbf{T}, \mathbf{T} \rangle = 1$, the derivative gives $\langle \boldsymbol{\alpha}'', \mathbf{T} \rangle = 0$. So $\boldsymbol{\alpha}''$ is a combination of the other two vectors of the orthonormal basis, with the coefficients $\langle \boldsymbol{\alpha}'', \mathbf{N} \rangle = k_n$ (@eq:gmap-kn) and $\langle \boldsymbol{\alpha}'', \mathbf{N} \times \mathbf{T} \rangle = \kappa_g$. The projection onto the tangent plane removes the term with $\mathbf{N}$, which gives the second formula. The third is the theorem of Pythagoras, since $\kappa = \lVert \boldsymbol{\alpha}'' \rVert$.
 
 For the last statement, the second formula gives $\kappa_g = \langle D\boldsymbol{\alpha}'/ds, \mathbf{N} \times \mathbf{T} \rangle$. In a chart $\mathbf{x}$ with the same orientation as $\mathbf{N}$, the vector $\mathbf{N} \times \mathbf{T}$ is the unit tangent vector $\mathbf{w}$ with $\langle \mathbf{w}, \mathbf{T} \rangle = 0$ for which $(\mathbf{T}, \mathbf{w})$ has a positive determinant in the basis $\mathbf{x}_u$, $\mathbf{x}_v$. So its coefficients in this basis depend only on $E$, $F$, $G$ and the coefficients of $\mathbf{T}$. The coefficients of $D\boldsymbol{\alpha}'/ds$ depend only on $E$, $F$, $G$ by @thm:geo-covariant-intrinsic. A local isometry $\boldsymbol{\varphi}$ that keeps the orientation takes $\mathbf{x}$ to a chart $\boldsymbol{\varphi} \circ \mathbf{x}$ with the same $E$, $F$, $G$ and the orientation of the image. So it does not change the coefficients.
+:::
+
+::: lean thm:geo-curvature-split
 :::
 
 So the curvature vector $\kappa\,\mathbf{n}$ of a curve on $S$ has a part across the surface and a part along it. The first is the same for all curves with the same tangent, by @thm:gmap-meusnier. The second is the turning that a bug on the surface feels, and only the second is intrinsic.

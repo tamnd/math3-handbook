@@ -1,7 +1,7 @@
 ---
 title: Phép nghịch đảo qua đường tròn
 source: content/G2-classical-geometry/11-disc-half-plane/01-pdh-inversion.md
-source_hash: "d80f5018"
+source_hash: "ded33b48"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ $$\iota_{a,r}(z) = a + \frac{r^2}{\overline{z} - \overline{a}}.$$
 
 Với đường tròn đơn vị, công thức là $\iota_{0,1}(z) = 1 / \overline{z}$. Ánh xạ $s(z) = a + rz$ là một phép đồng dạng (@prop:ipl-complex-form), và
 $$\iota_{a,r} = s \circ \iota_{0,1} \circ s^{-1},$$
-vì $s(1 / \overline{w})$ với $w = (z - a)/r$ bằng $a + r^2 / (\overline{z} - \overline{a})$. Vậy mỗi phép nghịch đảo là phép nghịch đảo qua đường tròn đơn vị nhìn qua một phép đồng dạng.
+vì $s(1 / \overline{w})$ với $w = (z - a)/r$ bằng $a + r^2 / (\overline{z} - \overline{a})$.
 
 ## Đường tròn và đường thẳng trong một họ
 

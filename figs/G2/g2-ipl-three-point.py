@@ -35,6 +35,6 @@ def three_point(c):
     c.point(A, "A'", pos="below left")
     c.point(B, "B'", pos="below right")
     c.point(C, "C'", pos="left")
-    c.point(X, "X'", pos="right", color="accent")
+    c.point(X, "X'", pos="right", color="accent", halo=True)
     c.point(X2, hollow=True)
     c.label(X2, "X''", pos="right", halo=True)  # the circle about B' runs out under the label

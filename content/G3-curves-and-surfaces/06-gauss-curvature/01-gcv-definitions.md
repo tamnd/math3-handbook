@@ -10,8 +10,14 @@ Let $S$ be an oriented regular surface with the unit normal field $\mathbf{N}$, 
 The **Gauss curvature** of $S$ at $\mathbf{p}$ is $K(\mathbf{p}) = \det W_{\mathbf{p}} = k_1 k_2$.
 :::
 
+::: lean def:gcv-gauss-curvature
+:::
+
 ::: definition def:gcv-mean-curvature (Mean curvature)
 The **mean curvature** of $S$ at $\mathbf{p}$ is $H(\mathbf{p}) = \frac{1}{2}\operatorname{tr} W_{\mathbf{p}} = \frac{1}{2}(k_1 + k_2)$.
+:::
+
+::: lean def:gcv-mean-curvature
 :::
 
 So a point is elliptic when $K > 0$, hyperbolic when $K < 0$, and parabolic or planar when $K = 0$ (@def:gmap-point-types). When we change $\mathbf{N}$ to $-\mathbf{N}$, the shape operator changes to $-W_{\mathbf{p}}$. The determinant of a $2 \times 2$ matrix does not change when the matrix changes sign, and the trace does. So $K$ does not depend on the orientation, and it is defined on each regular surface, oriented or not. The mean curvature changes sign with $\mathbf{N}$, and only $\lvert H \rvert$ is defined without a choice of normal.
@@ -30,6 +36,9 @@ Both are smooth functions on the image of the chart.
 By @thm:gmap-weingarten the matrix of $W$ in the basis $\mathbf{x}_u$, $\mathbf{x}_v$ is $M^{-1}B$, with $M$ of @eq:ffm-matrix and $B$ of @eq:gmap-matrix. The determinant of $M^{-1}B$ is $\det B/\det M = (eg - f^2)/(EG - F^2)$. With $M^{-1} = \frac{1}{EG - F^2}\begin{pmatrix} G & -F \\ -F & E \end{pmatrix}$, the diagonal entries of $M^{-1}B$ are $(Ge - Ff)/(EG - F^2)$ and $(-Ff + Eg)/(EG - F^2)$, and their sum is twice the formula for $H$. This is @eq:gmap-det-trace. The six coefficients are smooth and $EG - F^2 > 0$, so $K$ and $H$ are smooth.
 :::
 
+::: lean thm:gcv-formulas
+:::
+
 The principal curvatures are the roots of a quadratic equation, and so they need not be smooth where they are equal. We can get them back from $K$ and $H$.
 
 ::: proposition prop:gcv-principal-from-kh (Principal curvatures from K and H)
@@ -40,6 +49,9 @@ So $k_1$ and $k_2$ are continuous functions on $S$. They are smooth on the open 
 
 ::: proof
 The [[characteristic-polynomial|characteristic polynomial]] of $W_{\mathbf{p}}$ is $\lambda^2 - (\operatorname{tr} W_{\mathbf{p}})\lambda + \det W_{\mathbf{p}} = \lambda^2 - 2H\lambda + K$. Its roots are $k_1$ and $k_2$, and they are $H \pm \sqrt{H^2 - K}$. Also $H^2 - K = \frac14 (k_1 + k_2)^2 - k_1k_2 = \frac14 (k_1 - k_2)^2 \ge 0$, and it is $0$ exactly when $k_1 = k_2$, at an umbilic (@def:gmap-umbilical). The functions $H$ and $K$ are smooth by @thm:gcv-formulas, the square root is continuous on $[0, \infty)$ and smooth on $(0, \infty)$, and the set $H^2 > K$ is open.
+:::
+
+::: lean prop:gcv-principal-from-kh
 :::
 
 ::: example ex:gcv-basic (Five surfaces)
@@ -62,6 +74,9 @@ Input: a chart $\mathbf{x}$, a point $(u, v)$ and a step $h$.
 
 1. Compute $E$, $F$, $G$ as in @alg:ffm-coefficients and $e$, $f$, $g$ as in @alg:gmap-principal.
 2. Return $K = (eg - f^2)/(EG - F^2)$ and $H = (eG - 2fF + gE)/(2(EG - F^2))$.
+:::
+
+::: lean alg:gcv-curvatures
 :::
 
 ```go file=examples/G3/surface/curvature.go region=curvatures

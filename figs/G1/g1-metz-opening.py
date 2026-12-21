@@ -45,7 +45,7 @@ def opening(a, b):
         a.circle((0, 0), R0 / 2 ** n, color="muted" if n == 0 else "accent", width=0.7,
                  dash="dashed" if n == 0 else "solid")
     a.point((0, 0), r=1.4)
-    a.label((0.0, -0.3), "x", pos="center", size="footnotesize")
+    a.label((0.0, -0.3), "x", pos="center", size="footnotesize", halo=True)
     a.label((R0 * 0.71, -R0 * 0.71), "B(x, 1)", pos="below right", size="scriptsize")
     a.view(-2.6, 2.6, -1.8, 1.8)
     b.segment((-0.4, 0), (2.4, 0), color="ink", width=0.6)

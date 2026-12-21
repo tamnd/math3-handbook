@@ -2,7 +2,7 @@
 title: The Baire category theorem and nowhere differentiable functions
 ---
 
-In 1872 Weierstrass showed the Berlin Academy a continuous function with no derivative at any point. @fig:baire-opening shows his function near its largest value, in three windows, each a third as wide and half as high as the one before. The three pictures look alike, and each has corners at every scale. Such functions seemed strange at the time. This chapter shows that they are the rule. In the complete space $C[0, 1]$, the functions with a derivative at some point form a small set.
+In 1872 Weierstrass showed the Berlin Academy a continuous function with no derivative at any point. @fig:baire-opening shows his function near its largest value, in three windows, each a third as wide and half as high as the one before. Such functions seemed strange at the time. This chapter shows that they are the rule. In the complete space $C[0, 1]$, the functions with a derivative at some point form a small set.
 
 ::: figure fig:baire-opening {fig=n3-baire-opening width=1}
 Weierstrass's function $W(x) = \sum_{k \ge 0} 2^{-k} \cos(3^k \pi x)$ near its largest value $W(0) = 2$. (a) The window $|x| \le \tfrac13$. (b) The dashed box of (a), a third as wide and half as high. (c) The dashed box of (b). Since $W(x) = \cos \pi x + \tfrac12 W(3x)$, each window holds a smaller copy of the one before, and the graph has corners at every scale.

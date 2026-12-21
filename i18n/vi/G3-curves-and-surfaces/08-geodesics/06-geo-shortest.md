@@ -1,7 +1,7 @@
 ---
 title: Đường trắc địa và đường cong ngắn nhất
 source: content/G3-curves-and-surfaces/08-geodesics/06-geo-shortest.md
-source_hash: "d1067e85"
+source_hash: "f26c9cfc"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Ta cho phép các đường cong có điểm gãy. Một đường cong $\boldsy
 
 ::: definition def:geo-distance (Khoảng cách nội tại)
 Cho $S$ là một mặt liên thông. **Khoảng cách nội tại** $d(\mathbf{p}, \mathbf{q})$ giữa hai điểm của $S$ là cận dưới đúng của độ dài các đường cong trơn từng khúc trên $S$ từ $\mathbf{p}$ đến $\mathbf{q}$.
+:::
+
+::: lean def:geo-distance
 :::
 
 Mỗi đường cong trên $S$ là một đường cong trong không gian, nên $d(\mathbf{p}, \mathbf{q}) \ge \lVert \mathbf{p} - \mathbf{q} \rVert$. Khoảng cách chỉ phụ thuộc vào dạng cơ bản thứ nhất, nên một phép đẳng cự địa phương không làm nó tăng và một phép đẳng cự giữ nguyên nó. Cận dưới đúng không nhất thiết đạt được. Trên mặt phẳng bỏ đi gốc tọa độ, các điểm $(-1, 0)$ và $(1, 0)$ có khoảng cách $2$, và mọi đường cong giữa chúng trên mặt này đều dài hơn $2$.
@@ -43,6 +46,9 @@ Vậy một đường trắc địa là đường cong ngắn nhất giữa hai 
 ::: definition def:geo-energy (Năng lượng của đường cong)
 **Năng lượng** của một đường cong trơn từng khúc $\boldsymbol{\alpha} \colon [a, b] \to S$ là
 $$ \mathcal{E}(\boldsymbol{\alpha}) = \frac12 \int_a^b \lVert \boldsymbol{\alpha}'(t) \rVert^2\,dt . $$ {#eq:geo-energy}
+:::
+
+::: lean def:geo-energy
 :::
 
 Theo bất đẳng thức Cauchy và Schwarz, $L(\boldsymbol{\alpha})^2 \le 2(b - a)\,\mathcal{E}(\boldsymbol{\alpha})$, với dấu bằng khi và chỉ khi tốc độ không đổi (@exr:geo-energy-length). Năng lượng, khác với độ dài, phụ thuộc vào tham số, và nó có lợi thế là hàm dưới dấu tích phân không có căn. Ta dùng nó trong các bài tập. Ở đây ta tính biến phân bậc nhất của chính độ dài.

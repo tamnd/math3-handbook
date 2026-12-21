@@ -27,7 +27,7 @@ The image is $a + t(z - a)$ with $t > 0$ and $t |z - a|^2 = r^2$. So $t = r^2 / 
 
 For the unit circle the formula is $\iota_{0,1}(z) = 1 / \overline{z}$. The map $s(z) = a + rz$ is a similarity (@prop:ipl-complex-form), and
 $$\iota_{a,r} = s \circ \iota_{0,1} \circ s^{-1},$$
-since $s(1 / \overline{w})$ with $w = (z - a)/r$ is $a + r^2 / (\overline{z} - \overline{a})$. So each inversion is the inversion in the unit circle seen through a similarity.
+since $s(1 / \overline{w})$ with $w = (z - a)/r$ is $a + r^2 / (\overline{z} - \overline{a})$.
 
 ## Circles and lines as one family
 

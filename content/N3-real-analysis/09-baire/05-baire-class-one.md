@@ -23,8 +23,6 @@ Baire called the continuous functions the functions of class zero. A continuous 
 3. Let $f$ be differentiable on an open interval $I$, and let $[c, d] \subseteq I$ with $d + \delta \in I$ for some $\delta > 0$. For $n > 1/\delta$ the functions $g_n(x) = n \big( f(x + \tfrac1n) - f(x) \big)$ are continuous on $[c, d]$, and $g_n(x) \to f'(x)$ by @def:derivative. So $f'$ is of Baire class one on $[c, d]$.
 :::
 
-The proof of the theorem of Baire on such limits uses closed sets on which the $f_n$ stay close together.
-
 ::: theorem thm:baire-class-one (Baire's theorem on limits of continuous functions)
 Let $X$ be a complete metric space, and let $f \colon X \to \mathbb{R}$ be of Baire class one. Then the set of the points where $f$ is continuous is a dense $G_\delta$ set of $X$. In particular it is residual.
 :::
@@ -60,7 +58,7 @@ By @thm:baire-continuity-points, applied to $f' \colon I \to \mathbb{R}$, the po
 2. The Dirichlet function $\mathbf{1}_{\mathbb{Q}}$ is continuous at no point (@prop:cont-dirichlet). By @thm:baire-class-one it is not of Baire class one on $\mathbb{R}$. So it is not a pointwise limit of continuous functions, and by @cor:baire-derivative it is not the derivative of a function on $\mathbb{R}$.
 :::
 
-Darboux's theorem gives another property of derivatives: they take all values between two of their values (@prop:darboux). The Dirichlet function fails this test as well. The corollary of this section is of a different nature. It allows jumps of the derivative at many points, but only at the points of a meagre set.
+Darboux's theorem gives another property of derivatives: they take all values between two of their values (@prop:darboux). The Dirichlet function fails this test as well. The corollary of this section allows jumps of the derivative at many points, but only at the points of a meagre set.
 
 The Dirichlet function is a limit of limits of continuous functions. For each $x$,
 $$ \mathbf{1}_{\mathbb{Q}}(x) = \lim_{m \to \infty} \lim_{n \to \infty} \big( \cos(m! \, \pi x) \big)^{2n} . $$

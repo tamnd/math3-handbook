@@ -37,7 +37,7 @@ def compact(c):
     lo = [(x, f(x) - EPS) for x in reversed(band)]
     c.region(up + lo, color="accent", k=0.85, edge="accent", width=0.5)
     c.segment((K[0], 0), (K[1], 0), color="accent", width=2.0)
-    c.label((K[0], 0), "-2", pos="below left", size="scriptsize")
+    c.label((K[0], 0), "-2", pos="below left", size="scriptsize", halo=True)
     c.label((K[1], 0), "2", pos="below right", size="scriptsize")
     c.label((1.2, 0), "K", pos="above", size="scriptsize", color="accent")
     c.function(f, -A, A, color="ink", width=1.1)

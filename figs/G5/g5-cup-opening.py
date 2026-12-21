@@ -137,7 +137,7 @@ def plot(a, b):
     back = np.stack([CS[0] + RS * np.cos(ANG[:361]), 0.33 * np.sin(ANG[:361])], axis=1)
     b.path(front, color="muted", width=0.7)
     b.path(back, color="muted", width=0.6, dash="dashed")
-    b.point((0, 0), "x_0", pos="below right", r=2.0, size="footnotesize")
+    b.point((0, 0), "x_0", pos="below right", r=2.0, size="footnotesize", halo=True)
     b.label(PA[90], "a", pos="left", color="series1", size="footnotesize")
     b.label(PB[90], "b", pos="left", color="series2", size="footnotesize")
     b.label(CS + np.array([0.0, 0.62]), "S^2", pos="center", size="footnotesize")

@@ -10,6 +10,9 @@ The Theorema Egregium sorts the quantities of a surface into two kinds. Some can
 Let a quantity be given for each regular surface, as a function on the surface or as a number for each region. It is an **intrinsic property** when each local isometry keeps it. That is, if $\boldsymbol{\varphi} \colon V \to \bar S$ is a local isometry, the quantity of $\bar S$ at $\boldsymbol{\varphi}(\mathbf{p})$ equals the quantity of $S$ at $\mathbf{p}$. A quantity that is not intrinsic is [extrinsic]{.idx}.
 :::
 
+::: lean def:egr-intrinsic
+:::
+
 By @thm:ffm-isometry-criterion a local isometry is a map that keeps $E$, $F$, $G$ in corresponding charts. So a quantity is intrinsic when there is a rule that computes it in each chart from $E$, $F$, $G$ and their derivatives, and the rule is the same for all surfaces. Lengths of curves, angles between curves and areas of regions are intrinsic by Chapter 4. The Christoffel symbols of a chart are intrinsic by @prop:egr-christoffel-formulas, and the Gauss curvature by @thm:egr-theorema-egregium. To show that a quantity is extrinsic, one pair of locally isometric surfaces on which it differs is enough. The plane and the cylinder are such a pair for the normal $\mathbf{N}$, the principal curvatures and the mean curvature.
 
 ::: example ex:egr-sorting (The quantities of Chapters 3 to 6)
@@ -38,6 +41,9 @@ The intrinsic quantities need only $E$, $F$, $G$. So we can define them for thre
 
 ::: definition def:egr-abstract-metric (Abstract surface)
 An **abstract surface** given by a metric is an open set $U \subseteq \mathbb{R}^2$ with three smooth functions $E$, $F$, $G$ on $U$ such that $E > 0$ and $EG - F^2 > 0$. We write the metric as $ds^2 = E\,du^2 + 2F\,du\,dv + G\,dv^2$. The length of a curve $\mathbf{c}(t) = (u(t), v(t))$, the angle between two curves and the area of a region are given by the formulas of Chapter 4. The Christoffel symbols are given by @eq:egr-christoffel-systems, and the Gauss curvature by @eq:egr-brioschi.
+:::
+
+::: lean def:egr-abstract-metric
 :::
 
 A regular surface with a chart $\mathbf{x} \colon U \to S$ gives an abstract surface on $U$, and the two have the same intrinsic quantities. An abstract surface need not come from a surface in space. When it does, the chart $\mathbf{x}$ with $\mathbf{x}_u \cdot \mathbf{x}_u = E$, $\mathbf{x}_u \cdot \mathbf{x}_v = F$, $\mathbf{x}_v \cdot \mathbf{x}_v = G$ is an isometric map of the metric into $\mathbb{R}^3$. Bonnet's theorem says when such a map exists with a given second form as well. Here are three abstract surfaces that the rest of the book uses.

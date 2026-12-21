@@ -121,3 +121,6 @@ example (A B C : EuclideanSpace ℝ (Fin 2)) (hAB : A ≠ B) (hBC : B ≠ C) (hC
   sorry
 ```
 :::
+
+::: lean exr:lgb-lean
+:::

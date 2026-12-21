@@ -75,7 +75,7 @@ def opening(a, b, c, d):
     s.curve([math.pi * n, -math.pi * n], color="series1", width=0.5, dash="dashed")
     s.dot((0, 0, 0), r=0.09)
     s.draw()
-    d.label(2.0 * n, r"t\mathbf{n}", pos="right", color="series4", gap=6)
+    d.label(2.0 * n, r"t\mathbf{n}", pos="right", color="series4", gap=6, halo=True)
     d.label(math.pi * n, r"\pi\mathbf{n}", pos="above right")
     d.label(-math.pi * n, r"-\pi\mathbf{n}", pos="below left")
     d.label((0, 0, -math.pi - 0.3), r"SO(3)", pos="below")

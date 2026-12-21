@@ -85,7 +85,7 @@ def polygon(a, b):
         a.arrow(v, v + L2 * T_OUT[i], color="ink", width=0.6)
         a.angle(v, v + T_IN[i], v + T_OUT[i], r=9, label=rf"\theta_{i + 1}")
         a.point(v)
-    a.label(P[0] + L2 * T_IN[0], r"\mathbf{T}_1^-", pos="left", size="footnotesize")
+    a.label(P[0] + L2 * T_IN[0], r"\mathbf{T}_1^-", pos="left", size="footnotesize", halo=True)
     a.label(P[0] + L2 * T_OUT[0], r"\mathbf{T}_1^+", pos="below", size="footnotesize")
     a.label(C, r"\boldsymbol{\beta}", pos="center")
     a.label((1.45, 1.3), r"U", pos="below left")

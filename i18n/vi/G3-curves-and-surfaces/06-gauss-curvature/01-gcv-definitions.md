@@ -1,7 +1,7 @@
 ---
 title: Hai số từ toán tử hình dạng
 source: content/G3-curves-and-surfaces/06-gauss-curvature/01-gcv-definitions.md
-source_hash: "f9601f09"
+source_hash: "083d9848"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,8 +14,14 @@ Cho $S$ là một mặt chính quy định hướng với trường pháp tuyế
 **Độ cong Gauss** của $S$ tại $\mathbf{p}$ là $K(\mathbf{p}) = \det W_{\mathbf{p}} = k_1 k_2$.
 :::
 
+::: lean def:gcv-gauss-curvature
+:::
+
 ::: definition def:gcv-mean-curvature (Độ cong trung bình)
 **Độ cong trung bình** của $S$ tại $\mathbf{p}$ là $H(\mathbf{p}) = \frac{1}{2}\operatorname{tr} W_{\mathbf{p}} = \frac{1}{2}(k_1 + k_2)$.
+:::
+
+::: lean def:gcv-mean-curvature
 :::
 
 Vậy một điểm là eliptic khi $K > 0$, hyperbolic khi $K < 0$, và parabolic hoặc dẹt khi $K = 0$ (@def:gmap-point-types). Khi ta đổi $\mathbf{N}$ thành $-\mathbf{N}$, toán tử hình dạng đổi thành $-W_{\mathbf{p}}$. Định thức của một ma trận $2 \times 2$ không thay đổi khi ma trận đổi dấu, còn vết thì đổi dấu. Vậy $K$ không phụ thuộc vào định hướng, và nó được xác định trên mỗi mặt chính quy, định hướng hay không. Độ cong trung bình đổi dấu cùng với $\mathbf{N}$, và chỉ $\lvert H \rvert$ được xác định mà không cần chọn pháp tuyến.
@@ -34,6 +40,9 @@ Cả hai là các hàm trơn trên ảnh của bản đồ.
 Theo @thm:gmap-weingarten, ma trận của $W$ trong cơ sở $\mathbf{x}_u$, $\mathbf{x}_v$ là $M^{-1}B$, với $M$ của @eq:ffm-matrix và $B$ của @eq:gmap-matrix. Định thức của $M^{-1}B$ là $\det B/\det M = (eg - f^2)/(EG - F^2)$. Với $M^{-1} = \frac{1}{EG - F^2}\begin{pmatrix} G & -F \\ -F & E \end{pmatrix}$, các phần tử đường chéo của $M^{-1}B$ là $(Ge - Ff)/(EG - F^2)$ và $(-Ff + Eg)/(EG - F^2)$, và tổng của chúng bằng hai lần công thức của $H$. Đây là @eq:gmap-det-trace. Sáu hệ số đều trơn và $EG - F^2 > 0$, nên $K$ và $H$ trơn.
 :::
 
+::: lean thm:gcv-formulas
+:::
+
 Các độ cong chính là nghiệm của một phương trình bậc hai, nên chúng không nhất thiết trơn tại những chỗ chúng bằng nhau. Ta có thể lấy lại chúng từ $K$ và $H$.
 
 ::: proposition prop:gcv-principal-from-kh (Các độ cong chính từ K và H)
@@ -44,6 +53,9 @@ Vậy $k_1$ và $k_2$ là các hàm liên tục trên $S$. Chúng trơn trên t�
 
 ::: proof
 [[characteristic-polynomial|Đa thức đặc trưng]] của $W_{\mathbf{p}}$ là $\lambda^2 - (\operatorname{tr} W_{\mathbf{p}})\lambda + \det W_{\mathbf{p}} = \lambda^2 - 2H\lambda + K$. Các nghiệm của nó là $k_1$ và $k_2$, và chúng bằng $H \pm \sqrt{H^2 - K}$. Ngoài ra $H^2 - K = \frac14 (k_1 + k_2)^2 - k_1k_2 = \frac14 (k_1 - k_2)^2 \ge 0$, và nó bằng $0$ đúng khi $k_1 = k_2$, tại một điểm rốn (@def:gmap-umbilical). Các hàm $H$ và $K$ trơn theo @thm:gcv-formulas, hàm căn bậc hai liên tục trên $[0, \infty)$ và trơn trên $(0, \infty)$, và tập $H^2 > K$ là mở.
+:::
+
+::: lean prop:gcv-principal-from-kh
 :::
 
 ::: example ex:gcv-basic (Năm mặt)
@@ -66,6 +78,9 @@ Gói `examples/G3/surface` của Chương 5 tính hai dạng cơ bản bằng sa
 
 1. Tính $E$, $F$, $G$ như trong @alg:ffm-coefficients và $e$, $f$, $g$ như trong @alg:gmap-principal.
 2. Trả về $K = (eg - f^2)/(EG - F^2)$ và $H = (eG - 2fF + gE)/(2(EG - F^2))$.
+:::
+
+::: lean alg:gcv-curvatures
 :::
 
 ```go file=examples/G3/surface/curvature.go region=curvatures

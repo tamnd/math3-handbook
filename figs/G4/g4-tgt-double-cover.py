@@ -72,7 +72,7 @@ def double_cover(a, b):
     s.dot(-P, r=0.025)
     s.draw()
     a.label(P, r"\mathbf{p}", pos="above left")
-    a.label(-P, r"-\mathbf{p}", pos="below right")
+    a.label(-P, r"-\mathbf{p}", pos="below right", halo=True)
     b.region(IP, color="series1", k=0.8)
     b.path(IP, color="series1", width=0.9, closed=True)
     b.region(IM, color="series2", k=0.6)

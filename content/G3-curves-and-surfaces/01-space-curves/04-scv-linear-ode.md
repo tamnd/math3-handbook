@@ -60,6 +60,9 @@ For a right side that is not linear the solution may stop before the end of the 
 Let $U \subseteq \mathbb{R}^n$ be open, $J$ an open interval and $\mathbf{f} : J \times U \to \mathbb{R}^n$ continuous, with $\lVert \mathbf{f}(s, \mathbf{x}) - \mathbf{f}(s, \mathbf{y}) \rVert \le L \lVert \mathbf{x} - \mathbf{y} \rVert$ for all $s \in J$ and $\mathbf{x}, \mathbf{y} \in U$. For each $s_0 \in J$ and $X_0 \in U$ there is an interval $[s_0 - h, s_0 + h]$ with $h > 0$ on which $X' = \mathbf{f}(s, X)$, $X(s_0) = X_0$ has exactly one solution. If $\mathbf{f}$ is of class $C^k$ with $k \ge 1$, the solution is a $C^k$ function of $s$, $s_0$ and $X_0$ together.
 :::
 
+::: lean thm:scv-picard-lindelof
+:::
+
 The first part has the proof of @thm:picard-lindelof, with lengths of vectors in place of absolute values, and the bounds of Step 3 above. The second part, the smooth dependence on the initial values, takes more work; N4 proves it. This book uses the theorem in Chapter 8, where geodesics solve a system that is not linear, and the smooth dependence makes the exponential map smooth. In Mathlib the hypothesis of the theorem is the structure `IsPicardLindelof`.
 
 ::: check chk:scv-linear-ode

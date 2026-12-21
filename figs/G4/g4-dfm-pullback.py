@@ -48,7 +48,7 @@ def pullback(a, b):
     a.point((1, 0), r=1.4)
     a.label((1, 0), "(1, 0)", pos="left", gap=3.0, size="footnotesize")
     b.axes(-math.pi / 2, 5 * math.pi / 2, 0, 1.2, xlabel="t", ylabel="", xticks=(math.pi, 2 * math.pi),
-           yticks=(1,), xticklabels=(r"\pi", r"2\pi"), yticklabels=("1",))
+           yticks=(1,), xticklabels=(r"\pi", r"2\pi"), yticklabels=("1",), halo=True)
     tt = np.linspace(0, 2 * math.pi, 241)
     b.path([(0, 0)] + [(t, math.cos(t) ** 2) for t in tt] + [(2 * math.pi, 0)], color=None, closed=True,
            fill=tint("series1", 0.7), layer=BACK)

@@ -12,6 +12,9 @@ $$ \langle d\boldsymbol{\varphi}_{\mathbf{p}}(\mathbf{w}_1), \, d\boldsymbol{\va
 for all $\mathbf{p} \in V$ and $\mathbf{w}_1, \mathbf{w}_2 \in T_{\mathbf{p}}S$. The number $\lambda(\mathbf{p})$ is the [scale factor]{.idx} at $\mathbf{p}$.
 :::
 
+::: lean def:ffm-conformal
+:::
+
 At each point a conformal map stretches all tangent vectors by the same factor $\lambda$. The factor $\lambda^2$ cancels in @eq:ffm-angle, so a conformal map keeps the angles of curves. Conversely, a linear map of planes that keeps all angles is a multiple of a linear isometry (@exr:ffm-angle-linear). So the conformal maps are the local diffeomorphisms that keep angles. A local isometry is conformal with $\lambda = 1$.
 
 ::: theorem thm:ffm-conformal-criterion (Conformal maps in charts)
@@ -58,6 +61,9 @@ A navigator who draws a straight line on Mercator's chart from the port to the t
 
 ::: definition def:ffm-equiareal (Equiareal map)
 Let $V \subseteq S$ be open. A local diffeomorphism $\boldsymbol{\varphi} \colon V \to \bar S$ is **equiareal** if $A(\boldsymbol{\varphi}(R)) = A(R)$ for each region $R$ as in @def:ffm-area that lies in an open set on which $\boldsymbol{\varphi}$ is one to one.
+:::
+
+::: lean def:ffm-equiareal
 :::
 
 With charts $\mathbf{x}$ and $\bar{\mathbf{x}} = \boldsymbol{\varphi} \circ \mathbf{x}$, the map is equiareal exactly when

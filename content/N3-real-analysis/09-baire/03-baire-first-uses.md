@@ -2,7 +2,7 @@
 title: First uses
 ---
 
-This section draws three consequences of the Baire category theorem. A complete space without isolated points is uncountable. The rationals are not a $G_\delta$ set. And no function on $\mathbb{R}$ is continuous exactly at the rational points, though Thomae's function of N1 is continuous exactly at the irrational points.
+This section draws three consequences of the Baire category theorem.
 
 ## Complete spaces without isolated points
 
@@ -18,8 +18,6 @@ Suppose that $X$ is countable, say $X = \{ a_1, a_2, a_3, \dots \}$, with a fini
 :::
 
 This is the argument of @sec:cmpl-nested in the language of category. With $X = \mathbb{R}$ it proves again that $\mathbb{R}$ is uncountable. The Cantor set is closed in $\mathbb{R}$, so it is complete, and it has no isolated point. Each point $x$ of $C$ has the ternary digits $0$ and $2$ (@prop:cpt-cantor-digits), and a change of the $n$th digit gives a point of $C$ at the distance $2 \cdot 3^{-n}$ from $x$. So the proposition proves again that $C$ is uncountable.
-
-The proof gives more. In a complete space without isolated points, a countable set is meagre, so its complement is residual, and in particular dense. The same holds in each nonempty open set of the space.
 
 ## The rationals are not a G-delta set
 
@@ -40,7 +38,7 @@ The same proof shows that a countable dense subset of a complete space without i
 
 ## The points of continuity
 
-Let $f \colon X \to Y$ be a map between metric spaces. We show that the set of points where $f$ is continuous is a $G_\delta$ set. The idea is to measure, at each point, how much $f$ varies near it. Chapter 13 gives this quantity a name and uses it for integrals. Here we need only the sets where it is less than $1/n$.
+Let $f \colon X \to Y$ be a map between metric spaces. We show that the set of points where $f$ is continuous is a $G_\delta$ set. The idea is to measure, at each point, how much $f$ varies near it. Here we need only the sets where it is less than $1/n$.
 
 ::: theorem thm:baire-continuity-points (The points of continuity form a G-delta set)
 Let $f \colon X \to Y$ be a map between metric spaces. For $n \ge 1$ let $G_n$ be the set of the points $x \in X$ for which some $r > 0$ satisfies
@@ -86,7 +84,7 @@ For such a map the set of the points of continuity would be $\mathbb{Q}$. By @th
 ::: lean cor:baire-no-rational-continuity
 :::
 
-N1 posed this question as @exr:cont-thomae-volterra. Vito Volterra answered it in 1881 with a different proof, before the theorem of Baire existed [@oconnor2013v]. The theorem gives more. If $f \colon \mathbb{R} \to Y$ is continuous at each point of a dense set $D$, then its set $\bigcap_n G_n$ of points of continuity is a dense $G_\delta$ set, so it is residual and uncountable (@exr:baire-dense-g-delta). A function continuous on a dense set is continuous on a large set.
+N1 posed this question as @exr:cont-thomae-volterra. Vito Volterra answered it in 1881 with a different proof, before the theorem of Baire existed [@oconnor2013v]. The theorem gives more. If $f \colon \mathbb{R} \to Y$ is continuous at each point of a dense set $D$, then its set $\bigcap_n G_n$ of points of continuity is a dense $G_\delta$ set, so it is residual and uncountable (@exr:baire-dense-g-delta).
 
 ::: check chk:baire-first-uses
 1. Is the set $\{ 0 \} \cup \{ 1/n : n \ge 1 \}$, with the distance of $\mathbb{R}$, a complete space without isolated points?

@@ -1,7 +1,7 @@
 ---
 title: Không gian thuần nhất
 source: content/G2-classical-geometry/12-erlangen/03-erl-homogeneous.md
-source_hash: "73a31383"
+source_hash: "bd6cffe7"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Trong một hình học Klein, nhóm là đối tượng chính, và tập các 
 Một **không gian thuần nhất** của một nhóm $G$ là một tập $X$ cùng với một tác động bắc cầu của $G$. Với một nhóm con $H$ của $G$, nhóm tác động lên tập $G / H$ các lớp kề trái của $H$ theo $g \cdot (g' H) = (g g') H$.
 :::
 
-Vậy một hình học Klein là một không gian thuần nhất cùng với một cái tên cho các hình của nó. Định lý tiếp theo nói rằng mỗi không gian thuần nhất là một tập các lớp kề.
+Vậy một hình học Klein là một không gian thuần nhất cùng với một cái tên cho các hình của nó.
 
 ::: theorem thm:erl-homogeneous (Một không gian thuần nhất là một tập các lớp kề)
 Cho $G$ tác động bắc cầu lên $X$, cho $x$ thuộc $X$, và cho $H = G_x$ là nhóm con ổn định của nó (@def:act-stabilizer).
@@ -28,7 +28,7 @@ Cho $G$ tác động bắc cầu lên $X$, cho $x$ thuộc $X$, và cho $H = G_x
 3. Lớp kề $g K$ là $g \cdot K$, nên quỹ đạo của $K$ là toàn bộ $G / K$. Hơn nữa $g K = K$ khi và chỉ khi $g$ thuộc $K$.
 :::
 
-Theo phần 2, các nhóm con ổn định của mọi điểm liên hợp với nhau, nên một nhóm con $H$ mô tả tất cả chúng. Phần 3 nói rằng mỗi cặp gồm một nhóm và một nhóm con cho một không gian thuần nhất. Với ba mặt phẳng metric của tập này, ta lấy điểm gốc $o$: gốc tọa độ của $\mathbb{R}^2$, và điểm $e_3 = (0, 0, 1)$ của $S^2$ và của $\mathbf{H}^2$.
+Theo phần 2, các nhóm con ổn định của mọi điểm liên hợp với nhau, nên một nhóm con $H$ mô tả tất cả chúng. Với ba mặt phẳng metric của tập này, ta lấy điểm gốc $o$: gốc tọa độ của $\mathbb{R}^2$, và điểm $e_3 = (0, 0, 1)$ của $S^2$ và của $\mathbf{H}^2$.
 
 ::: example ex:erl-three-quotients (Ba mặt phẳng dưới dạng thương)
 1. Theo @prop:ipl-semidirect, nhóm con ổn định của $0$ trong $\mathrm{E}(2)$ là $\mathrm{O}(2)$, nên $\mathrm{E}^2 = \mathrm{E}(2) / \mathrm{O}(2)$.
@@ -36,7 +36,7 @@ Theo phần 2, các nhóm con ổn định của mọi điểm liên hợp với
 3. Theo @lem:hyb-transitive, $\mathbf{H}^2 = \mathrm{O}^+(2,1) / \mathrm{O}(2)$, với cùng các ma trận khối $\operatorname{diag}(Q, 1)$.
 :::
 
-Ba nhóm con ổn định là cùng một nhóm $\mathrm{O}(2)$, tác động theo cùng một cách lên các hướng tại điểm gốc. Ở gần điểm gốc của mình, một người quan sát không thể phân biệt ba mặt phẳng qua các chuyển động giữ cố định điểm đó. Sự khác nhau nằm ở các chuyển động di chuyển nó: các phép tịnh tiến của mặt phẳng giao hoán với nhau, nhưng các phép quay của mặt cầu quanh hai trục thì không. @fig:erl-homogeneous vẽ nhóm con ổn định khi nó tác động.
+Ba nhóm con ổn định là cùng một nhóm $\mathrm{O}(2)$, tác động theo cùng một cách lên các hướng tại điểm gốc. Sự khác nhau nằm ở các chuyển động di chuyển nó: các phép tịnh tiến của mặt phẳng giao hoán với nhau, nhưng các phép quay của mặt cầu quanh hai trục thì không. @fig:erl-homogeneous vẽ nhóm con ổn định khi nó tác động.
 
 ::: figure fig:erl-homogeneous {fig=g2-erl-homogeneous width=1.0}
 Nhóm con ổn định $\mathrm{O}(2)$ của điểm gốc $o$ trong $\mathrm{E}^2$, trên $S^2$ và trong $\mathbf{H}^2$ (vẽ trong mô hình Klein). Nó di chuyển một điểm $y$ dọc theo đường tròn gồm các điểm cách $o$ một khoảng $d(o, y) = 0.8$, và nó không giữ cố định điểm nào khác ngoài $o$.
@@ -44,7 +44,7 @@ Nhóm con ổn định $\mathrm{O}(2)$ của điểm gốc $o$ trong $\mathrm{E}
 
 ## Bất biến của cặp điểm và của bốn điểm
 
-Một hình học metric có khoảng cách của nó là một bất biến của các cặp điểm. Kết quả tiếp theo nói rằng khoảng cách là tất cả những gì hai điểm biết về nhau. Trong mặt phẳng xạ ảnh, các cặp điểm không có bất biến nào cả, và bất biến đầu tiên xuất hiện với bốn điểm trên một đường thẳng.
+Một hình học metric có khoảng cách của nó là một bất biến của các cặp điểm.
 
 ::: proposition prop:erl-invariants-pairs (Bất biến của cặp điểm và của bốn điểm)
 1. Trong mỗi hình học $\mathrm{E}^2$, $S^2$ và $\mathbf{H}^2$, hai cặp điểm $(x, y)$ và $(x', y')$ bằng nhau khi và chỉ khi $d(x, y) = d(x', y')$.

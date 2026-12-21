@@ -146,3 +146,6 @@ example (a z : ℝ) (ha : a ≠ 0) :
 
 The first part is $\rho\rho''$ written out, since $\rho'' = \cosh(z/a)/a$. Mathlib also has harmonic functions as `InnerProductSpace.HarmonicOnNhd`. What would a statement of @thm:msf-harmonic in Mathlib need besides this?
 :::
+
+::: lean exr:msf-lean
+:::

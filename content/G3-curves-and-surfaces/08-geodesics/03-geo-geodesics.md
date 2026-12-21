@@ -12,6 +12,9 @@ $$ \frac{D\boldsymbol{\gamma}'}{dt} = \mathbf{0} \quad \text{for all } t \in I .
 On an abstract surface with the metric $E$, $F$, $G$ on an open set $U$ (@def:egr-abstract-metric), a curve $(u(t), v(t))$ in $U$ is a geodesic if it solves the equations @eq:geo-equations below.
 :::
 
+::: lean def:geo-geodesic
+:::
+
 By @def:geo-covariant-derivative, a curve on $S \subseteq \mathbb{R}^3$ is a geodesic exactly when its acceleration $\boldsymbol{\gamma}''$ is normal to $S$ at all $t$. The constant curves are geodesics with the velocity $\mathbf{0}$. On a plane, $D\boldsymbol{\gamma}'/dt = \boldsymbol{\gamma}''$, so the geodesics are the curves $\mathbf{p} + t\mathbf{w}$, straight lines with constant speed. The equator $(\cos t, \sin t, 0)$ of the unit sphere is a geodesic, since its acceleration $-\boldsymbol{\gamma}$ is normal.
 
 ::: proposition prop:geo-constant-speed (Geodesics have constant speed)
@@ -20,6 +23,9 @@ A geodesic has constant speed. A regular curve on an oriented surface is a geode
 
 ::: proof
 By @eq:geo-covariant-rules, $\langle \boldsymbol{\gamma}', \boldsymbol{\gamma}' \rangle' = 2\langle D\boldsymbol{\gamma}'/dt, \boldsymbol{\gamma}' \rangle = 0$ for a geodesic. For the second statement, let $\boldsymbol{\gamma}$ have the constant speed $c > 0$, and let $\boldsymbol{\alpha}(s) = \boldsymbol{\gamma}(s/c)$ be its reparametrization by arc length. Then $D\boldsymbol{\gamma}'/dt = c^2\,D\boldsymbol{\alpha}'/ds$ at corresponding points, and by @eq:geo-split this is $c^2 \kappa_g\,\mathbf{N} \times \mathbf{T}$. It is zero exactly when $\kappa_g = 0$.
+:::
+
+::: lean prop:geo-constant-speed
 :::
 
 The condition on the speed is needed. The curve $(\cos t^3, \sin t^3, 0)$ runs along the equator, which has $\kappa_g = 0$, but its speed $3t^2$ is not constant, so it is not a geodesic. A geodesic is a curve with $\kappa_g = 0$ together with a parameter proportional to arc length.
@@ -34,6 +40,9 @@ A curve $\boldsymbol{\gamma}$ on $S$ with constant speed is a geodesic if and on
 A curve with constant speed $c > 0$ has $\boldsymbol{\gamma}'' = c^2\kappa\,\mathbf{n}$, because its reparametrization by arc length has the acceleration $\kappa\,\mathbf{n}$. So $\boldsymbol{\gamma}''$ is normal to $S$ exactly when $\kappa = 0$ or $\mathbf{n} = \pm\mathbf{N}$. For $c = 0$ the curve is constant and both sides hold.
 :::
 
+::: lean prop:geo-principal-normal
+:::
+
 Each meridian of a [[surface-of-revolution|surface of revolution]], with a parameter proportional to arc length, is a geodesic. It lies in a plane $P$ through the axis, and the reflection in $P$ maps the surface to itself and fixes the meridian. So $\mathbf{N}$ and the principal normal both lie in $P$ and are orthogonal to $\mathbf{T}$, and $\mathbf{n} = \pm\mathbf{N}$. Each great circle of a sphere has its principal normal toward the centre, along $\mathbf{N}$.
 
 ::: proposition prop:geo-equations (The geodesic equations)
@@ -44,6 +53,9 @@ with the symbols at $(u(t), v(t))$. These are the **geodesic equations**. In ind
 
 ::: proof
 The velocity is $\boldsymbol{\gamma}' = u'\,\mathbf{x}_u + v'\,\mathbf{x}_v$. Put $a = u'$ and $b = v'$ in @eq:geo-covariant-chart.
+:::
+
+::: lean prop:geo-equations
 :::
 
 The system @eq:geo-equations is of order two and not linear. On an abstract surface it is the definition of a geodesic, and with it all of this chapter that uses only @eq:geo-equations holds for abstract surfaces too.
@@ -91,6 +103,9 @@ So the geodesics of the sphere are the great circles, run with constant speed, a
 
 ::: proof
 The vectors $\mathbf{p}$ and $\mathbf{w}/\lVert \mathbf{w} \rVert$ are orthonormal, so the curve lies on the sphere. It has the right point and velocity at $t = 0$, and $\boldsymbol{\gamma}'' = -\lVert \mathbf{w} \rVert^2\,\boldsymbol{\gamma}$ is normal to the sphere at $\boldsymbol{\gamma}(t)$. So it is a geodesic, and by @thm:geo-existence it is the only one. Its track is the great circle in the plane spanned by $\mathbf{p}$ and $\mathbf{w}$.
+:::
+
+::: lean prop:geo-sphere
 :::
 
 Through two points of the sphere that are not opposite there is one great circle. It gives two geodesic arcs between them, a short one and a long one, and both are geodesics. So a geodesic need not be the shortest curve between its end points. Through two opposite points there are infinitely many great circles.

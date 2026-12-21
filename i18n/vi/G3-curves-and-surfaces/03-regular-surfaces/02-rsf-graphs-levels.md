@@ -1,7 +1,7 @@
 ---
 title: Đồ thị và tập mức
 source: content/G3-curves-and-surfaces/03-regular-surfaces/02-rsf-graphs-levels.md
-source_hash: "9818a48f"
+source_hash: "c6a68ba9"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $U \subseteq \mathbb{R}^2$ mở và cho $f \colon U \to \mathbb{R}$ trơn. K
 
 ::: proof
 Đồ thị là $V \cap S$ với tập mở $V = U \times \mathbb{R}$ của $\mathbb{R}^3$, và $\mathbf{x}$ ánh xạ $U$ lên nó. Ánh xạ $\mathbf{x}$ trơn. Phép chiếu $\mathbf{g}(x, y, z) = (x, y)$ liên tục trên $V$ và đảo ngược $\mathbf{x}$, nên @lem:rsf-continuous-inverse cho điều kiện 2. Cuối cùng $\mathbf{x}_u = (1, 0, f_u)$ và $\mathbf{x}_v = (0, 1, f_v)$ độc lập, vì hai tọa độ đầu của chúng độc lập.
+:::
+
+::: lean thm:rsf-graph
 :::
 
 Điều tương tự đúng cho các đồ thị $x = f(y, z)$ và $y = f(x, z)$ trên các mặt phẳng tọa độ còn lại. Paraboloid $z = x^2 + y^2$ và mặt yên ngựa $z = xy$ là các mặt chính quy với một bản đồ.

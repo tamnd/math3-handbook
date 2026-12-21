@@ -1,0 +1,12 @@
+key: heathbrown1993
+type: article
+authors: [D. R. Heath-Brown]
+title: "The size of Selmer groups for the congruent number problem"
+journal: Inventiones Mathematicae
+volume: 111
+number: 1
+year: 1993
+pages: 171-195
+doi: 10.1007/BF01231285
+open: false
+note: "Finds the average of 2^s, where s is the 2-Selmer rank of y^2 = x^3 - n^2 x, over odd squarefree n in a fixed class modulo 8."

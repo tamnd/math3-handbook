@@ -1,7 +1,7 @@
 ---
 title: Miền đơn
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/02-lgb-simple-regions.md
-source_hash: "4535b9f7"
+source_hash: "ae29e5d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,11 +14,17 @@ reviewed_by: ""
 Cho $S$ là một mặt định hướng. Một **đa giác cong** trên $S$ là một đường cong đóng liên tục $\boldsymbol{\alpha} \colon [0, \ell] \to S$ với $\boldsymbol{\alpha}(s) \ne \boldsymbol{\alpha}(s')$ khi $0 \le s < s' < \ell$, cùng với một phân hoạch $0 = s_0 < s_1 < \dots < s_k = \ell$ sao cho thu hẹp $\boldsymbol{\alpha}_i$ của $\boldsymbol{\alpha}$ lên $[s_{i-1}, s_i]$ thuộc lớp $C^2$ với $\lVert \boldsymbol{\alpha}_i' \rVert = 1$, với mọi $i$. Các điểm $\boldsymbol{\alpha}(s_i)$ là các [đỉnh]{.idx} của nó và các đường cong $\boldsymbol{\alpha}_i$ là các [cạnh]{.idx} của nó.
 :::
 
+::: lean def:lgb-curvilinear-polygon
+:::
+
 Vậy tham số là độ dài cung trên mỗi cạnh. Tại đỉnh $\boldsymbol{\alpha}(s_i)$ đường cong đi tới với tiếp tuyến đơn vị $\mathbf{T}_i^- = \boldsymbol{\alpha}_i'(s_i)$ và rời đi với $\mathbf{T}_i^+ = \boldsymbol{\alpha}_{i+1}'(s_i)$, trong đó cạnh sau cạnh cuối cùng là cạnh đầu tiên và $s_k$ thay cho $s_0$. Đỉnh là một điểm lùi khi $\mathbf{T}_i^+ = -\mathbf{T}_i^-$.
 
 ::: definition def:lgb-exterior-angle (Góc ngoài)
 Cho $\boldsymbol{\alpha}(s_i)$ là một đỉnh của một đa giác cong và không phải là điểm lùi. **Góc ngoài của đa giác cong** tại đỉnh này là số $\theta_i \in (-\pi, \pi)$ với
 $$ \mathbf{T}_i^+ = \cos\theta_i \, \mathbf{T}_i^- + \sin\theta_i \, (\mathbf{N} \times \mathbf{T}_i^-) . $$ {#eq:lgb-exterior-angle}
+:::
+
+::: lean def:lgb-exterior-angle
 :::
 
 Số $\lvert \theta_i \rvert$ là góc giữa $\mathbf{T}_i^-$ và $\mathbf{T}_i^+$, và $\theta_i > 0$ khi đường cong rẽ trái tại đỉnh, về phía $\mathbf{N} \times \mathbf{T}_i^-$. Trong mặt phẳng, với $\mathbf{N} = (0, 0, 1)$, vectơ $\mathbf{N} \times \mathbf{T}$ là $\mathbf{T}$ quay một góc $\pi/2$ ngược chiều kim đồng hồ, và $\theta_i$ là góc ngoài $\varepsilon_i$ của @sec:gpc-turning-tangents. Một đỉnh mà tại đó đường cong không rẽ có $\theta_i = 0$, nên ta có thể thêm đỉnh vào một đa giác mà không làm thay đổi các tổng bên dưới. Số $\pi - \theta_i \in (0, 2\pi)$ là [góc trong]{.idx} tại đỉnh.

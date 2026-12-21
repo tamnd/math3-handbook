@@ -1,7 +1,7 @@
 ---
 title: Phương pháp lặp cho hệ tuyến tính
 source: content/C1-numerical-analysis/08-iterative-methods/index.md
-source_hash: "dab98095"
+source_hash: "1c5cf882"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 Phần dư tương đối $\lVert b - A x_k \rVert_2 / \lVert b \rVert_2$ của bốn phương pháp trên bài toán mẫu với $64 \times 64$ ẩn và $f = 1$, theo bước $k$. Phương pháp Jacobi (màu xám) và phương pháp Gauss-Seidel (màu đen, nét mảnh) hầu như không thay đổi sau 300 bước. SOR với tham số tốt nhất giảm đều. Phương pháp gradient liên hợp (màu nhấn) lúc đầu tăng lên trên 1 một chút, rồi giảm nhanh nhất.
 :::
 
-Chương 7 giải $Ax = b$ bằng phép khử. Với các ma trận thưa lớn sinh ra từ các phương trình vi phân trong hai và ba chiều, phép khử lấp đầy các số không, và các nhân tử không còn vừa bộ nhớ. Một phương pháp lặp dựng một dãy $x_0, x_1, \dots$ hội tụ đến $x$, và dừng khi phần dư nhỏ. Chúng ta nghiên cứu các phương pháp cổ điển (Jacobi, Gauss-Seidel và SOR) như các phép tách của ma trận, rồi xem $Ax = b$ với $A$ đối xứng xác định dương như một bài toán cực tiểu, điều này dẫn đến phương pháp gradient liên hợp và phép tiền điều kiện.
+Chương 7 giải $Ax = b$ bằng phép khử. Với các ma trận thưa lớn sinh ra từ các phương trình vi phân trong hai và ba chiều, phép khử lấp đầy các số không, và các nhân tử không còn vừa bộ nhớ. Một phương pháp lặp dựng một dãy $x_0, x_1, \dots$ hội tụ đến $x$, và dừng khi phần dư nhỏ.
 
 Các chương trình nằm trong `examples/C1/iterative/`, và các chương trình vẽ hình nằm trong `figs/C1/`.
 

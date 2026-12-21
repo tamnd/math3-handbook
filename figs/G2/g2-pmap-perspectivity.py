@@ -58,5 +58,5 @@ def persp(c):
         c.point(p, nm, pos="below")
     for p, nm in ((A2, "A'"), (B2, "B'"), (C2, "C'")):
         c.point(p, nm, pos="above")
-    c.point(P, "P", pos="above", color="series3")
+    c.point(P, "P", pos="above", color="series3", halo=True)
     c.point(Q, "Q", pos="below", color="series3")

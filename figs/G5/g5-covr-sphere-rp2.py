@@ -93,5 +93,5 @@ def plot(a, b):
     ball(b)
     b.path([screen(m(s)) for s in S if front(m(s))], color="accent", width=1.6)
     b.path([screen(m(s)) for s in S if not front(m(s))], color="accent", width=1.0, dash="dashed")
-    b.point(screen(NORTH), "x", pos="below right", r=1.6)
+    b.point(screen(NORTH), "x", pos="left", r=1.6)
     b.point(screen(-NORTH), "-x", pos="left", r=1.6, hollow=True)

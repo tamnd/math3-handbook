@@ -14,6 +14,9 @@ Let $U \subseteq \mathbb{R}^2$ be open and let $f \colon U \to \mathbb{R}$ be sm
 The graph is $V \cap S$ for the open set $V = U \times \mathbb{R}$ of $\mathbb{R}^3$, and $\mathbf{x}$ maps $U$ onto it. The map $\mathbf{x}$ is smooth. The projection $\mathbf{g}(x, y, z) = (x, y)$ is continuous on $V$ and undoes $\mathbf{x}$, so @lem:rsf-continuous-inverse gives condition 2. Finally $\mathbf{x}_u = (1, 0, f_u)$ and $\mathbf{x}_v = (0, 1, f_v)$ are independent, since their first two coordinates are.
 :::
 
+::: lean thm:rsf-graph
+:::
+
 The same holds for graphs $x = f(y, z)$ and $y = f(x, z)$ over the other coordinate planes. The paraboloid $z = x^2 + y^2$ and the saddle $z = xy$ are regular surfaces with one chart.
 
 ## Level sets

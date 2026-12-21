@@ -1,7 +1,7 @@
 ---
 title: Mặt chính quy
 source: content/G3-curves-and-surfaces/03-regular-surfaces/01-rsf-definition.md
-source_hash: "6c2727ef"
+source_hash: "6d779859"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,8 +24,14 @@ Một tập $S \subseteq \mathbb{R}^3$ là một **mặt chính quy** khi với 
 3. với mỗi $\mathbf{q} \in U$, vi phân $d\mathbf{x}_{\mathbf{q}} \colon \mathbb{R}^2 \to \mathbb{R}^3$ là một đối một.
 :::
 
+::: lean def:rsf-regular-surface
+:::
+
 ::: definition def:rsf-parametrization (Tham số hóa và tọa độ)
 Một ánh xạ $\mathbf{x}$ như trong @def:rsf-regular-surface là một **tham số hóa mặt** của $S$, còn gọi là một **bản đồ tọa độ**. Tập mở $\mathbf{x}(U) = V \cap S$ là một [lân cận tọa độ]{.idx}, và $(u, v) = \mathbf{x}^{-1}(\mathbf{p})$ là tọa độ của $\mathbf{p}$. Với $v_0$ cố định, đường cong $u \mapsto \mathbf{x}(u, v_0)$ là một [đường tọa độ]{.idx}, và $v \mapsto \mathbf{x}(u_0, v)$ cũng vậy.
+:::
+
+::: lean def:rsf-parametrization
 :::
 
 @fig:rsf-opening cho thấy một lân cận tọa độ trên mặt xuyến. Ma trận của $d\mathbf{x}_{\mathbf{q}}$ là [[jacobian-matrix|ma trận Jacobi]] cỡ $3 \times 2$ với các cột $\mathbf{x}_u$ và $\mathbf{x}_v$. Nó là một đối một đúng khi các cột độc lập tuyến tính, tức là khi $\mathbf{x}_u \times \mathbf{x}_v \ne \mathbf{0}$. Vậy điều kiện 3 nói rằng $\mathbf{x}$ là một [[regular-surface-patch|mảnh mặt chính quy]] theo nghĩa của cuốn N2, với pháp vectơ $\mathbf{x}_u \times \mathbf{x}_v$ của @def:normal-vector không bao giờ bằng $\mathbf{0}$.
@@ -40,6 +46,9 @@ Cho $U \subseteq \mathbb{R}^2$ mở và cho $\mathbf{x} \colon U \to \mathbb{R}^
 
 ::: proof
 Với $\mathbf{p} \in \mathbf{x}(U)$ ta có $\mathbf{x}^{-1}(\mathbf{p}) = \mathbf{g}(\mathbf{p})$. Vậy $\mathbf{x}^{-1}$ là thu hẹp của $\mathbf{g}$ lên $\mathbf{x}(U)$, và thu hẹp của một ánh xạ liên tục là liên tục.
+:::
+
+::: lean lem:rsf-continuous-inverse
 :::
 
 ## Mặt cầu qua các đồ thị
@@ -83,6 +92,9 @@ Tổng bình phương của ba tọa độ là $\big( 4r^2 + (r^2 - 1)^2 \big)/(
 Các đạo hàm là
 $$ \mathbf{x}_u = \frac{2}{(1 + r^2)^2} \big( 1 - u^2 + v^2, \ -2uv, \ 2u \big) , \qquad \mathbf{x}_v = \frac{2}{(1 + r^2)^2} \big( -2uv, \ 1 + u^2 - v^2, \ 2v \big) . $$
 Tích vô hướng của hai vectơ trong ngoặc là $-2uv(1 - u^2 + v^2) - 2uv(1 + u^2 - v^2) + 4uv = 0$. Bình phương độ dài của vectơ thứ nhất là $(1 - u^2 + v^2)^2 + 4u^2v^2 + 4u^2 = (1 + u^2 + v^2)^2$, và của vectơ thứ hai cũng vậy khi đổi chỗ $u$ và $v$. Điều này cho @eq:rsf-stereo-metric, và hai đạo hàm trực giao và khác $\mathbf{0}$, nên chúng độc lập. Bản đồ thứ hai là ảnh gương của bản đồ thứ nhất qua mặt phẳng $z = 0$.
+:::
+
+::: lean prop:rsf-stereographic
 :::
 
 ::: figure fig:rsf-stereographic {fig=g3-rsf-stereographic width=0.7}

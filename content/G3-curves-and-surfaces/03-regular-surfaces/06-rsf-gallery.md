@@ -28,6 +28,9 @@ $$ \mathbf{x}(t, v) = \boldsymbol{\alpha}(t) + v\,\mathbf{w}(t) . $$ {#eq:rsf-ru
 The lines $v \mapsto \boldsymbol{\alpha}(t) + v\,\mathbf{w}(t)$ are the [rulings]{.idx}, and $\boldsymbol{\alpha}$ is a [directrix]{.idx}.
 :::
 
+::: lean def:rsf-ruled-surface
+:::
+
 From @eq:rsf-ruled, $\mathbf{x}_t = \boldsymbol{\alpha}' + v\,\mathbf{w}'$ and $\mathbf{x}_v = \mathbf{w}$, so the map is regular where
 $$ \mathbf{x}_t \times \mathbf{x}_v = \boldsymbol{\alpha}' \times \mathbf{w} + v\,\mathbf{w}' \times \mathbf{w} \ne \mathbf{0} . $$ {#eq:rsf-ruled-normal}
 
@@ -43,6 +46,9 @@ A surface can contain more than one family of lines.
 A regular surface is a **doubly ruled surface** when through each of its points there are two different lines whose open segments near the point lie in the surface.
 :::
 
+::: lean def:rsf-doubly-ruled
+:::
+
 ::: proposition prop:rsf-hyperboloid-ruled (The hyperboloid is doubly ruled)
 Through each point $\mathbf{p}$ of the hyperboloid $S \colon x^2 + y^2 - z^2 = 1$ there are exactly two lines that lie in $S$. With $\boldsymbol{\alpha}(t) = (\cos t, \sin t, 0)$ they are the lines $\boldsymbol{\alpha}(t) + v\,\big( \boldsymbol{\alpha}'(t) \pm \mathbf{e}_3 \big)$.
 :::
@@ -55,6 +61,9 @@ This holds for all $s$ if and only if both brackets are $0$. If $d_3 = 0$ the se
 For the second claim, the point $\boldsymbol{\alpha}(t) + v\,(\boldsymbol{\alpha}' \pm \mathbf{e}_3) = (\cos t - v\sin t, \ \sin t + v\cos t, \ \pm v)$ has $x^2 + y^2 = 1 + v^2 = 1 + z^2$, so these lines lie in $S$. Its first two coordinates are the vector $(1, v)$ turned by the angle $t$. Let $\mathbf{p} \in S$ and $v = \pm p_3$. The vectors $(1, v)$ and $(p_1, p_2)$ have the same length $\sqrt{1 + p_3^2}$, so a rotation by some angle $t$ maps one to the other. Then $\mathbf{p}$ is on the line with this $t$, for each sign. The two lines have the directions $\boldsymbol{\alpha}' \pm \mathbf{e}_3$, so they are different.
 :::
 
+::: lean prop:rsf-hyperboloid-ruled
+:::
+
 @fig:rsf-ruled shows the two families on the hyperboloid, with the helicoid and a tube. The hyperbolic paraboloid $z = xy$ is doubly ruled as well (@exr:rsf-saddle-ruled), and a plane contains a line through each point in each of its directions.
 
 ## Tubes
@@ -64,6 +73,9 @@ Let $\boldsymbol{\beta}$ be a curve parametrized by arc length with curvature $\
 ::: definition def:rsf-tube (Tube)
 The **tube** of radius $r$ about $\boldsymbol{\beta}$ is the image of
 $$ \mathbf{x}(s, \theta) = \boldsymbol{\beta}(s) + r\,\big( \cos\theta\,\mathbf{N}(s) + \sin\theta\,\mathbf{B}(s) \big) . $$ {#eq:rsf-tube}
+:::
+
+::: lean def:rsf-tube
 :::
 
 Let $\mathbf{n} = \cos\theta\,\mathbf{N} + \sin\theta\,\mathbf{B}$ and $\mathbf{e} = -\sin\theta\,\mathbf{N} + \cos\theta\,\mathbf{B}$. The Frenet equations @eq:cur-frenet give

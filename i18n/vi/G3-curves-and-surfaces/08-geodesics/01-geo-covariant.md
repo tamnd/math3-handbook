@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm hiệp biến
 source: content/G3-curves-and-surfaces/08-geodesics/01-geo-covariant.md
-source_hash: "9273603b"
+source_hash: "f7cc2eab"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Trong chương này $S$ là một mặt chính quy, và mọi đường cong và
 ::: definition def:geo-covariant-derivative (Đạo hàm hiệp biến)
 Cho $\mathbf{w}$ là một trường tiếp xúc dọc theo một đường cong $\boldsymbol{\alpha} \colon I \to S$, và cho $\mathbf{N}$ là một pháp tuyến đơn vị của $S$ tại các điểm của $\boldsymbol{\alpha}$. **Đạo hàm hiệp biến** của $\mathbf{w}$ là hình chiếu vuông góc của $\mathbf{w}'(t)$ lên $T_{\boldsymbol{\alpha}(t)}S$,
 $$ \frac{D\mathbf{w}}{dt} = \mathbf{w}' - \langle \mathbf{w}', \mathbf{N} \rangle \, \mathbf{N} . $$ {#eq:geo-covariant}
+:::
+
+::: lean def:geo-covariant-derivative
 :::
 
 Hình chiếu không phụ thuộc vào dấu của $\mathbf{N}$, nên ta không cần một hướng của $S$. Trên một mặt phẳng, pháp tuyến không đổi và $\langle \mathbf{w}, \mathbf{N} \rangle = 0$, nên $\langle \mathbf{w}', \mathbf{N} \rangle = 0$ và $D\mathbf{w}/dt = \mathbf{w}'$. Trên một mặt cong hai đại lượng này khác nhau. Dọc theo xích đạo $\boldsymbol{\alpha}(t) = (\cos t, \sin t, 0)$ của mặt cầu đơn vị, vận tốc có đạo hàm $\boldsymbol{\alpha}'' = -\boldsymbol{\alpha}$, là một vectơ pháp tuyến, nên $D\boldsymbol{\alpha}'/dt = \mathbf{0}$. Nhìn từ mặt cầu, xích đạo không rẽ, dù nó rẽ trong không gian.
@@ -31,6 +34,9 @@ với các ký hiệu Christoffel tại $(u(t), v(t))$. Vậy $D\mathbf{w}/dt$ c
 Theo quy tắc dây chuyền, $(\mathbf{x}_u)' = u'\,\mathbf{x}_{uu} + v'\,\mathbf{x}_{uv}$ và $(\mathbf{x}_v)' = u'\,\mathbf{x}_{uv} + v'\,\mathbf{x}_{vv}$. Vậy
 $$ \mathbf{w}' = a'\,\mathbf{x}_u + b'\,\mathbf{x}_v + a u'\,\mathbf{x}_{uu} + (a v' + b u')\,\mathbf{x}_{uv} + b v'\,\mathbf{x}_{vv} . $$
 Thay các đạo hàm cấp hai bằng @eq:egr-frame. Các số hạng chứa $\mathbf{N}$ là phần pháp tuyến của $\mathbf{w}'$, và phép chiếu bỏ chúng đi. Các số hạng còn lại là @eq:geo-covariant-chart. Các ký hiệu chỉ phụ thuộc vào $E$, $F$, $G$ và các đạo hàm cấp một của chúng, theo @prop:egr-christoffel-formulas.
+:::
+
+::: lean thm:geo-covariant-intrinsic
 :::
 
 Với ký hiệu chỉ số của Chương 7, viết $x^1 = u$, $x^2 = v$ và $\mathbf{w} = w^1\mathbf{x}_u + w^2\mathbf{x}_v$. Khi đó @eq:geo-covariant-chart có dạng
@@ -52,10 +58,16 @@ $$ \frac{D(\mathbf{v} + \mathbf{w})}{dt} = \frac{D\mathbf{v}}{dt} + \frac{D\math
 Phép chiếu lên $T_{\boldsymbol{\alpha}(t)}S$ là tuyến tính, nên quy tắc thứ nhất suy ra từ $(\mathbf{v} + \mathbf{w})' = \mathbf{v}' + \mathbf{w}'$. Quy tắc thứ hai suy ra từ $(f\mathbf{w})' = f'\mathbf{w} + f\mathbf{w}'$, vì $f'\mathbf{w}$ là tiếp xúc. Với quy tắc thứ ba, $\langle \mathbf{v}, \mathbf{w} \rangle' = \langle \mathbf{v}', \mathbf{w} \rangle + \langle \mathbf{v}, \mathbf{w}' \rangle$. Vectơ $\mathbf{w}$ là tiếp xúc, nên $\langle \mathbf{v}', \mathbf{w} \rangle = \langle D\mathbf{v}/dt, \mathbf{w} \rangle$, và tương tự $\langle \mathbf{v}, \mathbf{w}' \rangle = \langle \mathbf{v}, D\mathbf{w}/dt \rangle$.
 :::
 
+::: lean prop:geo-covariant-rules
+:::
+
 ## Trường song song và vận chuyển song song
 
 ::: definition def:geo-parallel-field (Trường song song)
 Một trường tiếp xúc $\mathbf{w}$ dọc theo $\boldsymbol{\alpha}$ là một **trường song song**, hay là song song, nếu $D\mathbf{w}/dt = \mathbf{0}$ tại mọi $t$.
+:::
+
+::: lean def:geo-parallel-field
 :::
 
 Một trường song song chỉ thay đổi theo phương pháp tuyến, nên một con bọ trên mặt thấy nó không đổi. Trên một mặt phẳng, các trường song song là các trường không đổi. Vận tốc của xích đạo của mặt cầu là song song dọc theo xích đạo. Theo @eq:geo-covariant-chart, một trường $\mathbf{w} = a\,\mathbf{x}_u + b\,\mathbf{x}_v$ là song song khi và chỉ khi
@@ -74,12 +86,18 @@ Trước hết giả sử $\boldsymbol{\alpha}$ nằm trong ảnh của một b�
 Cho $\boldsymbol{\alpha} \colon [t_0, t_1] \to S$ là một đường cong từ $\mathbf{p} = \boldsymbol{\alpha}(t_0)$ đến $\mathbf{q} = \boldsymbol{\alpha}(t_1)$. Ánh xạ $P_{\boldsymbol{\alpha}} \colon T_{\mathbf{p}}S \to T_{\mathbf{q}}S$ biến $\mathbf{w}_0$ thành $\mathbf{w}(t_1)$, trong đó $\mathbf{w}$ là trường song song với $\mathbf{w}(t_0) = \mathbf{w}_0$, được gọi là **vận chuyển song song** dọc theo $\boldsymbol{\alpha}$. Với một đường cong trơn từng khúc, ta vận chuyển lần lượt dọc theo từng khúc trơn.
 :::
 
+::: lean def:geo-parallel-transport
+:::
+
 ::: theorem thm:geo-transport-isometry (Phép vận chuyển giữ nguyên tích vô hướng)
 Phép vận chuyển song song $P_{\boldsymbol{\alpha}}$ là một phép đẳng cự tuyến tính từ $T_{\mathbf{p}}S$ lên $T_{\mathbf{q}}S$.
 :::
 
 ::: proof
 Nếu $\mathbf{v}$ và $\mathbf{w}$ song song thì $c\mathbf{v} + \mathbf{w}$ cũng song song với mỗi số $c$, theo @eq:geo-covariant-rules. Theo tính duy nhất, nó là trường song song có giá trị ban đầu $c\mathbf{v}_0 + \mathbf{w}_0$, nên $P_{\boldsymbol{\alpha}}$ là tuyến tính. Theo quy tắc thứ ba của @eq:geo-covariant-rules, $\langle \mathbf{v}, \mathbf{w} \rangle' = 0$, nên $\langle \mathbf{v}(t_1), \mathbf{w}(t_1) \rangle = \langle \mathbf{v}_0, \mathbf{w}_0 \rangle$. Một ánh xạ tuyến tính giữ nguyên tích vô hướng là đơn ánh, và $T_{\mathbf{p}}S$ và $T_{\mathbf{q}}S$ có cùng số chiều, nên $P_{\boldsymbol{\alpha}}$ là toàn ánh.
+:::
+
+::: lean thm:geo-transport-isometry
 :::
 
 Vậy một trường song song giữ nguyên độ dài của nó, và hai trường song song giữ nguyên góc giữa chúng. Trên một mặt phẳng, phép vận chuyển dọc theo mọi đường cong từ $\mathbf{p}$ đến $\mathbf{q}$ là ánh xạ đồng nhất. Trên một mặt cong, phép vận chuyển phụ thuộc vào đường cong, và phép vận chuyển quanh một đường cong đóng có thể làm quay một vectơ.

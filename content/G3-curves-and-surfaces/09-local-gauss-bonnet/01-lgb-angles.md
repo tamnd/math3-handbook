@@ -53,6 +53,9 @@ $$ \det B = (\mathbf{x}_u \cdot \mathbf{e}_1)(\mathbf{x}_v \cdot \mathbf{e}_2) -
 since $\mathbf{e}_1 \times \mathbf{e}_2 = \mathbf{N}$ and the chart is positive.
 :::
 
+::: lean lem:lgb-frame
+:::
+
 By @eq:lgb-ab the left side of @eq:lgb-frame-curvature depends only on $E$, $F$ and $G$. So the lemma gives a second proof that $K$ depends only on the first fundamental form, the Theorema Egregium of Chapter 7. For isothermal coordinates, with $E = G = \lambda^2$ and $F = 0$, @eq:lgb-ab gives $a = -\lambda_v/\lambda$ and $b = \lambda_u/\lambda$, and @eq:lgb-frame-curvature becomes
 $$ K = -\frac{\Delta \log\lambda}{\lambda^2} , \qquad \Delta = \frac{\partial^2}{\partial u^2} + \frac{\partial^2}{\partial v^2} , $$ {#eq:lgb-isothermal}
 the formula for $K$ in isothermal coordinates of Chapter 7.
@@ -70,6 +73,9 @@ $$ \Big[ \frac{D\mathbf{w}}{dt} \Big] - \Big[ \frac{D\mathbf{v}}{dt} \Big] = \fr
 
 ::: proof
 We prove the theorem for a curve in the image of one positive chart, and @exr:lgb-angle-derivative gives a proof without charts. Let $\psi$ be an angle of $\mathbf{v}$ against $\mathbf{e}_1$. Then $\mathbf{N} \times \mathbf{v} = -\sin\psi \, \mathbf{e}_1 + \cos\psi \, \mathbf{e}_2$, and the addition formulas give $\mathbf{w} = \cos(\psi + \varphi)\,\mathbf{e}_1 + \sin(\psi + \varphi)\,\mathbf{e}_2$. So $\psi + \varphi$ is an angle of $\mathbf{w}$ against $\mathbf{e}_1$. By @eq:lgb-frame-derivative the two algebraic values are $(\psi + \varphi)' + au' + bv'$ and $\psi' + au' + bv'$, and their difference is $\varphi'$.
+:::
+
+::: lean thm:lgb-angle-derivative
 :::
 
 If $\mathbf{v}$ is parallel, the theorem says that $[D\mathbf{w}/dt]$ is the rate at which $\mathbf{w}$ turns against a parallel field. Take for $\mathbf{w}$ the unit tangent $\boldsymbol{\alpha}'$ of a curve with arc length $s$, and let $\varphi$ be an angle of $\boldsymbol{\alpha}'$ against $\mathbf{e}_1$. Then @eq:lgb-frame-derivative gives

@@ -51,4 +51,4 @@ def coordinate_change(a):
     a.label(P + D_TH, r"\partial/\partial\theta", pos="right", color="series1", size="footnotesize")
     a.label(P + D_PH, r"\partial/\partial\phi", pos="above", color="series1", size="footnotesize")
     a.label(P + D_U1, r"\partial/\partial u^1", pos="below left", color="series2", size="footnotesize")
-    a.label(P + D_U2, r"\partial/\partial u^2", pos="left", color="series2", size="footnotesize")
+    a.label(P + D_U2, r"\partial/\partial u^2", pos="left", color="series2", size="footnotesize", halo=True)

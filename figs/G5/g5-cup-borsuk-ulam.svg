@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.41pt" height="143.02pt" viewBox="0 0 292.41 143.02">
 <!-- figure g5-cup-borsuk-ulam from figs/G5/g5-cup-borsuk-ulam.py, function plot; fig:cup-borsuk-ulam -->
-<metadata id="m3-figure">{"name": "g5-cup-borsuk-ulam", "source": "figs/G5/g5-cup-borsuk-ulam.py", "function": "plot", "labels": ["fig:cup-borsuk-ulam"], "sha256": "34e9e5c8b3a9a0ba7129093f687ddead26b5d7c1688e55a64a76a5edbd621e74", "alt": "A sphere with a blue curve and an orange curve on it, each symmetric under the antipodal map. They meet at a point x in front and at the opposite point minus x behind. An arrow f leads to a square of the plane, where both points go to the same point f of x equals f of minus x."}</metadata>
+<metadata id="m3-figure">{"name": "g5-cup-borsuk-ulam", "source": "figs/G5/g5-cup-borsuk-ulam.py", "function": "plot", "labels": ["fig:cup-borsuk-ulam"], "sha256": "1450a6dd02de8e761f0fc4a6dd0f4d2e208bcd40b57158bc3476fcc45e399a94", "alt": "A sphere with a blue curve and an orange curve on it, each symmetric under the antipodal map. They meet at a point x in front and at the opposite point minus x behind. An arrow f leads to a square of the plane, where both points go to the same point f of x equals f of minus x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -61,6 +61,7 @@
 <path fill="#1f2328" d="M 72.96 91.22 C 72.96 90.13 72.07 89.24 70.98 89.24 C 69.89 89.24 69 90.13 69 91.22 C 69 92.32 69.89 93.2 70.98 93.2 C 72.07 93.2 72.96 92.32 72.96 91.22 Z M 72.96 91.22 "/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 74.96 -48.64 C 74.96 -47.54 74.06 -46.65 72.97 -46.65 C 71.86 -46.65 70.97 -47.54 70.97 -48.64 C 70.97 -49.74 71.86 -50.64 72.97 -50.64 C 74.06 -50.64 74.96 -49.74 74.96 -48.64 Z M 74.96 -48.64 " transform="matrix(0.993, 0, 0, -0.993, -5.681, 2.537)"/>
 <path fill="#1f2328" d="M 247.77 68.16 C 247.77 67.07 246.88 66.18 245.79 66.18 C 244.7 66.18 243.81 67.07 243.81 68.16 C 243.81 69.26 244.7 70.14 245.79 70.14 C 246.88 70.14 247.77 69.26 247.77 68.16 Z M 247.77 68.16 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 80.14 87.74 L 74.34 87.74 C 73.79 87.74 73.35 88.18 73.35 88.73 L 73.35 93.71 C 73.35 94.26 73.79 94.71 74.34 94.71 L 80.14 94.71 C 80.69 94.71 81.13 94.26 81.13 93.71 L 81.13 88.73 C 81.13 88.18 80.69 87.74 80.14 87.74 Z M 80.14 87.74 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="74.833" y="93.133"/>
 </g>

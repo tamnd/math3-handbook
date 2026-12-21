@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/exercises.md
-source_hash: "3fcb5e86"
+source_hash: "9398dfff"
 translator: agent
 reviewed_by: ""
 ---
@@ -149,4 +149,7 @@ example (V E F : ℤ) (hV : 0 < V) (hF : 3 * F = 2 * E) (hχ : V - E + F = 0)
     (hK : 2 * E ≤ V * (V - 1)) : E = 3 * V ∧ 7 ≤ V := by
   sorry
 ```
+:::
+
+::: lean exr:ggb-lean
 :::

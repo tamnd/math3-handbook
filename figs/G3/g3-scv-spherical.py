@@ -68,5 +68,5 @@ def spherical(c):
         i = j
     c.arrow3(P, A, color="ink", width=0.8, label=r"\rho\mathbf{N}", pos="left")
     c.arrow3(A, C, color="ink", width=0.8, label=r"\rho'\sigma\mathbf{B}", pos="below right")
-    c.point(P, r"\boldsymbol{\beta}(s)", pos=150)
+    c.point(P, r"\boldsymbol{\beta}(s)", pos=150, halo=True)
     c.point(C, "O", pos="below left")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="137.74pt" viewBox="0 0 378.1 137.74">
 <!-- figure g1-metz-opening from figs/G1/g1-metz-opening.py, function opening; fig:metz-opening -->
-<metadata id="m3-figure">{"name": "g1-metz-opening", "source": "figs/G1/g1-metz-opening.py", "function": "opening", "labels": ["fig:metz-opening"], "sha256": "1b60d881e75d1b2554a8d3be76c1789513a14eb7723ead763f9369bced604a99", "alt": "Two panels. Left: a rounded region U with a point x and five circles about x whose radii halve each time; the largest circle leaves U and the smaller four lie inside it. Right: a horizontal line with a point x and four half-open intervals starting at x, of lengths 1, one half, one quarter and one eighth, stacked above the line, each with a solid left end and a hollow right end."}</metadata>
+<metadata id="m3-figure">{"name": "g1-metz-opening", "source": "figs/G1/g1-metz-opening.py", "function": "opening", "labels": ["fig:metz-opening"], "sha256": "e48a2381764fcfb3e058f137ce714bf8f5481ca995a2fa268c8c64a4acee8bd3", "alt": "Two panels. Left: a rounded region U with a point x and five circles about x whose radii halve each time; the largest circle leaves U and the smaller four lie inside it. Right: a horizontal line with a point x and four half-open intervals starting at x, of lengths 1, one half, one quarter and one eighth, stacked above the line, each with a solid left end and a hollow right end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -114,6 +114,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="149.289" y="23.213"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 88.12 66.3 L 82.82 66.3 C 82.27 66.3 81.83 66.75 81.83 67.3 L 81.83 71.86 C 81.83 72.41 82.27 72.86 82.82 72.86 L 88.12 72.86 C 88.66 72.86 89.11 72.41 89.11 71.86 L 89.11 67.3 C 89.11 66.75 88.66 66.3 88.12 66.3 Z M 88.12 66.3 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="83.318" y="71.285"/>
 </g>

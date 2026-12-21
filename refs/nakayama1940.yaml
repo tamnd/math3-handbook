@@ -1,0 +1,11 @@
+key: nakayama1940
+type: article
+authors: [Tadasi Nakayama]
+title: "On some modular properties of irreducible representations of a symmetric group, I"
+journal: Japanese Journal of Mathematics
+volume: 17
+year: 1940
+pages: 165-184
+doi: 10.4099/jjm1924.17.0_165
+open: false
+note: States the rule for the characters of the symmetric group by removing hooks, with their signs, and uses hooks to study the representations modulo a prime.

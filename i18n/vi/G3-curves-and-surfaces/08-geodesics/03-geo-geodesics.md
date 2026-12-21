@@ -1,7 +1,7 @@
 ---
 title: Đường trắc địa và phương trình của chúng
 source: content/G3-curves-and-surfaces/08-geodesics/03-geo-geodesics.md
-source_hash: "c37d63bc"
+source_hash: "e1c17aa0"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \frac{D\boldsymbol{\gamma}'}{dt} = \mathbf{0} \quad \text{với mọi } t \in
 Trên một mặt trừu tượng với mêtric $E$, $F$, $G$ trên một tập mở $U$ (@def:egr-abstract-metric), một đường cong $(u(t), v(t))$ trong $U$ là một đường trắc địa nếu nó là nghiệm của các phương trình @eq:geo-equations dưới đây.
 :::
 
+::: lean def:geo-geodesic
+:::
+
 Theo @def:geo-covariant-derivative, một đường cong trên $S \subseteq \mathbb{R}^3$ là một đường trắc địa khi và chỉ khi gia tốc $\boldsymbol{\gamma}''$ của nó vuông góc với $S$ tại mọi $t$. Các đường cong hằng là các đường trắc địa với vận tốc $\mathbf{0}$. Trên một mặt phẳng, $D\boldsymbol{\gamma}'/dt = \boldsymbol{\gamma}''$, nên các đường trắc địa là các đường cong $\mathbf{p} + t\mathbf{w}$, tức là các đường thẳng đi với tốc độ không đổi. Xích đạo $(\cos t, \sin t, 0)$ của mặt cầu đơn vị là một đường trắc địa, vì gia tốc $-\boldsymbol{\gamma}$ của nó là pháp tuyến.
 
 ::: proposition prop:geo-constant-speed (Đường trắc địa có tốc độ không đổi)
@@ -24,6 +27,9 @@ Một đường trắc địa có tốc độ không đổi. Một đường con
 
 ::: proof
 Theo @eq:geo-covariant-rules, $\langle \boldsymbol{\gamma}', \boldsymbol{\gamma}' \rangle' = 2\langle D\boldsymbol{\gamma}'/dt, \boldsymbol{\gamma}' \rangle = 0$ với một đường trắc địa. Với khẳng định thứ hai, cho $\boldsymbol{\gamma}$ có tốc độ không đổi $c > 0$, và cho $\boldsymbol{\alpha}(s) = \boldsymbol{\gamma}(s/c)$ là phép tham số hóa lại của nó theo độ dài cung. Khi đó $D\boldsymbol{\gamma}'/dt = c^2\,D\boldsymbol{\alpha}'/ds$ tại các điểm tương ứng, và theo @eq:geo-split đại lượng này bằng $c^2 \kappa_g\,\mathbf{N} \times \mathbf{T}$. Nó bằng không khi và chỉ khi $\kappa_g = 0$.
+:::
+
+::: lean prop:geo-constant-speed
 :::
 
 Điều kiện về tốc độ là cần thiết. Đường cong $(\cos t^3, \sin t^3, 0)$ chạy dọc theo xích đạo, nơi $\kappa_g = 0$, nhưng tốc độ $3t^2$ của nó không phải là hằng số, nên nó không phải là đường trắc địa. Một đường trắc địa là một đường cong có $\kappa_g = 0$ cùng với một tham số tỉ lệ với độ dài cung.
@@ -38,6 +44,9 @@ Một đường cong $\boldsymbol{\gamma}$ trên $S$ có tốc độ không đ�
 Một đường cong có tốc độ không đổi $c > 0$ có $\boldsymbol{\gamma}'' = c^2\kappa\,\mathbf{n}$, vì phép tham số hóa lại của nó theo độ dài cung có gia tốc $\kappa\,\mathbf{n}$. Vậy $\boldsymbol{\gamma}''$ vuông góc với $S$ khi và chỉ khi $\kappa = 0$ hoặc $\mathbf{n} = \pm\mathbf{N}$. Với $c = 0$ đường cong là hằng và cả hai vế đều đúng.
 :::
 
+::: lean prop:geo-principal-normal
+:::
+
 Mỗi kinh tuyến của một [[surface-of-revolution|mặt tròn xoay]], với một tham số tỉ lệ với độ dài cung, là một đường trắc địa. Nó nằm trong một mặt phẳng $P$ đi qua trục, và phép đối xứng qua $P$ biến mặt thành chính nó và giữ cố định kinh tuyến. Vậy $\mathbf{N}$ và pháp tuyến chính đều nằm trong $P$ và trực giao với $\mathbf{T}$, nên $\mathbf{n} = \pm\mathbf{N}$. Mỗi đường tròn lớn của một mặt cầu có pháp tuyến chính hướng về tâm, theo phương $\mathbf{N}$.
 
 ::: proposition prop:geo-equations (Phương trình đường trắc địa)
@@ -48,6 +57,9 @@ với các ký hiệu tại $(u(t), v(t))$. Đây là các **phương trình đ�
 
 ::: proof
 Vận tốc là $\boldsymbol{\gamma}' = u'\,\mathbf{x}_u + v'\,\mathbf{x}_v$. Đặt $a = u'$ và $b = v'$ trong @eq:geo-covariant-chart.
+:::
+
+::: lean prop:geo-equations
 :::
 
 Hệ @eq:geo-equations có cấp hai và không tuyến tính. Trên một mặt trừu tượng nó là định nghĩa của đường trắc địa, và nhờ đó mọi phần của chương này chỉ dùng @eq:geo-equations cũng đúng cho các mặt trừu tượng.
@@ -95,6 +107,9 @@ Vậy các đường trắc địa của mặt cầu là các đường tròn l�
 
 ::: proof
 Các vectơ $\mathbf{p}$ và $\mathbf{w}/\lVert \mathbf{w} \rVert$ là trực chuẩn, nên đường cong nằm trên mặt cầu. Nó có đúng điểm và vận tốc tại $t = 0$, và $\boldsymbol{\gamma}'' = -\lVert \mathbf{w} \rVert^2\,\boldsymbol{\gamma}$ vuông góc với mặt cầu tại $\boldsymbol{\gamma}(t)$. Vậy nó là một đường trắc địa, và theo @thm:geo-existence nó là đường duy nhất. Vết của nó là đường tròn lớn trong mặt phẳng sinh bởi $\mathbf{p}$ và $\mathbf{w}$.
+:::
+
+::: lean prop:geo-sphere
 :::
 
 Qua hai điểm của mặt cầu không xuyên tâm đối có một đường tròn lớn. Nó cho hai cung trắc địa giữa hai điểm, một cung ngắn và một cung dài, và cả hai đều là đường trắc địa. Vậy một đường trắc địa không nhất thiết là đường cong ngắn nhất giữa hai đầu mút của nó. Qua hai điểm xuyên tâm đối có vô số đường tròn lớn.

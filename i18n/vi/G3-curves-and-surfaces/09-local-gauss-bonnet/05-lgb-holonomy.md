@@ -1,7 +1,7 @@
 ---
 title: Holonomy
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/05-lgb-holonomy.md
-source_hash: "36c23039"
+source_hash: "09d0b0f8"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Bây giờ cho $\boldsymbol{\alpha} \colon [0, \ell] \to S$ là một đa giác 
 
 ::: definition def:lgb-holonomy (Góc holonomy)
 Cho $\boldsymbol{\alpha}$ là một đa giác cong đóng trên một mặt định hướng, với $\boldsymbol{\alpha}(0) = \boldsymbol{\alpha}(\ell) = \mathbf{p}$. **Góc holonomy** của $\boldsymbol{\alpha}$ là số $\Delta$, xác định sai khác một bội của $2\pi$, sao cho phép chuyển song song dọc theo $\boldsymbol{\alpha}$ biến mỗi vectơ tiếp xúc tại $\mathbf{p}$ thành chính vectơ đó quay một góc $\Delta$ trong $T_{\mathbf{p}}S$.
+:::
+
+::: lean def:lgb-holonomy
 :::
 
 Trong mặt phẳng một trường song song là hằng, nên mọi đường cong đóng đều có góc holonomy $0$. Trên một mặt, góc holonomy đo mặt cách một mặt phẳng bao xa ở bên trong đường cong.
@@ -73,6 +76,9 @@ trong đó $\mathbf{N}(t)$ là pháp tuyến đơn vị tại $\boldsymbol{\alph
 1. Bắt đầu với $\mathbf{w} = \mathbf{x}_u/\lVert \mathbf{x}_u \rVert$ tại điểm đầu tiên.
 2. Trên mỗi mảnh, thực hiện $n$ bước của phương pháp Runge-Kutta cổ điển cho @eq:lgb-transport-ode, với $\mathbf{N}'$ tính bằng sai phân trung tâm. Sau mỗi bước, bỏ đi phần pháp tuyến của $\mathbf{w}$ tại điểm mới và khôi phục độ dài của nó.
 3. Trả về góc từ vectơ đầu tiên $\mathbf{w}_0$ đến vectơ cuối cùng $\mathbf{w}_1$, dưới dạng $\operatorname{atan2}(\mathbf{N} \cdot (\mathbf{w}_0 \times \mathbf{w}_1), \ \mathbf{w}_0 \cdot \mathbf{w}_1)$.
+:::
+
+::: lean alg:lgb-holonomy
 :::
 
 ```go file=examples/G3/holonomy/holonomy.go region=transport

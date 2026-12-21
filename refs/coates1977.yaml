@@ -1,0 +1,12 @@
+key: coates1977
+type: article
+authors: [J. Coates, A. Wiles]
+title: On the conjecture of Birch and Swinnerton-Dyer
+journal: Inventiones Mathematicae
+volume: 39
+number: 3
+year: 1977
+pages: 223-251
+doi: 10.1007/BF01402975
+open: false
+note: Proves that a curve with complex multiplication has finitely many rational points when L(E, 1) is not 0, under conditions removed by later work.

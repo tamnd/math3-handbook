@@ -1,0 +1,12 @@
+key: fermat1670
+type: book
+authors: [Diophantus of Alexandria]
+editors: [Samuel de Fermat]
+title: "Diophanti Alexandrini Arithmeticorum libri sex, et De numeris multangulis liber unus. Cum commentariis C. G. Bacheti V. C. et observationibus D. P. de Fermat senatoris Tolosani"
+publisher: Bernardus Bosc
+address: Toulouse
+year: 1670
+url: https://archive.org/details/bub_gb_yx9VIgeaCEYC
+accessed: 2026-12-21
+open: true
+note: "In Latin. Bachet's edition of Diophantus reprinted by Fermat's son Samuel, with the notes Pierre de Fermat wrote in the margins of his copy. The note on Problem VI.26 proves by infinite descent that the area of a right triangle with integer sides is never a square."

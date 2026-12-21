@@ -22,6 +22,9 @@ In particular a geodesic triangle $T$ with the interior angles $\alpha$, $\beta$
 The sides have $\kappa_g = 0$, so @thm:lgb-gauss-bonnet gives $\iint_P K\,dA + \sum_{i=1}^{n} (\pi - \alpha_i) = 2\pi$. Solve for the sum of the $\alpha_i$.
 :::
 
+::: lean thm:lgb-angle-sum
+:::
+
 So the sign of $K$ decides the sign of the difference. Where $K > 0$ the angles of a geodesic triangle add up to more than $\pi$, where $K < 0$ to less, and on a surface with $K = 0$ to exactly $\pi$. The angles and the curvature are intrinsic, so a surveyor who measures the angles of large triangles on the ground can find the total curvature of the land inside them without leaving it.
 
 ::: figure fig:lgb-triangles {fig=g3-lgb-triangles width=1.0}
@@ -43,6 +46,9 @@ $$ A(T) = r^2\,(\alpha + \beta + \gamma - \pi) . $$ {#eq:lgb-girard}
 
 ::: proof
 By @thm:lgb-angle-sum, $\alpha + \beta + \gamma - \pi = \iint_T r^{-2}\,dA = A(T)/r^2$.
+:::
+
+::: lean thm:lgb-girard
 :::
 
 The number $\alpha + \beta + \gamma - \pi$ is the [spherical excess]{.idx} of the triangle. The theorem has a second proof that uses no curvature at all, and @fig:lgb-girard shows it. Two great half-circles from a point $\mathbf{p}$ to the opposite point $-\mathbf{p}$ cut the sphere into two [lunes]{.idx}. A lune with the angle $\alpha$ at its corners has the area $2\alpha r^2$: a rotation about the axis through $\mathbf{p}$ moves lunes onto lunes with the same angle, so the area of a lune is proportional to $\alpha$, and for $\alpha = \pi$ the lune is a hemisphere, with the area $2\pi r^2$.

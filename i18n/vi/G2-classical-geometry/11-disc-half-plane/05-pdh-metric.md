@@ -1,7 +1,7 @@
 ---
 title: Độ dài, diện tích và đường tròn
 source: content/G2-classical-geometry/11-disc-half-plane/05-pdh-metric.md
-source_hash: "565b27dd"
+source_hash: "95d7a5a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $$L(\gamma) = \int_a^b \frac{\sqrt{x'^2 + y'^2}}{y} \, dt \ \ge\ \int_a^b \frac{
 Dấu bằng ở bước thứ nhất cần $x' = 0$, nên $\gamma$ nằm trên trục ảo, và ở bước thứ hai cần $y' \ge 0$, nên $\gamma$ chạy lên dọc đoạn thẳng đúng một lần.
 :::
 
-Vậy các đường thẳng của mặt phẳng hyperbolic là các đường trắc địa của nó, như các đường tròn lớn trên mặt cầu, và khoảng cách của @def:hyb-distance là độ dài của đường cong ngắn nhất.
+Vậy các đường thẳng của mặt phẳng hyperbolic là các đường trắc địa của nó, như các đường tròn lớn trên mặt cầu.
 
 ## Diện tích
 
@@ -56,7 +56,7 @@ $$\operatorname{area}(ABC) = (\pi - \alpha - (\beta + \delta)) - (\pi - (\pi - \
 Nếu $C$ là điểm lý tưởng, dùng ngay trường hợp thứ nhất. Nếu $A$ là điểm lý tưởng còn $B$ và $C$ thì không, hãy đặt lại tên các đỉnh.
 :::
 
-Trong trường hợp thứ nhất, góc tại $e^{i\beta}$ là $\beta$. Bán kính đến $e^{i\beta}$ vuông góc với đường tròn, và cạnh thẳng đứng vuông góc với trục thực. Vậy góc giữa cạnh và đường tròn bằng góc giữa bán kính và trục thực. Định lý trả lời câu hỏi của Chương 10: độ hụt của một tam giác là diện tích của nó, như số dư cầu của một tam giác cầu là diện tích của nó (@thm:sph-girard). Trong cả hai trường hợp diện tích của một tam giác bị chặn, ở đây bởi $\pi$.
+Trong trường hợp thứ nhất, góc tại $e^{i\beta}$ là $\beta$. Bán kính đến $e^{i\beta}$ vuông góc với đường tròn, và cạnh thẳng đứng vuông góc với trục thực. Vậy góc giữa cạnh và đường tròn bằng góc giữa bán kính và trục thực. Định lý trả lời câu hỏi của Chương 10: độ hụt của một tam giác là diện tích của nó, như số dư cầu của một tam giác cầu là diện tích của nó (@thm:sph-girard).
 
 ## Đường tròn
 
@@ -83,7 +83,7 @@ Một đường tròn hyperbolic bán kính $r$ có chu vi $2 \pi \sinh r$, và 
 $$\int_0^{2\pi} \int_0^s \frac{4 t \, dt}{(1 - t^2)^2} \, d\theta = 4 \pi \left( \frac{1}{1 - s^2} - 1 \right) = \frac{4 \pi s^2}{1 - s^2} = 4 \pi \sinh^2 (r/2).$$
 :::
 
-Với $r$ nhỏ các giá trị này gần $2 \pi r$ và $\pi r^2$, các giá trị Euclid. Với $r$ lớn cả hai tăng như $\pi e^r$: chu vi và diện tích của một hình tròn hyperbolic tăng theo hàm mũ, trong khi trên mặt cầu chúng bị chặn và trong mặt phẳng chúng tăng như $r$ và $r^2$. Đây là lý do các viên lát của @fig:pdh-opening lấp đầy không gian gần đường tròn đơn vị nhanh đến vậy.
+Với $r$ nhỏ các giá trị này gần $2 \pi r$ và $\pi r^2$, các giá trị Euclid. Với $r$ lớn cả hai tăng như $\pi e^r$: chu vi và diện tích của một hình tròn hyperbolic tăng theo hàm mũ, trong khi trên mặt cầu chúng bị chặn và trong mặt phẳng chúng tăng như $r$ và $r^2$.
 
 ::: check chk:pdh-metric
 1. Tìm độ dài hyperbolic của đoạn nằm ngang từ $i$ đến $1 + i$ trong $\mathbb{U}$, và so sánh nó với $d(i, 1 + i)$.

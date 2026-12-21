@@ -92,7 +92,7 @@ def moulton(c):
     c.point(O, "O", pos="below left")
     # Each label sits in the widest gap between the lines through its point.
     for k, (px, py) in enumerate(((-110, 160), (-20, "above left"), ("above left", "above left"))):
-        c.point(X[k], NAMES[k], pos=px, color="series1")
-        c.point(Y[k], NAMES[k] + "'", pos=py, color="series2")
+        c.point(X[k], NAMES[k], pos=px, color="series1", halo=k == 1)
+        c.point(Y[k], NAMES[k] + "'", pos=py, color="series2", halo=k == 0)
     for p, n, pos in ((P, "P", -20), (Q, "Q", 80), (R, "R", "below right")):
-        c.point(p, n, pos=pos)
+        c.point(p, n, pos=pos, halo=n == "P")

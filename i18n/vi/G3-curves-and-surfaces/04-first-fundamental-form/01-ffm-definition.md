@@ -1,7 +1,7 @@
 ---
 title: "Dạng cơ bản thứ nhất"
 source: content/G3-curves-and-surfaces/04-first-fundamental-form/01-ffm-definition.md
-source_hash: "293e4312"
+source_hash: "a560ecbc"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Mặt phẳng tiếp xúc $T_{\mathbf{p}}S$ của @def:rsf-tangent-plane là m�
 
 ::: definition def:ffm-first-fundamental-form (Dạng cơ bản thứ nhất)
 Cho $S$ là một mặt chính quy và $\mathbf{p} \in S$. **Dạng cơ bản thứ nhất** của $S$ tại $\mathbf{p}$ là [[quadratic-form|dạng toàn phương]] $I_{\mathbf{p}}(\mathbf{w}) = \langle \mathbf{w}, \mathbf{w} \rangle = \lVert \mathbf{w} \rVert^2$ trên $T_{\mathbf{p}}S$.
+:::
+
+::: lean def:ffm-first-fundamental-form
 :::
 
 Dạng $I_{\mathbf{p}}$ xác định tích trong trên $T_{\mathbf{p}}S$ bởi $2\langle \mathbf{w}_1, \mathbf{w}_2 \rangle = I_{\mathbf{p}}(\mathbf{w}_1 + \mathbf{w}_2) - I_{\mathbf{p}}(\mathbf{w}_1) - I_{\mathbf{p}}(\mathbf{w}_2)$. Ta gọi cả hai là dạng cơ bản thứ nhất.
@@ -52,6 +55,9 @@ Nếu đường cong sinh có tốc độ đơn vị thì $G = 1$.
 
 ::: proof
 Ta có $\mathbf{x}_u = (-f\sin u, f\cos u, 0)$ và $\mathbf{x}_v = (f'\cos u, f'\sin u, g')$. Vậy $E = f^2$, $F = -ff'\sin u\cos u + ff'\sin u\cos u = 0$ và $G = f'^2 + g'^2$.
+:::
+
+::: lean prop:ffm-revolution
 :::
 
 Mặt cầu là trường hợp $f = \cos v$, $g = \sin v$, và [[torus|mặt xuyến]] với $f = A + R\cos v$ và $g = R\sin v$ có $E = (A + R\cos v)^2$, $F = 0$ và $G = R^2$.

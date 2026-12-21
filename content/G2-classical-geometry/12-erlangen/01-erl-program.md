@@ -8,13 +8,13 @@ Each chapter of this volume fixed a set of points and a group of maps of it. The
 A **Klein geometry** is a pair $(X, G)$ of a set $X$ and a group $G$ that acts on $X$ (@def:act-action) transitively (@def:act-fixed-points). The elements of $X$ are its points, and a figure is a subset of $X$. Two figures $F$ and $F'$ are congruent when $F' = g \cdot F$ for some $g$ in $G$.
 :::
 
-Since $G$ is a group, congruence is an equivalence relation: the identity gives $F = 1 \cdot F$, the inverse turns $F' = g \cdot F$ around, and products chain two congruences. The classes are the orbits of $G$ on the set of figures. We ask that $G$ moves each point to each point, so that no point is special. A geometry with a special point, such as the plane with the rotations about $0$, is a smaller geometry inside a homogeneous one.
+Since $G$ is a group, congruence is an equivalence relation: the identity gives $F = 1 \cdot F$, the inverse turns $F' = g \cdot F$ around, and products chain two congruences. The classes are the orbits of $G$ on the set of figures. We ask that $G$ moves each point to each point, so that no point is special.
 
 ::: definition def:erl-invariant (Invariant)
 Let $(X, G)$ be a Klein geometry, and let $\mathcal{F}$ be a set of figures, or of lists of points, such that $g \cdot F$ lies in $\mathcal{F}$ for each $F$ in $\mathcal{F}$ and $g$ in $G$. An **invariant** on $\mathcal{F}$ is a map $f$ from $\mathcal{F}$ to some set with $f(g \cdot F) = f(F)$ for all $g$ and $F$. It is a **complete invariant** when $f(F) = f(F')$ implies that $F$ and $F'$ are congruent. A property of figures is invariant when the map to $\{\text{true}, \text{false}\}$ that it defines is an invariant.
 :::
 
-A complete invariant classifies the figures: it is constant on each orbit and takes different values on different orbits. A theorem of the geometry is a statement about invariant properties.
+A complete invariant classifies the figures: it is constant on each orbit and takes different values on different orbits.
 
 ::: example ex:erl-triangles (Triangles in four geometries)
 Let $\mathcal{F}$ be the set of the triples $(A, B, C)$ of points of the plane that do not lie on a line.

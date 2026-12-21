@@ -2,7 +2,7 @@
 title: Conjugate gradients
 ---
 
-In @fig:itm-zigzag, conjugate gradients reach the centre of the ellipses in two steps, while steepest descent zigzags. In $n$ dimensions it needs at most $n$ steps in exact arithmetic, and Hestenes and Stiefel presented it in 1952 as a direct method [@hestenes1952]. For large sparse systems what matters is that the error is often small long before step $n$.
+In $n$ dimensions conjugate gradients need at most $n$ steps in exact arithmetic, and Hestenes and Stiefel presented the method in 1952 as a direct method [@hestenes1952]. For large sparse systems what matters is that the error is often small long before step $n$.
 
 ## The method
 
@@ -42,7 +42,7 @@ The equality is @thm:nla-cg-optimal with the description of the errors above. Fo
 $$ \lVert p(A) e_0 \rVert_A^{2} = \sum_i \lambda_i c_i^{2} p(\lambda_i)^{2} \le \max_i p(\lambda_i)^{2} \sum_i \lambda_i c_i^{2} = \max_i p(\lambda_i)^{2} \, \lVert e_0 \rVert_A^{2} . $$
 :::
 
-So conjugate gradients are as good as the best polynomial with $p(0) = 1$ that is small on the eigenvalues. The method finds this polynomial by itself: it does not need to know the eigenvalues. The first consequence is the finite end.
+So conjugate gradients are as good as the best polynomial with $p(0) = 1$ that is small on the eigenvalues. The first consequence is the finite end.
 
 ::: corollary cor:itm-cg-distinct (Few distinct eigenvalues)
 If $A$ has only $d$ distinct eigenvalues $\mu_1, \dots, \mu_d$, then conjugate gradients give $x_d = x^{*}$ in exact arithmetic.

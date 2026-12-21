@@ -8,7 +8,7 @@ open in R.
 
 import math
 
-from mhb.figlib import FULL, figure
+from mhb.figlib import FULL, MARK, figure
 
 C, RAD = (0.4, 0.5), 0.9
 H = math.sqrt(RAD ** 2 - C[1] ** 2)
@@ -25,7 +25,7 @@ ALT = ("Two panels. (a) A horizontal line A and a dashed circle bounding an open
 def subspace(a, b):
     a.view(-1.0, 1.9, -0.55, 1.55)
     a.circle(C, RAD, color="ink", width=0.8, dash="dashed", fill="accent!15")
-    a.segment((-0.9, 0), (1.8, 0), color="ink", width=0.9)
+    a.segment((-0.9, 0), (1.8, 0), color="ink", width=0.9, layer=MARK)
     a.segment((C[0] - H, 0), (C[0] + H, 0), color="accent", width=2.6)
     a.point((C[0] - H, 0), r=1.7, hollow=True, color="accent")
     a.point((C[0] + H, 0), r=1.7, hollow=True, color="accent")

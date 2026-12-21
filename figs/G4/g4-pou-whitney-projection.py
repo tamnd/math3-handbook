@@ -101,7 +101,7 @@ def whitney_projection(a, b, c):
         s.items.append((d - 0.15, "path", ([p, q], {"color": "white", "width": 3.2})))
         s.items.append((d, "path", ([p, q], {"color": "series1", "width": 1.2})))
     s.draw()
-    a.label(gamma(math.pi / 2), r"\gamma", pos="right", color="series1")
+    a.label(gamma(math.pi / 2), r"\gamma", pos="right", color="series1", halo=True)
     b.camera = Camera(-60, 25)
     s = Scene(b)
     s.surface(SPH, color="muted", edge="muted", width=0.05, k=(0.6, 0.92), opacity=0.35)

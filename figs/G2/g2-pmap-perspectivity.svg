@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.1pt" height="134.03pt" viewBox="0 0 300.1 134.03">
 <!-- figure g2-pmap-perspectivity from figs/G2/g2-pmap-perspectivity.py, function persp; fig:pmap-perspectivity -->
-<metadata id="m3-figure">{"name": "g2-pmap-perspectivity", "source": "figs/G2/g2-pmap-perspectivity.py", "function": "persp", "labels": ["fig:pmap-perspectivity"], "sha256": "acee9a834cf474dfee499db4a4b0d19151e045100179413c6d24ee84f1d0c41e", "alt": "Two lines: l at the bottom with points A, B, C, and m above it with points A', B', C'. A third line n, in colour, crosses between them. Lines from A' go through B and C, and lines from A go through B' and C'. Each line from A' meets the matching line from A on n."}</metadata>
+<metadata id="m3-figure">{"name": "g2-pmap-perspectivity", "source": "figs/G2/g2-pmap-perspectivity.py", "function": "persp", "labels": ["fig:pmap-perspectivity"], "sha256": "a2619abcb1875cd410b4a168f13bc587daedac76c15c2bf92a22fa41dbbc677f", "alt": "Two lines: l at the bottom with points A, B, C, and m above it with points A', B', C'. A third line n, in colour, crosses between them. Lines from A' go through B and C, and lines from A go through B' and C'. Each line from A' meets the matching line from A on n."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -90,6 +90,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="268.878" y="58.163"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 99.43 64.68 L 93.12 64.68 C 92.57 64.68 92.12 65.12 92.12 65.67 L 92.12 72.5 C 92.12 73.04 92.57 73.49 93.12 73.49 L 99.43 73.49 C 99.97 73.49 100.42 73.04 100.42 72.5 L 100.42 65.67 C 100.42 65.12 99.97 64.68 99.43 64.68 Z M 99.43 64.68 "/>
 <g fill="#0d9488">
 <use xlink:href="#glyph-0-6" x="93.61" y="71.986"/>
 </g>

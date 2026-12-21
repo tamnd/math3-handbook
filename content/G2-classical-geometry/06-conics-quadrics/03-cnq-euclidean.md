@@ -2,7 +2,7 @@
 title: The Euclidean classification
 ---
 
-In @ex:sym-ellipse of A1, a rotation turns $5x^2 + 4xy + 2y^2 = 6$ into an ellipse with no $xy$ term. There the conic had its centre at $0$. Now we allow linear terms, so the conic may lie anywhere in the plane, and it may have no centre at all. An isometry of the plane is $x \mapsto R x + t$ with an orthogonal matrix $R$ (@thm:ipl-affine). It changes the matrices of a conic by @eq:cnq-change with $M = R$.
+In @ex:sym-ellipse of A1, a rotation turns $5x^2 + 4xy + 2y^2 = 6$ into an ellipse with no $xy$ term. There the conic had its centre at $0$. Now we allow linear terms. An isometry of the plane is $x \mapsto R x + t$ with an orthogonal matrix $R$ (@thm:ipl-affine). It changes the matrices of a conic by @eq:cnq-change with $M = R$.
 
 ::: theorem thm:cnq-euclidean-normal-form (Euclidean normal form)
 For each conic $q$ there is an isometry that, after a nonzero factor, moves $q$ to one of the following conics, with $a \ge b > 0$ and $p > 0$.

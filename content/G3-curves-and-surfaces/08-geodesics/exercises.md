@@ -136,3 +136,6 @@ example (v w a b : ℝ → EuclideanSpace ℝ (Fin 3)) (hv : ∀ t, HasDerivAt v
   sorry
 ```
 :::
+
+::: lean exr:geo-lean
+:::

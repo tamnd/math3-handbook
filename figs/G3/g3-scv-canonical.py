@@ -45,7 +45,7 @@ ALT = ("Three small plots. Left: a curve shaped like a parabola opening upward, 
 def panel(c, P, Q, sx, sy, xl, yl, xt, yt):
     c.axes(min(xt) - 0.25 * sx, max(xt) * sx + 0.15, min(yt) * sy - 0.2, max(yt) * sy + 0.1, xlabel=xl, ylabel=yl,
            xticks=[x * sx for x in xt], yticks=[y * sy for y in yt],
-           xticklabels=[f"{x:g}" for x in xt], yticklabels=[f"{y:g}" for y in yt])
+           xticklabels=[f"{x:g}" for x in xt], yticklabels=[f"{y:g}" for y in yt], halo=True)
     c.path([(sx * a, sy * b) for a, b in Q], color="muted", width=0.9, dash="dashed")
     c.path([(sx * a, sy * b) for a, b in P], color="accent", width=1.2)
 

@@ -1,0 +1,12 @@
+key: breuil2001
+type: article
+authors: [Christophe Breuil, Brian Conrad, Fred Diamond, Richard Taylor]
+title: "On the modularity of elliptic curves over Q: wild 3-adic exercises"
+journal: Journal of the American Mathematical Society
+volume: 14
+number: 4
+year: 2001
+pages: 843-939
+doi: 10.1090/S0894-0347-01-00370-8
+open: false
+note: Completes the proof that every elliptic curve over the rationals is modular, by treating the curves that are not semistable at 3.

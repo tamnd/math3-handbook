@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.02pt" height="158.78pt" viewBox="0 0 301.02 158.78">
 <!-- figure g5-covr-zn from figs/G5/g5-covr-zn.py, function plot; fig:covr-zn -->
-<metadata id="m3-figure">{"name": "g5-covr-zn", "source": "figs/G5/g5-covr-zn.py", "function": "plot", "labels": ["fig:covr-zn"], "sha256": "3335015a14850dd50c635b7836470656a449e253268a9d929789a23ca37fbf8f", "alt": "Two panels. In the first, a coil above a flat circle: the coil goes three times round before it closes, and three points 1, zeta and zeta squared on it lie straight above the point 1 of the circle. A short arc U of the circle is thick, and so are the three short arcs of the coil above it. In the second, a circle seen from above is cut into three thirds by the points 1, zeta and zeta squared, and an arrow z to z cubed goes to a second circle with the point 1."}</metadata>
+<metadata id="m3-figure">{"name": "g5-covr-zn", "source": "figs/G5/g5-covr-zn.py", "function": "plot", "labels": ["fig:covr-zn"], "sha256": "bb588414193feab2599e352f28f671ed81f7f26e8b1416600bcfd96a611a3bb9", "alt": "Two panels. In the first, a coil above a flat circle: the coil goes three times round before it closes, and three points 1, zeta and zeta squared on it lie straight above the point 1 of the circle. A short arc U of the circle is thick, and so are the three short arcs of the coil above it. In the second, a circle seen from above is cut into three thirds by the points 1, zeta and zeta squared, and an arrow z to z cubed goes to a second circle with the point 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -79,12 +79,15 @@
 <g fill="#6e962c">
 <use xlink:href="#glyph-0-0" x="66.885" y="133.478"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 118.38 25.98 L 113.23 25.98 C 112.68 25.98 112.24 26.43 112.24 26.97 L 112.24 33.42 C 112.24 33.96 112.68 34.41 113.23 34.41 L 118.38 34.41 C 118.93 34.41 119.38 33.96 119.38 33.42 L 119.38 26.97 C 119.38 26.43 118.93 25.98 118.38 25.98 Z M 118.38 25.98 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="113.73" y="32.904"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 118.6 42.68 L 113.23 42.68 C 112.68 42.68 112.24 43.12 112.24 43.67 L 112.24 52.95 C 112.24 53.5 112.68 53.94 113.23 53.94 L 118.6 53.94 C 119.14 53.94 119.59 53.5 119.59 52.95 L 119.59 43.67 C 119.59 43.12 119.14 42.68 118.6 42.68 Z M 118.6 42.68 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="113.73" y="50.403"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 121.86 60.41 L 113.23 60.41 C 112.68 60.41 112.24 60.86 112.24 61.41 L 112.24 71.43 C 112.24 71.98 112.68 72.43 113.23 72.43 L 121.86 72.43 C 122.41 72.43 122.86 71.98 122.86 71.43 L 122.86 61.41 C 122.86 60.86 122.41 60.41 121.86 60.41 Z M 121.86 60.41 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="113.73" y="68.888"/>
 </g>
