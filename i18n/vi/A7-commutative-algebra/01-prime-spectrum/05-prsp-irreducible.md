@@ -1,7 +1,7 @@
 ---
 title: "Tập bất khả quy và điểm tổng quát"
 source: content/A7-commutative-algebra/01-prime-spectrum/05-prsp-irreducible.md
-source_hash: "00000000"
+source_hash: "12cefef5"
 translator: agent
 reviewed_by: ""
 ---

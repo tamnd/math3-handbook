@@ -1,7 +1,7 @@
 ---
 title: "Tôpô Zariski"
 source: content/A7-commutative-algebra/01-prime-spectrum/03-prsp-zariski.md
-source_hash: "00000000"
+source_hash: "a0c2ab41"
 translator: agent
 reviewed_by: ""
 ---

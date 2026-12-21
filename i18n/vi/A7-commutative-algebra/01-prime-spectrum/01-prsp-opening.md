@@ -1,7 +1,7 @@
 ---
 title: "Các điểm của một vành"
 source: content/A7-commutative-algebra/01-prime-spectrum/01-prsp-opening.md
-source_hash: "00000000"
+source_hash: "2d98eb41"
 translator: agent
 reviewed_by: ""
 ---

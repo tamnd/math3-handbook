@@ -1,7 +1,7 @@
 ---
 title: "Iđêan và tập đóng"
 source: content/A7-commutative-algebra/01-prime-spectrum/04-prsp-correspondence.md
-source_hash: "00000000"
+source_hash: "851f22a1"
 translator: agent
 reviewed_by: ""
 ---

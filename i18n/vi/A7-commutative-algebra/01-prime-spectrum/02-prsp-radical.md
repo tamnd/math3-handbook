@@ -1,7 +1,7 @@
 ---
 title: "Căn lũy linh và căn"
 source: content/A7-commutative-algebra/01-prime-spectrum/02-prsp-radical.md
-source_hash: "00000000"
+source_hash: "92d5a3b1"
 translator: agent
 reviewed_by: ""
 ---

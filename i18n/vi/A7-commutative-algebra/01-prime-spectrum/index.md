@@ -1,7 +1,7 @@
 ---
 title: "Iđêan nguyên tố và phổ"
 source: content/A7-commutative-algebra/01-prime-spectrum/index.md
-source_hash: "00000000"
+source_hash: "42dd0801"
 translator: agent
 reviewed_by: ""
 ---
