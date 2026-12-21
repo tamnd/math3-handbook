@@ -27,5 +27,5 @@ def regression(c):
     for t, m in MEAN2.items():
         c.point((t, float(m)), color="accent")
     c.text((7.8, -1.6), "first score", pos="above left", size="footnotesize")
-    c.text((-1.6, 7.9), "mean second score", pos="above right", size="footnotesize")
+    c.text((0.15, 7.75), "mean second score", pos="right", size="footnotesize")   # right of the y-axis tip
     c.text((6.1, 6.1), "same score", pos="above left", size="footnotesize")

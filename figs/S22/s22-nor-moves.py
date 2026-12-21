@@ -18,7 +18,7 @@ assert abs(h(2) - phi(1) / 2) < 1e-12
 def moves(c):
     yt, yl = yaxis([0.1, 0.2, 0.3, 0.4], SY)
     c.axes(-6.2, 7.2, 0, SY * 0.45, xlabel="x", ylabel="y", xticks=[-6, -4, -2, 0, 2, 4, 6],
-           yticks=yt, yticklabels=yl, origin=(0, 0), zero="")
+           yticks=yt, yticklabels=yl, origin=(0, 0), zero="", halo=True)   # the curves run through 0.2 and 0.4
     c.function(scaled(phi, SY), -6.2, 7.2, color="muted", dash="dashed")
     c.function(scaled(g, SY), -6.2, 7.2, color="accent")
     c.function(scaled(h, SY), -6.2, 7.2, color="accent")
