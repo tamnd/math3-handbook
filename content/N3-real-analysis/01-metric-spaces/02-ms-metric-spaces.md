@@ -19,7 +19,7 @@ A **metric space** is a pair $(X, d)$ of a set $X$ and a metric $d$ on $X$. The 
 
 A metric is also called a **distance function**. When the metric is clear from the context, we write $X$ for the metric space $(X, d)$. One set can carry many metrics, and then we must name the metric: the plane with $d_1$ and the plane with $d_2$ are two different metric spaces on the same set.
 
-The first examples are those of @sec:ms-distances. The line $\mathbb{R}$ with $d(x, y) = |x - y|$ is a metric space, and when we speak of $\mathbb{R}$ as a metric space we mean this metric. The space $\mathbb{R}^n$ with $d_1$, with $d_2$ or with $d_\infty$ is a metric space, by @prop:ms-euclidean-triangle and the argument before it. When we speak of $\mathbb{R}^n$ as a metric space with no metric named, we mean $d_2$.
+The line $\mathbb{R}$ with $d(x, y) = |x - y|$ is a metric space, and when we speak of $\mathbb{R}$ as a metric space we mean this metric. The space $\mathbb{R}^n$ with $d_1$, with $d_2$ or with $d_\infty$ is a metric space, by @prop:ms-euclidean-triangle and the argument before it. When we speak of $\mathbb{R}^n$ as a metric space with no metric named, we mean $d_2$.
 
 ::: example ex:ms-metric-from-injection (A metric from an injective function)
 Let $f \colon X \to \mathbb{R}$ be an injective function on a set $X$ (@def:injective), and put $d_f(x, y) = |f(x) - f(y)|$. This is a metric on $X$. Symmetry and the triangle inequality come from the line. Positivity needs the injectivity: $d_f(x, y) = 0$ means $f(x) = f(y)$, and that forces $x = y$.
@@ -35,11 +35,9 @@ On each set there is a metric that ignores all structure.
 Let $X$ be any set, and put $d(x, y) = 0$ for $x = y$ and $d(x, y) = 1$ for $x \ne y$. This is the **discrete metric** on $X$. Positivity and symmetry hold by the definition. For the triangle inequality, let $x \ne z$, so that the left side $d(x, z)$ is 1. Then $y$ differs from $x$ or from $z$, so at least one term on the right is 1.
 :::
 
-The discrete metric is useful as a test. A statement about all metric spaces must hold for it, and it is often the first place where a hasty guess fails. In it each two different points are at distance 1, so no sequence of different points can come close to a point.
+The discrete metric is a useful test for statements about all metric spaces. In it each two different points are at distance 1, so no sequence of different points can come close to a point.
 
 ## Subspaces
-
-A part of a metric space is a metric space in its own right, with the same distances.
 
 ::: definition def:ms-subspace-metric (Subspace)
 Let $(X, d)$ be a metric space and $Y \subseteq X$. The restriction of $d$ to $Y \times Y$ is a metric on $Y$, the **subspace metric**. The set $Y$ with this metric is a **metric subspace** of $X$, or a **subspace**.
@@ -52,7 +50,7 @@ The three rules hold for points of $Y$ since they hold for all points of $X$. So
 
 ## The great-circle distance
 
-The unit sphere $S^2$ is the set of the points $u = (u_1, u_2, u_3)$ of $\mathbb{R}^3$ with $u_1^2 + u_2^2 + u_3^2 = 1$. A ship or a plane that travels on the surface of the Earth does not use the chord through the inside of the Earth. Its shortest way runs along a great circle, the circle cut from the sphere by a plane through the centre.
+The unit sphere $S^2$ is the set of the points $u = (u_1, u_2, u_3)$ of $\mathbb{R}^3$ with $u_1^2 + u_2^2 + u_3^2 = 1$. On the surface of the Earth the shortest way between two places runs along a great circle, the circle cut from the sphere by a plane through the centre.
 
 For $u$ and $w$ in $S^2$, put $u \cdot w = u_1 w_1 + u_2 w_2 + u_3 w_3$. By @lem:ms-cauchy-schwarz-sums, $|u \cdot w| \le 1$, so we can define
 $$ d(u, w) = \arccos (u \cdot w) \in [0, \pi] . $$ {#eq:ms-great-circle}
@@ -96,7 +94,7 @@ The triangle inequality gives $d(x, z) \le d(x, y) + d(y, z)$, so $d(x, z) - d(y
 ::: lean prop:ms-reverse-triangle
 :::
 
-In words: two points that are close have nearly the same distance to each third point. This is the first sign that the function $x \mapsto d(x, z)$ is continuous, and @sec:ms-balls proves the same for the distance to a set.
+The reverse triangle inequality is the first sign that the function $x \mapsto d(x, z)$ is continuous, and @sec:ms-balls proves the same for the distance to a set.
 
 ::: check chk:ms-metric-spaces
 1. Decide whether $d(x, y) = (x - y)^2$ is a metric on $\mathbb{R}$. Test the triangle inequality with $x = 0$, $y = 1$ and $z = 2$.

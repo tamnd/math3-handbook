@@ -1,7 +1,7 @@
 ---
 title: "Khoảng cách: không gian mêtric từ các ví dụ"
 source: content/N3-real-analysis/01-metric-spaces/index.md
-source_hash: "7db235b6"
+source_hash: "3f9b5475"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một rô bốt giao hàng trong một thành phố có các khối nhà vuông 
 Các điểm của mặt phẳng có khoảng cách tới gốc tọa độ không quá 1, với ba cách đo khoảng cách từ $(x, y)$ tới $(0, 0)$. Các cách đó là tổng $|x| + |y|$ (hình vuông đứng trên một đỉnh, $d_1$), độ dài $\sqrt{x^2 + y^2}$ (hình tròn, $d_2$) và giá trị lớn nhất $\max(|x|, |y|)$ (hình vuông, $d_\infty$). Điểm $q = (0.6, 0.6)$ có khoảng cách tới gốc tọa độ không quá 1 theo cách thứ hai và cách thứ ba, nhưng không theo cách thứ nhất.
 :::
 
-Vì vậy câu hỏi “những điểm nào ở gần điểm này?” không có một câu trả lời duy nhất. Câu trả lời phụ thuộc vào khoảng cách mà ta chọn, và @fig:ms-opening cho thấy ba câu trả lời cho mặt phẳng. Trong N1, khoảng cách giữa hai số thực là $|x - y|$, và mọi định nghĩa về giới hạn đều dùng nó. Chương này thu thập nhiều khoảng cách khác, giữa các điểm của mặt phẳng, các điểm của một mặt cầu, các dãy, các hàm, các từ và các số hữu tỉ. Sau đó chương rút ra ba quy tắc mà tất cả các khoảng cách đó tuân theo. Một tập cùng với một hàm tuân theo các quy tắc này là một không gian mêtric, và phần còn lại của tập sách làm giải tích trong các không gian mêtric.
+Vì vậy câu hỏi “những điểm nào ở gần điểm này?” không có một câu trả lời duy nhất. Câu trả lời phụ thuộc vào khoảng cách mà ta chọn, và @fig:ms-opening cho thấy ba câu trả lời cho mặt phẳng. Chương này thu thập nhiều khoảng cách, giữa các điểm của mặt phẳng, các điểm của một mặt cầu, các dãy, các hàm, các từ và các số hữu tỉ. Sau đó chương rút ra ba quy tắc mà tất cả các khoảng cách đó tuân theo. Một tập cùng với một hàm tuân theo các quy tắc này là một không gian mêtric, và phần còn lại của tập sách làm giải tích trong các không gian mêtric.
 
 ## Mục tiêu
 

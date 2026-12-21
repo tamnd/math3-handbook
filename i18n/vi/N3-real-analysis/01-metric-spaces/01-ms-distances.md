@@ -1,7 +1,7 @@
 ---
 title: Khoảng cách trên đường thẳng và trong mặt phẳng
 source: content/N3-real-analysis/01-metric-spaces/01-ms-distances.md
-source_hash: "bcdf82c0"
+source_hash: "8b8e427b"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Bất đẳng thức tam giác $d(x, z) \le d(x, y) + d(y, z)$ như một đư�
 
 ## Ba khoảng cách trong mặt phẳng
 
-Một điểm của mặt phẳng là một cặp $x = (x_1, x_2)$ các số thực. Có nhiều cách tự nhiên để đo khoảng cách giữa hai điểm $x$ và $y$ của mặt phẳng. Mỗi cách kết hợp hai hiệu $|x_1 - y_1|$ và $|x_2 - y_2|$ của các tọa độ.
+Một điểm của mặt phẳng là một cặp $x = (x_1, x_2)$ các số thực. Mỗi khoảng cách dưới đây giữa hai điểm $x$ và $y$ kết hợp hai hiệu $|x_1 - y_1|$ và $|x_2 - y_2|$ của các tọa độ.
 
 [Khoảng cách Euclid]{.idx} là độ dài của đoạn thẳng từ $x$ tới $y$, theo định lý Pythagore:
 $$ d_2(x, y) = \sqrt{(x_1 - y_1)^2 + (x_2 - y_2)^2} . $$
@@ -84,7 +84,7 @@ Các công thức đó định nghĩa $d_1$, $d_2$ và $d_\infty$ trên $\mathbb
 
 ## Ba quy tắc
 
-Mọi khoảng cách cho tới giờ đều tuân theo cùng ba quy tắc. Ngoài ba quy tắc đó, không có gì khác về đường thẳng hay mặt phẳng tham gia vào các chứng minh trong N1 rằng giới hạn là duy nhất hay rằng một dãy hội tụ thì bị chặn. Vì vậy mục tiếp theo lấy ba quy tắc làm định nghĩa của một khoảng cách trên một tập bất kỳ, rồi tìm các ví dụ ở xa mặt phẳng.
+Mọi khoảng cách cho tới giờ đều tuân theo cùng ba quy tắc. Ngoài ba quy tắc đó, không có gì khác về đường thẳng hay mặt phẳng tham gia vào các chứng minh trong N1 rằng giới hạn là duy nhất hay rằng một dãy hội tụ thì bị chặn. Vì vậy mục tiếp theo lấy ba quy tắc làm định nghĩa của một khoảng cách trên một tập bất kỳ.
 
 ::: check chk:ms-distances
 1. Tính $d_1$, $d_2$ và $d_\infty$ cho các điểm $(-1, 3)$ và $(2, -1)$ của mặt phẳng.
