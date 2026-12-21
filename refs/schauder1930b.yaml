@@ -1,0 +1,11 @@
+key: schauder1930b
+type: article
+authors: [Juliusz Schauder]
+title: Über lineare, vollstetige Funktionaloperationen
+journal: Studia Mathematica
+volume: 2
+year: 1930
+pages: 183-196
+doi: 10.4064/sm-2-1-183-196
+open: true
+note: In German. Proves that the adjoint of a compact operator between Banach spaces is compact, and carries the theory of Riesz over to the adjoint equation. Verified through the DOI record of the Institute of Mathematics of the Polish Academy of Sciences.

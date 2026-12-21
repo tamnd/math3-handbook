@@ -41,7 +41,7 @@ for i := 0; i < d; i++ {
 }
 ```
 
-The code has a short formula, which @exr:cons-gray-formula proves. Take the binary form of $t$ and the same form shifted by one place, and combine them bit by bit: two equal bits give 0, and two different bits give 1. The result is the word in place $t$ of $G_d$, counting from 0. F. Gray of the Bell Telephone Laboratories asked for a patent on this code in 1947 for pulse code communication, and got it in 1953. The idea is older.
+The code has a short formula, which @exr:cons-gray-formula proves. Take the binary form of $t$ and the same form shifted by one place, and combine them bit by bit: two equal bits give 0, and two different bits give 1. The result is the word in place $t$ of $G_d$, counting from 0.
 
 ## Words in a circle
 
@@ -51,7 +51,7 @@ A second list asks for more. Write $2^k$ bits around a circle. Starting at each 
 Let $k \ge 1$. A de Bruijn sequence of order $k$ is a sequence $b_1, b_2, \dots, b_{2^k}$ of bits such that the $2^k$ words $b_i b_{i+1} \dots b_{i+k-1}$, for $i = 1, \dots, 2^k$, are all different. The indices are taken modulo $2^k$, so the sequence is read around a circle.
 :::
 
-Trying bits one at a time is slow, and an early choice can block the end. The method is to turn the question into a question about graphs. The graph has an arrow for each word of length $k$, and an Eulerian circuit uses each arrow once.
+Trying bits one at a time is slow, and an early choice can block the end. The graph has an arrow for each word of length $k$, and an Eulerian circuit uses each arrow once.
 
 We need graphs with arrows. A directed multigraph has vertices and arrows. Each arrow goes from a vertex to a vertex, possibly the same one, and two arrows may join the same pair. The out-degree of a vertex is the number of arrows that leave it, and its in-degree is the number of arrows that enter it. A loop adds one to each. An Eulerian circuit is a closed walk along the arrows, in their direction, that uses each arrow exactly once. We call the multigraph connected when it is connected after we forget the directions.
 
@@ -65,7 +65,7 @@ The proof of @thm:euler-trail works with one change. We use strong induction on 
 Remove the arrows of $C$. At each vertex, $C$ used as many arrows in as out, so the in-degree still equals the out-degree. Each component with an arrow has an Eulerian circuit by induction, and it shares a vertex with $C$, as in the proof of @thm:euler-trail. Put each of these circuits into $C$ at a shared vertex.
 :::
 
-Now the graph for the words. For $k \ge 2$ the de Bruijn graph $D_k$ has the $2^{k-1}$ words of length $k - 1$ as vertices. Each word $x = x_1 x_2 \dots x_k$ of length $k$ is an arrow from $x_1 \dots x_{k-1}$ to $x_2 \dots x_k$. In words: an arrow drops the first bit of a vertex and adds a bit at the end. The left side of @fig:cons-de-bruijn shows $D_3$.
+Now the graph for the words. For $k \ge 2$ the de Bruijn graph $D_k$ has the $2^{k-1}$ words of length $k - 1$ as vertices. Each word $x = x_1 x_2 \dots x_k$ of length $k$ is an arrow from $x_1 \dots x_{k-1}$ to $x_2 \dots x_k$. The left side of @fig:cons-de-bruijn shows $D_3$.
 
 ::: figure fig:cons-de-bruijn {fig=d11-cons-de-bruijn}
 Left: the de Bruijn graph $D_3$. Its vertices are the four words of 2 bits, and each word of 3 bits is an arrow from its first two bits to its last two bits. Every vertex has two arrows out and two arrows in. Right: the circle $00010111$. The words of 3 bits that start at the eight places, read clockwise, are written outside, and they are the eight words of 3 bits.
@@ -117,7 +117,7 @@ for len(stack) > 0 {
 }
 ```
 
-The output comes out backwards, as in D1, and the program reverses it. For $k = 3$ it returns $01011100$. The circle in @fig:cons-de-bruijn reads $00010111$, which is the same circle from another starting place. The tests check that the $2^k$ windows are all different for each $k$ up to 16.
+The output comes out backwards, as in D1, and the program reverses it. For $k = 3$ it returns $01011100$. The circle in @fig:cons-de-bruijn reads $00010111$, which is the same circle from another starting place.
 
 The graph $D_k$ has many Eulerian circuits, so there are many de Bruijn sequences. For $k = 3$ there are two that start with $000$, namely $00010111$ and $00011101$. N. G. de Bruijn counted them in 1946 [@debruijn1946], and @exr:cons-de-bruijn-count asks for his count.
 

@@ -41,7 +41,7 @@ ALT = ("A plot of the norm of A^n against n from 0 to 40, on a scale of powers o
 @figure("c1-lmm-companion-powers", size=(WIDE, 2.4), aspect="auto", alt=ALT)
 def plot(c):
     logaxes(c, 0, 40, 0, 30, xlabel="n", ylabel="\\lVert A^n \\rVert", xticks=[0, 10, 20, 30, 40], xlog=False,
-            xticklabels=["0", "10", "20", "30", "40"], yticks=[0, 10, 20, 30], over=0.05)
+            xticklabels=["0", "10", "20", "30", "40"], yticks=[0, 10, 20, 30], over=2)
     for i, (name, v) in enumerate(NORMS.items()):
         pts = [(n, math.log10(x)) for n, x in zip(NS, v)]
         col = f"series{i + 1}"

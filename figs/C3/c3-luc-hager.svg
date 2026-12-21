@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="165.15pt" height="178.6pt" viewBox="0 0 165.15 178.6">
 <!-- figure c3-luc-hager from figs/C3/c3-luc-hager.py, function hager_fig; fig:luc-hager -->
-<metadata id="m3-figure">{"name": "c3-luc-hager", "source": "figs/C3/c3-luc-hager.py", "function": "hager_fig", "labels": ["fig:luc-hager"], "sha256": "0c785131db0f487b2f788453da7fe11d6187d79bda6c59a33f2170c207ce031d", "alt": "The square with corners (1, 0), (0, 1), (-1, 0) and (0, -1), the unit ball of the 1-norm, drawn in ink. Three nested grey parallelograms are the level lines f = 1, 2 and 3. An accent circle at (1/2, 1/2) on the edge of the square, where f = 5/2, has an arrow to the corner (1, 0), an accent dot where f = 4. The corners (0, 1) and (0, -1) lie on the level line f = 3."}</metadata>
+<metadata id="m3-figure">{"name": "c3-luc-hager", "source": "figs/C3/c3-luc-hager.py", "function": "hager_fig", "labels": ["fig:luc-hager"], "sha256": "cb2109e79c3680b6cc36759a1314b4eda6a89bc964f430e9bfc083ea0d208c90", "alt": "The square with corners (1, 0), (0, 1), (-1, 0) and (0, -1), the unit ball of the 1-norm, drawn in ink. Three nested grey parallelograms are the level lines f = 1, 2 and 3. An accent circle at (1/2, 1/2) on the edge of the square, where f = 5/2, has an arrow to the corner (1, 0), an accent dot where f = 4. The corners (0, 1) and (0, -1) lie on the level line f = 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -82,6 +82,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="79.389" y="9.52"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 30.97 99.07 L 21.15 99.07 C 20.61 99.07 20.16 99.51 20.16 100.06 L 20.16 105.89 C 20.16 106.43 20.61 106.88 21.15 106.88 L 30.97 106.88 C 31.52 106.88 31.96 106.43 31.96 105.89 L 31.96 100.06 C 31.96 99.51 31.52 99.07 30.97 99.07 Z M 30.97 99.07 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="21.648" y="105.374"/>
 <use xlink:href="#glyph-2-1" x="26.787" y="105.374"/>

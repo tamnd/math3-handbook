@@ -1,0 +1,10 @@
+key: erdos1967
+type: incollection
+authors: [P. Erdős]
+title: Some recent results on extremal problems in graph theory
+booktitle: Theory of Graphs (International Symposium, Rome, 1966)
+publisher: Gordon and Breach
+year: 1967
+pages: 117-123
+open: false
+note: States the conjecture that ex(n, H) = O(n^(2-1/r)) for every r-degenerate bipartite graph H.

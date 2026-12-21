@@ -18,7 +18,7 @@ In $\Pi^*$, axiom P1 says that two distinct lines of $\Pi$ meet in exactly one p
 Now let $S$ be a statement proved from the axioms. Its proof is valid in each projective plane, in particular in $\Pi^*$. Read in $\Pi^*$ with the words of $\Pi$, the statement $S$ for $\Pi^*$ is the dual statement for $\Pi$.
 :::
 
-This is **projective duality**. A proof of a theorem proves its dual theorem at no cost. In the affine plane there is no such principle, since two points always have a line, while two lines need not have a point.
+This is **projective duality**. A proof of a theorem proves its dual theorem at no cost.
 
 ::: example ex:rpp-dual-statements (Dual statements)
 1. The dual of P3 is: there are four lines, no three of which pass through one point.
@@ -29,7 +29,7 @@ This is **projective duality**. A proof of a theorem proves its dual theorem at 
 
 ## The dual of $\mathbf{P}^2(F)$
 
-For the plane over a field, the dual is the plane again. The point $[x : y : z]$ lies on the line $[a : b : c]$ when $ax + by + cz = 0$. This condition does not change when the two triples change roles. So the map that sends the point $[a : b : c]$ to the line $[a : b : c]$, and the line $[a : b : c]$ to the point $[a : b : c]$, is an isomorphism from $\mathbf{P}^2(F)^*$ to $\mathbf{P}^2(F)$. In the language of linear algebra, a line is a subspace $W$ of dimension $2$ of $F^3$. It is the kernel of a nonzero element of the [[dual-space]] of $F^3$, unique up to a scalar. So the lines of $\mathbf{P}^2(F)$ are the points of the projective space of the dual space. @thm:rpp-join-meet showed this symmetry already: the same cross product finds joins and meets.
+For the plane over a field, the dual is the plane again. The point $[x : y : z]$ lies on the line $[a : b : c]$ when $ax + by + cz = 0$. This condition does not change when the two triples change roles. So the map that sends the point $[a : b : c]$ to the line $[a : b : c]$, and the line $[a : b : c]$ to the point $[a : b : c]$, is an isomorphism from $\mathbf{P}^2(F)^*$ to $\mathbf{P}^2(F)$. In the language of linear algebra, a line is a subspace $W$ of dimension $2$ of $F^3$. It is the kernel of a nonzero element of the [[dual-space]] of $F^3$, unique up to a scalar. So the lines of $\mathbf{P}^2(F)$ are the points of the projective space of the dual space.
 
 So in $\mathbf{P}^2(F)$ the dual of each true statement about points and lines is true, even when the statement uses more than the axioms. @cor:rpp-dual-desargues is a first use.
 

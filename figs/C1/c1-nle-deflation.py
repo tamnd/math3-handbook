@@ -87,5 +87,5 @@ def deflation(c):
         c.polyline(pts, color=col, width=style.CURVE, dash=dash)
         for p in pts:
             c.point(p, r=1.2, color=col)
-    c.label((10, lg(SMALL[10])), r"\text{small roots first}", pos="above", size="footnotesize", color="series1")
-    c.label((5, lg(LARGE[5])), r"\text{large roots first}", pos="right", size="footnotesize", color="series2")
+    c.label((10, lg(SMALL[10])), r"\text{small roots first}", pos="above", gap=4, size="footnotesize", color="series1")
+    c.label((5, lg(LARGE[5])), r"\text{large roots first}", pos="left", size="footnotesize", color="series2")

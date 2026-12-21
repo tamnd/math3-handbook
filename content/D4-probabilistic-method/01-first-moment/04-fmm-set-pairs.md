@@ -20,20 +20,20 @@ Let $V$ be the union of all the sets $A_i$ and $B_i$, and choose a uniformly ran
 
 The order induces a uniform order on the $a + b$ elements of $A_i \cup B_i$, which are distinct since $A_i \cap B_i = \emptyset$. Of the $(a + b)!$ orders of these elements, $a! \, b!$ put $A_i$ first. So
 $$
-P(E_i) = \frac{a! \, b!}{(a + b)!} = \binom{a + b}{a}^{-1}.
+\mathbb{P}(E_i) = \frac{a! \, b!}{(a + b)!} = \binom{a + b}{a}^{-1}.
 $$
 Next, the events $E_i$ are disjoint. Let $i \ne j$, and choose $x \in A_i \cap B_j$ and $y \in A_j \cap B_i$. If $E_i$ holds, then $x \in A_i$ comes before $y \in B_i$. If $E_j$ holds, then $y \in A_j$ comes before $x \in B_j$. Both cannot hold.
 
 Let $X$ be the number of events $E_i$ that occur. Then $X \le 1$ in every outcome, so $\mathbb{E} X \le 1$. By @eq:fmm-mean-count,
 $$
-\frac{h}{\binom{a+b}{a}} = \sum_{i=1}^{h} P(E_i) = \mathbb{E} X \le 1.
+\frac{h}{\binom{a+b}{a}} = \sum_{i=1}^{h} \mathbb{P}(E_i) = \mathbb{E} X \le 1.
 $$
 :::
 
 Here the method runs the other way. We know the count is at most 1 everywhere, and the mean then bounds the number of events. @fig:fmm-set-pairs shows the sharp example with $a = 2$ and $b = 1$.
 
 ::: figure fig:fmm-set-pairs {fig=d4-fmm-set-pairs width=0.9}
-The pairs $A_i = \{1, 2, 3\} \setminus \{i\}$ and $B_i = \{i\}$ for $i = 1, 2, 3$, and the six orders of $\{1, 2, 3\}$. In each order the event $E_i$ that all of $A_i$ comes before all of $B_i$ holds for exactly one $i$, the last element. Each $E_i$ holds in 2 of the 6 orders, so $P(E_i) = 1/3 = \binom{3}{2}^{-1}$.
+The pairs $A_i = \{1, 2, 3\} \setminus \{i\}$ and $B_i = \{i\}$ for $i = 1, 2, 3$, and the six orders of $\{1, 2, 3\}$. In each order the event $E_i$ that all of $A_i$ comes before all of $B_i$ holds for exactly one $i$, the last element. Each $E_i$ holds in 2 of the 6 orders, so $\mathbb{P}(E_i) = 1/3 = \binom{3}{2}^{-1}$.
 :::
 
 The proof never used that all $A_i$ have one size. If $|A_i| = a_i$ and $|B_i| = b_i$, the same argument gives
@@ -50,7 +50,7 @@ $$
 $$
 vertices, the [[caro-wei-bound|Caro-Wei bound]]. It has a proof by a random order of the vertices.
 
-Choose a uniformly random order of $V(G)$, and let $I$ be the set of the vertices that come before all their neighbors. Two adjacent vertices cannot both come before each other, so $I$ is independent. A vertex $v$ lies in $I$ when it comes first among the $\deg v + 1$ vertices of its closed neighborhood. The order on these vertices is uniform, so $P(v \in I) = 1/(\deg v + 1)$. By @eq:fmm-mean-count,
+Choose a uniformly random order of $V(G)$, and let $I$ be the set of the vertices that come before all their neighbors. Two adjacent vertices cannot both come before each other, so $I$ is independent. A vertex $v$ lies in $I$ when it comes first among the $\deg v + 1$ vertices of its closed neighborhood. The order on these vertices is uniform, so $\mathbb{P}(v \in I) = 1/(\deg v + 1)$. By @eq:fmm-mean-count,
 $$
 \mathbb{E}|I| = \sum_{v} \frac{1}{\deg v + 1},
 $$

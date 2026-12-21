@@ -1,7 +1,7 @@
 ---
 title: Tập con không chứa tổng
 source: content/D4-probabilistic-method/01-first-moment/06-fmm-sum-free.md
-source_hash: "661de19a"
+source_hash: "e8532412"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,11 +27,11 @@ Trước hết ta tìm một số nguyên tố $p \equiv 2 \pmod 3$ với $p > |
 
 Chọn $x$ ngẫu nhiên đều từ $\{1, \dots, p - 1\}$. Cố định $b \in B$. Vì $0 < |b| < p$, thặng dư của $b$ khác không, và $x \mapsto xb$ là một song ánh trên các thặng dư khác không modulo $p$. Vậy thặng dư của $xb$ phân phối đều trên chúng, và
 $$
-P(xb \bmod p \in C) = \frac{k + 1}{3k + 1} > \frac13.
+\mathbb{P}(xb \bmod p \in C) = \frac{k + 1}{3k + 1} > \frac13.
 $$
 Cho $A_x = \{b \in B : xb \bmod p \in C\}$. Theo @eq:fmm-mean-count,
 $$
-\mathbb{E}|A_x| = \sum_{b \in B} P(xb \bmod p \in C) = n \, \frac{k + 1}{3k + 1} > \frac{n}{3},
+\mathbb{E}|A_x| = \sum_{b \in B} \mathbb{P}(xb \bmod p \in C) = n \, \frac{k + 1}{3k + 1} > \frac{n}{3},
 $$
 và theo @prop:dp-first-moment, có một $x$ với $|A_x| \ge \mathbb{E}|A_x| > n/3$.
 

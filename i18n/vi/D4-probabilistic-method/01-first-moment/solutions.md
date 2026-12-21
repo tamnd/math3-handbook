@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/D4-probabilistic-method/01-first-moment/solutions.md
-source_hash: "a7b4f6b8"
+source_hash: "1ff46842"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:fmm-principle
 1. Mỗi điểm là điểm bất động với xác suất $1/n$, nên $\mathbb{E} X = n \cdot 1/n = 1$.
-2. $P(X > 0) \le 0.3$, nên $P(X = 0) \ge 0.7$.
+2. $\mathbb{P}(X > 0) \le 0.3$, nên $\mathbb{P}(X = 0) \ge 0.7$.
 3. $\binom{5}{3} \cdot 2 \cdot 2^{-3} = 2.5$. Điều này không chứng minh $R(3,3) > 5$, vì giá trị trung bình không nhỏ hơn 1. Dù vậy cận này vẫn đúng: ngũ giác và phần bù của nó cho thấy điều đó.
 :::
 
@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:fmm-limits
 1. $4!/2^3 = 3$.
-2. Có. Cho $X = 10\,000$ với xác suất $0.01$ và $X = 0$ trong trường hợp còn lại. Khi đó $\mathbb{E} X = 100$ và $P(X = 0) = 0.99$.
+2. Có. Cho $X = 10\,000$ với xác suất $0.01$ và $X = 0$ trong trường hợp còn lại. Khi đó $\mathbb{E} X = 100$ và $\mathbb{P}(X = 0) = 0.99$.
 3. $H$ là $K_4$ thêm một đỉnh treo, nên nó chứa $K_4$. Nếu $X > 0$ thì $G$ chứa $H$ và do đó chứa $K_4$, và $Y > 0$. Vậy biến cố $\{X > 0\}$ nằm trong $\{Y > 0\}$.
 :::
 
@@ -115,7 +115,7 @@ Gọi $t$ là số nguyên nhỏ nhất lớn hơn $2 \log_2 n + 1$; nếu $t > 
 :::
 
 ::: solution exr:fmm-local-coloring
-*Gợi ý.* Tô các điểm bằng các đồng xu cân đối, và gọi $A_e$ là biến cố cạnh $e$ là đơn sắc, với $P(A_e) = 2^{1-k}$. Biến cố $A_e$ độc lập với các biến cố của những cạnh không giao $e$. Chứng minh bằng quy nạp theo $|S|$ rằng $P(A_e \mid \bigcap_{f \in S} \overline{A_f}) \le 1/(d+1)$ với mọi tập cạnh $S$ mà $e \notin S$, bằng cách tách $S$ thành các cạnh giao $e$ và các cạnh còn lại. Khi đó $P(\bigcap_e \overline{A_e}) \ge (1 - 1/(d+1))^{|E|} > 0$. Chương 5 chứng minh đầy đủ bổ đề địa phương này.
+*Gợi ý.* Tô các điểm bằng các đồng xu cân đối, và gọi $A_e$ là biến cố cạnh $e$ là đơn sắc, với $\mathbb{P}(A_e) = 2^{1-k}$. Biến cố $A_e$ độc lập với các biến cố của những cạnh không giao $e$. Chứng minh bằng quy nạp theo $|S|$ rằng $\mathbb{P}(A_e \mid \bigcap_{f \in S} \overline{A_f}) \le 1/(d+1)$ với mọi tập cạnh $S$ mà $e \notin S$, bằng cách tách $S$ thành các cạnh giao $e$ và các cạnh còn lại. Khi đó $\mathbb{P}(\bigcap_e \overline{A_e}) \ge (1 - 1/(d+1))^{|E|} > 0$. Chương 5 chứng minh đầy đủ bổ đề địa phương này.
 :::
 
 ::: solution exr:fmm-compute-s2

@@ -1,7 +1,7 @@
 ---
 title: Tọa độ thuần nhất
 source: content/G2-classical-geometry/08-projective-plane/02-rpp-homogeneous.md
-source_hash: "1a6817ba"
+source_hash: "1401dfc0"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Các điểm $[x : y : z]$ với $z \ne 0$ có một đại diện duy nhất v�
 **Bản đồ afin** $z \ne 0$ của $\mathbf{P}^2(F)$ là ánh xạ $F^2 \to \mathbf{P}^2(F)$, $(x, y) \mapsto [x : y : 1]$. Ảnh của nó là phần bù của đường thẳng $z = 0$, chính là đường thẳng ở vô cực của bản đồ. Các bản đồ $x \ne 0$ và $y \ne 0$ được định nghĩa tương tự.
 :::
 
-Bản đồ biến đường thẳng $ax + by + c = 0$ của $F^2$ vào đường thẳng $[a : b : c]$, đường thẳng này có thêm một điểm $[b : -a : 0]$ trên đường thẳng ở vô cực. Các đường thẳng song song của $F^2$ có các $(a, b)$ tỉ lệ, nên chúng có chung điểm này. Vậy mặt phẳng $\mathbf{P}^2(F)$ là mặt phẳng mở rộng của $F^2$ theo @def:rpp-point-at-infinity. Ba bản đồ phủ $\mathbf{P}^2(F)$, vì một điểm có ít nhất một tọa độ khác không. Mỗi điểm nằm trong phần hữu hạn của một bản đồ nào đó. Đây là lý do không điểm nào của $\mathbf{P}^2(F)$ là đặc biệt.
+Bản đồ biến đường thẳng $ax + by + c = 0$ của $F^2$ vào đường thẳng $[a : b : c]$, đường thẳng này có thêm một điểm $[b : -a : 0]$ trên đường thẳng ở vô cực. Các đường thẳng song song của $F^2$ có các $(a, b)$ tỉ lệ, nên chúng có chung điểm này. Vậy mặt phẳng $\mathbf{P}^2(F)$ là mặt phẳng mở rộng của $F^2$ theo @def:rpp-point-at-infinity. Ba bản đồ phủ $\mathbf{P}^2(F)$, vì một điểm có ít nhất một tọa độ khác không, nên không điểm nào của $\mathbf{P}^2(F)$ là đặc biệt.
 
 ::: example ex:rpp-chart-change (Một đường conic trong hai bản đồ)
 Trong bản đồ $z \ne 0$, hyperbol $xy = 1$ có phương trình thuần nhất $xy = z^2$. Nó gặp đường thẳng $z = 0$ tại nơi $xy = 0$, tức là tại $[1 : 0 : 0]$ và $[0 : 1 : 0]$. Đây là các điểm ở vô cực của hai đường tiệm cận của nó. Trong bản đồ $x \ne 0$, với $x = 1$, cùng đường cong đó là $y = z^2$, một parabol qua điểm $(y, z) = (0, 0)$.

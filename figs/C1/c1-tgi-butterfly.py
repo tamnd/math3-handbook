@@ -51,7 +51,7 @@ def butterfly(c):
         if k and (s < 3 or hot):
             p, q = np.array(node(s - 1, bot)), np.array(node(s, bot))
             c.label(tuple(p + 0.22 * (q - p)), f"w_{{{m}}}^{{{k}}}", pos="below", size="scriptsize",
-                    color="accent" if hot else "ink", gap=1)
+                    color="accent" if hot else "ink", gap=1, halo=True)
     for col in range(STAGES + 1):
         for row in range(N):
             c.point(node(col, row), r=1.5)

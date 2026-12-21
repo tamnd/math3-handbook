@@ -1,0 +1,12 @@
+key: alonkrivelevichsudakov2003
+type: article
+authors: [Noga Alon, Michael Krivelevich, Benny Sudakov]
+title: Turán numbers of bipartite graphs and related Ramsey-type questions
+journal: Combinatorics, Probability and Computing
+volume: 12
+number: 5-6
+year: 2003
+pages: 477-494
+doi: 10.1017/S0963548303005741
+open: false
+note: Uses dependent random choice for the Turán numbers of bipartite graphs with bounded degree on one side, for degenerate bipartite graphs, for Ramsey numbers of bipartite graphs and for 1-subdivisions in dense graphs.

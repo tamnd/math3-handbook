@@ -1,0 +1,11 @@
+key: james1978
+type: book
+authors: [Gordon D. James]
+title: The Representation Theory of the Symmetric Groups
+publisher: Springer
+series: Lecture Notes in Mathematics 682
+year: 1978
+isbn: 978-3-540-08948-3
+doi: 10.1007/BFb0067708
+open: false
+note: Builds the permutation modules of the symmetric group on tabloids and the Specht modules inside them over any field, proves the submodule theorem, and treats the modular case.

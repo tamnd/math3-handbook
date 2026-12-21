@@ -40,7 +40,8 @@ def pieces(a, b):
 @figure("c3-qra-secular", size=(WIDE, 2.2), aspect="auto", alt=ALT)
 def sec(c):
     c.axes(0.5, 6.2, -YM, YM, xlabel=r"\lambda", ylabel=r"f(\lambda)", xticks=[1, 2, 3, 4, 5, 6],
-           yticks=[-4, -2, 0, 2, 4], origin=(0.5, 0), zero="", grid=False, over=0.2)
+           yticks=[-4, -2, 0, 2, 4], origin=(0.5, 0), zero="", grid=False, over=0.2,
+           halo=["x1", "x2"])  # the dashed asymptotes at 1 and 2 run through these numbers
     c.polyline([(0.5, 0), (6.2, 0)], color="muted", width=0.4)
     c.polyline([(0.5, 1), (6.2, 1)], color="muted", width=0.4, dash="dotted")
     for d in D:

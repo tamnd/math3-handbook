@@ -83,6 +83,9 @@ symbols:
     meaning: the set of the numbers listed between the braces, as the solution set \{3\}
     concept: solution-set
     volume: S11
+    local:
+      - scope: A8/08-symmetric-group
+        meaning: the tabloid of a filling t, the filling up to the order inside each row, as {t}
   - latex: \le
     macro: \le
     meaning: is less than or equal to
@@ -306,6 +309,8 @@ symbols:
         meaning: the normalizer N(H) of a subgroup H in the fundamental group
       - scope: D4/05-local-lemma
         meaning: the set of the out-neighbors of a vertex v of a directed graph, the heads of the arcs from v, as N^+(v)
+      - meaning: the common neighborhood of a set S of vertices, the vertices adjacent to every vertex of S, with N(empty set) = V(G)
+        scope: D4/06-dependent-random-choice
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -3605,6 +3610,8 @@ symbols:
     concept: graph-spectrum
     volume: D3
     local:
+      - scope: A8/08-symmetric-group
+        meaning: the i-th part of a partition lambda, as lambda_i
       - scope: C4/12-nonconvex
         meaning: the i-th largest eigenvalue of a symmetric matrix, as lambda_i
       - scope: F6/10-monoidal-closed
@@ -3892,6 +3899,8 @@ symbols:
     local:
       - scope: F6/09-abelian-categories
         meaning: the cokernel of a morphism f, a universal morphism c with c f = 0
+      - scope: N7/09-compact-fredholm
+        meaning: the cokernel Y / ran F of a bounded operator F from X to Y
   # A4 Rings, Chapter 9
   - latex: '\Delta_{.}(.)'
     meaning: the determinantal divisor Delta_k(A), a gcd of the k by k minors of a matrix A over a principal ideal domain
@@ -4069,6 +4078,8 @@ symbols:
     concept: bunch-kaufman-pivoting
     volume: C3
     local:
+      - scope: A8/08-symmetric-group
+        meaning: a partition of n, as lambda = (lambda_1, lambda_2, ...)
       - scope: C3/05-singular-value-decomposition
         meaning: the regularization parameter of Tikhonov regularization
       - meaning: the tautological one-form on a cotangent bundle
@@ -4497,6 +4508,8 @@ symbols:
     local:
       - scope: N7
         meaning: the spectral radius of a bounded operator T, the largest |z| over the z in its spectrum, as r(T)
+      - scope: D4/06-dependent-random-choice
+        meaning: the Ramsey number of a graph H, the least N such that every 2-coloring of the edges of K_N has a monochromatic copy of H, as r(H)
   - latex: '\operatorname{BetaBin}(.)'
     meaning: the beta-binomial law with m trials and the parameters a and b
     concept: beta-binomial-distribution
@@ -5612,6 +5625,8 @@ symbols:
     concept: adjunction-counit
     volume: F6
     local:
+      - scope: A8/08-symmetric-group
+        meaning: the sign character of S_n
       - scope: C4/12-nonconvex
         meaning: a tolerance epsilon > 0, on the norm of the gradient or on the value of f
       - scope: G5/06-singular-homology
@@ -6569,6 +6584,9 @@ symbols:
     meaning: soft thresholding at lambda, S_lambda(v) = sign(v) max(|v| - lambda, 0)
     concept: soft-thresholding
     volume: C4
+    local:
+      - scope: A8/08-symmetric-group
+        meaning: the Young subgroup S_lambda of the permutations that keep each block of the partition lambda
   - latex: '\lambda_{\max}'
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
@@ -6885,6 +6903,11 @@ symbols:
   - latex: '\sigma_r(.)'
     meaning: the residual spectrum of a bounded operator T, the z for which z - T is one to one and its range is not dense
     concept: residual-spectrum
+    volume: N7
+  # N7 Functional Analysis, Chapter 9
+  - latex: '\operatorname{ind} .'
+    meaning: the index of a Fredholm operator F, dim ker F - dim coker F
+    concept: fredholm-index
     volume: N7
   # G5 Algebraic Topology, Chapter 2
   - latex: '. \simeq_p .'
@@ -7448,6 +7471,9 @@ symbols:
     meaning: the class sum of a conjugacy class C in the group algebra, as z_C
     concept: class-sum
     volume: A6
+    local:
+      - scope: A8/08-symmetric-group
+        meaning: the order z_lambda of the centralizer of a permutation of cycle type lambda
   # A8 Representations of Finite Groups, Chapter 2
   - latex: '\bar{\pi}'
     meaning: the average over G of the conjugates rho(g) pi rho(g)^{-1} of a projection pi
@@ -7556,6 +7582,34 @@ symbols:
     meaning: the random Fourier features of a point x, a vector in R^D whose inner products approximate the Gaussian kernel
     concept: random-fourier-features
     volume: C5
+  # A8 Representations of Finite Groups, Chapter 8
+  - latex: '\lambda'''
+    meaning: the conjugate partition of lambda, with the column lengths of the diagram of lambda as its parts
+    concept: conjugate-partition
+    volume: A8
+  - latex: 'M^{.}'
+    meaning: the Young permutation module of S_n on the tabloids of shape lambda, as M^lambda
+    concept: young-permutation-module
+    volume: A8
+  - latex: '\xi^{.}'
+    meaning: the character of the Young permutation module M^lambda, the number of fixed tabloids, as xi^lambda
+    concept: young-permutation-module
+    volume: A8
+  - latex: '. \trianglerighteq .'
+    meaning: the dominance order on the partitions of n, as mu dominates lambda
+    concept: dominance-order
+    volume: A8
+  - latex: '. \triangleright .'
+    meaning: strict dominance of partitions, mu dominates lambda and mu is not lambda
+    concept: dominance-order
+    volume: A8
+  - latex: '\chi^{.}'
+    meaning: the irreducible character of S_n for the partition lambda, as chi^lambda
+    volume: A8
+  - latex: 'f^{.}'
+    meaning: the number of paths from the empty diagram to lambda in Young's lattice, as f^lambda
+    concept: young-diagram
+    volume: A8
   # C5 Data Analysis, Chapter 12
   - latex: '\mathcal{D}_{.}(.)'
     meaning: the singular value thresholding of a matrix A at lambda, which soft thresholds its singular values
