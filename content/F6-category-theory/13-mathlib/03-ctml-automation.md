@@ -25,8 +25,8 @@ The type of functors is written `C ⥤ D`. The book's $F(X)$ and $F(f)$ are `F.o
      obj X := Option X
      map f := ↾(Option.map f)
    ```
-   The fields `map_id` and `map_comp` are left out, so Lean proves them by `cat_disch`. Mathlib has the same functor as `ofTypeFunctor Option`.
-2. *Doubling.* The map $n \mapsto 2n$ is monotone on $\mathbb{N}$, so it is a functor `ℕ ⥤ ℕ` of the preorder category. @sec:ctml-project builds it by `Monotone.functor`.
+   The fields `map_id` and `map_comp` are left out, so Lean proves them by `cat_disch`. Mathlib has the same functor as `ofTypeFunctor Option`, whose proofs of the two fields are written by hand.
+2. *Successor.* The map $n \mapsto n + 1$ is monotone on $\mathbb{N}$, so it is a functor `ℕ ⥤ ℕ` of the preorder category. @sec:ctml-project builds it by `Monotone.functor`.
 3. *Forgetting.* The functor `forget GrpCat : GrpCat ⥤ Type u` of @sec:ctml-bundled sends a group to its carrier.
 
 ## Natural transformations
@@ -39,7 +39,7 @@ structure NatTrans (F G : C ⥤ D) : Type max u₁ v₂ where
   naturality ⦃X Y : C⦄ (f : X ⟶ Y) : F.map f ≫ app Y = app X ≫ G.map f := by cat_disch
 ```
 
-The functors `C ⥤ D` form a category, and its morphisms `F ⟶ G` are the natural transformations. The component $\alpha_X$ is `α.app X`. The naturality square has the default proof `cat_disch`, so a transformation that is visibly natural needs only its components. For a morphism `f : X ⟶ Y` of `C`, the constant functors `(Functor.const J).obj X` and `(Functor.const J).obj Y` send each object of `J` to `X` and to `Y`, and each morphism to an identity. The morphism `f` gives a transformation between them, with each component `f`.
+The functors `C ⥤ D` form a category, and its morphisms `F ⟶ G` are the natural transformations. The component $\alpha_X$ is `α.app X`. The naturality square has the default proof `cat_disch`, so a transformation that is visibly natural needs only its components. Let `f : X ⟶ Y` be a morphism of `C`. The constant functors `(Functor.const J).obj X` and `(Functor.const J).obj Y` send each object of `J` to `X` and to `Y`, and each morphism to an identity. The morphism `f` gives a transformation between them, with each component `f`.
 
 ```lean
 def constNat {C : Type*} [Category C] {X Y : C} (f : X ⟶ Y) (J : Type*) [Category J] :
@@ -47,7 +47,7 @@ def constNat {C : Type*} [Category C] {X Y : C} (f : X ⟶ Y) (J : Type*) [Categ
   app _ := f
 ```
 
-The naturality square reads `𝟙 X ≫ f = f ≫ 𝟙 Y`, and `cat_disch` proves it. Two more instances are the identity `𝟙 F` of a functor and the inclusions `X → Option X`, which form a transformation from `𝟭 (Type u)` to `optionF`. Two natural transformations are equal when their components are equal. The attribute `@[ext]` on `NatTrans` makes this the rule of the tactic `ext`.
+The naturality square reads `𝟙 X ≫ f = f ≫ 𝟙 Y`, and `cat_disch` proves it. Two more instances are the identity `𝟙 F` of a functor and the inclusions `X → Option X`, which form a transformation from `𝟭 (Type u)` to `optionF`. Two natural transformations are equal when their components are equal. For morphisms `F ⟶ G` of the category of functors, the lemma `NatTrans.ext'` with the attribute `@[ext]` makes this the rule of the tactic `ext`.
 
 ```lean
 example {C D : Type*} [Category C] [Category D] {F G : C ⥤ D} (a b : F ⟶ G)
@@ -68,7 +68,7 @@ example {C D E : Type*} [Category C] [Category D] [Category E] (F : C ⥤ D) (G 
     (F ⋙ G).map (f ≫ g) = (F ⋙ G).map f ≫ (F ⋙ G).map g := by simp
 ```
 
-Since `simp` puts all brackets to the right, an equation `f ≫ g = h ≫ k` no longer matches inside a longer composite `f ≫ g ≫ l`, which means `f ≫ (g ≫ l)`. The attribute `@[reassoc]` repairs this. On a lemma `square` with the conclusion `f ≫ g = h ≫ k`, it adds a second lemma `square_assoc`:
+The tactic `simp` puts all brackets to the right. So an equation `f ≫ g = h ≫ k` no longer matches inside a longer composite `f ≫ g ≫ l`, which means `f ≫ (g ≫ l)`. The attribute `@[reassoc]` repairs this. On a lemma `square` with the conclusion `f ≫ g = h ≫ k`, it adds a second lemma `square_assoc`:
 ```lean
 square_assoc : ∀ {Z'} (l : Z ⟶ Z'), f ≫ g ≫ l = h ≫ k ≫ l
 ```

@@ -6,7 +6,7 @@ This section builds the categories of groups, rings, modules and spaces in Mathl
 
 ## Bundled objects
 
-Most of Mathlib states facts about groups in the *unbundled* form: a type `G` with an instance `[Group G]`, and a homomorphism `φ : G →* H`. The objects of a category are the terms of one type, so a category of groups needs one type whose terms are groups. Mathlib packs each group into a structure.
+Most of Mathlib states facts about groups in the *semi-bundled* form: a type `G` with an instance `[Group G]`, and a homomorphism `φ : G →* H`. The objects of a category are the terms of one type, so a category of groups needs one type whose terms are groups. Mathlib packs each group into a structure.
 
 ```lean
 structure GrpCat : Type (u + 1) where
@@ -79,7 +79,7 @@ example (G H : GrpCat) (f : G ⟶ H) (x y : G) : f (x * y) = f x * f y := map_mu
 example (G H : GrpCat) (f : G ⟶ H) (x : G) : (forget GrpCat).map f x = f x := rfl
 ```
 
-The tactic `simp` unfolds the conversions and uses the lemma `map_mul`. The second proof names `f.hom` itself, since `map_mul` is a lemma about homomorphisms, not about morphisms of `GrpCat`. The third line shows that the forgetful functor changes nothing: it gives back the same function. The cost appears when a lemma of the unbundled library meets a morphism of a category. The proof must pass through `f.hom`, or rely on `simp` to do it. For the same reason a composite `f ≫ g` applies as `(f ≫ g) x = g (f x)` by the field `ConcreteCategory.comp_apply`, which `simp` uses.
+The tactic `simp` unfolds the conversions and uses the lemma `map_mul`. The second proof names `f.hom` itself, since `map_mul` is a lemma about homomorphisms, not about morphisms of `GrpCat`. The third line shows that the forgetful functor changes nothing: it gives back the same function. The cost appears when a lemma of the unbundled library meets a morphism of a category. The proof must pass through `f.hom`, or rely on `simp` to do it. For the same reason a composite `f ≫ g` applies as `(f ≫ g) x = g (f x)` by the `simp` lemma `comp_apply`, proved from the field `ConcreteCategory.comp_apply`.
 
 ::: check chk:ctml-bundled
 1. What is the type of `GrpCat.{2}`, and in which universe do its morphisms live?

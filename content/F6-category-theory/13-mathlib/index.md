@@ -10,7 +10,7 @@ Each chapter of the book against the files and folders of Mathlib that hold its 
 
 The chapter reads this library. It shows how Mathlib states the definitions of Chapters 1 to 12 and how it proves the axioms by automation. It also shows how to find a name in the library. The last section builds a small project: the category of a finite poset, a monotone map as a functor, and a Galois connection as an adjunction.
 
-Every Lean line of the chapter was checked against the version of Mathlib that the book pins, Mathlib v4.36.0 at the commit `fc4f59e5` [@mathlib2026]. Names in Mathlib change from version to version, so a later version may rename some of them.
+Every Mathlib name of the chapter was checked against the version of Mathlib that the book pins, Mathlib v4.36.0 at the commit `fc4f59e5` [@mathlib2026]. Names in Mathlib change from version to version, so a later version may rename some of them.
 
 ## Goals
 

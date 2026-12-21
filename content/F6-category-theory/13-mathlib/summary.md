@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- A category in Mathlib is an instance of `Category.{v} C` for `C : Type u`, with morphisms `X ⟶ Y : Type v`, identities `𝟙 X` and composites `f ≫ g`, written in the order of the arrows (@def:ctml-category). Small categories have `v = u`, and large ones, such as `Type u`, have objects one universe up.
+- A category in Mathlib is an instance of `Category.{v} C` for `C : Type u`, with morphisms `X ⟶ Y : Type v` (@def:ctml-category). It has identities `𝟙 X` and composites `f ≫ g`, written in the order of the arrows. Small categories have `v = u`, and large ones, such as `Type u`, have objects one universe up.
 - A preorder is a thin category, by `homOfLE` and `leOfHom` (@prop:ctml-preorder-thin). A monoid gives `SingleObj M`, and the opposite category is `Cᵒᵖ`, with `op` and `unop`.
 - Groups, rings, modules and spaces form bundled categories such as `GrpCat`, `RingCat`, `ModuleCat R` and `TopCat`, whose objects pack a type with an instance and whose morphisms wrap a homomorphism (@def:ctml-bundled). The class `ConcreteCategory` gives `f.hom` and the functor `forget`.
 - Functors and natural transformations are structures. The tactic `cat_disch` proves their axioms by default, with the `simp` lemmas `Category.assoc`, `Functor.map_comp` and the `_assoc` lemmas made by `@[reassoc]`.

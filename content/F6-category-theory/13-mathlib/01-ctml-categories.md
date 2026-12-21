@@ -6,7 +6,7 @@ This section reads the class `Category` of Mathlib, its notation and its two uni
 
 ## The class `Category`
 
-Mathlib keeps its category theory in the namespace `CategoryTheory`, and each Lean line of this chapter starts after `open CategoryTheory`. Here is the class of categories, from the file `Mathlib/CategoryTheory/Category/Basic.lean`, without its comments.
+Mathlib keeps its category theory in the namespace `CategoryTheory`, and each Lean line of this chapter starts after `open CategoryTheory Opposite`. Here is the class of categories, from the file `Mathlib/CategoryTheory/Category/Basic.lean`, without its comments.
 
 ```lean
 class Category (obj : Type u) : Type max u (v + 1) extends CategoryStruct.{v} obj where
@@ -19,21 +19,21 @@ class Category (obj : Type u) : Type max u (v + 1) extends CategoryStruct.{v} ob
 The structure `CategoryStruct` holds the data: the morphisms, the identities and the composite. The class adds the three axioms.
 
 ::: definition def:ctml-category (Category in Mathlib)
-Let `C : Type u` be a type. A [[category|category]] on `C` in Mathlib is an instance of the class `Category.{v} C`. It gives a type `X ⟶ Y : Type v` of morphisms for all objects `X` and `Y`, an identity `𝟙 X : X ⟶ X`, and a composite `f ≫ g : X ⟶ Z` for `f : X ⟶ Y` and `g : Y ⟶ Z`. The axioms `id_comp`, `comp_id` and `assoc` say that $1_Y \circ f = f$, $f \circ 1_X = f$ and $h \circ (g \circ f) = (h \circ g) \circ f$.
+Let `C : Type u` be a type. A [[category|category]] on `C` in Mathlib is an instance of the class `Category.{v} C`. It gives a type `X ⟶ Y : Type v` of morphisms for all objects `X` and `Y`, and an identity `𝟙 X : X ⟶ X`. It also gives a composite `f ≫ g : X ⟶ Z` for `f : X ⟶ Y` and `g : Y ⟶ Z`. The axioms `id_comp`, `comp_id` and `assoc` say that $f \circ 1_X = f$, $1_Y \circ f = f$ and $h \circ (g \circ f) = (h \circ g) \circ f$.
 :::
 
 The composite `f ≫ g` is the book's $g \circ f$, written in the order of the arrows: first $f$, then $g$. This is the notation $f \gg g$ of the front matter. The long arrow `⟶` of morphisms differs from the arrow `→` of function types. The composite `≫` associates to the right, so `f ≫ g ≫ h` means `f ≫ (g ≫ h)`. Each axiom has the default proof `by cat_disch`, a tactic of @sec:ctml-automation, so an instance may leave the axioms out when the tactic proves them. @fig:ctml-notation sets the notation of the book against the notation of Lean.
 
 ::: figure fig:ctml-notation {fig=f6-ctml-notation width=0.95}
-The notation of the book against the notation of Mathlib, for $12$ notions of Chapters 1 to 6. Lean writes the composite of $f$ and $g$ as `f ≫ g`, in the order of the arrows, and it writes the value of a functor at an object as `F.obj X` and at a morphism as `F.map f`. A natural transformation in Lean is a morphism of the category of functors, so it has the long arrow of morphisms.
+The notation of the book against the notation of Mathlib, for $12$ notions of Chapters 1 to 6. Lean writes the composite of $f$ and $g$ as `f ≫ g`, in the order of the arrows. It writes the value of a functor at an object as `F.obj X` and at a morphism as `F.map f`. A natural transformation in Lean is a morphism of the category of functors, so it has the long arrow of morphisms.
 :::
 
 ## Universe levels
 
 A type in Lean lives in a universe `Type u`, and `Type u : Type (u + 1)` (@def:stl-universe-level). The class `Category.{v} C` has two [[universe-level|universe levels]], `u` for the objects and `v` for the morphisms: `C : Type u` and `X ⟶ Y : Type v`. Mathlib names two cases.
 
-- A *small category* has `v = u`: the class `SmallCategory C` for `C : Type u` is `Category.{u} C`.
-- A *large category* has objects one universe up: the class `LargeCategory C` for `C : Type (u + 1)` is `Category.{u} C`.
+- A *small category* has `v = u`: `SmallCategory C` for `C : Type u` is an abbreviation (`abbrev`) of `Category.{u} C`.
+- A *large category* has objects one universe up: `LargeCategory C` for `C : Type (u + 1)` is an abbreviation of `Category.{u} C`.
 
 The category of types is large. Its objects are the types `X : Type u`, so the type of objects is `Type u`, which lives in `Type (u + 1)`. The morphisms from `X` to `Y` are the functions from `X` to `Y`, and these live in `Type u`. With a single universe level, Mathlib would have to lift each type of functions into `Type (u + 1)`, and every function would carry the lift. Two levels avoid it, and the theorems of Mathlib are stated for all `v` and `u`. @fig:ctml-universes draws three cases: a small category, a large category, and a category whose morphisms live higher than its objects.
 
@@ -51,7 +51,7 @@ example : LargeCategory (Type u) := inferInstance
 example (X Y : Type u) (f : X → Y) : X ⟶ Y := ↾f
 ```
 
-The tactic `inferInstance` finds the instance, and the two lines say the same thing. At the pin of the book, a morphism `X ⟶ Y` of types is not the function type `X → Y` itself. It is a structure `TypeCat.Hom` with a function inside. The notation `↾f`, typed `\upr`, turns a function `f : X → Y` into a morphism, and a morphism `f : X ⟶ Y` still applies to `x : X` as `f x`. The bijection between the two types is `TypeCat.homEquiv : (X ⟶ Y) ≃ (X → Y)`. This wrapper makes `Type u` behave like the bundled categories of @sec:ctml-bundled.
+The term `inferInstance` asks Lean to find the instance, as the tactic `infer_instance` does, and the two lines say the same thing. At the pin of the book, a morphism `X ⟶ Y` of types is not the function type `X → Y` itself. It is a structure `TypeCat.Hom` around `TypeCat.Fun`, a one-field structure that holds the function. The notation `↾f`, typed `\upr`, turns a function `f : X → Y` into a morphism, and a morphism `f : X ⟶ Y` still applies to `x : X` as `f x`. The bijection between the two types is `TypeCat.homEquiv : (X ⟶ Y) ≃ (X → Y)`. This wrapper makes `Type u` behave like the bundled categories of @sec:ctml-bundled.
 
 ## Preorders, monoids and opposites
 
@@ -86,7 +86,7 @@ example (C : Type u) [Category.{v} C] (X : C) : unop (op X) = X := rfl
 example (C : Type u) [Category.{v} C] {X Y : C} (f : X ⟶ Y) : op Y ⟶ op X := f.op
 ```
 
-The proof `rfl` means that both sides are equal by definition. The opposite of the opposite is a third copy: `op (op X)` is an object of `Cᵒᵖᵒᵖ`, not of `C`. The functor `opOp C : C ⥤ Cᵒᵖᵒᵖ` and the equivalence `opOpEquivalence C` relate the two categories.
+The proof `rfl` means that both sides are equal by definition. The opposite of the opposite is a copy of a copy: `op (op X)` is an object of `Cᵒᵖᵒᵖ`, not of `C`. The functor `opOp C : C ⥤ Cᵒᵖᵒᵖ` and the equivalence `opOpEquivalence C` relate the two categories.
 
 ::: check chk:ctml-categories
 1. In which universes do the objects and the morphisms of `Category.{2, 3} C` live?

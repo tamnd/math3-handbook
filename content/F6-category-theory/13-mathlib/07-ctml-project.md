@@ -18,7 +18,7 @@ An element of `Fin n` is a number with a proof that it is less than $n$, and the
 A functor between preorders sends each morphism `i ⟶ j` to a morphism `f i ⟶ f j`, so it needs `f i ≤ f j` whenever `i ≤ j`. The two axioms of a functor are equations between morphisms of a preorder, and these hold by @prop:ctml-preorder-thin.
 
 ::: proposition prop:ctml-functor-monotone (Monotone maps are functors)
-Let `α` and `β` be preorders, and let `f : α → β` be monotone. Then `Monotone.functor h : α ⥤ β`, for a proof `h` that `f` is monotone, is a functor with `obj = f` that sends the morphism `i ⟶ j` to the morphism `f i ⟶ f j`.
+Let `α` and `β` be preorders, and let `f : α → β` be monotone. Let `h` be a proof that `f` is monotone. Then `Monotone.functor h : α ⥤ β` is a functor with `obj = f` that sends the morphism `i ⟶ j` to the morphism `f i ⟶ f j`.
 :::
 
 ::: proof
@@ -41,7 +41,7 @@ Let `α` and `β` be preorders, and let `gc : GaloisConnection l u`. Then `gc.ad
 :::
 
 ::: proof
-By @prop:ctml-preorder-thin, the type `l a ⟶ b` has one element when `l a ≤ b` and none otherwise, and the type `a ⟶ u b` has one element when `a ≤ u b` and none otherwise. By the Galois connection, the two conditions are equivalent, so there is a bijection between the two types. The naturality equations of `Adjunction.mkOfHomEquiv` compare two morphisms of a preorder with the same source and target, so they hold. Mathlib builds `gc.adjunction` this way.
+By @prop:ctml-preorder-thin, the type `l a ⟶ b` has one element when `l a ≤ b` and none otherwise. The type `a ⟶ u b` has one element when `a ≤ u b` and none otherwise. By the Galois connection, the two conditions are equivalent, so there is a bijection between the two types. The naturality equations of `Adjunction.mkOfHomEquiv` compare two morphisms of a preorder with the same source and target, so they hold. Mathlib builds `gc.adjunction` this way.
 :::
 
 For `dbl` and `half` the Galois connection says that $2i \le j$ exactly when $i \le \lfloor j/2 \rfloor$. The tactic `omega` proves it once the definitions are unfolded.
@@ -51,9 +51,9 @@ theorem gc : GaloisConnection dbl half := by
   simp only [dbl, half, Fin.le_iff_val_le_val]
   omega
 
-noncomputable def adjDH : gc.monotone_l.functor ⊣ gc.monotone_u.functor := gc.adjunction
+def adjDH : gc.monotone_l.functor ⊣ gc.monotone_u.functor := gc.adjunction
 ```
-The lemma `Fin.le_iff_val_le_val` turns `i ≤ j` in `Fin n` into the same inequality of natural numbers. Mathlib marks the definition `gc.adjunction` as noncomputable, so `adjDH` carries the mark too. Two more Galois connections of Mathlib give adjunctions in the same way. The first is `Int.gc_coe_floor`: for a rational number $x$ and an integer $n$, $n \le x$ exactly when $n \le \lfloor x \rfloor$. The second is `Set.image_preimage`: for a map $f$, the image $f(A)$ lies in $B$ exactly when $A$ lies in $f^{-1}(B)$.
+The lemma `Fin.le_iff_val_le_val` turns `i ≤ j` in `Fin n` into the same inequality of natural numbers. Two more Galois connections of Mathlib give adjunctions in the same way. The first is `Int.gc_coe_floor`: for a rational number $x$ and an integer $n$, $n \le x$ exactly when $n \le \lfloor x \rfloor$. The second is `Set.image_preimage`: for a map $f$, the image $f(A)$ lies in $B$ exactly when $A$ lies in $f^{-1}(B)$.
 
 ## The triangle identities
 

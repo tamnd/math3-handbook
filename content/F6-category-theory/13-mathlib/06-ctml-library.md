@@ -37,13 +37,13 @@ The names of Chapters 8 to 12 are in these folders.
 
 ## Finding a name
 
-The command `#check` prints the type of a name. With `@` before the name, it also shows the implicit arguments.
+The command `#check` prints the type of a name, with its implicit arguments. With `@` before the name, it prints the statement as one ∀-formula, with fresh universe names `u_1` and `u_2`.
 
 ```lean
 #check @Category.assoc
 ```
 
-Lean answers with the statement of the axiom: for objects `W X Y Z` and morphisms `f`, `g` and `h`, the equation `(f ≫ g) ≫ h = f ≫ g ≫ h`. The tactic `exact?` searches the library for a term that closes the goal and prints it. For the goal `m ≤ n` with a morphism `f : m ⟶ n` of the preorder ℕ in context, it finds the proof `leOfHom f` of @prop:ctml-preorder-thin.
+Lean answers with the statement of the axiom: for objects `W X Y Z` and morphisms `f`, `g` and `h`, the equation `(f ≫ g) ≫ h = f ≫ g ≫ h`. The tactic `exact?` searches the library for a term that closes the goal and prints it. Take the goal `m ≤ n` with a morphism `f : m ⟶ n` of the preorder ℕ in context. Then it finds a proof such as `leOfHom f` of @prop:ctml-preorder-thin, and it may print the alias `f.le`.
 
 The names follow rules, so they can often be guessed. A theorem is named after its statement, in lower case with underscores: `Functor.map_comp` says that `map` preserves `comp`, and `limit.hom_ext` is the extensionality of morphisms into `limit F`. A structure or class has a name in upper case, such as `IsLimit` or `HasLimit`. A name ending in `_assoc` comes from `@[reassoc]`. A name with `Iso` is about an isomorphism `X ≅ Y`, the structure of Mathlib for @def:cat-isomorphism.
 

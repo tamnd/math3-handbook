@@ -28,7 +28,7 @@ Define the functor `ℕ ⥤ ℕ` with `obj n := 2 * n` directly, with the fields
 :::
 
 ::: exercise exr:ctml-iso-epi {level=2}
-Prove in Lean that an isomorphism is an epimorphism. In Mathlib, `Epi f` is a class with the field `left_cancellation : ∀ g h, f ≫ g = f ≫ h → g = h`, and `inv f` is the inverse of `f` when there is an instance `[IsIso f]`.
+Prove in Lean that an isomorphism is an epimorphism. In Mathlib, `Epi f` is a class with the field `left_cancellation : ∀ g h, f ≫ g = f ≫ h → g = h`. The term `inv f` is the inverse of `f` when there is an instance `[IsIso f]`.
 
 ```lean
 example {C : Type*} [Category C] {X Y : C} (f : X ⟶ Y) [IsIso f] : Epi f := by
@@ -41,7 +41,7 @@ Let `constNat f J` be the natural transformation of @sec:ctml-automation between
 :::
 
 ::: exercise exr:ctml-map-comp {level=2}
-Prove that a composite functor preserves composites, that is, `(F ⋙ G).map (f ≫ g) = (F ⋙ G).map f ≫ (F ⋙ G).map g`, with `simp only` and the two lemmas `Functor.comp_map` and `Functor.map_comp` only. Write the same proof in the book's notation.
+Prove that a composite functor preserves composites, that is, `(F ⋙ G).map (f ≫ g) = (F ⋙ G).map f ≫ (F ⋙ G).map g`. Use `simp only` with the two lemmas `Functor.comp_map` and `Functor.map_comp` only. Write the same proof in the book's notation.
 :::
 
 ::: exercise exr:ctml-reassoc-read {level=2}
@@ -49,7 +49,7 @@ The command `#check @NatTrans.naturality_assoc` prints the statement `F.map f �
 :::
 
 ::: exercise exr:ctml-floor {level=3}
-Prove @thm:ctml-galois-adjunction for the inclusion $\mathbb{Z} \to \mathbb{Q}$ and the floor $\mathbb{Q} \to \mathbb{Z}$: show that $n \le x$ exactly when $n \le \lfloor x \rfloor$, for $n \in \mathbb{Z}$ and $x \in \mathbb{Q}$. Describe the unit and the counit of the adjunction `Int.gc_coe_floor.adjunction`, and say which of them is an isomorphism. Is the floor also a left adjoint of the inclusion?
+Prove @thm:ctml-galois-adjunction for the inclusion $\mathbb{Z} \to \mathbb{Q}$ and the floor $\mathbb{Q} \to \mathbb{Z}$: show that $n \le x$ exactly when $n \le \lfloor x \rfloor$, for $n \in \mathbb{Z}$ and $x \in \mathbb{Q}$. Describe the unit and the counit of the adjunction `(Int.gc_coe_floor (α := ℚ)).adjunction`, and say which of them is an isomorphism. Is the floor also a left adjoint of the inclusion?
 :::
 
 ::: exercise exr:ctml-product-types {level=3}

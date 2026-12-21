@@ -36,7 +36,7 @@ title: Solutions
 
 ::: answer chk:ctml-library
 1. In the folder `Monad`, with $12$ files.
-2. For categories `C` and `D`, a functor `F : C ⥤ D` and morphisms `f : X ⟶ Y` and `g : Y ⟶ Z` of `C`, it prints the equation `F.map (f ≫ g) = F.map f ≫ F.map g`.
+2. It prints the equation `F.map (f ≫ g) = F.map f ≫ F.map g`. Here `F : C ⥤ D` is a functor, and `f : X ⟶ Y` and `g : Y ⟶ Z` are morphisms of `C`.
 3. As the type `X ⟶ Y` for `X Y : GrpCat`. Its terms are structures of type `GrpCat.Hom X Y` that wrap one homomorphism `X →* Y`.
 :::
 
@@ -68,7 +68,7 @@ The object is the carrier of `G`, a type with $4$ elements, and the morphism is 
 ```lean
 def double2 : ℕ ⥤ ℕ where
   obj n := 2 * n
-  map f := homOfLE (by have := leOfHom f; omega)
+  map {m n} f := homOfLE (show 2 * m ≤ 2 * n by have := leOfHom f; omega)
 ```
 For `f : m ⟶ n`, `leOfHom f` proves `m ≤ n`, the tactic `omega` proves `2 * m ≤ 2 * n`, and `homOfLE` turns it into a morphism. The fields `map_id` and `map_comp` are equations between morphisms of the preorder ℕ with the same source and target. These are equal by @prop:ctml-preorder-thin, and `cat_disch` proves it.
 :::
@@ -96,11 +96,11 @@ In the book's notation: $(G \circ F)(g \circ f) = G(F(g \circ f)) = G(F(g) \circ
 :::
 
 ::: solution exr:ctml-reassoc-read
-Compose both sides of `F.map f ≫ α.app Y = α.app X ≫ G.map f` with `h` on the right, and move the brackets to the right by `Category.assoc`. A term in `simp` normal form contains `F.map f ≫ (α.app Y ≫ h)`, in which `F.map f ≫ α.app Y` is not a subterm, so the plain square does not match and the `_assoc` form does. On $W$: the path $f, g, l$ sends $0, 1, 2, 3$ through $0, 1, 0, 1$ and $0, 2, 0, 2$ to $0, 1, 0, 1$. The path $h, k, l$ sends them through $0, 3, 6, 9$ and $0, 2, 0, 2$ to $0, 1, 0, 1$.
+Compose both sides of `F.map f ≫ α.app Y = α.app X ≫ G.map f` with `h` on the right, and move the brackets to the right by `Category.assoc`. A term in `simp` normal form contains `F.map f ≫ (α.app Y ≫ h)`, in which `F.map f ≫ α.app Y` is not a subterm. So the plain square does not match, and the `_assoc` form does. On $W$: the path $f, g, l$ sends $0, 1, 2, 3$ through $0, 1, 0, 1$ and $0, 2, 0, 2$ to $0, 1, 0, 1$. The path $h, k, l$ sends them through $0, 3, 6, 9$ and $0, 2, 0, 2$ to $0, 1, 0, 1$.
 :::
 
 ::: solution exr:ctml-floor
-The floor $\lfloor x \rfloor$ is the largest integer at most $x$. If $n \le \lfloor x \rfloor$, then $n \le \lfloor x \rfloor \le x$. If $n \le x$, then $n$ is an integer at most $x$, so $n \le \lfloor x \rfloor$. In Mathlib this is `Int.gc_coe_floor`. The unit at $n$ is $n \le \lfloor n \rfloor = n$, an identity, so it is an isomorphism. The counit at $x$ is $\lfloor x \rfloor \le x$, an isomorphism exactly when $x$ is an integer. The floor is not a left adjoint of the inclusion: $\lfloor 1/2 \rfloor \le 0$ while $1/2 \not\le 0$. The ceiling is.
+The floor $\lfloor x \rfloor$ is the largest integer at most $x$. If $n \le \lfloor x \rfloor$, then $n \le \lfloor x \rfloor \le x$. If $n \le x$, then $n$ is an integer at most $x$, so $n \le \lfloor x \rfloor$. In Mathlib this is `Int.gc_coe_floor`, and the adjunction is `(Int.gc_coe_floor (α := ℚ)).adjunction`. The unit at $n$ is $n \le \lfloor n \rfloor = n$, an identity, so it is an isomorphism. The counit at $x$ is $\lfloor x \rfloor \le x$, an isomorphism exactly when $x$ is an integer. The floor is not a left adjoint of the inclusion: $\lfloor 1/2 \rfloor \le 0$ while $1/2 \not\le 0$. The ceiling is.
 :::
 
 ::: solution exr:ctml-product-types
@@ -123,7 +123,7 @@ The isomorphism is `IsTerminal.uniqueUpToIso h h' : T ≅ T'`. If `e e' : T ≅ 
 :::
 
 ::: solution exr:ctml-yoneda
-For `F = yoneda.obj X'`, the theorem gives `(yoneda.obj X ⟶ yoneda.obj X') ≃ (X ⟶ X')`, and the map is `η ↦ η.app (op X) (𝟙 X)`, with `𝟙 X : unop (op X) ⟶ X`. For `Fin 3` with `X = 1` and `X' = 2`, the right side `1 ⟶ 2` has one element. On the left, a natural transformation has one component at each `op W`, a map from `W ⟶ 1` to `W ⟶ 2`. For `W ≤ 1` both types have one element, and for `W = 2` the first is empty, so there is exactly one transformation. Both sides have one element.
+For `F = yoneda.obj X'`, the theorem gives `(yoneda.obj X ⟶ yoneda.obj X') ≃ (X ⟶ X')`. The map is `η ↦ η.app (op X) (𝟙 X)`, with `𝟙 X : unop (op X) ⟶ X`. For `Fin 3` with `X = 1` and `X' = 2`, the right side `1 ⟶ 2` has one element. On the left, a natural transformation has one component at each `op W`, a map from `W ⟶ 1` to `W ⟶ 2`. For `W ≤ 1` both types have one element, and for `W = 2` the first is empty, so there is exactly one transformation. Both sides have one element.
 :::
 
 ::: solution exr:ctml-design
@@ -139,11 +139,11 @@ At the pin of the book the script prints $42$ files at the top of `Limits` and $
 :::
 
 ::: solution exr:ctml-lean
-The proof of monotonicity takes $m \le n$ to $2m \le 2n$. The tactic `dsimp only` applies the function `fun n => 2 * n` to its arguments, and `omega` proves the inequality.
+The proof of monotonicity takes $m \le n$ to $2m \le 2n$. The `show` states the goal with the function `fun n => 2 * n` applied to its arguments, and `omega` proves the inequality.
 
 ```lean
 def double : ℕ ⥤ ℕ :=
-  Monotone.functor (f := fun n : ℕ => 2 * n) (fun _ _ h => by dsimp only; omega)
+  Monotone.functor (f := fun n : ℕ => 2 * n) (fun a b h => show 2 * a ≤ 2 * b by omega)
 
 example : double.obj 3 = 6 := rfl
 ```
