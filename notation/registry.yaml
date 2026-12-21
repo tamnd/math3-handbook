@@ -627,6 +627,8 @@ symbols:
         meaning: the basis element diag(1, -1) of sl(2, R), and a homotopy H(t, u) of loops
       - scope: G5/04-covering-spaces
         meaning: the subgroup p_* pi_1 of a covering space, the image of its fundamental group
+      - meaning: the upper half-plane Im z > 0
+        scope: G6
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -1711,6 +1713,8 @@ symbols:
         meaning: the Euler characteristic of a finite chain complex or Delta complex, the alternating sum of the ranks c_n
       - scope: G5/08-cellular-homology
         meaning: the Euler characteristic of a finite CW complex, the alternating sum of the numbers c_n of its n-cells
+      - meaning: the Euler characteristic of a compact Riemann surface X
+        scope: G6
   - latex: "\\chi'(.)"
     meaning: the chromatic index of a graph G, the least k for which G has a proper edge coloring with k colors
     concept: chromatic-index
@@ -3007,6 +3011,8 @@ symbols:
     local:
       - scope: A5
         meaning: the group of K-automorphisms of a field extension L/K, as Aut(L/K)
+      - meaning: the group of the automorphisms of a Riemann surface X, as Aut(X)
+        scope: G6
   - latex: 'c_g'
     meaning: conjugation by g, the map x to g x g^(-1)
     concept: conjugate-element
@@ -3325,6 +3331,8 @@ symbols:
     local:
       - meaning: the girth of the graph G, the length of a shortest cycle
         scope: D3
+      - meaning: the genus of a compact Riemann surface X
+        scope: G6
   # T1 Elementary Number Theory, Chapter 7
   - latex: 'x_k'
     meaning: the k-th complete quotient of x, with x = [a_0; ..., a_{k-1}, x_k]
@@ -4762,6 +4770,9 @@ symbols:
     meaning: the Poincaré disc, the open unit disc |z| < 1 with the hyperbolic distance
     concept: poincare-disc
     volume: G2
+    local:
+      - meaning: the unit disc |z| < 1
+        scope: G6
   - latex: '\mathbb{U}'
     meaning: the upper half-plane Im z > 0 with the hyperbolic distance
     concept: half-plane-model
@@ -7677,6 +7688,19 @@ symbols:
     meaning: the open star St v of a vertex v of a simplicial complex, the points whose coordinate x_v is positive
     concept: open-star
     volume: G5
+  # G6 Riemann Surfaces, Chapter 1
+  - latex: '\mathbb{P}^1'
+    meaning: the Riemann sphere, C with the point infinity, with the charts z and 1/z
+    concept: riemann-sphere
+    volume: G6
+  - latex: '\mathbb{P}^2'
+    meaning: the complex projective plane, the lines through 0 in C^3, with homogeneous coordinates
+    concept: complex-projective-space
+    volume: G6
+  - latex: '\operatorname{ord}_{.} .'
+    meaning: the order of a meromorphic function f at a point p, as ord_p f
+    concept: meromorphic-function-surface
+    volume: G6
   # C5 Data Analysis, Chapter 9
   - latex: '\operatorname{RatioCut}(.)'
     meaning: the ratio cut of a partition of the vertices, the sum of w(A_j, complement of A_j) / |A_j|
