@@ -25,12 +25,12 @@ Let `α` and `β` be preorders, and let `f : α → β` be monotone. Let `h` be 
 The morphism `i ⟶ j` gives `i ≤ j` by `leOfHom`, so `h` gives `f i ≤ f j`, and `homOfLE` gives the morphism `f i ⟶ f j`. The axioms `map_id` and `map_comp` compare two morphisms `f i ⟶ f k`, and any two of these are equal.
 :::
 
-The successor on ℕ is an instance. The lemma `Nat.succ_le_succ` takes $m \le n$ to $m + 1 \le n + 1$, so it proves monotonicity.
+The successor on $\mathbb{N}$ is an example. The lemma `Nat.succ_le_succ` takes $m \le n$ to $m + 1 \le n + 1$, so it proves monotonicity.
 ```lean
 def succF : ℕ ⥤ ℕ := Monotone.functor (f := Nat.succ) (fun _ _ h => Nat.succ_le_succ h)
 example : succF.obj 3 = 4 := rfl
 ```
-The maps `dbl` and `half` are monotone too, so they give functors `Fin 4 ⥤ Fin 8` and `Fin 8 ⥤ Fin 4`. A third instance is the floor $\mathbb{Q} \to \mathbb{Z}$, which is monotone.
+The maps `dbl` and `half` are monotone too, so they give functors `Fin 4 ⥤ Fin 8` and `Fin 8 ⥤ Fin 4`. A third example is the floor $\mathbb{Q} \to \mathbb{Z}$, which is monotone.
 
 ## Galois connections are adjunctions
 

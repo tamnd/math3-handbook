@@ -1,7 +1,7 @@
 ---
 title: "Tiêu chuẩn nâng"
 source: content/G5-algebraic-topology/04-covering-spaces/03-covr-criterion.md
-source_hash: "e9b90cbc"
+source_hash: "9ebee2fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một đường luôn nâng được, nhưng ánh xạ đồng nhất của $S^1
 
 ## Tiêu chuẩn
 
-Nhắc lại từ G1 rằng một không gian là liên thông đường địa phương khi mỗi lân cận của mỗi điểm chứa một lân cận mở liên thông đường của điểm đó (@def:tcon-locally-path-connected). Các đa tạp và các đồ thị có tính chất này. Một không gian phủ của một không gian liên thông đường địa phương thì liên thông đường địa phương, vì mỗi lá đồng phôi với một tập con mở của không gian đáy.
+Nhắc lại từ G1 rằng một không gian là liên thông đường địa phương khi mỗi lân cận của mỗi điểm chứa một lân cận mở liên thông đường của điểm đó (@def:tcon-locally-path-connected). Một không gian phủ của một không gian liên thông đường địa phương thì liên thông đường địa phương, vì mỗi lá đồng phôi với một tập con mở của không gian đáy.
 
 ::: theorem thm:covr-lifting-criterion (Tiêu chuẩn nâng)
 Cho $p \colon (\tilde{X}, \tilde{x}_0) \to (X, x_0)$ là một ánh xạ phủ, và cho $f \colon (Y, y_0) \to (X, x_0)$ là một ánh xạ với $Y$ liên thông đường và liên thông đường địa phương. Một phép nâng $\tilde{f} \colon (Y, y_0) \to (\tilde{X}, \tilde{x}_0)$ của $f$ tồn tại khi và chỉ khi
@@ -48,7 +48,7 @@ Cho $f \colon S^1 \to S^1$ là một ánh xạ với $f(1) = 1$ và bậc $d$, v
 Ánh xạ $\exp \colon \mathbb{C} \to \mathbb{C} \setminus \{ 0 \}$ là một ánh xạ phủ. Qua $\mathbb{C} \setminus \{ 0 \} \cong (0, \infty) \times S^1$, nó là tích của phép đồng phôi $x \mapsto e^x$ và phủ $y \mapsto e^{i y}$. Cho $\Omega \subseteq \mathbb{C} \setminus \{ 0 \}$ là một tập mở đơn liên và cho $z_0 \in \Omega$. Theo @cor:covr-simply-connected-lift, phép nhúng của $\Omega$ có một phép nâng $L \colon \Omega \to \mathbb{C}$ với $L(z_0)$ là một logarit bất kỳ đã chọn của $z_0$. Khi đó $e^{L(z)} = z$ trên $\Omega$, nên $L$ là một hàm logarit liên tục trên $\Omega$.
 :::
 
-Ứng dụng thứ ba dùng sự kiện $\pi_1(\mathbb{R}P^2)$ có cấp $2$, theo @prop:svk-surfaces. Mục 4.4 chứng minh lại điều này bằng phủ $S^2 \to \mathbb{R}P^2$, và với mọi $n \ge 2$.
+Ứng dụng thứ ba dùng sự kiện $\pi_1(\mathbb{R}P^2)$ có cấp $2$, theo @prop:svk-surfaces.
 
 ::: proposition prop:covr-rp2-circle (Các ánh xạ từ mặt phẳng xạ ảnh vào đường tròn)
 Mỗi ánh xạ $f \colon \mathbb{R}P^2 \to S^1$ đều đồng luân không.

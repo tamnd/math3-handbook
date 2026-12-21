@@ -6,7 +6,7 @@ A path always lifts, but the identity of $S^1$ has no lift to $\mathbb{R}$, sinc
 
 ## The criterion
 
-Recall from G1 that a space is locally path-connected when each neighbourhood of each point holds a path-connected open neighbourhood of the point (@def:tcon-locally-path-connected). Manifolds and graphs have this property. A covering space of a locally path-connected space is locally path-connected, since each sheet is homeomorphic to an open subset of the base.
+Recall from G1 that a space is locally path-connected when each neighbourhood of each point holds a path-connected open neighbourhood of the point (@def:tcon-locally-path-connected). A covering space of a locally path-connected space is locally path-connected, since each sheet is homeomorphic to an open subset of the base.
 
 ::: theorem thm:covr-lifting-criterion (Lifting criterion)
 Let $p \colon (\tilde{X}, \tilde{x}_0) \to (X, x_0)$ be a covering map, and let $f \colon (Y, y_0) \to (X, x_0)$ be a map with $Y$ path-connected and locally path-connected. A lift $\tilde{f} \colon (Y, y_0) \to (\tilde{X}, \tilde{x}_0)$ of $f$ exists if and only if
@@ -44,7 +44,7 @@ Let $f \colon S^1 \to S^1$ be a map with $f(1) = 1$ and degree $d$, and let $n \
 The map $\exp \colon \mathbb{C} \to \mathbb{C} \setminus \{ 0 \}$ is a covering map. Under $\mathbb{C} \setminus \{ 0 \} \cong (0, \infty) \times S^1$ it is the product of the homeomorphism $x \mapsto e^x$ and the covering $y \mapsto e^{i y}$. Let $\Omega \subseteq \mathbb{C} \setminus \{ 0 \}$ be a simply connected open set and let $z_0 \in \Omega$. By @cor:covr-simply-connected-lift, the inclusion of $\Omega$ has a lift $L \colon \Omega \to \mathbb{C}$ with $L(z_0)$ any chosen logarithm of $z_0$. Then $e^{L(z)} = z$ on $\Omega$, so $L$ is a continuous logarithm on $\Omega$.
 :::
 
-The third application uses that $\pi_1(\mathbb{R}P^2)$ has order $2$, by @prop:svk-surfaces. Section 4.4 proves this again with the covering $S^2 \to \mathbb{R}P^2$, and for all $n \ge 2$.
+The third application uses that $\pi_1(\mathbb{R}P^2)$ has order $2$, by @prop:svk-surfaces.
 
 ::: proposition prop:covr-rp2-circle (Maps of the projective plane to the circle)
 Each map $f \colon \mathbb{R}P^2 \to S^1$ is nullhomotopic.
