@@ -258,7 +258,7 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Planned figures, exercise
 - Algorithms: `examples/N1/bisection/`: bisection on exact rationals (`math/big.Rat`) for √2, with the interval printed at each step (`alg:bisection-sqrt`).
 - Lean: module `Math3/N1/Ch01Reals.lean`. D7 applies to the axioms: the book states the complete ordered field axioms as a structure `Math3.N1.CompleteOrderedFieldAxioms` and proves that `ℝ` of Mathlib satisfies them; the uniqueness of `prop:complete-ordered-field-unique` maps to `ConditionallyCompleteLinearOrderedField.inducedOrderRingIso`. Mathlib's ℝ is built from Cauchy sequences (`Real.mk`, `CauSeq.Completion.Cauchy`), and 1.8 says so. Mathlib names: `abs_sub_abs_le_abs_sub`, `abs_add_le`, `Real.exists_isLUB`, `Real.isLUB_sSup`, `Real.sSup_le`, `csSup_le`, `le_csSup`, `exists_lt_of_lt_csSup`, `Archimedean`, `Real.instArchimedean`, `exists_nat_gt`, `exists_floor`, `Int.floor_le`, `Int.lt_floor_add_one`, `exists_rat_btwn`, `Real.sqrt`, `Real.sq_sqrt`, `Cardinal.not_countable_real`, `Cardinal.mk_real`.
 
-**N1.C2 Sequences and limits.** 30 pages.
+**N1.C2 Sequences and limits.** 29 pages.
 
 - Sections:
   - 2.1 Sequences of real numbers.
@@ -404,7 +404,7 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Planned figures, exercise
 - Exercises: ★ integrals by antiderivatives. ★★ the derivative of ∫ from x to x² of f; a function with an antiderivative that is not Riemann integrable is ruled out for continuous f. ★★★ the Riemann-Lebesgue lemma for step functions and then for continuous functions; Young's inequality from areas. ★★★★ Volterra's function: a function with a bounded derivative whose derivative is not Riemann integrable (Volterra, 1881). (Lean) the second form for a polynomial with `intervalIntegral.integral_eq_sub_of_hasDerivAt`.
 - Lean: module `Math3/N1/Ch11FundamentalTheorem.lean`. Mathlib names: `intervalIntegral.integral_hasDerivAt_right` (first form), `intervalIntegral.integral_eq_sub_of_hasDerivAt` (second form), `intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le`, `intervalIntegral.integral_mul_deriv_eq_deriv_mul` (parts), `intervalIntegral.integral_comp_mul_deriv` (substitution), `integral_one_div`.
 
-**N1.C12 Techniques and improper integrals.** 30 pages.
+**N1.C12 Techniques and improper integrals.** 31 pages.
 
 - Sections:
   - 12.1 A table of antiderivatives, with each entry proved.
@@ -499,6 +499,8 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Planned figures, exercise
 - Exercises: ★ solve separable and linear equations. ★★ Newton's law of cooling; the half life of a decay. ★★★ Grönwall's inequality and the uniqueness it gives; Euler's method has error O(h) for Lipschitz right sides. ★★★★ Peano's existence theorem for a continuous right side (Peano, 1890). (Compute) Euler's and Heun's methods with the error against h. (Lean) the uniqueness for y' = ky from `ODE_solution_unique`.
 - Algorithms: `examples/N1/euler/`: Euler's method and Heun's method (`alg:euler-method`, `alg:heun-method`).
 - Lean: module `Math3/N1/Ch17ODE.lean`. Mathlib names: `IsPicardLindelof`, `IsPicardLindelof.exists_eq_forall_mem_Icc_hasDerivWithinAt`, `IsPicardLindelof.exists_eq_forall_mem_Icc_hasDerivWithinAt₀`, `ODE_solution_unique`, `ODE_solution_unique_of_mem_Icc`, `ODE_solution_unique_of_mem_Icc_right`, `gronwallBound`, `norm_le_gronwallBound_of_norm_deriv_right_le`, `LipschitzWith`. `prop:euler-method-error` is proved in `Math3.N1` (own); Mathlib has no numerical ODE solver.
+
+Budget change (2026-12-21, tamnd/math3-handbook#2507). Planned figures, exercises and proofs exceed the first estimate; trims done in tamnd/math3-handbook#2651. After the trim Chapter 12 takes about 32.9 bare pages, and the rest is definitions, proofs, worked examples, figures and code. Its budget goes from 30 to 31 pages, so that it is within 8 percent, and Chapter 2 (22.6 bare pages) goes from 30 to 29. The sum of the chapter budgets stays 470.
 
 ## 4. N2 Multivariable Calculus
 
