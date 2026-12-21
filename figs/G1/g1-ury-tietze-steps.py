@@ -51,7 +51,7 @@ ALT = ("Three panels with the same axes. In each, a thick curve on two intervals
 @figure("g1-ury-tietze-steps", size=(FULL, 1.55), panels=3, alt=ALT)
 def steps(a, b, c):
     for k, (cv, s) in enumerate(zip((a, b, c), PARTS)):
-        cv.axes(-0.5, 4.5, -1.15, 1.15, xlabel="x", ylabel="", xticks=(1, 2, 3, 4), yticks=(-1, 1))
+        cv.axes(-0.5, 4.5, -1.15, 1.15, xlabel="x", ylabel="", xticks=(1, 2, 3, 4), yticks=(-1, 1), halo=True)
         for lo, hi in ((0, 2001), (2001, 4001)):
             cv.curve(list(zip(XA[lo:hi], F[lo:hi])), color="ink", width=1.6)
         cv.curve(list(zip(XS, s)), color="accent", width=0.8)

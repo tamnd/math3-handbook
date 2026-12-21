@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180pt" height="149.24pt" viewBox="0 0 180 149.24">
 <!-- figure g2-rpp-fano from figs/G2/g2-rpp-fano.py, function fano; fig:rpp-fano -->
-<metadata id="m3-figure">{"name": "g2-rpp-fano", "source": "figs/G2/g2-rpp-fano.py", "function": "fano", "labels": ["fig:rpp-fano"], "sha256": "f55150f55d599651a3112652054290b523efce046cfeabbfa1219f7948cb7e99", "alt": "The Fano plane drawn as a triangle with its three medians and its inscribed circle. Each of the seven points carries a string of three binary digits: the corners 100, 010 and 001, the midpoints 011, 101 and 110, and the centre 111."}</metadata>
+<metadata id="m3-figure">{"name": "g2-rpp-fano", "source": "figs/G2/g2-rpp-fano.py", "function": "fano", "labels": ["fig:rpp-fano"], "sha256": "ecee4596622c6efc3d74b8ff0da6db37c25705ced03016e863cf88786c24a1f8", "alt": "The Fano plane drawn as a triangle with its three medians and its inscribed circle. Each of the seven points carries a string of three binary digits: the corners 100, 010 and 001, the midpoints 011, 101 and 110, and the centre 111."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -61,6 +61,7 @@
 <use xlink:href="#glyph-0-0" x="87.927" y="144.927"/>
 <use xlink:href="#glyph-0-1" x="92.076" y="144.927"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 107.9 90.13 L 94.46 90.13 C 93.91 90.13 93.47 90.57 93.47 91.12 L 93.47 97.55 C 93.47 98.1 93.91 98.55 94.46 98.55 L 107.9 98.55 C 108.45 98.55 108.89 98.1 108.89 97.55 L 108.89 91.12 C 108.89 90.57 108.45 90.13 107.9 90.13 Z M 107.9 90.13 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="94.958" y="97.042"/>
 <use xlink:href="#glyph-0-0" x="99.106" y="97.042"/>

@@ -62,4 +62,4 @@ def euler(c):
     c.segment3(C, X, color="muted", width=0.4)
     c.segment3(C, AX, color="muted", width=0.4)
     c.point(X, "x", pos="below")
-    c.point(AX, "Ax", pos="right")
+    c.point(AX, "Ax", pos="right", halo=True)

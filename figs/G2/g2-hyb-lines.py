@@ -47,5 +47,5 @@ def lines(c):
     c.polygon3([-1.7 * U, 1.7 * U, h * dirp + 1.7 * U, h * dirp - 1.7 * U], fill="accent", k=0.25, opacity=0.5)
     c.curve(LINE, color="accent", width=1.4)
     c.arrow3((0, 0, 0), M, color="ink", label=r"m", pos="below")
-    c.point(P, r"p", pos="right")
+    c.point(P, r"p", pos="right", halo=True)
     c.point((0, 0, 0), "0", pos="below left")

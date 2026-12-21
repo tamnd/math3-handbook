@@ -48,7 +48,7 @@ def reflective(a, b):
     a.angle(PE, F2, PE - TE, r=12)
     a.angle(PE, PE + TE, F1, r=12)
     a.point(F1, "F_1", pos="below")
-    a.point(F2, "F_2", pos="below")
+    a.point(F2, "F_2", pos="below", halo=True)
     a.point(PE, "P", pos="above")
     a.caption = "ellipse"
     b.view(*PBOX)

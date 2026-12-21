@@ -76,7 +76,7 @@ def flat(c, e):
     c.region(t0)
     c.polygon(t0, color="accent", width=1.0)
     c.polygon([chart(F[e] @ p) for p in T0[e]], color="accent", width=1.0)
-    c.point(t0[0], "o", pos="below left")
+    c.point(t0[0], "o", pos="below right")
     c.point(chart(F[e] @ E3), "f(o)", pos="below" if e == -1 else "below left")
 
 

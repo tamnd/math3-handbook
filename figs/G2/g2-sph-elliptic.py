@@ -63,4 +63,4 @@ def elliptic(a, b):
     P = np.array([math.cos(math.radians(235)), math.sin(math.radians(235))])
     b.segment(P, -P, color="muted", width=0.6, dash="dotted")
     b.point(P, "P", pos="left")
-    b.point(-P, "P'", pos="right")
+    b.point(-P, "P'", pos="right", halo=True)

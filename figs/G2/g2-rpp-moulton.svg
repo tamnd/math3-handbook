@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.41pt" height="182.46pt" viewBox="0 0 327.41 182.46">
 <!-- figure g2-rpp-moulton from figs/G2/g2-rpp-moulton.py, function moulton; fig:rpp-moulton -->
-<metadata id="m3-figure">{"name": "g2-rpp-moulton", "source": "figs/G2/g2-rpp-moulton.py", "function": "moulton", "labels": ["fig:rpp-moulton"], "sha256": "f59f7ade1359c7cf196ac5864b148f2c599e796b3502d950fbc63aa5675308fc", "alt": "The x axis is drawn faint. Two triangles, ABC and A'B'C', are in perspective from a point O below the axis. Some of their sides cross the axis with negative slope and bend there, steeper above the axis. Corresponding sides meet at P, Q and R. The Moulton line through P and Q, drawn dashed, misses R."}</metadata>
+<metadata id="m3-figure">{"name": "g2-rpp-moulton", "source": "figs/G2/g2-rpp-moulton.py", "function": "moulton", "labels": ["fig:rpp-moulton"], "sha256": "3029b6f935ee594cfcb4b274c69075cb7ddd3c29323d6a10afddeddcd2893811", "alt": "The x axis is drawn faint. Two triangles, ABC and A'B'C', are in perspective from a point O below the axis. Some of their sides cross the axis with negative slope and bend there, steeper above the axis. Corresponding sides meet at P, Q and R. The Moulton line through P and Q, drawn dashed, misses R."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -72,12 +72,14 @@
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-1" x="68.131" y="135.813"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 97.64 111.91 L 87.59 111.91 C 87.04 111.91 86.59 112.35 86.59 112.9 L 86.59 119.84 C 86.59 120.39 87.04 120.84 87.59 120.84 L 97.64 120.84 C 98.19 120.84 98.63 120.39 98.63 119.84 L 98.63 112.9 C 98.63 112.35 98.19 111.91 97.64 111.91 Z M 97.64 111.91 "/>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-1" x="88.083" y="119.33"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-1-0" x="94.368" y="115.977"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 72.62 99.8 L 66.39 99.8 C 65.84 99.8 65.39 100.24 65.39 100.79 L 65.39 107.59 C 65.39 108.14 65.84 108.58 66.39 108.58 L 72.62 108.58 C 73.17 108.58 73.61 108.14 73.61 107.59 L 73.61 100.79 C 73.61 100.24 73.17 99.8 72.62 99.8 Z M 72.62 99.8 "/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-2" x="66.885" y="107.073"/>
 </g>
@@ -96,6 +98,7 @@
 <g fill="#b45309">
 <use xlink:href="#glyph-1-0" x="68.563" y="50.192"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 99.63 157.57 L 93.3 157.57 C 92.75 157.57 92.3 158.01 92.3 158.56 L 92.3 165.42 C 92.3 165.96 92.75 166.41 93.3 166.41 L 99.63 166.41 C 100.18 166.41 100.63 165.96 100.63 165.42 L 100.63 158.56 C 100.63 158.01 100.18 157.57 99.63 157.57 Z M 99.63 157.57 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="93.792" y="164.903"/>
 </g>

@@ -64,8 +64,8 @@ def girard(c):
     V.region(c, t, k=0.6)
     for n in (nAB, nAC, nBC):
         V.curve(c, circle(n), color="ink", width=0.8)
-    V.point(c, A, "A", pos="below left")
-    V.point(c, B, "B", pos="below right")
+    V.point(c, A, "A", pos="below left", halo=True)
+    V.point(c, B, "B", pos="below right", halo=True)
     V.point(c, C, "C", pos="above")
     c.label(V.P(unit(A + B + C)), "T")
     c.label(V.P(TA), "T_A")

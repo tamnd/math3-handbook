@@ -39,7 +39,7 @@ def opening(c):
     c.circle((0, 0), math.sqrt(A), color="accent", width=0.8, dash="dashed")
     c.circle(P, D, color="ink", width=0.6, dash="dashed", fill=tint("accent", 0.6))
     c.point(P, r=1.4)
-    c.label(P, "p", pos="below", size="footnotesize", gap=2)
+    c.label(P, "p", pos="below", size="footnotesize", gap=2, halo=True)
     c.label((P[0] + 0.2, P[1] + 0.12), "B", pos="above right", size="footnotesize")
     c.label((-1.08, -1.08), r"f^{-1}(V)", pos="below left", size="footnotesize", color="accent")
     c.point((0, 0), r=1.0, color="muted")
