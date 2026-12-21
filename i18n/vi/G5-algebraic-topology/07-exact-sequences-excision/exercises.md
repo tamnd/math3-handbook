@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G5-algebraic-topology/07-exact-sequences-excision/exercises.md
-source_hash: "00000000"
+source_hash: "3f7916e3"
 translator: agent
 reviewed_by: ""
 ---

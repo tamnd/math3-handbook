@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G5-algebraic-topology/07-exact-sequences-excision/solutions.md
-source_hash: "00000000"
+source_hash: "59e5b0ef"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:exc-spheres
-1. Không gian $S^1 \times \mathbb{R}^5$ co rút biến dạng về $S^1 \times \{ 0 \}$, nên nó có đồng điều của $S^1$ (@thm:shom-homotopy-invariance). Vậy $H_0 \cong H_1 \cong \mathbb{Z}$, và $H_k = 0$ với $k \ge 2$.
+1. Không gian $S^1 \times \mathbb{R}^5$ co rút biến dạng lên $S^1 \times \{ 0 \}$, nên nó có đồng điều của $S^1$ (@thm:shom-homotopy-invariance). Vậy $H_0 \cong H_1 \cong \mathbb{Z}$, và $H_k = 0$ với $k \ge 2$.
 2. Theo @prop:exc-suspension, $\tilde{H}_{k+1}(S X) \cong \tilde{H}_k(X) = 0$ với mỗi $k \ge 0$. Phép treo liên thông đường, nên $\tilde{H}_0(S X) = 0$ nữa. Mọi nhóm rút gọn của $S X$ đều bằng $0$.
 3. Không. Ánh xạ $f(x) = \frac{1}{2} (x + e_1)$ gửi đĩa mở vào chính nó, vì $|f(x)| < \frac{1}{2} (1 + 1) = 1$. Một điểm bất động phải thỏa mãn $x = e_1$, mà điểm này không nằm trong đĩa mở. Định lý Brouwer cần đĩa đóng.
 :::
@@ -55,7 +55,7 @@ Cặp $(D^n, S^{n-1})$ là một cặp tốt, và $D^n / S^{n-1} \cong S^n$. V�
 :::
 
 ::: solution exr:exc-wedge-mv
-Thu cung mở của đường tròn thứ hai về $x_0$. Việc này co rút biến dạng $U$ về đường tròn thứ nhất, nên $U$ có kiểu đồng luân của $S^1$, và $V$ cũng vậy. Phần giao $U \cap V$ là hợp của hai cung mở, một hình chữ thập có tâm $x_0$. Nó co rút biến dạng về $x_0$, nên nó co rút được.
+Thu cung mở của đường tròn thứ hai về $x_0$. Việc này co rút biến dạng $U$ về đường tròn thứ nhất, nên $U$ có kiểu đồng luân của $S^1$, và $V$ cũng vậy. Phần giao $U \cap V$ là hợp của hai cung mở, một hình chữ thập có tâm $x_0$. Nó co rút biến dạng lên $x_0$, nên nó co rút được.
 
 Phần trong của $U$ và của $V$ phủ $X$, và $U \cap V$ khác rỗng. Trong dãy rút gọn, các nhóm của $U \cap V$ bằng $0$, nên
 $$ \Psi \colon \tilde{H}_n(U) \oplus \tilde{H}_n(V) \to \tilde{H}_n(X) $$
@@ -137,7 +137,7 @@ với $H_2(U) = H_2(V) = 0$. Trong các cơ sở cho bởi các lõi, $\Phi(1) =
 :::
 
 ::: solution exr:exc-subdivide-compute
-Với các mặt tối đại `k` của một phức, vòng lặp `k = Subdivide(k)` theo sau bởi `c := New(k)`, `c.Counts()`, `Betti(c)` và `c.Euler()` cho bảng dưới đây. Mặt xuyến có các tam giác $\{ i, i + 1, i + 3 \}$ và $\{ i, i + 2, i + 3 \}$ mod $7$. Mặt phẳng xạ ảnh có $10$ tam giác của nửa khối hai mươi mặt.
+Với các mặt cực đại `k` của một phức, vòng lặp `k = Subdivide(k)` theo sau bởi `c := New(k)`, `c.Counts()`, `Betti(c)` và `c.Euler()` cho bảng dưới đây. Mặt xuyến có các tam giác $\{ i, i + 1, i + 3 \}$ và $\{ i, i + 2, i + 3 \}$ mod $7$. Mặt phẳng xạ ảnh có $10$ tam giác của nửa khối hai mươi mặt.
 
 | phức | mức 0 | mức 1 | mức 2 | các số Betti | $\chi$ |
 | --- | --- | --- | --- | --- | --- |

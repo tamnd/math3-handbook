@@ -1,7 +1,7 @@
 ---
 title: "Đồng điều địa phương và định lý bất biến miền"
 source: content/G5-algebraic-topology/07-exact-sequences-excision/06-exc-invariance.md
-source_hash: "00000000"
+source_hash: "cbec559a"
 translator: agent
 reviewed_by: ""
 ---

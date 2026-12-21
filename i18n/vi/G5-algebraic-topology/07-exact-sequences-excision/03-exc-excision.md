@@ -1,7 +1,7 @@
 ---
 title: "Cắt bỏ"
 source: content/G5-algebraic-topology/07-exact-sequences-excision/03-exc-excision.md
-source_hash: "00000000"
+source_hash: "b9a049d7"
 translator: agent
 reviewed_by: ""
 ---

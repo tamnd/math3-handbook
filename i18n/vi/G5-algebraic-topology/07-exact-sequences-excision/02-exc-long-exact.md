@@ -1,7 +1,7 @@
 ---
 title: "Dãy khớp dài"
 source: content/G5-algebraic-topology/07-exact-sequences-excision/02-exc-long-exact.md
-source_hash: "00000000"
+source_hash: "7ad7391c"
 translator: agent
 reviewed_by: ""
 ---

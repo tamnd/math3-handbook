@@ -1,7 +1,7 @@
 ---
 title: "Dãy Mayer-Vietoris"
 source: content/G5-algebraic-topology/07-exact-sequences-excision/05-exc-mayer-vietoris.md
-source_hash: "00000000"
+source_hash: "7672becb"
 translator: agent
 reviewed_by: ""
 ---
