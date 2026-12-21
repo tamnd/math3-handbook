@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/F5-computability/00-front/01-f5-how-to-use.md
-source_hash: "f942ebed"
+source_hash: "b84e3c9e"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Có chương trình nào đọc một chương trình bất kỳ và cho biết nó có dừng hay không? Có phương pháp nào nhận một phương trình bất kỳ như $x^3 + y^3 + z^3 = 33$ và cho biết nó có nghiệm nguyên hay không? Có máy nào đọc một câu của số học và cho biết nó có đúng hay không? Câu trả lời cho cả ba câu hỏi là không, và cuốn sách này chứng minh điều đó. Để chứng minh rằng không có thuật toán nào, trước hết ta cần một định nghĩa chính xác của thuật toán. F2 Logic đã dùng các từ “tính được”, “quyết định được” và “liệt kê được” với nghĩa thông thường của chúng, và đã phát biểu một số định lý về chúng mà không chứng minh. Cuốn sách này làm cho các từ đó trở nên chính xác, chứng minh các định lý đó, và đi tiếp tới các giới hạn của tính toán. @fig:f5-chapter-graph cho thấy bốn phần của cuốn sách, các chương trong mỗi phần, và cách các phần phụ thuộc vào nhau.
 
 ::: figure fig:f5-chapter-graph {fig=f5-front-chapter-graph width=0.95}
-Bốn phần của cuốn sách này và các chương trong mỗi phần. Một mũi tên từ một phần tới một phần khác nói rằng phần thứ hai dùng phần thứ nhất. Một mũi tên suy ra được từ một chuỗi các mũi tên khác thì không được vẽ, nên các phần tạo thành một chuỗi. Phần I, được tô bóng, chứa các mô hình tính toán mà mọi phần sau đều dùng. Phần cốt lõi của cuốn sách là các Chương 1, 2, 4, 6, 7 và 8.
+Bốn phần của cuốn sách này và các chương trong mỗi phần. Một mũi tên từ một phần tới một phần khác nói rằng phần thứ hai dùng phần thứ nhất. Một mũi tên suy ra được từ một chuỗi các mũi tên khác thì không được vẽ, nên các phần tạo thành một chuỗi. Phần I, được tô bóng, chứa các mô hình tính toán mà mọi phần sau đều dùng. Phần cốt lõi của cuốn sách là các Chương 1 đến 4 và 6 đến 8.
 :::
 
 ## Vì sao nên đọc
@@ -47,9 +47,9 @@ Mỗi chương có cùng các phần.
 1. Một hình và một bài toán mà chương giải quyết.
 2. Mục tiêu: những gì bạn làm được sau chương.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn trước mà chương dùng đến.
-4. Các mục. Mỗi mục đưa ra định nghĩa, định lý với chứng minh đầy đủ, và ví dụ. Một định lý mà cuốn sách phát biểu không chứng minh thì nói rõ điều đó, và nêu tên một nguồn. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
+4. Các mục. Mỗi mục đưa ra định nghĩa, định lý với chứng minh đầy đủ, và ví dụ. Một định lý mà cuốn sách phát biểu không chứng minh thì nói rõ điều đó, và nêu tên một nguồn.
 5. Thuật toán. Mỗi chương đưa ra các thuật toán cùng chương trình viết bằng ngôn ngữ Go. Nhiều chương trình là trình mô phỏng: một máy thanh ghi, một máy Turing, một bộ tính giá trị các hàm đệ quy, một bộ rút gọn các λ-hạng thức. Mỗi trình mô phỏng in ra lần chạy của nó dưới dạng một vết chạy, mỗi dòng một cấu hình, theo cùng dạng với các bảng trong văn bản. Các chương trình khác là bộ biến đổi chương trình, như chương trình vạn năng, định lý s-m-n và phép quy dẫn từ một máy về một tập quân domino. Các chương trình nằm trong thư mục `examples/F5` của mã nguồn cuốn sách, cùng các phép thử kiểm tra mỗi vết chạy mà văn bản in ra. Phần lớn các hình của cuốn sách được vẽ từ đầu ra của một chương trình như vậy.
-6. Các khung có tên “Trong Lean”. Một số định lý của cuốn sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có các hàm đệ quy bộ phận, máy Turing, bài toán dừng và định lý Rice. Khung cho biết tên của định lý trong Lean và phát biểu của nó theo cách Lean đọc. Bạn có thể bỏ qua các khung này. F1, Chương 12 dạy cách đọc chúng.
+6. Lean. Một số định lý của cuốn sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có các hàm đệ quy bộ phận, máy Turing, bài toán dừng và định lý Rice. Phần ghi chú của mỗi chương nêu tên các định lý của Mathlib về chủ đề của chương, và một bài tập yêu cầu một chứng minh trong Lean. Bạn có thể bỏ qua chúng. F1, Chương 12 dạy cách đọc Lean.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 9. Một bản tóm tắt.
@@ -67,7 +67,7 @@ Hãy giữ hai loại phát biểu tách biệt. “Mọi tập trong lớp này
 
 ## Ký hiệu
 
-Một hàm bộ phận từ $\mathbb{N}$ tới $\mathbb{N}$ được viết là $f \colon \mathbb{N} \rightharpoonup \mathbb{N}$. Ta viết $f(x)\!\downarrow$ khi $f$ xác định tại $x$ và $f(x)\!\uparrow$ khi nó không xác định, và $f(x) \simeq g(x)$ khi cả hai vế cùng không xác định hoặc cùng xác định và bằng nhau. Chương trình có chỉ số $e$ tính hàm bộ phận $\varphi_e$, và $W_e$ là miền xác định của nó. $K$ là tập dừng $\{e : \varphi_e(e)\!\downarrow\}$. Hàm ghép cặp của F1 được viết là $\langle x, y \rangle$, và $\mu y$ là toán tử số nhỏ nhất. $T(e, x, s)$ là vị từ Kleene và $U$ là hàm đọc đầu ra của một phép tính. Các phép quy dẫn là $A \le_m B$, $A \le_1 B$ và $A \le_T B$, và $A'$ là bước nhảy của $A$. Các bậc của các tập quyết định được và của $K$ là $\mathbf{0}$ và $\mathbf{0}'$. Các lớp của phân cấp số học là $\Sigma_n$, $\Pi_n$ và $\Delta_n$. Trong phép tính λ, $\lambda x.M$ là một phép trừu tượng hóa, $M \to_\beta N$ là một bước rút gọn và $M \twoheadrightarrow_\beta N$ là một dãy các bước, và $c_n$ là số Church của $n$. Trong Chương 12, $C(x)$ là độ phức tạp Kolmogorov thường của một xâu $x$ và $K(x)$ là độ phức tạp không tiền tố của nó; ở đó tập dừng được viết là $\mathbf{K}$ in đậm, để hai ký hiệu không bao giờ gặp nhau. Một tham chiếu như “F2, Định lý 11.6” chỉ tới một phát biểu được đánh số trong F2.
+Một hàm bộ phận từ $\mathbb{N}$ tới $\mathbb{N}$ được viết là $f \colon \mathbb{N} \rightharpoonup \mathbb{N}$. Ta viết $f(x)\!\downarrow$ khi $f$ xác định tại $x$ và $f(x)\!\uparrow$ khi nó không xác định, và $f(x) \simeq g(x)$ khi cả hai vế cùng không xác định hoặc cùng xác định và bằng nhau. Chương trình có chỉ số $e$ tính hàm bộ phận $\varphi_e$, và $W_e$ là miền xác định của nó. $K$ là tập dừng $\{e : \varphi_e(e)\!\downarrow\}$. Hàm ghép cặp của F1 được viết là $\pi(x, y)$, và $\mu y$ là toán tử số nhỏ nhất. $T(e, x, s)$ là vị từ Kleene và $U$ là hàm đọc đầu ra của một phép tính. Các phép quy dẫn là $A \le_m B$, $A \le_1 B$ và $A \le_T B$, và $A'$ là bước nhảy của $A$. Các bậc của các tập quyết định được và của $K$ là $\mathbf{0}$ và $\mathbf{0}'$. Các lớp của phân cấp số học là $\Sigma_n$, $\Pi_n$ và $\Delta_n$. Trong phép tính λ, $\lambda x.M$ là một phép trừu tượng hóa, $M \to_\beta N$ là một bước rút gọn và $M \twoheadrightarrow_\beta N$ là một dãy các bước, và $c_n$ là số Church của $n$. Trong Chương 12, $C(x)$ là độ phức tạp Kolmogorov thường của một xâu $x$ và $K(x)$ là độ phức tạp không tiền tố của nó, và đối số $x$ phân biệt nó với tập dừng $K$. Trong Chương 14, $t_M(n)$ là thời gian của một máy $M$ và $A \le_p B$ là một phép quy dẫn trong thời gian đa thức. Một tham chiếu như “F2, Định lý 11.6” chỉ tới một phát biểu được đánh số trong F2.
 
 ## Bốn phần
 
@@ -81,14 +81,14 @@ Phần IV, các Chương 12 đến 14, áp dụng lý thuyết. Chương 12 đo 
 
 ## Các lộ trình đọc
 
-Bạn có thể đọc cuốn sách theo thứ tự. Các Chương 1, 2, 4, 6, 7 và 8 là phần cốt lõi, và phần lớn các lộ trình bắt đầu với chúng. Các lộ trình dưới đây thêm các chương cho mục tiêu mà bạn có.
+Bạn có thể đọc cuốn sách theo thứ tự. Các Chương 1 đến 4 và 6 đến 8 là phần cốt lõi, và phần lớn các lộ trình bắt đầu với chúng. Các lộ trình dưới đây thêm các chương cho mục tiêu mà bạn có. Một lộ trình có thể lấy các kết quả mà nó trích dẫn từ một chương nó bỏ qua, như chúng được phát biểu, và phần Kiến thức cần có của mỗi chương nêu tên các kết quả đó.
 
 - Tới tính bất toàn: phần cốt lõi, rồi Chương 9.
-- Tới cột mốc: phần cốt lõi, rồi các Chương 3, 9 và 13.
+- Tới cột mốc: phần cốt lõi, rồi các Chương 9 và 13.
 - Tới các bậc và phân cấp: phần cốt lõi, rồi các Chương 9, 10 và 11.
 - Cho lập trình viên: các Chương 1, 2, 5, 6, 7, 12 và 14.
 - Tới D14 Độ phức tạp tính toán: các Chương 1, 2, 4, 6, 7, 10 và 14.
-- Tới F21 Tính ngẫu nhiên thuật toán: phần cốt lõi, rồi các Chương 10 và 12.
-- Một khóa học một học kỳ: các Chương 1, 2, 4 và 6 đến 9.
+- Tới F21 Tính ngẫu nhiên thuật toán: phần cốt lõi, rồi các Chương 9, 10 và 12.
+- Một khóa học một học kỳ: các Chương 1 đến 4 và 6 đến 9.
 
 Một số mục ở cuối một chương có chữ “Liên kết” trong tiêu đề. Chúng nối chương với một cuốn sách không phải là kiến thức cần có của cuốn sách này. Các cuốn sách đó là D2 Tổ hợp cho các ôtômat hữu hạn, F4 Toán học hình thức cho các hạng thức có kiểu và F3 Lý thuyết tập hợp cho các số thứ tự. Các cuốn còn lại là T1 Lý thuyết số sơ cấp cho phương trình Pell và D12 Thuật toán cho các lớp P và NP. Bạn có thể bỏ qua chúng, và không chương nào về sau cần đến chúng.
