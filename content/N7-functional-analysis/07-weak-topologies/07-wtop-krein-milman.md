@@ -20,7 +20,7 @@ The next algorithm finds the extreme points of the convex hull of a finite set o
 
 ::: algorithm alg:wtop-extreme (Extreme points of a finite set in the plane)
 1. given points $p_1, \dots, p_n$ of $\mathbb{R}^2$, sorted by the first and then the second coordinate, with repeated points removed
-2. for the lower chain, pass through the points in order; before you append a point $q$, remove the last point $b$ of the chain while the two last points $a, b$ and $q$ do not turn strictly left, that is while $(b - a) \times (q - b) \le 0$
+2. for the lower chain, pass through the points in order. Before you append a point $q$, remove the last point $b$ of the chain while $a, b, q$ do not turn strictly left, that is while $(b - a) \times (q - b) \le 0$; here $a$ is the point before $b$
 3. build the upper chain in the same way, with the points in the reverse order
 4. return the two chains joined, without their repeated end points
 :::

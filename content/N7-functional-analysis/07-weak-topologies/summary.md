@@ -18,5 +18,5 @@ title: Summary
 | $x_n \rightharpoonup x$ | $x_n$ tends weakly to $x$ | @sec:wtop-weak |
 | $\overline{\operatorname{conv}} A$ | the closed convex hull of $A$ | @sec:wtop-mazur |
 | $\delta_t$ | the Dirac measure at $t$, the functional $u \mapsto u(t)$ on $C(K)$ | @sec:wtop-weak-star |
-| $A^\circ$ | the polar set of $A$ in $X^*$ | @sec:wtop-weak-star |
+| $^\circ$ | the polar set $A^\circ$ of a set $A$, in $X^*$ | @sec:wtop-weak-star |
 | $\operatorname{ext} A$ | the set of the extreme points of a convex set $A$ | @sec:wtop-krein-milman |

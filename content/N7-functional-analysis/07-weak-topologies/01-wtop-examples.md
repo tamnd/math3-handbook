@@ -57,7 +57,7 @@ and the numbers $f(s_n)$ converge for each $f$. But no $s \in c_0$ has $f(s) = \
 
 ## The plan
 
-These examples suggest a weaker kind of convergence: $x_n$ tends to $x$ if $f(x_n) \to f(x)$ for each $f \in X^*$. Section 7.2 defines the weak topology of $X$, the topology of this convergence. Its open sets are few, so a sequence has more chances to converge, and a set has more chances to be compact. Section 7.3 shows that closed convex sets keep their closedness. Section 7.4 defines the weak-star topology of $X^*$, which is coarser still, and Section 7.5 proves the Banach-Alaoglu theorem: the closed unit ball of $X^*$ is compact for it. Section 7.6 finds when the closed unit ball of $X$ itself is weakly compact, and Section 7.7 studies the extreme points of compact convex sets.
+These examples suggest a weaker convergence: $x_n$ tends to $x$ if $f(x_n) \to f(x)$ for each $f \in X^*$. Section 7.2 defines the weak topology of $X$, the topology of this convergence. Its open sets are few, so a sequence has more chances to converge, and a set has more chances to be compact. Section 7.3 shows that closed convex sets keep their closedness. Section 7.4 defines the weak-star topology of $X^*$, which is coarser still, and Section 7.5 proves the Banach-Alaoglu theorem: the closed unit ball of $X^*$ is compact for it. Section 7.6 finds when the closed unit ball of $X$ itself is weakly compact, and Section 7.7 studies the extreme points of compact convex sets.
 
 ::: check chk:wtop-examples
 1. Let $(e_n)$ be the unit vectors of $\ell^2$. Find $\langle e_n, y \rangle$ for $y = (1, -\frac12, \frac14, -\frac18, \ldots)$.

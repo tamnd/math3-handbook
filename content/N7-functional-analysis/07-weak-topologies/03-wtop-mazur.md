@@ -29,6 +29,27 @@ Left: the unit vectors $e_1$, $e_2$, $e_3$ of $\mathbb{R}^3$, the triangle of th
 
 Part 1 has a consequence for subspaces. A closed subspace is convex, so it is weakly closed. The norm closure of any subspace is therefore its weak closure.
 
+## Averages in a Hilbert space
+
+In a Hilbert space $H$ the convex combinations of part 2 can be plain averages of a subsequence. This is the Hilbert space case of the theorem of Banach and Saks. Let $x_n \rightharpoonup x$ in $H$. We find indices $n_1 < n_2 < \cdots$ with
+$$ \Big\lVert \frac1m \sum_{k=1}^m x_{n_k} - x \Big\rVert \to 0 \quad (m \to \infty) . $$ {#eq:wtop-banach-saks}
+
+Replace $x_n$ by $x_n - x$. Then $x_n \rightharpoonup 0$, and by @prop:wtop-bounded there is an $M$ with $\lVert x_n \rVert \le M$ for all $n$. Let $n_1 = 1$. When $n_1 < \dots < n_k$ are chosen, the $k$ numbers $\langle x_{n_i}, x_n \rangle$ with $i \le k$ tend to $0$ as $n \to \infty$. So there is an $n_{k+1} > n_k$ with $|\langle x_{n_i}, x_{n_{k+1}} \rangle| \le 1/k$ for each $i \le k$.
+
+Now expand the square of the norm of the sum. Each of the $m$ diagonal terms is at most $M^2$. For each $k \ge 2$ the $k - 1$ terms $\langle x_{n_i}, x_{n_k} \rangle$ with $i < k$ are each at most $1/(k - 1)$ in absolute value. So
+$$ \Big\lVert \sum_{k=1}^m x_{n_k} \Big\rVert^2 \le m M^2 + 2 \sum_{k=2}^m (k - 1) \cdot \frac{1}{k - 1} \le m (M^2 + 2) . $$
+Divide by $m^2$. The norm of the average is at most $\sqrt{(M^2 + 2)/m}$, and it tends to $0$. This proves @eq:wtop-banach-saks.
+
+The subsequence is necessary. In $\ell^2$ let $x_n = e_j$ for $2^{j - 1} \le n < 2^j$, so that $e_j$ appears $2^{j - 1}$ times. For each $y \in \ell^2$, $\langle x_n, y \rangle = y_j \to 0$, so $x_n \rightharpoonup 0$. The sum of the first $N = 2^J - 1$ terms is $\sum_{j=1}^{J} 2^{j - 1} e_j$. Its norm is at least $2^{J - 1} > N/2$. So the averages of the whole sequence have norms above $\frac12$ along these $N$, and they do not tend to $0$.
+
+The proof uses the inner product, and the averages of a subsequence need not converge in a general Banach space. Mazur's lemma holds in each normed space, but it asks for convex combinations with weights that depend on the sequence.
+
+An example shows how the convex sets control weak limits. Let $r_n(t)$ be the sign of $\sin(2\pi n t)$ on $[0, 1]$, so that $r_n$ takes the values $\pm 1$ on intervals of the length $1/(2n)$. Over each interval $[j/n, (j + 1)/n]$ the integral of $r_n$ is $0$. So for $0 \le a < b \le 1$,
+$$ \Big| \int_a^b r_n(t) \, dt \Big| \le \frac1n . $$
+Let $g \in L^2[0, 1]$ and $\varepsilon > 0$. Choose a step function $s$ with $\lVert g - s \rVert_2 < \varepsilon$. Then $\langle r_n, s \rangle \to 0$ by the bound, and $|\langle r_n, g - s \rangle| \le \varepsilon$, since $\lVert r_n \rVert_2 = 1$. So $r_n \rightharpoonup 0$ in $L^2[0, 1]$.
+
+The functions $1 + r_n$ take only the values $0$ and $2$, and they tend weakly to the constant $1$. The set of the functions with values in $\{0, 2\}$ is closed in norm and not convex, and it is not weakly closed. The weak limit lies in the closed convex set $\{ f : 0 \le f \le 2 \text{ a.e.} \}$, as part 1 says it must.
+
 ## Lower semicontinuity
 
 ::: corollary cor:wtop-lower-semicontinuous (Weak lower semicontinuity)
