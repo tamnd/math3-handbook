@@ -1,12 +1,12 @@
 ---
 title: Hàm như các quy tắc
 source: content/F7-type-theory/01-untyped-lambda/01-ulc-rules.md
-source_hash: "a7857521"
+source_hash: "d382479f"
 translator: agent
 reviewed_by: ""
 ---
 
-F1 đã định nghĩa một hàm là một tập các cặp, đồ thị của nó (@def:function). Trong công việc hằng ngày, một hàm thường là một quy tắc hơn: “bình phương rồi cộng một”. Mục này giới thiệu ký hiệu của Church cho một hàm được cho bởi một quy tắc, và ý tưởng rằng một hàm nhiều đối số là một hàm một đối số có các giá trị là các hàm.
+F1 đã định nghĩa một hàm là một tập các cặp, đồ thị của nó (@def:function). Trong công việc hằng ngày, một hàm thường là một quy tắc hơn: “bình phương rồi cộng một”.
 
 ## Hàm và giá trị của nó
 
@@ -26,7 +26,7 @@ Một hàm hai đối số, như $(x, y) \mapsto x - y$, không cần ký hiệu
 
 $$ \lambda x.\, \lambda y.\, x - y. $$
 
-Áp dụng cho $5$, hạng thức này cho $\lambda y.\, 5 - y$, hàm lấy $5$ trừ đi đối số; áp dụng cho $5$ rồi cho $2$, nó cho $5 - 2$. Phép áp dụng $F\,5\,2$ được đọc là $(F\,5)\,2$. Cách làm này gọi là currying, theo tên Curry, người đã dùng nó trong mọi công trình của ông về các tổ hợp tử [@curry1958]. Vậy các hàm một đối số là đủ, và phép tính λ chỉ có các hàm đó. Lean cũng làm như vậy. Kiểu `Nat → Nat → Nat` của nó là `Nat → (Nat → Nat)`, và một hàm hai đối số là một hàm trả về một hàm. Áp dụng cho `5`, hàm `fun x y => x - y` cho một hàm có kiểu `Nat → Nat`, và áp dụng cho `5` và `2`, nó cho `3`.
+Áp dụng cho $5$, hạng thức này cho $\lambda y.\, 5 - y$, hàm lấy $5$ trừ đi đối số; áp dụng cho $5$ rồi cho $2$, nó cho $5 - 2$. Phép áp dụng $F\,5\,2$ được đọc là $(F\,5)\,2$. Cách làm này gọi là currying, theo tên Curry, người đã dùng nó trong mọi công trình của ông về các tổ hợp tử [@curry1958]. Vậy các hàm một đối số là đủ, và phép tính λ chỉ có các hàm đó. Lean cũng làm như vậy. Kiểu `Nat → Nat → Nat` của nó là `Nat → (Nat → Nat)`, và một hàm hai đối số là một hàm trả về một hàm.
 
 ```lean
 #check fun (x y : Nat) => x - y
