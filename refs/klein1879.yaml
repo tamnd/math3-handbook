@@ -4,8 +4,10 @@ authors: [Felix Klein]
 title: Ueber die Transformation siebenter Ordnung der elliptischen Functionen
 journal: Mathematische Annalen
 volume: 14
+number: 3
 year: 1879
 pages: 428-471
 doi: 10.1007/BF01677143
-open: false
-note: In German. Studies the quartic x^3 y + y^3 z + z^3 x = 0 and its group of 168 automorphisms, the simple group PSL(2, 7), with the tiling of the surface by 336 triangles of angles pi/2, pi/3 and pi/7.
+url: https://zenodo.org/record/1635511
+open: true
+note: In German. Volume 14 covers 1878 and 1879, and the issue is dated September 1878. Studies the quartic curve x^3 y + y^3 z + z^3 x = 0 and its group of 168 automorphisms, drawn as a surface tiled by 336 triangles. An English translation by Silvio Levy is in The Eightfold Way, MSRI Publications 35 (1999), pages 287 to 331.
