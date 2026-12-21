@@ -1,0 +1,179 @@
+package chains
+
+import (
+	"math"
+	"math/rand/v2"
+	"testing"
+
+	"github.com/tamnd/math3-handbook/examples/P4/data"
+)
+
+func newRNG(seed uint64) *rand.Rand { return rand.New(rand.NewPCG(seed, 2026)) }
+
+func near(t *testing.T, what string, got, want, tol float64) {
+	t.Helper()
+	if math.Abs(got-want) > tol {
+		t.Errorf("%s = %.6f, want %.6f within %g", what, got, want, tol)
+	}
+}
+
+func rain(t *testing.T) []data.Day {
+	t.Helper()
+	days, err := data.Rain("../data")
+	if err != nil {
+		t.Fatal(err)
+	}
+	return days
+}
+
+// TestLAChain checks the numbers of Section 2.1 and the opening figure: the four counts, the fitted chain, its
+// stationary law, its spells and its return times.
+func TestLAChain(t *testing.T) {
+	days := rain(t)
+	n := data.Transitions(days)
+	if n != [2][2]int{{1879, 269}, {265, 265}} {
+		t.Fatalf("counts %v", n)
+	}
+	wet := 0
+	for _, d := range days {
+		if d.Wet() {
+			wet++
+		}
+	}
+	if len(days) != 2708 || wet != 536 {
+		t.Fatalf("days %d wet %d", len(days), wet)
+	}
+	near(t, "observed wet fraction", float64(wet)/2708, 0.1979, 0.00005)
+	a, b := Fit(n)
+	if a != 269.0/2148 || b != 0.5 {
+		t.Errorf("a = %v, b = %v", a, b)
+	}
+	near(t, "a", a, 0.1252, 0.00005)
+	piWet := a / (a + b)
+	near(t, "pi_wet = 269/1343", piWet, 269.0/1343, 1e-12)
+	near(t, "pi_wet", piWet, 0.2003, 0.00005)
+	near(t, "1 - a - b", 1-a-b, 0.3748, 0.00005)
+	near(t, "mean dry spell 1/a", 1/a, 7.985, 0.0005)
+	near(t, "mean wet spell 1/b", 1/b, 2, 0)
+	near(t, "m_wet = 1/pi_wet", 1/piWet, 4.993, 0.0005)
+	near(t, "m_dry = 1/pi_dry", 1/(1-piWet), 1.2505, 0.00005)
+
+	ws := Winters(days)
+	if len(ws) != 30 {
+		t.Fatalf("winters %d", len(ws))
+	}
+	var dry, wetS []int
+	for _, w := range ws {
+		dry = append(dry, Spells(w, 0)...)
+		wetS = append(wetS, Spells(w, 1)...)
+	}
+	maxDry := 0
+	for _, l := range dry {
+		maxDry = max(maxDry, l)
+	}
+	if len(dry) != 241 || len(wetS) != 263 || maxDry != 44 {
+		t.Errorf("complete spells: %d dry, %d wet, longest dry %d", len(dry), len(wetS), maxDry)
+	}
+	near(t, "mean complete dry spell", Mean(dry), 7.17, 0.005)
+	near(t, "mean complete wet spell", Mean(wetS), 1.97, 0.005)
+
+	// The forecast: P^n(wet, wet) and P^n(dry, wet) after one and seven days.
+	p7 := TwoStatePower(a, b, 7)
+	near(t, "P^7(wet, wet)", p7[1][1], 0.2011, 0.00005)
+	near(t, "P^7(dry, wet)", p7[0][1], 0.2001, 0.00005)
+	p3 := TwoStatePower(a, b, 3)
+	near(t, "P^3(wet, wet)", p3[1][1], 0.2424, 0.00005)
+	near(t, "P^3(dry, wet)", p3[0][1], 0.1898, 0.00005)
+	near(t, "0.3748^7", math.Pow(1-a-b, 7), 0.00104, 0.000005)
+	p1 := TwoStatePower(a, b, 1)
+	near(t, "P^1(wet, wet)", p1[1][1], 0.5, 1e-12)
+	near(t, "P^1(dry, wet)", p1[0][1], a, 1e-12)
+}
+
+// TestLASimulation is the compute exercise: 10^6 days of the fitted chain.
+func TestLASimulation(t *testing.T) {
+	a, b := Fit(data.Transitions(rain(t)))
+	x := Simulate(newRNG(1), TwoState(a, b), 0, 1_000_000)
+	f := Fraction(x, 1)
+	d := Mean(Spells(x, 0))
+	t.Logf("simulated wet fraction %.4f, mean dry spell %.3f", f, d)
+	near(t, "simulated wet fraction", f, 0.1998, 0.00005)
+	near(t, "simulated mean dry spell", d, 7.996, 0.0005)
+}
+
+// TestReflectedWalk checks the stationary law (1/3)(2/3)^k of the reflected walk with p = 0.4, by truncation, by the
+// excursion measure from 0 and by the time average.
+func TestReflectedWalk(t *testing.T) {
+	p := 0.4
+	pi, bound := StationaryTruncated(func(int) float64 { return p }, func(int) float64 { return 1 - p }, 60, 2.0/3)
+	for k := 0; k <= 10; k++ {
+		near(t, "truncated pi(k)", pi[k], math.Pow(2.0/3, float64(k))/3, 1e-10)
+	}
+	t.Logf("truncation bound at K = 60: %.3g", bound)
+	if bound > 1e-10 {
+		t.Errorf("bound %g", bound)
+	}
+	_, b20 := StationaryTruncated(func(int) float64 { return p }, func(int) float64 { return 1 - p }, 20, 2.0/3)
+	near(t, "bound at K = 20 is (2/3)^21", b20, math.Pow(2.0/3, 21), 1e-12)
+
+	mu, m0 := ExcursionMeasure(newRNG(2), ReflectedWalk(p), 0, 100_000)
+	t.Logf("m_0 %.4f, mu(1) %.4f, mu(2) %.4f", m0, mu[1], mu[2])
+	near(t, "m_0", m0, 2.9996, 0.00005)
+	near(t, "mu(0)", mu[0], 1, 0)
+	for y := 1; y <= 5; y++ {
+		near(t, "mu(y)", mu[y], math.Pow(2.0/3, float64(y)), 0.03)
+	}
+
+	x := Simulate(newRNG(3), ReflectedWalk(p), 0, 1_000_000)
+	m := TimeAverage(x, func(k int) float64 { return float64(k) })
+	t.Logf("time average of X over 10^6 steps %.4f", m)
+	near(t, "time average of X", m, 1.980, 0.0005)
+	near(t, "fraction of time at 0", Fraction(x, 0), 1.0/3, 0.005)
+}
+
+// TestWalkZ checks that the simple random walk on the integers spends a fraction below 0.01 of 10^6 steps at 0, and
+// that the walk with p = 0.6 drifts away.
+func TestWalkZ(t *testing.T) {
+	x := Simulate(newRNG(4), WalkZ(0.5), 0, 1_000_000)
+	f := Fraction(x, 0)
+	t.Logf("fraction of time at 0: %.5f", f)
+	near(t, "fraction of time at 0", f, 0.0003, 0.00005)
+	if f >= 0.01 {
+		t.Errorf("fraction at 0 = %g", f)
+	}
+	y := Simulate(newRNG(5), WalkZ(0.6), 0, 1_000_000)
+	near(t, "X_n / n for p = 0.6", float64(y[len(y)-1])/1e6, 0.2, 0.005)
+}
+
+// TestReturnTail checks P_0(tau_0^+ > 2n) = binom(2n, n) 4^{-n} against its bounds and a simulation.
+func TestReturnTail(t *testing.T) {
+	u := ReturnTail(1000)
+	for n := 1; n <= 1000; n++ {
+		lo, hi := 1/(2*math.Sqrt(float64(n))), 1/math.Sqrt(float64(2*n+1))
+		if u[n] < lo || u[n] > hi {
+			t.Fatalf("u[%d] = %g outside [%g, %g]", n, u[n], lo, hi)
+		}
+	}
+	near(t, "u_1", u[1], 0.5, 1e-15)
+	near(t, "u_5", u[5], 63.0/256, 1e-15)
+	near(t, "sqrt(pi n) u_n at n = 1000", math.Sqrt(math.Pi*1000)*u[1000], 1, 0.0005)
+	r := ReturnTimes(newRNG(6), 100_000, 2000)
+	for _, n := range []int{1, 5, 50, 500} {
+		c := 0
+		for _, v := range r {
+			if v > 2*n {
+				c++
+			}
+		}
+		near(t, "simulated tail", float64(c)/1e5, u[n], 0.005)
+	}
+}
+
+// TestEhrenfest checks Kac's formula for the urn with 10 balls: the mean return time to the full urn is 2^10.
+func TestEhrenfest(t *testing.T) {
+	_, m := ExcursionMeasure(newRNG(7), Ehrenfest(10), 10, 3000)
+	t.Logf("mean return time to 10: %.1f", m)
+	near(t, "m_10", m, 1023.0, 0.05)
+	_, m5 := ExcursionMeasure(newRNG(8), Ehrenfest(10), 5, 100_000)
+	near(t, "m_5 = 256/63", m5, 1024.0/252, 0.05)
+}
