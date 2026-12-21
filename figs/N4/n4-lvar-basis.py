@@ -69,7 +69,7 @@ def clip(ts, ys):
 @figure("n4-lvar-basis", size=(WIDE, H_IN), aspect="auto", alt=ALT)
 def basis(c):
     c.view(-8.6, 2.7, -1.0, 2.6)
-    c.axes(-8, 2, -0.8, 2.0, xlabel="t", ylabel="y", xticks=[-8, -6, -4, -2, 2], yticks=[-0.5, 0.5, 1, 1.5, 2])
+    c.axes(-8, 2, -0.8, 2.0, xlabel="t", ylabel="y", xticks=[-8, -6, -4, -2, 2], yticks=[-0.5, 0.5, 1, 1.5, 2], halo=True)
     c.path(clip(TS[::4], Y[::4]), color="ink", width=style.CTRL, dash="dotted")
     c.path(clip(TS[::4], BI[::4]), color="series2", width=style.VECTOR, dash="dashed")
     c.path(clip(TS[::4], AI[::4]), color="series1", width=style.CURVE)

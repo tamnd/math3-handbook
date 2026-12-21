@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.89pt" height="134.73pt" viewBox="0 0 299.89 134.73">
 <!-- figure n4-strm-bessel-zeros from figs/N4/n4-strm-bessel-zeros.py, function besselzeros; fig:strm-bessel-zeros -->
-<metadata id="m3-figure">{"name": "n4-strm-bessel-zeros", "source": "figs/N4/n4-strm-bessel-zeros.py", "function": "besselzeros", "labels": ["fig:strm-bessel-zeros"], "sha256": "ee62d75d4b6c7199400d56fa8dd065429892d142fc75ebe18ebbb905ffd901ae", "alt": "Two oscillating curves on the interval from 0 to 20, the functions square root of x times J zero and square root of x times J one, with almost constant heights near 0.8. Their zeros, marked on the axis, alternate. The zeros of the first curve are a little less than pi apart, and those of the second a little more than pi apart."}</metadata>
+<metadata id="m3-figure">{"name": "n4-strm-bessel-zeros", "source": "figs/N4/n4-strm-bessel-zeros.py", "function": "besselzeros", "labels": ["fig:strm-bessel-zeros"], "sha256": "120401fe792c21e56321c9d2ddf8e72342c2b4aa825e2959300d9cf25ba474b0", "alt": "Two oscillating curves on the interval from 0 to 20, the functions square root of x times J zero and square root of x times J one, with almost constant heights near 0.8. Their zeros, marked on the axis, alternate. The zeros of the first curve are a little less than pi apart, and those of the second a little more than pi apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -77,33 +77,41 @@
 <path fill="#ffffff" stroke-width="0.598" stroke="#b45309" stroke-miterlimit="10" d="M 193.35 -74.86 C 193.35 -73.93 192.59 -73.17 191.65 -73.17 C 190.72 -73.17 189.96 -73.93 189.96 -74.86 C 189.96 -75.8 190.72 -76.56 191.65 -76.56 C 192.59 -76.56 193.35 -75.8 193.35 -74.86 Z M 193.35 -74.86 " transform="matrix(0.998, 0, 0, -0.998, -4.103, -3.177)"/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#b45309" stroke-miterlimit="10" d="M 232.35 -74.86 C 232.35 -73.93 231.59 -73.17 230.66 -73.17 C 229.72 -73.17 228.96 -73.93 228.96 -74.86 C 228.96 -75.8 229.72 -76.56 230.66 -76.56 C 231.59 -76.56 232.35 -75.8 232.35 -74.86 Z M 232.35 -74.86 " transform="matrix(0.998, 0, 0, -0.998, -4.103, -3.177)"/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#b45309" stroke-miterlimit="10" d="M 271.36 -74.86 C 271.36 -73.93 270.6 -73.17 269.66 -73.17 C 268.73 -73.17 267.97 -73.93 267.97 -74.86 C 267.97 -75.8 268.73 -76.56 269.66 -76.56 C 270.6 -76.56 271.36 -75.8 271.36 -74.86 Z M 271.36 -74.86 " transform="matrix(0.998, 0, 0, -0.998, -4.103, -3.177)"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 287.59 73.15 L 281.76 73.15 C 281.21 73.15 280.76 73.59 280.76 74.14 L 280.76 79.16 C 280.76 79.71 281.21 80.15 281.76 80.15 L 287.59 80.15 C 288.14 80.15 288.59 79.71 288.59 79.16 L 288.59 74.14 C 288.59 73.59 288.14 73.15 287.59 73.15 Z M 287.59 73.15 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="282.253" y="78.57"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 25.02 1.98 L 19.62 1.98 C 19.07 1.98 18.63 2.43 18.63 2.98 L 18.63 7.99 C 18.63 8.54 19.07 8.99 19.62 8.99 L 25.02 8.99 C 25.57 8.99 26.01 8.54 26.01 7.99 L 26.01 2.98 C 26.01 2.43 25.57 1.98 25.02 1.98 Z M 25.02 1.98 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="20.119" y="7.406"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 86.51 74.34 L 81.82 74.34 C 81.27 74.34 80.82 74.79 80.82 75.33 L 80.82 81.27 C 80.82 81.82 81.27 82.27 81.82 82.27 L 86.51 82.27 C 87.06 82.27 87.5 81.82 87.5 81.27 L 87.5 75.33 C 87.5 74.79 87.06 74.34 86.51 74.34 Z M 86.51 74.34 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="82.313" y="80.69"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 150.23 74.34 L 141.84 74.34 C 141.29 74.34 140.84 74.79 140.84 75.33 L 140.84 81.26 C 140.84 81.81 141.29 82.25 141.84 82.25 L 150.23 82.25 C 150.78 82.25 151.22 81.81 151.22 81.26 L 151.22 75.33 C 151.22 74.79 150.78 74.34 150.23 74.34 Z M 150.23 74.34 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="142.334" y="80.682"/>
 <use xlink:href="#glyph-1-2" x="146.033" y="80.682"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 212.1 74.34 L 203.71 74.34 C 203.16 74.34 202.71 74.79 202.71 75.33 L 202.71 81.27 C 202.71 81.82 203.16 82.27 203.71 82.27 L 212.1 82.27 C 212.65 82.27 213.09 81.82 213.09 81.27 L 213.09 75.33 C 213.09 74.79 212.65 74.34 212.1 74.34 Z M 212.1 74.34 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="204.204" y="80.69"/>
 <use xlink:href="#glyph-1-0" x="207.903" y="80.69"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 273.97 74.34 L 265.58 74.34 C 265.03 74.34 264.58 74.79 264.58 75.33 L 264.58 81.26 C 264.58 81.81 265.03 82.25 265.58 82.25 L 273.97 82.25 C 274.52 82.25 274.96 81.81 274.96 81.26 L 274.96 75.33 C 274.96 74.79 274.52 74.34 273.97 74.34 Z M 273.97 74.34 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="266.075" y="80.682"/>
 <use xlink:href="#glyph-1-2" x="269.774" y="80.682"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 18.52 97.76 L 3.23 97.76 C 2.68 97.76 2.23 98.2 2.23 98.75 L 2.23 104.69 C 2.23 105.24 2.68 105.69 3.23 105.69 L 18.52 105.69 C 19.07 105.69 19.52 105.24 19.52 104.69 L 19.52 98.75 C 19.52 98.2 19.07 97.76 18.52 97.76 Z M 18.52 97.76 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="3.725" y="104.109"/>
 <use xlink:href="#glyph-1-2" x="8.879" y="104.109"/>
 <use xlink:href="#glyph-1-5" x="12.578" y="104.109"/>
 <use xlink:href="#glyph-1-0" x="14.328" y="104.109"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 18.52 37.39 L 8.38 37.39 C 7.83 37.39 7.39 37.83 7.39 38.38 L 7.39 44.32 C 7.39 44.87 7.83 45.32 8.38 45.32 L 18.52 45.32 C 19.07 45.32 19.52 44.87 19.52 44.32 L 19.52 38.38 C 19.52 37.83 19.07 37.39 18.52 37.39 Z M 18.52 37.39 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="8.879" y="43.737"/>
 <use xlink:href="#glyph-1-5" x="12.578" y="43.737"/>

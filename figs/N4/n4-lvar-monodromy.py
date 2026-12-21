@@ -49,12 +49,12 @@ B = 1.9
 @figure("n4-lvar-monodromy", size=(HALF, H_IN), aspect="equal", alt=ALT)
 def monodromy(c):
     c.view(-B, B, -B, B)
-    c.axes(-1.7, 1.7, -1.7, 1.7, xlabel="y", ylabel="y'", xticks=(), yticks=(), zero="")
+    c.axes(-1.7, 1.7, -1.7, 1.7, xlabel="y", ylabel="y'", xticks=(), yticks=(), zero="", halo=True)
     for k, lab, pos in ((0, r"\rho_1 = -1.594", "below right"), (1, r"\rho_2 = -0.627", "above right")):
         v = V[:, k] / np.linalg.norm(V[:, k])
         if v[0] < 0:
             v = -v
         c.segment(tuple(map(float, -1.75 * v)), tuple(map(float, 1.75 * v)), color="muted", width=style.CTRL)
-        c.label(tuple(map(float, 1.55 * v)), lab, pos=pos, size="scriptsize")
+        c.label(tuple(map(float, 1.55 * v)), lab, pos=pos, size="scriptsize", halo=True)
     c.path([tuple(map(float, p)) for p in CIRC], color="ink", width=style.CTRL, dash="dashed", closed=True)
     c.path([tuple(map(float, p)) for p in IMG], color="accent", width=style.CURVE, closed=True)

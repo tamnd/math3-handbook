@@ -29,7 +29,7 @@ H_IN = 2.3
 @figure("n4-exu-maximal", size=(FULL, H_IN), panels=2, aspect="auto", alt=ALT)
 def maximal(a, b):
     a.view(-2.6, 2.7, -0.45, 2.75)
-    a.axes(-2.3, 2.3, 0, 2.4, xlabel="t", ylabel="y", xticks=[-2, -1, 1, 2], yticks=[1, 2])
+    a.axes(-2.3, 2.3, 0, 2.4, xlabel="t", ylabel="y", xticks=[-2, -1, 1, 2], yticks=[1, 2], halo=True)
     a.region([(-2.6, 0), (2.6, 0), (2.6, -0.45), (-2.6, -0.45)], color="muted")
     n = 400
     a.curve([(2 * math.cos(math.pi * (1 - i / n)), 2 * math.sin(math.pi * (1 - i / n))) for i in range(n + 1)])
@@ -41,7 +41,7 @@ def maximal(a, b):
     a.caption = r"$y' = -t/y$ on $y > 0$"
     b.view(-2.3, 2.4, -4.4, 4.6)
     b.axes(-2.1, 2.1, -4, 4, xlabel="t", ylabel="y", xticks=[-math.pi / 2, math.pi / 2],
-           xticklabels=[r"-\tfrac{\pi}{2}", r"\tfrac{\pi}{2}"], yticks=[-2, 2])
+           xticklabels=[r"-\tfrac{\pi}{2}", r"\tfrac{\pi}{2}"], yticks=[-2, 2], halo=True)
     tm = math.atan(4.2)
     b.curve([(-tm + 2 * tm * i / n, math.tan(-tm + 2 * tm * i / n)) for i in range(n + 1)])
     for s in (-1, 1):

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.38pt" height="136.74pt" viewBox="0 0 299.38 136.74">
 <!-- figure n4-strm-shooting from figs/N4/n4-strm-shooting.py, function shooting; fig:strm-shooting -->
-<metadata id="m3-figure">{"name": "n4-strm-shooting", "source": "figs/N4/n4-strm-shooting.py", "function": "shooting", "labels": ["fig:strm-shooting"], "sha256": "56c0cf3b105ba380c5e4537c3a874935860dfea678761051a774943bca90fdeb", "alt": "Three curves start at 0 with slope 1 on the interval from 0 to 1. For lambda = 14 the curve rises and falls but is still positive at t = 1. For the first eigenvalue, about 20.8, it ends exactly at 0. For lambda = 28 it crosses 0 before t = 1 and ends below the axis."}</metadata>
+<metadata id="m3-figure">{"name": "n4-strm-shooting", "source": "figs/N4/n4-strm-shooting.py", "function": "shooting", "labels": ["fig:strm-shooting"], "sha256": "01d9bd72854eddf97b0ac2261f4d325dae906eebdad1742d3c90c8de1723d130", "alt": "Three curves start at 0 with slope 1 on the interval from 0 to 1. For lambda = 14 the curve rises and falls but is still positive at t = 1. For the first eigenvalue, about 20.8, it ends exactly at 0. For lambda = 28 it crosses 0 before t = 1 and ends below the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -69,30 +69,37 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 208.58 -104.6 L 208.58 -101.6 " transform="matrix(0.998, 0, 0, -0.998, -4.857, -1.16)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 20.83 -62.79 L 23.81 -62.79 " transform="matrix(0.998, 0, 0, -0.998, -4.857, -1.16)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 20.83 -22.45 L 23.81 -22.45 " transform="matrix(0.998, 0, 0, -0.998, -4.857, -1.16)"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 286.17 103.34 L 282.46 103.34 C 281.91 103.34 281.47 103.78 281.47 104.33 L 281.47 110.43 C 281.47 110.98 281.91 111.43 282.46 111.43 L 286.17 111.43 C 286.71 111.43 287.16 110.98 287.16 110.43 L 287.16 104.33 C 287.16 103.78 286.71 103.34 286.17 103.34 Z M 286.17 103.34 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="282.959" y="109.849"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 20.35 2 L 14.52 2 C 13.97 2 13.53 2.45 13.53 2.99 L 13.53 10.01 C 13.53 10.56 13.97 11 14.52 11 L 20.35 11 C 20.89 11 21.34 10.56 21.34 10.01 L 21.34 2.99 C 21.34 2.45 20.89 2 20.35 2 Z M 20.35 2 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="15.018" y="7.418"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 115.43 104.5 L 105.29 104.5 C 104.74 104.5 104.3 104.94 104.3 105.49 L 104.3 111.43 C 104.3 111.98 104.74 112.43 105.29 112.43 L 115.43 112.43 C 115.98 112.43 116.43 111.98 116.43 111.43 L 116.43 105.49 C 116.43 104.94 115.98 104.5 115.43 104.5 Z M 115.43 104.5 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="105.787" y="110.849"/>
 <use xlink:href="#glyph-1-1" x="109.486" y="110.849"/>
 <use xlink:href="#glyph-1-2" x="111.235" y="110.849"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 205.63 104.5 L 200.94 104.5 C 200.39 104.5 199.95 104.94 199.95 105.49 L 199.95 111.34 C 199.95 111.89 200.39 112.33 200.94 112.33 L 205.63 112.33 C 206.18 112.33 206.63 111.89 206.63 111.34 L 206.63 105.49 C 206.63 104.94 206.18 104.5 205.63 104.5 Z M 205.63 104.5 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="201.438" y="110.825"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 13.64 57.54 L 3.5 57.54 C 2.95 57.54 2.5 57.99 2.5 58.54 L 2.5 64.46 C 2.5 65.01 2.95 65.46 3.5 65.46 L 13.64 65.46 C 14.19 65.46 14.63 65.01 14.63 64.46 L 14.63 58.54 C 14.63 57.99 14.19 57.54 13.64 57.54 Z M 13.64 57.54 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="3.994" y="63.885"/>
 <use xlink:href="#glyph-1-1" x="7.693" y="63.885"/>
 <use xlink:href="#glyph-1-4" x="9.442" y="63.885"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 13.64 17.29 L 3.5 17.29 C 2.95 17.29 2.5 17.73 2.5 18.28 L 2.5 24.21 C 2.5 24.76 2.95 25.2 3.5 25.2 L 13.64 25.2 C 14.19 25.2 14.63 24.76 14.63 24.21 L 14.63 18.28 C 14.63 17.73 14.19 17.29 13.64 17.29 Z M 13.64 17.29 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="3.994" y="23.631"/>
 <use xlink:href="#glyph-1-1" x="7.693" y="23.631"/>
 <use xlink:href="#glyph-1-5" x="9.442" y="23.631"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 228.74 55.91 L 206.66 55.91 C 206.11 55.91 205.66 56.36 205.66 56.91 L 205.66 63.55 C 205.66 64.09 206.11 64.54 206.66 64.54 L 228.74 64.54 C 229.29 64.54 229.74 64.09 229.74 63.55 L 229.74 56.91 C 229.74 56.36 229.29 55.91 228.74 55.91 Z M 228.74 55.91 "/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-1-6" x="207.156" y="62.954"/>
 </g>
@@ -103,6 +110,7 @@
 <use xlink:href="#glyph-1-3" x="220.844" y="62.954"/>
 <use xlink:href="#glyph-1-5" x="224.542" y="62.954"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 228.54 96.62 L 206.66 96.62 C 206.11 96.62 205.66 97.06 205.66 97.61 L 205.66 105.84 C 205.66 106.39 206.11 106.83 206.66 106.83 L 228.54 106.83 C 229.09 106.83 229.53 106.39 229.53 105.84 L 229.53 97.61 C 229.53 97.06 229.09 96.62 228.54 96.62 Z M 228.54 96.62 "/>
 <g fill="#b45309">
 <use xlink:href="#glyph-1-6" x="207.156" y="103.659"/>
 </g>
@@ -115,6 +123,7 @@
 <g fill="#b45309">
 <use xlink:href="#glyph-2-0" x="224.77" y="105.33"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 228.74 123.77 L 206.66 123.77 C 206.11 123.77 205.66 124.22 205.66 124.77 L 205.66 131.41 C 205.66 131.96 206.11 132.4 206.66 132.4 L 228.74 132.4 C 229.29 132.4 229.74 131.96 229.74 131.41 L 229.74 124.77 C 229.74 124.22 229.29 123.77 228.74 123.77 Z M 228.74 123.77 "/>
 <g fill="#0d9488">
 <use xlink:href="#glyph-1-6" x="207.156" y="130.817"/>
 </g>

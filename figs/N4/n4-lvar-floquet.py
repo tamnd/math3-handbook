@@ -51,11 +51,11 @@ H_IN = 2.2
 def floquet(c):
     c.view(-0.6, 10.2, -1.5, 18.5)
     c.axes(0, 3 * math.pi, 0, 17, xlabel="t", ylabel="y", xticks=[math.pi, 2 * math.pi, 3 * math.pi],
-           xticklabels=[r"\pi", r"2\pi", r"3\pi"], yticks=[5, 10, 15])
+           xticklabels=[r"\pi", r"2\pi", r"3\pi"], yticks=[5, 10, 15], halo=True)
     for j in (1, 2, 3):
         c.segment((j * math.pi, 0), (j * math.pi, 17), color="light", width=style.CTRL, dash="dotted")
     c.path([(float(t), float(p)) for t, p in zip(TS[::10], P[::10])], color="ink", width=style.VECTOR,
            dash="dashed")
     c.path([(float(t), float(y)) for t, y in zip(TS[::10], Y[::10])], color="accent", width=style.CURVE)
-    c.label((1.2, float(P[800]) + 0.3), "p(t)", pos="above", size="footnotesize")
-    c.label((8.6, float(Y[5480])), "y(t)", pos="left", color="accent", size="footnotesize")
+    c.label((1.2, float(P[800]) + 0.3), "p(t)", pos="above", size="footnotesize", halo=True)
+    c.label((8.6, float(Y[5480])), "y(t)", pos="left", color="accent", size="footnotesize", halo=True)

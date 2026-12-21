@@ -51,7 +51,7 @@ H_IN = 2.5
 @figure("n4-foe-exact-levels", size=(WIDE, H_IN), aspect="auto", alt=ALT)
 def exact_levels(c):
     c.view(T0 - 0.2, T1 + 0.6, Y0 - 0.2, Y1 + 0.4)
-    c.axes(T0, T1, Y0, Y1, xlabel="t", ylabel="y", xticks=[-3, -2, -1, 1, 2, 3], yticks=[-1, 1])
+    c.axes(T0, T1, Y0, Y1, xlabel="t", ylabel="y", xticks=[-3, -2, -1, 1, 2, 3], yticks=[-1, 1], halo=True)
     half = 0.1
     for i in range(-12, 13):
         for j in range(-7, 8):
@@ -66,4 +66,4 @@ def exact_levels(c):
         c.function(level(cc), T0, T1, n=240, color="accent" if cc == 1 else "ink",
                    width=style.CURVE if cc == 1 else style.VECTOR)
     c.point((0, 1), color="accent")
-    c.label((0, 1), r"(0, 1)", pos="above right", color="accent", size="footnotesize")
+    c.label((0, 1), r"(0, 1)", pos="above right", color="accent", size="footnotesize", halo=True)

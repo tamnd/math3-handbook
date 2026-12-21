@@ -32,7 +32,7 @@ RS = np.linspace(-1.5, 3.0, 181)
 
 def panel(c, nu, cap):
     c.view(-1.8, 3.4, -1.35, 3.3)
-    c.axes(-1.6, 3.2, -1.2, 3.1, xlabel="r", ylabel="F", xticks=[-1, 1, 2, 3], yticks=[-1, 1, 2])
+    c.axes(-1.6, 3.2, -1.2, 3.1, xlabel="r", ylabel="F", xticks=[-1, 1, 2, 3], yticks=[-1, 1, 2], halo=True)
     nf = float(nu)
     pts = [(float(r), float(r * r - nf * nf)) for r in RS if r * r - nf * nf <= 3.1]
     c.path(pts, color="series1", width=style.CURVE)

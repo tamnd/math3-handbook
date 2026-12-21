@@ -57,7 +57,7 @@ H_IN = 2.0
 def besselzeros(c):
     c.view(-1.2, 22.2, -1.0, 1.02)
     c.axes(0, 21.6, -0.92, 0.95, xlabel="x", ylabel="u", xticks=[5, 10, 15, 20], yticks=[-0.5, 0.5],
-           over=0.05)
+           over=0.05, halo=True)
     c.path([(float(x), math.sqrt(x) * y) for x, y in zip(XS, J0)], color="series1", width=style.CURVE)
     c.path([(float(x), math.sqrt(x) * y) for x, y in zip(XS, J1)], color="series2", width=style.VECTOR, dash="dashed")
     for z in Z0:

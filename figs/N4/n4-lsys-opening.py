@@ -37,7 +37,7 @@ H_IN = 2.8
 def opening(top, bot):
     for c, i, env, lab in ((top, 0, np.cos, "x_1"), (bot, 1, np.sin, "x_2")):
         c.view(-3, T1 + 4, -1.35, 1.45)
-        c.axes(0, T1, -1.2, 1.2, xlabel="t", ylabel=lab, xticks=[10, 20, 30, 40, 50, 60], yticks=[-1, 1])
+        c.axes(0, T1, -1.2, 1.2, xlabel="t", ylabel=lab, xticks=[10, 20, 30, 40, 50, 60], yticks=[-1, 1], halo=True)
         for sg in (1, -1):
             c.curve([(t, sg * env(D * t)) for t in TS[::10]], color="muted", width=style.CTRL, dash="dashed")
         c.curve(list(zip(TS, X[:, i], strict=True)), color="accent", width=style.VECTOR)

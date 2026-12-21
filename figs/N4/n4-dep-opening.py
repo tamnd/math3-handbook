@@ -38,7 +38,7 @@ H_IN = 2.3
 @figure("n4-dep-opening", size=(WIDE, H_IN), aspect="auto", alt=ALT)
 def opening(c):
     c.view(-1.5, 32.2, -23, 23)
-    c.axes(0, 30, -20, 20, xlabel="t", ylabel="x", xticks=[10, 20], yticks=[-20, -10, 10, 20])
+    c.axes(0, 30, -20, 20, xlabel="t", ylabel="x", xticks=[10, 20], yticks=[-20, -10, 10, 20], halo=True)
     c.segment((T_SEP, -21), (T_SEP, 21), color="muted", width=style.CTRL, dash="dashed")
     c.path([(float(t), float(x)) for t, x in zip(TS[::5], A[::5, 0])], color="series1", width=style.VECTOR)
     c.path([(float(t), float(x)) for t, x in zip(TS[::5], B[::5, 0])], color="series2", width=style.VECTOR)
