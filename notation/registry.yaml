@@ -1769,6 +1769,8 @@ symbols:
         meaning: a norm named by its subscript, the p-norm of a vector, the operator norm of a matrix, the Frobenius norm with F, a Schatten norm with S_p, a Ky Fan norm with (k) and the dual norm with D
       - scope: N6/08-lp-spaces
         meaning: the L^p norm of a function f named by its subscript, with \infty the essential supremum of |f|
+      - scope: N8/03-l2-theory
+        meaning: a norm of a function on the circle named by its subscript, the L^p norm with p, the uniform norm with \infty and the Sobolev norm with H^s
   - latex: 'B_{.} .'
     meaning: the Bernstein polynomial of degree n of a function f on [0, 1], as B_n f
     concept: bernstein-polynomial
@@ -3154,6 +3156,9 @@ symbols:
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
     concept: sequence-space
     volume: N3
+    local:
+      - scope: N8/03-l2-theory
+        meaning: the Hilbert space \ell^2(Z) of the complex two-sided sequences c with the sum of |c_n|^2 finite
   - latex: 'd_H(u, v)'
     meaning: the Hamming distance of two words of the same length, the number of places where they differ
     concept: hamming-distance
@@ -6139,6 +6144,8 @@ symbols:
     local:
       - scope: G5
         meaning: the n-th cohomology H^n(C; G) of a cochain complex, the singular cohomology H^n(X; G) of a space and H^n(X, A; G) of a pair
+      - scope: N8/03-l2-theory
+        meaning: the Sobolev space H^s(T) of order s on the circle, the f in L^2 with the sum of (1 + n^2)^s |\hat f(n)|^2 finite
   - latex: '[\omega]'
     meaning: the cohomology class of a closed form omega
     concept: cohomology-class
@@ -6522,6 +6529,9 @@ symbols:
   - latex: '\hat{.}'
     meaning: the self-delimiting code 1^{|s|} 0 s of a binary string s, as \hat{s}
     volume: F5
+    local:
+      - scope: N8/03-l2-theory
+        meaning: the n-th Fourier-Stieltjes coefficient of a measure mu on the circle, the integral of e^{-in theta} d mu, as \hat\mu(n)
   - latex: '\Omega_{.}'
     meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
     concept: chaitin-omega
@@ -6881,6 +6891,9 @@ symbols:
     meaning: the set of the triples (a, b, c) of rationals with a^2 + b^2 = c^2 and ab/2 = n, as \mathcal{T}_n
     concept: congruent-number-curve
     volume: T4
+    local:
+      - scope: N8/03-l2-theory
+        meaning: the space of the trigonometric polynomials of degree at most N, as \mathcal{T}_N
   - latex: 'E^{(.)}'
     meaning: the quadratic twist dy^2 = x^3 + ax + b of an elliptic curve E by d, as E^{(d)}
     concept: quadratic-twist

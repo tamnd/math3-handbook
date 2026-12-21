@@ -8403,3 +8403,63 @@
     vi: []
   home: N8/02-convergence-summability/07-fejr-gibbs
   prerequisites: [dirichlet-kernel, uniform-convergence, fejer-kernel]
+- id: riesz-fischer-circle
+  term:
+    en: Riesz-Fischer theorem for the circle
+    vi: định lý Riesz-Fischer trên đường tròn
+  forms:
+    en: [Riesz-Fischer theorem on the circle]
+    vi: []
+  home: N8/03-l2-theory/03-ltwo-riesz-fischer
+  prerequisites: [fourier-coefficient, lp-space, complete-orthonormal-system, parseval-identity, unitary-operator]
+  mathlib: fourierBasis_repr
+- id: sobolev-space-circle
+  term:
+    en: Sobolev space on the circle
+    vi: không gian Sobolev trên đường tròn
+  forms:
+    en: [Sobolev spaces on the circle]
+    vi: [các không gian Sobolev trên đường tròn]
+  home: N8/03-l2-theory/04-ltwo-sobolev
+  prerequisites: [fourier-coefficient, lp-space, hilbert-space, absolutely-continuous-function]
+  mathlib: none
+- id: bernstein-absolute-convergence
+  term:
+    en: Bernstein's theorem on absolute convergence
+    vi: định lý Bernstein về hội tụ tuyệt đối
+  forms:
+    en: [Bernstein's theorem on absolutely convergent Fourier series]
+    vi: []
+  home: N8/03-l2-theory/05-ltwo-absolute
+  prerequisites: [holder-continuous, fourier-series, parseval-identity, absolute-convergence]
+  mathlib: none
+- id: fourier-stieltjes-coefficient
+  term:
+    en: Fourier-Stieltjes coefficient
+    vi: hệ số Fourier-Stieltjes
+  forms:
+    en: [Fourier-Stieltjes coefficients]
+    vi: [các hệ số Fourier-Stieltjes]
+  home: N8/03-l2-theory/06-ltwo-measures
+  prerequisites: [radon-measure, signed-measure, fourier-coefficient]
+  mathlib: none
+- id: positive-definite-sequence
+  term:
+    en: positive definite sequence
+    vi: dãy xác định dương
+  forms:
+    en: [positive definite sequences]
+    vi: [các dãy xác định dương]
+  home: N8/03-l2-theory/06-ltwo-measures
+  prerequisites: [positive-definite, fourier-stieltjes-coefficient]
+  mathlib: none
+- id: herglotz-theorem
+  term:
+    en: Herglotz's theorem
+    vi: định lý Herglotz
+  forms:
+    en: [theorem of Herglotz, Herglotz theorem]
+    vi: [định lý của Herglotz]
+  home: N8/03-l2-theory/06-ltwo-measures
+  prerequisites: [positive-definite-sequence, fourier-stieltjes-coefficient, positive-linear-functional, radon-measure, weak-star-topology, fejer-kernel]
+  mathlib: none

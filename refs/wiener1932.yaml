@@ -1,0 +1,12 @@
+key: wiener1932
+type: article
+authors: [Norbert Wiener]
+title: Tauberian theorems
+journal: Annals of Mathematics, Second Series
+volume: 33
+number: 1
+year: 1932
+pages: 1-100
+doi: 10.2307/1968102
+open: false
+note: Proves the general Tauberian theorem for the line and the lemma that the reciprocal of a nowhere vanishing function with an absolutely convergent Fourier series has an absolutely convergent Fourier series.
