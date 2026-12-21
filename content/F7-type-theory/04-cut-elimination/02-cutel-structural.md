@@ -4,7 +4,7 @@ title: Structural rules
 
 Gentzen's calculus had three rules that do not mention a connective, the *structural rules*. Exchange changes the order of the formulas on the left, and LJ does not need it, since its left sides are multisets. The other two are weakening and contraction:
 $$ \dfrac{\Gamma \Rightarrow C}{\Gamma, A \Rightarrow C}\ \mathrm{W} \qquad\qquad \dfrac{\Gamma, A, A \Rightarrow C}{\Gamma, A \Rightarrow C}\ \mathrm{C} $$
-Weakening adds an assumption that is not used, and contraction uses one assumption twice. This section shows that LJ does not need them as rules: whenever the premise is derivable in LJ, so is the conclusion, with a derivation that is no higher. Then it adds the rule that the rest of the chapter is about, the cut.
+Weakening adds an assumption that is not used, and contraction uses one assumption twice. This section shows that LJ does not need them as rules, and then adds the rule that the rest of the chapter is about, the cut.
 
 A rule is *admissible* in LJ if its conclusion is derivable whenever its premises are. It is *height-preserving admissible* if, moreover, a derivation of the premise of height $h$ gives a derivation of the conclusion of height at most $h$.
 
@@ -129,8 +129,6 @@ func Contract(d *Deriv, a *P) *Deriv {
     return mk(g, c, LImp, a, p0, p1)
 }
 ```
-
-The proof of contraction needs the inversions to be height-preserving: the induction hypothesis applies to the inverted derivation only because it is no higher than the premise. The same will hold in the proof of the Hauptsatz.
 
 ## The cut rule
 

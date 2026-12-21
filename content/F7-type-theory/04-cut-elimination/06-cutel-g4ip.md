@@ -2,7 +2,7 @@
 title: A calculus without loops
 ---
 
-A search in LJ can run for ever, and the proof of @prop:cutel-decidable stops it only with a bound that grows as $s \cdot 2^s$. This section gives the calculus G4ip of Dyckhoff [@dyckhoff1992], found also by Hudelmaier [@hudelmaier1993], in which every premise is smaller than its conclusion. A search in it stops on every sequent, with no bound and no check for loops, and it is the search that Lean's tactic `itauto` runs.
+A search in LJ can run for ever, and the proof of @prop:cutel-decidable stops it only with a bound that grows as $s \cdot 2^s$. This section gives the calculus G4ip of Dyckhoff [@dyckhoff1992], found also by Hudelmaier [@hudelmaier1993], in which every premise is smaller than its conclusion. A search in it stops on every sequent, with no bound and no check for loops.
 
 ## Where LJ loops
 
@@ -60,7 +60,7 @@ The function `ToLJ` is the first half of the proof, and `Eliminate` then makes a
 
 ## The prover
 
-The prover tries the rules in an order that saves work. A rule is *invertible* if its premises are derivable whenever its conclusion is; then the search can apply it and never go back. In G4ip, every rule is invertible except $\mathrm{R}{\vee}_1$, $\mathrm{R}{\vee}_2$ and $\mathrm{L}{\to}{\to}$, and the right premise of $\mathrm{L}{\to}{\to}$ is derivable whenever its conclusion is [@dyckhoff1992]. So only these three rules need a second try.
+The prover tries the rules in an order that saves work: the search can apply an invertible rule (@sec:cutel-structural) and never go back. In G4ip, every rule is invertible except $\mathrm{R}{\vee}_1$, $\mathrm{R}{\vee}_2$ and $\mathrm{L}{\to}{\to}$, and the right premise of $\mathrm{L}{\to}{\to}$ is derivable whenever its conclusion is [@dyckhoff1992]. So only these three rules need a second try.
 
 ::: algorithm alg:cutel-g4ip (Search in G4ip)
 Input: a sequent $\Gamma \Rightarrow C$. Output: a derivation in G4ip, or a branch on which the search failed.
