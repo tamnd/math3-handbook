@@ -1,10 +1,10 @@
 """F6, Chapter 12, fig:shv-equalizer. The sheaf condition as an equalizer.
 
-(a) For a cover of U by open sets U_i, the map e : F(U) → ∏ F(U_i) restricts a section to each U_i, and the two maps
+(a) For a cover of U by open sets U_i, the map e : F(U) → ∏ F(U_i) restricts a section to each U_i. The two maps
 p, q : ∏ F(U_i) ⇉ ∏ F(U_i ∩ U_j) restrict the i-th and the j-th entry to U_i ∩ U_j. F is a sheaf when e is an
 equalizer of p and q for each cover. (b) The cover of {a, b} by {a} and {b} in the span space. Since {a} ∩ {b} = ∅,
-all 4 pairs are compatible. For the presheaf F of open subsets, e is a bijection onto them. For the constant presheaf P
-with the value {0, 1}, e hits only the 2 pairs (0, 0) and (1, 1).
+all 4 pairs are compatible. For the presheaf F of open subsets, e is a bijection onto them. For the constant presheaf
+P with the value {0, 1}, e hits only the 2 pairs (0, 0) and (1, 1).
 """
 
 from itertools import product

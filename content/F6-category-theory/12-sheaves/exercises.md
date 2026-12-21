@@ -59,7 +59,7 @@ Let $f \colon X \to Y$ and $g \colon Y \to Z$ be continuous. Prove that $(g \cir
 :::
 
 ::: exercise exr:shv-leray {level=4 source=leray1946}
-Leray's first sheaves assigned groups to the closed sets of a space. For a closed set $K \subseteq \mathbb{R}$, show that each continuous function on $K$ extends to $\mathbb{R}$, by linear interpolation on the bounded gaps. Show that the map from $\operatorname{colim}_{U \supseteq K} C(U)$ to $C(K)$ is onto, and that it is not injective for $K = \{0\}$.
+Leray's first sheaves assigned modules to the closed sets of a space. For a closed set $K \subseteq \mathbb{R}$, show that each continuous function on $K$ extends to $\mathbb{R}$, by linear interpolation on the bounded gaps. Show that the map from $\operatorname{colim}_{U \supseteq K} C(U)$ to $C(K)$ is onto, and that it is not injective for $K = \{0\}$.
 :::
 
 ::: exercise exr:shv-godement {level=4 source=godement1958}

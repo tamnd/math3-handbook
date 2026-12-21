@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.22pt" height="97.1pt" viewBox="0 0 356.22 97.1">
 <!-- figure f6-shv-equalizer from figs/F6/f6-shv-equalizer.py, function equalizer; fig:shv-equalizer -->
-<metadata id="m3-figure">{"name": "f6-shv-equalizer", "source": "figs/F6/f6-shv-equalizer.py", "function": "equalizer", "labels": ["fig:shv-equalizer"], "sha256": "de046775aedc244c6172c8ebff845d550bb7c1f42d4beb2c6d5a6a709f5b990f", "alt": "Left: F of U, an arrow e to the product of the F of U i, and two parallel arrows p and q from it to the product of the F of the intersections. Right: two pictures of dots. In the first, four dots on the left go by arrows to four dots on the right, one each. In the second, two dots 0 and 1 on the left go to the pairs 0 0 and 1 1 among the four pairs on the right; the pairs 0 1 and 1 0 are hit by no arrow."}</metadata>
+<metadata id="m3-figure">{"name": "f6-shv-equalizer", "source": "figs/F6/f6-shv-equalizer.py", "function": "equalizer", "labels": ["fig:shv-equalizer"], "sha256": "b70a06de76aec14c6215f23126bde5de23820f5eeabfaec8beacbf167377be1d", "alt": "Left: F of U, an arrow e to the product of the F of U i, and two parallel arrows p and q from it to the product of the F of the intersections. Right: two pictures of dots. In the first, four dots on the left go by arrows to four dots on the right, one each. In the second, two dots 0 and 1 on the left go to the pairs 0 0 and 1 1 among the four pairs on the right; the pairs 0 1 and 1 0 are hit by no arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="341.97pt" height="121.01pt" viewBox="0 0 341.97 121.01">
 <!-- figure f6-shv-covering from figs/F6/f6-shv-covering.py, function covering; fig:shv-covering -->
-<metadata id="m3-figure">{"name": "f6-shv-covering", "source": "figs/F6/f6-shv-covering.py", "function": "covering", "labels": ["fig:shv-covering"], "sha256": "ce8200b6034d600571e09fdeb5012937dad62766ba249a7ab2a2d7d4620cd31f", "alt": "Left: an ellipse, the circle seen at an angle, and above it a helix that winds around it three times. A highlighted arc on the ellipse has three highlighted pieces of the helix above it, one on each turn. Right: a box with the angle from 0 to 2 pi on the horizontal axis and parallel slanted lines, the graphs of theta over 2 pi plus n. Over an interval of angles, three short pieces of these lines are highlighted."}</metadata>
+<metadata id="m3-figure">{"name": "f6-shv-covering", "source": "figs/F6/f6-shv-covering.py", "function": "covering", "labels": ["fig:shv-covering"], "sha256": "be3de329eee954ad1b21c35e3ea7b12bb87cc7ceb93c0cc8b7ea2250535cf5b9", "alt": "Left: an ellipse, the circle seen at an angle, and above it a helix that winds around it three times. A highlighted arc on the ellipse has three highlighted pieces of the helix above it, one on each turn. Right: a box with the angle from 0 to 2 pi on the horizontal axis and parallel slanted lines, the graphs of theta over 2 pi plus n. Over an interval of angles, three short pieces of these lines are highlighted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

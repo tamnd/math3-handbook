@@ -62,7 +62,7 @@ walk = func(x int) {
 walk(0)
 ```
 
-The tests run the function on three presheaves for each of the $29$ topologies on $3$ points. In each case the result passes @alg:shv-check, the stalks do not change, and $\eta$ is a bijection on every open set exactly when the presheaf is a sheaf.
+The tests run the function on three presheaves for each of the $29$ topologies on $3$ points. In each case the result passes @alg:shv-check, the stalks do not change, and $\eta$ is a bijection on every open set when the presheaf is a sheaf.
 
 ::: example ex:shv-sheafify (Three sheafifications)
 1. *The span space.* For the constant presheaf $P$ with the value $\{0, 1\}$, @eq:shv-finite-sheafify gives the sets of @fig:shv-sheafification. The only change is over $\{a, b\}$, where the $2$ constants become all $4$ pairs.
@@ -71,10 +71,10 @@ The tests run the function on three presheaves for each of the $29$ topologies o
 :::
 
 ::: figure fig:shv-sheafification {fig=f6-shv-sheafification width=0.95}
-The constant presheaf on the span space and its sheafification. Left: the constant presheaf $P$ with $P(U) = \{0, 1\}$ for $U \ne \varnothing$ and $P(\varnothing)$ a point, with the identity maps as restrictions between nonempty open sets. The sets have $1$, $2$, $2$, $2$ and $2$ elements, and gluing fails for the cover of $\{a, b\}$ by $\{a\}$ and $\{b\}$. Right: the sheafification $P^{\#}$ has $1$, $2$, $2$, $4$ and $2$ elements: $P^{\#}(\{a, b\})$ is the set of all $4$ pairs, while $P^{\#}(X) = \{0, 1\}$, since $X$ is the smallest open set that contains $c$. The unit $P \to P^{\#}$ is a bijection on each open set except $\{a, b\}$.
+The constant presheaf on the span space and its sheafification. Left: the constant presheaf $P$ with $P(U) = \{0, 1\}$ for $U \ne \varnothing$ and $P(\varnothing)$ a point, with the identity maps as restrictions between nonempty open sets. The sets have $1$, $2$, $2$, $2$ and $2$ elements, and gluing fails for the cover of $\{a, b\}$ by $\{a\}$ and $\{b\}$. Right: the sheafification $P^{\#}$ has $1$, $2$, $2$, $4$ and $2$ elements. Here $P^{\#}(\{a, b\})$ is the set of all $4$ pairs, while $P^{\#}(X) = \{0, 1\}$, since $X$ is the smallest open set that contains $c$. The unit $P \to P^{\#}$ is a bijection on each open set except $\{a, b\}$.
 :::
 
-The first instance holds on every space.
+The first two instances are cases of a fact that holds on every space.
 
 ::: proposition prop:shv-constant (The sheaf of the constant presheaf)
 For each set $A$, the sheafification of the constant presheaf $P_A$ is the constant sheaf $\underline{A}$. If $U$ has $n$ components and each is open, then $\underline{A}(U) \cong A^n$.
@@ -92,7 +92,7 @@ On all $29$ topologies on $3$ points, the program finds $|\underline{\{0, 1\}}(U
 Let $x \in X$ and let $A$ be a set. The **skyscraper sheaf** $x_\ast A$ has $x_\ast A(U) = A$ when $x \in U$ and a one-point set when $x \notin U$. Its restriction maps are the identity of $A$ and the maps to a point.
 :::
 
-It is a sheaf: a cover of an open set $U$ with $x \in U$ has a member $U_i$ that contains $x$, and a compatible family glues to its entry there. Its stalk at $y$ is $A$ when every open set around $y$ contains $x$, that is, when $y$ lies in the closure of $\{x\}$, and a point otherwise. @fig:shv-skyscraper shows two instances, and on the Sierpiński space $1_\ast A$ has the stalk $A$ at both points.
+It is a sheaf: a cover of an open set $U$ with $x \in U$ has a member $U_i$ that contains $x$. Restriction to $U_i$ is the identity of $A$, so locality holds, and a compatible family glues to its entry there. Its stalk at $y$ is $A$ when every open set around $y$ contains $x$, that is, when $y$ lies in the closure of $\{x\}$, and a point otherwise. @fig:shv-skyscraper shows two instances, and on the Sierpiński space $1_\ast A$ has the stalk $A$ at both points.
 
 ::: figure fig:shv-skyscraper {fig=f6-shv-skyscraper width=0.95}
 Skyscraper sheaves. Left: the skyscraper sheaf at $0$ on $\mathbb{R}$ with the value $A$: $F(U) = A$ when $0 \in U$, and $F(U)$ is a point when $0 \notin U$. Its stalk is $A$ at $0$ and a point at each $x \ne 0$. Right: the skyscraper sheaf at $a$ on the span space, with $|A| = 3$. The sets $F(\varnothing)$, $F(\{a\})$, $F(\{b\})$, $F(\{a, b\})$, $F(X)$ have $1$, $3$, $1$, $3$ and $3$ elements. The stalks are $A$ at $a$ and at $c$, and a point at $b$, since the closure of $\{a\}$ is $\{a, c\}$.
@@ -107,9 +107,15 @@ The category $\mathsf{Sh}(X, \mathsf{Ab})$ is abelian (@def:abc-abelian). The ke
 :::
 
 ::: proof
-Sums of morphisms are taken sectionwise, and $U \mapsto F(U) \times G(U)$ is a sheaf, the direct sum. If $\varphi(s)$ is $0$ on each set of a cover, it is $0$ by locality, so the kernels $\ker \varphi_U$ form a sheaf, and it is the kernel in $\mathsf{Sh}(X, \mathsf{Ab})$. The presheaf quotient $Q$ is a cokernel among presheaves. Sheafification is a left adjoint, so it preserves colimits (@thm:adj-preserves-limits), and $Q^{\#}$ is the cokernel among sheaves. A stalk is a filtered colimit, and filtered colimits of abelian groups commute with finite limits (@thm:lim-filtered-commute) and with colimits. With $Q_x \cong Q^{\#}_x$, the kernel and the cokernel of $\varphi$ have the stalks $\ker \varphi_x$ and $G_x / \varphi_x(F_x)$.
+Sums of morphisms are taken sectionwise, and $U \mapsto F(U) \times G(U)$ is a sheaf, the direct sum. If $\varphi(s)$ is $0$ on each set of a cover, it is $0$ by locality, so the kernels $\ker \varphi_U$ form a sheaf, and it is the kernel in $\mathsf{Sh}(X, \mathsf{Ab})$. The presheaf quotient $Q$ is a cokernel among presheaves. Sheafification is a left adjoint, so it preserves colimits (@thm:adj-preserves-limits), and $Q^{\#}$ is the cokernel among sheaves. A stalk is a filtered colimit. Filtered colimits and finite limits of abelian groups are computed on the underlying sets, so they commute by @thm:lim-filtered-commute, and colimits commute with colimits. With $Q_x \cong Q^{\#}_x$, the kernel and the cokernel of $\varphi$ have the stalks $\ker \varphi_x$ and $G_x / \varphi_x(F_x)$.
 
 Let $\varphi$ be a monomorphism, so that its kernel is $0$. The canonical morphism from $F$ to the kernel of $G \to \operatorname{coker} \varphi$ is a bijection on each stalk, since this holds for abelian groups. So it is an isomorphism by @thm:shv-stalks-iso. Dually, an epimorphism is the cokernel of its kernel. Exactness compares an image with a kernel, and both commute with stalks, so @thm:shv-stalks-iso decides it on stalks.
+:::
+
+::: example ex:shv-abelian (Kernels and cokernels of sheaves)
+1. *A kernel.* Let $S$ be the sheaf of smooth functions on the open sets of $\mathbb{R}$, and $\partial \colon S \to S$ the derivative, a morphism of sheaves of abelian groups. A smooth function with derivative $0$ is constant on each component, so $\ker \partial = \underline{\mathbb{R}}$.
+2. *A cokernel without sheafification.* An open set of $\mathbb{R}$ is a disjoint union of open intervals, and on each interval a smooth function has a smooth antiderivative. So each $\partial_U$ is onto, the presheaf cokernel is $0$, and $0 \to \underline{\mathbb{R}} \to S \to S \to 0$ is exact on every open set.
+3. *A cokernel with sheafification.* In @prop:shv-exponential, the presheaf cokernel of $\exp$ is $0$ on each small disk and not $0$ on $\mathbb{C} \setminus \{0\}$. The cokernel in $\mathsf{Sh}(X, \mathsf{Ab})$ is its sheafification, which is $0$.
 :::
 
 The cokernel needs the sheafification: the presheaf quotient need not be a sheaf, even when every stalk map is onto.

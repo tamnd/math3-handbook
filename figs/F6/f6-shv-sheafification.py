@@ -2,7 +2,7 @@
 
 (a) The constant presheaf P with P(U) = {0, 1} for U ≠ ∅ and P(∅) a point, with the identity maps as restrictions
 between nonempty open sets. The sets have 1, 2, 2, 2 and 2 elements, and gluing fails for the cover of {a, b} by {a}
-and {b}. (b) The sheafification P^# has 1, 2, 2, 4 and 2 elements: P^#({a, b}) is the set of all 4 pairs, while
+and {b}. (b) The sheafification P^# has 1, 2, 2, 4 and 2 elements. Here P^#({a, b}) is the set of all 4 pairs, while
 P^#(X) = {0, 1}, since X is the smallest open set that contains c. The unit P → P^# is a bijection on each open set
 except {a, b}.
 """

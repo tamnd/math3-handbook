@@ -10,7 +10,7 @@ Gabriel and Ulmer studied Kan extensions and dense functors in their book on loc
 
 ## Where it goes
 
-Chapter 12 studies the presheaves and the sheaves on a topological space. The extension along the Yoneda embedding gives the geometric realization of a simplicial set. When it starts from the chains $[n]$ as categories, its right adjoint is the nerve of a category, and G5 develops these simplicial methods. The volume A6 treats the tensor product of modules, which is a coend.
+Chapter 12 studies the presheaves and the sheaves on a topological space. The extension along the Yoneda embedding gives the geometric realization of a simplicial set. For the functor that sends $[n]$ to the chain $[n]$ as a category, the right adjoint of the extension is the nerve of a category, and G5 develops these simplicial methods. The volume A6 treats the tensor product of modules, which is a coend.
 
 The package `kan` implements the algorithms of @sec:kan-compute, and its tests check the results of this chapter on small categories and groups.
 

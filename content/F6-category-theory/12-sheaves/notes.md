@@ -6,13 +6,13 @@ title: Notes
 
 Leray introduced sheaves, under the name faisceaux, in his notes of 1946 on the homology of a continuous map, together with spectral sequences [@leray1946]. His sheaves assigned modules to the closed sets of a space. Cartan's seminar moved the definition to open sets, and the étalé space of @sec:shv-etale became a standard way to define a sheaf.
 
-Serre's paper on coherent sheaves brought sheaves into algebraic geometry, with the Zariski topology and sheaves of modules over the sheaf of regular functions [@serre1955]. Godement's book made sheaf theory and its cohomology a standard tool [@godement1958]. The exact sequence of @prop:shv-exponential is the first instance of the long exact sequences of that cohomology.
+Serre's paper on coherent sheaves brought sheaves into algebraic geometry, with the Zariski topology and sheaves of modules over the sheaf of regular functions [@serre1955]. Godement's book made sheaf theory and its cohomology a standard tool [@godement1958]. The exact sequence of @prop:shv-exponential gives a standard example of the long exact sequences of that cohomology.
 
 ## Where it goes
 
 G13 builds schemes from sheaves of rings on spaces, G7 uses the sheaves of smooth functions on manifolds, and G5 relates locally constant sheaves to covering spaces. The sheaf condition depends only on the covers. Replacing the open sets by the objects of a category with a notion of cover gives sheaves on a site and the toposes of Grothendieck.
 
-The package `sheaf` implements the algorithms of the chapter, and its tests check the counts of @sec:shv-sheaves and the claims of @thm:shv-sheafification on all $29$ topologies on $3$ points.
+The package `sheaf` implements the algorithms of the chapter, and its tests check the counts of @sec:shv-sheaves on the Sierpiński and span spaces. On all $29$ topologies on $3$ points, they check that the sheafification is a sheaf with the same stalks.
 
 ## Mathlib
 

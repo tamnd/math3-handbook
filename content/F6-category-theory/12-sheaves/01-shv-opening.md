@@ -2,7 +2,7 @@
 title: Functions on open sets
 ---
 
-This section looks at functions defined on the open sets of $\mathbb{R}$, and asks when functions defined on the pieces of a cover come from one function on the union. The answer depends on the kind of function, and the rest of the chapter turns it into a definition.
+This section looks at functions defined on the open sets of $\mathbb{R}$, and asks when functions defined on the pieces of a cover come from one function on the union. The answer depends on the class of functions, and the rest of the chapter turns it into a definition.
 
 ## Restriction and gluing
 

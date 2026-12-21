@@ -12,7 +12,7 @@ The open sets of a space are ordered by inclusion, and an order is a category (@
 Let $X$ be a [[topological-space|topological space]]. The **category of open sets** $\mathsf{Open}(X)$ has the open sets of $X$ as objects and exactly one morphism $U \to V$ when $U \subseteq V$, and none otherwise.
 :::
 
-Composition is the transitivity of inclusion, and the identity of $U$ is $U \subseteq U$. The empty set is an initial object and $X$ is a terminal object. Two open sets $U$ and $V$ have the product $U \cap V$ and the coproduct $U \cup V$, since a set lies inside both exactly when it lies inside $U \cap V$.
+Composition is the transitivity of inclusion, and the identity of $U$ is $U \subseteq U$. The empty set is an initial object and $X$ is a terminal object. Two open sets $U$ and $V$ have the product $U \cap V$ and the coproduct $U \cup V$, since an open set lies inside both exactly when it lies inside $U \cap V$, and contains both exactly when it contains $U \cup V$.
 
 ::: example ex:shv-open-sets (Three categories of open sets)
 1. *The line.* In $\mathsf{Open}(\mathbb{R})$ there are morphisms $(0, 1) \to (0, 2) \to \mathbb{R}$ and none from $(0, 2)$ to $(0, 1)$. Each family of open sets has a coproduct, its union. The intervals $(-1/n, 1/n)$ have the intersection $\{0\}$, which is not open, and their product in $\mathsf{Open}(\mathbb{R})$ is $\varnothing$, the largest open set inside all of them.
@@ -20,7 +20,7 @@ Composition is the transitivity of inclusion, and the identity of $U$ is $U \sub
 3. *The Sierpiński space.* The space $S = \{0, 1\}$ with the open sets $\varnothing$, $\{1\}$ and $S$ (@ex:tmap-sierpinski) has the category $\varnothing \to \{1\} \to S$, with $3$ objects and $6$ morphisms.
 :::
 
-In a finite space each point $x$ lies in a smallest open set $U_x$, the intersection of the finitely many open sets that contain $x$. The open sets are then the unions of the sets $U_x$. The **span space** is the set $X = \{a, b, c\}$ with the open sets $\varnothing$, $\{a\}$, $\{b\}$, $\{a, b\}$ and $X$, so $U_a = \{a\}$, $U_b = \{b\}$ and $U_c = X$. @fig:shv-open-sets draws it with its category of open sets. The space has its name from @prop:shv-finite, where its sheaves turn out to be spans of sets.
+In a finite space each point $x$ lies in a smallest open set $U_x$, the intersection of the finitely many open sets that contain $x$. The open sets are then the unions of the sets $U_x$. The *span space* is the set $X = \{a, b, c\}$ with the open sets $\varnothing$, $\{a\}$, $\{b\}$, $\{a, b\}$ and $X$, so $U_a = \{a\}$, $U_b = \{b\}$ and $U_c = X$. @fig:shv-open-sets draws it with its category of open sets. The space has its name from @prop:shv-finite, where its sheaves turn out to be spans of sets.
 
 ::: figure fig:shv-open-sets {fig=f6-shv-open-sets width=0.95}
 The span space and its category of open sets. Left: the set $X = \{a, b, c\}$ with the open sets $\varnothing$, $\{a\}$, $\{b\}$, $\{a, b\}$ and $X$. The smallest open set that contains $c$ is $X$. Right: the category $\mathsf{Open}(X)$, with one arrow $U \to V$ for each inclusion $U \subseteq V$. The figure draws the $5$ arrows that are not composites. With the $5$ identities and the $4$ composites, there are $14$ morphisms.

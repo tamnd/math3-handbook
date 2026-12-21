@@ -1,8 +1,9 @@
 """F6, Chapter 12, fig:shv-covering. The sheaf of sections of the helix p : ℝ → S^1, t ↦ (cos 2πt, sin 2πt).
 
-(a) The helix above the circle, and an arc A of the circle with three of the lifts of A. (b) The circle cut open at the
-point (1, 0), as the angles θ in [0, 2π), and the sections over an arc as the functions s_n(θ) = θ/(2π) + n with
-n ∈ ℤ. So F(A) ≅ ℤ for each open arc A ≠ S^1. Following a section once around the circle adds 1 to n, so F(S^1) = ∅.
+(a) The helix above the circle, and an arc A of the circle with three of the lifts of A. (b) The circle cut open at
+the point (1, 0), as the angles θ in [0, 2π). Over an arc that misses (1, 0), the sections are the functions s_n(θ) =
+θ/(2π) + n with n ∈ ℤ. So F(A) ≅ ℤ for each open arc A ≠ S^1. Following a section once around the circle adds 1 to n,
+so F(S^1) = ∅.
 """
 
 import math

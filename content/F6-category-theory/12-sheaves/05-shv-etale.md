@@ -33,7 +33,7 @@ For 1, $\widehat{s|_V} = \hat{s}|_V$, so the maps form a morphism into a sheaf. 
 For 2, each $e \in E$ has an open neighbourhood $V$ that $p$ maps homeomorphically onto an open set $U$, and $(p|_V)^{-1}$ is a section through $e$. Two sections through $e$ agree on the open set of the points where they meet, so the germ does not depend on the choice. A section $s$ over $U$ with $s(x) = e$ maps a small open set around $x$ into $V$, and there it equals $(p|_V)^{-1}$. So each germ comes from exactly one point of $E$. The basic open sets correspond to the sets $s(U)$, which are open in $E$. The two constructions are functorial, and parts 1 and 2 give the natural isomorphisms of the equivalence.
 :::
 
-The point of the theorem is that a sheaf is a space $\operatorname{Et}(F)$ over $X$ with the same local shape as $X$, and its sections over $U$ are the continuous sections of $\pi$ over $U$.
+The point of the theorem is that a sheaf is a space $\operatorname{Et}(F)$ over $X$ with the same local shape as $X$. Its sections over $U$ are the continuous sections of $\pi$ over $U$.
 
 ## Constant and locally constant sheaves
 
@@ -43,20 +43,20 @@ For a set $A$, the stalks of the constant presheaf $P_A$ are all $A$, and the ge
 Let $A$ be a set. The **constant sheaf** $\underline{A}$ on $X$ has as its sections over $U$ the locally constant functions $U \to A$, the continuous maps for the discrete topology on $A$. A sheaf $F$ is a **locally constant sheaf** when each point has an open neighbourhood $U$ such that the restriction of $F$ to the open subsets of $U$ is isomorphic to a constant sheaf.
 :::
 
-By @thm:shv-etale-equivalence, $\underline{A}$ is the sheaf of sections of $X \times A \to X$, so it is a sheaf. When $U$ has the [[top-component|components]] $U_1, \dots, U_n$, each open, a locally constant function is a choice of one value on each component, and $\underline{A}(U) \cong A^n$. @fig:shv-etale draws the étalé space of $\underline{\{0, 1\}}$ on $\mathbb{R}$.
+With $A$ discrete, $\underline{A} = C(-, A)$, so it is a sheaf by @prop:shv-continuous. When $U$ has the [[top-component|components]] $U_1, \dots, U_n$, each open, a locally constant function is a choice of one value on each component, and $\underline{A}(U) \cong A^n$. @fig:shv-etale draws the étalé space of $\underline{\{0, 1\}}$ on $\mathbb{R}$.
 
 ::: figure fig:shv-etale {fig=f6-shv-etale width=0.95}
 The étalé space of the constant sheaf with the value $\{0, 1\}$ on $\mathbb{R}$. Left: the étalé space is two copies of $\mathbb{R}$, the sheets at the heights $0$ and $1$, with the projection to $\mathbb{R}$. A section over $U = (0, 1) \cup (2, 3)$ picks one sheet over each of the two intervals, so there are $2^2 = 4$ sections, and the figure draws one of them. Right: over the connected set $U = (0, 3)$, a section cannot jump from one sheet to the other, since the jump is not continuous. So there are $2$ sections, the two sheets.
 :::
 
 ::: example ex:shv-etale (Three étalé spaces)
-1. *A covering.* For $p \colon \mathbb{R} \to S^1$, $p(t) = (\cos 2 \pi t, \sin 2 \pi t)$, each open arc $A \ne S^1$ has the preimage of disjoint arcs, each mapped homeomorphically onto $A$. So $p$ is a local homeomorphism, and by @thm:shv-etale-equivalence its étalé space is $\mathbb{R}$ again. Its sheaf $F$ of sections has $F(A) \cong \mathbb{Z}$ for each open arc $A \ne S^1$ and $F(S^1) = \varnothing$, as @fig:shv-covering shows. So $F$ is locally constant, and it is not constant, since $\underline{\mathbb{Z}}(S^1) = \mathbb{Z}$.
+1. *A covering.* For $p \colon \mathbb{R} \to S^1$, $p(t) = (\cos 2 \pi t, \sin 2 \pi t)$, each open arc $A \ne S^1$ has as preimage a disjoint union of open intervals, each mapped homeomorphically onto $A$. So $p$ is a local homeomorphism, and by @thm:shv-etale-equivalence its étalé space is $\mathbb{R}$ again. Its sheaf $F$ of sections has $F(A) \cong \mathbb{Z}$ for each open arc $A \ne S^1$ and $F(S^1) = \varnothing$, as @fig:shv-covering shows. So $F$ is locally constant, and it is not constant, since $\underline{\mathbb{Z}}(S^1) = \mathbb{Z}$.
 2. *Continuous functions.* The étalé space of the sheaf $C$ on $\mathbb{R}$ is not [[hausdorff-space|Hausdorff]]. The germs of $0$ and of $\max(0, x)$ at $0$ differ, but each pair of basic open sets around them meets over the points $x < 0$ near $0$.
 3. *The span space.* On the span space, $\operatorname{Et}(P)$ for the constant presheaf $P$ with the value $\{0, 1\}$ has $6$ points, two over each point. Its continuous sections over $\{a, b\}$ are the $4$ pairs, as in @fig:shv-equalizer.
 :::
 
 ::: figure fig:shv-covering {fig=f6-shv-covering width=0.95}
-The sheaf of sections of the helix $p \colon \mathbb{R} \to S^1$, $t \mapsto (\cos 2 \pi t, \sin 2 \pi t)$. Left: the helix above the circle, and an arc $A$ of the circle with three of the lifts of $A$. Right: the circle cut open at the point $(1, 0)$, as the angles $\theta$ in $[0, 2 \pi)$, and the sections over an arc as the functions $s_n(\theta) = \theta / (2 \pi) + n$ with $n \in \mathbb{Z}$. So $F(A) \cong \mathbb{Z}$ for each open arc $A \ne S^1$. Following a section once around the circle adds $1$ to $n$, so $F(S^1) = \varnothing$.
+The sheaf of sections of the helix $p \colon \mathbb{R} \to S^1$, $t \mapsto (\cos 2 \pi t, \sin 2 \pi t)$. Left: the helix above the circle, and an arc $A$ of the circle with three of the lifts of $A$. Right: the circle cut open at the point $(1, 0)$, as the angles $\theta$ in $[0, 2 \pi)$. Over an arc that misses $(1, 0)$, the sections are the functions $s_n(\theta) = \theta / (2 \pi) + n$ with $n \in \mathbb{Z}$. So $F(A) \cong \mathbb{Z}$ for each open arc $A \ne S^1$. Following a section once around the circle adds $1$ to $n$, so $F(S^1) = \varnothing$.
 :::
 
 ::: check chk:shv-etale

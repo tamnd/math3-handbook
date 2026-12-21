@@ -12,7 +12,7 @@ $$ P(U) = \operatorname{colim}_{V \supseteq f(U)} G(V) , $$ {#eq:shv-inverse-ima
 with the colimit over the open sets $V$ of $Y$ that contain $f(U)$, ordered by reversed inclusion.
 :::
 
-The sets $f^{-1}(V)$ are open since $f$ is continuous (@def:tmap-continuous), and the preimages of a cover of $V$ cover $f^{-1}(V)$, so $f_\ast F$ is a sheaf. The colimit in @eq:shv-inverse-image is filtered, as for a stalk. Over a point, $f(\{x\})$ lies in $V$ exactly when $f(x) \in V$, so the stalks of $P$, and by @thm:shv-sheafification those of $f^{-1} G$, are
+The sets $f^{-1}(V)$ are open since $f$ is continuous (@def:tmap-continuous), and the preimages of a cover of $V$ cover $f^{-1}(V)$, so $f_\ast F$ is a sheaf. The colimit in @eq:shv-inverse-image is filtered, as for a stalk. For each open $V \ni f(x)$, the open set $f^{-1}(V)$ contains $x$ and $f(f^{-1}(V)) \subseteq V$. So the double colimit for the stalk of $P$ at $x$ is the colimit over the $V \ni f(x)$, and the stalks of $P$, and by @thm:shv-sheafification those of $f^{-1} G$, are
 $$ (f^{-1} G)_x \cong G_{f(x)} . $$ {#eq:shv-inverse-stalk}
 In terms of étalé spaces, $f^{-1} G$ is the sheaf of the continuous sections of the map from $\{ (x, g) : g \in G_{f(x)} \} \subseteq X \times \operatorname{Et}(G)$ to $X$.
 

@@ -97,7 +97,7 @@ On an open arc $A = \{ e^{i \theta} : \alpha < \theta < \beta \}$ with $\beta - 
 :::
 
 ::: solution exr:shv-polynomial
-Restricting twice is restricting once, so $\mathrm{Pol}$ is a presheaf, and locality holds since sections are functions. The locally polynomial functions form a sheaf $L$, since the condition is local. The inclusion $\mathrm{Pol} \to L$ is a bijection on stalks, so $\mathrm{Pol}^{\#} \cong L$ by @thm:shv-stalks-iso. On an interval, the set of the points near which $f$ equals a fixed polynomial $q$ is open, and so is its complement, since two polynomials that agree on an open set are equal. So $f = q$ on the whole interval. On $(0, 1) \cup (2, 3)$, the function that is $0$ on $(0, 1)$ and $x$ on $(2, 3)$ is in $L$, and a polynomial that vanishes on $(0, 1)$ is $0$.
+Restricting twice is restricting once, so $\mathrm{Pol}$ is a presheaf, and locality holds since sections are functions. The locally polynomial functions form a sheaf $L$, since the condition is local. The inclusion $\mathrm{Pol} \to L$ is a bijection on stalks, so the induced map $\mathrm{Pol}^{\#} \to L$ is a bijection on stalks, and $\mathrm{Pol}^{\#} \cong L$ by @thm:shv-stalks-iso. On an interval, the set of the points near which $f$ equals a fixed polynomial $q$ is open, and so is its complement, since two polynomials that agree on an open set are equal. So $f = q$ on the whole interval. On $(0, 1) \cup (2, 3)$, the function that is $0$ on $(0, 1)$ and $x$ on $(2, 3)$ is in $L$, and a polynomial that vanishes on $(0, 1)$ is $0$.
 :::
 
 ::: solution exr:shv-images-compose
@@ -105,7 +105,7 @@ $(g \circ f)_\ast F(W) = F(f^{-1}(g^{-1}(W))) = (g_\ast f_\ast F)(W)$, with the 
 :::
 
 ::: solution exr:shv-leray
-The complement of $K$ is a disjoint union of open intervals. Extend $f$ linearly on each bounded gap $(a, b)$ with $a, b \in K$, and as a constant on an unbounded gap. Near a point $x \in K$, the new values lie between values of $f$ at points of $K$ near $x$, so the extension is continuous. Restricting this extension to each open set $U \supseteq K$ shows that the map from the colimit is onto. For $K = \{0\}$ the colimit is the stalk $C_0$, and the germs of $0$ and of $x$ both map to $0 \in C(\{0\}) = \mathbb{R}$, but they differ.
+The complement of $K$ is a disjoint union of open intervals. Extend $f$ linearly on each bounded gap $(a, b)$ with $a, b \in K$, and as a constant on an unbounded gap. At a point $x \in K$, the extension is continuous from each side. On a gap that ends at $x$ the linear function tends to $f(x)$, and otherwise the nearby new values lie between values of $f$ at points of $K$ near $x$. Restricting this extension to each open set $U \supseteq K$ shows that the map from the colimit is onto. For $K = \{0\}$ the colimit is the stalk $C_0$, and the germs of $0$ and of $x$ both map to $0 \in C(\{0\}) = \mathbb{R}$, but they differ.
 :::
 
 ::: solution exr:shv-godement

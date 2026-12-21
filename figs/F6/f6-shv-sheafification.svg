@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.44pt" height="140.02pt" viewBox="0 0 354.44 140.02">
 <!-- figure f6-shv-sheafification from figs/F6/f6-shv-sheafification.py, function sheafification; fig:shv-sheafification -->
-<metadata id="m3-figure">{"name": "f6-shv-sheafification", "source": "figs/F6/f6-shv-sheafification.py", "function": "sheafification", "labels": ["fig:shv-sheafification"], "sha256": "779ef14d81dd99a6d1541ecb3a9a2a024094c6a594fa13729d351833a42ce4aa", "alt": "Two copies of the diagram of the five open sets, with the arrows pointing downwards from X to the empty set. Left: the numbers 1, 2, 2, 2, 2 beside the sets P of the empty set, a, b, a b and X. Right: the numbers 1, 2, 2, 4, 2 beside the sets of the sheafification, with the 4 at a b highlighted."}</metadata>
+<metadata id="m3-figure">{"name": "f6-shv-sheafification", "source": "figs/F6/f6-shv-sheafification.py", "function": "sheafification", "labels": ["fig:shv-sheafification"], "sha256": "15e7d2fb43dda8c54636c2d62ce1cd3745608fb391e91e5bd2d82b8451c5f810", "alt": "Two copies of the diagram of the five open sets, with the arrows pointing downwards from X to the empty set. Left: the numbers 1, 2, 2, 2, 2 beside the sets P of the empty set, a, b, a b and X. Right: the numbers 1, 2, 2, 4, 2 beside the sets of the sheafification, with the 4 at a b highlighted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

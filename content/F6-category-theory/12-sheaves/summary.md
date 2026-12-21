@@ -17,7 +17,7 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\mathsf{Open}(X)$ | the category of the open sets of a space X, with one morphism from U to V when U is contained in V | @sec:shv-presheaves |
-| $s|_V$ | the restriction of a section s of a presheaf to an open set V | @sec:shv-presheaves |
+| $s\vert_V$ | the restriction of a section s of a presheaf to an open set V | @sec:shv-presheaves |
 | $\mathsf{PSh}(X)$ | the category of the presheaves of sets on a space X | @sec:shv-presheaves |
 | $\mathsf{Sh}(X)$ | the category of the sheaves of sets on a space X | @sec:shv-sheaves |
 | $F_x$ | the stalk of a presheaf F at a point x, the colimit of the sets F(U) over the open sets U that contain x | @sec:shv-stalks |
