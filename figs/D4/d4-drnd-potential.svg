@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.15pt" height="150.75pt" viewBox="0 0 372.15 150.75">
 <!-- figure d4-drnd-potential from figs/D4/d4-drnd-potential.py, function potential_plot; fig:drnd-potential -->
-<metadata id="m3-figure">{"name": "d4-drnd-potential", "source": "figs/D4/d4-drnd-potential.py", "function": "potential_plot", "labels": ["fig:drnd-potential"], "sha256": "7da6b5c38949a17d6f35cde44c87ca789172dadcf06e1606a61ca315ed313ce6", "alt": "A plot of the potential against the move number, from 0 to 40, with two zigzag lines that start at 15/32. Each line rises after a move of Maker and falls after a move of Breaker. The line of the greedy Maker peaks at about 0.60 and reaches 0 at move 22; the line of the random Maker peaks at about 0.57 and reaches 0 at move 18."}</metadata>
+<metadata id="m3-figure">{"name": "d4-drnd-potential", "source": "figs/D4/d4-drnd-potential.py", "function": "potential_plot", "labels": ["fig:drnd-potential"], "sha256": "277261f4f4e3625b012fe7fd634c8e5eb7a30524ab2886e7c21a158bc2a893f5", "alt": "A plot of the potential against the move number, from 0 to 40, with two zigzag lines that start at 15/32. Each line rises after a move of Maker and falls after a move of Breaker. The line of the greedy Maker peaks at about 0.60 and reaches 0 at move 22; the line of the random Maker peaks at about 0.57 and reaches 0 at move 18."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
