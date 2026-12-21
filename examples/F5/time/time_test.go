@@ -162,3 +162,64 @@ func TestD12(t *testing.T) {
 	f := d12sat.NewTableau(m, "", 4, 5)
 	t.Logf("D12 tableau, four free cells, T = 5: %d variables, %d clauses", f.N, len(f.Clauses))
 }
+
+// Pal2 takes at most 3n + 4 steps on every word of length n, with equality
+// on the palindromes (Exercise exr:pnp-pal-two-tapes).
+func TestPal2Worst(t *testing.T) {
+	pal2 := tm.PalTwoTapes()
+	for n := 0; n <= 12; n++ {
+		worst := 0
+		for _, w := range Words(n) {
+			_, s, ok := pal2.Run(w, 1000)
+			if !ok {
+				t.Fatalf("Pal2 does not halt on %q", w)
+			}
+			worst = max(worst, s)
+		}
+		if worst != 3*n+4 {
+			t.Errorf("n = %d: worst %d", n, worst)
+		}
+	}
+}
+
+// The numbers of the text of Chapter 14 and of its exercises.
+func TestNumbers(t *testing.T) {
+	rows := StepTable([]int{64})
+	if r := rows[0]; r.One != 2146 || r.Two != 196 || r.Sim != 26467 {
+		t.Errorf("n = 64: %+v", r)
+	}
+	out, c, _ := Run(Square(), 1000, big.NewInt(10))
+	if c.Unit != 34 || c.Log != 4188 || c.MaxLen != 1025 || out.BitLen() != 1025 {
+		t.Errorf("Square on 10: %+v", c)
+	}
+	// Exercise exr:pnp-simulation: the bound of eq:turm-square-bound for Pal2 at n = 40.
+	if n, s := 40, 3*40+4; (s+1)*(2*n+2*s+2*2+5)+2*n+3 != 42208 {
+		t.Error("the bound for n = 40")
+	}
+	// The clauses at each cell: exactly one symbol, and the windows inside and at the ends.
+	if g, q := 3, 3; 1+12*11/2 != 67 || g*g*g*(1+3*q) != 270 || g*g*(1+2*q) != 63 {
+		t.Error("the clauses per cell")
+	}
+	want := map[int]int{2: 1399, 5: 8449, 6: 12147, 7: 16519, 8: 21565, 9: 27285, 10: 33679}
+	for T, n := range want {
+		if Count(3, 3, T) != n {
+			t.Errorf("Count(3, 3, %d) = %d, want %d", T, Count(3, 3, T), n)
+		}
+	}
+	for g := 2; g <= 6; g++ {
+		for q := 1; q <= 8; q++ {
+			s := g * (q + 1)
+			for T := 1; T <= 40; T++ {
+				if Count(g, q, T) > (T+1)*(T+1)*(s*s+g*g*g*(1+3*q)) {
+					t.Errorf("the bound fails for g = %d, q = %d, T = %d", g, q, T)
+				}
+			}
+		}
+	}
+	if tb := Build(Parity(), "1", 0, 2); len(tb.CNF) != 1399 {
+		t.Errorf("Parity on 1 with T = 2: %d clauses", len(tb.CNF))
+	}
+	if s, ok := OneWay(Parity(), "1011", 5); !ok || s != 5 {
+		t.Errorf("Parity on 1011: %d steps", s)
+	}
+}

@@ -1,0 +1,5 @@
+title: "Time: the bridge to P, NP and the theorem of Cook and Levin"
+budget: 18
+concepts: [time-complexity, cobham-edmonds-thesis, bounded-halting-problem]
+figures: [f5-pnp-opening, f5-pnp-steps, f5-pnp-unit-cost, f5-pnp-hierarchy, f5-pnp-landscape, f5-pnp-tableau, f5-pnp-clauses, f5-pnp-oracles]
+sources: [hartmanis1965, cobham1965, edmonds1965, cook1971, levin1973, karp1972, fischer1974, baker1975, sipser2013, arora2009, mathlib2026]
