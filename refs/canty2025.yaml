@@ -1,0 +1,12 @@
+key: canty2025
+type: software
+authors: [Angelo Canty, Brian Ripley]
+last_names: [Canty, Ripley]
+title: "boot: Bootstrap Functions"
+version: 1.3-32
+year: 2025
+url: https://cran.r-project.org/package=boot
+doi: 10.32614/CRAN.package.boot
+accessed: 2026-12-21
+open: true
+note: The R package of functions and data sets for the book of Davison and Hinkley on bootstrap methods. The authors and the title are those of citation("boot") for version 1.3-32. Its data set coal gives the dates of 191 British coal-mining disasters as decimal years. The licence of the package is Unlimited.

@@ -2120,6 +2120,19 @@ D4 Chapter 8 (correlation inequalities) chose these words. The registry gives t�
 | Ising model; positive coupling; distributive lattice; join-irreducible | mô hình Ising; tương tác dương; dàn phân phối; bất khả quy đối với hợp |
 | bit mask; edge-disjoint crossings; largest flow; augmenting path | mặt nạ bit; các đường băng qua không chung cạnh; luồng cực đại; đường tăng luồng |
 
+D4 Chapter 9 (Janson's inequality) chose these words. The registry gives bất đẳng thức Janson and nguyên lý Poisson.
+
+| English | Vietnamese |
+|---|---|
+| Janson's setting; extended form | khung cảnh Janson; dạng mở rộng |
+| Brun's sieve; alternating partial sums | sàng Brun; các tổng riêng đan dấu |
+| dependent pairs; ordered pairs | các cặp phụ thuộc; các cặp có thứ tự |
+| lower tail; upper tail; infamous upper tail | đuôi dưới; đuôi trên; “đuôi trên khét tiếng” |
+| proper coloring; greedy coloring; color class | cách tô màu đúng; cách tô tham lam; lớp màu |
+| standard error; geometric (skip) | sai số chuẩn; có phân phối hình học |
+| Stein and Chen method | phương pháp Stein-Chen |
+| 3-term arithmetic progression | cấp số cộng $3$ số hạng |
+
 ### 5.11 Type theory (F7)
 
 F7 Chapter 11 (identity types) chose these words. The registry gives kiểu đồng nhất, quy nạp đường, tiên đề K, mô hình grupoit, kiểu co rút được, tiên đề đơn trị, lý thuyết kiểu đồng luân, hàm khử and dạng chuẩn tắc. The kernel is nhân kiểm tra (registry proof-kernel); Chapters 1 to 10 still say hạt nhân in places, and the univalence axiom is tiên đề đơn trị.
