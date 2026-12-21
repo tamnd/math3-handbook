@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/A1-linear-algebra/99-back/02-a1-where-next.md
-source_hash: "dfb84598"
+source_hash: "ec1d7a09"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Giờ đây bạn có thể giải một hệ tuyến tính bằng phép khử v
 
 ## A2 Đại số tuyến tính nâng cao
 
-A1 đã hỏi khi nào một ma trận chéo hóa được và thấy rằng có những ma trận không chéo hóa được. A2 đưa ra câu trả lời đầy đủ. Trên các số phức, hai ma trận đồng dạng khi và chỉ khi chúng có cùng dạng Jordan, và trên một trường bất kỳ, khi và chỉ khi chúng có cùng dạng chính tắc hữu tỉ. A2 làm việc với không gian vectơ trên một trường bất kỳ, như trường có hai phần tử của mã Hamming ở Mục 4.7, và chỉ dùng một cơ sở khi cơ sở đó có ích. Sách thêm không gian thương và không gian đối ngẫu, tích trong phức cùng định lý phổ ở dạng đầy đủ, dạng song tuyến tính, tích tensor và lũy thừa ngoài. Hai chương cuối của sách quay lại với ma trận: chuẩn, các đĩa Gershgorin và định lý Perron-Frobenius, mà Chương 9 đã dùng cho xích Markov mà không chứng minh. A2 cần toàn bộ cuốn sách này và F1 Chứng minh. Nhiều cuốn sách về sau có dùng đại số tuyến tính bắt đầu từ A2.
+A1 đã hỏi khi nào một ma trận chéo hóa được và thấy rằng có những ma trận không chéo hóa được. A2 đưa ra câu trả lời đầy đủ. Trên các số phức, hai ma trận đồng dạng khi và chỉ khi chúng có cùng dạng Jordan, và trên một trường bất kỳ, khi và chỉ khi chúng có cùng dạng chính tắc hữu tỉ. A2 làm việc với không gian vectơ trên một trường bất kỳ, như trường có hai phần tử của mã Hamming ở Mục 4.7, và chỉ dùng một cơ sở khi cơ sở đó có ích. Sách thêm không gian thương và không gian đối ngẫu, tích trong phức cùng định lý phổ ở dạng đầy đủ, dạng song tuyến tính, tích tensor và lũy thừa ngoài. Chương 13 của A2 quay lại với ma trận, với chuẩn, các đĩa Gershgorin và định lý Perron-Frobenius, mà Chương 9 đã dùng cho xích Markov mà không chứng minh. Chương 14 của A2 là bước đầu về tính toán: sai số làm tròn, tính ổn định, thuật toán QR và các phương pháp Krylov. A2 cần toàn bộ cuốn sách này và F1 Chứng minh, và Chương 13 của A2 dùng dãy số và chuỗi của N1 Giải tích. Nhiều cuốn sách về sau có dùng đại số tuyến tính bắt đầu từ A2.
 
 ## N2 Giải tích nhiều biến
 
@@ -18,7 +18,7 @@ A1 đã hỏi khi nào một ma trận chéo hóa được và thấy rằng có
 
 ## A3 Nhóm
 
-Các ma trận khả nghịch cỡ $n$ lập thành một nhóm với phép nhân, và các ma trận trực giao và các hoán vị cũng vậy. A3 bắt đầu từ tám phép đối xứng của một hình vuông và đi tiếp tới nhóm con, nhóm thương, tác động nhóm và các định lý Sylow. Chương cuối của sách liệt kê mọi nhóm có không quá 15 phần tử và chứng minh rằng danh sách đó là đầy đủ. Bạn cần Chương 2, 3, 7 và 10 của cuốn sách này: ma trận và tích của chúng, định thức, dấu của một hoán vị và ma trận trực giao. A3 cũng cần F1 Chứng minh.
+Các ma trận khả nghịch cỡ $n$ lập thành một nhóm với phép nhân, và các ma trận trực giao và các hoán vị cũng vậy. A3 bắt đầu từ tám phép đối xứng của một hình vuông và đi tiếp tới nhóm con, nhóm thương, tác động nhóm và các định lý Sylow. Chương cuối của sách liệt kê mọi nhóm có không quá 15 phần tử và chứng minh rằng danh sách đó là đầy đủ. Bạn cần Chương 2 đến 4, 6, 7 và 10 của cuốn sách này: ma trận và tích của chúng, không gian con, nhân và ảnh, định thức, dấu của một hoán vị và ma trận trực giao. A3 cũng cần F1 Chứng minh.
 
 ## D2 Tổ hợp và D3 Lý thuyết đồ thị
 
@@ -28,7 +28,7 @@ D3 chứng minh các định lý chính về đồ thị. Chương 10 của D3 �
 
 ## F4 Toán học hình thức
 
-Các khung “Trong Lean” của cuốn sách này cho thấy một phát biểu trông như thế nào trong trợ lý chứng minh Lean. F4 dạy bạn tự viết các chứng minh như vậy, trong Lean 4 với thư viện Mathlib của nó. Ở cuối Phần III của F4, bạn chứng minh định lý hạng và số khuyết của Mục 6.3 trong Lean, từ các định nghĩa đến bước cuối cùng. Chương 9 của F4 hình thức hóa trọn vẹn một chương của cuốn sách này, và dùng Chương 4 đến 6: không gian vectơ, cơ sở, số chiều và ánh xạ tuyến tính. F4 cũng cần F1 Chứng minh.
+Các khung “Trong Lean” của cuốn sách này cho thấy một phát biểu trông như thế nào trong trợ lý chứng minh Lean. F4 dạy bạn tự viết các chứng minh như vậy, trong Lean 4 với thư viện Mathlib của nó. Phần III của F4 chỉ có một chương, Chương 9, hình thức hóa Chương 6 của cuốn sách này trong Lean, từ các định nghĩa đến định lý hạng và số khuyết của Mục 6.3 và các hệ quả của nó. Chương đó lấy không gian vectơ, cơ sở và số chiều từ Mathlib, nên nó dùng Chương 4 đến 6 của cuốn sách này. F4 cũng cần F1 Chứng minh.
 
 ## Các sách sau A2 và N2
 
@@ -38,4 +38,4 @@ P2 Thống kê dùng Chương 10 đến 12 của cuốn sách này: phép chiế
 
 ## Các sách khác
 
-Các giáo trình mà phần ghi chú của cuốn sách này trích dẫn nhiều nhất là cuốn Introduction to Linear Algebra của Strang, cuốn Linear Algebra Done Right của Axler và cuốn Linear Algebra của Hefferon, cuốn có thể đọc miễn phí. Strang bắt đầu từ vectơ và ma trận và làm việc với các con số, như cuốn sách này. Axler bắt đầu từ ánh xạ tuyến tính và để định thức tới gần cuối. Cuốn Finite-Dimensional Vector Spaces của Halmos là một cuốn sách cũ hơn theo phong cách của A2. Về tính toán, các cuốn sách của Trefethen và Bau, của Golub và Van Loan và của Higham đi xa hơn Chương 11 và 13. Cuốn Matrix Analysis của Horn và Johnson tập hợp các bất đẳng thức về trị riêng và chuẩn. Bài báo của Grcar kể phép khử đã mang tên Gauss như thế nào, và Hawkins kể vai trò của Cauchy trong lịch sử của định lý phổ. Phần ghi chú của mỗi chương nêu tên các cuốn sách này và các sách, bài báo khác.
+Ba giáo trình ở cùng trình độ với cuốn sách này là cuốn Introduction to Linear Algebra của Strang, cuốn Linear Algebra Done Right của Axler và cuốn Linear Algebra của Hefferon, cuốn có thể đọc miễn phí. Strang bắt đầu từ vectơ và ma trận và làm việc với các con số, như cuốn sách này. Axler bắt đầu từ ánh xạ tuyến tính và để định thức tới gần cuối. Cuốn Finite-Dimensional Vector Spaces của Halmos là một cuốn sách cũ hơn theo phong cách của A2. Về tính toán, các cuốn sách của Trefethen và Bau, của Golub và Van Loan và của Higham đi xa hơn Chương 11 và 13. Cuốn Matrix Analysis của Horn và Johnson tập hợp các bất đẳng thức về trị riêng và chuẩn. Bài báo của Grcar kể phép khử đã mang tên Gauss như thế nào, và Hawkins kể vai trò của Cauchy trong lịch sử của định lý phổ. Phần ghi chú của mỗi chương nêu tên các cuốn sách này và các sách, bài báo khác.

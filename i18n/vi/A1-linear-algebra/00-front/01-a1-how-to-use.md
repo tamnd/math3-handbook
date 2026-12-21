@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/A1-linear-algebra/00-front/01-a1-how-to-use.md
-source_hash: "3ede7872"
+source_hash: "3d013f55"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Mười bốn chương của cuốn sách này trong năm phần, với tên rú
 
 S23 Vectơ và số phức đã vẽ vectơ trong mặt phẳng và trong không gian, và đo độ dài và góc bằng tích vô hướng. S14 Hàm số bậc nhất đã giải hai phương trình tuyến tính hai ẩn, và S24 Tiền giải tích đã vẽ một đường thẳng khớp với dữ liệu bằng mắt. Cuốn sách này bắt đầu từ các kỹ năng đó và đưa chúng tới một số ẩn bất kỳ. Một hệ 3 phương trình và một hệ 3000 phương trình được giải bằng cùng các bước, và cùng một vài ý tưởng cho biết khi nào có nghiệm và có bao nhiêu nghiệm. Sau đó sách chuyển từ hệ phương trình sang ánh xạ. Một ma trận là một ánh xạ biến đường thẳng thành đường thẳng. Các câu hỏi về ánh xạ là các câu hỏi về ma trận: nó biến những vectơ nào thành không, nó đạt tới những vectơ nào, nó thay đổi diện tích ra sao, và nó không làm quay những hướng nào.
 
-Sau giải tích, đại số tuyến tính được dùng ở nhiều nơi hơn mọi phần khác của toán học. Một máy tìm kiếm xếp hạng các trang web bằng một vectơ riêng. Một chương trình đồ họa di chuyển một mô hình bằng một tích các ma trận. Một nhà thống kê khớp một đường thẳng bằng bình phương tối thiểu, và một kỹ sư giải các phương trình của một mạng điện trở bằng phép khử. Một bức ảnh, một bản ghi âm hay một bảng dữ liệu là một ma trận, và phân tích giá trị kỳ dị tìm ra các phần chính của nó. Các cuốn sách toán về sau luôn dùng đại số tuyến tính, từ giải tích nhiều biến tới nhóm, đồ thị và phương trình vi phân. Cuốn sách này đưa ra lý thuyết với chứng minh đầy đủ, để bạn biết vì sao mỗi phương pháp đúng, và đưa ra các phương pháp dưới dạng chương trình, để bạn dùng chúng cho các bài toán lớn.
+Đại số tuyến tính được dùng trong nhiều lĩnh vực ngoài toán học. Một máy tìm kiếm xếp hạng các trang web bằng một vectơ riêng. Một chương trình đồ họa di chuyển một mô hình bằng một tích các ma trận. Một nhà thống kê khớp một đường thẳng bằng bình phương tối thiểu, và một kỹ sư giải các phương trình của một mạng điện trở bằng phép khử. Một bức ảnh, một bản ghi âm hay một bảng dữ liệu là một ma trận, và phân tích giá trị kỳ dị tìm ra các phần chính của nó. Các cuốn sách toán về sau luôn dùng đại số tuyến tính, từ giải tích nhiều biến tới nhóm, đồ thị và phương trình vi phân. Cuốn sách này đưa ra lý thuyết với chứng minh đầy đủ, để bạn biết vì sao mỗi phương pháp đúng, và đưa ra các phương pháp dưới dạng chương trình, để bạn dùng chúng cho các bài toán lớn.
 
 Học xong cuốn sách, bạn có thể:
 
@@ -42,12 +42,12 @@ Cuốn sách viết chứng minh đầy đủ ngay từ chương đầu. Cuốn 
 | F1 Chứng minh | Cuốn sách này dùng gì | Các chương của cuốn sách này |
 | --- | --- | --- |
 | Chương 4 | tập hợp, và ký hiệu $\{\, x \mid \dots \,\}$ | 1 và 4 |
-| Chương 5 | hàm số, phép hợp và hàm ngược của chúng | 1, 3 và 4 |
+| Chương 5 | hàm số, phép hợp và hàm ngược của chúng, đơn ánh và toàn ánh | 1, 3, 4 và 6 |
 | Mục 2.5 | chứng minh một đối tượng là duy nhất | 4 |
 | Mục 3.4 | chứng minh bằng phản chứng | 5 |
 | Chương 7 | chứng minh bằng quy nạp | 3, 5, 7, 8, 10 và 12 |
 
-Cuốn sách không cần giải tích, trừ ở hai chỗ. Mục 9.4 và 9.5 dùng đạo hàm của $e^{at}$, $\cos t$ và $\sin t$, quy tắc đạo hàm của tích, và sự kiện một hàm có đạo hàm bằng không trên một khoảng thì là hàm hằng. Một số ví dụ trong Mục 6.1, 10.1, 10.2 và 11.5 lấy đạo hàm và tích phân của đa thức, và của $\sin$ và $\cos$. N1 Giải tích dạy các sự kiện này, và các mục đó nói rõ chúng dùng sự kiện nào.
+Cuốn sách không cần giải tích, trừ ở Mục 9.4 và 9.5. Hai mục đó dùng đạo hàm của $e^{at}$, $\cos t$ và $\sin t$, quy tắc đạo hàm của tích, và sự kiện một hàm có đạo hàm bằng không trên một khoảng thì là hàm hằng. Một số ví dụ và bài tập trong Chương 6 và trong Mục 10.1 đến 10.3, 10.5 và 11.5 lấy đạo hàm và tích phân của đa thức, và của $\sin$ và $\cos$. N1 Giải tích dạy các sự kiện này, và các mục đó nói rõ chúng dùng sự kiện nào.
 
 ## Một chương diễn ra thế nào
 
@@ -77,13 +77,13 @@ Sau đó hãy chạy chương trình Go của mục trên ví dụ của sách, 
 
 ## Ký hiệu
 
-Vectơ được in đậm, $\mathbf{v}$, và số được in thường, $c$. Một vectơ của $\mathbb{R}^n$ là một cột gồm $n$ số thực. Trong văn bản, nó thường được viết thành một hàng, như $(1, 2, 3)$, cho gọn. $\mathbf{u} \cdot \mathbf{v}$ là tích vô hướng và $\lVert \mathbf{v} \rVert$ là độ dài. Từ Chương 10 trở đi, $\langle \mathbf{u}, \mathbf{v} \rangle$ là một tích trong, có thể là tích vô hướng hoặc một tích trong khác. Một ma trận được ký hiệu bằng một chữ in hoa, và $a_{ij}$ là phần tử của nó ở hàng $i$ và cột $j$. $A^{\mathsf T}$ là ma trận chuyển vị, $A^{-1}$ là ma trận nghịch đảo, và $I$ là ma trận đơn vị. $\mathbb{R}^{m \times n}$ là không gian các ma trận thực có $m$ hàng và $n$ cột, $\mathcal{P}_n$ là không gian các đa thức bậc không quá $n$, và $\mathbb{F}_2$ là trường có hai phần tử. $C(A)$ và $N(A)$ là không gian cột và không gian null của $A$, $C(A^{\mathsf T})$ và $N(A^{\mathsf T})$ là không gian hàng và không gian null trái của nó, và $\operatorname{rank} A$ là hạng của nó. $\dim V$ là số chiều của $V$, và $[\mathbf{x}]_{\mathcal{B}}$ là vectơ tọa độ của $\mathbf{x}$ trong một cơ sở $\mathcal{B}$. Với một ánh xạ tuyến tính $T$, $\ker T$ là nhân, $\operatorname{im} T$ là ảnh, và $[T]_{\mathcal{C}\mathcal{B}}$ là ma trận của $T$ trong cơ sở $\mathcal{B}$ của miền xác định và cơ sở $\mathcal{C}$ của không gian đích. $\det A$ là định thức, $p_A(\lambda) = \det(\lambda I - A)$ là đa thức đặc trưng, $\operatorname{tr} A$ là vết, và $E_\lambda$ là không gian riêng ứng với trị riêng $\lambda$. $W^{\perp}$ là phần bù trực giao của một không gian con $W$, và $\hat{\mathbf{x}}$ là một nghiệm bình phương tối thiểu. Trong phân tích giá trị kỳ dị, $\sigma_1 \ge \sigma_2 \ge \dots$ là các giá trị kỳ dị. $\lVert A \rVert$ là chuẩn phổ của một ma trận, tức giá trị kỳ dị lớn nhất của nó, $\lVert A \rVert_F$ là chuẩn Frobenius, $\kappa(A)$ là số điều kiện và $A^{+}$ là giả nghịch đảo. Bản tóm tắt của mỗi chương liệt kê các ký hiệu của chương, cùng mục mà mỗi ký hiệu xuất hiện lần đầu.
+Vectơ được in đậm, $\mathbf{v}$, và số được in thường, $c$. Một vectơ của $\mathbb{R}^n$ là một cột gồm $n$ số thực. Trong văn bản, nó thường được viết thành một hàng, như $(1, 2, 3)$, cho gọn. Một ma trận được ký hiệu bằng một chữ in hoa, và $a_{ij}$ là phần tử của nó ở hàng $i$ và cột $j$. Từ Chương 10 trở đi, $\langle \mathbf{u}, \mathbf{v} \rangle$ là một tích trong, có thể là tích vô hướng hoặc một tích trong khác. Một số ký hiệu khác nhau giữa các cuốn sách, và cuốn sách này dùng các ký hiệu sau. $C(A)$, $N(A)$, $C(A^{\mathsf T})$ và $N(A^{\mathsf T})$ là không gian cột, không gian null, không gian hàng và không gian null trái của $A$. Đa thức đặc trưng là $p_A(\lambda) = \det(\lambda I - A)$, có hệ số cao nhất bằng 1. $\lVert A \rVert$ là chuẩn phổ của một ma trận, tức giá trị kỳ dị lớn nhất của nó. Bản tóm tắt của mỗi chương liệt kê các ký hiệu của chương, cùng mục mà mỗi ký hiệu xuất hiện lần đầu.
 
-Một tham chiếu như “Mục 5.6” chỉ đến một mục của cuốn sách này, còn “S23, Mục 3.3” chỉ đến một mục của S23. Mã giả đánh số các hàng và cột của một ma trận từ 1, như phần văn bản. Các chương trình Go đánh số chúng từ 0, như Go làm, và thư viện Lean cũng đánh số các phần tử của một vectơ từ 0. A2 Đại số tuyến tính nâng cao viết vectơ bằng chữ thường, như phần lớn các cuốn sách về sau, và nói rõ điều đó ở phần đầu.
+Một tham chiếu như “Mục 5.6” chỉ đến một mục của cuốn sách này, còn “S23, Mục 3.3” chỉ đến một mục của S23. Mã giả đánh số các hàng và cột của một ma trận từ 1, như phần văn bản. Các chương trình Go đánh số chúng từ 0, như Go làm, và thư viện Lean cũng đánh số các phần tử của một vectơ từ 0. A2 Đại số tuyến tính nâng cao viết vectơ không in đậm, như phần lớn các cuốn sách về sau, và nói rõ điều đó ở phần đầu.
 
 ## Năm phần
 
-Phần I, Chương 1 đến 3, đưa ra các đối tượng của cuốn sách. Chương 1 nói về vectơ trong mặt phẳng, trong không gian và với $n$ thành phần, cùng tổ hợp tuyến tính, tích vô hướng, đường thẳng và mặt phẳng, và tích có hướng. Chương 2 giải các hệ tuyến tính bằng phép khử và biến đổi hàng, và đọc tập mọi nghiệm từ dạng bậc thang rút gọn. Chương 3 xem ma trận như các ánh xạ, với tích, nghịch đảo, chuyển vị và phân tích LU, và đếm các đường đi trong một đồ thị bằng lũy thừa của một ma trận. Phần II, Chương 4 đến 6, đưa ra cấu trúc nằm sau các phép tính. Chương 4 định nghĩa không gian vectơ và không gian con, trên các số thực và trên các trường khác, với mã Hamming làm ví dụ. Chương 5 chứng minh rằng mọi cơ sở của một không gian có cùng số vectơ, và tìm cơ sở của bốn không gian con cơ bản của một ma trận. Chương 6 nói về ánh xạ tuyến tính, định lý hạng và số khuyết, ma trận của một ánh xạ và phép đổi cơ sở. Phần III, Chương 7 đến 9, đưa ra định thức và trị riêng. Chương 7 xây dựng định thức từ ba quy tắc và đọc nó như một thể tích. Chương 8 tìm trị riêng và vectơ riêng, và chéo hóa một ma trận khi có thể. Chương 9 dùng chúng cho xích Markov, việc xếp hạng các trang web, ma trận Laplace của một đồ thị và hệ phương trình vi phân. Phần IV, Chương 10 và 11, thêm độ dài và góc. Chương 10 nói về tích trong, cơ sở trực chuẩn, phép chiếu và phân tích QR, và Chương 11 giải các hệ vô nghiệm theo cách tốt nhất, bằng bình phương tối thiểu. Phần V, Chương 12 đến 14, là đỉnh của cuốn sách. Chương 12 chứng minh định lý phổ cho ma trận đối xứng và nói về dạng toàn phương và ma trận xác định dương. Chương 13 đưa ra phân tích giá trị kỳ dị, cột mốc của sách, và Chương 14 dùng nó để tìm các thành phần chính của dữ liệu.
+Phần I, Chương 1 đến 3, đưa ra các đối tượng của cuốn sách: vectơ, hệ tuyến tính và ma trận. Phần II, Chương 4 đến 6, đưa ra cấu trúc nằm sau các phép tính: không gian vectơ, cơ sở và số chiều, và ánh xạ tuyến tính. Phần III, Chương 7 đến 9, đưa ra định thức và trị riêng, và dùng chúng cho xích Markov, đồ thị và phương trình vi phân. Phần IV, Chương 10 và 11, thêm độ dài và góc, cùng phép chiếu và bình phương tối thiểu. Phần V, Chương 12 đến 14, đưa ra định lý phổ cho ma trận đối xứng, phân tích giá trị kỳ dị, cột mốc của sách, và các thành phần chính của dữ liệu.
 
 ## Các lộ trình đọc
 
@@ -91,8 +91,8 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 
 - Phần lõi, cho mọi bạn đọc: Chương 1 đến 8 và 10.
 - Một khóa học một học kỳ: Chương 1 đến 8, 10 và 11.
-- Lộ trình tới A2 Đại số tuyến tính nâng cao, và qua nó tới các cuốn sách đại số còn lại: cả mười bốn chương. A3 Nhóm cũng bắt đầu từ cuốn sách này, và cần Chương 2, 3, 7 và 10.
+- Lộ trình tới A2 Đại số tuyến tính nâng cao, và qua nó tới các cuốn sách đại số còn lại: cả mười bốn chương. A3 Nhóm cũng bắt đầu từ cuốn sách này, và cần Chương 2 đến 4, 6, 7 và 10.
 - Lộ trình tới N2 Giải tích nhiều biến: Chương 1 đến 8 và 10 đến 12, rồi Mục 13.1 đến 13.4 cho chuẩn của một ma trận.
 - Lộ trình tới D2 Tổ hợp và D3 Lý thuyết đồ thị: Chương 1 đến 5, 7, 8, 10 và 12, cùng Mục 9.3 về ma trận Laplace của một đồ thị.
-- Lộ trình tới F4 Toán học hình thức: Chương 1 đến 6. Chương 9 của F4 xây dựng không gian vectơ, cơ sở và ánh xạ tuyến tính trong Lean.
+- Lộ trình tới F4 Toán học hình thức: Chương 1 đến 6. Chương 9 của F4 lấy không gian vectơ và cơ sở từ Mathlib, và xây dựng các ánh xạ tuyến tính của Chương 6 trong Lean, tới định lý hạng và số khuyết.
 - Lộ trình cho dữ liệu và tính toán: Chương 1 đến 5, 7, 8 và 10 đến 14. Lộ trình này bỏ qua Chương 6 và 9, mà bạn có thể đọc sau. Qua A2 và N2, nó dẫn tới C1 Giải tích số, C3 Đại số tuyến tính số và P2 Thống kê.
