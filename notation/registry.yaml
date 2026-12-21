@@ -7808,6 +7808,9 @@ symbols:
     meaning: a positive definite kernel, a symmetric function whose Gram matrices are positive semidefinite
     concept: positive-definite-kernel
     volume: C5
+    local:
+      - scope: A7/02-localization
+        meaning: the residue field of a prime p, A_p/pA_p
   - latex: '\mathcal{H}_{.}'
     meaning: the reproducing kernel Hilbert space of a kernel k, as H_k
     concept: reproducing-kernel-hilbert-space
@@ -7942,4 +7945,21 @@ symbols:
   - latex: '\operatorname{nil}(.)'
     meaning: the nilradical of a commutative ring A, the set of its nilpotent elements
     concept: nilradical
+    volume: A7
+  # A7 Commutative Algebra, Chapter 2
+  - latex: 'S^{-1}A'
+    meaning: the localization of a ring A at a multiplicative set S
+    concept: ring-localization
+    volume: A7
+  - latex: 'A_f'
+    meaning: the localization of A at the powers of f
+    concept: ring-localization
+    volume: A7
+  - latex: 'A_{\mathfrak{p}}'
+    meaning: the localization of A at the complement of a prime p
+    concept: ring-localization
+    volume: A7
+  - latex: '\operatorname{Supp} .'
+    meaning: the support of a module M, the primes p with M_p nonzero
+    concept: module-support
     volume: A7
