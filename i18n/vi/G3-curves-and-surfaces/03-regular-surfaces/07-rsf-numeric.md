@@ -1,7 +1,7 @@
 ---
 title: Mặt bằng máy tính
 source: content/G3-curves-and-surfaces/03-regular-surfaces/07-rsf-numeric.md
-source_hash: "987416ce"
+source_hash: "94a688b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Một sai phân trung tâm với bước $h$ cho $\mathbf{x}_u$ và $\mathbf{x}_
 2. Tính $\mathbf{c} = \mathbf{x}_u \times \mathbf{x}_v$ và phần tử diện tích $a = \lVert \mathbf{c} \rVert$.
 3. Nếu $a \le \epsilon$, báo rằng bản đồ không chính quy tại $(u, v)$ với dung sai này. Ngược lại trả về $\mathbf{c}/a$ và $a$.
 4. Để kiểm tra một hình chữ nhật, chạy các bước 1 và 2 trên một lưới điểm và trả về giá trị $a$ nhỏ nhất cùng điểm nơi nó xảy ra.
+:::
+
+::: lean alg:rsf-surface
 :::
 
 ```go file=examples/G3/surface/surface.go region=normal
@@ -59,6 +62,9 @@ Một [lưới tam giác]{.idx} của một bản đồ lấy mẫu nó trên m�
 1. Đặt $\mathbf{p}_{ij} = \mathbf{x}(u_i, v_j)$ trên lưới gồm $(n_u + 1)(n_v + 1)$ điểm cách đều.
 2. Cắt mỗi ô thành các tam giác $\mathbf{p}_{ij}\mathbf{p}_{i+1,j}\mathbf{p}_{i+1,j+1}$ và $\mathbf{p}_{ij}\mathbf{p}_{i+1,j+1}\mathbf{p}_{i,j+1}$.
 3. Trả về tổng diện tích các tam giác $\tfrac12 \lVert (\mathbf{b} - \mathbf{a}) \times (\mathbf{c} - \mathbf{a}) \rVert$.
+:::
+
+::: lean alg:rsf-mesh
 :::
 
 ```go file=examples/G3/surface/surface.go region=mesh

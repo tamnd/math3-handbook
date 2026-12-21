@@ -1,7 +1,7 @@
 ---
 title: "Định lý Hilbert"
 source: content/G3-curves-and-surfaces/12-constant-curvature/05-ccs-hilbert.md
-source_hash: "e8f4d858"
+source_hash: "37b47394"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các mặt có $K = -1$ của @sec:ccs-revolution đều có cạnh. Hilbert ch�
 
 ::: definition def:ccs-complete (Mặt đầy đủ)
 Một mặt chính quy liên thông $S$, hoặc một mặt trừu tượng liên thông, là một **mặt đầy đủ** khi mỗi đường trắc địa tốc độ đơn vị $\gamma \colon (a, b) \to S$ là thu hẹp của một đường trắc địa xác định trên toàn $\mathbb{R}$.
+:::
+
+::: lean def:ccs-complete
 :::
 
 Mặt phẳng, mặt cầu và mặt trụ là đầy đủ, và mặt phẳng hyperbolic cũng vậy, theo @thm:ccs-hyperbolic-geodesics. Mặt phẳng bỏ đi gốc tọa độ không đầy đủ: đường trắc địa $t \mapsto (t, 0)$, $t < 0$, không thể kéo dài qua $t = 0$. Mặt giả cầu không đầy đủ, vì một kinh tuyến chạm tới cạnh sau một độ dài hữu hạn. [Khoảng cách nội tại]{.idx} $d(p, q)$ giữa hai điểm của một mặt liên thông là cận dưới đúng của độ dài các đường cong chính quy từng khúc trên $S$ từ $p$ tới $q$. Nó biến $S$ thành một không gian mêtric.
@@ -43,6 +46,9 @@ Tại một điểm có $K < 0$ có hai phương tiệm cận (@def:gmap-asympto
 
 ::: definition def:ccs-chebyshev-net (Lưới Chebyshev)
 Các đường tọa độ của một bản đồ $\mathbf{x}$ tạo thành một **lưới Chebyshev** khi $E_v = 0$ và $G_u = 0$.
+:::
+
+::: lean def:ccs-chebyshev-net
 :::
 
 Độ dài của đường tọa độ từ $\mathbf{x}(u_1, v)$ tới $\mathbf{x}(u_2, v)$ là $\int_{u_1}^{u_2} \sqrt{E}\,du$, và trong một lưới Chebyshev nó không phụ thuộc vào $v$. Vậy các cạnh đối của mỗi tứ giác tọa độ có cùng độ dài, như trong một tấm lưới đánh cá hay một tấm vải có các sợi không co giãn. Các tham số mới $\bar u = \int \sqrt{E}\,du$ và $\bar v = \int \sqrt{G}\,dv$ đo độ dài cung trên các đường tọa độ. Theo các tham số đó
@@ -80,6 +86,9 @@ $$ \begin{vmatrix} F_{uv} & 0 & F_u \\ F_v & 1 & c \\ 0 & c & 1 \end{vmatrix} = 
 Chia cho $(EG - F^2)^2 = s^4$.
 :::
 
+::: lean thm:ccs-sine-gordon
+:::
+
 Theo các biến $x = u + v$ và $t = u - v$ phương trình trở thành $\theta_{xx} - \theta_{tt} = \sin\theta$. Với $\theta$ thay cho $\sin\theta$ nó sẽ là phương trình Klein-Gordon của vật lý, và cái tên là một cách chơi chữ dựa trên điều này. Phương trình mô tả, chẳng hạn, một dãy con lắc trên một sợi dây bị xoắn.
 
 Điều ngược lại cũng đúng. Cho $\theta$ là nghiệm của @eq:ccs-sine-gordon với $0 < \theta < \pi$ trên một tập mở đơn liên. Lấy @eq:ccs-chebyshev-metric với $e = g = 0$ và $f = \sin\theta$. Phương trình Gauss đúng, vì cả hai vế bằng $-1$, và các phương trình Codazzi-Mainardi đúng theo phép tính trong chứng minh của @thm:ccs-chebyshev, đọc theo chiều ngược lại. Khi đó định lý Bonnet (@thm:egr-bonnet) cho một mặt có các hệ số này, và độ cong của nó là $-1$. Vậy các mặt có $K = -1$ và các nghiệm của phương trình sine-Gordon với $0 < \theta < \pi$ tương ứng với nhau, sai khác các phép dời hình.
@@ -108,6 +117,9 @@ và $A < 2\pi$.
 Phần tử diện tích là $\sqrt{EG - F^2} = \sin\theta = \theta_{uv}$, theo @eq:ccs-sine-gordon. Vậy
 $$ A = \int_{v_1}^{v_2} \int_{u_1}^{u_2} \theta_{uv}\,du\,dv = \int_{v_1}^{v_2} \big( \theta_v(u_2, v) - \theta_v(u_1, v) \big)\,dv , $$
 chính là tổng đã cho. Mỗi giá trị của $\theta$ nằm trong $(0, \pi)$, nên $\theta(u_2, v_2) + \theta(u_1, v_1) < 2\pi$ và $\theta(u_1, v_2) + \theta(u_2, v_1) > 0$. Vậy $A < 2\pi$.
+:::
+
+::: lean prop:ccs-net-area
 :::
 
 Chặn này không phụ thuộc vào kích thước của $R$. Một hình vuông lớn của lưới có diện tích nhỏ hơn $2\pi$, trong khi một đĩa bán kính $r$ trong mặt phẳng hyperbolic có diện tích $2\pi(\cosh r - 1)$, theo @eq:ccs-polar-metric. @fig:ccs-net-area so sánh hai diện tích này. Chứng minh của Hilbert biến điều này thành một mâu thuẫn.
@@ -158,6 +170,9 @@ Theo chiều ngược lại của @thm:ccs-sine-gordon, một nghiệm của @eq
 3. Trả về lưới $\theta_{ij}$.
 :::
 
+::: lean alg:ccs-goursat
+:::
+
 Vế trái trừ vế phải, chia cho $h^2$, là một tỉ sai phân của $\theta_{uv} - \sin\theta$ tại tâm của ô, nên sai số của lược đồ có cấp $h^2$.
 
 ```go file=examples/G3/sinegordon/sinegordon.go region=goursat
@@ -201,6 +216,9 @@ và tương tự khi đổi chỗ $u$ với $v$ và $\mathbf{x}_u$ với $\mathb
 2. Lấy tích phân hệ khung dọc theo hàng đầu tiên theo @eq:ccs-frame bằng phương pháp điểm giữa, với $\theta$ và $\theta_u$ tại điểm giữa của mỗi bước lấy từ lưới.
 3. Từ mỗi điểm của hàng đầu tiên, lấy tích phân hệ khung lên theo cột theo $v$ theo cùng cách.
 4. Trả về các điểm $\mathbf{x}_{ij}$.
+:::
+
+::: lean alg:ccs-surface
 :::
 
 ```go file=examples/G3/sinegordon/sinegordon.go region=surface

@@ -1,7 +1,7 @@
 ---
 title: Đồ thị và hình dạng địa phương
 source: content/G3-curves-and-surfaces/06-gauss-curvature/02-gcv-graphs.md
-source_hash: "6cea7f50"
+source_hash: "0d325618"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Tại một [[critical-point-rn|điểm tới hạn]] của $h$, $K$ là [[deter
 
 ::: proof
 Từ $\mathbf{x}_u = (1, 0, h_u)$ và $\mathbf{x}_v = (0, 1, h_v)$ ta được $E = 1 + h_u^2$, $F = h_uh_v$, $G = 1 + h_v^2$, và $EG - F^2 = 1 + h_u^2 + h_v^2 = w^2$. Theo @exr:gmap-graph, $e = h_{uu}/w$, $f = h_{uv}/w$ và $g = h_{vv}/w$. Thay chúng vào @eq:gcv-formulas. Tại một điểm tới hạn $h_u = h_v = 0$ và $w = 1$.
+:::
+
+::: lean prop:gcv-graph
 :::
 
 @fig:gcv-graph cho thấy đồ thị của $h(x, y) = x^2/2 - y^2/2 + x^3/3$. Ma trận Hesse của nó là $\operatorname{diag}(1 + 2x, -1)$, nên $K = -(1 + 2x)/w^4$. Gốc tọa độ là một điểm tới hạn với $K = -1$. Mặt cắt mặt phẳng tiếp xúc $z = 0$ của nó tại đó, và gần gốc tọa độ các đường mức của $h$ trông giống các đường mức của phần bậc hai của nó.

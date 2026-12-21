@@ -1,7 +1,7 @@
 ---
 title: "Ánh xạ Gauss của một mặt cực tiểu"
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/05-msf-gauss-map.md
-source_hash: "93c151a3"
+source_hash: "a3860a3f"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Một mặt cực tiểu có $K = -k_1^2 \le 0$ tại mọi điểm, và $K = 0$
 Từ $k_2 = -k_1$ ta được $K = k_1 k_2 = -k_1^2$. Giá trị này bằng $0$ khi và chỉ khi $k_1 = k_2 = 0$, đó chính là định nghĩa của một điểm dẹt.
 :::
 
+::: lean prop:msf-nonpositive
+:::
+
 ::: theorem thm:msf-gauss-map-conformal (Ánh xạ Gauss là bảo giác)
 Cho $S$ là một mặt cực tiểu. Khi đó với mọi $\mathbf{a}, \mathbf{b} \in T_{\mathbf{p}}S$
 $$ \langle dN_{\mathbf{p}}(\mathbf{a}), dN_{\mathbf{p}}(\mathbf{b}) \rangle = -K(\mathbf{p}) \, \langle \mathbf{a}, \mathbf{b} \rangle . $$ {#eq:msf-gauss-conformal}
@@ -30,6 +33,9 @@ Vậy gần mỗi điểm có $K \ne 0$ ánh xạ Gauss là một ánh xạ bả
 Cho $\mathbf{e}_1$, $\mathbf{e}_2$ là một cơ sở trực chuẩn gồm các phương chính, với $dN_{\mathbf{p}}(\mathbf{e}_1) = -k_1\mathbf{e}_1$ và $dN_{\mathbf{p}}(\mathbf{e}_2) = k_1\mathbf{e}_2$. Với $\mathbf{a} = a_1\mathbf{e}_1 + a_2\mathbf{e}_2$ và $\mathbf{b} = b_1\mathbf{e}_1 + b_2\mathbf{e}_2$,
 $$ \langle dN_{\mathbf{p}}(\mathbf{a}), dN_{\mathbf{p}}(\mathbf{b}) \rangle = \langle -k_1 a_1\mathbf{e}_1 + k_1 a_2\mathbf{e}_2, \ -k_1 b_1\mathbf{e}_1 + k_1 b_2\mathbf{e}_2 \rangle = k_1^2 (a_1 b_1 + a_2 b_2) . $$
 Theo @prop:msf-nonpositive, $k_1^2 = -K$. Tại nơi $K \ne 0$, vi phân $dN_{\mathbf{p}}$ khả nghịch, nên $N$ là một vi phôi địa phương ở đó theo @thm:rsf-inverse-function, và @eq:msf-gauss-conformal là điều kiện của @def:ffm-conformal.
+:::
+
+::: lean thm:msf-gauss-map-conformal
 :::
 
 Một phần đảo lại cũng đúng. Nếu $\lvert dN_{\mathbf{p}}(\mathbf{a}) \rvert = \mu \lvert \mathbf{a} \rvert$ với $\mu > 0$ cho mọi $\mathbf{a}$, thì $k_1^2 = k_2^2 = \mu^2$, nên $k_2 = -k_1$ hoặc $k_2 = k_1$. Một mặt có ánh xạ Gauss bảo giác thì là cực tiểu hoặc chỉ có các điểm rốn, và mặt cầu là một mặt thuộc loại thứ hai.

@@ -83,6 +83,9 @@ example (u v : ℝ) :
 Which ruling of @prop:rsf-hyperboloid-ruled is the line with fixed $t$?
 :::
 
+::: lean exr:rsf-lean
+:::
+
 ::: exercise exr:rsf-two-orientations {level=3}
 Let $S$ be a path-connected orientable surface with a unit normal field $\mathbf{N}$.
 

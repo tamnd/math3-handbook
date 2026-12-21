@@ -1,7 +1,7 @@
 ---
 title: "Độ dài và góc"
 source: content/G3-curves-and-surfaces/04-first-fundamental-form/02-ffm-lengths-angles.md
-source_hash: "52484ab4"
+source_hash: "6765f661"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $\boldsymbol{\alpha}(t) = \mathbf{x}(u(t), v(t))$, $a \le t \le b$, là mộ
 Độ dài của đường cong $\boldsymbol{\alpha}$ trên $S$ là [[arc-length|độ dài cung]] của nó trong $\mathbb{R}^3$,
 $$ L(\boldsymbol{\alpha}) = \int_a^b \lVert \boldsymbol{\alpha}'(t) \rVert \, dt = \int_a^b \sqrt{E\,u'^2 + 2F\,u'v' + G\,v'^2} \, dt , $$ {#eq:ffm-length}
 với $E$, $F$, $G$ lấy tại $(u(t), v(t))$.
+:::
+
+::: lean def:ffm-length
 :::
 
 Tích phân thứ nhất không nhắc đến bản đồ nào, nên tích phân thứ hai cho cùng một số trong mọi bản đồ chứa đường cong. Một đường cong rời khỏi ảnh của một bản đồ thì được cắt thành các mảnh, và độ dài của các mảnh được cộng lại. Với một kinh tuyến $\theta = \theta_0$ của mặt cầu từ vĩ độ $\varphi_0$ đến $\varphi_1$, @eq:ffm-sphere cho $\int_{\varphi_0}^{\varphi_1} \sqrt{G}\,d\varphi = \varphi_1 - \varphi_0$. Với một vĩ tuyến $\varphi = \varphi_0$, độ dài bằng $\cos\varphi_0$ nhân với độ thay đổi của kinh độ.
@@ -66,6 +69,9 @@ Khi $E$, $F$, $G$ không có dạng đóng, một chương trình tính chúng t
 1. Tại một điểm $(u, v)$, tính $\mathbf{x}_u$ và $\mathbf{x}_v$ bằng sai phân trung tâm như trong @alg:rsf-surface, và trả về $E = \mathbf{x}_u \cdot \mathbf{x}_u$, $F = \mathbf{x}_u \cdot \mathbf{x}_v$, $G = \mathbf{x}_v \cdot \mathbf{x}_v$.
 2. Tại các trung điểm $t_i$ của $n$ bước bằng nhau của $[a, b]$, tính $u'(t_i)$, $v'(t_i)$ bằng sai phân trung tâm và tốc độ $\sqrt{E u'^2 + 2F u'v' + G v'^2}$.
 3. Trả về tổng các tốc độ nhân với $(b - a)/n$.
+:::
+
+::: lean alg:ffm-coefficients
 :::
 
 ```go file=examples/G3/surface/form.go region=coefficients

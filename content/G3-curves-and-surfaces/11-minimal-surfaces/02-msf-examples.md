@@ -24,6 +24,9 @@ We have $\mathbf{x}_u = (-\rho\sin u, \rho\cos u, 0)$ and $\mathbf{x}_z = (\rho'
 $$ H = \frac{eG + gE}{2EG} = \frac{-\rho w^2 + \rho''\rho^2}{2 w \rho^2 w^2} = \frac{\rho\rho'' - 1 - \rho'^2}{2\rho w^3} . $$
 :::
 
+::: lean lem:msf-revolution-mean
+:::
+
 So the graph of revolution is minimal exactly when $\rho\rho'' = 1 + \rho'^2$. The catenary $\rho = a\cosh((z - b)/a)$ solves this equation, since
 $$ \rho\rho'' = a\cosh\frac{z - b}{a} \cdot \frac1a \cosh\frac{z - b}{a} = \cosh^2\frac{z - b}{a} = 1 + \sinh^2\frac{z - b}{a} = 1 + \rho'^2 . $$
 So the catenoid is minimal. A piece of it is in @fig:msf-catenoid.
@@ -44,6 +47,9 @@ Let the profile be a curve $(r(s), z(s))$ of unit speed with $r > 0$, for $s$ in
 **Step 2: $J$ is closed in $I$.** Suppose that $\beta \in I$ is an end of an interval of $J$. On the interval $\lvert z' \rvert = a/r$ by Step 1, and $r$ is bounded near $\beta$. So $\lvert z'(\beta) \rvert = a/r(\beta) > 0$ by continuity, and $\beta \in J$. This is impossible for an end of an interval of the open set $J$.
 
 **Step 3.** The interval $I$ is connected, so $J = I$ or $J = \emptyset$. If $J = \emptyset$, then $z$ is constant, and the surface is a piece of a plane perpendicular to the axis. If $J = I$, then $z$ is monotone on $I$, the profile is one graph over an interval, and Step 1 at one point $z_0$ shows that it is one catenary.
+:::
+
+::: lean thm:msf-catenoid
 :::
 
 ## The helicoid
@@ -71,6 +77,9 @@ Scherk looked in 1835 for solutions of @eq:msf-minimal-equation of the form $h(x
 $$ h(x, y) = \log\frac{\cos y}{\cos x} , \qquad \lvert x \rvert < \frac{\pi}{2} , \quad \lvert y \rvert < \frac{\pi}{2} . $$ {#eq:msf-scherk}
 :::
 
+::: lean def:msf-scherk
+:::
+
 Here $h_x = \tan x$, $h_y = -\tan y$, $h_{xx} = 1/\cos^2 x$, $h_{yy} = -1/\cos^2 y$ and $h_{xy} = 0$. So the left side of @eq:msf-minimal-equation is
 $$ \frac{1 + \tan^2 y}{\cos^2 x} - \frac{1 + \tan^2 x}{\cos^2 y} = \frac{1}{\cos^2 y\cos^2 x} - \frac{1}{\cos^2 x\cos^2 y} = 0 , $$
 and the surface is minimal. The height tends to $+\infty$ on the sides $x = \pm\pi/2$ and to $-\infty$ on the sides $y = \pm\pi/2$. The same formula defines a graph over each square of a chessboard where $\cos x\cos y > 0$. These graphs, with the vertical lines over the corners of the squares, form one regular minimal surface that repeats in two directions, as in @fig:msf-scherk.
@@ -85,6 +94,9 @@ Left: Scherk's surface @eq:msf-scherk over the square, cut at the heights $\pm 2
 **Enneper's surface** is the image of the map
 $$ \mathbf{x}(u, v) = \Big( u - \frac{u^3}{3} + uv^2, \ v - \frac{v^3}{3} + vu^2, \ u^2 - v^2 \Big) , \qquad (u, v) \in \mathbb{R}^2 , $$
 of @eq:rsf-enneper.
+:::
+
+::: lean def:msf-enneper
 :::
 
 Its derivatives are $\mathbf{x}_u = (1 - u^2 + v^2, \ 2uv, \ 2u)$ and $\mathbf{x}_v = (2uv, \ 1 - v^2 + u^2, \ -2v)$. A short computation gives $E = G = (1 + u^2 + v^2)^2$ and $F = 0$, so the chart is isothermal. The second derivatives are

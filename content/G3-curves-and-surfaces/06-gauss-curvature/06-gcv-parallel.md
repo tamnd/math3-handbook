@@ -10,6 +10,9 @@ Move each point of a surface by the same distance $t$ along its normal. The poin
 Let $S$ be an oriented surface with the unit normal $\mathbf{N}$, and let $t$ be a number. The **parallel surface** of $S$ at the distance $t$ is the set $S^t$ of the points $\mathbf{p} + t\,\mathbf{N}(\mathbf{p})$, $\mathbf{p} \in S$. A chart $\mathbf{x}$ of $S$ gives the map $\mathbf{x}^t = \mathbf{x} + t\,\mathbf{N}$.
 :::
 
+::: lean def:gcv-parallel-surface
+:::
+
 ::: proposition prop:gcv-parallel (Curvatures of a parallel surface)
 In a chart with the chart normal,
 $$ \mathbf{x}^t_u \times \mathbf{x}^t_v = \big( 1 - 2Ht + Kt^2 \big)\, \mathbf{x}_u \times \mathbf{x}_v . $$ {#eq:gcv-parallel-area}
@@ -22,6 +25,9 @@ Since $\mathbf{N}_u = -W\mathbf{x}_u$, we have $\mathbf{x}^t_u = (I - tW)\,\math
 
 Where this factor is positive, $\mathbf{x}^t_u$ and $\mathbf{x}^t_v$ lie in $T_{\mathbf{p}}S$ and their cross product is a positive multiple of $\mathbf{N}$. So the chart normal of $\mathbf{x}^t$ is $\mathbf{N}$, and its derivative is $\mathbf{N}_u = -W\mathbf{x}_u = -W(I - tW)^{-1}\mathbf{x}^t_u$, and the same for $v$. So the shape operator of $\mathbf{x}^t$ is $W(I - tW)^{-1}$. A principal direction $\mathbf{e}_i$ of $W$ is an eigenvector of it with the eigenvalue $k_i/(1 - tk_i)$. Then $K^t = k_1k_2/((1 - tk_1)(1 - tk_2))$, and
 $$ H^t = \frac{1}{2}\Big( \frac{k_1}{1 - tk_1} + \frac{k_2}{1 - tk_2} \Big) = \frac{k_1 + k_2 - 2tk_1k_2}{2(1 - tk_1)(1 - tk_2)} = \frac{H - Kt}{1 - 2Ht + Kt^2} . $$
+:::
+
+::: lean prop:gcv-parallel
 :::
 
 For the sphere of radius $r$ with the outward normal, $k_i = -1/r$, and the parallel surface has $k_i/(1 - tk_i) = -1/(r + t)$. It is the sphere of radius $r + t$.

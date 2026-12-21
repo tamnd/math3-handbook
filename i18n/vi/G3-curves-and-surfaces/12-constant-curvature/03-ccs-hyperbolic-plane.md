@@ -1,7 +1,7 @@
 ---
 title: "Mặt phẳng hyperbolic"
 source: content/G3-curves-and-surfaces/12-constant-curvature/03-ccs-hyperbolic-plane.md
-source_hash: "5ca4e22c"
+source_hash: "aed77945"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Theo định lý Minding, mọi mặt có $K = -1$ trông giống nhau gần m�
 $$ E = G = \frac{1}{v^2} , \qquad F = 0 , \qquad ds^2 = \frac{du^2 + dv^2}{v^2} . $$ {#eq:ccs-hyperbolic-metric}
 :::
 
+::: lean def:ccs-hyperbolic-plane
+:::
+
 Một đường cong $\boldsymbol{\alpha}(t) = (u(t), v(t))$, $a \le t \le b$, có độ dài $\int_a^b \sqrt{u'^2 + v'^2}\,/\,v\;dt$. Độ dài của nó là độ dài Euclid với trọng số $1/v$, nên độ dài tăng không bị chặn gần trục $u$. Một miền $R$ có diện tích $\iint_R du\,dv/v^2$. Tại mỗi điểm mêtric là một bội của mêtric Euclid, nên góc giữa hai đường cong trong $\mathbb{H}$ là góc Euclid của chúng. Ta viết một điểm là $z = u + iv$ khi số phức làm một công thức ngắn hơn.
 
 ::: theorem thm:ccs-hyperbolic-curvature (Độ cong và các phép đẳng cự của mặt phẳng hyperbolic)
@@ -25,6 +28,9 @@ Mặt phẳng hyperbolic có độ cong Gauss $K = -1$ tại mỗi điểm. Các
 Các tọa độ là đẳng nhiệt với $\lambda = 1/v^2$. Theo @thm:egr-isothermal,
 $$ K = -\frac{\Delta \log\lambda}{2\lambda} = -\frac{v^2}{2}\,\frac{\partial^2}{\partial v^2}(-2\log v) = -\frac{v^2}{2} \cdot \frac{2}{v^2} = -1 . $$
 Mỗi ánh xạ là một vi phôi từ $\mathbb{H}$ lên chính nó, nên theo @thm:ffm-isometry-criterion chỉ cần chứng tỏ rằng nó bảo toàn $\lvert dz \rvert / v$. Một phép tịnh tiến và phép đối xứng bảo toàn $\lvert dz \rvert$ và $v$. Một phép vị tự nhân cả hai với $c$. Phép nghịch đảo là $w = z/\lvert z \rvert^2 = 1/\bar z$, nên $\lvert dw \rvert = \lvert dz \rvert/\lvert z \rvert^2$ và $\operatorname{Im} w = v/\lvert z \rvert^2$, và tỉ số là $\lvert dz \rvert/v$.
+:::
+
+::: lean thm:ccs-hyperbolic-curvature
 :::
 
 ## Đường trắc địa
@@ -50,6 +56,9 @@ $$ (u - a)^2 + v^2 = \frac{v'^2 + c^2v^4}{c^2v^2} = \frac{v'^2 + u'^2}{c^2v^2} =
 Qua một điểm $q$ theo hướng thẳng đứng có một nửa đường thẳng đứng. Theo mọi hướng khác, đường thẳng qua $q$ vuông góc với hướng đó gặp trục $u$ tại một điểm $(a, 0)$. Nửa đường tròn có tâm này đi qua $q$ là đường cong duy nhất trong các đường cong trên có tiếp tuyến này tại $q$. Đường trắc địa với các giá trị ban đầu này (@thm:geo-existence) chạy dọc theo một trong các đường cong, nên nó chạy dọc theo đường cong này. Theo góc $\phi$ của $u = a + r\cos\phi$, $v = r\sin\phi$, phần tử độ dài là $d\phi/\sin\phi$, tích phân của nó phân kỳ tại $\phi = 0$ và tại $\phi = \pi$. Vậy một đường trắc địa trên một nửa đường tròn cần thời gian vô hạn để tới một trong hai đầu, và nó được xác định với mọi $t$.
 :::
 
+::: lean thm:ccs-hyperbolic-geodesics
+:::
+
 @fig:ccs-half-plane cho thấy các đường trắc địa qua một điểm. Hai điểm bất kỳ của $\mathbb{H}$ nằm trên đúng một đường trắc địa. Qua một điểm nằm ngoài một đường trắc địa $\gamma$ có vô số đường trắc địa không gặp $\gamma$. Vậy tiên đề song song của Euclid không đúng trong $\mathbb{H}$, còn các tiên đề khác của hình học phẳng vẫn đúng. Đây là mô hình của một hình học phi Euclid mà Beltrami tìm ra vào năm 1868 [@beltrami1868]. Khoảng cách giữa các điểm $(0, v_1)$ và $(0, v_2)$ là $\lvert \log(v_2/v_1) \rvert$ (@exr:ccs-distance).
 
 ## Tam giác
@@ -62,6 +71,9 @@ Một tam giác trắc địa $T$ trong $\mathbb{H}$ với các góc $\alpha$, $
 
 ::: proof
 Nửa mặt phẳng là một bản đồ, và $T$ là một miền đơn trong đó. Theo @thm:lgb-angle-sum, $\alpha + \beta + \gamma = \pi + \iint_T K\,dA = \pi - \operatorname{area}(T)$.
+:::
+
+::: lean prop:ccs-hyperbolic-area
 :::
 
 ::: figure fig:ccs-half-plane {fig=g3-ccs-half-plane width=1.0}

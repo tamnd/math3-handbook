@@ -14,6 +14,9 @@ Plateau made many such experiments and published them in 1873 [@plateau1873]. Th
 **Plateau's problem** asks, for a given simple closed curve $\Gamma$ in $\mathbb{R}^3$, for a minimal surface of the type of a disc with the boundary $\Gamma$.
 :::
 
+::: lean def:msf-plateau-problem
+:::
+
 For a curve in a plane the answer is the plane region inside it. For a space curve no formula is known in general. Douglas and Radó solved the problem in 1930 and 1931 in the following form [@douglas1931; @rado1930].
 
 ::: theorem thm:msf-douglas-rado (Douglas and Radó)
@@ -34,6 +37,9 @@ Input: the half distance $c > 0$ of two rings of radius $1$.
 1. Find the root $t^*$ of $t\tanh t = 1$ in $[0.5, 2]$ by bisection, and put $c^* = t^*/\cosh t^*$.
 2. If $c > c^*$, report that no catenoid joins the rings.
 3. Otherwise find the roots $t_1 \le t^* \le t_2$ of @eq:msf-rings by bisection in $[0, t^*]$ and in $[t^*, 50]$, and return $a_1 = c/t_1$ and $a_2 = c/t_2$.
+:::
+
+::: lean alg:msf-catenoid
 :::
 
 ```go file=examples/G3/minimal/minimal.go region=catenoid
@@ -115,6 +121,9 @@ Input: the values of $h$ on the boundary of a grid of $(n + 1) \times (n + 1)$ p
 1. In each sweep, visit the inner points in order, and replace $h_{ij}$ by the right side of @eq:msf-relax with the current values of the neighbours.
 2. Record the largest change of a value in the sweep.
 3. Return the grid and the list of the changes.
+:::
+
+::: lean alg:msf-relax
 :::
 
 ```go file=examples/G3/minimal/minimal.go region=relax

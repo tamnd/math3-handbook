@@ -5623,3 +5623,66 @@
     vi: [các hạt nhân Frobenius]
   home: A8/07-burnside-paqb/06-bpq-frobenius
   prerequisites: [frobenius-group, normal-subgroup, induced-character]
+- id: modular-representation
+  term:
+    en: modular representation
+    vi: biểu diễn modular
+  forms:
+    en: [modular representations]
+    vi: [các biểu diễn modular]
+  home: A8/11-modular-representations/index
+  prerequisites: [group-representation, group-algebra, characteristic]
+- id: p-regular-element
+  term:
+    en: p-regular element
+    vi: phần tử p-chính quy
+  forms:
+    en: [p-regular elements]
+    vi: [các phần tử p-chính quy]
+  home: A8/11-modular-representations/03-modr-count
+  prerequisites: [order-of-element, conjugacy-class]
+- id: brauer-character
+  term:
+    en: Brauer character
+    vi: đặc trưng Brauer
+  forms:
+    en: [Brauer characters]
+    vi: [các đặc trưng Brauer]
+  home: A8/11-modular-representations/04-modr-brauer
+  prerequisites: [p-regular-element, finite-field, cyclotomic-polynomial, eigenvalue]
+- id: reduction-of-representation
+  term:
+    en: reduction modulo p of a representation
+    vi: rút gọn modulo p của một biểu diễn
+  forms:
+    en: [reductions modulo p of a representation]
+    vi: [các rút gọn modulo p của một biểu diễn]
+  home: A8/11-modular-representations/04-modr-brauer
+  prerequisites: [group-representation, finite-field, brauer-character]
+- id: decomposition-matrix
+  term:
+    en: decomposition matrix
+    vi: ma trận phân tích
+  forms:
+    en: [decomposition matrices]
+    vi: [các ma trận phân tích]
+  home: A8/11-modular-representations/05-modr-decomposition
+  prerequisites: [irreducible-character, simple-module, composition-series, reduction-of-representation]
+- id: cartan-matrix-group
+  term:
+    en: Cartan matrix of a group algebra
+    vi: ma trận Cartan của một đại số nhóm
+  forms:
+    en: [Cartan invariants]
+    vi: [các bất biến Cartan]
+  home: A8/11-modular-representations/06-modr-cartan
+  prerequisites: [principal-indecomposable-module, composition-series, decomposition-matrix]
+- id: block-of-group-algebra
+  term:
+    en: block of a group algebra
+    vi: khối của một đại số nhóm
+  forms:
+    en: [blocks of a group algebra]
+    vi: [các khối của một đại số nhóm]
+  home: A8/11-modular-representations/07-modr-blocks
+  prerequisites: [group-algebra, idempotent-element, ideal]

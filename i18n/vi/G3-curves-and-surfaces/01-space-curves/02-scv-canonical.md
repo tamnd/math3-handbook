@@ -1,7 +1,7 @@
 ---
 title: Dạng chính tắc địa phương
 source: content/G3-curves-and-surfaces/01-space-curves/02-scv-canonical.md
-source_hash: "92f98d24"
+source_hash: "b14a6a0e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một đường cong trông như thế nào gần một điểm của nó? Hệ 
 
 ::: definition def:scv-osculating-plane (Các mặt phẳng của hệ khung)
 Cho $\boldsymbol{\beta}$ là một đường cong tốc độ đơn vị với $\kappa(s) > 0$, và cho $\mathbf{T}, \mathbf{N}, \mathbf{B}$ là hệ khung của nó tại $s$. Mặt phẳng đi qua $\boldsymbol{\beta}(s)$ sinh bởi $\mathbf{T}$ và $\mathbf{N}$ là **mặt phẳng mật tiếp** của đường cong tại $s$. Mặt phẳng đi qua $\boldsymbol{\beta}(s)$ sinh bởi $\mathbf{N}$ và $\mathbf{B}$ là **mặt phẳng pháp** của nó, và mặt phẳng đi qua $\boldsymbol{\beta}(s)$ sinh bởi $\mathbf{T}$ và $\mathbf{B}$ là **mặt phẳng trực đạc** của nó.
+:::
+
+::: lean def:scv-osculating-plane
 :::
 
 Vậy mặt phẳng mật tiếp là tập các điểm $\mathbf{x}$ với $(\mathbf{x} - \boldsymbol{\beta}(s)) \cdot \mathbf{B} = 0$, mặt phẳng pháp có vectơ pháp tuyến $\mathbf{T}$ và mặt phẳng trực đạc có vectơ pháp tuyến $\mathbf{N}$. Đường tròn mật tiếp của N2 (@def:osculating-circle) nằm trong mặt phẳng mật tiếp. Với một đường cong có tham số bất kỳ, @eq:scv-frame-any cho thấy mặt phẳng mật tiếp tại $t$ là mặt phẳng đi qua $\boldsymbol{\gamma}(t)$ sinh bởi $\boldsymbol{\gamma}'(t)$ và $\boldsymbol{\gamma}''(t)$, với vectơ pháp tuyến $\boldsymbol{\gamma}' \times \boldsymbol{\gamma}''$.

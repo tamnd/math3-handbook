@@ -1,7 +1,7 @@
 ---
 title: Giống và sự phân loại các mặt
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/05-ggb-genus.md
-source_hash: "8881b620"
+source_hash: "7bb35663"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ $$ \iint_S K\,dA = 4\pi(1 - g) . $$ {#eq:ggb-genus-total}
 
 ::: proof
 Mỗi quai $H_i$ có $\chi(H_i) = \chi(Z) = 0$, theo @thm:ggb-chi-invariant và mục 4 của @ex:ggb-chi-values. Phần còn lại $P$ của $S$ có $\chi(P) = \chi(P_{2g}) = 2 - 2g$, theo @thm:ggb-chi-invariant và @eq:ggb-holes. Dán các quai vào $P$ lần lượt từng quai một. Mỗi quai gặp phần còn lại dọc theo hai đường cong biên của nó, vốn trơn. Theo @lem:ggb-gluing mỗi bước thêm $0$, nên $\chi(S) = 2 - 2g$. Khi đó $g = (2 - \chi(S))/2$ chỉ phụ thuộc vào $S$, và @thm:ggb-gauss-bonnet cho @eq:ggb-genus-total.
+:::
+
+::: lean prop:ggb-genus-chi
 :::
 
 Các phép đếm trên các mặt voxel trong @sec:ggb-discrete cho thấy cùng quy luật đó cho các lưới. Một phép đếm tam giác cho thấy vì sao một quai tốn $2$. Bỏ hai tam giác không chạm nhau khỏi một mặt đã được tam giác phân, và nối biên của chúng bằng một ống làm từ sáu tam giác, như trên mặt bên của một hình lăng trụ. Ống không thêm đỉnh nào, nó thêm $3$ cạnh dọc theo ống và $3$ đường chéo, và nó thêm $6$ tam giác trong khi $2$ tam giác bị bỏ đi. Vậy $V - E + F$ thay đổi $0 - 6 + 4 = -2$.

@@ -100,6 +100,9 @@ example : (∫ s in (0:ℝ)..2 * π, cos s) = 0 ∧ (∫ s in (0:ℝ)..2 * π, s
 How do the first two integrals relate to @eq:gpc-rebuild?
 :::
 
+::: lean exr:gpc-lean
+:::
+
 ::: exercise exr:gpc-hopf-paper {level=4 source=hopf1935}
 Read Nr. 1 and Nr. 2 of Hopf's paper on the Umlaufsatz [@hopf1935]. Hopf proves the lifting for a map on a set that is star shaped about a point. Compare his proof with the proof of @thm:gpc-lifting, and explain how his triangle and the start at a lowest point match the proof of @thm:gpc-hopf. To whom does Hopf credit the theorem, and whom does he name for its first explicit statement with a proof?
 :::

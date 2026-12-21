@@ -1,0 +1,12 @@
+key: heathbrown1994
+type: article
+authors: [D. R. Heath-Brown]
+title: "The size of Selmer groups for the congruent number problem, II"
+journal: Inventiones Mathematicae
+volume: 118
+number: 1
+year: 1994
+pages: 331-370
+doi: 10.1007/BF01231536
+open: false
+note: "Extends the method of the first paper to the higher moments of 2^s, which give the distribution of s. An appendix by P. Monsky computes the 2-Selmer rank by a matrix over F_2 and shows that its parity depends only on n modulo 8."

@@ -12,6 +12,9 @@ We allow curves with corners. A curve $\boldsymbol{\alpha} \colon [a, b] \to S$ 
 Let $S$ be a connected surface. The **intrinsic distance** $d(\mathbf{p}, \mathbf{q})$ between two points of $S$ is the infimum of the lengths of the piecewise smooth curves on $S$ from $\mathbf{p}$ to $\mathbf{q}$.
 :::
 
+::: lean def:geo-distance
+:::
+
 Each curve on $S$ is a curve in space, so $d(\mathbf{p}, \mathbf{q}) \ge \lVert \mathbf{p} - \mathbf{q} \rVert$. The distance depends only on the first fundamental form, so a local isometry does not increase it and an isometry keeps it. The infimum need not be attained. On the plane without the origin, the points $(-1, 0)$ and $(1, 0)$ have the distance $2$, and every curve between them on this surface is longer than $2$.
 
 ::: theorem thm:geo-locally-shortest (Radial geodesics are the shortest curves)
@@ -39,6 +42,9 @@ To prove the converse we deform a curve and compute how its length changes. Let 
 ::: definition def:geo-energy (Energy of a curve)
 The **energy** of a piecewise smooth curve $\boldsymbol{\alpha} \colon [a, b] \to S$ is
 $$ \mathcal{E}(\boldsymbol{\alpha}) = \frac12 \int_a^b \lVert \boldsymbol{\alpha}'(t) \rVert^2\,dt . $$ {#eq:geo-energy}
+:::
+
+::: lean def:geo-energy
 :::
 
 By the inequality of Cauchy and Schwarz, $L(\boldsymbol{\alpha})^2 \le 2(b - a)\,\mathcal{E}(\boldsymbol{\alpha})$, with equality exactly when the speed is constant (@exr:geo-energy-length). The energy, unlike the length, depends on the parameter, and it has the advantage that its integrand has no root. We use it in the exercises. Here we compute the first variation of the length itself.

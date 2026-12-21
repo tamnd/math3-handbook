@@ -146,3 +146,6 @@ example (V E F : ℤ) (hV : 0 < V) (hF : 3 * F = 2 * E) (hχ : V - E + F = 0)
   sorry
 ```
 :::
+
+::: lean exr:ggb-lean
+:::

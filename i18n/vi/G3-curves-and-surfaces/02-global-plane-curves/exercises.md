@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G3-curves-and-surfaces/02-global-plane-curves/exercises.md
-source_hash: "bd665b36"
+source_hash: "bce84591"
 translator: agent
 reviewed_by: ""
 ---
@@ -102,6 +102,9 @@ example : (∫ s in (0:ℝ)..2 * π, cos s) = 0 ∧ (∫ s in (0:ℝ)..2 * π, s
 ```
 
 Hai tích phân đầu liên hệ thế nào với @eq:gpc-rebuild?
+:::
+
+::: lean exr:gpc-lean
 :::
 
 ::: exercise exr:gpc-hopf-paper {level=4 source=hopf1935}

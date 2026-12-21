@@ -1,7 +1,7 @@
 ---
 title: Tính đường trắc địa bằng máy
 source: content/G3-curves-and-surfaces/08-geodesics/08-geo-numeric.md
-source_hash: "35af9496"
+source_hash: "3cf8e163"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Ta giải $\mathbf{y}' = \mathbf{f}(\mathbf{y})$ bằng phương pháp Runge-Kut
 3. Trả về $\mathbf{y}_0, \dots, \mathbf{y}_n$.
 :::
 
+::: lean alg:geo-integrate
+:::
+
 Các phép kiểm thử so chương trình với những đáp án ta đã biết. Trên mặt cầu đơn vị, đường trắc địa từ $(u, v) = (0, 0)$ với vận tốc đơn vị $(\cos 0.7, \sin 0.7)$ là một đường tròn lớn theo @prop:geo-sphere. Trên $0 \le t \le 2.5$ với $2500$ bước, sai số lớn nhất trong không gian là $2.9 \times 10^{-14}$. Trên mặt xuyến với $A = 2$ và $R = 0.8$, các hằng số Clairaut của ba đường trắc địa không đổi với sai số khoảng $10^{-14}$ trong thời gian $40$, như @thm:geo-clairaut khẳng định. Với các ký hiệu lấy từ sai phân của mêtric, sau thời gian $5$ một đường trắc địa kết thúc cách đường dùng các ký hiệu chính xác $9.3 \times 10^{-7}$.
 
 ## Phương pháp bắn
@@ -55,6 +58,9 @@ Các phép kiểm thử so chương trình với những đáp án ta đã biế
 2. Nếu $\lVert \mathbf{F}(\mathbf{w}) \rVert$ nhỏ hơn dung sai, hoặc đã hết số lần lặp, trả về $\mathbf{w}$ và $\lVert \mathbf{F}(\mathbf{w}) \rVert$.
 3. Với $j = 1, 2$, lập cột thứ $j$ của ma trận $J$ của $\mathbf{F}'(\mathbf{w})$ là $(\mathbf{F}(\mathbf{w} + \delta\mathbf{e}_j) - \mathbf{F}(\mathbf{w} - \delta\mathbf{e}_j))/(2\delta)$.
 4. Thay $\mathbf{w}$ bằng $\mathbf{w} - J^{-1}\mathbf{F}(\mathbf{w})$, và quay lại bước 1.
+:::
+
+::: lean alg:geo-shooting
 :::
 
 Hàm `Shoot` của chương trình thực hiện các bước này. Phép kiểm thử bắn trên mặt xuyến với $A = 2$ và $R = 0.8$ từ $\mathbf{p} = \mathbf{x}(0, 0.3)$ đến $\mathbf{q} = \mathbf{x}(1.5, 2.0)$, với $400$ bước và $\delta = 10^{-6}$. Giá trị đoán $\mathbf{w} = (1.5, 1.7)$ là kém, và bước Newton đầu tiên vượt quá xa tới $(0.0147, 14.32)$, nhưng sau bảy bước nó dừng tại $\mathbf{w} = (0.687829470, 3.442596155)$, và đường trắc địa lệch khỏi $\mathbf{q}$ một khoảng $6.7 \times 10^{-15}$ trong bản đồ. Độ dài của nó là tốc độ $\sqrt{E u_0'^2 + G v_0'^2} = 3.346648$. @fig:geo-shooting cho thấy các lần thử và độ lệch. Trong các bước cuối, số chữ số đúng tăng khoảng gấp đôi sau mỗi bước, như phương pháp Newton hứa hẹn gần một nghiệm đơn.
@@ -75,6 +81,9 @@ Hệ @eq:geo-transport-system cho một trường song song dọc theo một đ�
 1. Cho $\mathbf{f}(t, 0, a, b) = (1, 0, r_1, r_2)$, trong đó $r_k = -\sum_{i, j} \Gamma^k_{ij}(c(t))\,c_i'(t)\,w_j$ với $w = (a, b)$.
 2. Giải $\mathbf{y}' = \mathbf{f}(\mathbf{y})$ từ $(0, 0, a_0, b_0)$ bằng @alg:geo-integrate với thời gian $T$ và $n$ bước.
 3. Trả về hai thành phần cuối của $\mathbf{y}_n$.
+:::
+
+::: lean alg:geo-transport
 :::
 
 Phép kiểm thử mang vectơ đơn vị $\mathbf{x}_u/\lVert \mathbf{x}_u \rVert$ quanh các vòng vĩ độ của mặt cầu đơn vị, với $4000$ bước, và so kết quả với @eq:geo-latitude-rotation. Với $v_0 = 0.3$, $\pi/6$ và $1.2$ sai số nhiều nhất là $2.2 \times 10^{-13}$. Với $v_0 = \pi/6$ vectơ quay về thành vectơ đối của nó.

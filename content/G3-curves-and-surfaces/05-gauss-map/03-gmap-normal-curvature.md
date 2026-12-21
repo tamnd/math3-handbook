@@ -14,6 +14,9 @@ $$ k_n = \langle \boldsymbol{\alpha}''(0), \mathbf{N}(\mathbf{p}) \rangle = \kap
 where $\theta$ is the angle between $\mathbf{n}$ and $\mathbf{N}(\mathbf{p})$. When $\kappa = 0$ we have $k_n = 0$.
 :::
 
+::: lean def:gmap-normal-curvature
+:::
+
 The normal curvature is the curvature of the curve seen from the side, in the direction of $\mathbf{T}$: its acceleration is projected onto the line of $\mathbf{N}$. The remaining part of $\boldsymbol{\alpha}''$ lies in the tangent plane, and Chapter 8 studies it as the geodesic curvature. Like $\mathbf{N}$, the number $k_n$ changes sign with the orientation.
 
 ## Meusnier's theorem
@@ -32,6 +35,9 @@ $$ \langle \mathbf{o} - \mathbf{c}, \mathbf{n} \rangle = \frac{\cos\theta}{k_n} 
 So $\mathbf{o} - \mathbf{c}$ is orthogonal to the plane of the circle. Each point $\mathbf{q}$ of the circle has $\lVert \mathbf{q} - \mathbf{o} \rVert^2 = \rho^2 + \lVert \mathbf{c} - \mathbf{o} \rVert^2$, and
 $$ \lVert \mathbf{c} - \mathbf{o} \rVert^2 = \frac{1}{\kappa^2} - \frac{2\cos\theta}{\kappa k_n} + \frac{1}{k_n^2} = \frac{1}{k_n^2} - \frac{1}{\kappa^2} , $$
 again by $\cos\theta = k_n/\kappa$. So $\lVert \mathbf{q} - \mathbf{o} \rVert^2 = R^2$.
+:::
+
+::: lean thm:gmap-meusnier
 :::
 
 The sphere of the theorem is the Meusnier sphere at $\mathbf{p}$ in the direction $\mathbf{T}$. Both parts of the statement are often called **Meusnier's theorem**. The radius of curvature $1/\kappa = \cos\theta / k_n$ of a curve is largest when $\theta = 0$, that is when its osculating plane contains $\mathbf{N}$. A plane that tilts away from $\mathbf{N}$ by the angle $\theta$ cuts the surface in a curve that is more curved, by the factor $1/\cos\theta$.

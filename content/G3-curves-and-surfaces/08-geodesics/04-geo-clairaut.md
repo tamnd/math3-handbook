@@ -29,6 +29,9 @@ $$ 2G\,v' \Big( v'' - \frac{\varphi\varphi'}{G}\,u'^2 + \frac{G'}{2G}\,v'^2 \Big
 The bracket is the left side of the second equation. So the second equation holds where $v' \ne 0$. If $v' = 0$ on an interval, the curve is a parallel there. Otherwise the points with $v' \ne 0$ are dense, and by continuity the second equation holds everywhere.
 :::
 
+::: lean thm:geo-clairaut
+:::
+
 A meridian has $u' = 0$, so $c = 0$. A parallel $v = v_0$ with unit speed has $\theta = 0$ and $c = \varphi(v_0)$, constant, but it is a geodesic only when $\varphi'(v_0) = 0$, as @eq:geo-kg-lines showed. This is why the converse excludes the parallels. On the cylinder $r = 1$, and Clairaut's relation says that $\theta$ is constant: the geodesics are the helices of @prop:geo-cylinder.
 
 @fig:geo-clairaut shows a geodesic of a surface that is narrow in the middle. As it climbs into the narrow part, $r$ goes down, so $\cos\theta$ goes up and the geodesic turns toward the parallels.

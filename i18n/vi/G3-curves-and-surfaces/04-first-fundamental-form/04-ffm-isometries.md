@@ -1,7 +1,7 @@
 ---
 title: "Phép đẳng cự"
 source: content/G3-curves-and-surfaces/04-first-fundamental-form/04-ffm-isometries.md
-source_hash: "0ee5bf50"
+source_hash: "981a3e09"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ $$ \langle d\boldsymbol{\varphi}_{\mathbf{p}}(\mathbf{w}_1), \, d\boldsymbol{\va
 với mọi $\mathbf{p} \in S$ và $\mathbf{w}_1, \mathbf{w}_2 \in T_{\mathbf{p}}S$. Khi đó $S$ và $\bar S$ là [đẳng cự]{.idx}.
 :::
 
+::: lean def:ffm-isometry
+:::
+
 Theo đồng nhất thức phân cực của @sec:ffm-definition, @eq:ffm-isometry đúng khi và chỉ khi $\lVert d\boldsymbol{\varphi}_{\mathbf{p}}(\mathbf{w}) \rVert = \lVert \mathbf{w} \rVert$ với mọi $\mathbf{w}$. Thu hẹp của một phép dời hình của $\mathbb{R}^3$ lên $S$ là một phép đẳng cự lên ảnh của nó, vì vi phân của nó là thu hẹp của một [[orthogonal-matrix|ma trận trực giao]]. Mặt trụ cho thấy còn có những phép đẳng cự khác, và ta cần một phiên bản địa phương.
 
 ::: definition def:ffm-local-isometry (Phép đẳng cự địa phương)
 Một ánh xạ trơn $\boldsymbol{\varphi} \colon V \to \bar S$ từ một tập mở $V \subseteq S$ là một **phép đẳng cự địa phương** nếu @eq:ffm-isometry đúng với mọi $\mathbf{p} \in V$. Mặt $S$ là **đẳng cự địa phương** với $\bar S$ nếu mỗi điểm của $S$ có một lân cận mở $V$ cùng với một phép đẳng cự địa phương $\boldsymbol{\varphi} \colon V \to \bar S$.
+:::
+
+::: lean def:ffm-local-isometry
 :::
 
 Một ánh xạ tuyến tính giữ nguyên độ dài thì là đơn ánh. Vậy vi phân của một phép đẳng cự địa phương là một đẳng cấu tại mọi điểm, và theo @thm:rsf-inverse-function mỗi điểm có một lân cận mở mà ánh xạ đưa vi phôi lên một tập mở của $\bar S$. Trên lân cận này, nó là một phép đẳng cự. Một phép đẳng cự địa phương giữ nguyên độ dài của mọi đường cong, vì $\lVert (\boldsymbol{\varphi} \circ \boldsymbol{\alpha})' \rVert = \lVert d\boldsymbol{\varphi}(\boldsymbol{\alpha}') \rVert = \lVert \boldsymbol{\alpha}' \rVert$ trong @def:ffm-length. Nó cũng giữ nguyên góc giữa các đường cong, theo @eq:ffm-angle.
@@ -72,6 +78,9 @@ $$ \mathbf{h}_u = (\sinh v\cos u, \ \sinh v\sin u, \ 1) = \mathbf{c}_v , \qquad 
 Đặt $a = \cos t$ và $b = \sin t$. Khi đó $\mathbf{x}_u = a\,\mathbf{c}_u + b\,\mathbf{c}_v$ và $\mathbf{x}_v = a\,\mathbf{c}_v - b\,\mathbf{c}_u$. Mặt dây xích có $\lVert \mathbf{c}_u \rVert^2 = \lVert \mathbf{c}_v \rVert^2 = \cosh^2 v$ và $\langle \mathbf{c}_u, \mathbf{c}_v \rangle = 0$. Vậy
 $$ E = (a^2 + b^2)\cosh^2 v , \qquad F = (ab - ab) \cosh^2 v = 0 , \qquad G = (a^2 + b^2)\cosh^2 v , $$
 và $a^2 + b^2 = 1$. Khi đó $EG - F^2 = \cosh^4 v > 0$, nên $\mathbf{x}_t$ chính quy theo @eq:ffm-gram.
+:::
+
+::: lean prop:ffm-helicoid-catenoid
 :::
 
 @fig:ffm-helicoid-catenoid cho thấy năm mặt của họ này. Điểm $\mathbf{x}_t(u, v)$ di chuyển trên một đường elip từ $\mathbf{c}(u, v)$ đến $\mathbf{h}(u, v)$ khi $t$ chạy từ $0$ đến $\pi/2$. Các tham số $0 < u < 2\pi$ cho mặt dây xích bỏ đi một kinh tuyến và một vòng của mặt đinh ốc. Ở giữa, các vĩ tuyến khép kín của mặt dây xích mở ra, và các kinh tuyến xoắn lại thành các đường thẳng của mặt đinh ốc. Chương 11 chứng minh rằng mọi mặt của họ này đều là mặt cực tiểu.

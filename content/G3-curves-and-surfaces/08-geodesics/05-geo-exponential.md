@@ -11,6 +11,9 @@ Let $\mathbf{p} \in S$. For $\mathbf{w} \in T_{\mathbf{p}}S$ such that the geode
 $$ \exp_{\mathbf{p}}(\mathbf{w}) = \boldsymbol{\gamma}_{\mathbf{w}}(1) . $$ {#eq:geo-exp}
 :::
 
+::: lean def:geo-exponential-map
+:::
+
 By part 4 of @thm:geo-existence, $\exp_{\mathbf{p}}(t\mathbf{w}) = \boldsymbol{\gamma}_{t\mathbf{w}}(1) = \boldsymbol{\gamma}_{\mathbf{w}}(t)$. So the image of the segment from $\mathbf{0}$ to $\mathbf{w}$ is the geodesic from $\mathbf{p}$ with the initial velocity $\mathbf{w}$, up to the time $1$. Its length is $\lVert \mathbf{w} \rVert$, since the geodesic has the constant speed $\lVert \mathbf{w} \rVert$. The map lays the tangent plane on the surface without stretching the radial lines.
 
 The map is defined on a ball about $\mathbf{0}$. Let $V$, $\delta$ and $\varepsilon$ be as in part 3 of @thm:geo-existence, for the point $\mathbf{p}$. If $\lVert \mathbf{w} \rVert < \delta\varepsilon/2$, then $\mathbf{w} = (\varepsilon/2)\,\mathbf{w}_1$ with $\lVert \mathbf{w}_1 \rVert < \delta$, and $\boldsymbol{\gamma}_{\mathbf{w}}(t) = \boldsymbol{\gamma}_{\mathbf{w}_1}(\varepsilon t/2)$ is defined for $\lvert t \rvert < 2$. So $\exp_{\mathbf{p}}$ is defined on the ball $B_{\delta\varepsilon/2}(\mathbf{0})$ of $T_{\mathbf{p}}S$, and by part 3 it is smooth there. On the plane $\exp_{\mathbf{p}}(\mathbf{w}) = \mathbf{p} + \mathbf{w}$ on all of $T_{\mathbf{p}}S$. On the unit sphere @prop:geo-sphere gives, for $\mathbf{w} \ne \mathbf{0}$,

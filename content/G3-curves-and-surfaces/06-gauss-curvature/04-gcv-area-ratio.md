@@ -14,6 +14,9 @@ In a chart with the chart normal, $\mathbf{N}_u \times \mathbf{N}_v = K\,\mathbf
 Let $L$ be a linear map of the plane $T_{\mathbf{p}}S$, with the matrix $(l_{ij})$ in an orthonormal basis $\mathbf{e}_1$, $\mathbf{e}_2$. Then $L\mathbf{e}_1 \times L\mathbf{e}_2 = (l_{11}l_{22} - l_{21}l_{12})\,\mathbf{e}_1 \times \mathbf{e}_2 = \det L\;\mathbf{e}_1 \times \mathbf{e}_2$. Both sides of $L\mathbf{a} \times L\mathbf{b} = \det L\;\mathbf{a} \times \mathbf{b}$ are bilinear and alternating in $\mathbf{a}$, $\mathbf{b}$, so it holds for all $\mathbf{a}, \mathbf{b} \in T_{\mathbf{p}}S$. Apply it with $L = -W$, $\mathbf{a} = \mathbf{x}_u$ and $\mathbf{b} = \mathbf{x}_v$. Then $L\mathbf{x}_u = \mathbf{N}_u$, $L\mathbf{x}_v = \mathbf{N}_v$, and $\det(-W) = \det W = K$ for a $2 \times 2$ matrix.
 :::
 
+::: lean lem:gcv-normal-cross
+:::
+
 The unit sphere $S^2$ has the outward normal $\mathbf{y}$ at the point $\mathbf{y}$, so its normal at $\mathbf{N}(\mathbf{p})$ is $\mathbf{N}(\mathbf{p})$. By the lemma, $\langle \mathbf{N}_u \times \mathbf{N}_v, \mathbf{N} \rangle = K\,\lVert \mathbf{x}_u \times \mathbf{x}_v \rVert$. So where $K > 0$ the Gauss map keeps the orientation, and where $K < 0$ it reverses it.
 
 ::: theorem thm:gcv-area-ratio (Gauss curvature as a ratio of areas)

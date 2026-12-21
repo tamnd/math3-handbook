@@ -16,6 +16,9 @@ At a [[critical-point-rn|critical point]] of $h$, $K$ is the [[determinant|deter
 From $\mathbf{x}_u = (1, 0, h_u)$ and $\mathbf{x}_v = (0, 1, h_v)$ we get $E = 1 + h_u^2$, $F = h_uh_v$, $G = 1 + h_v^2$, and $EG - F^2 = 1 + h_u^2 + h_v^2 = w^2$. By @exr:gmap-graph, $e = h_{uu}/w$, $f = h_{uv}/w$ and $g = h_{vv}/w$. Put these into @eq:gcv-formulas. At a critical point $h_u = h_v = 0$ and $w = 1$.
 :::
 
+::: lean prop:gcv-graph
+:::
+
 @fig:gcv-graph shows the graph of $h(x, y) = x^2/2 - y^2/2 + x^3/3$. Its Hessian matrix is $\operatorname{diag}(1 + 2x, -1)$, so $K = -(1 + 2x)/w^4$. The origin is a critical point with $K = -1$. The surface crosses its tangent plane $z = 0$ there, and near the origin the level curves of $h$ look like those of its quadratic part.
 
 ::: figure fig:gcv-graph {fig=g3-gcv-graph width=1.0}

@@ -1,7 +1,7 @@
 ---
 title: Độ cong trong tọa độ cực
 source: content/G3-curves-and-surfaces/08-geodesics/07-geo-polar-curvature.md
-source_hash: "2a0af51a"
+source_hash: "8bca906f"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ $$ C(r) = 2\pi r - \frac{\pi}{3}\,K(\mathbf{p})\,r^3 + O(r^4) , \qquad K(\mathbf
 
 ::: proof
 Tích phân @eq:geo-g-taylor trên $0 \le \theta \le 2\pi$ với $\rho = r$, và dùng @eq:geo-circle-length.
+:::
+
+::: lean thm:geo-circumference
 :::
 
 Một con bọ trên mặt có thể đo $K(\mathbf{p})$ bằng một sợi dây. Nó đi một quãng $r$ từ $\mathbf{p}$ theo mọi hướng, đánh dấu các điểm, và đo độ dài của đường cong đóng đi qua chúng. Nếu đường cong ngắn hơn $2\pi r$, độ cong dương, và nếu nó dài hơn, độ cong âm. Đây là thêm một chứng minh rằng $K$ là nội tại, và nó không cần bản đồ. Tương tự, diện tích của đĩa trắc địa bán kính $r$ là $\pi r^2 - \frac{\pi}{12}K(\mathbf{p})\,r^4 + O(r^5)$ (@exr:geo-area-proof). @fig:geo-circumference so sánh ba mặt có độ cong không đổi.

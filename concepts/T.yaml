@@ -1424,3 +1424,122 @@
     vi: [các đa thức lớp Hilbert, đa thức lớp]
   home: T4/10-complex-multiplication/05-cmul-integrality
   prerequisites: [singular-modulus, form-class-number]
+- id: congruent-number-curve
+  term:
+    en: congruent number curve
+    vi: đường cong số đồng dư
+  forms:
+    en: [congruent number curves]
+    vi: [các đường cong số đồng dư]
+  home: T4/11-congruent-numbers/02-cnum-curve
+  prerequisites: [congruent-number, elliptic-curve-field]
+- id: quadratic-twist
+  term:
+    en: quadratic twist
+    vi: xoắn bậc hai
+  forms:
+    en: [quadratic twists]
+    vi: [các xoắn bậc hai]
+  home: T4/11-congruent-numbers/04-cnum-twists
+  prerequisites: [elliptic-curve-field, weierstrass-equation]
+- id: tunnell-theorem
+  term:
+    en: Tunnell's theorem
+    vi: định lý Tunnell
+  forms:
+    en: [theorem of Tunnell]
+    vi: []
+  home: T4/11-congruent-numbers/05-cnum-tunnell
+  prerequisites: [congruent-number-curve, quadratic-form, theta-function]
+- id: curve-conductor
+  term:
+    en: conductor of an elliptic curve
+    vi: độ dẫn của một đường cong eliptic
+  forms:
+    en: [conductor, conductors, conductor of the curve, conductors of elliptic curves]
+    vi: [độ dẫn]
+  home: T4/12-bsd-modularity/02-bsdm-l-function
+  prerequisites: [minimal-weierstrass-equation, bad-reduction]
+- id: elliptic-l-function
+  term:
+    en: L-function of an elliptic curve
+    vi: hàm L của một đường cong eliptic
+  forms:
+    en: [L-function, L-functions, L-function of the curve, L-functions of elliptic curves]
+    vi: [hàm L]
+  home: T4/12-bsd-modularity/02-bsdm-l-function
+  prerequisites: [trace-of-frobenius, curve-conductor, euler-product]
+  mathlib: WeierstrassCurve.LFunction
+- id: root-number
+  term:
+    en: root number
+    vi: số gốc
+  forms:
+    en: [root numbers, root number of the curve]
+    vi: [dấu của phương trình hàm]
+  home: T4/12-bsd-modularity/02-bsdm-l-function
+  prerequisites: [elliptic-l-function, analytic-continuation]
+- id: analytic-rank
+  term:
+    en: analytic rank
+    vi: hạng giải tích
+  forms:
+    en: [analytic ranks]
+  home: T4/12-bsd-modularity/03-bsdm-conjecture
+  prerequisites: [elliptic-l-function, analytic-continuation]
+- id: bsd-conjecture
+  term:
+    en: Birch and Swinnerton-Dyer conjecture
+    vi: giả thuyết Birch và Swinnerton-Dyer
+  forms:
+    en: [conjecture of Birch and Swinnerton-Dyer, BSD conjecture]
+    vi: [giả thuyết BSD]
+  home: T4/12-bsd-modularity/03-bsdm-conjecture
+  prerequisites: [analytic-rank, rank-of-elliptic-curve, tate-shafarevich-group, canonical-height, real-period]
+- id: congruence-subgroup
+  term:
+    en: congruence subgroup
+    vi: nhóm con đồng dư
+  forms:
+    en: [congruence subgroups]
+    vi: [các nhóm con đồng dư]
+  home: T4/12-bsd-modularity/04-bsdm-modular
+  prerequisites: [modular-group]
+- id: modular-form
+  term:
+    en: modular form
+    vi: dạng modula
+  forms:
+    en: [modular forms, modular form of weight 2]
+    vi: [các dạng modula]
+  home: T4/12-bsd-modularity/04-bsdm-modular
+  prerequisites: [congruence-subgroup, holomorphic-function]
+  mathlib: ModularForm
+- id: cusp-form
+  term:
+    en: cusp form
+    vi: dạng cusp
+  forms:
+    en: [cusp forms]
+    vi: [các dạng cusp]
+  home: T4/12-bsd-modularity/04-bsdm-modular
+  prerequisites: [modular-form]
+  mathlib: CuspForm
+- id: modularity-theorem
+  term:
+    en: modularity theorem
+    vi: định lý modula
+  forms:
+    en: [Taniyama-Shimura conjecture, Shimura-Taniyama conjecture]
+    vi: [giả thuyết Taniyama-Shimura]
+  home: T4/12-bsd-modularity/05-bsdm-fermat
+  prerequisites: [cusp-form, elliptic-l-function, curve-conductor]
+- id: frey-curve
+  term:
+    en: Frey curve
+    vi: đường cong Frey
+  forms:
+    en: [Frey curves]
+    vi: [các đường cong Frey]
+  home: T4/12-bsd-modularity/05-bsdm-fermat
+  prerequisites: [fermat-last-theorem, elliptic-curve-field, curve-conductor]

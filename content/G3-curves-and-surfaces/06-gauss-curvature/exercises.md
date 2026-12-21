@@ -139,3 +139,6 @@ example (a b c d t H K : ℝ) (hK : K ≤ H ^ 2) :
   sorry
 ```
 :::
+
+::: lean exr:gcv-lean
+:::

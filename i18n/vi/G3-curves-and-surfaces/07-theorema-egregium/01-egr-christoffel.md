@@ -1,7 +1,7 @@
 ---
 title: Hệ khung của một bản đồ và các ký hiệu Christoffel
 source: content/G3-curves-and-surfaces/07-theorema-egregium/01-egr-christoffel.md
-source_hash: "21aecb4d"
+source_hash: "28056942"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Các đạo hàm của $\mathbf{N}$ là tiếp xúc, vì $\langle \mathbf{N}, \m
 Cho $\mathbf{x} \colon U \to S$ là một bản đồ với pháp tuyến bản đồ $\mathbf{N}$. Các **ký hiệu Christoffel** của $\mathbf{x}$ là sáu hàm $\Gamma^k_{ij}$ trên $U$, với $k = 1, 2$ và $ij = 11, 12, 22$, sao cho
 $$ \begin{aligned} \mathbf{x}_{uu} &= \Gamma^1_{11}\,\mathbf{x}_u + \Gamma^2_{11}\,\mathbf{x}_v + e\,\mathbf{N} , \\ \mathbf{x}_{uv} &= \Gamma^1_{12}\,\mathbf{x}_u + \Gamma^2_{12}\,\mathbf{x}_v + f\,\mathbf{N} , \\ \mathbf{x}_{vv} &= \Gamma^1_{22}\,\mathbf{x}_u + \Gamma^2_{22}\,\mathbf{x}_v + g\,\mathbf{N} . \end{aligned} $$ {#eq:egr-frame}
 Ta cũng viết $\Gamma^k_{21} = \Gamma^k_{12}$, vì $\mathbf{x}_{vu} = \mathbf{x}_{uv}$.
+:::
+
+::: lean def:egr-christoffel
 :::
 
 Chỉ số $1$ thay cho $u$ và chỉ số $2$ thay cho $v$. Vậy $\Gamma^k_{ij}$ là hệ số của vectơ cơ sở thứ $k$ trong đạo hàm của vectơ cơ sở thứ $i$ theo hướng thứ $j$. Cùng nhau, @eq:egr-frame và @eq:gmap-weingarten cho các đạo hàm của toàn bộ hệ khung. Chúng là các [phương trình Gauss-Weingarten]{.idx}, và chúng đóng vai trò của các phương trình Frenet. @fig:egr-frame cho thấy hệ khung dọc theo một đường tọa độ.
@@ -43,6 +46,9 @@ $$ \langle \mathbf{x}_{uu}, \mathbf{x}_v \rangle = F_u - \tfrac12 E_v , \qquad \
 Điều này cho @eq:egr-christoffel-systems. Định thức của mỗi hệ là $EG - F^2 > 0$. Khi $F = 0$ mỗi hệ tách thành hai phương trình, mỗi phương trình một ẩn, và nghiệm của chúng là @eq:egr-christoffel-orthogonal.
 :::
 
+::: lean prop:egr-christoffel-formulas
+:::
+
 ::: example ex:egr-polar (Mặt phẳng trong tọa độ cực)
 Bản đồ $\mathbf{x}(r, \theta) = (r\cos\theta, r\sin\theta, 0)$ với $r > 0$ có $E = 1$, $F = 0$, $G = r^2$. Theo @eq:egr-christoffel-orthogonal các ký hiệu khác không duy nhất là
 $$ \Gamma^1_{22} = -r , \qquad \Gamma^2_{12} = \frac1r . $$
@@ -67,6 +73,9 @@ Mệnh đề cho một thuật toán chỉ cần ba hàm $E$, $F$, $G$. Nó khô
 1. Tính sáu đạo hàm cấp một của $E$, $F$, $G$ tại $(u, v)$ bằng sai phân trung tâm với bước $h$.
 2. Với mỗi $ij = 11, 12, 22$, lập vế phải của @eq:egr-christoffel-systems và giải hệ với ma trận $M$ bằng quy tắc Cramer.
 3. Trả về sáu ký hiệu.
+:::
+
+::: lean alg:egr-christoffel
 :::
 
 ```go file=examples/G3/surface/intrinsic.go region=christoffel

@@ -10,11 +10,17 @@ The local Gauss-Bonnet theorem is about a region of a surface bounded by a close
 Let $S$ be an oriented surface. A **curvilinear polygon** on $S$ is a continuous closed curve $\boldsymbol{\alpha} \colon [0, \ell] \to S$ with $\boldsymbol{\alpha}(s) \ne \boldsymbol{\alpha}(s')$ for $0 \le s < s' < \ell$, together with a partition $0 = s_0 < s_1 < \dots < s_k = \ell$ such that the restriction $\boldsymbol{\alpha}_i$ of $\boldsymbol{\alpha}$ to $[s_{i-1}, s_i]$ is of class $C^2$ with $\lVert \boldsymbol{\alpha}_i' \rVert = 1$, for each $i$. The points $\boldsymbol{\alpha}(s_i)$ are its [vertices]{.idx} and the curves $\boldsymbol{\alpha}_i$ are its [sides]{.idx}.
 :::
 
+::: lean def:lgb-curvilinear-polygon
+:::
+
 So the parameter is the arc length on each side. At the vertex $\boldsymbol{\alpha}(s_i)$ the curve arrives with the unit tangent $\mathbf{T}_i^- = \boldsymbol{\alpha}_i'(s_i)$ and leaves with $\mathbf{T}_i^+ = \boldsymbol{\alpha}_{i+1}'(s_i)$, where the side after the last one is the first one and $s_k$ stands for $s_0$. The vertex is a cusp when $\mathbf{T}_i^+ = -\mathbf{T}_i^-$.
 
 ::: definition def:lgb-exterior-angle (Exterior angle)
 Let $\boldsymbol{\alpha}(s_i)$ be a vertex of a curvilinear polygon that is not a cusp. The **exterior angle of a curvilinear polygon** at this vertex is the number $\theta_i \in (-\pi, \pi)$ with
 $$ \mathbf{T}_i^+ = \cos\theta_i \, \mathbf{T}_i^- + \sin\theta_i \, (\mathbf{N} \times \mathbf{T}_i^-) . $$ {#eq:lgb-exterior-angle}
+:::
+
+::: lean def:lgb-exterior-angle
 :::
 
 The number $\lvert \theta_i \rvert$ is the angle between $\mathbf{T}_i^-$ and $\mathbf{T}_i^+$, and $\theta_i > 0$ when the curve turns to the left at the vertex, toward $\mathbf{N} \times \mathbf{T}_i^-$. In the plane, with $\mathbf{N} = (0, 0, 1)$, the vector $\mathbf{N} \times \mathbf{T}$ is $\mathbf{T}$ turned by $\pi/2$ counterclockwise, and $\theta_i$ is the exterior angle $\varepsilon_i$ of @sec:gpc-turning-tangents. A vertex where the curve does not turn has $\theta_i = 0$, so we may add vertices to a polygon without a change in the sums below. The number $\pi - \theta_i \in (0, 2\pi)$ is the [interior angle]{.idx} at the vertex.

@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ mũ
 source: content/G3-curves-and-surfaces/08-geodesics/05-geo-exponential.md
-source_hash: "3ca5f664"
+source_hash: "c126121a"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Từ một điểm $\mathbf{p}$ các đường trắc địa đi ra theo mọi h
 ::: definition def:geo-exponential-map (Ánh xạ mũ)
 Cho $\mathbf{p} \in S$. Với $\mathbf{w} \in T_{\mathbf{p}}S$ sao cho đường trắc địa $\boldsymbol{\gamma}_{\mathbf{w}}$ với $\boldsymbol{\gamma}_{\mathbf{w}}(0) = \mathbf{p}$ và $\boldsymbol{\gamma}_{\mathbf{w}}'(0) = \mathbf{w}$ được xác định trên $[0, 1]$, **ánh xạ mũ** tại $\mathbf{p}$ là
 $$ \exp_{\mathbf{p}}(\mathbf{w}) = \boldsymbol{\gamma}_{\mathbf{w}}(1) . $$ {#eq:geo-exp}
+:::
+
+::: lean def:geo-exponential-map
 :::
 
 Theo phần 4 của @thm:geo-existence, $\exp_{\mathbf{p}}(t\mathbf{w}) = \boldsymbol{\gamma}_{t\mathbf{w}}(1) = \boldsymbol{\gamma}_{\mathbf{w}}(t)$. Vậy ảnh của đoạn thẳng từ $\mathbf{0}$ đến $\mathbf{w}$ là đường trắc địa từ $\mathbf{p}$ với vận tốc ban đầu $\mathbf{w}$, cho đến thời điểm $1$. Độ dài của nó là $\lVert \mathbf{w} \rVert$, vì đường trắc địa có tốc độ không đổi $\lVert \mathbf{w} \rVert$. Ánh xạ đặt mặt phẳng tiếp xúc lên mặt mà không kéo giãn các đường xuyên tâm.

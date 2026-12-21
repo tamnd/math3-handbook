@@ -1,7 +1,7 @@
 ---
 title: "Các ví dụ"
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/02-msf-examples.md
-source_hash: "234263d4"
+source_hash: "0a82300f"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Ta có $\mathbf{x}_u = (-\rho\sin u, \rho\cos u, 0)$ và $\mathbf{x}_z = (\rho'\
 $$ H = \frac{eG + gE}{2EG} = \frac{-\rho w^2 + \rho''\rho^2}{2 w \rho^2 w^2} = \frac{\rho\rho'' - 1 - \rho'^2}{2\rho w^3} . $$
 :::
 
+::: lean lem:msf-revolution-mean
+:::
+
 Vậy đồ thị tròn xoay là cực tiểu khi và chỉ khi $\rho\rho'' = 1 + \rho'^2$. Đường dây xích $\rho = a\cosh((z - b)/a)$ là nghiệm của phương trình này, vì
 $$ \rho\rho'' = a\cosh\frac{z - b}{a} \cdot \frac1a \cosh\frac{z - b}{a} = \cosh^2\frac{z - b}{a} = 1 + \sinh^2\frac{z - b}{a} = 1 + \rho'^2 . $$
 Vậy mặt dây xích là cực tiểu. Một mảnh của nó được vẽ trong @fig:msf-catenoid.
@@ -48,6 +51,9 @@ Cho đường cong sinh là một đường cong $(r(s), z(s))$ có tốc độ 
 **Bước 2: $J$ đóng trong $I$.** Giả sử $\beta \in I$ là một đầu mút của một khoảng của $J$. Trên khoảng đó $\lvert z' \rvert = a/r$ theo Bước 1, và $r$ bị chặn gần $\beta$. Vậy $\lvert z'(\beta) \rvert = a/r(\beta) > 0$ theo tính liên tục, và $\beta \in J$. Điều này không thể xảy ra với một đầu mút của một khoảng của tập mở $J$.
 
 **Bước 3.** Khoảng $I$ liên thông, nên $J = I$ hoặc $J = \emptyset$. Nếu $J = \emptyset$, thì $z$ không đổi, và mặt là một mảnh của một mặt phẳng vuông góc với trục. Nếu $J = I$, thì $z$ đơn điệu trên $I$, đường cong sinh là một đồ thị trên một khoảng, và Bước 1 tại một điểm $z_0$ cho thấy nó là một đường dây xích.
+:::
+
+::: lean thm:msf-catenoid
 :::
 
 ## Mặt đinh ốc
@@ -75,6 +81,9 @@ Năm 1835 Scherk tìm các nghiệm của @eq:msf-minimal-equation có dạng $h
 $$ h(x, y) = \log\frac{\cos y}{\cos x} , \qquad \lvert x \rvert < \frac{\pi}{2} , \quad \lvert y \rvert < \frac{\pi}{2} . $$ {#eq:msf-scherk}
 :::
 
+::: lean def:msf-scherk
+:::
+
 Ở đây $h_x = \tan x$, $h_y = -\tan y$, $h_{xx} = 1/\cos^2 x$, $h_{yy} = -1/\cos^2 y$ và $h_{xy} = 0$. Vậy vế trái của @eq:msf-minimal-equation là
 $$ \frac{1 + \tan^2 y}{\cos^2 x} - \frac{1 + \tan^2 x}{\cos^2 y} = \frac{1}{\cos^2 y\cos^2 x} - \frac{1}{\cos^2 x\cos^2 y} = 0 , $$
 và mặt là cực tiểu. Độ cao tiến tới $+\infty$ trên các cạnh $x = \pm\pi/2$ và tới $-\infty$ trên các cạnh $y = \pm\pi/2$. Cùng công thức đó xác định một đồ thị trên mỗi ô của một bàn cờ nơi $\cos x\cos y > 0$. Các đồ thị này, cùng với các đường thẳng đứng trên các góc của các ô, tạo thành một mặt cực tiểu chính quy lặp lại theo hai hướng, như trong @fig:msf-scherk.
@@ -89,6 +98,9 @@ Trái: mặt Scherk @eq:msf-scherk trên hình vuông, cắt ở các độ cao 
 **Mặt Enneper** là ảnh của ánh xạ
 $$ \mathbf{x}(u, v) = \Big( u - \frac{u^3}{3} + uv^2, \ v - \frac{v^3}{3} + vu^2, \ u^2 - v^2 \Big) , \qquad (u, v) \in \mathbb{R}^2 , $$
 của @eq:rsf-enneper.
+:::
+
+::: lean def:msf-enneper
 :::
 
 Các đạo hàm của nó là $\mathbf{x}_u = (1 - u^2 + v^2, \ 2uv, \ 2u)$ và $\mathbf{x}_v = (2uv, \ 1 - v^2 + u^2, \ -2v)$. Một phép tính ngắn cho $E = G = (1 + u^2 + v^2)^2$ và $F = 0$, nên bản đồ là đẳng nhiệt. Các đạo hàm cấp hai là

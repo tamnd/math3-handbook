@@ -12,6 +12,9 @@ The tangent plane $T_{\mathbf{p}}S$ of @def:rsf-tangent-plane is a plane through
 Let $S$ be a regular surface and $\mathbf{p} \in S$. The **first fundamental form** of $S$ at $\mathbf{p}$ is the [[quadratic-form|quadratic form]] $I_{\mathbf{p}}(\mathbf{w}) = \langle \mathbf{w}, \mathbf{w} \rangle = \lVert \mathbf{w} \rVert^2$ on $T_{\mathbf{p}}S$.
 :::
 
+::: lean def:ffm-first-fundamental-form
+:::
+
 The form $I_{\mathbf{p}}$ determines the inner product on $T_{\mathbf{p}}S$ by $2\langle \mathbf{w}_1, \mathbf{w}_2 \rangle = I_{\mathbf{p}}(\mathbf{w}_1 + \mathbf{w}_2) - I_{\mathbf{p}}(\mathbf{w}_1) - I_{\mathbf{p}}(\mathbf{w}_2)$. We call both of them the first fundamental form.
 
 Let $\mathbf{x} \colon U \to S$ be a parametrization with $\mathbf{x}(u, v) = \mathbf{p}$. By @thm:rsf-tangent-plane each $\mathbf{w} \in T_{\mathbf{p}}S$ is $a\,\mathbf{x}_u + b\,\mathbf{x}_v$ for one pair $(a, b)$, and
@@ -48,6 +51,9 @@ If the profile curve has unit speed, then $G = 1$.
 
 ::: proof
 We have $\mathbf{x}_u = (-f\sin u, f\cos u, 0)$ and $\mathbf{x}_v = (f'\cos u, f'\sin u, g')$. So $E = f^2$, $F = -ff'\sin u\cos u + ff'\sin u\cos u = 0$ and $G = f'^2 + g'^2$.
+:::
+
+::: lean prop:ffm-revolution
 :::
 
 The sphere is the case $f = \cos v$, $g = \sin v$, and the [[torus|torus]] with $f = A + R\cos v$ and $g = R\sin v$ has $E = (A + R\cos v)^2$, $F = 0$ and $G = R^2$.

@@ -1,7 +1,7 @@
 ---
 title: "Diện tích"
 source: content/G3-curves-and-surfaces/04-first-fundamental-form/03-ffm-area.md
-source_hash: "62a45248"
+source_hash: "fa8c13ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Một miền $R$ trên một mặt xuyến, ảnh của một hình chữ nhật
 ::: definition def:ffm-area (Diện tích của một miền)
 Cho $\mathbf{x} \colon U \to S$ là một bản đồ, và cho $Q \subseteq U$ là một miền đóng và bị chặn trên đó tích phân kép được định nghĩa. Diện tích của $R = \mathbf{x}(Q)$ là
 $$ A(R) = \iint_Q \sqrt{EG - F^2} \, du \, dv . $$ {#eq:ffm-area}
+:::
+
+::: lean def:ffm-area
 :::
 
 ::: theorem thm:ffm-area-invariant (Diện tích không phụ thuộc vào bản đồ)
