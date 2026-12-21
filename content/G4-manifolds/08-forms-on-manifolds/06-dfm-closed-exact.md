@@ -2,7 +2,7 @@
 title: Closed and exact forms
 ---
 
-Walk once around the origin of the plane and keep track of the angle. You come back to your start, but the angle has grown by $2\pi$. Walk around a loop that does not enclose the origin, and the angle comes back to its first value. @fig:dfm-angle shows both loops. The angle form $d\theta$ has $d(d\theta) = 0$, yet it is not the differential of a function on the punctured plane. This gap between "closed" and "exact" is the subject of the rest of the book's study of forms. It measures holes in the manifold.
+Walk once around the origin of the plane and keep track of the angle. You come back to your start, but the angle has grown by $2\pi$. Walk around a loop that does not enclose the origin, and the angle comes back to its first value. @fig:dfm-angle shows both loops. The angle form $d\theta$ has $d(d\theta) = 0$, yet it is not the differential of a function on the punctured plane. This gap between "closed" and "exact" measures holes in the manifold.
 
 ::: figure fig:dfm-angle {fig=g4-dfm-angle width=1.0}
 The angle form on $\mathbb{R}^2 \setminus \{0\}$. (a) The level rays of the angle $\theta$ at the multiples of $\pi/6$, with two closed loops. The loop $A$ is the ellipse $(0.2 + 1.3 \cos s, -0.1 + 0.9 \sin s)$ around the origin. The loop $B$ is the circle of radius $0.5$ about $(1.6, 1.2)$, which does not go around it. (b) The angle measured continuously along each loop, as a function of $s \in [0, 2\pi]$. Along $A$ it grows by $2\pi$, the integral of $d\theta$ over $A$. Along $B$ it goes up and down and comes back to its start, so the integral over $B$ is $0$.
@@ -22,7 +22,7 @@ A form $\omega \in \Omega^k(M)$ with $k \ge 1$ is exact if $\omega = d\eta$ for 
 
 Each exact form is closed, since $d(d\eta) = 0$ by @thm:dfm-dd-zero. Both properties survive a pullback: if $d\omega = 0$ then $d(F^*\omega) = F^*(d\omega) = 0$, and if $\omega = d\eta$ then $F^*\omega = d(F^*\eta)$, by @thm:dfm-pullback-d. Each $k$-form with $k = \dim M$ is closed, since there are no nonzero forms of a higher degree. So the area form $\omega$ of $S^2$ and the form $d\theta \wedge d\varphi$ of $T^2$ are closed. A closed $0$-form is a function with $df = 0$, which is constant on each component of $M$.
 
-The closed forms of degree $k$ form a vector space, and the exact ones form a subspace. The question of this section is when the two spaces agree. The answer depends on the shape of $M$, and the examples below show three cases.
+The closed forms of degree $k$ form a vector space, and the exact ones form a subspace. The question of this section is when the two spaces agree.
 
 ## The angle form
 
@@ -63,7 +63,7 @@ Is $\omega$ exact on $S^2$? If $\omega = d\eta$, then Stokes's theorem of Chapte
 
 ## The Poincaré lemma {#sec:dfm-closed-exact-link-n2 link=N2}
 
-On a star-shaped open set of $\mathbb{R}^n$, each closed $k$-form with $k \ge 1$ is exact (@thm:poincare-lemma-forms). N2 proved this with a cone operator $K$ that integrates along the rays from the centre. Since each point of a manifold has a chart onto a ball, the lemma gives a local result. A closed form on $M$ is exact near each point. The obstruction to exactness on all of $M$ is global, as the angle form and the area form show. Gluing local primitives fails in those examples because the primitives differ by closed forms on the overlaps, which need not be exact. This is the starting point of Chapter 10. For the forms of N2, see [[closed-form|closed forms]] and [[exact-form|exact forms]].
+On a star-shaped open set of $\mathbb{R}^n$, each closed $k$-form with $k \ge 1$ is exact (@thm:poincare-lemma-forms). N2 proved this with a cone operator $K$ that integrates along the rays from the centre. Since each point of a manifold has a chart onto a ball, a closed form on $M$ is exact near each point. The obstruction to exactness on all of $M$ is global, as the angle form and the area form show. Gluing local primitives fails in those examples because the primitives differ by closed forms on the overlaps, which need not be exact. For the forms of N2, see [[closed-form|closed forms]] and [[exact-form|exact forms]].
 
 ::: check chk:dfm-closed-exact
 1. Is $\eta = x \, dy - y \, dx$ closed on $\mathbb{R}^2$? Is its pullback to $S^1$ exact?

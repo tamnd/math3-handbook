@@ -2,7 +2,7 @@
 title: Pullback
 ---
 
-A smooth map carries points forward, and so it carries forms back: to evaluate the new form on vectors at $p$, push the vectors forward and evaluate the old form at $F(p)$. Chapter 7 did this for covector fields and for all covariant tensor fields (@eq:tlie-pullback-tensor). For forms, the pullback keeps the wedge, and on top forms it multiplies by a Jacobian determinant.
+A smooth map carries points forward, and so it carries forms back: to evaluate the new form on vectors at $p$, push the vectors forward and evaluate the old form at $F(p)$.
 
 ## A first example
 
@@ -54,7 +54,7 @@ By rule 1 it suffices to take $g = 1$. By @prop:dfm-wedge-basis the top form $F^
 
 This is @eq:df-pullback-det of N2, now between charts of manifolds. With $F$ the identity of $M$ and two charts, it gives the change of the top basis form,
 $$ d\tilde{x}^1 \wedge \dots \wedge d\tilde{x}^n = \det\Big( \frac{\partial \tilde{x}^i}{\partial x^j} \Big) \, dx^1 \wedge \dots \wedge dx^n , $$ {#eq:dfm-top-change}
-the case $k = n$ of @eq:dfm-basis-change. Under a change of charts, the component of a top form is multiplied by a Jacobian determinant. A change of variables in an integral multiplies the integrand by its absolute value. This is the reason that Chapter 9 needs orientations to integrate forms.
+the case $k = n$ of @eq:dfm-basis-change. A change of variables in an integral multiplies the integrand by the absolute value of this determinant. This is the reason that Chapter 9 needs orientations to integrate forms.
 
 ::: example ex:dfm-stereo-pullback (The area form in the stereographic chart)
 Let $\sigma = \varphi_N^{-1} \colon \mathbb{R}^2 \to S^2$ be the inverse of the stereographic chart, @eq:smf-stereo-inverse. We prove @eq:dfm-area-stereo, that is, $\sigma^*\omega = -4 (1 + u^2 + v^2)^{-2} \, du \wedge dv$. By @prop:dfm-wedge-basis, $\sigma^*\omega = h \, du \wedge dv$ with

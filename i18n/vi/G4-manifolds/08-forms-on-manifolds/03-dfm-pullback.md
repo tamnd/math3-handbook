@@ -1,12 +1,12 @@
 ---
 title: Kéo lùi
 source: content/G4-manifolds/08-forms-on-manifolds/03-dfm-pullback.md
-source_hash: "0fccbda3"
+source_hash: "0f63f94c"
 translator: agent
 reviewed_by: ""
 ---
 
-Một ánh xạ trơn mang các điểm đi tới, nên nó mang các dạng đi lùi: để tính giá trị của dạng mới trên các vectơ tại $p$, ta đẩy các vectơ tới rồi tính giá trị của dạng cũ tại $F(p)$. Chương 7 đã làm điều này cho các trường đối vectơ và cho mọi trường tensor hiệp biến (@eq:tlie-pullback-tensor). Với các dạng, phép kéo lùi bảo toàn tích ngoài, và trên các dạng bậc cao nhất nó nhân với một định thức Jacobi.
+Một ánh xạ trơn mang các điểm đi tới, nên nó mang các dạng đi lùi: để tính giá trị của dạng mới trên các vectơ tại $p$, ta đẩy các vectơ tới rồi tính giá trị của dạng cũ tại $F(p)$.
 
 ## Một ví dụ đầu tiên
 
@@ -58,7 +58,7 @@ Theo quy tắc 1, chỉ cần xét $g = 1$. Theo @prop:dfm-wedge-basis, dạng b
 
 Đây là @eq:df-pullback-det của N2, giờ là giữa các bản đồ của đa tạp. Với $F$ là ánh xạ đồng nhất của $M$ và hai bản đồ, nó cho phép đổi dạng cơ sở bậc cao nhất,
 $$ d\tilde{x}^1 \wedge \dots \wedge d\tilde{x}^n = \det\Big( \frac{\partial \tilde{x}^i}{\partial x^j} \Big) \, dx^1 \wedge \dots \wedge dx^n , $$ {#eq:dfm-top-change}
-tức là trường hợp $k = n$ của @eq:dfm-basis-change. Qua một phép đổi bản đồ, thành phần của một dạng bậc cao nhất được nhân với một định thức Jacobi. Một phép đổi biến trong tích phân nhân hàm dưới dấu tích phân với giá trị tuyệt đối của định thức đó. Đây là lý do Chương 9 cần định hướng để lấy tích phân các dạng.
+tức là trường hợp $k = n$ của @eq:dfm-basis-change. Một phép đổi biến trong tích phân nhân hàm dưới dấu tích phân với giá trị tuyệt đối của định thức đó. Đây là lý do Chương 9 cần định hướng để lấy tích phân các dạng.
 
 ::: example ex:dfm-stereo-pullback (Dạng diện tích trong bản đồ chiếu nổi)
 Cho $\sigma = \varphi_N^{-1} \colon \mathbb{R}^2 \to S^2$ là nghịch đảo của bản đồ chiếu nổi, @eq:smf-stereo-inverse. Ta chứng minh @eq:dfm-area-stereo, tức là $\sigma^*\omega = -4 (1 + u^2 + v^2)^{-2} \, du \wedge dv$. Theo @prop:dfm-wedge-basis, $\sigma^*\omega = h \, du \wedge dv$ với

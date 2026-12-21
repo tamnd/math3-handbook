@@ -2,7 +2,7 @@
 title: Cartan's formula
 ---
 
-A rotation of the sphere moves a small cell to a cell of the same area. The flow that pushes each point up its meridian, toward the north pole, squeezes the cells. @fig:dfm-cartan shows both. Chapter 7 measured such changes by the Lie derivative: a tensor field is kept by a flow exactly when its Lie derivative is $0$ (@thm:tlie-invariance). For forms, the Lie derivative has a formula in $d$ and $i_X$, with no flow in it. This section proves that formula and uses it on the two flows of the figure.
+A rotation of the sphere moves a small cell to a cell of the same area. The flow that pushes each point up its meridian, toward the north pole, squeezes the cells. @fig:dfm-cartan shows both. Chapter 7 measured such changes by the Lie derivative: a tensor field is kept by a flow exactly when its Lie derivative is $0$ (@thm:tlie-invariance). For forms, the Lie derivative has a formula in $d$ and $i_X$, with no flow in it.
 
 ::: figure fig:dfm-cartan {fig=g4-dfm-cartan width=1.0}
 Two flows on $S^2$ and the area form $\omega$. (a) The rotation field $X = -y \, \partial_x + x \, \partial_y$ carries the cell of longitude in $[-0.3, 0.2]$ and latitude in $[0.1, 0.6]$ to the cell turned by the angle $1.2$. The two cells have the same area, and $\mathcal{L}_X \omega = 0$. (b) The gradient field $Y$ of the height $z$ moves each point up its meridian. Its flow carries the cell of longitude in $[0.4, 0.9]$ and latitude in $[-0.25, 0.25]$ on the equator to a cell toward the north pole at the time $t = 1.2$. The area shrinks: at a point of the equator the factor is $\operatorname{sech}^2 t$, which is $0.305$ at $t = 1.2$, and $\mathcal{L}_Y \omega = -2z \, \omega$.
@@ -16,7 +16,7 @@ Let $X$ be a vector field on $M$ with the flow $\theta$. Chapter 7 defined the L
 2. $\mathcal{L}_X(\alpha \wedge \beta) = \mathcal{L}_X \alpha \wedge \beta + \alpha \wedge \mathcal{L}_X \beta$.
 3. $\mathcal{L}_X(d\alpha) = d(\mathcal{L}_X \alpha)$.
 
-Rule 1 is @eq:tlie-lie-function. For rule 2, $\theta_t^*(\alpha \wedge \beta) = \theta_t^*\alpha \wedge \theta_t^*\beta$ by rule 2 of @sec:dfm-pullback, and the wedge is bilinear, so the derivative in $t$ follows the product rule. For rule 3, $\theta_t^*(d\alpha) = d(\theta_t^*\alpha)$ by @thm:dfm-pullback-d. In a chart, the components of $\theta_t^*\alpha$ are smooth in $(t, x)$, so the derivative in $t$ at $0$ commutes with the partial derivatives in $x$ that make up $d$. Chapter 7 proved rule 3 on functions, $\mathcal{L}_X(df) = d(Xf)$ (@prop:tlie-lie-d).
+Rule 1 is @eq:tlie-lie-function. For rule 2, $\theta_t^*(\alpha \wedge \beta) = \theta_t^*\alpha \wedge \theta_t^*\beta$ by rule 2 of @sec:dfm-pullback, and the wedge is bilinear, so the derivative in $t$ follows the product rule. For rule 3, $\theta_t^*(d\alpha) = d(\theta_t^*\alpha)$ by @thm:dfm-pullback-d. In a chart, the components of $\theta_t^*\alpha$ are smooth in $(t, x)$, so the derivative in $t$ at $0$ commutes with the partial derivatives in $x$ that make up $d$.
 
 These rules compute $\mathcal{L}_X$ in a chart. By rule 3, $\mathcal{L}_X(dx^i) = d(Xx^i) = dX^i$. By rules 1 and 2,
 $$ \mathcal{L}_X\big( f \, dx^{i_1} \wedge \dots \wedge dx^{i_k} \big) = (Xf) \, dx^{i_1} \wedge \dots \wedge dx^{i_k} + \sum_{r=1}^k f \, dx^{i_1} \wedge \dots \wedge dX^{i_r} \wedge \dots \wedge dx^{i_k} . $$ {#eq:dfm-lie-coordinates}
@@ -44,7 +44,7 @@ $$ (Xf) \, dg^1 \wedge \dots \wedge dg^k + \sum_{r=1}^{k} f \, dg^1 \wedge \dots
 So $P\tilde{\omega} = \mathcal{L}_X \tilde{\omega}$, and by locality $(P\omega)_p = (\mathcal{L}_X \omega)_p$. So $P = \mathcal{L}_X$.
 :::
 
-The proof shows a pattern. An operator on $\Omega(M)$ that is local, follows a product rule and commutes with $d$ is fixed by its values on functions. The formula has three uses. It computes $\mathcal{L}_X$ with no flow. It shows that $\mathcal{L}_X \omega$ is exact when $\omega$ is closed. And it reduces questions about flows to questions about $d$, as in the rest of this section. The package checks @eq:dfm-cartan on $100$ random forms of the degrees $0$ to $4$ on $\mathbb{R}^4$ with random polynomial fields. There $\mathcal{L}_X$ comes from @eq:dfm-lie-coordinates, so the test compares two independent computations. The same test confirms rule 3.
+The package checks @eq:dfm-cartan on $100$ random forms of the degrees $0$ to $4$ on $\mathbb{R}^4$ with random polynomial fields. There $\mathcal{L}_X$ comes from @eq:dfm-lie-coordinates, so the test compares two independent computations. The same test confirms rule 3.
 
 ## The rotation keeps the area form
 
@@ -71,7 +71,7 @@ For a vector field $X$ on an open set of $\mathbb{R}^n$, $\mathcal{L}_X \mathrm{
 By Cartan's formula and $d \, \mathrm{vol} = 0$, $\mathcal{L}_X \mathrm{vol} = d(i_X \mathrm{vol})$. In $d\big( X^i \, dx^1 \wedge \dots \wedge \widehat{dx^i} \wedge \dots \wedge dx^n \big)$ only the term $\partial_i X^i \, dx^i$ of $dX^i$ survives. Moving $dx^i$ to its place costs $i - 1$ swaps, which cancels the sign $(-1)^{i-1}$. So $d(i_X \mathrm{vol}) = \sum_i \partial_i X^i \, \mathrm{vol}$. The second claim is @thm:tlie-invariance.
 :::
 
-On $\mathbb{R}^3$, $i_X \mathrm{vol}$ is the flux form $\Phi_X$, and the proposition is the third formula of @prop:dfm-grad-curl-div. The field $G = (yz, x^2 z, xy)$ has $\operatorname{div} G = 0$, and the package confirms $\mathcal{L}_G \mathrm{vol} = 0$ from @eq:dfm-lie-coordinates. For a random polynomial field it confirms $\mathcal{L}_X \mathrm{vol} = (\operatorname{div} X) \, \mathrm{vol}$. The flow of a field without divergence moves a region to a region of the same volume. N2 read $\operatorname{div} X$ as the rate at which the flow spreads out, and the proposition makes that reading exact.
+On $\mathbb{R}^3$, $i_X \mathrm{vol}$ is the flux form $\Phi_X$, and the proposition is the third formula of @prop:dfm-grad-curl-div. The field $G = (yz, x^2 z, xy)$ has $\operatorname{div} G = 0$, and the package confirms $\mathcal{L}_G \mathrm{vol} = 0$ from @eq:dfm-lie-coordinates. N2 read $\operatorname{div} X$ as the rate at which the flow spreads out, and the proposition makes that reading exact.
 
 ::: check chk:dfm-cartan
 1. Use Cartan's formula to compute $\mathcal{L}_X(dx \wedge dy)$ on $\mathbb{R}^2$ for $X = x \, \partial_x$. Check it against the flow $\theta_t(x, y) = (e^t x, y)$.
