@@ -5206,3 +5206,57 @@
     vi: [biến đổi Fourier trên các nhóm hữu hạn]
   home: A8/02-maschke/06-msk-group-algebra
   prerequisites: [group-algebra, irreducible-representation, discrete-fourier-transform]
+- id: character-table
+  term:
+    en: character table
+    vi: bảng đặc trưng
+  forms:
+    en: [character tables, table of characters]
+    vi: [các bảng đặc trưng]
+  home: A8/04-character-tables/01-ctab-opening
+  prerequisites: [irreducible-character, conjugacy-class]
+- id: column-orthogonality
+  term:
+    en: column orthogonality relation
+    vi: hệ thức trực giao cột
+  forms:
+    en: [second orthogonality relation, column orthogonality, column orthogonality relations]
+    vi: [hệ thức trực giao thứ hai]
+  home: A8/04-character-tables/02-ctab-columns
+  prerequisites: [character-table, orthogonality-relations, centralizer]
+- id: kernel-of-character
+  term:
+    en: kernel of a character
+    vi: hạt nhân của đặc trưng
+  forms:
+    en: [kernels of characters, kernel of the character]
+    vi: [hạt nhân của các đặc trưng]
+  home: A8/04-character-tables/03-ctab-kernels
+  prerequisites: [group-character, normal-subgroup, kernel]
+- id: lifted-character
+  term:
+    en: lift of a character
+    vi: nâng của đặc trưng
+  forms:
+    en: [lifted character, lifted characters, lifts of characters]
+    vi: [đặc trưng được nâng]
+  home: A8/04-character-tables/03-ctab-kernels
+  prerequisites: [group-character, quotient-group]
+- id: class-algebra-constants
+  term:
+    en: class algebra constants
+    vi: hằng số đại số lớp
+  forms:
+    en: [class algebra constant, class multiplication constants]
+    vi: [các hằng số đại số lớp]
+  home: A8/04-character-tables/06-ctab-class-algebra
+  prerequisites: [class-sum, central-character, character-table]
+- id: burnside-dixon-algorithm
+  term:
+    en: Burnside-Dixon algorithm
+    vi: thuật toán Burnside-Dixon
+  forms:
+    en: [algorithm of Burnside and Dixon, Dixon's algorithm]
+    vi: [thuật toán Dixon]
+  home: A8/04-character-tables/07-ctab-dixon
+  prerequisites: [class-algebra-constants, eigenvector, finite-field]

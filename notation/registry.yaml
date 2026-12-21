@@ -147,6 +147,8 @@ symbols:
     local:
       - meaning: the coefficients a_1, a_2, a_3, a_4, a_6 of a Weierstrass equation
         scope: T4
+      - meaning: the class algebra constant a_{ijk}, the coefficient of z_k in z_i z_j
+        scope: A8/04-character-tables
   - latex: '[A \mid \mathbf{b}]'
     meaning: the augmented matrix of the system Ax = b
     concept: augmented-matrix
@@ -399,6 +401,8 @@ symbols:
         meaning: the kernel of a group homomorphism, the elements that it sends to the identity
       - scope: F6/09-abelian-categories
         meaning: the kernel of a morphism f, a universal morphism k with f k = 0
+      - scope: A8/04-character-tables
+        meaning: the kernel of a character chi, the elements g with chi(g) = chi(1)
   - latex: '\operatorname{im} .'
     meaning: the image of a linear map, the vectors T v that it reaches
     concept: image
@@ -6315,6 +6319,8 @@ symbols:
     local:
       - meaning: the density of N(0, 1)
         scope: P3/13-brownian-motion
+      - meaning: the golden ratio (1 + sqrt 5)/2
+        scope: A8/04-character-tables
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -6954,4 +6960,13 @@ symbols:
   - latex: '\hat{f}(.)'
     meaning: the Fourier transform of a function f on a finite group at a representation rho, as hat f(rho)
     concept: group-fourier-transform
+    volume: A8
+  # A8 Representations of Finite Groups, Chapter 4
+  - latex: '\tilde{\chi}'
+    meaning: the lift chi composed with the quotient map G -> G/N of a character chi of G/N
+    concept: lifted-character
+    volume: A8
+  - latex: 'U_{.}'
+    meaning: the weighted character table, with the entry chi(g_C) sqrt(|C|/|G|) in row chi and column C
+    concept: column-orthogonality
     volume: A8
