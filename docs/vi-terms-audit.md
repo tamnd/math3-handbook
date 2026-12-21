@@ -2133,6 +2133,19 @@ D4 Chapter 9 (Janson's inequality) chose these words. The registry gives bất �
 | Stein and Chen method | phương pháp Stein-Chen |
 | 3-term arithmetic progression | cấp số cộng $3$ số hạng |
 
+D4 Chapter 10 (discrepancy) chose these words. The registry gives độ lệch, ma trận Hadamard, tô màu một phần (phép tô màu một phần in prose) and độ lệch di truyền (độ lệch tuyến tính for the linear discrepancy). A standard deviation is độ lệch chuẩn, always with chuẩn, so it does not clash with độ lệch.
+
+| English | Vietnamese |
+|---|---|
+| set system; restriction; degree (of a point) | hệ tập; hạn chế; bậc |
+| coloring (by signs); set sum | phép tô màu (bằng dấu); tổng trên tập |
+| box; round; shaded cell | hộp; vòng; ô được tô đậm |
+| floating coloring; floating, fixed point; active set | phép tô màu thả nổi; điểm nổi, điểm cố định; tập hoạt động |
+| edge walk; frozen; tight | bước đi trên cạnh; đóng băng; chặt |
+| semidefinite program | bài toán quy hoạch nửa xác định |
+| arithmetic progression; step | cấp số cộng; công sai |
+| seed; incidence | hạt giống; quan hệ liên thuộc |
+
 ### 5.11 Type theory (F7)
 
 F7 Chapter 11 (identity types) chose these words. The registry gives kiểu đồng nhất, quy nạp đường, tiên đề K, mô hình grupoit, kiểu co rút được, tiên đề đơn trị, lý thuyết kiểu đồng luân, hàm khử and dạng chuẩn tắc. The kernel is nhân kiểm tra (registry proof-kernel); Chapters 1 to 10 still say hạt nhân in places, and the univalence axiom is tiên đề đơn trị.
