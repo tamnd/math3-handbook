@@ -1,9 +1,9 @@
 title: "Vành Artin và định lý Artin-Wedderburn"
-budget: 28
+budget: 27
 concepts: [minimal-left-ideal, simple-ring, artin-wedderburn-theorem, semisimple-algebra]
 figures: [a6-artw-opening, a6-artw-left-ideals, a6-artw-two-sided, a6-artw-weyl, a6-artw-wedderburn-plan, a6-artw-blocks, a6-artw-brauer, a6-artw-qcn, a6-artw-rq8, a6-artw-dimensions]
 sources: [molien1893, cartan1898, wedderburn1908, artin1927, hopkins1939, rieffel1965, frobenius1878, maschke1899, lam2001, andersonfuller1992, mathlib2026]
 source: content/A6-modules/11-artin-wedderburn/chapter.yaml
-source_hash: "bdd92bb6"
+source_hash: "5cb29e11"
 translator: agent
 reviewed_by: ""

@@ -1,14 +1,14 @@
 ---
 title: Bổ đề Nakayama
 source: content/A6-modules/12-jacobson-radical/03-jrad-nakayama.md
-source_hash: "18fa0dcc"
+source_hash: "c599f2e4"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Bổ đề
 
-Với một iđêan hai phía $I$ và một môđun trái $M$, tập $IM$ gồm các tổng hữu hạn $\sum a_i m_i$ với $a_i \in I$ là một môđun con (@sec:lmod-carry-over). Bổ đề nói rằng $J(R)M$ nhỏ hơn $M$ khi $M \neq 0$ là hữu hạn sinh.
+Với một iđêan hai phía $I$ và một môđun trái $M$, tập $IM$ gồm các tổng hữu hạn $\sum a_i m_i$ với $a_i \in I$ là một môđun con (@sec:lmod-carry-over).
 
 ::: theorem thm:jrad-nakayama (Bổ đề Nakayama)
 Cho $M$ là một $R$-môđun trái hữu hạn sinh, và $J = J(R)$.
