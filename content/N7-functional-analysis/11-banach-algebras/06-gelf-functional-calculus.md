@@ -111,7 +111,7 @@ The package also computes $\sqrt{T}$ by the iteration $X \mapsto \frac12 (X + X^
 
 ## The spectral theorem
 
-For a matrix, $f(T) = \sum_j f(\lambda_j) P_j$ uses only the values of $f$ on the spectrum and the projections $P_j$. For an operator such as the multiplication $M$ on $L^2[0, 1]$, the spectrum $[0, 1]$ has no eigenvalues, and the sum becomes an integral. The spectral theorem writes a normal operator as $T = \int_{\sigma(T)} z \, dE(z)$, with a measure $E$ whose values are orthogonal projections, and it extends $f(T)$ to bounded Borel functions $f$. N12 proves it, starting from @thm:gelf-functional-calculus.
+For a matrix, $f(T) = \sum_j f(\lambda_j) P_j$ uses only the values of $f$ on the spectrum and the projections $P_j$. For an operator such as the multiplication $M$ on $L^2[0, 1]$, the spectrum $[0, 1]$ has no eigenvalues, and the sum becomes an integral. The spectral theorem writes a bounded self-adjoint operator as $T = \int_{\sigma(T)} \lambda \, dE(\lambda)$, with a measure $E$ on the Borel sets of $\sigma(T)$ whose values are orthogonal projections. It extends $f(T)$ to the bounded Borel functions $f$. N12 proves it, and then the theorem for unbounded self-adjoint operators.
 
 ::: check chk:gelf-functional-calculus
 1. For the matrix $T$ of @ex:gelf-matrix-root, find $f(T)$ for $f(t) = 1/t$, and check that it is $T^{-1}$.
