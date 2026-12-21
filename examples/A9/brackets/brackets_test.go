@@ -79,6 +79,24 @@ func TestSL3Jacobi(t *testing.T) {
 	if n, f := Jacobi(c); n != 512 || f != 0 {
 		t.Fatalf("Jacobi on sl_3: %d checked, %d failed", n, f)
 	}
+	pairs, consts := 0, 0
+	for i := range c {
+		for j := range c[i] {
+			n := 0
+			for k := range c[i][j] {
+				if c[i][j][k].Sign() != 0 {
+					n++
+				}
+			}
+			consts += n
+			if n > 0 {
+				pairs++
+			}
+		}
+	}
+	if pairs != 42 || consts != 44 {
+		t.Errorf("sl_3: %d nonzero brackets and %d nonzero constants, want 42 and 44", pairs, consts)
+	}
 	// [E_12, E_21] = E_11 - E_22 is entry (0, 2, 6). Change it to 2, keeping [x, y] = -[y, x].
 	c[0][2][6].SetInt64(2)
 	c[2][0][6].SetInt64(-2)
