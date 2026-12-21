@@ -1,0 +1,12 @@
+key: mceliece1977
+type: article
+authors: [Robert J. McEliece, Eugene R. Rodemich, Howard Rumsey Jr., Lloyd R. Welch]
+title: New upper bounds on the rate of a code via the Delsarte-MacWilliams inequalities
+journal: IEEE Transactions on Information Theory
+volume: 23
+number: 2
+year: 1977
+pages: 157-166
+doi: 10.1109/tit.1977.1055688
+open: false
+note: Uses the linear programming inequalities of Delsarte and MacWilliams to get the best known asymptotic upper bounds on the rate of a binary code.

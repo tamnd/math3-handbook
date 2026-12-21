@@ -4612,3 +4612,56 @@
   home: D4/08-correlation-inequalities/04-corr-fkg
   prerequisites: [log-supermodular-function, four-functions-theorem, up-set, expectation]
   mathlib: fkg
+# D4 Probabilistic Method, Chapter 9
+- id: janson-inequality
+  term:
+    en: Janson's inequality
+    vi: bất đẳng thức Janson
+  forms:
+    en: [extended Janson inequality, Janson inequality]
+    vi: [bất đẳng thức Janson mở rộng]
+  home: D4/09-janson/02-jsn-janson
+  prerequisites: [up-set, harris-inequality, independent-events]
+- id: poisson-paradigm
+  term:
+    en: Poisson paradigm
+    vi: nguyên lý Poisson
+  home: D4/09-janson/03-jsn-poisson
+  prerequisites: [poisson-distribution, inclusion-exclusion]
+# D4 Probabilistic Method, Chapter 10
+- id: discrepancy
+  term:
+    en: discrepancy
+    vi: độ lệch
+  forms:
+    en: [discrepancies, discrepancy of a set system]
+    vi: [độ lệch của hệ tập]
+  home: D4/10-discrepancy/01-dsc-opening
+  prerequisites: [hypergraph]
+- id: hadamard-matrix
+  term:
+    en: Hadamard matrix
+    vi: ma trận Hadamard
+  forms:
+    en: [Hadamard matrices]
+    vi: [các ma trận Hadamard]
+  home: D4/10-discrepancy/02-dsc-hadamard
+  prerequisites: [orthogonal-matrix]
+- id: partial-coloring
+  term:
+    en: partial coloring
+    vi: tô màu một phần
+  forms:
+    en: [partial colorings]
+    vi: [các tô màu một phần]
+  home: D4/10-discrepancy/03-dsc-partial
+  prerequisites: [discrepancy, hamming-distance]
+- id: hereditary-discrepancy
+  term:
+    en: hereditary discrepancy
+    vi: độ lệch di truyền
+  forms:
+    en: [linear discrepancy, hereditary discrepancies]
+    vi: [độ lệch tuyến tính]
+  home: D4/10-discrepancy/06-dsc-hereditary
+  prerequisites: [discrepancy]

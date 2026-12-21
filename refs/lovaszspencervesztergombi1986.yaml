@@ -1,0 +1,12 @@
+key: lovaszspencervesztergombi1986
+type: article
+authors: [László Lovász, Joel Spencer, Katalin Vesztergombi]
+title: Discrepancy of set-systems and matrices
+journal: European Journal of Combinatorics
+volume: 7
+number: 2
+year: 1986
+pages: 151-160
+doi: 10.1016/S0195-6698(86)80041-5
+open: false
+note: Defines hereditary and linear discrepancy of set systems and matrices, and proves that the linear discrepancy is at most twice the hereditary discrepancy.

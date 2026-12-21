@@ -1,0 +1,12 @@
+key: pless1963
+type: article
+authors: [Vera Pless]
+title: Power moment identities on weight distributions in error correcting codes
+journal: Information and Control
+volume: 6
+number: 2
+year: 1963
+pages: 147-152
+doi: 10.1016/s0019-9958(63)90189-x
+open: false
+note: Proves the power moment identities that relate the weight distribution of a linear code to the distribution of its dual.

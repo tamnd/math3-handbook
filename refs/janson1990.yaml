@@ -1,0 +1,12 @@
+key: janson1990
+type: article
+authors: [Svante Janson]
+title: Poisson approximation for large deviations
+journal: Random Structures & Algorithms
+volume: 1
+number: 2
+year: 1990
+pages: 221-229
+doi: 10.1002/rsa.3240010209
+open: false
+note: Proves the exponential bounds on the probability that no event of a family of increasing events occurs, and on the lower tail of their count.
