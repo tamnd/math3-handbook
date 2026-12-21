@@ -5663,6 +5663,11 @@ symbols:
     meaning: the inverse image of a sheaf G along a continuous map f
     concept: inverse-image-sheaf
     volume: F6
+  # F6 Category Theory, Chapter 13
+  - latex: '. \gg .'
+    meaning: the composite of two morphisms of a category in the order of the arrows, first the left one and then the right one
+    concept: composition
+    volume: F6
   # A6 Modules, Chapter 2
   - latex: 'i(.)'
     meaning: the index of a map f, the order of its cokernel over the order of its kernel
