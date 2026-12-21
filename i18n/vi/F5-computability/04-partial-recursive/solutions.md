@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F5-computability/04-partial-recursive/solutions.md
-source_hash: "ccbc8807"
+source_hash: "51162100"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:murec-church-turing
 1. Chiều “tính được kéo theo tính được bằng một thuật toán”: một chương trình thanh ghi là một thuật toán. Chiều kia so sánh định nghĩa với khái niệm không hình thức, nên không thể chứng minh được.
-2. Hàng trở thành $0\,0\,1\,1\,0\,0\,0$: ô bên trái số $1$ thấy $001$ và trở thành $1$, số $1$ thấy $010$ và vẫn là $1$, ô bên phải nó thấy $100$ và vẫn là $0$, và mọi ô khác thấy $000$.
+2. Hàng trở thành $0\,0\,1\,1\,0\,0\,0$: ô bên trái số $1$ thấy $001$ và trở thành $1$, và số $1$ thấy $010$ và vẫn là $1$. Ô bên phải nó thấy $100$ và vẫn là $0$, và mọi ô khác thấy $000$.
 3. Viết chương trình, hoặc một hạng thức, từ mô tả, với các macro, các phép mã hóa và các phép tìm kiếm của Chương 1 tới Chương 4.
 :::
 
@@ -130,13 +130,13 @@ một hàm đệ quy nguyên thủy. Nếu lần chạy dừng, với mã $s$, t
 :::
 
 ::: solution exr:murec-gandy1980
-1. Đại thể: một trạng thái của máy là một cấu trúc hữu hạn được xây dựng từ hữu hạn bộ phận có gắn nhãn; các bộ phận được lồng nhau tới một độ sâu bị chặn; một trạng thái được xác định bởi các bộ phận có kích thước bị chặn của nó và cách chúng khớp với nhau; và trạng thái tiếp theo của mỗi vùng có kích thước bị chặn chỉ phụ thuộc vào một lân cận bị chặn của nó trong trạng thái hiện tại [@gandy1980]. Một ôtômat tế bào trên các hàng hữu hạn có các tính chất này: một trạng thái là một hàng hữu hạn các ô có gắn nhãn, độ sâu một, nó được xác định bởi các cửa sổ ba ô của nó, và giá trị mới của một ô chỉ phụ thuộc vào ba ô quanh nó.
+1. Đại thể, một trạng thái của máy là một cấu trúc hữu hạn được xây dựng từ hữu hạn bộ phận có gắn nhãn, và các bộ phận được lồng nhau tới một độ sâu bị chặn. Một trạng thái được xác định bởi các bộ phận có kích thước bị chặn của nó và cách chúng khớp với nhau. Trạng thái tiếp theo của mỗi vùng có kích thước bị chặn chỉ phụ thuộc vào một lân cận bị chặn của nó trong trạng thái hiện tại [@gandy1980]. Một ôtômat tế bào trên các hàng hữu hạn có các tính chất này. Một trạng thái là một hàng hữu hạn các ô có gắn nhãn, độ sâu một, và nó được xác định bởi các cửa sổ ba ô của nó. Giá trị mới của một ô chỉ phụ thuộc vào ba ô quanh nó.
 2. Nó vi phạm nguyên lý nhân quả địa phương, và cùng với đó là cận cho các bộ phận mà một bước có thể phụ thuộc vào. Chứng minh của Gandy tính trạng thái tiếp theo từ hữu hạn phép cập nhật địa phương, mỗi phép được cho bởi một bảng hữu hạn, và vì vậy nó là một ánh xạ tính được trên các mã. Không có cận, một bước của máy có thể phụ thuộc vào toàn bộ một trạng thái không bị chặn cùng một lúc theo một cách mà không bảng hữu hạn nào mô tả được, và chứng minh không cho gì cả. Khi đó định lý không nói máy có tính nhiều hơn một máy Turing hay không.
 :::
 
 ::: solution exr:murec-compute
 1. Phép thử `TestSizes` in ra bảng của @sec:murec-to-machines, và `TestCompile` kiểm tra các chương trình đã dịch với `Eval` cho các đối số nhỏ.
-2. Số lời gọi là $21$, $21$ và $604$ cho $\operatorname{mult}$, $\dot -$ và $\lfloor \sqrt{\cdot} \rfloor$. Tỉ số giữa số bước và số lời gọi khoảng $116$, $76$ và $210$, nên nó không cố định: mỗi lời gọi của chương trình đã dịch xóa và sao chép các thanh ghi ở mọi tầng của hạng thức, và lồng càng sâu thì mỗi lời gọi càng tốn kém.
+2. Số lời gọi là $21$, $21$ và $604$ cho $\operatorname{mult}$, $\dot -$ và $\lfloor \sqrt{\cdot} \rfloor$. Tỉ số giữa số bước và số lời gọi khoảng $116$, $76$ và $210$, nên nó không cố định. Mỗi lời gọi của chương trình đã dịch xóa và sao chép các thanh ghi ở mọi tầng của hạng thức, và lồng càng sâu thì mỗi lời gọi càng tốn kém.
 3. $1\,490$ lời gọi: với $1\,489$ bộ tính giá trị báo “chưa xác định”. Phép thử `TestSizes` tìm ra số này.
 :::
 

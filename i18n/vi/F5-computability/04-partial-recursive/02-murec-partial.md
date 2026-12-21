@@ -1,7 +1,7 @@
 ---
 title: "Hàm đệ quy bộ phận"
 source: content/F5-computability/04-partial-recursive/02-murec-partial.md
-source_hash: "703f6fd3"
+source_hash: "f93949cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Phần 1 là ý nghĩa của $\simeq$ cho một hàm hợp. Với phần 2, quy 
 Trong phần 1, hàm hợp không xác định khi một $f_i(x)$ nào đó không xác định, ngay cả khi $g$ không dùng đối số đó: $\operatorname{zero}(f(x))$ không xác định ở nơi $f$ không xác định. Đây là quy tắc mà một chương trình tuân theo. Nó tính mọi đối số trước khi gọi $g$, như macro của @prop:rgm-macro làm.
 
 ::: definition def:murec-partial-recursive (Hàm đệ quy bộ phận)
-Các **hàm đệ quy bộ phận** là các hàm bộ phận $\mathbb{N}^k \rightharpoonup \mathbb{N}$, với $k \ge 1$, thuộc lớp nhỏ nhất chứa các hàm ban đầu $\operatorname{zero}$, $\operatorname{succ}$ và $\operatorname{proj}^k_i$ của @def:prec-initial và đóng dưới phép hợp, phép đệ quy nguyên thủy và phép cực tiểu hóa, với các miền xác định của @prop:murec-composition-partial.
+Các **hàm đệ quy bộ phận** là các hàm bộ phận $\mathbb{N}^k \rightharpoonup \mathbb{N}$, với $k \ge 1$, thuộc lớp nhỏ nhất chứa các hàm ban đầu $\operatorname{zero}$, $\operatorname{succ}$ và $\operatorname{proj}^k_i$ của @def:prec-initial và đóng dưới phép hợp, phép đệ quy nguyên thủy và phép cực tiểu hóa. Các miền xác định là các miền của @prop:murec-composition-partial.
 :::
 
 Như ở Chương 3, một hàm là đệ quy bộ phận khi và chỉ khi có một hạng thức biểu thị nó. Các hạng thức là các hạng thức của Chương 3 cùng với một quy tắc nữa, $\operatorname{Mu}(f)$, cho $\mu y \, [\, f(x, y) = 0 \,]$, trong đó $f$ có $k + 1 \ge 2$ đối số. Phép đệ quy hằng $\operatorname{Rec}(a, g)$ của Chương 3 là không cần thiết. Vì $\operatorname{zero}$ và các phép chiếu nhận ít nhất một đối số, một phép đệ quy theo một đối số có thể mang thêm một đối số thứ nhất giả, như hạng thức cho $\operatorname{pred}$ trong gói `mu` làm.

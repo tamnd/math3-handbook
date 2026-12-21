@@ -20,10 +20,10 @@ Part 1 is the meaning of $\simeq$ for a composite. For part 2, induction on $y$:
 In part 1 the composite is undefined when some $f_i(x)$ is undefined, even when $g$ does not use that argument: $\operatorname{zero}(f(x))$ is undefined where $f$ is. This is the rule a program follows. It computes every argument before it calls $g$, as the macro of @prop:rgm-macro does.
 
 ::: definition def:murec-partial-recursive (Partial recursive function)
-The **partial recursive functions** are the partial functions $\mathbb{N}^k \rightharpoonup \mathbb{N}$, for $k \ge 1$, in the smallest class that contains the initial functions $\operatorname{zero}$, $\operatorname{succ}$ and $\operatorname{proj}^k_i$ of @def:prec-initial and is closed under composition, primitive recursion and minimization, with the domains of @prop:murec-composition-partial.
+The **partial recursive functions** are the partial functions $\mathbb{N}^k \rightharpoonup \mathbb{N}$, for $k \ge 1$, in the smallest class that contains the initial functions $\operatorname{zero}$, $\operatorname{succ}$ and $\operatorname{proj}^k_i$ of @def:prec-initial and is closed under composition, primitive recursion and minimization. The domains are those of @prop:murec-composition-partial.
 :::
 
-As in Chapter 3, a function is partial recursive exactly when some term denotes it. The terms are those of Chapter 3 with one more rule, $\operatorname{Mu}(f)$, for $\mu y \, [\, f(x, y) = 0 \,]$, where $f$ has $k + 1 \ge 2$ arguments. The constant recursion $\operatorname{Rec}(a, g)$ of Chapter 3 is not needed. Since $\operatorname{zero}$ and the projections take at least one argument, a recursion in one argument can carry a dummy first argument, as the term for $\operatorname{pred}$ in the package `mu` does.
+As in Chapter 3, a function is partial recursive exactly when some term denotes it. The terms are those of Chapter 3 with one more rule, $\operatorname{Mu}(f)$, for $\mu y \, [\, f(x, y) = 0 \,]$, where $f$ has $k + 1 \ge 2$ arguments. We do not need the constant recursion $\operatorname{Rec}(a, g)$ of Chapter 3. Since $\operatorname{zero}$ and the projections take at least one argument, a recursion in one argument can carry a dummy first argument, as the term for $\operatorname{pred}$ in the package `mu` does.
 
 ::: definition def:murec-total-recursive (Total recursive function)
 A **total recursive function** is a partial recursive function that is total. A predicate is *recursive* when its indicator function is total recursive.
@@ -53,7 +53,7 @@ The predicate in the brackets is primitive recursive, with quantifiers bounded b
 
 ## Evaluation with a budget
 
-A term with $\mu$ cannot be evaluated by the recursion of @alg:prec-eval and nothing more, since the evaluation may run for ever. The evaluator of the package carries a budget of calls. When the budget runs out it reports "undefined so far": the value may be undefined, or it may need a larger budget, and no budget tells the two apart.
+The recursion of @alg:prec-eval by itself cannot evaluate a term with $\mu$, since the evaluation may run for ever. The evaluator of the package carries a budget of calls. When the budget runs out it reports "undefined so far": the value may be undefined, or it may need a larger budget, and no budget tells the two apart.
 
 ::: algorithm alg:murec-eval (Evaluate a partial recursive term with a budget)
 Input: a term $t$ of $k$ arguments, $x \in \mathbb{N}^k$ and a budget $b$. Output: $t(x)$, or "undefined so far".

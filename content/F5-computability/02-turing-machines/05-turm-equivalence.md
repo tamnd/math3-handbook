@@ -16,9 +16,9 @@ The registers $R_0 = 3$, $R_1 = 2$, $R_2 = 0$ and $R_3 = 1$ on a tape, in unary 
 
 ::: algorithm alg:turm-from-regm (Compile a register program into a Turing machine)
 1. input: a program $P = I_1, \dots, I_n$ for functions of $k$ arguments, naming the registers $R_0, \dots, R_m$
-2. set-up: on $1^{x_1} \sqcup \cdots \sqcup 1^{x_k}$, write $\#$ on each blank between the blocks and after the last; add $\#$ for the registers $R_{k + 1}, \dots, R_m$; walk back and write $\#\$$ on the left, the empty block of $R_0$; enter the state of $I_1$ on the cell right of $\$$
-3. $\mathrm{inc}(r)$: pass $r$ separators; write $1$ on the first cell of the block of $R_r$ and shift the rest of the tape one cell to the right, carrying one symbol in the state; walk back to $\$$ and enter the state of the next instruction
-4. $\mathrm{dec}(r, j)$: pass $r$ separators; on a $\#$ the block is empty, so walk back and enter the state of $I_j$; on a $1$, mark it $X$, walk back to $\$$, shift the tape from $\$$ to the mark one cell to the right, which deletes the $1$, and enter the state of the next instruction
+2. set-up: on $1^{x_1} \sqcup \cdots \sqcup 1^{x_k}$, write $\#$ on each blank between the blocks and after the last. Add $\#$ for the registers $R_{k + 1}, \dots, R_m$. Walk back and write $\#\$$ on the left, the empty block of $R_0$; enter the state of $I_1$ on the cell right of $\$$
+3. $\mathrm{inc}(r)$: pass $r$ separators; write $1$ on the first cell of the block of $R_r$ and shift the rest of the tape one cell to the right, carrying one symbol in the state. Walk back to $\$$ and enter the state of the next instruction
+4. $\mathrm{dec}(r, j)$: pass $r$ separators. On a $\#$ the block is empty, so walk back and enter the state of $I_j$. On a $1$, mark it $X$ and walk back to $\$$. Shift the tape from $\$$ to the mark one cell to the right, which deletes the $1$, and enter the state of the next instruction
 5. $\mathrm{halt}$, or a number outside $1, \dots, n$: erase every block except that of $R_0$, erase $\$$ and the separators, and halt on the first $1$ of $R_0$
 :::
 
@@ -59,7 +59,7 @@ We write a macro program, which @prop:rgm-macro turns into a program. It keeps $
 2. *A step.* For each state $q$ there is a block of lines. It computes $a = R \bmod d$ and goes, by a test of $a$ against $0, 1, \dots, d - 1$, to a block for the pair $(q, a)$. If $\delta(q, a) = (b, D, p)$, that block computes @eq:turm-move-numbers for $b$ and $D$ and goes to the block of $p$. If $\delta(q, a)$ is undefined, it goes to the output.
 3. *Output.* When $M$ halts with $1^y$ from the head on and every other cell blank, the digits of $R$ are $y$ ones and then zeros. The program counts the digits $1$ at the bottom of $R$, dividing by $d$ each time, and halts with $y$ in $R_0$.
 
-By induction on $t$, when the program enters the block of a state for the $(t+1)$-st time overall, $L$ and $R$ are the two halves of the tape of $M$ after $t$ steps, and that state is the state of $M$. So the program halts exactly when $M$ halts, with $f(x_1, \dots, x_k)$ in $R_0$.
+Consider the moment when the program enters the block of a state for the $(t+1)$-st time overall. By induction on $t$, $L$ and $R$ are then the two halves of the tape of $M$ after $t$ steps, and that state is the state of $M$. So the program halts exactly when $M$ halts, with $f(x_1, \dots, x_k)$ in $R_0$.
 :::
 
 ::: theorem thm:turm-equivalence (Turing machines and register machines agree)
