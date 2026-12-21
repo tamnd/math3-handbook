@@ -202,3 +202,29 @@ func TestBirthDeath(t *testing.T) {
 	a := 269.0 / 2148
 	t.Logf("(1 - a)^14 = %.4f", math.Pow(1-a, 14))
 }
+
+// TestSlowStart checks the descent of the reflected walk with p = 0.4 from 40 to 0: the mean time 40/(1 - 2p) = 200
+// and the mean sum 2.5 h^2 + 12.5 h = 4500 of the states before it reaches 0.
+func TestSlowStart(t *testing.T) {
+	near(t, "40/(1 - 2p)", 40/(1-2*0.4), 200, 1e-9)
+	h := 40.0
+	near(t, "2.5 h^2 + 12.5 h", 2.5*h*h+12.5*h, 4500, 0)
+	rng := newRNG(10)
+	step := ReflectedWalk(0.4)
+	runs, sumT, sumA := 20000, 0.0, 0.0
+	for r := 0; r < runs; r++ {
+		x, n, a := 40, 0, 0
+		for x != 0 {
+			a += x
+			x = step(rng, x)
+			n++
+		}
+		sumT += float64(n)
+		sumA += float64(a)
+	}
+	t.Logf("mean descent time %.2f, mean sum %.1f", sumT/float64(runs), sumA/float64(runs))
+	near(t, "mean descent time", sumT/float64(runs), 200, 2)
+	near(t, "mean sum before 0", sumA/float64(runs), 4500, 60)
+	near(t, "the first piece at n = 1000", 4500.0/1000, 4.5, 0)
+	near(t, "pi(X >= 3) = (2/3)^3", math.Pow(2.0/3, 3), 8.0/27, 1e-15)
+}
