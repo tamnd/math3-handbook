@@ -17,7 +17,7 @@ The manifold $E$ is the total space, $M$ is the base and $\pi$ is the projection
 A map $\Phi$ as in condition 2 of @def:vbd-vector-bundle is a **local trivialization** of $E$ over $U$. We write $\Phi(\xi) = (\pi(\xi), \Phi_p(\xi))$ for $\xi \in E_p$, so that $\Phi_p \colon E_p \to \mathbb{R}^k$ is a linear isomorphism. A local trivialization over all of $M$ is a global trivialization.
 :::
 
-@fig:vbd-trivialization draws two local trivializations of one line bundle over overlapping intervals. Each of them straightens the bundle over its own interval, and they differ by a factor in each fibre.
+@fig:vbd-trivialization draws two local trivializations of one line bundle over overlapping intervals.
 
 ::: figure fig:vbd-trivialization {fig=g4-vbd-trivialization width=1.0}
 A line bundle over an interval $U_\alpha \cup U_\beta$, drawn as a band of lines. (a) The trivialization $\Phi_\alpha$ over $U_\alpha$ makes the lines over $U_\alpha$ vertical and marks the heights $\pm 1$. (b) The trivialization $\Phi_\beta$ over $U_\beta$ does the same with other marks. (c) On the overlap, the height in $\Phi_\alpha$ is $g_{\alpha\beta}(p)$ times the height in $\Phi_\beta$, and the factor $g_{\alpha\beta}(p)$ changes with $p$.
@@ -35,11 +35,11 @@ $$ \Phi \Big( p, \sum_{i=1}^n v^i \frac{\partial}{\partial x^i}\Big|_p \Big) = \
 sends $\pi^{-1}(U) \subseteq TM$ onto $U \times \mathbb{R}^n$, and it is linear on each tangent space. Followed by $\varphi \times \mathrm{id}$, it is the natural chart @eq:tgt-natural-chart of $TM$, so it is a diffeomorphism. Thus $TM$ is a vector bundle of rank $n$ by @thm:tgt-tangent-bundle, and each chart gives a local trivialization. In the same way, the components $(\xi_1, \dots, \xi_n)$ of $\sum_i \xi_i \, dx^i|_p$ give local trivializations of $T^*M$ (@def:tgt-cotangent-bundle).
 :::
 
-The Möbius band $E_1$ has the local trivializations @eq:vbd-mobius-chart, but we have not yet made it a smooth manifold. @prop:vbd-mobius below does this with a general construction.
+The Möbius band $E_1$ has the local trivializations @eq:vbd-mobius-chart, but it is not yet a smooth manifold. @prop:vbd-mobius below makes it one with a general construction.
 
 ## Transition functions
 
-Two local trivializations over overlapping sets compare the same fibre with $\mathbb{R}^k$ in two ways. They differ by an invertible matrix at each point. We write $\mathrm{GL}(k, \mathbb{R})$ for the group of the invertible real $k \times k$ matrices, an open set of $\mathbb{R}^{k^2}$.
+Two local trivializations over overlapping sets compare the same fibre with $\mathbb{R}^k$ in two ways. We write $\mathrm{GL}(k, \mathbb{R})$ for the group of the invertible real $k \times k$ matrices, an open set of $\mathbb{R}^{k^2}$.
 
 ::: definition def:vbd-transition (Transition function)
 Let $\Phi_\alpha$ and $\Phi_\beta$ be local trivializations of $E$ over $U_\alpha$ and $U_\beta$. For $p \in U_\alpha \cap U_\beta$ the map $\Phi_{\alpha, p} \circ \Phi_{\beta, p}^{-1}$ is a linear isomorphism of $\mathbb{R}^k$. Its matrix $g_{\alpha\beta}(p)$ is defined by
@@ -255,7 +255,7 @@ A bundle homomorphism $F \colon E \to E'$ over $M$ that is a linear isomorphism 
 $F$ is a bijection, and its inverse is linear on each fibre. Near each point choose local trivializations $\Phi$ of $E$ and $\Phi'$ of $E'$ over one set $U$. Then $\Phi' \circ F \circ \Phi^{-1}(p, v) = (p, A(p) v)$ with $A(p)$ invertible, and $\Phi \circ F^{-1} \circ \Phi'^{-1}(p, w) = (p, A(p)^{-1} w)$. The entries of $A(p)^{-1}$ are smooth by Cramer's rule, so $F^{-1}$ is smooth.
 :::
 
-Two cocycles on one cover give isomorphic bundles when $g'_{\alpha\beta} = \lambda_\alpha \, g_{\alpha\beta} \, \lambda_\beta^{-1}$ for smooth maps $\lambda_\alpha \colon U_\alpha \to \mathrm{GL}(k, \mathbb{R})$: the maps $[\alpha, p, v] \mapsto [\alpha, p, \lambda_\alpha(p) v]$ fit together into an isomorphism. A bundle $E$ with trivializations $\Phi_\alpha$ is isomorphic to the bundle that @thm:vbd-cocycle builds from its transition functions, by $\xi \mapsto [\alpha, \pi(\xi), \Phi_{\alpha, \pi(\xi)}(\xi)]$. So that bundle is unique up to isomorphism. Now we can make the Möbius band a smooth bundle, from a cocycle on two arcs.
+Two cocycles on one cover give isomorphic bundles when $g'_{\alpha\beta} = \lambda_\alpha \, g_{\alpha\beta} \, \lambda_\beta^{-1}$ for smooth maps $\lambda_\alpha \colon U_\alpha \to \mathrm{GL}(k, \mathbb{R})$: the maps $[\alpha, p, v] \mapsto [\alpha, p, \lambda_\alpha(p) v]$ fit together into an isomorphism. A bundle $E$ with trivializations $\Phi_\alpha$ is isomorphic to the bundle that @thm:vbd-cocycle builds from its transition functions, by $\xi \mapsto [\alpha, \pi(\xi), \Phi_{\alpha, \pi(\xi)}(\xi)]$. So that bundle is unique up to isomorphism.
 
 ::: proposition prop:vbd-mobius (The Möbius bundle)
 Cover $S^1$ by $U_1 = S^1 \setminus \{ (1, 0) \}$ and $U_2 = S^1 \setminus \{ (-1, 0) \}$. Their overlap is the union of the open upper half $A$ and the open lower half $B$ of the circle. Let
