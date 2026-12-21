@@ -1,0 +1,9 @@
+title: "Đại số giải được và lũy linh, định lý Engel và định lý Lie"
+budget: 28
+concepts: [lie-derived-series, solvable-lie-algebra, lie-radical, lie-lower-central-series, nilpotent-lie-algebra, ad-nilpotent-element, engel-theorem, lie-theorem-solvable, semisimple-lie-algebra]
+figures: [a9-nsol-opening, a9-nsol-derived-b3, a9-nsol-lower-central-n4, a9-nsol-flag, a9-nsol-engel-induction, a9-nsol-lie-eigenvector, a9-nsol-char-p, a9-nsol-dim-three, a9-nsol-radical, a9-nsol-series-table]
+sources: [lie1888, killing1888, hawkins2000, jacobson1962, humphreys1972, erdmannwildon2006, mathlib2026]
+source: content/A9-lie-algebras/03-nilpotent-solvable/chapter.yaml
+source_hash: "728554b0"
+translator: agent
+reviewed_by: ""
