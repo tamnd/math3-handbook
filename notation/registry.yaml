@@ -4668,6 +4668,9 @@ symbols:
     meaning: the Jeffreys prior, proportional to the square root of the Fisher information
     concept: jeffreys-prior
     volume: P2
+    local:
+      - meaning: the restriction of a function on T to a set J of times
+        scope: P4/01-kolmogorov-extension
   - latex: 'B_{01}'
     meaning: the Bayes factor of the model M_0 against the model M_1
     concept: bayes-factor
@@ -7465,6 +7468,31 @@ symbols:
     local:
       - meaning: the exit time from an interval
         scope: P3/13-brownian-motion
+  # P4 Stochastic Processes, Chapter 1
+  - latex: 'E^T'
+    meaning: the set of all functions from T to E
+    volume: P4
+  - latex: '\pi_{JI}'
+    meaning: the restriction from E^J to E^I for I \subseteq J
+    volume: P4
+  - latex: '\mathcal{E}^{\otimes T}'
+    meaning: the product σ-algebra on E^T
+    concept: product-sigma-algebra
+    volume: P4
+  - latex: '\mu_J'
+    meaning: the finite-dimensional distribution of a process on E^J
+    concept: finite-dimensional-distributions
+    volume: P4
+  - latex: '\nu_{t_1 \ldots t_k}'
+    meaning: a law on E^k for a list of k distinct times
+    concept: projective-measure-family
+    volume: P4
+  - latex: '\mathcal{E}_X'
+    meaning: the exchangeable σ-algebra of a sequence X
+    volume: P4
+  - latex: '\Lambda_\omega'
+    meaning: the random law of de Finetti's theorem
+    volume: P4
   # C5 Data Analysis, Chapter 1
   - latex: 'D_s'
     meaning: the diagonal matrix of the column standard deviations of a data matrix

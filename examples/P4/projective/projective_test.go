@@ -120,6 +120,9 @@ func TestGaussianMarginal(t *testing.T) {
 		if !near(m, d, 1e-9) {
 			t.Fatalf("y=%v: %.10f vs %.10f", y, m, d)
 		}
+		if y[0] == 0.5 && !near(d, 0.093299, 5e-7) {
+			t.Fatalf("density at (0.5, 1): %.6f", d)
+		}
 	}
 }
 
@@ -136,6 +139,10 @@ func TestMarkovConsistent(t *testing.T) {
 	t.Logf("law at times (1, 2): %v", l.P)
 	if !near(l.P[0], 0.81, 1e-12) || !near(l.P[1], 0.09, 1e-12) || !near(l.P[4], 0.05, 1e-12) {
 		t.Fatalf("law at (1, 2): %v", l.P)
+	}
+	// The masses with the second value 0 add up to (mu P^2)(0) = 0.83.
+	if !near(l.P[3], 0.02, 1e-12) || !near(l.P[0]+l.P[3]+l.P[6], 0.83, 1e-12) {
+		t.Fatalf("second value 0: %v", l.P)
 	}
 }
 
@@ -165,7 +172,7 @@ func TestCoinsConsistent(t *testing.T) {
 	e1 := Inconsistency(good, []int{4, 0, 9})
 	e2 := Inconsistency(bad, []int{4, 0, 9})
 	t.Logf("coins: %.3g, biased by |J|: %.4f", e1, e2)
-	if e1 > 1e-12 || e2 < 0.01 {
+	if e1 > 1e-12 || !near(e2, 0.1181, 5e-5) {
 		t.Fatalf("coins %.3g, bad %.3g", e1, e2)
 	}
 }
@@ -181,7 +188,8 @@ func TestPolya(t *testing.T) {
 	}
 	d := KSUniform(fr)
 	t.Logf("Polya: first five fractions %.4f %.4f %.4f %.4f %.4f, Kolmogorov distance %.4f", fr[0], fr[1], fr[2], fr[3], fr[4], d)
-	if d > 0.02 || !near(d, 0.0057, 5e-5) || !near(fr[0], 0.1253, 5e-5) || !near(fr[1], 0.5438, 5e-5) || !near(fr[2], 0.0893, 5e-5) {
+	if d > 0.02 || !near(d, 0.0057, 5e-5) || !near(fr[0], 0.1253, 5e-5) || !near(fr[1], 0.5438, 5e-5) || !near(fr[2], 0.0893, 5e-5) ||
+		!near(fr[3], 0.6746, 5e-5) || !near(fr[4], 0.4954, 5e-5) {
 		t.Fatalf("Kolmogorov distance %.4f", d)
 	}
 	// Exchangeable: the probability of a sequence depends on its count of
@@ -211,5 +219,9 @@ func TestIncrementVariances(t *testing.T) {
 	t.Logf("increment variances x 1000: mean %.4f, min %.4f, max %.4f", mean*1000, lo*1000, hi*1000)
 	if !near(mean*1000, 0.9998, 5e-5) || !near(lo*1000, 0.9137, 5e-5) || !near(hi*1000, 1.0951, 5e-5) {
 		t.Fatalf("mean %.4f min %.4f max %.4f", mean*1000, lo*1000, hi*1000)
+	}
+	// The standard deviation of s^2 / sigma^2 for 2000 normal values.
+	if sd := math.Sqrt(2.0 / 1999); !near(sd, 0.0316, 5e-5) {
+		t.Fatalf("sd %.4f", sd)
 	}
 }
