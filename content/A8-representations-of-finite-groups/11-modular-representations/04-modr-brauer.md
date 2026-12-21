@@ -12,7 +12,7 @@ Each element of $\mathbb{Z}[\zeta]$ is $h(\zeta)$ for some $h \in \mathbb{Z}[x]$
 
 Let $\mu_m$ be the group of complex $m$th roots of unity. Then $\theta$ is injective on $\mu_m$. Indeed, $\prod_{j=1}^{m-1}(1 - \zeta_m^j) = m$, the value at $1$ of $(x^m - 1)/(x - 1)$, where $\zeta_m = \zeta^{p^a}$. Since $\theta(m) \ne 0$, no factor $1 - \zeta_m^j$ is in $\mathfrak{p}$, so $\theta(\zeta_m^i) \ne \theta(\zeta_m^{i+j})$ for $0 < j < m$. So $F$ has $m$ distinct roots of $x^m - 1$, the images $\theta(\mu_m)$. Let $\iota$ be the inverse of $\theta: \mu_m \to \theta(\mu_m)$.
 
-For $|G| = 7$, $\Phi_7 \equiv (x^3 + x + 1)(x^3 + x^2 + 1)$ modulo $2$, in line with @prop:irrt-cyclotomic-mod-q, since $2$ has the order $3$ modulo $7$. With $f = x^3 + x + 1$ we get $F = \mathbb{F}_8$, and $\iota$ sends $\bar x^j$ to $\zeta^j$ (@fig:modr-lift).
+Here $p$ need not divide $|G|$. For $|G| = 7$, $\Phi_7 \equiv (x^3 + x + 1)(x^3 + x^2 + 1)$ modulo $2$, in line with @prop:irrt-cyclotomic-mod-q, since $2$ has the order $3$ modulo $7$. With $f = x^3 + x + 1$ we get $F = \mathbb{F}_8$, and $\iota$ sends $\bar x^j$ to $\zeta^j$ (@fig:modr-lift).
 
 ::: figure fig:modr-lift {fig=a8-modr-lift width=0.9}
 The seven roots of $x^7 - 1$ in $\mathbb{F}_8 = \mathbb{F}_2[x]/(x^3 + x + 1)$, written as bit vectors, matched with the seventh roots of unity on the circle by $\bar x^j \mapsto \zeta^j$.
@@ -54,7 +54,7 @@ Let $k \supseteq F$ be algebraically closed. The Brauer characters of the simple
 
 We use it without proof. @exr:modr-brauer-nesbitt guides a proof. With @prop:modr-reduction-character, the composition factors of $\bar\rho$ depend only on $\chi_\rho$.
 
-Over $\mathbb{C}$ an irreducible character can need a division ring to be realized (Chapter 10 of this volume explains the Schur index). Over a finite field this cannot happen. The endomorphism ring of a simple $\mathbb{F}_q[G]$-module is a finite division ring, so it is a field by @thm:csa-little-wedderburn. So every factor of $\mathbb{F}_q[G]/J$ in @thm:artw-artin-wedderburn is a matrix ring over a finite field.
+Over $\mathbb{R}$ an irreducible character can need the quaternions to be realized (Chapter 10 of this volume explains the Schur index). Over a finite field this cannot happen. The endomorphism ring of a simple $\mathbb{F}_q[G]$-module is a finite division ring, so it is a field by @thm:csa-little-wedderburn. So every factor of $\mathbb{F}_q[G]/J$ in @thm:artw-artin-wedderburn is a matrix ring over a finite field.
 
 ::: check chk:modr-brauer
 1. Let each element of $C_7$ act as the identity on $V = \mathbb{F}_2^2$. Find $\varphi_V(1)$ and the trace of $1$ on $V$.

@@ -30,11 +30,11 @@ For $S_3$ at $p = 2$, @sec:modr-indecomposable found $k[G] = P_1 \oplus V_0^2$, 
 
 For $S_3$ at $p = 3$, put $s = (1\,2)$. Then $e = -(1 + s)$ is an idempotent, since $(1 + s)^2 = 2(1 + s)$. The module $k[G]e$ has the basis $ge$ for $g$ in a set of coset representatives of $\langle s \rangle$. So it is the permutation module $k^3$ of @sec:modr-opening. Its submodules form a chain with the factors $1$, $\operatorname{sgn}$ and $1$, so it is indecomposable with the top $1$. So $P_1 = k^3$, and $P_{\operatorname{sgn}} = P_1 \otimes \operatorname{sgn}$. This gives
 $$ C_{S_3, 3} = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}, \qquad \det C = 3 , $$
-and $D^{\mathsf T}D$ is the same for the matrix $D_{S_3, 3}$ of @prop:modr-small. The layers of these modules are drawn in @fig:modr-loewy.
+and $D^{\mathsf T}D$ is the same for the matrix $D_{S_3, 3}$ of @prop:modr-small.
 
 For $S_4$ at $p = 2$, @thm:modr-cdc and $D_{S_4, 2}$ give the matrix of @fig:modr-cartan:
 $$ C_{S_4, 2} = \begin{pmatrix} 4 & 2 \\ 2 & 3 \end{pmatrix}, \qquad \det C = 8 . $$
-Then $\dim P_1 = 4 + 2 \cdot 2 = 8$ and $\dim P_{V_0} = 2 + 3 \cdot 2 = 8$, and $1 \cdot 8 + 2 \cdot 8 = 24$. For $S_4$ at $p = 3$, $\det C = 3$, and each $P_j$ has dimension $3n_j$.
+Then $\dim P_1 = 4 + 2 \cdot 2 = 8$ and $\dim P_{V_0} = 2 + 3 \cdot 2 = 8$, and $1 \cdot 8 + 2 \cdot 8 = 24$. For $S_4$ at $p = 3$, $\det C = 3$, and each $P_j$ has dimension $3$, so $\sum_j n_j \dim P_j = 3(1 + 1 + 3 + 3) = 24$.
 
 ::: figure fig:modr-cartan {fig=a8-modr-cartan width=0.9}
 The product $D^{\mathsf T}D$ for $S_4$ at $p = 2$. The entry $4$ counts the four rows with a $1$ in the first column, and the entry $2$ counts the rows with a $1$ in both columns.

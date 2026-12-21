@@ -27,7 +27,7 @@ So a row of $D$ is the restriction of $\chi$ to the $p$-regular classes, written
 ::: algorithm alg:modr-brauer (Decomposition matrices)
 Input: integer matrices for the generators of $G$ in some representations, and a prime $p$. Output: the Brauer characters of the composition factors modulo $p$, the matrix $D$, and the matrix $C$ of @sec:modr-cartan.
 
-1. Reduce the matrices modulo $p$ and find the composition factors by @alg:modr-spin.
+1. Reduce the matrices modulo $p$ and find the composition factors by @alg:modr-spin. This step works over $\mathbb{F}_p$, so it needs every simple module to be defined over $\mathbb{F}_p$. This holds for the symmetric groups.
 2. For each factor and each $p$-regular class, of order $e$, compute the Brauer value. If $\Phi_d$ is irreducible modulo $p$ for every $d \mid e$, its roots in $F$ are the eigenvalues of order $d$. They lift to all the primitive $d$th roots of unity, whose sum is $r_d(1)$ of @prop:bpq-primitive-sums.
 3. Match the factors with equal Brauer characters, which are equal modules by @thm:modr-brauer-nesbitt, and count them.
 :::

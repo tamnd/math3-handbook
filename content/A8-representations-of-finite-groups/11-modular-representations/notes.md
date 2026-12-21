@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Richard Brauer built modular representation theory from the 1930s on. With Cecil Nesbitt he wrote the paper "On the modular characters of groups" [@brauernesbitt1941], which studies the characters of this chapter. Curtis tells the story of Frobenius, Burnside, Schur and Brauer, with Brauer's modular theory [@curtis1999].
+Richard Brauer built modular representation theory from the 1930s on [@curtis1999]. With Cecil Nesbitt he wrote the paper "On the modular characters of groups" [@brauernesbitt1941], which studies the characters of this chapter. Curtis tells the story of Frobenius, Burnside, Schur and Brauer, with Brauer's modular theory [@curtis1999].
 
 ## Where it goes
 

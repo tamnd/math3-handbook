@@ -96,7 +96,7 @@ The count is $p^d - p^{d-1}$ for each $d$, the number of vectors of $\ker N^d$ o
 
 ## Two generators
 
-The modules of $C_p$ are classified because $k[C_p]$ is a quotient of the principal ideal domain $k[x]$, so A4, @thm:snf-structure applies. The Klein group is different. Over $\mathbb{F}_2$, put $x = a - 1$ and $y = b - 1$. Then $\mathbb{F}_2[C_2 \times C_2] \cong \mathbb{F}_2[x, y]/(x^2, y^2)$, and @exr:modr-klein builds an indecomposable module of each even dimension. So the structure theorem of A4 Chapter 9 has no analogue for this algebra, as A4 already noted.
+The modules of $C_p$ are classified because $k[C_p]$ is a quotient of the principal ideal domain $k[x]$, so A4, @thm:snf-structure applies. The Klein group is different. Over $\mathbb{F}_2$, put $x = a - 1$ and $y = b - 1$. Then $\mathbb{F}_2[C_2 \times C_2] \cong \mathbb{F}_2[x, y]/(x^2, y^2)$, and @exr:modr-klein builds an indecomposable module of each even dimension. So the structure theorem of A4 Chapter 9 has no analogue for this algebra.
 
 ::: check chk:modr-opening
 1. Over $\mathbb{F}_5$, is $L = k(1, 1, 1)$ a summand of the permutation module of $S_3$?
