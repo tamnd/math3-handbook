@@ -3148,6 +3148,9 @@ symbols:
     meaning: the Hamming distance of two words of the same length, the number of places where they differ
     concept: hamming-distance
     volume: N3
+    local:
+      - scope: D4/07-exposure-martingales
+        meaning: the Hamming distance from a point x to a nonempty set A, the least d_H(x, y) over y in A, as d_H(x, A)
   - latex: 'd_E(s, t)'
     meaning: the edit distance of two strings, the least number of insertions, deletions and substitutions that turn one into the other
     concept: edit-distance
@@ -4543,6 +4546,9 @@ symbols:
   - latex: 'd_T(P, Q)'
     meaning: the taxicab distance |p_1 - q_1| + |p_2 - q_2| of two points of the plane
     volume: G2
+    local:
+      - scope: D4/07-exposure-martingales
+        meaning: the convex distance from a point x to a set A of a finite product space, as d_T(x, A)
   # G2 Classical Geometry, Chapter 5: Affine geometry
   - latex: '\mathrm{AGL}_n(.)'
     meaning: the affine group of F^n, the maps x \mapsto Mx + t with M invertible
@@ -4689,6 +4695,8 @@ symbols:
         meaning: the normalized Laplacian L_sym = D^(-1/2) L D^(-1/2) and the random walk Laplacian L_rw = D^(-1) L of a weighted graph
       - scope: C4/11-stochastic-gradient
         meaning: the constant of smoothness L_max of all the terms f_i of a finite sum
+      - scope: D4/07-exposure-martingales
+        meaning: the length of a longest increasing subsequence of a uniform random permutation of [n], as L_n
   - latex: 'r_{.}'
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
