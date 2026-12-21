@@ -37,5 +37,5 @@ def rayleigh(c):
     c.axes(0, 1.08, 0, 1.12, xlabel="x", ylabel="", xticks=[0.5, 1], yticks=[1], over=0.06)
     c.function(lambda x: 4 * x * (1 - x), 0, 1, n=200, color="accent", width=1.1)
     c.function(lambda x: math.sin(math.pi * x), 0, 1, n=200, color="ink", width=0.8, dash="dashed")
-    c.label((0.17, 4 * 0.17 * 0.83), "4x(1 - x)", pos="above left", size="scriptsize", color="accent", gap=2)
+    c.label((0.25, 0.75), "4x(1 - x)", pos="above left", size="scriptsize", color="accent", gap=2)
     c.label((0.8, math.sin(0.8 * math.pi)), r"\sin(\pi x)", pos="below left", size="scriptsize", gap=3)

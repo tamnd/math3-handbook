@@ -43,4 +43,4 @@ def steps(c):
     c.arrow3(o, E3, color="ink", width=0.9, label="e_3")
     c.point(o, r=1.2)
     c.label(PLANE[2] * 0.8, "H_1", pos="center", color="muted", size="footnotesize")
-    c.label(-1.2 * E3, "H_2", pos="below", color="muted", size="footnotesize", gap=2)
+    c.label(-1.1 * E3, "H_2", pos="above", color="muted", size="footnotesize", gap=4)

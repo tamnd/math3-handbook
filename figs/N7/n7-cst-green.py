@@ -49,10 +49,10 @@ SS = [0.25, 0.5, 0.75]
 
 @figure("n7-cst-green", size=(3.4, 2.0), aspect="auto", alt=ALT)
 def green_figure(c):
-    c.axes(0, 1.08, 0, 0.28, xlabel="t", ylabel="", xticks=[0.25, 0.5, 0.75, 1], yticks=[0.1, 0.2], over=0.02)
+    c.axes(0, 1.08, 0, 0.3, xlabel="t", ylabel="", xticks=[0.25, 0.5, 0.75, 1], yticks=[0.1, 0.2], over=0.02)
     for s in SS:
         c.function(lambda t, s=s: green(t, s), 0, 1, n=400, color="accent", width=1.1)
     c.curve([(0, 0), (0.5, 0.25), (1, 0)], color="ink", width=0.8, dash="dashed")
     for s in SS:
-        c.label((s, green(s, s)), f"s = {s:g}", pos="below" if s == 0.5 else "above", size="scriptsize",
-                color="accent", gap=3)
+        top = 0.25 if s == 0.5 else green(s, s)
+        c.label((s, top), f"s = {s:g}", pos="above", size="scriptsize", color="accent", gap=2)

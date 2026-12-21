@@ -34,11 +34,11 @@ DASHES = ["solid", "dashed", "dotted", "dash dot"]
 
 @figure("n7-cst-volterra", size=(3.4, 2.0), aspect="auto", alt=ALT)
 def volterra(c):
-    c.axes(0, 1.08, -1.1, 1.1, xlabel="x", ylabel="", xticks=[0.5, 1], yticks=[-1, 1], over=0.06)
+    c.axes(0, 1.08, -1.3, 1.3, xlabel="x", ylabel="", xticks=[0.5], yticks=[-1, 1], over=0.06)
+    c.label((1, 0), "1", pos="below right", size="scriptsize", gap=2)
     for n in range(1, 5):
         c.function(lambda x, n=n: math.cos((n - 0.5) * math.pi * x), 0, 1, n=200, color=COLORS[n - 1],
                    dash=DASHES[n - 1], width=1.0)
-    for n, (x, pos) in enumerate(((0.62, "above right"), (0.45, "right"), (0.33, "below"), (0.14, "below left")),
-                                 start=1):
+    for n, (x, pos) in enumerate(((0.3, "above"), (2 / 3, "below"), (0.8, "above"), (4 / 7, "above")), start=1):
         c.label((x, math.cos((n - 0.5) * math.pi * x)), f"n = {n}", pos=pos, size="scriptsize",
                 color=COLORS[n - 1], gap=2)

@@ -39,8 +39,7 @@ ALT = ("Two panels. Left: the unit circle, drawn thin, and its image under A, an
        "dots at the top and the bottom.")
 
 
-@figure("n7-cst-quadratic-form", size=(FULL * 0.95, 2.2), panels=2, aspect="auto", share=False,
-        ratios=(1, 1.3), alt=ALT)
+@figure("n7-cst-quadratic-form", size=(FULL * 0.95, 2.2), panels=2, aspect="auto", share=False, ratios=(1, 1.3), alt=ALT)
 def quadratic_form(a, b):
     a.aspect = "equal"
     a.view(-2.4, 2.4, -2.4, 2.4)
@@ -48,8 +47,10 @@ def quadratic_form(a, b):
     a.segment((0, -2.3), (0, 2.3), color="muted", width=0.4)
     a.circle((0, 0), 1, color="muted", width=0.6)
     a.curve(ELLIPSE, color="accent", width=1.1)
-    a.arrow((0, 0), tuple(V1), color="ink", width=0.9, label="v_1", pos="below right")
-    a.arrow((0, 0), tuple(V2), color="ink", width=0.9, label="v_2", pos="below left")
+    a.arrow((0, 0), tuple(V1), color="ink", width=0.9)
+    a.arrow((0, 0), tuple(V2), color="ink", width=0.9)
+    a.label(tuple(0.55 * V1), "v_1", pos="below right", gap=2)
+    a.label(tuple(0.55 * V2), "v_2", pos="below left", gap=2)
     a.label(tuple(3 * V1), "3", pos="above right", size="scriptsize", gap=2)
     b.axes(0, 3.4, -1.4, 3.4, xlabel=r"\theta", ylabel="", xticks=[], yticks=[-1, 1, 3], over=0.06)
     b.function(q, 0, math.pi, n=200, color="accent", width=1.1)

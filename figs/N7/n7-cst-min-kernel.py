@@ -45,5 +45,6 @@ def min_kernel(a, b):
     for n in range(1, 4):
         b.function(lambda x, n=n: math.sqrt(2) * math.sin((n - 0.5) * math.pi * x), 0, 1, n=200,
                    color=COLORS[n - 1], dash=DASHES[n - 1], width=1.0)
-        b.label((1, math.sqrt(2) * math.sin((n - 0.5) * math.pi)), f"n = {n}", pos="right", size="scriptsize",
+        pos = {1: "above right", 2: "right", 3: "below right"}[n]
+        b.label((1, math.sqrt(2) * math.sin((n - 0.5) * math.pi)), f"n = {n}", pos=pos, size="scriptsize",
                 color=COLORS[n - 1], gap=2)

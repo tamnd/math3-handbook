@@ -30,7 +30,8 @@ DASHES = ["solid", "dashed", "dotted", "dash dot"]
 
 @figure("n7-cst-opening", size=(3.8, 2.0), aspect="auto", alt=ALT)
 def opening(c):
-    c.axes(0, 1.08, -1.1, 1.1, xlabel="x", ylabel="", xticks=[0.5, 1], yticks=[-1, 1], over=0.06)
+    c.axes(0, 1.08, -1.1, 1.1, xlabel="x", ylabel="", xticks=[], yticks=[-1, 1], over=0.06)
+    c.label((1, 0), "1", pos="below right", size="scriptsize", gap=2)
     for n in range(1, 5):
         c.function(lambda x, n=n: math.sin(n * math.pi * x), 0, 1, n=200, color=COLORS[n - 1],
                    dash=DASHES[n - 1], width=1.0)
