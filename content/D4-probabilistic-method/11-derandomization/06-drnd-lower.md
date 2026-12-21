@@ -27,7 +27,7 @@ For fixed $k$ the bound is about $n^{\lfloor k/2 \rfloor} / \lfloor k/2 \rfloor 
 
 ## How close are the constructions?
 
-For $k = 2$ the bound is $n + 1$. The space of @prop:drnd-pairwise-bits has $n = 2^b - 1$ bits on $2^b = n + 1$ points, so the bound is exact in this case. For larger $k$ the polynomial space is far from the bound: it has $p^k$ points with $p \ge n$, while the bound is of order $n^{\lfloor k/2 \rfloor}$. Alon, Babai and Itai built $k$-wise independent uniform bits on a number of points of order $n^{\lfloor k/2 \rfloor}$, with codes over the field of two elements [@alonbabaiitai1986]. So the exponent $\lfloor k/2 \rfloor$ is the right one.
+For $k = 2$ the bound is $n + 1$, and the space of @prop:drnd-pairwise-bits meets it for $n = 2^b - 1$. For larger $k$ the polynomial space, with $p^k$ points, is far from the bound. Alon, Babai and Itai built $k$-wise independent uniform bits on a number of points of order $n^{\lfloor k/2 \rfloor}$, with codes over the field of two elements [@alonbabaiitai1986]. So the exponent $\lfloor k/2 \rfloor$ is right.
 
 ::: figure fig:drnd-lower {fig=d4-drnd-lower width=1}
 Sizes of 4-wise independent sample spaces for $n$ variables, $5 \le n \le 100$, on a logarithmic scale. The lower bound $1 + n + \binom{n}{2}$ of @thm:drnd-sample-lower, against the size $p^4$ of the polynomial space with the least prime $p \ge n$. At $n = 100$ the bound is $5051$ and the space has $101^4 = 104060401$ points.

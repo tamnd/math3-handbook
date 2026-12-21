@@ -10,7 +10,7 @@ In a game the moves of the opponent are not random. Still, a conditional mean ca
 Let $V$ be a finite set of points, and let $\mathcal{F}$ be a family of subsets of $V$, the winning sets. In the **Maker-Breaker game** on $(V, \mathcal{F})$, two players, Maker and Breaker, take turns, and Maker moves first. In each move a player claims one point that no player has claimed yet. Maker wins if Maker claims all points of some winning set. Breaker wins if all points are claimed and Maker has no winning set.
 :::
 
-Breaker wins exactly when Breaker owns a point of every winning set at the end; unlike in tic-tac-toe, Breaker needs no line of Breaker's own. A *strategy* gives the next move in every position, and it wins if the player wins against all moves of the other player.
+Unlike in tic-tac-toe, Breaker needs no winning set of Breaker's own. A *strategy* gives the next move in every position, and it wins if the player wins against all moves of the other player.
 
 ## The potential
 

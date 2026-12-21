@@ -12,7 +12,7 @@ Let $k \ge 1$ be an integer. Random variables $X_1, \dots, X_n$ on one probabili
 
 For $k = 2$ this is pairwise independence, and for $k \ge n$ it is independence of the whole family. Pairwise independence does not give independence (@prop:pairwise-not-mutual).
 
-A proof needs only $k$-wise independence if each mean it uses involves at most $k$ of the variables. Take the random cut with pairwise independent uniform sides. Each edge is still cut with probability $1/2$, so the mean cut size is $m/2$, as in @eq:drnd-cut-mean-zero.
+A proof needs only $k$-wise independence if each mean it uses involves at most $k$ of the variables. For example, with pairwise independent uniform sides each edge is still cut with probability $1/2$, and @eq:drnd-cut-mean-zero holds.
 
 A **small sample space** is a sample space with few points, often a number polynomial in $n$, that carries random variables with the needed independence. It turns a proof into an algorithm: list all points, and keep the best. A parallel computer can test all points at the same time. N. Alon, L. Babai and A. Itai, and M. Luby, used this for fast parallel algorithms for a maximal independent set [@alonbabaiitai1986; @luby1986].
 
@@ -27,11 +27,9 @@ Let $b \ge 1$. The $2^b - 1$ bits $Y_S$, for the nonempty sets $S \subseteq [b]$
 :::
 
 ::: proof
-Let $S \ne \emptyset$ and pick $i \in S$. Fix the bits other than $B_i$. Then $Y_S$ is $B_i$ plus a fixed number modulo 2, so it is 0 or 1 with probability $1/2$ each. This holds for each choice of the other bits, so $Y_S$ is uniform.
-
-Let $S \ne T$ be nonempty. One of $S \setminus T$ and $T \setminus S$ is nonempty; by symmetry let $i \in S \setminus T$. Fix the bits other than $B_i$. Then $Y_T$ is fixed, and $Y_S$ is uniform as above. So for all $u, v \in \{0, 1\}$,
+Let $S \ne \emptyset$ and $i \in S$. Given the bits other than $B_i$, $Y_S$ is $B_i$ plus a fixed number modulo 2, so $Y_S$ is uniform. Let $T \ne S$ be nonempty; by symmetry let $i \in S \setminus T$. Given the bits other than $B_i$, $Y_T$ is fixed and $Y_S$ is uniform, so for all $u, v \in \{0, 1\}$,
 $$ \mathbb{P}(Y_S = u, Y_T = v) = \frac12 \mathbb{P}(Y_T = v) = \frac14 = \mathbb{P}(Y_S = u) \, \mathbb{P}(Y_T = v) . $$
-The bits $Y_S$ depend only on $B_1, \dots, B_b$, which have $2^b$ values. For $b \ge 2$, $Y_{\{1, 2\}} = Y_{\{1\}} + Y_{\{2\}} \bmod 2$. So $Y_{\{1\}} = Y_{\{2\}} = 0$ forces $Y_{\{1, 2\}} = 0$. This event has probability $1/4$, not $1/8$, so the three bits are not independent.
+The space is that of $B_1, \dots, B_b$, with $2^b$ points. For $b \ge 2$, $Y_{\{1\}} = Y_{\{2\}} = 0$ forces $Y_{\{1, 2\}} = 0$, so these three bits are all 0 with probability $1/4$, not $1/8$.
 :::
 
 ::: figure fig:drnd-pairwise {fig=d4-drnd-pairwise width=1}

@@ -21,7 +21,7 @@ $$ X(\omega^*) \ge \mathbb{E} X . $$ {#eq:drnd-end}
 In the same way, the form that minimizes gives $X(\omega^*) \le \mathbb{E} X$. If $X$ counts bad events and $\mathbb{E} X < 1$, it ends at a point with $X = 0$.
 
 ::: figure fig:drnd-tree {fig=d4-drnd-tree width=1}
-The tree of partial assignments for the formula with the clauses $x_1 \lor x_2 \lor x_3$, $\neg x_1 \lor x_2$, $\neg x_2 \lor \neg x_3$ and $\neg x_1 \lor x_3$. Each node shows the conditional mean of the number $X$ of satisfied clauses, given the values on the path from the root; the left child sets the next variable to 1. The root has $\mathbb{E} X = 25/8$. The method follows the thick path $x_1 = 0$, $x_2 = 1$, $x_3 = 0$, through the means $7/2$, $7/2$ and 4, and it satisfies all 4 clauses. Each node is the average of its two children.
+The tree of partial assignments for the formula with the clauses $x_1 \lor x_2 \lor x_3$, $\neg x_1 \lor x_2$, $\neg x_2 \lor \neg x_3$ and $\neg x_1 \lor x_3$. Each node shows the conditional mean of the number $X$ of satisfied clauses, given the values on the path from the root; the left child sets the next variable to 1. The root has $\mathbb{E} X = 25/8$. The method follows the thick path $x_1 = 0$, $x_2 = 1$, $x_3 = 0$, through the means $7/2$, $7/2$ and 4, and it satisfies all 4 clauses.
 :::
 
 The method computes at most $\sum_j \lvert \Omega_j \rvert$ conditional means. If each takes polynomial time, so does the method. @fig:drnd-tree shows it as a walk down the tree of partial assignments.
@@ -85,7 +85,7 @@ The conditional mean of $X$ is the sum of these numbers. The value of $x_j$ chan
 If $m < 2^k$, then $(1 - 2^{-k}) m > m - 1$, so the assignment satisfies all clauses. For clauses of different lengths the proof gives at least $\sum_C (1 - 2^{-\lvert C \rvert})$ satisfied clauses. The function `MaxSat` keeps the weights as integers, multiplied by $2^L$ for the length $L$ of the longest clause.
 
 ::: figure fig:drnd-maxsat {fig=d4-drnd-maxsat width=1}
-The fraction of clauses that @alg:drnd-max-sat satisfies in random formulas of 3-SAT with $n = 50$ variables and $m = 50r$ clauses, for $r = 1, \dots, 10$. Each clause takes 3 different variables at random and negates each with probability $1/2$ (seed 2026). The dots give the mean of 20 formulas and the bars the range. The dashed line is $7/8$, the mean for a random assignment. All 200 fractions lie above it; the lowest is $0.924$, at $m = 500$.
+The fraction of clauses that @alg:drnd-max-sat satisfies in random formulas of 3-SAT with $n = 50$ variables and $m = 50r$ clauses, for $r = 1, \dots, 10$. Each clause has 3 random different variables, each negated with probability $1/2$ (seed 2026). The dots give the mean of 20 formulas and the bars the range. The dashed line is $7/8$, the mean for a random assignment. All 200 fractions lie above it; the lowest is $0.924$, at $m = 500$.
 :::
 
 In @fig:drnd-maxsat the fraction falls toward $7/8$ as $m/n$ grows, but it stays well above.

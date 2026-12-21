@@ -58,7 +58,7 @@ So $\chi(j+1) = -1$ if the sum is positive, and $+1$ if not. With the powers $(\
 4. for each $i$ with $j \in S_i$, add $\chi(j)$ to $a_i$ and subtract 1 from $r_i$
 :::
 
-In words, point $j$ gets the sign that pushes the partial sums of its sets toward 0, and a set with a large partial sum $a_i$ counts most. The bound $t$ is that of the random coloring. Spencer's theorem (@thm:dsc-spencer) gives a bound of order $\sqrt{n}$ for $m = n$, without the factor $\sqrt{\ln n}$. The algorithms of @sec:dsc-algorithms that reach this order make random steps; @sec:drnd-limits returns to them.
+In words, point $j$ gets the sign that pushes the partial sums of its sets toward 0, and a set with a large partial sum $a_i$ counts most. The bound $t$ is that of the random coloring. Spencer's smaller bound (@thm:dsc-spencer) needs other tools (@sec:drnd-limits).
 
 ::: figure fig:drnd-pessimistic {fig=d4-drnd-pessimistic width=1}
 @alg:drnd-balance on 8 random subsets of 16 points, each point in each set with probability 0.8 (seed 2026), so $t = \sqrt{32 \ln 16} \approx 9.42$. (a) The estimator $U_j$ after $j$ signs are fixed, from $U_0 \approx 0.53$ down to $U_{16} \approx 0.086$, and the exact probability of the bad event given the same signs, from about 0.023 down to 0 at $j = 8$. (b) The sums $\chi(S_i)$ at the end, all in $[-2, 2]$, far inside $(-t, t)$.
