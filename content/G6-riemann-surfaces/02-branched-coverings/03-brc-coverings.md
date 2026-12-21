@@ -74,11 +74,45 @@ The Go package `monodromy` computes these permutations by following the roots $y
 Input: a polynomial $F(x, y)$ of degree $n$ in $y$, a basepoint $x_0$, and a polygonal loop $\gamma$ at $x_0$ that avoids the branch values.
 
 1. Compute the $n$ roots $y_1, \dots, y_n$ of $F(x_0, y) = 0$, and set $Y_j = y_j$.
-2. For each step from $x$ to $x'$ along $\gamma$, short enough that the roots move less than half their least distance, replace each $Y_j$ by the root of $F(x', y) = 0$ nearest to it, refined by Newton's method.
+2. Walk along $\gamma$ in steps from $x$ to $x'$, short enough that the roots move less than half their least distance. At each step replace each $Y_j$ by the root of $F(x', y) = 0$ nearest to it, refined by Newton's method.
 3. At the end, $Y_j$ is a root $y_{\sigma(j)}$ of $F(x_0, y) = 0$. Output the permutation $j \mapsto \sigma(j)$.
 :::
 
 ```go file=examples/G6/monodromy/monodromy.go region=loop
+// Monodromy follows the roots of F(x, y) = 0 along the closed polygon
+// loop[0], loop[1], ..., loop[0] and returns the permutation sigma with
+// sigma[j] = k when the root roots[j] at loop[0] ends at roots[k].
+func Monodromy(F Curve, loop []complex128) (sigma []int, roots []complex128, err error) {
+    roots, err = Roots(F(loop[0]))
+    if err != nil {
+        return nil, nil, err
+    }
+    Y := append([]complex128(nil), roots...)
+    for s := range loop {
+        p, q := loop[s], loop[(s+1)%len(loop)]
+        for t, h := 0.0, 1.0/16; t < 1; {
+            h = math.Min(h, 1-t)
+            a := F(p + complex(t+h, 0)*(q-p))
+            Z, ok := make([]complex128, len(Y)), true
+            for j := range Y {
+                Z[j], ok = newton(a, Y[j])
+                if !ok || cmplx.Abs(Z[j]-Y[j]) >= minDist(Y)/2 {
+                    ok = false
+                    break
+                }
+            }
+            if !ok {
+                if h /= 2; h < 1e-12 {
+                    x := p + complex(t, 0)*(q-p)
+                    return nil, nil, fmt.Errorf("monodromy: the loop meets a branch value near %v", x)
+                }
+                continue
+            }
+            Y, t, h = Z, t+h, 2*h
+        }
+    }
+    return match(Y, roots)
+}
 ```
 
 ::: check chk:brc-coverings

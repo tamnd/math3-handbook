@@ -126,7 +126,8 @@ func Monodromy(F Curve, loop []complex128) (sigma []int, roots []complex128, err
 			}
 			if !ok {
 				if h /= 2; h < 1e-12 {
-					return nil, nil, fmt.Errorf("monodromy: the loop meets a branch value near %v", p+complex(t, 0)*(q-p))
+					x := p + complex(t, 0)*(q-p)
+					return nil, nil, fmt.Errorf("monodromy: the loop meets a branch value near %v", x)
 				}
 				continue
 			}

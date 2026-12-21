@@ -45,6 +45,29 @@ Input: the degree $n$, the genus $h$ of $Y$, and the local monodromies $\sigma_b
 :::
 
 ```go file=examples/G6/monodromy/genus.go region=genus
+// Genus returns the genus g of a branched covering of degree n of a surface
+// of genus h with the local monodromies sigmas, by the Riemann-Hurwitz
+// formula 2g - 2 = n(2h - 2) + R with R = sum of n - cycles(sigma).
+func Genus(n, h int, sigmas [][]int) (int, error) {
+    if n < 1 || h < 0 {
+        return 0, fmt.Errorf("monodromy: degree %d and genus %d", n, h)
+    }
+    R := 0
+    for _, s := range sigmas {
+        if len(s) != n {
+            return 0, fmt.Errorf("monodromy: %v is not in S_%d", s, n)
+        }
+        c, err := Cycles(s)
+        if err != nil {
+            return 0, err
+        }
+        R += n - c
+    }
+    if R%2 != 0 {
+        return 0, fmt.Errorf("monodromy: R = %d is odd", R)
+    }
+    return 1 + n*(h-1) + R/2, nil
+}
 ```
 
 For the torus and $\wp$, @prop:brc-wp-degree gives $n = 2$, $h = 0$ and four points with $e = 2$. The formula says $2g - 2 = 2(-2) + 4 = 0$, so $g = 1$, as it should be. For $z \mapsto z^n$ it says $-2 = n(-2) + 2(n - 1)$. Since the sum in @eq:brc-riemann-hurwitz is not negative, the formula gives $g \ge h$ for each branched covering.
@@ -65,7 +88,7 @@ The surface $X$ is compact, the function $x$ is a branched covering $X \to \math
 The polynomial $k$ has the roots $1/a$ for the roots $a \ne 0$ of $h$, and also the simple root $0$ when $N$ is odd. So $k$ has distinct roots, the second affine curve is smooth, and $X$ is a Riemann surface; it is compact as in Section 1.7. Over $x_0 \in \mathbb{C}$ there are two points if $h(x_0) \ne 0$. Over each root of $h$ there is one point with $e = 2$, by the computation of Section 2.1. If $N$ is even, $k(0)$ is the leading coefficient of $h$, so $u = 0$ gives two points $v = \pm \sqrt{k(0)}$ and no ramification. If $N$ is odd, $u = 0$ is a simple root of $k$, so there is one point over $\infty$, with $e = 2$. In both cases there are $2m$ ramification points with $e = 2$. Then @eq:brc-riemann-hurwitz gives $2g - 2 = 2(-2) + 2m$, so $g = m - 1$.
 :::
 
-The surface of $y^2 = x^5 - 1$ has genus $2$, and so has the surface of $y^2 = x^6 - 1$. The cases $N = 3$ and $N = 4$ give genus $1$; the cubic $y^2 = 4x^3 - g_2 x - g_3$ of @thm:ell-differential-equation is one of them. The surface can also be built by cutting. Cut two copies of $\mathbb{P}^1$ along $m$ disjoint arcs that join the $2m$ branch points in pairs, and glue each edge of a cut in one copy to the opposite edge in the other copy, as in @fig:brc-hyperelliptic-cuts. Two spheres joined by $m$ tubes have genus $m - 1$. Each hyperelliptic surface is the surface of such an equation, but the proof needs the algebraic form of the existence theorem of Section 2.6, which Chapter 8 proves.
+The surface of $y^2 = x^5 - 1$ has genus $2$, and so has the surface of $y^2 = x^6 - 1$. The cases $N = 3$ and $N = 4$ give genus $1$; the cubic $y^2 = 4x^3 - g_2 x - g_3$ of @thm:ell-differential-equation is one of them. The surface can also be built by cutting. Cut two copies of $\mathbb{P}^1$ along $m$ disjoint arcs that join the $2m$ branch points in pairs. Then glue each edge of a cut in one copy to the opposite edge in the other copy, as in @fig:brc-hyperelliptic-cuts. Two spheres joined by $m$ tubes have genus $m - 1$. Each hyperelliptic surface is the surface of such an equation, but the proof needs the algebraic form of the existence theorem of Section 2.6, which Chapter 8 proves.
 
 ::: figure fig:brc-hyperelliptic-cuts {fig=g6-brc-hyperelliptic-cuts width=0.85}
 Two copies of $\mathbb{P}^1$, each cut along three arcs that join the six branch points of $y^2 = x^5 - 1$ in pairs, one arc ending at $\infty$. The edges marked with the same letter are glued crosswise. The result is two spheres joined by three tubes, a surface of genus $2$.
