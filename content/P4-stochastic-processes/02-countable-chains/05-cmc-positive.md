@@ -62,7 +62,7 @@ $$ P(k, k + 1) = p_k , \qquad P(k, k - 1) = q_k , \qquad P(k, k) = 1 - p_k - q_k
 with $q_0 = 0$, $p_k > 0$ for $k \ge 0$ and $q_k > 0$ for $k \ge 1$ (@fig:cmc-birth-death). It is irreducible. The reflected walk @eq:cmc-reflected-walk is the case $p_k = p$, $q_k = 1 - p$. P3 found the stationary laws of the same chains in continuous time (P3, @prop:mkv-birth-death-stationary).
 
 ::: figure fig:cmc-birth-death {fig=p4-cmc-birth-death width=1.0}
-A birth and death chain on $\mathbb{N}$. From $k$ it steps up with the probability $p_k$, down with the probability $q_k$, and stays with the probability $1 - p_k - q_k$.
+A birth and death chain on $\mathbb{N}$. From $k$ it steps up with the probability $p_k$, down with the probability $q_k$, and stays with the probability $r_k = 1 - p_k - q_k$.
 :::
 
 ::: proposition prop:cmc-birth-death (Positive recurrence of birth and death chains)

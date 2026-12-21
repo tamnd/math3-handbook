@@ -7,7 +7,7 @@ A walk on $\{0, 1, 2, \ldots\}$ steps up with the probability $0.4$ and down wit
 P1, Chapter 12 answered such questions for chains on a finite set. There each irreducible chain has one stationary law, and the averages along the path tend to its means. On an infinite set the chain can drift away, or it can come back so slowly that no stationary law exists. This chapter sorts the chains on a countable set into transient, null recurrent and positive recurrent ones, with one tool: the excursions of the chain from a state. The excursions are independent, so the strong law of large numbers applies to them. It gives the stationary law, the ergodic theorem for chains and, with a coupling, the convergence of the law of $X_n$ (@fig:cmc-map).
 
 ::: figure fig:cmc-map {fig=p4-cmc-map width=1.0}
-The chapter in one diagram. An irreducible chain on a countable set is transient or recurrent, and a recurrent chain is null recurrent or positive recurrent. A positive recurrent chain has a stationary law and obeys the ergodic theorem. If it is also aperiodic, the law of $X_n$ converges to the stationary law. Each box names the result that proves its arrow.
+The chapter in one diagram. An irreducible chain on a countable set is transient or recurrent, and a recurrent chain is null recurrent or positive recurrent. A positive recurrent chain has a stationary law and obeys the ergodic theorem. If it is also aperiodic, the law of $X_n$ converges to the stationary law. The note at each box names the condition or the tool that leads to it.
 :::
 
 The Go examples name a seed $s$ for the generator `rand.New(rand.NewPCG(s, 2026))` of Go. The figure programs use the generator of numpy, so their samples differ from those of the Go examples.

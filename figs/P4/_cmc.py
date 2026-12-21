@@ -81,14 +81,14 @@ def bend(c, p, q, r=0.22, k=0.25, label=None, side=1, color="ink", size="scripts
         c.label(tuple(mid), label, pos="center", size=size)
 
 
-def loop(c, p, ang, r=0.22, label=None, color="ink", size="scriptsize", lr=0.42):
+def loop(c, p, ang, r=0.22, label=None, color="ink", size="scriptsize", lr=0.42, s=0.15):
     """A loop at the node at p, pointing in the direction ang (degrees)."""
     p = np.asarray(p, float)
     a = math.radians(ang)
     u = np.array([math.cos(a), math.sin(a)])
     w = np.array([-u[1], u[0]])
-    ctr = p + u * (r + 0.13)
-    pts = [tuple(ctr + 0.15 * (math.cos(t) * u + math.sin(t) * w)) for t in np.linspace(-2.2, 2.2, 40)]
+    ctr = p + u * (r + s - 0.02)
+    pts = [tuple(ctr + s * (math.cos(t) * u + math.sin(t) * w)) for t in np.linspace(-2.2, 2.2, 40)]
     c.path(pts, color=color, width=0.6, arrow="->")
     if label:
         c.label(tuple(p + u * (r + lr)), label, pos="center", size=size)

@@ -29,7 +29,7 @@ ALT = ("Two panels. (a) A grid of 30 rows of about 90 small cells, one row for e
        "marked 1 - a and 1 - b.")
 
 
-@figure("p4-cmc-opening", size=(FULL, 2.4), panels=2, ratios=(2.3, 1), share=False, aspect="auto", alt=ALT)
+@figure("p4-cmc-opening", size=(FULL, 2.4), panels=2, ratios=(2.3, 1), share=False, aspect="equal", alt=ALT)
 def opening(a, b):
     a.view(-1, 92, -31.5, 1.5)
     for i, w in enumerate(WS):
@@ -43,12 +43,12 @@ def opening(a, b):
     a.text((0, 0.4), "1 Dec", pos="above right", size="scriptsize")
     a.text((90, 0.4), "end of Feb", pos="above left", size="scriptsize")
     a.caption = r"wet days, one row for each winter"
-    b.view(-0.9, 2.9, -0.9, 0.9)
+    b.view(-0.8, 2.8, -1.0, 1.55)
     p, q = (0.0, 0.0), (2.0, 0.0)
-    node(b, p, r"\text{dry}", r=0.3, color="ink")
-    node(b, q, r"\text{wet}", r=0.3, color="series1")
-    bend(b, p, q, r=0.3, k=0.18, label="a", side=1)
-    bend(b, q, p, r=0.3, k=0.18, label="b", side=1)
-    loop(b, p, 180, r=0.3, label="1 - a", lr=0.62)
-    loop(b, q, 0, r=0.3, label="1 - b", lr=0.62)
+    node(b, p, r"\text{dry}", r=0.52, color="ink")
+    node(b, q, r"\text{wet}", r=0.52, color="series1")
+    bend(b, p, q, r=0.52, k=0.12, label="a", side=1, lgap=0.2)
+    bend(b, q, p, r=0.52, k=0.12, label="b", side=1, lgap=0.2)
+    loop(b, p, 90, r=0.52, label="1 - a", lr=0.75, s=0.17)
+    loop(b, q, 90, r=0.52, label="1 - b", lr=0.75, s=0.17)
     b.caption = r"$a = \frac{269}{2148}$, $b = \frac12$"

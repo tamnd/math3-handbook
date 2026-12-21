@@ -38,4 +38,4 @@ def reflected_walk(c):
     for p, x in PATHS.items():
         col, dash = style[p]
         c.curve([(float(n), float(x[n])) for n in range(STEPS + 1)], color=col, width=0.7, dash=dash)
-        c.label((float(STEPS), float(x[-1])), rf"p = {p}", pos="right", color=col, size="scriptsize")
+        c.label((float(STEPS), float(max(x[-1], 16))), rf"p = {p}", pos="right", color=col, size="scriptsize")

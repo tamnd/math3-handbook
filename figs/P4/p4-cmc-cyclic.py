@@ -41,7 +41,7 @@ ALT = ("Two panels. (a) Six circles in three pairs at the corners of a triangle,
        "approach the dashed level 5/7. A curve of running means approaches the lower level 5/21.")
 
 
-@figure("p4-cmc-cyclic", size=(FULL, 2.4), panels=2, ratios=(1, 1.4), share=False, aspect="auto", alt=ALT)
+@figure("p4-cmc-cyclic", size=(FULL, 2.4), panels=2, ratios=(1, 1.4), share=False, aspect="equal", alt=ALT)
 def cyclic(a, b):
     a.view(-2.2, 2.2, -1.9, 2.1)
     pos = {}
@@ -49,21 +49,24 @@ def cyclic(a, b):
         t = math.radians(ang)
         cx, cy = 1.35 * math.cos(t), 1.35 * math.sin(t)
         tx, ty = -math.sin(t), math.cos(t)
-        pos[2 * r] = (cx - 0.38 * tx, cy - 0.38 * ty)
-        pos[2 * r + 1] = (cx + 0.38 * tx, cy + 0.38 * ty)
+        sgn = 1 if r == 0 else -1
+        pos[2 * r] = (cx - sgn * 0.38 * tx, cy - sgn * 0.38 * ty)
+        pos[2 * r + 1] = (cx + sgn * 0.38 * tx, cy + sgn * 0.38 * ty)
         a.label((1.95 * math.cos(t), 1.95 * math.sin(t)), f"C_{r}", pos="center", size="footnotesize")
     for k, p in pos.items():
         node(a, p, f"{k}", r=0.2, color=("series1", "series2", "series3")[k // 2])
     for (i, j) in EDGES:
         bend(a, pos[i], pos[j], r=0.2, k=0.06)
     a.caption = r"the classes $C_0$, $C_1$, $C_2$"
-    b.axes(0, N, 0, 1, xlabel="n", ylabel="", xticks=[0, 12, 24, 36], yticks=[0, 0.5, 1], over=1, origin=(0, 0),
-           zero="")
-    b.path([(0, 5 / 7), (N, 5 / 7)], color="muted", width=0.5, dash="dashed")
-    b.path([(0, 5 / 21), (N, 5 / 21)], color="muted", width=0.5, dash="dotted")
+    sx, sy = 4 / N, 2.5
+    b.view(-0.5, 4.5, -0.4, 2.8)
+    b.axes(0, 4, 0, sy, xlabel="n", ylabel="", xticks=[0, 12 * sx, 24 * sx, 4], xticklabels=["0", "12", "24", "36"],
+           yticks=[0, sy / 2, sy], yticklabels=["0", "0.5", "1"], over=0.15, origin=(0, 0), zero="")
+    b.path([(0, sy * 5 / 7), (4, sy * 5 / 7)], color="muted", width=0.5, dash="dashed")
+    b.path([(0, sy * 5 / 21), (4, sy * 5 / 21)], color="muted", width=0.5, dash="dotted")
     for n in range(N + 1):
-        b.point((n, ROW[n]), color="series1", r=1.3)
-    b.curve([(n, float(MEAN[n])) for n in range(N + 1)], color="series2", width=0.8)
-    b.label((N, 5 / 7), r"3\pi(0)", pos="above left", size="footnotesize")
-    b.label((N, 5 / 21), r"\pi(0)", pos="above left", size="footnotesize")
+        b.point((n * sx, sy * ROW[n]), color="series1", r=1.3)
+    b.curve([(n * sx, sy * float(MEAN[n])) for n in range(N + 1)], color="series2", width=0.8)
+    b.label((4, sy * 5 / 7), r"3\pi(0)", pos="above left", size="footnotesize")
+    b.label((4, sy * 5 / 21), r"\pi(0)", pos="above left", size="footnotesize")
     b.caption = r"$P^n(0, 0)$ and its running mean"

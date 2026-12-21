@@ -35,7 +35,7 @@ NS = np.unique(np.round(np.logspace(1, 5, 400)).astype(int))
 @figure("p4-cmc-ergodic", size=(FULL, 2.3), aspect="auto", alt=ALT)
 def ergodic(c):
     c.axes(1, 5, 0, 44, xlabel="n", ylabel="", xticks=[1, 2, 3, 4, 5],
-           xticklabels=["10", "10^2", "10^3", "10^4", "10^5"], yticks=[0, 2, 10, 20, 30, 40], over=0.1, origin=(1, 0))
+           xticklabels=["10", "10^2", "10^3", "10^4", "10^5"], yticks=[0, 10, 20, 30, 40], over=0.1, origin=(1, 0))
     c.path([(1, 2), (5, 2)], color="muted", width=0.5, dash="dashed")
     cols = ["series1", "series2", "series3", "series4", "series5"]
     for a, col in zip(AVG, cols):

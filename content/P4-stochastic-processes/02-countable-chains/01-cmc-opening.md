@@ -43,7 +43,7 @@ func Simulate(rng *rand.Rand, step Step, x0, n int) []int {
 ```
 :::
 
-@fig:cmc-reflected-walk shows paths for three values of $p$. With $p = 0.6$ the drift is up, and the path leaves $0$ for good. With $p = 0.4$ the drift is down, and the path stays near $0$. With $p = \frac12$ the path comes back to $0$, but the visits grow rare. On a finite set each irreducible chain visits each state a positive fraction of the time. On $\mathbb{N}$ three cases appear, and the chapter proves that they are the only ones. For $p = 0.4$ the stationary law is $\pi(k) = \frac13 (\frac23)^k$, and the mean $1.980$ of the index of this chapter is close to its mean $2$.
+@fig:cmc-reflected-walk shows paths for three values of $p$. With $p = 0.6$ the drift is up, and the path leaves $0$ for good. With $p = 0.4$ the drift is down, and the path stays near $0$. With $p = \frac12$ the path comes back to $0$, but the visits grow rare. On a finite set each irreducible chain visits each state a positive fraction of the time. On $\mathbb{N}$ three cases appear, and the chapter proves that they are the only ones. For $p = 0.4$ the stationary law is $\pi(k) = \frac13 (\frac23)^k$, and a simulated path of $10^6$ steps has time average $1.980$, close to the mean $2$ of this law.
 
 ::: figure fig:cmc-reflected-walk {fig=p4-cmc-reflected-walk width=1.0}
 Paths of the reflected walk on $\mathbb{N}$ for $1000$ steps from $0$, with the probabilities $p = 0.6$, $0.5$ and $0.4$ of a step up, from numpy seed $7$. The path with $p = 0.6$ drifts up at the speed $2p - 1 = 0.2$. The path with $p = 0.4$ stays near $0$.

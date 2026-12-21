@@ -19,11 +19,11 @@ ALT = ("Five circles in a row labelled 0 to 4, then three dots. Between neighbou
 
 @figure("p4-cmc-birth-death", size=(FULL, 1.25), aspect="equal", alt=ALT)
 def birth_death(c):
-    c.view(-0.6, XS[-1] + 1.6, -0.75, 0.95)
+    c.view(-0.6, XS[-1] + 1.6, -0.5, 0.72)
     loops = 0
     for k, x in enumerate(XS):
         node(c, (x, 0), rf"{k}", r=0.22)
-        loop(c, (x, 0), 90, r=0.22, label=rf"r_{k}", lr=0.62)
+        loop(c, (x, 0), 90, r=0.22, label=rf"r_{k}", lr=0.5)
         loops += 1
         if k + 1 < STATES:
             bend(c, (x, 0), (XS[k + 1], 0), r=0.22, k=0.22, label=rf"p_{k}", side=1, lgap=0.15)
