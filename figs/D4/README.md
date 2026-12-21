@@ -65,16 +65,16 @@ Written by `mhb figs --index --volume D4`; do not edit. Each picture is drawn fr
 | <img src="d4-gnp-rado.svg" width="220" alt="d4-gnp-rado"><br>d4-gnp-rado | [d4-gnp-rado.py `rado`](d4-gnp-rado.py#L37) | fig:gnp-rado | [D4-probabilistic-method/04-random-graphs/07-gnp-beyond.md:40](../../content/D4-probabilistic-method/04-random-graphs/07-gnp-beyond.md#L40) |
 | <img src="d4-gnp-sparse.svg" width="220" alt="d4-gnp-sparse"><br>d4-gnp-sparse | [d4-gnp-sparse.py `sparse`](d4-gnp-sparse.py#L131) | fig:gnp-sparse | [D4-probabilistic-method/04-random-graphs/05-gnp-sparse.md:13](../../content/D4-probabilistic-method/04-random-graphs/05-gnp-sparse.md#L13) |
 | <img src="d4-gnp-thresholds.svg" width="220" alt="d4-gnp-thresholds"><br>d4-gnp-thresholds | [d4-gnp-thresholds.py `thresholds`](d4-gnp-thresholds.py#L82) | fig:gnp-thresholds | [D4-probabilistic-method/04-random-graphs/02-gnp-monotone.md:108](../../content/D4-probabilistic-method/04-random-graphs/02-gnp-monotone.md#L108) |
-| <img src="d4-jsn-bounds.svg" width="220" alt="d4-jsn-bounds"><br>d4-jsn-bounds | [d4-jsn-bounds.py `bounds_fig`](d4-jsn-bounds.py#L64) |  |  |
-| <img src="d4-jsn-chromatic.svg" width="220" alt="d4-jsn-chromatic"><br>d4-jsn-chromatic | [d4-jsn-chromatic.py `chromatic`](d4-jsn-chromatic.py#L91) |  |  |
-| <img src="d4-jsn-clique.svg" width="220" alt="d4-jsn-clique"><br>d4-jsn-clique | [d4-jsn-clique.py `clique`](d4-jsn-clique.py#L97) |  |  |
-| <img src="d4-jsn-coloring.svg" width="220" alt="d4-jsn-coloring"><br>d4-jsn-coloring | [d4-jsn-coloring.py `coloring`](d4-jsn-coloring.py#L90) |  |  |
-| <img src="d4-jsn-extended.svg" width="220" alt="d4-jsn-extended"><br>d4-jsn-extended | [d4-jsn-extended.py `extended`](d4-jsn-extended.py#L70) |  |  |
-| <img src="d4-jsn-opening.svg" width="220" alt="d4-jsn-opening"><br>d4-jsn-opening | [d4-jsn-opening.py `opening`](d4-jsn-opening.py#L56) |  |  |
-| <img src="d4-jsn-pairs.svg" width="220" alt="d4-jsn-pairs"><br>d4-jsn-pairs | [d4-jsn-pairs.py `pairs`](d4-jsn-pairs.py#L55) |  |  |
-| <img src="d4-jsn-poisson.svg" width="220" alt="d4-jsn-poisson"><br>d4-jsn-poisson | [d4-jsn-poisson.py `poisson`](d4-jsn-poisson.py#L53) |  |  |
-| <img src="d4-jsn-progressions.svg" width="220" alt="d4-jsn-progressions"><br>d4-jsn-progressions | [d4-jsn-progressions.py `progressions`](d4-jsn-progressions.py#L91) |  |  |
-| <img src="d4-jsn-tail.svg" width="220" alt="d4-jsn-tail"><br>d4-jsn-tail | [d4-jsn-tail.py `tail`](d4-jsn-tail.py#L59) |  |  |
+| <img src="d4-jsn-bounds.svg" width="220" alt="d4-jsn-bounds"><br>d4-jsn-bounds | [d4-jsn-bounds.py `bounds_fig`](d4-jsn-bounds.py#L64) | fig:jsn-bounds | [D4-probabilistic-method/09-janson/02-jsn-janson.md:80](../../content/D4-probabilistic-method/09-janson/02-jsn-janson.md#L80) |
+| <img src="d4-jsn-chromatic.svg" width="220" alt="d4-jsn-chromatic"><br>d4-jsn-chromatic | [d4-jsn-chromatic.py `chromatic`](d4-jsn-chromatic.py#L91) | fig:jsn-chromatic | [D4-probabilistic-method/09-janson/05-jsn-chromatic.md:62](../../content/D4-probabilistic-method/09-janson/05-jsn-chromatic.md#L62) |
+| <img src="d4-jsn-clique.svg" width="220" alt="d4-jsn-clique"><br>d4-jsn-clique | [d4-jsn-clique.py `clique`](d4-jsn-clique.py#L97) | fig:jsn-clique | [D4-probabilistic-method/09-janson/04-jsn-clique.md:11](../../content/D4-probabilistic-method/09-janson/04-jsn-clique.md#L11) |
+| <img src="d4-jsn-coloring.svg" width="220" alt="d4-jsn-coloring"><br>d4-jsn-coloring | [d4-jsn-coloring.py `coloring`](d4-jsn-coloring.py#L90) | fig:jsn-coloring | [D4-probabilistic-method/09-janson/05-jsn-chromatic.md:56](../../content/D4-probabilistic-method/09-janson/05-jsn-chromatic.md#L56) |
+| <img src="d4-jsn-extended.svg" width="220" alt="d4-jsn-extended"><br>d4-jsn-extended | [d4-jsn-extended.py `extended`](d4-jsn-extended.py#L70) | fig:jsn-extended | [D4-probabilistic-method/09-janson/02-jsn-janson.md:109](../../content/D4-probabilistic-method/09-janson/02-jsn-janson.md#L109) |
+| <img src="d4-jsn-opening.svg" width="220" alt="d4-jsn-opening"><br>d4-jsn-opening | [d4-jsn-opening.py `opening`](d4-jsn-opening.py#L56) | fig:jsn-opening | [D4-probabilistic-method/09-janson/index.md:7](../../content/D4-probabilistic-method/09-janson/index.md#L7) |
+| <img src="d4-jsn-pairs.svg" width="220" alt="d4-jsn-pairs"><br>d4-jsn-pairs | [d4-jsn-pairs.py `pairs`](d4-jsn-pairs.py#L55) | fig:jsn-pairs | [D4-probabilistic-method/09-janson/01-jsn-opening.md:28](../../content/D4-probabilistic-method/09-janson/01-jsn-opening.md#L28) |
+| <img src="d4-jsn-poisson.svg" width="220" alt="d4-jsn-poisson"><br>d4-jsn-poisson | [d4-jsn-poisson.py `poisson`](d4-jsn-poisson.py#L53) | fig:jsn-poisson | [D4-probabilistic-method/09-janson/03-jsn-poisson.md:50](../../content/D4-probabilistic-method/09-janson/03-jsn-poisson.md#L50) |
+| <img src="d4-jsn-progressions.svg" width="220" alt="d4-jsn-progressions"><br>d4-jsn-progressions | [d4-jsn-progressions.py `progressions`](d4-jsn-progressions.py#L91) | fig:jsn-progressions | [D4-probabilistic-method/09-janson/06-jsn-arithmetic.md:36](../../content/D4-probabilistic-method/09-janson/06-jsn-arithmetic.md#L36) |
+| <img src="d4-jsn-tail.svg" width="220" alt="d4-jsn-tail"><br>d4-jsn-tail | [d4-jsn-tail.py `tail`](d4-jsn-tail.py#L59) | fig:jsn-tail | [D4-probabilistic-method/09-janson/04-jsn-clique.md:44](../../content/D4-probabilistic-method/09-janson/04-jsn-clique.md#L44) |
 | <img src="d4-lll-dependency.svg" width="220" alt="d4-lll-dependency"><br>d4-lll-dependency | [d4-lll-dependency.py `dependency`](d4-lll-dependency.py#L46) | fig:lll-dependency | [D4-probabilistic-method/05-local-lemma/01-lll-opening.md:33](../../content/D4-probabilistic-method/05-local-lemma/01-lll-opening.md#L33) |
 | <img src="d4-lll-ksat.svg" width="220" alt="d4-lll-ksat"><br>d4-lll-ksat | [d4-lll-ksat.py `ksat`](d4-lll-ksat.py#L48) | fig:lll-ksat | [D4-probabilistic-method/05-local-lemma/03-lll-property-b.md:61](../../content/D4-probabilistic-method/05-local-lemma/03-lll-property-b.md#L61) |
 | <img src="d4-lll-list.svg" width="220" alt="d4-lll-list"><br>d4-lll-list | [d4-lll-list.py `lists`](d4-lll-list.py#L58) | fig:lll-list | [D4-probabilistic-method/05-local-lemma/05-lll-colorings.md:29](../../content/D4-probabilistic-method/05-local-lemma/05-lll-colorings.md#L29) |
@@ -98,13 +98,4 @@ Written by `mhb figs --index --volume D4`; do not edit. Each picture is drawn fr
 
 ## Figures no text uses
 
-- d4-jsn-bounds
-- d4-jsn-chromatic
-- d4-jsn-clique
-- d4-jsn-coloring
-- d4-jsn-extended
-- d4-jsn-opening
-- d4-jsn-pairs
-- d4-jsn-poisson
-- d4-jsn-progressions
-- d4-jsn-tail
+None.

@@ -45,7 +45,7 @@ This is $0$ if $v_{K_j} = 0$ or $K_j = H_j$. Otherwise $e_{K_j} / v_{K_j} < e / 
 Fix a graph $F$, and let $b_F$ be the number of $r$-sets of copies of $H$ with union $F$. There are at most $n^{v_F}$ copies of $F$ in $K_n$. So the $r$-sets with a union isomorphic to $F$ add at most $b_F \, n^{v_F} p^{e_F} = b_F \, c^{e_F} n^{\varphi(F)}$ to $S''_r$, and this tends to $0$. A union of $r$ copies has at most $rv$ vertices, so finitely many graphs $F$ occur, and $S''_r \to 0$.
 :::
 
-The proof does not use that $H$ is connected. This proves the statement of @rem:gnp-poisson-copies. For $K_4$, which is strictly balanced by @ex:gnp-balanced-families, $p = c \, n^{-2/3}$ gives the Poisson law with mean $c^6/24$. That is the limit behind the dashed curve of @fig:smm-k4. For triangles, $p = c/n$ gives the mean $c^3/6$, as in @prop:gnp-cycles-poisson.
+The proof does not use that $H$ is connected. This proves the statement of @rem:gnp-poisson-copies. For $K_4$, which is strictly balanced by @ex:gnp-balanced-families, $p = c \, n^{-2/3}$ gives the Poisson law with mean $c^6/24$. That is the limit behind the dashed curve of @fig:smm-k4. For triangles, $p = c/n$ gives the mean $c^3/6$, as in @prop:gnp-cycles-poisson. @fig:jsn-poisson compares a sampled law with its Poisson limit.
 
 ::: figure fig:jsn-poisson {fig=d4-jsn-poisson width=1}
 The number of triangles in $1000$ samples of $G(200, 3/200)$ (seed 7), as bars, and the Poisson law with mean $\mu = \binom{200}{3} p^3 = 4.4327$, as dots. The limit of $\mu$ is $c^3/6 = 4.5$. The sample mean is $4.515$, both laws peak at $4$, and the total variation distance (@def:total-variation) is $0.040$. A fraction $0.012$ of the samples has no triangle, against $e^{-\mu} = 0.0119$.

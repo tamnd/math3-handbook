@@ -6,7 +6,7 @@ Chapter 3 found the two values of the clique number $\omega(G(n, 1/2))$. Its bou
 
 ## Two values recalled
 
-As in Chapter 3, let $f(k) = \binom{n}{k} 2^{-\binom{k}{2}}$ be the mean number of cliques of size $k$ in $G(n, 1/2)$, and let $k_0$ be the largest $k$ with $f(k) \ge 1$. By @thm:smm-clique-two-point, the clique number lies in $\{k, k + 1\}$ for a $k \in \{k_0 - 1, k_0\}$ whp. By @prop:smm-clique-k0, $k_0 = 2 \log_2 n - O(\log_2 \log_2 n)$.
+As in Chapter 3, let $f(k) = \binom{n}{k} 2^{-\binom{k}{2}}$ be the mean number of cliques of size $k$ in $G(n, 1/2)$, and let $k_0$ be the largest $k$ with $f(k) \ge 1$. By @thm:smm-clique-two-point, the clique number lies in $\{k, k + 1\}$ for a $k \in \{k_0 - 1, k_0\}$ whp. By @prop:smm-clique-k0, $k_0 = 2 \log_2 n - O(\log_2 \log_2 n)$. @fig:jsn-clique shows the clique numbers of sampled graphs.
 
 ::: figure fig:jsn-clique {fig=d4-jsn-clique width=1}
 The clique numbers of sampled graphs $G(n, 1/2)$ (seed 11), with the bar at $k_0$ in blue. (a) $n = 50$, $1000$ graphs: $2$, $526$, $443$ and $29$ have $\omega = 6, 7, 8, 9$, and $k_0 = 8$. (b) $n = 100$, $400$ graphs: $4$, $310$ and $86$ have $\omega = 8, 9, 10$, and $k_0 = 9$. (c) $n = 200$, $100$ graphs: $2$, $94$ and $4$ have $\omega = 10, 11, 12$, and $k_0 = 11$.

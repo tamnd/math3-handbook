@@ -100,10 +100,10 @@ The two forms together give, for $\mu > 0$,
 $$ \mathbb{P}\Big( \bigcap_{i=1}^{m} A_i^c \Big) \le \exp\Big( -\frac12 \min\Big( \mu, \frac{\mu^2}{\Delta} \Big) \Big) , $$ {#eq:jsn-combined}
 where $\mu^2/\Delta$ is read as $+\infty$ for $\Delta = 0$. Indeed, for $\Delta < \mu$ the exponent of @eq:jsn-janson is at most $-\mu/2$.
 
-::: example ex:jsn-k4 (No copy of K_4 in G(100, p))
+::: example ex:jsn-k4 (No copy of $K_4$ in $G(100, p)$)
 Let $B_S$ be the six pairs of a $4$-set $S$ of vertices. Two $4$-sets are dependent when they share $2$ or $3$ vertices, and then their union holds $11$ or $9$ edges. So
 $$ \mu = \binom{n}{4} p^6 , \qquad \Delta = \binom{n}{4} \Big( 6 \binom{n - 4}{2} p^{11} + 4 (n - 4) p^9 \Big) . $$
-For $n = 100$ and $p = 0.1$ we get $\mu = 3.92$ and $\Delta = 2.58$, and Janson's bound is $e^{-2.63}$. At $p = 0.1114$ the two sums are equal. For larger $p$ the bound $e^{-\mu + \Delta/2}$ turns up, and it passes $1$ at $p = 0.132$. At $p = 0.3$ we have $\mu = 2859$, and the extended form gives $e^{-18.6}$.
+For $n = 100$ and $p = 0.1$ we get $\mu = 3.92$ and $\Delta = 2.58$, and Janson's bound is $e^{-2.63}$. At $p = 0.1114$ the two sums are equal. For larger $p$ the bound $e^{-\mu + \Delta/2}$ turns up, and it passes $1$ at $p = 0.132$. At $p = 0.3$ we have $\mu = 2859$, and the extended form gives $e^{-18.6}$. @fig:jsn-extended shows the three bounds against $p$.
 :::
 
 ::: figure fig:jsn-extended {fig=d4-jsn-extended width=1}

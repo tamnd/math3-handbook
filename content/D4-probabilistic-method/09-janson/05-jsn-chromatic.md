@@ -51,13 +51,13 @@ for count(left) > 0 {
 }
 ```
 
-Here `h` is the complement of the graph, and `left` holds the vertices of $U$ as bits. The coloring is proper, since each class is independent. The first class has the size $\alpha(G)$, so the number of colors is at least $n / \alpha(G)$. The test checks both facts, and it checks that the class sizes do not increase. Each step solves a hard problem, so the program is slow for large $n$. Grimmett and McDiarmid [@grimmettmcdiarmid1975] showed that the greedy coloring, which gives each vertex in turn the least color not used by its neighbors, uses about $n / \log_2 n$ colors whp.
+Here `h` is the complement of the graph, and `left` holds the vertices of $U$ as bits. The coloring is proper, since each class is independent. The first class has the size $\alpha(G)$, so the number of colors is at least $n / \alpha(G)$. The test checks both facts, and it checks that the class sizes do not increase. Each step solves a hard problem, so the program is slow for large $n$. Grimmett and McDiarmid [@grimmettmcdiarmid1975] showed that the greedy coloring, which gives each vertex in turn the least color not used by its neighbors, uses about $n / \log_2 n$ colors whp. @fig:jsn-coloring shows the classes that the program finds for one sample.
 
 ::: figure fig:jsn-coloring {fig=d4-jsn-coloring width=1}
 The sizes of the $28$ color classes that @alg:jsn-greedy-coloring finds for one sample of $G(200, 1/2)$ (seed 3), in order: $11, 11, 11, 10, 10, 10$, then seven classes of size $9$, and on down to $3, 2, 1, 1$. The dots give $k_0(m)$ for the number $m$ of vertices left before each step, and each dot is within $1$ of its bar. The first $16$ classes cover $150$ vertices. Since $\alpha = 11$, at least $\lceil 200/11 \rceil = 19$ colors are necessary.
 :::
 
-The class sizes follow $k_0$ of the vertices left, as in the proof. The last $12$ classes color the last $50$ vertices, and they are small, since few vertices are left. The proof gives the few vertices left a color each, and the cost $m = n / \log_2^2 n$ is small only for large $n$.
+The class sizes follow $k_0$ of the vertices left, as in the proof. The last $12$ classes color the last $50$ vertices, and they are small, since few vertices are left. The proof gives the few vertices left a color each, and the cost $m = n / \log_2^2 n$ is small only for large $n$. @fig:jsn-chromatic compares the number of colors with the bounds for $n \le 200$.
 
 ::: figure fig:jsn-chromatic {fig=d4-jsn-chromatic width=1}
 Bounds on $\chi(G(n, 1/2))$ for $n = 25, 50, \dots, 200$, where each graph is the subgraph of the sample of @fig:jsn-coloring (seed 3) on its first $n$ vertices. The filled dots are the numbers of colors of @alg:jsn-greedy-coloring, from $8$ to $28$. The open dots are the lower bounds $\lceil n/\alpha \rceil$, from $4$ to $19$. The blue curve $n/(2 \log_2 n)$ ends at $13.08$, below all dots, and the dashed curve $n/\log_2 n$ ends at $26.16$.
