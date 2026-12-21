@@ -21,7 +21,7 @@ where = {Fr(1, 3): "right", Fr(1, 2): "above right", Fr(2, 3): "above"}
 
 @figure("s19-dha-rational", size=(3.4, 2.5), aspect="equal", alt="The upper half of the unit circle and three lines from the point A = (-1, 0) with the slopes 1/3, 1/2 and 2/3. They meet the circle again at the points (4/5, 3/5), (3/5, 4/5) and (5/13, 12/13), whose coordinates are fractions.")
 def rational(c):
-    c.axes(-1.25, 1.4, -0.25, 1.25, xticks=[1], yticks=[1])
+    c.axes(-1.25, 1.4, -0.25, 1.25, xticks=[1], yticks=[1], halo=True)
     c.arc((0, 0), 1, 0, 180, color="muted")
     for t, (x, y) in pts.items():
         c.segment(A, (float(x), float(y)), color="accent")

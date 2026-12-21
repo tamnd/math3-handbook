@@ -8,7 +8,7 @@ is a map of the disc with antipodal boundary points glued, which is RP^2. The su
 quadrilaterals over w = rho e^{i phi}, rho in [0, 1], phi in [0, 2 pi], from two directions: (a) from below along the
 x^3-axis, its axis of threefold symmetry, and (b) from the side.
 
-The function d vanishes at the three points w with w^3 = (3 - sqrt 5)/2, of modulus about 0.85, where g is
+The function d vanishes at the three points w with w^3 = (3 - sqrt 5)/2, of modulus about 0.73, where g is
 infinite and X tends to 0: there the three sheets pass through the triple point 0.
 
 The program checks that X tends to 0 at these three points, that no grid point is one of them, that X(w) = X(-w) on the circle, that X(e^{2 pi i/3} w) is
@@ -38,7 +38,7 @@ def X(w):
     return np.array([g1, g2, g3]) / g
 
 
-NR, NP = 28, 144
+NR, NP = 16, 84
 RHO = np.linspace(0, 1, NR + 1)
 PHI = np.linspace(0, 2 * math.pi, NP + 1)
 GRID_W = np.array([[r * cmath.exp(1j * p) for p in PHI] for r in RHO])

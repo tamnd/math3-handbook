@@ -1,0 +1,12 @@
+key: achlioptas2003
+type: article
+authors: [Dimitris Achlioptas]
+title: "Database-friendly random projections: Johnson-Lindenstrauss with binary coins"
+journal: Journal of Computer and System Sciences
+volume: 66
+number: 4
+year: 2003
+pages: 671-687
+doi: 10.1016/S0022-0000(03)00025-4
+open: false
+note: Proves that a matrix of random signs, or of entries that are 0 with probability 2/3, gives the same bound as a Gaussian matrix in the lemma of Johnson and Lindenstrauss.

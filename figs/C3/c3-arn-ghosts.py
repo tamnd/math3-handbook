@@ -41,4 +41,4 @@ def ghosts(c):
                 c.point((k, t), r=0.9, color="accent")
     for lam, cnt in zip(LAM[-4:], AT80):
         c.label((81, lam), rf"\times {cnt}", pos="right", size="footnotesize", gap=4)
-    c.label((30, 61), "k = n", pos="right", size="footnotesize", color="muted", gap=3)
+    c.label((30, 62.5), "k = n", pos="right", size="footnotesize", color="muted", gap=3)

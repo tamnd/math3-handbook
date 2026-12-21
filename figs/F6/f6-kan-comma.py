@@ -143,7 +143,7 @@ def comma_fig(a, b):
         d.obj(str(k), (2.0, 0.6 * k), str(k))
     for k in (0, 1):
         a.segment((2.0, 0.6 * k + 0.18), (2.0, 0.6 * k + 0.42), color="ink")
-    d.arr("x", "0", color="accent", dash="dashed")
+    d.arr("x", "0", bend=-0.1, color="accent", dash="dashed")
     d.arr("y", "1", color="accent", dash="dashed")
     d.arr("z", "2", color="accent", dash="dashed")
     a.caption = r"$K \colon \mathcal{C} \to \mathcal{D}$"

@@ -1,0 +1,12 @@
+key: scholkopf1998
+type: article
+authors: [Bernhard Schölkopf, Alexander Smola, Klaus-Robert Müller]
+title: Nonlinear component analysis as a kernel eigenvalue problem
+journal: Neural Computation
+volume: 10
+number: 5
+year: 1998
+pages: 1299-1319
+doi: 10.1162/089976698300017467
+open: false
+note: Kernel principal component analysis. The principal components in the feature space of a kernel come from the eigenvectors of the centred Gram matrix of the data.

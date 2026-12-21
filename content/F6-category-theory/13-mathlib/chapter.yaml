@@ -1,0 +1,5 @@
+title: Category theory in Mathlib
+budget: 26
+concepts: [bundled-category]
+figures: [f6-ctml-map, f6-ctml-universes, f6-ctml-notation, f6-ctml-bundled, f6-ctml-reassoc, f6-ctml-limits, f6-ctml-folders, f6-ctml-project]
+sources: [mathlib2020, mathlib2026]

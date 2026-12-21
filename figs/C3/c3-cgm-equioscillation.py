@@ -48,5 +48,5 @@ def equioscillation(c):
         c.point((x, p(x)), r=1.5, color="ink", hollow=True)
     c.label((B, M), "M", pos="right", size="footnotesize")
     c.label((B, -M), "-M", pos="right", size="footnotesize")
-    c.label((8.8, q(8.8)), "q", pos="below left", size="footnotesize", color="muted")
+    c.label((9.3, q(9.3)), "q", pos="left", size="footnotesize", color="muted")
     c.label((5.6, p(5.6)), "p", pos="above left", size="footnotesize", color="accent")

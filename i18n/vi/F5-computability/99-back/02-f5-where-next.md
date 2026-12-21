@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/F5-computability/99-back/02-f5-where-next.md
-source_hash: "760f67ca"
+source_hash: "685b020f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,20 +10,20 @@ Giờ bạn có thể viết chương trình cho máy thanh ghi, máy Turing và
 
 ## D14 Độ phức tạp tính toán
 
-Chương 14 đã đếm các bước của một phép tính và đọc định lý Cook-Levin như một dạng bị chặn của định lý Church. D14 hỏi những bài toán nào giải được với thời gian hay bộ nhớ bị chặn. Nó dựng phân cấp các lớp thời gian bằng phương pháp đường chéo của Chương 6, và nghiên cứu bộ nhớ, phân cấp đa thức và các lớp ngẫu nhiên. Nó kết thúc với định lý PCP, định lý nói vì sao các đáp án xấp xỉ thường khó tìm như các đáp án chính xác. Nó cần D4 và D12 cùng với cuốn sách này.
+Chương 14 đã đếm các bước của một phép tính và đọc định lý Cook-Levin như một dạng bị chặn của định lý Church. D14 hỏi những bài toán nào giải được với thời gian hay bộ nhớ bị chặn. Nó chứng minh định lý phân cấp thời gian bằng phép chéo hóa và đồng hồ của Chương 14, và nghiên cứu bộ nhớ, phân cấp đa thức và các lớp ngẫu nhiên. Nó dẫn tới định lý PCP, định lý nói vì sao các đáp án xấp xỉ thường khó tìm như các đáp án chính xác. Nó cần D4 và D12 cùng với cuốn sách này.
 
 ## F13 Lý thuyết chứng minh
 
-Chương 9 đã chứng minh rằng số học Peano không thể chứng minh tính phi mâu thuẫn của chính nó, và Chương 10 đã chỉ ra rằng PA chứng minh được nhiều phát biểu về các hàm toàn phần hơn số học Robinson. F13 đo sức mạnh của một lý thuyết bằng các số thứ tự mà nó chứng minh được là được sắp tốt và bằng các hàm mà nó chứng minh được là toàn phần. Nó chứng minh định lý Gentzen về tính phi mâu thuẫn của PA. Nó cũng cần F3 và F7.
+Chương 9 đã chứng minh rằng số học Peano không thể chứng minh tính phi mâu thuẫn của chính nó. Chương 10 đã chỉ ra rằng PA chứng minh được một câu $\Pi_1$ đúng mà số học Robinson không chứng minh được, và chứng minh được tính toàn phần của hàm Ackermann, một câu $\Pi_2$. F13 đo sức mạnh của một lý thuyết bằng các số thứ tự mà nó chứng minh được là được sắp tốt và bằng các hàm mà nó chứng minh được là toàn phần. Nó chứng minh định lý Gentzen về tính phi mâu thuẫn của PA. Nó cũng cần F3 và F7.
 
 ## F21 Tính ngẫu nhiên thuật toán
 
-Chương 12 đã định nghĩa độ phức tạp Kolmogorov và số $\Omega$ của Chaitin, và phát biểu rằng $\Omega$ là ngẫu nhiên. F21 định nghĩa các dãy vô hạn ngẫu nhiên theo ba cách, bằng nén, bằng phép kiểm định và bằng cá cược, chứng minh rằng ba cách đó trùng nhau, và liên hệ tính ngẫu nhiên với các bậc của Chương 11. Nó cũng cần P3 Lý thuyết xác suất.
+Chương 12 đã định nghĩa độ phức tạp Kolmogorov và số $\Omega$ của Chaitin, và phát biểu rằng $n$ bit đầu tiên của $\Omega$ có độ phức tạp không tiền tố ít nhất là $n - c$. F21 định nghĩa các dãy vô hạn ngẫu nhiên theo ba cách, bằng nén, bằng phép kiểm định và bằng cá cược, chứng minh rằng ba cách đó trùng nhau, và liên hệ tính ngẫu nhiên với các bậc của Chương 11. Nó cũng cần P3 Lý thuyết xác suất.
 
 ## F15 Lịch sử toán học hiện đại
 
-Các ghi chú của cuốn sách này theo dõi bài toán quyết định từ Hilbert tới Turing, và bài toán thứ mười của Hilbert từ năm 1900 tới năm 1970. F15 dạy các phương pháp nghiên cứu lịch sử toán học. Trường hợp mà nó nghiên cứu là cách các cấu trúc, các phạm trù và máy tính đi vào trung tâm của toán học trong thế kỷ hai mươi, và câu chuyện về tính toán được là một trong các mạch của nó. Nó cũng cần F6 và F12.
+Các ghi chú của cuốn sách này theo dõi bài toán quyết định từ Hilbert tới Turing, và bài toán thứ mười của Hilbert từ năm 1900 tới năm 1970. F15 dạy các phương pháp nghiên cứu lịch sử toán học. Trường hợp mà nó nghiên cứu là cách các cấu trúc, các phạm trù và máy tính đi vào trung tâm của toán học trong thế kỷ hai mươi, và câu chuyện về tính toán được là một trong các mạch của nó. Nó cũng cần F3, F6 và F12.
 
 ## Sách khác
 
-Các ghi chú ở cuối mỗi chương nêu tên các sách và bài báo đi xa hơn về chủ đề của chương. Sách của Cutland là một cái nhìn thứ hai nhẹ nhàng về các Chương 1 đến 8. Các sách của Rogers, Soare và Odifreddi đi sâu hơn vào các bậc và phân cấp số học. Sách của Li và Vitányi là tài liệu tham khảo về độ phức tạp Kolmogorov, và sách của Matiyasevich kể toàn bộ câu chuyện về bài toán thứ mười của Hilbert.
+Các ghi chú ở cuối mỗi chương nêu tên các sách và bài báo đi xa hơn về chủ đề của chương. Sách của Cutland là một cái nhìn thứ hai nhẹ nhàng về các Chương 1 đến 8. Các sách của Rogers, Soare và Odifreddi đi sâu hơn vào các bậc và phân cấp số học. Sách của Li và Vitányi là tài liệu tham khảo về độ phức tạp Kolmogorov, và chính cuốn sách của Matiyasevich trình bày bài toán thứ mười của Hilbert với nhiều cải tiến.

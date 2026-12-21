@@ -64,6 +64,6 @@ def hager_fig(c):
     c.label((0, -1), "-1", pos="below left", size="footnotesize", gap=2.6, halo=True)
     c.arrow((0.5, 0.5), (0.95, 0.05), color="accent", width=0.8)
     c.point((0.5, 0.5), r=2.4, color="accent", hollow=True)
-    c.label((0.5, 0.5), r"f = \tfrac52", pos="above right", size="footnotesize", gap=3)
+    c.label((0.5, 0.5), r"f = \tfrac52", pos="above right", size="footnotesize", gap=9)
     c.point((1, 0), r=2.0, color="accent")
     c.label((1, 0), "f = 4", pos="above right", size="footnotesize", gap=3)

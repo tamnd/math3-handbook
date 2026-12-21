@@ -21,7 +21,7 @@ import math
 
 import numpy as np
 
-from mhb.figlib import figure, tint
+from mhb.figlib import FILL, figure, tint
 from mhb.figlib.geom import A
 
 TOL = 1e-9
@@ -58,8 +58,8 @@ def centres(a, b, c):
 def opening(c):
     Aa, B, C, O, G, H = centres(6, -2, 3)
     check(np.allclose(O, (0.5, 2.5)) and np.allclose(H, (0, 1)) and np.allclose(G, (1 / 3, 2)), "numbers")
-    c.axes(-3, 4, -1, 7, xticks=range(-3, 4), yticks=range(-1, 7), grid=True)
-    c.polygon([Aa, B, C], fill=tint("series1", 0.85))
+    c.axes(-3, 4, -1, 7, xticks=range(-3, 4), yticks=range(-1, 7), grid=True, halo=True)   # AB runs through 5
+    c.polygon([Aa, B, C], fill=tint("series1", 0.85), layer=FILL)   # under the axes and the grid
     d = (O - H) / dist(O, H)
     c.segment(H - 1.6 * d, O + 2.2 * d, color="series2", dash="dashed")
     c.point(Aa, "A", pos="right")
@@ -202,7 +202,7 @@ def varignon(a, b):
 def centres_panel(c, a, b, cc, xr, yr, full=True):
     Aa, B, C, O, G, H = centres(a, b, cc)
     c.axes(xr[0], xr[1], yr[0], yr[1], xticks=(), yticks=(), zero="")
-    c.polygon([Aa, B, C], fill=tint("series1", 0.85))
+    c.polygon([Aa, B, C], fill=tint("series1", 0.85), layer=FILL)   # under the axes
     d = (O - H) / dist(O, H)
     c.segment(H - 0.9 * d, O + 1.2 * d, color="series2", dash="dashed")
     c.point(Aa, "A(0, a)" if full else "A", pos="right" if full else "above right")

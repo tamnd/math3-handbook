@@ -59,4 +59,4 @@ def lcurve(c):
                 gap=3)
     c.point(at(BI), r=2.0, color="muted", hollow=True)
     c.point(at(CI), r=1.8, color="accent")
-    c.label(at(CI), r"\text{corner}", pos="below left", size="footnotesize", color="accent", gap=3)
+    c.label(at(CI), r"\text{corner}", pos="below", size="footnotesize", color="accent", gap=3)

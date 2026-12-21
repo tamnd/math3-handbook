@@ -17,7 +17,7 @@ assert abs(th - 126.8698976) < 1e-6
 
 @figure("s19-uci-point", size=(3.0, 2.8), alt="Axes with the point Q at (-3, 4) and the segment OQ of length 5. A small unit circle at O meets the segment at P, with the coordinates (-3/5, 4/5). Dotted lines from Q and from P drop to the x-axis and make two similar right triangles.")
 def point(a):
-    a.axes(-4, 2, -1, 5, xticks=[-3, -2, -1, 1], yticks=[1, 2, 3, 4])
+    a.axes(-4, 2, -1, 5, xticks=[-3, -2, -1, 1], yticks=[1, 2, 3, 4], halo=True)
     a.circle((0, 0), 1, color="muted")
     a.segment((0, 0), Q, color="accent", width=1.2)
     a.segment(Q, (Q[0], 0), color="muted", dash="dotted")

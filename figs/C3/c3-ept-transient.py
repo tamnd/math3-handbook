@@ -54,4 +54,4 @@ def transient(a, b):
            origin=(0, 0), zero="0", grid=True, over=1)
     b.polyline([(t, v) for t, v in zip(TS, NE)], color="accent", width=1.0)
     b.segment((0, 1), (4, 1 + 4 * OMEGA), color="ink", width=0.7)
-    b.label((4, 1 + 4 * OMEGA), r"\text{slope } \omega(B)", pos="right", size="scriptsize")
+    b.label((2.0, 3), r"\text{slope } \omega(B)", pos="right", size="scriptsize")

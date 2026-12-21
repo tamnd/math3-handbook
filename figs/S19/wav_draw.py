@@ -19,6 +19,7 @@ def pi_axes(a, lo, hi, y0, y1, step=Fraction(1, 2), yticks=(-1, 1), label_every=
     """Axes from lo*pi to hi*pi (lo, hi fractions) with ticks at the multiples of step*pi.
 
     Only the ticks in show (fractions of pi) get a label, if show is given; pad widens the x-range at both ends.
+    The numbers and the letters are on white boxes, as the curves run through them.
     """
     ks = []
     k = Fraction(lo)
@@ -29,4 +30,4 @@ def pi_axes(a, lo, hi, y0, y1, step=Fraction(1, 2), yticks=(-1, 1), label_every=
     labels = [pi_label(k) if (i % label_every == 0 and k != 0 and (show is None or k in show)) else ""
               for i, k in enumerate(ks)]
     a.axes(float(lo) * math.pi - pad, float(hi) * math.pi + pad, y0, y1, xticks=xt, yticks=yticks, xticklabels=labels,
-           zero="0", xlabel=xlabel, ylabel=ylabel)
+           zero="0", xlabel=xlabel, ylabel=ylabel, halo=True)   # the curves run through the numbers

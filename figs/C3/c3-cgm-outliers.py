@@ -54,8 +54,8 @@ def outliers(c):
         c.polyline([(k, math.log10(v)) for k, v in enumerate(h) if v > 1e-10 and k <= 40], color=col, width=1.0,
                    dash=dash)
     c.label((12, math.log10(RUNS["clusters"][12])), "clusters", pos="left", size="footnotesize", color="accent",
-            math=False)
+            gap=4, math=False)
     c.label((20, math.log10(RUNS["small"][20])), "small outlier", pos="above right", size="footnotesize",
             color="muted", math=False)
-    c.label((30, math.log10(RUNS["interval"][30])), "interval, large outlier", pos="below left",
-            size="footnotesize", math=False)
+    y = (math.log10(RUNS["interval"][31]) + math.log10(RUNS["interval"][32])) / 2
+    c.label((31.5, y), "interval, large outlier", pos="below left", size="footnotesize", gap=1, math=False)

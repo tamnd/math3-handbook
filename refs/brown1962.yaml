@@ -1,0 +1,12 @@
+key: brown1962
+type: article
+authors: [Edgar H. Brown]
+title: Cohomology theories
+journal: Annals of Mathematics
+volume: 75
+number: 3
+year: 1962
+pages: 467-484
+doi: 10.2307/1970209
+open: false
+note: Proves that a contravariant functor on connected CW complexes with the wedge and Mayer-Vietoris conditions is represented by a space.

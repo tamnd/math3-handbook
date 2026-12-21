@@ -50,10 +50,10 @@ def show(p):
 def level(c):
     """The level set f = c as a list of closed curves of display points, from cos u = c/(a + b cos v)."""
     if abs(c) < A - B:
-        vs = np.linspace(0, 2 * math.pi, 241)
+        vs = np.linspace(0, 2 * math.pi, 121)
     else:
         w = math.acos((abs(c) - A) / B)
-        vs = np.linspace(-w, w, 241)
+        vs = np.linspace(-w, w, 121)
     us = [math.acos(max(-1.0, min(1.0, c / (A + B * math.cos(v))))) for v in vs]
     plus = [show(torus(u, v, A, B)) for u, v in zip(us, vs)]
     minus = [show(torus(-u, v, A, B)) for u, v in zip(us, vs)]
@@ -69,7 +69,7 @@ for c, cs in CURVES.items():
     for curve in cs:
         assert max(abs(p[2] - c) for p in curve) < 1e-9
 
-S = grid(lambda u, v: show(torus(u, v, A, B)), 0, 2 * math.pi, 0, 2 * math.pi, 64, 32)
+S = grid(lambda u, v: show(torus(u, v, A, B)), 0, 2 * math.pi, 0, 2 * math.pi, 48, 24)
 ALT = ("Two panels. On the left, a torus standing upright like a wheel, with four horizontal level curves of the "
        "height: near the top and near the bottom one closed curve each, and at two middle heights two closed curves "
        "each, one on the front and one on the back of the hole. Four dots mark the top, the bottom, and the top and "

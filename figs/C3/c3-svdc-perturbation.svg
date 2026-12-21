@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.71pt" height="147.11pt" viewBox="0 0 298.71 147.11">
 <!-- figure c3-svdc-perturbation from figs/C3/c3-svdc-perturbation.py, function perturbation; fig:svdc-perturbation -->
-<metadata id="m3-figure">{"name": "c3-svdc-perturbation", "source": "figs/C3/c3-svdc-perturbation.py", "function": "perturbation", "labels": ["fig:svdc-perturbation"], "sha256": "aeb90cc952025feee26277f30a0ea19abb7b6f88963ccae2d255ed243492a9e7", "alt": "Six vertical grey intervals of half-length 0.25, centred at the singular values 4, 3.2, 3, 1.5, 0.8 and 0.3 of A, which are marked by black dots, against the index i from 1 to 6. Beside each black dot an accent dot marks the singular value of A + E; it lies inside the interval, at most 0.095 from the black dot."}</metadata>
+<metadata id="m3-figure">{"name": "c3-svdc-perturbation", "source": "figs/C3/c3-svdc-perturbation.py", "function": "perturbation", "labels": ["fig:svdc-perturbation"], "sha256": "a574501924c461943301a4dfd8b5d0307237783f4457dc2f0c472afcc74277d3", "alt": "Six vertical grey intervals of half-length 0.25, centred at the singular values 4, 3.2, 3, 1.5, 0.8 and 0.3 of A, which are marked by black dots, against the index i from 1 to 6. Beside each black dot an accent dot marks the singular value of A + E; it lies inside the interval, at most 0.095 from the black dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -179,15 +179,15 @@
 <use xlink:href="#glyph-2-11" x="85.187" y="35.755"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-6" x="26.933" y="44.436"/>
+<use xlink:href="#glyph-2-6" x="14.08" y="42.577"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="30.632" y="46.1"/>
+<use xlink:href="#glyph-1-1" x="17.78" y="44.24"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-7" x="33.89" y="44.436"/>
-<use xlink:href="#glyph-2-8" x="36.711" y="44.436"/>
-<use xlink:href="#glyph-2-11" x="42.28" y="44.436"/>
+<use xlink:href="#glyph-2-7" x="21.038" y="42.577"/>
+<use xlink:href="#glyph-2-8" x="23.858" y="42.577"/>
+<use xlink:href="#glyph-2-11" x="29.428" y="42.577"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-2-6" x="175.905" y="91.632"/>

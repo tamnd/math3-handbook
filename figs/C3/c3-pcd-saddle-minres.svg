@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.29pt" height="136.37pt" viewBox="0 0 299.29 136.37">
-<!-- figure c3-pcd-saddle-minres from figs/C3/c3-pcd-saddle-minres.py, function saddle_minres; no label -->
-<metadata id="m3-figure">{"name": "c3-pcd-saddle-minres", "source": "figs/C3/c3-pcd-saddle-minres.py", "function": "saddle_minres", "labels": [], "sha256": "85dd50bfbcdbd92146f67ea58f266158059d100f657b1e93657d7319cbb2afb4", "alt": "A plot on a log scale of the MINRES residual against the step k from 0 to 28. Without a preconditioner the curve falls slowly and reaches 10^{-8} at step 26. With the block preconditioner it ends at step 3."}</metadata>
+<!-- figure c3-pcd-saddle-minres from figs/C3/c3-pcd-saddle-minres.py, function saddle_minres; fig:pcd-saddle-minres -->
+<metadata id="m3-figure">{"name": "c3-pcd-saddle-minres", "source": "figs/C3/c3-pcd-saddle-minres.py", "function": "saddle_minres", "labels": ["fig:pcd-saddle-minres"], "sha256": "85dd50bfbcdbd92146f67ea58f266158059d100f657b1e93657d7319cbb2afb4", "alt": "A plot on a log scale of the MINRES residual against the step k from 0 to 28. Without a preconditioner the curve falls slowly and reaches 10^{-8} at step 26. With the block preconditioner it ends at step 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
