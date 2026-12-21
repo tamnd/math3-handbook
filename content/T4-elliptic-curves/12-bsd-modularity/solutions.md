@@ -150,5 +150,5 @@ At a bad prime $|x_p(s)| \le \sum_{k \ge 1}p^{-k\sigma} \le 2p^{-\sigma} \le 8u$
 
 (b) Take positive $x$, $y$, $z$ with $x^p + y^p = z^p$. If $x = 1$, then $z > y \ge 1$ and $z^p - y^p \ge z^p - (z - 1)^p \ge z^{p - 1} \ge 2$, a contradiction. So $x$, $y$, $z \ge 2$, pairwise coprime, and $|abc| = xyz \ge 2 \cdot 3 \cdot 5 = 30$. Put $\ell = \log|abc|$. Then $\log|\Delta'| = 2p\ell - 8\log 2$ and $\log N \le \ell$, since $N = \prod_{q \mid abc} q \le |abc|$. So $\log|\Delta'|/\log N \ge 2p - 8\log 2/\ell \ge 2p - 8\log 2/\log 6$.
 
-(c) Take $\varepsilon = 1$. The bound $8\log 2/\log 6$ is about $3.1$, so (b) gives $|\Delta'| \ge N^{2p - 3.1}$, while Szpiro's bound gives $|\Delta'| \le C_1N^7$. Hence $N^{2p - 10.1} \le C_1$. Since $N \ge 30$ by (b), this fails once $p$ is large. So solutions for infinitely many $p$ would contradict the conjecture.
+(c) Take $\varepsilon = 1$. The bound $8\log 2/\log 6$ is about $3.1$, so (b) gives $|\Delta'| \ge N^{2p - 3.1}$, while Szpiro's bound gives $|\Delta'| \le C_1N^7$. Hence $N^{2p - 10.1} \le C_1$. Since $x, y, z \ge 2$ are pairwise coprime, $abc$ has at least three prime factors, so $N \ge 2 \cdot 3 \cdot 5 = 30$, and this fails once $p$ is large. So solutions for infinitely many $p$ would contradict the conjecture.
 :::

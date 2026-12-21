@@ -89,7 +89,7 @@ func Leading(c ecfp.Curve, N int64, r int) float64 {
 }
 ```
 
-The algorithm cannot prove that the lower derivatives vanish. By @eq:bsdm-parity the root number kills half of them, the odd ones when $w = 1$ and the even ones when $w = -1$. For 389a, with $w = 1$, this gives $L'(E, 1) = 0$, and $L(E, 1) = 0$ follows from an exact computation with modular symbols [@cremona1997, Chapter 2]. For 5077a, with $w = -1$, it gives $L(E, 1) = L''(E, 1) = 0$. That $L'(E, 1) = 0$ was proved by Buhler, Gross and Zagier with the theorem of Section 12.6, while numerically we see only a value below $10^{-15}$.
+The algorithm cannot prove that the lower derivatives vanish. By @eq:bsdm-parity the order of vanishing $r$ satisfies $(-1)^r = w$. For 389a, with $w = 1$, $L(E, 1) = 0$ follows from an exact computation with modular symbols [@cremona1997, Chapter 2], and then $L'(E, 1) = 0$ by parity. For 5077a, with $w = -1$, parity gives $L(E, 1) = 0$. That $L'(E, 1) = 0$ was proved by Buhler, Gross and Zagier with the theorem of Section 12.6, and then $L''(E, 1) = 0$ by parity, while numerically we see only a value below $10^{-15}$.
 
 ## The check on the curve of conductor 37
 

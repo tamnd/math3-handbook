@@ -99,9 +99,9 @@ where sum and integral change places because $\sum_n |a_n|\Gamma(\sigma)(2\pi n/
 $$ g(1/t) = w\,t^2 g(t) \quad \text{for all } t > 0 , $$ {#eq:bsdm-theta-identity}
 with $w = \pm 1$. Put $t = 1/u$ in the part of @eq:bsdm-mellin over $(0, 1)$. Then $\int_0^1 g(t)t^{s - 1}\,dt = \int_1^\infty g(1/u)u^{-s - 1}\,du = w\int_1^\infty g(u)u^{1 - s}\,du$, and
 $$ \Lambda(E, s) = \int_1^\infty g(t)\bigl(t^{s - 1} + w\,t^{1 - s}\bigr)\,dt . $$ {#eq:bsdm-lambda-integral}
-Since $g$ decays exponentially, this integral converges for every $s$ and is entire. Replacing $s$ by $2 - s$ multiplies it by $w$, which is @eq:bsdm-functional-equation. So @eq:bsdm-theta-identity implies the theorem, with $w(E) = w$. Conversely the theorem implies @eq:bsdm-theta-identity, by Mellin inversion [@diamond2005, Chapter 5].
+Since $g$ decays exponentially, this integral converges for every $s$ and is entire. Replacing $s$ by $2 - s$ multiplies it by $w$, which is @eq:bsdm-functional-equation. So @eq:bsdm-theta-identity implies the theorem, with $w(E) = w$. Conversely the theorem, together with the boundedness of $\Lambda(E, s)$ in vertical strips, implies @eq:bsdm-theta-identity, by Mellin inversion [@diamond2005, Chapter 5].
 
-The function `Residual` of `examples/T4/lseries` tests @eq:bsdm-theta-identity at $t = 1.2$. For the right conductor and sign, $|g(1/t) - w\,t^2 g(t)|/|g(1/t)|$ is below $10^{-10}$. For $N/2$ or $2N$ it is above $10^{-3}$ for both signs. This confirms the conductors and gives the root numbers below.
+The function `Residual` of `examples/T4/lseries` tests @eq:bsdm-theta-identity at $t = 1.2$. For the right conductor and sign, $|g(1/t) - w\,t^2 g(t)|/|g(1/t)|$ is below $10^{-10}$. For $N/2$ or $2N$ it is above $10^{-3}$ for both signs. This is consistent with the conductors (it rules out $N/2$ and $2N$) and gives the root numbers below.
 
 | Curve | $N$ | $w(E)$ |
 |---|---|---|

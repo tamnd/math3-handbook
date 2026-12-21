@@ -9,4 +9,4 @@ year: 1986
 pages: 225-320
 doi: 10.1007/BF01388809
 open: false
-note: Proves that L'(E, 1) is a nonzero multiple of the canonical height of a Heegner point, so a Heegner point has infinite order when L(E, s) vanishes to order 1.
+note: Proves that L'(E/K, 1) is a nonzero multiple of the canonical height of a Heegner point over an imaginary quadratic field K, so the Heegner point has infinite order when L'(E/K, 1) is not 0.

@@ -1,9 +1,10 @@
 """T4, Chapter 12, fig:bsdm-known.
 
 What is proved about the Birch and Swinnerton-Dyer conjecture, as a table with one row per analytic rank. For
-r_an = 0 the rank is 0 and Sha is finite (Gross-Zagier and Kolyvagin; Coates-Wiles in 1977 for curves with complex
-multiplication). For r_an = 1 the rank is 1 and Sha is finite (Gross-Zagier and Kolyvagin). For r_an >= 2 the weak
-form is checked for single curves such as 389a and 5077a, and finiteness of Sha is unknown for every curve.
+r_an = 0 the rank is 0 (Coates-Wiles in 1977 for curves with complex multiplication) and, in general, the rank is 0
+and Sha is finite (Gross-Zagier and Kolyvagin). For r_an = 1 the rank is 1 and Sha is finite (Gross-Zagier and
+Kolyvagin). For r_an >= 2 the weak form is checked for single curves such as 389a and 5077a, and finiteness of Sha
+is unknown for every curve.
 
 The method: a table, with no data. The script checks that the rows are in the order of the analytic rank, that the
 two proved rows are shaded and the open row is not, and that the columns fill the frame without gaps.
@@ -14,7 +15,7 @@ from mhb.figlib import FULL, figure
 COLS = [0.0, 2.4, 6.6, 9.2, 16.0]
 HEAD = [r"$r_{\mathrm{an}}$", "rank", "Ш", "proved by"]
 ROWS = [
-    (r"$0$", ["0"], ["finite"], ["Gross-Zagier and Kolyvagin;", "Coates-Wiles (1977) for CM"], True),
+    (r"$0$", ["0"], ["finite"], ["Gross-Zagier and Kolyvagin;", "rank only: Coates-Wiles (1977), CM"], True),
     (r"$1$", ["1"], ["finite"], ["Gross-Zagier and Kolyvagin"], True),
     (r"$\ge 2$", [r"equal to $r_{\mathrm{an}}$ for", "single curves: 389a, 5077a"], ["unknown"],
      ["numerical checks;", "open in general"], False),
@@ -25,9 +26,10 @@ assert [r[4] for r in ROWS] == [True, True, False]
 assert all(a < b for a, b in zip(COLS, COLS[1:]))
 
 ALT = ("A table with four columns: analytic rank, rank, Sha, proved by. Row r_an = 0, shaded: rank 0, Sha finite, "
-       "proved by Gross-Zagier and Kolyvagin, and by Coates-Wiles in 1977 for curves with complex multiplication. "
-       "Row r_an = 1, shaded: rank 1, Sha finite, proved by Gross-Zagier and Kolyvagin. Row r_an at least 2, not "
-       "shaded: the rank equals r_an only for single curves such as 389a and 5077a, Sha unknown, open in general.")
+       "proved by Gross-Zagier and Kolyvagin; the rank only by Coates-Wiles in 1977 for curves with complex "
+       "multiplication. Row r_an = 1, shaded: rank 1, Sha finite, proved by Gross-Zagier and Kolyvagin. Row r_an "
+       "at least 2, not shaded: the rank equals r_an only for single curves such as 389a and 5077a, Sha unknown, "
+       "open in general.")
 
 
 def cell(c, x0, x1, ym, lines, size="footnotesize"):

@@ -33,7 +33,7 @@ For $X = 10^6$ we need $a_p$ for the 78498 primes below $10^6$. Counting by Lege
 
 ::: algorithm alg:bsdm-ap (The trace $a_p$ for one prime)
 Input: a minimal Weierstrass equation with integer coefficients; a prime $p$.
-1. if $p < 1000$ or $p \mid \Delta$: count the points by Legendre symbols (@alg:ecff-count) and return $p + 1 - N_p$
+1. if $p < 1000$ or $p \mid \Delta$: count the points by Legendre symbols (@alg:ecff-count; for $p = 2$ by trying the four pairs $(x, y)$) and return $p + 1 - N_p$
 2. pass to the model $y^2 = x^3 - 27c_4x - 54c_6$ over $\mathbb{F}_p$
 3. $L \gets 1$
 4. for up to ten points $P$ of this model:

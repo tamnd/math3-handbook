@@ -23,7 +23,7 @@ Here little is known in general. For 389a, descent gives rank 2, and $r_{\mathrm
 Nor is it known in general that $r_{\mathrm{an}} \ge 2$ implies rank at least 2. Heegner points have height 0 when $L'(E/K, 1) = 0$, and no other general construction of points is known. @fig:bsdm-known sums up what is proved.
 
 ::: figure fig:bsdm-known {fig=t4-bsdm-known width=0.95}
-What is proved about the conjecture, by analytic rank. For $r_{\mathrm{an}} = 0$: rank 0 and Ш finite (Gross-Zagier and Kolyvagin; Coates-Wiles in 1977 for curves with complex multiplication). For $r_{\mathrm{an}} = 1$: rank 1 and Ш finite (Gross-Zagier and Kolyvagin). For $r_{\mathrm{an}} \ge 2$: the weak form checked for single curves such as 389a and 5077a; finiteness of Ш unknown for every curve.
+What is proved about the conjecture, by analytic rank. For $r_{\mathrm{an}} = 0$: rank 0 (Coates-Wiles 1977 for curves with complex multiplication) and, in general, rank 0 and Ш finite (Gross-Zagier and Kolyvagin). For $r_{\mathrm{an}} = 1$: rank 1 and Ш finite (Gross-Zagier and Kolyvagin). For $r_{\mathrm{an}} \ge 2$: the weak form checked for single curves such as 389a and 5077a; finiteness of Ш unknown for every curve.
 :::
 
 In 2000 the Clay Mathematics Institute named the conjecture one of its seven Millennium Problems.
