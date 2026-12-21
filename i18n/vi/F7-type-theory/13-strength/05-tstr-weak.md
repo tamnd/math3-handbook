@@ -1,7 +1,7 @@
 ---
 title: Các lý thuyết kiểu yếu hơn
 source: content/F7-type-theory/13-strength/05-tstr-weak.md
-source_hash: "d1d7087a"
+source_hash: "338f566e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Dưới Lean trên chiếc thang của @fig:tstr-opening là các lý thuyết k
 
 ## Lý thuyết kiểu không có vũ trụ
 
-Lý thuyết kiểu Martin-Löf có các kiểu Π, các kiểu Σ, các tổng, các kiểu đồng nhất, các số tự nhiên và kiểu rỗng [@martinlof1984]. Số học Heyting, dạng trực giác của số học Peano, được diễn giải trong lý thuyết này bằng cách đọc mệnh đề là kiểu, trừ tiên đề thứ tư của Peano. Cách đọc này lấy $\forall$ là Π, $\exists$ là Σ, $\vee$ là một tổng và $=$ là một kiểu đồng nhất. Một tiên đề quy nạp trở thành hàm đệ quy nguyên thủy của `Nat` với một họ kiểu làm động cơ. Smith đã chỉ ra rằng lý thuyết không có vũ trụ không chứng minh được tiên đề thứ tư $\neg(0 = n + 1)$ [@smith1988]. Với một vũ trụ $U$, phép đệ quy theo $n$ định nghĩa một họ kiểu trong $U$, bằng kiểu đơn vị tại $0$ và bằng $\bot$ tại $n + 1$. Khi đó một chứng minh của $0 = n + 1$ mang phần tử của kiểu đơn vị tới $\bot$. Vậy phép diễn giải cần một vũ trụ, hoặc cần tiên đề thứ tư như một quy tắc mới.
+Lý thuyết kiểu Martin-Löf có các kiểu Π, các kiểu Σ, các tổng, các kiểu đồng nhất, các số tự nhiên, kiểu đơn vị và kiểu rỗng [@martinlof1984]. Số học Heyting, dạng trực giác của số học Peano, được diễn giải trong lý thuyết này bằng cách đọc mệnh đề là kiểu, trừ tiên đề thứ tư của Peano. Cách đọc này lấy $\forall$ là Π, $\exists$ là Σ, $\vee$ là một tổng và $=$ là một kiểu đồng nhất. Một tiên đề quy nạp trở thành hàm đệ quy nguyên thủy của `Nat` với một họ kiểu làm động cơ. Smith đã chỉ ra rằng lý thuyết không có vũ trụ không chứng minh được tiên đề thứ tư $\neg(0 = n + 1)$ [@smith1988]. Với một vũ trụ $U$, phép đệ quy theo $n$ định nghĩa một họ kiểu trong $U$, bằng kiểu đơn vị tại $0$ và bằng $\bot$ tại $n + 1$. Khi đó một chứng minh của $0 = n + 1$ mang phần tử của kiểu đơn vị tới $\bot$. Vậy phép diễn giải cần một vũ trụ, hoặc cần tiên đề thứ tư như một quy tắc mới.
 
 Một vũ trụ thêm độ mạnh. Các kiểu W trên $U$ cho các cây bị chặn dưới tốt với các nhánh được đánh chỉ số bởi một kiểu nhỏ bất kỳ. Với $U$ và các kiểu W, lý thuyết này chứng minh được tính phi mâu thuẫn của một hệ con cổ điển mạnh của số học bậc hai, hệ con có tiên đề hiểu $\Delta^1_2$ và quy nạp thanh [@griffor1994]. Mọi lý thuyết này đều là vị từ: không kiểu nào lượng hóa trên một vũ trụ chứa chính nó. F13 đo chúng bằng các số thứ tự. Lean có `Prop` phi vị từ, thứ mà Hệ F đã cho thấy là mạnh (@thm:girsn-unprovable).
 

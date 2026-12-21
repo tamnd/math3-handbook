@@ -1,7 +1,7 @@
 ---
 title: Những gì vẫn có thể sai
 source: content/F7-type-theory/12-lean-kernel/07-lkern-trust.md
-source_hash: "b95a1967"
+source_hash: "00c6b884"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Tiêu chuẩn de Bruijn chuyển sự tin cậy từ toàn bộ Lean sang nhân 
 
 ## Lỗi trong nhân kiểm tra
 
-Hai lỗi được tìm thấy trong nhân kiểm tra của Lean 4 vào tháng 7 năm 2026 cho thấy một lỗi của nhân kiểm tra trông như thế nào. Cả hai đều được sửa trong cùng một tuần, và Lean 4.36.0 có cả hai bản sửa.
+Hai lỗi được tìm thấy trong nhân kiểm tra của Lean 4 vào tháng 7 năm 2026 cho thấy một lỗi của nhân kiểm tra trông như thế nào. Mỗi lỗi được sửa trong vòng một ngày sau khi được báo, và Lean 4.36.0 có cả hai bản sửa.
 
 Trong issue 14484 của kho mã Lean 4, Hulin chỉ ra rằng nhân kiểm tra không xét giá trị của một khai báo `opaque` xem có biến tự do hay không, như nó làm với các định nghĩa và định lý. Một siêu chương trình có thể trước hết khiến nhân kiểm tra ghi lại một kiểu cho một biến tự do trong bộ nhớ đệm của nó, rồi thêm một hằng opaque có kiểu `False` mà giá trị là biến tự do đó. Bản sửa, pull request 14498, khiến nhân kiểm tra xét cả các giá trị opaque. Nó ghi chú rằng định dạng xuất không thể biểu diễn một biến tự do, nên các trình kiểm tra độc lập của @sec:lkern-print-axioms không bị ảnh hưởng.
 

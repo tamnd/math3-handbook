@@ -22,15 +22,15 @@ Chương 12 đã đọc nhân kiểm tra của Lean và các tiên đề mà m�
 
 ## F3 Lý thuyết tập hợp
 
-Các mục Liên kết của các Chương 10 và 13 đã nêu tên ZFC, phân cấp tích lũy và các bản số không đạt tới được, và Chương 13 đã đặt các lý thuyết kiểu của cuốn sách này giữa các lý thuyết tập hợp. F3 phát triển các khái niệm này từ các tiên đề: các số thứ tự và các bản số, tiên đề chọn, và phân cấp tích lũy, trong đó tầng tại một bản số không đạt tới được là một mô hình của ZFC. Chương cuối của nó đọc các tập hợp trong Lean.
+Các mục “Liên kết” của các Chương 10 và 13 đã nêu tên ZFC, phân cấp tích lũy và các bản số không đạt tới được, và Chương 13 đã đặt các lý thuyết kiểu của cuốn sách này giữa các lý thuyết tập hợp. F3 phát triển các khái niệm này từ các tiên đề: các số thứ tự và các bản số, tiên đề chọn, và phân cấp tích lũy, trong đó tầng tại một bản số không đạt tới được là một mô hình của ZFC. Chương cuối của nó đọc các tập hợp trong Lean.
 
 ## F6 Lý thuyết phạm trù
 
-Các mục Liên kết của các Chương 3, 5 và 11 đã nêu tên các phạm trù đóng cartesian, các phép biến đổi tự nhiên và các phép tương đương phạm trù. F6 phát triển chúng một cách đầy đủ. Phép tính λ có kiểu đơn giản là ngôn ngữ trong của một phạm trù đóng cartesian, và các định lý tự do của Chương 5 là các phép biến đổi tự nhiên. F10 Lý thuyết topos, cuốn xây dựng trên F6, nghiên cứu các topos, các phạm trù có một logic trong mà trong đó bạn có thể suy luận như với các tập hợp.
+Các mục “Liên kết” của các Chương 3, 5 và 11 đã nêu tên các phạm trù đóng cartesian, các phép biến đổi tự nhiên và các phép tương đương phạm trù. F6 phát triển chúng một cách đầy đủ. Phép tính λ có kiểu đơn giản là ngôn ngữ trong của một phạm trù đóng cartesian, và các định lý tự do của Chương 5 là các phép biến đổi tự nhiên. F10 Lý thuyết topos, cuốn xây dựng trên F6, nghiên cứu các topos, các phạm trù có một logic trong mà trong đó bạn có thể suy luận như với các tập hợp.
 
 ## F5 Tính toán được
 
-Mục Liên kết của Chương 1 đã nêu tên phép tính λ như một mô hình tính toán. F5 chứng minh rằng phép tính λ tính đúng các hàm đệ quy bộ phận, và rằng không có thuật toán nào quyết định một λ-hạng thức có dạng chuẩn tắc hay không. Chương 2 của cuốn sách này đã chỉ ra vì sao không phép tính có kiểu nào luôn dừng lại tính được mọi hàm tính được.
+Mục “Liên kết” của Chương 1 đã nêu tên phép tính λ như một mô hình tính toán. F5 chứng minh rằng phép tính λ tính đúng các hàm đệ quy bộ phận, và rằng không có thuật toán nào quyết định một λ-hạng thức có dạng chuẩn tắc hay không. Chương 2 của cuốn sách này đã chỉ ra vì sao không phép tính có kiểu nào luôn dừng lại tính được mọi hàm tính được.
 
 ## Các sách khác
 

@@ -6,7 +6,7 @@ The de Bruijn criterion moves the trust from all of Lean to the kernel and the t
 
 ## Bugs in the kernel
 
-Two bugs found in the kernel of Lean 4 in July 2026 show what a bug of the kernel looks like. Both were fixed in the same week, and Lean 4.36.0 has both fixes.
+Two bugs found in the kernel of Lean 4 in July 2026 show what a bug of the kernel looks like. Each was fixed within a day of its report, and Lean 4.36.0 has both fixes.
 
 In issue 14484 of the repository of Lean 4, Hulin showed that the kernel did not check the value of an `opaque` declaration for free variables, as it did for definitions and theorems. A metaprogram could first make the kernel record a type for a free variable in its cache, and then add an opaque constant of type `False` whose value was that free variable. The fix, pull request 14498, makes the kernel check opaque values too. It notes that the export format cannot express a free variable, so the independent checkers of @sec:lkern-print-axioms were not affected.
 

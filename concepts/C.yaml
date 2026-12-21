@@ -3408,6 +3408,7 @@
     vi: cận dưới của bằng chứng
   forms:
     en: [ELBO, evidence lower bounds]
+    vi: [ELBO, các cận dưới của bằng chứng]
   home: C5/08-mixture-models/03-gmm-em
   prerequisites: [log-likelihood, concave-function, kullback-leibler-divergence]
 - id: random-projection

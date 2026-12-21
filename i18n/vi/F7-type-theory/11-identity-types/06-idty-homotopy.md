@@ -1,7 +1,7 @@
 ---
 title: Kiểu như không gian
 source: content/F7-type-theory/11-identity-types/06-idty-homotopy.md
-source_hash: "eb258b7f"
+source_hash: "27d337b3"
 translator: agent
 reviewed_by: ""
 ---

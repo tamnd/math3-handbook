@@ -1,7 +1,7 @@
 ---
 title: Mô hình tập hợp
 source: content/F7-type-theory/13-strength/03-tstr-set-model.md
-source_hash: "4ca44ec4"
+source_hash: "aded5f56"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,10 +39,10 @@ Phần 1 chứng minh bằng quy nạp theo phép suy dẫn. Một biến có gi
 
 Với phần 2, trước hết ta chứng minh bổ đề thế $[\![M[x := N]]\!]\rho = [\![M]\!]\rho[x \mapsto [\![N]\!]\rho]$, bằng quy nạp theo $M$. Với biến $x$, cả hai vế đều là $[\![N]\!]\rho$, và với một biến khác, cả hai vế đều là $\rho(y)$. Với một phép áp dụng, theo giả thiết quy nạp, cả hai vế đều là phép áp dụng của các giá trị của các phần. Với $\lambda y{:}B.M_1$ trong đó $y$ là biến mới, cả hai vế đều là hàm biến $b$ thành $[\![M_1]\!]\rho[x \mapsto [\![N]\!]\rho][y \mapsto b]$. Hai hàm này bằng nhau tại mỗi $b$, nên chúng là các tập bằng nhau.
 
-Khi đó một bước β ở gốc là $[\![(\lambda x{:}A.M)\,N]\!]\rho = [\![M]\!]\rho[x \mapsto [\![N]\!]\rho] = [\![M[x := N]]\!]\rho$. Một bước η ở gốc là $[\![\lambda x{:}A.\,M\,x]\!]\rho = (a \mapsto [\![M]\!]\rho\,(a)) = [\![M]\!]\rho$, vì $x$ không tự do trong $M$. Một bước bên trong một hạng thức thay đổi giá trị của một phần. Giá trị của cả hạng thức được tính từ giá trị của các phần của nó, và một bước dưới một λ thay đổi hàm tại mỗi đối số theo cùng một phương trình. Vậy mỗi bước bảo toàn giá trị, và $=_{\beta\eta}$ cũng vậy, vì nó là một chuỗi các bước theo cả hai chiều.
+Khi đó một bước β ở gốc là $[\![(\lambda x{:}A.M)\,N]\!]\rho = [\![M]\!]\rho[x \mapsto [\![N]\!]\rho] = [\![M[x := N]]\!]\rho$. Một bước η ở gốc là $[\![\lambda x{:}A.\,M\,x]\!]\rho = (a \mapsto [\![M]\!]\rho\,(a)) = [\![M]\!]\rho$, vì $x$ không tự do trong $M$. Một bước bên trong một hạng thức thay đổi một phần, và phần đó giữ giá trị của nó, bằng quy nạp theo vị trí của bước, với các trường hợp ở gốc làm bước cơ sở. Giá trị của cả hạng thức được tính từ giá trị của các phần của nó, và một bước dưới một λ thay đổi hàm tại mỗi đối số theo cùng một phương trình. Vậy mỗi bước bảo toàn giá trị, và $=_{\beta\eta}$ cũng vậy, vì nó là một chuỗi các bước theo cả hai chiều.
 :::
 
-Vậy mảnh → với một kiểu cơ sở $o$ không có hạng thức đóng nào có kiểu $o$, vì giá trị của nó sẽ là một phần tử của $X = \emptyset$. Với $X$ khác rỗng, các hạng thức có giá trị khác nhau thì không bằng nhau theo βη. @exr:tstr-set-model-sums thêm tích và tổng.
+Vậy với $X = \emptyset$, mảnh → với một kiểu cơ sở $o$ không có hạng thức đóng nào có kiểu $o$, vì giá trị của nó sẽ là một phần tử của $\emptyset$. Với $X$ khác rỗng, các hạng thức có giá trị khác nhau thì không bằng nhau theo βη. @exr:tstr-set-model-sums thêm tích và tổng.
 
 ## Các tiên đề trong mô hình tập hợp
 
@@ -120,7 +120,7 @@ Mô hình là đúng đắn, nhưng một mô hình hữu hạn không tách đ�
   5  00 10 01 11
 ```
 
-Các hàng của $1$, $3$ và $5$ bằng nhau, và các hàng của $2$ và $4$ cũng vậy. Vậy $\overline{2}$ và $2\,2\,2$, hạng thức có dạng chuẩn tắc là $\overline{16}$, có cùng giá trị, mặc dù dạng chuẩn tắc của chúng khác nhau.
+Các hàng của $1$, $3$ và $5$ bằng nhau, và các hàng của $2$ và $4$ cũng vậy. Vậy $\overline{2}$ và $2\,2\,2$ có cùng giá trị, mặc dù các dạng chuẩn tắc $\overline{2}$ và $\overline{16}$ của chúng khác nhau.
 
 ::: proposition prop:tstr-finite-model (Các chữ số trong một mô hình hữu hạn)
 Cho $|X| = k$ và $m < n$. Các chữ số $\overline{m}$ và $\overline{n}$ có cùng giá trị trong mô hình trên $X$ khi và chỉ khi $m \ge k - 1$ và mỗi số $1, \ldots, k$ đều chia hết $n - m$.

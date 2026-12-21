@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F7-type-theory/13-strength/exercises.md
-source_hash: "3432d0d1"
+source_hash: "fea9bc89"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Với mỗi cặp, hãy nói lý thuyết nào mạnh hơn, hoặc nói rằng h
 :::
 
 ::: exercise exr:tstr-count-functionals {level=2}
-Trên $X = \{0, 1\}$, hãy đếm số phần tử của $(o \to o) \to o$ và của $(o \to o) \to o \to o$. Bao nhiêu trong 256 phần tử của tập thứ hai là giá trị của các hạng thức đóng có kiểu $N$ của Chương 2? Hãy kiểm tra các số đếm bằng `tstr -card`.
+Trên $X = \{0, 1\}$, hãy đếm số phần tử của $[\![(o \to o) \to o]\!]$ và của $[\![(o \to o) \to o \to o]\!]$. Bao nhiêu trong 256 phần tử của tập thứ hai là giá trị của các hạng thức đóng có kiểu $N$ của Chương 2? Hãy kiểm tra các số đếm bằng `tstr -card`.
 :::
 
 ::: exercise exr:tstr-canonicity-bool {level=2}
@@ -67,7 +67,7 @@ Gọi `r : Bool → Bool → Prop` là quan hệ đúng với mọi cặp, và `
 :::
 
 ::: exercise exr:tstr-infinite-faithful {level=3}
-Hãy chứng tỏ rằng trong mô hình trên một tập vô hạn $X$, các chữ số khác nhau $\overline{m} \ne \overline{n}$ có các giá trị khác nhau. Hãy suy ra rằng hai hạng thức đóng có kiểu $N$ có cùng giá trị trên mọi tập hữu hạn $X$ khi và chỉ khi chúng bằng nhau theo βη.
+Hãy chứng tỏ rằng trong mô hình trên một tập vô hạn $X$, các chữ số khác nhau $\overline{m} \ne \overline{n}$ có các giá trị khác nhau. Sau đó, hãy dùng @prop:tstr-finite-model để chứng tỏ rằng hai hạng thức đóng có kiểu $N$ có cùng giá trị trên mọi tập hữu hạn $X$ khi và chỉ khi chúng bằng nhau theo βη.
 :::
 
 ::: exercise exr:tstr-werner1997 {level=4 source=werner1997}

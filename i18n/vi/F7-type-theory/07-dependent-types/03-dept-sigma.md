@@ -1,7 +1,7 @@
 ---
 title: "Các kiểu Σ"
 source: content/F7-type-theory/07-dependent-types/03-dept-sigma.md
-source_hash: "4d379717"
+source_hash: "9de98ff3"
 translator: agent
 reviewed_by: ""
 ---

@@ -147,6 +147,8 @@ symbols:
     local:
       - meaning: the coefficients a_1, a_2, a_3, a_4, a_6 of a Weierstrass equation
         scope: T4
+      - scope: D4/03-second-moment
+        meaning: the number of automorphisms of a graph H, as a_H
   - latex: '[A \mid \mathbf{b}]'
     meaning: the augmented matrix of the system Ax = b
     concept: augmented-matrix
@@ -741,6 +743,8 @@ symbols:
         meaning: the shift of a Golub-Reinsch step
       - meaning: the service rate of a queue
         scope: P3/12-markov-processes
+      - scope: D4/03-second-moment
+        meaning: the sum of the probabilities of the events A_i, the mean of their count
 
   # S22 Chapter 5
   - latex: 'z'
@@ -1129,6 +1133,8 @@ symbols:
         meaning: the bound of Wilkinson for the growth factor of complete pivoting, as f(n)
       - scope: C5/08-mixture-models
         meaning: the density of a mixture, or the normal density
+      - scope: D4/03-second-moment
+        meaning: the mean number of cliques of size k in G(n, 1/2), as f(k)
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -1261,6 +1267,8 @@ symbols:
         scope: A4/04-factorization-domains
       - meaning: a_n is asymptotic to b_n, the quotient a_n/b_n tends to 1 as n tends to infinity
         scope: D2/11-coefficient-asymptotics
+      - scope: D4/03-second-moment
+        meaning: the indices i and j may give dependent events A_i and A_j, as i \sim j
   - latex: 'a \equiv b \pmod{n}'
     meaning: a is congruent to b modulo n, that is, n divides a - b
     concept: equivalence-relation
@@ -1638,6 +1646,8 @@ symbols:
     volume: D1
     local:
       - scope: T1
+        meaning: the number of the prime factors of n, counted with their multiplicity
+      - scope: D4/03-second-moment
         meaning: the number of the prime factors of n, counted with their multiplicity
   - latex: '\Theta(.)'
     meaning: a sequence that is both O(g(n)) and \Omega(g(n))
@@ -2413,6 +2423,8 @@ symbols:
         scope: T4
       - meaning: the simplex of laws on a finite alphabet
         scope: P3/08-large-deviations
+      - scope: D4/03-second-moment
+        meaning: the sum of P(A_i and A_j) over the ordered pairs (i, j) with i \sim j
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -3091,6 +3103,8 @@ symbols:
         scope: C3
       - meaning: the numerical abscissa omega(A), the largest real part of a point of the field of values of A
         scope: C3/06-eigenvalue-perturbation
+      - scope: D4/03-second-moment
+        meaning: the clique number of a graph G, the largest size of a clique, as omega(G)
   - latex: '\lambda(.)'
     meaning: the Liouville function (-1)^Omega(n)
     concept: liouville-function
@@ -5792,6 +5806,8 @@ symbols:
     local:
       - scope: G5/04-covering-spaces
         meaning: the covering space that belongs to a subgroup H of the fundamental group
+      - scope: D4/03-second-moment
+        meaning: the number of copies of a graph H in G(n, p)
   # G4 Manifolds, Chapter 9
   - latex: '\widetilde{M}'
     meaning: the orientation double cover of a manifold M
@@ -6870,6 +6886,9 @@ symbols:
   - latex: 'X_k'
     meaning: the bouquet of k circles
     volume: G5
+    local:
+      - scope: D4/03-second-moment
+        meaning: the number of cliques of size k in G(n, 1/2)
   - latex: '\Sigma_H'
     meaning: the Schreier graph of a subgroup H of a free group
     volume: G5
@@ -7059,6 +7078,11 @@ symbols:
     meaning: the conditional variance of y given x in a normal pair
     concept: bivariate-normal-distribution
     volume: C5
+  # D4 Probabilistic Method, Chapter 3
+  - latex: 'k_0'
+    meaning: the largest k with f(k) at least 1, where f(k) is the mean number of cliques of size k in G(n, 1/2)
+    concept: two-point-concentration
+    volume: D4
   # C5 Data Analysis, Chapter 10
   - latex: '\operatorname{subG}(.)'
     meaning: the sub-Gaussian random variables with the variance proxy sigma^2, as subG(sigma^2)

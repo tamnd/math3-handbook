@@ -1,7 +1,7 @@
 ---
 title: UIP và tiên đề K
 source: content/F7-type-theory/11-identity-types/04-idty-uip.md
-source_hash: "4c6f18b5"
+source_hash: "7d727c64"
 translator: agent
 reviewed_by: ""
 ---
