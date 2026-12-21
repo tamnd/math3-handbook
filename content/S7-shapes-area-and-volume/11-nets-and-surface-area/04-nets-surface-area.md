@@ -2,21 +2,19 @@
 title: Surface area
 ---
 
-How much card do you need to make a box? How much paper covers a present? To answer, add the areas of all the faces. The net helps, because it shows every face once.
+How much card do you need to make a box? How much paper covers a present? The net helps, because it shows every face once.
 
 ## Add the faces
 
 The **surface area** of a solid is the total area of all its faces. It is the area of its net. We measure it in square units, such as $\text{cm}^2$ or $\text{m}^2$, like any other area.
 
 ::: example ex:nets-cube-squares (A cube with edges of 3 cm)
-Look at @fig:nets-cube-grid. Each face of the cube is a square of 3 cm by 3 cm, so it has an area of $3 \times 3 = 9\ \text{cm}^2$. You can see the 9 small squares on each face that you can see. The cube has 6 faces, so its surface area is $6 \times 9 = 54\ \text{cm}^2$.
+Look at @fig:nets-cube-grid. Each face of the cube is a square of 3 cm by 3 cm, so it has an area of $3 \times 3 = 9\ \text{cm}^2$. The cube has 6 faces, so its surface area is $6 \times 9 = 54\ \text{cm}^2$.
 :::
 
 ::: figure fig:nets-cube-grid {fig=s7-nets-cube-grid width=0.4}
 A cube with edges of 3 cm. Each face is cut into 9 squares of 1 cm by 1 cm.
 :::
-
-The same steps work for every cube. If the edge is $a$, each face has an area of $a \times a$. There are 6 faces, so the surface area of a cube is $6 \times a \times a$.
 
 ## The surface area of a box
 
@@ -46,7 +44,7 @@ Kim finds the surface area of the box and writes $88\ \text{cm}^3$. But the surf
 
 ## Prisms and pyramids
 
-For a prism or a pyramid, find the area of each face from the net and add them. Some faces are triangles. A triangle has the area base times height divided by 2 (Chapter 7).
+For a prism or a pyramid, find the area of each face from the net and add them.
 
 ::: example ex:nets-tent (The tent of @fig:nets-prism-net)
 Each end is a triangle with a base of 6 cm and a height of 4 cm, so its area is $6 \times 4 \div 2 = 12\ \text{cm}^2$. The two ends give $24\ \text{cm}^2$. The three rectangles make one rectangle 8 cm long and 16 cm wide, which is $8 \times 16 = 128\ \text{cm}^2$. The surface area is $24 + 128 = 152\ \text{cm}^2$.

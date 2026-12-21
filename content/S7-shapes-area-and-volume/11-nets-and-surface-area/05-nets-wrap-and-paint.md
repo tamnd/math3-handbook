@@ -2,7 +2,7 @@
 title: Wrapping, painting and stacking
 ---
 
-Surface area tells you how much paper wraps a present, how much paint covers a wall, and how much card makes a box. In this section you solve problems like these. Before you add, always ask which faces you need.
+Before you add, always ask which faces you need.
 
 ## Not every face
 

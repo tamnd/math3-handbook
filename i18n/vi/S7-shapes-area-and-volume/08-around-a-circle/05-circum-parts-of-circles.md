@@ -1,12 +1,12 @@
 ---
 title: "Nửa hình tròn, một phần tư hình tròn và các hình có cạnh cong"
 source: content/S7-shapes-area-and-volume/08-around-a-circle/05-circum-parts-of-circles.md
-source_hash: "c9fb9de1"
+source_hash: "f0603715"
 translator: agent
 reviewed_by: ""
 ---
 
-Nhiều hình có một cạnh cong là một phần của hình tròn. Một ô cửa sổ có thể có phần trên tròn, một đường chạy có hai đầu tròn, và một cánh cửa quay theo một phần tư hình tròn. Trong mục này, bạn tìm chu vi của những hình như vậy.
+Nhiều hình có một cạnh cong là một phần của hình tròn.
 
 ## Nửa hình tròn
 

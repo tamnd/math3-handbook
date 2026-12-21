@@ -2,19 +2,17 @@
 title: The parts of a circle
 ---
 
-You met the [[circle]] in S1. It is a round curve, and every point on it is the same distance from one point in the middle. In this section you give names to that point and to that distance, and you learn two ways to draw a circle.
+You met the [[circle]] in S1. It is a round curve, and every point on it is the same distance from one point in the middle.
 
 ## Centre, radius and diameter
 
-Look at @fig:circum-parts (a). The point O in the middle is the **centre** of the circle. Every point of the circle is the same distance from O. A [[line-segment]] from the centre to a point on the circle is a **radius** of the circle. The plural of radius is **radii**. All the radii of a circle have the same length, and we also call this length the radius. We write $r$ for it.
+Look at @fig:circum-parts (a). The point O in the middle is the **centre** of the circle. A [[line-segment]] from the centre to a point on the circle is a **radius** of the circle. The plural of radius is **radii**. All the radii of a circle have the same length, and we also call this length the radius. We write $r$ for it.
 
 ::: figure fig:circum-parts {fig=s7-circum-parts width=0.9}
 (a) The centre O and four radii. All the radii are the same length. (b) A diameter BC goes from one side of the circle to the other through the centre. It is made of two radii.
 :::
 
 Now look at @fig:circum-parts (b). The line segment BC goes from one point of the circle, through the centre, to the other side. It is a **diameter** of the circle. We also call its length the diameter, and we write $d$ for it. The diameter is the length across the circle at its widest place. A plate "24 cm across" has a diameter of 24 cm.
-
-The diameter BC is made of two radii, OB and OC. The marks on them show that they are the same length. This gives the first rule of the chapter.
 
 ::: proposition prop:circum-diameter (Diameter and radius)
 The diameter of a circle is two times its radius, and the radius is half of the diameter:
@@ -49,10 +47,10 @@ A paper circle has no mark at its centre. You can find the centre by folding. In
 (a) Fold the circle in half: the fold is a diameter. (b) Fold it again in another direction. The two folds cross at the centre.
 :::
 
-Fold the circle in half once and open it. Then fold it in half in another direction and open it again. Each fold is a diameter, and each diameter goes through the centre. Two different diameters cross at one point, so that point is the centre.
+Fold the circle in half once and open it. Then fold it in half in another direction and open it again. Two different diameters cross at one point, so that point is the centre.
 
 ::: pitfall pit:circum-r-or-d (Radius or diameter?)
-Read each question with care. A wheel "6 cm across" has a diameter of 6 cm and a radius of 3 cm. A compass "opened to 6 cm" draws a circle with a radius of 6 cm, and its diameter is 12 cm. The diameter is the long one: it goes all the way across.
+Read each question with care. A wheel "6 cm across" has a diameter of 6 cm and a radius of 3 cm. A compass "opened to 6 cm" draws a circle with a radius of 6 cm, and its diameter is 12 cm.
 :::
 
 ::: check chk:circum-parts

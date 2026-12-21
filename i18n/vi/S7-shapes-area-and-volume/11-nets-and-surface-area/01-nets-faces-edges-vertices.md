@@ -1,13 +1,13 @@
 ---
 title: "Mặt, cạnh và đỉnh"
 source: content/S7-shapes-area-and-volume/11-nets-and-surface-area/01-nets-faces-edges-vertices.md
-source_hash: "bf122f05"
+source_hash: "ae233510"
 translator: agent
 reviewed_by: ""
 ---
 
 
-Một cái hộp, một con xúc xắc và một cái lều có các mặt phẳng. Trong mục này, bạn học tên gọi cho các đường và các góc của những khối hình này, và bạn đếm chúng.
+Một cái hộp, một con xúc xắc và một cái lều có các mặt phẳng.
 
 ## Các phần của một khối hình
 
@@ -53,7 +53,7 @@ Hãy đếm các mặt, các đỉnh và các cạnh của những khối hình 
 | hình chóp đáy vuông | 5 | 5 | 8 |
 | hình chóp tam giác | 4 | 4 | 6 |
 
-Với một hình lăng trụ, có một cách đếm nhanh. Giả sử đầu của hình lăng trụ là một đa giác có $n$ cạnh.
+Với một hình lăng trụ, có một cách đếm nhanh.
 
 ::: proposition prop:nets-prism (Các phần của một hình lăng trụ)
 Một hình lăng trụ có hai đầu là đa giác $n$ cạnh thì có $n + 2$ mặt, $2 \times n$ đỉnh và $3 \times n$ cạnh.
@@ -69,7 +69,7 @@ Với hình lăng trụ lục giác, $n = 6$. Nó có $6 + 2 = 8$ mặt, 12 đ�
 
 Lấy số mặt ở một hàng của bảng. Cộng thêm số đỉnh, rồi trừ đi số cạnh. Với khối lập phương, $6 + 8 - 12 = 2$. Với hình chóp đáy vuông, $5 + 5 - 8 = 2$. Hãy thử các hàng khác. Lần nào bạn cũng được 2.
 
-Điều này đúng với mọi khối hình có các mặt phẳng và không có lỗ thủng. Nhà toán học Leonhard Euler đã viết về nó năm 1750, và nó được gọi là công thức Euler [@richeson2008]. Ta không chứng minh nó trong cuốn sách này, nhưng bạn có thể dùng nó để kiểm tra một phép đếm. Nếu bạn đếm các phần của một khối hình và kết quả không phải là 2, hãy đếm lại.
+Điều này đúng với mọi khối hình có các mặt phẳng và không có lỗ thủng. Nó được gọi là công thức Euler [@richeson2008]. Ta không chứng minh nó trong cuốn sách này, nhưng bạn có thể dùng nó để kiểm tra một phép đếm.
 
 ::: check chk:nets-parts
 1. Một hình lăng trụ tam giác có bao nhiêu mặt, bao nhiêu đỉnh và bao nhiêu cạnh? Hãy kiểm tra đáp số bằng công thức Euler.
