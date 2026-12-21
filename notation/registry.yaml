@@ -6271,11 +6271,11 @@ symbols:
     volume: F5
   - latex: '\mathrm{P}^{.}'
     meaning: the sets decided in polynomial time by oracle machines with the oracle A, as P^A
-    concept: oracle-machine
+    concept: complexity-class-p
     volume: F5
   - latex: '\mathrm{NP}^{.}'
     meaning: the sets with a polynomial-time verifier that may query the oracle A, as NP^A
-    concept: oracle-machine
+    concept: complexity-class-np
     volume: F5
   - latex: 'z_{., ., .}'
     meaning: the variable z_{t, x, sigma} of the bounded tableau, true when cell x holds sigma after t steps

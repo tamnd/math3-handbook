@@ -18,7 +18,7 @@ For $B$ let $L_B = \{ 1^n : B \text{ has a word of length } n \}$, which is in $
 One oracle machine with the two oracles of @thm:pnp-baker-gill-solovay. With $A = \mathrm{BH}_2$ one query settles an exponential run, and $\mathrm{P}^A = \mathrm{NP}^A$. With $B$, the witness for $1^n \in L_B$ hides among $2^n$ words, and $\mathrm{P}^B \ne \mathrm{NP}^B$.
 :::
 
-A proof *relativizes* if it stays correct when every machine in it gets the same oracle. Simulation and diagonalization relativize, since the universal machine passes the queries on; for example, the halting problem for oracle machines is not computable in $A$ (@thm:ahier-jump). A relativizing proof of $\mathrm{P} \ne \mathrm{NP}$ would prove $\mathrm{P}^A \ne \mathrm{NP}^A$, and one of $\mathrm{P} = \mathrm{NP}$ would prove $\mathrm{P}^B = \mathrm{NP}^B$. So simulation and diagonalization, by themselves, cannot settle P against NP.
+A proof *relativizes* if it stays correct when every machine in it gets the same oracle. Simulation and diagonalization relativize, since the universal machine passes the queries on. A relativizing proof of $\mathrm{P} \ne \mathrm{NP}$ would prove $\mathrm{P}^A \ne \mathrm{NP}^A$, and one of $\mathrm{P} = \mathrm{NP}$ would prove $\mathrm{P}^B = \mathrm{NP}^B$. So simulation and diagonalization cannot settle P against NP.
 
 ::: check chk:pnp-relativize
 1. Why does $\mathrm{P}^{\mathrm{BH}_2}$ contain $\mathrm{BH}_2$, while P does not?

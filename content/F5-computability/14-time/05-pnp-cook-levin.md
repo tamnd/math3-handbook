@@ -6,7 +6,7 @@ Church's theorem wrote a run as a first-order sentence (@prop:rice-tableau-sente
 
 Let $M$ be a one-way machine with $g = |\Gamma| \ge 2$ tape symbols and $q = |Q|$ states. A *cell symbol* is $(\mathord{-}, a)$, a cell without the head, or $(p, a)$, the head in the state $p$; there are $s = g(q + 1)$ of them. $(p, a)$ is *halting* if $\delta(p, a)$ is undefined. In $T$ steps the head visits only the cells $0, \dots, T$.
 
-The *local rule* $f$ gives the symbol of cell $x$ after a step from the symbols $l$, $c$ and $r$ of the cells $x - 1$, $x$ and $x + 1$, when at most one of them holds the head; there is no $l$ at cell $0$ and no $r$ at cell $T$.
+The *local rule* $f$ gives the symbol of cell $x$ after a step from the symbols $l$, $c$ and $r$ of the cells $x - 1$, $x$ and $x + 1$, when at most one holds the head. Cell $0$ has no $l$, and cell $T$ no $r$.
 
 1. If $c = (p, a)$ is halting, then $f = c$. If $\delta(p, a) = (b, \mathrm{L}, p')$ at cell $0$, then $f = (p', b)$. Otherwise $\delta(p, a) = (b, D, p')$ gives $f = (\mathord{-}, b)$.
 2. If $c = (\mathord{-}, a)$ and $l = (p, e)$ with $\delta(p, e) = (b, \mathrm{R}, p')$, then $f = (p', a)$.
@@ -28,7 +28,7 @@ Then $\varphi$ is satisfiable exactly when $M$ halts on $u y$ within $T$ steps f
 :::
 
 ::: proof
-For a word $y$ let $h$ be the number of steps of $M$ on $u y$, with $h = \infty$ if it does not halt, and let $R_t$ be the row of cell symbols of the configuration after $\min(t, h)$ steps, on the cells $0, \dots, T$. The invariant is: $R_t$ has exactly one head, at a cell $\le \min(t, h)$; each step moves the head by at most one cell. We claim that $f$ maps the windows of $R_t$ to $R_{t + 1}$ for $t < T$. If $t \ge h$, cases 1 and 4 copy every cell. If $t < h$, the head is at a cell $\le t \le T - 1$; case 1 writes the cell it leaves or keeps the head at cell $0$, cases 2 and 3 move it, and case 4 copies the rest. The cell $T + 1$ never holds the head, so the missing $r$ at $x = T$ loses nothing.
+For a word $y$ let $h$ be the number of steps of $M$ on $u y$, with $h = \infty$ if it does not halt. Let $R_t$ be the row of cell symbols after $\min(t, h)$ steps, on the cells $0, \dots, T$. The invariant is: $R_t$ has exactly one head, at a cell $\le \min(t, h)$; each step moves the head by at most one cell. We claim that $f$ maps the windows of $R_t$ to $R_{t + 1}$ for $t < T$. If $t \ge h$, cases 1 and 4 copy every cell. If $t < h$, the head is at a cell $\le t \le T - 1$; case 1 writes the cell it leaves or keeps the head at cell $0$, cases 2 and 3 move it, and case 4 copies the rest. The cell $T + 1$ never holds the head, so the missing $r$ at $x = T$ loses nothing.
 
 If $h \le T$, set $z_{t, x, \sigma}$ true exactly when cell $x$ of $R_t$ is $\sigma$. Then (a) and (b) hold, (c) by the claim, and (d) since $R_T$ is the halting configuration. Conversely, let an assignment satisfy $\varphi$. By (a) each cell of each row has exactly one symbol, and by (b) row $0$ is $R_0$ for the word $y$ that it holds in the cells $|u|, \dots, |u| + m - 1$. By induction on $t$, row $t$ is $R_t$: its windows have at most one head by the invariant, so (c) forces row $t + 1$ to be $R_{t + 1}$ by the claim. By (d), $R_T$ has a halting symbol. If $h > T$, then $R_T$ is the configuration after $T$ steps, and its head is on a symbol with a row of $\delta$. So $h \le T$.
 :::
@@ -45,7 +45,7 @@ The four terms count (a), (b), (c) and (d). In (c) the cells $0$ and $T$ have pa
 
 This proves the theorem of Cook and Levin, that CNF-SAT is NP-complete (@thm:ckl-cook-levin). CNF-SAT is in NP by @prop:ckl-sat-in-np. Let $A \in \mathrm{NP}$, and let $M$ and $p$ be built as in the proof of @prop:pnp-np-sigma-one, 1 ⇒ 2, so that $M$ halts on $x \# y$ within $p(|x|)$ steps or not at all. By @thm:turm-one-way, part 2, $M$ may be one-way. For $|x| = n$ put $u = x \#$, $m = p(n)$ and $T = n + 1 + p(n)$, so that $|u| + m = T$. Then $x \in A$ exactly when the formula $\varphi$ is satisfiable. It has $O(T^2)$ clauses of at most $s$ literals, written in time polynomial in $n$, so $x \mapsto \varphi$ reduces $A$ to CNF-SAT in polynomial time.
 
-Cook proved the theorem in 1971 [@cook1971], and Levin independently [@levin1973]. The legal windows of D12 (@def:ckl-window) are the clauses (c).
+The legal windows of D12 (@def:ckl-window) are the clauses (c).
 
 ::: algorithm alg:pnp-tableau (Write the bounded tableau)
 Input: a one-way machine $M$, a word $u$, a number $m$ of free cells and $T \ge 1$ with $|u| + m \le T + 1$.
@@ -55,6 +55,30 @@ Input: a one-way machine $M$, a word $u$, a number $m$ of free cells and $T \ge 
 :::
 
 ```go file=examples/F5/time/tableau.go region=next
+if c.State != "" {
+    a, ok := tb.M.Delta[tm.Key{State: c.State, Sym: c.C}]
+    switch {
+    case !ok:
+        return c // the run has halted: the cell is copied
+    case a.Move == tm.L && l == nil:
+        return Sym{a.Next, a.Write} // a move left at cell 0 stays
+    default:
+        return Sym{"", a.Write} // the head leaves the cell
+    }
+}
+if l != nil && l.State != "" {
+    a, ok := tb.M.Delta[tm.Key{State: l.State, Sym: l.C}]
+    if ok && a.Move == tm.R {
+        return Sym{a.Next, c.C} // the head comes from the left
+    }
+}
+if r != nil && r.State != "" {
+    a, ok := tb.M.Delta[tm.Key{State: r.State, Sym: r.C}]
+    if ok && a.Move == tm.L {
+        return Sym{a.Next, c.C} // the head comes from the right
+    }
+}
+return c
 ```
 
 `Build` writes the formula, and `Solve` runs DPLL (@alg:bool-dpll). Our example is the one-way machine Parity. It moves right in the states $E$ and $O$ and switches between them at each $1$. At a blank, $E$ moves on forever and $O$ moves left into the halting state $H$. So it halts on $w$ exactly when $w$ has an odd number of $1$s, after $|w| + 1$ steps. Here $g = 3$, $q = 3$ and $s = 12$ (@fig:pnp-tableau, @fig:pnp-clauses).

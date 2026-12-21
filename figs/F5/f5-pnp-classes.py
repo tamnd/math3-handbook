@@ -27,9 +27,9 @@ REGIONS = [  # x0, y0, x1, y1, name, fill
 
 @figure("f5-pnp-classes", size=(FULL, 2.0), alt=ALT)
 def classes(c):
-    c.view(-0.3, 11.8, -0.3, 4.2)
-    c.rounded_rect(-0.2, -0.2, 11.7, 4.1, 0.2, color="muted", width=0.5)
-    c.label((-0.05, 3.95), r"\text{all sets}", pos="below right", size="scriptsize", color="muted")
+    c.view(-0.3, 11.8, -0.3, 4.35)
+    c.rounded_rect(-0.2, -0.2, 11.7, 4.25, 0.2, color="muted", width=0.5)
+    c.label((-0.05, 4.1), r"\text{all sets}", pos="below right", size="scriptsize", color="muted")
     for x0, y0, x1, y1, name, k in REGIONS:
         c.rounded_rect(x0, y0, x1, y1, 0.2, color="ink", width=0.6, fill=tint("accent", k))
         c.label((x1 - 0.1, y1 - 0.05), name, pos="below left", size="footnotesize")

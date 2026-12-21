@@ -37,7 +37,7 @@ Inputs and outputs are numbers in binary, and $n$ is the length of the input.
 2. We follow @thm:turm-regm-simulates with the base $d = 2^b \ge |\Gamma|$ and the tape in the numbers $L$ and $R$ of @eq:turm-move-numbers. Multiplying by $d$ is $b$ instructions $\mathrm{add}(i, i, i)$, $\lfloor R / d \rfloor$ is $b$ instructions $\mathrm{half}$, and $R \bmod d = R \mathbin{\dot -} d \lfloor R / d \rfloor$. So each step of $M$ costs at most $c$ instructions. The cells that are not blank lie in at most $n + t$ cells, so each instruction is charged at most $1 + 3b(n + t + 2)$.
 :::
 
-So a set is in P exactly when a register program decides it with logarithmic cost bounded by a polynomial in $n$: part 2 gives the program, and part 1 with @thm:pnp-multitape gives one tape in time $O((n + C)^4)$.
+So a set is in P exactly when a register program decides it with logarithmic cost bounded by a polynomial in $n$. Part 2 gives the program, and part 1 with @thm:pnp-multitape gives one tape in time $O((n + C)^4)$.
 
 ## Unit cost
 
@@ -56,7 +56,7 @@ After $r$ passes through lines $3$ to $5$, of three instructions each, $R_1 = n 
 On the input $10$, `Run` gives Square the unit cost $34$ and the logarithmic cost $4188$, with $1025$ digits of output (@fig:pnp-unit-cost). Without $\mathrm{mul}$ the two costs are polynomially related (@exr:pnp-unit-add).
 
 ::: figure fig:pnp-unit-cost {fig=f5-pnp-unit-cost width=1.0}
-Square on the inputs $n = 0, \dots, 10$, on a logarithmic scale. The unit cost $3n + 4$ grows slowly, while the length $2^n + 1$ of the output and the logarithmic cost double with each $n$. At $n = 10$ they are $34$, $1025$ and $4188$.
+Square on the inputs $n = 0, \dots, 10$, on a logarithmic scale. The unit cost $3n + 4$ grows slowly, while the length $2^n + 1$ of the output and the logarithmic cost double with each $n$.
 :::
 
 The **Cobham-Edmonds thesis** says that the problems that can be solved in practice are those in P [@cobham1965; @edmonds1965]. Like the Church-Turing thesis (@def:murec-church-turing) it cannot be proved, and $n^{100}$ steps are polynomial but too many.

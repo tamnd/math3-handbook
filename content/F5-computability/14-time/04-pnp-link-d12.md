@@ -4,7 +4,7 @@ title: "Link: P and NP in D12"
 
 ## The classes of D12 {#sec:pnp-link-classes link=D12}
 
-This section links to D12, Chapters 11 and 12; nothing later depends on it. D12 defines [[complexity-class-p|the class P]] with one-tape machines (@def:npc-class-p), as in @def:pnp-time-class. A [[np-verifier|verifier]] for $A$ is a machine $V$ with two inputs that runs in polynomial time, with a polynomial $p$, such that $x \in A$ exactly when $V(x, y) = 1$ for some $y$ with $|y| \le p(|x|)$ (@def:npc-verifier). [[complexity-class-np|The class NP]] is the class of the sets with a verifier (@def:npc-class-np). A [[polynomial-time-reduction|reduction in polynomial time]] is a many-one reduction computed in polynomial time (@def:npc-reduction), and [[np-complete|NP-complete]] sets are defined from it (@def:npc-complete).
+This section links to D12, Chapters 11 and 12. D12 defines [[complexity-class-p|the class P]] with one-tape machines (@def:npc-class-p), as in @def:pnp-time-class. A [[np-verifier|verifier]] for $A$ is a machine $V$ with two inputs that runs in polynomial time, with a polynomial $p$, such that $x \in A$ exactly when $V(x, y) = 1$ for some $y$ with $|y| \le p(|x|)$ (@def:npc-verifier). [[complexity-class-np|The class NP]] is the class of the sets with a verifier (@def:npc-class-np). A [[polynomial-time-reduction|reduction in polynomial time]] is a many-one reduction computed in polynomial time (@def:npc-reduction), and [[np-complete|NP-complete]] sets are defined from it (@def:npc-complete).
 
 A set is c.e. exactly when it is the set of $x$ for which some $y$ satisfies a decidable relation (form 4 of @thm:cenum-equivalent-forms). NP is the same with polynomial bounds on $y$ and on the time.
 
