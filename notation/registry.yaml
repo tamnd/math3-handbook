@@ -2387,6 +2387,8 @@ symbols:
         meaning: the log-likelihood of a mixture for the data
       - scope: F5/14-time
         meaning: the binary length of a natural number x, with ell(0) = 0
+      - scope: C4/11-stochastic-gradient
+        meaning: 'the logistic loss $\log(1 + e^{-m})$ of the margin $m$'
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -4016,6 +4018,9 @@ symbols:
     meaning: the block size of a blocked algorithm
     concept: blocked-algorithm
     volume: C3
+    local:
+      - scope: C4/11-stochastic-gradient
+        meaning: 'the size of a mini-batch'
   - latex: '\lambda'
     meaning: the largest entry off the diagonal in column k of the active block, in Bunch-Kaufman pivoting
     concept: bunch-kaufman-pivoting
@@ -4062,6 +4067,9 @@ symbols:
     meaning: the superdiagonal entry b_(i,i+1) of an upper bidiagonal matrix B
     concept: bidiagonal-matrix
     volume: C3
+    local:
+      - scope: C4/11-stochastic-gradient
+        meaning: 'the term $f_i$ of a finite sum $f = \frac1n \sum_i f_i$'
   - latex: 'A_k'
     meaning: the truncated SVD of rank k of a matrix A
     concept: truncated-svd
@@ -4529,6 +4537,8 @@ symbols:
         meaning: the bound L_T of Chaitin's theorem for a theory T
       - scope: C5/09-spectral-clustering
         meaning: the normalized Laplacian L_sym = D^(-1/2) L D^(-1/2) and the random walk Laplacian L_rw = D^(-1) L of a weighted graph
+      - scope: C4/11-stochastic-gradient
+        meaning: the constant of smoothness L_max of all the terms f_i of a finite sum
   - latex: 'r_{.}'
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
@@ -4577,6 +4587,8 @@ symbols:
         meaning: 'the condition number $\lambda_n/\lambda_1$'
       - scope: C4
         meaning: 'the condition number L/mu of an L-smooth, mu-strongly convex function'
+      - scope: C4/11-stochastic-gradient
+        meaning: 'the ratio $L/\mu$ with the constant $L$ of the terms'
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -4767,6 +4779,8 @@ symbols:
         meaning: the central idempotent of the group algebra for an irreducible character chi, as e_\chi
       - scope: D4/04-random-graphs
         meaning: the number of edges of a graph H, as e_H
+      - scope: C4/11-stochastic-gradient
+        meaning: the start error e_0 = (x_0 - abar)^2 of SGD on the mean example
   - latex: '\operatorname{Res}(.)'
     meaning: the resultant of two polynomials f and g, as Res(f, g)
     concept: resultant
@@ -5537,6 +5551,8 @@ symbols:
     local:
       - scope: F5/12-kolmogorov-complexity
         meaning: the Sigma_1 formula eta(u, v) that defines the pairs (n, L) with C(str(n)) <= L
+      - scope: C4/11-stochastic-gradient
+        meaning: 'the step of SVRG and of AdaGrad'
   - latex: '\varepsilon'
     meaning: the counit of an adjunction, a natural transformation from F G to the identity
     concept: adjunction-counit
@@ -6503,6 +6519,54 @@ symbols:
     meaning: the scaled multiplier u_k = y_k/rho of ADMM
     concept: admm
     volume: C4
+  # C4 Optimization, Chapter 11
+  - latex: '\sigma^2(.)'
+    meaning: the variance sigma^2(x) of the stochastic gradient at x
+    concept: stochastic-gradient
+    volume: C4
+  - latex: '\bar a'
+    meaning: the mean of the numbers a_1, ..., a_n of the mean example
+    volume: C4
+  - latex: 'i_k'
+    meaning: the random index of SGD at step k
+    concept: stochastic-gradient-descent
+    volume: C4
+  - latex: 'F'
+    meaning: the floor alpha sigma^2/(2 - alpha) of a constant step on the mean example
+    volume: C4
+  - latex: '\bar x_k'
+    meaning: the average of the iterates x_1, ..., x_k
+    concept: iterate-averaging
+    volume: C4
+  - latex: '\tilde x'
+    meaning: the snapshot of SVRG
+    concept: svrg
+    volume: C4
+  - latex: 'G_{k,j}'
+    meaning: the sum of the squares of the entries j of the first k + 1 stochastic gradients, in AdaGrad
+    concept: adagrad
+    volume: C4
+  - latex: 'm_k'
+    meaning: the mean with exponential weights of the gradients in Adam
+    concept: adam-method
+    volume: C4
+    local:
+      - scope: C4/08-newton-quasi-newton
+        meaning: 'the quadratic model $m_k(p)$ of $f$ around the point $x_k$'
+      - scope: P3/09-conditional-expectations
+        meaning: the conditional mean of the state in the Kalman filter
+  - latex: 'v_k'
+    meaning: the mean with exponential weights of the squares of the gradients in Adam
+    concept: adam-method
+    volume: C4
+  - latex: '\beta_1'
+    meaning: the weight of the mean of the gradients in Adam
+    concept: adam-method
+    volume: C4
+  - latex: '\beta_2'
+    meaning: the weight of the mean of the squares of the gradients in Adam
+    concept: adam-method
+    volume: C4
   # N6 Measure, Chapter 11
   - latex: 'S^{n-1}'
     meaning: the unit sphere of R^n, the vectors of length 1
@@ -6964,6 +7028,8 @@ symbols:
         scope: P3/12-markov-processes
       - scope: C4/10-proximal-methods
         meaning: the parameter rho > 0 of the augmented Lagrangian in ADMM
+      - scope: C4/11-stochastic-gradient
+        meaning: 'the factor of SVRG for one epoch'
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -7067,6 +7133,8 @@ symbols:
     local:
       - scope: C5/10-random-projections
         meaning: the k by d matrix of independent standard normal numbers of a random projection
+      - scope: C4/11-stochastic-gradient
+        meaning: 'a bound on the root mean square of the stochastic gradients'
   # G5 Algebraic Topology, Chapter 4
   - latex: '\tilde{X}'
     meaning: a covering space of X

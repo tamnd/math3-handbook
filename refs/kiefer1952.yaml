@@ -1,0 +1,12 @@
+key: kiefer1952
+type: article
+authors: [Jack Kiefer, Jacob Wolfowitz]
+title: Stochastic estimation of the maximum of a regression function
+journal: The Annals of Mathematical Statistics
+volume: 23
+number: 3
+year: 1952
+pages: 462-466
+doi: 10.1214/aoms/1177729392
+open: true
+note: Finds the maximum of a function observed with noise by steps along differences of noisy values, the first stochastic approximation method that uses estimates of a derivative.

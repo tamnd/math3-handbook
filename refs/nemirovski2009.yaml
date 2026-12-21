@@ -1,0 +1,12 @@
+key: nemirovski2009
+type: article
+authors: [Arkadi Nemirovski, Anatoli Juditsky, Guanghui Lan, Alexander Shapiro]
+title: Robust stochastic approximation approach to stochastic programming
+journal: SIAM Journal on Optimization
+volume: 19
+number: 4
+year: 2009
+pages: 1574-1609
+doi: 10.1137/070704277
+open: false
+note: Shows that the steps c/k of stochastic approximation can be very slow when c is too small for the strong convexity, and that longer steps with averaging give the rate 1/sqrt(k) for convex problems with constants that do not depend on such a guess.
