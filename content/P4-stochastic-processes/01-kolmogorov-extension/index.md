@@ -34,4 +34,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-From G1 you need Polish spaces (Chapter 11). From N3 you need compact metric spaces and total boundedness (Chapter 4). From N6 you need the π-λ theorem (Chapter 2), the extension of a premeasure (Chapter 3) and the product σ-algebra (Chapter 7). From P3 you need laws and π-systems (Chapter 1), Kolmogorov's theorem on $\mathbb{R}^{\mathbb{N}}$ and the 0-1 laws (Chapter 3), Gaussian vectors (Chapter 7), probability kernels (Chapter 9), Pólya's urn (Chapter 11), the canonical chain (Chapter 12) and Brownian motion (Chapter 13).
+From G1 you need Polish spaces (Chapter 11). From N3 you need compact metric spaces and total boundedness (Chapter 4). From N6 you need the π-λ theorem (Chapter 2), the extension of a premeasure (Chapter 3) and the product σ-algebra (Chapter 7). From P3 you need laws and π-systems (Chapter 1), Kolmogorov's theorem on $\mathbb{R}^{\mathbb{N}}$ and the 0-1 laws (Chapter 3), Gaussian vectors (Chapter 7) and probability kernels (Chapter 9). You also need Pólya's urn (Chapter 11), the canonical chain (Chapter 12) and Brownian motion (Chapter 13).

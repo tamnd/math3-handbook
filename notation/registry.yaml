@@ -695,6 +695,8 @@ symbols:
         meaning: the Schur complement A_22 - A_21 A_11^(-1) A_12 of the block A_11
       - scope: N7/03-bounded-operators
         meaning: the right shift on a sequence space
+      - scope: P4/01-kolmogorov-extension
+        meaning: a Polish state space
       - scope: C5/10-random-projections
         meaning: a sketch matrix, a random matrix with m rows that multiplies a tall matrix or a vector of length n
       - scope: C5/06-model-selection
@@ -2162,6 +2164,8 @@ symbols:
     local:
       - meaning: the law of X, the probability B \mapsto \mathbb{P}(X \in B)
         scope: P3/01-measure-foundations
+      - meaning: the law of a process on E^T
+        scope: P4/01-kolmogorov-extension
   - latex: 'X \sim \mu'
     meaning: the random variable X has the distribution μ
     concept: distribution
@@ -4159,6 +4163,8 @@ symbols:
     local:
       - scope: T4/04-mordell
         meaning: the point (0, 0) of order 2 on y^2 = x^3 + ax^2 + bx
+      - scope: P4/01-kolmogorov-extension
+        meaning: the index set of a process
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -4669,7 +4675,7 @@ symbols:
     concept: jeffreys-prior
     volume: P2
     local:
-      - meaning: the restriction of a function on T to a set J of times
+      - meaning: the coordinate at t, and the restriction to J \subseteq T
         scope: P4/01-kolmogorov-extension
   - latex: 'B_{01}'
     meaning: the Bayes factor of the model M_0 against the model M_1
@@ -6471,6 +6477,8 @@ symbols:
         meaning: the operator of the string on L^2[0, 1], with the kernel min(x, y) - xy
       - scope: G5
         meaning: the Klein bottle, the square with the word a b a b^{-1}
+      - scope: P4/01-kolmogorov-extension
+        meaning: a covariance function, its matrix on J, and the mean vector on J
       - scope: C5/11-kernel-methods
         meaning: the Gram matrix (k(x_i, x_j)) of a kernel at the data points
   # F5 Computability, Chapters 7 and 8
@@ -7486,6 +7494,18 @@ symbols:
   - latex: '\nu_{t_1 \ldots t_k}'
     meaning: a law on E^k for a list of k distinct times
     concept: projective-measure-family
+    volume: P4
+  - latex: '\mathcal{A}'
+    meaning: the algebra of measurable cylinders of E^T
+    concept: cylinder-sigma-algebra
+    volume: P4
+  - latex: '\mu_0'
+    meaning: the finitely additive function on the cylinder algebra that a projective family gives
+    concept: kolmogorov-extension-theorem
+    volume: P4
+  - latex: 'X_t'
+    meaning: the canonical process, X_t(\omega) = \omega(t)
+    concept: canonical-process
     volume: P4
   - latex: '\mathcal{E}_X'
     meaning: the exchangeable σ-algebra of a sequence X

@@ -12,7 +12,7 @@ Let $(E, \mathcal{E})$ be a measurable space and $T$ a nonempty set. For each $A
 Let $\mathcal{G}$ be the family of sets $A \subseteq E^T$ of the form $\pi_{T_0}^{-1}(B)$ with $T_0$ countable and $B \in \mathcal{E}^{\otimes T_0}$. Each measurable cylinder is in $\mathcal{G}$, with a finite $T_0$. If $A = \pi_{T_0}^{-1}(B)$, then $E^T \setminus A = \pi_{T_0}^{-1}(E^{T_0} \setminus B)$. Let $A_n = \pi_{T_n}^{-1}(B_n)$ for $n \ge 1$, and let $U = \bigcup_n T_n$, a countable set. The restriction from $U$ to $T_n$ is measurable, as in part 1 of @prop:kext-cylinder-product. So $A_n = \pi_U^{-1}(C_n)$ with $C_n \in \mathcal{E}^{\otimes U}$, and $\bigcup_n A_n = \pi_U^{-1}(\bigcup_n C_n)$. So $\mathcal{G}$ is a σ-algebra that contains the measurable cylinders, and it contains $\mathcal{E}^{\otimes T}$ by @prop:kext-cylinder-product. The last claim holds since $\omega' \in A$ depends on $\omega'|_{T_0} = \omega|_{T_0}$ only.
 :::
 
-For $T = \mathbb{N}$ the theorem says nothing. For $T = [0, 1]$ it says a lot. @fig:kext-countable shows the reason.
+For $T = \mathbb{N}$ the theorem says nothing. For $T = [0, 1]$ it has strong consequences. @fig:kext-countable shows the reason.
 
 ::: figure fig:kext-countable {fig=p4-kext-countable width=1.0 panels=2}
 Paths that agree on a countable set. (a) A continuous path $\omega$ and the path $\omega'$ that differs from it at the one time $s$. (b) The path $\omega$ and a second path $\omega''$ that agrees with it at the first $16$ points of a sequence $T_0$ and is far from it elsewhere.

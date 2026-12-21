@@ -26,7 +26,7 @@ title: Summary
 | $K$, $K_J$, $m_J$ | a covariance function, its matrix on $J$, and the mean vector on $J$ | @sec:kext-projective |
 | $S$ | a Polish state space | @sec:kext-extension |
 | $\mathcal{A}$, $\mu_0$ | the algebra of measurable cylinders and the function on it | @sec:kext-extension |
-| $X_t(\omega) = \omega(t)$ | the canonical process | @sec:kext-canonical |
+| $X_t$ | the canonical process, $X_t(\omega) = \omega(t)$ | @sec:kext-canonical |
 | $T_0$ | a countable set of coordinates on which an event depends | @sec:kext-countable |
 | $P_n$ | the kernel of step $n$, from $E^{n+1}$ to $E$ | @sec:kext-ionescu |
 | $\lambda_n$ | the law of the first $n + 1$ terms of a sequence | @sec:kext-ionescu |
