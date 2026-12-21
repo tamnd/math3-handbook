@@ -10,11 +10,11 @@ This book starts from a model and computes what the data will look like. P2 goes
 
 ## P3 Probability Theory
 
-This book proves its general theorems for discrete laws and laws with a density, and it says where the general proof waits. P3 gives those proofs on the ground of measure theory. It proves the strong law for every law with a mean, and the central limit theorem under Lindeberg's condition with characteristic functions. It proves that the conditional expectation given a σ-algebra of Section 8.6 exists, and it builds martingales from it. Its milestone is Doob's martingale convergence theorem. P3 cites sections of all four parts of this book, from the Vitali set of Section 1.8 to the convergence of Markov chains of Section 12.7. It needs N6 Measure as well.
+This book proves its general theorems in special cases, such as discrete laws, laws with a density or variables with a fourth moment. It says where the general proof waits. P3 gives those proofs on the ground of measure theory. It proves the strong law for every law with a mean, and the central limit theorem under Lindeberg's condition with characteristic functions. It proves that the conditional expectation given a σ-algebra of Section 8.6 exists, and it builds martingales from it. Its milestone is Doob's martingale convergence theorem. P3 cites sections of all four parts of this book, from the Vitali set of Section 1.8 to the convergence of Markov chains of Section 12.7. It needs N6 Measure as well.
 
 ## D12 Algorithms
 
-D12 asks how fast a problem can be solved, and it proves its answers. This book is its only prerequisite. The expected running time of a randomized algorithm, such as quicksort with a random pivot or a hash table, is an expectation, and D12 computes it with indicators and the linearity of Section 4.4. Its milestone is the theorem of Cook and Levin: the satisfiability of Boolean formulas is NP-complete. It also uses D1, Chapters 9 to 12, 15 and 16, which this book assumes.
+D12 asks how fast a problem can be solved, and it proves its answers. This book is its only prerequisite. The expected running time of a randomized algorithm, such as quicksort with a random pivot or a hash table, is an expectation, and D12 computes it with indicators and the linearity of Section 4.4. Its milestone is the theorem of Cook and Levin: the satisfiability of Boolean formulas is NP-complete. It also uses D1, most of all Chapters 9 to 13, 15 and 16, and this book assumes D1 too.
 
 ## P5 Information Theory
 
@@ -30,7 +30,7 @@ T20 will ask questions of averages about numbers, such as the average rank of an
 
 ## Beside this book
 
-N6 Measure builds the Lebesgue integral, and it is written. Ten of its sections are links to this book. They write the probabilities, random variables and expectations of this book in the language of measure, and Section 7.8 of N6 proves the strong law for every law with a mean. A1 Linear Algebra continues Sections 8.5 and 12.2: a conditional expectation is an orthogonal projection, and a stationary law is an eigenvector of a matrix.
+N6 Measure builds the Lebesgue integral, and it is written. Eleven of its sections are links to this book. They write the probabilities, random variables and expectations of this book in the language of measure. One of them, Section 7.8 of N6, proves the strong law for every law with a mean. A1 Linear Algebra continues Sections 8.5 and 12.2: a conditional expectation is an orthogonal projection, and a stationary law is an eigenvector of a matrix.
 
 ## Further on
 

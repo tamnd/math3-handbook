@@ -4,7 +4,7 @@ title: Are you ready?
 
 This test checks the skills that this book uses from N1 Calculus and D1 Discrete Mathematics, and a few from F1 Proofs. It has 15 questions. Do them with a pencil and no computer. Most people need about 40 minutes. The answers are at the back of the book, in @sec:p1-answers, and each answer names the section that teaches the skill.
 
-If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1, 2 and 8 are needed from Chapter 1 on, and Question 3 from Chapter 2. Questions 4, 5 and 9 are needed for Chapter 4, and Question 11 for Chapters 3, 4 and 6. Questions 10, 12 and 13 are needed for Chapters 5, 6 and 9. Questions 6, 7, 14 and 15 are needed for Chapters 11 and 12.
+If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1, 2 and 9 are needed from Chapter 1 on, Question 3 from Chapter 2, and Question 8 from Chapter 3. Questions 4 and 5 are needed for Chapter 4, and Question 11 for Chapters 3, 4 and 6. Question 10 is needed for Chapters 5 and 9, Question 12 for Chapter 6, and Question 13 for Chapters 5 and 11. Question 14 is needed for Chapters 10 and 11, Question 15 for Chapters 11 and 12, and Questions 6 and 7 for Chapter 12.
 
 ## Counting and finite probability
 

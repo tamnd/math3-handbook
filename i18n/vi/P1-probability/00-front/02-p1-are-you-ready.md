@@ -1,14 +1,14 @@
 ---
 title: Bạn đã sẵn sàng chưa?
 source: content/P1-probability/00-front/02-p1-are-you-ready.md
-source_hash: "906b1756"
+source_hash: "a6987d96"
 translator: agent
 reviewed_by: ""
 ---
 
 Bài kiểm tra này kiểm tra các kỹ năng mà cuốn sách dùng từ N1 Giải tích và D1 Toán rời rạc, và một vài kỹ năng từ F1 Chứng minh. Bài có 15 câu hỏi. Hãy làm bằng bút chì, không dùng máy tính. Phần lớn mọi người cần khoảng 40 phút. Đáp án ở cuối sách, trong @sec:p1-answers, và mỗi đáp án ghi tên mục dạy kỹ năng đó.
 
-Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn sai một câu, hãy đọc mục mà đáp án của nó ghi tên trước khi bạn đến chương của cuốn sách này cần đến kỹ năng đó. Các câu 1, 2 và 8 cần từ Chương 1 trở đi, và câu 3 cần từ Chương 2. Các câu 4, 5 và 9 cần cho Chương 4, và câu 11 cần cho các Chương 3, 4 và 6. Các câu 10, 12 và 13 cần cho các Chương 5, 6 và 9. Các câu 6, 7, 14 và 15 cần cho các Chương 11 và 12.
+Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn sai một câu, hãy đọc mục mà đáp án của nó ghi tên trước khi bạn đến chương của cuốn sách này cần đến kỹ năng đó. Các câu 1, 2 và 9 cần từ Chương 1 trở đi, câu 3 cần từ Chương 2, và câu 8 cần từ Chương 3. Các câu 4 và 5 cần cho Chương 4, và câu 11 cần cho các Chương 3, 4 và 6. Câu 10 cần cho các Chương 5 và 9, câu 12 cần cho Chương 6, và câu 13 cần cho các Chương 5 và 11. Câu 14 cần cho các Chương 10 và 11, câu 15 cần cho các Chương 11 và 12, và các câu 6 và 7 cần cho Chương 12.
 
 ## Phép đếm và xác suất hữu hạn
 

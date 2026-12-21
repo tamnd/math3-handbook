@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/P1-probability/99-back/02-p1-where-next.md
-source_hash: "8d5534b2"
+source_hash: "6c79bf26"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,11 +14,11 @@ Cuốn sách này bắt đầu từ một mô hình và tính xem dữ liệu s�
 
 ## P3 Lý thuyết xác suất
 
-Cuốn sách này chứng minh các định lý tổng quát của nó cho các phân phối rời rạc và các phân phối có mật độ, và nó nói chứng minh tổng quát nằm ở đâu. P3 đưa ra các chứng minh đó trên nền của lý thuyết độ đo. Nó chứng minh luật mạnh cho mọi phân phối có trung bình, và định lý giới hạn trung tâm dưới điều kiện Lindeberg bằng các hàm đặc trưng. Nó chứng minh rằng kỳ vọng có điều kiện theo một σ-đại số của Mục 8.6 tồn tại, và nó dựng các martingale từ đó. Cột mốc của nó là định lý hội tụ martingale của Doob. P3 trích dẫn các mục của cả bốn phần của cuốn sách này, từ tập Vitali của Mục 1.8 đến sự hội tụ của xích Markov của Mục 12.7. Nó cũng cần N6 Độ đo.
+Cuốn sách này chứng minh các định lý tổng quát của nó trong các trường hợp riêng, chẳng hạn các phân phối rời rạc, các phân phối có mật độ hoặc các biến có mômen bậc bốn. Nó nói chứng minh tổng quát nằm ở đâu. P3 đưa ra các chứng minh đó trên nền của lý thuyết độ đo. Nó chứng minh luật mạnh cho mọi phân phối có trung bình, và định lý giới hạn trung tâm dưới điều kiện Lindeberg bằng các hàm đặc trưng. Nó chứng minh rằng kỳ vọng có điều kiện theo một σ-đại số của Mục 8.6 tồn tại, và nó dựng các martingale từ đó. Cột mốc của nó là định lý hội tụ martingale của Doob. P3 trích dẫn các mục của cả bốn phần của cuốn sách này, từ tập Vitali của Mục 1.8 đến sự hội tụ của xích Markov của Mục 12.7. Nó cũng cần N6 Độ đo.
 
 ## D12 Thuật toán
 
-D12 hỏi một bài toán có thể giải nhanh đến mức nào, và nó chứng minh các câu trả lời của mình. Cuốn sách này là kiến thức cần có duy nhất của nó. Thời gian chạy kỳ vọng của một thuật toán ngẫu nhiên, chẳng hạn sắp xếp nhanh với chốt ngẫu nhiên hoặc một bảng băm, là một kỳ vọng, và D12 tính nó bằng các biến chỉ thị và tính tuyến tính của Mục 4.4. Cột mốc của nó là định lý của Cook và Levin: bài toán thỏa được của các công thức Boole là NP-đầy đủ. Nó cũng dùng D1, các Chương 9 đến 12, 15 và 16, mà cuốn sách này giả định.
+D12 hỏi một bài toán có thể giải nhanh đến mức nào, và nó chứng minh các câu trả lời của mình. Cuốn sách này là kiến thức cần có duy nhất của nó. Thời gian chạy kỳ vọng của một thuật toán ngẫu nhiên, chẳng hạn sắp xếp nhanh với chốt ngẫu nhiên hoặc một bảng băm, là một kỳ vọng, và D12 tính nó bằng các biến chỉ thị và tính tuyến tính của Mục 4.4. Cột mốc của nó là định lý của Cook và Levin: bài toán thỏa được của các công thức Boole là NP-đầy đủ. Nó cũng dùng D1, nhiều nhất là các Chương 9 đến 13, 15 và 16, và cuốn sách này cũng giả định D1.
 
 ## P5 Lý thuyết thông tin
 
@@ -34,7 +34,7 @@ T20 sẽ đặt các câu hỏi về trung bình trong số học, chẳng hạn
 
 ## Song song với cuốn sách này
 
-N6 Độ đo dựng tích phân Lebesgue, và nó đã được viết. Mười mục của nó là các liên kết tới cuốn sách này. Chúng viết các xác suất, biến ngẫu nhiên và kỳ vọng của cuốn sách này bằng ngôn ngữ độ đo, và Mục 7.8 của N6 chứng minh luật mạnh cho mọi phân phối có trung bình. A1 Đại số tuyến tính tiếp tục các Mục 8.5 và 12.2: một kỳ vọng có điều kiện là một phép chiếu trực giao, và một phân phối dừng là một vectơ riêng của một ma trận.
+N6 Độ đo dựng tích phân Lebesgue, và nó đã được viết. Mười một mục của nó là các liên kết tới cuốn sách này. Chúng viết các xác suất, biến ngẫu nhiên và kỳ vọng của cuốn sách này bằng ngôn ngữ độ đo. Một trong số đó, Mục 7.8 của N6, chứng minh luật mạnh cho mọi phân phối có trung bình. A1 Đại số tuyến tính tiếp tục các Mục 8.5 và 12.2: một kỳ vọng có điều kiện là một phép chiếu trực giao, và một phân phối dừng là một vectơ riêng của một ma trận.
 
 ## Xa hơn nữa
 
