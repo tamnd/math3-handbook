@@ -1,7 +1,7 @@
 ---
 title: "Đường đẳng khuynh không và các miền"
 source: content/N4-ordinary-differential-equations/11-phase-plane/02-phpl-nullclines.md
-source_hash: "7aebbf5c"
+source_hash: "d56a5d9b"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Các điểm cân bằng và loại của chúng mô tả chân dung pha gần m
 ::: lean def:phpl-nullcline
 :::
 
-Các điểm cân bằng là những điểm mà hai đường đẳng khuynh không gặp nhau. Trên đường đẳng khuynh không của $x'$, trường $(0, g)$ thẳng đứng, và trên đường đẳng khuynh không của $y'$, nó nằm ngang. Chương 1 đã dùng cùng ý tưởng này cho một phương trình, ở đó đường đẳng tà có hệ số góc $0$ là đường cong trên đó các nghiệm nằm ngang.
+Các điểm cân bằng là những điểm mà hai đường đẳng khuynh không gặp nhau. Trên đường đẳng khuynh không của $x'$, trường $(0, g)$ thẳng đứng, và trên đường đẳng khuynh không của $y'$, nó nằm ngang.
 
 Cho $U$ là tập các điểm của $W$ không nằm trên đường đẳng khuynh không nào. Nó là tập mở, và trên mỗi thành phần liên thông $R$ của $U$ các hàm $f$ và $g$ không có không điểm. Theo định lý giá trị trung gian dọc theo các đường đi trong $R$, mỗi hàm giữ một dấu trên $R$. Vậy trong $R$ trường hướng vào một góc phần tư mở: lên trên sang phải nơi $f > 0$ và $g > 0$, lên trên sang trái nơi $f < 0$ và $g > 0$, và tương tự. Dọc theo mỗi quỹ đạo trong $R$, cả hai tọa độ đều đơn điệu.
 
@@ -49,7 +49,7 @@ Một quỹ đạo trong miền dưới đi lên trên sang phải. Nó đi vào
 Đường đẳng khuynh không $x + 2y = 3$ của $x'$ (nét đứt) và $x + y = 2$ của $y'$ (nét chấm) cho các loài cạnh tranh @eq:phpl-competition, với các mũi tên chỉ hướng của trường trong mỗi miền trong bốn miền. Các quỹ đạo màu xám chạy tới các điểm nút $(3, 0)$ và $(0, 2)$. Các đường phân lưu đi vào điểm yên ngựa $(1, 1)$ (màu nhấn) chia góc phần tư giữa hai điểm nút đó.
 :::
 
-Phép phân tích không dùng con số nào ngoài các điểm cân bằng và các dấu. Nó không cho biết các quỹ đạo chuyển động nhanh đến đâu hay đường phân lưu nằm chính xác ở đâu. Một chương trình tìm ra đường phân lưu, như trong @pit:phpl-grid-misses.
+Các dấu không cho biết các quỹ đạo chuyển động nhanh đến đâu hay đường phân lưu nằm chính xác ở đâu. Một chương trình tìm ra đường phân lưu, như trong @pit:phpl-grid-misses.
 
 ::: check chk:phpl-nullclines
 1. Tìm các đường đẳng khuynh không của $x' = y - x^2$, $y' = x - 2$ và giao điểm của chúng.

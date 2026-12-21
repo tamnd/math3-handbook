@@ -22,8 +22,6 @@ A chart $(U, (x^i))$ gives the local frame $\partial/\partial x^1, \dots, \parti
 A vector bundle $E$ of rank $k$ over $M$ is a **trivial bundle** if it is isomorphic to the product $M \times \mathbb{R}^k$, that is, if it has a global trivialization. We write $\varepsilon^k$ for the product bundle $M \times \mathbb{R}^k$.
 :::
 
-The next theorem turns the question of triviality into a question about sections.
-
 ::: theorem thm:vbd-frame-trivial (Frames and trivializations)
 Let $E$ be a vector bundle of rank $k$ over $M$, and $U \subseteq M$ open. For each local frame $s_1, \dots, s_k$ over $U$ there is exactly one local trivialization $\Phi$ over $U$ with $\Phi(s_i(p)) = (p, \mathbf{e}_i)$. In particular, $E$ is trivial if and only if it has a global frame.
 :::
@@ -32,7 +30,7 @@ Let $E$ be a vector bundle of rank $k$ over $M$, and $U \subseteq M$ open. For e
 Let $F \colon U \times \mathbb{R}^k \to \pi^{-1}(U)$ be $F(p, c) = \sum_i c^i s_i(p)$. It is linear on each fibre and a bijection, since the $s_i(p)$ are a basis of $E_p$. It is smooth: in a local trivialization $\Psi$ over a set $V \subseteq U$, with $\Psi(s_i(p)) = (p, \sigma_i(p))$, it reads $(p, c) \mapsto (p, S(p) c)$, where $S(p)$ is the matrix with the columns $\sigma_i(p)$. So $F$ is a bundle homomorphism over $U$, an isomorphism on each fibre, and a bundle isomorphism by @lem:vbd-fibrewise-iso. Its inverse $\Phi = F^{-1}$ is a local trivialization with $\Phi(s_i(p)) = (p, \mathbf{e}_i)$, and this condition fixes $\Phi$ on each fibre by linearity. Conversely, a global trivialization $\Phi$ gives the global frame $\Phi^{-1}(p, \mathbf{e}_i)$ of @ex:vbd-coordinate-frame.
 :::
 
-So a line bundle is trivial exactly when it has a smooth section with no zero. The Möbius band has no such section, by @ex:vbd-mobius-section, and it is not trivial, as we know.
+So a line bundle is trivial exactly when it has a smooth section with no zero. The Möbius band has no such section, by @ex:vbd-mobius-section, and it is not trivial.
 
 ## Parallelizable manifolds
 
@@ -58,7 +56,7 @@ These are the fields of @exr:vff-s3-frame. The field $X_1$ is the Hopf field of 
 The frame $X_1, X_2, X_3$ of @prop:vbd-ts3-trivial at eight points of one Hopf circle of $S^3$, drawn in $\mathbb{R}^3$ by the stereographic projection from $(0, 0, 0, 1)$. The arrows of $X_1$ are tangent to the circle. Along the circle the frame turns, but it stays a basis at each point.
 :::
 
-The same construction with the octonions shows that $S^7$ is parallelizable. A theorem of 1958, due to Bott and Milnor and to Kervaire, says that $S^0$, $S^1$, $S^3$ and $S^7$ are the only parallelizable spheres. Chapter 12 shows that every Lie group is parallelizable, by the left-invariant fields. The sphere $S^2$ is not parallelizable.
+The same construction with the octonions shows that $S^7$ is parallelizable. A theorem of 1958, due to Bott and Milnor and to Kervaire, says that $S^0$, $S^1$, $S^3$ and $S^7$ are the only parallelizable spheres. The sphere $S^2$ is not parallelizable.
 
 ::: theorem thm:vbd-ts2-nontrivial (The tangent bundle of S^2)
 The tangent bundle $TS^2$ is not trivial: there are no two smooth vector fields on $S^2$ that are a basis of $T_pS^2$ at each point $p$.
@@ -78,4 +76,4 @@ A smooth vector field $X$ on $S^2$ with no zero would give the frame $X(p)$, $p 
 
 ## A first proof from G3 {#sec:vbd-sections-g3 link=G3}
 
-G3 proved the [[hairy-ball-theorem|hairy ball theorem]] (@thm:ggb-hairy-ball): each vector field on a compact oriented surface $S$ with $\chi(S) \ne 0$ has a zero, and $S^2$ is such a surface. It follows from the [[poincare-hopf-theorem|Poincaré-Hopf theorem]] (@thm:ggb-poincare-hopf), since the indices of the zeros add up to the [[euler-characteristic|Euler characteristic]] $\chi(S^2) = 2 \ne 0$. With the remark after @thm:vbd-ts2-nontrivial, this gives a first proof that $TS^2$ is not trivial: the first field of a global frame would have no zero. The same argument shows that the tangent bundle of a compact oriented surface with $\chi \ne 0$ is not trivial. The torus, with $\chi = 0$, is parallelizable. Chapter 10 proves that every field on an even sphere $S^{2k}$ has a zero, by the degree of a map.
+G3 proved the [[hairy-ball-theorem|hairy ball theorem]] (@thm:ggb-hairy-ball): each vector field on a compact oriented surface $S$ with $\chi(S) \ne 0$ has a zero, and $S^2$ is such a surface. It follows from the [[poincare-hopf-theorem|Poincaré-Hopf theorem]] (@thm:ggb-poincare-hopf), since the indices of the zeros add up to the [[euler-characteristic|Euler characteristic]] $\chi(S^2) = 2 \ne 0$. With the remark after @thm:vbd-ts2-nontrivial, this gives a first proof that $TS^2$ is not trivial: the first field of a global frame would have no zero. The same argument shows that the tangent bundle of a compact oriented surface with $\chi \ne 0$ is not trivial.

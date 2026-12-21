@@ -1,12 +1,12 @@
 ---
 title: Sự phụ thuộc nhạy cảm
 source: content/N4-ordinary-differential-equations/04-dependence/08-dep-sensitive.md
-source_hash: "94d2a221"
+source_hash: d48d64b0
 translator: agent
 reviewed_by: ""
 ---
 
-Các định lý của chương này đúng trên mỗi khoảng thời gian bị chặn. Một thay đổi nhỏ của điểm xuất phát cho một thay đổi nhỏ của nghiệm cho tới một thời điểm $T$ cho trước. Một phương pháp với bước nhỏ cho một sai số nhỏ cho tới $T$. Cả hai chặn đều chứa thừa số $e^{LT}$. Mục này xem xét một phương trình mà ở đó thừa số này là có thật: các nghiệm tách xa nhau với tốc độ mũ, nhưng vẫn ở trong một tập bị chặn. Hình mở đầu của chương cho thấy hai nghiệm của nó.
+Các định lý của chương này đúng tới một thời điểm $T$ cho trước, và các cận của chúng chứa thừa số $e^{LT}$. Mục này xem xét một phương trình mà ở đó thừa số này là có thật: các nghiệm tách xa nhau với tốc độ mũ, nhưng vẫn ở trong một tập bị chặn. Hình mở đầu của chương cho thấy hai nghiệm của nó.
 
 ## Phương trình Lorenz
 
@@ -43,7 +43,7 @@ Tập $E$ nơi $\sigma x^2 + y^2 + \beta z^2 \le \beta(\sigma + \rho) z$ là m�
 Một nghiệm của phương trình Lorenz với $0 \le t \le 40$, từ một điểm xuất phát gần tập hút, vẽ trong mặt phẳng $(x, z)$. Các chấm đánh dấu các điểm cân bằng $C_\pm$ với $z = 27$, mà nghiệm lần lượt đi vòng quanh. Gốc tọa độ là điểm cân bằng thứ ba.
 :::
 
-Mệnh đề nói rằng mỗi nghiệm đi vào miền $\{V \le M\}$ và bị chặn. Cùng với sự mất thể tích, điều này có nghĩa là các nghiệm dồn lên một tập bị chặn có thể tích $0$. Tập này được gọi là tập hút Lorenz, và hình vẽ cho thấy một phần của nó. Hình dạng của nó là chủ đề của N10.
+Cùng với sự mất thể tích, mệnh đề có nghĩa là các nghiệm dồn lên một tập bị chặn có thể tích $0$. Tập này được gọi là tập hút Lorenz, và hình vẽ cho thấy một phần của nó. Hình dạng của nó là chủ đề của N10.
 
 ## Hai điểm xuất phát
 

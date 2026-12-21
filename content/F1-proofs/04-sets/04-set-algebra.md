@@ -39,9 +39,7 @@ $$ x \in A \cup (B \cap C) \iff P \lor (Q \land R) \iff (P \lor Q) \land (P \lor
 where $P$, $Q$ and $R$ are the statements $x \in A$, $x \in B$ and $x \in C$. The middle step is the distributive law of "or" over "and" from Chapter 1.
 :::
 
-The proof by two inclusions used a proof by cases: "$x \in B$ or $x \in C$" splits the argument into two parts. Most proofs about unions need cases in this way.
-
-A Venn diagram helps you to guess a law and to check it. In @fig:venn-three, $B \cup C$ is the set of the regions 2 to 7, so $A \cap (B \cup C)$ consists of the regions 4, 5 and 7. On the right side, $A \cap B$ consists of the regions 4 and 7, and $A \cap C$ of the regions 5 and 7, so their union consists of the regions 4, 5 and 7. The two sides agree. This check is in fact a proof, because the eight regions cover all eight patterns of membership. It works like a truth table with eight rows. For four or more sets, discs cannot show all the patterns, and then the logic of the proof above is safer than a picture.
+A Venn diagram helps you to guess a law and to check it. In @fig:venn-three, $B \cup C$ is the set of the regions 2 to 7, so $A \cap (B \cup C)$ consists of the regions 4, 5 and 7. On the right side, $A \cap B$ consists of the regions 4 and 7, and $A \cap C$ of the regions 5 and 7, so their union consists of the regions 4, 5 and 7. The two sides agree. This check is in fact a proof, because the eight regions cover all eight patterns of membership. For four or more sets, discs cannot show all the patterns, and then the logic of the proof above is safer than a picture.
 
 ## De Morgan's laws
 
@@ -61,15 +59,13 @@ The middle step is De Morgan's law for statements. The second law has the same p
 ::: lean thm:de-morgan-sets
 :::
 
-@fig:de-morgan-sets shows the first law. In words: an element is outside the union when it is outside both sets. The same proof gives the laws with any set $C$ in place of $U$, as $C \setminus (A \cup B) = (C \setminus A) \cap (C \setminus B)$.
+@fig:de-morgan-sets shows the first law. The same proof gives the laws with any set $C$ in place of $U$, as $C \setminus (A \cup B) = (C \setminus A) \cap (C \setminus B)$.
 
 ::: figure fig:de-morgan-sets {fig=f1-de-morgan-sets width=1.0}
 De Morgan's law $(A \cup B)^{c} = A^{c} \cap B^{c}$. (a) The union of $A$ and $B$. (b) Its complement in $U$. (c) The complements of $A$ and of $B$, each in a light tint. The two tints overlap in the strong region, which is the region of (b).
 :::
 
 ## Laws with inclusions
-
-Some facts about sets are statements about inclusions. Here is a useful one.
 
 ::: proposition prop:sets-subset-intersection (Inclusion and intersection)
 For sets $A$ and $B$, $A \subseteq B$ if and only if $A \cap B = A$.
@@ -85,7 +81,7 @@ The same fact holds for the union: $A \subseteq B$ if and only if $A \cup B = B$
 
 ## A false law
 
-Not every formula that looks right is a law. Is $(A \cup B) \setminus B = A$ for all sets? Try $A = B = \{1\}$. The left side is $\{1\} \setminus \{1\} = \varnothing$, and the right side is $\{1\}$. So the formula is false, and one counterexample proves this. The correct law is $(A \cup B) \setminus B = A \setminus B$: removing $B$ also removes the part of $A$ inside $B$. A Venn diagram shows such errors at once, and it is a good habit to draw one before you try to prove a law.
+Not every formula that looks right is a law. Is $(A \cup B) \setminus B = A$ for all sets? Try $A = B = \{1\}$. The left side is $\{1\} \setminus \{1\} = \varnothing$, and the right side is $\{1\}$. So the formula is false, and one counterexample proves this. The correct law is $(A \cup B) \setminus B = A \setminus B$: removing $B$ also removes the part of $A$ inside $B$.
 
 ::: check chk:sets-laws
 1. Use the regions of @fig:venn-three to check $A \cup (B \cap C) = (A \cup B) \cap (A \cup C)$.

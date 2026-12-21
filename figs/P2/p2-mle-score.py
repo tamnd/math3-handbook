@@ -43,7 +43,7 @@ ALT = ("Five falling curves of the score against lambda from 2 to 4.5, one for e
 @figure("p2-mle-score", size=(FULL, 2.0), aspect="auto", alt=ALT)
 def score_fig(a):
     a.axes(2, 4.5, -7, 14, xlabel=r"\lambda", ylabel=r"S(\lambda)", xticks=[2.5, 3, 3.5, 4],
-           yticks=[-5, 0, 5, 10], origin=(2, 0), over=0.08, zero="")
+           yticks=[-5, 0, 5, 10], origin=(2, 0), over=0.08, zero="", halo=True)
     a.segment((3, -7), (3, 14), color="ink", width=style.CTRL, dash="dashed")
     a.label((3, 14), r"\lambda = 3", pos="above", size="scriptsize")
     for t in TOTALS:

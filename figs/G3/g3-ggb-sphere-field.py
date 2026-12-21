@@ -69,7 +69,7 @@ def sphere_field(a, b):
     ph = np.linspace(0, 2 * math.pi, 49)
     P = np.array([[[math.sin(t) * math.cos(p), math.sin(t) * math.sin(p), math.cos(t)] for p in ph] for t in th])
     s.surface(P, color="accent", edge="light", width=0.03, k=(0.8, 0.97))
-    T = np.tan(np.linspace(-math.pi / 2 + 0.01, math.pi / 2 - 0.01, 241))
+    T = np.tan(np.linspace(-math.pi / 2 + 0.01, math.pi / 2 - 0.01, 161))
     for c in CS:
         s.curve([y(t * (1 + abs(c)), c) for t in T], color="accent", width=0.8, bias=0.08)
         for s0 in (-1.2 * (1 + abs(c)), 0.0, 1.2 * (1 + abs(c))):

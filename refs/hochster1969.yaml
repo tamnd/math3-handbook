@@ -1,0 +1,11 @@
+key: hochster1969
+type: article
+authors: [Melvin Hochster]
+title: Prime ideal structure in commutative rings
+journal: Transactions of the American Mathematical Society
+volume: 142
+year: 1969
+pages: 43-60
+doi: 10.1090/S0002-9947-1969-0251026-X
+open: true
+note: Defines the spectral spaces and proves that a topological space is homeomorphic to the prime spectrum of a commutative ring exactly when it is spectral.

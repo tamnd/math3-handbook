@@ -21,7 +21,7 @@ Suppose that such a set $R$ exists. The property holds for each set $x$, so it h
 ::: lean thm:russell
 :::
 
-The theorem is a proof by contradiction of the kind of Chapter 3, and nothing in it is a trick. The paradox lies only in the expectation that every property gives a set. The theorem says that the property "$x \notin x$" does not.
+The paradox lies only in the expectation that every property gives a set. The theorem says that the property "$x \notin x$" does not.
 
 There is a story with the same logic. A village has one barber, who shaves exactly those men of the village who do not shave themselves. Does the barber shave himself? If he does, he must not, and if he does not, he must. The way out is the same: no village has such a barber.
 
@@ -43,7 +43,7 @@ The first answer is the one of Ernst Zermelo, in 1908. His axioms allow $\{x \in
 
 The second answer is type theory, which Russell himself proposed in 1908. Each object has a type, such as "natural number", "real number" or "set of natural numbers", and a set of type "set of $T$" holds only objects of type $T$. Then $x \in x$ is not a false statement but a statement that cannot be written, as the type of $x$ cannot be both $T$ and "set of $T$". Lean, the proof assistant of this book, works in a type theory. There a set of natural numbers has the type `Set ℕ`, and it is the same thing as a property of natural numbers.
 
-In practice the two answers agree with the habit of this chapter. Each set that we build lives inside a set that we had before: a set of numbers inside $\mathbb{R}$, a set of pairs inside $A \times B$, a set of subsets inside $\mathcal{P}(A)$. Then no paradox can arise. The volume on logic and the foundations of mathematics returns to Zermelo's axioms and to type theory in detail.
+In practice the two answers agree with the habit of this chapter. Each set that we build lives inside a set that we had before: a set of numbers inside $\mathbb{R}$, a set of pairs inside $A \times B$, a set of subsets inside $\mathcal{P}(A)$. Then no paradox can arise.
 
 ::: check chk:sets-russell
 1. In the table of @fig:russell-table, is $s_2 \in s_2$? Is $s_2$ an element of the collection $R$?

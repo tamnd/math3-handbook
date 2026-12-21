@@ -1,7 +1,7 @@
 ---
 title: Dạng vi phân
 source: content/G4-manifolds/08-forms-on-manifolds/index.md
-source_hash: "93a4db64"
+source_hash: "78a43a9f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,9 +12,9 @@ Một $1$-dạng đo một vectơ tiếp xúc tại mỗi điểm, như vi phân
 Các dạng bậc $1$ và $2$. (a) $1$-dạng $df$ của $f(x, y) = x + y^2/4$ như chồng các đường mức $f = k/2$, với một vectơ $v = (0.9, 0.6)$ tại $p = (0.2, 0.5)$. Giá trị $(df)_p(v) = 1.05$ là số đường mà $v$ cắt qua, khoảng $2.1$, nhân với khoảng cách $1/2$ giữa chúng. (b) Dạng diện tích của $S^2$ như một trường các hình vuông tiếp xúc nhỏ có cùng diện tích, mỗi hình có một cung quay từ hướng đông sang hướng bắc, theo chiều của pháp tuyến hướng ra ngoài. (c) Dạng $d\theta \wedge d\varphi$ trên $T^2$, vẽ trên hình vuông $[0, 2\pi]^2$ với các cạnh đối diện được dán lại: mười sáu ô bằng nhau với cùng một cung ngược chiều kim đồng hồ.
 :::
 
-N2 đã xây dựng các dạng và đạo hàm ngoài $d$ trên các tập mở của $\mathbb{R}^n$, và A2 đã xây dựng đại số ngoài của một không gian vectơ. Chương này chuyển cả hai lên đa tạp. Một $k$-dạng trên $M$ là một cách chọn trơn một $k$-tensor thay phiên trên mỗi không gian tiếp xúc. Kéo lùi theo một ánh xạ trơn, tích ngoài và $d$ được định nghĩa mà không cần bản đồ, và chúng giao hoán với nhau. Vậy mọi công thức của N2 đều đúng trên $M$, và dạng diện tích của $S^2$, dạng góc của đường tròn và các dạng trên $SO(3)$ và $\mathbb{R}P^2$ trở thành các ví dụ.
+N2 đã xây dựng các dạng và đạo hàm ngoài $d$ trên các tập mở của $\mathbb{R}^n$, và A2 đã xây dựng đại số ngoài của một không gian vectơ. Chương này chuyển cả hai lên đa tạp. Kéo lùi theo một ánh xạ trơn, tích ngoài và $d$ được định nghĩa mà không cần bản đồ, và chúng giao hoán với nhau. Vậy mọi công thức của N2 đều đúng trên $M$, và dạng diện tích của $S^2$, dạng góc của đường tròn và các dạng trên $SO(3)$ và $\mathbb{R}P^2$ trở thành các ví dụ.
 
-Đạo hàm Lie của Chương 7 đo cách một dòng làm thay đổi một trường tensor. Trên các dạng, nó có một biểu thức ngắn theo $d$ và phép nhân trong, đó là công thức Cartan. Với công thức này, ta chỉ ra rằng các phép quay bảo toàn diện tích của mặt cầu, và rằng một dòng bảo toàn thể tích của $\mathbb{R}^n$ đúng khi trường của nó có độ phân kỳ $0$.
+Đạo hàm Lie của Chương 7 đo cách một dòng làm thay đổi một trường tensor. Trên các dạng, nó có một biểu thức ngắn theo $d$ và phép nhân trong, đó là công thức Cartan.
 
 Một dạng với $d\omega = 0$ không nhất thiết là $d$ của một dạng khác. Dạng góc của đường tròn và dạng diện tích của mặt cầu là các ví dụ đầu tiên, và việc chúng không khớp phát hiện ra các lỗ hổng. Chương 9 và 10 làm cho điều này chính xác. Hai mục cuối cho thấy các dạng được dùng trong vật lý. Bốn phương trình Maxwell của điện từ học trở thành $dF = 0$ và $d{\star}F = j$, trong một hệ đơn vị thích hợp, với một $2$-dạng $F$ trên không gian và thời gian. Các phương trình Hamilton của cơ học trở thành $i_{X_H} \omega = dH$ với một dạng symplectic $\omega$, và con lắc là ví dụ xuyên suốt.
 

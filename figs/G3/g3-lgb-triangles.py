@@ -110,7 +110,7 @@ def hyp(s, t):
     return phi(u, low(u) + t * (high(u) - low(u))) * np.array([1.01, 1.01, 1])
 
 
-def shaded(ax, sheet, patch, sides, verts, n0=14):
+def shaded(ax, sheet, patch, sides, verts, n0=12):
     s = Scene(ax)
     s.surface(sheet, color="muted", edge="muted", width=0.03, k=(0.55, 0.92))
     m = len(s.items)
@@ -133,15 +133,15 @@ ALT = ("Three panels. Left: a sphere with a triangle that has one corner at the 
 def triangles(a, b, c):
     ts = np.linspace(0, 1, 41)
     sides = [[unit((1 - t) * P + t * Q) * 1.006 for t in ts] for P, Q in [(NP, E0), (E0, E70), (E70, NP)]]
-    shaded(a, grid(ball, 0, 2 * math.pi, -math.pi / 2, math.pi / 2, 48, 24), cap, sides, [NP, E0, E70])
+    shaded(a, grid(ball, 0, 2 * math.pi, -math.pi / 2, math.pi / 2, 36, 18), cap, sides, [NP, E0, E70])
 
     b.camera = Camera(60, 18)
     lift = lambda p: np.array([1.006 * math.cos(p[0]), 1.006 * math.sin(p[0]), p[1]])
     sides = [[lift((1 - t) * P + t * Q) for t in ts] for P, Q in [(PA, PB), (PB, PC), (PC, PA)]]
-    shaded(b, grid(tube, 0, 2 * math.pi, -0.4, 1.9, 48, 12), flat, sides, [lift(PA), lift(PB), lift(PC)])
+    shaded(b, grid(tube, 0, 2 * math.pi, -0.4, 1.9, 36, 10), flat, sides, [lift(PA), lift(PB), lift(PC)])
 
     c.camera = Camera(40, 12)
-    sheet = grid(phi, 0, 2 * math.pi, 1.0, 6.0, 48, 30)
+    sheet = grid(phi, 0, 2 * math.pi, 1.0, 6.0, 36, 24)
     sides = [[phi(0, 1.5 + 2.5 * t) * np.array([1.01, 1.01, 1]) for t in ts],
              [phi(1.5 * t, low(1.5 * t)) * np.array([1.01, 1.01, 1]) for t in ts],
              [phi(1.5 * t, high(1.5 * t)) * np.array([1.01, 1.01, 1]) for t in ts]]

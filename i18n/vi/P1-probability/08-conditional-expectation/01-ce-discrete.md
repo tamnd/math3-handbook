@@ -1,7 +1,7 @@
 ---
 title: Lấy điều kiện theo một biến rời rạc
 source: content/P1-probability/08-conditional-expectation/01-ce-discrete.md
-source_hash: "9920125a"
+source_hash: "3d106fb9"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Mỗi số hạng là thương của một xác suất và một số dương, n
 
 Cùng chứng minh đó cho thấy nhiều hơn. Theo @thm:conditional-is-probability, $A \mapsto \mathbb{P}(A \mid X = x)$ là một độ đo xác suất, và $p_{Y \mid X}(\cdot \mid x)$ là hàm khối xác suất của $Y$ theo độ đo đó. Vậy mọi quy tắc của Chương 3 và 4 đều đúng cho phân phối có điều kiện, với $\mathbb{P}(\cdot \mid X = x)$ thay cho $\mathbb{P}$.
 
-Định nghĩa cho ta ba công thức mà ta dùng suốt. Chúng là các quy tắc của Chương 2 cho phân hoạch của $\Omega$ thành các biến cố $\{X = x\}$. Thứ nhất, quy tắc nhân:
+Định nghĩa cho ta ba công thức. Chúng là các quy tắc của Chương 2 cho phân hoạch của $\Omega$ thành các biến cố $\{X = x\}$. Thứ nhất, quy tắc nhân:
 $$ p_{X,Y}(x, y) = p_X(x) \, p_{Y \mid X}(y \mid x) . $$
 Thứ hai, công thức xác suất toàn phần (@thm:total-probability):
 $$ p_Y(y) = \sum_x p_{Y \mid X}(y \mid x) \, p_X(x) . $$
@@ -65,9 +65,9 @@ $$ \mathbb{E}[Y \mid X = x] = \sum_y y \, p_{Y \mid X}(y \mid x) . $$
 
 Nó là kỳ vọng của @def:expectation-discrete đối với xác suất $\mathbb{P}(\cdot \mid X = x)$. Vậy nó tuyến tính theo $Y$, và luật của nhà thống kê vô thức đúng: $\mathbb{E}[h(Y) \mid X = x] = \sum_y h(y) \, p_{Y \mid X}(y \mid x)$ khi chuỗi này hội tụ tuyệt đối. Nếu $Y$ có kỳ vọng thì mọi $\mathbb{E}[Y \mid X = x]$ đều tồn tại, vì $|y| \, p_{Y \mid X}(y \mid x) \le |y| \, p_Y(y) / p_X(x)$.
 
-Sự thay đổi góc nhìn quan trọng là thế này. Với mỗi giá trị $x$ có $p_X(x) > 0$, ta được một số, nên kết quả là một hàm của $x$:
+Với mỗi giá trị $x$ có $p_X(x) > 0$, ta được một số, nên kết quả là một hàm của $x$:
 $$ g(x) = \mathbb{E}[Y \mid X = x] . $$
-Các nhà thống kê gọi $g$ là [hàm hồi quy]{.idx} của $Y$ theo $X$, theo tên Francis Galton, người năm 1886 đã vẽ chiều cao trung bình của các con trai theo chiều cao của cha họ [@galton1886]. Trong bốn lần tung, $g(x) = x + 1$: bạn giữ các lần mặt ngửa đã thấy, và bạn chờ thêm một lần nữa từ hai lần tung chưa thấy. Hàm theo chiều ngược lại là $\mathbb{E}[X \mid Y = y] = \frac{y}{2}$, không phải là hàm ngược của $g$. Hai câu hỏi là khác nhau, như $\mathbb{P}(A \mid B)$ và $\mathbb{P}(B \mid A)$ ở Chương 2.
+Các nhà thống kê gọi $g$ là [hàm hồi quy]{.idx} của $Y$ theo $X$, theo tên Francis Galton, người năm 1886 đã vẽ chiều cao trung bình của các con trai theo chiều cao của cha họ [@galton1886]. Trong bốn lần tung, $g(x) = x + 1$: bạn giữ các lần mặt ngửa đã thấy, và bạn chờ thêm một lần nữa từ hai lần tung chưa thấy. Hàm theo chiều ngược lại là $\mathbb{E}[X \mid Y = y] = \frac{y}{2}$, không phải là hàm ngược của $g$.
 
 ::: example ex:ce-dice-max (Số lớn nhất của hai con xúc xắc khi biết con thứ nhất)
 Gieo hai con xúc xắc cân đối, cho $X$ là con thứ nhất và $M$ là số lớn hơn trong hai số. Khi biết $X = x$, con thứ hai nhỏ hơn $x$ với xác suất $\frac{x - 1}{6}$, và khi đó $M = x$; nó bằng $x$ với xác suất $\frac16$; và nó bằng một số $y > x$ nào đó với xác suất $\frac16$ cho mỗi số. Vậy
@@ -79,7 +79,7 @@ Công thức cho $\frac{42}{12} = 3.5$ khi $x = 1$, như phải thế: khi đó 
 
 Nhiều kỳ vọng dễ tìm hơn khi lấy điều kiện theo bước đầu tiên của một phép thử ngẫu nhiên. Tung một đồng xu cân đối cho đến lần mặt ngửa đầu tiên, và cho $T$ là số lần tung. Cho $X$ là kết quả của lần tung đầu. Khi biết $X = \text{mặt ngửa}$, $T = 1$. Khi biết $X = \text{mặt sấp}$, trò chơi bắt đầu lại sau một lần tung mất đi, nên $T$ có phân phối của $1 + T'$, trong đó $T'$ là một bản sao mới của $T$. Với $m = \mathbb{E}[T]$, điều này cho
 $$ \mathbb{E}[T \mid X = \text{mặt ngửa}] = 1, \qquad \mathbb{E}[T \mid X = \text{mặt sấp}] = 1 + m . $$
-Mục 3 chứng minh rằng $\mathbb{E}[T]$ là trung bình của hai số này với các trọng số $\mathbb{P}(X = \text{mặt ngửa}) = \mathbb{P}(X = \text{mặt sấp}) = \frac12$. Vậy $m = \frac12 \cdot 1 + \frac12 (1 + m)$, và $m = 2$. Ta đã biết điều này từ Chương 4. Phương pháp không cần chuỗi, và nó hiệu quả ở những chỗ chuỗi khó tính, như trong @exr:ce-two-heads. Có một điều kiện ẩn trong nó: phương trình $m = 1 + \frac{m}{2}$ cho ra $m$ chỉ khi $m < \infty$. Ở đây $T$ có đuôi $\mathbb{P}(T > n) = 2^{-n}$, nên $m$ hữu hạn theo @prop:tail-formula.
+Mục 3 chứng minh rằng $\mathbb{E}[T]$ là trung bình của hai số này với các trọng số $\mathbb{P}(X = \text{mặt ngửa}) = \mathbb{P}(X = \text{mặt sấp}) = \frac12$. Vậy $m = \frac12 \cdot 1 + \frac12 (1 + m)$, và $m = 2$. Phương pháp không cần chuỗi, và nó hiệu quả ở những chỗ chuỗi khó tính, như trong @exr:ce-two-heads. Có một điều kiện ẩn trong nó: phương trình $m = 1 + \frac{m}{2}$ cho ra $m$ chỉ khi $m < \infty$. Ở đây $T$ có đuôi $\mathbb{P}(T > n) = 2^{-n}$, nên $m$ hữu hạn theo @prop:tail-formula.
 
 ::: pitfall pit:ce-row-not-column (Chia cho đúng phân phối biên)
 Để lấy điều kiện theo $X = x$, hãy chia hàng của $x$ cho tổng hàng $p_X(x)$, không chia cho $p_Y(y)$ và không chia cho tổng của cả bảng. Một phép thử nhanh: các số bạn nhận được phải có tổng bằng 1 dọc theo hàng. Và $p_{Y \mid X}(y \mid x)$ là một hàm của $y$ với mỗi $x$ cố định; như một hàm của $x$ với $y$ cố định, chẳng có lý do gì để tổng của nó bằng 1.

@@ -1,7 +1,7 @@
 ---
 title: "Các biến dưới Gauss"
 source: content/C5-data-analysis/10-random-projections/02-jll-subgaussian.md
-source_hash: "567018e0"
+source_hash: "dae3295f"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Mỗi phần tử của $Gx$ là một tổng $\sum_j g_j x_j$ của các số h
 ## Định nghĩa
 
 ::: definition def:jll-subgaussian (Biến ngẫu nhiên dưới Gauss)
-Cho $\sigma \ge 0$. Một biến ngẫu nhiên $X$ là **dưới Gauss** với phương sai đại diện $\sigma^2$ khi $\operatorname{E} X = 0$ và
+Cho $\sigma \ge 0$. Một biến ngẫu nhiên $X$ là **dưới Gauss** với **phương sai đại diện** $\sigma^2$ khi $\operatorname{E} X = 0$ và
 $$ \operatorname{E} e^{tX} \le e^{\sigma^2 t^2 / 2} \quad \text{for every } t \in \mathbb{R} . $$ {#eq:jll-subgaussian}
 Ta viết $X \in \operatorname{subG}(\sigma^2)$.
 :::

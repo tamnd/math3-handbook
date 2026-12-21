@@ -3751,6 +3751,12 @@
     vi: [dưới Gauss]
   home: C5/10-random-projections/02-jll-subgaussian
   prerequisites: [moment-generating-function, random-variable, normal-distribution]
+- id: variance-proxy
+  term:
+    en: variance proxy
+    vi: phương sai đại diện
+  home: C5/10-random-projections/02-jll-subgaussian
+  prerequisites: [sub-gaussian-random-variable, moment-generating-function, variance]
 - id: johnson-lindenstrauss-lemma
   term:
     en: Johnson-Lindenstrauss lemma

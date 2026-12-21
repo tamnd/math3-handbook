@@ -317,6 +317,8 @@ symbols:
         meaning: the set of the out-neighbors of a vertex v of a directed graph, the heads of the arcs from v, as N^+(v)
       - meaning: the common neighborhood of a set S of vertices, the vertices adjacent to every vertex of S, with N(empty set) = V(G)
         scope: D4/06-dependent-random-choice
+      - scope: N7/10-compact-spectral-theorem
+        meaning: the number N(t) of eigenvalues lambda <= t of a string or a membrane
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -359,6 +361,9 @@ symbols:
     meaning: the dimension of a vector space, the number of vectors in a basis
     concept: dimension
     volume: A1
+    local:
+      - scope: A7/01-prime-spectrum
+        meaning: the Krull dimension of a ring A, the supremum of the lengths of the chains of prime ideals
   - latex: '[.]_{\mathcal{.}\mathcal{.}}'
     meaning: the matrix of a linear map T in the basis B of its domain and the basis C of its target, as [T]_{\mathcal{C}\mathcal{B}}
     concept: matrix-of-map
@@ -957,6 +962,8 @@ symbols:
         scope: A5/11-algebraic-closure
       - meaning: the complement N \ A of a set A of natural numbers, as \overline{A}
         scope: F5/08-computably-enumerable
+      - scope: A7/01-prime-spectrum
+        meaning: the closure of a set Y of points of a spectrum in the Zariski topology, as \overline{Y}
   - latex: '\lvert . \rvert'
     meaning: the modulus of a complex number, as |z|, the distance from 0 to z; for a real number it is the absolute value
     concept: modulus
@@ -1134,6 +1141,8 @@ symbols:
         scope: A2/12-exterior-algebra
       - meaning: the minimum of two numbers, as \tau \wedge n
         scope: P3
+      - scope: D4/08-correlation-inequalities
+        meaning: the family of the intersections S \cap T of a set S of one family and a set T of another
   - latex: '. \vee .'
     meaning: or (inclusive), the disjunction of two statements
     concept: disjunction
@@ -1143,6 +1152,8 @@ symbols:
         scope: G1
       - meaning: the maximum of two numbers, as \tau \vee \sigma
         scope: P3
+      - scope: D4/08-correlation-inequalities
+        meaning: the family of the unions S \cup T of a set S of one family and a set T of another
   - latex: '. \Rightarrow .'
     meaning: if ... then, the implication between two statements
     concept: implication
@@ -1198,6 +1209,10 @@ symbols:
         meaning: the mean number of cliques of size k in G(n, 1/2), as f(k)
       - scope: C5/12-matrix-completion
         meaning: the penalized objective of soft-impute
+      - scope: N7/10-compact-spectral-theorem
+        meaning: a function f(T) of a compact self-adjoint operator T, which acts on the eigenvalues
+      - meaning: the continuous functional calculus of a normal operator T applied to f
+        scope: N7/11-banach-algebras
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -1661,6 +1676,8 @@ symbols:
         meaning: the Sturm count nu(x), the number of eigenvalues of a symmetric tridiagonal matrix less than x
       - scope: F7/01-untyped-lambda
         meaning: the length of the longest reduction of a strongly normalizing term M
+      - scope: A8
+        meaning: the Frobenius-Schur indicator of a character chi, the average of chi(g^2) over G, as nu(chi)
   - latex: '\beta(.)'
     meaning: the smallest size of a vertex cover of G
     concept: vertex-cover
@@ -1760,6 +1777,10 @@ symbols:
         meaning: a norm named by its subscript, the p-norm of a vector, the operator norm of a matrix, the Frobenius norm with F, a Schatten norm with S_p, a Ky Fan norm with (k) and the dual norm with D
       - scope: N6/08-lp-spaces
         meaning: the L^p norm of a function f named by its subscript, with \infty the essential supremum of |f|
+      - scope: N7/10-compact-spectral-theorem
+        meaning: a norm named by its subscript, the Hilbert-Schmidt norm with HS and the L^2 norm of a kernel with L^2
+      - scope: N8/03-l2-theory
+        meaning: a norm of a function on the circle named by its subscript, the L^p norm with p, the uniform norm with \infty and the Sobolev norm with H^s
   - latex: 'B_{.} .'
     meaning: the Bernstein polynomial of degree n of a function f on [0, 1], as B_n f
     concept: bernstein-polynomial
@@ -1956,6 +1977,8 @@ symbols:
         meaning: the set of the continuous maps f with f(K) in U, a subbasic set of the compact-open topology, as V(K, U)
       - scope: D4/02-alterations
         meaning: the number of words in {0,1}^n at Hamming distance at most r from a fixed word, the volume of a Hamming ball, as V(n, r)
+      - scope: A7/01-prime-spectrum
+        meaning: the set of the prime ideals of a ring that contain an ideal I, a closed set of the spectrum, as V(I)
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -1978,6 +2001,8 @@ symbols:
     local:
       - scope: T4/05-two-descent
         meaning: the descent map from E(Q) to pairs of classes of rationals modulo squares, for a curve with three rational points of order 2
+      - scope: A8/10-frobenius-schur
+        meaning: the determinant form delta(u, v) = u_1 v_2 - u_2 v_1 on C^2, an alternating form kept by SL_2
   - latex: '\Delta(.)'
     meaning: the largest degree of a vertex of a graph G
     concept: vertex-degree
@@ -1985,6 +2010,8 @@ symbols:
     local:
       - meaning: the discriminant Delta(f) of a polynomial f
         scope: A5/10-computing-galois-groups
+      - meaning: the character space of a commutative Banach algebra A
+        scope: N7/11-banach-algebras
   - latex: 'G[.]'
     meaning: the subgraph of G induced by a set S of vertices, as G[S]
     concept: induced-subgraph
@@ -2082,6 +2109,8 @@ symbols:
         meaning: the k by k tridiagonal matrix T_k of the Lanczos process or of the Lanczos biorthogonalization
       - scope: N8
         meaning: the de la Vallee Poussin kernel T_N = 2F_{2N+1} - F_N
+      - scope: N7/10-compact-spectral-theorem
+        meaning: the Green operator T_G f(t) = integral of G(t, s) f(s) w(s) ds of a Sturm-Liouville problem
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -2099,6 +2128,8 @@ symbols:
         meaning: the k by k upper triangular matrix R_k of the rotated tilde H_k in GMRES
       - scope: A8/09-young-tableaux
         meaning: the row group R_t of a tableau t, the permutations that keep each row of t as a set
+      - scope: N7/10-compact-spectral-theorem
+        meaning: the Rayleigh quotient R_T(x) = <x, T x> / ||x||^2 of a self-adjoint operator T
   - latex: 'o(.)'
     meaning: a function that is small compared with g near a point, as f(x) = o(g(x)) for x \to a
     concept: little-o-at-point
@@ -2879,6 +2910,9 @@ symbols:
     meaning: the radical of a bilinear form, the vectors orthogonal to every vector
     concept: nondegenerate-form
     volume: A2
+    local:
+      - scope: A7/01-prime-spectrum
+        meaning: the radical of an ideal I, the elements with a power in I, as \operatorname{rad}(I)
   - latex: '(n_+, n_-)'
     meaning: the signature of a real quadratic form, the numbers of positive and of negative squares
     concept: signature
@@ -3144,10 +3178,16 @@ symbols:
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
     concept: sequence-space
     volume: N3
+    local:
+      - scope: N8/03-l2-theory
+        meaning: the complex two-sided sequences with the sum of |c_n|^p finite, used here for p = 2 as \ell^2(Z)
   - latex: 'd_H(u, v)'
     meaning: the Hamming distance of two words of the same length, the number of places where they differ
     concept: hamming-distance
     volume: N3
+    local:
+      - scope: D4/07-exposure-martingales
+        meaning: the Hamming distance from a point x to a nonempty set A, the least d_H(x, y) over y in A, as d_H(x, A)
   - latex: 'd_E(s, t)'
     meaning: the edit distance of two strings, the least number of insertions, deletions and substitutions that turn one into the other
     concept: edit-distance
@@ -3696,6 +3736,10 @@ symbols:
     local:
       - scope: T4/09-isogenies
         meaning: the group mu_n of n-th roots of 1 in an algebraic closure
+      - scope: D4/08-correlation-inequalities
+        meaning: a measure on the subsets of [n], as the product measure mu_p with the probabilities p_i
+      - scope: N7/10-compact-spectral-theorem
+        meaning: the nonzero eigenvalues mu_n of a compact self-adjoint operator, ordered by decreasing modulus
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -4314,6 +4358,8 @@ symbols:
         scope: P3/08-large-deviations
       - scope: D4/02-alterations
         meaning: the number of incidences between a set P of points and a set L of lines or curves in the plane, as I(P, L)
+      - scope: A7/01-prime-spectrum
+        meaning: the intersection of the prime ideals in a set Y of points of a spectrum, as I(Y)
   - latex: 'I_n(.)'
     meaning: the Fisher information of a sample of size n, n times the information of one observation
     concept: fisher-information
@@ -4333,6 +4379,10 @@ symbols:
         meaning: the distance of a point x to the nearest centre chosen so far
       - meaning: the number of integer points of x^2 + 4y^2 + 32z^2 = m, Tunnell's second count for even n, as D(m)
         scope: T4/11-congruent-numbers
+      - scope: A7/01-prime-spectrum
+        meaning: the set of the prime ideals of a ring that do not contain an element f, a basic open set, as D(f)
+      - scope: N7/10-compact-spectral-theorem
+        meaning: the energy form D(y, z) of a Sturm-Liouville problem
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -4541,6 +4591,9 @@ symbols:
   - latex: 'd_T(P, Q)'
     meaning: the taxicab distance |p_1 - q_1| + |p_2 - q_2| of two points of the plane
     volume: G2
+    local:
+      - scope: D4/07-exposure-martingales
+        meaning: the convex distance from a point x to a set A of a finite product space, as d_T(x, A)
   # G2 Classical Geometry, Chapter 5: Affine geometry
   - latex: '\mathrm{AGL}_n(.)'
     meaning: the affine group of F^n, the maps x \mapsto Mx + t with M invertible
@@ -4687,6 +4740,8 @@ symbols:
         meaning: the normalized Laplacian L_sym = D^(-1/2) L D^(-1/2) and the random walk Laplacian L_rw = D^(-1) L of a weighted graph
       - scope: C4/11-stochastic-gradient
         meaning: the constant of smoothness L_max of all the terms f_i of a finite sum
+      - scope: D4/07-exposure-martingales
+        meaning: the length of a longest increasing subsequence of a uniform random permutation of [n], as L_n
   - latex: 'r_{.}'
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
@@ -5377,6 +5432,9 @@ symbols:
     meaning: the sort of the kinds in a pure type system
     concept: pure-type-system
     volume: F7
+    local:
+      - scope: D4/08-correlation-inequalities
+        meaning: the disjoint occurrence of two families of sets, as A \square B
   - latex: '\lambda C'
     meaning: the calculus of constructions, the corner of the λ-cube with all four rules
     concept: calculus-of-constructions
@@ -5936,6 +5994,8 @@ symbols:
         meaning: the step s_k = x_{k+1} - x_k of a quasi-Newton method
       - scope: C4/10-proximal-methods
         meaning: the dual residual s_k = rho A^T B (z_k - z_{k-1}) of ADMM
+      - scope: N7/10-compact-spectral-theorem
+        meaning: the singular values s_n(T) of a compact operator, the square roots of the eigenvalues of T* T
   - latex: '\tilde{T}_{.}'
     meaning: the (k + 1) by k tridiagonal matrix of the relation A V_k = V_{k+1} tilde T_k of Lanczos or of the biorthogonalization
     concept: lanczos-biorthogonalization
@@ -6112,6 +6172,8 @@ symbols:
     local:
       - scope: G5
         meaning: the n-th cohomology H^n(C; G) of a cochain complex, the singular cohomology H^n(X; G) of a space and H^n(X, A; G) of a pair
+      - scope: N8/03-l2-theory
+        meaning: the Sobolev space H^s(T) of order s on the circle, the f in L^2 with the sum of (1 + n^2)^s |\hat f(n)|^2 finite
   - latex: '[\omega]'
     meaning: the cohomology class of a closed form omega
     concept: cohomology-class
@@ -6495,6 +6557,9 @@ symbols:
   - latex: '\hat{.}'
     meaning: the self-delimiting code 1^{|s|} 0 s of a binary string s, as \hat{s}
     volume: F5
+    local:
+      - scope: N8/03-l2-theory
+        meaning: the n-th Fourier-Stieltjes coefficient of a measure mu on the circle, the integral of e^{-in theta} d mu, as \hat\mu(n)
   - latex: '\Omega_{.}'
     meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
     concept: chaitin-omega
@@ -6611,6 +6676,8 @@ symbols:
     local:
       - scope: N8
         meaning: the signed area of a closed curve z(theta) = x + iy, half the integral of x y' - y x'
+      - meaning: the disc algebra of the continuous functions on the closed unit disc that are holomorphic inside
+        scope: N7/11-banach-algebras
   - latex: '\mathcal{L}(.)'
     meaning: the Lagrange function of a problem with constraints, L(x, lambda, nu) = f(x) + sum of lambda_i g_i(x) + sum of nu_j h_j(x)
     concept: lagrange-function
@@ -6857,6 +6924,9 @@ symbols:
     meaning: the set of the triples (a, b, c) of rationals with a^2 + b^2 = c^2 and ab/2 = n, as \mathcal{T}_n
     concept: congruent-number-curve
     volume: T4
+    local:
+      - scope: N8/03-l2-theory
+        meaning: the space of the trigonometric polynomials of degree at most N, as \mathcal{T}_N
   - latex: 'E^{(.)}'
     meaning: the quadratic twist dy^2 = x^3 + ax + b of an elliptic curve E by d, as E^{(d)}
     concept: quadratic-twist
@@ -7038,6 +7108,35 @@ symbols:
   - latex: '\operatorname{ind} .'
     meaning: the index of a Fredholm operator F, dim ker F - dim coker F
     concept: fredholm-index
+    volume: N7
+  # N7 Functional Analysis, Chapter 10
+  - latex: '\tilde e_{.}'
+    meaning: the vectors T e_n / s_n of the Schmidt expansion of a compact operator T
+    concept: singular-value
+    volume: N7
+  - latex: 'L^2_{.}'
+    meaning: the space L^2[a, b] with the weight w, with the inner product the integral of conj(f) g w
+    volume: N7
+  - latex: '\mu_{.}^{+}'
+    meaning: the positive eigenvalues of a compact self-adjoint operator in decreasing order, as mu_n^+
+    concept: min-max-principle-compact
+    volume: N7
+  # N7 Functional Analysis, Chapter 11
+  - latex: '\ell^1(\mathbb{Z})'
+    meaning: the summable sequences on Z, with the convolution product
+    concept: wiener-algebra
+    volume: N7
+  - latex: '\hat{a}'
+    meaning: the Gelfand transform of an element a of a commutative Banach algebra
+    concept: gelfand-transform
+    volume: N7
+  - latex: 'a^*'
+    meaning: the involution of a Banach *-algebra applied to a
+    concept: banach-star-algebra
+    volume: N7
+  - latex: 'C^*(T)'
+    meaning: the C*-algebra generated by an operator T
+    concept: c-star-algebra
     volume: N7
   # G5 Algebraic Topology, Chapter 2
   - latex: '. \simeq_p .'
@@ -7231,6 +7330,8 @@ symbols:
         meaning: the Hawaiian earring, the union of the circles of radius 1/n through the origin
       - scope: C5/09-spectral-clustering
         meaning: the matrix of the weights w_ij of a similarity graph
+      - meaning: the Wiener algebra of the absolutely convergent Fourier series
+        scope: N7/11-banach-algebras
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -7624,6 +7725,9 @@ symbols:
     meaning: the multiplicity of an irreducible representation W in a representation V, as m_W(V)
     concept: isotypic-component
     volume: A8
+    local:
+      - scope: A8/10-frobenius-schur
+        meaning: the Schur index of an irreducible character chi over a field F, as m_F(chi)
   - latex: '\hat{f}(.)'
     meaning: the Fourier transform of a function f on a finite group at a representation rho, as hat f(rho)
     concept: group-fourier-transform
@@ -7714,6 +7818,9 @@ symbols:
     meaning: a positive definite kernel, a symmetric function whose Gram matrices are positive semidefinite
     concept: positive-definite-kernel
     volume: C5
+    local:
+      - scope: A7/02-localization
+        meaning: the residue field of a prime p, A_p/pA_p
   - latex: '\mathcal{H}_{.}'
     meaning: the reproducing kernel Hilbert space of a kernel k, as H_k
     concept: reproducing-kernel-hilbert-space
@@ -7767,6 +7874,9 @@ symbols:
     meaning: the height of a border strip gamma, its number of rows minus one
     concept: border-strip
     volume: A8
+    local:
+      - scope: A7/01-prime-spectrum
+        meaning: the height of a prime ideal p of a commutative ring, the supremum of the lengths of the chains of primes that end at p
   # C5 Data Analysis, Chapter 12
   - latex: '\mathcal{D}_{.}(.)'
     meaning: the singular value thresholding of a matrix A at lambda, which soft thresholds its singular values
@@ -7837,3 +7947,29 @@ symbols:
     meaning: the sine integral, Si(x) the integral of sin(t)/t from 0 to x
     concept: gibbs-phenomenon
     volume: N8
+  # A7 Commutative Algebra, Chapter 1
+  - latex: '\operatorname{Spec} .'
+    meaning: the prime spectrum of a commutative ring A, the set of its prime ideals with the Zariski topology
+    concept: prime-spectrum
+    volume: A7
+  - latex: '\operatorname{nil}(.)'
+    meaning: the nilradical of a commutative ring A, the set of its nilpotent elements
+    concept: nilradical
+    volume: A7
+  # A7 Commutative Algebra, Chapter 2
+  - latex: 'S^{-1}A'
+    meaning: the localization of a ring A at a multiplicative set S
+    concept: ring-localization
+    volume: A7
+  - latex: 'A_f'
+    meaning: the localization of A at the powers of f
+    concept: ring-localization
+    volume: A7
+  - latex: 'A_{\mathfrak{p}}'
+    meaning: the localization of A at the complement of a prime p
+    concept: ring-localization
+    volume: A7
+  - latex: '\operatorname{Supp} .'
+    meaning: the support of a module M, the primes p with M_p nonzero
+    concept: module-support
+    volume: A7

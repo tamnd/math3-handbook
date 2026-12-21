@@ -31,7 +31,7 @@ Write $A = \{a_1, a_2, \dots, a_n\}$ with the $a_i$ all different. To choose a s
 ::: lean prop:sets-power-set-size
 :::
 
-The proof counted by a rule that you know from school: two choices, then two choices, and so on, give $2^n$ results. Chapter 7 gives a proof by induction that does not lean on this rule, and @exr:sets-power-set-induction prepares it. @fig:power-set-cube shows the lists of answers for $n = 3$ as the corners of a cube. A corner $(x_1, x_2, x_3)$ with $x_i = 1$ for yes and $x_i = 0$ for no stands for one subset.
+Chapter 7 gives a proof by induction that does not lean on the counting rule from school, and @exr:sets-power-set-induction prepares it. @fig:power-set-cube shows the lists of answers for $n = 3$ as the corners of a cube. A corner $(x_1, x_2, x_3)$ with $x_i = 1$ for yes and $x_i = 0$ for no stands for one subset.
 
 ::: figure fig:power-set-cube {fig=f1-power-set-cube width=0.55}
 The eight subsets of $\{1, 2, 3\}$ as the corners of a cube. Each coordinate says whether an element is in the subset (1) or not (0). An edge joins two subsets that differ in one element, and the marked path adds 1, then 2, then 3.
@@ -49,7 +49,7 @@ $$ (a, b) = (c, d) \quad\text{if and only if}\quad a = c \text{ and } b = d . $$
 So $(1, 2) \neq (2, 1)$, while $\{1, 2\} = \{2, 1\}$. Also $(1, 1)$ is a pair with two equal entries, while $\{1, 1\} = \{1\}$ has one element. In the same way an ordered triple $(a, b, c)$ has three entries, and a list $(a_1, \dots, a_n)$ of length $n$ has $n$ entries in order.
 
 ::: remark rem:sets-kuratowski
-A pair can be made from sets. In 1921 Kazimierz Kuratowski proposed $(a, b) = \{\{a\}, \{a, b\}\}$. This set remembers which entry comes first: $a$ is in both of its elements, $b$ only in one, unless $a = b$. With this definition the rule of @def:sets-ordered-pair becomes a theorem, and @exr:sets-kuratowski asks you to prove it. In this book we do not need the definition. We only use the rule.
+A pair can be made from sets. In 1921 Kazimierz Kuratowski proposed $(a, b) = \{\{a\}, \{a, b\}\}$. This set remembers which entry comes first: $a$ is in both of its elements, $b$ only in one, unless $a = b$. With this definition the rule of @def:sets-ordered-pair becomes a theorem, and @exr:sets-kuratowski asks you to prove it. This book uses only the rule.
 :::
 
 ## The Cartesian product
@@ -70,8 +70,6 @@ with $3 \cdot 2 = 6$ elements. @fig:product-grid draws them as a grid of dots. T
 ::: figure fig:product-grid {fig=f1-product-grid width=0.55}
 The product $\{1, 2, 3\} \times \{p, q\}$ as a grid: the elements of $A$ on the horizontal axis, those of $B$ on the vertical axis, and one dot for each pair. The shaded row holds the pairs with second entry $q$, the set $A \times \{q\}$.
 :::
-
-The grid in the figure has a row for each element of $B$, and each row holds one pair for each element of $A$. This count works for all finite sets.
 
 ::: proposition prop:sets-product-size (The number of pairs)
 If $A$ has $m$ elements and $B$ has $n$ elements, then $A \times B$ has $mn$ elements: $\lvert A \times B \rvert = \lvert A \rvert \cdot \lvert B \rvert$.

@@ -33,7 +33,7 @@ ALT = ("Two panels. (a) A square with 1000 scattered dots, three vertical lines 
 @figure("p1-box-muller", size=(FULL, 2.5), panels=2, share=False, aspect="equal", alt=ALT)
 def box_muller(a, b):
     a.axes(0, 1.05, 0, 1.05, xlabel="u_1", ylabel="u_2", xticks=[0.5, 1], yticks=[0.5, 1], origin=(0, 0),
-           over=0.0)
+           over=0.0, halo=True)
     for u, v in U:
         a.point((u, v), color="muted", r=0.6)
     for u in U1:
@@ -41,7 +41,7 @@ def box_muller(a, b):
     for v in U2:
         a.segment((0, v), (1, v), color="ink", width=style.CTRL, dash="dashed")
     a.caption = "uniform pairs"
-    b.axes(-3.4, 3.4, -3.4, 3.4, xlabel="z_1", ylabel="z_2", xticks=[-2, 2], yticks=[-2, 2], zero="", over=0.0)
+    b.axes(-3.4, 3.4, -3.4, 3.4, xlabel="z_1", ylabel="z_2", xticks=[-2, 2], yticks=[-2, 2], zero="", over=0.0, halo=True)
     for x, y in Z:
         if max(abs(x), abs(y)) < 3.4:
             b.point((x, y), color="muted", r=0.6)

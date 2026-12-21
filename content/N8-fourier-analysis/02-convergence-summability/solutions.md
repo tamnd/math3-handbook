@@ -122,7 +122,7 @@ $s_N - \sum_n a_n r^n = \sum_{n \le N} a_n (1 - r^n) - \sum_{n > N} a_n r^n$. Si
 ::: solution exr:fejr-lebesgue-fejer-1900
 1. By @eq:fejr-symmetric with $F_N$ in place of $D_N$, $\sigma_N f(\theta) - c = \frac{1}{2\pi} \int_0^\pi F_N(t) \varphi(t) \, dt$, with $\varphi(t) = f(\theta + t) + f(\theta - t) - 2c$. Let $\Psi(r) = \int_0^r |\varphi|$, so $\Psi(r) \le \varepsilon r$ for $r \le \eta$. The three parts of the proof of @cor:fejr-lebesgue-points, on $[0, a]$, on the shells and on $[\frac{\eta}{2}, \pi]$, give the bounds $\frac{\varepsilon}{2\pi}$, $2\pi\varepsilon$ and $\frac{4\pi^2}{(N + 1)\eta^2} \cdot \frac{1}{2\pi} \int_0^\pi |\varphi|$.
 2. If $f(\theta\pm)$ exist and $c = \frac12 (f(\theta+) + f(\theta-))$, then $\varphi(t) \to 0$ as $t \to 0+$, so $\Psi(h) = o(h)$. No bound on $f$ away from $\theta$ is used.
-3. At $\frac{\pi}{2}$, $f$ is smooth near the point, so all three apply. At $0$, $\varphi(t) = 2 \log t - 2c$ for every $c$, and $\int_0^h |\varphi| \ge h \log \frac1h$ for small $h$, so part 1 fails. Dini's test fails too, and $f$ has unbounded variation near $0$, so none applies. Indeed $f(0\pm) = -\infty$.
+3. At $\frac{\pi}{2}$, $f$ is smooth near the point, so all three apply. At $0$, $\varphi(t) = 2 \log t - 2c$ for every $c$, and $\int_0^h |\varphi| \ge h \log \frac1h$ for small $h$, so part 1 fails. Dini's test fails too, and so does the Dirichlet-Jordan test, since $f$ has unbounded variation near $0$. So none of the three applies at $0$; indeed $f(0\pm) = -\infty$.
 :::
 
 ::: solution exr:fejr-dense-divergence

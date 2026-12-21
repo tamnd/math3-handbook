@@ -1,0 +1,12 @@
+key: mcdiarmid1989
+type: incollection
+authors: [Colin McDiarmid]
+title: On the method of bounded differences
+booktitle: "Surveys in Combinatorics, 1989, London Mathematical Society Lecture Note Series 141"
+publisher: Cambridge University Press
+address: Cambridge
+year: 1989
+pages: 148-188
+doi: 10.1017/CBO9781107359949.008
+open: false
+note: Surveys the martingale method for functions of independent variables with bounded differences, with the bound exp(-2t^2/sum c_k^2) and its uses in combinatorics.

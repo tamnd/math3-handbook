@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.52pt" height="163.79pt" viewBox="0 0 301.52 163.79">
 <!-- figure g3-ggb-mesh-check from figs/G3/g3-ggb-mesh-check.py, function mesh_check; fig:ggb-mesh-check -->
-<metadata id="m3-figure">{"name": "g3-ggb-mesh-check", "source": "figs/G3/g3-ggb-mesh-check.py", "function": "mesh_check", "labels": ["fig:ggb-mesh-check"], "sha256": "dbf5d1cb04c1e3d75b57d221915de64b883ddb1a7bce4a95898b8ee8d21e94bb", "alt": "Four flat solids made of cubes, seen from above at an angle, each drawn as a mesh of triangles: a bar of three cubes, and blocks with one, two and three square holes. Dark dots mark the eight outer corners, light dots the corners at the holes. Under them: V - E + F = 2 with sum 4 pi, 0 with 0, -2 with -4 pi, -4 with -8 pi."}</metadata>
+<metadata id="m3-figure">{"name": "g3-ggb-mesh-check", "source": "figs/G3/g3-ggb-mesh-check.py", "function": "mesh_check", "labels": ["fig:ggb-mesh-check"], "sha256": "1696f7c05537dd3b0c809f142255f365871628ac816662ce0d8b32455f0d00c3", "alt": "Four flat solids made of cubes, seen from above at an angle, each drawn as a mesh of triangles: a bar of three cubes, and blocks with one, two and three square holes. Dark dots mark the eight outer corners, light dots the corners at the holes. Under them: V - E + F = 2 with sum 4 pi, 0 with 0, -2 with -4 pi, -4 with -8 pi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

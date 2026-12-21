@@ -2,13 +2,11 @@
 title: Term mode
 ---
 
-A tactic proof builds a term. You can also write the term yourself, with no `by`. For a short proof that follows the shape of its statement, the term is often shorter than the tactics, and it says the same thing. This section gives the forms of term that you use most in proofs.
+A tactic proof builds a term. You can also write the term yourself, with no `by`. This section gives the forms of term that you use most in proofs.
 
 ::: definition def:tac-term-proof (Term proof) {lean="none: a form of Lean source, not a declaration"}
 A **term proof** of a statement $B$ is a term of type $B$, written directly after `:=` and not produced by a list of tactics. Inside it, a part can still be given by a tactic, as `by tac`.
 :::
-
-The line between the two forms is not sharp. A term proof can hold a `by` block for one part, and a tactic proof can hold a term after `exact`. The words say where the proof starts: with a term, or with `by`.
 
 ## Pairs and functions
 

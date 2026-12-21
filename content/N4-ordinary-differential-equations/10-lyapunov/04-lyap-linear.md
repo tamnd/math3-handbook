@@ -57,7 +57,7 @@ The step from 3 to 1 says more: one positive definite $P$ with $A^{\mathsf T} P 
 
 ## Linearization again
 
-The theorem of Chapter 9 on attracting equilibria says that $\mathbf{p}$ is asymptotically stable when every eigenvalue of $D\mathbf{f}(\mathbf{p})$ has a negative real part. The Lyapunov equation gives a second proof, with an explicit Lyapunov function. We write $\lVert P \rVert$ for the [[operator-norm|operator norm]].
+The Lyapunov equation gives a second proof of the theorem of Chapter 9 on attracting equilibria, with an explicit Lyapunov function. We write $\lVert P \rVert$ for the [[operator-norm|operator norm]].
 
 ::: corollary cor:lyap-linearization (A quadratic Lyapunov function from the linearization)
 Let $\mathbf{f}$ be of class $C^1$ on the open set $W \subseteq \mathbb{R}^n$, let $\mathbf{p} \in W$ be an equilibrium, and suppose that every eigenvalue of $A = D\mathbf{f}(\mathbf{p})$ has a negative real part. Let $P$ solve $A^{\mathsf T} P + PA = -I$. Then $V(\mathbf{x}) = (\mathbf{x} - \mathbf{p})^{\mathsf T} P (\mathbf{x} - \mathbf{p})$ is a strict Lyapunov function for $\mathbf{f}$ on some ball $B_\rho$ about $\mathbf{p}$, and $\mathbf{p}$ is asymptotically stable.
@@ -120,7 +120,7 @@ for i := 0; i < n; i++ {
 }
 ```
 
-The tests check `Solve` against @ex:lyap-equation-2x2 and against the pendulum of @ex:lyap-pendulum-quadratic. They also use the matrix $\begin{pmatrix} -1 & 2 & 0 \\ 0 & -1 & 2 \\ 0 & 0 & -1 \end{pmatrix}$, where the solution is $P = \begin{pmatrix} \frac12 & \frac12 & \frac12 \\ \frac12 & \frac32 & 2 \\ \frac12 & 2 & \frac92 \end{pmatrix}$ and the residual is below $10^{-12}$. For the saddle $\operatorname{diag}(2, -1)$ they check that $P$ is not positive definite, and for the center with the eigenvalues $\pm i$ that the method reports a singular system. The method takes of the order of $n^6$ operations, which is fine for small $n$. For large $n$ there are methods of order $n^3$ that first bring $A$ to triangular form.
+The tests check `Solve` against @ex:lyap-equation-2x2 and against the pendulum of @ex:lyap-pendulum-quadratic. They also use the matrix $\begin{pmatrix} -1 & 2 & 0 \\ 0 & -1 & 2 \\ 0 & 0 & -1 \end{pmatrix}$, where the solution is $P = \begin{pmatrix} \frac12 & \frac12 & \frac12 \\ \frac12 & \frac32 & 2 \\ \frac12 & 2 & \frac92 \end{pmatrix}$ and the residual is below $10^{-12}$. For the saddle $\operatorname{diag}(2, -1)$ they check that $P$ is not positive definite, and for the center with the eigenvalues $\pm i$ that the method reports a singular system.
 
 ::: check chk:lyap-linear
 1. Solve $A^{\mathsf T} P + PA = -I$ for $A = \operatorname{diag}(-1, -3)$.

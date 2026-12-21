@@ -1,12 +1,12 @@
 ---
 title: Hàm Weierstrass
 source: content/N5-complex-analysis/13-elliptic/03-ell-weierstrass-p.md
-source_hash: "c288306e"
+source_hash: "95fef671"
 translator: agent
 reviewed_by: ""
 ---
 
-Một hàm eliptic cần cấp ít nhất $2$. Lựa chọn đơn giản nhất là một cực điểm kép tại mỗi điểm dàn với phần chính $1/(z - \omega)^2$ và không có thặng dư. Tổng $\sum_\omega (z - \omega)^{-2}$ không hội tụ, nhưng một hiệu chỉnh nhỏ làm cho nó hội tụ. Mục này dựng hàm đó, chứng minh rằng nó là hàm eliptic, và tìm chuỗi Laurent của nó. Trong suốt mục này, $\Lambda$ là một dàn, $h$ là số của @eq:ell-height, và $\sum'$ ký hiệu một tổng trên $\omega \in \Lambda \setminus \{ 0 \}$.
+Một hàm eliptic cần cấp ít nhất $2$. Lựa chọn đơn giản nhất là một cực điểm kép tại mỗi điểm dàn với phần chính $1/(z - \omega)^2$ và không có thặng dư. Tổng $\sum_\omega (z - \omega)^{-2}$ không hội tụ, nhưng một hiệu chỉnh nhỏ làm cho nó hội tụ. Trong suốt mục này, $\Lambda$ là một dàn, $h$ là số của @eq:ell-height, và $\sum'$ ký hiệu một tổng trên $\omega \in \Lambda \setminus \{ 0 \}$.
 
 ## Tổng trên dàn
 
@@ -18,8 +18,6 @@ $$ \sum_{\max(|m|, |n|) > N} |m \omega_1 + n \omega_2|^{-s} \le \frac{8}{(s - 2)
 ::: proof
 Nhóm các điểm dàn thành các vành: vành $k \ge 1$ chứa $8k$ điểm $m \omega_1 + n \omega_2$ với $\max(|m|, |n|) = k$. Trên vành $k$ ta có $|\omega| \ge h k$ theo @lem:ell-lattice-bound, và $|\omega| \le k (|\omega_1| + |\omega_2|) = C k$. Vậy vành $k$ đóng góp một lượng nằm giữa $8k (C k)^{-s}$ và $8k (h k)^{-s}$. Tổng của $k^{1 - s}$ hội tụ khi và chỉ khi $s > 2$. Với phần đuôi, $\sum_{k > N} k^{1-s} \le \int_N^\infty x^{1 - s} \, dx = \frac{N^{2 - s}}{s - 2}$, điều này cho @eq:ell-tail.
 :::
-
-Vậy $\sum' |\omega|^{-3}$ hội tụ, còn $\sum' |\omega|^{-2}$ phân kỳ, giống như $\int \! \int (x^2 + y^2)^{-1} \, dx \, dy$ trên mặt phẳng bên ngoài một đĩa.
 
 ## Định nghĩa
 

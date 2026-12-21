@@ -1,0 +1,10 @@
+key: bernstein1914
+type: article
+authors: [Serge Bernstein]
+title: Sur la convergence absolue des séries trigonométriques
+journal: Comptes rendus hebdomadaires des séances de l'Académie des sciences
+volume: 158
+year: 1914
+pages: 1661-1663
+open: true
+note: In French. Proves that the Fourier series of a Hölder continuous function of exponent greater than 1/2 converges absolutely. Free on Gallica.

@@ -1,0 +1,12 @@
+key: baikdeiftjohansson1999
+type: article
+authors: [Jinho Baik, Percy Deift, Kurt Johansson]
+title: On the distribution of the length of the longest increasing subsequence of random permutations
+journal: Journal of the American Mathematical Society
+volume: 12
+number: 4
+year: 1999
+pages: 1119-1178
+doi: 10.1090/S0894-0347-99-00307-0
+open: true
+note: Proves that (L_n - 2 sqrt(n))/n^(1/6) converges in law to the Tracy-Widom law of the largest eigenvalue of a random Hermitian matrix.

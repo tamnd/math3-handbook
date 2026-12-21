@@ -1,7 +1,7 @@
 ---
 title: Phương trình biến phân
 source: content/N4-ordinary-differential-equations/04-dependence/03-dep-variational.md
-source_hash: "0e85f1fd"
+source_hash: 42ca3ee2
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Ma trận $A(t)$ liên tục trên $J$, vì $D_{\mathbf{x}} \mathbf{f}$ và $\ma
 
 Hệ $\mathbf{v}' = A(t) \mathbf{v}$ là phần tuyến tính của phương trình dọc theo nghiệm. Nếu $\mathbf{y} = \mathbf{x} + \mathbf{v}$ là một nghiệm thứ hai thì
 $$ \mathbf{v}' = \mathbf{f}(t, \mathbf{x} + \mathbf{v}) - \mathbf{f}(t, \mathbf{x}) = A(t) \mathbf{v} + \mathbf{r}(t) , $$
-trong đó $\mathbf{r}$ nhỏ so với $\mathbf{v}$ theo định nghĩa của đạo hàm. Bỏ $\mathbf{r}$ ta được phương trình biến phân. Tên gọi này đến từ phép tính biến phân, nơi một thay đổi nhỏ của một đường cong được gọi là một biến phân.
+trong đó $\mathbf{r}$ nhỏ so với $\mathbf{v}$ theo định nghĩa của đạo hàm. Bỏ $\mathbf{r}$ ta được phương trình biến phân.
 
 Tại một điểm cân bằng $\mathbf{f}(\mathbf{x}^*) = \mathbf{0}$ của một hệ ôtônôm, nghiệm là hằng và $A = D\mathbf{f}(\mathbf{x}^*)$ cũng vậy. Khi đó phương trình biến phân là hệ tuyến tính $X' = AX$ của Chương 2, với nghiệm $X(t) = e^{(t - t_0) A}$. Chương 9 so sánh các nghiệm gần $\mathbf{x}^*$ với các nghiệm của hệ tuyến tính này. Dọc theo một nghiệm chuyển động, $A(t)$ phụ thuộc vào $t$, và nói chung ta cần lý thuyết của Chương 5 để nói thêm. Trong các ví dụ dưới đây ta giải được nó.
 

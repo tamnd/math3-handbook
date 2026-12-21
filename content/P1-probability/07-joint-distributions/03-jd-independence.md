@@ -2,7 +2,7 @@
 title: Independent random variables
 ---
 
-Roll a red die and a blue die. The number on the red die says nothing about the number on the blue die: each of the 36 pairs has the probability $\frac{1}{36} = \frac16 \cdot \frac16$. In the table of the joint pmf, each cell is the product of its two margins. Compare the coins of @sec:jd-joint-densities: there the cell $(0, 3)$ is empty, but both margins are positive. The number of heads in the first two tosses does tell us something about the total. This section turns "says nothing" into a definition.
+Roll a red die and a blue die. The number on the red die says nothing about the number on the blue die: each of the 36 pairs has the probability $\frac{1}{36} = \frac16 \cdot \frac16$. In the table of the joint pmf, each cell is the product of its two margins. Compare the coins of @sec:jd-joint-densities: there the cell $(0, 3)$ is empty, but both margins are positive. The number of heads in the first two tosses does tell us something about the total.
 
 ## The definition
 
@@ -14,7 +14,7 @@ for all Borel sets $B_1, \ldots, B_n \subseteq \mathbb{R}$. An infinite family o
 
 Take $B_i = \mathbb{R}$ for the indices outside a set $I$: the product formula then holds for the variables with indices in $I$. So the events $\{X_1 \in B_1\}, \ldots, \{X_n \in B_n\}$ are mutually independent in the sense of @def:mutually-independent, for each choice of the Borel sets.
 
-Chapter 3 used a weaker looking condition, with the half-lines $B_i = (-\infty, x_i]$ only. The next theorem shows that it is equivalent. One half of the proof needs a uniqueness theorem of N6.
+Chapter 3 used a weaker looking condition, with the half-lines $B_i = (-\infty, x_i]$ only. The next theorem shows that it is equivalent.
 
 ::: theorem thm:jd-independence-criterion (Independence from distribution functions)
 Random variables $X_1, \ldots, X_n$ are independent exactly when their joint distribution function is the product of the marginal ones:
@@ -33,8 +33,6 @@ So the joint distribution $\mu_{X,Y}$ and the product of the two marginals agree
 The coordinates $U$ and $V$ of @ex:jd-min-max-cdf are independent and uniform, since $F_{U,V}(s, t) = st$. For any laws on the line there are independent variables with these laws, even an infinite sequence: @thm:cp-coin-tossing gives the idea, and N6 gives the proof.
 
 ## Pmfs and densities that factor
-
-For discrete variables and for variables with a joint density, independence is a property of the pmf or of the density. This gives the practical test.
 
 ::: theorem thm:independence-product-density (Independence and the product of marginals)
 1. Discrete random variables $X$ and $Y$ are independent exactly when $p_{X,Y}(x, y) = p_X(x) \, p_Y(y)$ for all $x$ and $y$.
@@ -65,8 +63,6 @@ The third case is a trap. The formula "2" looks like a product of constants, but
 :::
 
 ## Functions of independent variables
-
-If $X$ and $Y$ are independent, so are $X^2$ and $e^Y$: an event about $X^2$ is an event about $X$.
 
 ::: proposition prop:jd-functions-independent (Functions of independent variables)
 Let $X_1, \ldots, X_n$ be independent, and let $g_1, \ldots, g_n : \mathbb{R} \to \mathbb{R}$ be functions such that each $g_i^{-1}(B)$ is a Borel set when $B$ is, as for continuous or monotone $g_i$. Then $g_1(X_1), \ldots, g_n(X_n)$ are independent. If the variables are discrete, then also, for $1 \le k < n$, any function of $(X_1, \ldots, X_k)$ is independent of any function of $(X_{k+1}, \ldots, X_n)$.

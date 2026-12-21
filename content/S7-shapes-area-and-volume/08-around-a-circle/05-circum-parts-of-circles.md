@@ -2,7 +2,7 @@
 title: Half circles, quarter circles and curved shapes
 ---
 
-Many shapes have a curved edge that is a part of a circle. A window can have a round top, a running track has two round ends, and a door swings along a quarter of a circle. In this section you find the perimeter of such shapes.
+Many shapes have a curved edge that is a part of a circle.
 
 ## Half a circle
 

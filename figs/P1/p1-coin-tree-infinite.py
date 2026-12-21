@@ -43,7 +43,7 @@ def tree(c):
                 if d < 2:
                     mid = ((p[0] + q[0]) / 2, (p[1] + q[1]) / 2)
                     side = ("above " if d == 0 else "") + ("left" if ch == "H" else "right")
-                    c.label(mid, ch, pos=side, size="scriptsize", gap=2.5)
+                    c.label(mid, ch, pos=side, size="scriptsize", gap=2.5, halo=True)
                 nxt.append(child)
         words = nxt
     for d in range(DEPTH + 1):

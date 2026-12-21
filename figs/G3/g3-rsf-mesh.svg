@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.7pt" height="161.65pt" viewBox="0 0 362.7 161.65">
 <!-- figure g3-rsf-mesh from figs/G3/g3-rsf-mesh.py, function meshfig; fig:rsf-mesh -->
-<metadata id="m3-figure">{"name": "g3-rsf-mesh", "source": "figs/G3/g3-rsf-mesh.py", "function": "meshfig", "labels": ["fig:rsf-mesh"], "sha256": "ca6e26b8057425797ea71d92e7c87fe28fc49cc0b12cc94e100db957bebf7293", "alt": "Two panels. Left: a sphere covered by a grid of 16 by 8 cells in longitude and latitude, each cell cut into two triangles. Right: four points on logarithmic axes, the error of the mesh area falling from about 4 times 10 to the -2 at n = 25 to about 6 times 10 to the -4 at n = 200, along a dashed line of slope -2."}</metadata>
+<metadata id="m3-figure">{"name": "g3-rsf-mesh", "source": "figs/G3/g3-rsf-mesh.py", "function": "meshfig", "labels": ["fig:rsf-mesh"], "sha256": "4046fc58726592805a5f0baa319a3c0b0b973abaa369ad70032ca9b4093c7700", "alt": "Two panels. Left: a sphere covered by a grid of 16 by 8 cells in longitude and latitude, each cell cut into two triangles. Right: four points on logarithmic axes, the error of the mesh area falling from about 4 times 10 to the -2 at n = 25 to about 6 times 10 to the -4 at n = 200, along a dashed line of slope -2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

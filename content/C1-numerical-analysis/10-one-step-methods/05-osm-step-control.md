@@ -2,7 +2,7 @@
 title: Error estimation and step size control
 ---
 
-A fixed step is a poor choice when the solution changes its speed. A satellite near a planet moves fast and turns sharply, and far away it drifts slowly. A step small enough for the fast part wastes work on the slow part. A good program chooses the step as it goes, so that each step makes an error close to a tolerance that the user gives. For this it needs an estimate of the local error that costs little.
+A fixed step is a poor choice when the solution changes its speed. A step small enough for the fast part wastes work on the slow part. A good program chooses the step as it goes, so that each step makes an error close to a tolerance that the user gives. For this it needs an estimate of the local error that costs little.
 
 ## Two estimates
 
@@ -66,15 +66,15 @@ h = hnew
 
 A spacecraft of negligible mass moves in the plane of the earth and the moon. In coordinates that turn with the two bodies, with the earth at $(-\mu, 0)$ and the moon at $(\nu, 0)$, $\nu = 1 - \mu$, its position satisfies
 $$ \begin{aligned} y_1'' &= y_1 + 2 y_2' - \nu \frac{y_1 + \mu}{D_1} - \mu \frac{y_1 - \nu}{D_2} , & D_1 &= ((y_1 + \mu)^{2} + y_2^{2})^{3/2} , \\ y_2'' &= y_2 - 2 y_1' - \nu \frac{y_2}{D_1} - \mu \frac{y_2}{D_2} , & D_2 &= ((y_1 - \nu)^{2} + y_2^{2})^{3/2} , \end{aligned} $$ {#eq:osm-arenstorf}
-with $\mu = 0.012277471$. R. Arenstorf found periodic orbits of this problem. With $y(0) = (0.994, 0)$ and $y'(0) = (0, -2.00158510637908)$ the orbit closes after the period $T = 17.0652165601580$ [@hairer1993, Section II.0]. As a first order system it lives in $\mathbb{R}^{4}$.
+with $\mu = 0.012277471$. R. Arenstorf found periodic orbits of this problem. With $y(0) = (0.994, 0)$ and $y'(0) = (0, -2.00158510637908)$ the orbit closes after the period $T = 17.0652165601580$ [@hairer1993, Section II.0].
 
-@fig:osm-arenstorf shows the orbit and the steps of the Dormand-Prince pair with $\mathrm{tol} = 10^{-6}$. The program needs 134 accepted steps and 40 rejected ones, 1,045 evaluations of $f$ in all. The steps crowd near the moon, where the craft turns sharply. Of the 134 steps, 35 start within the distance 0.1 of the moon, but they cover only 1.7 percent of the period.
+@fig:osm-arenstorf shows the orbit and the steps of the Dormand-Prince pair with $\mathrm{tol} = 10^{-6}$. The program needs 134 accepted steps and 40 rejected ones, 1,045 evaluations of $f$ in all. Of the 134 steps, 35 start within the distance 0.1 of the moon, but they cover only 1.7 percent of the period.
 
 ::: figure fig:osm-arenstorf {fig=c1-osm-arenstorf width=0.9}
 The Arenstorf orbit over one period, in coordinates that turn with the earth (left dot) and the moon (right dot). The curve is computed by the Dormand-Prince pair with $\mathrm{tol} = 10^{-12}$. The points are the 135 points that the pair accepts with $\mathrm{tol} = 10^{-6}$: dense near the moon, sparse on the large loops.
 :::
 
-@fig:osm-step-sizes shows the step sizes against $t$. With $\mathrm{tol} = 10^{-6}$ the step is between $0.09$ and $0.3$ on the large loops, and it dips at each pass near the earth. Near the moon, at the start and the end of the period, it falls to about $10^{-3}$. The largest step is more than 200 times the smallest. The rejections come where the step has to fall quickly: at the dips, and near the moon at the end. With $\mathrm{tol} = 10^{-10}$ the curve has the same shape, shifted down by a factor of about 6, and there are no rejections. The factor 6 is close to $10^{4/5} = 6.3$, as the model $\mathrm{err} \approx C h^{5}$ predicts.
+@fig:osm-step-sizes shows the step sizes against $t$. With $\mathrm{tol} = 10^{-6}$ the step is between $0.09$ and $0.3$ on the large loops, and it dips at each pass near the earth. Near the moon, at the start and the end of the period, it falls to about $10^{-3}$. The largest step is more than 200 times the smallest. With $\mathrm{tol} = 10^{-10}$ the curve has the same shape, shifted down by a factor of about 6, and there are no rejections. The factor 6 is close to $10^{4/5} = 6.3$, as the model $\mathrm{err} \approx C h^{5}$ predicts.
 
 ::: figure fig:osm-step-sizes {fig=c1-osm-step-sizes width=0.8}
 The step sizes chosen by the Dormand-Prince pair on the Arenstorf orbit, against $t$, on a logarithmic scale, with $\mathrm{tol} = 10^{-6}$ (black) and $\mathrm{tol} = 10^{-10}$ (accent). Hollow points mark the rejected steps of the first run. The steps are small at both ends of the period, near the moon, and dip at the passes near the earth.

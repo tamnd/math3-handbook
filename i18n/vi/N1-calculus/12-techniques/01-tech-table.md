@@ -1,12 +1,12 @@
 ---
 title: Bảng nguyên hàm
 source: content/N1-calculus/12-techniques/01-tech-table.md
-source_hash: "26679a89"
+source_hash: "108fe38e"
 translator: agent
 reviewed_by: ""
 ---
 
-Theo dạng thứ hai của định lý cơ bản (@thm:ftc-second), $\int_a^b f = [G]_a^b$ khi $f$ khả tích trên $[a, b]$ và $G$ là một nguyên hàm của $f$ trên một khoảng chứa $[a, b]$. Vậy một bảng nguyên hàm là một bảng tích phân. Ở phổ thông, một bảng như vậy là một danh sách các quy tắc phải học thuộc. Ở đây mỗi dòng là một khẳng định về một đạo hàm, và ta chứng minh nó. Bảng dùng các hàm từ Chương 16: hàm mũ $e^x = \exp x$ (@def:exp), lôgarit tự nhiên $\ln$ (@def:log), sin và côsin (@def:sin, @def:cos), tang và arctang (@def:tan, @def:arctan).
+Theo dạng thứ hai của định lý cơ bản (@thm:ftc-second), $\int_a^b f = [G]_a^b$ khi $f$ khả tích trên $[a, b]$ và $G$ là một nguyên hàm của $f$ trên một khoảng chứa $[a, b]$. Vậy một bảng nguyên hàm là một bảng tích phân. Ở đây mỗi dòng là một khẳng định về một đạo hàm, và ta chứng minh nó. Bảng dùng các hàm từ Chương 16: hàm mũ $e^x = \exp x$ (@def:exp), lôgarit tự nhiên $\ln$ (@def:log), sin và côsin (@def:sin, @def:cos), tang và arctang (@def:tan, @def:arctan).
 
 | $f(x)$ | một nguyên hàm $G(x)$ | khoảng | lý do |
 | --- | --- | --- | --- |
@@ -42,8 +42,7 @@ Quy tắc dây chuyền biến mỗi dòng thành một họ các dòng.
 3. Nếu $g$ khả vi trên một khoảng và $r \ne -1$ thì $g^{r+1}/(r + 1)$ là một nguyên hàm của $g^r g'$, trong đó $g > 0$ khi $r$ không phải là số nguyên.
 
 Quy tắc thứ ba là phép đổi biến (@thm:substitution) đọc theo chiều ngược lại, và hai quy tắc kia cũng vậy. Tích phân từng phần (@thm:integration-by-parts) cho thêm một dòng: với $\ln x = 1 \cdot \ln x$, lấy $g' = 1$. Khi đó
-$$ \int_1^x \ln t \, dt = \big[ t \ln t \big]_1^x - \int_1^x t \cdot \frac1t \, dt = x \ln x - x + 1 , $$
-và đây là cách tìm dòng cuối của bảng nếu bạn chưa biết nó.
+$$ \int_1^x \ln t \, dt = \big[ t \ln t \big]_1^x - \int_1^x t \cdot \frac1t \, dt = x \ln x - x + 1 . $$
 
 ::: example ex:tech-table (Các tích phân từ bảng)
 1. Theo quy tắc 1 với $a = 2$, $\int_0^1 e^{2x} \, dx = \big[ \tfrac12 e^{2x} \big]_0^1 = \tfrac12 (e^2 - 1) \approx 3.1945$.
@@ -59,7 +58,7 @@ Hai cách làm có thể cho các nguyên hàm trông khác nhau. Với $2 \sin 
 
 ## Các hàm không có công thức cho nguyên hàm
 
-Mỗi hàm liên tục đều có một nguyên hàm, đó là hàm tích phân của nó (@cor:ftc-antiderivative-exists). Nhưng nguyên hàm đó không nhất thiết là một công thức được xây dựng từ các hàm trong bảng. Vào những năm 1830, Joseph Liouville chứng minh rằng $e^{-x^2}$, $\sin x / x$ và $1/\ln x$ không có nguyên hàm nào được xây dựng từ các hàm hữu tỉ, $\exp$, $\ln$, các hàm lượng giác và các hàm ngược của chúng bằng tổng, tích, thương và phép hợp. Ta không chứng minh điều này. Nó có nghĩa là các phương pháp của chương này có giới hạn. Với những hàm như vậy, ta tính các tích phân cụ thể bằng cách khác, như trong @sec:tech-gaussian với $e^{-x^2}$ trên toàn đường thẳng. Chương 13 tính các tích phân còn lại bằng phương pháp số.
+Mỗi hàm liên tục đều có một nguyên hàm, đó là hàm tích phân của nó (@cor:ftc-antiderivative-exists). Nhưng nguyên hàm đó không nhất thiết là một công thức được xây dựng từ các hàm trong bảng. Vào những năm 1830, Joseph Liouville chứng minh rằng $e^{-x^2}$, $\sin x / x$ và $1/\ln x$ không có nguyên hàm nào được xây dựng từ các hàm hữu tỉ, $\exp$, $\ln$, các hàm lượng giác và các hàm ngược của chúng bằng tổng, tích, thương và phép hợp. Ta không chứng minh điều này. Với những hàm như vậy, ta tính các tích phân cụ thể bằng cách khác, như trong @sec:tech-gaussian với $e^{-x^2}$ trên toàn đường thẳng. Chương 13 tính các tích phân còn lại bằng phương pháp số.
 
 ::: check chk:tech-table
 1. Tính $\int_0^1 \frac{dx}{2x + 1}$ và $\int_0^{\pi/2} \cos(2x) \, dx$.

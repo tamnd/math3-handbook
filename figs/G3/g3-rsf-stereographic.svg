@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="254.62pt" height="85.66pt" viewBox="0 0 254.62 85.66">
 <!-- figure g3-rsf-stereographic from figs/G3/g3-rsf-stereographic.py, function stereo; fig:rsf-stereographic -->
-<metadata id="m3-figure">{"name": "g3-rsf-stereographic", "source": "figs/G3/g3-rsf-stereographic.py", "function": "stereo", "labels": ["fig:rsf-stereographic"], "sha256": "480cb2cda3ae241af79c4c1cc73229ef9a813a190f85c138dc4ee6e989bee2c4", "alt": "A sphere cut by a horizontal plane through its centre, with the equator drawn on the plane. Two straight lines start at the north pole. One passes through a point of the lower half of the sphere and meets the plane inside the equator; the other passes through a point of the upper half and meets the plane outside it."}</metadata>
+<metadata id="m3-figure">{"name": "g3-rsf-stereographic", "source": "figs/G3/g3-rsf-stereographic.py", "function": "stereo", "labels": ["fig:rsf-stereographic"], "sha256": "12959a186618a9758d311fd9fcd74afd52384995a2b8a2025412693276197510", "alt": "A sphere cut by a horizontal plane through its centre, with the equator drawn on the plane. Two straight lines start at the north pole. One passes through a point of the lower half of the sphere and meets the plane inside the equator; the other passes through a point of the upper half and meets the plane outside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

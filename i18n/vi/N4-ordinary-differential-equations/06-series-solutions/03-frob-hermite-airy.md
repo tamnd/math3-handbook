@@ -1,12 +1,12 @@
 ---
 title: Phương trình Hermite và phương trình Airy
 source: content/N4-ordinary-differential-equations/06-series-solutions/03-frob-hermite-airy.md
-source_hash: "f6ce2396"
+source_hash: "7b97dfd2"
 translator: agent
 reviewed_by: ""
 ---
 
-Hai phương trình nữa với các hệ số đa thức cho thấy hai điều mà một nghiệm chuỗi có thể làm. Trong phương trình Hermite, chuỗi dừng với những giá trị đặc biệt của một tham số, như với phương trình Legendre. Trong phương trình Airy, chuỗi không bao giờ dừng, và các nghiệm thay đổi tính chất tại $t = 0$.
+Hai phương trình nữa với các hệ số đa thức cho thấy hai điều mà một nghiệm chuỗi có thể làm. Trong phương trình Hermite, chuỗi dừng với những giá trị đặc biệt của một tham số. Trong phương trình Airy, chuỗi không bao giờ dừng, và các nghiệm thay đổi tính chất tại $t = 0$.
 
 ## Phương trình Hermite
 
@@ -30,7 +30,7 @@ Với các $\mu$ khác, không chuỗi nào dừng. Khi đó tỉ số $a_{k+2}/
 
 ## Phương trình Airy
 
-**Phương trình Airy** $y'' = t y$ là phương trình đơn giản nhất có các nghiệm dao động ở một phía của một điểm và tăng hoặc giảm ở phía kia. Nó mô tả ánh sáng gần một tụ quang, chẳng hạn gần mép sáng của cầu vồng, và nó là mô hình cho mỗi phương trình $y'' = Q(t) y$ gần một không điểm đơn của $Q$. Mục 1 đã tìm hai chuỗi @eq:frob-airy-series của nó, $y_1$ với $y_1(0) = 1$, $y_1'(0) = 0$, và $y_2$ với $y_2(0) = 0$, $y_2'(0) = 1$.
+**Phương trình Airy** $y'' = t y$ là phương trình đơn giản nhất có các nghiệm dao động ở một phía của một điểm và tăng hoặc giảm ở phía kia. Nó là mô hình cho mỗi phương trình $y'' = Q(t) y$ gần một không điểm đơn của $Q$. Mục 1 đã tìm hai chuỗi $y_1$ và $y_2$ của nó trong @eq:frob-airy-series.
 
 Các nghiệm dùng trong thực hành là những tổ hợp khác. Đặt
 $$ c_1 = \frac{3^{-2/3}}{\Gamma(\frac23)} = 0.355028\ldots , \qquad c_2 = \frac{3^{-1/3}}{\Gamma(\frac13)} = 0.258819\ldots , $$
@@ -38,13 +38,13 @@ với [[gamma-function|hàm gamma]] của N1. Các hàm Airy là
 $$ \mathrm{Ai} = c_1 y_1 - c_2 y_2 , \qquad \mathrm{Bi} = \sqrt{3} \, ( c_1 y_1 + c_2 y_2 ) . $$ {#eq:frob-ai-bi}
 Định thức Wronski của chúng là $W(\mathrm{Ai}, \mathrm{Bi}) = 2\sqrt{3} \, c_1 c_2 = 1/\pi$, theo công thức phản xạ $\Gamma(\frac13) \Gamma(\frac23) = 2\pi/\sqrt{3}$. Các thừa số được chọn theo dáng điệu tại $+\infty$: $\mathrm{Ai}$ là nghiệm giảm ở đó, sai khác một thừa số. $\mathrm{Bi}$ là một nghiệm tăng có cùng độ lớn với $\mathrm{Ai}$ ở phía $t < 0$.
 
-Có thể đọc hai chế độ từ phương trình. Với $t > 0$ hệ số dương, và ở nơi một nghiệm dương thì nó lồi. Một nghiệm dương và tăng tại một $t_0 > 0$ nào đó sẽ giữ nguyên như vậy và tăng lên. Với $t < 0$ phương trình là $y'' + |t| y = 0$, một dao động tử có tần số $\sqrt{|t|}$ tăng về phía trái. Các không điểm sát lại gần nhau hơn, và biên độ giảm.
+Có thể đọc hai chế độ từ phương trình. Với $t > 0$ một nghiệm dương thì lồi, nên một nghiệm dương và tăng tại một $t_0 > 0$ nào đó sẽ giữ nguyên như vậy và tăng lên. Với $t < 0$ phương trình là $y'' + |t| y = 0$, một dao động tử có tần số $\sqrt{|t|}$ tăng về phía trái, nên các không điểm sát lại gần nhau hơn và biên độ giảm.
 
 Các dạng chính xác đến từ lý thuyết khai triển tiệm cận, mà N23 phát triển. Với $\zeta = \frac23 t^{3/2}$, khi $t \to +\infty$,
 $$ \mathrm{Ai}(t) \sim \frac{e^{-\zeta}}{2 \sqrt{\pi} \, t^{1/4}} , \qquad \mathrm{Bi}(t) \sim \frac{e^{\zeta}}{\sqrt{\pi} \, t^{1/4}} , $$ {#eq:frob-airy-plus}
 và
 $$ \mathrm{Ai}(-t) \sim \frac{\cos(\zeta - \frac{\pi}{4})}{\sqrt{\pi} \, t^{1/4}} , \qquad \mathrm{Bi}(-t) \sim -\frac{\sin(\zeta - \frac{\pi}{4})}{\sqrt{\pi} \, t^{1/4}} , $$ {#eq:frob-airy-minus}
-trong đó $f \sim g$ nghĩa là $f/g \to 1$, còn với các hàm dao động thì nghĩa là hiệu nhỏ so với $t^{-1/4}$ [@olver2026, 9.7]. Số mũ $\zeta$ là $\int_0^t \sqrt{s} \, ds$: phương trình $y'' = t y$ gần mỗi điểm hành xử như $y'' = t_0 y$ với tốc độ $\sqrt{t_0}$, và các tốc độ cộng dồn dọc đường đi. @fig:frob-airy so sánh các hàm với những dạng này.
+trong đó $f \sim g$ nghĩa là $f/g \to 1$, còn với các hàm dao động thì nghĩa là hiệu nhỏ so với $t^{-1/4}$ [@olver2026, 9.7]. @fig:frob-airy so sánh các hàm với những dạng này.
 
 ::: figure fig:frob-airy {fig=n4-frob-airy width=0.9}
 $\mathrm{Ai}$ (nét liền) và $\mathrm{Bi}$ (nét đứt) với $-12 \le t \le 2.5$, cùng với đường bao $\pm 1/(\sqrt{\pi} \, |t|^{1/4})$ của @eq:frob-airy-minus khi $t < 0$ (nét mảnh). Cả hai hàm dao động bên trong đường bao và lần lượt chạm vào nó. Khi $t > 0$, các đường chấm là các dạng @eq:frob-airy-plus, có tỉ số với các hàm dần tới 1 khi $t$ tăng; tại $t = 2.5$ các dạng sai lệch không quá 4 phần trăm.

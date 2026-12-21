@@ -73,7 +73,7 @@ Nat.succ_le_iff {m n : ℕ} : m.succ ≤ n ↔ m < n
 π : ℝ
 ```
 
-Many Mathlib files have an `open` command near the top, as `open Cardinal Submodule Module Function` in the file of the rank-nullity theorem. Open few namespaces in your own files. Two opened namespaces can hold the same short name, and then the short name is ambiguous.
+Open few namespaces in your own files. Two opened namespaces can hold the same short name, and then the short name is ambiguous.
 
 ## Sections and variables
 
@@ -137,7 +137,7 @@ LT.lt.trans h h' : a < c
 f.ker : Submodule ℝ V
 ```
 
-Lean prints `h.le` as `LT.lt.le h`, its elaborated form, but prints `f.ker` back with the dot. The printer uses dot notation for some terms and not for others; the two forms mean the same. The proofs `rfl` hold by the meaning of the notation: the two sides are the same term. In Mathlib, `LT.lt.le` is an alias of `le_of_lt`, declared in `Mathlib/Order/Basic.lean` by the line
+Lean prints `h.le` as `LT.lt.le h`, its elaborated form, but prints `f.ker` back with the dot. The proofs `rfl` hold by the meaning of the notation: the two sides are the same term. In Mathlib, `LT.lt.le` is an alias of `le_of_lt`, declared in `Mathlib/Order/Basic.lean` by the line
 
 ```text
 @[to_dual self] alias LT.lt.le := le_of_lt

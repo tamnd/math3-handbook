@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.27pt" height="133.01pt" viewBox="0 0 366.27 133.01">
 <!-- figure g3-rsf-sphere-charts from figs/G3/g3-rsf-sphere-charts.py, function charts; fig:rsf-sphere-charts -->
-<metadata id="m3-figure">{"name": "g3-rsf-sphere-charts", "source": "figs/G3/g3-rsf-sphere-charts.py", "function": "charts", "labels": ["fig:rsf-sphere-charts"], "sha256": "dde4219f3867899c813cbb67299e91e3b83441181dd3ce4b4c11bfe48c777261", "alt": "Three spheres side by side. In the first the upper half is shaded in the accent colour, in the second the half facing the front right, and in the third the half facing the back right. A great circle bounds each half."}</metadata>
+<metadata id="m3-figure">{"name": "g3-rsf-sphere-charts", "source": "figs/G3/g3-rsf-sphere-charts.py", "function": "charts", "labels": ["fig:rsf-sphere-charts"], "sha256": "338e6ca597fb455c0f031bfe7400150920c7c81855a381c19bdbca8b26958728", "alt": "Three spheres side by side. In the first the upper half is shaded in the accent colour, in the second the half facing the front right, and in the third the half facing the back right. A great circle bounds each half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,25 @@
+code: N8
+title: Giải tích Fourier
+slug: fourier-analysis
+level: undergraduate
+year: 4
+budget: 400
+prerequisites: [N5, N7]
+lean_lib: N8
+chapters:
+  - 01-fourier-series
+  - 02-convergence-summability
+  - 03-l2-theory
+  - 04-series-at-work
+  - 05-fourier-transform
+  - 06-plancherel
+  - 07-poisson-summation
+  - 08-tempered-distributions
+  - 09-finite-abelian-groups
+  - 10-pontryagin-duality
+  - 11-uncertainty
+  - 12-differential-equations
+source: content/N8-fourier-analysis/volume.yaml
+source_hash: "92e03965"
+translator: agent
+reviewed_by: ""

@@ -3,7 +3,7 @@ title: Phương trình vi phân thường
 slug: ordinary-differential-equations
 level: undergraduate
 year: 2
-budget: 400
+budget: 427
 prerequisites: [N2, N3, A2]
 lean_lib: N4
 chapters:
@@ -20,6 +20,6 @@ chapters:
   - 11-phase-plane
   - 12-poincare-bendixson
 source: content/N4-ordinary-differential-equations/volume.yaml
-source_hash: "78fea163"
+source_hash: "beaf8878"
 translator: agent
 reviewed_by: ""

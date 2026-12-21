@@ -2,7 +2,7 @@
 title: Power series solutions
 ---
 
-Chapter 5 proved that a linear equation with continuous coefficients has solutions on the whole interval, but it gave no formula for them. When the coefficients are power series, the solutions are power series too, and their coefficients follow from a recurrence. This section finds the recurrence and proves that the series converges as far as the series of the coefficients do.
+Chapter 5 proved that a linear equation with continuous coefficients has solutions on the whole interval, but it gave no formula for them. When the coefficients are power series, the solutions are power series too, and their coefficients follow from a recurrence.
 
 ## The recurrence
 
@@ -75,13 +75,13 @@ for k := 0; k+2 < n; k++ {
 }
 ```
 
-For Airy's equation $p = 0$ and $q = -t$. With $60$ coefficients and the initial values of $\mathrm{Ai}$ from @ex:foe-airy, the tests of the package find $\mathrm{Ai}(1) = 0.135292416312881$ and $\mathrm{Ai}(-2) = 0.227407428201686$, with all digits correct. A series that converges for all $t$ still needs more terms for larger $|t|$. @fig:frob-partial-sums shows partial sums against the solution from the Runge-Kutta method.
+For Airy's equation $p = 0$ and $q = -t$. With $60$ coefficients and the initial values of $\mathrm{Ai}$ from @ex:foe-airy, the tests of the package find $\mathrm{Ai}(1) = 0.135292416312881$ and $\mathrm{Ai}(-2) = 0.227407428201686$, with all digits correct. @fig:frob-partial-sums shows partial sums against the solution from the Runge-Kutta method.
 
 ::: figure fig:frob-partial-sums {fig=n4-frob-partial-sums width=0.9}
 The partial sums of the series of $\mathrm{Ai}$ up to the degrees $6$, $12$ and $24$ (thin, dotted, dashed), against $\mathrm{Ai}$ from the Runge-Kutta method (solid), for $-8 \le t \le 3$. Each partial sum is close to $\mathrm{Ai}$ near $0$ and leaves it at a distance that grows with the degree. The partial sums of degree $6$, $12$ and $24$ stay within $0.02$ of $\mathrm{Ai}$ down to about $t = -1.7$, $-2.8$ and $-4.5$.
 :::
 
-For large $|t|$ the terms of the series first grow and then decay, and they have alternating signs for $t < 0$. A sum of large terms with a small result loses digits in floating point. So the series is good near $0$, and other methods take over far away: the integration of the equation, or the asymptotic forms of @sec:frob-hermite-airy.
+For large $|t|$ the terms of the series first grow and then decay, with alternating signs for $t < 0$, and a sum of large terms with a small result loses digits in floating point. So the series is good near $0$, and other methods take over far away: the integration of the equation, or the asymptotic forms of @sec:frob-hermite-airy.
 
 ::: check chk:frob-ordinary
 1. Find the singular points of $t(1 - t) y'' + (1 - 2t) y' + y = 0$.

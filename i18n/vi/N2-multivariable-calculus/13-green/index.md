@@ -1,7 +1,7 @@
 ---
 title: Định lý Green
 source: content/N2-multivariable-calculus/13-green/index.md
-source_hash: "263f91a8"
+source_hash: "6f09f7b3"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ \int_{\partial D} P \, dx + Q \, dy = \iint_D \Big( \frac{\partial Q}{\partia
 Một miền được cắt thành các hình vuông của một lưới có cạnh $1/2$. Mỗi hình vuông mang một vòng mũi tên nhỏ ngược chiều kim đồng hồ. Trên một cạnh chung của hai hình vuông, hai mũi tên chỉ ngược chiều nhau và các tích phân đường của chúng triệt tiêu nhau. Đường cong đậm là biên của hợp các hình vuông, với các mũi tên còn lại.
 :::
 
-Ta chứng minh định lý trước hết cho một hình chữ nhật, ở đó nó suy ra từ định lý Fubini và định lý cơ bản của giải tích. Rồi ta chứng minh nó cho các miền của Chương 10 bị chặn bởi hai đồ thị theo cả hai hướng, và cho các miền mà ta có thể cắt thành hữu hạn mảnh như vậy. Điều này bao gồm các miền có lỗ, chẳng hạn một hình vành khăn. Định lý tổng quát cho một miền bị chặn bởi một đường cong đóng đơn $C^1$ từng khúc cần định lý đường cong Jordan, và ta phát biểu nó mà không chứng minh. Sau đó ta dùng định lý để tính diện tích bằng tích phân đường, đó là cách hoạt động của một máy đo diện tích và của công thức dây giày cho đa giác. Cuối cùng, ta đọc định lý lần thứ hai, như một phát biểu về thông lượng của một trường qua một đường cong.
+Ta chứng minh định lý trước hết cho một hình chữ nhật, ở đó nó suy ra từ định lý Fubini và định lý cơ bản của giải tích. Rồi ta chứng minh nó cho các miền của Chương 10 bị chặn bởi hai đồ thị theo cả hai hướng. Ta cũng chứng minh nó cho các miền mà ta có thể cắt thành hữu hạn mảnh như vậy, kể cả các miền có lỗ. Định lý tổng quát cho một miền bị chặn bởi một đường cong đóng đơn $C^1$ từng khúc cần định lý đường cong Jordan, và ta phát biểu nó mà không chứng minh. Sau đó ta tính diện tích bằng tích phân đường, như một máy đo diện tích và công thức dây giày vẫn làm. Cuối cùng, ta đọc định lý như một phát biểu về thông lượng của một trường qua một đường cong.
 
 ## Mục tiêu
 

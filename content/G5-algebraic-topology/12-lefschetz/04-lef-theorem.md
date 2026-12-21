@@ -36,7 +36,7 @@ Each compact manifold, and each finite CW complex, is a retract of a finite simp
 A space $X$ has the **fixed point property** if each map $X \to X$ has a fixed point.
 
 ::: proposition prop:lef-brouwer (Brouwer's theorem again)
-Let $X$ be a retract of a finite simplicial complex with $H_0(X; \mathbb{Q}) \cong \mathbb{Q}$ and $H_k(X; \mathbb{Q}) = 0$ for $k > 0$. Then $X$ has the fixed point property. This holds for each contractible such $X$, and in particular for the disc $D^n$.
+Let $X$ be a retract of a finite simplicial complex with $H_0(X; \mathbb{Q}) \cong \mathbb{Q}$ and $H_k(X; \mathbb{Q}) = 0$ for $k > 0$. Then $X$ has the fixed point property. In particular, this holds when $X$ is contractible, as the disc $D^n$ is.
 :::
 
 ::: proof

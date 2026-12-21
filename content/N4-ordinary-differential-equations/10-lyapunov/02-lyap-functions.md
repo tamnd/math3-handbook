@@ -4,7 +4,7 @@ title: Lyapunov functions
 
 The pendulum @eq:exu-pendulum, $x_1' = x_2$, $x_2' = -\sin x_1$, has no solution in elementary functions. Still, we can see that its lowest position is stable. The energy $E(\mathbf{x}) = \frac12 x_2^2 + 1 - \cos x_1$ is constant along each solution, since
 $$ \frac{d}{dt} E(\mathbf{x}(t)) = x_2 x_2' + \sin x_1 \, x_1' = -x_2 \sin x_1 + x_2 \sin x_1 = 0 . $$
-Near the origin $E$ is positive except at $\mathbf{0}$, and its small level curves are closed curves around $\mathbf{0}$. A solution that starts on a small level curve stays on it, so it stays near $\mathbf{0}$. Lyapunov's idea is to keep this argument and to drop the physics. Any function with a strict minimum at the equilibrium that does not increase along the solutions does the same work, and we need no formula for the solutions.
+Near the origin $E$ is positive except at $\mathbf{0}$, and its small level curves are closed curves around $\mathbf{0}$. A solution that starts on a small level curve stays on it, so it stays near $\mathbf{0}$. Lyapunov's idea is to keep this argument and to drop the physics. Any function with a strict minimum at the equilibrium that does not increase along the solutions does the same work.
 
 ## The derivative along solutions
 
@@ -22,7 +22,7 @@ $$ \dot V = 2 a x_1 (-x_1 - 2 x_1 x_2) + 2 b x_2 (-x_2 + x_1^2) = -2 a x_1^2 - 2
 The term of degree $3$ can take both signs, so we choose $b = 2a$ to remove it. With $a = 1$ we get $V = x_1^2 + 2 x_2^2$ and $\dot V = -2 x_1^2 - 4 x_2^2 = -2V$. By @eq:lyap-chain, $V(\mathbf{x}(t)) = V(\boldsymbol{\xi}) e^{-2t}$ along each solution.
 :::
 
-@fig:lyap-level-sets shows what $\dot V < 0$ means in a picture. The level curves of $V$ are ellipses, and on each ellipse the field points to the inside. So a solution crosses each ellipse once, from the outside to the inside, and never comes back.
+In @fig:lyap-level-sets the level curves of $V$ are ellipses, and on each ellipse the field points to the inside. So a solution crosses each ellipse once, inward, and never comes back.
 
 ::: figure fig:lyap-level-sets {fig=n4-lyap-level-sets width=1.0}
 The system @eq:lyap-level-system with $V = x_1^2 + 2 x_2^2$, for which $\dot V = -2V$. Left: the ellipses $V = 0.5$, $1$, $2$ and $3$, with the direction of the field at twelve points of each. Every arrow points into the ellipse. Right: the orbits from eight points of the ellipse $V = 3.5$ cross the smaller ellipses inward.
@@ -40,7 +40,7 @@ Let $\mathbf{p}$ be an equilibrium of $\mathbf{x}' = \mathbf{f}(\mathbf{x})$, an
 ::: lean def:lyap-function
 :::
 
-Condition 1 says that $V$ has a strict minimum at $\mathbf{p}$ with the value $0$. A function with a strict minimum at $\mathbf{p}$ becomes such a $V$ when we subtract its value at $\mathbf{p}$, and $\dot V$ does not change. The set $U$ may be small: only the behaviour near $\mathbf{p}$ counts.
+Condition 1 says that $V$ has a strict minimum at $\mathbf{p}$ with the value $0$. A function with a strict minimum at $\mathbf{p}$ becomes such a $V$ when we subtract its value at $\mathbf{p}$, and $\dot V$ does not change.
 
 ::: theorem thm:lyap-stability (Lyapunov's stability theorem)
 Let $\mathbf{f}$ be of class $C^1$ on the open set $W \subseteq \mathbb{R}^n$, and let $\mathbf{p} \in W$ be an equilibrium of $\mathbf{x}' = \mathbf{f}(\mathbf{x})$. If $\mathbf{f}$ has a Lyapunov function at $\mathbf{p}$, then $\mathbf{p}$ is a stable equilibrium.
@@ -55,8 +55,6 @@ Let $\boldsymbol{\xi} \in B_\delta$, and let $\mathbf{x}(t) = \varphi_t(\boldsym
 
 So the solution stays in the compact set $\overline{B}_\varepsilon \subseteq W$ for $t \ge 0$. By @thm:exu-blowup, applied to the compact sets $[0, T] \times \overline{B}_\varepsilon$, it exists for all $t \ge 0$. Together with the claim, this is @eq:lyap-stable.
 :::
-
-The proof finds $\delta$ from $V$ only. So a Lyapunov function gives explicit bounds: a solution that starts where $V < m$ stays in $B_\varepsilon$.
 
 ## Examples
 
@@ -73,8 +71,6 @@ Take $x_1' = x_2$, $x_2' = -x_1 - x_2^3$. The linearization at $\mathbf{0}$ is $
 $$ \dot V = 2 x_1 x_2 + 2 x_2 (-x_1 - x_2^3) = -2 x_2^4 \le 0 . $$
 So $V$ is a Lyapunov function on $U = \mathbb{R}^2$, and $\mathbf{0}$ is stable. The cubic term acts as a weak friction. Since $\dot V = 0$ on the $x_1$ axis, this does not yet show that the solutions tend to $\mathbf{0}$. They do, by @exr:lyap-cubic-friction.
 :::
-
-For a mechanical system the energy is the first candidate. For other systems a quadratic form with unknown coefficients, as in @ex:lyap-find-quadratic, is the next. Section 10.4 shows that a quadratic form always works near an equilibrium whose linearization has all eigenvalues in the left half plane. There is no general method beyond that, and finding a Lyapunov function is often the hard part of a proof.
 
 ::: pitfall pit:lyap-not-definite (A function that is not positive)
 The condition $\dot V \le 0$ by itself proves nothing. For the saddle $x_1' = -x_1$, $x_2' = x_2$, the function $V = x_1^2$ has $\dot V = -2 x_1^2 \le 0$, but the origin is unstable. The function fails condition 1, since $V(0, x_2) = 0$ for every $x_2$. Check both conditions of @def:lyap-function, each on a whole neighbourhood of $\mathbf{p}$, and not only on the axes.

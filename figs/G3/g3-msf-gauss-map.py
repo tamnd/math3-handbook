@@ -48,8 +48,8 @@ ALT = ("Two panels. Left: a saddle shaped disc with three closed curves around i
 @figure("g3-msf-gauss-map", size=(FULL, 2.3), panels=2, share=False, view=(-50, 25), alt=ALT)
 def gauss_map(a, b):
     s = Scene(a)
-    s.surface(grid(pol(x), 0, R, 0, 2 * math.pi, 12, 64), color="accent", edge="accent", width=0.04, k=(0.2, 0.85))
-    ts = np.linspace(0, 2 * math.pi, 129)
+    s.surface(grid(pol(x), 0, R, 0, 2 * math.pi, 12, 48), color="accent", edge="accent", width=0.04, k=(0.2, 0.85))
+    ts = np.linspace(0, 2 * math.pi, 65)
     rs = np.linspace(0, R, 41)
     for r in CIRCLES:
         s.curve([pol(x)(r, t) for t in ts], color="ink", width=0.8, bias=0.03)
@@ -59,11 +59,11 @@ def gauss_map(a, b):
     b.camera = Camera(-50, -25)
     s = Scene(b)
     eye = s.cam.eye
-    s.surface(grid(pol(sigma), 0, R, 0, 2 * math.pi, 12, 64), color="accent", edge="accent", width=0.04,
+    s.surface(grid(pol(sigma), 0, R, 0, 2 * math.pi, 12, 48), color="accent", edge="accent", width=0.04,
               k=(0.2, 0.85))
     top = math.acos(sigma(R, 0)[2])
     sph = lambda p, t: np.array([math.sin(p) * math.cos(t), math.sin(p) * math.sin(t), math.cos(p)])
-    s.surface(grid(sph, 0, top, 0, 2 * math.pi, 10, 64), color="muted", edge="muted", width=0.03, k=(0.6, 0.9))
+    s.surface(grid(sph, 0, top, 0, 2 * math.pi, 10, 48), color="muted", edge="muted", width=0.03, k=(0.6, 0.9))
 
     def front(pts):
         for p, q in zip(pts[:-1], pts[1:]):

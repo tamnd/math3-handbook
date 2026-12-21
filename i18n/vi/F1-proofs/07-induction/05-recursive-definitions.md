@@ -1,7 +1,7 @@
 ---
 title: Định nghĩa đệ quy
 source: content/F1-proofs/07-induction/05-recursive-definitions.md
-source_hash: "9539254e"
+source_hash: "8b042b21"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một trò đố có một chồng đĩa trên một cái cọc, và bạn phả
 $$ a_0 = 0, \quad a_1 = 1, \quad a_2 = 3, \quad a_3 = 7, \quad a_4 = 15, \quad a_5 = 31 . $$
 Các giá trị đều nhỏ hơn các lũy thừa của 2 một đơn vị, và quy nạp chứng minh điều đó. Bước cơ sở: $a_0 = 0 = 2^0 - 1$. Bước quy nạp: nếu $a_k = 2^k - 1$ thì $a_{k+1} = 2(2^k - 1) + 1 = 2^{k+1} - 1$. Vậy $a_n = 2^n - 1$ với mỗi $n$.
 
-Ở đây dãy đến trước, dưới dạng một quy tắc cho mỗi giá trị từ giá trị đứng trước nó, còn công thức đến sau, cùng với một chứng minh bằng quy nạp. Mục này nghiên cứu những quy tắc như vậy. Chúng định nghĩa hầu hết các dãy trong cuốn sách này, và quy nạp là công cụ để chứng minh các sự kiện về chúng.
+Những quy tắc cho mỗi giá trị từ giá trị đứng trước nó định nghĩa hầu hết các dãy trong cuốn sách này. Mục này nghiên cứu chúng.
 
 ## Định nghĩa bằng đệ quy
 
@@ -84,7 +84,7 @@ Quy tắc lùi lại hai vị trí, nên định nghĩa cho hai giá trị ban �
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | $F_n$ | 0 | 1 | 1 | 2 | 3 | 5 | 8 | 13 | 21 | 34 | 55 |
 
-Một quy tắc dùng hai giá trị đứng trước cũng định nghĩa nhiều nhất một dãy: nếu hai dãy tuân theo nó và bằng nhau tại 0 và 1, thì quy nạp mạnh cho thấy chúng bằng nhau ở mọi chỗ. Các sự kiện về số Fibonacci có được nhờ quy nạp, và thường là quy nạp mạnh, vì quy tắc dùng hai giá trị đứng trước. Sau đây là một sự kiện có kèm hình vẽ, @fig:fibonacci-squares.
+Một quy tắc dùng hai giá trị đứng trước cũng định nghĩa nhiều nhất một dãy: nếu hai dãy tuân theo nó và bằng nhau tại 0 và 1, thì quy nạp mạnh cho thấy chúng bằng nhau ở mọi chỗ. Sau đây là một sự kiện có kèm hình vẽ, @fig:fibonacci-squares.
 
 ::: proposition prop:fibonacci-squares (Một tổng các bình phương của số Fibonacci)
 Với mỗi $n \in \mathbb{N}$,

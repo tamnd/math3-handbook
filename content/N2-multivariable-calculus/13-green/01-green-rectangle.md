@@ -2,13 +2,11 @@
 title: Green's theorem for a rectangle
 ---
 
-In this chapter a vector field in the plane is a map $\mathbf{F} = (P, Q)$ from an open set $U \subseteq \mathbb{R}^2$ to $\mathbb{R}^2$. We recall the line integral of Chapter 12. If $\boldsymbol{\gamma}(t) = (x(t), y(t))$ for $a \le t \le b$ is a piecewise $C^1$ curve in $U$ and $\mathbf{F}$ is continuous, then
+In this chapter a vector field in the plane is a map $\mathbf{F} = (P, Q)$ from an open set $U \subseteq \mathbb{R}^2$ to $\mathbb{R}^2$. If $\boldsymbol{\gamma}(t) = (x(t), y(t))$ for $a \le t \le b$ is a piecewise $C^1$ curve in $U$ and $\mathbf{F}$ is continuous, then
 $$ \int_{\boldsymbol{\gamma}} \mathbf{F} \cdot d\mathbf{r} = \int_{\boldsymbol{\gamma}} P \, dx + Q \, dy = \int_a^b \big( P(\boldsymbol{\gamma}(t)) \, x'(t) + Q(\boldsymbol{\gamma}(t)) \, y'(t) \big) \, dt . $$ {#eq:green-line-integral}
 By @thm:line-integral-reparametrization this number does not change under a reparametrization that keeps the direction, and it changes its sign when we run the curve backwards. A curve made of several pieces has the sum of the integrals over the pieces. We also write $\int_{\boldsymbol{\gamma}} P \, dx$ for the integral with $Q = 0$, and $\int_{\boldsymbol{\gamma}} Q \, dy$ for the integral with $P = 0$.
 
 ## Orientation of the boundary
-
-The boundary of an interval $[a, b]$ is the pair of points $a$ and $b$, and the fundamental theorem of calculus gives them the signs $+$ and $-$. The boundary of a region of the plane is a curve, and the sign becomes a direction on the curve.
 
 ::: definition def:positively-oriented-boundary (Positively oriented boundary)
 Let $D \subseteq \mathbb{R}^2$ be a closed and bounded set whose boundary is the union of finitely many piecewise $C^1$ closed curves that do not meet. A direction on each of these curves is a **positively oriented boundary** of $D$ if $D$ lies to the left of each curve. That is, at each point $\mathbf{p}$ of a curve where its velocity $\mathbf{v}$ exists and is not $\mathbf{0}$, the points $\mathbf{p} + s(-v_2, v_1)$ lie in $D$ for all small $s > 0$. We write $\partial D$ for the boundary with this direction, and $\int_{\partial D}$ for the sum of the line integrals over its curves.
@@ -30,7 +28,7 @@ Let $\mathbf{F} = (P, Q)$ be a vector field of class $C^1$ on an open set $U \su
 $$ \operatorname{curl} \mathbf{F} = \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \quad \text{on } U . $$
 :::
 
-For $\mathbf{F} = (-y, x)$ we get $\operatorname{curl} \mathbf{F} = 1 - (-1) = 2$. This field turns around the origin counterclockwise. For a gradient field $\mathbf{F} = \nabla f$ with $f$ of class $C^2$ we get $\operatorname{curl} \mathbf{F} = f_{yx} - f_{xy} = 0$ by the symmetry of the second derivatives. In @sec:green-flux we see that the scalar curl measures how much the field turns around each point.
+For $\mathbf{F} = (-y, x)$ we get $\operatorname{curl} \mathbf{F} = 1 - (-1) = 2$. For a gradient field $\mathbf{F} = \nabla f$ with $f$ of class $C^2$ we get $\operatorname{curl} \mathbf{F} = f_{yx} - f_{xy} = 0$ by the symmetry of the second derivatives. In @sec:green-flux we see that the scalar curl measures how much the field turns around each point.
 
 ## The theorem for a rectangle
 
@@ -42,7 +40,7 @@ $$ \int_{\partial R} P \, dx + Q \, dy = \iint_R \Big( \frac{\partial Q}{\partia
 ::: lean thm:green-rectangle
 :::
 
-The formula @eq:green-formula is **Green's theorem**. We prove it here for a rectangle and extend it to other regions in the next sections. @fig:green-rectangle shows the four sides and the idea of the proof.
+The formula @eq:green-formula is **Green's theorem**. @fig:green-rectangle shows the four sides and the idea of the proof.
 
 ::: proof
 We prove the two formulas
@@ -62,8 +60,6 @@ The two signs differ because the bottom side, where $y$ is small, runs in the di
 ::: figure fig:green-rectangle {fig=n2-green-rectangle width=0.75}
 The rectangle $R = [a, b] \times [c, d]$ and its positively oriented boundary, with one arrow on each side. A vertical strip at $x$ meets the bottom side at $(x, c)$ and the top side at $(x, d)$. Along the strip the fundamental theorem gives $P(x, d) - P(x, c) = \int_c^d P_y(x, y) \, dy$.
 :::
-
-The proof needs $\mathbf{F}$ to be of class $C^1$ on an open set that contains $R$. Then the partial derivatives exist also on the sides of $R$, and they are continuous on $R$, so their integrals exist.
 
 ::: example ex:green-rectangle-check (Both sides of the formula)
 Let $R = [0, 2] \times [0, 1]$ and $\mathbf{F} = (y^2, 3xy)$. Then $\operatorname{curl} \mathbf{F} = 3y - 2y = y$, and

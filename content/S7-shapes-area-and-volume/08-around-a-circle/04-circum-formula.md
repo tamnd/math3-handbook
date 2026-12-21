@@ -2,11 +2,9 @@
 title: The circumference rule
 ---
 
-You know that $C \div d = \pi$ for every circle. In this section you turn this around into a rule that gives the circumference, with no string and no rolling.
+You know that $C \div d = \pi$ for every circle.
 
 ## From the diameter or the radius
-
-If $C \div d = \pi$, then $C$ is $\pi$ diameters. The diameter is two radii, so $C$ is also $2 \times \pi$ radii.
 
 ::: proposition prop:circum-formula (The circumference of a circle)
 For a circle with diameter $d$ and radius $r$, the circumference is
@@ -45,7 +43,7 @@ A tape around a tree trunk measures 157 cm. The diameter of the trunk is about $
 
 ## Wheels and turns
 
-When a wheel turns once without slipping, every point of its tyre touches the ground once. So the wheel goes forward one circumference. In two turns it goes two circumferences, and so on. Look at @fig:circum-wheel-turns.
+When a wheel turns once without slipping, every point of its tyre touches the ground once. So the wheel goes forward one circumference. Look at @fig:circum-wheel-turns.
 
 ::: figure fig:circum-wheel-turns {fig=s7-circum-wheel-turns width=0.85}
 A wheel 50 cm across goes 157 cm in each turn: 157 cm, 314 cm and 471 cm after 1, 2 and 3 turns.

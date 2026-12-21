@@ -1,12 +1,12 @@
 ---
 title: "Điểm cân bằng ổn định và không ổn định"
 source: content/N4-ordinary-differential-equations/10-lyapunov/01-lyap-stability.md
-source_hash: "4b6ec4df"
+source_hash: a8f39905
 translator: agent
 reviewed_by: ""
 ---
 
-Một điểm cân bằng là một nghiệm không chuyển động. Câu hỏi của chương này là điều gì xảy ra với các nghiệm xuất phát gần nó. Chương 1 trả lời câu hỏi này cho một phương trình bằng dấu của $f$ trên đường pha (@thm:foe-phase-line), và Chương 2 trả lời nó cho các hệ tuyến tính bằng các trị riêng. Mục này phát biểu các định nghĩa cho một hệ tổng quát và chỉ ra bằng ví dụ rằng hai tính chất tự nhiên, ở lại gần và quay trở về, là khác nhau. Trong chương này $\mathbf{f}$ thuộc lớp $C^1$ trên một tập mở $W \subseteq \mathbb{R}^n$, và $\mathbf{p} \in W$ là một điểm cân bằng của $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ (@eq:exu-autonomous), nên $\mathbf{f}(\mathbf{p}) = \mathbf{0}$. Ta viết $\varphi_t$ cho dòng (@def:exu-flow), $\lVert \cdot \rVert$ cho chuẩn Euclid, và $B_r = \{ \mathbf{x} : \lVert \mathbf{x} - \mathbf{p} \rVert < r \}$ cho hình cầu mở tâm $\mathbf{p}$.
+Một điểm cân bằng là một nghiệm không chuyển động. Câu hỏi của chương này là điều gì xảy ra với các nghiệm xuất phát gần nó. Mục này phát biểu các định nghĩa cho một hệ tổng quát và chỉ ra bằng ví dụ rằng hai tính chất tự nhiên, ở lại gần và quay trở về, là khác nhau. Trong chương này $\mathbf{f}$ thuộc lớp $C^1$ trên một tập mở $W \subseteq \mathbb{R}^n$, và $\mathbf{p} \in W$ là một điểm cân bằng của $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ (@eq:exu-autonomous), nên $\mathbf{f}(\mathbf{p}) = \mathbf{0}$. Ta viết $\varphi_t$ cho dòng (@def:exu-flow), $\lVert \cdot \rVert$ cho chuẩn Euclid, và $B_r = \{ \mathbf{x} : \lVert \mathbf{x} - \mathbf{p} \rVert < r \}$ cho hình cầu mở tâm $\mathbf{p}$.
 
 ## Các định nghĩa
 
@@ -19,7 +19,7 @@ Một điểm cân bằng không ổn định được gọi là một **điểm
 ::: lean def:lyap-stable
 :::
 
-Một số sách nói “ổn định theo nghĩa Lyapunov”. Định nghĩa đòi hỏi điều kiện với mỗi $\varepsilon$, nhỏ hay lớn. Chỉ cần kiểm tra nó với $\varepsilon$ nhỏ, vì một $\delta$ dùng được cho $\varepsilon$ cũng dùng được cho mọi số lớn hơn. Không ổn định nghĩa là phủ định: có một $\varepsilon > 0$ sao cho mọi hình cầu $B_\delta$ chứa một điểm mà nghiệm của nó rời khỏi $B_\varepsilon$ tại một thời điểm $t \ge 0$ nào đó, hoặc không còn tồn tại. Chỉ cần một nghiệm rời đi, kể cả khi mọi nghiệm khác ở lại.
+Một số sách nói “ổn định theo nghĩa Lyapunov”. Chỉ cần kiểm tra định nghĩa với $\varepsilon$ nhỏ, vì một $\delta$ dùng được cho $\varepsilon$ cũng dùng được cho mọi số lớn hơn. Không ổn định nghĩa là phủ định: có một $\varepsilon > 0$ sao cho mọi hình cầu $B_\delta$ chứa một điểm mà nghiệm của nó rời khỏi $B_\varepsilon$ tại một thời điểm $t \ge 0$ nào đó, hoặc không còn tồn tại. Chỉ cần một nghiệm rời đi, kể cả khi mọi nghiệm khác ở lại.
 
 ::: definition def:lyap-asymptotic (Điểm cân bằng ổn định tiệm cận)
 Điểm $\mathbf{p}$ là một **điểm cân bằng ổn định tiệm cận** nếu nó ổn định và có một $\eta > 0$ sao cho $\varphi_t(\boldsymbol{\xi}) \to \mathbf{p}$ khi $t \to \infty$ với mọi $\boldsymbol{\xi} \in B_\eta$.
@@ -62,7 +62,7 @@ Mọi nghiệm đều dần tới $\mathbf{p}$. Bán kính thỏa mãn $r' = r(1
 Nhưng $\mathbf{p}$ không ổn định. Lấy $\varepsilon = 1$ và một $\delta > 0$ bất kỳ, và xuất phát tại $r = 1$ với một góc nhỏ $\theta(0) \in (0, \delta)$. Nghiệm ở lại trên đường tròn đơn vị, và góc của nó tăng từ $\theta(0)$ tới $2\pi$. Trên đường đi nó qua góc $\pi$, tức điểm $(-1, 0)$, cách $\mathbf{p}$ một khoảng $2$.
 :::
 
-Khung (c) của @fig:lyap-definitions cho thấy dòng này. Trong định nghĩa tính ổn định tiệm cận, cả hai điều kiện đều cần thiết. Vinograd đã đưa ra một ví dụ cùng loại trên toàn mặt phẳng, với gốc tọa độ là điểm cân bằng duy nhất. Những ví dụ như vậy hiếm gặp trong ứng dụng, nhưng chúng cho thấy một chứng minh tính ổn định tiệm cận cũng phải chứng minh cả tính ổn định.
+Khung (c) của @fig:lyap-definitions cho thấy dòng này. Vinograd đã đưa ra một ví dụ cùng loại trên toàn mặt phẳng, với gốc tọa độ là điểm cân bằng duy nhất. Những ví dụ như vậy cho thấy một chứng minh tính ổn định tiệm cận cũng phải chứng minh cả tính ổn định.
 
 ::: check chk:lyap-stability
 1. $0$ có phải là một điểm cân bằng ổn định của $x' = 0$ không? Nó có ổn định tiệm cận không?

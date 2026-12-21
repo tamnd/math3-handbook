@@ -24,8 +24,8 @@ ALT = ("Over p from 0 to 1, a dashed flat line at height 1 and a solid U-shaped 
 @figure("p2-conj-jeffreys", size=(FULL, 1.9), aspect="auto", alt=ALT)
 def jeffreys(a):
     a.axes(0, 1, 0, 4.3, xlabel="p", ylabel="density", xticks=[0, 0.5, 1], yticks=[1, 2, 3, 4], origin=(0, 0),
-           zero="", over=0.05)
+           zero="", over=0.05, halo=True)
     a.segment((0, 1), (1, 1), color="muted", width=style.VECTOR, dash="dashed")
     a.curve(graph(lambda p: beta_pdf(p, 0.5, 0.5), X0, 1 - X0, 400), color="accent", width=style.CURVE)
-    a.label((0.3, 2 / math.pi), r"\operatorname{Beta}(\tfrac12, \tfrac12)", pos="below", color="accent")
-    a.text((0.5, 1.0), "uniform", pos="above")
+    a.label((0.3, 2 / math.pi), r"\operatorname{Beta}(\tfrac12, \tfrac12)", pos="below", color="accent", halo=True)
+    a.text((0.5, 1.0), "uniform", pos="above", halo=True)

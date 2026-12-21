@@ -1,0 +1,26 @@
+code: A7
+title: "Đại số giao hoán"
+slug: commutative-algebra
+level: undergraduate
+year: 4
+budget: 450
+prerequisites: [A5, A6]
+lean_lib: A7
+chapters:
+  - 01-prime-spectrum
+  - 02-localization
+  - 03-noetherian-artinian
+  - 04-primary-decomposition
+  - 05-integral-extensions
+  - 06-nullstellensatz
+  - 07-principal-ideal-theorem
+  - 08-completion-artin-rees
+  - 09-hilbert-samuel
+  - 10-valuations-dedekind
+  - 11-regular-local-rings
+  - 12-flatness
+  - 13-groebner-bases
+source: content/A7-commutative-algebra/volume.yaml
+source_hash: "9a93dad4"
+translator: agent
+reviewed_by: ""

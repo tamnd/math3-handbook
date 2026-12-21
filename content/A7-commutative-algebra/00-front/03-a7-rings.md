@@ -46,7 +46,7 @@ namely $wy - x^2$, $wz - xy$ and $xz - y^2$. The quotient ring is $k[s^3, s^2t, 
 
 ## The ring $k[x, y]/(x^2, xy)$
 
-Let $A = k[x, y]/(x^2, xy)$. Its nilradical is $(x)$, and here $(x)$ is the line $kx$, since $x^2 = xy = 0$. So $\operatorname{Spec} A$ is the $y$-axis, and $\dim A = 1$. The ideal has the primary decomposition $(x^2, xy) = (x) \cap (x^2, y)$. The prime $(x)$ is minimal and $(x, y)$ is embedded, so the origin is an embedded point on the $y$-axis. The units are $c + \lambda x$ with $c \neq 0$, the nilpotents are $\lambda x$, and the idempotents are 0 and 1. The Hilbert function is $1, 2, 1, 1, 1, \dots$: in degree 1 the forms $x$ and $y$, and in each higher degree only $y^n$. Chapters 2, 3, 4 and 9 use this ring.
+Let $A = k[x, y]/(x^2, xy)$. Its nilradical is $(x)$, and here $(x)$ is the line $kx$, since $x^2 = xy = 0$. So $\operatorname{Spec} A$ is the $y$-axis, and $\dim A = 1$. The ideal has the primary decomposition $(x^2, xy) = (x) \cap (x^2, y)$. The prime $(x)$ is minimal and $(x, y)$ is embedded, so the origin is an embedded point on the $y$-axis. The units are $c + \lambda x$ with $c \neq 0$, the nilpotents are $\lambda x$, and the idempotents are 0 and 1. The Hilbert function is $1, 2, 1, 1, 1, \dots$: in degree 1 the forms $x$ and $y$, and in each higher degree only $y^n$. Chapters 1, 2, 3, 4 and 9 use this ring.
 
 ## The Gaussian integers $\mathbb{Z}[i]$
 

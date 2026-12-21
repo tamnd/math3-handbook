@@ -34,7 +34,7 @@ Each term is a quotient of a probability and a positive number, so it is nonnega
 
 The same proof shows more. By @thm:conditional-is-probability, $A \mapsto \mathbb{P}(A \mid X = x)$ is a probability measure, and $p_{Y \mid X}(\cdot \mid x)$ is the probability mass function of $Y$ under it. So every rule of Chapters 3 and 4 holds for the conditional distribution, with $\mathbb{P}(\cdot \mid X = x)$ in place of $\mathbb{P}$.
 
-The definition gives three formulas that we use all the time. They are the rules of Chapter 2 for the partition of $\Omega$ into the events $\{X = x\}$. First, the multiplication rule:
+The definition gives three formulas. They are the rules of Chapter 2 for the partition of $\Omega$ into the events $\{X = x\}$. First, the multiplication rule:
 $$ p_{X,Y}(x, y) = p_X(x) \, p_{Y \mid X}(y \mid x) . $$
 Second, the law of total probability (@thm:total-probability):
 $$ p_Y(y) = \sum_x p_{Y \mid X}(y \mid x) \, p_X(x) . $$
@@ -61,9 +61,9 @@ $$ \mathbb{E}[Y \mid X = x] = \sum_y y \, p_{Y \mid X}(y \mid x) . $$
 
 It is the expectation of @def:expectation-discrete for the probability $\mathbb{P}(\cdot \mid X = x)$. So it is linear in $Y$, and the law of the unconscious statistician holds: $\mathbb{E}[h(Y) \mid X = x] = \sum_y h(y) \, p_{Y \mid X}(y \mid x)$ when this series converges absolutely. If $Y$ has an expectation, then each $\mathbb{E}[Y \mid X = x]$ exists, because $|y| \, p_{Y \mid X}(y \mid x) \le |y| \, p_Y(y) / p_X(x)$.
 
-The important change of view is this. For each value $x$ with $p_X(x) > 0$ we get one number, so the result is a function of $x$:
+For each value $x$ with $p_X(x) > 0$ we get one number, so the result is a function of $x$:
 $$ g(x) = \mathbb{E}[Y \mid X = x] . $$
-Statisticians call $g$ the [regression function]{.idx} of $Y$ on $X$, after Francis Galton, who in 1886 drew the mean height of sons against the height of their fathers [@galton1886]. In the four tosses, $g(x) = x + 1$: you keep the heads you have seen, and you expect one more from the two tosses you have not seen. The function in the other direction is $\mathbb{E}[X \mid Y = y] = \frac{y}{2}$, which is no inverse of $g$. The two questions are different, as $\mathbb{P}(A \mid B)$ and $\mathbb{P}(B \mid A)$ were in Chapter 2.
+Statisticians call $g$ the [regression function]{.idx} of $Y$ on $X$, after Francis Galton, who in 1886 drew the mean height of sons against the height of their fathers [@galton1886]. In the four tosses, $g(x) = x + 1$: you keep the heads you have seen, and you expect one more from the two tosses you have not seen. The function in the other direction is $\mathbb{E}[X \mid Y = y] = \frac{y}{2}$, which is no inverse of $g$.
 
 ::: example ex:ce-dice-max (The maximum of two dice given the first)
 Roll two fair dice, let $X$ be the first and $M$ the larger of the two. Given $X = x$, the second die is below $x$ with the probability $\frac{x - 1}{6}$, and then $M = x$; it equals $x$ with the probability $\frac16$; and it is some $y > x$ with the probability $\frac16$ each. So
@@ -75,7 +75,7 @@ This gives $\frac{42}{12} = 3.5$ for $x = 1$, as it must: then $M$ is the second
 
 Many expectations are easier to find by conditioning on the first step of a random experiment. Toss a fair coin until the first head, and let $T$ be the number of tosses. Let $X$ be the result of the first toss. Given $X = \text{head}$, $T = 1$. Given $X = \text{tail}$, the game starts again after one lost toss, so $T$ has the law of $1 + T'$, where $T'$ is a fresh copy of $T$. With $m = \mathbb{E}[T]$ this gives
 $$ \mathbb{E}[T \mid X = \text{head}] = 1, \qquad \mathbb{E}[T \mid X = \text{tail}] = 1 + m . $$
-Section 3 proves that $\mathbb{E}[T]$ is the mean of these two numbers with the weights $\mathbb{P}(X = \text{head}) = \mathbb{P}(X = \text{tail}) = \frac12$. So $m = \frac12 \cdot 1 + \frac12 (1 + m)$, and $m = 2$. We knew this from Chapter 4. The method needs no series, and it works where series are hard, as in @exr:ce-two-heads. One condition is hidden in it: the equation $m = 1 + \frac{m}{2}$ gives $m$ only when $m < \infty$. Here $T$ has the tail $\mathbb{P}(T > n) = 2^{-n}$, so $m$ is finite by @prop:tail-formula.
+Section 3 proves that $\mathbb{E}[T]$ is the mean of these two numbers with the weights $\mathbb{P}(X = \text{head}) = \mathbb{P}(X = \text{tail}) = \frac12$. So $m = \frac12 \cdot 1 + \frac12 (1 + m)$, and $m = 2$. The method needs no series, and it works where series are hard, as in @exr:ce-two-heads. One condition is hidden in it: the equation $m = 1 + \frac{m}{2}$ gives $m$ only when $m < \infty$. Here $T$ has the tail $\mathbb{P}(T > n) = 2^{-n}$, so $m$ is finite by @prop:tail-formula.
 
 ::: pitfall pit:ce-row-not-column (Divide by the right margin)
 To condition on $X = x$, divide the row of $x$ by the row sum $p_X(x)$, not by $p_Y(y)$ and not by the sum of the whole table. A quick test: the numbers that you get must add up to 1 along the row. And $p_{Y \mid X}(y \mid x)$ is a function of $y$ for each fixed $x$; as a function of $x$ for a fixed $y$ it has no reason to add up to 1.

@@ -1,7 +1,7 @@
 ---
 title: Định lý nhị thức
 source: content/F1-proofs/07-induction/06-binomial-theorem.md
-source_hash: "a4499e5b"
+source_hash: "5fd668d2"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$ \binom{n}{0} = 1, \qquad \binom{0}{k + 1} = 0, \qquad \binom{n + 1}{k + 1} = 
 Ta đọc $\binom{n}{k}$ là “tổ hợp chập $k$ của $n$”. Đẳng thức thứ ba là quy tắc Pascal.
 :::
 
-Các giá trị ứng với một $n$ đến từ các giá trị ứng với $n - 1$, nên định nghĩa là một phép đệ quy theo $n$, với cả một hàng giá trị ở mỗi bước. Viết thành các hàng, các hệ số nhị thức tạo thành **tam giác Pascal**, @fig:pascal-triangle: hàng $n$ liệt kê $\binom{n}{0}, \binom{n}{1}, \dots, \binom{n}{n}$, và mỗi phần tử ở bên trong bằng tổng của hai phần tử đứng trên nó.
+Viết thành các hàng, các hệ số nhị thức tạo thành **tam giác Pascal**, @fig:pascal-triangle: hàng $n$ liệt kê $\binom{n}{0}, \binom{n}{1}, \dots, \binom{n}{n}$, và mỗi phần tử ở bên trong bằng tổng của hai phần tử đứng trên nó.
 
 ::: figure fig:pascal-triangle {fig=f1-pascal-triangle width=0.64}
 Tam giác Pascal, từ hàng 0 đến hàng 7. Mỗi phần tử bằng tổng của hai phần tử đứng trên nó; các phần tử được đánh dấu cho thấy $\binom{4}{1} + \binom{4}{2} = 4 + 6 = 10 = \binom{5}{2}$.
@@ -38,8 +38,6 @@ Quy nạp theo $n$. Với $n = 0$: $\binom{0}{0} = 1$, và $\binom{0}{k} = 0$ v�
 :::
 
 ## Hai bộ mặt khác của cùng những con số
-
-Các hệ số nhị thức xuất hiện theo hai cách khác: dưới dạng một công thức với giai thừa, và dưới dạng số các tập con.
 
 ::: proposition prop:ind-choose-factorial (Công thức giai thừa)
 Với $0 \leq k \leq n$,
@@ -95,8 +93,6 @@ Trong tổng thứ nhất, đặt $j = k + 1$; nó trở thành $\sum_{j=1}^{n+1
 Vậy $(a + b)^{n+1} = \sum_{j=0}^{n+1} \binom{n+1}{j} a^j b^{n+1-j}$, và đó là công thức với $n + 1$.
 :::
 
-Chứng minh này chính là phép tính ở đầu mục, được làm một lần cho mọi $n$. Quy tắc Pascal xuất hiện vì mỗi số hạng của tích nhận một phần từ $a$ nhân với hàng trên, và một phần từ $b$ nhân với hàng trên.
-
 ::: corollary cor:ind-row-sums (Tổng của các hàng)
 Với mỗi $n \in \mathbb{N}$, $\sum_{k=0}^{n} \binom{n}{k} = 2^n$, và với mỗi $n \geq 1$, $\sum_{k=0}^{n} (-1)^k \binom{n}{k} = 0$.
 :::
@@ -124,7 +120,7 @@ for m := 1; m <= n; m++ {
 return row
 ```
 
-Chương trình chỉ làm các phép cộng, và nó không bao giờ tạo ra các giai thừa lớn của @prop:ind-choose-factorial. Các phần tử luôn nhỏ nhất có thể. Với các từ máy 64 bit, các hàng cho đến hàng 67 đều vừa.
+Chương trình chỉ làm các phép cộng, và nó không bao giờ tạo ra các giai thừa lớn của @prop:ind-choose-factorial. Với các từ máy 64 bit, các hàng cho đến hàng 67 đều vừa.
 
 ::: pitfall pit:ind-freshman-power
 Định lý nhị thức cho thấy $(a + b)^2 = a^2 + b^2$ là sai trừ khi $2ab = 0$, và $(a + b)^n = a^n + b^n$ nói chung là sai với $n \geq 2$: thiếu các số hạng ở giữa $\binom{n}{k} a^k b^{n-k}$ với $0 < k < n$. Chẳng hạn, $(1 + 1)^3 = 8$, nhưng $1^3 + 1^3 = 2$. Cùng lỗi đó xuất hiện dưới dạng $\sqrt{a + b} = \sqrt{a} + \sqrt{b}$, và đẳng thức này sai với $a = b = 1$. Khi bạn gặp một lũy thừa của một tổng, hãy khai triển nó bằng định lý nhị thức.

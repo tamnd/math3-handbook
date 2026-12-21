@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.23pt" height="143.6pt" viewBox="0 0 377.23 143.6">
 <!-- figure g3-gcv-torus from figs/G3/g3-gcv-torus.py, function torus_fig; fig:gcv-torus -->
-<metadata id="m3-figure">{"name": "g3-gcv-torus", "source": "figs/G3/g3-gcv-torus.py", "function": "torus_fig", "labels": ["fig:gcv-torus"], "sha256": "39ee887caeb02a694da2e2f58c2db3c94f78bf18567ddcd6a4c30e25871fa9f6", "alt": "Two panels. Left: a torus seen from above at an angle, its outer half in one colour and its inner half, around the hole, in another. Right: a graph over v from minus pi to pi. A solid curve is high in the middle and dips below the axis toward both ends, deeper than it rises; a shaded cosine wave lies under it, with equal areas above and below the axis."}</metadata>
+<metadata id="m3-figure">{"name": "g3-gcv-torus", "source": "figs/G3/g3-gcv-torus.py", "function": "torus_fig", "labels": ["fig:gcv-torus"], "sha256": "7ed4829ae8868dc5aca74ef170c5f0e2bf0e3d769d3e97152b73739d745e34d2", "alt": "Two panels. Left: a torus seen from above at an angle, its outer half in one colour and its inner half, around the hole, in another. Right: a graph over v from minus pi to pi. A solid curve is high in the middle and dips below the axis toward both ends, deeper than it rises; a shaded cosine wave lies under it, with equal areas above and below the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

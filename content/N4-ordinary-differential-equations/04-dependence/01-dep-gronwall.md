@@ -6,8 +6,6 @@ N1 proved that a continuous function $u \ge 0$ with $u(t) \le C + L \int_{a}^t u
 
 ## The integral form
 
-The hypothesis says that $u$ is bounded by a given function plus an integral of $u$ itself. The conclusion removes $u$ from the right side.
-
 ::: theorem thm:dep-gronwall (Grönwall's inequality)
 Let $u$, $\alpha$ and $\beta$ be continuous on $[a, b]$, with $\beta \ge 0$, and let
 $$ u(t) \le \alpha(t) + \int_a^t \beta(s) u(s) \, ds \qquad \text{for all } t \in [a, b] . $$ {#eq:dep-gronwall-hyp}
@@ -55,8 +53,6 @@ $$ w(t) \le C + \frac{\varepsilon}{L} + L \int_a^t u(s) \, ds + \varepsilon (t -
 
 ::: lean cor:dep-gronwall-affine
 :::
-
-For a small $L$ the bound @eq:dep-gronwall-affine is close to $C + \varepsilon (t - a)$, the bound that the hypothesis gives when $L = 0$. Indeed $(e^{Lx} - 1)/L \to x$ as $L \to 0$.
 
 ## The differential form
 

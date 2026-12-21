@@ -2,7 +2,7 @@
 title: Line integrals
 ---
 
-A thin wire bent along a curve has a density that changes from point to point. Its mass is an integral along the curve with respect to length. A force that pushes a particle along a curve does work, and the work is an integral along the curve of the part of the force in the direction of motion. These are the two line integrals of this section: the first integrates a function, the second a vector field.
+The mass of a thin wire whose density changes from point to point is an integral along the curve with respect to length. The work of a force along a curve is an integral of the part of the force in the direction of motion. These are the two line integrals of this section: the first integrates a function, the second a vector field.
 
 ## Piecewise smooth curves
 
@@ -32,7 +32,7 @@ $$ \int_{\boldsymbol{\gamma}} f \, ds = \sum_{i=1}^{k} \int_{t_{i-1}}^{t_i} f(\b
 
 Each integrand is continuous on its closed interval, so each integral exists. A finer partition, with more points where $\boldsymbol{\gamma}$ is smooth anyway, gives the same sum, because the integral over an interval is the sum of the integrals over its parts. For $f = 1$ the line integral is the length of $\boldsymbol{\gamma}$, by @thm:arc-length-integral on each piece. The symbol $ds = \lVert \boldsymbol{\gamma}'(t) \rVert \, dt$ is the element of arc length.
 
-If $f \ge 0$, the line integral is the area of a fence. It stands on the trace of $\boldsymbol{\gamma}$ in the $(x, y)$-plane and reaches up to the graph of $f$ (@fig:li-fence). A strip of the fence of width $\Delta s$ and height $f$ has the area $f \, \Delta s$.
+If $f \ge 0$, the line integral is the area of a fence. It stands on the trace of $\boldsymbol{\gamma}$ in the $(x, y)$-plane and reaches up to the graph of $f$ (@fig:li-fence).
 
 ::: figure fig:li-fence {fig=n2-line-integral-fence width=0.6}
 The line integral of a function with respect to arc length as the area of a fence. The fence stands on the quarter circle $\boldsymbol{\gamma}$ of radius 2 and reaches up to the height $f(x, y) = 1 + \frac{xy}{4}$. A thin strip of width $\Delta s$ has the area about $f \, \Delta s$. The area of the whole fence is $\pi + 1$ (@ex:li-fence).
@@ -49,7 +49,7 @@ A wire of constant density lies along the upper half of the unit circle, $\bolds
 
 ## The line integral of a vector field
 
-A constant force $\mathbf{F}$ that moves a particle along the segment from $\mathbf{p}$ to $\mathbf{q}$ does the work $\mathbf{F} \cdot (\mathbf{q} - \mathbf{p})$. Only the part of the force along the motion counts. If the force changes and the path is curved, cut the curve at times $t_0 < t_1 < \dots < t_m$. On a short piece the force is almost constant, and the displacement is $\boldsymbol{\gamma}(t_i) - \boldsymbol{\gamma}(t_{i-1}) \approx \boldsymbol{\gamma}'(t_i)(t_i - t_{i-1})$. So the work is close to
+A constant force $\mathbf{F}$ that moves a particle along the segment from $\mathbf{p}$ to $\mathbf{q}$ does the work $\mathbf{F} \cdot (\mathbf{q} - \mathbf{p})$. If the force changes and the path is curved, cut the curve at times $t_0 < t_1 < \dots < t_m$. On a short piece the force is almost constant, and the displacement is $\boldsymbol{\gamma}(t_i) - \boldsymbol{\gamma}(t_{i-1}) \approx \boldsymbol{\gamma}'(t_i)(t_i - t_{i-1})$. So the work is close to
 $$ \sum_{i=1}^m \mathbf{F}(\boldsymbol{\gamma}(t_i)) \cdot \big( \boldsymbol{\gamma}(t_i) - \boldsymbol{\gamma}(t_{i-1}) \big) \approx \sum_{i=1}^m \mathbf{F}(\boldsymbol{\gamma}(t_i)) \cdot \boldsymbol{\gamma}'(t_i) \, (t_i - t_{i-1}) , $$
 a Riemann sum of the integral of $\mathbf{F}(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t)$.
 
@@ -112,8 +112,6 @@ Along the parabola $\boldsymbol{\gamma}_2(t) = (t, t^2)$ between the same points
 $$ \int_{\boldsymbol{\gamma}_2} y^2 \, dx + x \, dy = \int_0^1 (t^4 + 2t^2) \, dt = \frac15 + \frac23 = \frac{13}{15} . $$
 The two values differ. In general a line integral depends on the path, not only on its ends. @sec:li-conservative finds the fields for which it depends only on the ends.
 :::
-
-The next rules follow from the rules of the integral in one variable.
 
 ::: proposition prop:li-rules (Rules of the line integral)
 Let $\mathbf{F}$ and $\mathbf{G}$ be continuous vector fields on an open set $U$, let $c \in \mathbb{R}$, and let $\boldsymbol{\gamma}$, $\boldsymbol{\gamma}_1$ and $\boldsymbol{\gamma}_2$ be piecewise smooth curves in $U$.

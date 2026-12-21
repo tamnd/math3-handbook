@@ -51,7 +51,7 @@ A proof that uses the old name still compiles, with a warning.
 warning: `Nat.infinite_setOf_prime` has been deprecated: Use `Nat.infinite_setOfPred_prime` instead
 ```
 
-Lean adds a hint with the new name. Under `--wfail` the warning fails the build, so the deprecation shows up in the first bump after the rename. The fix is to use the new name.
+Under `--wfail` the warning fails the build, so the deprecation shows up in the first bump after the rename. The fix is to use the new name.
 
 ```lean
 example : {p | Nat.Prime p}.Infinite :=
@@ -64,7 +64,7 @@ The style guide of Mathlib allows the alias to be deleted after six months. A pr
 A renamed lemma across versions of Mathlib. Before the rename, the old name is the lemma. After it, the old name is a deprecated alias: the proof compiles with a warning, and `--wfail` stops the build. When the alias is deleted, the proof fails. The fix, in teal, works at each stage after the rename.
 :::
 
-Other breaks are rarer: a tactic such as `simp` uses a changed set of lemmas, an instance moves, or a proof becomes slower. The labels never move. A renamed Lean declaration of math3-lean changes the field `name` in `book.json`, and nothing in the text.
+Other breaks are rarer: a tactic such as `simp` uses a changed set of lemmas, an instance moves, or a proof becomes slower.
 
 ::: check chk:m3l-pin
 1. Which file tells `elan` which Lean to run, and which file holds the commit of Mathlib?

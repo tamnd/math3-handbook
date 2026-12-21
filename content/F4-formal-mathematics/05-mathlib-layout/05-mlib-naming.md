@@ -2,7 +2,7 @@
 title: The naming conventions
 ---
 
-No person can learn the names of 270 000 theorems. But in Mathlib, the name of a theorem is made from its statement by fixed rules, so you can often guess a name you have never seen, and read a statement from a name. These rules are the naming conventions.
+In Mathlib, the name of a theorem is made from its statement by fixed rules, so you can often guess a name you have never seen, and read a statement from a name.
 
 ::: definition def:mlib-naming-convention (Naming convention) {lean="none: a rule for writers and reviewers, not a declaration"}
 The **naming conventions** of Mathlib are the rules that give a declaration its name from its kind and its statement. A theorem gets a name in `snake_case` made of the words for the symbols of its conclusion, read from left to right, with `_of_` and the words for its hypotheses after them.
@@ -19,7 +19,7 @@ The case of a name says what kind of thing the declaration is.
 
 ## Symbols as words
 
-In the name of a theorem, each symbol of the statement becomes a word. The table gives the common ones.
+The table gives the words for the common symbols.
 
 | Symbol | Word | Symbol | Word | Symbol | Word |
 | --- | --- | --- | --- | --- | --- |

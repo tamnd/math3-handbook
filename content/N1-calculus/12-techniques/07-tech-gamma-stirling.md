@@ -2,7 +2,7 @@
 title: The gamma function, Wallis's product and Stirling's formula
 ---
 
-The factorial $n! = 1 \cdot 2 \cdots n$ is defined for integers. Is there a natural value for $(\tfrac12)!$? Euler answered with an improper integral. The same circle of ideas gives two classical formulas for $\pi$ and for $n!$.
+The factorial $n! = 1 \cdot 2 \cdots n$ is defined for integers. Is there a natural value for $(\tfrac12)!$? Euler answered with an improper integral.
 
 ## The gamma function
 
@@ -18,7 +18,7 @@ $\Gamma(1) = 1$, and $\Gamma(n + 1) = n \, \Gamma(n)$ for each integer $n \ge 1$
 :::
 
 ::: proof
-$\Gamma(1) = \int_0^\infty e^{-t} \, dt = 1$ by @ex:tech-exponential-tail. Let $n \ge 1$. For $n \ge 1$ the integrand $t^n e^{-t}$ is continuous on $[0, \infty)$, so the integral is improper at $\infty$ only. Integrate by parts on $[0, b]$, with $f(t) = t^n$ and $g(t) = -e^{-t}$:
+$\Gamma(1) = \int_0^\infty e^{-t} \, dt = 1$ by @ex:tech-exponential-tail. Let $n \ge 1$. The integrand $t^n e^{-t}$ is continuous on $[0, \infty)$, so the integral is improper at $\infty$ only. Integrate by parts on $[0, b]$, with $f(t) = t^n$ and $g(t) = -e^{-t}$:
 $$ \int_0^b t^n e^{-t} \, dt = \big[ -t^n e^{-t} \big]_0^b + n \int_0^b t^{n-1} e^{-t} \, dt = -b^n e^{-b} + n \int_0^b t^{n-1} e^{-t} \, dt . $$
 As $b \to \infty$, $b^n e^{-b} \to 0$ by @prop:exp-dominates-polynomials, and the integrals tend to $\Gamma(n + 1)$ and to $\Gamma(n)$. For $n = 1$ the last integral is $\int_0^b e^{-t} \, dt$, and the limit is again $\Gamma(1)$. So $\Gamma(n + 1) = n \, \Gamma(n)$, and induction from $\Gamma(1) = 1 = 0!$ gives $\Gamma(n + 1) = n!$.
 :::
@@ -91,7 +91,7 @@ Hence $C^2/2 = \pi$, and $C = \sqrt{2\pi}$. Finally $\frac{n!}{\sqrt{2\pi n} (n/
 The ratio $n! / \big( \sqrt{2\pi n} \, (n/e)^n \big)$ for $n = 1, \dots, 20$ (dots). It starts at $e/\sqrt{2\pi} \approx 1.0844$ and decreases to 1. The dashed curve is the upper bound $e^{1/(12n)}$ of @exr:tech-stirling-bounds. At $n = 10$ the ratio is about $1.00837$, so the formula is off by less than 1 percent.
 :::
 
-The formula has a relative error, not an absolute one. At $n = 10$, $10! = 3628800$, and $\sqrt{20\pi} (10/e)^{10} \approx 3598696$. The difference is about 30000, but it is less than 1 percent of $10!$. The relative error is close to $\frac{1}{12n}$, and @exr:tech-stirling-bounds proves the bound $e^{1/(12n)}$. Stirling's formula answers questions about the size of the binomial coefficients and of probabilities. For example, $\binom{2n}{n} \approx \frac{4^n}{\sqrt{\pi n}}$ (@exr:tech-central-binomial), so the chance of exactly $n$ heads in $2n$ tosses of a fair coin is about $1/\sqrt{\pi n}$.
+The formula has a relative error, not an absolute one. At $n = 10$, $10! = 3628800$, and $\sqrt{20\pi} (10/e)^{10} \approx 3598696$. The difference is about 30000, but it is less than 1 percent of $10!$. The relative error is close to $\frac{1}{12n}$, and @exr:tech-stirling-bounds proves the bound $e^{1/(12n)}$. By Stirling's formula, $\binom{2n}{n} \approx \frac{4^n}{\sqrt{\pi n}}$ (@exr:tech-central-binomial), so the chance of exactly $n$ heads in $2n$ tosses of a fair coin is about $1/\sqrt{\pi n}$.
 
 ::: check chk:tech-gamma-stirling
 1. Compute $\Gamma(4)$ and $\int_0^\infty t^3 e^{-2t} \, dt$.

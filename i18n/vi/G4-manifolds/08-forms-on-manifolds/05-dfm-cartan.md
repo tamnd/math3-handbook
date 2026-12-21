@@ -1,12 +1,12 @@
 ---
 title: Công thức Cartan
 source: content/G4-manifolds/08-forms-on-manifolds/05-dfm-cartan.md
-source_hash: "692ac84f"
+source_hash: "69a3276b"
 translator: agent
 reviewed_by: ""
 ---
 
-Một phép quay mặt cầu đưa một ô nhỏ tới một ô có cùng diện tích. Dòng đẩy mỗi điểm đi lên dọc theo kinh tuyến của nó, về phía cực bắc, thì ép các ô lại. @fig:dfm-cartan cho thấy cả hai. Chương 7 đo những thay đổi như vậy bằng đạo hàm Lie: một trường tensor bất biến dưới một dòng khi và chỉ khi đạo hàm Lie của nó bằng $0$ (@thm:tlie-invariance). Với các dạng, đạo hàm Lie có một công thức theo $d$ và $i_X$, không chứa dòng nào. Mục này chứng minh công thức đó và dùng nó cho hai dòng trong hình.
+Một phép quay mặt cầu đưa một ô nhỏ tới một ô có cùng diện tích. Dòng đẩy mỗi điểm đi lên dọc theo kinh tuyến của nó, về phía cực bắc, thì ép các ô lại. @fig:dfm-cartan cho thấy cả hai. Chương 7 đo những thay đổi như vậy bằng đạo hàm Lie: một trường tensor bất biến dưới một dòng khi và chỉ khi đạo hàm Lie của nó bằng $0$ (@thm:tlie-invariance). Với các dạng, đạo hàm Lie có một công thức theo $d$ và $i_X$, không chứa dòng nào.
 
 ::: figure fig:dfm-cartan {fig=g4-dfm-cartan width=1.0}
 Hai dòng trên $S^2$ và dạng diện tích $\omega$. (a) Trường quay $X = -y \, \partial_x + x \, \partial_y$ mang ô có kinh độ trong $[-0.3, 0.2]$ và vĩ độ trong $[0.1, 0.6]$ tới ô quay đi một góc $1.2$. Hai ô có cùng diện tích, và $\mathcal{L}_X \omega = 0$. (b) Trường gradient $Y$ của độ cao $z$ đẩy mỗi điểm đi lên dọc theo kinh tuyến của nó. Dòng của nó mang ô có kinh độ trong $[0.4, 0.9]$ và vĩ độ trong $[-0.25, 0.25]$ trên xích đạo tới một ô gần cực bắc hơn tại thời điểm $t = 1.2$. Diện tích co lại: tại một điểm của xích đạo, hệ số là $\operatorname{sech}^2 t$, bằng $0.305$ tại $t = 1.2$, và $\mathcal{L}_Y \omega = -2z \, \omega$.
@@ -20,7 +20,7 @@ Cho $X$ là một trường vectơ trên $M$ với dòng $\theta$. Chương 7 đ
 2. $\mathcal{L}_X(\alpha \wedge \beta) = \mathcal{L}_X \alpha \wedge \beta + \alpha \wedge \mathcal{L}_X \beta$.
 3. $\mathcal{L}_X(d\alpha) = d(\mathcal{L}_X \alpha)$.
 
-Quy tắc 1 là @eq:tlie-lie-function. Với quy tắc 2, $\theta_t^*(\alpha \wedge \beta) = \theta_t^*\alpha \wedge \theta_t^*\beta$ theo quy tắc 2 của @sec:dfm-pullback, và tích ngoài là song tuyến tính, nên đạo hàm theo $t$ tuân theo quy tắc tích. Với quy tắc 3, $\theta_t^*(d\alpha) = d(\theta_t^*\alpha)$ theo @thm:dfm-pullback-d. Trong một bản đồ, các thành phần của $\theta_t^*\alpha$ trơn theo $(t, x)$, nên đạo hàm theo $t$ tại $0$ giao hoán với các đạo hàm riêng theo $x$ tạo nên $d$. Chương 7 đã chứng minh quy tắc 3 cho các hàm, $\mathcal{L}_X(df) = d(Xf)$ (@prop:tlie-lie-d).
+Quy tắc 1 là @eq:tlie-lie-function. Với quy tắc 2, $\theta_t^*(\alpha \wedge \beta) = \theta_t^*\alpha \wedge \theta_t^*\beta$ theo quy tắc 2 của @sec:dfm-pullback, và tích ngoài là song tuyến tính, nên đạo hàm theo $t$ tuân theo quy tắc tích. Với quy tắc 3, $\theta_t^*(d\alpha) = d(\theta_t^*\alpha)$ theo @thm:dfm-pullback-d. Trong một bản đồ, các thành phần của $\theta_t^*\alpha$ trơn theo $(t, x)$, nên đạo hàm theo $t$ tại $0$ giao hoán với các đạo hàm riêng theo $x$ tạo nên $d$.
 
 Các quy tắc này tính $\mathcal{L}_X$ trong một bản đồ. Theo quy tắc 3, $\mathcal{L}_X(dx^i) = d(Xx^i) = dX^i$. Theo các quy tắc 1 và 2,
 $$ \mathcal{L}_X\big( f \, dx^{i_1} \wedge \dots \wedge dx^{i_k} \big) = (Xf) \, dx^{i_1} \wedge \dots \wedge dx^{i_k} + \sum_{r=1}^k f \, dx^{i_1} \wedge \dots \wedge dX^{i_r} \wedge \dots \wedge dx^{i_k} . $$ {#eq:dfm-lie-coordinates}
@@ -48,7 +48,7 @@ $$ (Xf) \, dg^1 \wedge \dots \wedge dg^k + \sum_{r=1}^{k} f \, dg^1 \wedge \dots
 Vậy $P\tilde{\omega} = \mathcal{L}_X \tilde{\omega}$, và theo tính địa phương, $(P\omega)_p = (\mathcal{L}_X \omega)_p$. Vậy $P = \mathcal{L}_X$.
 :::
 
-Chứng minh cho thấy một khuôn mẫu. Một toán tử trên $\Omega(M)$ có tính địa phương, tuân theo một quy tắc tích và giao hoán với $d$ thì được xác định bởi các giá trị của nó trên các hàm. Công thức có ba ứng dụng. Nó tính $\mathcal{L}_X$ mà không cần dòng. Nó chỉ ra rằng $\mathcal{L}_X \omega$ khớp khi $\omega$ đóng. Và nó đưa các câu hỏi về dòng về các câu hỏi về $d$, như trong phần còn lại của mục này. Gói kiểm tra @eq:dfm-cartan trên $100$ dạng ngẫu nhiên có bậc từ $0$ đến $4$ trên $\mathbb{R}^4$ với các trường đa thức ngẫu nhiên. Ở đó $\mathcal{L}_X$ được tính từ @eq:dfm-lie-coordinates, nên phép thử so sánh hai phép tính độc lập. Cùng phép thử đó xác nhận quy tắc 3.
+Gói kiểm tra @eq:dfm-cartan trên $100$ dạng ngẫu nhiên có bậc từ $0$ đến $4$ trên $\mathbb{R}^4$ với các trường đa thức ngẫu nhiên. Ở đó $\mathcal{L}_X$ được tính từ @eq:dfm-lie-coordinates, nên phép thử so sánh hai phép tính độc lập. Cùng phép thử đó xác nhận quy tắc 3.
 
 ## Phép quay bảo toàn dạng diện tích
 
@@ -75,7 +75,7 @@ Với một trường vectơ $X$ trên một tập mở của $\mathbb{R}^n$, $\
 Theo công thức Cartan và $d \, \mathrm{vol} = 0$, $\mathcal{L}_X \mathrm{vol} = d(i_X \mathrm{vol})$. Trong $d\big( X^i \, dx^1 \wedge \dots \wedge \widehat{dx^i} \wedge \dots \wedge dx^n \big)$, chỉ có số hạng $\partial_i X^i \, dx^i$ của $dX^i$ còn lại. Đưa $dx^i$ về đúng vị trí của nó tốn $i - 1$ lần đổi chỗ, và điều này khử dấu $(-1)^{i-1}$. Vậy $d(i_X \mathrm{vol}) = \sum_i \partial_i X^i \, \mathrm{vol}$. Khẳng định thứ hai là @thm:tlie-invariance.
 :::
 
-Trên $\mathbb{R}^3$, $i_X \mathrm{vol}$ là dạng thông lượng $\Phi_X$, và mệnh đề này là công thức thứ ba của @prop:dfm-grad-curl-div. Trường $G = (yz, x^2 z, xy)$ có $\operatorname{div} G = 0$, và gói xác nhận $\mathcal{L}_G \mathrm{vol} = 0$ từ @eq:dfm-lie-coordinates. Với một trường đa thức ngẫu nhiên, nó xác nhận $\mathcal{L}_X \mathrm{vol} = (\operatorname{div} X) \, \mathrm{vol}$. Dòng của một trường không có độ phân kỳ đưa một miền tới một miền có cùng thể tích. N2 đã đọc $\operatorname{div} X$ như tốc độ mà dòng tỏa ra, và mệnh đề này làm cho cách đọc đó trở nên chính xác.
+Trên $\mathbb{R}^3$, $i_X \mathrm{vol}$ là dạng thông lượng $\Phi_X$, và mệnh đề này là công thức thứ ba của @prop:dfm-grad-curl-div. Trường $G = (yz, x^2 z, xy)$ có $\operatorname{div} G = 0$, và gói xác nhận $\mathcal{L}_G \mathrm{vol} = 0$ từ @eq:dfm-lie-coordinates. N2 đã đọc $\operatorname{div} X$ như tốc độ mà dòng tỏa ra, và mệnh đề này làm cho cách đọc đó trở nên chính xác.
 
 ::: check chk:dfm-cartan
 1. Dùng công thức Cartan để tính $\mathcal{L}_X(dx \wedge dy)$ trên $\mathbb{R}^2$ với $X = x \, \partial_x$. Kiểm tra kết quả với dòng $\theta_t(x, y) = (e^t x, y)$.

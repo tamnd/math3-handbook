@@ -2,7 +2,7 @@
 title: The integral test and the harmonic sums
 ---
 
-A series $\sum f(k)$ and an integral $\int f$ are two ways to add up the values of a function. Chapter 4 compared the harmonic series with the area under $1/x$ (@fig:ser-harmonic-integral). For a decreasing function the comparison works in general. @fig:tech-integral-test shows the idea: rectangles of width 1 lie above and below the graph.
+Chapter 4 compared the harmonic series with the area under $1/x$ (@fig:ser-harmonic-integral). For a decreasing function the comparison works in general. @fig:tech-integral-test shows the idea: rectangles of width 1 lie above and below the graph.
 
 ::: figure fig:tech-integral-test {fig=n1-integral-test width=1}
 The decreasing function $f(x) = 1/x^{1.5}$ on $[1, 7]$. (a) The rectangles with the heights $f(1), \dots, f(6)$ over $[k, k + 1]$ lie above the graph, so $\int_1^7 f \le f(1) + \dots + f(6)$. (b) The rectangles with the heights $f(2), \dots, f(7)$ over $[k - 1, k]$ lie below the graph, so $f(2) + \dots + f(7) \le \int_1^7 f$.
@@ -31,7 +31,7 @@ A decreasing sequence that is bounded below converges (@thm:monotone-convergence
 ::: lean thm:integral-test
 :::
 
-The theorem holds with the same proof for $f$ on $[m, \infty)$ and the series $\sum_{k \ge m} f(k)$, for each integer $m$. It extends the $p$-series of Chapter 4 to real exponents.
+The theorem holds with the same proof for $f$ on $[m, \infty)$ and the series $\sum_{k \ge m} f(k)$, for each integer $m$.
 
 ::: example ex:tech-p-series-real (Series of powers and of logarithms)
 1. For a real $p > 0$, the function $x^{-p}$ decreases on $[1, \infty)$. By @ex:tech-power-integrals and the theorem, $\sum_{k=1}^\infty k^{-p}$ converges exactly when $p > 1$. For $p \le 0$ the terms do not tend to 0. This is @prop:p-series for all real $p$.
@@ -43,7 +43,7 @@ The inequalities also bound the tail of a convergent series. If $\int_1^\infty f
 $$ \int_{n+1}^\infty f \le \sum_{k=n+1}^\infty f(k) \le \int_n^\infty f . $$ {#eq:tech-tail-bounds}
 For $f(x) = 1/x^2$ this says that the tail after $n$ terms lies between $\frac{1}{n + 1}$ and $\frac1n$. With $n = 10$, the partial sum $\sum_{k=1}^{10} 1/k^2 \approx 1.54977$ gives
 $$ 1.64067 < \sum_{k=1}^\infty \frac{1}{k^2} < 1.64977 . $$
-The sum is $\pi^2/6 \approx 1.64493$, as Euler found in the 1730s and as a later volume proves. The partial sum by itself is wrong in the first decimal, and the integral corrects it to two decimals.
+The sum is $\pi^2/6 \approx 1.64493$, as Euler found in the 1730s and as a later volume proves.
 
 ## The harmonic sums and Euler's constant
 
@@ -76,7 +76,7 @@ return h - math.Log(float64(n))
 | 1000 | 0.5777155816 | $4.999 \times 10^{-4}$ | 0.49992 |
 | 10000 | 0.5772656641 | $5.000 \times 10^{-5}$ | 0.49999 |
 
-The last column tends to $\tfrac12$, so $\varepsilon_n \approx \frac{1}{2n}$. @exr:tech-euler-constant proves $\frac{1}{2n} - \frac{1}{8n^2} \le \varepsilon_n \le \frac{1}{2n}$ with convexity. The estimate answers questions that a direct sum cannot. For example, $H_n \ge 10$ needs $\ln n + \gamma \approx 10$, that is $n \approx e^{10 - \gamma} \approx 12367$. The program confirms that 12367 is the least such $n$. For $H_n \ge 100$ you need about $e^{99.42} \approx 1.5 \times 10^{43}$ terms, which no computer can add.
+The last column tends to $\tfrac12$, so $\varepsilon_n \approx \frac{1}{2n}$. @exr:tech-euler-constant proves $\frac{1}{2n} - \frac{1}{8n^2} \le \varepsilon_n \le \frac{1}{2n}$ with convexity. For example, $H_n \ge 10$ needs $\ln n + \gamma \approx 10$, that is $n \approx e^{10 - \gamma} \approx 12367$. The program confirms that 12367 is the least such $n$. For $H_n \ge 100$ you need about $e^{99.42} \approx 1.5 \times 10^{43}$ terms, which no computer can add.
 
 ::: check chk:tech-integral-test
 1. Use @thm:integral-test to decide whether $\sum_{k=1}^\infty \frac{k}{k^2 + 1}$ converges.

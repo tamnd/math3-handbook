@@ -1,12 +1,12 @@
 ---
 title: "Nguyên lý bất biến LaSalle"
 source: content/N4-ordinary-differential-equations/10-lyapunov/05-lyap-lasalle.md
-source_hash: "07563e40"
+source_hash: "1ebb5e06"
 translator: agent
 reviewed_by: ""
 ---
 
-Với con lắc tắt dần $x_1' = x_2$, $x_2' = -\sin x_1 - b x_2$, năng lượng có $\dot E = -b x_2^2$, triệt tiêu trên toàn bộ trục $x_1$. Vậy $E$ không phải là một hàm Lyapunov chặt, và @thm:lyap-asymptotic không áp dụng được. Dù vậy, @fig:lyap-opening cho thấy điều xảy ra: năng lượng giảm với những bậc phẳng, vào những thời điểm nghiệm cắt trục $x_1$. Một nghiệm không thể ở lại trên trục, vì trường cắt ngang trục trừ tại các điểm cân bằng. Vậy năng lượng tiếp tục giảm, và nghiệm dần tới $\mathbf{0}$. Nguyên lý bất biến LaSalle biến lập luận này thành một định lý: một nghiệm dần tới phần của tập $\dot V = 0$ mà một quỹ đạo trọn vẹn có thể ở lại trong đó.
+Với con lắc tắt dần $x_1' = x_2$, $x_2' = -\sin x_1 - b x_2$, năng lượng có $\dot E = -b x_2^2$, triệt tiêu trên toàn bộ trục $x_1$, nên @thm:lyap-asymptotic không áp dụng được. Dù vậy, trong @fig:lyap-opening năng lượng vẫn giảm, với những bậc phẳng khi nghiệm cắt trục $x_1$. Một nghiệm không thể ở lại trên trục, vì trường cắt ngang trục trừ tại các điểm cân bằng. Vậy năng lượng tiếp tục giảm, và nghiệm dần tới $\mathbf{0}$. Nguyên lý bất biến LaSalle biến lập luận này thành một định lý: một nghiệm dần tới phần của tập $\dot V = 0$ mà một quỹ đạo trọn vẹn có thể ở lại trong đó.
 
 ## Điểm giới hạn của một nghiệm
 

@@ -2,7 +2,7 @@
 title: Asymptotic stability and basins
 ---
 
-In @ex:lyap-find-quadratic the function $V = x_1^2 + 2 x_2^2$ satisfies $\dot V = -2V$, so $V(\mathbf{x}(t)) = V(\boldsymbol{\xi}) e^{-2t}$ tends to $0$. Since $V \ge \lVert \mathbf{x} \rVert^2$, every solution tends to $\mathbf{0}$. Here $\dot V$ is negative at every point except the equilibrium, and this is what makes the solutions come back. This section proves that a negative $\dot V$ gives asymptotic stability, and it uses the level sets of $V$ to find a region of points that are attracted.
+In @ex:lyap-find-quadratic, $V(\mathbf{x}(t)) = V(\boldsymbol{\xi}) e^{-2t}$ tends to $0$, and since $V \ge \lVert \mathbf{x} \rVert^2$, every solution tends to $\mathbf{0}$. What makes the solutions come back is that $\dot V = -2V$ is negative at every point except the equilibrium. This section proves that a negative $\dot V$ gives asymptotic stability, and it uses the level sets of $V$ to find a region of points that are attracted.
 
 ## Strict Lyapunov functions
 
@@ -27,12 +27,12 @@ The proof needs $\dot V < 0$ only on $B_\varepsilon$ minus $\mathbf{p}$, and onl
 ::: example ex:lyap-cubic-pair (The linearization is a rotation)
 Take $x_1' = -x_2 - x_1^3$, $x_2' = x_1 - x_2^3$. The linearization at $\mathbf{0}$ is the rotation $x_1' = -x_2$, $x_2' = x_1$, a center. With $V = x_1^2 + x_2^2$,
 $$ \dot V = 2 x_1 (-x_2 - x_1^3) + 2 x_2 (x_1 - x_2^3) = -2 (x_1^4 + x_2^4) , $$
-which is negative except at $\mathbf{0}$. So $V$ is a strict Lyapunov function on $\mathbb{R}^2$, and $\mathbf{0}$ is asymptotically stable. The decay is slow: from $x_1^4 + x_2^4 \ge \frac12 V^2$ we get $\dot V \le -V^2$, so $V(\mathbf{x}(t)) \le V(\boldsymbol{\xi}) / (1 + V(\boldsymbol{\xi}) t)$. From $x_1^4 + x_2^4 \le V^2$ we get $\dot V \ge -2V^2$ and a lower bound of the same kind. So $V$ decays like $1/t$, not exponentially. Section 10.7 shows that the signs $+x_1^3$ and $+x_2^3$ make the origin unstable (@ex:lyap-cubic-unstable). The linear part is the same in both systems, and the cubic terms decide.
+which is negative except at $\mathbf{0}$. So $V$ is a strict Lyapunov function on $\mathbb{R}^2$, and $\mathbf{0}$ is asymptotically stable. The decay is slow: from $x_1^4 + x_2^4 \ge \frac12 V^2$ we get $\dot V \le -V^2$, so $V(\mathbf{x}(t)) \le V(\boldsymbol{\xi}) / (1 + V(\boldsymbol{\xi}) t)$. From $x_1^4 + x_2^4 \le V^2$ we get $\dot V \ge -2V^2$ and a lower bound of the same kind. So $V$ decays like $1/t$, not exponentially. Section 10.7 shows that the signs $+x_1^3$ and $+x_2^3$ make the origin unstable (@ex:lyap-cubic-unstable).
 :::
 
 ## The basin of attraction
 
-An asymptotically stable equilibrium attracts the points of some ball. The set of all the points that it attracts is the object of interest in applications.
+The set of all the points that an asymptotically stable equilibrium attracts is the object of interest in applications.
 
 ::: definition def:lyap-basin (Basin of attraction)
 Let $\mathbf{p}$ be an asymptotically stable equilibrium of $\mathbf{x}' = \mathbf{f}(\mathbf{x})$. The **basin of attraction** of $\mathbf{p}$ is the set $\mathcal{A}(\mathbf{p})$ of the points $\boldsymbol{\xi} \in W$ whose solution $\varphi_t(\boldsymbol{\xi})$ exists for all $t \ge 0$ and tends to $\mathbf{p}$ as $t \to \infty$.
@@ -55,7 +55,7 @@ Let $\boldsymbol{\xi} \in \Omega_c$ and $\mathbf{x}(t) = \varphi_t(\boldsymbol{\
 Now let $\dot V < 0$ on $\Omega_c$ minus $\mathbf{p}$. The set $U' = \{ \mathbf{x} \in U : V(\mathbf{x}) < c \}$ is open and contains $\mathbf{p}$, and $V$ restricted to $U'$ is a strict Lyapunov function. So $\mathbf{p}$ is asymptotically stable by @thm:lyap-asymptotic. For $\boldsymbol{\xi} \in \Omega_c$ the two steps of the proof of @thm:lyap-asymptotic go through with $\Omega_c$ in place of $\overline{B}_\varepsilon$, since the solution stays in the compact set $\Omega_c$. In Step 1 the set $K$ is now $\Omega_c$ minus $B_\rho$, which is compact and does not contain $\mathbf{p}$. So $\mathbf{x}(t) \to \mathbf{p}$.
 :::
 
-The proof uses the compactness of $\Omega_c$ twice: for the existence of the solutions for all $t \ge 0$, and for the maximum of $\dot V$ on $K$. For $V = x_1^2 / (1 + x_1^2) + x_2^2$ on $\mathbb{R}^2$ the set $V \le c$ is unbounded when $c \ge 1$, and then the proposition says nothing about it.
+The proof uses the compactness of $\Omega_c$. For $V = x_1^2 / (1 + x_1^2) + x_2^2$ on $\mathbb{R}^2$ the set $V \le c$ is unbounded when $c \ge 1$, and then the proposition says nothing about it.
 
 ::: example ex:lyap-basin (A basin with a known edge)
 Take the system
@@ -65,7 +65,7 @@ With $V = x_1^2 + x_2^2$ we get $\dot V = -2 x_1^2 + 2 x_1^3 x_2 - 2 x_2^2$. In 
 Here the basin is known exactly. The second equation gives $x_2 = \xi_2 e^{-t}$. If $\xi_1 = 0$, then $x_1 = 0$ for all $t$. If $\xi_1 \ne 0$, then $u = 1/x_1$ solves the linear equation $u' = u - \xi_2 e^{-t}$, with the solution $u(t) = C e^t + \frac12 \xi_2 e^{-t}$, where $C = 1/\xi_1 - \frac12 \xi_2$. If $1 - \frac12 \xi_1 \xi_2 > 0$, then $u$ has no zero for $t \ge 0$ and $|u| \to \infty$, so $x_1 \to 0$. If $1 - \frac12 \xi_1 \xi_2 \le 0$, then $x_1$ does not tend to $0$, and it blows up in finite time unless $\xi_1 \xi_2 = 2$ (@exr:lyap-basin-exact). So $\mathcal{A}(\mathbf{0}) = \{ x_1 x_2 < 2 \}$, and the edge of the basin is the hyperbola $x_1 x_2 = 2$, which consists of two orbits.
 :::
 
-@fig:lyap-basin shows that the disk is a small part of the basin. A Lyapunov function gives a region that is certainly attracted, and it is often much smaller than the basin. Another $V$ gives another region, and the union of such regions is again in the basin.
+@fig:lyap-basin shows that the disk is a small part of the basin. Another $V$ gives another region that is certainly attracted, and the union of such regions is again in the basin.
 
 ::: figure fig:lyap-basin {fig=n4-lyap-basin width=0.8}
 The basin $x_1 x_2 < 2$ of the origin for @eq:lyap-basin-system (shaded), bounded by the two branches of the hyperbola $x_1 x_2 = 2$, which are orbits. The disk $V < c^*$ (accent) is the estimate from @prop:lyap-sublevel; $\dot V$ vanishes at the two marked points of its edge. Orbits from inside the basin tend to $\mathbf{0}$, and orbits from outside leave the picture.
@@ -73,7 +73,7 @@ The basin $x_1 x_2 < 2$ of the origin for @eq:lyap-basin-system (shaded), bounde
 
 ## Basins by a program
 
-When the basin is not known, a program can estimate it. We take a grid of points, solve from each one, and mark the points whose solutions come near $\mathbf{p}$.
+When the basin is not known, a program can estimate it.
 
 ::: algorithm alg:lyap-basin (A grid estimate of a basin)
 1. input: the field $\mathbf{f}$, the equilibrium $\mathbf{p}$, a grid of points in a rectangle, a final time $T$, a step $h$, and two radii $r < R$

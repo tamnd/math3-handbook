@@ -2,7 +2,7 @@
 title: Two bundles over the circle
 ---
 
-Before the definition, we look closely at the two families of lines of @fig:vbd-opening. Both are manifolds of dimension $2$ with a map onto the circle, and each fibre of the map is a line with the operations of a vector space.
+The two families of lines of @fig:vbd-opening are manifolds of dimension $2$ with a map onto the circle, and each fibre of the map is a line with the operations of a vector space.
 
 ## The cylinder and the Möbius band
 
@@ -10,15 +10,13 @@ Before the definition, we look closely at the two families of lines of @fig:vbd-
 Let $E_0 = S^1 \times \mathbb{R}$, with the projection $\pi(p, v) = p$. The fibre $\pi^{-1}(p) = \{ p \} \times \mathbb{R}$ is a line, and it is a vector space with $(p, v) + (p, w) = (p, v + w)$ and $c(p, v) = (p, cv)$. The map $s(p) = (p, 1)$ chooses one point in each fibre, and that point is never $0$.
 :::
 
-The Möbius band is a quotient. We describe its points by an angle $t$ and a height $v$, and we turn the height over after one turn of the angle.
-
 ::: example ex:vbd-mobius-band (The Möbius band)
 On $\mathbb{R} \times \mathbb{R}$, identify $(t, v)$ with $(t + 2\pi, -v)$, and so with $(t + 2\pi m, (-1)^m v)$ for each integer $m$. Let $E_1$ be the set of the classes $[t, v]$, with the quotient topology, and let $\pi[t, v] = (\cos t, \sin t)$. This is well defined, since the angles $t$ and $t + 2\pi m$ give the same point of $S^1$. The fibre over $p = (\cos t, \sin t)$ is the set of the classes $[t, v]$ with $v \in \mathbb{R}$, a line. Its operations are
 $$ [t, v] + [t, w] = [t, v + w] , \qquad c[t, v] = [t, cv] . $$ {#eq:vbd-mobius-operations}
 They do not depend on the angle $t$ that names the point $p$: the angle $t + 2\pi$ turns all three heights over, and $-v - w = -(v + w)$.
 :::
 
-$E_1$ is the open Möbius band. It is the band of G1 (@fig:spq-mobius) with its height made infinite, the strip $[0, 2\pi] \times \mathbb{R}$ with its two ends glued by a flip. It is also the [[mobius-band|Möbius band]] of N2 without its edge.
+$E_1$ is the open Möbius band. It is the band of G1 (@fig:spq-mobius) with its height made infinite. It is also the [[mobius-band|Möbius band]] of N2 without its edge.
 
 Near each point, $E_1$ is a product. Fix an angle $t_0$, and let $J$ be the arc of the points $(\cos t, \sin t)$ with $t_0 < t < t_0 + 2\pi$, which is the circle without one point. Each class $[t, v]$ over $J$ has exactly one representative with its angle in the interval $(t_0, t_0 + 2\pi)$. So
 $$ \Phi_J[t, v] = \big( (\cos t, \sin t), \, v \big) , \qquad t_0 < t < t_0 + 2\pi , $$ {#eq:vbd-mobius-chart}
@@ -39,8 +37,6 @@ So the cylinder and the band are different, though they agree near each point. A
 ## The tangent bundle of the circle
 
 The tangent bundle $TS^1$ of Chapter 2 is a family of lines over the circle. By @ex:tgt-circle-bundle the map $(p, c) \mapsto (p, c \, \partial_\theta|_p)$ is a diffeomorphism of $S^1 \times \mathbb{R}$ onto $TS^1$, and it is linear on each fibre. So $TS^1$ is the cylinder and not the band. As a set of vectors of the plane, $T_pS^1$ is the line through $p$ orthogonal to $p$, and $\partial_\theta|_p$ is the vector $(-y, x)$ at $p = (x, y)$.
-
-These examples show the features of the general definition. A vector bundle of rank $k$ over $M$ is a family of vector spaces $E_p$ of dimension $k$, one for each $p \in M$, made into a manifold $E$. Over a small open set $U$ it is a product $U \times \mathbb{R}^k$ by a map that is linear on each fibre. Globally it can twist, and sections that are a basis at each point can fail to exist.
 
 ::: check chk:vbd-pictures
 1. Is $[\pi, 2] = [-\pi, -2]$ in $E_1$? Is $[\pi, 2] = [3\pi, 2]$?

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F4-formal-mathematics/11-math3-lean/notes.md
-source_hash: "c7d1662e"
+source_hash: "87a49e8c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Các liên kết giữa một văn bản và các khai báo Lean đã có trư�
 
 ## Đi tiếp từ đây
 
-Mỗi tập của bộ sách, khi có thư viện, được liên kết theo cách của Mục 11.5, nên các con số của @fig:m3l-coverage tăng lên với mỗi bản phát hành của math3-lean. Tập này cũng sẽ có thư viện của nó. Bản thân Mathlib chạy cùng loại bước kiểm tra trên mỗi pull request, ở một quy mô lớn hơn nhiều [@mathlib2026].
+Mỗi tập của bộ sách, khi có thư viện, được liên kết theo cách của Mục 11.5, nên các con số của @fig:m3l-coverage tăng lên với mỗi bản phát hành của math3-lean. Bản thân Mathlib chạy cùng loại bước kiểm tra trên mỗi pull request, ở một quy mô lớn hơn nhiều [@mathlib2026].
 
 ## Sách khác
 

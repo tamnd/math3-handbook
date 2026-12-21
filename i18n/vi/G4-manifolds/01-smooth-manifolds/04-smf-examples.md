@@ -1,12 +1,12 @@
 ---
 title: Những ví dụ đầu tiên
 source: content/G4-manifolds/01-smooth-manifolds/04-smf-examples.md
-source_hash: "24653611"
+source_hash: "f683a494"
 translator: agent
 reviewed_by: ""
 ---
 
-Mục này xây dựng vốn đa tạp trơn mà phần còn lại của cuốn sách dùng đến. Phần lớn các ví dụ đến từ ba phép toán: lấy một tập con mở, lấy một đồ thị, lấy một tích. Ở cuối mục, ta trở lại với mặt cầu và chứng minh rằng hai tập bản đồ tự nhiên của nó cho cùng một cấu trúc trơn.
+Mục này xây dựng vốn đa tạp trơn mà phần còn lại của cuốn sách dùng đến. Phần lớn các ví dụ đến từ ba phép toán: lấy một tập con mở, lấy một đồ thị, lấy một tích.
 
 ## Tập con mở và không gian vectơ
 
@@ -44,7 +44,7 @@ với tôpô con là một $n$-đa tạp tôpô, và bản đồ duy nhất $\pi
 $\Gamma(f)$ Hausdorff và đếm được thứ hai, vì nó là một không gian con của $\mathbb{R}^{n+k}$. Ánh xạ $\pi \colon \Gamma(f) \to U$ là thu hẹp của một ánh xạ tuyến tính, nên nó liên tục. Nó là song ánh, với nghịch đảo $\mathbf{x} \mapsto (\mathbf{x}, f(\mathbf{x}))$, vốn liên tục vì $f$ liên tục. Vậy $\pi$ là một phép đồng phôi lên tập mở $U$, và $\Gamma(f)$ là Euclid địa phương. Một tập bản đồ chỉ có một bản đồ là trơn.
 :::
 
-Bán cầu trên $\{ z > 0 \}$ của $S^2$ là đồ thị của $f(x, y) = \sqrt{1 - x^2 - y^2}$ trên đĩa đơn vị mở. Vậy các bản đồ đồ thị của @sec:smf-four-examples là các bản đồ loại này. Phần tiếp theo của mục chứng minh rằng chúng khớp với nhau.
+Bán cầu trên $\{ z > 0 \}$ của $S^2$ là đồ thị của $f(x, y) = \sqrt{1 - x^2 - y^2}$ trên đĩa đơn vị mở. Vậy các bản đồ đồ thị của @sec:smf-four-examples là các bản đồ loại này.
 
 ## Tích
 
@@ -70,7 +70,7 @@ Mặt xuyến $T^n = S^1 \times \dots \times S^1$, với $n$ nhân tử, là m�
 Bốn bản đồ góc của mặt xuyến. Mỗi ô tô bóng miền của một bản đồ. Bản đồ bỏ đi đường tròn quanh ống tại $u = 0$ hoặc $u = \pi$, và đường tròn quanh lỗ tại $v = 0$ hoặc $v = \pi$, như các chú thích ghi. Mỗi điểm của mặt xuyến nằm trong ít nhất một miền.
 :::
 
-Các tích khác cho thêm ví dụ: mặt trụ $S^1 \times \mathbb{R}$, đa tạp $S^2 \times S^1$ có số chiều $3$, và $S^2 \times S^2$ có số chiều $4$. Chương 3 chứng minh rằng mặt xuyến tròn xoay trong $\mathbb{R}^3$ tự nó là một đa tạp trơn, với cùng cấu trúc như $S^1 \times S^1$.
+Các tích khác cho thêm ví dụ: mặt trụ $S^1 \times \mathbb{R}$, đa tạp $S^2 \times S^1$ có số chiều $3$, và $S^2 \times S^2$ có số chiều $4$.
 
 ## Mặt cầu $S^n$
 
@@ -98,7 +98,7 @@ Các bản đồ chiếu nổi và các bản đồ đồ thị của $S^n$ cùn
 Ta kiểm tra các điều kiện của @lem:smf-ambient-charts. Công thức @eq:smf-stereo-n cho $\varphi_N$ có nghĩa trên tập mở $\{ x^{n+1} < 1 \}$ của $\mathbb{R}^{n+1}$, và nó trơn trên đó. Điều tương tự đúng cho $\varphi_S$ trên $\{ x^{n+1} > -1 \}$. Nghịch đảo $\varphi_N^{-1}$ là thương của các đa thức với mẫu ít nhất bằng $1$, nên nó trơn trên $\mathbb{R}^n$, và $\varphi_S^{-1}$ cũng vậy. Bản đồ $\gamma_i^\pm$ là thu hẹp của một ánh xạ tuyến tính của $\mathbb{R}^{n+1}$, ánh xạ bỏ đi một tọa độ. Nghịch đảo của nó trơn trên $B^n$, vì $1 - \lVert \mathbf{u} \rVert^2 > 0$ trên đó và căn bậc hai trơn trên $(0, \infty)$. Vậy hai bản đồ bất kỳ trong $2n + 4$ bản đồ là tương thích, và các bản đồ phủ $S^n$. Theo @thm:smf-maximal-atlas, tập bản đồ chiếu nổi, tập bản đồ đồ thị và hợp của chúng nằm trong cùng một tập bản đồ cực đại.
 :::
 
-Chứng minh không hề viết ra một ánh xạ chuyển nào. Dù vậy, một phép tính trực tiếp vẫn có ích, để kiểm tra và để có số liệu. Lấy $n = 2$. Tọa độ thứ ba của $\varphi_N^{-1}(\mathbf{u})$ là $(\lVert \mathbf{u} \rVert^2 - 1)/(\lVert \mathbf{u} \rVert^2 + 1)$, dương khi và chỉ khi $\lVert \mathbf{u} \rVert > 1$. Vậy phần chung của $U_N$ và bán cầu trên $U_3^+$ là tập $\lVert \mathbf{u} \rVert > 1$ trong bản đồ bắc, không phải đĩa đơn vị, và trên đó $\gamma_3^+ \circ \varphi_N^{-1}(\mathbf{u}) = 2\mathbf{u}/(\lVert \mathbf{u} \rVert^2 + 1)$. Những lỗi loại này, với miền sai, rất dễ mắc, và một phép thử bằng máy tính tìm ra chúng.
+Chứng minh không hề viết ra một ánh xạ chuyển nào. Dù vậy, một phép tính trực tiếp vẫn có ích, để kiểm tra và để có số liệu. Lấy $n = 2$. Tọa độ thứ ba của $\varphi_N^{-1}(\mathbf{u})$ là $(\lVert \mathbf{u} \rVert^2 - 1)/(\lVert \mathbf{u} \rVert^2 + 1)$, dương khi và chỉ khi $\lVert \mathbf{u} \rVert > 1$. Vậy phần chung của $U_N$ và bán cầu trên $U_3^+$ là tập $\lVert \mathbf{u} \rVert > 1$ trong bản đồ bắc, không phải đĩa đơn vị, và trên đó $\gamma_3^+ \circ \varphi_N^{-1}(\mathbf{u}) = 2\mathbf{u}/(\lVert \mathbf{u} \rVert^2 + 1)$. Một phép thử bằng máy tính tìm ra những miền sai như vậy.
 
 Gói `examples/G4/atlas` cho tám bản đồ của $S^2$ dưới dạng này. Nó chạy @alg:smf-transition trên mỗi cặp có thứ tự. Trong $8 \cdot 7 = 56$ cặp có thứ tự, đúng $50$ cặp chồng lên nhau: chỉ các bản đồ đồ thị đối nhau $U_i^+$ và $U_i^-$ là không gặp nhau. Trên mỗi phần chung, định thức Jacobi luôn cách xa $0$, như @thm:smf-sphere dự đoán.
 

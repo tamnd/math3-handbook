@@ -2,7 +2,7 @@
 title: Conditional distributions and conditional expectation
 ---
 
-Roll a fair die, and then toss a fair coin as many times as the die shows. Let $N$ be the number on the die and $H$ the number of heads. How many heads do you get on average? You can find the distribution of $H$ first. For each $h$ you must add over the six faces, $\mathbb{P}(H = h) = \frac16 \sum_{n=1}^{6} \binom{n}{h} 2^{-n}$, and then compute $\sum_h h \, \mathbb{P}(H = h)$. That is a page of fractions.
+Roll a fair die, and then toss a fair coin as many times as the die shows. Let $N$ be the number on the die and $H$ the number of heads. How many heads do you get on average? You can find the distribution $\mathbb{P}(H = h) = \frac16 \sum_{n=1}^{6} \binom{n}{h} 2^{-n}$ first, and then compute $\sum_h h \, \mathbb{P}(H = h)$: a page of fractions.
 
 There is a shorter way. Suppose that you already know the die. If it shows $n$, then you toss $n$ times, and the mean number of heads is $\frac{n}{2}$. So the mean is $\frac12$ in the group of games where the die shows 1, it is 1 in the group where the die shows 2, and so on up to 3. Each group has the weight $\frac16$, so the mean of all games is the mean of the group means:
 $$ \mathbb{E}[H] = \frac16 \Big( \frac12 + 1 + \frac32 + 2 + \frac52 + 3 \Big) = \frac{21}{12} = \frac74 . $$
@@ -14,7 +14,7 @@ Averaging in two steps. (a) For each face $n$ of the die, the distribution of th
 
 The group mean $\frac{n}{2}$ is the conditional expectation of $H$ given $N = n$. It is a function of $n$. When we put the random $N$ in place of $n$, we get the random variable $\frac{N}{2}$, the conditional expectation of $H$ given $N$. The computation above says that the mean of this random variable is the mean of $H$. This is the tower rule, and it is the most used tool of this chapter.
 
-The chapter builds these ideas in order. Sections 1 and 2 define the distribution of $Y$ given $X = x$, first when $X$ is discrete and then when $(X, Y)$ has a density. Section 3 turns $\mathbb{E}[Y \mid X = x]$ into the random variable $\mathbb{E}[Y \mid X]$ and proves the tower rule. Section 4 splits a variance into the spread inside the groups and the spread between them. Section 5 shows that $\mathbb{E}[Y \mid X]$ is the best prediction of $Y$ from $X$, and that it is an orthogonal projection, as in linear algebra. Section 6 names the general definition and explains why conditioning on an event of probability 0 needs care. Section 7 applies all of this to sums with a random number of terms, such as $H$ above.
+Sections 1 and 2 define the distribution of $Y$ given $X = x$, for a discrete $X$ and for a pair with a density. Section 3 turns $\mathbb{E}[Y \mid X = x]$ into the random variable $\mathbb{E}[Y \mid X]$ and proves the tower rule. Section 4 splits a variance into the spread inside the groups and between them. Section 5 shows that $\mathbb{E}[Y \mid X]$ is the best prediction of $Y$ from $X$, an orthogonal projection. Section 6 names the general definition and explains why conditioning on an event of probability 0 needs care. Section 7 applies all of this to sums with a random number of terms, such as $H$ above.
 
 ## Goals
 

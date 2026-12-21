@@ -1,12 +1,12 @@
 ---
 title: Các định lý Liouville
 source: content/N5-complex-analysis/13-elliptic/02-ell-liouville.md
-source_hash: "7359ce5f"
+source_hash: "3c7c8f25"
 translator: agent
 reviewed_by: ""
 ---
 
-Liouville tìm ra các sự kiện tổng quát đầu tiên về hàm eliptic năm 1847. Tất cả đều đến từ hai công cụ của các chương trước: định lý Liouville cho hàm nguyên, và định lý thặng dư trên biên của một hình bình hành cơ bản. Trong suốt mục này, $\Lambda$ là một dàn với cơ sở $(\omega_1, \omega_2)$, và $P_a$ là hình bình hành cơ bản của @def:ell-fundamental-parallelogram.
+Các định lý của mục này đều đến từ hai công cụ của các chương trước: định lý Liouville cho hàm nguyên, và định lý thặng dư trên biên của một hình bình hành cơ bản. Trong suốt mục này, $\Lambda$ là một dàn với cơ sở $(\omega_1, \omega_2)$, và $P_a$ là hình bình hành cơ bản của @def:ell-fundamental-parallelogram.
 
 ## Không có cực điểm thì không thay đổi
 
@@ -25,8 +25,6 @@ Nếu hai hàm eliptic đối với $\Lambda$ có cùng các cực điểm với
 ::: proof
 Hiệu của chúng là hàm eliptic, và tại mỗi cực điểm các phần chính triệt tiêu nhau, nên hiệu chỉ có các kỳ dị khử được (@thm:laur-riemann-removable). Theo @thm:ell-liouville-constant, nó là hằng.
 :::
-
-Vậy một hàm eliptic được xác định, sai khác một hằng số cộng, bởi các cực điểm và các phần chính của nó. Các định lý tiếp theo cho biết những cực điểm nào là có thể.
 
 ## Tổng các thặng dư bằng không
 
@@ -68,7 +66,7 @@ Tổng trong @thm:ell-residue-sum không phụ thuộc vào $a$. Mỗi cực đi
 **Cấp của hàm eliptic** $f$ là số cực điểm của nó trong một hình bình hành cơ bản $P_a$, mỗi cực điểm được đếm theo cấp của nó (@def:laur-order).
 :::
 
-Cấp không phụ thuộc vào $a$, theo cùng lập luận như với các thặng dư. Một hằng số có cấp $0$, và theo @thm:ell-liouville-constant đó là loại hàm eliptic duy nhất có cấp $0$. Theo @cor:ell-no-order-one, không có hàm eliptic nào cấp $1$. Vậy một hàm eliptic khác hằng có cấp ít nhất $2$. @sec:ell-weierstrass-p dựng một hàm cấp $2$.
+Cấp không phụ thuộc vào $a$, theo cùng lập luận như với các thặng dư. Một hằng số có cấp $0$, và theo @thm:ell-liouville-constant đó là loại hàm eliptic duy nhất có cấp $0$. Theo @cor:ell-no-order-one, không có hàm eliptic nào cấp $1$. Vậy một hàm eliptic khác hằng có cấp ít nhất $2$.
 
 ::: theorem thm:ell-zeros-poles (Định lý Liouville thứ ba)
 Cho $f$ là một hàm eliptic khác hằng cấp $n$, và $c \in \mathbb{C}$. Khi đó phương trình $f(z) = c$ có đúng $n$ nghiệm trong $P_a$, mỗi nghiệm được đếm theo bội của nó.
@@ -80,11 +78,7 @@ $$ \frac{1}{2\pi i} \int_{\partial P_a} \frac{g'(z)}{g(z)} \, dz = Z - N , $$
 trong đó $Z$ là số không điểm và $N = n$ là số cực điểm trong $P_a$, đếm theo bội. Tích phân bằng $0$ theo @lem:ell-opposite-sides, nên $Z = n$.
 :::
 
-Vậy một hàm eliptic cấp $n$ ánh xạ xuyến lên mặt cầu $\mathbb{C} \cup \{ \infty \}$, và nó nhận mỗi giá trị đúng $n$ lần. Với $c = \infty$, đây chính là định nghĩa của cấp.
-
 ## Hệ thức Abel
-
-Vị trí của các không điểm và các cực điểm không tự do.
 
 ::: theorem thm:ell-abel (Hệ thức Abel)
 Cho $f$ là một hàm eliptic khác hằng. Cho $a_1, \dots, a_n$ là các không điểm và $b_1, \dots, b_n$ là các cực điểm của nó trong $P_a$, mỗi điểm được liệt kê số lần bằng bội của nó, và không điểm nào nằm trên $\partial P_a$. Khi đó
@@ -98,8 +92,6 @@ Thừa số $z$ không tuần hoàn, nên các cạnh không còn triệt tiêu 
 $$ -\omega_2 \int_a^{a + \omega_1} \frac{f'(z)}{f(z)} \, dz . $$
 Dọc đoạn thẳng từ $a$ đến $a + \omega_1$, tích phân của $f'/f$ là độ thay đổi của một lôgarit liên tục của $f$. Các giá trị $f(a)$ và $f(a + \omega_1)$ bằng nhau, nên độ thay đổi là $2\pi i k$ với một số nguyên $k$. Cạnh trái và cạnh phải cho $2\pi i l \, \omega_1$ với một số nguyên $l$ theo cùng cách. Chia cho $2\pi i$, tổng $\sum a_j - \sum b_j$ bằng $l \omega_1 - k \omega_2 \in \Lambda$.
 :::
-
-Điều ngược lại cũng đúng: nếu các điểm $a_j$ và $b_j$ thỏa @eq:ell-abel và không có $a_j$ nào đồng dư với một $b_k$, thì tồn tại một hàm eliptic có đúng các không điểm và cực điểm này. Chứng minh cần hàm $\sigma$ Weierstrass, một hàm nguyên có không điểm đơn tại mỗi điểm dàn, được dựng như trong Chương 11; ta không trình bày nó.
 
 ::: example ex:ell-order-two (Cấp hai)
 Cho $f$ có cấp $2$ với hai cực điểm đơn $b_1, b_2$ trong $P_a$. Theo @thm:ell-residue-sum, các thặng dư của chúng là $r$ và $-r$. Theo @thm:ell-zeros-poles, với mỗi $c$ phương trình $f = c$ có hai nghiệm $z_1, z_2$, và theo @thm:ell-abel thì $z_1 + z_2 \equiv b_1 + b_2$. Vậy các nghiệm đi theo cặp $z$ và $b_1 + b_2 - z$, và $f(b_1 + b_2 - z) = f(z)$ với mọi $z$.

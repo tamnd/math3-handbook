@@ -2,7 +2,7 @@
 title: Elementary regions
 ---
 
-A rectangle is the simplest region, but a disc, a triangle and most regions of interest are not rectangles. In Chapter 10 we integrated over the regions between two graphs, either graphs over the $x$-axis or graphs over the $y$-axis. The proof of the last section works for a region of both kinds.
+In Chapter 10 we integrated over the regions between two graphs, either graphs over the $x$-axis or graphs over the $y$-axis. The proof of the last section works for a region of both kinds.
 
 ::: definition def:elementary-region (Elementary region)
 A set $D \subseteq \mathbb{R}^2$ is an **elementary region** if it has the three properties below.

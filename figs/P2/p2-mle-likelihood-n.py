@@ -43,11 +43,11 @@ ALT = ("Three humps over p from 0 to 1, all with the peak 1 at p equal to 0.3. T
 @figure("p2-mle-likelihood-n", size=(FULL, 1.9), aspect="auto", alt=ALT)
 def likelihood_n(a):
     a.axes(0, 1, 0, 1.1, xlabel="p", ylabel=r"L(p)/L(\hat p)", xticks=[0, 0.3, 0.5, 1],
-           yticks=[0.5, 1], over=0.03, zero="0")
+           yticks=[0.5, 1], over=0.03, zero="0", halo=True)
     styles = [("series3", "dotted"), ("series2", "dashed"), ("series1", "solid")]
     for (col, dash), n in zip(styles, NS):
         a.function(rel(n), 0.001, 0.999, n=400, color=col, width=style.CURVE, dash=dash)
-    a.label((0.58, rel(10)(0.58)), "n = 10", pos="right", color="series3", size="scriptsize")
-    a.label((0.43, rel(40)(0.43)), "n = 40", pos="right", color="series2", size="scriptsize")
+    a.label((0.58, rel(10)(0.58)), "n = 10", pos="right", color="series3", size="scriptsize", halo=True)
+    a.label((0.43, rel(40)(0.43)), "n = 40", pos="right", color="series2", size="scriptsize", halo=True)
     a.segment((0.33, 0.8), (0.6, 0.9), color="muted", width=style.CONSTR)
-    a.label((0.6, 0.9), "n = 160", pos="right", color="series1", size="scriptsize")
+    a.label((0.6, 0.9), "n = 160", pos="right", color="series1", size="scriptsize", halo=True)

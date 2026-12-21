@@ -1,7 +1,7 @@
 ---
 title: Cách sắp xếp và quy ước đặt tên của Mathlib
 source: content/F4-formal-mathematics/05-mathlib-layout/index.md
-source_hash: "932dc13c"
+source_hash: "b19ded02"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Các chứng minh của Chương 1 tới Chương 4 dùng những bổ đề nh�
 Các thư mục cấp trên cùng của Mathlib tại phiên bản cố định của cuốn sách này, với diện tích tỉ lệ với số tệp. Đại số và lý thuyết phạm trù là lớn nhất. Thư mục đại số tuyến tính, nơi chứa phần lớn A1, được tô màu. 15 thư mục nhỏ nhất, từ `FieldTheory` trở xuống, chung một hình chữ nhật. Một tên dài được ngắt thành hai dòng.
 :::
 
-Mục 5.1 nói Mathlib là gì, nó lớn đến đâu, nó đã phát triển ra sao, và một thay đổi đi vào nó như thế nào. Mục 5.2 là một chuyến tham quan các thư mục, với một bản đồ từ các chương của A1 tới các thư mục chứa nội dung của chúng. Mục 5.3 đọc các import của một tệp và đồ thị import của thư viện, với một chương trình Go tính độ sâu của mỗi tệp. Mục 5.4 giải thích không gian tên và ký hiệu dấu chấm, những thứ làm cho các tên dài trở nên ngắn. Mục 5.5 đưa ra các quy ước đặt tên, và Mục 5.6 đưa ra các quy tắc phong cách giữ cho thư viện đồng nhất.
+Mục 5.1 nói Mathlib là gì và một thay đổi đi vào nó như thế nào, và Mục 5.2 là một chuyến tham quan các thư mục của nó. Mục 5.3 đọc đồ thị import, với một chương trình Go tính độ sâu của mỗi tệp. Mục 5.4 giải thích không gian tên và ký hiệu dấu chấm, Mục 5.5 đưa ra các quy ước đặt tên, và Mục 5.6 đưa ra các quy tắc phong cách.
 
 ## Mục tiêu
 

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/P3-probability-theory/12-markov-processes/notes.md
-source_hash: "36476308"
+source_hash: "43d8196b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Andrei Markov đưa ra các xích năm 1906, để chỉ ra rằng luật số l
 
 ## Đi tiếp từ đây
 
-Chương 13 dựng chuyển động Brown, một quá trình Markov thời gian liên tục có quỹ đạo liên tục, và chứng minh tính Markov mạnh của nó. P4 nghiên cứu các xích thời gian liên tục trên các tập vô hạn, sự bùng nổ, các quá trình đổi mới, các mạng hàng đợi và các quá trình khuếch tán. N16 chứng minh định lý ergodic, định lý cho các trung bình theo thời gian của một xích dừng.
+Chương 13 dựng chuyển động Brown, một quá trình Markov thời gian liên tục có quỹ đạo liên tục, và chứng minh tính Markov của nó tại các thời điểm cố định. P4 chứng minh tính Markov mạnh của nó. P4 cũng nghiên cứu các xích thời gian liên tục trên các tập vô hạn, sự bùng nổ, các quá trình đổi mới và các mạng hàng đợi, còn P6 nghiên cứu các quá trình khuếch tán. N16 chứng minh định lý ergodic, định lý cho các trung bình theo thời gian của một xích dừng.
 
 ## Sách khác
 

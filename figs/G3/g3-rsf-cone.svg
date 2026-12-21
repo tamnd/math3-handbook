@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.25pt" height="161.81pt" viewBox="0 0 326.25 161.81">
 <!-- figure g3-rsf-cone from figs/G3/g3-rsf-cone.py, function conefig; fig:rsf-cone -->
-<metadata id="m3-figure">{"name": "g3-rsf-cone", "source": "figs/G3/g3-rsf-cone.py", "function": "conefig", "labels": ["fig:rsf-cone"], "sha256": "4c4755f5f557533501897172b62545957931417c7e2937ca5e23504cb0877279", "alt": "Two panels. Left: a double cone, two shaded funnels meeting at a point, with a vertical line just beside the vertex that meets the upper and the lower funnel in two marked points. Right: two crossing lines z = x and z = -x, a dashed vertical line meeting them in two marked points, and a dashed horizontal line meeting them in two marked points."}</metadata>
+<metadata id="m3-figure">{"name": "g3-rsf-cone", "source": "figs/G3/g3-rsf-cone.py", "function": "conefig", "labels": ["fig:rsf-cone"], "sha256": "919f4d93e422000e826dccc913d55fc729b8e35b515fe47f76e587ec402b43fe", "alt": "Two panels. Left: a double cone, two shaded funnels meeting at a point, with a vertical line just beside the vertex that meets the upper and the lower funnel in two marked points. Right: two crossing lines z = x and z = -x, a dashed vertical line meeting them in two marked points, and a dashed horizontal line meeting them in two marked points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

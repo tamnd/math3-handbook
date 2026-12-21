@@ -19,7 +19,7 @@ A field can turn the paddle wheel without flowing in circles. The shear flow $\m
 
 ## Flux
 
-To measure the fluid that crosses a curve, we need the normal vector of the curve. For a curve that runs counterclockwise around a region, the unit normal that points out of the region is $\mathbf{T}$ turned by a quarter turn clockwise:
+For a curve that runs counterclockwise around a region, the unit normal that points out of the region is $\mathbf{T}$ turned by a quarter turn clockwise:
 $$ \mathbf{n} = (T_2, -T_1) . $$
 Indeed, $\mathbf{T}$ turned counterclockwise points into the region by @def:positively-oriented-boundary, so $\mathbf{n}$ is the opposite of that vector.
 
@@ -62,8 +62,6 @@ For the radial field $\mathbf{F} = (x, y)$ we get $\operatorname{div} \mathbf{F}
 
 For the rotation field $\mathbf{G} = (-y, x)$ the roles change: $\operatorname{div} \mathbf{G} = 0$ and $\operatorname{curl} \mathbf{G} = 2$. On the circle the field is $r\mathbf{T}$, so the flux is 0 and the circulation is $2\pi r^2$.
 :::
-
-In Chapter 15 both forms of Green's theorem become theorems in space. The circulation form becomes the theorem of Stokes, for a surface and its boundary curve, and the flux form becomes the theorem of Gauss, for a solid and its boundary surface.
 
 ::: check chk:green-flux
 1. Compute $\operatorname{div} \mathbf{F}$ and $\operatorname{curl} \mathbf{F}$ for $\mathbf{F} = (x^2 - y, \ xy)$.

@@ -4,11 +4,11 @@ title: The exterior derivative
 
 On an open set of $\mathbb{R}^n$, N2 defined the exterior derivative by its formula in coordinates (@def:exterior-derivative):
 $$ d\Big( \sum_I \omega_I \, dx^I \Big) = \sum_I d\omega_I \wedge dx^I = \sum_I \sum_{j=1}^n \frac{\partial \omega_I}{\partial x^j} \, dx^j \wedge dx^I . $$ {#eq:dfm-d-coordinates}
-On $\mathbb{R}^3$ it gives the gradient, the curl and the divergence. On a manifold we would like to use the same formula in a chart. Two charts must then give the same result. This section shows that they do, by a description of $d$ that names no chart.
+On $\mathbb{R}^3$ it gives the gradient, the curl and the divergence. On a manifold we would like to use the same formula in a chart, and this section shows that two charts give the same result, by a description of $d$ that names no chart.
 
 ## Three examples in $\mathbb{R}^3$
 
-The formula needs nothing more than partial derivatives. Take $f = x^2 y + z$. Then
+Take $f = x^2 y + z$. Then
 $$ df = 2xy \, dx + x^2 \, dy + dz , \qquad d(df) = (2x - 2x) \, dx \wedge dy = 0 , $$
 since the terms with $dx \wedge dz$ and $dy \wedge dz$ have the coefficient $0$. For the work form $-y \, dx + x \, dy$ of the rotation field, $d(-y \, dx + x \, dy) = -dy \wedge dx + dx \wedge dy = 2 \, dx \wedge dy$. For the form $\Phi = x \, dy \wedge dz + y \, dz \wedge dx + z \, dx \wedge dy$ of @eq:dfm-area-form-r3,
 $$ d\Phi = dx \wedge dy \wedge dz + dy \wedge dz \wedge dx + dz \wedge dx \wedge dy = 3 \, dx \wedge dy \wedge dz . $$ {#eq:dfm-d-phi}
@@ -54,7 +54,7 @@ For every $k$-form $\omega$ on $M$, $d(d\omega) = 0$.
 Work in a chart, where $d\omega = \sum_I d\omega_I \wedge dx^I$. By property 2, $d(d\omega) = \sum_I \big( d(d\omega_I) \wedge dx^I - d\omega_I \wedge d(dx^I) \big)$. The first term is $0$ by property 3. For the second, $d(dx^I) = 0$ by property 2 and $d(dx^i) = 0$.
 :::
 
-On $\mathbb{R}^n$ property 3 is the symmetry $\partial_i \partial_j f = \partial_j \partial_i f$ of the second derivatives, as in the proof of @thm:d-squared-zero. The three examples above end in $0$ after two steps of $d$, as they must.
+On $\mathbb{R}^n$ property 3 is the symmetry $\partial_i \partial_j f = \partial_j \partial_i f$ of the second derivatives, as in the proof of @thm:d-squared-zero.
 
 ## d commutes with pullback
 
@@ -88,7 +88,7 @@ So $d \circ d = 0$ says that $\operatorname{curl} \nabla f = 0$ and $\operatorna
 The three formulas are @eq:df-grad-curl-div of N2, from @eq:dfm-d-coordinates. Then $\Phi_{\operatorname{curl} \nabla f} = d\omega_{\nabla f} = d(df) = 0$, and $(\operatorname{div} \operatorname{curl} \mathbf{F}) \, \mathrm{vol} = d\Phi_{\operatorname{curl} \mathbf{F}} = d(d\omega_{\mathbf{F}}) = 0$, by @thm:dfm-dd-zero.
 :::
 
-The table of @fig:dfm-table is this proposition. N2 drew the same chain in @fig:df-forms-table. The forms make one statement, $d \circ d = 0$, out of the two identities of vector calculus, and they make sense on every manifold. The vector fields need $\mathbb{R}^3$, with its metric and its orientation.
+The table of @fig:dfm-table is this proposition. N2 drew the same chain in @fig:df-forms-table. The forms make sense on every manifold, while the vector fields need $\mathbb{R}^3$, with its metric and its orientation.
 
 ## A formula without coordinates
 
@@ -107,7 +107,7 @@ The bracket @eq:vff-bracket cancels the two terms with second derivatives of $g$
 
 The last two terms on the right are not $C^\infty(M)$-linear in $X$, but their sum is, so the whole right side is. For $\omega = d\theta$ on $T^2$ and the constant fields $X = \partial_\theta$ and $Y = \partial_\varphi$, all three terms are $0$. For a $k$-form the same idea gives
 $$ d\omega(X_0, \dots, X_k) = \sum_{i} (-1)^i X_i\big( \omega(\dots, \widehat{X_i}, \dots) \big) + \sum_{i < j} (-1)^{i+j} \omega([X_i, X_j], \dots, \widehat{X_i}, \dots, \widehat{X_j}, \dots) , $$ {#eq:dfm-invariant-general}
-with the same proof on the forms $f \, dg^1 \wedge \dots \wedge dg^k$. Some books use this formula as the definition of $d$.
+with the same proof on the forms $f \, dg^1 \wedge \dots \wedge dg^k$.
 
 ## The exterior derivative by computer
 

@@ -2,7 +2,7 @@
 title: Symplectic forms
 ---
 
-A pendulum of length $1$ under gravity $1$ has the angle $q$ from the bottom and the momentum $p = q'$. Its energy is $H = \frac12 p^2 - \cos q$, and its motion is $q' = p$, $p' = -\sin q$. The angle lives on $S^1$, so the states form the cylinder $S^1 \times \mathbb{R}$. @fig:dfm-pendulum draws the motion. Each orbit stays on a level curve of $H$, and the flow keeps the area of each region of states. Both facts come from one $2$-form on the cylinder, and this section shows how.
+A pendulum of length $1$ under gravity $1$ has the angle $q$ from the bottom and the momentum $p = q'$. Its energy is $H = \frac12 p^2 - \cos q$, and its motion is $q' = p$, $p' = -\sin q$. The angle lives on $S^1$, so the states form the cylinder $S^1 \times \mathbb{R}$. @fig:dfm-pendulum draws the motion. Each orbit stays on a level curve of $H$, and the flow keeps the area of each region of states. Both facts come from one $2$-form on the cylinder.
 
 ::: figure fig:dfm-pendulum {fig=g4-dfm-pendulum width=1.0}
 The pendulum $H(q, p) = \frac12 p^2 - \cos q$. (a) The phase plane, cut open along $q = \pi$. The Hamiltonian field $X_H = p \, \partial_q - \sin q \, \partial_p$ is tangent to the level curves of $H$. The closed orbits at $H = -0.5$, $0$ and $0.5$ are swings, of the form $q = 2 \arcsin(k \sin s)$, $p = 2k \cos s$ with $H = 2k^2 - 1$. The separatrix $p = \pm 2 \cos(q/2)$ at $H = 1$ divides them from the orbits at $H = 1.6$ and $2.6$, which go round, above and below. The arrows follow the curves in the sense of the flow. (b) The same curves on the cylinder $S^1 \times \mathbb{R}$, with $q$ the angle around the axis and $p$ the height. The orbits that go round, the separatrix and the swing at $H = 0.5$ pass behind the cylinder, and their parts on the back are dotted.
@@ -19,7 +19,7 @@ $$ \lambda_\xi(v) = \xi\big( d\pi_\xi(v) \big) , \qquad \xi \in T^*M , \quad v \
 
 The definition reads a vector $v$ at the point $\xi$ of $T^*M$, projects it to $M$, and feeds the result to $\xi$ itself. A chart $(q^1, \dots, q^n)$ of $M$ gives the chart $(q^1, \dots, q^n, p_1, \dots, p_n)$ of $T^*M$, with $\xi = \sum_i p_i \, dq^i$. The projection $\pi$ forgets $p$, so $d\pi(\partial_{q^i}) = \partial_{q^i}$ and $d\pi(\partial_{p_i}) = 0$. Then $\lambda(\partial_{q^i}) = p_i$ and $\lambda(\partial_{p_i}) = 0$, that is,
 $$ \lambda = \sum_{i=1}^n p_i \, dq^i . $$ {#eq:dfm-tautological}
-On the cylinder, $\lambda = p \, dq$. The formula looks like a choice of coordinates, but the definition shows that it is the same in all canonical charts. Its name reflects this: the point $\xi$ is itself the value of $\lambda$, read on $M$.
+On the cylinder, $\lambda = p \, dq$. The formula looks like a choice of coordinates, but the definition shows that it is the same in all canonical charts.
 
 ## Symplectic forms
 
@@ -38,7 +38,7 @@ $$ \omega = \sum_{i=1}^n dq^i \wedge dp_i , \qquad \omega^n = (-1)^{n(n-1)/2} \,
 The form $\omega$ is exact, so it is closed. By @eq:dfm-tautological, $d\lambda = \sum_i dp_i \wedge dq^i$, which gives the first formula. For a vector $v = \sum_i (a^i \partial_{q^i} + b_i \partial_{p_i})$, @eq:dfm-interior-covectors gives $i_v \omega = \sum_i (a^i \, dp_i - b_i \, dq^i)$. This is $0$ only for $v = 0$, so $\omega$ is nondegenerate. For $\omega^n$, the $2$-forms $\tau_i = dq^i \wedge dp_i$ commute, and $\tau_i \wedge \tau_i = 0$. In $(\tau_1 + \dots + \tau_n)^n$ only the products of distinct factors survive, and each of the $n!$ orders gives $\tau_1 \wedge \dots \wedge \tau_n$. Moving each $dp_i$ to the right past $dq^{i+1}, \dots, dq^n$ costs $n - i$ swaps, and the sum of $n - i$ is $n(n-1)/2$.
 :::
 
-The form $\omega^n$ is the Liouville volume form of $T^*M$, and it is not $0$ at any point. For $n = 2$ the theorem gives $\omega^2 = -2 \, dq^1 \wedge dq^2 \wedge dp_1 \wedge dp_2$. The package computes this square with @alg:dfm-exterior-algebra and gets $-2$. A2 proved that each nondegenerate alternating form has a basis in which it looks like the first formula of @eq:dfm-canonical. Darboux's theorem says that the same holds in a chart near each point of a symplectic manifold. It is proved in G16, Symplectic Geometry.
+The form $\omega^n$ is the Liouville volume form of $T^*M$, and it is not $0$ at any point. For $n = 2$ the theorem gives $\omega^2 = -2 \, dq^1 \wedge dq^2 \wedge dp_1 \wedge dp_2$. A2 proved that each nondegenerate alternating form has a basis in which it looks like the first formula of @eq:dfm-canonical. Darboux's theorem says that the same holds in a chart near each point of a symplectic manifold. It is proved in G16, Symplectic Geometry.
 
 ## Hamiltonian vector fields
 
@@ -73,7 +73,7 @@ The theorem has a converse. Let $X$ be a field with $\mathcal{L}_X \omega = 0$. 
 
 ## Hamiltonian systems {#sec:dfm-symplectic-link-n4 link=N4}
 
-N4 wrote a [[hamiltonian-system|Hamiltonian system]] on an open set of $\mathbb{R}^{2m}$ as $\mathbf{x}' = J \nabla H$ (@def:lyap-hamiltonian), with $\mathbf{x} = (\mathbf{u}, \mathbf{v})$ and $\mathbf{u}' = \partial H / \partial \mathbf{v}$, $\mathbf{v}' = -\partial H / \partial \mathbf{u}$. With $\mathbf{u} = q$ and $\mathbf{v} = p$, it is @eq:dfm-hamilton-equations. The matrix $J$ is the matrix of $\omega$ in the basis $\partial_q$, $\partial_p$, up to sign, and the fact of N4 that $H$ is constant along solutions is part 1 of @thm:dfm-hamiltonian-flow. The form version works on any symplectic manifold, such as $S^2$ or $T^*S^1$, where no global coordinates exist. C8, Classical Mechanics, builds mechanics on this picture, and G16, Symplectic Geometry, studies symplectic manifolds for their own sake.
+N4 wrote a [[hamiltonian-system|Hamiltonian system]] on an open set of $\mathbb{R}^{2m}$ as $\mathbf{x}' = J \nabla H$ (@def:lyap-hamiltonian), with $\mathbf{x} = (\mathbf{u}, \mathbf{v})$ and $\mathbf{u}' = \partial H / \partial \mathbf{v}$, $\mathbf{v}' = -\partial H / \partial \mathbf{u}$. With $\mathbf{u} = q$ and $\mathbf{v} = p$, it is @eq:dfm-hamilton-equations. The matrix $J$ is the matrix of $\omega$ in the basis $\partial_q$, $\partial_p$, up to sign, and the fact of N4 that $H$ is constant along solutions is part 1 of @thm:dfm-hamiltonian-flow. The form version works on any symplectic manifold, such as $S^2$ or $T^*S^1$, where no global coordinates exist. C8, Classical Mechanics, builds mechanics on this picture.
 
 ::: check chk:dfm-symplectic
 1. Compute $X_H$ for $H = \frac12 (q^2 + p^2)$ on $\mathbb{R}^2$ with $\omega = dq \wedge dp$, and describe its flow.

@@ -1,12 +1,12 @@
 ---
 title: "Loại trừ các quỹ đạo tuần hoàn"
 source: content/N4-ordinary-differential-equations/11-phase-plane/07-phpl-dulac.md
-source_hash: "46c14191"
+source_hash: "64358a30"
 translator: agent
 reviewed_by: ""
 ---
 
-Chỉ số đã cho một phép thử đầu tiên: một quỹ đạo đóng phải bao quanh các điểm cân bằng có tổng chỉ số bằng $1$. Phép thử không nói gì khi các chỉ số khớp. Hệ Duffing có cản @eq:phpl-duffing có một điểm tiêu chỉ số $1$ tại $(1, 0)$, nên chỉ số cho phép một quỹ đạo đóng quanh nó, và cả một quỹ đạo đóng quanh cả ba điểm cân bằng. Dù vậy, chân dung pha của @fig:phpl-duffing không cho thấy quỹ đạo nào như thế, và ma sát gợi ý lý do: năng lượng bị mất sau mỗi vòng, nên một nghiệm không thể trở lại nơi nó xuất phát. Mục này biến ý tưởng đó thành hai phép thử. Phép thứ nhất dùng một hàm giảm dọc theo các nghiệm. Phép thứ hai dùng định lý Green: dọc theo một quỹ đạo đóng, trường tiếp xúc với quỹ đạo, nên thông lượng của nó qua quỹ đạo bằng $0$, và độ phân kỳ bên trong phải nhận cả hai dấu.
+Phép thử bằng chỉ số không nói gì khi tổng chỉ số của các điểm cân bằng bên trong bằng $1$. Hệ Duffing có cản @eq:phpl-duffing có một điểm tiêu chỉ số $1$ tại $(1, 0)$, nên chỉ số cho phép một quỹ đạo đóng quanh nó, và cả một quỹ đạo đóng quanh cả ba điểm cân bằng. Dù vậy, chân dung pha của @fig:phpl-duffing không cho thấy quỹ đạo nào như thế, và ma sát gợi ý lý do: năng lượng bị mất sau mỗi vòng, nên một nghiệm không thể trở lại nơi nó xuất phát. Mục này biến ý tưởng đó thành hai phép thử, một phép dùng một hàm giảm dọc theo các nghiệm và một phép dùng định lý Green.
 
 ## Hệ gradient
 
@@ -25,7 +25,7 @@ Nếu $\mathbf{x}'(t_0) = \mathbf{0}$ với một $t_0$ nào đó, thì $\mathbf
 ::: lean prop:phpl-gradient-no-cycle
 :::
 
-Chứng minh không dùng mặt phẳng, và kết quả đúng trong $\mathbb{R}^n$. Để nhận ra một hệ gradient, hãy nhớ lại từ N2 rằng trên một tập mở hình sao, một trường thuộc lớp $C^1$ là một gradient khi và chỉ khi rot vô hướng của nó bằng $0$ (@prop:li-conservative-closed, @thm:poincare-lemma). Vậy khi $W$ là hình sao, hệ @eq:phpl-system là một hệ gradient khi và chỉ khi $\partial f / \partial y = \partial g / \partial x$ trên $W$.
+Để nhận ra một hệ gradient, hãy nhớ lại từ N2 rằng trên một tập mở hình sao, một trường thuộc lớp $C^1$ là một gradient khi và chỉ khi rot vô hướng của nó bằng $0$ (@prop:li-conservative-closed, @thm:poincare-lemma). Vậy khi $W$ là hình sao, hệ @eq:phpl-system là một hệ gradient khi và chỉ khi $\partial f / \partial y = \partial g / \partial x$ trên $W$.
 
 ::: example ex:phpl-gradient (Một hệ gradient và một hệ bảo toàn)
 Hệ $x' = -2x - 2xy$, $y' = -x^2 - 2y$ trên $\mathbb{R}^2$ có $\partial f / \partial y = -2x = \partial g / \partial x$. Thật vậy, nó là $-\nabla V$ với $V(x, y) = x^2 y + x^2 + y^2$, và theo @prop:phpl-gradient-no-cycle nó không có quỹ đạo đóng nào. Các điểm cân bằng của nó là điểm cực tiểu $(0, 0)$ của $V$, một điểm nút ổn định, và các điểm yên ngựa $(\pm \sqrt2, -1)$. Con lắc $x' = y$, $y' = -\sin x$ không phải là một hệ gradient: ở đây $\partial f / \partial y = 1$ và $\partial g / \partial x = -\cos x$. Trường của nó tiếp xúc với các đường mức của năng lượng, trong khi một trường gradient sẽ cắt chúng theo một góc vuông, và nó có nhiều quỹ đạo đóng.
@@ -35,7 +35,7 @@ Hệ $x' = -2x - 2xy$, $y' = -x^2 - 2y$ trên $\mathbb{R}^2$ có $\partial f / \
 
 Cho $\Gamma$ là một quỹ đạo đóng và cho $R$ là $\Gamma$ cùng với phần trong của nó. Tại mỗi điểm của $\Gamma$, trường $\mathbf{f}$ là vận tốc của một nghiệm, nên nó tiếp xúc với $\Gamma$ và thành phần của nó theo pháp tuyến ngoài $\mathbf{n}$ bằng $0$. Theo định lý Green ở dạng thông lượng (@prop:green-flux-form)
 $$ \iint_R \operatorname{div} \mathbf{f} \, dA = \int_\Gamma \mathbf{f} \cdot \mathbf{n} \, ds = 0 . $$ {#eq:phpl-flux-zero}
-Vậy $\operatorname{div} \mathbf{f} = \partial f / \partial x + \partial g / \partial y$ không thể dương trên toàn bộ $R$, cũng không thể âm trên toàn bộ miền đó. Bendixson phát biểu phép thử này năm 1901. Dulac nhận thấy rằng các quỹ đạo không thay đổi khi trường được nhân với một hàm dương, còn độ phân kỳ thì thay đổi. Sự tự do đó làm phép thử mạnh hơn nhiều.
+Vậy $\operatorname{div} \mathbf{f} = \partial f / \partial x + \partial g / \partial y$ không thể dương trên toàn bộ $R$, cũng không thể âm trên toàn bộ miền đó. Dulac nhận thấy rằng các quỹ đạo không thay đổi khi trường được nhân với một hàm dương, còn độ phân kỳ thì thay đổi.
 
 ::: definition def:phpl-dulac (Hàm Dulac)
 Cho $D \subseteq W$ mở. Một hàm $B \colon D \to \mathbb{R}$ thuộc lớp $C^1$ là một **hàm Dulac** của $\mathbf{f}$ trên $D$ nếu
@@ -72,7 +72,7 @@ $$ \operatorname{div} (B \mathbf{f}) = -\frac{e}{y} + 0 < 0 \quad \text{trên } 
 Góc phần tư là tập lồi, nên theo @thm:phpl-dulac không có quỹ đạo đóng nào nằm trong $Q$. Đây là khẳng định của @pit:phpl-lv-fragile.
 :::
 
-Cùng hàm $B = 1 / (x y)$ đó không cho thông tin gì với chính hệ Lotka-Volterra @eq:phpl-lotka-volterra, tức là trường hợp $e = 0$: khi đó $\operatorname{div}(B \mathbf{f}) = 0$ trên toàn bộ $Q$, và hệ có một quỹ đạo đóng đi qua mọi điểm của $Q$ trừ $\mathbf{p}$. Độ phân kỳ triệt tiêu không phải là ngẫu nhiên. Khi $\operatorname{div}(B \mathbf{f}) = 0$ trên một tập hình sao, trường $(-B g, B f)$ có rot vô hướng bằng $0$, nên nó là gradient của một hàm $H$ theo @thm:poincare-lemma, và $H$ là một tích phân đầu: $\frac{d}{dt} H(\mathbf{x}) = -B g f + B f g = 0$. Với $B = 1/(xy)$, hàm $H$ này, sai khác dấu, chính là hàm @eq:phpl-lv-integral.
+Cùng hàm $B = 1 / (x y)$ đó không cho thông tin gì với chính hệ Lotka-Volterra @eq:phpl-lotka-volterra, tức là trường hợp $e = 0$: khi đó $\operatorname{div}(B \mathbf{f}) = 0$ trên toàn bộ $Q$, và hệ có một quỹ đạo đóng đi qua mọi điểm của $Q$ trừ $\mathbf{p}$. Khi $\operatorname{div}(B \mathbf{f}) = 0$ trên một tập hình sao, trường $(-B g, B f)$ có rot vô hướng bằng $0$, nên nó là gradient của một hàm $H$ theo @thm:poincare-lemma, và $H$ là một tích phân đầu: $\frac{d}{dt} H(\mathbf{x}) = -B g f + B f g = 0$. Với $B = 1/(xy)$, hàm $H$ này, sai khác dấu, chính là hàm @eq:phpl-lv-integral.
 
 Với các loài cạnh tranh @eq:phpl-competition, cùng hàm $B = 1/(xy)$ cho $\operatorname{div}(B \mathbf{f}) = -1/y - 1/x < 0$ trên $Q$, và một lần nữa không có quỹ đạo đóng nào nằm trong $Q$. @ex:phpl-competition-no-cycle đã tìm ra điều này bằng chỉ số. Phép thử Dulac không cần biết các điểm cân bằng, và nó dùng được cho $x' = x(a_1 - b_1 x - c_1 y)$, $y' = y(a_2 - b_2 x - c_2 y)$ với mọi $b_1, c_2 > 0$, kể cả khi điểm cân bằng trong $Q$ là một điểm nút chỉ số $1$.
 
@@ -80,7 +80,7 @@ Không có quy tắc nào tìm ra một hàm Dulac trong trường hợp tổng 
 
 ## Nơi phép thử dừng lại
 
-Phép thử của @thm:phpl-dulac chỉ đúng trên miền $D$, và nhiều hệ có độ phân kỳ đổi dấu. Khi đó phép thử vẫn cho biết nơi một quỹ đạo đóng không thể nằm, và điều đó thường có ích. @fig:phpl-dulac cho thấy hai trường hợp.
+Khi độ phân kỳ đổi dấu, phép thử của @thm:phpl-dulac vẫn cho biết nơi một quỹ đạo đóng không thể nằm. @fig:phpl-dulac cho thấy hai trường hợp.
 
 ::: example ex:phpl-van-der-pol-strip (Dải của van der Pol)
 Phương trình van der Pol $x'' - \mu (1 - x^2) x' + x = 0$ với $\mu > 0$ là hệ
@@ -98,7 +98,7 @@ $$ x' = x (1 - x^2 - y^2) - y , \qquad y' = y (1 - x^2 - y^2) + x $$ {#eq:phpl-r
 là $r' = r(1 - r^2)$, $\theta' = 1$, nên đường tròn đơn vị là một quỹ đạo đóng, chạy ngược chiều kim đồng hồ. Độ phân kỳ là $2 (1 - r^2) - 2 x^2 - 2 y^2 = 2 - 4 r^2$, âm trên hình vành khăn $D = \{ r > 1/\sqrt2 \}$, và đường tròn đơn vị nằm trong $D$. Chứng minh đổ vỡ vì phần trong của đường tròn chứa hình tròn $r \le 1/\sqrt2$, vốn không thuộc $D$, và ở đó độ phân kỳ dương. Trên một hình vành khăn, điều mà định lý Green thực sự cho là có nhiều nhất một quỹ đạo đóng bao quanh lỗ (@exr:phpl-dulac-annulus).
 :::
 
-Vậy ta có ba cách loại trừ các quỹ đạo đóng: chỉ số của các điểm cân bằng bên trong, một hàm giảm dọc theo các nghiệm, và phép thử Dulac. Không cách nào trong số đó chứng minh rằng một quỹ đạo đóng tồn tại. Đó là chủ đề của Chương 12, và hệ @eq:phpl-ring, với đường tròn hút mọi quỹ đạo trừ điểm cân bằng, là ví dụ đầu tiên ở đó.
+Không phép thử nào trong ba phép thử của chương này chứng minh rằng một quỹ đạo đóng tồn tại. Đó là chủ đề của Chương 12, và hệ @eq:phpl-ring, với đường tròn hút mọi quỹ đạo trừ điểm cân bằng, là ví dụ đầu tiên ở đó.
 
 ::: check chk:phpl-dulac
 1. Hệ $x' = y + x^3$, $y' = -x + y^3$ có quỹ đạo đóng không?

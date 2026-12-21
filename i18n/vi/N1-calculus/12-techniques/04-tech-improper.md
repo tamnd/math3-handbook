@@ -1,12 +1,12 @@
 ---
 title: Tích phân suy rộng
 source: content/N1-calculus/12-techniques/04-tech-improper.md
-source_hash: "0befd6ad"
+source_hash: "191eeca2"
 translator: agent
 reviewed_by: ""
 ---
 
-Tích phân Riemann của Chương 10 cần một hàm bị chặn trên một khoảng đóng và bị chặn. Hai câu hỏi tự nhiên phá vỡ cả hai điều kiện này. Diện tích nằm dưới $1/x^2$ từ 1 tới vô cùng là bao nhiêu? Diện tích nằm dưới $1/\sqrt x$ từ 0 tới 1, nơi hàm số không bị chặn, là bao nhiêu? Trong cả hai trường hợp, ta lấy tích phân trên một khoảng nhỏ hơn, nơi tích phân tồn tại, rồi cho khoảng đó lớn dần.
+Tích phân Riemann của Chương 10 cần một hàm bị chặn trên một khoảng đóng và bị chặn. Với diện tích nằm dưới $1/x^2$ từ 1 tới vô cùng, hay nằm dưới hàm không bị chặn $1/\sqrt x$ từ 0 tới 1, ta lấy tích phân trên một khoảng nhỏ hơn, nơi tích phân tồn tại, rồi cho khoảng đó lớn dần.
 
 ## Hai loại tích phân suy rộng
 
@@ -31,7 +31,7 @@ khi giới hạn này tồn tại trong $\mathbb{R}$.
 Các tích phân $\int_{-\infty}^b f$ và $\int_a^b f$ với một hàm trên $[a, b)$ được định nghĩa tương tự, với $a \to -\infty$ và với $c \to b^-$.
 :::
 
-Các giới hạn này là giới hạn của các hàm theo $b$ và theo $c$, như trong @def:limit-at-infinity và @def:one-sided-limit. Nếu $f$ khả tích trên $[a, b]$ theo nghĩa của Chương 10 thì @eq:tech-improper-singular cho cùng một số với tích phân Riemann. Thật vậy, $\lvert \int_a^b f - \int_c^b f \rvert = \lvert \int_a^c f \rvert \le B (c - a)$ với $B$ là một cận của $\lvert f \rvert$. Vậy ký hiệu $\int_a^b f$ không gây mâu thuẫn.
+Các giới hạn này là giới hạn của các hàm theo $b$ và theo $c$, như trong @def:limit-at-infinity và @def:one-sided-limit. Nếu $f$ khả tích trên $[a, b]$ theo nghĩa của Chương 10 thì @eq:tech-improper-singular cho cùng một số với tích phân Riemann. Thật vậy, $\lvert \int_a^b f - \int_c^b f \rvert = \lvert \int_a^c f \rvert \le B (c - a)$ với $B$ là một cận của $\lvert f \rvert$.
 
 ::: definition def:improper-converges (Sự hội tụ của tích phân suy rộng)
 Một tích phân suy rộng *hội tụ* khi giới hạn trong @def:improper-integral tồn tại trong $\mathbb{R}$, và *phân kỳ* trong trường hợp ngược lại. Nếu tích phân của $\lvert f \rvert$ hội tụ thì tích phân của $f$ hội tụ *tuyệt đối*. Nếu $f$ suy rộng tại cả hai đầu của một khoảng $(a, b)$, trong đó $a$ có thể là $-\infty$ và $b$ có thể là $\infty$, hãy chọn một điểm $m \in (a, b)$. Khi đó $\int_a^b f$ hội tụ khi cả $\int_a^m f$ và $\int_m^b f$ đều hội tụ, và giá trị của nó là tổng của chúng.
@@ -59,7 +59,7 @@ Tích phân của @pit:ftc-unbounded bây giờ là một tích phân suy rộng
 
 ## So sánh
 
-Hầu hết các tích phân suy rộng không có nguyên hàm dưới dạng biểu thức đóng. Khi đó ta xét sự hội tụ bằng cách so sánh với một tích phân đã biết. Với một hàm không âm, sự hội tụ chỉ phụ thuộc vào một cận, như với chuỗi có số hạng không âm (@prop:ser-nonneg-bounded).
+Hầu hết các tích phân suy rộng không có nguyên hàm dưới dạng biểu thức đóng. Khi đó ta xét sự hội tụ bằng cách so sánh với một tích phân đã biết.
 
 ::: proposition prop:improper-comparison (Tiêu chuẩn so sánh cho tích phân suy rộng)
 Cho $f$ và $g$ là các hàm trên $[a, \infty)$, khả tích trên $[a, b]$ với mọi $b > a$, với $0 \le f(x) \le g(x)$ với mọi $x \ge a$.

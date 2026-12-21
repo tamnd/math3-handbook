@@ -2,7 +2,7 @@
 title: Projective spaces and Grassmannians
 ---
 
-The projective plane of @sec:smf-four-examples does not sit in a Euclidean space in an obvious way. A point of it is a line. This section gives it, and the spaces of $k$-dimensional subspaces, smooth structures from their own coordinates.
+A point of the projective plane of @sec:smf-four-examples is a line. This section gives it, and the spaces of $k$-dimensional subspaces, smooth structures from their own coordinates.
 
 ## The real projective space
 

@@ -4507,3 +4507,108 @@
     vi: [số Ramsey của các đồ thị]
   home: D4/06-dependent-random-choice/04-drch-ramsey
   prerequisites: [ramsey-number, edge-coloring, monochromatic, subgraph]
+# D4 Probabilistic Method, Chapter 7
+- id: exposure-martingale
+  term:
+    en: exposure martingale
+    vi: martingale phơi bày
+  forms:
+    en: [exposure martingales, edge exposure martingale, vertex exposure martingale]
+    vi: [các martingale phơi bày, martingale phơi bày cạnh, martingale phơi bày đỉnh]
+  home: D4/07-exposure-martingales/02-expo-exposure
+  prerequisites: [martingale, filtration, conditional-expectation, binomial-random-graph]
+- id: edge-lipschitz-function
+  term:
+    en: edge Lipschitz function
+    vi: hàm Lipschitz theo cạnh
+  forms:
+    en: [edge Lipschitz functions, vertex Lipschitz function, vertex Lipschitz functions]
+    vi: [các hàm Lipschitz theo cạnh, hàm Lipschitz theo đỉnh]
+  home: D4/07-exposure-martingales/02-expo-exposure
+  prerequisites: [lipschitz-map, binomial-random-graph]
+- id: convex-distance
+  term:
+    en: convex distance
+    vi: khoảng cách lồi
+  forms:
+    en: [Talagrand's convex distance]
+    vi: [khoảng cách lồi Talagrand]
+  home: D4/07-exposure-martingales/05-expo-talagrand
+  prerequisites: [hamming-distance, product-measure]
+- id: talagrand-inequality
+  term:
+    en: Talagrand's inequality
+    vi: bất đẳng thức Talagrand
+  forms:
+    en: [the inequality of Talagrand]
+    vi: [bất đẳng thức của Talagrand]
+  home: D4/07-exposure-martingales/05-expo-talagrand
+  prerequisites: [convex-distance, product-measure, holder-inequality]
+- id: certifiable-function
+  term:
+    en: certifiable function
+    vi: hàm có chứng nhận
+  forms:
+    en: [certifiable functions]
+    vi: [các hàm có chứng nhận]
+  home: D4/07-exposure-martingales/05-expo-talagrand
+  prerequisites: [talagrand-inequality, median]
+- id: up-set
+  term:
+    en: up-set
+    vi: tập trên
+  forms:
+    en: [up-sets, increasing family, increasing families, increasing event, increasing events]
+    vi: [họ tăng, biến cố tăng]
+  home: D4/08-correlation-inequalities/01-corr-opening
+  prerequisites: [power-set, partial-order]
+  mathlib: IsUpperSet
+- id: down-set
+  term:
+    en: down-set
+    vi: tập dưới
+  forms:
+    en: [down-sets, decreasing family, decreasing families, decreasing event, decreasing events]
+    vi: [họ giảm, biến cố giảm]
+  home: D4/08-correlation-inequalities/01-corr-opening
+  prerequisites: [power-set, partial-order]
+  mathlib: IsLowerSet
+- id: harris-inequality
+  term:
+    en: Harris's inequality
+    vi: bất đẳng thức Harris
+  forms:
+    en: [Harris-Kleitman inequality]
+    vi: [bất đẳng thức Harris-Kleitman]
+  home: D4/08-correlation-inequalities/02-corr-harris
+  prerequisites: [up-set, product-measure, covariance]
+  mathlib: IsLowerSet.le_card_inter_finset
+- id: log-supermodular-function
+  term:
+    en: log-supermodular function
+    vi: hàm log-siêu môđula
+  forms:
+    en: [log-supermodular functions, log-supermodular measure, log-supermodular measures]
+    vi: [độ đo log-siêu môđula]
+  home: D4/08-correlation-inequalities/03-corr-four-functions
+  prerequisites: [power-set]
+- id: four-functions-theorem
+  term:
+    en: four functions theorem
+    vi: định lý bốn hàm
+  forms:
+    en: [Ahlswede-Daykin inequality]
+    vi: [bất đẳng thức Ahlswede-Daykin]
+  home: D4/08-correlation-inequalities/03-corr-four-functions
+  prerequisites: [power-set, union, intersection]
+  mathlib: four_functions_theorem
+- id: fkg-inequality
+  term:
+    en: FKG inequality
+    vi: bất đẳng thức FKG
+  forms:
+    en: [Fortuin-Kasteleyn-Ginibre inequality]
+    vi: [bất đẳng thức Fortuin-Kasteleyn-Ginibre]
+  home: D4/08-correlation-inequalities/04-corr-fkg
+  prerequisites: [log-supermodular-function, four-functions-theorem, up-set, expectation]
+  mathlib: fkg

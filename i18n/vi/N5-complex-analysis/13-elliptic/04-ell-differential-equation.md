@@ -1,12 +1,12 @@
 ---
 title: Phương trình vi phân
 source: content/N5-complex-analysis/13-elliptic/04-ell-differential-equation.md
-source_hash: "0a17e88a"
+source_hash: "6894b7f0"
 translator: agent
 reviewed_by: ""
 ---
 
-Các hàm $\wp$ và $\wp'$ không độc lập với nhau. Bình phương của $\wp'$ là một đa thức bậc ba theo $\wp$, và mọi hàm eliptic là một biểu thức hữu tỉ theo hai hàm này. Mục này chứng minh cả hai sự kiện. Chúng biến giải tích của các hàm eliptic thành đại số của một phương trình bậc ba duy nhất.
+Các hàm $\wp$ và $\wp'$ không độc lập với nhau. Bình phương của $\wp'$ là một đa thức bậc ba theo $\wp$, và mọi hàm eliptic là một biểu thức hữu tỉ theo hai hàm này. Chúng biến giải tích của các hàm eliptic thành đại số của một phương trình bậc ba duy nhất.
 
 ## Phương trình
 
@@ -69,7 +69,7 @@ Giờ ta gom các thừa số. Lấy một điểm $a$ từ mỗi cặp $\{ a, -
 Vậy $f/g$ là hàm eliptic, và các không điểm và cực điểm của nó chỉ có thể là các điểm dàn. Nếu nó không là hằng, nó sẽ có một cực điểm tại $0$ và, theo @thm:ell-zeros-poles, cũng có một không điểm trong hình bình hành cơ bản. Không điểm đó cũng phải nằm tại $0$, điều này không thể. Vậy $f/g$ là một hằng số $c$, và $f = c \, g$ là một hàm hữu tỉ của $\wp$.
 :::
 
-Chứng minh này có tính kiến thiết. Dữ liệu duy nhất nó cần là các không điểm và các cực điểm của $f$. Chẳng hạn, $\wp(2z)$ chẵn và là hàm eliptic, nên nó là một hàm hữu tỉ của $\wp(z)$; @exr:ell-duplication tìm ra hàm đó. Hàm lẻ $\wp'(z)^{-1}$ bằng $\wp' \cdot \frac{1}{\wp'^2} = \wp' \cdot \frac{1}{4\wp^3 - g_2\wp - g_3}$, một dạng @eq:ell-rational-in-wp với $R_1 = 0$.
+Chứng minh này có tính kiến thiết: nó chỉ cần các không điểm và các cực điểm của $f$. Chẳng hạn, $\wp(2z)$ chẵn và là hàm eliptic, nên nó là một hàm hữu tỉ của $\wp(z)$; @exr:ell-duplication tìm ra hàm đó. Hàm lẻ $\wp'(z)^{-1}$ bằng $\wp' \cdot \frac{1}{\wp'^2} = \wp' \cdot \frac{1}{4\wp^3 - g_2\wp - g_3}$, một dạng @eq:ell-rational-in-wp với $R_1 = 0$.
 
 ::: check chk:ell-differential-equation
 Với dàn vuông $\mathbb{Z} + \mathbb{Z} i$, ta đã tìm được $e_2 = 0$ và $e_3 = -e_1$. (a) Biểu diễn $g_2$ và $g_3$ theo $e_1$. (b) Với $e_1 \approx 6.8752$ từ @fig:ell-wp-real, tính $g_2$. (c) $\wp''$ tại nửa chu kỳ $\frac12$ bằng bao nhiêu?

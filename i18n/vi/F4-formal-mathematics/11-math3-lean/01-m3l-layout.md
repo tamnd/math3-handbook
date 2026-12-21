@@ -1,12 +1,12 @@
 ---
 title: Cách sắp xếp của math3-lean
 source: content/F4-formal-mathematics/11-math3-lean/01-m3l-layout.md
-source_hash: "3b48befd"
+source_hash: "e826cb2a"
 translator: agent
 reviewed_by: ""
 ---
 
-Kho mã `tamnd/math3-lean` là một gói Lake có tên `Math3` [@math3lean2026]. Chương này dùng commit mà ấn bản này của sách ghim: tag v0.2.8, với Lean và Mathlib v4.36.0. Tại commit đó, gói có 1398 khai báo được liên kết với sách.
+Kho mã `tamnd/math3-lean` là một gói Lake có tên `Math3` [@math3lean2026]. Chương này dùng commit mà ấn bản này của sách ghim: tag v0.2.8, với Lean và Mathlib v4.36.0.
 
 ## Các thư viện
 
@@ -44,7 +44,7 @@ Cách sắp xếp tuân theo một vài quy tắc.
 - Thư viện `Exercises` chứa các bài tập của sách trong Lean, mỗi bài có một khung chứa `sorry`. Thư viện `Solutions` chứa một chứng minh cho mỗi bài. Không thư viện nào khác import hai thư viện này.
 - Thư viện `Math3Test` chứa các bài kiểm thử, và ba chương trình (`bookexport`, `checkaxioms` và `checkimports`) làm các bước kiểm tra của Mục 11.3.
 
-Tùy chọn `autoImplicit = false` làm Lean từ chối một biến mà tệp không khai báo. Các đoạn mã Lean của cuốn sách này chạy với cùng tùy chọn đó.
+Tùy chọn `autoImplicit = false` làm Lean từ chối một biến mà tệp không khai báo.
 
 ## Đồ thị của các tập
 
@@ -60,8 +60,6 @@ Một tệp của P1 có thể import các mô-đun của N1 và D1, và của F
 ::: figure fig:m3l-libraries {fig=f4-m3l-libraries width=1.0}
 Các thư viện của math3-lean tại điểm ghim. Một mũi tên đi từ một tập tới mỗi tập mà nó cần trong `volumes.json`. Mỗi tập import Core, và Core chỉ import Lean và Mathlib. Exercises import các tập, và Solutions import Exercises. Khung nét đứt là tập này: mục của nó trong `volumes.json` sẽ cần F1 và A1, nhưng tại điểm ghim nó chưa có thư viện.
 :::
-
-Tập này, F4, chưa có thư viện tại điểm ghim. Các định nghĩa của nó nói về chính Lean, và chúng mang lý do thay cho liên kết (Mục 11.5).
 
 ::: check chk:m3l-layout
 1. Bạn chờ đợi dạng Lean của một định lý của Chương 3 của N1 nằm trong tệp nào và trong không gian tên nào?

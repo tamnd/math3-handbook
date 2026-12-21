@@ -1,0 +1,5 @@
+# The labels of figs/C5/c5-mcp-error.py in Vietnamese.
+"$\\text{fraction observed}$": "$\\text{tỉ lệ quan sát được}$"
+"$\\text{relative error}$": "$\\text{sai số tương đối}$"
+"column means": "trung bình cột"
+"soft-impute": "soft-impute"

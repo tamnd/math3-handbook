@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/C1-numerical-analysis/10-one-step-methods/notes.md
-source_hash: "cffead7a"
+source_hash: "d2c78915"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,4 +20,4 @@ Chương 11 xây dựng các phương pháp đa bước, dùng một số giá t
 
 ## Sách khác
 
-Hairer, Nørsett và Wanner [@hairer1993] là tài liệu tham khảo chuẩn về các bài toán không cứng, trình bày đầy đủ các điều kiện bậc, lý thuyết cây và điều khiển cỡ bước. Butcher [@butcher2016] trình bày sâu các phương pháp Runge-Kutta, do chính người sáng lập lý thuyết hiện đại của chúng viết. Iserles [@iserles2009] và Süli và Mayers [@suli2003] cho những phần nhập môn ngắn và rõ ràng ở trình độ của chương này. Hairer, Lubich và Wanner [@hairer2006] là cuốn sách về tích phân hình học và các phương pháp symplectic.
+Hairer, Nørsett và Wanner [@hairer1993] là tài liệu tham khảo chuẩn về các bài toán không cứng, trình bày đầy đủ các điều kiện bậc, lý thuyết cây và điều khiển cỡ bước. Butcher [@butcher2016] trình bày sâu các phương pháp Runge-Kutta. Iserles [@iserles2009] và Süli và Mayers [@suli2003] cho những phần nhập môn ngắn và rõ ràng ở trình độ của chương này. Hairer, Lubich và Wanner [@hairer2006] là cuốn sách về tích phân hình học và các phương pháp symplectic.

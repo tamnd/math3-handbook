@@ -1,14 +1,14 @@
 ---
 title: Tensor thay phiên
 source: content/G4-manifolds/08-forms-on-manifolds/01-dfm-alternating.md
-source_hash: "589619ae"
+source_hash: "a65a14a9"
 translator: agent
 reviewed_by: ""
 ---
 
 Một dạng vi phân nhận các vectơ tiếp xúc và trả về một số, như một trường đối vectơ. Một $2$-dạng nhận hai vectơ, và nó đổi dấu khi hai vectơ đổi chỗ cho nhau. Hình ảnh đầu tiên là mặt phẳng. Với hai vectơ $u = (u^1, u^2)$ và $v = (v^1, v^2)$, đặt
 $$ (dx \wedge dy)(u, v) = u^1 v^2 - u^2 v^1 = \det \begin{pmatrix} u^1 & v^1 \\ u^2 & v^2 \end{pmatrix} . $$
-Đây là diện tích của hình bình hành dựng trên $u$ và $v$, mang dấu $+$ khi phép quay từ $u$ đến $v$ ngược chiều kim đồng hồ. Với $u = (2, 0.5)$ và $v = (0.5, 1.5)$, giá trị là $2 \cdot 1.5 - 0.5 \cdot 0.5 = 2.75$, và với cặp đã đổi chỗ, giá trị là $-2.75$, như @fig:dfm-wedge cho thấy. Mục này nghiên cứu các hàm như vậy trên một không gian vectơ. Mục tiếp theo đặt một hàm như vậy tại mỗi điểm của một đa tạp.
+Đây là diện tích của hình bình hành dựng trên $u$ và $v$, mang dấu $+$ khi phép quay từ $u$ đến $v$ ngược chiều kim đồng hồ. Với $u = (2, 0.5)$ và $v = (0.5, 1.5)$, giá trị là $2 \cdot 1.5 - 0.5 \cdot 0.5 = 2.75$, và với cặp đã đổi chỗ, giá trị là $-2.75$, như @fig:dfm-wedge cho thấy.
 
 ::: figure fig:dfm-wedge {fig=g4-dfm-wedge width=1.0}
 $2$-dạng $dx \wedge dy$ như một diện tích có dấu. (a) Các vectơ $u = (2, 0.5)$ và $v = (0.5, 1.5)$ của mặt phẳng và hình bình hành của chúng. Giá trị $(dx \wedge dy)(u, v) = 2.75$ là diện tích của nó, mang dấu $+$ vì phép quay từ $u$ đến $v$ ngược chiều kim đồng hồ. (b) Các vectơ $u = (1.6, 0.3, 0.8)$ và $v = (0.4, 1.2, 1.0)$ của $\mathbb{R}^3$, hình bình hành của chúng, và bóng của nó trên mặt phẳng $(x, y)$. Giá trị $(dx \wedge dy)(u, v) = 1.8$ là diện tích có dấu của bóng, không phải diện tích $\lvert u \times v \rvert \approx 2.305$ của hình bình hành.
@@ -36,7 +36,6 @@ Các đối vectơ cho các tensor thay phiên thông qua định thức. Với 
 $$ (\omega^1 \wedge \dots \wedge \omega^k)(v_1, \dots, v_k) = \det \big( \omega^i(v_j) \big)_{i, j = 1}^{k} . $$ {#eq:dfm-wedge-det}
 Định thức tuyến tính theo từng cột và đổi dấu khi hai cột đổi chỗ, nên đây là một $k$-tensor thay phiên. Nó cũng tuyến tính theo từng $\omega^i$ và thay phiên theo các đối vectơ, vì chúng là các hàng. Với hai đối vectơ,
 $$ (\omega \wedge \eta)(u, v) = \omega(u) \, \eta(v) - \omega(v) \, \eta(u) . $$
-Với $\omega = dx$ và $\eta = dy$ trên $\mathbb{R}^2$, đây là diện tích có dấu ở đầu mục.
 
 Tích ngoài mở rộng cho các tensor thay phiên có bậc bất kỳ. Với $\alpha \in \Lambda^k(V^*)$ và $\beta \in \Lambda^l(V^*)$, tensor $\alpha \wedge \beta$ là $(k + l)$-tensor
 $$ (\alpha \wedge \beta)(v_1, \dots, v_{k+l}) = \frac{1}{k! \, l!} \sum_{\sigma} \operatorname{sgn}(\sigma) \, \alpha(v_{\sigma(1)}, \dots, v_{\sigma(k)}) \, \beta(v_{\sigma(k+1)}, \dots, v_{\sigma(k+l)}) , $$ {#eq:dfm-wedge}
@@ -253,11 +252,11 @@ func minor(rows []int, v [][]float64) float64 {
 }
 ```
 
-Các phép thử của gói kiểm tra chính xác các quy tắc của mục này, trên các đa thức có hệ số nguyên. Giá trị của $dx \wedge dy$ trên các vectơ của @fig:dfm-wedge là $2.75$, và là $-2.75$ với cặp đã đổi chỗ. Trên $30$ bộ ba dạng ngẫu nhiên trên $\mathbb{R}^4$, tích ngoài có tính kết hợp và thỏa quy tắc 3. Bình phương @eq:dfm-square cho ra $2 \, dx^1 \wedge dx^2 \wedge dx^3 \wedge dx^4$, và trên $20$ cặp ngẫu nhiên, phép nhân trong thỏa @eq:dfm-interior-antiderivation và $i_v i_v = 0$.
+Các phép thử của gói kiểm tra chính xác các quy tắc của mục này, trên các đa thức có hệ số nguyên. Chúng kiểm tra các giá trị $\pm 2.75$ của @fig:dfm-wedge, tính kết hợp của tích ngoài và quy tắc 3 trên $30$ bộ ba dạng ngẫu nhiên trên $\mathbb{R}^4$, bình phương @eq:dfm-square, và @eq:dfm-interior-antiderivation cùng $i_v i_v = 0$ trên $20$ cặp ngẫu nhiên.
 
 ## Lũy thừa ngoài của A2 {#sec:dfm-alternating-link-a2 link=A2}
 
-A2 đã xây dựng [[exterior-power|lũy thừa ngoài]] $\Lambda^k V$ của một không gian vectơ bằng một tính chất phổ dụng (@def:wedge-exterior-power): mỗi [[alternating-map|ánh xạ thay phiên]] $f \colon V^k \to W$ phân tích qua một ánh xạ tuyến tính duy nhất $\Lambda^k V \to W$. Với $W = \mathbb{R}$, điều này nói rằng các $k$-tensor thay phiên trên $V$ là các dạng tuyến tính trên $\Lambda^k V$, nên $\Lambda^k(V^*) \cong (\Lambda^k V)^*$. A2 cũng đã chỉ ra rằng các phần tử $e_S$ tạo thành một cơ sở của $\Lambda^k V$ (@thm:wedge-basis). Cơ sở $\varepsilon^I$ của @prop:dfm-wedge-basis là cơ sở đối ngẫu của nó, vì $\varepsilon^I(e_{j_1}, \dots, e_{j_k})$ bằng $1$ khi $J = I$ và bằng $0$ trong các trường hợp khác.
+A2 đã xây dựng [[exterior-power|lũy thừa ngoài]] $\Lambda^k V$ của một không gian vectơ bằng một tính chất phổ dụng (@def:wedge-exterior-power): mỗi [[alternating-map|ánh xạ thay phiên]] $f \colon V^k \to W$ phân tích qua một ánh xạ tuyến tính duy nhất $\Lambda^k V \to W$. Với $W = \mathbb{R}$, điều này nói rằng các $k$-tensor thay phiên trên $V$ là các dạng tuyến tính trên $\Lambda^k V$, nên $\Lambda^k(V^*) \cong (\Lambda^k V)^*$. A2 cũng đã chỉ ra rằng các phần tử $e_S$ tạo thành một cơ sở của $\Lambda^k V$ (@thm:wedge-basis). Cơ sở $\varepsilon^I$ của @prop:dfm-wedge-basis là cơ sở đối ngẫu của nó.
 
 Còn một cách nhìn thứ hai. Phép ghép cặp $\langle \omega^1 \wedge \dots \wedge \omega^k , v_1 \wedge \dots \wedge v_k \rangle = \det(\omega^i(v_j))$ đồng nhất $\Lambda^k(V^*)$ với $\Lambda^k$ của không gian $V^*$, và khi đó [[exterior-product|tích ngoài]] của A2 (@def:wedge-exterior-product) trên $\Lambda(V^*)$ chính là tích ngoài @eq:dfm-wedge-det. A2 đã tìm ra định thức như tác động của một toán tử lên lũy thừa cao nhất $\Lambda^n V$ (@thm:wedge-det-top). Ở phía đối ngẫu, một ánh xạ tuyến tính $T \colon V \to V$ tác động lên $\Lambda^n(V^*)$ bởi $\alpha \mapsto \alpha(T \cdot, \dots, T \cdot)$, và đây là phép nhân với $\det T$. @sec:dfm-pullback dùng quy tắc này cho các ánh xạ giữa các đa tạp.
 

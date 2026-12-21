@@ -1,0 +1,12 @@
+key: mumford1999
+type: book
+authors: [David Mumford]
+title: The Red Book of Varieties and Schemes
+edition: 2
+publisher: Springer
+series: Lecture Notes in Mathematics 1358
+year: 1999
+isbn: 978-3-540-63293-1
+doi: 10.1007/b62130
+open: false
+note: Lecture notes on varieties and schemes, first issued in 1967. Chapter II draws the spectrum of Z[x] as a plane over the line Spec Z, with its closed points, curves and generic point. The second edition adds Mumford's lectures on curves and their Jacobians.

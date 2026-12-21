@@ -1,18 +1,18 @@
 ---
 title: Tích phân đường và trường vectơ
 source: content/N2-multivariable-calculus/12-line-integrals/index.md
-source_hash: "15a85257"
+source_hash: "b62b20f1"
 translator: agent
 reviewed_by: ""
 ---
 
-Một chiếc thuyền vượt sông theo một lộ trình cong, và dòng nước đẩy nó. Ở chỗ thuyền đi xuôi theo dòng nước, dòng nước giúp nó; ở chỗ thuyền đi ngang hoặc ngược dòng, dòng nước không giúp hoặc còn hãm thuyền lại. Để tìm tổng sự giúp sức của dòng nước, hãy cắt lộ trình thành những đoạn ngắn. Trên mỗi đoạn, nhân độ dài của đoạn với thành phần của dòng nước dọc theo đoạn đó, rồi cộng lại. Ở giới hạn, tổng này là một tích phân đường: tích phân của một trường vectơ dọc theo một đường cong. Trong @fig:li-work-along-curve trường đẩy sang phải và lên trên, và đường cong là một sóng sin. Trên các phần nét liền, trường giúp chuyển động, còn trên phần nét đứt nó hãm chuyển động.
+Một chiếc thuyền vượt sông theo một lộ trình cong, và dòng nước đẩy nó. Ở chỗ thuyền đi xuôi theo dòng nước, dòng nước giúp nó; ở chỗ thuyền đi ngược dòng, dòng nước hãm thuyền lại. Để tìm tổng sự giúp sức, hãy cắt lộ trình thành những đoạn ngắn, nhân độ dài của mỗi đoạn với thành phần của dòng nước dọc theo đoạn đó, rồi cộng lại. Ở giới hạn, tổng này là một tích phân đường: tích phân của một trường vectơ dọc theo một đường cong. Trong @fig:li-work-along-curve trường đẩy sang phải và lên trên, và đường cong là một sóng sin. Trên các phần nét liền, trường giúp chuyển động, còn trên phần nét đứt nó hãm chuyển động.
 
 ::: figure fig:li-work-along-curve {fig=n2-work-along-curve width=1}
 Trường $\mathbf{F}(x, y) = (y + 0.4, \, 0.6)$ (các mũi tên xám) và đường cong $\boldsymbol{\gamma}(t) = (t, \sin t)$ với $0 \le t \le 2\pi$. Tại năm điểm, vận tốc $\boldsymbol{\gamma}'(t)$ (màu đen) và trường $\mathbf{F}(\boldsymbol{\gamma}(t))$ (có màu) xuất phát từ điểm của đường cong. Ở chỗ góc giữa chúng nhỏ hơn một góc vuông, $\mathbf{F} \cdot \boldsymbol{\gamma}' > 0$ và đường cong được vẽ nét liền. Trên phần nét đứt, $\mathbf{F} \cdot \boldsymbol{\gamma}' < 0$. Tích phân đường $\int_0^{2\pi} \mathbf{F}(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t) \, dt$ bằng $0.8\pi$.
 :::
 
-Trong vật lý, một trường lực sinh công lên một hạt chuyển động dọc theo một đường cong, và công là tích phân đường của lực. Cùng tích phân đó cho lưu lượng của một chất lỏng dọc theo một đường cong đóng, và độ thay đổi của một thế giữa hai điểm. Trong chương này ta định nghĩa các trường vectơ và tích phân đường của chúng, và chứng tỏ rằng tích phân đường không phụ thuộc vào cách tham số hóa đường cong. Sau đó ta gặp sự kiện hữu ích nhất của chương, định lý gradient: nếu trường là gradient của một hàm $f$, thì tích phân đường bằng $f(\text{điểm cuối}) - f(\text{điểm đầu})$, với mọi đường cong giữa hai điểm đó. Các trường loại này là bảo toàn. Ta tìm một phép thử cho chúng, $\partial P / \partial y = \partial Q / \partial x$, và chứng minh rằng phép thử này là đủ trên các tập lồi và các tập hình sao. Cuối cùng, trường góc $(-y, x) / (x^2 + y^2)$ thỏa mãn phép thử trên mặt phẳng bỏ đi gốc tọa độ, nhưng nó không phải là một gradient ở đó. Tích phân đường của nó đếm số lần một đường cong đóng đi vòng quanh gốc tọa độ. Số vòng quấn này cho một chứng minh của định lý cơ bản của đại số trong phần bài tập.
+Tích phân đường cho công của một lực dọc theo một đường cong, lưu lượng của một chất lỏng dọc theo một đường cong đóng, và độ thay đổi của một thế giữa hai điểm. Ta định nghĩa các trường vectơ và tích phân đường của chúng, và chứng tỏ rằng tích phân đường không phụ thuộc vào cách tham số hóa. Sau đó ta gặp sự kiện hữu ích nhất của chương, định lý gradient: nếu trường là gradient của một hàm $f$, thì tích phân đường bằng $f(\text{điểm cuối}) - f(\text{điểm đầu})$, với mọi đường cong giữa hai điểm đó. Các trường loại này là bảo toàn. Ta tìm một phép thử cho chúng, $\partial P / \partial y = \partial Q / \partial x$, và chứng minh rằng phép thử này là đủ trên các tập lồi và các tập hình sao. Cuối cùng, trường góc $(-y, x) / (x^2 + y^2)$ thỏa mãn phép thử trên mặt phẳng bỏ đi gốc tọa độ, nhưng nó không phải là một gradient ở đó. Tích phân đường của nó đếm số lần một đường cong đóng đi vòng quanh gốc tọa độ. Số vòng quấn này cho một chứng minh của định lý cơ bản của đại số trong phần bài tập.
 
 ## Mục tiêu
 

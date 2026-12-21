@@ -78,7 +78,7 @@ assert abs(counts.mean() - (1 + EXCESS / math.pi)) < 0.02
 
 def great(P, Q, r=1.003):
     e, f = unit(P), unit(Q - (P @ Q) * P)
-    return [r * (math.cos(t) * e + math.sin(t) * f) for t in np.linspace(0, 2 * math.pi, 145)]
+    return [r * (math.cos(t) * e + math.sin(t) * f) for t in np.linspace(0, 2 * math.pi, 73)]
 
 
 def tri(u, v):
@@ -86,7 +86,7 @@ def tri(u, v):
     return 1.005 * unit(p)
 
 
-SHELL = grid(ball, 0, 2 * math.pi, -math.pi / 2, math.pi / 2, 48, 24)
+SHELL = grid(ball, 0, 2 * math.pi, -math.pi / 2, math.pi / 2, 28, 14)
 ALT = ("Three panels, each a see-through sphere. Left: a curved triangle and the three great circles of its sides. "
        "Middle: the two opposite wedges between two of the circles, one holding the triangle and the other "
        "holding its mirror image on the far side. Right: the whole sphere lightly shaded, as all six wedges cover it, "
@@ -102,9 +102,9 @@ def panel(ax, lunes, tris, shell="muted"):
     s.surface(SHELL, color=shell, edge=shell, width=0.03, k=(0.6, 0.95), opacity=0.55)
     m = len(s.items)
     for f in lunes:
-        s.surface(grid(f, 0, math.pi, 0, 1, 24, 8), color="accent", edge=None, k=(0.5, 0.75), opacity=0.6)
+        s.surface(grid(f, 0, math.pi, 0, 1, 16, 6), color="accent", edge=None, k=(0.5, 0.75), opacity=0.6)
     for f in tris:
-        s.surface(grid(f, 0, 1, 0, 1, 10, 10), color="accent", edge="accent", width=0.02, k=(0.3, 0.55),
+        s.surface(grid(f, 0, 1, 0, 1, 8, 8), color="accent", edge="accent", width=0.02, k=(0.3, 0.55),
                   opacity=0.85)
     s.items[m:] = [(d + 0.08, kind, data) for d, kind, data in s.items[m:]]
     for P, Q, _ in VERTS:

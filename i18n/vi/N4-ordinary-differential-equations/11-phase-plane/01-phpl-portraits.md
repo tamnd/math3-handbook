@@ -1,20 +1,20 @@
 ---
 title: "Chân dung pha"
 source: content/N4-ordinary-differential-equations/11-phase-plane/01-phpl-portraits.md
-source_hash: "bafbbcdc"
+source_hash: "7b95a481"
 translator: agent
 reviewed_by: ""
 ---
 
 Trong chương này $W$ là một tập mở trong $\mathbb{R}^2$ và $\mathbf{f} = (f, g) \colon W \to \mathbb{R}^2$ thuộc lớp $C^1$. Ta nghiên cứu hệ ôtônôm
 $$ x' = f(x, y) , \qquad y' = g(x, y) . $$ {#eq:phpl-system}
-Qua mỗi điểm của $W$ có đúng một quỹ đạo (@def:exu-orbit), và hai quỹ đạo thì hoặc trùng nhau hoặc rời nhau (@prop:exu-orbits-disjoint). Chân dung pha của hệ là bức tranh của $W$ được cắt thành các quỹ đạo của nó. Mục này cho thấy cách phác họa nó bằng tay và cách một chương trình vẽ nó.
+Qua mỗi điểm của $W$ có đúng một quỹ đạo (@def:exu-orbit), và hai quỹ đạo thì hoặc trùng nhau hoặc rời nhau (@prop:exu-orbits-disjoint). Chân dung pha của hệ là bức tranh của $W$ được cắt thành các quỹ đạo của nó.
 
 ## Ba loại quỹ đạo
 
 Cho $\mathbf{x}$ là một nghiệm cực đại của @eq:phpl-system. Nếu $\mathbf{x}$ là hằng, quỹ đạo của nó là một điểm cân bằng, tức là một điểm $\mathbf{p}$ có $\mathbf{f}(\mathbf{p}) = \mathbf{0}$. Nếu $\mathbf{x}(t_1) = \mathbf{x}(t_2)$ với một cặp $t_1 < t_2$ nào đó và $\mathbf{x}$ không là hằng, thì theo @exr:exu-periodic nghiệm này tuần hoàn và quỹ đạo của nó là một đường cong đóng. Trong trường hợp còn lại $\mathbf{x}$ là đơn ánh, và quỹ đạo của nó là một đường cong không bao giờ trở lại một điểm mà nó đã đi qua. Vậy có ba loại quỹ đạo: các điểm, các đường cong đóng và các đường cong đơn ánh. Một quỹ đạo đóng không thể co lại thành một điểm hay tự cắt, vì trường không triệt tiêu trên nó.
 
-Trong mặt phẳng, một quỹ đạo đóng là một ràng buộc mạnh. Nó là một đường cong đóng đơn, nên theo định lý đường cong Jordan (@thm:jordan-curve) nó cắt mặt phẳng thành một phần trong và một phần ngoài. Một quỹ đạo xuất phát ở phần trong thì ở lại phần trong, vì nó không thể cắt quỹ đạo đóng. Đây là lý do khiến các hệ phẳng đơn giản hơn nhiều so với các hệ trong $\mathbb{R}^3$, và nó đứng sau phần lớn các kết quả của chương này và chương sau.
+Trong mặt phẳng, một quỹ đạo đóng là một ràng buộc mạnh. Nó là một đường cong đóng đơn, nên theo định lý đường cong Jordan (@thm:jordan-curve) nó cắt mặt phẳng thành một phần trong và một phần ngoài. Một quỹ đạo xuất phát ở phần trong thì ở lại phần trong, vì nó không thể cắt quỹ đạo đóng.
 
 ## Vẽ tay một chân dung pha
 
@@ -34,11 +34,11 @@ $$ x' = y , \qquad y' = x - x^3 - \tfrac14 y . $$ {#eq:phpl-duffing}
 Bước 1: $y = 0$ và $x - x^3 = 0$ cho các điểm cân bằng $(0, 0)$ và $(\pm 1, 0)$. Bước 2: ma trận Jacobi là $\begin{pmatrix} 0 & 1 \\ 1 - 3x^2 & -\frac14 \end{pmatrix}$. Tại $(0, 0)$ định thức của nó là $-1$, nên gốc tọa độ là một điểm yên ngựa, với các trị riêng $0.883$ và $-1.133$. Tại $(\pm 1, 0)$ vết là $-\frac14$ và định thức là $2$, nên cả hai đều là điểm tiêu ổn định, với các trị riêng $-0.125 \pm 1.409 i$. Bước 3: đường đẳng khuynh không của $x'$ là trục $y = 0$, và của $y'$ là đường bậc ba $y = 4(x - x^3)$. Bước 4: phía trên trục $x$ tăng và phía dưới trục $x$ giảm; phía trên đường bậc ba $y$ giảm và phía dưới nó $y$ tăng. Bước 5: năng lượng $E = \frac12 y^2 - \frac12 x^2 + \frac14 x^4$ thỏa $\frac{d}{dt} E = -\frac14 y^2 \le 0$, nên nó giảm dọc theo mỗi quỹ đạo. Hai đường phân lưu đi vào điểm yên ngựa chia mặt phẳng thành các quỹ đạo kết thúc tại $(1, 0)$ và các quỹ đạo kết thúc tại $(-1, 0)$.
 :::
 
-Ma sát làm mọi quỹ đạo mất năng lượng, và các đường phân lưu đi vào điểm yên ngựa cuộn ra giữa hai họ quỹ đạo. Một bản phác họa bằng tay chỉ có thể cho thấy điều này một cách đại khái. @fig:phpl-duffing cho thấy chân dung pha do chương trình dưới đây vẽ.
+Một bản phác họa bằng tay chỉ cho thấy các đường phân lưu một cách đại khái. @fig:phpl-duffing cho thấy chân dung pha do chương trình dưới đây vẽ.
 
 ## Một chân dung pha do chương trình vẽ
 
-Một chương trình vẽ chân dung pha bằng cách đi theo các quỹ đạo từ nhiều điểm ban đầu. Nó phải dừng mỗi quỹ đạo ở một thời điểm nào đó. Một quỹ đạo rời khỏi cửa sổ thì không còn quan trọng, và một quỹ đạo tiến gần một điểm cân bằng thì đi ngày càng chậm và sẽ tốn nhiều bước một cách vô ích.
+Một chương trình vẽ chân dung pha bằng cách đi theo các quỹ đạo từ nhiều điểm ban đầu. Nó phải dừng mỗi quỹ đạo ở một thời điểm nào đó. Một quỹ đạo rời khỏi cửa sổ thì không còn quan trọng, và một quỹ đạo tiến gần một điểm cân bằng thì chậm dần và sẽ tốn bước vô ích.
 
 ::: algorithm alg:phpl-portrait (Một chân dung pha từ một lưới)
 1. đầu vào: trường $\mathbf{f}$, một cửa sổ $[x_0, x_1] \times [y_0, y_1]$, các kích thước lưới $n_x$, $n_y$, một bước $h > 0$, một số bước $N$ và một tốc độ $\varepsilon > 0$
@@ -68,7 +68,7 @@ for k := 0; k < n; k++ {
 return pts
 ```
 
-Phép thử tốc độ không chứng minh rằng quỹ đạo dần tới một điểm cân bằng. Nó chỉ nói rằng quỹ đạo đi chậm, và chương trình để kết luận lại cho người đọc bức tranh.
+Phép thử tốc độ chỉ nói rằng quỹ đạo đi chậm, chứ không nói rằng nó dần tới một điểm cân bằng.
 
 ::: figure fig:phpl-duffing {fig=n4-phpl-duffing width=1.0}
 Chân dung pha của hệ Duffing có cản @eq:phpl-duffing trên $[-2, 2] \times [-1.6, 1.6]$. Các quỹ đạo từ một lưới (màu xám) xoáy vào các điểm tiêu $(\pm 1, 0)$ (chấm). Hai đường phân lưu đi vào điểm yên ngựa $(0, 0)$ (màu nhấn) cuộn giữa các quỹ đạo kết thúc tại $(1, 0)$ và các quỹ đạo kết thúc tại $(-1, 0)$. Hai đường rời khỏi điểm yên ngựa (nét đứt) kết thúc tại các điểm tiêu.

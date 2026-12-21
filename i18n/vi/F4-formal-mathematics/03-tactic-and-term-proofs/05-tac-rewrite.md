@@ -1,12 +1,12 @@
 ---
 title: Đẳng thức và phép viết lại
 source: content/F4-formal-mathematics/03-tactic-and-term-proofs/05-tac-rewrite.md
-source_hash: "8af8cef7"
+source_hash: "8fbfe00b"
 translator: agent
 reviewed_by: ""
 ---
 
-Phần lớn các bước của một phép tính thay một hạng thức bằng một hạng thức bằng nó. Trong Lean, các bước này là các phép viết lại, và `rw` là tactic bạn dùng nhiều nhất. Mục này mở nó ra: nó cho thấy đẳng thức là một kiểu quy nạp của Chương 2, và một phép viết lại là một lần dùng hàm khử của kiểu đó.
+Phần lớn các bước của một phép tính thay một hạng thức bằng một hạng thức bằng nó. Trong Lean, các bước này là các phép viết lại, làm bằng `rw`. Mục này mở nó ra: nó cho thấy đẳng thức là một kiểu quy nạp của Chương 2, và một phép viết lại là một lần dùng hàm khử của kiểu đó.
 
 ## Kiểu Eq
 
@@ -152,7 +152,7 @@ example (a b : ℝ) (hab : 0 ≤ a) (h : a ≤ b) : a * a ≤ b * b :=
     _ ≤ b * b := mul_le_mul_of_nonneg_left h (hab.trans h)
 ```
 
-Bước thứ nhất nhân `a ≤ b` ở bên phải với `a ≥ 0`, và bước thứ hai nhân nó ở bên trái với `b ≥ 0`, trong đó `hab.trans h : 0 ≤ b` đến từ tính bắc cầu. Một khối `calc` là một hạng thức, nên chứng minh này không có `by`. Đây là dạng chứng minh gần nhất với một phép tính trên giấy.
+Bước thứ nhất nhân `a ≤ b` ở bên phải với `a ≥ 0`, và bước thứ hai nhân nó ở bên trái với `b ≥ 0`, trong đó `hab.trans h : 0 ≤ b` đến từ tính bắc cầu. Một khối `calc` là một hạng thức, nên chứng minh này không có `by`.
 
 ::: check chk:tac-rewrite
 1. Mục tiêu là `f (a + a) = f (2 * a)`, và `h : a + a = 2 * a`. Motive của `rw [h]` là gì, và mục tiêu mới là gì?

@@ -1,12 +1,12 @@
 ---
 title: Trạng thái tactic
 source: content/F4-formal-mathematics/03-tactic-and-term-proofs/01-tac-state.md
-source_hash: "8895b1fc"
+source_hash: "6492552f"
 translator: agent
 reviewed_by: ""
 ---
 
-Một chứng minh trong chế độ tactic bắt đầu bằng `by`, và sau `by` là một danh sách các tactic. Giữa hai tactic, Lean giữ một bản ghi về những gì còn phải chứng minh. Khung infoview hiển thị bản ghi này, và đó là thứ mà một tactic tác động lên. Mục này nói bản ghi đó là gì, và một danh sách tactic trở thành một hạng thức như thế nào.
+Một chứng minh trong chế độ tactic bắt đầu bằng `by`, và sau `by` là một danh sách các tactic. Giữa hai tactic, Lean giữ một bản ghi về những gì còn phải chứng minh. Khung infoview hiển thị bản ghi này, và đó là thứ mà một tactic tác động lên.
 
 ## Mục tiêu và giả thiết
 
@@ -78,7 +78,7 @@ Hạng thức `⟨hp, hq⟩` là `And.intro hp hq` viết bằng ký hiệu ngo�
 Một **chứng minh bằng tactic** của một mệnh đề $B$ là một danh sách các tactic sau `by`. Lean chạy nó trên trạng thái có một mục tiêu duy nhất $B$. Mỗi tactic thay đổi trạng thái và lấp một số lỗ của hạng thức chứng minh. Chứng minh hoàn tất khi trạng thái không còn mục tiêu nào, và khi đó hạng thức đã được lấp đầy là hạng thức chứng minh.
 :::
 
-Một chứng minh bằng tactic là một chương trình, và hạng thức chứng minh là đầu ra của nó. Bạn không cần thấy hạng thức để viết chứng minh, cũng như bạn không cần thấy mã máy của một chương trình. Nhưng hạng thức vẫn ở đó, và một số câu hỏi về một chứng minh là câu hỏi về hạng thức của nó: nó dài bao nhiêu, nó dùng những bổ đề nào, nó cần những tiên đề nào.
+Một chứng minh bằng tactic là một chương trình, và hạng thức chứng minh là đầu ra của nó. Bạn không cần thấy hạng thức để viết chứng minh, nhưng một số câu hỏi về một chứng minh là câu hỏi về hạng thức của nó: nó dài bao nhiêu, nó dùng những bổ đề nào, nó cần những tiên đề nào.
 
 ## Nhiều mục tiêu và dấu chấm tập trung
 
@@ -101,7 +101,7 @@ hq : q
 ⊢ q
 ```
 
-Lỗi liệt kê các mục tiêu còn lại, cùng tên của chúng. Với dấu chấm tập trung, mỗi phần của một chứng minh cho biết nó kết thúc ở đâu. Điều này giống như trong một chứng minh trên giấy chia trường hợp, nơi mỗi trường hợp kết thúc với kết luận riêng của nó. Mục 3.6 quay lại cách trình bày các chứng minh dài.
+Lỗi liệt kê các mục tiêu còn lại, cùng tên của chúng. Với dấu chấm tập trung, mỗi phần của một chứng minh cho biết nó kết thúc ở đâu. Mục 3.6 quay lại cách trình bày các chứng minh dài.
 
 ::: check chk:tac-state
 1. Trong chứng minh `F4.and_intro'`, sau `constructor` có những biến meta nào, và kiểu của chúng là gì?

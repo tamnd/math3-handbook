@@ -1,0 +1,12 @@
+key: chevalley1943
+type: article
+authors: [Claude Chevalley]
+title: On the theory of local rings
+journal: Annals of Mathematics
+volume: 44
+number: 4
+year: 1943
+pages: 690-708
+doi: 10.2307/1969105
+open: false
+note: Takes the English term local ring for the Stellenring of Krull, a Noetherian ring with one maximal ideal. Studies the topology that the powers of the maximal ideal define, and the completion of a local ring.
