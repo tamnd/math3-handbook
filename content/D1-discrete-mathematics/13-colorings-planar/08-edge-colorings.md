@@ -2,7 +2,7 @@
 title: Edge colorings
 ---
 
-Eight teams play a tournament in which each team meets each other team once. In each round every team plays one game. How many rounds are needed? Make the teams the vertices of $K_8$ and the games its edges. A round is a set of games in which no team plays twice, that is, a matching (@def:matching). A schedule splits the 28 edges of $K_8$ into matchings, and each matching is a round. Each team plays 7 games, one per round, so at least 7 rounds are needed. We show that 7 rounds are enough.
+Eight teams play a tournament in which each team meets each other team once, and in each round every team plays one game. How many rounds are needed? Make the teams the vertices of $K_8$ and the games its edges. A round is a set of games in which no team plays twice, that is, a matching (@def:matching), so a schedule splits the 28 edges of $K_8$ into matchings. Each team plays 7 games, one per round, so at least 7 rounds are needed. We show that 7 rounds are enough.
 
 ## Colorings of the edges
 
@@ -10,7 +10,7 @@ Eight teams play a tournament in which each team meets each other team once. In 
 Let $G$ be a graph and $k \ge 1$. An **edge coloring** of $G$ with $k$ colors is a function from the edges of $G$ to $\{1, \dots, k\}$ such that two edges with a common end have different colors. The **chromatic index** $\chi'(G)$ is the least $k$ for which $G$ has an edge coloring with $k$ colors.
 :::
 
-Each color class of an edge coloring is a matching, and an edge coloring with $k$ colors is a partition of the edges into $k$ matchings. At a vertex of degree $d$, the $d$ edges need $d$ different colors. So
+At a vertex of degree $d$, the $d$ edges need $d$ different colors. So
 $$ \chi'(G) \ge \Delta(G) . $$ {#eq:col-index-lower}
 A greedy method colors each edge with the least color not used at its two ends. An edge shares an end with at most $2\Delta(G) - 2$ other edges, so this uses at most $2\Delta(G) - 1$ colors. The truth is much closer to the lower bound, as V. G. Vizing proved in 1964.
 
@@ -21,7 +21,7 @@ Every graph $G$ has $\Delta(G) \le \chi'(G) \le \Delta(G) + 1$.
 ::: lean thm:col-vizing
 :::
 
-We do not prove the theorem; see [@west2001, Section 7.1]. Both values occur. An even cycle has $\chi' = 2 = \Delta$. An odd cycle $C_n$ has $\chi' = 3 = \Delta + 1$, since each color class is a matching with at most $(n - 1)/2$ of the $n$ edges, so two classes cannot hold them all.
+For a proof see [@west2001, Section 7.1]. Both values occur. An even cycle has $\chi' = 2 = \Delta$. An odd cycle $C_n$ has $\chi' = 3 = \Delta + 1$, since each color class is a matching with at most $(n - 1)/2$ of the $n$ edges, so two classes cannot hold them all.
 
 ## A round robin
 
@@ -62,10 +62,10 @@ For the eight teams of the opening, $m = 7$, and team 7 plays the role of $\inft
 2. The complete bipartite graph $K_{3,3}$ has $\chi' = 3$. Name the parts $\{u_0, u_1, u_2\}$ and $\{w_0, w_1, w_2\}$, and give the edge $u_i w_j$ the color $i + j \bmod 3$.
 :::
 
-The second example is a case of a theorem of D. Kőnig from 1916: every bipartite graph has $\chi'(G) = \Delta(G)$. It is related to the matchings of Chapter 12, and @exr:col-konig-edge asks you to prove it for regular bipartite graphs.
+The second example is a case of a theorem of D. Kőnig from 1916: every bipartite graph has $\chi'(G) = \Delta(G)$. @exr:col-konig-edge asks you to prove it for regular bipartite graphs.
 
 ::: pitfall pit:col-index-not-chromatic (The chromatic index is not the chromatic number)
-The symbols $\chi(G)$ and $\chi'(G)$ look alike, but they measure different things. The star with $d$ leaves has $\chi = 2$ and $\chi' = d$. The complete graph $K_4$ has $\chi = 4$ and $\chi' = 3$. Bounds for one of the two numbers do not carry over to the other.
+The symbols $\chi(G)$ and $\chi'(G)$ look alike but measure different things. The star with $d$ leaves has $\chi = 2$ and $\chi' = d$. The complete graph $K_4$ has $\chi = 4$ and $\chi' = 3$. Bounds for one do not carry over to the other.
 :::
 
 ::: check chk:col-edge
