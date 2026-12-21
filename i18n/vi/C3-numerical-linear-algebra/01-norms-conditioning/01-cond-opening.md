@@ -1,7 +1,7 @@
 ---
 title: Vì sao cần tính điều kiện
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/01-cond-opening.md
-source_hash: "29ac618f"
+source_hash: "209433ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ C1 đã phát biểu quy tắc này cho hàm một biến (@def:flp-condition-nu
 
 ## Kế hoạch của cuốn sách
 
-Cuốn sách có năm phần: tính điều kiện và làm tròn (Chương 1 và 2), các phép phân tích (Chương 3 đến 5), trị riêng (Chương 6 và 7), ma trận thưa và phép lặp cổ điển (Chương 8 và 9), và phương pháp không gian con Krylov (Chương 10 đến 13).
+Cuốn sách có năm phần. Chương 1 và 2 bàn về tính điều kiện và làm tròn, Chương 3 đến 5 về các phép phân tích, Chương 6 và 7 về trị riêng, Chương 8 và 9 về ma trận thưa và phép lặp cổ điển, Chương 10 đến 13 về phương pháp không gian con Krylov.
 
 Cột mốc của cuốn sách nằm ở Chương 12. C1 đã chứng minh rằng gradient liên hợp giảm sai số trong chuẩn năng lượng ít nhất với hệ số $2\sigma^k$ sau $k$ bước, với $\sigma = (\sqrt\kappa - 1)/(\sqrt\kappa + 1)$. Chương 12 tìm đa thức $p$ bậc $k$ với $p(0) = 1$ nhỏ nhất trên một khoảng $[a, b]$ với $0 < a$. Đó là một đa thức Chebyshev được chia tỉ lệ, và nó cho cận của C1 với hằng số tốt nhất, được điều khiển bởi số điều kiện $\kappa = b/a$ của chương này.
 

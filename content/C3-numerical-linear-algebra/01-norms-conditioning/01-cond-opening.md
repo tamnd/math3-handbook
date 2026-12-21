@@ -20,7 +20,7 @@ C1 stated this rule for functions of one variable (@def:flp-condition-number). H
 
 ## The plan of the volume
 
-The volume has five parts: conditioning and rounding (Chapters 1 and 2), factorizations (Chapters 3 to 5), eigenvalues (Chapters 6 and 7), sparse matrices and classical iteration (Chapters 8 and 9), and Krylov subspace methods (Chapters 10 to 13).
+The volume has five parts. Chapters 1 and 2 treat conditioning and rounding, Chapters 3 to 5 factorizations, Chapters 6 and 7 eigenvalues, Chapters 8 and 9 sparse matrices and classical iteration, and Chapters 10 to 13 Krylov subspace methods.
 
 The milestone of the volume is in Chapter 12. C1 proved that conjugate gradients reduce the error in the energy norm by at least the factor $2\sigma^k$ in $k$ steps, with $\sigma = (\sqrt\kappa - 1)/(\sqrt\kappa + 1)$. Chapter 12 finds the polynomial $p$ of degree $k$ with $p(0) = 1$ that is smallest on an interval $[a, b]$ with $0 < a$. It is a scaled Chebyshev polynomial, and it gives C1's bound with its best constant, controlled by the condition number $\kappa = b/a$ of this chapter.
 
