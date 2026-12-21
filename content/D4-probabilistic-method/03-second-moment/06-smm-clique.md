@@ -25,13 +25,9 @@ $$ 2 \log_2 n - 2 \log_2 \log_2 n - 2 < k_0 < 2 \log_2 n + 1 . $$
 ::: proof
 1. We have $\binom{n}{k + 1} / \binom{n}{k} = (n - k)/(k + 1)$ and $\binom{k + 1}{2} - \binom{k}{2} = k$. If $2^k \ge n^{3/2}$, the ratio is at most $n / n^{3/2} = n^{-1/2}$.
 
-2. For the upper bound, $\binom{n}{k} \le n^k / k!$ gives
-$$ f(k) \le \frac{1}{k!} \bigl( n \, 2^{-(k - 1)/2} \bigr)^k . $$
-If $k \ge 2 \log_2 n + 1$, then $n \, 2^{-(k - 1)/2} \le 1$ and $f(k) \le 1/k! < 1$. So $k_0 < 2 \log_2 n + 1$.
+2. For the upper bound, $\binom{n}{k} \le n^k / k!$ gives $f(k) \le (n \, 2^{-(k - 1)/2})^k / k!$. If $k \ge 2 \log_2 n + 1$, then $n \, 2^{-(k - 1)/2} \le 1$ and $f(k) \le 1/k! < 1$. So $k_0 < 2 \log_2 n + 1$.
 
-For the lower bound, let $k = \lfloor 2 \log_2 n - 2 \log_2 \log_2 n - 1 \rfloor$, which is at least 3 for $n \ge 16$. Then $\binom{n}{k} \ge (n/k)^k$ gives
-$$ f(k) \ge \bigl( n / (k \, 2^{(k - 1)/2}) \bigr)^k . $$
-Here $\log_2 k \le 1 + \log_2 \log_2 n$, since $k \le 2 \log_2 n$, and $(k - 1)/2 \le \log_2 n - \log_2 \log_2 n - 1$. So $\log_2 (k \, 2^{(k - 1)/2}) \le \log_2 n$, and $f(k) \ge 1$. Hence $k_0 \ge k > 2 \log_2 n - 2 \log_2 \log_2 n - 2$.
+For the lower bound, let $k = \lfloor 2 \log_2 n - 2 \log_2 \log_2 n - 1 \rfloor$, which is at least 3 for $n \ge 16$. Then $\binom{n}{k} \ge (n/k)^k$ gives $f(k) \ge (n / (k \, 2^{(k - 1)/2}))^k$. Here $\log_2 k \le 1 + \log_2 \log_2 n$, since $k \le 2 \log_2 n$, and $(k - 1)/2 \le \log_2 n - \log_2 \log_2 n - 1$. So $\log_2 (k \, 2^{(k - 1)/2}) \le \log_2 n$, and $f(k) \ge 1$. Hence $k_0 \ge k > 2 \log_2 n - 2 \log_2 \log_2 n - 2$.
 :::
 
 A finer computation gives $k_0 = 2 \log_2 n - 2 \log_2 \log_2 n + O(1)$ (@exr:smm-clique-k0). For $n = 100$, 200 and 1000 we get $k_0 = 9$, 11 and 15, while $2 \log_2 n$ is $13.3$, $15.3$ and $19.9$.
@@ -96,14 +92,14 @@ For good $n$, the first moment gives $\mathbb{P}(\omega \ge k_0 + 1) \le f(k_0 +
 
 For the count, write $f_n$ for $f$ and $L = \ln N$, and consider $\sqrt{N} \le n \le N$. By @prop:smm-clique-k0, $k_0(n) \ge \frac12 \log_2 N$ for these $n$ when $N$ is large, so all $k$ below satisfy $k \ge 2 \ln L$ and $k \ge \log_2 L$. If $n$ is not good, then $1/L \le f_n(k) \le L$ for $k = k_0(n)$ or $k = k_0(n) + 1$. Fix $k$, and let $I_k$ be the set of $n$ with $1/L \le f_n(k) \le L$. From $f_{n+1}(k)/f_n(k) = (n + 1)/(n + 1 - k)$, the value $f_n(k)$ grows with $n$, so $I_k$ is an interval $\{a, \dots, a + m\}$. Its logarithm grows by $-\ln(1 - k/(n + 1)) \ge k/(n + 1)$ at each step, and by at most $2 \ln L$ in all. So $k \ln((a + m + 1)/(a + 1)) \le 2 \ln L$, and $m \le (a + 1)(e^{2 \ln L / k} - 1) \le 4 (a + 1) \ln L / k$, since $e^x - 1 \le 2x$ for $0 \le x \le 1$.
 
-Next we bound $a$. From $f_a(k) \le L$ and $\binom{a}{k} \ge (a/k)^k$ we get $a \le k \, 2^{(k - 1)/2} L^{1/k} \le 2 k \, 2^{(k - 1)/2}$. So $m \le 12 \cdot 2^{k/2} \ln L$. The relevant $k$ are at most $k_1 = k_0(N) + 1$, since $f_N(k) < N^{-1/2} < 1/L$ for $k \ge k_0(N) + 2$ by part 1 of @prop:smm-clique-k0. Also $f_N(k_0(N)) \ge 1$ with $\binom{N}{k} \le (eN/k)^k$ gives $2^{(k_0(N) - 1)/2} \le e N / k_0(N)$. The sum of $12 \cdot 2^{k/2} \ln L$ over $k \le k_1$ is a geometric sum, at most $4 \cdot 12 \cdot 2^{k_1/2} \ln L \le 96 e N \ln L / k_0(N)$. Since $k_0(N) \ge \log_2 N$ for large $N$, and $n < \sqrt{N}$ adds at most $\sqrt{N}$, the count is $O(N \ln \ln N / \ln N)$.
+Next we bound $a$. From $f_a(k) \le L$ and $\binom{a}{k} \ge (a/k)^k$ we get $a \le k \, 2^{(k - 1)/2} L^{1/k} \le 2 k \, 2^{(k - 1)/2}$. So $\lvert I_k \rvert = m + 1 \le 12 \cdot 2^{(k - 1)/2} \ln L + 1 \le 12 \cdot 2^{k/2} \ln L$. The relevant $k$ are at most $k_1 = k_0(N) + 1$, since $f_N(k) < N^{-1/2} < 1/L$ for $k \ge k_0(N) + 2$ by part 1 of @prop:smm-clique-k0. Also $f_N(k_0(N)) \ge 1$ with $\binom{N}{k} \le (eN/k)^k$ gives $2^{(k_0(N) - 1)/2} \le e N / k_0(N)$. The sum of $12 \cdot 2^{k/2} \ln L$ over $k \le k_1$ is a geometric sum, at most $4 \cdot 12 \cdot 2^{k_1/2} \ln L \le 96 e N \ln L / k_0(N)$. Since $k_0(N) \ge \log_2 N$ for large $N$, and $n < \sqrt{N}$ adds at most $\sqrt{N}$, the count is $O(N \ln \ln N / \ln N)$.
 :::
 
 The numbers of @fig:smm-clique-f show the corollary at work. For $n = 1000$, $f(15) = 16.96 \ge \ln 1000$ and $f(16) = 0.032 \le 1/\ln 1000$, so $n = 1000$ is good. The bounds of the proof are weak at this size, but the exact second moment gives $\mathbb{P}(X_{15} = 0) \le \operatorname{Var} X_{15} / f(15)^2 = 0.178$. With $\mathbb{P}(\omega \ge 16) \le 0.032$, we get $\mathbb{P}(\omega(G(1000, 1/2)) = 15) \ge 0.79$.
 
 ## Computing the clique number
 
-To see the two values, we need the exact clique number of sampled graphs, and a branch and bound search finds it for a few hundred vertices.
+A branch and bound search finds the exact clique number of graphs with a few hundred vertices.
 
 ::: algorithm alg:smm-clique-number (Clique number by branch and bound)
 1. let $R$ be empty, let $P$ be all vertices, and let the best size be 0
@@ -132,10 +128,10 @@ for i := len(order) - 1; i >= 0; i-- {
 }
 ```
 
-The test checks the program against a search over all subsets on 30 small random graphs. It also checks the [[paley-graph|Paley graphs]] (@def:srg-paley-graph) on 13 and 17 vertices, whose clique number is 3. @fig:smm-clique shows the clique numbers of 100 samples of $G(200, 1/2)$. Here $k_0 = 11$, with $f(11) = 10.76$ and $f(12) = 0.083$, so $n = 200$ is good, and 94 of the 100 graphs have $\omega = 11$.
+The test checks the program against a search over all subsets on 30 small random graphs. It also checks the [[paley-graph|Paley graphs]] (@def:srg-paley-graph) on 13 and 17 vertices, whose clique number is 3. @fig:smm-clique shows the clique numbers of 100 samples of $G(200, 1/2)$, drawn by a Python program with seed 6. Here $k_0 = 11$, with $f(11) = 10.76$ and $f(12) = 0.083$, so $n = 200$ is good, and 94 of the 100 graphs have $\omega = 11$.
 
 ::: figure fig:smm-clique {fig=d4-smm-clique width=0.6}
-The clique numbers of 100 sampled graphs $G(200, 1/2)$: 4 have $\omega = 10$, 94 have $\omega = 11$ and 2 have $\omega = 12$.
+The clique numbers of 100 sampled graphs $G(200, 1/2)$: 4 have $\omega = 10$, 94 have $\omega = 11$ and 2 have $\omega = 12$ (seed 6).
 :::
 
 ::: check chk:smm-clique

@@ -2,12 +2,11 @@
 title: A large mean is not enough
 ---
 
-For a random variable $X$ with values in $\{0, 1, 2, \dots\}$, the first moment method gives $\mathbb{P}(X > 0) \le \mathbb{E} X$ (@eq:fmm-first-moment). A large mean gives no bound of this kind (@sec:fmm-limits). We need a second number that tells how far $X$ is from its mean.
+For a count $X$, the first moment method gives $\mathbb{P}(X > 0) \le \mathbb{E} X$ (@eq:fmm-first-moment), but a large mean gives no lower bound (@sec:fmm-limits). The variance gives one.
 
 ## The second moment bound
 
-The [[variance|variance]] $\operatorname{Var} X = \mathbb{E}[(X - \mathbb{E} X)^2] = \mathbb{E}[X^2] - (\mathbb{E} X)^2$ measures the spread of $X$ around its mean. Chebyshev's inequality (@thm:chebyshev-inequality, and @thm:chebyshev-finite for finite spaces) says that, for each $t > 0$,
-$$ \mathbb{P}\bigl(\lvert X - \mathbb{E} X \rvert \ge t\bigr) \le \frac{\operatorname{Var} X}{t^2} . $$
+The [[variance|variance]] $\operatorname{Var} X = \mathbb{E}[(X - \mathbb{E} X)^2] = \mathbb{E}[X^2] - (\mathbb{E} X)^2$ measures the spread of $X$ around its mean. Chebyshev's inequality (@thm:chebyshev-inequality) says that $\mathbb{P}(\lvert X - \mathbb{E} X \rvert \ge t) \le \operatorname{Var} X / t^2$ for each $t > 0$.
 
 ::: theorem thm:smm-second-moment (The second moment bound)
 Let $X$ be a random variable with $\mathbb{E}[X^2] < \infty$ and $\mathbb{E} X > 0$. Then
@@ -28,7 +27,7 @@ The **second moment method** proves that a count is positive whp in three steps.
 
 The second step is the main work. Let $X = \sum_{i \in I} \mathbf{1}_{A_i}$ count the events $A_i$ that occur, for a finite set $I$ of indices. By the formula for the variance of a sum (@thm:variance-of-sum),
 $$ \operatorname{Var} X = \sum_{i \in I} \operatorname{Var} \mathbf{1}_{A_i} + \sum_{i \ne j} \operatorname{Cov}(\mathbf{1}_{A_i}, \mathbf{1}_{A_j}) , $$
-where the second sum is over the ordered pairs of distinct indices. Each variance is $\mathbb{P}(A_i)(1 - \mathbb{P}(A_i)) \le \mathbb{P}(A_i)$. The [[covariance|covariance]] of two indicators is $\mathbb{P}(A_i \cap A_j) - \mathbb{P}(A_i) \mathbb{P}(A_j)$. It is 0 when $A_i$ and $A_j$ are independent, so all covariances vanish for [[pairwise-independent|pairwise independent]] events (@prop:indep-variance-pairwise).
+where the second sum is over the ordered pairs of distinct indices. All covariances vanish for [[pairwise-independent|pairwise independent]] events (@prop:indep-variance-pairwise).
 
 ::: definition def:smm-delta (The sum over dependent pairs)
 Let $(A_i)_{i \in I}$ be events, for a finite set $I$. Let $\sim$ be a symmetric relation on $I$, with $i \not\sim i$, such that $A_i$ and $A_j$ are independent whenever $i \ne j$ and $i \not\sim j$. Then
@@ -45,7 +44,7 @@ So, if $\mu > 0$, then $\mathbb{P}(X = 0) \le 1/\mu + \Delta / \mu^2$.
 :::
 
 ::: proof
-Linearity of expectation gives $\mathbb{E} X = \mu$. In the formula for $\operatorname{Var} X$ above, each variance is at most $\mathbb{P}(A_i)$, and their sum is at most $\mu$. For a pair $i \ne j$ with $i \not\sim j$, the events are independent, so the covariance is 0. For a pair with $i \sim j$, the covariance is $\mathbb{P}(A_i \cap A_j) - \mathbb{P}(A_i) \mathbb{P}(A_j) \le \mathbb{P}(A_i \cap A_j)$. The sum of these terms is at most $\Delta$. This proves @eq:smm-var-delta. The last claim is @eq:smm-second-moment with $\mathbb{E} X = \mu$.
+Linearity of expectation gives $\mathbb{E} X = \mu$. In the formula for $\operatorname{Var} X$ above, each variance is $\mathbb{P}(A_i)(1 - \mathbb{P}(A_i)) \le \mathbb{P}(A_i)$, and their sum is at most $\mu$. For a pair $i \ne j$ with $i \not\sim j$, the events are independent, so the covariance is 0. For a pair with $i \sim j$, the covariance is $\mathbb{P}(A_i \cap A_j) - \mathbb{P}(A_i) \mathbb{P}(A_j) \le \mathbb{P}(A_i \cap A_j)$. The sum of these terms is at most $\Delta$. This proves @eq:smm-var-delta. The last claim is @eq:smm-second-moment with $\mathbb{E} X = \mu$.
 :::
 
 So the count is positive whp when
@@ -60,13 +59,13 @@ Two 4-sets $S$ (solid edges) and $T$ (dashed edges) of vertices in $G(n, p)$. (a
 
 For the number $X$ of copies of $K_4$ in $G(100, p)$, the mean and the second moment have exact formulas. Two 4-sets with $s$ common vertices span $12 - \binom{s}{2}$ edges, and there are $\binom{100}{4} \binom{4}{s} \binom{96}{4 - s}$ ordered pairs of them. So
 $$ \mathbb{E}[X^2] = \sum_{s = 0}^{4} \binom{100}{4} \binom{4}{s} \binom{96}{4 - s} \, p^{12 - \binom{s}{2}} . $$
-@fig:smm-chebyshev compares three bounds on $\mathbb{P}(X = 0)$ for $p = c \cdot 100^{-2/3}$. For $c = 2$ the mean is $2.51$ and @eq:smm-second-moment gives $\mathbb{P}(X = 0) \le 0.589$. For $c = 3$ the mean is $28.59$ and the bound is $0.114$. For $c = 4$ it is $0.052$.
+@fig:smm-chebyshev compares three bounds on $\mathbb{P}(X = 0)$ for $p = c \cdot 100^{-2/3}$. For $c = 2$ the mean is $2.51$ and @eq:smm-second-moment gives $\mathbb{P}(X = 0) \le 0.589$. For $c = 3$ the mean is $28.59$ and the bound is $0.114$.
 
 ::: figure fig:smm-chebyshev {fig=d4-smm-chebyshev width=1}
-Bounds on the probability that $G(100, p)$ has no $K_4$, for $p = c \cdot 100^{-2/3}$. The first moment gives the lower bound $1 - \mathbb{E} X$. @thm:smm-second-moment gives the upper bound $\operatorname{Var} X / (\mathbb{E} X)^2$, which falls to $0.052$ at $c = 4$. The lower curve $\operatorname{Var} X / \mathbb{E}[X^2]$ is the bound of @sec:smm-paley. The dots are the fractions of 400 sampled graphs with no $K_4$.
+Bounds on the probability that $G(100, p)$ has no $K_4$, for $p = c \cdot 100^{-2/3}$. The first moment gives the lower bound $1 - \mathbb{E} X$. @thm:smm-second-moment gives the upper bound $\operatorname{Var} X / (\mathbb{E} X)^2$, which falls to $0.052$ at $c = 4$. The lower of the two upper bounds, $\operatorname{Var} X / \mathbb{E}[X^2]$, is the bound of @sec:smm-paley. The dots are the fractions of 400 sampled graphs with no $K_4$ (seed 4).
 :::
 
-Near $c = 1.5$ neither moment decides. Chapter 4 finds the limit there, and Chapter 9 proves it.
+Near $c = 1.5$ neither moment decides.
 
 ::: check chk:smm-opening
 1. A random variable $X \ge 0$ has $\mathbb{E} X = 10$ and $\operatorname{Var} X = 20$. What does @thm:smm-second-moment say about $\mathbb{P}(X = 0)$ and about $\mathbb{P}(5 < X < 15)$?

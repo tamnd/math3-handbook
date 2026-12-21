@@ -125,7 +125,7 @@ Follow the proof of @thm:smm-hardy-ramanujan with $K = N^{1/10}$ and $X = \sum_{
 :::
 
 ::: solution exr:smm-subset-vectors
-Let $Y = \sum_i \varepsilon_i v_i$ with independent fair $\varepsilon_i \in \{0, 1\}$. Each coordinate $Y_c$ has the variance $\sigma_c^2 = \frac14 \sum_i v_{i,c}^2 \le k n^2 / 4$. By Chebyshev's inequality and the union bound, the probability that $\lvert Y_c - \mathbb{E} Y_c \rvert \ge \lambda \sigma_c$ for some $c$ is at most $d/\lambda^2$. Take $\lambda = \sqrt{2d}$, so this is at most $1/2$. The box $\{ y : \lvert y_c - \mathbb{E} Y_c \rvert < \lambda \sigma_c \text{ for all } c \}$ contains at most $\prod_c (2 \lambda \sigma_c + 1) \le (\sqrt{2dk} \, n + 1)^d$ integer points, and $Y$ takes each value with probability $2^{-k}$ or 0. So $1/2 \le 2^{-k} (\sqrt{2dk} \, n + 1)^d$.
+Let $Y = \sum_i \varepsilon_i v_i$ with independent fair $\varepsilon_i \in \{0, 1\}$. Each coordinate $Y_c$ has the variance $\sigma_c^2 = \frac14 \sum_i v_{i,c}^2 \le k n^2 / 4$. By Chebyshev's inequality and the union bound, the probability that $\lvert Y_c - \mathbb{E} Y_c \rvert > \lambda \sigma_c$ for some $c$ is at most $d/\lambda^2$. This holds also when $\sigma_c = 0$, since then $Y_c$ is constant. Take $\lambda = \sqrt{2d}$, so this is at most $1/2$. The closed box $\{ y : \lvert y_c - \mathbb{E} Y_c \rvert \le \lambda \sigma_c \text{ for all } c \}$ has probability at least $1/2$. It contains at most $\prod_c (2 \lambda \sigma_c + 1) \le (\sqrt{2dk} \, n + 1)^d$ integer points, and $Y$ takes each value with probability $2^{-k}$ or 0. So $1/2 \le 2^{-k} (\sqrt{2dk} \, n + 1)^d$.
 :::
 
 ::: solution exr:smm-c4-threshold

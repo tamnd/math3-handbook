@@ -100,8 +100,10 @@ func TestCliqueNumber(t *testing.T) {
 			t.Fatalf("graph %d: branch and bound gives %d, the search of all sets gives %d", i, a, b)
 		}
 	}
-	// A clique planted on 15 of 120 vertices; G(120, 1/2) by itself has a clique of 15 vertices with probability
-	// at most C(120, 15) 2^-105 < 10^-12, so the clique number is 15.
+	// A clique planted on the vertices 30 to 44 of G(120, 1/2). The mean number of cliques of 16 vertices is
+	// below 0.004, and almost all of it comes from an outside vertex joined to all 15 planted vertices
+	// (105 * 2^-15 < 0.0033). The seed is fixed, so the test is deterministic, and for this seed the clique
+	// number is 15.
 	g := Random(120, 0.5, rng)
 	for u := 30; u < 45; u++ {
 		for v := u + 1; v < 45; v++ {

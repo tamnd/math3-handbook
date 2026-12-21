@@ -77,7 +77,7 @@ Let $P$ be a set of primes such that $S(x) = \sum_{p \in P, \, p \le x} 1/p$ ten
 :::
 
 ::: exercise exr:smm-subset-vectors {level=3}
-Let $v_1, \dots, v_k$ be vectors in $\{0, 1, \dots, n\}^d$ whose $2^k$ subset sums are all different. Adapt the proof of @thm:smm-subset-sums: apply Chebyshev's inequality to each coordinate of a random subset sum, and use the union bound. Prove that $2^{k - 1} \le (\sqrt{2d k} \, n + 1)^d$.
+Let $v_1, \dots, v_k$ be vectors in $\{0, 1, \dots, n\}^d$ whose $2^k$ subset sums are all different. Adapt the proof of @thm:smm-subset-sums: apply Chebyshev's inequality to each coordinate of a random subset sum, use a closed box, and use the union bound. Prove that $2^{k - 1} \le (\sqrt{2d k} \, n + 1)^d$.
 :::
 
 ::: exercise exr:smm-c4-threshold {level=3}

@@ -16,9 +16,7 @@ For example, $\{3, 5, 6, 7\}$ has distinct subset sums, and $\{1, 2, 3\}$ does n
 
 ## Counting and the second moment
 
-The first bound comes from counting. All $2^k$ sums of a set in $[n]$ lie in $\{0, 1, \dots, kn\}$, and they are different, so $2^k \le kn + 1$. Thus $n \ge (2^k - 1)/k$, and taking logarithms gives
-$$ k \le \log_2 n + \log_2 \log_2 n + O(1) . $$
-But most sums lie near the middle. A random subset has a sum with mean $\frac12 \sum x_i$ and a standard deviation of the order $n \sqrt{k}$, not $nk$. Chebyshev's inequality makes this precise.
+The first bound comes from counting. All $2^k$ sums of a set in $[n]$ lie in $\{0, 1, \dots, kn\}$, and they are different, so $2^k \le kn + 1$. Thus $n \ge (2^k - 1)/k$, and taking logarithms gives $k \le \log_2 n + \log_2 \log_2 n + O(1)$. But most sums lie near the middle. A random subset has a sum with mean $\frac12 \sum x_i$ and a standard deviation of the order $n \sqrt{k}$, not $nk$. Chebyshev's inequality makes this precise.
 
 ::: theorem thm:smm-subset-sums (Erdős and Moser)
 If $\{x_1, \dots, x_k\} \subseteq [n]$ has distinct subset sums, then
@@ -27,9 +25,7 @@ So $k \le \log_2 n + \frac12 \log_2 \log_2 n + O(1)$.
 :::
 
 ::: proof
-Let $\varepsilon_1, \dots, \varepsilon_k$ be independent, each equal to 0 or 1 with probability $1/2$, and let $X = \sum_i \varepsilon_i x_i$ be the sum of a uniform random subset. Its mean is $m = \frac12 \sum_i x_i$. The terms are independent and $\operatorname{Var}(\varepsilon_i x_i) = x_i^2/4$, so
-$$ \sigma^2 = \operatorname{Var} X = \frac14 \sum_{i = 1}^{k} x_i^2 \le \frac{k n^2}{4} . $$
-Let $\lambda > 1$. By Chebyshev's inequality, $\mathbb{P}(\lvert X - m \rvert < \lambda \sigma) \ge 1 - 1/\lambda^2$. Now we count. The sums are different, so $X$ takes each integer value with probability $2^{-k}$ or 0. The open interval of length $2 \lambda \sigma$ around $m$ contains at most $2 \lambda \sigma + 1$ integers. So
+Let $\varepsilon_1, \dots, \varepsilon_k$ be independent, each equal to 0 or 1 with probability $1/2$, and let $X = \sum_i \varepsilon_i x_i$ be the sum of a uniform random subset. Its mean is $m = \frac12 \sum_i x_i$. The terms are independent and $\operatorname{Var}(\varepsilon_i x_i) = x_i^2/4$, so $\sigma^2 = \operatorname{Var} X = \frac14 \sum_{i = 1}^{k} x_i^2 \le k n^2 / 4$. Let $\lambda > 1$. By Chebyshev's inequality, $\mathbb{P}(\lvert X - m \rvert < \lambda \sigma) \ge 1 - 1/\lambda^2$. Now we count. The sums are different, so $X$ takes each integer value with probability $2^{-k}$ or 0. The open interval of length $2 \lambda \sigma$ around $m$ contains at most $2 \lambda \sigma + 1$ integers. So
 $$ 1 - \frac{1}{\lambda^2} \le \mathbb{P}(\lvert X - m \rvert < \lambda \sigma) \le \frac{2 \lambda \sigma + 1}{2^k} \le \frac{\lambda n \sqrt{k} + 1}{2^k} . $$
 Take $\lambda = \sqrt{3}$, so that $1 - 1/\lambda^2 = 2/3$. Then $2^{k + 1}/3 \le \sqrt{3k} \, n + 1$, which is @eq:smm-subset-bound.
 
@@ -38,7 +34,7 @@ For the second claim, take logarithms in $2^{k + 1} \le 3 \sqrt{3k} \, n + 3 \le
 
 For $k = 1, \dots, 7$, the bound @eq:smm-subset-bound on the least largest element is $0.19$, $0.68$, $1.44$, $2.79$, $5.25$, $9.82$ and $18.40$. The true values are 1, 2, 4, 7, 13, 24 and 44. The bound grows like $2^k / \sqrt{k}$, while the ratio of the true value to $2^k$ falls slowly, from $1/2$ to $0.34$.
 
-P. Erdős and L. Moser proved this bound. Erdős conjectured that the least largest element is at least $c \, 2^k$ for a constant $c > 0$, and the conjecture is open. J. H. Conway and R. K. Guy found a sequence of sets with distinct subset sums in 1968. Their largest elements are 1, 2, 4, 7, 13, 24, 44, 84, 161, 309, and so on, and they are less than $2^k/3$ for $8 \le k \le 14$. So the truth lies between $c \, 2^k / \sqrt{k}$ and $2^k / 3$ for these $k$.
+Erdős conjectured that the least largest element is at least $c \, 2^k$ for a constant $c > 0$, and the conjecture is open. The sets of Conway and Guy have the largest elements 1, 2, 4, 7, 13, 24, 44, 84, 161, 309, and so on, less than $2^k/3$ for $8 \le k \le 14$.
 
 ## Search for the least largest element
 
@@ -63,7 +59,7 @@ if count(and(moved, sums)) > 0 {
 }
 ```
 
-The test checks `MinLargest` for $k \le 7$, and it checks that `DistinctSums` accepts $\{3, 5, 6, 7\}$ and rejects $\{1, 2, 3\}$. The time of the search grows fast with $k$.
+The test checks `MinLargest` for $k \le 7$, and it checks that `DistinctSums` accepts $\{3, 5, 6, 7\}$ and rejects $\{1, 2, 3\}$.
 
 ::: check chk:smm-subset-sums
 1. Does $\{2, 3, 4\}$ have distinct subset sums? Does $\{2, 3, 5\}$?

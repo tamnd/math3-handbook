@@ -31,24 +31,20 @@ Let $L = \ln \ln N$ and $K = N^{1/10}$. For a prime $p$, let $X_p$ be the indica
 
 First we compare $X$ with $\omega(n)$. The number $X$ counts some of the distinct prime factors of $n$, so $X \le \omega(n)$. A product of 10 primes larger than $K$ is larger than $K^{10} = N \ge n$. So $n$ has at most 9 distinct prime factors larger than $K$, and $\omega(n) - 9 \le X \le \omega(n)$.
 
-Next the mean. Exactly $\lfloor N/p \rfloor$ integers in $[N]$ are multiples of $p$, so
-$$ \frac{1}{p} - \frac{1}{N} \le \mathbb{E} X_p = \frac{\lfloor N/p \rfloor}{N} \le \frac{1}{p} . $$
-There are at most $K$ primes up to $K$, and $K/N \le 1$. By @eq:smm-mertens, with $\ln \ln K = L - \ln 10$,
-$$ \mathbb{E} X = \sum_{p \le K} \frac{1}{p} + O(1) = L + O(1) . $$
+Next the mean. Exactly $\lfloor N/p \rfloor$ integers in $[N]$ are multiples of $p$, so $1/p - 1/N \le \mathbb{E} X_p = \lfloor N/p \rfloor / N \le 1/p$. There are at most $K$ primes up to $K$, and $K/N \le 1$. By @eq:smm-mertens, with $\ln \ln K = L - \ln 10$, we get $\mathbb{E} X = \sum_{p \le K} 1/p + O(1) = L + O(1)$.
+
 Then the variance. Each $\operatorname{Var} X_p \le \mathbb{E} X_p \le 1/p$. For distinct primes $p$ and $q$, both divide $n$ exactly when $pq \mid n$, so $\mathbb{E}[X_p X_q] = \lfloor N/(pq) \rfloor / N \le 1/(pq)$. With the lower bound on the means,
 $$ \operatorname{Cov}(X_p, X_q) \le \frac{1}{pq} - \Bigl(\frac{1}{p} - \frac{1}{N}\Bigr)\Bigl(\frac{1}{q} - \frac{1}{N}\Bigr) \le \frac{1}{N} \Bigl(\frac{1}{p} + \frac{1}{q}\Bigr) \le \frac{2}{N} . $$
-There are at most $K^2$ ordered pairs $(p, q)$, so the covariances add up to at most $2K^2/N = 2N^{-4/5}$. By @thm:variance-of-sum,
-$$ \operatorname{Var} X \le \sum_{p \le K} \frac{1}{p} + 2 N^{-4/5} = L + O(1) . $$
+There are at most $K^2$ ordered pairs $(p, q)$, so the covariances add up to at most $2K^2/N = 2N^{-4/5}$. By @thm:variance-of-sum, $\operatorname{Var} X \le \sum_{p \le K} 1/p + 2 N^{-4/5} = L + O(1)$.
+
 Choose a constant $C$ with $\lvert \mathbb{E} X - L \rvert \le C$ for all large $N$. If $\lvert \omega(n) - L \rvert > g \sqrt{L}$, with $g = g(N)$, then
 $$ \lvert X - \mathbb{E} X \rvert \ge \lvert \omega(n) - L \rvert - 9 - C > g \sqrt{L} - 9 - C \ge \tfrac12 g \sqrt{L} $$
-for all large $N$. Chebyshev's inequality bounds the probability of this event by
-$$ \frac{\operatorname{Var} X}{g^2 L / 4} \le \frac{4 (L + O(1))}{g^2 L} \to 0 . $$
-For $\Omega(n)$, note that $\Omega(n) - \omega(n) = \sum_p \sum_{a \ge 2} \mathbf{1}[p^a \mid n]$, and $\mathbb{P}(p^a \mid n) \le p^{-a}$. So
-$$ \mathbb{E}[\Omega(n) - \omega(n)] \le \sum_p \sum_{a \ge 2} p^{-a} = \sum_p \frac{1}{p (p - 1)} \le \sum_{m \ge 2} \frac{1}{m (m - 1)} = 1 . $$
-By Markov's inequality (@thm:markov-inequality), $\mathbb{P}(\Omega(n) - \omega(n) > \frac12 g \sqrt{L}) \le 2/(g \sqrt{L}) \to 0$. Together with the claim for $\omega(n)$, with $g/2$ in place of $g$, this proves the claim for $\Omega(n)$.
+for all large $N$. Chebyshev's inequality bounds the probability of this event by $4 \operatorname{Var} X / (g^2 L) \le 4 (L + O(1)) / (g^2 L) \to 0$.
+
+For $\Omega(n)$, note that $\Omega(n) - \omega(n) = \sum_p \sum_{a \ge 2} \mathbf{1}[p^a \mid n]$, and $\mathbb{P}(p^a \mid n) \le p^{-a}$. So $\mathbb{E}[\Omega(n) - \omega(n)] \le \sum_p \sum_{a \ge 2} p^{-a} = \sum_p 1/(p (p - 1)) \le \sum_{m \ge 2} 1/(m (m - 1)) = 1$. By Markov's inequality (@thm:markov-inequality), $\mathbb{P}(\Omega(n) - \omega(n) > \frac12 g \sqrt{L}) \le 2/(g \sqrt{L}) \to 0$. Together with the claim for $\omega(n)$, with $g/2$ in place of $g$, this proves the claim for $\Omega(n)$.
 :::
 
-G. H. Hardy and S. Ramanujan proved this theorem in 1917 [@hardyramanujan1917], and P. Turán gave the proof above in 1934 [@turan1934]. One says that $\ln \ln n$ is the normal order of $\omega(n)$ and of $\Omega(n)$.
+G. H. Hardy and S. Ramanujan proved this theorem in 1917 [@hardyramanujan1917], and P. Turán gave the proof above in 1934 [@turan1934].
 
 ## The normal law
 
@@ -61,8 +57,6 @@ The same holds for $\Omega(n)$.
 :::
 
 P. Erdős and M. Kac proved it in 1940 [@erdoskac1940], and we do not prove it. The events $p \mid n$ behave like independent events with the probabilities $1/p$, and the central limit theorem holds for sums of such indicators.
-
-The convergence is slow. For $N = 10^6$, the variance of $\omega(n)$ is $0.981$, against $\ln \ln N = 2.63$. Only 0.23 percent of the $n \le 10^6$ have $\lvert \omega(n) - \ln \ln N \rvert > 2 \sqrt{\ln \ln N}$.
 
 ## A sieve for the counts
 

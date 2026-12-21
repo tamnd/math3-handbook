@@ -34,7 +34,7 @@ So $n^{-2/3}$ is a threshold for the property "contains a $K_4$". Above it, almo
 @fig:smm-k4 shows $\mathbb{P}(X > 0)$ near the threshold for three values of $n$. The three curves are close, so the probability depends mainly on $c = p \, n^{2/3}$.
 
 ::: figure fig:smm-k4 {fig=d4-smm-k4 width=1}
-The fraction of 200 sampled graphs $G(n, p)$ with $p = c \, n^{-2/3}$ that contain a $K_4$, for $n = 50$, 100 and 200, and $c = 0.5, 0.75, \dots, 3$. The fractions rise from 0 near $c = 1$ to 1 near $c = 2.5$. The dashed curve is $1 - \exp(-c^6/24)$.
+The fraction of 200 sampled graphs $G(n, p)$ with $p = c \, n^{-2/3}$ that contain a $K_4$, for $n = 50$, 100 and 200, and $c = 0.5, 0.75, \dots, 3$. The fractions rise from 0 near $c = 1$ to 1 near $c = 2.5$. The dashed curve is $1 - \exp(-c^6/24)$ (seed 5).
 :::
 
 At $p = c \, n^{-2/3}$ with $c$ fixed, the count tends to a Poisson law with mean $c^6/24$, so the probability of a $K_4$ tends to $1 - e^{-c^6/24}$, the dashed curve. Chapter 4 states this limit, and Chapter 9 proves it.
@@ -43,9 +43,7 @@ At $p = c \, n^{-2/3}$ with $c$ fixed, the count tends to a Poisson law with mea
 
 The same argument works for any fixed graph $H$ with $v$ vertices and $e \ge 1$ edges. A copy of $H$ in $K_n$ is a subgraph isomorphic to $H$. There are $n (n - 1) \cdots (n - v + 1) / a_H$ copies, where $a_H$ is the number of automorphisms of $H$. So the number $X_H$ of copies of $H$ in $G(n, p)$ has the mean
 $$ \mathbb{E} X_H = \frac{n (n - 1) \cdots (n - v + 1)}{a_H} \, p^e , $$ {#eq:smm-xh-mean}
-which is of the order $n^v p^e$. It tends to 0 when $p \ll n^{-v/e}$, so then $X_H = 0$ whp. For $K_4$, $v/e = 4/6 = 2/3$. For a triangle, $v/e = 1$, and @exr:smm-triangle-threshold proves that $n^{-1}$ is the threshold. When a part of $H$ is denser than $H$ itself, the threshold is larger than $n^{-v/e}$, and @sec:smm-limits gives an example. Chapter 4 finds the threshold of every fixed graph.
-
-P. Erdős and A. Rényi found these thresholds in 1960 [@erdosrenyi1960] for the graphs in which no part is denser than the whole graph.
+which is of the order $n^v p^e$. It tends to 0 when $p \ll n^{-v/e}$, so then $X_H = 0$ whp. For $K_4$, $v/e = 4/6 = 2/3$. For a triangle, $v/e = 1$, and @exr:smm-triangle-threshold proves that $n^{-1}$ is the threshold. When a part of $H$ is denser than $H$ itself, the threshold is larger than $n^{-v/e}$, and @sec:smm-limits gives an example.
 
 ## Counting the copies
 

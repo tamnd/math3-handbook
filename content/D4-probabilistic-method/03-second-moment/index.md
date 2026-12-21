@@ -4,15 +4,13 @@ title: The second moment method
 
 Suppose that the mean number of copies of $K_4$ in a random graph is large. Does the graph have a copy of $K_4$ with probability close to 1? @sec:fmm-limits showed that a large mean does not decide this, since a count can be huge on a rare event.
 
-@fig:smm-opening shows the number $X$ of copies of $K_4$ in 1000 samples of $G(n, p)$ with $n = 100$. For $p = 2 \cdot 100^{-2/3}$ the mean is $2.51$, and about one graph in ten has no $K_4$. For $p = 3 \cdot 100^{-2/3}$ the mean is $28.59$, and each of the 1000 graphs has a $K_4$.
+@fig:smm-opening shows $X$ in 1000 samples of $G(100, p)$. With the mean $2.51$, about one graph in ten has no $K_4$. With the mean $28.59$, each graph has one.
 
 ::: figure fig:smm-opening {fig=d4-smm-opening width=1}
-The number $X$ of copies of $K_4$ in 1000 samples of $G(100, p)$. (a) For $p = 2 \cdot 100^{-2/3}$, the mean is $2.51$ and 105 samples have $X = 0$. (b) For $p = 3 \cdot 100^{-2/3}$, the mean is $28.59$, the counts lie between 5 and 66, and no sample has $X = 0$. The dashed lines mark the means.
+The number $X$ of copies of $K_4$ in 1000 samples of $G(100, p)$. (a) For $p = 2 \cdot 100^{-2/3}$, the mean is $2.51$ and 105 samples have $X = 0$. (b) For $p = 3 \cdot 100^{-2/3}$, the mean is $28.59$, the counts lie between 5 and 66, and no sample has $X = 0$. The dashed lines mark the means (Python seed 3).
 :::
 
-Chebyshev's inequality bounds the probability that $X$ is far from its mean, and 0 is at the distance $\mathbb{E} X$ from the mean. So
-$$ \mathbb{P}(X = 0) \le \frac{\operatorname{Var} X}{(\mathbb{E} X)^2} . $$
-When the variance is small against the square of the mean, the count is positive with high probability. The chapter applies this to prime factors, distinct subset sums, the threshold of $K_4$ and the clique number of $G(n, 1/2)$, and it shows where the method fails.
+Chebyshev's inequality bounds the probability that $X$ is far from its mean, and 0 is at the distance $\mathbb{E} X$ from the mean. So $\mathbb{P}(X = 0) \le \operatorname{Var} X / (\mathbb{E} X)^2$. When the variance is small against the square of the mean, the count is positive with high probability. The chapter applies this to prime factors, distinct subset sums, the threshold of $K_4$ and the clique number of $G(n, 1/2)$, and it shows where the method fails.
 
 ## Goals
 
