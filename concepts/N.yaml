@@ -8403,3 +8403,74 @@
     vi: []
   home: N8/02-convergence-summability/07-fejr-gibbs
   prerequisites: [dirichlet-kernel, uniform-convergence, fejer-kernel]
+# N7 Functional Analysis, Chapter 10: The spectral theorem for compact self-adjoint operators.
+- id: compact-spectral-theorem
+  term:
+    en: spectral theorem for compact self-adjoint operators
+    vi: định lý phổ cho toán tử tự liên hợp compact
+  forms:
+    en: [spectral theorem for compact operators]
+    vi: [định lý phổ cho toán tử compact]
+  home: N7/10-compact-spectral-theorem/02-cst-theorem
+  prerequisites: [compact-operator, self-adjoint-operator, eigenvalue, spectral-decomposition]
+  mathlib: ContinuousLinearMap.orthogonalComplement_iSup_eigenspaces_eq_bot
+- id: min-max-principle-compact
+  term:
+    en: min-max principle for compact operators
+    vi: nguyên lý min-max cho toán tử compact
+  forms:
+    en: [min-max principle]
+    vi: [nguyên lý min-max]
+  home: N7/10-compact-spectral-theorem/03-cst-min-max
+  prerequisites: [compact-spectral-theorem, rayleigh-quotient]
+  mathlib: none
+- id: hilbert-schmidt-operator
+  term:
+    en: Hilbert-Schmidt operator
+    vi: toán tử Hilbert-Schmidt
+  forms:
+    en: [Hilbert-Schmidt operators]
+    vi: [các toán tử Hilbert-Schmidt]
+  home: N7/10-compact-spectral-theorem/05-cst-hilbert-schmidt
+  prerequisites: [compact-operator, complete-orthonormal-system, singular-value]
+  mathlib: none
+- id: mercer-kernel
+  term:
+    en: Mercer kernel
+    vi: hạch Mercer
+  forms:
+    en: [Mercer kernels]
+    vi: [các hạch Mercer]
+  home: N7/10-compact-spectral-theorem/06-cst-mercer
+  prerequisites: [integral-operator, positive-semidefinite, positive-operator]
+  mathlib: none
+- id: mercer-theorem
+  term:
+    en: Mercer's theorem
+    vi: định lý Mercer
+  forms:
+    en: [theorem of Mercer]
+    vi: [định lý của Mercer]
+  home: N7/10-compact-spectral-theorem/06-cst-mercer
+  prerequisites: [mercer-kernel, compact-spectral-theorem]
+  mathlib: none
+- id: trace-class-operator
+  term:
+    en: trace class operator
+    vi: toán tử lớp vết
+  forms:
+    en: [trace class operators, trace class]
+    vi: [các toán tử lớp vết, lớp vết]
+  home: N7/10-compact-spectral-theorem/06-cst-mercer
+  prerequisites: [singular-value, hilbert-schmidt-operator, trace]
+  mathlib: none
+- id: hilbert-schmidt-theorem
+  term:
+    en: Hilbert-Schmidt theorem
+    vi: định lý Hilbert-Schmidt
+  forms:
+    en: [theorem of Hilbert and Schmidt]
+    vi: [định lý của Hilbert và Schmidt]
+  home: N7/10-compact-spectral-theorem/07-cst-integral-equations
+  prerequisites: [compact-spectral-theorem, integral-operator]
+  mathlib: none

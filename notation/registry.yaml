@@ -317,6 +317,8 @@ symbols:
         meaning: the set of the out-neighbors of a vertex v of a directed graph, the heads of the arcs from v, as N^+(v)
       - meaning: the common neighborhood of a set S of vertices, the vertices adjacent to every vertex of S, with N(empty set) = V(G)
         scope: D4/06-dependent-random-choice
+      - scope: N7/10-compact-spectral-theorem
+        meaning: the number N(t) of eigenvalues lambda <= t of a string or a membrane
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -1769,6 +1771,8 @@ symbols:
         meaning: a norm named by its subscript, the p-norm of a vector, the operator norm of a matrix, the Frobenius norm with F, a Schatten norm with S_p, a Ky Fan norm with (k) and the dual norm with D
       - scope: N6/08-lp-spaces
         meaning: the L^p norm of a function f named by its subscript, with \infty the essential supremum of |f|
+      - scope: N7/10-compact-spectral-theorem
+        meaning: a norm named by its subscript, the Hilbert-Schmidt norm with HS and the L^2 norm of a kernel with L^2
   - latex: 'B_{.} .'
     meaning: the Bernstein polynomial of degree n of a function f on [0, 1], as B_n f
     concept: bernstein-polynomial
@@ -3711,6 +3715,8 @@ symbols:
         meaning: the group mu_n of n-th roots of 1 in an algebraic closure
       - scope: D4/08-correlation-inequalities
         meaning: a measure on the subsets of [n], as the product measure mu_p with the probabilities p_i
+      - scope: N7/10-compact-spectral-theorem
+        meaning: the nonzero eigenvalues mu_n of a compact self-adjoint operator, ordered by decreasing modulus
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -5963,6 +5969,8 @@ symbols:
         meaning: the step s_k = x_{k+1} - x_k of a quasi-Newton method
       - scope: C4/10-proximal-methods
         meaning: the dual residual s_k = rho A^T B (z_k - z_{k-1}) of ADMM
+      - scope: N7/10-compact-spectral-theorem
+        meaning: the singular values s_n(T) of a compact operator, the square roots of the eigenvalues of T* T
   - latex: '\tilde{T}_{.}'
     meaning: the (k + 1) by k tridiagonal matrix of the relation A V_k = V_{k+1} tilde T_k of Lanczos or of the biorthogonalization
     concept: lanczos-biorthogonalization
