@@ -8,7 +8,7 @@ The second way to repeat the bracket takes the bracket with all of $L$ at each s
 Let $L$ be a Lie algebra. Put $L^0 = L$ and $L^{i+1} = [L, L^i]$ for $i \ge 0$. The chain $L = L^0 \supseteq L^1 \supseteq L^2 \supseteq \dots$ is the **lower central series of a Lie algebra** $L$.
 :::
 
-Each $L^i$ is an ideal, by the remark at the start of @sec:nsol-solvable and induction on $i$. The chain goes down: $L^1 \subseteq L^0$, and if $L^i \subseteq L^{i-1}$ then $L^{i+1} = [L, L^i] \subseteq [L, L^{i-1}] = L^i$. A3 writes the lower central series of a group as $\gamma_1(G) = G$ and $\gamma_{i+1}(G) = [G, \gamma_i(G)]$ (@def:solv-lower-central). So our $L^i$ matches $\gamma_{i+1}(G)$, and the index starts at $0$ here, as in [@humphreys1972, Section 3.2] and in Mathlib. @fig:nsol-lower-central-n4 shows the series of $\mathfrak{n}_4$ from @ex:nsol-n4-lower.
+As for the derived series, each $L^i$ is an ideal and the chain goes down. A3 writes the lower central series of a group as $\gamma_1(G) = G$, $\gamma_{i+1}(G) = [G, \gamma_i(G)]$ (@def:solv-lower-central). So $L^i$ matches $\gamma_{i+1}(G)$; our index starts at $0$, as in [@humphreys1972, Section 3.2] and in Mathlib. @fig:nsol-lower-central-n4 shows the series of $\mathfrak{n}_4$ from @ex:nsol-n4-lower.
 
 ::: figure fig:nsol-lower-central-n4 {fig=a9-nsol-lower-central-n4 width=0.9}
 The lower central series of $\mathfrak{n}_4$ as a staircase of the cells above the diagonal of a $4 \times 4$ matrix. The term $L^i$ is the span of the cells of level at least $i + 1$, so the four terms $L^0, L^1, L^2, L^3$ have $6$, $3$, $1$ and $0$ cells.
@@ -18,7 +18,7 @@ The lower central series of $\mathfrak{n}_4$ as a staircase of the cells above t
 A Lie algebra $L$ is a **nilpotent Lie algebra** when $L^n = 0$ for some $n \ge 0$.
 :::
 
-So $L$ is nilpotent when every bracket $[x_1, [x_2, [\dots, [x_n, y] \dots]]]$ of a fixed length $n + 1$ vanishes. A3 calls a group nilpotent when it has a central series (@def:solv-nilpotent). In the same way, $L$ is nilpotent exactly when it has a chain of ideals $L = L_0 \supseteq L_1 \supseteq \dots \supseteq L_n = 0$ with $[L, L_i] \subseteq L_{i+1}$. If such a chain exists, then $L^i \subseteq L_i$ by induction, and the lower central series is such a chain.
+So $L$ is nilpotent when all brackets $[x_1, [x_2, [\dots, [x_n, y] \dots]]]$ vanish. A3 calls a group nilpotent when it has a central series (@def:solv-nilpotent). In the same way, $L$ is nilpotent exactly when it has a chain of ideals $L = L_0 \supseteq L_1 \supseteq \dots \supseteq L_n = 0$ with $[L, L_i] \subseteq L_{i+1}$. If such a chain exists, then $L^i \subseteq L_i$ by induction, and the lower central series is such a chain.
 
 ::: example ex:nsol-nilpotent-examples (Nilpotent and not nilpotent)
 1. An abelian Lie algebra has $L^1 = 0$, so it is nilpotent.
@@ -35,7 +35,7 @@ Input: matrices $x_1, \dots, x_m$ in $\mathfrak{gl}_n(\mathbb{Q})$ whose span $L
 3. Record $|B'|$. If $B'$ is empty or $|B'| = |B|$, stop. Otherwise replace $B$ by $B'$ and go to step 2.
 :::
 
-As for @alg:nsol-derived-series, equal dimensions mean that the series is constant from there on, and then $L$ is not nilpotent. The only change from that algorithm is that the left factor of each bracket runs over the whole basis $A$.
+As before, equal dimensions mean that the series is constant from there on, and then $L$ is not nilpotent.
 
 ```go file=examples/A9/series/series.go region=lower-central
 ```

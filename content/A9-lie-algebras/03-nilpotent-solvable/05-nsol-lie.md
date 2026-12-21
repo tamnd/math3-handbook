@@ -2,7 +2,7 @@
 title: Lie's theorem
 ---
 
-The algebra $\mathfrak{b}_n$ acting on $k^n$ has the common eigenvector $e_1$: each $x \in \mathfrak{b}_n$ has $x e_1 = x_{11} e_1$. The number $x_{11}$ depends linearly on $x$. Lie's theorem says that over $\mathbb{C}$ this is the picture for every solvable Lie algebra of matrices. A common eigenvector of a Lie algebra $L \subseteq \mathfrak{gl}(V)$ is a vector $v \ne 0$ with $xv \in kv$ for every $x \in L$. Then $xv = \lambda(x) v$ for a function $\lambda \colon L \to k$, and $\lambda$ is linear, since $(sx + ty)v = (s\lambda(x) + t\lambda(y))v$.
+Each $x \in \mathfrak{b}_n$ has $x e_1 = x_{11} e_1$, so $e_1$ is a common eigenvector. Lie's theorem says that over $\mathbb{C}$ every solvable Lie algebra of matrices has one. A common eigenvector of a Lie algebra $L \subseteq \mathfrak{gl}(V)$ is a vector $v \ne 0$ with $xv \in kv$ for every $x \in L$. Then $xv = \lambda(x) v$ for a function $\lambda \colon L \to k$, and $\lambda$ is linear, since $(sx + ty)v = (s\lambda(x) + t\lambda(y))v$.
 
 The proof has the shape of the proof of @thm:nsol-engel-common, with an eigenvalue in place of $0$. Its main step is the next lemma, and characteristic $0$ enters in its last line.
 
@@ -59,7 +59,7 @@ $$
 \operatorname{ad} x = \begin{pmatrix} 0 & 0 \\ 0 & 1 \end{pmatrix}, \qquad \operatorname{ad} y = \begin{pmatrix} 0 & 0 \\ -1 & 0 \end{pmatrix},
 $$
 
-since $[x, x] = 0$, $[x, y] = y$, $[y, x] = -y$ and $[y, y] = 0$. Here $[L, L] = \mathbb{C} y$ has codimension $1$, so $K = \mathbb{C} y$. The operator $\operatorname{ad} y$ is nilpotent, with the only eigenvalue $0$, and the common eigenvector $w = y$ of $K$ has $\lambda(y) = 0$. The space $W$ is the kernel of $\operatorname{ad} y$, the line $\mathbb{C} y$. It is invariant under $\operatorname{ad} x$, as the lemma says, since $[x, y] = y$. So $z = x$ has the eigenvector $v = y$ in $W$ with eigenvalue $1$. The common eigenvector is $y$, with $\lambda(x) = 1$ and $\lambda(y) = 0$.
+since $[x, y] = y$. Here $[L, L] = \mathbb{C} y$ has codimension $1$, so $K = \mathbb{C} y$. The operator $\operatorname{ad} y$ is nilpotent, with the only eigenvalue $0$, and the common eigenvector $w = y$ of $K$ has $\lambda(y) = 0$. The space $W$ is the kernel of $\operatorname{ad} y$, the line $\mathbb{C} y$. It is invariant under $\operatorname{ad} x$, as the lemma says, since $[x, y] = y$. So $z = x$ has the eigenvector $v = y$ in $W$ with eigenvalue $1$. The common eigenvector is $y$, with $\lambda(x) = 1$ and $\lambda(y) = 0$.
 :::
 
 The proof is an algorithm when the eigenvalues are rational.
@@ -80,7 +80,7 @@ In step 6, $q(z)u \ne 0$, since $q$ has smaller degree than $m$, and $(z - c)q(z
 ```go file=examples/A9/series/series.go region=common-eigenvector
 ```
 
-The tests run it on $\mathfrak{b}_n$ acting on $\mathbb{Q}^n$, where the answer is a multiple of $e_1$, on @ex:nsol-lie-r2, and on $\operatorname{ad} \mathfrak{b}_3$. On $\mathfrak{sl}_2$ it reports in step 2 that $[L, L] = L$.
+The tests run it on $\mathfrak{b}_n$ acting on $\mathbb{Q}^n$, on @ex:nsol-lie-r2 and on $\operatorname{ad} \mathfrak{b}_3$. On $\mathfrak{sl}_2$ it stops in step 2.
 
 Lie's theorem gives a basis in which $L$ is triangular, as @cor:nsol-strict-triangular did for nilpotent operators.
 
@@ -96,7 +96,7 @@ Let $V$ have dimension $n \ge 1$ over $\mathbb{C}$.
 2. The image $\operatorname{ad} L \subseteq \mathfrak{gl}(L)$ is solvable. Part 1 with $V = L$ gives a flag of subspaces $L_i$ with $[x, L_i] \subseteq L_i$ for every $x \in L$. These are ideals.
 :::
 
-For two commuting operators $S$ and $T$ on $V$, the span of $S$ and $T$ is an abelian Lie algebra, so it is solvable. For it, @thm:nsol-lie gives a common eigenvector, which is A2, @prop:inv-common-eigenvector over $\mathbb{C}$. Part 1 of @cor:nsol-triangular gives one basis that makes $S$ and $T$ upper triangular, which is A2, @prop:inv-simultaneous-triangular over $\mathbb{C}$. For abelian $L$ the proof of Lie's theorem is the proof of A2: $\lambda([a, x]) = 0$ holds because $[a, x] = 0$, and the lemma is the fact that $T$ maps each eigenspace of $S$ into itself.
+Two commuting operators $S$ and $T$ span an abelian, so solvable, Lie algebra. For it @thm:nsol-lie and @cor:nsol-triangular give A2, @prop:inv-common-eigenvector and @prop:inv-simultaneous-triangular over $\mathbb{C}$. Here the lemma is the fact that $T$ maps each eigenspace of $S$ into itself.
 
 ::: corollary cor:nsol-derived-nilpotent (The derived algebra is nilpotent)
 Let $L$ be a solvable Lie algebra of finite dimension over $\mathbb{C}$. Then $[L, L]$ is nilpotent.
@@ -115,8 +115,6 @@ Let $L$ be a solvable Lie algebra over $\mathbb{C}$, and let $V$ be an irreducib
 ::: proof
 The image of $L$ in $\mathfrak{gl}(V)$ is solvable by @prop:nsol-solvable-closed. By @thm:nsol-lie it has a common eigenvector $v$. The line $\mathbb{C}v$ is a nonzero submodule, so it is $V$.
 :::
-
-The words "of finite dimension" cannot be dropped. Let the Heisenberg algebra, with basis $p, q, c$, $[p, q] = c$ and $c$ central, act on $\mathbb{C}[t]$. Let $p$ act by $d/dt$, $q$ by multiplication by $t$, and $c$ by the identity. Since $\frac{d}{dt}(tf) - t\frac{d}{dt}f = f$, this is a module. Every nonzero submodule $U$ contains some $f \ne 0$. Applying $d/dt$ to $f$ as often as $\deg f$ gives a nonzero constant in $U$, and then multiplying by $t$ gives all of $\mathbb{C}[t]$. So $\mathbb{C}[t]$ is irreducible, of infinite dimension.
 
 ::: check chk:nsol-lie
 1. Find all common eigenvectors of $\mathfrak{b}_2$ acting on $\mathbb{C}^2$.

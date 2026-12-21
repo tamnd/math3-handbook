@@ -2,13 +2,13 @@
 title: Nilpotent and solvable algebras, Engel's and Lie's theorems
 ---
 
-Take two upper triangular $3 \times 3$ matrices $x$ and $y$. Their diagonals multiply entry by entry in either order, so $xy - yx$ has zeros on the diagonal. Brackets of strictly upper triangular matrices push the nonzero entries further up, and three steps of brackets reach $0$. So the upper triangular matrices form a Lie algebra in which repeated brackets die out (@fig:nsol-opening). This chapter turns that pattern into two definitions and asks whether the pattern has to come from triangular matrices.
+The bracket of two upper triangular $3 \times 3$ matrices has zeros on the diagonal. Further brackets push the nonzero entries up, and three steps reach $0$ (@fig:nsol-opening). This chapter turns that pattern into two definitions and asks whether it always comes from triangular matrices.
 
 ::: figure fig:nsol-opening {fig=a9-nsol-opening width=0.95}
 The shapes of $\mathfrak{b}_3$ and of the terms of its derived series. The shaded cells are the entries that may be nonzero: $6$ cells for $\mathfrak{b}_3$, $3$ cells above the diagonal for $[\mathfrak{b}_3, \mathfrak{b}_3]$, the corner cell for the next term, and no cell at the end.
 :::
 
-The answer has two parts. Engel's theorem says that a Lie algebra in which every map $\operatorname{ad} x$ is nilpotent is nilpotent, and that a Lie algebra of nilpotent matrices is strictly upper triangular in a suitable basis. Lie's theorem says that over $\mathbb{C}$ every solvable Lie algebra of matrices is upper triangular in a suitable basis. Its proof needs characteristic $0$ in one line, and examples in characteristic $p$ and over $\mathbb{R}$ show that both hypotheses are needed. At the end, the radical, the largest solvable ideal, splits every Lie algebra of finite dimension into a solvable part and a semisimple quotient, the subject of the rest of the volume.
+Engel's theorem says that a Lie algebra of nilpotent matrices is strictly upper triangular in a suitable basis. Lie's theorem says that over $\mathbb{C}$ a solvable Lie algebra of matrices is upper triangular in a suitable basis. Examples in characteristic $p$ and over $\mathbb{R}$ show that its hypotheses are needed. At the end, the radical splits off a semisimple quotient, the subject of the rest of the volume.
 
 ## Goals
 
@@ -24,4 +24,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-From Chapter 1 you need Lie algebras over a field, subalgebras, ideals and quotients, homomorphisms with the isomorphism theorems, the center $Z(L)$ and the derived algebra $[L, L]$, the map $\operatorname{ad} x$, representations and modules, the algebras $\mathfrak{gl}(V)$, $\mathfrak{sl}_2$, $\mathfrak{b}_n$ and $\mathfrak{n}_n$, the two Lie algebras of dimension $2$, and the fact that $\mathfrak{sl}_2$ is simple when the characteristic is not $2$. From A3, Chapter 10, you need the [[derived-series|derived series]] and [[solvable-group|solvable groups]], and the [[lower-central-series|lower central series]] and [[nilpotent-group|nilpotent groups]]. This chapter follows the same plan for Lie algebras. From A2 you need [[flag|flags]], [[invariant-subspace|invariant subspaces]] and [[triangularizable|triangularizable operators]] (Chapter 4), [[quotient-space|quotient spaces]] (Chapter 2) and [[nilpotent-operator|nilpotent operators]] (Chapter 5). From A1 you need [[eigenvector|eigenvectors]] and the [[trace|trace]].
+From Chapter 1 you need ideals, quotients and homomorphisms, the center $Z(L)$, the derived algebra $[L, L]$, the map $\operatorname{ad} x$, modules, the algebras $\mathfrak{gl}(V)$, $\mathfrak{sl}_2$, $\mathfrak{b}_n$ and $\mathfrak{n}_n$, the Lie algebras of dimension $2$, and the simplicity of $\mathfrak{sl}_2$. From A3, Chapter 10, you need the [[derived-series|derived series]], [[solvable-group|solvable groups]], the [[lower-central-series|lower central series]] and [[nilpotent-group|nilpotent groups]]. From A2 you need [[flag|flags]], [[invariant-subspace|invariant subspaces]] and [[triangularizable|triangularizable operators]] (Chapter 4), [[quotient-space|quotient spaces]] (Chapter 2) and [[nilpotent-operator|nilpotent operators]] (Chapter 5). From A1 you need [[eigenvector|eigenvectors]] and the [[trace|trace]].

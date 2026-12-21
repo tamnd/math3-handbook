@@ -8,7 +8,7 @@ For subspaces $A$ and $B$ of a Lie algebra $L$, $[A, B]$ is the span of the brac
 Let $L$ be a Lie algebra. Put $L^{(0)} = L$ and $L^{(i+1)} = [L^{(i)}, L^{(i)}]$ for $i \ge 0$. The chain $L = L^{(0)} \supseteq L^{(1)} \supseteq L^{(2)} \supseteq \dots$ is the **derived series of a Lie algebra** $L$.
 :::
 
-By the remark above and induction on $i$, each $L^{(i)}$ is an ideal of $L$. The chain goes down, since $L^{(1)} \subseteq L$, and if $L^{(i)} \subseteq L^{(i-1)}$ then $L^{(i+1)} = [L^{(i)}, L^{(i)}] \subseteq [L^{(i-1)}, L^{(i-1)}] = L^{(i)}$. Also $(L^{(i)})^{(j)} = L^{(i + j)}$ for all $i$ and $j$, by induction on $j$. The definition copies the derived series $G^{(i)}$ of a group in A3 (@def:solv-derived-series), with the bracket in place of the commutator of two group elements. @fig:nsol-derived-b3 shows the series of $\mathfrak{b}_3$ from @ex:nsol-b3-derived, with the brackets that make each term.
+By the remark above and induction on $i$, each $L^{(i)}$ is an ideal of $L$. The chain goes down, since $L^{(1)} \subseteq L$, and if $L^{(i)} \subseteq L^{(i-1)}$ then $L^{(i+1)} = [L^{(i)}, L^{(i)}] \subseteq [L^{(i-1)}, L^{(i-1)}] = L^{(i)}$. Also $(L^{(i)})^{(j)} = L^{(i + j)}$ for all $i$ and $j$, by induction on $j$. It copies the derived series of a group in A3 (@def:solv-derived-series). @fig:nsol-derived-b3 shows the series of $\mathfrak{b}_3$ from @ex:nsol-b3-derived, with the brackets that make each term.
 
 ::: figure fig:nsol-derived-b3 {fig=a9-nsol-derived-b3 width=0.9}
 The derived series of $\mathfrak{b}_3$, with dimensions $6$, $3$, $1$ and $0$. Each box lists a basis of one term. The arrows name the brackets that give the basis of the next term: $[E_{11}, E_{12}] = E_{12}$, $[E_{22}, E_{23}] = E_{23}$ and $[E_{12}, E_{23}] = E_{13}$.
@@ -18,7 +18,7 @@ The derived series of $\mathfrak{b}_3$, with dimensions $6$, $3$, $1$ and $0$. E
 A Lie algebra $L$ is a **solvable Lie algebra** when $L^{(n)} = 0$ for some $n \ge 0$.
 :::
 
-In A3 a group is solvable when it has a subnormal series with abelian factors (@def:solv-solvable), and @prop:solv-derived-criterion shows that this happens exactly when the derived series reaches the trivial group. The same holds here. Suppose $L = L_0 \supseteq L_1 \supseteq \dots \supseteq L_n = 0$ are subalgebras, each an ideal of the one before, with abelian quotients $L_i/L_{i+1}$. An abelian quotient means $[L_i, L_i] \subseteq L_{i+1}$. If $L^{(i)} \subseteq L_i$, then $L^{(i+1)} \subseteq [L_i, L_i] \subseteq L_{i+1}$. So by induction $L^{(n)} \subseteq L_n = 0$. Conversely the derived series of a solvable $L$ is such a chain.
+In A3 a group is solvable when it has a subnormal series with abelian factors (@def:solv-solvable), and @prop:solv-derived-criterion links this with the derived series. The same holds here. Suppose $L = L_0 \supseteq L_1 \supseteq \dots \supseteq L_n = 0$ are subalgebras, each an ideal of the one before, with abelian quotients $L_i/L_{i+1}$. An abelian quotient means $[L_i, L_i] \subseteq L_{i+1}$. If $L^{(i)} \subseteq L_i$, then $L^{(i+1)} \subseteq [L_i, L_i] \subseteq L_{i+1}$. So by induction $L^{(n)} \subseteq L_n = 0$. Conversely the derived series of a solvable $L$ is such a chain.
 
 ::: example ex:nsol-solvable-examples (Solvable and not solvable)
 1. An abelian Lie algebra has $L^{(1)} = 0$, so it is solvable.
@@ -38,12 +38,12 @@ Input: matrices $x_1, \dots, x_m$ in $\mathfrak{gl}_n(\mathbb{Q})$ whose span $L
 3. Record $|B'|$. If $B'$ is empty or $|B'| = |B|$, stop. Otherwise replace $B$ by $B'$ and go to step 2.
 :::
 
-The stop in step 3 is right: $L^{(i+1)} \subseteq L^{(i)}$, so equal dimensions mean equal terms, and from there on the series is constant and not $0$. Then $L$ is not solvable. A term of dimension $d$ costs $d^2$ brackets, each two products of $n \times n$ matrices, and one row reduction.
+The stop in step 3 is right: $L^{(i+1)} \subseteq L^{(i)}$, so equal dimensions mean equal terms, and from there on the series is constant and not $0$. Then $L$ is not solvable.
 
 ```go file=examples/A9/series/series.go region=derived-series
 ```
 
-The tests in `examples/A9/series/series_test.go` run it on $\mathfrak{b}_n$ for $n = 2, \dots, 6$ and on $\mathfrak{sl}_2$. Each bracket is exact, with entries in `big.Rat`.
+The tests run it on $\mathfrak{b}_n$ for $n = 2, \dots, 6$ and on $\mathfrak{sl}_2$, with exact entries in `big.Rat`.
 
 Solvable Lie algebras behave like solvable groups under the usual constructions. The next result follows A3, @thm:solv-closure.
 

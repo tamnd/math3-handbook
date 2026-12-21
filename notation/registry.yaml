@@ -8011,7 +8011,7 @@ symbols:
     concept: lie-derived-series
     volume: A9
   - latex: 'L^{i}'
-    meaning: the i-th term of the lower central series of a Lie algebra L, with L^0 = L and L^(i+1) = [L, L^i]
+    meaning: the i-th term of the lower central series of a Lie algebra L, with L^0 = L and L^{i+1} = [L, L^i]
     concept: lie-lower-central-series
     volume: A9
   - latex: '\operatorname{Rad} L'
