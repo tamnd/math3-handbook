@@ -22,7 +22,7 @@ The defect of @thm:gmm-unbounded needs two components. Let $x_1, \dots, x_n \in 
 :::
 
 ::: exercise exr:gmm-elbo-kl {level=2}
-Prove the identity $\ell(\theta) - F(q, \theta) = D\big( q \,\|\, f(\cdot \mid x; \theta) \big)$ for every mass function $q$ with $q(z) > 0$ for all $z$. Deduce @prop:gmm-elbo from Gibbs' inequality (@thm:mle-gibbs).
+Let $Z$ have the law $q$ and put $Y = f(x, Z; \theta) / q(Z)$. Prove the inequality $F(q, \theta) \le \ell(\theta)$ of @prop:gmm-elbo by Jensen's inequality (@thm:jensen) applied to $\log Y$. What more does this route need for the case of equality?
 :::
 
 ::: exercise exr:gmm-label-switching {level=2}
@@ -44,7 +44,7 @@ Let $\theta$ range over an open subset of $\mathbb{R}^d$ and let $f(x, z; \theta
 
 ::: exercise exr:gmm-m-step-calculus {level=3}
 1. Derive @eq:gmm-m-step by setting the gradient of @eq:gmm-q-mixture to 0. Use $\partial \log\det\Sigma / \partial \Sigma = \Sigma^{-1}$ and write the trace term as a function of $P = \Sigma^{-1}$.
-2. Let $S$ be positive definite with eigenvectors $U$ and eigenvalues $\lambda_l$, and let $\varepsilon > 0$. Show that $\Sigma_\varepsilon = U \operatorname{diag}(\max(\lambda_l, \varepsilon)) U^{\mathsf T}$ minimizes $g(\Sigma) = \log\det\Sigma + \operatorname{tr}(\Sigma^{-1} S)$ over the $\Sigma$ with all eigenvalues at least $\varepsilon$. Hint: in terms of $P = \Sigma^{-1}$, $g$ is a convex function, and the constraint is $P \preceq \varepsilon^{-1} I$.
+2. Let $S$ be positive semidefinite with eigenvectors $U$ and eigenvalues $\lambda_l$, and let $\varepsilon > 0$. Show that $\Sigma_\varepsilon = U \operatorname{diag}(\max(\lambda_l, \varepsilon)) U^{\mathsf T}$ minimizes $g(\Sigma) = \log\det\Sigma + \operatorname{tr}(\Sigma^{-1} S)$ over the $\Sigma$ with all eigenvalues at least $\varepsilon$. Hint: in terms of $P = \Sigma^{-1}$, $g$ is a convex function, and the constraint is $P \preceq \varepsilon^{-1} I$.
 :::
 
 ::: exercise exr:gmm-hard-unequal {level=3}
@@ -75,7 +75,7 @@ Fit Gaussian mixtures with $k = 1, \dots, 5$ to the 221 measured eruptions of Ol
 :::
 
 ::: exercise exr:gmm-waits-bic {level=2 compute=true}
-Repeat @exr:gmm-bic-faithful for the 299 waits on the line, with $k = 1, \dots, 4$. Which $k$ has the least BIC? Print the weights and the variances of the fit with $k = 4$, and explain the smallest variance with @thm:gmm-unbounded.
+Repeat @exr:gmm-bic-faithful for the 299 waits on the line, with $k = 1, \dots, 4$ and the rule of @alg:gmm-bic. Which $k$ has the least BIC? Print the weights, means and variances of the runs that the rule discards at $k = 4$, and explain them with @thm:gmm-unbounded. Then rerun EM from such a run with the floor $10^{-7}$, and compare its BIC with the least one.
 :::
 
 ::: exercise exr:gmm-penguins-doubt {level=2 compute=true}

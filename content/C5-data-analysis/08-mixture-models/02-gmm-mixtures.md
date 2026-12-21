@@ -40,7 +40,7 @@ The sum in @eq:gmm-density does not depend on the order of its terms, so the den
 
 This is **label switching**. It does no harm to a single fit. It matters when we compare fits or average over them: component 1 of one run may be component 2 of another.
 
-A component of weight 0, or two equal components, also give equal densities. A theorem of Yakowitz and Spragins says that there are no other cases. Two Gaussian mixtures with positive weights, distinct components and the same density have the same components and weights, up to the order [@mclachlan2000]. So the model is [[identifiable-model|identifiable]] up to the order of its components.
+A component of weight 0, or two equal components, also give equal densities. A theorem of Yakowitz and Spragins says that there are no other cases [@yakowitz1968]. Two Gaussian mixtures with positive weights, distinct components and the same density have the same components and weights, up to the order [@mclachlan2000]. So the model is [[identifiable-model|identifiable]] up to the order of its components.
 
 ## The likelihood is unbounded
 
@@ -65,7 +65,7 @@ For part 2, let $\Sigma$ have all eigenvalues at least $\varepsilon$. Then $\det
 The log-likelihood of the waits for the mixture $\frac12 \mathcal{N}(72.31, 13.87^2) + \frac12 \mathcal{N}(80, s^2)$ against $s$ on a log scale. It is least, $-1362.98$, near $s = 0.26$, and then it grows without bound as $s \to 0$. The dashed line is the log-likelihood $-1157.54$ of the fit of @sec:gmm-opening, which the curve passes at $s = 3.3 \cdot 10^{-8}$.
 :::
 
-A spike on one point is a bad model of data rounded to whole minutes. We can bound the eigenvalues below, as in part 2, add a prior that penalizes small variances, or start EM away from the spikes. This chapter does the first and the third. Every fit puts a variance floor $\varepsilon = 10^{-6}$ on the eigenvalues. In the fits of Old Faithful that the text quotes, it is not active. @exr:gmm-waits-bic shows a fit where it is.
+A spike on one point is a bad model of data rounded to whole minutes. We can bound the eigenvalues below, as in part 2, add a prior that penalizes small variances, or start EM away from the spikes. This chapter does the first and the third. Every fit puts a variance floor $\varepsilon = 10^{-6}$ on the eigenvalues. In the two-dimensional fits that the text quotes, it is not active. @exr:gmm-waits-bic shows a fit where it is, and @sec:gmm-convergence discards such fits.
 
 ## Responsibilities
 
@@ -75,7 +75,7 @@ $$ \gamma_j(x) = P(z = j \mid x) = \frac{\pi_j f_j(x)}{\sum_{l=1}^{k} \pi_l f_l(
 For a sample we write $\gamma_{ij} = \gamma_j(x_i)$, and $N_j = \sum_{i=1}^n \gamma_{ij}$ for the soft count of component $j$.
 :::
 
-The responsibilities of a point are at least 0 and add to 1, so they are a soft label. The label of largest responsibility is a hard cluster. For the fit of @sec:gmm-opening, a wait of 65 minutes has the responsibility 0.336 for the short kind. Of the 299 waits, 19 have both responsibilities between 0.1 and 0.9.
+The responsibilities of a point are at least 0 and add to 1, so they are a soft label. The label of largest responsibility is a hard cluster. Of the 299 waits, 19 have both responsibilities between 0.1 and 0.9.
 
 ::: check chk:gmm-mixtures
 1. How many free parameters has a Gaussian mixture with $k = 3$ components in $p = 2$ dimensions?

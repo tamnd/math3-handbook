@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-K. Pearson fitted the first mixture of two normal curves in 1894. W. F. R. Weldon had measured the ratio of the forehead to the body length of 1000 crabs from Naples, and the histogram was skewed. Pearson matched the first five moments, which led him to an equation of degree nine, and he solved it by hand [@pearson1894].
+K. Pearson fitted the first mixture of two normal curves in 1894, to a skewed histogram of 1000 crabs from Naples measured by W. F. R. Weldon. He matched five moments and solved an equation of degree nine by hand [@pearson1894]. S. Yakowitz and J. Spragins proved in 1968 that finite mixtures of normal laws are identifiable [@yakowitz1968].
 
 A. Dempster, N. Laird and D. Rubin gave the general form in 1977, named it, proved that the likelihood never decreases, and gave the rate of convergence in terms of the missing information [@dempster1977]. Their proof of convergence of the parameters had a gap. C. F. J. Wu found it and gave correct conditions in 1983 [@wu1983]. R. Neal and G. Hinton read EM as coordinate ascent on a single function in 1998, which justified incremental and sparse variants [@neal1998].
 
@@ -12,7 +12,7 @@ D. Rubin defined the mechanisms of missing data in 1976 and showed when the mech
 
 ## Where it goes
 
-The volume C12 Mathematics of Machine Learning treats latent variable models and variational inference, where the ELBO of @def:gmm-elbo is maximized over a family of simple laws $q$. P3 gives the relative entropy for general probability measures, as the Link section of @sec:gmm-missing notes.
+The volume C12 Mathematics of Machine Learning treats latent variable models and variational inference, where the ELBO of @def:gmm-elbo is maximized over a family of simple laws $q$. This chapter leaves out mixtures of $t$ laws and other non-normal laws, Bayesian mixtures, accelerated forms of EM, and data missing not at random. The last need a model of the mechanism. McLachlan and Peel treat the first three.
 
 ## Other books
 

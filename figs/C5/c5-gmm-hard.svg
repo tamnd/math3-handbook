@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="96.19pt" viewBox="0 0 378.07 96.19">
 <!-- figure c5-gmm-hard from figs/C5/c5-gmm-hard.py, function hard; fig:gmm-hard -->
-<metadata id="m3-figure">{"name": "c5-gmm-hard", "source": "figs/C5/c5-gmm-hard.py", "function": "hard", "labels": ["fig:gmm-hard"], "sha256": "b8b9650134a2eb7ce3a0c4a81797e55ca48390cd73c8853cfb69a712b22a8696", "alt": "Three scatter plots of the same 120 simulated points in two round groups, left and right. In the first, with sigma = 2, every point has a mixed colour and the two crosses, the means, sit close together near the middle. In the second, with sigma = 0.5, the groups are blue and orange and only a few points between them have mixed colours; the means sit in the two groups. In the third, with sigma = 0.1, every point is clearly blue or orange, as in Lloyd's algorithm."}</metadata>
+<metadata id="m3-figure">{"name": "c5-gmm-hard", "source": "figs/C5/c5-gmm-hard.py", "function": "hard", "labels": ["fig:gmm-hard"], "sha256": "dcb5fbd3f41f876ee84788bede244fa67602d0bd15bcb90ee48318f7472b0f70", "alt": "Three scatter plots of the same 120 simulated points in two round groups, left and right. In the first, with sigma = 2, every point has a mixed colour and the two crosses, the means, sit close together near the middle. In the second, with sigma = 0.5, the groups are blue and orange and only a few points between them have mixed colours; the means sit in the two groups. In the third, with sigma = 0.1, every point is clearly blue or orange, as in Lloyd's algorithm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

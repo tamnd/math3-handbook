@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.31pt" height="154.12pt" viewBox="0 0 376.31 154.12">
 <!-- figure c5-gmm-elbo from figs/C5/c5-gmm-elbo.py, function elbo_fig; fig:gmm-elbo -->
-<metadata id="m3-figure">{"name": "c5-gmm-elbo", "source": "figs/C5/c5-gmm-elbo.py", "function": "elbo_fig", "labels": ["fig:gmm-elbo"], "sha256": "7f97a631b752962fe393736f3bf64d991cf824dbf7aed3960716e02d2b431c5a", "alt": "Two curves against the second mean from 30 to 90. The solid curve, the log-likelihood, rises to a broad top near 65 and falls again. The dashed curve, the lower bound, is a narrower hill that lies below the solid curve everywhere and touches it at 50, the start. The top of the dashed hill is at 58.81, and a dotted line goes up from it to the solid curve, at -1232.45, higher than the start at -1268.08."}</metadata>
+<metadata id="m3-figure">{"name": "c5-gmm-elbo", "source": "figs/C5/c5-gmm-elbo.py", "function": "elbo_fig", "labels": ["fig:gmm-elbo"], "sha256": "cafe8d2ec9da817761189883741df990e7388585499e92473fc402220231386f", "alt": "Two curves against the second mean from 30 to 90. The solid curve, the log-likelihood, rises to a broad top near 65 and falls again. The dashed curve, the lower bound, is a narrower hill that lies below the solid curve everywhere and touches it at 50, the start. The top of the dashed hill is at 58.81, and a dotted line goes up from it to the solid curve, at -1232.45, higher than the start at -1268.08."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

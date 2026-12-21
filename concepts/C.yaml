@@ -3388,10 +3388,10 @@
   prerequisites: [conditional-probability, mixture-model, latent-variable]
 - id: complete-data-likelihood
   term:
-    en: complete-data log-likelihood
-    vi: log-hợp lý của dữ liệu đầy đủ
+    en: complete-data likelihood
+    vi: hợp lý của dữ liệu đầy đủ
   forms:
-    en: [complete-data likelihood, complete-data log-likelihoods]
+    en: [complete-data likelihoods, complete-data log-likelihood, complete-data log-likelihoods]
   home: C5/08-mixture-models/03-gmm-em
   prerequisites: [log-likelihood, latent-variable]
 - id: em-algorithm

@@ -6,7 +6,7 @@ In a table with holes, the missing entries are the latent variables. @sec:dmx-mi
 
 ## The model
 
-Let $(x_i, y_i)$, $i = 1, \dots, n$, be independent pairs from a bivariate normal law with the means $\mu_x, \mu_y$ and the covariance matrix with entries $\sigma_{xx}, \sigma_{xy}, \sigma_{yy}$. Every $x_i$ is observed. The value $y_i$ is observed for $i$ in a set $O$ and missing for $i$ in the set $\mathcal{M}$ of the other $m$ indices, with $1 \le m < n$. The values are missing at random given $x$, as in @def:dmx-missing-mechanisms. Then we may maximize the likelihood of the observed values as if the pattern of holes were fixed [@rubin1976].
+Let $(x_i, y_i)$, $i = 1, \dots, n$, be independent pairs from a bivariate normal law with the means $\mu_x, \mu_y$ and the covariance matrix with entries $\sigma_{xx}, \sigma_{xy}, \sigma_{yy}$. Every $x_i$ is observed. The value $y_i$ is observed for $i$ in a set $O$ and missing for $i$ in the set $\mathcal{M}$ of the other $m$ indices, with $1 \le m < n$. The values are missing at random given $x$, as in @def:dmx-missing-mechanisms, and the parameters of the mechanism are distinct from those of the normal law. Then we may maximize the likelihood of the observed values as if the pattern of holes were fixed [@rubin1976].
 
 The [[bivariate-normal-distribution|bivariate normal law]] gives a line for $y$ given $x$. With
 $$ \beta = \frac{\sigma_{xy}}{\sigma_{xx}} , \qquad \tau^2 = \sigma_{yy} - \beta^2 \sigma_{xx} , $$ {#eq:gmm-cond}
@@ -74,11 +74,11 @@ so the eigenvalues lie in $[0, 1)$, and $J^t \to 0$.
 For part 3, write $r_i = \hat y_i - \mu_y' - \beta' d_i$ for all $i$. The M step and @eq:gmm-cond give $\tau^{2\prime} = \sigma_{yy}' - \beta'^2 \sigma_{xx}' = \frac1n \sum_i r_i^2 + \frac{m}{n} \tau^2$, the mean squared residual of the completed data plus the term from the E step. Once $\theta_t = \theta^*$, also $\theta_{t+1} = \theta^*$, the residuals are 0 for $i \in \mathcal{M}$, and $\sum_i r_i^2 = \mathrm{RSS}_O$. So $\tau^{2\prime} = \mathrm{RSS}_O / n + \frac{m}{n} \tau^2$, whose fixed point is $\tau_*^2$, and the difference shrinks by $\frac{m}{n}$. In general $\sum_i r_i^2 \to \mathrm{RSS}_O$ as $\theta_t \to \theta^*$, and the same recursion with a converging first term gives the limit.
 :::
 
-So EM converges to the parameters with $\beta$ and $\tau^2$ of least squares on the complete cases, and with $\mu_x$, $\sigma_{xx}$ from all the $x_i$. @exr:gmm-missing-factor shows that these are the maximum likelihood estimates. The fills are those of the regression line, and the covariance adds the term $\frac{m}{n} \tau^2$ that regression imputation leaves out.
+@exr:gmm-missing-factor shows that this limit is the maximum likelihood estimate.
 
 ## Auto MPG
 
-Take $x$ the weight and $y$ the horsepower of the 398 cars, with $m = 6$ holes. Start from the mean imputation of @prop:dmx-mean-imputation, where $\ell = -4964.4461$. EM reaches $\ell = -4964.3451$ after 5 steps, with the slope $\beta = 0.039177$ and $\tau^2 = 373.25$, which equal $\hat b$ and $\mathrm{RSS}_O / 392$ for the 392 complete cars. The six fills are 67.97, 100.45, 59.71, 101.63, 78.71 and 106.72, the fills of the regression line in @sec:dmx-missing.
+Take $x$ the weight and $y$ the horsepower of the 398 cars, with $m = 6$ holes. Start from the mean imputation of @prop:dmx-mean-imputation, where $\ell = -4964.4461$. EM reaches $\ell = -4964.3451$ after 5 steps, with the slope $\beta = 0.039177$ and $\tau^2 = 373.25$, which equal $\hat b$ and $\mathrm{RSS}_O / 392$ for the 392 complete cars. The six fills are those of the regression line in @sec:dmx-missing.
 
 | estimate of horsepower | mean | variance | correlation with weight |
 | --- | --- | --- | --- |
@@ -92,7 +92,7 @@ The variances use the divisor $n - 1$, as in @sec:dmx-missing. The EM mean is lo
 Horsepower against weight for the 392 complete cars of Auto MPG, with the line $-12.18 + 0.03918 \cdot \mathrm{weight}$ of least squares. The six cars without a horsepower are shown twice: hollow at the mean fill 104.47, and filled at the EM fill on the line. The bars reach one conditional standard deviation $\tau = 19.32$ above and below each EM fill.
 :::
 
-The matrix $J$ of the theorem gives the rate. Its upper left entry is $\frac{m}{n} = 0.0151$, the share of missing values of $y$. Its largest eigenvalue is 0.0209. The error in $\beta$ is $-3.6 \cdot 10^{-4}$ at the start, and $-6.0 \cdot 10^{-6}$, $-1.2 \cdot 10^{-7}$ and $-2.5 \cdot 10^{-9}$ after the first three steps. The ratio of successive errors tends to 0.0209. With half the values of $y$ missing, the error in $\tau^2$ would shrink only by the factor $\frac12$ at each step.
+The matrix $J$ of the theorem gives the rate. Its upper left entry is $\frac{m}{n} = 0.0151$, the share of missing values of $y$. Its largest eigenvalue is 0.0209. The ratio of successive errors in $\beta$ tends to it. With half the values of $y$ missing, the error in $\tau^2$ would shrink only by the factor $\frac12$ at each step.
 
 ::: check chk:gmm-missing
 1. Why does EM for this model never change $\mu_x$ and $\sigma_{xx}$ after the first step?

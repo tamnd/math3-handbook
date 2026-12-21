@@ -32,7 +32,7 @@ $$ g(\Sigma) - g(S) = \operatorname{tr} B - \log\det B - p = \sum_{l=1}^{p} (\la
 Equality needs $\lambda_l = 1$ for all $l$, that is $B = I$, that is $\Sigma = S$.
 :::
 
-The M step is the maximum likelihood fit of one normal law to each component, with point $i$ counted $\gamma_{ij}$ times. When each $\gamma_{ij}$ is 0 or 1 it gives the sample mean and the [[sample-covariance|sample covariance]] of each cluster, with the divisor $N_j$.
+When each $\gamma_{ij}$ is 0 or 1, the M step gives the sample mean and the [[sample-covariance|sample covariance]] of each cluster, with the divisor $N_j$.
 
 A component on fewer than $p + 1$ distinct points has a singular $\hat\Sigma_j$. The floor handles this: after the M step we write $\hat\Sigma_j = U \Lambda U^{\mathsf T}$ and raise each eigenvalue below $\varepsilon$ to $\varepsilon$. @exr:gmm-m-step-calculus also shows that this matrix maximizes $Q_j$ over the covariances with all eigenvalues at least $\varepsilon$, so @thm:gmm-em-ascent still holds.
 
@@ -72,10 +72,10 @@ Each step costs $O(nkp^2 + kp^3)$ operations. The package starts with the means 
 
 The 221 eruptions with a measured duration give points $x_i \in \mathbb{R}^2$: the wait before the eruption and its duration, in minutes, with the mean $(72.16, 3.49)$ as in Chapter 1.
 
-@fig:gmm-steps follows one run of $k = 2$ from the means $(50, 5.45)$ and $(70, 3.70)$, with $\ell_0 = -1262.39$. After 3 steps the means are $(59.79, 4.49)$ and $(80.16, 2.84)$. The run stops after 21 steps.
+@fig:gmm-steps follows one run of $k = 2$ from the means $(50, 5.45)$ and $(70, 3.70)$. After 3 steps the means are $(59.79, 4.49)$ and $(80.16, 2.84)$.
 
 ::: figure fig:gmm-steps {fig=c5-gmm-steps width=0.95}
-EM with $k = 2$ on the 221 measured eruptions of Old Faithful, wait against duration in minutes. The four panels show the start and the fit after 3, 10 and 21 steps, with $\ell = -1262.39$, $-1108.49$, $-1054.88$ and $-1046.39$. Each ellipse is the set of points at Mahalanobis distance 2 from the mean of a component, for its covariance. The two marks show the hard clusters of the fit in each panel.
+EM with $k = 2$ on the 221 measured eruptions of Old Faithful, wait against duration in minutes. The four panels show the start and the fit after 3, 10 and 21 steps, with $\ell = -1262.39$, $-1108.49$, $-1054.88$ and $-1046.39$. Each ellipse is the set of points at Mahalanobis distance 2 from the mean of a component, for its covariance. The two colours show the hard clusters of the fit in each panel. The start ellipses run past the frame.
 :::
 
 The fitted components are
@@ -88,7 +88,7 @@ In @fig:gmm-responsibilities no point has a responsibility between 0.1 and 0.9, 
 Two fits of $k = 2$ components to the 221 measured eruptions, with the ellipses of Mahalanobis distance 2. Each point is shaded by its responsibility for the first component, the one with the longer mean wait. Left: the best of 20 runs, with $\ell = -1046.39$. Right: a local maximum with $\ell = -1094.62$, which 7 of the 20 runs reach. It splits the eruptions by the wait, with the means $(82.01, 2.85)$ and $(55.63, 4.55)$.
 :::
 
-The right panel is a warning: which local maximum EM finds depends on the start. Its first component, with the weight 0.63, holds the long waits of both kinds of eruption, with a standard deviation of 1.11 minutes in the duration.
+The right panel is a warning: which local maximum EM finds depends on the start.
 
 ::: check chk:gmm-gaussian
 1. Three points on the line have the responsibilities 1, 0.5 and 0 for component 1 and the values 0, 2 and 4. What are $N_1$ and $\hat\mu_1$?

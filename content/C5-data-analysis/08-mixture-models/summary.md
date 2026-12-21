@@ -8,7 +8,7 @@ title: Summary
 - EM is coordinate ascent on the ELBO $F(q, \theta) \le \ell(\theta)$ (@def:gmm-elbo, @prop:gmm-elbo, @prop:gmm-coordinate-ascent).
 - For a Gaussian mixture the M step is a weighted mean and covariance for each component (@thm:gmm-m-step, @alg:gmm-em).
 - With equal weights and covariances $\sigma^2 I$, EM tends to Lloyd's algorithm as $\sigma \to 0$ (@thm:gmm-hard-limit). The responsibilities measure doubt.
-- The limit points of EM are critical points under Wu's conditions (@thm:gmm-wu). The rate is linear. BIC chooses $k$ (@eq:gmm-bic, @alg:gmm-bic).
+- The limit points of EM are critical points under Wu's conditions (@thm:gmm-wu). The rate is linear. BIC chooses $k$, after it discards the fits that the floor holds (@eq:gmm-bic, @alg:gmm-bic).
 - For a normal pair with values missing at random, EM converges to the maximum likelihood estimate. Its fills lie on the complete-case regression line (@thm:gmm-missing-normal, @alg:gmm-em-missing).
 
 ## Symbols

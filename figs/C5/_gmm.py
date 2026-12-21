@@ -166,13 +166,21 @@ def start(rng, X, k):
     return Model([1 / k] * k, seed_plusplus(rng, X, k), [S] * k)
 
 
+def held(m, n, floor=FLOOR):
+    """Whether a fit to n points is held by the floor, as Held in Go: an eigenvalue of a covariance below twice the
+    floor, or a weight below (p + 1) / n."""
+    p = len(m.mu[0])
+    return any(w < (p + 1) / n or np.linalg.eigvalsh(np.asarray(S, float))[0] < 2 * floor for w, S in zip(m.w, m.S))
+
+
 def fit(rng, X, k, runs=20, iters=ITERS, floor=FLOOR, tol=TOL):
-    """The best of runs runs of EM from start, its log-likelihood, and the final log-likelihood of each run."""
+    """The best of runs runs of EM from start that are not held by the floor, its log-likelihood, and the final
+    log-likelihood of each run, held or not."""
     best, bl, finals = None, -math.inf, []
     for _ in range(runs):
         m, trace, _ = em(X, start(rng, X, k), iters, floor, tol)
         finals.append(trace[-1])
-        if trace[-1] > bl:
+        if not held(m, len(X), floor) and trace[-1] > bl:
             best, bl = m, trace[-1]
     return best, bl, finals
 

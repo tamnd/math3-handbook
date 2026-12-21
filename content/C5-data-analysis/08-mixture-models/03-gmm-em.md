@@ -2,14 +2,14 @@
 title: The EM algorithm
 ---
 
-The EM algorithm works for any model with a latent variable, so we state it in general. Write $x$ for all the observed data and $z$ for all the latent variables, with values in a finite set $\mathcal{Z}$. The model gives a joint density $f(x, z; \theta)$, and we assume that $f(x, z; \theta) > 0$ for all $z$ and all $\theta$. The data have the density
+The EM algorithm works for any model with a latent variable, so we state it in general. Write $x$ for all the observed data and $z$ for all the latent variables, with values in a finite set $\mathcal{Z}$. The model gives a joint density $f(x, z; \theta)$, and we assume that $f(x, z; \theta) > 0$ for all $z$ and all $\theta$. For a mixture this holds when all weights $\pi_j$ are positive, and we take them so. The data have the density
 $$ f(x; \theta) = \sum_{z \in \mathcal{Z}} f(x, z; \theta) , $$
 and the log-likelihood is $\ell(\theta) = \log f(x; \theta)$. The [[conditional-density|conditional law]] of $z$ given the data is $f(z \mid x; \theta) = f(x, z; \theta) / f(x; \theta)$. When $z$ has a density, the sums over $z$ become integrals, and the proofs below hold with the same steps.
 
 ## The complete-data likelihood
 
 ::: definition def:gmm-complete-likelihood (Complete-data likelihood)
-The **complete-data log-likelihood** is $\ell_c(\theta; z) = \log f(x, z; \theta)$, the log-likelihood that we could use if $z$ were observed.
+The **complete-data likelihood** is $f(x, z; \theta)$, the likelihood that we could use if $z$ were observed, and its logarithm $\ell_c(\theta; z) = \log f(x, z; \theta)$ is the complete-data log-likelihood.
 :::
 
 For a sample $x_1, \dots, x_n$ from a Gaussian mixture, $z = (z_1, \dots, z_n)$ holds the labels, so $\mathcal{Z}$ has $k^n$ elements. The pairs $(x_i, z_i)$ are independent, so
@@ -46,7 +46,7 @@ $$ \ell(\theta_{t+1}) - \ell(\theta_t) = \big( Q(\theta_{t+1} \mid \theta_t) - Q
 The last bracket is $\sum_z f(z \mid x; \theta_t) \log \frac{f(z \mid x; \theta_t)}{f(z \mid x; \theta_{t+1})}$, the [[kullback-leibler-divergence|Kullback-Leibler divergence]] $D\big( f(\cdot \mid x; \theta_t) \,\|\, f(\cdot \mid x; \theta_{t+1}) \big)$ of @def:mle-kl. Gibbs' inequality (@thm:mle-gibbs) says that it is at least 0, with equality only when the two conditional laws are equal.
 :::
 
-So $\ell(\theta_t)$ never decreases, and it converges when $\ell$ is bounded above, as under the floor of @thm:gmm-unbounded. The theorem does not say that $\theta_t$ converges, or that the limit is a global maximum.
+So $\ell(\theta_t)$ never decreases, and it converges when $\ell$ is bounded above, as under the floor of @thm:gmm-unbounded.
 
 ## The evidence lower bound
 
@@ -64,12 +64,12 @@ For every $q$ and $\theta$, $F(q, \theta) \le \ell(\theta)$, with equality if an
 :::
 
 ::: proof
-Let $Z$ be a random label with the law $q$ and put $Y = f(x, Z; \theta) / q(Z)$. Then $F(q, \theta) = E \log Y$ and
-$$ E \, Y = \sum_{z} q(z) \frac{f(x, z; \theta)}{q(z)} = f(x; \theta) . $$
-The logarithm is concave, so Jensen's inequality (@thm:jensen) gives $E \log Y \le \log E \, Y = \ell(\theta)$. The logarithm is strictly concave, so equality holds only when $Y$ is constant, $f(x, z; \theta) = c \, q(z)$ for all $z$. Adding over $z$ gives $c = f(x; \theta)$, so $q(z) = f(z \mid x; \theta)$. Conversely, for this $q$ the ratio $Y$ equals $f(x; \theta)$ for all $z$, and $F = \ell(\theta)$.
+For every $z$, $f(x, z; \theta) = f(x; \theta) f(z \mid x; \theta)$, so
+$$ \log \frac{f(x, z; \theta)}{q(z)} = \ell(\theta) - \log \frac{q(z)}{f(z \mid x; \theta)} . $$
+Multiply by $q(z)$ and add over $z$. The $q(z)$ add to 1, so $\ell(\theta) - F(q, \theta) = D\big( q \,\|\, f(\cdot \mid x; \theta) \big)$, the divergence of @def:mle-kl. Gibbs' inequality (@thm:mle-gibbs) says that it is at least 0, with equality if and only if $q = f(\cdot \mid x; \theta)$, since $q(z) > 0$ for all $z$.
 :::
 
-@exr:gmm-elbo-kl gives a second proof, from the identity $\ell(\theta) - F(q, \theta) = D(q \,\|\, f(\cdot \mid x; \theta))$.
+@exr:gmm-elbo-kl gives a second proof of the inequality, by Jensen's inequality.
 
 ::: proposition prop:gmm-coordinate-ascent (EM is coordinate ascent on the ELBO)
 1. For fixed $\theta$, the largest value of $F(q, \theta)$ over $q$ is $\ell(\theta)$, at $q = f(\cdot \mid x; \theta)$.
@@ -83,13 +83,13 @@ $$ F(q_t, \theta) = \sum_z q_t(z) \log f(x, z; \theta) - \sum_z q_t(z) \log q_t(
 and the first sum is $Q(\theta \mid \theta_t)$ by @eq:gmm-q. In part 3, the first inequality is @prop:gmm-elbo, the second holds because $\theta_{t+1}$ maximizes $Q(\cdot \mid \theta_t)$ and so $F(q_t, \cdot)$ by part 2, and the equality is part 1.
 :::
 
-This is [[coordinate-descent|coordinate ascent]] on $F$ (@fig:gmm-elbo), with the two blocks $q$ and $\theta$, and it is the view of Neal and Hinton [@neal1998]. Part 3 is a second proof of @thm:gmm-em-ascent. It also justifies variants that update $q$ for some points only, or raise $F$ without maximizing it.
+This is [[coordinate-descent|coordinate ascent]] on $F$ (@fig:gmm-elbo), with the two blocks $q$ and $\theta$, and it is the view of Neal and Hinton [@neal1998]. Part 3 is a second proof of @thm:gmm-em-ascent.
 
 ::: figure fig:gmm-elbo {fig=c5-gmm-elbo width=0.85}
 EM on the 299 waits with $k = 2$, started at the weights $\frac12$, the means 84 and 50, and both variances 192.30. The solid curve is $\ell$ as a function of the second mean $\mu_2$ with the other parameters fixed. The dashed curve is $F(q_0, \theta)$ along the same line, with $q_0$ the responsibilities at the start. It lies below $\ell$ and touches it at $\mu_2 = 50$, where $\ell = -1268.08$. Its top is at $\mu_2 = 58.81$, where $\ell = -1232.45$.
 :::
 
-In @fig:gmm-elbo the bound touches $\ell$ at the current parameter, and its maximum lies where $\ell$ is higher. The full M step moves all five parameters and reaches $\ell = -1184.25$.
+In @fig:gmm-elbo the full M step moves all five parameters and reaches $\ell = -1184.25$.
 
 ::: check chk:gmm-em
 1. For a mixture with $n = 299$ and $k = 2$, how many elements has $\mathcal{Z}$, and how many responsibilities does the E step compute?

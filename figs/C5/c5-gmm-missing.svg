@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.43pt" height="171.28pt" viewBox="0 0 366.43 171.28">
 <!-- figure c5-gmm-missing from figs/C5/c5-gmm-missing.py, function missing; fig:gmm-missing -->
-<metadata id="m3-figure">{"name": "c5-gmm-missing", "source": "figs/C5/c5-gmm-missing.py", "function": "missing", "labels": ["fig:gmm-missing"], "sha256": "73665c43b6fc8954414eb7c7afd2a8891fdaed593c25647179d9abdbb030d10b", "alt": "A scatter plot of horsepower against weight for 392 cars, rising from lower left to upper right, with a straight line through the cloud. Six cars without a horsepower, at weights from about 1800 to 3000 pounds, are drawn twice: as hollow dots on a level of 104.47, and as filled dots on the line, five of them lower. A vertical bar of about 19 above and below each filled dot shows the spread of horsepower at that weight."}</metadata>
+<metadata id="m3-figure">{"name": "c5-gmm-missing", "source": "figs/C5/c5-gmm-missing.py", "function": "missing", "labels": ["fig:gmm-missing"], "sha256": "d12c062f26fc47e7e926be67807d8847d0665eabf1a91700ec011bf0df7e50d3", "alt": "A scatter plot of horsepower against weight for 392 cars, rising from lower left to upper right, with a straight line through the cloud. Six cars without a horsepower, at weights from about 1800 to 3000 pounds, are drawn twice: as hollow dots on a level of 104.47, and as filled dots on the line, five of them lower. A vertical bar of about 19 above and below each filled dot shows the spread of horsepower at that weight."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -200,16 +200,36 @@ func Start(r *cluster.Rng, X [][]float64, k int) Model {
 	return m
 }
 
-// Fit returns the best of runs runs of EM, each from Start with at most iters steps, and its log-likelihood.
+// Held reports whether a fit to n points is held by the floor: an eigenvalue of a covariance is at the floor, up to
+// rounding, or a component has a weight below (p+1)/n, so that it rests on fewer than p+1 points. Such a fit sits
+// near a spike of the likelihood (part 1 of the theorem on the unbounded likelihood), and its value depends on floor.
+func Held(m Model, n int, floor float64) bool {
+	p := len(m.Mu[0])
+	for j, S := range m.Sigma {
+		ev, _ := describe.Eigen(S)
+		if m.W[j] < float64(p+1)/float64(n) || ev[len(ev)-1] < 2*floor {
+			return true
+		}
+	}
+	return false
+}
+
+// Fit returns the best of runs runs of EM, each from Start with at most iters steps, and its log-likelihood. It
+// discards the runs that are held by the floor; when all of them are, it returns the log-likelihood -Inf.
 func Fit(r *cluster.Rng, X [][]float64, k, runs, iters int, floor, tol float64) (Model, float64) {
+	// region gmm-fit
 	var best Model
 	bl := math.Inf(-1)
 	for range runs {
 		m, trace, _ := EM(X, Start(r, X, k), iters, floor, tol)
+		if Held(m, len(X), floor) {
+			continue // a spike: discard the run
+		}
 		if ll := trace[len(trace)-1]; ll > bl {
 			best, bl = m, ll
 		}
 	}
+	// endregion
 	return best, bl
 }
 

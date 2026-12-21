@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.16pt" height="148.64pt" viewBox="0 0 375.16 148.64">
 <!-- figure c5-gmm-unbounded from figs/C5/c5-gmm-unbounded.py, function unbounded; fig:gmm-unbounded -->
-<metadata id="m3-figure">{"name": "c5-gmm-unbounded", "source": "figs/C5/c5-gmm-unbounded.py", "function": "unbounded", "labels": ["fig:gmm-unbounded"], "sha256": "46c961ed81bed19a42854385708de94b0c361b2fda0114eddb0585344f6ab065", "alt": "A curve of the log-likelihood against the standard deviation s of the second part, on a log scale from 10 to the minus 9 up to about 30. From the right the curve rises to a top near s = 10, falls to its lowest value, about -1363, near s = 0.26, then rises along a straight line as s shrinks. A dashed level line at -1157.54 marks the fitted mixture; the curve passes above it near s = 3.3 times 10 to the minus 8 and keeps rising."}</metadata>
+<metadata id="m3-figure">{"name": "c5-gmm-unbounded", "source": "figs/C5/c5-gmm-unbounded.py", "function": "unbounded", "labels": ["fig:gmm-unbounded"], "sha256": "c81830f52e39d3c183e53eaaf8fbc36608e914b84ccbe2d69792bce370fde0be", "alt": "A curve of the log-likelihood against the standard deviation s of the second part, on a log scale from 10 to the minus 9 up to about 30. From the right the curve rises to a top, about -1211, near s = 5.9, falls to its lowest value, about -1363, near s = 0.26, then rises along a straight line as s shrinks. A dashed level line at -1157.54 marks the fitted mixture; the curve passes above it near s = 3.3 times 10 to the minus 8 and keeps rising."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

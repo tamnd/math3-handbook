@@ -41,18 +41,41 @@ func count(ls []float64, want float64) int {
 	return c
 }
 
-// bicModels repeats ChooseBIC and also returns the best model for each k.
-func bicModels(X [][]float64, kmax int) ([]Model, []float64, []float64) {
+// heldRuns returns the final models and log-likelihoods of the runs of Fit that Held discards.
+func heldRuns(r *cluster.Rng, X [][]float64, k, n int) ([]Model, []float64) {
+	var ms []Model
+	var ls []float64
+	for range n {
+		m, trace, _ := EM(X, Start(r, X, k), iters, floor, tol)
+		if Held(m, len(X), floor) {
+			ms, ls = append(ms, m), append(ls, trace[len(trace)-1])
+		}
+	}
+	return ms, ls
+}
+
+// bicModels repeats ChooseBIC and also returns the best model for each k, the runs that Fit discards for each k, and
+// the k with the least BIC.
+func bicModels(X [][]float64, kmax int) ([]Model, []float64, []float64, [][]Model, [][]float64, int) {
 	r := cluster.NewRng(1)
 	var ms []Model
 	var ll, bic []float64
+	var hm [][]Model
+	var hl [][]float64
+	best := 0
 	for k := 1; k <= kmax; k++ {
+		c := *r // the same starts as Fit
+		h, l0 := heldRuns(&c, X, k, 20)
+		hm, hl = append(hm, h), append(hl, l0)
 		m, l := Fit(r, X, k, 20, iters, floor, tol)
 		ms = append(ms, m)
 		ll = append(ll, l)
 		bic = append(bic, BIC(l, Params(k, len(X[0])), len(X)))
+		if bic[k-1] < bic[best] {
+			best = k - 1
+		}
 	}
-	return ms, ll, bic
+	return ms, ll, bic, hm, hl, best + 1
 }
 
 func TestWaits(t *testing.T) {
@@ -172,14 +195,39 @@ func TestUnbounded(t *testing.T) {
 
 func TestWaitsBIC(t *testing.T) {
 	W := waits(t)
-	ms, ll, bic := bicModels(W, 4)
-	wl := []float64{-1210.4883, -1157.5420, -1156.2817, -1141.5062}
-	wb := []float64{2432.3776, 2343.5862, 2358.1669, 2345.7173}
+	_, ll, bic, hm, hl, best := bicModels(W, 4)
+	wl := []float64{-1210.4883, -1157.5420, -1156.2817, -1150.3440}
+	wb := []float64{2432.3776, 2343.5862, 2358.1669, 2363.3928}
 	for k := range ll {
 		near(t, "waits l", ll[k], wl[k], 5e-5)
 		near(t, "waits BIC", bic[k], wb[k], 5e-5)
 	}
-	m := ms[3]
+	if best != 2 {
+		t.Errorf("BIC picks k = %d for the waits, want 2", best)
+	}
+	for k := 0; k < 3; k++ {
+		if len(hm[k]) != 0 {
+			t.Errorf("k = %d: %d runs held, want 0", k+1, len(hm[k]))
+		}
+	}
+	// k = 4: 3 of the 20 runs end at the spike on the longest wait, and Fit discards them
+	if len(hm[3]) != 3 {
+		t.Fatalf("k = 4: %d runs held, want 3", len(hm[3]))
+	}
+	for _, l := range hl[3] {
+		near(t, "held l", l, -1141.5062, 5e-5)
+		near(t, "held BIC", BIC(l, Params(4, 1), len(W)), 2345.7173, 5e-5)
+	}
+	m := hm[3][0]
+	// with the floor 1e-7 the same fit gains log(10)/2, and its BIC falls below that of k = 2
+	_, tr, _ := EM(W, m, iters, 1e-7, tol)
+	l7 := tr[len(tr)-1]
+	near(t, "gain with floor 1e-7", l7-hl[3][0], math.Log(10)/2, 1e-3)
+	if b := BIC(l7, Params(4, 1), len(W)); b >= wb[1] {
+		t.Errorf("BIC of the spike with floor 1e-7 is %g, want below %g", b, wb[1])
+	} else {
+		near(t, "BIC of the spike with floor 1e-7", b, 2343.4147, 5e-3)
+	}
 	want := [][3]float64{{0.0636, 49.52, 1.04}, {0.2594, 55.96, 27.27}, {0.6736, 80.59, 48.06}, {0.0033, 108, 1e-6}}
 	for c, j := range order(m, 0) {
 		near(t, "weight", m.W[j], want[c][0], 5e-5)
@@ -375,7 +423,15 @@ func TestPenguins(t *testing.T) {
 
 func TestBICTables(t *testing.T) {
 	X := geyser(t)
-	ms, ll, bic := bicModels(X, 5)
+	ms, ll, bic, hm, _, best := bicModels(X, 5)
+	if best != 4 {
+		t.Errorf("BIC picks k = %d for Old Faithful, want 4", best)
+	}
+	for k := range hm {
+		if len(hm[k]) != 0 {
+			t.Errorf("Old Faithful k = %d: %d runs held, want 0", k+1, len(hm[k]))
+		}
+	}
 	gl := []float64{-1191.2843, -1046.3897, -1015.6777, -993.7610, -984.4468}
 	gb := []float64{2409.5595, 2152.1591, 2123.1242, 2111.6798, 2125.4402}
 	for k := range ll {
@@ -396,24 +452,41 @@ func TestBICTables(t *testing.T) {
 		}
 	}
 	Z, _, _ := penguins(t)
-	ms, ll, bic = bicModels(Z, 5)
-	pl := []float64{-1516.1493, -1206.7917, -1146.4345, -1121.6256, -1081.3023}
-	pb := []float64{3113.9860, 2582.7929, 2549.6006, 2587.5049, 2594.3806}
+	ms, ll, bic, hm, hl, best := bicModels(Z, 5)
+	pl := []float64{-1516.1493, -1206.7917, -1146.4345, -1121.6256, -1102.3684}
+	pb := []float64{3113.9860, 2582.7929, 2549.6006, 2587.5049, 2636.5128}
 	for k := range ll {
 		near(t, "penguins l", ll[k], pl[k], 5e-5)
 		near(t, "penguins BIC", bic[k], pb[k], 5e-5)
 	}
-	small := 0
-	for j, w := range ms[4].W {
-		ev, _ := describe.Eigen(ms[4].Sigma[j])
-		t.Logf("penguins k=5: w %.4f eigenvalues %.3g", w, ev)
-		if w < 0.01 {
-			small++
-			near(t, "small weight", w, 0.0058, 5e-5)
+	if best != 3 {
+		t.Errorf("BIC picks k = %d for the penguins, want 3", best)
+	}
+	// k = 5: 5 of the 20 runs end at a spike, 4 of them with a larger l than the kept best, the largest -1081.30
+	held := []int{0, 0, 0, 0, 5}
+	for k := range hm {
+		if len(hm[k]) != held[k] {
+			t.Errorf("penguins k = %d: %d runs held, want %d", k+1, len(hm[k]), held[k])
 		}
 	}
-	if small != 1 {
-		t.Errorf("%d small components, want 1", small)
+	above, top := 0, math.Inf(-1)
+	for i, m := range hm[4] {
+		if hl[4][i] > ll[4] {
+			above++
+		}
+		top = math.Max(top, hl[4][i])
+		if !Held(m, len(Z), floor) {
+			t.Errorf("run %d is not held", i)
+		}
+	}
+	if above != 4 {
+		t.Errorf("%d held runs above the kept fit, want 4", above)
+	}
+	near(t, "largest held l", top, -1081.3023, 5e-5)
+	for _, m := range ms {
+		if Held(m, len(Z), floor) {
+			t.Errorf("a kept fit is held")
+		}
 	}
 }
 

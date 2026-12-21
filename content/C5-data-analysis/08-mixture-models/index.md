@@ -8,7 +8,7 @@ Old Faithful in Yellowstone erupts about once an hour. @fig:gmm-opening counts t
 The 299 waits before the eruptions of Old Faithful, in minutes, in bins of 4 minutes. The solid curve is the fitted mixture $0.31 \, \mathcal{N}(54.20, 4.95^2) + 0.69 \, \mathcal{N}(80.36, 7.51^2)$, scaled to counts, and the dashed curves are its two parts. The single normal curve with the mean 72.31 and the standard deviation 13.87 (dotted) misses both humps.
 :::
 
-A simple story explains the humps: each eruption is of one of two kinds, nobody recorded the kind, and the wait is normal with a mean and a spread that depend on the kind. This is a mixture of normal distributions. Its likelihood has no closed-form maximum, it is unbounded, and each maximum comes in $k!$ copies. The EM algorithm guesses the hidden kinds as probabilities, and then fits each kind as if the guess were data. Each round raises the likelihood. The same idea fills missing values, and with hard guesses it is Lloyd's algorithm of Chapter 7.
+A simple story explains the humps: each eruption is of one of two hidden kinds, with a normal wait for each kind. The EM algorithm guesses the kinds as probabilities, fits each kind as if the guess were data, and raises the likelihood at each round. With hard guesses it is Lloyd's algorithm of Chapter 7.
 
 The programs are in `examples/C5/mixture/`.
 

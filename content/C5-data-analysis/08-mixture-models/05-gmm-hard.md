@@ -2,7 +2,7 @@
 title: Soft and hard clusters
 ---
 
-Chapter 7 ended with the remark that Lloyd's algorithm is a limit of EM. This section proves it, and compares soft and hard clusters on the penguins.
+This section proves the remark of Chapter 7 that Lloyd's algorithm is a limit of EM, and compares soft and hard clusters on the penguins.
 
 ## Lloyd's algorithm as a limit
 
@@ -23,7 +23,7 @@ For $l \ne c$ the difference $d_{il} - d_{ic}$ is positive, so its term tends to
 For part 2 we prove a little more: if $M_\sigma \to M$ as $\sigma \to 0$, and the points have unique nearest centres in $M$ and no empty clusters, then $E_\sigma(M_\sigma) \to L(M)$. Let $\delta > 0$ be the least gap $d_{il} - d_{ic}$ over all $i$ and all $l \ne c$, computed for $M$. The gaps are continuous in the centres, so for $\sigma$ small they are at least $\delta / 2$ for $M_\sigma$, with the same nearest centres. Each term with $l \ne c$ is then at most $\exp(-\delta / (4\sigma^2))$, so the responsibilities for $M_\sigma$ tend to the indicators of the clusters $C_j$ of $M$. So $N_j \to \lvert C_j \rvert > 0$, and $\sum_i \gamma_{ij} x_i \to \sum_{i \in C_j} x_i$. The quotient tends to the mean of $C_j$, which is the $j$th centre of $L(M)$. Part 2 follows by induction on $t$.
 :::
 
-The assumptions matter: with a tie, the limit splits the point between the nearest centres. @fig:gmm-hard shows the limit on simulated data, from the same start for all $\sigma$.
+The assumptions matter. With a tie and $M$ fixed, the limit of part 1 splits the point between the nearest centres. In part 2 a tie can make the limit differ from Lloyd's algorithm with its tie-break. @fig:gmm-hard shows the limit on simulated data, from the same start for all $\sigma$.
 
 ::: figure fig:gmm-hard {fig=c5-gmm-hard width=0.95}
 Simulated data: 60 points from $\mathcal{N}((0, 0), I)$ and 60 from $\mathcal{N}((3, 0), I)$, seed 20261222. EM with $\pi_j = \frac12$ and $\Sigma_j = \sigma^2 I$ from the first two points as means, for $\sigma = 2$, $0.5$ and $0.1$. Each run stops when no hard label changes, and each point is shaded by its responsibility. For $\sigma = 2$ all 120 points have responsibilities between 0.1 and 0.9, for $\sigma = 0.5$ there are 7 such points, and for $\sigma = 0.1$ there are none.
@@ -46,10 +46,10 @@ We fit $k = 3$ full Gaussian components to the four [[standardized-data|standard
 The mixture misplaces 5 birds (@fig:gmm-penguins), and its adjusted Rand index with the species is 0.960 (@def:kmc-ari). k-means on the same data misplaces 29 birds, with the index 0.793. Within a species the bill length and the flipper length grow together, so the clusters are tilted ellipsoids, and k-means cuts them with flat walls.
 
 ::: figure fig:gmm-penguins {fig=c5-gmm-penguins width=0.95}
-The 342 penguins by bill length and bill depth in mm, with the clusters of the Gaussian mixture with $k = 3$ fitted to the four standardized measurements. Each bird has the mark of the species that its cluster matches, as in Chapter 7. A ring marks the 5 birds whose cluster does not match their species, and a square marks the 8 birds whose largest responsibility is below 0.9.
+The 342 penguins by bill length and bill depth in mm, with the clusters of the Gaussian mixture with $k = 3$ fitted to the four standardized measurements. Each bird has the mark of the species that its cluster matches, as in Chapter 7. A ring marks the 5 birds whose cluster does not match their species, and a square marks the 8 birds whose largest responsibility is below 0.9. The dashed ellipses are the fitted laws for the two bill measurements, in mm, at Mahalanobis distance 2.
 :::
 
-The responsibilities also give a measure of doubt. Eight birds have a largest responsibility below 0.9, and all of them lie between the Adelie and the Chinstrap clusters (@fig:gmm-penguins). A biologist would check these birds first.
+The responsibilities also measure doubt: the 8 uncertain birds of @fig:gmm-penguins all lie between the Adelie and the Chinstrap clusters. A biologist would check these birds first.
 
 ::: check chk:gmm-hard
 1. In @eq:gmm-spherical with $k = 2$, a point is at squared distance 1 from $\mu_1$ and 3 from $\mu_2$. What is $\gamma_{i1}$ for $\sigma = 1$?
