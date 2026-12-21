@@ -14,7 +14,7 @@ We add the vanishing points to the plane itself. Recall from @sec:hax-incidence 
 Let $A$ be an affine plane. A **point at infinity** of $A$ is a class of parallel lines of $A$. The **line at infinity** is the set of all the points at infinity. The extended plane $\bar{A}$ has as points the points of $A$ and the points at infinity. Its lines are the line at infinity and, for each line $\ell$ of $A$, the set $\bar{\ell}$ of the points of $\ell$ together with the class of $\ell$.
 :::
 
-So each line $\ell$ of $A$ gets one new point, its direction, and parallel lines get the same new point. Two lines $\bar{\ell}$ and $\bar{m}$ that were parallel now meet at their common point at infinity. Two lines that met at a point of $A$ have different directions, so they still meet in exactly one point. Each line $\bar{\ell}$ meets the line at infinity at the class of $\ell$. In $\bar{A}$ any two distinct lines meet in exactly one point. We prove this with the axioms in @thm:rpp-affine-completion.
+Two lines $\bar{\ell}$ and $\bar{m}$ that were parallel now meet at their common point at infinity. Two lines that met at a point of $A$ lie in different classes, so they still meet in exactly one point. Each line $\bar{\ell}$ meets the line at infinity at the class of $\ell$. In $\bar{A}$ any two distinct lines meet in exactly one point. We prove this with the axioms in @thm:rpp-affine-completion.
 
 ::: example ex:rpp-slope (The point at infinity of a line)
 In $\mathbb{R}^2$ a class of parallel lines is fixed by a slope $m$, or by the vertical direction. The lines $y = 2x + 1$ and $y = 2x - 3$ share the point at infinity of slope $2$. The line at infinity of $\mathbb{R}^2$ has one point for each real number $m$ and one more point for the vertical lines.

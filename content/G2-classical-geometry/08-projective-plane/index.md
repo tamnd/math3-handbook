@@ -8,9 +8,9 @@ Draw a floor of square tiles as an artist sees it, as in @fig:rpp-opening. The e
 A floor of square tiles in perspective. The edges that run away from the viewer meet at the point $V$ of the horizon. The diagonals of the tiles, one drawn in colour, meet at the point $W$. No point of the floor is drawn on the horizon.
 :::
 
-This chapter adds these points to the plane. The result is the projective plane, in which any two lines meet in exactly one point. We build it in two ways. The first way uses coordinates: a point is a line through the origin of $F^3$ for a field $F$. The cross product of A1 then finds the line through two points and the common point of two lines. The second way uses axioms, as Chapter 1 did for the affine plane. The axioms have finite models, the smallest of which is the Fano plane with seven points.
+This chapter adds these points to the plane. The result is the projective plane, in which any two lines meet in exactly one point. We build it in two ways: with coordinates, where a point is a line through the origin of $F^3$ for a field $F$, and with axioms, as Chapter 1 did for the affine plane. The axioms have finite models, the smallest of which is the Fano plane with seven points.
 
-The axioms treat points and lines alike, so each theorem has a dual theorem, with the roles of points and lines exchanged. Two theorems about configurations of points and lines, those of Desargues and Pappus, then tell the planes over fields apart from the other planes. Pappus's theorem holds exactly when the multiplication of the coordinates commutes. At the end we look at the real projective plane as a surface, and we check the theorems by program on every configuration of a small plane.
+The axioms treat points and lines alike, so each theorem has a dual theorem, with the roles of points and lines exchanged. Two theorems about configurations of points and lines, those of Desargues and Pappus, then tell the planes over fields apart from the other planes. Pappus's theorem holds exactly when the multiplication of the coordinates commutes.
 
 ## Goals
 

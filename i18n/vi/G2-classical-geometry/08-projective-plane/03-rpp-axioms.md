@@ -1,7 +1,7 @@
 ---
 title: Tiên đề và mặt phẳng hữu hạn
 source: content/G2-classical-geometry/08-projective-plane/03-rpp-axioms.md
-source_hash: "b5d16f69"
+source_hash: "13b6ec04"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Trên $\mathbb{F}_2$, vô hướng khác không duy nhất là $1$, nên các đ
 Mặt phẳng Fano như $\mathbf{P}^2(\mathbb{F}_2)$. Mỗi điểm là một vectơ khác không của $\mathbb{F}_2^3$, viết thành ba chữ số nhị phân. Ba điểm thẳng hàng khi và chỉ khi tổng các vectơ của chúng bằng $0$: đường tròn chứa $011$, $101$ và $110$.
 :::
 
-Những số nào là cấp của các mặt phẳng xạ ảnh? Mỗi lũy thừa của số nguyên tố $q$ là một cấp như vậy, nhờ $\mathbf{P}^2(\mathbb{F}_q)$. Richard Bruck và Herbert Ryser chứng minh một điều kiện vào năm 1949 [@bruck1949]. Cho $n$ chia cho $4$ dư $1$ hoặc $2$. Nếu có một mặt phẳng cấp $n$, thì $n$ là tổng của hai bình phương. Vậy không có mặt phẳng cấp $6$. Cấp $10$ vượt qua phép kiểm tra này, và một cuộc tìm kiếm dài bằng máy tính do Clement Lam công bố năm 1991 cho thấy không có mặt phẳng cấp $10$ [@lam1991]. Chưa ai biết có mặt phẳng cấp $12$ hay không.
+Những số nào là cấp của các mặt phẳng xạ ảnh? Mỗi lũy thừa của số nguyên tố $q$ là một cấp như vậy, nhờ $\mathbf{P}^2(\mathbb{F}_q)$. Richard Bruck và Herbert Ryser chứng minh một điều kiện vào năm 1949 [@bruck1949]. Cho $n$ chia cho $4$ dư $1$ hoặc $2$. Nếu có một mặt phẳng cấp $n$ thì $n$ là tổng của hai bình phương. Vậy không có mặt phẳng cấp $6$. Cấp $10$ vượt qua phép kiểm tra này, và một cuộc tìm kiếm dài bằng máy tính do Clement Lam công bố năm 1991 cho thấy không có mặt phẳng cấp $10$ [@lam1991]. Chưa ai biết có mặt phẳng cấp $12$ hay không.
 
 ## Từ afin sang xạ ảnh và ngược lại
 
@@ -79,7 +79,7 @@ Mặt phẳng mở rộng của @def:rpp-point-at-infinity nối hai loại mặ
 Với P2, cho $\bar{\ell} \ne \bar{m}$. Nếu $\ell \parallel m$, chúng chỉ gặp nhau tại lớp của chúng. Nếu không, chúng gặp nhau tại một điểm của $A$, và các lớp của chúng khác nhau. Đường thẳng $\bar{\ell}$ chỉ gặp đường thẳng ở vô cực tại lớp của $\ell$. Với P3, cho $X$, $Y$, $Z$ là ba điểm không thẳng hàng của $A$. Đường song song với $XY$ qua $Z$ và đường song song với $XZ$ qua $Y$ gặp nhau tại một điểm $W$, vì các đường thẳng song song với $XY$ và với $XZ$ không thể song song với nhau. Một phép kiểm tra ngắn cho thấy $W$ không nằm trên đường nào trong các đường thẳng $XY$, $XZ$, $YZ$. Nếu $A$ có cấp $n$, mỗi đường thẳng có $n$ điểm và nhận thêm một điểm, nên $\bar{A}$ có cấp $n$. Phần 2 là @exr:rpp-affine-minus-line.
 :::
 
-Vậy mặt phẳng xạ ảnh trên một trường là mặt phẳng mở rộng của mặt phẳng afin trên cùng trường đó. Các mặt phẳng afin hữu hạn và các mặt phẳng xạ ảnh hữu hạn đi theo cặp: có một mặt phẳng xạ ảnh cấp $n$ khi và chỉ khi có một mặt phẳng afin cấp $n$.
+Các mặt phẳng afin hữu hạn và các mặt phẳng xạ ảnh hữu hạn đi theo cặp: có một mặt phẳng xạ ảnh cấp $n$ khi và chỉ khi có một mặt phẳng afin cấp $n$.
 
 ::: example ex:rpp-moulton-plane (Mặt phẳng Moulton)
 Các điểm của mặt phẳng Moulton là các điểm của $\mathbb{R}^2$. Các đường thẳng của nó là các đường thẳng đứng và các đường thẳng thông thường có hệ số góc $m \ge 0$. Một đường thẳng có hệ số góc âm bị bẻ gãy tại nơi nó cắt trục $x$: với $m < 0$ và mỗi $a$, tập các điểm với $y = m(x - a)$ khi $y \ge 0$ và $y = (m/2)(x - a)$ khi $y \le 0$ là một đường thẳng. Năm 1902, Forest Ray Moulton chứng minh rằng đây là một mặt phẳng afin [@moulton1902]. Mặt phẳng mở rộng của nó là một mặt phẳng xạ ảnh, và @thm:rpp-moulton cho thấy nó không phải là $\mathbf{P}^2(F)$ với bất kỳ trường $F$ nào.

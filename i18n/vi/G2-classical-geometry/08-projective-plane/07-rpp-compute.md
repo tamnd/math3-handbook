@@ -1,12 +1,12 @@
 ---
 title: Mặt phẳng xạ ảnh bằng máy tính
 source: content/G2-classical-geometry/08-projective-plane/07-rpp-compute.md
-source_hash: "1e104f19"
+source_hash: "864c42f6"
 translator: agent
 reviewed_by: ""
 ---
 
-Tích có hướng làm cho mặt phẳng xạ ảnh dễ lập trình. Một điểm và một đường thẳng đều là một vectơ gồm ba số, và một hàm tính được cả đường nối của hai điểm lẫn giao điểm của hai đường thẳng. Gói examples/G2/projective làm điều này trên $\mathbb{F}_p$ với một số nguyên tố $p$, nơi mọi phép tính đều chính xác. Trên $\mathbb{Q}$, cùng các hàm đó hoạt động với các vectơ số nguyên, vì tích có hướng của hai vectơ số nguyên là một vectơ số nguyên.
+Tích có hướng làm cho mặt phẳng xạ ảnh dễ lập trình. Một điểm và một đường thẳng đều là một vectơ gồm ba số, và một hàm tính được cả đường nối của hai điểm lẫn giao điểm của hai đường thẳng. Gói examples/G2/projective làm điều này trên $\mathbb{F}_p$ với một số nguyên tố $p$, nơi mọi phép tính đều chính xác.
 
 ## Đường nối và giao điểm
 
@@ -65,8 +65,6 @@ Mỗi điểm có đúng một vectơ đã co giãn. Nếu $z \ne 0$, đó là $
 
 Danh sách có $p^2 + p + 1$ phần tử, đúng như @thm:rpp-counts đòi hỏi. Các hàm Points, Lines và LineOf của gói làm theo các bước này. Các đường thẳng không cần một danh sách riêng, vì theo @sec:rpp-duality một đường thẳng có tọa độ cùng loại với một điểm.
 
-Các phép kiểm thử kiểm tra, với $p = 2$, $3$, $5$ và $7$, rằng có $p^2 + p + 1$ điểm, mỗi đường thẳng có $p + 1$ điểm, và tích có hướng của hai điểm phân biệt bất kỳ là một đường thẳng qua cả hai. Với $p = 2$, chúng kiểm tra rằng mỗi điểm nằm trên ba đường thẳng, như trong mặt phẳng Fano.
-
 ## Kiểm tra các định lý
 
 Một cấu hình Pappus là hai đường thẳng $\ell$ và $m$, ba điểm của $\ell$ và ba điểm của $m$, không điểm nào là điểm chung. Chương trình tính ba điểm $C_{ij}$, mỗi điểm bằng bốn tích có hướng, và kiểm tra chúng bằng định thức.
@@ -85,7 +83,7 @@ func (pl Plane) Pappus(a, b [3]Vec) bool {
 
 Phép kiểm thử chạy qua mọi cặp đường thẳng của $\mathbf{P}^2(\mathbb{F}_3)$ và $\mathbf{P}^2(\mathbb{F}_5)$, với mọi bộ ba điểm có thứ tự trên mỗi đường thẳng. Đó là $2808$ cấu hình trên $\mathbb{F}_3$ và $1674000$ cấu hình trên $\mathbb{F}_5$. Trên $\mathbb{F}_7$, nó lấy các đường thẳng $z = 0$ và $y = 0$, với $44100$ cấu hình. Định lý Pappus đúng trong mỗi cấu hình. Một phép kiểm thử thứ hai kiểm tra định lý Desargues với mọi cặp tam giác phối cảnh từ điểm $[0 : 0 : 1]$: có $2160$ cặp trên $\mathbb{F}_3$ và $612000$ cặp trên $\mathbb{F}_5$.
 
-Các phép kiểm tra này không chứng minh điều gì mới, vì @thm:rpp-desargues và @thm:rpp-pappus bao quát mọi trường. Chúng kiểm thử chương trình. Một cuộc tìm kiếm cùng loại, khéo léo hơn rất nhiều, đã cho thấy không có mặt phẳng cấp $10$ [@lam1991].
+Các phép kiểm tra này không chứng minh điều gì mới, vì @thm:rpp-desargues và @thm:rpp-pappus bao quát mọi trường. Chúng kiểm thử chương trình.
 
 ::: check chk:rpp-compute
 1. Co giãn vectơ $(2, 4, 3)$ của $\mathbb{F}_5^3$ sao cho tọa độ khác không cuối cùng của nó bằng $1$.
