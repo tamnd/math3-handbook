@@ -740,6 +740,8 @@ symbols:
     concept: normal-curve
     volume: S22
     local:
+      - scope: C4/09-interior-point
+        meaning: the duality measure <x, s>/n of a primal-dual point
       - scope: S22/03-standard-deviation
         meaning: the mean of a list that is a whole population
       - scope: C3/05-singular-value-decomposition
@@ -973,6 +975,8 @@ symbols:
     concept: discriminant
     volume: S15
     local:
+      - scope: C4/09-interior-point
+        meaning: the diagonal matrix X S^(-1) of the normal equations
       - scope: C5
         meaning: the matrix of squared distances between the rows of a data matrix
       - scope: C5/09-spectral-clustering
@@ -1898,6 +1902,8 @@ symbols:
     concept: golden-ratio
     volume: D1
     local:
+      - scope: C4/09-interior-point
+        meaning: the restriction phi(s) = f(x + s v) of a function f to a line
       - meaning: a test function, the chance phi(x) that a randomized test rejects at the data x
         scope: P2/06-hypothesis-tests
       - scope: T4/04-mordell
@@ -2057,6 +2063,8 @@ symbols:
     concept: standard-deviation
     volume: P1
     local:
+      - scope: C4/09-interior-point
+        meaning: the centering parameter, with the target sigma mu
       - scope: C3/12-conjugate-gradients
         meaning: 'the rate $(\sqrt{\kappa} - 1)/(\sqrt{\kappa} + 1)$'
       - scope: C3/03-lu-cholesky
@@ -3938,6 +3946,9 @@ symbols:
     meaning: the angle between b and the range of A in a least squares problem
     concept: least-squares-solution
     volume: C3
+    local:
+      - scope: C4/09-interior-point
+        meaning: the width of the neighbourhood N_2(theta) of the central path
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -4505,6 +4516,8 @@ symbols:
     concept: klein-model
     volume: G2
     local:
+      - scope: C4/09-interior-point
+        meaning: the factor by which the penalty or the barrier parameter grows
       - scope: C3/12-conjugate-gradients
         meaning: 'the condition number $\lambda_n/\lambda_1$'
       - scope: C4
@@ -6357,6 +6370,11 @@ symbols:
     meaning: the reduced cost of the variable x_j, c_j - <A_j, y> with the multipliers y of the basis
     concept: reduced-cost
     volume: C4
+  # C4 Optimization, Chapter 9
+  - latex: '\vartheta'
+    meaning: the parameter of a self-concordant barrier, which bounds the duality gap by vartheta/t
+    concept: self-concordant-function
+    volume: C4
   # C4 Optimization, Chapter 10
   - latex: 'x^\circ'
     meaning: the vector x° with few nonzero entries that generates the data b of a lasso
@@ -6437,6 +6455,8 @@ symbols:
     concept: frobenius-endomorphism
     volume: T4
     local:
+      - scope: C4/09-interior-point
+        meaning: the logarithmic barrier -sum_i log(-g_i)
       - meaning: the density of N(0, 1)
         scope: P3/13-brownian-motion
   - latex: 'a_p'

@@ -1,0 +1,12 @@
+key: lovasz1979a
+type: article
+authors: [László Lovász]
+title: On the Shannon capacity of a graph
+journal: IEEE Transactions on Information Theory
+volume: 25
+number: 1
+year: 1979
+pages: 1-7
+doi: 10.1109/TIT.1979.1055985
+open: false
+note: Defines the theta number of a graph, the value of a semidefinite program, and proves that it bounds the Shannon capacity; it gives the capacity of the pentagon.

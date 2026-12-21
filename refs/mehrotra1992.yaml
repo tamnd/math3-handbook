@@ -1,0 +1,12 @@
+key: mehrotra1992
+type: article
+authors: [Sanjay Mehrotra]
+title: On the implementation of a primal-dual interior point method
+journal: SIAM Journal on Optimization
+volume: 2
+number: 4
+year: 1992
+pages: 575-601
+doi: 10.1137/0802028
+open: false
+note: The predictor-corrector method, with the affine step, the centering parameter chosen from it, and the second-order correction, solved with one factorization per step.

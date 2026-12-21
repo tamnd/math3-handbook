@@ -3112,6 +3112,88 @@
     vi: phương pháp Levenberg-Marquardt
   home: C4/08-newton-quasi-newton/06-qnwt-gauss-newton
   prerequisites: [gauss-newton-method, trust-region-method]
+# C4 Chapter 9 Interior point methods
+- id: quadratic-penalty-method
+  term:
+    en: quadratic penalty method
+    vi: phương pháp phạt bậc hai
+  forms:
+    en: [penalty method, penalty methods]
+    vi: [phương pháp phạt]
+  home: C4/09-interior-point/01-ipm-penalty
+  prerequisites: [lagrange-multiplier, condition-number]
+- id: exact-penalty-function
+  term:
+    en: exact penalty function
+    vi: hàm phạt chính xác
+  home: C4/09-interior-point/01-ipm-penalty
+  prerequisites: [quadratic-penalty-method, lagrange-multiplier]
+- id: augmented-lagrangian
+  term:
+    en: augmented Lagrangian
+    vi: hàm Lagrange tăng cường
+  forms:
+    en: [method of multipliers]
+    vi: [phương pháp nhân tử]
+  home: C4/09-interior-point/02-ipm-augmented
+  prerequisites: [quadratic-penalty-method, lagrange-function, lagrange-dual-function]
+- id: logarithmic-barrier
+  term:
+    en: logarithmic barrier
+    vi: hàm chắn logarit
+  forms:
+    en: [log barrier, barrier method, barrier function]
+    vi: [hàm chắn, phương pháp hàm chắn]
+  home: C4/09-interior-point/03-ipm-barrier
+  prerequisites: [convex-function, convex-optimization-problem]
+- id: central-path
+  term:
+    en: central path
+    vi: đường trung tâm
+  home: C4/09-interior-point/03-ipm-barrier
+  prerequisites: [logarithmic-barrier, lagrange-dual-function, weak-duality]
+- id: self-concordant-function
+  term:
+    en: self-concordant
+    vi: tự tương hợp
+  forms:
+    en: [self-concordant function, self-concordant functions]
+    vi: [hàm tự tương hợp]
+  home: C4/09-interior-point/04-ipm-self-concordance
+  prerequisites: [convex-function, newton-decrement, newton-method-minimization]
+- id: path-following-method
+  term:
+    en: path-following method
+    vi: phương pháp bám đường
+  home: C4/09-interior-point/05-ipm-path-following
+  prerequisites: [central-path, linear-program, complementary-slackness]
+- id: primal-dual-interior-point-method
+  term:
+    en: primal-dual interior point method
+    vi: phương pháp điểm trong gốc-đối ngẫu
+  forms:
+    en: [interior point method, interior point methods]
+    vi: [phương pháp điểm trong]
+  home: C4/09-interior-point/06-ipm-primal-dual
+  prerequisites: [path-following-method, cholesky-factorization]
+- id: semidefinite-program
+  term:
+    en: semidefinite program
+    vi: quy hoạch nửa xác định
+  forms:
+    en: [semidefinite programs, semidefinite programming, SDP]
+    vi: [bài toán quy hoạch nửa xác định]
+  home: C4/09-interior-point/07-ipm-conic
+  prerequisites: [positive-semidefinite, dual-cone, linear-program]
+- id: second-order-cone-program
+  term:
+    en: second-order cone program
+    vi: quy hoạch nón bậc hai
+  forms:
+    en: [second-order cone programs]
+    vi: [bài toán quy hoạch nón bậc hai]
+  home: C4/09-interior-point/07-ipm-conic
+  prerequisites: [convex-cone, dual-cone, linear-program]
 # C4 Chapter 10 Proximal methods
 - id: subgradient-method
   term:

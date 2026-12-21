@@ -1,0 +1,11 @@
+key: nesterov1994
+type: book
+authors: [Yurii Nesterov, Arkadii Nemirovskii]
+title: Interior-Point Polynomial Algorithms in Convex Programming
+publisher: SIAM
+address: Philadelphia
+year: 1994
+isbn: 978-0-89871-319-0
+doi: 10.1137/1.9781611970791
+open: false
+note: Defines self-concordant functions and barriers, and proves polynomial bounds for path-following methods on convex programs, in particular on second-order cone and semidefinite programs.

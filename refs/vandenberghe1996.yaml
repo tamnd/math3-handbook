@@ -1,0 +1,13 @@
+key: vandenberghe1996
+type: article
+authors: [Lieven Vandenberghe, Stephen Boyd]
+title: Semidefinite programming
+journal: SIAM Review
+volume: 38
+number: 1
+year: 1996
+pages: 49-95
+doi: 10.1137/1038003
+url: https://web.stanford.edu/~boyd/papers/sdp.html
+open: true
+note: A survey of semidefinite programs, their duality and applications, and of primal-dual interior point methods for them.
