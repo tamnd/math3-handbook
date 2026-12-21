@@ -59,7 +59,7 @@ Let $K$ be a compact Hausdorff space, and let $\mathcal{B}$ be a self-adjoint su
 Let $\mathcal{B}_{\mathbb{R}}$ be the set of the real functions in $\mathcal{B}$. It is a real subalgebra of the real $C(K)$, and it contains the real constants. For $f \in \mathcal{B}$, $\operatorname{Re} f = \frac12 (f + \overline{f})$ and $\operatorname{Im} f = \operatorname{Re}(- i f)$ lie in $\mathcal{B}_{\mathbb{R}}$. If $f(s) \ne f(t)$, then $\operatorname{Re} f$ or $\operatorname{Im} f$ takes different values at $s$ and $t$. So $\mathcal{B}_{\mathbb{R}}$ separates points, and it is dense in the real $C(K)$ by @thm:wtop-de-branges. Let $g \in C(K)$ and $\varepsilon > 0$. Take $u, v \in \mathcal{B}_{\mathbb{R}}$ with $\lVert \operatorname{Re} g - u \rVert_\infty < \varepsilon$ and $\lVert \operatorname{Im} g - v \rVert_\infty < \varepsilon$. Then $u + i v \in \mathcal{B}$ and $\lVert g - (u + i v) \rVert_\infty < 2 \varepsilon$.
 :::
 
-The lemma fails without self-adjointness. The disc algebra contains the constants and separates the points of $\overline{\mathbb{D}}$, since it contains $u(z) = z$. It is closed, and it is not all of $C(\overline{\mathbb{D}})$ (@exr:gelf-not-dense).
+The lemma fails without self-adjointness. The disc algebra contains the constants and separates the points of $\overline{\mathbb{D}}$, since it contains $u(z) = z$. It is closed, and it is not all of $C(\overline{\mathbb{D}})$ (by the same method as in @exr:gelf-not-dense).
 
 ## The commutative Gelfand-Naimark theorem
 

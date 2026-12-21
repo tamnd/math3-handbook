@@ -81,7 +81,7 @@ func TestInverseTwoPlusCos(t *testing.T) {
 	if math.Abs(norm-1) > 1e-12 {
 		t.Errorf("norm of 1/f = %v, want 1", norm)
 	}
-	// the error in c_0 from 8 samples is (2/sqrt 3) r^8/(1 - r^8)
+	// the error in c_0 from 8 samples, by the aliasing formula of the text
 	c8, err := Inverse(x, 8)
 	if err != nil {
 		t.Fatal(err)

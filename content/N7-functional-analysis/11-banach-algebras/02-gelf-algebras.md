@@ -50,7 +50,7 @@ with norm at most $\sum_{n \ge 1} q^n \lVert a^{-1} \rVert = \lVert a^{-1} \rVer
 The ball of part 2 can reach the set of the elements that are not invertible. @fig:gelf-units shows this in the algebra of the complex $2 \times 2$ matrices with the operator norm, for $a = \operatorname{diag}(2, 1)$, so $\lVert a^{-1} \rVert = 1$. It draws the plane of the real symmetric matrices $\begin{pmatrix} 2 + s & t \\ t & 1 + s \end{pmatrix}$. The difference from $a$ has the eigenvalues $s \pm t$, so the ball is the square $|s| + |t| < 1$. The matrices that are not invertible satisfy $(2 + s)(1 + s) = t^2$, and this curve touches the square at $s = -1$, $t = 0$.
 
 ::: figure fig:gelf-units {fig=n7-gelf-units width=0.6}
-The plane of the symmetric matrices with the diagonal $(2 + s, 1 + s)$ and the entries $t$ off the diagonal. The shaded square is the ball of part 2 of @prop:gelf-units-open about $\operatorname{diag}(2, 1)$. The curve is the set of the matrices that are not invertible. It touches the square at one corner.
+The plane of the symmetric matrices with the diagonal $(2 + s, 1 + s)$ and the entries $t$ off the diagonal. The shaded square is the ball of part 2 of @prop:gelf-units-open about $\operatorname{diag}(2, 1)$. The two curves form the set of the matrices that are not invertible. It touches the square at one corner.
 :::
 
 ## The spectrum
@@ -78,7 +78,7 @@ $$ r(a) = \lim_{n \to \infty} \lVert a^n \rVert^{1/n} = \inf_{n \ge 1} \lVert a^
 The proof of @prop:sptr-polynomial-mapping gives $z^n \in \sigma(a^n)$ for $z \in \sigma(a)$, so $r(a)^n \le r(a^n) \le \lVert a^n \rVert$. For the other bound, follow the proof of @thm:sptr-gelfand with $h(z) = z^{n+1} f(R(z))$ and $f \in A^*$. The mean of $h$ on a large circle is $f(a^n)$, so $|f(a^n)| \le C_\rho \rho^{n+1} \lVert f \rVert$. A norming functional with $f(a^n) = \lVert a^n \rVert$ and $\lVert f \rVert = 1$ gives $\lVert a^n \rVert \le C_\rho \rho^{n+1}$ for each $\rho > r(a)$.
 :::
 
-The spectrum depends on the algebra. In $C(\mathbb{T})$ the function $z$ has an inverse $\overline{z}$, and its spectrum is $\mathbb{T}$. In the disc algebra its spectrum is $\overline{\mathbb{D}}$, as part 3 of @exr:sptr-gelfand-ring showed. Section 11.4 finds the same effect for $e_1$ in $\ell^1(\mathbb{Z})$ and in $\ell^1(\mathbb{N})$.
+The spectrum depends on the algebra. In $C(\mathbb{T})$ the function $z$ has an inverse $\overline{z}$, and its spectrum is $\mathbb{T}$. In the disc algebra its spectrum is $\overline{\mathbb{D}}$. Part 3 of @exr:sptr-gelfand-ring showed this for the closure of the polynomials in $C(\mathbb{T})$, which is the disc algebra restricted to the circle, by the maximum modulus principle. Section 11.4 finds the same effect for $e_1$ in $\ell^1(\mathbb{Z})$ and in $\ell^1(\mathbb{N})$.
 
 ## The Gelfand-Mazur theorem
 

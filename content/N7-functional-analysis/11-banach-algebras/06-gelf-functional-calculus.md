@@ -58,7 +58,7 @@ A self-adjoint $T \in B(H)$ is [[positive-operator|positive]] if $\langle x, T x
 :::
 
 ::: proof
-For part 1, $f$ is real and continuous on $\sigma(T) \subseteq [0, \infty)$, so $R = f(T)$ is self-adjoint and $R^2 = (f^2)(T) = u(T) = T$. By @prop:gelf-spectral-mapping, $\sigma(R) = f(\sigma(T)) \subseteq [0, \infty)$, so $R$ is positive. Let $S$ be positive with $S^2 = T$. Then $T = g(S)$ for $g(s) = s^2$, and $f \circ g$ is the identity on $\sigma(S) \subseteq [0, \infty)$. Part 2 of @prop:gelf-spectral-mapping gives $\sqrt{T} = f(g(S)) = (f \circ g)(S) = S$.
+For part 1, $f$ is real and continuous on $\sigma(T) \subseteq [0, \infty)$, so $R = f(T)$ is self-adjoint and $R^2 = (f^2)(T) = u(T) = T$. By @prop:gelf-spectral-mapping, $\sigma(R) = f(\sigma(T)) \subseteq [0, \infty)$, so $R$ is positive. Let $Q$ be positive with $Q^2 = T$. Then $T = g(Q)$ for $g(s) = s^2$, and $f \circ g$ is the identity on $\sigma(Q) \subseteq [0, \infty)$. Part 2 of @prop:gelf-spectral-mapping gives $\sqrt{T} = f(g(Q)) = (f \circ g)(Q) = Q$.
 
 For part 2, $T^* T$ is self-adjoint and positive, since $\langle x, T^* T x \rangle = \lVert T x \rVert^2$. Then
 $$ \lVert |T| x \rVert^2 = \langle |T| x, |T| x \rangle = \langle x, |T|^2 x \rangle = \langle x, T^* T x \rangle = \lVert T x \rVert^2 . $$
@@ -67,7 +67,7 @@ So $U(|T| x) = T x$ is well defined on the range of $|T|$ and keeps the norm the
 For part 3, $T^* T$ has an inverse, so $0 \notin \sigma(T^* T)$ and $0 \notin \sigma(|T|) = f(\sigma(T^* T))$. So $|T|$ has an inverse, $L = H$, and $U = T |T|^{-1}$ keeps the norm on $H$. Thus $U^* U = I$. Since $U$ has an inverse, $U^* = U^{-1}$, and $U$ is unitary.
 :::
 
-This is the polar decomposition $T = U |T|$ of @thm:spec-polar, now for operators. If $T$ has no inverse, then $U$ need not be unitary: for the right shift $S$ on $\ell^2$, $S^* S = I$ by @prop:bop-shift-isometry, so $|S| = I$ and $U = S$.
+This is the polar decomposition $T = U |T|$ of @thm:spec-polar, now for operators. If $T$ has no inverse, then $U$ need not be unitary: for the right shift $S$ on $\ell^2$ (indexed from 1 as in Chapter 3), $S^* S = I$ by @prop:bop-shift-isometry, so $|S| = I$ and $U = S$.
 
 ::: example ex:gelf-matrix-root (A square root by the functional calculus)
 Let $T$ be the real symmetric matrix with the rows $(5, 2)$ and $(2, 2)$. Its eigenvalues are $6$ and $1$, with the unit eigenvectors $\frac{1}{\sqrt5}(2, 1)$ and $\frac{1}{\sqrt5}(1, -2)$. So $\sigma(T) = \{1, 6\}$, and $f(T) = f(6) P_1 + f(1) P_2$ with the projections $P_1 = \frac15 \begin{pmatrix} 4 & 2 \\ 2 & 1 \end{pmatrix}$ and $P_2 = \frac15 \begin{pmatrix} 1 & -2 \\ -2 & 4 \end{pmatrix}$. For $f(t) = \sqrt{t}$,
@@ -85,7 +85,7 @@ For a positive symmetric $2 \times 2$ matrix the recipe of @ex:gelf-matrix-root 
 ::: algorithm alg:gelf-sqrt (The square root of a positive $2 \times 2$ matrix)
 1. given a real symmetric matrix $T$ with the rows $(p, b)$ and $(b, q)$
 2. compute the eigenvalues $\lambda_{1, 2} = \frac{p + q}{2} \pm \sqrt{(p - q)^2/4 + b^2}$; if $\lambda_2 < 0$, report that $T$ is not positive
-3. compute a unit eigenvector $v = (\cos \theta, \sin \theta)$ for $\lambda_1$, with $\tan 2 \theta = 2 b / (p - q)$
+3. compute a unit eigenvector $v = (\cos \theta, \sin \theta)$ for $\lambda_1$, with $\theta = \frac12 \operatorname{atan2}(2 b, p - q)$
 4. return $\sqrt{\lambda_1} \, v v^{T} + \sqrt{\lambda_2} \, (I - v v^{T})$
 :::
 

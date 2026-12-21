@@ -38,7 +38,7 @@ ALT = ("The s t plane. A shaded square with corners (1, 0), (0, 1), (-1, 0) and 
 @figure("n7-gelf-units", size=(3.2, 2.4), aspect="equal", alt=ALT)
 def units(c):
     c.view(-3.3, 1.6, -TMAX - 0.1, TMAX + 0.4)
-    c.axes(-3.2, 1.3, -TMAX, TMAX, xlabel="s", ylabel="t", xticks=[1], yticks=[-1, 1], halo=("y-1",), over=0.25,
+    c.axes(-3.2, 1.3, -TMAX, TMAX, xlabel="s", ylabel="t", xticks=[1], yticks=[-1, 1], bare=("y-1",), over=0.25,
            zero="")
     c.region([(1, 0), (0, 1), (-1, 0), (0, -1)], color="series1", edge="series1")
     c.curve(RIGHT, color="series2")

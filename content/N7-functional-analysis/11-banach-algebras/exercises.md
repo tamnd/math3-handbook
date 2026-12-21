@@ -9,7 +9,7 @@ title: Exercises
 
 ::: exercise exr:gelf-c2 {level=1}
 1. Give $\mathbb{C}^2$ the product $(a_1, a_2)(b_1, b_2) = (a_1 b_1, a_2 b_2)$ and the norm $\max(|a_1|, |a_2|)$. Find all its characters, and find the spectrum of $(a_1, a_2)$.
-2. Show that the algebra of the complex $2 \times 2$ matrices has no character.
+2. Show that the algebra of the complex $2 \times 2$ matrices has no nonzero multiplicative linear functional.
 :::
 
 ::: exercise exr:gelf-c-star-ck {level=1}
@@ -107,7 +107,7 @@ Gelfand's paper defined the radical of a commutative normed ring. Let $A$ be a c
 :::
 
 ::: exercise exr:gelf-gelfandnaimark1943 {level=4 source=gelfandnaimark1943}
-Gelfand and Naimark showed that a C*-algebra is a closed subalgebra of some $B(H)$ that is closed under adjoints. Let $A$ be a C*-algebra with unit, and assume that $\sigma(a^* a) \subseteq [0, \infty)$ for each $a \in A$. This holds in each C*-algebra, but the proof is longer. A state of $A$ is a linear map $\omega \colon A \to \mathbb{C}$ with $\omega(1) = 1 = \lVert \omega \rVert$.
+Gelfand and Naimark showed, under extra hypotheses such as the one assumed below, that a C*-algebra is a closed subalgebra of some $B(H)$ that is closed under adjoints. Let $A$ be a C*-algebra with unit, and assume that $\sigma(a^* a) \subseteq [0, \infty)$ for each $a \in A$. This holds in each C*-algebra, but the proof is longer. A state of $A$ is a linear map $\omega \colon A \to \mathbb{C}$ with $\omega(1) = 1 = \lVert \omega \rVert$.
 
 1. Let $\omega$ be a state. Show that $\omega(h)$ is real for $h = h^*$, and that $\omega(a^* a) \ge 0$. For the second claim, take $p = a^* a$ with $\lVert p \rVert \le 1$, and find $\lVert 1 - p \rVert$.
 2. Show that $\langle a, b \rangle = \omega(a^* b)$ is a positive semidefinite form on $A$, and that $N = \{ a : \omega(a^* a) = 0 \}$ is a subspace with $b a \in N$ for $a \in N$ and $b \in A$.

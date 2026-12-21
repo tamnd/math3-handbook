@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/N7-functional-analysis/99-back/02-n7-where-next.md
-source_hash: "2743e75d"
+source_hash: "2c49490d"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Nhiều chứng minh của cuốn sách này nói rằng một giới hạn tồ
 
 ## Bên cạnh cuốn sách này
 
-Ba cuốn sách nằm ngoài bao đóng các kiến thức cần có của cuốn sách này gặp nó trong các mục “Liên kết”. N4 Phương trình vi phân thường giải các bài toán Sturm-Liouville mà Mục 10.8 đặt dưới định lý phổ. N5 Giải tích phức cho không gian Hardy của Mục 8.7 và các hàm chỉnh hình của Mục 12.8. C4 Tối ưu hóa dùng phép tách các tập lồi mà Mục 4.8 liên kết tới.
+Ba cuốn sách nằm ngoài bao đóng các kiến thức cần có của cuốn sách này gặp nó trong các mục “Liên kết”. N4 Phương trình vi phân thường giải các bài toán Sturm-Liouville mà Mục 10.8 đặt dưới định lý phổ. N5 Giải tích phức cho không gian Hardy của Mục 8.7, định lý số nguyên tố của Mục 11.7 và các hàm chỉnh hình của Mục 12.8. C4 Tối ưu hóa dùng phép tách các tập lồi mà Mục 4.8 liên kết tới.
 
 ## Sách
 

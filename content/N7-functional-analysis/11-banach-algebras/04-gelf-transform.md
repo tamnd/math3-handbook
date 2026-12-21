@@ -25,7 +25,7 @@ For part 2, $\hat{a}(\varphi) = \varphi(a) \in \sigma(a)$ by @lem:gelf-character
 Part 3 follows from part 2 and @prop:gelf-radius, and part 4 is part 2 with $z = 0$.
 :::
 
-So the transform turns the question "is $a$ invertible?" into the question "does $\hat{a}$ vanish?". The transform need not be one to one. Its kernel is the set of the $a$ with $r(a) = 0$, by part 3. The norm of $\hat{a}$ can be smaller than $\lVert a \rVert$. We now compute the transform for the algebras of Section 11.2.
+So the transform turns the question "is $a$ invertible?" into the question "does $\hat{a}$ vanish?". The transform need not be one to one. The norm of $\hat{a}$ can be smaller than $\lVert a \rVert$. We now compute the transform for the algebras of Section 11.2.
 
 ## The algebra of the circle
 
@@ -63,7 +63,7 @@ Let $f(t) = \sum_n c_n e^{i n t}$ with $\sum_n |c_n| < \infty$, and suppose that
 Let $x = (c_n) \in \ell^1(\mathbb{Z})$. By @prop:gelf-l1-characters, each character is $\varphi_{e^{i t}}$ for some $t$, and $\hat{x}(\varphi_{e^{i t}}) = f(t) \ne 0$. By part 4 of @thm:gelf-transform, $x$ has an inverse $y = (d_n)$ in $\ell^1(\mathbb{Z})$. Let $g(t) = \sum_n d_n e^{i n t}$. By @eq:gelf-product, $f g$ is the series of $x * y = e_0$, so $f g = 1$ and $g = 1/f$.
 :::
 
-The proof never estimated a coefficient of $1/f$. All the analysis is in Gelfand-Mazur, in Zorn's lemma, and in the description of the characters.
+The proof never estimated a coefficient of $1/f$. All the work is in Gelfand-Mazur, in Zorn's lemma, and in the description of the characters.
 
 ## Computing the coefficients
 
@@ -118,7 +118,7 @@ for i, a := range x.C {
 return z
 ```
 
-For $f = 2 + \cos t$ and $N = 64$, the values $\tilde{d}_n$ agree with @eq:gelf-two-plus-cos to within $10^{-12}$. For $N = 8$ the error in $d_0$ is $3.07 \times 10^{-5}$. For $x = e_0 - \frac12 e_1$ and $N = 128$, the first $40$ computed coefficients form a sequence $y$ with $x * y = e_0 - 2^{-40} e_{40}$, to within $10^{-15}$.
+For $f = 2 + \cos t$ and $N = 64$, the values $\tilde{d}_n$ agree with @eq:gelf-two-plus-cos to within $10^{-12}$.
 
 ## The disc
 

@@ -28,7 +28,7 @@ Fubini's theorem shows that the integral converges for almost all $x$, that $f *
 
 For each $\xi \in \mathbb{R}$, the Fourier transform at $\xi$,
 $$ \varphi_\xi(f) = \int_{\mathbb{R}} f(x) \, e^{-i \xi x} \, dx , $$
-is a nonzero linear map with $|\varphi_\xi(f)| \le \lVert f \rVert_1$. Fubini's theorem and $e^{-i \xi x} = e^{-i \xi (x - y)} e^{-i \xi y}$ give $\varphi_\xi(f * g) = \varphi_\xi(f) \, \varphi_\xi(g)$. One can show that each nonzero multiplicative linear map on $L^1(\mathbb{R})$ is some $\varphi_\xi$. So the characters form a copy of $\mathbb{R}$, which is locally compact and not compact, since there is no unit. The Gelfand transform is the Fourier transform.
+is a nonzero linear map with $|\varphi_\xi(f)| \le \lVert f \rVert_1$. Fubini's theorem and $e^{-i \xi x} = e^{-i \xi (x - y)} e^{-i \xi y}$ give $\varphi_\xi(f * g) = \varphi_\xi(f) \, \varphi_\xi(g)$. One can show that each nonzero multiplicative linear map on $L^1(\mathbb{R})$ is some $\varphi_\xi$. So the characters form a copy of $\mathbb{R}$, which is locally compact and not compact; this reflects the lack of a unit. The Gelfand transform is the Fourier transform.
 
 The same holds for the circle. On $L^1(\mathbb{T})$, with the product $(f * g)(t) = \frac{1}{2 \pi} \int_0^{2 \pi} f(t - s) g(s) \, ds$, the characters are the Fourier coefficients $f \mapsto c_n(f)$ with $n \in \mathbb{Z}$. So the characters of the group $\mathbb{Z}$ form $\mathbb{T}$, those of $\mathbb{T}$ form $\mathbb{Z}$, and those of $\mathbb{R}$ form $\mathbb{R}$. This is the start of the Pontryagin duality of N8, for all locally compact abelian groups.
 
