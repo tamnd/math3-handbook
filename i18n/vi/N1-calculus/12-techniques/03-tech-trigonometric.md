@@ -47,7 +47,7 @@ Diện tích của một phần tư hình tròn bán kính 1 là $\int_0^1 \sqrt
 ::: example ex:tech-quarter-disk (Diện tích của một phần tư hình tròn)
 Áp dụng @thm:substitution với $g(\theta) = \sin \theta$ trên $[0, \pi/2]$ và $f(x) = \sqrt{1 - x^2}$ trên $[0, 1]$. Hàm $g$ có đạo hàm liên tục $\cos$, nó ánh xạ $[0, \pi/2]$ vào $[0, 1]$, và $g(0) = 0$, $g(\pi/2) = 1$. Trên $[0, \pi/2]$ côsin không âm (@prop:elem-periodic), nên $\sqrt{1 - \sin^2 \theta} = \cos \theta$. Do đó
 $$ \int_0^1 \sqrt{1 - x^2} \, dx = \int_0^{\pi/2} \sqrt{1 - \sin^2 \theta} \, \cos \theta \, d\theta = \int_0^{\pi/2} \cos^2 \theta \, d\theta = \Big[ \frac\theta2 + \frac{\sin 2\theta}{4} \Big]_0^{\pi/2} = \frac\pi4 . $$
-Với @cor:ftc-linear-substitution, hình tròn bán kính $r$ có diện tích $4 \int_0^r \sqrt{r^2 - x^2} \, dx = 4 r^2 \int_0^1 \sqrt{1 - u^2} \, du = \pi r^2$. Vậy số $\pi$ của Chương 16, được định nghĩa bằng chuỗi côsin, chính là số $\pi$ của hình học phổ thông.
+Với @cor:ftc-linear-substitution, hình tròn bán kính $r$ có diện tích $4 \int_0^r \sqrt{r^2 - x^2} \, dx = 4 r^2 \int_0^1 \sqrt{1 - u^2} \, du = \pi r^2$. Vậy số $\pi$ của Chương 16, được định nghĩa bằng chuỗi côsin, chính là con số quen thuộc của hình học phổ thông.
 :::
 
 Các căn bậc hai khác cần các phép đổi biến khác. Với $1 + x^2$, lấy $x = \tan \theta$, vì $1 + \tan^2 \theta = 1/\cos^2 \theta$ theo @eq:elem-tan-derivative. Với $x^2 - 1$, lấy $x = \cosh t$ với các hàm hyperbolic của Chương 16, vì $\cosh^2 t - 1 = \sinh^2 t$ (@prop:elem-hyperbolic).
