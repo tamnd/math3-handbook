@@ -1861,6 +1861,27 @@ N7 Chapter 6 (duals of $L^p$ spaces and reflexivity) chose these words. The regi
 | annihilator; quotient map; disjoint supports | linh hóa tử; ánh xạ thương; giá rời nhau |
 | algebraic dual; maximal independent subfamily | đối ngẫu đại số; họ con độc lập tối đại |
 
+N7 Chapter 7 (weak and weak-star topologies and the Banach-Alaoglu theorem) chose these words. The registry gives tôpô yếu của không gian định chuẩn (forms: tôpô yếu, mở yếu, đóng yếu), hội tụ yếu, tập compact yếu, bao lồi đóng, bổ đề Mazur, tôpô yếu-sao, tập cực, định lý Banach-Alaoglu, định lý Goldstine, định lý Eberlein-Šmulian, điểm cực biên của tập lồi and định lý Krein-Milman. This pull request changes the new registry words “tô pô yếu” and “tô pô yếu sao” to “tôpô yếu” and “tôpô yếu-sao”, the spelling of section 2 and N7 Chapters 1 to 6.
+
+| English | Vietnamese |
+|---|---|
+| coarser, strictly coarser | thô hơn, thô hơn thực sự |
+| weakly bounded; weak closure; tends weakly to | bị chặn yếu; bao đóng yếu; dần yếu tới |
+| basic set, basic neighbourhood | tập cơ sở, lân cận cơ sở |
+| initial topology; subbasis; subnet | tôpô đầu; tiền cơ sở; lưới con (registry) |
+| weak lower semicontinuity | tính nửa liên tục dưới yếu |
+| evaluations; pairing (map); pairings (numbers) | các phép lấy giá trị; phép ghép cặp; các giá trị ghép cặp |
+| empirical measures; invariant probability measure | các độ đo thực nghiệm; độ đo xác suất bất biến |
+| signed Radon measure; Radon probability measure; positive functional | độ đo Radon có dấu; độ đo xác suất Radon; phiếm hàm dương |
+| “$\mu$ lives on (lies on) a set” | $\mu$ tập trung trên một tập |
+| minimal face; chain (Zorn); order by inclusion | mặt tối tiểu; xích; sắp thứ tự theo quan hệ bao hàm |
+| convex polygon; closed disc; half disc; half-space | đa giác lồi; hình tròn đóng; nửa hình tròn; nửa không gian |
+| direct method of the calculus of variations; growth condition | phương pháp trực tiếp của phép tính biến phân; điều kiện tăng trưởng |
+| grows at infinity; has a minimum | tăng ra vô cùng; có giá trị nhỏ nhất |
+| Schur's theorem; Milman's converse; Banach and Saks theorem | định lý Schur; chiều đảo của Milman; định lý Banach và Saks |
+| the sum telescopes; diagonal sequence | tổng thu gọn lại; dãy đường chéo |
+| characters of a commutative Banach algebra; locally convex spaces | các đặc trưng của một đại số Banach giao hoán; các không gian lồi địa phương |
+
 ### 5.10 Probabilistic method (D4)
 
 The vi text of the D4 front and back matter chose these words, with the P1, P3, D3 and F2 words where they exist. The D4 chapters will make many of these words concepts, and then the registry term rules.
