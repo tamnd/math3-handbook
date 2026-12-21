@@ -28,16 +28,23 @@ def cells(t1):
 assert len(cells(40)) == 100 and len(cells(3)) < 100
 
 
-def pieces(t1):
-    out, run, prev = [], [], None
-    for p in samples(t1):
-        if prev is not None and np.linalg.norm(p - prev) > 0.5:
-            out.append(run)
-            run = []
-        run.append(p)
-        prev = p
-    out.append(run)
-    return [r for r in out if len(r) > 1]
+def segments(t1):
+    """The exact pieces of the line for t in [0, t1]: one segment between two times where t or R2 t is an
+    integer."""
+    ts = sorted({0.0, float(t1)} | {float(k) for k in range(1, t1)}
+                | {k / R2 for k in range(1, int(R2 * t1) + 1) if k / R2 < t1})
+    out = []
+    for s0, s1 in zip(ts[:-1], ts[1:]):
+        m = (s0 + s1) / 2
+        x0, y0 = math.floor(m), math.floor(R2 * m)
+        out.append([(s0 - x0, R2 * s0 - y0), (s1 - x0, R2 * s1 - y0)])
+    return out
+
+
+for t1 in (3, 10, 40):
+    for (x0, y0), (x1, y1) in segments(t1):
+        assert all(-1e-9 <= c <= 1 + 1e-9 for c in (x0, y0, x1, y1))
+        assert abs((y1 - y0) - R2 * (x1 - x0)) < 1e-9
 
 
 ALT = ("Three unit squares in a row. Each contains parallel segments of one slope, the pieces of one line wound "
@@ -50,6 +57,6 @@ def dense_line(a, b, c):
     for p, t1, w in ((a, 3, 0.8), (b, 10, 0.6), (c, 40, 0.35)):
         p.view(-0.05, 1.05, -0.05, 1.05)
         p.path([(0, 0), (1, 0), (1, 1), (0, 1)], color="muted", width=0.5, closed=True)
-        for r in pieces(t1):
+        for r in segments(t1):
             p.path(r, color="series1", width=w)
         p.point((0, 0))

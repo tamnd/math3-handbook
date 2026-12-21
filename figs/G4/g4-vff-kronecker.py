@@ -36,12 +36,20 @@ ALT = ("Two doughnuts. On the left, one closed curve winds three times around th
        "surface.")
 
 
+
+def back(ax, i, j):
+    """True for the face (i, j) of T whose outer normal points well away from the eye: it is hidden."""
+    u, v = (i + 0.5) * 2 * math.pi / 48, (j + 0.5) * 2 * math.pi / 24
+    n = np.array([math.cos(v) * math.cos(u), math.cos(v) * math.sin(u), math.sin(v)])
+    return float(n @ ax.camera.eye) < -0.2
+
+
 @figure("g4-vff-kronecker", size=(FULL, 2.0), panels=2, view=(-60, 35), share=True, alt=ALT)
 def kronecker(a, b):
     for ax, c, lab in ((a, C1, r"\alpha = 2/3"), (b, C2, r"\alpha = \sqrt{2}")):
         s = Scene(ax)
-        s.surface(T, color="muted", edge="muted", width=0.04, k=(0.7, 0.92))
-        s.curve(np.array(c) * 1.0, color="series1", width=0.8, bias=0.06)
+        s.surface(T, color="muted", edge="muted", width=0.04, k=(0.7, 0.92), skip=lambda i, j: back(ax, i, j))
+        s.curve(np.array(c[::3] if c is C1 else c[::6]) * 1.0, color="series1", width=0.8, bias=0.3)
         s.dot(torus(0, 0), r=0.06)
         s.draw()
         ax.label((0, -2.75, -0.8), lab, pos="below")

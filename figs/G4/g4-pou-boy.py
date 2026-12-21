@@ -38,7 +38,7 @@ def X(w):
     return np.array([g1, g2, g3]) / g
 
 
-NR, NP = 28, 144
+NR, NP = 16, 84
 RHO = np.linspace(0, 1, NR + 1)
 PHI = np.linspace(0, 2 * math.pi, NP + 1)
 GRID_W = np.array([[r * cmath.exp(1j * p) for p in PHI] for r in RHO])

@@ -53,13 +53,21 @@ def near(t, a, w):
     return min(abs(t - a), 2 * math.pi - abs(t - a)) < w
 
 
+
+def back(ax, u, v):
+    """True for a face of the torus whose outer normal at (u, v) points well away from the eye: it is hidden."""
+    n = np.array([math.cos(v) * math.cos(u), math.cos(v) * math.sin(u), math.sin(v)])
+    return float(n @ ax.camera.eye) < -0.2
+
+
 @figure("g4-smf-torus-charts", size=(FULL, 1.25), panels=4, view=(-60, 35), alt=ALT)
 def charts(*axs):
     for ax, (a, b) in zip(axs, CHARTS):
         s = Scene(ax)
         s.surface(P, color="accent", edge="accent", width=0.04, k=(0.3, 0.85),
+                  skip=lambda i, j: back(ax, UC[i], VC[j]),
                   colors=lambda i, j: "muted" if near(UC[i], a, 0.14) or near(VC[j], b, 0.33) else "accent")
-        ts = np.linspace(0, 2 * math.pi, 97)
+        ts = np.linspace(0, 2 * math.pi, 65)
         s.curve([torus(a, t) for t in ts], color="ink", width=0.8, bias=0.15)
         s.curve([torus(t, b) for t in ts], color="ink", width=0.8, bias=0.15)
         s.draw()

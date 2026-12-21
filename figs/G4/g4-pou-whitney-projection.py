@@ -95,8 +95,8 @@ ALT = ("Three panels. On the left, a trefoil knot in space, a closed curve that 
 def whitney_projection(a, b, c):
     a.camera = Camera(-60, 58)
     s = Scene(a)
-    for k in range(M):
-        p, q = G[k], G[(k + 1) % M]
+    for k in range(0, M, 3):
+        p, q = G[k], G[(k + 3) % M]
         d = s.depth((p + q) / 2)
         s.items.append((d - 0.15, "path", ([p, q], {"color": "white", "width": 3.2})))
         s.items.append((d, "path", ([p, q], {"color": "series1", "width": 1.2})))
@@ -105,8 +105,8 @@ def whitney_projection(a, b, c):
     b.camera = Camera(-60, 25)
     s = Scene(b)
     s.surface(SPH, color="muted", edge="muted", width=0.05, k=(0.6, 0.92), opacity=0.35)
-    s.curve(list(TAN) + [TAN[0]], bias=0.02, color="series1", width=0.9)
-    s.curve(list(-TAN) + [-TAN[0]], bias=0.02, color="series2", width=0.9)
+    s.curve(list(TAN[::3]) + [TAN[0]], bias=0.02, color="series1", width=0.9)
+    s.curve(list(-TAN[::3]) + [-TAN[0]], bias=0.02, color="series2", width=0.9)
     s.dot(A, r=0.05, bias=0.2)
     s.draw()
     b.label(A, r"\mathbf{a}", pos="above", gap=7)

@@ -40,7 +40,7 @@ assert all(abs(psi_s(z) + psi_n(z) - 1) < 1e-15 for z in ZS)
 assert all(psi_s(z) == 0 for z in ZS if z <= -0.5) and all(psi_n(z) == 0 for z in ZS if z >= 0)
 assert psi_s(-1) == 0 and psi_n(1) == 0
 
-S = grid(sphere, 0, 2 * math.pi, -math.pi / 2, math.pi / 2, 60, 72)
+S = grid(sphere, 0, 2 * math.pi, -math.pi / 2, math.pi / 2, 48, 36)
 
 
 def mix(name, v, shade):
@@ -57,6 +57,8 @@ def faces(scene, f, name):
     for i in range(S.shape[0] - 1):
         for j in range(S.shape[1] - 1):
             q = np.array([S[i, j], S[i + 1, j], S[i + 1, j + 1], S[i, j + 1]])
+            if scene.depth(q.mean(axis=0)) < scene.depth(np.zeros(3)) - 0.1:
+                continue  # a face on the far side of the sphere is hidden
             n = np.cross(q[2] - q[0], q[3] - q[1])
             shade = abs(float(n @ scene.light)) / max(float(np.linalg.norm(n)), 1e-12)
             col = mix(name, f(float(q[:, 2].mean())), shade)
@@ -65,7 +67,7 @@ def faces(scene, f, name):
 
 def circle(z):
     r = math.sqrt(1 - z * z)
-    return [(r * math.cos(t), r * math.sin(t), z) for t in np.linspace(0, 2 * math.pi, 145)]
+    return [(r * math.cos(t), r * math.sin(t), z) for t in np.linspace(0, 2 * math.pi, 73)]
 
 
 N, SP = np.array([0, 0, 1.0]), np.array([0, 0, -1.0])
@@ -75,13 +77,24 @@ ALT = ("Two spheres. On the left the sphere is white on a cap about the south po
        "upper hemisphere. The poles N and S are marked on both.")
 
 
+
+def front(scene, pts):
+    """The arc of the closed curve pts (last point = first) on the near side of the sphere, the part the eye
+    sees."""
+    d0 = scene.depth(np.zeros(3))
+    ring = list(pts[:-1])
+    k = int(np.argmin([scene.depth(p) for p in ring]))
+    ring = ring[k:] + ring[:k]
+    return [p for p in ring if scene.depth(p) > d0]
+
+
 @figure("g4-pou-sphere-partition", size=(FULL, 2.5), panels=2, view=(-60, 18), alt=ALT)
 def sphere_partition(a, b):
     for ax, f, name, lab in ((a, psi_s, "series1", r"\psi_S"), (b, psi_n, "series2", r"\psi_N")):
         s = Scene(ax)
         faces(s, f, name)
         for z in (-0.5, 0.0):
-            s.curve(circle(z * 1.004), color="ink", width=0.5)
+            s.curve(front(s, circle(z * 1.004)), color="ink", width=0.5, bias=0.2)
         s.dot(N * 1.01, r=0.035)
         s.draw()
         ax.label(N, "N", pos="above")
