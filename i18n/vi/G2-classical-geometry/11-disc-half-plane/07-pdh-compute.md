@@ -1,7 +1,7 @@
 ---
 title: Vẽ hình bằng máy tính
 source: content/G2-classical-geometry/11-disc-half-plane/07-pdh-compute.md
-source_hash: "c3587d61"
+source_hash: "5ae69a35"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ func (g GCircle) Value(z complex128) float64 {
 }
 ```
 
-Hàm Value cho vế trái $A|z|^2 + \overline{B} z + B \overline{z} + C$, mà các phép kiểm thử dùng để kiểm tra một điểm có nằm trên một đường tròn hay không. Chúng cũng kiểm tra rằng mỗi phép nghịch đảo là một phép đối hợp và nó giữ cố định mỗi đường tròn trực giao với đường tròn của nó (@thm:pdh-orthogonal-fixed).
+Các phép kiểm thử dùng hàm Value để kiểm tra một điểm có nằm trên một đường tròn hay không. Chúng cũng kiểm tra rằng mỗi phép nghịch đảo là một phép đối hợp và nó giữ cố định mỗi đường tròn trực giao với đường tròn của nó (@thm:pdh-orthogonal-fixed).
 
 ## Đường thẳng qua hai điểm
 
@@ -137,7 +137,7 @@ func seen(tiles []Tile, c complex128) bool {
 }
 ```
 
-Với $\{7, 3\}$ chương trình tìm được $1$, $8$, $29$, $85$, $232$ và $617$ viên lát ứng với các độ sâu $0$ đến $5$. Các lớp có $7$, $21$, $56$, $147$ và $385$ viên lát, tức là $7$ lần các số Fibonacci $1$, $3$, $8$, $21$, $55$. Mỗi lớp gấp khoảng $2.6$ lần lớp trước nó, và đó là sự tăng theo hàm mũ của @prop:pdh-circumference nhìn thấy trong các viên lát. Phép kiểm thử kiểm tra các số đếm này, và kiểm tra rằng mọi cạnh của mọi viên lát có cùng độ dài hyperbolic. Việc kiểm tra một viên lát lặp lại so sánh mỗi tâm mới với mọi viên lát, nên chi phí tăng như bình phương số viên lát; với vài nghìn viên lát việc này vẫn nhanh.
+Với $\{7, 3\}$ chương trình tìm được $1$, $8$, $29$, $85$, $232$ và $617$ viên lát ứng với các độ sâu $0$ đến $5$. Các lớp có $7$, $21$, $56$, $147$ và $385$ viên lát, tức là $7$ lần các số Fibonacci $1$, $3$, $8$, $21$, $55$. Mỗi lớp gấp khoảng $2.6$ lần lớp trước nó, và đó là sự tăng theo hàm mũ của @prop:pdh-circumference nhìn thấy trong các viên lát. Phép kiểm thử kiểm tra các số đếm này, và kiểm tra rằng mọi cạnh của mọi viên lát có cùng độ dài hyperbolic.
 
 Các tâm gần đường tròn đơn vị cần được xử lý cẩn thận. Với hai điểm có $|z| = 1 - \varepsilon$, công thức của @prop:pdh-distance-disc tính khoảng cách hyperbolic từ $1 - |z|^2 \approx 2\varepsilon$, và một sai số làm tròn $10^{-16}$ trong $|z|^2$ là một sai số tương đối $10^{-16}/\varepsilon$ ở đó. Ở độ sâu $5$ các tâm có $\varepsilon$ lớn hơn $10^{-3}$, nên phép thử tìm viên lát lặp lại là an toàn. Với các phép lát đến độ sâu lớn, một chương trình nên lưu các viên lát dưới dạng các ma trận của $\mathrm{O}^+(2,1)$, như trong Chương 10, và chỉ chiếu khi vẽ.
 

@@ -66,7 +66,7 @@ $$0 = -\cos \frac{\pi}{p} \cos \theta + \sin \frac{\pi}{p} \sin \theta \cosh R,$
 so $\cot \theta = \tan(\pi/p) \cosh R = \cot(\pi/q)$, and $\theta = \pi/q$. So the polygon has the angles $2\pi/q$. The rotations about $0$ by $2\pi/p$ and the reflections in its sides generate a group of isometries. Poincaré's polygon theorem [@poincare1882; @ratcliffe2019] shows that the images of the polygon under this group cover $\mathbb{D}$ and meet only in sides and vertices. We do not prove that theorem here. @fig:pdh-opening shows the case $\{7, 3\}$.
 :::
 
-For $\{7, 3\}$ the formula gives $\cosh R = \cot(\pi/7) \cot(\pi/3) \approx 1.199$, so $R \approx 0.621$ and the vertices lie on $|z| = \tanh(R/2) \approx 0.301$. Each tile has the area $5\pi - 14\pi/3 = \pi/3$. The same angle count on the sphere gives $1/p + 1/q > 1/2$ and the five Platonic solids, and in the plane $1/p + 1/q = 1/2$ gives the three tilings $\{3, 6\}$, $\{4, 4\}$ and $\{6, 3\}$. In the hyperbolic plane there are infinitely many, one for each pair with $1/p + 1/q < 1/2$.
+For $\{7, 3\}$ the formula gives $\cosh R = \cot(\pi/7) \cot(\pi/3) \approx 1.199$, so $R \approx 0.621$ and the vertices lie on $|z| = \tanh(R/2) \approx 0.301$. Each tile has the area $5\pi - 14\pi/3 = \pi/3$. In the plane the same angle count gives $1/p + 1/q = 1/2$ and the three tilings $\{3, 6\}$, $\{4, 4\}$ and $\{6, 3\}$.
 
 ## The modular tiling {#sec:pdh-complex link=N5}
 
@@ -78,7 +78,7 @@ The products $s_2 s_1(z) = z + 1$ and $s_3 s_1(z) = -1/z$ have integer matrices 
 The tiling of $\mathbb{U}$ by the triangle $\Delta$ with the angles $\pi/2$, $\pi/3$ and $0$ (accent) and its images under reflections in the sides. Each tile has the area $\pi/6$.
 :::
 
-Complex analysis meets the disc model from another side. The holomorphic bijections of $\mathbb{D}$ are the maps of @thm:conf-disc-automorphisms, which are the isometries of @thm:pdh-disc-isometries that keep the orientation. The distance of @def:conf-hyperbolic-distance is our distance, since $d(z, w) = d(0, \varphi_w(z)) = 2 \operatorname{artanh} |\varphi_w(z)|$. The Schwarz-Pick lemma (@thm:conf-schwarz-pick) then says that a holomorphic map of $\mathbb{D}$ into itself does not increase the hyperbolic distance.
+The holomorphic bijections of $\mathbb{D}$ are the maps of @thm:conf-disc-automorphisms, which are the isometries of @thm:pdh-disc-isometries that keep the orientation. The distance of @def:conf-hyperbolic-distance is our distance, since $d(z, w) = d(0, \varphi_w(z)) = 2 \operatorname{artanh} |\varphi_w(z)|$. The Schwarz-Pick lemma (@thm:conf-schwarz-pick) then says that a holomorphic map of $\mathbb{D}$ into itself does not increase the hyperbolic distance.
 
 ::: check chk:pdh-tilings
 1. Find the horocycle of $\mathbb{U}$ with the centre $0$ that passes through $i$.

@@ -1,7 +1,7 @@
 ---
 title: Nhóm nghịch đảo
 source: content/G2-classical-geometry/11-disc-half-plane/02-pdh-inversive-group.md
-source_hash: "8e45c58f"
+source_hash: "0fc83d38"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hai phép phản xạ qua hai đường thẳng cho một phép quay hoặc mộ
 
 Nhóm này chứa mọi phép đẳng cự của mặt phẳng, vì mỗi phép đẳng cự là một tích của các phép phản xạ (@thm:ipl-three-reflections). Nó cũng chứa mọi phép vị tự $z \mapsto k z$ với $k > 0$, vì
 $$\iota_{0,\sqrt{k}}(\iota_{0,1}(z)) = \frac{k}{\overline{1 / \overline{z}}} = k z.$$
-Vậy nó chứa mọi phép đồng dạng, và nhiều ánh xạ không phải là phép đồng dạng.
+Vậy nó chứa mọi phép đồng dạng.
 
 ## Hai phép nghịch đảo
 
@@ -36,7 +36,7 @@ $$\frac{a z + b}{c z + d} = \frac{a}{c} - \frac{ad - bc}{c} \cdot \frac{1}{cz + 
 tức là một phép đồng dạng, rồi $w \mapsto 1/w$, rồi một phép đồng dạng. Một ánh xạ phản Möbius là một ánh xạ Möbius sau phép phản xạ $z \mapsto \overline{z}$. Theo @thm:pdh-inversion-angles, mỗi phép nghịch đảo đảo ngược hướng, nên một tích của một số chẵn phép nghịch đảo giữ hướng.
 :::
 
-Vậy nhóm nghịch đảo có hai lớp kề của nhóm con các ánh xạ Möbius, giống như các phép đẳng cự của mặt phẳng có các phép thuận và các phép nghịch. Mỗi ánh xạ của nhóm biến đường tròn suy rộng thành đường tròn suy rộng (@thm:pdh-inversion-circles) và giữ các góc (@thm:pdh-inversion-angles).
+Mỗi ánh xạ của nhóm biến đường tròn suy rộng thành đường tròn suy rộng (@thm:pdh-inversion-circles) và giữ các góc (@thm:pdh-inversion-angles).
 
 ::: example ex:pdh-two-inversions (Hai phép nghịch đảo đồng tâm)
 Phép nghịch đảo qua $|z| = 1$ rồi qua $|z| = 2$ cho $z \mapsto 4 z$. Phép nghịch đảo qua $|z| = 1$ rồi qua đường thẳng $\operatorname{Re} z = 1/2$, có phép phản xạ là $z \mapsto 1 - \overline{z}$, cho $z \mapsto 1 - 1/z = (z - 1)/z$. Ánh xạ này có ma trận với các hàng $(1, -1)$ và $(1, 0)$, và vết $1$. Lập phương của ma trận là $-I$, nên ánh xạ có cấp $3$, và nó hoán vị vòng quanh $0$, $\infty$ và $1$.
