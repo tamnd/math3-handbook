@@ -19,11 +19,11 @@ Let $u$ generate $H^2(S^2)$, and let $x = u \times 1$ and $y = 1 \times u$ in $H
 :::
 
 ::: exercise exr:cup-odd-square {level=1}
-Let $a \in H^p(X)$ with $p$ odd.
+Let $p$ and $q$ be odd, and let $a \in H^p(X)$ and $b \in H^q(X)$.
 
-1. Show that $2 (a \smile a) = 0$.
-2. Deduce that $a \smile a = 0$ when $H^{2p}(X)$ has no element of order $2$.
-3. Show that $\alpha \smile \alpha = 0$ for each $\alpha \in H^1(T^n)$, using part 2 or @prop:cup-tn.
+1. Show that $(a + b)^2 = a^2 + b^2$ and $(a b)^2 = - a^2 b^2$.
+2. Show that $2 a^k = 0$ for each $k \ge 2$, using $2 a^2 = 0$ from Section 10.2.
+3. Show that $\alpha \smile \alpha = 0$ for each $\alpha \in H^1(T^n)$, using that $H^2(T^n)$ is free or using @prop:cup-tn.
 :::
 
 ::: exercise exr:cup-h0 {level=1}
@@ -50,10 +50,10 @@ Use @prop:cup-surfaces.
 3. Find the rank of $x \mapsto (y \mapsto x \smile y)$ from $H^1(M_g)$ to $\operatorname{Hom}(H^1(M_g), H^2(M_g))$.
 :::
 
-::: exercise exr:cup-cp2-wedge {level=2}
-1. Show that $\mathbb{C}P^2$ and $S^2 \vee S^4$ have different rings, with coefficients in any ring $R \ne 0$.
-2. Show that $\mathbb{C}P^3$ and $S^2 \times S^4$ have the same groups but different rings.
-3. Show that each map $S^4 \to \mathbb{C}P^2$ induces $0$ on $H^4$.
+::: exercise exr:cup-cpn-maps {level=2}
+1. Show that $\mathbb{C}P^3$ and $S^2 \times S^4$ have the same groups but different rings.
+2. Show that each map $S^4 \to \mathbb{C}P^2$ induces $0$ on $H^4$.
+3. Let $q \colon \mathbb{C}P^2 \to \mathbb{C}P^2 / \mathbb{C}P^1 \cong S^4$ be the quotient map. Show that there is no map $s \colon S^4 \to \mathbb{C}P^2$ with $q s \simeq 1$.
 :::
 
 ::: exercise exr:cup-s1xs2 {level=2}
@@ -63,9 +63,9 @@ Use @prop:cup-surfaces.
 :::
 
 ::: exercise exr:cup-torus-degree {level=2}
-Let $f \colon T^2 \to T^2$ be a map, and let $f^* \alpha = p \alpha + q \beta$ and $f^* \beta = r \alpha + s \beta$ in the basis of @prop:cup-torus.
+Let $f \colon T^2 \to T^2$ be a map, and let $f^* \alpha = k \alpha + l \beta$ and $f^* \beta = m \alpha + n \beta$ in the basis of @prop:cup-torus.
 
-1. Show that $f^* \gamma = (p s - q r) \gamma$.
+1. Show that $f^* \gamma = (k n - l m) \gamma$.
 2. Deduce that a map of the torus that is the identity on $H^1$ is the identity on $H^2$.
 3. Find a map with $f^* \gamma = 5 \gamma$.
 :::
@@ -74,7 +74,7 @@ Let $f \colon T^2 \to T^2$ be a map, and let $f^* \alpha = p \alpha + q \beta$ a
 Use the functions `FromFacets`, `Cup`, `Coboundary` and `Table` of `examples/G5/cup/cup.go`.
 
 1. Check @eq:cup-leibniz and associativity on random cochains of the torus with $7$ vertices.
-2. Compute the matrix of @alg:cup-table for the torus, $\mathbb{R}P^2$ with $6$ vertices, the Klein bottle and $M_2$, modulo $2$ and $3$, and compare with Section 10.3.
+2. Compute the matrix of @alg:cup-table for the torus and $M_2$ modulo $2$ and $3$, and for $\mathbb{R}P^2$ with $6$ vertices and the Klein bottle modulo $2$. Compare with Section 10.3, and explain why `Table` fails for the last two modulo $3$.
 3. Use `Polygon` to compute the matrix modulo $2$ for the surface $N_3$ of the word $a a b b c c$. Explain the result with a quotient map $N_3 \to \mathbb{R}P^2 \vee \mathbb{R}P^2 \vee \mathbb{R}P^2$, as in the proof of @prop:cup-surfaces.
 :::
 
@@ -100,7 +100,7 @@ This exercise completes @thm:cup-commutative.
 
 1. Check that $\varepsilon_n = (-1)^n \varepsilon_{n-1}$, and finish Step 1 of the proof.
 2. Check $(p+q)(p+q+1)/2 = p(p+1)/2 + q(q+1)/2 + p q$, and the faces of the reversed simplex used in Step 3.
-3. Show that the maps $P$ of Step 2 send $C_\bullet(A)$ into $C_\bullet(A)$, and deduce the theorem for $H^*(X, A; R)$.
+3. Show that the maps $D$ of Step 2 send $C_\bullet(A)$ into $C_\bullet(A)$, and deduce the theorem for $H^*(X, A; R)$.
 :::
 
 ::: exercise exr:cup-rpn-proof {level=3}
@@ -122,9 +122,17 @@ This exercise completes @thm:cup-borsuk-ulam with its other forms.
 ::: exercise exr:cup-ham-sandwich {level=3}
 This exercise completes @cor:cup-ham-sandwich.
 
-1. Show that $|f_i(u) - f_i(v)| \le \operatorname{vol}(A_i \cap (H_u \triangle H_v))$, where $\triangle$ is the symmetric difference.
-2. Let $A_i$ lie in the ball of radius $\rho$. Show that $\operatorname{vol}(A_i \cap (H_u \triangle H_v)) \to 0$ as $v \to u$, both for $u' \ne 0$ and for $u = (\pm 1, 0)$, and deduce that $f$ is continuous.
+1. Show that $|f_i(u) - f_i(v)| \le \operatorname{vol}(A_i \cap (S_u \triangle S_v))$, where $\triangle$ is the symmetric difference.
+2. Let $A_i$ lie in the ball of radius $r$. Show that $\operatorname{vol}(A_i \cap (S_u \triangle S_v)) \to 0$ as $v \to u$, both for $u' \ne 0$ and for $u = (\pm 1, 0)$, and deduce that $f$ is continuous.
 3. Two finite sets of points in the plane are given. Show that one line splits each set into two halves, where the points on the line may be counted on either side.
+:::
+
+::: exercise exr:cup-tn-cover {level=3}
+An open set $U \subseteq X$ is contractible in $X$ if the inclusion $U \to X$ is homotopic to a constant map.
+
+1. Show that $\alpha_1 \alpha_2 \cdots \alpha_n \ne 0$ in $H^n(T^n)$, and that each product of $n + 1$ classes of positive degree in $H^*(T^n)$ is $0$.
+2. Let $U \subseteq X$ be open and contractible in $X$, and let $a \in H^k(X; R)$ with $k \ge 1$. Show that $a$ is the image of a class of $H^k(X, U; R)$.
+3. Let $X = U_1 \cup \cdots \cup U_m$ with each $U_i$ open and contractible in $X$. Show that each product of $m$ classes of positive degree is $0$. Deduce that $T^n$ is not a union of $n$ such sets.
 :::
 
 ::: exercise exr:cup-whitney1938b {level=4 source=whitney1938b}

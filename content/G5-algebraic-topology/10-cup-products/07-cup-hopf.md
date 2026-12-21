@@ -2,7 +2,7 @@
 title: The Hopf invariant
 ---
 
-The homology of $S^3$ and $S^2$ lives in different degrees, so it cannot tell whether a map $S^3 \to S^2$ is nullhomotopic. Hopf found such a map that is not, and an integer that detects it. This section defines the integer by a cup square and computes it for the map of Hopf.
+The homology of $S^3$ and $S^2$ lives in different degrees, so it cannot tell whether a map $S^3 \to S^2$ is nullhomotopic. Hopf found such a map that is not, and an integer that detects it. This section defines the integer by a cup square and computes it for the map $h$ of Hopf.
 
 ## The definition
 
@@ -36,7 +36,7 @@ $$ h \colon S^3 \to \mathbb{C}P^1 , \qquad h(z_1, z_2) = [z_1 : z_2] . $$ {#eq:c
 The fibre of $h$ over a point is the circle $\{ (\lambda z_1, \lambda z_2) : |\lambda| = 1 \}$. Any two fibres are linked circles in $S^3$, as @fig:cup-hopf-linking shows after a stereographic projection to $\mathbb{R}^3$.
 
 ::: figure fig:cup-hopf-linking {fig=g5-cup-hopf-linking width=0.85}
-Fibres of the map of Hopf $S^3 \to S^2$, drawn in $\mathbb{R}^3$ by the stereographic projection from a point of $S^3$. Each fibre is a circle, one of them through the point at infinity is the vertical axis, and any two fibres are linked once.
+Fibres of $h \colon S^3 \to S^2$, drawn in $\mathbb{R}^3$ by the stereographic projection from a point of $S^3$. Each fibre is a circle, one of them through the point at infinity is the vertical axis, and any two fibres are linked once.
 :::
 
 ::: theorem thm:cup-hopf-map (The map of Hopf)
@@ -51,13 +51,7 @@ Each map $S^3 \to S^2$ induces $0$ on all groups $\tilde{H}_k$, so homology cann
 
 ## Adams's theorem
 
-The same construction with the quaternions gives a map $S^7 \to S^4$ whose space $C_f$ is the quaternionic projective plane, and the octonions give a map $S^{15} \to S^8$. Both have the Hopf invariant $\pm 1$. For each even $n$ there is a map with the Hopf invariant $2$ [@hatcher2002, Section 4.B]. The invariant $1$ is rare.
-
-::: theorem thm:cup-adams (Adams's theorem)
-If $f \colon S^{2n-1} \to S^n$ has $H(f) = \pm 1$, then $n = 2$, $4$ or $8$ [@adams1960].
-:::
-
-The proof uses operations on cohomology finer than the cup product, and it is not given in this volume. A product $\mathbb{R}^m \times \mathbb{R}^m \to \mathbb{R}^m$ that is bilinear and has no zero divisors gives, for $m \ge 2$, a map $S^{2m-1} \to S^m$ of Hopf invariant $\pm 1$, by a construction of Hopf. So Adams's theorem implies that such products exist only for $m = 1, 2, 4, 8$, the real numbers, the complex numbers, the quaternions and the octonions.
+The same construction with the quaternions gives a map $S^7 \to S^4$ whose space $C_f$ is the quaternionic projective plane, and the octonions give a map $S^{15} \to S^8$. Both have the Hopf invariant $\pm 1$. For each even $n$ there is a map with the Hopf invariant $2$ [@hatcher2002, Section 4.B]. The invariant $1$ is rare: Adams proved that if $f \colon S^{2n-1} \to S^n$ has $H(f) = \pm 1$, then $n = 2$, $4$ or $8$ [@adams1960]. Its proof uses operations on cohomology finer than the cup product. A product $\mathbb{R}^m \times \mathbb{R}^m \to \mathbb{R}^m$ that is bilinear and has no zero divisors gives, for $m \ge 2$, a map $S^{2m-1} \to S^m$ of Hopf invariant $\pm 1$, by a construction of Hopf. So Adams's theorem implies that such products exist only for $m = 1, 2, 4, 8$, as for $\mathbb{R}$, $\mathbb{C}$, $\mathbb{H}$ and $\mathbb{O}$.
 
 ::: check chk:cup-hopf
 1. Why does @def:cup-hopf-invariant need $n \ge 2$? Describe $C_f$ for a map $f \colon S^1 \to S^1$ of degree $d$.

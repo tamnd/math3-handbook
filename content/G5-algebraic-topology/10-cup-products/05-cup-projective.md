@@ -13,7 +13,7 @@ Let $n \ge 1$.
 In both cases the inclusion of $\mathbb{R}P^{n-1}$ or $\mathbb{C}P^{n-1}$ sends $\alpha$ to $\alpha$.
 :::
 
-The groups are known: $H^k(\mathbb{C}P^n) \cong \mathbb{Z}$ for even $k$ from $0$ to $2 n$ and $0$ otherwise, and $H^k(\mathbb{R}P^n; \mathbb{Z}/2) \cong \mathbb{Z}/2$ for $0 \le k \le n$ (@prop:coh-rpn). The theorem says that $\alpha^k$ generates $H^{2k}(\mathbb{C}P^n)$ for $k \le n$, and the same for $\mathbb{R}P^n$ with degree $k$. We prove part 2. Part 1 has the same proof with real coordinates and $\mathbb{Z}/2$ coefficients, and it is @exr:cup-rpn-proof.
+The groups are known: $H^k(\mathbb{C}P^n) \cong \mathbb{Z}$ for even $k$ from $0$ to $2 n$ and $0$ otherwise (@prop:cell-cpn, @prop:coh-free-case), and $H^k(\mathbb{R}P^n; \mathbb{Z}/2) \cong \mathbb{Z}/2$ for $0 \le k \le n$ (@prop:coh-rpn). The theorem says that $\alpha^k$ generates $H^{2k}(\mathbb{C}P^n)$ for $k \le n$, and the same for $\mathbb{R}P^n$ with degree $k$. We prove part 2. Part 1 has the same proof with real coordinates and $\mathbb{Z}/2$ coefficients, and it is @exr:cup-rpn-proof.
 
 ## Restriction to a smaller projective space
 
@@ -45,30 +45,30 @@ They meet in the one point $x = [e_i]$, where only $z_i$ is not $0$. Let $A = X 
 
 1. $A$ onto $\{ z_i = \cdots = z_n = 0 \} \cong \mathbb{C}P^{i-1}$, scaling $z_i, \ldots, z_n$;
 2. $B$ onto $\{ z_0 = \cdots = z_i = 0 \} \cong \mathbb{C}P^{n-i-1}$, scaling $z_0, \ldots, z_i$;
-3. $X \setminus x$ onto $H = \{ z_i = 0 \} \cong \mathbb{C}P^{n-1}$, scaling $z_i$.
+3. $X \setminus x$ onto $\Pi = \{ z_i = 0 \} \cong \mathbb{C}P^{n-1}$, scaling $z_i$.
 
-Let $U = \{ z_i \ne 0 \} = X \setminus H$. Setting $z_i = 1$ identifies $U$ with $\mathbb{C}^n = V \times W$, where $V = \mathbb{C}^i$ has the coordinates $z_0, \ldots, z_{i-1}$ and $W = \mathbb{C}^{n-i}$ has the others. Then $U \cap A = (V \setminus 0) \times W$, $U \cap B = V \times (W \setminus 0)$ and $U \cap (A \cup B) = \mathbb{C}^n \setminus 0$. The relative cup products of @eq:cup-relative and their naturality give a commutative diagram
+Let $U = \{ z_i \ne 0 \} = X \setminus \Pi$. Setting $z_i = 1$ identifies $U$ with $\mathbb{C}^n = V \times W$, where $V = \mathbb{C}^i$ has the coordinates $z_0, \ldots, z_{i-1}$ and $W = \mathbb{C}^{n-i}$ has the others. Then $U \cap A = (V \setminus 0) \times W$, $U \cap B = V \times (W \setminus 0)$ and $U \cap (A \cup B) = \mathbb{C}^n \setminus 0$. The relative cup products of @eq:cup-relative and their naturality give a commutative diagram
 $$ \begin{array}{ccccc} H^{2i}(X) & \times & H^{2n-2i}(X) & \to & H^{2n}(X) \\ \uparrow & & \uparrow & & \uparrow \\ H^{2i}(X, A) & \times & H^{2n-2i}(X, B) & \to & H^{2n}(X, X \setminus x) \\ \downarrow & & \downarrow & & \downarrow \\ H^{2i}(U, U \cap A) & \times & H^{2n-2i}(U, U \cap B) & \to & H^{2n}(U, U \setminus x) \end{array} $$ {#eq:cup-projective-diagram}
 with the restrictions as vertical maps. We show that all six vertical maps are isomorphisms. Then a product of generators in the top row corresponds to a product of generators in the bottom row, which generates by @lem:cup-local, and the proof is complete.
 
 *Upward maps.* By the sequence of the pair $(X, A)$, the map $H^{2i}(X, A) \to H^{2i}(X)$ is an isomorphism if $H^{2i-1}(A) = H^{2i}(A) = 0$. This holds since $A$ has the homotopy type of $\mathbb{C}P^{i-1}$, of dimension $2 i - 2$. The same argument works for $B$ and for $X \setminus x$, by the retractions 2 and 3.
 
-*Downward map on the right.* The closed set $H$ lies in the open set $X \setminus x$, so excising $H$ gives an isomorphism.
+*Downward map on the right.* The closed set $\Pi$ lies in the open set $X \setminus x$, so excising $\Pi$ gives an isomorphism.
 
-*Downward maps on the left.* Here $H$ does not lie in $A$, so we compare through $P$. Restriction gives maps
+*Downward maps on the left.* Here $\Pi$ does not lie in $A$, so we compare through $P$. Restriction gives maps
 $$ H^{2i}(X, A) \to H^{2i}(U, U \cap A) \to H^{2i}(U \cap P, U \cap P \setminus x) , $$
-whose composite is also the composite $H^{2i}(X, A) \to H^{2i}(P, P \setminus x) \to H^{2i}(U \cap P, U \cap P \setminus x)$. In the second route the first map is an isomorphism. Indeed, $P \setminus x$ retracts onto a copy of $\mathbb{C}P^{i-1}$, so as for the upward maps both groups equal $H^{2i}(X)$ and $H^{2i}(P)$, and the restriction to $P = \mathbb{C}P^i$ is an isomorphism. The second map is an excision of $P \cap H$. In the first route the second map is the restriction from $(V \times W, (V \setminus 0) \times W)$ to $(V \times 0, (V \setminus 0) \times 0)$, a homotopy equivalence of pairs. So the first map of the first route is an isomorphism. The map for $B$ is the same with $Q$ in place of $P$.
+whose composite is also the composite $H^{2i}(X, A) \to H^{2i}(P, P \setminus x) \to H^{2i}(U \cap P, U \cap P \setminus x)$. In the second route the first map is an isomorphism. Indeed, $P \setminus x$ retracts onto a copy of $\mathbb{C}P^{i-1}$, so as for the upward maps both groups equal $H^{2i}(X)$ and $H^{2i}(P)$, and the restriction to $P = \mathbb{C}P^i$ is an isomorphism. The second map is an excision of $P \cap \Pi$. In the first route the second map is the restriction from $(V \times W, (V \setminus 0) \times W)$ to $(V \times 0, (V \setminus 0) \times 0)$, a homotopy equivalence of pairs. So the first map of the first route is an isomorphism. The map for $B$ is the same with $Q$ in place of $P$.
 
 The bottom row of @eq:cup-projective-diagram is the relative cross product of @lem:cup-local, with $p = 2 i$ and $q = 2 n - 2 i$, pulled back along the projections of $V \times W$. These projections are homotopy equivalences of pairs, so they send generators to generators.
 
 ## Consequences
 
-The ring is finer than the groups. The space $S^2 \vee S^4$ has the same groups as $\mathbb{C}P^2$, but by @prop:cup-wedge the square of each class of degree $2$ in it lies in the image of $H^4(S^2) = 0$. In $\mathbb{C}P^2$ the square $\alpha^2$ generates $H^4$, so the two spaces are not homotopy equivalent (@exr:cup-cp2-wedge).
+The ring is finer than the groups. The space $S^2 \vee S^4$ has the same groups as $\mathbb{C}P^2$, but by @prop:cup-wedge the square of each class of degree $2$ in it lies in the image of $H^4(S^2) = 0$. In $\mathbb{C}P^2$ the square $\alpha^2$ generates $H^4$, so the two spaces are not homotopy equivalent.
 
 Over $\mathbb{Z}/2$, $\alpha^k \ne 0$ for $k \le n$, so $\alpha^n$ is the generator of $H^n(\mathbb{R}P^n; \mathbb{Z}/2)$. This is the fact that Section 10.6 uses. A map $f \colon \mathbb{R}P^m \to \mathbb{R}P^n$ with $f^* \alpha = \alpha$ must have $m \le n$: otherwise $\alpha^{n+1} = 0$ in the ring of $\mathbb{R}P^n$, but $f^* \alpha^{n+1} = \alpha^{n+1} \ne 0$ in the ring of $\mathbb{R}P^m$.
 
 ::: check chk:cup-projective
 1. Use @thm:cup-projective to find all $k$ with $\alpha^k \ne 0$ in $H^*(\mathbb{R}P^5; \mathbb{Z}/2)$, and the integers $k$ with $H^k(\mathbb{C}P^3) \ne 0$.
-2. In the proof, for $n = 2$ and $i = 1$, name the subspaces $P$, $Q$ and $H$ and the point $x$.
+2. In the proof, for $n = 2$ and $i = 1$, name the subspaces $P$, $Q$ and $\Pi$ and the point $x$.
 3. Show that each map $\mathbb{C}P^2 \to \mathbb{C}P^2$ sends $\alpha$ to $d \alpha$ for some integer $d$, and $\alpha^2$ to $d^2 \alpha^2$.
 :::

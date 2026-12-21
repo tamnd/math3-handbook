@@ -5855,7 +5855,7 @@
     en: Borsuk-Ulam theorem
     vi: định lý Borsuk-Ulam
   home: G5/10-cup-products/06-cup-borsuk-ulam
-  prerequisites: [cohomology-ring, real-projective-space, antipodal-point]
+  prerequisites: [cohomology-ring, cw-complex]
 - id: hopf-invariant
   term:
     en: Hopf invariant

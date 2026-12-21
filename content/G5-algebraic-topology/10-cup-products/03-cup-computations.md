@@ -22,7 +22,7 @@ $$ \alpha \smile \alpha = \beta \smile \beta = 0 , \qquad \alpha \smile \beta = 
 ::: proof
 The cochain $a^* + c^*$ has the value $1 - 1 = 0$ on $a + b - c$, so it is a cocycle. It is $1$ on $a$ and $0$ on $b$, so it represents $\alpha$ by @prop:coh-free-case. In the same way $\beta = [b^* + c^*]$. By @eq:cup-cup, $(\varphi \smile \psi)(\sigma) = \varphi(a) \psi(b)$ and $(\varphi \smile \psi)(\tau) = \varphi(b) \psi(a)$. With $\varphi$, $\psi$ in $\{ a^* + c^*, b^* + c^* \}$ this gives
 $$ (a^* + c^*) \smile (b^* + c^*) = \sigma^* , \qquad (b^* + c^*) \smile (a^* + c^*) = \tau^* , $$
-and $0$ for the two squares. Since $\sigma^*(\sigma - \tau) = 1$, so $[\sigma^*] = \gamma$. Since $\delta c^* = - \sigma^* - \tau^*$, the class of $\tau^*$ is $- \gamma$.
+and $0$ for the two squares. Since $\sigma^*(\sigma - \tau) = 1$, $[\sigma^*] = \gamma$. Since $\delta c^* = - \sigma^* - \tau^*$, the class of $\tau^*$ is $- \gamma$.
 :::
 
 The value $(\alpha \smile \beta)[T] = 1$ has a picture. The curves $A'$ and $B'$ meet in one point, in the triangle $\sigma$, where $\alpha$ reads the front edge $a$ and $\beta$ reads the back edge $b$ (@fig:cup-intersection). Chapter 11 makes this precise: the cup product is dual to the intersection of curves.
@@ -70,7 +70,7 @@ The torus $T^2$ and $W = S^1 \vee S^1 \vee S^2$ have isomorphic cohomology group
 :::
 
 ::: proof
-By @prop:cup-wedge, applied twice, each class of degree $1$ on $W$ is $r_1^* x + r_2^* y$ with $x, y$ from the two circles. Products of classes from different summands are $0$, and $x \smile x' \in H^2(S^1; R) = 0$. So all products of degree $1$ classes on $W$ vanish. On the torus $\alpha \smile \beta = \gamma \ne 0$ by @eq:cup-torus, which holds over $R$ by part 4 of @thm:cup-properties. A homotopy equivalence $W \to T^2$ would induce an isomorphism of rings (@thm:cup-properties), and it would send $\alpha \smile \beta \ne 0$ to a product of two classes of degree $1$ on $W$, which is $0$.
+By @prop:cup-wedge, applied twice, each class of degree $1$ on $W$ is $r_1^* x + r_2^* y$ with $x, y$ from the two circles. Products of classes from different summands are $0$, and $x \smile x' \in H^2(S^1; R) = 0$. So all products of degree $1$ classes on $W$ vanish. On the torus $\alpha \smile \beta = \gamma$ by @eq:cup-torus, and by part 4 of @thm:cup-properties the same holds for the images of $\alpha$, $\beta$, $\gamma$ over $R$. Since $H_1(T^2)$ is free, @thm:coh-uct gives $H^2(T^2; R) \cong \operatorname{Hom}(H_2(T^2), R) \cong R$, and the image of $\gamma$ has the value $1$ on $[T]$, so it is not $0$. A homotopy equivalence $W \to T^2$ would induce an isomorphism of rings (@thm:cup-properties), and it would send $\alpha \smile \beta \ne 0$ to a product of two classes of degree $1$ on $W$, which is $0$.
 :::
 
 ## The surfaces of genus g
@@ -80,7 +80,7 @@ $$ q \colon M_g \to T_1 \vee \cdots \vee T_g $$
 that is the identity on the loops $a_i$ and $b_i$ (@fig:cup-genus-two).
 
 ::: figure fig:cup-genus-two {fig=g5-cup-genus-two width=0.95}
-The surface $M_2$ of genus $2$. (a) The octagon with the word $a_1 b_1 a_1^{-1} b_1^{-1} a_2 b_2 a_2^{-1} b_2^{-1}$ and the diagonal that cuts it into $P_1$ and $P_2$. (b) The curves $\alpha_1, \beta_1, \alpha_2, \beta_2$ on the surface. The curves $\alpha_i$ and $\beta_i$ meet in one point, and curves of different handles do not meet. So $\alpha_i \beta_i$ is the generator, and the other products of two different curves are $0$.
+The surface $M_2$ of genus $2$. (a) The octagon with the word $a_1 b_1 a_1^{-1} b_1^{-1} a_2 b_2 a_2^{-1} b_2^{-1}$ and the diagonal that cuts it into $P_1$ and $P_2$. (b) Curves on the surface that represent the classes $\alpha_1, \beta_1, \alpha_2, \beta_2$, as $A'$ and $B'$ represent $\alpha$ and $\beta$ in @fig:cup-torus-delta. The curves of $\alpha_i$ and $\beta_i$ meet in one point, and curves of different handles do not meet. So $\alpha_i \beta_i$ is the generator, and the other products of two different curves are $0$.
 :::
 
 ::: proposition prop:cup-surfaces (The ring of a surface)
@@ -102,22 +102,22 @@ A finite Delta complex is a list of simplices with their faces. In each dimensio
 ::: algorithm alg:cup-aw (Cup product of two cochains)
 1. input: a Delta complex, a $p$-cochain $\varphi$, a $q$-cochain $\psi$ and a modulus $m$, with $m = 0$ for $\mathbb{Z}$
 2. for each $(p + q)$-simplex $x$, find its front face $f = d_{p+1} \cdots d_{p+q} x$ by applying $d_{p+q}$ first, and its back face $b = d_0^{\, p} x$
-3. set $\chi(x) = \varphi(f) \, \psi(b)$, reduced modulo $m$
-4. return the $(p+q)$-cochain $\chi$
+3. set $\xi(x) = \varphi(f) \, \psi(b)$, reduced modulo $m$
+4. return the $(p+q)$-cochain $\xi$
 :::
 
 ::: algorithm alg:cup-table (The cup product matrix on the first cohomology)
-1. input: a Delta complex of dimension $2$ and a prime $p$
-2. compute the coboundary matrices $\delta_0$, $\delta_1$ modulo $p$, and a basis $\alpha_1, \ldots, \alpha_r$ of cocycles of degree $1$ that is independent modulo the image of $\delta_0$
+1. input: a Delta complex of dimension $2$ and a prime $\ell$
+2. compute the coboundary matrices $\delta_0$, $\delta_1$ modulo $\ell$, and cocycles $\alpha_1, \ldots, \alpha_r$ of degree $1$ whose classes form a basis of $H^1$
 3. if the cokernel of $\delta_1$ has dimension $\ne 1$, stop; otherwise fix a $2$-cochain $\omega$ whose class generates $H^2$
-4. for each pair $(i, j)$, compute $\alpha_i \smile \alpha_j$ by @alg:cup-aw, and write its class as $t_{i j} [\omega]$ by solving a linear system modulo $p$
+4. for each pair $(i, j)$, compute $\alpha_i \smile \alpha_j$ by @alg:cup-aw, and write its class as $t_{i j} [\omega]$ by solving a linear system modulo $\ell$
 5. return the matrix $(t_{i j})$
 :::
 
-The functions `Cup` and `Table` of `examples/G5/cup/cup.go` follow the two algorithms, and `FromFacets` builds an ordered simplicial complex. The tests check @eq:cup-leibniz, the ring of the torus, $\alpha^2 \ne 0$ on $\mathbb{R}P^2$, and the matrices of the Klein bottle and of $M_2$.
+The functions `Cup` and `Table` of `examples/G5/cup/cup.go` follow the two algorithms, and `FromFacets` builds an ordered simplicial complex.
 
 ::: check chk:cup-computations
-1. Check from the table of @eq:cup-torus that $(s \alpha + t \beta)^2 = 0$ in $H^2(T)$ for all integers $s$ and $t$.
+1. Compute $(\alpha + \beta) \smile (\alpha - \beta)$ and $(\alpha + \beta)^2$ in $H^2(T)$ with @eq:cup-torus.
 2. On the Klein bottle with $\mathbb{Z}$ coefficients, show that $\varphi \smile \varphi = 0$ on cochains, for $\varphi = a^* + c^*$.
 3. Let $X = S^1 \vee S^2$. Describe the ring $H^*(X)$.
 :::

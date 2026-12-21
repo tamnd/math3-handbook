@@ -138,19 +138,21 @@ func TestAssociativeUnit(t *testing.T) {
 		for i := range one {
 			one[i] = 1
 		}
-		for p := 0; p <= c.Dim(); p++ {
-			phi := random(c.Count(p), 0, r)
-			if !equal(c.Cup(0, one, p, phi, 0), phi, 0) || !equal(c.Cup(p, phi, 0, one, 0), phi, 0) {
-				t.Errorf("%s: 1 is not a unit in degree %d", name, p)
-			}
-			for q := 0; p+q <= c.Dim(); q++ {
-				for s := 0; p+q+s <= c.Dim(); s++ {
-					psi := random(c.Count(q), 0, r)
-					chi := random(c.Count(s), 0, r)
-					l := c.Cup(p+q, c.Cup(p, phi, q, psi, 0), s, chi, 0)
-					rr := c.Cup(p, phi, q+s, c.Cup(q, psi, s, chi, 0), 0)
-					if !equal(l, rr, 0) {
-						t.Errorf("%s: not associative for %d %d %d", name, p, q, s)
+		for _, m := range []int{0, 2, 5} {
+			for p := 0; p <= c.Dim(); p++ {
+				phi := random(c.Count(p), m, r)
+				if !equal(c.Cup(0, one, p, phi, m), phi, m) || !equal(c.Cup(p, phi, 0, one, m), phi, m) {
+					t.Errorf("%s: 1 is not a unit in degree %d, m=%d", name, p, m)
+				}
+				for q := 0; p+q <= c.Dim(); q++ {
+					for s := 0; p+q+s <= c.Dim(); s++ {
+						psi := random(c.Count(q), m, r)
+						chi := random(c.Count(s), m, r)
+						l := c.Cup(p+q, c.Cup(p, phi, q, psi, m), s, chi, m)
+						rr := c.Cup(p, phi, q+s, c.Cup(q, psi, s, chi, m), m)
+						if !equal(l, rr, m) {
+							t.Errorf("%s: not associative for %d %d %d, m=%d", name, p, q, s, m)
+						}
 					}
 				}
 			}

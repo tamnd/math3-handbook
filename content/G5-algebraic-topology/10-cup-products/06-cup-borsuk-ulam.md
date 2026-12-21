@@ -22,7 +22,7 @@ A map $f \colon S^2 \to \mathbb{R}^2$ and a pair of antipodal points $x$ and $-x
 ## The induced map of projective spaces
 
 For $k \ge 1$ let $\pi \colon S^k \to \mathbb{R}P^k$ be the quotient map, a covering of degree $2$. Let $\alpha_k$ generate $H^1(\mathbb{R}P^k; \mathbb{Z}/2) \cong \mathbb{Z}/2$. By @prop:coh-h1-hom it is a nonzero homomorphism $\pi_1(\mathbb{R}P^k) \to \mathbb{Z}/2$. By @prop:covr-injective and @prop:covr-sheets, the loops whose lifts to $S^k$ are closed form a subgroup of index $2$. The function that is $0$ on this subgroup and $1$ off it is a nonzero homomorphism, and it is the only one. So
-$$ \alpha_k (\gamma) = \begin{cases} 0 & \text{if the lift of } \gamma \text{ to } S^k \text{ is a closed loop,} \\ 1 & \text{if it runs from a point to its antipode.} \end{cases} $$ {#eq:cup-alpha-loop}
+$$ \alpha_k (\ell) = \begin{cases} 0 & \text{if the lift of } \ell \text{ to } S^k \text{ is a closed loop,} \\ 1 & \text{if it runs from a point to its antipode.} \end{cases} $$ {#eq:cup-alpha-loop}
 
 ::: lemma lem:cup-odd-map (Odd maps preserve the class of degree one)
 Let $g \colon S^n \to S^m$ be odd, with $n, m \ge 1$. Then $g$ induces a map $\bar{g} \colon \mathbb{R}P^n \to \mathbb{R}P^m$ with $\bar{g} \pi = \pi g$, and $\bar{g}^* \alpha_m = \alpha_n$.
@@ -53,9 +53,9 @@ Let $A_1, \ldots, A_n$ be bounded measurable sets in $\mathbb{R}^n$. Then one af
 :::
 
 ::: proof
-For $u = (u_0, u') \in S^n \subseteq \mathbb{R} \times \mathbb{R}^n$ let $H_u = \{ x \in \mathbb{R}^n : u' \cdot x \le u_0 \}$, and let
-$$ f(u) = \big( \operatorname{vol}(A_1 \cap H_u), \ldots, \operatorname{vol}(A_n \cap H_u) \big) \in \mathbb{R}^n . $$
-The map $f$ is continuous (@exr:cup-ham-sandwich). By @thm:cup-borsuk-ulam there is a $u$ with $f(u) = f(-u)$. If $u' \ne 0$, then $H_u$ and $H_{-u} = \{ u' \cdot x \ge u_0 \}$ are the two closed half-spaces of the hyperplane $u' \cdot x = u_0$. A hyperplane has volume $0$, so each $A_i$ meets each half-space in half of its volume. If $u' = 0$, then $u = (\pm 1, 0)$, and one of $H_u$, $H_{-u}$ is $\mathbb{R}^n$ and the other is empty. Then $f(u) = f(-u)$ forces each $\operatorname{vol}(A_i) = 0$, and each hyperplane cuts all the $A_i$ in halves.
+For $u = (u_0, u') \in S^n \subseteq \mathbb{R} \times \mathbb{R}^n$ let $S_u = \{ x \in \mathbb{R}^n : u' \cdot x \le u_0 \}$, and let
+$$ f(u) = \big( \operatorname{vol}(A_1 \cap S_u), \ldots, \operatorname{vol}(A_n \cap S_u) \big) \in \mathbb{R}^n . $$
+The map $f$ is continuous (@exr:cup-ham-sandwich). By @thm:cup-borsuk-ulam there is a $u$ with $f(u) = f(-u)$. If $u' \ne 0$, then $S_u$ and $S_{-u} = \{ u' \cdot x \ge u_0 \}$ are the two closed half-spaces of the hyperplane $u' \cdot x = u_0$. A hyperplane has volume $0$, so each $A_i$ meets each half-space in half of its volume. If $u' = 0$, then $u = (\pm 1, 0)$, and one of $S_u$, $S_{-u}$ is $\mathbb{R}^n$ and the other is empty. Then $f(u) = f(-u)$ forces each $\operatorname{vol}(A_i) = 0$, and each hyperplane cuts all the $A_i$ in halves.
 :::
 
 For $n = 3$ the sets are two slices of bread and a slice of ham, and one cut of a knife halves all three (@fig:cup-ham-sandwich). For $n = 2$ two regions of the plane are halved by one line.
@@ -67,5 +67,5 @@ Three solids in space and one plane that cuts each of them into two parts of the
 ::: check chk:cup-borsuk-ulam
 1. Find all points $x \in S^1$ with $f(x) = f(-x)$ for $f(x, y) = x^2 + y$.
 2. Give an odd map $S^{n-1} \to S^n$. Why does it not contradict @thm:cup-borsuk-ulam?
-3. Two finite sets of points in the plane are each to be split by one line into halves of equal size. Explain how the ham sandwich theorem for $n = 2$ suggests this.
+3. Is there a map $f \colon S^2 \to \mathbb{R}^3$ with $f(x) \ne f(-x)$ for all $x$?
 :::

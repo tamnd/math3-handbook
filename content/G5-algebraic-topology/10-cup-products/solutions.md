@@ -5,7 +5,7 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:cup-examples
-1. For $T^2$ and $W$ the complex is $\mathbb{Z} \xleftarrow{0} \mathbb{Z}^2 \xleftarrow{0} \mathbb{Z}$. For $\mathbb{C}P^2$ and $S^2 \vee S^4$ it is $\mathbb{Z}$, $0$, $\mathbb{Z}$, $0$, $\mathbb{Z}$ in the degrees $0$ to $4$, and each boundary map starts or ends at $0$.
+1. For $T^2$ and $W$ the complex is $\mathbb{Z} \xleftarrow{0} \mathbb{Z}^2 \xleftarrow{0} \mathbb{Z}$.
 2. By @prop:cell-surfaces, $M_2$ has $H_0 \cong \mathbb{Z}$, $H_1 \cong \mathbb{Z}^4$ and $H_2 \cong \mathbb{Z}$. By @eq:exc-wedge the wedge of four circles and one sphere has the same groups.
 3. A $0$-simplex is a point $x$, and its front and back $0$-faces are both $x$. So the product is $\varphi(x) \psi(x)$.
 :::
@@ -17,7 +17,7 @@ title: Solutions
 :::
 
 ::: answer chk:cup-computations
-1. $(s \alpha + t \beta)^2 = s^2 \alpha^2 + s t (\alpha \beta + \beta \alpha) + t^2 \beta^2 = 0$.
+1. $(\alpha + \beta)(\alpha - \beta) = \alpha^2 - \alpha \beta + \beta \alpha - \beta^2 = - 2 \gamma$, and $(\alpha + \beta)^2 = \alpha \beta + \beta \alpha = 0$.
 2. On $\sigma$ the factors read $c$ and $b$, and on $\tau$ they read $b$ and $a$. Since $\varphi(b) = 0$, both values are $0$.
 3. $H^*(S^1 \vee S^2)$ has the basis $1$, $x$, $y$ in the degrees $0$, $1$, $2$. By @prop:cup-wedge, $x y = 0$, and $x^2 = r^*(u^2) = 0$ since $H^2(S^1) = 0$. So all products of $x$ and $y$ are $0$.
 :::
@@ -30,14 +30,14 @@ title: Solutions
 
 ::: answer chk:cup-projective
 1. $\alpha^k \ne 0$ for $0 \le k \le 5$. $H^k(\mathbb{C}P^3) \ne 0$ for $k = 0, 2, 4, 6$.
-2. $P = \{ z_2 = 0 \}$, $Q = \{ z_0 = 0 \}$, $H = \{ z_1 = 0 \}$ and $x = [0 : 1 : 0]$.
+2. $P = \{ z_2 = 0 \}$, $Q = \{ z_0 = 0 \}$, $\Pi = \{ z_1 = 0 \}$ and $x = [0 : 1 : 0]$.
 3. $H^2(\mathbb{C}P^2) = \mathbb{Z} \alpha$, so $f^* \alpha = d \alpha$, and $f^*(\alpha^2) = (f^* \alpha)^2 = d^2 \alpha^2$.
 :::
 
 ::: answer chk:cup-borsuk-ulam
 1. $x^2 + y = x^2 - y$ gives $y = 0$, so the points are $(\pm 1, 0)$.
 2. The inclusion of $S^{n-1}$ as the equator of $S^n$. The theorem forbids odd maps to a sphere of lower dimension only.
-3. Replace each point by a small disc and halve the areas of both unions by a line. As the radius tends to $0$, a limit of such lines splits each set into halves. @exr:cup-ham-sandwich makes this precise.
+3. Yes, the inclusion. With three measurements, such as temperature, pressure and humidity, the theorem gives no pair.
 :::
 
 ::: answer chk:cup-hopf
@@ -61,9 +61,9 @@ title: Solutions
 :::
 
 ::: solution exr:cup-odd-square
-1. By @thm:cup-commutative, $a \smile a = (-1)^{p^2} a \smile a = - a \smile a$.
-2. Then $a \smile a$ is an element of order $1$ or $2$, so it is $0$.
-3. $H^2(T^n) \cong \mathbb{Z}^{\binom{n}{2}}$ is free, so part 2 applies. Directly, $(\sum c_i \alpha_i)^2 = \sum_{i < j} c_i c_j (\alpha_i \alpha_j + \alpha_j \alpha_i) = 0$.
+1. By @thm:cup-commutative, $b a = (-1)^{p q} a b = - a b$. So $(a + b)^2 = a^2 + a b + b a + b^2 = a^2 + b^2$, and $(a b)^2 = a (b a) b = - a^2 b^2$.
+2. $2 a^k = (2 a^2) a^{k-2} = 0$.
+3. $2 \alpha^2 = 0$, and $H^2(T^n) \cong \mathbb{Z}^{\binom{n}{2}}$ is free, so $\alpha^2 = 0$. Directly, $(\sum c_i \alpha_i)^2 = \sum_{i < j} c_i c_j (\alpha_i \alpha_j + \alpha_j \alpha_i) = 0$.
 :::
 
 ::: solution exr:cup-h0
@@ -84,10 +84,10 @@ title: Solutions
 3. The map has the matrix of @prop:cup-surfaces, which has determinant $1$. So the rank is $2 g$.
 :::
 
-::: solution exr:cup-cp2-wedge
-1. In $\mathbb{C}P^2$ the square of the generator of $H^2$ generates $H^4$, and with $R$ coefficients its image is a generator of $H^4(\mathbb{C}P^2; R) \cong R$, by part 4 of @thm:cup-properties and the universal coefficient theorem for free groups. In $S^2 \vee S^4$ each square of a class of degree $2$ is $r^*(u^2) = 0$.
-2. Both have $\mathbb{Z}$ in the degrees $0, 2, 4, 6$. In $S^2 \times S^4$ the class $x = u \times 1$ of degree $2$ has $x^2 = 0$, but $\alpha^2 \ne 0$ in $\mathbb{C}P^3$.
-3. $f^* \alpha \in H^2(S^4) = 0$, so $f^*(\alpha^2) = (f^* \alpha)^2 = 0$, and $\alpha^2$ generates $H^4$.
+::: solution exr:cup-cpn-maps
+1. Both have $\mathbb{Z}$ in the degrees $0, 2, 4, 6$. In $S^2 \times S^4$ the class $x = u \times 1$ of degree $2$ has $x^2 = 0$, but $\alpha^2 \ne 0$ in $\mathbb{C}P^3$.
+2. $f^* \alpha \in H^2(S^4) = 0$, so $f^*(\alpha^2) = (f^* \alpha)^2 = 0$, and $\alpha^2$ generates $H^4$.
+3. The pair $(\mathbb{C}P^2, \mathbb{C}P^1)$ is good and $H^3(\mathbb{C}P^1) = H^4(\mathbb{C}P^1) = 0$, so $q^*$ is an isomorphism on $H^4$, as in Section 10.5. If $q s \simeq 1$, then $s^* q^* = 1$ on $H^4(S^4) \cong \mathbb{Z}$. But $s^* = 0$ on $H^4$ by part 2.
 :::
 
 ::: solution exr:cup-s1xs2
@@ -97,14 +97,14 @@ title: Solutions
 :::
 
 ::: solution exr:cup-torus-degree
-1. $f^* \gamma = f^* \alpha \smile f^* \beta = p s \, \alpha \beta + q r \, \beta \alpha = (p s - q r) \gamma$, using $\alpha^2 = \beta^2 = 0$.
-2. Then $p = s = 1$ and $q = r = 0$.
+1. $f^* \gamma = f^* \alpha \smile f^* \beta = k n \, \alpha \beta + l m \, \beta \alpha = (k n - l m) \gamma$, using $\alpha^2 = \beta^2 = 0$.
+2. Then $k = n = 1$ and $l = m = 0$.
 3. The map $(z, w) \mapsto (z^5, w)$ has $f^* \alpha = 5 \alpha$ and $f^* \beta = \beta$.
 :::
 
 ::: solution exr:cup-compute
 1. `TestLeibniz` and `TestAssociativeUnit` in `cup_test.go` check the two identities on random cochains of all the running complexes, with $m = 0$, $2$ and $5$.
-2. For the torus modulo $2$ and $3$ the tests find the antisymmetric matrix of rank $2$, and for $\mathbb{R}P^2$ the matrix $(1)$. They find a matrix of rank $2$ with a nonzero diagonal entry for the Klein bottle, and the block matrix of @prop:cup-surfaces for $M_2$. The bases differ from Section 10.3, so the matrices are congruent to those of the text.
+2. For the torus the tests find the antisymmetric matrix of rank $2$, and for $M_2$ the block matrix of @prop:cup-surfaces, modulo $2$ and $3$. Modulo $2$ they find the matrix $(1)$ for $\mathbb{R}P^2$ and a matrix of rank $2$ with a nonzero diagonal entry for the Klein bottle. The bases differ from Section 10.3, so the matrices are congruent to those of the text. Modulo $3$ both spaces have $H^2 = 0$ by @thm:coh-uct, since $H_2 = 0$ and $\operatorname{Ext}(\mathbb{Z}/2, \mathbb{Z}/3) = 0$, so `Table` finds no generator of $H^2$ and returns an error.
 3. The matrix has rank $3$. The quotient map that collapses the two diagonals of the hexagon sends $N_3$ onto a wedge of three copies of $\mathbb{R}P^2$. As for $M_g$, the dual basis $x_1, x_2, x_3$ has $x_i^2$ the generator and $x_i x_j = 0$ for $i \ne j$, so the matrix is the identity.
 :::
 
@@ -123,18 +123,18 @@ example {M : Type*} [AddCommGroup M] [Module ℤ M] (x y : M) :
       -(ExteriorAlgebra.ι ℤ y * ExteriorAlgebra.ι ℤ x) := by
   have h := ExteriorAlgebra.ι_sq_zero (R := ℤ) (x + y)
   simp only [map_add, add_mul, mul_add, ExteriorAlgebra.ι_sq_zero, zero_add, add_zero] at h
-  exact eq_neg_of_add_eq_zero_right h
+  exact eq_neg_of_add_eq_zero_left h
 ```
 :::
 
 ::: solution exr:cup-commutative-proof
-1. $n(n+1)/2 - (n-1)n/2 = n$. With $j = n - i$, the term $i$ of $\partial \rho \sigma$ has the sign $\varepsilon_n (-1)^i$, and the term $j$ of $\rho \partial \sigma$ has $\varepsilon_{n-1} (-1)^{n-i}$. These agree since $(-1)^i = (-1)^{n} (-1)^{n-i}$ and $\varepsilon_n = (-1)^n \varepsilon_{n-1}$.
+1. $n(n+1)/2 - (n-1)n/2 = n$. With $j = n - i$, the term $i$ of $\partial \kappa \sigma$ has the sign $\varepsilon_n (-1)^i$, and the term $j$ of $\kappa \partial \sigma$ has $\varepsilon_{n-1} (-1)^{n-i}$. These agree since $(-1)^i = (-1)^{n} (-1)^{n-i}$ and $\varepsilon_n = (-1)^n \varepsilon_{n-1}$.
 2. Expand: $(p+q)(p+q+1) = p(p+1) + q(q+1) + 2 p q$. The reversed simplex has the vertices $v_{p+q}, \ldots, v_0$. Its first $q + 1$ vertices are $v_{p+q}, \ldots, v_p$ and its last $p + 1$ are $v_p, \ldots, v_0$.
-3. $P \sigma = \sigma_\sharp b$ is a chain on the image of $\sigma$, so it lies in $A$ when $\sigma$ does. Then $\rho$, $P$ and the identity act on $C_\bullet(X) / C_\bullet(A)$, and the relative cochains are the duals of this quotient. Steps 3 and 4 hold word for word.
+3. $D \sigma = \sigma_\sharp b$ is a chain on the image of $\sigma$, so it lies in $A$ when $\sigma$ does. Then $\kappa$, $D$ and the identity act on $C_\bullet(X) / C_\bullet(A)$, and the relative cochains are the duals of this quotient. Steps 3 and 4 hold word for word.
 :::
 
 ::: solution exr:cup-rpn-proof
-1. $\mathbb{R}P^n / \mathbb{R}P^{n-1} \cong S^n$ by @prop:cw-projective, so $H^k(\mathbb{R}P^n, \mathbb{R}P^{n-1}; \mathbb{Z}/2) = 0$ for $k < n$, and the sequence of the pair gives the claim. As for $\mathbb{C}P^n$, it is enough to show that a product of generators in the degrees $i$ and $n - i$ is the generator in degree $n$.
+1. $\mathbb{R}P^n / \mathbb{R}P^{n-1} \cong S^n$ by @prop:cw-projective, so $H^k(\mathbb{R}P^n, \mathbb{R}P^{n-1}; \mathbb{Z}/2) = 0$ for $k < n$. For $k < n - 1$ the sequence of the pair gives the claim. For $k = n - 1$ it gives an injective map between groups $\mathbb{Z}/2$ (@prop:coh-rpn), hence a bijective one. As for $\mathbb{C}P^n$, it is enough to show that a product of generators in the degrees $i$ and $n - i$ is the generator in degree $n$.
 2. With real coordinates, $P = \{ x_{i+1} = \cdots = x_n = 0 \}$ and $Q = \{ x_0 = \cdots = x_{i-1} = 0 \}$ meet in $x = [e_i]$. Let $A = X \setminus Q$, $B = X \setminus P$, $U = \{ x_i \ne 0 \} \cong \mathbb{R}^i \times \mathbb{R}^{n-i}$. The diagram is @eq:cup-projective-diagram with the degrees $i$, $n - i$, $n$ and $\mathbb{Z}/2$ coefficients.
 3. The retractions by scaling hold as before, with $A \simeq \mathbb{R}P^{i-1}$, $B \simeq \mathbb{R}P^{n-i-1}$ and $X \setminus x \simeq \mathbb{R}P^{n-1}$, whose $\mathbb{Z}/2$ cohomology vanishes above their dimensions. So the vertical maps are isomorphisms by the same arguments. The proof of @lem:cup-local works with $\mathbb{Z}/2$ coefficients, since @thm:cup-kunneth holds over the field $\mathbb{Z}/2$. So $\alpha^i \alpha^{n-i}$ generates $H^n$.
 :::
@@ -146,14 +146,20 @@ example {M : Type*} [AddCommGroup M] [Module ℤ M] (x y : M) :
 :::
 
 ::: solution exr:cup-ham-sandwich
-1. The sets $A_i \cap H_u$ and $A_i \cap H_v$ differ by a subset of $A_i \cap (H_u \triangle H_v)$.
-2. Let $u' \ne 0$. For $|x| \le \rho$ the value $v' \cdot x - v_0$ tends to $u' \cdot x - u_0$ uniformly, so the symmetric difference lies in a slab $|u' \cdot x - u_0| \le \eta$ for $v$ near $u$, with $\eta \to 0$. The slab meets the ball in a volume that tends to $0$. For $u = (1, 0)$, the ball lies in $H_v$ when $|v'| \rho < v_0$, which holds near $u$, so $f(v) = f(u)$. The case $(-1, 0)$ is the same with empty sets.
+1. The sets $A_i \cap S_u$ and $A_i \cap S_v$ differ by a subset of $A_i \cap (S_u \triangle S_v)$.
+2. Let $u' \ne 0$. For $|x| \le r$ the value $v' \cdot x - v_0$ tends to $u' \cdot x - u_0$ uniformly, so the symmetric difference lies in a slab $|u' \cdot x - u_0| \le \eta$ for $v$ near $u$, with $\eta \to 0$. The slab meets the ball in a volume that tends to $0$. For $u = (1, 0)$, the ball lies in $S_v$ when $|v'| r < v_0$, which holds near $u$, so $f(v) = f(u)$. The case $(-1, 0)$ is the same with empty sets.
 3. Put a disc of radius $\varepsilon$ round each point and apply the theorem for $n = 2$. As $\varepsilon \to 0$, a subsequence of the lines converges, since the lines meet a fixed disc. A point at a positive distance from the limit line lies on one side for small $\varepsilon$. So each open side contains at most half of the points of each set, and the points on the line can be assigned to make halves.
+:::
+
+::: solution exr:cup-tn-cover
+1. By @prop:cup-tn, $\alpha_1 \cdots \alpha_n$ is the basis element $\alpha_S$ of $H^n(T^n) \cong \mathbb{Z}$ with $S = \{ 1, \ldots, n \}$, so it is not $0$. A product of $n + 1$ classes of positive degree has degree at least $n + 1$, and $H^k(T^n) = 0$ for $k > n$.
+2. Let $i \colon U \to X$ be the inclusion and $c$ a constant map homotopic to it. By part 2 of @thm:cup-properties, $i^* = c^*$, which factors through the cohomology of a point, $0$ in degree $k \ge 1$. So $i^* a = 0$, and the exact sequence $H^k(X, U) \to H^k(X) \to H^k(U)$ of @thm:coh-cohomology-axioms gives the class.
+3. Let $a_1, \ldots, a_m$ have positive degrees, and lift each $a_i$ to $b_i \in H^*(X, U_i; R)$ by part 2. By @eq:cup-relative applied $m - 1$ times, $b_1 \cdots b_m$ lies in $H^*(X, U_1 \cup \cdots \cup U_m; R) = H^*(X, X; R) = 0$. The relative product agrees with the absolute one after the maps $j^*$, so $a_1 \cdots a_m = 0$. For $T^n$ the product $\alpha_1 \cdots \alpha_n$ of $n$ classes is not $0$, by part 1.
 :::
 
 ::: solution exr:cup-whitney1938b
 1. Take the orders $0 < 1 < 2 < 3$ and $3 < 2 < 1 < 0$, and let $\varphi = \{ 0, 1 \}^*$ and $\psi = \{ 1, 2 \}^*$. For the first order, $(\varphi \smile \psi)(\{ 0, 1, 2 \}) = 1$. For the second, the triangle is $[2, 1, 0]$ with the front edge $\{ 1, 2 \}$ and the back edge $\{ 0, 1 \}$, and the value is $0$.
-2. Each order makes the complex a Delta complex with the same space. By part 3 of @thm:cup-properties, the isomorphism $\theta^*$ of each order carries the singular cup product to the product of that order. So both products agree with the singular one.
+2. The orders give Delta complexes $X_1$ and $X_2$ with the same simplices. A simplex $s$ is $[w_0, \ldots, w_n]$ in $X_1$ and $[w_{\pi(0)}, \ldots, w_{\pi(n)}]$ in $X_2$, for a permutation $\pi = \pi_s$. The map $c(s) = \operatorname{sgn}(\pi_s) \, s$ is a chain isomorphism $C_\bullet(X_2) \to C_\bullet(X_1)$, since both complexes are the oriented chains of the same simplicial complex. So $c^\sharp$ identifies the cochain groups, with the signs $\operatorname{sgn}(\pi_s)$. The chain maps $\theta_2$ and $\theta_1 c$ to singular chains agree in degree $0$ and send $s$ to chains on $s$. As in Step 2 of @thm:cup-commutative, they are chain homotopic, so $\theta_2^* = c^* \theta_1^*$. By part 3 of @thm:cup-properties each $\theta_i^*$ carries the singular product to the product of its order, so $c^*$ carries the first product to the second in cohomology.
 3. $\psi(\varphi \frown \sigma) = \varphi(\sigma | [v_0, \ldots, v_p]) \, \psi(\sigma | [v_p, \ldots, v_n])$, which is @eq:cup-cup.
 :::
 

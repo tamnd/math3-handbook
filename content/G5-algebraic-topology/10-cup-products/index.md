@@ -2,7 +2,7 @@
 title: Cup products
 ---
 
-The torus and the wedge $S^1 \vee S^1 \vee S^2$ have the same homology and cohomology groups. So do $\mathbb{C}P^2$ and $S^2 \vee S^4$. Cochains are functions, and this chapter multiplies them. The product makes the cohomology of a space a ring, and the ring tells these spaces apart. On the torus the product of two classes of degree $1$ counts the points where two curves meet. On a wedge all such products vanish (@fig:cup-opening).
+Cochains are functions, and this chapter multiplies them. The product makes the cohomology of a space a ring, which can tell apart spaces with the same groups. On the torus the product of two classes of degree $1$ counts the points where two curves meet, and on the wedge $S^1 \vee S^1 \vee S^2$ all such products vanish (@fig:cup-opening).
 
 ::: figure fig:cup-opening {fig=g5-cup-opening width=0.9}
 (a) The torus $T^2$ with the curves $a$ and $b$, which meet in one point. (b) The wedge $W = S^1 \vee S^1 \vee S^2$ of two circles and a sphere, with the circles $a$ and $b$. Both spaces have one $0$-cell, two $1$-cells and one $2$-cell, and the same homology and cohomology groups.

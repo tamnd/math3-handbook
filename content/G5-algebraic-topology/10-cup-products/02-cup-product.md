@@ -20,8 +20,8 @@ for each singular $(p+q)$-simplex $\sigma$, the product taken in $R$. For a Delt
 The cup product of two $1$-cochains on a $2$-simplex $\sigma$ with the vertices $v_0$, $v_1$, $v_2$. The front face $[v_0, v_1]$ feeds $\alpha$ and the back face $[v_1, v_2]$ feeds $\beta$, and $(\alpha \smile \beta)(\sigma) = \alpha([v_0, v_1]) \, \beta([v_1, v_2])$. The third edge $[v_0, v_2]$ is not used.
 :::
 
-For $p = q = 0$ the formula is the pointwise product of functions on the points. The $0$-cochain $1$, with the value $1$ at each point, is a unit: $(1 \smile \varphi)(\sigma) = 1 \cdot \varphi(\sigma)$, and also $\varphi \smile 1 = \varphi$. The product is bilinear over $R$. It is associative on cochains, since $((\varphi \smile \psi) \smile \chi)(\sigma)$ and $(\varphi \smile (\psi \smile \chi))(\sigma)$ both equal
-$$ \varphi(\sigma | [v_0, \ldots, v_p]) \, \psi(\sigma | [v_p, \ldots, v_{p+q}]) \, \chi(\sigma | [v_{p+q}, \ldots, v_{p+q+s}]) . $$
+For $p = q = 0$ the formula is the pointwise product of functions on the points. The $0$-cochain $1$, with the value $1$ at each point, is a unit: $(1 \smile \varphi)(\sigma) = 1 \cdot \varphi(\sigma)$, and also $\varphi \smile 1 = \varphi$. The product is bilinear over $R$. It is associative on cochains, since $((\varphi \smile \psi) \smile \omega)(\sigma)$ and $(\varphi \smile (\psi \smile \omega))(\sigma)$ both equal
+$$ \varphi(\sigma | [v_0, \ldots, v_p]) \, \psi(\sigma | [v_p, \ldots, v_{p+q}]) \, \omega(\sigma | [v_{p+q}, \ldots, v_{p+q+s}]) . $$
 It is not commutative on cochains: for $1$-cochains, $\varphi \smile \psi$ reads $\varphi$ on the first edge and $\psi$ on the second, and $\psi \smile \varphi$ reads them the other way round.
 
 ## The Leibniz formula
@@ -67,7 +67,7 @@ Let $R$ be a commutative ring with $1$.
 :::
 
 ::: proof
-1. The cochain identities of the last section hold for cocycles, and they pass to classes.
+1. The cochain identities above hold for cocycles, and they pass to classes.
 2. For a singular simplex $\sigma$ of $X$, $(f \circ \sigma) | [v_0, \ldots, v_p] = f \circ (\sigma | [v_0, \ldots, v_p])$, and the same holds for the back face. So $f^\sharp(\varphi \smile \psi) = f^\sharp \varphi \smile f^\sharp \psi$ on cochains, and $f^\sharp 1 = 1$. Part 1 of @thm:coh-cohomology-axioms gives $f^* = g^*$ for homotopic maps. If $g$ is a homotopy inverse of $f$, then $f^* g^*$ and $g^* f^*$ are the identities.
 3. The map $\theta$ sends a simplex $x \in X_n$ to its characteristic map $\sigma_x$. The front face inclusion $[e_0, \ldots, e_p]$ is $\delta_n \circ \cdots \circ \delta_{p+1}$, and $\sigma_x \circ \delta_i = \sigma_{d_i x}$ (@def:shom-delta-complex). So the front $p$-face of $\sigma_x$ is $\sigma_y$ with $y = d_{p+1} \cdots d_n x$. In the same way the back face is $\sigma_{d_0^{\, p} x}$. Hence $\theta^\sharp(\varphi \smile \psi) = \theta^\sharp \varphi \smile \theta^\sharp \psi$.
 4. Composing the values of a cochain with the homomorphism commutes with $\delta$ and with the products in @eq:cup-cup.
@@ -78,7 +78,7 @@ By part 2, two spaces whose rings are not isomorphic are not homotopy equivalent
 ## Graded commutativity
 
 The product of classes is commutative up to a sign. The proof reads each simplex backwards. For a singular $n$-simplex $\sigma$ let $\bar{\sigma} = \sigma | [v_n, v_{n-1}, \ldots, v_0]$, the simplex with its vertices in the opposite order, and let
-$$ \varepsilon_n = (-1)^{n(n+1)/2} , \qquad \rho(\sigma) = \varepsilon_n \, \bar{\sigma} . $$ {#eq:cup-reverse}
+$$ \varepsilon_n = (-1)^{n(n+1)/2} , \qquad \kappa(\sigma) = \varepsilon_n \, \bar{\sigma} . $$ {#eq:cup-reverse}
 The sign $\varepsilon_n$ is the sign of the permutation that reverses $n + 1$ letters, which is a product of $n(n+1)/2$ transpositions of neighbours.
 
 ::: theorem thm:cup-commutative (Graded commutativity)
@@ -90,22 +90,22 @@ So $H^*(X; R)$ is a graded commutative ring. The same holds for $H^*(X, A; R)$.
 ::: proof
 The plan has four steps.
 
-1. The map $\rho$ of @eq:cup-reverse is a chain map $C_\bullet(X) \to C_\bullet(X)$.
+1. The map $\kappa$ of @eq:cup-reverse is a chain map $C_\bullet(X) \to C_\bullet(X)$.
 2. It is chain homotopic to the identity.
-3. On cochains, $\rho^\sharp \varphi \smile \rho^\sharp \psi = (-1)^{p q} \rho^\sharp (\psi \smile \varphi)$.
+3. On cochains, $\kappa^\sharp \varphi \smile \kappa^\sharp \psi = (-1)^{p q} \kappa^\sharp (\psi \smile \varphi)$.
 4. Steps 2 and 3 give the theorem.
 
-*Step 1.* The face of $\bar{\sigma}$ that leaves out its vertex $i$ leaves out $v_{n-i}$. So $\partial \rho \sigma = \varepsilon_n \sum_i (-1)^i \, \sigma | [v_n, \ldots, \hat{v}_{n-i}, \ldots, v_0]$. Also $\rho \partial \sigma = \varepsilon_{n-1} \sum_j (-1)^j \, \sigma | [v_n, \ldots, \hat{v}_j, \ldots, v_0]$. With $j = n - i$ the two sums agree term by term, since $\varepsilon_n = (-1)^n \varepsilon_{n-1}$ and $(-1)^{i} = (-1)^{n} (-1)^{n-i}$.
+*Step 1.* The face of $\bar{\sigma}$ that leaves out its vertex $i$ leaves out $v_{n-i}$. So $\partial \kappa \sigma = \varepsilon_n \sum_i (-1)^i \, \sigma | [v_n, \ldots, \hat{v}_{n-i}, \ldots, v_0]$. Also $\kappa \partial \sigma = \varepsilon_{n-1} \sum_j (-1)^j \, \sigma | [v_n, \ldots, \hat{v}_j, \ldots, v_0]$. With $j = n - i$ the two sums agree term by term, since $\varepsilon_n = (-1)^n \varepsilon_{n-1}$ and $(-1)^{i} = (-1)^{n} (-1)^{n-i}$.
 
-*Step 2.* We build maps $P \colon C_n(X) \to C_{n+1}(X)$ with $\partial P + P \partial = \rho - 1$, by induction on $n$. They are natural: $f_\sharp P = P f_\sharp$ for each map $f$. In degree $0$, $\rho = 1$ and $P = 0$. Let $n \ge 1$, and let $P$ be built in the degrees below $n$. Let $\iota \colon \Delta^n \to \Delta^n$ be the identity, a singular simplex of $\Delta^n$, and let $c = \rho \iota - \iota - P \partial \iota$. Then $\partial c = \rho \partial \iota - \partial \iota - (\rho \partial \iota - \partial \iota - P \partial \partial \iota) = 0$. The simplex $\Delta^n$ is contractible, so $H_n(\Delta^n) = 0$ (@cor:shom-contractible), and $c = \partial b$ for some $b \in C_{n+1}(\Delta^n)$. Put $P \iota = b$ and $P \sigma = \sigma_\sharp b$ for each $\sigma \colon \Delta^n \to X$. Since $\sigma = \sigma_\sharp \iota$ and $\rho$, $\partial$ and the old $P$ commute with $\sigma_\sharp$,
-$$ \partial P \sigma = \sigma_\sharp c = \rho \sigma - \sigma - P \partial \sigma . $$
+*Step 2.* We build maps $D \colon C_n(X) \to C_{n+1}(X)$ with $\partial D + D \partial = \kappa - 1$, by induction on $n$. They are natural: $f_\sharp D = D f_\sharp$ for each map $f$. In degree $0$, $\kappa = 1$ and $D = 0$. Let $n \ge 1$, and let $D$ be built in the degrees below $n$. Let $\iota \colon \Delta^n \to \Delta^n$ be the identity, a singular simplex of $\Delta^n$, and let $c = \kappa \iota - \iota - D \partial \iota$. Then $\partial c = \kappa \partial \iota - \partial \iota - (\kappa \partial \iota - \partial \iota - D \partial \partial \iota) = 0$. The simplex $\Delta^n$ is contractible, so $H_n(\Delta^n) = 0$ (@cor:shom-contractible), and $c = \partial b$ for some $b \in C_{n+1}(\Delta^n)$. Put $D \iota = b$ and $D \sigma = \sigma_\sharp b$ for each $\sigma \colon \Delta^n \to X$. Since $\sigma = \sigma_\sharp \iota$ and $\kappa$, $\partial$ and the old $D$ commute with $\sigma_\sharp$,
+$$ \partial D \sigma = \sigma_\sharp c = \kappa \sigma - \sigma - D \partial \sigma . $$
 
 *Step 3.* The front $q$-face of the reversed simplex $\overline{\sigma}$ is $\sigma | [v_{p+q}, \ldots, v_p]$, and its back $p$-face is $\sigma | [v_p, \ldots, v_0]$. So
-$$ (\rho^\sharp \varphi \smile \rho^\sharp \psi)(\sigma) = \varepsilon_p \varepsilon_q \, \varphi(\sigma | [v_p, \ldots, v_0]) \, \psi(\sigma | [v_{p+q}, \ldots, v_p]) , $$
-$$ \rho^\sharp (\psi \smile \varphi)(\sigma) = \varepsilon_{p+q} \, \psi(\sigma | [v_{p+q}, \ldots, v_p]) \, \varphi(\sigma | [v_p, \ldots, v_0]) . $$
+$$ (\kappa^\sharp \varphi \smile \kappa^\sharp \psi)(\sigma) = \varepsilon_p \varepsilon_q \, \varphi(\sigma | [v_p, \ldots, v_0]) \, \psi(\sigma | [v_{p+q}, \ldots, v_p]) , $$
+$$ \kappa^\sharp (\psi \smile \varphi)(\sigma) = \varepsilon_{p+q} \, \psi(\sigma | [v_{p+q}, \ldots, v_p]) \, \varphi(\sigma | [v_p, \ldots, v_0]) . $$
 Since $R$ is commutative and $(p+q)(p+q+1)/2 = p(p+1)/2 + q(q+1)/2 + p q$, the two agree up to the sign $(-1)^{p q}$.
 
-*Step 4.* By Step 2 and part 1 of @lem:coh-dual, $\rho^* = 1$ on cohomology. Let $a = [\varphi]$ and $b = [\psi]$. Then Step 3 gives $a \smile b = \rho^* a \smile \rho^* b = (-1)^{p q} \rho^* (b \smile a) = (-1)^{p q} \, b \smile a$. The maps $\rho$ and $P$ send chains of $A$ to chains of $A$, so the same proof works for a pair.
+*Step 4.* By Step 2 and part 1 of @lem:coh-dual, $\kappa^* = 1$ on cohomology. Let $a = [\varphi]$ and $b = [\psi]$. Then Step 3 gives $a \smile b = \kappa^* a \smile \kappa^* b = (-1)^{p q} \kappa^* (b \smile a) = (-1)^{p q} \, b \smile a$. The maps $\kappa$ and $D$ send chains of $A$ to chains of $A$, so the same proof works for a pair.
 :::
 
 For a class $a$ of odd degree the theorem gives $a \smile a = - a \smile a$, so $2 (a \smile a) = 0$. Over $\mathbb{Z}$ with $H^{2p}(X)$ free this forces $a \smile a = 0$. Modulo $2$ the sign disappears, and Section 10.3 shows that $a \smile a \ne 0$ can happen for $a$ of degree $1$.

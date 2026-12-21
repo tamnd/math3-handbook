@@ -56,14 +56,14 @@ The proof has three steps.
 
 1. *Cells.* The product $X \times Y$ is a CW complex with the cells $e \times f$, for the cells $e$ of $X$ and $f$ of $Y$ [@hatcher2002, Theorem A.6]. With suitable orientations its cellular boundary is $d(e \times f) = d e \times f + (-1)^{|e|} e \times d f$ [@hatcher2002, Section 3.B]. So $e \times f \mapsto e \otimes f$ is an isomorphism of chain complexes $C^{\mathrm{CW}}_\bullet(X \times Y) \cong C^{\mathrm{CW}}_\bullet(X) \otimes C^{\mathrm{CW}}_\bullet(Y)$.
 2. *Duals.* The groups are free of finite rank, so the dual of a tensor product is the tensor product of the duals. The dual basis element $(e \times f)^*$ goes to $e^* \otimes f^*$, and the coboundaries match @eq:cup-tensor-delta. This gives $C^\bullet_{\mathrm{CW}}(X \times Y; R) \cong A \otimes_R B$, with $A = C^\bullet_{\mathrm{CW}}(X; R)$ and $B = C^\bullet_{\mathrm{CW}}(Y; R)$.
-3. *Cohomology.* By part 2 of @prop:coh-cellular, $H(A) \cong H^*(X; R)$ and $H(B) \cong H^*(Y; R)$, which is free. By @lem:cup-split, $[a] \otimes [b] \mapsto [a \otimes b]$ is an isomorphism onto $H^*(X \times Y; R)$.
+3. *Cohomology.* By part 2 of @prop:coh-cellular, $H(A) \cong H^*(X; R)$ and $H(B) \cong H^*(Y; R)$, which is free. By @lem:cup-split, $[a] \otimes [b] \mapsto [a \otimes b]$ is an isomorphism $H(A) \otimes_R H(B) \to H^*(X \times Y; R)$.
 
-The isomorphism of step 3 agrees with the cross product $\mu$ [@hatcher2002, Section 3.B]. So $\mu$ is bijective, and by @prop:cup-cross-ring it preserves products.
+The isomorphism of part 2 of @prop:coh-cellular is not natural, so the steps give an isomorphism of groups but do not show that it is $\mu$. That $\mu$ itself is bijective is [@hatcher2002, Theorem 3.15]. Its proof treats both sides as cohomology theories in $X$, with $\mu$ a natural map between them, and proceeds by induction on the cells. By @prop:cup-cross-ring, $\mu$ preserves products.
 :::
 
-Over $\mathbb{Z}$ with no hypothesis on $Y$, there is a split exact sequence, natural in $X$ and $Y$,
+Over $\mathbb{Z}$ with no hypothesis on $Y$, there is an exact sequence, natural in $X$ and $Y$,
 $$ 0 \to \bigoplus_{i+j=n} H^i(X) \otimes H^j(Y) \xrightarrow{\mu} H^n(X \times Y) \to \bigoplus_{i+j=n+1} \operatorname{Tor}(H^i(X), H^j(Y)) \to 0 $$ {#eq:cup-kunneth-tor}
-for finite CW complexes $X$ and $Y$ [@hatcher2002, Section 3.B]. The term with $\operatorname{Tor}$ of @def:coh-tor plays the part it plays in the universal coefficient theorem. For $X = Y = \mathbb{R}P^2$ it gives $H^3(X \times Y) \cong \operatorname{Tor}(\mathbb{Z}/2, \mathbb{Z}/2) \cong \mathbb{Z}/2$, a class that is not a cross product.
+for finite CW complexes $X$ and $Y$ [@hatcher2002, Section 3.B]. It splits, but the splitting is not natural. The term with $\operatorname{Tor}$ of @def:coh-tor plays the part it plays in the universal coefficient theorem. For $X = Y = \mathbb{R}P^2$ it gives $H^3(X \times Y) \cong \operatorname{Tor}(\mathbb{Z}/2, \mathbb{Z}/2) \cong \mathbb{Z}/2$, a class that is not a cross product.
 
 ## The torus of dimension n
 
@@ -79,7 +79,7 @@ So $H^*(T^n)$ is the exterior algebra $\Lambda_{\mathbb{Z}}[\alpha_1, \ldots, \a
 The relations hold in any graded commutative ring for elements of degree $1$, except $\alpha_i^2 = 0$, which is $p_i^*(u^2) = 0$ since $H^2(S^1) = 0$. For the basis we use induction on $n$; the case $n = 1$ is the circle. Write $T^n = T^{n-1} \times S^1$, and let $q \colon T^n \to T^{n-1}$ be the projection. The ring $H^*(S^1)$ is free with the basis $1$, $u$. By @thm:cup-kunneth, each class of $T^n$ is uniquely $x \times 1 + y \times u$ with $x, y \in H^*(T^{n-1})$. Now $x \times 1 = q^* x$ and $1 \times u = \alpha_n$. The classes $q^* \alpha_S$ are the $\alpha_S$ for $S \subseteq \{ 1, \ldots, n - 1 \}$, since $p_i \circ q$ is the $i$-th projection. So the basis is the $\alpha_S$ and $\alpha_S \alpha_n = \alpha_{S \cup \{ n \}}$, which is all the $\alpha_S$.
 :::
 
-For $n = 2$ this is @prop:cup-torus again, with $\alpha_1 \alpha_2$ the generator of $H^2(T^2)$. The ring is the exterior algebra of @def:wedge-exterior-algebra built over $\mathbb{Z}$ in place of a field: the basis $e_S$ of $\Lambda V$ and the signs of part 4 of @prop:wedge-product-rules match the $\alpha_S$. In Mathlib the exterior algebra is `ExteriorAlgebra R M`, and the rule $\alpha_i^2 = 0$ is `ExteriorAlgebra.ι_sq_zero` [@mathlib2026]. The same proof with coefficients in a ring $R$ gives $H^*(T^n; R) = \Lambda_R[\alpha_1, \ldots, \alpha_n]$.
+For $n = 2$ this is @prop:cup-torus again, with $\alpha_1 \alpha_2$ the generator of $H^2(T^2)$. The ring is the exterior algebra of @def:wedge-exterior-algebra built over $\mathbb{Z}$ in place of a field: the basis $e_S$ of $\Lambda V$ and the signs of part 4 of @prop:wedge-product-rules match the $\alpha_S$. The same proof with coefficients in a ring $R$ gives $H^*(T^n; R) = \Lambda_R[\alpha_1, \ldots, \alpha_n]$.
 
 ::: check chk:cup-kunneth
 1. Use @thm:cup-kunneth to find $H^*(S^2 \times S^4)$ with its products, and compare it with $H^*(S^6)$.
