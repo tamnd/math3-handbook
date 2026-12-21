@@ -1940,6 +1940,19 @@ N7 Chapter 9 (compact operators and the Fredholm alternative) chose these words.
 | telescopes (a sum) | rút gọn liên tiếp |
 | principal minor | định thức con chính |
 
+N7 Chapter 10 (the spectral theorem for compact self-adjoint operators) chose these words. The registry gives định lý phổ cho toán tử tự liên hợp compact, nguyên lý min-max cho toán tử compact, toán tử Hilbert-Schmidt, hạch Mercer, định lý Mercer, toán tử lớp vết and định lý Hilbert-Schmidt. As in Chapter 9, the kernel of an integral operator is nhân, so a positive kernel is nhân dương, and only the registry term Mercer kernel is hạch Mercer.
+
+| English | Vietnamese |
+|---|---|
+| vibrating string; mode; membrane | sợi dây dao động; mode (dao động); màng rung |
+| test function; test vector; Gram matrix; sweep (Jacobi) | hàm thử; vectơ thử; ma trận Gram; lượt quét |
+| Schmidt expansion; Schmidt pair | khai triển Schmidt; cặp Schmidt |
+| Hilbert-Schmidt norm; Hilbert-Schmidt class | chuẩn Hilbert-Schmidt; lớp Hilbert-Schmidt |
+| square integrable (kernel); of positive type | bình phương khả tích; kiểu dương |
+| Weyl's law; counting function | định luật Weyl; hàm đếm |
+| Green operator; energy form; regular (problem); weight | toán tử Green; dạng năng lượng; chính quy; trọng |
+| second difference matrix; bump function | ma trận sai phân cấp hai; hàm dạng bướu |
+
 ### 5.10 Probabilistic method (D4)
 
 The vi text of the D4 front and back matter chose these words, with the P1, P3, D3 and F2 words where they exist. The D4 chapters will make many of these words concepts, and then the registry term rules.
