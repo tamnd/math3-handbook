@@ -1,12 +1,12 @@
 ---
 title: Đi tiếp từ đây
 source: content/D5-coding-theory/99-back/02-d5-where-next.md
-source_hash: "3da0c0e2"
+source_hash: "0bc135d6"
 translator: agent
 reviewed_by: ""
 ---
 
-Bây giờ bạn có thể dựng một mã tuyến tính, tìm khoảng cách của nó và giải mã nó bằng hội chứng, và bạn có thể nói nó tới gần các chặn đến mức nào. Bạn có thể xem một mã cyclic là một iđêan, và giải mã một mã Reed-Solomon tới một nửa khoảng cách bằng cách giải phương trình khóa. Bạn có thể tính các trọng số của một mã đối ngẫu bằng đồng nhất thức MacWilliams và tìm các thiết kế trong các từ của một mã. Bạn có thể giải mã một mã giãn nở trong thời gian tuyến tính. Bạn đã đọc chứng minh thuật toán Guruswami-Sudan, thuật toán vượt quá một nửa khoảng cách và trả về một danh sách ngắn. Các kỹ năng này mở ra nhiều con đường.
+Bây giờ bạn có thể dựng một mã tuyến tính, tìm khoảng cách của nó và giải mã nó bằng hội chứng, và bạn có thể nói nó tới gần các chặn đến mức nào. Bạn có thể xem một mã cyclic là một iđêan, và giải mã một mã Reed-Solomon tới một nửa khoảng cách bằng cách tìm đa thức có các nghiệm đánh dấu các lỗi. Bạn có thể tính các trọng số của một mã đối ngẫu bằng đồng nhất thức MacWilliams và tìm các thiết kế trong các từ của một mã. Bạn có thể giải mã một mã giãn nở trong thời gian tuyến tính. Bạn đã đọc chứng minh thuật toán Guruswami-Sudan, thuật toán vượt quá một nửa khoảng cách và trả về một danh sách ngắn. Các kỹ năng này mở ra nhiều con đường.
 
 ## P19 Lý thuyết mã hiện đại
 

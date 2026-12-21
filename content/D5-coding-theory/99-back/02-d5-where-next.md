@@ -2,7 +2,7 @@
 title: Where to go next
 ---
 
-You can now build a linear code, find its distance and decode it by syndromes, and you can say how close it comes to the bounds. You can treat a cyclic code as an ideal, and decode a Reed-Solomon code up to half its distance by solving the key equation. You can compute the weights of a dual code by the MacWilliams identity and find designs in the words of a code. You can decode an expander code in linear time. You have read the proof of the algorithm of Guruswami and Sudan, which goes beyond half the distance and returns a short list. These skills open several roads.
+You can now build a linear code, find its distance and decode it by syndromes, and you can say how close it comes to the bounds. You can treat a cyclic code as an ideal, and decode a Reed-Solomon code up to half its distance by finding the polynomial whose roots mark the errors. You can compute the weights of a dual code by the MacWilliams identity and find designs in the words of a code. You can decode an expander code in linear time. You have read the proof of the algorithm of Guruswami and Sudan, which goes beyond half the distance and returns a short list. These skills open several roads.
 
 ## P19 Modern Coding Theory
 
