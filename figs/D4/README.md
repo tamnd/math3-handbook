@@ -34,7 +34,7 @@ Written by `mhb figs --index --volume D4`; do not edit. Each picture is drawn fr
 | <img src="d4-drch-subdivision-embed.svg" width="220" alt="d4-drch-subdivision-embed"><br>d4-drch-subdivision-embed | [d4-drch-subdivision-embed.py `subembed`](d4-drch-subdivision-embed.py#L40) | fig:drch-subdivision-embed | [D4-probabilistic-method/06-dependent-random-choice/06-drch-subdivisions.md:33](../../content/D4-probabilistic-method/06-dependent-random-choice/06-drch-subdivisions.md#L33) |
 | <img src="d4-drch-subdivision.svg" width="220" alt="d4-drch-subdivision"><br>d4-drch-subdivision | [d4-drch-subdivision.py `subdivision`](d4-drch-subdivision.py#L30) | fig:drch-subdivision | [D4-probabilistic-method/06-dependent-random-choice/06-drch-subdivisions.md:9](../../content/D4-probabilistic-method/06-dependent-random-choice/06-drch-subdivisions.md#L9) |
 | <img src="d4-drch-turan.svg" width="220" alt="d4-drch-turan"><br>d4-drch-turan | [d4-drch-turan.py `turan`](d4-drch-turan.py#L34) | fig:drch-turan | [D4-probabilistic-method/06-dependent-random-choice/03-drch-turan.md:32](../../content/D4-probabilistic-method/06-dependent-random-choice/03-drch-turan.md#L32) |
-| <img src="d4-expo-bounded.svg" width="220" alt="d4-expo-bounded"><br>d4-expo-bounded | [d4-expo-bounded.py `bounded`](d4-expo-bounded.py#L63) | fig:expo-bounded | [D4-probabilistic-method/07-exposure-martingales/02-expo-exposure.md:164](../../content/D4-probabilistic-method/07-exposure-martingales/02-expo-exposure.md#L164) |
+| <img src="d4-expo-bounded.svg" width="220" alt="d4-expo-bounded"><br>d4-expo-bounded | [d4-expo-bounded.py `bounded`](d4-expo-bounded.py#L63) | fig:expo-bounded | [D4-probabilistic-method/07-exposure-martingales/02-expo-exposure.md:167](../../content/D4-probabilistic-method/07-exposure-martingales/02-expo-exposure.md#L167) |
 | <img src="d4-expo-convex-distance.svg" width="220" alt="d4-expo-convex-distance"><br>d4-expo-convex-distance | [d4-expo-convex-distance.py `convex_distance`](d4-expo-convex-distance.py#L33) | fig:expo-convex-distance | [D4-probabilistic-method/07-exposure-martingales/05-expo-talagrand.md:22](../../content/D4-probabilistic-method/07-exposure-martingales/05-expo-talagrand.md#L22) |
 | <img src="d4-expo-cube.svg" width="220" alt="d4-expo-cube"><br>d4-expo-cube | [d4-expo-cube.py `cube`](d4-expo-cube.py#L36) | fig:expo-cube | [D4-probabilistic-method/07-exposure-martingales/04-expo-applications.md:50](../../content/D4-probabilistic-method/07-exposure-martingales/04-expo-applications.md#L50) |
 | <img src="d4-expo-exposure.svg" width="220" alt="d4-expo-exposure"><br>d4-expo-exposure | [d4-expo-exposure.py `exposure`](d4-expo-exposure.py#L55) | fig:expo-exposure | [D4-probabilistic-method/07-exposure-martingales/02-expo-exposure.md:44](../../content/D4-probabilistic-method/07-exposure-martingales/02-expo-exposure.md#L44) |
@@ -65,6 +65,16 @@ Written by `mhb figs --index --volume D4`; do not edit. Each picture is drawn fr
 | <img src="d4-gnp-rado.svg" width="220" alt="d4-gnp-rado"><br>d4-gnp-rado | [d4-gnp-rado.py `rado`](d4-gnp-rado.py#L37) | fig:gnp-rado | [D4-probabilistic-method/04-random-graphs/07-gnp-beyond.md:40](../../content/D4-probabilistic-method/04-random-graphs/07-gnp-beyond.md#L40) |
 | <img src="d4-gnp-sparse.svg" width="220" alt="d4-gnp-sparse"><br>d4-gnp-sparse | [d4-gnp-sparse.py `sparse`](d4-gnp-sparse.py#L131) | fig:gnp-sparse | [D4-probabilistic-method/04-random-graphs/05-gnp-sparse.md:13](../../content/D4-probabilistic-method/04-random-graphs/05-gnp-sparse.md#L13) |
 | <img src="d4-gnp-thresholds.svg" width="220" alt="d4-gnp-thresholds"><br>d4-gnp-thresholds | [d4-gnp-thresholds.py `thresholds`](d4-gnp-thresholds.py#L82) | fig:gnp-thresholds | [D4-probabilistic-method/04-random-graphs/02-gnp-monotone.md:108](../../content/D4-probabilistic-method/04-random-graphs/02-gnp-monotone.md#L108) |
+| <img src="d4-jsn-bounds.svg" width="220" alt="d4-jsn-bounds"><br>d4-jsn-bounds | [d4-jsn-bounds.py `bounds_fig`](d4-jsn-bounds.py#L64) |  |  |
+| <img src="d4-jsn-chromatic.svg" width="220" alt="d4-jsn-chromatic"><br>d4-jsn-chromatic | [d4-jsn-chromatic.py `chromatic`](d4-jsn-chromatic.py#L91) |  |  |
+| <img src="d4-jsn-clique.svg" width="220" alt="d4-jsn-clique"><br>d4-jsn-clique | [d4-jsn-clique.py `clique`](d4-jsn-clique.py#L97) |  |  |
+| <img src="d4-jsn-coloring.svg" width="220" alt="d4-jsn-coloring"><br>d4-jsn-coloring | [d4-jsn-coloring.py `coloring`](d4-jsn-coloring.py#L90) |  |  |
+| <img src="d4-jsn-extended.svg" width="220" alt="d4-jsn-extended"><br>d4-jsn-extended | [d4-jsn-extended.py `extended`](d4-jsn-extended.py#L70) |  |  |
+| <img src="d4-jsn-opening.svg" width="220" alt="d4-jsn-opening"><br>d4-jsn-opening | [d4-jsn-opening.py `opening`](d4-jsn-opening.py#L56) |  |  |
+| <img src="d4-jsn-pairs.svg" width="220" alt="d4-jsn-pairs"><br>d4-jsn-pairs | [d4-jsn-pairs.py `pairs`](d4-jsn-pairs.py#L55) |  |  |
+| <img src="d4-jsn-poisson.svg" width="220" alt="d4-jsn-poisson"><br>d4-jsn-poisson | [d4-jsn-poisson.py `poisson`](d4-jsn-poisson.py#L53) |  |  |
+| <img src="d4-jsn-progressions.svg" width="220" alt="d4-jsn-progressions"><br>d4-jsn-progressions | [d4-jsn-progressions.py `progressions`](d4-jsn-progressions.py#L91) |  |  |
+| <img src="d4-jsn-tail.svg" width="220" alt="d4-jsn-tail"><br>d4-jsn-tail | [d4-jsn-tail.py `tail`](d4-jsn-tail.py#L59) |  |  |
 | <img src="d4-lll-dependency.svg" width="220" alt="d4-lll-dependency"><br>d4-lll-dependency | [d4-lll-dependency.py `dependency`](d4-lll-dependency.py#L46) | fig:lll-dependency | [D4-probabilistic-method/05-local-lemma/01-lll-opening.md:33](../../content/D4-probabilistic-method/05-local-lemma/01-lll-opening.md#L33) |
 | <img src="d4-lll-ksat.svg" width="220" alt="d4-lll-ksat"><br>d4-lll-ksat | [d4-lll-ksat.py `ksat`](d4-lll-ksat.py#L48) | fig:lll-ksat | [D4-probabilistic-method/05-local-lemma/03-lll-property-b.md:61](../../content/D4-probabilistic-method/05-local-lemma/03-lll-property-b.md#L61) |
 | <img src="d4-lll-list.svg" width="220" alt="d4-lll-list"><br>d4-lll-list | [d4-lll-list.py `lists`](d4-lll-list.py#L58) | fig:lll-list | [D4-probabilistic-method/05-local-lemma/05-lll-colorings.md:29](../../content/D4-probabilistic-method/05-local-lemma/05-lll-colorings.md#L29) |
@@ -88,4 +98,13 @@ Written by `mhb figs --index --volume D4`; do not edit. Each picture is drawn fr
 
 ## Figures no text uses
 
-None.
+- d4-jsn-bounds
+- d4-jsn-chromatic
+- d4-jsn-clique
+- d4-jsn-coloring
+- d4-jsn-extended
+- d4-jsn-opening
+- d4-jsn-pairs
+- d4-jsn-poisson
+- d4-jsn-progressions
+- d4-jsn-tail
