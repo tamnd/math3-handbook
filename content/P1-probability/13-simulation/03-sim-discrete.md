@@ -2,13 +2,13 @@
 title: Discrete laws
 ---
 
-A law on finitely many values $0, 1, \dots, n - 1$ is a list of probabilities $p(0), \dots, p(n - 1)$. Simulations need such laws all the time: the next state of a Markov chain, the face of a loaded die, a word drawn by its frequency in a text. This section gives two methods. The table method is the inverse transform, and its cost grows with $n$. The alias method of Alastair Walker needs a table that takes some work to build, and then each sample costs a fixed time, whatever $n$ is.
+A law on finitely many values $0, 1, \dots, n - 1$ is a list of probabilities $p(0), \dots, p(n - 1)$. The table method is the inverse transform, and its cost grows with $n$. The alias method of Alastair Walker needs a table that takes some work to build, and then each sample costs a fixed time, whatever $n$ is.
 
 ## The table method
 
-The distribution function of the law jumps by $p(i)$ at $i$. Let $c(i) = p(0) + \dots + p(i)$ be the cumulative sums, with $c(n - 1) = 1$. By the switching rule, the quantile function at $u$ is the first $i$ with $u \le c(i)$. So the inverse transform for a discrete law reads: draw $U$, and return the first $i$ with $U < c(i)$. The value $i$ comes out when $c(i - 1) \le U < c(i)$, an interval of the length $p(i)$. Step 3 of @alg:markov-simulate is this method for one row of a transition matrix.
+The distribution function of the law jumps by $p(i)$ at $i$. Let $c(i) = p(0) + \dots + p(i)$ be the cumulative sums, with $c(n - 1) = 1$. By the switching rule, the quantile function at $u$ is the first $i$ with $u \le c(i)$. So the inverse transform for a discrete law reads: draw $U$, and return the first $i$ with $U < c(i)$. The value $i$ comes out when $c(i - 1) \le U < c(i)$, an interval of the length $p(i)$.
 
-A program can find $i$ in two ways. A linear search runs through $i = 0, 1, 2, \dots$ until $U < c(i)$. It needs $i + 1$ comparisons for the value $i$, so its mean cost is $\mathbb{E}[X] + 1$ comparisons. A binary search in the sorted list $c(0) \le c(1) \le \dots$ needs about $\log_2 n$ comparisons for each sample. The type `Table` of `examples/P1/sampling` keeps the cumulative sums and uses binary search with the function `sort.Search` of Go.
+A program can find $i$ in two ways. A linear search runs through $i = 0, 1, 2, \dots$ until $U < c(i)$. It needs $i + 1$ comparisons for the value $i$, so its mean cost is $\mathbb{E}[X] + 1$ comparisons. A binary search in the sorted list $c(0) \le c(1) \le \dots$ needs about $\log_2 n$ comparisons for each sample. The type `Table` of `examples/P1/sampling` uses binary search with the function `sort.Search` of Go.
 
 ## The alias table
 
@@ -38,8 +38,6 @@ Input: a law $p$ on $\{0, \dots, n - 1\}$. Output: an alias table, and one sampl
 5. For each $i$ left in Small or Large, set $\mathrm{Prob}(i) = 1$ and $\mathrm{Alias}(i) = i$.
 6. To sample: draw $I$ uniform on $\{0, \dots, n - 1\}$ and $V$ uniform on $[0, 1)$. Return $I$ if $V < \mathrm{Prob}(I)$, else $\mathrm{Alias}(I)$.
 :::
-
-In exact arithmetic, step 2 stops with both lists empty or with only values of the height exactly 1 left. In floating point, a value can be left with a height such as $0.9999999999999998$, and step 5 sets its column to full. The error is of the size of the rounding error.
 
 The sampler uses one call of `IntN` and one of `Float64`.
 

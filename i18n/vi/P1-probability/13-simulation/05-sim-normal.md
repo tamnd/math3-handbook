@@ -1,12 +1,12 @@
 ---
 title: Mẫu chuẩn
 source: content/P1-probability/13-simulation/05-sim-normal.md
-source_hash: "1a32ef8a"
+source_hash: "e42e3e75"
 translator: agent
 reviewed_by: ""
 ---
 
-Phân phối chuẩn là phân phối được dùng nhiều nhất trong mô phỏng. Định lý giới hạn trung tâm đặt nó vào các khoảng sai số, và các mô hình của nhiễu, của giá cả và của phép đo dùng nó trực tiếp. Hàm phân vị của nó không có công thức, và @sec:sim-rejection đã cho một bộ lấy mẫu với tỉ lệ chấp nhận 76 phần trăm. George Box và Mervin Muller tìm ra năm 1958 một phương pháp chính xác dùng hai số đều cho hai số chuẩn, hoàn toàn không có loại bỏ [@box1958]. Chương 7 đã gặp phương pháp này như một hệ quả của tọa độ cực (@ex:jd-polar-normal). Mục này phát biểu nó như một định lý của mô phỏng, đưa ra một phiên bản không có sin và không có côsin, và xây dựng các phân phối chuẩn khác từ nó.
+Hàm phân vị của phân phối chuẩn không có công thức. George Box và Mervin Muller tìm ra năm 1958 một phương pháp chính xác dùng hai số đều cho hai số chuẩn, hoàn toàn không có loại bỏ [@box1958].
 
 ## Phép biến đổi Box-Muller
 
@@ -26,7 +26,7 @@ Chứng minh được để lại cho @exr:sim-box-muller-full. Bài tập đó 
 3. Trả về $R \cos\Theta$ và $R \sin\Theta$.
 :::
 
-@fig:box-muller cho thấy ánh xạ làm gì. Một đường thẳng đứng $u_1 = c$ trong hình vuông đơn vị đi tới đường tròn bán kính $\sqrt{-2 \ln c}$, và một đường nằm ngang $u_2 = c$ đi tới tia có góc $2\pi c$. Các điểm có $u_1$ nhỏ, một dải mỏng ở cạnh trái của hình vuông, đi ra rất xa. Dải $u_1 < e^{-2} \approx 0.135$ đi tới phần bên ngoài đường tròn bán kính 2, và đây là xác suất $\mathbb{P}(Z_1^2 + Z_2^2 > 4) = e^{-2}$.
+@fig:box-muller cho thấy ánh xạ làm gì. Dải $u_1 < e^{-2} \approx 0.135$ đi tới phần bên ngoài đường tròn bán kính 2, và đây là xác suất $\mathbb{P}(Z_1^2 + Z_2^2 > 4) = e^{-2}$.
 
 ::: figure fig:box-muller {fig=p1-box-muller width=1}
 Phép biến đổi Box-Muller. (a) 1000 điểm đều trong hình vuông đơn vị, với các đường thẳng đứng $u_1 = 0.05, 0.3, 0.8$ và các đường nằm ngang $u_2 = 0.125, 0.375, 0.625, 0.875$. (b) Ảnh của chúng, 1000 cặp số chuẩn tắc độc lập. Các đường thẳng đứng đi tới các đường tròn bán kính $2.45$, $1.55$ và $0.67$, và các đường nằm ngang đi tới các tia dọc theo các đường chéo.
@@ -34,7 +34,7 @@ Phép biến đổi Box-Muller. (a) 1000 điểm đều trong hình vuông đơn
 
 ## Phương pháp tọa độ cực
 
-Sin và côsin tốn thời gian, và George Marsaglia cùng Thomas Bray tìm ra một cách tránh chúng năm 1964 [@marsaglia1964]. Một điểm đều trong hình tròn đơn vị có góc đều, và bình phương khoảng cách từ nó đến tâm có phân phối đều. Vậy chính điểm đó cho côsin, sin và một số đều cho bán kính.
+Sin và côsin tốn thời gian, và George Marsaglia cùng Thomas Bray tìm ra một cách tránh chúng năm 1964 [@marsaglia1964].
 
 ::: example ex:sim-polar-method (Một ví dụ mẫu: phương pháp tọa độ cực)
 Lấy $V_1$ và $V_2$ đều trên $(-1, 1)$, độc lập, cho đến khi $S = V_1^2 + V_2^2$ thỏa mãn $0 < S < 1$. Đây là phép loại bỏ từ hình vuông vào hình tròn, với tỉ lệ chấp nhận $\frac\pi4$. Sau đó trả về $Z_i = V_i \sqrt{-2 \ln S / S}$ với $i = 1, 2$. Với điều kiện được chấp nhận, $S$ có phân phối đều trên $(0, 1)$, và góc của điểm $(V_1, V_2)$ có phân phối đều và độc lập với $S$ (@exr:sim-polar-method). Vậy $V_1 / \sqrt S$ và $V_2 / \sqrt S$ là côsin và sin của một góc đều, và $\sqrt{-2 \ln S}$ là $R$ của @thm:box-muller với $U_1 = S$.

@@ -2,19 +2,17 @@
 title: Markov chains and the Metropolis algorithm
 ---
 
-The samplers so far make independent samples. For many laws this is too hard. Examples are the law of the positions of a thousand atoms in a gas, and the law of the parameters of a model given the data. Each has a density that a program can evaluate up to a constant. The space has a high dimension, and nobody knows a good envelope for rejection. In 1953 Nicholas Metropolis, Arianna Rosenbluth, Marshall Rosenbluth, Augusta Teller and Edward Teller found a way around this on one of the first computers [@metropolis1953]. Give up independence. Build a Markov chain whose stationary law is the target, and run it. The ergodic theorem of Chapter 12 does the rest.
+The samplers so far make independent samples. For many laws this is too hard. Such a law has a density that a program can evaluate up to a constant. The space has a high dimension, and nobody knows a good envelope for rejection. In 1953 Nicholas Metropolis, Arianna Rosenbluth, Marshall Rosenbluth, Augusta Teller and Edward Teller found a way around this on one of the first computers [@metropolis1953]. Give up independence. Build a Markov chain whose stationary law is the target, and run it. The ergodic theorem of Chapter 12 does the rest.
 
 ## Simulating a chain
 
-@alg:markov-simulate simulates a Markov chain with a given transition matrix: at each step it draws the next state from the row of the present state, by the table method of @sec:sim-discrete. For an irreducible chain on a finite set with the stationary law $\pi$, the ergodic theorem (@thm:markov-ergodic) says that for each function $f$,
-$$ \frac1n \sum_{t=0}^{n-1} f(X_t) \to \sum_{i} \pi(i) f(i) \quad \text{with probability 1} . $$
-So the path of the chain is a source of samples of $\pi$. If the chain is also aperiodic, then the law of $X_n$ converges to $\pi$ (@thm:markov-convergence), and a state late in the path is close to a sample of $\pi$.
+@alg:markov-simulate simulates a Markov chain by the table method of @sec:sim-discrete. For an irreducible chain on a finite set, the averages along the path converge to the means under the stationary law $\pi$ (@thm:markov-ergodic), so the path is a source of samples of $\pi$.
 
-The question is how to build a chain with a given stationary law. Detailed balance gives the answer: a law $\pi$ with $\pi(i) P(i, j) = \pi(j) P(j, i)$ for all $i, j$ is stationary for $P$ (@prop:detailed-balance-stationary).
+Detailed balance gives a way to build a chain with a given stationary law: a law $\pi$ with $\pi(i) P(i, j) = \pi(j) P(j, i)$ for all $i, j$ is stationary for $P$ (@prop:detailed-balance-stationary).
 
 ## The Metropolis chain
 
-Let $S$ be a finite set and $\pi$ a law on $S$ with $\pi(i) > 0$ for all $i$. Let $Q$ be a transition matrix on $S$ that is symmetric: $Q(i, j) = Q(j, i)$. We call $Q$ the proposal. It is a simple way to move, such as a step to a random neighbour, and it knows nothing about $\pi$.
+Let $S$ be a finite set and $\pi$ a law on $S$ with $\pi(i) > 0$ for all $i$. Let $Q$ be a transition matrix on $S$ that is symmetric: $Q(i, j) = Q(j, i)$. We call $Q$ the proposal.
 
 ::: algorithm alg:metropolis (The Metropolis algorithm)
 Input: a law $\pi$ on $S$, known up to a constant factor, a symmetric proposal $Q$, a start $x_0$ and a number $n$ of steps. Output: a path $x_0, x_1, \dots, x_n$.
@@ -26,7 +24,7 @@ Input: a law $\pi$ on $S$, known up to a constant factor, a symmetric proposal $
 5. Return $x_0, x_1, \dots, x_n$.
 :::
 
-Step 3 accepts with the probability $\min\big(1, \pi(j) / \pi(i)\big)$. A move up to a more probable state is always accepted. A move down is accepted with the ratio of the two probabilities. The algorithm uses only ratios of values of $\pi$, so a constant factor of $\pi$ cancels. This is the property that makes the method useful: the constant of a law on a huge set is a sum over the whole set, and nobody can compute it.
+Step 3 accepts with the probability $\min\big(1, \pi(j) / \pi(i)\big)$. The algorithm uses only ratios of values of $\pi$, so a constant factor of $\pi$ cancels.
 
 ::: theorem thm:metropolis-stationary (The Metropolis chain has the stationary law π)
 The path of @alg:metropolis is a Markov chain with the transition matrix
@@ -48,7 +46,7 @@ The theorem also holds with a proposal that is not symmetric if step 3 accepts w
 
 ## A chain on the real line
 
-The same algorithm runs on the real line, with a density $f$ in place of $\pi$. From the state $x$, propose $y = x + w (2V' - 1)$, a uniform point in $[x - w, x + w]$. This proposal is symmetric: the density of $y$ given $x$ is $\frac1{2w}$ on $|y - x| \le w$, the same as the density of $x$ given $y$. Accept $y$ with the probability $\min(1, f(y) / f(x))$. The proof of @thm:metropolis-stationary with integrals in place of sums shows that $f$ is stationary: if $X_0$ has the density $f$, so has $X_1$. We use this without the proof.
+The same algorithm runs on the real line, with a density $f$ in place of $\pi$. From the state $x$, propose $y = x + w (2V' - 1)$, a uniform point in $[x - w, x + w]$. This proposal is symmetric. Accept $y$ with the probability $\min(1, f(y) / f(x))$. The proof of @thm:metropolis-stationary with integrals in place of sums shows that $f$ is stationary. We use this without the proof.
 
 ::: example ex:sim-two-humps (A worked example: a density with two humps)
 Let $f(x) \propto e^{-(x - 2)^2/2} + e^{-(x + 2)^2/2}$, the mixture of $\mathcal N(-2, 1)$ and $\mathcal N(2, 1)$ with equal weights. Its mean is 0 and $\mathbb{E}[X^2] = 1 + 4 = 5$. The test of the package runs $2 \cdot 10^5$ steps from $x_0 = 0$ for three step sizes $w$, and drops the first 1000 states.
@@ -70,11 +68,11 @@ The Metropolis chain for the density with two humps at $-2$ and $2$, with unifor
 
 ## Error bars for a chain
 
-The states of a chain are dependent, so the standard error $s_n / \sqrt n$ of @def:monte-carlo-estimator is wrong for their average. Chapter 12 stated a central limit theorem for chains, in which the variance contains the correlations between $f(X_t)$ and $f(X_{t+s})$ for all lags $s$. For a chain that moves slowly these correlations are positive and large, and the true error is many times $s_n / \sqrt n$.
+The states of a chain are dependent, so the standard error $s_n / \sqrt n$ of @def:monte-carlo-estimator is wrong for their average. For a chain that moves slowly, the correlations between $f(X_t)$ and $f(X_{t+s})$ are positive and large, and the true error is many times $s_n / \sqrt n$.
 
 A simple remedy is the method of batch means. Cut the path of length $n$ into $b$ batches of length $n / b$, say $b = 20$. If the batches are much longer than the time that the chain needs to forget its state, their means are nearly independent. Then the standard error of the $b$ batch means, their sample standard deviation divided by $\sqrt b$, is an honest error bar. The function `BatchMeans` of the package computes it.
 
-For the runs of @ex:sim-two-humps, the naive standard error $s_n / \sqrt n$ is $0.0050$ for both step sizes. With 20 batches, the error bar is $0.0250$ for $w = 2.5$, five times larger, and $0.0957$ for $w = 0.5$, nineteen times larger. So the mean $0.145$ of the slow chain is within two of its honest standard errors of the true mean 0, and the naive error bar would call it a clear failure. The batch means of the slow chain swing between the two humps, and the error bar is wide, as it should be.
+For the runs of @ex:sim-two-humps, the naive standard error $s_n / \sqrt n$ is $0.0050$ for both step sizes. With 20 batches, the error bar is $0.0250$ for $w = 2.5$, five times larger, and $0.0957$ for $w = 0.5$, nineteen times larger. So the mean $0.145$ of the slow chain is within two of its honest standard errors of the true mean 0, and the naive error bar would call it a clear failure.
 
 ::: pitfall pit:sim-mcmc-no-mixing (A chain that has not mixed)
 A chain can look settled and still be wrong. Move the humps of @ex:sim-two-humps to $-4$ and $4$, take $w = 0.5$ and start at $x_0 = 4$. In 100 runs of $10^4$ steps each, 88 runs never entered the left half of the line, and their histograms look like a good normal law around 4. Nothing in such a path shows the other hump. With $w = 2.5$, 99 of the 100 runs crossed. Run several chains from different starts, compare their averages, and prefer proposals that can cross the gaps between the regions of high density.

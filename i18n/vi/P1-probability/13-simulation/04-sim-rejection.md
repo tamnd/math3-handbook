@@ -1,12 +1,12 @@
 ---
 title: Lấy mẫu loại bỏ
 source: content/P1-probability/13-simulation/04-sim-rejection.md
-source_hash: "71a627b1"
+source_hash: "1e631e2e"
 translator: agent
 reviewed_by: ""
 ---
 
-Phép biến đổi ngược cần hàm phân vị, và nhiều phân phối không có hàm phân vị ở dạng dùng được. Mật độ của phân phối $\operatorname{Beta}(2, 4)$ là đa thức $20 x (1 - x)^3$, nhưng hàm phân phối của nó là một đa thức bậc 5, và hàm ngược của nó không có công thức. Lấy mẫu loại bỏ chỉ cần mật độ, và một phân phối đơn giản hơn nằm phía trên nó. Ý tưởng này đã cũ: John von Neumann mô tả nó năm 1951, trong cùng bài báo với bộ sinh bình phương giữa của ông [@vonneumann1951].
+Phép biến đổi ngược cần hàm phân vị, và nhiều phân phối không có hàm phân vị ở dạng dùng được. Mật độ của phân phối $\operatorname{Beta}(2, 4)$ là đa thức $20 x (1 - x)^3$, nhưng hàm phân phối của nó là một đa thức bậc 5, và hàm ngược của nó không có công thức. Lấy mẫu loại bỏ chỉ cần mật độ, và một phân phối đơn giản hơn nằm phía trên nó.
 
 ## Bộ lấy mẫu
 
@@ -18,7 +18,7 @@ Hàm $M g$ là hàm bao. Vì cả $f$ và $g$ đều có tích phân bằng 1, $
 Cho $f$, $g$ và $M$ thỏa mãn @eq:sim-envelope. **Bộ lấy mẫu loại bỏ** cho $f$ với đề xuất $g$ lặp lại các bước sau: rút $Y$ với mật độ $g$ và $V$ đều trên $[0, 1]$, độc lập với $Y$ và với mọi lần rút trước đó. Nếu $V M g(Y) \le f(Y)$, bộ lấy mẫu chấp nhận và trả về $X = Y$. Nếu không, nó loại bỏ và bắt đầu lại. Chi phí $N$ của nó là số vòng cho đến lần chấp nhận đầu tiên.
 :::
 
-Hình ảnh đằng sau phương pháp là diện tích dưới một đồ thị. Điểm $(Y, V M g(Y))$ có phân phối đều dưới đồ thị của $M g$: tọa độ thứ nhất của nó có mật độ $g$, và khi biết tọa độ thứ nhất, chiều cao của nó có phân phối đều tới $M g(Y)$. Phép kiểm tra giữ lại các điểm dưới đồ thị của $f$. Các điểm này có phân phối đều dưới $f$, và tọa độ thứ nhất của một điểm đều dưới đồ thị của $f$ có mật độ $f$. @fig:rejection cho thấy các điểm.
+Điểm $(Y, V M g(Y))$ có phân phối đều dưới đồ thị của $M g$: tọa độ thứ nhất của nó có mật độ $g$, và khi biết tọa độ thứ nhất, chiều cao của nó có phân phối đều tới $M g(Y)$. Phép kiểm tra giữ lại các điểm dưới đồ thị của $f$. Các điểm này có phân phối đều dưới $f$, và tọa độ thứ nhất của một điểm đều dưới đồ thị của $f$ có mật độ $f$. @fig:rejection cho thấy các điểm.
 
 ::: figure fig:rejection {fig=p1-rejection width=1}
 Lấy mẫu loại bỏ cho $\operatorname{Beta}(2, 4)$, với $f(x) = 20 x (1 - x)^3$, từ mật độ đều $g = 1$ trên $[0, 1]$ với $M = 2.109375$, giá trị lớn nhất của $f$. (a) 600 đề xuất $(Y, V M)$. 279 điểm dưới $f$ được chấp nhận (tô đặc), các điểm khác bị loại bỏ (rỗng). Số lần chấp nhận kỳ vọng là $600 / M \approx 284$. (b) Tổ chức đồ của các giá trị được chấp nhận trong $10^4$ đề xuất, so với $f$.
@@ -46,8 +46,6 @@ $$ \mathbb{P}(N = k, \ X \le x) = \Big( 1 - \frac1M \Big)^{k-1} \frac{F(x)}{M} =
 Lấy tổng theo $k \ge 1$: $\mathbb{P}(X \le x) = F(x)$, đó là phần 2. Khi đó đẳng thức cuối cùng trở thành $\mathbb{P}(N = k, X \le x) = \mathbb{P}(N = k) \mathbb{P}(X \le x)$, và đây là tính độc lập của $N$ và $X$ (@thm:jd-independence-criterion).
 :::
 
-Phần 3 có một ứng dụng. Thời gian mà một bộ lấy mẫu loại bỏ tiêu tốn không nói gì về giá trị mà nó trả về, nên một vòng chậm không làm chệch mẫu.
-
 ::: algorithm alg:rejection (Lấy mẫu loại bỏ)
 Đầu vào: mật độ mục tiêu $f$, một mật độ đề xuất $g$ cùng một bộ lấy mẫu của nó, và $M$ với $f \le M g$. Đầu ra: một mẫu của $f$, và số vòng.
 
@@ -68,11 +66,11 @@ $$ \frac{f(x)}{g(x)} = \sqrt{\frac2\pi} \, e^{x - x^2/2} = \sqrt{\frac2\pi} \, e
 lớn nhất tại $x = 1$, nên $M = \sqrt{2e/\pi} \approx 1.3155$. Phép kiểm tra là $V \le e^{-(Y - 1)^2/2}$. Sau đó một dấu ngẫu nhiên, $+$ hoặc $-$ với xác suất $\frac12$ mỗi dấu, biến $|Z|$ thành $Z$. Tỉ lệ chấp nhận là $1/M \approx 0.760$. Phép thử của gói tìm được $0.7590$ trong $10^5$ mẫu, và các mẫu vượt qua phép kiểm định của @sec:sim-testing so với $\Phi$.
 :::
 
-Phép loại bỏ cũng dùng được khi $f$ chỉ được biết sai khác một hằng số. Cho $\tilde f = c f$ với một $c > 0$ chưa biết, và cho $\tilde f \le \tilde M g$. Phép kiểm tra $V \tilde M g(Y) \le \tilde f(Y)$ là phép kiểm tra của @def:rejection-sampler với $M = \tilde M / c$, nên bộ lấy mẫu là đúng. Chỉ có chi phí $\tilde M / c$ là chưa biết, và một lần chạy sẽ đo được nó. Thống kê Bayes luôn gặp những mật độ như vậy: mật độ của một tham số khi biết dữ liệu là một hàm đã biết chia cho một tích phân khó tính. @sec:sim-metropolis xử lý chúng bằng xích Markov.
+Phép loại bỏ cũng dùng được khi $f$ chỉ được biết sai khác một hằng số. Cho $\tilde f = c f$ với một $c > 0$ chưa biết, và cho $\tilde f \le \tilde M g$. Phép kiểm tra $V \tilde M g(Y) \le \tilde f(Y)$ là phép kiểm tra của @def:rejection-sampler với $M = \tilde M / c$, nên bộ lấy mẫu là đúng. Chỉ có chi phí $\tilde M / c$ là chưa biết, và một lần chạy sẽ đo được nó. @sec:sim-metropolis xử lý những mật độ như vậy bằng xích Markov.
 
 ## Điểm đều và cái giá của số chiều
 
-Để rút một điểm đều trong một miền $A$ nằm trong một hộp $B$, hãy rút các điểm đều trong $B$ cho đến khi có một điểm nằm trong $A$. Đây là phép loại bỏ với $f$ và $g$ là các mật độ đều của $A$ và $B$, và $M = \operatorname{vol}(B) / \operatorname{vol}(A)$. Với đĩa đơn vị trong hình vuông $[-1, 1]^2$, tỉ lệ chấp nhận là $\frac{\pi}{4} \approx 0.785$.
+Để rút một điểm đều trong một miền $A$ nằm trong một hộp $B$, hãy rút các điểm đều trong $B$ cho đến khi có một điểm nằm trong $A$. Đây là phép loại bỏ với $f$ và $g$ là các mật độ đều của $A$ và $B$, và $M = \operatorname{vol}(B) / \operatorname{vol}(A)$.
 
 Trong số chiều cao, cùng ý tưởng đó thất bại. Với quả cầu đơn vị trong hình lập phương $[-1, 1]^{10}$, tỉ lệ chấp nhận khoảng $0.0025$, và trong 20 chiều nó khoảng $2.5 \cdot 10^{-8}$, vì phần lớn thể tích của hình lập phương nằm ở các góc của nó. Thuật toán Metropolis của @sec:sim-metropolis là lối thoát thông thường.
 
