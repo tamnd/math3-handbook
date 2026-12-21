@@ -1,0 +1,12 @@
+key: matousekspencer1996
+type: article
+authors: [Jiří Matoušek, Joel Spencer]
+title: Discrepancy in arithmetic progressions
+journal: Journal of the American Mathematical Society
+volume: 9
+number: 1
+year: 1996
+pages: 195-204
+doi: 10.1090/S0894-0347-96-00175-0
+open: true
+note: Proves that the points 1 to n have a coloring by two colors in which every arithmetic progression has discrepancy of order at most the fourth root of n, which matches the lower bound of Roth.

@@ -1,0 +1,12 @@
+key: gorensteinzierler1961
+type: article
+authors: [Daniel Gorenstein, Neal Zierler]
+title: A class of error-correcting codes in p^m symbols
+journal: Journal of the Society for Industrial and Applied Mathematics
+volume: 9
+number: 2
+year: 1961
+pages: 207-214
+doi: 10.1137/0109020
+open: false
+note: Extends the BCH codes and their decoder by syndromes to alphabets of q = p^m symbols.

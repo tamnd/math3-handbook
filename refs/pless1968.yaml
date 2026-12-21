@@ -1,0 +1,12 @@
+key: pless1968
+type: article
+authors: [Vera Pless]
+title: On the uniqueness of the Golay codes
+journal: Journal of Combinatorial Theory
+volume: 5
+number: 3
+year: 1968
+pages: 215-228
+doi: 10.1016/s0021-9800(68)80067-5
+open: false
+note: Proves that the binary and ternary Golay codes are unique up to equivalence.

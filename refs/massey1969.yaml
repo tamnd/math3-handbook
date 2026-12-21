@@ -1,0 +1,12 @@
+key: massey1969
+type: article
+authors: [James L. Massey]
+title: Shift-register synthesis and BCH decoding
+journal: IEEE Transactions on Information Theory
+volume: 15
+number: 1
+year: 1969
+pages: 122-127
+doi: 10.1109/tit.1969.1054260
+open: false
+note: "Finds the shortest linear feedback shift register that generates a given sequence, and applies it to decode BCH codes."

@@ -1,0 +1,12 @@
+key: jansonrucinski2002
+type: article
+authors: [Svante Janson, Andrzej Ruciński]
+title: The infamous upper tail
+journal: Random Structures & Algorithms
+volume: 20
+number: 3
+year: 2002
+pages: 317-342
+doi: 10.1002/rsa.10031
+open: false
+note: Surveys the methods for the upper tail of subgraph counts in random graphs and compares their bounds.

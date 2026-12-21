@@ -1,0 +1,12 @@
+key: jarrett1979
+type: article
+authors: [R. G. Jarrett]
+title: A note on the intervals between coal-mining disasters
+journal: Biometrika
+volume: 66
+number: 1
+pages: 191-193
+year: 1979
+doi: 10.1093/biomet/66.1.191
+open: false
+note: Corrects and extends the list of explosions in British coal mines that killed 10 or more men, from 15 March 1851 to 22 March 1962, to 191 disasters. The R package boot holds the dates as the data set coal.

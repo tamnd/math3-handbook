@@ -1,0 +1,9 @@
+title: "Lý thuyết $L^2$ và đẳng thức Parseval"
+budget: 24
+concepts: [riesz-fischer-circle, sobolev-space-circle, bernstein-absolute-convergence, fourier-stieltjes-coefficient, positive-definite-sequence, herglotz-theorem]
+figures: [n8-ltwo-opening, n8-ltwo-fejer, n8-ltwo-isometry, n8-ltwo-sobolev, n8-ltwo-holder, n8-ltwo-measure, n8-ltwo-herglotz, n8-ltwo-bernoulli]
+sources: [parseval1806, riesz1907a, fischer1907, bernstein1914, herglotz1911, wiener1932, gelfand1941, steinshakarchi2003a, katznelson2004, mathlib2026]
+source: content/N8-fourier-analysis/03-l2-theory/chapter.yaml
+source_hash: "b9428d95"
+translator: agent
+reviewed_by: ""
