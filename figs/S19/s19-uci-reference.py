@@ -20,7 +20,7 @@ def reference(a):
     a.segment((0, 0), p150, color="accent", width=1.2)
     a.segment((0, 0), p30, color="muted")
     sweep(a, 150, r=0.22)
-    a.label(P(75, 0.38), "150^\\circ", color="accent", size="footnotesize")
+    a.label(P(62, 0.36), "150^\\circ", color="accent", size="footnotesize")
     a.angle((0, 0), p150, (-1, 0), r=26, color="ink")
     a.label(P(168, 0.56), "30^\\circ", size="footnotesize")
     a.segment(p150, p30, color="muted", dash="dotted")

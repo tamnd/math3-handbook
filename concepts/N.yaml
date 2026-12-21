@@ -7987,10 +7987,10 @@
 - id: weak-topology-normed
   term:
     en: weak topology of a normed space
-    vi: tô pô yếu của không gian định chuẩn
+    vi: tôpô yếu của không gian định chuẩn
   forms:
     en: [weak topology, weak topologies, weakly open, weakly closed]
-    vi: [tô pô yếu, mở yếu, đóng yếu]
+    vi: [tôpô yếu, mở yếu, đóng yếu]
   home: N7/07-weak-topologies/02-wtop-weak
   prerequisites: [normed-dual-space, initial-topology]
   mathlib: WeakSpace
@@ -8000,7 +8000,7 @@
     vi: hội tụ yếu trong không gian định chuẩn
   forms:
     en: [weakly convergent, weakly convergent sequence, weakly convergent sequences]
-    vi: [hội tụ yếu trong không gian định chuẩn]
+    vi: [hội tụ yếu, dãy hội tụ yếu, các dãy hội tụ yếu]
   home: N7/07-weak-topologies/02-wtop-weak
   prerequisites: [weak-topology-normed, top-net]
 - id: weakly-compact
@@ -8034,10 +8034,10 @@
 - id: weak-star-topology
   term:
     en: weak-star topology
-    vi: tô pô yếu sao
+    vi: tôpô yếu-sao
   forms:
     en: [weak-star topologies, weak-star convergence]
-    vi: [các tô pô yếu sao, hội tụ yếu sao]
+    vi: [các tôpô yếu-sao, hội tụ yếu-sao]
   home: N7/07-weak-topologies/04-wtop-weak-star
   prerequisites: [normed-dual-space, initial-topology, canonical-embedding-bidual]
   mathlib: WeakDual
