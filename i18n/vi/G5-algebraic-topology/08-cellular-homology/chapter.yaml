@@ -1,0 +1,9 @@
+title: "Đồng điều tế bào và đặc trưng Euler"
+budget: 36
+concepts: [sphere-map-degree, local-degree, cellular-chain-complex, cellular-homology, euler-characteristic-cw, cellular-map, cellular-approximation-theorem]
+figures: [g5-cell-opening, g5-cell-reflection, g5-cell-local-degree, g5-cell-rpn-boundary, g5-cell-cellular-diagram, g5-cell-genus-two, g5-cell-polyhedra, g5-cell-covering, g5-cell-hairy-ball]
+sources: [euler1758, poincare1895, poincare1899b, brouwer1911, hopf1926, hopf1927, hopf1935, whitehead1949, milnor1965, massey1991, hatcher2002, mathlib2026]
+source: content/G5-algebraic-topology/08-cellular-homology/chapter.yaml
+source_hash: "00000000"
+translator: agent
+reviewed_by: ""
