@@ -118,7 +118,7 @@ At $n = 0$ this is $2/\pi$. For odd $n$, both $1 \pm n$ are even, and each integ
 :::
 
 ::: solution exr:fser-sawtooth-leibniz
-1. The coefficients $(-1)^n i/n$ have $\sum 1/|n| = \infty$. In fact no theorem can give uniform convergence: the sums are continuous, and the sawtooth on $\mathbb{T}$ has a jump at $\pi$.
+1. The coefficients $(-1)^n i/n$ have $\sum 1/|n| = \infty$. In fact no theorem can give uniform convergence: the partial sums are continuous, and the sawtooth on $\mathbb{T}$ has a jump at $\pi$.
 2. At $\theta = \pi/2$ the term $\sin(n\pi/2)$ is $0$ for even $n$ and $(-1)^m$ for $n = 2m + 1$, where $(-1)^{n+1} = 1$. So the partial sums of $2 \sum (-1)^{n+1} \sin(n\pi/2)/n$ are twice those of $1 - \frac13 + \frac15 - \dots$, and they tend to $\pi/2$. The series of Leibniz has the sum $\pi/4$.
 :::
 
@@ -172,7 +172,7 @@ Integrate over $\theta$ with $d\theta/2\pi$ and use Tonelli's theorem and @eq:fs
 $$ R = \sum_{k = 1}^{K} f_k E_k - \sum_{k = 0}^{K - 1} f_{k+1} E_k = \sum_{k = 1}^{K} f_k E_k - \sum_{k = 1}^{K} f_{k+1} E_k , $$
 since the term $f_1 E_0$ equals $f_{K+1} E_K$. So $|R| \le \frac{1}{|n|} \sum_{k = 1}^{K} |f_k - f_{k+1}|$. The last term is $|f(\pi) - f(\theta_1)| = |f(-\pi) - f(\theta_1)|$, so the sum runs over the partition $-\pi < \theta_1 < \dots < \theta_K = \pi$ and is at most $W$. The Riemann sum estimate of the proof is unchanged, and $2\pi |\hat f(n)| \le W/|n|$.
 2. With $f(0) = f(\pm\pi) = 0$, the variation is $1 + 2 + 1 = 4$: from $0$ to $-1$ at $-\pi$, from $-1$ to $1$ through $0$, and from $1$ to $0$ at $\pi$. So $W/(2\pi |n|) = 2/(\pi |n|)$, which is $|\hat f(n)|$ for odd $n$.
-3. Let $\tilde g = g$ on $[-\pi, \pi)$ and $\tilde g(\pi) = g(-\pi)$. It has the same coefficients as $g$. In a sum for the variation of $\tilde g$, only the last term changes, by at most $|g(\pi) - g(-\pi)| \le V$. So $\tilde g$ has variation $W \le 2V$, and part 1 gives $|\hat g(n)| \le 2V/(2\pi |n|) = V/(\pi |n|)$.
+3. Let $\tilde g = g$ on $[-\pi, \pi)$ and $\tilde g(\pi) = g(-\pi)$. It has the same coefficients as $g$. In a variation sum of $\tilde g$ over a partition of $[-\pi, \pi]$, only the last term changes, by at most $|g(\pi) - g(-\pi)| \le V$. So $\tilde g$ has variation $W \le 2V$, and part 1 gives $|\hat g(n)| \le 2V/(2\pi |n|) = V/(\pi |n|)$.
 :::
 
 ::: solution exr:fser-odd-fourth
