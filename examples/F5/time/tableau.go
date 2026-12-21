@@ -34,7 +34,7 @@ func (tb *Tableau) Var(t, x, s int) int { return (t*(tb.T+1)+x)*len(tb.Syms) + s
 // N is the number of variables.
 func (tb *Tableau) N() int { return (tb.T + 1) * (tb.T + 1) * len(tb.Syms) }
 
-// OneWay runs m as a one-way machine (Section 7.6): a move left at cell 0
+// OneWay runs m as a one-way machine (thm:turm-one-way): a move left at cell 0
 // keeps the head at cell 0. It returns the number of steps and whether the
 // run halted within limit steps.
 func OneWay(m *tm.Machine, w string, limit int) (int, bool) {
