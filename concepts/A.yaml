@@ -6041,4 +6041,4 @@
     vi: [các đại số Lie nửa đơn]
   home: A9/03-nilpotent-solvable/08-nsol-semisimple
   prerequisites: [lie-radical]
-  mathlib: LieAlgebra.IsSemisimple
+  mathlib: LieAlgebra.HasTrivialRadical
