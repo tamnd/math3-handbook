@@ -2,7 +2,7 @@
 title: A curved boundary
 ---
 
-The rings of @fig:krn-opening are simulated data, made by the same program and the same seed as in @fig:kmc-rings. Each ring has 150 points at the radius 1 or 3, with normal noise of standard deviation 0.1 in the radius. We give the label $y_i = +1$ to the points $x_i \in \mathbb{R}^2$ of the inner ring and $y_i = -1$ to those of the outer ring. A second draw of 300 points with the seed 20261224 serves as test data.
+The rings of @fig:krn-opening are simulated data, made by the same program and the same seed as the rings of Chapter 7 in @fig:kmc-rings, if you have read it. Each ring has 150 points at the radius 1 or 3, with normal noise of standard deviation 0.1 in the radius. We give the label $y_i = +1$ to the points $x_i \in \mathbb{R}^2$ of the inner ring and $y_i = -1$ to those of the outer ring. A second draw of 300 points with the seed 20261224 serves as test data.
 
 ## No line separates the rings
 

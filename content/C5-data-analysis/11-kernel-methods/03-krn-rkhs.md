@@ -24,7 +24,7 @@ For the linear kernel $\langle x, y \rangle$ on $\mathbb{R}^p$, the space is the
 ## Evaluation is continuous
 
 ::: proposition prop:krn-evaluation (Evaluation is bounded by the norm)
-Let $\mathcal{H}$ be an RKHS with kernel $k$. For all $f, g \in \mathcal{H}$ and $x, y \in \mathcal{X}$,
+Let $\mathcal{H}$ be an RKHS with kernel $k$. For all $f \in \mathcal{H}$ and $x, y \in \mathcal{X}$,
 $$ |f(x)| \le \lVert f \rVert_{\mathcal{H}} \sqrt{k(x, x)} , \qquad |f(x) - f(y)| \le \lVert f \rVert_{\mathcal{H}} \sqrt{k(x, x) + k(y, y) - 2 k(x, y)} . $$
 So if $\lVert f_m - f \rVert_{\mathcal{H}} \to 0$, then $f_m(x) \to f(x)$ at each $x$, uniformly on each set where $k(x, x)$ is bounded.
 :::
@@ -52,14 +52,14 @@ and the last sum tends to 0 as $l \to \infty$. So $\lVert f_m \rVert_0^2 \le B \
 
 *The completion as functions.* Let $\widehat{\mathcal{H}}$ be the completion of the metric space $\mathcal{H}_0$, the classes of its Cauchy sequences (@thm:cmpl-completion-exists). Map the class of $(f_m)$ to the pointwise limit $f$. Two sequences in one class differ by a sequence with norms tending to 0, so they have the same limit by the bound. Two sequences with the same limit differ by a Cauchy sequence with limit 0, so they are in one class by the claim. So the map is well defined and one to one, and it is linear. Let $\mathcal{H}_k$ be its image, with $\langle f, g \rangle = \lim_m \langle f_m, g_m \rangle_0$. The limit exists, since by Cauchy-Schwarz
 $$ |\langle f_m, g_m \rangle_0 - \langle f_l, g_l \rangle_0| \le \lVert f_m - f_l \rVert_0 \lVert g_m \rVert_0 + \lVert f_l \rVert_0 \lVert g_m - g_l \rVert_0 . $$
-This is an inner product, with $\lVert f \rVert = \lim_m \lVert f_m \rVert_0$, the distance of the completion. So $\mathcal{H}_k$ is complete, and $\mathcal{H}_0$, the image of the constant sequences, is dense in it. For $f$ the limit of $(f_m)$, $\langle f, k(\cdot, x) \rangle = \lim_m \langle f_m, k(\cdot, x) \rangle_0 = \lim_m f_m(x) = f(x)$. So $\mathcal{H}_k$ is an RKHS with the kernel $k$.
+The limit does not depend on the representatives: if $(f'_m)$ is in the class of $(f_m)$, then $|\langle f_m - f'_m, g_m \rangle_0| \le \lVert f_m - f'_m \rVert_0 \lVert g_m \rVert_0 \to 0$, and in the same way for $g$. The limit is bilinear, symmetric and $\ge 0$, with $\lVert f \rVert = \lim_m \lVert f_m \rVert_0$, the distance of the completion. If $\lVert f \rVert = 0$, then the class of $(f_m)$ is the class of 0, so $f = 0$ because the map to functions is one to one. So this is an inner product, $\mathcal{H}_k$ is complete, and $\mathcal{H}_0$, the image of the constant sequences, is dense in it. For $f$ the limit of $(f_m)$, $\langle f, k(\cdot, x) \rangle = \lim_m \langle f_m, k(\cdot, x) \rangle_0 = \lim_m f_m(x) = f(x)$. So $\mathcal{H}_k$ is an RKHS with the kernel $k$.
 
 *Uniqueness.* Let $\mathcal{G}$ be an RKHS with the kernel $k$. It contains $\mathcal{H}_0$, with $\langle k(\cdot, x), k(\cdot, y) \rangle_{\mathcal{G}} = k(x, y)$, so with the inner product $\langle \cdot, \cdot \rangle_0$. A Cauchy sequence of $\mathcal{H}_0$ converges in $\mathcal{G}$, and by @prop:krn-evaluation its limit in $\mathcal{G}$ is its pointwise limit. So $\mathcal{G}$ contains $\mathcal{H}_k$ with the same inner product, and $\mathcal{H}_k$ is closed in $\mathcal{G}$, being complete. Let $g \in \mathcal{G}$, let $d$ be its distance to $\mathcal{H}_k$, and take $h_m \in \mathcal{H}_k$ with $\lVert g - h_m \rVert_{\mathcal{G}} \to d$. The parallelogram law gives
 $$ \tfrac14 \lVert h_m - h_l \rVert^2 = \tfrac12 \lVert g - h_m \rVert^2 + \tfrac12 \lVert g - h_l \rVert^2 - \big\lVert g - \tfrac12 (h_m + h_l) \big\rVert^2 \le \tfrac12 \lVert g - h_m \rVert^2 + \tfrac12 \lVert g - h_l \rVert^2 - d^2 , $$
 which tends to 0. So $h_m$ converges to some $h \in \mathcal{H}_k$ with $\lVert g - h \rVert = d$. For $u \in \mathcal{H}_k$ and real $t$, $\lVert g - h - t u \rVert^2 \ge d^2$, so $\langle g - h, u \rangle_{\mathcal{G}} = 0$. With $u = k(\cdot, x)$ this gives $(g - h)(x) = 0$ for each $x$. So $g = h \in \mathcal{H}_k$, and $\mathcal{G} = \mathcal{H}_k$.
 :::
 
-The theorem answers the question of @sec:krn-opening. A function $k$ is an inner product of some feature map exactly when it is a positive definite kernel, and $\varphi(x) = k(\cdot, x) \in \mathcal{H}_k$ is a feature map for it. This feature map is canonical, but not the only one: for the kernel of @eq:krn-lift the map $\varphi$ into $\mathbb{R}^3$ also works.
+The theorem answers the question of @sec:krn-opening. A function $k$ is an inner product of some feature map exactly when it is a positive definite kernel, and $\varphi(x) = k(\cdot, x) \in \mathcal{H}_k$ is a feature map for it.
 
 ## Mercer's theorem
 
@@ -77,7 +77,7 @@ Mercer proved the theorem in 1909 [@mercer1909]. It gives the feature map $\varp
 
 N6 calls a complete inner product space a Hilbert space and proves two facts about it that this section used in special cases. Each closed subspace has an orthogonal projection, which is the argument by the parallelogram law in the uniqueness part above. And each continuous linear functional $\ell$ has the form $\ell(f) = \langle f, g \rangle$ for one $g$, by the Riesz representation theorem.
 
-With these facts there is a shorter definition. An RKHS is a Hilbert space of functions on $\mathcal{X}$ in which each evaluation $f \mapsto f(x)$ is continuous. Riesz then gives the function $k(\cdot, x)$ that represents evaluation at $x$, and the reproducing property is its defining equation. @prop:krn-evaluation is the converse. The space $L^2[0, 1]$ of N6 is a Hilbert space but not an RKHS: its elements are classes of functions equal almost everywhere, so $f(x)$ has no meaning at a single point.
+With these facts there is a shorter definition. An RKHS is a Hilbert space of functions on $\mathcal{X}$ in which each evaluation $f \mapsto f(x)$ is continuous. Riesz then gives the function $k(\cdot, x)$ that represents evaluation at $x$, and the reproducing property is its defining equation. @prop:krn-evaluation is the converse.
 
 ::: check chk:krn-rkhs
 1. In the space of linear functions of the linear kernel, find $\lVert f \rVert_{\mathcal{H}}$ for $f(x) = 3 x_1 - 4 x_2$ on $\mathbb{R}^2$, and check @prop:krn-evaluation at $x = (1, 1)$.

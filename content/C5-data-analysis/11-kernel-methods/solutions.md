@@ -31,7 +31,7 @@ title: Solutions
 ::: answer chk:krn-svm
 1. 2, 0.5 and 0.
 2. The 8 support vectors. A point with margin above 1 keeps a margin above 1 after a small move, so the same $(f^*, \beta^*)$ and $\lambda^*$ still satisfy the KKT conditions.
-3. The step changes $\lambda_i$ by $y_i t$ and $\lambda_j$ by $-y_j t$, so $\sum_k \lambda_k y_k$ changes by $y_i^2 t - y_j^2 t = 0$. The start $\lambda = 0$ satisfies the equation.
+3. The step changes $\lambda_r$ by $y_r t$ and $\lambda_s$ by $-y_s t$, so $\sum_i \lambda_i y_i$ changes by $y_r^2 t - y_s^2 t = 0$. The start $\lambda = 0$ satisfies the equation.
 :::
 
 ::: answer chk:krn-kpca
@@ -59,7 +59,7 @@ $\langle x, y \rangle^2 = x_1^2 y_1^2 + 2 x_1 x_2 y_1 y_2 + x_2^2 y_2^2 = \langl
 :::
 
 ::: solution exr:krn-hinge-margin
-The margin is $(-1)(-0.3) = 0.3 > 0$, so the point is classified correctly. Its hinge loss is $1 - 0.3 = 0.7$. Its margin is below 1, so $\lambda^*_k = C$.
+The margin is $(-1)(-0.3) = 0.3 > 0$, so the point is classified correctly. Its hinge loss is $1 - 0.3 = 0.7$. Its margin is below 1, so $\lambda^*_i = C$.
 :::
 
 ::: solution exr:krn-not-kernel
@@ -97,9 +97,9 @@ This is a convex quadratic in $\beta$, least where $\mathbf{1}^{\mathsf T} A^{-1
 :::
 
 ::: solution exr:krn-svm-dual-direct
-With multipliers $\lambda_k, \eta_k \ge 0$ the Lagrangian is
-$$ \frac12 \lVert f \rVert_{\mathcal{H}}^2 + C \sum_k \xi_k - \sum_k \lambda_k \big(y_k (f(x_k) + \beta) - 1 + \xi_k\big) - \sum_k \eta_k \xi_k . $$
-Let $h = \sum_k \lambda_k y_k k(\cdot, x_k)$. By the reproducing property $\sum_k \lambda_k y_k f(x_k) = \langle f, h \rangle_{\mathcal{H}}$, so the terms with $f$ are $\frac12 \lVert f - h \rVert^2 - \frac12 \lVert h \rVert^2$, least at $f = h$. The terms with $\beta$ are $-\beta \sum_k \lambda_k y_k$, bounded below only if $\sum_k \lambda_k y_k = 0$. The terms with $\xi_k$ are $(C - \lambda_k - \eta_k) \xi_k$, bounded below only if $\lambda_k + \eta_k = C$, which with $\eta_k \ge 0$ gives $\lambda_k \le C$. The dual function is then $\sum_k \lambda_k - \frac12 \lVert h \rVert^2$, and $\lVert h \rVert^2 = \sum_{k, l} \lambda_k \lambda_l y_k y_l K_{kl}$ by @eq:krn-finite. Strong duality follows from Slater's condition, as in the proof of @thm:krn-svm-dual.
+With multipliers $\lambda_i, \eta_i \ge 0$ the Lagrangian is
+$$ \frac12 \lVert f \rVert_{\mathcal{H}}^2 + C \sum_i \xi_i - \sum_i \lambda_i \big(y_i (f(x_i) + \beta) - 1 + \xi_i\big) - \sum_i \eta_i \xi_i . $$
+Let $h = \sum_i \lambda_i y_i k(\cdot, x_i)$. By the reproducing property $\sum_i \lambda_i y_i f(x_i) = \langle f, h \rangle_{\mathcal{H}}$, so the terms with $f$ are $\frac12 \lVert f - h \rVert^2 - \frac12 \lVert h \rVert^2$, least at $f = h$. The terms with $\beta$ are $-\beta \sum_i \lambda_i y_i$, bounded below only if $\sum_i \lambda_i y_i = 0$. The terms with $\xi_i$ are $(C - \lambda_i - \eta_i) \xi_i$, bounded below only if $\lambda_i + \eta_i = C$, which with $\eta_i \ge 0$ gives $\lambda_i \le C$. The dual function is then $\sum_i \lambda_i - \frac12 \lVert h \rVert^2$, and $\lVert h \rVert^2 = \sum_{i, l} \lambda_i \lambda_l y_i y_l K_{il}$ by @eq:krn-finite. Strong duality follows from Slater's condition, as in the proof of @thm:krn-svm-dual.
 :::
 
 ::: solution exr:krn-aronszajn
@@ -119,7 +119,7 @@ Fit the deviations from the mean of the 294 cars and add the mean back. The test
 :::
 
 ::: hint exr:krn-smo-steps
-The dual objective is $\frac12 \sum_k \lambda_k (1 + G_k)$, so it costs $O(n)$ per step. Plot $\log_{10} \delta$ against the step.
+The dual objective is $\frac12 \sum_i \lambda_i (1 + G_i)$, so it costs $O(n)$ per step. Plot $\log_{10} \delta$ against the step.
 :::
 
 ::: solution exr:krn-lean-gram

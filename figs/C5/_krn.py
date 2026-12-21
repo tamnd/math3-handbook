@@ -73,9 +73,9 @@ def ridge_predict(x, alpha, m, s, t):
 # ------------------------------------------------------------------------------------------------ SVM
 
 def smo(K, y, C, tol=1e-9, maxit=10 ** 7):
-    """Sequential minimal optimization for the dual of the soft-margin SVM with the Gram matrix K. G_k is the
-    partial derivative 1 - y_k sum_l lam_l y_l K_kl of the dual objective. Each step takes the pair (i, j) with the
-    largest y_i G_i that may move up and the least y_j G_j that may move down, and stops when the gap is at most
+    """Sequential minimal optimization for the dual of the soft-margin SVM with the Gram matrix K. G_i is the
+    partial derivative 1 - y_i sum_l lam_l y_l K_il of the dual objective. Each step takes the pair (r, s) with the
+    largest y_r G_r that may move up and the least y_s G_s that may move down, and stops when the gap is at most
     tol. It returns the multipliers, the offset beta and the number of steps."""
     n = len(y)
     lam, G = np.zeros(n), np.ones(n)
@@ -84,16 +84,16 @@ def smo(K, y, C, tol=1e-9, maxit=10 ** 7):
         yG = y * G
         up = ((y > 0) & (lam < C)) | ((y < 0) & (lam > 0))
         lo = ((y > 0) & (lam > 0)) | ((y < 0) & (lam < C))
-        i = np.flatnonzero(up)[np.argmax(yG[up])]
-        j = np.flatnonzero(lo)[np.argmin(yG[lo])]
-        if yG[i] - yG[j] <= tol:
+        r = np.flatnonzero(up)[np.argmax(yG[up])]
+        s = np.flatnonzero(lo)[np.argmin(yG[lo])]
+        if yG[r] - yG[s] <= tol:
             break
-        a = K[i, i] + K[j, j] - 2 * K[i, j]
-        t = (yG[i] - yG[j]) / a if a > 0 else math.inf
-        t = min(t, C - lam[i] if y[i] > 0 else lam[i], lam[j] if y[j] > 0 else C - lam[j])
-        lam[i] += y[i] * t
-        lam[j] -= y[j] * t
-        G -= t * y * (K[:, i] - K[:, j])
+        a = K[r, r] + K[s, s] - 2 * K[r, s]
+        t = (yG[r] - yG[s]) / a if a > 0 else math.inf
+        t = min(t, C - lam[r] if y[r] > 0 else lam[r], lam[s] if y[s] > 0 else C - lam[s])
+        lam[r] += y[r] * t
+        lam[s] -= y[s] * t
+        G -= t * y * (K[:, r] - K[:, s])
         steps += 1
     yG = y * G
     free = (lam > 0) & (lam < C)

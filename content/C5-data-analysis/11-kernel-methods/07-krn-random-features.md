@@ -60,7 +60,7 @@ for i, x := range X {
 The Gaussian kernel $k(x, 0) = e^{-t^2/2}$ of width 1 at $x = (t, 0)$, $0 \le t \le 4$, and its estimates $\langle z(x), z(0) \rangle$ (seed 20261225). With 10 features the estimate falls to about $-0.85$. With 100 it lies 0.07 to 0.13 above the curve, and with 1000 within 0.05 of it.
 :::
 
-@exr:krn-tumour-cv compares random features with the exact kernel on the tumours. Chapter 10 of this volume studies random projections $x \mapsto G x$ by a Gaussian matrix $G$. The features above are such a projection followed by a shift and a cosine. Both chapters bound the error for one pair by an exponential tail and take a union bound over the pairs, so the dimension grows with $\ln n$.
+@exr:krn-tumour-cv compares random features with the exact kernel on the tumours. Chapter 10 of this volume studies random projections $x \mapsto G x$ by a Gaussian matrix $G$ (@def:jll-random-projection). The features above are such a projection followed by a shift and a cosine. Both chapters bound the error for one pair by an exponential tail and take a union bound over the pairs, as in @thm:jll-lemma, so the dimension grows with $\ln n$.
 
 ::: check chk:krn-random-features
 1. Why must the phases $b_j$ be random? Find $\mathbb{E} \langle z(x), z(y) \rangle$ when all $b_j = 0$.

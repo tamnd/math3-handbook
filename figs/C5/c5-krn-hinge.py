@@ -1,5 +1,5 @@
 """C5, Chapter 11, fig:krn-hinge. Four losses of a point as functions of its margin m = y f(x): the 0-1 loss, which is
-1 for m < 0 and 0 otherwise, the hinge loss max(0, 1 - m), the logistic loss log2(1 + e^(-m)) and the squared loss
+1 for m <= 0 and 0 otherwise, the hinge loss max(0, 1 - m), the logistic loss log2(1 + e^(-m)) and the squared loss
 (1 - m)^2. The hinge, logistic and squared losses lie on or above the 0-1 loss, and the hinge loss is 0 from
 m = 1 on. The program checks these facts on a grid and the values 2, 1.895 and 4 at m = -1."""
 
@@ -13,7 +13,7 @@ M = np.linspace(-2, 3, 501)
 
 
 def zero_one(m):
-    return 1.0 if m < 0 else 0.0
+    return 1.0 if m <= 0 else 0.0
 
 
 def hinge(m):
@@ -34,7 +34,7 @@ for m in M:
     if m >= 1:
         assert hinge(m) == 0
 assert (hinge(-1), round(logistic(-1), 3), squared(-1)) == (2, 1.895, 4)
-assert round(logistic(0), 12) == 1
+assert round(logistic(0), 12) == 1 and zero_one(0.0) == 1
 
 ALT = ("Four losses over the margin from -2 to 3. The 0-1 loss is a step from 1 down to 0 at margin 0. The hinge "
        "loss is a straight line falling to 0 at margin 1 and flat after it. The logistic loss is a smooth curve "

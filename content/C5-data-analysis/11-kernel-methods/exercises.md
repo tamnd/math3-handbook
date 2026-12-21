@@ -11,7 +11,7 @@ Show that $\langle x, y \rangle^2 = \langle \varphi(x), \varphi(y) \rangle$ on $
 :::
 
 ::: exercise exr:krn-hinge-margin {level=1}
-A training point with the label $-1$ has $f(x) + \beta = -0.3$. Is it classified correctly? Find its hinge loss, and the value of its multiplier $\lambda^*_k$ by @prop:krn-support-vectors.
+A training point with the label $-1$ has $f(x) + \beta = -0.3$. Is it classified correctly? Find its hinge loss, and the value of its multiplier $\lambda^*_i$ by @prop:krn-support-vectors.
 :::
 
 ::: exercise exr:krn-not-kernel {level=1}
@@ -47,7 +47,7 @@ Kernel ridge regression with an offset minimizes $\sum_i (y_i - f(x_i) - \beta)^
 :::
 
 ::: exercise exr:krn-svm-dual-direct {level=3}
-Derive @eq:krn-svm-dual without the points $a_k$. Write the Lagrangian of @eq:krn-soft-svm with the slacks $\xi_k$ in $\mathcal{H} \times \mathbb{R} \times \mathbb{R}^n$, and minimize it over $f$ by completing the square in $\mathcal{H}$.
+Derive @eq:krn-svm-dual without the points $a_i$. Write the Lagrangian of @eq:krn-soft-svm with the slacks $\xi_i$ in $\mathcal{H} \times \mathbb{R} \times \mathbb{R}^n$, and minimize it over $f$ by completing the square in $\mathcal{H}$.
 :::
 
 ::: exercise exr:krn-aronszajn {level=4 source=aronszajn1950}

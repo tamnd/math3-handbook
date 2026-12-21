@@ -1,6 +1,6 @@
 """C5, Chapter 11, fig:krn-kpca. The 300 simulated rings (seed 20261223) on their first two kernel principal
 components, the scores sqrt(mu_j) u_j of the centred Gaussian Gram matrix. Left, width sigma = 1: the eigenvalues
-41.64 and 34.55 carry 16.7 and 13.9 per cent of the trace, and the first component alone separates the rings, with
+41.64 and 34.55 carry 16.7 and 13.9 per cent of the trace, and the first component by itself separates the rings, with
 scores from 0.036 to 0.588 on the inner ring and from -0.441 to -0.279 on the outer ring. Right, sigma = 3: the
 first two eigenvalues 38.23 and 37.75 are nearly equal and the two components draw the rings again as two
 circles, one around the other. The program checks these numbers."""

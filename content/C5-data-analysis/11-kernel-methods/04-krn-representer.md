@@ -71,7 +71,7 @@ Gaussian kernel ridge fits of miles per gallon against horsepower for the 392 ca
 | 20 | 7057.8 | 20.67 |
 | 100 | 7568.3 | 22.23 |
 
-The residual sum of squares falls as the width shrinks, since a narrow bump can follow each group of cars with the same horsepower. To judge the widths fairly, we split the cars at random (seed 20261101) into 294 for fitting and 98 for testing, and refit on the 294. The test error is least for the width 20, whose fit resembles the spline of Chapter 2. Chapter 6 of this volume chooses such parameters by cross-validation.
+The residual sum of squares falls as the width shrinks. To judge the widths fairly, we split the cars at random (seed 20261101) into 294 for fitting and 98 for testing, and refit on the 294. The test error is least for the width 20, whose fit resembles the spline of Chapter 2. Chapter 6 of this volume chooses such parameters by cross-validation.
 
 The spline itself is a kernel method. Kimeldorf and Wahba showed that the function $f$ on $[a, b]$ that minimizes $\sum_i (y_i - f(x_i))^2 + \lambda \int_a^b f''(t)^2 \, dt$ is a natural cubic spline with knots at the data [@kimeldorf1971]. The penalty is the squared norm of an RKHS, up to an unpenalized line. Such a fit is called a smoothing spline.
 

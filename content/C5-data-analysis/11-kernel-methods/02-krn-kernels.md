@@ -53,7 +53,7 @@ Symmetry is clear in each part. Fix points $x_1, \dots, x_n$, a vector $c \in \m
 6. Let $F$ be the diagonal matrix with the entries $f(x_i)$. The Gram matrix is $F K_1 F$, and $c^{\mathsf T} F K_1 F c = (F c)^{\mathsf T} K_1 (F c) \ge 0$.
 :::
 
-Part 1 with $\varphi(x) = x$ shows that the linear kernel $\langle x, y \rangle$ on $\mathbb{R}^p$ is positive definite. Its Gram matrix is the Gram matrix $X X^{\mathsf T}$ of Chapter 1 (@def:dmx-gram). With parts 2 and 5, the polynomial kernel $(\langle x, y \rangle + c)^d$ is positive definite for $c \ge 0$ and each degree $d$. For $c = 0$ and $d = 2$ in the plane it is the inner product of the features $(x_1^2, \sqrt2 \, x_1 x_2, x_2^2)$, as @exr:krn-square-features shows.
+Part 1 with $\varphi(x) = x$ shows that the linear kernel $\langle x, y \rangle$ on $\mathbb{R}^p$ is positive definite. Its Gram matrix is the Gram matrix $X X^{\mathsf T}$ of Chapter 1 (@def:dmx-gram). With parts 2 and 5, the polynomial kernel $(\langle x, y \rangle + r)^d$ is positive definite for $r \ge 0$ and each degree $d$. For $r = 0$ and $d = 2$ in the plane it is the inner product of the features $(x_1^2, \sqrt2 \, x_1 x_2, x_2^2)$, as @exr:krn-square-features shows.
 
 ## The Gaussian kernel
 
@@ -81,14 +81,14 @@ The functions $x \mapsto k(x, y)$ on $[-2, 2]$ for $y = -1$, $0.5$ and $1$. (a) 
 
 ## The width
 
-The width sets what counts as near. For a feature map $\varphi$ of the Gaussian kernel, $\lVert \varphi(x) \rVert^2 = k(x, x) = 1$, so all the features lie on the unit sphere of the feature space, and
+The width sets what counts as near. For a feature map $\varphi$ of the Gaussian kernel, $k(x, x) = 1$ puts the features on the unit sphere, and
 $$ \lVert \varphi(x) - \varphi(y) \rVert^2 = k(x, x) + k(y, y) - 2 k(x, y) = 2 - 2 k(x, y) . $$
 Two points at distance much less than $\sigma$ have features close together. Two points at distance much more than $\sigma$ have nearly orthogonal features.
 
 @fig:krn-gram shows the Gram matrix of 40 points of the rings for three widths. As $\sigma \to 0$ it tends to the identity, and as $\sigma \to \infty$ to the matrix of all ones. Neither limit holds information about the data. A useful width lies between the distances within a group and the distances between groups.
 
 ::: figure fig:krn-gram {fig=c5-krn-gram width=0.95}
-The Gaussian Gram matrix of 40 points of the simulated rings, 20 of each ring, sorted by angle, for the widths $\sigma = 0.3$, 1 and 3. A cell is dark when the entry is near 1 and white when it is near 0. (a) $\sigma = 0.3$: a band along the diagonal, with all entries between the rings below $10^{-4}$. (b) $\sigma = 1$: the inner ring forms a dark block, and the largest entry between the rings is 0.285. (c) $\sigma = 3$: every entry is at least 0.377.
+The Gaussian Gram matrix of 40 points of the simulated rings, 20 of each ring, sorted by angle, for the widths $\sigma = 0.3$, 1 and 3. A cell is dark when the entry is near 1 and white when it is near 0. (a) $\sigma = 0.3$: a band along the diagonal, with all entries between the rings below $10^{-4}$. (b) $\sigma = 1$: the inner ring forms a darker block than the entries between the rings, and the largest entry between the rings is 0.285. (c) $\sigma = 3$: every entry between the rings is at least 0.377.
 :::
 
 ::: check chk:krn-kernels

@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-J. Mercer studied kernels of integral equations in 1909 and proved the expansion of @thm:krn-mercer [@mercer1909]. I. Schur proved the product theorem in 1911 [@schur1911], and S. Bochner described the shift invariant kernels as Fourier transforms of measures in 1932 [@bochner1932]. E. H. Moore developed positive definite kernels on general sets in the 1910s. N. Aronszajn collected the theory of reproducing kernels in 1950, with the construction of @thm:krn-moore-aronszajn and rules such as @exr:krn-aronszajn [@aronszajn1950].
+J. Mercer studied kernels of integral equations in 1909 and proved the expansion of @thm:krn-mercer [@mercer1909]. I. Schur proved the product theorem in 1911 [@schur1911], and S. Bochner described the shift invariant kernels as Fourier transforms of measures in 1932 [@bochner1932]. E. H. Moore developed positive definite kernels on general sets in the 1910s, as Aronszajn reports [@aronszajn1950]. N. Aronszajn collected the theory of reproducing kernels in 1950, with the construction of @thm:krn-moore-aronszajn and rules such as @exr:krn-aronszajn [@aronszajn1950].
 
 G. Kimeldorf and G. Wahba proved in 1971 that smoothing splines and other penalized fits in an RKHS are finite sums of kernel functions [@kimeldorf1971]. B. Schölkopf, R. Herbrich and A. Smola proved the general representer theorem of @thm:krn-representer in 2001 [@scholkopf2001].
 
