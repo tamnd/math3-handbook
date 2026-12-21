@@ -117,7 +117,7 @@ A cross-validated error is a mean of $k$ fold errors $e_j$, and their spread giv
 $$ \operatorname{se} = \frac{s_e}{\sqrt k} , $$
 where $s_e$ is the sample standard deviation of $e_1, \dots, e_k$. This ignores that the folds share training rows, so it is a rough guide. The one standard error rule takes the least cross-validated error and its standard error, and chooses the simplest model whose error is at most their sum. It prefers a simple model when the data cannot tell it from the best.
 
-We choose the weight of the lasso of the wines in this way. The grid has the 100 weights of Chapter 4, from $\lambda_{\max} = 0.39$ down to $\lambda_{\max}/1000$. The folds come from the seed 6. Each fold standardizes the measurements with the means and scales of its own training rows, so that the held-out rows take no part in the fit.
+We choose the weight of the lasso of the wines in this way (@fig:msel-cv-curve). The grid has the 100 weights of Chapter 4, from $\lambda_{\max} = 0.39$ down to $\lambda_{\max}/1000$. The folds come from the seed 6. Each fold standardizes the measurements with the means and scales of its own training rows, so that the held-out rows take no part in the fit.
 
 ::: figure fig:msel-cv-curve {fig=c5-msel-cv-curve width=0.85}
 The 10-fold cross-validated error of the lasso of the 1199 training wines against the weight, on a logarithmic scale that falls to the right, with bars of one standard error at every fourth weight. The horizontal dotted line is the least error plus its standard error. The vertical dotted lines mark the least error, at $\lambda = 0.0042$, and the choice of the one standard error rule, at $\lambda = 0.045$, where the curve first meets the horizontal line.

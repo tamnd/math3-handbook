@@ -10,7 +10,7 @@ A common analysis has many measurements and few rows. It first keeps the measure
 
 We simulate data without any signal. Each of 50 data sets, with the seeds 1 to 50, has 50 rows. The generator SplitMix64 with the seed of the set draws three things in this order. First comes a label 0 or 1 per row by a fair coin, then 1000 standard normal features per row, then the 10 folds of @alg:msel-kfold. The features are independent of the labels, so every classifier has the true error rate 1/2.
 
-The classifier is the nearest centroid rule: it assigns a row to the class whose mean of the kept features is nearer. It keeps the $m$ features with the largest difference of the two class means. We cross-validate it in two ways.
+The classifier is the nearest centroid rule: it assigns a row to the class whose mean of the kept features is nearer. It keeps the $m$ features with the largest difference of the two class means. We cross-validate it in two ways (@fig:msel-pitfall).
 
 - Outside: choose the $m$ features once on all 50 rows, then run 10-fold cross-validation of the rule on these features.
 - Inside: in each fold, choose the $m$ features on the 45 training rows of the fold, and measure the rule on the 5 rows held out.

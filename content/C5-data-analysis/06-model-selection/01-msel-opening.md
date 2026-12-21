@@ -31,7 +31,7 @@ A test set of $m$ new pairs estimates $\operatorname{Err}_{\mathcal T}$ by the m
 The polynomial fits of degree 1, 3 and 12 of the fuel economy on the horsepower, fitted to the 50 training cars (dark). The 342 test cars are grey. The curve of degree 12 bends toward single training cars, and between 180 and 200 horsepower it leaves the frame, with 433 miles per gallon at 195 horsepower.
 :::
 
-The training error falls at every step, from 25.4 at degree 1 to 17.2 at degree 12. It must fall: the columns of degree $d$ are among the columns of degree $d + 1$, so the larger fit can do whatever the smaller fit does. The test error falls from 24.5 at degree 1 to 19.1 at degree 2, and then rises at every step: 19.5 at degree 3, 5268 at degree 8 and $6.6 \cdot 10^{8}$ at degree 12.
+The training error falls at every step, from 25.4 at degree 1 to 17.2 at degree 12. It must fall: the columns of degree $d$ are among the columns of degree $d + 1$, so the larger fit can do whatever the smaller fit does. The test error falls from 24.5 at degree 1 to 19.1 at degree 2. Then it rises at every step: 19.5 at degree 3, 5268 at degree 8 and $6.6 \cdot 10^{8}$ at degree 12.
 
 The large errors come from the ends. At 200 horsepower, the largest value in the training data, the fits of degree 1, 3 and 12 give 6.8, 11.3 and 10.0 miles per gallon. Beyond it the curve of degree 12 falls to $-357781$ at 230 horsepower, and the ten cars above 200 horsepower carry most of its test error. Between the training cars it swings too: it reaches 433 at 195 horsepower, where no training car lies.
 
