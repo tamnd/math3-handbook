@@ -1,0 +1,5 @@
+title: "Adjoints and the spectrum of a bounded operator"
+budget: 32
+concepts: [hilbert-adjoint, banach-adjoint, spectrum-of-operator, resolvent-set, resolvent-of-operator, point-spectrum, continuous-spectrum, residual-spectrum, approximate-eigenvalue, numerical-range, spectral-radius-formula, spectral-mapping]
+figures: [n7-sptr-opening, n7-sptr-matrix, n7-sptr-shift-parts, n7-sptr-approximate, n7-sptr-circles, n7-sptr-gelfand, n7-sptr-numerical-range, n7-sptr-self-adjoint, n7-sptr-hardy]
+sources: [hilbert1906, riesz1918, toeplitz1918, hausdorff1919, vonneumann1930, gelfand1941, beurling1949, brezis2011, mathlib2026]
