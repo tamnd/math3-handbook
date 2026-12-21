@@ -26,7 +26,7 @@ This book does not define again what N4, G4 and the rest of its closure have def
 
 **Submanifolds and level sets.** A regular value $c$ of $F$ is a value at which $dF$ is onto at each point of $F^{-1}(c)$ (@def:sie-regular-value). Then $F^{-1}(c)$ is an embedded submanifold (@def:sie-embedded-submanifold, @thm:sie-regular-level-set). A point where $dF$ is not onto is a critical point of the smooth map (@def:sie-critical-point). Chapter 2 makes the positions of a constrained system a level set, and Chapter 10 makes the level sets of the integrals tori.
 
-**Lagrange multipliers.** N2 proved the rule of Lagrange multipliers for several constraints (@def:lagrange-multiplier, @thm:lagrange-several-constraints). Chapter 2 reads the multipliers as the forces of the constraints, and Chapter 3 uses them for constrained variational problems.
+**Lagrange multipliers.** N2 defined the Lagrange multipliers and the Lagrange function of a constrained problem (@def:lagrange-multiplier) and proved the multiplier rule for several constraints (@thm:lagrange-several-constraints). The Lagrange function is not the Lagrangian of Chapter 2. Chapter 2 reads the multipliers as the forces of the constraints, and Chapter 3 uses them for constrained variational problems.
 
 **Tangent and cotangent bundles.** The tangent bundle $TM$ holds the velocities at all points of $M$ (@def:tgt-tangent-bundle). The cotangent space $T_p^*M$ is the dual of $T_pM$, and its elements are the covectors (@def:tgt-cotangent-space). They form the cotangent bundle $T^*M$ (@def:tgt-cotangent-bundle). The Lagrangian lives on $TQ$ in Chapter 2, and the Hamiltonian function on $T^*Q$ in Chapter 7.
 
@@ -76,8 +76,8 @@ This book does not define again what N4, G4 and the rest of its closure have def
 
 Six systems run through the book.
 
-- **The pendulum** $H = p^2/2 - \cos q$. With the amplitude $\pi/2$ its period is $4K = 7.416299$, with $K = 1.854075$, against $2\pi = 6.283185$ for small swings. Its separatrix $p = \pm 2\cos(q/2)$ bounds the area 16, so the action on it is $16/(2\pi) = 8/\pi = 2.546479$. Chapters 1, 2, 3, 4, 5, 7, 8, 10 and 11 use it.
-- **The harmonic oscillator** $H = (p^2 + q^2)/2$. All its motions have the period $2\pi$. Chapters 1, 3, 4, 5, 7, 8, 9, 10 and 11 use it.
+- **The pendulum** $H = p^2/2 - \cos q$. With the amplitude $\pi/2$ its period is $4K = 7.416299$, with $K = 1.854075$, against $2\pi = 6.283185$ for small swings. Its separatrix $p = \pm 2\cos(q/2)$ bounds the area 16, so the action on it is $16/(2\pi) = 8/\pi = 2.546479$. Chapters 1, 2, 3, 4, 7, 8, 10 and 11 use it.
+- **The harmonic oscillator** $H = (p^2 + q^2)/2$. All its motions have the period $2\pi$. Chapters 3, 4, 5, 7, 8, 9, 10 and 11 use it.
 - **The Kepler orbit** with $GM = 1$ that starts at the distance 1 with the speed 1.2 at right angles. It has the energy $E = -0.28$, the semi-major axis $a = -1/(2E) = 1.785714$ and the eccentricity $e = 0.44$. Its period is $2\pi a^{3/2} = 14.9933$. Its distances from the center run from $a(1 - e) = 1$ to $a(1 + e) = 2.571429$. Chapters 1, 3, 5, 7, 8, 9 and 10 use it.
 - **The double pendulum** with equal masses and lengths and $g/l = 1$. Its configuration space is the torus $T^2$. Near the lowest position its normal frequencies are 0.765367 and 1.847759, the roots of $\nu^2 = 2 \mp \sqrt{2}$. Chapters 2, 4 and 10 use it.
 - **The free rigid body** with the principal moments $(I_1, I_2, I_3) = (1, 2, 3)$. Its configuration space is $SO(3)$. Rotations about the axes of the least and the largest moment are stable. A rotation with the angular velocity 1 about the middle axis is not: small errors grow like $e^{0.577350 \, t}$, where $0.577350 = 1/\sqrt{3}$. Chapters 2, 6 and 10 use it.

@@ -5,7 +5,7 @@ title: How to use this book
 Throw a stone with the speed 1.2 at right angles to the line to a star of mass $M$, from the distance 1, in units with $GM = 1$. The stone does not escape. Its energy is $1.2^2/2 - 1 = -0.28$, so it moves on an ellipse with the star at a focus. The ellipse has the semi-major axis 1.785714 and the eccentricity 0.44, and the stone returns after the time 14.9933. Why an ellipse, and why does the orbit close? N4 can integrate the equations of motion, and the numbers agree with the ellipse to many digits. It cannot say why. This book answers with the geometry of the equations. The laws of motion are equations on manifolds, a symmetry gives a conserved quantity, and enough conserved quantities force the motion onto a torus, where it is regular. @fig:c8-chapter-graph shows the eleven chapters of the book and how they depend on each other.
 
 ::: figure fig:c8-chapter-graph {fig=c8-front-chapter-graph width=0.95}
-The eleven chapters of this book in four parts, with short titles. The boxes of each part share a color. An arrow from one chapter to another says that the second chapter uses the first. A chapter also uses every chapter from which a path of arrows reaches it. A dashed arrow says that only some sections are used. Chapter 7 uses Sections 3.1 to 3.3, Chapter 9 uses Sections 8.1 to 8.3, and Chapter 10 uses Sections 9.1 to 9.4.
+The eleven chapters of this book in four parts, with short titles. The boxes of each part share a color. An arrow from one chapter to another says that the second chapter uses the first. A chapter also uses every chapter from which a path of solid arrows reaches it. Past a dashed arrow, you need only what the named sections use. A dashed arrow says that only some sections are used. Chapter 7 uses Sections 3.1 to 3.3, Chapter 9 uses Sections 8.1 to 8.3, and Chapter 10 uses Sections 9.1 to 9.4.
 :::
 
 ## Why read it
@@ -71,13 +71,13 @@ Run the program of a chapter after you have done a small case by hand. Then comp
 
 ## Notation
 
-$Q$ is the configuration manifold, of dimension $n$, with local coordinates $q = (q^1, \dots, q^n)$. $TQ$ is its tangent bundle, with velocities $v = q'$, and $T^*Q$ is its cotangent bundle, with momenta $p = (p_1, \dots, p_n)$. $L(q, v, t)$ is a Lagrangian and $H(q, p, t)$ a Hamiltonian function. $E$ is the energy, $T$ the kinetic energy and $U$ the potential energy, as in N4. $M$ is the angular momentum vector, $A$ the Runge-Lenz vector and $m$ a mass. The Legendre map is $FL \colon TQ \to T^*Q$.
+$Q$ is the configuration manifold, of dimension $n$, with local coordinates $q = (q^1, \dots, q^n)$. $TQ$ is its tangent bundle, with velocities $v = q'$, and $T^*Q$ is its cotangent bundle, with momenta $p = (p_1, \dots, p_n)$. $L(q, v, t)$ is a Lagrangian and $H(q, p, t)$ a Hamiltonian function. $E$ is the energy, $T$ the kinetic energy and $U$ the potential energy, which N4 writes $V$. $M$ is the angular momentum vector, $A$ the Runge-Lenz vector and $m$ a mass. The Legendre map is $FL \colon TQ \to T^*Q$.
 
 The tautological form is $\lambda = \sum p_i \, dq^i$, and the symplectic form is $\omega = -d\lambda = \sum dq^i \wedge dp_i$, as in G4, Section 8.8. The Hamiltonian vector field $X_H$ is fixed by $i_{X_H} \omega = dH$. This gives $q' = \partial H/\partial p$ and $p' = -\partial H/\partial q$, the sign of N4. The matrix $J$ has the blocks $0, I$ in the first row and $-I, 0$ in the second, as $J_m$ in A2. The Poisson bracket is
 $$\{f, g\} = \sum_{i=1}^n \left( \frac{\partial f}{\partial q^i} \frac{\partial g}{\partial p_i} - \frac{\partial f}{\partial p_i} \frac{\partial g}{\partial q^i} \right).$$
 So $df/dt = \{f, H\}$ along a motion, and $[X_f, X_g] = -X_{\{f, g\}}$ for the fields.
 
-The flow of a field is $\varphi_t$, as in G4. $R(t)$ is a rotation, $\mathbb{I}$ is the inertia tensor with the principal moments $I_1$, $I_2$, $I_3$, and $\Omega$ is the angular velocity in the body. In Chapters 10 and 11, $I = (I_1, \dots, I_n)$ are action variables, $\varphi$ are angle variables and $\nu(I)$ is the frequency vector. The bare symbol $\omega$ always means the symplectic form, so frequencies are written $\nu$. $S$ is a generating function or the Hamilton-Jacobi function. A reference such as "G4, Theorem 8.8" points to a result of G4.
+The flow of a field is $\varphi_t$, as in N4; G4 writes $\theta_t$. $R(t)$ is a rotation, $\mathbb{I}$ is the inertia tensor with the principal moments $I_1$, $I_2$, $I_3$, and $\Omega$ is the angular velocity in the body. In Chapters 10 and 11, $I = (I_1, \dots, I_n)$ are action variables, $\varphi$ are angle variables and $\nu(I)$ is the frequency vector. The bare symbol $\omega$ always means the symplectic form, so frequencies are written $\nu$. $S$ is a generating function or the Hamilton-Jacobi function. A reference such as "G4, Theorem 8.8" points to a result of G4.
 
 ## The four parts
 
@@ -95,7 +95,7 @@ You can read the book in order. The paths below are shorter, and each one leads 
 
 - The core, for every reader: Chapters 1 to 3.
 - The Lagrangian path: the core, then Chapters 4, 5 and 6.
-- The Hamiltonian path: Chapters 1 and 2, Sections 3.1 to 3.3, Chapter 7, Sections 8.1 to 8.3 and 9.1 to 9.4, and Chapter 10.
+- The Hamiltonian path: Chapters 1 and 2, Sections 3.1 to 3.3, Chapter 7, Sections 8.1 to 8.3 and 9.1 to 9.4, and Chapter 10. Read the definition of the action in Section 3.4 before Section 9.3.
 - The path to the milestone: Chapters 1, 2, 3, 5, 7 and 8, Sections 9.1 to 9.4, and Chapter 10. Section 8.4 uses the momentum map of Chapter 5.
 - The path to C14 Quantum Mechanics: the same as the path to the milestone. C14 uses the Hamiltonian function, the Poisson brackets, the momentum map of $SO(3)$ and the action variables.
 - The path to C18 Continuum Mechanics and Fields: Chapters 1 to 5 and 7.
