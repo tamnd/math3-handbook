@@ -32,7 +32,7 @@ for k in range(12):
     assert np.abs(speed - 1).max() < 1e-9 and np.abs(c - c[0]).max() < 1e-9
     if k == 0:
         assert np.abs(ys[:, 1] - V0).max() > 0.1
-    CURVES.append([X(u, v) for u, v in ys[::6, :2]])
+    CURVES.append([X(u, v) for u, v in ys[::9, :2]])
 ALT = ("A doughnut-shaped surface seen from above at an angle. From one point on its upper outer side, twelve "
        "curves of equal length run out in all directions; some wind over the top, some go round the outside, and "
        "some dive through the hole.")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.26pt" height="141.67pt" viewBox="0 0 362.26 141.67">
 <!-- figure g3-egr-pizza from figs/G3/g3-egr-pizza.py, function pizza; fig:egr-pizza -->
-<metadata id="m3-figure">{"name": "g3-egr-pizza", "source": "figs/G3/g3-egr-pizza.py", "function": "pizza", "labels": ["fig:egr-pizza"], "sha256": "7468833878d36bca28e5230ebba6af6ff8f23d439fa34d168734812314f01c2a", "alt": "Two panels, each with a pointed slice of pizza held at its wide curved crust. Left: the slice is flat across its width and its tip bends down. Right: the crust is curved into an arc, and the slice sticks straight out without bending down."}</metadata>
+<metadata id="m3-figure">{"name": "g3-egr-pizza", "source": "figs/G3/g3-egr-pizza.py", "function": "pizza", "labels": ["fig:egr-pizza"], "sha256": "fdcd51d90f285fc942b88f9069cac67970ebc0943a6b3a6d011fc4b1c88aaf4e", "alt": "Two panels, each with a pointed slice of pizza held at its wide curved crust. Left: the slice is flat across its width and its tip bends down. Right: the crust is curved into an arc, and the slice sticks straight out without bending down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

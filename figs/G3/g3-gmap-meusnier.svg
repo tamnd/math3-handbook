@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.88pt" height="190.73pt" viewBox="0 0 364.88 190.73">
 <!-- figure g3-gmap-meusnier from figs/G3/g3-gmap-meusnier.py, function meusnier; fig:gmap-meusnier -->
-<metadata id="m3-figure">{"name": "g3-gmap-meusnier", "source": "figs/G3/g3-gmap-meusnier.py", "function": "meusnier", "labels": ["fig:gmap-meusnier"], "sha256": "900b835d6aa376af025df1b92f13360ea4d6819d89a6a5487a716a075dba4362", "alt": "Two panels. Left: a bowl-shaped surface with three curves through its lowest point, all with the same horizontal tangent, cut by planes tilted at different angles; each curve has a circle that hugs it, and the three circles lie on a large wire sphere resting on the bowl. Right: the view along the common tangent, a circle with three chords from its lowest point, the circles seen edge on."}</metadata>
+<metadata id="m3-figure">{"name": "g3-gmap-meusnier", "source": "figs/G3/g3-gmap-meusnier.py", "function": "meusnier", "labels": ["fig:gmap-meusnier"], "sha256": "dbd847cb182e7115bed0e3f5487084d2319c5476fabb80a1816d38a232c6dd40", "alt": "Two panels. Left: a bowl-shaped surface with three curves through its lowest point, all with the same horizontal tangent, cut by planes tilted at different angles; each curve has a circle that hugs it, and the three circles lie on a large wire sphere resting on the bowl. Right: the view along the common tangent, a circle with three chords from its lowest point, the circles seen edge on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

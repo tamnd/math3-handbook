@@ -51,16 +51,16 @@ def torus_field(*axes):
     P = np.array([[x(u, v) for v in vs] for u in us])
     for ax, field in zip(axes, (x_u, x_v)):
         s = Scene(ax)
-        s.surface(P, color="accent", edge="light", width=0.03, k=(0.8, 0.97))
-        t = np.linspace(0, 2 * math.pi, 121)
+        s.surface(P, color="accent", edge="light", width=0.03, k=(0.8, 0.97), cull=1)
+        t = np.linspace(0, 2 * math.pi, 73)
         if field is x_u:
             for j in range(8):
                 v = 2 * math.pi * j / 8
-                s.curve([x(a, v) for a in t], color="accent", width=0.7, bias=0.06)
+                s.curve_front([x(a, v) for a in t], [normal(a, v) for a in t], color="accent", width=0.7, bias=0.06)
         else:
             for i in range(16):
                 u = 2 * math.pi * i / 16
-                s.curve([x(u, b) for b in t], color="accent", width=0.7, bias=0.06)
+                s.curve_front([x(u, b) for b in t], [normal(u, b) for b in t], color="accent", width=0.7, bias=0.06)
         for u, v in GRID:
             if normal(u, v) @ ax.camera.eye < 0.2:
                 continue

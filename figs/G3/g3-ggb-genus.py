@@ -27,7 +27,7 @@ def in_band(c, g):
 
 
 MESHES = []
-for g, h in ((0, 0.3), (1, 0.22), (2, 0.22), (3, 0.22)):
+for g, h in ((0, 0.45), (1, 0.36), (2, 0.36), (3, 0.36)):
     f, box = genus_surface(g, R, r)
     V, T = implicit_mesh(f, box, h)
     chi = euler(V, T)

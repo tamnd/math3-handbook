@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.95pt" height="166.84pt" viewBox="0 0 376.95 166.84">
 <!-- figure g3-gpc-polygons from figs/G3/g3-gpc-polygons.py, function polygons; fig:gpc-polygons -->
-<metadata id="m3-figure">{"name": "g3-gpc-polygons", "source": "figs/G3/g3-gpc-polygons.py", "function": "polygons", "labels": ["fig:gpc-polygons"], "sha256": "dce217fbaf63a9a72a0208cacedd360ef9974b6e892f1e5a956aa4e92484725d", "alt": "Two panels. Left: four regular polygons inside unit circles, a triangle, a square, a hexagon and a twelve-gon. Right: dots of the ratio Q against n from 3 to 24, rising from about 0.6 towards a dashed line at 1; four dots are larger."}</metadata>
+<metadata id="m3-figure">{"name": "g3-gpc-polygons", "source": "figs/G3/g3-gpc-polygons.py", "function": "polygons", "labels": ["fig:gpc-polygons"], "sha256": "67c7d0c4310dc1d4a0d5738729d65a14d2866fdb93f069416e9b2eea66d6e569", "alt": "Two panels. Left: four regular polygons inside unit circles, a triangle, a square, a hexagon and a twelve-gon. Right: dots of the ratio Q against n from 3 to 24, rising from about 0.6 towards a dashed line at 1; four dots are larger."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

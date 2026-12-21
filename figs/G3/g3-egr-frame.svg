@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.42pt" height="162.23pt" viewBox="0 0 368.42 162.23">
 <!-- figure g3-egr-frame from figs/G3/g3-egr-frame.py, function frame; fig:egr-frame -->
-<metadata id="m3-figure">{"name": "g3-egr-frame", "source": "figs/G3/g3-egr-frame.py", "function": "frame", "labels": ["fig:egr-frame"], "sha256": "90f84ececb614fafc323272a45d791e2b17b0a376f2fbeccb3f943cadd2c1ea3", "alt": "Two panels. Left: part of a torus with a curve running around it near the top; at five points of the curve three arrows show the frame: one along the curve, one across it toward the top, one standing out of the surface. Right: a graph over v of three curves: a flat line at zero, a wave that is positive for v between 0 and pi, and a curve that is lowest at v = 0."}</metadata>
+<metadata id="m3-figure">{"name": "g3-egr-frame", "source": "figs/G3/g3-egr-frame.py", "function": "frame", "labels": ["fig:egr-frame"], "sha256": "c002d338cd9724fe0b5f6c724179193b49ab53f2d993235e8cf0be2ba08f3077", "alt": "Two panels. Left: part of a torus with a curve running around it near the top; at five points of the curve three arrows show the frame: one along the curve, one across it toward the top, one standing out of the surface. Right: a graph over v of three curves: a flat line at zero, a wave that is positive for v between 0 and pi, and a curve that is lowest at v = 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

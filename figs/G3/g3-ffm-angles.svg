@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240.22pt" height="136.47pt" viewBox="0 0 240.22 136.47">
 <!-- figure g3-ffm-angles from figs/G3/g3-ffm-angles.py, function angles; fig:ffm-angles -->
-<metadata id="m3-figure">{"name": "g3-ffm-angles", "source": "figs/G3/g3-ffm-angles.py", "function": "angles", "labels": ["fig:ffm-angles"], "sha256": "2a301d827842b0edca61d8dc389e0e4fb69edfc9bd3c77772b8456a6823ec03f", "alt": "A curved surface like a saddle, with a flat parallelogram touching it at a point p. Two curves on the surface cross at p. Two arrows start at p along the curves and lie in the flat piece, and an arc between them marks the angle theta."}</metadata>
+<metadata id="m3-figure">{"name": "g3-ffm-angles", "source": "figs/G3/g3-ffm-angles.py", "function": "angles", "labels": ["fig:ffm-angles"], "sha256": "66c34f27257fcb835d7411a37ba5107e34be050a16fafddb03610f9795dc89f4", "alt": "A curved surface like a saddle, with a flat parallelogram touching it at a point p. Two curves on the surface cross at p. Two arrows start at p along the curves and lie in the flat piece, and an arc between them marks the angle theta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -160,10 +160,10 @@ def sine_gordon(a, b, c):
     S = XR[::step, ::step]
     s.surface(S, color="accent", edge="accent", width=0.05, k=(0.35, 0.85))
     for k in range(0, N + 1, 2 * step):
-        s.curve(XR[k, :], color="ink", width=0.4, bias=0.01)
-        s.curve(XR[:, k], color="ink", width=0.4, bias=0.01)
+        s.curve(XR[k, ::step], color="ink", width=0.4, bias=0.01)
+        s.curve(XR[::step, k], color="ink", width=0.4, bias=0.01)
     s.draw()
     s = Scene(c)
-    s.surface(grid(kuen, -4.5, 4.5, 0.1, math.pi - 0.1, 90, 48), color="accent", edge="accent", width=0.03,
+    s.surface(grid(kuen, -4.5, 4.5, 0.1, math.pi - 0.1, 60, 32), color="accent", edge="accent", width=0.03,
               k=(0.3, 0.9))
     s.draw()

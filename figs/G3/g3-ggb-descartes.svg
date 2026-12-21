@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="103.91pt" viewBox="0 0 377.57 103.91">
 <!-- figure g3-ggb-descartes from figs/G3/g3-ggb-descartes.py, function descartes; fig:ggb-descartes -->
-<metadata id="m3-figure">{"name": "g3-ggb-descartes", "source": "figs/G3/g3-ggb-descartes.py", "function": "descartes", "labels": ["fig:ggb-descartes"], "sha256": "6e735ea4b46914187e6fec452df227e75e54aba214277a69c9e34f46a9f0d01e", "alt": "Four panels. (a) A cube with the three squares at its front top corner shaded. (b) Three squares laid flat around one point, with a gap of a right angle, marked pi/2. (c) An icosahedron with the five triangles at one corner shaded. (d) Five equilateral triangles laid flat around one point, with a gap of 60 degrees, marked pi/3."}</metadata>
+<metadata id="m3-figure">{"name": "g3-ggb-descartes", "source": "figs/G3/g3-ggb-descartes.py", "function": "descartes", "labels": ["fig:ggb-descartes"], "sha256": "98cd4ea53e63e9e9804f7bee4a28d4695360265589e2db8b645ebd345580a874", "alt": "Four panels. (a) A cube with the three squares at its front top corner shaded. (b) Three squares laid flat around one point, with a gap of a right angle, marked pi/2. (c) An icosahedron with the five triangles at one corner shaded. (d) Five equilateral triangles laid flat around one point, with a gap of 60 degrees, marked pi/3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="161.81pt" viewBox="0 0 371.18 161.81">
 <!-- figure g3-lgb-polygon from figs/G3/g3-lgb-polygon.py, function polygon; fig:lgb-polygon -->
-<metadata id="m3-figure">{"name": "g3-lgb-polygon", "source": "figs/G3/g3-lgb-polygon.py", "function": "polygon", "labels": ["fig:lgb-polygon"], "sha256": "2b16b0442a73917f07f1d05e67f30e17b9c19861b95756e77a6c4183eafd59b3", "alt": "Two panels. Left: a four-sided region in the plane with slightly curved sides; at each corner two arrows show the direction of the side that ends there and of the side that starts there, and a small arc marks the turn between them. Right: the same region carried onto a saddle-shaped surface, with the same arrows at its corners."}</metadata>
+<metadata id="m3-figure">{"name": "g3-lgb-polygon", "source": "figs/G3/g3-lgb-polygon.py", "function": "polygon", "labels": ["fig:lgb-polygon"], "sha256": "0f55fe343d8d0b462c38df7336f3601ed21e8ec6d055fcf3ab02a1fb30ce4279", "alt": "Two panels. Left: a four-sided region in the plane with slightly curved sides; at each corner two arrows show the direction of the side that ends there and of the side that starts there, and a small arc marks the turn between them. Right: the same region carried onto a saddle-shaped surface, with the same arrows at its corners."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
