@@ -22,4 +22,9 @@ assert {F(k, 2) for k in range(1, 2)} & {F(k, 3) for k in range(1, 3)} == set()
 def units_differ(c):
     kid(c)
     strip(c, 2, 1, at=(0, 0), length=L, h=H, labels=[fr(1, 2), None])
+    n0 = len(c.items)
     strip(c, 3, 0, at=(0, -1.0), length=L, h=H, hatched={0}, labels=[fr(1, 3), None, None])
+    # The label 1/3 sits on the hatching: a halo keeps the hatch lines off the fraction.
+    for it in c.items[n0:]:
+        if it["kind"] == "label":
+            it["halo"] = True

@@ -1806,6 +1806,24 @@ N7 Chapter 4 (the Hahn-Banach theorem) chose these words. The registry gives phi
 | convex conjugate; subdifferential; optimal control | liên hợp lồi; dưới vi phân; điều khiển tối ưu |
 | well defined | xác định tốt |
 
+N7 Chapter 5 (Baire category at work) chose these words. The registry gives định lý Banach-Steinhaus, định lý ánh xạ mở cho không gian Banach, định lý toán tử ngược bị chặn, toán tử đóng, định lý đồ thị đóng and định lý Hellinger-Toeplitz.
+
+| English | Vietnamese |
+|---|---|
+| at work (chapter title) | trong thực hành |
+| uniformly bounded; pointwise bounded; bounded below | bị chặn đều; bị chặn theo từng điểm; bị chặn dưới |
+| converges strongly; converges in norm | hội tụ mạnh; hội tụ theo chuẩn |
+| graph norm; closable; domain | chuẩn đồ thị; đóng được; miền xác định |
+| secant; slope; difference quotient | cát tuyến; hệ số góc; tỉ sai phân |
+| quadrature rule; nodes; weights | công thức cầu phương; nút; trọng số |
+| trapezoid rule; Simpson's rule; Gauss rule; closed Newton-Cotes rule | công thức hình thang; công thức Simpson; công thức Gauss; công thức Newton-Cotes đóng |
+| Dirichlet kernel; Fejér kernel; Lebesgue constant | nhân Dirichlet; nhân Fejér; hằng số Lebesgue |
+| condensation of singularities | sự ngưng tụ các điểm kỳ dị |
+| separately continuous bilinear map | ánh xạ song tuyến tính liên tục theo từng biến |
+| successive approximation; local inverse; iterates | phép xấp xỉ liên tiếp; nghịch đảo địa phương; các phần tử lặp |
+| position operator; null set; step function | toán tử vị trí; tập có độ đo không; hàm bậc thang |
+| the numerical analysis volume C1 | cuốn C1 về giải tích số |
+
 ### 5.10 Probabilistic method (D4)
 
 The vi text of the D4 front and back matter chose these words, with the P1, P3, D3 and F2 words where they exist. The D4 chapters will make many of these words concepts, and then the registry term rules.
@@ -1893,6 +1911,8 @@ F7 Chapter 11 (identity types) chose these words. The registry gives kiểu đ�
 | univalent foundations; Rezk completion | nền tảng đơn trị; đầy đủ hóa Rezk |
 | formation, introduction, elimination, computation rule | quy tắc hình thành, đưa vào, khử, tính toán |
 | sort (Sort); the kernel checks | loại; nhân kiểm tra xét |
+| Link (section title) | Liên kết (as the other volumes; Chapters 5, 10 and 11 said Liên hệ) |
+| the kernel (Chapters 1 to 10) | nhân kiểm tra (they said hạt nhân) |
 
 F7 Chapter 12 (the Lean kernel) chose these words. The front and back matter now say nhân kiểm tra for the kernel. Tactic stays chiến thuật and elaborator stays bộ tinh chế, as in Chapters 1 to 10.
 

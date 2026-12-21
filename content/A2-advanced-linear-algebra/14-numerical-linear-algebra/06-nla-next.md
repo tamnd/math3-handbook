@@ -2,7 +2,7 @@
 title: Where to go next
 ---
 
-A2 is the second step of the algebra shelf, and many volumes start from it. @fig:nla-next-volumes shows the nine volumes of the roadmap that list A2 among their prerequisites, with their other prerequisites.
+A2 is the second step of the algebra shelf, and many volumes start from it. @fig:nla-next-volumes shows the eleven volumes of the roadmap that list A2 among their prerequisites, with their other prerequisites.
 
 ::: figure fig:nla-next-volumes {fig=a2-nla-next-volumes width=0.95}
 The volumes that build on A2, grouped by shelf, drawn from the roadmap tables of the handbook. Beside each volume are its other prerequisites.

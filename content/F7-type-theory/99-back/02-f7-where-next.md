@@ -16,6 +16,10 @@ Chapter 11 read a proof of an equality as a path, and stated the univalence axio
 
 Chapter 12 read the kernel of Lean and the axioms that a theorem uses. F24 is about the other end: how a large project of formal mathematics is designed, planned and checked, with Mathlib as the main example. It needs A10 Homological Algebra as well.
 
+## F3 Set Theory
+
+The Link sections of Chapters 10 and 13 named ZFC, the cumulative hierarchy and inaccessible cardinals, and Chapter 13 placed the type theories of this book among the set theories. F3 develops these from the axioms: ordinals and cardinals, the axiom of choice, and the cumulative hierarchy, in which the stage at an inaccessible cardinal is a model of ZFC. Its last chapter reads sets in Lean.
+
 ## F6 Category Theory
 
 The Link sections of Chapters 3, 5 and 11 named cartesian closed categories, natural transformations and equivalences of categories. F6 develops them in full. The simply typed λ-calculus is the internal language of a cartesian closed category, and the free theorems of Chapter 5 are natural transformations. F10 Topos Theory, which builds on F6, studies the toposes, categories with an internal logic in which you can reason as with sets.

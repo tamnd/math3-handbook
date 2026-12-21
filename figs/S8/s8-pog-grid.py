@@ -43,7 +43,7 @@ def across(c):
     board(c, 5, 4)
     route(c, (3, 2))
     spot(c, (3, 2), "(3, 2)", pos="above right", size="large")
-    c.text((0, 0), "origin", pos="below right", size="footnotesize", gap=9)
+    c.text((0, -0.15), "origin", pos="below right", size="footnotesize", gap=9)  # below the tick numbers
 
 
 @figure("s8-pog-swap", size=(3.6, 3.0))

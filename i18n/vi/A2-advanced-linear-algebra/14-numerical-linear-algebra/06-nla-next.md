@@ -1,12 +1,12 @@
 ---
 title: Đi tiếp từ đây
 source: content/A2-advanced-linear-algebra/14-numerical-linear-algebra/06-nla-next.md
-source_hash: "a2a69bc6"
+source_hash: "2777496c"
 translator: agent
 reviewed_by: ""
 ---
 
-A2 là bước thứ hai của kệ đại số, và nhiều tập sách bắt đầu từ nó. @fig:nla-next-volumes cho thấy chín tập sách trong lộ trình có A2 nằm trong danh sách kiến thức cần có, cùng với các kiến thức cần có khác của chúng.
+A2 là bước thứ hai của kệ đại số, và nhiều tập sách bắt đầu từ nó. @fig:nla-next-volumes cho thấy mười một tập sách trong lộ trình có A2 nằm trong danh sách kiến thức cần có, cùng với các kiến thức cần có khác của chúng.
 
 ::: figure fig:nla-next-volumes {fig=a2-nla-next-volumes width=0.95}
 Các tập sách xây dựng trên A2, nhóm theo kệ, lấy từ các bảng lộ trình của bộ sổ tay. Bên cạnh mỗi tập là các kiến thức cần có khác của nó.

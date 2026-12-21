@@ -1,7 +1,7 @@
 ---
 title: Chặn Hasse
 source: content/T4-elliptic-curves/06-curves-finite-fields/03-ecff-hasse.md
-source_hash: "378978a2"
+source_hash: "1f17349c"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Cho $E$ là một đường cong eliptic trên $\mathbb{F}_q$ và $\psi$, $\chi$
 :::
 
 ::: proof
-Chương 9 chứng minh các sự kiện này. Xem [@silverman2009, Sections III.4 to III.6] cho (a), (c) và (d), và [@silverman2009, Section III.5] cho tính tách được của $r + s\varphi$ trong (b).
+Chương 9 chứng minh các sự kiện này từ ba kết quả được trích dẫn: đối ngẫu của một đẳng giống không tách được, quy tắc tổng $\widehat{\psi + \chi} = \hat{\psi} + \hat{\chi}$, và tác động của một tổng lên vi phân bất biến. Xem [@silverman2009, Sections III.4 to III.6] cho (a), (c) và (d), và [@silverman2009, Section III.5] cho tính tách được của $r + s\varphi$ trong (b).
 :::
 
 ## Bậc như một dạng toàn phương
