@@ -37,6 +37,8 @@ Simulated data with $f(x) = e^x \cos 4x$ and $\sigma = 0.5$, 50 points from the 
 
 At degree 0 the squared bias is 1.02 and the variance is 0.005. At degree 5 the squared bias is 0.0019 and the variance 0.038, and their sum 0.040 is the least. At degree 12 the variance is 0.399. Over the 50 design points the mean variance of degree $d$ is exactly $\sigma^2 (d + 1)/50$, as the second question of the check below shows. For $d \ge 1$ the grid gives more, because it reaches the ends of $[-1, 1]$, where the points are sparse and the polynomials swing.
 
+Ridge regression on the powers $1, x, \dots, x^{12}$, with the constant not penalized, makes the same trade with a continuous weight. At $\lambda = 0$ it is the fit of degree 12. Over $\lambda = 10^{k/4}$ for $k = -40, \dots, 12$ the sum is least at $\lambda = 0.01$, with the squared bias 0.0053 and the variance 0.051, a sum of 0.057. At $\lambda = 1$ the squared bias is 0.17 and the variance 0.022.
+
 ## Nearest neighbours
 
 The k-nearest neighbour regression with $k \le n$ predicts at $x_0$ the mean of the responses at the $k$ design points nearest to $x_0$. Call their set $N_k(x_0)$, and break ties by the order of the rows. The size $k$ plays the part of the degree, with the order reversed: a small $k$ gives a flexible fit.

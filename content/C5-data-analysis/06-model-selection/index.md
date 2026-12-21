@@ -2,7 +2,7 @@
 title: Model selection and cross-validation
 ---
 
-Which polynomial in the horsepower predicts the fuel economy of a car best? Here we fit polynomials to 50 cars and measure each fit on the other 342 (@fig:msel-opening). The error on the 50 cars falls with every degree. The error on the new cars is least at degree 2 and then grows without bound.
+Which polynomial in the horsepower predicts the fuel economy of a car best? Here we fit polynomials to 50 cars and measure each fit on the other 342 (@fig:msel-opening). The error on the 50 cars falls with every degree. The error on the new cars is least at degree 2 and then grows fast.
 
 ::: figure fig:msel-opening {fig=c5-msel-opening width=0.85}
 The training error and the test error of the polynomial fits of degree 1 to 12 of the fuel economy on the horsepower, on a scale of powers of ten. The fits use 50 training cars and are measured on the other 342 cars. The training error falls from 25.4 to 17.2. The test error is least at degree 2, 19.1, and reaches 5268 at degree 8 and $6.6 \cdot 10^{8}$ at degree 12.

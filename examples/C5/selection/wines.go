@@ -131,6 +131,72 @@ func LassoCV(dir string, grid []float64, k int, seed uint64, tol float64) (cv, s
 	return cv, se, nil
 }
 
+// RidgeFoldCV returns the k-fold cross-validated errors of ridge regression with an unpenalized intercept of the
+// training wines at each weight of lams, with folds from the seed. Each fold standardizes the measurements with the
+// means and scales (divisor n) of its own training rows, as LassoCV does, so the held-out rows take no part in it.
+func RidgeFoldCV(dir string, lams []float64, k int, seed uint64) ([]float64, error) {
+	X, y, err := rawWines(dir)
+	if err != nil {
+		return nil, err
+	}
+	n, p := len(y), len(X[0])
+	fold := Folds(n, k, seed)
+	cv := make([]float64, len(lams))
+	for j := range k {
+		var tr, va []int
+		for i, f := range fold {
+			if f == j {
+				va = append(va, i)
+			} else {
+				tr = append(tr, i)
+			}
+		}
+		m := float64(len(tr))
+		mu, sc := make([]float64, p), make([]float64, p)
+		for _, i := range tr {
+			for c := range p {
+				mu[c] += X[i][c] / m
+			}
+		}
+		for _, i := range tr {
+			for c := range p {
+				sc[c] += (X[i][c] - mu[c]) * (X[i][c] - mu[c]) / m
+			}
+		}
+		row := func(i int) []float64 {
+			v := make([]float64, p+1)
+			v[0] = 1
+			for c := range p {
+				v[c+1] = (X[i][c] - mu[c]) / math.Sqrt(sc[c])
+			}
+			return v
+		}
+		Xt := mat.New(len(tr), p+1)
+		yt := make([]float64, len(tr))
+		for r, i := range tr {
+			copy(Xt.Row(r), row(i))
+			yt[r] = y[i]
+		}
+		G, rhs := mat.Mul(Xt.T(), Xt), Xt.MulTVec(yt)
+		for l, lam := range lams {
+			A := G.Copy()
+			for c := 1; c <= p; c++ {
+				A.Set(c, c, A.At(c, c)+lam)
+			}
+			lu, err := mat.Factor(A)
+			if err != nil {
+				return nil, err
+			}
+			b := lu.Solve(rhs)
+			for _, i := range va {
+				e := y[i] - mat.Dot(row(i), b)
+				cv[l] += e * e / float64(n)
+			}
+		}
+	}
+	return cv, nil
+}
+
 // design returns [1 Z] for the standardized training wines.
 func design(q *shrink.Problem) *mat.Dense {
 	X := mat.New(q.N, q.P+1)
@@ -191,9 +257,10 @@ func Bootstrap(q *shrink.Problem, B int, seed uint64) Boot {
 	return out
 }
 
-// RidgeCV returns the 10-fold (folds from the seed), the leave-one-out and the generalized cross-validated errors
-// of ridge regression with an unpenalized intercept on the standardized training wines, at the weight lam.
-func RidgeCV(q *shrink.Problem, lam float64, seed uint64) (cv, loo, gcv float64, err error) {
+// RidgeCV returns the leave-one-out and the generalized cross-validated errors of ridge regression with an
+// unpenalized intercept on the training wines standardized once, at the weight lam. Both use one fit to all rows;
+// the scaling uses the measurements only, not the quality.
+func RidgeCV(q *shrink.Problem, lam float64) (loo, gcv float64, err error) {
 	X := design(q)
 	omega := make([]float64, X.Cols)
 	for j := 1; j < X.Cols; j++ {
@@ -201,30 +268,12 @@ func RidgeCV(q *shrink.Problem, lam float64, seed uint64) (cv, loo, gcv float64,
 	}
 	f, err := FitPenalized(X, q.Y, lam, omega)
 	if err != nil {
-		return 0, 0, 0, err
+		return 0, 0, err
 	}
 	_, loo = LOOShortcut(q.Y, f.Fitted, f.Diag)
 	tr := 0.0
 	for _, s := range f.Diag {
 		tr += s
 	}
-	gcv = GCV(q.Y, f.Fitted, tr)
-	cv, _ = KFold(Folds(q.N, KFolds, seed), KFolds, func(train []int) func(int) float64 {
-		Xt := mat.New(len(train), X.Cols)
-		yt := make([]float64, len(train))
-		for k, i := range train {
-			copy(Xt.Row(k), X.Row(i))
-			yt[k] = q.Y[i]
-		}
-		g, e := FitPenalized(Xt, yt, lam, omega)
-		if e != nil {
-			err = e
-			return func(int) float64 { return math.NaN() }
-		}
-		return func(i int) float64 {
-			r := q.Y[i] - mat.Dot(X.Row(i), g.Beta)
-			return r * r
-		}
-	})
-	return cv, loo, gcv, err
+	return loo, GCV(q.Y, f.Fitted, tr), nil
 }

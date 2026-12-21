@@ -101,7 +101,7 @@ example (y c m : ℝ) :
 :::
 
 ::: solution exr:msel-ridge-cv
-The test `TestRidgeCV` computes the three curves. 10-fold cross-validation chooses $\lambda = 39.8$, with $\operatorname{df}(\lambda) = 10.12$ and the error 0.4225. Leave-one-out chooses $\lambda = 44.7$, with $\operatorname{df}(\lambda) = 10.03$ and the error 0.4215. GCV chooses $\lambda = 35.5$, with $\operatorname{df}(\lambda) = 10.20$ and the error 0.4199, the same weight as $C_p$ in @sec:msel-optimism. All three choices have the test error 0.433. With 1199 rows the three estimates are close, and they choose almost the same fit.
+The test `TestRidgeCV` computes the three curves. 10-fold cross-validation chooses $\lambda = 39.8$, with $\operatorname{df}(\lambda) = 10.12$ and the error 0.4225. Leave-one-out chooses $\lambda = 44.7$, with $\operatorname{df}(\lambda) = 10.03$ and the error 0.4215. GCV chooses $\lambda = 35.5$, with $\operatorname{df}(\lambda) = 10.20$ and the error 0.4199, the same weight as $C_p$ in @sec:msel-optimism. All three choices have the test error 0.433. Leave-one-out and GCV use the scaling of all 1199 wines, which uses only the measurements, and the 10-fold choice is the same under both scalings. With 1199 rows the three estimates are close, and they choose almost the same fit.
 :::
 
 ::: solution exr:msel-cars-folds
@@ -134,12 +134,12 @@ using $u^{\mathsf T} X^{\mathsf T} y = x_i^{\mathsf T} \hat b = \hat y_i$ and $u
 ::: solution exr:msel-aic
 1. Expand $\ell$ about $\hat\theta$, where $\nabla\ell(\hat\theta) = 0$: $\ell(\theta_0) \approx \ell(\hat\theta) - \frac12 (\hat\theta - \theta_0)^{\mathsf T} J_n (\hat\theta - \theta_0)$, with $J_n = -\nabla^2 \ell \approx nI$ by the law of large numbers.
 2. $T(\theta) = -2n E\log f_\theta(Z)$ has the gradient 0 at $\theta_0$, since $\theta_0$ minimizes $D(g \,\|\, f_\theta)$, and the Hessian $2nI$. A second-order expansion gives the claim.
-3. By @thm:mle-asymptotic-normal, $\sqrt n(\hat\theta - \theta_0)$ tends in law to $N(0, I^{-1})$, so $n(\hat\theta - \theta_0)^{\mathsf T} I (\hat\theta - \theta_0)$ tends to $\chi^2_p$, with the mean $p$. With convergence of the means, $E[-2\ell(\hat\theta)] = T(\theta_0) - p + o(1)$ and $E\,T(\hat\theta) = T(\theta_0) + p + o(1)$. Subtract.
+3. By the several-parameter form of @thm:mle-asymptotic-normal in @sec:mle-asymptotic, $\sqrt n(\hat\theta - \theta_0)$ tends in law to $N(0, I^{-1})$, so $n(\hat\theta - \theta_0)^{\mathsf T} I (\hat\theta - \theta_0)$ tends to $\chi^2_p$, with the mean $p$. By parts 1 and 2 the differences $2\ell(\hat\theta) - 2\ell(\theta_0)$ and $T(\hat\theta) - T(\theta_0)$ differ from this form by terms that tend to 0 in probability, so they have the same limit law. By the assumption of @thm:msel-aic their means converge to $p$, so $E[-2\ell(\hat\theta)] = T(\theta_0) - p + o(1)$ and $E\,T(\hat\theta) = T(\theta_0) + p + o(1)$. Subtract.
 4. Now $\sqrt n(\hat\theta - \theta^*)$ tends to $N(0, J^{-1} K J^{-1})$, and each quadratic form with the matrix $J$ has the limit mean $\operatorname{tr}(J \cdot J^{-1} K J^{-1}) = \operatorname{tr}(J^{-1} K)$. In a correct model $K = J = I$ and the penalty is $2p$ again.
 :::
 
 ::: solution exr:msel-ambroise
 1. With thousands of noise genes and few tissues, some genes separate the two classes of the given tissues by chance. Selection on all tissues finds them, and they also separate the held-out tissues, because those tissues took part in the selection. @fig:msel-pitfall shows the error falling to 0.010 with 100 of 1000 features.
-2. Inside the folds: for each fold, select the genes and fit the rule on the other tissues, and count the errors on the fold. Bootstrap: for each sample, select the genes and fit the rule on the sample only, and measure it on the tissues that the sample misses; then combine with the training error by the .632+ weights. In both, the held-out tissues are used only to count errors.
+2. Inside the folds: for each fold, select the genes and fit the rule on the other tissues, and count the errors on the fold. Bootstrap: for each sample, select the genes and fit the rule on the sample only, and measure it on the tissues that the sample misses; then combine with the training error by the .632+ weights of Efron and Tibshirani [@efron1997]. In both, the held-out tissues are used only to count errors.
 3. The held-out label is independent of the genes and of all other rows, so it is independent of the prediction $\hat c$. Then $P(\text{error}) = P(\hat c = 0)P(\text{label} = 1) + P(\hat c = 1)P(\text{label} = 0) = \frac12$.
 :::

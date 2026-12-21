@@ -52,6 +52,8 @@ Let $\hat y = Sy$ be a linear smoother, and let $\hat\sigma^2$ estimate $\sigma^
 $$ C_p = \overline{\operatorname{err}} + \frac{2\hat\sigma^2}{n} \operatorname{tr} S . $$ {#eq:msel-cp}
 :::
 
+Mallows wrote the criterion as $\operatorname{RSS}/\hat\sigma^2 - n + 2p$ with $p = \operatorname{tr} S$. This equals $n/\hat\sigma^2$ times the Cp above, minus $n$, so both forms choose the same model.
+
 ::: theorem thm:msel-cp-unbiased (Cp is unbiased)
 If $\hat y = Sy$ with a fixed matrix $S$ and $E\hat\sigma^2 = \sigma^2$, then $E\,C_p = E\,\operatorname{Err}_{\text{in}}$.
 :::
@@ -66,13 +68,13 @@ We check the theorem on the simulated design of @sec:msel-bias-variance with the
 
 ## Ridge regression of the wines
 
-Chapter 4 fitted ridge regression to the 1199 standardized training wines and measured it on the 400 test wines. The intercept $\bar y$ is a fitted parameter too, so the trace of the smoother is $1 + \operatorname{df}(\lambda)$. With $\hat\sigma^2 = 0.416$ from least squares with the eleven measurements, @fig:msel-optimism follows the three errors along the weights $\lambda = 10^{k/20}$, $k = -40, \dots, 120$.
+Chapter 4 fitted ridge regression to the 1199 training wines, [[standardized-data|standardized]] as in @def:dmx-standardized of Chapter 1, and measured it on the 400 test wines. The intercept $\bar y$ is a fitted parameter too, so the trace of the smoother is $1 + \operatorname{df}(\lambda)$. With $\hat\sigma^2 = 0.416$ from least squares with the eleven measurements, @fig:msel-optimism follows the three errors along the weights $\lambda = 10^{k/20}$, $k = -40, \dots, 120$.
 
 ::: figure fig:msel-optimism {fig=c5-msel-optimism width=0.85}
 Ridge regression of the 1199 training wines: the training error, the test error on the 400 test wines and Mallows's Cp against the effective degrees of freedom. The training error falls all the way to least squares. Cp stays close to the test error and is least at $\operatorname{df} = 10.2$.
 :::
 
-At $\lambda = 10^6$ the fit is almost $\bar y$: the training error is 0.656 and the test error 0.634. At $\lambda = 10^{-2}$ the fit is almost least squares, with the test error 0.436 and an optimism on this test set of 0.024. The formula predicts $2\hat\sigma^2 \cdot 12/1199 = 0.008$; one test set of 400 wines is noisy at this level.
+At $\lambda = 10^6$ the fit is almost $\bar y$: the training error is 0.656 and the test error 0.634. At $\lambda = 10^{-2}$ the fit is almost least squares, with the test error 0.436, which is 0.024 above the training error. This gap is extra-sample, because the test wines are new points. The value $2\hat\sigma^2 \cdot 12/1199 = 0.008$ is the in-sample optimism, for new responses at the same rows, so the two numbers measure different things.
 
 Cp is least at $\lambda = 35.5$ with $\operatorname{df} = 10.2$. There it is 0.420, the training error is 0.412 and the test error 0.433. This is the choice of @sec:rgl-choose. The count of the intercept adds the constant $2\hat\sigma^2/n$ to Cp, so it does not move the least point. The least test error on the path, 0.430 at $\operatorname{df} = 8.07$, is out of reach of any honest rule, because it uses the test set.
 

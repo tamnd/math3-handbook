@@ -31,11 +31,13 @@ $$ T(\hat\theta) = -2 n \, E_{Z}\big[\log f_{\hat\theta}(Z)\big] , $$
 where $Z$ is a new draw from $g$, independent of the data. The value $-2\ell(\hat\theta)$ estimates $T(\hat\theta)$ with the same data that chose $\hat\theta$, so it is too small, as the training error was.
 
 ::: theorem thm:msel-aic (AIC estimates the expected divergence)
-Let $g = f_{\theta_0}$ for an interior point $\theta_0$ of a $p$-dimensional parameter set, and let the conditions of @thm:mle-asymptotic-normal hold. Then
+Let $g = f_{\theta_0}$ for an interior point $\theta_0$ of a $p$-dimensional parameter set, and let the conditions of the several-parameter form of @thm:mle-asymptotic-normal in @sec:mle-asymptotic hold. Assume also that $2\ell(\hat\theta) - 2\ell(\theta_0)$ and $T(\hat\theta) - T(\theta_0)$ have finite means, and that these means converge to the means of their limit laws. Then
 $$ E\,T(\hat\theta) - E\big[-2\ell(\hat\theta)\big] \to 2p \qquad (n \to \infty) . $$
 :::
 
-We give a sketch, and @exr:msel-aic asks for the details. Let $I$ be the Fisher information of one observation (@def:mle-fisher-information). A Taylor expansion of $\ell$ about $\hat\theta$ gives $-2\ell(\theta_0) \approx -2\ell(\hat\theta) + n(\hat\theta - \theta_0)^{\mathsf T} I (\hat\theta - \theta_0)$. A Taylor expansion of $T$ about $\theta_0$, where $T$ is least, gives $T(\hat\theta) \approx T(\theta_0) + n(\hat\theta - \theta_0)^{\mathsf T} I (\hat\theta - \theta_0)$. By @thm:mle-asymptotic-normal the quadratic form tends in law to $\chi^2_p$, with the mean $p$. And $E[-2\ell(\theta_0)] = T(\theta_0)$. Each step gives $p$, and the two steps give $2p$.
+We give a sketch, and @exr:msel-aic asks for the details. Let $I$ be the Fisher information of one observation (@def:mle-fisher-information). A Taylor expansion of $\ell$ about $\hat\theta$ gives $-2\ell(\theta_0) \approx -2\ell(\hat\theta) + n(\hat\theta - \theta_0)^{\mathsf T} I (\hat\theta - \theta_0)$. A Taylor expansion of $T$ about $\theta_0$, where $T$ is least, gives $T(\hat\theta) \approx T(\theta_0) + n(\hat\theta - \theta_0)^{\mathsf T} I (\hat\theta - \theta_0)$. By the several-parameter form of @thm:mle-asymptotic-normal the quadratic form tends in law to $\chi^2_p$, with the mean $p$, so both differences have this limit law. And $E[-2\ell(\theta_0)] = T(\theta_0)$. By the assumption on the means each difference contributes $p$, and the two give $2p$.
+
+The assumption on the means is necessary, because convergence in law does not control means. For Bernoulli data, $\hat\theta = 0$ has the probability $(1 - \theta_0)^n > 0$, and then $T(\hat\theta)$ is infinite. So $E\,T(\hat\theta)$ is infinite for every $n$.
 
 ## What BIC approximates
 
@@ -44,10 +46,10 @@ $$ -2 \log m(y) = -2\ell(\hat\theta) + p \log n + O(1) . $$
 So BIC is minus twice the log marginal likelihood up to a bounded term, and with equal prior weights the model with the least BIC has about the largest posterior probability.
 
 ::: theorem thm:msel-bic-consistent (BIC finds the true model)
-Let $M_1 \subset M_2 \subset \cdots \subset M_K$ be nested regular models with $p_1 < \cdots < p_K$ parameters, and let the data be independent draws from a law in $M_{d}$ but not in $M_{d-1}$. Then the probability that BIC chooses $M_d$ tends to 1 as $n \to \infty$. The probability that AIC chooses a model larger than $M_d$ tends to a positive limit.
+Let $M_1 \subset M_2 \subset \cdots \subset M_K$ be nested models with $p_1 < \cdots < p_K$ parameters, each satisfying the conditions of the several-parameter form of @thm:mle-asymptotic-normal. Let the data be independent draws from a law in $M_{d}$ but not in $M_{d-1}$. Then the probability that BIC chooses $M_d$ tends to 1 as $n \to \infty$. If $d < K$, the probability that AIC chooses a model larger than $M_d$ tends to a positive limit.
 :::
 
-For a smaller model, $-2\ell$ grows by a multiple of $n$, and both penalties are too small to offset that. For a larger model, $-2\ell$ falls by a term with the limit law $\chi^2$, which is bounded in probability, while the extra penalty of BIC grows like $\log n$. The extra penalty of AIC stays fixed. For one extra parameter AIC prefers the larger model when $\chi^2_1 > 2$, which has the probability 0.157.
+Hastie, Tibshirani and Friedman state the BIC half [@hastie2009]. For a smaller model, $-2\ell$ grows by a multiple of $n$, and both penalties are too small to offset that. For a larger model, $-2\ell$ falls by a term with the limit law $\chi^2$, which is bounded in probability, while the extra penalty of BIC grows like $\log n$. The extra penalty of AIC stays fixed. For one extra parameter AIC prefers the larger model when $\chi^2_1 > 2$, which has the probability 0.157.
 
 AIC and BIC answer different questions. BIC looks for the true model in the list. AIC looks for the model that predicts best, and a slightly too large model often predicts well.
 

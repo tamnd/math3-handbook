@@ -4,6 +4,7 @@ import (
 	"math"
 	"sort"
 
+	"github.com/tamnd/math3-handbook/examples/C3/mat"
 	"github.com/tamnd/math3-handbook/examples/C3/qr"
 	"github.com/tamnd/math3-handbook/examples/C5/cluster"
 	"github.com/tamnd/math3-handbook/examples/C5/linmodel"
@@ -247,4 +248,35 @@ func (s *Noise) CV(m int) (outside, inside float64) {
 		wi += s.errors(train, held, s.top(train, m))
 	}
 	return float64(wo) / NoiseN, float64(wi) / NoiseN
+}
+
+// RidgeBiasVar returns the squared bias and the variance of ridge regression on the powers 1, x, ..., x^d of the
+// simulated design, with the weight lam and the constant not penalized, at the grid points, averaged. The fit at x0
+// is s(x0)^T y with s(x0) = X A^{-1} b(x0) and A = X^T X + lam Omega, so the bias is f(x0) - s(x0)^T f and the
+// variance is sigma^2 ||s(x0)||^2 (eq:msel-smoother-bv).
+func RidgeBiasVar(d int, lam float64) (bias2, variance float64) {
+	x := Simulated()
+	X := linmodel.Powers(x, d)
+	A := mat.Mul(X.T(), X)
+	for j := 1; j <= d; j++ {
+		A.Set(j, j, A.At(j, j)+lam)
+	}
+	lu, err := mat.Factor(A)
+	if err != nil {
+		return math.NaN(), math.NaN()
+	}
+	f := truthAt(x)
+	for _, g := range Grid() {
+		b := make([]float64, d+1)
+		pw := 1.0
+		for j := range b {
+			b[j] = pw
+			pw *= g
+		}
+		s := X.MulVec(lu.Solve(b))
+		bias := Truth(g) - mat.Dot(s, f)
+		bias2 += bias * bias
+		variance += SimSigma * SimSigma * mat.Dot(s, s)
+	}
+	return bias2 / GridN, variance / GridN
 }

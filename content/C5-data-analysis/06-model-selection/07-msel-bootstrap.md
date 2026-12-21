@@ -45,7 +45,7 @@ We fit least squares with the eleven measurements to the 1199 standardized train
 | 10-fold cross-validation, seed 6 | 0.423 |
 | leave-one-out cross-validation | 0.422 |
 
-The error on the 400 test wines is 0.436. The plain bootstrap moves from the training error only a little. The .632 estimator agrees with both kinds of cross-validation. All of them are below 0.436. One test set of 400 wines is itself a noisy estimate, as the optimism on it in @sec:msel-optimism showed.
+The error on the 400 test wines is 0.436. The plain bootstrap moves from the training error only a little. The .632 estimator agrees with both kinds of cross-validation. All of them are below 0.436.
 
 With twelve parameters and 1199 rows, least squares overfits little, so every honest estimate is close to the training error. For flexible fits the plain bootstrap can be far too small, as the second question of the check below shows.
 

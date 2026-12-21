@@ -55,7 +55,7 @@ example (y c m : ℝ) :
 :::
 
 ::: exercise exr:msel-ridge-cv {level=2 compute=true}
-For ridge regression of the 1199 training wines with the weights $\lambda = 10^{k/20}$, $k = -40, \dots, 120$, and the intercept not penalized, compute three estimates. These are the 10-fold cross-validated error with the folds of the seed 6, the leave-one-out error by @alg:msel-loocv-smoother, and GCV. Which weight does each choose, with which $\operatorname{df}(\lambda)$, and what are the test errors of the three choices?
+For ridge regression of the 1199 training wines with the weights $\lambda = 10^{k/20}$, $k = -40, \dots, 120$, and the intercept not penalized, compute three estimates. These are the 10-fold cross-validated error with the folds of the seed 6, where each fold standardizes with its own training rows, the leave-one-out error by @alg:msel-loocv-smoother, and GCV. Which weight does each choose, with which $\operatorname{df}(\lambda)$, and what are the test errors of the three choices?
 :::
 
 ::: exercise exr:msel-cars-folds {level=2 compute=true}
@@ -94,7 +94,7 @@ Complete the sketch after @thm:msel-aic, as Akaike did.
 
 1. With $\hat\theta - \theta_0 \approx (nI)^{-1} \nabla\ell(\theta_0)$, show that $-2\ell(\theta_0) + 2\ell(\hat\theta) \approx n(\hat\theta - \theta_0)^{\mathsf T} I (\hat\theta - \theta_0)$.
 2. Show that $T(\hat\theta) - T(\theta_0) \approx n(\hat\theta - \theta_0)^{\mathsf T} I (\hat\theta - \theta_0)$, using that the gradient of $T$ vanishes at $\theta_0$ and its Hessian is $2nI$.
-3. Use the limit law of @thm:mle-asymptotic-normal to show that both quadratic forms have the mean $p + o(1)$, and conclude, assuming that the means converge.
+3. Use the limit law of the several-parameter form of @thm:mle-asymptotic-normal in @sec:mle-asymptotic to show that both differences tend in law to $\chi^2_p$. Conclude with the assumption on the means in @thm:msel-aic.
 4. When $g$ is not in the family, show that the penalty becomes $2\operatorname{tr}(J^{-1} K)$, with $J$ the mean Hessian and $K$ the covariance of the score of one observation at the best $\theta$.
 :::
 
@@ -102,7 +102,7 @@ Complete the sketch after @thm:msel-aic, as Akaike did.
 Ambroise and McLachlan studied gene expression data with a few dozen tissues and thousands of genes, where the genes are selected for a classifier.
 
 1. Explain, with @fig:msel-pitfall, why the error of a rule estimated after selection on all tissues can be near 0 even for labels independent of the genes.
-2. They proposed two repairs: selection inside each fold of cross-validation, and the .632+ bootstrap with selection inside each bootstrap sample. Describe both as algorithms, and say which rows each step may use.
+2. They proposed two repairs: selection inside each fold of cross-validation, and the .632+ bootstrap of Efron and Tibshirani's 1997 paper [@efron1997], with selection inside each bootstrap sample. Describe both as algorithms, and say which rows each step may use.
 3. Show that for data without signal and two balanced classes, the expected error rate of any rule on a held-out row is 1/2, whatever the rule did with the other rows.
 :::
 

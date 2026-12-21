@@ -2,7 +2,7 @@
 title: Cross-validation
 ---
 
-Cross-validation holds back part of the training data, fits on the rest, and measures the fit on the part held back. P2 did this with one row at a time (@def:ols-loocv). This section holds back larger parts, extends the leave-one-out shortcut of @thm:ols-loocv-shortcut to penalized fits, and uses the result to choose the weight of the lasso.
+Cross-validation holds back part of the training data, fits on the rest, and measures the fit on the part held back. P2 did this with one row at a time (@def:ols-loocv). This section holds back larger parts and extends the shortcut of @thm:ols-loocv-shortcut to penalized fits.
 
 ## k-fold cross-validation
 
@@ -23,7 +23,7 @@ Input: the data, the number of folds $k$, a seed, and a fitting rule.
 6. return the total divided by $n$, and $e_1, \dots, e_k$
 :::
 
-The function `KFold` of `examples/C5/selection/selection.go` does lines 3 to 6. It takes the fitting rule as a function that gets the training rows and returns the loss at a held-out row:
+The function `KFold` of `examples/C5/selection/selection.go` does lines 3 to 6. Its fitting rule gets the training rows and returns the loss at a held-out row:
 
 ```go file=examples/C5/selection/selection.go region=kfold
 n := len(fold)
@@ -89,7 +89,7 @@ Input: $X$, $y$, $\Omega$ and $\lambda$ with $A = X^{\mathsf T} X + \lambda\Omeg
 The functions `FitPenalized` and `LOOShortcut` do lines 1 to 3 and lines 4 and 5. The test `TestLOOShortcut` fits ridge regression of degree 10 to all 392 cars, with $\lambda = 1$ and the intercept not penalized. The 392 residuals of the shortcut agree with 392 explicit refits to $10^{-9}$.
 
 ::: pitfall pit:msel-knn-shortcut (The shortcut fails for nearest neighbours)
-The k-nearest neighbour fit at the design points is a linear smoother. Row $i$ is its own nearest neighbour, so $S_{ii} = 1/k$. But the fit does not minimize a criterion like @eq:msel-penalized, and the neighbour sets change when row $i$ is left out. The right side of @eq:msel-loocv-shortcut is then the residual of the mean of the $k - 1$ nearest other rows, not of the $k$ nearest (@exr:msel-knn-shortcut).
+The k-nearest neighbour fit at the design points is a linear smoother. With distinct design points, row $i$ is its own nearest neighbour, so $S_{ii} = 1/k$. But the fit does not minimize a criterion like @eq:msel-penalized, and the neighbour sets change when row $i$ is left out. The right side of @eq:msel-loocv-shortcut is then the residual of the mean of the $k - 1$ nearest other rows, not of the $k$ nearest (@exr:msel-knn-shortcut).
 :::
 
 ## Generalized cross-validation
@@ -115,7 +115,7 @@ On the 50 training cars, the leave-one-out error is least at degree 2, 26.4, and
 
 A cross-validated error is a mean of $k$ fold errors $e_j$, and their spread gives a standard error
 $$ \operatorname{se} = \frac{s_e}{\sqrt k} , $$
-where $s_e$ is the sample standard deviation of $e_1, \dots, e_k$. This ignores that the folds share training rows, so it is a rough guide. The one standard error rule takes the least cross-validated error and its standard error, and chooses the simplest model whose error is at most their sum. It prefers a simple model when the data cannot tell it from the best.
+where $s_e$ is the sample standard deviation of $e_1, \dots, e_k$. This ignores that the folds share training rows, so it is a rough guide. The one standard error rule takes the least cross-validated error and its standard error, and chooses the simplest model whose error is at most their sum.
 
 We choose the weight of the lasso of the wines in this way (@fig:msel-cv-curve). The grid has the 100 weights of Chapter 4, from $\lambda_{\max} = 0.39$ down to $\lambda_{\max}/1000$. The folds come from the seed 6. Each fold standardizes the measurements with the means and scales of its own training rows, so that the held-out rows take no part in the fit.
 
@@ -123,7 +123,7 @@ We choose the weight of the lasso of the wines in this way (@fig:msel-cv-curve).
 The 10-fold cross-validated error of the lasso of the 1199 training wines against the weight, on a logarithmic scale that falls to the right, with bars of one standard error at every fourth weight. The horizontal dotted line is the least error plus its standard error. The vertical dotted lines mark the least error, at $\lambda = 0.0042$, and the choice of the one standard error rule, at $\lambda = 0.045$, where the curve first meets the horizontal line.
 :::
 
-The error is 0.66 at $\lambda_{\max}$, where all coefficients are 0. It is least at $\lambda = 0.00422$: 0.422, with the standard error 0.013 and ten nonzero coefficients. The one standard error rule moves to $\lambda = 0.0453$, with seven nonzero coefficients: fixed acidity, volatile acidity, chlorides, total sulfur dioxide, pH, sulphates and alcohol. On the 400 test wines the two choices have the test errors 0.435 and 0.434. The simpler model predicts as well, as the choice on the test set in @sec:rgl-choose suggested, but now the test set has taken no part in the choice.
+The error is 0.66 at $\lambda_{\max}$, where all coefficients are 0. It is least at $\lambda = 0.00422$: 0.422, with the standard error 0.013 and ten nonzero coefficients. The one standard error rule moves to $\lambda = 0.0453$, with seven nonzero coefficients: fixed acidity, volatile acidity, chlorides, total sulfur dioxide, pH, sulphates and alcohol. On the 400 test wines the two choices have the test errors 0.435 and 0.434. The simpler model predicts as well, and now the test set took no part in the choice.
 
 ::: check chk:msel-cv
 1. With $n = 1000$ rows, how many rows does each fit of 10-fold cross-validation use?

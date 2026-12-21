@@ -111,6 +111,27 @@ func TestBiasVariance(t *testing.T) {
 	if argmin(tot) != 5 {
 		t.Errorf("least sum at degree %d", argmin(tot))
 	}
+	// At lambda 0 ridge on the powers is the fit of degree 12.
+	r0, rv0 := RidgeBiasVar(12, 0)
+	b12, v12 := PolyBiasVar(12)
+	if math.Abs(r0-b12) > 1e-6 || math.Abs(rv0-v12) > 1e-6 {
+		t.Errorf("ridge at lambda 0: %g, %g; degree 12: %g, %g", r0, rv0, b12, v12)
+	}
+	var rtot []float64
+	for k := -40; k <= 12; k++ {
+		b, v := RidgeBiasVar(12, math.Pow(10, float64(k)/4))
+		rtot = append(rtot, b+v)
+	}
+	if argmin(rtot) != 32 {
+		t.Errorf("least ridge sum at lambda 10^(%d/4)", argmin(rtot)-40)
+	}
+	rb, rv := RidgeBiasVar(12, 0.01)
+	rounds(t, "ridge squared bias, lambda 0.01", rb, 4, 0.0053)
+	rounds(t, "ridge variance, lambda 0.01", rv, 3, 0.051)
+	rounds(t, "ridge sum, lambda 0.01", rb+rv, 3, 0.057)
+	rb, rv = RidgeBiasVar(12, 1)
+	rounds(t, "ridge squared bias, lambda 1", rb, 2, 0.17)
+	rounds(t, "ridge variance, lambda 1", rv, 3, 0.022)
 	b0, _ := PolyBiasVar(0)
 	var ktot []float64
 	for k := 1; k <= 50; k++ {
@@ -421,11 +442,15 @@ func TestBootstrap(t *testing.T) {
 	rounds(t, "bootstrap estimate", b.Boot, 3, 0.417)
 	rounds(t, "leave-one-out bootstrap", b.LOO, 3, 0.427)
 	rounds(t, ".632 estimate", b.E632, 3, 0.422)
-	cv, loo, _, err := RidgeCV(w.Fit, 0, FoldSeed)
+	loo, _, err := RidgeCV(w.Fit, 0)
 	if err != nil {
 		t.Fatal(err)
 	}
-	rounds(t, "10-fold CV of least squares", cv, 3, 0.423)
+	cv, err := RidgeFoldCV(data, []float64{0}, KFolds, FoldSeed)
+	if err != nil {
+		t.Fatal(err)
+	}
+	rounds(t, "10-fold CV of least squares", cv[0], 3, 0.423)
 	rounds(t, "LOO of least squares", loo, 3, 0.422)
 	rd, err := shrink.NewRidge(w.Fit)
 	if err != nil {
@@ -444,14 +469,18 @@ func TestRidgeCV(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	var cv, loo, gcv, lams []float64
+	var loo, gcv, lams []float64
 	for k := -40; k <= 120; k++ {
 		lam := math.Pow(10, float64(k)/20)
-		a, b, c, err := RidgeCV(w.Fit, lam, FoldSeed)
+		b, c, err := RidgeCV(w.Fit, lam)
 		if err != nil {
 			t.Fatal(err)
 		}
-		cv, loo, gcv, lams = append(cv, a), append(loo, b), append(gcv, c), append(lams, lam)
+		loo, gcv, lams = append(loo, b), append(gcv, c), append(lams, lam)
+	}
+	cv, err := RidgeFoldCV(data, lams, KFolds, FoldSeed)
+	if err != nil {
+		t.Fatal(err)
 	}
 	for _, c := range []struct {
 		name     string
@@ -475,6 +504,35 @@ func TestRidgeCV(t *testing.T) {
 		rounds(t, c.name+" df", rd.DF(lams[i]), 2, c.df)
 		rounds(t, c.name+" error", c.e[i], 4, c.err)
 		rounds(t, c.name+" test error", w.TestError(rd.Coef(lams[i])), 3, c.testErr)
+	}
+	// The 10-fold choice is the same when the folds use the scaling of all 1199 wines.
+	X := design(w.Fit)
+	omega := make([]float64, X.Cols)
+	for j := 1; j < X.Cols; j++ {
+		omega[j] = 1
+	}
+	var glob []float64
+	for _, lam := range lams {
+		e, _ := KFold(Folds(w.Fit.N, KFolds, FoldSeed), KFolds, func(train []int) func(int) float64 {
+			Xt := mat.New(len(train), X.Cols)
+			yt := make([]float64, len(train))
+			for r, i := range train {
+				copy(Xt.Row(r), X.Row(i))
+				yt[r] = w.Fit.Y[i]
+			}
+			g, err := FitPenalized(Xt, yt, lam, omega)
+			if err != nil {
+				t.Fatal(err)
+			}
+			return func(i int) float64 {
+				r := w.Fit.Y[i] - mat.Dot(X.Row(i), g.Beta)
+				return r * r
+			}
+		})
+		glob = append(glob, e)
+	}
+	if argmin(glob) != argmin(cv) {
+		t.Errorf("10-fold with one scaling picks k = %d, per fold k = %d", argmin(glob)-40, argmin(cv)-40)
 	}
 }
 
