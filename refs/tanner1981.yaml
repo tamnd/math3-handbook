@@ -1,0 +1,12 @@
+key: tanner1981
+type: article
+authors: [R. Michael Tanner]
+title: A recursive approach to low complexity codes
+journal: IEEE Transactions on Information Theory
+volume: 27
+number: 5
+year: 1981
+pages: 533-547
+doi: 10.1109/tit.1981.1056404
+open: false
+note: "Builds long codes from short codes placed on the vertices of a bipartite graph, the codes on graphs that carry his name."

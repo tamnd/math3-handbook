@@ -1,0 +1,12 @@
+key: johnson1962
+type: article
+authors: [Selmer M. Johnson]
+title: A new upper bound for error-correcting codes
+journal: IEEE Transactions on Information Theory
+volume: 8
+number: 3
+year: 1962
+pages: 203-207
+doi: 10.1109/tit.1962.1057714
+open: false
+note: "Gives an upper bound on the size of a binary code with given minimum distance by counting codewords near a word, the source of the Johnson bound."

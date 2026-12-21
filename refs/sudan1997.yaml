@@ -1,0 +1,12 @@
+key: sudan1997
+type: article
+authors: [Madhu Sudan]
+title: Decoding of Reed Solomon Codes beyond the Error-Correction Bound
+journal: Journal of Complexity
+volume: 13
+number: 1
+year: 1997
+pages: 180-193
+doi: 10.1006/jcom.1997.0439
+open: false
+note: Decodes Reed-Solomon codes of low rate beyond half the minimum distance by finding a polynomial in two variables that vanishes on the received points.

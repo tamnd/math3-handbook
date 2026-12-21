@@ -1,0 +1,12 @@
+key: kudekar2017
+type: article
+authors: [Shrinivas Kudekar, Santhosh Kumar, Marco Mondelli, Henry D. Pfister, Eren Şaşoğlu, Rüdiger L. Urbanke]
+title: Reed-Muller codes achieve capacity on erasure channels
+journal: IEEE Transactions on Information Theory
+volume: 63
+number: 7
+year: 2017
+pages: 4298-4316
+doi: 10.1109/tit.2017.2673829
+open: false
+note: Proves that Reed-Muller codes reach the capacity of the binary erasure channel under maximum a posteriori decoding.
