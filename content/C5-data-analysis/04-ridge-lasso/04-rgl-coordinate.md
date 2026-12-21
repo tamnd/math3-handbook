@@ -38,9 +38,9 @@ old := b[j]
 z := dot(x, r)/n + q.Sq[j]*old // x_j^T r_j / n, with r_j the residual without the term of b_j
 b[j] = Soft(z, lam) / q.Sq[j]  // the minimum of the objective along the coordinate j
 if d := b[j] - old; d != 0 {
-	for i := range r {
-		r[i] -= x[i] * d // keep r = y - X b
-	}
+    for i := range r {
+        r[i] -= x[i] * d // keep r = y - X b
+    }
 }
 ```
 

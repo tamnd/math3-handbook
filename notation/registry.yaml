@@ -840,6 +840,8 @@ symbols:
         meaning: the image alpha e_1 of x under the Householder reflection, alpha = -sign(x_1) ||x||_2
       - scope: C3/03-lu-cholesky
         meaning: the constant (1 + sqrt(17))/8, about 0.6404, of Bunch-Kaufman pivoting
+      - scope: C5/04-ridge-lasso
+        meaning: the share of the 1-norm in the penalty of the elastic net
 
   # S22 Chapter 11
 
@@ -1540,6 +1542,8 @@ symbols:
         meaning: 'the point $(b + a)/(b - a)$ outside the interval'
       - scope: C3/03-lu-cholesky
         meaning: the estimate of the 1-norm of B = A^(-1) in Hager's method
+      - scope: C5/04-ridge-lasso
+        meaning: the constant of the irrepresentable condition of the lasso
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -4091,6 +4095,8 @@ symbols:
         meaning: the free group F(S) on a set S
       - scope: C5/08-mixture-models
         meaning: the evidence lower bound F(q, theta) of a law q of the latent variables and parameters theta
+      - scope: C5/04-ridge-lasso
+        meaning: the objective of the lasso, F(b) = ||y - X b||^2/(2n) + lambda ||b||_1
   - latex: 'F_{.}'
     meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
     concept: f-distribution
@@ -4545,6 +4551,8 @@ symbols:
         meaning: 'the condition number $\lambda_n/\lambda_1$'
       - scope: C4
         meaning: 'the condition number L/mu of an L-smooth, mu-strongly convex function'
+      - scope: C5/04-ridge-lasso
+        meaning: the constant of the restricted eigenvalue condition of the lasso
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -7244,4 +7252,8 @@ symbols:
   - latex: '\operatorname{df}(.)'
     meaning: the effective degrees of freedom of a linear fit, the trace of its hat matrix, as df(lambda) for ridge regression
     concept: effective-degrees-of-freedom
+    volume: C5
+  - latex: '\beta^*'
+    meaning: the true coefficients of a sparse linear model, with the support S of size k
+    concept: lasso
     volume: C5

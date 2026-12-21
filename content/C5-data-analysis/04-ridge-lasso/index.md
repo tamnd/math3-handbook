@@ -2,7 +2,11 @@
 title: Ridge regression and the lasso
 ---
 
-Least squares on the red wines of Chapter 1 uses all eleven measurements, and several of its coefficients are not distinguishable from 0. Two estimators accept a small bias for a smaller variance. Ridge regression adds the penalty $\lambda \lVert b \rVert^2$ and shrinks the fit along the principal directions. The lasso adds $\lambda \lVert b \rVert_1$ and sets some coefficients exactly to 0, so it also chooses the measurements.
+Least squares on the red wines of Chapter 1 uses all eleven measurements, and several of its coefficients are not distinguishable from 0 (@fig:rgl-opening). Two estimators accept a small bias for a smaller variance. Ridge regression adds the penalty $\lambda \lVert b \rVert^2$ and shrinks the fit along the principal directions. The lasso adds $\lambda \lVert b \rVert_1$ and sets some coefficients exactly to 0, so it also chooses the measurements.
+
+::: figure fig:rgl-opening {fig=c5-rgl-opening width=0.85}
+Least squares on the 1199 standardized training wines of @sec:rgl-opening. Each row is a measurement: the dot is its coefficient, and the bar runs two standard errors to each side. The rows are sorted by the coefficient.
+:::
 
 The chapter fits both to the wines and checks every prediction on 400 wines that no fit sees. It computes the lasso by coordinate descent and its whole path by least angle regression. A simulation then shows when the lasso finds the true nonzero coefficients, and the last section proves a bound on its error.
 

@@ -18,10 +18,6 @@ Every claim about prediction in this chapter is a test error, and no fit sees th
 
 @fig:rgl-opening shows the least squares coefficients $\hat\beta$ of the training wines, with two standard errors to each side. The standard errors use $\hat\sigma = 0.645$, with the divisor $n - 12$ for the eleven measurements and the intercept $\bar y$.
 
-::: figure fig:rgl-opening {fig=c5-rgl-opening width=0.85}
-Least squares on the 1199 standardized training wines. Each row is a measurement: the dot is its coefficient, and the bar runs two standard errors to each side. The rows are sorted by the coefficient.
-:::
-
 Alcohol has the largest coefficient, 0.317: a wine with one scale unit more alcohol scores 0.317 points more, when the other measurements stay fixed. Sulphates follow with 0.167, and volatile acidity has $-0.196$. Five bars cross 0: fixed acidity, citric acid, residual sugar, free sulfur dioxide and density.
 
 The widest bars are those of fixed acidity, with the standard error 0.052, and density, with 0.047. These two columns have the largest variance inflation factors, 7.78 and 6.24 (@prop:ols-vif). Fixed acidity has the correlation 0.663 with density and 0.675 with citric acid. This is [[multicollinearity|multicollinearity]] of a mild kind: the condition number of $X$ is 7.18, and no factor is near 10.

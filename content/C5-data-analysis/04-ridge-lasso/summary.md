@@ -23,7 +23,7 @@ title: Summary
 | $F(b)$ | the objective of the lasso | @sec:rgl-lasso |
 | $S_\lambda$ | soft thresholding at $\lambda$ | @sec:rgl-lasso |
 | $\lambda_{\max}$ | the least weight with the lasso solution 0 | @sec:rgl-path |
-| $\beta^*$, $S$, $k$ | the true coefficients, their support and its size | @sec:rgl-recovery |
+| $\beta^*$ | the true coefficients, with the support $S$ of size $k$ | @sec:rgl-recovery |
 | $\kappa$ | the constant of the restricted eigenvalue condition | @sec:rgl-recovery |
 | $\gamma$ | the constant of the irrepresentable condition | @sec:rgl-recovery |
 | $\alpha$ | the share of the 1-norm in the penalty of the elastic net | @sec:rgl-recovery |
