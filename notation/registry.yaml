@@ -639,6 +639,8 @@ symbols:
         meaning: the Schur complement A_22 - A_21 A_11^(-1) A_12 of the block A_11
       - scope: N7/03-bounded-operators
         meaning: the right shift on a sequence space
+      - scope: C5/10-random-projections
+        meaning: a sketch matrix, a random matrix with m rows that multiplies a tall matrix or a vector of length n
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -5398,6 +5400,8 @@ symbols:
     local:
       - scope: G5/06-singular-homology
         meaning: the augmentation C_0(X) -> Z that sends each point to 1
+      - scope: C5/10-random-projections
+        meaning: the distortion of a random projection or of a subspace embedding, which keeps squared lengths within the factors 1 - eps and 1 + eps
   - latex: 'G^{\mathrm{ab}}'
     meaning: the abelianization of a group G, its quotient by the commutator subgroup
     concept: abelianization
@@ -6754,6 +6758,9 @@ symbols:
     meaning: the Gram matrix X X^T of the rows of a data matrix
     concept: dissimilarity-matrix
     volume: C5
+    local:
+      - scope: C5/10-random-projections
+        meaning: the k by d matrix of independent standard normal numbers of a random projection
   # G5 Algebraic Topology, Chapter 4
   - latex: '\tilde{X}'
     meaning: a covering space of X
@@ -6920,3 +6927,8 @@ symbols:
     meaning: the Fourier transform of a function f on a finite group at a representation rho, as hat f(rho)
     concept: group-fourier-transform
     volume: A8
+  # C5 Data Analysis, Chapter 10
+  - latex: '\operatorname{subG}(.)'
+    meaning: the sub-Gaussian random variables with the variance proxy sigma^2, as subG(sigma^2)
+    concept: sub-gaussian-random-variable
+    volume: C5

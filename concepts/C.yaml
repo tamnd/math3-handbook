@@ -3346,3 +3346,39 @@
     vi: lát cắt quét
   home: C5/09-spectral-clustering/07-spc-cheeger
   prerequisites: [conductance, eigenvector, normalized-laplacian]
+- id: random-projection
+  term:
+    en: random projection
+    vi: phép chiếu ngẫu nhiên
+  home: C5/10-random-projections/01-jll-opening
+  prerequisites: [linear-map, standard-normal-distribution, euclidean-distance]
+- id: sub-gaussian-random-variable
+  term:
+    en: sub-Gaussian random variable
+    vi: biến ngẫu nhiên dưới Gauss
+  forms:
+    en: [sub-Gaussian]
+    vi: [dưới Gauss]
+  home: C5/10-random-projections/02-jll-subgaussian
+  prerequisites: [moment-generating-function, random-variable, normal-distribution]
+- id: johnson-lindenstrauss-lemma
+  term:
+    en: Johnson-Lindenstrauss lemma
+    vi: bổ đề Johnson-Lindenstrauss
+  home: C5/10-random-projections/04-jll-lemma
+  prerequisites: [random-projection, chi-squared-distribution, euclidean-distance]
+- id: subspace-embedding
+  term:
+    en: subspace embedding
+    vi: phép nhúng không gian con
+  home: C5/10-random-projections/05-jll-subspace
+  prerequisites: [subspace, epsilon-net, random-projection, singular-value]
+- id: sketch-and-solve
+  term:
+    en: sketch-and-solve
+    vi: phác thảo rồi giải
+  forms:
+    en: [sketching]
+    vi: [phác thảo]
+  home: C5/10-random-projections/06-jll-sketch
+  prerequisites: [subspace-embedding, least-squares-solution, residual]

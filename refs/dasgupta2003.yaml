@@ -1,0 +1,12 @@
+key: dasgupta2003
+type: article
+authors: [Sanjoy Dasgupta, Anupam Gupta]
+title: An elementary proof of a theorem of Johnson and Lindenstrauss
+journal: Random Structures & Algorithms
+volume: 22
+number: 1
+year: 2003
+pages: 60-65
+doi: 10.1002/rsa.10073
+open: false
+note: Proves the lemma of Johnson and Lindenstrauss with k >= 4 ln n / (eps^2/2 - eps^3/3) dimensions by the moment generating function of a chi-squared variable and the union bound.

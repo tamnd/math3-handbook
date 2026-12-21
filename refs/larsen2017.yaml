@@ -1,0 +1,12 @@
+key: larsen2017
+type: inproceedings
+authors: [Kasper Green Larsen, Jelani Nelson]
+title: Optimality of the Johnson-Lindenstrauss Lemma
+venue: 2017 IEEE 58th Annual Symposium on Foundations of Computer Science (FOCS)
+publisher: IEEE
+pages: 633-638
+year: 2017
+doi: 10.1109/FOCS.2017.64
+url: https://arxiv.org/abs/1609.02094
+open: true
+note: Builds n points for which every map that keeps all squared distances within the factor 1 plus or minus eps needs Omega(eps^-2 log n) dimensions, so the lemma is optimal for any map, linear or not.

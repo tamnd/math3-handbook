@@ -1,0 +1,12 @@
+key: frankl1988
+type: article
+authors: [P. Frankl, H. Maehara]
+title: The Johnson-Lindenstrauss lemma and the sphericity of some graphs
+journal: Journal of Combinatorial Theory, Series B
+volume: 44
+number: 3
+year: 1988
+pages: 355-362
+doi: 10.1016/0095-8956(88)90043-3
+open: false
+note: Gives a shorter proof of the lemma of Johnson and Lindenstrauss with an explicit constant, by the projection onto a random subspace, and uses it to bound the sphericity of graphs.
