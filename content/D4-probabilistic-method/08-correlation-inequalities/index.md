@@ -2,7 +2,7 @@
 title: "Correlation inequalities: Harris, FKG and the four functions theorem"
 ---
 
-Draw $G(6, 1/2)$. It holds a triangle with probability about $0.823$. Now suppose you learn that the graph is connected. Is a triangle more likely, less likely, or neither? Both properties stay true when edges are added. This chapter proves that such properties help each other: the triangle has probability about $0.866$ given connectivity, and the same holds for every $p$ in $(0, 1)$ and every pair of properties of this kind.
+Draw $G(6, 1/2)$. It holds a triangle with probability about $0.823$. Now suppose you learn that the graph is connected. Is a triangle more likely, less likely, or neither? Both properties stay true when edges are added. This chapter proves that such properties help each other: the triangle has probability about $0.866$ given connectivity. For every $p$ in $(0, 1)$, connectivity makes a triangle at least as likely, and the same is true for every pair of properties of this kind.
 
 ::: figure fig:corr-opening {fig=d4-corr-opening width=1}
 The eight subsets of $\{1, 2, 3\}$, ordered by inclusion; the set $\{1, 3\}$ is written $13$. (a) The up-set $\mathcal{U}$ of the sets that contain $1$ or contain both $2$ and $3$. (b) The down-set $\mathcal{D}$ of the sets with at most one element. Under the uniform measure $\mu(\mathcal{U}) = 5/8$ and $\mu(\mathcal{D}) = 1/2$, but $\mu(\mathcal{U} \cap \mathcal{D}) = 1/8$, less than the product $5/16$.

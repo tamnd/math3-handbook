@@ -95,7 +95,6 @@ for i, q := range p {
 }
 ```
 
-
 To test the theorem we need random up-sets. A simple way takes a few random sets and all the sets above them.
 
 ::: algorithm alg:corr-random-upset (A random up-set from random minimal elements)

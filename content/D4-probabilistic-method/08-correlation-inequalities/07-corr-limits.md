@@ -6,7 +6,7 @@ The inequalities of this chapter need a product measure, or a measure that meets
 
 ## Uniform spanning trees
 
-Let $G$ be a connected graph with the edge set $E$, and let $T$ be a [[spanning-tree|spanning tree]] of $G$, chosen uniformly among all spanning trees. The law of $T$ is a measure on the subsets of $E$, and the event $e \in T$ is increasing. If @thm:corr-harris held for this law, two edges would be positively correlated. The opposite is true.
+Let $G$ be a connected graph with the edge set $E$, and let $T$ be a [[spanning-tree|spanning tree]] of $G$, chosen uniformly among all spanning trees. The law of $T$ is a measure on the subsets of $E$, and the event $e \in T$ is increasing. If the conclusion of @thm:corr-harris held for this law, two edges would be positively correlated. The opposite is true.
 
 ::: proposition prop:corr-spanning-tree (Edges of a uniform spanning tree)
 Let $G$ be a connected graph, let $T$ be a uniform random spanning tree of $G$, and let $e \ne f$ be edges of $G$. Then

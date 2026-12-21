@@ -4,7 +4,7 @@ title: Uses in random graphs and in families of sets
 
 The question at the start of the chapter now has an answer. Let $Q$ and $R$ be increasing properties of graphs on $[n]$, and let $\mathbb{P}_p(R) > 0$. Both are up-sets of edge sets, and $G(n, p)$ is a product measure, so @thm:corr-harris gives
 $$ \mathbb{P}_p(Q \mid R) = \frac{\mathbb{P}_p(Q \cap R)}{\mathbb{P}_p(R)} \ge \mathbb{P}_p(Q) . $$
-Knowing that the graph is connected makes a triangle at least as likely, for every $n$ and $p$, as @ex:corr-g6 found for $n = 6$.
+Knowing that the graph is connected makes a triangle at least as likely, for every $n$ and every $p > 0$, as @ex:corr-g6 found for $n = 6$.
 
 ## Decreasing properties
 
