@@ -39,7 +39,7 @@ For $y^2 = x^3 + (B - A)x^2 - ABx$, compute $b_2$, $b_4$, $b_6$ and $b_8$, and t
 :::
 
 ::: exercise exr:bsdm-root-number-six {level=2}
-Let $E_6$ be $y^2 = x^3 - 36x$, the curve of the congruent number 6, with conductor $N = 576$. (a) Check that $P = (-3, 9)$ lies on $E_6$, and that $x(2P) = 25/4$. Deduce from Chapter 3 that $P$ has infinite order. (b) The rank of $E_6(\mathbb{Q})$ is 1 [@cremona1997]. What root number do the weak form and @eq:bsdm-parity predict? (c) The program finds $w = -1$ and $L'(E_6, 1) = 1.902460049018$. Is this consistent with (b) and with the rule of Chapter 11 for $n \equiv 6 \pmod 8$?
+Let $E_6$ be $y^2 = x^3 - 36x$, the curve of the congruent number 6, with conductor $N = 576$. (a) Check that $P = (-3, 9)$ lies on $E_6$, and that $x(2P) = 25/4$. Deduce from Chapter 3 that $P$ has infinite order. (b) The rank of $E_6(\mathbb{Q})$ is 1 [@cremona1997]. What root number do the weak form and @eq:bsdm-parity predict? (c) The program finds $w = -1$ and $L'(E_6, 1) = 1.902460049018$. Is this consistent with (b) and with the rule of @thm:cnum-parity for $n \equiv 6 \pmod 8$?
 :::
 
 ::: exercise exr:bsdm-compute {level=2 compute=true}

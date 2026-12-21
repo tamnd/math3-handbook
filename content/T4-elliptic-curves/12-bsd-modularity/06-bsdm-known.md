@@ -6,7 +6,7 @@ The conjecture is open, but parts of it are theorems. They need the modularity t
 
 ## Analytic rank 0 and 1
 
-The first result came for the curves with complex multiplication of Chapter 10. Coates and Wiles proved in 1977 that if $E$ has complex multiplication and $L(E, 1) \ne 0$, then $E(\mathbb{Q})$ is finite [@coates1977]. For $y^2 = x^3 - x$, which has complex multiplication by $\mathbb{Z}[i]$, the program gives $L(E, 1) = 0.6555143886$. This is far from 0, and an error bound as in @prop:bsdm-37-check makes it rigorous. So the rank is 0, which Fermat knew by descent: 1 is not a congruent number (Chapter 11). Analytic rank at most 1 in general came ten years later.
+The first result came for the curves with complex multiplication of Chapter 10. Coates and Wiles proved in 1977 that if $E$ has complex multiplication and $L(E, 1) \ne 0$, then $E(\mathbb{Q})$ is finite [@coates1977]. For $y^2 = x^3 - x$, which has complex multiplication by $\mathbb{Z}[i]$, the program gives $L(E, 1) = 0.6555143886$. This is far from 0, and an error bound as in @prop:bsdm-37-check makes it rigorous. So the rank is 0, which Fermat knew by descent: 1 is not a congruent number (@thm:cnum-congruent-rank). Analytic rank at most 1 in general came ten years later.
 
 ::: theorem thm:bsdm-gross-zagier-kolyvagin (Gross-Zagier and Kolyvagin)
 Let $E$ be an elliptic curve over $\mathbb{Q}$ with $r_{\mathrm{an}} \le 1$. Then the rank of $E(\mathbb{Q})$ equals $r_{\mathrm{an}}$, and Ш$(E)$ is finite.

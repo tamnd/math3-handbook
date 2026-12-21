@@ -94,7 +94,7 @@ With $A + B = C$ and $ABC = (abc)^p$, this is $16(abc)^{2p}$.
 :::
 
 ::: solution exr:bsdm-root-number-six
-(a) $(-3)^3 - 36(-3) = -27 + 108 = 81 = 9^2$. The tangent slope is $\lambda = (3 \cdot 9 - 36)/(2 \cdot 9) = -1/2$, so $x(2P) = \lambda^2 - 2(-3) = 1/4 + 6 = 25/4$. By the Nagell-Lutz theorem (@thm:tors-nagell-lutz) a point of finite order has integer coordinates. So $2P$ has infinite order, and so does $P$. (b) The weak form gives $r_{\mathrm{an}} = 1$, and @eq:bsdm-parity gives $w = (-1)^1 = -1$. (c) Yes. The program's $w = -1$ agrees, and $L'(E_6, 1) \ne 0$ shows $r_{\mathrm{an}} = 1$, the rank. Since $6 \equiv 6 \pmod 8$, Chapter 11 also gives the root number $-1$.
+(a) $(-3)^3 - 36(-3) = -27 + 108 = 81 = 9^2$. The tangent slope is $\lambda = (3 \cdot 9 - 36)/(2 \cdot 9) = -1/2$, so $x(2P) = \lambda^2 - 2(-3) = 1/4 + 6 = 25/4$. By the Nagell-Lutz theorem (@thm:tors-nagell-lutz) a point of finite order has integer coordinates. So $2P$ has infinite order, and so does $P$. (b) The weak form gives $r_{\mathrm{an}} = 1$, and @eq:bsdm-parity gives $w = (-1)^1 = -1$. (c) Yes. The program's $w = -1$ agrees, and $L'(E_6, 1) \ne 0$ shows $r_{\mathrm{an}} = 1$, the rank. Since $6 \equiv 6 \pmod 8$, @thm:cnum-parity also gives the root number $-1$.
 :::
 
 ::: solution exr:bsdm-compute
