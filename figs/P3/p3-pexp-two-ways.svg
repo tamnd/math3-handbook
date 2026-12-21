@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.1pt" height="155.13pt" viewBox="0 0 377.1 155.13">
 <!-- figure p3-pexp-two-ways from figs/P3/p3-pexp-two-ways.py, function two_ways; fig:pexp-two-ways -->
-<metadata id="m3-figure">{"name": "p3-pexp-two-ways", "source": "figs/P3/p3-pexp-two-ways.py", "function": "two_ways", "labels": ["fig:pexp-two-ways"], "sha256": "69bfa8f23edd05cd94ea6ebe7eeb6ba635f6369870b9e8784963d9afea629157"}</metadata>
+<metadata id="m3-figure">{"name": "p3-pexp-two-ways", "source": "figs/P3/p3-pexp-two-ways.py", "function": "two_ways", "labels": ["fig:pexp-two-ways"], "sha256": "69bfa8f23edd05cd94ea6ebe7eeb6ba635f6369870b9e8784963d9afea629157", "alt": "Two panels. (a) On the unit interval, a curve that starts at 0 and rises slowly, then steeply near 1, cut at height 6; the area under it is shaded. (b) On [0, 10], a hump that rises from 0 to a top of about 0.54 at x = 2 and falls slowly; the area under it is shaded. Both areas are 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

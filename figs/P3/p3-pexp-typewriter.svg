@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.66pt" height="130.99pt" viewBox="0 0 373.66 130.99">
 <!-- figure p3-pexp-typewriter from figs/P3/p3-pexp-typewriter.py, function typewriter; fig:pexp-typewriter -->
-<metadata id="m3-figure">{"name": "p3-pexp-typewriter", "source": "figs/P3/p3-pexp-typewriter.py", "function": "typewriter", "labels": ["fig:pexp-typewriter"], "sha256": "f44313b3462f92150eaca6850b61a0223e9184da19f420cdda4072d800fbc03a"}</metadata>
+<metadata id="m3-figure">{"name": "p3-pexp-typewriter", "source": "figs/P3/p3-pexp-typewriter.py", "function": "typewriter", "labels": ["fig:pexp-typewriter"], "sha256": "f44313b3462f92150eaca6850b61a0223e9184da19f420cdda4072d800fbc03a", "alt": "Against n from 1 to 63, vertical bars over [0, 1]: one bar of full height at n = 1, two half bars at n = 2, 3, four quarter bars at n = 4 to 7, and so on, each block sweeping the interval from bottom to top with shorter bars. A dashed horizontal line at 0.3 meets one bar in each block, marked by a dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
