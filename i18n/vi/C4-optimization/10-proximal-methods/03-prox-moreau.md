@@ -71,10 +71,10 @@ có đạo hàm là $\max(-1, \min(1, v/\lambda))$.
 Thay $p = S_\lambda(v)$ từ @prop:prox-soft-thresholding vào @eq:prox-envelope. Nếu $\lvert v \rvert \le \lambda$ thì $p = 0$ và $M_{\lambda f}(v) = v^2/(2\lambda)$. Nếu $v > \lambda$ thì $p = v - \lambda$ và $M_{\lambda f}(v) = v - \lambda + \lambda^2/(2\lambda) = v - \lambda/2$, và trường hợp $v < -\lambda$ giống như vậy do tính đối xứng. Theo @eq:prox-envelope-gradient đạo hàm là $(v - S_\lambda(v))/\lambda$, bằng $v/\lambda$ trên $[-\lambda, \lambda]$ và bằng $\pm 1$ ở bên ngoài.
 :::
 
-Hàm Huber là bậc hai gần $0$ và tăng như $\lvert v \rvert$ ở xa. Nó nằm dưới $\lvert v \rvert$ không quá $\lambda/2$, là độ chênh tại $\lvert v \rvert \ge \lambda$. @fig:prox-huber vẽ nó với ba giá trị của $\lambda$.
+Hàm Huber là bậc hai gần $0$ và tăng như $\lvert v \rvert$ ở xa. Nó thấp hơn $\lvert v \rvert$ nhiều nhất $\lambda/2$, đúng bằng độ chênh khi $\lvert v \rvert \ge \lambda$. @fig:prox-huber vẽ nó với ba giá trị của $\lambda$.
 
 ::: figure fig:prox-huber {fig=c4-prox-huber width=0.8}
-Giá trị tuyệt đối $\lvert v \rvert$ (nét liền) và các bao Moreau của nó với $\lambda = \frac12$, $1$ và $2$. Mỗi bao là parabol $v^2/(2\lambda)$ trên $[-\lambda, \lambda]$ và đường thẳng $\lvert v \rvert - \lambda/2$ ở bên ngoài, nối với nhau tại các chấm $(\lambda, \lambda/2)$ với cùng độ dốc $1$. Một $\lambda$ lớn hơn cho một hàm trơn hơn, với hằng số gradient $1/\lambda$, và nằm thấp hơn dưới $\lvert v \rvert$.
+Giá trị tuyệt đối $\lvert v \rvert$ (nét liền) và các bao Moreau của nó với $\lambda = \frac12$, $1$ và $2$. Mỗi bao là parabol $v^2/(2\lambda)$ trên $[-\lambda, \lambda]$ và đường thẳng $\lvert v \rvert - \lambda/2$ ở bên ngoài, nối với nhau tại các chấm $(\lambda, \lambda/2)$ với cùng độ dốc $1$. Một $\lambda$ lớn hơn cho một hàm trơn hơn, với hằng số gradient $1/\lambda$, và nằm xa hơn bên dưới $\lvert v \rvert$.
 :::
 
 ## Phân tích Moreau

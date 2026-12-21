@@ -14,14 +14,14 @@ trong đó $f \colon \mathbb{R}^n \to \mathbb{R}$ lồi và L-trơn (@def:cvxf-l
 
 Tại một điểm $y$, thay $f$ bằng mô hình của nó trong @thm:cvxf-descent-lemma và giữ nguyên $g$:
 $$ f(y) + \langle \nabla f(y), x - y \rangle + \frac{L}{2} \lVert x - y \rVert^2 + g(x) . $$
-Hàm này nằm trên $F$, và nó bằng $F$ tại $x = y$. Phép bù bình phương cho thấy điểm cực tiểu của nó là $\operatorname{prox}_{g/L} \big( y - \nabla f(y)/L \big)$.
+Hàm này nằm trên $F$, và nó bằng $F$ tại $x = y$. Biến đổi về bình phương đủ cho thấy điểm cực tiểu của nó là $\operatorname{prox}_{g/L} \big( y - \nabla f(y)/L \big)$.
 
 ::: definition def:prox-gradient-method (Phương pháp gradient gần kề)
 **Phương pháp gradient gần kề** cho @eq:prox-composite bắt đầu tại $x_0$ và đặt
 $$ x_{k+1} = \operatorname{prox}_{g/L} \Big( x_k - \frac{1}{L} \nabla f(x_k) \Big) , \qquad k = 0, 1, 2, \dots $$ {#eq:prox-gradient}
 :::
 
-Mỗi bước là một bước gradient trên $f$, gọi là bước tiến, rồi một bước gần kề trên $g$, gọi là bước lùi. Phương pháp này cũng được gọi là tách tiến-lùi [@lions1979]. Ba trường hợp quen thuộc. Nếu $g = 0$, nó là phương pháp hạ gradient với bước $1/L$. Nếu $g = \iota_C$, @prop:prox-indicator-projection biến nó thành phương pháp gradient chiếu của Chương 6 (@def:gdes-projected-gradient). Nếu $f = 0$, nó là phương pháp điểm gần kề.
+Mỗi bước là một bước gradient trên $f$, gọi là bước tiến, rồi một bước gần kề trên $g$, gọi là bước lùi. Phương pháp này cũng được gọi là tách tiến-lùi [@lions1979]. Có ba trường hợp quen thuộc. Nếu $g = 0$, nó là phương pháp hạ gradient với bước $1/L$. Nếu $g = \iota_C$, @prop:prox-indicator-projection biến nó thành phương pháp gradient chiếu của Chương 6 (@def:gdes-projected-gradient). Nếu $f = 0$, nó là phương pháp điểm gần kề.
 
 Vectơ $G_{1/L}(x) = L \big( x - \operatorname{prox}_{g/L}(x - \nabla f(x)/L) \big)$ là ánh xạ gradient của @def:gdes-gradient-mapping với $g$ thay cho $\iota_C$. Nó triệt tiêu đúng tại các điểm cực tiểu của $F$, như ta chứng minh dưới đây, và $\lVert G_{1/L}(x) \rVert$ là một phép thử dừng tự nhiên.
 
@@ -46,7 +46,7 @@ $$ F(x_k) - F^* \le \frac{L \lVert x_0 - x^* \rVert^2}{2k} . $$ {#eq:prox-gradie
 Kế hoạch chứng minh đi theo @thm:gdes-projected-rate với toán tử gần kề thay cho phép chiếu, và @exr:prox-gradient-rate-proof yêu cầu các chi tiết.
 
 1. Áp dụng @eq:prox-basic với $y = x_j$, để $y^+ = x_{j+1}$. Với $x = x_j$ nó cho $F(x_j) - F(x_{j+1}) \ge \frac{L}{2} \lVert x_{j+1} - x_j \rVert^2$, nên các giá trị không tăng.
-2. Với $x = x^*$, bù bình phương: $\frac{L}{2} \lVert d \rVert^2 + L \langle d, x_j - x^* \rangle = \frac{L}{2} \big( \lVert x_{j+1} - x^* \rVert^2 - \lVert x_j - x^* \rVert^2 \big)$. Lấy tổng theo $j < k$. Các khoảng cách triệt tiêu trong tổng, và các giá trị đơn điệu cho $k (F(x_k) - F^*) \le \sum_{j=1}^k (F(x_j) - F^*)$.
+2. Với $x = x^*$, biến đổi về bình phương đủ: $\frac{L}{2} \lVert d \rVert^2 + L \langle d, x_j - x^* \rangle = \frac{L}{2} \big( \lVert x_{j+1} - x^* \rVert^2 - \lVert x_j - x^* \rVert^2 \big)$. Lấy tổng theo $j < k$. Các khoảng cách triệt tiêu trong tổng, và các giá trị đơn điệu cho $k (F(x_k) - F^*) \le \sum_{j=1}^k (F(x_j) - F^*)$.
 3. Dưới giả thiết lồi mạnh, cùng bước đó với số hạng thêm $\frac{\mu}{2} \lVert x_j - x^* \rVert^2$ và $F^* \le F(x_{j+1})$ cho $\lVert x_{j+1} - x^* \rVert^2 \le (1 - \mu/L) \lVert x_j - x^* \rVert^2$.
 
 Các tốc độ này là tốc độ của phương pháp hạ gradient trên một hàm trơn (@thm:gdes-convex-rate, @thm:gdes-strong-rate). Các góc của $g$ không tốn gì, vì phương pháp không bao giờ lấy gradient của $g$.
@@ -74,7 +74,7 @@ Với $A = I$ ta có $L = 1$, và một bước từ bất kỳ $x_0$ nào cho $
 Các điểm cực tiểu của $F$ là các điểm bất động của @eq:prox-gradient, như ta đã chứng minh sau @eq:prox-basic. Vậy $0$ là một nghiệm đúng khi bước @eq:prox-ista đưa $0$ về $0$, tức là $S_{\lambda/L}(A^{\mathsf T} b / L) = 0$. Theo @eq:prox-soft điều này nói rằng $\lvert (A^{\mathsf T} b)_i \rvert / L \le \lambda / L$ với mỗi $i$.
 :::
 
-Chương 4 đã tìm ra cùng con số này từ bài toán đối ngẫu. Một cuộc tìm kiếm $\lambda$ bắt đầu từ đó.
+Chương 4 đã tìm ra cùng con số này từ bài toán đối ngẫu. Việc tìm $\lambda$ bắt đầu từ đó.
 
 ## Tìm kiếm quay lui
 
@@ -91,7 +91,7 @@ Hằng số $L$ có thể chưa biết, hoặc lớn hơn độ cong gần nghi�
 7. trả về $x$
 :::
 
-Phép thử ở dòng 4 là bổ đề giảm tại điểm mới, sự kiện duy nhất về $L$ mà chứng minh của @eq:prox-basic dùng đến. Vậy @thm:prox-gradient-rate đúng với $\max(L_0, \eta L)$ thay cho $L$. Phép thử được thỏa ngay khi $L$ đạt tới hằng số thật, nên $L$ tăng nhiều nhất $\lceil \log_\eta (L / L_0) \rceil$ lần. Với lasso, phép thử là $\lVert A d \rVert^2 \le L \lVert d \rVert^2$ với $d = z - x$, và hàm `ISTABacktrack` tính nó mà không bị triệt tiêu giữa hai giá trị gần nhau của $f$:
+Phép thử ở dòng 4 là bổ đề giảm tại điểm mới, sự kiện duy nhất về $L$ mà chứng minh của @eq:prox-basic dùng đến. Vậy @thm:prox-gradient-rate đúng với $\max(L_0, \eta L)$ thay cho $L$. Phép thử được thỏa ngay khi $L$ đạt tới hằng số thật, nên $L$ tăng nhiều nhất $\lceil \log_\eta (L / L_0) \rceil$ lần. Với lasso, phép thử là $\lVert A d \rVert^2 \le L \lVert d \rVert^2$ với $d = z - x$, và hàm `ISTABacktrack` tính nó mà không phải trừ hai giá trị gần nhau của $f$:
 
 ```go file=examples/C4/proximal/proximal.go region=backtrack
 z := p.proxStep(x, L)
@@ -108,7 +108,7 @@ if Ad := MulVec(p.A, d); Dot(Ad, Ad) <= L*Dot(d, d) {
 L *= eta
 ```
 
-Trên lasso của @sec:prox-fista, với $L = \lVert A \rVert^2 = 2.84047$, ISTA với bước cố định $1/L$ cần $602$ bước để đưa $F(x_k) - F^*$ xuống dưới $10^{-6}$. Tìm kiếm quay lui từ $L_0 = 1$ với $\eta = 2$ dừng ở $L = 2$ và cần $423$ bước (`TestLassoCounts`). Bước dài hơn $1/2$ vượt qua phép thử vì độ cong của $f$ dọc theo các bước $d$ nhỏ hơn $\lVert A \rVert^2$.
+Trên lasso của @sec:prox-fista, với $L = \lVert A \rVert^2 = 2.84047$, ISTA với bước cố định $1/L$ cần $602$ bước để đưa $F(x_k) - F^*$ xuống dưới $10^{-6}$. Tìm kiếm quay lui từ $L_0 = 1$ với $\eta = 2$ dừng ở $L = 2$ và cần $423$ bước (`TestLassoCounts`). Bước $1/2$, dài hơn, vẫn vượt qua phép thử vì độ cong của $f$ dọc theo các bước $d$ nhỏ hơn $\lVert A \rVert^2$.
 
 ## Đường đi lasso
 
@@ -135,7 +135,7 @@ x = tr.X
 @fig:prox-lasso-path theo dõi đường đi của một bài toán với $30$ phương trình và $8$ biến, $b = A x^\circ + 0.01 e$, trong đó $x^\circ = (1, 0, -1, 0, 1, 0, -1, 0)$. Ở đây $\lambda_{\max} = 0.3463747$, đạt tại phần tử $6$ của $A^{\mathsf T} b$ (ta đếm từ $0$). Vậy $x_6$ là phần tử đầu tiên rời khỏi $0$, như @prop:prox-lasso-zero dự đoán.
 
 ::: figure fig:prox-lasso-path {fig=c4-prox-lasso-path width=0.8}
-Đường đi lasso của một bài toán với $30$ phương trình và $8$ biến: các phần tử của nghiệm theo $\lambda$ từ $\lambda_{\max}$ xuống $\lambda_{\max}/100$, trên thang lôgarit. Với $\lambda = \lambda_{\max} 10^{-j/40}$, phần tử $x_6$ rời khỏi $0$ tại $j = 1$, rồi $x_0$ và $x_2$ tại $j = 2$ và $x_4$ tại $j = 9$. Hai phần tử $x_1$ và $x_5$ bằng $0$ trong $x^\circ$ chỉ đi vào tại $j = 58$ và $j = 65$ (màu nhạt). Các phần tử $x_3$ và $x_7$ vẫn bằng $0$. Tại $\lambda_{\max}/100$ nghiệm cách $x^\circ$ một khoảng $0.0533$.
+Đường đi lasso của một bài toán với $30$ phương trình và $8$ biến: các phần tử của nghiệm theo $\lambda$ từ $\lambda_{\max}$ xuống $\lambda_{\max}/100$, trên thang logarit. Với $\lambda = \lambda_{\max} 10^{-j/40}$, phần tử $x_6$ rời khỏi $0$ tại $j = 1$, rồi $x_0$ và $x_2$ tại $j = 2$ và $x_4$ tại $j = 9$. Hai phần tử $x_1$ và $x_5$ bằng $0$ trong $x^\circ$ chỉ đi vào tại $j = 58$ và $j = 65$ (màu nhạt). Các phần tử $x_3$ và $x_7$ vẫn bằng $0$. Tại $\lambda_{\max}/100$ nghiệm cách $x^\circ$ một khoảng $0.0533$.
 :::
 
 Bốn phần tử khác không trong $x^\circ$ đi vào trước, sớm hơn hẳn các phần tử khác. Lasso đã tìm ra giá của $x^\circ$ từ $30$ phương trình có nhiễu.

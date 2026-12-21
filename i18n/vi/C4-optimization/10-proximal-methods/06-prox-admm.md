@@ -87,14 +87,14 @@ for i := range u {
 }
 ```
 
-Trên lasso của @sec:prox-fista với $\rho = 1$, cả hai phần dư xuống dưới $10^{-6}$ sau $403$ bước, tại nghiệm mà FISTA tìm được (`TestLassoCounts`). Mỗi bước giải với một nhân tử Cholesky cỡ $200 \times 200$, khoảng $2 \cdot 200^2$ phép toán, so với $4 \cdot 50 \cdot 200$ cho một bước của FISTA. Ở đây FISTA là lựa chọn tốt hơn.
+Trên lasso của @sec:prox-fista với $\rho = 1$, cả hai phần dư xuống dưới $10^{-6}$ sau $403$ bước, tại nghiệm mà FISTA tìm được (`TestLassoCounts`). Mỗi bước giải hệ với một thừa số Cholesky cỡ $200 \times 200$, khoảng $2 \cdot 200^2$ phép toán, so với $4 \cdot 50 \cdot 200$ cho một bước của FISTA. Ở đây FISTA là lựa chọn tốt hơn.
 
 *Đồng thuận.* Cho $N$ tác tử, mỗi tác tử giữ một phần $f_i(x) = \frac12 \lVert A_i x - b_i \rVert^2$ của dữ liệu, và cực tiểu hóa $\sum_i f_i(x)$ mà không di chuyển dữ liệu. Cho mỗi tác tử một bản sao riêng $x_i$ và thêm các ràng buộc $x_i = z$. Ở dạng co giãn, mỗi tác tử cực tiểu hóa $f_i(x_i) + \frac{\rho}{2} \lVert x_i - z_k + u_{i,k} \rVert^2$ trên dữ liệu của riêng nó, trung tâm đặt $z_{k+1}$ bằng trung bình của các $x_{i,k+1} + u_{i,k}$, và mỗi tác tử cộng $x_{i,k+1} - z_{k+1}$ vào $u_{i,k}$. Các tác tử chỉ trao đổi các vectơ độ dài $n$. Phần dư gốc gom mọi $x_i - z$, và phần dư đối ngẫu là $\rho \sqrt{N} \lVert z_{k+1} - z_k \rVert$.
 
 @fig:prox-admm cho thấy $\rho$ quan trọng đến mức nào. Giới hạn $z$ giải bài toán bình phương tối thiểu xếp chồng với cả $50$ hàng, tới độ chính xác của phép kiểm thử (`TestConsensus`). Các quy tắc tăng $\rho$ khi $r_k$ lớn hơn nhiều so với $s_k$ và giảm nó trong trường hợp ngược lại giữ hai phần dư cân bằng [@boyd2011, Section 3.4].
 
 ::: figure fig:prox-admm {fig=c4-prox-admm width=1}
-ADMM trên một bài toán bình phương tối thiểu đồng thuận với $N = 10$ khối, mỗi khối gồm một ma trận $A_i$ cỡ $5 \times 3$ và một vectơ $b_i$, từ $z = u_i = 0$. (a) Phần dư gốc $r_k$ và phần dư đối ngẫu $s_k$ với $\rho = 1$, trên thang lôgarit. Cả hai xuống dưới $10^{-6}$ tại $k = 46$. (b) Phần dư lớn hơn trong hai phần dư với $\rho = 0.1$, $1$ và $10$. Chúng xuống dưới $10^{-6}$ tại $k = 413$, $46$ và $109$. Một $\rho$ nhỏ để các bản sao lệch nhau lâu, và một $\rho$ lớn ép chúng lại với nhau trước khi chúng khớp với dữ liệu.
+ADMM trên một bài toán bình phương tối thiểu đồng thuận với $N = 10$ khối, mỗi khối gồm một ma trận $A_i$ cỡ $5 \times 3$ và một vectơ $b_i$, từ $z = u_i = 0$. (a) Phần dư gốc $r_k$ và phần dư đối ngẫu $s_k$ với $\rho = 1$, trên thang logarit. Cả hai xuống dưới $10^{-6}$ tại $k = 46$. (b) Phần dư lớn hơn trong hai phần dư với $\rho = 0.1$, $1$ và $10$. Chúng xuống dưới $10^{-6}$ tại $k = 413$, $46$ và $109$. Một $\rho$ nhỏ để các bản sao lệch nhau lâu, và một $\rho$ lớn ép chúng lại với nhau trước khi chúng khớp với dữ liệu.
 :::
 
 *Các tên khác.* ADMM là phép tách Douglas-Rachford của P.-L. Lions và B. Mercier [@lions1979] áp dụng cho bài toán đối ngẫu, như Gabay đã chỉ ra vài năm sau. Với $\rho = 0$ trong hai phép cực tiểu hóa và một bước riêng trong cập nhật của $y$, các cập nhật của @eq:prox-admm là phương pháp tăng đối ngẫu, một phương pháp gradient trên hàm đối ngẫu của Chương 4. Phương pháp tăng đối ngẫu cần các phép cực tiểu hóa có nghiệm duy nhất, và số hạng tăng cường bỏ được điều kiện này.

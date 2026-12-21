@@ -83,18 +83,18 @@ Vậy toán tử gần kề mở rộng phép chiếu từ tập sang hàm. Đi�
 ::: definition def:prox-soft-thresholding (Ngưỡng mềm)
 Cho $\lambda > 0$. **Ngưỡng mềm** tại $\lambda$ là ánh xạ $S_\lambda \colon \mathbb{R} \to \mathbb{R}$ với
 $$ S_\lambda(v) = \operatorname{sign}(v) \max(\lvert v \rvert - \lambda, 0) = \begin{cases} v - \lambda , & v > \lambda , \\ 0 , & \lvert v \rvert \le \lambda , \\ v + \lambda , & v < -\lambda . \end{cases} $$ {#eq:prox-soft}
-Với một vectơ, $S_\lambda$ tác động lên từng thành phần.
+Với một vectơ, $S_\lambda$ tác động lên từng phần tử.
 :::
 
 ::: proposition prop:prox-soft-thresholding (Toán tử gần kề của chuẩn 1)
-Với $\lambda > 0$, $\operatorname{prox}_{\lambda \lvert \cdot \rvert} = S_\lambda$ trên $\mathbb{R}$, và $\operatorname{prox}_{\lambda \lVert \cdot \rVert_1} = S_\lambda$ trên $\mathbb{R}^n$, theo từng thành phần.
+Với $\lambda > 0$, $\operatorname{prox}_{\lambda \lvert \cdot \rvert} = S_\lambda$ trên $\mathbb{R}$, và $\operatorname{prox}_{\lambda \lVert \cdot \rVert_1} = S_\lambda$ trên $\mathbb{R}^n$, theo từng phần tử.
 :::
 
 ::: proof
-Cho $p = S_\lambda(v)$ và kiểm tra @eq:prox-characterization, với $\partial \lvert \cdot \rvert (p) = \{ \operatorname{sign} p \}$ khi $p \ne 0$ và $[-1, 1]$ khi $p = 0$. Nếu $v > \lambda$ thì $p = v - \lambda > 0$ và $(v - p)/\lambda = 1$. Nếu $\lvert v \rvert \le \lambda$ thì $p = 0$ và $(v - p)/\lambda = v/\lambda \in [-1, 1]$. Nếu $v < -\lambda$ thì $(v - p)/\lambda = -1$. Chuẩn 1 là tổng của các hàm, mỗi hàm chỉ phụ thuộc một thành phần, nên khẳng định cho $\mathbb{R}^n$ suy ra từ @prop:prox-separable dưới đây.
+Cho $p = S_\lambda(v)$ và kiểm tra @eq:prox-characterization, với $\partial \lvert \cdot \rvert (p) = \{ \operatorname{sign} p \}$ khi $p \ne 0$ và $[-1, 1]$ khi $p = 0$. Nếu $v > \lambda$ thì $p = v - \lambda > 0$ và $(v - p)/\lambda = 1$. Nếu $\lvert v \rvert \le \lambda$ thì $p = 0$ và $(v - p)/\lambda = v/\lambda \in [-1, 1]$. Nếu $v < -\lambda$ thì $(v - p)/\lambda = -1$. Chuẩn 1 là tổng của các hàm, mỗi hàm chỉ phụ thuộc một phần tử, nên khẳng định cho $\mathbb{R}^n$ suy ra từ @prop:prox-separable dưới đây.
 :::
 
-Vậy $\operatorname{prox}_{\lvert \cdot \rvert}(3) = 2$ và $\operatorname{prox}_{\lvert \cdot \rvert}(0.5) = 0$. Khoảng $[-\lambda, \lambda]$ được đưa về $0$, và đây là nguồn gốc của các số không chính xác trong ví dụ mở đầu. @fig:prox-soft vẽ $S_1$ bên cạnh ngưỡng cứng. Hàm `Soft` trong `examples/C4/proximal/` là
+Vậy $\operatorname{prox}_{\lvert \cdot \rvert}(3) = 2$ và $\operatorname{prox}_{\lvert \cdot \rvert}(0.5) = 0$. Khoảng $[-\lambda, \lambda]$ được đưa về $0$, và đây là nguồn gốc của các phần tử bằng đúng không trong ví dụ mở đầu. @fig:prox-soft vẽ $S_1$ bên cạnh ngưỡng cứng. Hàm `Soft` trong `examples/C4/proximal/` là
 
 ```go file=examples/C4/proximal/proximal.go region=soft
 switch {
