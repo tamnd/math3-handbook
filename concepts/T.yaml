@@ -1424,3 +1424,30 @@
     vi: [các đa thức lớp Hilbert, đa thức lớp]
   home: T4/10-complex-multiplication/05-cmul-integrality
   prerequisites: [singular-modulus, form-class-number]
+- id: congruent-number-curve
+  term:
+    en: congruent number curve
+    vi: đường cong số đồng dư
+  forms:
+    en: [congruent number curves]
+    vi: [các đường cong số đồng dư]
+  home: T4/11-congruent-numbers/02-cnum-curve
+  prerequisites: [congruent-number, elliptic-curve-field]
+- id: quadratic-twist
+  term:
+    en: quadratic twist
+    vi: xoắn bậc hai
+  forms:
+    en: [quadratic twists]
+    vi: [các xoắn bậc hai]
+  home: T4/11-congruent-numbers/04-cnum-twists
+  prerequisites: [elliptic-curve-field, weierstrass-equation]
+- id: tunnell-theorem
+  term:
+    en: Tunnell's theorem
+    vi: định lý Tunnell
+  forms:
+    en: [theorem of Tunnell]
+    vi: []
+  home: T4/11-congruent-numbers/05-cnum-tunnell
+  prerequisites: [congruent-number-curve, quadratic-form, theta-function]
