@@ -5740,3 +5740,140 @@
     vi: [các khối của một đại số nhóm]
   home: A8/11-modular-representations/07-modr-blocks
   prerequisites: [group-algebra, idempotent-element, ideal]
+
+# A7 Commutative Algebra, Chapter 1: Prime ideals and the spectrum.
+- id: prime-spectrum
+  term:
+    en: prime spectrum
+    vi: phổ nguyên tố
+  forms:
+    en: [prime spectra, spectrum of a ring, spectra of rings, Spec]
+    vi: [phổ của một vành]
+  home: A7/01-prime-spectrum/01-prsp-opening
+  prerequisites: [prime-ideal, commutative-ring]
+  mathlib: PrimeSpectrum
+- id: nilradical
+  term:
+    en: nilradical
+    vi: căn lũy linh
+  forms:
+    en: [nilradicals]
+  home: A7/01-prime-spectrum/02-prsp-radical
+  prerequisites: [nilpotent-element, ideal]
+  mathlib: nilradical
+- id: radical-of-ideal
+  term:
+    en: radical of an ideal
+    vi: căn của iđêan
+  forms:
+    en: [radicals of ideals]
+    vi: [căn của một iđêan]
+  home: A7/01-prime-spectrum/02-prsp-radical
+  prerequisites: [ideal, nilradical]
+  mathlib: Ideal.radical
+- id: radical-ideal
+  term:
+    en: radical ideal
+    vi: iđêan căn
+  forms:
+    en: [radical ideals]
+    vi: [các iđêan căn]
+  home: A7/01-prime-spectrum/02-prsp-radical
+  prerequisites: [radical-of-ideal]
+  mathlib: Ideal.IsRadical
+- id: reduced-ring
+  term:
+    en: reduced ring
+    vi: vành rút gọn
+  forms:
+    en: [reduced rings]
+    vi: [các vành rút gọn]
+  home: A7/01-prime-spectrum/02-prsp-radical
+  prerequisites: [nilradical]
+  mathlib: IsReduced
+- id: zariski-topology
+  term:
+    en: Zariski topology
+    vi: tôpô Zariski
+  home: A7/01-prime-spectrum/03-prsp-zariski
+  prerequisites: [prime-spectrum, topological-space]
+  mathlib: PrimeSpectrum.zariskiTopology
+- id: irreducible-space
+  term:
+    en: irreducible topological space
+    vi: không gian tôpô bất khả quy
+  forms:
+    en: [irreducible topological spaces, irreducible space, irreducible spaces]
+    vi: [không gian bất khả quy]
+  home: A7/01-prime-spectrum/05-prsp-irreducible
+  prerequisites: [topological-space]
+  mathlib: IrreducibleSpace
+- id: irreducible-component
+  term:
+    en: irreducible component
+    vi: thành phần bất khả quy
+  forms:
+    en: [irreducible components]
+    vi: [các thành phần bất khả quy]
+  home: A7/01-prime-spectrum/05-prsp-irreducible
+  prerequisites: [irreducible-space]
+  mathlib: irreducibleComponents
+- id: generic-point
+  term:
+    en: generic point
+    vi: điểm tổng quát
+  forms:
+    en: [generic points]
+    vi: [các điểm tổng quát]
+  home: A7/01-prime-spectrum/05-prsp-irreducible
+  prerequisites: [irreducible-space, top-closure]
+  mathlib: IsGenericPoint
+- id: minimal-prime-ideal
+  term:
+    en: minimal prime ideal
+    vi: iđêan nguyên tố tối tiểu
+  forms:
+    en: [minimal prime ideals, minimal prime, minimal primes]
+    vi: [các iđêan nguyên tố tối tiểu]
+  home: A7/01-prime-spectrum/05-prsp-irreducible
+  prerequisites: [prime-ideal, irreducible-component]
+  mathlib: minimalPrimes
+- id: noetherian-space
+  term:
+    en: Noetherian topological space
+    vi: không gian tôpô Noether
+  forms:
+    en: [Noetherian topological spaces, Noetherian space, Noetherian spaces]
+    vi: [không gian Noether]
+  home: A7/01-prime-spectrum/06-prsp-noetherian
+  prerequisites: [topological-space, irreducible-component]
+  mathlib: TopologicalSpace.NoetherianSpace
+- id: prime-chain
+  term:
+    en: chain of prime ideals
+    vi: xích iđêan nguyên tố
+  forms:
+    en: [chains of prime ideals]
+    vi: [các xích iđêan nguyên tố]
+  home: A7/01-prime-spectrum/07-prsp-dimension
+  prerequisites: [prime-ideal]
+- id: krull-dimension
+  term:
+    en: Krull dimension
+    vi: chiều Krull
+  forms:
+    en: [Krull dimensions, dimension of a ring]
+    vi: [chiều của một vành]
+  home: A7/01-prime-spectrum/07-prsp-dimension
+  prerequisites: [prime-chain]
+  mathlib: ringKrullDim
+- id: prime-height
+  term:
+    en: height of a prime ideal
+    vi: độ cao của iđêan nguyên tố
+  forms:
+    en: [heights of prime ideals]
+    vi: [độ cao của một iđêan nguyên tố]
+  home: A7/01-prime-spectrum/07-prsp-dimension
+  prerequisites: [prime-chain]
+  mathlib: Ideal.primeHeight

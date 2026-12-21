@@ -359,6 +359,9 @@ symbols:
     meaning: the dimension of a vector space, the number of vectors in a basis
     concept: dimension
     volume: A1
+    local:
+      - scope: A7/01-prime-spectrum
+        meaning: the Krull dimension of a ring A, the supremum of the lengths of the chains of prime ideals
   - latex: '[.]_{\mathcal{.}\mathcal{.}}'
     meaning: the matrix of a linear map T in the basis B of its domain and the basis C of its target, as [T]_{\mathcal{C}\mathcal{B}}
     concept: matrix-of-map
@@ -957,6 +960,8 @@ symbols:
         scope: A5/11-algebraic-closure
       - meaning: the complement N \ A of a set A of natural numbers, as \overline{A}
         scope: F5/08-computably-enumerable
+      - scope: A7/01-prime-spectrum
+        meaning: the closure of a set Y of points of a spectrum in the Zariski topology, as \overline{Y}
   - latex: '\lvert . \rvert'
     meaning: the modulus of a complex number, as |z|, the distance from 0 to z; for a real number it is the absolute value
     concept: modulus
@@ -1960,6 +1965,8 @@ symbols:
         meaning: the set of the continuous maps f with f(K) in U, a subbasic set of the compact-open topology, as V(K, U)
       - scope: D4/02-alterations
         meaning: the number of words in {0,1}^n at Hamming distance at most r from a fixed word, the volume of a Hamming ball, as V(n, r)
+      - scope: A7/01-prime-spectrum
+        meaning: the set of the prime ideals of a ring that contain an ideal I, a closed set of the spectrum, as V(I)
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -2879,6 +2886,9 @@ symbols:
     meaning: the radical of a bilinear form, the vectors orthogonal to every vector
     concept: nondegenerate-form
     volume: A2
+    local:
+      - scope: A7/01-prime-spectrum
+        meaning: the radical of an ideal I, the elements with a power in I, as \operatorname{rad}(I)
   - latex: '(n_+, n_-)'
     meaning: the signature of a real quadratic form, the numbers of positive and of negative squares
     concept: signature
@@ -4319,6 +4329,8 @@ symbols:
         scope: P3/08-large-deviations
       - scope: D4/02-alterations
         meaning: the number of incidences between a set P of points and a set L of lines or curves in the plane, as I(P, L)
+      - scope: A7/01-prime-spectrum
+        meaning: the intersection of the prime ideals in a set Y of points of a spectrum, as I(Y)
   - latex: 'I_n(.)'
     meaning: the Fisher information of a sample of size n, n times the information of one observation
     concept: fisher-information
@@ -4338,6 +4350,8 @@ symbols:
         meaning: the distance of a point x to the nearest centre chosen so far
       - meaning: the number of integer points of x^2 + 4y^2 + 32z^2 = m, Tunnell's second count for even n, as D(m)
         scope: T4/11-congruent-numbers
+      - scope: A7/01-prime-spectrum
+        meaning: the set of the prime ideals of a ring that do not contain an element f, a basic open set, as D(f)
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -7780,6 +7794,9 @@ symbols:
     meaning: the height of a border strip gamma, its number of rows minus one
     concept: border-strip
     volume: A8
+    local:
+      - scope: A7/01-prime-spectrum
+        meaning: the height of a prime ideal p of a commutative ring, the supremum of the lengths of the chains of primes that end at p
   # C5 Data Analysis, Chapter 12
   - latex: '\mathcal{D}_{.}(.)'
     meaning: the singular value thresholding of a matrix A at lambda, which soft thresholds its singular values
@@ -7850,3 +7867,12 @@ symbols:
     meaning: the sine integral, Si(x) the integral of sin(t)/t from 0 to x
     concept: gibbs-phenomenon
     volume: N8
+  # A7 Commutative Algebra, Chapter 1
+  - latex: '\operatorname{Spec} .'
+    meaning: the prime spectrum of a commutative ring A, the set of its prime ideals with the Zariski topology
+    concept: prime-spectrum
+    volume: A7
+  - latex: '\operatorname{nil}(.)'
+    meaning: the nilradical of a commutative ring A, the set of its nilpotent elements
+    concept: nilradical
+    volume: A7
