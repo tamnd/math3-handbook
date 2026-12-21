@@ -31,7 +31,7 @@ ALT = ("Two polynomial curves on x from 0 to 10, both starting at the value 1 at
 
 @figure("c3-cgm-chebyshev-scaled", size=(WIDE, 2.2), aspect="auto", alt=ALT)
 def scaled(c):
-    c.axes(0, 10.4, -0.35, 1.05, xlabel="x", ylabel="", xticks=[0, 1, 5, 10], yticks=[-0.25, 0, 0.25, 0.5, 1],
+    c.axes(0, 10.4, -0.35, 1.05, xlabel="x", ylabel="", xticks=[0, 1, 3, 10], yticks=[-0.25, 0, 0.25, 0.5, 1],
            grid=True, over=0.25)
     for k, col in ((3, "accent"), (6, "ink")):
         c.function(lambda x, k=k: p(k, x), 0, 10, n=600, color=col, width=1.0)

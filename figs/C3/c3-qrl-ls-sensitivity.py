@@ -68,7 +68,7 @@ def sensitivity(a, b):
         logaxes(cv, 0.5, 9.5, -16, 2, xlabel=r"\kappa_2", ylabel=r"\text{error}", xticks=[1, 3, 5, 7, 9],
                 yticks=[-16, -12, -8, -4, 0])
         cv.curve([(0.5, lu + 0.5), (9.5, lu + 9.5)], color="muted", width=0.6)
-        cv.label((9.5, lu + 9.5), r"u \kappa", pos="below left", size="footnotesize", color="muted", gap=3)
+        cv.label((9.5, lu + 9.5), r"u \kappa", pos="above left", size="footnotesize", color="muted", gap=3)
         cv.curve([(0.5, lu + 1), (8.5, lu + 17)], color="muted", width=0.6)
         cv.label((8.5, lu + 17), r"u \kappa^{2}", pos="left", size="footnotesize", color="muted", gap=4)
         for e, (q, nm) in GO[rho].items():

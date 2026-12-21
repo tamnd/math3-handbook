@@ -43,6 +43,6 @@ def opening(c):
     c.polyline(pts, color="accent", width=1.1)
     for p in pts:
         c.point(p, r=1.4, color="accent")
-    c.label((12.3, math.log10(NONE[-1])), r"\text{no shift}", pos="above left", size="footnotesize", gap=2)
+    c.label((12.3, math.log10(NONE[-1])), r"\text{no shift}", pos="below left", size="footnotesize", gap=2)
     c.label((12.3, math.log10(RAY[-1])), r"\text{Rayleigh}", pos="below left", size="footnotesize", gap=2)
     c.label(pts[-1], r"\text{Wilkinson}", pos="right", size="footnotesize", gap=3)

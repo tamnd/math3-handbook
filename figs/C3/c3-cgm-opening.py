@@ -33,7 +33,7 @@ ALT = ("A plot on a log scale of the energy norm of the error of CG against the 
 @figure("c3-cgm-opening", size=(WIDE, 2.2), aspect="auto", alt=ALT)
 def opening(c):
     ylog_axes(c, 0, 202, -12, 0.3, "k", "", [0, 50, 100, 150, 200], [-12, -9, -6, -3, 0], over=0.3)
-    for m, col, at, pos in ((15, "accent", 30, "below left"), (31, "muted", 110, "above right"),
+    for m, col, at, pos in ((15, "accent", 30, "below left"), (31, "muted", 105, "below left"),
                             (63, "ink", 180, "above right")):
         h = RUNS[m]
         c.polyline([(k, math.log10(v)) for k, v in enumerate(h) if v > 1e-12], color=col, width=1.0)

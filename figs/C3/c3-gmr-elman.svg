@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.17pt" height="169.23pt" viewBox="0 0 299.17 169.23">
 <!-- figure c3-gmr-elman from figs/C3/c3-gmr-elman.py, function elman; fig:gmr-elman -->
-<metadata id="m3-figure">{"name": "c3-gmr-elman", "source": "figs/C3/c3-gmr-elman.py", "function": "elman", "labels": ["fig:gmr-elman"], "sha256": "713a11b5b23d9636e1449b5237d2971f76a3c81ca2daa7c7a08f85133bfb6ae2", "alt": "Two panels. (a) The complex plane with the 100 eigenvalues of A as dots inside a circle of radius 0.52 about 1, the boundary of the field of values W(A) as a larger closed curve around them, and a dashed vertical line at Re z = 0.31 that touches W(A) on the left. (b) On a log scale against k from 0 to 40: the GMRES residual falls from 1 to about 10^{-15} by step 40; Elman's bound is a line that falls only to about 0.5 by step 40; the eigenvalue bound starts at 204 and falls parallel to the residual."}</metadata>
+<metadata id="m3-figure">{"name": "c3-gmr-elman", "source": "figs/C3/c3-gmr-elman.py", "function": "elman", "labels": ["fig:gmr-elman"], "sha256": "024a42398e7ed49a53b6e8988ebc3e013cd50f69b8e951137b76db2f9d09f408", "alt": "Two panels. (a) The complex plane with the 100 eigenvalues of A as dots inside a circle of radius 0.52 about 1, the boundary of the field of values W(A) as a larger closed curve around them, and a dashed vertical line at Re z = 0.31 that touches W(A) on the left. (b) On a log scale against k from 0 to 40: the GMRES residual falls from 1 to about 10^{-15} by step 40; Elman's bound is a line that falls only to about 0.5 by step 40; the eigenvalue bound starts at 204 and falls parallel to the residual."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -374,23 +374,23 @@
 <use xlink:href="#glyph-4-4" x="264.779" y="22.42"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-13" x="223.078" y="39.118"/>
+<use xlink:href="#glyph-1-13" x="226.86" y="39.118"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="226.918" y="39.118"/>
-<use xlink:href="#glyph-1-14" x="229.743" y="39.118"/>
+<use xlink:href="#glyph-1-6" x="230.7" y="39.118"/>
+<use xlink:href="#glyph-1-14" x="233.524" y="39.118"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="235.844" y="39.118"/>
+<use xlink:href="#glyph-1-8" x="239.625" y="39.118"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="239.986" y="39.118"/>
-<use xlink:href="#glyph-1-1" x="243.675" y="39.118"/>
-<use xlink:href="#glyph-1-2" x="245.42" y="39.118"/>
-<use xlink:href="#glyph-1-10" x="249.11" y="39.118"/>
+<use xlink:href="#glyph-1-0" x="243.767" y="39.118"/>
+<use xlink:href="#glyph-1-1" x="247.456" y="39.118"/>
+<use xlink:href="#glyph-1-2" x="249.202" y="39.118"/>
+<use xlink:href="#glyph-1-10" x="252.891" y="39.118"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-6" x="252.804" y="36.143"/>
+<use xlink:href="#glyph-3-6" x="256.586" y="36.143"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="223.026" y="161.356"/>
