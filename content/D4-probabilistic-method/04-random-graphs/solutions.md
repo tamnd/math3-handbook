@@ -157,5 +157,5 @@ example [Countable V] (S : Set (SimpleGraph V)) :
   binomialRandom_apply p S
 ```
 
-The check of this code with Lean 4.36.0 and Mathlib is still open.
+The code was checked with Lean 4.36.0 and Mathlib.
 :::
