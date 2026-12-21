@@ -4,6 +4,6 @@ concepts: [tensor-product-abelian, homology-with-coefficients, free-resolution-a
 figures: [g5-coh-opening, g5-coh-coboundary, g5-coh-resolution, g5-coh-uct-diagram, g5-coh-rp2-cells, g5-coh-rpn-table, g5-coh-klein, g5-coh-circle-map, g5-coh-ext-table]
 sources: [alexander1936, whitney1938, eilenbergmaclane1942, eilenbergmaclane1945, cartaneilenberg1956, brown1962, massey1991, hatcher2002, mathlib2026]
 source: content/G5-algebraic-topology/09-cohomology/chapter.yaml
-source_hash: "00000000"
+source_hash: "dd40a8c9"
 translator: agent
 reviewed_by: ""

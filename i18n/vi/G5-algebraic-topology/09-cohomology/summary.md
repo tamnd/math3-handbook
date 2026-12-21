@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G5-algebraic-topology/09-cohomology/summary.md
-source_hash: "00000000"
+source_hash: "2ef48dca"
 translator: agent
 reviewed_by: ""
 ---

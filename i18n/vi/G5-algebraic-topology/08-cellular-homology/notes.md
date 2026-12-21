@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G5-algebraic-topology/08-cellular-homology/notes.md
-source_hash: "0a604525"
+source_hash: "86afe4cd"
 translator: agent
 reviewed_by: ""
 ---
