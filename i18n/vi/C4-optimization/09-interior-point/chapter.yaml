@@ -1,0 +1,9 @@
+title: "Phương pháp điểm trong"
+budget: 34
+concepts: [quadratic-penalty-method, exact-penalty-function, augmented-lagrangian, logarithmic-barrier, central-path, self-concordant-function, path-following-method, primal-dual-interior-point-method, semidefinite-program, second-order-cone-program]
+figures: [c4-ipm-opening, c4-ipm-penalty, c4-ipm-multipliers, c4-ipm-barrier, c4-ipm-central-path, c4-ipm-self-concordance, c4-ipm-short-step, c4-ipm-gap, c4-ipm-cones, c4-ipm-counts]
+sources: [courant1943, frisch1955, fiacco1968, hestenes1969, powell1969, dikin1967, khachiyan1979, karmarkar1984, renegar1988, nesterov1994, mehrotra1992, wright1997, boyd2004, nocedal2006, nesterov2018, vandenberghe1996, lovasz1979a]
+source: content/C4-optimization/09-interior-point/chapter.yaml
+source_hash: "b60a87af"
+translator: agent
+reviewed_by: ""
