@@ -30,6 +30,10 @@ Find the ridge weight $\lambda$ with $\operatorname{df}(\lambda) = 5$ on the tra
 Prove @thm:rgl-effective-df again without the SVD of $X$: use the eigenvalues $\mu_j$ of $X^{\mathsf T} X$ and the identity $\operatorname{tr} H_\lambda = \operatorname{tr}\big( (X^{\mathsf T} X + \lambda I)^{-1} X^{\mathsf T} X \big)$. Then show that $\operatorname{df}'(\lambda) = -\sum_j \mu_j / (\mu_j + \lambda)^2$ and that $\operatorname{df}$ is convex on $[0, \infty)$.
 :::
 
+::: exercise exr:rgl-posterior-cov {level=2}
+Let $X$ have rank $p$ and the thin SVD $X = UDV^{\mathsf T}$. In part 2 of @prop:rgl-ridge-prior, write the posterior covariance $\sigma^2 (X^{\mathsf T} X + \lambda I)^{-1}$ in terms of $V$ and the $d_j$. Show that for each unit vector $w$ the posterior variance of $w^{\mathsf T} \beta$ is less than $\sigma^2 w^{\mathsf T} (X^{\mathsf T} X)^{-1} w$. What is the limit of the posterior mean as $\tau \to \infty$?
+:::
+
 ::: exercise exr:rgl-prior-lasso {level=2}
 In part 2 of @prop:rgl-ridge-prior, give each $\beta_j$ the independent Laplace prior with the density $\frac{1}{2\tau} e^{-\lvert b \rvert / \tau}$. Show that the posterior mode solves @eq:rgl-lasso with $\lambda = \sigma^2 / (n\tau)$. In the model with one coefficient, $X = \mathbf{1}$ and $n = 1$, explain why the posterior mean is not 0 when $y \ne 0$, while the mode is 0 for small $\lvert y \rvert$.
 :::
@@ -92,7 +96,7 @@ Prove @prop:rgl-fast-rate. From @eq:rgl-basic and $\lVert \beta^* \rVert_1 - \lV
 ::: exercise exr:rgl-tibshirani {level=4 source=tibshirani1996}
 R. Tibshirani defined the lasso as least squares under the constraint $\lVert b \rVert_1 \le t$.
 
-1. Show that for each $\lambda > 0$ there is a $t$ with the same solutions, and that for each $t$ below the 1-norm of least squares there is such a $\lambda$. Use @thm:rgl-lasso-kkt and the [[karush-kuhn-tucker-conditions|KKT conditions]].
+1. Show that for each $\lambda > 0$ there is a $t$ with the same solutions, and that for each $t > 0$ below the least 1-norm of a least squares solution there is such a $\lambda$. Use @thm:rgl-lasso-kkt and the [[karush-kuhn-tucker-conditions|KKT conditions]].
 2. Show that $\lVert b \rVert_1 \le t$ holds if and only if $s^{\mathsf T} b \le t$ for all $2^p$ sign vectors $s$, so that the problem is a quadratic program.
 3. For orthonormal columns, find $\lambda$ as a function of $t$.
 :::

@@ -5,7 +5,7 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:rgl-opening
-1. After the centring each column of $X$ and the vector $y$ have the mean 0. By @thm:linm-centring the intercept of the fit is then 0, so the fit needs no constant column, and the prediction adds back $\bar y$.
+1. After the centring each column of $X$ and the vector $y$ have the mean 0. With a constant column, the normal equations give the intercept $\bar y - \bar x^{\mathsf T} b$, where $\bar x$ is the vector of column means. Both means are 0, so the intercept is 0. The fit needs no constant column, and the prediction adds back $\bar y$.
 2. No. The column in milligrams is 1000 times the column in grams, and so is its scale $s_j$. The standardized column is the same, so its coefficient is the same.
 3. The fit is a fixed rule for new wines, and it must not use the test data. A test set with its own means and scales would change the rule, and a single new wine has no scale at all.
 :::
@@ -74,6 +74,10 @@ The function $\operatorname{df}$ falls from 11 to 0, so bisection on $\log \lamb
 
 ::: solution exr:rgl-df-derivative
 Let $X^{\mathsf T} X = W M W^{\mathsf T}$ with $W$ orthogonal and $M = \operatorname{diag}(\mu_1, \dots, \mu_p)$. The trace is invariant under cyclic shifts, so $\operatorname{tr} H_\lambda = \operatorname{tr}\big( (X^{\mathsf T} X + \lambda I)^{-1} X^{\mathsf T} X \big)$. The matrix in the trace is $W (M + \lambda I)^{-1} M W^{\mathsf T}$, and its trace is $\sum_j \mu_j / (\mu_j + \lambda)$. This is @eq:rgl-df with $\mu_j = d_j^2$. Each term has the derivative $-\mu_j/(\mu_j + \lambda)^2$, and the second derivative $2\mu_j/(\mu_j + \lambda)^3 \ge 0$. So $\operatorname{df}$ falls and is convex.
+:::
+
+::: solution exr:rgl-posterior-cov
+Here $V$ is orthogonal, and $X^{\mathsf T} X + \lambda I = V (D^2 + \lambda I) V^{\mathsf T}$. So the posterior covariance is $\sigma^2 \sum_j v_j v_j^{\mathsf T} / (d_j^2 + \lambda)$. For a unit vector $w$, the posterior variance of $w^{\mathsf T} \beta$ is $\sigma^2 \sum_j (v_j^{\mathsf T} w)^2 / (d_j^2 + \lambda)$. Each term is at most $\sigma^2 (v_j^{\mathsf T} w)^2 / d_j^2$, and some $v_j^{\mathsf T} w$ is not 0, so the sum is less than $\sigma^2 w^{\mathsf T} (X^{\mathsf T} X)^{-1} w$. As $\tau \to \infty$, $\lambda = \sigma^2/\tau^2 \to 0$, and the mean $\hat\beta_\lambda = \sum_j d_j (u_j^{\mathsf T} y) v_j / (d_j^2 + \lambda)$ tends to the least squares estimate $\sum_j (u_j^{\mathsf T} y) v_j / d_j$.
 :::
 
 ::: solution exr:rgl-prior-lasso
@@ -152,7 +156,7 @@ So $\lVert \Delta \rVert \le 3\sqrt{k}\lambda/\kappa$, and then $\frac1n \lVert 
 :::
 
 ::: solution exr:rgl-tibshirani
-1. Let $\hat b$ minimize @eq:rgl-lasso, and let $t = \lVert \hat b \rVert_1$. For each $b$ with $\lVert b \rVert_1 \le t$, $F(b) \ge F(\hat b)$ gives $\frac{1}{2n}\lVert y - Xb \rVert^2 \ge \frac{1}{2n}\lVert y - X\hat b \rVert^2 + \lambda(t - \lVert b \rVert_1) \ge \frac{1}{2n}\lVert y - X\hat b \rVert^2$. So $\hat b$ solves the constrained problem. Conversely, let $0 < t$ be below the least 1-norm of a least squares solution, and let $\hat b$ solve the constrained problem. The constraint is convex and has an interior point, so the KKT conditions give a multiplier $\lambda \ge 0$ for which $\hat b$ minimizes $\frac{1}{2n}\lVert y - Xb \rVert^2 + \lambda \lVert b \rVert_1$. If $\lambda = 0$, $\hat b$ would be a least squares solution with $\lVert \hat b \rVert_1 \le t$, which is impossible. So $\lambda > 0$.
+1. Let $\hat b$ minimize @eq:rgl-lasso, and let $t = \lVert \hat b \rVert_1$. For each $b$ with $\lVert b \rVert_1 \le t$, $F(b) \ge F(\hat b)$ gives $\frac{1}{2n}\lVert y - Xb \rVert^2 \ge \frac{1}{2n}\lVert y - X\hat b \rVert^2 + \lambda(t - \lVert b \rVert_1) \ge \frac{1}{2n}\lVert y - X\hat b \rVert^2$. So $\hat b$ solves the constrained problem. Every solution $b'$ of the constrained problem also minimizes @eq:rgl-lasso: $\lVert y - Xb' \rVert^2 \le \lVert y - X\hat b \rVert^2$ and $\lVert b' \rVert_1 \le t$ give $F(b') \le F(\hat b)$. So the two problems have the same solutions. Conversely, let $0 < t$ be below the least 1-norm of a least squares solution, and let $\hat b$ solve the constrained problem. The constraint is convex and has an interior point, so the KKT conditions give a multiplier $\lambda \ge 0$ for which $\hat b$ minimizes $\frac{1}{2n}\lVert y - Xb \rVert^2 + \lambda \lVert b \rVert_1$. If $\lambda = 0$, $\hat b$ would be a least squares solution with $\lVert \hat b \rVert_1 \le t$, which is impossible. So $\lambda > 0$, and complementary slackness gives $\lVert \hat b \rVert_1 = t$. The first half with this $\lambda$ then shows that the two problems have the same solutions.
 2. For each $s$, $s^{\mathsf T} b \le \lVert b \rVert_1$, with equality for $s_j = \operatorname{sign} b_j$. So $\lVert b \rVert_1 = \max_s s^{\mathsf T} b$. The problem minimizes a convex quadratic under $2^p$ linear constraints.
 3. By @thm:rgl-orthonormal, $\lVert \hat\beta_\lambda \rVert_1 = \sum_j (\lvert z_j \rvert - \lambda)_+$. This is continuous and piecewise linear in $\lambda$, and it falls strictly until it reaches 0. Given $t$, sort $\lvert z_{(1)} \rvert \ge \dots \ge \lvert z_{(p)} \rvert$, put $z_{(p+1)} = 0$, and take the least $m$ with $\sum_{i \le m} (\lvert z_{(i)} \rvert - \lvert z_{(m+1)} \rvert) \ge t$. Then $\lambda = \big( \sum_{i \le m} \lvert z_{(i)} \rvert - t \big)/m$.
 :::

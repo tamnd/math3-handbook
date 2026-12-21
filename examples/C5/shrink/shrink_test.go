@@ -257,8 +257,8 @@ func TestCoordinate(t *testing.T) {
 		return g
 	}
 	a, b, c := gaps(0.03, false), gaps(0.003, false), gaps(0.003, true)
-	if !(a[14] < 1e-11 && b[20] > 1e-6 && b[40] < 1e-11 && c[40] > 1e-4) {
-		t.Errorf("gaps %g %g %g %g", a[14], b[20], b[40], c[40])
+	if !(a[13] >= 1e-11 && a[14] < 1e-11 && b[20] > 1e-6 && b[36] >= 1e-11 && b[37] < 1e-11 && c[40] > 1e-4) {
+		t.Errorf("gaps %g %g %g %g %g %g", a[13], a[14], b[20], b[36], b[37], c[40])
 	}
 }
 

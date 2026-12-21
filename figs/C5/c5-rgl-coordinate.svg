@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.89pt" height="165.04pt" viewBox="0 0 374.89 165.04">
 <!-- figure c5-rgl-coordinate from figs/C5/c5-rgl-coordinate.py, function coordinate; fig:rgl-coordinate -->
-<metadata id="m3-figure">{"name": "c5-rgl-coordinate", "source": "figs/C5/c5-rgl-coordinate.py", "function": "coordinate", "labels": ["fig:rgl-coordinate"], "sha256": "f64aaea63f519243351e2b56c56b27f3ae84dafefed10239e9df1bfc9ddb9195", "alt": "Three curves of the gap in the lasso objective of the wines, on a logarithmic scale from 1 down to 10^-13, against the sweep from 0 to 40. Coordinate descent with lam = 0.03 falls fastest and is below 10^-13 within about 16 sweeps. With lam = 0.003 it falls more slowly and passes 10^-11 within 40 sweeps. The proximal gradient method with lam = 0.003 stays above 10^-4 after 40 steps."}</metadata>
+<metadata id="m3-figure">{"name": "c5-rgl-coordinate", "source": "figs/C5/c5-rgl-coordinate.py", "function": "coordinate", "labels": ["fig:rgl-coordinate"], "sha256": "48d8135e209cc8c80532828c9e2963bab06d46c6f1eda7b8a21abdf78f00d09f", "alt": "Three curves of the gap in the lasso objective of the wines, on a logarithmic scale from 1 down to 10^-13, against the sweep from 0 to 40. Coordinate descent with lam = 0.03 falls fastest and is below 10^-13 within about 16 sweeps. With lam = 0.003 it falls more slowly and passes 10^-11 after 37 sweeps. The proximal gradient method with lam = 0.003 stays above 10^-4 after 40 steps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

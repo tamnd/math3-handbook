@@ -54,7 +54,10 @@ def ellipse(level, m=240):
 def balls(a, b):
     for c, ball, sol, name in ((a, circle[::200], R2, r"\lVert b \rVert_2 \le 1"),
                                (b, diamond[::200], L1, r"\lVert b \rVert_1 \le 1")):
-        c.axes(-1.3, 3.0, -1.2, 1.7, xlabel="b_1", ylabel="b_2", xticks=[-1, 1], yticks=[-1, 1], over=0.2)
+        c.axes(-1.3, 3.0, -1.2, 1.7, xlabel="b_1", ylabel="b_2", xticks=[-1, 1], yticks=[-1, 1], over=0.2,
+               bare=("x1", "x-1", "y1", "y-1"))
+        for p, lab, pos in (((-1, 0), "-1", "below left"), ((0, 1), "1", "above left"), ((0, -1), "-1", "below left")):
+            c.label(p, lab, pos=pos, size="footnotesize", gap=4)
         c.region([tuple(p) for p in ball], color="accent")
         c.path([tuple(p) for p in ball], color="accent", width=0.9, closed=True)
         lev = q(sol)

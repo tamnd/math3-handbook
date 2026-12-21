@@ -33,7 +33,7 @@ $$ F(c) < \frac12 F(\hat b) + \frac12 F(\tilde b) = m , $$
 which is impossible. So $X\hat b = X\tilde b$, the two quadratic parts are equal, and the equality $F(\hat b) = F(\tilde b)$ gives $\lVert \hat b \rVert_1 = \lVert \tilde b \rVert_1$. The residual is the same, and so are the covariances and $E$.
 :::
 
-By @eq:rgl-kkt, every nonzero coefficient of every minimizer has its index in $E$. The coefficients themselves can differ: with two equal columns, any split of a coefficient between them with the same signs gives the same $F$. R. Tibshirani showed that the minimizer is unique when the columns are in general position, which holds with probability 1 when the entries of $X$ have a continuous law [@tibshirani2013]. If $X$ has rank $p$, as for the wines, uniqueness is clear from the strict convexity of $F$.
+By @eq:rgl-kkt, every nonzero coefficient of every minimizer has its index in $E$. The coefficients themselves can differ: with two equal columns, any split of a coefficient between them with the same signs gives the same $F$. R. J. Tibshirani showed that the minimizer is unique when the columns are in general position, which holds with probability 1 when the entries of $X$ have a continuous law [@tibshirani2013]. If $X$ has rank $p$, as for the wines, uniqueness is clear from the strict convexity of $F$.
 
 ## Straight pieces
 
@@ -81,7 +81,7 @@ Line 3 gives the direction of the piece: by @eq:rgl-piece, $b_A$ moves by $d_A$ 
 The lasso path of the training wines: the eleven coefficients against $\lambda$ from $\lambda_{\max} = 0.394$ to $\lambda_{\max}/1000$, on a logarithmic scale that falls to the right. Coloured as in @fig:rgl-ridge-path. The dashed line marks $\lambda = 0.0298$.
 :::
 
-The exit and the return of fixed acidity show that the lasso does not add variables in a fixed order. When pH and chlorides enter, they explain what fixed acidity explained, and its covariance with the residual falls below $\lambda$. Coordinate descent with warm starts from @sec:rgl-coordinate agrees with LARS at every knot to within $10^{-8}$.
+The exit and the return of fixed acidity show that the lasso does not add variables in a fixed order. Fixed acidity enters after chlorides, and pH enters next. Fixed acidity has a strong negative correlation with pH. As the coefficient of pH grows, pH explains part of what fixed acidity explained, and the covariance of fixed acidity with the residual falls below $\lambda$. Coordinate descent with warm starts from @sec:rgl-coordinate agrees with LARS at every knot to within $10^{-8}$.
 
 ::: check chk:rgl-path
 1. With standardized columns, what does $\lambda_{\max}$ tell us about the correlations of the measurements with the quality?

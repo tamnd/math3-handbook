@@ -54,7 +54,7 @@ Each update can only lower $F$. The method converges because the nonsmooth part 
 The gap $F(b_k) - F^*$ of the lasso on the training wines after $k$ sweeps from $b_0 = 0$, on a logarithmic scale. Coordinate descent with $\lambda = 0.03$ (solid) and $\lambda = 0.003$ (dashed), and the proximal gradient method with $\lambda = 0.003$ and the step $1/L$ (dotted).
 :::
 
-With $\lambda = 0.03$ coordinate descent has a gap below $10^{-11}$ after 14 sweeps. With $\lambda = 0.003$ it is slower: more coefficients are nonzero, among them the correlated pair of fixed acidity and density, and an exact step in one of them undoes part of the step in the other. The gap is $1.2 \cdot 10^{-9}$ after 30 sweeps and below $10^{-11}$ after 40. The proximal gradient method at the same cost per step still has a gap above $10^{-4}$ after 40 steps.
+With $\lambda = 0.03$ coordinate descent has a gap below $10^{-11}$ after 14 sweeps. With $\lambda = 0.003$ it is slower: more coefficients are nonzero, among them the correlated pair of fixed acidity and density, and an exact step in one of them undoes part of the step in the other. The gap is $1.2 \cdot 10^{-9}$ after 30 sweeps and below $10^{-11}$ after 37. The proximal gradient method at the same cost per step still has a gap above $10^{-4}$ after 40 steps.
 
 ## Warm starts
 

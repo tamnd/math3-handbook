@@ -23,7 +23,7 @@ $$ \frac{1}{n} \lvert \varepsilon^{\mathsf T} X \Delta \rvert \le \frac{1}{n} \l
 Put this into @eq:rgl-basic. The right side becomes $\frac{3\lambda}{2} \lVert \beta^* \rVert_1 - \frac{\lambda}{2} \lVert \hat\beta_\lambda \rVert_1 \le \frac{3\lambda}{2} \lVert \beta^* \rVert_1$. Multiply by 2.
 :::
 
-The theorem needs no condition on $X$. How large must $\lambda$ be? Let $X$ be fixed with $\lVert x_j \rVert^2 \le n$ for each $j$, and let $\varepsilon \sim N(0, \sigma^2 I)$. Then $x_j^{\mathsf T} \varepsilon / n$ is normal with the mean 0 and a variance of at most $\sigma^2/n$. By @prop:jll-subgaussian-tail and the union bound over the $p$ columns,
+The theorem needs no condition on $X$. How large must $\lambda$ be? Let $X$ be fixed with $\lVert x_j \rVert^2 \le n$ for each $j$, and let $\varepsilon \sim N(0, \sigma^2 I)$. Then $x_j^{\mathsf T} \varepsilon / n$ is normal with the mean 0 and a variance of at most $\sigma^2/n$. Chernoff's bound (@thm:chernoff-bound) with the moment generating function of a normal law (@prop:mgf-normal) gives $P(\lvert x_j^{\mathsf T} \varepsilon / n \rvert \ge s) \le 2 e^{-ns^2/(2\sigma^2)}$. The union bound over the $p$ columns then gives
 $$ P\Big( \frac{1}{n} \lVert X^{\mathsf T} \varepsilon \rVert_\infty \ge s \Big) \le 2p \, e^{-ns^2/(2\sigma^2)} . $$
 With $s = \sigma \sqrt{2 \ln(2p/\delta)/n}$ the right side is $\delta$. So $\lambda = 2s$ satisfies the condition of @thm:rgl-slow-rate with probability at least $1 - \delta$. Then the error of the fit is at most $3\lambda \lVert \beta^* \rVert_1$, of the order $\sigma \lVert \beta^* \rVert_1 \sqrt{\ln p / n}$. It tends to 0 when $\lVert \beta^* \rVert_1 \sqrt{\ln p / n}$ does, even when $p$ is much larger than $n$.
 
@@ -66,7 +66,7 @@ P. Zhao and B. Yu showed that the irrepresentable condition is almost necessary 
 
 ## A simulation
 
-@fig:rgl-recovery tests these results on simulated data, not on the wines. Take $p = 200$, $\sigma = 0.5$, and $\beta^* = (1, -1, 1, -1, \dots)$ on the first $k$ coordinates and 0 elsewhere, for $k = 5$ and $k = 10$. For each $n = 20, 40, \dots, 300$ we run 100 trials. Trial $t$ with $n$ rows uses the seed $1000n + t$: it draws $X$ row by row with independent standard normal entries, then the noise. The lasso uses $\lambda = 2\sigma\sqrt{2 \ln p / n}$ and coordinate descent from 0 to the tolerance $10^{-10}$. A trial succeeds when the nonzero coefficients are exactly the first $k$.
+@fig:rgl-recovery tests these results on simulated data, not on the wines. Take $p = 200$, $\sigma = 0.5$, and $\beta^* = (1, -1, 1, -1, \dots)$ on the first $k$ coordinates and 0 elsewhere, for $k = 5$ and $k = 10$. For each $n = 20, 40, \dots, 300$ we run 100 trials. Trial $t$, for $t = 0, \dots, 99$, with $n$ rows uses the generator SplitMix64 of `examples/C5/cluster` with the seed $1000n + t$. It draws $X$ row by row with independent standard normal entries, then the noise. Each normal number comes from the polar method of @ex:sim-polar-method, which keeps the first number of each pair. The lasso uses $\lambda = 2\sigma\sqrt{2 \ln p / n}$ and coordinate descent from 0 to the tolerance $10^{-10}$. A trial succeeds when the nonzero coefficients are exactly the first $k$.
 
 ::: figure fig:rgl-recovery {fig=c5-rgl-recovery width=0.85}
 Simulated data with $p = 200$ columns: the share of 100 trials in which the lasso finds exactly the true support, against the number $n$ of rows, for $k = 5$ (solid) and $k = 10$ (dashed) true coefficients. The ticks on the axis mark $2k \ln(p - k)$, 53 and 105.

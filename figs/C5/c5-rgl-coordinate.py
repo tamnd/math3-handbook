@@ -23,12 +23,12 @@ for _ in range(40):
     h.append(W.objective(b, 0.003) - fs)
 GAPS[("ista", 0.003)] = np.array(h)
 A, B, I = GAPS[("cd", 0.03)], GAPS[("cd", 0.003)], GAPS[("ista", 0.003)]
-assert round(L, 2) == 3.09 and A[14] < 1e-11 and B[20] > 1e-6 and B[40] < 1e-11
+assert round(L, 2) == 3.09 and A[13] >= 1e-11 > A[14] and B[20] > 1e-6 and B[36] >= 1e-11 > B[37]
 assert I[40] > 1e-4 and np.all(np.diff(I) <= 0) and np.all(np.diff(A[A > 1e-13]) < 0)
 
 ALT = ("Three curves of the gap in the lasso objective of the wines, on a logarithmic scale from 1 down to 10^-13, "
        "against the sweep from 0 to 40. Coordinate descent with lam = 0.03 falls fastest and is below 10^-13 within "
-       "about 16 sweeps. With lam = 0.003 it falls more slowly and passes 10^-11 within 40 sweeps. The proximal "
+       "about 16 sweeps. With lam = 0.003 it falls more slowly and passes 10^-11 after 37 sweeps. The proximal "
        "gradient method with lam = 0.003 stays above 10^-4 after 40 steps.")
 
 
