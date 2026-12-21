@@ -1,0 +1,11 @@
+key: katznelson2004
+type: book
+authors: [Yitzhak Katznelson]
+title: An Introduction to Harmonic Analysis
+series: Cambridge Mathematical Library
+publisher: Cambridge University Press
+edition: 3
+year: 2004
+isbn: 978-0-521-54359-0
+open: false
+note: Chapter I treats Fourier series on the circle in L^1, homogeneous Banach spaces, the decay of coefficients, and proves that every even convex null sequence is the sequence of coefficients of an integrable function.

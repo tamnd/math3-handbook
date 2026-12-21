@@ -1,0 +1,10 @@
+key: steinshakarchi2003a
+type: book
+authors: [Elias M. Stein, Rami Shakarchi]
+title: "Fourier Analysis: An Introduction"
+series: Princeton Lectures in Analysis I
+publisher: Princeton University Press
+year: 2003
+isbn: 0-691-11384-X
+open: false
+note: An undergraduate introduction. Chapters 2 and 3 treat Fourier series on the circle, convolution, good kernels and uniqueness, with the heat equation and the vibrating string as motivation.

@@ -1,0 +1,11 @@
+key: lebesgue1906
+type: book
+authors: [Henri Lebesgue]
+title: "Leçons sur les séries trigonométriques professées au Collège de France"
+publisher: Gauthier-Villars
+address: Paris
+series: Collection de monographies sur la théorie des fonctions
+year: 1906
+url: https://archive.org/details/leonssurless00lebeuoft
+open: true
+note: In French. Lectures on Fourier series with the new integral, covering functions of bounded variation, the Euler-Fourier formulas, and the fact that the coefficients of an integrable function tend to zero.
