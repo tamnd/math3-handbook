@@ -1,7 +1,7 @@
 ---
 title: σ-đại số của một biến ngẫu nhiên
 source: content/P3-probability-theory/01-measure-foundations/04-pspace-generated.md
-source_hash: "aec7b331"
+source_hash: "0aba00fc"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Một dãy tăng các σ-đại số như vậy là một bộ lọc, chủ đ�
 
 ## Bổ đề Doob-Dynkin
 
-Trong @ex:pspace-dice-partition, biến $Y$ là hằng trên mỗi ô của $X$, nên nó là một hàm của $X$. Kết quả tiếp theo nói rằng điều này đúng trong trường hợp tổng quát: một biến thực mà $\sigma(X)$ quyết định là một hàm đo được của $X$. Kết quả này được gọi là **bổ đề Doob-Dynkin**. @fig:pspace-doob-dynkin cho thấy ý tưởng.
+Trong @ex:pspace-dice-partition, biến $Y$ là hằng trên mỗi ô của $X$, nên nó là một hàm của $X$. **Bổ đề Doob-Dynkin** nói rằng điều này đúng trong trường hợp tổng quát. @fig:pspace-doob-dynkin cho thấy ý tưởng.
 
 ::: figure fig:pspace-doob-dynkin {fig=p3-pspace-doob-dynkin width=0.9}
 Một biến $Y$ là $\sigma(X)$-đo được thì là hằng trên mỗi ô của $X$, nên nó được phân tích qua các giá trị của $X$: $Y = g(X)$. Ở đây $X$ có ba giá trị như trong @fig:pspace-partition, và $g(-1) = g(1) = 1$, $g(0) = 0$ cho $Y = |X|$.
@@ -62,9 +62,7 @@ Với chiều ngược lại, giả sử $Y$ là $\sigma(X)$-đo được. Ta đ
 *Giới hạn.* Trong trường hợp tổng quát, đặt $h_n(y) = \max(-n, \min(n, 2^{-n} \lfloor 2^n y \rfloor))$. Mỗi $h_n$ là một hàm Borel chỉ có hữu hạn giá trị, và $h_n(y) \to y$ với mỗi số thực $y$. Biến $Y_n = h_n(Y)$ là biến đơn giản và $\sigma(X)$-đo được, nên theo bước thứ hai, $Y_n = g_n(X)$ với $g_n$ đo được. Gọi $L$ là tập các $e \in E$ mà tại đó $g_n(e)$ hội tụ trong $\mathbb{R}$. Tập này thuộc $\mathcal{E}$, theo lập luận của @ex:pspace-limits. Đặt $g = \lim_n g_n$ trên $L$ và $g = 0$ ngoài $L$. Khi đó $g$ đo được. Với mỗi $\omega$, dãy $g_n(X(\omega)) = Y_n(\omega)$ hội tụ về $Y(\omega)$, nên $X(\omega) \in L$ và $g(X(\omega)) = Y(\omega)$.
 :::
 
-Chứng minh không hề dùng đến xác suất $\mathbb{P}$, và điều tương tự cũng đúng cho một $Y$ nhận giá trị trong $\mathbb{R}^n$, xét từng tọa độ (@exr:pspace-doob-dynkin-vector). Hàm $g$ không duy nhất. Các giá trị của nó ngoài tập giá trị của $X$ là tùy ý, và chúng không ảnh hưởng gì. Mathlib phát biểu bổ đề cho giá trị trong một không gian Borel chuẩn dưới tên `Measurable.exists_eq_measurable_comp`, và @exr:pspace-lean kiểm tra nó trong Lean.
-
-Bổ đề nối hai cách nhìn về phép lấy điều kiện. P1, Chương 8 định nghĩa $\mathbb{E}[Y \mid X]$ cho một $X$ rời rạc như một hàm $g(X)$ của $X$. Chương 9 định nghĩa $\mathbb{E}[Y \mid \mathcal{G}]$ cho một σ-đại số $\mathcal{G}$ như một biến $\mathcal{G}$-đo được. Với $\mathcal{G} = \sigma(X)$, bổ đề nói rằng hai thứ này là cùng một loại đối tượng: một biến $\sigma(X)$-đo được là một hàm của $X$.
+Chứng minh không hề dùng đến xác suất $\mathbb{P}$, và điều tương tự cũng đúng cho một $Y$ nhận giá trị trong $\mathbb{R}^n$, xét từng tọa độ (@exr:pspace-doob-dynkin-vector). Hàm $g$ không duy nhất, vì các giá trị của nó ngoài tập giá trị của $X$ là tùy ý. @exr:pspace-lean kiểm tra bổ đề này trong Lean.
 
 ::: example ex:pspace-sum-max (Một cặp quyết định được gì)
 Cho $X_1$ và $X_2$ là số chấm của hai con xúc xắc, $S = X_1 + X_2$ và $M = \max(X_1, X_2)$. Liệu $M$ có là một hàm của $S$ không? Không: $S = 7$ với $(1, 6)$, khi đó $M = 6$, và với $(3, 4)$, khi đó $M = 4$. Vậy $M$ không $\sigma(S)$-đo được, và theo bổ đề, không có $g$ nào với $M = g(S)$. Liệu cặp $(X_1, X_2)$, không kể thứ tự, có là một hàm của $(S, M)$ không? Có: số chấm nhỏ hơn là $S - M$. Vậy $\sigma(S, M) = \sigma(\min(X_1, X_2), \max(X_1, X_2))$. σ-đại số này có $21$ ô, là các cặp số chấm không kể thứ tự. Nó nhỏ hơn $\sigma(X_1, X_2)$, vốn có $36$ ô.

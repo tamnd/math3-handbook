@@ -15,7 +15,7 @@ from n4kit import draw_orbit, inflow_starts, linear_orbit
 
 from mhb.figlib import FULL, figure, style
 
-PLACES = [("saddle", (-2.4, -1.3)), ("stable node", (-3.3, 1.2)), ("unstable node", (3.3, 1.2)),
+PLACES = [("saddle", (-2.4, -1.3)), ("stable node", (-3.5, 1.35)), ("unstable node", (3.5, 1.35)),
           ("stable focus", (-1.4, 3.3)), ("unstable focus", (1.4, 3.3)), ("center", (0.0, 5.0))]
 
 
@@ -69,7 +69,7 @@ def mini(c, A, at):
         t1 = 8.0 / float(min(abs(np.linalg.eigvals(B))))
     c.rounded_rect(box[0], box[2], box[1], box[3], 0.05, color="light", width=style.GRID, fill="white")
     for p in starts:
-        pts = linear_orbit(M, p, 0.0, t1, 1500)
+        pts = linear_orbit(M, p, 0.0, t1, 400)
         if rev:
             pts = pts[::-1]
         mapped = [(at[0] + RX * x, at[1] + RY * y) for x, y in pts]

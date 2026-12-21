@@ -8,7 +8,7 @@ The method: the program computes both traces on a fine sample of Y.
 
 import numpy as np
 
-from mhb.figlib import FULL, figure
+from mhb.figlib import FILL, FULL, figure
 
 Y = np.linspace(0, 1, 1001)
 tr = Y[(Y > -1) & (Y < 1)]
@@ -25,12 +25,12 @@ ALT = ("A number line from -1 to 1.5. The space Y = [0, 1] is a thick grey segme
 def relopen(c):
     c.view(-1.4, 1.8, -1.0, 0.9)
     c.number_line(-1, 1.5, step=0.5, labels=True, over=0.2)
-    c.segment((0, 0), (1, 0), color="muted", width=3.2)
+    c.segment((0, 0), (1, 0), color="muted", width=3.2, layer=FILL)  # under the line, so the line shows
     c.segment((-1, 0.45), (1, 0.45), color="ink", width=0.7, dash="dashed")
     c.point((-1, 0.45), color="ink", hollow=True)
     c.point((1, 0.45), color="ink", hollow=True)
     c.label((-0.5, 0.45), "(-1, 1)", pos="above", size="footnotesize")
-    c.segment((0, 0), (1, 0), color="series1", width=1.6)
+    c.segment((0, 0), (1, 0), color="series1", width=1.6, layer=FILL)
     c.point((0, 0), color="series1")
     c.point((1, 0), color="series1", hollow=True)
     c.label((0.5, 0), "[0, 1)", pos="above", size="footnotesize", color="series1")

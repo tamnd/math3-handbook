@@ -42,7 +42,7 @@ The layers of $R = \mathbb{F}_2[C_4]$, with $u = g - 1$. Each box is a copy of t
 
 ## The module version fails
 
-Over a ring that is not Artinian, an Artinian module need not be Noetherian. The Prüfer group $\mathbb{Z}(p^\infty)$ is an Artinian $\mathbb{Z}$-module that is not Noetherian (@prop:flen-prufer). This does not contradict the theorem, since $\mathbb{Z}$ is not Artinian. The ring $\mathbb{Z}$ is Noetherian, so the converse direction also fails: a Noetherian ring has Noetherian modules, such as $\mathbb{Z}$ itself, that are not Artinian. The theorem needs the chain condition on the ring.
+Over a ring that is not Artinian, an Artinian module need not be Noetherian. The Prüfer group $\mathbb{Z}(p^\infty)$ is an Artinian $\mathbb{Z}$-module that is not Noetherian (@prop:flen-prufer). This does not contradict the theorem, since $\mathbb{Z}$ is not Artinian. The ring $\mathbb{Z}$ is Noetherian, so the converse direction also fails: a Noetherian ring has Noetherian modules, such as $\mathbb{Z}$ itself, that are not Artinian.
 
 ::: check chk:jrad-hopkins
 1. Find the length of $\mathbb{Z}/72$ from its layers $R/J$, $J/J^2$ and $J^2$.

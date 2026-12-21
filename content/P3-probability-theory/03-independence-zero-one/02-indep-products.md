@@ -2,7 +2,7 @@
 title: Product measures and existence
 ---
 
-Independence is a property of the joint law. For two random variables it says that the joint law is the product of the two laws, and products of measures are the subject of N6, Chapter 7. This section joins the two languages, and it asks which independent families exist.
+Independence says that the joint law is the product of the laws, and products of measures are the subject of N6, Chapter 7. This section joins the two languages, and it asks which independent families exist.
 
 ::: example ex:indep-diagonal (A product law and a diagonal law)
 Let $X$ and $Y$ be independent and uniform on $(0, 1)$. The pair $(X, Y)$ is uniform on the unit square: its law gives each rectangle $(a, b] \times (c, d]$ the probability $(b - a)(d - c)$, which is its area. So $\mathbb{P}(X + Y \le 1) = \frac12$, the area of a triangle, and
@@ -24,7 +24,7 @@ $$ \mu_{(X, Y)}(B \times C) = \mathbb{P}(X \in B, Y \in C), \qquad (\mu_X \otime
 If the two laws are equal, these two numbers are equal for all $B$ and $C$, and this is the independence of $\sigma(X)$ and $\sigma(Y)$. Conversely, if $X$ and $Y$ are independent, the two probabilities agree on the rectangles. The rectangles form a π-system that generates $\mathcal{E} \otimes \mathcal{G}$, so the two probabilities agree on $\mathcal{E} \otimes \mathcal{G}$ by @thm:pspace-law-unique. The proof for $n$ factors is the same, with the boxes $B_1 \times \cdots \times B_n$.
 :::
 
-The proposition turns each question about an independent pair into a question about a product measure. Then Tonelli's and Fubini's theorems of N6 (@thm:fub-tonelli, @thm:fub-fubini) compute the means as iterated integrals. P1 proved the next result by an approximation with discrete variables (@thm:expectation-product-independent). Here is a second proof, from the product law and Fubini's theorem.
+With it, Tonelli's and Fubini's theorems of N6 (@thm:fub-tonelli, @thm:fub-fubini) compute the means of independent variables as iterated integrals. P1 proved the next result by an approximation with discrete variables (@thm:expectation-product-independent). Here is a second proof, from the product law and Fubini's theorem.
 
 ::: proposition prop:indep-mean-product (The mean of a product)
 Let $X$ and $Y$ be independent real random variables.
@@ -44,7 +44,7 @@ In @ex:indep-diagonal the pair $(X, Y')$ has $\mathbb{E}[XY'] = \frac13 \ne \fra
 
 ## Independent sequences exist
 
-The strong law, the 0-1 laws and the random series of the next chapter all start from a sequence $X_1, X_2, \ldots$ of independent random variables with given laws. Such a sequence exists. Chapter 1 built it on $[0, 1)$ with Lebesgue measure (part 2 of @prop:pspace-quantile-sample). It deals the binary digits of one uniform number to infinitely many players, and each player turns its digits into a variable by the quantile transform.
+The strong law, the 0-1 laws and the random series of the next chapter all start from a sequence $X_1, X_2, \ldots$ of independent random variables with given laws. Such a sequence exists. Chapter 1 built it on $[0, 1)$ with Lebesgue measure (part 2 of @prop:pspace-quantile-sample).
 
 N6 gives a second construction with the infinite product of probabilities (@prop:fub-independent-sequences). For laws $\mu_1, \mu_2, \ldots$ on $\mathbb{R}$ there is one probability $\bigotimes_n \mu_n$ on $\mathbb{R}^{\mathbb{N}}$ with the product σ-algebra, for which the coordinates $x \mapsto x_n$ are independent and $x_n$ has the law $\mu_n$. It gives each box $B_1 \times \cdots \times B_n \times \mathbb{R} \times \mathbb{R} \times \cdots$ the probability $\mu_1(B_1) \cdots \mu_n(B_n)$. By @thm:pspace-law-unique each independent sequence with these laws has the law $\bigotimes_n \mu_n$. So the two constructions give the same law.
 
@@ -56,7 +56,7 @@ $$ \nu_{n+1}(B \times \mathbb{R}) = \nu_n(B) . $$
 Then there is exactly one probability $\nu$ on $\mathbb{R}^{\mathbb{N}}$ with the product σ-algebra such that $\nu(B \times \mathbb{R} \times \mathbb{R} \times \cdots) = \nu_n(B)$ for each $n$ and each Borel set $B \subseteq \mathbb{R}^n$.
 :::
 
-We do not prove the theorem here. Uniqueness follows from @thm:pspace-law-unique, since the cylinders $B \times \mathbb{R} \times \cdots$ form a π-system. The existence is the hard part: $\nu$ is defined on the cylinders by the formula of the theorem, and the extension theorem of Carathéodory (N6, Chapter 3) needs countable additivity on the cylinders. The proof of this uses that a Borel probability on $\mathbb{R}^n$ is inner regular, with compact sets. P4, Chapter 1 proves the theorem for laws on Polish spaces and for index sets other than $\mathbb{N}$. For product laws, $\nu_n = \mu_1 \otimes \cdots \otimes \mu_n$, the theorem gives the infinite product of N6.
+We do not prove the theorem here. Uniqueness follows from @thm:pspace-law-unique, since the cylinders $B \times \mathbb{R} \times \cdots$ form a π-system. The existence is the hard part: $\nu$ is defined on the cylinders by the formula of the theorem, and the extension theorem of Carathéodory (N6, Chapter 3) needs countable additivity on the cylinders. The proof of this uses that a Borel probability on $\mathbb{R}^n$ is inner regular, with compact sets. P4, Chapter 1 proves the theorem for laws on Polish spaces and for index sets other than $\mathbb{N}$.
 
 ::: example ex:indep-markov-consistent (The laws of a random walk are consistent)
 Let $\nu_n$ be the law of $(S_1, \ldots, S_n)$ for a simple random walk with steps $\pm 1$, each with probability $\frac12$: $\nu_n$ gives each path $(s_1, \ldots, s_n)$ with steps $\pm 1$ from $s_0 = 0$ the probability $2^{-n}$. The consistency holds: a path of length $n$ has exactly two extensions to length $n + 1$, each with probability $2^{-n-1}$. Here the extension theorem is not needed, since $S_n = X_1 + \cdots + X_n$ with independent steps. For a Markov chain the laws $\nu_n$ are given by a product of transition probabilities, and the consistency is the fact that each row of the matrix sums to $1$. Chapter 12 uses this.

@@ -1,0 +1,12 @@
+key: baldi1989
+type: article
+authors: [Pierre Baldi, Kurt Hornik]
+title: "Neural networks and principal component analysis: learning from examples without local minima"
+journal: Neural Networks
+volume: 2
+number: 1
+year: 1989
+pages: 53-58
+doi: 10.1016/0893-6080(89)90014-2
+open: false
+note: Shows that the squared error of a linear network with one hidden layer of k units has no local minima other than the global ones, which project onto the span of the k leading principal directions, and that its other critical points are saddles.

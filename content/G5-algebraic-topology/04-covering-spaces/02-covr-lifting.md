@@ -2,7 +2,7 @@
 title: Covering maps and lifting
 ---
 
-This section names the property of the five examples and proves the lifting theorems of Section 2.5 for it. Then $\pi_1(X, x_0)$ acts on the points over $x_0$, and this action counts the sheets.
+This section names the property of the five examples and proves the lifting theorems of Section 2.5 for it.
 
 ## Covering maps
 
@@ -44,7 +44,7 @@ Let $A$ be the set of the points $y \in Y$ with $\tilde{f}_1(y) = \tilde{f}_2(y)
 If $y \in A$, then $V_1 = V_2$. For $z \in N$ the points $\tilde{f}_1(z)$ and $\tilde{f}_2(z)$ lie in $V_1$ and have the same image $f(z)$, and $p$ is injective on $V_1$, so they are equal. Thus $N \subseteq A$. If $y \notin A$, then $V_1 \ne V_2$, since $p$ is injective on a sheet and the two points have the same image. The sheets are disjoint, so $\tilde{f}_1(z) \ne \tilde{f}_2(z)$ for all $z \in N$. Thus $N$ does not meet $A$. So $A$ is open and closed. It is not empty, and $Y$ is connected, so $A = Y$.
 :::
 
-The main theorem of this section is the general form of @prop:fgrp-homotopy-lifting, with the same proof. We cut $I$ into small pieces and lift piece by piece with the inverse of $p$ on a sheet. Since $Y$ need not be compact, we lift near one point of $Y$ at a time and then glue.
+The main theorem of this section is the general form of @prop:fgrp-homotopy-lifting, with the same proof.
 
 ::: theorem thm:covr-homotopy-lifting (Homotopy lifting)
 Let $p \colon \tilde{X} \to X$ be a covering map, let $F \colon Y \times I \to X$ be a map, and let $\tilde{f} \colon Y \to \tilde{X}$ be a lift of $y \mapsto F(y, 0)$. There is exactly one lift $\tilde{F} \colon Y \times I \to \tilde{X}$ of $F$ with $\tilde{F}(y, 0) = \tilde{f}(y)$ for all $y \in Y$.
@@ -106,7 +106,7 @@ Let $p \colon (\tilde{X}, \tilde{x}_0) \to (X, x_0)$ be a covering map with $\ti
 For loops $f$ and $g$ at $x_0$, the rules of a right action give $\tilde{x}_0 \cdot [f] = \tilde{x}_0 \cdot [g]$ exactly when $\tilde{x}_0 \cdot [f] [g]^{-1} = \tilde{x}_0$. By @prop:covr-injective this holds exactly when $[f] [g]^{-1} \in H$, that is when $H [f] = H [g]$. So the map is well defined and injective. Let $\tilde{x} \in p^{-1}(x_0)$. Since $\tilde{X}$ is path-connected, there is a path $\tilde{f}$ from $\tilde{x}_0$ to $\tilde{x}$. Then $f = p \circ \tilde{f}$ is a loop at $x_0$, its lift from $\tilde{x}_0$ is $\tilde{f}$, and so $\tilde{x}_0 \cdot [f] = \tilde{x}$. Thus the map is onto. The map $g H \mapsto H g^{-1}$ is a bijection from the left cosets to the right cosets, so their number is the index of @def:cos-index.
 :::
 
-This is the orbit-stabilizer theorem (@thm:act-orbit-stabilizer) for the right action on the fiber, which is transitive. We test it on the examples of @sec:covr-examples.
+This is the orbit-stabilizer theorem (@thm:act-orbit-stabilizer) for the right action on the fiber, which is transitive.
 
 ::: example ex:covr-sheets-examples (Sheets and subgroups)
 For the power map $p_n(z) = z^n$ of @ex:covr-power, $p_n \circ \omega_1 = \omega_n$, so $(p_n)_*$ maps the generator $[\omega_1]$ of $\pi_1(S^1) \cong \mathbb{Z}$ to $[\omega_n] = n$ (@thm:fgrp-circle). Thus $H = n \mathbb{Z}$, of index $n$, and $p_n$ has $n$ sheets. For the line over the circle, $\mathbb{R}$ is contractible, so $H = 0$, and the fiber $\mathbb{Z}$ is in bijection with $\pi_1(S^1)$. This bijection is the degree of @def:fgrp-loop-degree.

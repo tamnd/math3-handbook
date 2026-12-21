@@ -8,7 +8,7 @@ Chapter 2 found the group of the circle by lifting each loop to a path in the re
 The helix above the circle. The open arc $U$ of the circle has a preimage that is a stack of disjoint arcs, each mapped onto $U$ homeomorphically. The loop $\omega_1$ at $x_0$ lifts to the path from $0$ to $1$ on the helix, and the points over $x_0$ are the integers.
 :::
 
-The subgroups of $\pi_1(X)$ and the covering spaces of $X$ match. A covering space gives the subgroup of the loops whose lifts are loops, and the number of sheets is the index of this subgroup. Conversely, for a space that is not too wild, each subgroup comes from one covering space, and the trivial subgroup gives a simply connected covering space, the universal cover. Covering spaces compute groups: the sphere covers $\mathbb{R}P^n$ twice, so $\pi_1(\mathbb{R}P^n)$ has order $2$. Groups find covering spaces: the subgroups of a free group are the covering graphs of a bouquet, so they are free.
+The subgroups of $\pi_1(X)$ and the covering spaces of $X$ match. A covering space gives the subgroup of the loops whose lifts are loops, and the number of sheets is the index of this subgroup. Conversely, for a space that is not too wild, each subgroup comes from one covering space, and the trivial subgroup gives a simply connected covering space, the universal cover.
 
 ## Goals
 

@@ -1,12 +1,12 @@
 ---
 title: Bình phương tối thiểu
 source: content/N2-multivariable-calculus/07-extrema/06-ext-least-squares.md
-source_hash: "1866b0ba"
+source_hash: "97190772"
 translator: agent
 reviewed_by: ""
 ---
 
-A1 đã giải hệ $A\mathbf{x} = \mathbf{b}$ có nhiều phương trình hơn ẩn theo nghĩa bình phương tối thiểu (@def:least-squares-solution). Một nghiệm bình phương tối thiểu làm cho sai số $\lVert A\mathbf{x} - \mathbf{b} \rVert$ nhỏ nhất có thể. A1 tìm nghiệm này bằng các phép chiếu trực giao, và điều đó dẫn đến các phương trình chuẩn $A^{\mathsf T}A\hat{\mathbf{x}} = A^{\mathsf T}\mathbf{b}$ (@thm:normal-equations). Ở đây ta tìm lại cùng các phương trình đó bằng giải tích, như các điểm tới hạn của một hàm $n$ biến.
+A1 đã giải hệ $A\mathbf{x} = \mathbf{b}$ có nhiều phương trình hơn ẩn theo nghĩa bình phương tối thiểu (@def:least-squares-solution): một nghiệm bình phương tối thiểu làm cho sai số $\lVert A\mathbf{x} - \mathbf{b} \rVert$ nhỏ nhất có thể. A1 tìm nghiệm này bằng các phép chiếu trực giao, dẫn đến các phương trình chuẩn $A^{\mathsf T}A\hat{\mathbf{x}} = A^{\mathsf T}\mathbf{b}$ (@thm:normal-equations). Ở đây giải tích tìm lại các phương trình đó, như các điểm tới hạn của một hàm $n$ biến.
 
 ## Sai số như một hàm số
 
@@ -35,7 +35,7 @@ Vậy $\hat{\mathbf{x}}$ là một điểm cực tiểu toàn cục. Ngược l�
 ::: lean prop:least-squares-minimum
 :::
 
-Chứng minh không dùng tiêu chuẩn đạo hàm cấp hai. Với một đa thức bậc hai, công thức Taylor là chính xác, và @eq:ext-lsq-expansion cho thấy toàn bộ hàm số cùng một lúc. Ma trận Hesse $2A^{\mathsf T}A$ nửa xác định dương với mọi $A$. Trong @sec:ext-convex điều này có nghĩa là $E$ lồi, và nó giải thích vì sao mỗi điểm tới hạn là một cực tiểu toàn cục.
+Chứng minh không dùng tiêu chuẩn đạo hàm cấp hai: với một đa thức bậc hai, công thức Taylor là chính xác, và @eq:ext-lsq-expansion cho thấy toàn bộ hàm số cùng một lúc. Vì $2A^{\mathsf T}A$ nửa xác định dương, $E$ lồi, và @sec:ext-convex giải thích vì sao mỗi điểm tới hạn là một cực tiểu toàn cục.
 
 ## Khớp một mặt phẳng
 

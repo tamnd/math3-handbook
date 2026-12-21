@@ -1,7 +1,7 @@
 ---
 title: "Không gian phủ"
 source: content/G5-algebraic-topology/04-covering-spaces/index.md
-source_hash: "7962e37e"
+source_hash: "beda69d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Chương 2 đã tìm nhóm của đường tròn bằng cách nâng mỗi vòng 
 Đường xoắn ốc phía trên đường tròn. Cung mở $U$ của đường tròn có tạo ảnh là một chồng các cung rời nhau, mỗi cung được ánh xạ đồng phôi lên $U$. Vòng $\omega_1$ tại $x_0$ nâng thành đường từ $0$ tới $1$ trên đường xoắn ốc, và các điểm nằm trên $x_0$ là các số nguyên.
 :::
 
-Các nhóm con của $\pi_1(X)$ và các không gian phủ của $X$ tương ứng với nhau. Một không gian phủ cho nhóm con gồm các vòng có phép nâng là vòng, và số lá là chỉ số của nhóm con này. Ngược lại, với một không gian không quá kỳ quặc, mỗi nhóm con đến từ một không gian phủ, và nhóm con tầm thường cho một không gian phủ đơn liên, phủ phổ dụng. Các không gian phủ tính được các nhóm: mặt cầu phủ $\mathbb{R}P^n$ hai lần, nên $\pi_1(\mathbb{R}P^n)$ có cấp $2$. Các nhóm tìm ra các không gian phủ: các nhóm con của một nhóm tự do là các đồ thị phủ của một bó đường tròn, nên chúng tự do.
+Các nhóm con của $\pi_1(X)$ và các không gian phủ của $X$ tương ứng với nhau. Một không gian phủ cho nhóm con gồm các vòng có phép nâng là vòng, và số lá là chỉ số của nhóm con này. Ngược lại, với một không gian không quá kỳ quặc, mỗi nhóm con đến từ một không gian phủ, và nhóm con tầm thường cho một không gian phủ đơn liên, phủ phổ dụng.
 
 ## Mục tiêu
 

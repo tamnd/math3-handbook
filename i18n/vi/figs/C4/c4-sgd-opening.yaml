@@ -1,0 +1,4 @@
+# The labels of figs/C4/c4-sgd-opening.py in Vietnamese.
+"$\\text{passes}$": "$\\text{lượt}$"
+"$\\text{gradient descent}$": "$\\text{hạ gradient}$"
+"$\\text{SGD}$": "$\\text{SGD}$"

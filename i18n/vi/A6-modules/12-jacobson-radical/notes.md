@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A6-modules/12-jacobson-radical/notes.md
-source_hash: "6f1ca4e0"
+source_hash: "bf9d1585"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,13 +18,13 @@ Ghi chú năm 1951 của Nakayama [@nakayama1951] phát biểu @thm:jrad-nakayam
 
 A7 dùng bổ đề Nakayama trên các vành địa phương giao hoán rất thường xuyên. Bổ đề chặn số phần tử sinh, chỉ ra rằng các môđun xạ ảnh hữu hạn sinh trên một vành địa phương là tự do (@prop:jrad-local-free), và dẫn tới số chiều $\dim_k \mathfrak{m}/\mathfrak{m}^2$ của một vành địa phương. A8 nghiên cứu các đại số nhóm $k[G]$ với $\operatorname{char} k$ chia hết $|G|$. Ở đó căn khác $0$, và các môđun không phân tích được chính của @def:jrad-principal-indecomposable là các môđun xạ ảnh của lý thuyết biểu diễn modular.
 
-Trong Mathlib [@mathlib2026], `Ring.jacobson R` là @def:jrad-jacobson-radical, được định nghĩa là `Module.jacobson R R`, giao của các iđêan trái tối đại. `Ideal.jacobson I` là giao của các iđêan trái tối đại chứa $I$, với một vành bất kỳ. `Ideal.mem_jacobson_iff` nói rằng $x \in \operatorname{jacobson}(I)$ đúng khi với mỗi $y$ có một $z$ với $zyx + z - 1 \in I$, một dạng của điều kiện 3 của @thm:jrad-characterizations. `IsNilpotent.isUnit_one_sub` là phần 1 của @prop:jrad-unit-criterion, với một vành bất kỳ. Với một vành giao hoán, `Ideal.isUnit_of_sub_one_mem_jacobson` nói rằng $r$ khả nghịch nếu $r - 1 \in J(R)$, một trường hợp của phần 2. `IsLocalRing.ringJacobson_eq_maximalIdeal` nói rằng `Ring.jacobson R` của một vành địa phương giao hoán là iđêan tối đại của nó, và `IsLocalRing.jacobson_eq_maximalIdeal` cho điều tương tự với `Ideal.jacobson I` khi $I$ là iđêan thực sự.
+Trong Mathlib [@mathlib2026], `Ring.jacobson R` là @def:jrad-jacobson-radical, được định nghĩa là `Module.jacobson R R`, giao của các iđêan trái tối đại. `Ideal.jacobson I` là giao của các iđêan trái tối đại chứa $I$, với một vành bất kỳ. `Ideal.mem_jacobson_iff` nói rằng $x \in \operatorname{jacobson}(I)$ đúng khi với mỗi $y$ có một $z$ với $zyx + z - 1 \in I$, một dạng của điều kiện 3 của @thm:jrad-characterizations. `IsNilpotent.isUnit_one_sub` là phần 1 của @prop:jrad-unit-criterion, với một vành bất kỳ. Với một vành giao hoán, `Ideal.isUnit_of_sub_one_mem_jacobson` nói rằng $r$ khả nghịch nếu $r - 1 \in J(R)$, một trường hợp của phần 2. `IsLocalRing.ringJacobson_eq_maximalIdeal` nói rằng `Ring.jacobson R` của một vành địa phương giao hoán là iđêan tối đại của nó.
 
-`Submodule.FG.eq_bot_of_le_jacobson_smul` là phần 1 của @thm:jrad-nakayama, với một vành bất kỳ; `Submodule.eq_bot_of_le_smul_of_le_jacobson` là một dạng giao hoán.
+`Submodule.FG.eq_bot_of_le_jacobson_smul` là phần 1 của @thm:jrad-nakayama, với một vành bất kỳ.
 
 `IsArtinianRing.isNilpotent_jacobson` là @thm:jrad-artinian-nilpotent. Lớp `IsSemiprimaryRing` đòi hỏi $R/J(R)$ nửa đơn và $J(R)$ lũy linh. `IsSemiprimaryRing.isNoetherian_iff_isArtinian` nói rằng một môđun trên một vành như vậy là Noether đúng khi nó là Artin. `IsArtinianRing.tfae` bổ sung rằng, trên một vành Artin trái, điều này xảy ra đúng khi môđun hữu hạn sinh, hoặc có độ dài hữu hạn. Đó là @thm:jrad-hopkins-levitzki, và một thể hiện suy ra phần cuối, rằng $R$ là vành Noether trái. `IsArtinianRing.isSemisimpleRing_iff_jacobson` nói rằng một vành Artin trái là nửa đơn đúng khi $J(R) = 0$, phù hợp với @thm:jrad-semisimple-quotient.
 
-Với một đồng cấu vành $f$ có hạt nhân gồm các phần tử lũy linh, `exists_isIdempotentElem_eq_of_ker_isNilpotent` nâng một lũy đẳng của ảnh, như trong @thm:jrad-lifting-idempotents. `OrthogonalIdempotents.lift_of_isNilpotent_ker` nâng một họ hữu hạn các lũy đẳng trực giao. `CompleteOrthogonalIdempotents.lift_of_isNilpotent_ker` là @prop:jrad-lift-orthogonal, và `existsUnique_isIdempotentElem_eq_of_ker_isNilpotent` là phần 1 của @exr:jrad-lift-conjugate. Chưa có trong Mathlib: @prop:jrad-minimal-generators trên các vành không nhất thiết giao hoán, phép kiểm tra vết của @prop:jrad-finite-dimensional, bước $a \mapsto 3a^2 - 2a^3$ ở đúng dạng này, và @prop:jrad-pim-simple.
+Với một đồng cấu vành $f$ có hạt nhân gồm các phần tử lũy linh, `exists_isIdempotentElem_eq_of_ker_isNilpotent` nâng một lũy đẳng của ảnh, như trong @thm:jrad-lifting-idempotents. `CompleteOrthogonalIdempotents.lift_of_isNilpotent_ker` là @prop:jrad-lift-orthogonal, và `existsUnique_isIdempotentElem_eq_of_ker_isNilpotent` là phần 1 của @exr:jrad-lift-conjugate. Chưa có trong Mathlib: @prop:jrad-minimal-generators trên các vành không nhất thiết giao hoán, phép kiểm tra vết của @prop:jrad-finite-dimensional, bước $a \mapsto 3a^2 - 2a^3$ ở đúng dạng này, và @prop:jrad-pim-simple.
 
 ## Sách khác
 

@@ -24,7 +24,7 @@ So $\Psi = J_Y (T x)$.
 
 So reflexivity does not depend on the choice of an equivalent norm. The spaces $c_0$ and $\ell^1$ are not isomorphic to any reflexive space, and no equivalent norm makes them reflexive. @exr:refl-strict-not-enough gives $c_0$ an equivalent norm that is strictly convex. The space stays non-reflexive, so the Milman-Pettis theorem needs uniform convexity.
 
-With @thm:refl-subspace, a Banach space with a closed subspace isomorphic to $c_0$ or to $\ell^1$ is not reflexive. For example, let $v_k$ be the continuous function on $[0, 1]$ that is $1$ at the midpoint of $[\frac1{k+1}, \frac1k]$, $0$ outside this interval, and linear on its two halves. The map $x \mapsto \sum_k x_k v_k$ keeps the norm from $c_0$ to $C[0, 1]$, since the $v_k$ have disjoint supports. So $C[0, 1]$ contains an isometric copy of $c_0$, and this proves again that $C[0, 1]$ is not reflexive.
+With @thm:refl-subspace, a Banach space with a closed subspace isomorphic to $c_0$ or to $\ell^1$ is not reflexive. For example, let $v_k$ be the continuous function on $[0, 1]$ that is $1$ at the midpoint of $[\frac1{k+1}, \frac1k]$, $0$ outside this interval, and linear on its two halves. The map $x \mapsto \sum_k x_k v_k$ keeps the norm from $c_0$ to $C[0, 1]$, since the supports of the $v_k$ meet only at endpoints, where each $v_k$ is $0$. So $C[0, 1]$ contains an isometric copy of $c_0$, and this proves again that $C[0, 1]$ is not reflexive.
 
 ## Functions with a derivative in $L^p$
 

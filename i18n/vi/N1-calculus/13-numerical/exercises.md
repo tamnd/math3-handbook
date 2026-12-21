@@ -102,6 +102,6 @@ $$ x_{n+1} = x_n - f(x_n) \frac{x_n - x_{n-1}}{f(x_n) - f(x_{n-1})} . $$
 
 ## Cùng trao đổi
 
-- Một người bạn nói: "Phương pháp Newton nhân đôi số chữ số ở mỗi bước, nên nó luôn tốt hơn phương pháp chia đôi." Hãy thảo luận xem khi nào điều này đúng. Tìm ba phương trình mà phương pháp chia đôi là lựa chọn tốt hơn.
+- Một người bạn nói: “Phương pháp Newton nhân đôi số chữ số ở mỗi bước, nên nó luôn tốt hơn phương pháp chia đôi.” Hãy thảo luận xem khi nào điều này đúng. Tìm ba phương trình mà phương pháp chia đôi là lựa chọn tốt hơn.
 - Chặn hậu nghiệm của @thm:contraction-fixed-point và quy tắc dừng của @prop:num-newton-stop đều dùng bước cuối. Hãy thảo luận vì sao với một dãy tổng quát, một bước nhỏ không chứng minh được sai số nhỏ, và trong mỗi trường hợp, sự kiện bổ sung nào làm cho điều đó đúng.
 - Một dự án nhỏ: một chương trình Romberg dừng khi hai phần tử kề nhau trên đường chéo trùng nhau. Thử nó với $x^4$, $\sqrt x$ và $\lvert x - \tfrac13 \rvert$, và giải thích quy tắc dừng sai ở đâu.

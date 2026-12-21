@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: phạm trù"
 source: content/F7-type-theory/03-curry-howard/08-cuho-categories.md
-source_hash: "aef8e6f3"
+source_hash: "ffec6faf"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,4 @@ Trong phạm trù này công thức $A \wedge B$ là một tích của $A$ và $
 
 Vậy các hạng thức chứng minh tạo thành một phạm trù đóng Descartes. Còn hơn thế: nó là phạm trù đóng Descartes tự do trên các biến $p, q, r, \dots$. Với một phạm trù đóng Descartes bất kỳ và một cách chọn bất kỳ một vật cho mỗi biến, có đúng một hàm tử từ phạm trù các hạng thức gửi mỗi biến tới vật của nó và giữ vật cuối, các tích và các lũy thừa. Theo chiều kia, mọi phạm trù đóng Descartes đều có một ngôn ngữ nội tại: các vật của nó là các kiểu, các cấu xạ của nó là các hạng thức, và các đẳng thức của nó là các đẳng thức của phép tính có kiểu với một số tiên đề được thêm vào. Lambek và Scott cho cả hai chiều và các phát biểu chính xác [@lambek1986].
 
-Khi đó sự tương ứng có ba mặt. Một công thức là một kiểu và một vật; một chứng minh là một hạng thức và một cấu xạ; chuẩn hóa chứng minh là việc tính một dạng chuẩn tắc của một hạng thức, việc này quyết định hai hạng thức có là các cấu xạ bằng nhau hay không. Hai phép suy dẫn cho cùng một cấu xạ đúng khi các hạng thức của chúng bằng nhau theo βη, điều mà chuẩn hóa quyết định, nên câu hỏi “hai chứng minh này có phải là cùng một chứng minh không?” có một câu trả lời trong phạm trù. Phép tuyển và $\bot$ thêm các đối tích và một vật đầu, và phạm trù trở thành đóng song Descartes; khi đó các phép chuyển giao hoán của @sec:cuho-normalization là các đẳng thức mà các tính chất phổ dụng của các đối tích buộc phải có.
-
-Bước đi từ các hạng thức tới các phạm trù đóng Descartes bất kỳ cho các mô hình không được dựng từ cú pháp. Một phạm trù đóng Descartes trong đó các vật là các tập có thêm cấu trúc, chẳng hạn các thứ tự bộ phận có cận trên đúng của các xích, là một mô hình của phép tính λ có kiểu, và việc thêm một toán tử điểm bất động vào phép tính đòi phạm trù phải có các điểm bất động. Đây là ý tưởng của ngữ nghĩa biểu thị, mà tập này không phát triển.
+Khi đó sự tương ứng có ba mặt. Một công thức là một kiểu và một vật; một chứng minh là một hạng thức và một cấu xạ; chuẩn hóa chứng minh là việc tính một dạng chuẩn tắc của một hạng thức, việc này quyết định hai hạng thức có là các cấu xạ bằng nhau hay không. Phép tuyển và $\bot$ thêm các đối tích và một vật đầu, và phạm trù trở thành đóng song Descartes; khi đó các phép chuyển giao hoán của @sec:cuho-normalization là các đẳng thức mà các tính chất phổ dụng của các đối tích buộc phải có.

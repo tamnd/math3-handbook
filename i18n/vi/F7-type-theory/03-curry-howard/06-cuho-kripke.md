@@ -1,12 +1,12 @@
 ---
 title: Mô hình Kripke
 source: content/F7-type-theory/03-curry-howard/06-cuho-kripke.md
-source_hash: "833598ac"
+source_hash: "0632aa08"
 translator: agent
 reviewed_by: ""
 ---
 
-Một cuộc tìm kiếm hạng thức chỉ ra rằng một công thức không có $\vee$ không có chứng minh. Với mọi công thức có một phương pháp thứ hai, phương pháp đóng vai trò đối với logic trực giác như các bảng chân trị đối với logic cổ điển: một công thức không có chứng minh trực giác bị bác bỏ bởi một mô hình hữu hạn thuộc một loại mới. Kripke đưa ra các mô hình này năm 1965 [@kripke1965]. Mục này định nghĩa chúng, chứng minh rằng chúng đúng đắn và đầy đủ đối với logic mệnh đề trực giác, và cho một chương trình tìm một phản mô hình.
+Một cuộc tìm kiếm hạng thức chỉ ra rằng một công thức không có $\vee$ không có chứng minh. Một phương pháp thứ hai dùng được cho mọi công thức và đóng vai trò của các bảng chân trị đối với logic trực giác: một công thức không có chứng minh trực giác bị bác bỏ bởi một mô hình hữu hạn thuộc một loại mới. Mục này định nghĩa chúng, chứng minh rằng chúng đúng đắn và đầy đủ đối với logic mệnh đề trực giác, và cho một chương trình tìm một phản mô hình.
 
 ## Thế giới và quan hệ cưỡng bức
 
@@ -169,15 +169,13 @@ func valuations(k *Model, atoms []string, a *Prop) *Model {
 }
 ```
 
-Các thế giới được đánh số để một thế giới đứng sau các thế giới ở dưới nó, và vì thế `Forces` chỉ cần nhìn vào các thế giới có số lớn hơn. Mô hình in mỗi thế giới cùng với các thế giới ngay dưới nó và các biến của nó. `ExampleCountermodel` cho ba mô hình của @fig:cuho-kripke, cho luật Peirce, cho $\neg p \vee \neg\neg p$ và cho $(p \to q \vee r) \to (p \to q) \vee (p \to r)$:
+Mô hình in mỗi thế giới cùng với các thế giới ngay dưới nó và các biến của nó. `ExampleCountermodel` cho ba mô hình của @fig:cuho-kripke, cho luật Peirce, cho $\neg p \vee \neg\neg p$ và cho $(p \to q \vee r) \to (p \to q) \vee (p \to r)$:
 
 ```text
 w0 {}; w1 > w0 {p}
 w0 {}; w1 > w0 {p}; w2 > w0 {}
 w0 {}; w1 > w0 {p q}; w2 > w0 {p r}
 ```
-
-Các mô hình có một thế giới là các phép gán giá trị, nên một công thức mà chương trình bác bỏ bằng một thế giới không phải là một hằng đúng cổ điển. Phép thử `TestInhabitOrCountermodel` chạy cuộc tìm kiếm của @sec:cuho-inhabitation và chương trình này trên 3000 công thức ngẫu nhiên không có $\vee$ trên các biến $p$ và $q$, và kiểm tra rằng mỗi công thức có đúng một trong hai thứ, một hạng thức hoặc một phản mô hình có nhiều nhất bốn thế giới: 715 công thức có một hạng thức và 2285 công thức có một phản mô hình. Phép thử không chứng minh điều gì về các công thức khác; định lý tiếp theo làm điều đó.
 
 ## Tính đầy đủ
 
@@ -211,7 +209,7 @@ Với $B \to C$, trước hết cho $B \to C \in w$, và cho $v \supseteq w$ là
 Của @thm:cuho-kripke-complete. Mô hình chính tắc là một mô hình Kripke: quan hệ bao hàm là một thứ tự bộ phận, và $w \subseteq v$ cho $V(w) \subseteq V(v)$. Nó có nhiều nhất $2^{s}$ thế giới. Nếu $\nvdash_{\mathrm{i}} A$, thì @lem:cuho-prime với $\Delta = \emptyset$ và $C = A$ cho một lý thuyết nguyên tố $w$ với $A \notin w$, và theo @lem:cuho-truth, $w \nVdash A$.
 :::
 
-Hàm `Canonical` dựng mô hình chính tắc của một công thức không có $\vee$, mà với nó mọi tập đóng và phi mâu thuẫn đều nguyên tố. Nó quyết định $w \vdash_{\mathrm{i}} B$ bằng cuộc tìm kiếm của @sec:cuho-inhabitation trên công thức $w_1 \to \cdots \to w_k \to B$, trong đó $w_1, \dots, w_k$ là các công thức của $w$. `ExampleCanonical` dựng nó cho $\neg\neg p \to p$, có các công thức con là $\neg\neg p \to p$, $\neg\neg p$, $\neg p$, $p$ và $\bot$, và in mỗi thế giới cùng với câu trả lời của nó cho câu hỏi nó có cưỡng bức $\neg\neg p \to p$ không:
+Hàm `Canonical` dựng mô hình chính tắc của một công thức không có $\vee$, mà với nó mọi tập đóng và phi mâu thuẫn đều nguyên tố. Nó quyết định $w \vdash_{\mathrm{i}} B$ bằng cuộc tìm kiếm của @sec:cuho-inhabitation trên công thức $w_1 \to \cdots \to w_k \to B$, trong đó $w_1, \dots, w_k$ là các công thức của $w$. `ExampleCanonical` dựng nó cho $\neg\neg p \to p$, có các công thức con là $\neg\neg p \to p$, $\neg\neg p$, $\neg p$, $p$ và $\bot$, và in ra mỗi thế giới có cưỡng bức $\neg\neg p \to p$ hay không:
 
 ```text
 w0 = {}  false
@@ -222,15 +220,15 @@ w4 = {¬¬p → p, ¬¬p, p}  true
 w0 {}; w1 > w0 {}; w2 > w0 {}; w3 > w1 {}; w4 > w1, w2 {p}
 ```
 
-Phép thử `TestCanonical` kiểm tra bổ đề chân lý trên các mô hình chính tắc của các công thức ngẫu nhiên có nhiều nhất bảy công thức con, và kiểm tra rằng có một thế giới không cưỡng bức công thức đúng khi cuộc tìm kiếm không tìm thấy hạng thức nào. @fig:cuho-canonical vẽ mô hình. Thế giới $w_2$ biết $\neg\neg p$ nhưng không biết $p$, và $w_4$ ở trên nó biết $p$; nên $w_2$ không cưỡng bức $\neg\neg p \to p$, và $w_0$ ở dưới nó cũng không. Đây lại là phản mô hình hai thế giới, nằm bên trong một mô hình lớn hơn.
+@fig:cuho-canonical vẽ mô hình. Thế giới $w_2$ biết $\neg\neg p$ nhưng không biết $p$, và $w_4$ ở trên nó biết $p$; nên $w_2$ không cưỡng bức $\neg\neg p \to p$, và $w_0$ ở dưới nó cũng không. Đây lại là phản mô hình hai thế giới, nằm bên trong một mô hình lớn hơn.
 
 ::: figure fig:cuho-canonical {fig=f7-cuho-canonical width=0.8}
 Mô hình chính tắc của $\neg\neg p \to p$. Mỗi thế giới là một lý thuyết nguyên tố của năm công thức con, vẽ thành một hộp chứa các công thức của nó, và một đoạn thẳng nối hai thế giới khi thế giới dưới là một tập con của thế giới trên mà không có thế giới nào ở giữa. Các thế giới không cưỡng bức $\neg\neg p \to p$, $w_0$ và $w_2$, được đánh dấu. Chỉ $w_4$ chứa $p$.
 :::
 
-Định lý cho một phương pháp quyết định thứ hai, dùng được cho mọi công thức. Để quyết định $\vdash_{\mathrm{i}} A$, kiểm tra $A$ tại các thế giới của hữu hạn mô hình Kripke có nhiều nhất $2^{s}$ thế giới, sai khác tên của các thế giới: $A$ suy dẫn được khi và chỉ khi mọi thế giới như thế đều cưỡng bức nó, theo tính đúng đắn và tính đầy đủ. Cuộc tìm kiếm của @alg:cuho-kripke không làm điều này với $m = 2^{s}$: nó chỉ nhìn vào các cây, và cây mà @exr:cuho-unravel tạo ra từ một mô hình có $2^{s}$ thế giới có thể có nhiều thế giới hơn rất nhiều. Mô hình chính tắc tránh được cuộc tìm kiếm: theo chứng minh của định lý, $A$ suy dẫn được khi và chỉ khi mọi thế giới của mô hình chính tắc của $A$ đều cưỡng bức $A$. Cả hai phương pháp có thể mất thời gian mũ, và theo @thm:cuho-statman không phương pháp nào mất thời gian đa thức trên mọi công thức trừ khi câu hỏi mở đứng sau định lý đó có một câu trả lời bất ngờ.
+Định lý cho một phương pháp quyết định thứ hai, dùng được cho mọi công thức: theo chứng minh của định lý, $A$ suy dẫn được khi và chỉ khi mọi thế giới của mô hình chính tắc của $A$ đều cưỡng bức $A$.
 
-Các mô hình cho một chứng minh thứ hai, bên cạnh chứng minh từ tính chất tuyển (@prop:cuho-disjunction), của một sự kiện mà F2 đã chứng minh bằng bảng: $\nvdash_{\mathrm{i}} p \vee \neg p$. Chứng minh bằng mô hình ngắn hơn, và @exr:cuho-glue cho một chứng minh của chính tính chất tuyển bằng các mô hình.
+@exr:cuho-glue chứng minh chính tính chất tuyển bằng các mô hình.
 
 ::: check chk:cuho-kripke
 1. Trong mô hình hai thế giới với $p$ chỉ tại $w_1$, những thế giới nào cưỡng bức $\neg p$, $\neg\neg p$ và $p \to \neg\neg p$?

@@ -467,6 +467,8 @@ symbols:
     concept: graph-laplacian
     volume: A1
     local:
+      - scope: C4/12-nonconvex
+        meaning: a Lipschitz constant, of the gradient of f, or of f itself for a global method
       - scope: N1/17-differential-equations
         meaning: a Lipschitz constant of f in y
       - scope: N2/09-lagrange
@@ -510,6 +512,8 @@ symbols:
     concept: rayleigh-quotient
     volume: A1
     local:
+      - scope: N7
+        meaning: the resolvent of a bounded operator T at a point z of its resolvent set, R(z) = (z - T)^(-1)
       - meaning: the entry R(k, j) in row k and column j of the Romberg table
         scope: N1/13-numerical
       - meaning: the Ramsey number R(s, t), the least n such that every coloring of the edges of K_n in red and blue has a red K_s or a blue K_t
@@ -751,6 +755,8 @@ symbols:
     concept: normal-curve
     volume: S22
     local:
+      - scope: C4/12-nonconvex
+        meaning: the constant mu > 0 of the Polyak-Lojasiewicz inequality
       - scope: C4/09-interior-point
         meaning: the duality measure <x, s>/n of a primal-dual point
       - scope: S22/03-standard-deviation
@@ -1739,6 +1745,8 @@ symbols:
     concept: sigma-algebra
     volume: P1
     local:
+      - scope: N7
+        meaning: the spectrum of a bounded operator T, the z for which z - T has no bounded inverse
       - scope: T1
         meaning: the sum of the positive divisors of n
       - scope: A4/09-pid-modules
@@ -1869,6 +1877,8 @@ symbols:
         meaning: the halting set for pairs, the numbers pi(e, x) with phi_e(x) defined, as K_0
       - scope: F5/12-kolmogorov-complexity
         meaning: the complexity K_M(x) for a prefix-free machine M
+      - scope: A8/06-mackey-theory
+        meaning: the intersection K_s = K n sHs^-1 in the Mackey formula
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -2391,6 +2401,8 @@ symbols:
         meaning: the log-likelihood of a mixture for the data
       - scope: F5/14-time
         meaning: the binary length of a natural number x, with ell(0) = 0
+      - scope: C4/11-stochastic-gradient
+        meaning: 'the logistic loss $\log(1 + e^{-m})$ of the margin $m$'
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -2563,7 +2575,7 @@ symbols:
       - meaning: the loop s -> (cos 2 pi n s, sin 2 pi n s) in the circle, as omega_n
         scope: G5/02-fundamental-group
       - scope: A8
-        meaning: the central character of an irreducible character chi, a homomorphism from the center of C[G] to C, as \omega_\chi
+        meaning: the central character of an irreducible character chi, a homomorphism from the center of C[G] to C, as \omega_\chi; its value \omega_\chi(C) at the sum of a class C is |C| chi(g)/chi(1) for g in C
   # N2 Multivariable Calculus, Chapter 12
   - latex: 'ds'
     meaning: the arc length element of a curve, the speed times dt
@@ -2661,6 +2673,9 @@ symbols:
     meaning: the adjoint of a linear map T between inner product spaces
     concept: adjoint-operator
     volume: A2
+    local:
+      - scope: N7
+        meaning: the Hilbert space adjoint of a bounded operator T between Hilbert spaces
   - latex: 'A^{*}'
     meaning: the conjugate transpose of a complex matrix A
     concept: conjugate-transpose
@@ -3494,10 +3509,14 @@ symbols:
     concept: lambert-w-function
     volume: D2
     local:
+      - scope: N7
+        meaning: the numerical range of a bounded operator T on a Hilbert space, the set of <x, Tx> over the unit vectors x
       - scope: C3
         meaning: the field of values of a matrix A, the set of x^* A x over the unit vectors x
       - scope: C5/07-k-means
         meaning: the within-cluster sum of squares of a partition or of one cluster
+      - scope: A8/06-mackey-theory
+        meaning: the principal series character induced from B
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -3568,6 +3587,8 @@ symbols:
     concept: graph-spectrum
     volume: D3
     local:
+      - scope: C4/12-nonconvex
+        meaning: the i-th largest eigenvalue of a symmetric matrix, as lambda_i
       - scope: F6/10-monoidal-closed
         meaning: 'the left unitor of a monoidal category, from $I \otimes A$ to $A$'
       - scope: C5/09-spectral-clustering
@@ -3958,6 +3979,8 @@ symbols:
         meaning: a Ritz value theta_i, an eigenvalue of H_k or T_k
       - meaning: the shift of a path by n steps, as \theta_n
         scope: P3/12-markov-processes
+      - scope: A8/07-burnside-paqb
+        meaning: the irreducible character of a Frobenius group made from a character psi of the complement, as \theta_\psi
   # C3 Numerical Linear Algebra, Chapter 4
   - latex: '\beta'
     meaning: the number 2/(v^T v) stored with a Householder vector v
@@ -3993,6 +4016,8 @@ symbols:
     concept: least-squares-solution
     volume: C3
     local:
+      - scope: C4/12-nonconvex
+        meaning: the exponent theta in [1/2, 1) of the Lojasiewicz inequality
       - scope: C4/09-interior-point
         meaning: the width of the neighbourhood N_2(theta) of the central path
   - latex: '\Pi'
@@ -4018,6 +4043,9 @@ symbols:
     meaning: the block size of a blocked algorithm
     concept: blocked-algorithm
     volume: C3
+    local:
+      - scope: C4/11-stochastic-gradient
+        meaning: 'the size of a mini-batch'
   - latex: '\lambda'
     meaning: the largest entry off the diagonal in column k of the active block, in Bunch-Kaufman pivoting
     concept: bunch-kaufman-pivoting
@@ -4066,6 +4094,9 @@ symbols:
     meaning: the superdiagonal entry b_(i,i+1) of an upper bidiagonal matrix B
     concept: bidiagonal-matrix
     volume: C3
+    local:
+      - scope: C4/11-stochastic-gradient
+        meaning: 'the term $f_i$ of a finite sum $f = \frac1n \sum_i f_i$'
   - latex: 'A_k'
     meaning: the truncated SVD of rank k of a matrix A
     concept: truncated-svd
@@ -4137,6 +4168,8 @@ symbols:
         scope: G3/10-global-gauss-bonnet
       - meaning: the intersection multiplicity of the curve C and the line L at R
         scope: T4
+      - meaning: the inertia group I_G(theta) of a character theta of a normal subgroup
+        scope: A8/06-mackey-theory
   # C1 Numerical Analysis, Chapter 3
   - latex: 'f[.]'
     meaning: the divided difference f[x_0, ..., x_k] of f at the nodes x_0, ..., x_k
@@ -4441,6 +4474,9 @@ symbols:
     meaning: the Bayes risk of the estimator delta under the prior pi
     concept: bayes-risk
     volume: P2
+    local:
+      - scope: N7
+        meaning: the spectral radius of a bounded operator T, the largest |z| over the z in its spectrum, as r(T)
   - latex: '\operatorname{BetaBin}(.)'
     meaning: the beta-binomial law with m trials and the parameters a and b
     concept: beta-binomial-distribution
@@ -4533,6 +4569,8 @@ symbols:
         meaning: the bound L_T of Chaitin's theorem for a theory T
       - scope: C5/09-spectral-clustering
         meaning: the normalized Laplacian L_sym = D^(-1/2) L D^(-1/2) and the random walk Laplacian L_rw = D^(-1) L of a weighted graph
+      - scope: C4/11-stochastic-gradient
+        meaning: the constant of smoothness L_max of all the terms f_i of a finite sum
   - latex: 'r_{.}'
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
@@ -4581,6 +4619,8 @@ symbols:
         meaning: 'the condition number $\lambda_n/\lambda_1$'
       - scope: C4
         meaning: 'the condition number L/mu of an L-smooth, mu-strongly convex function'
+      - scope: C4/11-stochastic-gradient
+        meaning: 'the ratio $L/\mu$ with the constant $L$ of the terms'
       - scope: C5/04-ridge-lasso
         meaning: the constant of the restricted eigenvalue condition of the lasso
   - latex: 'd_K'
@@ -4773,6 +4813,8 @@ symbols:
         meaning: the central idempotent of the group algebra for an irreducible character chi, as e_\chi
       - scope: D4/04-random-graphs
         meaning: the number of edges of a graph H, as e_H
+      - scope: C4/11-stochastic-gradient
+        meaning: the start error e_0 = (x_0 - abar)^2 of SGD on the mean example
   - latex: '\operatorname{Res}(.)'
     meaning: the resultant of two polynomials f and g, as Res(f, g)
     concept: resultant
@@ -5543,11 +5585,15 @@ symbols:
     local:
       - scope: F5/12-kolmogorov-complexity
         meaning: the Sigma_1 formula eta(u, v) that defines the pairs (n, L) with C(str(n)) <= L
+      - scope: C4/11-stochastic-gradient
+        meaning: 'the step of SVRG and of AdaGrad'
   - latex: '\varepsilon'
     meaning: the counit of an adjunction, a natural transformation from F G to the identity
     concept: adjunction-counit
     volume: F6
     local:
+      - scope: C4/12-nonconvex
+        meaning: a tolerance epsilon > 0, on the norm of the gradient or on the value of f
       - scope: G5/06-singular-homology
         meaning: the augmentation C_0(X) -> Z that sends each point to 1
       - scope: C5/08-mixture-models
@@ -5597,6 +5643,8 @@ symbols:
     local:
       - scope: C4/10-proximal-methods
         meaning: the step alpha_k of the subgradient method at step k
+      - scope: A8/07-burnside-paqb
+        meaning: the companion c(zeta^j) of an average alpha = c(zeta) of roots of unity, as alpha_j
   # F6 Category Theory, Chapter 11
   - latex: '\operatorname{Lan}_{.} .'
     meaning: the left Kan extension of a functor F along a functor K
@@ -6512,6 +6560,62 @@ symbols:
     meaning: the scaled multiplier u_k = y_k/rho of ADMM
     concept: admm
     volume: C4
+  # C4 Optimization, Chapter 11
+  - latex: '\sigma^2(.)'
+    meaning: the variance sigma^2(x) of the stochastic gradient at x
+    concept: stochastic-gradient
+    volume: C4
+  - latex: '\bar a'
+    meaning: the mean of the numbers a_1, ..., a_n of the mean example
+    volume: C4
+  - latex: 'i_k'
+    meaning: the random index of SGD at step k
+    concept: stochastic-gradient-descent
+    volume: C4
+  - latex: 'F'
+    meaning: the floor alpha sigma^2/(2 - alpha) of a constant step on the mean example
+    volume: C4
+  - latex: '\bar x_k'
+    meaning: the average of the iterates x_1, ..., x_k
+    concept: iterate-averaging
+    volume: C4
+  - latex: '\tilde x'
+    meaning: the snapshot of SVRG
+    concept: svrg
+    volume: C4
+  - latex: 'G_{k,j}'
+    meaning: the sum of the squares of the entries j of the first k + 1 stochastic gradients, in AdaGrad
+    concept: adagrad
+    volume: C4
+  - latex: 'm_k'
+    meaning: the mean with exponential weights of the gradients in Adam
+    concept: adam-method
+    volume: C4
+    local:
+      - scope: C4/08-newton-quasi-newton
+        meaning: 'the quadratic model $m_k(p)$ of $f$ around the point $x_k$'
+      - scope: P3/09-conditional-expectations
+        meaning: the conditional mean of the state in the Kalman filter
+  - latex: 'v_k'
+    meaning: the mean with exponential weights of the squares of the gradients in Adam
+    concept: adam-method
+    volume: C4
+  - latex: '\beta_1'
+    meaning: the weight of the mean of the gradients in Adam
+    concept: adam-method
+    volume: C4
+  - latex: '\beta_2'
+    meaning: the weight of the mean of the squares of the gradients in Adam
+    concept: adam-method
+    volume: C4
+  # C4 Optimization, Chapter 12
+  - latex: '\lambda_{\min}(.)'
+    meaning: the smallest eigenvalue of a symmetric matrix
+    volume: C4
+  - latex: '\ell_{.}'
+    meaning: the sawtooth lower bound ell_k of Piyavskii's algorithm after k evaluations
+    concept: piyavskii-algorithm
+    volume: C4
   # N6 Measure, Chapter 11
   - latex: 'S^{n-1}'
     meaning: the unit sphere of R^n, the vectors of length 1
@@ -6749,6 +6853,19 @@ symbols:
     meaning: the closed convex hull of a set, the closure of its convex hull
     concept: closed-convex-hull
     volume: N7
+  # N7 Functional Analysis, Chapter 8
+  - latex: '\sigma_p(.)'
+    meaning: the point spectrum of a bounded operator, the set of its eigenvalues
+    concept: point-spectrum
+    volume: N7
+  - latex: '\sigma_c(.)'
+    meaning: the continuous spectrum of a bounded operator T, the z for which z - T is one to one with a dense range that is not the whole space
+    concept: continuous-spectrum
+    volume: N7
+  - latex: '\sigma_r(.)'
+    meaning: the residual spectrum of a bounded operator T, the z for which z - T is one to one and its range is not dense
+    concept: residual-spectrum
+    volume: N7
   # G5 Algebraic Topology, Chapter 2
   - latex: '. \simeq_p .'
     meaning: the paths f and g are path homotopic
@@ -6967,12 +7084,16 @@ symbols:
     meaning: a ratio of two probabilities or two rates
     volume: P3
     local:
+      - scope: C4/12-nonconvex
+        meaning: the Lipschitz constant rho of the Hessian matrix of f
       - meaning: the ratio q/p in the gambler's ruin
         scope: P3/10-martingales
       - meaning: the load \lambda / \mu of a queue
         scope: P3/12-markov-processes
       - scope: C4/10-proximal-methods
         meaning: the parameter rho > 0 of the augmented Lagrangian in ADMM
+      - scope: C4/11-stochastic-gradient
+        meaning: 'the factor of SVRG for one epoch'
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -7076,6 +7197,8 @@ symbols:
     local:
       - scope: C5/10-random-projections
         meaning: the k by d matrix of independent standard normal numbers of a random projection
+      - scope: C4/11-stochastic-gradient
+        meaning: 'a bound on the root mean square of the stochastic gradients'
   # G5 Algebraic Topology, Chapter 4
   - latex: '\tilde{X}'
     meaning: a covering space of X
@@ -7258,6 +7381,31 @@ symbols:
     meaning: the cup product of two cochains or of two cohomology classes
     concept: cup-product
     volume: G5
+  # G5 Algebraic Topology, Chapter 11
+  - latex: '[M]'
+    meaning: the fundamental class of a closed oriented manifold M
+    concept: fundamental-class
+    volume: G5
+  - latex: '. \frown .'
+    meaning: the cap product of a cochain and a chain, or of a cohomology class and a homology class
+    concept: cap-product
+    volume: G5
+  - latex: '\varinjlim'
+    meaning: the direct limit of a directed system of abelian groups
+    concept: direct-limit-of-groups
+    volume: G5
+  - latex: 'H^{.}_c(.)'
+    meaning: the cohomology with compact supports H^k_c(M; R) of a manifold M
+    concept: cohomology-with-compact-supports
+    volume: G5
+  - latex: 'D_M'
+    meaning: the Poincaré duality map from H^k_c(M; R) to H_(n-k)(M; R) of an oriented manifold M
+    concept: homological-poincare-duality
+    volume: G5
+  - latex: 'Q_M'
+    meaning: the intersection form of a closed oriented manifold M of even dimension
+    concept: intersection-form
+    volume: G5
   # C5 Data Analysis, Chapter 9
   - latex: '\operatorname{RatioCut}(.)'
     meaning: the ratio cut of a partition of the vertices, the sum of w(A_j, complement of A_j) / |A_j|
@@ -7269,7 +7417,7 @@ symbols:
     volume: C5
   # A8 Representations of Finite Groups, Chapter 3
   - latex: '\operatorname{Irr}(.)'
-    meaning: the set of the irreducible characters of a finite group G
+    meaning: the set of the irreducible characters of a finite group G; with a bar, as \operatorname{Irr}(G \mid \theta), those whose restriction to a normal subgroup N contains theta (Chapter 6)
     concept: irreducible-character
     volume: A8
   - latex: '\chi_{\mathrm{reg}}'
@@ -7345,6 +7493,31 @@ symbols:
   - latex: 'v_{.}'
     meaning: the number of vertices of a graph H, as v_H
     volume: D4
+  # A8 Representations of Finite Groups, Chapter 6
+  - latex: 'H \backslash G / K'
+    meaning: the set of the double cosets HgK
+    concept: double-coset
+    volume: A8
+  - latex: '{}^s\psi'
+    meaning: the conjugate of psi by s, a class function on sHs^{-1}
+    concept: conjugate-representation
+    volume: A8
+  - latex: '\operatorname{Aff}(F)'
+    meaning: the affine group of the maps x to ax + b of a finite field
+    concept: affine-group
+    volume: A8
+  - latex: '\mathrm{St}'
+    meaning: the Steinberg character of GL2 over a finite field
+    concept: steinberg-representation
+    volume: A8
+  # A8 Representations of Finite Groups, Chapter 7
+  - latex: 'r_{.}(.)'
+    meaning: the sum of the k-th powers of the primitive n-th roots of unity, as r_n(k)
+    volume: A8
+  - latex: '\mathbb{Z}[\alpha]'
+    meaning: the ring of the numbers f(alpha) with f a polynomial with integer coefficients
+    concept: algebraic-integer
+    volume: A8
   # C5 Data Analysis, Chapter 10
   - latex: '\operatorname{subG}(.)'
     meaning: the sub-Gaussian random variables with the variance proxy sigma^2, as subG(sigma^2)

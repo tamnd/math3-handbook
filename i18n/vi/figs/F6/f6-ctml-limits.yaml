@@ -1,0 +1,4 @@
+# The labels of figs/F6/f6-ctml-limits.py in Vietnamese.
+'(a)~\texttt{h : IsLimit t} is data': '(a)~\texttt{h : IsLimit t} là dữ liệu'
+'chosen by \texttt{Classical.choice}': 'được chọn bởi \texttt{Classical.choice}'
+'(b)~\texttt{HasLimit F} is a proposition': '(b)~\texttt{HasLimit F} là một mệnh đề'

@@ -1,0 +1,12 @@
+key: bottou2018
+type: article
+authors: [Léon Bottou, Frank E. Curtis, Jorge Nocedal]
+title: Optimization methods for large-scale machine learning
+journal: SIAM Review
+volume: 60
+number: 2
+year: 2018
+pages: 223-311
+doi: 10.1137/16M1080173
+open: false
+note: Surveys stochastic gradient methods for machine learning, with their rates for convex and nonconvex problems, mini-batches, noise reduction and second-order methods.

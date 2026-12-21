@@ -1,0 +1,9 @@
+key: kingma2015
+type: inproceedings
+authors: [Diederik P. Kingma, Jimmy Ba]
+title: "Adam: a method for stochastic optimization"
+venue: 3rd International Conference on Learning Representations (ICLR 2015)
+year: 2015
+url: https://arxiv.org/abs/1412.6980
+open: true
+note: Introduces Adam, which divides an average of the past gradients by the root of an average of their squares, both with exponential weights and a correction for the start at zero.

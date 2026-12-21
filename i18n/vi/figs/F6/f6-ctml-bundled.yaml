@@ -1,0 +1,6 @@
+# The labels of figs/F6/f6-ctml-bundled.py in Vietnamese.
+'carrier and \texttt{Group} instance': 'kiểu nền và thể hiện \texttt{Group}'
+'(a)~an object: a type and an instance': '(a)~một vật: một kiểu và một thể hiện'
+'(b)~a morphism: a homomorphism $x \mapsto x \bmod 2$': '(b)~một cấu xạ: một đồng cấu $x \mapsto x \bmod 2$'
+'\texttt{GrpCat.of (Multiplicative (ZMod 4))}': '\texttt{GrpCat.of (Multiplicative (ZMod 4))}'
+'\texttt{f.hom}': '\texttt{f.hom}'

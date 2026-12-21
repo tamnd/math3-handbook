@@ -1,7 +1,7 @@
 ---
 title: Bó
 source: content/F6-category-theory/12-sheaves/03-shv-sheaves.md
-source_hash: "103ce7b5"
+source_hash: "e5f626e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,14 +64,14 @@ Tiền bó $O$ các tập con mở đẳng cấu với $C(-, S)$, nên nó là m
 3. *Quá nhiều lát cắt.* Trên không gian rời rạc $\{p, q\}$, đặt $F(\{p, q\}) = \{0, 1\}$ và cho $F$ là một điểm trên các tập mở khác. Phép dán đúng, nhưng tính địa phương thất bại với phủ bởi $\{p\}$ và $\{q\}$, vì $0$ và $1$ có cùng các thu hẹp.
 :::
 
-Nếu $P_A(\varnothing)$ là $A$ thì riêng phủ rỗng đã đủ làm cho $P_A$ không là bó. Việc $P_A$ với một điểm tại $\varnothing$ có là bó hay không phụ thuộc vào các tập mở liên thông.
+Nếu $P_A(\varnothing)$ là $A$ với $|A| \ne 1$ thì riêng phủ rỗng đã đủ làm cho $P_A$ không là bó. Việc $P_A$ với một điểm tại $\varnothing$ có là bó hay không phụ thuộc vào các tập mở liên thông.
 
 ::: proposition prop:shv-constant-connected (Khi nào tiền bó hằng là một bó)
 Cho $|A| \ge 2$. Tiền bó hằng $P_A$ trên $X$ là một bó đúng khi mỗi tập mở khác rỗng của $X$ là [[top-connected-space|liên thông]].
 :::
 
 ::: proof
-Giả sử mỗi tập mở khác rỗng đều liên thông, và cho $(a_i)$ là một họ tương thích đối với một phủ của $U \ne \varnothing$. Gọi $i$ và $j$ là liên kết khi $U_i \cap U_j \ne \varnothing$, khi đó $a_i = a_j$, và gom các chỉ số liên kết thành các lớp. Hợp của các $U_i$ trên hai lớp là các tập mở rời nhau, nên vì $U$ liên thông, chỉ có một lớp gồm các tập khác rỗng $U_i$. Vậy mọi $a_i$ với $U_i \ne \varnothing$ đều bằng cùng một $a \in A$, và phần tử này dán chúng lại. Tính địa phương đúng, vì $P_A(U) \to P_A(U_i)$ là ánh xạ đồng nhất khi $U_i \ne \varnothing$. Ngược lại, nếu $U = V \cup W$ với $V$ và $W$ mở, rời nhau và khác rỗng, thì hai phần tử $a \ne b$ trên $V$ và $W$ tạo thành một họ tương thích không dán được.
+Giả sử mỗi tập mở khác rỗng đều liên thông, và cho $(a_i)$ là một họ tương thích đối với một phủ của $U \ne \varnothing$. Gọi $i$ và $j$ là liên kết khi $U_i \cap U_j \ne \varnothing$, khi đó $a_i = a_j$, và gom các chỉ số liên kết thành các lớp. Hợp của các $U_i$ trong một lớp và hợp của các $U_i$ trong tất cả các lớp còn lại là các tập mở rời nhau, nên vì $U$ liên thông, chỉ có một lớp gồm các tập khác rỗng $U_i$. Vậy mọi $a_i$ với $U_i \ne \varnothing$ đều bằng cùng một $a \in A$, và phần tử này dán chúng lại. Tính địa phương đúng, vì $P_A(U) \to P_A(U_i)$ là ánh xạ đồng nhất khi $U_i \ne \varnothing$. Ngược lại, nếu $U = V \cup W$ với $V$ và $W$ mở, rời nhau và khác rỗng, thì hai phần tử $a \ne b$ trên $V$ và $W$ tạo thành một họ tương thích không dán được.
 :::
 
 ## Bó trên các không gian nhỏ

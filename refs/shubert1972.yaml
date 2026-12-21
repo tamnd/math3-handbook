@@ -1,0 +1,12 @@
+key: shubert1972
+type: article
+authors: [Bruno O. Shubert]
+title: A sequential method seeking the global maximum of a function
+journal: SIAM Journal on Numerical Analysis
+volume: 9
+number: 3
+year: 1972
+pages: 379-388
+doi: 10.1137/0709036
+open: false
+note: Finds the method of Piyavskii independently, for the maximum of a Lipschitz function of one variable, and proves its convergence and an optimality property.

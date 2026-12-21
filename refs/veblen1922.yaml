@@ -1,0 +1,10 @@
+key: veblen1922
+type: book
+authors: [Oswald Veblen]
+title: Analysis Situs
+publisher: American Mathematical Society
+address: New York
+series: American Mathematical Society Colloquium Publications 5, Part 2
+year: 1922
+open: false
+note: The first book on combinatorial topology. It writes the homology of a complex by incidence matrices and proves the duality of Betti numbers and torsion numbers of a manifold with the dual cells of Poincaré.

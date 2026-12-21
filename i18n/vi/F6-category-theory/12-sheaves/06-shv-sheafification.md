@@ -1,7 +1,7 @@
 ---
 title: Bó hóa
 source: content/F6-category-theory/12-sheaves/06-shv-sheafification.md
-source_hash: "d2cd385b"
+source_hash: "5744af5b"
 translator: agent
 reviewed_by: ""
 ---
@@ -96,7 +96,7 @@ Trên cả $29$ tôpô trên $3$ điểm, chương trình tìm được $|\under
 Cho $x \in X$ và cho $A$ là một tập. **Bó chọc trời** $x_\ast A$ có $x_\ast A(U) = A$ khi $x \in U$ và là một tập một điểm khi $x \notin U$. Các ánh xạ thu hẹp của nó là ánh xạ đồng nhất của $A$ và các ánh xạ đến một điểm.
 :::
 
-Đây là một bó: một phủ của một tập mở $U$ với $x \in U$ có một thành viên $U_i$ chứa $x$. Thu hẹp về $U_i$ là ánh xạ đồng nhất của $A$, nên tính địa phương đúng, và một họ tương thích dán được thành phần tử của nó tại đó. Thớ của nó tại $y$ là $A$ khi mọi tập mở quanh $y$ đều chứa $x$, tức là khi $y$ nằm trong bao đóng của $\{x\}$, và là một điểm trong trường hợp ngược lại. @fig:shv-skyscraper cho thấy hai thể hiện, và trên không gian Sierpiński, $1_\ast A$ có thớ $A$ tại cả hai điểm.
+Đây là một bó: một phủ của một tập mở $U$ với $x \in U$ có một thành viên $U_i$ chứa $x$. Thu hẹp về $U_i$ là ánh xạ đồng nhất của $A$, nên tính địa phương đúng, và một họ tương thích dán được thành phần tử của nó tại đó. Thớ của nó tại $y$ là $A$ khi mọi tập mở quanh $y$ đều chứa $x$, tức là khi $y$ nằm trong bao đóng của $\{x\}$, và là một điểm trong trường hợp ngược lại. @fig:shv-skyscraper cho thấy hai thể hiện, và trên không gian Sierpiński, nơi $\{1\}$ là tập mở, $1_\ast A$ có thớ $A$ tại cả hai điểm.
 
 ::: figure fig:shv-skyscraper {fig=f6-shv-skyscraper width=0.95}
 Các bó chọc trời. Bên trái: bó chọc trời tại $0$ trên $\mathbb{R}$ với giá trị $A$: $F(U) = A$ khi $0 \in U$, và $F(U)$ là một điểm khi $0 \notin U$. Thớ của nó là $A$ tại $0$ và là một điểm tại mỗi $x \ne 0$. Bên phải: bó chọc trời tại $a$ trên không gian span, với $|A| = 3$. Các tập $F(\varnothing)$, $F(\{a\})$, $F(\{b\})$, $F(\{a, b\})$, $F(X)$ có $1$, $3$, $1$, $3$ và $3$ phần tử. Các thớ là $A$ tại $a$ và tại $c$, và là một điểm tại $b$, vì bao đóng của $\{a\}$ là $\{a, c\}$.

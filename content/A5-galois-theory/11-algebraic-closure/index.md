@@ -2,15 +2,15 @@
 title: Algebraic closure and transcendence bases
 ---
 
-Every polynomial over $\mathbb{C}$ has a root in $\mathbb{C}$. This chapter asks for the same property over any field $K$. It builds a field $\overline{K}$ that is algebraic over $K$ and in which every polynomial has a root. Then it shows that $\overline{K}$ is unique up to an isomorphism over $K$. For $\mathbb{Q}$ the answer is the field $\overline{\mathbb{Q}}$ of algebraic numbers, and for $\mathbb{F}_p$ it is the union of the finite fields $\mathbb{F}_{p^{n!}}$.
+Every polynomial over $\mathbb{C}$ has a root in $\mathbb{C}$. This chapter builds, for any field $K$, a field $\overline{K}$ that is algebraic over $K$ and in which every polynomial has a root, and shows that it is unique up to an isomorphism over $K$. For $\mathbb{Q}$ it is the field $\overline{\mathbb{Q}}$ of algebraic numbers, and for $\mathbb{F}_p$ the union of the finite fields $\mathbb{F}_{p^{n!}}$.
 
-The field $\overline{\mathbb{Q}}$ is countable, while $\mathbb{R}$ is not. So most real numbers are not algebraic. @fig:aclo-opening shows the real roots of the integer polynomials of degree at most 3 with coefficients at most 2 in absolute value. There are 187 of them. The number $\sum_k 10^{-k!} = 0.110001000\dots$ is close to fractions with small denominators, closer than any algebraic number can be. Liouville used this in 1844 to give the first numbers proved to be transcendental.
+The field $\overline{\mathbb{Q}}$ is countable, while $\mathbb{R}$ is not. So most real numbers are not algebraic. @fig:aclo-opening shows 187 real algebraic numbers. The number $\sum_k 10^{-k!} = 0.110001000\dots$ is closer to fractions with small denominators than any algebraic number can be, and Liouville used this in 1844 to give the first numbers proved to be transcendental.
 
 ::: figure fig:aclo-opening {fig=a5-aclo-opening width=0.95}
 The 187 real roots of the integer polynomials of degree at most 3 with every coefficient in $\{-2, \dots, 2\}$. All of them lie between $-3$ and $3$. The height of each mark is the degree of the root over $\mathbb{Q}$. Liouville's number $\sum_k 10^{-k!}$, $e$ and $\pi$ are marked; all three are transcendental.
 :::
 
-The second half of the chapter measures how far an extension is from algebraic. Elements $t_1, \dots, t_n$ are algebraically independent when they satisfy no polynomial equation, as the variables of $K(x_1, \dots, x_n)$ do. A maximal set of them is a transcendence basis, and all transcendence bases have the same size, the transcendence degree. The proofs follow the linear algebra of A1, with "algebraic over" in place of "in the span of". The chapter ends with Lüroth's theorem: every field strictly between $K$ and $K(t)$ is again of the form $K(u)$. The circle $x^2 + y^2 = 1$ gives an example, with the parameter $t = y/(1 + x)$.
+The second half of the chapter measures how far an extension is from algebraic. Elements $t_1, \dots, t_n$ are algebraically independent when they satisfy no polynomial equation. A maximal set of them is a transcendence basis, and all transcendence bases have the same size, the transcendence degree. The proofs follow the linear algebra of A1, with "algebraic over" in place of "in the span of". The chapter ends with Lüroth's theorem: every field strictly between $K$ and $K(t)$ is again of the form $K(u)$.
 
 ## Goals
 

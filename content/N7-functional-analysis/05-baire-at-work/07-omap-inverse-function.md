@@ -42,7 +42,7 @@ and $2 R < 1$. The ball $\bar B$ is complete, so by @thm:cmap-banach the equatio
 
 ## Newton's method
 
-A Newton step from $u_k$ solves $D F(u_k)(u_{k+1} - u_k) = g - F(u_k)$. After the cancellation of $u_k + 2 V(u_k^2)$, this is the linear Volterra equation
+A Newton step from $u_k$ solves $D F(u_k)(u_{k+1} - u_k) = g - F(u_k)$. Adding $u_k + 2 V(u_k^2)$ to both sides and moving the term $V(u_k^2)$ to the left gives the linear Volterra equation
 $$ u_{k+1} + V(2 u_k u_{k+1} - u_k^2) = g . $$
 On a grid, the trapezoid rule turns it into one pass from left to right. The equation at $x_i$ contains only the values at $x_0, \dots, x_i$. So each grid step solves one linear equation in one unknown, with the coefficient $1 + \tau \, a(x_i)$, which is not $0$ when $\tau \lVert a \rVert_\infty < 1$.
 

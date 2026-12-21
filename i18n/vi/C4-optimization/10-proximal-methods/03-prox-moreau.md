@@ -15,7 +15,7 @@ Một ánh xạ $T \colon \mathbb{R}^n \to \mathbb{R}^n$ là **không giãn** kh
 $$ \lVert Tx - Ty \rVert^2 \le \langle Tx - Ty, x - y \rangle \qquad \text{for all } x, y \in \mathbb{R}^n . $$ {#eq:prox-firmly}
 :::
 
-Một ánh xạ không giãn là một [[lipschitz-map|ánh xạ Lipschitz]] với hằng số $1$. Một [[contraction]] (@def:cmap-contraction) có hằng số nhỏ hơn $1$ nên có đúng một điểm bất động (@thm:cmap-banach). Một ánh xạ không giãn có thể không có điểm bất động nào ($x \mapsto x + 1$) hoặc có nhiều điểm bất động (ánh xạ đồng nhất), nên định lý Banach không áp dụng được ở đây.
+Một ánh xạ không giãn là một [[lipschitz-map|ánh xạ Lipschitz]] với hằng số $1$. Một [[contraction|ánh xạ co]] (@def:cmap-contraction) có hằng số nhỏ hơn $1$ nên có đúng một điểm bất động (@thm:cmap-banach). Một ánh xạ không giãn có thể không có điểm bất động nào ($x \mapsto x + 1$) hoặc có nhiều điểm bất động (ánh xạ đồng nhất), nên định lý Banach không áp dụng được ở đây.
 
 Một ánh xạ không giãn chặt thì không giãn: theo bất đẳng thức Cauchy-Schwarz, @eq:prox-firmly cho $\lVert Tx - Ty \rVert^2 \le \lVert Tx - Ty \rVert \lVert x - y \rVert$. Viết $u = Tx - Ty$ và $w = x - y$. Vì $\lVert w - u \rVert^2 = \lVert w \rVert^2 - 2 \langle u, w \rangle + \lVert u \rVert^2$, điều kiện @eq:prox-firmly tương đương với
 $$ \lVert Tx - Ty \rVert^2 + \lVert (x - Tx) - (y - Ty) \rVert^2 \le \lVert x - y \rVert^2 . $$ {#eq:prox-firmly-sum}

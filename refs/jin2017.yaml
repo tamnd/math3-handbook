@@ -1,0 +1,11 @@
+key: jin2017
+type: inproceedings
+authors: [Chi Jin, Rong Ge, Praneeth Netrapalli, Sham M. Kakade, Michael I. Jordan]
+title: How to escape saddle points efficiently
+venue: Proceedings of the 34th International Conference on Machine Learning (ICML 2017), Proceedings of Machine Learning Research 70
+publisher: PMLR
+pages: 1724-1732
+year: 2017
+url: https://proceedings.mlr.press/v70/jin17a.html
+open: true
+note: Proves that gradient descent with a random perturbation at points with a small gradient finds an ε-second-order stationary point in a number of steps of the order 1/ε² up to a power of a logarithm of the dimension.

@@ -2,7 +2,7 @@
 title: Making random variables
 ---
 
-A program that simulates a law needs a recipe that turns uniform numbers into values of that law. P1 gave one recipe, the quantile transform. This section runs it on a table, on a formula and on the mixed law of Section 1.5. Then it shows that one uniform number is enough to make a whole independent sequence.
+P1 turned uniform numbers into values of a given law by the quantile transform. This section runs it on a table, on a formula and on the mixed law of Section 1.5, and then makes a whole independent sequence from one uniform number.
 
 ::: example ex:pspace-heads-table (Heads in three tosses from a table)
 The number of heads in three tosses has the values $0, 1, 2, 3$ with the probabilities $1/8, 3/8, 3/8, 1/8$. The cumulative sums are $1/8, 1/2, 7/8, 1$. To draw a value, take $u$ uniform in $(0, 1)$ and output the first value whose cumulative sum reaches $u$. So $u = 0.3$ gives $1$, and $u = 0.9$ gives $3$. With $n = 100000$ draws and seed $2$, the sample has the mean $1.4947$ (exact $1.5$), the variance $0.7506$ (exact $0.75$), and the fraction $0.4968$ of values at least $2$ (exact $0.5$).
@@ -23,7 +23,7 @@ The quantile transform of the mixed law of Section 1.5. (a) Four levels $u$ go a
 2. Let $\mu_1, \mu_2, \ldots$ be laws on $\mathbb{R}$. On the space $[0, 1)$ with the Borel sets and Lebesgue measure, there are independent random variables $X_1, X_2, \ldots$ such that $X_n$ has the law $\mu_n$ for each $n$.
 :::
 
-The first part is P1, @thm:quantile-transform, and N6 proves it again as @prop:omeas-quantile. Its proof is one line. The function $F^{-1}$ is nondecreasing, so it is Borel. By the switching rule, $\mathbb{P}(F^{-1}(U) \le x) = \mathbb{P}(U \le F(x)) = F(x)$. The second part needs a new idea, and we prove it after the algorithm.
+The first part is P1, @thm:quantile-transform, and N6 proves it again as @prop:omeas-quantile. The function $F^{-1}$ is nondecreasing, so it is Borel. By the switching rule, $\mathbb{P}(F^{-1}(U) \le x) = \mathbb{P}(U \le F(x)) = F(x)$. The second part needs a new idea, and we prove it after the algorithm.
 
 ::: algorithm alg:pspace-quantile (Sample a law by the quantile transform)
 1. Draw $u$ uniform in $(0, 1)$. If the generator gives $u = 0$, draw again.
@@ -99,7 +99,7 @@ Fix $n$ and $\ell$. Take dyadic intervals $I_1, \ldots, I_n$ of length $2^{-\ell
 Now let $F_n$ be the distribution function of $\mu_n$, and put $X_n = F_n^{-1}(U_n)$. By part 1, $X_n$ has the law $\mu_n$. The $X_n$ are functions of the independent $U_n$, each of one $U_n$, so they are independent (P1, @prop:jd-functions-independent).
 :::
 
-So the space $[0, 1)$ with Lebesgue measure carries every sequence of independent laws that we need until Chapter 13, where Brownian motion needs a whole continuum of variables. A program does the same with a stream of random bits. In both cases, the space is a tool, and the theorems are about the laws.
+So the space $[0, 1)$ with Lebesgue measure carries every sequence of independent laws that we need until Chapter 13, where Brownian motion needs a whole continuum of variables.
 
 ::: pitfall pit:pspace-split-precision (A float has only finitely many digits)
 A generator returns a float with $53$ random binary digits. Split among $m$ players, each one gets $\lfloor 53/m \rfloor$ or $\lceil 53/m \rceil$ digits, so its values are multiples of about $2^{-53/m}$. For $m = 2$ this is $2^{-26} \approx 1.5 \times 10^{-8}$, which is fine. For $m = 20$, thirteen players get $3$ digits and seven get $2$ digits, so the "uniform" variables take only eight or four values. A program that needs many independent variables draws a new number for each one. The deal of @eq:pspace-deal is a proof, not a method for a computer.

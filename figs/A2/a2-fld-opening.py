@@ -2,7 +2,8 @@
 
 Panel (a) draws the nine points (x, y) with x, y in {0, 1, 2}. A line through 0 is the set {t v : t in F_3} for a
 nonzero v; the line is drawn as the real line through 0 in the direction v, cut into pieces that wrap around the
-square, so that it meets the grid exactly at its three points. Panel (b) shows why the line of (1, 2) wraps: the
+square, so that it meets the grid exactly at its three points. Each piece is straight and is drawn as one segment
+between its ends. Panel (b) shows why the line of (1, 2) wraps: the
 real line y = 2x meets the lattice points (0, 0), (1, 2), (2, 4), and (2, 4) is (2, 1) after the reduction mod 3.
 The program checks that the four lines through 0 have three points each, meet only at 0, and cover the plane.
 """
@@ -40,6 +41,14 @@ def wrapped(a, b, lo=-0.5, hi=P - 0.5, n=2000):
     return out
 
 
+def straight(piece):
+    """The two ends of a piece of a wrapped line, after a check that every sample of it lies on their segment."""
+    a, b = piece[0], piece[-1]
+    off = (piece[:, 0] - a[0]) * (b[1] - a[1]) - (piece[:, 1] - a[1]) * (b[0] - a[0])
+    assert np.abs(off).max() < 1e-9
+    return np.array([a, b])
+
+
 ALT = ("Two panels. Left: a three by three grid of points, the plane over the field with three elements, with the "
        "origin at the bottom left. Four coloured lines pass through the origin: the bottom row, the left column, "
        "the main diagonal, and a line of slope 2 that leaves the top of the square and comes back at the bottom. "
@@ -52,7 +61,7 @@ def opening(a, b):
     a.rounded_rect(-0.5, -0.5, P - 0.5, P - 0.5, 0.05, color="light", width=style.GRID)
     for (dx, dy), col in zip(DIRS, COLORS):
         for piece in wrapped(dx, dy):
-            a.path(piece, color=col, width=style.CURVE)
+            a.path(straight(piece), color=col, width=style.CURVE)
     for x in range(P):
         for y in range(P):
             a.point((x, y), r=2.2)

@@ -1,0 +1,11 @@
+key: lee2016
+type: inproceedings
+authors: [Jason D. Lee, Max Simchowitz, Michael I. Jordan, Benjamin Recht]
+title: Gradient descent only converges to minimizers
+venue: Proceedings of the 29th Conference on Learning Theory (COLT 2016), Proceedings of Machine Learning Research 49
+publisher: PMLR
+pages: 1246-1257
+year: 2016
+url: https://proceedings.mlr.press/v49/lee16.html
+open: true
+note: Proves by the stable manifold theorem that gradient descent with a step below 1/L, from a random start, converges to a strict saddle point with probability 0.

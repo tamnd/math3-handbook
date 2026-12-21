@@ -22,8 +22,6 @@ So algebraically independent elements behave exactly like variables. For one ele
 5. Over $\mathbb{Q}$, any list that contains an algebraic number is dependent: if $\alpha$ is a root of $m$, then $f = m(x_i)$, with $x_i$ the variable of $\alpha$, is a nonzero polynomial that vanishes. So $\sqrt 2$ and $\pi$ are dependent.
 :::
 
-It is not known whether $e$ and $\pi$ are algebraically independent over $\mathbb{Q}$. It is not even known whether $e + \pi$ is irrational. Nesterenko proved in 1996 that $\pi$ and $e^\pi$ are independent, but such results are rare.
-
 ## Adjoining one element
 
 The linear algebra of A1 rests on one fact: a list stays independent when we add a vector outside its span. The same holds here, with the span replaced by the elements algebraic over $K(S)$.
@@ -67,7 +65,7 @@ The two results say that "algebraic over $K(S)$" behaves like "in the span of $S
 3. If $t \in \operatorname{cl}(S)$, then $t \in \operatorname{cl}(S_0)$ for a finite $S_0 \subseteq S$, since a polynomial has finitely many coefficients.
 4. The exchange property of @prop:aclo-exchange.
 
-The span in a vector space has the same four properties, and the proofs in the next section use only them. So the next section can follow the proof that all bases of a vector space have the same size (@thm:dimension-well-defined) with the same strategy.
+The span in a vector space has the same four properties, and the next section uses only them, following the proof that all bases of a vector space have the same size (@thm:dimension-well-defined).
 
 ::: check chk:aclo-independence
 1. Show that $x^2$ and $y^3$ are algebraically independent in $\mathbb{Q}(x, y)$, and that $x^2$, $y^3$ and $xy$ are not.

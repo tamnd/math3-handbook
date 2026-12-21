@@ -2,7 +2,7 @@
 title: The inverse transform
 ---
 
-The quantile transform of Chapter 3 turns one uniform number into a sample of any law on the line (@thm:quantile-transform). It is the first and the most general method of simulation. This section states it as a method, adds its converse, and shows where it is fast and where it is slow.
+The quantile transform of Chapter 3 turns one uniform number into a sample of any law on the line (@thm:quantile-transform).
 
 ## The method and its converse
 
@@ -28,11 +28,11 @@ Input: the quantile function $F^{-1}$ of a law. Output: one sample of the law.
 2. Return $F^{-1}(U)$.
 :::
 
-The Go function `Inverse` of `examples/P1/sampling` is the algorithm. It takes the quantile function as an argument.
+The Go function `Inverse` of `examples/P1/sampling` is the algorithm.
 
 For the exponential law with the rate $\lambda$, $F^{-1}(u) = -\ln(1 - u)/\lambda$. The package computes this as `-math.Log1p(-u) / lambda`, because `Log1p(t)` computes $\ln(1 + t)$ with full precision for small $t$.
 
-@fig:inverse-transform shows the method. The uniform numbers on the vertical axis go across to the graph of $F$ and down to the horizontal axis. Where $F$ is steep, many values of $u$ give values of $x$ close together, and the density is high. Where $F$ is flat, the values spread out.
+@fig:inverse-transform shows the method. Where $F$ is steep, many values of $u$ give values of $x$ close together, and the density is high. Where $F$ is flat, the values spread out.
 
 ::: figure fig:inverse-transform {fig=p1-inverse-transform width=1}
 The inverse transform for $\operatorname{Exp}(1)$. (a) Eight uniform numbers $u$ go across to the graph of $F(x) = 1 - e^{-x}$ and down to $x = F^{-1}(u) = -\ln(1 - u)$. Equal gaps in $u$ give wide gaps in $x$ where $F$ is flat. (b) The histogram of $10^4$ samples $-\ln(1 - U)$, against the density $e^{-x}$.

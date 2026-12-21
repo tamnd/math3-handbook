@@ -19,7 +19,7 @@ for z in (0.3, 1.7, 2.9):
 def standard(c):
     yt, yl = yaxis([0.1, 0.2, 0.3, 0.4], SY)
     c.axes(-4.2, 4.2, 0, SY * 0.45, xlabel="z", ylabel="y", xticks=[-4, -3, -2, -1, 0, 1, 2, 3, 4],
-           yticks=yt, yticklabels=yl, origin=(0, 0), zero="")
+           yticks=yt, yticklabels=yl, origin=(0, 0), zero="", halo=True)   # the curve top is at 0.4
     c.function(scaled(phi, SY), -4.2, 4.2, color="accent")
     c.point((0, SY * phi(0)), r"0.399", pos="above right")
     for z in (-2, -1, 1, 2):

@@ -861,11 +861,12 @@
   prerequisites: [trapezoidal-rule]
 # A quadrature rule for an integral (and, in C1, the explicit and implicit midpoint ODE methods). vi: "công thức
 # trung điểm", never "quy tắc trung điểm". It is not S.yaml midpoint-formula, the coordinates of a midpoint, which has
-# the same vi words; the context shows which one is meant. No home yet: no English section prints it in bold.
+# the same vi words; the context shows which one is meant.
 - id: midpoint-rule
   term:
     en: midpoint rule
     vi: công thức trung điểm
+  home: N1/13-numerical/05-num-quadrature
   forms:
     en: [midpoint rules, explicit midpoint rule, implicit midpoint rule]
     vi: [công thức trung điểm hiện, công thức trung điểm ẩn]
@@ -8099,3 +8100,123 @@
   home: N7/07-weak-topologies/07-wtop-krein-milman
   prerequisites: [extreme-point-convex, closed-convex-hull, weak-star-topology, hahn-banach-separation]
   mathlib: closure_convexHull_extremePoints
+- id: hilbert-adjoint
+  term:
+    en: Hilbert space adjoint
+    vi: toán tử liên hợp trong không gian Hilbert
+  forms:
+    en: [Hilbert space adjoints, Hilbert adjoint]
+    vi: [các toán tử liên hợp trong không gian Hilbert]
+  home: N7/08-spectrum/02-sptr-adjoint
+  prerequisites: [bounded-operator, hilbert-space, riesz-frechet-theorem, adjoint-operator]
+  mathlib: ContinuousLinearMap.adjoint
+- id: banach-adjoint
+  term:
+    en: Banach space adjoint
+    vi: toán tử liên hợp trong không gian Banach
+  forms:
+    en: [Banach space adjoints]
+    vi: [các toán tử liên hợp trong không gian Banach]
+  home: N7/08-spectrum/02-sptr-adjoint
+  prerequisites: [bounded-operator, banach-space, dual-map]
+  mathlib: none
+- id: spectrum-of-operator
+  term:
+    en: spectrum of an operator
+    vi: phổ của toán tử
+  forms:
+    en: [spectrum of the operator, spectra of operators]
+    vi: [phổ của các toán tử]
+  home: N7/08-spectrum/03-sptr-spectrum
+  prerequisites: [bounded-operator, banach-space, eigenvalue, bounded-inverse-theorem]
+  mathlib: spectrum
+- id: resolvent-set
+  term:
+    en: resolvent set
+    vi: tập giải
+  forms:
+    en: [resolvent sets]
+    vi: [các tập giải]
+  home: N7/08-spectrum/03-sptr-spectrum
+  prerequisites: [bounded-operator, banach-space]
+  mathlib: resolventSet
+- id: resolvent-of-operator
+  term:
+    en: resolvent of an operator
+    vi: giải thức của toán tử
+  forms:
+    en: [resolvent of the operator, resolvents of operators]
+    vi: [giải thức của các toán tử]
+  home: N7/08-spectrum/03-sptr-spectrum
+  prerequisites: [resolvent-set, neumann-series]
+  mathlib: resolvent
+- id: point-spectrum
+  term:
+    en: point spectrum
+    vi: phổ điểm
+  forms:
+    en: []
+    vi: []
+  home: N7/08-spectrum/03-sptr-spectrum
+  prerequisites: [spectrum-of-operator, eigenvalue]
+  mathlib: none
+- id: continuous-spectrum
+  term:
+    en: continuous spectrum
+    vi: phổ liên tục
+  forms:
+    en: []
+    vi: []
+  home: N7/08-spectrum/03-sptr-spectrum
+  prerequisites: [spectrum-of-operator]
+  mathlib: none
+- id: residual-spectrum
+  term:
+    en: residual spectrum
+    vi: phổ dư
+  forms:
+    en: []
+    vi: []
+  home: N7/08-spectrum/03-sptr-spectrum
+  prerequisites: [spectrum-of-operator]
+  mathlib: none
+- id: approximate-eigenvalue
+  term:
+    en: approximate eigenvalue
+    vi: trị riêng xấp xỉ
+  forms:
+    en: [approximate eigenvalues, approximate eigenvector, approximate eigenvectors]
+    vi: [các trị riêng xấp xỉ, vectơ riêng xấp xỉ, các vectơ riêng xấp xỉ]
+  home: N7/08-spectrum/03-sptr-spectrum
+  prerequisites: [spectrum-of-operator, bounded-below]
+  mathlib: none
+- id: numerical-range
+  term:
+    en: numerical range of an operator
+    vi: miền giá trị số của toán tử
+  forms:
+    en: [numerical range of the operator, numerical ranges of operators]
+    vi: [miền giá trị số của các toán tử]
+  home: N7/08-spectrum/06-sptr-self-adjoint
+  prerequisites: [bounded-operator, hilbert-space, inner-product]
+  mathlib: none
+- id: spectral-radius-formula
+  term:
+    en: spectral radius formula
+    vi: công thức bán kính phổ
+  forms:
+    en: [Gelfand's formula, Gelfand formula]
+    vi: [công thức Gelfand]
+  home: N7/08-spectrum/05-sptr-radius
+  prerequisites: [spectral-radius, spectrum-of-operator, resolvent-of-operator]
+  mathlib: spectrum.pow_nnNorm_pow_one_div_tendsto_nhds_spectralRadius
+- id: spectral-mapping
+  term:
+    en: spectral mapping theorem
+    vi: định lý ánh xạ phổ
+  forms:
+    en: [spectral mapping theorem for polynomials]
+    vi: [định lý ánh xạ phổ cho đa thức]
+  home: N7/08-spectrum/05-sptr-radius
+  prerequisites: [spectrum-of-operator, polynomial]
+  mathlib: none

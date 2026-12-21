@@ -28,7 +28,7 @@ Khi học xong cuốn sách, bạn có thể:
 - chọn một mô hình bằng kiểm định chéo, $C_p$ của Mallows, AIC hay BIC, và giải thích độ chệch và phương sai của mỗi lựa chọn;
 - phân cụm dữ liệu bằng k-means, k-means++, phân cụm phân cấp, một hỗn hợp Gauss khớp bằng EM, và các vectơ riêng của ma trận Laplace của một đồ thị;
 - giảm số chiều của dữ liệu bằng một phép chiếu ngẫu nhiên với một cận đã chứng minh cho độ méo, và giải bài toán bình phương tối thiểu trên một bản phác;
-- dùng một hàm nhân để khớp hồi quy phi tuyến, một máy vectơ hỗ trợ và các thành phần chính nhân;
+- dùng một hạch để khớp hồi quy phi tuyến, một máy vectơ hỗ trợ và các thành phần chính hạch;
 - hoàn thiện một ma trận hạng thấp từ một vài phần tử của nó bằng chuẩn hạt nhân.
 
 ## Cuốn sách này dành cho ai
@@ -60,11 +60,11 @@ Các Mục 8.7 và 10.7 dẫn đến P3 Lý thuyết xác suất, và Mục 11.3
 
 Ma trận dữ liệu $X$ có cỡ $n$ nhân $p$, với một hàng cho mỗi cá thể và một cột cho mỗi biến. Các hàng của nó là $x_i^{\mathsf T}$ với $i = 1$ đến $n$. A1 viết $N$ nhân $d$ cho cùng ma trận này. $X_c$ là dữ liệu đã quy tâm, $y \in \mathbb{R}^n$ là biến đáp ứng, và $\beta \in \mathbb{R}^p$ là một vectơ hệ số. Dấu mũ đánh dấu một ước lượng, như $\hat\beta$. $S = X_c^{\mathsf T} X_c / (n - 1)$ là ma trận hiệp phương sai mẫu, như trong A1. $H = X (X^{\mathsf T} X)^{-1} X^{\mathsf T}$ là ma trận mũ của P2. Với một mô hình khớp tuyến tính theo $y$, $S_\lambda$ là ma trận làm trơn với $\hat y = S_\lambda y$. $\lambda \ge 0$ là trọng số của một hạng phạt, như trong hàm mục tiêu lasso $\lVert y - X\beta \rVert^2 / (2n) + \lambda \lVert \beta \rVert_1$. Khi có chỉ số, $\lambda_j$ là một trị riêng, đánh số từ lớn nhất với một ma trận hiệp phương sai và từ nhỏ nhất với một ma trận Laplace.
 
-$\sigma_j$ là giá trị kỳ dị thứ $j$ của một ma trận, theo thứ tự giảm dần, và $\lVert A \rVert_* = \sum_j \sigma_j$ là chuẩn hạt nhân. $K$ là ma trận Gram của một hàm nhân $k$, với các phần tử $K_{ij} = k(x_i, x_j)$. Với một đồ thị có ma trận trọng số $W$ và ma trận đường chéo $D$ của các bậc, $L = D - W$ là ma trận Laplace, $L_{\mathrm{sym}} = D^{-1/2} L D^{-1/2}$ là ma trận Laplace chuẩn hóa và $L_{\mathrm{rw}} = D^{-1} L$ là ma trận Laplace bước ngẫu nhiên. $\varphi(G)$ là độ dẫn của đồ thị $G$. Một tham chiếu như “P2, Định lý 10.2” chỉ đến một định lý của P2. Các chương trình Go đánh chỉ số mảng từ 0.
+$\sigma_j$ là giá trị kỳ dị thứ $j$ của một ma trận, theo thứ tự giảm dần, và $\lVert A \rVert_* = \sum_j \sigma_j$ là chuẩn hạt nhân. $K$ là ma trận Gram của một hạch $k$, với các phần tử $K_{ij} = k(x_i, x_j)$. Với một đồ thị có ma trận trọng số $W$ và ma trận đường chéo $D$ của các bậc, $L = D - W$ là ma trận Laplace, $L_{\mathrm{sym}} = D^{-1/2} L D^{-1/2}$ là ma trận Laplace chuẩn hóa và $L_{\mathrm{rw}} = D^{-1} L$ là ma trận Laplace bước ngẫu nhiên. $\varphi(G)$ là độ dẫn của đồ thị $G$. Một tham chiếu như “P2, Định lý 10.2” chỉ đến một định lý của P2. Các chương trình Go đánh chỉ số mảng từ 0.
 
 ## Bốn phần
 
-Phần I, gồm các Chương 1 đến 4, biến một bảng thành một ma trận, khớp các mô hình tuyến tính, chứng minh cột mốc và co mô hình khớp lại. Phần II, gồm Chương 5 và 6, dựng các bộ phân loại và chọn một mô hình. Phần III, gồm các Chương 7 đến 9, tìm các nhóm trong dữ liệu không có nhãn. Phần IV, gồm các Chương 10 đến 12, trình bày phép chiếu ngẫu nhiên, hàm nhân và hoàn thiện ma trận.
+Phần I, gồm các Chương 1 đến 4, biến một bảng thành một ma trận, khớp các mô hình tuyến tính, chứng minh cột mốc và co mô hình khớp lại. Phần II, gồm Chương 5 và 6, dựng các bộ phân loại và chọn một mô hình. Phần III, gồm các Chương 7 đến 9, tìm các nhóm trong dữ liệu không có nhãn. Phần IV, gồm các Chương 10 đến 12, trình bày phép chiếu ngẫu nhiên, các hạch và hoàn thiện ma trận.
 
 ## Các chương trình
 

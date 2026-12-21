@@ -1,18 +1,18 @@
 ---
 title: Bài toán cư trú
 source: content/F7-type-theory/03-curry-howard/05-cuho-inhabitation.md
-source_hash: "7da8272b"
+source_hash: "757f335f"
 translator: agent
 reviewed_by: ""
 ---
 
-Theo @thm:cuho-curry-howard, một công thức suy dẫn được trong logic trực giác khi và chỉ khi, xem như một kiểu, nó có một hạng thức đóng. Mục này đặt câu hỏi thứ hai một cách trực tiếp: cho một kiểu, tìm một hạng thức đóng hoặc chỉ ra rằng không có hạng thức nào. Với các công thức không có $\vee$ một cuộc tìm kiếm qua các hạng thức chuẩn tắc trả lời câu hỏi này, và cây tìm kiếm thất bại giải thích tại sao một công thức như luật Peirce không có chứng minh.
+Mục này tìm, với một kiểu cho trước, một hạng thức đóng hoặc một chứng minh rằng không có hạng thức nào. Với các công thức không có $\vee$ một cuộc tìm kiếm qua các hạng thức chuẩn tắc trả lời câu hỏi này, và cây tìm kiếm thất bại giải thích tại sao một công thức như luật Peirce không có chứng minh.
 
 ## Bài toán
 
-Một kiểu $A$ là *có cư dân* nếu có một hạng thức đóng $M$ với $\vdash M : A$, và $M$ là một cư dân của $A$. **Bài toán cư trú** hỏi, với một kiểu cho trước, xem nó có cư dân hay không. Nó là bài toán kiểm tra kiểu của Chương 2 lật ngược lại: ở đó hạng thức được cho và kiểu được tìm, còn ở đây kiểu được cho và một hạng thức được tìm. Qua sự tương ứng nó là bài toán quyết định $\vdash_{\mathrm{i}} A$, bài toán chứng minh được của logic trực giác.
+Một kiểu $A$ là *có cư dân* nếu có một hạng thức đóng $M$ với $\vdash M : A$, và $M$ là một cư dân của $A$. **Bài toán cư trú** hỏi, với một kiểu cho trước, xem nó có cư dân hay không. Qua sự tương ứng nó là bài toán quyết định $\vdash_{\mathrm{i}} A$, bài toán chứng minh được của logic trực giác.
 
-Cuộc tìm kiếm có hai sự kiện để dựa vào. Theo @thm:cuho-normalization, nếu $A$ có cư dân thì nó có một cư dân chuẩn tắc, nên cuộc tìm kiếm chỉ cần nhìn vào các hạng thức chuẩn tắc. Và theo @thm:cuho-subformula, mọi kiểu trong một cư dân chuẩn tắc của $A$ đều là công thức con của $A$, nên cuộc tìm kiếm chỉ thấy hữu hạn công thức của $\operatorname{Sub}(A)$. Trong mục này các công thức không có $\vee$; @sec:cuho-kripke xử lý mọi công thức.
+Theo @thm:cuho-normalization, nếu $A$ có cư dân thì nó có một cư dân chuẩn tắc, nên cuộc tìm kiếm chỉ cần nhìn vào các hạng thức chuẩn tắc. Và theo @thm:cuho-subformula, mọi kiểu trong một cư dân chuẩn tắc của $A$ đều là công thức con của $A$, nên cuộc tìm kiếm chỉ thấy hữu hạn công thức của $\operatorname{Sub}(A)$. Trong mục này các công thức không có $\vee$; @sec:cuho-kripke xử lý mọi công thức.
 
 ## Mục tiêu và cuộc tìm kiếm
 
@@ -140,7 +140,7 @@ func Inhabit(a *Prop) (*Term, *Node, error) {
 }
 ```
 
-Hàm `key` viết một mục tiêu với các công thức của nó được sắp xếp, để hai ngữ cảnh có cùng tập công thức cho cùng một mục tiêu, và `paths` liệt kê các đường đi trong một kiểu. `ExampleInhabit` in cây tìm kiếm của tam đoạn luận, với mục tiêu và ghi chú của mỗi nút:
+`ExampleInhabit` in cây tìm kiếm của tam đoạn luận, với mục tiêu và ghi chú của mỗi nút:
 
 ```text
 ⊢ (p → q) → (q → r) → p → r   λx1
@@ -152,11 +152,11 @@ Hàm `key` viết một mục tiêu với các công thức của nó được s
 term: λx1:p → q.λx2:q → r.λx3:p.x2 (x1 x3)
 ```
 
-Ba bước đầu đưa vào các $\lambda$ cho tới khi mục tiêu là biến $r$. Khi đó công thức duy nhất kết thúc bằng $r$ là $q \to r$, nên hạng thức là $x_2$ áp dụng cho một đối số của $q$, và cùng lập luận đó cho $x_1 x_3$ cho $q$. Đây là hạng thức mà @fig:cuho-opening đã vẽ. Trên $p \to p \to p$ cuộc tìm kiếm trả về $\lambda x_1{:}p.\lambda x_2{:}p.x_2$, vì nó thử biến mới nhất trước; $\lambda x_1{:}p.\lambda x_2{:}p.x_1$ là cư dân chuẩn tắc còn lại. Một mục tiêu có thể lặp lại. Trên $\neg\neg\neg p \to \neg p$ cây đi tới mục tiêu $p, \neg p, \neg\neg\neg p \vdash p$ và thử $x_3 : \neg p$ trước, vì $p \to \bot$ kết thúc tại $\bot$ và một abort sẽ cho $p$; nhưng đối số của $x_3$ lại chính là mục tiêu đó, và nhánh đó thất bại trước khi cuộc tìm kiếm dùng $x_2 : p$.
+Ba bước đầu đưa vào các $\lambda$ cho tới khi mục tiêu là biến $r$. Khi đó công thức duy nhất kết thúc bằng $r$ là $q \to r$, nên hạng thức là $x_2$ áp dụng cho một đối số của $q$, và cùng lập luận đó cho $x_1 x_3$ cho $q$. Đây là hạng thức mà @fig:cuho-opening đã vẽ.
 
 ## Luật Peirce
 
-F2 đã chứng minh bằng một bảng ba giá trị chân lý rằng luật Peirce $((p \to q) \to p) \to p$ không có phép suy dẫn trực giác nào (@prop:psc-peirce-not-intuitionistic). Bảng chỉ ra rằng không tồn tại phép suy dẫn, nhưng không chỉ ra tại sao. Cây tìm kiếm chỉ ra tại sao:
+F2 đã chứng minh bằng một bảng ba giá trị chân lý rằng luật Peirce $((p \to q) \to p) \to p$ không có phép suy dẫn trực giác nào (@prop:psc-peirce-not-intuitionistic). Cây tìm kiếm chỉ ra tại sao:
 
 ```text
 ⊢ ((p → q) → p) → p   λx1: fail
@@ -165,7 +165,7 @@ F2 đã chứng minh bằng một bảng ba giá trị chân lý rằng luật P
       (p → q) → p, p ⊢ q   no hypothesis ends in q: fail
 ```
 
-@fig:cuho-search vẽ cây này bên cạnh cây của tam đoạn luận. Trong cây của tam đoạn luận mỗi mục tiêu có một cách để thành công; trong cây của luật Peirce cách duy nhất tại mỗi mục tiêu dẫn tới một mục tiêu mà không giả thiết nào đáp ứng được.
+@fig:cuho-search vẽ cây này bên cạnh cây của tam đoạn luận.
 
 ::: figure fig:cuho-search {fig=f7-cuho-search width=1.0}
 Hai cây tìm kiếm của @alg:cuho-inhabit, với gốc ở trên cùng. Mỗi nút là một mục tiêu $\Gamma \vdash A$, và mỗi cạnh được ghi điều mà cuộc tìm kiếm làm: một $\lambda$ cho một phép kéo theo, hoặc biến ở đầu của một xương sống. Bên trái: tam đoạn luận $(p \to q) \to (q \to r) \to p \to r$, ở đó mọi mục tiêu đều được đáp ứng và hạng thức $\lambda x_1.\lambda x_2.\lambda x_3.x_2(x_1 x_3)$ có thể đọc ra từ các cạnh. Bên phải: luật Peirce $((p \to q) \to p) \to p$, ở đó mục tiêu lá $(p \to q) \to p, p \vdash q$ thất bại, vì không giả thiết nào kết thúc bằng $q$, và sự thất bại truyền ngược về gốc.
@@ -178,8 +178,6 @@ Kiểu $((p \to q) \to p) \to p$ không có hạng thức đóng nào. Vậy $\n
 ::: proof
 Giả sử nó có một hạng thức đóng. Theo @thm:cuho-normalization nó có một hạng thức chuẩn tắc đóng $N$, và theo @lem:cuho-normal-shape $N$ là một phép đưa vào, vì một hạng thức đóng không phải là một xương sống, một abort hay một case. Vậy $N = \lambda x{:}(p \to q) \to p.N_1$ với $x : (p \to q) \to p \vdash N_1 : p$. Hạng thức $N_1$ không phải là một phép đưa vào, vì $p$ là một biến, và nó không phải là một case, vì không có $\vee$. Một xương sống trong ngữ cảnh này có đầu $x$, và kiểu của nó là $(p \to q) \to p$ hoặc $p$; không kiểu nào kết thúc tại $\bot$, nên $N_1$ không phải là một abort, và $N_1 = x\,M$ với $x : (p \to q) \to p \vdash M : p \to q$. Một xương sống trong ngữ cảnh này không có kiểu $p \to q$, và $M$ không phải là một abort, vì không kiểu xương sống nào kết thúc tại $\bot$, cũng không phải là một case, vì không có $\vee$; vậy $M$ là một phép đưa vào, $M = \lambda y{:}p.M_1$ với $x : (p \to q) \to p, y : p \vdash M_1 : q$. Bây giờ $M_1$ không phải là một phép đưa vào, vì $q$ là một biến, và nó không phải là một xương sống hay một abort của một xương sống, vì các kiểu của các xương sống có đầu $x$ và $y$ là $(p \to q) \to p$, $p$ và $p$, không kiểu nào là $q$ hay $\bot$. Đây là một mâu thuẫn.
 :::
-
-Chứng minh đi theo cây: để chứng minh $p$, cách duy nhất là dùng $(p \to q) \to p$, công thức này đòi $p \to q$; để chứng minh điều đó, ta có thể giả sử $p$, nhưng khi đó không có gì cho $q$. Chứng minh cổ điển dùng luật bài trung ở chỗ này: nếu $p$ đúng thì ta xong, và nếu $\neg p$ đúng thì $p \to q$ đúng và giả thiết cho $p$.
 
 ## Tính quyết định được
 
@@ -209,9 +207,7 @@ Một nhánh thì ngắn, nhưng cây có thể rộng: một nút có thể th�
 Bài toán cư trú cho phép tính λ có kiểu đơn giản chỉ với $\to$, và vì thế bài toán chứng minh được của mảnh kéo theo của logic mệnh đề trực giác, là PSPACE-đầy đủ [@statman1979].
 :::
 
-PSPACE là lớp các bài toán mà một máy có thể quyết định với một lượng bộ nhớ bị chặn bởi một đa thức theo kích thước của đầu vào. Cuộc tìm kiếm của @alg:cuho-inhabit thuộc lớp này nếu nó chỉ giữ nhánh hiện tại, gồm nhiều nhất $s(s + 1)$ mục tiêu, và quên mỗi cây con khi đã tìm kiếm xong nó. Chương trình của gói giữ toàn bộ cây để có thể in nó ra, nên nó dùng nhiều bộ nhớ hơn. Chứng minh cận dưới của Statman mã hóa giá trị chân lý của các công thức Boole có lượng từ, một bài toán PSPACE-đầy đủ chuẩn, thành tính có cư dân của các kiểu kéo theo. Ta không chứng minh nó; @exr:cuho-statman1979 cho một phép quy dẫn đơn giản hơn cùng loại.
-
-Chương trình trên hai mươi công thức, `cuho -twenty`, in ra một hạng thức cho mỗi công thức có cư dân và một phản mô hình của @sec:cuho-kripke cho mỗi công thức không có cư dân. Mười lăm trong hai mươi công thức có cư dân. Năm công thức kia là luật Peirce, $\neg\neg p \to p$, $(\neg q \to \neg p) \to p \to q$, $(\neg p \to p) \to p$ và $((p \to q) \to q) \to (q \to p) \to p$, tất cả đều là các hằng đúng cổ điển.
+PSPACE là lớp các bài toán mà một máy có thể quyết định với một lượng bộ nhớ bị chặn bởi một đa thức theo kích thước của đầu vào. Cuộc tìm kiếm của @alg:cuho-inhabit thuộc lớp này nếu nó chỉ giữ nhánh hiện tại, gồm nhiều nhất $s(s + 1)$ mục tiêu, và quên mỗi cây con khi đã tìm kiếm xong nó. Ta không chứng minh cận dưới; @exr:cuho-statman1979 cho một phép quy dẫn đơn giản hơn.
 
 ::: check chk:cuho-inhabitation
 1. Chạy cuộc tìm kiếm bằng tay trên $(p \to q \to r) \to q \to p \to r$ và cho hạng thức.

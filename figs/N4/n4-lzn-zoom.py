@@ -88,10 +88,10 @@ def zoom(a, b, c):
             for q in pieces(seg, box):
                 p.path(q, color="muted", width=style.VECTOR, dash="dashed")
         for o in orbs:
-            draw_orbit(p, o, box, at=0.3, width=style.VECTOR)
+            draw_orbit(p, o[::3], box, at=0.3, width=style.VECTOR)
         for s in STAB:
-            draw_orbit(p, s, box, at=0.4, color="accent", width=style.CTRL)
+            draw_orbit(p, s[::3], box, at=0.4, color="accent", width=style.CTRL)
         for u in UNST:
-            draw_orbit(p, u, box, at=0.6, color="accent", width=style.CTRL, dash="dashed")
+            draw_orbit(p, u[::3], box, at=0.6, color="accent", width=style.CTRL, dash="dashed")
         p.point((0.0, 0.0), hollow=True, r=2.0)
         p.caption = f"half-width ${d:g}$"

@@ -1,0 +1,11 @@
+key: duchi2011
+type: article
+authors: [John Duchi, Elad Hazan, Yoram Singer]
+title: Adaptive subgradient methods for online learning and stochastic optimization
+journal: Journal of Machine Learning Research
+volume: 12
+year: 2011
+pages: 2121-2159
+url: https://jmlr.org/papers/v12/duchi11a.html
+open: true
+note: Introduces AdaGrad, which scales each coordinate of the step by the root of the sum of the squares of its past gradients, and bounds its regret by the norms of the columns of the gradients.

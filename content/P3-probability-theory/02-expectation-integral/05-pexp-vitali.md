@@ -2,7 +2,7 @@
 title: Vitali's theorem and Scheffé's lemma
 ---
 
-Uniform integrability is the exact condition that turns convergence in probability into convergence of the means. Before the theorem, here is a case where we can compute the distance in mean exactly.
+Uniform integrability is the exact condition that turns convergence in probability into convergence of the means.
 
 ::: example ex:pexp-coin-mean (The fraction of heads in mean)
 Let $\bar X_n$ be the fraction of heads in $n$ tosses of a fair coin. The weak law of P1 says that $\bar X_n \to \frac12$ in probability. The variables are bounded by $1$, so the family is uniformly integrable. The distance in mean $\mathbb{E}|\bar X_n - \frac12|$, summed over the binomial law, is
@@ -39,10 +39,10 @@ $$ \mathbb{E}|X_n - X| \le \varepsilon + \mathbb{E}\big[|X_n - X| \mathbf{1}_{A_
 Since $X_n \to X$ in probability, $\mathbb{P}(A_n) < \delta$ for each large $n$, and then the right side is less than $3\varepsilon$. Finally, $|\mathbb{E}[X_n] - \mathbb{E}[X]| \le \mathbb{E}|X_n - X|$.
 :::
 
-Vitali's theorem contains the dominated convergence theorem, by part 2 of @prop:pexp-bounded-lp-ui, and it also needs only convergence in probability. For the spikes, $X_n \to 0$ almost surely, and $\mathbb{E}|X_n - 0| = 1$ does not tend to $0$: the theorem says that the family cannot be uniformly integrable, which we saw in @ex:pexp-ui-three-families. For the smaller spikes, $\mathbb{E}|X_n| = 1/\sqrt{n} \to 0$, as the theorem predicts.
+Vitali's theorem contains the dominated convergence theorem, by part 2 of @prop:pexp-bounded-lp-ui, and it needs only convergence in probability. For the spikes, $X_n \to 0$ almost surely and $\mathbb{E}|X_n - 0| = 1$, so the family is not uniformly integrable, as @ex:pexp-ui-three-families showed. For the smaller spikes, $\mathbb{E}|X_n| = 1/\sqrt{n} \to 0$, as the theorem predicts.
 
 ::: pitfall pit:pexp-vitali-means (Convergent means do not give uniform integrability)
-Convergence of the means $\mathbb{E}[X_n] \to \mathbb{E}[X]$ is weaker than statement 2. Let $X_n = n \, \mathbf{1}\{U < 1/n\} - n \, \mathbf{1}\{U > 1 - 1/n\}$. Then $\mathbb{E}[X_n] = 0$ for each $n$ and $X_n \to 0$ almost surely, but $\mathbb{E}|X_n| = 2$. Two spikes of opposite signs cancel in the mean. For nonnegative variables the cancellation cannot happen, and Scheffé's lemma below makes this exact.
+Convergence of the means $\mathbb{E}[X_n] \to \mathbb{E}[X]$ is weaker than statement 2. Let $X_n = n \, \mathbf{1}\{U < 1/n\} - n \, \mathbf{1}\{U > 1 - 1/n\}$. Then $\mathbb{E}[X_n] = 0$ for each $n$ and $X_n \to 0$ almost surely, but $\mathbb{E}|X_n| = 2$: two spikes of opposite signs cancel in the mean. For nonnegative variables this cannot happen, by Scheffé's lemma below.
 :::
 
 ## Scheffé's lemma
@@ -61,7 +61,7 @@ $$ \sup_{A} |P_n(A) - P(A)| = \frac12 \int |f_n - f| \, d\mu \to 0 . $$ {#eq:pex
 2. The first claim is part 1 on the measure space $(S, \mu)$, with $\int f_n \, d\mu = \int f \, d\mu = 1$; the proof did not use $\mu(S) = 1$, only that $f$ is integrable. For an event $A$, $P_n(A) - P(A) = \int_A (f_n - f) \, d\mu$. This is largest for $A = \{f_n > f\}$, where it is $\int (f_n - f)^+ \, d\mu$. Since $\int (f_n - f) \, d\mu = 0$, the positive and negative parts have equal integrals, each $\frac12 \int |f_n - f| \, d\mu$. The same bound holds for $P(A) - P_n(A)$.
 :::
 
-The left side of @eq:pexp-total-variation is the [[total-variation-distance]] of $P_n$ and $P$, as in P1, Chapter 12. It controls the probability of every event at once, so it is much stronger than the convergence in distribution of P1. Chapter 5 studies the weaker convergence, which is all that the central limit theorem gives.
+The left side of @eq:pexp-total-variation is the [[total-variation-distance]] of $P_n$ and $P$, as in P1, Chapter 12. It controls the probability of every event at once, so it is much stronger than convergence in distribution, which is all that the central limit theorem gives.
 
 ::: example ex:pexp-scheffe-normal (Two normal laws)
 The density of the normal law with mean $\frac1n$ and variance $1$ tends to the standard normal density at each point. The distance $\int |f_n - f| \, dx$ is $2\big(2\Phi(\frac{1}{2n}) - 1\big)$, where $\Phi$ is the standard normal distribution function. The program computes it from this formula and by the midpoint rule on $[-12, 12]$ with $200\,000$ cells; the two agree to $10^{-6}$.

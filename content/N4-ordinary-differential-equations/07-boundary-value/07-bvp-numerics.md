@@ -2,13 +2,13 @@
 title: Numerical methods
 ---
 
-Few boundary value problems have solutions in closed form. This section gives two numerical methods. The first reduces the problem to initial value problems and a root of a function of one variable. The second replaces the derivatives by differences and solves one linear system.
+Few boundary value problems have solutions in closed form. Shooting reduces the problem to initial value problems and a root of a function of one variable. Finite differences replace the derivatives by differences and solve one linear system.
 
 ## Shooting
 
 Let $y'' = f(t, y, y')$ on $[a, b]$ with $y(a) = \alpha$ and $y(b) = \beta$. For a number $m$ let $y(t; m)$ solve the initial value problem with $y(a) = \alpha$ and $y'(a) = m$, and let
 $$ F(m) = y(b; m) - \beta . $$ {#eq:bvp-miss}
-The solutions of the boundary value problem are the functions $y(\cdot\,; m)$ with $F(m) = 0$. The **shooting method** computes $F$ with a solver for initial value problems and finds its roots with a method for equations in one variable, such as the [[bisection-method]] or the secant method. @fig:bvp-opening shows the curves $y(\cdot\,; m)$ for $y'' = \frac32 y^2$, and the misses $F(m)$ are their heights at $t = 1$ minus the target $1$.
+The solutions of the boundary value problem are the functions $y(\cdot\,; m)$ with $F(m) = 0$. The **shooting method** computes $F$ with a solver for initial value problems and finds its roots with a method for equations in one variable, such as the [[bisection-method]] or the secant method.
 
 ::: proposition prop:bvp-shooting (The miss as a function of the slope)
 Let $f$ be of class $C^1$, and let $y(\cdot\,; m)$ exist on $[a, b]$ for the slopes $m$ in an open interval $I$.
@@ -125,13 +125,13 @@ $$ (A Y)_i = h^2 \big( -y''(t_i) + q_i Y_i \big) - \frac{h^4}{12} y''''(\xi_i) =
 and subtracting @eq:bvp-scheme gives $|(A e)_i| \le \frac{h^4 M_4}{12}$ with $e_0 = e_n = 0$. Let $W_i = \frac{h^2 M_4}{24} (t_i - a)(b - t_i)$. The central difference is exact for polynomials of degree $2$, so $-W_{i-1} + 2 W_i - W_{i+1} = -h^2 \cdot \frac{h^2 M_4}{24} \cdot (-2) = \frac{h^4 M_4}{12}$, and with $h^2 q_i W_i \ge 0$ we get $(A W)_i \ge \frac{h^4 M_4}{12}$. So $A(e - W) \le 0$ and $A(-e - W) \le 0$, with zero values at both ends. The discrete maximum principle gives $\pm e_i \le W_i$, which is @eq:bvp-fd-error, since $(t - a)(b - t) \le \frac14 (b - a)^2$.
 :::
 
-The bound is a discrete form of @eq:bvp-max-bound, with the error of the difference quotient in place of $g$. @fig:bvp-fd-error tests it on $-y'' + (1 + t) y = g$ on $[0, 1]$, with $g$ chosen so that $y = \sin \pi t + t$, for which $M_4 = \pi^4$. The errors at $h = \frac14, \frac18, \frac1{16}, \frac1{32}$ are $4.57 \cdot 10^{-2}$, $1.12 \cdot 10^{-2}$, $2.79 \cdot 10^{-3}$ and $6.98 \cdot 10^{-4}$. Each halving of $h$ divides the error by about $4$, and each error is below the bound $\frac{h^2 \pi^4}{96}$. The Go tests of the package check this ratio and the bound.
+The bound is a discrete form of @eq:bvp-max-bound, with the error of the difference quotient in place of $g$. @fig:bvp-fd-error tests it on $-y'' + (1 + t) y = g$ on $[0, 1]$, with $g$ chosen so that $y = \sin \pi t + t$, for which $M_4 = \pi^4$. The errors at $h = \frac14, \frac18, \frac1{16}, \frac1{32}$ are $4.57 \cdot 10^{-2}$, $1.12 \cdot 10^{-2}$, $2.79 \cdot 10^{-3}$ and $6.98 \cdot 10^{-4}$. Each halving of $h$ divides the error by about $4$, and each error is below the bound $\frac{h^2 \pi^4}{96}$.
 
 ::: figure fig:bvp-fd-error {fig=n4-bvp-fd-error width=1.0}
 The largest error of the finite difference method for $-y'' + (1 + t) y = g$ on $[0, 1]$ with the exact solution $y = \sin \pi t + t$, for $h = 2^{-2}, \dots, 2^{-10}$, on logarithmic scales (dots). The dashed line is the bound $\frac{h^2 \pi^4}{96}$ of @thm:bvp-finite-difference. Both have the slope $2$.
 :::
 
-Nonlinear problems lead to nonlinear systems. For Bratu's problem @eq:bvp-bratu the scheme is $y_{i-1} - 2 y_i + y_{i+1} + h^2 \lambda e^{y_i} = 0$, and the [[newton-method]] for this system solves one tridiagonal system in each step. The function `Bratu` of the package does this. With $\lambda = 1$ and $400$ steps, the start $y = 0$ leads to the lower solution with $u(\frac12) \approx 0.1405$, and the start $4 \sin \pi t$ leads to the upper one with $u(\frac12) \approx 4.09$, as in the table of @sec:bvp-nonlinear.
+For Bratu's problem @eq:bvp-bratu the scheme is $y_{i-1} - 2 y_i + y_{i+1} + h^2 \lambda e^{y_i} = 0$, and the [[newton-method]] for this system solves one tridiagonal system in each step. With $\lambda = 1$ and $400$ steps, the function `Bratu` of the package finds the lower solution from the start $y = 0$ and the upper one from the start $4 \sin \pi t$, as in the table of @sec:bvp-nonlinear.
 
 ::: check chk:bvp-numerics
 1. Shooting for the linear problem $y'' = y$ on $[0, 1]$ with $y(0) = 0$, $y(1) = 1$: find $F(m)$, and the slope that the first secant step gives from $m_0 = 0$, $m_1 = 1$.

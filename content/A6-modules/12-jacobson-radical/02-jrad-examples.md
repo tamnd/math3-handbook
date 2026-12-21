@@ -18,7 +18,7 @@ Each nil left ideal $I$ of $R$ lies in $J(R)$.
 Let $x \in I$ and $r \in R$. Then $rx \in I$ is nilpotent, so $1 - rx$ is a unit by @prop:jrad-unit-criterion. By @thm:jrad-characterizations, $x \in J(R)$.
 :::
 
-In a commutative ring the nilpotent elements form an ideal, so they lie in $J(R)$. The two sets can differ: in $k[[x]]$ below, $J = (x)$ and $0$ is the only nilpotent element.
+In a commutative ring the nilpotent elements form an ideal, so they lie in $J(R)$.
 
 ## Integers and local rings
 

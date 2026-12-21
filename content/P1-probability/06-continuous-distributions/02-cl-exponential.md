@@ -7,7 +7,7 @@ Return to the help desk of @sec:dl-rare-events, where calls come at random momen
 ## The definition
 
 ::: definition def:exponential-law (Exponential distribution)
-Let $\lambda > 0$. A random variable $X$ has the **exponential distribution** with the rate $\lambda$ if it has the density
+Let $\lambda > 0$. A random variable $X$ has the **exponential distribution** with the **rate** $\lambda$ if it has the density
 $$ f(x) = \begin{cases} \lambda e^{-\lambda x} , & x \ge 0 , \\ 0 , & x < 0 . \end{cases} $$
 We write $X \sim \operatorname{Exp}(\lambda)$.
 :::

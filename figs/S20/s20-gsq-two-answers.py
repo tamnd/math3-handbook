@@ -25,4 +25,4 @@ def two_answers(c):
     c.label((2, -6), "-6", pos="below", size="footnotesize")
     c.label((3, 18), "18", pos="above left", size="footnotesize")
     c.label((4, 54), "54 \\; (r = 3)", pos="left", size="footnotesize", color="accent")
-    c.label((4, -54), "-54 \\; (r = -3)", pos="left", size="footnotesize")
+    c.label((4, -54), "-54 \\; (r = -3)", pos="left", size="footnotesize", gap=5.2)   # clear of the hollow dot (r = 3.6)

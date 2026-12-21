@@ -2,7 +2,7 @@
 title: Monte Carlo estimates and their errors
 ---
 
-A simulation usually ends with a number: a mean, a probability, an integral. Chapter 10 estimated such numbers by sample means, with an error bar from Hoeffding's inequality for bounded variables (@alg:monte-carlo). Chapter 11 gave a sharper error bar from the central limit theorem (@ex:clt-monte-carlo). This section puts the two together as the standard error of a Monte Carlo estimate, and then shows two ways to make the error smaller with the same number of samples.
+A simulation usually ends with a number: a mean, a probability, an integral. Chapter 10 estimated such numbers by sample means, with an error bar from Hoeffding's inequality for bounded variables (@alg:monte-carlo). Chapter 11 gave a sharper error bar from the central limit theorem (@ex:clt-monte-carlo).
 
 ## The estimator and its error
 
@@ -12,7 +12,7 @@ $$ \hat\theta_n = \frac1n \sum_{k=1}^{n} h(X_k) . $$
 With the sample variance $s_n^2 = \frac{1}{n - 1} \sum_{k=1}^{n} \big( h(X_k) - \hat\theta_n \big)^2$, the number $s_n / \sqrt n$ is the [standard error]{.idx} of the estimate.
 :::
 
-The estimator covers many cases. A probability $\mathbb{P}(X \in A)$ is the mean of $h = \mathbf{1}_A$. An integral $\int_0^1 h(u) \, du$ is $\mathbb{E}[h(U)]$ for a uniform $U$. Take a quantity that a simulation computes, such as the length of a queue after an hour. Its mean is $\mathbb{E}[h(U_1, U_2, \dots)]$, where $h$ runs the simulation on the uniform numbers that it draws.
+The estimator covers many cases. A probability $\mathbb{P}(X \in A)$ is the mean of $h = \mathbf{1}_A$. An integral $\int_0^1 h(u) \, du$ is $\mathbb{E}[h(U)]$ for a uniform $U$.
 
 ::: theorem thm:monte-carlo-error (The error of a Monte Carlo estimate)
 Let $\hat\theta_n$ be the Monte Carlo estimator of $\theta = \mathbb{E}[h(X)]$, and let $\sigma^2 = \operatorname{Var}(h(X))$. Then:
@@ -27,13 +27,13 @@ $$ \mathbb{P}\Big( |\hat\theta_n - \theta| \le z \frac{\sigma}{\sqrt n} \Big) \t
 The variables $Y_k = h(X_k)$ are independent with the law of $h(X)$ (@prop:jd-functions-independent), with the mean $\theta$ and the variance $\sigma^2$. Part 1 is linearity of expectation and @thm:variance-of-sum for independent variables: $\operatorname{Var}(\hat\theta_n) = \frac{1}{n^2} \cdot n \sigma^2$. Part 2 is the strong law of large numbers (@thm:strong-law) for the $Y_k$. For part 3, the standardized sum $Z_n = \sqrt n (\hat\theta_n - \theta) / \sigma$ converges in distribution to $\mathcal N(0, 1)$ by @thm:clt. Since $\Phi$ is continuous, $\mathbb{P}(-z \le Z_n \le z) \to \Phi(z) - \Phi(-z) = 2\Phi(z) - 1$.
 :::
 
-In practice $\sigma$ is unknown, and the program uses $s_n$ in its place. The interval $\hat\theta_n \pm 1.96 \, s_n / \sqrt n$ then has the asymptotic level $0.95$, as @def:confidence-interval and the remark after it say. This is the error bar of a Monte Carlo estimate: report the estimate with its standard error, and the reader can form the interval.
+In practice $\sigma$ is unknown, and the program uses $s_n$ in its place. The interval $\hat\theta_n \pm 1.96 \, s_n / \sqrt n$ then has the asymptotic level $0.95$, as @def:confidence-interval and the remark after it say.
 
 Three facts follow from the theorem, and they rule the practice of simulation.
 
 - The error falls like $1/\sqrt n$. One more correct digit needs 100 times as many samples.
 - The constant is the standard deviation $\sigma$ of one sample. To halve the error, one can take four times the samples, or find a variable with the same mean and half the standard deviation.
-- The rate does not depend on the dimension. A Riemann sum on a grid with $n$ points in $d$ dimensions has an error of the order $n^{-1/d}$ for a smooth function, and Monte Carlo keeps $n^{-1/2}$. In 1 dimension Monte Carlo loses to the trapezoidal rule. In 10 dimensions it wins.
+- The rate does not depend on the dimension. A Riemann sum on a grid with $n$ points in $d$ dimensions has an error of the order $n^{-1/d}$ for a smooth function, and Monte Carlo keeps $n^{-1/2}$.
 
 The functions `MonteCarlo` and `estimate` of `examples/P1/sampling` compute the estimate and its standard error.
 
@@ -57,7 +57,7 @@ The standard error tracks $\sigma / \sqrt n$ closely, even for $n = 100$. The er
 
 Before a long run, a short run gives an estimate of $\sigma$. To reach the half-width $\varepsilon$ of a 95 percent interval, solve $1.96 \, \sigma / \sqrt n = \varepsilon$:
 $$ n = \Big( \frac{1.96 \, \sigma}{\varepsilon} \Big)^2 . $$
-For a probability $p = 10^{-6}$, $\sigma \approx 10^{-3}$, and a relative error of 10 percent ($\varepsilon = 10^{-7}$) needs $3.84 \cdot 10^8$ samples. Most of them show nothing. Rare events need the methods of the next part or of @exr:sim-importance.
+For a probability $p = 10^{-6}$, $\sigma \approx 10^{-3}$, and a relative error of 10 percent ($\varepsilon = 10^{-7}$) needs $3.84 \cdot 10^8$ samples. Rare events need the methods of the next part or of @exr:sim-importance.
 
 ## Antithetic variables
 
@@ -81,7 +81,7 @@ A pair costs two evaluations of $h$. The fair comparison is with the mean of two
 
 For $h(u) = e^u$, the product is $h(U) h(1 - U) = e$, a constant. So
 $$ \operatorname{Cov}\big(e^U, e^{1-U}\big) = e - (e - 1)^2 \approx -0.234211 , \qquad \rho \approx \frac{-0.234211}{0.242036} \approx -0.968 . $$
-The variance of a pair is $\frac{0.242036}{2} \cdot 0.0323 \approx 0.00391$, against $0.121018$ for two independent samples: a factor of about 31. With $10^5$ evaluations of $h$, the test of the package finds the standard error $0.000279$ with antithetic pairs, against $0.001557$ for plain Monte Carlo, a ratio of variances of $31.1$.
+The variance of a pair is $\frac{0.242036}{2} \cdot 0.0323 \approx 0.00391$, against $0.121018$ for two independent samples: a factor of about 31.
 
 ## Control variates
 
@@ -93,7 +93,7 @@ where $h$ and $c$ stand for $h(X)$ and $c(X)$. This quadratic in $b$ is smallest
 $$ b^* = \frac{\operatorname{Cov}(h, c)}{\operatorname{Var}(c)} , \qquad v(b^*) = \sigma^2 \big( 1 - \rho_{hc}^2 \big) , $$ {#eq:sim-control}
 where $\rho_{hc}$ is the correlation of $h(X)$ and $c(X)$ (@exr:sim-control-optimal). A control variate that is strongly correlated with $h$, in either direction, removes most of the variance. The program does not know $b^*$, and it estimates it by the sample covariance and the sample variance. The function `Control` of the package does so.
 
-For $h(u) = e^u$ take $c(u) = u$, with $\mu_c = \frac12$ and $\operatorname{Var}(c) = \frac1{12}$. Then $\operatorname{Cov}(e^U, U) = \mathbb{E}[U e^U] - \frac{e - 1}{2} = 1 - \frac{e-1}{2} \approx 0.140859$, so $b^* \approx 1.690$ and $\rho_{hc}^2 \approx 0.9837$. The variance falls by the factor $1 / (1 - 0.9837) \approx 61$. The test finds the standard error $0.000198$ and the ratio $61.7$, with $b$ estimated from the same $10^5$ samples.
+For $h(u) = e^u$ take $c(u) = u$, with $\mu_c = \frac12$ and $\operatorname{Var}(c) = \frac1{12}$. Then $\operatorname{Cov}(e^U, U) = \mathbb{E}[U e^U] - \frac{e - 1}{2} = 1 - \frac{e-1}{2} \approx 0.140859$, so $b^* \approx 1.690$ and $\rho_{hc}^2 \approx 0.9837$. The variance falls by the factor $1 / (1 - 0.9837) \approx 61$.
 
 ::: pitfall pit:sim-dependent-error (A standard error from dependent samples)
 The standard error $s_n / \sqrt n$ assumes independent samples. The two values of an antithetic pair are dependent, so the program must compute the standard error from the $n/2$ pair means, not from the $n$ values, as the function `Antithetic` does. The same holds for the states of a Markov chain in @sec:sim-metropolis, where the error can be many times larger than $s_n / \sqrt n$.

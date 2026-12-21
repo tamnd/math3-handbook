@@ -1,12 +1,12 @@
 ---
 title: Tính khả tích đều
 source: content/P3-probability-theory/02-expectation-integral/04-pexp-ui.md
-source_hash: "48228f7d"
+source_hash: "8e0ecb07"
 translator: agent
 reviewed_by: ""
 ---
 
-Mục trước đã đo khối lượng nằm trên một mức $K$. Với một biến khả tích, khối lượng này tiến tới $0$ khi $K$ tăng. Với một họ, ta đòi hỏi nó tiến tới $0$ với cùng một tốc độ cho mọi phần tử của họ. Một mô phỏng tính các kỳ vọng đuôi và cho thấy ba khả năng có thể xảy ra.
+Mục trước đã đo khối lượng nằm trên một mức $K$. Với một biến khả tích, khối lượng này tiến tới $0$ khi $K$ tăng. Với một họ, ta đòi hỏi nó tiến tới $0$ với cùng một tốc độ cho mọi phần tử của họ.
 
 ::: example ex:pexp-ui-three-families (Kỳ vọng đuôi của ba họ)
 Xét ba họ có chỉ số $n \ge 1$: các gai $n \, \mathbf{1}\{U < 1/n\}$, các gai nhỏ hơn $\sqrt{n} \, \mathbf{1}\{U < 1/n\}$, và các biến Pareto với $\mathbb{P}(X_n > x) = x^{-a}$ khi $x \ge 1$, trong đó $a = 1 + 1/n$. Với $n = 1, 2, 4, \ldots, 1024$, chương trình rút $200\,000$ giá trị của $X_n$ với các hạt giống $10$, $11$ và $12$, rồi lấy kỳ vọng đuôi lớn nhất $\mathbb{E}[|X_n| \mathbf{1}\{|X_n| > K\}]$ theo $n$. Các giá trị chính xác nằm trong ngoặc.
@@ -51,10 +51,8 @@ for _, x := range xs {
 return s / float64(len(xs))
 ```
 
-Gói chương trình tính mọi mức trong một lượt duyệt qua các giá trị tuyệt đối đã sắp xếp, bằng các tổng của những giá trị lớn nhất. Cách này cho cùng các con số như thuật toán.
-
 ::: pitfall pit:pexp-ui-simulation (Một mô phỏng không thấy được đuôi nặng)
-Biến Pareto với $n = 1024$ có kỳ vọng $1025$, nhưng một nửa kỳ vọng này đến từ các giá trị lớn hơn $2^{1024}$, khoảng $10^{308}$, và xác suất để gặp các giá trị đó là $2^{-1025}$. Không có mẫu nào với cỡ dùng được trong thực tế chứa một giá trị như vậy, nên trung bình mẫu nhỏ hơn rất nhiều so với kỳ vọng. Kỳ vọng đuôi thực nghiệm là một phép kiểm tra tốt cho một họ mà lý thuyết đã cho ta lý do để tin, nhưng nó không phải là một chứng minh. Một kết quả về tính khả tích đều phải đến từ một đánh giá chặn, như trong các mệnh đề dưới đây.
+Biến Pareto với $n = 1024$ có kỳ vọng $1025$, nhưng một nửa kỳ vọng này đến từ các giá trị lớn hơn $2^{1024}$, khoảng $10^{308}$, và xác suất để gặp các giá trị đó là $2^{-1025}$. Không có mẫu nào với cỡ dùng được trong thực tế chứa một giá trị như vậy, nên trung bình mẫu nhỏ hơn rất nhiều so với kỳ vọng. Kỳ vọng đuôi thực nghiệm là một phép kiểm tra chứ không phải một chứng minh: tính khả tích đều phải đến từ một đánh giá chặn, như trong các mệnh đề dưới đây.
 :::
 
 ## Hai dạng tương đương
@@ -80,8 +78,6 @@ Phần 1 không đủ nếu thiếu phần 2: các gai có $\mathbb{E}|X_n| = 1$
 
 ## Các điều kiện đủ
 
-Ba điều kiện đơn giản bảo đảm tính khả tích đều. Hai điều kiện đầu giải thích vì sao các gai nhỏ hơn vượt qua phép kiểm tra còn các gai thì không.
-
 ::: proposition prop:pexp-bounded-lp-ui (Các điều kiện đủ cho tính khả tích đều)
 1. Một họ hữu hạn các biến ngẫu nhiên khả tích là khả tích đều.
 2. Nếu $|X_i| \le Y$ với mọi $i$ và $\mathbb{E}[Y] < \infty$ thì $(X_i)$ khả tích đều.
@@ -97,7 +93,7 @@ Các gai nhỏ hơn có $\mathbb{E}[X_n^2] = n \cdot \frac1n = 1$, nên phần 3
 
 ## Tiêu chuẩn de la Vallée Poussin
 
-Phần 3 thay $|x|^p$ bằng một hàm tăng nhanh hơn $|x|$. Mọi hàm như vậy đều dùng được, và với một họ khả tích đều thì luôn có một hàm như vậy. Đó là **tiêu chuẩn de la Vallée Poussin**.
+Phần 3 thay $|x|^p$ bằng một hàm tăng nhanh hơn $|x|$. Mọi hàm như vậy đều dùng được, và một họ khả tích đều luôn có một hàm như vậy. Đó là **tiêu chuẩn de la Vallée Poussin**.
 
 ::: theorem thm:pexp-vallee-poussin (Tiêu chuẩn de la Vallée Poussin)
 Một họ $(X_i)_{i \in I}$ khả tích đều khi và chỉ khi có một hàm $G : [0, \infty) \to [0, \infty)$ với $G(x)/x \to \infty$ khi $x \to \infty$ và
@@ -116,8 +112,6 @@ với mọi $i$. Vì $M$ tùy ý, các kỳ vọng đuôi tiến tới $0$ một
 ::: figure fig:pexp-vallee-poussin {fig=p3-pexp-vallee-poussin width=1.0 panels=2}
 Tiêu chuẩn de la Vallée Poussin. (a) Hai hàm thử $G(x) = x \log(1 + x)$ và $G(x) = x^2$ nằm trên đường thẳng $y = x$, với $G(x)/x \to \infty$. (b) Các trung bình $\mathbb{E}[G(X_n)]$ theo $n$: $\log(1 + n)$ với các gai $n \, \mathbf{1}\{U < 1/n\}$ và $G(x) = x \log(1 + x)$, đại lượng này tăng dần, và $1$ với các gai nhỏ hơn $\sqrt{n} \, \mathbf{1}\{U < 1/n\}$ và $G(x) = x^2$.
 :::
-
-Tiêu chuẩn cho thấy tính khả tích đều đòi hỏi nhiều hơn một chút so với một chặn của kỳ vọng, và ít hơn một chút so với một chặn của một mômen bậc cao hơn. Một họ với $\sup_n \mathbb{E}[|X_n| \log(1 + |X_n|)] < \infty$ là khả tích đều, nhưng vẫn có thể có $\sup_n \mathbb{E}|X_n|^p = \infty$ với mọi $p > 1$.
 
 ::: check chk:pexp-ui
 1. Họ $X_n = \log(n) \, \mathbf{1}\{U < 1/n\}$, $n \ge 2$, có khả tích đều không? Bạn dùng mệnh đề nào?

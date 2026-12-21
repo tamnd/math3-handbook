@@ -2,7 +2,7 @@
 title: Exchangeable events and the Hewitt-Savage law
 ---
 
-Kolmogorov's law covers the events that do not see the first terms of a sequence. Some events see each term and still have the probability $0$ or $1$. The random walk $S_n = X_1 + \cdots + X_n$ is the main example: whether it comes back to $0$ infinitely often depends on each step, but not on the order of the first steps.
+Some events that are not tail events still have the probability $0$ or $1$. Whether the random walk $S_n = X_1 + \cdots + X_n$ comes back to $0$ infinitely often depends on each step, but not on the order of the first steps.
 
 ::: example ex:indep-walk-returns (Returns of a random walk)
 Let the steps $X_n$ be $+1$ with probability $p$ and $-1$ with probability $1 - p$, independent. The program runs $10000$ walks of $10^4$ steps each, and it records whether each walk comes back to $0$ at some time, and whether it comes back at some time at or after step $1000$.
@@ -64,11 +64,9 @@ The exchangeable σ-algebra is larger. Here are exchangeable events that are not
 2. $\{\limsup_n S_n > 0\}$, and the variable $\limsup_n S_n$;
 3. $\{S_n \in C \text{ for infinitely many } n\}$ for a bounded Borel set $C$ such as $[-1, 1]$.
 
-In each case a permutation of the first $k$ places does not change $S_n$ for $n \ge k$.
-
 ## The Hewitt-Savage 0-1 law
 
-The proof approximates an exchangeable event by an event of the first $n$ steps. The next lemma says that each event of $\sigma(X_1, X_2, \ldots)$ has such approximations.
+The proof approximates an exchangeable event by an event of the first $n$ steps.
 
 ::: lemma lem:indep-approximation (Approximation by a finite part)
 Let $\mathcal{F}_1 \subseteq \mathcal{F}_2 \subseteq \cdots$ be σ-algebras, and let $A \in \sigma\big(\bigcup_n \mathcal{F}_n\big)$. For each $\varepsilon > 0$ there are $n$ and $A_n \in \mathcal{F}_n$ with $\mathbb{P}(A \mathbin{\triangle} A_n) < \varepsilon$.

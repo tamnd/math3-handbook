@@ -75,7 +75,7 @@ The second bound is A2's bound with $\lVert E \rVert / \lVert A \rVert$ and $\lV
 
 The function `WorstPerturbation` of the package `norms` builds the changes of the proof for the $\infty$-norm. There $w$ is the vector of the signs of the row of $A^{-1}$ with the largest 1-norm, and $y$ is the dual vector of $x$ for the $\infty$-norm. For $A$ with the rows $(1, 2)$ and $(3, 4)$, the first row of $A^{-1}$ has the largest 1-norm, so $w = (-1, 1)$, $x = A^{-1} w = (3, -2)$ and $y = (1, 0)$. With $\varepsilon = 10^{-3}$ the relative change of $x$ is $0.022/0.979 \approx 0.02247$. The test `TestWorstPerturbation` checks the equality to six digits for ten random matrices of order 4.
 
-@fig:cond-perturbation compares the bound with random changes. For random changes the error is usually well below the bound, but the bound is the only safe guess, and its size is set by $\kappa(A)$.
+@fig:cond-perturbation compares the bound with random changes, whose errors usually lie well below it. But the bound is the only safe guess, and its size is set by $\kappa(A)$.
 
 ::: figure fig:cond-perturbation {fig=c3-cond-perturbation width=0.8}
 Matrices of order 8 with $\kappa_2(A) = 1, 10, \dots, 10^7$ and random right sides, changed by $\varepsilon = 10^{-8}$ in the $\infty$-norm. The plot shows $\lVert \Delta x \rVert_\infty / (\varepsilon \lVert x \rVert_\infty)$ against $\kappa_\infty(A)$. The changes of the proof of @thm:cond-perturbation (dots) lie on the solid line $\kappa$, because their bound is $\kappa + 1$. The 20 random changes for each matrix (circles) lie below it, most by a factor between 3 and 100. The dashed line is $2\kappa$, the second bound of @eq:cond-perturbation.

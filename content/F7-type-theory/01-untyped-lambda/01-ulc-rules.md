@@ -2,7 +2,7 @@
 title: Functions as rules
 ---
 
-F1 defined a function as a set of pairs, its graph (@def:function). In daily work a function is more often a rule: "square and add one". This section introduces the notation of Church for a function given by a rule, and the idea that a function of several arguments is a function of one argument whose values are functions.
+F1 defined a function as a set of pairs, its graph (@def:function). In daily work a function is more often a rule: "square and add one".
 
 ## The function and its value
 
@@ -22,7 +22,7 @@ A function of two arguments, as $(x, y) \mapsto x - y$, needs no new notation. T
 
 $$ \lambda x.\, \lambda y.\, x - y. $$
 
-Applied to $5$, this gives $\lambda y.\, 5 - y$, the function that subtracts from $5$; applied to $5$ and then to $2$, it gives $5 - 2$. The application $F\,5\,2$ is read as $(F\,5)\,2$. This device is called currying, after Curry, who used it in all his work on combinators [@curry1958]. So functions of one argument are enough, and the λ-calculus has only those. Lean does the same. Its type `Nat → Nat → Nat` is `Nat → (Nat → Nat)`, and a function of two arguments is a function that returns a function. Applied to `5`, the function `fun x y => x - y` gives a function of type `Nat → Nat`, and applied to `5` and `2`, it gives `3`.
+Applied to $5$, this gives $\lambda y.\, 5 - y$, the function that subtracts from $5$; applied to $5$ and then to $2$, it gives $5 - 2$. The application $F\,5\,2$ is read as $(F\,5)\,2$. This device is called currying, after Curry, who used it in all his work on combinators [@curry1958]. So functions of one argument are enough, and the λ-calculus has only those. Lean does the same. Its type `Nat → Nat → Nat` is `Nat → (Nat → Nat)`, and a function of two arguments is a function that returns a function.
 
 ```lean
 #check fun (x y : Nat) => x - y

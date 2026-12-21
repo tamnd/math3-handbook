@@ -2,7 +2,7 @@
 title: Unwrapping
 ---
 
-Chapter 2 computed $\pi_1(S^1)$ by lifting loops from the circle to the line, which lies over each short arc of the circle as a stack of copies of the arc. This section collects more maps of this kind. Each one unwraps a space into a simpler space, and loops become paths.
+This section collects more maps like the line over the circle of Chapter 2. Each one unwraps a space into a simpler space, and loops become paths.
 
 ## Five pictures
 
@@ -54,9 +54,7 @@ In each of the examples, a group acts on a space and $p$ is the map onto the orb
 
 The power map $z \mapsto z^n$ is the orbit map of the $n$-th roots of unity, which act by multiplication. The tree is the orbit map of $F_2$, which acts on $\Gamma$ by left multiplication (@sec:covr-deck).
 
-In each case, each point $y$ has a neighbourhood $V$ whose images $g V$ are pairwise disjoint, such as an open square of side $1$ in the plane. The images $g V$ are then the sheets over $p(V)$. Section 4.4 computes $\pi_1$ of such orbit spaces from the group.
-
-Not every orbit map has the property. The translations by $\mathbb{Q}$ have dense orbits, so no interval has disjoint images, and $\mathbb{R} / \mathbb{Q}$ is indiscrete (@exr:spq-r-mod-q).
+In each case, each point $y$ has a neighbourhood $V$ whose images $g V$ are pairwise disjoint, such as an open square of side $1$ in the plane. The images $g V$ are then the sheets over $p(V)$.
 
 ::: check chk:covr-examples
 1. List the three preimages of $-1$ under the map $z \mapsto z^3$, and the lift from $1$ of the loop $\omega_2$ under this map. Is the lift a loop?

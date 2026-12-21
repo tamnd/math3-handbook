@@ -1,7 +1,7 @@
 ---
 title: Điểm cực biên và định lý Krein-Milman
 source: content/N7-functional-analysis/07-weak-topologies/07-wtop-krein-milman.md
-source_hash: "d6516479"
+source_hash: "d9491b8b"
 translator: agent
 reviewed_by: ""
 ---
@@ -94,7 +94,7 @@ và hai độ đo ở vế phải có chuẩn $1$ và khác nhau. Vậy mọi t�
 
 Với vô hướng phức, cùng chứng minh đó cho thấy các điểm cực biên là các độ đo $a \, \delta_t$ với $t \in K$, $a \in \mathbb{C}$ và $|a| = 1$. Trong phần thứ nhất, $1$ là một điểm cực biên của hình tròn đơn vị đóng của $\mathbb{C}$, nên ta lại có $\mu(\{t\}) = \nu(\{t\}) = 1$.
 
-Theo @thm:wtop-alaoglu và @thm:wtop-krein-milman, $\overline{B}_{C(K)^*}$ là bao đóng yếu-sao của các tổ hợp $\sum_i b_i \delta_{t_i}$ với $\sum_i |b_i| \le 1$. Vậy mỗi độ đo có dấu có biến phân toàn phần không quá $1$ là giới hạn yếu-sao của các độ đo có hữu hạn nguyên tử, như các tổng Riemann của Mục 7.4 đối với độ đo Lebesgue.
+Theo @thm:wtop-alaoglu và @thm:wtop-krein-milman, $\overline{B}_{C(K)^*}$ là bao đóng yếu-sao của các tổ hợp $\sum_i b_i \delta_{t_i}$ với $\sum_i |b_i| \le 1$. Vậy mỗi độ đo có dấu có biến phân toàn phần không quá $1$ là giới hạn yếu-sao của một lưới các độ đo có hữu hạn nguyên tử, như các tổng Riemann của Mục 7.4 đối với độ đo Lebesgue.
 
 ::: proposition prop:wtop-c0-not-dual (Các không gian không là đối ngẫu)
 1. Với mọi không gian định chuẩn $Y$, hình cầu $\overline{B}_{Y^*}$ có một điểm cực biên.
@@ -125,7 +125,7 @@ Gọi $W$ là tập các $\mu \in \overline{B}_{C(K)^*}$ thỏa $\int g \, d\mu 
 
 Cho $h \in \mathcal{A}$ với $\lVert h \rVert_\infty \le 1$, và đặt $g = \frac14 (h + 2)$, nên $g \in \mathcal{A}$ và $\frac14 \le g \le \frac34$. Đặt $a = \int g \, d|\mu|$, nên $\frac14 \le a \le \frac34$. Các độ đo $\mu_1 = g \mu / a$ và $\mu_2 = (1 - g) \mu / (1 - a)$ có chuẩn $1$, theo @prop:radn-density-parts. Chúng nằm trong $W$, vì $\int v g \, d\mu = 0$ với $v \in \mathcal{A}$, do $v g \in \mathcal{A}$. Và $\mu = a \mu_1 + (1 - a) \mu_2$. Vì $\mu$ là điểm cực biên, $\mu_1 = \mu$, nên $(g - a) \mu = 0$ và $\int |g - a| \, d|\mu| = 0$. Do đó $|\mu|$ bằng $0$ trên tập mở $\{ g \ne a \}$, nơi $h$ khác hằng số $4 a - 2$.
 
-Với mỗi $h$ như vậy, đặt $r_h = 4 a - 2$, và gọi $P$ là tập các điểm $t$ thỏa $h(t) = r_h$ với mọi $h$ như vậy. Phần bù của $P$ là hợp của các tập mở có độ đo $|\mu|$ bằng $0$. Mỗi tập con compact của phần bù nằm trong hữu hạn tập trong số đó, nên nó có độ đo $0$, và $|\mu|(K \setminus P) = 0$ theo tính chính quy trong (@def:rmk-radon). Vậy $P$ khác rỗng. Mỗi $h$ là hằng trên $P$, và $\mathcal{A}$ tách điểm, nên $P = \{ t \}$ với một điểm $t$. Khi đó $|\mu| = \delta_t$, và $\mu = \pm \delta_t$. Nhưng $1 \in \mathcal{A}$ và $\int 1 \, d\mu = \pm 1 \ne 0$. Mâu thuẫn này cho thấy $\mathcal{A}$ trù mật.
+Với mỗi $h$ như vậy, đặt $r_h = 4 a - 2$, và gọi $P$ là tập các điểm $t$ thỏa $h(t) = r_h$ với mọi $h$ như vậy. Phần bù của $P$ là hợp của các tập mở có độ đo $|\mu|$ bằng $0$. Mỗi tập con compact của phần bù nằm trong hợp của hữu hạn tập trong số đó, nên nó có độ đo $0$, và $|\mu|(K \setminus P) = 0$ theo tính chính quy trong (@def:rmk-radon). Vậy $P$ khác rỗng. Mỗi $h$ là hằng trên $P$, và $\mathcal{A}$ tách điểm, nên $P = \{ t \}$ với một điểm $t$. Khi đó $|\mu| = \delta_t$, và $\mu = \pm \delta_t$. Nhưng $1 \in \mathcal{A}$ và $\int 1 \, d\mu = \pm 1 \ne 0$. Mâu thuẫn này cho thấy $\mathcal{A}$ trù mật.
 :::
 
 Chứng minh này không tìm ra xấp xỉ nào. Nó chỉ ra rằng một phiếm hàm triệt tiêu trên $\mathcal{A}$ thì triệt tiêu trên $C(K)$, và các điểm cực biên làm cho độ đo đủ đơn giản để thấy điều này. N3 cần một không gian mêtric compact, còn chứng minh này áp dụng được trên mọi không gian Hausdorff compact.

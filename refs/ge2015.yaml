@@ -1,0 +1,11 @@
+key: ge2015
+type: inproceedings
+authors: [Rong Ge, Furong Huang, Chi Jin, Yang Yuan]
+title: Escaping from saddle points, online stochastic gradient for tensor decomposition
+venue: Proceedings of the 28th Conference on Learning Theory (COLT 2015), Proceedings of Machine Learning Research 40
+publisher: PMLR
+pages: 797-842
+year: 2015
+url: https://proceedings.mlr.press/v40/Ge15.html
+open: true
+note: Defines strict saddle functions and proves that stochastic gradient descent with added noise reaches a local minimum of such a function in polynomial time, with tensor decomposition as the application.

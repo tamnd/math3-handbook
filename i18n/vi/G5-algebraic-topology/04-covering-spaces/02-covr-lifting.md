@@ -1,12 +1,12 @@
 ---
 title: "Ánh xạ phủ và phép nâng"
 source: content/G5-algebraic-topology/04-covering-spaces/02-covr-lifting.md
-source_hash: "dc155276"
+source_hash: "56b4610f"
 translator: agent
 reviewed_by: ""
 ---
 
-Mục này đặt tên cho tính chất chung của năm ví dụ và chứng minh các định lý nâng của Mục 2.5 cho tính chất đó. Sau đó $\pi_1(X, x_0)$ tác động lên các điểm nằm trên $x_0$, và tác động này đếm số lá.
+Mục này đặt tên cho tính chất chung của năm ví dụ và chứng minh các định lý nâng của Mục 2.5 cho tính chất đó.
 
 ## Ánh xạ phủ
 
@@ -48,7 +48,7 @@ Cho $A$ là tập các điểm $y \in Y$ với $\tilde{f}_1(y) = \tilde{f}_2(y)$
 Nếu $y \in A$, thì $V_1 = V_2$. Với $z \in N$, các điểm $\tilde{f}_1(z)$ và $\tilde{f}_2(z)$ nằm trong $V_1$ và có cùng ảnh $f(z)$, và $p$ đơn ánh trên $V_1$, nên chúng bằng nhau. Như thế $N \subseteq A$. Nếu $y \notin A$, thì $V_1 \ne V_2$, vì $p$ đơn ánh trên một lá và hai điểm có cùng ảnh. Các lá rời nhau, nên $\tilde{f}_1(z) \ne \tilde{f}_2(z)$ với mọi $z \in N$. Như thế $N$ không giao $A$. Vậy $A$ vừa mở vừa đóng. Nó khác rỗng, và $Y$ liên thông, nên $A = Y$.
 :::
 
-Định lý chính của mục này là dạng tổng quát của @prop:fgrp-homotopy-lifting, với cùng một chứng minh. Ta cắt $I$ thành các mảnh nhỏ và nâng từng mảnh một bằng nghịch đảo của $p$ trên một lá. Vì $Y$ không nhất thiết compact, ta nâng gần từng điểm của $Y$ một rồi dán lại.
+Định lý chính của mục này là dạng tổng quát của @prop:fgrp-homotopy-lifting, với cùng một chứng minh.
 
 ::: theorem thm:covr-homotopy-lifting (Nâng đồng luân)
 Cho $p \colon \tilde{X} \to X$ là một ánh xạ phủ, cho $F \colon Y \times I \to X$ là một ánh xạ, và cho $\tilde{f} \colon Y \to \tilde{X}$ là một phép nâng của $y \mapsto F(y, 0)$. Có đúng một phép nâng $\tilde{F} \colon Y \times I \to \tilde{X}$ của $F$ với $\tilde{F}(y, 0) = \tilde{f}(y)$ với mọi $y \in Y$.
@@ -110,7 +110,7 @@ Cho $p \colon (\tilde{X}, \tilde{x}_0) \to (X, x_0)$ là một ánh xạ phủ v
 Với các vòng $f$ và $g$ tại $x_0$, các quy tắc của một tác động phải cho $\tilde{x}_0 \cdot [f] = \tilde{x}_0 \cdot [g]$ đúng khi $\tilde{x}_0 \cdot [f] [g]^{-1} = \tilde{x}_0$. Theo @prop:covr-injective, điều này đúng khi và chỉ khi $[f] [g]^{-1} \in H$, tức là khi $H [f] = H [g]$. Vậy ánh xạ được định nghĩa tốt và là đơn ánh. Cho $\tilde{x} \in p^{-1}(x_0)$. Vì $\tilde{X}$ liên thông đường, có một đường $\tilde{f}$ từ $\tilde{x}_0$ tới $\tilde{x}$. Khi đó $f = p \circ \tilde{f}$ là một vòng tại $x_0$, phép nâng của nó từ $\tilde{x}_0$ là $\tilde{f}$, và do đó $\tilde{x}_0 \cdot [f] = \tilde{x}$. Như thế ánh xạ là toàn ánh. Ánh xạ $g H \mapsto H g^{-1}$ là một song ánh từ các lớp kề trái lên các lớp kề phải, nên số lượng của chúng là chỉ số của @def:cos-index.
 :::
 
-Đây là định lý quỹ đạo-nhóm con ổn định (@thm:act-orbit-stabilizer) cho tác động phải lên thớ, một tác động bắc cầu. Ta kiểm tra nó trên các ví dụ của @sec:covr-examples.
+Đây là định lý quỹ đạo-nhóm con ổn định (@thm:act-orbit-stabilizer) cho tác động phải lên thớ, một tác động bắc cầu.
 
 ::: example ex:covr-sheets-examples (Lá và nhóm con)
 Với ánh xạ lũy thừa $p_n(z) = z^n$ của @ex:covr-power, $p_n \circ \omega_1 = \omega_n$, nên $(p_n)_*$ ánh xạ phần tử sinh $[\omega_1]$ của $\pi_1(S^1) \cong \mathbb{Z}$ thành $[\omega_n] = n$ (@thm:fgrp-circle). Như thế $H = n \mathbb{Z}$, có chỉ số $n$, và $p_n$ có $n$ lá. Với đường thẳng trên đường tròn, $\mathbb{R}$ co rút được, nên $H = 0$, và thớ $\mathbb{Z}$ song ánh với $\pi_1(S^1)$. Song ánh này là bậc của @def:fgrp-loop-degree.

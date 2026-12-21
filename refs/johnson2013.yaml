@@ -1,0 +1,10 @@
+key: johnson2013
+type: inproceedings
+authors: [Rie Johnson, Tong Zhang]
+title: Accelerating stochastic gradient descent using predictive variance reduction
+venue: Advances in Neural Information Processing Systems 26 (NIPS 2013)
+publisher: Curran Associates
+year: 2013
+url: https://proceedings.neurips.cc/paper_files/paper/2013/hash/ac1dd209cbcc5e5d1c6e28598e8cbbe8-Abstract.html
+open: true
+note: Introduces SVRG, which corrects each stochastic gradient by the gradients at a snapshot, and proves a linear rate for strongly convex finite sums with a cost of order (n + L/mu) log(1/epsilon) gradients of the terms.

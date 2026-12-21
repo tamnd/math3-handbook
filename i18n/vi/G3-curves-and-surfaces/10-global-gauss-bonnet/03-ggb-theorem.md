@@ -1,7 +1,7 @@
 ---
 title: Định lý Gauss-Bonnet toàn cục
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/03-ggb-theorem.md
-source_hash: "67732a93"
+source_hash: "57e08247"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Năm tam giác của một phép tam giác phân quanh một đỉnh trong $\mat
 
 ## Định lý cho một miền
 
-Cho $R$ là một miền chính quy của mặt định hướng $S$, với các đường cong biên định hướng dương $C_1, \dots, C_n$. Ta viết $\int_{C_i} \kappa_g\,ds$ cho tổng các tích phân của độ cong trắc địa trên các cạnh của $C_i$, và $\theta_1, \dots, \theta_m$ cho các góc ngoài tại mọi đỉnh của mọi đường cong $C_i$.
+Trong định lý sau, $\int_{C_i} \kappa_g\,ds$ là tổng các tích phân của độ cong trắc địa trên các cạnh của $C_i$, và $\theta_1, \dots, \theta_m$ là các góc ngoài tại mọi đỉnh của mọi đường cong $C_i$.
 
 ::: theorem thm:ggb-gauss-bonnet-region (Định lý Gauss-Bonnet cho một miền)
 Cho $R$ là một miền chính quy của một mặt định hướng $S$, với các đường cong biên định hướng dương $C_1, \dots, C_n$ và các góc ngoài $\theta_1, \dots, \theta_m$ tại các đỉnh của chúng. Cho $\mathcal{T}$ là một phép tam giác phân của $R$. Khi đó
@@ -42,11 +42,9 @@ $$ \sum_{i=1}^{n} \int_{C_i} \kappa_g\,ds + \iint_R K\,dA + 2\pi E - 2\pi V + \s
 chính là @eq:ggb-gauss-bonnet-region.
 :::
 
-Vế trái của @eq:ggb-gauss-bonnet-region không nhắc tới $\mathcal{T}$. @sec:ggb-consequences dùng nhận xét này nhiều lần. Nếu $R$ là một miền đơn, vế trái bằng $2\pi$ theo định lý địa phương, nên mọi phép tam giác phân của một miền đơn có $\chi = 1$.
+Vế trái của @eq:ggb-gauss-bonnet-region không nhắc tới $\mathcal{T}$. Nếu $R$ là một miền đơn, vế trái bằng $2\pi$ theo định lý địa phương, nên mọi phép tam giác phân của một miền đơn có $\chi = 1$.
 
 ## Định lý cho một mặt compact
-
-Một mặt compact $S$ là một miền chính quy của chính nó không có đường cong biên nào. Khi đó tổng đầu tiên và tổng cuối cùng trong @eq:ggb-gauss-bonnet-region là rỗng.
 
 ::: theorem thm:ggb-gauss-bonnet (Định lý Gauss-Bonnet toàn cục)
 Cho $S$ là một mặt định hướng compact, và cho $\mathcal{T}$ là một phép tam giác phân của $S$. Khi đó
@@ -57,7 +55,7 @@ $$ \iint_S K\,dA = 2\pi\chi(\mathcal{T}) . $$ {#eq:ggb-gauss-bonnet}
 Đây là @thm:ggb-gauss-bonnet-region cho $R = S$, có $n = 0$ đường cong biên và $m = 0$ đỉnh trên chúng.
 :::
 
-Khẳng định @eq:ggb-gauss-bonnet là **định lý Gauss-Bonnet toàn cục**. Vế trái của nó là độ cong toàn phần của @def:gcv-total-curvature, một số tính từ hình dạng của $S$. Vế phải của nó là $2\pi$ nhân một số nguyên mà ta tìm được bằng cách đếm. Nếu ta uốn cong $S$, độ cong dịch chuyển từ chỗ này sang chỗ khác, nhưng tổng của nó vẫn giữ nguyên.
+Khẳng định @eq:ggb-gauss-bonnet là **định lý Gauss-Bonnet toàn cục**. Vế trái của nó là độ cong toàn phần của @def:gcv-total-curvature, một số tính từ hình dạng của $S$. Vế phải của nó là $2\pi$ nhân một số nguyên mà ta tìm được bằng cách đếm.
 
 ::: example ex:ggb-ellipsoid (Ellipsoid)
 Cho $S$ là ellipsoid $x^2/a^2 + y^2/b^2 + z^2/c^2 = 1$. Phép chiếu xuyên tâm $\mathbf{p} \mapsto \mathbf{p}/\lVert \mathbf{p} \rVert$ ánh xạ $S$ lên mặt cầu đơn vị, và ánh xạ ngược của nó biến bốn tam giác của tứ diện trên $S^2$ thành bốn tam giác trên $S$ tạo thành một phép tam giác phân với $\chi = 2$. Vậy $\iint_S K\,dA = 4\pi$ với mọi $a, b, c > 0$. Một ellipsoid dài và mảnh có $K$ lớn gần hai đầu và $K$ nhỏ dọc phần giữa, và hai phần luôn cộng lại bằng $4\pi$.

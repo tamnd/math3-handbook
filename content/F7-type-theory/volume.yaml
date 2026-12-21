@@ -3,7 +3,7 @@ title: Type Theory
 slug: type-theory
 level: undergraduate
 year: 3
-budget: 400
+budget: 435
 prerequisites: [F2, F4]
 lean_lib: F7
 chapters:

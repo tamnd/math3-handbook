@@ -1,7 +1,7 @@
 ---
 title: Kiểm tra tính độc lập trên các họ sinh
 source: content/P3-probability-theory/03-independence-zero-one/01-indep-generators.md
-source_hash: "bd04e5a1"
+source_hash: "52fa6f0c"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Với các biến ngẫu nhiên, đây là định nghĩa [[independent-random-v
 
 ## Một π-hệ là đủ
 
-Các hình chữ nhật của @ex:indep-two-dice tạo thành một π-hệ: giao của hai hình chữ nhật như thế lại là một hình như thế. Chương 1 đã chứng tỏ rằng một xác suất được xác định bởi các giá trị của nó trên một π-hệ sinh ra σ-đại số (@thm:pspace-law-unique). Cùng lập luận đó, với định lý π-λ của N6 (@thm:salg-pi-lambda), chứng minh rằng tính độc lập được xác định trên một π-hệ.
+Các hình chữ nhật của @ex:indep-two-dice tạo thành một π-hệ. Chương 1 đã chứng tỏ rằng một xác suất được xác định bởi các giá trị của nó trên một π-hệ sinh ra σ-đại số (@thm:pspace-law-unique). Cùng lập luận đó, với định lý π-λ của N6 (@thm:salg-pi-lambda), chứng minh rằng tính độc lập được xác định trên một π-hệ.
 
 ::: theorem thm:indep-pi-system (Tính độc lập được kiểm tra trên các π-hệ)
 Cho $(\mathcal{P}_i)_{i \in I}$ là các lớp biến cố, mỗi lớp là một π-hệ. Nếu các lớp $\mathcal{P}_i$ độc lập thì các σ-đại số $\sigma(\mathcal{P}_i)$ độc lập.
@@ -82,7 +82,7 @@ Vậy $\mathcal{D}$ là một hệ Dynkin, hay λ-hệ (@def:salg-dynkin). Theo 
 Vậy các lớp $\sigma(\mathcal{P}_{j_0})$ và $\mathcal{P}_j$ với $j \ne j_0$ là độc lập. Mỗi lớp vẫn là một π-hệ, nên cùng bước đó áp dụng được cho chỉ số tiếp theo của $J$. Sau $|J|$ bước, mỗi $\mathcal{P}_j$ được thay bằng $\sigma(\mathcal{P}_j)$.
 :::
 
-Giả thiết cần cho mỗi họ con hữu hạn, chứ không chỉ cho cả họ $J$. Ở bước 1 của chứng minh, họ nhỏ hơn cho $\Omega \in \mathcal{D}$. Nếu $\Omega$ thuộc mỗi $\mathcal{P}_i$, như với các hình chữ nhật, thì điều kiện cho cả họ đã chứa các điều kiện cho các họ nhỏ hơn.
+Giả thiết cần cho mỗi họ con hữu hạn, vì bước 1 của chứng minh dùng họ nhỏ hơn. Nếu $\Omega$ thuộc mỗi $\mathcal{P}_i$, như với các hình chữ nhật, thì điều kiện cho cả họ đã chứa các điều kiện cho các họ nhỏ hơn.
 
 Các biến cố $\{X \le x\}$, $x \in \mathbb{R}$, tạo thành một π-hệ sinh ra $\sigma(X)$. Vậy định lý cho tiêu chuẩn độc lập của P1 theo các hàm phân phối, @exr:indep-joint-cdf: các biến ngẫu nhiên thực $X_1, \ldots, X_n$ độc lập khi và chỉ khi
 $$ \mathbb{P}(X_1 \le x_1, \ldots, X_n \le x_n) = \prod_{k=1}^{n} \mathbb{P}(X_k \le x_k) \quad \text{với mọi } x_1, \ldots, x_n \in \mathbb{R} . $$
@@ -90,7 +90,7 @@ Với các lần tung đồng xu của Chương 1, các tập trụ $\{X_1 = b_1
 
 ## Các khối của một họ độc lập
 
-Một dãy độc lập có thể được cắt thành các khối, như trong ví dụ con khỉ của P1 (@ex:cp-monkey). Mỗi khối cho một σ-đại số. Định lý tiếp theo nói rằng các σ-đại số này lại độc lập. Nó được dùng trong hầu hết các chứng minh của chương này.
+Một dãy độc lập có thể được cắt thành các khối, như trong ví dụ con khỉ của P1 (@ex:cp-monkey). Mỗi khối cho một σ-đại số.
 
 @fig:indep-grouping cho thấy các khối như thế với mười hai biến.
 

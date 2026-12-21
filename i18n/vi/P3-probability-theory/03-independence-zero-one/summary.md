@@ -1,12 +1,12 @@
 ---
 title: Tóm tắt
 source: content/P3-probability-theory/03-independence-zero-one/summary.md
-source_hash: "cf11b15c"
+source_hash: "d28bb1e9"
 translator: agent
 reviewed_by: ""
 ---
 
-- Các σ-đại số $\mathcal{F}_i$ độc lập khi quy tắc tích đúng cho một biến cố lấy từ mỗi σ-đại số trong một số hữu hạn σ-đại số của họ (@def:indep-sigma-algebras). Các biến ngẫu nhiên độc lập khi các σ-đại số của chúng độc lập. Trên hai con xúc xắc, $\sigma(X)$ và $\sigma(Y)$ vượt qua cả $4096$ phép kiểm tra quy tắc tích.
+- Các σ-đại số $\mathcal{F}_i$ độc lập khi quy tắc tích đúng cho một biến cố lấy từ mỗi σ-đại số trong một số hữu hạn σ-đại số của họ (@def:indep-sigma-algebras). Các biến ngẫu nhiên độc lập khi các σ-đại số của chúng độc lập.
 - Chỉ cần kiểm tra quy tắc tích trên các π-hệ sinh ra các σ-đại số (@thm:indep-pi-system). Các nhóm rời nhau của các σ-đại số độc lập sinh ra các σ-đại số độc lập (@thm:indep-grouping), nên các hàm của những khối rời nhau trong một dãy độc lập là độc lập.
 - Phân phối đồng thời của các biến độc lập là tích các phân phối của chúng (@prop:indep-product-law), và kỳ vọng của một tích bằng tích các kỳ vọng (@prop:indep-mean-product). Các dãy độc lập với các phân phối cho trước tồn tại, và định lý mở rộng Kolmogorov dựng một dãy từ các phân phối tương thích của các phần hữu hạn của nó.
 - Tính độc lập đôi một yếu hơn tính độc lập. Từ $k$ bit cân đối, các tổng theo môđun $2$ cho $2^k - 1$ bit cân đối độc lập đôi một (@prop:indep-xor). Phương sai của các biến độc lập đôi một cộng được với nhau (@prop:indep-variance-pairwise), nên bất đẳng thức Chebyshev và luật yếu vẫn đúng. Các bit như vậy cần ít bit ngẫu nhiên hơn, và điều này khử ngẫu nhiên các thuật toán.
