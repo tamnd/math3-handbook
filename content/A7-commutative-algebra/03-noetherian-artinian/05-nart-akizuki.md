@@ -30,9 +30,9 @@ Let $A$ be Artinian. Every prime is maximal by @prop:nart-primes-maximal. By @co
 Conversely, let $A \neq 0$ be Noetherian with every prime maximal. By @sec:prsp-noetherian, $A$ has finitely many minimal primes $\mathfrak{m}_1, \dots, \mathfrak{m}_r$, and they are maximal. Every maximal ideal contains a minimal prime by @prop:prsp-minimal-exist, so it is one of the $\mathfrak{m}_i$. With $I = 0$, @eq:prsp-radical-minimal gives $\operatorname{nil}(A) = \mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_r$. It is nilpotent by @prop:nart-radical-power, say $\operatorname{nil}(A)^k = 0$. Then $(\mathfrak{m}_1 \cdots \mathfrak{m}_r)^k = 0$, and @lem:nart-chain-length shows that $A$ is Artinian.
 :::
 
-This keeps the promise of A4, Section 11.8: an Artinian ring is Noetherian. For the first half of the proof one can also quote the Hopkins-Levitzki theorem of A6, which holds for rings that are not commutative (A6, @thm:jrad-hopkins-levitzki). It gives more: an Artinian ring has finite length as a module over itself, and so has every finitely generated module over it.
+This keeps the promise of A4, @sec:noeth-artinian: an Artinian ring is Noetherian. For the first half of the proof one can also quote the Hopkins-Levitzki theorem of A6, which holds for rings that are not commutative (A6, @thm:jrad-hopkins-levitzki). It gives more: an Artinian ring has finite length as a module over itself, and so has every finitely generated module over it.
 
-The second half has no analogue for rings that are not commutative, and it is the half that needs the Noetherian condition. The ring $k[x_1, x_2, \dots]/(x_1^2, x_2^2, \dots)$ has dimension $0$ and is not Artinian.
+The second half fails for rings that are not commutative, and it is the half that needs the Noetherian condition. The ring $k[x_1, x_2, \dots]/(x_1^2, x_2^2, \dots)$ has dimension $0$ and is not Artinian.
 
 ::: example ex:nart-akizuki-tests (Testing with the theorem)
 1. $k[x, y]/(x^2, xy)$ is Noetherian. Its primes contain $x$, so they match the primes of $k[y]$, and $(x) \subsetneq (x, y)$ is a chain of length $1$. So it is not Artinian. This is the line with an embedded point of @ex:prsp-embedded (@exr:nart-embedded).

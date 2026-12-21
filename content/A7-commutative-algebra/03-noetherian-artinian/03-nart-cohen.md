@@ -9,7 +9,7 @@ A ring $A$ is Noetherian exactly when every prime ideal of $A$ is finitely gener
 :::
 
 ::: proof
-One direction is clear from the definition. For the other, suppose that $A$ is not Noetherian, so the set $\Sigma$ of the ideals that are not finitely generated is not empty. We find a prime in $\Sigma$, in two steps; the details are @exr:nart-cohen.
+One direction holds by the definition. For the other, suppose that $A$ is not Noetherian, so the set $\Sigma$ of the ideals that are not finitely generated is not empty. We find a prime in $\Sigma$, in two steps; the details are @exr:nart-cohen.
 
 First, $\Sigma$ has a maximal element. Let $(I_j)$ be a chain in $\Sigma$ and $I = \bigcup_j I_j$. If $I$ had generators $c_1, \dots, c_m$, all of them would lie in one $I_j$, and then $I_j = I$ would be finitely generated. So $I \in \Sigma$, and Zorn's lemma gives a maximal element $P$ of $\Sigma$.
 
