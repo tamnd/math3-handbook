@@ -229,3 +229,44 @@ func TestAbsSine(t *testing.T) {
 		t.Errorf("energy %.12f", e)
 	}
 }
+
+// exr:ltwo-wiener-inverse: the coefficients of 1/(2 + cos theta) are
+// (sqrt 3 - 2)^|n| / sqrt 3, their absolute values add up to 1, and the
+// coefficients themselves add up to 1/3, the value at 0.
+func TestWienerInverse(t *testing.T) {
+	c := fseries.Coefficients(func(x float64) float64 { return 1 / (2 + math.Cos(x)) }, 256, 20)
+	q := math.Sqrt(3) - 2
+	abs, sum := 0.0, 0.0
+	for n := -20; n <= 20; n++ {
+		w := math.Pow(q, math.Abs(float64(n))) / math.Sqrt(3)
+		if cmplx.Abs(c[n+20]-complex(w, 0)) > 1e-12 {
+			t.Errorf("c_%d = %v, want %.12f", n, c[n+20], w)
+		}
+		abs += math.Abs(w)
+		sum += w
+	}
+	if math.Abs(abs-1) > 1e-10 || math.Abs(sum-1.0/3) > 1e-10 {
+		t.Errorf("sums %.12f %.12f", abs, sum)
+	}
+}
+
+// exr:ltwo-bernoulli-parseval: the integrals of B_1^2 and B_2^2 over [0, 1]
+// are 1/12 and 1/180, which are 2 zeta(2)/(2 pi)^2 and 8 zeta(4)/(2 pi)^4.
+func TestBernoulliParseval(t *testing.T) {
+	M := 200000
+	i1, i2 := 0.0, 0.0
+	for j := 0; j < M; j++ {
+		x := (float64(j) + 0.5) / float64(M)
+		b1 := x - 0.5
+		b2 := x*x - x + 1.0/6
+		i1 += b1 * b1 / float64(M)
+		i2 += b2 * b2 / float64(M)
+	}
+	p := 2 * math.Pi
+	if math.Abs(i1-1.0/12) > 1e-9 || math.Abs(i2-1.0/180) > 1e-9 {
+		t.Errorf("integrals %.12f %.12f", i1, i2)
+	}
+	if math.Abs(2*ZetaEven(1)/(p*p)-1.0/12) > 1e-15 || math.Abs(8*ZetaEven(2)/(p*p*p*p)-1.0/180) > 1e-15 {
+		t.Error("Parseval for the Bernoulli polynomials")
+	}
+}
