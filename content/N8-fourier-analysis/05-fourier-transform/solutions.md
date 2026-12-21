@@ -101,18 +101,24 @@ The left side of @eq:ftr-multiplication is $\int_{-1/2}^{1/2} \frac{2}{1 + 4\pi^
 :::
 
 ::: solution exr:ftr-lean
-The integral in Mathlib is the Bochner integral, which is $0$ for a function that is not integrable. If $f$ is not integrable, then neither is $x \mapsto e^{-2\pi i x \xi} f(x)$, for any $\xi$, since the two have the same modulus. So $𝓕 f = 0$, and the limit holds at once. The third example proves this, by writing $f$ as a bounded continuous factor times the integrand.
+The integral in Mathlib is the Bochner integral, which is $0$ for a function that is not integrable. If $f$ is not integrable, then neither is $x \mapsto e^{-2\pi i x \xi} f(x)$, for any $\xi$, since the two have the same modulus. So `𝓕 f = 0`, and the limit holds at once. The third example proves this with `Real.fourierIntegral_convergent_iff`, which says that the integrand is integrable exactly when `f` is. The second example is the bound $|\hat f(\xi)| \le \lVert f \rVert_1$.
 
 ```lean
 import Mathlib
 
-open Filter Topology MeasureTheory Real
+open Filter MeasureTheory
+open scoped Topology FourierTransform RealInnerProductSpace
 
 example (f : ℝ → ℂ) : Tendsto (𝓕 f) (cocompact ℝ) (𝓝 0) :=
   Real.zero_at_infty_fourier f
 
 example (f : ℝ → ℂ) (ξ : ℝ) : ‖𝓕 f ξ‖ ≤ ∫ x, ‖f x‖ :=
   Real.norm_fourier_le_integral_norm f ξ
+
+example (f : ℝ → ℂ) (hf : ¬ Integrable f) : 𝓕 f = 0 := by
+  ext ξ
+  rw [Real.fourier_eq, Pi.zero_apply]
+  exact integral_undef fun h => hf ((Real.fourierIntegral_convergent_iff ξ).1 h)
 ```
 
 The code was checked with Lean 4.36.0 and Mathlib.
