@@ -1,0 +1,12 @@
+key: bender1972
+type: article
+authors: [Helmut Bender]
+title: "A group theoretic proof of Burnside's p^a q^b-theorem"
+journal: Mathematische Zeitschrift
+volume: 126
+number: 4
+year: 1972
+pages: 327-338
+doi: 10.1007/bf01110337
+open: false
+note: The first proof of Burnside's theorem without characters for all pairs of primes.
