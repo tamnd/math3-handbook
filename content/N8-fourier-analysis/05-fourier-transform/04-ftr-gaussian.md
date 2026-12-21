@@ -37,7 +37,7 @@ At $\xi = 0$ this is @prop:gaussian-integral-rn after the substitution $x \mapst
 A computer has no limits at infinity. It cuts the line to an interval $[-A, A]$ and replaces the integral by a sum.
 
 ::: algorithm alg:ftr-quadrature (Transform by the trapezoid rule)
-1. input: $f$, a frequency $\xi$, a half-width $A$ and a number of steps $M$
+1. input: $f$, a frequency $\xi$, a half-width $A$ and a step count $M$
 2. set $h = 2A / M$ and $x_j = -A + jh$ for $j = 0, \dots, M$
 3. return $h \sum_{j=0}^{M} w_j f(x_j) e^{-2\pi i x_j \xi}$, with $w_0 = w_M = \frac12$ and the other $w_j = 1$
 :::

@@ -65,7 +65,7 @@ The transform of $f - g$ is $0$, which is integrable. By part 2 of @thm:ftr-inve
 The inversion integral can be computed over $[-R, R]$ in place of the line.
 
 ::: algorithm alg:ftr-inverse (Inverse transform by the trapezoid rule)
-1. input: $g$, a point $x$, a half-width $R$ and a number of steps $M$
+1. input: $g$, a point $x$, a half-width $R$ and a step count $M$
 2. set $h = 2R / M$ and $\xi_j = -R + jh$ for $j = 0, \dots, M$
 3. return $h \sum_{j=0}^{M} w_j g(\xi_j) e^{2\pi i x \xi_j}$, with $w_0 = w_M = \frac12$ and the other $w_j = 1$
 :::

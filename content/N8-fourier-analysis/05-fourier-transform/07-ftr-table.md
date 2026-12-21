@@ -38,7 +38,7 @@ $$ \int_{-\infty}^{\infty} \Big( \frac{\sin \pi \xi}{\pi \xi} \Big)^2 d\xi = \La
 The algorithm below runs the quadrature of @alg:ftr-quadrature on each pair and records the largest error.
 
 ::: algorithm alg:ftr-table (Checking a table of transforms)
-1. input: pairs $(f, \hat f)$, each with a half-width $A$ and a number of steps $M$
+1. input: pairs $(f, \hat f)$, each with a half-width $A$ and a step count $M$
 2. for each pair and each $\xi = 0, 0.25, \dots, 2.25$, compute $T(\xi)$ by @alg:ftr-quadrature
 3. return, for each pair, the largest value of $|T(\xi) - \hat f(\xi)|$
 :::

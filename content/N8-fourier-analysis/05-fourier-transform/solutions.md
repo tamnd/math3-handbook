@@ -101,7 +101,7 @@ The left side of @eq:ftr-multiplication is $\int_{-1/2}^{1/2} \frac{2}{1 + 4\pi^
 :::
 
 ::: solution exr:ftr-lean
-The integral in Mathlib is the Bochner integral, which is $0$ for a function that is not integrable. If $f$ is not integrable, then neither is $x \mapsto e^{-2\pi i x \xi} f(x)$, for any $\xi$, since the two have the same modulus. So $𝓕 f = 0$, and the limit holds trivially. The third example proves this, by writing $f$ as a bounded continuous factor times the integrand.
+The integral in Mathlib is the Bochner integral, which is $0$ for a function that is not integrable. If $f$ is not integrable, then neither is $x \mapsto e^{-2\pi i x \xi} f(x)$, for any $\xi$, since the two have the same modulus. So $𝓕 f = 0$, and the limit holds at once. The third example proves this, by writing $f$ as a bounded continuous factor times the integrand.
 
 ```lean
 import Mathlib

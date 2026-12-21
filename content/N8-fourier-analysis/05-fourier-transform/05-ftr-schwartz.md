@@ -22,7 +22,7 @@ With $N = n$ this shows $|\partial^\beta f(x)| \le C (1 + |x|^2)^{-n}$, which is
 3. The function $\frac{1}{1 + x^2}$ is smooth, but $\frac{x^3}{1 + x^2}$ is not bounded, so it is not rapidly decreasing. The function $e^{-|x|}$ decays fast but has a corner.
 :::
 
-The space is a vector space. It is kept by the derivatives $\partial^\beta$, by multiplication by polynomials, by translations and modulations, and by products: by the Leibniz rule each seminorm of $fg$ is at most a finite sum of products of seminorms of $f$ and $g$. These operations are continuous.
+The space is a vector space. It is kept by the derivatives $\partial^\beta$, by multiplication by polynomials, by translations and modulations, and by products. By the Leibniz rule each seminorm of $fg$ is at most a finite sum of products of seminorms of $f$ and $g$. These operations are continuous.
 
 ::: theorem thm:ftr-schwartz-invariant (The transform keeps the Schwartz space)
 Let $f \in \mathcal{S}(\mathbb{R}^n)$. Then $\hat f \in \mathcal{S}(\mathbb{R}^n)$, and for all multi-indices $\alpha$ and $\beta$
