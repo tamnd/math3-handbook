@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/D4-probabilistic-method/03-second-moment/solutions.md
-source_hash: "badda6cc"
+source_hash: "16d9d8ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:smm-subset-sums
 1. Các tổng của $\{2, 3, 4\}$ là 0, 2, 3, 4, 5, 6, 7 và 9, đều khác nhau, nên có. Với $\{2, 3, 5\}$ ta có $2 + 3 = 5$, nên không.
 2. Mỗi tập con có xác suất $2^{-k}$. Vì các tổng khác nhau nên mỗi giá trị là tổng của nhiều nhất một tập con.
-3. Với $k = 10$ cận là $2045 / (3 \sqrt{30}) \approx 124.5$, trong khi cận từ phép đếm là $1023/10 = 102.3$. Giá trị thật là 309 với các tập của Conway và Guy, và chưa ai biết tập nào tốt hơn.
+3. Với $k = 10$ cận là $2045 / (3 \sqrt{30}) \approx 124.5$, trong khi cận từ phép đếm là $1023/10 = 102.3$. Các tập của Conway và Guy cho 309, và chưa ai biết tập nào tốt hơn.
 :::
 
 ::: answer chk:smm-k4
