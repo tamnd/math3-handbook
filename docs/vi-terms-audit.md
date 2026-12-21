@@ -1933,3 +1933,20 @@ F7 Chapter 12 (the Lean kernel) chose these words. The front and back matter now
 | toolchain; header; replay; spine; fragment | bộ công cụ; phần đầu tệp; chạy lại; xương sống; mảnh |
 | compiler; cache; metadata; ill-typed | trình biên dịch; bộ nhớ đệm; siêu dữ liệu; định kiểu sai |
 | verified kernel; reference manual | nhân kiểm tra đã được kiểm chứng; tài liệu tham khảo |
+
+F7 Chapter 13 (consistency and strength) chose these words. The registry gives phi mâu thuẫn tương đối, độ mạnh phi mâu thuẫn, tính chính tắc and mô hình tập hợp. The ZF axioms keep their F3 names (tiên đề mở rộng, tiên đề cặp, tiên đề tách, tiên đề tập lũy thừa), and well-founded trees stay cây bị chặn dưới tốt as in Chapter 8.
+
+| English | Vietnamese |
+|---|---|
+| equiconsistent; consistent relative to S | phi mâu thuẫn ngang nhau; phi mâu thuẫn so với S |
+| falsity; closed proof; sentence (of arithmetic) | mệnh đề sai; chứng minh đóng; câu |
+| shape lemma; existence property; disjunction property | bổ đề hình dạng; tính chất tồn tại; tính chất tuyển |
+| witness; major premise; reduct; common reduct | nhân chứng; tiền đề chính; kết quả rút gọn; hạng thức rút gọn chung |
+| subject reduction; provably total | tính bảo toàn kiểu qua rút gọn; chứng minh được là toàn phần |
+| decidable set of axioms; derivability conditions | tập tiên đề quyết định được; các điều kiện suy dẫn được |
+| ladder; rung; interleave | chiếc thang; bậc; đan xen |
+| Grothendieck universe; strong limit cardinal | vũ trụ Grothendieck; bản số giới hạn mạnh |
+| constructive set theory; bar induction; Δ^1_2 comprehension | lý thuyết tập hợp kiến thiết; quy nạp thanh; tiên đề hiểu Δ^1_2 |
+| forcing; independence results; foundations | phương pháp cưỡng bức; các kết quả độc lập; nền tảng |
+| type-theoretic description / choice (TTDA, TTCA) | tiên đề mô tả; tiên đề chọn |
+| membership; bounded quantifier; successor of a set | quan hệ thuộc; lượng từ bị chặn; tập kế tiếp |
