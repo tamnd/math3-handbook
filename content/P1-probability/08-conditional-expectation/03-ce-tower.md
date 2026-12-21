@@ -2,9 +2,9 @@
 title: The conditional expectation as a random variable
 ---
 
-Go back to the die and the coins of the opening. Given $N = n$, the mean number of heads is $g(n) = \frac{n}{2}$. Before the die is rolled, we do not know $n$, so we do not know which group mean applies. But we know the rule: whatever the die shows, the group mean is half of it. The random variable $g(N) = \frac{N}{2}$ takes the value $\frac{n}{2}$ on the event $\{N = n\}$.
+Go back to the die and the coins of the opening. Given $N = n$, the mean number of heads is $g(n) = \frac{n}{2}$, and the random variable $g(N) = \frac{N}{2}$ takes the value $\frac{n}{2}$ on the event $\{N = n\}$.
 
-The computation of the opening was $\mathbb{E}[H] = \sum_n \frac{n}{2} \cdot \frac16 = \mathbb{E}\big[\frac{N}{2}\big]$. So the mean of $H$ equals the mean of the random variable $g(N)$. This section names $g(N)$ and proves that this equality always holds.
+The computation of the opening was $\mathbb{E}[H] = \sum_n \frac{n}{2} \cdot \frac16 = \mathbb{E}\big[\frac{N}{2}\big]$. This section names $g(N)$ and proves that this equality always holds.
 
 ## The definition
 
@@ -13,7 +13,7 @@ Let $Y$ have an expectation, and let $X$ be discrete, or let $(X, Y)$ have a joi
 $$ \mathbb{E}[Y \mid X] = g(X) . $$
 :::
 
-So $\mathbb{E}[Y \mid X]$ is a function of $X$: once you know the value of $X$, you know the value of $\mathbb{E}[Y \mid X]$. The points where we set $g(x) = 0$ do not matter. For a discrete $X$, they are the values with $p_X(x) = 0$, which $X$ never takes. With a density, they form a set that $X$ hits with the probability 0; we show this in the proof of @thm:tower-rule. In both cases the function $g$ is a Borel function in all our examples, so $g(X)$ is a random variable by @prop:rv-function-of-rv.
+The points where we set $g(x) = 0$ do not matter. For a discrete $X$, they are the values with $p_X(x) = 0$, which $X$ never takes. With a density, they form a set that $X$ hits with the probability 0; we show this in the proof of @thm:tower-rule. In both cases the function $g$ is a Borel function in all our examples, so $g(X)$ is a random variable by @prop:rv-function-of-rv.
 
 ::: example ex:ce-rv-examples (Conditional expectations as random variables)
 1. Die and coins: $\mathbb{E}[H \mid N] = \frac{N}{2}$. It takes the values $\frac12, 1, \dots, 3$, each with the probability $\frac16$.
@@ -51,7 +51,7 @@ $$ \mathbb{E}[h(X) g(X)] = \int h(x) \, f_X(x) \int y \, \frac{f_{X,Y}(x, y)}{f_
 
 Written out for a discrete $X$, the tower rule is the law of total expectation,
 $$ \mathbb{E}[Y] = \sum_x \mathbb{E}[Y \mid X = x] \, \mathbb{P}(X = x) , $$
-and for a density it is $\mathbb{E}[Y] = \int \mathbb{E}[Y \mid X = x] \, f_X(x) \, dx$. It is the law of total probability of Chapter 2 for means: for $Y = \mathbf{1}_A$ it says $\mathbb{P}(A) = \sum_x \mathbb{P}(A \mid X = x) \, \mathbb{P}(X = x)$. @fig:ce-tower shows it for the die and the coins. The name comes from a stack of two expectations: the inner one averages over $Y$ inside each group, and the outer one averages the results over the groups.
+and for a density it is $\mathbb{E}[Y] = \int \mathbb{E}[Y \mid X = x] \, f_X(x) \, dx$. It is the law of total probability of Chapter 2 for means: for $Y = \mathbf{1}_A$ it says $\mathbb{P}(A) = \sum_x \mathbb{P}(A \mid X = x) \, \mathbb{P}(X = x)$. @fig:ce-tower shows it for the die and the coins.
 
 ## Two more rules
 
@@ -62,8 +62,6 @@ Let $X$ and $Y$ be as in @thm:tower-rule, and let $h$ be a bounded function such
 ::: proof
 Given $X = x$, the factor $h(X)$ is the constant $h(x)$. In the discrete case, $\mathbb{E}[h(X) Y \mid X = x] = \sum_y h(x) \, y \, p_{Y \mid X}(y \mid x) = h(x) \, g(x)$. The case with a density is the same with an integral; for $\mathbb{E}[h(X) \mid X]$, use the variable $Y = 1$. Now put $X$ in place of $x$.
 :::
-
-The rule says that a function of $X$ acts like a constant inside $\mathbb{E}[\,\cdot \mid X]$.
 
 ::: proposition prop:independent-conditioning (Conditioning on an independent variable)
 Let $X$ and $Y$ be independent, with $X$ discrete or with $(X, Y)$ having a joint density, and let $Y$ have an expectation. Then $\mathbb{E}[Y \mid X] = \mathbb{E}[Y]$, a constant.

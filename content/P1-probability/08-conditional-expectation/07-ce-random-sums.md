@@ -10,7 +10,7 @@ a sum with a random number of random terms, and $S = 0$ when $N = 0$. The die an
 A sum with a random number of terms. (a) Six games of the die and the coins: each row has $N$ tosses, a filled square for a head, and the total $H$ at the right. (b) The law of $H$, $\mathbb{P}(H = h) = \frac16 \sum_{n=1}^{6} \binom{n}{h} 2^{-n}$, with its mean $\frac74$ marked by a triangle.
 :::
 
-If $N$ were a fixed number $n$, the mean would be $n\mu$, where $\mu$ is the mean of one term. When $N$ is random but independent of the terms, condition on it. Given $N = n$, the sum is $X_1 + \cdots + X_n$, so its conditional mean is $n\mu$. The tower rule then gives $\mathbb{E}[S] = \mathbb{E}[N\mu] = \mathbb{E}[N] \, \mu$: the mean number of terms times the mean of one term. Abraham Wald proved this rule in 1944, in a stronger form that we discuss below [@wald1944].
+If $N$ were a fixed number $n$, the mean would be $n\mu$, where $\mu$ is the mean of one term. When $N$ is random but independent of the terms, the conditional mean given $N = n$ is $n\mu$, and the tower rule gives $\mathbb{E}[S] = \mathbb{E}[N\mu] = \mathbb{E}[N] \, \mu$: the mean number of terms times the mean of one term.
 
 ## Wald's identity
 
@@ -37,7 +37,7 @@ $$ \operatorname{Var}(S) = \mathbb{E}[N\sigma^2] + \operatorname{Var}(N\mu) = \m
 ::: lean thm:wald-identity
 :::
 
-The variance has two parts again. The first, $\mathbb{E}[N] \sigma^2$, is the noise of the terms. The second, $\mu^2 \operatorname{Var}(N)$, comes from the uncertain number of terms. For the die and the coins, $\mu = \frac12$, $\sigma^2 = \frac14$, $\mathbb{E}[N] = \frac72$ and $\operatorname{Var}(N) = \frac{35}{12}$, so $\operatorname{Var}(H) = \frac78 + \frac{35}{48} = \frac{77}{48}$, as in Section 4.
+For the die and the coins, $\mu = \frac12$, $\sigma^2 = \frac14$, $\mathbb{E}[N] = \frac72$ and $\operatorname{Var}(N) = \frac{35}{12}$, so $\operatorname{Var}(H) = \frac78 + \frac{35}{48} = \frac{77}{48}$, as in Section 4.
 
 ::: example ex:ce-wald-examples (Random sums)
 1. An insurer expects $\mathbb{E}[N] = 200$ claims with the variance $\operatorname{Var}(N) = 200$, as for a Poisson count (@def:poisson). The claims have the mean 1000 euros and the standard deviation 1500 euros. Then $\mathbb{E}[S] = 200\,000$ euros and $\operatorname{Var}(S) = 200 \cdot 1500^2 + 1000^2 \cdot 200 = 6.5 \cdot 10^8$, a standard deviation of about $25\,500$ euros.
@@ -51,8 +51,6 @@ In many uses, $N$ is not independent of the terms. A gambler plays until a rule 
 ::: example ex:ce-wald-stopping (Rolls until the first six)
 Roll a fair die until the first 6, and let $S$ be the sum of all the rolls, the 6 included. The number of rolls $N$ is a stopping time with $\mathbb{E}[N] = 6$, so $\mathbb{E}[S] = 6 \cdot 3.5 = 21$. A check: the $N - 1$ rolls before the 6 are uniform on $\{1, \dots, 5\}$ with the mean 3, so $\mathbb{E}[S] = 3 \cdot 5 + 6 = 21$.
 :::
-
-A consequence concerns fair games. If each round of a game has the mean gain $\mu = 0$, then no stopping rule with $\mathbb{E}[N] < \infty$ gives a positive mean gain: $\mathbb{E}[S] = \mathbb{E}[N] \cdot 0 = 0$. The rule "stop when you are ahead" fails because the time until you are ahead has an infinite mean.
 
 Here is a non-example. Let $X_1, X_2, \dots$ be independent fair bits with $\mathbb{P}(X_i = 1) = \mathbb{P}(X_i = 0) = \frac12$, and let $N = 2$ if $X_2 = 1$ and $N = 1$ otherwise. This $N$ looks ahead: to decide whether to stop after the first bit, it reads the second. Then $S = X_1 + X_2$ in both cases, so $\mathbb{E}[S] = 1$. But $\mathbb{E}[N] \, \mu = \frac32 \cdot \frac12 = \frac34$. The identity fails.
 

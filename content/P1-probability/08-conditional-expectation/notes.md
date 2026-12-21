@@ -4,15 +4,15 @@ title: Notes
 
 ## History
 
-The mean of one quantity for each value of another came from data. In 1886 Francis Galton compared the heights of 928 adult children with the heights of their parents [@galton1886]. He called the effect he found regression towards mediocrity. The word regression for the function $x \mapsto \mathbb{E}[Y \mid X = x]$ comes from his paper.
+The mean of one quantity for each value of another came from data. In 1886 Francis Galton compared the heights of 928 adult children with the heights of their parents [@galton1886]. He called the effect he found regression towards mediocrity.
 
-Conditioning on an event of probability 0 caused trouble for a long time. Émile Borel discussed the point on a sphere in his textbook of 1909 [@borel1909elements]. Andrey Kolmogorov gave the general definition of @sec:ce-general in 1933, with the theorem of Radon and Nikodym [@kolmogorov1933]. He used the sphere to show that a conditional law needs the variable that we observe, not only the event. Joseph Doob made the conditional expectation given a σ-algebra the main tool of his book of 1953 on stochastic processes, and with it the theory of martingales [@doob1953].
+Conditioning on an event of probability 0 caused trouble for a long time. Émile Borel discussed the point on a sphere in his textbook of 1909 [@borel1909elements]. Andrey Kolmogorov gave the general definition of @sec:ce-general in 1933, with the theorem of Radon and Nikodym [@kolmogorov1933]. Joseph Doob made the conditional expectation given a σ-algebra the main tool of his book of 1953 on stochastic processes, and with it the theory of martingales [@doob1953].
 
 Abraham Wald proved in 1944 the identity of @thm:wald-identity for a sum that stops at a random time [@wald1944]. He needed it for sequential analysis, where a test takes observations one at a time and stops when the evidence is strong enough.
 
 ## Where it goes
 
-Chapter 9 finds the generating function of a random sum by conditioning on the number of terms. Chapter 12 builds Markov chains, and first-step analysis, as in the robot example, gives their hitting probabilities and mean hitting times. In statistics, the best predictor gives least squares regression, and the posterior mean of the coin example is a Bayes estimate. The analysis course N6 proves @thm:conditional-expectation-exists with the theorem of Radon and Nikodym. P3 studies the conditional expectation given a σ-algebra, martingales and the optional stopping theorem, which contains @exr:ce-wald-proof.
+Chapter 9 finds the generating function of a random sum by conditioning on the number of terms. Chapter 12 builds Markov chains, and first-step analysis, as in the robot example, gives their hitting probabilities and mean hitting times. In statistics, the best predictor gives least squares regression, and the posterior mean of the coin example is a Bayes estimate. P3 studies the conditional expectation given a σ-algebra, martingales and the optional stopping theorem, which contains @exr:ce-wald-proof.
 
 ## Further reading
 
