@@ -35,10 +35,10 @@ Part 1 is by induction on the derivation. A variable has the value $\rho(x) \in 
 
 For part 2, we first prove the substitution lemma $[\![M[x := N]]\!]\rho = [\![M]\!]\rho[x \mapsto [\![N]\!]\rho]$, by induction on $M$. For the variable $x$, both sides are $[\![N]\!]\rho$, and for another variable both are $\rho(y)$. For an application, both sides are the application of the values of the parts, by the induction hypothesis. For $\lambda y{:}B.M_1$ with $y$ fresh, both sides are the function that sends $b$ to $[\![M_1]\!]\rho[x \mapsto [\![N]\!]\rho][y \mapsto b]$. The two functions agree at each $b$, so they are equal sets.
 
-A β-step at the root is then $[\![(\lambda x{:}A.M)\,N]\!]\rho = [\![M]\!]\rho[x \mapsto [\![N]\!]\rho] = [\![M[x := N]]\!]\rho$. An η-step at the root is $[\![\lambda x{:}A.\,M\,x]\!]\rho = (a \mapsto [\![M]\!]\rho\,(a)) = [\![M]\!]\rho$, since $x$ is not free in $M$. A step inside a term changes the value of one part. The value of the whole term is computed from the values of its parts, and a step under a λ changes the function at each argument by the same equation. So each step keeps the value, and so does $=_{\beta\eta}$, which is a chain of steps in both directions.
+A β-step at the root is then $[\![(\lambda x{:}A.M)\,N]\!]\rho = [\![M]\!]\rho[x \mapsto [\![N]\!]\rho] = [\![M[x := N]]\!]\rho$. An η-step at the root is $[\![\lambda x{:}A.\,M\,x]\!]\rho = (a \mapsto [\![M]\!]\rho\,(a)) = [\![M]\!]\rho$, since $x$ is not free in $M$. A step inside a term changes one part, and that part keeps its value by induction on the position of the step, with the root cases as the base. The value of the whole term is computed from the values of its parts, and a step under a λ changes the function at each argument by the same equation. So each step keeps the value, and so does $=_{\beta\eta}$, which is a chain of steps in both directions.
 :::
 
-So the → fragment with a base type $o$ has no closed term of type $o$, since its value would be a member of $X = \emptyset$. With a nonempty $X$, terms with different values are not βη-equal. @exr:tstr-set-model-sums adds products and sums.
+So with $X = \emptyset$, the → fragment with a base type $o$ has no closed term of type $o$, since its value would be a member of $\emptyset$. With a nonempty $X$, terms with different values are not βη-equal. @exr:tstr-set-model-sums adds products and sums.
 
 ## The axioms in the set model
 
@@ -116,7 +116,7 @@ The model is sound, but a finite model does not separate all normal forms. The n
   5  00 10 01 11
 ```
 
-The rows of $1$, $3$ and $5$ are equal, and so are the rows of $2$ and $4$. So $\overline{2}$ and $2\,2\,2$, whose normal form is $\overline{16}$, have the same value, although they are different normal forms.
+The rows of $1$, $3$ and $5$ are equal, and so are the rows of $2$ and $4$. So $\overline{2}$ and $2\,2\,2$ have the same value, although their normal forms $\overline{2}$ and $\overline{16}$ differ.
 
 ::: proposition prop:tstr-finite-model (Numerals in a finite model)
 Let $|X| = k$ and $m < n$. The numerals $\overline{m}$ and $\overline{n}$ have the same value in the model over $X$ if and only if $m \ge k - 1$ and each of $1, \ldots, k$ divides $n - m$.
