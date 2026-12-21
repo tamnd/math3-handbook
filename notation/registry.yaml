@@ -803,6 +803,8 @@ symbols:
         scope: P3/12-markov-processes
       - scope: D4/03-second-moment
         meaning: the sum of the probabilities of the events A_i, the mean of their count
+      - scope: D4/09-janson
+        meaning: the sum of the probabilities P(A_i) of the events B_i \subseteq R of Janson's setting, the mean of their count
 
   # S22 Chapter 5
   - latex: 'z'
@@ -1349,6 +1351,8 @@ symbols:
         scope: D2/11-coefficient-asymptotics
       - scope: D4/03-second-moment
         meaning: the indices i and j may give dependent events A_i and A_j, as i \sim j
+      - scope: D4/09-janson
+        meaning: the sets B_i and B_j of Janson's setting meet and i \ne j, as i \sim j
   - latex: 'a \equiv b \pmod{n}'
     meaning: a is congruent to b modulo n, that is, n divides a - b
     concept: equivalence-relation
@@ -2580,6 +2584,8 @@ symbols:
         scope: P3/08-large-deviations
       - scope: D4/03-second-moment
         meaning: the sum of P(A_i and A_j) over the ordered pairs (i, j) with i \sim j
+      - scope: D4/09-janson
+        meaning: the sum of P(A_i and A_j) over the ordered pairs (i, j) of Janson's setting with i \sim j
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -3286,6 +3292,8 @@ symbols:
       - meaning: the numerical abscissa omega(A), the largest real part of a point of the field of values of A
         scope: C3/06-eigenvalue-perturbation
       - scope: D4/03-second-moment
+        meaning: the clique number of a graph G, the largest size of a clique, as omega(G)
+      - scope: D4/09-janson
         meaning: the clique number of a graph G, the largest size of a clique, as omega(G)
   - latex: '\lambda(.)'
     meaning: the Liouville function (-1)^Omega(n)
