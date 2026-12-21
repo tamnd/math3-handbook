@@ -1,12 +1,12 @@
 ---
 title: Tích phân Gauss
 source: content/N1-calculus/12-techniques/06-tech-gaussian.md
-source_hash: "5a4a44b4"
+source_hash: "e9274da9"
 translator: agent
 reviewed_by: ""
 ---
 
-Đường cong hình chuông $y = e^{-x^2}$ là hình dạng của phân phối chuẩn trong xác suất. Các nguyên hàm của nó không có công thức, như @sec:tech-table đã nói. Thế nhưng toàn bộ diện tích nằm dưới nó lại có dạng đóng: đó là $\sqrt \pi$. @fig:tech-gaussian cho thấy diện tích này. Chứng minh thông thường bình phương tích phân rồi chuyển sang tọa độ cực trong mặt phẳng, và điều đó cần tích phân hai biến. Ta đưa ra một chứng minh chỉ với một biến. Chứng minh dùng một tích phân phụ thuộc vào một tham số $t$, và lấy đạo hàm nó theo $t$.
+Đường cong hình chuông $y = e^{-x^2}$ không có nguyên hàm cho bởi một công thức, như @sec:tech-table đã nói. Thế nhưng toàn bộ diện tích nằm dưới nó lại có dạng đóng: đó là $\sqrt \pi$. @fig:tech-gaussian cho thấy diện tích này. Ta đưa ra một chứng minh chỉ với một biến, bằng cách lấy đạo hàm một tích phân theo một tham số $t$.
 
 ::: figure fig:tech-gaussian {fig=n1-gaussian width=0.9}
 Đường cong hình chuông $y = e^{-x^2}$ trên $[-3, 3]$, với miền nằm dưới nó được tô bóng. Toàn bộ diện tích là $\sqrt \pi \approx 1.77245$. Phần trên $[-3, 3]$ khoảng $1.77241$, nên hai đuôi bên ngoài $\pm 3$ thêm vào ít hơn $10^{-4}$. Đường cong nét đứt $e^{-x}$ nằm trên đường cong hình chuông khi $x \ge 1$ và chặn đuôi bên phải.
@@ -16,7 +16,7 @@ Tích phân này hội tụ. Trên $[0, 1]$ hàm số liên tục, và trên $[1
 
 ## Lấy đạo hàm dưới dấu tích phân
 
-Cho $h(t, x)$ là một hàm của hai biến thực. Với $x$ cố định, viết $\dot h(t, x)$ và $\ddot h(t, x)$ cho đạo hàm cấp một và cấp hai của hàm $t \mapsto h(t, x)$. Bổ đề sau cho phép ta lấy đạo hàm $\int_a^b h(t, x) \, dx$ theo $t$ bên trong tích phân. Giả thiết của nó về $\ddot h$ là mạnh, nhưng dễ kiểm tra trong ứng dụng của ta.
+Cho $h(t, x)$ là một hàm của hai biến thực. Với $x$ cố định, viết $\dot h(t, x)$ và $\ddot h(t, x)$ cho đạo hàm cấp một và cấp hai của hàm $t \mapsto h(t, x)$.
 
 ::: lemma lem:tech-differentiate-under (Lấy đạo hàm dưới dấu tích phân)
 Cho $J$ là một khoảng mở, và cho $h : J \times [a, b] \to \mathbb{R}$. Giả sử rằng
@@ -63,7 +63,7 @@ với $\arctan 1 = \pi/4$ theo Chương 16.
 Bây giờ cho $t \to \infty$. Vì $e^{-t^2 (1 + x^2)} \le e^{-t^2}$, ta có $0 \le H(t) \le e^{-t^2} \cdot \frac\pi4$, dần tới 0. Vậy $G(t) \to \frac\pi4$. Tích phân $\int_0^t e^{-x^2} \, dx$ dương khi $t > 0$, và nó bằng $\sqrt{G(t)}$, dần tới $\frac{\sqrt \pi}{2}$ theo tính liên tục của căn bậc hai. Do đó $\int_0^\infty e^{-x^2} \, dx = \frac{\sqrt \pi}{2}$. Theo tính đối xứng, tích phân trên $(-\infty, 0]$ có cùng giá trị, và tổng là $\sqrt \pi$.
 :::
 
-Hàm $H$ là mẹo của chứng minh. Tại $t = 0$ nó là một tích phân đã biết, và khi $t \to \infty$ nó triệt tiêu. Ở giữa, tổng $G + H$ không đổi. Tập sách về giải tích nhiều biến đưa ra chứng minh bằng tọa độ cực, trong đó $\big( \int e^{-x^2} \, dx \big)^2$ trở thành tích phân của $e^{-(x^2 + y^2)}$ trên mặt phẳng.
+Tập sách về giải tích nhiều biến đưa ra chứng minh bằng tọa độ cực, trong đó $\big( \int e^{-x^2} \, dx \big)^2$ trở thành tích phân của $e^{-(x^2 + y^2)}$ trên mặt phẳng.
 
 ::: example ex:tech-normal-density (Mật độ chuẩn)
 Mật độ của phân phối chuẩn tắc là $\varphi(x) = \frac{1}{\sqrt{2\pi}} e^{-x^2/2}$. Với $b > 0$, phép đổi biến $x = \sqrt 2 \, u$ (@cor:ftc-linear-substitution) cho $\int_0^b e^{-x^2/2} \, dx = \sqrt 2 \int_0^{b/\sqrt 2} e^{-u^2} \, du$. Khi $b \to \infty$, lượng này dần tới $\sqrt 2 \cdot \frac{\sqrt \pi}{2}$. Vậy $\int_{-\infty}^{\infty} e^{-x^2/2} \, dx = \sqrt{2\pi}$, và $\int_{-\infty}^{\infty} \varphi = 1$. Tổng xác suất bằng 1, đúng như phải thế. Tập sách về xác suất được xây dựng trên điều này.

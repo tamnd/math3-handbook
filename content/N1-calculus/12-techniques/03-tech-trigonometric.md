@@ -2,7 +2,7 @@
 title: Trigonometric integrals and substitutions
 ---
 
-This section uses the sine, the cosine and the number $\pi$ of Chapter 16 throughout. We need four facts from there: $\sin' = \cos$ and $\cos' = -\sin$ (@thm:sin-cos-derivatives), $\sin^2 x + \cos^2 x = 1$ (@prop:sin-sq-add-cos-sq), the addition formulas @eq:elem-addition, and the values $\sin 0 = 0$, $\sin(\pi/2) = 1$, $\cos(\pi/2) = 0$, $\sin \pi = 0$ and $\cos \pi = -1$ (@prop:elem-periodic).
+We need four facts about the sine, the cosine and $\pi$ from Chapter 16: $\sin' = \cos$ and $\cos' = -\sin$ (@thm:sin-cos-derivatives), $\sin^2 x + \cos^2 x = 1$ (@prop:sin-sq-add-cos-sq), the addition formulas @eq:elem-addition, and the values $\sin 0 = 0$, $\sin(\pi/2) = 1$, $\cos(\pi/2) = 0$, $\sin \pi = 0$ and $\cos \pi = -1$ (@prop:elem-periodic).
 
 ## Powers of the sine and the cosine
 
@@ -18,11 +18,11 @@ These formulas lower an even power. An odd power has a factor left over for a su
 
 The products $\sin(mx) \cos(nx)$, $\sin(mx) \sin(nx)$ and $\cos(mx) \cos(nx)$ turn into sums by the addition formulas. For example $2 \sin(mx) \sin(nx) = \cos((m - n)x) - \cos((m + n)x)$. For integers $m, n \ge 1$ this gives
 $$ \int_0^{2\pi} \sin(mx) \sin(nx) \, dx = \begin{cases} 0 & m \ne n , \\ \pi & m = n , \end{cases} $$ {#eq:tech-orthogonality}
-because $\int_0^{2\pi} \cos(kx) \, dx = \big[ \sin(kx)/k \big]_0^{2\pi} = 0$ for each integer $k \ne 0$. This fact is the start of Fourier series, which a later volume studies.
+because $\int_0^{2\pi} \cos(kx) \, dx = \big[ \sin(kx)/k \big]_0^{2\pi} = 0$ for each integer $k \ne 0$.
 
 ## Integration by parts twice
 
-Chapter 11 promised the integral of $e^x \sin x$. Integration by parts with $f = \sin$ and $g' = \exp$ gives an integral with the cosine. A second integration by parts brings back the integral we started with, and we solve for it.
+Chapter 11 promised the integral of $e^x \sin x$. Two integrations by parts bring back the integral we started with, and we solve for it.
 
 ::: example ex:tech-exp-sine (The integral of exp times sine)
 Let $I = \int_0^\pi e^x \sin x \, dx$ and $J = \int_0^\pi e^x \cos x \, dx$. By @thm:integration-by-parts with $g = \exp$ (@thm:exp-derivative),
@@ -34,7 +34,7 @@ The same steps on $[0, x]$ give the antiderivative $\frac12 e^x (\sin x - \cos x
 
 ## The substitution x = sin θ
 
-The area of a disk of radius 1 is $\pi$. In the language of integrals, the area of a quarter of it is $\int_0^1 \sqrt{1 - x^2} \, dx$, and this should be $\pi/4$. The integrand has no antiderivative in the table. The substitution $x = \sin \theta$ removes the square root, since $1 - \sin^2 \theta = \cos^2 \theta$. @fig:tech-trig-substitution shows the triangle behind it.
+The area of a quarter of the disk of radius 1 is $\int_0^1 \sqrt{1 - x^2} \, dx$, and this should be $\pi/4$. The integrand has no antiderivative in the table. The substitution $x = \sin \theta$ removes the square root, since $1 - \sin^2 \theta = \cos^2 \theta$. @fig:tech-trig-substitution shows the triangle behind it.
 
 ::: figure fig:tech-trig-substitution {fig=n1-trig-substitution width=1}
 (a) The point $(\cos \theta, \sin \theta)$ on the unit circle, with $\theta = 0.7$. In the right triangle with the hypotenuse 1, the side opposite to $\theta$ is $x = \sin \theta \approx 0.644$, and the other side is $\sqrt{1 - x^2} = \cos \theta \approx 0.765$. (b) The quarter disk as the region under $\sqrt{1 - x^2}$ on $[0, 1]$. Its area is $\int_0^1 \sqrt{1 - x^2} \, dx = \pi/4 \approx 0.785$.
