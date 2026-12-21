@@ -2,7 +2,7 @@
 title: Cohen's theorem
 ---
 
-To show that a ring is Noetherian we must show that every ideal is finitely generated. Cohen proved that the primes are enough [@cohen1950]. The idea is to look at an ideal that is as large as possible among the bad ones, and to show that it must be prime.
+To show that a ring is Noetherian we must find finitely many generators for every ideal. Cohen proved that the primes are enough [@cohen1950]. The idea is to look at an ideal that is as large as possible among the bad ones, and to show that it must be prime.
 
 ::: theorem thm:nart-cohen (Cohen's theorem)
 A ring $A$ is Noetherian exactly when every prime ideal of $A$ is finitely generated.
@@ -13,12 +13,12 @@ One direction holds by the definition. For the other, suppose that $A$ is not No
 
 First, $\Sigma$ has a maximal element. Let $(I_j)$ be a chain in $\Sigma$ and $I = \bigcup_j I_j$. If $I$ had generators $c_1, \dots, c_m$, all of them would lie in one $I_j$, and then $I_j = I$ would be finitely generated. So $I \in \Sigma$, and Zorn's lemma gives a maximal element $P$ of $\Sigma$.
 
-Second, $P$ is prime. It is proper, since $A = (1)$. Suppose $a, b \notin P$ and $ab \in P$. The ideal $P + (a)$ is larger than $P$, so it is finitely generated, say by $p_1, \dots, p_n \in P$ and $a$. The ideal $(P : a) = \{ x \in A : xa \in P \}$ contains $P$ and $b$, so it is finitely generated too. Then
+Second, $P$ is prime. It is proper, since $A = (1)$. Suppose $a, b \notin P$ and $ab \in P$. The ideal $P + (a)$ is larger than $P$, so it has finitely many generators, say $p_1, \dots, p_n \in P$ and $a$. The ideal $(P : a) = \{ x \in A : xa \in P \}$ contains $P$ and $b$, so it has finitely many generators too. Then
 $$ P = (p_1, \dots, p_n) + a \, (P : a) , $$ {#eq:nart-cohen}
-and the right side is finitely generated, a contradiction.
+and the right side has finitely many generators, a contradiction.
 :::
 
-@fig:nart-cohen shows the first step in $k[x_1, x_2, \dots]$. The ideal $J_1$ of the even variables is not finitely generated, and adding the odd variables one at a time gives a rising chain of such ideals. Its union is $\mathfrak{m} = (x_1, x_2, \dots)$, which is not finitely generated either. Here $\mathfrak{m}$ is maximal among all proper ideals, and it is a prime that is not finitely generated, as the theorem predicts.
+@fig:nart-cohen shows the first step in $k[x_1, x_2, \dots]$. The ideal $J_1$ of the even variables is not finitely generated, and adding the odd variables one at a time gives a rising chain of such ideals. Its union is $\mathfrak{m} = (x_1, x_2, \dots)$, which has no finite set of generators either. Here $\mathfrak{m}$ is maximal among all proper ideals, and it is a prime that is not finitely generated, as the theorem predicts.
 
 ::: figure fig:nart-cohen {fig=a7-nart-cohen width=0.95}
 A rising chain of ideals of $k[x_1, x_2, \dots]$ that are not finitely generated. A filled dot means that the variable lies in the ideal of its row. Row $J_1$ holds the even variables, and each row adds one odd variable. The union $\mathfrak{m}$ of the chain holds every variable.
