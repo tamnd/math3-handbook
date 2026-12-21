@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="158.81pt" height="164.6pt" viewBox="0 0 158.81 164.6">
-<!-- figure c5-krn-tumours from figs/C5/c5-krn-tumours.py, function grid; no label -->
-<metadata id="m3-figure">{"name": "c5-krn-tumours", "source": "figs/C5/c5-krn-tumours.py", "function": "grid", "labels": [], "sha256": "0ded31d058992ab42ad88d28547319d67e12b354186e90e33f20e3341ae8ca04", "alt": "A five by five table of shaded cells. Rows are the widths 0.5, 1, 2, 4 and 8, columns the penalties 0.1, 1, 10, 100 and 1000. The numbers are 59, 19, 19, 19, 19 in the first row; 9, 9, 11, 11, 11; 11, 5, 7, 8, 10; 11, 8, 7, 6, 7; and 13, 8, 9, 8, 6. The darkest cell is the 5 at width 2 and penalty 1."}</metadata>
+<!-- figure c5-krn-tumours from figs/C5/c5-krn-tumours.py, function grid; fig:krn-tumours -->
+<metadata id="m3-figure">{"name": "c5-krn-tumours", "source": "figs/C5/c5-krn-tumours.py", "function": "grid", "labels": ["fig:krn-tumours"], "sha256": "70ad35eea528c87db9e0c9c5d87b9aed3ea5a73e6dd7f998d5f82919d1705cf6", "alt": "A five by five table of shaded cells. Rows are the widths 0.5, 1, 2, 4 and 8, columns the penalties 0.1, 1, 10, 100 and 1000. The numbers are 59, 19, 19, 19, 19 in the first row; 9, 9, 11, 11, 11; 11, 5, 7, 8, 10; 11, 8, 7, 6, 7; and 13, 8, 9, 8, 6. The darkest cell is the 5 at width 2 and penalty 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

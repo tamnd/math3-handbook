@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.15pt" height="166.64pt" viewBox="0 0 375.15 166.64">
-<!-- figure c5-krn-features from figs/C5/c5-krn-features.py, function rff_figure; no label -->
-<metadata id="m3-figure">{"name": "c5-krn-features", "source": "figs/C5/c5-krn-features.py", "function": "rff_figure", "labels": [], "sha256": "78e4cf2dd8eb178186e7b87da56725f95db6fac5bb9023f05c136f5178e6e748", "alt": "A bell-shaped curve falling from 1 at t = 0 to nearly 0 at t = 4, and three estimates of it. The estimate with 10 features wanders far from the curve and falls to about -0.85. The one with 100 features keeps the shape but lies 0.07 to 0.13 above the curve. The one with 1000 features lies close to it. A key at the upper right names the four lines."}</metadata>
+<!-- figure c5-krn-features from figs/C5/c5-krn-features.py, function rff_figure; fig:krn-features -->
+<metadata id="m3-figure">{"name": "c5-krn-features", "source": "figs/C5/c5-krn-features.py", "function": "rff_figure", "labels": ["fig:krn-features"], "sha256": "d6229d7b251b960561aa2cfd7ceec8bc8ff9c76371ec445020abb92efee98af9", "alt": "A bell-shaped curve falling from 1 at t = 0 to nearly 0 at t = 4, and three estimates of it. The estimate with 10 features wanders far from the curve and falls to about -0.85. The one with 100 features keeps the shape but lies 0.07 to 0.13 above the curve. The one with 1000 features lies close to it. A key at the upper right names the four lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
