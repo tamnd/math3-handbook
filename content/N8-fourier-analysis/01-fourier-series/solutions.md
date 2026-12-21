@@ -75,12 +75,14 @@ Multiply by $i n$ and collect: $2\pi \hat f(n) (i n - a) = -2 (-1)^n \sinh(a\pi)
 :::
 
 ::: solution exr:fser-lean
-`fourierCoeff_fourier` states the first claim for every period $T > 0$. Lean finds the instance `Fact (0 < 2 * π)` in Mathlib. The second claim evaluates `Pi.single n 1` at $m \ne n$.
+`fourierCoeff_fourier` states the first claim for every period $T > 0$ that comes with an instance `Fact (0 < T)`. With this import Lean finds no such instance for $T = 2\pi$, so the file supplies it from `Real.two_pi_pos`. The second claim evaluates `Pi.single n 1` at $m \ne n$ by `Pi.single_eq_of_ne`.
 
 ```lean
 import Mathlib.Analysis.Fourier.AddCircle
 
 open scoped Real
+
+instance : Fact (0 < 2 * π) := ⟨Real.two_pi_pos⟩
 
 example (n : ℤ) :
     fourierCoeff (T := 2 * π) (fourier n) = Pi.single n 1 :=
@@ -88,7 +90,8 @@ example (n : ℤ) :
 
 example (n m : ℤ) (h : m ≠ n) :
     fourierCoeff (T := 2 * π) (fourier n) m = 0 := by
-  rw [fourierCoeff_fourier, Pi.single_apply, if_neg h]
+  rw [fourierCoeff_fourier]
+  exact Pi.single_eq_of_ne h 1
 ```
 
 The code was checked with Lean 4.36.0 and Mathlib.
