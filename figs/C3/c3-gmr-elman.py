@@ -57,4 +57,5 @@ def elman(a, b):
     b.polyline([(k, math.log10(KX) + k * math.log10(0.52)) for k in range(0, 41) if
                 math.log10(KX) + k * math.log10(0.52) > -16], color="muted", width=0.7)
     b.label((30, 30 * math.log10(RATE)), "Elman", pos="above", size="footnotesize", math=False)
-    b.label((14, math.log10(KX) + 14 * math.log10(0.52)), r"\kappa(X)\,0.52^k", pos="right", size="footnotesize")
+    b.label((14, math.log10(KX) + 14 * math.log10(0.52)), r"\kappa(X)\,0.52^k", pos="right", size="footnotesize",
+            gap=6)

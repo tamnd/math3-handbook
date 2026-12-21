@@ -26,8 +26,8 @@ Let $H$ be a graph with at least one edge.
 These three families are strictly balanced.
 
 1. A tree $T$ with $k \ge 2$ vertices has $d(T) = (k - 1)/k$. A proper subgraph with $j < k$ vertices has at most $j - 1$ edges, and $(j - 1)/j < (k - 1)/k$; with $j = k$ it has fewer edges.
-2. A cycle $C_k$ has $d(C_k) = 1$, and a proper subgraph is a forest, with density at most $(j - 1)/j < 1$.
-3. $K_k$ with $k \ge 2$ has $d(K_k) = (k - 1)/2$. A subgraph with $j < k$ vertices has density at most $(j - 1)/2$.
+2. A cycle $C_k$ has $d(C_k) = 1$. A proper subgraph with $j$ vertices is a forest, with density at most $(j - 1)/j < 1$.
+3. $K_k$ with $k \ge 2$ has $d(K_k) = (k - 1)/2$. A subgraph with $j < k$ vertices has density at most $(j - 1)/2 < (k - 1)/2$; with $j = k$ a proper subgraph has fewer edges.
 :::
 
 ## The threshold of a subgraph
@@ -79,7 +79,7 @@ $\mathbb{E} X \to \infty$ does not imply $\mathbb{P}(X > 0) \to 1$: a small even
 ## At the threshold
 
 ::: remark rem:gnp-poisson-copies (The Poisson limit at the threshold)
-Let $H$ be strictly balanced, with $v = v_H$ and $e = e_H$, and let $p = a \, n^{-v/e}$ with a constant $a > 0$. Then $\mathbb{E} X_H \to \lambda = a^e / a_H$, and $X_H$ tends in law to the Poisson law with mean $\lambda$. Chapter 9 proves this with @prop:gnp-factorial-moments, and @prop:gnp-cycles-poisson proves the case of cycles. If $H$ is not strictly balanced, the limit need not be Poisson.
+Let $H$ be strictly balanced, with $v = v_H$ and $e = e_H$, and let $p = c \, n^{-v/e}$ with a constant $c > 0$. Then $\mathbb{E} X_H \to \lambda = c^e / a_H$, and $X_H$ tends in law to the Poisson law with mean $\lambda$. The proof uses @prop:gnp-factorial-moments, as @prop:gnp-cycles-poisson does for cycles; we do not give it here. If $H$ is not strictly balanced, the limit need not be Poisson.
 :::
 
 For a strictly balanced $H$, overlapping copies are rare, so the copies behave like independent rare events.

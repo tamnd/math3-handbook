@@ -1,7 +1,7 @@
 ---
 title: "Ứng dụng"
 source: content/F5-computability/12-kolmogorov-complexity/06-kolm-uses.md
-source_hash: "7b036b1d"
+source_hash: "a465c1d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Bên trái: lần chạy của Pal trên $w_{011} = 011000000110$, mỗi hàng �
 
 Nếu một bộ giải nén biến các byte $z$ thành $x$ thì $C(x) \le 8 |z| + c$, trong đó $c$ phụ thuộc vào bộ giải nén và vào $U$. Với các xâu độ dài $8192$, `compress/flate` cho $14$ byte với mẫu lặp, và $1034$ byte với mỗi loại còn lại, các chữ số của $\pi$ và các lần tung đồng xu. Với hầu hết các xâu, con số này gần với $C$, theo @thm:kolm-incompressible. Với $\pi$ thì nó còn rất xa: máy $p \mapsto \mathrm{PiBits}(\mathrm{num}(p))$ cho $C \le \log_2(n + 1) + c$ với $n$ bit đầu tiên. Một bộ nén chỉ tìm được những mẫu đã được cài sẵn vào nó.
 
-Chương 13 biến bài toán dừng thành một câu hỏi về các phương trình đa thức. Chương 14 đo các phép tính bằng thời gian của chúng, và các dãy lần qua quay lại ở đó. Lý thuyết về các dãy ngẫu nhiên bắt đầu từ $K$ và $\Omega$ là chủ đề của F21.
+Chương 13 biến bài toán dừng thành một câu hỏi về các phương trình đa thức. Chương 14 đo các phép tính bằng thời gian của chúng, và chặn cho các xâu đối xứng chỉ ra ở đó rằng một băng có thể làm chi phí tăng lên bình phương. Lý thuyết về các dãy ngẫu nhiên bắt đầu từ $K$ và $\Omega$ là chủ đề của F21.
 
 ::: check chk:kolm-uses
 1. Trong chứng minh của @prop:kolm-primes, vì sao chỉ cần các số mũ $e_i$ ngắn là đủ?

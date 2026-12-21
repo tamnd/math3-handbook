@@ -37,7 +37,7 @@ ALT = ("Two panels with the same 12 points scattered along a rising line through
 
 
 def panel(c, slope, perp):
-    c.axes(-3.4, 3.4, -2.6, 2.6, xlabel="t", ylabel="y", xticks=[-2, 2], yticks=[-2, 2], over=0.2)
+    c.axes(-3.4, 3.4, -2.6, 2.6, xlabel="t", ylabel="y", xticks=[-2, 2], yticks=[-2, 2], zero="", over=0.2)
     c.polyline([(-3.2, -3.2 * slope), (3.2, 3.2 * slope)], color="accent", width=1.1)
     for t, y in zip(T, Y):
         if perp:

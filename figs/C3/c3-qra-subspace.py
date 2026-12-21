@@ -46,5 +46,5 @@ def subspace(c):
             c.segment3(p, q, color="muted", width=0.5, dash="dotted")
         c.arrow3(O, tips[-1], color=col)
         if j == 1:
-            c.label(tips[0], "k = 0", pos="above", size="scriptsize")
+            c.label(tips[0], "k = 0", pos="right", size="scriptsize")
         c.label(tips[-1], f"q_{j + 1}", pos="above right", size="footnotesize")

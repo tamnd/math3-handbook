@@ -1926,6 +1926,23 @@ D4 Chapter 3 (the second moment method) chose these words. The registry gives ph
 | run of heads; tails; toss | chuỗi mặt ngửa liên tiếp; mặt sấp; lần tung |
 | identity; transposition; cycle of length 2 | phép đồng nhất; phép chuyển vị; chu trình độ dài 2 |
 
+D4 Chapter 4 (random graphs G(n, p)) chose these words. The registry gives đồ thị ngẫu nhiên nhị thức, đồ thị ngẫu nhiên đều, tính chất đồ thị đơn điệu, hàm ngưỡng, ngưỡng sắc, đồ thị cân bằng, đồ thị cân bằng chặt, thành phần khổng lồ, đồ thị Rado, quá trình phân nhánh, xác suất tuyệt chủng and ghép cặp (phép ghép cặp in prose).
+
+| English | Vietnamese |
+|---|---|
+| coarse threshold; critical window; hitting time | ngưỡng thô; cửa sổ tới hạn; thời điểm chạm |
+| random graph process; expectation threshold; double jump | quá trình đồ thị ngẫu nhiên; ngưỡng kỳ vọng; bước nhảy kép |
+| factorial moments; tends in law to; limit law | mômen giai thừa; hội tụ theo phân phối tới; phân phối giới hạn |
+| isolated vertex; isolated edge; proper subgraph | đỉnh cô lập; cạnh cô lập; đồ thị con thực sự |
+| maximum density; pendant path; overlapping copies | mật độ cực đại; đường đi treo; các bản sao chồng lên nhau |
+| exploration process; active / neutral vertices; reveal (a pair) | quá trình khám phá; đỉnh hoạt động / trung tính; làm lộ |
+| random walk; drift; excursion | bước ngẫu nhiên; độ trôi; chuyến đi |
+| subcritical phase; sprinkling; fixed point iteration | pha dưới tới hạn; kỹ thuật rắc cạnh; phép lặp điểm bất động |
+| theta graph; figure eight; dumbbell | đồ thị theta; hình số tám; quả tạ |
+| geometric skips; non-edges; closed under isomorphism | các bước nhảy hình học; các cặp không phải là cạnh; đóng với phép đẳng cấu |
+| witness; back and forth method; local obstacle | nhân chứng; phương pháp tiến lùi; vật cản địa phương |
+| union-find | union-find (kept in English) |
+
 ### 5.11 Type theory (F7)
 
 F7 Chapter 11 (identity types) chose these words. The registry gives kiểu đồng nhất, quy nạp đường, tiên đề K, mô hình grupoit, kiểu co rút được, tiên đề đơn trị, lý thuyết kiểu đồng luân, hàm khử and dạng chuẩn tắc. The kernel is nhân kiểm tra (registry proof-kernel); Chapters 1 to 10 still say hạt nhân in places, and the univalence axiom is tiên đề đơn trị.

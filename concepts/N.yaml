@@ -7953,3 +7953,33 @@
   home: N7/05-baire-at-work/05-omap-closed-graph
   prerequisites: [closed-graph-theorem, hilbert-space, self-adjoint-operator]
   mathlib: LinearMap.IsSymmetric.continuous
+- id: reflexive-banach-space
+  term:
+    en: reflexive Banach space
+    vi: không gian Banach phản xạ
+  forms:
+    en: [reflexive space, reflexive spaces, reflexive Banach spaces, reflexivity]
+    vi: [không gian phản xạ, tính phản xạ]
+  home: N7/06-lp-duals-reflexivity/04-refl-reflexive
+  prerequisites: [banach-space, normed-bidual, canonical-embedding-bidual]
+  mathlib: none
+- id: modulus-of-convexity
+  term:
+    en: modulus of convexity
+    vi: môđun lồi
+  forms:
+    en: [moduli of convexity]
+    vi: [môđun lồi của không gian]
+  home: N7/06-lp-duals-reflexivity/05-refl-milman-pettis
+  prerequisites: [normed-space, uniformly-convex-space]
+  mathlib: none
+- id: milman-pettis-theorem
+  term:
+    en: Milman-Pettis theorem
+    vi: định lý Milman-Pettis
+  forms:
+    en: [Milman-Pettis theorem]
+    vi: [định lý Milman-Pettis]
+  home: N7/06-lp-duals-reflexivity/05-refl-milman-pettis
+  prerequisites: [uniformly-convex-space, reflexive-banach-space, modulus-of-convexity]
+  mathlib: none

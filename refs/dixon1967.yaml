@@ -1,0 +1,12 @@
+key: dixon1967
+type: article
+authors: [John D. Dixon]
+title: High speed computation of group characters
+journal: Numerische Mathematik
+volume: 10
+number: 5
+year: 1967
+pages: 446-450
+doi: 10.1007/BF02162877
+open: false
+note: Computes the character table of a finite group from its class multiplication constants. The common eigenvectors of the class matrices are found modulo a prime p with p = 1 modulo the exponent of the group, where the eigenvalues lie in the prime field, and the values are then lifted to complex roots of unity. The method of Burnside made practical on a computer.

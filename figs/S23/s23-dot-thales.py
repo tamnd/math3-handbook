@@ -125,5 +125,5 @@ def tikz() -> str:
            side(O, A, r"$\mathbf{a}$", s=1, d=0.28), side(O, B, r"$\mathbf{b}$", s=-1, d=0.28),
            side(O, Pt, r"$\mathbf{p}$", s=-1, d=0.28, f=0.55),
            dot(O), lab(O, r"$O$", "below"), lab(A, r"$A$", "left"), lab(B, r"$B$", "right"),
-           lab(Pt, r"$P$", "above")]
+           lab(Pt, r"$P$", "above right")]
     return "\n".join(out)

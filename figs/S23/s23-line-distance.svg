@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="189.72pt" height="150.05pt" viewBox="0 0 189.72 150.05">
 <!-- figure s23-line-distance from figs/S23/s23-line-distance.py; fig:line-distance -->
-<metadata id="m3-figure">{"name": "s23-line-distance", "source": "figs/S23/s23-line-distance.py", "function": "", "labels": ["fig:line-distance"], "sha256": "898cf10a3637c201c72307403188fb0cdf52006aa060bf98e5e022aed109118f"}</metadata>
+<metadata id="m3-figure">{"name": "s23-line-distance", "source": "figs/S23/s23-line-distance.py", "function": "", "labels": ["fig:line-distance"], "sha256": "0e470ab4560aab585698a7a408af4375540fc315273cb3ae3ecdd8411a2d4f93"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -143,7 +143,7 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 90.71 0 L 115.7 33.32 " transform="matrix(0.994, 0, 0, -0.994, 8.828, 136.391)"/>
 <path fill="#1f2328" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 4.86 0 L 1.27 1.39 L 2.46 0 L 1.27 -1.39 Z M 4.86 0 " transform="matrix(0.596, -0.795, -0.795, -0.596, 122.445, 105.088)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="117.37" y="116.946"/>
+<use xlink:href="#glyph-2-0" x="121.33" y="116.946"/>
 </g>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 90.71 0 L 112.49 87.11 " transform="matrix(0.994, 0, 0, -0.994, 8.828, 136.391)"/>
 <path fill="#1f2328" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 4.87 0 L 1.27 1.39 L 2.47 0 L 1.27 -1.39 Z M 4.87 0 " transform="matrix(0.241, -0.964, -0.964, -0.241, 120.061, 52.015)"/>

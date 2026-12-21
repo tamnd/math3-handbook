@@ -1,0 +1,11 @@
+key: indyk1998
+type: inproceedings
+authors: [Piotr Indyk, Rajeev Motwani]
+title: "Approximate nearest neighbors: towards removing the curse of dimensionality"
+venue: Proceedings of the Thirtieth Annual ACM Symposium on Theory of Computing (STOC '98)
+publisher: Association for Computing Machinery
+pages: 604-613
+year: 1998
+doi: 10.1145/276698.276876
+open: false
+note: Finds approximate nearest neighbours in high dimension with locality-sensitive hashing, and proves the lemma of Johnson and Lindenstrauss for a matrix of independent Gaussian entries.

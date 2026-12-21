@@ -1,0 +1,5 @@
+# The labels of figs/C4/c4-prox-subgradient.py in Vietnamese.
+"(a)~the iterates": "(a)~các điểm lặp"
+"$\\text{bound}$": "$\\text{cận}$"
+"$\\text{best}$": "$\\text{tốt nhất}$"
+"(b)~values against $k$": "(b)~giá trị theo $k$"

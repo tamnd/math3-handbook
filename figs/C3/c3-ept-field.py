@@ -56,13 +56,13 @@ ALT = ("Two panels. (a) An accent ellipse centred at 2 with half-axes 1.41 along
 @figure("c3-ept-field", size=(WIDE, 2.4), panels=2, share=False, alt=ALT)
 def field(a, b):
     a.axes(0.3, 3.7, -1.25, 1.25, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[1, 2, 3],
-           yticks=[-1, 1], origin=(0.3, 0), zero="", grid=False, over=0.2)
+           yticks=[-1, 1], origin=(0.3, -1.25), zero="", grid=False, over=0.2)
     for z in SAMPLE:
         a.point((z.real, z.imag), r=0.4, color="muted")
     a.path([(p.real, p.imag) for p in BA + BA[:1]], color="accent", width=1.0)
     for lam in (1, 3):
         a.point((lam, 0), r=1.2, color="ink")
-    b.axes(-0.8, 0.8, -0.8, 0.8, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[-0.5, 0.5],
+    b.axes(-0.8, 0.8, -0.8, 0.8, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[-0.4, 0.4],
            yticks=[-0.5, 0.5], origin=(0, 0), zero="", grid=False, over=0.1)
     b.path([(p.real, p.imag) for p in BR + BR[:1]], color="accent", width=1.0)
     b.segment((OMEGA, -0.75), (OMEGA, 0.75), color="muted", width=0.6, dash="dashed")

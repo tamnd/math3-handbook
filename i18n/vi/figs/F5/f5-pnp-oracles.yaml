@@ -1,6 +1,6 @@
 # The labels of figs/F5/f5-pnp-oracles.py in Vietnamese.
-'oracle machine $M$': 'máy có oracle $M$'
-'query tape: $w$': 'băng hỏi: $w$'
+'oracle machine $M$': 'máy có lời sấm $M$'
+'query tape: $w$': 'băng truy vấn: $w$'
 '$B$, built in stages': '$B$, dựng theo giai đoạn'
 '$w \in A$?': '$w \in A$?'
 '$w \in B$?': '$w \in B$?'

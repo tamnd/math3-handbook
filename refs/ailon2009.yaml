@@ -1,0 +1,12 @@
+key: ailon2009
+type: article
+authors: [Nir Ailon, Bernard Chazelle]
+title: The Fast Johnson-Lindenstrauss Transform and Approximate Nearest Neighbors
+journal: SIAM Journal on Computing
+volume: 39
+number: 1
+year: 2009
+pages: 302-322
+doi: 10.1137/060673096
+open: false
+note: Applies random signs and a fast Fourier-type transform before a sparse projection, so that a vector of dimension d is projected in about d log d operations.

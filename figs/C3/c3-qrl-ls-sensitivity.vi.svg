@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.48pt" height="173.52pt" viewBox="0 0 374.48 173.52">
 <!-- figure c3-qrl-ls-sensitivity from figs/C3/c3-qrl-ls-sensitivity.py, function sensitivity; fig:qrl-ls-sensitivity -->
-<metadata id="m3-figure">{"name": "c3-qrl-ls-sensitivity", "source": "figs/C3/c3-qrl-ls-sensitivity.py", "function": "sensitivity", "labels": ["fig:qrl-ls-sensitivity"], "sha256": "51997ffe9590653650ff0f4757a26fdaec13125ffdf5342aac2e802ce2dbb17e", "alt": "Two plots of the relative error against kappa from 10 to 10 to the 9, both on scales of powers of ten, with grey lines for u kappa and u kappa squared. (a) Residual 10 to the -10: the black dots of QR rise along the line u kappa to about 10 to the -8; the accent dots of the normal equations rise along u kappa squared to 0.2 at kappa = 10 to the 8, and there is no accent dot at 10 to the 9. (b) Residual 1: the black and accent dots both rise along u kappa squared; QR reaches 13 at 10 to the 9, and again there is no accent dot at 10 to the 9."}</metadata>
+<metadata id="m3-figure">{"name": "c3-qrl-ls-sensitivity", "source": "figs/C3/c3-qrl-ls-sensitivity.py", "function": "sensitivity", "labels": ["fig:qrl-ls-sensitivity"], "sha256": "304835e204e38b2b1e93e991852f0d2f8759c22cd781c81b48f94bc0ca0b45aa", "alt": "Two plots of the relative error against kappa from 10 to 10 to the 9, both on scales of powers of ten, with grey lines for u kappa and u kappa squared. (a) Residual 10 to the -10: the black dots of QR rise along the line u kappa to about 10 to the -8; the accent dots of the normal equations rise along u kappa squared to 0.2 at kappa = 10 to the 8, and there is no accent dot at 10 to the 9. (b) Residual 1: the black and accent dots both rise along u kappa squared; QR reaches 13 at 10 to the 9, and again there is no accent dot at 10 to the 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -218,10 +218,10 @@
 <use xlink:href="#glyph-3-0" x="17.334" y="31.811"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-3-2" x="145.965" y="80.913"/>
+<use xlink:href="#glyph-3-2" x="145.965" y="69.754"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-3-3" x="149.868" y="80.913"/>
+<use xlink:href="#glyph-3-3" x="149.868" y="69.754"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-3-2" x="126.131" y="25.491"/>
@@ -389,10 +389,10 @@
 <use xlink:href="#glyph-3-0" x="214.79" y="31.811"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-3-2" x="343.422" y="80.913"/>
+<use xlink:href="#glyph-3-2" x="343.422" y="69.754"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-3-3" x="347.324" y="80.913"/>
+<use xlink:href="#glyph-3-3" x="347.324" y="69.754"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-3-2" x="323.587" y="25.491"/>

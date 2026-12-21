@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.29pt" height="150.75pt" viewBox="0 0 299.29 150.75">
 <!-- figure c3-cgm-outliers from figs/C3/c3-cgm-outliers.py, function outliers; fig:cgm-outliers -->
-<metadata id="m3-figure">{"name": "c3-cgm-outliers", "source": "figs/C3/c3-cgm-outliers.py", "function": "outliers", "labels": ["fig:cgm-outliers"], "sha256": "7e50fe038d7d30f7b5fcdb60c873ad0a07236dca7571724e76ee22a7d2a62cf0", "alt": "A plot on a log scale of the energy norm of the error of CG against the step k from 0 to 40 for four spectra, with a dashed bound line. The curves for the interval from 1 to 10 and for the same interval with a large outlier fall close together along the bound and reach 10^{-8} at step 29. The curve with a small outlier starts slowly and reaches it at step 35. The curve for four tight clusters drops fastest, by step 16."}</metadata>
+<metadata id="m3-figure">{"name": "c3-cgm-outliers", "source": "figs/C3/c3-cgm-outliers.py", "function": "outliers", "labels": ["fig:cgm-outliers"], "sha256": "8d23959d894b36dbc135d470b4f1e7ac9aea7337ddf20dc9d0061fa8beee127d", "alt": "A plot on a log scale of the energy norm of the error of CG against the step k from 0 to 40 for four spectra, with a dashed bound line. The curves for the interval from 1 to 10 and for the same interval with a large outlier fall close together along the bound and reach 10^{-8} at step 29. The curve with a small outlier starts slowly and reaches it at step 35. The curve for four tight clusters drops fastest, by step 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -214,14 +214,14 @@
 <use xlink:href="#glyph-1-1" x="17.084" y="12.362"/>
 </g>
 <g fill="#422c96">
-<use xlink:href="#glyph-3-0" x="72.354" y="87.25"/>
-<use xlink:href="#glyph-3-1" x="75.757" y="87.25"/>
-<use xlink:href="#glyph-3-2" x="77.857" y="87.25"/>
-<use xlink:href="#glyph-3-3" x="82.079" y="87.25"/>
-<use xlink:href="#glyph-3-4" x="85.18" y="87.25"/>
-<use xlink:href="#glyph-3-5" x="87.692" y="87.25"/>
-<use xlink:href="#glyph-3-6" x="91.246" y="87.25"/>
-<use xlink:href="#glyph-3-3" x="94.204" y="87.25"/>
+<use xlink:href="#glyph-3-0" x="70.573" y="87.25"/>
+<use xlink:href="#glyph-3-1" x="73.976" y="87.25"/>
+<use xlink:href="#glyph-3-2" x="76.075" y="87.25"/>
+<use xlink:href="#glyph-3-3" x="80.297" y="87.25"/>
+<use xlink:href="#glyph-3-4" x="83.398" y="87.25"/>
+<use xlink:href="#glyph-3-5" x="85.911" y="87.25"/>
+<use xlink:href="#glyph-3-6" x="89.465" y="87.25"/>
+<use xlink:href="#glyph-3-3" x="92.423" y="87.25"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-3-3" x="155.18" y="51.286"/>
@@ -240,32 +240,32 @@
 <use xlink:href="#glyph-3-6" x="192.933" y="51.286"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-10" x="143.402" y="128.614"/>
-<use xlink:href="#glyph-3-11" x="145.557" y="128.614"/>
-<use xlink:href="#glyph-3-4" x="149.867" y="128.614"/>
-<use xlink:href="#glyph-3-5" x="152.379" y="128.614"/>
-<use xlink:href="#glyph-3-6" x="155.933" y="128.614"/>
+<use xlink:href="#glyph-3-10" x="153.781" y="133.818"/>
+<use xlink:href="#glyph-3-11" x="155.935" y="133.818"/>
+<use xlink:href="#glyph-3-4" x="160.245" y="133.818"/>
+<use xlink:href="#glyph-3-5" x="162.758" y="133.818"/>
+<use xlink:href="#glyph-3-6" x="166.312" y="133.818"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-12" x="159.011" y="128.614"/>
-<use xlink:href="#glyph-3-8" x="162.962" y="128.614"/>
-<use xlink:href="#glyph-3-1" x="166.596" y="128.614"/>
-<use xlink:href="#glyph-3-13" x="168.695" y="128.614"/>
+<use xlink:href="#glyph-3-12" x="169.389" y="133.818"/>
+<use xlink:href="#glyph-3-8" x="173.341" y="133.818"/>
+<use xlink:href="#glyph-3-1" x="176.974" y="133.818"/>
+<use xlink:href="#glyph-3-13" x="179.074" y="133.818"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="172.432" y="128.614"/>
-<use xlink:href="#glyph-3-8" x="174.531" y="128.614"/>
-<use xlink:href="#glyph-3-6" x="178.165" y="128.614"/>
-<use xlink:href="#glyph-3-14" x="181.123" y="128.614"/>
-<use xlink:href="#glyph-3-5" x="185.099" y="128.614"/>
+<use xlink:href="#glyph-3-1" x="182.811" y="133.818"/>
+<use xlink:href="#glyph-3-8" x="184.91" y="133.818"/>
+<use xlink:href="#glyph-3-6" x="188.544" y="133.818"/>
+<use xlink:href="#glyph-3-14" x="191.501" y="133.818"/>
+<use xlink:href="#glyph-3-5" x="195.477" y="133.818"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-9" x="190.641" y="128.614"/>
-<use xlink:href="#glyph-3-2" x="194.648" y="128.614"/>
-<use xlink:href="#glyph-3-4" x="198.87" y="128.614"/>
-<use xlink:href="#glyph-3-1" x="201.383" y="128.614"/>
-<use xlink:href="#glyph-3-10" x="203.482" y="128.614"/>
-<use xlink:href="#glyph-3-5" x="205.637" y="128.614"/>
-<use xlink:href="#glyph-3-6" x="209.191" y="128.614"/>
+<use xlink:href="#glyph-3-9" x="201.019" y="133.818"/>
+<use xlink:href="#glyph-3-2" x="205.026" y="133.818"/>
+<use xlink:href="#glyph-3-4" x="209.249" y="133.818"/>
+<use xlink:href="#glyph-3-1" x="211.761" y="133.818"/>
+<use xlink:href="#glyph-3-10" x="213.86" y="133.818"/>
+<use xlink:href="#glyph-3-5" x="216.015" y="133.818"/>
+<use xlink:href="#glyph-3-6" x="219.569" y="133.818"/>
 </g>
 </svg>
