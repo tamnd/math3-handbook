@@ -4,7 +4,7 @@ title: Absolutely convergent Fourier series
 
 When $\sum_n |\hat f(n)| < \infty$, the Fourier series converges uniformly to a continuous function equal to $f$ almost everywhere (@thm:fser-absolute-convergence). Such $f$ form an algebra. If $\sum |\hat f(n)|$ and $\sum |\hat g(n)|$ are finite, then $fg$ has the coefficients
 $$ \widehat{fg}(n) = \sum_{m \in \mathbb{Z}} \hat f(m) \, \hat g(n - m) , \qquad \sum_n |\widehat{fg}(n)| \le \sum_m |\hat f(m)| \sum_k |\hat g(k)| , $$
-by multiplying the two absolutely convergent series term by term (@exr:ltwo-algebra). With the norm $\sum_n |\hat f(n)|$ this is the Wiener algebra, which N7 Chapter 11 studies as a Banach algebra.
+by part 2 of @exr:ltwo-polarized, since $f$ and $g$ lie in $L^2(\mathbb{T})$ (@exr:ltwo-algebra). With the norm $\sum_n |\hat f(n)|$ this is the Wiener algebra, which N7 Chapter 11 studies as a Banach algebra.
 
 @thm:ltwo-sobolev-embedding puts $H^s(\mathbb{T})$ inside the Wiener algebra for $s > \frac12$. Continuity is not enough: there are continuous functions whose Fourier series diverge at a point (@thm:fejr-divergent), and those cannot have $\sum |\hat f(n)| < \infty$. A smoothness condition stated without derivatives is Hölder continuity (@def:mcont-holder). We say that a function $f$ on the circle is Hölder of order $\alpha$ if $|f(x) - f(y)| \le C |x - y|^{\alpha}$ for all real $x, y$, with $f$ read as a $2\pi$-periodic function.
 
@@ -26,7 +26,7 @@ $$ \sum_{n \in B_j} |\hat f(n)| \le 2^{(j+1)/2} \Big( \sum_{n \in B_j} |\hat f(n
 Since $\alpha > \frac12$, the right side is a geometric series in $j$ with ratio $2^{1/2 - \alpha} < 1$. Summing over $j \ge 0$ and adding $|\hat f(0)|$ gives $\sum_n |\hat f(n)| < \infty$. The series converges to $f$ everywhere by @thm:fser-absolute-convergence, since $f$ is continuous.
 :::
 
-The exponent $\frac12$ cannot be lowered. The Rudin-Shapiro polynomials have $2^k$ coefficients equal to $\pm 1$ and supremum at most $2^{(k+1)/2}$. Placing them in the blocks $B_k$ with weights $2^{-k}$ gives a function that is Hölder of order $\frac12$ with $\sum |\hat f(n)| = \infty$.
+The exponent $\frac12$ cannot be lowered [@katznelson2004, Chapter I]. The Rudin-Shapiro polynomial $P_k$ has $2^k$ coefficients equal to $\pm 1$, at the indices $0, \dots, 2^k - 1$, and supremum at most $2^{(k+1)/2}$. So $e^{i 2^k \theta} P_k(\theta)$ has its $2^k$ coefficients at the positive indices of the block $B_k$. Let $f = \sum_{k \ge 0} 2^{-k} e^{i 2^k \theta} P_k$. Bernstein's inequality $\lVert p' \rVert_\infty \le m \lVert p \rVert_\infty$, for trigonometric polynomials $p$ of degree $m$, bounds the derivatives of the terms. With it, $f$ is Hölder of order $\frac12$, while $\sum |\hat f(n)| = \sum_k 1 = \infty$.
 
 The function $f(\theta) = |\theta|^{0.6}$ on $[-\pi, \pi]$ is Hölder of order $0.6$, since $|x^{0.6} - y^{0.6}| \le |x - y|^{0.6}$ (@ex:mcont-powers). It has no derivative at $0$. Its coefficients are of the order $|n|^{-1.6}$, so it lies in $H^s(\mathbb{T})$ exactly for $s < 1.1$, and @thm:ltwo-sobolev-embedding applies as well. For $n \ne 0$, an integration by parts gives
 $$ \hat f(n) = -\frac{0.6}{\pi n} \int_0^{\pi} \theta^{-0.4} \sin(n\theta) \, d\theta < 0 , $$

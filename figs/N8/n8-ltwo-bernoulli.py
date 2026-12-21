@@ -49,7 +49,7 @@ def bernoulli(c):
            yticklabels=[r"-\tfrac12", r"\tfrac16", r"\tfrac12"], over=0.1, zero="", halo=True)
     for j in (-1, 0):
         a, b = j * 2 * PI, (j + 1) * 2 * PI
-        c.segment((a, -0.5), (b, 0.5), color="series1", width=0.9)
+        c.segment((a, B[1](0)), (b, B[1](1)), color="series1", width=0.9)
     for k, col, dash in ((2, "series2", "dashed"), (3, "series3", "dotted"), (4, "series4", "dash dot")):
         c.function(lambda t, k=k: g(k, t), -2 * PI, 2 * PI, n=800, color=col, width=0.9, dash=dash)
     c.label((-2 * PI + 5.6, B[1](5.6 / (2 * PI))), "g_1", pos="above left", size="scriptsize", color="series1",

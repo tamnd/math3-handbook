@@ -9,9 +9,7 @@ $$ \lVert f \rVert_2^2 = \sum_{n \in \mathbb{Z}} |\hat f(n)|^2 . $$ {#eq:ltwo-pa
 This is Parseval's identity (@thm:hilb-parseval) for the trigonometric system, which is complete by @thm:hilb-trig-complete. That proof of completeness used the Stone-Weierstrass theorem, through @cor:sw-trigonometric.
 
 ::: example ex:ltwo-triangle (The energy of the triangle wave)
-The triangle wave $f(\theta) = |\theta|$ has $\lVert f \rVert_2^2 = \frac{\pi^2}{3} \approx 3.2899$ (@chk:fser-circle). Its coefficients are $\hat f(0) = \frac{\pi}{2}$, $\hat f(n) = -\frac{2}{\pi n^2}$ for odd $n$ and $0$ for the other $n$ (@ex:fser-three-waves). The mean carries $\frac{\pi^2}{4} \approx 2.4674$ of the energy, and the pair $n = \pm 1$ carries $\frac{8}{\pi^2} \approx 0.8106$. All the other harmonics together carry $0.0119$. By @eq:ltwo-parseval,
-$$ \frac{\pi^2}{3} = \frac{\pi^2}{4} + \frac{8}{\pi^2} \sum_{k \text{ odd}, \, k > 0} \frac{1}{k^4} , $$
-which gives the sum $\frac{\pi^4}{96}$ of @exr:fser-odd-fourth.
+The triangle wave $f(\theta) = |\theta|$ has $\lVert f \rVert_2^2 = \frac{\pi^2}{3} \approx 3.2899$ (@chk:fser-circle). Its coefficients are $\hat f(0) = \frac{\pi}{2}$, $\hat f(n) = -\frac{2}{\pi n^2}$ for odd $n$ and $0$ for the other $n$ (@ex:fser-three-waves). The mean carries $\frac{\pi^2}{4} \approx 2.4674$ of the energy, and the pair $n = \pm 1$ carries $\frac{8}{\pi^2} \approx 0.8106$. All the other harmonics together carry $0.0119$. Applied to these shares, @eq:ltwo-parseval gives $\sum_{k \text{ odd}} k^{-4} = \frac{\pi^4}{96}$, as part 3 of @exr:fser-odd-fourth asks.
 :::
 
 The slope of the triangle wave gives the sum of $1/k^2$ again. The triangle wave is continuous and piecewise $C^1$, and its derivative is the square wave, of energy $1$. By @prop:fser-derivative the coefficients of $f'$ are $i n \hat f(n)$, so @eq:ltwo-parseval for $f'$ reads

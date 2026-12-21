@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.45pt" height="154.24pt" viewBox="0 0 301.45 154.24">
 <!-- figure n8-ltwo-bernoulli from figs/N8/n8-ltwo-bernoulli.py, function bernoulli; fig:ltwo-bernoulli -->
-<metadata id="m3-figure">{"name": "n8-ltwo-bernoulli", "source": "figs/N8/n8-ltwo-bernoulli.py", "function": "bernoulli", "labels": ["fig:ltwo-bernoulli"], "sha256": "8bbd2dacc937c31b523315551df10bd1bdd22e8d7ed652841368899294ba17b7", "alt": "The graphs of four periodic functions on the interval from -2 pi to 2 pi. g_1 is a sawtooth that climbs from -1/2 to 1/2 on each period and drops back at -2 pi, 0 and 2 pi. g_2 is a chain of parabolic arcs with value 1/6 at the multiples of 2 pi and -1/12 halfway between. g_3 and g_4 are small waves: g_3 is 0 at the multiples of pi, and g_4 has the value -1/30 at the multiples of 2 pi."}</metadata>
+<metadata id="m3-figure">{"name": "n8-ltwo-bernoulli", "source": "figs/N8/n8-ltwo-bernoulli.py", "function": "bernoulli", "labels": ["fig:ltwo-bernoulli"], "sha256": "74cff7c2f140ad3b522db08b737ebda241d6672b7e26d1bbc2c4eb0177265087", "alt": "The graphs of four periodic functions on the interval from -2 pi to 2 pi. g_1 is a sawtooth that climbs from -1/2 to 1/2 on each period and drops back at -2 pi, 0 and 2 pi. g_2 is a chain of parabolic arcs with value 1/6 at the multiples of 2 pi and -1/12 halfway between. g_3 and g_4 are small waves: g_3 is 0 at the multiples of pi, and g_4 has the value -1/30 at the multiples of 2 pi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

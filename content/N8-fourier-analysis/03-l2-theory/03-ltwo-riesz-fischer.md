@@ -22,17 +22,17 @@ This is the **Riesz-Fischer theorem for the circle** [@riesz1907a; @fischer1907]
 
 The square wave shows what the theorem adds to Chapter 1. Its coefficients $\frac{2}{\pi i n}$, for odd $n$, have $\sum |\hat f(n)| = \infty$, so @thm:fser-absolute-convergence does not apply. They are square summable, with $\sum |\hat f(n)|^2 = 1$ by @eq:ltwo-slope. So the series converges to the square wave in $L^2(\mathbb{T})$, with the error $\lVert f - S_N f \rVert_2$ of @fig:ltwo-fejer. The convergence at points needs Chapter 2.
 
-The isometry also sums series. The function $f(\theta) = \theta^2$ on $(-\pi, \pi)$ is continuous on $\mathbb{T}$, piecewise $C^1$, and $f'$ is twice the sawtooth, with the coefficients $2 (-1)^n i / n$ for $n \ne 0$. By @prop:fser-derivative, $\hat f(n) = 2 (-1)^n / n^2$ for $n \ne 0$, and $\hat f(0) = \frac{1}{2\pi} \int_{-\pi}^{\pi} \theta^2 \, d\theta = \frac{\pi^2}{3}$.
+The isometry also sums series. The function $f(\theta) = \theta^2$ on $(-\pi, \pi)$ is continuous on $\mathbb{T}$ and piecewise $C^1$. Its slope $f'(\theta) = 2\theta$ on $(-\pi, \pi)$ has the coefficients $2 (-1)^n i / n$ for $n \ne 0$ (@ex:fser-jumps). By @prop:fser-derivative, $\hat f(n) = 2 (-1)^n / n^2$ for $n \ne 0$, with no integration by parts, and $\hat f(0) = \frac{\pi^2}{3}$.
 
 ::: corollary cor:ltwo-zeta-four (The sum of the fourth powers)
 $$ \zeta(4) = \sum_{n \ge 1} \frac{1}{n^4} = \frac{\pi^4}{90} \approx 1.0823232 . $$
 :::
 
 ::: proof
-By @eq:ltwo-parseval, $\frac{1}{2\pi} \int_{-\pi}^{\pi} \theta^4 \, d\theta = \frac{\pi^4}{5}$ equals $\frac{\pi^4}{9} + 2 \sum_{n \ge 1} \frac{4}{n^4}$. So $8 \zeta(4) = \frac{\pi^4}{5} - \frac{\pi^4}{9} = \frac{4\pi^4}{45}$.
+With these coefficients, @eq:ltwo-parseval for $\theta^2$ is the computation of @exr:hilb-basel-four: $\frac{\pi^4}{5} = \frac{\pi^4}{9} + 8 \zeta(4)$.
 :::
 
-N7 did this computation in @exr:hilb-basel-four, and Chapter 1 did it with $\frac{\pi^2}{6} - \frac{\pi \theta}{2} + \frac{\theta^2}{4}$ in @exr:fser-odd-fourth. Section 3.7 finds all the values $\zeta(2k)$ at once.
+Section 3.7 finds all the values $\zeta(2k)$ at once.
 
 ::: check chk:ltwo-riesz-fischer
 1. Is there an $f \in L^2(\mathbb{T})$ with $\hat f(n) = 1$ for every $n$?

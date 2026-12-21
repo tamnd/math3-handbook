@@ -26,7 +26,7 @@ Let $f, g \in L^2(\mathbb{T})$.
 :::
 
 ::: exercise exr:ltwo-dirac-lebesgue {level=2}
-Let $\mu$ be a positive measure on $\mathbb{T}$. Show that $\frac{1}{2N+1} \sum_{|n| \le N} |\hat\mu(n)|^2 \to \sum_{a} \mu(\{a\})^2$. Write the left side as $\iint D_N(\theta - \varphi) \, d\mu(\theta) \, d\mu(\varphi) / (2N + 1)$, and use dominated convergence. Deduce that a measure whose coefficients tend to $0$ has no atoms.
+Let $\mu$ be a finite positive measure on $\mathbb{T}$. Show that $\frac{1}{2N+1} \sum_{|n| \le N} |\hat\mu(n)|^2 \to \sum_{a} \mu(\{a\})^2$. Write the left side as $\iint D_N(\theta - \varphi) \, d\mu(\theta) \, d\mu(\varphi) / (2N + 1)$, and use dominated convergence. Deduce that a measure whose coefficients tend to $0$ has no atoms.
 :::
 
 ::: exercise exr:ltwo-sawtooth-sobolev {level=2}
@@ -45,7 +45,7 @@ Let $f(\theta) = 2 + \cos \theta$ and $q = 2 - \sqrt 3$.
 :::
 
 ::: exercise exr:ltwo-algebra {level=2}
-1. Prove the convolution formula and the norm inequality for the coefficients of a product in Section 3.5.
+1. Deduce the convolution formula and the norm inequality for the coefficients of a product in Section 3.5 from part 2 of @exr:ltwo-polarized.
 2. Let $f = \sum_{k \ge 1} k^{-2} e_{2^k}$. Show that $\sum_n |\hat f(n)| < \infty$ but $f \notin H^s(\mathbb{T})$ for every $s > 0$.
 :::
 
@@ -54,7 +54,7 @@ Apply Parseval's identity to $g_k$ of @prop:ltwo-bernoulli to show that $\int_0^
 :::
 
 ::: exercise exr:ltwo-basel-compute {level=2 compute=true}
-Run `BaselTail` of `examples/N8/parseval` for $N = 10, 100, 1000$ and $10^6$, and check that $N (\frac{\pi^2}{6} - \sum_{n \le N} n^{-2})$ is close to $1 - \frac{1}{2N}$. Prove the bounds $\frac{1}{N+1}$ and $\frac{1}{N}$ of Section 3.7, and explain why the float sum loses digits for $N = 10^6$ unless it adds the small terms first.
+Run `BaselTail` of `examples/N8/parseval` for $N = 10, 100, 1000$ and $10^6$, and check that $N (\frac{\pi^2}{6} - \sum_{n \le N} n^{-2})$ is close to $1 - \frac{1}{2N}$. Prove the bounds $\frac{1}{N+1}$ and $\frac{1}{N}$ of Section 3.7 by telescoping, and explain why the float sum loses digits for $N = 10^6$ unless it adds the small terms first.
 :::
 
 ::: exercise exr:ltwo-abel-proof {level=3}
@@ -75,7 +75,7 @@ $$ q_r(\theta) = \sum_{n \in \mathbb{Z}} r^{|n|} c_n e^{in\theta} = (1 - r^2) \s
 and use $q_r$ in place of $p_N$ to give a second proof of @thm:ltwo-herglotz.
 :::
 
-::: exercise exr:ltwo-bernstein-modulus {level=4 source=bernstein1914}
+::: exercise exr:ltwo-bernstein-modulus {level=4}
 The proof of @thm:ltwo-bernstein works with the modulus of continuity $\omega_f$ (@def:mcont-modulus) in place of the Hölder bound. Show that $\sum_{j \ge 0} 2^{j/2} \omega_f(2^{-j}) < \infty$ implies $\sum |\hat f(n)| < \infty$. Deduce @thm:ltwo-bernstein, and show that $\omega_f(\delta) \le \delta^{1/2} |\log \delta|^{-2}$ for small $\delta$ also suffices.
 :::
 

@@ -53,7 +53,7 @@ These are the weights of the Fejér kernel in part 2 of @prop:fejr-fejer-formula
 
 Now the weak-star limit. Let $f \in C(\mathbb{T})$ and $\varepsilon > 0$. By part 1 of @thm:fejr-fejer there is a trigonometric polynomial $p$ with $\lVert f - p \rVert_\infty < \varepsilon$. Then
 $$ |\Lambda_N f - \Lambda_M f| \le 2 c_0 \varepsilon + |\Lambda_N p - \Lambda_M p| , $$
-which is below $3 c_0 \varepsilon$ for large $N$ and $M$. So $\Lambda f = \lim_N \Lambda_N f$ exists, and $\Lambda_N \to \Lambda$ in the weak-star topology of the dual of $C(\mathbb{T})$ (@def:wtop-weak-star). The limit $\Lambda$ is linear and positive, and $\Lambda e_{-n} = c_n$.
+which is below $(2 c_0 + 1) \varepsilon$ for large $N$ and $M$. So $\Lambda f = \lim_N \Lambda_N f$ exists, and $\Lambda_N \to \Lambda$ in the weak-star topology of the dual of $C(\mathbb{T})$ (@def:wtop-weak-star). The limit $\Lambda$ is linear and positive, and $\Lambda e_{-n} = c_n$.
 
 On the real continuous functions, $\Lambda$ is a positive linear functional, and $\mathbb{T}$ is compact. By @thm:rmk-riesz there is a Radon measure $\mu$ with $\Lambda f = \int f \, d\mu$ for real $f$, hence for complex $f$ by linearity. Then $\mu(\mathbb{T}) = \Lambda 1 = c_0$ and $\hat\mu(n) = \Lambda e_{-n} = c_n$. If two finite positive measures have the coefficients $c_n$, their difference has zero coefficients, and @prop:ltwo-measure-unique shows that they are equal.
 :::

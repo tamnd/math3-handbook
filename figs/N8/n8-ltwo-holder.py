@@ -1,7 +1,7 @@
 """N8, Chapter 3, fig:ltwo-holder. The Hoelder function |theta|^0.6 and the partial sums of sum |f^(n)|.
 
 For f(theta) = |theta|^a, a = 0.6, f^(0) = pi^a/(a + 1) and, integrating by parts, f^(n) = -(a/(pi n^(1+a))) J(n pi)
-for n >= 1, where J(X) = int_0^X u^(-a) sin u du > 0. So f^(n) < 0 for n != 0, of order n^(-1.6). Since f(0) = 0 =
+for n >= 1, where J(X) = int_0^X u^(a-1) sin u du > 0. So f^(n) < 0 for n != 0, of order n^(-1.6). Since f(0) = 0 =
 sum f^(n), sum |f^(n)| = 2 f^(0) = pi^0.6/0.8 = 2.4843. The program computes J on each interval [k pi, (k+1) pi]
 by Gauss-Legendre quadrature (after u = w^(5/3) on the first interval, which removes the singularity), checks
 J(infinity) = Gamma(a) sin(a pi/2) = 1.2048, checks f^(n) for small n against a midpoint rule, and checks that the partial sums increase to 2.4843. For the square wave the partial sums are

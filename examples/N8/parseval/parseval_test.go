@@ -211,6 +211,20 @@ func TestBaselTail(t *testing.T) {
 	}
 }
 
+// Section 3.7: sum_n 1/(1 + n^2) = pi coth pi = 3.1533 (N5, eq:res-sum-b
+// with b = 1), checked against the direct sum with the tail 2/M.
+func TestCothSum(t *testing.T) {
+	want := math.Pi / math.Tanh(math.Pi)
+	s := 1.0
+	M := 1000000
+	for n := M; n >= 1; n-- {
+		s += 2 / (1 + float64(n)*float64(n))
+	}
+	if round(want, 4) != 3.1533 || math.Abs(s+2/float64(M)-want) > 1e-9 {
+		t.Errorf("pi coth pi %.10f, sum %.10f", want, s)
+	}
+}
+
 // exr:ltwo-abs-sine: Parseval for |sin theta| gives
 // sum_{m >= 1} 1/(4m^2 - 1)^2 = (pi^2 - 8)/16 = 0.11685.
 func TestAbsSine(t *testing.T) {

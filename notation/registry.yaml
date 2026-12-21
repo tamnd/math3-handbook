@@ -3156,9 +3156,9 @@ symbols:
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
     concept: sequence-space
     volume: N3
-  - latex: '\ell^{.}(.)'
-    meaning: the space \ell^p(Z) of the complex two-sided sequences c with the sum of |c_n|^p finite; \ell^2(Z) is a Hilbert space
-    volume: N7
+    local:
+      - scope: N8/03-l2-theory
+        meaning: the complex two-sided sequences \ell^2(Z) with the sum of |c_n|^2 finite
   - latex: 'd_H(u, v)'
     meaning: the Hamming distance of two words of the same length, the number of places where they differ
     concept: hamming-distance

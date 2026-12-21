@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.5pt" height="156.38pt" viewBox="0 0 361.5 156.38">
 <!-- figure n8-ltwo-holder from figs/N8/n8-ltwo-holder.py, function holder; fig:ltwo-holder -->
-<metadata id="m3-figure">{"name": "n8-ltwo-holder", "source": "figs/N8/n8-ltwo-holder.py", "function": "holder", "labels": ["fig:ltwo-holder"], "sha256": "ef680d34137a8e42ef50995a69b9a865be2d9420e4a80fea59614e5dbb63ae21", "alt": "Two panels. Left: the graph of |theta|^0.6 on the interval from -pi to pi, a cusp at 0 rising to about 1.99 at the ends. Right: on a logarithmic N-axis from 1 to 1000, the partial sums of the moduli of the coefficients. For |theta|^0.6 they rise quickly and level off under a dashed line at 2.4843. For the square wave they grow along a straight line in log N, past 5 at N = 1000."}</metadata>
+<metadata id="m3-figure">{"name": "n8-ltwo-holder", "source": "figs/N8/n8-ltwo-holder.py", "function": "holder", "labels": ["fig:ltwo-holder"], "sha256": "ed66a0b14b5bfa5f9c9cc8f0716683b72e50816b319e9b4b222bb8b59c9c19fc", "alt": "Two panels. Left: the graph of |theta|^0.6 on the interval from -pi to pi, a cusp at 0 rising to about 1.99 at the ends. Right: on a logarithmic N-axis from 1 to 1000, the partial sums of the moduli of the coefficients. For |theta|^0.6 they rise quickly and level off under a dashed line at 2.4843. For the square wave they grow along a straight line in log N, past 5 at N = 1000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

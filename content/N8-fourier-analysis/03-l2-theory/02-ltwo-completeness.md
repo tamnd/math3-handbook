@@ -20,7 +20,7 @@ Let $f \in L^2(\mathbb{T})$.
 Part 1: the inequality is the first identity of @eq:ltwo-projection with $P = \sigma_N f$. Part 2 of Fejér's theorem (@thm:fejr-fejer), with $p = 2$, gives $\lVert f - \sigma_N f \rVert_2 \to 0$. Part 2 follows from part 1 and the second identity of @eq:ltwo-projection. Part 3 follows from part 2.
 :::
 
-The proof needs only that the Fejér kernels are good kernels (@def:fejr-good-kernel), and they are because $F_N \ge 0$. A2 Section 8.7 drew the sums of $|c_k|^2$ for the sawtooth, which stay below $\frac{\pi^2}{12}$ (@fig:cip-bessel-bars), and left to analysis the proof that they reach it. Part 2 is that proof.
+The proof needs only that the Fejér kernels are good kernels (@def:fejr-good-kernel), which @prop:fejr-fejer-formula shows. A2 Section 8.7 drew the sums of $|c_k|^2$ for the sawtooth, which stay below $\frac{\pi^2}{12}$ (@fig:cip-bessel-bars), and left to analysis the proof that they reach it. Part 2 is that proof.
 
 @fig:ltwo-fejer compares the two errors for the square wave $f$. The error of $S_N f$ is the energy of the coefficients with $|n| > N$. The coefficients of $f - \sigma_N f$ are $\frac{|n|}{N + 1} \hat f(n)$ for $|n| \le N$ and $\hat f(n)$ for $|n| > N$, so its error is larger.
 

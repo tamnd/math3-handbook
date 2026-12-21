@@ -18,7 +18,7 @@ title: Solutions
 
 ::: answer chk:ltwo-riesz-fischer
 1. No. Parseval's identity would give $\lVert f \rVert_2^2 = \sum_n 1 = \infty$.
-2. $\sum_{n \ne 0} \frac{1}{n^2} = \frac{\pi^2}{3}$ is finite, so @thm:ltwo-riesz-fischer gives $f$. The function $\overline{f(-\theta)}$ has the coefficients $\overline{\hat f(n)} = \hat f(n)$, and $f(-\theta)$ has the coefficients $\hat f(-n) = \hat f(n)$. By uniqueness both equal $f$ almost everywhere.
+2. $\sum_{n \ne 0} \frac{1}{n^2} = \frac{\pi^2}{3}$ is finite, so @thm:ltwo-riesz-fischer gives $f$. The function $f(-\theta)$ has the coefficients $\hat f(-n) = \hat f(n)$, so by uniqueness $f(-\theta) = f(\theta)$ almost everywhere, and $f$ is even. The function $\overline{f(-\theta)}$ has the coefficients $\overline{\hat f(n)} = \hat f(n)$, so $f(\theta) = \overline{f(-\theta)}$ almost everywhere. With evenness this gives $f(\theta) = \overline{f(\theta)}$, so $f$ is real.
 3. The partial sums $\sum_{|n| \le N} c_n e_n$ form a Cauchy sequence in $L^2(\mathbb{T})$. Completeness gives a limit, and the limit is the function $f$.
 :::
 
@@ -109,7 +109,7 @@ By part 1 of @prop:fejr-poisson-good, $P_r$ has the coefficients $r^{|n|}$, with
 :::
 
 ::: solution exr:ltwo-algebra
-1. The series $\sum_m \hat f(m) e_m$ and $\sum_k \hat g(k) e_k$ converge absolutely and uniformly to $f$ and $g$. Their product is the double series $\sum_{m,k} \hat f(m) \hat g(k) e_{m+k}$, which converges absolutely. Grouping the terms with $m + k = n$ gives a uniformly convergent series $\sum_n d_n e_n$ with $d_n = \sum_m \hat f(m) \hat g(n - m)$. Integrating term by term against $e_{-n}$ gives $\widehat{fg}(n) = d_n$, and $\sum_n |d_n| \le \sum_{m,k} |\hat f(m)| |\hat g(k)|$.
+1. By @thm:fser-absolute-convergence, $f$ and $g$ are equal almost everywhere to continuous functions, so they lie in $L^2(\mathbb{T})$. Part 2 of @exr:ltwo-polarized gives $\widehat{fg}(n) = \sum_m \hat f(m) \hat g(n - m)$. Summing the absolute values over $n$ and exchanging the sums of nonnegative terms gives $\sum_n |\widehat{fg}(n)| \le \sum_m |\hat f(m)| \sum_k |\hat g(k)|$.
 2. $\sum_n |\hat f(n)| = \sum_k k^{-2} < \infty$. But $\lVert f \rVert_{H^s}^2 = \sum_k (1 + 4^k)^s k^{-4} \ge \sum_k 4^{ks} k^{-4} = \infty$ for $s > 0$.
 :::
 
@@ -118,7 +118,7 @@ $\lVert g_k \rVert_2^2 = \int_0^1 B_k^2$, and $\sum_{n \ne 0} \frac{(k!)^2}{(2\p
 :::
 
 ::: solution exr:ltwo-basel-compute
-The test of the package gives $N (\frac{\pi^2}{6} - s_N) = 0.95166$, $0.99502$, $0.9995$ and $0.9999995$ for $N = 10, 100, 1000, 10^6$, close to $1 - \frac{1}{2N}$. For the bounds, $\frac{1}{n^2}$ lies between $\frac{1}{n(n+1)} = \frac1n - \frac{1}{n+1}$ and $\frac{1}{n(n-1)} = \frac{1}{n-1} - \frac1n$, and the sums over $n > N$ telescope to $\frac{1}{N+1}$ and $\frac{1}{N}$. A float64 sum near $1.64$ carries an error of about $10^{-16}$ per addition. Adding the large terms first rounds each small term against a sum near $1.64$, and $10^6$ such roundings can reach $10^{-10}$, a relative error of $10^{-4}$ in a tail of size $10^{-6}$. Adding the small terms first keeps the partial sums of the same size as the terms.
+The test of the package gives $N (\frac{\pi^2}{6} - s_N) = 0.95166$, $0.99502$, $0.9995$ and $0.9999995$ for $N = 10, 100, 1000, 10^6$, close to $1 - \frac{1}{2N}$. For the bounds, $\frac{1}{n^2}$ lies between $\frac{1}{n(n+1)} = \frac1n - \frac{1}{n+1}$ and $\frac{1}{n(n-1)} = \frac{1}{n-1} - \frac1n$, and the sums over $n > N$ telescope to $\frac{1}{N+1}$ and $\frac{1}{N}$. A float64 sum near $1.64$ carries an error of about $10^{-16}$ per addition. Adding the large terms first rounds each small term against a sum near $1.64$, and $10^6$ such roundings can reach $10^{-10}$, a relative error of $10^{-4}$ in a tail of size $10^{-6}$. Adding the small terms first keeps them from being lost against a large running sum.
 :::
 
 ::: hint exr:ltwo-abel-proof

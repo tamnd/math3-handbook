@@ -17,13 +17,13 @@ $$ \lVert f \rVert_{H^k}^2 = \sum_{j=0}^{k} \binom{k}{j} \lVert g^{(j)} \rVert_2
 :::
 
 ::: proof
-First, let $G$ be absolutely continuous on $[-\pi, \pi]$ with $G(-\pi) = G(\pi)$. Then $G' \in L^1$ and $G(\theta) = G(-\pi) + \int_{-\pi}^{\theta} G'$ (@thm:ldiff-ftc), and $\widehat{G'}(0) = 0$. For $n \ne 0$, Fubini's theorem (@thm:fub-fubini) gives
+First, let $G$ be absolutely continuous on $[-\pi, \pi]$ with $G(-\pi) = G(\pi)$. Then $G' \in L^1$ and $G(\theta) = G(-\pi) + \int_{-\pi}^{\theta} G'$ (@thm:ldiff-ftc, applied to the real and imaginary parts), and $\widehat{G'}(0) = 0$. For $n \ne 0$, Fubini's theorem (@thm:fub-fubini) gives
 $$ \hat G(n) = \frac{1}{2\pi} \int_{-\pi}^{\pi} G'(t) \int_{t}^{\pi} e^{-i n \theta} \, d\theta \, dt = \frac{1}{2\pi} \int_{-\pi}^{\pi} G'(t) \, \frac{e^{-i n t} - (-1)^n}{i n} \, dt = \frac{\widehat{G'}(n)}{i n} . $$
 So $\widehat{G'}(n) = i n \hat G(n)$ for every $n$, as in @prop:fser-derivative.
 
 If $g$ is as in the statement, apply this to $g^{(k-1)}, \dots, g$. This gives $\widehat{g^{(j)}}(n) = (i n)^j \hat f(n)$ for $j \le k$. Expand $(1 + n^2)^k = \sum_j \binom{k}{j} n^{2j}$ and apply @eq:ltwo-parseval to each $g^{(j)}$. This gives @eq:ltwo-sobolev-norm, and so $f \in H^k(\mathbb{T})$.
 
-Conversely, let $f \in H^1(\mathbb{T})$. Then $\sum n^2 |\hat f(n)|^2 < \infty$, so by @thm:ltwo-riesz-fischer there is $h \in L^2(\mathbb{T})$ with $\hat h(n) = i n \hat f(n)$, and $\hat h(0) = 0$. Let $G(\theta) = \int_{-\pi}^{\theta} h$. It is absolutely continuous with $G' = h$ almost everywhere, and $G(\pi) = 2\pi \hat h(0) = 0 = G(-\pi)$. By the first step, $\hat G(n) = \hat f(n)$ for $n \ne 0$. So $g = G + \hat f(0) - \hat G(0)$ has the coefficients of $f$, and $g = f$ almost everywhere by part 3 of @thm:ltwo-parseval-fejer. For $k \ge 2$, $h$ lies in $H^{k-1}(\mathbb{T})$, and induction on $k$ applied to $h$ gives the smoothness of $g' = h$.
+Conversely, let $f \in H^1(\mathbb{T})$. Then $\sum n^2 |\hat f(n)|^2 < \infty$, so by @thm:ltwo-riesz-fischer there is $h \in L^2(\mathbb{T})$ with $\hat h(n) = i n \hat f(n)$, and $\hat h(0) = 0$. Let $G(\theta) = \int_{-\pi}^{\theta} h$. By @thm:ldiff-ftc, again for the real and imaginary parts, it is absolutely continuous with $G' = h$ almost everywhere, and $G(\pi) = 2\pi \hat h(0) = 0 = G(-\pi)$. By the first step, $\hat G(n) = \hat f(n)$ for $n \ne 0$. So $g = G + \hat f(0) - \hat G(0)$ has the coefficients of $f$, and $g = f$ almost everywhere by part 3 of @thm:ltwo-parseval-fejer. For $k \ge 2$, $h$ lies in $H^{k-1}(\mathbb{T})$, so by induction on $k$ it equals almost everywhere a function $\tilde h \in C^{k-2}(\mathbb{T})$ with $\tilde h^{(k-2)}$ absolutely continuous and $\tilde h^{(k-1)} \in L^2(\mathbb{T})$. Replacing $h$ by $\tilde h$ does not change $G$, and now $G' = \tilde h$ everywhere by @thm:ftc-first, since $\tilde h$ is continuous. So $g \in C^{k-1}(\mathbb{T})$ with $g' = \tilde h$, and $g$ has the smoothness of the statement.
 :::
 
 Above order $\frac12$ the functions of $H^s(\mathbb{T})$ are continuous.

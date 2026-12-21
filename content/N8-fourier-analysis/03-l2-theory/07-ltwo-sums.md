@@ -28,15 +28,15 @@ Put $x = 0$ in @eq:ltwo-bernoulli-series. For odd $k \ge 3$ the terms $n$ and $-
 $$ B_{2m} = (-1)^{m+1} \frac{2 \, (2m)!}{(2\pi)^{2m}} \, \zeta(2m) , \qquad \zeta(2m) = (-1)^{m+1} \frac{2^{2m-1} \pi^{2m}}{(2m)!} \, B_{2m} . $$
 This is @eq:gz-zeta-even, which N5 obtained from the partial fractions of $\pi \cot \pi z$. There @prop:gz-zeta-bernoulli also gives the values $\zeta(-n) = (-1)^n B_{n+1} / (n+1)$. Here the even values come from the Fourier series of a polynomial. @fig:ltwo-bernoulli shows the functions $g_k$. For $k \ge 2$ they are continuous and have small coefficients, and $g_1$ is a sawtooth with a jump.
 
-::: figure fig:ltwo-bernoulli {fig=n8-ltwo-bernoulli width=0.95}
-The periodic Bernoulli functions $g_k(\theta) = B_k(\theta / 2\pi)$, $k = 1, 2, 3, 4$, on $[-2\pi, 2\pi]$. The function $g_1$ jumps by $1$ at multiples of $2\pi$. The others are continuous, and $g_2(0) = \frac16$ and $g_4(0) = -\frac{1}{30}$ are $\frac{\zeta(2)}{\pi^2}$ and $-\frac{3 \zeta(4)}{\pi^4}$.
+::: figure fig:ltwo-bernoulli {fig=n8-ltwo-bernoulli width=0.8}
+The $2\pi$-periodic Bernoulli functions $g_k$, equal to $B_k(\theta / 2\pi)$ on $[0, 2\pi)$, for $k = 1, 2, 3, 4$, on $[-2\pi, 2\pi]$. The function $g_1$ jumps by $1$ at multiples of $2\pi$. The others are continuous, and $g_2(0) = \frac16$ and $g_4(0) = -\frac{1}{30}$ are $\frac{\zeta(2)}{\pi^2}$ and $-\frac{3 \zeta(4)}{\pi^4}$.
 :::
 
 The formula turns into exact arithmetic with rationals, and a single multiplication by a power of $\pi$ at the end.
 
 ::: algorithm alg:ltwo-zeta (Even zeta values from Bernoulli numbers)
 1. input: $k \ge 1$
-2. compute $B_0, \dots, B_{2k}$ as exact fractions from $B_0 = 1$ and $\sum_{j=0}^{m} \binom{m+1}{j} B_j = 0$
+2. compute $B_0, \dots, B_{2k}$ as exact fractions from $B_0 = 1$ and $\sum_{j=0}^{m} \binom{m+1}{j} B_j = 0$ for $m \ge 1$
 3. return $(-1)^{k+1} 2^{2k-1} \pi^{2k} B_{2k} / (2k)!$
 :::
 
@@ -54,7 +54,7 @@ for m := 1; m <= n; m++ {
 }
 ```
 
-It returns $B_6 = \frac{1}{42}$ and $B_8 = -\frac{1}{30}$, then $\zeta(2) = 1.6449341$, $\zeta(4) = 1.0823232$, $\zeta(6) = \frac{\pi^6}{945} = 1.0173431$ and $\zeta(8) = \frac{\pi^8}{9450}$. The direct sums converge slowly. Comparing with $\sum_{n > N} \frac{1}{n(n \pm 1)}$ shows that $\frac{\pi^2}{6} - \sum_{n \le N} \frac{1}{n^2}$ lies between $\frac{1}{N+1}$ and $\frac{1}{N}$. At $N = 10$ it is $0.0952$, as in @fig:res-basel. N5 found $\zeta(2)$ by residues (@prop:res-basel). Chapter 7 sums $\sum_n \frac{1}{1 + n^2}$ by the Poisson summation formula.
+It returns $B_6 = \frac{1}{42}$ and $B_8 = -\frac{1}{30}$, then $\zeta(2) = 1.6449341$, $\zeta(4) = 1.0823232$, $\zeta(6) = \frac{\pi^6}{945} = 1.0173431$ and $\zeta(8) = \frac{\pi^8}{9450}$. The direct sums converge slowly. The tail $\frac{\pi^2}{6} - \sum_{n \le N} \frac{1}{n^2}$ lies between $\frac{1}{N+1}$ and $\frac{1}{N}$ by the integral test (@eq:tech-tail-bounds). At $N = 10$ it is $0.0952$, as in @fig:res-basel. N5 found $\zeta(2)$ by residues (@prop:res-basel), and also $\sum_n \frac{1}{1 + n^2} = \pi \coth \pi \approx 3.1533$ (@eq:res-sum-b with $b = 1$). Chapter 7 finds this sum again by the Poisson summation formula.
 
 ::: check chk:ltwo-sums
 1. Compute $\zeta(6)$ from $B_6 = \frac{1}{42}$.
