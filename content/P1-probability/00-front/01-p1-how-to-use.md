@@ -90,7 +90,7 @@ You can read the book in order. The paths below are shorter, and each one leads 
 
 - The core, for every reader: Part I, Chapters 1 to 4. Section 1.8 on the Vitali set can be left for later, and no later section needs it.
 - The shortest path to the milestone: Chapters 1 to 7, Sections 9.1, 9.2, 9.4 and 9.5, Sections 10.1 and 10.2, and then Sections 11.1 to 11.5. With Sections 10.3 to 10.5, 11.6 and 11.7 added, this is also a course of one semester.
-- The path to D12 Algorithms: Chapters 1 to 5. D12 uses the expectation of Chapter 4, with its linearity, and the geometric law of Section 5.2.
+- The path to D12 Algorithms: Chapters 1 to 5. D12 uses the expectation of Chapter 4 and its linearity, for the running time of randomized algorithms, and its test asks for the geometric law of Section 5.2.
 - The path to P2 Statistics: Chapters 1 to 11, then Chapter 13 without Section 13.7. P2 cites sections of every chapter but Chapter 12, and it does not use Markov chains.
 - Markov chains early: Chapters 1 to 5, then Sections 12.1 to 12.7. Section 12.8 uses the strong law of Section 10.4.
 - The path to P3 Probability Theory: the whole book. P3 cites sections of all four parts, and it proves in full the theorems that this book states in general and proves in special cases.
