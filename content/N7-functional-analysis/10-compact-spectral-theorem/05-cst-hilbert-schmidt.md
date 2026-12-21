@@ -36,11 +36,9 @@ For part 2, let $P_N$ be the orthogonal projection onto the span of $u_1, \dots,
 For part 3, $T$ is compact, so take the eigenvectors $e_n$ of $T^* T$ from @thm:cst-schmidt, together with a countable complete orthonormal system of $\ker T$. This is a complete orthonormal system of $H_1$. Then $\lVert T e_n \rVert^2 = s_n^2$, and $T$ is $0$ on $\ker T$. If $T$ is self-adjoint, then $s_n(T) = |\mu_n|$.
 :::
 
-So a Hilbert-Schmidt operator has $\sum_n s_n^2 < \infty$. Conversely, a compact $T$ with $\sum_n s_n^2 < \infty$ is a Hilbert-Schmidt operator, by the same basis.
+Conversely, a compact $T$ with $\sum_n s_n^2 < \infty$ is a Hilbert-Schmidt operator, by the same basis.
 
 ## Integral operators with square integrable kernels
-
-On $L^2[0, 1]$ the Hilbert-Schmidt operators are the integral operators with kernels in $L^2([0, 1]^2)$, and the two norms agree.
 
 ::: theorem thm:cst-hilbert-schmidt-kernel (Hilbert-Schmidt operators and kernels)
 1. Let $k \in L^2([0, 1]^2)$. Then the integral operator $T_k$ on $L^2[0, 1]$ is a Hilbert-Schmidt operator, and $\lVert T_k \rVert_{\mathrm{HS}} = \lVert k \rVert_{L^2}$.
@@ -64,14 +62,10 @@ So the coefficients of $k$ in the basis $w_{mn}$ are the matrix entries of $T_k$
 $$ k(x, y) = \sum_n \mu_n \, e_n(x) \, \overline{e_n(y)} \quad \text{in } L^2([0, 1]^2) . $$ {#eq:cst-kernel-expansion}
 Section 10.6 shows when this series converges uniformly.
 
-## Two sums
+## The sum of $1/n^4$
 
 For $K$, @prop:cst-hs-compact and @thm:cst-hilbert-schmidt-kernel give
 $$ \sum_{n=1}^{\infty} \frac{1}{n^4 \pi^4} = \lVert K \rVert_{\mathrm{HS}}^2 = \frac{1}{90} , \qquad \text{so} \qquad \sum_{n=1}^{\infty} \frac{1}{n^4} = \frac{\pi^4}{90} . $$
-The first term $1/\pi^4$ is $92.4$ percent of $1/90$, so the bound $1/\sqrt{90}$ of Chapter 3 exceeds $1/\pi^2$ by only $4$ percent.
-
-For $V$ the kernel is the indicator of the triangle $y < x$, with $\lVert V \rVert_{\mathrm{HS}}^2 = \frac12$, its area. By @prop:cst-volterra-norm the squared singular values are $1/((n - \frac12)^2 \pi^2) = 4/((2n - 1)^2 \pi^2)$, so
-$$ \sum_{n=1}^{\infty} \frac{1}{(2n - 1)^2} = \frac{\pi^2}{8} . $$
 
 ::: check chk:cst-hilbert-schmidt
 1. Is the identity on $\ell^2$ a Hilbert-Schmidt operator? Is it compact?

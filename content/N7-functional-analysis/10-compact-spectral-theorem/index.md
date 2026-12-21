@@ -5,7 +5,7 @@ title: "The spectral theorem for compact self-adjoint operators"
 A symmetric matrix has an orthonormal basis of eigenvectors, and in this basis it is a diagonal matrix. A string fixed at both ends has the modes $\sin(n \pi x)$, and each shape of the string is a sum of modes. @fig:cst-opening shows the first four. This chapter shows that the two facts are one theorem. A compact self-adjoint operator on a Hilbert space is diagonal in an orthonormal system of eigenvectors, and its eigenvalues tend to $0$. The operator $K$ of the string is such an operator, and its eigenvectors are the modes.
 
 ::: figure fig:cst-opening {fig=n7-cst-opening width=0.8}
-The first four modes $\sin(n \pi x)$ of the string on $[0, 1]$, for $n = 1, 2, 3, 4$. The mode $n$ has $n - 1$ zeros inside the interval, and the string is fixed at $0$ and $1$.
+The first four modes $\sin(n \pi x)$ of the string on $[0, 1]$, for $n = 1, 2, 3, 4$.
 :::
 
 ## Goals

@@ -37,7 +37,7 @@ and the series converges absolutely and uniformly on $[a, b]^2$. In particular,
 $$ \sum_n \mu_n = \int_a^b k(x, x) \, dx . $$ {#eq:cst-trace}
 :::
 
-This is **Mercer's theorem**, and @exr:cst-mercer-proof gives the proof. The kernel left after $N$ terms is again positive, so the series on the diagonal has partial sums at most $k(x, x)$, and Dini's theorem (@prop:nsp-dini) makes its convergence uniform.
+This is **Mercer's theorem**, and @exr:cst-mercer-proof gives the proof with Dini's theorem (@prop:nsp-dini).
 
 For a matrix, the sum of the eigenvalues and the sum of the diagonal entries are both the [[trace]].
 
@@ -54,7 +54,7 @@ The kernel $\min(x, y) - x y$ of $K$ is a Mercer kernel by @eq:cst-gram-kernels.
 The kernel $\min(x, y)$ is the covariance of Brownian motion. @fig:cst-min-kernel shows it as a function of $x$, with its first eigenfunctions.
 
 ::: figure fig:cst-min-kernel {fig=n7-cst-min-kernel width=0.95}
-Left: the kernel $\min(x, y)$ as a function of $x \in [0, 1]$ for $y = 0.25, 0.5, 0.75, 1$. It rises with the slope $1$ up to $x = y$ and is constant after. Right: the eigenfunctions $\sqrt2 \sin((n - \frac12) \pi x)$ for $n = 1, 2, 3$. Each is $0$ at $x = 0$ and has the slope $0$ at $x = 1$.
+Left: the kernel $\min(x, y)$ as a function of $x \in [0, 1]$ for $y = 0.25, 0.5, 0.75, 1$. Right: the eigenfunctions $\sqrt2 \sin((n - \frac12) \pi x)$ for $n = 1, 2, 3$.
 :::
 
 ::: proposition prop:cst-min-kernel (The kernel $\min(x, y)$)
@@ -73,13 +73,11 @@ The eigenvalues of $V^* V$ and $V V^*$ agree, but their eigenfunctions differ: c
 
 ## Trace class operators
 
-The operators of Mercer's theorem have $\sum_n s_n < \infty$. This class has a name.
-
 ::: definition def:cst-trace-class (Trace class operator)
 A compact operator $T \colon H_1 \to H_2$ between Hilbert spaces is a **trace class operator** if $\sum_n s_n(T) < \infty$. If $T \in B(H)$ is positive and of trace class, its trace is $\operatorname{tr} T = \sum_n \mu_n$.
 :::
 
-Between separable spaces, a trace class operator is a Hilbert-Schmidt operator, since $\sum_n s_n^2 \le s_1 \sum_n s_n$. By @thm:cst-mercer each Mercer kernel gives a trace class operator, whose trace is the integral of the diagonal, such as $\operatorname{tr} K = \frac16$. @exr:cst-trace-basis computes the trace of a positive operator in any complete orthonormal system.
+Between separable spaces, a trace class operator is a Hilbert-Schmidt operator, since $\sum_n s_n^2 \le s_1 \sum_n s_n$. By @thm:cst-mercer each Mercer kernel gives a trace class operator, whose trace is the integral of the diagonal, such as $\operatorname{tr} K = \frac16$.
 
 ::: check chk:cst-mercer
 1. Is the kernel $k(x, y) = x - y$ a Mercer kernel on $[0, 1]^2$? Is $k(x, y) = x y$?

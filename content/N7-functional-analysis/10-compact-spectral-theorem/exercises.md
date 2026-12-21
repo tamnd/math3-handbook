@@ -106,7 +106,7 @@ Let $T \in B(H)$ be compact, self-adjoint, positive and of trace class, with $H$
 :::
 
 ::: exercise exr:cst-schmidt-best {level=4 source=schmidt1907}
-Schmidt found the best approximation of a kernel by sums of products. Let $T \colon H_1 \to H_2$ be compact with the singular values $s_n$.
+Let $T \colon H_1 \to H_2$ be compact with the singular values $s_n$.
 
 1. Let $F$ have rank at most $N$. Show that a unit vector in the span of $e_1, \dots, e_{N+1}$ lies in $\ker F$, and deduce $\lVert T - F \rVert \ge s_{N+1}$.
 2. Show that the first $N$ terms of @eq:cst-schmidt attain this bound.

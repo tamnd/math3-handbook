@@ -2,7 +2,7 @@
 title: Functions of a compact self-adjoint operator
 ---
 
-A function $f$ acts on a diagonal matrix entry by entry. The expansion @eq:cst-expansion lets it act in the same way on a compact self-adjoint operator. This gives square roots and the singular values of each compact operator.
+A function $f$ acts on a diagonal matrix entry by entry. The expansion @eq:cst-expansion lets it act in the same way on a compact self-adjoint operator.
 
 ## Functions by the expansion
 
@@ -72,7 +72,7 @@ Now let $V^* V u = \mu u$ with $u \ne 0$. Then $\mu > 0$, since $\mu \lVert u \r
 This is a second proof of $\lVert V \rVert = 2/\pi$ (@ex:bop-volterra-norm). It also explains the weights of the Schur test in Chapter 3. The pair $\cos(\pi x/2)$, $\sin(\pi x/2)$ is the first Schmidt pair of $V$, with $V e_1 = s_1 \tilde e_1$ and $V^* \tilde e_1 = s_1 e_1$, so the Schur test with these weights is exact. In the same way $\sin(\pi x)$ is an eigenvector of $K$ for $\lVert K \rVert$. @fig:cst-volterra shows the first four eigenfunctions.
 
 ::: figure fig:cst-volterra {fig=n7-cst-volterra width=0.6}
-The eigenfunctions $\cos((n - \frac12) \pi x)$ of $V^* V$ on $[0, 1]$ for $n = 1, 2, 3, 4$. Each has the slope $0$ at $x = 0$ and the value $0$ at $x = 1$, and the function $n$ has $n - 1$ zeros inside the interval.
+The eigenfunctions $\cos((n - \frac12) \pi x)$ of $V^* V$ on $[0, 1]$ for $n = 1, 2, 3, 4$.
 :::
 
 A discretization gives the same numbers. The trapezoid rule with the nodes $x_i = i/n$ and the weights $w_i$ turns the eigenvalue problem into $\sum_j w_j k(x_i, x_j) u_j = \mu u_i$, which is symmetric for the unknowns $\sqrt{w_i} u_i$.

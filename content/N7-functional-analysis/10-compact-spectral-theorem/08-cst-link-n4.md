@@ -53,7 +53,7 @@ Let the problem have the conditions $y(a) = y(b) = 0$. Then @eq:strm-minmax hold
 Let $E \subseteq \mathcal{D}$ have dimension $k$. The $k - 1$ linear conditions $\langle \varphi_j, y \rangle_w = 0$, $j < k$, leave some $y \in E$ with $y \ne 0$. For it, @eq:cst-energy-bessel and Parseval's identity in $L^2_w$ give $D(y, y) \ge \lambda_k \sum_{j \ge k} \langle \varphi_j, y \rangle_w^2 = \lambda_k \lVert y \rVert_w^2$. So the maximum on $E$ is at least $\lambda_k$. On the span of $\varphi_1, \dots, \varphi_k$, $R[y] = \sum_{j \le k} \lambda_j c_j^2 / \sum_{j \le k} c_j^2 \le \lambda_k$ with $c_j = \langle \varphi_j, y \rangle_w$, and equality holds at $\varphi_k$.
 :::
 
-This is the argument of @thm:cst-min-max for $T_G$, with $\lambda_k = 1/\mu_k$ and the energy $D$ in place of $\langle x, T x \rangle$. So the promises of N4, Chapters 7 and 8, are kept.
+So the promises of N4, Chapters 7 and 8, are kept.
 
 ::: check chk:cst-link-n4
 1. Find the eigenvalues of $T_G$ for $-y'' = \lambda y$ on $[0, 2]$ with $y(0) = y(2) = 0$.

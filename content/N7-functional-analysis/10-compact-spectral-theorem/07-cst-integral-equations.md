@@ -51,7 +51,7 @@ The counting function $N(t)$ of the eigenvalues of the string for $0 \le t \le 4
 
 Weyl proved the same law for a membrane. Let $\Omega$ be a bounded domain in the plane with area $|\Omega|$, and let $N(t)$ count the eigenvalues $\lambda \le t$ of $-\Delta u = \lambda u$ with $u = 0$ on the boundary. Then
 $$ N(t) \sim \frac{|\Omega|}{4 \pi} \, t \quad \text{as } t \to \infty . $$ {#eq:cst-weyl}
-We state it without proof [@weyl1912]. The inverse of $-\Delta$ is again a compact self-adjoint integral operator, and Weyl compared $\Omega$ with unions of small squares by the min-max principle of Section 10.3. @exr:cst-weyl-square checks the law on a square.
+We state it without proof [@weyl1912]. Weyl compared $\Omega$ with unions of small squares by the min-max principle, and @exr:cst-weyl-square checks the law on a square.
 
 ::: check chk:cst-integral-equations
 1. For which $\lambda$ does $f - \lambda K f = \sin(2 \pi x)$ have a solution? Find it.
