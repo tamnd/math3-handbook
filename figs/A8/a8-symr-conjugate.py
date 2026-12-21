@@ -25,8 +25,8 @@ DIAG = sorted((i, j) for (i, j) in boxes(LAM) if i == j)
 assert DIAG == [(0, 0), (1, 1)]
 
 ALT = ("Two Young diagrams. The left one is (4, 2, 1), with rows of 4, 2 and 1 boxes and a dashed diagonal line from "
-       "its top left corner. The right one is its reflection in the diagonal, (3, 2, 1, 1). In both, a dashed diagonal "
-       "line runs from the top left corner and the two boxes on the diagonal are tinted darker. An arrow from left to right is labeled with the reflection.")
+       "its top left corner. The right one is its reflection in the diagonal, (3, 2, 1, 1). In both, the two boxes on "
+       "the diagonal are tinted darker. An arrow from left to right is labeled with the reflection.")
 
 
 def draw(c, x0, lam, name):
