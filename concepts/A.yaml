@@ -5493,19 +5493,19 @@
 - id: polytabloid
   term:
     en: polytabloid
-    vi: đa bảng bộ
+    vi: polytabloid
   forms:
     en: [polytabloids]
-    vi: [các đa bảng bộ]
+    vi: [các polytabloid]
   home: A8/09-young-tableaux/02-ytab-specht
   prerequisites: [tabloid, permutation-sign, young-tableau]
 - id: specht-module
   term:
     en: Specht module
-    vi: mô-đun Specht
+    vi: môđun Specht
   forms:
     en: [Specht modules]
-    vi: [các mô-đun Specht]
+    vi: [các môđun Specht]
   home: A8/09-young-tableaux/02-ytab-specht
   prerequisites: [polytabloid, young-permutation-module, irreducible-representation]
 - id: garnir-relation
