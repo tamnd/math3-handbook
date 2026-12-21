@@ -2071,6 +2071,18 @@ D4 Chapter 6 (dependent random choice) chose these words. The registry gives l�
 | degenerate, $r$-degenerate; degeneracy | suy biến, $r$-suy biến; độ suy biến |
 | sum sets; additive combinatorics; density theorems | tập tổng; tổ hợp cộng tính; các định lý mật độ |
 
+D4 Chapter 7 (exposure martingales and the bounded differences inequality) chose these words. The registry gives martingale phơi bày (martingale phơi bày cạnh, martingale phơi bày đỉnh), hàm Lipschitz theo cạnh (hàm Lipschitz theo đỉnh), khoảng cách lồi, bất đẳng thức Talagrand and hàm có chứng nhận. The weight of a point of the cube is trọng số, as in Chapter 6, and whp stays as in the earlier chapters.
+
+| English | Vietnamese |
+|---|---|
+| bounded differences inequality; window; spread | bất đẳng thức hiệu bị chặn; cửa sổ; độ phân tán |
+| expose (a pair); pair indicator; filtration | làm lộ (một cặp); biến chỉ báo của cặp; bộ lọc |
+| clique number; independence number; spans a 3-colorable graph | số clique; số độc lập; cảm sinh một đồ thị tô được bằng 3 màu |
+| balls and bins; empty bin; isoperimetric inequality | bóng và hộp; hộp rỗng; bất đẳng thức đẳng chu |
+| certificate; median, integer median | chứng nhận; trung vị, trung vị nguyên |
+| longest increasing subsequence; patience sorting; pile | dãy con tăng dài nhất; sắp xếp patience; chồng |
+| edge disjoint cliques; mean effect; logarithmic Sobolev inequality | các clique rời nhau theo cạnh; ảnh hưởng trung bình; bất đẳng thức Sobolev logarit |
+
 ### 5.11 Type theory (F7)
 
 F7 Chapter 11 (identity types) chose these words. The registry gives kiểu đồng nhất, quy nạp đường, tiên đề K, mô hình grupoit, kiểu co rút được, tiên đề đơn trị, lý thuyết kiểu đồng luân, hàm khử and dạng chuẩn tắc. The kernel is nhân kiểm tra (registry proof-kernel); Chapters 1 to 10 still say hạt nhân in places, and the univalence axiom is tiên đề đơn trị.
