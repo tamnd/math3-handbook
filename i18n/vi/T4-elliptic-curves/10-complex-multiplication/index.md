@@ -1,7 +1,7 @@
 ---
 title: "Bước đầu về phép nhân phức"
 source: content/T4-elliptic-curves/10-complex-multiplication/index.md
-source_hash: "00000000"
+source_hash: "3a073d22"
 translator: agent
 reviewed_by: ""
 ---

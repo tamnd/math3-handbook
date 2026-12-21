@@ -1,7 +1,7 @@
 ---
 title: "Dàn, dạng và j"
 source: content/T4-elliptic-curves/10-complex-multiplication/04-cmul-j-values.md
-source_hash: "00000000"
+source_hash: "548df0bf"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ Gọi $E_2$ là $y^2 = x^3 - 35x - 98 = (x - 7)(x^2 + 7x + 14)$. Ở đây $c_4 
 
 Trong cả hai trường hợp, phần 1 của @thm:isog-endomorphism-classification cho $\alpha^2 - t\alpha + 2 = 0$ với $t^2 < 8$. Vậy $\mathbb{Z}[\alpha] = \mathcal{O}_{t^2 - 8}$, có biệt thức $-8$, $-7$ hoặc $-4$. Ba vành bậc hai ảo này có chuẩn dẫn 1, nên $\operatorname{End}(E_k) = \mathbb{Z}[\alpha]$ theo phần 2 của @thm:cmul-orders. Vì $h(-4) = 1$, đường cong duy nhất có vành tự đồng cấu $\mathbb{Z}[i]$ có $j = 1728$, theo @prop:cmul-forms-curves. Vậy mỗi $E_k$ có vành tự đồng cấu $\mathcal{O}_{-8}$ hoặc $\mathcal{O}_{-7}$.
 
-Vì $h(-8) = h(-7) = 1$, hai đường cong có các vành này có $j(\sqrt{-2})$ và $j((-1 + \sqrt{-7})/2)$, với $\sqrt{-2}$ và $(-1 + \sqrt{-7})/2$ là các nghiệm của $[1, 0, 2]$ và $[1, 1, 2]$. Các đường cong $E_1$ và $E_2$ không đẳng cấu, nên $\{8000, -3375\} = \{j(\sqrt{-2}), j((-1 + \sqrt{-7})/2)\}$. Với $\tau = \sqrt{-2}$, $q = e^{-2\pi\sqrt2}$ dương, và mọi số hạng của @eq:cmul-q-expansion đều dương. Vậy $j(\sqrt{-2}) > 0$, điều này cho $j(\sqrt{-2}) = 8000$. Cuối cùng, $j((1 + \sqrt{-7})/2) = j((-1 + \sqrt{-7})/2)$, vì $j(\tau + 1) = j(\tau)$.
+Vì $h(-8) = h(-7) = 1$, hai đường cong có các vành này có $j(\sqrt{-2})$ và $j((-1 + \sqrt{-7})/2)$, với các đối số là nghiệm của $[1, 0, 2]$ và $[1, 1, 2]$. Các đường cong $E_1$ và $E_2$ không đẳng cấu, nên $\{8000, -3375\} = \{j(\sqrt{-2}), j((-1 + \sqrt{-7})/2)\}$. Với $\tau = \sqrt{-2}$, $q = e^{-2\pi\sqrt2}$ dương, và mọi số hạng của @eq:cmul-q-expansion đều dương. Vậy $j(\sqrt{-2}) > 0$, điều này cho $j(\sqrt{-2}) = 8000$. Cuối cùng, $j((1 + \sqrt{-7})/2) = j((-1 + \sqrt{-7})/2)$, vì $j(\tau + 1) = j(\tau)$.
 :::
 
 ## Số lớp bằng một

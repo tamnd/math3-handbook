@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/T4-elliptic-curves/10-complex-multiplication/notes.md
-source_hash: "00000000"
+source_hash: "10007b9e"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Heegner giải bài toán số lớp bằng một vào năm 1952 [@heegner1952],
 
 ## Sách khác
 
-[@cox2013] kể toàn bộ câu chuyện, từ các dạng của Gauss tới lý thuyết trường các lớp và định lý Deuring, với các chứng minh mà ta trích dẫn. [@irelandrosen1990, Chapter 18] đếm điểm trên $y^2 = x^3 - x$ và $y^2 = x^3 + 1$ bằng các tổng Jacobi. [@washington2008, Chapter 10] trình bày phép nhân phức ở mức độ của chương này, với các ví dụ trên trường hữu hạn. [@silverman2009, Chapter VI] trình bày phía giải tích.
+[@cox2013] kể toàn bộ câu chuyện, từ các dạng của Gauss tới lý thuyết trường lớp và định lý Deuring, với các chứng minh mà ta trích dẫn. [@irelandrosen1990, Chapter 18] đếm điểm trên $y^2 = x^3 - x$ và $y^2 = x^3 + 1$ bằng các tổng Jacobi. [@washington2008, Chapter 10] trình bày phép nhân phức ở mức độ của chương này, với các ví dụ trên trường hữu hạn. [@silverman2009, Chapter VI] trình bày phía giải tích.
 
 ## Liên kết
 

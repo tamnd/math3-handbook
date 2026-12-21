@@ -1,7 +1,7 @@
 ---
 title: "Các đường cong có tự đồng cấu bổ sung"
 source: content/T4-elliptic-curves/10-complex-multiplication/01-cmul-examples.md
-source_hash: "00000000"
+source_hash: "6b95c3d3"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Các vành bậc hai ảo"
 source: content/T4-elliptic-curves/10-complex-multiplication/02-cmul-orders.md
-source_hash: "00000000"
+source_hash: "d4e65d4e"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ $$ \operatorname{Tr} \alpha = \alpha + \bar\alpha = 2r , \qquad N(\alpha) = \alp
 và $\alpha$ là một nghiệm của $x^2 - \operatorname{Tr}(\alpha)x + N(\alpha)$. Chuẩn có tính nhân.
 
 ::: definition def:cmul-order (Vành bậc hai ảo)
-Cho $K$ là một trường bậc hai ảo. Một **vành bậc hai ảo** trong $K$, tức một *order* trong trường bậc hai ảo $K$, là một vành con $\mathcal{O}$ của $K$, có cùng phần tử 1, đồng thời là một $\mathbb{Z}$-môđun tự do hạng 2.
+Cho $K$ là một trường bậc hai ảo. Một **vành bậc hai ảo** trong $K$, tức một *order* trong trường bậc hai ảo này, là một vành con $\mathcal{O}$ của $K$, có cùng phần tử 1, đồng thời là một $\mathbb{Z}$-môđun tự do hạng 2.
 :::
 
 Đây là nghĩa của “order” trong @thm:isog-endomorphism-classification với một trường có số chiều 2. Các ví dụ là $\mathbb{Z}[i]$ và $\mathbb{Z}[2i]$ trong $\mathbb{Q}(i)$, và $\mathbb{Z}[\omega]$ và $\mathbb{Z}[\sqrt{-3}]$ trong $\mathbb{Q}(\sqrt{-3})$.
