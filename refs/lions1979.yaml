@@ -1,0 +1,12 @@
+key: lions1979
+type: article
+authors: [Pierre-Louis Lions, Bertrand Mercier]
+title: Splitting algorithms for the sum of two nonlinear operators
+journal: SIAM Journal on Numerical Analysis
+volume: 16
+number: 6
+year: 1979
+pages: 964-979
+doi: 10.1137/0716071
+open: false
+note: Studies the forward-backward and the Douglas-Rachford splitting of the sum of two monotone operators. The proximal gradient method is the forward-backward splitting of a gradient and a subdifferential.

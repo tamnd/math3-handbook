@@ -1,0 +1,12 @@
+key: martinet1970
+type: article
+authors: [Bernard Martinet]
+title: Régularisation d'inéquations variationnelles par approximations successives
+journal: Revue française d'informatique et de recherche opérationnelle, Série rouge
+volume: 4
+number: R3
+year: 1970
+pages: 154-158
+doi: 10.1051/m2an/197004R301541
+open: true
+note: In French. A short note that proposes the proximal point method for variational inequalities.

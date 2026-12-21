@@ -1,0 +1,12 @@
+key: rockafellar1976
+type: article
+authors: [R. Tyrrell Rockafellar]
+title: Monotone operators and the proximal point algorithm
+journal: SIAM Journal on Control and Optimization
+volume: 14
+number: 5
+year: 1976
+pages: 877-898
+doi: 10.1137/0314056
+open: false
+note: Studies the proximal point method for maximal monotone operators, also with inexact steps, and proves its convergence. Applied to the dual of a convex program it gives the method of multipliers.
