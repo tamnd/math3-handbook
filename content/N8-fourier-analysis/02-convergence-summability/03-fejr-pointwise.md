@@ -2,13 +2,11 @@
 title: Convergence at a point
 ---
 
-This section gives three facts about the sequence $S_N f(\theta)$ at one point $\theta$. The first says that only the values of $f$ near $\theta$ matter. The second and the third give conditions on $f$ near $\theta$ under which the sequence converges.
-
-All three rest on the Riemann-Lebesgue lemma of Chapter 1: $\hat g(n) \to 0$ as $|n| \to \infty$ for every integrable $g$ on the circle. Taking the real and imaginary parts of $\hat g(\pm n)$, it gives $\int_{-\pi}^{\pi} g(t) \sin Nt \, dt \to 0$ and $\int_{-\pi}^{\pi} g(t) \cos Nt \, dt \to 0$ as $N \to \infty$.
+This section shows that $S_N f(\theta)$ depends only on $f$ near $\theta$, and gives two conditions near $\theta$ for convergence. All rest on the Riemann-Lebesgue lemma of Chapter 1: $\hat g(n) \to 0$ as $|n| \to \infty$ for integrable $g$. With $\hat g(\pm n)$ it gives $\int_{-\pi}^{\pi} g(t) \sin Nt \, dt \to 0$ and $\int_{-\pi}^{\pi} g(t) \cos Nt \, dt \to 0$ as $N \to \infty$.
 
 ## Localization
 
-The closed form of $D_N$ has a factor $\frac{1}{\sin(t/2)}$, which is bounded away from $t = 0$. The addition formula for the sine splits the rest:
+The addition formula for the sine splits the closed form of $D_N$:
 $$ D_N(t) = \frac{\sin Nt \cos \frac{t}{2} + \cos Nt \sin \frac{t}{2}}{\sin \frac{t}{2}} = \sin Nt \cot \frac{t}{2} + \cos Nt , \qquad 0 < |t| \le \pi . $$ {#eq:fejr-dirichlet-split}
 
 ::: proposition prop:fejr-localization (Localization)
@@ -26,7 +24,7 @@ $$ S_N f(\theta) - S_N g(\theta) = \frac{1}{2\pi} \int_{-\pi}^{\pi} h(\theta - t
 since $h(\theta - t) = 0$ for $|t| < \delta$. Part 1, applied to $t \mapsto h(\theta - t)$, shows that this tends to $0$.
 :::
 
-Part 2 is the **Riemann localization principle**, from Riemann's memoir on trigonometric series [@riemann1867]. It is surprising, because each coefficient $\hat f(n)$ depends on all the values of $f$. Whether the series converges at $\theta$, and to what, depends only on $f$ near $\theta$. @fig:fejr-localization shows it for the square wave $w$ and the function $g$ that is $1$ on $(\frac{\pi}{4}, \frac{3\pi}{4})$ and $0$ elsewhere.
+Part 2 is the **Riemann localization principle** [@riemann1867]. Each $\hat f(n)$ depends on all the values of $f$, but whether the series converges at $\theta$, and to what, depends only on $f$ near $\theta$. @fig:fejr-localization shows it for the square wave $w$ and the function $g$ that is $1$ on $(\frac{\pi}{4}, \frac{3\pi}{4})$ and $0$ elsewhere.
 
 ::: figure fig:fejr-localization {fig=n8-fejr-localization width=0.95}
 (a) The square wave $w$ and the function $g$ equal to $1$ on $(\frac{\pi}{4}, \frac{3\pi}{4})$, with $S_{20} w$ and $S_{20} g$. Near $\frac{\pi}{2}$ the two functions agree. (b) The difference $S_N w - S_N g$ for $N = 20$ and $N = 80$. Near $\frac{\pi}{2}$ it tends to $0$; elsewhere it tends to $w - g$.
@@ -49,12 +47,12 @@ $$ S_N f(\theta) - c = \frac{1}{2\pi} \int_{-\pi}^{\pi} G(t) \sin Nt \, dt + \fr
 and both integrals tend to $0$ by the Riemann-Lebesgue lemma.
 :::
 
-This is **Dini's test** [@dini1880]. The hypothesis asks that $f(\theta + t) + f(\theta - t)$ tend to $2c$ fast enough as $t \to 0$. For $c = f(\theta)$ it holds when $f$ is Lipschitz at $\theta$, that is $|f(\theta + t) - f(\theta)| \le K |t|$ for $|t| \le \eta$, with some $K$ and $\eta > 0$. Then $|\varphi(t)|/t \le 2K$ on $(0, \eta]$, and on $[\eta, \pi]$ the quotient is at most $|\varphi(t)|/\eta$, which is integrable. In particular the Fourier series converges to $f(\theta)$ at each point where $f$ is differentiable.
+This is **Dini's test** [@dini1880]. For $c = f(\theta)$ it holds when $f$ is Lipschitz at $\theta$, that is $|f(\theta + t) - f(\theta)| \le K |t|$ for $|t| \le \eta$, with some $K$ and $\eta > 0$. Then $|\varphi(t)|/t \le 2K$ on $(0, \eta]$, and on $[\eta, \pi]$ the quotient is at most $|\varphi(t)|/\eta$, which is integrable. So the series converges to $f(\theta)$ where $f$ is differentiable.
 
 ::: example ex:fejr-pointwise-waves (The square wave and the sawtooth)
 At a point $\theta \in (0, \pi)$ the square wave $w$ is constant near $\theta$, so $\varphi = 0$ near $t = 0$ for $c = 1$, and Dini's test gives $S_N w(\theta) \to 1$. For $\theta \in (-\pi, 0)$ the limit is $-1$. At $\theta = 0$, $w(t) + w(-t) = 0$ for $0 < t < \pi$, so $\varphi = 0$ for $c = 0$. At $\theta = \pi$, $w(\pi + t) = -1$ and $w(\pi - t) = 1$ for $0 < t < \pi$, so again $c = 0$ works.
 
-The sawtooth $v(\theta) = \theta$ on $(-\pi, \pi)$ is Lipschitz with $K = 1$ at each $\theta \in (-\pi, \pi)$, so $S_N v(\theta) \to \theta$. At $\theta = \pi$, $v(\pi + t) + v(\pi - t) = (t - \pi) + (\pi - t) = 0$ for $0 < t < \pi$. So both series converge at every point to the mean of the two one-sided limits, as Section 2.1 claimed. At $\theta = \frac{\pi}{2}$, @eq:fejr-sawtooth-sum gives Leibniz's series $2 (1 - \frac13 + \frac15 - \dots) = \frac{\pi}{2}$.
+The sawtooth $v(\theta) = \theta$ on $(-\pi, \pi)$ is Lipschitz with $K = 1$ at each $\theta \in (-\pi, \pi)$, so $S_N v(\theta) \to \theta$. At $\theta = \pi$, $v(\pi + t) + v(\pi - t) = (t - \pi) + (\pi - t) = 0$ for $0 < t < \pi$. So both series converge everywhere to the mean of the one-sided limits. At $\theta = \frac{\pi}{2}$, @eq:fejr-sawtooth-sum gives Leibniz's series $2 (1 - \frac13 + \frac15 - \dots) = \frac{\pi}{2}$.
 :::
 
 ## The test of Dirichlet and Jordan
@@ -91,7 +89,7 @@ with $M$ from @lem:fejr-dirichlet-integrals.
 Step 3: the limit. Let $\varepsilon > 0$. By Step 1 there is $\delta \in (0, \eta]$ with $\psi_1(\delta) \le \varepsilon$ and $\psi_2(\delta) \le \varepsilon$. Step 2, applied to $\psi_1$ and to $\psi_2$ on $[0, \delta]$, gives $\big| \frac{1}{2\pi} \int_0^\delta \varphi D_N \big| \le \frac{\varepsilon M}{\pi}$. Extend $\varphi$ to $[-\pi, 0)$ by $0$. Part 1 of @prop:fejr-localization gives $\int_\delta^\pi \varphi D_N \to 0$. So by @eq:fejr-symmetric, $\limsup_N |S_N f(\theta) - c| \le \frac{\varepsilon M}{\pi}$ for every $\varepsilon > 0$.
 :::
 
-This is the **Dirichlet-Jordan test**. Dirichlet proved it in 1829 for functions with finitely many maxima, minima and jumps [@dirichlet1829], and Jordan extended it to bounded variation in 1881, when he introduced the notion [@jordan1881]. For a complex valued $f$, apply the theorem to its real and imaginary parts. A function on the circle with bounded variation on $[-\pi, \pi]$ has bounded variation near every point, so its Fourier series converges everywhere to the mean of the two one-sided limits. The square wave and the sawtooth are of this kind.
+This is the **Dirichlet-Jordan test**. Dirichlet proved it in 1829 for functions with finitely many maxima, minima and jumps [@dirichlet1829], and Jordan extended it to bounded variation in 1881, when he introduced the notion [@jordan1881]. For a complex valued $f$, apply it to the real and imaginary parts. A function of bounded variation on $[-\pi, \pi]$, like the square wave, has a Fourier series that converges everywhere to the mean of the one-sided limits.
 
 ::: remark rem:fejr-dini-jordan (Neither test contains the other)
 Let $f(t) = 1/\log(2\pi/|t|)$ for $0 < |t| \le \pi$ and $f(0) = 0$. It is continuous, even, and increasing on $[0, \pi]$, so it has bounded variation, and the Dirichlet-Jordan test gives $S_N f(0) \to 0$. Dini's test fails at $0$ for every $c$: for $c = 0$, $\int_0 \frac{dt}{t \log(2\pi/t)}$ diverges like $\log \log \frac{2\pi}{t}$, and for $c \ne 0$ the quotient $|\varphi(t)|/t$ is near $2|c|/t$. In the other direction, $g(t) = t \sin \frac1t$ satisfies $|g(t)| \le |t|$, so Dini's test holds at $0$, but $g$ has unbounded variation on every interval $[0, \eta]$.

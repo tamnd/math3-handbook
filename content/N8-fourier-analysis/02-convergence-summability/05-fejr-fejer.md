@@ -2,7 +2,7 @@
 title: Fejér's theorem
 ---
 
-The partial sums of a Fourier series may fail to converge, but their averages behave better. The idea of averaging partial sums is older than Fourier analysis, and works for any series.
+The partial sums of a Fourier series may fail to converge, but their averages behave better.
 
 ::: definition def:fejr-cesaro-mean (Cesàro mean)
 Let $\sum_{n \ge 0} a_n$ be a series of complex numbers with the partial sums $s_N = a_0 + \dots + a_N$. Its **Cesàro mean** of order $N$ is
@@ -12,7 +12,7 @@ The series is Cesàro summable to $s$ if $\sigma_N \to s$. For an integrable $f$
 
 If $s_N \to s$, then $\sigma_N \to s$. Given $\varepsilon > 0$, choose $K$ with $|s_k - s| < \varepsilon$ for $k > K$. Then
 $$ |\sigma_N - s| \le \frac{1}{N + 1} \sum_{k=0}^{K} |s_k - s| + \varepsilon , $$
-and the first term tends to $0$ as $N \to \infty$. The converse fails: for Grandi's series $1 - 1 + 1 - \dots$ the partial sums are $1, 0, 1, 0, \dots$, and $\sigma_N \to \frac12$. So the Cesàro means assign sums to more series, with no conflict for the convergent ones.
+and the first term tends to $0$. The converse fails: for Grandi's series $1 - 1 + 1 - \dots$ the partial sums are $1, 0, 1, 0, \dots$, and $\sigma_N \to \frac12$.
 
 ## The Fejér kernel
 
@@ -44,7 +44,7 @@ At $t = 0$, part 2 gives $\sum_n \big( 1 - \frac{|n|}{N + 1} \big) = (2N + 1) - 
 Part 4. Part 3 shows $F_N \ge 0$, and the mean is the coefficient of $e^{i0t}$ in part 2, which is $1$. By part 2 and the triangle inequality, $F_N(t) \le F_N(0) = N + 1$. By part 3, $\sin^2 \le 1$ in the numerator, and $|\sin \frac{t}{2}| \ge \frac{|t|}{\pi}$ for $|t| \le \pi$, which gives the second bound.
 :::
 
-@fig:fejr-fejer compares the two kernels. The Fejér kernel has no negative values, and its side waves have the height about $\frac{1}{(N + 1) \sin^2(t/2)}$, which tends to $0$.
+@fig:fejr-fejer compares the two kernels. The side waves of $F_N$ are positive and tend to $0$.
 
 ::: figure fig:fejr-fejer {fig=n8-fejr-fejer width=0.95}
 The Dirichlet kernel $D_N$ (thin) and the Fejér kernel $F_N$ (thick) for (a) $N = 5$ and (b) $N = 10$. The peaks are $2N + 1$ and $N + 1$. The Fejér kernel is positive, and away from $0$ it is small.
@@ -66,23 +66,23 @@ $$ \int_{\delta \le |t| \le \pi} F_N(t) \, dt \le \frac{2\pi}{(N + 1) \sin^2 (\d
 Each $F_N$ is even. Parts 2, 3 and 4 of @thm:fejr-good-kernel give parts 1, 2 and 3.
 :::
 
-This is **Fejér's theorem**. Lipót Fejér proved it in 1900, while still a student [@fejer1900]. No condition beyond continuity is needed, in contrast with the tests of Section 2.3. The theorem has three consequences, each a few lines long.
+This is **Fejér's theorem** [@fejer1900]. It needs no condition beyond continuity, unlike the tests of Section 2.3. It has three consequences.
 
-First, the trigonometric polynomials are dense in $C(\mathbb{T})$. Indeed by part 2 of @prop:fejr-fejer-formula,
+First, the trigonometric polynomials are dense in $C(\mathbb{T})$, since by part 2 of @prop:fejr-fejer-formula
 $$ \sigma_N f(\theta) = \sum_{n=-N}^{N} \Big( 1 - \frac{|n|}{N + 1} \Big) \hat f(n) e^{in\theta} $$ {#eq:fejr-fejer-mean}
-is a trigonometric polynomial of degree at most $N$, and it is real when $f$ is real. This is a constructive proof of @cor:sw-trigonometric. N3 Section 14.5 deduced that corollary from the Stone-Weierstrass theorem and promised the present proof, and N3 Section 14.8 recalled the promise.
+is a trigonometric polynomial of degree at most $N$, real when $f$ is real. This is the constructive proof of @cor:sw-trigonometric promised in N3 Sections 14.5 and 14.8, where it came from the Stone-Weierstrass theorem.
 
 Second, a function is determined by its coefficients. If $f \in L^1(\mathbb{T})$ and $\hat f(n) = 0$ for every $n$, then $\sigma_N f = 0$ for every $N$, and part 2 with $p = 1$ gives $\lVert f \rVert_1 = 0$, so $f = 0$ almost everywhere.
 
-Third, let $f$ be bounded and continuous at $\theta$. If the series converges at $\theta$, then its sum is $f(\theta)$. The Cesàro means of a convergent sequence tend to its limit, and by part 1 of @thm:fejr-good-kernel these means tend to $f(\theta)$.
+Third, if $f$ is bounded and continuous at $\theta$ and the series converges at $\theta$, then its sum is $f(\theta)$, since the Cesàro means tend to $f(\theta)$ by part 1 of @thm:fejr-good-kernel.
 
 ::: remark rem:fejr-two-proofs (Two proofs of Fejér's theorem)
-N7 Section 5.2 proved part 1 by the Banach-Steinhaus theorem. The maps $\sigma_N$ on $C(\mathbb{T})$ have the norm $1$, since $F_N \ge 0$ has mean $1$. On trigonometric polynomials $\sigma_N P \to P$ by @eq:fejr-fejer-mean. Since these are dense, @thm:omap-banach-steinhaus gives $\sigma_N f \to f$ for every continuous $f$. That proof needs the density, which came from N3. The proof here does not, and it gives the density as a consequence. Both proofs use the same fact, that $F_N$ is positive with mean $1$. The direct proof also gives convergence at points and in $L^p$, and with more care a rate of convergence (@exr:fejr-rate).
+N7 Section 5.2 proved part 1 by the Banach-Steinhaus theorem. The maps $\sigma_N$ on $C(\mathbb{T})$ have the norm $1$, since $F_N \ge 0$ has mean $1$, and $\sigma_N P \to P$ for trigonometric polynomials $P$ by @eq:fejr-fejer-mean. Since these are dense, @thm:omap-banach-steinhaus gives $\sigma_N f \to f$. That proof needs the density from N3; the proof here gives it. The direct proof also gives convergence at points, in $L^p$, and a rate (@exr:fejr-rate).
 :::
 
 ## Lebesgue points
 
-The second bound of part 4 of @prop:fejr-fejer-formula says that $F_N$ is at most $N + 1$ near $0$ and decays like $t^{-2}$ away from $0$. This is the shape of the kernels in N6, and it gives convergence at every Lebesgue point. Extend $f$ from $[-\pi, \pi)$ to a periodic function on $\mathbb{R}$, which is locally integrable; a point $\theta$ is a Lebesgue point of $f$ if it is one of this extension in the sense of @def:ldiff-lebesgue-point.
+By part 4 of @prop:fejr-fejer-formula, $F_N$ is at most $N + 1$ and decays like $t^{-2}$, the shape of the kernels in N6. This gives convergence at Lebesgue points. Extend $f$ from $[-\pi, \pi)$ to a periodic function on $\mathbb{R}$, which is locally integrable; a point $\theta$ is a Lebesgue point of $f$ if it is one of this extension in the sense of @def:ldiff-lebesgue-point.
 
 ::: corollary cor:fejr-lebesgue-points (Convergence at Lebesgue points)
 Let $f \in L^1(\mathbb{T})$. At every Lebesgue point $\theta$ of $f$, $\sigma_N f(\theta) \to f(\theta)$. So $\sigma_N f \to f$ almost everywhere.
@@ -103,7 +103,7 @@ So $\limsup_N |\sigma_N f(\theta) - f(\theta)| \le (\frac{1}{\pi} + 4\pi) \varep
 :::
 
 ::: remark rem:fejr-maximal (The maximal Fejér mean)
-The same splitting, with $|f(\theta - t)|$ in place of $|f(\theta - t) - f(\theta)|$ and the shells continued up to $\pi$, gives $\sup_N |\sigma_N f(\theta)| \le (\frac{1}{\pi} + 4\pi) \, Mg(\theta)$ for $|\theta| \le \pi$. Here $Mg$ is the maximal function of N6 for $g$, the periodic $f$ times the indicator of $[-2\pi, 2\pi]$. By @thm:ldiff-maximal-inequality, $\sup_N |\sigma_N f|$ exceeds $\alpha$ only on a set of measure at most $\frac{C}{\alpha} \lVert f \rVert_1$. N6 derived the differentiation theorem from such a bound, and the same scheme proves the corollary without Lebesgue points.
+The same splitting, with $|f(\theta - t)|$ in place of $|f(\theta - t) - f(\theta)|$, gives $\sup_N |\sigma_N f(\theta)| \le (\frac{1}{\pi} + 4\pi) \, Mg(\theta)$ for $|\theta| \le \pi$, where $Mg$ is the maximal function of N6 for $g$, the periodic $f$ times the indicator of $[-2\pi, 2\pi]$. With @thm:ldiff-maximal-inequality, the scheme of N6 proves the corollary without Lebesgue points.
 :::
 
 ::: check chk:fejr-fejer
