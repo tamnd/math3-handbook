@@ -111,4 +111,4 @@ This exercise completes the proof of @thm:change-of-variables. The formula with 
 - The map $(u, v) \mapsto (e^u \cos v, e^u \sin v)$ has a Jacobian determinant that is never 0, but it is not one to one. Which hypothesis of the theorem does it break, and what goes wrong in the formula if you ignore it?
 - The unit ball in $\mathbb{R}^{20}$ fills less than one part in ten million of the cube around it. Talk about what this means for a computer that searches a space of 20 parameters by random points.
 - Teach the factor $r$ in $dA = r \, dr \, d\theta$ to someone who knows only Cartesian coordinates, with a drawing of a polar rectangle.
-- A small project: write a program that computes the area of an ellipse, the volume of a ball and the integral of $e^{-x^2 - y^2}$ over a disc by Monte Carlo, and show the results next to the exact values of this chapter.
+- A small project: write a program that computes the area of an ellipse, the volume of a ball and the integral of $e^{-x^2 - y^2}$ over a disc by Monte Carlo. Show the results next to the exact values of this chapter.

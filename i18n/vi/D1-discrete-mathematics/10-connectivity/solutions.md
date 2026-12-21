@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/D1-discrete-mathematics/10-connectivity/solutions.md
-source_hash: "df2aba69"
+source_hash: "d0650a19"
 translator: agent
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ Giả sử $uv$ là một cầu, và cho $H$ là thành phần liên thông ch�
 
 ::: solution exr:conn-bfs-maze
 1. Lối đi ngắn nhất có 20 bước.
-2. Có 50 ô trống, và từ `S` có thể tới được tất cả các ô đó. Có hai ô xa nhất, với khoảng cách 24: ngõ cụt ở hàng 5 và cột 9, và ô ở hàng 7 và cột 7, với hàng và cột được đánh số từ 0 ở góc trên bên trái.
+2. Có 50 ô trống, và từ `S` có thể tới được tất cả các ô đó. Đánh số các hàng và các cột từ 0 ở góc trên bên trái. Có hai ô xa nhất, với khoảng cách 24: ngõ cụt ở hàng 5 và cột 9, và ô ở hàng 7 và cột 7.
 3. Với thứ tự của các danh sách mà `Maze` dựng ra, đường đi theo các đỉnh cha của tìm kiếm theo chiều sâu có độ dài 28. Cây tìm kiếm theo chiều sâu ghi lại lối đi đầu tiên mà phép tìm kiếm đã đi để tới mỗi ô, và không có gì trong phép tìm kiếm làm cho lối đi này ngắn. Mê cung có những vòng hành lang, và phép tìm kiếm đi theo phía dài của một vòng như thế.
 :::
 

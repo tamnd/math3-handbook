@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N2-multivariable-calculus/11-change-of-variables/exercises.md
-source_hash: "a77f3570"
+source_hash: "185586dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -115,4 +115,4 @@ Bài tập này hoàn thành chứng minh của @thm:change-of-variables. Công 
 - Ánh xạ $(u, v) \mapsto (e^u \cos v, e^u \sin v)$ có định thức Jacobi không bao giờ bằng 0, nhưng nó không phải là đơn ánh. Nó vi phạm giả thiết nào của định lý, và điều gì sai trong công thức nếu bạn bỏ qua giả thiết đó?
 - Quả cầu đơn vị trong $\mathbb{R}^{20}$ chiếm ít hơn một phần mười triệu hình lập phương bao quanh nó. Hãy thảo luận điều này có ý nghĩa gì đối với một máy tính tìm kiếm trong một không gian 20 tham số bằng các điểm ngẫu nhiên.
 - Hãy giảng về thừa số $r$ trong $dA = r \, dr \, d\theta$ cho một người chỉ biết tọa độ Descartes, kèm theo hình vẽ một hình chữ nhật cực.
-- Một dự án nhỏ: viết một chương trình tính diện tích của một elip, thể tích của một quả cầu và tích phân của $e^{-x^2 - y^2}$ trên một hình tròn bằng phương pháp Monte Carlo, và trình bày kết quả bên cạnh các giá trị đúng của chương này.
+- Một dự án nhỏ: viết một chương trình tính diện tích của một elip, thể tích của một quả cầu và tích phân của $e^{-x^2 - y^2}$ trên một hình tròn bằng phương pháp Monte Carlo. Hãy trình bày kết quả bên cạnh các giá trị đúng của chương này.

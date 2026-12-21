@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/A2-advanced-linear-algebra/00-front/01-a2-how-to-use.md
-source_hash: "c3d25fd8"
+source_hash: "4f46c3d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Học xong cuốn sách, bạn có thể:
 
 ## Cuốn sách này dành cho ai
 
-Cuốn sách dành cho sinh viên ở nửa sau năm thứ nhất đại học đã học xong A1 Đại số tuyến tính. Sách cũng dành cho người lớn tự học và muốn có phần đại số tuyến tính mà phần còn lại của toán học dùng đến. Đây là cuốn sách cuối cùng của năm thứ nhất. A6 Môđun, C1 Giải tích số, N4 Phương trình vi phân thường và N7 Giải tích hàm bắt đầu từ nó, còn A3 Nhóm và A4 Vành dùng nó liên tục.
+Cuốn sách dành cho sinh viên ở nửa sau năm thứ nhất đại học đã học xong A1 Đại số tuyến tính. Sách cũng dành cho người lớn tự học và muốn có phần đại số tuyến tính mà phần còn lại của toán học dùng đến. Đây là cuốn sách cuối cùng của năm thứ nhất. A4 Vành, A6 Môđun, C1 Giải tích số, N4 Phương trình vi phân thường và N7 Giải tích hàm bắt đầu từ nó, và @sec:a2-where-next nói mỗi cuốn sách về sau dùng những gì.
 
 Bạn cần toàn bộ A1, và các chứng minh của F1 Chứng minh: quy nạp, tập hợp và hàm số, quan hệ tương đương, và tập đếm được. Chương 13 còn dùng dãy số và chuỗi số của N1 Giải tích. Hãy làm bài kiểm tra @sec:a2-are-you-ready trước. Bài này mất khoảng 40 phút. Mỗi đáp án nêu tên mục của A1 hay F1 dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 

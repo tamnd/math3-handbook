@@ -88,10 +88,10 @@ For the weather chain with $\delta = 10^{-12}$, the method stops after 35 steps,
 
 ## Infinite state spaces
 
-On an infinite set $S$ an irreducible chain need not have a stationary law. The simple random walk on $\mathbb{Z}$ has none. Equation @eq:markov-stationary for it reads $\pi(j) = \frac12 \pi(j - 1) + \frac12 \pi(j + 1)$, so $\pi(j + 1) - \pi(j) = \pi(j) - \pi(j - 1)$: the differences are constant, and $\pi(j) = a + bj$. A law is nonnegative for all $j$, so $b = 0$, and then $\sum_j \pi(j)$ is 0 or $\infty$, never 1. The general answer is this: an irreducible chain on a countable set has a stationary law if and only if its states are positive recurrent, and then the law is unique and given by @eq:markov-kac [@norris1997]. The walk on $\mathbb{Z}$ is null recurrent (@ex:markov-walk-null), and this is why it has no stationary law.
+On an infinite set $S$ an irreducible chain need not have a stationary law. The simple random walk on $\mathbb{Z}$ has none. Equation @eq:markov-stationary for it reads $\pi(j) = \frac12 \pi(j - 1) + \frac12 \pi(j + 1)$, so $\pi(j + 1) - \pi(j) = \pi(j) - \pi(j - 1)$. So the differences are constant, and $\pi(j) = a + bj$. A law is nonnegative for all $j$, so $b = 0$, and then $\sum_j \pi(j)$ is 0 or $\infty$, never 1. The general answer is this. An irreducible chain on a countable set has a stationary law if and only if its states are positive recurrent. Then the law is unique and given by @eq:markov-kac [@norris1997]. The walk on $\mathbb{Z}$ is null recurrent (@ex:markov-walk-null), and this is why it has no stationary law.
 
 ::: pitfall pit:markov-stationary-not-limit
-A stationary law need not be a limit. The Ehrenfest chain has the stationary law $\frac18(1, 3, 3, 1)$ for $M = 3$, but from the state 0 the law of $X_n$ does not converge: at even times the chain is in $\{0, 2\}$, and at odd times in $\{1, 3\}$. Also, a reducible chain can have many stationary laws. In the chain of @ex:markov-classes, the point mass at 5 is stationary, and so is the uniform law on $\{3, 4\}$.
+A stationary law need not be a limit. The Ehrenfest chain has the stationary law $\frac18(1, 3, 3, 1)$ for $M = 3$, but from the state 0 the law of $X_n$ does not converge. At even times the chain is in $\{0, 2\}$, and at odd times in $\{1, 3\}$. Also, a reducible chain can have many stationary laws. In the chain of @ex:markov-classes, the point mass at 5 is stationary, and so is the uniform law on $\{3, 4\}$.
 :::
 
 ::: check chk:markov-stationary

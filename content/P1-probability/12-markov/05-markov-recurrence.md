@@ -97,7 +97,7 @@ Dimension 2. Turn the plane by $45°$: for the position $(x, y)$ let $u = x + y$
 $$ P^{2n}(0, 0) = a_n^2 \ge \frac{1}{4n} . $$
 The harmonic series diverges, so 0 is recurrent.
 
-Dimension 3, a sketch. A walk of $2n$ steps returns to 0 when it has $i$ steps in each direction of the first axis, $j$ in each direction of the second and $k$ in each direction of the third, with $i + j + k = n$. Count these walks with multinomial coefficients:
+Dimension 3, a sketch. A walk of $2n$ steps returns to 0 when its steps along each axis cancel. So it has $i$ steps in each direction of the first axis, $j$ in each direction of the second and $k$ in each direction of the third, with $i + j + k = n$. Count these walks with multinomial coefficients:
 $$ P^{2n}(0, 0) = \sum_{i + j + k = n} \frac{(2n)!}{(i! \, j! \, k!)^2} \, 6^{-2n} = a_n \sum_{i + j + k = n} \left( \frac{n!}{i! \, j! \, k!} 3^{-n} \right)^2 . $$
 The numbers $q_{ijk} = \frac{n!}{i! j! k!} 3^{-n}$ are the probabilities of a law, the counts of $n$ balls thrown into 3 boxes, so they add up to 1. Hence the sum of their squares is at most their largest value $Q_n$. With Stirling's formula, the largest value is near $i = j = k = \frac{n}{3}$, and $Q_n \le \frac{c}{n}$ for a constant $c$. So $P^{2n}(0, 0) \le a_n \frac{c}{n} \le \frac{c}{n^{3/2}}$, and the series converges by @prop:p-series. So 0 is transient.
 :::

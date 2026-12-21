@@ -1,7 +1,7 @@
 ---
 title: Trường góc và số vòng quấn
 source: content/N2-multivariable-calculus/12-line-integrals/06-li-winding.md
-source_hash: "051cb0fa"
+source_hash: "3fd92f41"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Cho $U = \mathbb{R}^2 \setminus \{(x, 0) : x \le 0\}$ là mặt phẳng bỏ đi
 :::
 
 ::: proof
-Tập $U$ mở và hình sao đối với $(1, 0)$: một đoạn thẳng từ $(1, 0)$ đến một điểm của $U$ chỉ có thể gặp trục $x$ tại điểm đầu của nó, hoặc nó nằm trên nửa dương của trục $x$. Theo @thm:poincare-lemma, $\mathbf{A}$ có một hàm thế $f$ trên $U$, và ta có thể chọn $f(1, 0) = 0$. Theo @thm:conservative-iff-path-independent, ta có thể tính $f(r\cos\theta, r\sin\theta)$ dọc theo một đường cong bất kỳ trong $U$ xuất phát từ $(1, 0)$. Đi dọc theo trục $x$ từ $(1, 0)$ đến $(r, 0)$, ở đó $\mathbf{A} = (0, 1/x)$ trực giao với đường đi, nên tích phân bằng 0. Rồi đi dọc theo cung $(r\cos s, r\sin s)$ từ $s = 0$ đến $s = \theta$, cung này nằm trong $U$ vì $|\theta| < \pi$. Trên cung, hàm dưới dấu tích phân bằng 1, như trong @eq:li-angle-circle, nên tích phân này bằng $\theta$. Do đó $f = \theta$, và $\theta$ thuộc lớp $C^1$ với $\nabla \theta = \mathbf{A}$.
+Tập $U$ mở và hình sao đối với $(1, 0)$. Thật vậy, một đoạn thẳng từ $(1, 0)$ đến một điểm của $U$ chỉ có thể gặp trục $x$ tại điểm đầu của nó, hoặc nó nằm trên nửa dương của trục $x$. Theo @thm:poincare-lemma, $\mathbf{A}$ có một hàm thế $f$ trên $U$, và ta có thể chọn $f(1, 0) = 0$. Theo @thm:conservative-iff-path-independent, ta có thể tính $f(r\cos\theta, r\sin\theta)$ dọc theo một đường cong bất kỳ trong $U$ xuất phát từ $(1, 0)$. Đi dọc theo trục $x$ từ $(1, 0)$ đến $(r, 0)$, ở đó $\mathbf{A} = (0, 1/x)$ trực giao với đường đi, nên tích phân bằng 0. Rồi đi dọc theo cung $(r\cos s, r\sin s)$ từ $s = 0$ đến $s = \theta$, cung này nằm trong $U$ vì $|\theta| < \pi$. Trên cung, hàm dưới dấu tích phân bằng 1, như trong @eq:li-angle-circle, nên tích phân này bằng $\theta$. Do đó $f = \theta$, và $\theta$ thuộc lớp $C^1$ với $\nabla \theta = \mathbf{A}$.
 :::
 
 Cùng lập luận đó dùng được trên mặt phẳng bỏ đi một nửa đường thẳng đóng bất kỳ xuất phát từ gốc tọa độ, với góc được đo trong một khoảng thích hợp có độ dài $2\pi$. Vậy gần mỗi điểm của $\mathbb{R}^2 \setminus \{\mathbf{0}\}$, trường góc là gradient của một hàm góc.

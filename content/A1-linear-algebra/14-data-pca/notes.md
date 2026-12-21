@@ -14,7 +14,7 @@ PCA spread with the computer. Since the 1970s the SVD of the centred data, compu
 
 The statistics of PCA belong to the volumes on probability and statistics. There the data are a sample from a random vector, $S$ estimates its covariance matrix, and the question becomes how far the computed directions are from the true ones. The factor $1/(N - 1)$ of @def:sample-covariance gets its reason there.
 
-The volume on numerical linear algebra treats the SVD of large data matrices. It gives the method of Golub and Kahan, methods for sparse matrices, and the randomized methods of Chapter 13 that compute only the first $k$ directions. Many methods of machine learning start from PCA, or change one of its parts. Kernel PCA replaces the dot products of the samples by another function, and so finds some of the curved structure of @fig:pca-fails. Robust PCA splits the data into a matrix of low rank and a few large errors, against the outliers of the same figure. Factor analysis, a relative from psychology, adds a separate error to each feature.
+The volume on numerical linear algebra treats the SVD of large data matrices. It gives the method of Golub and Kahan, methods for sparse matrices, and the randomized methods of Chapter 13 that compute only the first $k$ directions. Many methods of machine learning start from PCA, or change one of its parts. Kernel PCA replaces the dot products of the samples by another function, and so finds some of the curved structure of @fig:pca-fails. Principal component pursuit splits the data into a matrix of low rank and a few large errors, against the outliers of the same figure. Factor analysis, a relative from psychology, adds a separate error to each feature.
 
 ## Other books
 
