@@ -1,7 +1,7 @@
 ---
 title: Chuẩn ma trận
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/03-cond-matrix-norms.md
-source_hash: "dcca349f"
+source_hash: "020441d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ A2 đã định nghĩa [[operator-norm|chuẩn toán tử]] của một ma trậ
 $$ \lVert A \rVert = \max_{x \ne 0} \frac{\lVert Ax \rVert}{\lVert x \rVert} . $$ {#eq:cond-operator-norm}
 Với chuẩn $p$ ở cả hai phía, ta viết $\lVert A \rVert_p$. Các công thức của A2 đúng cho ma trận chữ nhật với cùng các chứng minh: $\lVert A \rVert_1$ là tổng cột lớn nhất của $|A|$, $\lVert A \rVert_\infty$ là tổng hàng lớn nhất, và $\lVert A \rVert_2 = \sigma_1(A)$. Ở đây $|A|$ là ma trận các môđun $|a_{ij}|$. Vì các tổng cột của $A$ là các tổng hàng của $A^*$, nên $\lVert A \rVert_1 = \lVert A^* \rVert_\infty$.
 
-Các ma trận hạng một có một chuẩn toán tử đơn giản, và ta dùng nó vài lần trong chương này.
+Các ma trận hạng một có một chuẩn toán tử đơn giản.
 
 ::: lemma lem:cond-rank-one (Chuẩn của một ma trận hạng một)
 Cho $a \in F^m$ và $b \in F^n$, với các chuẩn trên $F^n$ và $F^m$ và chuẩn đối ngẫu $\lVert \cdot \rVert_D$ của chuẩn trên $F^n$. Khi đó $\lVert a b^* \rVert = \lVert a \rVert \, \lVert b \rVert_D$.
@@ -102,7 +102,7 @@ for steps = 1; steps <= maxit; steps++ {
 
 ## Chuẩn bất biến unita
 
-Chuẩn 2 và chuẩn Frobenius không thay đổi khi $A$ được nhân với một ma trận unita. Các chuẩn này chỉ nhìn thấy các giá trị kỳ dị.
+Chuẩn 2 và chuẩn Frobenius không thay đổi khi $A$ được nhân với một ma trận unita.
 
 ::: definition def:cond-unitarily-invariant (Chuẩn bất biến unita)
 Một chuẩn trên các ma trận $m \times n$ là **bất biến unita** nếu $\lVert UAV \rVert = \lVert A \rVert$ với mọi $A$ và mọi ma trận unita $U$ cấp $m$ và $V$ cấp $n$.

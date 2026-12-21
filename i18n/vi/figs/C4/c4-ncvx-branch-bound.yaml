@@ -1,0 +1,8 @@
+# The labels of figs/C4/c4-ncvx-branch-bound.py in Vietnamese.
+"(a)~the relaxation and the first branching": "(a)~phép nới lỏng và lần phân nhánh đầu tiên"
+"95/4, branch": "95/4, nhánh"
+"23, integer": "23, nguyên"
+"70/3, branch": "70/3, nhánh"
+"45/2, bound": "45/2, bị loại"
+"infeasible": "vô nghiệm"
+"(b)~the tree, explored depth first": "(b)~cây, duyệt theo chiều sâu"

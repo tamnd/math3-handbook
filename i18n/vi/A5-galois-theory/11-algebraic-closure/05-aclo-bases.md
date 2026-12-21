@@ -1,12 +1,12 @@
 ---
 title: Cơ sở siêu việt và bậc siêu việt
 source: content/A5-galois-theory/11-algebraic-closure/05-aclo-bases.md
-source_hash: "5b7c44c0"
+source_hash: "5807e2f1"
 translator: agent
 reviewed_by: ""
 ---
 
-Một cơ sở của một không gian vectơ là một tập độc lập sinh ra không gian. Một cơ sở siêu việt là một tập độc lập đại số mà trên nó toàn bộ trường là đại số. Mục này chứng minh rằng cơ sở siêu việt tồn tại, rằng mọi cơ sở siêu việt có cùng lực lượng, và tính lực lượng đó trong các ví dụ.
+Cơ sở siêu việt là khái niệm tương tự của cơ sở của một không gian vectơ. Mục này chứng minh rằng cơ sở siêu việt tồn tại, rằng mọi cơ sở siêu việt có cùng lực lượng, và tính lực lượng đó trong các ví dụ.
 
 ## Cơ sở siêu việt
 
@@ -43,7 +43,7 @@ Nếu $m > n$, phép quy nạp đi tới $k = n$, và $B_n = \{c_1, \dots, c_n\}
 Bây giờ cho $B$ và $C$ là các cơ sở siêu việt vô hạn. Mỗi $b \in B$ đại số trên $K(C)$, nên nó đại số trên $K(C_b)$ với một tập hữu hạn $C_b \subseteq C$. Đặt $C' = \bigcup_{b \in B} C_b$. Khi đó $B \subseteq \operatorname{cl}(C')$, nên $L$ đại số trên $K(C')$. Nếu có một $c \in C$ không nằm trong $C'$ thì $c$ sẽ đại số trên $K(C')$, trái với tính độc lập của $C$. Vậy $C = C'$ là một hợp của $|B|$ tập hữu hạn, và $|C| \leq |B| \cdot \aleph_0$ theo @thm:crd-union-bound. Vì $B$ vô hạn, $|B| \cdot \aleph_0 = |B|$ (@prop:crd-max), nên $|C| \leq |B|$. Theo tính đối xứng, $|B| \leq |C|$, và $|B| = |C|$ theo định lý Schröder-Bernstein (@thm:schroeder-bernstein).
 :::
 
-Phần 1 nói nhiều hơn sự tồn tại. Mọi tập độc lập đại số đều mở rộng được thành một cơ sở siêu việt, và mọi tập mà trên nó $L$ đại số đều chứa một cơ sở siêu việt. Đây là hai nửa của @thm:fld-basis-exists cho các không gian vectơ.
+Phần 1 là tương tự của @thm:fld-basis-exists cho các không gian vectơ.
 
 ## Tính bậc
 
@@ -56,9 +56,9 @@ Phần 1 nói nhiều hơn sự tồn tại. Mọi tập độc lập đại s�
 6. Trường hàm của đường tròn (@prop:aclo-circle) là $\mathbb{Q}(x, y)$ với $x$ siêu việt và $y^2 = 1 - x^2$. Bậc siêu việt của nó là 1, với cơ sở $\{x\}$.
 :::
 
-Ví dụ thứ ba xuất hiện dưới nhiều dạng. Nếu $L$ được sinh bởi $n$ phần tử và có bậc siêu việt $n$ thì $n$ phần tử đó là một cơ sở, theo phần 1 của định lý. Nếu $L$ được sinh bởi $n$ phần tử thì bậc siêu việt của nó không quá $n$.
+Theo phần 1 của định lý, nếu $L$ được sinh bởi $n$ phần tử thì bậc siêu việt của nó không quá $n$, và nếu bậc đó bằng $n$ thì $n$ phần tử đó là một cơ sở.
 
-Ở đặc số 0, có một phép thử thực tế. Các đa thức $f_1, \dots, f_m \in K[x_1, \dots, x_n]$ độc lập đại số đúng khi ma trận Jacobi $J = (\partial f_i/\partial x_j)$ của chúng có hạng $m$ trên $K(x_1, \dots, x_n)$.
+Ở đặc số 0, có một phép thử thực tế dùng ma trận Jacobi $J = (\partial f_i/\partial x_j)$.
 
 ::: remark rem:aclo-jacobian (Tiêu chuẩn Jacobi)
 Cho $K$ có đặc số 0 và $f_1, \dots, f_m \in K[x_1, \dots, x_n]$. Khi đó $\operatorname{trdeg}_K K(f_1, \dots, f_m)$ bằng hạng của ma trận Jacobi $J$ trên $K(x_1, \dots, x_n)$. Ta không chứng minh điều này ở đây. Một chiều là quy tắc dây chuyền. Giả sử $F(f_1, \dots, f_m) = 0$ với một $F$ khác không có bậc nhỏ nhất. Khi đó vectơ $(\partial F/\partial y_i)(f_1, \dots, f_m)$ khác không, và nhân nó vào bên trái $J$ thì được không. Hạng của $J$ tại một điểm không vượt quá hạng của nó trên $K(x_1, \dots, x_n)$, với dấu bằng tại mọi điểm nằm ngoài một siêu mặt thực sự. Vậy hạng lớn nhất tại một vài điểm ngẫu nhiên cho bậc với xác suất cao.
@@ -189,7 +189,7 @@ Cho $L$ và $L'$ là các trường đóng đại số có cùng đặc số, v�
 Cho $B$ và $B'$ là các cơ sở siêu việt của $L/k$ và $L'/k$, và cho $\beta \colon B \to B'$ là một song ánh. Vì $B$ và $B'$ độc lập đại số, $\beta$ mở rộng thành một đẳng cấu $\sigma \colon k(B) \to k(B')$, như trong phần thảo luận sau @def:aclo-independent. Bây giờ $L$ đại số trên $k(B)$ và đóng đại số, nên nó là một bao đóng đại số của $k(B)$. Tương tự, $L'$ là một bao đóng đại số của $k(B')$, và do đó của $k(B)$ thông qua $\sigma$. Theo @thm:aclo-uniqueness, $\sigma$ mở rộng thành một đẳng cấu $L \to L'$.
 :::
 
-Với $\mathbb{C}$, bậc siêu việt trên $\mathbb{Q}$ là lực lượng của $\mathbb{R}$. Một cơ sở siêu việt $B$ không thể đếm được: nếu đếm được thì $\mathbb{Q}(B)$ sẽ đếm được, và các phần tử đại số trên nó cũng vậy, theo chứng minh của @prop:aclo-countable. Bao đóng đại số của $\mathbb{Q}(B)$ bên trong $\mathbb{C}$ là toàn bộ $\mathbb{C}$, nên $B$ không đếm được. Một phép đếm cùng loại nhưng chặt hơn cho $|B| = |\mathbb{R}|$.
+Với $\mathbb{C}$, bậc siêu việt trên $\mathbb{Q}$ là lực lượng của $\mathbb{R}$. Một cơ sở siêu việt $B$ không thể đếm được: nếu đếm được thì $\mathbb{Q}(B)$ sẽ đếm được, và các phần tử đại số trên nó cũng vậy, theo chứng minh của @prop:aclo-countable, nhưng các phần tử này là toàn bộ $\mathbb{C}$. Một phép đếm cùng loại nhưng chặt hơn cho $|B| = |\mathbb{R}|$.
 
 ::: example ex:aclo-automorphisms-c (Các tự đẳng cấu hoang dã của số phức)
 Mở rộng $\{\pi\}$ thành một cơ sở siêu việt $B$ của $\mathbb{C}/\mathbb{Q}$ và $\{e\}$ thành một cơ sở $B'$. Cả hai tập $B \setminus \{\pi\}$ và $B' \setminus \{e\}$ đều có lực lượng của $\mathbb{R}$, nên có một song ánh $B \to B'$ gửi $\pi$ tới $e$. Chứng minh của @prop:aclo-closed-isomorphic biến nó thành một tự đẳng cấu $\sigma$ của $\mathbb{C}$ với $\sigma(\pi) = e$. Một $\sigma$ như vậy không liên tục, vì các tự đẳng cấu liên tục duy nhất của $\mathbb{C}$ là ánh xạ đồng nhất và phép liên hợp phức, và cả hai đều giữ cố định $\pi$. Nó tồn tại chỉ nhờ bổ đề Zorn, và không ai có thể viết nó ra.

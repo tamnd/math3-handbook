@@ -1,0 +1,9 @@
+title: "Đối ngẫu Poincaré"
+budget: 38
+concepts: [dual-cell-decomposition, homological-orientation, r-orientation, fundamental-class, cap-product, direct-limit-of-groups, cohomology-with-compact-supports, homological-poincare-duality, intersection-form]
+figures: [g5-pdual-opening, g5-pdual-betti, g5-pdual-local-orientation, g5-pdual-orientation-cover, g5-pdual-cap, g5-pdual-mv-induction, g5-pdual-convex-union, g5-pdual-intersection-torus, g5-pdual-genus-two-form]
+sources: [poincare1895, poincare1899b, veblen1922, alexander1922, lefschetz1926, whitney1938b, derham1931, hatcher2002, bredon1993, mathlib2026]
+source: content/G5-algebraic-topology/11-poincare-duality/chapter.yaml
+source_hash: "1ea94cb0"
+translator: agent
+reviewed_by: ""

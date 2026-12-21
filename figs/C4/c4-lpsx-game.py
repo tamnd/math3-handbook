@@ -50,4 +50,5 @@ def game(c):
     env = [(float(s), float(min(f(s) for f in LINES))) for s in GRID[::8]]
     c.polyline(env, color="accent", width=1.4)
     c.helper((0.5, 0), (0.5, 0.5))
-    c.point((0.5, 0.5), label=r"\text{value } \tfrac12", pos="above", color="accent")
+    c.point((0.5, 0.5), color="accent")
+    c.label((0.63, 0.5), r"\text{value } \tfrac12", pos="right", color="accent")

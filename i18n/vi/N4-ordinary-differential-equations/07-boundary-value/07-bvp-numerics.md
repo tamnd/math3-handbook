@@ -1,18 +1,18 @@
 ---
 title: Các phương pháp số
 source: content/N4-ordinary-differential-equations/07-boundary-value/07-bvp-numerics.md
-source_hash: "101a50af"
+source_hash: "b4d52222"
 translator: agent
 reviewed_by: ""
 ---
 
-Ít bài toán biên có nghiệm ở dạng đóng. Mục này đưa ra hai phương pháp số. Phương pháp thứ nhất đưa bài toán về các bài toán giá trị ban đầu và một nghiệm của một hàm một biến. Phương pháp thứ hai thay các đạo hàm bởi các sai phân và giải một hệ tuyến tính.
+Ít bài toán biên có nghiệm ở dạng đóng. Phương pháp bắn đưa bài toán về các bài toán giá trị ban đầu và một nghiệm của một hàm một biến. Phương pháp sai phân hữu hạn thay các đạo hàm bởi các sai phân và giải một hệ tuyến tính.
 
 ## Phương pháp bắn
 
 Cho $y'' = f(t, y, y')$ trên $[a, b]$ với $y(a) = \alpha$ và $y(b) = \beta$. Với một số $m$, cho $y(t; m)$ là nghiệm của bài toán giá trị ban đầu với $y(a) = \alpha$ và $y'(a) = m$, và đặt
 $$ F(m) = y(b; m) - \beta . $$ {#eq:bvp-miss}
-Các nghiệm của bài toán biên là các hàm $y(\cdot\,; m)$ với $F(m) = 0$. **Phương pháp bắn** tính $F$ bằng một bộ giải cho bài toán giá trị ban đầu và tìm các nghiệm của nó bằng một phương pháp cho phương trình một biến, như [[bisection-method|phương pháp chia đôi]] hay phương pháp cát tuyến. @fig:bvp-opening cho thấy các đường cong $y(\cdot\,; m)$ với $y'' = \frac32 y^2$, và các độ trượt $F(m)$ là độ cao của chúng tại $t = 1$ trừ đi đích $1$.
+Các nghiệm của bài toán biên là các hàm $y(\cdot\,; m)$ với $F(m) = 0$. **Phương pháp bắn** tính $F$ bằng một bộ giải cho bài toán giá trị ban đầu và tìm các nghiệm của nó bằng một phương pháp cho phương trình một biến, như [[bisection-method|phương pháp chia đôi]] hay phương pháp cát tuyến.
 
 ::: proposition prop:bvp-shooting (Độ trượt như một hàm của hệ số góc)
 Cho $f$ thuộc lớp $C^1$, và cho $y(\cdot\,; m)$ tồn tại trên $[a, b]$ với các hệ số góc $m$ trong một khoảng mở $I$.
@@ -129,13 +129,13 @@ $$ (A Y)_i = h^2 \big( -y''(t_i) + q_i Y_i \big) - \frac{h^4}{12} y''''(\xi_i) =
 và trừ đi @eq:bvp-scheme cho $|(A e)_i| \le \frac{h^4 M_4}{12}$ với $e_0 = e_n = 0$. Đặt $W_i = \frac{h^2 M_4}{24} (t_i - a)(b - t_i)$. Sai phân trung tâm là chính xác với các đa thức bậc $2$, nên $-W_{i-1} + 2 W_i - W_{i+1} = -h^2 \cdot \frac{h^2 M_4}{24} \cdot (-2) = \frac{h^4 M_4}{12}$, và với $h^2 q_i W_i \ge 0$ ta được $(A W)_i \ge \frac{h^4 M_4}{12}$. Vậy $A(e - W) \le 0$ và $A(-e - W) \le 0$, với giá trị bằng không tại cả hai đầu. Nguyên lý cực đại rời rạc cho $\pm e_i \le W_i$, chính là @eq:bvp-fd-error, vì $(t - a)(b - t) \le \frac14 (b - a)^2$.
 :::
 
-Cận này là một dạng rời rạc của @eq:bvp-max-bound, với sai số của thương sai phân thay cho $g$. @fig:bvp-fd-error kiểm tra nó trên $-y'' + (1 + t) y = g$ trên $[0, 1]$, với $g$ được chọn để $y = \sin \pi t + t$, khi đó $M_4 = \pi^4$. Các sai số tại $h = \frac14, \frac18, \frac1{16}, \frac1{32}$ là $4.57 \cdot 10^{-2}$, $1.12 \cdot 10^{-2}$, $2.79 \cdot 10^{-3}$ và $6.98 \cdot 10^{-4}$. Mỗi lần chia đôi $h$ làm sai số giảm khoảng $4$ lần, và mỗi sai số đều nằm dưới cận $\frac{h^2 \pi^4}{96}$. Các kiểm thử Go của gói kiểm tra tỉ số này và cận đó.
+Cận này là một dạng rời rạc của @eq:bvp-max-bound, với sai số của thương sai phân thay cho $g$. @fig:bvp-fd-error kiểm tra nó trên $-y'' + (1 + t) y = g$ trên $[0, 1]$, với $g$ được chọn để $y = \sin \pi t + t$, khi đó $M_4 = \pi^4$. Các sai số tại $h = \frac14, \frac18, \frac1{16}, \frac1{32}$ là $4.57 \cdot 10^{-2}$, $1.12 \cdot 10^{-2}$, $2.79 \cdot 10^{-3}$ và $6.98 \cdot 10^{-4}$. Mỗi lần chia đôi $h$ làm sai số giảm khoảng $4$ lần, và mỗi sai số đều nằm dưới cận $\frac{h^2 \pi^4}{96}$.
 
 ::: figure fig:bvp-fd-error {fig=n4-bvp-fd-error width=1.0}
 Sai số lớn nhất của phương pháp sai phân hữu hạn cho $-y'' + (1 + t) y = g$ trên $[0, 1]$ với nghiệm chính xác $y = \sin \pi t + t$, với $h = 2^{-2}, \dots, 2^{-10}$, trên thang lôgarit (các chấm). Đường nét đứt là cận $\frac{h^2 \pi^4}{96}$ của @thm:bvp-finite-difference. Cả hai có hệ số góc $2$.
 :::
 
-Các bài toán phi tuyến dẫn tới các hệ phi tuyến. Với bài toán Bratu @eq:bvp-bratu, lược đồ là $y_{i-1} - 2 y_i + y_{i+1} + h^2 \lambda e^{y_i} = 0$, và [[newton-method|phương pháp Newton]] cho hệ này giải một hệ ba đường chéo ở mỗi bước. Hàm `Bratu` của gói làm điều này. Với $\lambda = 1$ và $400$ bước, điểm xuất phát $y = 0$ dẫn tới nghiệm phía dưới với $u(\frac12) \approx 0.1405$, và điểm xuất phát $4 \sin \pi t$ dẫn tới nghiệm phía trên với $u(\frac12) \approx 4.09$, như trong bảng của @sec:bvp-nonlinear.
+Với bài toán Bratu @eq:bvp-bratu, lược đồ là $y_{i-1} - 2 y_i + y_{i+1} + h^2 \lambda e^{y_i} = 0$, và [[newton-method|phương pháp Newton]] cho hệ này giải một hệ ba đường chéo ở mỗi bước. Với $\lambda = 1$ và $400$ bước, hàm `Bratu` của gói tìm được nghiệm phía dưới từ điểm xuất phát $y = 0$ và nghiệm phía trên từ điểm xuất phát $4 \sin \pi t$, như trong bảng của @sec:bvp-nonlinear.
 
 ::: check chk:bvp-numerics
 1. Phương pháp bắn cho bài toán tuyến tính $y'' = y$ trên $[0, 1]$ với $y(0) = 0$, $y(1) = 1$: tìm $F(m)$, và hệ số góc mà bước cát tuyến đầu tiên cho từ $m_0 = 0$, $m_1 = 1$.

@@ -1,12 +1,12 @@
 ---
 title: Tính đếm được của các số đại số và định lý Liouville
 source: content/A5-galois-theory/11-algebraic-closure/03-aclo-countable.md
-source_hash: "dcdc597d"
+source_hash: "be141ad4"
 translator: agent
 reviewed_by: ""
 ---
 
-Mọi số phức có phải đều là số đại số không? Năm 1874, Cantor trả lời bằng cách đếm: các số đại số có thể liệt kê được, còn các số thực thì không. Ba mươi năm trước đó, Liouville đã tìm ra những số tường minh không phải là số đại số, bằng cách chỉ ra rằng các phân số tiến tới chúng quá nhanh. Mục này đưa ra cả hai lập luận.
+Mọi số phức có phải đều là số đại số không? Năm 1874, Cantor trả lời bằng cách đếm: các số đại số có thể liệt kê được, còn các số thực thì không. Ba mươi năm trước đó, Liouville đã tìm ra những số tường minh không phải là số đại số. Mục này đưa ra cả hai lập luận.
 
 ## Đếm các số đại số
 
@@ -14,7 +14,7 @@ Mọi số phức có phải đều là số đại số không? Năm 1874, Cant
 Một số phức là một **số siêu việt** khi nó không đại số trên $\mathbb{Q}$, tức là khi nó không là nghiệm của đa thức khác không nào với hệ số hữu tỉ.
 :::
 
-Đây là trường hợp $K = \mathbb{Q}$, $L = \mathbb{C}$ của một [[transcendental-element|phần tử siêu việt]] (@def:fext-algebraic). Các số siêu việt phức tạo thành tập $\mathbb{C} \setminus \overline{\mathbb{Q}}$.
+Đây là trường hợp $K = \mathbb{Q}$, $L = \mathbb{C}$ của một [[transcendental-element|phần tử siêu việt]] (@def:fext-algebraic).
 
 ::: proposition prop:aclo-countable (Các số đại số đếm được)
 Trường $\overline{\mathbb{Q}}$ đếm được. Vậy tập các số siêu việt thực không đếm được, và nói riêng, nó khác rỗng.
@@ -26,7 +26,7 @@ Bằng cách khử mẫu, mọi số đại số là một nghiệm của một 
 Tập $\mathbb{R}$ không đếm được (@ex:card-reals-uncountable), và nó là hợp của $\mathbb{R} \cap \overline{\mathbb{Q}}$ và các số siêu việt thực. Nếu cả hai tập đều đếm được thì $\mathbb{R}$ sẽ đếm được. Vậy các số siêu việt thực tạo thành một tập không đếm được.
 :::
 
-Chứng minh này là một chứng minh tồn tại. Nó không gọi tên một số siêu việt nào. Có thể biến nó thành một phép dựng. Độ cao của một đa thức nguyên là giá trị tuyệt đối lớn nhất của một hệ số. Liệt kê các số đại số thực theo độ cao của các đa thức của chúng, rồi dựng một số thực khác số thứ $k$ ở chữ số thập phân thứ $k$, như trong lập luận đường chéo của Cantor (@thm:cantor-diagonal). Danh sách này thực hiện được, nhờ thuật toán sau.
+Chứng minh này không gọi tên một số siêu việt nào, nhưng có thể biến nó thành một phép dựng. Độ cao của một đa thức hệ số nguyên là giá trị tuyệt đối lớn nhất của một hệ số. Liệt kê các số đại số thực theo độ cao của các đa thức của chúng rồi dựng một số thực khác số thứ $k$ ở chữ số thập phân thứ $k$, như trong lập luận đường chéo của Cantor (@thm:cantor-diagonal). Thuật toán sau lập danh sách này.
 
 ::: algorithm alg:aclo-enumerate (Liệt kê các số đại số thực)
 1. với $h = 1, 2, 3, \dots$:
@@ -88,7 +88,7 @@ func AlgebraicPoints(d, h int) []float64 {
 }
 ```
 
-Số lượng tăng rất nhanh. Các đa thức bậc không quá 2 với hệ số trong $\{-1, 0, 1\}$ có 7 nghiệm thực phân biệt, $0$, $\pm 1$, $\pm\varphi$ và $\pm 1/\varphi$ với $\varphi = (1 + \sqrt 5)/2$. Với bậc không quá 3 và hệ số trong $\{-2, \dots, 2\}$, có 187 nghiệm, là các điểm của @fig:aclo-opening.
+Với bậc không quá 3 và hệ số trong $\{-2, \dots, 2\}$, có 187 nghiệm thực, là các điểm của @fig:aclo-opening.
 
 @fig:aclo-diagonal chạy phép dựng đường chéo trên tám số đầu tiên của danh sách nằm giữa 0 và 1.
 
@@ -98,7 +98,7 @@ Tám số đại số đầu tiên giữa 0 và 1 theo thứ tự của @alg:acl
 
 ## Định lý Liouville
 
-Một số vô tỉ $\alpha$ có thể được xấp xỉ bởi các phân số $p/q$ gần bao nhiêu tùy ý. Câu hỏi là một phân số với mẫu $q$ có thể đến gần tới mức nào. Với $\sqrt 2$, câu trả lời là “không gần hơn khoảng $0.34/q^2$, và chứng minh được là không gần hơn $0.26/q^2$”. Lý do là đại số: $p^2 - 2q^2$ là một số nguyên khác không, nên giá trị tuyệt đối của nó ít nhất là 1.
+Một số vô tỉ $\alpha$ có thể được xấp xỉ bởi các phân số $p/q$ gần bao nhiêu tùy ý. Câu hỏi là một phân số với mẫu $q$ có thể đến gần tới mức nào. Với $\sqrt 2$, câu trả lời đến từ đại số: $p^2 - 2q^2$ là một số nguyên khác không, nên giá trị tuyệt đối của nó ít nhất là 1.
 
 ::: example ex:aclo-sqrt2 (Các phân số tiến tới căn bậc hai của 2 tốt đến mức nào)
 Cho $p/q$ là một phân số với $|\sqrt 2 - p/q| < 1$. Khi đó
@@ -124,7 +124,7 @@ $$ \frac{1}{q^d} \leq |f(p/q)| = |f(p/q) - f(\alpha)| = |f'(\xi)|\,\Big|\frac pq
 Vậy $|\alpha - p/q| \geq 1/(Mq^d) \geq c/q^d$.
 :::
 
-Với $\alpha = \sqrt 2$, chứng minh dùng $f = x^2 - 2$ và $M = 2(\sqrt 2 + 1)$, nên $c = 1/(2\sqrt 2 + 2) \approx 0.207$. Lập luận trực tiếp của @ex:aclo-sqrt2 cho hằng số tốt hơn là $0.261$. Định lý không cố tìm hằng số tốt nhất. Điều quan trọng là số mũ $d$.
+Với $\alpha = \sqrt 2$, chứng minh cho $c = 1/(2\sqrt 2 + 2) \approx 0.207$, còn @ex:aclo-sqrt2 cho $0.261$. Điều quan trọng là số mũ $d$, không phải hằng số.
 
 ## Các số Liouville
 
@@ -151,7 +151,7 @@ $$ 0 < L - \frac{p_n}{q_n} < 2 \cdot 10^{-(n+1)!} = \frac{2}{q_n^{\,n+1}} . $$
 Cho trước $m$, lấy $n \geq m$. Vì $q_n \geq 10$, ta được $2/q_n^{n+1} < 1/q_n^n \leq 1/q_n^m$. Vậy $L$ là một số Liouville, và nó siêu việt theo @cor:aclo-liouville-transcendental.
 :::
 
-Có thể đọc ra ngay độ lớn của sai số. Số $q_n^d\,|L - p_n/q_n|$ vào khoảng $10^{d \cdot n! - (n+1)!}$. Với $n = 3$, các số mũ là $-12$, $-6$ và $0$ với $d = 2, 3, 4$. Vậy $q_3^3|L - p_3/q_3| \approx 10^{-6}$, và khi $n$ tăng, $q_n^3|L - p_n/q_n|$ tiến tới 0. Vậy nó xuống dưới hằng số $c$ của mọi số vô tỉ bậc ba. Với mỗi $d$, số mũ tiến tới $-\infty$ khi $n$ tăng, và đó là lý do không bậc $d$ nào là khả dĩ (@fig:aclo-liouville).
+Số $q_n^d\,|L - p_n/q_n|$ vào khoảng $10^{d \cdot n! - (n+1)!}$. Với $n = 3$, các số mũ là $-12$, $-6$ và $0$ với $d = 2, 3, 4$. Với mỗi $d$, số mũ tiến tới $-\infty$ khi $n$ tăng, và đó là lý do không bậc $d$ nào là khả dĩ (@fig:aclo-liouville).
 
 ::: algorithm alg:aclo-liouville (Các tổng riêng của số của Liouville và sai số của chúng)
 1. $q \gets 10^{n!}$, và $p \gets \sum_{k=1}^{n} 10^{n! - k!}$, để $p/q = \sum_{k=1}^{n} 10^{-k!}$
@@ -191,7 +191,7 @@ Các tổng riêng $p_n/q_n$ của số của Liouville với $n = 1, \dots, 4$.
 
 ## Các số e và pi
 
-Năm 1873, Hermite chứng minh $e$ siêu việt [@hermite1873], và năm 1882, Lindemann chứng minh $\pi$ siêu việt [@lindemann1882]. Cả hai chứng minh đều dùng tích phân của các đa thức nhân với $e^{-x}$. Ta phát biểu các kết quả mà không chứng minh. S16 đã dùng kết quả thứ hai để chỉ ra rằng không thể cầu phương hình tròn (@thm:cns-lindemann).
+Năm 1873, Hermite chứng minh $e$ siêu việt [@hermite1873], và năm 1882, Lindemann chứng minh $\pi$ siêu việt [@lindemann1882]. Ta phát biểu các kết quả mà không chứng minh. S16 đã dùng kết quả thứ hai để chỉ ra rằng không thể cầu phương hình tròn (@thm:cns-lindemann).
 
 ::: proposition prop:aclo-hermite-lindemann (Hermite và Lindemann) {lean="none: the proofs of Hermite and Lindemann are quoted for their consequences, and they need analysis beyond this volume"}
 Các số $e$ và $\pi$ siêu việt. Tổng quát hơn, nếu $\alpha \neq 0$ là số đại số thì $e^\alpha$ siêu việt.

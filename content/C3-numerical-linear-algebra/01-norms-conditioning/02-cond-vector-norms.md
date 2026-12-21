@@ -2,7 +2,7 @@
 title: Vector norms
 ---
 
-A [[norm|norm]] on $F^n$, with $F = \mathbb{R}$ or $\mathbb{C}$, is a function $x \mapsto \lVert x \rVert$ that is positive for $x \ne 0$, satisfies $\lVert cx \rVert = |c| \, \lVert x \rVert$, and satisfies the triangle inequality (@def:rn-norm). A2 used three norms, the 1, 2 and max norms (@eq:man-p-norms). They are three members of one family. The vectors of $F^n$ are columns, and $y^* = \bar y^{\mathsf T}$ is the conjugate transpose, so that $y^* x = \sum_i \bar y_i x_i$.
+A [[norm|norm]] on $F^n$, with $F = \mathbb{R}$ or $\mathbb{C}$, is a function $x \mapsto \lVert x \rVert$ that is positive for $x \ne 0$, satisfies $\lVert cx \rVert = |c| \, \lVert x \rVert$, and satisfies the triangle inequality (@def:rn-norm). The 1, 2 and max norms of A2 (@eq:man-p-norms) are three members of one family. The vectors of $F^n$ are columns, and $y^* = \bar y^{\mathsf T}$ is the conjugate transpose, so that $y^* x = \sum_i \bar y_i x_i$.
 
 ## The p-norms
 
@@ -80,7 +80,7 @@ The $p$-norms see only the moduli of the entries. Not every norm does: $\lVert x
 A norm on $F^n$ is **absolute** if $\lVert\, |x| \,\rVert = \lVert x \rVert$ for all $x$. It is **monotone** if $|x| \le |y|$ implies $\lVert x \rVert \le \lVert y \rVert$.
 :::
 
-The $p$-norms are both. The two properties look different, but Bauer, Stoer and Witzgall proved that they are the same [@bauerstoerwitzgall1961]. A third form of the property is about diagonal matrices, and it is the one that later chapters use.
+The $p$-norms are both, and Bauer, Stoer and Witzgall proved that the two properties are the same [@bauerstoerwitzgall1961]. A third form of the property, about diagonal matrices, is the one that later chapters use.
 
 ::: proposition prop:cond-absolute-monotone (Absolute norms are monotone)
 For a norm on $F^n$ the following are equivalent.

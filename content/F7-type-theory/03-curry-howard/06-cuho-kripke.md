@@ -2,7 +2,7 @@
 title: Kripke models
 ---
 
-A search for terms shows that a formula without $\vee$ has no proof. For all formulas there is a second method, which plays for intuitionistic logic the part that truth tables play for classical logic: a formula without an intuitionistic proof is refuted by a finite model of a new kind. Kripke introduced the models in 1965 [@kripke1965]. This section defines them, proves that they are sound and complete for intuitionistic propositional logic, and gives a program that finds a countermodel.
+A search for terms shows that a formula without $\vee$ has no proof. A second method works for all formulas and plays for intuitionistic logic the part of truth tables: a formula without an intuitionistic proof is refuted by a finite model of a new kind. This section defines them, proves that they are sound and complete for intuitionistic propositional logic, and gives a program that finds a countermodel.
 
 ## Worlds and forcing
 
@@ -165,15 +165,13 @@ func valuations(k *Model, atoms []string, a *Prop) *Model {
 }
 ```
 
-The worlds are numbered so that a world comes after the worlds below it, and so `Forces` needs to look only at the worlds with larger numbers. The model prints each world with the worlds directly below it and its variables. `ExampleCountermodel` gives the three models of @fig:cuho-kripke, for Peirce's law, for $\neg p \vee \neg\neg p$ and for $(p \to q \vee r) \to (p \to q) \vee (p \to r)$:
+The model prints each world with the worlds directly below it and its variables. `ExampleCountermodel` gives the three models of @fig:cuho-kripke, for Peirce's law, for $\neg p \vee \neg\neg p$ and for $(p \to q \vee r) \to (p \to q) \vee (p \to r)$:
 
 ```text
 w0 {}; w1 > w0 {p}
 w0 {}; w1 > w0 {p}; w2 > w0 {}
 w0 {}; w1 > w0 {p q}; w2 > w0 {p r}
 ```
-
-Models with one world are valuations, so a formula that the program refutes with one world is not a classical tautology. The test `TestInhabitOrCountermodel` runs the search of @sec:cuho-inhabitation and this program on 3000 random formulas without $\vee$ over the variables $p$ and $q$, and checks that each formula has exactly one of a term and a countermodel with at most four worlds: 715 have a term and 2285 have a countermodel. The test does not prove anything about other formulas; the next theorem does.
 
 ## Completeness
 
@@ -207,7 +205,7 @@ For $B \to C$, let first $B \to C \in w$, and let $v \supseteq w$ be a prime the
 Of @thm:cuho-kripke-complete. The canonical model is a Kripke model: inclusion is a partial order, and $w \subseteq v$ gives $V(w) \subseteq V(v)$. It has at most $2^{s}$ worlds. If $\nvdash_{\mathrm{i}} A$, then @lem:cuho-prime with $\Delta = \emptyset$ and $C = A$ gives a prime theory $w$ with $A \notin w$, and by @lem:cuho-truth, $w \nVdash A$.
 :::
 
-The function `Canonical` builds the canonical model of a formula without $\vee$, for which every closed and consistent set is prime. It decides $w \vdash_{\mathrm{i}} B$ by the search of @sec:cuho-inhabitation on the formula $w_1 \to \cdots \to w_k \to B$, where $w_1, \dots, w_k$ are the formulas of $w$. `ExampleCanonical` builds it for $\neg\neg p \to p$, whose subformulas are $\neg\neg p \to p$, $\neg\neg p$, $\neg p$, $p$ and $\bot$, and prints each world with its answer to the question whether it forces $\neg\neg p \to p$:
+The function `Canonical` builds the canonical model of a formula without $\vee$, for which every closed and consistent set is prime. It decides $w \vdash_{\mathrm{i}} B$ by the search of @sec:cuho-inhabitation on the formula $w_1 \to \cdots \to w_k \to B$, where $w_1, \dots, w_k$ are the formulas of $w$. `ExampleCanonical` builds it for $\neg\neg p \to p$, whose subformulas are $\neg\neg p \to p$, $\neg\neg p$, $\neg p$, $p$ and $\bot$, and prints whether each world forces $\neg\neg p \to p$:
 
 ```text
 w0 = {}  false
@@ -218,15 +216,15 @@ w4 = {¬¬p → p, ¬¬p, p}  true
 w0 {}; w1 > w0 {}; w2 > w0 {}; w3 > w1 {}; w4 > w1, w2 {p}
 ```
 
-The test `TestCanonical` checks the truth lemma on the canonical models of random formulas with at most seven subformulas, and checks that some world does not force the formula exactly when the search finds no term. @fig:cuho-canonical draws the model. The world $w_2$ knows $\neg\neg p$ but not $p$, and $w_4$ above it knows $p$; so $w_2$ does not force $\neg\neg p \to p$, and neither does $w_0$ below it. This is the two-world countermodel again, inside a larger model.
+@fig:cuho-canonical draws the model. The world $w_2$ knows $\neg\neg p$ but not $p$, and $w_4$ above it knows $p$; so $w_2$ does not force $\neg\neg p \to p$, and neither does $w_0$ below it. This is the two-world countermodel again, inside a larger model.
 
 ::: figure fig:cuho-canonical {fig=f7-cuho-canonical width=0.8}
 The canonical model of $\neg\neg p \to p$. Each world is a prime theory of the five subformulas, drawn as a box with its formulas, and a line joins two worlds when the lower one is a subset of the upper one with no world between. The worlds that do not force $\neg\neg p \to p$, $w_0$ and $w_2$, are marked. Only $w_4$ contains $p$.
 :::
 
-The theorem gives a second decision method, which works for all formulas. To decide $\vdash_{\mathrm{i}} A$, check $A$ at the worlds of the finitely many Kripke models with at most $2^{s}$ worlds, up to the names of the worlds: $A$ is derivable if and only if every such world forces it, by soundness and completeness. The search of @alg:cuho-kripke does not do this with $m = 2^{s}$: it looks only at trees, and the tree that @exr:cuho-unravel makes from a model with $2^{s}$ worlds can have many more worlds. The canonical model avoids the search: by the proof of the theorem, $A$ is derivable if and only if every world of the canonical model of $A$ forces $A$. Both methods can take exponential time, and by @thm:cuho-statman no method takes polynomial time on all formulas unless the open question behind that theorem has an unexpected answer.
+The theorem gives a second decision method, which works for all formulas: by the proof of the theorem, $A$ is derivable if and only if every world of the canonical model of $A$ forces $A$.
 
-The models give a second proof, besides the one from the disjunction property (@prop:cuho-disjunction), of a fact that F2 proved with the table: $\nvdash_{\mathrm{i}} p \vee \neg p$. The proof by models is shorter, and @exr:cuho-glue gives a proof of the disjunction property itself with models.
+@exr:cuho-glue proves the disjunction property itself with models.
 
 ::: check chk:cuho-kripke
 1. In the two-world model with $p$ at $w_1$ only, which worlds force $\neg p$, $\neg\neg p$ and $p \to \neg\neg p$?

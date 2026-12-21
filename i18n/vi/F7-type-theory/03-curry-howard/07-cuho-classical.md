@@ -1,7 +1,7 @@
 ---
 title: Logic cổ điển và điều khiển
 source: content/F7-type-theory/03-curry-howard/07-cuho-classical.md
-source_hash: "855e38d3"
+source_hash: "cae8a6d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$ p^{\mathrm{N}} = \neg\neg p, \qquad \bot^{\mathrm{N}} = \bot, \qquad (A \wedg
 Với một tập $\Gamma$ các công thức, $\Gamma^{\mathrm{N}}$ là tập các bản dịch của các công thức của nó.
 :::
 
-Phép dịch giữ nguyên $\wedge$ và $\to$ và không có $\vee$ trong kết quả. Một phép tuyển trở thành phát biểu rằng hai vế không thể cùng bị bác bỏ, đó là nghĩa cổ điển của $\vee$ mà không khẳng định vế nào đúng. Vì $\neg A$ là $A \to \bot$, $(\neg A)^{\mathrm{N}} = \neg A^{\mathrm{N}}$. Gödel và Gentzen tìm ra phép dịch một cách độc lập năm 1933, và Kolmogorov đã cho một phép dịch cùng loại năm 1925 [@sorensen2006]. Gói tính nó:
+Phép dịch giữ nguyên $\wedge$ và $\to$ và không có $\vee$ trong kết quả. Một phép tuyển trở thành phát biểu rằng hai vế không thể cùng bị bác bỏ, đó là nghĩa cổ điển của $\vee$ mà không khẳng định vế nào đúng. Vì $\neg A$ là $A \to \bot$, $(\neg A)^{\mathrm{N}} = \neg A^{\mathrm{N}}$. Gödel và Gentzen tìm ra phép dịch một cách độc lập năm 1933 [@sorensen2006]. Gói tính nó:
 
 ```go file=examples/F7/cuho/kripke.go region=cuho-negative
 // Negative gives the double negation translation of Gödel and Gentzen: p becomes ¬¬p, ⊥ stays, ∧ and → are kept,
@@ -40,7 +40,7 @@ func Negative(a *Prop) *Prop {
 
 Bản dịch của luật bài trung $p \vee \neg p$ là $\neg(\neg\neg\neg p \wedge \neg\neg\neg\neg p)$, và cuộc tìm kiếm của @sec:cuho-inhabitation tìm ra hạng thức
 $$ \lambda x_1{:}\neg\neg\neg p \wedge \neg\neg\neg\neg p.\operatorname{fst} x_1 (\lambda x_2{:}\neg p.x_2(\operatorname{abort}_p(\operatorname{snd} x_1 (\lambda x_3{:}\neg\neg p.x_3(\lambda x_4{:}p.x_2 x_4))))). $$
-Bản dịch của $\neg\neg p \to p$ là $\neg\neg\neg\neg p \to \neg\neg p$, với hạng thức $\lambda x_1{:}\neg\neg\neg\neg p.\lambda x_2{:}\neg p.x_2(\operatorname{abort}_p(x_1(\lambda x_3{:}\neg\neg p.x_3(\lambda x_4{:}p.x_2 x_4))))$, và `ExampleNegative` kiểm tra rằng bản dịch $((\neg\neg p \to \neg\neg q) \to \neg\neg p) \to \neg\neg p$ của luật Peirce cũng có cư dân.
+Bản dịch của $\neg\neg p \to p$ là $\neg\neg\neg\neg p \to \neg\neg p$, với hạng thức $\lambda x_1{:}\neg\neg\neg\neg p.\lambda x_2{:}\neg p.x_2(\operatorname{abort}_p(x_1(\lambda x_3{:}\neg\neg p.x_3(\lambda x_4{:}p.x_2 x_4))))$.
 
 Bước làm cho phép dịch hoạt động là một bổ đề về phủ định kép. Một công thức $B$ là *ổn định* nếu $\vdash_{\mathrm{i}} \neg\neg B \to B$.
 
@@ -70,15 +70,13 @@ ${\vee}\mathrm{E}$: ta có $\neg(\neg A^{\mathrm{N}} \wedge \neg B^{\mathrm{N}})
 RAA: ta có $\bot$ từ $\Gamma$ cùng với $\neg A$, nên theo giả thiết quy nạp có $\bot$ từ $\Gamma^{\mathrm{N}}$ cùng với $(\neg A)^{\mathrm{N}} = \neg A^{\mathrm{N}}$. Khi đó ${\to}\mathrm{I}$ cho $\neg\neg A^{\mathrm{N}}$, và @lem:cuho-stable cho $A^{\mathrm{N}}$.
 :::
 
-Mệnh đề nhúng logic cổ điển vào logic trực giác: một định lý cổ điển $A$ trở thành định lý trực giác $A^{\mathrm{N}}$, và không mất gì cả. Theo nghĩa này logic trực giác phân biệt nhiều hơn logic cổ điển: nó có thể phát biểu cả $A$ lẫn $A^{\mathrm{N}}$, hai điều mà logic cổ điển không phân biệt được. Một hệ quả: nếu logic cổ điển chứng minh được $\bot$, thì logic trực giác sẽ chứng minh được $\bot^{\mathrm{N}} = \bot$, điều mà @prop:cuho-consistency loại trừ. Vậy định lý chuẩn hóa cũng chứng minh logic cổ điển là phi mâu thuẫn.
+Mệnh đề nhúng logic cổ điển vào logic trực giác: một định lý cổ điển $A$ trở thành định lý trực giác $A^{\mathrm{N}}$, và không mất gì cả. Một hệ quả: nếu logic cổ điển chứng minh được $\bot$, thì logic trực giác sẽ chứng minh được $\bot^{\mathrm{N}} = \bot$, điều mà @prop:cuho-consistency loại trừ. Vậy định lý chuẩn hóa cũng chứng minh logic cổ điển là phi mâu thuẫn.
 
 `TestNegative` kiểm tra mệnh đề trên 300 công thức ngẫu nhiên có $\vee$: bản dịch có một hạng thức, theo cuộc tìm kiếm của @sec:cuho-inhabitation, đúng khi công thức là một hằng đúng. Theo định lý đầy đủ của F2 (@thm:psc-completeness), một hằng đúng là một công thức có một phép suy dẫn cổ điển.
 
 ## Chứng minh cổ điển là điều khiển
 
-Một hạng thức chứng minh của $\neg\neg A \to A$ sẽ biến một hàm $k$ có kiểu $\neg A \to \bot$ thành một chứng minh của $A$. Trong phép tính λ không có hạng thức nào như thế. Nhưng các ngôn ngữ lập trình có một phép toán thuộc loại này. Trong Scheme, `call/cc f` gọi $f$ với phần tiếp diễn hiện tại, tức là phần còn lại của tính toán, làm một đối số $k$; nếu $f$ gọi $k$ với một giá trị $a$, tính toán nhảy ngược lại và đi tiếp như thể `call/cc f` đã trả về $a$. Griffin nhận thấy rằng trong một ngôn ngữ có kiểu với phép toán này, các kiểu của các toán tử điều khiển là các luật cổ điển: `call/cc` có kiểu $((A \to B) \to A) \to A$ của luật Peirce, và toán tử $\mathcal{C}$ của Felleisen có kiểu $\neg\neg A \to A$ [@griffin1990].
-
-Đọc qua BHK, `call/cc` giải thích một chứng minh cổ điển của $A \vee \neg A$ tính toán như thế nào. Trước hết nó trả lời “$\neg A$”, với một hàm mà, khi được cho một chứng minh $a$ của $A$, nhảy ngược lại thời gian và đổi câu trả lời thành “$A$, bởi $a$”. Một chương trình dùng câu trả lời không thể biết rằng câu trả lời đã bị đổi, vì cú nhảy hoàn tác mọi thứ nó đã làm với câu trả lời thứ nhất. Theo cách đọc này các chứng minh cổ điển có nội dung tính toán, dù không phải nội dung của BHK: tính chất tuyển không đúng, vì câu trả lời thứ nhất không phải là câu trả lời cuối cùng. Ta không phát triển điều này; phần ghi chú cho chỗ để đọc thêm.
+Một hạng thức chứng minh của $\neg\neg A \to A$ sẽ biến một hàm $k$ có kiểu $\neg A \to \bot$ thành một chứng minh của $A$. Trong phép tính λ không có hạng thức nào như thế, nhưng các ngôn ngữ lập trình có một phép toán thuộc loại này. Trong Scheme, `call/cc f` gọi $f$ với phần tiếp diễn hiện tại, tức là phần còn lại của tính toán, làm một đối số $k$; nếu $f$ gọi $k$ với một giá trị $a$, tính toán nhảy ngược lại và đi tiếp như thể `call/cc f` đã trả về $a$. Griffin nhận thấy rằng trong một ngôn ngữ có kiểu với phép toán này, các kiểu của các toán tử điều khiển là các luật cổ điển: `call/cc` có kiểu $((A \to B) \to A) \to A$ của luật Peirce, và toán tử $\mathcal{C}$ của Felleisen có kiểu $\neg\neg A \to A$ [@griffin1990].
 
 ## Lean làm gì
 
@@ -92,7 +90,7 @@ theorem peirce (A B : Prop) : ((A → B) → A) → A :=
 #print axioms peirce
 ```
 
-in ra rằng `peirce` phụ thuộc vào các tiên đề `[propext, Classical.choice, Quot.sound]`, trong khi `syl` trực giác của @sec:cuho-connectives không phụ thuộc vào tiên đề nào. Với một mệnh đề mà một chương trình có thể quyết định, Lean có một luật bài trung kiến thiết: `Decidable.em : ∀ (p : Prop) [Decidable p], p ∨ ¬p` dùng thủ tục quyết định làm chứng minh, và `Decidable.em (n = 0)` cho một số tự nhiên `n` không phụ thuộc vào tiên đề nào. Vậy một chứng minh Lean chỉ dùng `Classical.em` cho các phát biểu quyết định được có thể tránh nó, và @prop:cuho-double-negation nói theo một cách khác khi nào có thể tránh tiên đề: một chứng minh cổ điển của $A$ cho một chứng minh trực giác của $A^{\mathrm{N}}$.
+in ra rằng `peirce` phụ thuộc vào các tiên đề `[propext, Classical.choice, Quot.sound]`, trong khi `syl` trực giác của @sec:cuho-connectives không phụ thuộc vào tiên đề nào.
 
 ::: check chk:cuho-classical
 1. Tính $((p \to q) \vee r)^{\mathrm{N}}$.

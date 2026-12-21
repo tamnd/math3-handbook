@@ -1,0 +1,12 @@
+key: gelfand1941
+type: article
+authors: [Israel Gelfand]
+title: Normierte Ringe
+journal: Recueil Mathématique (Matematicheskii Sbornik), Nouvelle Série
+volume: 9(51)
+number: 1
+year: 1941
+pages: 3-24
+url: https://www.mathnet.ru/eng/sm6046
+open: false
+note: In German. Founds the theory of commutative normed rings, now Banach algebras. Proves that the spectrum of each element is not empty, the formula for the spectral radius as the limit of the n-th roots of the norms of the powers, and the representation of a commutative normed ring by functions on its maximal ideals.

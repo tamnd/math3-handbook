@@ -43,7 +43,7 @@ def dual_cone(c):
         c.segment((0, 0), (1.45 * g[0], 1.45 * g[1]), color="accent", width=1.0)
     c.arrow((0, 0), (2, 1), color="accent", width=1.0, label="(2, 1)", pos="below right")
     c.arrow((0, 0), (1, 2), color="accent", width=1.0, label="(1, 2)", pos="left")
-    c.arrow((0, 0), (2, -1), color="ink", width=0.8, label="(2, -1)", pos="below")
+    c.arrow((0, 0), (2, -1), color="ink", width=0.8, label="(2, -1)", pos="below left")
     c.arrow((0, 0), (-1, 2), color="ink", width=0.8, label="(-1, 2)", pos="left")
     c.right_angle((0, 0), (2, 1), (-1, 2), s=5)
     c.right_angle((0, 0), (2, -1), (1, 2), s=11)

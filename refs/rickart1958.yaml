@@ -1,0 +1,12 @@
+key: rickart1958
+type: article
+authors: [Charles E. Rickart]
+title: An elementary proof of a fundamental theorem in the theory of Banach algebras
+journal: Michigan Mathematical Journal
+volume: 5
+number: 1
+year: 1958
+pages: 75-78
+doi: 10.1307/mmj/1028998012
+open: true
+note: Proves that the spectrum of each element of a complex Banach algebra is not empty, and the formula for the spectral radius, with no complex function theory, from the factors of z^n - 1 over the n-th roots of unity.

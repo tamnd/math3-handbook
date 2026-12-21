@@ -512,6 +512,8 @@ symbols:
     concept: rayleigh-quotient
     volume: A1
     local:
+      - scope: N7
+        meaning: the resolvent of a bounded operator T at a point z of its resolvent set, R(z) = (z - T)^(-1)
       - meaning: the entry R(k, j) in row k and column j of the Romberg table
         scope: N1/13-numerical
       - meaning: the Ramsey number R(s, t), the least n such that every coloring of the edges of K_n in red and blue has a red K_s or a blue K_t
@@ -1737,6 +1739,8 @@ symbols:
     concept: sigma-algebra
     volume: P1
     local:
+      - scope: N7
+        meaning: the spectrum of a bounded operator T, the z for which z - T has no bounded inverse
       - scope: T1
         meaning: the sum of the positive divisors of n
       - scope: A4/09-pid-modules
@@ -2663,6 +2667,9 @@ symbols:
     meaning: the adjoint of a linear map T between inner product spaces
     concept: adjoint-operator
     volume: A2
+    local:
+      - scope: N7
+        meaning: the Hilbert space adjoint of a bounded operator T between Hilbert spaces
   - latex: 'A^{*}'
     meaning: the conjugate transpose of a complex matrix A
     concept: conjugate-transpose
@@ -3496,6 +3503,8 @@ symbols:
     concept: lambert-w-function
     volume: D2
     local:
+      - scope: N7
+        meaning: the numerical range of a bounded operator T on a Hilbert space, the set of <x, Tx> over the unit vectors x
       - scope: C3
         meaning: the field of values of a matrix A, the set of x^* A x over the unit vectors x
       - scope: C5/07-k-means
@@ -4455,6 +4464,9 @@ symbols:
     meaning: the Bayes risk of the estimator delta under the prior pi
     concept: bayes-risk
     volume: P2
+    local:
+      - scope: N7
+        meaning: the spectral radius of a bounded operator T, the largest |z| over the z in its spectrum, as r(T)
   - latex: '\operatorname{BetaBin}(.)'
     meaning: the beta-binomial law with m trials and the parameters a and b
     concept: beta-binomial-distribution
@@ -6825,6 +6837,19 @@ symbols:
   - latex: '\overline{\operatorname{conv}} .'
     meaning: the closed convex hull of a set, the closure of its convex hull
     concept: closed-convex-hull
+    volume: N7
+  # N7 Functional Analysis, Chapter 8
+  - latex: '\sigma_p(.)'
+    meaning: the point spectrum of a bounded operator, the set of its eigenvalues
+    concept: point-spectrum
+    volume: N7
+  - latex: '\sigma_c(.)'
+    meaning: the continuous spectrum of a bounded operator T, the z for which z - T is one to one with a dense range that is not the whole space
+    concept: continuous-spectrum
+    volume: N7
+  - latex: '\sigma_r(.)'
+    meaning: the residual spectrum of a bounded operator T, the z for which z - T is one to one and its range is not dense
+    concept: residual-spectrum
     volume: N7
   # G5 Algebraic Topology, Chapter 2
   - latex: '. \simeq_p .'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.92pt" height="168.64pt" viewBox="0 0 301.92 168.64">
 <!-- figure c4-lpsx-game from figs/C4/c4-lpsx-game.py, function game; fig:lpsx-game -->
-<metadata id="m3-figure">{"name": "c4-lpsx-game", "source": "figs/C4/c4-lpsx-game.py", "function": "game", "labels": ["fig:lpsx-game"], "sha256": "727389410f0be8e74c395298c59cb5b8e2c89ff5073a3b1595125398c79068b6", "alt": "Three lines over q from 0 to 1, the payoffs of the columns when the row player plays row 1 with probability q: 5q - 2, 2 - 3q and 2q. Their lower envelope is drawn thick in accent. It rises to its highest point at q = 1/2 with value 1/2, where the lines of columns 1 and 2 cross; the line of column 3 passes above that point."}</metadata>
+<metadata id="m3-figure">{"name": "c4-lpsx-game", "source": "figs/C4/c4-lpsx-game.py", "function": "game", "labels": ["fig:lpsx-game"], "sha256": "ad380341c09668d1963e59fb004e50516b76617c0f3594bfc1986dc7fa03a28f", "alt": "Three lines over q from 0 to 1, the payoffs of the columns when the row player plays row 1 with probability q: 5q - 2, 2 - 3q and 2q. Their lower envelope is drawn thick in accent. It rises to its highest point at q = 1/2 with value 1/2, where the lines of columns 1 and 2 cross; the line of column 3 passes above that point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -133,20 +133,20 @@
 <use xlink:href="#glyph-2-5" x="281.992" y="41.509"/>
 </g>
 <g fill="#422c96">
-<use xlink:href="#glyph-3-0" x="131.065" y="75.755"/>
-<use xlink:href="#glyph-3-1" x="135.538" y="75.755"/>
-<use xlink:href="#glyph-3-2" x="137.963" y="75.755"/>
+<use xlink:href="#glyph-3-0" x="182.997" y="86.841"/>
+<use xlink:href="#glyph-3-1" x="187.47" y="86.841"/>
+<use xlink:href="#glyph-3-2" x="189.895" y="86.841"/>
 </g>
 <g fill="#422c96">
-<use xlink:href="#glyph-3-3" x="144.289" y="75.755"/>
-<use xlink:href="#glyph-3-4" x="147.116" y="75.755"/>
-<use xlink:href="#glyph-3-5" x="150.444" y="75.755"/>
+<use xlink:href="#glyph-3-3" x="196.221" y="86.841"/>
+<use xlink:href="#glyph-3-4" x="199.048" y="86.841"/>
+<use xlink:href="#glyph-3-5" x="202.376" y="86.841"/>
 </g>
 <g fill="#422c96">
-<use xlink:href="#glyph-1-0" x="156.299" y="71.46"/>
+<use xlink:href="#glyph-1-0" x="208.231" y="82.546"/>
 </g>
-<path fill="none" stroke-width="0.583" stroke="#422c96" stroke-miterlimit="10" d="M -48.22 72.09 L -45.44 72.09 " transform="matrix(0.998, 0, 0, -0.998, 204.419, 145.365)"/>
+<path fill="none" stroke-width="0.583" stroke="#422c96" stroke-miterlimit="10" d="M -48.22 72.09 L -45.44 72.09 " transform="matrix(0.998, 0, 0, -0.998, 256.351, 156.451)"/>
 <g fill="#422c96">
-<use xlink:href="#glyph-1-1" x="156.299" y="80.051"/>
+<use xlink:href="#glyph-1-1" x="208.231" y="91.136"/>
 </g>
 </svg>
