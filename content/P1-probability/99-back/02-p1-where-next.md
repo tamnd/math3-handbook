@@ -2,7 +2,7 @@
 title: Where to go next
 ---
 
-You can now describe a random experiment by a probability space and compute with random variables, their laws, their expectations and their conditional expectations. You can bound tails with the inequalities of Markov, Chebyshev, Chernoff and Hoeffding. You can prove the weak law of large numbers and the central limit theorem for variables with a moment generating function. You can find the stationary law of a Markov chain, and you can write a simulation and give the error of its estimate. These skills open several roads. P2, P3 and D12 are written, and the other books named on this page will be written later.
+You can now describe a random experiment by a probability space and compute with random variables, their laws, their expectations and their conditional expectations. You can bound tails with the inequalities of Markov, Chebyshev, Chernoff and Hoeffding. You can prove the weak law of large numbers and the central limit theorem for variables with a moment generating function. You can find the stationary law of a Markov chain, and you can write a simulation and give the error of its estimate. These skills open several roads. P2, P3 and D12 are written, and P5, C9 and T20 will be written later.
 
 ## P2 Statistics
 

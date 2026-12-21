@@ -1,7 +1,7 @@
 ---
 title: Đáp án bài kiểm tra
 source: content/P1-probability/99-back/01-p1-answers.md
-source_hash: "00000000"
+source_hash: "c40b483d"
 translator: agent
 reviewed_by: ""
 ---

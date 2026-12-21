@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/P1-probability/00-front/01-p1-how-to-use.md
-source_hash: "00000000"
+source_hash: "78933b60"
 translator: agent
 reviewed_by: ""
 ---

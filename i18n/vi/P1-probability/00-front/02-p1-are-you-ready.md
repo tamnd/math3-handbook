@@ -1,7 +1,7 @@
 ---
 title: Bạn đã sẵn sàng chưa?
 source: content/P1-probability/00-front/02-p1-are-you-ready.md
-source_hash: "00000000"
+source_hash: "906b1756"
 translator: agent
 reviewed_by: ""
 ---
