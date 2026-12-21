@@ -1,7 +1,7 @@
 ---
 title: "Bậc của một ánh xạ giữa các mặt cầu"
 source: content/G5-algebraic-topology/08-cellular-homology/02-cell-degree.md
-source_hash: "00000000"
+source_hash: "878843b2"
 translator: agent
 reviewed_by: ""
 ---

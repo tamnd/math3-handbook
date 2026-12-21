@@ -1,7 +1,7 @@
 ---
 title: "Đặc trưng Euler"
 source: content/G5-algebraic-topology/08-cellular-homology/05-cell-euler.md
-source_hash: "00000000"
+source_hash: "de8d90c0"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: Gauss-Bonnet và Poincaré-Hopf"
 source: content/G5-algebraic-topology/08-cellular-homology/07-cell-link-g3.md
-source_hash: "00000000"
+source_hash: "5e03dffb"
 translator: agent
 reviewed_by: ""
 ---

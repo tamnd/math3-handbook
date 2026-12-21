@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G5-algebraic-topology/08-cellular-homology/summary.md
-source_hash: "00000000"
+source_hash: "215e81c3"
 translator: agent
 reviewed_by: ""
 ---

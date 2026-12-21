@@ -1,7 +1,7 @@
 ---
 title: "Đồng điều tế bào và đặc trưng Euler"
 source: content/G5-algebraic-topology/08-cellular-homology/index.md
-source_hash: "00000000"
+source_hash: "1b41c988"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,4 +29,4 @@ Sau chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ Chương 7 bạn cần dãy khớp dài của một cặp và của một bộ ba (@thm:exc-long-exact, @prop:exc-pair-sequence), định lý cắt bỏ và các cặp tốt (@thm:exc-excision, @prop:exc-good-pair-quotient), đồng điều của các mặt cầu (@thm:exc-spheres) và phép treo (@prop:exc-suspension). Từ Chương 6 bạn cần dạng chuẩn Smith của một ma trận biên (@thm:shom-snf-homology), tính bất biến đồng luân (@thm:shom-homotopy-invariance), các số Betti (@def:shom-betti) và định lý Hurewicz (@thm:shom-hurewicz). Từ Chương 5 bạn cần các phức CW và ánh xạ đặc trưng của chúng (@def:cw-complex, @def:cw-characteristic-map), các ô của không gian xạ ảnh và của không gian thấu kính (@prop:cw-projective, @prop:cw-lens). Bạn cũng cần mặt ứng với một từ (@prop:cw-word-surface) và các tập compact trong một phức (@thm:cw-compact-finite). Từ Chương 2 và Chương 4 bạn cần bậc của một vòng trong đường tròn (@def:fgrp-loop-degree) và tiêu chuẩn nâng (@thm:covr-lifting-criterion). Từ A2 bạn cần hạng và số chiều hạt nhân trong các dãy khớp (@cor:quo-alternating-sum), và từ A3 là công thức chỉ số Schreier (@prop:pres-schreier-index).
+Từ Chương 7 bạn cần dãy khớp dài của một cặp và của một bộ ba (@thm:exc-long-exact, @prop:exc-pair-sequence), định lý cắt bỏ và các cặp tốt (@thm:exc-excision, @prop:exc-good-pair-quotient), đồng điều của các mặt cầu (@thm:exc-spheres) và phép treo (@prop:exc-suspension). Từ Chương 6 bạn cần dạng chuẩn Smith của một ma trận biên (@thm:shom-snf-homology), tính bất biến đồng luân (@thm:shom-homotopy-invariance), các số Betti (@def:shom-betti) và định lý Hurewicz (@thm:shom-hurewicz). Từ Chương 5 bạn cần các phức CW và ánh xạ đặc trưng của chúng (@def:cw-complex, @def:cw-characteristic-map), các ô của không gian xạ ảnh và của không gian thấu kính (@prop:cw-projective, @prop:cw-lens). Bạn cũng cần mặt ứng với một từ (@prop:cw-word-surface) và các tập compact trong một phức (@thm:cw-compact-finite). Từ Chương 2 và Chương 4 bạn cần bậc của một vòng trong đường tròn (@def:fgrp-loop-degree) và tiêu chuẩn nâng (@thm:covr-lifting-criterion). Từ A2 bạn cần hạng và số khuyết trong các dãy khớp (@cor:quo-alternating-sum), và từ A3 là công thức chỉ số Schreier (@prop:pres-schreier-index).
