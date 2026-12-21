@@ -1,7 +1,7 @@
 ---
 title: Hội, tuyển và mâu thuẫn
 source: content/F7-type-theory/03-curry-howard/03-cuho-connectives.md
-source_hash: "72712808"
+source_hash: "fa939877"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,9 +26,9 @@ Các quy tắc của F2 (@def:pnd-rule) là các quy tắc của @fig:pnd-rule-c
 | ${\bot}\mathrm{E}$ | $\operatorname{abort}_A M$ | $M : \bot$ |
 | RAA | không có | |
 
-Quy tắc ${\vee}\mathrm{E}$ rút bỏ hai tập giả thiết: các giả thiết của $A$ có nhãn $m$ trong phép suy dẫn của $C$ thứ nhất, và các giả thiết của $B$ có nhãn $n$ trong phép suy dẫn thứ hai. Hạng thức case ràng buộc hai biến theo cùng cách, $x_m$ trong $N_1$ và $x_n$ trong $N_2$.
+Quy tắc ${\vee}\mathrm{E}$ rút bỏ hai tập giả thiết. Trong phép suy dẫn của $C$ thứ nhất nó rút bỏ các giả thiết của $A$ có nhãn $m$, và trong phép suy dẫn thứ hai nó rút bỏ các giả thiết của $B$ có nhãn $n$. Hạng thức case ràng buộc hai biến theo cùng cách, $x_m$ trong $N_1$ và $x_n$ trong $N_2$.
 
-Kiểu $\bot$ không có cách dựng hạng thức riêng và không có phép rút gọn nào tạo ra nó. Nó là kiểu rỗng. Hạng thức $\operatorname{abort}_A M$ nói rằng một chứng minh $M$ của $\bot$ có thể biến thành một chứng minh của một công thức $A$ bất kỳ; vì $\bot$ không có hạng thức đóng, như @sec:cuho-normalization chứng minh, điều này không bao giờ xảy ra trong một ngữ cảnh rỗng.
+Kiểu $\bot$ không có cách dựng hạng thức riêng và không có phép rút gọn nào tạo ra nó. Nó là kiểu rỗng. Hạng thức $\operatorname{abort}_A M$ nói rằng một chứng minh $M$ của $\bot$ có thể biến thành một chứng minh của một công thức $A$ bất kỳ. Vì $\bot$ không có hạng thức đóng, như @sec:cuho-normalization chứng minh, điều này không bao giờ xảy ra trong một ngữ cảnh rỗng.
 
 RAA không có cách dựng hạng thức. Không hạng thức nào của phép tính có kiểu đơn giản có kiểu $\neg\neg p \to p$, và @sec:cuho-inhabitation và @sec:cuho-kripke chứng minh điều này theo hai cách.
 
@@ -58,11 +58,11 @@ Gói F2 viết các quy tắc là `andI`, `andE1`, `andE2`, `orI1`, `orI2`, `orE
 λx1:p.λx2:¬p.abort[q] (x2 x1) : p → ¬p → q
 ```
 
-Hạng thức thứ nhất là hàm đổi chỗ của Chương 2 trên một tổng, với các nhãn $2$ và $3$ của ${\vee}\mathrm{E}$ làm tên của các biến ràng buộc. Hạng thức thứ hai đọc là: cho một cặp $x_1$ gồm một chứng minh của $p \to q$ và một chứng minh của $q \to r$, và một chứng minh $x_2$ của $p$, áp dụng nửa thứ nhất cho $x_2$, và nửa thứ hai cho kết quả. Hạng thức thứ ba là quy tắc ex falso quodlibet của F2 dưới dạng một hạng thức: $x_2$ áp dụng cho $x_1$ là một chứng minh của $\bot$, và abort biến nó thành một chứng minh của $q$.
+Hạng thức thứ nhất là hàm đổi chỗ của Chương 2 trên một tổng, với các nhãn $2$ và $3$ của ${\vee}\mathrm{E}$ làm tên của các biến ràng buộc. Hạng thức thứ hai đọc như sau. Cho một cặp $x_1$ gồm một chứng minh của $p \to q$ và một chứng minh của $q \to r$, và một chứng minh $x_2$ của $p$, áp dụng nửa thứ nhất cho $x_2$, và nửa thứ hai cho kết quả. Hạng thức thứ ba là quy tắc ex falso quodlibet của F2 dưới dạng một hạng thức: $x_2$ áp dụng cho $x_1$ là một chứng minh của $\bot$, và abort biến nó thành một chứng minh của $q$.
 
 ## Cùng các hạng thức trong Lean
 
-F4 đọc các mệnh đề như các kiểu (@def:typ-propositions-as-types) và lưu mỗi chứng minh dưới dạng một hạng thức (@def:tac-proof-term). Trong Lean, `A ∧ B` là cấu trúc `And A B` với hàm tạo `And.intro` và các phép chiếu `And.left` và `And.right`, viết là `h.1` và `h.2`; `A ∨ B` là `Or A B` với các hàm tạo `Or.inl` và `Or.inr` và hàm khử `Or.elim`; `False` không có hàm tạo và có hàm khử `False.elim`; và `¬A` được định nghĩa là `A → False`. Các lệnh
+F4 đọc các mệnh đề như các kiểu (@def:typ-propositions-as-types) và lưu mỗi chứng minh dưới dạng một hạng thức (@def:tac-proof-term). Trong Lean, `A ∧ B` là cấu trúc `And A B` với hàm tạo `And.intro` và các phép chiếu `And.left` và `And.right`, viết là `h.1` và `h.2`. Phép tuyển `A ∨ B` là `Or A B` với các hàm tạo `Or.inl` và `Or.inr` và hàm khử `Or.elim`. Mệnh đề `False` không có hàm tạo và có hàm khử `False.elim`, và `¬A` được định nghĩa là `A → False`. Các lệnh
 
 ```lean
 #check @And.intro

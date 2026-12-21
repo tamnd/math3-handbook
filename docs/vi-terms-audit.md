@@ -2276,3 +2276,36 @@ A9 Chapter 3 (solvable and nilpotent algebras) chose these words. The registry g
 | Cartan subalgebra; Cartan's criteria | đại số con Cartan; tiêu chuẩn Cartan |
 | Levi splitting; complete reducibility | sự tách Levi; tính hoàn toàn khả quy |
 | solvable by quadrature | giải được bằng cầu phương |
+
+### 5.14 Classical mechanics (C8)
+
+The front matter of C8 chose these words. "Lagrangian" (the function $L$ on $TQ$, C8 Chapter 2) stays as it is, because "hàm Lagrange" is the Lagrange function of N2. "Tác động" is the action of a group, and "tác dụng" is the action integral.
+
+| English | Vietnamese |
+|---|---|
+| Lagrangian; Hamiltonian function | Lagrangian; hàm Hamilton |
+| Hamiltonian vector field / flow / system | trường vectơ / dòng / hệ Hamilton |
+| action; action variables | tác dụng; biến tác dụng |
+| angle variables; action-angle variables | biến góc; biến tác dụng-góc |
+| momentum; angular momentum | động lượng; mômen động lượng |
+| momentum map (C8); moment map (G16) | ánh xạ động lượng; ánh xạ mômen |
+| Poisson bracket; Legendre map | móc Poisson; ánh xạ Legendre |
+| conserved quantity; equations of motion | đại lượng bảo toàn; phương trình chuyển động |
+| phase space; configuration space | không gian pha; không gian cấu hình |
+| constraint; cyclic coordinate | ràng buộc; tọa độ cyclic |
+| stationary curve; stationary rotation | đường cong dừng; phép quay dừng |
+| normal mode; normal frequency | dao động chuẩn; tần số chuẩn |
+| harmonic oscillator; parametric resonance | dao động tử điều hòa; cộng hưởng tham số |
+| double pendulum; spherical pendulum | con lắc kép; con lắc cầu |
+| rigid body; heavy symmetric top; polhode | vật rắn; con quay đối xứng nặng; đường polhode |
+| inertia tensor; angular velocity | tenxơ quán tính; vận tốc góc |
+| canonical map / transformation | ánh xạ / phép biến đổi chính tắc |
+| generating function; separation of variables | hàm sinh; tách biến |
+| symplectic integrator | phương pháp tích phân symplectic |
+| reduction by a symmetry | phép rút gọn bằng một phép đối xứng |
+| torus; quasi-periodic; integrable system | xuyến; tựa tuần hoàn; hệ khả tích |
+| averaging; adiabatic invariant | trung bình hóa; bất biến đoạn nhiệt |
+| small divisors; kicked rotor | mẫu số nhỏ; rôto bị kích |
+| Poincaré's recurrence theorem | định lý hồi quy Poincaré |
+| non-squeezing theorem | định lý không nén được |
+| running system | hệ xuyên suốt |

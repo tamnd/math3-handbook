@@ -22,9 +22,9 @@ The rules of F2 (@def:pnd-rule) are those of @fig:pnd-rule-chart, and the typing
 | ${\bot}\mathrm{E}$ | $\operatorname{abort}_A M$ | $M : \bot$ |
 | RAA | none | |
 
-The rule ${\vee}\mathrm{E}$ discharges two sets of assumptions: those of $A$ with the label $m$ in the derivation of the first $C$, and those of $B$ with the label $n$ in the derivation of the second. The case term binds two variables in the same way, $x_m$ in $N_1$ and $x_n$ in $N_2$.
+The rule ${\vee}\mathrm{E}$ discharges two sets of assumptions. In the derivation of the first $C$ it discharges those of $A$ with the label $m$, and in the derivation of the second those of $B$ with the label $n$. The case term binds two variables in the same way, $x_m$ in $N_1$ and $x_n$ in $N_2$.
 
-The type $\bot$ has no term former of its own and no reduction that produces it. It is the empty type. The term $\operatorname{abort}_A M$ says that a proof $M$ of $\bot$ can be made into a proof of any formula $A$; since $\bot$ has no closed terms, as @sec:cuho-normalization proves, this never happens in an empty context.
+The type $\bot$ has no term former of its own and no reduction that produces it. It is the empty type. The term $\operatorname{abort}_A M$ says that a proof $M$ of $\bot$ can be made into a proof of any formula $A$. Since $\bot$ has no closed terms, as @sec:cuho-normalization proves, this never happens in an empty context.
 
 RAA has no term former. No term of the simply typed calculus has the type $\neg\neg p \to p$, and @sec:cuho-inhabitation and @sec:cuho-kripke prove this in two ways.
 
@@ -54,11 +54,11 @@ The F2 package writes the rules as `andI`, `andE1`, `andE2`, `orI1`, `orI2`, `or
 λx1:p.λx2:¬p.abort[q] (x2 x1) : p → ¬p → q
 ```
 
-The first is the swap of Chapter 2 on a sum, with the labels $2$ and $3$ of ${\vee}\mathrm{E}$ as the names of the bound variables. The second reads: given a pair $x_1$ of a proof of $p \to q$ and a proof of $q \to r$, and a proof $x_2$ of $p$, apply the first half to $x_2$, and the second half to the result. The third is the rule ex falso quodlibet of F2 as a term: $x_2$ applied to $x_1$ is a proof of $\bot$, and abort makes it a proof of $q$.
+The first is the swap of Chapter 2 on a sum, with the labels $2$ and $3$ of ${\vee}\mathrm{E}$ as the names of the bound variables. The second reads as follows. Given a pair $x_1$ of a proof of $p \to q$ and a proof of $q \to r$, and a proof $x_2$ of $p$, apply the first half to $x_2$, and the second half to the result. The third is the rule ex falso quodlibet of F2 as a term: $x_2$ applied to $x_1$ is a proof of $\bot$, and abort makes it a proof of $q$.
 
 ## The same terms in Lean
 
-F4 read propositions as types (@def:typ-propositions-as-types) and stored each proof as a term (@def:tac-proof-term). In Lean, `A ∧ B` is the structure `And A B` with the constructor `And.intro` and the projections `And.left` and `And.right`, written `h.1` and `h.2`; `A ∨ B` is `Or A B` with the constructors `Or.inl` and `Or.inr` and the eliminator `Or.elim`; `False` has no constructor and has the eliminator `False.elim`; and `¬A` is defined as `A → False`. The commands
+F4 read propositions as types (@def:typ-propositions-as-types) and stored each proof as a term (@def:tac-proof-term). In Lean, `A ∧ B` is the structure `And A B` with the constructor `And.intro` and the projections `And.left` and `And.right`, written `h.1` and `h.2`. The disjunction `A ∨ B` is `Or A B` with the constructors `Or.inl` and `Or.inr` and the eliminator `Or.elim`. The proposition `False` has no constructor and has the eliminator `False.elim`, and `¬A` is defined as `A → False`. The commands
 
 ```lean
 #check @And.intro
