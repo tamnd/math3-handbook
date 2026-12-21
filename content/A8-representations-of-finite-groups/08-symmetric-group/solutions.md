@@ -106,7 +106,7 @@ Let $\chi$ be the character of a representation $\rho$. Since $\rho(\sigma)^m = 
 $$ \varphi(m)\chi(\sigma) = \sum_{i = 1}^{d} \; \sum_{\gcd(k, m) = 1} \eta_i^k . $$
 It is sufficient to show that $S(\eta) = \sum_{\gcd(k, m) = 1}\eta^k$ is an integer for each $m$th root of unity $\eta$. For a divisor $e$ of $m$, let $A(e) = \sum_{0 \le k < m,\ e \mid k}\eta^k$. This is a geometric sum in $\eta^e$ with $m/e$ terms, so $A(e) = m/e$ if $\eta^e = 1$ and $A(e) = 0$ if not. Let $p_1, \dots, p_r$ be the primes that divide $m$. By inclusion and exclusion over these primes,
 $$ S(\eta) = \sum_{I \subseteq \{1, \dots, r\}} (-1)^{|I|}A\Bigl(\prod_{i \in I}p_i\Bigr), $$
-which is an integer. So $\chi(\sigma)$ is an integer divided by $\varphi(m)$, and it is rational. Chapter 7 shows that $\chi(\sigma)$ is also an algebraic integer, and this gives the integer values of @cor:symr-rational again.
+which is an integer. So $\chi(\sigma)$ is an integer divided by $\varphi(m)$, and it is rational. By @prop:bpq-character-values, $\chi(\sigma)$ is also an algebraic integer, so @prop:bpq-rational gives the integer values of @cor:symr-rational again.
 :::
 
 ::: solution exr:symr-sum-z
@@ -140,7 +140,7 @@ The lemma `Equiv.Perm.cycleType_inv` says that `σ⁻¹.cycleType = σ.cycleType
 :::
 
 ::: solution exr:symr-s6-table
-The test `TestS6` in `examples/A8/symmetric/symmetric_test.go` calls `Table(6)` and checks the degrees and the rows that vanish at odd permutations. `TestTables` checks that the rows are orthonormal. Take the classes of $1$, $(1\ 2)$, $(1\ 2)(3\ 4)$, $(1\ 2)(3\ 4)(5\ 6)$, $(1\ 2\ 3)$, $(1\ 2\ 3)(4\ 5)$, $(1\ 2\ 3)(4\ 5\ 6)$, $(1\ 2\ 3\ 4)$, $(1\ 2\ 3\ 4)(5\ 6)$, $(1\ 2\ 3\ 4\ 5)$ and $(1\ 2\ 3\ 4\ 5\ 6)$. The table is as follows.
+The test `TestS6` in `examples/A8/symmetric/symmetric_test.go` calls `Table(6)` and checks the degrees and that $(3, 2, 1)$ is the only self-conjugate partition of $6$. With the check $\chi^{\lambda'} = \varepsilon\chi^\lambda$ of `TestTables`, this gives the rows that vanish at the odd permutations. `TestTables` checks that the rows are orthonormal. Take the classes of $1$, $(1\ 2)$, $(1\ 2)(3\ 4)$, $(1\ 2)(3\ 4)(5\ 6)$, $(1\ 2\ 3)$, $(1\ 2\ 3)(4\ 5)$, $(1\ 2\ 3)(4\ 5\ 6)$, $(1\ 2\ 3\ 4)$, $(1\ 2\ 3\ 4)(5\ 6)$, $(1\ 2\ 3\ 4\ 5)$ and $(1\ 2\ 3\ 4\ 5\ 6)$. The table is as follows.
 
 | | $1$ | $2$ | $2^2$ | $2^3$ | $3$ | $3\,2$ | $3^2$ | $4$ | $4\,2$ | $5$ | $6$ |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -169,7 +169,7 @@ After step $i$, the column holds the numbers of the levels $1, \dots, i$ in its 
 ::: solution exr:symr-unique-orbits
 Since $\varepsilon\operatorname{Ind}_{S_{\lambda'}}1 = \operatorname{Ind}_{S_{\lambda'}}\operatorname{Res}\varepsilon$, reciprocity gives $\langle \xi^\lambda, \varepsilon\xi^{\lambda'} \rangle = \langle \operatorname{Res}_{S_{\lambda'}}\xi^\lambda, \varepsilon \rangle$. The character $\operatorname{Res}_{S_{\lambda'}}\xi^\lambda$ is the permutation character of $S_{\lambda'}$ on the tabloids of shape $\lambda$. It is the sum of $\operatorname{Ind}_K^{S_{\lambda'}}1$ over the orbits, where $K$ is the stabilizer of a tabloid in the orbit. By reciprocity, $\langle \operatorname{Ind}_K 1, \varepsilon \rangle = \langle 1, \operatorname{Res}_K\varepsilon \rangle_K$, which is $1$ when $\varepsilon$ is trivial on $K$ and $0$ if not.
 
-Take a filling $s$ of $\lambda$, and let $S_{\lambda'}$ be the group of the permutations that map each column of $s$ onto itself. The column lengths are $\lambda'_1, \lambda'_2, \dots$, so this group is conjugate to the Young subgroup of $\lambda'$. The stabilizer of a tabloid $\{t\}$ in it is the group of the permutations that map each set (row $i$ of $t$) $\cap$ (column $j$ of $s$) onto itself. If one of these sets has two numbers, $K$ holds their transposition and $\varepsilon$ is not trivial on $K$. If not, $K = 1$. So the inner product is the number of orbits of the tabloids $\{t\}$ with no two numbers of a row of $t$ in one column of $s$.
+Take a filling $s$ of $\lambda$, and let $S_{\lambda'}$ be the group of the permutations that map each column of $s$ onto itself. The column lengths are $\lambda'_1, \lambda'_2, \dots$, so this group is conjugate to the Young subgroup $S_{\lambda'}$, and inducing from either gives the same character. The stabilizer of a tabloid $\{t\}$ in it is the group of the permutations that map each set (row $i$ of $t$) $\cap$ (column $j$ of $s$) onto itself. If one of these sets has two numbers, $K$ holds their transposition and $\varepsilon$ is not trivial on $K$. If not, $K = 1$. So the inner product is the number of orbits of the tabloids $\{t\}$ with no two numbers of a row of $t$ in one column of $s$.
 
 By part 2 of @lem:symr-row-column, row $i$ of such a $t$ has one number in each of the columns $1, \dots, \lambda_i$ of $s$. So $\{t\}$ gives, for each column $j$, a bijection between the numbers of column $j$ and the rows $i$ with $\lambda_i \ge j$. The column group acts on these bijections freely and with one orbit. One element of this orbit is the tabloid of $s$ itself. So there is exactly one orbit, and $\langle \xi^\lambda, \varepsilon\xi^{\lambda'} \rangle = 1$.
 :::

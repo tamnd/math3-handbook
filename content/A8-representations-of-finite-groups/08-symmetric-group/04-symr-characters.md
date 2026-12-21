@@ -38,7 +38,7 @@ Let $\lambda$ and $\mu$ be partitions of $n$.
 1. Put $H = S_\lambda$ and $K = S_{\mu'}$, and let $S$ be a set of representatives of $K \backslash S_n / H$. By @cor:mck-intertwining with $\psi = 1$ and $\varphi = \operatorname{Res}_K\varepsilon$,
 $$ \langle \xi^\lambda, \varepsilon\xi^{\mu'} \rangle = \sum_{s \in S}\langle 1, \varepsilon \rangle_{K_s}, \qquad K_s = K \cap sHs^{-1} . $$
 By @lem:symr-double-cosets with $\nu = \mu'$, $K_s$ permutes each set $s(R_i) \cap B_j$ in all ways. If one of these sets has two elements, $K_s$ contains a transposition, so $\varepsilon$ is not trivial on $K_s$, and $\langle 1, \varepsilon \rangle_{K_s} = 0$ by @thm:chor-orthogonality. Otherwise $K_s = 1$ and the term is $1$. So the sum counts the double cosets with $A(s)$ a matrix of $0$s and $1$s. By part 1 of the lemma, this is the number of such matrices.
-2. Let $A$ be such a matrix, and take $s$ with $A(s) = A$. Let $t$ be the filling of $\lambda$ with the numbers of $s(R_i)$ in row $i$. Column $j$ of $\mu$ has $\mu'_j = |B_j|$ boxes, so there is a filling $u$ of $\mu$ with the numbers of $B_j$ in column $j$. Since $A$ has entries $0$ and $1$, two numbers in a row of $t$ never lie in a column of $u$. By @lem:symr-row-column, $\mu \trianglerighteq \lambda$.
+2. By part 1 there is a matrix $A$ of $0$s and $1$s with these row and column sums. Take $s$ with $A(s) = A$. Let $t$ be the filling of $\lambda$ with the numbers of $s(R_i)$ in row $i$. Column $j$ of $\mu$ has $\mu'_j = |B_j|$ boxes, so there is a filling $u$ of $\mu$ with the numbers of $B_j$ in column $j$. Since $A$ has entries $0$ and $1$, two numbers in a row of $t$ never lie in a column of $u$. By @lem:symr-row-column, $\mu \trianglerighteq \lambda$.
 3. Let $\mu = \lambda$. The diagram gives one such matrix: $A_{ij} = 1$ when $j \le \lambda_i$, and $0$ otherwise. Conversely, for any such matrix, part 2 of @lem:symr-row-column applies to the fillings $t$ and $u$ above. So row $i$ of $t$ meets exactly the columns $1, \dots, \lambda_i$ of $u$, and $A$ is the diagram. So the number is $1$. Now write $\xi^\lambda = \sum_\chi m_\chi\chi$ and $\varepsilon\xi^{\lambda'} = \sum_\chi n_\chi\chi$, with the sums over $\operatorname{Irr}(S_n)$. Then $\sum_\chi m_\chi n_\chi = 1$ with all $m_\chi, n_\chi \ge 0$ integers. So exactly one $\chi$ has $m_\chi n_\chi \ne 0$, and for it $m_\chi = n_\chi = 1$.
 :::
 
@@ -56,7 +56,7 @@ Let $\chi^\lambda = \chi^\mu$. This character is a constituent of $\xi^\lambda$ 
 
 Conjugation of partitions matches the sign twist of characters (@fig:symr-conjugate).
 
-::: proposition prop:symr-conjugate (Three rows and the sign twist)
+::: proposition prop:symr-conjugate (Trivial, sign and standard characters, and conjugation)
 Let $n \ge 2$, and let $\pi$ be the permutation character of $S_n$ on $\{1, \dots, n\}$.
 
 1. $\chi^{(n)} = 1$ and $\chi^{(1^n)} = \varepsilon$.

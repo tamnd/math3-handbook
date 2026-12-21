@@ -5,7 +5,7 @@ title: Young's lattice
 The degrees of the tables so far have a pattern that the diagrams explain. Put all the partitions of all $n \ge 0$ together, with the empty partition $\emptyset$ for $n = 0$. Order them by the inclusion of their diagrams. A partition $\lambda$ of $n$ covers a partition $\mu$ of $n - 1$ when the diagram of $\lambda$ is the diagram of $\mu$ plus one box. This ordered set is Young's lattice, and @fig:symr-young-lattice shows it up to $n = 5$.
 
 ::: figure fig:symr-young-lattice {fig=a8-symr-young-lattice width=0.95}
-Young's lattice from the empty diagram up to the seven partitions of $5$, one level for each $n$. An edge joins two diagrams that differ by one box. The number next to each diagram is $f^\lambda$, the number of paths up to it from the empty diagram, which is the sum of the numbers of the diagrams one level below it.
+Young's lattice from the empty diagram up to the seven partitions of $5$, one level for each $n$. An edge joins two diagrams that differ by one box. The number next to each diagram is $f^\lambda$, the number of paths up to it from the empty diagram, which is the sum of the numbers of the diagrams one level below it that it covers.
 :::
 
 Let $f^\lambda$ be the number of paths $\emptyset = \lambda^{(0)}, \lambda^{(1)}, \dots, \lambda^{(n)} = \lambda$ in which each diagram covers the one before. The last step of a path adds a box that ends both its row and its column in $\lambda$. So $f^\emptyset = 1$ and
