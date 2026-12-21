@@ -1,7 +1,7 @@
 ---
 title: Một dự án nhỏ
 source: content/F6-category-theory/13-mathlib/07-ctml-project.md
-source_hash: "34e97464"
+source_hash: "bbce2277"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Cho `α` và `β` là các tiền thứ tự, và cho `f : α → β` đơn đi�
 Cấu xạ `i ⟶ j` cho `i ≤ j` qua `leOfHom`, nên `h` cho `f i ≤ f j`, và `homOfLE` cho cấu xạ `f i ⟶ f j`. Các tiên đề `map_id` và `map_comp` so sánh hai cấu xạ `f i ⟶ f k`, và hai cấu xạ bất kỳ như vậy đều bằng nhau.
 :::
 
-Hàm số liền sau trên ℕ là một ví dụ. Bổ đề `Nat.succ_le_succ` chuyển $m \le n$ thành $m + 1 \le n + 1$, nên nó chứng minh tính đơn điệu.
+Hàm số liền sau trên $\mathbb{N}$ là một ví dụ. Bổ đề `Nat.succ_le_succ` chuyển $m \le n$ thành $m + 1 \le n + 1$, nên nó chứng minh tính đơn điệu.
 ```lean
 def succF : ℕ ⥤ ℕ := Monotone.functor (f := Nat.succ) (fun _ _ h => Nat.succ_le_succ h)
 example : succF.obj 3 = 4 := rfl

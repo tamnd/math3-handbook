@@ -5,6 +5,7 @@ from fractions import Fraction
 
 from mhb.figlib import FULL, figure
 from _s14 import dot, line, meet, plane
+from halo_plane import halo   # the numbers of the axes on white boxes: a line runs through them
 
 L1, L2 = (2, -1), (Fraction(-1, 2), 4)
 A, B = (3, 5), (4, 2)
@@ -17,7 +18,7 @@ def d2(p, q):
 
 @figure("s14-ppl-perp", size=(FULL * 0.55, 3.0), alt="A coordinate plane from -1 to 6 across and -1 to 6 up. The line y = 2x - 1 rises steeply and the line y = -one half x + 4 falls gently. They meet at P = (2, 3), where a square mark shows a right angle. The point A = (3, 5) is on the first line and B = (4, 2) is on the second, and a dotted segment joins A and B.")
 def perp(c):
-    P = plane(c, *BOX, ux=0.42, uy=0.42)
+    P = plane(halo(c), *BOX, ux=0.42, uy=0.42)
     assert L1[0] * L2[0] == -1
     line(c, P, *L1, BOX, label="y = 2x - 1", pos="right")
     line(c, P, *L2, BOX, label="y = -\\tfrac{1}{2}x + 4", at=5, pos="above right")

@@ -1,7 +1,7 @@
 ---
 title: Định lý hàm ngược
 source: content/N7-functional-analysis/05-baire-at-work/07-omap-inverse-function.md
-source_hash: "8f27e515"
+source_hash: "bcf0d1a2"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ và $2 R < 1$. Hình cầu $\bar B$ đầy đủ, nên theo @thm:cmap-banach ph�
 
 ## Phương pháp Newton
 
-Một bước Newton từ $u_k$ giải $D F(u_k)(u_{k+1} - u_k) = g - F(u_k)$. Sau khi khử $u_k + 2 V(u_k^2)$, đây là phương trình Volterra tuyến tính
+Một bước Newton từ $u_k$ giải $D F(u_k)(u_{k+1} - u_k) = g - F(u_k)$. Cộng $u_k + 2 V(u_k^2)$ vào cả hai vế rồi chuyển số hạng $V(u_k^2)$ sang vế trái, ta được phương trình Volterra tuyến tính
 $$ u_{k+1} + V(2 u_k u_{k+1} - u_k^2) = g . $$
 Trên một lưới, công thức hình thang biến nó thành một lượt quét từ trái sang phải. Phương trình tại $x_i$ chỉ chứa các giá trị tại $x_0, \dots, x_i$. Vậy mỗi bước lưới giải một phương trình tuyến tính một ẩn, với hệ số $1 + \tau \, a(x_i)$, hệ số này khác $0$ khi $\tau \lVert a \rVert_\infty < 1$.
 

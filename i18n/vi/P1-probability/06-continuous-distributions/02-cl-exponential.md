@@ -1,7 +1,7 @@
 ---
 title: Phân phối mũ
 source: content/P1-probability/06-continuous-distributions/02-cl-exponential.md
-source_hash: "59906ba1"
+source_hash: "927c1743"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Trở lại tổng đài hỗ trợ ở @sec:dl-rare-events, nơi các cuộc g�
 ## Định nghĩa
 
 ::: definition def:exponential-law (Phân phối mũ)
-Cho $\lambda > 0$. Một biến ngẫu nhiên $X$ có **phân phối mũ** với cường độ $\lambda$ nếu nó có mật độ
+Cho $\lambda > 0$. Một biến ngẫu nhiên $X$ có **phân phối mũ** với **cường độ** $\lambda$ nếu nó có mật độ
 $$ f(x) = \begin{cases} \lambda e^{-\lambda x} , & x \ge 0 , \\ 0 , & x < 0 . \end{cases} $$
 Ta viết $X \sim \operatorname{Exp}(\lambda)$.
 :::
