@@ -14,7 +14,7 @@ N3 asks what the proofs of this book have in common. Many of them use only a dis
 
 ## A2 Advanced Linear Algebra
 
-A2 is a second course in linear algebra after A1. It treats vector spaces over any field, quotients and dual spaces, and the structure of a linear operator, up to its milestone, the Jordan normal form. Then it treats inner products, the spectral theorem, bilinear forms, tensor products and exterior algebra. A2 uses this book in three places. Chapter 13 of A2 uses the sequences, the limits and the series of Chapters 2 to 4 for the norms of matrices. When the spectral radius of $A$ is less than $1$, the powers $A^k$ tend to $0$, and $(I - A)^{-1} = I + A + A^2 + \cdots$ is a geometric series of matrices. Chapter 14 of A2 uses the model of floating point numbers of Section 13.1 to judge the algorithms of numerical linear algebra. Section 8.6 of A2 uses the integrals of continuous functions of Chapters 10 and 11 for the inner product of Fourier series.
+A2 is a second course in linear algebra after A1. It treats vector spaces over any field, quotients and dual spaces, and the structure of a linear operator, up to its milestone, the Jordan normal form. Then it treats inner products, the spectral theorem, bilinear forms, tensor products and exterior algebra. A2 uses this book in three places. Chapter 13 of A2 uses the sequences, the limits and the series of Chapters 2 to 4 for the norms of matrices. When the spectral radius of $A$ is less than $1$, the powers $A^k$ tend to $0$, and $(I - A)^{-1} = I + A + A^2 + \cdots$ is a geometric series of matrices. Chapter 14 of A2 uses the model of floating point numbers of Section 13.1 to judge the algorithms of numerical linear algebra. Section 8.7 of A2 uses the integrals of continuous functions of Chapters 10 and 11 for the inner product of Fourier series.
 
 ## P1 Probability
 
@@ -22,7 +22,7 @@ P1 builds probability on sets of outcomes, events and a measure of their size. I
 
 ## Alongside this book
 
-A1 Linear Algebra and D1 Discrete Mathematics are books of the same year, and both need only F1. D1 meets this book in its Link sections. Section 5.3 of D1 counts derangements: the share of the $n!$ orders of $n$ letters in which no letter keeps its place tends to $1/e$. D1 proves this with the series of $\exp(-1)$ of Chapter 16 and the alternating series test of Section 4.5. Chapter 7 of D1 treats generating functions as formal power series, and its last section asks when they converge, with the radius of convergence of Section 15.1.
+A1 Linear Algebra and D1 Discrete Mathematics are books of the same year. D1 needs only F1, and A1 needs only the school books up to S24 Precalculus. D1 meets this book in its Link sections. Section 5.3 of D1 counts derangements: the share of the $n!$ orders of $n$ letters in which no letter keeps its place tends to $1/e$. D1 proves this with the series of $\exp(-1)$ of Chapter 16 and the alternating series test of Section 4.5. Chapter 7 of D1 treats generating functions as formal power series, and its last section asks when they converge, with the radius of convergence of Section 15.1.
 
 ## Further on
 

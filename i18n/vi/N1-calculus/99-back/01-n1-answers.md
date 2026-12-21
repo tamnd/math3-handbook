@@ -1,7 +1,7 @@
 ---
 title: Đáp án bài kiểm tra
 source: content/N1-calculus/99-back/01-n1-answers.md
-source_hash: "25caa95b"
+source_hash: "01446c63"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,4 +24,4 @@ reviewed_by: ""
 12. Mỗi phần tử $1 - 1/n$ nhỏ hơn $1$, nên mọi $b \ge 1$ là một cận trên của $S$. Cho $b < 1$, và lấy một số nguyên $n > \frac{1}{1 - b}$. Khi đó $\frac1n < 1 - b$, nên $1 - \frac1n > b$, và $b$ không phải là một cận trên. Vậy các cận trên của $S$ là các số của $[1, \infty)$, và cận trên nhỏ nhất là $1$. Số này không thuộc $S$, vì $1 - 1/n < 1$ với mọi $n$. Mục 1.4 chứng minh rằng một số nguyên $n$ như vậy tồn tại. (F1, Mục 6.7.)
 13. Lấy $q' = \frac{2q + 2}{q + 2}$, một số hữu tỉ dương. Khi đó $q' - q = \frac{2 - q^2}{q + 2} > 0$, nên $q' > q$. Ngoài ra $q'^2 - 2 = \frac{(2q + 2)^2 - 2(q + 2)^2}{(q + 2)^2} = \frac{2(q^2 - 2)}{(q + 2)^2} < 0$, nên $q' \in A$. Mục 1.1 bắt đầu từ lỗ hổng này. (F1, Mục 11.5.)
 14. Liệt kê các số hữu tỉ trong $[0, 1]$ theo mẫu số ở dạng tối giản: $0, 1, \frac12, \frac13, \frac23, \frac14, \frac34, \frac15, \dots$. Với mỗi mẫu số chỉ có hữu hạn số, nên mỗi số xuất hiện ở một vị trí nào đó trong danh sách. (Hoặc nói rằng tập này là một tập con của $\mathbb{Q}$, mà $\mathbb{Q}$ đếm được.) Lập luận đường chéo của Cantor chứng minh rằng tập tất cả các dãy gồm các số $0$ và $1$ là không đếm được. Từ một danh sách bất kỳ các dãy như vậy, lập luận dựng một dãy $d$ có số hạng ở vị trí $k$ khác số hạng ở vị trí $k$ của dãy thứ $k$ trong danh sách. Vậy $d$ không ở vị trí nào của danh sách, và không danh sách nào chứa mọi dãy. Mục 1.7 chứng minh bằng các khoảng lồng nhau rằng $\mathbb{R}$ không đếm được. (F1, Mục 10.3 và 10.5.)
-15. (a) $|x - 3| < 2$ nghĩa là $-2 < x - 3 < 2$, nên tập thứ nhất là $(1, 5)$. $|2x + 1| \ge 5$ nghĩa là $2x + 1 \ge 5$ hoặc $2x + 1 \le -5$, tức là $x \ge 2$ hoặc $x \le -3$, nên tập thứ hai là $(-\infty, -3] \cup [2, \infty)$. (b) $\left( \sqrt{n + 1} - \sqrt{n} \right) \left( \sqrt{n + 1} + \sqrt{n} \right) = (n + 1) - n = 1$. Chia cho $\sqrt{n + 1} + \sqrt{n}$, là một số dương. Với $n \ge 1$, mẫu số lớn hơn $2 \sqrt{n}$, vì $\sqrt{n + 1} > \sqrt{n}$, và điều này cho chặn cần tìm. Mục 1.2 chứng minh các quy tắc của giá trị tuyệt đối. (Đại số ở trường: giá trị tuyệt đối và căn bậc hai.)
+15. (a) $|x - 3| < 2$ nghĩa là $-2 < x - 3 < 2$, nên tập thứ nhất là $(1, 5)$. $|2x + 1| \ge 5$ nghĩa là $2x + 1 \ge 5$ hoặc $2x + 1 \le -5$, tức là $x \ge 2$ hoặc $x \le -3$, nên tập thứ hai là $(-\infty, -3] \cup [2, \infty)$. (b) $\left( \sqrt{n + 1} - \sqrt{n} \right) \left( \sqrt{n + 1} + \sqrt{n} \right) = (n + 1) - n = 1$. Chia cho $\sqrt{n + 1} + \sqrt{n}$, là một số dương. Với $n \ge 1$, mẫu số lớn hơn $2 \sqrt{n}$, vì $\sqrt{n + 1} > \sqrt{n}$, và điều này cho chặn cần tìm. Mục 1.2 chứng minh các quy tắc của giá trị tuyệt đối. (S17, Mục 4.3, và S15, Mục 2.4.)

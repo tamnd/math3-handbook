@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.84pt" height="128.85pt" viewBox="0 0 357.84 128.85">
-<!-- figure n1-front-chapter-graph from figs/N1/n1-front-chapter-graph.py, function chapter_graph; no label -->
-<metadata id="m3-figure">{"name": "n1-front-chapter-graph", "source": "figs/N1/n1-front-chapter-graph.py", "function": "chapter_graph", "labels": [], "sha256": "cfe64ba5515f18dc3cb58192fac1bff01177a4b0b017faeb3720d6a330fc0f01", "alt": "Five rounded boxes, one for each part of the book, with the numbers and titles of its chapters. Part I is on the left. Part II is in the middle at the top, with Part III below it. Part V is on the right at the top, with Part IV below it. Solid arrows go from Part I to Part II, down from Part II to Part III, from Part III to Part IV, and up from Part IV to Part V. A dashed arrow goes back from the line of Chapter 16 in Part IV to the line of Chapter 12 in Part III."}</metadata>
+<!-- figure n1-front-chapter-graph from figs/N1/n1-front-chapter-graph.py, function chapter_graph; fig:n1-chapter-graph -->
+<metadata id="m3-figure">{"name": "n1-front-chapter-graph", "source": "figs/N1/n1-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:n1-chapter-graph"], "sha256": "cfe64ba5515f18dc3cb58192fac1bff01177a4b0b017faeb3720d6a330fc0f01", "alt": "Five rounded boxes, one for each part of the book, with the numbers and titles of its chapters. Part I is on the left. Part II is in the middle at the top, with Part III below it. Part V is on the right at the top, with Part IV below it. Solid arrows go from Part I to Part II, down from Part II to Part III, from Part III to Part IV, and up from Part IV to Part V. A dashed arrow goes back from the line of Chapter 16 in Part IV to the line of Chapter 12 in Part III."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

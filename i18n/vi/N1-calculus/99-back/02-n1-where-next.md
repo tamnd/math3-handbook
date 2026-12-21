@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/N1-calculus/99-back/02-n1-where-next.md
-source_hash: "5a8566d4"
+source_hash: "1b910e94"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ N3 hỏi các chứng minh của cuốn sách này có điểm gì chung. Nhiề
 
 ## A2 Đại số tuyến tính nâng cao
 
-A2 là khóa học thứ hai về đại số tuyến tính sau A1. Sách bàn về không gian vectơ trên một trường bất kỳ, không gian thương và không gian đối ngẫu, và cấu trúc của một toán tử tuyến tính, cho tới cột mốc của sách là dạng chuẩn Jordan. Sau đó sách bàn về tích trong, định lý phổ, dạng song tuyến tính, tích tenxơ và đại số ngoài. A2 dùng cuốn sách này ở ba chỗ. Chương 13 của A2 dùng dãy, giới hạn và chuỗi của Chương 2 đến 4 cho chuẩn của ma trận. Khi bán kính phổ của $A$ nhỏ hơn $1$, các lũy thừa $A^k$ tiến tới $0$, và $(I - A)^{-1} = I + A + A^2 + \cdots$ là một chuỗi hình học của các ma trận. Chương 14 của A2 dùng mô hình số dấu phẩy động của Mục 13.1 để đánh giá các thuật toán của đại số tuyến tính số. Mục 8.6 của A2 dùng tích phân của các hàm liên tục của Chương 10 và 11 cho tích trong của chuỗi Fourier.
+A2 là khóa học thứ hai về đại số tuyến tính sau A1. Sách bàn về không gian vectơ trên một trường bất kỳ, không gian thương và không gian đối ngẫu, và cấu trúc của một toán tử tuyến tính, cho tới cột mốc của sách là dạng chuẩn Jordan. Sau đó sách bàn về tích trong, định lý phổ, dạng song tuyến tính, tích tenxơ và đại số ngoài. A2 dùng cuốn sách này ở ba chỗ. Chương 13 của A2 dùng dãy, giới hạn và chuỗi của Chương 2 đến 4 cho chuẩn của ma trận. Khi bán kính phổ của $A$ nhỏ hơn $1$, các lũy thừa $A^k$ tiến tới $0$, và $(I - A)^{-1} = I + A + A^2 + \cdots$ là một chuỗi hình học của các ma trận. Chương 14 của A2 dùng mô hình số dấu phẩy động của Mục 13.1 để đánh giá các thuật toán của đại số tuyến tính số. Mục 8.7 của A2 dùng tích phân của các hàm liên tục của Chương 10 và 11 cho tích trong của chuỗi Fourier.
 
 ## P1 Xác suất
 
@@ -26,7 +26,7 @@ P1 xây dựng xác suất trên các tập kết quả, các biến cố và m�
 
 ## Song song với cuốn sách này
 
-A1 Đại số tuyến tính và D1 Toán rời rạc là các cuốn sách cùng năm, và cả hai chỉ cần F1. D1 gặp cuốn sách này trong các mục Liên kết của nó. Mục 5.3 của D1 đếm các hoán vị không điểm cố định: tỉ lệ trong $n!$ cách sắp xếp $n$ chữ cái mà không chữ cái nào giữ nguyên vị trí tiến tới $1/e$. D1 chứng minh điều này bằng chuỗi của $\exp(-1)$ của Chương 16 và tiêu chuẩn chuỗi đan dấu của Mục 4.5. Chương 7 của D1 bàn về hàm sinh như chuỗi lũy thừa hình thức, và mục cuối của chương hỏi khi nào chúng hội tụ, bằng bán kính hội tụ của Mục 15.1.
+A1 Đại số tuyến tính và D1 Toán rời rạc là các cuốn sách cùng năm. D1 chỉ cần F1, còn A1 chỉ cần các sách ở trường cho tới S24 Tiền giải tích. D1 gặp cuốn sách này trong các mục Liên kết của nó. Mục 5.3 của D1 đếm các hoán vị không điểm cố định: tỉ lệ trong $n!$ cách sắp xếp $n$ chữ cái mà không chữ cái nào giữ nguyên vị trí tiến tới $1/e$. D1 chứng minh điều này bằng chuỗi của $\exp(-1)$ của Chương 16 và tiêu chuẩn chuỗi đan dấu của Mục 4.5. Chương 7 của D1 bàn về hàm sinh như chuỗi lũy thừa hình thức, và mục cuối của chương hỏi khi nào chúng hội tụ, bằng bán kính hội tụ của Mục 15.1.
 
 ## Xa hơn nữa
 
