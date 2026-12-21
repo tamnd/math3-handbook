@@ -2,7 +2,7 @@
 title: Large girth and large chromatic number again
 ---
 
-D3 proved Erdős's theorem (@thm:vcol-erdos-girth): for all $k$ and $g$ there is a graph with [[girth|girth]] more than $g$ and chromatic number more than $k$. Its proof is the deletion method. A random graph $G(n, p)$ with $p = n^{\theta - 1}$ and $0 < \theta < 1/g$ has fewer than $n/2$ cycles of length at most $g$, and no independent set of size $a = \lceil 3 \ln n / p \rceil$, with a positive probability. One vertex is removed from each short cycle. The graph that remains has more than $n/2$ vertices, girth more than $g$, and $\alpha < a$, so its chromatic number is more than $n / (2a)$.
+D3 proved Erdős's theorem (@thm:vcol-erdos-girth): for all $k$ and $g$ there is a graph with [[girth|girth]] more than $g$ and chromatic number more than $k$. Its proof is the deletion method. With a positive probability, $G(n, p)$ with $p = n^{\theta - 1}$ and $0 < \theta < 1/g$ has fewer than $n/2$ cycles of length at most $g$ and no independent set of size $\lceil 3 \ln n / p \rceil$. One vertex is removed from each short cycle.
 
 The first step needs the mean number of short cycles. D3 bounded it by $n^i p^i$ for each length $i$. Here is the exact value.
 

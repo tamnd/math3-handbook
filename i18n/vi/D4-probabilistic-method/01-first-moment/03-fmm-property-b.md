@@ -1,7 +1,7 @@
 ---
 title: Siêu đồ thị và tính chất B
 source: content/D4-probabilistic-method/01-first-moment/03-fmm-property-b.md
-source_hash: "236929cc"
+source_hash: "d715cfb1"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Cho $H = (V, E)$ là $k$-đều với $|E| < 2^{k-1}$. Tô mỗi điểm màu đ
 $$
 \mathbb{E} X = |E| \, 2^{1-k} < 1.
 $$
-Theo @eq:fmm-first-moment, $P(X = 0) > 0$. Vậy có một cách tô không có cạnh đơn sắc nào, và $H$ có tính chất B.
+Theo @eq:fmm-first-moment, $\mathbb{P}(X = 0) > 0$. Vậy có một cách tô không có cạnh đơn sắc nào, và $H$ có tính chất B.
 :::
 
 Chứng minh cho nhiều hơn một cách tô. Một cách tô ngẫu nhiên là tốt với xác suất ít nhất $1 - |E| \, 2^{1-k}$. Nếu ta rút các cách tô cho đến khi được một cách tốt, số lần rút có phân phối hình học, với trung bình nhiều nhất là $1/(1 - |E| \, 2^{1-k})$.
@@ -79,7 +79,7 @@ Chọn các tập con $k$ phần tử $F_1, \dots, F_m$ của $V$, mỗi tập c
 
 Cố định một cách tô $\chi$ của $V$ với $a$ điểm đỏ và $v - a$ điểm xanh. Một tập con $k$ phần tử chọn đều là đơn sắc dưới $\chi$ với xác suất $f(a)/\binom{v}{k}$, trong đó $f(a) = \binom{a}{k} + \binom{v-a}{k}$. Theo quy tắc Pascal, $f(a + 1) - f(a) = \binom{a}{k-1} - \binom{v-a-1}{k-1}$. Với $a < u$ ta có $a \le u - 1 < u \le v - a - 1$, nên $f(a + 1) \le f(a)$. Vì $f(a) = f(v - a)$, giá trị nhỏ nhất của $f$ là $f(u) = 2\binom{u}{k}$. Vậy mỗi $F_i$ là đơn sắc dưới $\chi$ với xác suất ít nhất $p$, và
 $$
-P(\text{không có } F_i \text{ nào đơn sắc dưới } \chi) \le (1 - p)^m \le e^{-pm}.
+\mathbb{P}(\text{không có } F_i \text{ nào đơn sắc dưới } \chi) \le (1 - p)^m \le e^{-pm}.
 $$
 Có $2^v$ cách tô. Theo cận hợp (@thm:union-bound), xác suất để có một cách tô tốt cho mọi $F_i$ nhiều nhất là $2^v e^{-pm}$. Số này nhỏ hơn 1 khi $m > v \ln 2/p$. Lấy $m = \lfloor v \ln 2/p \rfloor + 1$. Khi đó có một cách chọn $F_1, \dots, F_m$ không có cách tô tốt nào. Các tập phân biệt trong chúng tạo thành một siêu đồ thị $k$-đều có nhiều nhất $m$ cạnh và không có tính chất B, nên $m(k) \le m$.
 

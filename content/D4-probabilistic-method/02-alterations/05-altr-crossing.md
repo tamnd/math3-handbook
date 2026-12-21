@@ -2,7 +2,7 @@
 title: The crossing lemma
 ---
 
-A graph is [[planar-graph|planar]] when it has a drawing in the plane in which no two edges cross. A graph with many edges is not planar, and it seems plain that it must have many crossings. The crossing lemma makes this exact, and its proof deletes vertices at random.
+A graph is [[planar-graph|planar]] when it has a drawing in the plane in which no two edges cross. The crossing lemma shows that a graph with many edges has many crossings, and its proof deletes vertices at random.
 
 A drawing of a graph $G$ puts each vertex at its own point of the plane, and each edge on a simple curve that joins its two ends and passes through no other vertex. We call a drawing good if it has three properties. Two edges meet in finitely many points. Two edges with a common end meet only at that end. Two edges with no common end meet at most once, where they cross. A crossing is a pair of edges with no common end that meet. Drawings with straight edges in which no three vertices lie on a line are good. @fig:altr-crossing shows two such drawings of $K_6$.
 
@@ -10,7 +10,7 @@ A drawing of a graph $G$ puts each vertex at its own point of the plane, and eac
 The **crossing number** $\operatorname{cr}(G)$ of a graph $G$ is the least number of crossings in a good drawing of $G$.
 :::
 
-A good drawing with no crossing is a drawing of a plane graph, so $\operatorname{cr}(G) = 0$ exactly when $G$ is planar. Some books allow all drawings in the definition. A drawing with the least number of crossings can always be made good, by exchanging pieces of two edges at a point where they meet, so both definitions give the same number. We use only good drawings and do not need this fact.
+A good drawing with no crossing is a drawing of a plane graph, so $\operatorname{cr}(G) = 0$ exactly when $G$ is planar.
 
 ::: figure fig:altr-crossing {fig=d4-altr-crossing width=1}
 Two drawings of $K_6$ with straight edges. (a) On a regular hexagon, each set of four vertices gives one crossing, so there are $\binom{6}{4} = 15$ crossings. (b) On two triangles, one inside the other and turned a little, there are 3 crossings, shown as accent dots.
@@ -49,8 +49,6 @@ $$ p^4 \operatorname{cr}(G) \ge p^2 m - 3 p n , \qquad \operatorname{cr}(G) \ge 
 Take $p = 4n/m$, which is at most 1 since $m \ge 4n$. Then
 $$ \operatorname{cr}(G) \ge \frac{m^3}{16 n^2} - \frac{3 m^3}{64 n^2} = \frac{m^3}{64 n^2} . $$
 :::
-
-The proof uses the weak bound $m - 3n$ on a random part of the graph. The part has $p^2 m$ edges and $pn$ vertices, so for the right $p$ the weak bound is strong for the part. Each crossing of the part is a crossing of $G$, and it survives with probability $p^4$.
 
 For $K_n$ we have $m = n(n - 1)/2$, and $m \ge 4n$ when $n \ge 9$. The lemma gives $\operatorname{cr}(K_n) \ge n(n - 1)^3 / 512$. A. Hill found drawings of $K_n$ with
 $$ H(n) = \frac{1}{4} \left\lfloor \frac{n}{2} \right\rfloor \left\lfloor \frac{n - 1}{2} \right\rfloor \left\lfloor \frac{n - 2}{2} \right\rfloor \left\lfloor \frac{n - 3}{2} \right\rfloor $$

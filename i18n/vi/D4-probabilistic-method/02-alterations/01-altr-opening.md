@@ -1,12 +1,12 @@
 ---
 title: Số Ramsey bằng phép xóa
 source: content/D4-probabilistic-method/02-alterations/01-altr-opening.md
-source_hash: "35237eae"
+source_hash: "ab5edc92"
 translator: agent
 reviewed_by: ""
 ---
 
-Tô mỗi cạnh của $K_n$ màu đỏ hoặc màu xanh, mỗi màu với xác suất $1/2$, độc lập với các cạnh khác. Erdős dùng cách tô ngẫu nhiên này để chứng minh $R(k, k) > 2^{k/2}$ với $k \ge 3$ (@thm:erdos-lower-bound). Lập luận của ông đòi hỏi số bản sao [[monochromatic|đơn sắc]] trung bình của $K_k$ nhỏ hơn 1. Bây giờ ta cho phép trung bình lớn hơn và sửa cách tô về sau.
+Tô mỗi cạnh của $K_n$ màu đỏ hoặc màu xanh, mỗi màu với xác suất $1/2$, độc lập với các cạnh khác. Chứng minh của Erdős cho $R(k, k) > 2^{k/2}$ với $k \ge 3$ (@thm:erdos-lower-bound) đòi hỏi số bản sao [[monochromatic|đơn sắc]] trung bình của $K_k$ nhỏ hơn 1. Bây giờ ta cho phép trung bình lớn hơn và sửa cách tô.
 
 ::: theorem thm:altr-ramsey-deletion (Số Ramsey bằng phép xóa)
 Với mọi số nguyên $n \ge 1$ và $k \ge 2$,
@@ -21,11 +21,11 @@ Một biến ngẫu nhiên nhận một giá trị không vượt quá trung bì
 Bây giờ bỏ một đỉnh khỏi mỗi tập $k$ phần tử đơn sắc của cách tô này. Có nhiều nhất $X$ đỉnh bị bỏ, nên còn lại ít nhất $n - X$ đỉnh. Mỗi tập $k$ phần tử đơn sắc đã mất một đỉnh, nên cách tô của đồ thị đầy đủ trên các đỉnh còn lại không có $K_k$ đơn sắc nào. Theo định nghĩa của $R(k, k)$, điều này cho $R(k, k) > n - X \ge n - \mathbb{E}[X]$.
 :::
 
-Chứng minh có hai bước. Thứ nhất, trung bình một đối tượng ngẫu nhiên có vài phần xấu. Thứ hai, một thay đổi sau lựa chọn ngẫu nhiên loại bỏ các phần xấu, và trung bình chặn chi phí của thay đổi đó. Đây là **phương pháp xóa**, còn gọi là [phương pháp sửa đổi]{.idx}. Trong phương pháp mômen bậc nhất của Chương 1, bước thứ hai là rỗng: trung bình của các phần xấu nhỏ hơn 1, nên có một đối tượng không có phần xấu nào.
+Chứng minh có hai bước. Thứ nhất, trung bình một đối tượng ngẫu nhiên có vài phần xấu. Thứ hai, một thay đổi sau lựa chọn ngẫu nhiên loại bỏ các phần xấu, và trung bình chặn chi phí của thay đổi đó. Đây là **phương pháp xóa**, còn gọi là [phương pháp sửa đổi]{.idx}.
 
 ## Cận này lớn đến đâu?
 
-Vế phải của @eq:altr-ramsey-deletion là một hàm của $n$. Với $n$ nhỏ, trung bình bị trừ đi rất nhỏ và cận gần bằng $n$. Với $n$ lớn, trung bình tăng như $n^k$ và cận trở thành âm. @fig:altr-ramsey-bound cho thấy hàm này với $k = 10$.
+Vế phải của @eq:altr-ramsey-deletion gần bằng $n$ với $n$ nhỏ, và âm với $n$ lớn. @fig:altr-ramsey-bound cho thấy hàm này với $k = 10$.
 
 ::: figure fig:altr-ramsey-bound {fig=d4-altr-ramsey-bound width=1}
 Cận $n - \binom{n}{10} 2^{-44}$ của @thm:altr-ramsey-deletion với $k = 10$. Giá trị lớn nhất của nó là $115.1$, tại $n = 127$. Đường nét đứt đánh dấu $n = 100$, giá trị $n$ lớn nhất mà tại đó số $K_{10}$ đơn sắc trung bình nhỏ hơn 1.
@@ -89,7 +89,7 @@ for v := 0; v < n; v++ {
 return color, kept, bad
 ```
 
-Phép thử của chương trình kiểm tra mười hạt giống với $n = 10$ và $k = 4$, khi đó cận $10 - 210/32 \approx 3.4$ của @thm:altr-ramsey-deletion là dương. Lần nào các đỉnh được giữ lại cũng không tạo thành $K_4$ đơn sắc nào, và có ít nhất $n - X$ đỉnh được giữ lại. Chương trình bỏ nhiều nhất một đỉnh cho mỗi tập xấu, và không bỏ đỉnh nào khi một lần bỏ trước đó đã chạm vào tập.
+Phép thử của chương trình kiểm tra mười hạt giống với $n = 10$ và $k = 4$, khi đó cận $10 - 210/32 \approx 3.4$ của @thm:altr-ramsey-deletion là dương. Lần nào các đỉnh được giữ lại cũng không tạo thành $K_4$ đơn sắc nào, và có ít nhất $n - X$ đỉnh được giữ lại.
 
 ::: check chk:altr-opening
 1. Vì sao chứng minh cố định một cách tô với $X \le \mathbb{E}[X]$, mà không phải một cách tô với $X = 0$?

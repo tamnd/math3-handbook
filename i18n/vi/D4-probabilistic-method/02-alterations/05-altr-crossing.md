@@ -1,12 +1,12 @@
 ---
 title: Bổ đề giao cắt
 source: content/D4-probabilistic-method/02-alterations/05-altr-crossing.md
-source_hash: "b8ad9d90"
+source_hash: "dd6cc76d"
 translator: agent
 reviewed_by: ""
 ---
 
-Một đồ thị là [[planar-graph|đồ thị phẳng]] khi nó có một hình vẽ trên mặt phẳng trong đó không có hai cạnh nào cắt nhau. Một đồ thị có nhiều cạnh thì không phẳng, và có vẻ hiển nhiên rằng nó phải có nhiều giao điểm. Bổ đề giao cắt làm cho điều này chính xác, và chứng minh của nó xóa các đỉnh một cách ngẫu nhiên.
+Một đồ thị là [[planar-graph|đồ thị phẳng]] khi nó có một hình vẽ trên mặt phẳng trong đó không có hai cạnh nào cắt nhau. Bổ đề giao cắt chỉ ra rằng một đồ thị có nhiều cạnh thì có nhiều giao điểm, và chứng minh của nó xóa các đỉnh một cách ngẫu nhiên.
 
 Một hình vẽ của đồ thị $G$ đặt mỗi đỉnh tại một điểm riêng của mặt phẳng, và mỗi cạnh trên một đường cong đơn nối hai đầu mút của nó và không đi qua đỉnh nào khác. Ta gọi một hình vẽ là tốt nếu nó có ba tính chất. Hai cạnh gặp nhau tại hữu hạn điểm. Hai cạnh có chung một đầu mút chỉ gặp nhau tại đầu mút đó. Hai cạnh không có đầu mút chung gặp nhau nhiều nhất một lần, và tại đó chúng cắt nhau. Một giao điểm là một cặp cạnh không có đầu mút chung mà gặp nhau. Các hình vẽ có cạnh thẳng trong đó không có ba đỉnh nào thẳng hàng đều là hình vẽ tốt. @fig:altr-crossing cho thấy hai hình vẽ như vậy của $K_6$.
 
@@ -14,7 +14,7 @@ Một hình vẽ của đồ thị $G$ đặt mỗi đỉnh tại một điểm 
 **Số giao cắt** $\operatorname{cr}(G)$ của một đồ thị $G$ là số giao điểm nhỏ nhất trong một hình vẽ tốt của $G$.
 :::
 
-Một hình vẽ tốt không có giao điểm là một hình vẽ của một đồ thị phẳng đã vẽ, nên $\operatorname{cr}(G) = 0$ đúng khi $G$ phẳng. Một số sách cho phép mọi hình vẽ trong định nghĩa. Một hình vẽ có ít giao điểm nhất luôn có thể sửa thành hình vẽ tốt, bằng cách đổi chỗ các đoạn của hai cạnh tại một điểm mà chúng gặp nhau, nên hai định nghĩa cho cùng một số. Ta chỉ dùng các hình vẽ tốt và không cần sự kiện này.
+Một hình vẽ tốt không có giao điểm là một hình vẽ của một đồ thị phẳng đã vẽ, nên $\operatorname{cr}(G) = 0$ đúng khi $G$ phẳng.
 
 ::: figure fig:altr-crossing {fig=d4-altr-crossing width=1}
 Hai hình vẽ của $K_6$ với các cạnh thẳng. (a) Trên một lục giác đều, mỗi tập bốn đỉnh cho một giao điểm, nên có $\binom{6}{4} = 15$ giao điểm. (b) Trên hai tam giác, một tam giác nằm trong tam giác kia và hơi xoay đi, có 3 giao điểm, vẽ bằng các chấm màu nhấn.
@@ -53,8 +53,6 @@ $$ p^4 \operatorname{cr}(G) \ge p^2 m - 3 p n , \qquad \operatorname{cr}(G) \ge 
 Lấy $p = 4n/m$, giá trị này nhiều nhất bằng 1 vì $m \ge 4n$. Khi đó
 $$ \operatorname{cr}(G) \ge \frac{m^3}{16 n^2} - \frac{3 m^3}{64 n^2} = \frac{m^3}{64 n^2} . $$
 :::
-
-Chứng minh dùng cận yếu $m - 3n$ trên một phần ngẫu nhiên của đồ thị. Phần này có $p^2 m$ cạnh và $pn$ đỉnh, nên với $p$ thích hợp, cận yếu trở thành cận mạnh đối với phần này. Mỗi giao điểm của phần này là một giao điểm của $G$, và nó còn lại với xác suất $p^4$.
 
 Với $K_n$ ta có $m = n(n - 1)/2$, và $m \ge 4n$ khi $n \ge 9$. Bổ đề cho $\operatorname{cr}(K_n) \ge n(n - 1)^3 / 512$. A. Hill tìm được các hình vẽ của $K_n$ với
 $$ H(n) = \frac{1}{4} \left\lfloor \frac{n}{2} \right\rfloor \left\lfloor \frac{n - 1}{2} \right\rfloor \left\lfloor \frac{n - 2}{2} \right\rfloor \left\lfloor \frac{n - 3}{2} \right\rfloor $$

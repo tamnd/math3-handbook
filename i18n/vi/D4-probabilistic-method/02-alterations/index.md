@@ -1,7 +1,7 @@
 ---
 title: Sửa đổi và xóa bỏ
 source: content/D4-probabilistic-method/02-alterations/index.md
-source_hash: "c6fa1fe7"
+source_hash: "64dc3835"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Chương 1 đã tô các cạnh của $K_n$ một cách ngẫu nhiên. Khi số 
 (a) Một phép tô hai màu ngẫu nhiên của $K_8$, với cạnh đỏ vẽ nét liền và cạnh xanh vẽ nét đứt. Hai tập bốn đỉnh tạo thành các bản sao đơn sắc của $K_4$, vẽ đậm. (b) Một đỉnh rỗng của mỗi bản sao bị bỏ đi. Cách tô của $K_6$ còn lại không có $K_4$ đơn sắc nào.
 :::
 
-Bước sửa này là phương pháp xóa. Một đối tượng ngẫu nhiên được phép có vài lỗi, và một thay đổi sau lựa chọn ngẫu nhiên sẽ loại bỏ chúng. Chương này dùng nó cho số Ramsey, tập độc lập, đồ thị có chu vi vòng lớn, tập thống trị, giao điểm của các hình vẽ, liên thuộc giữa điểm và đường thẳng, và mã. Trong mỗi trường hợp, thay đổi tốn một ít, và trung bình cho ta biết ít đến đâu.
+Bước sửa này là phương pháp xóa. Trong mỗi trường hợp, thay đổi tốn một ít, và trung bình cho ta biết ít đến đâu.
 
 ## Mục tiêu
 

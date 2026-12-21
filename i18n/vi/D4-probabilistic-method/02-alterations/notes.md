@@ -1,14 +1,14 @@
 ---
 title: Ghi chú
 source: content/D4-probabilistic-method/02-alterations/notes.md
-source_hash: "df0e8af6"
+source_hash: "15535824"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-P. Erdős đưa ra cách tô màu ngẫu nhiên cho các số Ramsey năm 1947 [@erdos1947]. Năm 1959, ông chứng minh định lý về chu vi vòng và sắc số bằng cách xóa một đỉnh khỏi mỗi chu trình ngắn [@erdos1959], và đây là lần đầu tiên phương pháp xóa được dùng. Năm 1966, P. Erdős và A. Hajnal mở rộng nó cho các siêu đồ thị đều [@erdoshajnal1966]. Dạng xóa của cận Ramsey, với thừa số $1/e$, là ví dụ đầu tiên trong chương về sửa đổi của [@alon2016, Chapter 3]. Với $R(3, k)$, Erdős đạt bậc $(k / \ln k)^2$ năm 1961 bằng một phép xóa tinh tế hơn, và J. Spencer tìm ra cùng bậc đó bằng bổ đề địa phương năm 1977 [@spencer1977]. Năm 1995, J. H. Kim tìm ra bậc đúng $k^2 / \ln k$, và T. Bohman tìm lại nó bằng quá trình không chứa tam giác [@bohman2009].
+P. Erdős đưa ra cách tô màu ngẫu nhiên cho các số Ramsey năm 1947 [@erdos1947]. Năm 1959, ông chứng minh định lý về chu vi vòng và sắc số bằng cách xóa một đỉnh khỏi mỗi chu trình ngắn [@erdos1959], và đây là lần đầu tiên phương pháp xóa được dùng. Năm 1966, P. Erdős và A. Hajnal mở rộng nó cho các siêu đồ thị đều [@erdoshajnal1966]. Dạng xóa của cận Ramsey, với thừa số $1/e$, là ví dụ đầu tiên trong chương về sửa đổi của [@alon2016, Chapter 3]. Với $R(3, k)$, Erdős đạt bậc $(k / \ln k)^2$ năm 1961 bằng một phép xóa tinh tế hơn, và J. Spencer tìm ra cùng bậc đó bằng bổ đề địa phương năm 1977 [@spencer1977].
 
 Cận cho tập thống trị được V. I. Arnautov tìm ra năm 1974 và C. Payan tìm ra năm 1975. L. Lovász chứng minh cận cho phủ tham lam của một siêu đồ thị năm 1975 [@lovasz1975b], và một lập luận tham lam tương tự cho một cận cùng loại với @prop:altr-greedy-dominating. Năm 1990, N. Alon chỉ ra rằng cận này là chặt [@alon1990].
 
@@ -16,7 +16,7 @@ M. Ajtai, V. Chvátal, M. Newborn và E. Szemerédi chứng minh bổ đề giao
 
 ## Đi tiếp từ đây
 
-Chương 3 chặn xác suất để một số đếm bằng không bằng phương sai của nó, và qua đó chỉ ra rằng các đối tượng ngẫu nhiên có những phần xấu mà trung bình dự đoán. Chương 5 chứng minh bổ đề địa phương, bổ đề này cải thiện các cận của @sec:altr-opening và @sec:altr-limits. Chương 11 biến tập thống trị ngẫu nhiên thành một thuật toán tất định bằng phương pháp kỳ vọng có điều kiện. Bổ đề giao cắt có nhiều ứng dụng trong hình học rời rạc, cho các khoảng cách đơn vị, cho tổng và tích của các tập số, và cho liên thuộc của các đường cong. D5 Lý thuyết mã trình bày đầy đủ mã và các cận của @sec:altr-codes, cùng với mã tuyến tính. D3, Chương 5 và 8, đã cho các ví dụ đầu tiên của phương pháp và chặn của Caro và Wei, còn D1, Chương 13, đã cho công thức Euler.
+Chương 3 chặn xác suất để một số đếm bằng không bằng phương sai của nó, và qua đó chỉ ra rằng các đối tượng ngẫu nhiên có những phần xấu mà trung bình dự đoán. Chương 5 chứng minh bổ đề địa phương, bổ đề này cải thiện các cận của @sec:altr-opening và @sec:altr-limits. Chương 11 biến tập thống trị ngẫu nhiên thành một thuật toán tất định bằng phương pháp kỳ vọng có điều kiện. Bổ đề giao cắt có nhiều ứng dụng trong hình học rời rạc, cho các khoảng cách đơn vị, cho tổng và tích của các tập số, và cho liên thuộc của các đường cong. D5 Lý thuyết mã trình bày đầy đủ mã và các cận của @sec:altr-codes, cùng với mã tuyến tính.
 
 ## Sách khác
 

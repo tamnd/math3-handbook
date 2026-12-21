@@ -2,7 +2,7 @@
 title: Independent sets
 ---
 
-A graph with few edges has a large [[independent-set|independent set]]. A random set of vertices is a good start: if it is small enough, it holds few edges. We then remove one end of each edge inside the set, and what remains is independent.
+A graph with few edges has a large [[independent-set|independent set]]: a small random set of vertices holds few edges, and we remove one end of each.
 
 ::: theorem thm:altr-independent (Independent sets by deletion)
 Let $G$ be a graph with $n$ vertices and average degree $d \ge 1$. Then
@@ -23,7 +23,7 @@ A graph with 16 vertices and 24 edges, so $d = 3$. (a) A random set $S$ with $p 
 
 D3 proved a better bound. By the theorem of Caro and Wei (@thm:tur-caro-wei),
 $$ \alpha(G) \ge \sum_{v} \frac{1}{\deg(v) + 1} \ge \frac{n}{d + 1} , $$
-and the second step is @cor:tur-independence. For large $d$ this is about twice the bound of @thm:altr-independent. The union of $n/(d + 1)$ disjoint copies of $K_{d + 1}$ shows that $n/(d + 1)$ is best possible. Turán's theorem (@thm:tur-turan) is the same fact for the complement. A graph with no $K_{r + 1}$ has at most as many edges as the Turán graph, and the complement of the Turán graph is a union of cliques.
+and the second step is @cor:tur-independence. For large $d$ this is about twice the bound of @thm:altr-independent. The union of $n/(d + 1)$ disjoint copies of $K_{d + 1}$ shows that $n/(d + 1)$ is best possible.
 
 So why the weaker proof? It needs only the mean of two counts, and it works where no ordering argument is known. @exr:altr-hypergraph-independent gives the version for sets of three vertices, and the girth proof of @sec:altr-girth removes cycles in the same way.
 

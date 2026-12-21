@@ -1,12 +1,12 @@
 ---
 title: Lại bàn về chu vi vòng lớn và sắc số lớn
 source: content/D4-probabilistic-method/02-alterations/03-altr-girth.md
-source_hash: "59c5095e"
+source_hash: "532c8652"
 translator: agent
 reviewed_by: ""
 ---
 
-D3 đã chứng minh định lý Erdős (@thm:vcol-erdos-girth): với mọi $k$ và $g$, có một đồ thị có [[girth|chu vi vòng]] lớn hơn $g$ và sắc số lớn hơn $k$. Chứng minh của nó là phương pháp xóa. Một đồ thị ngẫu nhiên $G(n, p)$ với $p = n^{\theta - 1}$ và $0 < \theta < 1/g$, với một xác suất dương, có ít hơn $n/2$ chu trình độ dài nhiều nhất $g$ và không có tập độc lập nào cỡ $a = \lceil 3 \ln n / p \rceil$. Ta xóa một đỉnh khỏi mỗi chu trình ngắn. Đồ thị còn lại có hơn $n/2$ đỉnh, chu vi vòng lớn hơn $g$, và $\alpha < a$, nên sắc số của nó lớn hơn $n / (2a)$.
+D3 đã chứng minh định lý Erdős (@thm:vcol-erdos-girth): với mọi $k$ và $g$, có một đồ thị có [[girth|chu vi vòng]] lớn hơn $g$ và sắc số lớn hơn $k$. Chứng minh của nó là phương pháp xóa. Với một xác suất dương, $G(n, p)$ với $p = n^{\theta - 1}$ và $0 < \theta < 1/g$ có ít hơn $n/2$ chu trình độ dài nhiều nhất $g$ và không có tập độc lập nào cỡ $\lceil 3 \ln n / p \rceil$. Ta xóa một đỉnh khỏi mỗi chu trình ngắn.
 
 Bước đầu tiên cần số trung bình các chu trình ngắn. D3 đã chặn nó bởi $n^i p^i$ với mỗi độ dài $i$. Sau đây là giá trị chính xác.
 

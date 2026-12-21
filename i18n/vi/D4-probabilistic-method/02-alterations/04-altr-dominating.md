@@ -1,12 +1,10 @@
 ---
 title: Tập thống trị
 source: content/D4-probabilistic-method/02-alterations/04-altr-dominating.md
-source_hash: "2af7136d"
+source_hash: "fa7d6244"
 translator: agent
 reviewed_by: ""
 ---
-
-Một công ty muốn đặt máy chủ tại một số nút của một mạng, sao cho mỗi nút có một máy chủ hoặc được nối với một nút có máy chủ. Cần ít nhất bao nhiêu máy chủ là đủ?
 
 ::: definition def:altr-dominating-set (Tập thống trị)
 Một tập $D$ gồm các đỉnh của một đồ thị $G$ là một **tập thống trị** nếu mỗi đỉnh của $G$ nằm trong $D$ hoặc có một láng giềng trong $D$. [Số thống trị]{.idx} $\gamma(G)$ là cỡ nhỏ nhất của một tập thống trị của $G$.
@@ -41,7 +39,7 @@ $$ \gamma(Q_7) \le \frac{128 (1 + \ln 8)}{8} \approx 49.3 , $$
 và $\gamma(Q_7) \le 49$. Cận dưới là $n / (\Delta + 1) = 16$, và 16 là giá trị thực. Mã Hamming độ dài 7 có 16 từ mã, và mỗi từ của $\{0, 1\}^7$ có khoảng cách Hamming nhiều nhất 1 tới đúng một từ mã trong đó. Vậy phương pháp ngẫu nhiên mất một thừa số khoảng 3 trên đồ thị này, một đồ thị có nhiều cấu trúc hơn hẳn một đồ thị tổng quát.
 :::
 
-Phương pháp ngẫu nhiên cũng là một thuật toán. Nó có các bước của chứng minh.
+Chứng minh cũng là một thuật toán.
 
 ::: algorithm alg:altr-dominating (Tập thống trị ngẫu nhiên)
 1. đưa mỗi đỉnh vào $X$ với xác suất $p = \ln(\delta + 1)/(\delta + 1)$, một cách độc lập
@@ -130,7 +128,7 @@ $$ u_{i + 1} \le u_i \left( 1 - \frac{\delta + 1}{n} \right) , \qquad u_i \le n 
 Sau bước $i$, mỗi bước về sau thống trị ít nhất một đỉnh mới, nên phương pháp dừng sau nhiều nhất $i + u_i$ bước. Lấy $i = \lceil n \ln(\delta + 1)/(\delta + 1) \rceil$. Khi đó $u_i \le n/(\delta + 1)$, và cỡ của $D$ nhiều nhất là $i + u_i < 1 + n \ln(\delta + 1)/(\delta + 1) + n/(\delta + 1)$.
 :::
 
-Vậy phương pháp tham lam đạt cận của @thm:altr-dominating sai khác một đỉnh, và chứng minh gần với chứng minh ngẫu nhiên. Trong cả hai chứng minh, số hạng $n \ln(\delta + 1)/(\delta + 1)$ trả cho một tập thống trị mọi đỉnh trừ $n/(\delta + 1)$ đỉnh, và số hạng $n/(\delta + 1)$ trả cho phần còn lại. @fig:altr-dominating-greedy so sánh hai phương pháp trên các đồ thị ngẫu nhiên. Trên thực tế, các tập tham lam nhỏ hơn.
+Vậy phương pháp tham lam đạt cận của @thm:altr-dominating sai khác một đỉnh, và chứng minh gần với chứng minh ngẫu nhiên. @fig:altr-dominating-greedy so sánh hai phương pháp trên các đồ thị ngẫu nhiên. Trên thực tế, các tập tham lam nhỏ hơn.
 
 ::: figure fig:altr-dominating-greedy {fig=d4-altr-dominating-greedy width=1}
 Tập thống trị của các đồ thị $G(400, q)$, tính như một phần của $n$, theo bậc nhỏ nhất $\delta$. Đường cong là cận của @thm:altr-dominating. Các chấm rỗng cho cỡ trung bình của phương pháp ngẫu nhiên qua 20 lần chạy, và các chấm đặc cho cỡ của phương pháp tham lam. Các hạt giống được cố định trong chương trình của hình.

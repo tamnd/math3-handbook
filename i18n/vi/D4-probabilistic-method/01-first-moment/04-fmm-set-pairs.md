@@ -1,7 +1,7 @@
 ---
 title: Thứ tự ngẫu nhiên
 source: content/D4-probabilistic-method/01-first-moment/04-fmm-set-pairs.md
-source_hash: "93273c7e"
+source_hash: "fd1a18f7"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,20 +24,20 @@ Cho $V$ là hợp của tất cả các tập $A_i$ và $B_i$, và chọn một 
 
 Thứ tự này cảm sinh một thứ tự đều trên $a + b$ phần tử của $A_i \cup B_i$, các phần tử này phân biệt vì $A_i \cap B_i = \emptyset$. Trong $(a + b)!$ thứ tự của các phần tử này, có $a! \, b!$ thứ tự đặt $A_i$ lên trước. Vậy
 $$
-P(E_i) = \frac{a! \, b!}{(a + b)!} = \binom{a + b}{a}^{-1}.
+\mathbb{P}(E_i) = \frac{a! \, b!}{(a + b)!} = \binom{a + b}{a}^{-1}.
 $$
 Tiếp theo, các biến cố $E_i$ rời nhau. Cho $i \ne j$, và chọn $x \in A_i \cap B_j$ và $y \in A_j \cap B_i$. Nếu $E_i$ xảy ra, thì $x \in A_i$ đứng trước $y \in B_i$. Nếu $E_j$ xảy ra, thì $y \in A_j$ đứng trước $x \in B_j$. Hai điều này không thể cùng xảy ra.
 
 Cho $X$ là số biến cố $E_i$ xảy ra. Khi đó $X \le 1$ với mọi kết cục, nên $\mathbb{E} X \le 1$. Theo @eq:fmm-mean-count,
 $$
-\frac{h}{\binom{a+b}{a}} = \sum_{i=1}^{h} P(E_i) = \mathbb{E} X \le 1.
+\frac{h}{\binom{a+b}{a}} = \sum_{i=1}^{h} \mathbb{P}(E_i) = \mathbb{E} X \le 1.
 $$
 :::
 
 Ở đây phương pháp chạy theo chiều ngược lại. Ta biết số đếm nhiều nhất là 1 ở mọi nơi, và khi đó giá trị trung bình chặn số biến cố. @fig:fmm-set-pairs cho thấy ví dụ đạt dấu bằng với $a = 2$ và $b = 1$.
 
 ::: figure fig:fmm-set-pairs {fig=d4-fmm-set-pairs width=0.9}
-Các cặp $A_i = \{1, 2, 3\} \setminus \{i\}$ và $B_i = \{i\}$ với $i = 1, 2, 3$, và sáu thứ tự của $\{1, 2, 3\}$. Trong mỗi thứ tự, biến cố $E_i$ rằng toàn bộ $A_i$ đứng trước toàn bộ $B_i$ xảy ra với đúng một $i$, là phần tử cuối cùng. Mỗi $E_i$ xảy ra trong 2 trên 6 thứ tự, nên $P(E_i) = 1/3 = \binom{3}{2}^{-1}$.
+Các cặp $A_i = \{1, 2, 3\} \setminus \{i\}$ và $B_i = \{i\}$ với $i = 1, 2, 3$, và sáu thứ tự của $\{1, 2, 3\}$. Trong mỗi thứ tự, biến cố $E_i$ rằng toàn bộ $A_i$ đứng trước toàn bộ $B_i$ xảy ra với đúng một $i$, là phần tử cuối cùng. Mỗi $E_i$ xảy ra trong 2 trên 6 thứ tự, nên $\mathbb{P}(E_i) = 1/3 = \binom{3}{2}^{-1}$.
 :::
 
 Chứng minh không hề dùng việc mọi $A_i$ có cùng một kích thước. Nếu $|A_i| = a_i$ và $|B_i| = b_i$, cùng lập luận đó cho
@@ -54,7 +54,7 @@ $$
 $$
 đỉnh, gọi là [[caro-wei-bound|chặn Caro-Wei]]. Nó có một chứng minh bằng một thứ tự ngẫu nhiên của các đỉnh.
 
-Chọn một thứ tự ngẫu nhiên đều của $V(G)$, và cho $I$ là tập các đỉnh đứng trước mọi láng giềng của chúng. Với hai đỉnh kề nhau, không thể đỉnh nào cũng đứng trước đỉnh kia, nên $I$ là độc lập. Một đỉnh $v$ thuộc $I$ khi nó đứng đầu trong số $\deg v + 1$ đỉnh của lân cận đóng của nó. Thứ tự trên các đỉnh này là đều, nên $P(v \in I) = 1/(\deg v + 1)$. Theo @eq:fmm-mean-count,
+Chọn một thứ tự ngẫu nhiên đều của $V(G)$, và cho $I$ là tập các đỉnh đứng trước mọi láng giềng của chúng. Với hai đỉnh kề nhau, không thể đỉnh nào cũng đứng trước đỉnh kia, nên $I$ là độc lập. Một đỉnh $v$ thuộc $I$ khi nó đứng đầu trong số $\deg v + 1$ đỉnh của lân cận đóng của nó. Thứ tự trên các đỉnh này là đều, nên $\mathbb{P}(v \in I) = 1/(\deg v + 1)$. Theo @eq:fmm-mean-count,
 $$
 \mathbb{E}|I| = \sum_{v} \frac{1}{\deg v + 1},
 $$

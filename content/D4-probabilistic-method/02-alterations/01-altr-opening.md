@@ -2,7 +2,7 @@
 title: Ramsey numbers by deletion
 ---
 
-Color each edge of $K_n$ red or blue, each color with probability $1/2$, independently of the other edges. Erdős used this random coloring to prove $R(k, k) > 2^{k/2}$ for $k \ge 3$ (@thm:erdos-lower-bound). His argument asks that the mean number of [[monochromatic|monochromatic]] copies of $K_k$ is less than 1. We now allow a larger mean and repair the coloring afterwards.
+Color each edge of $K_n$ red or blue, each color with probability $1/2$, independently of the other edges. Erdős's proof of $R(k, k) > 2^{k/2}$ for $k \ge 3$ (@thm:erdos-lower-bound) asks that the mean number of [[monochromatic|monochromatic]] copies of $K_k$ is less than 1. We now allow a larger mean and repair the coloring.
 
 ::: theorem thm:altr-ramsey-deletion (Ramsey numbers by deletion)
 For all integers $n \ge 1$ and $k \ge 2$,
@@ -17,11 +17,11 @@ A random variable takes a value at most its mean with a positive probability, so
 Now remove one vertex from each monochromatic $k$-set of this coloring. At most $X$ vertices go, so at least $n - X$ vertices remain. Each monochromatic $k$-set has lost a vertex, so the coloring of the complete graph on the remaining vertices has no monochromatic $K_k$. By the definition of $R(k, k)$, this gives $R(k, k) > n - X \ge n - \mathbb{E}[X]$.
 :::
 
-The proof has two steps. First, a random object has a few bad parts on average. Second, a change after the random choice removes the bad parts, and the mean bounds the cost of the change. This is the **deletion method**, also called the [method of alterations]{.idx}. In the first moment method of Chapter 1 the second step is empty: the mean of the bad parts is less than 1, so some object has none.
+The proof has two steps. First, a random object has a few bad parts on average. Second, a change after the random choice removes the bad parts, and the mean bounds the cost of the change. This is the **deletion method**, also called the [method of alterations]{.idx}.
 
 ## How large is the bound?
 
-The right side of @eq:altr-ramsey-deletion is a function of $n$. For small $n$ the subtracted mean is tiny and the bound is almost $n$. For large $n$ the mean grows like $n^k$ and the bound becomes negative. @fig:altr-ramsey-bound shows the function for $k = 10$.
+The right side of @eq:altr-ramsey-deletion is almost $n$ for small $n$, and negative for large $n$. @fig:altr-ramsey-bound shows the function for $k = 10$.
 
 ::: figure fig:altr-ramsey-bound {fig=d4-altr-ramsey-bound width=1}
 The bound $n - \binom{n}{10} 2^{-44}$ of @thm:altr-ramsey-deletion for $k = 10$. Its maximum is $115.1$, at $n = 127$. The dashed line marks $n = 100$, the largest $n$ at which the mean number of monochromatic $K_{10}$ is less than 1.
@@ -85,7 +85,7 @@ for v := 0; v < n; v++ {
 return color, kept, bad
 ```
 
-The test of the program checks ten seeds with $n = 10$ and $k = 4$, where the bound $10 - 210/32 \approx 3.4$ of @thm:altr-ramsey-deletion is positive. Each time the kept vertices span no monochromatic $K_4$, and at least $n - X$ vertices are kept. The program removes at most one vertex for each bad set, and it removes none when an earlier removal has hit the set.
+The test of the program checks ten seeds with $n = 10$ and $k = 4$, where the bound $10 - 210/32 \approx 3.4$ of @thm:altr-ramsey-deletion is positive. Each time the kept vertices span no monochromatic $K_4$, and at least $n - X$ vertices are kept.
 
 ::: check chk:altr-opening
 1. Why does the proof fix a coloring with $X \le \mathbb{E}[X]$, and not a coloring with $X = 0$?
