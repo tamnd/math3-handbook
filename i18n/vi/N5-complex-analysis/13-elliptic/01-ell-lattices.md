@@ -1,12 +1,12 @@
 ---
 title: Dàn và chu kỳ
 source: content/N5-complex-analysis/13-elliptic/01-ell-lattices.md
-source_hash: "66c14edd"
+source_hash: "7eb9cbe1"
 translator: agent
 reviewed_by: ""
 ---
 
-Một hàm $f$ trên $\mathbb{C}$ có chu kỳ $\omega$ nếu $f(z + \omega) = f(z)$ với mọi $z$. Hàm mũ có chu kỳ $2\pi i$, và mọi chu kỳ của nó là các bội $2\pi i n$. Mục này mô tả các tập chu kỳ mà một hàm có thể có khi các chu kỳ chỉ theo hai hướng, và mặt mà trên đó một hàm như vậy sống.
+Một hàm $f$ trên $\mathbb{C}$ có chu kỳ $\omega$ nếu $f(z + \omega) = f(z)$ với mọi $z$. Hàm mũ có chu kỳ $2\pi i$, và mọi chu kỳ của nó là các bội $2\pi i n$.
 
 ## Dàn
 
@@ -16,7 +16,7 @@ $$ \Lambda = \mathbb{Z} \omega_1 + \mathbb{Z} \omega_2 = \{ m \omega_1 + n \omeg
 Cặp $(\omega_1, \omega_2)$ là một cơ sở của $\Lambda$.
 :::
 
-Một dàn là một nhóm con của nhóm cộng $\mathbb{C}$. Điều kiện về $\omega_2 / \omega_1$ loại bỏ các tập như $\mathbb{Z} + \mathbb{Z} \sqrt2$, mà các điểm nằm trên đường thẳng thực và đến gần $0$ tùy ý. Các điểm của một dàn giữ khoảng cách với nhau, và bổ đề tiếp theo làm điều này trở nên chính xác. Ta viết
+Một dàn là một nhóm con của nhóm cộng $\mathbb{C}$. Điều kiện về $\omega_2 / \omega_1$ loại bỏ các tập như $\mathbb{Z} + \mathbb{Z} \sqrt2$, mà các điểm nằm trên đường thẳng thực và đến gần $0$ tùy ý. Ta viết
 $$ A = |\operatorname{Im}(\bar\omega_1 \omega_2)| , \qquad h = \frac{A}{\max(|\omega_1|, |\omega_2|)} . $$ {#eq:ell-height}
 Số $A$ là diện tích của hình bình hành có các cạnh $\omega_1$ và $\omega_2$, và $A > 0$ nhờ tính độc lập.
 
@@ -71,7 +71,7 @@ Giá trị nhỏ nhất tồn tại, vì theo @lem:ell-lattice-bound chỉ có h
 Trái: một hình bình hành cơ bản mà các cạnh có cùng mũi tên được đồng nhất. Phải: mặt mà phép dán tạo ra. Cạnh dưới trở thành đường tròn ngoài, cạnh trái trở thành một đường tròn nhỏ quanh ống, và bốn đỉnh trở thành một điểm.
 :::
 
-Phép chiếu $z \mapsto [z]$ liên tục, và nó ánh xạ tập compact $\bar P_a$ lên xuyến, nên xuyến compact. Một hàm eliptic $f$ đối với $\Lambda$ xác định một hàm $[z] \mapsto f(z)$ trên xuyến, với giá trị trong $\mathbb{C} \cup \{ \infty \}$. Gần mỗi điểm, phép chiếu là một song ánh từ một đĩa nhỏ lên một lân cận trong xuyến. Qua các đĩa này, xuyến trở thành một mặt Riemann, và các hàm eliptic đối với $\Lambda$ là các hàm phân hình trên nó. Ta không cần ngôn ngữ này. Ta cần hệ quả của nó: một hàm eliptic hoạt động như một hàm trên một tập compact.
+Phép chiếu $z \mapsto [z]$ liên tục, và nó ánh xạ tập compact $\bar P_a$ lên xuyến, nên xuyến compact. Một hàm eliptic $f$ đối với $\Lambda$ xác định một hàm $[z] \mapsto f(z)$ trên xuyến, với giá trị trong $\mathbb{C} \cup \{ \infty \}$. Gần mỗi điểm, phép chiếu là một song ánh từ một đĩa nhỏ lên một lân cận trong xuyến. Qua các đĩa này, xuyến trở thành một mặt Riemann, và các hàm eliptic đối với $\Lambda$ là các hàm phân hình trên nó.
 
 Số học của xuyến đến từ $\mathbb{C}$. Tổng $[z] + [w] = [z + w]$ không phụ thuộc vào cách chọn các điểm trong các lớp, nên $\mathbb{C} / \Lambda$ là một nhóm abel. @sec:ell-curves tìm lại luật nhóm này trên một đường cong bậc ba.
 

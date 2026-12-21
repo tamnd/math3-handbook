@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/N5-complex-analysis/00-front/01-n5-how-to-use.md
-source_hash: "40a94a72"
+source_hash: "c4fa50ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,5 +70,5 @@ Bạn có thể đọc cuốn sách theo thứ tự. Chương 1 đến 6 là ph�
 - Tới định lý ánh xạ Riemann: phần lõi, rồi Chương 7, 9 và 10. Mục 9.9 còn dùng Chương 8, và bạn có thể bỏ qua mục đó.
 - Cho vật lý và kỹ thuật: phần lõi, rồi Chương 8 và 9.
 - Tới T3 Lý thuyết số giải tích và T4 Đường cong eliptic: phần lõi, rồi Chương 11, 12 và 13. Chương 12 còn dùng Mục 8.6, và Chương 13 dùng Mục 9.1 và 9.2.
-- Tới G6 Mặt Riemann: phần lõi, rồi Chương 9 đến 13. Chương 12 còn dùng Mục 8.6.
+- Tới G6 Mặt Riemann: phần lõi, rồi Chương 7 đến 13.
 - Một khóa học một học kỳ: Chương 1 đến 7, 9 và 10.

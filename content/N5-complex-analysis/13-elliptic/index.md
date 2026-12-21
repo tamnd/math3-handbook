@@ -8,7 +8,7 @@ The functions $\sin z$ and $e^{z}$ repeat themselves along one direction: $e^{z 
 A lattice $\Lambda = \mathbb{Z} \omega_1 + \mathbb{Z} \omega_2$ with a fundamental parallelogram $P$ (shaded) and some of its translates by lattice points. An elliptic function takes the same value at $z$ and at each point $z + \omega$, $\omega \in \Lambda$.
 :::
 
-Such functions are called elliptic, because they first appeared as the inverse functions of the integrals for the length of an ellipse. The theory joins three subjects: complex analysis, which gives the functions; algebra, which gives the cubic equation $y^2 = 4x^3 - g_2 x - g_3$ that they satisfy; and the arithmetic of lattices, which classifies them. The arc of a pendulum, the length of an ellipse and the group law on a cubic curve all come out of one function, the Weierstrass function $\wp$.
+Such functions are called elliptic, because they first appeared as the inverse functions of the integrals for the length of an ellipse. The arc of a pendulum, the length of an ellipse and the group law on a cubic curve all come out of one function, the Weierstrass function $\wp$.
 
 ## Goals
 

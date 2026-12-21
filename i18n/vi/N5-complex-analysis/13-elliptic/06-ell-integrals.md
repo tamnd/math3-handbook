@@ -1,12 +1,12 @@
 ---
 title: Tích phân eliptic và trung bình cộng-nhân
 source: content/N5-complex-analysis/13-elliptic/06-ell-integrals.md
-source_hash: "3a1fccac"
+source_hash: "16d078ae"
 translator: agent
 reviewed_by: ""
 ---
 
-Về mặt lịch sử, bài toán ngược xuất hiện trước. Các tích phân eliptic xuất hiện trong độ dài của một elip và trong chuyển động của một con lắc, và các hàm eliptic được tìm ra như hàm ngược của chúng. Mục này cho thấy $\wp$ đảo ngược một tích phân eliptic như thế nào, và trung bình cộng-nhân của Gauss tính các chu kỳ như thế nào.
+Mục này cho thấy $\wp$ đảo ngược một tích phân eliptic như thế nào, và trung bình cộng-nhân của Gauss tính các chu kỳ như thế nào.
 
 ## Đảo ngược một tích phân
 
@@ -16,11 +16,11 @@ Một **tích phân eliptic** là một tích phân $\int R(t, \sqrt{p(t)}) \, d
 
 Tích phân $K$ của @eq:conf-k là một ví dụ, với $p(t) = (1 - t^2)(1 - k^2 t^2)$. Với $t = \sin \varphi$ nó trở thành
 $$ K(k) = \int_0^{\pi/2} \frac{d\varphi}{\sqrt{1 - k^2 \sin^2 \varphi}} , \qquad E(k) = \int_0^{\pi/2} \sqrt{1 - k^2 \sin^2 \varphi} \, d\varphi , $$ {#eq:ell-legendre-k}
-các tích phân đầy đủ loại một và loại hai, theo ký hiệu của Legendre. Elip $x = a \sin \varphi$, $y = b \cos \varphi$ với $a \ge b$ và độ lệch tâm $e = \sqrt{1 - b^2/a^2}$ có độ dài $4 \int_0^{\pi/2} \sqrt{a^2 \cos^2 \varphi + b^2 \sin^2 \varphi} \, d\varphi = 4 a E(e)$. Đây là tích phân eliptic đầu tiên, và nó cho ra cái tên.
+các tích phân đầy đủ loại một và loại hai, theo ký hiệu của Legendre. Elip $x = a \sin \varphi$, $y = b \cos \varphi$ với $a \ge b$ và độ lệch tâm $e = \sqrt{1 - b^2/a^2}$ có độ dài $4 \int_0^{\pi/2} \sqrt{a^2 \cos^2 \varphi + b^2 \sin^2 \varphi} \, d\varphi = 4 a E(e)$.
 
 Hàm $\wp$ đảo ngược tích phân với $p(t) = 4t^3 - g_2 t - g_3$. Lấy một dàn chữ nhật với $\omega_1 > 0$ và $\omega_2 \in i \mathbb{R}$. Như @fig:ell-wp-real cho thấy, $\wp$ thực trên $(0, \frac{\omega_1}{2}]$ và giảm từ $+\infty$ xuống $e_1$, nên $\wp' < 0$ ở đó. Theo @eq:ell-differential-equation, $\wp' = -\sqrt{4 \wp^3 - g_2 \wp - g_3}$ trên khoảng này. Với $0 < z \le \frac{\omega_1}{2}$, phép thế $t = \wp(s)$ cho
 $$ z = \int_{\wp(z)}^{\infty} \frac{dt}{\sqrt{4t^3 - g_2 t - g_3}} , \qquad \frac{\omega_1}{2} = \int_{e_1}^{\infty} \frac{dt}{\sqrt{4t^3 - g_2 t - g_3}} . $$ {#eq:ell-inversion}
-Vậy $z \mapsto \wp(z)$ là hàm ngược của tích phân, và nửa chu kỳ là một tích phân eliptic đầy đủ. Abel và Jacobi nghiên cứu các hàm ngược theo cách này, và họ thấy rằng các hàm ngược đơn giản hơn các tích phân [@abel1827b; @jacobi1829].
+Vậy $z \mapsto \wp(z)$ là hàm ngược của tích phân, và nửa chu kỳ là một tích phân eliptic đầy đủ.
 
 ## Con lắc
 
@@ -37,8 +37,6 @@ Chu kỳ $T$ của một con lắc dao động tới góc $\theta_0$, chia cho c
 :::
 
 ## Trung bình cộng-nhân
-
-Gauss tìm ra một cách nhanh để tính các tích phân này.
 
 ::: definition def:ell-agm (Trung bình cộng-nhân)
 Với $a \ge b > 0$, cho $a_0 = a$, $b_0 = b$ và
@@ -73,7 +71,7 @@ Bằng quy nạp, $J(a, b) = J(a_n, b_n)$ với mọi $n$. Vì $b_n \le a_n$, h�
 
 Với $a = 1$ và $b = k' = \sqrt{1 - k^2}$, tích phân thứ nhất trong @eq:ell-agm-period là $K(k)$ của @eq:ell-legendre-k, vì $\cos^2 \varphi + k'^2 \sin^2 \varphi = 1 - k^2 \sin^2 \varphi$. Vậy
 $$ K(k) = \frac{\pi}{2 M(1, \sqrt{1 - k^2})} . $$ {#eq:ell-k-agm}
-Đây là giá trị mà @alg:conf-schwarz-christoffel dùng để kiểm tra. Với hằng số lemniscate $\varpi$ của @exr:conf-lemniscate, $\varpi = \sqrt2 \, K(\frac{1}{\sqrt 2}) = \pi / M(\sqrt 2, 1)$. Gauss tìm ra hệ thức này bằng tính toán số ngày 30 tháng 5 năm 1799, và ông ghi trong nhật ký rằng nó mở ra một lĩnh vực mới của giải tích [@cox1984].
+Đây là giá trị mà @alg:conf-schwarz-christoffel dùng để kiểm tra. Với hằng số lemniscate $\varpi$ của @exr:conf-lemniscate, $\varpi = \sqrt2 \, K(\frac{1}{\sqrt 2}) = \pi / M(\sqrt 2, 1)$.
 
 Định lý này cũng cho các chu kỳ của $\wp$. Trong @eq:ell-inversion, thế $t = e_1 + s^2$. Với @eq:ell-roots, $4t^3 - g_2 t - g_3 = 4 s^2 (s^2 + e_1 - e_2)(s^2 + e_1 - e_3)$, và do đó
 $$ \frac{\omega_1}{2} = \int_0^\infty \frac{ds}{\sqrt{(s^2 + e_1 - e_2)(s^2 + e_1 - e_3)}} = \frac{\pi}{2 M(\sqrt{e_1 - e_3}, \sqrt{e_1 - e_2})} . $$ {#eq:ell-half-period}
@@ -90,7 +88,7 @@ Tổng trên dàn @eq:ell-wp hội tụ chậm, nhưng có một cận sai số.
 4. trả về hai tổng và hai cận
 :::
 
-Sai số có bậc $n^{-2}$, nên mỗi chữ số thêm tốn gấp mười lần công sức. Chương trình dưới đây theo đúng thuật toán.
+Sai số có bậc $n^{-2}$, nên mỗi chữ số thêm tốn gấp mười lần công sức.
 
 ```go file=examples/N5/elliptic/elliptic.go region=wp
 // Wp returns the values of the Weierstrass function and of its derivative at
