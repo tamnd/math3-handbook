@@ -1312,6 +1312,22 @@ F6 Chapter 11 (Kan extensions) chose these words. The registry gives mở rộng
 | full subposet; permutation module | tập sắp thứ tự bộ phận con đầy; môđun hoán vị |
 | cone point, apex; compatible family | đỉnh nón, đỉnh; họ tương thích |
 
+F6 Chapter 12 (presheaves and sheaves) chose these words. The registry gives phạm trù các tập mở, lát cắt của tiền bó, ánh xạ thu hẹp, bó, tiên đề dán, thớ, mầm, không gian étalé, bó hằng, bó hằng địa phương, bó hóa, bó chọc trời, ảnh trực tiếp của bó and ảnh ngược của bó. The registry vi of restriction-map was ánh xạ hạn chế; it now says ánh xạ thu hẹp, as the rule for restriction asks.
+
+| English | Vietnamese |
+|---|---|
+| span space; span of sets | không gian span; span tập hợp |
+| cover; empty cover; basic open set | phủ; phủ rỗng; tập mở cơ sở |
+| compatible family; agree on overlaps; locality | họ tương thích; trùng nhau trên các phần giao; tính địa phương |
+| sheet (of an étalé space); lift (of an arc); lift (of a path) | tầng; phần nâng; phép nâng |
+| presheaf quotient; presheaf cokernel; sheaf cohomology | tiền bó thương; đối hạt nhân tiền bó; đối đồng điều bó |
+| helix; open arc; winding number | đường xoắn ốc; cung mở; số vòng quấn |
+| index category; filtered category; forgetful functor | phạm trù chỉ số; phạm trù lọc; hàm tử quên |
+| push forward; pull back; double colimit | đẩy tới; kéo lùi; đối giới hạn kép |
+| coherent sheaves; schemes; spectral sequence | bó mạch lạc; lược đồ; dãy phổ |
+| unit (of a ring); proper ideal; ring homomorphism | phần tử khả nghịch; iđêan thực sự; đồng cấu vành |
+| Talk about it | Cùng trao đổi |
+
 ### 5.7 Modules (A6)
 
 The A6 front matter chose these words. They are not registry concepts. When the A6 chapters make some of them registry concepts, the registry term rules.
