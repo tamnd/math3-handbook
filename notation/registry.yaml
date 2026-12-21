@@ -1243,7 +1243,7 @@ symbols:
       - meaning: the part of level n of Lévy's series
         scope: P3/13-brownian-motion
       - scope: N8
-        meaning: the Fejér kernel of order N, the mean of D_0, ..., D_N
+        meaning: the Fejér kernel of order n, the mean of D_0, ..., D_n
   - latex: '\binom{.}{.}'
     meaning: the binomial coefficient n choose k
     concept: binomial-coefficient
@@ -1903,7 +1903,7 @@ symbols:
       - meaning: the dyadic points k 2^{-n} of level n in [0, 1]
         scope: P3/13-brownian-motion
       - scope: N8
-        meaning: the Dirichlet kernel of order N, the sum of e^{int} over |n| <= N
+        meaning: the Dirichlet kernel of order n, the sum of e^{ikt} over |k| <= n
   - latex: '\operatorname{Sur}(., .)'
     meaning: the number of surjections from an n-set onto a k-set, as \operatorname{Sur}(n, k)
     concept: surjection-count
@@ -6882,7 +6882,7 @@ symbols:
       - meaning: the Lebesgue constant L_n, the norm of the n-th Fourier partial sum on C_{2 pi}
         scope: N7/05-baire-at-work
       - scope: N8
-        meaning: the Lebesgue constant L_N of order N, the mean of |D_N| over the circle
+        meaning: the Lebesgue constant L_n of order n, the mean of |D_n| over the circle
   # T4 Elliptic Curves, Chapter 5
   - latex: 'S^{(2)}(.)'
     meaning: the 2-Selmer group S^(2)(E/Q) of an elliptic curve, the pairs whose 2-covering has points over R and every Q_p
