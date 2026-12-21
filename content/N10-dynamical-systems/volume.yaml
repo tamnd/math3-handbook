@@ -3,7 +3,7 @@ title: Dynamical Systems
 slug: dynamical-systems
 level: undergraduate
 year: 3
-budget: 400
+budget: 429
 prerequisites: [N4, G1]
 lean_lib: N10
 chapters:
