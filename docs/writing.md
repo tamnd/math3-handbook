@@ -18,7 +18,7 @@ This file is the standard for the text of Math 3.0. Each writer, human or agent,
 
 | Group | Words and phrases |
 | --- | --- |
-| Hype | beautiful, elegant, powerful, remarkable, striking, stunning, profound, deep (as praise), magic, magical, amazing, crucial, vital, pivotal, key (as praise), robust (outside its technical sense), seamless |
+| Hype | beautiful, elegant, powerful, remarkable, striking, stunning, profound, deep (as praise; a deep leaf of a tree is allowed), magic, magical, amazing, crucial, vital, pivotal, key idea, key step, key point, key fact, key insight, key result, key observation, key property, key role, key lemma, key tool, key ingredient, key concept, key feature (and their plurals; a key of a dictionary, a sort or a cipher is allowed), robust (outside its technical sense), seamless |
 | False ease | clearly, obviously, trivially, simply, just (as "only easy"), of course, it is easy to see, it is straightforward, the reader can easily verify, needless to say |
 | AI style | delve, dive into, deep dive, unpack, unlock, leverage, harness, journey, landscape, realm, tapestry, navigate (outside graphs), embark, foster, underscore, showcase, intricate, nuanced, multifaceted, holistic, synergy, testament, in today's world, it is worth noting, it is important to note, let us explore, in this section we will explore |
 | Filler | basically, essentially, actually, really, very, quite, in order to (use "to"), due to the fact that (use "because"), at this point in time, a number of (use "some" or the number) |

@@ -34,11 +34,11 @@ assert all(abs(g(r)) < 1e-9 for r in R)
 def cubics(a, b):
     # the graph crosses the y-axis at -20: that label is left out
     a.axes(-1.3, 3.3, -30, 28, xlabel="t", xticks=[-1, 1, 2, 3], yticks=[-20, -10, 10, 20], grid=True,
-           xticklabels=[""] * 4, yticklabels=["", "-10", "10", "20"])
+           xticklabels=[""] * 4, yticklabels=["", "-10", "10", "20"], halo=True)
     side_ticks(a, f, [-1, 1, 2, 3], near=3)
     a.function(f, -1.1, 3.0, color="series1", ymax=28)
     a.point((2, 0), color="ink", r=2.2)
-    b.axes(-4.6, 4.9, -30, 36, xticks=[-4, -2, 2, 4], yticks=[-20, 20], grid=True, xticklabels=[""] * 4)
+    b.axes(-4.6, 4.9, -30, 36, xticks=[-4, -2, 2, 4], yticks=[-20, 20], grid=True, xticklabels=[""] * 4, halo=True)
     side_ticks(b, g, [-4, -2, 2, 4], d=0.35, near=3)
     b.function(g, -4.45, 4.75, color="series1", ymax=36)
     for r in R:

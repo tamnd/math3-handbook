@@ -13,7 +13,7 @@ from fractions import Fraction as F
 sys.path.insert(0, os.path.dirname(__file__))
 from _s6 import SHADE, dec, dnumline, dot, kid  # noqa: E402
 
-from mhb.figlib import WIDE, figure  # noqa: E402
+from mhb.figlib import FILL, WIDE, figure  # noqa: E402
 
 LINES = [(F(3, 10), F(1, 100)), (F(35, 100), F(1, 1000))]
 MIDS = [lo + 5 * st for lo, st in LINES]
@@ -33,6 +33,8 @@ def between(c):
         dot(c, X(m), y, label=dec(m))
     X, Y = maps
     a, b = LINES[1][0], LINES[1][0] + 10 * LINES[1][1]
-    c.polygon([(X(a), -0.06), (X(b), -0.06), (X(b), 0.06), (X(a), 0.06)], fill=SHADE, color="accent", width=0.6)
+    band = [(X(a), -0.06), (X(b), -0.06), (X(b), 0.06), (X(a), 0.06)]
+    c.polygon(band, fill=SHADE, color=None, layer=FILL)    # under the line, so the line shows through
+    c.polygon(band, color="accent", width=0.6)
     c.segment((X(a), -0.55), (Y(a), ys[1] + 0.2), dash="dashed", width=0.5)
     c.segment((X(b), -0.55), (Y(b), ys[1] + 0.2), dash="dashed", width=0.5)

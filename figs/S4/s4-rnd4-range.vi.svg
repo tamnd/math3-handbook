@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.79pt" height="66.21pt" viewBox="0 0 374.79 66.21">
 <!-- figure s4-rnd4-range from figs/S4/s4-rnd4-range.py, function range_; fig:s4-rnd4-range -->
-<metadata id="m3-figure">{"name": "s4-rnd4-range", "source": "figs/S4/s4-rnd4-range.py", "function": "range_", "labels": ["fig:s4-rnd4-range"], "sha256": "918d015452c9998bfe05b4b81d50bfad807e530e275f542d07ef82da98bcf127", "alt": "A number line from 4300 to 4500. A shaded band runs from 4350 to 4449, with full dots at both ends: these numbers round to 4400. The next number, 4450, rounds to 4500."}</metadata>
+<metadata id="m3-figure">{"name": "s4-rnd4-range", "source": "figs/S4/s4-rnd4-range.py", "function": "range_", "labels": ["fig:s4-rnd4-range"], "sha256": "e4bf75871ea57eca46d3246b397f4f31120d655d52c88eec397bc2208c838b5c", "alt": "A number line from 4300 to 4500. A shaded band runs from 4350 to 4449, with full dots at both ends: these numbers round to 4400. The next number, 4450, rounds to 4500."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -66,6 +66,7 @@
 </g>
 </g>
 </defs>
+<path fill="#eddfef" d="M 101.02 50.49 L 271.86 50.49 L 271.86 43.85 L 101.02 43.85 Z M 101.02 50.49 "/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 16.16 -49.86 L 375.23 -49.86 " transform="matrix(0.988, 0, 0, -0.988, -1.26, -2.09)"/>
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 16.16 -54.6 L 16.16 -45.1 " transform="matrix(0.988, 0, 0, -0.988, -1.26, -2.09)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 33.65 -53.21 L 33.65 -46.49 " transform="matrix(0.988, 0, 0, -0.988, -1.26, -2.09)"/>
@@ -88,8 +89,7 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 330.5 -53.21 L 330.5 -46.49 " transform="matrix(0.988, 0, 0, -0.988, -1.26, -2.09)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 347.96 -53.21 L 347.96 -46.49 " transform="matrix(0.988, 0, 0, -0.988, -1.26, -2.09)"/>
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 365.45 -54.6 L 365.45 -45.1 " transform="matrix(0.988, 0, 0, -0.988, -1.26, -2.09)"/>
-<path fill="#eddfef" stroke-width="0.598" stroke="#892c96" stroke-miterlimit="10" d="M 103.5 -53.21 L 276.38 -53.21 L 276.38 -46.49 L 103.5 -46.49 Z M 103.5 -53.21 " transform="matrix(0.988, 0, 0, -0.988, -1.26, -2.09)"/>
-<path fill="none" stroke-width="1.993" stroke="#892c96" stroke-miterlimit="10" d="M 103.5 -49.86 L 276.38 -49.86 " transform="matrix(0.988, 0, 0, -0.988, -1.26, -2.09)"/>
+<path fill="none" stroke-width="0.598" stroke="#892c96" stroke-miterlimit="10" d="M 103.5 -53.21 L 276.38 -53.21 L 276.38 -46.49 L 103.5 -46.49 Z M 103.5 -53.21 " transform="matrix(0.988, 0, 0, -0.988, -1.26, -2.09)"/>
 <path fill="#892c96" d="M 103.79 47.18 C 103.79 45.65 102.55 44.41 101.02 44.41 C 99.48 44.41 98.24 45.65 98.24 47.18 C 98.24 48.71 99.48 49.96 101.02 49.96 C 102.55 49.96 103.79 48.71 103.79 47.18 Z M 103.79 47.18 "/>
 <path fill="#892c96" d="M 274.64 47.18 C 274.64 45.65 273.39 44.41 271.86 44.41 C 270.33 44.41 269.09 45.65 269.09 47.18 C 269.09 48.71 270.33 49.96 271.86 49.96 C 273.39 49.96 274.64 48.71 274.64 47.18 Z M 274.64 47.18 "/>
 <g fill="#000000">

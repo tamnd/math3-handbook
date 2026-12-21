@@ -1,0 +1,25 @@
+code: A9
+title: "Đại số Lie"
+slug: lie-algebras
+level: undergraduate
+year: 4
+budget: 450
+prerequisites: [A6]
+lean_lib: A9
+chapters:
+  - 01-lie-algebras
+  - 02-sl2-representations
+  - 03-nilpotent-solvable
+  - 04-killing-form
+  - 05-semisimple-weyl
+  - 06-root-space-decomposition
+  - 07-root-systems
+  - 08-weyl-group
+  - 09-dynkin-classification
+  - 10-enveloping-pbw
+  - 11-highest-weight-modules
+  - 12-weyl-character-formula
+source: content/A9-lie-algebras/volume.yaml
+source_hash: "8ee63401"
+translator: agent
+reviewed_by: ""

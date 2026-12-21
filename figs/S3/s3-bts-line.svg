@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.69pt" height="39.74pt" viewBox="0 0 375.69 39.74">
 <!-- figure s3-bts-line from figs/S3/s3-bts-line.py, function line; fig:bts-line -->
-<metadata id="m3-figure">{"name": "s3-bts-line", "source": "figs/S3/s3-bts-line.py", "function": "line", "labels": ["fig:bts-line"], "sha256": "df2ba1fa834ad18657a12dda809561d499303c3cccd5771694ad1a20f39fedd1"}</metadata>
+<metadata id="m3-figure">{"name": "s3-bts-line", "source": "figs/S3/s3-bts-line.py", "function": "line", "labels": ["fig:bts-line"], "sha256": "6e3abdd04a65125bb190b11225ecfd3d13dfa9ba5c814774b80dcfd3ddd66cb5"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -36,6 +36,7 @@
 <path clip-rule="nonzero" d="M 357 11 L 374.32 11 L 374.32 31 L 357 31 Z M 357 11 "/>
 </clipPath>
 </defs>
+<path fill="#eddfef" d="M 241.77 23.76 L 359.23 23.76 L 359.23 17.87 L 241.77 17.87 Z M 241.77 23.76 "/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 8.39 -23.02 L 370.78 -23.02 " transform="matrix(0.994, 0, 0, -0.994, -1.504, -2.068)"/>
 <path fill="#1f2328" d="M 368.63 20.8 L 366.2 19.92 L 367.01 20.8 L 366.2 21.68 Z M 368.63 20.8 "/>
 <g clip-path="url(#clip-0)">
@@ -54,7 +55,6 @@
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 303.99 -28.06 L 303.99 -18 " transform="matrix(0.994, 0, 0, -0.994, -1.504, -2.068)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 333.53 -26.56 L 333.53 -19.48 " transform="matrix(0.994, 0, 0, -0.994, -1.504, -2.068)"/>
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 363.09 -28.06 L 363.09 -18 " transform="matrix(0.994, 0, 0, -0.994, -1.504, -2.068)"/>
-<path fill="#eddfef" d="M 241.77 23.76 L 359.23 23.76 L 359.23 17.87 L 241.77 17.87 Z M 241.77 23.76 "/>
 <path fill="none" stroke-width="0.797" stroke="#892c96" stroke-miterlimit="10" d="M 280.35 -27.47 L 280.35 -18.6 " transform="matrix(0.994, 0, 0, -0.994, -1.504, -2.068)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="4.531" y="35.899"/>

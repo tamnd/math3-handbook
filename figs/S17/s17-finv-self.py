@@ -25,7 +25,7 @@ def self_inverse(a, b):
     # the branch of 1/x for x < 0 lies below the x-axis and left of the y-axis: the negative tick labels go on
     # the other side of each axis
     a.axes(-4.4, 4.4, -4.4, 4.4, xticks=[-4, -2, 2, 4], yticks=[-4, -2, 2, 4], xticklabels=["", "", "2", "4"],
-           yticklabels=["", "", "2", "4"], zero="")
+           yticklabels=["", "", "2", "4"], zero="", halo=True)
     for t in (-4, -2):
         a.label((t, 0), f"{t}", pos="above", size="footnotesize", gap=2.6)
         a.label((0, t), f"{t}", pos="right", size="footnotesize", gap=2.6)
@@ -36,7 +36,7 @@ def self_inverse(a, b):
     a.point((-1, -1), "(-1, -1)", pos="below left", size="footnotesize")
     a.caption = "the function $1/x$"
     _n = len(b.items)
-    b.axes(-4.4, 5.4, -4.4, 5.4, xticks=[-4, -2, 1, 2, 4], yticks=[-4, -2, 1, 2, 4])
+    b.axes(-4.4, 5.4, -4.4, 5.4, xticks=[-4, -2, 1, 2, 4], yticks=[-4, -2, 1, 2, 4], halo=True)
     halo_ticks(b, _n)
     b.segment((-4.2, -4.2), (5.2, 5.2), color="muted", dash="dotted")
     b.segment((1, -4.2), (1, 5.2), color="muted", dash="dotted")

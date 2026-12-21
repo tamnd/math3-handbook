@@ -75,7 +75,7 @@ def axes(c):
     P = A((3, 2))
     X, Y, O = A((3, 0)), A((0, 2)), A((0, 0))
     check(abs(float((P - X) @ (X - O))) < TOL and abs(float((P - Y) @ (Y - O))) < TOL, "feet")
-    c.axes(-0.5, 4, -0.5, 3, xticks=(), yticks=(), zero="")
+    c.axes(-0.5, 4, -0.5, 3, xticks=(), yticks=(), zero="", halo=True)
     c.segment(P, X, dash="dashed")
     c.segment(P, Y, dash="dashed")
     c.right_angle(X, P, A((4, 0)))
@@ -95,7 +95,7 @@ def section(c):
     P = Aa + t * (B - Aa)
     check(abs(dist(Aa, P) / dist(P, B) - 0.5) < TOL, "AP : PB = 1 : 2")
     check(abs(P[0] - (2 * Aa[0] + 1 * B[0]) / 3) < TOL, "section formula")
-    c.axes(-0.3, 8, -0.3, 5, xticks=(), yticks=(), zero="")
+    c.axes(-0.3, 8, -0.3, 5, xticks=(), yticks=(), zero="", halo=True)
     c.segment(Aa, B, color="series1", width=1.2)
     for p, name in ((Aa, "x_1"), (P, "x"), (B, "x_2")):
         c.segment(p, (p[0], 0), dash="dashed", color="muted")
@@ -112,7 +112,7 @@ def section(c):
 def slopes(a, b):
     # (a) two parallel lines with the slope 1/2
     m = 0.5
-    a.axes(-0.3, 5, -0.3, 4, xticks=(), yticks=(), zero="")
+    a.axes(-0.3, 5, -0.3, 4, xticks=(), yticks=(), zero="", halo=True)
     for k in (2.0, 0.5):
         f = lambda x: m * x + k
         a.segment((0, f(0)), (4.6, f(4.6)), color="series1")
@@ -128,7 +128,7 @@ def slopes(a, b):
     P = A((1, 1.5))
     Q, R = P + A((1, m1)), P + A((1, m2))
     check(abs(dist(P, Q) ** 2 + dist(P, R) ** 2 - dist(Q, R) ** 2) < TOL, "Pythagoras in PQR")
-    b.axes(-0.3, 3, -0.3, 4, xticks=(), yticks=(), zero="")
+    b.axes(-0.3, 3, -0.3, 4, xticks=(), yticks=(), zero="", halo=True)
     b.segment(P - 0.55 * (Q - P), P + 1.25 * (Q - P), color="series1")
     b.segment(P - 0.9 * (R - P), P + 1.8 * (R - P), color="series2")
     b.polygon([P, Q, R], fill=tint("series1", 0.85), color="ink")
@@ -147,7 +147,7 @@ def placing(a, b):
     Aa, B, D = A((0, 0)), A((pa, 0)), A((pb, pc))
     C = A((pa + pb, pc))
     check(np.allclose(mid(Aa, C), mid(B, D)), "diagonals bisect each other")
-    a.axes(-0.4, 4.6, -0.4, 2.8, xticks=(), yticks=(), zero="")
+    a.axes(-0.4, 4.6, -0.4, 2.8, xticks=(), yticks=(), zero="", halo=True)
     a.polygon([Aa, B, C, D], fill=tint("series1", 0.85))
     a.segment(Aa, C, dash="dashed")
     a.segment(B, D, dash="dashed")
@@ -161,7 +161,7 @@ def placing(a, b):
     B, C, Aa = A((0, 0)), A((2 * qc, 0)), A((2 * qa, 2 * qb))
     M, N = mid(Aa, B), mid(Aa, C)
     check(abs(M[1] - N[1]) < TOL and abs(dist(M, N) - dist(B, C) / 2) < TOL, "midpoint theorem")
-    b.axes(-0.4, 6.2, -0.4, 2.8, xticks=(), yticks=(), zero="")
+    b.axes(-0.4, 6.2, -0.4, 2.8, xticks=(), yticks=(), zero="", halo=True)
     b.polygon([Aa, B, C], fill=tint("series1", 0.85))
     b.segment(M, N, color="series2", width=1.2)
     b.point(Aa, "A(2a, 2b)", pos="above")
@@ -201,7 +201,7 @@ def varignon(a, b):
 
 def centres_panel(c, a, b, cc, xr, yr, full=True):
     Aa, B, C, O, G, H = centres(a, b, cc)
-    c.axes(xr[0], xr[1], yr[0], yr[1], xticks=(), yticks=(), zero="")
+    c.axes(xr[0], xr[1], yr[0], yr[1], xticks=(), yticks=(), zero="", halo=True)
     c.polygon([Aa, B, C], fill=tint("series1", 0.85), layer=FILL)   # under the axes
     d = (O - H) / dist(O, H)
     c.segment(H - 0.9 * d, O + 1.2 * d, color="series2", dash="dashed")
