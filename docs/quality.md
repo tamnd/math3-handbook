@@ -23,6 +23,7 @@ This file decides how Math 3.0 knows that a chapter and a volume are good: the m
 | S009 | Math uses only the commands of the MathML table | planned |
 | S010 | The tables of the rules in docs/quality.md are the list of mhb (`mhb rules`) | warning |
 | S011 | No bare bar in the inline math of a row of a pipe table, which GitHub reads as the end of the cell: write `\lvert` and `\rvert`, or `\mid` | fault |
+| S012 | Each fenced code block prints as code: a fence that ends a block has nothing after it, and no code block is inside display math or a figure | fault |
 
 ### Labels and references (R)
 
@@ -82,6 +83,7 @@ This file decides how Math 3.0 knows that a chapter and a volume are good: the m
 | F004 | Figures for each 1000 words of the chapter, against the target of the volume plan | planned |
 | F005 | Text in a figure uses only symbols of the notation registry | planned |
 | F006 | Each SVG picture of a figure, in English or in a language, is at most 300 KB | warning |
+| F007 | A figure program takes its colours from the palette (no hex colour, no colour of xcolor), and a figure uses the accent or the series colours, not both | warning |
 
 ### Style (W)
 
