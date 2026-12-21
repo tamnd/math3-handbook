@@ -1,4 +1,4 @@
-"""N8, Chapter 5, fig:ftr-opening. The scaled coefficients L c_n of e^{-|x|} on [-L/2, L/2] settle on 2/(1 + 4 pi^2 xi^2).
+"""N8, Chapter 5, fig:ftr-opening. The scaled coefficients L c_n of e^{-|x|} settle on 2/(1 + 4 pi^2 xi^2).
 
 The series of period L of e^{-|x|} on [-L/2, L/2] has L c_n = (1 - (-1)^n e^{-L/2}) 2/(1 + 4 pi^2 xi^2) at xi = n/L.
 The points are drawn for |xi| <= 1.25: eleven points (n = -5, ..., 5) for L = 4 and 41 points for L = 16. The values
@@ -44,7 +44,7 @@ ALT = ("Two panels with the bell shaped curve 2/(1 + 4 pi^2 xi^2), of height 2 a
 @figure("n8-ftr-opening", size=(FULL * 0.95, 2.0), panels=2, share=False, aspect="auto", alt=ALT)
 def opening(left, right):
     for c, L in ((left, 4), (right, 16)):
-        c.axes(-1.3, 1.3, 0, 2.1, xlabel=r"\xi", ylabel="", xticks=[-1, 1], yticks=[1, 2], over=0.15)
+        c.axes(-1.3, 1.3, 0, 2.1, xlabel=r"\xi", ylabel="", xticks=[-1, 1], yticks=[1, 2], halo=True, over=0.15)
         c.function(hat, -1.3, 1.3, n=300, color="series1", width=0.8)
         for p in POINTS[L]:
             c.point(p, r=1.2, color="series2")

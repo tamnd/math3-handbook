@@ -35,7 +35,7 @@ ALT = ("The peak e^-|x| on [-2, 2] (solid) with two smooth approximations: a dot
 
 @figure("n8-ftr-inversion", size=(FULL * 0.85, 1.9), aspect="auto", alt=ALT)
 def inversion(c):
-    c.axes(-2.1, 2.1, 0, 1.1, xlabel="x", ylabel="", xticks=[-2, -1, 1, 2], yticks=[1], over=0.12)
+    c.axes(-2.1, 2.1, 0, 1.1, xlabel="x", ylabel="", xticks=[-2, -1, 1, 2], yticks=[1], halo=True, over=0.12)
     c.function(lambda x: math.exp(-abs(x)), -2, 2, n=401, color="series1", width=0.9)
     c.function(lambda x: inv(1, x, 1000), -2, 2, n=200, color="series2", width=0.9, dash="dotted")
     c.function(lambda x: inv(4, x, 2000), -2, 2, n=300, color="series3", width=0.9, dash="dashed")

@@ -53,7 +53,7 @@ def pairs(*cs):
     for c, (f, g, _, _), cap, top in zip(cs, PAIRS, CAPS, TOPS):
         lo = -0.3 if f is box else 0
         c.axes(-3.1, 3.1, lo, top, xlabel="", ylabel="", xticks=[-3, -1, 1, 3], yticks=[1] if top < 2 else [1, 2],
-               over=0.15, zero="")
+               halo=True, over=0.15, zero="")
         if f is box:
             c.path([(-3, 0), (-0.5, 0)], color="series1", width=0.9)
             c.path([(-0.5, 1), (0.5, 1)], color="series1", width=0.9)

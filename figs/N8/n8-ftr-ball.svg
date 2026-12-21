@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.07pt" height="140.71pt" viewBox="0 0 358.07 140.71">
 <!-- figure n8-ftr-ball from figs/N8/n8-ftr-ball.py, function ball; fig:ftr-ball -->
-<metadata id="m3-figure">{"name": "n8-ftr-ball", "source": "figs/N8/n8-ftr-ball.py", "function": "ball", "labels": ["fig:ftr-ball"], "sha256": "2980bf610640a74da3583f0dca0d95618af75a961337a6df12a05087a00024c3", "alt": "Two panels. Left: the transform of the unit disc against rho from 0 to 2.5, starting at pi, crossing zero at 0.6098 and 1.1166, with waves that shrink inside the dashed envelope plus and minus rho^(-3/2)/pi. Right: three decreasing curves from 1 at rho = 0, for n = 1 (solid), 2 (dashed) and 3 (dotted); the higher the dimension, the faster the fall."}</metadata>
+<metadata id="m3-figure">{"name": "n8-ftr-ball", "source": "figs/N8/n8-ftr-ball.py", "function": "ball", "labels": ["fig:ftr-ball"], "sha256": "3595cba8df92d43fb59115096bd824b1c27ec74f3c68451535db217e9e83380c", "alt": "Two panels. Left: the transform of the unit disc against rho from 0 to 2.5, starting at pi, crossing zero at 0.6098 and 1.1166, with waves that shrink inside the dashed envelope plus and minus rho^(-3/2)/pi. Right: three decreasing curves from 1 at rho = 0, for n = 1 (solid), 2 (dashed) and 3 (dotted); the higher the dimension, the faster the fall."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -44,12 +44,12 @@ ALT = ("Two panels. Left: the peak e^-|x| with a corner at 0 and the smooth Gaus
 
 @figure("n8-ftr-smoothness", size=(FULL * 0.95, 1.9), panels=2, share=False, aspect="auto", alt=ALT)
 def smoothness(left, right):
-    left.axes(-3.1, 3.1, 0, 1.1, xlabel="x", ylabel="", xticks=[-3, -1, 1, 3], yticks=[1], over=0.15)
+    left.axes(-3.1, 3.1, 0, 1.1, xlabel="x", ylabel="", xticks=[-3, -1, 1, 3], yticks=[1], halo=True, over=0.15)
     left.function(lambda x: math.exp(-abs(x)), -3, 3, n=400, color="series1", width=0.9)
     left.function(lambda x: math.exp(-PI * x * x), -3, 3, n=400, color="series2", width=0.9, dash="dashed")
     left.caption = r"$e^{-|x|}$, $e^{-\pi x^2}$"
     right.axes(0, 3.1, -4, 1, xlabel=r"\xi", ylabel="", xticks=[1, 2, 3], yticks=[-4, -3, -2, -1, 0, 1],
-               yticklabels=["10^{-4}", "10^{-3}", "10^{-2}", "10^{-1}", "1", "10"], over=0.15, zero="",
+               yticklabels=["10^{-4}", "10^{-3}", "10^{-2}", "10^{-1}", "1", "10"], halo=True, over=0.15, zero="",
                origin=(0, -4))
     right.function(lambda t: L(g1(t)), 0, 3, n=300, color="series1", width=0.9)
     right.function(lambda t: L(g2(t)), 0, X1, n=300, color="series2", width=0.9, dash="dashed")

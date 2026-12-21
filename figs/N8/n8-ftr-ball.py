@@ -31,7 +31,8 @@ def disc(rho):
 
 def chord(rho, m=200000):
     h = 2 / m
-    return sum(2 * math.sqrt(1 - x * x) * math.cos(2 * PI * rho * x) for x in (-1 + (k + 0.5) * h for k in range(m))) * h
+    xs = (-1 + (k + 0.5) * h for k in range(m))
+    return sum(2 * math.sqrt(1 - x * x) * math.cos(2 * PI * rho * x) for x in xs) * h
 
 
 for z in (0.5, 3.0, 7.0, 15.0):
