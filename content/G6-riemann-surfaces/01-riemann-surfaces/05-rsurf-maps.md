@@ -24,6 +24,8 @@ in these charts. Each point near $F(p)$, other than $F(p)$, has exactly $k$ prei
 Take charts $\varphi$ centred at $p$ and $w$ centred at $F(p)$, and let $g = w \circ F \circ \varphi^{-1}$ near $0$. Then $g(0) = 0$, and $g$ is not constant near $0$ by the paragraph above. So $g$ has a zero of some order $k \ge 1$ at $0$. By @thm:argp-local-form, $g = h^k$ on a disc about $0$, with $h(0) = 0$ and $h'(0) \ne 0$. So $h$ is univalent on a smaller disc, with a holomorphic inverse by @thm:argp-inverse, and $z = h \circ \varphi$ is a chart centred at $p$. If $u = \varphi(x)$ and $z = h(u)$, then $w(F(x)) = g(u) = h(u)^k = z^k$, which is @eq:rsurf-normal-form. A point $w_0 \neq 0$ near $0$ has exactly the $k$ preimages $z$ with $z^k = w_0$, all near $0$. This count is the same for all charts, so $k$ is unique.
 :::
 
+@fig:rsurf-local-form shows the case $k = 3$.
+
 ::: figure fig:rsurf-local-form {fig=g6-rsurf-local-form width=0.9}
 The local normal form $w = z^3$. (a) Three sectors of angle $2 \pi / 3$ in the $z$-disc, each mapped onto the whole $w$-disc minus a ray, and the three preimages of the point $w_0 = 0.5 i$. (b) The $w$-disc with $w_0$. A small circle about $0$ in the $z$-disc maps to a circle that winds three times about $0$.
 :::

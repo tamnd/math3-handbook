@@ -154,7 +154,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [N14](N-analysis.md#n14-operator-algebras) | Operator Algebras | N12 | 450 |
 | [N15](N-analysis.md#n15-several-complex-variables) | Several Complex Variables | N5, N7, G4 | 400 |
 | [N16](N-analysis.md#n16-ergodic-theory) | Ergodic Theory | N10, N7, P3 | 400 |
-| [N17](N-analysis.md#n17-calculus-of-variations) | Calculus of Variations | N11 | 400 |
+| [N17](N-analysis.md#n17-calculus-of-variations) | Calculus of Variations | N11, C8 | 400 |
 | [N19](N-analysis.md#n19-microlocal-analysis) | Microlocal Analysis | N11, N13, G4 | 400 |
 | [N20](N-analysis.md#n20-geometric-measure-theory) | Geometric Measure Theory | N7, G4 | 400 |
 | [N22](N-analysis.md#n22-evolution-equations) | Evolution Equations | N11, N13 | 450 |
@@ -173,7 +173,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [G13](G-geometry.md#g13-schemes) | Schemes | G7, F6 | 500 |
 | [G14](G-geometry.md#g14-cohomology-of-schemes) | Cohomology of Schemes | G13, A10 | 450 |
 | [G15](G-geometry.md#g15-complex-geometry) | Complex Geometry | G6, G11, N11 | 450 |
-| [G16](G-geometry.md#g16-symplectic-geometry) | Symplectic Geometry | G4, G5 | 450 |
+| [G16](G-geometry.md#g16-symplectic-geometry) | Symplectic Geometry | G5, C8 | 450 |
 | [G17](G-geometry.md#g17-geometric-group-theory) | Geometric Group Theory | G5 | 400 |
 | [G18](G-geometry.md#g18-low-dimensional-topology) | Low-Dimensional Topology | G9, G17 | 450 |
 | [G19](G-geometry.md#g19-étale-cohomology) | Étale Cohomology | G14 | 450 |

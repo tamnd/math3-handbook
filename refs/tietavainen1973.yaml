@@ -1,0 +1,12 @@
+key: tietavainen1973
+type: article
+authors: [Aimo Tietäväinen]
+title: On the Nonexistence of Perfect Codes over Finite Fields
+journal: SIAM Journal on Applied Mathematics
+volume: 24
+number: 1
+year: 1973
+pages: 88-96
+doi: 10.1137/0124010
+open: false
+note: Proves that the only nontrivial perfect codes over finite fields have the parameters of the Hamming and Golay codes.

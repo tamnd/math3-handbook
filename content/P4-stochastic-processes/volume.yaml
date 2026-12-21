@@ -1,0 +1,22 @@
+code: P4
+title: Stochastic Processes
+slug: stochastic-processes
+level: undergraduate
+year: 4
+budget: 450
+prerequisites: [P3]
+lean_lib: P4
+chapters:
+  - 01-kolmogorov-extension
+  - 02-countable-chains
+  - 03-harmonic-drift
+  - 04-mixing-first-look
+  - 05-poisson-processes
+  - 06-chains-queues
+  - 07-renewal-theory
+  - 08-branching-processes
+  - 09-gaussian-processes
+  - 10-brownian-construction
+  - 11-brownian-paths
+  - 12-continuous-martingales
+  - 13-donsker

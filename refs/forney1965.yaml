@@ -1,0 +1,12 @@
+key: forney1965
+type: article
+authors: [G. David Forney Jr.]
+title: On decoding BCH codes
+journal: IEEE Transactions on Information Theory
+volume: 11
+number: 4
+year: 1965
+pages: 549-557
+doi: 10.1109/tit.1965.1053825
+open: false
+note: Gives the formula for the error values of a BCH or Reed-Solomon code from the error locator and error evaluator polynomials.

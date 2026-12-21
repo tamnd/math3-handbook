@@ -84,7 +84,7 @@ def plot(c):
     c.path(xy(circ(C2, RU)), color="ink", width=0.7)
     c.label((C1.real - 0.3, C1.imag + 0.05), "U_1", pos="center", size="footnotesize")
     c.label((C2.real + 0.3, C2.imag + 0.05), "U_2", pos="center", size="footnotesize")
-    c.label((1.6, 2.72), "X", pos="right")
+    c.label((1.72, 2.8), "X", pos="right")
     for cen in (P1, P2):
         x0, y0 = cen.real - 1.05, cen.imag - 0.78
         c.polygon([(x0, y0), (x0 + 2.1, y0), (x0 + 2.1, y0 + 1.56), (x0, y0 + 1.56)], color="muted", width=0.6)

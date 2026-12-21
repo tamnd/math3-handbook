@@ -1,0 +1,13 @@
+key: newcomb1881
+type: article
+authors: [Simon Newcomb]
+title: Note on the frequency of use of the different digits in natural numbers
+journal: American Journal of Mathematics
+volume: 4
+number: 1
+year: 1881
+pages: 39-40
+doi: 10.2307/2369148
+url: https://www.jstor.org/stable/2369148
+open: true
+note: Observes that the first pages of tables of logarithms wear out faster than the last ones, and states that the first digit d occurs with the frequency log10(1 + 1/d).

@@ -1953,6 +1953,18 @@ N7 Chapter 10 (the spectral theorem for compact self-adjoint operators) chose th
 | Green operator; energy form; regular (problem); weight | toán tử Green; dạng năng lượng; chính quy; trọng |
 | second difference matrix; bump function | ma trận sai phân cấp hai; hàm dạng bướu |
 
+N7 Chapter 11 (Banach algebras and Gelfand theory) chose these words. The registry gives đại số Wiener, bổ đề Wiener, đại số Banach, định lý Gelfand-Mazur, đặc trưng, không gian đặc trưng, không gian các iđêan tối đại, biến đổi Gelfand, đại số Banach có phép đối hợp, C*-đại số, định lý Gelfand-Naimark giao hoán and phép tính hàm liên tục. An ideal is iđêan, as in A7, and the N registry entry for the maximal ideal space now spells it that way too.
+
+| English | Vietnamese |
+|---|---|
+| unit (of an algebra); invertible; inverse | phần tử đơn vị; khả nghịch; nghịch đảo |
+| norming functional; division algebra; disc algebra | phiếm hàm đạt chuẩn; đại số chia; đại số đĩa |
+| radical; zero divisor; matrix units; state | căn; ước của không; các ma trận sơ cấp; trạng thái |
+| normed ring; closed bidisc; evaluation | vành định chuẩn; song đĩa đóng; phép lấy giá trị |
+| essential supremum; translate; completion | cận trên cốt yếu; tịnh tiến; bổ sung đầy đủ |
+| Tauberian theorem; Pontryagin duality; critical line | định lý Tauber; đối ngẫu Pontryagin; đường tới hạn |
+| indicator function; polar decomposition; positive square root | hàm chỉ thị; phân tích cực; căn bậc hai dương |
+
 ### 5.10 Probabilistic method (D4)
 
 The vi text of the D4 front and back matter chose these words, with the P1, P3, D3 and F2 words where they exist. The D4 chapters will make many of these words concepts, and then the registry term rules.
@@ -2108,6 +2120,19 @@ D4 Chapter 8 (correlation inequalities) chose these words. The registry gives t�
 | Ising model; positive coupling; distributive lattice; join-irreducible | mô hình Ising; tương tác dương; dàn phân phối; bất khả quy đối với hợp |
 | bit mask; edge-disjoint crossings; largest flow; augmenting path | mặt nạ bit; các đường băng qua không chung cạnh; luồng cực đại; đường tăng luồng |
 
+D4 Chapter 9 (Janson's inequality) chose these words. The registry gives bất đẳng thức Janson and nguyên lý Poisson.
+
+| English | Vietnamese |
+|---|---|
+| Janson's setting; extended form | khung cảnh Janson; dạng mở rộng |
+| Brun's sieve; alternating partial sums | sàng Brun; các tổng riêng đan dấu |
+| dependent pairs; ordered pairs | các cặp phụ thuộc; các cặp có thứ tự |
+| lower tail; upper tail; infamous upper tail | đuôi dưới; đuôi trên; “đuôi trên khét tiếng” |
+| proper coloring; greedy coloring; color class | cách tô màu đúng; cách tô tham lam; lớp màu |
+| standard error; geometric (skip) | sai số chuẩn; có phân phối hình học |
+| Stein and Chen method | phương pháp Stein-Chen |
+| 3-term arithmetic progression | cấp số cộng $3$ số hạng |
+
 ### 5.11 Type theory (F7)
 
 F7 Chapter 11 (identity types) chose these words. The registry gives kiểu đồng nhất, quy nạp đường, tiên đề K, mô hình grupoit, kiểu co rút được, tiên đề đơn trị, lý thuyết kiểu đồng luân, hàm khử and dạng chuẩn tắc. The kernel is nhân kiểm tra (registry proof-kernel); Chapters 1 to 10 still say hạt nhân in places, and the univalence axiom is tiên đề đơn trị.
@@ -2165,3 +2190,25 @@ F7 Chapter 13 (consistency and strength) chose these words. The registry gives p
 | forcing; independence results; foundations | phương pháp cưỡng bức; các kết quả độc lập; nền tảng |
 | type-theoretic description / choice (TTDA, TTCA) | tiên đề mô tả; tiên đề chọn |
 | membership; bounded quantifier; successor of a set | quan hệ thuộc; lượng từ bị chặn; tập kế tiếp |
+
+### 5.12 Commutative algebra (A7) and Riemann surfaces (G6)
+
+A7 Chapter 2 (localization) and the G6 front and back matter chose these words. Nullstellensatz stays in German, and a bare "Jacobian" in G6 means the variety, so it is đa tạp Jacobi.
+
+| English | Vietnamese |
+|---|---|
+| split; inert; ramified | phân rã; trơ; rẽ nhánh |
+| Stellenring | “vành của một vị trí” |
+| fibre ring; canonical map | vành thớ; ánh xạ chính tắc |
+| locally free; presentation matrix | tự do địa phương; ma trận biểu diễn |
+| number of minimal generators | số phần tử sinh ít nhất |
+| misses $S$ | không giao với $S$ |
+| Chinese remainder theorem | định lý phần dư Trung Hoa |
+| core; chart; sheet | phần lõi; bản đồ; lá |
+| branch point; deck group | điểm rẽ nhánh; nhóm biến đổi phủ |
+| line bundle; Jacobian | phân thớ đường thẳng; đa tạp Jacobi |
+| modular group / curve / form | nhóm / đường cong / dạng modula |
+| cusp; cusp form | cusp; dạng cusp |
+| hyperelliptic; Klein quartic | siêu eliptic; đường bậc bốn Klein |
+| Laurent tails; canonical curve; moduli | đuôi Laurent; đường cong chính tắc; moduli |
+| properly discontinuously; period parallelogram | gián đoạn thực sự; hình bình hành chu kỳ |

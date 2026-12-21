@@ -63,7 +63,7 @@ The real points of the Fermat curves in the chart $z = 1$. (a) The cubic $x^3 + 
 :::
 
 ::: figure fig:rsurf-klein {fig=g6-rsurf-klein width=0.6}
-The real points of the Klein quartic in the chart $z = 1$, the curve $x^3 y + y^3 + x = 0$. It passes through $(0, 0)$, and its two ends approach the axes, toward its points $(1 : 0 : 0)$ and $(0 : 1 : 0)$ at infinity.
+The real points of the Klein quartic in the chart $z = 1$, the curve $x^3 y + y^3 + x = 0$. It has two branches, one of them through $(0, 0)$. The ends with $y \to 0$ go to its point $(1 : 0 : 0)$ at infinity, and the ends with $|y| \to \infty$ go to $(0 : 1 : 0)$.
 :::
 
 ## Closing up y² = x⁵ − 1

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.14pt" height="207.65pt" viewBox="0 0 319.14 207.65">
 <!-- figure g6-rsurf-charts from figs/G6/g6-rsurf-charts.py, function plot; fig:rsurf-charts -->
-<metadata id="m3-figure">{"name": "g6-rsurf-charts", "source": "figs/G6/g6-rsurf-charts.py", "function": "plot", "labels": ["fig:rsurf-charts"], "sha256": "1f9965e04bdbf9b1714b963606716de311bb362c1a9e612c4d1ae6155ae24d9b", "alt": "At the top, a rounded surface X with two overlapping discs U 1 and U 2 on it; their overlap is shaded. Below, two rectangles, each a copy of the complex plane. An arrow phi 1 goes down from U 1 to a disc in the left rectangle, and an arrow phi 2 goes down from U 2 to a bent disc in the right rectangle. In each image the part that comes from the overlap is shaded, and an arrow phi 2 after phi 1 inverse goes from the left shaded set to the right one."}</metadata>
+<metadata id="m3-figure">{"name": "g6-rsurf-charts", "source": "figs/G6/g6-rsurf-charts.py", "function": "plot", "labels": ["fig:rsurf-charts"], "sha256": "2eedbf200cb7db0f86de84a3fdaa32c7ba7489e2ccd47ca456395efec4ab987c", "alt": "At the top, a rounded surface X with two overlapping discs U 1 and U 2 on it; their overlap is shaded. Below, two rectangles, each a copy of the complex plane. An arrow phi 1 goes down from U 1 to a disc in the left rectangle, and an arrow phi 2 goes down from U 2 to a bent disc in the right rectangle. In each image the part that comes from the overlap is shaded, and an arrow phi 2 after phi 1 inverse goes from the left shaded set to the right one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -88,7 +88,7 @@
 <use xlink:href="#glyph-1-1" x="199.953" y="37.609"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="252.643" y="24.201"/>
+<use xlink:href="#glyph-2-0" x="259.371" y="19.735"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="111.569" y="113.247"/>

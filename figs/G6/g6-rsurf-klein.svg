@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="179.5pt" height="190.6pt" viewBox="0 0 179.5 190.6">
 <!-- figure g6-rsurf-klein from figs/G6/g6-rsurf-klein.py, function plot; fig:rsurf-klein -->
-<metadata id="m3-figure">{"name": "g6-rsurf-klein", "source": "figs/G6/g6-rsurf-klein.py", "function": "plot", "labels": ["fig:rsurf-klein"], "sha256": "3e9d2e8eadf90663f592a8195fb39ce7e642a57cbb2ad3afa47d17b783f547e5", "alt": "Axes x and y. An accent curve comes down from the top left, passes through the origin with a vertical tangent and runs off to the right just below the x axis. A second accent curve in the lower left quarter has the shape of a sideways V with a rounded tip pointing right: its upper arm runs off to the left just below the x axis and its lower arm falls off the bottom."}</metadata>
+<metadata id="m3-figure">{"name": "g6-rsurf-klein", "source": "figs/G6/g6-rsurf-klein.py", "function": "plot", "labels": ["fig:rsurf-klein"], "sha256": "03523c42203678a46f96e7484356fd7e219f429db3a95b0212eb12b2cb7ad57a", "alt": "Axes x and y. An accent curve comes down from the top left, passes through the origin with a vertical tangent and runs off to the right a little below the x axis. A second accent curve in the lower left quarter has the shape of a sideways V with a rounded tip pointing right: its upper arm runs off to the left a little below the x axis and its lower arm falls off the bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -78,9 +78,6 @@
 <use xlink:href="#glyph-1-1" x="114.628" y="114.36"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="146.373" y="114.376"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="71.651" y="171.116"/>
 <use xlink:href="#glyph-1-2" x="76.802" y="171.116"/>
 </g>
@@ -97,6 +94,9 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="16.902" y="100.961"/>
 <use xlink:href="#glyph-1-2" x="22.053" y="100.961"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-2" x="146.373" y="100.961"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 104.62 93.22 L 87.5 93.22 C 86.96 93.22 86.51 93.67 86.51 94.22 L 86.51 102.49 C 86.51 103.04 86.96 103.48 87.5 103.48 L 104.62 103.48 C 105.17 103.48 105.62 103.04 105.62 102.49 L 105.62 94.22 C 105.62 93.67 105.17 93.22 104.62 93.22 Z M 104.62 93.22 "/>
 <g fill="#1f2328">

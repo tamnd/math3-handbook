@@ -258,7 +258,7 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Planned figures, exercise
 - Algorithms: `examples/N1/bisection/`: bisection on exact rationals (`math/big.Rat`) for √2, with the interval printed at each step (`alg:bisection-sqrt`).
 - Lean: module `Math3/N1/Ch01Reals.lean`. D7 applies to the axioms: the book states the complete ordered field axioms as a structure `Math3.N1.CompleteOrderedFieldAxioms` and proves that `ℝ` of Mathlib satisfies them; the uniqueness of `prop:complete-ordered-field-unique` maps to `ConditionallyCompleteLinearOrderedField.inducedOrderRingIso`. Mathlib's ℝ is built from Cauchy sequences (`Real.mk`, `CauSeq.Completion.Cauchy`), and 1.8 says so. Mathlib names: `abs_sub_abs_le_abs_sub`, `abs_add_le`, `Real.exists_isLUB`, `Real.isLUB_sSup`, `Real.sSup_le`, `csSup_le`, `le_csSup`, `exists_lt_of_lt_csSup`, `Archimedean`, `Real.instArchimedean`, `exists_nat_gt`, `exists_floor`, `Int.floor_le`, `Int.lt_floor_add_one`, `exists_rat_btwn`, `Real.sqrt`, `Real.sq_sqrt`, `Cardinal.not_countable_real`, `Cardinal.mk_real`.
 
-**N1.C2 Sequences and limits.** 30 pages.
+**N1.C2 Sequences and limits.** 29 pages.
 
 - Sections:
   - 2.1 Sequences of real numbers.
@@ -404,7 +404,7 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Planned figures, exercise
 - Exercises: ★ integrals by antiderivatives. ★★ the derivative of ∫ from x to x² of f; a function with an antiderivative that is not Riemann integrable is ruled out for continuous f. ★★★ the Riemann-Lebesgue lemma for step functions and then for continuous functions; Young's inequality from areas. ★★★★ Volterra's function: a function with a bounded derivative whose derivative is not Riemann integrable (Volterra, 1881). (Lean) the second form for a polynomial with `intervalIntegral.integral_eq_sub_of_hasDerivAt`.
 - Lean: module `Math3/N1/Ch11FundamentalTheorem.lean`. Mathlib names: `intervalIntegral.integral_hasDerivAt_right` (first form), `intervalIntegral.integral_eq_sub_of_hasDerivAt` (second form), `intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le`, `intervalIntegral.integral_mul_deriv_eq_deriv_mul` (parts), `intervalIntegral.integral_comp_mul_deriv` (substitution), `integral_one_div`.
 
-**N1.C12 Techniques and improper integrals.** 30 pages.
+**N1.C12 Techniques and improper integrals.** 31 pages.
 
 - Sections:
   - 12.1 A table of antiderivatives, with each entry proved.
@@ -500,6 +500,8 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Planned figures, exercise
 - Algorithms: `examples/N1/euler/`: Euler's method and Heun's method (`alg:euler-method`, `alg:heun-method`).
 - Lean: module `Math3/N1/Ch17ODE.lean`. Mathlib names: `IsPicardLindelof`, `IsPicardLindelof.exists_eq_forall_mem_Icc_hasDerivWithinAt`, `IsPicardLindelof.exists_eq_forall_mem_Icc_hasDerivWithinAt₀`, `ODE_solution_unique`, `ODE_solution_unique_of_mem_Icc`, `ODE_solution_unique_of_mem_Icc_right`, `gronwallBound`, `norm_le_gronwallBound_of_norm_deriv_right_le`, `LipschitzWith`. `prop:euler-method-error` is proved in `Math3.N1` (own); Mathlib has no numerical ODE solver.
 
+Budget change (2026-12-21, tamnd/math3-handbook#2507). Planned figures, exercises and proofs exceed the first estimate; trims done in tamnd/math3-handbook#2651. After the trim Chapter 12 takes about 32.9 bare pages, and the rest is definitions, proofs, worked examples, figures and code. Its budget goes from 30 to 31 pages, so that it is within 8 percent, and Chapter 2 (22.6 bare pages) goes from 30 to 29. The sum of the chapter budgets stays 470.
+
 ## 4. N2 Multivariable Calculus
 
 **Place in the map.** Code N2, shelf N, undergraduate, year 1. Prerequisites: N1 and A1. Budget 500 pages, 16 chapters. In `volumes.json` N2 requires N1 and A1. N2 is the home of the topology of ℝ^n in the first year, of the total derivative, of multiple integrals, and of line and surface integrals.
@@ -523,7 +525,7 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Planned figures, exercise
 - Exercises: ★ norms and distances. ★★ the operator norm of a diagonal matrix; the reverse triangle inequality. ★★★ all norms on ℝ^n are equivalent (with compactness from chapter 2); the operator norm of a 2 by 2 matrix from its entries. ★★★★ the unit ball of a norm is a compact convex set, symmetric with 0 inside, and each such set is the unit ball of a norm (Minkowski, 1896). (Lean) the triangle inequality in `EuclideanSpace ℝ (Fin 3)`.
 - Lean: module `Math3/N2/Ch01Rn.lean`. The book's ℝ^n is `EuclideanSpace ℝ (Fin n)`. Mathlib names: `EuclideanSpace`, `EuclideanSpace.norm_eq`, `EuclideanSpace.inner_eq_star_dotProduct`, `EuclideanSpace.single`, `EuclideanSpace.basisFun`, `real_inner_le_norm`, `norm_add_le`, `ContinuousLinearMap.opNorm_le_bound`.
 
-**N2.C2 Open sets, limits and continuity.** 24 pages.
+**N2.C2 Open sets, limits and continuity.** 22 pages.
 
 - Sections:
   - 2.1 Balls, open sets, closed sets, interior, closure, boundary.
@@ -672,7 +674,7 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Chapter 7 came out at abo
 - Exercises: ★ integrals in polar, cylindrical and spherical coordinates. ★★ the area of an ellipse and the volume of an ellipsoid; the mass of a ball with density by radius. ★★★ the volume of the unit ball in ℝ^n by recursion; the Gaussian integral in ℝ^n with a symmetric positive definite matrix. ★★★★ the change of variables theorem in full for C¹ diffeomorphisms of open sets (Jacobi, 1841, for the formula; the proof by Schwartz, 1954, in the form used today). (Compute) the volume of the unit ball by Monte Carlo against the formula. (Lean) the area of a disc from `integral_comp_polarCoord_symm`.
 - Lean: module `Math3/N2/Ch11ChangeOfVariables.lean`. Mathlib names: `MeasureTheory.Measure.addHaar_image_linearMap`, `MeasureTheory.integral_image_eq_integral_abs_det_fderiv_smul`, `MeasureTheory.integral_target_eq_integral_abs_det_fderiv_smul`, `polarCoord`, `integral_comp_polarCoord_symm`, `integral_gaussian`, `EuclideanSpace.volume_ball`, `InnerProductSpace.volume_ball`, `LinearMap.det`, `Matrix.det`. Spherical coordinates are not in Mathlib in this search; `thm:spherical-integral` is proved in `Math3.N2` from the general theorem with the map and its Jacobian determinant (target).
 
-**N2.C12 Line integrals and vector fields.** 28 pages.
+**N2.C12 Line integrals and vector fields.** 30 pages.
 
 - Sections:
   - 12.1 Vector fields in the plane and in space; flow lines.
@@ -744,6 +746,8 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Chapter 7 came out at abo
 - Figures (8): `n2-forms-table` (grad, curl, div against d on 0-, 1- and 2-forms in ℝ³); `n2-one-form-levels` (a 1-form drawn as stacks of level lines); `n2-wedge-area` (dx ∧ dy measuring the oriented area of a parallelogram); `n2-pullback` (a form on the target pulled back to the domain of a map); `n2-cube-boundary` (the faces of a 2-cube with their signs); `n2-stokes-unified` (the fundamental theorem, Green, Stokes and Gauss as one picture); `n2-closed-not-exact` (the angle form again, as a 1-form on the punctured plane); `n2-star-shaped-homotopy` (the cone construction in the Poincaré lemma).
 - Exercises: ★ compute d of given forms; wedge products in ℝ³. ★★ d ∘ d = 0 for 0-forms in ℝ³ is curl grad = 0; pullbacks by polar coordinates. ★★★ Stokes's theorem for a 2-cube from Green's theorem; the Poincaré lemma for 1-forms on a star-shaped set. ★★★★ the Poincaré lemma for k-forms by the cone construction (Poincaré, 1887; the proof in Spivak, *Calculus on Manifolds*, 1965). (Lean) d ∘ d = 0 from `extDeriv_extDeriv` on an example.
 - Lean: module `Math3/N2/Ch16DifferentialForms.lean`. D7 applies: the book's forms are coefficient functions on the basis dx_I, `Math3.N2.Form n k`, with a bridge to Mathlib's forms as maps into `ContinuousAlternatingMap` and the book's d to `extDeriv`. Mathlib names: `ContinuousAlternatingMap`, `extDeriv`, `extDerivWithin`, `extDeriv_extDeriv` (d ∘ d = 0), `extDeriv_pullback`, `Matrix.det`. Mathlib has no integration of forms over cubes or chains in this search: the book's `integral_form_cube` is its own definition, and `thm:stokes-cube` is proved in `Math3.N2` from `MeasureTheory.integral_divergence_of_hasFDerivAt_off_countable` (target), else `def StokesCube : Prop`. `thm:poincare-lemma` for k-forms is `def PoincareLemma : Prop`; its 1-form case is `Convex.exists_forall_hasFDerivAt_of_fderiv_symmetric`.
+
+Budget change (2026-12-21, tamnd/math3-handbook#2507). Planned figures, exercises and proofs exceed the first estimate; trims done in tamnd/math3-handbook#2646 and #2647. After the trim Chapter 12 takes about 31.7 bare pages, and the rest is definitions, proofs, worked examples, figures and code. Its budget goes from 28 to 30 pages, so that it is within 8 percent, and Chapter 2 (20.5 bare pages) goes from 24 to 22. Chapter 13 takes about 24.2 bare pages after its trim and keeps its 24. The sum of the chapter budgets stays 425.
 
 ## 5. D1 Discrete Mathematics
 
@@ -1100,7 +1104,7 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Planned figures, exercise
 - Exercises: ★ probabilities from the normal table; exponential waiting times. ★★ the mean and variance of the normal law; if X is normal then aX + b is normal. ★★★ the exponential law is the only memoryless continuous law; the square of a standard normal has the chi-squared law with one degree of freedom. ★★★★ the Maxwell distribution of molecular speeds from the assumption of independent normal velocity components (Maxwell, 1860). (Compute) Φ by numerical integration (N1, chapter 13) against `math.Erf`. (Lean) the normal density integrates to 1, from `ProbabilityTheory.integral_gaussianPDFReal_eq_one`.
 - Lean: module `Math3/P1/Ch06ContinuousLaws.lean`. Mathlib names: `MeasureTheory.pdf.IsUniform`, `MeasureTheory.pdf.uniformPDF`, `ProbabilityTheory.expMeasure`, `ProbabilityTheory.exponentialPDF`, `ProbabilityTheory.exponentialPDFReal`, `ProbabilityTheory.cdf_expMeasure_eq`, `ProbabilityTheory.gaussianReal`, `ProbabilityTheory.gaussianPDF`, `ProbabilityTheory.gaussianPDFReal`, `ProbabilityTheory.integral_gaussianPDFReal_eq_one`, `ProbabilityTheory.lintegral_gaussianPDFReal_eq_one`, `ProbabilityTheory.integral_id_gaussianReal`, `ProbabilityTheory.variance_id_gaussianReal`, `ProbabilityTheory.gaussianReal_map_add_const`, `ProbabilityTheory.gaussianReal_map_const_mul`, `ProbabilityTheory.gammaPDF`, `ProbabilityTheory.gammaPDFReal`, `ProbabilityTheory.gammaMeasure`, `ProbabilityTheory.betaPDF`, `ProbabilityTheory.betaPDFReal`, `ProbabilityTheory.betaMeasure`, `integral_gaussian`, `Real.Gamma`. The Cauchy law is defined in `Math3.P1` with its density.
 
-**P1.C7 Joint distributions.** 32 pages.
+**P1.C7 Joint distributions.** 33 pages.
 
 - Sections:
   - 7.1 Random vectors and joint distribution functions.
@@ -1115,7 +1119,7 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Planned figures, exercise
 - Exercises: ★ marginals and independence checks. ★★ the sum of two independent exponentials has a gamma law; covariance of indicators. ★★★ the convolution formula for densities; uncorrelated but dependent variables. ★★★★ Bertrand's paradox: three answers to "a random chord" from three models (Bertrand, *Calcul des probabilités*, 1889). (Compute) Bertrand's three models simulated. (Lean) independent variables have zero covariance, from `ProbabilityTheory.IndepFun.covariance_eq_zero`.
 - Lean: module `Math3/P1/Ch07JointLaws.lean`. Mathlib names: `ProbabilityTheory.IndepFun`, `ProbabilityTheory.iIndepFun`, `ProbabilityTheory.IndepFun.comp`, `ProbabilityTheory.IndepFun.integral_mul_eq_mul_integral`, `ProbabilityTheory.IndepFun.integral_fun_mul_eq_mul_integral`, `ProbabilityTheory.IndepFun.variance_add`, `ProbabilityTheory.IndepFun.variance_sum`, `ProbabilityTheory.covariance`, `ProbabilityTheory.covariance_add_left`, `ProbabilityTheory.IndepFun.covariance_eq_zero`, `MeasureTheory.Measure.prod`, `MeasureTheory.integral_prod_mul`, `MeasureTheory.Measure.mconv` (the additive form `MeasureTheory.Measure.conv` by `to_additive`), `ProbabilityTheory.gaussianReal_conv_gaussianReal`, `ProbabilityTheory.multivariateGaussian`. The convolution formula for densities is not in Mathlib in this search; it is proved in `Math3.P1` from Fubini (target), else `def ConvolutionDensity : Prop`.
 
-**P1.C8 Conditional distributions and conditional expectation.** 30 pages.
+**P1.C8 Conditional distributions and conditional expectation.** 31 pages.
 
 - Sections:
   - 8.1 Conditional pmf given a discrete variable; conditional expectation E[Y | X = x] as a function of x.
@@ -1130,7 +1134,7 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Planned figures, exercise
 - Exercises: ★ conditional pmfs and densities. ★★ the tower rule on examples; the expected number of tosses until two heads in a row by conditioning. ★★★ the conditional variance formula; Wald's identity. ★★★★ the Borel-Kolmogorov paradox: conditioning on a great circle depends on how it is approached (Kolmogorov, *Grundbegriffe*, 1933, chapter V). (Compute) estimate E[Y | X = x] by binning simulated data. (Lean) the tower rule from `MeasureTheory.integral_condExp`.
 - Lean: module `Math3/P1/Ch08ConditionalExpectation.lean`. D7 applies in the cases: the book's `Math3.P1.condExpDiscrete` and `Math3.P1.condExpDensity`, functions of x, bridged to `MeasureTheory.condExp` with respect to the σ-algebra of X (`ProbabilityTheory.condExp_ae_eq_integral_condDistrib` gives the form through `ProbabilityTheory.condDistrib`). Mathlib names: `MeasureTheory.condExp`, `MeasureTheory.integral_condExp` (tower rule), `MeasureTheory.condExp_condExp_of_le`, `MeasureTheory.condExp_indep_eq`, `ProbabilityTheory.condDistrib`, `ProbabilityTheory.condExp_ae_eq_integral_condDistrib`, `ProbabilityTheory.condVar`. Wald's identity is proved in `Math3.P1` for the case of a count independent of the terms.
 
-**P1.C9 Generating functions and transforms.** 26 pages.
+**P1.C9 Generating functions and transforms.** 25 pages.
 
 - Sections:
   - 9.1 Probability generating functions of variables in ℕ (D1, chapter 7, now with a radius of convergence from N1).
@@ -1193,7 +1197,7 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Planned figures, exercise
 - Algorithms: `examples/P1/markov/`: simulation of a finite chain, the empirical occupation against the stationary law, and power iteration for PageRank (`alg:markov-simulate`, `alg:power-iteration`).
 - Lean: module `Math3/P1/Ch12MarkovChains.lean`. D7 applies: the book's finite chain is `Math3.P1.FiniteChain S` with a transition function `P : S → S → ℝ` with nonnegative entries and row sums 1, and the law of the path is built from it; the theorems of the chapter are proved for this model with finite sums. Bridges: to `Matrix.rowStochastic` through `Matrix.mem_rowStochastic_iff_sum`, to Mathlib's irreducibility `Matrix.IsIrreducible` and primitivity `Matrix.IsPrimitive`, and to Markov kernels `ProbabilityTheory.IsMarkovKernel` with `ProbabilityTheory.Kernel.Invariant` for stationary laws and `ProbabilityTheory.Kernel.IsReversible` for detailed balance. Mathlib has no Markov chain convergence theorem in this search: `thm:stationary-exists-unique` and `thm:markov-convergence` are proved in `Math3.P1` (targets; the coupling proof is in reach for finite chains), else `def StationaryExistsUnique : Prop` and `def MarkovConvergence : Prop`. `thm:polya-recurrence` is `def PolyaRecurrence : Prop` with the proof in the text; the one dimensional case is a target.
 
-**P1.C13 Simulation.** 28 pages.
+**P1.C13 Simulation.** 30 pages.
 
 - Sections:
   - 13.1 Pseudorandom numbers: what a generator is and what it is not; the generators of Go's `math/rand/v2` (PCG and ChaCha8), seeds and reproducibility.
@@ -1209,6 +1213,8 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Planned figures, exercise
 - Exercises: ★ inverse transforms for given laws. ★★ the acceptance rate of a rejection sampler; the alias table for a small law by hand. ★★★ the correctness of rejection sampling; Box-Muller in full with the change of variables (Link to N2, section 9; optional). ★★★★ the defect of RANDU: the triples lie on 15 planes (Marsaglia, 1968). (Compute) all the samplers of the chapter with tests against the true laws. (Lean) the correctness of the inverse transform for a distribution function with a continuous inverse.
 - Algorithms: `examples/P1/sampling/`: inverse transform, alias method, rejection, Box-Muller and Metropolis, each with a test (`alg:inverse-transform`, `alg:alias-method`, `alg:rejection`, `alg:box-muller`, `alg:metropolis`); `examples/P1/randu/` (`alg:randu`).
 - Lean: module `Math3/P1/Ch13Simulation.lean`. Mathlib has no sampling algorithms in this search. `thm:inverse-transform` is proved in `Math3.P1` from `ProbabilityTheory.cdf` and the quantile of chapter 3 (target). `thm:rejection-correct` is proved in `Math3.P1` for laws with densities (target), else `def RejectionSamplingCorrect : Prop`. `thm:box-muller` uses `integral_comp_polarCoord_symm` and the Gaussian measure (target), else `def BoxMuller : Prop`. `thm:monte-carlo-error` is a corollary of `thm:clt`. `thm:metropolis-stationary` is detailed balance for the book's `FiniteChain`, proved in `Math3.P1`.
+
+Budget change (2026-12-21, tamnd/math3-handbook#2507). Planned figures, exercises and proofs exceed the first estimate; trims done in tamnd/math3-handbook#2516, #2649 and #2650. After the trims Chapter 7 takes about 34.8 bare pages, Chapter 8 about 32.9 and Chapter 13 about 32.0, and the rest is definitions, proofs, worked examples, figures and code. Chapter 7 goes from 32 to 33 pages, Chapter 8 from 30 to 31 and Chapter 13 from 28 to 30, so that each is within 8 percent of its budget. Chapter 9 (24.4 bare pages) goes from 26 to 25, and the other three pages come from the room of the volume. The sum of the chapter budgets goes from 394 to 397, and the volume budget stays 450.
 
 ## 7. The order of writing
 

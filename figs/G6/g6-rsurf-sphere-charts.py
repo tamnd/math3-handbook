@@ -84,7 +84,7 @@ def plot(a, b):
     a.point(N, r=1.8)
     a.point(S, r=1.8)
     a.label(N, r"\infty", pos="above", size="footnotesize")
-    a.label(S, "0", pos="below", size="footnotesize")
+    a.label(S, "0", pos="above", size="footnotesize")
     RZ, RW = 1.18, 1.32
     a.arc((0, 0), RZ, 102, 300, color="ink", width=0.7)
     a.arc((0, 0), RW, -78, 120, color="ink", width=0.7)

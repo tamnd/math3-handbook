@@ -86,8 +86,9 @@ ALT = ("Axes x and y. An accent curve comes down from the top left, passes throu
 
 @figure("g6-rsurf-klein", size=(HALF * 1.2, 2.75), alt=ALT)
 def plot(c):
-    c.axes(-BOX, BOX, -BOX, BOX, xticks=[-2, -1, 1, 2], yticks=[-2, -1, 1, 2], over=0.3, zero="", bare=("x-2",))
+    c.axes(-BOX, BOX, -BOX, BOX, xticks=[-2, -1, 1, 2], yticks=[-2, -1, 1, 2], over=0.3, zero="", bare=("x-2", "x2"))
     c.label((-2, 0), "-2", pos="above", size="footnotesize", gap=2.6)
+    c.label((2, 0), "2", pos="above", size="footnotesize", gap=2.6)
     for piece in clip(A) + clip(B):
         c.curve(piece, color="accent")
     c.point((0, 0), r=1.7)

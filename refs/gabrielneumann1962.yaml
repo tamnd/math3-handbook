@@ -1,0 +1,12 @@
+key: gabrielneumann1962
+type: article
+authors: [K. R. Gabriel, J. Neumann]
+title: A Markov chain model for daily rainfall occurrence at Tel Aviv
+journal: Quarterly Journal of the Royal Meteorological Society
+volume: 88
+number: 375
+pages: 90-95
+year: 1962
+doi: 10.1002/qj.49708837511
+open: false
+note: Fits a Markov chain with two states, wet and dry, to the occurrence of daily rainfall at Tel Aviv. P4 uses the model and applies it to an open record of daily rainfall.

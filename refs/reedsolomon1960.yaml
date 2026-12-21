@@ -1,0 +1,12 @@
+key: reedsolomon1960
+type: article
+authors: [Irving S. Reed, Gustave Solomon]
+title: Polynomial Codes Over Certain Finite Fields
+journal: Journal of the Society for Industrial and Applied Mathematics
+volume: 8
+number: 2
+year: 1960
+pages: 300-304
+doi: 10.1137/0108018
+open: false
+note: "Defines codes over a finite field by the values of polynomials of low degree, the Reed-Solomon codes, in a paper of five pages."
