@@ -2,7 +2,7 @@
 title: Countable algebraic numbers and Liouville's theorem
 ---
 
-Is every complex number algebraic? Cantor answered in 1874 by counting: the algebraic numbers can be listed, and the real numbers cannot. Thirty years earlier Liouville had found explicit numbers that are not algebraic,. This section gives both arguments.
+Is every complex number algebraic? Cantor answered in 1874 by counting: the algebraic numbers can be listed, and the real numbers cannot. Thirty years earlier Liouville had found explicit numbers that are not algebraic. This section gives both arguments.
 
 ## Counting the algebraic numbers
 
@@ -22,7 +22,7 @@ Clearing denominators, every algebraic number is a root of a nonzero polynomial 
 The set $\mathbb{R}$ is uncountable (@ex:card-reals-uncountable), and it is the union of $\mathbb{R} \cap \overline{\mathbb{Q}}$ and the real transcendental numbers. If both were countable, then $\mathbb{R}$ would be countable. So the real transcendental numbers form an uncountable set.
 :::
 
-The proof names no transcendental number, but it can be made into a construction. List the real algebraic numbers by the heights of their polynomials, the largest absolute value of a coefficient, and build a real number that differs from the $k$-th number in the $k$-th decimal digit, as in Cantor's diagonal argument (@thm:cantor-diagonal). The following algorithm makes the list.
+The proof names no transcendental number, but it can be made into a construction. The height of an integer polynomial is the largest absolute value of a coefficient. List the real algebraic numbers by the heights of their polynomials and build a real number that differs from the $k$-th number in the $k$-th decimal digit, as in Cantor's diagonal argument (@thm:cantor-diagonal). The following algorithm makes the list.
 
 ::: algorithm alg:aclo-enumerate (List the real algebraic numbers)
 1. for $h = 1, 2, 3, \dots$:

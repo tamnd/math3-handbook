@@ -1,7 +1,7 @@
 ---
 title: Tính đếm được của các số đại số và định lý Liouville
 source: content/A5-galois-theory/11-algebraic-closure/03-aclo-countable.md
-source_hash: "5475ca59"
+source_hash: "be141ad4"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Bằng cách khử mẫu, mọi số đại số là một nghiệm của một 
 Tập $\mathbb{R}$ không đếm được (@ex:card-reals-uncountable), và nó là hợp của $\mathbb{R} \cap \overline{\mathbb{Q}}$ và các số siêu việt thực. Nếu cả hai tập đều đếm được thì $\mathbb{R}$ sẽ đếm được. Vậy các số siêu việt thực tạo thành một tập không đếm được.
 :::
 
-Chứng minh này không gọi tên một số siêu việt nào, nhưng có thể biến nó thành một phép dựng. Liệt kê các số đại số thực theo độ cao của các đa thức của chúng, tức giá trị tuyệt đối lớn nhất của một hệ số, rồi dựng một số thực khác số thứ $k$ ở chữ số thập phân thứ $k$, như trong lập luận đường chéo của Cantor (@thm:cantor-diagonal). Thuật toán sau lập danh sách này.
+Chứng minh này không gọi tên một số siêu việt nào, nhưng có thể biến nó thành một phép dựng. Độ cao của một đa thức hệ số nguyên là giá trị tuyệt đối lớn nhất của một hệ số. Liệt kê các số đại số thực theo độ cao của các đa thức của chúng rồi dựng một số thực khác số thứ $k$ ở chữ số thập phân thứ $k$, như trong lập luận đường chéo của Cantor (@thm:cantor-diagonal). Thuật toán sau lập danh sách này.
 
 ::: algorithm alg:aclo-enumerate (Liệt kê các số đại số thực)
 1. với $h = 1, 2, 3, \dots$:
