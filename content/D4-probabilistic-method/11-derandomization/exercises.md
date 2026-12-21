@@ -71,5 +71,5 @@ Let $A$ be an $m \times n$ matrix with entries in $[0, 1]$, and let $p \in [0, 1
 :::
 
 ::: exercise exr:drnd-cube-lines {level=4 source=erdosselfridge1973}
-In the game of $k$ in a row on the board $[k]^d$, the winning sets are the lines of $k$ points. Show that there are $((k+2)^d - k^d)/2$ lines. Deduce that Breaker wins if $(k+2)^d - k^d < 2^k$, and find the least $k$ that this gives for $d = 2$ and for $d = 3$.
+Let $k \ge 2$ and $d \ge 1$. In the game of $k$ in a row on the board $[k]^d$, the winning sets are the lines of $k$ points. Show that there are $((k+2)^d - k^d)/2$ lines. Deduce that Breaker wins if $(k+2)^d - k^d < 2^k$, and find the least $k$ that this gives for $d = 2$ and for $d = 3$.
 :::

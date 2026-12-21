@@ -59,7 +59,7 @@ for v := 0; v < n; v++ {
 }
 ```
 
-The test runs it on 1000 random graphs with up to 30 vertices and checks that the cut has at least $m/2$ edges.
+The test runs it on 1000 random graphs with fewer than 30 vertices and checks that the cut has at least $m/2$ edges.
 
 ## Satisfying most clauses
 

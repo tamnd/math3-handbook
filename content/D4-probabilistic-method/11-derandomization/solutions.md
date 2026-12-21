@@ -105,7 +105,7 @@ open scoped BigOperators
 of two values with equal weights is at most one of them. -/
 theorem drnd_step_two (a x y : ℝ) (h : a ≤ (x + y) / 2) : a ≤ x ∨ a ≤ y := by
   by_contra hc
-  push_neg at hc
+  push Not at hc
   linarith [hc.1, hc.2]
 
 /-- The step for a finite set of equally likely choices. -/
@@ -116,7 +116,7 @@ theorem drnd_step {ι : Type*} (s : Finset ι) (hs : s.Nonempty) (f : ι → ℝ
 /-- The root of the tree in the figure is the average of its children. -/
 example : (25 : ℚ) / 8 = (11 / 4 + 7 / 2) / 2 := by norm_num
 ```
-The code is written for Lean 4.36.0 and Mathlib.
+The code was checked with Lean 4.36.0 and Mathlib.
 :::
 
 ::: solution exr:drnd-compute-cut
@@ -138,7 +138,7 @@ The first move of Maker raises $\Phi$ by at most $q \Phi_0$, so then $\Phi \le (
 :::
 
 ::: solution exr:drnd-kwise-sat
-A clause has 3 different variables. Their values are independent and uniform, so the clause is false with probability $1/8$. By linearity the mean number of satisfied clauses is $7m/8$, and some point of the space reaches it. Let $b \ge 2$ be least with $2^b \ge n$, and give the variables distinct bits $Y_S$ of @exr:drnd-three-wise. The space has $2^{b+1}$ points, fewer than $4n$ for $n \ge 3$ and 8 otherwise. A test of all points takes time $O(n (n + m))$.
+A clause has 3 different variables. Their values are independent and uniform, so the clause is false with probability $1/8$. By linearity the mean number of satisfied clauses is $7m/8$, and some point of the space reaches it. Let $b \ge 2$ be least with $2^b \ge n$, and give the variables distinct bits $Y_S$ of @exr:drnd-three-wise. The space has $2^{b+1}$ points, fewer than $4n$ for $n \ge 3$ and 8 otherwise. A test of all points takes time $O(n (n \log n + m))$.
 :::
 
 ::: solution exr:drnd-full-independence

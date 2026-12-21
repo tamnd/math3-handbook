@@ -10,7 +10,7 @@ The local lemma of Chapter 5 shows that bad events of limited dependence can all
 
 ## Spencer's theorem
 
-Spencer's theorem (@thm:dsc-spencer) gives a coloring of $n$ sets on $n$ points with discrepancy of order $\sqrt{n}$. The algorithm of @thm:drnd-set-balancing gets only $\sqrt{2 n \ln(2n)}$. The algorithms of Chapter 10 that reach order $\sqrt{n}$ are random walks (@alg:dsc-walk). A. Levy, H. Ramadas and T. Rothvoss found a deterministic algorithm. They replaced the random walk by steps chosen with weights that act as a pessimistic estimator [@levyramadasrothvoss2017].
+Spencer's theorem (@thm:dsc-spencer) gives a coloring of $n$ sets on $n$ points with discrepancy of order $\sqrt{n}$. The algorithm of @thm:drnd-set-balancing gets only $\sqrt{2 n \ln(2n)}$. The algorithms of Chapter 10 that reach order $\sqrt{n}$ are random walks (@sec:dsc-algorithms). N. Bansal and J. Spencer made the random walk algorithm of Bansal [@bansal2010] deterministic [@bansalspencer2013]. A. Levy, H. Ramadas and T. Rothvoss later found another deterministic algorithm. They replaced the random walk by steps chosen with weights that act as a pessimistic estimator [@levyramadasrothvoss2017].
 
 ## Randomness as a resource
 

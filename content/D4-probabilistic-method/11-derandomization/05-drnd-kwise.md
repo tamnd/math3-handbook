@@ -36,7 +36,7 @@ The space is that of $B_1, \dots, B_b$, with $2^b$ points. For $b \ge 2$, $Y_{\{
 The sample space of @prop:drnd-pairwise-bits for $b = 3$. The 8 rows are the values of $(B_1, B_2, B_3)$, and the 7 columns are the bits $Y_S$ for the nonempty $S \subseteq \{1, 2, 3\}$; dark cells are 1. Each column has four 1s. Each two columns show each of the pairs 00, 01, 10, 11 in exactly 2 rows. The column of $\{1, 2\}$ is the sum modulo 2 of the columns of $\{1\}$ and $\{2\}$.
 :::
 
-Give vertex $v$ the side $Y_S$, where $S$ is the set of positions of the 1 bits of $v$ in base 2. With $b$ the least integer with $2^b > n$, the vertices $1, \dots, n$ get distinct nonempty sets, and the space has $2^b \le 2n$ points. The function `EnumerationCut` tests them all and finds a cut with at least $m/2$ edges in time $O(n(n + m))$. This is slower than @alg:drnd-max-cut, but the tests are independent of each other.
+Give vertex $v$ the side $Y_S$, where $S$ is the set of positions of the 1 bits of $v$ in base 2. With $b$ the least integer with $2^b > n$, the vertices $1, \dots, n$ get distinct nonempty sets, and the space has $2^b \le 2n$ points. The function `EnumerationCut` tests them all and finds a cut with at least $m/2$ edges in time $O(n(n \log n + m))$, since the parity of a set $S$ takes up to $\log_2 n + 1$ steps. This is slower than @alg:drnd-max-cut, but the tests are independent of each other. @ex:indep-max-cut shows such a search on the Petersen graph.
 
 ## Polynomials over a field
 

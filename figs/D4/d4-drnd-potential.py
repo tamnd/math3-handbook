@@ -1,12 +1,12 @@
 """D4, Chapter 11, fig:drnd-potential. The potential over two games of 40 moves with 120 random winning sets.
 
 The board has 40 points, and the 120 winning sets are rng.sample(range(40), 8) for rng = random.Random(2026), so
-Phi_0 = 120 / 2^8 = 15/32. Maker moves first. Breaker plays alg:drnd-breaker: he claims a free point of largest
+Phi_0 = 120 / 2^8 = 15/32. Maker moves first. Breaker plays alg:drnd-breaker: it claims a free point of largest
 weight, the sum of 2^{-f(A)} over the alive sets A through the point, with a tie to the least point, as BreakerMove in
 examples/D4/derandom does. The first Maker claims a point of largest weight in the same way; the second Maker claims a
 point by choice() of random.Random(7) from the free points in increasing order. The program checks the peaks 77/128
-and 147/256, the first move with potential 0 (22 and 18), that after each round of a move of Maker and a move of
-Breaker the potential is at most its value before, and that Maker claims no winning set in either game.
+and 147/256, the first move with potential 0 (22 and 18), that after each round of a move of Breaker and the next move
+of Maker the potential is at most its value before, and that Maker claims no winning set in either game.
 """
 
 import random

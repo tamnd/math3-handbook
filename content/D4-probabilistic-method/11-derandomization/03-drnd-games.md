@@ -79,7 +79,7 @@ The Maker-Breaker game on the 15 edges of $K_6$, with the edge sets of the 15 co
 :::
 
 ::: figure fig:drnd-potential {fig=d4-drnd-potential width=1}
-The potential over a game of 40 moves on 40 points, with 120 random winning sets of 8 points each (seed 2026), so $\Phi_0 = 15/32$. Breaker plays @alg:drnd-breaker. Against a Maker who claims a point of largest weight, $\Phi$ peaks at $77/128 \approx 0.60$ after the first move and reaches 0 at move 22. Against a Maker who claims a random free point (seed 7), it peaks at $147/256 \approx 0.57$ and reaches 0 at move 18. After each round the potential is at most its value before.
+The potential over a game of 40 moves on 40 points, with 120 random winning sets of 8 points each (seed 2026), so $\Phi_0 = 15/32$. Breaker plays @alg:drnd-breaker. Against a Maker who claims a point of largest weight, $\Phi$ peaks at $77/128 \approx 0.60$ after the first move and reaches 0 at move 22. Against a Maker who claims a random free point (seed 7), it peaks at $147/256 \approx 0.57$ and reaches 0 at move 18. A round is a move of Breaker and the next move of Maker, and no round raises the potential.
 :::
 
 ## The Ramsey game

@@ -116,10 +116,10 @@ func MaxSat(n int, clauses [][]int) ([]bool, int, error) {
 	for _, c := range clauses {
 		seen := make(map[int]bool, len(c))
 		for _, lit := range c {
-			u := abs(lit)
-			if u == 0 || u > n {
+			if lit == 0 || lit > n || lit < -n {
 				return nil, 0, errors.New("derandom: a literal is out of range")
 			}
+			u := abs(lit)
 			if seen[u] {
 				return nil, 0, errors.New("derandom: a variable repeats in a clause")
 			}

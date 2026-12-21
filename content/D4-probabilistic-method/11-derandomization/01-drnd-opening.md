@@ -33,7 +33,7 @@ On the Petersen graph the rule finds a best cut by luck. The rule guarantees $m/
 
 ## The maximum cut problem
 
-The **maximum cut problem** asks for a cut with the most edges in a given graph. R. Karp proved that its decision form, "does $G$ have a cut with at least $c$ edges?", is NP-complete [@karp1972]. The largest cut has at most $m$ edges, so the rule gives at least half the largest size: it is an approximation algorithm with the ratio $1/2$.
+The **maximum cut problem** asks for a cut with the most edges in a given graph. R. Karp proved in 1972 that the form with edge weights is NP-complete [@karp1972]. M. Garey, D. Johnson and L. Stockmeyer proved the same for the question "does $G$ have a cut with at least $c$ edges?" [@garey1976]. The largest cut has at most $m$ edges, so the rule gives at least half the largest size: it is an approximation algorithm with the ratio $1/2$.
 
 The idea works for any first moment proof whose random choices are independent and whose conditional means can be computed. @sec:drnd-conditional states the method in this form.
 

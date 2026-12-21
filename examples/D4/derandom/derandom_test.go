@@ -1,6 +1,7 @@
 package derandom
 
 import (
+	"math"
 	"math/big"
 	"math/rand/v2"
 	"testing"
@@ -143,7 +144,7 @@ func TestMaxSatEdges(t *testing.T) {
 	if _, sat, err := MaxSat(0, nil); err != nil || sat != 0 {
 		t.Errorf("no clause: %d %v", sat, err)
 	}
-	for _, c := range [][][]int{{{0}}, {{3}}, {{-3}}, {{1, -1}}, {{2, 2}}} {
+	for _, c := range [][][]int{{{0}}, {{3}}, {{-3}}, {{1, -1}}, {{2, 2}}, {{math.MinInt}}} {
 		if _, _, err := MaxSat(2, c); err == nil {
 			t.Errorf("MaxSat(2, %v) gives no error", c)
 		}
