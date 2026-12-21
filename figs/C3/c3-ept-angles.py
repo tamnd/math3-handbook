@@ -52,6 +52,6 @@ def angles(c):
     for p, q in zip(arc[:-1], arc[1:]):
         c.segment3(p, q, color="ink", width=0.5)
     c.label(0.62 * (math.cos(T / 2) * E2 + math.sin(T / 2) * E3), r"\theta_2", pos="right", size="footnotesize")
-    c.label(S1 * E1, r"\theta_1 = 0", pos="right", size="footnotesize")
+    c.label(S1 * E1, r"\theta_1 = 0", pos="below right", size="footnotesize")
     c.label(S1 * (E1 + E2), "X", pos="right", size="footnotesize")
     c.label(S1 * (-E1 + W), "Y", pos="left", size="footnotesize")

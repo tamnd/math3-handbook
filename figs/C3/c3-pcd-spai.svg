@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.72pt" height="138pt" viewBox="0 0 296.72 138">
-<!-- figure c3-pcd-spai from figs/C3/c3-pcd-spai.py, function spai_fig; no label -->
-<metadata id="m3-figure">{"name": "c3-pcd-spai", "source": "figs/C3/c3-pcd-spai.py", "function": "spai_fig", "labels": [], "sha256": "e7fd9fc6d18d63f1e3530122077d28ebc58e759070dc35b7c2ea2068a42ca9b8", "alt": "Two spy plots of 64 by 64 matrices. The sparse approximate inverse has the five diagonals of A. The exact inverse is full, and most of its entries are above 1 percent of the largest."}</metadata>
+<!-- figure c3-pcd-spai from figs/C3/c3-pcd-spai.py, function spai_fig; fig:pcd-spai -->
+<metadata id="m3-figure">{"name": "c3-pcd-spai", "source": "figs/C3/c3-pcd-spai.py", "function": "spai_fig", "labels": ["fig:pcd-spai"], "sha256": "e7fd9fc6d18d63f1e3530122077d28ebc58e759070dc35b7c2ea2068a42ca9b8", "alt": "Two spy plots of 64 by 64 matrices. The sparse approximate inverse has the five diagonals of A. The exact inverse is full, and most of its entries are above 1 percent of the largest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

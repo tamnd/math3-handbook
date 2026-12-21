@@ -1,0 +1,12 @@
+key: goldstine1938
+type: article
+authors: [Herman H. Goldstine]
+title: Weakly complete Banach spaces
+journal: Duke Mathematical Journal
+volume: 4
+number: 1
+year: 1938
+pages: 125-131
+doi: 10.1215/S0012-7094-38-00410-7
+open: false
+note: Proves that the image of a Banach space in its bidual is dense for the topology of pointwise convergence on the dual, the theorem of Goldstine of Chapter 7. Verified through the Crossref record of the DOI.

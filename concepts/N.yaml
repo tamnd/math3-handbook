@@ -7953,3 +7953,149 @@
   home: N7/05-baire-at-work/05-omap-closed-graph
   prerequisites: [closed-graph-theorem, hilbert-space, self-adjoint-operator]
   mathlib: LinearMap.IsSymmetric.continuous
+- id: reflexive-banach-space
+  term:
+    en: reflexive Banach space
+    vi: không gian Banach phản xạ
+  forms:
+    en: [reflexive space, reflexive spaces, reflexive Banach spaces, reflexivity]
+    vi: [không gian phản xạ, tính phản xạ]
+  home: N7/06-lp-duals-reflexivity/04-refl-reflexive
+  prerequisites: [banach-space, normed-bidual, canonical-embedding-bidual]
+  mathlib: none
+- id: modulus-of-convexity
+  term:
+    en: modulus of convexity
+    vi: môđun lồi
+  forms:
+    en: [moduli of convexity]
+    vi: [môđun lồi của không gian]
+  home: N7/06-lp-duals-reflexivity/05-refl-milman-pettis
+  prerequisites: [normed-space, uniformly-convex-space]
+  mathlib: none
+- id: milman-pettis-theorem
+  term:
+    en: Milman-Pettis theorem
+    vi: định lý Milman-Pettis
+  forms:
+    en: [Milman-Pettis theorem]
+    vi: [định lý Milman-Pettis]
+  home: N7/06-lp-duals-reflexivity/05-refl-milman-pettis
+  prerequisites: [uniformly-convex-space, reflexive-banach-space, modulus-of-convexity]
+  mathlib: none
+# N7 Functional Analysis, Chapter 7: Weak and weak-star topologies and the Banach-Alaoglu theorem.
+- id: weak-topology-normed
+  term:
+    en: weak topology of a normed space
+    vi: tôpô yếu của không gian định chuẩn
+  forms:
+    en: [weak topology, weak topologies, weakly open, weakly closed]
+    vi: [tôpô yếu, mở yếu, đóng yếu]
+  home: N7/07-weak-topologies/02-wtop-weak
+  prerequisites: [normed-dual-space, initial-topology]
+  mathlib: WeakSpace
+- id: weak-convergence-normed
+  term:
+    en: weak convergence in a normed space
+    vi: hội tụ yếu trong không gian định chuẩn
+  forms:
+    en: [weakly convergent, weakly convergent sequence, weakly convergent sequences]
+    vi: [hội tụ yếu, dãy hội tụ yếu, các dãy hội tụ yếu]
+  home: N7/07-weak-topologies/02-wtop-weak
+  prerequisites: [weak-topology-normed, top-net]
+- id: weakly-compact
+  term:
+    en: weakly compact set
+    vi: tập compact yếu
+  forms:
+    en: [weakly compact, weakly compact sets]
+    vi: [compact yếu, các tập compact yếu]
+  home: N7/07-weak-topologies/02-wtop-weak
+  prerequisites: [weak-topology-normed, top-compact-space]
+- id: closed-convex-hull
+  term:
+    en: closed convex hull
+    vi: bao lồi đóng
+  forms:
+    en: [closed convex hulls]
+    vi: [các bao lồi đóng]
+  home: N7/07-weak-topologies/03-wtop-mazur
+  prerequisites: [convex-hull, convex-set]
+  mathlib: closedConvexHull
+- id: mazur-lemma
+  term:
+    en: Mazur's lemma
+    vi: bổ đề Mazur
+  forms:
+    en: [lemma of Mazur]
+    vi: [bổ đề của Mazur]
+  home: N7/07-weak-topologies/03-wtop-mazur
+  prerequisites: [weak-convergence-normed, closed-convex-hull, hahn-banach-separation]
+- id: weak-star-topology
+  term:
+    en: weak-star topology
+    vi: tôpô yếu-sao
+  forms:
+    en: [weak-star topologies, weak-star convergence]
+    vi: [các tôpô yếu-sao, hội tụ yếu-sao]
+  home: N7/07-weak-topologies/04-wtop-weak-star
+  prerequisites: [normed-dual-space, initial-topology, canonical-embedding-bidual]
+  mathlib: WeakDual
+- id: polar-set
+  term:
+    en: polar set
+    vi: tập cực
+  forms:
+    en: [polar sets]
+    vi: [các tập cực]
+  home: N7/07-weak-topologies/04-wtop-weak-star
+  prerequisites: [normed-dual-space]
+  mathlib: WeakDual.polar
+- id: banach-alaoglu-theorem
+  term:
+    en: Banach-Alaoglu theorem
+    vi: định lý Banach-Alaoglu
+  forms:
+    en: [Alaoglu's theorem]
+    vi: [định lý Alaoglu]
+  home: N7/07-weak-topologies/05-wtop-alaoglu
+  prerequisites: [weak-star-topology, closed-ball, product-topology]
+  mathlib: WeakDual.isCompact_closedBall
+- id: goldstine-theorem
+  term:
+    en: Goldstine's theorem
+    vi: định lý Goldstine
+  forms:
+    en: [theorem of Goldstine]
+    vi: [định lý của Goldstine]
+  home: N7/07-weak-topologies/06-wtop-reflexive
+  prerequisites: [weak-star-topology, normed-bidual, canonical-embedding-bidual]
+- id: eberlein-smulian-theorem
+  term:
+    en: Eberlein-Šmulian theorem
+    vi: định lý Eberlein-Šmulian
+  forms:
+    en: [Eberlein-Smulian theorem]
+    vi: []
+  home: N7/07-weak-topologies/06-wtop-reflexive
+  prerequisites: [weakly-compact, weak-convergence-normed]
+- id: extreme-point-convex
+  term:
+    en: extreme point of a convex set
+    vi: điểm cực biên của tập lồi
+  forms:
+    en: [extreme points of a convex set, extreme points of convex sets]
+    vi: [các điểm cực biên của tập lồi]
+  home: N7/07-weak-topologies/07-wtop-krein-milman
+  prerequisites: [convex-set, extreme-point]
+  mathlib: Set.extremePoints
+- id: krein-milman-theorem
+  term:
+    en: Krein-Milman theorem
+    vi: định lý Krein-Milman
+  forms:
+    en: [theorem of Krein and Milman]
+    vi: [định lý của Krein và Milman]
+  home: N7/07-weak-topologies/07-wtop-krein-milman
+  prerequisites: [extreme-point-convex, closed-convex-hull, weak-star-topology, hahn-banach-separation]
+  mathlib: closure_convexHull_extremePoints

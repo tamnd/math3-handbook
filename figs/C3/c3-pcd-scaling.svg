@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.79pt" height="130.93pt" viewBox="0 0 299.79 130.93">
-<!-- figure c3-pcd-scaling from figs/C3/c3-pcd-scaling.py, function scaling; no label -->
-<metadata id="m3-figure">{"name": "c3-pcd-scaling", "source": "figs/C3/c3-pcd-scaling.py", "function": "scaling", "labels": [], "sha256": "c33104b8a431ce2197065df75ba0bbf4f0de12591e8e765b84a527b245d38a37", "alt": "A plot on a log scale of the condition number against the grading s from 0 to 4. Without scaling it rises from 8.9 to 2.4 times 10^8. After the Jacobi scaling it stays at 8.92 for every s."}</metadata>
+<!-- figure c3-pcd-scaling from figs/C3/c3-pcd-scaling.py, function scaling; fig:pcd-scaling -->
+<metadata id="m3-figure">{"name": "c3-pcd-scaling", "source": "figs/C3/c3-pcd-scaling.py", "function": "scaling", "labels": ["fig:pcd-scaling"], "sha256": "c33104b8a431ce2197065df75ba0bbf4f0de12591e8e765b84a527b245d38a37", "alt": "A plot on a log scale of the condition number against the grading s from 0 to 4. Without scaling it rises from 8.9 to 2.4 times 10^8. After the Jacobi scaling it stays at 8.92 for every s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

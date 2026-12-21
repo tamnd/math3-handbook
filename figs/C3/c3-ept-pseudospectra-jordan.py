@@ -29,13 +29,13 @@ ALT = ("The complex plane from -1.1 to 1.1 in both directions, with the eigenval
        "0.1 lies inside them.")
 
 
-@figure("c3-ept-pseudospectra-jordan", size=(WIDE, 2.4), alt=ALT)
+@figure("c3-ept-pseudospectra-jordan", size=(WIDE, 3.6), alt=ALT)
 def pseudospectra_jordan(c):
     c.axes(-1.1, 1.1, -1.05, 1.05, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[-1, 1],
            yticks=[-1, 1], origin=(0, 0), zero="", grid=False, over=0.15)
     for e, col in zip(LEVELS, ("ink", "accent", "muted", "accent")):
         c.circle((0, 0), RAD[e], color=col, width=0.7)
-    t = math.radians(-50)
+    t = math.radians(-72)
     for e, r in zip(LEVELS, (0.88, (RAD[-2] + RAD[-4]) / 2, (RAD[-4] + RAD[-6]) / 2, (RAD[-6] + RAD[-8]) / 2)):
         c.label((r * math.cos(t), r * math.sin(t)), r"10^{%d}" % e, pos="center", size="scriptsize")
     c.circle((0, 0), 0.1, color="muted", width=0.5, dash="dotted")

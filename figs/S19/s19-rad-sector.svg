@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="151.59pt" height="136.9pt" viewBox="0 0 151.59 136.9">
 <!-- figure s19-rad-sector from figs/S19/s19-rad-sector.py, function sector; fig:rad-sector -->
-<metadata id="m3-figure">{"name": "s19-rad-sector", "source": "figs/S19/s19-rad-sector.py", "function": "sector", "labels": ["fig:rad-sector"], "sha256": "942f637a1cf2514c93dd8e54cb604e4b8e181bd9378669d347bba2f84e202cc8", "alt": "A sector of a circle with the centre O. The two radii have the length r and make the angle theta at O. The arc of the sector is labelled s, and the inside of the sector is shaded and labelled A."}</metadata>
+<metadata id="m3-figure">{"name": "s19-rad-sector", "source": "figs/S19/s19-rad-sector.py", "function": "sector", "labels": ["fig:rad-sector"], "sha256": "71dfe76767799a819dd473ee7d37c10a027e43e3a244e31f061a1706b4d602e7", "alt": "A sector of a circle with the centre O. The two radii have the length r and make the angle theta at O. The arc of the sector is labelled s, and the inside of the sector is shaded and labelled A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

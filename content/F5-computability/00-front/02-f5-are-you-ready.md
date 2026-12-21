@@ -4,7 +4,7 @@ title: Are you ready?
 
 This test checks the skills that this book uses from F1 Proofs and F2 Logic. It has 15 questions. Do them with a pencil and no computer. Most people need about 45 minutes. The answers are at the back of the book, in @sec:f5-answers, and each answer names the section that teaches the skill.
 
-If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1 to 5 are needed from Chapter 1 on. Questions 6 and 7 are needed for Chapters 7 and 14. Questions 8 to 10 are needed for Chapters 7 to 9. Questions 11 to 15 are needed for Chapters 9, 10 and 13.
+If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1 to 5 are needed from Chapter 1 on. Questions 6 and 7 are needed for Chapters 1 and 14. Questions 8 to 10 are needed for Chapters 7 to 9. Questions 11 to 15 are needed for Chapters 9, 10 and 13, and questions 12 and 13 also for Chapters 1 and 3.
 
 ## Induction, recursion and counting
 

@@ -1,0 +1,10 @@
+key: vershynin2018
+type: book
+authors: [Roman Vershynin]
+title: "High-Dimensional Probability: An Introduction with Applications in Data Science"
+publisher: Cambridge University Press
+year: 2018
+doi: 10.1017/9781108231596
+isbn: 978-1-108-41519-4
+open: true
+note: Sub-Gaussian and sub-exponential variables, concentration of norms, nets, random matrices and the lemma of Johnson and Lindenstrauss, with exercises. The author gives a free copy on his web pages.

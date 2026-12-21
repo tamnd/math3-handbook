@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.46pt" height="157.01pt" viewBox="0 0 298.46 157.01">
 <!-- figure c3-qra-opening from figs/C3/c3-qra-opening.py, function opening; fig:qra-opening -->
-<metadata id="m3-figure">{"name": "c3-qra-opening", "source": "figs/C3/c3-qra-opening.py", "function": "opening", "labels": ["fig:qra-opening"], "sha256": "4c33f2b92d7efe162c32f22031b5ac1ca4d830859ffdcdf7aedc600ff2642bb4", "alt": "A log plot of the size of the last subdiagonal entry against the step number from 1 to 12, from 1 down to 10 to the -20. The grey line without a shift falls on a straight line to about 10 to the -7. The dashed line of the Rayleigh shift stays flat at 0.45. The accent line of the Wilkinson shift drops steeply, reaching 4.6 times 10 to the -17 at step 4."}</metadata>
+<metadata id="m3-figure">{"name": "c3-qra-opening", "source": "figs/C3/c3-qra-opening.py", "function": "opening", "labels": ["fig:qra-opening"], "sha256": "d2ddef26a6c2c281d773dbb944332d3c52fd5c9b49de9ad176c1b4b1edb27aa8", "alt": "A log plot of the size of the last subdiagonal entry against the step number from 1 to 12, from 1 down to 10 to the -20. The grey line without a shift falls on a straight line to about 10 to the -7. The dashed line of the Rayleigh shift stays flat at 0.45. The accent line of the Wilkinson shift drops steeply, reaching 4.6 times 10 to the -17 at step 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -212,25 +212,25 @@
 <use xlink:href="#glyph-3-0" x="17.683" y="22.904"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-0" x="197.921" y="58.316"/>
-<use xlink:href="#glyph-4-1" x="201.976" y="58.316"/>
-<use xlink:href="#glyph-4-2" x="206.237" y="58.316"/>
-<use xlink:href="#glyph-4-3" x="210.229" y="58.316"/>
-<use xlink:href="#glyph-4-4" x="214.522" y="58.316"/>
+<use xlink:href="#glyph-4-0" x="197.921" y="72.328"/>
+<use xlink:href="#glyph-4-1" x="201.976" y="72.328"/>
+<use xlink:href="#glyph-4-2" x="206.237" y="72.328"/>
+<use xlink:href="#glyph-4-3" x="210.229" y="72.328"/>
+<use xlink:href="#glyph-4-4" x="214.522" y="72.328"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-5" x="220.462" y="58.316"/>
-<use xlink:href="#glyph-4-6" x="224.469" y="58.316"/>
-<use xlink:href="#glyph-4-7" x="226.616" y="58.316"/>
-<use xlink:href="#glyph-4-1" x="230.005" y="58.316"/>
+<use xlink:href="#glyph-4-5" x="220.462" y="72.328"/>
+<use xlink:href="#glyph-4-6" x="224.469" y="72.328"/>
+<use xlink:href="#glyph-4-7" x="226.616" y="72.328"/>
+<use xlink:href="#glyph-4-1" x="230.005" y="72.328"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-7" x="236.247" y="58.316"/>
-<use xlink:href="#glyph-4-1" x="239.636" y="58.316"/>
-<use xlink:href="#glyph-4-8" x="243.897" y="58.316"/>
-<use xlink:href="#glyph-4-9" x="248.103" y="58.316"/>
-<use xlink:href="#glyph-4-10" x="252.182" y="58.316"/>
-<use xlink:href="#glyph-4-3" x="255.722" y="58.316"/>
+<use xlink:href="#glyph-4-7" x="236.247" y="72.328"/>
+<use xlink:href="#glyph-4-1" x="239.636" y="72.328"/>
+<use xlink:href="#glyph-4-8" x="243.897" y="72.328"/>
+<use xlink:href="#glyph-4-9" x="248.103" y="72.328"/>
+<use xlink:href="#glyph-4-10" x="252.182" y="72.328"/>
+<use xlink:href="#glyph-4-3" x="255.722" y="72.328"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-4-11" x="231.669" y="31.293"/>

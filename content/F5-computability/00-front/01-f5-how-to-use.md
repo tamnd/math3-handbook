@@ -5,7 +5,7 @@ title: How to use this book
 Is there a program that reads any program and says whether it stops? Is there a method that takes any equation such as $x^3 + y^3 + z^3 = 33$ and says whether it has a solution in integers? Is there a machine that reads a sentence of arithmetic and says whether it is true? The answer to all three questions is no, and this book proves it. To prove that no algorithm exists, we first need an exact definition of an algorithm. F2 Logic used the words "computable", "decidable" and "listable" with their everyday meaning, and it stated some theorems about them without proof. This book makes the words exact, proves those theorems, and goes on to the limits of computation. @fig:f5-chapter-graph shows the four parts of the book, the chapters in each, and how the parts depend on each other.
 
 ::: figure fig:f5-chapter-graph {fig=f5-front-chapter-graph width=0.95}
-The four parts of this book and the chapters in each. An arrow from one part to another says that the second part uses the first. An arrow that follows from a chain of other arrows is not drawn, so the parts form a chain. Part I, shaded, holds the models of computation that every later part uses. The core of the book is Chapters 1, 2, 4, 6, 7 and 8.
+The four parts of this book and the chapters in each. An arrow from one part to another says that the second part uses the first. An arrow that follows from a chain of other arrows is not drawn, so the parts form a chain. Part I, shaded, holds the models of computation that every later part uses. The core of the book is Chapters 1 to 4 and 6 to 8.
 :::
 
 ## Why read it
@@ -43,9 +43,9 @@ Each chapter has the same parts.
 1. A figure and a problem that the chapter solves.
 2. Goals: what you can do after the chapter.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
-4. The sections. Each section gives definitions, theorems with full proofs, and examples. A theorem that the book states without proof says so, and names a source. A box with the name "Pitfall" names an error that is easy to make.
+4. The sections. Each section gives definitions, theorems with full proofs, and examples. A theorem that the book states without proof says so, and names a source.
 5. Algorithms. Each chapter gives algorithms with programs in the language Go. Many of them are simulators: a register machine, a Turing machine, an evaluator of recursive functions, a reducer of λ-terms. Each simulator prints its run as a trace, one configuration per line, in the same form as the tables of the text. Others are program transformers, such as the universal program, the s-m-n theorem and the reduction from a machine to a set of dominoes. The programs are in the folder `examples/F5` of the source of the book, with tests that check each trace that the text prints. Most figures of the book are drawn from the output of such a program.
-6. Boxes with the name "In Lean". Some theorems of the book are also proved in Lean, a computer program that checks every step of a proof. Its library Mathlib has partial recursive functions, Turing machines, the halting problem and Rice's theorem. The box gives the name of the theorem in Lean and its statement as Lean reads it. You can skip these boxes. F1, Chapter 12 teaches how to read them.
+6. Lean. Some theorems of the book are also proved in Lean, a computer program that checks every step of a proof. Its library Mathlib has partial recursive functions, Turing machines, the halting problem and Rice's theorem. The notes of each chapter name the theorems of Mathlib on its topic, and one exercise asks for a proof in Lean. You can skip them. F1, Chapter 12 teaches how to read Lean.
 7. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 8. Notes: the history of the ideas, where they go in later mathematics, and other books.
 9. A summary.
@@ -63,7 +63,7 @@ Keep the two kinds of statement apart. "Every set in this class is decidable" is
 
 ## Notation
 
-A partial function from $\mathbb{N}$ to $\mathbb{N}$ is written $f \colon \mathbb{N} \rightharpoonup \mathbb{N}$. We write $f(x)\!\downarrow$ when $f$ is defined at $x$ and $f(x)\!\uparrow$ when it is not, and $f(x) \simeq g(x)$ when both sides are undefined or both are defined and equal. The program with index $e$ computes the partial function $\varphi_e$, and $W_e$ is its domain. $K$ is the halting set $\{e : \varphi_e(e)\!\downarrow\}$. The pairing of F1 is written $\langle x, y \rangle$, and $\mu y$ is the least-number operator. $T(e, x, s)$ is Kleene's predicate and $U$ the function that reads the output of a computation. The reductions are $A \le_m B$, $A \le_1 B$ and $A \le_T B$, and $A'$ is the jump of $A$. The degrees of the decidable sets and of $K$ are $\mathbf{0}$ and $\mathbf{0}'$. The classes of the arithmetical hierarchy are $\Sigma_n$, $\Pi_n$ and $\Delta_n$. In the λ-calculus, $\lambda x.M$ is an abstraction, $M \to_\beta N$ a step of reduction and $M \twoheadrightarrow_\beta N$ a sequence of steps, and $c_n$ is the Church numeral of $n$. In Chapter 12, $C(x)$ is the plain Kolmogorov complexity of a string $x$ and $K(x)$ its prefix-free complexity; there the halting set is written $\mathbf{K}$ in bold, so that the two never meet. A reference such as "F2, Theorem 11.6" points to a numbered statement in F2.
+A partial function from $\mathbb{N}$ to $\mathbb{N}$ is written $f \colon \mathbb{N} \rightharpoonup \mathbb{N}$. We write $f(x)\!\downarrow$ when $f$ is defined at $x$ and $f(x)\!\uparrow$ when it is not, and $f(x) \simeq g(x)$ when both sides are undefined or both are defined and equal. The program with index $e$ computes the partial function $\varphi_e$, and $W_e$ is its domain. $K$ is the halting set $\{e : \varphi_e(e)\!\downarrow\}$. The pairing of F1 is written $\pi(x, y)$, and $\mu y$ is the least-number operator. $T(e, x, s)$ is Kleene's predicate and $U$ the function that reads the output of a computation. The reductions are $A \le_m B$, $A \le_1 B$ and $A \le_T B$, and $A'$ is the jump of $A$. The degrees of the decidable sets and of $K$ are $\mathbf{0}$ and $\mathbf{0}'$. The classes of the arithmetical hierarchy are $\Sigma_n$, $\Pi_n$ and $\Delta_n$. In the λ-calculus, $\lambda x.M$ is an abstraction, $M \to_\beta N$ a step of reduction and $M \twoheadrightarrow_\beta N$ a sequence of steps, and $c_n$ is the Church numeral of $n$. In Chapter 12, $C(x)$ is the plain Kolmogorov complexity of a string $x$ and $K(x)$ its prefix-free complexity, which the argument $x$ tells apart from the halting set $K$. In Chapter 14, $t_M(n)$ is the time of a machine $M$ and $A \le_p B$ a reduction in polynomial time. A reference such as "F2, Theorem 11.6" points to a numbered statement in F2.
 
 ## The four parts
 
@@ -77,14 +77,14 @@ Part IV, Chapters 12 to 14, applies the theory. Chapter 12 measures the informat
 
 ## Reading paths
 
-You can read the book in order. Chapters 1, 2, 4, 6, 7 and 8 are the core, and most paths start with them. The paths below add chapters for the goal that you have.
+You can read the book in order. Chapters 1 to 4 and 6 to 8 are the core, and most paths start with them. The paths below add chapters for the goal that you have. A path may take the results that it cites from a chapter that it skips as stated, and the Prerequisites of each chapter name them.
 
 - To incompleteness: the core, then Chapter 9.
-- To the milestone: the core, then Chapters 3, 9 and 13.
+- To the milestone: the core, then Chapters 9 and 13.
 - To degrees and the hierarchy: the core, then Chapters 9, 10 and 11.
 - For programmers: Chapters 1, 2, 5, 6, 7, 12 and 14.
 - To D14 Computational Complexity: Chapters 1, 2, 4, 6, 7, 10 and 14.
-- To F21 Algorithmic Randomness: the core, then Chapters 10 and 12.
-- A course of one semester: Chapters 1, 2, 4 and 6 to 9.
+- To F21 Algorithmic Randomness: the core, then Chapters 9, 10 and 12.
+- A course of one semester: Chapters 1 to 4 and 6 to 9.
 
 Some sections end a chapter with the word "Link" in their heading. They connect the chapter to a book that is not a prerequisite of this one. The books are D2 Combinatorics for finite automata, F4 Formal Mathematics for typed terms and F3 Set Theory for ordinals. The others are T1 Elementary Number Theory for Pell's equation and D12 Algorithms for the classes P and NP. You can skip them, and no later chapter needs them.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="141.33pt" viewBox="0 0 377.57 141.33">
 <!-- figure f5-front-chapter-graph from figs/F5/f5-front-chapter-graph.py, function chapter_graph; fig:f5-chapter-graph -->
-<metadata id="m3-figure">{"name": "f5-front-chapter-graph", "source": "figs/F5/f5-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:f5-chapter-graph"], "sha256": "3e41efe87baaa2cd5fa88e93918d3cfa31259f09cad4a116fa7a61ab25956edb", "alt": "Four rounded boxes, one for each part of the book, with the numbers and titles of its chapters. Part I, with five chapters, is at the top left and Part II at the top right. Part III is below Part II, and Part IV is to the left of Part III, below Part I. Arrows go from Part I right to Part II, down from Part II to Part III, and left from Part III to Part IV."}</metadata>
+<metadata id="m3-figure">{"name": "f5-front-chapter-graph", "source": "figs/F5/f5-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:f5-chapter-graph"], "sha256": "ac7285bacaf9b3dc7b0d0dedfa17901c466b5f03bc477159e8785bb87b549455", "alt": "Four rounded boxes, one for each part of the book, with the numbers and titles of its chapters. Part I, with five chapters, is at the top left and Part II at the top right. Part III is below Part II, and Part IV is to the left of Part III, below Part I. Arrows go from Part I right to Part II, down from Part II to Part III, and left from Part III to Part IV."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

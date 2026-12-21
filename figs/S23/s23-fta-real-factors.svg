@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="193.23pt" height="129.08pt" viewBox="0 0 193.23 129.08">
 <!-- figure s23-fta-real-factors from figs/S23/s23-fta-real-factors.py; fig:fta-real-factors -->
-<metadata id="m3-figure">{"name": "s23-fta-real-factors", "source": "figs/S23/s23-fta-real-factors.py", "function": "", "labels": ["fig:fta-real-factors"], "sha256": "d10af253831b9634477f20d6a5d366127df9dfe4af0923160aa0c70463863b13"}</metadata>
+<metadata id="m3-figure">{"name": "s23-fta-real-factors", "source": "figs/S23/s23-fta-real-factors.py", "function": "", "labels": ["fig:fta-real-factors"], "sha256": "5b3f1016ffdd77f72817b2e833a393a7fb58d1f4b70ec184f23dd2f134762113"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -182,6 +182,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="60.153" y="112.936"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 135.02 60.53 L 190.18 60.53 L 190.18 47.34 L 135.02 47.34 Z M 135.02 60.53 "/>
 <g fill="#892c96">
 <use xlink:href="#glyph-2-3" x="136.798" y="57.785"/>
 </g>
@@ -207,6 +208,7 @@
 <g fill="#892c96">
 <use xlink:href="#glyph-2-6" x="183.8" y="57.785"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 2.28 60.53 L 57.45 60.53 L 57.45 47.34 L 2.28 47.34 Z M 2.28 60.53 "/>
 <g fill="#892c96">
 <use xlink:href="#glyph-2-3" x="4.059" y="57.785"/>
 </g>
