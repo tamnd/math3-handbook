@@ -34,56 +34,23 @@ rows gives @eq:jll-sketch with probability at least $1 - \delta$, whatever $n$ i
 4. return $\tilde b$
 :::
 
-The function `SketchRatios` draws one sign matrix, uses its first $m$ rows for each $m$ of a list, and returns the ratios of the residual norms. It leaves out the factor $1/\sqrt{m}$, which does not change $\tilde b$.
-
-```go file=examples/C5/sketch/ls.go region=jll-sketch-ls
-// SketchRatios draws a sign matrix S with the largest size in ms as its number of rows, and for each m in ms solves
-// the least squares problem on the first m rows of S X and S y. It returns ||X b_m - y|| / ||X b - y|| for each m,
-// where b is the exact solution. The factor 1/sqrt(m) of S changes no solution and is left out.
-func SketchRatios(r *cluster.Rng, X [][]float64, y []float64, ms []int) []float64 {
-    best := Residual(X, Solve(X, y), y)
-    S := Signs(r, ms[len(ms)-1], len(X))
-    SA := Mul(S, Augment(X, y))
-    d := len(X[0])
-    out := make([]float64, len(ms))
-    for c, m := range ms {
-        SX, Sy := make([][]float64, m), make([]float64, m)
-        for i := range m {
-            SX[i], Sy[i] = SA[i][:d], SA[i][d]
-        }
-        out[c] = Residual(X, Solve(SX, Sy), y) / best
-    }
-    return out
-}
-```
+The function `SketchRatios` of `examples/C5/sketch/ls.go` draws one sign matrix, uses its first $m$ rows for each $m$ of a list, and returns the ratios of the residual norms. It leaves out the factor $1/\sqrt{m}$, which does not change $\tilde b$.
 
 ## Two problems
 
 The first problem is simulated, with $n = 5000$ rows and $p = 10$ columns of independent standard normal numbers. The response of each row is the sum of its entries plus a standard normal noise (seed 13). The second problem is the wines of @sec:jll-subspace, with $[\mathbf{1} \ X]$ of $p = 12$ columns and the least residual $\lVert X \hat b - y \rVert = 25.815$. @fig:jll-sketch shows 20 sign sketches of each.
 
 ::: figure fig:jll-sketch {fig=c5-jll-sketch width=1}
-Sketched least squares with sign matrices. Each dot is the ratio $\lVert X \tilde b - y \rVert / \lVert X \hat b - y \rVert$ for one of 20 sketches and one number $m$ of rows, with $m$ on a logarithmic scale. The line joins the middle values, the 11th of the 20 ratios in increasing order. Left: the simulated problem with $n = 5000$ and $p = 10$ (seed 13, sketches with seed 14). Right: the 1599 wines with $p = 12$ (sketches with seed 16).
+Sketched least squares with sign matrices. Each dot is the ratio $\lVert X \tilde b - y \rVert / \lVert X \hat b - y \rVert$ for one of 20 sketches, with $m$ on a logarithmic scale. The line joins the middle values, the 11th of the 20 ratios. Left: the simulated problem (sketches with seed 14). Right: the wines (sketches with seed 16).
 :::
 
-For the simulated problem the middle ratio is 1.449 at $m = 20$, 1.052 at $m = 100$ and 1.013 at $m = 400$. At $m = 100$ all 20 ratios are at most 1.088, and at $m = 800$ at most 1.013. For the wines the middle ratio is 1.059 at $m = 100$, 1.026 at $m = 200$ and 1.013 at $m = 400$. At $m = 200$ all 20 ratios are at most 1.052.
+At $m = 100$ the middle ratio is 1.052 for the simulated problem and 1.059 for the wines, and all 20 simulated ratios are at most 1.088. The ratios are much closer to 1 than the theorem promises, since the theorem asks the sketch to keep every vector of $V$.
 
-The ratios are much closer to 1 than the theorem promises, since the theorem asks the sketch to keep every vector of $V$. The two problems behave alike, although one has 5000 rows and the other 1599.
+## Cost and a preconditioner
 
-## When sketching pays
+A dense sign sketch costs $mnp$ additions, more than the $2np^2$ operations of a QR factorization when $m > 2p$. So sketching pays with a fast or a sparse sketch [@ailon2009], or when the rows arrive in a stream.
 
-The QR factorization of $X$ costs about $2np^2$ operations, and a dense sign sketch $SX$ costs $mnp$ additions, which is more when $m > 2p$. Sketching pays in three other cases.
-
-1. A fast transform, as in @sec:jll-lemma, computes $SX$ in about $np \log_2 n$ operations [@ailon2009].
-2. A sparse sketch, with few nonzero entries in each column of $S$, computes $SX$ in time proportional to the number of nonzero entries of $X$.
-3. The rows $x_i^{\mathsf T}$ of $X$ arrive in a stream. Since $SX = \sum_i s_i x_i^{\mathsf T}$ over the columns $s_i$ of $S$, one pass builds the sketch in $mp$ numbers of memory.
-
-## A sketch as a preconditioner
-
-The sketch also helps to find the exact solution. Let $S$ be an $\varepsilon$-subspace embedding for the column space of $X$, and let $SX = QR$ be a thin QR factorization. For each $c \in \mathbb{R}^p$, $\lVert S X R^{-1} c \rVert = \lVert Qc \rVert = \lVert c \rVert$, and @eq:jll-embedding with $v = X R^{-1} c$ gives
-$$ (1 - \varepsilon) \lVert X R^{-1} c \rVert^2 \le \lVert c \rVert^2 \le (1 + \varepsilon) \lVert X R^{-1} c \rVert^2 . $$
-So the singular values of $X R^{-1}$ lie in $[1/\sqrt{1 + \varepsilon}, 1/\sqrt{1 - \varepsilon}]$, and its condition number (@def:condition-number) is at most $\sqrt{(1 + \varepsilon)/(1 - \varepsilon)}$, whatever the condition number of $X$ is.
-
-In the words of C1, $M = R^{\mathsf T} R$ is a preconditioner for $X^{\mathsf T} X$ (@def:itm-preconditioner): $M^{-1} X^{\mathsf T} X$ is similar to $(X R^{-1})^{\mathsf T} (X R^{-1})$, whose eigenvalues have the ratio at most $(1 + \varepsilon)/(1 - \varepsilon)$. Conjugate gradients then reach the exact $\hat b$ in a count of steps that depends on $\varepsilon$ and the accuracy only.
+Let $S$ be an $\varepsilon$-subspace embedding for the column space of $X$, and let $SX = QR$. Then $\lVert c \rVert^2 = \lVert SXR^{-1}c \rVert^2$ lies within the factors $1 \pm \varepsilon$ of $\lVert XR^{-1}c \rVert^2$. So $R^{\mathsf T} R$ is a preconditioner for $X^{\mathsf T} X$ (@def:itm-preconditioner), and $XR^{-1}$ has a condition number (@def:condition-number) of at most $\sqrt{(1 + \varepsilon)/(1 - \varepsilon)}$. Conjugate gradients then reach the exact $\hat b$ in a count of steps that depends on $\varepsilon$ and the accuracy only.
 
 ::: check chk:jll-sketch
 1. Why does each residual $Xb - y$ lie in the column space of $[X \ y]$?

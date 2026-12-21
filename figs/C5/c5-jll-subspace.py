@@ -31,10 +31,15 @@ assert [round(SV[at(800)].min(), 3), round(SV[at(800)].max(), 3), round(eps(800)
 assert [round(1 - math.sqrt(13 / 200), 3), round(1 + math.sqrt(13 / 200), 3)] == [0.745, 1.255]
 assert math.ceil(24 / 0.5 ** 2 * (13 * math.log(9) + math.log(2 / 0.1))) == 3030
 assert SV.max() < 2 and SV.min() > 0.1
+HI = np.array([1 + math.sqrt(13 / m) for m in MS])
+LO = np.array([1 - math.sqrt(13 / m) for m in MS])
+assert (SV[:, 0] < HI).all()
+assert [m for m, g in zip(MS, HI - SV[:, 0]) if g < 0.005] == [20, 120]
+assert [m for m, s, lo in zip(MS, SV[:, 12], LO) if s < lo] == [780]
 
 ALT = ("A plot of 13 singular values against m from 20 to 800. At m = 20 they spread from about 0.3 to 1.8. The "
        "spread narrows as m grows, to between 0.87 and 1.09 at m = 800. Two dashed curves, 1 plus and 1 minus "
-       "the square root of 13/m, enclose the largest and the least singular values for most m.")
+       "the square root of 13/m, enclose the largest and the least singular values, drawn thick, for all m but 780.")
 
 
 @figure("c5-jll-subspace", size=(FULL, 2.3), aspect="auto", alt=ALT)

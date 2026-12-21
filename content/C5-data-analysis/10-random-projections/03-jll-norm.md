@@ -9,7 +9,7 @@ Fix $x \ne 0$ in $\mathbb{R}^d$ and a Gaussian random projection $f$. This secti
 Let $g_1, \dots, g_k$ be the rows of $G$. Entry $i$ of $Gx$ is $g_i^{\mathsf T} x = \sum_j x_j g_{ij}$, a linear function of independent standard normal variables. By @thm:normal-affine it is normal with the mean 0 and the variance $\sum_j x_j^2 = \lVert x \rVert^2$. The rows are independent, so the $k$ entries are independent. Hence
 $$ Q = \frac{\lVert Gx \rVert^2}{\lVert x \rVert^2} = \sum_{i=1}^k \Big( \frac{g_i^{\mathsf T} x}{\lVert x \rVert} \Big)^2 \sim \chi^2(k) , \qquad \frac{\lVert f(x) \rVert^2}{\lVert x \rVert^2} = \frac{Q}{k} . $$ {#eq:jll-chi}
 
-By @prop:sdist-chi-squared-mgf, $Q$ has the mean $k$ and the variance $2k$, so $Q/k$ has the standard deviation $\sqrt{2/k}$. These are the values $0.447$, $0.224$ and $0.112$ of @fig:jll-opening, against the observed 0.399, 0.218 and 0.119. The 2000 ratios there share one matrix $G$, so they are not independent, but each has the law of $Q/k$.
+By @prop:sdist-chi-squared-mgf, $Q$ has the mean $k$ and the variance $2k$, so $Q/k$ has the standard deviation $\sqrt{2/k}$. The 2000 ratios there share one matrix $G$, so they are not independent, but each has the law of $Q/k$.
 
 ## The tail of the chi-squared mean
 
@@ -46,23 +46,21 @@ $$ P\Big( \big\lvert \lVert f(x) \rVert^2 - \lVert x \rVert^2 \big\rvert \ge \va
 For an even $k$ the tail of $\chi^2(k)$ is a finite sum, $P(Q > x) = e^{-x/2} \sum_{j < k/2} (x/2)^j / j!$. The function `ChiTail` computes the exact two-sided tail in this way, and @fig:jll-chi compares it with the bound.
 
 ::: figure fig:jll-chi {fig=c5-jll-chi width=1}
-The exact probability $P(\lvert Q/k - 1 \rvert \ge \varepsilon)$ for $Q \sim \chi^2(k)$ and even $k$ from 2 to 400 (solid), and the bound @eq:jll-chi-tail (dashed), for $\varepsilon = 0.25$ and $\varepsilon = 0.5$, on a logarithmic scale. Each bound lies above its exact tail. On this scale each bound is close to a straight line, and the line is steeper for the larger $\varepsilon$.
+The exact probability $P(\lvert Q/k - 1 \rvert \ge \varepsilon)$ for $Q \sim \chi^2(k)$ and even $k$ from 2 to 400 (solid), and the bound @eq:jll-chi-tail (dashed), for $\varepsilon = 0.25$ and $\varepsilon = 0.5$, on a logarithmic scale. Each bound lies above its exact tail.
 :::
 
 The table gives the tail $P(\lvert Q/k - 1 \rvert \ge 0.5)$, exact and bounded.
 
 | $k$ | exact tail | bound @eq:jll-chi-tail |
 | --- | --- | --- |
-| 10 | 0.241 | 1.318 |
-| 50 | 0.0138 | 0.249 |
 | 100 | $9.11 \cdot 10^{-4}$ | 0.0310 |
 | 200 | $5.9 \cdot 10^{-6}$ | $4.8 \cdot 10^{-4}$ |
 
-For $\varepsilon = 0.25$ and $k = 100$ the exact tail is 0.0752 and the bound 0.544. The bound is too large by a factor that grows with $k$, but it falls at a rate close to the exact rate. The union bound of the next section needs this rate.
+The bound is too large by a factor that grows with $k$, but it falls at a rate close to the exact rate.
 
 ## Sign matrices
 
-Let $R$ be a $k \times d$ matrix of independent random signs. For a row $r$ of $R$, $(r^{\mathsf T} x)^2 = \sum_j x_j^2 + \sum_{j \ne l} r_j r_l x_j x_l$, and the cross terms have the mean 0, so $\operatorname{E} \lVert Rx \rVert^2 = k \lVert x \rVert^2$. D. Achlioptas proved that the moment generating function of $(r^{\mathsf T} x)^2$ is at most the Gaussian one, which gives the same tail bound [@achlioptas2003].
+Let $R$ be a $k \times d$ matrix of independent random signs. For a row $r$ of $R$, $(r^{\mathsf T} x)^2 = \sum_j x_j^2 + \sum_{j \ne l} r_j r_l x_j x_l$, and the cross terms have the mean 0, so $\operatorname{E} \lVert Rx \rVert^2 = k \lVert x \rVert^2$. D. Achlioptas proved that the moment generating function of $(r^{\mathsf T} x)^2$ is at most the Gaussian one, which gives the same upper tail [@achlioptas2003]. The lower tail needs a separate argument (@exr:jll-achlioptas, parts 3 and 4).
 
 ::: proposition prop:jll-signs (Sign matrices)
 Let $x_1, \dots, x_n \in \mathbb{R}^d$, $0 < \varepsilon < 1$ and $\beta > 0$, and let
@@ -70,7 +68,7 @@ $$ k \ge \frac{(4 + 2\beta) \ln n}{\varepsilon^2/2 - \varepsilon^3/3} . $$
 Let $R$ be a $k \times d$ matrix of independent entries. Either each entry is a random sign, or each entry is $\sqrt{3}$ times a variable that takes the values $1$, $0$ and $-1$ with the probabilities $\frac16$, $\frac23$ and $\frac16$. Then with probability at least $1 - n^{-\beta}$ the map $x \mapsto Rx/\sqrt{k}$ satisfies @eq:jll-keep for all $i$ and $j$.
 :::
 
-@exr:jll-achlioptas goes through the proof for signs. The sparse entries are zero with probability $\frac23$, so $Rx$ costs a third of the additions. Neither kind needs a multiplication inside the sum, which is why Achlioptas called such projections friendly to databases.
+The sparse entries are zero with probability $\frac23$, so $Rx$ costs a third of the additions.
 
 ::: algorithm alg:jll-signs (Sign projection)
 1. draw a $k \times d$ matrix $R$ of independent signs, one random bit for each entry

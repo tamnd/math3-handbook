@@ -460,4 +460,19 @@ func TestSubspace(t *testing.T) {
 	near(t, "eps at m = 800", math.Max(1-sv[12]*sv[12], sv[0]*sv[0]-1), 0.238, 5e-4)
 	near(t, "1 - sqrt(13/200)", 1-math.Sqrt(13.0/200), 0.745, 5e-4)
 	near(t, "1 + sqrt(13/200)", 1+math.Sqrt(13.0/200), 1.255, 5e-4)
+	// The caption: the largest value comes within 0.005 of the upper curve at m = 20 and 120 and never crosses it,
+	// and the least value falls below the lower curve at m = 780 only.
+	for m := 20; m <= 800; m += 20 {
+		sv := scaled(SingularValues(SU[:m]), 1/math.Sqrt(float64(m)))
+		hi, lo := 1+math.Sqrt(13/float64(m)), 1-math.Sqrt(13/float64(m))
+		if sv[0] >= hi {
+			t.Errorf("m = %d: the largest singular value %.4f crosses %.4f", m, sv[0], hi)
+		}
+		if tight := hi-sv[0] < 0.005; tight != (m == 20 || m == 120) {
+			t.Errorf("m = %d: the largest singular value is %.4f below the curve", m, hi-sv[0])
+		}
+		if below := sv[12] < lo; below != (m == 780) {
+			t.Errorf("m = %d: the least singular value %.4f against %.4f", m, sv[12], lo)
+		}
+	}
 }

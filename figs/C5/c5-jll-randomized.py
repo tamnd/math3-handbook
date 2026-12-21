@@ -37,8 +37,8 @@ ALT = ("A plot of the error ratio against the oversampling p from 0 to 20, from 
 
 @figure("c5-jll-randomized", size=(FULL, 2.2), aspect="auto", alt=ALT)
 def randomized(c):
-    c.axes(0, 20.5, 1, 1.5, xlabel="p", ylabel="", xticks=[5, 10, 15, 20], yticks=[1.1, 1.2, 1.3, 1.4, 1.5],
-           origin=(0, 1), zero="1", over=0.04)
+    c.axes(-0.5, 20.5, 1, 1.5, xlabel="p", ylabel="", xticks=[5, 10, 15, 20], yticks=[1.1, 1.2, 1.3, 1.4, 1.5],
+           origin=(-0.5, 1), zero="1", over=0.04)
     for p in range(21):
         for v in E[:, p]:
             c.point((p, v), color="muted", r=0.8)

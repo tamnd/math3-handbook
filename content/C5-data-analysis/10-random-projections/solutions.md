@@ -110,7 +110,7 @@ Apply @thm:jll-lemma to the $2n$ points $x_1, \dots, x_n, -x_1, \dots, -x_n$. Th
 :::
 
 ::: solution exr:jll-lean-mgf
-The lemma `mgf_id_gaussianReal` of Mathlib states the moment generating function of `gaussianReal μ v` as `Real.exp (μ * t + v * t ^ 2 / 2)`, so a rewrite closes the first goal. For the standard normal law the rewrite leaves `Real.exp (0 * t + 1 * t ^ 2 / 2) = Real.exp (t ^ 2 / 2)`, up to the cast of `v` to the real numbers. Then `simp` removes the factors 0 and 1.
+The lemma `mgf_id_gaussianReal` of Mathlib states the moment generating function of `gaussianReal μ v` as the function `fun t => Real.exp (μ * t + v * t ^ 2 / 2)`. So a rewrite closes the first goal. For the standard normal law the rewrite leaves `Real.exp (0 * t + 1 * t ^ 2 / 2) = Real.exp (t ^ 2 / 2)`, up to the cast of `v` to the real numbers. Then `simp` removes the factors 0 and 1.
 
 ```lean
 import Mathlib.Probability.Distributions.Gaussian.Real
@@ -131,7 +131,7 @@ theorem jll_mgf_std_normal (t : ℝ) :
 ::: solution exr:jll-chi-best
 1. Let $\varphi(\lambda) = -\lambda (1 + \varepsilon) k - \frac{k}{2} \ln (1 - 2\lambda)$, the logarithm of the bound. Then $\varphi'(\lambda) = -(1 + \varepsilon) k + k/(1 - 2\lambda)$ and $\varphi''(\lambda) = 2k/(1 - 2\lambda)^2 > 0$. So $\varphi$ is convex, and it is least where $1 - 2\lambda = 1/(1 + \varepsilon)$, that is, at $\lambda = \varepsilon / (2(1 + \varepsilon))$. There $\varphi = -\frac{k}{2} (\varepsilon - \ln (1 + \varepsilon))$, which is @eq:jll-chi-upper.
 2. Let $\psi(\lambda) = \lambda (1 - \varepsilon) k - \frac{k}{2} \ln (1 + 2\lambda)$ for $\lambda > 0$. It is convex, and $\psi'(\lambda) = 0$ gives $1 + 2\lambda = 1/(1 - \varepsilon)$, so $\lambda = \varepsilon/(2(1 - \varepsilon))$ and $\psi = \frac{k}{2} (\varepsilon + \ln (1 - \varepsilon))$.
-3. The lower bound is the smaller one when $\varepsilon + \ln (1 - \varepsilon) \le -(\varepsilon - \ln (1 + \varepsilon))$, that is, when $\ln (1 - \varepsilon^2) \le 0$, which holds. The proof of @thm:jll-chi-squared shows that the lower exponent is at most $-\varepsilon^2/2$. The upper exponent is $\varepsilon - \ln(1 + \varepsilon) = \varepsilon^2/2 - \varepsilon^3/3 + \varepsilon^4/4 - \dots$, which is less than $\varepsilon^2/2$. So the upper tail needs the cubic term.
+3. The lower bound is the smaller one when $\varepsilon + \ln (1 - \varepsilon) \le -(\varepsilon - \ln (1 + \varepsilon))$, that is, when $\ln \frac{1 + \varepsilon}{1 - \varepsilon} \ge 2\varepsilon$. This holds, since $\ln \frac{1 + \varepsilon}{1 - \varepsilon} = 2 \sum_{j \ge 0} \frac{\varepsilon^{2j+1}}{2j+1}$ and every term of the series is positive. The proof of @thm:jll-chi-squared shows that the lower exponent is at most $-\varepsilon^2/2$. The upper exponent $\varepsilon - \ln(1 + \varepsilon)$ is less than $\varepsilon^2/2$, since $\ln(1 + \varepsilon) > \varepsilon - \varepsilon^2/2$ for $\varepsilon > 0$. So the upper tail needs the cubic term.
 :::
 
 ::: solution exr:jll-beta

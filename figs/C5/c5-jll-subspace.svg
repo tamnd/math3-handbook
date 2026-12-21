@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.84pt" height="155.98pt" viewBox="0 0 375.84 155.98">
 <!-- figure c5-jll-subspace from figs/C5/c5-jll-subspace.py, function subspace; fig:jll-subspace -->
-<metadata id="m3-figure">{"name": "c5-jll-subspace", "source": "figs/C5/c5-jll-subspace.py", "function": "subspace", "labels": ["fig:jll-subspace"], "sha256": "d810cb7822aced42e3e80916043b672e6561a8ddbdb51f4bf1f1fd06ab4b4aa8", "alt": "A plot of 13 singular values against m from 20 to 800. At m = 20 they spread from about 0.3 to 1.8. The spread narrows as m grows, to between 0.87 and 1.09 at m = 800. Two dashed curves, 1 plus and 1 minus the square root of 13/m, enclose the largest and the least singular values for most m."}</metadata>
+<metadata id="m3-figure">{"name": "c5-jll-subspace", "source": "figs/C5/c5-jll-subspace.py", "function": "subspace", "labels": ["fig:jll-subspace"], "sha256": "be9fc77b1496a3c020068712d99ba5638fc34e1bbb0161cb78aaa3dfbee89b73", "alt": "A plot of 13 singular values against m from 20 to 800. At m = 20 they spread from about 0.3 to 1.8. The spread narrows as m grows, to between 0.87 and 1.09 at m = 800. Two dashed curves, 1 plus and 1 minus the square root of 13/m, enclose the largest and the least singular values, drawn thick, for all m but 780."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

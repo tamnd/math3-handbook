@@ -2,7 +2,7 @@
 title: Subspace embeddings
 ---
 
-The lemma keeps finitely many distances. Least squares compares the residuals $Xb - y$ for all $b$, and these fill a subspace. In this section and the next, $n$ is the number of rows of a tall matrix, $V$ is a subspace of $\mathbb{R}^n$ of dimension $d$, and a random matrix $S$ is $m \times n$.
+The lemma keeps finitely many distances, but the residuals $Xb - y$ of least squares fill a subspace. In this section and the next, $n$ is the number of rows of a tall matrix, $V$ is a subspace of $\mathbb{R}^n$ of dimension $d$, and a random matrix $S$ is $m \times n$.
 
 ## The definition
 
@@ -36,7 +36,7 @@ Add points of the sphere one at a time while the set stays separated. By the bou
 A net of the unit circle $S^1$ for $\rho = 0.5$: twelve equally spaced points, the most for which neighbours stay at least 0.5 apart. Left: the discs of radius 0.5 around the points cover the circle. Right: the discs of radius 0.25 do not overlap and lie in the disc of radius 1.25 (dashed), as in the proof of @thm:jll-net.
 :::
 
-For $d = 2$ and $\rho = \frac12$ the theorem allows $5^2 = 25$ points, and the net of @fig:jll-net has 12. The volume argument wastes area, but the form $C^d$ of the bound is right, and the next proof needs this form.
+For $d = 2$ and $\rho = \frac12$ the theorem allows $5^2 = 25$ points, and the net of @fig:jll-net has 12. The volume argument wastes area, but the next proof needs only the form $C^d$.
 
 A net controls the norm of a symmetric matrix.
 
@@ -73,17 +73,17 @@ This is the proof of the lemma with the $9^d$ points of a net in place of the $n
 
 ## The wines
 
-The data of P. Cortez and others hold 1599 red wines from Portugal, with 11 measurements of each wine and its quality, a score from 0 to 10 [@cortez2009]. Chapter 1 met these data. The matrix $[\mathbf{1} \ X \ y]$ has 13 columns of full rank, so its column space $V$ has the dimension $d = 13$.
+The data of P. Cortez and others hold 1599 red wines from Portugal, with 11 measurements of each wine and its quality, a score from 0 to 10 [@cortez2009]. The matrix $[\mathbf{1} \ X \ y]$ has 13 columns of full rank, so its column space $V$ has the dimension $d = 13$.
 
 For $\varepsilon = 0.5$ and $\delta = 0.1$, @eq:jll-subspace-rows asks for $m = 3030$ rows, more than the 1599 rows of the data. @fig:jll-subspace shows what a Gaussian matrix does.
 
 ::: figure fig:jll-subspace {fig=c5-jll-subspace width=1}
-The 13 singular values of $SU$ against $m$. The columns of $U$ are an orthonormal basis of the column space of $[\mathbf{1} \ X \ y]$ for the 1599 red wines. $S$ is the first $m$ rows of one Gaussian matrix of 800 rows (seed 17), divided by $\sqrt{m}$. The dashed curves are $1 - \sqrt{13/m}$ and $1 + \sqrt{13/m}$, from the theorem of Gordon.
+The 13 singular values of $SU$ against $m$ for the wines, where $S$ is the first $m$ rows of one Gaussian matrix (seed 17), divided by $\sqrt{m}$. The thick lines are the largest and the least singular value, and the dashed curves are $1 \pm \sqrt{13/m}$ from the theorem of Gordon. The largest comes close to the upper curve at $m = 20$ and $m = 120$, and the least falls below the lower curve at $m = 780$. The theorem is about means.
 :::
 
 At $m = 200$ the singular values lie between 0.784 and 1.216, so $\varepsilon = 0.479$, the larger of $1 - 0.784^2$ and $1.216^2 - 1$. At $m = 800$ they lie between 0.873 and 1.087, and $\varepsilon = 0.238$.
 
-A sharper theory explains the gap. The $m \times d$ matrix $GU$ has independent standard normal entries. For such a matrix with $m \ge d$, the theorem of Gordon says that the expected least singular value is at least $\sqrt{m} - \sqrt{d}$ and the expected largest at most $\sqrt{m} + \sqrt{d}$ [@vershynin2018]. Divided by $\sqrt{m}$, these are the dashed curves, $0.745$ and $1.255$ at $m = 200$. So $m$ near $4d/\varepsilon^2$ is enough on average, and the constants 24 and $\ln 9$ are the price of the net and the union bound.
+The $m \times d$ matrix $GU$ has independent standard normal entries. For $m \ge d$, the theorem of Gordon says that its expected least singular value is at least $\sqrt{m} - \sqrt{d}$ and its expected largest at most $\sqrt{m} + \sqrt{d}$ [@vershynin2018]. So $m$ near $4d/\varepsilon^2$ is enough on average, and the constants 24 and $\ln 9$ are the price of the net and the union bound.
 
 ::: check chk:jll-subspace
 1. Why is it enough to check @eq:jll-embedding for the unit vectors of $V$?

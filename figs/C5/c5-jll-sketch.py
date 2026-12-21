@@ -42,8 +42,8 @@ def x(m):
 @figure("c5-jll-sketch", size=(FULL, 2.3), panels=2, aspect="auto", alt=ALT)
 def sketch(a, b):
     for c, ms, R, mid, ticks in ((a, MT, T, MIDT, (20, 50, 100, 200, 500)), (b, MW, W, MIDW, (25, 50, 100, 200, 400))):
-        c.axes(x(15), x(1000), 1, 1.8, xlabel="m", ylabel="", xticks=[x(t) for t in ticks],
-               xticklabels=[str(t) for t in ticks], yticks=[1.2, 1.4, 1.6, 1.8], origin=(x(15), 1), zero="1",
+        c.axes(x(15), x(1000), 0.98, 1.8, xlabel="m", ylabel="", xticks=[x(t) for t in ticks],
+               xticklabels=[str(t) for t in ticks], yticks=[1, 1.2, 1.4, 1.6, 1.8], origin=(x(15), 0.98), zero="",
                over=0.03)
         for j, m in enumerate(ms):
             for v in R[:, j]:

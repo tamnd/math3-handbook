@@ -10,9 +10,7 @@ The 1797 bitmaps as points of $\mathbb{R}^{1024}$, mapped to $\mathbb{R}^k$ by $
 
 The map does not look at the data, yet the ratios gather around 1, and closer as $k$ grows. With $k = 160$ every one of the 2000 ratios lies between 0.673 and 1.515.
 
-This chapter explains why. The squared length of a projected vector is a sum of $k$ independent squares, so it concentrates around its mean. A tail bound for one vector and a union bound over the pairs give the lemma of Johnson and Lindenstrauss. A random map to $O(\varepsilon^{-2} \log n)$ dimensions keeps all the squared distances of $n$ points within the factors $1 \pm \varepsilon$, whatever the dimension $d$ is.
-
-With a net in place of the finite set, the argument keeps the lengths of all vectors of a subspace. This gives least squares on a sketch, and explains the randomized SVD of C3.
+This chapter explains why, with the lemma of Johnson and Lindenstrauss. A random map to $O(\varepsilon^{-2} \log n)$ dimensions keeps all the squared distances of $n$ points within the factors $1 \pm \varepsilon$, whatever the dimension $d$ is. The same argument gives least squares on a sketch, and explains the randomized SVD of C3.
 
 The programs are in `examples/C5/sketch/`.
 

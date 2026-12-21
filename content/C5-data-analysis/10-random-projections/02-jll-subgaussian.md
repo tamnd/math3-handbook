@@ -2,7 +2,7 @@
 title: Sub-Gaussian variables
 ---
 
-Each entry of $Gx$ is a sum $\sum_j g_j x_j$ of independent terms. For a sign matrix the sum is not normal, but its tails fall as fast as normal tails. This section defines such variables by the moment generating function (@def:mgf), which the bound of Chernoff (@thm:chernoff-bound) turns into a tail bound.
+Each entry of $Gx$ is a sum $\sum_j g_j x_j$ of independent terms. For a sign matrix the sum is not normal, but its tails fall as fast as normal tails.
 
 ## The definition
 
@@ -27,7 +27,7 @@ $$ \operatorname{E} e^{tX} \le e^{t^2 (b - a)^2 / 8} = e^{\sigma^2 t^2 / 2} \qua
 A random sign and the uniform variable have the mean 0 and lie in $[-1, 1]$, so $\sigma^2 = 2^2/4 = 1$.
 :::
 
-The proxy of part 2 is not always the least one. The uniform variable on $[-1, 1]$ has the variance $\frac13$, and it lies in $\operatorname{subG}(\frac13)$ (@exr:jll-uniform-proxy). For a sign the proxy 1 is the variance, so no smaller proxy exists.
+The proxy of part 2 is not always the least one: the uniform variable on $[-1, 1]$ lies in $\operatorname{subG}(\frac13)$ (@exr:jll-uniform-proxy).
 
 ## The tail bound
 
@@ -48,7 +48,7 @@ The exponent is least at $t = s/\sigma^2$, where it equals $-s^2/(2\sigma^2)$. T
 The two-sided tails $P(\lvert X \rvert \ge s)$ of three variables in $\operatorname{subG}(1)$ against $s$, on a logarithmic scale: a standard normal variable, a random sign and a variable uniform on $[-1, 1]$. The dashed curve is the bound $2 e^{-s^2/2}$ of @prop:jll-subgaussian-tail. The sign and the uniform variable have no tail beyond $s = 1$.
 :::
 
-For a standard normal variable $Z$, $P(\lvert Z \rvert \ge 2) = 0.0455$ against the bound $2e^{-2} = 0.271$, and $P(\lvert Z \rvert \ge 3) = 0.0027$ against $2 e^{-4.5} = 0.0222$. The bound is too large by a factor that grows slowly with $s$, but it has the right exponent $-s^2/2$. For $s \le 1$ it is larger than 1.
+For a standard normal variable $Z$, $P(\lvert Z \rvert \ge 3) = 0.0027$ against the bound $2 e^{-4.5} = 0.0222$. The bound is too large, but its exponent is right.
 
 ## Sums of independent variables
 
@@ -66,10 +66,6 @@ The proof needs the independence. Without it, $X + X = 2X$ is in $\operatorname{
 
 The theorem gives Hoeffding's inequality of P1 (@thm:hoeffding) in two lines. Let $X_1, \dots, X_n$ be independent with $a_i \le X_i \le b_i$, and let $S = \sum_i X_i$. By @prop:jll-gaussian-bounded, $X_i - \operatorname{E} X_i \in \operatorname{subG}((b_i - a_i)^2/4)$. By @thm:jll-subgaussian-sum and @prop:jll-subgaussian-tail,
 $$ P(S - \operatorname{E} S \ge s) \le \exp\Big( -\frac{2 s^2}{\sum_i (b_i - a_i)^2} \Big) . $$ {#eq:jll-hoeffding}
-
-For 100 tosses of a fair coin, with $S$ the number of heads, $\sum_i (b_i - a_i)^2 = 100$, and the two tails give
-$$ P(\lvert S - 50 \rvert \ge 10) \le 2 e^{-2 \cdot 100/100} = 2 e^{-2} = 0.271 . $$
-This is the bound of @fig:jll-subgaussian at $s = 2$, since 10 heads are two standard deviations.
 
 ## One row of a projection
 
