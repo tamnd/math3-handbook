@@ -1,7 +1,7 @@
 ---
 title: Nội tại và ngoại tại
 source: content/G3-curves-and-surfaces/07-theorema-egregium/06-egr-intrinsic.md
-source_hash: "316df15b"
+source_hash: "1c9f638d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Theorema Egregium chia các đại lượng của một mặt thành hai loại.
 
 ::: definition def:egr-intrinsic (Tính chất nội tại)
 Giả sử với mỗi mặt chính quy có cho một đại lượng, dưới dạng một hàm trên mặt hay một số cho mỗi miền. Nó là một **tính chất nội tại** khi mọi phép đẳng cự địa phương đều giữ nguyên nó. Tức là, nếu $\boldsymbol{\varphi} \colon V \to \bar S$ là một phép đẳng cự địa phương, thì đại lượng của $\bar S$ tại $\boldsymbol{\varphi}(\mathbf{p})$ bằng đại lượng của $S$ tại $\mathbf{p}$. Một đại lượng không nội tại là [ngoại tại]{.idx}.
+:::
+
+::: lean def:egr-intrinsic
 :::
 
 Theo @thm:ffm-isometry-criterion một phép đẳng cự địa phương là một ánh xạ giữ nguyên $E$, $F$, $G$ trong các bản đồ tương ứng. Vậy một đại lượng là nội tại khi có một quy tắc tính nó trong mỗi bản đồ từ $E$, $F$, $G$ và các đạo hàm của chúng, và quy tắc đó như nhau cho mọi mặt. Độ dài của đường cong, góc giữa các đường cong và diện tích của các miền là nội tại theo Chương 4. Các ký hiệu Christoffel của một bản đồ là nội tại theo @prop:egr-christoffel-formulas, và độ cong Gauss là nội tại theo @thm:egr-theorema-egregium. Để chứng minh một đại lượng là ngoại tại, chỉ cần một cặp mặt đẳng cự địa phương trên đó nó khác nhau. Mặt phẳng và mặt trụ là một cặp như thế cho pháp tuyến $\mathbf{N}$, các độ cong chính và độ cong trung bình.
@@ -42,6 +45,9 @@ Các đại lượng nội tại chỉ cần $E$, $F$, $G$. Vậy ta có thể �
 
 ::: definition def:egr-abstract-metric (Mặt trừu tượng)
 Một **mặt trừu tượng** được cho bởi một mêtric là một tập mở $U \subseteq \mathbb{R}^2$ cùng với ba hàm trơn $E$, $F$, $G$ trên $U$ sao cho $E > 0$ và $EG - F^2 > 0$. Ta viết mêtric là $ds^2 = E\,du^2 + 2F\,du\,dv + G\,dv^2$. Độ dài của một đường cong $\mathbf{c}(t) = (u(t), v(t))$, góc giữa hai đường cong và diện tích của một miền được cho bởi các công thức của Chương 4. Các ký hiệu Christoffel được cho bởi @eq:egr-christoffel-systems, và độ cong Gauss bởi @eq:egr-brioschi.
+:::
+
+::: lean def:egr-abstract-metric
 :::
 
 Một mặt chính quy với một bản đồ $\mathbf{x} \colon U \to S$ cho một mặt trừu tượng trên $U$, và hai mặt này có cùng các đại lượng nội tại. Một mặt trừu tượng không nhất thiết đến từ một mặt trong không gian. Khi nó đến từ một mặt như thế, bản đồ $\mathbf{x}$ với $\mathbf{x}_u \cdot \mathbf{x}_u = E$, $\mathbf{x}_u \cdot \mathbf{x}_v = F$, $\mathbf{x}_v \cdot \mathbf{x}_v = G$ là một ánh xạ đẳng cự của mêtric vào $\mathbb{R}^3$. Định lý Bonnet cho biết khi nào một ánh xạ như thế tồn tại với cả một dạng cơ bản thứ hai cho trước. Sau đây là ba mặt trừu tượng mà phần còn lại của cuốn sách dùng đến.

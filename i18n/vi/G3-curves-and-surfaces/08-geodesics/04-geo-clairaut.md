@@ -1,7 +1,7 @@
 ---
 title: Đường trắc địa trên mặt tròn xoay
 source: content/G3-curves-and-surfaces/08-geodesics/04-geo-clairaut.md
-source_hash: "5d1616ad"
+source_hash: "51fe02bf"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ $$ 2\varphi\varphi' v'\,u'^2 + 2\varphi^2 u'u'' + G' v'^3 + 2G\,v'v'' = 0 . $$
 Theo phương trình thứ nhất, $\varphi^2 u'' = -2\varphi\varphi'\,u'v'$, nên số hạng thứ hai là $-4\varphi\varphi'\,u'^2 v'$, và
 $$ 2G\,v' \Big( v'' - \frac{\varphi\varphi'}{G}\,u'^2 + \frac{G'}{2G}\,v'^2 \Big) = 0 . $$
 Biểu thức trong ngoặc là vế trái của phương trình thứ hai. Vậy phương trình thứ hai đúng ở nơi $v' \ne 0$. Nếu $v' = 0$ trên một khoảng thì trên đó đường cong là một vĩ tuyến. Nếu không, các điểm có $v' \ne 0$ là trù mật, và do tính liên tục phương trình thứ hai đúng ở mọi nơi.
+:::
+
+::: lean thm:geo-clairaut
 :::
 
 Một kinh tuyến có $u' = 0$, nên $c = 0$. Một vĩ tuyến $v = v_0$ có tốc độ đơn vị có $\theta = 0$ và $c = \varphi(v_0)$, là hằng số, nhưng nó chỉ là đường trắc địa khi $\varphi'(v_0) = 0$, như @eq:geo-kg-lines đã chỉ ra. Đó là lý do chiều ngược lại loại trừ các vĩ tuyến. Trên mặt trụ $r = 1$, và hệ thức Clairaut nói rằng $\theta$ là hằng số: các đường trắc địa là các đường đinh ốc của @prop:geo-cylinder.

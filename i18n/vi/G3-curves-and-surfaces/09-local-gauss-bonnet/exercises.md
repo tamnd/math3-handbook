@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/exercises.md
-source_hash: "e4725311"
+source_hash: "4abce25f"
 translator: agent
 reviewed_by: ""
 ---
@@ -124,4 +124,7 @@ example (A B C : EuclideanSpace ℝ (Fin 2)) (hAB : A ≠ B) (hBC : B ≠ C) (hC
     (Real.pi - ∠ C A B) + (Real.pi - ∠ A B C) + (Real.pi - ∠ B C A) = 2 * Real.pi := by
   sorry
 ```
+:::
+
+::: lean exr:lgb-lean
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/exercises.md
-source_hash: "a5b58d60"
+source_hash: "9c05c51d"
 translator: agent
 reviewed_by: ""
 ---
@@ -149,4 +149,7 @@ example (a z : ℝ) (ha : a ≠ 0) :
 ```
 
 Phần thứ nhất là $\rho\rho''$ viết ra đầy đủ, vì $\rho'' = \cosh(z/a)/a$. Mathlib cũng có các hàm điều hòa dưới dạng `InnerProductSpace.HarmonicOnNhd`. Một phát biểu của @thm:msf-harmonic trong Mathlib cần gì ngoài điều này?
+:::
+
+::: lean exr:msf-lean
 :::

@@ -58,10 +58,16 @@ Then $\mathbf{x}(U_1) = \mathbf{y}(V_1)$, which is open in $S$ because $\mathbf{
 Let $A$ be an open set of a regular surface $S$. A function $f \colon A \to \mathbb{R}$ is a **smooth function on the surface** when for each chart $\mathbf{x} \colon U \to S$ the function $f \circ \mathbf{x}$ is smooth on the open set $\mathbf{x}^{-1}(A)$.
 :::
 
+::: lean def:rsf-smooth-function
+:::
+
 By @thm:rsf-change-of-parameters it suffices to check one chart around each point: if $\mathbf{y}$ is another chart, then $f \circ \mathbf{y} = (f \circ \mathbf{x}) \circ \mathbf{h}$ near the point, a composition of smooth maps. If $f$ is the restriction to $A$ of a smooth function $\tilde f$ on an open set of $\mathbb{R}^3$, then $f \circ \mathbf{x} = \tilde f \circ \mathbf{x}$ is smooth. So the coordinate functions $x$, $y$, $z$, the height and the distance from a point outside $S$ are smooth functions on $S$. Conversely, @lem:rsf-smooth-inverse shows that a smooth $f$ is near each point the restriction of the smooth function $(f \circ \mathbf{x}) \circ \mathbf{G}$.
 
 ::: definition def:rsf-smooth-map (Smooth map between surfaces)
 Let $S_1$ and $S_2$ be regular surfaces and $A$ open in $S_1$. A continuous map $\boldsymbol{\varphi} \colon A \to S_2$ is a **smooth map of surfaces** when for each chart $\mathbf{x}$ of $S_1$ and each chart $\mathbf{y}$ of $S_2$ the map $\mathbf{y}^{-1} \circ \boldsymbol{\varphi} \circ \mathbf{x}$ is smooth where it is defined. It is a **surface diffeomorphism** when it is a bijection of $A$ onto an open set of $S_2$ and its inverse is smooth too.
+:::
+
+::: lean def:rsf-smooth-map
 :::
 
 The map $\mathbf{y}^{-1} \circ \boldsymbol{\varphi} \circ \mathbf{x}$ is the [local representation]{.idx} of $\boldsymbol{\varphi}$. It is defined on an open set of $\mathbb{R}^2$, because $\boldsymbol{\varphi}$ is continuous. Again one pair of charts around each point suffices. As for functions, let $\boldsymbol{\Phi}$ be a smooth map of an open set of $\mathbb{R}^3$ into $\mathbb{R}^3$ that maps $S_1$ into $S_2$. Its restriction to $S_1$ is smooth, since near each point $\mathbf{y}^{-1} \circ \boldsymbol{\Phi} \circ \mathbf{x} = \mathbf{G} \circ \boldsymbol{\Phi} \circ \mathbf{x}$.

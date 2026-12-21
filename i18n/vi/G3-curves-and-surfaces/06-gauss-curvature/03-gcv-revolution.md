@@ -1,7 +1,7 @@
 ---
 title: Mặt tròn xoay
 source: content/G3-curves-and-surfaces/06-gauss-curvature/03-gcv-revolution.md
-source_hash: "136a021d"
+source_hash: "1f1609ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Bên trái: đường cong sinh $\varphi(s) = 1.2 + 0.5\sin s$, $-\pi \le s \le 
 Cho $R = \mathbf{x}(Q)$ là một miền trong một bản đồ, như trong @def:ffm-area. **Độ cong toàn phần** của nó là
 $$ \iint_R K \, dA = \iint_Q K\,\sqrt{EG - F^2} \, du \, dv . $$
 Với một miền không nằm trong một bản đồ, và với một mặt compact, ta cắt nó dọc theo các đường cong thành những mảnh nằm trong một bản đồ, rồi cộng các tích phân của các mảnh.
+:::
+
+::: lean def:gcv-total-curvature
 :::
 
 Hàm dưới dấu tích phân là $K$ nhân với phần tử diện tích của @eq:ffm-area, nên độ cong toàn phần không phụ thuộc vào bản đồ hay vào cách cắt, như đối với diện tích. Với mặt của @prop:gcv-revolution trên $a \le v \le b$, phần tử diện tích là $\varphi\,du\,dv$, và

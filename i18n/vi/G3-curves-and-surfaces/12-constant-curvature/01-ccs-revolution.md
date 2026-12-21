@@ -1,7 +1,7 @@
 ---
 title: "Mặt tròn xoay có độ cong hằng"
 source: content/G3-curves-and-surfaces/12-constant-curvature/01-ccs-revolution.md
-source_hash: "53689c6e"
+source_hash: "d22d56b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ Các nghiệm của @eq:ccs-profile là $as + b$ với $K = 0$, và $\lvert a \r
 Trường hợp $A = B = 0$ không xảy ra, vì $\varphi > 0$.
 :::
 
+::: lean thm:ccs-revolution
+:::
+
 ## Độ cong 1 và độ cong 0
 
 Với $K = 1$ và $C = 1$ đường cong sinh là $(\cos s, \sin s)$, và $S$ là mặt cầu đơn vị bỏ đi hai cực. Với $C < 1$ ta có $\lvert \varphi' \rvert = C\lvert \sin s \rvert < 1$, và đường cong sinh trên $(-\pi/2, \pi/2)$ chạm tới trục ở cả hai đầu. Ở đó nó hợp với trục một góc khác không, vì $\boldsymbol{\beta}' = (\mp C, \sqrt{1 - C^2})$ tại $s = \pm\pi/2$. Mặt này là một [mặt hình con suốt]{.idx} với hai đỉnh giống đỉnh của một mặt nón. Với $C > 1$ đường cong sinh chỉ tồn tại nơi $\lvert \sin s \rvert \le 1/C$. Ở hai đầu $\psi' = 0$, nên mặt phẳng tiếp xúc nằm ngang, và đường cong sinh không thể kéo dài tiếp với $\lvert \varphi' \rvert \le 1$. Mặt này là một [mặt phình]{.idx}, một cái thùng giữa hai đường tròn bán kính $\sqrt{C^2 - 1}$. @fig:ccs-revolution cho thấy một mặt hình con suốt và một mặt phình. Chỉ $C = 1$ cho một mặt compact không có đỉnh hay cạnh, và định lý Liebmann trong @sec:ccs-liebmann nói rằng đây không phải là tình cờ.
@@ -66,6 +69,9 @@ $$ \boldsymbol{\beta}(v) = \Big( \sin v, \ \cos v + \log\tan\frac{v}{2} \Big) , 
 trong mặt phẳng $xz$. **Mặt giả cầu** là mặt tròn xoay sinh bởi phần của nó với $\pi/2 < v < \pi$ quanh trục $z$.
 :::
 
+::: lean def:ccs-pseudosphere
+:::
+
 Đường tractrix có $\boldsymbol{\beta}(\pi/2) = (1, 0)$ và $\boldsymbol{\beta}(\pi - v) = (x, -z)$ khi $\boldsymbol{\beta}(v) = (x, z)$. Vậy hai nửa của nó là ảnh gương của nhau qua trục $x$. Vận tốc của nó là
 $$ \boldsymbol{\beta}'(v) = \Big( \cos v, \ -\sin v + \frac{1}{\sin v} \Big) = \frac{\cos v}{\sin v}\,(\sin v, \cos v) , $$
 bằng $\mathbf{0}$ tại $v = \pi/2$, nơi đường cong có một điểm lùi. Tên gọi đến từ chữ Latin *trahere*, nghĩa là kéo. Một vật nặng buộc vào một sợi dây dài $1$ trong mặt phẳng, bị kéo bởi một bàn tay đi dọc theo trục $z$, di chuyển dọc theo một đường tractrix, vì sợi dây luôn tiếp xúc với quỹ đạo của nó. @fig:ccs-tractrix cho thấy tính chất này.
@@ -78,6 +84,9 @@ bằng $\mathbf{0}$ tại $v = \pi/2$, nơi đường cong có một điểm lù
 ::: proof
 1. Tiếp tuyến là $\boldsymbol{\beta}(v) + \lambda\,(\sin v, \cos v)$. Nó gặp trục $x = 0$ tại $\lambda = -1$, và $(\sin v, \cos v)$ là một vectơ đơn vị.
 2. Với $\pi/2 < v < \pi$, $\lVert \boldsymbol{\beta}' \rVert = -\cos v/\sin v = ds/dv$. Vậy $s$ tăng theo $v$, từ $0$ tại $v = \pi/2$ tới $\infty$ tại $v = \pi$, và nó là một độ dài cung. Khi đó $\varphi = \sin v = e^{-s}$, và $K = -\varphi''/\varphi = -1$ theo @prop:gcv-revolution.
+:::
+
+::: lean prop:ccs-pseudosphere
 :::
 
 ::: figure fig:ccs-tractrix {fig=g3-ccs-tractrix width=0.8}

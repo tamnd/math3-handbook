@@ -45,6 +45,9 @@ Schmidt's comparison circle. The curve lies between the lines $x = \pm r$ and to
 The [isoperimetric ratio]{.idx} of a simple closed curve with length $L$ that bounds the area $A$ is $Q = 4\pi A/L^2$.
 :::
 
+::: lean def:gpc-isoperimetric-ratio
+:::
+
 The ratio does not change under rigid motions and scalings. By @thm:gpc-isoperimetric, $0 < Q \le 1$, and $Q = 1$ only for a circle. So $Q$ measures how round a curve is. The square of side $1$ has $Q = 4\pi/16 = \pi/4 \approx 0.785$. The inequality $L^2 \ge 4\pi A$ of @thm:gpc-isoperimetric is the **isoperimetric inequality** of the plane. @fig:gpc-polygons shows the ratios of the regular polygons.
 
 ::: proposition prop:gpc-polygons (Regular polygons)
@@ -57,6 +60,9 @@ The ratio increases with $n$ and tends to $1$.
 Take the regular $n$-gon inscribed in the unit circle. It consists of $n$ triangles with two sides $1$ and the angle $2\pi/n$ between them. So $A = \frac{n}{2}\sin(2\pi/n) = n\sin(\pi/n)\cos(\pi/n)$, and each side has the length $2\sin(\pi/n)$, so $L = 2n\sin(\pi/n)$. Then $Q_n = 4\pi n \sin\cos/(4n^2\sin^2) = \pi/(n\tan(\pi/n))$.
 
 Put $x = \pi/n$, so that $Q_n = x/\tan x$ with $0 < x \le \pi/3$. The function $g(x) = \tan x/x$ has the derivative $(x - \sin x\cos x)/(x^2\cos^2 x)$, which is positive since $\sin 2x < 2x$. So $g$ increases, and $Q_n = 1/g(\pi/n)$ increases with $n$. As $x \to 0$, $\tan x/x \to 1$.
+:::
+
+::: lean prop:gpc-polygons
 :::
 
 ::: figure fig:gpc-polygons {fig=g3-gpc-polygons width=1.0}

@@ -11,6 +11,9 @@ Let $\mathcal{T}$ be a triangulation of a regular region $R$ with $V$ vertices, 
 $$ \chi(\mathcal{T}) = V - E + F . $$ {#eq:ggb-chi}
 :::
 
+::: lean def:ggb-euler-characteristic
+:::
+
 In @sec:ggb-consequences we prove that all triangulations of $R$ have the same Euler characteristic, and then we write $\chi(R)$. Until then the number belongs to the triangulation. Here are the values we know so far.
 
 ::: example ex:ggb-chi-values (First values)
@@ -48,6 +51,9 @@ We count what each move adds and removes.
 3. One new vertex. The edge $e$ becomes two edges, and the cut adds one more. One triangle is lost and two are new. So the changes are $+1$, $+2$ and $+1$, and $1 - 2 + 1 = 0$.
 
 The last claim follows by induction on the number of moves.
+:::
+
+::: lean thm:ggb-refinement
 :::
 
 The theorem assumes that the new edges can be chosen so that $\mathcal{T}'$ is a triangulation. In a chart in which the triangle is convex, straight segments do this.

@@ -1,0 +1,13 @@
+key: tian2014
+type: article
+authors: [Ye Tian]
+title: "Congruent numbers and Heegner points"
+journal: Cambridge Journal of Mathematics
+volume: 2
+number: 1
+year: 2014
+pages: 117-161
+doi: 10.4310/CJM.2014.v2.n1.a4
+url: https://arxiv.org/abs/1210.8231
+open: true
+note: "Proves by Heegner points that for every k >= 1 and each class 5, 6, 7 modulo 8 there are infinitely many squarefree congruent numbers in the class with exactly k odd prime factors."

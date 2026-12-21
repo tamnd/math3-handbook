@@ -1,7 +1,7 @@
 ---
 title: Bất đẳng thức đẳng chu
 source: content/G3-curves-and-surfaces/02-global-plane-curves/05-gpc-isoperimetric.md
-source_hash: "929e5c11"
+source_hash: "5ca88413"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ nên $\boldsymbol{\beta}$ nằm trên một đường tròn. Vì nó đơn và �
 [Tỉ số đẳng chu]{.idx} của một đường cong đóng đơn có độ dài $L$ bao một diện tích $A$ là $Q = 4\pi A/L^2$.
 :::
 
+::: lean def:gpc-isoperimetric-ratio
+:::
+
 Tỉ số này không đổi qua các phép dời hình và các phép vị tự. Theo @thm:gpc-isoperimetric, $0 < Q \le 1$, và $Q = 1$ chỉ với đường tròn. Vậy $Q$ đo mức độ tròn của một đường cong. Hình vuông cạnh $1$ có $Q = 4\pi/16 = \pi/4 \approx 0.785$. Bất đẳng thức $L^2 \ge 4\pi A$ của @thm:gpc-isoperimetric là **bất đẳng thức đẳng chu** của mặt phẳng. @fig:gpc-polygons cho thấy tỉ số của các đa giác đều.
 
 ::: proposition prop:gpc-polygons (Đa giác đều)
@@ -61,6 +64,9 @@ Tỉ số này tăng theo $n$ và dần tới $1$.
 Lấy đa giác đều $n$ cạnh nội tiếp đường tròn đơn vị. Nó gồm $n$ tam giác có hai cạnh bằng $1$ và góc giữa chúng là $2\pi/n$. Vậy $A = \frac{n}{2}\sin(2\pi/n) = n\sin(\pi/n)\cos(\pi/n)$, và mỗi cạnh có độ dài $2\sin(\pi/n)$, nên $L = 2n\sin(\pi/n)$. Khi đó $Q_n = 4\pi n \sin\cos/(4n^2\sin^2) = \pi/(n\tan(\pi/n))$.
 
 Đặt $x = \pi/n$, để $Q_n = x/\tan x$ với $0 < x \le \pi/3$. Hàm $g(x) = \tan x/x$ có đạo hàm $(x - \sin x\cos x)/(x^2\cos^2 x)$, dương vì $\sin 2x < 2x$. Vậy $g$ tăng, và $Q_n = 1/g(\pi/n)$ tăng theo $n$. Khi $x \to 0$, $\tan x/x \to 1$.
+:::
+
+::: lean prop:gpc-polygons
 :::
 
 ::: figure fig:gpc-polygons {fig=g3-gpc-polygons width=1.0}

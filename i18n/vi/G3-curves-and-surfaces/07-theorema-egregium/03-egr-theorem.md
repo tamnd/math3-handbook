@@ -1,7 +1,7 @@
 ---
 title: Theorema Egregium
 source: content/G3-curves-and-surfaces/07-theorema-egregium/03-egr-theorem.md
-source_hash: "878127b9"
+source_hash: "dee701ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,6 +59,9 @@ $$ K = -\frac{1}{2EG} \left[ E_{vv} + G_{uu} - \frac{E_v^2}{2E} - \frac{E_vG_v}{
 Mặt khác, đặt $W = \sqrt{EG}$. Khi đó $W_v/W = \frac12(E_v/E + G_v/G)$, nên $(E_v/W)_v = \frac1W\big(E_{vv} - \frac{E_v^2}{2E} - \frac{E_vG_v}{2G}\big)$. Tương tự $(G_u/W)_u = \frac1W\big(G_{uu} - \frac{E_uG_u}{2E} - \frac{G_u^2}{2G}\big)$. Tổng của chúng nhân với $-1/(2W)$ là biểu thức trong ngoặc ở trên nhân với $-1/(2EG)$.
 :::
 
+::: lean thm:egr-orthogonal
+:::
+
 ::: theorem thm:egr-isothermal (K trong tọa độ đẳng nhiệt)
 Nếu $E = G = \lambda$ và $F = 0$, thì
 $$ K = -\frac{\Delta (\log\lambda)}{2\lambda} , \qquad \Delta = \frac{\partial^2}{\partial u^2} + \frac{\partial^2}{\partial v^2} . $$ {#eq:egr-isothermal}
@@ -66,6 +69,9 @@ $$ K = -\frac{\Delta (\log\lambda)}{2\lambda} , \qquad \Delta = \frac{\partial^2
 
 ::: proof
 Ở đây $\sqrt{EG} = \lambda$, $E_v/\lambda = (\log\lambda)_v$ và $G_u/\lambda = (\log\lambda)_u$. Vậy @eq:egr-orthogonal là $K = -\frac{1}{2\lambda}\big( (\log\lambda)_{vv} + (\log\lambda)_{uu} \big)$.
+:::
+
+::: lean thm:egr-isothermal
 :::
 
 Theo @thm:ffm-isothermal-existence mỗi điểm có một bản đồ với tọa độ đẳng nhiệt, nên công thức [[laplacian|toán tử Laplace]] áp dụng được trên mọi mặt. Đặc biệt, một bản đồ đẳng nhiệt có $K = 0$ đúng tại những nơi $\log\lambda$ thỏa mãn $\Delta(\log\lambda) = 0$, nên các mêtric dẹt trong số chúng đến từ các [[harmonic-function|hàm điều hòa]].
@@ -86,6 +92,9 @@ Công thức Brioschi cho một thuật toán chỉ cần mêtric. Nó cần cá
 1. Tính $E$, $F$, $G$ tại chín điểm $(u + ih, v + jh)$ với $i, j \in \{ -1, 0, 1 \}$.
 2. Tính các đạo hàm cấp một bằng sai phân trung tâm, và $E_{vv}$, $G_{uu}$ và $F_{uv}$ bằng các sai phân cấp hai $(a_{+} - 2a_0 + a_{-})/h^2$ và $(a_{++} - a_{+-} - a_{-+} + a_{--})/(4h^2)$.
 3. Trả về giá trị của @eq:egr-brioschi.
+:::
+
+::: lean alg:egr-brioschi
 :::
 
 ```go file=examples/G3/surface/intrinsic.go region=brioschi

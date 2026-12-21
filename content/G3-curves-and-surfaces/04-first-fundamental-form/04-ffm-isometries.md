@@ -12,10 +12,16 @@ $$ \langle d\boldsymbol{\varphi}_{\mathbf{p}}(\mathbf{w}_1), \, d\boldsymbol{\va
 for all $\mathbf{p} \in S$ and $\mathbf{w}_1, \mathbf{w}_2 \in T_{\mathbf{p}}S$. Then $S$ and $\bar S$ are [isometric]{.idx}.
 :::
 
+::: lean def:ffm-isometry
+:::
+
 By the polarization identity of @sec:ffm-definition, @eq:ffm-isometry holds exactly when $\lVert d\boldsymbol{\varphi}_{\mathbf{p}}(\mathbf{w}) \rVert = \lVert \mathbf{w} \rVert$ for all $\mathbf{w}$. The restriction of a rigid motion of $\mathbb{R}^3$ to $S$ is an isometry onto its image, since its differential is the restriction of an [[orthogonal-matrix|orthogonal matrix]]. The cylinder shows that there are other isometries, and that we need a local version.
 
 ::: definition def:ffm-local-isometry (Local isometry)
 A smooth map $\boldsymbol{\varphi} \colon V \to \bar S$ of an open set $V \subseteq S$ is a **local isometry** if @eq:ffm-isometry holds for all $\mathbf{p} \in V$. The surface $S$ is **locally isometric** to $\bar S$ if each point of $S$ has an open neighbourhood $V$ with a local isometry $\boldsymbol{\varphi} \colon V \to \bar S$.
+:::
+
+::: lean def:ffm-local-isometry
 :::
 
 A linear map that keeps lengths is one to one. So the differential of a local isometry is an isomorphism at each point, and by @thm:rsf-inverse-function each point has an open neighbourhood that the map takes diffeomorphically onto an open set of $\bar S$. On this neighbourhood it is an isometry. A local isometry keeps the length of each curve, since $\lVert (\boldsymbol{\varphi} \circ \boldsymbol{\alpha})' \rVert = \lVert d\boldsymbol{\varphi}(\boldsymbol{\alpha}') \rVert = \lVert \boldsymbol{\alpha}' \rVert$ in @def:ffm-length. It keeps the angles of curves as well, by @eq:ffm-angle.
@@ -68,6 +74,9 @@ $$ \mathbf{h}_u = (\sinh v\cos u, \ \sinh v\sin u, \ 1) = \mathbf{c}_v , \qquad 
 Let $a = \cos t$ and $b = \sin t$. Then $\mathbf{x}_u = a\,\mathbf{c}_u + b\,\mathbf{c}_v$ and $\mathbf{x}_v = a\,\mathbf{c}_v - b\,\mathbf{c}_u$. The catenoid has $\lVert \mathbf{c}_u \rVert^2 = \lVert \mathbf{c}_v \rVert^2 = \cosh^2 v$ and $\langle \mathbf{c}_u, \mathbf{c}_v \rangle = 0$. So
 $$ E = (a^2 + b^2)\cosh^2 v , \qquad F = (ab - ab) \cosh^2 v = 0 , \qquad G = (a^2 + b^2)\cosh^2 v , $$
 and $a^2 + b^2 = 1$. Then $EG - F^2 = \cosh^4 v > 0$, so $\mathbf{x}_t$ is regular by @eq:ffm-gram.
+:::
+
+::: lean prop:ffm-helicoid-catenoid
 :::
 
 @fig:ffm-helicoid-catenoid shows five surfaces of the family. The point $\mathbf{x}_t(u, v)$ moves on an ellipse from $\mathbf{c}(u, v)$ to $\mathbf{h}(u, v)$ as $t$ runs from $0$ to $\pi/2$. The parameters $0 < u < 2\pi$ give the catenoid minus a meridian and one turn of the helicoid. In between, the closed parallels of the catenoid open up, and the meridians twist into the straight lines of the helicoid. Chapter 11 shows that all the surfaces of the family are minimal surfaces.

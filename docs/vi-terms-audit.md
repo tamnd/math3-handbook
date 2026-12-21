@@ -1921,6 +1921,25 @@ N7 Chapter 8 (adjoints and the spectrum of a bounded operator) chose these words
 | up to rounding; discretize | sai khác một sai số làm tròn; rời rạc hóa |
 | minor axis; filled ellipse; flat (ellipse) | trục nhỏ; hình elip đặc; suy biến |
 
+N7 Chapter 9 (compact operators and the Fredholm alternative) chose these words. The registry gives toán tử compact, toán tử hạng hữu hạn, định lý Schauder về toán tử liên hợp, lý thuyết Riesz-Schauder, định lý luân phiên Fredholm, toán tử Fredholm, chỉ số của toán tử Fredholm and định lý điểm bất động Schauder. As in N7 Chapters 3 to 8, range is ảnh and kernel (of an operator) is hạt nhân, while the kernel of an integral operator is nhân.
+
+| English | Vietnamese |
+|---|---|
+| cokernel; codimension; annihilator | đối hạt nhân; đối chiều; linh hóa tử |
+| degenerate kernel; symmetric kernel; transposed equation | nhân suy biến; nhân đối xứng; phương trình chuyển vị |
+| exceptional value (of $\lambda$) | giá trị ngoại lệ |
+| quadrature rule; trapezoid rule; Gauss rule; nodes; weights | công thức cầu phương; công thức hình thang; công thức Gauss; nút; trọng số |
+| chain (of kernels, of ranges); stops | xích; dừng |
+| almost orthogonal elements (Riesz lemma) | các phần tử gần trực giao |
+| invariant subspace problem | bài toán không gian con bất biến |
+| completely continuous | hoàn toàn liên tục |
+| rank-nullity theorem; inclusion map | định lý hạng và số khuyết; phép bao hàm |
+| $\varepsilon$-net; standard simplex; convex hull | $\varepsilon$-lưới; đơn hình chuẩn; bao lồi |
+| perturbation (small, compact) | nhiễu (nhỏ, compact) |
+| locally constant (index) | hằng địa phương |
+| telescopes (a sum) | rút gọn liên tiếp |
+| principal minor | định thức con chính |
+
 ### 5.10 Probabilistic method (D4)
 
 The vi text of the D4 front and back matter chose these words, with the P1, P3, D3 and F2 words where they exist. The D4 chapters will make many of these words concepts, and then the registry term rules.

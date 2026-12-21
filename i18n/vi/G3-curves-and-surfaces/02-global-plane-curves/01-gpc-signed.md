@@ -1,7 +1,7 @@
 ---
 title: Độ cong có dấu và hàm góc
 source: content/G3-curves-and-surfaces/02-global-plane-curves/01-gpc-signed.md
-source_hash: "6a64a725"
+source_hash: "2b5a9eac"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cho $\boldsymbol{\beta}$ là một đường cong phẳng tốc độ đơn vị
 ::: definition def:gpc-signed-curvature (Độ cong có dấu)
 **Độ cong có dấu** của một đường cong phẳng tốc độ đơn vị $\boldsymbol{\beta}$ thuộc lớp $C^2$ là hàm $\kappa_s$ với
 $$ \mathbf{T}'(s) = \kappa_s(s)\, J\mathbf{T}(s) , \qquad \text{tức là,} \qquad \kappa_s = \mathbf{T}' \cdot J\mathbf{T} = \det(\mathbf{T}, \mathbf{T}') . $$ {#eq:gpc-signed}
+:::
+
+::: lean def:gpc-signed-curvature
 :::
 
 Độ cong là $\kappa = \lVert \mathbf{T}' \rVert = \lvert \kappa_s \rvert$. Dấu cho biết đường cong quay về phía nào: $\kappa_s > 0$ ở chỗ nó quay sang trái, ngược chiều kim đồng hồ, và $\kappa_s < 0$ ở chỗ nó quay sang phải. Cuốn N2 viết $k$ cho hàm này (@eq:cur-signed-curvature). Ở chỗ $\kappa_s \ne 0$, pháp tuyến chính là $\mathbf{N} = \pm J\mathbf{T}$ với dấu của $\kappa_s$. Pháp tuyến $J\mathbf{T}$ liên tục ở mọi nơi, kể cả ở chỗ đường cong có một điểm uốn và $\mathbf{N}$ nhảy.
@@ -52,6 +55,9 @@ Vectơ tiếp tuyến đơn vị của một đường cong phẳng là một đ
 Cho $K \subseteq \mathbb{R}^m$ và cho $\boldsymbol{\varphi} : K \to S^1$ liên tục. Một **hàm góc** của $\boldsymbol{\varphi}$ là một hàm liên tục $\theta : K \to \mathbb{R}$ với $\boldsymbol{\varphi}(\mathbf{p}) = \mathbf{e}(\theta(\mathbf{p}))$ với mọi $\mathbf{p} \in K$. Một hàm góc của một đường cong phẳng chính quy là một hàm góc của vectơ tiếp tuyến đơn vị của nó.
 :::
 
+::: lean def:gpc-angle-function
+:::
+
 Chứng minh sự tồn tại của hàm góc dùng một sự kiện nhỏ về hai vectơ đơn vị $\mathbf{u}$ và $\mathbf{w}$ với $\mathbf{u} \cdot \mathbf{w} > 0$. Đặt
 $$ \operatorname{ang}(\mathbf{u}, \mathbf{w}) = \arcsin \det(\mathbf{u}, \mathbf{w}) \in (-\pi/2, \pi/2) . $$ {#eq:gpc-ang}
 Các vectơ $\mathbf{u}$ và $J\mathbf{u}$ tạo thành một cơ sở trực chuẩn, và $\mathbf{w} = (\mathbf{u} \cdot \mathbf{w})\mathbf{u} + \det(\mathbf{u}, \mathbf{w})\,J\mathbf{u}$. Với $\delta = \operatorname{ang}(\mathbf{u}, \mathbf{w})$, hệ số thứ hai là $\sin\delta$, và hệ số thứ nhất là căn dương $\cos\delta$ của $1 - \sin^2\delta$. Vì $\mathbf{e}(\alpha + \delta) = \cos\delta\,\mathbf{e}(\alpha) + \sin\delta\,J\mathbf{e}(\alpha)$ nên ta được
@@ -70,6 +76,9 @@ $$ \theta(\mathbf{p}) = \theta_0 + \sum_{k=1}^{n} \operatorname{ang}\big(\boldsy
 Theo @eq:gpc-ang-step và quy nạp theo $k$, $\boldsymbol{\varphi}(\mathbf{p}_k) = \mathbf{e}(\theta_0 + \text{tổng } k \text{ số hạng đầu})$, nên $\boldsymbol{\varphi}(\mathbf{p}) = \mathbf{e}(\theta(\mathbf{p}))$. Mỗi $\mathbf{p}_k$ phụ thuộc liên tục vào $\mathbf{p}$, và mỗi cặp giá trị kề nhau có tích vô hướng dương, nên mỗi số hạng liên tục theo $\mathbf{p}$. Với $\mathbf{p} = \mathbf{p}_0$ mọi số hạng đều bằng $\operatorname{ang}(\mathbf{u}, \mathbf{u}) = 0$, nên $\theta(\mathbf{p}_0) = \theta_0$.
 :::
 
+::: lean thm:gpc-lifting
+:::
+
 Với một đường cong chính quy trên $[a, b]$ ta dùng định lý với $K = [a, b]$. Hai hàm góc của cùng một đường cong sai khác nhau một hằng số $2\pi k$, vì theo tính duy nhất mỗi hàm được xác định bởi giá trị của nó tại $a$. Trên một khoảng mở, hàm góc cũng tồn tại: dựng chúng trên một dãy tăng các khoảng compact, và chúng trùng nhau theo tính duy nhất. @sec:gpc-rotation-index dùng định lý trên một hình chữ nhật, và @sec:gpc-turning-tangents dùng nó trên một tam giác.
 
 ::: proposition prop:gpc-angle-derivative (Góc thay đổi với tốc độ bằng độ cong)
@@ -78,6 +87,9 @@ Cho $\boldsymbol{\beta}$ là một đường cong phẳng tốc độ đơn vị
 
 ::: proof
 Cố định $s_1$. Với $s$ gần $s_1$, $\mathbf{T}(s_1) \cdot \mathbf{T}(s) > 0$, và $\theta(s_1) + \operatorname{ang}(\mathbf{T}(s_1), \mathbf{T}(s))$ là một hàm góc ở đó theo @eq:gpc-ang-step. Nó trùng với $\theta$ tại $s_1$, nên theo tính duy nhất nó bằng $\theta$ gần $s_1$. Hàm arcsin có đạo hàm $1/\sqrt{1 - y^2}$, và $\det(\mathbf{T}(s_1), \mathbf{T}(s)) = 0$ tại $s = s_1$. Vậy $\theta'(s_1) = \det(\mathbf{T}(s_1), \mathbf{T}'(s_1)) = \kappa_s(s_1)$, và $\kappa_s$ liên tục.
+:::
+
+::: lean prop:gpc-angle-derivative
 :::
 
 ## Đường cong từ độ cong của nó
@@ -94,6 +106,9 @@ Khi đó $\boldsymbol{\beta}$ là một đường cong tốc độ đơn vị th
 Theo định lý cơ bản của giải tích, $\boldsymbol{\beta}' = \mathbf{e}(\theta)$, có độ dài $1$, và $\mathbf{T}' = \theta'\,J\mathbf{e}(\theta) = \kappa\,J\mathbf{T}$. Vậy $\boldsymbol{\beta}$ có độ cong có dấu $\kappa$, và các giá trị tại $s_0$ là đúng.
 
 Cho $\tilde{\boldsymbol{\beta}}$ là một đường cong tốc độ đơn vị khác với độ cong có dấu $\kappa$, và cho $\tilde\theta$ là một hàm góc của nó. Theo @prop:gpc-angle-derivative, $\tilde\theta' = \kappa = \theta'$, nên $\tilde\theta = \theta + c$ với một hằng số $c$. Cho $R$ là phép quay góc $c$, để $R\,\mathbf{e}(\alpha) = \mathbf{e}(\alpha + c)$. Khi đó $\tilde{\mathbf{T}} = \mathbf{e}(\theta + c) = R\mathbf{T}$, nên $\tilde{\boldsymbol{\beta}} - R\boldsymbol{\beta}$ có đạo hàm $\mathbf{0}$ và là một hằng $\mathbf{b}$. Ánh xạ $\mathbf{x} \mapsto R\mathbf{x} + \mathbf{b}$ là một phép dời hình thuận (@def:scv-rigid-motion).
+:::
+
+::: lean thm:gpc-plane-fundamental
 :::
 
 ::: example ex:gpc-clothoid (Đường xoắn ốc Euler)

@@ -14,6 +14,9 @@ $$ L(\boldsymbol{\alpha}) = \int_a^b \lVert \boldsymbol{\alpha}'(t) \rVert \, dt
 with $E$, $F$, $G$ taken at $(u(t), v(t))$.
 :::
 
+::: lean def:ffm-length
+:::
+
 The first integral does not mention a chart, so the second one gives the same number in each chart that contains the curve. A curve that leaves the image of one chart is cut into pieces, and the lengths of the pieces are added. For a meridian $\theta = \theta_0$ of the sphere from latitude $\varphi_0$ to $\varphi_1$, @eq:ffm-sphere gives $\int_{\varphi_0}^{\varphi_1} \sqrt{G}\,d\varphi = \varphi_1 - \varphi_0$. For a parallel $\varphi = \varphi_0$ the length is $\cos\varphi_0$ times the change of longitude.
 
 ## Angles
@@ -62,6 +65,9 @@ Input: a chart $\mathbf{x}$, a curve $t \mapsto (u(t), v(t))$ on $[a, b]$, a num
 1. At a point $(u, v)$, compute $\mathbf{x}_u$ and $\mathbf{x}_v$ by central differences as in @alg:rsf-surface, and return $E = \mathbf{x}_u \cdot \mathbf{x}_u$, $F = \mathbf{x}_u \cdot \mathbf{x}_v$, $G = \mathbf{x}_v \cdot \mathbf{x}_v$.
 2. For the midpoints $t_i$ of $n$ equal steps of $[a, b]$, compute $u'(t_i)$, $v'(t_i)$ by central differences and the speed $\sqrt{E u'^2 + 2F u'v' + G v'^2}$.
 3. Return the sum of the speeds times $(b - a)/n$.
+:::
+
+::: lean alg:ffm-coefficients
 :::
 
 ```go file=examples/G3/surface/form.go region=coefficients

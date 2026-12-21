@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G3-curves-and-surfaces/12-constant-curvature/exercises.md
-source_hash: "f037588d"
+source_hash: "fce532a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -113,6 +113,9 @@ example (a b c d : ℝ) (ha : 0 < a) (ha' : a < Real.pi) (hb : 0 < b) (hb' : b <
 ```
 
 Chặn trên dùng những giả thiết nào, và chặn dưới dùng những giả thiết nào?
+:::
+
+::: lean exr:ccs-lean
 :::
 
 ::: exercise exr:ccs-minding-source {level=4 source=minding1839}

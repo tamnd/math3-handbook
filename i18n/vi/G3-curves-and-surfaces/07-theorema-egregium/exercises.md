@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G3-curves-and-surfaces/07-theorema-egregium/exercises.md
-source_hash: "d43dc51a"
+source_hash: "0817ab04"
 translator: agent
 reviewed_by: ""
 ---
@@ -160,4 +160,7 @@ example (E G Eu Ev Gu Gv Evv Guu : ℝ) :
       = -(Evv + Guu) * E * G / 2 + (Eu * Gu * G + Ev * Gv * E + Ev ^ 2 * G + Gu ^ 2 * E) / 4 := by
   sorry
 ```
+:::
+
+::: lean exr:egr-lean
 :::

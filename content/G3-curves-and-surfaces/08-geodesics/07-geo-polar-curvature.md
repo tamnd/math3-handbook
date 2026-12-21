@@ -37,6 +37,9 @@ $$ C(r) = 2\pi r - \frac{\pi}{3}\,K(\mathbf{p})\,r^3 + O(r^4) , \qquad K(\mathbf
 Integrate @eq:geo-g-taylor over $0 \le \theta \le 2\pi$ with $\rho = r$, and use @eq:geo-circle-length.
 :::
 
+::: lean thm:geo-circumference
+:::
+
 A bug on the surface can measure $K(\mathbf{p})$ with a rope. It walks the distance $r$ from $\mathbf{p}$ in all directions, marks the points, and measures the length of the closed curve through them. If the curve is shorter than $2\pi r$, the curvature is positive, and if it is longer, the curvature is negative. This is one more proof that $K$ is intrinsic, and it needs no chart. In the same way the area of the geodesic disc of radius $r$ is $\pi r^2 - \frac{\pi}{12}K(\mathbf{p})\,r^4 + O(r^5)$ (@exr:geo-area-proof). @fig:geo-circumference compares the three surfaces of constant curvature.
 
 ::: figure fig:geo-circumference {fig=g3-geo-circumference width=0.75}

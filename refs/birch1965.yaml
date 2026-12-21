@@ -1,0 +1,11 @@
+key: birch1965
+type: article
+authors: [B. J. Birch, H. P. F. Swinnerton-Dyer]
+title: "Notes on elliptic curves. II"
+journal: Journal für die reine und angewandte Mathematik
+volume: 218
+year: 1965
+pages: 79-108
+doi: 10.1515/crll.1965.218.79
+open: false
+note: Compares the products of N_p/p over the primes p <= X with the rank, for curves computed on EDSAC, and states the conjecture with the order of vanishing of L(E, s) at s = 1.

@@ -24,6 +24,9 @@ $$ -f = \langle \mathbf{N}_v, \mathbf{x}_u \rangle = a_{12}E + a_{22}F , \qquad 
 These four equations say $MA = -B$. The matrix $M$ is invertible, with $M^{-1} = \frac{1}{EG - F^2}\begin{pmatrix} G & -F \\ -F & E \end{pmatrix}$, and multiplying out $-M^{-1}B$ gives the four entries.
 :::
 
+::: lean thm:gmap-weingarten
+:::
+
 The matrix $M^{-1}B$ of $W_{\mathbf{p}}$ need not be symmetric. The map is self-adjoint all the same, for the inner product $M$ of the coordinates, as @thm:gmap-self-adjoint says.
 
 ## Principal curvatures in a chart
@@ -69,6 +72,9 @@ Input: a chart $\mathbf{x}$, a point $(u, v)$ and a step $h$.
 2. Compute $\mathbf{x}_{uu}$, $\mathbf{x}_{uv}$, $\mathbf{x}_{vv}$ by central differences with the step $h$, and $e$, $f$, $g$ by @eq:gmap-efg.
 3. Let $m = (eG - 2fF + gE)/(2(EG - F^2))$ and $d = (eg - f^2)/(EG - F^2)$, half the trace and the determinant of $M^{-1}B$. Return $k_{1,2} = m \pm \sqrt{\max(m^2 - d, 0)}$.
 4. For the direction of $k_1$, take the larger row $(r, s)$ of $B - k_1 M$; the solution of $(B - k_1M)\binom{a}{b} = \mathbf{0}$ is $(a, b) = (s, -r)$. At an umbilic both rows vanish and every direction is principal. Return $a\,\mathbf{x}_u + b\,\mathbf{x}_v$ scaled to length $1$, and its cross product with $\mathbf{N}$.
+:::
+
+::: lean alg:gmap-principal
 :::
 
 ```go file=examples/G3/surface/shape.go region=second

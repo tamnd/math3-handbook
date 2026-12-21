@@ -10,6 +10,9 @@ An ellipse bends always to the same side. A kidney-shaped curve bends to the lef
 A simple closed regular plane curve is a **convex curve** if, for each of its points, the curve lies in one of the two closed half planes bounded by the tangent line at that point.
 :::
 
+::: lean def:gpc-convex-curve
+:::
+
 A circle is convex, since the whole circle lies on the side of each tangent line where the centre is. For a curve $\boldsymbol{\beta}$ by arc length and a fixed parameter $s$, the signed distance from $\boldsymbol{\beta}(u)$ to the tangent line at $\boldsymbol{\beta}(s)$ is the [height function]{.idx}
 $$ h_s(u) = \big( \boldsymbol{\beta}(u) - \boldsymbol{\beta}(s) \big) \cdot J\mathbf{T}(s) . $$ {#eq:gpc-height}
 It has $h_s(s) = 0$, $h_s'(u) = \mathbf{T}(u) \cdot J\mathbf{T}(s)$, so $h_s'(s) = 0$, and $h_s''(s) = \mathbf{T}'(s) \cdot J\mathbf{T}(s) = \kappa_s(s)$. The curve is convex when, for each $s$, the function $h_s$ is either $\ge 0$ everywhere or $\le 0$ everywhere.
@@ -38,6 +41,9 @@ Left: an oval, with its tangent line at one point, and the whole curve on one si
 The **total curvature** of a closed regular curve $\boldsymbol{\beta}$ of class $C^2$ and length $L$, in the plane or in space, is $\int_0^L \kappa(s)\,ds$, where $\kappa \ge 0$ is its curvature.
 :::
 
+::: lean def:gpc-total-curvature
+:::
+
 For a plane curve, $\kappa = \lvert \kappa_s \rvert$, and the total curvature is the total turning of the tangent with every turn counted as positive.
 
 ::: corollary cor:gpc-plane-total (Total curvature of plane curves)
@@ -54,6 +60,9 @@ For a curve in space, the curvature has no sign and the rotation index has no me
 
 ::: definition def:gpc-tangent-indicatrix (Tangent indicatrix)
 The **tangent indicatrix** of a unit speed curve $\boldsymbol{\beta}$ in $\mathbb{R}^3$ is the curve $\mathbf{T} = \boldsymbol{\beta}'$ on the unit sphere $S^2$. @fig:gpc-indicatrix shows an example.
+:::
+
+::: lean def:gpc-tangent-indicatrix
 :::
 
 If $\boldsymbol{\beta}$ is closed and of class $C^2$, the indicatrix is a closed curve of class $C^1$, and its length is $\int_0^L \lVert \mathbf{T}' \rVert\,ds = \int_0^L \kappa\,ds$, the total curvature of $\boldsymbol{\beta}$. It may stop where $\kappa = 0$, so it need not be regular. The proof of Fenchel's theorem needs two facts about curves on the sphere.

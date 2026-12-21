@@ -20,6 +20,9 @@ $$ \langle \mathbf{x}_{uu}, \mathbf{x}_u \rangle = \langle \mathbf{x}_{uv}, \mat
 Together they give $\langle \mathbf{x}_{uu} + \mathbf{x}_{vv}, \mathbf{x}_u \rangle = 0$. In the same way $\langle \mathbf{x}_{uu} + \mathbf{x}_{vv}, \mathbf{x}_v \rangle = 0$. So $\Delta\mathbf{x}$ is a multiple of $N$, and the multiple is $\langle \Delta\mathbf{x}, N \rangle = e + g$. With $E = G = \lambda^2$ and $F = 0$, @eq:msf-mean says $H = (e + g)/(2\lambda^2)$. This gives @eq:msf-laplace. Since $\lambda \ne 0$, we have $H = 0$ exactly when $\Delta\mathbf{x} = \mathbf{0}$.
 :::
 
+::: lean thm:msf-harmonic
+:::
+
 The theorem gives a second proof that Enneper's surface is minimal: its coordinates $u - u^3/3 + uv^2$, $v - v^3/3 + vu^2$ and $u^2 - v^2$ are harmonic. It also gives the second part of the story of @prop:ffm-helicoid-catenoid.
 
 ::: example ex:msf-family (The family of the catenoid and the helicoid)

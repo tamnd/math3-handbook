@@ -1,7 +1,7 @@
 ---
 title: "Các dạng trong tọa độ"
 source: content/G3-curves-and-surfaces/05-gauss-map/06-gmap-coordinates.md
-source_hash: "00da90db"
+source_hash: "bb904d2c"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Lấy tích trong của @eq:gmap-weingarten với $\mathbf{x}_u$ và $\mathbf{x}
 $$ -e = \langle \mathbf{N}_u, \mathbf{x}_u \rangle = a_{11}E + a_{21}F , \qquad -f = \langle \mathbf{N}_u, \mathbf{x}_v \rangle = a_{11}F + a_{21}G , $$
 $$ -f = \langle \mathbf{N}_v, \mathbf{x}_u \rangle = a_{12}E + a_{22}F , \qquad -g = \langle \mathbf{N}_v, \mathbf{x}_v \rangle = a_{12}F + a_{22}G . $$
 Bốn phương trình này nói rằng $MA = -B$. Ma trận $M$ khả nghịch, với $M^{-1} = \frac{1}{EG - F^2}\begin{pmatrix} G & -F \\ -F & E \end{pmatrix}$, và nhân $-M^{-1}B$ ra ta được bốn phần tử.
+:::
+
+::: lean thm:gmap-weingarten
 :::
 
 Ma trận $M^{-1}B$ của $W_{\mathbf{p}}$ không nhất thiết đối xứng. Dù vậy ánh xạ vẫn tự liên hợp, đối với tích trong $M$ của các tọa độ, như @thm:gmap-self-adjoint đã nói.
@@ -73,6 +76,9 @@ Mặt xuyến với $A = 2$ và $R = 0.8$. Nửa ngoài, màu đậm, là elipti
 2. Tính $\mathbf{x}_{uu}$, $\mathbf{x}_{uv}$, $\mathbf{x}_{vv}$ bằng sai phân trung tâm với bước $h$, và $e$, $f$, $g$ theo @eq:gmap-efg.
 3. Đặt $m = (eG - 2fF + gE)/(2(EG - F^2))$ và $d = (eg - f^2)/(EG - F^2)$, tức nửa vết và định thức của $M^{-1}B$. Trả về $k_{1,2} = m \pm \sqrt{\max(m^2 - d, 0)}$.
 4. Với phương của $k_1$, lấy hàng $(r, s)$ lớn hơn của $B - k_1 M$; nghiệm của $(B - k_1M)\binom{a}{b} = \mathbf{0}$ là $(a, b) = (s, -r)$. Tại một điểm rốn cả hai hàng đều triệt tiêu và mọi phương đều là phương chính. Trả về $a\,\mathbf{x}_u + b\,\mathbf{x}_v$ chuẩn hóa về độ dài $1$, và tích có hướng của nó với $\mathbf{N}$.
+:::
+
+::: lean alg:gmap-principal
 :::
 
 ```go file=examples/G3/surface/shape.go region=second

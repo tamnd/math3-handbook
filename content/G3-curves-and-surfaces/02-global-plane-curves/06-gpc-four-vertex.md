@@ -8,6 +8,9 @@ Along a closed curve the curvature takes a largest and a smallest value, so its 
 A **vertex** of a regular plane curve $\boldsymbol{\beta}$ of class $C^3$ is a point $\boldsymbol{\beta}(s)$ where $\kappa_s'(s) = 0$.
 :::
 
+::: lean def:gpc-vertex
+:::
+
 In any regular parameter $t$, $d\kappa_s/dt = (d\kappa_s/ds)\,(ds/dt)$ with $ds/dt > 0$, so the vertices are the zeros of $d\kappa_s/dt$. On a circle every point is a vertex. A closed curve has at least two vertices, where $\kappa_s$ takes its largest and its smallest value (@thm:extreme-value).
 
 ::: example ex:gpc-ellipse-vertices (The vertices of an ellipse)
@@ -27,6 +30,9 @@ $$ \int_0^L \kappa_s'(s)\,ds = 0 , \qquad \int_0^L \kappa_s'(s)\,\boldsymbol{\be
 The first integral is $\kappa_s(L) - \kappa_s(0) = 0$. For the second, integrate by parts:
 $$ \int_0^L \kappa_s'\,\boldsymbol{\beta}\,ds = \big[ \kappa_s\boldsymbol{\beta} \big]_0^L - \int_0^L \kappa_s\,\mathbf{T}\,ds = -\int_0^L \kappa_s\,\mathbf{T}\,ds . $$
 Since $J$ is linear and $J^2 = -I$, $(J\mathbf{T})' = J\mathbf{T}' = \kappa_s J^2\mathbf{T} = -\kappa_s\mathbf{T}$. So the last integral is $-\big[ J\mathbf{T} \big]_0^L = \mathbf{0}$.
+:::
+
+::: lean lem:gpc-moment
 :::
 
 ## Ovals

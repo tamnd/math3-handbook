@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G3-curves-and-surfaces/08-geodesics/exercises.md
-source_hash: "b84de73f"
+source_hash: "4593bb9f"
 translator: agent
 reviewed_by: ""
 ---
@@ -139,4 +139,7 @@ example (v w a b : ℝ → EuclideanSpace ℝ (Fin 3)) (hv : ∀ t, HasDerivAt v
     (s t : ℝ) : inner ℝ (v s) (w s) = inner ℝ (v t) (w t) := by
   sorry
 ```
+:::
+
+::: lean exr:geo-lean
 :::

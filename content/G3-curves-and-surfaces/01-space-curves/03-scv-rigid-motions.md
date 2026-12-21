@@ -18,10 +18,16 @@ If $M(\mathbf{x}) = Q\mathbf{x} + \mathbf{b}$, then $M(\mathbf{x}) - M(\mathbf{y
 Conversely, let $M$ be a rigid motion, let $\mathbf{b} = M(\mathbf{0})$ and $F(\mathbf{x}) = M(\mathbf{x}) - \mathbf{b}$. Then $F$ keeps distances and $F(\mathbf{0}) = \mathbf{0}$, so $\lVert F(\mathbf{x}) \rVert = \lVert \mathbf{x} \rVert$. We expand $\lVert F(\mathbf{x}) - F(\mathbf{y}) \rVert^2 = \lVert \mathbf{x} - \mathbf{y} \rVert^2$ on both sides and cancel the squared lengths, and we get $F(\mathbf{x}) \cdot F(\mathbf{y}) = \mathbf{x} \cdot \mathbf{y}$. So the vectors $\mathbf{f}_i = F(\mathbf{e}_i)$ of the standard basis form an orthonormal basis, and the matrix $Q$ with the columns $\mathbf{f}_1, \mathbf{f}_2, \mathbf{f}_3$ is orthogonal. For every $\mathbf{x}$, the coordinates of $F(\mathbf{x})$ in this basis are $F(\mathbf{x}) \cdot \mathbf{f}_i = \mathbf{x} \cdot \mathbf{e}_i = x_i$. So $F(\mathbf{x}) = \sum x_i\mathbf{f}_i = Q\mathbf{x}$. Uniqueness: $\mathbf{b} = M(\mathbf{0})$, and then $Q\mathbf{x} = M(\mathbf{x}) - \mathbf{b}$ for all $\mathbf{x}$.
 :::
 
+::: lean prop:scv-rigid-form
+:::
+
 By @prop:orth-matrix-group, $\det Q = \pm 1$. The sign divides the rigid motions into two kinds.
 
 ::: definition def:scv-rigid-motion (Proper and improper rigid motions)
 A rigid motion $M(\mathbf{x}) = Q\mathbf{x} + \mathbf{b}$ of $\mathbb{R}^3$ is a **proper rigid motion** if $\det Q = 1$ and an **improper rigid motion** if $\det Q = -1$.
+:::
+
+::: lean def:scv-rigid-motion
 :::
 
 Translations and rotations are proper. The reflection $(x, y, z) \mapsto (-x, y, z)$ in the plane $x = 0$ is improper, and so is the map $\mathbf{x} \mapsto -\mathbf{x}$, since $\det(-I) = (-1)^3$. The compositions of two proper motions, or of two improper ones, are proper, by the product rule for determinants. In @exr:scv-rigid-matrix you find the rigid motion that carries one frame to another.
@@ -41,6 +47,9 @@ $$ (Q\mathbf{u} \times Q\mathbf{v}) \cdot Q\mathbf{w} = \det(Q\mathbf{u}, Q\math
 Since $Q$ keeps dot products, the right side is $(\det Q)\, Q(\mathbf{u} \times \mathbf{v}) \cdot Q\mathbf{w}$. So the two vectors of the lemma have the same dot product with every vector $Q\mathbf{w}$. As $\mathbf{w}$ runs through $\mathbb{R}^3$, so does $Q\mathbf{w}$, and two vectors with the same dot products with all vectors are equal.
 :::
 
+::: lean lem:scv-cross-orthogonal
+:::
+
 ## Invariance of curvature and torsion
 
 ::: proposition prop:scv-invariance (Curvature and torsion under rigid motions)
@@ -50,6 +59,9 @@ $$ \tilde{\mathbf{T}} = Q\mathbf{T} , \qquad \tilde{\mathbf{N}} = Q\mathbf{N} , 
 
 ::: proof
 The derivatives are $\tilde{\boldsymbol{\gamma}}^{(k)} = Q\boldsymbol{\gamma}^{(k)}$ for $k = 1, 2, 3$, since $\mathbf{b}$ is constant. So $\lVert \tilde{\boldsymbol{\gamma}}' \rVert = \lVert \boldsymbol{\gamma}' \rVert$, and by @lem:scv-cross-orthogonal $\tilde{\boldsymbol{\gamma}}' \times \tilde{\boldsymbol{\gamma}}'' = (\det Q)\,Q(\boldsymbol{\gamma}' \times \boldsymbol{\gamma}'')$, a vector of the same length. The determinant in the torsion gets the factor $\det Q$. Now @eq:scv-frame-any and @eq:scv-kappa-tau-any give all the claims, and $\tilde{\mathbf{N}} = \tilde{\mathbf{B}} \times \tilde{\mathbf{T}} = (\det Q)^2\, Q(\mathbf{B} \times \mathbf{T}) = Q\mathbf{N}$.
+:::
+
+::: lean prop:scv-invariance
 :::
 
 ::: example ex:scv-mirror-helix (The mirror of a helix)

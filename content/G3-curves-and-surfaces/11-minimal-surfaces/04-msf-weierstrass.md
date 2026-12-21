@@ -24,6 +24,9 @@ So for $\mathbf{x} = \operatorname{Re}(P_1, P_2, P_3)$ the numbers $\phi_k$ of @
 $$ \phi_1 = \tfrac12 f \, (1 - g^2) , \qquad \phi_2 = \tfrac{i}{2} f \, (1 + g^2) , \qquad \phi_3 = f g . $$ {#eq:msf-weierstrass}
 :::
 
+::: lean def:msf-weierstrass-data
+:::
+
 ::: theorem thm:msf-weierstrass (The Weierstrass-Enneper formulas)
 Let $(f, g)$ be Weierstrass data with the surface $\mathbf{x}$. Then
 $$ E = G = \lambda^2 = \tfrac14 \lvert f \rvert^2 \big( 1 + \lvert g \rvert^2 \big)^2 , \qquad F = 0 . $$
@@ -43,6 +46,9 @@ $$ \sum_k n_k \phi_k = f \big( (1 - g^2)\operatorname{Re} g + i(1 + g^2)\operato
 The real and the imaginary parts of this sum are $\langle \mathbf{n}, \mathbf{x}_u \rangle$ and $-\langle \mathbf{n}, \mathbf{x}_v \rangle$. So $\mathbf{n}$ is normal to the surface, and $\lVert \mathbf{n} \rVert = 1 + \lvert g \rvert^2$. For the sign, the third coordinate of $\mathbf{x}_u \times \mathbf{x}_v$ is
 $$ \operatorname{Re}\phi_2 \operatorname{Im}\phi_1 - \operatorname{Re}\phi_1 \operatorname{Im}\phi_2 = \operatorname{Im}\big( \phi_1 \bar\phi_2 \big) = \tfrac14 \lvert f \rvert^2 \big( \lvert g \rvert^4 - 1 \big) = \lambda^2 \, \frac{\lvert g \rvert^2 - 1}{1 + \lvert g \rvert^2} , $$
 which is the third coordinate of $\lambda^2 \mathbf{n}/\lVert \mathbf{n} \rVert$. This fixes the sign where $\lvert g \rvert \ne 1$. If $g$ is not constant, these points are dense, and the sign holds everywhere by continuity. If $g$ is constant, the surface lies in a plane, and a direct computation of $\mathbf{x}_u \times \mathbf{x}_v$ gives the sign.
+:::
+
+::: lean thm:msf-weierstrass
 :::
 
 The normal @eq:msf-normal is the point of the unit sphere whose stereographic projection @eq:rsf-stereo is $g(z)$, by @eq:rsf-stereo-inverse. So $g$ is the Gauss map, read in the stereographic chart, and $f$ fixes the size of the surface.
@@ -65,6 +71,9 @@ Input: the coefficients of the polynomials $f$ and $g$, a point $(u, v)$ and an 
 1. Form the polynomials $\phi_1$, $\phi_2$, $\phi_3$ of @eq:msf-weierstrass.
 2. Replace $c_n z^n$ by $c_n z^{n+1}/(n + 1)$ in each, to get $\Phi_1$, $\Phi_2$, $\Phi_3$.
 3. Return $\operatorname{Re}\big( e^{it} \Phi_k(u + iv) \big)$ for $k = 1, 2, 3$, with each polynomial evaluated by Horner's rule.
+:::
+
+::: lean alg:msf-weierstrass
 :::
 
 ```go file=examples/G3/minimal/minimal.go region=weierstrass
@@ -124,6 +133,9 @@ and $\Delta x^*_k = \partial_u\partial_v x_k - \partial_v\partial_u x_k = 0$. Th
 For the normal, write $\phi = \mathbf{a} + i\mathbf{b}$ with real vectors $\mathbf{a} = \mathbf{x}_u$ and $\mathbf{b} = -\mathbf{x}_v$. The cross product, extended to complex vectors by the same formula, gives $\phi \times \bar\phi = -2i \, \mathbf{a} \times \mathbf{b}$, so
 $$ \mathbf{x}_u \times \mathbf{x}_v = -\mathbf{a} \times \mathbf{b} = -\tfrac{i}{2} \, \phi \times \bar\phi . $$
 For $\phi_t = e^{it}\phi$ the factor $e^{it} e^{-it} = 1$ drops out, so $\mathbf{x}_{t,u} \times \mathbf{x}_{t,v} = \mathbf{x}_u \times \mathbf{x}_v$. The last claim follows from @thm:ffm-isometry-criterion.
+:::
+
+::: lean prop:msf-associate-family
 :::
 
 For polynomial data the conjugate surface is the surface of the data $(if, g)$, and $\mathbf{x}_t$ is the surface of $(e^{it} f, g)$. For the catenoid $\mathbf{c}(u, v) = (\cosh v\cos u, \cosh v\sin u, v)$ the numbers @eq:msf-phi are

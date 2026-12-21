@@ -12,6 +12,9 @@ Let $S$ be an oriented regular surface with the unit normal field $\mathbf{N}$ (
 The **Gauss map** of the oriented surface $S$ is the map $\mathbf{N} \colon S \to S^2$ that sends each point $\mathbf{p}$ to its unit normal $\mathbf{N}(\mathbf{p})$.
 :::
 
+::: lean def:gmap-gauss-map
+:::
+
 The Gauss map is smooth. In a chart $\mathbf{x}$ that agrees with the orientation, $\mathbf{N} \circ \mathbf{x} = \mathbf{x}_u \times \mathbf{x}_v / \lVert \mathbf{x}_u \times \mathbf{x}_v \rVert$ by @eq:rsf-chart-normal. The numerator is smooth and the denominator is smooth and positive. A surface that is not orientable still has a Gauss map on each chart, defined up to sign, and all the results of this chapter are local. So we work on the image of one chart, with the normal $\mathbf{N} = \mathbf{x}_u \times \mathbf{x}_v / \lVert \mathbf{x}_u \times \mathbf{x}_v \rVert$, which we call the chart normal. In a chart we write $\mathbf{N}(u, v)$ for $\mathbf{N}(\mathbf{x}(u, v))$ and $\mathbf{N}_u$, $\mathbf{N}_v$ for its partial derivatives.
 
 ## Five examples

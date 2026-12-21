@@ -17,6 +17,9 @@ Input: the vertices $\mathbf{p}_0, \dots, \mathbf{p}_{n-1}$ of a closed polygon,
 4. Return $\theta_0, \dots, \theta_{n-1}$ and $k_0, \dots, k_{n-1}$.
 :::
 
+::: lean alg:gpc-angle
+:::
+
 ```go file=examples/G3/planecurve/planecurve.go region=angle
 // Turns returns the turning angles of the closed polygon p[0], ..., p[n-1]: turn[i] is the signed angle in
 // (-pi, pi] from the edge that ends at p[i] to the edge that starts at p[i].
@@ -68,6 +71,9 @@ Step 2 is the lifting of @thm:gpc-lifting in a discrete form. A turning angle in
 Input: the vertices of a closed polygon. Compute the turning angles $\varepsilon_i$ as in @alg:gpc-angle and return $\frac{1}{2\pi}\sum_{i=0}^{n-1} \varepsilon_i$ and the nearest integer.
 :::
 
+::: lean alg:gpc-rotation-index
+:::
+
 ```go file=examples/G3/planecurve/planecurve.go region=rotation
 // RotationIndex returns the sum of the turning angles divided by 2 pi, and the nearest integer. For a closed
 // polygon the sum is an integer multiple of 2 pi, so the two agree up to rounding.
@@ -95,6 +101,9 @@ Input: the vertices of a closed simple polygon.
 1. Compute the signed area $A = \frac12 \sum_{i=0}^{n-1} (x_i y_{i+1} - x_{i+1} y_i)$.
 2. Compute the length $L = \sum_{i=0}^{n-1} \lVert \mathbf{p}_{i+1} - \mathbf{p}_i \rVert$.
 3. Return $Q = 4\pi\lvert A \rvert/L^2$.
+:::
+
+::: lean alg:gpc-isoperimetric
 :::
 
 ```go file=examples/G3/planecurve/planecurve.go region=iso

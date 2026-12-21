@@ -16,6 +16,9 @@ A minimal surface has $K = -k_1^2 \le 0$ at each point, and $K = 0$ exactly at i
 From $k_2 = -k_1$ we get $K = k_1 k_2 = -k_1^2$. This is $0$ exactly when $k_1 = k_2 = 0$, which is the definition of a planar point.
 :::
 
+::: lean prop:msf-nonpositive
+:::
+
 ::: theorem thm:msf-gauss-map-conformal (The Gauss map is conformal)
 Let $S$ be a minimal surface. Then for all $\mathbf{a}, \mathbf{b} \in T_{\mathbf{p}}S$
 $$ \langle dN_{\mathbf{p}}(\mathbf{a}), dN_{\mathbf{p}}(\mathbf{b}) \rangle = -K(\mathbf{p}) \, \langle \mathbf{a}, \mathbf{b} \rangle . $$ {#eq:msf-gauss-conformal}
@@ -26,6 +29,9 @@ So near each point with $K \ne 0$ the Gauss map is a conformal map of $S$ into t
 Let $\mathbf{e}_1$, $\mathbf{e}_2$ be an orthonormal basis of principal directions, with $dN_{\mathbf{p}}(\mathbf{e}_1) = -k_1\mathbf{e}_1$ and $dN_{\mathbf{p}}(\mathbf{e}_2) = k_1\mathbf{e}_2$. For $\mathbf{a} = a_1\mathbf{e}_1 + a_2\mathbf{e}_2$ and $\mathbf{b} = b_1\mathbf{e}_1 + b_2\mathbf{e}_2$,
 $$ \langle dN_{\mathbf{p}}(\mathbf{a}), dN_{\mathbf{p}}(\mathbf{b}) \rangle = \langle -k_1 a_1\mathbf{e}_1 + k_1 a_2\mathbf{e}_2, \ -k_1 b_1\mathbf{e}_1 + k_1 b_2\mathbf{e}_2 \rangle = k_1^2 (a_1 b_1 + a_2 b_2) . $$
 By @prop:msf-nonpositive, $k_1^2 = -K$. Where $K \ne 0$, the differential $dN_{\mathbf{p}}$ is invertible, so $N$ is a local diffeomorphism there by @thm:rsf-inverse-function, and @eq:msf-gauss-conformal is the condition of @def:ffm-conformal.
+:::
+
+::: lean thm:msf-gauss-map-conformal
 :::
 
 A partial converse holds. If $\lvert dN_{\mathbf{p}}(\mathbf{a}) \rvert = \mu \lvert \mathbf{a} \rvert$ with $\mu > 0$ for all $\mathbf{a}$, then $k_1^2 = k_2^2 = \mu^2$, so $k_2 = -k_1$ or $k_2 = k_1$. A surface with a conformal Gauss map is minimal or has only umbilical points, and the sphere is a surface of the second kind.
