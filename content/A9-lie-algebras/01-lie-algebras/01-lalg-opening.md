@@ -26,9 +26,7 @@ Then $[e, f] = h$ and $[e, h] = -2e$. So $[e, [e, f]] = -2e$, while $[[e, e], f]
 
 Let
 $$ L_1 = \begin{bmatrix} 0 & 0 & 0 \\ 0 & 0 & -1 \\ 0 & 1 & 0 \end{bmatrix}, \qquad L_2 = \begin{bmatrix} 0 & 0 & 1 \\ 0 & 0 & 0 \\ -1 & 0 & 0 \end{bmatrix}, \qquad L_3 = \begin{bmatrix} 0 & -1 & 0 \\ 1 & 0 & 0 \\ 0 & 0 & 0 \end{bmatrix} . $$ {#eq:lalg-l-matrices}
-On the plane of the second and third coordinates, $L_1$ acts as the matrix $J$ of @ex:dyn-exp-examples, and it kills $\mathbf{e}_1$. So the matrix exponential (@def:matrix-exponential) $e^{tL_1}$ is the rotation by $t$ about the $x$ axis. In the same way $e^{tL_2}$ and $e^{tL_3}$ turn about the $y$ and $z$ axes. A product gives $L_1 L_2 = E_{21}$ and $L_2 L_1 = E_{12}$, where $E_{ij}$ is the matrix unit with $1$ in place $(i, j)$. So
-$$ [L_1, L_2] = E_{21} - E_{12} = L_3 , $$
-and in the same way $[L_2, L_3] = L_1$ and $[L_3, L_1] = L_2$. These are the rules @eq:lalg-cross-basis of the cross product, with $L_i$ in the place of $\mathbf{e}_i$.
+On the plane of the second and third coordinates, $L_1$ acts as the matrix $J$ of @ex:dyn-exp-examples, and it kills $\mathbf{e}_1$. So the matrix exponential (@def:matrix-exponential) $e^{tL_1}$ is the rotation by $t$ about the $x$ axis. In the same way $e^{tL_2}$ and $e^{tL_3}$ turn about the $y$ and $z$ axes. A product gives $L_1 L_2 = E_{21}$ and $L_2 L_1 = E_{12}$, where $E_{ij}$ is the matrix unit with $1$ in place $(i, j)$. So $[L_1, L_2] = E_{21} - E_{12} = L_3$, and in the same way $[L_2, L_3] = L_1$ and $[L_3, L_1] = L_2$. These are the rules @eq:lalg-cross-basis of the cross product, with $L_i$ in the place of $\mathbf{e}_i$.
 
 Now compare the two orders of two small rotations. Multiply the series of $e^{tX}$ and $e^{tY}$ and keep the terms up to $t^2$:
 $$ e^{tX} e^{tY} = I + t(X + Y) + t^2 \left( \tfrac12 X^2 + XY + \tfrac12 Y^2 \right) + t^3 (\dots) . $$

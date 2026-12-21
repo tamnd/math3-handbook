@@ -39,7 +39,7 @@ Conversely, let $g(t)$ be a differentiable curve of matrices with $g(0) = I$, an
 With the curves $e^{tX}$, the tangent vectors at $I$ of $O_n$, $SL_n(\mathbb{R})$ and $Sp_{2n}(\mathbb{R})$ are exactly $\mathfrak{so}_n$, $\mathfrak{sl}_n(\mathbb{R})$ and $\mathfrak{sp}_{2n}(\mathbb{R})$, and those of $GL_n(\mathbb{R})$ are all of $\mathfrak{gl}_n(\mathbb{R})$. $SO(3)$ has the tangent vectors $\mathfrak{so}_3$ of $O_3$ (@fig:lalg-tangent).
 
 ::: figure fig:lalg-tangent {fig=a9-lalg-tangent width=0.8}
-A slice of $SL_2(\mathbb{R})$ near $I$. In the space of symmetric matrices with rows $(1 + a, b)$ and $(b, 1 + d)$, the condition $(1 + a)(1 + d) - b^2 = 1$ is a surface through $I$, at the origin. Its tangent plane there is $a + d = 0$, the symmetric matrices of $\mathfrak{sl}_2(\mathbb{R})$. The curve $e^{th}$, with $a = e^{t} - 1$ and $d = e^{-t} - 1$, lies on the surface and touches the line of $h$.
+The symmetric matrices of $SL_2(\mathbb{R})$ with rows $(1 + a, b)$ and $(b, 1 + d)$ form the surface $(1 + a)(1 + d) - b^2 = 1$. Its tangent plane at $I$, the origin, is $a + d = 0$. The curve $e^{th}$ lies on the surface and touches the line of $h$.
 :::
 
 ## The group commutator
@@ -61,7 +61,7 @@ Put $R(t) = \sum_{k \ge 3} t^{k - 3} C_k$. Its entries converge for all $t$, as 
 So the four steps along $X$, $Y$, $-X$ and $-Y$ do not close up. The gap is $t^2 [X, Y]$ up to terms of order $t^3$ (@fig:lalg-group-commutator). If $X$ and $Y$ are tangent vectors of a group $G$ in the list above, then $C(t) \in G$ for all $t$. The curve $s \mapsto C(\sqrt{s})$ for $s \ge 0$ has the value $I + s[X, Y] + s^{3/2} R(\sqrt{s})$, and its tangent vector at $s = 0$ is $[X, Y]$. So the bracket of two tangent vectors is again a tangent vector.
 
 ::: figure fig:lalg-group-commutator {fig=a9-lalg-group-commutator width=0.85}
-The path of the group commutator in $SO(3)$ for $X = L_1$, $Y = L_2$ and $t = 0.5$, traced by the point $\mathbf{e}_1$ of the sphere and seen from the positive $x$ axis. The four arcs apply $e^{-tY}$, $e^{-tX}$, $e^{tY}$ and $e^{tX}$ in this order, so the end point is $C(t)\mathbf{e}_1 = (0.972, 0.226, 0.065)$. The path does not close. The gap has length $0.237$, and @eq:lalg-group-commutator predicts the gap $t^2 L_3 \mathbf{e}_1 = 0.25\,\mathbf{e}_2$ up to terms of order $t^3$.
+The point $\mathbf{e}_1$ moved by $e^{-tY}$, $e^{-tX}$, $e^{tY}$ and $e^{tX}$ in turn, for $X = L_1$, $Y = L_2$ and $t = 0.5$, seen from the positive $x$ axis. It ends at $C(t)\mathbf{e}_1 = (0.972, 0.226, 0.065)$, a gap of $0.237$, near the predicted $t^2 L_3 \mathbf{e}_1 = 0.25\,\mathbf{e}_2$.
 :::
 
 ::: check chk:lalg-matrix-groups

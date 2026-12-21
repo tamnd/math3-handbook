@@ -61,22 +61,6 @@ Input: linearly independent $n \times n$ matrices $B_1, \dots, B_m$ with rationa
 
 For $E_{12}$ and $E_{21}$ alone the program stops at step 3, since $[E_{12}, E_{21}] = E_{11} - E_{22}$ is not in their span.
 
-```go file=examples/A9/brackets/brackets.go region=structure-constants
-n := len(basis)
-t := make(Table, n)
-for i := range n {
-    t[i] = make([][]*big.Rat, n)
-    for j := range n {
-        c, err := Coords(basis, Bracket(basis[i], basis[j])) // solve sum_k c_k x_k = [x_i, x_j] over Q
-        if err != nil {
-            return nil, err
-        }
-        t[i][j] = c
-    }
-}
-return t, nil
-```
-
 ::: algorithm alg:lalg-jacobi (The Jacobi identity on all triples of basis vectors)
 Input: structure constants $c_{ij}^{k}$ for $1 \le i, j, k \le n$. Output: the number of ordered triples of basis vectors tested, and the number on which the Jacobi identity fails.
 
@@ -142,7 +126,7 @@ If $L$ and $L'$ have bases with $[x, y] = y$ and $[x', y'] = y'$, the linear map
 The algebra with $[x, y] = y$ exists over every field, by @prop:lalg-jacobi-basis, and sits inside the matrices as $x = E_{11}$, $y = E_{12}$. The map $z \mapsto [x, z]$ is the projection onto the line $ky$ along the line $kx$ (@fig:lalg-dim-two).
 
 ::: figure fig:lalg-dim-two {fig=a9-lalg-dim-two width=0.85}
-The two Lie algebras of dimension $2$, drawn on the plane with basis $x$, $y$. In the abelian algebra (left), the map $z \mapsto [x, z]$ sends every vector to $0$. In the algebra with $[x, y] = y$ (right), it sends each vector $ax + by$ to $by$, the projection onto the line $ky$ along $kx$.
+The map $z \mapsto [x, z]$ on the plane with basis $x$, $y$. In the abelian algebra (left) it sends every vector to $0$. In the algebra with $[x, y] = y$ (right) it sends $ax + by$ to $by$.
 :::
 
 ::: check chk:lalg-definition

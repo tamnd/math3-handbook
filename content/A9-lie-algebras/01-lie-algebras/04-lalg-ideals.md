@@ -18,18 +18,13 @@ A **Lie ideal** of a Lie algebra $L$ is a subspace $I$ of $L$ with $[x, y] \in I
 
 We say ideal for short. Since $[y, x] = -[x, y]$, left and right ideals are the same. Every bracket in $\mathfrak{gl}_n$ has trace $0$, so $\mathfrak{sl}_n$ is an ideal of $\mathfrak{gl}_n$. Section 1.3 showed that $[\mathfrak{b}_n, \mathfrak{b}_n] \subseteq \mathfrak{n}_n$, so $\mathfrak{n}_n$ is an ideal of $\mathfrak{b}_n$. But $\mathfrak{b}_n$ is not an ideal of $\mathfrak{gl}_n$ for $n \ge 2$, since $[E_{21}, E_{11}] = E_{21}$.
 
-Sums and intersections of ideals are ideals, and so is $[I, J]$ for ideals $I$ and $J$. For $x \in L$, $a \in I$ and $b \in J$, the form @eq:lalg-jacobi-leibniz of the Jacobi identity gives
-$$ [x, [a, b]] = [[x, a], b] + [a, [x, b]] , $$
-and both terms lie in $[I, J]$, since $[x, a] \in I$ and $[x, b] \in J$.
+Sums and intersections of ideals are ideals, and so is $[I, J]$ for ideals $I$ and $J$. For $x \in L$, $a \in I$ and $b \in J$, the form @eq:lalg-jacobi-leibniz of the Jacobi identity gives $[x, [a, b]] = [[x, a], b] + [a, [x, b]]$, and both terms lie in $[I, J]$, since $[x, a] \in I$ and $[x, b] \in J$.
 
 ::: definition def:lalg-quotient (Quotient Lie algebra)
-Let $I$ be an ideal of a Lie algebra $L$. The **quotient Lie algebra** $L/I$ is the quotient space of @def:quo-quotient-space with the bracket
-$$ [x + I, y + I] = [x, y] + I . $$
+Let $I$ be an ideal of a Lie algebra $L$. The **quotient Lie algebra** $L/I$ is the quotient space of @def:quo-quotient-space with the bracket $[x + I, y + I] = [x, y] + I$.
 :::
 
-The bracket is well defined: for $x' = x + a$ and $y' = y + b$ with $a, b \in I$,
-$$ [x', y'] = [x, y] + [x, b] + [a, y] + [a, b] , $$
-and the last three terms lie in $I$. The rules of @def:lalg-lie-algebra hold in $L/I$ because they hold in $L$, and the quotient map keeps brackets. A subalgebra is not enough. For $K = kx$ in the algebra with $[x, y] = y$, the elements $0$ and $x$ have the same class, but $[0, y] = 0$ and $[x, y] = y$ do not.
+The bracket is well defined: for $x' = x + a$ and $y' = y + b$ with $a, b \in I$, $[x', y'] = [x, y] + [x, b] + [a, y] + [a, b]$, and the last three terms lie in $I$. The rules of @def:lalg-lie-algebra hold in $L/I$ because they hold in $L$, and the quotient map keeps brackets. A subalgebra is not enough. For $K = kx$ in the algebra with $[x, y] = y$, the elements $0$ and $x$ have the same class, but $[0, y] = 0$ and $[x, y] = y$ do not.
 
 ## The center and the derived algebra
 
@@ -90,7 +85,7 @@ Now let the characteristic of $k$ be other than $2$, and let $I$ be an ideal of 
 :::
 
 ::: figure fig:lalg-ideal-lattice {fig=a9-lalg-ideal-lattice width=0.95}
-The ideals of $\mathfrak{b}_2$ (left) and of $\mathfrak{gl}_2$ (right), ordered by inclusion from bottom to top. In $\mathfrak{b}_2$ the planes that contain $n = E_{12}$ form an infinite family, one for each line of $\mathfrak{b}_2 / kn$, and the plane $kn + kz$ is one of them. In $\mathfrak{gl}_2$ the four ideals form a square, outside characteristic $2$.
+The ideals of $\mathfrak{b}_2$ (left) and of $\mathfrak{gl}_2$ (right), ordered by inclusion. In $\mathfrak{b}_2$ the planes that contain $n = E_{12}$ form a family, one for each line of $\mathfrak{b}_2 / kn$.
 :::
 
 ::: check chk:lalg-ideals

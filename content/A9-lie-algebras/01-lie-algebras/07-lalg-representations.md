@@ -19,19 +19,19 @@ For every Lie algebra $L$, the map $\operatorname{ad} : L \to \mathfrak{gl}(L)$,
 ::: proof
 The map is linear. The form @eq:lalg-jacobi-leibniz of the Jacobi identity gives $[x, [y, z]] = [[x, y], z] + [y, [x, z]]$, which rearranged reads
 $$ (\operatorname{ad}[x, y])(z) = [x, [y, z]] - [y, [x, z]] = (\operatorname{ad} x \operatorname{ad} y - \operatorname{ad} y \operatorname{ad} x)(z) . $$
-So $\operatorname{ad}[x, y] = [\operatorname{ad} x, \operatorname{ad} y]$. The kernel is the set of $x$ with $[x, z] = 0$ for all $z$, which is $Z(L)$.
+So $\operatorname{ad}[x, y] = [\operatorname{ad} x, \operatorname{ad} y]$, and the kernel is $Z(L)$ by definition.
 :::
 
 So the Jacobi identity has two readings: each $\operatorname{ad} x$ is a derivation, and $\operatorname{ad}$ keeps brackets.
 
 ::: example ex:lalg-adjoint-sl2 (The adjoint representation of sl_2)
-In the basis $e, h, f$, column $j$ of $\operatorname{ad} x$ holds the coordinates of the bracket of $x$ with basis vector $j$. From @eq:lalg-sl2-table, $\operatorname{ad} e$ sends $e, h, f$ to $0, -2e, h$, and $\operatorname{ad} f$ sends them to $-h, 2f, 0$. So
+In the basis $e, h, f$, by @eq:lalg-sl2-table, $\operatorname{ad} e$ sends $e, h, f$ to $0, -2e, h$, and $\operatorname{ad} f$ sends them to $-h, 2f, 0$. So
 $$ \operatorname{ad} e = \begin{bmatrix} 0 & -2 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{bmatrix}, \qquad \operatorname{ad} h = \begin{bmatrix} 2 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & -2 \end{bmatrix}, \qquad \operatorname{ad} f = \begin{bmatrix} 0 & 0 & 0 \\ -1 & 0 & 0 \\ 0 & 2 & 0 \end{bmatrix} . $$ {#eq:lalg-ad-sl2}
 Then $\operatorname{ad} e \operatorname{ad} f - \operatorname{ad} f \operatorname{ad} e = \operatorname{diag}(2, 2, 0) - \operatorname{diag}(0, 2, 2) = \operatorname{ad} h$, as @prop:lalg-adjoint promises for $[e, f] = h$ (@fig:lalg-adjoint).
 :::
 
 ::: figure fig:lalg-adjoint {fig=a9-lalg-adjoint width=0.95}
-The matrices of $\operatorname{ad} e$, $\operatorname{ad} h$ and $\operatorname{ad} f$ in the basis $e$, $h$, $f$, above the arrows they define. On the line of weights $-2$, $0$, $2$ of $f$, $h$, $e$, the map $\operatorname{ad} e$ moves each basis vector one step right, $\operatorname{ad} f$ moves it one step left, and $\operatorname{ad} h$ scales it by its weight.
+The matrices @eq:lalg-ad-sl2 above the arrows they define on the line of $f$, $h$, $e$: $\operatorname{ad} e$ moves one step right, $\operatorname{ad} f$ one step left, and $\operatorname{ad} h$ scales by $-2$, $0$, $2$.
 :::
 
 When $Z(L) = 0$, the adjoint representation is injective, so $L$ is a Lie algebra of matrices. Ado's theorem, stated in Chapter 5, says this holds for every Lie algebra of finite dimension.
@@ -43,7 +43,7 @@ A **Lie module** over a Lie algebra $L$ is a vector space $V$ with a bilinear ma
 $$ [x, y] \cdot v = x \cdot (y \cdot v) - y \cdot (x \cdot v) \qquad \text{for all } x, y \in L, \ v \in V . $$
 :::
 
-We also say $L$-module, and we write $xv$ for $x \cdot v$. A representation $\rho$ on $V$ gives a module with $xv = \rho(x)v$. Conversely a module gives the representation $\rho(x)(v) = xv$. So the two words name the same thing. A submodule of $V$ is a subspace $W$ with $xW \subseteq W$ for all $x \in L$. A homomorphism of modules is a linear map $\varphi : V \to W$ with $\varphi(xv) = x\varphi(v)$.
+We also say $L$-module, and we write $xv$ for $x \cdot v$. A representation $\rho$ on $V$ and a module on $V$ are the same thing, with $xv = \rho(x)v$. A submodule of $V$ is a subspace $W$ with $xW \subseteq W$ for all $x \in L$. A homomorphism of modules is a linear map $\varphi : V \to W$ with $\varphi(xv) = x\varphi(v)$.
 
 ::: definition def:lalg-irreducible (Irreducible Lie module)
 An **irreducible Lie module** over $L$ is a nonzero Lie module $V$ whose only submodules are $0$ and $V$.

@@ -21,9 +21,7 @@ For every Lie algebra $L$, $\operatorname{Der} L$ is a Lie subalgebra of $\mathf
 ::: proof
 Let $D, D' \in \operatorname{Der} L$. Apply the rule twice:
 $$ DD'[x, y] = D([D'x, y] + [x, D'y]) = [DD'x, y] + [D'x, Dy] + [Dx, D'y] + [x, DD'y] . $$
-Swap $D$ and $D'$ and subtract. The two middle terms appear in both expansions and cancel, which leaves
-$$ (DD' - D'D)[x, y] = [(DD' - D'D)x, y] + [x, (DD' - D'D)y] . $$
-So $[D, D'] = DD' - D'D$ is a derivation.
+Swap $D$ and $D'$ and subtract. The two middle terms appear in both expansions and cancel, which leaves $(DD' - D'D)[x, y] = [(DD' - D'D)x, y] + [x, (DD' - D'D)y]$. So $[D, D'] = DD' - D'D$ is a derivation.
 :::
 
 For $x \in L$ we write $\operatorname{ad} x$ for the linear map $L \to L$, $y \mapsto [x, y]$. The form @eq:lalg-jacobi-leibniz of the Jacobi identity says $\operatorname{ad} x \, [y, z] = [\operatorname{ad} x \, y, z] + [y, \operatorname{ad} x \, z]$. So $\operatorname{ad} x$ is a derivation.
@@ -32,19 +30,17 @@ For $x \in L$ we write $\operatorname{ad} x$ for the linear map $L \to L$, $y \m
 A derivation of $L$ is an **inner derivation** if it equals $\operatorname{ad} x$ for some $x \in L$.
 :::
 
-The inner derivations form the image of the linear map $\operatorname{ad} : L \to \operatorname{Der} L$. Its kernel is the set of $x$ with $[x, y] = 0$ for all $y$, which is the center $Z(L)$. So the inner derivations have dimension $\dim L - \dim Z(L)$. They form an ideal of $\operatorname{Der} L$. For $D \in \operatorname{Der} L$ and $x, y \in L$,
-$$ [D, \operatorname{ad} x](y) = D[x, y] - [x, Dy] = [Dx, y] = (\operatorname{ad} Dx)(y) , $$ {#eq:lalg-der-ad}
-so $[D, \operatorname{ad} x] = \operatorname{ad}(Dx)$ is inner again.
+The inner derivations form the image of $\operatorname{ad} : L \to \operatorname{Der} L$, whose kernel is the center $Z(L)$. So they have dimension $\dim L - \dim Z(L)$. They form an ideal of $\operatorname{Der} L$. For $D \in \operatorname{Der} L$ and $x, y \in L$, $[D, \operatorname{ad} x](y) = D[x, y] - [x, Dy] = [Dx, y] = (\operatorname{ad} Dx)(y)$, so $[D, \operatorname{ad} x] = \operatorname{ad}(Dx)$ is inner again.
 
 ::: example ex:lalg-outer-derivations (Derivations that are not inner)
-In the Heisenberg algebra, let $D$ be the linear map with $Dx = x$, $Dy = 0$ and $Dz = z$. On the pair $(x, y)$, $D[x, y] = Dz = z$ and $[Dx, y] + [x, Dy] = z$. On $(x, z)$ and $(y, z)$ both sides are $0$. So $D$ is a derivation. It is not inner, since every $\operatorname{ad} u$ kills $z$, since $z$ is central, while $Dz = z$.
+In the Heisenberg algebra, let $D$ be the linear map with $Dx = x$, $Dy = 0$ and $Dz = z$. On the pair $(x, y)$, $D[x, y] = Dz = z$ and $[Dx, y] + [x, Dy] = z$. On $(x, z)$ and $(y, z)$ both sides are $0$. So $D$ is a derivation. It is not inner, since every $\operatorname{ad} u$ kills the central element $z$, while $Dz = z$.
 
 In $\mathfrak{gl}_2$ over a field of characteristic other than $2$, put $D(x) = (\operatorname{tr} x) I$. Then $D[x, y] = 0$, and $[Dx, y] + [x, Dy] = (\operatorname{tr} x)[I, y] + (\operatorname{tr} y)[x, I] = 0$. So $D$ is a derivation, and it is not inner, since every $\operatorname{ad} u$ kills the central element $I$ while $D(I) = 2I$.
 :::
 
 ## Derivations by linear algebra
 
-Let $L$ have a basis $x_1, \dots, x_n$ with structure constants $c_{ij}^{k}$. A linear map $D$ is given by its matrix entries $d_{ab}$, with $D x_a = \sum_b d_{ab} x_b$. Expand $D[x_i, x_j] = [Dx_i, x_j] + [x_i, Dx_j]$ with the structure constants, and compare the coefficients of $x_l$:
+Let $L$ have a basis $x_1, \dots, x_n$ with structure constants $c_{ij}^{k}$. Write $D x_a = \sum_b d_{ab} x_b$. Expand $D[x_i, x_j] = [Dx_i, x_j] + [x_i, Dx_j]$ with the structure constants, and compare the coefficients of $x_l$:
 $$ \sum_{k=1}^{n} c_{ij}^{k} d_{kl} - \sum_{a=1}^{n} c_{aj}^{l} d_{ia} - \sum_{a=1}^{n} c_{ia}^{l} d_{ja} = 0 \qquad (1 \le i, j, l \le n) . $$ {#eq:lalg-der-system}
 These are $n^3$ linear equations in the $n^2$ unknowns $d_{ab}$, and $\operatorname{Der} L$ is the space of their solutions.
 
