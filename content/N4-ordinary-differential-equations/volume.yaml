@@ -3,7 +3,7 @@ title: Ordinary Differential Equations
 slug: ordinary-differential-equations
 level: undergraduate
 year: 2
-budget: 400
+budget: 427
 prerequisites: [N2, N3, A2]
 lean_lib: N4
 chapters:
