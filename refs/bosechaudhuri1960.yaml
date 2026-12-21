@@ -1,0 +1,12 @@
+key: bosechaudhuri1960
+type: article
+authors: [Raj Chandra Bose, Dwijendra K. Ray-Chaudhuri]
+title: On a class of error correcting binary group codes
+journal: Information and Control
+volume: 3
+number: 1
+year: 1960
+pages: 68-79
+doi: 10.1016/s0019-9958(60)90287-4
+open: false
+note: Defines the binary BCH codes from consecutive powers of a primitive element and proves that they correct the designed number of errors.

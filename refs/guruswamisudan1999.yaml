@@ -1,0 +1,12 @@
+key: guruswamisudan1999
+type: article
+authors: [Venkatesan Guruswami, Madhu Sudan]
+title: Improved decoding of Reed-Solomon and algebraic-geometry codes
+journal: IEEE Transactions on Information Theory
+volume: 45
+number: 6
+year: 1999
+pages: 1757-1767
+doi: 10.1109/18.782097
+open: false
+note: "Decodes a Reed-Solomon code of rate R from a fraction 1 - √R of errors in polynomial time, by interpolation with multiplicities and factoring."

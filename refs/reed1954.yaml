@@ -1,0 +1,12 @@
+key: reed1954
+type: article
+authors: [Irving S. Reed]
+title: A class of multiple-error-correcting codes and the decoding scheme
+journal: Transactions of the IRE Professional Group on Information Theory
+volume: 4
+number: 4
+year: 1954
+pages: 38-49
+doi: 10.1109/tit.1954.1057465
+open: false
+note: Gives the majority logic decoder for the codes now called Reed-Muller codes.

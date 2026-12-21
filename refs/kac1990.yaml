@@ -1,0 +1,11 @@
+key: kac1990
+type: book
+authors: [Victor G. Kac]
+title: Infinite-Dimensional Lie Algebras
+edition: 3
+publisher: Cambridge University Press
+year: 1990
+isbn: 978-0-521-37215-2
+doi: 10.1017/CBO9780511626234
+open: false
+note: The reference for Kac-Moody algebras, with the generalized Cartan matrices, the real and imaginary roots, the Weyl-Kac character formula and the Macdonald identities.

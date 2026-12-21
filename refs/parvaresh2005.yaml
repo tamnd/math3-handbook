@@ -1,0 +1,11 @@
+key: parvaresh2005
+type: inproceedings
+authors: [Farzad Parvaresh, Alexander Vardy]
+title: Correcting Errors Beyond the Guruswami-Sudan Radius in Polynomial Time
+booktitle: "46th Annual IEEE Symposium on Foundations of Computer Science (FOCS'05)"
+publisher: IEEE
+pages: 285-294
+year: 2005
+doi: 10.1109/sfcs.2005.29
+open: false
+note: Gives codes related to Reed-Solomon codes that can be list decoded beyond the radius of the Guruswami-Sudan algorithm for low rates.

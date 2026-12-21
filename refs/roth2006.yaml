@@ -1,0 +1,9 @@
+key: roth2006
+type: book
+authors: [Ron M. Roth]
+title: Introduction to Coding Theory
+publisher: Cambridge University Press
+year: 2006
+doi: 10.1017/cbo9780511808968
+open: false
+note: "A graduate textbook of coding theory with Reed-Solomon codes, their decoders, list decoding, concatenated codes and codes on graphs."

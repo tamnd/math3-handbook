@@ -1,0 +1,12 @@
+key: menne2012
+type: article
+authors: [Matthew J. Menne, Imke Durre, Russell S. Vose, Byron E. Gleason, Tamara G. Houston]
+title: An overview of the Global Historical Climatology Network-Daily database
+journal: Journal of Atmospheric and Oceanic Technology
+volume: 29
+number: 7
+pages: 897-910
+year: 2012
+doi: 10.1175/JTECH-D-11-00103.1
+open: true
+note: Describes the sources, the format, the quality checks and the flags of GHCN-Daily, the database of daily station records of temperature, precipitation and snow kept by NOAA.

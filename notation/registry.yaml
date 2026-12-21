@@ -1715,6 +1715,8 @@ symbols:
         meaning: the Euler characteristic of a finite chain complex or Delta complex, the alternating sum of the ranks c_n
       - scope: G5/08-cellular-homology
         meaning: the Euler characteristic of a finite CW complex, the alternating sum of the numbers c_n of its n-cells
+      - scope: D4/10-discrepancy
+        meaning: the sum chi(S) of the colors of the points of a set S under a coloring chi of the points with +1 and -1
   - latex: "\\chi'(.)"
     meaning: the chromatic index of a graph G, the least k for which G has a proper edge coloring with k colors
     concept: chromatic-index
@@ -3889,6 +3891,8 @@ symbols:
         meaning: the class number of a discriminant D
       - scope: A8/09-young-tableaux
         meaning: the hook length h(i, j) of the box (i, j) of a Young diagram, the boxes to its right and below it plus one
+      - scope: D4/10-discrepancy
+        meaning: the binary entropy function h(alpha) = -alpha log_2 alpha - (1 - alpha) log_2 (1 - alpha)
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -7981,3 +7985,23 @@ symbols:
     meaning: the support of a module M, the primes p with M_p nonzero
     concept: module-support
     volume: A7
+  # D4 Probabilistic Method, Chapter 10
+  - latex: '\operatorname{disc}(.)'
+    meaning: the discrepancy of a set system, the least over all colorings of the largest absolute set sum
+    concept: discrepancy
+    volume: D4
+    local:
+      - meaning: the discriminant of a polynomial f, as disc(f)
+        scope: T4/02-group-law
+      - meaning: the discriminant of a polynomial f, as disc(f)
+        scope: T4/04-mordell
+      - meaning: the discriminant of an order O of an imaginary quadratic field, as disc(O)
+        scope: T4/10-complex-multiplication
+  - latex: '\operatorname{herdisc}(.)'
+    meaning: the hereditary discrepancy of a set system, the largest discrepancy of a restriction
+    concept: hereditary-discrepancy
+    volume: D4
+  - latex: '\operatorname{lindisc}(.)'
+    meaning: the linear discrepancy of a set system, the worst error of rounding a vector in [-1, 1]^n to signs
+    concept: hereditary-discrepancy
+    volume: D4

@@ -1,0 +1,12 @@
+key: roth1964
+type: article
+authors: [Klaus Friedrich Roth]
+title: Remark concerning integer sequences
+journal: Acta Arithmetica
+volume: 9
+number: 3
+year: 1964
+pages: 257-260
+doi: 10.4064/aa-9-3-257-260
+open: true
+note: Proves that in every coloring of the points 1 to n by two colors some arithmetic progression has discrepancy at least a constant times the fourth root of n.
