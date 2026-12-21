@@ -523,7 +523,7 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Planned figures, exercise
 - Exercises: ★ norms and distances. ★★ the operator norm of a diagonal matrix; the reverse triangle inequality. ★★★ all norms on ℝ^n are equivalent (with compactness from chapter 2); the operator norm of a 2 by 2 matrix from its entries. ★★★★ the unit ball of a norm is a compact convex set, symmetric with 0 inside, and each such set is the unit ball of a norm (Minkowski, 1896). (Lean) the triangle inequality in `EuclideanSpace ℝ (Fin 3)`.
 - Lean: module `Math3/N2/Ch01Rn.lean`. The book's ℝ^n is `EuclideanSpace ℝ (Fin n)`. Mathlib names: `EuclideanSpace`, `EuclideanSpace.norm_eq`, `EuclideanSpace.inner_eq_star_dotProduct`, `EuclideanSpace.single`, `EuclideanSpace.basisFun`, `real_inner_le_norm`, `norm_add_le`, `ContinuousLinearMap.opNorm_le_bound`.
 
-**N2.C2 Open sets, limits and continuity.** 24 pages.
+**N2.C2 Open sets, limits and continuity.** 22 pages.
 
 - Sections:
   - 2.1 Balls, open sets, closed sets, interior, closure, boundary.
@@ -672,7 +672,7 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Chapter 7 came out at abo
 - Exercises: ★ integrals in polar, cylindrical and spherical coordinates. ★★ the area of an ellipse and the volume of an ellipsoid; the mass of a ball with density by radius. ★★★ the volume of the unit ball in ℝ^n by recursion; the Gaussian integral in ℝ^n with a symmetric positive definite matrix. ★★★★ the change of variables theorem in full for C¹ diffeomorphisms of open sets (Jacobi, 1841, for the formula; the proof by Schwartz, 1954, in the form used today). (Compute) the volume of the unit ball by Monte Carlo against the formula. (Lean) the area of a disc from `integral_comp_polarCoord_symm`.
 - Lean: module `Math3/N2/Ch11ChangeOfVariables.lean`. Mathlib names: `MeasureTheory.Measure.addHaar_image_linearMap`, `MeasureTheory.integral_image_eq_integral_abs_det_fderiv_smul`, `MeasureTheory.integral_target_eq_integral_abs_det_fderiv_smul`, `polarCoord`, `integral_comp_polarCoord_symm`, `integral_gaussian`, `EuclideanSpace.volume_ball`, `InnerProductSpace.volume_ball`, `LinearMap.det`, `Matrix.det`. Spherical coordinates are not in Mathlib in this search; `thm:spherical-integral` is proved in `Math3.N2` from the general theorem with the map and its Jacobian determinant (target).
 
-**N2.C12 Line integrals and vector fields.** 28 pages.
+**N2.C12 Line integrals and vector fields.** 30 pages.
 
 - Sections:
   - 12.1 Vector fields in the plane and in space; flow lines.
@@ -744,6 +744,8 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Chapter 7 came out at abo
 - Figures (8): `n2-forms-table` (grad, curl, div against d on 0-, 1- and 2-forms in ℝ³); `n2-one-form-levels` (a 1-form drawn as stacks of level lines); `n2-wedge-area` (dx ∧ dy measuring the oriented area of a parallelogram); `n2-pullback` (a form on the target pulled back to the domain of a map); `n2-cube-boundary` (the faces of a 2-cube with their signs); `n2-stokes-unified` (the fundamental theorem, Green, Stokes and Gauss as one picture); `n2-closed-not-exact` (the angle form again, as a 1-form on the punctured plane); `n2-star-shaped-homotopy` (the cone construction in the Poincaré lemma).
 - Exercises: ★ compute d of given forms; wedge products in ℝ³. ★★ d ∘ d = 0 for 0-forms in ℝ³ is curl grad = 0; pullbacks by polar coordinates. ★★★ Stokes's theorem for a 2-cube from Green's theorem; the Poincaré lemma for 1-forms on a star-shaped set. ★★★★ the Poincaré lemma for k-forms by the cone construction (Poincaré, 1887; the proof in Spivak, *Calculus on Manifolds*, 1965). (Lean) d ∘ d = 0 from `extDeriv_extDeriv` on an example.
 - Lean: module `Math3/N2/Ch16DifferentialForms.lean`. D7 applies: the book's forms are coefficient functions on the basis dx_I, `Math3.N2.Form n k`, with a bridge to Mathlib's forms as maps into `ContinuousAlternatingMap` and the book's d to `extDeriv`. Mathlib names: `ContinuousAlternatingMap`, `extDeriv`, `extDerivWithin`, `extDeriv_extDeriv` (d ∘ d = 0), `extDeriv_pullback`, `Matrix.det`. Mathlib has no integration of forms over cubes or chains in this search: the book's `integral_form_cube` is its own definition, and `thm:stokes-cube` is proved in `Math3.N2` from `MeasureTheory.integral_divergence_of_hasFDerivAt_off_countable` (target), else `def StokesCube : Prop`. `thm:poincare-lemma` for k-forms is `def PoincareLemma : Prop`; its 1-form case is `Convex.exists_forall_hasFDerivAt_of_fderiv_symmetric`.
+
+Budget change (2026-12-21, tamnd/math3-handbook#2507). Planned figures, exercises and proofs exceed the first estimate; trims done in tamnd/math3-handbook#2646 and #2647. After the trim Chapter 12 takes about 31.7 bare pages, and the rest is definitions, proofs, worked examples, figures and code. Its budget goes from 28 to 30 pages, so that it is within 8 percent, and Chapter 2 (20.5 bare pages) goes from 24 to 22. Chapter 13 takes about 24.2 bare pages after its trim and keeps its 24. The sum of the chapter budgets stays 425.
 
 ## 5. D1 Discrete Mathematics
 
