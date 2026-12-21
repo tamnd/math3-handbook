@@ -11,7 +11,7 @@ Let $1 \le p \le 2$ and $f \in L^p(\mathbb{R}^n)$. Then $\mathcal{F} f \in L^{p'
 $$ \lVert \mathcal{F} f \rVert_{p'} \le \lVert f \rVert_p . $$
 :::
 
-The inequality is the **Hausdorff-Young inequality**. Its proof is not given here. It interpolates between the two cases $p = 1$ and $p = 2$, and the theorem that does this, due to M. Riesz and Thorin, is proved in Volume N13. For Fourier series, W. H. Young proved the inequality for the coefficients when $p'$ is an even integer [@young1912], and Hausdorff proved it for every $p'$ [@hausdorff1923]. Titchmarsh carried it over to Fourier integrals, and his book gives a proof [@titchmarsh1937].
+The inequality is the **Hausdorff-Young inequality**. Its proof interpolates between the cases $p = 1$ and $p = 2$ by the theorem of M. Riesz and Thorin, which Volume N13 proves. Titchmarsh's book gives a proof [@titchmarsh1937], and the notes give its history.
 
 For the Gaussian $g(x) = e^{-\pi x^2}$ on $\mathbb{R}$, $\hat g = g$ and $\lVert g \rVert_p = p^{-1/(2p)}$. With $p = \frac43$ and $p' = 4$,
 $$ \frac{\lVert \hat g \rVert_4}{\lVert g \rVert_{4/3}} = \frac{4^{-1/8}}{(4/3)^{-3/8}} = \frac{0.840896}{0.897735} = 0.936687 . $$

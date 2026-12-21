@@ -38,7 +38,7 @@ The first claim is part 1 of @thm:plch-plancherel. By @eq:plch-rules with $h = -
 
 At $x = 0$, @eq:plch-autocorrelation-transform is again $\lVert f \rVert_2^2 = \lVert \mathcal{F} f \rVert_2^2$. The quantity $|\mathcal{F} f(\xi)|^2$ is the energy of $f$ at the frequency $\xi$. The proposition says that the energy spectrum is the transform of the autocorrelation.
 
-Let $f(x) = e^{-x}$ for $x > 0$ and $f(x) = 0$ for $x \le 0$. Then $\hat f(\xi) = \frac{1}{1 + 2\pi i \xi}$, so $|\hat f(\xi)|^2 = \frac{1}{1 + 4\pi^2 \xi^2}$. For $x \ge 0$, $A_f(x) = \int_0^\infty e^{-y} e^{-y - x} \, dy = \frac12 e^{-x}$, and $A_f$ is even since $f$ is real. So $A_f(x) = \frac12 e^{-|x|}$, whose transform is indeed $\frac{1}{1 + 4\pi^2 \xi^2}$ by Section 6.1.
+Let $f(x) = e^{-x}$ for $x > 0$ and $f(x) = 0$ for $x \le 0$. Then $\hat f(\xi) = \frac{1}{1 + 2\pi i \xi}$, so $|\hat f(\xi)|^2 = \frac{1}{1 + 4\pi^2 \xi^2}$. For $x \ge 0$, $A_f(x) = \int_0^\infty e^{-y} e^{-y - x} \, dy = \frac12 e^{-x}$, and $A_f$ is even since $f$ is real. So $A_f(x) = \frac12 e^{-|x|}$ (@fig:plch-autocorrelation), whose transform is indeed $\frac{1}{1 + 4\pi^2 \xi^2}$ by Section 6.1.
 
 ::: figure fig:plch-autocorrelation {fig=n8-plch-autocorrelation width=0.95}
 Left: $f(x) = e^{-x}$ for $x > 0$. Middle: its autocorrelation $A_f(x) = \frac12 e^{-|x|}$, with $A_f(0) = \lVert f \rVert_2^2 = \frac12$. Right: $|\hat f(\xi)|^2 = \frac{1}{1 + 4\pi^2 \xi^2}$, with total area $\frac12$.
@@ -49,7 +49,7 @@ Left: $f(x) = e^{-x}$ for $x > 0$. Middle: its autocorrelation $A_f(x) = \frac12
 The box $\chi$ is real and even, so $A_\chi(x) = \int \chi(y) \chi(y + x) \, dy$ is the length of $[-\frac12, \frac12] \cap [-\frac12 - x, \frac12 - x]$. That is the triangle $\Lambda(x) = \max(1 - |x|, 0)$, which is integrable. By @prop:plch-autocorrelation, $\hat \Lambda(\xi) = \big( \frac{\sin \pi \xi}{\pi \xi} \big)^2$, as Chapter 5 found by the convolution theorem. Plancherel's theorem for $\Lambda$ and the substitution $x = \pi \xi$ give
 $$ \int_{-\infty}^{\infty} \Big( \frac{\sin x}{x} \Big)^4 dx = \pi \int_{-\infty}^{\infty} \hat \Lambda(\xi)^2 \, d\xi = \pi \lVert \Lambda \rVert_2^2 = 2\pi \int_0^1 (1 - x)^2 \, dx = \frac{2\pi}{3} . $$ {#eq:plch-sinc-fourth}
 
-The algorithm below checks such identities. It computes both norms by the trapezoid rule, with each value of the transform itself a trapezoid sum.
+The algorithm below checks such identities by the trapezoid rule.
 
 ::: algorithm alg:plch-check (The norms of a function and of its transform)
 1. input: a function $f$ that is small outside $[-A, A]$, a frequency window $[-B, B]$, and numbers $M$ and $K$ of steps
@@ -59,16 +59,9 @@ The algorithm below checks such identities. It computes both norms by the trapez
 5. return $\sqrt{N}$ and $\sqrt{\hat N}$
 :::
 
+The listing shows steps 3 to 5, after $N$ is computed in the same way.
+
 ```go file=examples/N8/plancherel/plancherel.go region=check
-h := 2 * a / float64(m)
-for j := 0; j <= m; j++ {
-    w := h
-    if j == 0 || j == m {
-        w = h / 2
-    }
-    v := f(-a + float64(j)*h)
-    nf += w * v * v
-}
 g := 2 * b / float64(k)
 for j := 0; j <= k; j++ {
     w := g
@@ -81,7 +74,7 @@ for j := 0; j <= k; j++ {
 nf, nhat = math.Sqrt(nf), math.Sqrt(nhat)
 ```
 
-For $\Lambda$ with $A = 1$, $M = 4000$, $B = 50$ and $K = 10000$, $\pi \hat N$ is $2.094395$, against $\frac{2\pi}{3} = 2.0943951$. For $e^{-|x|}$ with $A = 30$, $M = 30000$, $B = 10$ and $K = 2000$, $\hat N / 4$ is $0.25000$, the value of $\int \frac{d\xi}{(1 + 4\pi^2 \xi^2)^2}$ from Section 6.1. The part of $\int |\hat f|^2$ outside $[-B, B]$ is about $\frac{1}{6\pi^4 B^3}$ for $e^{-|x|}$, which is $1.7 \cdot 10^{-6}$ for $B = 10$.
+For $\Lambda$ with $A = 1$, $M = 4000$, $B = 50$ and $K = 10000$, $\pi \hat N$ is $2.094395$, against $\frac{2\pi}{3} = 2.0943951$. For $e^{-|x|}$ with $A = 30$, $M = 30000$, $B = 10$ and $K = 2000$, $\hat N / 4$ is $0.25000$, the value of $\int \frac{d\xi}{(1 + 4\pi^2 \xi^2)^2}$ from Section 6.1.
 
 ::: check chk:plch-convolution
 1. Why is $f g$ integrable for $f, g \in L^2(\mathbb{R}^n)$?

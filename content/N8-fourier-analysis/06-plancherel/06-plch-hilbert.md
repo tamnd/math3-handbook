@@ -25,7 +25,7 @@ Here $P + i H P = \frac{i}{\pi (x + i)}$, which is holomorphic in the upper half
 
 ## The principal value
 
-The multiplier $-i \operatorname{sgn}(\xi)$ is the limit of the transforms of the truncated kernels $\frac{1}{\pi y}$, and this gives a formula for $H f$ in the variable $x$.
+Truncations of the kernel $\frac{1}{\pi y}$ give a formula for $H f$ in the variable $x$.
 
 ::: proposition prop:plch-principal-value (The Hilbert transform as a principal value)
 For $f \in L^1(\mathbb{R}) \cap L^2(\mathbb{R})$ and $0 < \varepsilon < 1$, let
@@ -42,7 +42,7 @@ which tends to $0$ by dominated convergence, with the bound $9 |\mathcal{F} f|^2
 
 Now let $f$ be continuously differentiable with compact support. Since $\frac{1}{y}$ is odd,
 $$ \pi H_\varepsilon f(x) = \int_{\varepsilon < |y| < 1} \frac{f(x - y) - f(x)}{y} \, dy + \int_{1 \le |y| < 1/\varepsilon} \frac{f(x - y)}{y} \, dy . $$
-The first integrand is bounded by $\sup |f'|$, so the first integral converges as $\varepsilon \to 0$. The second does not change once $\frac{1}{\varepsilon}$ is large enough for the support of $f(x - \cdot)$. So $H_\varepsilon f(x)$ converges for every $x$. Convergence in $L^2$ gives convergence in measure (@prop:lsp-modes), so a subsequence converges to $H f$ almost everywhere (@prop:lsp-riesz-subsequence), so the two limits agree almost everywhere.
+The first integrand is bounded by $\sup |f'|$, and the second integral is constant once $\frac{1}{\varepsilon}$ is large. So $H_\varepsilon f(x)$ converges for every $x$. A subsequence converges to $H f$ almost everywhere, by @prop:lsp-modes and @prop:lsp-riesz-subsequence, so the two limits agree almost everywhere.
 :::
 
 So $H f$ is the convolution of $f$ with $\frac{1}{\pi x}$, taken as a [[cauchy-principal-value|principal value]] at $0$ and at infinity, as in @def:res-principal-value. For the box $\mathbf{1}_{[-1, 1]}$ and $x \ne \pm 1$, the set of $y$ with $x - 1 \le y \le x + 1$ and $\varepsilon < |y| < \frac{1}{\varepsilon}$ is one or two intervals, and the integrals of $\frac1y$ over them give

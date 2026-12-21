@@ -31,6 +31,7 @@ Let $m \le n$. Substitute $y = \sqrt{2\pi} \, x$, insert @eq:plch-rodrigues for 
 $$ \langle h_m, h_n \rangle = \frac{1}{\sqrt{2\pi}} \int H_m(y) H_n(y) e^{-y^2} \, dy = \frac{1}{\sqrt{2\pi}} \int \Big( \frac{d^n}{dy^n} H_m(y) \Big) e^{-y^2} \, dy . $$
 For $m < n$ the $n$th derivative of $H_m$ is $0$. For $m = n$ it is the constant $2^n n!$, and $\int e^{-y^2} dy = \sqrt{\pi}$. Hence the $h_n$ are orthogonal, with
 $$ \lVert h_n \rVert_2^2 = 2^{n - 1/2} \, n! , \qquad e_n = \frac{h_n}{\lVert h_n \rVert_2} . $$ {#eq:plch-hermite-norm}
+@fig:plch-hermite shows $e_0$ to $e_4$.
 
 The eigenvector property comes from an operator that raises the index. For $g \in \mathcal{S}(\mathbb{R})$ let $C g(x) = x g(x) - \frac{1}{2\pi} g'(x)$. By the rules for derivatives and moments in Chapter 5, the transform of $g'$ is $2\pi i \xi \hat g$, and the transform of $x g$ is $\frac{i}{2\pi} \hat g'$. Hence
 $$ \widehat{C g}(\xi) = \frac{i}{2\pi} \hat g'(\xi) - i \xi \hat g(\xi) = -i \, C \hat g(\xi) . $$ {#eq:plch-ladder}
@@ -65,7 +66,7 @@ So dominated convergence allows us to integrate the series term by term, and $\h
 ::: corollary cor:plch-eigenvalues (The transform is diagonal)
 For $f \in L^2(\mathbb{R})$,
 $$ \mathcal{F} f = \sum_{n=0}^{\infty} (-i)^n \langle e_n, f \rangle \, e_n . $$
-The eigenvalues of $\mathcal{F}$ are $1, -i, -1, i$. The eigenspace of $(-i)^k$ is the closed span of the $e_n$ with $n \equiv k \pmod 4$, and $L^2(\mathbb{R})$ is the orthogonal sum of the four eigenspaces. Moreover $\mathcal{F}^4 = I$, and $\mathcal{F}^2 f(x) = f(-x)$.
+The eigenvalues of $\mathcal{F}$ are $1, -i, -1, i$ (@fig:plch-eigenvalues). The eigenspace of $(-i)^k$ is the closed span of the $e_n$ with $n \equiv k \pmod 4$, and $L^2(\mathbb{R})$ is the orthogonal sum of the four eigenspaces. Moreover $\mathcal{F}^4 = I$, and $\mathcal{F}^2 f(x) = f(-x)$.
 :::
 
 ::: proof
@@ -76,7 +77,7 @@ By @thm:hilb-parseval, $f = \sum \langle e_n, f \rangle e_n$. Apply the continuo
 The four eigenvalues $1, -i, -1, i$ of $\mathcal{F}$ on the unit circle, each with the Hermite functions in its eigenspace. The transform turns each $e_n$ by the angle $-\frac{n\pi}{2}$.
 :::
 
-The Hermite functions are also eigenfunctions of the operator $-\frac{d^2}{dx^2} + 4\pi^2 x^2$ of the harmonic oscillator, with the eigenvalues $2\pi(2n + 1)$ (@exr:plch-oscillator). This operator commutes with $\mathcal{F}$, which explains why the two share eigenvectors.
+By @exr:plch-oscillator the $h_n$ are also eigenfunctions of the harmonic oscillator $-\frac{d^2}{dx^2} + 4\pi^2 x^2$, which commutes with $\mathcal{F}$.
 
 ## Computing Hermite functions
 

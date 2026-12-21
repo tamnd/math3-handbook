@@ -37,7 +37,7 @@ title: Solutions
 ::: answer chk:plch-hilbert
 1. $H(H f) = -f$ and $\lVert H f \rVert_2 = \lVert f \rVert_2$, by @thm:plch-hilbert-unitary.
 2. Translation multiplies the transform by $e^{-2\pi i h \xi}$, which commutes with the multiplier. So $H \mathbf{1}_{[0, 2]}(x) = H \mathbf{1}_{[-1, 1]}(x - 1) = \frac{1}{\pi} \ln \big| \frac{x}{x - 2} \big|$.
-3. The box lies in $L^2 \cap L^\infty$, but its Hilbert transform tends to infinity in absolute value near $\pm 1$, so it is not essentially bounded.
+3. The box is bounded, but its Hilbert transform is unbounded near $\pm 1$ by @eq:plch-hilbert-box.
 :::
 
 ::: answer chk:plch-lp
@@ -49,7 +49,7 @@ title: Solutions
 ## Solutions
 
 ::: solution exr:plch-exp-norms
-$\lVert f \rVert_2^2 = 2 \int_0^\infty e^{-2ax} \, dx = \frac1a$. Next, $\hat f(\xi) = 2 \operatorname{Re} \int_0^\infty e^{-(a + 2\pi i \xi) x} \, dx = 2 \operatorname{Re} \frac{1}{a + 2\pi i \xi} = \frac{2a}{a^2 + 4\pi^2 \xi^2}$. Since $f \in L^1 \cap L^2$, part 2 of @thm:plch-plancherel gives $4a^2 \int \frac{d\xi}{(a^2 + 4\pi^2 \xi^2)^2} = \frac1a$, and the integral is $\frac{1}{4a^3}$. For $a = 1$ the check of Section 6.5 returns $0.25000$.
+$\lVert f \rVert_2^2 = 2 \int_0^\infty e^{-2ax} \, dx = \frac1a$. Next, $\hat f(\xi) = 2 \operatorname{Re} \int_0^\infty e^{-(a + 2\pi i \xi) x} \, dx = 2 \operatorname{Re} \frac{1}{a + 2\pi i \xi} = \frac{2a}{a^2 + 4\pi^2 \xi^2}$. Since $f \in L^1 \cap L^2$, part 2 of @thm:plch-plancherel gives $4a^2 \int \frac{d\xi}{(a^2 + 4\pi^2 \xi^2)^2} = \frac1a$, and the integral is $\frac{1}{4a^3}$.
 :::
 
 ::: solution exr:plch-sinc-square
@@ -65,17 +65,16 @@ For $f \in \mathcal{S}(\mathbb{R}^n)$, $\mathcal{F}(\hat f)(x) = \int \hat f(\xi
 :::
 
 ::: solution exr:plch-oscillator
-In the variable $y = \sqrt{2\pi} x$, $C = \frac{1}{\sqrt{2\pi}} (y - \frac{d}{dy})$ and $D = \frac{1}{\sqrt{2\pi}} (y + \frac{d}{dy})$. The proof of @prop:plch-hermite-transform gives $C h_n = \frac{1}{\sqrt{2\pi}} h_{n+1}$, and $D h_n = \frac{1}{\sqrt{2\pi}} H_n'(y) e^{-y^2/2} = \frac{2n}{\sqrt{2\pi}} h_{n-1}$. Hence $C D h_n = \frac{n}{\pi} h_n$ and $D C h_n = \frac{n + 1}{\pi} h_n$, so $(C D + D C) h_n = \frac{2n + 1}{\pi} h_n$. On the other hand, $\frac{d}{dx}(x g) = x g' + g$ gives $C D + D C = 2x^2 - \frac{1}{2\pi^2} \frac{d^2}{dx^2}$. Multiplying by $2\pi^2$ gives the claim. The test of the package checks the eigenvalue $2\pi (2n + 1)$ for $n = 0$ and $n = 3$.
+In the variable $y = \sqrt{2\pi} x$, $C = \frac{1}{\sqrt{2\pi}} (y - \frac{d}{dy})$ and $D = \frac{1}{\sqrt{2\pi}} (y + \frac{d}{dy})$. The proof of @prop:plch-hermite-transform gives $C h_n = \frac{1}{\sqrt{2\pi}} h_{n+1}$, and $D h_n = \frac{1}{\sqrt{2\pi}} H_n'(y) e^{-y^2/2} = \frac{2n}{\sqrt{2\pi}} h_{n-1}$. Hence $C D h_n = \frac{n}{\pi} h_n$ and $D C h_n = \frac{n + 1}{\pi} h_n$, so $(C D + D C) h_n = \frac{2n + 1}{\pi} h_n$. On the other hand, $\frac{d}{dx}(x g) = x g' + g$ gives $C D + D C = 2x^2 - \frac{1}{2\pi^2} \frac{d^2}{dx^2}$. Multiplying by $2\pi^2$ gives the claim.
 :::
 
 ::: solution exr:plch-sinc-cube
 $\hat B(x) = \pi \int_{-1/(2\pi)}^{1/(2\pi)} e^{-2\pi i x \xi} \, d\xi = \frac{\sin x}{x}$. The convolution $B * B$ is the triangle $\pi^2 \max(\frac1\pi - |\xi|, 0)$, and its transform is $(\frac{\sin x}{x})^2$ by the convolution theorem of Chapter 5. All functions are real, so Plancherel's theorem gives
 $$ \int \Big( \frac{\sin x}{x} \Big)^3 dx = \langle \mathcal{F}(B * B), \mathcal{F} B \rangle = \langle B * B, B \rangle = \pi^3 \int_{-1/(2\pi)}^{1/(2\pi)} \Big( \frac1\pi - |\xi| \Big) d\xi = \pi^3 \cdot \frac{3}{4\pi^2} = \frac{3\pi}{4} . $$
-The test of the package finds $2.35619449$ by quadrature.
 :::
 
 ::: solution exr:plch-hilbert-cos
-Expand $\cos(x - y) = \cos x \cos y + \sin x \sin y$. The term with $\frac{\cos y}{y}$ is odd and integrates to $0$ over the symmetric set. So $H_\varepsilon \cos(x) = \frac{2}{\pi} \sin x \int_\varepsilon^{1/\varepsilon} \frac{\sin y}{y} \, dy$, which tends to $\sin x$ by the Dirichlet integral. On the circle the conjugate of $\cos \theta$ is also $\sin \theta$, and both come from the multiplier $-i \operatorname{sgn}$.
+Expand $\cos(x - y) = \cos x \cos y + \sin x \sin y$. The term with $\frac{\cos y}{y}$ is odd and integrates to $0$ over the symmetric set. So $H_\varepsilon \cos(x) = \frac{2}{\pi} \sin x \int_\varepsilon^{1/\varepsilon} \frac{\sin y}{y} \, dy$, which tends to $\sin x$ by the Dirichlet integral.
 :::
 
 ::: solution exr:plch-hilbert-interval
@@ -111,7 +110,7 @@ $\lVert f \rVert_2^2 = -\int x \, (|f|^2)' \, dx = -2 \operatorname{Re} \int x \
 :::
 
 ::: hint exr:plch-plancherel-1910
-The kernel is $\int_0^\xi e^{-2\pi i x \eta} \, d\eta$, the transform of $\mathbf{1}_{[0, \xi]}$. For $u, v \in L^2$, Plancherel's theorem and @eq:plch-rules give $\int (\mathcal{F} u) v = \int u (\mathcal{F} v)$. So the integral equals $\int_0^\xi \mathcal{F} f(\eta) \, d\eta$, which has the derivative $\mathcal{F} f(\xi)$ almost everywhere.
+The kernel is $\int_0^\xi e^{-2\pi i x \eta} \, d\eta$, the transform of $\mathbf{1}_{[0, \xi]}$. For $u, v \in L^2$, Plancherel's theorem and @eq:plch-rules give $\int (\mathcal{F} u) v = \int u (\mathcal{F} v)$. So the integral equals $\int_0^\xi \mathcal{F} f(\eta) \, d\eta$, which has the derivative $\mathcal{F} f(\xi)$ almost everywhere by the Lebesgue differentiation theorem.
 :::
 
 ::: hint exr:plch-wiener

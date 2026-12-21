@@ -8,7 +8,7 @@ The box $\chi = \mathbf{1}_{[-1/2, 1/2]}$ has the transform $\hat \chi(\xi) = \f
 Left: $\chi^2$, the square of the box, with area $1$. Right: $\big(\frac{\sin \pi \xi}{\pi \xi}\big)^2$ on $[-4, 4]$. The shaded area over $[-4, 4]$ is $0.9747$, and over the whole line it is $1$.
 :::
 
-The function $\frac{\sin \pi x}{\pi x}$ is square integrable, but it is not integrable, so the integral of Chapter 5 does not define its transform. Its transform should be the box. Plancherel's theorem makes this precise: the transform extends to a map of $L^2(\mathbb{R}^n)$ onto itself that keeps lengths and angles. The rest of the chapter studies this map: its eigenvectors, the Hilbert transform, and what happens on $L^p$.
+The function $\frac{\sin \pi x}{\pi x}$ is square integrable, but it is not integrable, so the integral of Chapter 5 does not define its transform. Its transform should be the box. Plancherel's theorem makes this precise: the transform extends to a map of $L^2(\mathbb{R}^n)$ onto itself that keeps lengths and angles.
 
 ## Goals
 
@@ -23,6 +23,6 @@ After this chapter you can:
 
 ## Prerequisites
 
-From Chapter 5 you need the transform of an integrable function with its rules and the convolution theorem. You also need the Gaussian $e^{-\pi |x|^2}$, the Schwartz space $\mathcal{S}(\mathbb{R}^n)$, the density of $C_c^\infty(\mathbb{R}^n)$ in $L^p(\mathbb{R}^n)$ for $p < \infty$, the multiplication formula and Fourier inversion. From N6 you need Hölder's inequality (@thm:lsp-holder), the completeness of $L^p$ (@thm:lsp-riesz-fischer), dominated convergence (@thm:mct-dominated), Fubini's theorem (@thm:fub-fubini) and Riesz's subsequence theorem (@prop:lsp-riesz-subsequence). From N7 you need complete orthonormal systems (@def:hilb-complete-system) and Parseval's identity (@thm:hilb-parseval). Section 6.3 uses the extension of uniformly continuous maps from N3 (@thm:cmpl-extension), and Section 6.6 uses the Dirichlet integral (@prop:res-dirichlet-integral) and principal values (@def:res-principal-value) from N5.
+From Chapter 5 you need the transform on $L^1$ with its rules, the Gaussian, the Schwartz space $\mathcal{S}(\mathbb{R}^n)$, the density of $C_c^\infty(\mathbb{R}^n)$ in $L^p(\mathbb{R}^n)$, the multiplication formula and Fourier inversion. From N6 you need Hölder's inequality (@thm:lsp-holder) and the completeness of $L^p$ (@thm:lsp-riesz-fischer). You also need dominated convergence (@thm:mct-dominated), Fubini's theorem (@thm:fub-fubini) and Riesz's subsequence theorem (@prop:lsp-riesz-subsequence). From N7 you need complete orthonormal systems (@def:hilb-complete-system) and Parseval's identity (@thm:hilb-parseval). Section 6.3 uses the extension of uniformly continuous maps from N3 (@thm:cmpl-extension), and Section 6.6 uses the Dirichlet integral (@prop:res-dirichlet-integral) and principal values (@def:res-principal-value) from N5.
 
 As in Chapter 5, $\hat f(\xi) = \int f(x) e^{-2\pi i x \cdot \xi} \, dx$ for $f \in L^1(\mathbb{R}^n)$. On $L^2(\mathbb{R}^n)$ the inner product is $\langle f, g \rangle = \int \overline{f} g$, conjugate linear in $f$ as in N7, and $\lVert f \rVert_2^2 = \langle f, f \rangle$.

@@ -4,14 +4,14 @@ title: The transform on $L^2$
 
 A linear map that keeps norms on a dense subspace extends to the closure. Here the subspace is $\mathcal{S}(\mathbb{R}^n)$, the closure is $L^2(\mathbb{R}^n)$, and the extension is the transform of a square integrable function.
 
-The map $f \mapsto \hat f$ from $\mathcal{S}(\mathbb{R}^n)$ into $L^2(\mathbb{R}^n)$ satisfies $\lVert \hat f - \hat g \rVert_2 = \lVert f - g \rVert_2$ by @thm:plch-schwartz, so it is uniformly continuous for the distance of $L^2$. The Schwartz space is dense in $L^2(\mathbb{R}^n)$, and $L^2(\mathbb{R}^n)$ is complete (@thm:lsp-riesz-fischer). By @thm:cmpl-extension there is exactly one continuous map of $L^2(\mathbb{R}^n)$ into itself that agrees with $f \mapsto \hat f$ on $\mathcal{S}(\mathbb{R}^n)$.
+The map $f \mapsto \hat f$ from $\mathcal{S}(\mathbb{R}^n)$ into $L^2(\mathbb{R}^n)$ satisfies $\lVert \hat f - \hat g \rVert_2 = \lVert f - g \rVert_2$ by @thm:plch-schwartz, so it is uniformly continuous for the distance of $L^2$. The Schwartz space is dense in $L^2(\mathbb{R}^n)$, and $L^2(\mathbb{R}^n)$ is complete (@thm:lsp-riesz-fischer). By @thm:cmpl-extension there is exactly one continuous map of $L^2(\mathbb{R}^n)$ into itself that agrees with $f \mapsto \hat f$ on $\mathcal{S}(\mathbb{R}^n)$ (@fig:plch-extension).
 
 ::: definition def:plch-transform-l2 (Fourier-Plancherel transform)
 The **Fourier-Plancherel transform** is the continuous map $\mathcal{F} \colon L^2(\mathbb{R}^n) \to L^2(\mathbb{R}^n)$ with $\mathcal{F} f = \hat f$ for $f \in \mathcal{S}(\mathbb{R}^n)$. If $f_k \in \mathcal{S}(\mathbb{R}^n)$ and $\lVert f_k - f \rVert_2 \to 0$, then $\mathcal{F} f$ is the limit in $L^2$ of $\hat f_k$.
 :::
 
 ::: figure fig:plch-extension {fig=n8-plch-extension width=0.85}
-The extension. The Schwartz space is dense in $L^2(\mathbb{R}^n)$, and the transform maps it onto itself and keeps distances. A sequence $f_k \to f$ of Schwartz functions has transforms $\hat f_k$ at the same mutual distances, so they converge, and their limit is $\mathcal{F} f$.
+The extension. Schwartz functions $f_k \to f$ have transforms $\hat f_k$ at the same mutual distances, so these converge, and their limit is $\mathcal{F} f$.
 :::
 
 ::: theorem thm:plch-plancherel (Plancherel's theorem)
@@ -29,9 +29,9 @@ Part 2. Let $f \in L^1 \cap L^2$. By dominated convergence (@thm:mct-dominated),
 Now $|\hat f_k(\xi) - \hat f(\xi)| \le \lVert f_k - f \rVert_1$ for every $\xi$, so $\hat f_k \to \hat f$ at every point. Also $\hat f_k \to \mathcal{F} f$ in $L^2$. By @prop:lsp-modes and @prop:lsp-riesz-subsequence, a subsequence of $(\hat f_k)$ converges to $\mathcal{F} f$ almost everywhere. Hence $\mathcal{F} f = \hat f$ almost everywhere.
 :::
 
-This is **Plancherel's theorem**. By part 1, $\mathcal{F}$ is a [[unitary-operator|unitary operator]] in the sense of A2, now on a space of infinite dimension. N7, in its pages on where to go next, promised that N8 would prove that the transform is a unitary map of $L^2(\mathbb{R}^n)$; part 1 keeps that promise. By part 2 we may write $\hat f$ for $\mathcal{F} f$ without confusion, and we often do.
+This is **Plancherel's theorem**. By part 1, $\mathcal{F}$ is a [[unitary-operator|unitary operator]] in the sense of A2, now on a space of infinite dimension. Part 1 keeps the promise of N7 that N8 would prove this. By part 2 we may write $\hat f$ for $\mathcal{F} f$ without confusion, and we often do.
 
-Part 2 is not automatic. For $f \in L^2$ the transform $\mathcal{F} f$ is an element of $L^2$, a class of functions equal almost everywhere, and it has no value at a single point. For $f \in L^1$ the transform $\hat f$ is a continuous function. Part 2 says that the class $\mathcal{F} f$ contains the continuous function $\hat f$.
+Part 2 is not automatic. The transform $\mathcal{F} f$ is a class of functions equal almost everywhere, with no value at a point, and part 2 says that this class contains the continuous function $\hat f$.
 
 ## The transform as a limit
 

@@ -56,7 +56,6 @@ func Transform(f func(float64) float64, xi, a float64, m int) complex128 {
 // ||f^||_2 on [-b, b] by the trapezoid rule with k steps, where each value
 // f^(xi) is computed by Transform with a and m.
 func Check(f func(float64) float64, a float64, m int, b float64, k int) (nf, nhat float64) {
-	// region check
 	h := 2 * a / float64(m)
 	for j := 0; j <= m; j++ {
 		w := h
@@ -66,6 +65,7 @@ func Check(f func(float64) float64, a float64, m int, b float64, k int) (nf, nha
 		v := f(-a + float64(j)*h)
 		nf += w * v * v
 	}
+	// region check
 	g := 2 * b / float64(k)
 	for j := 0; j <= k; j++ {
 		w := g

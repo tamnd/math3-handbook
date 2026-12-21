@@ -15,7 +15,7 @@ Show that $h_2(x) = (8\pi x^2 - 2) e^{-\pi x^2}$, and use the derivative rules o
 :::
 
 ::: exercise exr:plch-double {level=2}
-Show that $\mathcal{F}(\mathcal{F} f)(x) = f(-x)$ for almost every $x$, for every $f \in L^2(\mathbb{R}^n)$. Do not use Hermite functions. Start from the inversion theorem on $\mathcal{S}(\mathbb{R}^n)$ and use the density of $\mathcal{S}(\mathbb{R}^n)$.
+Show that $\mathcal{F}(\mathcal{F} f)(x) = f(-x)$ for almost every $x$, for every $f \in L^2(\mathbb{R}^n)$. Do not use Hermite functions.
 :::
 
 ::: exercise exr:plch-oscillator {level=2}
@@ -27,7 +27,7 @@ Let $B = \pi \mathbf{1}_{[-1/(2\pi), 1/(2\pi)]}$. Show that $\hat B(x) = \frac{\
 :::
 
 ::: exercise exr:plch-hilbert-cos {level=2}
-Let $H_\varepsilon$ be as in @prop:plch-principal-value. Show that $H_\varepsilon \cos(x) \to \sin x$ for every $x$ as $\varepsilon \to 0$, although $\cos \notin L^2(\mathbb{R})$. Compare with the conjugate function on the circle.
+Let $H_\varepsilon$ be as in @prop:plch-principal-value. Show that $H_\varepsilon \cos(x) \to \sin x$ for every $x$ as $\varepsilon \to 0$, although $\cos \notin L^2(\mathbb{R})$.
 :::
 
 ::: exercise exr:plch-hilbert-interval {level=2}
@@ -63,13 +63,12 @@ For $f \in L^2(\mathbb{T})$, let $\tilde f \in L^2(\mathbb{T})$ have the coeffic
 :::
 
 ::: exercise exr:plch-uncertainty {level=3}
-Let $f \in \mathcal{S}(\mathbb{R})$. Prove that $\lVert f \rVert_2^2 \le 4\pi \lVert x f \rVert_2 \, \lVert \xi \hat f \rVert_2$. Integrate $|f|^2 = \frac{d}{dx}(x) |f|^2$ by parts, use the Cauchy-Schwarz inequality and Plancherel's theorem for $f'$. Show that the Gaussian $e^{-\pi x^2}$ gives equality.
+Let $f \in \mathcal{S}(\mathbb{R})$. Prove that $\lVert f \rVert_2^2 \le 4\pi \lVert x f \rVert_2 \, \lVert \xi \hat f \rVert_2$. Show that the Gaussian $e^{-\pi x^2}$ gives equality.
 :::
 
 ::: exercise exr:plch-plancherel-1910 {level=4 source=plancherel1910}
 Plancherel defined the transform of $f \in L^2(\mathbb{R})$ through the derivative of an integral. Show that for almost every $\xi$,
 $$ \mathcal{F} f(\xi) = \frac{d}{d\xi} \int_{-\infty}^{\infty} f(x) \, \frac{e^{-2\pi i x \xi} - 1}{-2\pi i x} \, dx . $$
-Write the kernel as the transform of $\mathbf{1}_{[0, \xi]}$, apply the multiplication formula in $L^2$, and use the Lebesgue differentiation theorem.
 :::
 
 ::: exercise exr:plch-wiener {level=4 source=wiener1933}

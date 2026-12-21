@@ -627,6 +627,8 @@ symbols:
         meaning: the basis element diag(1, -1) of sl(2, R), and a homotopy H(t, u) of loops
       - scope: G5/04-covering-spaces
         meaning: the subgroup p_* pi_1 of a covering space, the image of its fundamental group
+      - scope: N8/06-plancherel
+        meaning: the Hilbert transform on L^2(R), as H f, the multiplier -i sgn(xi)
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -1746,6 +1748,8 @@ symbols:
         meaning: the hat matrix H_lambda = X (X^T X + lambda I)^{-1} X^T of ridge regression
       - scope: N8
         meaning: the heat kernel on the circle H_t, the sum over n of e^{-n^2 t} e^{in theta}
+      - scope: N8/06-plancherel
+        meaning: the n-th Hermite polynomial of the physicists, (-1)^n e^{x^2} (d/dx)^n e^{-x^2}, as H_n
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -1809,6 +1813,9 @@ symbols:
     meaning: a σ-algebra on the sample space, the family of events
     concept: sigma-algebra
     volume: P1
+    local:
+      - scope: N8/06-plancherel
+        meaning: the Fourier-Plancherel transform on L^2(R^n), as \mathcal{F} f
   - latex: '\mathbb{P}(.)'
     meaning: the probability of the event A; with a bar, as \mathbb{P}(A \mid B), the conditional probability of A given B (Chapter 2)
     concept: probability-measure
@@ -4998,6 +5005,8 @@ symbols:
         meaning: the polytabloid e_t = kappa_t {t} of a tableau t, the signed sum of the tabloids of the column permutations of t
       - scope: N8
         meaning: the wave e^{i n theta} on the circle, as e_n
+      - scope: N8/06-plancherel
+        meaning: the normalized Hermite function, h_n divided by its L^2 norm, as e_n
   - latex: '\operatorname{Res}(.)'
     meaning: the resultant of two polynomials f and g, as Res(f, g)
     concept: resultant
@@ -7955,6 +7964,15 @@ symbols:
     meaning: the sine integral, Si(x) the integral of sin(t)/t from 0 to x
     concept: gibbs-phenomenon
     volume: N8
+  # N8 Fourier Analysis, Chapter 6
+  - latex: 'h_{.}'
+    meaning: the n-th Hermite function H_n(sqrt(2 pi) x) e^{-pi x^2} on R, as h_n
+    concept: hermite-function
+    volume: N8
+  - latex: "p'"
+    meaning: the conjugate exponent p/(p - 1) of p, with 1/p + 1/p' = 1
+    concept: hausdorff-young-inequality
+    volume: N8
   # A7 Commutative Algebra, Chapter 1
   - latex: '\operatorname{Spec} .'
     meaning: the prime spectrum of a commutative ring A, the set of its prime ideals with the Zariski topology
@@ -7973,6 +7991,9 @@ symbols:
     meaning: the localization of A at the powers of f
     concept: ring-localization
     volume: A7
+    local:
+      - scope: N8/06-plancherel
+        meaning: the autocorrelation of f in L^2, the integral of conj(f(y)) f(y + x) over y
   - latex: 'A_{\mathfrak{p}}'
     meaning: the localization of A at the complement of a prime p
     concept: ring-localization

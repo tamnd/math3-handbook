@@ -28,13 +28,12 @@ On the line, let $f(x) = x e^{-\pi x^2}$. By the rule for moments in Chapter 5, 
 
 The constant in the theorem depends on the convention. If $F(\xi) = \int f(x) e^{-i x \xi} \, dx$ on the line, then $F(\xi) = \hat f(\frac{\xi}{2\pi})$, and the substitution $\xi = 2\pi \eta$ gives
 $$ \int_{-\infty}^{\infty} |F(\xi)|^2 \, d\xi = 2\pi \int_{-\infty}^{\infty} |f(x)|^2 \, dx . $$ {#eq:plch-other-convention}
-@exr:plch-sinc-cube uses this form for an integral of a power of $\frac{\sin x}{x}$.
 
 ## The dense subspace
 
 By Chapter 5, $C_c^\infty(\mathbb{R}^n)$ is dense in $L^2(\mathbb{R}^n)$, and it lies in $\mathcal{S}(\mathbb{R}^n)$. So the Schwartz space is a dense subspace of $L^2(\mathbb{R}^n)$. On it, $f \mapsto \hat f$ is a linear bijection onto the same subspace, and by @thm:plch-schwartz it keeps inner products. A map with these properties on a dense subspace of a Hilbert space extends to the whole space, and Section 6.3 carries this out.
 
-The theorem also holds for $f, g \in L^1(\mathbb{R}^n) \cap L^2(\mathbb{R}^n)$, where both transforms are defined by integrals. That is part 2 of the main theorem of Section 6.3. @exr:plch-gauss-proof proves it directly, with the autocorrelation of Section 6.5 and Gaussians.
+The theorem also holds on $L^1(\mathbb{R}^n) \cap L^2(\mathbb{R}^n)$, by Section 6.3, and @exr:plch-gauss-proof proves this directly with Gaussians.
 
 ::: check chk:plch-schwartz
 1. Check @eq:plch-schwartz for $f = g = e^{-\pi x^2}$ on the line.
