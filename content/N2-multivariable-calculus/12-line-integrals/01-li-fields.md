@@ -15,8 +15,6 @@ Let $U$ be an open set of $\mathbb{R}^n$. A **vector field** on $U$ is a map $\m
 
 We draw a vector field by its arrows: at a point $\mathbf{p}$ we draw the vector $\mathbf{F}(\mathbf{p})$ with its tail at $\mathbf{p}$. The arrows of a real field are often too long for the picture, so we draw $c \, \mathbf{F}(\mathbf{p})$ with one fixed factor $c > 0$ for the whole picture. In the plane we write $\mathbf{F} = (P, Q)$, with two functions $P, Q \colon U \to \mathbb{R}$, and in space $\mathbf{F} = (P, Q, R)$.
 
-A vector field and a map $U \to \mathbb{R}^n$ are the same thing. The words show how we think of the map: a map sends a point to a point, and a vector field attaches an arrow to each point.
-
 ::: example ex:li-gallery (Four fields of the plane)
 @fig:li-gallery shows four fields on $\mathbb{R}^2$.
 
@@ -37,8 +35,6 @@ A mass $M$ at the origin of space pulls a mass $m$ at the point $\mathbf{x} \ne 
 $$ \mathbf{F}(\mathbf{x}) = -\frac{G M m}{\lVert \mathbf{x} \rVert^3} \, \mathbf{x} , $$ {#eq:li-gravity}
 where $G$ is the constant of gravitation. This is a vector field on the open set $\mathbb{R}^3 \setminus \{ \mathbf{0} \}$ of class $C^1$. Its arrows point to the origin, and their length $GMm / \lVert \mathbf{x} \rVert^2$ falls with the square of the distance. A field of the form $\mathbf{F}(\mathbf{x}) = g(\lVert \mathbf{x} \rVert) \, \mathbf{x} / \lVert \mathbf{x} \rVert$ is a central field. Here $g(r) = -GMm/r^2$.
 :::
-
-Not every rule that gives vectors is a vector field in the sense of @def:vector-field. The unit tangent of the unit circle gives a vector at each point of the circle, but the circle is not an open set, and the rule says nothing at the other points of the plane. The rotation field extends it: on the circle, $(-y, x)$ is the unit tangent.
 
 ## Flow lines
 
@@ -64,7 +60,7 @@ For $\mathbf{F} = (x, -y)$ the system is $x' = x$, $y' = -y$, with the solutions
 Flow lines of two fields, with the arrows of the field in grey. (a) For the rotation field the flow lines are circles, run counterclockwise. (b) For the field $(x, -y)$ they are parts of the hyperbolas $xy = c$ and the four half axes. The arrow heads show the direction of the motion. At the origin both fields are 0, and the flow line through it stays there.
 :::
 
-The flow lines of a gradient field $\nabla f$ are the curves of steepest ascent of $f$. Along such a curve, $(f \circ \boldsymbol{\gamma})'(t) = \nabla f(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t) = \lVert \nabla f(\boldsymbol{\gamma}(t)) \rVert^2 \ge 0$ by the chain rule, so $f$ grows along the flow line. Rain runs down a hill along the flow lines of $-\nabla h$, where $h$ is the height.
+The flow lines of a gradient field $\nabla f$ are the curves of steepest ascent of $f$. Along such a curve, $(f \circ \boldsymbol{\gamma})'(t) = \nabla f(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t) = \lVert \nabla f(\boldsymbol{\gamma}(t)) \rVert^2 \ge 0$ by the chain rule, so $f$ grows along the flow line.
 
 ::: remark rem:li-flow-existence (Do flow lines exist?)
 For a field of class $C^1$ there is a flow line through each point, and two flow lines through the same point at the same time agree. This is the theorem of Picard and Lindelöf on differential equations, which is outside this chapter. We do not use it: in this chapter flow lines help us to see a field, and in each example we find them by a formula.

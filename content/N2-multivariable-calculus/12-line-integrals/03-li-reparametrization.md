@@ -2,7 +2,7 @@
 title: Changing the parameter
 ---
 
-A curve is a map, but in most problems we care about the path it traces and the direction in which it runs. The circle $(\cos t, \sin t)$ for $0 \le t \le 2\pi$ and the circle $(\cos 2u, \sin 2u)$ for $0 \le u \le \pi$ trace the same path in the same direction, at different speeds. This section shows that a line integral does not see the speed. It sees the direction only through a sign.
+The circle $(\cos t, \sin t)$ for $0 \le t \le 2\pi$ and the circle $(\cos 2u, \sin 2u)$ for $0 \le u \le \pi$ trace the same path in the same direction, at different speeds. A line integral does not see the speed, and it sees the direction only through a sign.
 
 ## Reparametrization
 
@@ -34,7 +34,7 @@ For part 3 the integrand is $f(\boldsymbol{\gamma}(\varphi(u))) \, \lVert \bolds
 ::: lean thm:line-integral-reparametrization
 :::
 
-So the line integral of a vector field depends on the trace and on a direction, which we call an orientation of the curve. The line integral of a function depends on the trace only. @fig:li-reversal shows the reason. When the direction changes, each velocity vector turns around and each dot product $\mathbf{F} \cdot \boldsymbol{\gamma}'$ changes sign, but the speed $\lVert \boldsymbol{\gamma}' \rVert$ stays the same.
+So the line integral of a vector field depends on the trace and on a direction, which we call an orientation of the curve. The line integral of a function depends on the trace only. @fig:li-reversal shows why: when the direction changes, each velocity vector turns around and each dot product $\mathbf{F} \cdot \boldsymbol{\gamma}'$ changes sign, but the speed $\lVert \boldsymbol{\gamma}' \rVert$ stays the same.
 
 ::: figure fig:li-reversal {fig=n2-reversal width=0.85}
 The rotation field $\mathbf{F}(x, y) = (-y, x)$ along the upper half of the unit circle, run in the two directions. At three points the velocity (short, black) and the field (long, coloured) start at the curve. On the left the curve runs counterclockwise from $(1, 0)$ to $(-1, 0)$, each velocity points along $\mathbf{F}$, and the line integral is $\pi$. On the right the same half circle runs clockwise, each velocity points against $\mathbf{F}$, and the line integral is $-\pi$.
@@ -48,7 +48,7 @@ the same value as for $(\cos t, \sin t)$ with $0 \le t \le \pi$ in @fig:li-rever
 
 ## Oriented paths and sums
 
-Because of @thm:line-integral-reparametrization we can give a curve by its trace and its direction, and we do not need to name a parameter. "The segment from $\mathbf{p}$ to $\mathbf{q}$" means any parametrization in that direction. We use $\boldsymbol{\gamma}(t) = \mathbf{p} + t(\mathbf{q} - \mathbf{p})$ for $0 \le t \le 1$. "The unit circle, counterclockwise" means $(\cos t, \sin t)$ for $0 \le t \le 2\pi$, or any parametrization that runs once around in the same direction. For a closed curve we sometimes write $\oint_{\boldsymbol{\gamma}} \mathbf{F} \cdot d\mathbf{r}$ to show that the curve is closed.
+Because of @thm:line-integral-reparametrization we can give a curve by its trace and its direction. "The segment from $\mathbf{p}$ to $\mathbf{q}$" means any parametrization in that direction, such as $\boldsymbol{\gamma}(t) = \mathbf{p} + t(\mathbf{q} - \mathbf{p})$ for $0 \le t \le 1$. "The unit circle, counterclockwise" means $(\cos t, \sin t)$ for $0 \le t \le 2\pi$, or any parametrization that runs once around in the same direction. For a closed curve we sometimes write $\oint_{\boldsymbol{\gamma}} \mathbf{F} \cdot d\mathbf{r}$.
 
 With @prop:li-rules, the integral along a path made of pieces is the sum of the integrals along the pieces, each with its own direction. A path that goes along a piece and then back along the same piece adds nothing, by part 2 of the theorem.
 
