@@ -1,7 +1,7 @@
 ---
 title: Cực trị
 source: content/N2-multivariable-calculus/07-extrema/index.md
-source_hash: "ef7095a3"
+source_hash: "fc8f9d0a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một hàm nhiều biến đạt giá trị lớn nhất và nhỏ nhất của 
 Hàm $x^3 - 3x + y^3 - 3y$ trên $[-2, 2]^2$. (a) Đồ thị, co theo chiều cao với tỉ lệ $1/4$, cùng bốn điểm tới hạn. (b) Các đường mức. Gần cực tiểu $(1, 1)$ và cực đại $(-1, -1)$ chúng là các đường cong đóng bao quanh điểm đó. Qua hai điểm tới hạn còn lại có đường mức $f = 0$ đi qua, và đường mức này tự cắt tại đó.
 :::
 
-Trước hết chương này tìm các ứng viên: tại một cực trị nằm ở điểm trong, gradient bằng không. Sau đó tính xác định của dạng toàn phương của ma trận Hesse, một chủ đề của A1, trong phần lớn các trường hợp quyết định đó là cực tiểu, cực đại hay điểm yên ngựa, và ta xét các trường hợp suy biến bằng tay. Trên một tập compact, ta tìm giá trị lớn nhất và giá trị nhỏ nhất trong số các điểm tới hạn và trên biên. Hai ứng dụng kết thúc chương: bình phương tối thiểu, nơi giải tích lại cho ta hệ phương trình chuẩn, và các hàm lồi, mà phương pháp hạ gradient cực tiểu hóa từng bước một.
+Trước hết chương này tìm các ứng viên: tại một cực trị nằm ở điểm trong, gradient bằng không. Sau đó dạng toàn phương của ma trận Hesse, mà tính xác định là một chủ đề của A1, trong phần lớn các trường hợp quyết định đó là cực tiểu, cực đại hay điểm yên ngựa, và ta xét các trường hợp suy biến bằng tay. Trên một tập compact, ta tìm giá trị lớn nhất và giá trị nhỏ nhất trong số các điểm tới hạn và trên biên. Hai ứng dụng kết thúc chương: bình phương tối thiểu, nơi giải tích lại cho ta hệ phương trình chuẩn, và các hàm lồi, mà phương pháp hạ gradient cực tiểu hóa từng bước một.
 
 ## Mục tiêu
 
