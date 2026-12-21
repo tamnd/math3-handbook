@@ -100,7 +100,7 @@ The number $2^n$ begins with $d$ exactly when $d \cdot 10^m \le 2^n < (d + 1) 10
 For $d = 1$ the limit is $\log_{10} 2 = 0.30103$, and for $d = 9$ it is $0.04576$. Benford found these proportions in twenty tables of data, from river areas to street addresses [@benford1938]. The law bears his name, and N10 returns to it. @fig:fwrk-digits shows the mechanism. The fractional parts of $n \log_{10} 2$ spread evenly over $[0, 1)$, and the digit $d$ owns an interval of length $\log_{10}(1 + \frac1d)$.
 
 ::: figure fig:fwrk-digits {fig=n8-fwrk-digits panels=2 width=1.0}
-(a)~The fractional parts of $n \log_{10} 2$ for $n = 1, \dots, 60$ on $[0, 1)$, cut at the points $\log_{10} d$ into the intervals of the digits $1$ to $9$. (b)~The proportion of $n \le N$ for which $2^n$ begins with $1$, for $N \le 1000$, against the limit $0.30103$. It is $0.3$ at $N = 10$ and $N = 100$, and $0.301$ at $N = 1000$.
+(a)~The fractional parts of $n \log_{10} 2$ for $n = 1, \dots, 60$ on $[0, 1)$, cut at the points $\log_{10} d$ into the intervals of the digits $1$ to $9$. (b)~The proportion of $n \le N$ for which $2^n$ begins with $1$, for $10 \le N \le 1000$ on a logarithmic scale, against the limit $0.30103$. It is $0.3$ at $N = 10$ and $N = 100$, and $0.301$ at $N = 1000$.
 :::
 
 ::: check chk:fwrk-weyl

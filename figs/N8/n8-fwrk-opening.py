@@ -42,7 +42,7 @@ SHAPES.append((6.6, SQ[:, 0], SQ[:, 1], 0.78540))
 AREAS = (3.14159, 2.64260, 2.46740)
 for (cx, x, y, ratio), area in zip(SHAPES, AREAS):
     a = shoelace(x, y)
-    assert abs(a - area) < 1e-5 and round(4 * PI * a / (2 * PI) ** 2, 5) == ratio
+    assert abs(a - area) < 1e-5 and abs(4 * PI * a / (2 * PI) ** 2 - ratio) < 1e-5
 assert abs(4 * SIDE - 2 * PI) < 1e-12
 
 ALT = ("Three closed curves side by side, each of length 2 pi: a circle of radius 1, a flatter ellipse with semi-axes "

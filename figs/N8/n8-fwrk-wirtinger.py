@@ -35,22 +35,22 @@ def first(t):
 
 ALT = ("On the interval from -pi to pi: the solid V-shaped graph of |theta| - pi/2, from pi/2 at the ends down to "
        "-pi/2 at 0; its dashed derivative, -1 on the left half and 1 on the right half; the dotted cosine curve "
-       "-(4/pi) cos theta, close to the V; and two thin horizontal lines at heights 0.90690 and 1 that mark the norms "
-       "of f and f'.")
+       "-(4/pi) cos theta, close to the V; and two thin horizontal lines over the left half, at the heights 0.90690 "
+       "and 1, that mark the norms of f and f'.")
 
 
 @figure("n8-fwrk-wirtinger", size=(FULL * 0.95, 2.1), aspect="auto", alt=ALT)
 def wirtinger(c):
     c.axes(-PI - 0.1, PI + 0.4, -1.75, 1.75, xlabel=r"\theta", ylabel="", xticks=[-PI, PI],
            xticklabels=[r"-\pi", r"\pi"], yticks=[-1, 1], over=0.3, zero="", halo=("y-1",))
-    c.segment((-PI, NORM), (PI, NORM), color="muted", width=0.4)
-    c.segment((-PI, 1), (PI, 1), color="muted", width=0.4)
-    c.label((PI, NORM), r"\lVert f \rVert_2", pos="below right", size="scriptsize", gap=2)
-    c.label((PI, 1), r"\lVert f' \rVert_2", pos="above right", size="scriptsize", gap=2)
+    c.segment((-PI, NORM), (0, NORM), color="muted", width=0.4)
+    c.segment((-PI, 1), (0, 1), color="muted", width=0.4)
+    c.label((-PI, NORM), r"\lVert f \rVert_2", pos="below left", size="scriptsize", gap=3)
+    c.label((-PI, 1), r"\lVert f' \rVert_2", pos="above left", size="scriptsize", gap=3)
     c.function(first, -PI, PI, n=300, color="series3", width=0.8, dash="dotted")
     c.path([(-PI, -1), (0, -1)], color="series2", width=0.8, dash="dashed")
     c.path([(0, 1), (PI, 1)], color="series2", width=0.8, dash="dashed")
-    c.function(f, -PI, PI, n=3, color="series1", width=1.2)
+    c.path([(-PI, f(-PI)), (0, f(0)), (PI, f(PI))], color="series1", width=1.2)
     c.label((-2.2, f(-2.2)), "f", pos="above right", size="scriptsize", color="series1", gap=3)
     c.label((-1.6, -1), "f'", pos="below", size="scriptsize", color="series2", gap=3)
     c.label((0.9, first(0.9)), r"-\tfrac{4}{\pi} \cos\theta", pos="below right", size="scriptsize",

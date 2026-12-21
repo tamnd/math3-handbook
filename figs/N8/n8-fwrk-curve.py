@@ -31,6 +31,10 @@ def shoelace(w):
     return 0.5 * float(np.sum(w.real * np.roll(w.imag, -1) - np.roll(w.real, -1) * w.imag))
 
 
+def cross(u, v):
+    return u[0] * v[1] - u[1] * v[0]
+
+
 def crosses(w):
     m = len(w)
     p = np.stack([w.real, w.imag], axis=1)
@@ -40,10 +44,10 @@ def crosses(w):
             if (j + 1) % m == i:
                 continue
             c, d = p[j], p[(j + 1) % m]
-            d1 = np.cross(b - a, c - a)
-            d2 = np.cross(b - a, d - a)
-            d3 = np.cross(d - c, a - c)
-            d4 = np.cross(d - c, b - c)
+            d1 = cross(b - a, c - a)
+            d2 = cross(b - a, d - a)
+            d3 = cross(d - c, a - c)
+            d4 = cross(d - c, b - c)
             if d1 * d2 < 0 and d3 * d4 < 0:
                 return True
     return False
