@@ -1,0 +1,5 @@
+title: Real and quaternionic representations, and the Frobenius-Schur indicator
+budget: 20
+concepts: [frobenius-schur-indicator, real-type-representation, complex-type-representation, quaternionic-type-representation, real-conjugacy-class, schur-index]
+figures: [a8-fsi-opening, a8-fsi-rotation, a8-fsi-forms, a8-fsi-types, a8-fsi-indicator-tables, a8-fsi-squares, a8-fsi-involutions, a8-fsi-real-classes, a8-fsi-conjugation, a8-fsi-real-algebra]
+sources: [frobeniusschur1906, schur1906, isaacs1976, serre1977, fultonharris1991, mathlib2026]

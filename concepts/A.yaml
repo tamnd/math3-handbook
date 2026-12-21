@@ -5518,3 +5518,57 @@
     vi: [các hạt nhân Frobenius]
   home: A8/07-burnside-paqb/06-bpq-frobenius
   prerequisites: [frobenius-group, normal-subgroup, induced-character]
+- id: frobenius-schur-indicator
+  term:
+    en: Frobenius-Schur indicator
+    vi: chỉ số Frobenius-Schur
+  forms:
+    en: [Frobenius-Schur indicators]
+    vi: [chỉ số Frobenius-Schur của đặc trưng]
+  home: A8/10-frobenius-schur/03-fsi-indicator
+  prerequisites: [irreducible-character, character-table, conjugacy-class]
+- id: real-type-representation
+  term:
+    en: representation of real type
+    vi: biểu diễn kiểu thực
+  forms:
+    en: [real type, representations of real type]
+    vi: [kiểu thực]
+  home: A8/10-frobenius-schur/01-fsi-opening
+  prerequisites: [irreducible-representation, irreducible-character]
+- id: complex-type-representation
+  term:
+    en: representation of complex type
+    vi: biểu diễn kiểu phức
+  forms:
+    en: [complex type, representations of complex type]
+    vi: [kiểu phức]
+  home: A8/10-frobenius-schur/01-fsi-opening
+  prerequisites: [irreducible-representation, irreducible-character]
+- id: quaternionic-type-representation
+  term:
+    en: representation of quaternionic type
+    vi: biểu diễn kiểu quaternion
+  forms:
+    en: [quaternionic type, representations of quaternionic type]
+    vi: [kiểu quaternion]
+  home: A8/10-frobenius-schur/01-fsi-opening
+  prerequisites: [irreducible-representation, irreducible-character, quaternion-algebra]
+- id: real-conjugacy-class
+  term:
+    en: real conjugacy class
+    vi: lớp liên hợp thực
+  forms:
+    en: [real class, real classes, real element]
+    vi: [lớp thực, phần tử thực]
+  home: A8/10-frobenius-schur/05-fsi-real-classes
+  prerequisites: [conjugacy-class]
+- id: schur-index
+  term:
+    en: Schur index
+    vi: chỉ số Schur
+  forms:
+    en: [Schur indices]
+    vi: [các chỉ số Schur]
+  home: A8/10-frobenius-schur/06-fsi-real-algebra
+  prerequisites: [irreducible-character, group-algebra, division-algebra]

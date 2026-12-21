@@ -1629,6 +1629,8 @@ symbols:
         meaning: the Sturm count nu(x), the number of eigenvalues of a symmetric tridiagonal matrix less than x
       - scope: F7/01-untyped-lambda
         meaning: the length of the longest reduction of a strongly normalizing term M
+      - scope: A8
+        meaning: the Frobenius-Schur indicator of a character chi, the average of chi(g^2) over G, as nu(chi)
   - latex: '\beta(.)'
     meaning: the smallest size of a vertex cover of G
     concept: vertex-cover
@@ -7487,6 +7489,9 @@ symbols:
     meaning: the multiplicity of an irreducible representation W in a representation V, as m_W(V)
     concept: isotypic-component
     volume: A8
+    local:
+      - scope: A8/10-frobenius-schur
+        meaning: the Schur index of an irreducible character chi over a field F, as m_F(chi)
   - latex: '\hat{f}(.)'
     meaning: the Fourier transform of a function f on a finite group at a representation rho, as hat f(rho)
     concept: group-fourier-transform
