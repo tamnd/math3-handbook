@@ -60,7 +60,7 @@ Cho $\rho$ là một biểu diễn của $G$ trên $\mathbb{C}$, và cho $g \in 
 Vì $\rho(g)^n = \rho(g^n) = I$, đa thức tối tiểu của $\rho(g)$ chia hết $x^n - 1$. Đa thức này có $n$ nghiệm phân biệt $e^{2\pi i j/n}$ trong $\mathbb{C}$. Vậy đa thức tối tiểu tách thành nhân tử với các nghiệm phân biệt, và $\rho(g)$ chéo hóa được theo A2, @thm:minp-diagonalizable. Mỗi trị riêng là một nghiệm của đa thức tối tiểu, nên nó là một căn bậc $n$ của đơn vị.
 :::
 
-@fig:msk-eigen cho thấy các trị riêng của $24$ ma trận hoán vị của $S_4$ trên $\mathbb{C}^4$, mỗi kiểu chu trình một ô. Mỗi vết là số điểm bất động: với một $3$-chu trình, $1 + 1 + \omega + \omega^2 = 1$. Phép trượt $\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ không chéo hóa được, nên trên $\mathbb{C}$ nó không là $\rho(g)$ với bất kỳ nhóm hữu hạn nào.
+@fig:msk-eigen cho thấy các trị riêng của $24$ ma trận hoán vị của $S_4$ trên $\mathbb{C}^4$, mỗi kiểu chu trình một khung. Mỗi vết là số điểm bất động: với một $3$-chu trình, $1 + 1 + \omega + \omega^2 = 1$. Phép trượt $\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ không chéo hóa được, nên trên $\mathbb{C}$ nó không là $\rho(g)$ với bất kỳ nhóm hữu hạn nào.
 
 ::: figure fig:msk-eigen {fig=a8-msk-eigen width=0.95}
 Các trị riêng của các ma trận hoán vị của $S_4$ trên đường tròn đơn vị, với phần tử đơn vị, một phép chuyển vị, một tích của hai phép chuyển vị rời nhau, một $3$-chu trình và một $4$-chu trình. Các số nhỏ là bội. Mọi trị riêng đều là căn của đơn vị.

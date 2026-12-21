@@ -92,7 +92,7 @@ Chứng minh định lý Maschke theo con đường của A6, @exr:ssm-maschke18
 Cho $V$ và $V'$ là các biểu diễn trên $\mathbb{C}$, với các bội $m_i$ và $m'_i$ của biểu diễn bất khả quy $W_i$.
 
 1. Chứng minh rằng $\dim\operatorname{Hom}_G(V, V') = \sum_i m_im'_i$.
-2. Chứng minh rằng $V \cong V'$ khi và chỉ khi $\dim\operatorname{Hom}_G(W_i, V) = \dim\operatorname{Hom}_G(W_i, V')$ với mọi $i$.
+2. Chứng minh rằng $V \cong V'$ đúng khi $\dim\operatorname{Hom}_G(W_i, V) = \dim\operatorname{Hom}_G(W_i, V')$ với mọi $i$.
 3. Tìm $\dim\operatorname{End}_G(\mathbb{C}[G])$ theo các bậc.
 :::
 

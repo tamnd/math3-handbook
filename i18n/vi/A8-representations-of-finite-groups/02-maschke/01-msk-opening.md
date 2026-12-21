@@ -23,7 +23,7 @@ Tổng này giao hoán với $A$, nhưng trên $W$ nó bằng $2 = 0$ nhân ánh
 ## Các biểu diễn hoàn toàn khả quy
 
 ::: definition def:msk-completely-reducible (Biểu diễn hoàn toàn khả quy)
-Một biểu diễn $V$ của $G$ trên $k$ là **hoàn toàn khả quy** khi nó là một tổng trực tiếp $V = V_1 \oplus \dots \oplus V_m$ của các biểu diễn con bất khả quy. Biểu diễn không là tổng rỗng.
+Một biểu diễn $V$ của $G$ trên $k$ là **hoàn toàn khả quy** khi nó là một tổng trực tiếp $V = V_1 \oplus \dots \oplus V_m$ của các biểu diễn con bất khả quy. Biểu diễn không chính là tổng rỗng.
 :::
 
 Theo @thm:rgal-modules, một biểu diễn là một $k[G]$-môđun, và $V$ hoàn toàn khả quy đúng khi môđun này nửa đơn. Vậy A6, @thm:ssm-equivalent, áp dụng được: $V$ hoàn toàn khả quy đúng khi mọi biểu diễn con của $V$ đều có một phần bù bất biến. Phép đổi chỗ là hoàn toàn khả quy, vì $\mathbb{R}^2 = W \oplus U$. Phép trượt trên $\mathbb{F}_2$ thì không, vì biểu diễn con bất khả quy duy nhất của nó là $W$, và $W \neq \mathbb{F}_2^2$. Một biểu diễn con và một biểu diễn thương của một biểu diễn hoàn toàn khả quy cũng hoàn toàn khả quy, theo A6, @prop:ssm-sub-quotient.

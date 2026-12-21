@@ -48,7 +48,7 @@ Phép chiếu $\pi$ lên trục $x$ dọc theo đường thẳng của $(1, 1)$,
 1. Bổ sung các vectơ cơ sở chuẩn vào $w_1, \dots, w_m$ để được một cơ sở của $k^n$, và gọi $B$ là ma trận có các cột này.
 2. Đặt $\pi = B D B^{-1}$, trong đó $D$ là ma trận chéo với $m$ số một rồi đến các số không.
 3. Đặt $\bar{\pi} = \frac{1}{|G|}\sum_g \rho(g)\pi\rho(g^{-1})$.
-4. Trả về một cơ sở của không gian không của $\bar{\pi}$, tìm bằng phép khử hàng.
+4. Trả về một cơ sở của không gian null của $\bar{\pi}$, tìm bằng phép khử hàng.
 :::
 
 Ma trận $\pi$ là phép chiếu lên $W$ dọc theo các vectơ chuẩn được thêm vào, nên chứng minh của @thm:msk-maschke cho thấy đầu ra sinh ra một phần bù bất biến. Chi phí là $2|G|$ tích của các ma trận cỡ $n \times n$. Chương trình làm việc với phân số chính xác, và khi $p > 0$ nó rút gọn mỗi phần tử theo mod $p$.
@@ -82,7 +82,7 @@ if err != nil {
 }
 ```
 
-Các bài kiểm thử chạy nó trên ba trường hợp. Với $S_4$ trên $\mathbb{Q}^4$ và $W$ là đường thẳng của $(1, 1, 1, 1)$, đầu ra là ba vectơ độc lập có tổng tọa độ bằng $0$, một cơ sở của $V_0$. Với phép đổi chỗ, đầu ra là đường thẳng của $(1, -1)$. Với phép trượt trên $\mathbb{F}_2$, nó trả về lỗi "the characteristic divides $|G|$" (đặc số chia hết cấp của nhóm).
+Các phép kiểm thử chạy nó trên ba trường hợp. Với $S_4$ trên $\mathbb{Q}^4$ và $W$ là đường thẳng của $(1, 1, 1, 1)$, đầu ra là ba vectơ độc lập có tổng tọa độ bằng $0$, một cơ sở của $V_0$. Với phép đổi chỗ, đầu ra là đường thẳng của $(1, -1)$. Với phép trượt trên $\mathbb{F}_2$, nó trả về lỗi "the characteristic divides $|G|$".
 
 ## Đại số nhóm nửa đơn
 
@@ -97,7 +97,7 @@ Biểu diễn chính quy là $k[G]$ xem như môđun trên chính nó, và nó c
 Điều kiện về đặc số không thể bỏ đi, với bất kỳ nhóm nào.
 
 ::: proposition prop:msk-converse (Mệnh đề đảo của định lý Maschke)
-Nếu $\operatorname{char} k$ chia hết $|G|$, thì $k[G]$ không nửa đơn. Phần tử $N = \sum_{g \in G} g$ sinh ra một biểu diễn con $kN$ của biểu diễn chính quy không có phần bù bất biến, và $N^2 = 0$.
+Nếu $\operatorname{char} k$ chia hết $|G|$, thì $k[G]$ không nửa đơn. Phần tử $N = \sum_{g \in G} g$ sinh ra một biểu diễn con $kN$ của biểu diễn chính quy, và $kN$ không có phần bù bất biến, và $N^2 = 0$.
 :::
 
 ::: proof

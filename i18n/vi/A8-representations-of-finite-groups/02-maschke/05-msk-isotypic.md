@@ -21,12 +21,12 @@ Viết $V = W_1 \oplus \dots \oplus W_s$ với các $W_i$ bất khả quy. Khi �
 
 Cùng với @eq:msk-hom-dim, bội là một trung bình của các vết. Nếu $W_1, \dots, W_r$ là các hạng tử bất khả quy phân biệt của $V$ với các bội $m_1, \dots, m_r$, thì A6, @thm:ssm-end-isotypic cho
 $$ \operatorname{End}_G(V) \cong M_{m_1}(\mathbb{C}) \times \dots \times M_{m_r}(\mathbb{C}), \qquad \dim \operatorname{End}_G(V) = m_1^2 + \dots + m_r^2 . $$
-Vậy $V$ bất khả quy khi và chỉ khi $\dim \operatorname{End}_G(V) = 1$.
+Vậy $V$ bất khả quy đúng khi $\dim \operatorname{End}_G(V) = 1$.
 
 Với một biểu diễn hoán vị $\mathbb{C}^X$, vết của $g$ trên $\operatorname{End}(\mathbb{C}^X)$ là $|X^g|^2$, số điểm của $X \times X$ mà $g$ giữ cố định. Vậy theo @eq:msk-hom-dim và bổ đề Burnside, $\dim \operatorname{End}_G(\mathbb{C}^X)$ là số quỹ đạo của $G$ trên $X \times X$.
 
 ::: example ex:msk-edges (Các cạnh của tứ diện)
-Cho $S_4$ tác động lên tập $E$ gồm $6$ cạnh của một tứ diện. Các cặp cạnh chia thành $3$ quỹ đạo: hai cạnh bằng nhau, hai cạnh có một đỉnh chung, và hai cạnh đối nhau. Vậy $\dim \operatorname{End}_G(\mathbb{C}^E) = 3$, và cách duy nhất viết $3$ thành tổng các bình phương là $1 + 1 + 1$. Do đó $\mathbb{C}^E$ là tổng của ba biểu diễn bất khả quy đôi một không tương đương, mỗi biểu diễn xuất hiện một lần. Ánh xạ $\varphi(e_{ij}) = e_i + e_j$ vào $\mathbb{C}^4$ là một ánh xạ đan xen toàn ánh, nên $\mathbb{C}^4 = \mathbb{C} \oplus V_0$ cho hai trong các hạng tử. Hạng tử thứ ba là $\ker\varphi$, có số chiều $2$, được sinh bởi $e_{12} + e_{34} - e_{13} - e_{24}$ và các ảnh của nó. Các tích của hai phép chuyển vị rời nhau tác động lên nó như ánh xạ đồng nhất, nên nó là biểu diễn của $S_4$ được nâng từ mặt phẳng của $S_3$ (@exr:rgal-lift-s4).
+Cho $S_4$ tác động lên tập $E$ gồm $6$ cạnh của một tứ diện. Các cặp cạnh chia thành $3$ quỹ đạo: hai cạnh trùng nhau, hai cạnh có một đỉnh chung, và hai cạnh đối nhau. Vậy $\dim \operatorname{End}_G(\mathbb{C}^E) = 3$, và cách duy nhất viết $3$ thành tổng các bình phương là $1 + 1 + 1$. Do đó $\mathbb{C}^E$ là tổng của ba biểu diễn bất khả quy đôi một không tương đương, mỗi biểu diễn xuất hiện một lần. Ánh xạ $\varphi(e_{ij}) = e_i + e_j$ vào $\mathbb{C}^4$ là một ánh xạ đan xen toàn ánh, nên $\mathbb{C}^4 = \mathbb{C} \oplus V_0$ cho hai trong các hạng tử. Hạng tử thứ ba là $\ker\varphi$, có số chiều $2$, được sinh bởi $e_{12} + e_{34} - e_{13} - e_{24}$ và các ảnh của nó. Các tích của hai phép chuyển vị rời nhau tác động lên nó như ánh xạ đồng nhất, nên nó là biểu diễn của $S_4$ được nâng từ mặt phẳng của $S_3$ (@exr:rgal-lift-s4).
 :::
 
 Phép chiếu của $V$ lên $V_W$ dọc theo các thành phần đẳng hình khác là một ánh xạ đan xen, và nó không phụ thuộc vào bất kỳ lựa chọn nào. Mục 3.6 cho nó bằng một công thức theo các vết, có cùng dạng với $\rho(e)$.

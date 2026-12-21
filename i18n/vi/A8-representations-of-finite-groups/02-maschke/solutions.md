@@ -22,14 +22,14 @@ reviewed_by: ""
 
 ::: answer chk:msk-averaging
 1. $\rho(e) = \frac{1}{6}\sum_g \operatorname{sgn}(g) = \frac{3 - 3}{6} = 0$, nên $V^G = 0$.
-2. Có $6$ chuyển vị, $3$ chuyển vị kép, $8$ chu trình độ dài ba và $6$ chu trình độ dài bốn, nên số đếm là $(12 + 6 \cdot 2)/24 = 1$. Tác động là bắc cầu.
+2. Có $6$ phép chuyển vị, $3$ tích của hai phép chuyển vị rời nhau, $8$ $3$-chu trình và $6$ $4$-chu trình, nên số đếm là $(12 + 6 \cdot 2)/24 = 1$. Tác động là bắc cầu.
 3. $\rho(e)$ chiếu lên $V^G$, một biểu diễn con. Nếu $V^G = V$, thì mọi $g \in G$ tác động như ánh xạ đồng nhất và $V$ là biểu diễn tầm thường. Vậy $V^G = 0$, và $\rho(e) = 0$.
 :::
 
 ::: answer chk:msk-unitary
 1. $\rho(g)^*\rho(g) = \begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix}$, nên $H = \begin{pmatrix} 1 & 1/2 \\ 1/2 & 3/2 \end{pmatrix}$.
 2. Các căn bậc sáu của đơn vị $e^{2\pi ij/6}$, $j = 0, \dots, 5$, vì $\rho(g)^6 = I$.
-3. Một ma trận trực giao là chuẩn tắc, nên nó chéo hóa được trên $\mathbb{C}$. Phép trượt có $1$ là giá trị riêng duy nhất và không bằng $I$, nên nó không chéo hóa được. Ngoài ra nó thay đổi độ dài: $Ae_2 = (1, 1)$.
+3. Một ma trận trực giao là chuẩn tắc, nên nó chéo hóa được trên $\mathbb{C}$. Phép trượt có $1$ là trị riêng duy nhất và không bằng $I$, nên nó không chéo hóa được. Ngoài ra nó thay đổi độ dài: $Ae_2 = (1, 1)$.
 :::
 
 ::: answer chk:msk-isotypic
@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:msk-fields
-1. Đa thức đặc trưng $x^2 + 1$ của nó không có nghiệm thực, nên nó bất khả quy trên $\mathbb{R}$. Trên $\mathbb{C}$ nó có các giá trị riêng $i$ và $-i$, và nó tách thành hai đường thẳng.
+1. Đa thức đặc trưng $x^2 + 1$ của nó không có nghiệm thực, nên nó bất khả quy trên $\mathbb{R}$. Trên $\mathbb{C}$ nó có các trị riêng $i$ và $-i$, và nó tách thành hai đường thẳng.
 2. $s_3$ đổi chỗ $v_1$ và $v_2$, nên $av_1 + bv_2$ được giữ nguyên khi $a = b$: các bội của $v_1 + v_2$.
 3. Có, vì $-1 = 2 \neq 1$ trong $\mathbb{F}_3$.
 :::
@@ -66,7 +66,7 @@ Cho $v = \sum_x a_x x$ với $hv = v$ với mọi $h$. Hệ số của $hx$ tron
 :::
 
 ::: solution exr:msk-square-vertices
-Đánh số các đỉnh $1, 2, 3, 4$ quanh hình vuông. Phần tử đơn vị giữ nguyên $4$ đỉnh. Các phép quay $90^\circ$, $180^\circ$ và $270^\circ$ không giữ nguyên đỉnh nào. Hai phép đối xứng qua các đường chéo mỗi phép giữ nguyên $2$ đỉnh, và hai phép đối xứng qua các đường thẳng nối trung điểm hai cạnh đối không giữ nguyên đỉnh nào. Vậy có $(4 + 2 + 2)/8 = 1$ quỹ đạo trên các đỉnh và $(16 + 4 + 4)/8 = 3$ quỹ đạo trên các cặp có thứ tự. Theo @sec:msk-isotypic, $\dim\operatorname{End}_G(\mathbb{C}^4) = 3 = 1 + 1 + 1$, nên $\mathbb{C}^4$ là tổng của ba biểu diễn bất khả quy không tương đương, mỗi biểu diễn xuất hiện một lần.
+Đánh số các đỉnh $1, 2, 3, 4$ quanh hình vuông. Phần tử đơn vị giữ nguyên $4$ đỉnh. Các phép quay $90^\circ$, $180^\circ$ và $270^\circ$ không giữ nguyên đỉnh nào. Hai phép phản xạ qua các đường chéo mỗi phép giữ nguyên $2$ đỉnh, và hai phép phản xạ qua các đường thẳng nối trung điểm hai cạnh đối không giữ nguyên đỉnh nào. Vậy có $(4 + 2 + 2)/8 = 1$ quỹ đạo trên các đỉnh và $(16 + 4 + 4)/8 = 3$ quỹ đạo trên các cặp có thứ tự. Theo @sec:msk-isotypic, $\dim\operatorname{End}_G(\mathbb{C}^4) = 3 = 1 + 1 + 1$, nên $\mathbb{C}^4$ là tổng của ba biểu diễn bất khả quy không tương đương, mỗi biểu diễn xuất hiện một lần.
 :::
 
 ::: solution exr:msk-converse-augmentation
@@ -75,11 +75,11 @@ Vì $\varepsilon(ha) = \varepsilon(a)$, $I$ là một biểu diễn con, có s�
 
 ::: solution exr:msk-invariants-dim
 1. Mỗi $v$ bằng $Pv + (v - Pv)$, với $P(v - Pv) = Pv - P^2v = 0$. Nếu $v = Pw$ và $Pv = 0$, thì $v = P^2w = Pv = 0$. Vậy $V = \operatorname{im} P \oplus \ker P$. Lấy một cơ sở của $\operatorname{im} P$ rồi tiếp theo là một cơ sở của $\ker P$. Trong cơ sở đó $P$ có dạng chéo với $\operatorname{rank} P$ số một, nên $\operatorname{tr} P = \operatorname{rank} P$ trong $k$.
-2. Theo @prop:msk-diagonalizable, $\rho(g)$ có các giá trị riêng $\lambda_j$ với $|\lambda_j| = 1$, và $\rho(g^{-1})$ có các giá trị riêng $\lambda_j^{-1} = \bar{\lambda}_j$. Vậy $\operatorname{tr}\rho(g^{-1}) = \overline{\operatorname{tr}\rho(g)}$. Theo @eq:msk-hom-dim, $\dim\operatorname{Hom}_G(W, V)$ là liên hợp phức của $\dim\operatorname{Hom}_G(V, W)$. Cả hai đều là số nguyên, nên chúng bằng nhau.
+2. Theo @prop:msk-diagonalizable, $\rho(g)$ có các trị riêng $\lambda_j$ với $|\lambda_j| = 1$, và $\rho(g^{-1})$ có các trị riêng $\lambda_j^{-1} = \bar{\lambda}_j$. Vậy $\operatorname{tr}\rho(g^{-1}) = \overline{\operatorname{tr}\rho(g)}$. Theo @eq:msk-hom-dim, $\dim\operatorname{Hom}_G(W, V)$ là liên hợp phức của $\dim\operatorname{Hom}_G(V, W)$. Cả hai đều là số nguyên, nên chúng bằng nhau.
 :::
 
 ::: solution exr:msk-diagonalizable
-Theo @sec:msk-unitary có một cơ sở trong đó $U = \rho(g)$ là unita. Khi đó $U^*U = I = UU^*$, nên $U$ chuẩn tắc, và định lý phổ phức (A2, @thm:spec-complex) cho một cơ sở trực chuẩn gồm các vectơ riêng. Từ $U^n = I$, mỗi giá trị riêng thỏa $\lambda^n = 1$. Trên $\mathbb{F}_2$ phép trượt thỏa $A^2 = I$ nhưng có $1$ là giá trị riêng duy nhất và không bằng $I$, nên nó không chéo hóa được. Trên $\mathbb{R}$ phép quay $120^\circ$ thỏa $r^3 = I$ nhưng không có giá trị riêng thực.
+Theo @sec:msk-unitary có một cơ sở trong đó $U = \rho(g)$ là unita. Khi đó $U^*U = I = UU^*$, nên $U$ chuẩn tắc, và định lý phổ phức (A2, @thm:spec-complex) cho một cơ sở trực chuẩn gồm các vectơ riêng. Từ $U^n = I$, mỗi trị riêng thỏa $\lambda^n = 1$. Trên $\mathbb{F}_2$ phép trượt thỏa $A^2 = I$ nhưng có $1$ là trị riêng duy nhất và không bằng $I$, nên nó không chéo hóa được. Trên $\mathbb{R}$ phép quay $120^\circ$ thỏa $r^3 = I$ nhưng không có trị riêng thực.
 :::
 
 ::: solution exr:msk-unitary-subgroup
@@ -87,7 +87,7 @@ $G$ tác động lên $\mathbb{C}^n$ bằng chính các ma trận của nó. The
 :::
 
 ::: solution exr:msk-integers
-1. $\rho(m)\rho(n) = \begin{pmatrix} 1 & m + n \\ 0 & 1 \end{pmatrix} = \rho(m + n)$ và $\rho(0) = I$. Một đường thẳng bất biến là một đường thẳng riêng của $\rho(1)$, mà giá trị riêng duy nhất là $1$ với không gian riêng là đường thẳng của $e_1$. Vậy đường thẳng đó là đường thẳng bất biến duy nhất.
+1. $\rho(m)\rho(n) = \begin{pmatrix} 1 & m + n \\ 0 & 1 \end{pmatrix} = \rho(m + n)$ và $\rho(0) = I$. Một đường thẳng bất biến là một đường thẳng riêng của $\rho(1)$, mà trị riêng duy nhất là $1$ với không gian riêng là đường thẳng của $e_1$. Vậy đường thẳng đó là đường thẳng bất biến duy nhất.
 2. Một phần bù của đường thẳng của $e_1$ sẽ là một đường thẳng bất biến thứ hai, nên không có phần bù nào. Một tích trong bất biến sẽ làm phần bù trực giao bất biến, như trong @cor:msk-unitary-complement. Ngoài ra $\lVert\rho(n)e_2\rVert$ sẽ không đổi, nhưng $\rho(n)e_2 = (n, 1)$ không bị chặn.
 3. Bước đầu tiên: không có trung bình $\frac{1}{|G|}\sum_g$ trên nhóm vô hạn $\mathbb{Z}$, và tổng $\sum_n \rho(n)\pi\rho(n)^{-1}$ không hội tụ.
 :::
@@ -130,7 +130,7 @@ Cho $A = M_{n_1}(\mathbb{C}) \times \dots \times M_{n_r}(\mathbb{C}) \cong \math
 :::
 
 ::: solution exr:msk-quadrics
-Dùng cơ sở $x_1^2, x_2^2, x_3^2, x_1x_2, x_1x_3, x_2x_3$. Phần tử đơn vị có vết $6$. Một chuyển vị như $(1\ 2)$ giữ nguyên $x_3^2$ và $x_1x_2$ và đổi chỗ bốn phần tử còn lại theo từng cặp, nên vết của nó là $2$. Một chu trình độ dài $3$-cycle di chuyển cả sáu phần tử, với vết $0$. Biểu diễn mặt phẳng có các vết $2, 0, -1$ trên các lớp này, có cỡ $1, 3, 2$. Theo @prop:msk-multiplicity-hom và @eq:msk-hom-dim, các bội là $(6 + 3 \cdot 2)/6 = 2$ cho biểu diễn tầm thường, $(6 - 3 \cdot 2)/6 = 0$ cho biểu diễn dấu, và $(6 \cdot 2)/6 = 2$ cho biểu diễn mặt phẳng. Thành phần tầm thường được sinh bởi $x_1^2 + x_2^2 + x_3^2$ và $x_1x_2 + x_1x_3 + x_2x_3$. Các bình phương và các tích mỗi loại tạo thành một biểu diễn hoán vị trên $3$ điểm, nên thành phần mặt phẳng là tổng của $\{\sum_i a_ix_i^2 : \sum_i a_i = 0\}$ và $\{a_3x_1x_2 + a_2x_1x_3 + a_1x_2x_3 : \sum_i a_i = 0\}$, có số chiều $4$.
+Dùng cơ sở $x_1^2, x_2^2, x_3^2, x_1x_2, x_1x_3, x_2x_3$. Phần tử đơn vị có vết $6$. Một chuyển vị như $(1\ 2)$ giữ nguyên $x_3^2$ và $x_1x_2$ và đổi chỗ bốn phần tử còn lại theo từng cặp, nên vết của nó là $2$. Một $3$-chu trình di chuyển cả sáu phần tử, với vết $0$. Biểu diễn mặt phẳng có các vết $2, 0, -1$ trên các lớp này, có cỡ $1, 3, 2$. Theo @prop:msk-multiplicity-hom và @eq:msk-hom-dim, các bội là $(6 + 3 \cdot 2)/6 = 2$ cho biểu diễn tầm thường, $(6 - 3 \cdot 2)/6 = 0$ cho biểu diễn dấu, và $(6 \cdot 2)/6 = 2$ cho biểu diễn mặt phẳng. Thành phần tầm thường được sinh bởi $x_1^2 + x_2^2 + x_3^2$ và $x_1x_2 + x_1x_3 + x_2x_3$. Các bình phương và các tích mỗi loại tạo thành một biểu diễn hoán vị trên $3$ điểm, nên thành phần mặt phẳng là tổng của $\{\sum_i a_ix_i^2 : \sum_i a_i = 0\}$ và $\{a_3x_1x_2 + a_2x_1x_3 + a_1x_2x_3 : \sum_i a_i = 0\}$, có số chiều $4$.
 :::
 
 ::: solution exr:msk-maschke1899

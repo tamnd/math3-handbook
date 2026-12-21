@@ -85,7 +85,7 @@ for i := range e {
 }
 ```
 
-Các bài kiểm thử dựng các ma trận của $V$, $V \otimes V$ và $V^{\otimes 3}$ cho mặt phẳng của tam giác bằng tích Kronecker, và tìm được các hạng $0, 1, 1$. Trên $\mathbb{F}_5$ và $\mathbb{F}_7$, ma trận lấy trung bình của mặt phẳng cũng có hạng $0$. Với $6$ cạnh của tứ diện, hạng bằng $1$. Các bài kiểm thử cũng lấy trung bình các ma trận $g \mapsto \rho(g) \otimes \rho(g^{-1})^{\mathsf{T}}$ trên $\operatorname{Hom}(V, V)$ cho các cạnh, và tìm được $\dim\operatorname{End}_G(V) = 3$, điều mà @sec:msk-isotypic giải thích.
+Các phép kiểm thử dựng các ma trận của $V$, $V \otimes V$ và $V^{\otimes 3}$ cho mặt phẳng của tam giác bằng tích Kronecker, và tìm được các hạng $0, 1, 1$. Trên $\mathbb{F}_5$ và $\mathbb{F}_7$, ma trận lấy trung bình của mặt phẳng cũng có hạng $0$. Với $6$ cạnh của tứ diện, hạng bằng $1$. Các phép kiểm thử cũng lấy trung bình các ma trận $g \mapsto \rho(g) \otimes \rho(g^{-1})^{\mathsf{T}}$ trên $\operatorname{Hom}(V, V)$ cho các cạnh, và tìm được $\dim\operatorname{End}_G(V) = 3$, điều mà @sec:msk-isotypic giải thích.
 
 ::: check chk:msk-averaging
 1. Tìm $\rho(e)$ cho biểu diễn dấu của $S_3$, với $\operatorname{char} k = 0$.
