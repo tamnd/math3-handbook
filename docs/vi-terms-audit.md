@@ -2024,6 +2024,21 @@ D4 Chapter 4 (random graphs G(n, p)) chose these words. The registry gives đồ
 | witness; back and forth method; local obstacle | nhân chứng; phương pháp tiến lùi; vật cản địa phương |
 | union-find | union-find (kept in English) |
 
+D4 Chapter 5 (the Lovász local lemma) chose these words. The registry gives đồ thị phụ thuộc của các biến cố, bổ đề địa phương Lovász, thuật toán Moser-Tardos (thuật toán lấy mẫu lại), độc lập toàn phần, mệnh đề tuyển (mệnh đề in prose), literal, dạng chuẩn hội, phép gán chân trị, thỏa được, chỉ số sắc số danh sách and bậc ra. The figure sidecar of d4-lll-ramsey now says mômen, as the registry does.
+
+| English | Vietnamese |
+|---|---|
+| bad event; good point; weight (of an event) | biến cố xấu; điểm tốt; trọng số |
+| symmetric local lemma; lopsided local lemma; Shearer's bound | bổ đề địa phương đối xứng; bổ đề địa phương lệch; cận của Shearer |
+| negative dependence; near (events); neighbor (in a dependency graph) | phụ thuộc âm; gần nhau; đỉnh kề |
+| resampling; log (of a run); witness tree; proper tree | lấy mẫu lại; nhật ký; cây chứng kiến; cây hợp lệ |
+| setting (of the algorithm); run (of the algorithm) | khung cảnh; lần chạy |
+| ring of blocks; violated clause; assignment | vòng các khối; mệnh đề bị vi phạm; phép gán |
+| list assignment; L-coloring; clash | phép gán danh sách; $L$-tô màu; xung đột |
+| out-neighbor; in-neighbor; even cycle | đỉnh ra kề; đỉnh vào kề; chu trình chẵn |
+| arithmetic progression; van der Waerden number | cấp số cộng; số van der Waerden |
+| Latin transversal; semi-random method; backtracking search | tập ngang Latinh; phương pháp nửa ngẫu nhiên; tìm kiếm quay lui |
+
 ### 5.11 Type theory (F7)
 
 F7 Chapter 11 (identity types) chose these words. The registry gives kiểu đồng nhất, quy nạp đường, tiên đề K, mô hình grupoit, kiểu co rút được, tiên đề đơn trị, lý thuyết kiểu đồng luân, hàm khử and dạng chuẩn tắc. The kernel is nhân kiểm tra (registry proof-kernel); Chapters 1 to 10 still say hạt nhân in places, and the univalence axiom is tiên đề đơn trị.
