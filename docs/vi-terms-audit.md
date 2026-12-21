@@ -2039,6 +2039,19 @@ D4 Chapter 5 (the Lovász local lemma) chose these words. The registry gives đ�
 | arithmetic progression; van der Waerden number | cấp số cộng; số van der Waerden |
 | Latin transversal; semi-random method; backtracking search | tập ngang Latinh; phương pháp nửa ngẫu nhiên; tìm kiếm quay lui |
 
+D4 Chapter 6 (dependent random choice) chose these words. The registry gives lựa chọn ngẫu nhiên phụ thuộc, lân cận, số Ramsey của đồ thị, đồ thị siêu lập phương and phép chia nhỏ. The 1-subdivision is phép chia nhỏ bậc 1, in plain text as in the figure sidecar.
+
+| English | Vietnamese |
+|---|---|
+| common neighborhood; common neighbors; part (of a bipartite graph) | lân cận chung; đỉnh kề chung; phần |
+| bad set; good set; rich set; pool; with repetition | tập xấu; tập tốt; tập giàu; tập nguồn; có lặp lại |
+| embedding; injective map; greedy | phép nhúng; đơn ánh; tham lam |
+| monochromatic; 2-coloring; solid / dashed (edges) | đơn sắc; cách tô 2 màu; nét liền / nét đứt |
+| cube $Q_d$; binary words; weight | hình lập phương; từ nhị phân; trọng số |
+| branch vertices; extremal number; norm graphs | đỉnh nhánh; số cực trị; đồ thị chuẩn |
+| degenerate, $r$-degenerate; degeneracy | suy biến, $r$-suy biến; độ suy biến |
+| sum sets; additive combinatorics; density theorems | tập tổng; tổ hợp cộng tính; các định lý mật độ |
+
 ### 5.11 Type theory (F7)
 
 F7 Chapter 11 (identity types) chose these words. The registry gives kiểu đồng nhất, quy nạp đường, tiên đề K, mô hình grupoit, kiểu co rút được, tiên đề đơn trị, lý thuyết kiểu đồng luân, hàm khử and dạng chuẩn tắc. The kernel is nhân kiểm tra (registry proof-kernel); Chapters 1 to 10 still say hạt nhân in places, and the univalence axiom is tiên đề đơn trị.
