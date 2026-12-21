@@ -41,4 +41,4 @@ def plot(ax):
         ax.point((0, y(k, 0).imag), color=col, r=1.9)
         ax.point((2 * math.pi, y(k, 2 * math.pi).imag), color=col, r=1.9, hollow=True)
         ax.label((0.12, y(k, 0.12).imag), f"y_{k + 1}", pos="above right" if k else "below right", size="footnotesize",
-                 color=col)
+                 color=col, halo=True)

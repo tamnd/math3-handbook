@@ -54,7 +54,7 @@ def plot(ax):
     for f in (lower, upper, top):
         ax.point((Y0, f(Y0)), r=1.8)
     ax.point((Q, lower(Q)), r=1.8)
-    ax.label((Q, lower(Q)), "p", pos="below right", size="footnotesize")
+    ax.label((Q, lower(Q)), "p", pos="below right", size="footnotesize", halo=True)
     ax.point((Q, top(Q)), r=1.8)
     ax.label((Q, top(Q)), "p'", pos="above right", size="footnotesize")
     ax.label((4, 2.0), "X", pos="right")

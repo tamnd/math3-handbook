@@ -52,4 +52,4 @@ def plot(ax):
     ax.arc((0, 0), BIG, 80, 95, n=12, color="ink", width=0.7, arrow="<-")
     ax.label((0, BIG), r"\gamma_6", pos="above", size="footnotesize")
     ax.point((0, 0), r=1.8)
-    ax.label((0, 0), "y_0", pos="left", size="footnotesize")
+    ax.label((0, 0), "y_0", pos="left", size="footnotesize", halo=True)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="169.69pt" height="180.13pt" viewBox="0 0 169.69 180.13">
 <!-- figure g6-brc-monodromy from figs/G6/g6-brc-monodromy.py, function plot; fig:brc-monodromy -->
-<metadata id="m3-figure">{"name": "g6-brc-monodromy", "source": "figs/G6/g6-brc-monodromy.py", "function": "plot", "labels": ["fig:brc-monodromy"], "sha256": "62883398b388eb5452caba7a42fb5affca3714053bf724e967892e74eda35a13", "alt": "Five dots on a dashed unit circle, the fifth roots of unity, and the basepoint at the centre. From the centre a keyhole shaped loop runs out to each dot, round it counterclockwise and back; the loops are labelled gamma 1 to gamma 5. A large circle round all of them, reached along a ray from the centre, is run clockwise and labelled gamma 6."}</metadata>
+<metadata id="m3-figure">{"name": "g6-brc-monodromy", "source": "figs/G6/g6-brc-monodromy.py", "function": "plot", "labels": ["fig:brc-monodromy"], "sha256": "e70c8fab733c9bed4e5186cddd74ae02ab4a007ba85d73161998e48a57df607f", "alt": "Five dots on a dashed unit circle, the fifth roots of unity, and the basepoint at the centre. From the centre a keyhole shaped loop runs out to each dot, round it counterclockwise and back; the loops are labelled gamma 1 to gamma 5. A large circle round all of them, reached along a ray from the centre, is run clockwise and labelled gamma 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -100,6 +100,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="84.521" y="8.639"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 81.32 90.69 L 73.54 90.69 C 72.99 90.69 72.55 91.13 72.55 91.68 L 72.55 98.01 C 72.55 98.55 72.99 99 73.54 99 L 81.32 99 C 81.86 99 82.3 98.55 82.3 98.01 L 82.3 91.68 C 82.3 91.13 81.86 90.69 81.32 90.69 Z M 81.32 90.69 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="74.035" y="95.657"/>
 </g>
