@@ -2,7 +2,7 @@
 title: Dependence on data
 ---
 
-The data of an equation are rarely known exactly. A measured initial value, a rounded coefficient or a step of a computer changes the equation a little. A useful theorem of existence should also say that the solution then changes only a little. For a contraction this comes almost free from the a posteriori bound.
+The data of an equation are rarely known exactly, so a useful theorem of existence should also say that a small change of the data changes the solution only a little. For a contraction this comes almost free from the a posteriori bound.
 
 ::: proposition prop:cmap-parameter (Fixed points that depend on a parameter)
 Let $X$ be a nonempty complete metric space, let $P$ be a metric space, and let $f \colon X \times P \to X$. Let $0 \le L < 1$, and assume:
@@ -22,7 +22,7 @@ The fixed point $p(\mu)$ exists by @thm:cmap-banach. Apply @eq:cmap-distance-bou
 ::: lean prop:cmap-parameter
 :::
 
-The proposition needs one constant $L$ for all parameters. Without it the fixed point can jump. On $[0, 1]$, the map $x \mapsto \mu x$ has the fixed point $0$ for $0 \le \mu < 1$, and every point is fixed for $\mu = 1$.
+Without one constant $L$ for all parameters, the fixed point can jump. On $[0, 1]$, the map $x \mapsto \mu x$ has the fixed point $0$ for $0 \le \mu < 1$, and every point is fixed for $\mu = 1$.
 
 ## Initial values and right sides
 

@@ -103,7 +103,7 @@ def draw(cv, s, t, n):
     for i in range(n):
         cv.point(pos[i], r=2.0, hollow=i != 0)
         lab = -90 if n == 2 else (300, 0 if 1 in (s[1], t[1]) else 90, 245)[i]
-        cv.label(pos[i], str(i + 1), pos=lab, size="footnotesize", gap=4.0)
+        cv.label(pos[i], str(i + 1), pos=lab, size="footnotesize", gap=4.0, halo=True)
 
 
 @figure("g5-covr-figure-eight-covers", size=(FULL, 2.9), panels=6, cols=3, alt=ALT)

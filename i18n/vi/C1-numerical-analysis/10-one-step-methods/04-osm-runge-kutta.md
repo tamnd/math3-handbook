@@ -1,12 +1,12 @@
 ---
 title: Phương pháp Runge-Kutta
 source: content/C1-numerical-analysis/10-one-step-methods/04-osm-runge-kutta.md
-source_hash: "670b519f"
+source_hash: "dbd8be02"
 translator: agent
 reviewed_by: ""
 ---
 
-Phương pháp Heun đạt bậc 2 với hai giá trị của $f$ mỗi bước và không cần đạo hàm nào của $f$. Ý tưởng này mở rộng được. Một phương pháp Runge-Kutta tính $f$ tại nhiều điểm bên trong bước, gọi là các nấc, và tổ hợp các hệ số góc sao cho bước đi khớp với đa thức Taylor của nghiệm đến một lũy thừa cao của $h$.
+Phương pháp Heun đạt bậc 2 với hai giá trị của $f$ mỗi bước và không cần đạo hàm nào của $f$. Một phương pháp Runge-Kutta tính $f$ tại nhiều điểm bên trong bước, gọi là các nấc, và tổ hợp các hệ số góc sao cho bước đi khớp với đa thức Taylor của nghiệm đến một lũy thừa cao của $h$.
 
 ## Các nấc và bảng
 
@@ -66,11 +66,9 @@ for i := 0; i < s; i++ {
 return z
 ```
 
-Nếu $f$ Lipschitz với hằng số $L$, thì các hệ số góc của một phương pháp hiện là các hàm Lipschitz của $y_n$, theo quy nạp theo $i$. Vì vậy hàm số gia $\Phi = \sum_i b_i k_i$ Lipschitz, với một hằng số dần tới $L \sum_i \lvert b_i \rvert$ khi $h \to 0$, và @thm:osm-convergence áp dụng được. Khi đó chỉ còn bậc là quan trọng.
+Nếu $f$ Lipschitz với hằng số $L$, thì các hệ số góc của một phương pháp hiện là các hàm Lipschitz của $y_n$, theo quy nạp theo $i$. Vì vậy hàm số gia $\Phi = \sum_i b_i k_i$ Lipschitz, với một hằng số dần tới $L \sum_i \lvert b_i \rvert$ khi $h \to 0$, và @thm:osm-convergence áp dụng được.
 
 ## Các điều kiện bậc
-
-Bậc của một phương pháp Runge-Kutta phụ thuộc vào các hệ số của nó qua một danh sách các phương trình đa thức.
 
 ::: theorem thm:osm-order-conditions (Các điều kiện bậc)
 Cho một phương pháp Runge-Kutta hiện thỏa $c_i = \sum_j a_{ij}$ với mọi $i$. Nó có bậc ít nhất 1, 2 hoặc 3 với mọi $f$ có đủ nhiều đạo hàm liên tục khi và chỉ khi các điều kiện trong một, hai hoặc bốn hàng đầu được thỏa:
@@ -116,9 +114,9 @@ Cả tám điều kiện được thỏa, nên theo @thm:osm-order-conditions b�
 Một phương pháp Runge-Kutta hiện với $s$ nấc có bậc không quá $s$. Với $p \ge 5$, một phương pháp hiện bậc $p$ cần ít nhất $p + 1$ nấc [@butcher1964].
 :::
 
-Chứng minh của khẳng định thứ nhất là @exr:osm-stage-barrier: trên $y' = y$, bước đi nhân $y_n$ với một đa thức theo $h$ có bậc không quá $s$. Khẳng định thứ hai khó hơn. Đến bậc 4, bậc có thể bằng số nấc, điều này khiến RK4 là một lựa chọn rất có lợi. Bậc 5 cần 6 nấc, còn bậc 7 và 8 cần 9 và 11 nấc [@butcher2016].
+Chứng minh của khẳng định thứ nhất là @exr:osm-stage-barrier: trên $y' = y$, bước đi nhân $y_n$ với một đa thức theo $h$ có bậc không quá $s$. Đến bậc 4, bậc có thể bằng số nấc, điều này khiến RK4 là một lựa chọn rất có lợi. Bậc 5 cần 6 nấc, còn bậc 7 và 8 cần 9 và 11 nấc [@butcher2016].
 
-Để kiểm tra bậc của một chương trình, hãy tính các sai số $e(h)$ tại một thời điểm cố định cho một dãy bước $h, h/2, h/4, \dots$. Nếu $e(h) \approx C h^{p}$, thì $\log_2 (e(h) / e(h/2)) \approx p$. @fig:osm-order-check làm việc này cho sáu phương pháp trên $y' = y \cos t$. Các bậc đo được là $1.00$, $1.00$, $2.00$, $2.00$, $2.96$ và $4.00$. Các phép thử trong `examples/C1/ode/` thực hiện cùng phép kiểm tra đó cho mã Go.
+Để kiểm tra bậc của một chương trình, hãy tính các sai số $e(h)$ tại một thời điểm cố định cho một dãy bước $h, h/2, h/4, \dots$. Nếu $e(h) \approx C h^{p}$, thì $\log_2 (e(h) / e(h/2)) \approx p$. @fig:osm-order-check làm việc này cho sáu phương pháp trên $y' = y \cos t$.
 
 ::: figure fig:osm-order-check {fig=c1-osm-order-check width=0.8}
 Sai số tại $t = 2$ của $y' = y \cos t$, $y(0) = 1$ theo số bước $n = 10, 20, \dots, 320$, trên các thang lôgarit. Các phương pháp là phương pháp Euler và phương pháp Euler ẩn (bậc 1), phương pháp Heun và phương pháp hình thang (bậc 2), phương pháp Heun bậc 3 và phương pháp Runge-Kutta cổ điển. Các bậc đo được từ hai bước cuối là $1.00$, $1.00$, $2.00$, $2.00$, $2.96$ và $4.00$.

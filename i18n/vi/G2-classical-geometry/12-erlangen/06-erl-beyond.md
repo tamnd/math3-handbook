@@ -1,7 +1,7 @@
 ---
 title: Vượt ra ngoài mặt phẳng
 source: content/G2-classical-geometry/12-erlangen/06-erl-beyond.md
-source_hash: "a087d2b1"
+source_hash: "bb4bcfae"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $$B(f x - x, y) = B(f x, y) - B(f x, f y) = -B(f x, f y - y).$$
 Vì $f$ là toàn ánh và $B$ không suy biến, $y$ thuộc $W^{\perp}$ khi và chỉ khi $f y = y$. Vậy $W^{\perp}$ là tập các vectơ cố định của $f$. Nó chứa $W$, nên $(f - 1)^2 = 0$, và $\det f = 1$. Theo giả thiết của (c), $W^{\perp}$ không chứa vectơ không đẳng hướng nào, nên $B$ bằng không trên $W^{\perp}$ và $W^{\perp} \subseteq W$. Vậy $W = W^{\perp}$, và $n = \dim W + \dim W^{\perp}$ là số chẵn. Chọn một $v$ không đẳng hướng và đặt $g = r_v f$. Khi đó $\det g = -1$, nên $g$ không thuộc trường hợp (c), và $g$ là tích của nhiều nhất $n$ phép phản xạ. Mỗi phép phản xạ có định thức $-1$, nên số phép phản xạ là lẻ, và vì $n$ chẵn nên nó nhiều nhất là $n - 1$. Vậy $f = r_v g$ là tích của nhiều nhất $n$ phép phản xạ.
 :::
 
-Cận $n$ là tốt nhất. Một tích của $k$ phép phản xạ giữ cố định mỗi vectơ của giao của $k$ siêu phẳng $v_i^{\perp}$, một không gian con có chiều ít nhất $n - k$. Ánh xạ $-1$ chỉ giữ cố định $0$, nên nó cần $n$ phép phản xạ. Trên $S^2$ đây là ánh xạ xuyên tâm, tích của các phép phản xạ qua ba mặt phẳng tọa độ. Trong $\mathbb{R}^2$ và $\mathbf{H}^2$ một phép đối xứng trượt cũng cần ba phép phản xạ. Các ma trận có cỡ $3 \times 3$, dù các mặt phẳng có chiều $2$.
+Cận $n$ là tốt nhất. Một tích của $k$ phép phản xạ giữ cố định mỗi vectơ của giao của $k$ siêu phẳng $v_i^{\perp}$, một không gian con có chiều ít nhất $n - k$. Ánh xạ $-1$ chỉ giữ cố định $0$, nên nó cần $n$ phép phản xạ. Trên $S^2$ đây là ánh xạ xuyên tâm, tích của các phép phản xạ qua ba mặt phẳng tọa độ. Trong $\mathbb{R}^2$ và $\mathbf{H}^2$ một phép đối xứng trượt cũng cần ba phép phản xạ.
 
 Tính không suy biến là cần thiết. Cho $B(x, y) = x_1 y_1$ trên $\mathbb{R}^2$. Mỗi $v$ không đẳng hướng có $v_1 \ne 0$, và $r_v$ giữ cố định $e_2$, vì $B(e_2, v) = 0$. Vậy mỗi tích các phép phản xạ giữ cố định $e_2$. Nhưng $(x_1, x_2) \mapsto (x_1, 2 x_2)$ giữ nguyên $B$ và không giữ cố định $e_2$.
 
@@ -34,9 +34,7 @@ Với các ký số $(n, 0)$ và $(n - 1, 1)$, các bước của @sec:erl-three
 
 Một hình học mẫu theo nghĩa của Thurston là một đa tạp đơn liên $X$ cùng với một nhóm Lie $G$ gồm các vi phôi tác động bắc cầu, với các nhóm con ổn định compact. Nhóm $G$ phải cực đại trong các nhóm như vậy, và phải có ít nhất một đa tạp compact được mô phỏng theo $X$. Trong chiều $2$ có ba hình học: $S^2$, $\mathrm{E}^2$ và $\mathbf{H}^2$, ba hình học của chương này. Trong chiều $3$ Thurston tìm thấy tám hình học [@thurston1982]:
 $$S^3, \quad \mathrm{E}^3, \quad \mathbf{H}^3, \quad S^2 \times \mathbb{R}, \quad \mathbf{H}^2 \times \mathbb{R}, \quad \mathrm{Nil}, \quad \mathrm{Sol}, \quad \widetilde{\mathrm{SL}_2(\mathbb{R})}.$$
-Ba hình học đầu là các không gian có độ cong không đổi, và nhóm đẳng cự của chúng là $\mathrm{O}(4)$, $\mathrm{E}(3)$ và $\mathrm{O}^+(3,1)$. Hai hình học tiếp theo là các tích. Ba hình học cuối là các nhóm Lie tác động lên chính chúng, với thêm các phép quay. Giả thuyết hình học hóa của Thurston, được Perelman chứng minh năm 2003, nói rằng mỗi đa tạp compact chiều $3$ có thể cắt thành các mảnh dọc theo các mặt cầu và các mặt xuyến, và mỗi mảnh mang một trong tám hình học. Như vậy danh sách các không gian thuần nhất của Klein đã trở thành một công cụ cho tôpô của các đa tạp.
-
-Một mặt có độ cong thay đổi không có nhóm đẳng cự bắc cầu nào, và nó không phải là một hình học Klein. Élie Cartan đã kết hợp hai quan điểm. Một hình học Cartan trông giống $G / H$ tới bậc nhất tại mỗi điểm, và độ cong của nó đo nó cách $G / H$ bao xa. Các hình học Klein là các hình học Cartan phẳng, và một mặt với một mêtric Riemann là một hình học Cartan được mô phỏng theo $\mathrm{E}^2$.
+Ba hình học đầu là các không gian có độ cong không đổi, và nhóm đẳng cự của chúng là $\mathrm{O}(4)$, $\mathrm{E}(3)$ và $\mathrm{O}^+(3,1)$. Hai hình học tiếp theo là các tích. Ba hình học cuối là các nhóm Lie tác động lên chính chúng, với thêm các phép quay. Giả thuyết hình học hóa của Thurston, được Perelman chứng minh năm 2003, nói rằng mỗi đa tạp compact chiều $3$ có thể cắt thành các mảnh dọc theo các mặt cầu và các mặt xuyến, và mỗi mảnh mang một trong tám hình học.
 
 ::: check chk:erl-beyond
 1. Trong $\mathrm{O}(5)$, $-1$ cần bao nhiêu phép phản xạ? Còn ánh xạ đồng nhất thì sao?

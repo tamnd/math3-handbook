@@ -47,7 +47,7 @@ If $r > 1$, the sum is $(r^k - 1)/(r - 1) \le r^k/(r - 1)$, and $n^d r^k = b^{dk
 ::: lean thm:master-theorem
 :::
 
-The proof shows more than the theorem says. In the first case the work at the root, $c n^d$, already gives the growth. In the third case the $a^k$ leaves of the tree give it, and $a^k = n^{\log_b a}$ since $\log_b n = k$. In the middle case all $k + 1$ levels do the same work, and the logarithm counts the levels.
+The proof shows more than the theorem says. In the first case the work at the root, $c n^d$, already gives the growth. In the third case the $a^k$ leaves of the tree give it, and $a^k = n^{\log_b a}$ since $\log_b n = k$.
 
 ::: example ex:asy-master-examples (Four recurrences)
 - Binary search: $a = 1$, $b = 2$, $d = 0$. Here $a = b^d = 1$, so $T(n) = \Theta(\log n)$.
@@ -68,7 +68,7 @@ Let $T(n)$ be defined for all $n \ge 1$ and nondecreasing, and let it satisfy th
 We leave the proof to @exr:asy-master-all-n.
 :::
 
-In practice you often check that $T$ is nondecreasing directly from the algorithm. A larger input never needs fewer steps in the worst case for binary search, for instance, since the interval of a longer list is never shorter. For merge sort, Section 4 gave a bound for all $n$ without the corollary.
+In practice you often check that $T$ is nondecreasing directly from the algorithm. A larger input never needs fewer steps in the worst case for binary search, for instance, since the interval of a longer list is never shorter.
 
 ::: pitfall pit:asy-master-not-all (Not every recurrence fits)
 The theorem needs $f(n) = c n^d$. For $T(n) = 2 T(n/2) + n \log_2 n$ the work at level $j$ is $n (\log_2 n - j)$, which is neither a constant ratio from level to level nor constant. Summing the levels gives $\Theta(n \log^2 n)$, a case that the simple form does not cover. Recurrences with parts of different sizes, such as $T(n) = T(n/3) + T(2n/3) + n$, need the theorem of Akra and Bazzi (@exr:asy-akra-bazzi).

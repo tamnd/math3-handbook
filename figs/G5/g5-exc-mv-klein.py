@@ -73,5 +73,5 @@ def plot(a, b):
     g1 = flip(G0)
     b.arrow((G0, 0.0), (G0, 1.0), color="accent", width=1.3, at=0.5)
     b.arrow((g1, 0.0), (g1, 1.0), color="accent", width=1.3, at=0.5)
-    b.label((G0, 0.3), "\\gamma", pos="left", color="accent")
+    b.label((G0, 0.3), "\\gamma", pos="left", color="accent", halo=True)
     b.label((-0.25, -0.2), "(b)", pos="right", math=False)

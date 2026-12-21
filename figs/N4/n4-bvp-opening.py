@@ -55,13 +55,13 @@ def clip(ts, ys):
 @figure("n4-bvp-opening", size=(WIDE, H_IN), aspect="auto", alt=ALT)
 def opening(c):
     c.view(-0.08, 1.12, -12.5, 7.4)
-    c.axes(0, 1.06, -12, 7, xlabel="t", ylabel="y", xticks=[0.5, 1], yticks=[-10, -5, 4], over=0.05)
+    c.axes(0, 1.06, -12, 7, xlabel="t", ylabel="y", xticks=[0.5, 1], yticks=[-10, -5, 4], over=0.05, halo=True)
     for m in MISSES:
         c.path(clip(*shoot(m)), color="muted", width=style.CTRL)
     c.path(clip(TS, Y1), color="series1", width=style.CURVE)
     c.path(clip(*shoot(M2)), color="series2", width=style.CURVE, dash="dashed")
     c.point((0.0, 4.0), color="ink")
     c.point((1.0, 1.0), color="ink", r=2.2)
-    c.label((1.0, 1.0), "(1, 1)", pos="right", size="footnotesize")
-    c.label((0.28, 2.1), "m = -8", pos="above right", color="series1", size="footnotesize")
-    c.label((0.8, -11.0), "m = -35.86", pos="right", color="series2", size="footnotesize")
+    c.label((1.0, 1.0), "(1, 1)", pos="right", size="footnotesize", halo=True)
+    c.label((0.28, 2.1), "m = -8", pos="above right", color="series1", size="footnotesize", halo=True)
+    c.label((0.8, -11.0), "m = -35.86", pos="right", color="series2", size="footnotesize", halo=True)

@@ -48,7 +48,7 @@ def normal_form(a, b):
     a.segment(O - 2.3 * U2, O + 2.6 * U2, color="muted", dash="dashed", width=style.CONSTR)
     a.label(O + 3.6 * U1, "u_1", pos="right")
     a.label(O + 2.6 * U2, "u_2", pos="left")
-    a.point(O, "(1,2)", pos=115)
+    a.point(O, "(1,2)", pos=115, halo=True)
     a.caption = r"$5x^2+4xy+8y^2-18x-36y+9=0$"
     halo_axes(b, -3.4, 3.4, -2.6, 2.6, xlabel="x", ylabel="y")
     for piece in trace((1 / 9, 0, 1 / 4, 0, 0, -1), BOX2):

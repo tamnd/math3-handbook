@@ -1,7 +1,7 @@
 ---
 title: Bất đẳng thức Grönwall
 source: content/N4-ordinary-differential-equations/04-dependence/01-dep-gronwall.md
-source_hash: "1a549222"
+source_hash: "157e4ba2"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,8 +9,6 @@ reviewed_by: ""
 N1 đã chứng minh rằng một hàm liên tục $u \ge 0$ với $u(t) \le C + L \int_{a}^t u$ không vượt quá $C e^{L(t - a)}$ (@thm:gronwall). Hằng số $C$ và hằng số $L$ quá cứng nhắc cho chương này. Hiệu của hai nghiệm của các phương trình bị nhiễu thỏa một bất đẳng thức có thêm một số hạng tăng theo $t$, và đạo hàm của một nghiệm thỏa một bất đẳng thức có hệ số thay đổi dọc theo nghiệm. Mục này chứng minh dạng tổng quát.
 
 ## Dạng tích phân
-
-Giả thiết nói rằng $u$ bị chặn bởi một hàm cho trước cộng với một tích phân của chính $u$. Kết luận loại $u$ khỏi vế phải.
 
 ::: theorem thm:dep-gronwall (Bất đẳng thức Grönwall)
 Cho $u$, $\alpha$ và $\beta$ liên tục trên $[a, b]$, với $\beta \ge 0$, và cho
@@ -59,8 +57,6 @@ $$ w(t) \le C + \frac{\varepsilon}{L} + L \int_a^t u(s) \, ds + \varepsilon (t -
 
 ::: lean cor:dep-gronwall-affine
 :::
-
-Với $L$ nhỏ, cận @eq:dep-gronwall-affine gần với $C + \varepsilon (t - a)$, cận mà giả thiết cho khi $L = 0$. Thật vậy $(e^{Lx} - 1)/L \to x$ khi $L \to 0$.
 
 ## Dạng vi phân
 

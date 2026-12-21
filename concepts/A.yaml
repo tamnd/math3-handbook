@@ -5472,6 +5472,111 @@
     vi: [quan hệ trội]
   home: A8/08-symmetric-group/03-symr-dominance
   prerequisites: [integer-partition, partial-order]
+- id: young-tableau
+  term:
+    en: Young tableau
+    vi: bảng Young
+  forms:
+    en: [Young tableaux, tableau, tableaux]
+    vi: [các bảng Young]
+  home: A8/09-young-tableaux/01-ytab-opening
+  prerequisites: [young-diagram]
+- id: standard-young-tableau
+  term:
+    en: standard Young tableau
+    vi: bảng Young chuẩn
+  forms:
+    en: [standard Young tableaux, standard tableau, standard tableaux]
+    vi: [các bảng Young chuẩn, bảng chuẩn]
+  home: A8/09-young-tableaux/01-ytab-opening
+  prerequisites: [young-tableau]
+- id: polytabloid
+  term:
+    en: polytabloid
+    vi: polytabloid
+  forms:
+    en: [polytabloids]
+    vi: [các polytabloid]
+  home: A8/09-young-tableaux/02-ytab-specht
+  prerequisites: [tabloid, permutation-sign, young-tableau]
+- id: specht-module
+  term:
+    en: Specht module
+    vi: môđun Specht
+  forms:
+    en: [Specht modules]
+    vi: [các môđun Specht]
+  home: A8/09-young-tableaux/02-ytab-specht
+  prerequisites: [polytabloid, young-permutation-module, irreducible-representation]
+- id: garnir-relation
+  term:
+    en: Garnir relation
+    vi: hệ thức Garnir
+  forms:
+    en: [Garnir relations]
+    vi: [các hệ thức Garnir]
+  home: A8/09-young-tableaux/04-ytab-basis
+  prerequisites: [polytabloid, standard-young-tableau]
+- id: branching-rule
+  term:
+    en: branching rule
+    vi: quy tắc rẽ nhánh
+  forms:
+    en: [branching rules]
+    vi: [các quy tắc rẽ nhánh]
+  home: A8/09-young-tableaux/05-ytab-rules
+  prerequisites: [specht-module, restricted-representation, young-diagram]
+- id: kostka-number
+  term:
+    en: Kostka number
+    vi: số Kostka
+  forms:
+    en: [Kostka numbers]
+    vi: [các số Kostka]
+  home: A8/09-young-tableaux/05-ytab-rules
+  prerequisites: [semistandard-tableau, young-diagram]
+- id: young-rule
+  term:
+    en: Young's rule
+    vi: quy tắc Young
+  forms:
+    en: [Young rule]
+  home: A8/09-young-tableaux/05-ytab-rules
+  prerequisites: [kostka-number, specht-module, young-permutation-module, dominance-order]
+- id: hook-length
+  term:
+    en: hook length
+    vi: độ dài móc
+  forms:
+    en: [hook lengths, hook]
+    vi: [móc]
+  home: A8/09-young-tableaux/06-ytab-hooks
+  prerequisites: [young-diagram]
+- id: hook-length-formula
+  term:
+    en: hook length formula
+    vi: công thức độ dài móc
+  forms:
+    en: [hook formula]
+  home: A8/09-young-tableaux/06-ytab-hooks
+  prerequisites: [hook-length, standard-young-tableau, specht-module]
+- id: border-strip
+  term:
+    en: border strip
+    vi: dải biên
+  forms:
+    en: [border strips, rim hook, rim hooks]
+    vi: [các dải biên, móc viền]
+  home: A8/09-young-tableaux/07-ytab-mn
+  prerequisites: [young-diagram, hook-length]
+- id: murnaghan-nakayama-rule
+  term:
+    en: Murnaghan-Nakayama rule
+    vi: quy tắc Murnaghan-Nakayama
+  forms:
+    en: [Murnaghan-Nakayama formula]
+  home: A8/09-young-tableaux/07-ytab-mn
+  prerequisites: [border-strip, irreducible-character, branching-rule]
 - id: algebraic-integer
   term:
     en: algebraic integer
@@ -5572,3 +5677,66 @@
     vi: [các chỉ số Schur]
   home: A8/10-frobenius-schur/06-fsi-real-algebra
   prerequisites: [irreducible-character, group-algebra, division-algebra]
+- id: modular-representation
+  term:
+    en: modular representation
+    vi: biểu diễn modular
+  forms:
+    en: [modular representations]
+    vi: [các biểu diễn modular]
+  home: A8/11-modular-representations/index
+  prerequisites: [group-representation, group-algebra, characteristic]
+- id: p-regular-element
+  term:
+    en: p-regular element
+    vi: phần tử p-chính quy
+  forms:
+    en: [p-regular elements]
+    vi: [các phần tử p-chính quy]
+  home: A8/11-modular-representations/03-modr-count
+  prerequisites: [order-of-element, conjugacy-class]
+- id: brauer-character
+  term:
+    en: Brauer character
+    vi: đặc trưng Brauer
+  forms:
+    en: [Brauer characters]
+    vi: [các đặc trưng Brauer]
+  home: A8/11-modular-representations/04-modr-brauer
+  prerequisites: [p-regular-element, finite-field, cyclotomic-polynomial, eigenvalue]
+- id: reduction-of-representation
+  term:
+    en: reduction modulo p of a representation
+    vi: rút gọn modulo p của một biểu diễn
+  forms:
+    en: [reductions modulo p of a representation]
+    vi: [các rút gọn modulo p của một biểu diễn]
+  home: A8/11-modular-representations/04-modr-brauer
+  prerequisites: [group-representation, finite-field, brauer-character]
+- id: decomposition-matrix
+  term:
+    en: decomposition matrix
+    vi: ma trận phân tích
+  forms:
+    en: [decomposition matrices]
+    vi: [các ma trận phân tích]
+  home: A8/11-modular-representations/05-modr-decomposition
+  prerequisites: [irreducible-character, simple-module, composition-series, reduction-of-representation]
+- id: cartan-matrix-group
+  term:
+    en: Cartan matrix of a group algebra
+    vi: ma trận Cartan của một đại số nhóm
+  forms:
+    en: [Cartan invariants]
+    vi: [các bất biến Cartan]
+  home: A8/11-modular-representations/06-modr-cartan
+  prerequisites: [principal-indecomposable-module, composition-series, decomposition-matrix]
+- id: block-of-group-algebra
+  term:
+    en: block of a group algebra
+    vi: khối của một đại số nhóm
+  forms:
+    en: [blocks of a group algebra]
+    vi: [các khối của một đại số nhóm]
+  home: A8/11-modular-representations/07-modr-blocks
+  prerequisites: [group-algebra, idempotent-element, ideal]

@@ -93,7 +93,7 @@ def ruled(a, b, c):
               k=(0.3, 0.85))
     for t in np.linspace(0, 2 * math.pi, 13):
         s.curve([helicoid(t, -1), helicoid(t, 1)], color="muted", width=0.5, bias=0.02)
-    s.curve([helicoid(0, 0), helicoid(2 * math.pi, 0)], color="ink", width=0.7, bias=0.02)
+    s.curve([helicoid(t, 0) for t in np.linspace(0, 2 * math.pi, 49)], color="ink", width=0.7, bias=0.02)
     s.draw()
     s = Scene(b)
     s.surface(grid(hyper, 0, 2 * math.pi, -1.0, 1.0, 36, 12), color="muted", edge="muted", width=0.04,

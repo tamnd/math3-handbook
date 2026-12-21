@@ -1,7 +1,7 @@
 ---
 title: Tam giác trắc địa
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/04-lgb-triangles.md
-source_hash: "af61ef9e"
+source_hash: "6509eaef"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \alpha_1 + \dots + \alpha_n = (n - 2)\pi + \iint_P K\,dA . $$ {#eq:lgb-angle-
 Các cạnh có $\kappa_g = 0$, nên @thm:lgb-gauss-bonnet cho $\iint_P K\,dA + \sum_{i=1}^{n} (\pi - \alpha_i) = 2\pi$. Giải ra tổng các $\alpha_i$.
 :::
 
+::: lean thm:lgb-angle-sum
+:::
+
 Vậy dấu của $K$ quyết định dấu của hiệu. Nơi $K > 0$ các góc của một tam giác trắc địa cộng lại lớn hơn $\pi$, nơi $K < 0$ thì nhỏ hơn, và trên một mặt với $K = 0$ thì đúng bằng $\pi$. Các góc và độ cong là nội tại, nên một người đo đạc đo các góc của những tam giác lớn trên mặt đất có thể tìm ra độ cong toàn phần của vùng đất bên trong chúng mà không cần rời khỏi nó.
 
 ::: figure fig:lgb-triangles {fig=g3-lgb-triangles width=1.0}
@@ -47,6 +50,9 @@ $$ A(T) = r^2\,(\alpha + \beta + \gamma - \pi) . $$ {#eq:lgb-girard}
 
 ::: proof
 Theo @thm:lgb-angle-sum, $\alpha + \beta + \gamma - \pi = \iint_T r^{-2}\,dA = A(T)/r^2$.
+:::
+
+::: lean thm:lgb-girard
 :::
 
 Số $\alpha + \beta + \gamma - \pi$ là [số dư cầu]{.idx} của tam giác. Định lý có một chứng minh thứ hai hoàn toàn không dùng độ cong, và @fig:lgb-girard minh họa nó. Hai nửa đường tròn lớn đi từ một điểm $\mathbf{p}$ đến điểm đối diện $-\mathbf{p}$ cắt mặt cầu thành hai [múi cầu]{.idx}. Một múi cầu có góc $\alpha$ tại các góc của nó có diện tích $2\alpha r^2$: một phép quay quanh trục đi qua $\mathbf{p}$ biến các múi cầu thành các múi cầu có cùng góc, nên diện tích của một múi cầu tỉ lệ với $\alpha$, và với $\alpha = \pi$ múi cầu là một bán cầu, có diện tích $2\pi r^2$.

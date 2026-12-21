@@ -111,6 +111,9 @@ example (a b c d : ℝ) (ha : 0 < a) (ha' : a < Real.pi) (hb : 0 < b) (hb' : b <
 Which hypotheses does the upper bound use, and which the lower bound?
 :::
 
+::: lean exr:ccs-lean
+:::
+
 ::: exercise exr:ccs-minding-source {level=4 source=minding1839}
 Read Minding's paper of 1839 [@minding1839] and its remarks on the surfaces of constant curvature. His question is when two surfaces can be developed onto each other, that is, when there is an isometry between them. He says that two surfaces with the same constant curvature can be developed onto each other in infinitely many ways. Explain this claim with @thm:ccs-minding: how many free parameters does the choice of $\bar p$ and $L$ give? Minding also gives surfaces of revolution with constant negative curvature. Match them with the three types of @thm:ccs-revolution.
 :::

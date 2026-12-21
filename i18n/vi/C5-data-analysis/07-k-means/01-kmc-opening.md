@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm không có nhãn"
 source: content/C5-data-analysis/07-k-means/01-kmc-opening.md
-source_hash: "b83df9a7"
+source_hash: "49fb7adf"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Cụm 3 chứa toàn bộ chim Gentoo và không chứa con nào khác. Các c�
 
 Trung bình của các cụm theo đơn vị gốc cho thấy chương trình đã tìm thấy gì. Cụm 1 có chiều dài mỏ trung bình 38.2 mm, chiều sâu mỏ 18.1 mm, chiều dài vây 188.4 mm và khối lượng cơ thể 3584.7 g. Cụm 2 có 47.5 mm, 18.8 mm, 196.9 mm và 3902.0 g, còn cụm 3 có 47.5 mm, 15.0 mm, 217.2 mm và 5076.0 g. Vậy chim Gentoo lớn, với vây dài và mỏ nông. Chim Chinstrap có mỏ dài như chim Gentoo và chiều sâu mỏ như chim Adelie.
 
-Với $k = 2$, cùng phương pháp đó đặt toàn bộ 151 con Adelie và toàn bộ 68 con Chinstrap vào một cụm và 123 con Gentoo vào cụm còn lại. Câu trả lời này không sai. Chim Adelie và Chinstrap giống nhau hơn so với mức mỗi loài giống chim Gentoo, và một cái nhìn thô thấy hai nhóm.
+Với $k = 2$, cùng phương pháp đó đặt toàn bộ 151 con Adelie và toàn bộ 68 con Chinstrap vào một cụm và 123 con Gentoo vào cụm còn lại.
 
 ::: check chk:kmc-opening
 1. Tìm số phân hoạch của bốn điểm thành hai cụm khác rỗng, và liệt kê chúng cho các điểm $a, b, c, d$.

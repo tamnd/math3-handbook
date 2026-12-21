@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.07pt" height="128.05pt" viewBox="0 0 278.07 128.05">
 <!-- figure g5-exc-mv-klein from figs/G5/g5-exc-mv-klein.py, function plot; fig:exc-mv-klein -->
-<metadata id="m3-figure">{"name": "g5-exc-mv-klein", "source": "figs/G5/g5-exc-mv-klein.py", "function": "plot", "labels": ["fig:exc-mv-klein"], "sha256": "36411e355a49d8c7e29bb00ba3d9ab7257ae0287563fde3bc814799e5c56a4c6", "alt": "Two copies of a square. Its left and right sides carry arrows b that point up, and its top and bottom sides carry arrows a that point in opposite directions. In the first square, the strips at the left and right edges form the band U and a wide middle strip forms the band V; they overlap in two thin vertical strips. In the second square only the two thin strips are tinted, and a coloured path gamma goes up the left strip, leaves at the top, comes back at the bottom of the right strip and goes up it."}</metadata>
+<metadata id="m3-figure">{"name": "g5-exc-mv-klein", "source": "figs/G5/g5-exc-mv-klein.py", "function": "plot", "labels": ["fig:exc-mv-klein"], "sha256": "2e5abaa52aa7c2f46f64d70777966fc9b143864b48bf7e49b0a840d98b6b9d62", "alt": "Two copies of a square. Its left and right sides carry arrows b that point up, and its top and bottom sides carry arrows a that point in opposite directions. In the first square, the strips at the left and right edges form the band U and a wide middle strip forms the band V; they overlap in two thin vertical strips. In the second square only the two thin strips are tinted, and a coloured path gamma goes up the left strip, leaves at the top, comes back at the bottom of the right strip and goes up it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -151,6 +151,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="212.343" y="7.526"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 196.1 59.22 L 190.77 59.22 C 190.23 59.22 189.79 59.66 189.79 60.21 L 189.79 67.22 C 189.79 67.77 190.23 68.21 190.77 68.21 L 196.1 68.21 C 196.64 68.21 197.09 67.77 197.09 67.22 L 197.09 60.21 C 197.09 59.66 196.64 59.22 196.1 59.22 Z M 196.1 59.22 "/>
 <g fill="#6e962c">
 <use xlink:href="#glyph-0-4" x="191.268" y="64.636"/>
 </g>

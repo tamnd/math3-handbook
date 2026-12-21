@@ -113,3 +113,6 @@ example (a b : Fin 3 → ℝ) (u v : ℝ) :
   sorry
 ```
 :::
+
+::: lean exr:ffm-lean
+:::

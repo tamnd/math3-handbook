@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="182.36pt" height="127.08pt" viewBox="0 0 182.36 127.08">
 <!-- figure g5-svk-homotopy-grid from figs/G5/g5-svk-homotopy-grid.py, function plot; fig:svk-homotopy-grid -->
-<metadata id="m3-figure">{"name": "g5-svk-homotopy-grid", "source": "figs/G5/g5-svk-homotopy-grid.py", "function": "plot", "labels": ["fig:svk-homotopy-grid"], "sha256": "00e9503d5dbbf5450a8ce6c1131a15ae16e437de1c0c2590cd07a3ec7bdaf2b4", "alt": "A rectangle cut into a grid of six columns and five rows, where the second and fourth rows are shifted a little to the right like bricks in a wall. The bottom row and the first three cells of the second row are shaded. A thick path runs from the left side along the top of those three cells, steps down, and runs along the top of the bottom row to the right side. The next cell is marked R ten, and a dashed path goes over it."}</metadata>
+<metadata id="m3-figure">{"name": "g5-svk-homotopy-grid", "source": "figs/G5/g5-svk-homotopy-grid.py", "function": "plot", "labels": ["fig:svk-homotopy-grid"], "sha256": "b490c483d3eb17c780fc2d76b68e040d110c2ecf5f20b1e7bd654cf776218756", "alt": "A rectangle cut into a grid of six columns and five rows, where the second and fourth rows are shifted a little to the right like bricks in a wall. The bottom row and the first three cells of the second row are shaded. A thick path runs from the left side along the top of those three cells, steps down, and runs along the top of the bottom row to the right side. The next cell is marked R ten, and a dashed path goes over it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -96,6 +96,7 @@
 <g fill="#6e962c">
 <use xlink:href="#glyph-1-3" x="6.744" y="73.256"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 140.62 82.35 L 130.67 82.35 C 130.13 82.35 129.68 82.79 129.68 83.34 L 129.68 89.68 C 129.68 90.23 130.13 90.67 130.67 90.67 L 140.62 90.67 C 141.17 90.67 141.61 90.23 141.61 89.68 L 141.61 83.34 C 141.61 82.79 141.17 82.35 140.62 82.35 Z M 140.62 82.35 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="131.168" y="87.328"/>
 </g>

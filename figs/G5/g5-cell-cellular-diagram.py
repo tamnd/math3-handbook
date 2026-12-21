@@ -16,7 +16,7 @@ import numpy as np
 from mhb.figlib import FULL, figure
 
 NODES = {
-    "A": ((0.0, 0.0), r"H_{n+1}(X^{n+1}, X^n)", 1.05),
+    "A": ((0.0, 0.0), r"H_{n+1}(X^{n+1}, X^n)", 1.2),
     "B": ((4.0, 0.0), r"H_n(X^n, X^{n-1})", 0.9),
     "C": ((8.0, 0.0), r"H_{n-1}(X^{n-1}, X^{n-2})", 1.15),
     "M": ((2.0, 1.4), r"H_n(X^n)", 0.45),
@@ -76,5 +76,7 @@ def plot(c):
             side = "above right" if u[1] < 0 else "below right"
         if lab == r"\partial_n":
             side = "below left"
+        if lab == r"\partial_{n+1}":
+            side = "above left"
         c.arrow(a, b, color="ink", width=0.6, label=lab or None, at=0.5, pos=side)
     c.view(-1.3, 9.3, -3.1, 4.5)

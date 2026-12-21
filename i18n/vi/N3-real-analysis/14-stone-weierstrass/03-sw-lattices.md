@@ -1,12 +1,12 @@
 ---
 title: Các dàn hàm
 source: content/N3-real-analysis/14-stone-weierstrass/03-sw-lattices.md
-source_hash: "7e4ec4ed"
+source_hash: "b9fe9fb9"
 translator: agent
 reviewed_by: ""
 ---
 
-Một đại số hàm đóng với phép cộng và phép nhân. Hóa ra bao đóng của nó còn đóng với hai phép toán nữa, giá trị lớn nhất và giá trị nhỏ nhất của hai hàm. Lý do là $|t|$ là giới hạn đều của các đa thức, và N1 đã dựng các đa thức như vậy mà không cần định lý Weierstrass.
+Một đại số hàm đóng với phép cộng và phép nhân. Bao đóng của nó còn đóng với giá trị lớn nhất và giá trị nhỏ nhất của hai hàm. Lý do là $|t|$ là giới hạn đều của các đa thức, và N1 đã dựng các đa thức như vậy mà không cần định lý Weierstrass.
 
 ## Giá trị tuyệt đối của một hàm
 
@@ -35,7 +35,7 @@ Bây giờ cho $f \in \overline A$. Theo @prop:sw-closure-algebra, $\overline A$
 ::: lean prop:sw-square-root
 :::
 
-Chứng minh cho ta một thuật toán. Trên một lưới điểm $t_i$ trong $[0, 1]$, ta chạy phép lặp tại mỗi điểm và ghi lại sai số lớn nhất.
+Chứng minh cho ta một thuật toán.
 
 ::: algorithm alg:sw-square-root (Phép lặp cho căn bậc hai)
 Đầu vào: số bước $n$ và các điểm $t_1, \dots, t_m$ trong $[0, 1]$. Đầu ra: các giá trị $p_n(t_i)$ và sai số lớn nhất $\max_i \big(\sqrt{t_i} - p_n(t_i)\big)$.
@@ -102,8 +102,6 @@ là mở và chứa $x$. Hữu hạn tập trong số đó, $V_{x_1}, \dots, V_{
 ::: figure fig:sw-proof-cover {fig=n3-sw-proof-cover width=0.85}
 Bước thứ nhất của chứng minh @thm:sw-lattice trên $K = [0, 1]$, với một điểm $x$ cố định. Mỗi $h_{y_j}$ trùng với $f$ tại $x$ và tại $y_j$. Các thanh dưới trục, cùng màu với các đường, đánh dấu các tập mở $U_{y_j}$ nơi $h_{y_j} > f - \varepsilon$; dải giữa $f - \varepsilon$ và $f + \varepsilon$ được tô bóng. Ba tập này phủ $[0, 1]$, và giá trị lớn nhất của ba hàm nằm trên $f - \varepsilon$.
 :::
-
-Chứng minh dùng tính compact hai lần, và chỉ dùng tính liên tục để làm cho các tập $U_y$ và $V_x$ mở. Ngoài ra, thông tin duy nhất nó dùng là giá trị của các hàm tại từng điểm riêng lẻ.
 
 ::: check chk:sw-lattices
 1. Tính $p_3$ và sai số $\sqrt t - p_3(t)$ tại $t = \frac14$.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="178.76pt" height="154.93pt" viewBox="0 0 178.76 154.93">
 <!-- figure g2-pmap-polar from figs/G2/g2-pmap-polar.py, function polar; fig:pmap-polar -->
-<metadata id="m3-figure">{"name": "g2-pmap-polar", "source": "figs/G2/g2-pmap-polar.py", "function": "polar", "labels": ["fig:pmap-polar"], "sha256": "cff31f3cbaf15c2110bd490869d32fb303acbbff9a6ae2daa0bb92333853c11f", "alt": "A circle and a point P outside it. The two tangent lines from P touch the circle at T1 and T2. The line through T1 and T2, drawn in colour, is the polar of P."}</metadata>
+<metadata id="m3-figure">{"name": "g2-pmap-polar", "source": "figs/G2/g2-pmap-polar.py", "function": "polar", "labels": ["fig:pmap-polar"], "sha256": "0e1383e74d267483180fcede47224b0995c186a4f01437221fad88904c456d55", "alt": "A circle and a point P outside it. The two tangent lines from P touch the circle at T1 and T2. The line through T1 and T2, drawn in colour, is the polar of P."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -46,6 +46,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="70.642" y="29.426"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 82.1 116.02 L 73.78 116.02 C 73.23 116.02 72.78 116.47 72.78 117.02 L 72.78 125.8 C 72.78 126.34 73.23 126.79 73.78 126.79 L 82.1 126.79 C 82.65 126.79 83.1 126.34 83.1 125.8 L 83.1 117.02 C 83.1 116.47 82.65 116.02 82.1 116.02 Z M 82.1 116.02 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="74.274" y="123.406"/>
 </g>

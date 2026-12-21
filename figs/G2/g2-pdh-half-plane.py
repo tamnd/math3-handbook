@@ -73,4 +73,4 @@ def half_plane(a, b):
     b.point((0, 0), "0", pos="below")
     b.label((1.0, 0), "1", pos="below")
     b.label((-1.0, 0), "-1", pos="below")
-    b.label((0, H), r"\psi(1) = \infty", pos="right", size="footnotesize")
+    b.label((0, H), r"\psi(1) = \infty", pos="above", size="footnotesize")

@@ -1,0 +1,9 @@
+key: brown1971
+type: book
+authors: [Robert F. Brown]
+title: The Lefschetz Fixed Point Theorem
+publisher: Scott, Foresman and Company
+address: Glenview, Illinois
+year: 1971
+open: false
+note: A short text on the Lefschetz number of a map of a retract of a polyhedron, the fixed point index and the Nielsen number.

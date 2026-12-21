@@ -25,8 +25,6 @@ ys = append(ys, step(f, t, ys[k], h))
 return axpy(y, h, f(t, y)) // y_{n+1} = y_n + h f(t_n, y_n)
 ```
 
-The same code solves a system in $\mathbb{R}^{n}$: $y$ is a slice, and $f$ returns a new slice.
-
 ## Local and global error
 
 The error of a method has two parts, as N1 saw for Euler's method. Each step makes a new error, because the step does not follow the solution exactly. And each step carries the earlier errors on, because it starts from $y_n$ and not from $y(t_n)$. The first part is measured by putting the solution into the method.
@@ -37,7 +35,7 @@ $$ \tau_{n + 1} = y(t_{n + 1}) - y(t_n) - h \, \Phi(t_n, y(t_n); h) . $$ {#eq:os
 The **global error** at step $n$ is $e_n = y(t_n) - y_n$.
 :::
 
-So $\tau_{n + 1}$ is the error of one step that starts on the solution. Some books divide it by $h$; we do not. For Euler's method Taylor's theorem gives $\tau_{n + 1} = \frac{1}{2} h^{2} y''(\xi)$ in the scalar case, as in the proof of @prop:euler-method-error. For a system the same holds for each component, with its own point $\xi$, so $\lvert \tau_{n + 1} \rvert \le \frac{1}{2} h^{2} \max \lvert y'' \rvert$ in the max norm.
+For Euler's method Taylor's theorem gives $\tau_{n + 1} = \frac{1}{2} h^{2} y''(\xi)$ in the scalar case, as in the proof of @prop:euler-method-error. For a system the same holds for each component, with its own point $\xi$, so $\lvert \tau_{n + 1} \rvert \le \frac{1}{2} h^{2} \max \lvert y'' \rvert$ in the max norm.
 
 @fig:osm-local-global shows how the two parts combine for Euler's method on $y' = y$ with four steps of $h = 0.25$. Through each point $(t_n, y_n)$ runs a solution of the equation, $y_n e^{t - t_n}$. The step from $y_n$ misses this solution by the local error $y_n (e^{h} - 1 - h)$. The solution through the new point then carries this jump to $t = 1$, and the jump grows by $e^{1 - t_{n + 1}}$ on the way. The four carried jumps are $0.072$, $0.070$, $0.068$ and $0.066$, and their sum is the global error $e - 1.25^{4} = 0.277$.
 
@@ -100,7 +98,7 @@ The bound is often far too large. @fig:osm-gronwall compares it with the true er
 Euler's method with $h = 0.01$ for $y' = y \cos t$, $y(0) = 1$. The true error $\lvert y(t_n) - y_n \rvert$ (accent) and the bound $(K h / 2L)(e^{L t_n} - 1)$ of @thm:osm-convergence with $K = e$ and $L = 1$ (black), on a logarithmic scale. The error stays below $0.05$, and the bound reaches $300$ at $t = 10$.
 :::
 
-The theorem is still the right tool. It shows that the order of the local error decides the order of the global error, and it needs no special property of $f$. For a problem whose solutions draw together, such as $y' = -50 y$, the factor $e^{L t}$ is a gross overestimate, and Chapter 12 gives better bounds.
+For a problem whose solutions draw together, such as $y' = -50 y$, the factor $e^{L t}$ is a gross overestimate, and Chapter 12 gives better bounds.
 
 ## Rounding errors
 

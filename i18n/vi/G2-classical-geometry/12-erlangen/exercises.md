@@ -11,7 +11,7 @@ Viết nhóm con ổn định của điểm $p = (3, 0)$ trong $\mathrm{E}(2)$ d
 :::
 
 ::: exercise exr:erl-affine-triangles {level=1}
-Tìm ánh xạ afin biến $(0, 0)$, $(1, 0)$ và $(0, 1)$ thành $(1, 1)$, $(3, 2)$ và $(2, 4)$. Dùng nó để chứng tỏ rằng "góc tại $A$ là góc vuông" không phải là một tính chất bất biến của hình học afin.
+Tìm ánh xạ afin biến $(0, 0)$, $(1, 0)$ và $(0, 1)$ thành $(1, 1)$, $(3, 2)$ và $(2, 4)$. Dùng nó để chứng tỏ rằng “góc tại $A$ là góc vuông” không phải là một tính chất bất biến của hình học afin.
 :::
 
 ::: exercise exr:erl-klein-half {level=1}
@@ -59,7 +59,7 @@ Cho $B(x, y) = x_1 y_1 + x_2 y_2$ trên $\mathbb{R}^3$, một dạng suy biến.
 :::
 
 ::: exercise exr:erl-principal-group {level=4 source=klein1872}
-Klein gọi nhóm các chuyển động, các phép đồng dạng và các phép phản xạ của không gian là nhóm chính, và ông gọi các tính chất mà nó giữ nguyên là các tính chất hình học. Chứng tỏ rằng trong mặt phẳng nhóm này là $\mathrm{Sim}(2)$, và nhóm con ổn định của $0$ là nhóm các ánh xạ $u \mapsto k Q u$ với $k > 0$ và $Q$ thuộc $\mathrm{O}(2)$. Trong các tính chất "tam giác $ABC$ có một góc vuông" và "đoạn thẳng $AB$ có độ dài $1$", tính chất nào là hình học theo nghĩa của Klein?
+Klein gọi nhóm các chuyển động, các phép đồng dạng và các phép phản xạ của không gian là nhóm chính, và ông gọi các tính chất mà nó giữ nguyên là các tính chất hình học. Chứng tỏ rằng trong mặt phẳng nhóm này là $\mathrm{Sim}(2)$, và nhóm con ổn định của $0$ là nhóm các ánh xạ $u \mapsto k Q u$ với $k > 0$ và $Q$ thuộc $\mathrm{O}(2)$. Trong các tính chất “tam giác $ABC$ có một góc vuông” và “đoạn thẳng $AB$ có độ dài $1$”, tính chất nào là hình học theo nghĩa của Klein?
 :::
 
 ::: exercise exr:erl-laguerre {level=4 source=cayley1859}

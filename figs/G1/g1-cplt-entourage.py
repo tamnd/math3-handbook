@@ -50,6 +50,6 @@ def entourage(a, b):
     square(b)
     for q, lab, pos in [((XA, YA), "(x,y)", "above left"), ((YA, ZA), "(y,z)", "right"), ((XA, ZA), "(x,z)", "left")]:
         b.point(q, r=1.5, color="ink")
-        b.label(q, lab, pos=pos, size="tiny")
+        b.label(q, lab, pos=pos, size="tiny", halo=lab == "(y,z)")
     b.label((0.85, 0.62), "U", pos="center", size="footnotesize", color="accent")
     b.label((0.62, 0.62), "V", pos="right", size="footnotesize", color="accent")

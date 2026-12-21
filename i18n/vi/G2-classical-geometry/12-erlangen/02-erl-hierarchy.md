@@ -1,7 +1,7 @@
 ---
 title: Thứ bậc của các hình học phẳng
 source: content/G2-classical-geometry/12-erlangen/02-erl-hierarchy.md
-source_hash: "45a8dc98"
+source_hash: "7eb6d1e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ mỗi bao hàm là thực sự, và $\mathrm{AGL}_2(\mathbb{R})$ là nhóm con g
 Một phép đẳng cự là một phép đồng dạng với tỉ số $1$. Theo @prop:ipl-similarity-form, một phép đồng dạng có dạng $x \mapsto kAx + b$ với $A$ trực giao, nên nó là afin với $M = kA$. Theo @prop:pmap-affine-maps, các ánh xạ afin đúng là các phép biến đổi xạ ảnh biến $z = 0$ lên chính nó, và chúng tác động lên bản đồ theo $x \mapsto Mx + t$. Ánh xạ $x \mapsto 2x$ là một phép đồng dạng và không là một phép đẳng cự. Phép trượt $(x, y) \mapsto (x + y, y)$ là afin, nhưng nó biến hai vectơ đơn vị $(1, 0)$ và $(0, 1)$ thành các vectơ có độ dài $1$ và $\sqrt{2}$, nên nó không là một phép đồng dạng. Ánh xạ xạ ảnh $[x : y : z] \mapsto [z : y : x]$ đưa đường thẳng $z = 0$ tới đường thẳng $x = 0$, nên nó không là afin. Cuối cùng, nếu $f(g \cdot F) = f(F)$ với mọi $g$ của một nhóm, thì điều này đúng với mọi $g$ của mỗi nhóm con.
 :::
 
-@fig:erl-hierarchy vẽ dãy này. Đi lên, nhóm lớn dần và danh sách các bất biến ngắn dần. Vậy một định lý được chứng minh bằng các công cụ của một nhóm lớn hơn cũng là một định lý của mỗi nhóm nhỏ hơn. Một định lý của hình học xạ ảnh, như định lý Pascal, đúng trong mặt phẳng afin và trong mặt phẳng Euclid. Một định lý của hình học Euclid không nhất thiết là một định lý của hình học afin: nó có thể nói về một tính chất, như một góc vuông, mà một ánh xạ afin không giữ.
+@fig:erl-hierarchy vẽ dãy này. Một định lý được chứng minh bằng các công cụ của một nhóm lớn hơn cũng là một định lý của mỗi nhóm nhỏ hơn. Một định lý của hình học xạ ảnh, như định lý Pascal, đúng trong mặt phẳng afin và trong mặt phẳng Euclid. Một định lý của hình học Euclid không nhất thiết là một định lý của hình học afin: nó có thể nói về một tính chất, như một góc vuông, mà một ánh xạ afin không giữ.
 
 ::: figure fig:erl-hierarchy {fig=g2-erl-hierarchy width=0.9}
 Dãy các nhóm phẳng của @thm:erl-hierarchy, từ nhóm nhỏ nhất ở dưới tới nhóm lớn nhất ở trên, cùng với các bất biến mà mỗi nhóm thêm vào so với nhóm phía trên nó. Mỗi mũi tên là một bao hàm của các nhóm.
@@ -53,7 +53,7 @@ Chương 5 đã chứng minh cùng kết quả bằng tọa độ trọng tâm (
 :::
 
 ::: check chk:erl-hierarchy
-1. "Điểm $M$ là trung điểm của $AB$" có phải là một tính chất bất biến của $\mathrm{PGL}_3(\mathbb{R})$ trên các hình của bản đồ không?
-2. Nhóm nào của dãy là nhóm lớn nhất giữ tính chất "các đường thẳng $\ell$ và $m$ song song"?
+1. “Điểm $M$ là trung điểm của $AB$” có phải là một tính chất bất biến của $\mathrm{PGL}_3(\mathbb{R})$ trên các hình của bản đồ không?
+2. Nhóm nào của dãy là nhóm lớn nhất giữ tính chất “các đường thẳng $\ell$ và $m$ song song”?
 3. Vì sao ta không thể chứng minh rằng các đường phân giác của một tam giác gặp nhau bằng cách đưa tam giác về một tam giác đều?
 :::

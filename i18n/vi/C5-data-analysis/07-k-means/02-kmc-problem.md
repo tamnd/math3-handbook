@@ -1,7 +1,7 @@
 ---
 title: "Bài toán k-means"
 source: content/C5-data-analysis/07-k-means/02-kmc-problem.md
-source_hash: "1b34f37a"
+source_hash: "c498c549"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,9 +78,9 @@ Trong @fig:kmc-voronoi, các tâm không phải là trung bình của các ô c�
 
 ## Bài toán đầy đủ là khó
 
-Với các tâm đã cho, phân hoạch tốt nhất dễ tìm (@prop:kmc-voronoi), và các tâm tốt nhất cho một phân hoạch đã cho cũng vậy (@prop:kmc-mean). Bài toán đầy đủ thì khó. Dasgupta đã chứng minh rằng bài toán k-means với $k = 2$ là NP-khó khi số chiều $p$ là một phần của đầu vào [@dasgupta2008]. Aloise, Deshpande, Hansen và Popat đưa ra một chứng minh ngắn cho cùng sự kiện đó [@aloise2009]. Một chứng minh trước đó của Drineas, Frieze, Kannan, Vempala và Vinay không đúng. Vậy chưa có chương trình nào được biết là tìm được $W_2$ trong thời gian đa thức theo $n$ và $p$ cho mọi dữ liệu.
+Dasgupta đã chứng minh rằng bài toán k-means với $k = 2$ là NP-khó khi số chiều $p$ là một phần của đầu vào [@dasgupta2008]. Aloise, Deshpande, Hansen và Popat đưa ra một chứng minh ngắn cho cùng sự kiện đó [@aloise2009]. Vậy chưa có chương trình nào được biết là tìm được $W_2$ trong thời gian đa thức theo $n$ và $p$ cho mọi dữ liệu.
 
-Một vài trường hợp đặc biệt thì dễ. Trên đường thẳng, $p = 1$, mỗi ô Voronoi là một khoảng, nên một cụm tối ưu là một dãy các điểm liên tiếp theo thứ tự đã sắp. Khi đó quy hoạch động trên các điểm đã sắp tìm được $W_k$ trong $O(k n^2)$ phép toán. Trong thực hành, các chương trình dùng phép tìm kiếm cục bộ nhanh của mục tiếp theo.
+Một vài trường hợp đặc biệt thì dễ. Trên đường thẳng, $p = 1$, mỗi ô Voronoi là một khoảng, nên một cụm tối ưu là một dãy các điểm liên tiếp theo thứ tự đã sắp. Khi đó quy hoạch động trên các điểm đã sắp tìm được $W_k$ trong $O(k n^2)$ phép toán.
 
 ::: check chk:kmc-problem
 1. Ba điểm trên đường thẳng nằm tại 0, 1 và 5. Tìm $W$ của phân hoạch $\{0, 1\}, \{5\}$ theo hai cách, bằng trung bình và bằng @eq:kmc-pairs.

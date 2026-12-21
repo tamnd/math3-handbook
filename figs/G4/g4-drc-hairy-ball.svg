@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.93pt" height="169.55pt" viewBox="0 0 353.93 169.55">
 <!-- figure g4-drc-hairy-ball from figs/G4/g4-drc-hairy-ball.py, function hairy; fig:drc-hairy-ball -->
-<metadata id="m3-figure">{"name": "g4-drc-hairy-ball", "source": "figs/G4/g4-drc-hairy-ball.py", "function": "hairy", "labels": ["fig:drc-hairy-ball"], "sha256": "12e7335b637437e3411801f05085090dd355cf1a030f272252ba7559267c468c", "alt": "Two panels. On the left, a sphere covered by circles that all pass through the north pole, with small arrows along them; the arrows shrink near the pole. On the right, a circle with eight tangent arrows pointing counterclockwise, and a half-circle arrow just outside it from one point to the opposite point."}</metadata>
+<metadata id="m3-figure">{"name": "g4-drc-hairy-ball", "source": "figs/G4/g4-drc-hairy-ball.py", "function": "hairy", "labels": ["fig:drc-hairy-ball"], "sha256": "19620345a220c17b6bd9966406288b45781b861e947a4eee9782d465a9132957", "alt": "Two panels. On the left, a sphere covered by circles that all pass through the north pole, with small arrows along them; the arrows shrink near the pole. On the right, a circle with eight tangent arrows pointing counterclockwise, and a half-circle arrow just outside it from one point to the opposite point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -79,6 +79,7 @@
 <path fill="none" stroke-width="0.697" stroke="#b45309" stroke-miterlimit="10" d="M 143.6 -119.31 L 151.22 -105.31 " transform="matrix(0.997, 0, 0, -0.997, -21.177, 2.555)"/>
 <path fill="#b45309" stroke-width="0.697" stroke="#b45309" stroke-miterlimit="10" d="M 3.48 0 L 1.16 0.85 L 1.94 0 L 1.16 -0.85 Z M 3.48 0 " transform="matrix(0.477, -0.876, -0.876, -0.477, 128.802, 109.136)"/>
 <path fill="#1f2328" d="M 72.4 17.91 L 72.26 17.14 L 71.81 16.46 L 71.16 16.04 L 70.37 15.87 L 69.6 16.04 L 68.95 16.46 L 68.5 17.14 L 68.36 17.91 L 68.5 18.7 L 68.95 19.35 L 69.6 19.77 L 70.37 19.94 L 71.16 19.77 L 71.81 19.35 L 72.26 18.7 Z M 72.4 17.91 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 74.51 5.88 L 66.22 5.88 C 65.67 5.88 65.23 6.33 65.23 6.88 L 65.23 13.75 C 65.23 14.29 65.67 14.74 66.22 14.74 L 74.51 14.74 C 75.06 14.74 75.51 14.29 75.51 13.75 L 75.51 6.88 C 75.51 6.33 75.06 5.88 74.51 5.88 Z M 74.51 5.88 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="66.718" y="13.16"/>
 </g>

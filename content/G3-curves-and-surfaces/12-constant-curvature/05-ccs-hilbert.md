@@ -10,6 +10,9 @@ The surfaces with $K = -1$ of @sec:ccs-revolution all have edges. Hilbert proved
 A connected regular surface $S$, or a connected abstract surface, is a **complete surface** when each geodesic $\gamma \colon (a, b) \to S$ with unit speed is the restriction of a geodesic defined on all of $\mathbb{R}$.
 :::
 
+::: lean def:ccs-complete
+:::
+
 The plane, the sphere and the cylinder are complete, and so is the hyperbolic plane, by @thm:ccs-hyperbolic-geodesics. The plane without the origin is not complete: the geodesic $t \mapsto (t, 0)$, $t < 0$, cannot be continued past $t = 0$. The pseudosphere is not complete, since a meridian reaches the edge after a finite length. The [intrinsic distance]{.idx} $d(p, q)$ of two points of a connected surface is the infimum of the lengths of the piecewise regular curves on $S$ from $p$ to $q$. It makes $S$ a metric space.
 
 ::: theorem thm:ccs-hopf-rinow (Hopf and Rinow)
@@ -39,6 +42,9 @@ At a point with $K < 0$ there are two asymptotic directions (@def:gmap-asymptoti
 
 ::: definition def:ccs-chebyshev-net (Chebyshev net)
 The coordinate curves of a chart $\mathbf{x}$ form a **Chebyshev net** when $E_v = 0$ and $G_u = 0$.
+:::
+
+::: lean def:ccs-chebyshev-net
 :::
 
 The length of the coordinate curve from $\mathbf{x}(u_1, v)$ to $\mathbf{x}(u_2, v)$ is $\int_{u_1}^{u_2} \sqrt{E}\,du$, and in a Chebyshev net it does not depend on $v$. So opposite sides of each coordinate quadrilateral have the same length, as in a fishing net or a cloth of threads that do not stretch. The new parameters $\bar u = \int \sqrt{E}\,du$ and $\bar v = \int \sqrt{G}\,dv$ measure arc length on the coordinate curves. In them
@@ -76,6 +82,9 @@ $$ \begin{vmatrix} F_{uv} & 0 & F_u \\ F_v & 1 & c \\ 0 & c & 1 \end{vmatrix} = 
 Divide by $(EG - F^2)^2 = s^4$.
 :::
 
+::: lean thm:ccs-sine-gordon
+:::
+
 In the variables $x = u + v$ and $t = u - v$ the equation becomes $\theta_{xx} - \theta_{tt} = \sin\theta$. With $\theta$ in place of $\sin\theta$ it would be the Klein-Gordon equation of physics, and the name is a joke on this. The equation describes, for example, a row of pendulums on a twisted wire.
 
 The converse holds too. Let $\theta$ solve @eq:ccs-sine-gordon with $0 < \theta < \pi$ on a simply connected open set. Take @eq:ccs-chebyshev-metric with $e = g = 0$ and $f = \sin\theta$. The Gauss equation holds, since both sides are $-1$, and the Codazzi-Mainardi equations hold by the computation in the proof of @thm:ccs-chebyshev, read backwards. Bonnet's theorem (@thm:egr-bonnet) then gives a surface with these coefficients, and its curvature is $-1$. So the surfaces with $K = -1$ and the solutions of the sine-Gordon equation with $0 < \theta < \pi$ correspond to each other, up to rigid motions.
@@ -104,6 +113,9 @@ and $A < 2\pi$.
 The area element is $\sqrt{EG - F^2} = \sin\theta = \theta_{uv}$, by @eq:ccs-sine-gordon. So
 $$ A = \int_{v_1}^{v_2} \int_{u_1}^{u_2} \theta_{uv}\,du\,dv = \int_{v_1}^{v_2} \big( \theta_v(u_2, v) - \theta_v(u_1, v) \big)\,dv , $$
 which is the given sum. Each value of $\theta$ lies in $(0, \pi)$, so $\theta(u_2, v_2) + \theta(u_1, v_1) < 2\pi$ and $\theta(u_1, v_2) + \theta(u_2, v_1) > 0$. So $A < 2\pi$.
+:::
+
+::: lean prop:ccs-net-area
 :::
 
 The bound does not depend on the size of $R$. A large square of the net has an area less than $2\pi$, while a disc of radius $r$ in the hyperbolic plane has the area $2\pi(\cosh r - 1)$, by @eq:ccs-polar-metric. @fig:ccs-net-area compares the two. Hilbert's proof turns this into a contradiction.
@@ -154,6 +166,9 @@ Input: the values $a_i = \theta(u_0 + ih, v_0)$ and $b_j = \theta(u_0, v_0 + jh)
 3. Return the grid $\theta_{ij}$.
 :::
 
+::: lean alg:ccs-goursat
+:::
+
 The left side minus the right side, divided by $h^2$, is a difference quotient of $\theta_{uv} - \sin\theta$ at the centre of the cell, so the error of the scheme is of order $h^2$.
 
 ```go file=examples/G3/sinegordon/sinegordon.go region=goursat
@@ -197,6 +212,9 @@ Input: a grid $\theta_{ij}$ with step $h$ and $0 < \theta_{ij} < \pi$.
 2. Integrate the frame along the first row by @eq:ccs-frame and the midpoint method, with $\theta$ and $\theta_u$ at the middle of each step taken from the grid.
 3. From each point of the first row, integrate the frame up the column in $v$ in the same way.
 4. Return the points $\mathbf{x}_{ij}$.
+:::
+
+::: lean alg:ccs-surface
 :::
 
 ```go file=examples/G3/sinegordon/sinegordon.go region=surface

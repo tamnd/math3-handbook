@@ -1,7 +1,7 @@
 ---
 title: Đường cong lồi và độ cong toàn phần
 source: content/G3-curves-and-surfaces/02-global-plane-curves/04-gpc-convex.md
-source_hash: "7c20dd61"
+source_hash: "a18f24b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một đường elip luôn uốn về cùng một phía. Một đường cong h�
 
 ::: definition def:gpc-convex-curve (Đường cong lồi)
 Một đường cong phẳng đóng đơn chính quy là một **đường cong lồi** nếu với mỗi điểm của nó, đường cong nằm trong một trong hai nửa mặt phẳng đóng giới hạn bởi tiếp tuyến tại điểm đó.
+:::
+
+::: lean def:gpc-convex-curve
 :::
 
 Đường tròn là lồi, vì cả đường tròn nằm ở phía của mỗi tiếp tuyến có chứa tâm. Với một đường cong $\boldsymbol{\beta}$ theo độ dài cung và một tham số cố định $s$, khoảng cách có dấu từ $\boldsymbol{\beta}(u)$ đến tiếp tuyến tại $\boldsymbol{\beta}(s)$ là [hàm độ cao]{.idx}
@@ -42,6 +45,9 @@ Bên trái: một đường oval, với tiếp tuyến tại một điểm, và 
 **Độ cong toàn phần** của một đường cong đóng chính quy $\boldsymbol{\beta}$ thuộc lớp $C^2$ có độ dài $L$, trong mặt phẳng hay trong không gian, là $\int_0^L \kappa(s)\,ds$, trong đó $\kappa \ge 0$ là độ cong của nó.
 :::
 
+::: lean def:gpc-total-curvature
+:::
+
 Với một đường cong phẳng, $\kappa = \lvert \kappa_s \rvert$, và độ cong toàn phần là tổng lượng quay của tiếp tuyến khi mọi lượng quay đều được tính là dương.
 
 ::: corollary cor:gpc-plane-total (Độ cong toàn phần của đường cong phẳng)
@@ -58,6 +64,9 @@ Với một đường cong trong không gian, độ cong không có dấu và ch
 
 ::: definition def:gpc-tangent-indicatrix (Chỉ đồ tiếp tuyến)
 **Chỉ đồ tiếp tuyến** của một đường cong tốc độ đơn vị $\boldsymbol{\beta}$ trong $\mathbb{R}^3$ là đường cong $\mathbf{T} = \boldsymbol{\beta}'$ trên mặt cầu đơn vị $S^2$. @fig:gpc-indicatrix cho một ví dụ.
+:::
+
+::: lean def:gpc-tangent-indicatrix
 :::
 
 Nếu $\boldsymbol{\beta}$ đóng và thuộc lớp $C^2$ thì chỉ đồ là một đường cong đóng thuộc lớp $C^1$, và độ dài của nó là $\int_0^L \lVert \mathbf{T}' \rVert\,ds = \int_0^L \kappa\,ds$, độ cong toàn phần của $\boldsymbol{\beta}$. Nó có thể dừng lại nơi $\kappa = 0$, nên nó không nhất thiết chính quy. Chứng minh định lý Fenchel cần hai sự kiện về các đường cong trên mặt cầu.

@@ -10,6 +10,9 @@ The natural equations make it possible to describe classes of curves by conditio
 A curve is a **spherical curve** if its trace lies on a sphere $\lVert \mathbf{x} - \mathbf{c} \rVert = r$ with $r > 0$.
 :::
 
+::: lean def:scv-spherical-curve
+:::
+
 A circle on a sphere has constant curvature at least $1/r$, and a great circle has curvature $1/r$. For other spherical curves the curvature changes, and the torsion has to fit. Write $\rho = 1/\kappa$ for the radius of curvature and $\sigma = 1/\tau$ where $\tau \ne 0$.
 
 ::: theorem thm:scv-spherical (Curves on a sphere)
@@ -44,6 +47,9 @@ Viviani's curve on the sphere of radius $2$. From the point at $t = 1.2$ the vec
 A curve is a **generalized helix** if there are a unit vector $\mathbf{u}$ and a constant $c$ with $\mathbf{T} \cdot \mathbf{u} = c$ at every point: the tangent makes a constant angle with a fixed direction.
 :::
 
+::: lean def:scv-generalized-helix
+:::
+
 A circular helix with axis $\mathbf{u}$ is a generalized helix. Another example is a curve that winds on any cylinder with the axis $\mathbf{u}$ and rises at a constant angle. Lancret stated in 1802 the test for these curves, published in 1806 [@lancret1806].
 
 ::: theorem thm:scv-lancret (Lancret's theorem)
@@ -64,6 +70,9 @@ The curve $(3t - t^3, 3t^2, 3t + t^3)$ has $\kappa = \tau$ at every point (@exr:
 A curve $\boldsymbol{\beta}$ with $\kappa > 0$ is a **Bertrand curve** if there are a function $a \ne 0$ and a second regular curve $\bar{\boldsymbol{\beta}} = \boldsymbol{\beta} + a\mathbf{N}$ with $\bar\kappa > 0$, whose principal normal at $\bar{\boldsymbol{\beta}}(s)$ is $\pm\mathbf{N}(s)$. The curve $\bar{\boldsymbol{\beta}}$ is a [Bertrand mate]{.idx} of $\boldsymbol{\beta}$.
 :::
 
+::: lean def:scv-bertrand-curve
+:::
+
 The two curves share their principal normal lines. Bertrand found in 1850 which curves have a mate [@bertrand1850]. The function $a$ is constant, since $\bar{\boldsymbol{\beta}}' = (1 - a\kappa)\mathbf{T} + a'\mathbf{N} + a\tau\mathbf{B}$ must be orthogonal to $\mathbf{N}$. So the distance between mates is constant. @exr:scv-bertrand shows that a curve with $\tau \ne 0$ is a Bertrand curve if and only if $a\kappa + b\tau = 1$ for constants $a \ne 0$ and $b$. Every circular helix is a Bertrand curve, and it has infinitely many mates.
 
 ## Involutes and evolutes
@@ -74,10 +83,16 @@ Wind a string on a curve and unwind it, keeping it tight. The end of the string 
 Let $\boldsymbol{\beta}$ be a unit speed curve and $c$ a constant. The curve $\boldsymbol{\iota}(s) = \boldsymbol{\beta}(s) + (c - s)\mathbf{T}(s)$ is an **involute** of $\boldsymbol{\beta}$.
 :::
 
+::: lean def:scv-involute
+:::
+
 The string has the length $c - s$ from the point of contact $\boldsymbol{\beta}(s)$, so its end is at $\boldsymbol{\iota}(s)$. Since $\boldsymbol{\iota}' = \mathbf{T} + (c - s)\kappa\mathbf{N} - \mathbf{T} = (c - s)\kappa\mathbf{N}$, the involute crosses each tangent line of $\boldsymbol{\beta}$ at a right angle. The involute of the unit circle $(\cos s, \sin s)$ with $c = 0$ is $(\cos s + s\sin s, \, \sin s - s\cos s)$, the left panel of @fig:scv-involute.
 
 ::: definition def:scv-evolute (Evolute)
 Let $\boldsymbol{\beta}$ be a plane unit speed curve with $\kappa > 0$. The curve $\mathbf{e}(s) = \boldsymbol{\beta}(s) + \rho(s)\mathbf{N}(s)$ of its centres of curvature is its **evolute**.
+:::
+
+::: lean def:scv-evolute
 :::
 
 ::: proposition prop:scv-evolute-centres (The evolute)
@@ -86,6 +101,9 @@ Let $\boldsymbol{\beta}$ be a plane unit speed curve with $\kappa > 0$ and $\kap
 
 ::: proof
 For a plane curve $\mathbf{N}' = -\kappa\mathbf{T}$, so $\mathbf{e}' = \mathbf{T} + \rho'\mathbf{N} - \rho\kappa\mathbf{T} = \rho'\mathbf{N}$. Since $\rho' = -\kappa'/\kappa^2 \ne 0$, $\rho'$ has one sign and $\mathbf{e}$ is regular with the length $\int_{s_1}^{s_2} \lvert\rho'\rvert = \lvert \rho(s_2) - \rho(s_1) \rvert$. Let $\rho' > 0$; the other case is the same with the signs changed. The arc length of $\mathbf{e}$ from $s_1$ is $u = \rho - \rho(s_1)$, and its unit tangent is $\mathbf{N}$. The involute of $\mathbf{e}$ with the constant $c = -\rho(s_1)$ is $\mathbf{e} + (c - u)\mathbf{N} = \mathbf{e} - \rho\mathbf{N} = \boldsymbol{\beta}$.
+:::
+
+::: lean prop:scv-evolute-centres
 :::
 
 So the evolute is the curve that all normal lines touch, and the curve is the end of a string unwound from its evolute. The evolute has a cusp where $\kappa' = 0$, at a vertex of the curve. For the parabola $y = x^2/2$, parametrized by $x = t$, the centre of curvature is $(-t^3, \, 1 + 3t^2/2)$ (@exr:scv-evolute-parabola). This is a semicubical parabola with its cusp at the vertex $t = 0$, the right panel of @fig:scv-involute.

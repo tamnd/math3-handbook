@@ -1,24 +1,22 @@
 ---
 title: Các phần của hình tròn
 source: content/S7-shapes-area-and-volume/08-around-a-circle/01-circum-parts.md
-source_hash: "550629dc"
+source_hash: "818c004f"
 translator: agent
 reviewed_by: ""
 ---
 
-Bạn đã gặp [[circle|hình tròn]] ở S1. Đường bao của nó là một đường cong tròn, và mọi điểm trên đường cong đó cách đều một điểm ở chính giữa. Trong mục này, bạn đặt tên cho điểm đó và khoảng cách đó, và bạn học hai cách vẽ một hình tròn.
+Bạn đã gặp [[circle|hình tròn]] ở S1. Đường bao của nó là một đường cong tròn, và mọi điểm trên đường cong đó cách đều một điểm ở chính giữa.
 
 ## Tâm, bán kính và đường kính
 
-Hãy nhìn @fig:circum-parts (a). Điểm O ở chính giữa là **tâm** của hình tròn. Mọi điểm trên đường tròn đều cách O một khoảng như nhau. Một [[line-segment|đoạn thẳng]] đi từ tâm tới một điểm trên đường tròn là một **bán kính** của hình tròn. Một hình tròn có nhiều **bán kính**. Mọi bán kính của một hình tròn đều dài bằng nhau, và ta cũng gọi độ dài này là bán kính. Ta viết $r$ cho nó.
+Hãy nhìn @fig:circum-parts (a). Điểm O ở chính giữa là **tâm** của hình tròn. Một [[line-segment|đoạn thẳng]] đi từ tâm tới một điểm trên đường tròn là một **bán kính** của hình tròn. Một hình tròn có nhiều **bán kính**. Mọi bán kính của một hình tròn đều dài bằng nhau, và ta cũng gọi độ dài này là bán kính. Ta viết $r$ cho nó.
 
 ::: figure fig:circum-parts {fig=s7-circum-parts width=0.9}
 (a) Tâm O và bốn bán kính. Mọi bán kính đều dài bằng nhau. (b) Một đường kính BC đi từ một phía của hình tròn sang phía bên kia qua tâm. Nó gồm hai bán kính.
 :::
 
 Bây giờ hãy nhìn @fig:circum-parts (b). Đoạn thẳng BC đi từ một điểm trên đường tròn, qua tâm, sang phía bên kia. Nó là một **đường kính** của hình tròn. Ta cũng gọi độ dài của nó là đường kính, và ta viết $d$ cho nó. Đường kính là độ dài bề ngang của hình tròn ở chỗ rộng nhất. Một cái đĩa “có bề ngang 24 cm” có đường kính 24 cm.
-
-Đường kính BC gồm hai bán kính, OB và OC. Các dấu trên chúng cho thấy chúng dài bằng nhau. Điều này cho quy tắc đầu tiên của chương.
 
 ::: proposition prop:circum-diameter (Đường kính và bán kính)
 Đường kính của một hình tròn bằng hai lần bán kính của nó, và bán kính bằng một nửa đường kính:
@@ -53,10 +51,10 @@ Một hình tròn bằng giấy không có dấu ở tâm. Bạn có thể tìm 
 (a) Gấp đôi hình tròn: nếp gấp là một đường kính. (b) Gấp nó lần nữa theo một hướng khác. Hai nếp gấp cắt nhau tại tâm.
 :::
 
-Gấp đôi hình tròn một lần rồi mở ra. Rồi gấp đôi nó theo một hướng khác và lại mở ra. Mỗi nếp gấp là một đường kính, và mỗi đường kính đi qua tâm. Hai đường kính khác nhau cắt nhau tại một điểm, nên điểm đó là tâm.
+Gấp đôi hình tròn một lần rồi mở ra. Rồi gấp đôi nó theo một hướng khác và lại mở ra. Hai đường kính khác nhau cắt nhau tại một điểm, nên điểm đó là tâm.
 
 ::: pitfall pit:circum-r-or-d (Bán kính hay đường kính?)
-Hãy đọc kỹ từng câu hỏi. Một bánh xe “có bề ngang 6 cm” có đường kính 6 cm và bán kính 3 cm. Một cái compa “mở 6 cm” vẽ một hình tròn có bán kính 6 cm, và đường kính của nó là 12 cm. Đường kính là đoạn dài: nó đi hết bề ngang.
+Hãy đọc kỹ từng câu hỏi. Một bánh xe “có bề ngang 6 cm” có đường kính 6 cm và bán kính 3 cm. Một cái compa “mở 6 cm” vẽ một hình tròn có bán kính 6 cm, và đường kính của nó là 12 cm.
 :::
 
 ::: check chk:circum-parts

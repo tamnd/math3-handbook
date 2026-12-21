@@ -20,7 +20,7 @@ Cho $F$ là một $R$-môđun trái tự do, $p: M \to N$ là một đồng cấ
 Cho $(b_j)$ là một cơ sở của $F$. Vì $p$ là toàn ánh, với mỗi $j$ ta chọn $m_j \in M$ với $p(m_j) = f(b_j)$. Cho $g: F \to M$ là đồng cấu với $g(b_j) = m_j$. Khi đó $pg$ và $f$ trùng nhau trên cơ sở, nên $pg = f$ theo tính duy nhất trong @thm:modh-free-universal.
 :::
 
-Ánh xạ nâng $g$ không duy nhất: phần tử nào của lớp ghép $m_j + \ker p$ cũng dùng được. @fig:proj-lifting cho thấy một trường hợp.
+Ánh xạ nâng $g$ không duy nhất: phần tử nào của lớp kề $m_j + \ker p$ cũng dùng được. @fig:proj-lifting cho thấy một trường hợp.
 
 ::: figure fig:proj-lifting {fig=a6-proj-lifting width=0.95}
 Một ánh xạ nâng cho môđun tự do $F = \mathbb{Z}^2$ qua toàn ánh $p: \mathbb{Z}^3 \to \mathbb{Z}^2$, $p(a, b, c) = (a + c, b + c)$, của ánh xạ $f$ có ma trận $\begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$. Chỉ cần gửi mỗi vectơ cơ sở $e_i$ đến một tạo ảnh của $f(e_i)$. Ở đây $g(e_1) = (1, 0, 1)$ và $g(e_2) = (0, 0, 1)$. Cộng thêm một bội của $(1, 1, -1)$, vectơ sinh ra $\ker p$, ta được một ánh xạ nâng khác.

@@ -2,7 +2,7 @@
 title: Runge-Kutta methods
 ---
 
-Heun's method reaches order 2 with two values of $f$ per step and no derivatives of $f$. The idea extends. A Runge-Kutta method evaluates $f$ at several points inside the step, the stages, and combines the slopes so that the step agrees with the Taylor polynomial of the solution to a high power of $h$.
+Heun's method reaches order 2 with two values of $f$ per step and no derivatives of $f$. A Runge-Kutta method evaluates $f$ at several points inside the step, the stages, and combines the slopes so that the step agrees with the Taylor polynomial of the solution to a high power of $h$.
 
 ## Stages and the tableau
 
@@ -62,11 +62,9 @@ for i := 0; i < s; i++ {
 return z
 ```
 
-If $f$ is Lipschitz with the constant $L$, the slopes of an explicit method are Lipschitz functions of $y_n$, by induction over $i$. So the increment function $\Phi = \sum_i b_i k_i$ is Lipschitz, with a constant that tends to $L \sum_i \lvert b_i \rvert$ as $h \to 0$, and @thm:osm-convergence applies. The order is then all that matters.
+If $f$ is Lipschitz with the constant $L$, the slopes of an explicit method are Lipschitz functions of $y_n$, by induction over $i$. So the increment function $\Phi = \sum_i b_i k_i$ is Lipschitz, with a constant that tends to $L \sum_i \lvert b_i \rvert$ as $h \to 0$, and @thm:osm-convergence applies.
 
 ## The order conditions
-
-The order of a Runge-Kutta method depends on its coefficients through a list of polynomial equations.
 
 ::: theorem thm:osm-order-conditions (Order conditions)
 Let an explicit Runge-Kutta method satisfy $c_i = \sum_j a_{ij}$ for all $i$. It has order at least 1, 2 or 3 for all $f$ with enough continuous derivatives if and only if the conditions in the first one, two or four rows hold:
@@ -112,9 +110,9 @@ All eight conditions hold, so by @thm:osm-order-conditions the order is at least
 An explicit Runge-Kutta method with $s$ stages has order at most $s$. For $p \ge 5$, an explicit method of order $p$ needs at least $p + 1$ stages [@butcher1964].
 :::
 
-The proof of the first statement is @exr:osm-stage-barrier: on $y' = y$ the step multiplies $y_n$ by a polynomial in $h$ of degree at most $s$. The second statement is harder. Up to order 4 the order can equal the number of stages, which makes RK4 a good bargain. Order 5 needs 6 stages, and orders 7 and 8 need 9 and 11 stages [@butcher2016].
+The proof of the first statement is @exr:osm-stage-barrier: on $y' = y$ the step multiplies $y_n$ by a polynomial in $h$ of degree at most $s$. Up to order 4 the order can equal the number of stages, which makes RK4 a good bargain. Order 5 needs 6 stages, and orders 7 and 8 need 9 and 11 stages [@butcher2016].
 
-To check the order of a program, compute the errors $e(h)$ at a fixed time for a sequence of steps $h, h/2, h/4, \dots$. If $e(h) \approx C h^{p}$, then $\log_2 (e(h) / e(h/2)) \approx p$. @fig:osm-order-check does this for six methods on $y' = y \cos t$. The measured orders are $1.00$, $1.00$, $2.00$, $2.00$, $2.96$ and $4.00$. The tests in `examples/C1/ode/` make the same check for the Go code.
+To check the order of a program, compute the errors $e(h)$ at a fixed time for a sequence of steps $h, h/2, h/4, \dots$. If $e(h) \approx C h^{p}$, then $\log_2 (e(h) / e(h/2)) \approx p$. @fig:osm-order-check does this for six methods on $y' = y \cos t$.
 
 ::: figure fig:osm-order-check {fig=c1-osm-order-check width=0.8}
 The error at $t = 2$ for $y' = y \cos t$, $y(0) = 1$ against the number of steps $n = 10, 20, \dots, 320$, on logarithmic scales. The methods are Euler's method and the implicit Euler method (order 1), Heun's method and the trapezoidal method (order 2), Heun's method of order 3 and the classical Runge-Kutta method. The measured orders from the last two steps are $1.00$, $1.00$, $2.00$, $2.00$, $2.96$ and $4.00$.

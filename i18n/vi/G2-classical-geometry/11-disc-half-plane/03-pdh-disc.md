@@ -1,7 +1,7 @@
 ---
 title: Đĩa Poincaré
 source: content/G2-classical-geometry/11-disc-half-plane/03-pdh-disc.md
-source_hash: "f1e9bee2"
+source_hash: "47164231"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ $$-\langle x, y \rangle = \frac{(1 + |z|^2)(1 + |w|^2) - 4 \operatorname{Re}(z \
 Tử số trừ đi $(1 - |z|^2)(1 - |w|^2)$ bằng $2|z|^2 + 2|w|^2 - 4 \operatorname{Re}(z \overline{w}) = 2 |z - w|^2$.
 :::
 
-Vì $\cosh d - 1 = 2 \sinh^2(d/2)$, công thức cũng có thể viết là $\sinh(d/2) = |z - w| / \sqrt{(1 - |z|^2)(1 - |w|^2)}$. Với $w = 0$ và $z = r$, nó lại cho $d(0, r) = 2 \operatorname{artanh} r$.
+Vì $\cosh d - 1 = 2 \sinh^2(d/2)$, công thức cũng có thể viết là $\sinh(d/2) = |z - w| / \sqrt{(1 - |z|^2)(1 - |w|^2)}$.
 
 Cho $n$ là một vectơ kiểu không gian đơn vị, sao cho $L_n = \mathbf{H}^2 \cap n^{\perp}$ là một đường thẳng (@prop:hyb-line-normal). Với $x = \sigma^{-1}(z)$,
 $$(1 - |z|^2) \langle x, n \rangle = 2 n_1 \operatorname{Re} z + 2 n_2 \operatorname{Im} z - n_3 (1 + |z|^2).$$
@@ -65,7 +65,7 @@ $$1 - |\iota z|^2 = \frac{\rho^2 (1 - |z|^2)}{|z - a|^2}, \qquad |\iota z - \iot
 Vậy $f = \sigma^{-1} \iota \sigma$ là một phép đẳng cự hyperbolic, và theo @thm:hyb-isometries nó là một ma trận $A$ thuộc $\mathrm{O}^+(2,1)$. Nó giữ cố định mỗi điểm của $L_n$, vì $\iota$ giữ cố định mỗi điểm của $C_n$. Đường thẳng $L_n$ sinh ra mặt phẳng $n^{\perp}$, nên $A$ giữ cố định từng điểm của $n^{\perp}$ và biến $n$ thành một vectơ đơn vị trực giao với $n^{\perp}$, tức là $n$ hoặc $-n$. Trong trường hợp thứ nhất $A = I$, nhưng $\iota$ không phải là ánh xạ đồng nhất trên $\mathbb{D}$. Vậy $A n = -n$, và $A = r_n$.
 :::
 
-Vậy đĩa Poincaré là mặt phẳng hyperbolic được vẽ bằng phép nghịch đảo. Theo @thm:hyb-three-reflections, mỗi phép đẳng cự của $\mathbb{D}$ là một tích của nhiều nhất ba phép nghịch đảo qua các đường tròn trực giao với đường tròn đơn vị, và do đó nó là một ánh xạ Möbius hoặc một ánh xạ phản Möbius (@thm:pdh-inversive-mobius). Các ánh xạ này giữ các góc Euclid, và chúng cũng cho các góc hyperbolic của @def:hyb-angle. Tại $e_3$, đoạn thẳng có hướng $u$ là $\cosh t \, e_3 + \sinh t \, u$, và $\sigma$ biến nó thành bán kính $\tanh(t/2) (u_1 + i u_2)$. Vậy tại $0$, góc hyperbolic giữa hai đoạn thẳng là góc Euclid của chúng. Một phép đẳng cự đưa mỗi điểm về $0$ (@lem:hyb-transitive) và giữ cả hai loại góc, nên góc hyperbolic bằng góc Euclid tại mọi điểm của $\mathbb{D}$.
+Theo @thm:hyb-three-reflections, mỗi phép đẳng cự của $\mathbb{D}$ là một tích của nhiều nhất ba phép nghịch đảo qua các đường tròn trực giao với đường tròn đơn vị, và do đó nó là một ánh xạ Möbius hoặc một ánh xạ phản Möbius (@thm:pdh-inversive-mobius). Các ánh xạ này giữ các góc Euclid, và chúng cũng cho các góc hyperbolic của @def:hyb-angle. Tại $e_3$, đoạn thẳng có hướng $u$ là $\cosh t \, e_3 + \sinh t \, u$, và $\sigma$ biến nó thành bán kính $\tanh(t/2) (u_1 + i u_2)$. Vậy tại $0$, góc hyperbolic giữa hai đoạn thẳng là góc Euclid của chúng. Một phép đẳng cự đưa mỗi điểm về $0$ (@lem:hyb-transitive) và giữ cả hai loại góc, nên góc hyperbolic bằng góc Euclid tại mọi điểm của $\mathbb{D}$.
 
 ::: theorem thm:pdh-disc-isometries (Các phép đẳng cự của đĩa)
 Các phép đẳng cự của $\mathbb{D}$ là các ánh xạ

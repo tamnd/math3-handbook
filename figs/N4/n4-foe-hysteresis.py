@@ -35,7 +35,7 @@ H_IN = 2.4
 @figure("n4-foe-hysteresis", size=(WIDE, H_IN), aspect="auto", alt=ALT)
 def hysteresis(c):
     c.view(-1.2, 1.35, -1.6, 1.65)
-    c.axes(-1.0, 1.0, -1.45, 1.45, xlabel="r", ylabel="y", xticks=[-1, -0.5, 0.5, 1], yticks=[-1, 1])
+    c.axes(-1.0, 1.0, -1.45, 1.45, xlabel="r", ylabel="y", xticks=[-1, -0.5, 0.5, 1], yticks=[-1, 1], halo=True)
     c.curve(branch(-1.4, -S), color="accent")
     c.curve(branch(S, 1.4), color="accent")
     c.curve(branch(-S, S), color="accent", dash="dashed")

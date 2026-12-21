@@ -12,4 +12,4 @@ This is the last chapter of the book. In later books you find the surface area o
 
 ## For the adult who reads with the child
 
-Many children find it hard to see in their head how a flat pattern folds. Research shows that this skill grows when children fold and unfold real objects, and talk about what they see [@clements2014]. Teachers' guides suggest that children build solids from nets, and find surface area by counting squares before they use a rule [@vandewalle2019]. Let the child cut open boxes from the kitchen. Ask them to guess which squares will meet before they fold.
+Many children find it hard to see in their head how a flat pattern folds. Research shows that this skill grows when children fold and unfold real objects, and talk about what they see [@clements2014]. Teachers' guides suggest that children build solids from nets, and find surface area by counting squares before they use a rule [@vandewalle2019]. Ask them to guess which squares will meet before they fold.

@@ -1,0 +1,12 @@
+key: nelder1972
+type: article
+authors: [John A. Nelder, Robert W. M. Wedderburn]
+title: Generalized linear models
+journal: Journal of the Royal Statistical Society, Series A
+volume: 135
+number: 3
+year: 1972
+pages: 370-384
+doi: 10.2307/2344614
+open: false
+note: Linear models for responses from an exponential family through a link function, all fitted by one iteratively reweighted least squares algorithm.

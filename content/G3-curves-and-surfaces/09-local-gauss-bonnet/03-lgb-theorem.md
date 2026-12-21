@@ -46,6 +46,9 @@ By the remark before @eq:lgb-isothermal, $a\,du + b\,dv = -(\log\lambda)_v\,du +
 By @eq:lgb-kappa-g the integral of $\kappa_g$ is $2\pi - 2\pi = 0$. The equator is a great circle, so it is a geodesic, and indeed $\kappa_g = 0$ at each point by the symmetry in the plane $z = 0$, which maps $R$ to the lower half and keeps the equator. On the unit sphere $K = 1$, and $\iint_R K\,dA$ is the area $2\pi$ of the hemisphere.
 :::
 
+::: lean prop:lgb-hemisphere
+:::
+
 The same computation works for each cap $z \ge \sin v_0$. Its boundary has the constant geodesic curvature $\tan v_0$ of @ex:lgb-latitude and the length $2\pi\cos v_0$, so $\oint \kappa_g\,ds = 2\pi\sin v_0$, and the cap has the area $2\pi(1 - \sin v_0)$. The sum is $2\pi$. @exr:lgb-latitude-region asks for the details. @fig:lgb-opening shows a region with three corners, and the next section treats such regions.
 
 ::: check chk:lgb-theorem

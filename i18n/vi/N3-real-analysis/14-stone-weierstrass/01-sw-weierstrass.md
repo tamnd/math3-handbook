@@ -1,12 +1,12 @@
 ---
 title: Định lý Weierstrass, một lần nữa
 source: content/N3-real-analysis/14-stone-weierstrass/01-sw-weierstrass.md
-source_hash: "664f0a0e"
+source_hash: "c16668e0"
 translator: agent
 reviewed_by: ""
 ---
 
-N1 đã chứng minh rằng mỗi hàm liên tục trên $[a, b]$ là giới hạn đều của các đa thức (@thm:weierstrass-approximation). Chứng minh đó dùng các đa thức Bernstein của @def:bernstein-polynomial. Mục này nhắc lại ý tưởng của chứng minh đó và đưa ra một chứng minh thứ hai, trong đó một tổng được thay bằng một tích phân.
+N1 đã chứng minh rằng mỗi hàm liên tục trên $[a, b]$ là giới hạn đều của các đa thức (@thm:weierstrass-approximation). Chứng minh đó dùng các đa thức Bernstein của @def:bernstein-polynomial. Mục này đưa ra một chứng minh thứ hai, với một tích phân thay cho một tổng.
 
 ## Ý tưởng của chứng minh Bernstein
 
@@ -58,8 +58,6 @@ Với một $g \in C[0, 1]$ tổng quát, hàm $f(x) = g(x) - g(0) - x\big(g(1) 
 
 ::: lean thm:sw-weierstrass
 :::
-
-Chứng minh cần hai tính chất của nhân: nó là một đa thức, và khối lượng của nó tập trung tại $0$. Năm 1885, Weierstrass dùng nhân $e^{-t^2/s}$ của phương trình truyền nhiệt. Nhân này không phải là một đa thức, và ông thay nó bằng một phần của chuỗi lũy thừa của nó.
 
 Với hàm lều $f(x) = \frac12 - |x - \frac12|$, sai số lớn nhất của $P_n$ xảy ra tại $x = \frac12$, với các giá trị $0.1839$, $0.0978$, $0.0496$ và $0.0249$ cho $n = 8$, $32$, $128$ và $512$. Tăng bậc lên bốn lần thì sai số giảm một nửa, như với các đa thức Bernstein trong N1. Đa thức Bernstein cùng bậc $2n$ có sai số bằng khoảng một nửa.
 

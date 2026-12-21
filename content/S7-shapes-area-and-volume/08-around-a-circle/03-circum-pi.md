@@ -2,7 +2,7 @@
 title: The number pi
 ---
 
-The table in the last section gave about 3.14 for every round thing. In this section you see why the number is the same for every circle, and why it must be between 3 and 4.
+The table in the last section gave about 3.14 for every round thing.
 
 ## The same number for every circle
 
@@ -41,7 +41,7 @@ The hexagon gave 3. To get closer to $\pi$, use more sides. Look at @fig:circum-
 Regular polygons with 6, 12 and 24 sides inside a circle 1 m across. Their perimeters are about 3.00 m, 3.11 m and 3.13 m.
 :::
 
-The perimeters come closer and closer to 3.14 m. You met this idea in S6. More than two thousand years ago, Archimedes used shapes with 96 sides inside and outside a circle. He showed that $\pi$ is between $3\frac{10}{71}$ and $3\frac{1}{7}$. In decimals, both of these start with 3.14.
+The perimeters come closer and closer to 3.14 m.
 
 ## The digits of pi
 

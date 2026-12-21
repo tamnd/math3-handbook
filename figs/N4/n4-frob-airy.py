@@ -69,7 +69,7 @@ def clip(ts, ys, lo=-0.7):
 @figure("n4-frob-airy", size=(WIDE, H_IN), aspect="auto", alt=ALT)
 def airy(c):
     c.view(-12.7, 3.2, -0.75, 1.85)
-    c.axes(-12.2, 2.8, -0.7, 1.7, xlabel="t", ylabel="y", xticks=[-12, -8, -4, 2], yticks=[-0.5, 0.5, 1, 1.5])
+    c.axes(-12.2, 2.8, -0.7, 1.7, xlabel="t", ylabel="y", xticks=[-12, -8, -4, 2], yticks=[-0.5, 0.5, 1, 1.5], halo=True)
     tn = np.linspace(-12.0, -0.6, 300)
     env = [(float(t), float(1 / (math.sqrt(math.pi) * abs(t) ** 0.25))) for t in tn]
     c.path(env, color="muted", width=style.CTRL)

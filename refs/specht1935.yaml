@@ -1,0 +1,12 @@
+key: specht1935
+type: article
+authors: [Wilhelm Specht]
+title: "Die irreduziblen Darstellungen der symmetrischen Gruppe"
+journal: Mathematische Zeitschrift
+volume: 39
+number: 1
+year: 1935
+pages: 696-711
+doi: 10.1007/BF01201387
+open: false
+note: Builds the irreducible representations of the symmetric group on spaces spanned by polynomials attached to the fillings of a diagram, the modules now called Specht modules.

@@ -14,6 +14,9 @@ $$ n_{\boldsymbol{\gamma}} = \frac{\theta(b) - \theta(a)}{2\pi} , $$
 where $\theta$ is an angle function of $\boldsymbol{\gamma}$.
 :::
 
+::: lean def:gpc-rotation-index
+:::
+
 ::: theorem thm:gpc-rotation-integer (Properties of the rotation index)
 Let $\boldsymbol{\gamma}$ be a closed regular plane curve of class $C^1$ on $[a, b]$.
 

@@ -1,16 +1,14 @@
 ---
 title: Quy tắc tính chu vi hình tròn
 source: content/S7-shapes-area-and-volume/08-around-a-circle/04-circum-formula.md
-source_hash: "2482371d"
+source_hash: "3aa8549d"
 translator: agent
 reviewed_by: ""
 ---
 
-Bạn biết rằng $C \div d = \pi$ với mọi hình tròn. Trong mục này, bạn đảo điều đó lại thành một quy tắc cho ra chu vi hình tròn, không cần sợi dây và không cần lăn.
+Bạn biết rằng $C \div d = \pi$ với mọi hình tròn.
 
 ## Từ đường kính hoặc bán kính
-
-Nếu $C \div d = \pi$, thì $C$ bằng $\pi$ lần đường kính. Đường kính bằng hai bán kính, nên $C$ cũng bằng $2 \times \pi$ lần bán kính.
 
 ::: proposition prop:circum-formula (Chu vi của một hình tròn)
 Với một hình tròn có đường kính $d$ và bán kính $r$, chu vi hình tròn là
@@ -49,7 +47,7 @@ Một thước dây quấn quanh thân cây đo được 157 cm. Đường kính
 
 ## Bánh xe và số vòng quay
 
-Khi một bánh xe quay một vòng mà không trượt, mọi điểm trên lốp xe chạm đất đúng một lần. Vậy bánh xe tiến lên một chu vi. Sau hai vòng, nó đi được hai chu vi, và cứ thế. Hãy nhìn @fig:circum-wheel-turns.
+Khi một bánh xe quay một vòng mà không trượt, mọi điểm trên lốp xe chạm đất đúng một lần. Vậy bánh xe tiến lên một chu vi. Hãy nhìn @fig:circum-wheel-turns.
 
 ::: figure fig:circum-wheel-turns {fig=s7-circum-wheel-turns width=0.85}
 Một bánh xe có bề ngang 50 cm đi được 157 cm sau mỗi vòng: 157 cm, 314 cm và 471 cm sau 1, 2 và 3 vòng.

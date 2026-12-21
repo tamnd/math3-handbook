@@ -10,8 +10,14 @@ At each point of a regular surface there are two unit normals, by @eq:rsf-unit-n
 Let $S$ be a regular surface and $A$ an open set of $S$. A **unit normal field** on $A$ is a continuous map $\mathbf{N} \colon A \to \mathbb{R}^3$ such that $\mathbf{N}(\mathbf{p})$ is a unit vector orthogonal to $T_{\mathbf{p}}S$ for each $\mathbf{p} \in A$.
 :::
 
+::: lean def:rsf-unit-normal-field
+:::
+
 ::: definition def:rsf-orientable (Orientable surface)
 A regular surface $S$ is **orientable** when there is a unit normal field on all of $S$. A choice of such a field is an [orientation]{.idx} of $S$, and a surface with an orientation is an [oriented surface]{.idx}.
+:::
+
+::: lean def:rsf-orientable
 :::
 
 Each chart $\mathbf{x} \colon U \to S$ gives a unit normal field on $\mathbf{x}(U)$,
@@ -36,6 +42,9 @@ Let $S = F^{-1}(c)$ with $c$ a regular value of a smooth function $F$ on an open
 
 ::: proof
 The map $\mathbf{N}$ is continuous, since $\nabla F$ is continuous and does not vanish on $S$. By @cor:rsf-level-tangent, $\mathbf{N}(\mathbf{p})$ is orthogonal to $T_{\mathbf{p}}S$.
+:::
+
+::: lean prop:rsf-level-orientable
 :::
 
 ::: example ex:rsf-sphere-orientation (The two orientations of the sphere)

@@ -1,7 +1,7 @@
 ---
 title: "Tính mô hình khớp"
 source: content/C5-data-analysis/02-linear-models/02-linm-computing.md
-source_hash: "6f35312b"
+source_hash: "59a34912"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,9 +14,9 @@ Ma trận $X^{\mathsf T} X$ có các giá trị kỳ dị $\sigma_j^2$, nên $\k
 $$ u \Bigl( \frac{\kappa}{\cos\theta} + \kappa^2 \tan\theta \Bigr) , $$ {#eq:linm-qr-error}
 trong đó $\theta$ là góc giữa $y$ và không gian cột của $X$. Khi mô hình khớp sát, $\theta$ nhỏ và QR mất khoảng $\log_{10} \kappa$ chữ số, bằng một nửa so với hệ phương trình chuẩn.
 
-Với các xe và thiết kế $[\mathbf{1} \ \text{weight} \ \text{hp}]$, khối lượng tính bằng pound, $\kappa_2(X) = 11474$. Mô hình khớp không sát: $\sin\theta = \lVert r \rVert / \lVert y \rVert = 0.171$. Khi đó $u \kappa / \cos\theta = 1.3 \cdot 10^{-12}$ và $u \kappa^2 \tan\theta = 2.5 \cdot 10^{-9}$, nên số hạng thứ hai của @eq:linm-qr-error chiếm ưu thế, và cả hai phương pháp đều có cận cỡ $u\kappa^2$. Phép kiểm thử `TestQRNormalAgree` kiểm tra rằng hai mô hình khớp trùng nhau đến sai số tương đối $10^{-9}$, và trong chương trình Go chúng trùng nhau đến $6.6 \cdot 10^{-16}$.
+Với các xe và thiết kế $[\mathbf{1} \ \text{weight} \ \text{hp}]$, khối lượng tính bằng pound, $\kappa_2(X) = 11474$. Mô hình khớp không sát: $\sin\theta = \lVert r \rVert / \lVert y \rVert = 0.171$. Khi đó $u \kappa / \cos\theta = 1.3 \cdot 10^{-12}$ và $u \kappa^2 \tan\theta = 2.5 \cdot 10^{-9}$, nên số hạng thứ hai của @eq:linm-qr-error chiếm ưu thế, và cả hai phương pháp đều có cận cỡ $u\kappa^2$. Trong chương trình Go hai mô hình khớp trùng nhau đến $6.6 \cdot 10^{-16}$.
 
-Sự khác biệt trở nên quan trọng khi $\kappa$ lớn. @sec:linm-basis gặp các thiết kế với $\kappa > 10^{10}$, khi đó hệ phương trình chuẩn không cho chữ số đúng nào, nên gói chương trình khớp bằng QR.
+@sec:linm-basis gặp các thiết kế với $\kappa > 10^{10}$, khi đó hệ phương trình chuẩn không cho chữ số đúng nào, nên gói chương trình khớp bằng QR.
 
 ::: algorithm alg:linm-qr-fit (Bình phương tối thiểu bằng QR Householder)
 **Đầu vào:** $X \in \mathbb{R}^{n \times p}$ có hạng $p$, với $n \ge p$, và $y \in \mathbb{R}^n$.

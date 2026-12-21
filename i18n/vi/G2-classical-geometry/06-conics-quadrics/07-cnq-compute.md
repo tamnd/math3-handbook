@@ -1,7 +1,7 @@
 ---
 title: Cônic bằng máy tính
 source: content/G2-classical-geometry/06-conics-quadrics/07-cnq-compute.md
-source_hash: "527dbe57"
+source_hash: "a5100dcc"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Gói examples/G2/conic tính toán với các cônic có hệ số là phân s�
 
 ## Loại của một cônic
 
-Theo @thm:cnq-affine-classification, loại của một cônic được cho bởi hai ký số. Chương trình tìm một ký số bằng phép khử đối xứng: nó đưa ma trận về dạng đường chéo bằng các phép biến đổi hàng, mỗi phép được theo sau bởi cùng phép biến đổi đó trên các cột, nên mỗi ma trận mới tương đẳng với ma trận trước. Giả sử có một phần tử đường chéo $a_{pp}$ của các hàng chưa dùng khác $0$. Khi đó nó khử hàng $p$ và cột $p$ bằng cách trừ các bội của chúng khỏi các hàng và cột khác, và đếm dấu của $a_{pp}$. Nếu mọi phần tử đường chéo đó bằng $0$ nhưng có $a_{ij} \ne 0$, trước hết nó cộng hàng $j$ và cột $j$ vào hàng $i$ và cột $i$. Phần tử đường chéo mới là $a_{ii} + 2 a_{ij} + a_{jj} = 2 a_{ij} \ne 0$. Khi mọi phần tử còn lại bằng $0$, phép đếm kết thúc.
+Theo @thm:cnq-affine-classification, loại của một cônic được cho bởi hai ký số. Chương trình tìm một ký số bằng phép khử đối xứng: nó đưa ma trận về dạng đường chéo bằng các phép biến đổi hàng, mỗi phép được theo sau bởi cùng phép biến đổi đó trên các cột, nên mỗi ma trận mới tương đẳng với ma trận trước. Giả sử có một phần tử đường chéo $a_{pp}$ của các hàng chưa dùng khác $0$. Khi đó nó khử hàng và cột $p$ bằng cách trừ các bội của chúng khỏi các hàng và cột khác, và đếm dấu của $a_{pp}$. Nếu mọi phần tử đường chéo đó bằng $0$ nhưng có $a_{ij} \ne 0$, trước hết nó cộng hàng và cột $j$ vào hàng và cột $i$. Phần tử đường chéo mới là $a_{ii} + 2 a_{ij} + a_{jj} = 2 a_{ij} \ne 0$. Khi mọi phần tử còn lại bằng $0$, phép đếm kết thúc.
 
 ::: algorithm alg:cnq-classify (Loại afin của một cônic)
 1. lập $A$ và $\hat A$; nếu $A = 0$, dừng: $q$ không là một cônic
@@ -19,7 +19,7 @@ Theo @thm:cnq-affine-classification, loại của một cônic được cho bở
 4. trả về loại có cặp ký số này trong bảng của @thm:cnq-affine-classification
 :::
 
-Hàm `Classify` của gói thực hiện các bước này, với bảng của định lý là một ánh xạ từ các cặp ký số đến các loại. Các phép thử kiểm tra chín dạng chuẩn, cùng các dạng đó sau khi bị dời bởi hai ánh xạ afin, và cônic $xy - 1$, mà ma trận của nó chỉ có các số không trên đường chéo.
+Hàm `Classify` của gói thực hiện các bước này, với bảng của định lý là một ánh xạ từ các cặp ký số đến các loại.
 
 ## Cônic đi qua năm điểm
 

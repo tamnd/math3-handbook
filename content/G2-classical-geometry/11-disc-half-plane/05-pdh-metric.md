@@ -26,7 +26,7 @@ $$L(\gamma) = \int_a^b \frac{\sqrt{x'^2 + y'^2}}{y} \, dt \ \ge\ \int_a^b \frac{
 Equality in the first step needs $x' = 0$, so $\gamma$ stays on the imaginary axis, and in the second it needs $y' \ge 0$, so $\gamma$ runs up the segment once.
 :::
 
-So the lines of the hyperbolic plane are its geodesics, as the great circles are on the sphere, and the distance of @def:hyb-distance is the length of the shortest curve.
+So the lines of the hyperbolic plane are its geodesics, as the great circles are on the sphere.
 
 ## Area
 
@@ -52,7 +52,7 @@ $$\operatorname{area}(ABC) = (\pi - \alpha - (\beta + \delta)) - (\pi - (\pi - \
 If $C$ is ideal, use the first case at once. If $A$ is ideal and $B$ and $C$ are not, rename the vertices.
 :::
 
-In the first case the angle at $e^{i\beta}$ is $\beta$. The radius to $e^{i\beta}$ is perpendicular to the circle, and the vertical side is perpendicular to the real axis. So the angle between the side and the circle equals the angle between the radius and the real axis. The theorem answers the question of Chapter 10: the defect of a triangle is its area, as the excess of a spherical triangle is its area (@thm:sph-girard). In both cases the area of a triangle is bounded, here by $\pi$.
+In the first case the angle at $e^{i\beta}$ is $\beta$. The radius to $e^{i\beta}$ is perpendicular to the circle, and the vertical side is perpendicular to the real axis. So the angle between the side and the circle equals the angle between the radius and the real axis. The theorem answers the question of Chapter 10: the defect of a triangle is its area, as the excess of a spherical triangle is its area (@thm:sph-girard).
 
 ## Circles
 
@@ -79,7 +79,7 @@ Put the centre at $0$ in $\mathbb{D}$, and let $s = \tanh(r/2)$. The circle $|z|
 $$\int_0^{2\pi} \int_0^s \frac{4 t \, dt}{(1 - t^2)^2} \, d\theta = 4 \pi \left( \frac{1}{1 - s^2} - 1 \right) = \frac{4 \pi s^2}{1 - s^2} = 4 \pi \sinh^2 (r/2).$$
 :::
 
-For small $r$ these are near $2 \pi r$ and $\pi r^2$, the Euclidean values. For large $r$ both grow like $\pi e^r$: the circumference and the area of a hyperbolic disc grow exponentially, while on the sphere they are bounded and in the plane they grow like $r$ and $r^2$. This is why the tiles of @fig:pdh-opening fill up the space near the unit circle so fast.
+For small $r$ these are near $2 \pi r$ and $\pi r^2$, the Euclidean values. For large $r$ both grow like $\pi e^r$: the circumference and the area of a hyperbolic disc grow exponentially, while on the sphere they are bounded and in the plane they grow like $r$ and $r^2$.
 
 ::: check chk:pdh-metric
 1. Find the hyperbolic length of the horizontal segment from $i$ to $1 + i$ in $\mathbb{U}$, and compare it with $d(i, 1 + i)$.

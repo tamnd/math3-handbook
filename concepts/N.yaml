@@ -8277,3 +8277,129 @@
     vi: [định lý điểm bất động của Schauder]
   home: N7/09-compact-fredholm/08-fred-fixed-point
   prerequisites: [brouwer-fixed-point-theorem, convex-set, banach-space, relatively-compact]
+- id: fourier-series
+  term:
+    en: Fourier series
+    vi: chuỗi Fourier
+  forms:
+    vi: [các chuỗi Fourier]
+  home: N8/01-fourier-series/03-fser-coefficients
+  prerequisites: [fourier-coefficient, trigonometric-polynomial, lebesgue-integral]
+  mathlib: fourierBasis
+- id: partial-sum-fourier
+  term:
+    en: partial sum of a Fourier series
+    vi: tổng riêng của chuỗi Fourier
+  forms:
+    en: [partial sum of the Fourier series, partial sums of a Fourier series, partial sums of the Fourier series]
+    vi: [các tổng riêng của chuỗi Fourier]
+  home: N8/01-fourier-series/03-fser-coefficients
+  prerequisites: [fourier-series, partial-sum]
+  mathlib: none
+- id: riemann-lebesgue-lemma
+  term:
+    en: Riemann-Lebesgue lemma
+    vi: bổ đề Riemann-Lebesgue
+  home: N8/01-fourier-series/05-fser-riemann-lebesgue
+  prerequisites: [fourier-coefficient, lp-space]
+  mathlib: none
+- id: convolution-on-circle
+  term:
+    en: convolution on the circle
+    vi: tích chập trên đường tròn
+  forms:
+    en: [convolutions on the circle]
+    vi: [các tích chập trên đường tròn]
+  home: N8/01-fourier-series/06-fser-convolution
+  prerequisites: [convolution-of-functions, lp-space]
+  mathlib: none
+- id: dirichlet-kernel
+  term:
+    en: Dirichlet kernel
+    vi: nhân Dirichlet
+  forms:
+    en: [Dirichlet kernels]
+    vi: [các nhân Dirichlet]
+  home: N8/02-convergence-summability/02-fejr-dirichlet
+  prerequisites: [fourier-coefficient, convolution-of-functions, trigonometric-polynomial]
+- id: localization-principle
+  term:
+    en: Riemann localization principle
+    vi: nguyên lý địa phương hóa Riemann
+  forms:
+    en: [localization principle]
+    vi: [nguyên lý địa phương hóa]
+  home: N8/02-convergence-summability/03-fejr-pointwise
+  prerequisites: [dirichlet-kernel, lebesgue-integrable]
+- id: dini-test
+  term:
+    en: Dini's test
+    vi: tiêu chuẩn Dini
+  forms:
+    en: [Dini test]
+    vi: []
+  home: N8/02-convergence-summability/03-fejr-pointwise
+  prerequisites: [dirichlet-kernel, lebesgue-integrable]
+- id: dirichlet-jordan-test
+  term:
+    en: Dirichlet-Jordan test
+    vi: tiêu chuẩn Dirichlet-Jordan
+  forms:
+    en: [test of Dirichlet and Jordan]
+    vi: [tiêu chuẩn của Dirichlet và Jordan]
+  home: N8/02-convergence-summability/03-fejr-pointwise
+  prerequisites: [dirichlet-kernel, bounded-variation]
+- id: approximate-identity
+  term:
+    en: approximate identity
+    vi: đơn vị xấp xỉ
+  forms:
+    en: [approximate identities, good kernel, good kernels]
+    vi: [các đơn vị xấp xỉ, nhân tốt, các nhân tốt]
+  home: N8/02-convergence-summability/04-fejr-good-kernels
+  prerequisites: [convolution-of-functions, continuous-function, uniform-convergence]
+- id: cesaro-mean
+  term:
+    en: Cesàro mean
+    vi: trung bình Cesàro
+  forms:
+    en: [Cesàro means, Cesaro mean, Cesaro means]
+    vi: [các trung bình Cesàro]
+  home: N8/02-convergence-summability/05-fejr-fejer
+  prerequisites: [partial-sum, convergent-series]
+- id: fejer-kernel
+  term:
+    en: Fejér kernel
+    vi: nhân Fejér
+  forms:
+    en: [Fejér kernels, Fejer kernel]
+    vi: [các nhân Fejér]
+  home: N8/02-convergence-summability/05-fejr-fejer
+  prerequisites: [cesaro-mean, dirichlet-kernel, approximate-identity]
+- id: fejer-theorem
+  term:
+    en: Fejér's theorem
+    vi: định lý Fejér
+  forms:
+    en: [Fejer's theorem, theorem of Fejér]
+    vi: [định lý của Fejér]
+  home: N8/02-convergence-summability/05-fejr-fejer
+  prerequisites: [fejer-kernel, approximate-identity, continuous-function, uniform-convergence]
+- id: abel-mean
+  term:
+    en: Abel mean
+    vi: trung bình Abel
+  forms:
+    en: [Abel means]
+    vi: [các trung bình Abel]
+  home: N8/02-convergence-summability/06-fejr-abel
+  prerequisites: [power-series, poisson-kernel, poisson-integral]
+- id: gibbs-phenomenon
+  term:
+    en: Gibbs phenomenon
+    vi: hiện tượng Gibbs
+  forms:
+    en: [Gibbs-Wilbraham phenomenon]
+    vi: []
+  home: N8/02-convergence-summability/07-fejr-gibbs
+  prerequisites: [dirichlet-kernel, uniform-convergence, fejer-kernel]

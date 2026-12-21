@@ -12,13 +12,13 @@ Fit the fuel economy by the line in the horsepower, $\hat y = 39.936 - 0.1578\, 
 The residuals of the line of the fuel economy in the horsepower against the fitted values, which run from 3.6 to 32.7 miles per gallon. The points lie mostly above 0 at both ends and below 0 in the middle. The accent curve is the quadratic fit minus the line. It falls from 11.1 at the left end to $-2.35$ near the fitted value 20.2 and rises to 5.4 at the right end.
 :::
 
-The pattern is a U. The mean residual is $+2.82$ for the 85 cars below 75 horsepower, $-1.33$ for the 240 cars from 75 to 149, and $+1.17$ for the 67 cars from 150 up. This is the bend of @sec:linm-basis, easier to see here because the trend is gone.
+The pattern is a U. The mean residual is $+2.82$ for the 85 cars below 75 horsepower, $-1.33$ for the 240 cars from 75 to 149, and $+1.17$ for the 67 cars from 150 up.
 
 There are two fixes. A basis expansion adds curvature: the quadratic gives $R^2 = 0.688$ and the spline of @fig:linm-spline-fit 0.702, against 0.606 for the line. A transformation of the predictor also helps: the line $\hat y = 108.70 - 18.582 \log \text{hp}$ has $R^2 = 0.668$, and each doubling of the horsepower costs 12.9 miles per gallon.
 
 ## A spread that grows
 
-@fig:linm-residuals shows a second pattern. The residuals spread more on the right, where the fitted fuel economy is high. For the line in the weight, sort the cars by the fitted value and split them into thirds of 131, 130 and 131 cars. The sample standard deviations of the residuals are 2.67, 4.34 and 5.35 from the lowest third to the highest, and the test `TestThirds` checks them.
+@fig:linm-residuals shows a second pattern. The residuals spread more on the right, where the fitted fuel economy is high. For the line in the weight, sort the cars by the fitted value and split them into thirds of 131, 130 and 131 cars. The sample standard deviations of the residuals are 2.67, 4.34 and 5.35 from the lowest third to the highest.
 
 A spread that grows with the mean breaks the assumption of equal variance. The estimator stays unbiased, but its standard errors from P2 are wrong. [[weighted-least-squares|Weighted least squares]] with known variances is one cure (@def:nlm-gls). A change of the scale of the response is another.
 

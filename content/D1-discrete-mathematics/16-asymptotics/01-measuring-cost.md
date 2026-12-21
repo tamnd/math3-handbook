@@ -2,7 +2,7 @@
 title: How to measure cost
 ---
 
-An algorithm is a finite list of instructions that turns an input into an output. Chapters 10 to 13 gave several: breadth-first search, Kruskal's algorithm, the greedy coloring. To compare two algorithms for one task, we need a measure of their cost that does not depend on the computer or on the programming language. This section sets up such a measure.
+An algorithm is a finite list of instructions that turns an input into an output. To compare two algorithms for one task, we need a measure of their cost that does not depend on the computer or on the programming language.
 
 ## Steps
 
@@ -30,7 +30,7 @@ Breadth-first search (@alg:bfs) on a graph with $n$ vertices and $m$ edges, stor
 
 ## Binary search
 
-If the list is sorted, we can do much better than linear search. Compare $x$ with the middle element. If $x$ is larger, then $x$ can only lie in the right half, and otherwise only in the left half. One comparison halves the part of the list that is left to search.
+If the list is sorted, we can do much better than linear search. Compare $x$ with the middle element. If $x$ is larger, then $x$ can only lie in the right half, and otherwise only in the left half.
 
 ::: algorithm alg:binary-search (Binary search)
 Input: numbers $a_0 \le a_1 \le \dots \le a_{n-1}$ and a number $x$.
@@ -91,12 +91,12 @@ Now we count rounds. Let $L = \mathit{hi} - \mathit{lo}$ be the length of the in
 For a sorted list of a million names, binary search needs at most $\lfloor \log_2 10^6 \rfloor + 1 = 20$ comparisons, and linear search may need a million. In @exr:asy-binary-cost you show that some searches need all $\lfloor \log_2 n \rfloor + 1$ rounds.
 
 ::: pitfall pit:asy-mid-overflow (Computing the middle)
-Line 3 computes $\mathit{lo} + \lfloor (\mathit{hi} - \mathit{lo})/2 \rfloor$ and not $\lfloor (\mathit{lo} + \mathit{hi})/2 \rfloor$. In mathematics the two are equal. In a program with integers of a fixed size, the sum $\mathit{lo} + \mathit{hi}$ can exceed the largest integer for long lists, while $\mathit{hi} - \mathit{lo}$ cannot. This error stayed in widely used libraries for many years.
+Line 3 computes $\mathit{lo} + \lfloor (\mathit{hi} - \mathit{lo})/2 \rfloor$ and not $\lfloor (\mathit{lo} + \mathit{hi})/2 \rfloor$. In mathematics the two are equal. In a program with integers of a fixed size, the sum $\mathit{lo} + \mathit{hi}$ can exceed the largest integer for long lists, while $\mathit{hi} - \mathit{lo}$ cannot.
 :::
 
 ## Steps and seconds
 
-A count of steps predicts how the time grows, but not the time itself. The constant factor between steps and seconds depends on the machine, on the compiler and on the memory. Section 4 measures the running times of two Go programs and compares the measurements with the counts. For large inputs the growth of the count decides which algorithm is faster, and Sections 2 and 3 give the tools to compare growth.
+A count of steps predicts how the time grows, but not the time itself. Section 4 measures the running times of two Go programs and compares the measurements with the counts. For large inputs the growth of the count decides which algorithm is faster, and Sections 2 and 3 give the tools to compare growth.
 
 ::: check chk:asy-cost
 1. How many comparisons does linear search make in the best case? In the worst case when $x$ is in the list?

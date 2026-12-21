@@ -1,14 +1,14 @@
 ---
 title: Các số tự nhiên và quy nạp
 source: content/F1-proofs/07-induction/01-natural-numbers.md
-source_hash: "6f615902"
+source_hash: "fc6377e0"
 translator: agent
 reviewed_by: ""
 ---
 
 Hãy cộng vài số lẻ đầu tiên và nhìn các tổng:
 $$ 1 = 1, \quad 1 + 3 = 4, \quad 1 + 3 + 5 = 9, \quad 1 + 3 + 5 + 7 = 16, \quad 1 + 3 + 5 + 7 + 9 = 25 . $$
-Các tổng là các số chính phương $1, 4, 9, 16, 25$. Có vẻ như tổng của $n$ số lẻ đầu tiên bằng $n^2$ với mọi $n$. Năm trường hợp không chứng minh được điều này, và một nghìn trường hợp cũng không. Một quy luật có thể dừng lại. Các số $n^2 + n + 41$ với $n = 0, 1, 2, \dots$ là $41, 43, 47, 53, 61, 71, \dots$, và mỗi số trong đó đều là số nguyên tố cho đến $n = 39$. Nhưng với $n = 40$, giá trị là $1600 + 40 + 41 = 1681 = 41^2$, không phải số nguyên tố, như @ex:pf-euler-fails đã cho thấy. Để chứng minh một mệnh đề với mọi số tự nhiên, ta cần một phương pháp bao quát tất cả chúng cùng một lúc. Mục này đưa ra phương pháp đó, sau khi ta xác định rõ các số tự nhiên là gì.
+Các tổng là các số chính phương $1, 4, 9, 16, 25$. Có vẻ như tổng của $n$ số lẻ đầu tiên bằng $n^2$ với mọi $n$. Năm trường hợp không chứng minh được điều này, và một nghìn trường hợp cũng không: một quy luật có thể dừng lại. Các số $n^2 + n + 41$ với $n = 0, 1, 2, \dots$ là $41, 43, 47, 53, 61, 71, \dots$, và mỗi số trong đó đều là số nguyên tố cho đến $n = 39$. Nhưng với $n = 40$, giá trị là $1600 + 40 + 41 = 1681 = 41^2$, không phải số nguyên tố, như @ex:pf-euler-fails đã cho thấy. Mục này đưa ra một phương pháp bao quát mọi số tự nhiên cùng một lúc, sau khi ta xác định rõ chúng là gì.
 
 ## Các số tự nhiên
 
@@ -62,8 +62,6 @@ trong đó bất đẳng thức thứ nhất dùng giả thiết quy nạp và b
 
 Theo @thm:induction, $2^n \geq n + 1$ với mỗi $n \in \mathbb{N}$.
 :::
-
-Hãy đọc lại bước quy nạp. Nó không kiểm tra một trường hợp. Nó chứng minh, với một $k$ tùy ý, rằng bất đẳng thức với $k$ cho ta bất đẳng thức với $k + 1$. Áp dụng với $k = 0$, nó cho $P(1)$ từ $P(0)$; áp dụng với $k = 1$, nó cho $P(2)$ từ $P(1)$; và cứ thế dọc theo hàng domino.
 
 ## Bắt đầu từ một số khác
 

@@ -1,7 +1,7 @@
 ---
 title: "Khai triển cơ sở"
 source: content/C5-data-analysis/02-linear-models/03-linm-basis.md
-source_hash: "7e811233"
+source_hash: "0b6ff585"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,8 +11,6 @@ Mức tiết kiệm nhiên liệu giảm nhanh theo mã lực với các động
 ::: definition def:linm-basis-expansion (Khai triển cơ sở)
 Cho $h_1, \ldots, h_M$ là các hàm cố định của các biến dự báo. Một **khai triển cơ sở** mô hình hóa biến đáp ứng bằng $f(x) = \sum_{j=1}^{M} \beta_j h_j(x)$. Ma trận thiết kế của nó có phần tử $h_j(x_i)$ ở hàng $i$ và cột $j$, và mô hình là một mô hình hồi quy tuyến tính theo $\beta$.
 :::
-
-Lý thuyết của P2 áp dụng được mà không cần thay đổi. Công việc là chọn một cơ sở tốt.
 
 ## Đa thức
 
@@ -57,7 +55,7 @@ Ma trận $V$ có hạng $d + 1$, và $\sigma_{\min} \le \lVert Vz \rVert/\lVert
 2. Cho $z$ chứa các hệ số của [[chebyshev-polynomial|đa thức Chebyshev]] $T_d(t) = \sum_j z_j t^j$. Hệ số cao nhất của nó là $z_d = 2^{d - 1}$, nên $\lVert z \rVert \ge 2^{d - 1}$, và $\lvert T_d(t) \rvert \le 1$ trên $[-1, 1]$. Vectơ $Vz$ có các phần tử $T_d(x_i)$, nên $\lVert V z \rVert \le \sqrt{n}$. Vậy $\sigma_{\min} \le \sqrt{n}/2^{d - 1}$, và $\sigma_{\max} \ge \lVert V e_0 \rVert = \sqrt{n}$. Chia hai bất đẳng thức cho nhau.
 :::
 
-Với các xe, $\kappa_2 \ge 46^d$, bằng $4.2 \cdot 10^{16}$ khi $d = 10$. Ánh xạ lên $[-1, 1]$ vừa quy tâm vừa co giãn, như @thm:linm-centring gợi ý, nhưng phần 2 nói rằng các đơn thức vẫn xấu đi theo $2^{d - 1}$. Các đa thức trực giao loại bỏ phần lớn phần còn lại.
+Với các xe, $\kappa_2 \ge 46^d$, bằng $4.2 \cdot 10^{16}$ khi $d = 10$. Ánh xạ lên $[-1, 1]$ vừa quy tâm vừa co giãn, như @thm:linm-centring gợi ý, nhưng phần 2 nói rằng các đơn thức vẫn xấu đi theo $2^{d - 1}$.
 
 Một đa thức cũng là một công thức duy nhất trên toàn miền, nên một xe ở một đầu làm thay đổi đường cong ở đầu kia. Chỉ có 20 xe có từ 60 mã lực trở xuống, và ở đó các đường cong của @fig:linm-polynomial chênh nhau đến 5.4 dặm trên một galông.
 
@@ -115,8 +113,6 @@ Bảy B-spline bậc ba trên $[46, 230]$ với các nút trong 75, 93 và 125, 
 **Đầu ra:** các giá trị $B_{j,k}(x)$ của $N - k$ B-spline. Chi phí là $O(Nk)$.
 :::
 
-Bước 2 có thể ghi đè $B_j$ tại chỗ, như mã Go làm sau bước 1.
-
 ```go file=examples/C5/linmodel/linmodel.go region=bspline
 for d := 1; d <= k; d++ { // B_(j,d) = w_(j,d) B_(j,d-1) + (1 - w_(j+1,d)) B_(j+1,d-1)
     for j := 0; j < nb-d; j++ {
@@ -134,7 +130,7 @@ for d := 1; d <= k; d++ { // B_(j,d) = w_(j,d) B_(j,d-1) + (1 - w_(j+1,d)) B_(j+
 
 ## Một spline cho các xe
 
-Đặt các nút trong tại các tứ phân vị mẫu 75, 93 và 125 của mã lực (@def:desc-sample-quantile), với $a = 46$ và $b = 230$. Thiết kế gồm bảy B-spline bậc ba có $\kappa_2 = 9.16$, so với $1.0 \cdot 10^{9}$ của cơ sở lũy thừa cắt cụt. Trong chương trình Go hai mô hình khớp trùng nhau đến $3.5 \cdot 10^{-13}$, và phép kiểm thử `TestBSpline` kiểm tra điều này cùng tổng bằng 1. @fig:linm-spline-fit cho thấy mô hình khớp.
+Đặt các nút trong tại các tứ phân vị mẫu 75, 93 và 125 của mã lực (@def:desc-sample-quantile), với $a = 46$ và $b = 230$. Thiết kế gồm bảy B-spline bậc ba có $\kappa_2 = 9.16$, so với $1.0 \cdot 10^{9}$ của cơ sở lũy thừa cắt cụt. Trong chương trình Go hai mô hình khớp trùng nhau đến $3.5 \cdot 10^{-13}$. @fig:linm-spline-fit cho thấy mô hình khớp.
 
 ::: figure fig:linm-spline-fit {fig=c5-linm-spline-fit width=0.85}
 Spline hồi quy bậc ba của mức tiết kiệm nhiên liệu theo mã lực, với các nút 75, 93 và 125 (nét đứt). Nó có đỉnh 35.2 dặm trên một galông gần 55 mã lực và giảm nhanh xuống 21.8 ở 100. Sau đó nó giảm chậm đến đáy 12.3 gần 198, và kết thúc ở 14.4 tại 230. Đường thẳng nét đứt nằm trên đường cong từ 80 đến 165 mã lực và nằm dưới nó từ 47 đến 80 và từ 165 đến 230.

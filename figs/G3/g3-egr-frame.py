@@ -68,12 +68,12 @@ def frame(a, b):
     s.draw()
     b.camera = None
     b.axes(-math.pi, math.pi, -3.2, 3.2, xlabel="v", ylabel="", xticks=[-math.pi, -math.pi / 2, V0, math.pi / 2],
-           xticklabels=[r"-\pi", r"-\pi/2", "0.6", r"\pi/2"], yticks=[-2, 2], zero="")
+           xticklabels=[r"-\pi", r"-\pi/2", "0.6", r"\pi/2"], yticks=[-2, 2], zero="", halo=True)
     b.function(lambda v: 0.0, -math.pi, math.pi, color="series1", width=1.0)
     b.function(gamma211, -math.pi, math.pi, color="series2", width=1.0)
     b.function(e_coef, -math.pi, math.pi, color="series3", width=1.0)
     for f in (lambda v: 0.0, gamma211, e_coef):
         b.point((V0, f(V0)))
-    b.label((-2.4, 0.0), r"\Gamma^1_{11}", pos="above", size="footnotesize", color="series1")
+    b.label((-2.4, 0.0), r"\Gamma^1_{11}", pos="above", size="footnotesize", color="series1", halo=True)
     b.label((1.9, gamma211(1.9)), r"\Gamma^2_{11}", pos="above right", size="footnotesize", color="series2")
-    b.label((-1.6, e_coef(-1.6)), "e", pos="left", size="footnotesize", color="series3")
+    b.label((1.1, e_coef(1.1)), "e", pos="right", size="footnotesize", color="series3", halo=True)

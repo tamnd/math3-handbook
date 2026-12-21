@@ -13,9 +13,9 @@ The page budgets are those of the roadmap ([roadmap/](roadmap/README.md)). A vol
 | F1 | Proofs | 1 | none | 350 | 12 | 300 | 50 | 94 |
 | N1 | Calculus | 1 | none | 550 | 17 | 470 | 80 | 148 |
 | N2 | Multivariable Calculus | 1 | N1, A1 | 500 | 16 | 425 | 75 | 136 |
-| D1 | Discrete Mathematics | 1 | F1 | 450 | 16 | 387 | 63 | 123 |
+| D1 | Discrete Mathematics | 1 | F1 | 450 | 16 | 394 | 56 | 123 |
 | P1 | Probability | 1 | N1, D1 | 450 | 13 | 393 | 57 | 120 |
-| Total | | | | 2,300 | 74 | 1,975 | 325 | 621 |
+| Total | | | | 2,300 | 74 | 1,982 | 318 | 621 |
 
 A chapter has 20 to 34 pages, inside the range of [writing.md](../writing.md). The apparatus share is 14 to 15 percent of each volume; the solutions of the ★ and ★★ exercises take most of it.
 
@@ -781,7 +781,7 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Chapter 7 came out at abo
 - Algorithms: `examples/D1/permutations/`: next permutation in lexicographic order and Heap's algorithm (`alg:next-permutation`).
 - Lean: module `Math3/D1/Ch02Selections.lean`. Mathlib names: `Fintype.card_perm`, `Fintype.card_embedding_eq`, `Nat.descFactorial`, `Finset.card_powersetCard`, `Nat.choose_mul_factorial_mul_factorial`, `Nat.multichoose`, `Sym.card_sym_eq_multichoose`, `Nat.multinomial`, `Finset.sum_pow_eq_sum_piAntidiag_of_commute` (the multinomial theorem), `MulAction.card_eq_sum_card_group_div_card_stabilizer` (Burnside's lemma).
 
-**D1.C3 Binomial coefficients.** 24 pages.
+**D1.C3 Binomial coefficients.** 25 pages.
 
 - Sections:
   - 3.1 The two meanings of C(n, k): Pascal's rule (F1, chapter 7) and the number of k-subsets; the theorem that they agree.
@@ -840,7 +840,7 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Chapter 7 came out at abo
 - Algorithms: `examples/D1/fibonacci/`: fast doubling and the comparison with `float64` (`alg:fast-doubling`).
 - Lean: module `Math3/D1/Ch06Recurrences.lean`. Mathlib names: `LinearRecurrence`, `LinearRecurrence.IsSolution`, `LinearRecurrence.solSpace`, `LinearRecurrence.geom_sol_iff_root_charPoly`, `Nat.fib`, `Nat.fib_add_two`, `Nat.fib_add`, `Nat.fib_gcd`, `Real.goldenRatio`, `Real.goldenConj`, `Real.coe_fib_eq`, `Real.goldenRatio_sq`. The repeated roots case is proved in `Math3.D1`.
 
-**D1.C7 Generating functions.** 28 pages.
+**D1.C7 Generating functions.** 29 pages.
 
 - Sections:
   - 7.1 A sequence as a formal power series; sums and products; the product as a convolution.
@@ -856,7 +856,7 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Chapter 7 came out at abo
 - Algorithms: `examples/D1/partitions/`: p(n) by dynamic programming and by the pentagonal recurrence (`alg:partition-numbers`).
 - Lean: module `Math3/D1/Ch07GeneratingFunctions.lean`. D7 does not apply: the book's formal power series is `PowerSeries ℚ` or `PowerSeries ℤ`. Mathlib names: `PowerSeries`, `PowerSeries.coeff`, `PowerSeries.mk`, `PowerSeries.coeff_mul`, `PowerSeries.invUnitsSub`, `catalan`, `catalan_succ`, `catalan_eq_centralBinom_div`, `Nat.Partition`, `Nat.Partition.odds`, `Nat.Partition.distincts`, `Nat.Partition.card_odds_eq_card_distincts`. The pentagonal number theorem is `def PentagonalNumberTheorem : Prop` unless a proof is in reach.
 
-**D1.C8 Set partitions, integer partitions and Stirling numbers.** 20 pages.
+**D1.C8 Set partitions, integer partitions and Stirling numbers.** 21 pages.
 
 - Sections:
   - 8.1 Set partitions and the Stirling numbers of the second kind; their recurrence.
@@ -932,7 +932,7 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Chapter 7 came out at abo
 - Algorithms: `examples/D1/matching/`: augmenting paths for bipartite matching (`alg:bipartite-matching`); `examples/D1/galeshapley/` (`alg:gale-shapley`).
 - Lean: module `Math3/D1/Ch12Matchings.lean`. Mathlib names: `SimpleGraph.Subgraph.IsMatching`, `SimpleGraph.Subgraph.IsPerfectMatching`, `SimpleGraph.IsVertexCover`, `SimpleGraph.vertexCoverNum`, `Finset.all_card_le_biUnion_card_iff_exists_injective` (Hall), `SimpleGraph.exists_isMatching_of_forall_ncard_le` and `SimpleGraph.exists_isPerfectMatching_of_forall_ncard_le` (Hall for bipartite graphs), `SimpleGraph.tutte` (Tutte's theorem). Kőnig's theorem, Berge's theorem and Gale-Shapley are not in Mathlib in this search; they are proved in `Math3.D1` (targets), else `def KonigTheorem : Prop`, `def BergeTheorem : Prop`, `def GaleShapleyStable : Prop`.
 
-**D1.C13 Colorings and planar graphs.** 24 pages.
+**D1.C13 Colorings and planar graphs.** 25 pages.
 
 - Sections:
   - 13.1 Vertex colorings and the chromatic number.
@@ -949,7 +949,7 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Chapter 7 came out at abo
 - Algorithms: `examples/D1/coloring/`: greedy coloring and the Welsh-Powell order (`alg:greedy-coloring`).
 - Lean: module `Math3/D1/Ch13Colorings.lean`. Mathlib names: `SimpleGraph.Coloring`, `SimpleGraph.Colorable`, `SimpleGraph.chromaticNumber`, `SimpleGraph.Colorable.mono`, `SimpleGraph.colorable_of_fintype`, `SimpleGraph.chromaticNumber_le_two_iff_isBipartite`, `SimpleGraph.chromaticNumber_cycleGraph_of_odd`, `SimpleGraph.Walk.three_le_chromaticNumber_of_odd_loop`, `SimpleGraph.EdgeLabeling`. The greedy bound Δ + 1 is not in Mathlib in this search; it is proved in `Math3.D1`. Mathlib has no planar graphs: the book defines a plane graph combinatorially by a rotation system (the order of the edges around each vertex) in `Math3.D1.PlaneGraph`, and `thm:euler-formula` is proved for that model (target), else `def EulerFormulaPlanar : Prop`. `thm:five-color` is `def FiveColorTheorem : Prop` unless the proof for the model is in reach; `thm:four-color` and `thm:brooks` are `def FourColorTheorem : Prop` and `def BrooksTheorem : Prop`.
 
-**D1.C14 A little Ramsey theory.** 20 pages.
+**D1.C14 A little Ramsey theory.** 21 pages.
 
 - Sections:
   - 14.1 The party problem: R(3, 3) = 6.
@@ -980,7 +980,7 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Chapter 7 came out at abo
 - Algorithms: `examples/D1/simulate/`: a seeded generator from `math/rand/v2`, dice and coupons, with the empirical means (`alg:simulate-finite`).
 - Lean: module `Math3/D1/Ch15DiscreteProbability.lean`. D7 applies: the book's `Math3.D1.FinProbSpace Ω` is a function `p : Ω → ℚ` with nonnegative values and sum 1 on a `Fintype`, events are `Finset Ω`, `prob E := Σ ω ∈ E, p ω` and `expect X := Σ ω, p ω * X ω`; all theorems of the chapter are proved for this model with finite sums. The bridge sends a space with real weights to `PMF.ofFintype` and the uniform space to `ProbabilityTheory.uniformOn` (with `ProbabilityTheory.uniformOn_apply_finset`), and states `expect` as the integral for the measure of the PMF; P1, chapter 1, uses this bridge when it generalizes. Mathlib names: `PMF`, `PMF.ofFintype`, `PMF.toMeasure`, `ProbabilityTheory.uniformOn`, `MeasureTheory.Measure.uniformOfFinset`, `ProbabilityTheory.cond`, `ProbabilityTheory.cond_apply`, `Finset.sum_boole`, `Finset.card_filter`.
 
-**D1.C16 Asymptotics and algorithms.** 28 pages.
+**D1.C16 Asymptotics and algorithms.** 30 pages.
 
 - Sections:
   - 16.1 How to measure cost: steps of a simple machine model.
@@ -995,6 +995,8 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Chapter 7 came out at abo
 - Exercises: ★ order given functions by growth; O-proofs with explicit constants. ★★ the cost of binary search; the invariant of insertion sort. ★★★ the master theorem in the simple form; the comparison lower bound log₂(n!) ≥ (n/2) log₂(n/2). ★★★★ the Akra-Bazzi theorem, stated, applied to T(n) = T(n/3) + T(2n/3) + n (Akra and Bazzi, 1998). (Compute) time the Go sorts and fit the exponents. (Lean) merge sort sorts and keeps the elements, from `List.sortedLE_mergeSort` and `List.mergeSort_perm`.
 - Algorithms: `examples/D1/sorting/`: insertion sort and merge sort with counters (`alg:insertion-sort`, `alg:merge-sort`); `examples/D1/dijkstra/` with a binary heap (`alg:dijkstra`); `examples/D1/binsearch/` (`alg:binary-search`).
 - Lean: module `Math3/D1/Ch16Asymptotics.lean`. D7 applies: the book's `Math3.D1.BigO f g` for `f g : ℕ → ℝ` is "there are C and n₀ with |f n| ≤ C |g n| for n ≥ n₀", bridged to `Asymptotics.IsBigO Filter.atTop f g` by `Asymptotics.isBigO_iff` and `Filter.eventually_atTop`. Mathlib names: `Asymptotics.IsBigO`, `Asymptotics.isBigO_iff`, `Asymptotics.IsLittleO`, `Asymptotics.IsTheta`, `AkraBazziRecurrence`, `AkraBazziRecurrence.isBigO_asympBound` (the Akra-Bazzi theorem, which contains the master theorem), `List.mergeSort`, `List.mergeSort_perm`, `List.sortedLE_mergeSort`, `List.insertionSort`, `List.perm_insertionSort`. The book's simple master theorem is proved in `Math3.D1`. Dijkstra's algorithm and the comparison lower bound are proved in `Math3.D1` for the book's Lean models (targets), else `def DijkstraCorrect : Prop` and `def ComparisonSortLowerBound : Prop`.
+
+Budget change (2026-12-21, tamnd/math3-handbook#2507). Planned figures, exercises and proofs exceed the first estimate in six chapters. Chapter 16 came out at about 32.3 bare pages against its 28. After a trim of its repetition and side remarks it is about 31.5, and the rest is definitions, proofs, worked examples, figures and code. Chapters 3, 7, 8, 13 and 14 measure about 26.6, 30.4, 22.5, 26.8 and 22.6 bare pages against 24, 28, 20, 24 and 20. No sibling chapter is under its budget by enough to give pages, so these chapters take pages from the room the volume leaves unassigned. Chapter 16 goes from 28 to 30, Chapter 3 from 24 to 25, Chapter 7 from 28 to 29, Chapter 8 from 20 to 21, Chapter 13 from 24 to 25 and Chapter 14 from 20 to 21. Each is then within 8% of its budget. The chapter budgets now sum to 394 of the 450, and the apparatus room is 56 pages. The volume total and warning B002 do not change.
 
 ## 6. P1 Probability
 

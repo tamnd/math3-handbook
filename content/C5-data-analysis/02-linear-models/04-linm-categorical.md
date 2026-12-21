@@ -45,7 +45,7 @@ Let a categorical predictor have $G$ levels with the indicators $d_1, \ldots, d_
 
 Part 2 is a warning. Without the indicators, the lines meet at the origin of $x$, which a weight does not have in any natural way. For the cars this model gives $\mathrm{RSS} = 7157.6$, and with the weight measured from 3000 pounds it gives 7019.6. With the indicators, $x d_g - c\, d_g$ stays in the column space, and the fit does not change.
 
-So a model with an interaction keeps the main effects, the columns whose product it uses. This rule is the hierarchy of a model. The coefficients of the indicators in @eq:linm-full are differences at $x = 0$, a car of no weight. Centring $x$ makes them differences at the mean weight. The test `TestInteraction` checks both parts on the cars. For two numerical predictors the same rule holds, and centring both before the product keeps the condition number small.
+So a model with an interaction keeps the main effects, the columns whose product it uses. This rule is the hierarchy of a model. The coefficients of the indicators in @eq:linm-full are differences at $x = 0$, a car of no weight. Centring $x$ makes them differences at the mean weight. For two numerical predictors the same rule holds, and centring both before the product keeps the condition number small.
 
 ::: check chk:linm-categorical
 1. How many columns has the full model of the fuel economy on the weight and the three regions, and why not seven?

@@ -41,6 +41,6 @@ def plot(c):
         c.point(p, r=1.0)
     c.point((0, 0), hollow=True, r=1.8)
     c.label((0, 0), "0", pos="below", size="footnotesize")
-    c.label((math.cos(0.26), math.sin(0.26)), "S^1", pos="15", size="footnotesize")
+    c.label((math.cos(0.26), math.sin(0.26)), "S^1", pos="15", size="footnotesize", gap=3, halo=True)
     c.label((1.6 * math.cos(1.31), 1.6 * math.sin(1.31)), "H_{1/2}", pos="75", color="muted", halo=True,
             size="footnotesize")

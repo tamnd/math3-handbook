@@ -2,7 +2,7 @@
 title: How many clusters, and how good
 ---
 
-Every method of this chapter returns clusters for any $k$, even for data with no groups at all. This section asks how many clusters the data support, and how well the clusters match known classes.
+Every method of this chapter returns clusters for any $k$, even for data with no groups at all.
 
 ## The elbow
 
@@ -47,7 +47,7 @@ Tibshirani, Walther and Hastie compare $\log W_k$ with its value on data without
 $$ \operatorname{Gap}(k) = \frac{1}{B} \sum_{b=1}^{B} \log W^{*b}_k - \log W_k . $$ {#eq:kmc-gap}
 Let $\mathrm{sd}_k$ be the standard deviation of the $B$ values $\log W^{*b}_k$, with the divisor $B$, and let $s_k = \mathrm{sd}_k \sqrt{1 + 1/B}$. The rule picks the least $k$ with $\operatorname{Gap}(k) \ge \operatorname{Gap}(k + 1) - s_{k+1}$.
 
-The gap measures how much faster $W_k$ falls on the data than on uniform points. For the penguins, with $B = 20$, the gap rises from 0.52 at $k = 1$ to 1.36 at $k = 3$ and 1.58 at $k = 5$, and then it stays flat. The rule picks $k = 5$. The choice is fragile. The values for $k = 5, \dots, 8$ lie within 0.02 of each other, about one standard error. With 10 runs of k-means for each fit in place of 20, the rule picks 6.
+For the penguins, with $B = 20$, the gap rises from 0.52 at $k = 1$ to 1.36 at $k = 3$ and 1.58 at $k = 5$, and then it stays flat. The rule picks $k = 5$. The choice is fragile. The values for $k = 5, \dots, 8$ lie within 0.02 of each other, about one standard error. With 10 runs of k-means for each fit in place of 20, the rule picks 6.
 
 ::: figure fig:kmc-elbow {fig=c5-kmc-elbow width=0.95}
 Three ways to choose $k$ for the 342 standardized penguins. Left: the least within-cluster sum of squares $W_k$. Middle: the silhouette coefficient, largest at $k = 2$ (ringed). Right: the gap statistic with bars of one standard error $s_k$, for $B = 20$ uniform reference sets. The rule of Tibshirani, Walther and Hastie picks $k = 5$ (ringed).
@@ -77,11 +77,11 @@ Here $I$ counts the pairs that are together in both partitions, and $R$ and $K$ 
 5. return $(I - E) / \bigl( \frac12 (R + K) - E \bigr)$
 :::
 
-The function `ARI` of the package `cluster` follows the lines in $O(n + rs)$ operations, with the table of the $n_{ab}$ in line 1. The test `TestARISelf` checks that the index of a partition with itself is 1, and also with the labels renamed.
+The function `ARI` of the package `cluster` follows the lines in $O(n + rs)$ operations, with the table of the $n_{ab}$ in line 1.
 
 ## The species found again
 
-With $k = 3$, k-means finds the three species of penguins up to 29 misplaced birds, with $\operatorname{ARI} = 0.7928$. With $k = 2$, the index is 0.6551, since the Adelie and Chinstrap birds share one cluster. For the iris flowers, the cuts at three clusters have the indices 0.5638 for single linkage and 0.6423 for complete linkage. Average linkage has 0.7592, Ward linkage 0.7312 and k-means 0.7302. The test `TestPenguins` checks the numbers of the penguins in this section and in @sec:kmc-opening.
+With $k = 3$, k-means finds the three species of penguins up to 29 misplaced birds, with $\operatorname{ARI} = 0.7928$. With $k = 2$, the index is 0.6551, since the Adelie and Chinstrap birds share one cluster. For the iris flowers, the cuts at three clusters have the indices 0.5638 for single linkage and 0.6423 for complete linkage. Average linkage has 0.7592, Ward linkage 0.7312 and k-means 0.7302.
 
 The index measures agreement with one set of classes. A clustering with a low index may still find a real structure that the classes do not record, such as the sex of the birds.
 

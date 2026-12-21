@@ -1,7 +1,7 @@
 ---
 title: Chặn từng điểm và chặn đều
 source: content/N3-real-analysis/10-arzela-ascoli/02-asc-bounded.md
-source_hash: "ea00633e"
+source_hash: "07e353fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,17 +35,17 @@ $$ |f(x)| \le |f(x_i)| + |f(x) - f(x_i)| < \max(M_1, \dots, M_m) + 1 . $$
 ::: lean prop:asc-uniform-bound
 :::
 
-Chứng minh dùng hữu hạn điểm tại đó các giá trị đã được biết, và tính đồng liên tục mang cận từ các điểm đó tới toàn bộ $K$. Định lý Arzelà và Ascoli trong @sec:asc-theorem dùng cùng ý này cho sự hội tụ thay cho các cận.
+Tính đồng liên tục mang cận từ hữu hạn điểm tới toàn bộ $K$, và @sec:asc-theorem dùng cùng ý này cho sự hội tụ.
 
 Cả hai giả thiết, về $K$ và về $\mathcal{F}$, đều cần thiết. Các hàm $f_n(x) = \min(x, n)$ trên $[0, \infty)$ có độ dốc nhiều nhất là $1$, nên chúng tạo thành một họ đồng liên tục đều. Tại mỗi $x$ chúng bị chặn bởi $x$. Nhưng $\sup_x f_n(x) = n$, nên không có một số nào chặn tất cả các hàm đó. Ở đây không gian $[0, \infty)$ không compact.
 
 ## Lại nói về định lý Osgood
 
-@prop:baire-osgood cho một cận trên một hình cầu nào đó, với mọi họ hàm liên tục trên một không gian đầy đủ mà bị chặn tại mỗi điểm. Cận đó đến từ định lý phạm trù Baire, và nó không kiểm soát được gì bên ngoài hình cầu đó. @prop:asc-uniform-bound cho cận trên toàn bộ $K$, và chứng minh của nó ngắn hơn, nhưng nó đòi tính đồng liên tục. Hai kết quả trả lời hai câu hỏi khác nhau. Định lý Baire dùng được cho mọi họ, còn tính đồng liên tục là một giả thiết mạnh, chỉ đúng với những họ đặc biệt, chẳng hạn các nghiệm của một phương trình vi phân.
+@prop:baire-osgood cho một cận trên một hình cầu nào đó, với mọi họ hàm liên tục trên một không gian đầy đủ mà bị chặn tại mỗi điểm. Cận đó đến từ định lý phạm trù Baire, và nó không kiểm soát được gì bên ngoài hình cầu đó. @prop:asc-uniform-bound cho cận trên toàn bộ $K$, nhưng nó đòi tính đồng liên tục, một giả thiết mạnh chỉ đúng với những họ đặc biệt, chẳng hạn các nghiệm của một phương trình vi phân.
 
 ## Bao đóng của các họ đồng liên tục
 
-Định lý của mục sau nói về các tập đóng của $C(K)$. Một giới hạn của các hàm trong một họ đồng liên tục giữ nguyên số $\delta$.
+Định lý của mục sau nói về các tập đóng của $C(K)$.
 
 ::: lemma lem:asc-closure (Bao đóng giữ tính đồng liên tục)
 Cho $\mathcal{F}$ là một họ hàm thực trên một không gian mêtric $X$, và cho $\overline{\mathcal{F}}$ là tập các hàm $g \colon X \to \mathbb{R}$ là giới hạn từng điểm của các dãy trong $\mathcal{F}$. Nếu $\mathcal{F}$ đồng liên tục tại $x_0$, hoặc đồng liên tục đều, thì $\overline{\mathcal{F}}$ cũng vậy, với cùng số $\delta$ cho mỗi $\varepsilon$. Nếu $\mathcal{F}$ bị chặn từng điểm, thì $\overline{\mathcal{F}}$ cũng vậy. Nói riêng, bao đóng trong $C(K)$ của một tập đồng liên tục và bị chặn từng điểm là đồng liên tục và bị chặn từng điểm.

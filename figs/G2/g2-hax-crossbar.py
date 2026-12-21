@@ -41,4 +41,4 @@ def crossbar(c):
     c.point(D, "D", pos="above left")
     # F goes a little below the line AF and further out, where the two lines through F are further apart.
     c.point(F, color="accent")
-    c.label(F, "F", pos=-5, gap=5.0, color="accent")
+    c.label(F, "F", pos=-5, gap=5.0, color="accent", halo=True)

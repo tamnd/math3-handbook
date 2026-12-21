@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G3-curves-and-surfaces/04-first-fundamental-form/exercises.md
-source_hash: "ebc291e3"
+source_hash: "238de2b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -116,4 +116,7 @@ example (a b : Fin 3 → ℝ) (u v : ℝ) :
         = (-(Real.sinh v * Real.sin u)) ^ 2 + (Real.sinh v * Real.cos u) ^ 2 + 1 := by
   sorry
 ```
+:::
+
+::: lean exr:ffm-lean
 :::

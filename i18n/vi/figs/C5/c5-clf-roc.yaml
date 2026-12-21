@@ -1,0 +1,7 @@
+# The labels of figs/C5/c5-clf-roc.py in Vietnamese.
+"false positive rate": "tỉ lệ dương tính giả"
+"sensitivity": "độ nhạy"
+"LDA": "LDA"
+"QDA": "QDA"
+"logistic": "logistic"
+"15-NN": "15-NN"

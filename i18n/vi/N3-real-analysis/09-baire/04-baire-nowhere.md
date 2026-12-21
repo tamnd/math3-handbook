@@ -1,7 +1,7 @@
 ---
 title: Các hàm không đâu khả vi
 source: content/N3-real-analysis/09-baire/04-baire-nowhere.md
-source_hash: "0a6c212c"
+source_hash: "5697de3b"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ $$ (-1)^{\alpha_m} \frac{W(y_m) - W(x)}{y_m - x} > c \, (ab)^m , \qquad (-1)^{\a
 Nếu $W$ có một đạo hàm hữu hạn $L$ tại $x$ thì cả hai thương đều dần tới $L$, và hiệu của chúng dần tới $0$. Theo @eq:baire-weierstrass-quotients, hiệu của chúng có giá trị tuyệt đối lớn hơn $2c (ab)^m \to \infty$. Vậy $W$ không có đạo hàm hữu hạn tại $x$.
 :::
 
-Với $a = \tfrac12$, điều kiện đòi hỏi $b \ge 13$. Năm 1916, Hardy chứng minh rằng $W$ không có đạo hàm hữu hạn tại điểm nào mỗi khi $0 < a < 1$, $b > 1$ và $ab \ge 1$ [@hardy1916]. Chứng minh của ông dài hơn. Nó bao gồm hàm $\sum 2^{-k} \cos(3^k \pi x)$ của hình mở đầu chương, với $ab = \tfrac32$.
+Với $a = \tfrac12$, điều kiện đòi hỏi $b \ge 13$. Năm 1916, Hardy chứng minh rằng $W$ không có đạo hàm hữu hạn tại điểm nào mỗi khi $0 < a < 1$, $b > 1$ và $ab \ge 1$ [@hardy1916]. Định lý của ông bao gồm hàm $\sum 2^{-k} \cos(3^k \pi x)$ của hình mở đầu chương, với $ab = \tfrac32$.
 
 ## Phần lớn các hàm liên tục không có đạo hàm
 
@@ -83,7 +83,7 @@ Mỗi $E_n$ là tập đóng có phần trong rỗng, nên nó không đâu trù
 Bước của chứng minh @thm:baire-nowhere-differentiable với $p(t) = 0.2 + 1.2 t - t^2$ (nét đứt), $\varepsilon = 0.2$ và $m = 12$. Hàm $g = p + \varepsilon s(12 t)$ nằm trong dải cao $0.1$ phía trên $p$. Các hệ số góc của nó là $\pm 2.4$ cộng với một hệ số góc của $p$ có độ lớn không quá $1.2$, nên mỗi đoạn có hệ số góc với độ lớn ít nhất $1.2$.
 :::
 
-Định lý chứng minh rằng các hàm không đâu khả vi tồn tại, mà không cần một công thức. Nó cũng nói rằng mỗi hàm liên tục là một giới hạn đều của những hàm như vậy. Hình vẽ của một hàm liên tục điển hình trông giống đồ thị của $W$, chứ không giống đồ thị của một đa thức.
+Định lý chứng minh rằng các hàm không đâu khả vi tồn tại, mà không cần một công thức. Hình vẽ của một hàm liên tục điển hình trông giống đồ thị của $W$, chứ không giống đồ thị của một đa thức.
 
 ## Tỉ sai phân bằng máy tính
 

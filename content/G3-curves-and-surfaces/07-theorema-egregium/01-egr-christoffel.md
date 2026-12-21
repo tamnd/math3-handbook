@@ -14,6 +14,9 @@ $$ \begin{aligned} \mathbf{x}_{uu} &= \Gamma^1_{11}\,\mathbf{x}_u + \Gamma^2_{11
 We also write $\Gamma^k_{21} = \Gamma^k_{12}$, since $\mathbf{x}_{vu} = \mathbf{x}_{uv}$.
 :::
 
+::: lean def:egr-christoffel
+:::
+
 The index $1$ stands for $u$ and the index $2$ for $v$. So $\Gamma^k_{ij}$ is the coefficient of the $k$-th basis vector in the derivative of the $i$-th basis vector in the $j$-th direction. Together, @eq:egr-frame and @eq:gmap-weingarten give the derivatives of the whole frame. They are the [Gauss-Weingarten equations]{.idx}, and they play the part of the Frenet equations. @fig:egr-frame shows the frame along a coordinate curve.
 
 ::: figure fig:egr-frame {fig=g3-egr-frame width=1.0}
@@ -37,6 +40,9 @@ $$ \langle \mathbf{x}_{uu}, \mathbf{x}_u \rangle = \tfrac12 E_u , \quad \langle 
 The derivatives of $F = \langle \mathbf{x}_u, \mathbf{x}_v \rangle$ give $F_u = \langle \mathbf{x}_{uu}, \mathbf{x}_v \rangle + \langle \mathbf{x}_u, \mathbf{x}_{uv} \rangle$ and $F_v = \langle \mathbf{x}_{uv}, \mathbf{x}_v \rangle + \langle \mathbf{x}_u, \mathbf{x}_{vv} \rangle$. So
 $$ \langle \mathbf{x}_{uu}, \mathbf{x}_v \rangle = F_u - \tfrac12 E_v , \qquad \langle \mathbf{x}_{vv}, \mathbf{x}_u \rangle = F_v - \tfrac12 G_u . $$ {#eq:egr-second-products}
 This gives @eq:egr-christoffel-systems. The determinant of each system is $EG - F^2 > 0$. When $F = 0$ each system splits into two equations with one unknown each, and their solutions are @eq:egr-christoffel-orthogonal.
+:::
+
+::: lean prop:egr-christoffel-formulas
 :::
 
 ::: example ex:egr-polar (The plane in polar coordinates)
@@ -63,6 +69,9 @@ Input: functions $E$, $F$, $G$ on $U$, a point $(u, v)$ and a step $h$.
 1. Compute the six first derivatives of $E$, $F$, $G$ at $(u, v)$ by central differences with the step $h$.
 2. For each $ij = 11, 12, 22$, form the right sides of @eq:egr-christoffel-systems and solve the system with the matrix $M$ by Cramer's rule.
 3. Return the six symbols.
+:::
+
+::: lean alg:egr-christoffel
 :::
 
 ```go file=examples/G3/surface/intrinsic.go region=christoffel

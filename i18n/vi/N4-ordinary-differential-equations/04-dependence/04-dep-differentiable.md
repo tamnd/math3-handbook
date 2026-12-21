@@ -1,12 +1,12 @@
 ---
 title: Sự phụ thuộc khả vi
 source: content/N4-ordinary-differential-equations/04-dependence/04-dep-differentiable.md
-source_hash: "785a41b0"
+source_hash: "7ee231a7"
 translator: agent
 reviewed_by: ""
 ---
 
-Mục trước đã tìm được một ứng viên cho đạo hàm của nghiệm theo giá trị ban đầu, với giả thiết rằng đạo hàm tồn tại. Mục này chứng minh rằng nó tồn tại khi $D_{\mathbf{x}} \mathbf{f}$ liên tục. Chứng minh là lần dùng thứ hai của phương pháp trong @lem:dep-near: so sánh hai nghiệm, nhưng lần này với xấp xỉ tuyến tính, và chặn phần dư bằng bất đẳng thức Grönwall.
+Mục này chứng minh rằng đạo hàm tìm được ở mục trước tồn tại khi $D_{\mathbf{x}} \mathbf{f}$ liên tục. Chứng minh là lần dùng thứ hai của phương pháp trong @lem:dep-near: so sánh hai nghiệm, nhưng lần này với xấp xỉ tuyến tính, và chặn phần dư bằng bất đẳng thức Grönwall.
 
 ## Định lý
 
@@ -73,7 +73,7 @@ $$ Z' = D_{\mathbf{x}} \mathbf{f}\big(t, \mathbf{x}(t), \boldsymbol{\mu}\big) Z 
 Hệ $\mathbf{x}' = \mathbf{f}(t, \mathbf{x}, \mathbf{m})$, $\mathbf{m}' = \mathbf{0}$ có vế phải thuộc lớp $C^1$ theo $(\mathbf{x}, \mathbf{m})$, với ma trận Jacobi $\begin{bmatrix} A(t) & B(t) \\ 0 & 0 \end{bmatrix}$, trong đó $A = D_{\mathbf{x}} \mathbf{f}$ và $B = D_{\boldsymbol{\mu}} \mathbf{f}$ dọc theo nghiệm. Theo @thm:dep-differentiable nghiệm của nó thuộc lớp $C^1$ theo giá trị ban đầu $(\boldsymbol{\xi}, \boldsymbol{\mu})$. Đạo hàm theo giá trị ban đầu của $\mathbf{m}$ là cột khối bên phải $\begin{bmatrix} Z \\ W \end{bmatrix}$ của nghiệm của phương trình biến phân, với giá trị ban đầu $\begin{bmatrix} 0 \\ I \end{bmatrix}$. Phương trình biến phân cho $W' = 0$, nên $W = I$, và khi đó $Z' = AZ + B$.
 :::
 
-Phương trình @eq:dep-parameter-variational là phương trình biến phân với một số hạng nguồn. Nghiệm của nó, theo phương pháp biến thiên hằng số của Chương 2 trong trường hợp hệ số hằng và của Chương 5 trong trường hợp tổng quát, là một tích phân của nguồn dọc theo nghiệm, được dòng tuyến tính mang về phía trước.
+Phương trình @eq:dep-parameter-variational là phương trình biến phân với một số hạng nguồn.
 
 ::: example ex:dep-secular (Một tần số sai)
 Dao động tử $x'' = -\omega^2 x$ với $x(0) = 1$, $x'(0) = 0$ có nghiệm $x(t; \omega) = \cos \omega t$. Đạo hàm của nó theo $\omega$ là

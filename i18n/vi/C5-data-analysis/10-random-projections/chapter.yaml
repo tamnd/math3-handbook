@@ -1,9 +1,9 @@
 title: "Phép chiếu ngẫu nhiên và bổ đề Johnson-Lindenstrauss"
 budget: 26
-concepts: [random-projection, sub-gaussian-random-variable, johnson-lindenstrauss-lemma, subspace-embedding, sketch-and-solve]
+concepts: [random-projection, sub-gaussian-random-variable, variance-proxy, johnson-lindenstrauss-lemma, subspace-embedding, sketch-and-solve]
 figures: [c5-jll-opening, c5-jll-distortion, c5-jll-pca-vs-random, c5-jll-subgaussian, c5-jll-chi, c5-jll-net, c5-jll-subspace, c5-jll-sketch, c5-jll-neighbours, c5-jll-randomized]
 sources: [alpaydin1998, cortez2009, johnson1984, frankl1988, indyk1998, dasgupta2003, achlioptas2003, ailon2009, sarlos2006, larsen2017, hoeffding1963, halko2011, vershynin2018, blumhopcroftkannan2020]
 source: content/C5-data-analysis/10-random-projections/chapter.yaml
-source_hash: "69f15f03"
+source_hash: "712b72c0"
 translator: agent
 reviewed_by: ""

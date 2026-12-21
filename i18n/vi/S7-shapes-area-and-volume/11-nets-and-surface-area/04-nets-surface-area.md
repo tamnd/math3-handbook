@@ -1,27 +1,25 @@
 ---
 title: "Diện tích toàn phần"
 source: content/S7-shapes-area-and-volume/11-nets-and-surface-area/04-nets-surface-area.md
-source_hash: "3960bc55"
+source_hash: "4d7e713f"
 translator: agent
 reviewed_by: ""
 ---
 
 
-Bạn cần bao nhiêu bìa để làm một cái hộp? Cần bao nhiêu giấy để bọc một món quà? Để trả lời, hãy cộng diện tích của tất cả các mặt. Hình khai triển giúp ích, vì nó cho thấy mỗi mặt đúng một lần.
+Bạn cần bao nhiêu bìa để làm một cái hộp? Cần bao nhiêu giấy để bọc một món quà? Hình khai triển giúp ích, vì nó cho thấy mỗi mặt đúng một lần.
 
 ## Cộng các mặt
 
 **Diện tích toàn phần** của một khối hình là tổng diện tích của tất cả các mặt của nó. Nó là diện tích của hình khai triển của khối hình. Ta đo nó bằng đơn vị vuông, như $\text{cm}^2$ hay $\text{m}^2$, giống như mọi diện tích khác.
 
 ::: example ex:nets-cube-squares (Một khối lập phương có cạnh 3 cm)
-Hãy nhìn @fig:nets-cube-grid. Mỗi mặt của khối lập phương là một hình vuông 3 cm nhân 3 cm, nên nó có diện tích $3 \times 3 = 9\ \text{cm}^2$. Bạn thấy 9 ô vuông nhỏ trên mỗi mặt mà bạn nhìn thấy. Khối lập phương có 6 mặt, nên diện tích toàn phần của nó là $6 \times 9 = 54\ \text{cm}^2$.
+Hãy nhìn @fig:nets-cube-grid. Mỗi mặt của khối lập phương là một hình vuông 3 cm nhân 3 cm, nên nó có diện tích $3 \times 3 = 9\ \text{cm}^2$. Khối lập phương có 6 mặt, nên diện tích toàn phần của nó là $6 \times 9 = 54\ \text{cm}^2$.
 :::
 
 ::: figure fig:nets-cube-grid {fig=s7-nets-cube-grid width=0.4}
 Một khối lập phương có cạnh 3 cm. Mỗi mặt được chia thành 9 ô vuông 1 cm nhân 1 cm.
 :::
-
-Các bước này đúng với mọi khối lập phương. Nếu cạnh là $a$, mỗi mặt có diện tích $a \times a$. Có 6 mặt, nên diện tích toàn phần của một khối lập phương là $6 \times a \times a$.
 
 ## Diện tích toàn phần của một hình hộp
 
@@ -51,7 +49,7 @@ Kim tìm diện tích toàn phần của hình hộp và viết $88\ \text{cm}^3
 
 ## Hình lăng trụ và hình chóp
 
-Với một hình lăng trụ hay một hình chóp, hãy tìm diện tích của từng mặt từ hình khai triển rồi cộng lại. Có những mặt là hình tam giác. Một hình tam giác có diện tích bằng đáy nhân chiều cao chia cho 2 (Chương 7).
+Với một hình lăng trụ hay một hình chóp, hãy tìm diện tích của từng mặt từ hình khai triển rồi cộng lại.
 
 ::: example ex:nets-tent (Cái lều ở @fig:nets-prism-net)
 Mỗi đầu là một hình tam giác có đáy 6 cm và chiều cao 4 cm, nên diện tích của nó là $6 \times 4 \div 2 = 12\ \text{cm}^2$. Hai đầu cho $24\ \text{cm}^2$. Ba hình chữ nhật tạo thành một hình chữ nhật dài 8 cm và rộng 16 cm, tức là $8 \times 16 = 128\ \text{cm}^2$. Diện tích toàn phần là $24 + 128 = 152\ \text{cm}^2$.

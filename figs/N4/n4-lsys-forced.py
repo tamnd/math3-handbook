@@ -45,6 +45,6 @@ H_IN = 2.2
 @figure("n4-lsys-forced", size=(FULL, H_IN), aspect="auto", alt=ALT)
 def forced(c):
     c.view(-1.5, 42, -2.05, 2.3)
-    c.axes(0, 40, -1.9, 2.1, xlabel="t", ylabel="y", xticks=[10, 20, 30], yticks=[-1, 1, 2])
+    c.axes(0, 40, -1.9, 2.1, xlabel="t", ylabel="y", xticks=[10, 20, 30], yticks=[-1, 1, 2], halo=True)
     c.curve(list(zip(TS, SS, strict=True)), color="accent", width=style.VECTOR, dash="dashed")
     c.curve(list(zip(TS, XS[:, 0], strict=True)), color="ink", width=style.VECTOR)

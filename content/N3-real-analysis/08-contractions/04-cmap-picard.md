@@ -64,7 +64,7 @@ The Picard iterates $\varphi_1, \dots, \varphi_5$ of $y' = -2ty$, $y(0) = 1$ on 
 
 ## The local theorem
 
-The Lipschitz condition @eq:cmap-lipschitz for all $y \in \mathbb{R}^n$ is a strong demand. The function $f(t, y) = y^2$ does not satisfy it, and the solution $1/(1 - t)$ of $y' = y^2$, $y(0) = 1$ does not exist on $[0, 1]$. N1 found the right statement: a Lipschitz condition near the initial value gives a solution on a short interval. The weighted norm proves it in a few lines.
+The Lipschitz condition @eq:cmap-lipschitz for all $y \in \mathbb{R}^n$ is a strong demand. The function $f(t, y) = y^2$ does not satisfy it, and the solution $1/(1 - t)$ of $y' = y^2$, $y(0) = 1$ does not exist on $[0, 1]$. N1 found the right statement: a Lipschitz condition near the initial value gives a solution on a short interval.
 
 ::: theorem thm:cmap-picard-local (Local existence and uniqueness)
 Let $\alpha, r > 0$, let $B = \{ y \in \mathbb{R}^n : |y - y_0| \le r \}$, and let $f \colon [a, a + \alpha] \times B \to \mathbb{R}^n$ be continuous. Let $|f| \le M$ on this set for a number $M > 0$, and let $f$ satisfy @eq:cmap-lipschitz for $y, z \in B$. Let $h = \min(\alpha, r/M)$. Then the problem @eq:cmap-ivp has exactly one solution $y$ on $[a, a + h]$ with values in $B$.
@@ -74,11 +74,11 @@ Let $\alpha, r > 0$, let $B = \{ y \in \mathbb{R}^n : |y - y_0| \le r \}$, and l
 Let $F$ be the set of the continuous maps $y \colon [a, a + h] \to B$. A uniform limit of maps into the closed set $B$ has its values in $B$, so $F$ is a closed set of $C([a, a + h], \mathbb{R}^n)$. By @thm:cmpl-closed-subspace it is complete, for $\lVert \cdot \rVert_K$ as well. For $y \in F$, $|\Phi y(t) - y_0| \le M(t - a) \le Mh \le r$, so $\Phi$ maps $F$ into $F$. The estimate in the proof of @thm:cmap-picard-lindelof, with $K = 2L$, shows that $\Phi$ is a contraction of $F$.
 :::
 
-With the substitution $t \mapsto 2a - t$ the theorem gives a solution on $[a - h, a]$ as well. The bound $h \le r/M$ keeps the iterates in $B$, where $f$ is defined: a map with the speed at most $M$ needs the time $r/M$ to leave $B$. For $y' = y^2$, $y(0) = 1$, the choice $\alpha = r = 1$ gives $M = 4$, $L = 4$ and $h = \tfrac14$.
+With the substitution $t \mapsto 2a - t$ the theorem gives a solution on $[a - h, a]$ as well. For $y' = y^2$, $y(0) = 1$, the choice $\alpha = r = 1$ gives $M = 4$, $L = 4$ and $h = \tfrac14$.
 
 ## Picard iteration on a grid
 
-A computer cannot store a function, but it can store its values on a grid, and the trapezoidal rule of N1 integrates them (@thm:trapezoidal-error). The following algorithm runs the Picard iteration on a grid. It stops by the a posteriori bound of @prop:cmap-a-posteriori in the weighted norm.
+A computer cannot store a function, but it can store its values on a grid, and the trapezoidal rule of N1 integrates them (@thm:trapezoidal-error). The following algorithm runs the Picard iteration on a grid, and stops by the a posteriori bound of @prop:cmap-a-posteriori in the weighted norm.
 
 ::: algorithm alg:cmap-picard (Picard iteration on a grid)
 1. given $f$ with a Lipschitz constant $L > 0$ in $y$, an interval $[a, b]$, a value $y_0$, a number $m$ of cells and a tolerance $\tau$
@@ -111,7 +111,7 @@ for i := 1; i <= m; i++ {
 y = z
 ```
 
-For $y' = y$ on $[0, 1]$ with $m = 1000$ cells and $\tau = 10^{-10}$, the program stops after 13 steps, and its value at $1$ differs from $e$ by $2.3 \times 10^{-7}$. For the system $y_1' = y_2$, $y_2' = -y_1$ and for $y' = -2ty$ the tests compare the result with the exact solutions.
+For $y' = y$ on $[0, 1]$ with $m = 1000$ cells and $\tau = 10^{-10}$, the program stops after 13 steps, and its value at $1$ differs from $e$ by $2.3 \times 10^{-7}$.
 
 ::: check chk:cmap-picard
 1. Find a Lipschitz constant in $y$ for $f(t, y) = t \sin y + \cos t$ on $[0, 2] \times \mathbb{R}$. Does $y' = f(t, y)$, $y(0) = 0$ have a solution on $[0, 2]$?

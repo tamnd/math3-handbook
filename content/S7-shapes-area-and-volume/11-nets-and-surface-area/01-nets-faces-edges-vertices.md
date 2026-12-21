@@ -2,7 +2,7 @@
 title: Faces, edges and vertices
 ---
 
-A box, a die and a tent have flat faces. In this section you learn names for the lines and the corners of these solids, and you count them.
+A box, a die and a tent have flat faces.
 
 ## The parts of a solid
 
@@ -48,7 +48,7 @@ Count the faces, vertices and edges of the solids in @fig:nets-solids. Use the d
 | square pyramid | 5 | 5 | 8 |
 | triangular pyramid | 4 | 4 | 6 |
 
-For a prism there is a quick way to count. Let the end of the prism be a polygon with $n$ sides.
+For a prism there is a quick way to count.
 
 ::: proposition prop:nets-prism (The parts of a prism)
 A prism whose ends have $n$ sides has $n + 2$ faces, $2 \times n$ vertices and $3 \times n$ edges.
@@ -64,7 +64,7 @@ For the hexagonal prism, $n = 6$. It has $6 + 2 = 8$ faces, 12 vertices and 18 e
 
 Take the number of faces in a row of the table. Add the number of vertices, and take away the number of edges. For the cube, $6 + 8 - 12 = 2$. For the square pyramid, $5 + 5 - 8 = 2$. Try the other rows. You get 2 every time.
 
-This is true for every solid with flat faces and no holes. The mathematician Leonhard Euler wrote about it in 1750, and it is called Euler's formula [@richeson2008]. We do not prove it in this book, but you can use it to check a count. If you count the parts of a solid and the answer is not 2, count again.
+This is true for every solid with flat faces and no holes. It is called Euler's formula [@richeson2008]. We do not prove it in this book, but you can use it to check a count.
 
 ::: check chk:nets-parts
 1. How many faces, vertices and edges does a triangular prism have? Check your answer with Euler's formula.

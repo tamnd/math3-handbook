@@ -75,13 +75,13 @@ def plot(c):
     for C in (CU, CV):
         c.region(np.stack([C[0] + RAD * np.cos(t), C[1] + RAD * np.sin(t)], axis=1), color="accent", k=0.92)
         c.circle(C, RAD, color="muted", width=0.6)
-    c.label(CU + (-0.95, 0.85), "U", pos="center")
-    c.label(CV + (0.95, 0.85), "V", pos="center")
+    c.label(CU + RAD * np.array((-0.7071, 0.7071)), "U", pos="above left")
+    c.label(CV + RAD * np.array((0.7071, 0.7071)), "V", pos="above right")
     for name, pts in PIECES:
         c.curve(pts, color="accent" if name == "U" else "ink", width=1.2)
         k = len(pts) // 2
         c.arrow(pts[k], pts[k + 1], color="accent" if name == "U" else "ink", width=1.2)
     for i in range(3):
         c.path(g_path(i), color="muted", width=0.7, dash="dashed")
-        c.point(F[i], f"f(s_{i + 1})", pos=("above right", "below left", "right")[i], r=1.8, size="footnotesize")
-    c.point(X0, "x_0", pos="below", r=1.8, size="footnotesize")
+        c.point(F[i], f"f(s_{i + 1})", pos=("above right", "below left", "right")[i], r=1.8, size="footnotesize", halo=True)
+    c.point(X0, "x_0", pos="below", r=1.8, size="footnotesize", halo=True)

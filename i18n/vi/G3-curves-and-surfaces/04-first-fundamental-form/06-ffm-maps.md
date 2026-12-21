@@ -1,7 +1,7 @@
 ---
 title: "Bản đồ Trái Đất"
 source: content/G3-curves-and-surfaces/04-first-fundamental-form/06-ffm-maps.md
-source_hash: "15c1d0d0"
+source_hash: "241a82f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ Một bản đồ là một ánh xạ từ một tập mở của mặt phẳng 
 
 ::: definition def:ffm-isothermal (Tọa độ đẳng nhiệt)
 Một tham số hóa $\mathbf{x} \colon U \to S$ có **tọa độ đẳng nhiệt** nếu $E = G$ và $F = 0$ trên $U$.
+:::
+
+::: lean def:ffm-isothermal
 :::
 
 Theo @thm:ffm-conformal-criterion, với bản đồ $(u, v, 0)$ của mặt phẳng, các tọa độ của $\mathbf{x}$ là đẳng nhiệt đúng khi $\mathbf{x}^{-1}$ là một ánh xạ bảo giác từ $\mathbf{x}(U)$ lên $U$. Bản đồ chiếu nổi, mặt dây xích và mặt đinh ốc của @ex:ffm-catenoid có tọa độ đẳng nhiệt. Trên mặt cầu, các tọa độ Mercator $(\theta, \psi)$ với $\varphi = 2\arctan e^{\psi} - \pi/2$ là đẳng nhiệt, với $E = G = \cos^2\varphi$. Kinh độ và vĩ độ thì không.

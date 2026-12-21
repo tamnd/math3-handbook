@@ -90,11 +90,11 @@ def plot(c):
         c.point(screen(p(t)), r=1.6, hollow=True, color="accent")
     for k in (0, 1, 2):
         c.segment(screen(h(k)), screen(X0), color="muted", width=0.4, dash="dashed")
-        c.point(screen(h(k)), str(k), pos="right", r=1.6)
+        c.point(screen(h(k)), str(k), pos="right", r=1.6, halo=True)
     c.point(screen(X0), "x_0", pos="below right", r=1.6)
     c.label(screen(p((U0 + U1) / 2)), "U", pos="below", color="accent")
     c.label(screen(h(T1)), "\\mathbb{R}", pos="above")
-    c.label(screen(h(0.5)), "\\tilde{\\omega}_1", pos="left")
+    c.label(screen(h(0.5)), "\\tilde{\\omega}_1", pos="left", halo=True)
     c.label(screen(p(0.5)), "S^1", pos="left")
     left = np.array([-0.85, 0.0])
     c.arrow(screen(h(0.5)) + left, screen(p(0.5)) + left + np.array([0, 0.3]), width=0.7, label="p", pos="left",

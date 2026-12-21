@@ -1,7 +1,7 @@
 ---
 title: Độ cong và độ xoắn với một tham số bất kỳ
 source: content/G3-curves-and-surfaces/01-space-curves/01-scv-any-parameter.md
-source_hash: "786bfada"
+source_hash: "16739c05"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $$ \boldsymbol{\gamma}'' = v'\mathbf{T} + v\mathbf{T}' = v'\mathbf{T} + v^2\kapp
 Vậy $\boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' = vv'\,\mathbf{T} \times \mathbf{T} + v^3\kappa\,\mathbf{T} \times \mathbf{N} = v^3\kappa\mathbf{B}$, vì $\mathbf{T} \times \mathbf{T} = \mathbf{0}$. Vectơ này bằng $\mathbf{0}$ đúng khi $\kappa = 0$, và nếu không thì độ dài của nó là $v^3\kappa$ và hướng của nó là $\mathbf{B}$. Điều đó cho $\kappa$, $\mathbf{B}$, và $\mathbf{N} = \mathbf{B} \times \mathbf{T}$, vì $\mathbf{T}, \mathbf{N}, \mathbf{B}$ là một cơ sở trực chuẩn dương. Ta lấy đạo hàm thêm một lần và lại dùng @eq:scv-frenet-t:
 $$ \boldsymbol{\gamma}''' = (v'' - v^3\kappa^2)\mathbf{T} + \big(v v'\kappa + (v^2\kappa)'\big)\mathbf{N} + v^3\kappa\tau\,\mathbf{B} . $$
 Định thức với các cột $\boldsymbol{\gamma}', \boldsymbol{\gamma}'', \boldsymbol{\gamma}'''$ là tích hỗn tạp $(\boldsymbol{\gamma}' \times \boldsymbol{\gamma}'') \cdot \boldsymbol{\gamma}'''$ (@prop:triple-product). Chỉ phần $\mathbf{B}$ của $\boldsymbol{\gamma}'''$ được tính, và tích bằng $v^3\kappa \cdot v^3\kappa\tau = v^6\kappa^2\tau$. Chia cho $\lVert \boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' \rVert^2 = v^6\kappa^2$ ta được $\tau$.
+:::
+
+::: lean thm:scv-any-parameter
 :::
 
 Chứng minh cũng giải thích hình dạng của các công thức. Vận tốc hướng dọc theo $\mathbf{T}$. Gia tốc $\boldsymbol{\gamma}''$ có một phần tiếp tuyến $v'\mathbf{T}$, chỉ làm thay đổi tốc độ, và một phần pháp tuyến $v^2\kappa\mathbf{N}$, là gia tốc hướng tâm của một chiếc ô tô đi qua một khúc cua bán kính $1/\kappa$ với tốc độ $v$. Mặt phẳng của $\boldsymbol{\gamma}'$ và $\boldsymbol{\gamma}''$ là mặt phẳng mà đường cong uốn trong đó, và chỉ đạo hàm cấp ba mới có thể rời khỏi nó.
@@ -63,6 +66,9 @@ Các con số trong những ví dụ này là những gì chương trình của 
 1. Đặt $v = \lVert \mathbf{d}_1 \rVert$ và $\mathbf{c} = \mathbf{d}_1 \times \mathbf{d}_2$. Nếu $v \le \varepsilon$ hoặc $\lVert \mathbf{c} \rVert \le \varepsilon v^2$, dừng lại: hệ khung không xác định tại $t$.
 2. Đặt $\mathbf{T} = \mathbf{d}_1/v$, $\mathbf{B} = \mathbf{c}/\lVert \mathbf{c} \rVert$ và $\mathbf{N} = \mathbf{B} \times \mathbf{T}$.
 3. Đặt $\kappa = \lVert \mathbf{c} \rVert/v^3$ và $\tau = (\mathbf{c} \cdot \mathbf{d}_3)/\lVert \mathbf{c} \rVert^2$, và trả về $\mathbf{T}, \mathbf{N}, \mathbf{B}, \kappa, \tau$.
+:::
+
+::: lean alg:scv-frame
 :::
 
 ```go file=examples/G3/frenet/frenet.go region=frame

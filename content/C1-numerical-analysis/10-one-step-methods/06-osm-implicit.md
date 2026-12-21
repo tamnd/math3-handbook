@@ -16,8 +16,6 @@ In both, $y_{n + 1}$ is defined as the solution of the equation.
 
 The implicit Euler method is also called the backward Euler method. The trapezoidal method applies the [[trapezoidal-rule|trapezoidal rule]] to $\int_{t_n}^{t_{n + 1}} f(t, y(t)) \, dt$; Heun's method is the explicit method that replaces $y_{n + 1}$ on the right by an Euler step. Both methods are Runge-Kutta methods. The implicit Euler method has $s = 1$, $a_{11} = 1$, $b_1 = c_1 = 1$. The trapezoidal method has $c = (0, 1)$, $a_{21} = a_{22} = \frac{1}{2}$, $a_{11} = a_{12} = 0$ and $b = (\frac{1}{2}, \frac{1}{2})$.
 
-First, the equations have solutions.
-
 ::: proposition prop:osm-implicit-solvable (The implicit equation has a solution)
 Let $f$ satisfy the Lipschitz condition @eq:osm-lipschitz with the constant $L$, and let $\theta \in \{ \frac{1}{2}, 1 \}$ and $g \in \mathbb{R}^{n}$. If $\theta h L < 1$, the equation
 $$ z = y_n + h \theta f(t_{n + 1}, z) + g $$ {#eq:osm-stage-equation}
@@ -40,11 +38,11 @@ $$ y(t_{n + 1}) = y(t_n) + \tfrac{1}{2} h \big( f(t_n, y(t_n)) + f(t_{n + 1}, y(
 Subtract the equation for $w$: $\tau_{n + 1} = \frac{1}{2} h \big( f(t_{n + 1}, y(t_{n + 1})) - f(t_{n + 1}, w) \big) + \delta$. So $\lvert \tau_{n + 1} \rvert \le \frac{1}{2} h L \lvert \tau_{n + 1} \rvert + \lvert \delta \rvert$, and with $\frac{1}{2} h L \le \frac{1}{4}$ we get $\lvert \tau_{n + 1} \rvert \le \frac{4}{3} \lvert \delta \rvert = O(h^{3})$. For the implicit Euler method the same argument with the rectangle rule at the right end, whose error is at most $\frac{1}{2} h^{2} \max \lvert y'' \rvert$, gives $\lvert \tau_{n + 1} \rvert \le 2 \cdot \frac{1}{2} h^{2} \max \lvert y'' \rvert$.
 :::
 
-The increment functions are Lipschitz too: for the implicit Euler method, $\Lambda = L / (1 - hL)$ (@exr:osm-implicit-newton). So @thm:osm-convergence applies, and the global errors are $O(h)$ and $O(h^{2})$. @fig:osm-order-check measured these orders. On the oscillator, the trapezoidal method keeps the energy exactly, as @sec:osm-long-time shows.
+The increment functions are Lipschitz too: for the implicit Euler method, $\Lambda = L / (1 - hL)$ (@exr:osm-implicit-newton). So @thm:osm-convergence applies, and the global errors are $O(h)$ and $O(h^{2})$. On the oscillator, the trapezoidal method keeps the energy exactly, as @sec:osm-long-time shows.
 
 ## Fixed point iteration or Newton's method
 
-@prop:osm-implicit-solvable suggests solving the equation by fixed point iteration. Each iteration costs one evaluation of $f$, and it gains a factor $\theta h L$. This works when $hL$ is small. But then an explicit method would do as well, and the implicit method has no advantage. The implicit methods pay off when $hL$ is large, and then the fixed point iteration diverges.
+@prop:osm-implicit-solvable suggests solving the equation by fixed point iteration. Each iteration costs one evaluation of $f$, and it gains a factor $\theta h L$. This works when $hL$ is small. But then an explicit method would do as well. The implicit methods pay off when $hL$ is large, and then the fixed point iteration diverges.
 
 [[newton-method-systems|Newton's method]] (@def:nle-newton-system) does not need $hL < 1$. For $G(z) = z - y_n - h \theta f(t_{n + 1}, z) - g$ the Jacobian matrix is $I - h \theta J$, with $J = \partial f / \partial y$ at $(t_{n + 1}, z)$, and each iteration solves
 $$ (I - h \theta J) \, d = -G(z^{(k)}) , \qquad z^{(k + 1)} = z^{(k)} + d . $$ {#eq:osm-newton}
@@ -100,7 +98,7 @@ The solution is drawn to a curve close to $\cos t$ within a time of about $1/50$
 The equation $y' = -50 (y - \cos t)$, $y(0) = 0$, whose solutions are drawn to $\cos t$ (grey). (a) Euler's method with $h = 0.03$ (accent), which oscillates and settles, and with $h = 0.042$ (black), which oscillates with a growing amplitude. (b) The implicit Euler method with $h = 0.1$ and $h = 0.3$: both follow the solution, with an error that shrinks as $h$ does.
 :::
 
-The fixed point iteration fails on the same problem. With $h = 0.1$ we have $hL = 5$, and the tests of the Go program find that the iteration grows past $10^{10}$ in 30 iterations. With $h = 0.01$, $hL = 0.5$, it converges, but then explicit Euler with this step is stable too. Newton's method solves each step of @eq:osm-stiff-example in one iteration, since $f$ is affine in $y$.
+The fixed point iteration fails on the same problem. With $h = 0.1$ we have $hL = 5$. With $h = 0.01$, $hL = 0.5$, it converges, but then explicit Euler with this step is stable too.
 
 A problem like this, where the stability of explicit methods asks for a much smaller step than the accuracy, is called stiff. The large Lipschitz constant comes from a fast decay, not from fast change of the solution. Chapter 12 makes this precise and shows which methods stay stable for all steps.
 

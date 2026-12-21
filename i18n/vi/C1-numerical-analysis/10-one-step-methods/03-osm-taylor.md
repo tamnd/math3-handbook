@@ -1,7 +1,7 @@
 ---
 title: Phương pháp Taylor
 source: content/C1-numerical-analysis/10-one-step-methods/03-osm-taylor.md
-source_hash: "2b75a1bb"
+source_hash: "af3d18a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,8 +20,6 @@ Khi đó $y^{(k + 1)}(t) = f^{[k]}(t, y(t))$, theo quy nạp và quy tắc dây 
 **Phương pháp Taylor** bậc $p$ là phương pháp một bước với
 $$ \Phi(t, y; h) = \sum_{k = 1}^{p} \frac{h^{k - 1}}{k!} f^{[k - 1]}(t, y) , \qquad y_{n + 1} = y_n + h f(t_n, y_n) + \frac{h^{2}}{2} f^{[1]}(t_n, y_n) + \dots + \frac{h^{p}}{p!} f^{[p - 1]}(t_n, y_n) . $$ {#eq:osm-taylor}
 :::
-
-Với $p = 1$, đó là phương pháp Euler.
 
 ::: proposition prop:osm-taylor-order (Bậc của phương pháp Taylor)
 Nếu $f$ có các đạo hàm riêng liên tục mọi cấp đến $p$ trên $[t_0, T] \times \mathbb{R}^{n}$, thì phương pháp Taylor bậc $p$ có bậc $p$.
@@ -43,9 +41,9 @@ Với phương trình vô hướng, đạo hàm tiếp theo đã dài:
 $$ f^{[2]} = f_{tt} + 2 f_{ty} f + f_{yy} f^{2} + f_y (f_t + f_y f) . $$
 Số số hạng tăng nhanh theo $k$, và với một hệ, mỗi số hạng là một vectơ được dựng từ các ma trận Jacobi và các tenxơ đạo hàm cấp cao của $f$. Vì vậy một chương trình cho phương pháp Taylor bậc cao cần mã cho các đạo hàm này. Nó không làm việc được với một hộp đen chỉ trả về $f(t, y)$, mà đó lại là thứ phần lớn các chương trình cung cấp.
 
-Có một cách tránh các công thức. [Vi phân tự động]{.idx} tính các hệ số Taylor của $y(t_n + s) = \sum_{k} a_k s^{k}$ trực tiếp từ chương trình tính $f$, bằng các quy tắc cho tổng, tích và các hàm thông dụng [@griewank2008]. Với $y' = y^{2}$, quy tắc cho tích cho
+[Vi phân tự động]{.idx} tính các hệ số Taylor của $y(t_n + s) = \sum_{k} a_k s^{k}$ trực tiếp từ chương trình tính $f$, bằng các quy tắc cho tổng, tích và các hàm thông dụng [@griewank2008]. Với $y' = y^{2}$, quy tắc cho tích cho
 $$ (k + 1) \, a_{k + 1} = \sum_{j = 0}^{k} a_j a_{k - j} , \qquad a_0 = y_n , $$
-nên các hệ số đến bậc $p$ tốn $O(p^{2})$ phép toán, và không cần công thức nào cho $f^{[k]}$. Các phương pháp Taylor bậc 20 hoặc 30 tính theo cách này được dùng ở nơi cần độ chính xác cao, chẳng hạn cho các quỹ đạo dài trong cơ học thiên thể, và trong các phương pháp khoảng để chứng minh các cận cho nghiệm. Với phần lớn các bài toán, các phương pháp Runge-Kutta của mục tiếp theo đạt bậc cao chỉ với các giá trị của $f$.
+nên các hệ số đến bậc $p$ tốn $O(p^{2})$ phép toán, và không cần công thức nào cho $f^{[k]}$. Các phương pháp Taylor bậc 20 hoặc 30 tính theo cách này được dùng ở nơi cần độ chính xác cao, chẳng hạn cho các quỹ đạo dài trong cơ học thiên thể, và trong các phương pháp khoảng để chứng minh các cận cho nghiệm.
 
 ::: check chk:osm-taylor
 1. Viết phương pháp Taylor bậc 2 cho $y' = -y + t$.

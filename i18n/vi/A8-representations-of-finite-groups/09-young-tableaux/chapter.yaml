@@ -1,0 +1,9 @@
+title: "Bảng Young và môđun Specht"
+budget: 30
+concepts: [young-tableau, standard-young-tableau, polytabloid, specht-module, garnir-relation, branching-rule, kostka-number, young-rule, hook-length, hook-length-formula, border-strip, murnaghan-nakayama-rule]
+figures: [a8-ytab-opening, a8-ytab-polytabloid, a8-ytab-dominance-tabloids, a8-ytab-garnir, a8-ytab-branching, a8-ytab-hooks, a8-ytab-hook-walk, a8-ytab-border-strips, a8-ytab-mn, a8-ytab-limit-shape]
+sources: [young1901, frobenius1900, specht1935, garnir1950, james1978, frame1954, greenenijenhuiswilf1979, murnaghan1937, nakayama1940, vershik1977, logan1977, okounkovvershik1996, sagan2001, fultonharris1991, mathlib2026]
+source: content/A8-representations-of-finite-groups/09-young-tableaux/chapter.yaml
+source_hash: "13619b2c"
+translator: agent
+reviewed_by: ""

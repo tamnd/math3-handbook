@@ -8,7 +8,7 @@ title: Lloyd's algorithm
 **Lloyd's algorithm** starts from centres $M = (m_1, \dots, m_k)$ and repeats two steps. The assignment step puts each point in the cluster of a nearest centre. A point keeps its old label when its old centre is among the nearest ones, and otherwise it takes the least index of a nearest centre. The update step moves each centre to the mean of its cluster, and the centre of an empty cluster stays where it is. The algorithm stops when an assignment step changes no label.
 :::
 
-The rule for ties matters for the proof below: a point changes its cluster only when another centre is strictly nearer. The centre of an empty cluster stays, so it can win points back at a later step.
+The rule for ties matters for the proof below: a point changes its cluster only when another centre is strictly nearer.
 
 ::: algorithm alg:kmc-lloyd (Lloyd's algorithm)
 1. $\ell \leftarrow$ the labels of the Voronoi partition of the points for $M$ (@def:kmc-voronoi)
@@ -19,7 +19,7 @@ The rule for ties matters for the proof below: a point changes its cluster only 
 6. | $\ell \leftarrow \ell'$
 :::
 
-Each step costs $O(nkp)$ operations, for the $nk$ distances in the assignment step. The function `Lloyd` of the package `cluster` does lines 1 to 6. It records the objective after each update step, and it stops after a given number of steps if the labels still move.
+Each step costs $O(nkp)$ operations, for the $nk$ distances in the assignment step. The function `Lloyd` of the package `cluster` does lines 1 to 6.
 
 ```go file=examples/C5/cluster/kmeans.go region=kmc-lloyd
 M = M0
@@ -69,7 +69,7 @@ $$ \varphi(M') = W(\mathcal{C}) + \sum_{j : C_j \ne \emptyset} |C_j| \, \lVert m
 If no cluster is empty, the sum is positive for $M' \ne M$.
 :::
 
-The bound $k^n$ is far too large. On @fig:kmc-lloyd the algorithm stops after four steps. The test `TestLloydNeverIncreases` checks part 1 on the penguins and on simulated data.
+The bound $k^n$ is far too large. On @fig:kmc-lloyd the algorithm stops after four steps.
 
 The theorem says nothing about the quality of the stop. The final partition is a fixed point of the two steps: each cluster lies in the Voronoi cell of its own mean. Many partitions have this property. Part 3 needs its assumption. A point at the same distance from two centres can be moved to the other one at no cost, and a small move of that centre then lowers $\varphi$ (@exr:kmc-lloyd-ties).
 
@@ -81,7 +81,7 @@ The theorem says nothing about the quality of the stop. The final partition is a
 Lloyd's algorithm on 100 points, 25 around each corner of the rectangle with the corners $(0, 0)$ and $(6, 5)$. Left: from the start $(0, -0.5)$, $(0, 0.5)$, $(0, 5)$, $(6, 2.5)$ the algorithm stops after one step at $W = 377.35$. Two centres split the lower left group, and one cluster holds both right groups (grey squares). Right: one cluster for each group, with $W = 76.67$, the least value that any run finds. Large dots are the final centres.
 :::
 
-The cure is to start again. From 200 starts at $k$ distinct points chosen uniformly from the data, 133 runs reach the four groups, with $W = 76.67$. The other 67 stop between 364.21 and 529.88. The function `KMeans` runs the algorithm from several starts and keeps the run with the least $W$. If each run fails with the probability $67/200$, independently, then ten runs all fail with the probability $(67/200)^{10} \approx 1.8 \cdot 10^{-5}$. The test `TestLloydRuns` checks these counts and the numbers of @fig:kmc-lloyd.
+The cure is to start again. From 200 starts at $k$ distinct points chosen uniformly from the data, 133 runs reach the four groups, with $W = 76.67$. The other 67 stop between 364.21 and 529.88. The function `KMeans` runs the algorithm from several starts and keeps the run with the least $W$. If each run fails with the probability $67/200$, independently, then ten runs all fail with the probability $(67/200)^{10} \approx 1.8 \cdot 10^{-5}$.
 
 Restarts work when a good run is common. With many clusters of different sizes, a uniform start often puts two centres in one large group and none in a small one, and then most runs fail. @sec:kmc-plusplus chooses the start with more care.
 

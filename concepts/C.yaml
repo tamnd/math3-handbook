@@ -3751,6 +3751,12 @@
     vi: [dưới Gauss]
   home: C5/10-random-projections/02-jll-subgaussian
   prerequisites: [moment-generating-function, random-variable, normal-distribution]
+- id: variance-proxy
+  term:
+    en: variance proxy
+    vi: phương sai đại diện
+  home: C5/10-random-projections/02-jll-subgaussian
+  prerequisites: [sub-gaussian-random-variable, moment-generating-function, variance]
 - id: johnson-lindenstrauss-lemma
   term:
     en: Johnson-Lindenstrauss lemma
@@ -3870,6 +3876,7 @@
     vi: chuẩn hạt nhân
   forms:
     en: [trace norm, nuclear norms]
+    vi: [chuẩn vết]
   home: C5/12-matrix-completion/02-mcp-nuclear
   prerequisites: [schatten-norm, singular-value]
 - id: singular-value-thresholding
@@ -3878,6 +3885,7 @@
     vi: ngưỡng hóa giá trị kỳ dị
   forms:
     en: [SVT]
+    vi: [SVT]
   home: C5/12-matrix-completion/03-mcp-svt
   prerequisites: [nuclear-norm, proximal-operator, soft-thresholding]
 - id: sampling-operator
@@ -3892,6 +3900,7 @@
     vi: tính phi kết hợp
   forms:
     en: [incoherent]
+    vi: [phi kết hợp]
   home: C5/12-matrix-completion/04-mcp-problem
   prerequisites: [orthogonal-projection, singular-value]
 - id: soft-impute
@@ -3906,6 +3915,7 @@
     vi: bình phương tối thiểu luân phiên
   forms:
     en: [ALS]
+    vi: [ALS]
   home: C5/12-matrix-completion/06-mcp-als
   prerequisites: [ridge-regression, sampling-operator]
 - id: robust-pca
@@ -3914,6 +3924,7 @@
     vi: phân tích thành phần chính bền vững
   forms:
     en: [robust PCA]
+    vi: [PCA bền vững]
   home: C5/12-matrix-completion/07-mcp-beyond
   prerequisites: [nuclear-norm, principal-direction, admm]
 - id: effective-degrees-of-freedom
@@ -3958,3 +3969,173 @@
     vi: lưới đàn hồi
   home: C5/04-ridge-lasso/07-rgl-recovery
   prerequisites: [lasso, ridge-regression, soft-thresholding]
+# C5 Data Analysis, Chapter 5
+- id: confusion-matrix
+  term:
+    en: confusion matrix
+    vi: ma trận nhầm lẫn
+  forms:
+    en: [confusion matrices]
+  home: C5/05-classification/01-clf-opening
+  prerequisites: [false-positive]
+- id: bayes-classifier
+  term:
+    en: Bayes classifier
+    vi: bộ phân loại Bayes
+  forms:
+    en: [Bayes error]
+    vi: [sai số Bayes]
+  home: C5/05-classification/02-clf-bayes
+  prerequisites: [conditional-probability, bayes-risk, loss-function]
+- id: linear-discriminant-analysis
+  term:
+    en: linear discriminant analysis
+    vi: phân tích biệt thức tuyến tính
+  forms:
+    en: [LDA]
+    vi: [LDA]
+  home: C5/05-classification/03-clf-lda
+  prerequisites: [bayes-classifier, multivariate-normal-distribution, sample-covariance, mahalanobis-distance]
+- id: quadratic-discriminant-analysis
+  term:
+    en: quadratic discriminant analysis
+    vi: phân tích biệt thức bậc hai
+  forms:
+    en: [QDA]
+    vi: [QDA]
+  home: C5/05-classification/03-clf-lda
+  prerequisites: [bayes-classifier, multivariate-normal-distribution, sample-covariance]
+- id: fisher-discriminant
+  term:
+    en: Fisher's linear discriminant
+    vi: biệt thức tuyến tính Fisher
+  forms:
+    en: [Fisher's discriminant, discriminant coordinates]
+  home: C5/05-classification/03-clf-lda
+  prerequisites: [rayleigh-quotient, cholesky-factorization, eigenvalue]
+- id: logistic-regression-model
+  term:
+    en: logistic regression model
+    vi: mô hình hồi quy logistic
+  forms:
+    en: [logistic regression models, logistic model]
+    vi: [mô hình logistic]
+  home: C5/05-classification/04-clf-logistic
+  prerequisites: [logistic-function, maximum-likelihood-estimator, log-likelihood, odds-school]
+- id: softmax-function
+  term:
+    en: softmax function
+    vi: hàm softmax
+  forms:
+    en: [softmax]
+    vi: [softmax]
+  home: C5/05-classification/05-clf-irls
+  prerequisites: [log-sum-exp]
+- id: multinomial-logistic-model
+  term:
+    en: multinomial logistic model
+    vi: mô hình logistic đa thức
+  forms:
+    en: [multinomial logistic regression]
+    vi: [hồi quy logistic đa thức]
+  home: C5/05-classification/05-clf-irls
+  prerequisites: [softmax-function, logistic-regression-model]
+- id: k-nearest-neighbour-classifier
+  term:
+    en: k-nearest neighbour classifier
+    vi: bộ phân loại k láng giềng gần nhất
+  forms:
+    en: [k-NN, nearest neighbour rule]
+    vi: [k-NN]
+  home: C5/05-classification/06-clf-knn
+  prerequisites: [euclidean-distance, bayes-classifier]
+- id: roc-curve
+  term:
+    en: ROC curve
+    vi: đường cong ROC
+  forms:
+    en: [ROC curves, AUC, area under the ROC curve]
+    vi: [AUC, diện tích dưới đường cong ROC]
+  home: C5/05-classification/07-clf-roc
+  prerequisites: [test-sensitivity, test-specificity, false-positive]
+- id: training-error
+  term:
+    en: training error
+    vi: sai số huấn luyện
+  home: C5/06-model-selection/01-msel-opening
+  prerequisites: [mean-squared-error, estimator]
+- id: test-error
+  term:
+    en: test error
+    vi: sai số kiểm tra
+  forms:
+    en: [generalization error]
+    vi: [sai số tổng quát hóa]
+  home: C5/06-model-selection/01-msel-opening
+  prerequisites: [mean-squared-error, expectation, training-error]
+- id: overfitting
+  term:
+    en: overfitting
+    vi: quá khớp
+  home: C5/06-model-selection/01-msel-opening
+  prerequisites: [training-error, test-error]
+- id: bias-variance-decomposition
+  term:
+    en: bias-variance decomposition
+    vi: phân tích độ chệch và phương sai
+  home: C5/06-model-selection/02-msel-bias-variance
+  prerequisites: [test-error, variance, expectation, mean-squared-error]
+- id: optimism-of-training-error
+  term:
+    en: optimism of the training error
+    vi: độ lạc quan của sai số huấn luyện
+  home: C5/06-model-selection/03-msel-optimism
+  prerequisites: [training-error, test-error, hat-matrix, trace]
+- id: mallows-cp
+  term:
+    en: Mallows's Cp
+    vi: tiêu chuẩn Cp của Mallows
+  forms:
+    en: [Cp]
+    vi: [Cp]
+  home: C5/06-model-selection/03-msel-optimism
+  prerequisites: [optimism-of-training-error, effective-degrees-of-freedom]
+- id: akaike-information-criterion
+  term:
+    en: Akaike information criterion
+    vi: tiêu chuẩn thông tin Akaike
+  forms:
+    en: [AIC]
+    vi: [AIC]
+  home: C5/06-model-selection/04-msel-criteria
+  prerequisites: [log-likelihood, maximum-likelihood-estimator, kullback-leibler-divergence]
+- id: bayesian-information-criterion
+  term:
+    en: Bayesian information criterion
+    vi: tiêu chuẩn thông tin Bayes
+  forms:
+    en: [BIC, Schwarz criterion]
+    vi: [BIC]
+  home: C5/06-model-selection/04-msel-criteria
+  prerequisites: [log-likelihood, maximum-likelihood-estimator, akaike-information-criterion]
+- id: k-fold-cross-validation
+  term:
+    en: k-fold cross-validation
+    vi: kiểm định chéo k phần
+  home: C5/06-model-selection/05-msel-cv
+  prerequisites: [cross-validation, test-error]
+- id: generalized-cross-validation
+  term:
+    en: generalized cross-validation
+    vi: kiểm định chéo tổng quát hóa
+  forms:
+    en: [GCV]
+    vi: [GCV]
+  home: C5/06-model-selection/05-msel-cv
+  prerequisites: [cross-validation, hat-matrix, trace, ridge-regression]
+- id: nested-cross-validation
+  term:
+    en: nested cross-validation
+    vi: kiểm định chéo lồng nhau
+  home: C5/06-model-selection/06-msel-pitfalls
+  prerequisites: [k-fold-cross-validation]

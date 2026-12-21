@@ -1,7 +1,7 @@
 ---
 title: Đổi tham số
 source: content/G3-curves-and-surfaces/03-regular-surfaces/03-rsf-change-of-parameters.md
-source_hash: "af9e55d6"
+source_hash: "742e7951"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,10 +62,16 @@ Khi đó $\mathbf{x}(U_1) = \mathbf{y}(V_1)$, là tập mở trong $S$ vì $\mat
 Cho $A$ là một tập mở của một mặt chính quy $S$. Một hàm $f \colon A \to \mathbb{R}$ là một **hàm trơn trên mặt** khi với mỗi bản đồ $\mathbf{x} \colon U \to S$, hàm $f \circ \mathbf{x}$ trơn trên tập mở $\mathbf{x}^{-1}(A)$.
 :::
 
+::: lean def:rsf-smooth-function
+:::
+
 Theo @thm:rsf-change-of-parameters, chỉ cần kiểm tra một bản đồ quanh mỗi điểm: nếu $\mathbf{y}$ là một bản đồ khác thì $f \circ \mathbf{y} = (f \circ \mathbf{x}) \circ \mathbf{h}$ gần điểm đó, là hợp của các ánh xạ trơn. Nếu $f$ là thu hẹp lên $A$ của một hàm trơn $\tilde f$ trên một tập mở của $\mathbb{R}^3$ thì $f \circ \mathbf{x} = \tilde f \circ \mathbf{x}$ trơn. Vậy các hàm tọa độ $x$, $y$, $z$, độ cao và khoảng cách từ một điểm nằm ngoài $S$ là các hàm trơn trên $S$. Ngược lại, @lem:rsf-smooth-inverse cho thấy một hàm trơn $f$ gần mỗi điểm là thu hẹp của hàm trơn $(f \circ \mathbf{x}) \circ \mathbf{G}$.
 
 ::: definition def:rsf-smooth-map (Ánh xạ trơn giữa các mặt)
 Cho $S_1$ và $S_2$ là các mặt chính quy và $A$ mở trong $S_1$. Một ánh xạ liên tục $\boldsymbol{\varphi} \colon A \to S_2$ là một **ánh xạ trơn giữa các mặt** khi với mỗi bản đồ $\mathbf{x}$ của $S_1$ và mỗi bản đồ $\mathbf{y}$ của $S_2$, ánh xạ $\mathbf{y}^{-1} \circ \boldsymbol{\varphi} \circ \mathbf{x}$ trơn ở nơi nó được xác định. Nó là một **vi phôi giữa các mặt** khi nó là một song ánh từ $A$ lên một tập mở của $S_2$ và nghịch đảo của nó cũng trơn.
+:::
+
+::: lean def:rsf-smooth-map
 :::
 
 Ánh xạ $\mathbf{y}^{-1} \circ \boldsymbol{\varphi} \circ \mathbf{x}$ là [biểu diễn địa phương]{.idx} của $\boldsymbol{\varphi}$. Nó được xác định trên một tập mở của $\mathbb{R}^2$, vì $\boldsymbol{\varphi}$ liên tục. Một lần nữa, chỉ cần một cặp bản đồ quanh mỗi điểm. Như với hàm, cho $\boldsymbol{\Phi}$ là một ánh xạ trơn từ một tập mở của $\mathbb{R}^3$ vào $\mathbb{R}^3$ ánh xạ $S_1$ vào $S_2$. Thu hẹp của nó lên $S_1$ là trơn, vì gần mỗi điểm $\mathbf{y}^{-1} \circ \boldsymbol{\Phi} \circ \mathbf{x} = \mathbf{G} \circ \boldsymbol{\Phi} \circ \mathbf{x}$.

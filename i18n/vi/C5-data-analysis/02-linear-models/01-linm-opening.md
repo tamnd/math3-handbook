@@ -1,7 +1,7 @@
 ---
 title: "Nhiên liệu và khối lượng"
 source: content/C5-data-analysis/02-linear-models/01-linm-opening.md
-source_hash: "2c8d7de6"
+source_hash: "37036d8b"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,8 +37,6 @@ $$ \hat y = 45.640 - 5.794\, \text{weight} - 0.0473\, \text{hp} , \qquad \mathrm
 Hệ số của khối lượng đổi từ $-7.65$ thành $-5.79$ khi mã lực được đưa vào, vì xe nặng có động cơ lớn. Trong @eq:linm-two, hệ số đó so sánh các xe có cùng mã lực.
 
 ## Những gì đường thẳng bỏ sót
-
-Mỗi mục tiếp theo xét một điểm.
 
 - Mô hình khớp phải được tính tốt, và hệ phương trình chuẩn bình phương số điều kiện (@sec:linm-computing).
 - Đám mây điểm bị cong, và các đường cong là mô hình tuyến tính trong một cơ sở hàm (@sec:linm-basis).

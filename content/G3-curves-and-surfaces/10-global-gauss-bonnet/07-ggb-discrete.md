@@ -20,6 +20,9 @@ The angle defects of a convex polyhedron add up to $4\pi$.
 A face with $n_f$ sides is a convex polygon, so its angles add up to $(n_f - 2)\pi$. Add over all faces. With $\sum_f n_f = 2E$, the sum of all face angles is $2\pi E - 2\pi F$. The angle defects add up to $2\pi V$ minus this sum, which is $2\pi(V - E + F) = 4\pi$ by @thm:ggb-euler-polyhedra.
 :::
 
+::: lean thm:ggb-descartes
+:::
+
 The theorem is older than Euler's formula: it is in a manuscript of Descartes from about 1630 [@federico1982]. @exr:ggb-euler-from-descartes runs the proof backward: a direct proof of Descartes's theorem gives a proof of Euler's formula.
 
 The defects need not be positive. A polyhedron that is not convex can have a corner where the faces have more than $2\pi$ of angle, a saddle corner with a negative defect, like the corners on the inside of the hole of a picture frame. Each convex corner of a convex polyhedron has a positive defect, since the face angles at a convex corner add up to less than $2\pi$.
@@ -37,6 +40,9 @@ $$ \sum_{i=1}^{V} D_i = 2\pi(V - E + F) . $$ {#eq:ggb-discrete-gauss-bonnet}
 The angles of each triangle add up to $\pi$, so the angles at all vertices add up to $\pi F$, and $\sum_i D_i = 2\pi V - \pi F$. Each triangle has three edges and each edge lies in two triangles, so $3F = 2E$, and $\pi F = 2\pi E - 2\pi F$. Hence $\sum_i D_i = 2\pi V - 2\pi E + 2\pi F$.
 :::
 
+::: lean thm:ggb-discrete-gauss-bonnet
+:::
+
 This proof is the discrete twin of the proof of @thm:ggb-gauss-bonnet-region: there too the angles were sorted by vertex, and the count $3F = 2E_i + E_b$ did the rest.
 
 The theorem shows something that Chapter 6 found by experiment. The quotient $D_i/A_i$ approximates $K$ at a vertex only on meshes with a regular pattern, but the sum of the $D_i$ is exact on every closed mesh, however coarse or irregular.
@@ -50,6 +56,9 @@ Input: a mesh, with the vertices $\mathbf{x}_i$ and the triangles.
 2. The mesh is closed if every count is $2$. The number $E$ is the number of edges with a count.
 3. Return $\chi = V - E + F$, and the sum of the angle defects $D_i$ of @alg:gcv-discrete.
 4. For a closed mesh, check that $\lvert \sum_i D_i - 2\pi\chi \rvert$ is $0$ up to rounding.
+:::
+
+::: lean alg:ggb-discrete
 :::
 
 The count of step 1 is a map from pairs of indices to integers. Each edge is found once from each of its two triangles.

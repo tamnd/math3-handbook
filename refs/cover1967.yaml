@@ -1,0 +1,12 @@
+key: cover1967
+type: article
+authors: [Thomas M. Cover, Peter E. Hart]
+title: Nearest neighbor pattern classification
+journal: IEEE Transactions on Information Theory
+volume: 13
+number: 1
+year: 1967
+pages: 21-27
+doi: 10.1109/TIT.1967.1053964
+open: false
+note: The error of the nearest neighbour rule tends to at most twice the Bayes error, with the sharper bound R*(2 - K R*/(K - 1)) for K classes.

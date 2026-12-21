@@ -1,7 +1,7 @@
 ---
 title: "Ánh xạ Gauss"
 source: content/G3-curves-and-surfaces/05-gauss-map/01-gmap-gauss-map.md
-source_hash: "093214d1"
+source_hash: "fdebfe75"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $S$ là một mặt chính quy được định hướng với trường ph�
 
 ::: definition def:gmap-gauss-map (Ánh xạ Gauss)
 **Ánh xạ Gauss** của mặt được định hướng $S$ là ánh xạ $\mathbf{N} \colon S \to S^2$ gửi mỗi điểm $\mathbf{p}$ tới pháp tuyến đơn vị $\mathbf{N}(\mathbf{p})$ của nó.
+:::
+
+::: lean def:gmap-gauss-map
 :::
 
 Ánh xạ Gauss là trơn. Trong một bản đồ $\mathbf{x}$ phù hợp với định hướng, $\mathbf{N} \circ \mathbf{x} = \mathbf{x}_u \times \mathbf{x}_v / \lVert \mathbf{x}_u \times \mathbf{x}_v \rVert$ theo @eq:rsf-chart-normal. Tử số trơn, còn mẫu số trơn và dương. Một mặt không định hướng được vẫn có ánh xạ Gauss trên mỗi bản đồ, xác định sai khác một dấu, và mọi kết quả của chương này đều mang tính địa phương. Vì vậy ta làm việc trên ảnh của một bản đồ, với pháp tuyến $\mathbf{N} = \mathbf{x}_u \times \mathbf{x}_v / \lVert \mathbf{x}_u \times \mathbf{x}_v \rVert$, mà ta gọi là pháp tuyến bản đồ. Trong một bản đồ, ta viết $\mathbf{N}(u, v)$ thay cho $\mathbf{N}(\mathbf{x}(u, v))$ và $\mathbf{N}_u$, $\mathbf{N}_v$ cho các đạo hàm riêng của nó.

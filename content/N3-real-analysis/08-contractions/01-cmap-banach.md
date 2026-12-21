@@ -13,7 +13,7 @@ Such a number $L$ is a contraction constant of $f$.
 ::: lean def:cmap-contraction
 :::
 
-A contraction is a Lipschitz map with a constant less than $1$ (@def:mcont-lipschitz), so it is continuous. In @fig:cmap-shrinking-images a contraction of the plane maps a disc into a smaller disc, then into a smaller one again, and the images close on one point.
+A contraction is a Lipschitz map with a constant less than $1$ (@def:mcont-lipschitz), so it is continuous. In @fig:cmap-shrinking-images the images of a disc under a contraction of the plane shrink and close on one point.
 
 ::: figure fig:cmap-shrinking-images {fig=n3-cmap-shrinking-images width=0.55}
 A disc $D$ and its images $f(D), \dots, f^5(D)$ under the map $f$ that turns the plane by $40^\circ$ about the origin, shrinks it by the factor $0.6$ and then moves it by the vector $(1, 0.4)$. The radii shrink by the factor $0.6$ at each step, and the discs close on the fixed point $p$ of $f$.
@@ -54,7 +54,7 @@ By the triangle inequality, $d(x, p) \le d(x, f(x)) + d(f(x), f(p)) \le d(x, f(x
 ::: lean prop:cmap-a-posteriori
 :::
 
-The bound @eq:cmap-distance-bound says more than the bound on the iterates. A point that $f$ moves only a little is close to the fixed point. So the size of $d(x, f(x))$ tests any approximate solution, from any source.
+By @eq:cmap-distance-bound, a point that $f$ moves only a little is close to the fixed point, so $d(x, f(x))$ tests any approximate solution, from any source.
 
 ## The interval case
 
@@ -82,7 +82,7 @@ The factor $L < 1$ must be the same for all pairs of points. It does not suffice
 Let $f(x) = \sqrt{x^2 + 1}$ on $\mathbb{R}$. Its derivative $x/\sqrt{x^2 + 1}$ has size less than $1$, so the mean value theorem gives $|f(x) - f(y)| < |x - y|$ for $x \ne y$. But $f(x) > |x| \ge x$ for each $x$, so $f$ has no fixed point. The ratio $|f(x) - f(y)|/|x - y|$ tends to $1$ when $x$ and $y$ tend to $\infty$, so no constant $L < 1$ works.
 :::
 
-@sec:cmap-beyond shows that on a compact space the weaker condition $d(f(x), f(y)) < d(x, y)$ is enough. Chapter 6 found a fixed point of each continuous map of $[0, 1]$ into itself, with no condition on distances (@ex:mcon-fixed-point). That proof gives neither uniqueness nor a method to find the point. The contraction principle gives both, and an error bound as well.
+@sec:cmap-beyond shows that on a compact space the weaker condition $d(f(x), f(y)) < d(x, y)$ is enough.
 
 ::: check chk:cmap-banach
 1. Is $f(x) = x/2 + 1$ a contraction of $\mathbb{R}$? Find its fixed point and $f^n(0)$.

@@ -4,7 +4,7 @@ title: The natural numbers and induction
 
 Add the first few odd numbers and look at the totals:
 $$ 1 = 1, \quad 1 + 3 = 4, \quad 1 + 3 + 5 = 9, \quad 1 + 3 + 5 + 7 = 16, \quad 1 + 3 + 5 + 7 + 9 = 25 . $$
-The totals are the squares $1, 4, 9, 16, 25$. It seems that the sum of the first $n$ odd numbers is $n^2$ for every $n$. Five cases do not prove this, and a thousand cases would not prove it either. Patterns can stop. The numbers $n^2 + n + 41$ for $n = 0, 1, 2, \dots$ are $41, 43, 47, 53, 61, 71, \dots$, and each of them is prime up to $n = 39$. But for $n = 40$ the value is $1600 + 40 + 41 = 1681 = 41^2$, which is not prime, as @ex:pf-euler-fails showed. To prove a statement for all natural numbers, we need a method that covers all of them at once. This section gives the method, after we fix what the natural numbers are.
+The totals are the squares $1, 4, 9, 16, 25$. It seems that the sum of the first $n$ odd numbers is $n^2$ for every $n$. Five cases do not prove this, and a thousand would not either: patterns can stop. The numbers $n^2 + n + 41$ for $n = 0, 1, 2, \dots$ are $41, 43, 47, 53, 61, 71, \dots$, and each of them is prime up to $n = 39$. But for $n = 40$ the value is $1600 + 40 + 41 = 1681 = 41^2$, which is not prime, as @ex:pf-euler-fails showed. This section gives a method that covers all natural numbers at once, after we fix what they are.
 
 ## The natural numbers
 
@@ -58,8 +58,6 @@ where the first inequality uses the induction hypothesis and the last one uses $
 
 By @thm:induction, $2^n \geq n + 1$ for each $n \in \mathbb{N}$.
 :::
-
-Read the inductive step again. It does not check one case. It proves, for an arbitrary $k$, that the inequality for $k$ gives the inequality for $k + 1$. Applied with $k = 0$ it gives $P(1)$ from $P(0)$, applied with $k = 1$ it gives $P(2)$ from $P(1)$, and so on along the row of dominoes.
 
 ## Starting at another number
 

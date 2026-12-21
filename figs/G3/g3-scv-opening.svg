@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.99pt" height="183.83pt" viewBox="0 0 343.99 183.83">
 <!-- figure g3-scv-opening from figs/G3/g3-scv-opening.py, function opening; fig:scv-opening -->
-<metadata id="m3-figure">{"name": "g3-scv-opening", "source": "figs/G3/g3-scv-opening.py", "function": "opening", "labels": ["fig:scv-opening"], "sha256": "06a25dd1e9cb43f265bd470ce5f04fb5682416f1532f13afb922a864a73c7b43", "alt": "Two panels. On the left, a closed space curve shaped like a figure eight bent over a ball, seen from the side, with three arrows T, N and B at right angles at each of four points. On the right, two graphs over the interval from 0 to 4 pi: the curvature, which stays between 0.5 and 1.12 with two humps, and the torsion, which swings between 0.375 and minus 0.375."}</metadata>
+<metadata id="m3-figure">{"name": "g3-scv-opening", "source": "figs/G3/g3-scv-opening.py", "function": "opening", "labels": ["fig:scv-opening"], "sha256": "fb03f579bfce14786604ec069e6e1b322c1420384e5eef43f805161aceaa940e", "alt": "Two panels. On the left, a closed space curve shaped like a figure eight bent over a ball, seen from the side, with three arrows T, N and B at right angles at each of four points. On the right, two graphs over the interval from 0 to 4 pi: the curvature, which stays between 0.5 and 1.12 with two humps, and the torsion, which swings between 0.375 and minus 0.375."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -174,35 +174,43 @@
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 253.14 -142.02 L 253.14 -24.77 " transform="matrix(0.999, 0, 0, -0.999, -35.328, 2.44)"/>
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 294.58 -142.02 L 294.58 -24.77 " transform="matrix(0.999, 0, 0, -0.999, -35.328, 2.44)"/>
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 330.13 -142.02 L 330.13 -24.77 " transform="matrix(0.999, 0, 0, -0.999, -35.328, 2.44)"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 339.01 114.34 L 335.3 114.34 C 334.75 114.34 334.3 114.78 334.3 115.33 L 334.3 121.44 C 334.3 121.99 334.75 122.44 335.3 122.44 L 339.01 122.44 C 339.56 122.44 340 121.99 340 121.44 L 340 115.33 C 340 114.78 339.56 114.34 339.01 114.34 Z M 339.01 114.34 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="335.797" y="120.854"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 216.18 115.5 L 210.48 115.5 C 209.93 115.5 209.48 115.94 209.48 116.49 L 209.48 121 C 209.48 121.55 209.93 122 210.48 122 L 216.18 122 C 216.73 122 217.17 121.55 217.17 121 L 217.17 116.49 C 217.17 115.94 216.73 115.5 216.18 115.5 Z M 216.18 115.5 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="210.974" y="120.406"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 255.21 115.5 L 245.81 115.5 C 245.26 115.5 244.81 115.94 244.81 116.49 L 244.81 122.44 C 244.81 122.99 245.26 123.44 245.81 123.44 L 255.21 123.44 C 255.76 123.44 256.21 122.99 256.21 122.44 L 256.21 116.49 C 256.21 115.94 255.76 115.5 255.21 115.5 Z M 255.21 115.5 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-1" x="246.307" y="121.847"/>
 <use xlink:href="#glyph-3-0" x="250.01" y="121.847"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 292.4 115.5 L 283 115.5 C 282.45 115.5 282 115.94 282 116.49 L 282 122.44 C 282 122.99 282.45 123.44 283 123.44 L 292.4 123.44 C 292.95 123.44 293.39 122.99 293.39 122.44 L 293.39 116.49 C 293.39 115.94 292.95 115.5 292.4 115.5 Z M 292.4 115.5 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-2" x="283.492" y="121.847"/>
 <use xlink:href="#glyph-3-0" x="287.195" y="121.847"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 329.58 115.5 L 320.18 115.5 C 319.63 115.5 319.18 115.94 319.18 116.49 L 319.18 122.44 C 319.18 122.99 319.63 123.44 320.18 123.44 L 329.58 123.44 C 330.13 123.44 330.58 122.99 330.58 122.44 L 330.58 116.49 C 330.58 115.94 330.13 115.5 329.58 115.5 Z M 329.58 115.5 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-3" x="320.677" y="121.847"/>
 <use xlink:href="#glyph-3-0" x="324.38" y="121.847"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 172.37 145.94 L 157.06 145.94 C 156.51 145.94 156.06 146.38 156.06 146.93 L 156.06 152.88 C 156.06 153.43 156.51 153.88 157.06 153.88 L 172.37 153.88 C 172.92 153.88 173.37 153.43 173.37 152.88 L 173.37 146.93 C 173.37 146.38 172.92 145.94 172.37 145.94 Z M 172.37 145.94 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-4" x="157.555" y="152.294"/>
 <use xlink:href="#glyph-3-5" x="162.715" y="152.294"/>
 <use xlink:href="#glyph-3-6" x="166.418" y="152.294"/>
 <use xlink:href="#glyph-3-7" x="168.17" y="152.294"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 172.37 71.57 L 162.22 71.57 C 161.67 71.57 161.22 72.01 161.22 72.56 L 161.22 78.51 C 161.22 79.06 161.67 79.5 162.22 79.5 L 172.37 79.5 C 172.92 79.5 173.37 79.06 173.37 78.51 L 173.37 72.56 C 173.37 72.01 172.92 71.57 172.37 71.57 Z M 172.37 71.57 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-5" x="162.715" y="77.925"/>
 <use xlink:href="#glyph-3-6" x="166.418" y="77.925"/>
 <use xlink:href="#glyph-3-7" x="168.17" y="77.925"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 172.37 34.43 L 167.67 34.43 C 167.12 34.43 166.68 34.88 166.68 35.43 L 166.68 41.28 C 166.68 41.83 167.12 42.27 167.67 42.27 L 172.37 42.27 C 172.92 42.27 173.37 41.83 173.37 41.28 L 173.37 35.43 C 173.37 34.88 172.92 34.43 172.37 34.43 Z M 172.37 34.43 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-8" x="168.17" y="40.763"/>
 </g>

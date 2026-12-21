@@ -27,6 +27,9 @@ $$ \boldsymbol{\gamma}''' = (v'' - v^3\kappa^2)\mathbf{T} + \big(v v'\kappa + (v
 The determinant with the columns $\boldsymbol{\gamma}', \boldsymbol{\gamma}'', \boldsymbol{\gamma}'''$ is the triple product $(\boldsymbol{\gamma}' \times \boldsymbol{\gamma}'') \cdot \boldsymbol{\gamma}'''$ (@prop:triple-product). Only the $\mathbf{B}$ part of $\boldsymbol{\gamma}'''$ counts, and the product is $v^3\kappa \cdot v^3\kappa\tau = v^6\kappa^2\tau$. Division by $\lVert \boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' \rVert^2 = v^6\kappa^2$ gives $\tau$.
 :::
 
+::: lean thm:scv-any-parameter
+:::
+
 The proof also explains the shape of the formulas. The velocity points along $\mathbf{T}$. The acceleration $\boldsymbol{\gamma}''$ has a tangential part $v'\mathbf{T}$, which only changes the speed, and a normal part $v^2\kappa\mathbf{N}$, the centripetal acceleration of a car that takes a bend of radius $1/\kappa$ at speed $v$. The plane of $\boldsymbol{\gamma}'$ and $\boldsymbol{\gamma}''$ is the plane in which the curve bends, and only the third derivative can leave it.
 
 ## Examples
@@ -59,6 +62,9 @@ Input: the derivatives $\mathbf{d}_1 = \boldsymbol{\gamma}'(t)$, $\mathbf{d}_2 =
 1. Set $v = \lVert \mathbf{d}_1 \rVert$ and $\mathbf{c} = \mathbf{d}_1 \times \mathbf{d}_2$. If $v \le \varepsilon$ or $\lVert \mathbf{c} \rVert \le \varepsilon v^2$, stop: the frame is not defined at $t$.
 2. Set $\mathbf{T} = \mathbf{d}_1/v$, $\mathbf{B} = \mathbf{c}/\lVert \mathbf{c} \rVert$ and $\mathbf{N} = \mathbf{B} \times \mathbf{T}$.
 3. Set $\kappa = \lVert \mathbf{c} \rVert/v^3$ and $\tau = (\mathbf{c} \cdot \mathbf{d}_3)/\lVert \mathbf{c} \rVert^2$, and return $\mathbf{T}, \mathbf{N}, \mathbf{B}, \kappa, \tau$.
+:::
+
+::: lean alg:scv-frame
 :::
 
 ```go file=examples/G3/frenet/frenet.go region=frame

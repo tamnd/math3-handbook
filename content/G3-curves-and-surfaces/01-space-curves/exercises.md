@@ -83,6 +83,9 @@ example (T N : Fin 3 → ℝ) (hT : T ⬝ᵥ T = 1) (hN : N ⬝ᵥ N = 1) (hTN :
 Which identity of A1 gives the third part?
 :::
 
+::: lean exr:scv-lean
+:::
+
 ::: exercise exr:scv-frenet-paper {level=4 source=frenet1852}
 Read Frenet's paper of 1852 [@frenet1852]. He uses the cosines of the angles that the tangent, the principal normal and the axis of the osculating plane make with the coordinate axes. He also uses the angle of contingence $\omega$ and the angle of torsion $u$ of an arc element. Find his formulas for the differentials of the cosines of the principal normal, and write them in the notation of @eq:cur-frenet. Which relation does he credit to Lancret, and what does it say about $\mathbf{N}'$?
 :::

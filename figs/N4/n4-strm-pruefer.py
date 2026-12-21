@@ -37,10 +37,10 @@ H_IN = 2.2
 
 @figure("n4-strm-pruefer", size=(WIDE, H_IN), aspect="auto", alt=ALT)
 def pruefer(c):
-    c.view(-70, 410, -1.3, 13.9)
-    c.axes(-50, 395, 0, 13.5, xlabel=r"\lambda", ylabel=r"\theta(1, \lambda)", xticks=[100, 200, 300],
+    c.view(-70, 410, -1.3, 15.0)
+    c.axes(-50, 395, 0, 14.4, xlabel=r"\lambda", ylabel=r"\theta(1, \lambda)", xticks=[100, 200, 300],
            yticks=[math.pi, 2 * math.pi, 3 * math.pi, 4 * math.pi],
-           yticklabels=[r"\pi", r"2\pi", r"3\pi", r"4\pi"], origin=(0, 0), over=0.3)
+           yticklabels=[r"\pi", r"2\pi", r"3\pi", r"4\pi"], origin=(0, 0), over=0.3, halo=True)
     for k in range(1, 5):
         c.path([(0.0, k * math.pi), (390.0, k * math.pi)], color="muted", width=style.CTRL, dash="dashed")
     c.path(list(zip(LS.tolist(), TH)), color="series1", width=style.CURVE)

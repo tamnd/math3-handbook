@@ -1,7 +1,7 @@
 ---
 title: Độ cong của một lưới
 source: content/G3-curves-and-surfaces/06-gauss-curvature/07-gcv-discrete.md
-source_hash: "0b798911"
+source_hash: "969f40a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Quanh một đỉnh trong $\mathbf{x}_i$ là các tam giác với các góc $\th
 
 ::: definition def:gcv-angle-defect (Khuyết góc)
 **Khuyết góc** của một lưới tại đỉnh $\mathbf{x}_i$ là $D_i = 2\pi - (\theta_1 + \cdots + \theta_m)$. Cho $A_i$ là một phần ba tổng diện tích của các tam giác tại $\mathbf{x}_i$. Thương $D_i/A_i$ là độ cong Gauss rời rạc tại $\mathbf{x}_i$.
+:::
+
+::: lean def:gcv-angle-defect
 :::
 
 Cắt các tam giác tại $\mathbf{x}_i$ dọc theo một cạnh và trải chúng phẳng ra trên mặt phẳng, mỗi tam giác giữ các độ dài cạnh của nó, như trong @fig:gcv-angle-defect. Nếu $D_i > 0$ chúng để lại một khe hở, và đỉnh là chóp của một mặt nón. Nếu $D_i < 0$ chúng chồng lên nhau, và đỉnh là một điểm yên ngựa. Nếu $D_i = 0$ chúng khép kín, và các tam giác có thể trải phẳng mà không bị kéo giãn.
@@ -53,6 +56,9 @@ Cho $\mathbf{L}_i = -\nabla_{\mathbf{x}_i} A = \frac12\sum_j (\cot\alpha_{ij} + 
 1. Đặt $D_i = 2\pi$, $A_i = 0$ và $\mathbf{L}_i = \mathbf{0}$ cho mỗi đỉnh.
 2. Với mỗi tam giác và mỗi đỉnh $\mathbf{x}_l$ trong ba đỉnh của nó, với cạnh đối diện $\mathbf{x}_i\mathbf{x}_j$: tìm góc $\theta$ tại $\mathbf{x}_l$ và cotang của nó. Trừ $\theta$ khỏi $D_l$, cộng một phần ba diện tích của tam giác vào $A_l$, cộng $\frac12\cot\theta\,(\mathbf{x}_j - \mathbf{x}_i)$ vào $\mathbf{L}_i$ và trừ nó khỏi $\mathbf{L}_j$.
 3. Trả về $A_i$, $D_i$ và $\mathbf{L}_i$. Khi đó $D_i/A_i$ xấp xỉ $K$, và $\langle \mathbf{L}_i, \mathbf{N}_i \rangle/(2A_i)$ xấp xỉ $H$.
+:::
+
+::: lean alg:gcv-discrete
 :::
 
 Mỗi góc được tìm bằng `atan2` của chuẩn của một tích có hướng và một tích vô hướng, cách này chính xác cho cả góc nhỏ lẫn góc lớn.

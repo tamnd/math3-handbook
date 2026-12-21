@@ -1,0 +1,11 @@
+key: devroye1996
+type: book
+authors: [Luc Devroye, László Györfi, Gábor Lugosi]
+title: A Probabilistic Theory of Pattern Recognition
+series: Stochastic Modelling and Applied Probability 31
+publisher: Springer
+year: 1996
+doi: 10.1007/978-1-4612-0711-5
+isbn: 978-1-4612-6877-2
+open: false
+note: The Bayes error, nearest neighbour rules, consistency and error bounds for classifiers, all proved.

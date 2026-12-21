@@ -29,14 +29,14 @@ H_IN = 1.9
 @figure("n4-lvar-euler-cauchy", size=(FULL, H_IN), panels=2, aspect="auto", alt=ALT)
 def euler_cauchy(a, b):
     a.view(-0.1, 1.68, -1.35, 1.45)
-    a.axes(0, 1.5, -1.15, 1.15, xlabel="t", ylabel="y", xticks=[0.5, 1, 1.5], yticks=[-1, 1])
+    a.axes(0, 1.5, -1.15, 1.15, xlabel="t", ylabel="y", xticks=[0.5, 1, 1.5], yticks=[-1, 1], halo=True)
     ts = np.exp(SS)
     a.path([(float(t), math.sin(s)) for t, s in zip(ts, SS)], color="series2", width=style.VECTOR, dash="dashed")
     a.path([(float(t), math.cos(s)) for t, s in zip(ts, SS)], color="series1", width=style.CURVE)
     a.caption = r"against $t$"
     b.view(-12.6, 1.4, -1.35, 1.45)
     b.axes(-12, 0.5, -1.15, 1.15, xlabel=r"\ln t", ylabel="y", xticks=[-12, -8, -4], yticks=[-1, 1],
-           zero="")
+           zero="", halo=True)
     b.path([(float(s), math.sin(s)) for s in SS[::5]], color="series2", width=style.VECTOR, dash="dashed")
     b.path([(float(s), math.cos(s)) for s in SS[::5]], color="series1", width=style.CURVE)
     b.caption = r"against $\ln t$"

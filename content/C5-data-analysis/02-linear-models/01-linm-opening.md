@@ -34,8 +34,6 @@ The coefficient of the weight changes from $-7.65$ to $-5.79$ when the horsepowe
 
 ## What the line misses
 
-Each of the next sections takes up one point.
-
 - The fit must be computed well, and the normal equations square the condition number (@sec:linm-computing).
 - The cloud bends, and curves are linear models in a basis of functions (@sec:linm-basis).
 - The cars come from three regions, whose lines can differ (@sec:linm-categorical).

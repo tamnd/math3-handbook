@@ -1,0 +1,12 @@
+key: tunnell1983
+type: article
+authors: [Jerrold B. Tunnell]
+title: "A classical Diophantine problem and modular forms of weight 3/2"
+journal: Inventiones Mathematicae
+volume: 72
+number: 2
+year: 1983
+pages: 323-334
+doi: 10.1007/BF01389327
+open: false
+note: "Proves that a squarefree congruent number n satisfies an equality between the numbers of integer points of two ternary quadratic forms, and that the converse follows from the conjecture of Birch and Swinnerton-Dyer. The proof joins Waldspurger's theorem on modular forms of weight 3/2 with the theorem of Coates and Wiles."

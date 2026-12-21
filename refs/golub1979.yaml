@@ -1,0 +1,12 @@
+key: golub1979
+type: article
+authors: [Gene H. Golub, Michael Heath, Grace Wahba]
+title: "Generalized cross-validation as a method for choosing a good ridge parameter"
+journal: Technometrics
+volume: 21
+number: 2
+year: 1979
+pages: 215-223
+doi: 10.1080/00401706.1979.10489751
+open: false
+note: Chooses the weight of ridge regression by generalized cross-validation, shows that it is the leave-one-out error after a rotation of the data that makes all diagonal entries of the hat matrix equal, and computes it through the singular value decomposition.

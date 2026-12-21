@@ -1,0 +1,10 @@
+key: wilbraham1848
+type: article
+authors: [Henry Wilbraham]
+title: On a certain periodic function
+journal: The Cambridge and Dublin Mathematical Journal
+volume: 3
+year: 1848
+pages: 198-201
+open: true
+note: Computes the overshoot of the partial sums of a Fourier series near a jump, fifty years before Gibbs.

@@ -8,7 +8,7 @@ Hold a torch against a wall. The light fills a cone, and the wall cuts the cone 
 A double cone cut by four planes. (a) A plane at right angles to the axis gives a circle. (b) A tilted plane gives an ellipse. (c) A plane parallel to a line of the cone gives a parabola. (d) A steep plane cuts both halves of the cone and gives the two branches of a hyperbola.
 :::
 
-The Greeks studied these curves as sections of a cone. In coordinates each of them is the zero set of a polynomial of degree $2$ in $x$ and $y$. Such a polynomial is a quadratic form in $(x, y, 1)$, and so it has a symmetric $3 \times 3$ matrix. The linear algebra of A1 and A2 then does the work: the spectral theorem finds the axes, and the signature finds the type. In space the same method gives seventeen types of quadric surface.
+In coordinates each of these curves is the zero set of a polynomial of degree $2$ in $x$ and $y$. Such a polynomial is a quadratic form in $(x, y, 1)$, and so it has a symmetric $3 \times 3$ matrix. The linear algebra of A1 and A2 then does the work: the spectral theorem finds the axes, and the signature finds the type. In space the same method gives seventeen types of quadric surface.
 
 ## Goals
 

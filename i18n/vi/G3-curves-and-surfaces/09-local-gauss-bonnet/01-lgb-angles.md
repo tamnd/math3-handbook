@@ -1,7 +1,7 @@
 ---
 title: Góc dọc theo một đường cong
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/01-lgb-angles.md
-source_hash: "03e6bc79"
+source_hash: "5ab5f153"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,6 +57,9 @@ $$ \det B = (\mathbf{x}_u \cdot \mathbf{e}_1)(\mathbf{x}_v \cdot \mathbf{e}_2) -
 vì $\mathbf{e}_1 \times \mathbf{e}_2 = \mathbf{N}$ và bản đồ là dương.
 :::
 
+::: lean lem:lgb-frame
+:::
+
 Theo @eq:lgb-ab vế trái của @eq:lgb-frame-curvature chỉ phụ thuộc vào $E$, $F$ và $G$. Vậy bổ đề cho một chứng minh thứ hai rằng $K$ chỉ phụ thuộc vào dạng cơ bản thứ nhất, tức Theorema Egregium của Chương 7. Với tọa độ đẳng nhiệt, khi $E = G = \lambda^2$ và $F = 0$, @eq:lgb-ab cho $a = -\lambda_v/\lambda$ và $b = \lambda_u/\lambda$, và @eq:lgb-frame-curvature trở thành
 $$ K = -\frac{\Delta \log\lambda}{\lambda^2} , \qquad \Delta = \frac{\partial^2}{\partial u^2} + \frac{\partial^2}{\partial v^2} , $$ {#eq:lgb-isothermal}
 công thức của $K$ trong tọa độ đẳng nhiệt ở Chương 7.
@@ -74,6 +77,9 @@ $$ \Big[ \frac{D\mathbf{w}}{dt} \Big] - \Big[ \frac{D\mathbf{v}}{dt} \Big] = \fr
 
 ::: proof
 Ta chứng minh định lý cho một đường cong nằm trong ảnh của một bản đồ dương, và @exr:lgb-angle-derivative cho một chứng minh không dùng bản đồ. Cho $\psi$ là một góc của $\mathbf{v}$ so với $\mathbf{e}_1$. Khi đó $\mathbf{N} \times \mathbf{v} = -\sin\psi \, \mathbf{e}_1 + \cos\psi \, \mathbf{e}_2$, và các công thức cộng cho $\mathbf{w} = \cos(\psi + \varphi)\,\mathbf{e}_1 + \sin(\psi + \varphi)\,\mathbf{e}_2$. Vậy $\psi + \varphi$ là một góc của $\mathbf{w}$ so với $\mathbf{e}_1$. Theo @eq:lgb-frame-derivative hai giá trị đại số là $(\psi + \varphi)' + au' + bv'$ và $\psi' + au' + bv'$, và hiệu của chúng là $\varphi'$.
+:::
+
+::: lean thm:lgb-angle-derivative
 :::
 
 Nếu $\mathbf{v}$ song song, định lý nói rằng $[D\mathbf{w}/dt]$ là tốc độ quay của $\mathbf{w}$ so với một trường song song. Lấy $\mathbf{w}$ là tiếp tuyến đơn vị $\boldsymbol{\alpha}'$ của một đường cong có độ dài cung $s$, và cho $\varphi$ là một góc của $\boldsymbol{\alpha}'$ so với $\mathbf{e}_1$. Khi đó @eq:lgb-frame-derivative cho

@@ -2,7 +2,7 @@
 title: Five points
 ---
 
-Two points fix a line. How many points fix a conic? A conic $q = a_{11} x^2 + 2 a_{12} xy + a_{22} y^2 + 2 b_1 x + 2 b_2 y + c$ has six coefficients, and only their ratios count. Each point that the conic must pass through gives one linear equation for them. So we expect five points to fix a conic, as two points fix a line and three points fix a circle. @fig:cnq-five-points shows five points and their conic. This section proves that the count is right, and says when it fails.
+Two points fix a line. How many points fix a conic? A conic $q = a_{11} x^2 + 2 a_{12} xy + a_{22} y^2 + 2 b_1 x + 2 b_2 y + c$ has six coefficients, and only their ratios count. Each point that the conic must pass through gives one linear equation for them. So we expect five points to fix a conic. @fig:cnq-five-points shows five points and their conic.
 
 ## Tangent lines
 
@@ -24,7 +24,7 @@ If $A P + b = 0$, then $\hat A \hat P = 0$, each line through $P$ is a tangent l
 The line with the direction $v$ is a tangent line exactly when $v \cdot (A P + b) = 0$. If $A P + b \ne 0$, these directions $v$ form one line through $0$, and the tangent line is $(A P + b) \cdot (x - P) = 0$. Expand: $(A P + b) \cdot x - P^{\mathsf T} A P - b \cdot P = (A P + b) \cdot x + b \cdot P + c - q(P)$. Since $q(P) = 0$, this is $\hat P^{\mathsf T} \hat A \hat x$. If $A P + b = 0$, then $0 = q(P) = P^{\mathsf T} (A P + b) + b \cdot P + c = b \cdot P + c$, which is the last entry of $\hat A \hat P$. So $\hat A \hat P = 0$, and $\det \hat A = 0$.
 :::
 
-So $A P + b$, half the gradient of $q$ at $P$, is a normal vector of the tangent line. A point of a nondegenerate conic has exactly one tangent line. The crossing point of two lines is a point where each line through it is a tangent line, and only degenerate conics have such points.
+So $A P + b$, half the gradient of $q$ at $P$, is a normal vector of the tangent line. A point of a nondegenerate conic has exactly one tangent line.
 
 The formula $\hat X^{\mathsf T} \hat A \hat x = 0$ makes sense for each point $X$. If $X$ is off the conic, it gives the [[pole-and-polar>|polar]] of $X$, which Chapter 9 studies. If the tangent line at $T$ passes through $X$, then $\hat X^{\mathsf T} \hat A \hat T = \hat T^{\mathsf T} \hat A \hat X = 0$, so $T$ lies on the polar of $X$. For example, the polar of $(2, 0)$ with respect to the circle $x^2 + y^2 - 1$ is $2x - 1 = 0$, and the tangent lines from $(2, 0)$ touch the circle at $(1/2, \pm \sqrt3/2)$.
 
@@ -60,7 +60,7 @@ For part 2, let $q_1$ and $q_2$ be conics through the five points that are not m
 For part 3, recall from @sec:cnq-matrices that the real points of a degenerate conic lie on at most two lines. If the conic through the five points were degenerate, three of the points would lie on one of these lines. Conversely, if three of the points lie on a line, each conic through them contains the line by @lem:cnq-line-in-conic.
 :::
 
-In part 2 the condition is needed: if $P_1, \dots, P_4$ lie on a line $\ell$, each product $\ell m$ with a line $m$ through $P_5$ is a conic through the five points. To compute the conic, solve the five equations.
+In part 2 the condition is needed: if $P_1, \dots, P_4$ lie on a line $\ell$, each product $\ell m$ with a line $m$ through $P_5$ is a conic through the five points.
 
 ::: example ex:cnq-five-points (The conic through five points)
 Let $P_1 = (0, 0)$, $P_2 = (3, 1)$, $P_3 = (1, 3)$, $P_4 = (-1, 2)$, $P_5 = (2, -1)$, and write $q = a x^2 + h xy + a' y^2 + d x + e y + c$. The point $P_1$ gives $c = 0$. Swapping $x$ and $y$ swaps $P_2$ with $P_3$ and $P_4$ with $P_5$, so the conic is symmetric, with $a' = a$ and $e = d$. The other points give

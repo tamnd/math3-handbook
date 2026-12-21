@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.04pt" height="99.1pt" viewBox="0 0 335.04 99.1">
 <!-- figure g5-svk-attach-disc from figs/G5/g5-svk-attach-disc.py, function plot; fig:svk-attach-disc -->
-<metadata id="m3-figure">{"name": "g5-svk-attach-disc", "source": "figs/G5/g5-svk-attach-disc.py", "function": "plot", "labels": ["fig:svk-attach-disc"], "sha256": "92a97ff99b0f03f5c943b379fba1c21701602945b8779d77db2611cabfe8ac77", "alt": "Three pictures. On the left a disc whose boundary circle is cut by four dots into four arcs, marked a, b, a inverse and b inverse, with arrows. In the middle a figure eight with loops a and b. On the right a torus, a ring shape, with a curve a that runs once round the ring and a curve b that runs once round the tube."}</metadata>
+<metadata id="m3-figure">{"name": "g5-svk-attach-disc", "source": "figs/G5/g5-svk-attach-disc.py", "function": "plot", "labels": ["fig:svk-attach-disc"], "sha256": "e8a9905af29f646f27f0acfdac4ed7a5e2ab66cb12c908871a39a00bee3740c3", "alt": "Three pictures. On the left a disc whose boundary circle is cut by four dots into four arcs, marked a, b, a inverse and b inverse, with arrows. In the middle a figure eight with loops a and b. On the right a torus, a ring shape, with a curve a that runs once round the ring and a curve b that runs once round the tube."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -119,6 +119,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="181.972" y="26.392"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 171.83 49.67 L 163.96 49.67 C 163.42 49.67 162.98 50.11 162.98 50.66 L 162.98 56.83 C 162.98 57.38 163.42 57.82 163.96 57.82 L 171.83 57.82 C 172.38 57.82 172.82 57.38 172.82 56.83 L 172.82 50.66 C 172.82 50.11 172.38 49.67 171.83 49.67 Z M 171.83 49.67 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="164.457" y="54.617"/>
 </g>

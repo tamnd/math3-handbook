@@ -45,7 +45,7 @@ H_IN = 2.0
 @figure("n4-strm-interlace", size=(WIDE, H_IN), aspect="auto", alt=ALT)
 def interlace(c):
     c.view(-0.7, 10.7, -1.35, 1.35)
-    c.axes(0, 10.4, -1.2, 1.2, xlabel="t", ylabel="y", xticks=[2, 4, 6, 8, 10], yticks=[-1, 1], over=0.3)
+    c.axes(0, 10.4, -1.2, 1.2, xlabel="t", ylabel="y", xticks=[2, 4, 6, 8, 10], yticks=[-1, 1], over=0.3, halo=True)
     c.path([(float(t), float(y)) for t, y in zip(TS, U)], color="series1", width=style.CURVE)
     c.path([(float(t), float(y)) for t, y in zip(TS, V)], color="series2", width=style.VECTOR, dash="dashed")
     for z in ZU:

@@ -2,13 +2,13 @@
 title: Proofs by induction
 ---
 
-A school teacher once asked a class to add the numbers from 1 to 100, to keep the class busy. A boy of nine, Carl Friedrich Gauss, wrote the answer 5050 at once. The story is told in many forms, and one way to get the answer is a picture. Build a staircase with columns of $1, 2, \dots, n$ squares. A second copy of it, turned upside down, fits on top of the first, and the two make a rectangle of $n$ by $n + 1$ squares, as in @fig:gauss-staircase. So twice the sum is $n(n + 1)$, and for $n = 100$ the sum is $100 \cdot 101 / 2 = 5050$.
+A school teacher once asked a class to add the numbers from 1 to 100, to keep the class busy. A boy of nine, Carl Friedrich Gauss, wrote the answer 5050 at once. One way to get the answer is a picture. Build a staircase with columns of $1, 2, \dots, n$ squares. A second copy of it, turned upside down, fits on top of the first, and the two make a rectangle of $n$ by $n + 1$ squares, as in @fig:gauss-staircase. So twice the sum is $n(n + 1)$, and for $n = 100$ the sum is $100 \cdot 101 / 2 = 5050$.
 
 ::: figure fig:gauss-staircase {fig=f1-gauss-staircase width=0.4}
 For $n = 5$: the shaded staircase has $1 + 2 + 3 + 4 + 5$ squares, and the white one is the same staircase upside down. Together they fill a rectangle of $5 \cdot 6 = 30$ squares, so $1 + 2 + 3 + 4 + 5 = 15$.
 :::
 
-The picture convinces, but it shows one value of $n$. Induction turns it into a proof for every $n$. This section proves formulas for sums, then inequalities, then divisibility facts and a fact about tilings, and it ends with a template for writing such proofs.
+The picture convinces, but it shows one value of $n$. Induction turns it into a proof for every $n$.
 
 ## Sums
 
@@ -44,8 +44,6 @@ This is the claim for $k + 1$. @fig:odd-squares shows the step: the odd number $
 The odd numbers as L-shapes. The L-shape with $2k + 1$ squares wraps a $k$ by $k$ square into a $(k + 1)$ by $(k + 1)$ square, so $1 + 3 + 5 + 7 + 9 = 5^2$.
 :::
 
-The next sum is the one behind compound interest, repeating decimals and the halving of a distance again and again.
-
 ::: proposition prop:finite-geometric-sum (The finite geometric sum)
 Let $r$ be a real number with $r \neq 1$. For each $n \in \mathbb{N}$,
 $$ 1 + r + r^2 + \dots + r^n = \frac{r^{n+1} - 1}{r - 1} . $$
@@ -59,11 +57,11 @@ $$ 1 + r + \dots + r^k + r^{k+1} = \frac{r^{k+1} - 1}{r - 1} + r^{k+1} = \frac{r
 which is the formula for $k + 1$. By induction, the formula holds for each $n \in \mathbb{N}$.
 :::
 
-For $r = 2$ the proposition gives $1 + 2 + 4 + \dots + 2^n = 2^{n+1} - 1$. For $r = \tfrac12$ it gives $1 + \tfrac12 + \dots + \tfrac{1}{2^n} = 2 - \tfrac{1}{2^n}$, which is less than 2 for every $n$, however large. A runner who covers half of the remaining distance in each minute never passes the finish line.
+For $r = 2$ the proposition gives $1 + 2 + 4 + \dots + 2^n = 2^{n+1} - 1$. For $r = \tfrac12$ it gives $1 + \tfrac12 + \dots + \tfrac{1}{2^n} = 2 - \tfrac{1}{2^n}$, which is less than 2 for every $n$, however large.
 
 ## Inequalities
 
-Induction proves inequalities in the same way. The difference is that the inductive step has a chain of inequalities in place of a chain of equations, and each link of the chain needs a reason.
+For an inequality, the inductive step has a chain of inequalities in place of a chain of equations, and each link of the chain needs a reason.
 
 ::: proposition prop:bernoulli-inequality (Bernoulli's inequality)
 Let $x$ be a real number with $x \geq -1$. For each $n \in \mathbb{N}$,
@@ -81,8 +79,6 @@ The last step uses $kx^2 \geq 0$. This is the claim for $k + 1$.
 The proof uses the hypothesis $x \geq -1$ at one place, to multiply an inequality by $1 + x$. Without it the statement can fail: for $x = -3$ and $n = 5$ the left side is $(-2)^5 = -32$ and the right side is $1 - 15 = -14$.
 
 ## Divisibility
-
-Recall that an integer $a$ divides an integer $b$ when $b = am$ for an integer $m$. Chapter 8 studies this relation. Here it gives a third kind of induction proof.
 
 ::: example ex:ind-divisibility (A divisibility fact)
 We prove that 3 divides $4^n - 1$ for each $n \in \mathbb{N}$. The first values are $0, 3, 15, 63, 255$, and each is a multiple of 3.
@@ -118,7 +114,7 @@ Tilings of boards with one square removed (black). (b) The board of 4 by 4 is cu
 
 ## How to write a proof by induction
 
-A reader of an induction proof wants to see its parts without a search. We write each proof of this chapter in the same order.
+We write each proof of this chapter in this order.
 
 1. Say that the proof is by induction, and on which variable. Write the statement $P(n)$ if it is not plain from the claim.
 2. Base case: prove $P(0)$, or $P(m)$ for the first number $m$ of the claim.

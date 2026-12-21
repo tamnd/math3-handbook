@@ -2,7 +2,7 @@
 title: Sensitive dependence
 ---
 
-The theorems of this chapter hold on each bounded interval of time. A small change of the start gives a small change of the solution up to a given time $T$. A method with a small step gives a small error up to $T$. Both bounds contain the factor $e^{LT}$. This section looks at an equation where this factor is real: the solutions part at an exponential rate, and yet they stay in a bounded set. The opening figure of the chapter showed two of its solutions.
+The theorems of this chapter hold up to a given time $T$, and their bounds contain the factor $e^{LT}$. This section looks at an equation where this factor is real: the solutions part at an exponential rate, and yet they stay in a bounded set. The opening figure of the chapter showed two of its solutions.
 
 ## The Lorenz equations
 
@@ -39,7 +39,7 @@ The set $E$ where $\sigma x^2 + y^2 + \beta z^2 \le \beta(\sigma + \rho) z$ is a
 One solution of the Lorenz equations for $0 \le t \le 40$, from a start near the attractor, drawn in the $(x, z)$ plane. The dots mark the equilibria $C_\pm$ with $z = 27$, which the solution circles in turn. The origin is the third equilibrium.
 :::
 
-The proposition says that each solution comes into the region $\{V \le M\}$ and stays bounded. Together with the loss of volume, this means that the solutions crowd onto a bounded set of volume $0$. This set is called the Lorenz attractor, and the figure shows a part of it. Its shape is the subject of Volume N10.
+Together with the loss of volume, the proposition means that the solutions crowd onto a bounded set of volume $0$. This set is called the Lorenz attractor, and the figure shows a part of it. Its shape is the subject of Volume N10.
 
 ## Two starts
 

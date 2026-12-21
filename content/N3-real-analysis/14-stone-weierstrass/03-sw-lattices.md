@@ -2,7 +2,7 @@
 title: Lattices of functions
 ---
 
-An algebra of functions is closed under sums and products. Its closure turns out to be closed under two more operations, the maximum and the minimum of two functions. The reason is that $|t|$ is a uniform limit of polynomials, and N1 built such polynomials without Weierstrass's theorem.
+An algebra of functions is closed under sums and products. Its closure is also closed under the maximum and the minimum of two functions. The reason is that $|t|$ is a uniform limit of polynomials, and N1 built such polynomials without Weierstrass's theorem.
 
 ## The absolute value of a function
 
@@ -31,7 +31,7 @@ Now let $f \in \overline A$. By @prop:sw-closure-algebra, $\overline A$ is an al
 ::: lean prop:sw-square-root
 :::
 
-The proof gives an algorithm. On a grid of points $t_i$ in $[0, 1]$ we run the iteration at each point and record the largest error.
+The proof gives an algorithm.
 
 ::: algorithm alg:sw-square-root (The iteration for the square root)
 Input: the number of steps $n$ and points $t_1, \dots, t_m$ in $[0, 1]$. Output: the values $p_n(t_i)$ and the largest error $\max_i \big(\sqrt{t_i} - p_n(t_i)\big)$.
@@ -98,8 +98,6 @@ is open and contains $x$. Finitely many of these sets, $V_{x_1}, \dots, V_{x_k}$
 ::: figure fig:sw-proof-cover {fig=n3-sw-proof-cover width=0.85}
 The first step of the proof of @thm:sw-lattice on $K = [0, 1]$, for a fixed point $x$. Each $h_{y_j}$ agrees with $f$ at $x$ and at $y_j$. The bars under the axis, in the colours of the lines, mark the open sets $U_{y_j}$ where $h_{y_j} > f - \varepsilon$; the band between $f - \varepsilon$ and $f + \varepsilon$ is shaded. The three sets cover $[0, 1]$, and the maximum of the three functions lies above $f - \varepsilon$.
 :::
-
-The proof uses compactness twice, and continuity only to make the sets $U_y$ and $V_x$ open. The values of the functions at single points are the only other information it uses.
 
 ::: check chk:sw-lattices
 1. Compute $p_3$ and the error $\sqrt t - p_3(t)$ at $t = \frac14$.

@@ -1,7 +1,7 @@
 ---
 title: Mặt tròn xoay, mặt kẻ và mặt ống
 source: content/G3-curves-and-surfaces/03-regular-surfaces/06-rsf-gallery.md
-source_hash: "9566f7e7"
+source_hash: "a84f6e6f"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ $$ \mathbf{x}(t, v) = \boldsymbol{\alpha}(t) + v\,\mathbf{w}(t) . $$ {#eq:rsf-ru
 Các đường thẳng $v \mapsto \boldsymbol{\alpha}(t) + v\,\mathbf{w}(t)$ là các [đường sinh]{.idx}, và $\boldsymbol{\alpha}$ là một [đường chuẩn]{.idx}.
 :::
 
+::: lean def:rsf-ruled-surface
+:::
+
 Từ @eq:rsf-ruled, $\mathbf{x}_t = \boldsymbol{\alpha}' + v\,\mathbf{w}'$ và $\mathbf{x}_v = \mathbf{w}$, nên ánh xạ chính quy tại nơi
 $$ \mathbf{x}_t \times \mathbf{x}_v = \boldsymbol{\alpha}' \times \mathbf{w} + v\,\mathbf{w}' \times \mathbf{w} \ne \mathbf{0} . $$ {#eq:rsf-ruled-normal}
 
@@ -47,6 +50,9 @@ Một mặt có thể chứa nhiều hơn một họ đường thẳng.
 Một mặt chính quy là một **mặt kẻ kép** khi qua mỗi điểm của nó có hai đường thẳng khác nhau mà các đoạn mở của chúng gần điểm đó nằm trong mặt.
 :::
 
+::: lean def:rsf-doubly-ruled
+:::
+
 ::: proposition prop:rsf-hyperboloid-ruled (Hyperboloid là mặt kẻ kép)
 Qua mỗi điểm $\mathbf{p}$ của hyperboloid $S \colon x^2 + y^2 - z^2 = 1$ có đúng hai đường thẳng nằm trong $S$. Với $\boldsymbol{\alpha}(t) = (\cos t, \sin t, 0)$, chúng là các đường thẳng $\boldsymbol{\alpha}(t) + v\,\big( \boldsymbol{\alpha}'(t) \pm \mathbf{e}_3 \big)$.
 :::
@@ -59,6 +65,9 @@ $$ 2s\,(p_1d_1 + p_2d_2 - p_3d_3) + s^2\,(d_1^2 + d_2^2 - d_3^2) = 0 . $$
 Với khẳng định thứ hai, điểm $\boldsymbol{\alpha}(t) + v\,(\boldsymbol{\alpha}' \pm \mathbf{e}_3) = (\cos t - v\sin t, \ \sin t + v\cos t, \ \pm v)$ có $x^2 + y^2 = 1 + v^2 = 1 + z^2$, nên các đường thẳng này nằm trong $S$. Hai tọa độ đầu của nó là vectơ $(1, v)$ quay một góc $t$. Cho $\mathbf{p} \in S$ và $v = \pm p_3$. Các vectơ $(1, v)$ và $(p_1, p_2)$ có cùng độ dài $\sqrt{1 + p_3^2}$, nên một phép quay một góc $t$ nào đó ánh xạ vectơ này thành vectơ kia. Khi đó $\mathbf{p}$ nằm trên đường thẳng ứng với $t$ này, với mỗi dấu. Hai đường thẳng có các phương $\boldsymbol{\alpha}' \pm \mathbf{e}_3$, nên chúng khác nhau.
 :::
 
+::: lean prop:rsf-hyperboloid-ruled
+:::
+
 @fig:rsf-ruled cho thấy hai họ đường thẳng trên hyperboloid, cùng với mặt đinh ốc và một mặt ống. Paraboloid hyperbolic $z = xy$ cũng là mặt kẻ kép (@exr:rsf-saddle-ruled), và một mặt phẳng chứa một đường thẳng qua mỗi điểm theo mỗi phương của nó.
 
 ## Mặt ống
@@ -68,6 +77,9 @@ Cho $\boldsymbol{\beta}$ là một đường cong được tham số hóa theo �
 ::: definition def:rsf-tube (Mặt ống)
 **Mặt ống** bán kính $r$ quanh $\boldsymbol{\beta}$ là ảnh của
 $$ \mathbf{x}(s, \theta) = \boldsymbol{\beta}(s) + r\,\big( \cos\theta\,\mathbf{N}(s) + \sin\theta\,\mathbf{B}(s) \big) . $$ {#eq:rsf-tube}
+:::
+
+::: lean def:rsf-tube
 :::
 
 Đặt $\mathbf{n} = \cos\theta\,\mathbf{N} + \sin\theta\,\mathbf{B}$ và $\mathbf{e} = -\sin\theta\,\mathbf{N} + \cos\theta\,\mathbf{B}$. Các phương trình Frenet @eq:cur-frenet cho

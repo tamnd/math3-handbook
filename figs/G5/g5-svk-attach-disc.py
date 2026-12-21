@@ -78,7 +78,7 @@ def plot(a, b, c):
         b.circle((sgn * R, 0), R, color="accent", width=1.2)
         b.arrow((sgn * R - 0.01, R), (sgn * R + 0.01, R), color="accent", width=1.0)
         b.label((sgn * R, R), x, pos="above", size="footnotesize")
-    b.point((0, 0), "x_0", pos="below", r=1.8, size="footnotesize")
+    b.point((0, 0), "x_0", pos="below", r=1.8, size="footnotesize", halo=True)
     b.arrow((-1.75, 0), (-1.38, 0), width=0.6)
     b.label((-1.565, 0), r"\varphi", pos="above", size="footnotesize")
 

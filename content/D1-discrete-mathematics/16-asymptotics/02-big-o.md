@@ -2,7 +2,7 @@
 title: The O, Ω and Θ notation
 ---
 
-Suppose that an algorithm takes $T(n) = 3n^2 + 5n + 7$ steps. On a faster machine each step is shorter, and another compiler may turn the 3 into a 2. The term $3n^2$ is the one that matters for large $n$: at $n = 1000$ it is 3 000 000, while $5n + 7$ is 5007. What stays the same on every machine is that $T(n)$ grows like $n^2$. The notation of this section keeps exactly this information.
+Suppose that an algorithm takes $T(n) = 3n^2 + 5n + 7$ steps. On a faster machine each step is shorter, and another compiler may turn the 3 into a 2. The term $3n^2$ is the one that matters for large $n$: at $n = 1000$ it is 3 000 000, while $5n + 7$ is 5007. What stays the same on every machine is that $T(n)$ grows like $n^2$.
 
 ## Big O
 
@@ -13,7 +13,7 @@ We write $f(n) = O(g(n))$, and say that $f$ is **big O** of $g$, if there are a 
 $$ |f(n)| \le C \, |g(n)| \qquad \text{for all } n \ge n_0 . $$ {#eq:asy-big-o}
 :::
 
-So up to a constant factor, $|f|$ is at most $|g|$ from some point on. @fig:big-o-definition shows the picture. The constant $C$ absorbs the differences between machines, and $n_0$ lets us ignore small inputs.
+@fig:big-o-definition shows the picture. The constant $C$ absorbs the differences between machines, and $n_0$ lets us ignore small inputs.
 
 ::: figure fig:big-o-definition {fig=d1-big-o-definition width=0.9}
 The meaning of $f(n) = O(g(n))$. The sequence $f$ (dots) may lie above $g$ for small $n$, and even above $C g$. From $n_0$ on it stays below $C g$ (the dashed curve).
@@ -33,7 +33,7 @@ To prove that $f(n) = O(g(n))$ is false, you show that no pair works.
 Suppose that $n^2 \le C n$ for all $n \ge n_0$. Divide by $n$: then $n \le C$ for all $n \ge n_0$. This is false for $n = \max(n_0, \lceil C \rceil + 1)$. So $n^2$ is not $O(n)$.
 :::
 
-The sign $=$ in $f(n) = O(g(n))$ is a tradition, and it is not an equation. We have $n = O(n^2)$ and $n^2 = O(n^2)$, but not $n = n^2$. Read $O(g(n))$ as "some function that is at most a constant times $|g(n)|$ for large $n$", and read the sign $=$ as "is". The statement only makes sense from left to right: $O(n) = n$ is not written. In this book $O$ for sequences always refers to $n \to \infty$. N1 uses the same letter for functions near a point, with the same idea.
+The sign $=$ in $f(n) = O(g(n))$ is a tradition, and it is not an equation. We have $n = O(n^2)$ and $n^2 = O(n^2)$, but not $n = n^2$. Read $O(g(n))$ as "some function that is at most a constant times $|g(n)|$ for large $n$", and read the sign $=$ as "is". The statement only makes sense from left to right: $O(n) = n$ is not written. In this book $O$ for sequences always refers to $n \to \infty$.
 
 ## Big Omega and big Theta
 
@@ -51,7 +51,7 @@ $$ c \, |g(n)| \le |f(n)| \le C \, |g(n)| \qquad \text{for all } n \ge n_0 . $$
 So $f(n) = \Omega(g(n))$ exactly when $g(n) = O(f(n))$: take $C = 1/c$. And $f(n) = \Theta(g(n))$ says that $f$ and $g$ have the same growth, up to constant factors. In @ex:asy-quadratic, $T(n) \ge 3n^2$ for all $n$, so $T(n) = \Theta(n^2)$.
 
 ::: pitfall pit:asy-big-o-is-not-theta (O is only an upper bound)
-The statement "insertion sort takes $O(n^2)$ steps" is true, and so is "binary search takes $O(n^2)$ steps". The second statement is weak, since binary search takes $O(\log n)$ steps. When you want to say that a cost grows exactly like $g$, write $\Theta(g)$. Many texts write $O$ where they mean $\Theta$; read them with care.
+The statement "insertion sort takes $O(n^2)$ steps" is true, and so is "binary search takes $O(n^2)$ steps". The second statement is weak, since binary search takes $O(\log n)$ steps. When you want to say that a cost grows exactly like $g$, write $\Theta(g)$.
 :::
 
 ## The rules
@@ -75,7 +75,7 @@ We leave the proof to @exr:asy-big-o-rules.
 ::: lean thm:big-o-rules
 :::
 
-Rule 2 says that in a sum the largest term wins. Rule 3 says that $O$ goes through products. Rule 4 says that bounds can be chained. Rule 5 lets you bound a loop term by term, but note that the constant $C$ must be the same for all $k$.
+Rule 2 says that in a sum the largest term wins. Rule 5 lets you bound a loop term by term, but note that the constant $C$ must be the same for all $k$.
 
 ::: corollary cor:asy-polynomial (Polynomials)
 Let $p(n) = a_d n^d + a_{d-1} n^{d-1} + \dots + a_0$ with real coefficients and $a_d > 0$. Then $p(n) = \Theta(n^d)$.

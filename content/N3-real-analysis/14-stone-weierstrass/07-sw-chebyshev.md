@@ -99,7 +99,7 @@ Let $n \ge 1$. Each polynomial $p(x) = x^n + \dots$ of degree $n$ with the leadi
 Write $p = x^n - r$ with $r \in P_{n-1}$. Then $\max |p| = \lVert x^n - r \rVert \ge E_{n-1}(x^n)$. The polynomial $r_0 = x^n - 2^{1-n} T_n$ lies in $P_{n-1}$, since the leading terms cancel. The error $x^n - r_0 = 2^{1-n} T_n$ takes the values $\pm 2^{1-n}$ with alternating signs at the $n + 1 = (n - 1) + 2$ points $\cos(k\pi/n)$. By @thm:sw-equioscillation, $r_0$ is a best approximation of degree $n - 1$, and $E_{n-1}(x^n) = 2^{1-n}$.
 :::
 
-So $2^{1-n} T_n$ is the monic polynomial of degree $n$ that stays closest to $0$ on $[-1, 1]$. In the error formula of polynomial interpolation at the points $x_0, \dots, x_n$, the product $(x - x_0) \cdots (x - x_n)$ appears. It is monic of degree $n + 1$, and its norm is smallest when the $x_i$ are the zeros of $T_{n+1}$. For this reason the interpolation at these points comes close to the best approximation, as the table below shows.
+In the error formula of polynomial interpolation at the points $x_0, \dots, x_n$, the product $(x - x_0) \cdots (x - x_n)$ appears. It is monic of degree $n + 1$, and its norm is smallest when the $x_i$ are the zeros of $T_{n+1}$. For this reason the interpolation at these points comes close to the best approximation, as the table below shows.
 
 ## The Remez algorithm
 
@@ -152,8 +152,6 @@ Three rounds of step 3 are enough here, because the start reference is close to 
 ::: figure fig:sw-remez-error {fig=n3-sw-remez-error width=0.85}
 The error $e^x - p_3^*(x)$ of the best approximation of degree $3$ to $e^x$ on $[-1, 1]$, with $p_3^*(x) = 0.99458 + 0.99567x + 0.54297x^2 + 0.17953x^3$. It takes the values $\pm 0.0055284$ (dashed lines) at the five points $-1$, $-0.6822$, $0.0495$, $0.7317$ and $1$, with alternating signs.
 :::
-
-The interpolant at the zeros of $T_{n+1}$ is within a factor $1.34$ of the best approximation in this table, and it needs no iteration. In practice this is often good enough.
 
 ::: check chk:sw-chebyshev
 1. Find the best approximation of degree $0$ to $x^2$ on $[-1, 2]$, and the points of equioscillation.

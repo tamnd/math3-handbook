@@ -66,8 +66,8 @@ def hyperboloid(a, b):
     s.dot(P + UP, r=0.05, color="series3", bias=0.2)
     s.draw()
     a.label(E3, r"\mathbf{e}_3", pos="below", size="footnotesize")
-    a.label(P, "p", pos="left", color="series3", size="footnotesize")
-    a.label(sheet(1.4, 0.0), r"B_r \mathbf{e}_3", pos="right", color="series2", size="footnotesize")
+    a.label(P, "p", pos="left", color="series3", size="footnotesize", halo=True)
+    a.label(sheet(1.4, 0.0), r"B_r \mathbf{e}_3", pos="right", color="series2", size="footnotesize", halo=True)
     a.label(sheet(1.5, -1.6), r"O(2)", pos="below", color="series1", size="footnotesize")
     b.view(-2.7, 2.7, -0.35, 3.45)
     for y in (0.5, 1.0, 2.0, 3.0):

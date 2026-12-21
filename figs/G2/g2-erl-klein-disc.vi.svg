@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.16pt" height="154.98pt" viewBox="0 0 304.16 154.98">
 <!-- figure g2-erl-klein-disc from figs/G2/g2-erl-klein-disc.py, function discs; fig:erl-klein-disc -->
-<metadata id="m3-figure">{"name": "g2-erl-klein-disc", "source": "figs/G2/g2-erl-klein-disc.py", "function": "discs", "labels": ["fig:erl-klein-disc"], "sha256": "dbf521512cc4f42ab3002c5311163cd9490517834f25f0b17f0e058d72765525", "alt": "Two discs side by side. Left: three straight chords cross at a point P, and a fourth chord L lies in the lower right and meets none of them. Right: the same four lines in the Poincare disc are arcs of circles. The three arcs cross at the image of P, the fourth arc L meets none of them, and each arc ends at the same two points of the circle as its chord on the left."}</metadata>
+<metadata id="m3-figure">{"name": "g2-erl-klein-disc", "source": "figs/G2/g2-erl-klein-disc.py", "function": "discs", "labels": ["fig:erl-klein-disc"], "sha256": "bec9ed70f4d91ef899feccb9b4ff8a0c718f22cbeb71b57be1b828f13d15905d", "alt": "Two discs side by side. Left: three straight chords cross at a point P, and a fourth chord L lies in the lower right and meets none of them. Right: the same four lines in the Poincare disc are arcs of circles. The three arcs cross at the image of P, the fourth arc L meets none of them, and each arc ends at the same two points of the circle as its chord on the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -68,6 +68,7 @@
 <path fill="#1f2328" d="M 32.87 14.15 C 32.87 13.49 32.33 12.96 31.68 12.96 C 31.02 12.96 30.48 13.49 30.48 14.15 C 30.48 14.81 31.02 15.34 31.68 15.34 C 32.33 15.34 32.87 14.81 32.87 14.15 Z M 32.87 14.15 "/>
 <path fill="#1f2328" d="M 101.19 126.97 C 101.19 126.31 100.66 125.78 100 125.78 C 99.34 125.78 98.81 126.31 98.81 126.97 C 98.81 127.63 99.34 128.16 100 128.16 C 100.66 128.16 101.19 127.63 101.19 126.97 Z M 101.19 126.97 "/>
 <path fill="#1f2328" d="M 136.19 70.97 C 136.19 70.31 135.66 69.78 135 69.78 C 134.34 69.78 133.8 70.31 133.8 70.97 C 133.8 71.63 134.34 72.16 135 72.16 C 135.66 72.16 136.19 71.63 136.19 70.97 Z M 136.19 70.97 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 47.41 47.48 L 41.07 47.48 C 40.53 47.48 40.08 47.93 40.08 48.47 L 40.08 55.33 C 40.08 55.88 40.53 56.33 41.07 56.33 L 47.41 56.33 C 47.96 56.33 48.41 55.88 48.41 55.33 L 48.41 48.47 C 48.41 47.93 47.96 47.48 47.41 47.48 Z M 47.41 47.48 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="41.571" y="54.819"/>
 </g>
@@ -105,6 +106,7 @@
 <path fill="#1f2328" d="M 198.01 14.15 C 198.01 13.49 197.48 12.96 196.82 12.96 C 196.16 12.96 195.63 13.49 195.63 14.15 C 195.63 14.81 196.16 15.34 196.82 15.34 C 197.48 15.34 198.01 14.81 198.01 14.15 Z M 198.01 14.15 "/>
 <path fill="#1f2328" d="M 266.34 126.97 C 266.34 126.31 265.8 125.78 265.14 125.78 C 264.49 125.78 263.95 126.31 263.95 126.97 C 263.95 127.63 264.49 128.16 265.14 128.16 C 265.8 128.16 266.34 127.63 266.34 126.97 Z M 266.34 126.97 "/>
 <path fill="#1f2328" d="M 301.34 70.97 C 301.34 70.31 300.8 69.78 300.14 69.78 C 299.48 69.78 298.95 70.31 298.95 70.97 C 298.95 71.63 299.48 72.16 300.14 72.16 C 300.8 72.16 301.34 71.63 301.34 70.97 Z M 301.34 70.97 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 220.62 52.32 L 214.28 52.32 C 213.73 52.32 213.28 52.76 213.28 53.31 L 213.28 60.17 C 213.28 60.71 213.73 61.16 214.28 61.16 L 220.62 61.16 C 221.17 61.16 221.61 60.71 221.61 60.17 L 221.61 53.31 C 221.61 52.76 221.17 52.32 220.62 52.32 Z M 220.62 52.32 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="214.773" y="59.653"/>
 </g>

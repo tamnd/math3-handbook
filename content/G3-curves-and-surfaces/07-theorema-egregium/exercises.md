@@ -157,3 +157,6 @@ example (E G Eu Ev Gu Gv Evv Guu : ℝ) :
   sorry
 ```
 :::
+
+::: lean exr:egr-lean
+:::

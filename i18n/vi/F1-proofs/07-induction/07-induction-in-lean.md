@@ -1,7 +1,7 @@
 ---
 title: Quy nạp trong Lean
 source: content/F1-proofs/07-induction/07-induction-in-lean.md
-source_hash: "3ce4d55d"
+source_hash: "d38bc82b"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Các tên `k` và `ih` sau `succ` là do ta chọn. Chúng đóng vai trò của
 
 Trong bước quy nạp, `rw [sumTo]` viết lại `sumTo (k + 1)` theo đẳng thức thứ hai của định nghĩa, nên mục tiêu trở thành `2 * (sumTo k + (k + 1)) = ...`. Sau đó `mul_add` nhân phá ngoặc, thành `2 * sumTo k + 2 * (k + 1)`. Bây giờ `rw [ih]` dùng giả thiết quy nạp, và thay `2 * sumTo k` bằng `k * (k + 1)`. Phần còn lại là đẳng thức
 $$ k(k + 1) + 2(k + 1) = (k + 1)(k + 2) , $$
-và đó là đại số phổ thông. Tactic `ring` chứng minh các đẳng thức suy ra từ các quy tắc của một vành giao hoán, và nó đóng mục tiêu. Đây là chuỗi bước của chứng minh @prop:gauss-sum. Tổng đến $k + 1$ bằng tổng đến $k$ cộng thêm một số hạng, giả thiết quy nạp thay thế tổng đến $k$, và đại số làm nốt phần còn lại.
+và đó là đại số phổ thông. Tactic `ring` chứng minh các đẳng thức suy ra từ các quy tắc của một vành giao hoán, và nó đóng mục tiêu. Đây là chuỗi bước của chứng minh @prop:gauss-sum.
 
 ## Tổng trong Mathlib
 

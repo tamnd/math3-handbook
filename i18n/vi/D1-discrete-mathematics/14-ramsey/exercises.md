@@ -108,9 +108,9 @@ Chứng minh rằng $W(2, 3) = 9$: mọi cách tô màu $\{1, \dots, 9\}$ bằng
 :::
 
 ::: exercise exr:ram-r333 {level=4}
-Greenwood và Gleason đã tìm ra một cách tô màu của $K_{16}$ bằng ba màu không có tam giác đơn sắc nào. Lấy trường $\mathbb{F}_{16}$ có 16 phần tử làm tập đỉnh. Các lập phương khác không tạo thành một nhóm con $C$ cấp 5 của nhóm nhân, và nhóm nhân là hợp của ba lớp ghép $C$, $gC$ và $g^2 C$ với một phần tử sinh $g$.
+Greenwood và Gleason đã tìm ra một cách tô màu của $K_{16}$ bằng ba màu không có tam giác đơn sắc nào. Lấy trường $\mathbb{F}_{16}$ có 16 phần tử làm tập đỉnh. Các lập phương khác không tạo thành một nhóm con $C$ cấp 5 của nhóm nhân, và nhóm nhân là hợp của ba lớp kề $C$, $gC$ và $g^2 C$ với một phần tử sinh $g$.
 
-1. Tô màu cạnh $\{x, y\}$ theo lớp ghép chứa $x - y$. Giải thích vì sao màu không phụ thuộc vào thứ tự của $x$ và $y$.
+1. Tô màu cạnh $\{x, y\}$ theo lớp kề chứa $x - y$. Giải thích vì sao màu không phụ thuộc vào thứ tự của $x$ và $y$.
 2. Hãy chỉ ra rằng có một tam giác đơn sắc khi và chỉ khi có $a, b \in C$ với $a + b \in C$.
 3. Hãy chỉ ra rằng không có $a$ và $b$ nào như vậy. Kết luận rằng $R(3, 3, 3) = 17$.
 :::

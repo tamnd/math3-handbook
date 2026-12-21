@@ -53,7 +53,7 @@ def angles(ax):
     s.arrow(P, P + 0.7 * W2, bias=200, color="ink", width=0.9)
     s.dot(P, r=0.035, bias=201)
     s.draw()
-    ax.angle(P, P + W1, P + W2, label=r"\vartheta", r=12)
+    ax.angle(P, P + W1, P + W2, label=r"\vartheta", r=16)
     ax.label(P + 0.5 * W1, r"\mathbf{w}_1", pos="below")
     ax.label(P + 0.7 * W2, r"\mathbf{w}_2", pos="above")
     ax.label(P, r"\mathbf{p}", pos="below")

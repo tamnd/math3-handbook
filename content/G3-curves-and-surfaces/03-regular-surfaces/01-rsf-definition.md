@@ -20,8 +20,14 @@ A set $S \subseteq \mathbb{R}^3$ is a **regular surface** when for each $\mathbf
 3. for each $\mathbf{q} \in U$ the differential $d\mathbf{x}_{\mathbf{q}} \colon \mathbb{R}^2 \to \mathbb{R}^3$ is one to one.
 :::
 
+::: lean def:rsf-regular-surface
+:::
+
 ::: definition def:rsf-parametrization (Parametrization and coordinates)
 A map $\mathbf{x}$ as in @def:rsf-regular-surface is a **surface parametrization** of $S$, also called a **coordinate chart**. The open set $\mathbf{x}(U) = V \cap S$ is a [coordinate neighbourhood]{.idx}, and $(u, v) = \mathbf{x}^{-1}(\mathbf{p})$ are the coordinates of $\mathbf{p}$. For a fixed $v_0$ the curve $u \mapsto \mathbf{x}(u, v_0)$ is a [coordinate curve]{.idx}, and so is $v \mapsto \mathbf{x}(u_0, v)$.
+:::
+
+::: lean def:rsf-parametrization
 :::
 
 @fig:rsf-opening shows a coordinate neighbourhood on a torus. The matrix of $d\mathbf{x}_{\mathbf{q}}$ is the $3 \times 2$ [[jacobian-matrix|Jacobian matrix]] with the columns $\mathbf{x}_u$ and $\mathbf{x}_v$. It is one to one exactly when the columns are linearly independent, that is, when $\mathbf{x}_u \times \mathbf{x}_v \ne \mathbf{0}$. So condition 3 says that $\mathbf{x}$ is a [[regular-surface-patch|regular surface patch]] in the sense of N2, with the normal $\mathbf{x}_u \times \mathbf{x}_v$ of @def:normal-vector never $\mathbf{0}$.
@@ -36,6 +42,9 @@ Let $U \subseteq \mathbb{R}^2$ be open and let $\mathbf{x} \colon U \to \mathbb{
 
 ::: proof
 For $\mathbf{p} \in \mathbf{x}(U)$ we have $\mathbf{x}^{-1}(\mathbf{p}) = \mathbf{g}(\mathbf{p})$. So $\mathbf{x}^{-1}$ is the restriction of $\mathbf{g}$ to $\mathbf{x}(U)$, and the restriction of a continuous map is continuous.
+:::
+
+::: lean lem:rsf-continuous-inverse
 :::
 
 ## The sphere by graphs
@@ -79,6 +88,9 @@ The sum of the squares of the three coordinates is $\big( 4r^2 + (r^2 - 1)^2 \bi
 The derivatives are
 $$ \mathbf{x}_u = \frac{2}{(1 + r^2)^2} \big( 1 - u^2 + v^2, \ -2uv, \ 2u \big) , \qquad \mathbf{x}_v = \frac{2}{(1 + r^2)^2} \big( -2uv, \ 1 + u^2 - v^2, \ 2v \big) . $$
 The dot product of the two vectors in brackets is $-2uv(1 - u^2 + v^2) - 2uv(1 + u^2 - v^2) + 4uv = 0$. The square of the length of the first is $(1 - u^2 + v^2)^2 + 4u^2v^2 + 4u^2 = (1 + u^2 + v^2)^2$, and the second is the same with $u$ and $v$ exchanged. This gives @eq:rsf-stereo-metric, and the two derivatives are orthogonal and not $\mathbf{0}$, so they are independent. The second chart is the mirror image of the first in the plane $z = 0$.
+:::
+
+::: lean prop:rsf-stereographic
 :::
 
 ::: figure fig:rsf-stereographic {fig=g3-rsf-stereographic width=0.7}

@@ -1,7 +1,7 @@
 ---
 title: Định lý Stone-Weierstrass
 source: content/N3-real-analysis/14-stone-weierstrass/index.md
-source_hash: "1e7c4023"
+source_hash: "03bf97c3"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Các đa thức xấp xỉ được những hàm liên tục nào, và trên nh�
 Hàm $|x|$ trên $[-1, 1]$ (màu xám) và các đa thức $p_n(x^2)$ với $n = 1$, $2$ và $3$, có bậc $2$, $4$ và $8$. Ở đây $p_n$ là các đa thức của N1 tiến tới $\sqrt t$ trên $[0, 1]$. Các sai số lớn nhất là $0.5$, $0.2590$ và $0.1761$, tại $x = \pm 1$, $x = \pm 0.539$ và $x = \pm 0.376$.
 :::
 
-Năm 1937, Marshall Stone biến ý tưởng này thành một định lý trên mọi không gian mêtric compact $K$. Một tập các hàm liên tục trên $K$ đóng với phép cộng, phép nhân và phép nhân với vô hướng là trù mật trong $C(K)$ ngay khi nó tách điểm và không triệt tiêu tại điểm nào. Chứng minh dùng $|x|$ để tạo ra giá trị lớn nhất và giá trị nhỏ nhất của các hàm, và dùng tính compact để chỉ cần hữu hạn hàm như vậy. Định lý bao gồm các đa thức nhiều biến, các đa thức lượng giác trên đường tròn và nhiều đại số hàm khác.
+Năm 1937, Marshall Stone biến ý tưởng này thành một định lý trên mọi không gian mêtric compact $K$. Một tập các hàm liên tục trên $K$ đóng với phép cộng, phép nhân và phép nhân với vô hướng là trù mật trong $C(K)$ ngay khi nó tách điểm và không triệt tiêu tại điểm nào. Chứng minh dùng $|x|$ để tạo ra giá trị lớn nhất và giá trị nhỏ nhất của các hàm, và dùng tính compact để chỉ cần hữu hạn hàm như vậy.
 
 Phần cuối của chương đặt một câu hỏi chặt hơn. Với một bậc $n$ cố định, đa thức nào gần $f$ nhất? Chebyshev trả lời năm 1854: sai số của đa thức tốt nhất đạt giá trị tuyệt đối lớn nhất của nó $n + 2$ lần, với dấu xen kẽ. Điều này dẫn tới các đa thức Chebyshev và tới thuật toán trao đổi của Remez, thuật toán tính xấp xỉ tốt nhất. Chương kết thúc bằng một cái nhìn lại toàn bộ cuốn sách.
 

@@ -55,7 +55,10 @@ def plot(c):
             c.rounded_rect(x - W / 2, y - H / 2, x + W / 2, y + H / 2, 0.12, color="ink", width=0.7,
                            fill=tint("accent", 0.92))
             sub = "n" if row == "n" else "n-1"
-            c.label((x - W / 2 + 0.05, y + H / 2), f"{col}_{{{sub}}}", pos="above right", size="footnotesize")
+            if row == "n":
+                c.label((x - W / 2 + 0.05, y + H / 2), f"{col}_{{{sub}}}", pos="above right", size="footnotesize")
+            else:
+                c.label((x - W / 2 + 0.05, y - H / 2), f"{col}_{{{sub}}}", pos="below right", size="footnotesize")
     for row, y in ROWS.items():
         c.arrow((-1.35, y), (-W / 2 - 0.08, y), width=0.6)
         c.label((-1.45, y), "0", pos="left")
@@ -69,7 +72,7 @@ def plot(c):
         c.arrow((x - 0.4, ROWS["n"] - H / 2 - 0.05), (x - 0.4, ROWS["n-1"] + H / 2 + 0.05), width=0.6,
                 label="\\partial", pos="left", at=0.5)
     for e in ZIGZAG:
-        c.point(spot(e), NAMES[e], pos="below", color="accent")
+        c.point(spot(e), NAMES[e], pos="left" if e == "b" else "below", color="accent")
     for s, t in zip(ZIGZAG, ZIGZAG[1:]):
         p, q = spot(s), spot(t)
         d = (q - p) / np.linalg.norm(q - p)

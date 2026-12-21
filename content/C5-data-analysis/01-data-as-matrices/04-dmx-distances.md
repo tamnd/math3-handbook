@@ -2,15 +2,15 @@
 title: Distances and similarities
 ---
 
-Many methods of this volume ask how near two items are. Clustering puts near items in one group, a nearest neighbour classifier copies the label of the nearest item, and multidimensional scaling draws items so that the distances on paper match the given ones. Each of these needs a distance between rows of $X$, and the choice of the distance is part of the model.
+Many methods of this volume ask how near two items are. Each of these needs a distance between rows of $X$, and the choice of the distance is part of the model.
 
 ## Three distances
 
 Let $x$ and $y$ be two rows of $X$, written as vectors in $\mathbb{R}^p$. The Euclidean distance is the [[euclidean-norm|Euclidean norm]] $\lVert x - y \rVert_2$, and the Manhattan distance is $\lVert x - y \rVert_1 = \sum_j \lvert x_j - y_j \rvert$. For nonzero $x$ and $y$, the **cosine similarity** is
 $$ \cos(x, y) = \frac{x^{\mathsf T} y}{\lVert x \rVert_2 \lVert y \rVert_2} . $$
-It is the cosine of the angle between the two vectors, so it lies in $[-1, 1]$ and does not change when we multiply $x$ or $y$ by a positive number. Text data, where a row counts the words of a document, often uses it, because a long document and a short one on the same subject point in the same direction.
+It is the cosine of the angle between the two vectors, so it lies in $[-1, 1]$ and does not change when we multiply $x$ or $y$ by a positive number.
 
-The first two penguins of the file are $x = (39.1, 18.7, 181, 3750)$ and $y = (39.5, 17.4, 186, 3800)$. Their Euclidean distance is 50.27 and their Manhattan distance is 56.7, and in both the 50 g of mass give almost all of it. Their cosine similarity is $0.9999997$, because both vectors point almost along the mass axis, as all penguins do. After standardization the Euclidean distance is 0.754, and all four measurements contribute. As in @sec:dmx-scaling, a distance on raw columns measures the column with the largest numbers.
+The first two penguins of the file are $x = (39.1, 18.7, 181, 3750)$ and $y = (39.5, 17.4, 186, 3800)$. Their Euclidean distance is 50.27 and their Manhattan distance is 56.7, and in both the 50 g of mass give almost all of it. Their cosine similarity is $0.9999997$, because both vectors point almost along the mass axis, as all penguins do. After standardization the Euclidean distance is 0.754, and all four measurements contribute.
 
 ## The Mahalanobis distance
 
@@ -26,7 +26,7 @@ If $S$ is the sample covariance and we keep only its diagonal $D_s^2$, then $d_M
 
 The 221 eruptions of Old Faithful with a measured duration give a $221 \times 2$ matrix of the wait before an eruption and the duration of the eruption, both in minutes. The mean is $\bar{x} = (72.16, 3.49)$, and
 $$ S = \begin{bmatrix} 211.51 & -12.19 \\ -12.19 & 1.489 \end{bmatrix} , \qquad r_{12} = -0.687 . $$
-A long eruption tends to follow a short wait. @fig:dmx-mahalanobis draws the data in z-scores, with the circles of Euclidean distance 1 and 2 and the ellipses of Mahalanobis distance 1 and 2 around the mean.
+@fig:dmx-mahalanobis draws the data in z-scores, with the circles of Euclidean distance 1 and 2 and the ellipses of Mahalanobis distance 1 and 2 around the mean.
 
 ::: figure fig:dmx-mahalanobis {fig=c5-dmx-mahalanobis width=0.85}
 The 221 measured eruptions of Old Faithful in z-scores of the wait and the duration. The dashed circles have Euclidean distance 1 and 2 from the mean, and the ellipses have Mahalanobis distance 1 and 2. The points A and B have the same Euclidean distance 2 from the mean. A goes against the correlation and has Mahalanobis distance 3.57, and B goes along it and has 1.54.
@@ -35,8 +35,6 @@ The 221 measured eruptions of Old Faithful in z-scores of the wait and the durat
 In z-scores the two points $A = (\sqrt 2, \sqrt 2)$ and $B = (\sqrt 2, -\sqrt 2)$ both lie at Euclidean distance 2 from the mean. A long wait followed by a long eruption is unusual in this data, and a long wait followed by a short eruption is common. The Mahalanobis distance sees this: $d_M(A, \bar{x}) = 3.57$ and $d_M(B, \bar{x}) = 1.54$. The eruption farthest from the mean in $d_M$ is a wait of 94 minutes followed by a duration of 4.42 minutes, at $d_M = 2.89$.
 
 Of the 221 eruptions, 47 lie within Mahalanobis distance 1 of the mean and 205 within distance 2. For normal data in the plane, the fraction within distance $r$ is $1 - e^{-r^2/2}$, which gives 39 and 86 percent. The data has 21 and 93 percent. The eruptions form two clusters, and few of them lie near the mean between the clusters. Chapter 8 fits a mixture of two normal laws to these data.
-
-The Mahalanobis distance does not depend on the units or on any other invertible linear change of the variables.
 
 ::: theorem thm:dmx-mahalanobis-invariance (Affine invariance of the Mahalanobis distance)
 Let $X \in \mathbb{R}^{n \times p}$ have a positive definite sample covariance matrix $S_X$. Let $A \in \mathbb{R}^{p \times p}$ be invertible, let $b \in \mathbb{R}^p$, and let $Y$ have the rows $y_i = A x_i + b$. Then $S_Y = A S_X A^{\mathsf T}$ is positive definite, and for all $x, x' \in \mathbb{R}^p$
@@ -97,8 +95,6 @@ for _, v := range z {
 }
 return math.Sqrt(s)
 ```
-
-The tests of the package check the theorem on Old Faithful. They map the data by a fixed invertible matrix that changes the wait to hours and mixes the two columns, compare the distances before and after, and check that the whitened data has covariance $I$.
 
 ## The Gram matrix and the matrix of distances
 

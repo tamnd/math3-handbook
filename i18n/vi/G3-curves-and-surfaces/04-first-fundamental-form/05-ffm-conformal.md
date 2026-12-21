@@ -1,7 +1,7 @@
 ---
 title: "Ánh xạ bảo giác và ánh xạ bảo toàn diện tích"
 source: content/G3-curves-and-surfaces/04-first-fundamental-form/05-ffm-conformal.md
-source_hash: "8a17cdd1"
+source_hash: "7ee26042"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một bản đồ Trái Đất trên một tờ giấy phẳng không thể gi�
 Cho $V \subseteq S$ là tập mở. Một vi phôi địa phương $\boldsymbol{\varphi} \colon V \to \bar S$ là một **ánh xạ bảo giác giữa các mặt** nếu có một hàm trơn $\lambda > 0$ trên $V$ sao cho
 $$ \langle d\boldsymbol{\varphi}_{\mathbf{p}}(\mathbf{w}_1), \, d\boldsymbol{\varphi}_{\mathbf{p}}(\mathbf{w}_2) \rangle = \lambda(\mathbf{p})^2 \, \langle \mathbf{w}_1, \mathbf{w}_2 \rangle $$ {#eq:ffm-conformal}
 với mọi $\mathbf{p} \in V$ và $\mathbf{w}_1, \mathbf{w}_2 \in T_{\mathbf{p}}S$. Số $\lambda(\mathbf{p})$ là [hệ số phóng]{.idx} tại $\mathbf{p}$.
+:::
+
+::: lean def:ffm-conformal
 :::
 
 Tại mỗi điểm, một ánh xạ bảo giác kéo giãn mọi vectơ tiếp xúc với cùng một hệ số $\lambda$. Hệ số $\lambda^2$ triệt tiêu trong @eq:ffm-angle, nên một ánh xạ bảo giác giữ nguyên góc giữa các đường cong. Ngược lại, một ánh xạ tuyến tính giữa các mặt phẳng giữ nguyên mọi góc là một bội của một phép đẳng cự tuyến tính (@exr:ffm-angle-linear). Vậy các ánh xạ bảo giác là các vi phôi địa phương giữ nguyên góc. Một phép đẳng cự địa phương là bảo giác với $\lambda = 1$.
@@ -62,6 +65,9 @@ Một người đi biển kẻ một đường thẳng trên bản đồ Mercato
 
 ::: definition def:ffm-equiareal (Ánh xạ bảo toàn diện tích)
 Cho $V \subseteq S$ là tập mở. Một vi phôi địa phương $\boldsymbol{\varphi} \colon V \to \bar S$ là một **ánh xạ bảo toàn diện tích** nếu $A(\boldsymbol{\varphi}(R)) = A(R)$ với mọi miền $R$ như trong @def:ffm-area nằm trong một tập mở mà trên đó $\boldsymbol{\varphi}$ là đơn ánh.
+:::
+
+::: lean def:ffm-equiareal
 :::
 
 Với các bản đồ $\mathbf{x}$ và $\bar{\mathbf{x}} = \boldsymbol{\varphi} \circ \mathbf{x}$, ánh xạ là bảo toàn diện tích đúng khi
