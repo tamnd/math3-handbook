@@ -992,6 +992,8 @@ symbols:
         meaning: the matrix of squared distances between the rows of a data matrix
       - scope: C5/09-spectral-clustering
         meaning: the diagonal matrix of the degrees of a weighted graph
+      - scope: A8/11-modular-representations
+        meaning: the decomposition matrix of G at p
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -1388,6 +1390,8 @@ symbols:
         scope: F6
       - scope: C4
         meaning: the segment of the points (1 - t) x + t y with 0 <= t <= 1
+      - scope: A8/11-modular-representations
+        meaning: the span of the commutators ab - ba in an algebra A, as [A, A]
   - latex: '(., .)'
     meaning: the open interval from a to b
     concept: interval
@@ -2314,6 +2318,8 @@ symbols:
         scope: P3
       - meaning: the functional f -> the integral of f g on L^p, for a g in L^q, as \varphi_g
         scope: N7/06-lp-duals-reflexivity
+      - scope: A8/11-modular-representations
+        meaning: the Brauer character of a k[G]-module V, as \varphi_V
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -3271,6 +3277,8 @@ symbols:
         scope: P3/13-brownian-motion
       - meaning: the bound on the multipliers of the support vector machine
         scope: C5/11-kernel-methods
+      - scope: A8/11-modular-representations
+        meaning: the Cartan matrix of k[G]
   # N3 Real Analysis, Chapter 5
   - latex: '\omega_f(.)'
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
@@ -7383,3 +7391,7 @@ symbols:
     meaning: the random Fourier features of a point x, a vector in R^D whose inner products approximate the Gaussian kernel
     concept: random-fourier-features
     volume: C5
+  # A8 Representations of Finite Groups, Chapter 11
+  - latex: 'J_j'
+    meaning: the module k[x]/((x - 1)^j) of C_p, a Jordan block of size j
+    volume: A8
