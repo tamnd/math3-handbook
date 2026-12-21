@@ -60,10 +60,10 @@ def angle_sum(c):
     c.polygon([A, B, C])
     c.segment(D, E, color="muted")
     mark(c, A, B, C, label=r"\alpha", r=14, color="accent")
-    mark(c, B, C, A, label=r"\beta", r=14)
+    mark(c, B, C, A, label=r"\beta", r=18)   # a narrow angle: a larger arc gives the label room
     mark(c, C, A, B, label=r"\gamma", r=11)
     mark(c, C, D, A, label=r"\alpha", r=14, color="accent")
-    mark(c, C, B, E, label=r"\beta", r=14)
+    mark(c, C, B, E, label=r"\beta", r=18)
     for p, n, pos in ((A, "A", "below left"), (B, "B", "below right"), (C, "C", "above"), (D, "D", "left"),
                       (E, "E", "right")):
         c.point(p, n, pos=pos)

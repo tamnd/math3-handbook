@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="129.81pt" height="107.81pt" viewBox="0 0 129.81 107.81">
 <!-- figure s16-pll-ssa from figs/S16/s16-pll-sum.py, function ssa; fig:pll-ssa -->
-<metadata id="m3-figure">{"name": "s16-pll-ssa", "source": "figs/S16/s16-pll-sum.py", "function": "ssa", "labels": ["fig:pll-ssa"], "sha256": "44563ae6b6f547039515203f6780a08cc1e810c5b9c5f1ae467fee4c84c7d7ea"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pll-ssa", "source": "figs/S16/s16-pll-sum.py", "function": "ssa", "labels": ["fig:pll-ssa"], "sha256": "944a0733e06e4ba725523c44d53448be3a98664cfee2a70025aa7bb631aab441"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

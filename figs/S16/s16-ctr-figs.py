@@ -106,7 +106,7 @@ def opening(a, b):
     P, Q, R = A((0.0, 0.0)), A((2.2, 0.0)), A((0.8, 1.7))
     H = folds(a, P, Q, R, out=False)
     check(orient(P, Q, H) > 0 and orient(Q, R, H) > 0 and orient(R, P, H) > 0, "H inside the acute triangle")
-    a.point(H, "H", pos="right", color="series2")
+    a.point(H, "H", pos="right", color="series2", halo=True)   # three folds meet at H: the label is on a white box
     a.caption = "acute"
     P, Q, R = A((0.0, 0.0)), A((2.4, 0.0)), A((0.45, 0.4))
     check(float((P - R) @ (Q - R)) < 0, "obtuse angle")
@@ -157,7 +157,8 @@ def circumcentre_fig(a, b, cc):
         for P, Q in ((Pa, Pb), (Pb, Pc), (Pc, Pa)):
             M = (P + Q) / 2
             bisector_line(cv, P, Q, M, O)
-        cv.point(O, "O", pos={"acute": 122, "right": 210, "obtuse": 0}[cap], color="series2")
+        cv.point(O, "O", pos={"acute": 122, "right": 210, "obtuse": 0}[cap], color="series2",
+                 gap=5)   # clear of the bisectors through O
         name(cv, ((Pa, "A", "left"), (Pb, "B", "right"), (Pc, "C", "above" if cap != "obtuse" else "below")))
         cv.caption = cap
     check(abs(float((A((-r, 0)) - A((r * math.cos(math.radians(118)), r * math.sin(math.radians(118))))) @
@@ -285,5 +286,6 @@ def nine_point_fig(c):
         c.point(p, color="series2")
     for p in halves:
         c.point(p, color="series3")
-    name(c, ((Pa, "A", "above"), (Pb, "B", "below left"), (Pc, "C", "below right"), (O, "O", "right"),
-             (H, "H", 125), (N, "N", "below")))
+    name(c, ((Pa, "A", "above"), (Pb, "B", "below left"), (Pc, "C", "below right"), (O, "O", "above right"),
+             (N, "N", "below")))
+    c.point(H, "H", pos=125, gap=5)   # clear of the dashed altitude that comes in from the left
