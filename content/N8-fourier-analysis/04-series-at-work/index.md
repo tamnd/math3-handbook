@@ -2,13 +2,13 @@
 title: "Fourier series at work: the isoperimetric inequality, Weyl equidistribution and the heat equation on the circle"
 ---
 
-Take a closed string of length $2\pi$ and lay it on a table. As a circle it encloses the area $\pi = 3.14159$. As an ellipse with one axis twice the other it encloses $2.64260$, and as a square only $\pi^2/4 = 2.46740$. @fig:fwrk-opening draws the three shapes. Among all closed curves of a given length, the circle encloses the most area. This chapter proves that with Fourier series, by Hurwitz's argument of 1902.
+Take a closed string of length $2\pi$ and lay it on a table as a circle, an ellipse or a square (@fig:fwrk-opening). The circle encloses the most area. Among all closed curves of a given length it always does, and this chapter proves that with Fourier series, by Hurwitz's argument of 1902.
 
 ::: figure fig:fwrk-opening {fig=n8-fwrk-opening width=0.95}
 Three closed curves of length $2\pi$: a circle of radius $1$, an ellipse with semi-axes $1.29705$ and $0.64852$, and a square of side $\pi/2$. Their areas are $3.14159$, $2.64260$ and $2.46740$, and the ratios $4\pi A/L^2$ are $1$, $0.84117$ and $0.78540$.
 :::
 
-The same tools answer two more questions. How do the fractional parts of $\sqrt2, 2\sqrt2, 3\sqrt2, \dots$ fill the interval $[0, 1)$? And how does heat spread in a ring? In each case a problem about functions becomes a problem about their coefficients, where it is easy. The chapter ends with the Weierstrass function, whose lack of a derivative can be read from its coefficients.
+The same tools tell how the fractional parts of $\sqrt2, 2\sqrt2, 3\sqrt2, \dots$ fill $[0, 1)$ and how heat spreads in a ring. Each time a problem about functions becomes an easier problem about coefficients.
 
 ## Goals
 

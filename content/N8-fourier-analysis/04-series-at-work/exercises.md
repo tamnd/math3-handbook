@@ -119,7 +119,7 @@ In Lean with Mathlib, `fourierCoeffOn hab f n` is the coefficient of $f$ on an i
 
 ## Talk about it
 
-- Hurwitz's proof compares two sums term by term, and the comparison is $n^2 \ge n$. Explain to a classmate why this simple inequality carries the whole isoperimetric theorem, and what it hides about the curve.
-- Weyl's criterion trades intervals for waves. Discuss why waves are easier to test than intervals, and what is lost when one passes back from waves to intervals.
-- The heat equation smooths at once and cannot be run backward. Explain both facts with the factors $e^{-n^2 t}$, and say what they mean for a physical ring.
+- Hurwitz's proof rests on $n^2 \ge n$. Explain to a classmate why this simple inequality carries the whole isoperimetric theorem.
+- Weyl's criterion trades intervals for waves. Discuss why waves are easier to test than intervals.
+- The heat equation smooths at once and cannot be run backward. Explain both facts with the factors $e^{-n^2 t}$.
 - Project: draw the Weierstrass function with $a = \frac12$ and $b = 2$, $3$ and $5$, and zoom in at a point of your choice. Measure how the height of the graph over an interval of width $h$ depends on $h$, and relate the exponent to $\log a/\log b$.

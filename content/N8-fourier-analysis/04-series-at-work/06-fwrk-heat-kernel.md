@@ -19,7 +19,7 @@ So $H_t * f$ is the series @eq:fwrk-heat-series. Informally, $H_t(\theta)$ is th
 The heat kernel on the circle $H_t$ on $[-\pi, \pi]$ for $t = 0.01$, $0.1$ and $1$. The peaks $H_t(0)$ are $17.72454$, $5.60499$ and $1.77264$, and the values at $\theta = \pi$ are $0.00000$, $0.00000$ and $0.30063$. Each curve has mean $1$ over the circle.
 :::
 
-The peak $H_1(0) = \sum_n e^{-n^2} = 1.7726372$ is close to $\sqrt\pi = 1.7724539$, and $H_{0.01}(0)$ and $H_{0.1}(0)$ agree with $\sqrt{\pi/t}$ to all the digits shown. This is no accident. Chapter 7 proves, by the Poisson summation formula, that $\sum_n e^{-n^2 t} = \sqrt{\pi/t} \sum_k e^{-\pi^2 k^2/t}$. At $t = 1$ the terms $k = \pm 1$ add the relative amount $2 e^{-\pi^2} = 0.00010$.
+The peak $H_1(0) = \sum_n e^{-n^2} = 1.7726372$ is close to $\sqrt\pi = 1.7724539$, and $H_{0.01}(0)$ and $H_{0.1}(0)$ agree with $\sqrt{\pi/t}$ to all the digits shown. Chapter 7 proves, by the Poisson summation formula, that $\sum_n e^{-n^2 t} = \sqrt{\pi/t} \sum_k e^{-\pi^2 k^2/t}$. At $t = 1$ the terms $k = \pm 1$ add the relative amount $2 e^{-\pi^2} = 0.00010$.
 
 ## A good kernel
 
@@ -41,7 +41,7 @@ $$ \frac{1}{2\pi} \int_{-\pi}^{\pi} H_t(\theta) (1 - \cos\theta) \, d\theta = \h
 On $\delta \le |\theta| \le \pi$ we have $1 - \cos\theta \ge 1 - \cos\delta$, and the integrand is at least $0$ everywhere by part 2. So $(1 - \cos\delta) \frac{1}{2\pi} \int_{\delta \le |\theta| \le \pi} H_t \le 1 - e^{-t}$.
 :::
 
-The proof of part 2 gives $H_t \ge 0$ from the maximum principle. Chapter 7 writes $H_t$ as a sum of Gaussians by Poisson summation, which shows the stronger fact $H_t > 0$. The kernel is concentrated: for $\delta = \frac12$ and $t = 0.01$ the bound of part 3 is $0.51$, against the total $2\pi$.
+Chapter 7 writes $H_t$ as a sum of Gaussians by Poisson summation, which shows the stronger fact $H_t > 0$. The kernel is concentrated: for $\delta = \frac12$ and $t = 0.01$ the bound of part 3 is $0.51$, against the total $2\pi$.
 
 ## Every continuous initial temperature
 
@@ -52,11 +52,11 @@ With the kernel, @thm:fwrk-heat extends to every continuous $f$. Put $u(\cdot, t
 3. For real $f$, $\min f \le u \le \max f$, since $H_t \ge 0$ has mean $1$.
 4. The proof of part 4 of @thm:fwrk-heat used only the continuity of $f$, so $u$ is the only solution.
 
-For a bounded integrable $f$ the temperature tends to $f(\theta)$ at each point of continuity, by part 1 of @thm:fejr-good-kernel. At a jump it tends to the average of the two one-sided limits, by part 4, since $H_t$ is even. For the square wave this explains @fig:fwrk-heat. The curves stay between $-1$ and $1$, and they pass through $0$ at the jumps.
+For a bounded integrable $f$ the temperature tends to $f(\theta)$ at each point of continuity, by part 1 of @thm:fejr-good-kernel. At a jump it tends to the average of the two one-sided limits, by part 4, since $H_t$ is even. So the curves of @fig:fwrk-heat pass through $0$ at the jumps of $w$.
 
 ## Weierstrass's theorem by heat
 
-In @exr:sw-heat, N3 followed Weierstrass's own proof of his approximation theorem, which smooths a function with the kernel $e^{-x^2/s}$ on the line. The same idea on the circle proves the trigonometric form. Let $f$ be continuous on $\mathbb{T}$ and $\varepsilon > 0$. Choose $t$ with $|H_t * f - f| < \varepsilon$ everywhere. The coefficients $e^{-n^2 t} \hat f(n)$ of $H_t * f$ are summable, so by @thm:fser-absolute-convergence its partial sums converge to it uniformly. A partial sum $P$ with $|P - H_t * f| < \varepsilon$ is a trigonometric polynomial with $|P - f| < 2\varepsilon$. Here heat does the work that the Fejér kernel did in Chapter 2.
+In @exr:sw-heat, N3 followed Weierstrass's own proof of his approximation theorem, which smooths a function with the kernel $e^{-x^2/s}$ on the line. The same idea on the circle proves the trigonometric form. Let $f$ be continuous on $\mathbb{T}$ and $\varepsilon > 0$. Choose $t$ with $|H_t * f - f| < \varepsilon$ everywhere. The coefficients $e^{-n^2 t} \hat f(n)$ of $H_t * f$ are summable, so by @thm:fser-absolute-convergence its partial sums converge to it uniformly. A partial sum $P$ with $|P - H_t * f| < \varepsilon$ is a trigonometric polynomial with $|P - f| < 2\varepsilon$.
 
 ::: check chk:fwrk-heat-kernel
 1. Compute $\hat H_t(n)$ and use it to show $H_s * H_t = H_{s + t}$ for $s, t > 0$.

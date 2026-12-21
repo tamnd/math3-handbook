@@ -2,7 +2,7 @@
 title: A continuous function with no derivative
 ---
 
-N3 defined the Weierstrass function $W(x) = \sum_{k \ge 0} a^k \cos(b^k \pi x)$, with $0 < a < 1$ and $b > 1$ (@def:baire-weierstrass-function). It proved, following Weierstrass, that $W$ has a derivative at no point when $b$ is an odd integer and $ab > 1 + \frac{3\pi}{2}$ (@prop:baire-weierstrass-function). That proof compares difference quotients at points chosen by hand. N3 also proved, with Baire's theorem, that most continuous functions have no derivative (@thm:baire-nowhere-differentiable), but that proof names no function. This section proves the result for every integer $b \ge 2$ and every $ab > 1$, by reading the Fourier coefficients of $W$ one block at a time. The tool is a kernel whose coefficients equal $1$ on a whole block.
+N3 defined the Weierstrass function $W(x) = \sum_{k \ge 0} a^k \cos(b^k \pi x)$, with $0 < a < 1$ and $b > 1$ (@def:baire-weierstrass-function). It proved, following Weierstrass, that $W$ has a derivative at no point when $b$ is an odd integer and $ab > 1 + \frac{3\pi}{2}$ (@prop:baire-weierstrass-function). N3 also proved by Baire's theorem that most continuous functions have no derivative (@thm:baire-nowhere-differentiable). This section proves the result for every integer $b \ge 2$ and every $ab > 1$, by reading the Fourier coefficients of $W$ one block at a time.
 
 ## Delayed means
 
@@ -63,7 +63,7 @@ $$ a^n \cos(b^n \theta_0) = s_n(\theta_0) - s_{n-1}(\theta_0) , \qquad -(ab)^n \
 For $n \ge 2$ the first gives $a^n |\cos(b^n \theta_0)| \le C_1 (n + b(n - 1)) b^{-n}$, so $|\cos(b^n \theta_0)| \le C_1 (1 + b) n (ab)^{-n}$. The second gives $|\sin(b^n \theta_0)| \le 2 C_1 n (ab)^{-n}$. Since $ab > 1$, both tend to $0$ as $n \to \infty$, which contradicts $\cos^2 + \sin^2 = 1$.
 :::
 
-The proof never chooses a difference quotient. It uses only the shape of the coefficients: they live on the sparse frequencies $b^k$, and the kernel $T_{b^n - 1}$ cuts the series between two of them. The Fejér means would not do, since $\hat F_N(m) < 1$ for $m \ne 0$ and so $F_N * g$ is never a partial sum. The method follows Stein and Shakarchi [@steinshakarchi2003a, Chapter 4]. The example $\sum 2^{-k} \cos(3^k \pi x)$ of N3, with $ab = \frac32$, is covered. @fig:fwrk-weierstrass draws it with two zooms.
+The proof uses only the shape of the coefficients: they live on the sparse frequencies $b^k$, and $T_{b^n - 1}$ cuts the series between two of them. The method follows Stein and Shakarchi [@steinshakarchi2003a, Chapter 4]. The example $\sum 2^{-k} \cos(3^k \pi x)$ of N3, with $ab = \frac32$, is covered. @fig:fwrk-weierstrass draws it with two zooms.
 
 ::: figure fig:fwrk-weierstrass {fig=n8-fwrk-weierstrass panels=3 width=1.0}
 The Weierstrass function $W(x) = \sum_{k \ge 0} 2^{-k} \cos(3^k \pi x)$, summed through $k = 14$. (a)~On $[-1, 1]$. (b)~On the box of width $\frac29$ around $x = 0.3$ marked in (a). (c)~On the box of width $\frac{2}{81}$ marked in (b). The heights of the three views are $4.00$, $1.52$ and $0.43$. Each zoom by the factor $9$ shrinks the height by less than $4$, and the graph stays as rough as before.

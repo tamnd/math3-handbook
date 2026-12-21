@@ -8,7 +8,7 @@ N2 derived the [[heat-equation|heat equation]] $\kappa T_t = k \Delta T$ (@eq:sg
 
 Fourier looked for solutions of the form $u = a(t) b(\theta)$. Then $a' b = a b''$, so $a'/a = b''/b$ wherever neither vanishes. The left side depends only on $t$ and the right side only on $\theta$, so both equal a constant $-\lambda$. A solution of $b'' = -\lambda b$ with period $2\pi$ exists only for $\lambda = n^2$ with $n$ an integer, and then $b = e^{in\theta}$ and $e^{-in\theta}$ span the solutions. Then $a = e^{-n^2 t}$. These are the eigenvalues $n^2$ of $-\frac{d^2}{d\theta^2}$ from Section 4.2. A sum of solutions is a solution, and the initial values $u(\theta, 0) = f(\theta)$ require the coefficients $\hat f(n)$. This gives the series @eq:fwrk-heat-series.
 
-The argument guesses the form of the solution. The next theorem proves that the series is a solution, and that there is no other.
+The next theorem proves that the guess is a solution, and the only one.
 
 ::: theorem thm:fwrk-heat (The heat equation on the circle)
 Let $f$ be continuous on $\mathbb{T}$ with $\sum_n |\hat f(n)| < \infty$. Define $u$ by @eq:fwrk-heat-series for $t > 0$, and put $u(\theta, 0) = f(\theta)$.
@@ -33,7 +33,7 @@ $$ a'(t) = \frac{1}{2\pi} \int_{-\pi}^{\pi} v_{\theta\theta}(\theta, t) e^{-in\t
 So $e^{n^2 t} a(t)$ is constant on $(0, \infty)$, and $a(t) = e^{-n^2 (t - \tau)} a(\tau)$ for $0 < \tau \le t$. The function $v$ is uniformly continuous on $\mathbb{T} \times [0, 1]$, so $a(\tau) \to \hat f(n)$ as $\tau \to 0$. Hence $a(t) = e^{-n^2 t} \hat f(n)$, which is the coefficient of $u(\cdot, t)$ by part 1. By @thm:fser-uniqueness, $v(\cdot, t) = u(\cdot, t)$.
 :::
 
-Part 1 settles the first part of @exr:fser-heat-ring, since it uses only the bound $|\hat f(n)| \le \lVert f \rVert_1$, which holds for every $f \in L^1(\mathbb{T})$. Part 3 is the maximum principle: the temperature never rises above the hottest initial point. Part 4 shows that Fourier's guess was the only possible answer. Section 4.6 extends parts 2 and 3 to every continuous $f$, with the heat kernel on the circle. Each wave decays at the rate $e^{-n^2 t}$, so the high frequencies die first, and @exr:fwrk-energy measures the decay in $L^2$.
+Part 1 settles the first part of @exr:fser-heat-ring, since it uses only the bound $|\hat f(n)| \le \lVert f \rVert_1$, which holds for every $f \in L^1(\mathbb{T})$. Part 3 is the maximum principle: the temperature never rises above the hottest initial point. Section 4.6 extends parts 2 and 3 to every continuous $f$, and @exr:fwrk-energy measures the decay in $L^2$.
 
 ## The square wave
 
@@ -68,7 +68,7 @@ for k := range c {
 u := idft(c)
 ```
 
-The square wave is sampled with the value $0$ at its jumps $\theta = 0$ and $\theta = \pi$. The discrete coefficients then differ from $\hat w(n)$ by a relative error of about $(\pi n)^2/(3M^2)$ for small $n$. For $M = 1024$ the tests of the package find the values of @fig:fwrk-heat at $\theta = \frac{\pi}{2}$ to within $10^{-5}$.
+The square wave is sampled with the value $0$ at its jumps. For $M = 1024$ the tests of the package find the values of @fig:fwrk-heat at $\theta = \frac{\pi}{2}$ to within $10^{-5}$.
 
 ::: check chk:fwrk-heat
 1. Solve the heat equation on the circle with $f(\theta) = 2 + \sin\theta$. What is the limit as $t \to \infty$?

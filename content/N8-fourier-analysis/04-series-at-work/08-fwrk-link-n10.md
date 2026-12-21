@@ -2,7 +2,7 @@
 title: "Link: Weyl's theorem in N10"
 ---
 
-This section compares Section 4.4 with the proof of Weyl's theorem by ergodic theory in N10. The later chapters do not depend on it.
+This section compares Section 4.4 with the ergodic proof of N10. Nothing later depends on it.
 
 ## Equidistribution and rotations {#sec:fwrk-link-n10 link=N10}
 

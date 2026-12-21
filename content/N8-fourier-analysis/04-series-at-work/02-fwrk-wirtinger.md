@@ -16,7 +16,7 @@ $$ \lVert f' \rVert_2^2 - \lVert f \rVert_2^2 = \sum_{n \ne 0} n^2 |\hat f(n)|^2
 Every term on the right is at least $0$, which proves @eq:fwrk-wirtinger. Equality holds exactly when every term is $0$. Since $n^2 - 1 > 0$ for $|n| \ge 2$, this means $\hat f(n) = 0$ for $|n| \ge 2$. Then $f$ and $g = \hat f(1) e^{i\theta} + \hat f(-1) e^{-i\theta}$ are continuous with the same coefficients, so $f = g$ by @thm:fser-uniqueness. With $a = \hat f(1) + \hat f(-1)$ and $b = i(\hat f(1) - \hat f(-1))$ we get $g = a \cos\theta + b \sin\theta$. Conversely, $f = a \cos\theta + b \sin\theta$ has $\hat f(n) = 0$ for $|n| \ne 1$, and the sum @eq:fwrk-wirtinger-gap is $0$.
 :::
 
-The inequality @eq:fwrk-wirtinger is **Wirtinger's inequality**. Both hypotheses matter. A nonzero constant has $f' = 0$, and the mean condition excludes it. The identity @eq:fwrk-wirtinger-gap measures how far $f$ is from the case of equality: the gap is a weighted energy of the waves with $|n| \ge 2$. The proof uses only the rule $\widehat{f'}(n) = in \hat f(n)$, and Chapter 3 extends it to every $f$ with a derivative in $L^2(\mathbb{T})$.
+The inequality @eq:fwrk-wirtinger is **Wirtinger's inequality**. The mean condition excludes the constants, which have $f' = 0$. The proof uses only the rule $\widehat{f'}(n) = in \hat f(n)$, and Chapter 3 extends it to every $f$ with a derivative in $L^2(\mathbb{T})$.
 
 For an example, take the triangle wave of Chapter 1 minus its mean, $f(\theta) = |\theta| - \frac{\pi}{2}$ on $[-\pi, \pi]$. It is continuous and piecewise $C^1$, with $f' = -1$ on $(-\pi, 0)$ and $f' = 1$ on $(0, \pi)$. So $\lVert f' \rVert_2 = 1$, and
 $$ \lVert f \rVert_2^2 = \frac{1}{2\pi} \int_{-\pi}^{\pi} \Big( |\theta| - \frac{\pi}{2} \Big)^2 d\theta = \frac{\pi^2}{12} , $$
@@ -42,13 +42,13 @@ with equality exactly when $g(x) = c \sin x$ for a constant $c$. On $[0, \ell]$ 
 Extend $g$ to an odd function on $[-\pi, \pi]$ by $f(-x) = -g(x)$, and then with period $2\pi$. Since $g(0) = 0$ the two halves agree at $0$, and since $g(\pi) = 0$ the values at $\pm\pi$ agree. So $f$ is continuous on $\mathbb{T}$ and piecewise $C^1$. It is odd, so its mean is $0$. The integrals of $|f|^2$ and $|f'|^2$ over $[-\pi, \pi]$ are twice those of $|g|^2$ and $|g'|^2$ over $[0, \pi]$, and @thm:fwrk-wirtinger gives the inequality. In the case of equality $f = a \cos x + b \sin x$, and $f(0) = 0$ forces $a = 0$. For $[0, \ell]$, apply the result to $g(\ell x/\pi)$.
 :::
 
-The constants $(\ell/2\pi)^2$ and $(\ell/\pi)^2$ differ by the factor $4$. The odd extension doubles the length of the interval, and the extremal function $\sin x$ fills only half a period of $\sin$ on $[0, \pi]$.
+The constants $(\ell/2\pi)^2$ and $(\ell/\pi)^2$ differ by the factor $4$, because the odd extension doubles the length of the interval.
 
 ## The first eigenvalue
 
-Wirtinger's inequality is a statement about the [[eigenvalue|eigenvalues]] of $-\frac{d^2}{d\theta^2}$. On functions of period $2\pi$ the waves are eigenfunctions, $-e_n'' = n^2 e_n$, so the eigenvalues are $0, 1, 4, 9, \dots$. The eigenvalue $0$ belongs to the constants, and the condition $\hat f(0) = 0$ removes them. For $f$ of class $C^2$, an integration by parts over a period gives $\lVert f' \rVert_2^2 = \langle f, -f'' \rangle$. The inequality then says that the quotient $\langle f, -f'' \rangle / \lVert f \rVert_2^2$ is at least the smallest remaining eigenvalue, $1$. It is the form for functions of Rayleigh's theorem (@thm:rayleigh), and the proof is the same: by @eq:fwrk-wirtinger-gap the quotient is an average of the numbers $n^2$, $n \ne 0$, with the weights $|\hat f(n)|^2$.
+Wirtinger's inequality is a statement about the [[eigenvalue|eigenvalues]] of $-\frac{d^2}{d\theta^2}$. On functions of period $2\pi$ the waves are eigenfunctions, $-e_n'' = n^2 e_n$, so the eigenvalues are $0, 1, 4, 9, \dots$. For $f$ of class $C^2$, an integration by parts over a period gives $\lVert f' \rVert_2^2 = \langle f, -f'' \rangle$. The inequality then says that the quotient $\langle f, -f'' \rangle / \lVert f \rVert_2^2$ is at least the smallest remaining eigenvalue, $1$. It is the form for functions of Rayleigh's theorem (@thm:rayleigh), and the proof is the same: by @eq:fwrk-wirtinger-gap the quotient is an average of the numbers $n^2$, $n \ne 0$, with the weights $|\hat f(n)|^2$.
 
-On $[0, \pi]$ with zero ends the eigenfunctions are $\sin nx$, $n \ge 1$, with the eigenvalues $n^2$, and the smallest is again $1$. On $[0, \ell]$ the smallest is $(\pi/\ell)^2$, the reciprocal of the constant of @prop:fwrk-wirtinger-interval. Section 4.5 meets the same eigenvalues as the decay rates $e^{-n^2 t}$ of the heat equation.
+On $[0, \pi]$ with zero ends the eigenfunctions are $\sin nx$, $n \ge 1$, with the eigenvalues $n^2$, and the smallest is again $1$. On $[0, \ell]$ the smallest is $(\pi/\ell)^2$, the reciprocal of the constant of @prop:fwrk-wirtinger-interval.
 
 ::: check chk:fwrk-wirtinger
 1. Check @eq:fwrk-wirtinger for $f(\theta) = \sin 2\theta$. What is the ratio $\lVert f \rVert_2 / \lVert f' \rVert_2$?

@@ -2,7 +2,7 @@
 title: Weyl's equidistribution theorem
 ---
 
-Section 4.1 counted the fractional parts of $n\sqrt2$ in an interval and found close to the fair share. This section turns the observation into a theorem. The tool is Fejér's theorem, which lets us test a sequence against the waves $e^{2\pi i k x}$ instead of against intervals. In this section functions have period $1$, and $x - \lfloor x \rfloor$ is the fractional part of $x$.
+This section turns the counts of Section 4.1 into a theorem. The tool is Fejér's theorem, which lets us test a sequence against the waves $e^{2\pi i k x}$ instead of against intervals. In this section functions have period $1$, and $x - \lfloor x \rfloor$ is the fractional part of $x$.
 
 ## The criterion
 
@@ -11,7 +11,7 @@ A sequence $x_1, x_2, \dots$ of real numbers is uniformly distributed modulo $1$
 $$ \lim_{N \to \infty} \frac{1}{N} \, \# \{ 1 \le n \le N : x_n - \lfloor x_n \rfloor \in [a, b) \} = b - a . $$
 :::
 
-Each interval gets the share of the terms that its length predicts. A periodic sequence never has this property, because its fractional parts take only finitely many values and an interval that avoids them gets no terms.
+Each interval gets the share of the terms that its length predicts.
 
 ::: theorem thm:fwrk-weyl-criterion (Weyl's criterion)
 For a sequence $x_1, x_2, \dots$ of real numbers the following are equivalent.
@@ -37,7 +37,7 @@ $$ g_+ = \max\Big(0, 1 - \frac{d_+}{\varepsilon}\Big) , \qquad g_- = \min\Big(1,
 Distance functions are continuous, and these have period $1$. Then $g_- \le \chi \le g_+$, $g_+ = 0$ at distance at least $\varepsilon$ from $E$, and $g_- = 1$ on $[a + \varepsilon, b - \varepsilon]$. So $I(g_+) \le b - a + 2\varepsilon$ and $I(g_-) \ge b - a - 2\varepsilon$. By monotonicity, $\operatorname{av}_N(g_-) \le \frac1N \# \{ n \le N : x_n \in E \} \le \operatorname{av}_N(g_+)$. Letting $N \to \infty$ and using (2) for $g_\pm$, every limit point of the middle term lies in $[b - a - 2\varepsilon, b - a + 2\varepsilon]$.
 :::
 
-The equivalence of (1) and (3) is **Weyl's criterion** [@weyl1916]. It replaces infinitely many intervals by countably many sums, and each sum can be estimated by algebra. The step from (3) to (2) is where Fourier analysis enters, through the density of trigonometric polynomials.
+The equivalence of (1) and (3) is **Weyl's criterion** [@weyl1916]. It replaces infinitely many intervals by countably many sums, and each sum can be estimated by algebra.
 
 ## Multiples of a number
 
@@ -51,7 +51,7 @@ $$ \Big| \frac1N \sum_{n=1}^{N} e^{2\pi i k n \alpha} \Big| = \frac{1}{N} \Big| 
 which tends to $0$. By @thm:fwrk-weyl-criterion the sequence is uniformly distributed. Let $\alpha = p/q$ with integers $p$ and $q \ge 1$. Then every fractional part $n\alpha - \lfloor n\alpha \rfloor$ is one of $0, \frac1q, \dots, \frac{q-1}{q}$. The interval $[\frac{1}{2q}, \frac1q)$ of length $\frac{1}{2q}$ contains none of them.
 :::
 
-The theorem was proved independently by Bohl, Sierpiński and Weyl in 1909 and 1910 [@bohl1909; @sierpinski1910]. For $\alpha = \sqrt2$ and $N = 1000$, the averages in (3) have the absolute values $0.00064$, $0.00190$ and $0.00131$ for $k = 1, 2, 3$. The bound @eq:fwrk-geometric gives $0.00104$, $0.00195$ and $0.00145$. The bound grows when $k\sqrt2$ is close to an integer: for $k = 12$, $12\sqrt2 = 16.97$, the average is $0.01062$ and the bound $0.01083$. Of the first $1000$ fractional parts, $501$ lie in $[0, \frac12)$, and of the first $10^6$ exactly $500002$.
+The theorem was proved independently by Bohl, Sierpiński and Weyl in 1909 and 1910 [@bohl1909; @sierpinski1910]. For $\alpha = \sqrt2$, $N = 1000$ and $k = 1$, the average in (3) has the absolute value $0.00064$, and the bound @eq:fwrk-geometric is $0.00104$. The bound grows when $k\sqrt2$ is close to an integer: for $k = 12$, $12\sqrt2 = 16.97$, the average is $0.01062$ and the bound $0.01083$. Of the first $10^6$ fractional parts, exactly $500002$ lie in $[0, \frac12)$.
 
 Weyl proved much more in 1916. The following result is stated without proof.
 
@@ -68,7 +68,7 @@ For $p(x) = \alpha x^2$ the averages in (3) are no longer geometric sums. The mo
 4. return $c$ and $|S_k|/N$ for $1 \le k \le K$
 :::
 
-Rounding needs a word. In floating point, $n\sqrt2$ for $n \le 10^6$ is off by about $10^{-10}$, so a fractional part that close to $\frac12$ could be counted on the wrong side. The test of the package compares the count $500002$ with an exact integer count. The number $n\sqrt2$ has fractional part below $\frac12$ exactly when $\lfloor 2n\sqrt2 \rfloor$ is even, and $\lfloor 2n\sqrt2 \rfloor$ is the integer square root of $8n^2$.
+Floating point puts $n\sqrt2$ for $n \le 10^6$ off by about $10^{-10}$, so the test of the package checks the count $500002$ exactly. The number $n\sqrt2$ has fractional part below $\frac12$ exactly when $\lfloor 2n\sqrt2 \rfloor$ is even, and $\lfloor 2n\sqrt2 \rfloor$ is the integer square root of $8n^2$.
 
 ```go file=examples/N8/heat/heat.go region=equidistribution
 count := 0
