@@ -71,7 +71,7 @@ The Gaussian draw keeps every ratio between 0.5 and 1.5 from $k = 310$ on, and t
 
 ## Principal components against a random map
 
-Chapter 3 gives another map to $\mathbb{R}^k$: the scores on the first $k$ principal directions (@def:eym-scores, @alg:eym-pca). It subtracts the mean and projects orthogonally, so every ratio is at most 1.
+Chapter 3 gives another map to $\mathbb{R}^k$: the scores on the first $k$ principal directions (@def:eym-scores, @alg:eym-pca). It subtracts the mean and projects orthogonally, so every ratio is at most 1. @fig:jll-pca-vs-random compares the two maps.
 
 ::: figure fig:jll-pca-vs-random {fig=c5-jll-pca-vs-random width=1}
 The least and the largest ratio over all pairs of bitmaps against $k$. The solid lines use the scores on the first $k$ principal directions, and the dashed lines the first $k$ rows of the Gaussian matrix of @fig:jll-distortion. The principal scores never lengthen a distance. The random map lengthens some distances and shortens others.

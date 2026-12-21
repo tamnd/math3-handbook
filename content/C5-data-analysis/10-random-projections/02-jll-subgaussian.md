@@ -42,6 +42,8 @@ $$ P(X \ge s) \le e^{-ts} \operatorname{E} e^{tX} \le \exp\Big( -ts + \frac{\sig
 The exponent is least at $t = s/\sigma^2$, where it equals $-s^2/(2\sigma^2)$. This is the first bound. The variable $-X$ has the mean 0 and $\operatorname{E} e^{t(-X)} = \operatorname{E} e^{(-t)X} \le e^{\sigma^2 t^2/2}$, so $-X \in \operatorname{subG}(\sigma^2)$ and $P(X \le -s) \le e^{-s^2/(2\sigma^2)}$. The union bound (@thm:union-bound) adds the two tails.
 :::
 
+@fig:jll-subgaussian compares the bound with three exact tails.
+
 ::: figure fig:jll-subgaussian {fig=c5-jll-subgaussian width=1}
 The two-sided tails $P(\lvert X \rvert \ge s)$ of three variables in $\operatorname{subG}(1)$ against $s$, on a logarithmic scale: a standard normal variable, a random sign and a variable uniform on $[-1, 1]$. The dashed curve is the bound $2 e^{-s^2/2}$ of @prop:jll-subgaussian-tail. The sign and the uniform variable have no tail beyond $s = 1$.
 :::

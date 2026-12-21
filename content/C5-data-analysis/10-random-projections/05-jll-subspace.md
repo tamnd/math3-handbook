@@ -30,11 +30,13 @@ $$ \lvert T \rvert \, c_d \Big( \frac{\rho}{2} \Big)^d \le c_d \Big( 1 + \frac{\
 Add points of the sphere one at a time while the set stays separated. By the bound this stops, with a separated set $T$ to which no point can be added. Then each $y \in S^{d-1}$ has $\lVert y - t \rVert < \rho$ for some $t \in T$, so $T$ is a $\rho$-net.
 :::
 
+@fig:jll-net shows a net of the circle.
+
 ::: figure fig:jll-net {fig=c5-jll-net width=0.9}
 A net of the unit circle $S^1$ for $\rho = 0.5$: twelve equally spaced points, the most for which neighbours stay at least 0.5 apart. Left: the discs of radius 0.5 around the points cover the circle. Right: the discs of radius 0.25 do not overlap and lie in the disc of radius 1.25 (dashed), as in the proof of @thm:jll-net.
 :::
 
-For $d = 2$ and $\rho = \frac12$ the theorem allows $5^2 = 25$ points, and @fig:jll-net shows a net with 12. The volume argument wastes area, but the form $C^d$ of the bound is right, and the next proof needs this form.
+For $d = 2$ and $\rho = \frac12$ the theorem allows $5^2 = 25$ points, and the net of @fig:jll-net has 12. The volume argument wastes area, but the form $C^d$ of the bound is right, and the next proof needs this form.
 
 A net controls the norm of a symmetric matrix.
 

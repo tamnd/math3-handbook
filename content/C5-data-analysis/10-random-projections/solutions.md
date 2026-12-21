@@ -55,7 +55,7 @@ The ratio has the standard deviation $\sqrt{2/k}$, which is at most 0.1 when $k 
 :::
 
 ::: solution exr:jll-million
-For $\varepsilon = 0.1$ the denominator is $\frac{1}{200} - \frac{1}{3000} = \frac{7}{1500}$, and $4 \ln 10^6 = 24 \ln 10$. So $k \ge 24 \ln 10 \cdot \frac{1500}{7} = 11841.8$, and 11842 rows are needed. For $\varepsilon = 0.2$ the denominator is $\frac{13}{750}$, and $k \ge 24 \ln 10 \cdot \frac{750}{13} = 3188.2$, so 3189 rows. For $n = 10^9$ and $\varepsilon = 0.1$, $4 \ln n = 36 \ln 10$ and $k \ge 17762.8$, so 17763 rows. A thousand times as many points cost half as many rows again. Half the distortion costs more than three times as many rows.
+For $\varepsilon = 0.1$ the denominator is $\frac{1}{200} - \frac{1}{3000} = \frac{7}{1500}$, and $4 \ln 10^6 = 24 \ln 10$. So $k \ge 24 \ln 10 \cdot \frac{1500}{7} = 11841.9$, and 11842 rows are needed. For $\varepsilon = 0.2$ the denominator is $\frac{13}{750}$, and $k \ge 24 \ln 10 \cdot \frac{750}{13} = 3188.2$, so 3189 rows. For $n = 10^9$ and $\varepsilon = 0.1$, $4 \ln n = 36 \ln 10$ and $k \ge 17762.8$, so 17763 rows. A thousand times as many points cost half as many rows again. Half the distortion costs more than three times as many rows.
 :::
 
 ::: solution exr:jll-sign-proxy
@@ -151,7 +151,7 @@ For the bitmaps with $\beta = 1$ the right side is $\frac{6}{4}$ times $359.706$
 2. By @eq:jll-sketch and part 1, $\lVert X (\tilde b - \hat b) \rVert^2 \le \big( \frac{1 + \varepsilon}{1 - \varepsilon} - 1 \big) \lVert \hat r \rVert^2 = \frac{2\varepsilon}{1 - \varepsilon} \lVert \hat r \rVert^2$.
 3. Let $\sigma_p$ be the least singular value of $X$. Then $\lVert Xc \rVert \ge \sigma_p \lVert c \rVert$, so
 $$ \lVert \tilde b - \hat b \rVert \le \frac{1}{\sigma_p} \sqrt{\frac{2\varepsilon}{1 - \varepsilon}} \, \lVert \hat r \rVert . $$
-When $X$ is badly conditioned, $\sigma_p$ is small. A change of $b$ along the right singular vector of $\sigma_p$ changes $Xb$ very little, so the residual hardly sees it, and the coefficients can move far.
+When $X$ is badly conditioned, $\sigma_p$ is small. A change of $b$ along the right singular vector of $\sigma_p$ changes $Xb$ little, so the residual hardly sees it, and the coefficients can move far.
 :::
 
 ::: solution exr:jll-random-subspace

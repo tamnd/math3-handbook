@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.94pt" height="118.01pt" viewBox="0 0 376.94 118.01">
-<!-- figure c5-jll-opening from figs/C5/c5-jll-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "c5-jll-opening", "source": "figs/C5/c5-jll-opening.py", "function": "opening", "labels": [], "sha256": "0772429c09bd406c9c9897c984d809810c06a703b15ae1af088d6f654675b5f1", "alt": "Three histograms side by side, each over ratios from 0 to 3.3, with a dotted line at 1. For k = 10 the bars spread from near 0 to about 3.2 with a long right tail. For k = 40 they lie between about 0.3 and 1.8. For k = 160 they form a narrow peak around 1, between about 0.7 and 1.5."}</metadata>
+<!-- figure c5-jll-opening from figs/C5/c5-jll-opening.py, function opening; fig:jll-opening -->
+<metadata id="m3-figure">{"name": "c5-jll-opening", "source": "figs/C5/c5-jll-opening.py", "function": "opening", "labels": ["fig:jll-opening"], "sha256": "12ca3966a2220c69232a2ae26b5de1bc92af8045e4635abae5aee5eedb383f6f", "alt": "Three histograms side by side, each over ratios from 0 to 3.3, with a dotted line at 1. For k = 10 the bars spread from near 0 to about 3.2 with a long right tail. For k = 40 they lie between about 0.3 and 1.8. For k = 160 they form a narrow peak around 1, between about 0.7 and 1.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.89pt" height="157.95pt" viewBox="0 0 374.89 157.95">
-<!-- figure c5-jll-chi from figs/C5/c5-jll-chi.py, function chi; no label -->
-<metadata id="m3-figure">{"name": "c5-jll-chi", "source": "figs/C5/c5-jll-chi.py", "function": "chi", "labels": [], "sha256": "1ee24f04d2860fec07c9f5d611eb79a4996152ae70b7b8bc968fa007ebc16f24", "alt": "A plot against k from 2 to 400 on a logarithmic scale from 1e-10 to 2. For eps = 0.25 the exact tail, a solid line, falls from about 0.8 to about 0.0005, under its dashed bound, which falls from 1.9 to about 0.01. For eps = 0.5 the solid line falls from about 0.6 to about 3e-10 and its dashed bound from 1.8 to about 1e-7. On the log scale each bound is close to a straight line, steeper for the larger eps."}</metadata>
+<!-- figure c5-jll-chi from figs/C5/c5-jll-chi.py, function chi; fig:jll-chi -->
+<metadata id="m3-figure">{"name": "c5-jll-chi", "source": "figs/C5/c5-jll-chi.py", "function": "chi", "labels": ["fig:jll-chi"], "sha256": "7dd8559545196337d70c152aff1a52cfef7a098e8c6a51aa1f86d240d17a8b73", "alt": "A plot against k from 2 to 400 on a logarithmic scale from 1e-10 to 2. For eps = 0.25 the exact tail, a solid line, falls from about 0.8 to about 0.0005, under its dashed bound, which falls from 1.9 to about 0.01. For eps = 0.5 the solid line falls from about 0.6 to about 3e-10 and its dashed bound from 1.8 to about 1e-7. On the log scale each bound is close to a straight line, steeper for the larger eps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

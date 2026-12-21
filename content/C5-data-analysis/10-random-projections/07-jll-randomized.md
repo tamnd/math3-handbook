@@ -83,11 +83,13 @@ func Recall(Z, D2 [][]float64, ks []int, m int) []float64 {
 }
 ```
 
+@fig:jll-neighbours shows the recall on the bitmaps.
+
 ::: figure fig:jll-neighbours {fig=c5-jll-neighbours width=1}
 The recall of the 10 nearest neighbours of the bitmaps against $k$. The solid line uses the scores on the first $k$ principal directions, and the dashed line the first $k$ rows of the Gaussian matrix of @fig:jll-distortion.
 :::
 
-@fig:jll-neighbours shows the recall on the bitmaps. The Gaussian map recovers the shares 0.504, 0.732 and 0.827 of the neighbours at $k = 40$, 160 and 400. The principal scores recover 0.859, 0.941 and 0.988. Even at $k = 400$ the distortion is 0.347, which is often larger than the relative gaps between the distances of the 10 nearest neighbours. So the random map changes their order while it keeps their distances. The principal components win again, as in @sec:jll-opening.
+On the bitmaps, the Gaussian map recovers the shares 0.504, 0.732 and 0.827 of the neighbours at $k = 40$, 160 and 400. The principal scores recover 0.859, 0.941 and 0.988. Even at $k = 400$ the distortion is 0.347, which is often larger than the relative gaps between the distances of the 10 nearest neighbours. So the random map changes their order while it keeps their distances. The principal components win again, as in @sec:jll-opening.
 
 ## Link: martingales with bounded steps {#sec:jll-link-p3 link=P3}
 

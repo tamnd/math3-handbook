@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.77pt" height="156.01pt" viewBox="0 0 373.77 156.01">
-<!-- figure c5-jll-pca-vs-random from figs/C5/c5-jll-pca-vs-random.py, function pca_vs_random; no label -->
-<metadata id="m3-figure">{"name": "c5-jll-pca-vs-random", "source": "figs/C5/c5-jll-pca-vs-random.py", "function": "pca_vs_random", "labels": [], "sha256": "2a9e762cd2a4d25aae728afbd3572c653ddf682ba73564f1fe9f19bbc38d48be", "alt": "A plot of ratios against k from 40 to 400. Two solid lines for the principal components stay below 1: the largest ratio rises from 0.89 to 0.99 and the least from 0.11 to 0.71. Two dashed lines for the random projection surround 1: the largest falls from 2.4 to 1.35 and the least rises from 0.3 to 0.67."}</metadata>
+<!-- figure c5-jll-pca-vs-random from figs/C5/c5-jll-pca-vs-random.py, function pca_vs_random; fig:jll-pca-vs-random -->
+<metadata id="m3-figure">{"name": "c5-jll-pca-vs-random", "source": "figs/C5/c5-jll-pca-vs-random.py", "function": "pca_vs_random", "labels": ["fig:jll-pca-vs-random"], "sha256": "f3be2b651abe742fb8c1a11d57de95f8ecddd352ad7145363c9182f0ca07e93b", "alt": "A plot of ratios against k from 40 to 400. Two solid lines for the principal components stay below 1: the largest ratio rises from 0.89 to 0.99 and the least from 0.11 to 0.71. Two dashed lines for the random projection surround 1: the largest falls from 2.4 to 1.35 and the least rises from 0.3 to 0.67."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

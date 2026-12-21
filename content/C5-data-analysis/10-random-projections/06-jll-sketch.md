@@ -59,13 +59,13 @@ func SketchRatios(r *cluster.Rng, X [][]float64, y []float64, ms []int) []float6
 
 ## Two problems
 
-The first problem is simulated, with $n = 5000$ rows and $p = 10$ columns of independent standard normal numbers. The response of each row is the sum of its entries plus a standard normal noise (seed 13). The second problem is the wines of @sec:jll-subspace, with $[\mathbf{1} \ X]$ of $p = 12$ columns and the least residual $\lVert X \hat b - y \rVert = 25.815$.
+The first problem is simulated, with $n = 5000$ rows and $p = 10$ columns of independent standard normal numbers. The response of each row is the sum of its entries plus a standard normal noise (seed 13). The second problem is the wines of @sec:jll-subspace, with $[\mathbf{1} \ X]$ of $p = 12$ columns and the least residual $\lVert X \hat b - y \rVert = 25.815$. @fig:jll-sketch shows 20 sign sketches of each.
 
 ::: figure fig:jll-sketch {fig=c5-jll-sketch width=1}
 Sketched least squares with sign matrices. Each dot is the ratio $\lVert X \tilde b - y \rVert / \lVert X \hat b - y \rVert$ for one of 20 sketches and one number $m$ of rows, with $m$ on a logarithmic scale. The line joins the middle values, the 11th of the 20 ratios in increasing order. Left: the simulated problem with $n = 5000$ and $p = 10$ (seed 13, sketches with seed 14). Right: the 1599 wines with $p = 12$ (sketches with seed 16).
 :::
 
-In @fig:jll-sketch, for the simulated problem the middle ratio is 1.449 at $m = 20$, 1.052 at $m = 100$ and 1.013 at $m = 400$. At $m = 100$ all 20 ratios are at most 1.088, and at $m = 800$ at most 1.013. For the wines the middle ratio is 1.059 at $m = 100$, 1.026 at $m = 200$ and 1.013 at $m = 400$. At $m = 200$ all 20 ratios are at most 1.052.
+For the simulated problem the middle ratio is 1.449 at $m = 20$, 1.052 at $m = 100$ and 1.013 at $m = 400$. At $m = 100$ all 20 ratios are at most 1.088, and at $m = 800$ at most 1.013. For the wines the middle ratio is 1.059 at $m = 100$, 1.026 at $m = 200$ and 1.013 at $m = 400$. At $m = 200$ all 20 ratios are at most 1.052.
 
 The ratios are much closer to 1 than the theorem promises, since the theorem asks the sketch to keep every vector of $V$. The two problems behave alike, although one has 5000 rows and the other 1599.
 

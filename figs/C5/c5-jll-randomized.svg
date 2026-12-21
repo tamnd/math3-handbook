@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.53pt" height="150.77pt" viewBox="0 0 374.53 150.77">
-<!-- figure c5-jll-randomized from figs/C5/c5-jll-randomized.py, function randomized; no label -->
-<metadata id="m3-figure">{"name": "c5-jll-randomized", "source": "figs/C5/c5-jll-randomized.py", "function": "randomized", "labels": [], "sha256": "15aae1e141d54c6b91aaacc326b59a102dbc5c4b42c8d8f56c9023146004255e", "alt": "A plot of the error ratio against the oversampling p from 0 to 20, from 1 to 1.5. The dots of the 20 draws form a narrow band around the mean line, which falls from 1.24 at p = 0 to 1.03 at p = 20. The dashed bound falls from 1.5 at p = 9 to 1.24 at p = 20, well above the data."}</metadata>
+<!-- figure c5-jll-randomized from figs/C5/c5-jll-randomized.py, function randomized; fig:jll-randomized -->
+<metadata id="m3-figure">{"name": "c5-jll-randomized", "source": "figs/C5/c5-jll-randomized.py", "function": "randomized", "labels": ["fig:jll-randomized"], "sha256": "3611d55bfe140803498c5faaa27d1868cadc96a82ee39672c8eb28e212772e65", "alt": "A plot of the error ratio against the oversampling p from 0 to 20, from 1 to 1.5. The dots of the 20 draws form a narrow band around the mean line, which falls from 1.24 at p = 0 to 1.03 at p = 20. The dashed bound falls from 1.5 at p = 9 to 1.24 at p = 20, well above the data."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

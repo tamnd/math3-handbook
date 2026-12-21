@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.31pt" height="156.85pt" viewBox="0 0 373.31 156.85">
-<!-- figure c5-jll-distortion from figs/C5/c5-jll-distortion.py, function distortion; no label -->
-<metadata id="m3-figure">{"name": "c5-jll-distortion", "source": "figs/C5/c5-jll-distortion.py", "function": "distortion", "labels": [], "sha256": "567473eb210fd935aa8ac931594c1abd6180b7d3c59103ddc8f0a908bbff9dbe", "alt": "A plot of the distortion against k from 10 to 400 on a logarithmic vertical scale from 0.25 to 4. The solid line of the Gaussian matrix and the dashed-dotted line of the sign matrix fall together from about 3 at k = 10 to about 0.35 at k = 400. The dashed curve of the lemma starts at 1 for k = 180 and falls to 0.47 at k = 400, above both lines. A dotted line marks the distortion 0.5 and a vertical line k = 360."}</metadata>
+<!-- figure c5-jll-distortion from figs/C5/c5-jll-distortion.py, function distortion; fig:jll-distortion -->
+<metadata id="m3-figure">{"name": "c5-jll-distortion", "source": "figs/C5/c5-jll-distortion.py", "function": "distortion", "labels": ["fig:jll-distortion"], "sha256": "74407c83ac3a8a91c73c903acc6606e7e8418a70dc5a7273c4087c40e487fd83", "alt": "A plot of the distortion against k from 10 to 400 on a logarithmic vertical scale from 0.25 to 4. The solid line of the Gaussian matrix and the dashed-dotted line of the sign matrix fall together from about 3 at k = 10 to about 0.35 at k = 400. The dashed curve of the lemma starts at 1 for k = 180 and falls to 0.47 at k = 400, above both lines. A dotted line marks the distortion 0.5 and a vertical line k = 360."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

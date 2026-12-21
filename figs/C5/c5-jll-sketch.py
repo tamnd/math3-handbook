@@ -1,5 +1,5 @@
 """C5, Chapter 10, fig:jll-sketch. Sketched least squares with sign matrices. Left: the simulated tall problem,
-n = 5000 rows of d = 10 standard normal numbers and y the sum of the row plus a standard normal noise (seed 13),
+n = 5000 rows of p = 10 standard normal numbers and y the sum of the row plus a standard normal noise (seed 13),
 with 20 sketches (seed 14). Right: the 1599 red wines with the design matrix [1 X] and the quality y, with 20
 sketches (seed 16). Each dot is the residual of the sketched solution over the least residual for one sketch and
 one number m of rows; the line joins the middle values, the 11th of the 20 ratios in increasing order. The program
@@ -51,5 +51,5 @@ def sketch(a, b):
         c.path([(x(m), v) for m, v in zip(ms, mid)], color="accent", width=0.9)
         for m, v in zip(ms, mid):
             c.point((x(m), v), color="accent", r=1.3)
-    a.caption = "simulated, $n = 5000$, $d = 10$"
-    b.caption = "red wines, $n = 1599$, $d = 12$"
+    a.caption = "simulated, $n = 5000$, $p = 10$"
+    b.caption = "red wines, $n = 1599$, $p = 12$"

@@ -82,7 +82,7 @@ func TestBound(t *testing.T) {
 	}
 	near(t, "2 exp(-5)", 2*math.Exp(-5), 0.0135, 5e-5)
 	near(t, "2 exp(-8)", 2*math.Exp(-8), 6.7e-4, 5e-6)
-	near(t, "Bound(10^6, 0.1)", Bound(1000000, 0.1), 11841.8, 0.05)
+	near(t, "Bound(10^6, 0.1)", Bound(1000000, 0.1), 11841.9, 0.05)
 	near(t, "Bound(10^6, 0.2)", Bound(1000000, 0.2), 3188.2, 0.05)
 	near(t, "Bound(10^9, 0.1)", Bound(1000000000, 0.1), 17762.8, 0.05)
 	near(t, "1.5 Bound(1797, 0.5)", 1.5*Bound(1797, 0.5), 539.56, 5e-3)

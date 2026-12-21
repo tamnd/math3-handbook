@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.31pt" height="149.96pt" viewBox="0 0 373.31 149.96">
-<!-- figure c5-jll-neighbours from figs/C5/c5-jll-neighbours.py, function neighbours; no label -->
-<metadata id="m3-figure">{"name": "c5-jll-neighbours", "source": "figs/C5/c5-jll-neighbours.py", "function": "neighbours", "labels": [], "sha256": "9e4616865c0997d814c25e7bcb1fe6a2b7a99048ca51e2b35f8d7053fef9dfea", "alt": "A plot of the recall against k from 10 to 400, from 0 to 1. The line of the principal components rises fast from 0.63 at k = 10 to 0.86 at k = 40 and to 0.99 at k = 400. The line of the random projection lies below it everywhere: it rises from 0.17 at k = 10 to 0.50 at k = 40 and to 0.83 at k = 400."}</metadata>
+<!-- figure c5-jll-neighbours from figs/C5/c5-jll-neighbours.py, function neighbours; fig:jll-neighbours -->
+<metadata id="m3-figure">{"name": "c5-jll-neighbours", "source": "figs/C5/c5-jll-neighbours.py", "function": "neighbours", "labels": ["fig:jll-neighbours"], "sha256": "9df926119497b749e3ef7f585438fd056cab08a0328001ab77f2f68adae7fed7", "alt": "A plot of the recall against k from 10 to 400, from 0 to 1. The line of the principal components rises fast from 0.63 at k = 10 to 0.86 at k = 40 and to 0.99 at k = 400. The line of the random projection lies below it everywhere: it rises from 0.17 at k = 10 to 0.50 at k = 40 and to 0.83 at k = 400."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

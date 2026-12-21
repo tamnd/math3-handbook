@@ -37,5 +37,5 @@ def net(a, b):
         a.point(p, r=1.4)
         b.point(p, r=1.4)
     b.circle((0, 0), 1 + EPS / 2, color="ink", width=0.6, dash="dashed")
-    a.caption = r"discs of radius $\varepsilon$ cover the circle"
-    b.caption = r"discs of radius $\varepsilon/2$ are disjoint"
+    a.caption = r"discs of radius $\rho$ cover the circle"
+    b.caption = r"discs of radius $\rho/2$ are disjoint"

@@ -48,7 +48,7 @@ Could a map that looks at the points, and need not be linear, use fewer rows? K.
 There is a constant $c > 0$ with the following property. Let $n, d \ge 2$ be integers, and let $\min\{n, d\}^{-0.4999} < \varepsilon < 1$. Then some set of $n$ points in $\mathbb{R}^d$ has the property that every map $f$ from the set to $\mathbb{R}^m$ which satisfies @eq:jll-keep has $m \ge c \, \varepsilon^{-2} \ln n$.
 :::
 
-The condition excludes very small $\varepsilon$. There $n$ points lie in an affine subspace of dimension at most $n - 1$, which an isometry maps to $\mathbb{R}^{n - 1}$ with no distortion.
+The condition excludes the smallest values of $\varepsilon$. There $n$ points lie in an affine subspace of dimension at most $n - 1$, which an isometry maps to $\mathbb{R}^{n - 1}$ with no distortion.
 
 ## Faster maps
 
