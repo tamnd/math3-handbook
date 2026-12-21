@@ -1978,6 +1978,8 @@ symbols:
     local:
       - scope: T4/05-two-descent
         meaning: the descent map from E(Q) to pairs of classes of rationals modulo squares, for a curve with three rational points of order 2
+      - scope: A8/10-frobenius-schur
+        meaning: the determinant form delta(u, v) = u_1 v_2 - u_2 v_1 on C^2, an alternating form kept by SL_2
   - latex: '\Delta(.)'
     meaning: the largest degree of a vertex of a graph G
     concept: vertex-degree

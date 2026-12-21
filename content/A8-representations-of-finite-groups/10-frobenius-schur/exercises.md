@@ -31,7 +31,7 @@ Let $|G|$ be odd. Show that $x \mapsto x^2$ is a bijection of $G$, so that $\nu(
 :::
 
 ::: exercise exr:fsi-q8-alternating {level=2}
-For $\psi$ of $Q_8$, compute $\nu(\psi) = -1$ element by element. Then solve $\sigma(g)^{\mathsf T} M \sigma(g) = M$ for $g = i, j$, and show that every invariant form is a multiple of $\omega$.
+For $\psi$ of $Q_8$, compute $\nu(\psi) = -1$ element by element. Then solve $\sigma(g)^{\mathsf T} M \sigma(g) = M$ for $g = i, j$, and show that every invariant form is a multiple of $\delta$.
 :::
 
 ::: exercise exr:fsi-a5 {level=2}
@@ -64,7 +64,7 @@ example (i : ZMod (2 * 2)) :
 Show that $T \mapsto A^{\mathsf T} T A$ has the trace $\operatorname{tr}(A)^2$ on all $n \times n$ matrices and $\frac{1}{2}(\operatorname{tr}(A)^2 + \operatorname{tr}(A^2))$ on the symmetric ones. Average over $A = \rho(g)$ to prove @thm:fsi-indicator again.
 :::
 
-::: exercise exr:fsi-roots-centre {level=3}
+::: exercise exr:fsi-roots-center {level=3}
 Show that $z = \sum_{x \in G} x^2$ is central in $\mathbb{C}[G]$ and acts on an irreducible representation with the character $\chi$ as $|G|\nu(\chi)/\chi(1)$. Write $z$ with the $e_\chi$ to prove @thm:fsi-square-roots again.
 :::
 

@@ -48,6 +48,6 @@ So the other irreducible characters come in pairs $\chi \ne \overline{\chi}$, an
 
 ::: check chk:fsi-real-classes
 1. Show that every class of $D_4$ and of $Q_8$ is real.
-2. Find the real classes of $C_n$ for $n = 6$, and the real valued characters.
+2. Find the real classes and the real valued characters of $C_6$.
 3. A group of order $15$ has how many real valued irreducible characters?
 :::

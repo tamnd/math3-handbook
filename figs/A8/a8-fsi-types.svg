@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="91.07pt" viewBox="0 0 377.76 91.07">
 <!-- figure a8-fsi-types from figs/A8/a8-fsi-types.py, function types; fig:fsi-types -->
-<metadata id="m3-figure">{"name": "a8-fsi-types", "source": "figs/A8/a8-fsi-types.py", "function": "types", "labels": ["fig:fsi-types"], "sha256": "ec3b58efb0308ea1444d1d84555a08bef825baa6c142868d4ab5ccf01d7c2e75", "alt": "Three boxes. Real: nu = 1, a symmetric invariant form, B of u, v = B of v, u; example psi of D 4. Complex: nu = 0, no invariant form; example chi 1 of C 3. Quaternionic: nu = minus 1, an alternating invariant form, B of u, v = minus B of v, u, and an action of the quaternions H; example psi of Q 8."}</metadata>
+<metadata id="m3-figure">{"name": "a8-fsi-types", "source": "figs/A8/a8-fsi-types.py", "function": "types", "labels": ["fig:fsi-types"], "sha256": "6aa31ee017c2d9aa8162c264be11ab68740f87629dfe5ed8f14908fd190adc2a", "alt": "Three boxes. Real: nu = 1, a symmetric invariant form, B of u, v = B of v, u; example psi of D 4. Complex: nu = 0, no invariant form; example chi 1 of C 3. Quaternionic: nu = minus 1, an alternating invariant form, B of u, v = minus B of v, u, and an action of the quaternions H; example psi of Q 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

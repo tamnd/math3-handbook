@@ -102,8 +102,8 @@ def forms(c):
         c.arrow(T((0, 0)), T(v), color="ink", width=0.7, label=names[1], pos=ps[1])
         c.segment(T(u), T(u + v), color="muted", width=0.4)
         c.segment(T(v), T(u + v), color="muted", width=0.4)
-    c.label(T((U + V) / 2), "\\omega(u, v)", pos="center", size="scriptsize")
-    c.label(T(SJ @ (U + V) / 2), "\\omega(u, v)", pos="center", size="scriptsize")
+    c.label(T((U + V) / 2), "\\delta(u, v)", pos="center", size="scriptsize")
+    c.label(T(SJ @ (U + V) / 2), "\\delta(u, v)", pos="center", size="scriptsize")
     c.arc(T((0, 0)), 0.6, 95, 185, color="ink", width=0.5, arrow="<-")
     c.label((T((0, 0))[0] + 0.6 * math.cos(math.radians(140)), 0.6 * math.sin(math.radians(140))), "\\sigma(j)",
             pos=140, size="footnotesize")

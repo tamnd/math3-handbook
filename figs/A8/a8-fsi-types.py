@@ -3,7 +3,7 @@
 The program computes the indicator nu = (1/|G|) sum tr rho(g^2) of the three examples from their matrices: psi of
 D_4 from the quarter turn and a mirror, chi_1 of C_3 from omega, and psi of Q_8 from sigma(i), sigma(j). It checks
 1, 0, -1. It also checks the invariant forms: the identity matrix is kept by D_4 and is symmetric, the matrix of
-omega(u, v) = u1 v2 - u2 v1 is kept by Q_8 and is alternating, and chi_1 is not real valued, so C_3 keeps no form on
+delta(u, v) = u1 v2 - u2 v1 is kept by Q_8 and is alternating, and chi_1 is not real valued, so C_3 keeps no form on
 that line (a form B with B(gu, gu) = omega^2 B(u, u) is zero).
 """
 

@@ -39,7 +39,7 @@ A *real form* of $V$ is a real representation $U$ with $U_{\mathbb{C}} \cong V$.
 
 ## The Schur index
 
-Over a field smaller than $\mathbb{R}$ a representation can fail to have a form even when its character is real. Schur measured this failure with an integer [@schur1906].
+Over a subfield $F$ of $\mathbb{C}$, a representation can fail to be written by matrices over $F$, even when $F$ contains the values of its character. Schur measured this failure with an integer [@schur1906].
 
 ::: definition def:fsi-schur-index (Schur index)
 Let $\chi$ be an irreducible character of $G$, and let $F \subseteq \mathbb{C}$ be a field that contains all the values of $\chi$. The **Schur index** $m_F(\chi)$ is the least $m \ge 1$ such that $m\chi$ is the character of a representation over $F$.
@@ -53,7 +53,7 @@ Take $\psi$ of $Q_8$ and $F = \mathbb{Q}$. Since $\nu(\psi) = -1$, we have $m_{\
 
 ## Finite fields
 
-Let $k$ be a finite field whose characteristic does not divide $|G|$. By @thm:msk-maschke and A6, @thm:artw-artin-wedderburn, $k[G] \cong \prod_i M_{n_i}(D_i)$ with finite division rings $D_i$. By Wedderburn's little theorem (A6, @thm:csa-little-wedderburn), every $D_i$ is a field. So nothing like $\mathbb{H}$ appears, and in this sense every Schur index over a finite field is $1$, as A6 announced in its Chapter 13. For example, the matrices $1$, $i$, $j$, $k$ of the group $Q_8$ of the book span $M_2(\mathbb{F}_3)$, and $\mathbb{F}_3[Q_8] \cong \mathbb{F}_3^4 \times M_2(\mathbb{F}_3)$.
+Let $k$ be a finite field whose characteristic does not divide $|G|$. By @thm:msk-maschke and A6, @thm:artw-artin-wedderburn, $k[G] \cong \prod_i M_{n_i}(D_i)$ with finite division rings $D_i$. By Wedderburn's little theorem (A6, @thm:csa-little-wedderburn), every $D_i$ is a field. So nothing like $\mathbb{H}$ appears, and in this sense every Schur index over a finite field is $1$. For example, take $Q_8$ inside $\mathrm{SL}_2(\mathbb{F}_3)$, as in the front matter. Its matrices $1$, $i$, $j$, $k$ span $M_2(\mathbb{F}_3)$, and $\mathbb{F}_3[Q_8] \cong \mathbb{F}_3^4 \times M_2(\mathbb{F}_3)$.
 
 ::: check chk:fsi-real-algebra
 1. Write $\mathbb{R}[C_4]$ as a product of fields.

@@ -8,7 +8,7 @@ A bilinear form $B$ on a representation $V$ (A2, @def:form-bilinear) is *invaria
 
 Here are two examples, and @fig:fsi-forms draws them. Let $D_3$ act on $\mathbb{C}^2$ by the integer matrices
 $$ \rho(r) = \begin{pmatrix} 0 & -1 \\ 1 & -1 \end{pmatrix}, \qquad \rho(s) = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}. $$
-Then $q(x, y) = x^2 - xy + y^2$ satisfies $q(-y, x - y) = q(x, y) = q(y, x)$. So the symmetric form $B$ with $B(u, u) = q(u)$ is invariant, and the group keeps the ellipse $q = 1$. For $Q_8$ with the matrices $\sigma$ of @sec:fsi-opening, take the determinant form $\omega(u, v) = u_1 v_2 - u_2 v_1$. Since $\omega(Au, Av) = \det(A)\,\omega(u, v)$ and each $\sigma(g)$ has determinant $1$, $\omega$ is invariant, and it is alternating.
+Then $q(x, y) = x^2 - xy + y^2$ satisfies $q(-y, x - y) = q(x, y) = q(y, x)$. So the symmetric form $B$ with $B(u, u) = q(u)$ is invariant, and the group keeps the ellipse $q = 1$. For $Q_8$ with the matrices $\sigma$ of @sec:fsi-opening, take the determinant form $\delta(u, v) = u_1 v_2 - u_2 v_1$. Since $\delta(Au, Av) = \det(A)\,\delta(u, v)$ and each $\sigma(g)$ has determinant $1$, $\omega$ is invariant, and it is alternating.
 
 ::: figure fig:fsi-forms {fig=a8-fsi-forms width=0.95}
 Left: the matrices of $D_3$ keep the ellipse $x^2 - xy + y^2 = 1$ and permute the six points $\pm(1, 0)$, $\pm(0, 1)$, $\pm(1, 1)$. Right: $\sigma(j)$ keeps the oriented area $u_1 v_2 - u_2 v_1$ of the parallelogram of $u$ and $v$.
@@ -29,7 +29,7 @@ Let $V$ be an irreducible representation of $G$ over $\mathbb{C}$ with the chara
 ::: proof
 By @prop:chor-constructions, $V^*$ has the character $\overline{\chi}$. If $\chi$ is real, then $V$ and $V^*$ have the same character, so $V \cong V^*$ by @cor:chor-determines. If $V \cong V^*$, then $\chi = \overline{\chi}$. So 1 and 2 are equivalent.
 
-A form $B$ is the same as a linear map $\beta : V \to V^*$, with $\beta(v)(w) = B(v, w)$. By @def:rgal-dual, $(g\beta(v))(w) = B(v, g^{-1}w)$. So $\beta(gv) = g\beta(v)$ for all $g$ exactly when $B(gv, w) = B(v, g^{-1}w)$, which with $w = gw'$ is the invariance of $B$. So the invariant forms correspond to the intertwining maps $V \to V^*$. By Schur's lemma (A6, @thm:ssm-schur), a nonzero intertwining map between the irreducible representations $V$ and $V^*$ is an equivalence. So 2 and 3 are equivalent.
+A form $B$ is the same as a linear map $\beta : V \to V^*$, with $\beta(v)(w) = B(v, w)$. By @def:rgal-dual, $(g\beta(v))(w) = B(v, g^{-1}w)$. So $\beta(gv) = g\beta(v)$ for all $g$ exactly when $B(gv, w) = B(v, g^{-1}w)$, which with $w = gw'$ is the invariance of $B$. So the invariant forms correspond to the intertwining maps $V \to V^*$. The character $\overline{\chi}$ of $V^*$ has norm $1$, so $V^*$ is irreducible (@thm:chor-irreducibility). By Schur's lemma (A6, @thm:ssm-schur), a nonzero intertwining map $V \to V^*$ is an equivalence. So 2 and 3 are equivalent.
 :::
 
 The proof gives more. The invariant forms on $V$ make up a space isomorphic to $\operatorname{Hom}_G(V, V^*)$.
@@ -69,7 +69,7 @@ Conversely, let $V$ have real type, with real matrices $\rho(g)$. Then $M = \fra
 Let $B$ be alternating. Now $\langle Jv, Jv \rangle = B(v, Jv) = -B(Jv, v) = -\overline{\lambda}\langle v, v \rangle$, so $\lambda < 0$. After a change of scale $J^2 = -1$. Antilinearity gives $Ji = -iJ$, so $(iJ)^2 = i(Ji)J = -i^2 J^2 = -1$. These are the relations $i^2 = j^2 = k^2 = ijk = -1$ of $\mathbb{H}$. Each $\rho(g)$ commutes with $i$ and with $J$, so it is $\mathbb{H}$-linear.
 :::
 
-So $\psi$ of $Q_8$, which has quaternionic type, has an alternating invariant form. It is the form $\omega$ above. For the matrices $\sigma$, the map $J(z_1, z_2) = (-\overline{z_2}, \overline{z_1})$ has $J^2 = -1$ and commutes with $\sigma(i)$, $\sigma(j)$ and $\sigma(k)$.
+So $\psi$ of $Q_8$, which has quaternionic type, has an alternating invariant form. It is the form $\delta$ above. For the matrices $\sigma$, the map $J(z_1, z_2) = (-\overline{z_2}, \overline{z_1})$ has $J^2 = -1$ and commutes with $\sigma(i)$, $\sigma(j)$ and $\sigma(k)$.
 
 ::: check chk:fsi-forms
 1. Show that the identity matrix is the matrix of an invariant form for the representation $\rho$ of $D_4$ in @sec:fsi-opening.
