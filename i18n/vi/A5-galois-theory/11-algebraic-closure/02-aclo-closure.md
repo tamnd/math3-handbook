@@ -1,7 +1,7 @@
 ---
 title: Sự tồn tại và tính duy nhất của bao đóng đại số
 source: content/A5-galois-theory/11-algebraic-closure/02-aclo-closure.md
-source_hash: "4858f283"
+source_hash: "724ce950"
 translator: agent
 reviewed_by: ""
 ---
@@ -100,6 +100,8 @@ Cho $\Omega$ là một bao đóng đại số của $\mathbb{F}_p$.
 ::: figure fig:aclo-fpbar {fig=a5-aclo-fpbar width=0.95}
 Trái: xích $\mathbb{F}_p \subset \mathbb{F}_{p^2} \subset \mathbb{F}_{p^6} \subset \mathbb{F}_{p^{24}} \subset \mathbb{F}_{p^{120}}$ của các trường $\mathbb{F}_{p^{n!}}$, có hợp là $\overline{\mathbb{F}}_p$. Phải: các trường con $\mathbb{F}_{p^m}$ với $m \mid 12$, sắp theo quan hệ chia hết. Mỗi trường đó nằm trong $\mathbb{F}_{p^{24}}$, và do đó nằm trong xích.
 :::
+
+Mệnh đề cũng giúp đếm phần tử. Một phần tử của $\Omega$ có bậc đúng bằng 6 trên $\mathbb{F}_2$ khi nó nằm trong $\mathbb{F}_{64}$ nhưng không nằm trong trường con thực sự nào trong các trường $\mathbb{F}_8$, $\mathbb{F}_4$ và $\mathbb{F}_2$. Vì $\mathbb{F}_8 \cap \mathbb{F}_4 = \mathbb{F}_2$, có $64 - 8 - 4 + 2 = 54$ phần tử như vậy. Mỗi đa thức bậc sáu bất khả quy trên $\mathbb{F}_2$ có 6 phần tử trong số đó làm nghiệm, nên có $54/6 = 9$ đa thức bậc sáu bất khả quy.
 
 Trường $\Omega$ đếm được, vì là một hợp đếm được của các tập hữu hạn (@prop:card-countable-union), và mọi phần tử khác không của nó đều là căn của đơn vị, vì mỗi $a \in \mathbb{F}_{p^m}$ khác không có $a^{p^m - 1} = 1$.
 

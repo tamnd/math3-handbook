@@ -97,6 +97,8 @@ Let $\Omega$ be an algebraic closure of $\mathbb{F}_p$.
 Left: the chain $\mathbb{F}_p \subset \mathbb{F}_{p^2} \subset \mathbb{F}_{p^6} \subset \mathbb{F}_{p^{24}} \subset \mathbb{F}_{p^{120}}$ of the fields $\mathbb{F}_{p^{n!}}$, whose union is $\overline{\mathbb{F}}_p$. Right: the subfields $\mathbb{F}_{p^m}$ for $m \mid 12$, ordered by divisibility. Each of them lies in $\mathbb{F}_{p^{24}}$, and so in the chain.
 :::
 
+The proposition also counts elements. An element of $\Omega$ has degree exactly 6 over $\mathbb{F}_2$ when it lies in $\mathbb{F}_{64}$ but in none of the proper subfields $\mathbb{F}_8$, $\mathbb{F}_4$ and $\mathbb{F}_2$. Since $\mathbb{F}_8 \cap \mathbb{F}_4 = \mathbb{F}_2$, there are $64 - 8 - 4 + 2 = 54$ such elements. Each irreducible sextic over $\mathbb{F}_2$ has 6 of them as roots, so there are $54/6 = 9$ irreducible sextics.
+
 The field $\Omega$ is countable, as a countable union of finite sets (@prop:card-countable-union), and its nonzero elements are all roots of unity, since each nonzero $a \in \mathbb{F}_{p^m}$ has $a^{p^m - 1} = 1$.
 
 ## Toward infinite Galois theory

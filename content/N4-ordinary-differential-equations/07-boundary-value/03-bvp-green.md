@@ -41,6 +41,8 @@ since $u v' - u' v = W$. With $L u = L v = 0$ this gives $L y = A \, L v + B \, 
 For fixed $s$, the function $t \mapsto G(t, s)$ is a multiple of $u$ on $[a, s]$ and a multiple of $v$ on $[s, b]$, which gives the equation and the conditions. The jump of the derivative at $t = s$ is $\frac{u(s) v'(s) - u'(s) v(s)}{W(s)} = 1$.
 :::
 
+The kernel of variation of constants, @eq:lvar-green, is zero for $s > t$: the solution of an initial value problem at time $t$ depends only on the force before $t$. The Green's function of a boundary value problem is not zero on either side of the diagonal.
+
 The last part of the theorem gives a physical reading. If $g$ is concentrated near $s$, with $\int g = 1$, then $y$ is close to $G(\cdot, s)$. So $G(\cdot, s)$ is the response to a unit source at $s$.
 
 ## The string and the rod

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A5-galois-theory/11-algebraic-closure/summary.md
-source_hash: "b9d1a2ae"
+source_hash: "22e1645a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 - Các phần tử của một trường đóng đại số $L$ đại số trên một trường con $K$ tạo thành một trường đóng đại số (@prop:aclo-qbar-closed). Với $L = \mathbb{C}$ và $K = \mathbb{Q}$, đây là $\overline{\mathbb{Q}}$, trường các số đại số.
 - Một bao đóng đại số của $K$ là một mở rộng đại số đóng đại số (@def:aclo-closure). Phép dựng của Artin ghép thêm một nghiệm của mọi đa thức cùng một lúc qua một iđêan tối đại, rồi lặp lại (@thm:aclo-existence). Một phép nhúng $K$ vào một trường đóng đại số mở rộng được lên mọi mở rộng đại số. Vậy bao đóng đại số là duy nhất sai khác một $K$-đẳng cấu, nhưng đẳng cấu đó không duy nhất (@thm:aclo-uniqueness).
 - $\overline{\mathbb{F}}_p$ là hợp của các trường $\mathbb{F}_{p^{n!}}$, và nó chứa một trường con cho mỗi cấp $p^n$ (@prop:aclo-fpbar).
-- Các số đại số tạo thành một tập đếm được, nên hầu hết các số thực là siêu việt (@prop:aclo-countable). Từ danh sách các số đại số thực lập theo từng giai đoạn (@alg:aclo-enumerate), lập luận đường chéo dựng một số nằm ngoài danh sách.
+- Các số đại số tạo thành một tập đếm được, nên hầu hết các số thực là siêu việt (@prop:aclo-countable). Các số đại số thực có thể liệt kê theo từng giai đoạn (@alg:aclo-enumerate), và lập luận đường chéo dựng một số nằm ngoài danh sách.
 - Định lý Liouville: một số đại số thực $\alpha$ bậc $d \geq 1$ thỏa $|\alpha - p/q| \geq c/q^d$ với một hằng số $c > 0$ (@thm:aclo-liouville). Một số Liouville vi phạm mọi cận như vậy và là siêu việt (@cor:aclo-liouville-transcendental). Hằng số Liouville $\sum 10^{-k!}$ là một số như vậy (@ex:aclo-liouville-constant).
 - Hermite và Lindemann chứng minh rằng $e$ và $\pi$ siêu việt, và $e^\alpha$ siêu việt với $\alpha \neq 0$ đại số (@prop:aclo-hermite-lindemann, phát biểu không chứng minh).
 - Các phần tử là độc lập đại số khi không có đa thức khác không nào triệt tiêu trên chúng (@def:aclo-independent). Ghép thêm một phần tử siêu việt trên $K(S)$ giữ một tập là độc lập (@lem:aclo-adjoin), và bổ đề trao đổi đúng (@prop:aclo-exchange).

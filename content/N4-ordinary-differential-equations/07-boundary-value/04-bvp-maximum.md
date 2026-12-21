@@ -58,6 +58,8 @@ A subsolution $v = 0.09 \sin \pi t$ (dashed) and a supersolution $w = 0.6 (t(1 -
 
 A supersolution of a simple form gives a bound that we use twice later. Let $q \ge 0$, let $-y'' + q y = g$ with $y(a) = y(b) = 0$, and let $|g| \le K$. The function $w = \frac{K}{2} (t - a)(b - t)$ has $-w'' = K$ and $q w \ge 0$, so $-w'' + q w \ge \pm g$, and $w = 0$ at the ends. The proposition, applied to $y$ and to $-y$, gives
 $$ |y(t)| \le \frac{K}{2} (t - a)(b - t) \le \frac{K (b - a)^2}{8} . $$ {#eq:bvp-max-bound}
+The same reasoning on a grid will give the error bound for finite differences in @sec:bvp-numerics.
+
 ::: check chk:bvp-maximum
 1. Give a function $y$ with $y'' \ge 0$ on $(-1, 1)$ that has an interior minimum. Why does this not contradict @thm:bvp-maximum?
 2. Show that the solution of $-y'' + e^t y = 1$ on $[0, 1]$ with $y(0) = y(1) = 0$ satisfies $0 \le y \le \frac18$.

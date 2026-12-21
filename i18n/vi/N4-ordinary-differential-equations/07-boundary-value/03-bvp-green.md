@@ -1,7 +1,7 @@
 ---
 title: "Hàm Green"
 source: content/N4-ordinary-differential-equations/07-boundary-value/03-bvp-green.md
-source_hash: "487c7833"
+source_hash: "93ffde31"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,8 @@ vì $u v' - u' v = W$. Với $L u = L v = 0$, điều này cho $L y = A \, L v +
 
 Với $s$ cố định, hàm $t \mapsto G(t, s)$ là một bội của $u$ trên $[a, s]$ và một bội của $v$ trên $[s, b]$, điều này cho phương trình và các điều kiện. Bước nhảy của đạo hàm tại $t = s$ là $\frac{u(s) v'(s) - u'(s) v(s)}{W(s)} = 1$.
 :::
+
+Nhân của phép biến thiên hằng số, @eq:lvar-green, bằng không với $s > t$: nghiệm của một bài toán giá trị ban đầu tại thời điểm $t$ chỉ phụ thuộc vào lực trước $t$. Hàm Green của một bài toán biên không bằng không ở phía nào của đường chéo.
 
 Phần cuối của định lý cho một cách hiểu vật lý. Nếu $g$ tập trung gần $s$, với $\int g = 1$, thì $y$ gần với $G(\cdot, s)$. Vậy $G(\cdot, s)$ là đáp ứng với một nguồn đơn vị tại $s$.
 

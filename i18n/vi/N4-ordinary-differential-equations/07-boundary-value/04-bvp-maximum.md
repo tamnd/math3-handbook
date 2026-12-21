@@ -1,7 +1,7 @@
 ---
 title: Tính dương và nguyên lý cực đại
 source: content/N4-ordinary-differential-equations/07-boundary-value/04-bvp-maximum.md
-source_hash: "f2f80f5c"
+source_hash: "619c5ef9"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,6 +62,8 @@ Một nghiệm dưới $v = 0.09 \sin \pi t$ (nét đứt) và một nghiệm tr
 
 Một nghiệm trên có dạng đơn giản cho một cận mà ta sẽ dùng hai lần về sau. Cho $q \ge 0$, cho $-y'' + q y = g$ với $y(a) = y(b) = 0$, và cho $|g| \le K$. Hàm $w = \frac{K}{2} (t - a)(b - t)$ có $-w'' = K$ và $q w \ge 0$, nên $-w'' + q w \ge \pm g$, và $w = 0$ tại hai đầu. Mệnh đề, áp dụng cho $y$ và cho $-y$, cho
 $$ |y(t)| \le \frac{K}{2} (t - a)(b - t) \le \frac{K (b - a)^2}{8} . $$ {#eq:bvp-max-bound}
+Cùng lập luận đó trên một lưới sẽ cho cận sai số của phương pháp sai phân hữu hạn trong @sec:bvp-numerics.
+
 ::: check chk:bvp-maximum
 1. Cho một hàm $y$ với $y'' \ge 0$ trên $(-1, 1)$ có một cực tiểu bên trong. Tại sao điều này không mâu thuẫn với @thm:bvp-maximum?
 2. Chứng minh rằng nghiệm của $-y'' + e^t y = 1$ trên $[0, 1]$ với $y(0) = y(1) = 0$ thỏa $0 \le y \le \frac18$.
