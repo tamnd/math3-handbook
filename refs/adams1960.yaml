@@ -1,0 +1,12 @@
+key: adams1960
+type: article
+authors: [John Frank Adams]
+title: On the non-existence of elements of Hopf invariant one
+journal: Annals of Mathematics
+volume: 72
+number: 1
+year: 1960
+pages: 20-104
+doi: 10.2307/1970147
+open: false
+note: Proves with secondary operations in cohomology that a map S^(2n-1) -> S^n of Hopf invariant one exists only for n = 2, 4 and 8. So R^n carries the product of a division algebra and S^(n-1) is parallelizable only for n = 1, 2, 4 and 8.

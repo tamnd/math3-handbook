@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="152.9pt" height="196.67pt" viewBox="0 0 152.9 196.67">
 <!-- figure s23-space-plane-distance from figs/S23/s23-space-plane-distance.py; fig:space-plane-distance -->
-<metadata id="m3-figure">{"name": "s23-space-plane-distance", "source": "figs/S23/s23-space-plane-distance.py", "function": "", "labels": ["fig:space-plane-distance"], "sha256": "bafcc82a10638a214993776de011602eb562d603d0dc217db562a22426ea1244"}</metadata>
+<metadata id="m3-figure">{"name": "s23-space-plane-distance", "source": "figs/S23/s23-space-plane-distance.py", "function": "", "labels": ["fig:space-plane-distance"], "sha256": "7e0ed771d29d78c3d11e28dfbde1ac988e343f9265a125efc61d7ae482758367"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -30,7 +30,7 @@
 <path fill="none" stroke-width="1.196" stroke="#892c96" stroke-miterlimit="10" d="M -42.72 -12.36 L 13.18 30.73 " transform="matrix(0.998, 0, 0, -0.998, 126.548, 94.321)"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-0-0" x="104.792" y="82.665"/>
+<use xlink:href="#glyph-0-0" x="130.933" y="80.701"/>
 </g>
 <path fill="#892c96" d="M 85.89 106.66 C 85.89 105.56 85 104.67 83.9 104.67 C 82.8 104.67 81.91 105.56 81.91 106.66 C 81.91 107.76 82.8 108.65 83.9 108.65 C 85 108.65 85.89 107.76 85.89 106.66 Z M 85.89 106.66 "/>
 <g fill="#892c96">

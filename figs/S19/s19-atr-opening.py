@@ -17,7 +17,8 @@ assert [x for x in sols if -P / 2 <= x <= P / 2] == [P / 6]
 def opening(c):
     c.axes(-2 * P - 0.3, 2 * P + 0.4, -1.3, 1.4,
            xticks=[-2 * P, -P, -P / 2, P / 2, P, 2 * P],
-           xticklabels=["-2\\pi", "-\\pi", "-\\tfrac{\\pi}{2}", "\\tfrac{\\pi}{2}", "\\pi", "2\\pi"], yticks=[-1, 1])
+           xticklabels=["-2\\pi", "-\\pi", "-\\tfrac{\\pi}{2}", "\\tfrac{\\pi}{2}", "\\pi", "2\\pi"], yticks=[-1, 1],
+           halo=True)
     c.function(math.sin, -2 * P, 2 * P, color="muted")
     c.function(math.sin, -P / 2, P / 2, color="accent")
     c.segment((-2 * P, 0.5), (2 * P, 0.5), dash="dashed", color="muted")

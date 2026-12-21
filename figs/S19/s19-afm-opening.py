@@ -15,7 +15,7 @@ assert P45[1] + P30[1] > 1.2 > 1 > P75[1]
 
 @figure("s19-afm-opening", size=(3.6, 3.0), aspect="equal", alt="A quarter of the unit circle with rays from the origin to the points of 30, 45 and 75 degrees. A dashed vertical segment drops from the point of 75 degrees to the x-axis; a dotted horizontal segment joins it to the y-axis, where its height is marked sin 75 degrees, about 0.966.")
 def opening(a):
-    a.axes(-0.15, 1.25, -0.15, 1.2, xticks=[1], yticks=())
+    a.axes(-0.15, 1.25, -0.15, 1.2, xticks=[1], yticks=(), halo=True)
     a.arc((0, 0), 1, -5, 100, color="muted")
     for p, name in ((P30, "30^\\circ"), (P45, "45^\\circ")):
         a.segment((0, 0), p, color="muted")

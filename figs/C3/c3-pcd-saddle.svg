@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.96pt" height="107.62pt" viewBox="0 0 301.96 107.62">
-<!-- figure c3-pcd-saddle from figs/C3/c3-pcd-saddle.py, function saddle_fig; no label -->
-<metadata id="m3-figure">{"name": "c3-pcd-saddle", "source": "figs/C3/c3-pcd-saddle.py", "function": "saddle_fig", "labels": [], "sha256": "ca2e0482347307e976258990f936ad1ca6fa0dd3aa82c4ee63bcdf17265d5cb4", "alt": "Two rows of stems on one line from -3 to 8. The top row has the 28 eigenvalues of K, 8 negative and 20 positive, spread from -2.4 to 7.5. The bottom row has three stems, at -0.618, 1 and 1.618, of 8, 12 and 8 eigenvalues."}</metadata>
+<!-- figure c3-pcd-saddle from figs/C3/c3-pcd-saddle.py, function saddle_fig; fig:pcd-saddle -->
+<metadata id="m3-figure">{"name": "c3-pcd-saddle", "source": "figs/C3/c3-pcd-saddle.py", "function": "saddle_fig", "labels": ["fig:pcd-saddle"], "sha256": "ca2e0482347307e976258990f936ad1ca6fa0dd3aa82c4ee63bcdf17265d5cb4", "alt": "Two rows of stems on one line from -3 to 8. The top row has the 28 eigenvalues of K, 8 negative and 20 positive, spread from -2.4 to 7.5. The bottom row has three stems, at -0.618, 1 and 1.618, of 8, 12 and 8 eigenvalues."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

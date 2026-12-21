@@ -5721,3 +5721,147 @@
     vi: [xấp xỉ tế bào]
   home: G5/08-cellular-homology/06-cell-approximation
   prerequisites: [cellular-map, homotopy, homotopy-extension-property]
+- id: tensor-product-abelian
+  term:
+    en: tensor product of abelian groups
+    vi: tích tensor của các nhóm abel
+  forms:
+    en: [tensor products of abelian groups]
+    vi: [tích tensor của hai nhóm abel]
+  home: G5/09-cohomology/02-coh-coefficients
+  prerequisites: [abelian-group, free-abelian-group, quotient-group, tensor-product]
+  mathlib: TensorProduct
+- id: homology-with-coefficients
+  term:
+    en: homology with coefficients
+    vi: đồng điều với hệ số
+  forms:
+    en: [homology with coefficients in an abelian group]
+    vi: [đồng điều với hệ số trong một nhóm abel]
+  home: G5/09-cohomology/02-coh-coefficients
+  prerequisites: [tensor-product-abelian, singular-homology]
+- id: free-resolution-abelian
+  term:
+    en: free resolution of an abelian group
+    vi: giải thức tự do của một nhóm abel
+  forms:
+    en: [free resolutions of abelian groups]
+    vi: [các giải thức tự do của nhóm abel]
+  home: G5/09-cohomology/03-coh-ext
+  prerequisites: [free-abelian-group, exact-sequence]
+- id: ext-group
+  term:
+    en: Ext group
+    vi: nhóm Ext
+  forms:
+    en: [Ext groups]
+    vi: [các nhóm Ext]
+  home: G5/09-cohomology/03-coh-ext
+  prerequisites: [free-resolution-abelian, hom-space]
+  mathlib: CategoryTheory.Abelian.Ext
+- id: tor-group
+  term:
+    en: Tor group
+    vi: nhóm Tor
+  forms:
+    en: [Tor groups]
+    vi: [các nhóm Tor]
+  home: G5/09-cohomology/03-coh-ext
+  prerequisites: [free-resolution-abelian, tensor-product-abelian]
+  mathlib: CategoryTheory.Tor
+- id: cochain-complex-abelian
+  term:
+    en: cochain complex of abelian groups
+    vi: phức đối xích các nhóm abel
+  forms:
+    en: [cochain complexes of abelian groups]
+    vi: [các phức đối xích nhóm abel]
+  home: G5/09-cohomology/04-coh-cohomology
+  prerequisites: [abelian-group, chain-complex-abelian]
+- id: cohomology-group
+  term:
+    en: cohomology group
+    vi: nhóm đối đồng điều
+  forms:
+    en: [cohomology groups]
+    vi: [các nhóm đối đồng điều]
+  home: G5/09-cohomology/04-coh-cohomology
+  prerequisites: [cochain-complex-abelian]
+- id: singular-cohomology
+  term:
+    en: singular cohomology
+    vi: đối đồng điều kỳ dị
+  forms:
+    en: [singular cohomology groups]
+    vi: [các nhóm đối đồng điều kỳ dị]
+  home: G5/09-cohomology/04-coh-cohomology
+  prerequisites: [singular-homology, cohomology-group, hom-space]
+- id: universal-coefficient-theorem
+  term:
+    en: universal coefficient theorem
+    vi: định lý hệ số phổ dụng
+  forms:
+    en: [universal coefficient theorem for cohomology]
+    vi: [định lý hệ số phổ dụng cho đối đồng điều]
+  home: G5/09-cohomology/05-coh-uct
+  prerequisites: [singular-cohomology, ext-group, split-exact-sequence]
+- id: cup-product
+  term:
+    en: cup product
+    vi: tích cup
+  forms:
+    en: [cup products]
+    vi: [các tích cup]
+  home: G5/10-cup-products/02-cup-product
+  prerequisites: [singular-cohomology, delta-complex]
+- id: cohomology-ring
+  term:
+    en: cohomology ring
+    vi: vành đối đồng điều
+  forms:
+    en: [cohomology rings]
+    vi: [các vành đối đồng điều]
+  home: G5/10-cup-products/02-cup-product
+  prerequisites: [cup-product]
+- id: graded-commutative-ring
+  term:
+    en: graded commutative ring
+    vi: vành giao hoán phân bậc
+  forms:
+    en: [graded commutative rings]
+    vi: [các vành giao hoán phân bậc]
+  home: G5/10-cup-products/02-cup-product
+  prerequisites: [exterior-algebra, polynomial-ring]
+- id: cohomology-cross-product
+  term:
+    en: cross product in cohomology
+    vi: tích chéo trong đối đồng điều
+  forms:
+    en: [cross products in cohomology]
+    vi: [các tích chéo trong đối đồng điều]
+  home: G5/10-cup-products/04-cup-kunneth
+  prerequisites: [cup-product, product-topology]
+- id: kunneth-formula
+  term:
+    en: Künneth formula
+    vi: công thức Künneth
+  forms:
+    en: [Künneth theorem]
+    vi: [định lý Künneth]
+  home: G5/10-cup-products/04-cup-kunneth
+  prerequisites: [cohomology-cross-product, cohomology-ring, cw-complex, tor-group]
+- id: borsuk-ulam-theorem
+  term:
+    en: Borsuk-Ulam theorem
+    vi: định lý Borsuk-Ulam
+  home: G5/10-cup-products/06-cup-borsuk-ulam
+  prerequisites: [cohomology-ring, cw-complex]
+- id: hopf-invariant
+  term:
+    en: Hopf invariant
+    vi: bất biến Hopf
+  forms:
+    en: [Hopf invariants]
+    vi: [các bất biến Hopf]
+  home: G5/10-cup-products/07-cup-hopf
+  prerequisites: [cup-product, attaching-map, cw-complex]

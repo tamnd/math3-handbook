@@ -1,0 +1,12 @@
+key: stonetukey1942
+type: article
+authors: [Arthur H. Stone, John W. Tukey]
+title: Generalized "sandwich" theorems
+journal: Duke Mathematical Journal
+volume: 9
+number: 2
+year: 1942
+pages: 356-359
+doi: 10.1215/S0012-7094-42-00925-6
+open: false
+note: Proves that n measures in R^n can be bisected by one hyperplane, the ham sandwich theorem, with the Borsuk-Ulam theorem, and gives general forms for other families of cuts.

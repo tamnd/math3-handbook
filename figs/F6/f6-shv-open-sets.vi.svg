@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330.77pt" height="138.68pt" viewBox="0 0 330.77 138.68">
 <!-- figure f6-shv-open-sets from figs/F6/f6-shv-open-sets.py, function open_sets; fig:shv-open-sets -->
-<metadata id="m3-figure">{"name": "f6-shv-open-sets", "source": "figs/F6/f6-shv-open-sets.py", "function": "open_sets", "labels": ["fig:shv-open-sets"], "sha256": "3a347b7af5f8b5ab3dcea27cde2398703afdfb1d1ec616958e64dd15ee6bf2ad", "alt": "Left: three dots a, b and c in a row. A small rounded box encloses a, another encloses b, a larger box encloses a and b, and the largest box encloses all three. Right: the five open sets as a diagram, with the empty set at the bottom, the sets a and b above it, the set a b above them and X at the top, joined by five arrows that point upwards."}</metadata>
+<metadata id="m3-figure">{"name": "f6-shv-open-sets", "source": "figs/F6/f6-shv-open-sets.py", "function": "open_sets", "labels": ["fig:shv-open-sets"], "sha256": "7dee4d0930abb2175d32494248ced84638901ef3976d5605dadf392bc9f6899b", "alt": "Left: three dots a, b and c in a row. A small rounded box encloses a, another encloses b, a larger box encloses a and b, and the largest box encloses all three. Right: the five open sets as a diagram, with the empty set at the bottom, the sets a and b above it, the set a b above them and X at the top, joined by five arrows that point upwards."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -124,17 +124,17 @@
 <use xlink:href="#glyph-0-2" x="134.016" y="73.142"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-0" x="83.826" y="37.589"/>
-<use xlink:href="#glyph-1-1" x="86.088" y="37.589"/>
+<use xlink:href="#glyph-1-0" x="114.47" y="52.169"/>
+<use xlink:href="#glyph-1-1" x="116.731" y="52.169"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-2" x="89.247" y="37.589"/>
+<use xlink:href="#glyph-1-2" x="119.89" y="52.169"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-3" x="91.932" y="37.589"/>
+<use xlink:href="#glyph-1-3" x="122.576" y="52.169"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-4" x="94.952" y="37.589"/>
+<use xlink:href="#glyph-1-4" x="125.595" y="52.169"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-1-5" x="140.564" y="28.829"/>

@@ -1,0 +1,12 @@
+key: james1951
+type: article
+authors: [Robert C. James]
+title: A non-reflexive Banach space isometric with its second conjugate space
+journal: Proceedings of the National Academy of Sciences of the United States of America
+volume: 37
+number: 3
+year: 1951
+pages: 174-177
+doi: 10.1073/pnas.37.3.174
+open: true
+note: Builds a Banach space of null sequences, with a norm made of the squares of differences, whose image in its bidual has codimension 1, and which is still isometric to its bidual by another map.

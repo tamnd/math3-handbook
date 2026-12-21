@@ -1,0 +1,10 @@
+key: rahimi2007
+type: inproceedings
+authors: [Ali Rahimi, Benjamin Recht]
+title: Random features for large-scale kernel machines
+venue: Advances in Neural Information Processing Systems 20 (NIPS 2007)
+publisher: Curran Associates
+year: 2007
+url: https://papers.nips.cc/paper_files/paper/2007/hash/013a006f03dbc5392effeb8f18fda755-Abstract.html
+open: true
+note: Maps the data to random cosine features whose inner products approximate a shift-invariant kernel, by Bochner's theorem, and bounds the error uniformly on a compact set.

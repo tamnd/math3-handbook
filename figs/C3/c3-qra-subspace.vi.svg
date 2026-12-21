@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="259.64pt" height="158.22pt" viewBox="0 0 259.64 158.22">
 <!-- figure c3-qra-subspace from figs/C3/c3-qra-subspace.py, function subspace; fig:qra-subspace -->
-<metadata id="m3-figure">{"name": "c3-qra-subspace", "source": "figs/C3/c3-qra-subspace.py", "function": "subspace", "labels": ["fig:qra-subspace"], "sha256": "77f61370eb1e12b3c84c224ff58216474531e1c362323258c24a116cb32b60f7", "alt": "A picture in space. A grey horizontal square is the plane of e_1 and e_2. From the origin come two grey arrows for k = 0, pointing well out of the square, with dotted lines down to it. Dotted paths lead from their tips through the tips for k = 1 and 2 to a black and an accent arrow for k = 3, which lie almost in the square."}</metadata>
+<metadata id="m3-figure">{"name": "c3-qra-subspace", "source": "figs/C3/c3-qra-subspace.py", "function": "subspace", "labels": ["fig:qra-subspace"], "sha256": "037ea5d7686a5e312e1d1379618c6c5ce61ee84263c9854b37cea206ae32ec4b", "alt": "A picture in space. A grey horizontal square is the plane of e_1 and e_2. From the origin come two grey arrows for k = 0, pointing well out of the square, with dotted lines down to it. Dotted paths lead from their tips through the tips for k = 1 and 2 to a black and an accent arrow for k = 3, which lie almost in the square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -97,13 +97,13 @@
 <use xlink:href="#glyph-1-1" x="178.843" y="125.235"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="105.321" y="25.108"/>
+<use xlink:href="#glyph-2-0" x="116.676" y="31.451"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="110.602" y="25.108"/>
+<use xlink:href="#glyph-2-1" x="121.957" y="31.451"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="117.028" y="25.108"/>
+<use xlink:href="#glyph-2-2" x="128.383" y="31.451"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="183.218" y="74.91"/>

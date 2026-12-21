@@ -39,7 +39,7 @@ for u in G:
         assert np.linalg.norm(grad(u, v)) > 1e-3
 
 LEVELS = [-2.5, -2, -1, -0.5, 0, 0.5, 1, 2, 2.5]
-VS = np.linspace(-math.pi, math.pi, 721)
+VS = np.linspace(-math.pi, math.pi, 97)
 
 
 def branches(c):
@@ -66,7 +66,7 @@ for c in LEVELS:
         for u, v in r:
             assert abs(h(u, v) - c) < 1e-9
 
-S = grid(torus, -math.pi, math.pi, -math.pi, math.pi, 48, 24)
+S = grid(torus, -math.pi, math.pi, -math.pi, math.pi, 40, 20)
 ALT = ("Two panels. On the left, a torus standing upright like a ring seen almost face on, with horizontal level "
        "curves drawn on it and four dots on the vertical axis: at the top and the bottom of the ring, and at the top "
        "and the bottom of the hole. On the right, a square of parameters with the same level curves; two of them "
@@ -80,7 +80,7 @@ def torus_height(a, b):
     for c in LEVELS:
         col, w = ("series1", 1.0) if abs(abs(c) - 1) < 1e-9 else ("series1", 0.5)
         for r in branches(c):
-            s.curve([torus(u, v) for u, v in r], color=col, width=w)
+            s.curve([torus(u, v) for u, v in r], color=col, width=w, bias=0.25)
     for u, v in CRIT:
         s.dot(torus(u, v), r=0.09, bias=5.0)
     s.draw()

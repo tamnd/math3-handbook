@@ -1,0 +1,11 @@
+key: scholkopf2001
+type: inproceedings
+authors: [Bernhard Schölkopf, Ralf Herbrich, Alex J. Smola]
+title: A generalized representer theorem
+venue: "Computational Learning Theory (COLT 2001), Lecture Notes in Computer Science 2111"
+publisher: Springer
+pages: 416-426
+year: 2001
+doi: 10.1007/3-540-44581-1_27
+open: false
+note: Proves that a minimizer of any loss on the data plus a strictly increasing function of the norm in a reproducing kernel Hilbert space lies in the span of the kernel functions at the data points.

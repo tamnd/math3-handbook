@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.4pt" height="135.18pt" viewBox="0 0 301.4 135.18">
-<!-- figure c3-pcd-ilut from figs/C3/c3-pcd-ilut.py, function ilut; no label -->
-<metadata id="m3-figure">{"name": "c3-pcd-ilut", "source": "figs/C3/c3-pcd-ilut.py", "function": "ilut", "labels": [], "sha256": "b7bdc67335488b5732b2934026d5c388061577c9ca95a9f0c5d5e34cd9946285", "alt": "A plot of GMRES steps against the fill ratio from 1 to 4.5. Three points for ILU(k) go from 15 steps at ratio 1 to 9 at 1.76. Five points for ILUT go from 13 steps at ratio 1.19 to 4 at 4.47."}</metadata>
+<!-- figure c3-pcd-ilut from figs/C3/c3-pcd-ilut.py, function ilut; fig:pcd-ilut -->
+<metadata id="m3-figure">{"name": "c3-pcd-ilut", "source": "figs/C3/c3-pcd-ilut.py", "function": "ilut", "labels": ["fig:pcd-ilut"], "sha256": "b7bdc67335488b5732b2934026d5c388061577c9ca95a9f0c5d5e34cd9946285", "alt": "A plot of GMRES steps against the fill ratio from 1 to 4.5. Three points for ILU(k) go from 15 steps at ratio 1 to 9 at 1.76. Five points for ILUT go from 13 steps at ratio 1.19 to 4 at 4.47."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

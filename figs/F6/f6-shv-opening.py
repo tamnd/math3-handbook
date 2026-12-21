@@ -45,7 +45,7 @@ def opening(a, b):
     a.label((-1.6, 2.56), "f", pos="left", color="series1")
     a.label((1.8, 2.6), "g", pos="right", color="series2")
     a.caption = r"$f$ and $g$ glue"
-    b.axes(-3.3, 3.3, -3.3, 3.3, xticks=[-2, 2], yticks=[-2, 2])
+    b.axes(-3.3, 3.3, -3.3, 3.3, xticks=[-2, 2], yticks=[-2, 2], zero="")
     b.function(lambda x: x, -3.0, 3.0, color="ink")
     for n in range(-2, 3):
         y = -3.9 - 0.3 * (n % 2)

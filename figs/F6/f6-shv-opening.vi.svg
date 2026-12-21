@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.05pt" height="137.29pt" viewBox="0 0 310.05 137.29">
 <!-- figure f6-shv-opening from figs/F6/f6-shv-opening.py, function opening; fig:shv-opening -->
-<metadata id="m3-figure">{"name": "f6-shv-opening", "source": "figs/F6/f6-shv-opening.py", "function": "opening", "labels": ["fig:shv-opening"], "sha256": "dff804d93bff77f964995c1b9097d0d65cb9c809d3617a381de99e9572dd6c3e", "alt": "Left: the graph of x squared from minus 2 to 1 in one colour and the graph of g from minus 1 to 2 in another, with two bars under the axis for the two intervals. The graphs coincide between minus 1 and 1, where g turns into a straight line at 1. Right: the line y equals x, and five overlapping bars under the axis for the intervals from n minus 1 to n plus 1."}</metadata>
+<metadata id="m3-figure">{"name": "f6-shv-opening", "source": "figs/F6/f6-shv-opening.py", "function": "opening", "labels": ["fig:shv-opening"], "sha256": "8f007479b0ed51a5972a505d87f3261c13595d93d23b610448015eab8e249df9", "alt": "Left: the graph of x squared from minus 2 to 1 in one colour and the graph of g from minus 1 to 2 in another, with two bars under the axis for the two intervals. The graphs coincide between minus 1 and 1, where g turns into a straight line at 1. Right: the line y equals x, and five overlapping bars under the axis for the intervals from n minus 1 to n plus 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -234,9 +234,6 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="244.516" y="37.226"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="245.249" y="69.454"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="206.031" y="129.177"/>

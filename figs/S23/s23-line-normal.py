@@ -61,5 +61,5 @@ def tikz() -> str:
            rf"\draw[vec, ink, dashed] {f(A, S)} -- {f(Q, S)} node[pos=0.6, below right, lbl] {{$\overrightarrow{{AQ}}$}};",
            rf"\fill[ink] {f(A, S)} circle (1.6pt) node[below left, lbl] {{$A$}};",
            rf"\fill[ink] {f(P, S)} circle (1.6pt) node[above right, lbl] {{$P$}};",
-           rf"\fill[ink] {f(Q, S)} circle (1.6pt) node[above, lbl] {{$Q$}};"]
+           rf"\fill[ink] {f(Q, S)} circle (1.6pt) node[above=2.5pt, lbl] {{$Q$}};"]
     return "\n".join(out)

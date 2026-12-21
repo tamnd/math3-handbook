@@ -19,7 +19,7 @@ title: Solutions
 ::: answer chk:gnp-subgraphs
 1. The subgraphs of $P_4$ with the most edges for their vertices are the paths, with ratios $1/2$, $2/3$ and $3/4$. So $m(P_4) = 3/4$ and the threshold is $n^{-4/3}$.
 2. $K_{2,3}$ has $d = 6/5$. A subgraph on 4 vertices has at most 4 edges, the 4-cycle, with ratio 1, and fewer vertices give less. A proper subgraph on all 5 vertices has fewer edges. So $K_{2,3}$ is strictly balanced, and its threshold is $n^{-5/6}$.
-3. $m(K_4) = 3/2$, so the threshold is $n^{-2/3}$, and $n^{-1/2}$ is far above it: yes, whp. $m(K_5) = 2$, so $p = n^{-1/2}$ is at the threshold. By @rem:gnp-poisson-copies with $a = 1$ and $a_{K_5} = 120$, the probability of a $K_5$ tends to $1 - e^{-1/120} \approx 0.0083$. So no.
+3. $m(K_4) = 3/2$, so the threshold is $n^{-2/3}$, and $n^{-1/2}$ is far above it: yes, whp. $m(K_5) = 2$, so $p = n^{-1/2}$ is at the threshold. By @rem:gnp-poisson-copies with $c = 1$ and $a_{K_5} = 120$, the probability of a $K_5$ tends to $1 - e^{-1/120} \approx 0.0083$. So no.
 :::
 
 ::: answer chk:gnp-connectivity
@@ -83,7 +83,7 @@ At $p = 1/2$ this is $1 - 1/8 - 3/32 - 3/16 = 19/32$. Of the 64 graphs on 4 labe
 :::
 
 ::: solution exr:gnp-cycles-mean
-There are $n^{\underline{k}} / (2k)$ possible cycles of length $k$, each present with probability $p^k$. So the mean number of $k$-cycles is at most $c^k / (2k)$, and the mean number of all cycles is at most $\sum_{k \ge 1} c^k / (2k) = \frac{1}{2} \ln \frac{1}{1 - c}$. For $c = 1/2$ the bound is $0.347$. It does not grow with $n$, since the probability $c^k / n^k$ of a cycle cancels the $n^k$ choices of its vertices, and the series in $k$ converges for $c < 1$.
+There are $n^{\underline{k}} / (2k)$ possible cycles of length $k$, each present with probability $p^k$. So the mean number of $k$-cycles is at most $c^k / (2k)$, and the mean number of all cycles is at most $\sum_{k \ge 3} c^k / (2k) \le \sum_{k \ge 1} c^k / (2k) = \frac{1}{2} \ln \frac{1}{1 - c}$. For $c = 1/2$ the bound is $0.347$. It does not grow with $n$, since the probability $c^k / n^k$ of a cycle cancels the $n^k$ choices of its vertices, and the series in $k$ converges for $c < 1$.
 :::
 
 ::: solution exr:gnp-components-count

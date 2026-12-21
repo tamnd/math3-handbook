@@ -1,0 +1,3 @@
+# The labels of figs/F6/f6-ctml-reassoc.py in Vietnamese.
+'(a)~\texttt{square}: $f \gg g = h \gg k$': '(a)~\texttt{square}: $f \gg g = h \gg k$'
+'(b)~\texttt{square\_assoc}: $f \gg g \gg l = h \gg k \gg l$': '(b)~\texttt{square\_assoc}: $f \gg g \gg l = h \gg k \gg l$'

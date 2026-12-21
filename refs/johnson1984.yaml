@@ -1,0 +1,13 @@
+key: johnson1984
+type: incollection
+authors: [William B. Johnson, Joram Lindenstrauss]
+title: Extensions of Lipschitz mappings into a Hilbert space
+booktitle: Conference on Modern Analysis and Probability
+series: Contemporary Mathematics
+volume: 26
+publisher: American Mathematical Society
+year: 1984
+pages: 189-206
+doi: 10.1090/conm/026/737400
+open: false
+note: Proves that n points of a Hilbert space map into a space of dimension O(log n) by a map that changes each distance by at most a fixed factor, with a projection onto a random subspace, to extend Lipschitz maps.
