@@ -4,7 +4,7 @@ title: Are you ready?
 
 This test checks the skills that this book uses from F1 Proofs and from school algebra. It has 15 questions. Do them with a pencil and no computer. Most people need about 40 minutes. The answers are at the back of the book, in @sec:d1-answers, and each answer names the section of F1 that teaches the skill.
 
-If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1 to 5 are needed from Chapter 1 on, and question 5 again in Chapters 8 to 10. Questions 6 to 9 are needed from Chapter 2 on, and above all in Chapters 3 and 6. Questions 10 and 11 are needed for Sections 3.6, 4.4 and 5.5. Questions 12 and 13 are needed for Chapter 4. Question 14 is needed for Chapter 6, and question 15 for Chapter 7.
+If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1 to 4 are needed from Chapter 1 on, and question 5 in Chapters 8, 9 and 10. Questions 6 to 9 are needed in almost every chapter, and above all in Chapters 3, 6 and 7. Question 10 is needed for Chapters 4 and 5, and question 11 for Sections 3.6 and 5.5. Questions 12 and 13 are needed for Chapters 1 and 4. Question 14 is needed for Chapter 6, and question 15 for Chapter 7.
 
 ## Sets, functions and relations
 
@@ -34,5 +34,4 @@ If you get 12 or more right, start with Chapter 1. If you miss a question, read 
 ## School algebra
 
 14. Solve $x^2 - 5x + 6 = 0$ and $x^2 - x - 1 = 0$. Check that the two roots $r$ and $s$ of the second equation satisfy $r + s = 1$ and $rs = -1$.
-15. Divide $x^3 - 2x + 1$ by $x - 1$. Then find numbers $A$ and $B$ with
-$$ \frac{1}{(1 - x)(1 - 2x)} = \frac{A}{1 - x} + \frac{B}{1 - 2x} . $$
+15. Divide $x^3 - 2x + 1$ by $x - 1$. Then find numbers $A$ and $B$ with $\frac{1}{(1 - x)(1 - 2x)} = \frac{A}{1 - x} + \frac{B}{1 - 2x}$.
