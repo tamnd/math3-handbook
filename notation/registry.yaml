@@ -306,6 +306,8 @@ symbols:
         meaning: the normalizer N(H) of a subgroup H in the fundamental group
       - scope: D4/05-local-lemma
         meaning: the set of the out-neighbors of a vertex v of a directed graph, the heads of the arcs from v, as N^+(v)
+      - meaning: the common neighborhood of a set S of vertices, the vertices adjacent to every vertex of S, with N(empty set) = V(G)
+        scope: D4/06-dependent-random-choice
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -4497,6 +4499,8 @@ symbols:
     local:
       - scope: N7
         meaning: the spectral radius of a bounded operator T, the largest |z| over the z in its spectrum, as r(T)
+      - scope: D4/06-dependent-random-choice
+        meaning: the Ramsey number of a graph H, the least N such that every 2-coloring of the edges of K_N has a monochromatic copy of H, as r(H)
   - latex: '\operatorname{BetaBin}(.)'
     meaning: the beta-binomial law with m trials and the parameters a and b
     concept: beta-binomial-distribution

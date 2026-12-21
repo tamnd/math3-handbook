@@ -4488,3 +4488,22 @@
     vi: [thuật toán lấy mẫu lại]
   home: D4/05-local-lemma/06-lll-moser-tardos
   prerequisites: [lovasz-local-lemma, independent-random-variables, expectation]
+# D4 Probabilistic Method, Chapter 6
+- id: dependent-random-choice
+  term:
+    en: dependent random choice
+    vi: lựa chọn ngẫu nhiên phụ thuộc
+  forms:
+    en: [dependent random choices]
+    vi: [các lựa chọn ngẫu nhiên phụ thuộc]
+  home: D4/06-dependent-random-choice/01-drch-opening
+  prerequisites: [neighbourhood, bipartite-graph, probabilistic-method]
+- id: graph-ramsey-number
+  term:
+    en: Ramsey number of a graph
+    vi: số Ramsey của đồ thị
+  forms:
+    en: [graph Ramsey number, graph Ramsey numbers, Ramsey numbers of graphs]
+    vi: [số Ramsey của các đồ thị]
+  home: D4/06-dependent-random-choice/04-drch-ramsey
+  prerequisites: [ramsey-number, edge-coloring, monochromatic, subgraph]
