@@ -160,11 +160,22 @@ func TestD12(t *testing.T) {
 		}
 	}
 	f := d12sat.NewTableau(m, "", 4, 5)
-	t.Logf("D12 tableau, four free cells, T = 5: %d variables, %d clauses", f.N, len(f.Clauses))
+	if f.N != 540 || len(f.Clauses) != 11653 {
+		t.Errorf("D12 tableau, four free cells, T = 5: %d variables, %d clauses", f.N, len(f.Clauses))
+	}
+	sat := 0
+	for _, w := range Words(4) {
+		if _, ok := OneWay(Parity(), w, 5); ok {
+			sat++
+		}
+	}
+	if sat != 8 {
+		t.Errorf("%d words of length 4 halt within 5 steps", sat)
+	}
 }
 
-// Pal2 takes at most 3n + 4 steps on every word of length n, with equality
-// on the palindromes (Exercise exr:pnp-pal-two-tapes).
+// Pal2 takes exactly 3n + 4 steps on every word of length n (Exercise
+// exr:pnp-pal-two-tapes).
 func TestPal2Worst(t *testing.T) {
 	pal2 := tm.PalTwoTapes()
 	for n := 0; n <= 12; n++ {
@@ -173,6 +184,9 @@ func TestPal2Worst(t *testing.T) {
 			_, s, ok := pal2.Run(w, 1000)
 			if !ok {
 				t.Fatalf("Pal2 does not halt on %q", w)
+			}
+			if s != 3*n+4 {
+				t.Fatalf("Pal2 takes %d steps on %q", s, w)
 			}
 			worst = max(worst, s)
 		}
@@ -192,9 +206,18 @@ func TestNumbers(t *testing.T) {
 	if c.Unit != 34 || c.Log != 4188 || c.MaxLen != 1025 || out.BitLen() != 1025 {
 		t.Errorf("Square on 10: %+v", c)
 	}
-	// Exercise exr:pnp-simulation: the bound of eq:turm-square-bound for Pal2 at n = 40.
-	if n, s := 40, 3*40+4; (s+1)*(2*n+2*s+2*2+5)+2*n+3 != 42208 {
-		t.Error("the bound for n = 40")
+	// Exercise exr:pnp-simulation: the bound of eq:turm-square-bound for Pal2 at n = 64.
+	if n, s := 64, 3*64+4; s != 196 || (s+1)*(2*n+2*s+2*2+5)+2*n+3 != 104344 {
+		t.Error("the bound for n = 64")
+	}
+	// Check chk:pnp-invariance: Square on 3.
+	if out, c, _ := Run(Square(), 1000, big.NewInt(3)); c.Unit != 13 || out.Int64() != 256 {
+		t.Errorf("Square on 3: %v, %+v", out, c)
+	}
+	// Check chk:pnp-time: the logarithmic cost of mul(1, 1, 1) with R1 = 12.
+	p := []Instr{{Op: Mul, I: 1, J: 1, K: 1}, {Op: Halt}}
+	if _, c, _ := Run(p, 10, big.NewInt(12)); c.Log != 13 || c.Unit != 1 {
+		t.Errorf("mul(1, 1, 1) on 12: %+v", c)
 	}
 	// The clauses at each cell: exactly one symbol, and the windows inside and at the ends.
 	if g, q := 3, 3; 1+12*11/2 != 67 || g*g*g*(1+3*q) != 270 || g*g*(1+2*q) != 63 {
@@ -216,8 +239,16 @@ func TestNumbers(t *testing.T) {
 			}
 		}
 	}
-	if tb := Build(Parity(), "1", 0, 2); len(tb.CNF) != 1399 {
+	if tb := Build(Parity(), "1", 0, 2); len(tb.CNF) != 1399 || tb.N() != 108 {
 		t.Errorf("Parity on 1 with T = 2: %d clauses", len(tb.CNF))
+	} else if _, ok, _ := tb.Solve(); !ok {
+		t.Error("Parity on 1 with T = 2 is unsatisfiable")
+	}
+	// Exercise exr:pnp-compute: N / (T + 1)^2 tends to 67 + 270.
+	for T := 1; T <= 40; T++ {
+		if 337*(T+1)*(T+1)-Count(3, 3, T) != 683*T+268 {
+			t.Errorf("T = %d: 337 (T + 1)^2 - N", T)
+		}
 	}
 	if s, ok := OneWay(Parity(), "1011", 5); !ok || s != 5 {
 		t.Errorf("Parity on 1011: %d steps", s)
