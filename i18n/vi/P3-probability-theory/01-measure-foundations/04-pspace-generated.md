@@ -1,7 +1,7 @@
 ---
 title: σ-đại số của một biến ngẫu nhiên
 source: content/P3-probability-theory/01-measure-foundations/04-pspace-generated.md
-source_hash: "95ae8bcc"
+source_hash: "0aba00fc"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Với chiều ngược lại, giả sử $Y$ là $\sigma(X)$-đo được. Ta đ
 *Giới hạn.* Trong trường hợp tổng quát, đặt $h_n(y) = \max(-n, \min(n, 2^{-n} \lfloor 2^n y \rfloor))$. Mỗi $h_n$ là một hàm Borel chỉ có hữu hạn giá trị, và $h_n(y) \to y$ với mỗi số thực $y$. Biến $Y_n = h_n(Y)$ là biến đơn giản và $\sigma(X)$-đo được, nên theo bước thứ hai, $Y_n = g_n(X)$ với $g_n$ đo được. Gọi $L$ là tập các $e \in E$ mà tại đó $g_n(e)$ hội tụ trong $\mathbb{R}$. Tập này thuộc $\mathcal{E}$, theo lập luận của @ex:pspace-limits. Đặt $g = \lim_n g_n$ trên $L$ và $g = 0$ ngoài $L$. Khi đó $g$ đo được. Với mỗi $\omega$, dãy $g_n(X(\omega)) = Y_n(\omega)$ hội tụ về $Y(\omega)$, nên $X(\omega) \in L$ và $g(X(\omega)) = Y(\omega)$.
 :::
 
-Chứng minh không hề dùng đến xác suất $\mathbb{P}$, và điều tương tự cũng đúng cho một $Y$ nhận giá trị trong $\mathbb{R}^n$, xét từng tọa độ (@exr:pspace-doob-dynkin-vector). Hàm $g$ không duy nhất, vì các giá trị của nó ngoài tập giá trị của $X$ là tùy ý.
+Chứng minh không hề dùng đến xác suất $\mathbb{P}$, và điều tương tự cũng đúng cho một $Y$ nhận giá trị trong $\mathbb{R}^n$, xét từng tọa độ (@exr:pspace-doob-dynkin-vector). Hàm $g$ không duy nhất, vì các giá trị của nó ngoài tập giá trị của $X$ là tùy ý. @exr:pspace-lean kiểm tra bổ đề này trong Lean.
 
 ::: example ex:pspace-sum-max (Một cặp quyết định được gì)
 Cho $X_1$ và $X_2$ là số chấm của hai con xúc xắc, $S = X_1 + X_2$ và $M = \max(X_1, X_2)$. Liệu $M$ có là một hàm của $S$ không? Không: $S = 7$ với $(1, 6)$, khi đó $M = 6$, và với $(3, 4)$, khi đó $M = 4$. Vậy $M$ không $\sigma(S)$-đo được, và theo bổ đề, không có $g$ nào với $M = g(S)$. Liệu cặp $(X_1, X_2)$, không kể thứ tự, có là một hàm của $(S, M)$ không? Có: số chấm nhỏ hơn là $S - M$. Vậy $\sigma(S, M) = \sigma(\min(X_1, X_2), \max(X_1, X_2))$. σ-đại số này có $21$ ô, là các cặp số chấm không kể thứ tự. Nó nhỏ hơn $\sigma(X_1, X_2)$, vốn có $36$ ô.

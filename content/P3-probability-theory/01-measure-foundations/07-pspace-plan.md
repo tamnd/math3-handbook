@@ -4,7 +4,7 @@ title: What changes and what does not
 
 Let $X_1, X_2, \ldots$ be independent, each with the density $2 x^{-3}$ on $[1, \infty)$. Then $\mathbb{E}[X_1] = \int_1^\infty 2 x^{-2} \, dx = 2$, but $\mathbb{E}[X_1^2] = \int_1^\infty 2 x^{-1} \, dx = \infty$. Do the running means $(X_1 + \cdots + X_n)/n$ converge to $2$? The strong law of P1 (@thm:strong-law-fourth-moment) needs a finite fourth moment, and the weak law of P1 needs a finite variance. So P1 gives no answer, although each $X_k$ has a finite mean. Chapter 4 proves that the answer is yes, with probability $1$. Its proof needs the tools of this chapter: an infinite sequence of independent variables on one probability space, and the events that the whole sequence decides.
 
-This is the pattern of the volume. P1 proved many limit theorems under extra conditions, such as a finite fourth moment or a moment generating function, or it stated them and left the proofs for later. P3 removes the extra conditions and gives the missing proofs. The computations of P1 stay the same, and what changes is the ground under them: events are the sets of a σ-algebra, expectations are the integrals of N6, and limits of random variables are random variables.
+This is the pattern of the volume. P1 proved many limit theorems under extra conditions, such as a finite fourth moment or a moment generating function, or it stated them and left the proofs for later. P3 removes the extra conditions and gives the missing proofs. The computations of P1 stay the same. What changes is the ground under them: events are the sets of a σ-algebra, expectations are the integrals of N6, and limits of random variables are random variables.
 
 ## The road
 
@@ -29,6 +29,13 @@ The road of the volume. Each row joins a statement of P1, in a special case or w
 | Simulation of Brownian motion (P1, Chapter 13) | random walks with small steps | Chapter 13: Lévy's construction and the first properties |
 
 ## What this chapter gave
+
+The chapter turned four facts of P1 into tools that the rest of the volume uses without comment.
+
+1. A model of a random experiment is a probability space, and many spaces model the same experiment (@prop:pspace-three-models). The questions are about laws, and a law on $\mathbb{R}$ is fixed on half-lines (@thm:pspace-law-unique).
+2. A random element of any measurable space has a law, its image measure (@def:pspace-law). Random vectors, sequences and functions are all random elements.
+3. The σ-algebra $\sigma(X)$ holds the events that $X$ decides, and a $\sigma(X)$-measurable variable is a function of $X$ (@thm:pspace-doob-dynkin).
+4. Each law on $\mathbb{R}$ is a sum of a discrete, an absolutely continuous and a singular continuous part (@thm:pspace-lebesgue-decomposition-law). Each law, and each sequence of independent laws, can be made from one uniform variable (@prop:pspace-quantile-sample).
 
 ::: pitfall pit:pspace-which-space (Do not depend on the space)
 A statement that depends on the choice of the space is usually not a statement of probability. "The variable $X$ is the identity on $[0, 1)$" depends on the space. "The variable $X$ is uniform on $[0, 1)$" does not. Two variables with the same law on different spaces have the same means, quantiles and tail probabilities. When a proof builds a convenient space, as in the proof of @prop:pspace-quantile-sample, the result must be stated in terms of laws.
