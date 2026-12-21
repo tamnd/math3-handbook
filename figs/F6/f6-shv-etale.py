@@ -45,13 +45,13 @@ def sheets(c, ticks):
 @figure("f6-shv-etale", size=(FULL, 1.7), panels=2, alt=ALT)
 def etale(a, b):
     sheets(a, [0, 1, 2, 3])
-    a.segment((0.0, 0.0), (1.0, 0.0), color="accent", width=2.4)
-    a.segment((2.0, 0.6), (3.0, 0.6), color="accent", width=2.4)
-    a.segment((0.0, -0.7), (1.0, -0.7), color="accent2", width=2.4)
-    a.segment((2.0, -0.7), (3.0, -0.7), color="accent2", width=2.4)
+    a.segment((0.0, 0.0), (1.0, 0.0), color="series1", width=2.4)
+    a.segment((2.0, 0.6), (3.0, 0.6), color="series1", width=2.4)
+    a.segment((0.0, -0.7), (1.0, -0.7), color="series2", width=2.4)
+    a.segment((2.0, -0.7), (3.0, -0.7), color="series2", width=2.4)
     a.caption = r"a section over two intervals"
     sheets(b, [0, 3])
-    b.segment((0.0, 0.0), (3.0, 0.0), color="accent", width=2.4)
-    b.path([(0.0, 0.08), (1.5, 0.08), (1.5, 0.6), (3.0, 0.6)], color="warn", dash="dashed")
-    b.segment((0.0, -0.7), (3.0, -0.7), color="accent2", width=2.4)
+    b.segment((0.0, 0.0), (3.0, 0.0), color="series1", width=2.4)
+    b.path([(0.0, 0.08), (1.5, 0.08), (1.5, 0.6), (3.0, 0.6)], color="series5", dash="dashed")
+    b.segment((0.0, -0.7), (3.0, -0.7), color="series2", width=2.4)
     b.caption = r"no jump over a connected set"

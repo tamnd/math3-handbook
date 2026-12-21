@@ -44,7 +44,7 @@ def presheaf(a, b):
     place = {X: (0.0, 2.1), A | B: (0.0, 1.4), A: (-1.0, 0.7), B: (1.0, 0.7), 0: (0.0, 0.0)}
     for u, p in place.items():
         d.obj(str(u), p, r"F(" + NAME[u] + ")")
-        a.label((p[0] + 0.55 + 0.1 * (u == A | B), p[1]), str(len(F[u])), pos="right", color="accent",
+        a.label((p[0] + 0.55 + 0.1 * (u == A | B), p[1]), str(len(F[u])), pos="right", color="series1",
                 size="scriptsize")
     for s, t in [(X, A | B), (A | B, A), (A | B, B), (A, 0), (B, 0)]:
         d.arr(str(s), str(t), color="ink")
@@ -57,5 +57,5 @@ def presheaf(a, b):
         e.obj("t" + str(w), (1.6, 2.0 - 0.5 * i), "", dot=True)
         b.label((1.72, 2.0 - 0.5 * i), NAME[w], pos="right", size="scriptsize")
     for w in F[X]:
-        e.arr("s" + str(w), "t" + str(res(X, A | B, w)), color="accent2" if w == X else "accent")
+        e.arr("s" + str(w), "t" + str(res(X, A | B, w)), color="series2" if w == X else "series1")
     b.caption = r"$F(X) \to F(\{a, b\})$"

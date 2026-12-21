@@ -62,15 +62,15 @@ def skyscraper(a, b):
     a.tick((0, 0))
     a.label((0, 0), "0", pos="below", size="scriptsize")
     for i in range(3):
-        a.point((0, 0.35 + 0.3 * i), color="accent")
-    a.segment((-1.0, -0.55), (1.0, -0.55), color="accent", width=2.0)
-    a.label((-1.0, -0.55), "A", pos="left", color="accent", size="scriptsize")
-    a.segment((0.5, -0.85), (2.0, -0.85), color="accent2", width=2.0)
-    a.label((2.0, -0.85), r"\{\ast\}", pos="right", color="accent2", size="scriptsize")
+        a.point((0, 0.35 + 0.3 * i), color="series1")
+    a.segment((-1.0, -0.55), (1.0, -0.55), color="series1", width=2.0)
+    a.label((-1.0, -0.55), "A", pos="left", color="series1", size="scriptsize")
+    a.segment((0.5, -0.85), (2.0, -0.85), color="series2", width=2.0)
+    a.label((2.0, -0.85), r"\{\ast\}", pos="right", color="series2", size="scriptsize")
     a.caption = r"the skyscraper at $0$ on $\mathbb{R}$"
     for k, (x, name) in enumerate(zip(POINTS, "abc")):
         b.point((1.2 * k, 0.0), color="ink")
         b.label((1.2 * k, 0.0), name, pos="below", size="small")
         for i in range(stalks[x]):
-            b.point((1.2 * k, 0.4 + 0.3 * i), color="accent" if stalks[x] == 3 else "muted")
+            b.point((1.2 * k, 0.4 + 0.3 * i), color="series1" if stalks[x] == 3 else "muted")
     b.caption = r"the stalks of $a_\ast A$ on the span space"

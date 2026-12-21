@@ -90,7 +90,7 @@ def hasse(c, letter, sizes):
     for u, p in place.items():
         d.obj(str(u), p, letter + "(" + NAME[u] + ")")
         hi = u == A | B
-        c.label((p[0] + 0.62 + 0.12 * hi, p[1]), str(sizes[u]), pos="right", color="warn" if hi else "accent",
+        c.label((p[0] + 0.62 + 0.12 * hi, p[1]), str(sizes[u]), pos="right", color="series5" if hi else "series1",
                 size="scriptsize")
     for s, t in [(X, A | B), (A | B, A), (A | B, B), (A, 0), (B, 0)]:
         d.arr(str(s), str(t))

@@ -43,8 +43,8 @@ ALT = ("Left: three dots a, b and c in a row. A small rounded box encloses a, an
        "arrows that point upwards.")
 
 
-BOXES = [(-0.25, -0.25, 0.25, 0.25, 0.2, "accent"), (0.75, -0.25, 1.25, 0.25, 0.2, "accent"),
-         (-0.45, -0.45, 1.45, 0.45, 0.3, "accent2"), (-0.65, -0.65, 2.4, 0.65, 0.4, "muted")]
+BOXES = [(-0.25, -0.25, 0.25, 0.25, 0.2, "series1"), (0.75, -0.25, 1.25, 0.25, 0.2, "series1"),
+         (-0.45, -0.45, 1.45, 0.45, 0.3, "series2"), (-0.65, -0.65, 2.4, 0.65, 0.4, "muted")]
 
 
 @figure("f6-shv-open-sets", size=(FULL, 2.0), panels=2, alt=ALT)
@@ -54,7 +54,7 @@ def open_sets(a, b):
     for x, name in enumerate("abc"):
         a.point((x, 0), color="ink")
         a.label((x, 0), name, pos="below", size="small")
-    a.label((1.1, 0.45), r"\{a, b\}", pos="above", color="accent2", size="scriptsize")
+    a.label((1.1, 0.45), r"\{a, b\}", pos="above", color="series2", size="scriptsize")
     a.label((2.15, 0.65), r"X", pos="above", color="muted", size="scriptsize")
     a.caption = r"the span space"
     d = Diagram(b)

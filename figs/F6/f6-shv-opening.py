@@ -37,17 +37,17 @@ ALT = ("Left: the graph of x squared from minus 2 to 1 in one colour and the gra
 
 @figure("f6-shv-opening", size=(FULL, 2.0), panels=2, alt=ALT)
 def opening(a, b):
-    a.axes(-2.3, 2.3, -1.0, 4.3, xticks=[-2, -1, 1, 2], yticks=[1, 2, 3, 4])
-    a.function(f, -2.0, 1.0, color="accent", width=2.2)
-    a.function(g, -1.0, 2.0, color="accent2")
-    a.segment((-2.0, -0.35), (1.0, -0.35), color="accent", width=2.0)
-    a.segment((-1.0, -0.7), (2.0, -0.7), color="accent2", width=2.0)
-    a.label((-1.6, 2.56), "f", pos="left", color="accent")
-    a.label((1.8, 2.6), "g", pos="right", color="accent2")
+    a.axes(-2.4, 2.7, -2.0, 4.4, xticks=[-2, -1, 1, 2], yticks=[1, 2, 3])
+    a.function(f, -2.0, 1.0, color="series1", width=2.2)
+    a.function(g, -1.0, 2.0, color="series2")
+    a.segment((-2.0, -1.1), (1.0, -1.1), color="series1", width=2.0)
+    a.segment((-1.0, -1.5), (2.0, -1.5), color="series2", width=2.0)
+    a.label((-1.6, 2.56), "f", pos="left", color="series1")
+    a.label((1.8, 2.6), "g", pos="right", color="series2")
     a.caption = r"$f$ and $g$ glue"
-    b.axes(-3.3, 3.3, -3.3, 3.3, xticks=[-2, -1, 1, 2], yticks=[-2, 2])
+    b.axes(-3.3, 3.3, -3.3, 3.3, xticks=[-2, 2], yticks=[-2, 2])
     b.function(lambda x: x, -3.0, 3.0, color="ink")
     for n in range(-2, 3):
         y = -3.9 - 0.3 * (n % 2)
-        b.segment((n - 1, y), (n + 1, y), color="accent" if n % 2 else "accent2", width=2.0)
+        b.segment((n - 1, y), (n + 1, y), color="series1" if n % 2 else "series2", width=2.0)
     b.caption = r"bounded pieces of $x$"

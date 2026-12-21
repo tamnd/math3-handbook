@@ -73,8 +73,8 @@ def equalizer(a, b):
             if k == 1:
                 b.label((x0 - 0.1, y), str(s[0]), pos="left", size="scriptsize")
         for j, t in enumerate(pairs):
-            e.obj("t%d" % j, (x0 + 1.2, 1.5 - 0.5 * j), "", dot=True, color="ink" if t in left else "warn")
+            e.obj("t%d" % j, (x0 + 1.2, 1.5 - 0.5 * j), "", dot=True, color="ink" if t in left else "series5")
             b.label((x0 + 1.3, 1.5 - 0.5 * j), "(%d, %d)" % t, pos="right", size="scriptsize")
         for i, s in enumerate(left):
-            e.arr("s%d" % i, "t%d" % pairs.index(s), color="good" if k == 0 else "accent")
+            e.arr("s%d" % i, "t%d" % pairs.index(s), color="series3" if k == 0 else "series1")
     b.caption = r"the cover of $\{a, b\}$ by $\{a\}$ and $\{b\}$"

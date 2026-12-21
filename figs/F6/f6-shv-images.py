@@ -48,11 +48,11 @@ def images(a, b):
         b.point((0.6 * k, -0.5), color="ink")
         b.label((0.6 * k, -0.5), "pq"[k], pos="below", size="small")
         for i in range(n):
-            b.point((0.6 * k, -0.1 + 0.3 * i), color="accent")
+            b.point((0.6 * k, -0.1 + 0.3 * i), color="series1")
     b.segment((-0.3, -0.5), (0.9, -0.5), color="muted", dash="dashed")
     b.arrow((1.2, -0.5), (2.1, -0.5), label="f", pos="above")
     b.point((2.7, -0.5), color="ink")
     b.label((2.7, -0.5), r"\ast", pos="below", size="small")
     for i, j in pushed:
-        b.point((2.4 + 0.3 * j, -0.1 + 0.3 * i), color="accent2")
+        b.point((2.4 + 0.3 * j, -0.1 + 0.3 * i), color="series2")
     b.caption = r"$f_\ast F = F(p) \times F(q)$"

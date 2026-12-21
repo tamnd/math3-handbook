@@ -46,18 +46,18 @@ def covering(a, b):
     a.path([proj(k / 120, 0.0) for k in range(121)], color="ink", closed=True)
     a.path([(proj(t / 200)[0], proj(t / 200)[1] + 0.6) for t in range(0, 601)], color="muted")
     th0, th1 = ARC[0] / (2 * math.pi), ARC[1] / (2 * math.pi)
-    a.path([proj(th0 + (th1 - th0) * k / 30, 0.0) for k in range(31)], color="accent2", width=2.4)
+    a.path([proj(th0 + (th1 - th0) * k / 30, 0.0) for k in range(31)], color="series2", width=2.4)
     for n in range(3):
         pts = [proj(n + th0 + (th1 - th0) * k / 30) for k in range(31)]
-        a.path([(x, y + 0.6) for x, y in pts], color="accent", width=2.4)
+        a.path([(x, y + 0.6) for x, y in pts], color="series1", width=2.4)
     a.label((1.05, 0.0), r"S^1", pos="right", size="scriptsize")
-    a.label(proj(th1, 0.0), r"A", pos="below", color="accent2", size="scriptsize")
+    a.label(proj(th1, 0.0), r"A", pos="below", color="series2", size="scriptsize")
     a.caption = r"the helix over the circle"
     b.axes(0, 2 * math.pi + 0.3, -0.2, 3.2, xlabel=r"\theta", ylabel="", xticks=[0, 2 * math.pi],
            xticklabels=["0", r"2\pi"], yticks=[1, 2, 3])
     for n in range(3):
         b.function(lambda th, n=n: s(n, th), 0, 2 * math.pi, color="muted")
-        b.function(lambda th, n=n: s(n, th), ARC[0], ARC[1], color="accent", width=2.4)
-        b.label((2 * math.pi, s(n, 2 * math.pi) - 0.05), "s_%d" % n, pos="right", size="scriptsize", color="accent")
-    b.segment((ARC[0], -0.12), (ARC[1], -0.12), color="accent2", width=2.4)
+        b.function(lambda th, n=n: s(n, th), ARC[0], ARC[1], color="series1", width=2.4)
+        b.label((2 * math.pi, s(n, 2 * math.pi) - 0.05), "s_%d" % n, pos="right", size="scriptsize", color="series1")
+    b.segment((ARC[0], -0.12), (ARC[1], -0.12), color="series2", width=2.4)
     b.caption = r"sections $s_n$ over an arc"
