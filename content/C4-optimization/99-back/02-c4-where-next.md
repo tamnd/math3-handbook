@@ -2,7 +2,7 @@
 title: Where to go next
 ---
 
-You can now prove that a set or a function is convex, write the conditions that a minimum must satisfy, form the dual of a problem and read its multipliers as prices. You can solve a linear program by the simplex method, choose a method by the constants $L$ and $\mu$ of the problem, and say what a method guarantees when the function is not convex. These skills open several roads. Of the volumes below, only C5 and C3 are written so far, and this page says what the others will treat.
+You can now prove that a set or a function is convex, write the conditions that a minimum must satisfy, form the dual of a problem and read its multipliers as prices. You can solve a linear program by the simplex method, choose a method by the constants $L$ and $\mu$ of the problem, and say what a method guarantees when the function is not convex. These skills open several roads. Of the volumes in the headings below, only C5 and C3 are written, and this page says what the others will treat.
 
 ## C5 Data Analysis
 
@@ -22,7 +22,7 @@ Chapters 1, 2, 4 and 10 work in $\mathbb{R}^n$. C17 will take convexity to space
 
 ## Games, finance and control
 
-C21 Game Theory will start from the minimax theorem of von Neumann, which Chapter 5 proves by the duality of linear programs. It will go on to the equilibria of games with many players and of whole economies. C22 Mathematical Finance will price contracts by the absence of arbitrage, a theorem of the alternative like Farkas's lemma in Chapter 1. It will build portfolios by duality, as Chapters 3 and 4 do for the portfolio of Markowitz. C24 Control Theory will optimize over curves instead of points. There the linear quadratic regulator is a quadratic problem, and the maximum principle of Pontryagin plays for curves the part that the KKT conditions play for points. C21 will need P3 Probability Theory, C22 will need P6 Stochastic Calculus, and C24 will need N10 Dynamical Systems and P4 Stochastic Processes, as well as this book. P4 and P6 are not yet written either.
+C21 Game Theory will start from the minimax theorem of von Neumann, which Chapter 5 proves by the duality of linear programs. It will go on to the equilibria of games with many players and of whole economies. C22 Mathematical Finance will price contracts by the absence of arbitrage, a theorem of the alternative like Farkas's lemma in Chapter 1. It will build portfolios by duality, as Chapters 3 and 4 do for the portfolio of Markowitz. C24 Control Theory will optimize over curves instead of points. There the linear quadratic regulator will be a quadratic problem, and the maximum principle of Pontryagin will play for curves the part that the KKT conditions play for points. C21 will need P3 Probability Theory, C22 will need P6 Stochastic Calculus, and C24 will need N10 Dynamical Systems and P4 Stochastic Processes, as well as this book. P4 and P6 are not yet written either.
 
 ## Alongside this book
 

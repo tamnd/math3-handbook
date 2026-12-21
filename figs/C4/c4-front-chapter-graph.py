@@ -20,7 +20,7 @@ PARTS = {
 PART_OF = {n: p for p, (_, chs) in PARTS.items() for n in (int(c.split()[0]) for c in chs)}
 # The chapters that each chapter uses (the "Prerequisites" of its index).
 USES = {2: [1], 3: [1, 2], 4: [1, 2, 3], 5: [1, 4], 6: [1, 2, 3], 7: [2, 6], 8: [2, 3, 6], 9: [3, 4, 5, 8],
-        10: [1, 2, 6, 7], 11: [2, 6, 7, 10], 12: [2, 3, 5, 6, 8]}
+        10: [1, 2, 4, 6, 7], 11: [2, 6, 7, 10], 12: [2, 3, 5, 6, 8]}
 ALL = sorted({(PART_OF[u], PART_OF[c]) for c, us in USES.items() for u in us if PART_OF[u] != PART_OF[c]})
 assert {b for a, b in ALL if a == "I"} == {"II", "III", "IV", "V"}   # every part uses Part I
 ARROWS = [(a, b) for a, b in ALL if a != "I"]

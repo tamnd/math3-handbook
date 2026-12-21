@@ -1,12 +1,12 @@
 ---
 title: Đi tiếp từ đây
 source: content/C4-optimization/99-back/02-c4-where-next.md
-source_hash: "ec657723"
+source_hash: "75c36c3d"
 translator: agent
 reviewed_by: ""
 ---
 
-Giờ bạn chứng minh được một tập hay một hàm là lồi, viết được các điều kiện mà một điểm cực tiểu phải thỏa mãn, lập được bài toán đối ngẫu của một bài toán và đọc được các nhân tử của nó như các giá. Bạn giải được một bài toán quy hoạch tuyến tính bằng phương pháp đơn hình, chọn được một phương pháp theo các hằng số $L$ và $\mu$ của bài toán, và nói được một phương pháp bảo đảm điều gì khi hàm không lồi. Những kỹ năng này mở ra nhiều con đường. Trong các cuốn sách dưới đây, đến nay chỉ C5 và C3 đã được viết, và trang này nói các cuốn còn lại sẽ bàn về điều gì.
+Giờ bạn chứng minh được một tập hay một hàm là lồi, viết được các điều kiện mà một điểm cực tiểu phải thỏa mãn, lập được bài toán đối ngẫu của một bài toán và đọc được các nhân tử của nó như các giá. Bạn giải được một bài toán quy hoạch tuyến tính bằng phương pháp đơn hình, chọn được một phương pháp theo các hằng số $L$ và $\mu$ của bài toán, và nói được một phương pháp bảo đảm điều gì khi hàm không lồi. Những kỹ năng này mở ra nhiều con đường. Trong các cuốn sách ở các tiêu đề dưới đây, chỉ C5 và C3 đã được viết, và trang này nói các cuốn còn lại sẽ bàn về điều gì.
 
 ## C5 Phân tích dữ liệu
 
@@ -26,7 +26,7 @@ Các Chương 1, 2, 4 và 10 làm việc trong $\mathbb{R}^n$. C17 sẽ đưa t�
 
 ## Trò chơi, tài chính và điều khiển
 
-C21 Lý thuyết trò chơi sẽ bắt đầu từ định lý minimax của von Neumann, mà Chương 5 chứng minh bằng đối ngẫu của quy hoạch tuyến tính. Nó sẽ đi tiếp đến các cân bằng của các trò chơi nhiều người chơi và của cả các nền kinh tế. C22 Toán tài chính sẽ định giá các hợp đồng bằng sự vắng mặt của chênh lệch giá, một định lý luân phiên giống bổ đề Farkas ở Chương 1. Nó sẽ xây dựng các danh mục đầu tư bằng đối ngẫu, như các Chương 3 và 4 làm với danh mục Markowitz. C24 Lý thuyết điều khiển sẽ tối ưu hóa trên các đường cong thay vì các điểm. Ở đó bộ điều chỉnh tuyến tính bậc hai là một bài toán bậc hai, và nguyên lý cực đại Pontryagin đóng vai trò cho các đường cong như các điều kiện KKT cho các điểm. C21 sẽ cần P3 Lý thuyết xác suất, C22 sẽ cần P6 Giải tích ngẫu nhiên, và C24 sẽ cần N10 Hệ động lực và P4 Quá trình ngẫu nhiên, cùng với cuốn sách này. P4 và P6 cũng chưa được viết.
+C21 Lý thuyết trò chơi sẽ bắt đầu từ định lý minimax của von Neumann, mà Chương 5 chứng minh bằng đối ngẫu của quy hoạch tuyến tính. Nó sẽ đi tiếp đến các cân bằng của các trò chơi nhiều người chơi và của cả các nền kinh tế. C22 Toán tài chính sẽ định giá các hợp đồng bằng sự vắng mặt của chênh lệch giá, một định lý luân phiên giống bổ đề Farkas ở Chương 1. Nó sẽ xây dựng các danh mục đầu tư bằng đối ngẫu, như các Chương 3 và 4 làm với danh mục Markowitz. C24 Lý thuyết điều khiển sẽ tối ưu hóa trên các đường cong thay vì các điểm. Ở đó bộ điều chỉnh tuyến tính bậc hai sẽ là một bài toán bậc hai, và nguyên lý cực đại Pontryagin sẽ đóng vai trò cho các đường cong như các điều kiện KKT cho các điểm. C21 sẽ cần P3 Lý thuyết xác suất, C22 sẽ cần P6 Giải tích ngẫu nhiên, và C24 sẽ cần N10 Hệ động lực và P4 Quá trình ngẫu nhiên, cùng với cuốn sách này. P4 và P6 cũng chưa được viết.
 
 ## Song song với cuốn sách này
 
