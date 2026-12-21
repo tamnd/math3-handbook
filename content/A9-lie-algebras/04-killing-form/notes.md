@@ -10,7 +10,7 @@ Killing studied the characteristic equation of $\operatorname{ad} x$ and the inv
 
 Chapter 5 uses the trace forms of other modules to build the Casimir element and to prove Weyl's theorem. Chapter 6 restricts $\kappa$ to a Cartan subalgebra and gets the euclidean space of the roots.
 
-In Mathlib [@mathlib2026] the forms are `LieModule.traceForm` and `killingForm`. @thm:kill-cartan-solvable is `LieModule.isNilpotent_derivedSeries_of_traceForm_eq_zero`, and @cor:kill-solvable-killing is `LieAlgebra.isSolvable_of_killingForm_apply_lie_eq_zero`. The class `LieAlgebra.IsKilling` says that $\kappa$ is nondegenerate, and @thm:kill-cartan-semisimple is `LieAlgebra.hasTrivialRadical_iff_isKilling`. @thm:kill-derivations-inner is `LieDerivation.IsKilling.exists_eq_ad`. @prop:kill-sl-n and @prop:kill-solvable-converse are not yet in Mathlib.
+In Mathlib [@mathlib2026] the forms are `LieModule.traceForm` and `killingForm`. The theorem `LieModule.isNilpotent_derivedSeries_of_traceForm_eq_zero` is close to @thm:kill-cartan-solvable. It assumes that the whole trace form is $0$, and it concludes that $[L, L]$ acts by nilpotent maps. @cor:kill-solvable-killing is `LieAlgebra.isSolvable_of_killingForm_apply_lie_eq_zero`. The class `LieAlgebra.IsKilling` says that $\kappa$ is nondegenerate, and @thm:kill-cartan-semisimple is `LieAlgebra.hasTrivialRadical_iff_isKilling`. @thm:kill-derivations-inner is `LieDerivation.IsKilling.exists_eq_ad`. @prop:kill-sl-n and @prop:kill-solvable-converse are not yet in Mathlib.
 
 ## Other books
 
