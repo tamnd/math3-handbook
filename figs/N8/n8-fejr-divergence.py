@@ -54,8 +54,7 @@ ALT = ("Two panels. Left: the partial sums of Fejer's function at 0 against log2
        "the peaks for q = 1 to 8, which grow slowly, above the line q log 2.")
 
 
-@figure("n8-fejr-divergence", size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", alt=ALT,
-        ratios=(1.5, 1))
+@figure("n8-fejr-divergence", size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", ratios=(1.5, 1), alt=ALT)
 def divergence(left, right):
     left.axes(0, 67, 0, 3.2, xlabel=r"\log_2 N", ylabel="", xticks=[1, 8, 27, 64], yticks=[1, 2, 3], over=2)
     left.curve(PTS, color="series1", width=0.8)

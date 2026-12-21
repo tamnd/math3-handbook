@@ -50,5 +50,5 @@ def poisson(left, right):
     right.function(lambda x: Aw(0.8, x), -PI, PI, n=600, color="series1", width=0.9, dash="dashed")
     right.function(lambda x: Aw(0.95, x), -PI, PI, n=900, color="series2", width=0.9)
     right.label((2.2, Aw(0.8, 2.2)), "r = 0.8", pos="below", size="scriptsize", color="series1", gap=4)
-    right.label((-1.7, Aw(0.95, -1.7)), "r = 0.95", pos="above", size="scriptsize", color="series2", gap=4)
+    right.label((-1.7, Aw(0.95, -1.7)), "r = 0.95", pos="below", size="scriptsize", color="series2", gap=3)
     right.caption = "$A_r w$"

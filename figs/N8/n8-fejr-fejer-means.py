@@ -44,12 +44,12 @@ def means(left, right):
     left.label((1.5, sigma(9, 1.5)), r"\sigma_9 w", pos="below", size="scriptsize", color="series1", gap=4)
     left.label((-1.5, sigma(99, -1.5)), r"\sigma_{99} w", pos="above", size="scriptsize", color="series2", gap=4)
     left.caption = r"$\sigma_9 w$ and $\sigma_{99} w$"
-    right.axes(0, 0.4, -0.1, 1.35, xlabel=r"\theta", ylabel="", xticks=[PI / 100, 0.2, 0.4],
-               xticklabels=[r"\frac{\pi}{100}", "0.2", "0.4"], yticks=[1], over=0.02)
+    right.axes(0, 0.4, -0.1, 1.35, xlabel=r"\theta", ylabel="", xticks=[PI / 100, 0.2, 0.3],
+               xticklabels=[r"\frac{\pi}{100}", "0.2", "0.3"], yticks=[1], over=0.02)
     right.segment((0, 1), (0.4, 1), color="muted", width=0.5, dash="dashed")
     right.function(lambda x: S(99, x), 0, 0.4, n=500, color="series1", width=0.9)
     right.function(lambda x: sigma(99, x), 0, 0.4, n=300, color="series2", width=0.9)
     right.point((PI / 100, S(99, PI / 100)), label="1.17901", pos="right", color="series1", size="scriptsize")
     right.label((0.3, S(99, 0.3)), "S_{99} w", pos="above", size="scriptsize", color="series1", gap=5)
-    right.label((0.08, sigma(99, 0.08)), r"\sigma_{99} w", pos="right", size="scriptsize", color="series2", gap=3)
+    right.label((0.12, sigma(99, 0.12)), r"\sigma_{99} w", pos="below right", size="scriptsize", color="series2", gap=3)
     right.caption = "near the jump"

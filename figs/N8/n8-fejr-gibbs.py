@@ -54,7 +54,6 @@ def gibbs(left, right):
         left.function(lambda x, n=n: S(n, x), 0, 0.8, n=1600 if n == 999 else 400, color=col, width=0.8, dash=dash)
         left.point((PI / (n + 1), S(n, PI / (n + 1))), r=1.4, color=col)
     left.label((PI / 10, S(9, PI / 10)), "S_9 w", pos="above right", size="scriptsize", color="series1", gap=3)
-    left.label((0.5, 1), "1", pos="below", size="scriptsize", color="muted", gap=2)
     left.caption = r"$S_N w$ against $\theta$"
     right.axes(0, 4.2, 0, 1.35, xlabel="u", ylabel="", xticks=[1, 2, 3, 4], yticks=[1], over=0.2)
     right.function(lambda u: 2 / PI * Si(PI * u, 400), 0, 4.2, n=200, color="ink", width=0.6, dash="dashed")

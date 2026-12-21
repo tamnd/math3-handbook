@@ -36,7 +36,7 @@ The boundary terms are at most $\frac{1}{2m} + \frac{1}{2m \sin \delta}$. The la
 So the partial sums converge to $1$ on each $[\delta, \pi - \delta]$, but their maxima on $(0, \pi)$ tend to $1.17898$. The jump of $w$ at $0$ is $2$, and the overshoot $0.17898$ is $8.95$ percent of it. This is the **Gibbs phenomenon**. @fig:fejr-gibbs shows the peak moving to $0$ at the same height. In the variable $u = \frac{(N + 1) \theta}{\pi}$ the curves approach $\frac{2}{\pi} \operatorname{Si}(\pi u)$, by the proof of part 3 with $\pi u$ in place of $\pi$.
 
 ::: figure fig:fejr-gibbs {fig=n8-fejr-gibbs width=0.95}
-(a) $S_9 w$, $S_{99} w$ and $S_{999} w$ on $[0, 0.8]$, with the peaks $1.18233$, $1.17901$ and $1.17898$ at $\frac{\pi}{N + 1}$ (dots). (b) The same sums against $u = \frac{(N + 1) \theta}{\pi}$, with the limit curve $\frac{2}{\pi} \operatorname{Si}(\pi u)$ (dashed). The peak is at $u = 1$.
+(a) $S_9 w$ (dashed), $S_{99} w$ (dotted) and $S_{999} w$ (solid) on $[0, 0.8]$, with the peaks $1.18233$, $1.17901$ and $1.17898$ at $\frac{\pi}{N + 1}$ (dots). (b) The same sums against $u = \frac{(N + 1) \theta}{\pi}$, with the limit curve $\frac{2}{\pi} \operatorname{Si}(\pi u)$ (dashed). The peak is at $u = 1$.
 :::
 
 Henry Wilbraham found the overshoot in 1848 [@wilbraham1848], and J. Willard Gibbs described it again in 1899 [@gibbs1899].

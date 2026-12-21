@@ -45,5 +45,6 @@ def fejer(left, right):
         c.function(lambda t: D(n, t), -PI, PI, n=900, color="series1", width=0.6)
         c.function(lambda t: F(n, t), -PI, PI, n=900, color="series2", width=1.2)
         c.label((0.25, 2 * n + 1), f"D_{{{n}}}", pos="right", size="scriptsize", color="series1", gap=3)
-        c.label((0.45, F(n, 0.45)), f"F_{{{n}}}", pos="right", size="scriptsize", color="series2", gap=3)
+        x = 0.45 if n == 5 else 0.28
+        c.label((x, F(n, x)), f"F_{{{n}}}", pos="right", size="scriptsize", color="series2", gap=3)
         c.caption = f"$N = {n}$"
