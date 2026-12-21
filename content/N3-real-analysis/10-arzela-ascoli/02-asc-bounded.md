@@ -31,17 +31,17 @@ $$ |f(x)| \le |f(x_i)| + |f(x) - f(x_i)| < \max(M_1, \dots, M_m) + 1 . $$
 ::: lean prop:asc-uniform-bound
 :::
 
-The proof uses finitely many points at which the values are known, and equicontinuity carries the bound from them to all of $K$. The theorem of Arzelà and Ascoli in @sec:asc-theorem uses the same idea for convergence in place of bounds.
+Equicontinuity carries the bound from finitely many points to all of $K$, and @sec:asc-theorem uses the same idea for convergence.
 
 Both hypotheses on $K$ and on $\mathcal{F}$ matter. The functions $f_n(x) = \min(x, n)$ on $[0, \infty)$ have slopes at most $1$, so they form a uniformly equicontinuous family. At each $x$ they are bounded by $x$. But $\sup_x f_n(x) = n$, so no single number bounds all of them. Here the space $[0, \infty)$ is not compact.
 
 ## Osgood's theorem again
 
-@prop:baire-osgood gave a bound on some ball for any family of continuous functions on a complete space that is bounded at each point. It came from the Baire category theorem, and it gives no control off that ball. @prop:asc-uniform-bound gives the bound on all of $K$, and its proof is shorter, but it asks for equicontinuity. The two results answer different questions. The theorem of Baire works for any family, and equicontinuity is a strong hypothesis that holds for special families, such as the solutions of a differential equation.
+@prop:baire-osgood gave a bound on some ball for any family of continuous functions on a complete space that is bounded at each point. It came from the Baire category theorem, and it gives no control off that ball. @prop:asc-uniform-bound gives the bound on all of $K$, but it asks for equicontinuity, a strong hypothesis that holds for special families, such as the solutions of a differential equation.
 
 ## Closures of equicontinuous families
 
-The theorem of the next section speaks of closed sets of $C(K)$. A limit of functions of an equicontinuous family keeps the same $\delta$.
+The theorem of the next section speaks of closed sets of $C(K)$.
 
 ::: lemma lem:asc-closure (The closure keeps equicontinuity)
 Let $\mathcal{F}$ be a family of real functions on a metric space $X$, and let $\overline{\mathcal{F}}$ be the set of the functions $g \colon X \to \mathbb{R}$ that are pointwise limits of sequences in $\mathcal{F}$. If $\mathcal{F}$ is equicontinuous at $x_0$, or uniformly equicontinuous, then so is $\overline{\mathcal{F}}$, with the same $\delta$ for each $\varepsilon$. If $\mathcal{F}$ is pointwise bounded, then so is $\overline{\mathcal{F}}$. In particular, the closure in $C(K)$ of an equicontinuous and pointwise bounded set is equicontinuous and pointwise bounded.

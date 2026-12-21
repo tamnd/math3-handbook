@@ -2,7 +2,7 @@
 title: Peano's existence theorem
 ---
 
-The theorem of Picard and Lindelöf (@thm:cmap-picard-local) solves $y' = f(t, y)$ when $f$ satisfies a Lipschitz condition in $y$. Without that condition, a solution still exists when $f$ is continuous. Uniqueness can fail, so no contraction can find the solution. The proof instead takes Euler polygons with smaller and smaller steps, and uses the theorem of Arzelà and Ascoli to extract a convergent subsequence.
+The theorem of Picard and Lindelöf (@thm:cmap-picard-local) solves $y' = f(t, y)$ when $f$ satisfies a Lipschitz condition in $y$. Without that condition, a solution still exists when $f$ is continuous. Uniqueness can fail, so no contraction can find the solution.
 
 We work with one real equation. Let $\alpha, r > 0$, and let $f$ be continuous on the rectangle
 $$ R = [a, a + \alpha] \times [y_0 - r, y_0 + r] . $$ {#eq:asc-rectangle}
@@ -25,7 +25,7 @@ $$ \varphi_m(t) = y_0 + \int_a^t g_m(s) \, ds \qquad (t \in J) . $$ {#eq:asc-eul
 We show by induction on $i$ that $|y_i - y_0| \le M(t_i - a)$. This holds for $i = 0$. If it holds for $i < m$, then $|y_i - y_0| \le Mh \le r$, so $(t_i, y_i) \in R$ and $|f(t_i, y_i)| \le M$. Then @eq:asc-euler-step gives $|y_{i+1} - y_0| \le M(t_i - a) + M\tau = M(t_{i+1} - a)$. So each segment has a slope $f(t_i, y_i)$ of absolute value at most $M$, which gives @eq:asc-euler-lipschitz and the bound $|\varphi_m(t) - y_0| \le M(t - a)$. The function $g_m$ is the slope of $\varphi_m$ on each segment, which gives @eq:asc-euler-integral.
 :::
 
-@fig:asc-euler-polygons shows four Euler polygons for one equation. They approach the solution as the step shrinks, and they all have slopes at most $\tfrac54$.
+@fig:asc-euler-polygons shows four Euler polygons for one equation.
 
 ::: figure fig:asc-euler-polygons {fig=n3-asc-euler-polygons width=0.62}
 The Euler polygons of $y' = t - y^2$, $y(0) = 1$ on $[0, 3]$ with $m = 2, 4, 8$ and $16$ steps, and the solution in black. The polygons end at $1.375$, $1.559$, $1.639$ and $1.636$, and the solution ends at $1.633$. All of them have slopes at most $\tfrac54$, so they form an equicontinuous family.
@@ -49,7 +49,7 @@ $$ \varphi(t) = y_0 + \int_a^t f(s, \varphi(s)) \, ds \qquad (t \in J) . $$
 The integrand is continuous, so $\varphi$ solves the problem by @lem:ode-integral-equation.
 :::
 
-The proof gives no formula and no rate for the subsequence. When the solution is unique, no subsequence is needed.
+When the solution is unique, no subsequence is needed.
 
 ::: corollary cor:asc-euler-convergence (Euler's method converges)
 If the problem of @thm:asc-peano has exactly one solution $y$ on $J$ with values in $[y_0 - r, y_0 + r]$, then the whole sequence $\varphi_m$ converges to $y$ uniformly on $J$.
@@ -77,7 +77,7 @@ The problem $y' = \sqrt{|y|}$, $y(0) = 0$. (a) The solutions of @eq:asc-sqrt-sol
 
 ## A program
 
-The proof suggests a program. It halves the step again and again, checks the bounds of @lem:asc-euler-polygons, and reports the distance between consecutive polygons.
+The proof suggests a program.
 
 ::: algorithm alg:asc-euler-polygon (Euler polygons with halved steps)
 1. given $f$, the interval $[a, b]$ with $b - a \le r/M$, the value $y_0$, the bounds $r$ and $M$, the first count $m_0$ of steps and the count of levels

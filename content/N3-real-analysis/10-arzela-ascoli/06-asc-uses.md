@@ -2,7 +2,7 @@
 title: Other uses
 ---
 
-This section applies the Arzelà-Ascoli theorem in three other places. It finds the compact sets of the sequence space $c_0$, it proves that a curve of least length exists among Lipschitz curves, and it points to the normal families of complex analysis.
+This section applies the Arzelà-Ascoli theorem in three other places.
 
 ## Compact sets of sequence spaces
 
@@ -20,7 +20,7 @@ The subspace of $C(K)$ that corresponds to $c_0$ is closed, so a set of $c_0$ is
 
 Let $c_n \ge 0$ with $c_n \to 0$. The set of the $x \in c_0$ with $|x_n| \le c_n$ for each $n$ is closed, bounded by $\max c_n$, and its tails are smaller than $\sup_{n > N} c_n$. So it is compact. In $\ell^2$ the same set is compact only when $\sum c_n^2$ converges (@exr:cpt-l2-tails). The unit vectors $e_k$ of $c_0$ form a bounded set whose tails are not small, since $e_k$ has the entry $1$ at the place $k$. This matches @cor:nsp-compact-ball.
 
-In $\ell^p$ with $1 \le p < \infty$ the same test holds with the tails measured by $\sum_{n > N} |x_n|^p$. A set $A \subseteq \ell^p$ is relatively compact exactly when it is bounded and for each $\varepsilon > 0$ there is an $N$ with $\sum_{n > N} |x_n|^p < \varepsilon^p$ for all $x \in A$. The proof by total boundedness is @exr:asc-lp-compact. The space $\ell^p$ is not a space $C(K)$, so this test does not follow from the Arzelà-Ascoli theorem. But the two proofs have the same plan: a finite net for the first $N$ entries and a uniform bound for the rest.
+In $\ell^p$ with $1 \le p < \infty$ the same test holds with the tails measured by $\sum_{n > N} |x_n|^p$. A set $A \subseteq \ell^p$ is relatively compact exactly when it is bounded and for each $\varepsilon > 0$ there is an $N$ with $\sum_{n > N} |x_n|^p < \varepsilon^p$ for all $x \in A$. The proof by total boundedness is @exr:asc-lp-compact. The space $\ell^p$ is not a space $C(K)$, so this test does not follow from the Arzelà-Ascoli theorem.
 
 ## A curve of least length
 

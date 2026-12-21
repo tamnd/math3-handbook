@@ -1,7 +1,7 @@
 ---
 title: Định lý Arzelà-Ascoli
 source: content/N3-real-analysis/10-arzela-ascoli/03-asc-theorem.md
-source_hash: "ec6035a9"
+source_hash: "ef40877b"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Ta chọn các tập chỉ số vô hạn $S_1 \supseteq S_2 \supseteq S_3 \sups
 Cho $n_k$ là phần tử thứ $k$ của $S_k$. Vì $S_{k+1} \subseteq S_k$, phần tử thứ $k$ của $S_k$ nhiều nhất bằng phần tử thứ $k$ của $S_{k+1}$, và phần tử này nhỏ hơn phần tử thứ $k+1$ của $S_{k+1}$. Vậy $n_k < n_{k+1}$. Cố định $j$. Với $k \ge j$ ta có $n_k \in S_k \subseteq S_j$. Vậy $(n_k)_{k \ge j}$ là một dãy tăng trong $S_j$, và $(f_{n_k}(d_j))_{k \ge j}$ là một dãy con của một dãy hội tụ. Nó hội tụ.
 :::
 
-@fig:asc-diagonal cho thấy cách chọn. Hàng $k$ liệt kê $S_k$, mỗi hàng là một phần của hàng trên nó, và dãy con chạy dọc đường chéo.
+@fig:asc-diagonal cho thấy cách chọn.
 
 ::: figure fig:asc-diagonal {fig=n3-asc-diagonal width=0.75}
 Lập luận đường chéo với các tập $S_k = \{ 2^k j - 1 : j \ge 1 \}$. Dọc theo hàng $k$, các giá trị hội tụ tại $d_1, \dots, d_k$. Phần tử thứ $k$ được khoanh tròn của hàng $k$ cho các chỉ số $1, 7, 23, 63, 159, \dots$ của dãy con đường chéo. Từ vị trí thứ $k$ trở đi, các chỉ số này nằm trong hàng $k$, nên các giá trị hội tụ tại mỗi $d_k$.
@@ -64,7 +64,7 @@ $$ |f_n(x) - f_k(x)| \le |f_n(x) - f_n(d_i)| + |f_n(d_i) - f_k(d_i)| + |f_k(d_i)
 Vậy $(f_n)$ là một dãy Cauchy trong $C(K)$. Không gian này đầy đủ (@thm:nsp-ck-banach), nên dãy hội tụ trong đó.
 :::
 
-@fig:asc-grid-proof cho thấy ba bước của @eq:asc-three-steps. Bước đầu và bước cuối ngắn nhờ tính đồng liên tục, và bước giữa ngắn tại hữu hạn điểm $d_i$.
+@fig:asc-grid-proof cho thấy ba bước của @eq:asc-three-steps.
 
 ::: figure fig:asc-grid-proof {fig=n3-asc-grid-proof width=0.65}
 Chứng minh của @lem:asc-dense-convergence. Các khoảng bán kính $\delta$ quanh các điểm $d_1, \dots, d_5$ phủ $[0, 1]$, như các thanh dưới trục cho thấy. Các hàm $f_n$ và $f_m$ gần nhau tại mỗi $d_i$. Tại một điểm $x$ gần $d_5$, các đường nét đứt nối $f_n(x)$ tới $f_n(d_5)$, rồi tới $f_m(d_5)$, rồi tới $f_m(x)$. Mỗi bước ngắn hơn $\varepsilon/3$.
@@ -97,7 +97,7 @@ Với khẳng định cuối, một tập compact thì đóng và compact tươn
 ::: lean thm:asc-arzela-ascoli
 :::
 
-Chứng minh của chiều 1 kéo theo 2 cho thấy một tập compact tương đối của $C(K)$ còn đồng liên tục đều. Cùng với @prop:asc-uniform-bound, các điều kiện 2 và 3 tương đương một cách trực tiếp. Định lý và chứng minh của nó vẫn đúng cho các ánh xạ $K \to \mathbb{R}^m$, với chuẩn $\lVert f \rVert_\infty = \max_{x \in K} |f(x)|$ cho một chuẩn $|\cdot|$ trên $\mathbb{R}^m$. Thay đổi duy nhất là @prop:asc-diagonal dùng @prop:cpt-rm-sequential thay cho @thm:bolzano-weierstrass.
+Định lý và chứng minh của nó vẫn đúng cho các ánh xạ $K \to \mathbb{R}^m$, với chuẩn $\lVert f \rVert_\infty = \max_{x \in K} |f(x)|$ cho một chuẩn $|\cdot|$ trên $\mathbb{R}^m$. Thay đổi duy nhất là @prop:asc-diagonal dùng @prop:cpt-rm-sequential thay cho @thm:bolzano-weierstrass.
 
 ::: example ex:asc-compact-sets (Các tập hàm compact)
 1. Cho $L, R \ge 0$. Tập các $f \in C[a, b]$ với $|f(a)| \le R$ và $|f(x) - f(x')| \le L|x - x'|$ với mọi $x, x'$ là compact. Nó đồng liên tục theo @prop:asc-lipschitz-family, và bị chặn vì $|f(x)| \le R + L(b - a)$. Nó đóng, vì các giới hạn đều giữ cả hai bất đẳng thức.
@@ -105,7 +105,7 @@ Chứng minh của chiều 1 kéo theo 2 cho thấy một tập compact tương 
 3. Hình cầu đơn vị đóng của $C[0, 1]$ đóng và bị chặn nhưng không đồng liên tục, vì nó chứa các hàm $x^n$ (@ex:asc-equicontinuous). Vậy nó không compact, như @cor:nsp-compact-ball nói.
 :::
 
-@fig:asc-opening trong phần mở đầu chương cho thấy cả hai trường hợp. Các hàm $\sin(nx)$ không có $\delta$ chung, và không có dãy con nào hội tụ đều. Các hàm $\sin(x + n)$ có độ dốc nhiều nhất là $1$, nên có một dãy con hội tụ, như định lý nói.
+@fig:asc-opening cho thấy cả hai trường hợp: các hàm $\sin(nx)$ không có $\delta$ chung, còn các hàm $\sin(x + n)$ có độ dốc nhiều nhất là $1$, nên có một dãy con hội tụ.
 
 ::: pitfall
 Định lý cần một không gian compact $K$. Trên $\mathbb{R}$, cho $f$ là một hàm liên tục triệt tiêu bên ngoài $[0, 1]$ và có $f(\tfrac12) = 1$, với độ dốc nhiều nhất là $2$. Các tịnh tiến $f_n(x) = f(x - 2n)$ của nó tạo thành một họ bị chặn và đồng liên tục đều trong không gian $C_b(\mathbb{R})$ của @thm:nsp-ck-banach. Nhưng $\lVert f_n - f_m \rVert_\infty = 1$ với $n \ne m$, nên không có dãy con nào hội tụ đều. Các cái bướu chạy ra vô cùng, và không có tập điểm hữu hạn nào kiểm soát được chúng.
