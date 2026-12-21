@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/T4-elliptic-curves/06-curves-finite-fields/notes.md
-source_hash: "ab174630"
+source_hash: "5f223354"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Max Deuring phân loại các vành tự đồng cấu của đường cong elip
 
 ## Đi tiếp từ đây
 
-Chương 7 dùng các nhóm $E(\mathbb{F}_p)$ cho mật mã học và cho phương pháp phân tích thừa số của Lenstra, nơi chặn Hasse kiểm soát cấp của các nhóm. Chương 9 chứng minh các sự kiện của @prop:ecff-degree, kể cả tự đồng cấu đối ngẫu. Chương 10 giải thích công thức $a_p = 2A$ của Gauss bằng phép nhân phức. Ở Chương 12, các số $a_p$ với mọi số nguyên tố $p$ dựng nên hàm $L$ của một đường cong trên $\mathbb{Q}$.
+Chương 7 dùng các nhóm $E(\mathbb{F}_p)$ cho mật mã học và cho phương pháp phân tích thừa số của Lenstra, nơi chặn Hasse kiểm soát cấp của các nhóm. Chương 9 chứng minh các sự kiện của @prop:ecff-degree, khi đã có các kết quả được trích dẫn về đối ngẫu và về vi phân. Chương 10 giải thích công thức $a_p = 2A$ của Gauss bằng phép nhân phức. Ở Chương 12, các số $a_p$ với mọi số nguyên tố $p$ dựng nên hàm $L$ của một đường cong trên $\mathbb{Q}$.
 
 ## Sách khác
 
