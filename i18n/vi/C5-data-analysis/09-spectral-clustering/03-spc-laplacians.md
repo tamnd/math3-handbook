@@ -36,7 +36,7 @@ Cho $W$ là một đồ thị tương tự có mọi bậc đều dương.
 1. $L$ và $L_{\mathrm{sym}}$ nửa xác định dương.
 2. Với $\lambda \in \mathbb{R}$ và $u \ne 0$, các điều sau tương đương: $L_{\mathrm{rw}} u = \lambda u$; $L_{\mathrm{sym}} (D^{1/2} u) = \lambda D^{1/2} u$; $L u = \lambda D u$. Do đó $L_{\mathrm{rw}}$ có các trị riêng của $L_{\mathrm{sym}}$, tất cả đều thực và không âm.
 3. $L \mathbf{1} = 0$, $L_{\mathrm{rw}} \mathbf{1} = 0$ và $L_{\mathrm{sym}} D^{1/2} \mathbf{1} = 0$.
-4. Giả sử đồ thị có các thành phần liên thông $A_1, \dots, A_k$. Khi đó 0 là trị riêng của mỗi ma trận trong ba ma trận với bội $k$. Không gian không của $L$ và của $L_{\mathrm{rw}}$ được sinh bởi các vectơ chỉ thị $\mathbf{1}_{A_1}, \dots, \mathbf{1}_{A_k}$, và không gian null của $L_{\mathrm{sym}}$ được sinh bởi $D^{1/2} \mathbf{1}_{A_1}, \dots, D^{1/2} \mathbf{1}_{A_k}$.
+4. Giả sử đồ thị có các thành phần liên thông $A_1, \dots, A_k$. Khi đó 0 là trị riêng của mỗi ma trận trong ba ma trận với bội $k$. Không gian null của $L$ và của $L_{\mathrm{rw}}$ được sinh bởi các vectơ chỉ thị $\mathbf{1}_{A_1}, \dots, \mathbf{1}_{A_k}$, và không gian null của $L_{\mathrm{sym}}$ được sinh bởi $D^{1/2} \mathbf{1}_{A_1}, \dots, D^{1/2} \mathbf{1}_{A_k}$.
 :::
 
 ::: proof
@@ -66,7 +66,7 @@ $$ g^{\mathsf T} L g \le \frac12 \sum_{i, j} w_{ij} (2 g_i^2 + 2 g_j^2) = 2 \sum
 Do đó $R(g) \le 2$ với mỗi $g \ne 0$. Trị riêng lớn nhất của ma trận đối xứng $L_{\mathrm{sym}}$ là giá trị lớn nhất của $v^{\mathsf T} L_{\mathrm{sym}} v / v^{\mathsf T} v = R(D^{-1/2} v)$ (@thm:rayleigh), nên nó không vượt quá 2. Cận dưới là phần 1 của @thm:spc-laplacians, và $L_{\mathrm{rw}}$ có cùng các trị riêng. Với $L$, ta có $g^{\mathsf T} L g \le 2 g^{\mathsf T} D g \le 2 d_{\max} g^{\mathsf T} g$.
 :::
 
-Cận 2 đạt được khi và chỉ khi một thành phần liên thông nào đó của đồ thị là hai phía (@exr:spc-bipartite). Với câu lạc bộ karate, các trị riêng của $L_{\mathrm{sym}}$ bắt đầu bằng $0$, $0.1323$ và $0.2870$, và trị riêng lớn nhất là $1.7146$. Trị riêng lớn nhất $18.1367$ của $L$ nhỏ hơn nhiều so với cận $2 \cdot 17 = 34$. Các trị riêng của $L$ và $L_{\mathrm{sym}}$ khác nhau, vì bậc của các thành viên câu lạc bộ trải từ 1 đến 17.
+Cận 2 đạt được khi và chỉ khi một thành phần liên thông nào đó của đồ thị là đồ thị hai phía (@exr:spc-bipartite). Với câu lạc bộ karate, các trị riêng của $L_{\mathrm{sym}}$ bắt đầu bằng $0$, $0.1323$ và $0.2870$, và trị riêng lớn nhất là $1.7146$. Trị riêng lớn nhất $18.1367$ của $L$ nhỏ hơn nhiều so với cận $2 \cdot 17 = 34$. Các trị riêng của $L$ và $L_{\mathrm{sym}}$ khác nhau, vì bậc của các thành viên câu lạc bộ trải từ 1 đến 17.
 
 ## Phổ đếm các nhóm
 

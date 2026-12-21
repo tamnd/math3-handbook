@@ -66,7 +66,7 @@ Khi $z_i$ và $z_j$ cùng dấu, một số hạng ở vế phải bằng 0 và 
 Gọi vectơ này là $y$. Giá của nó có thể tích không quá $\operatorname{vol} V / 2$, nên @prop:spc-sweep áp dụng được và cho một tập mức $S$ với $\varphi(S) \le \sqrt{2 \lambda_2}$. Với $y = z^+$ các tập mức là $\{ i : g_i > m + \sqrt t \}$, gồm các đỉnh cuối cùng theo thứ tự. Với $y = z^-$ chúng là $\{ i : g_i < m - \sqrt t \}$, gồm các đỉnh đầu tiên. Vì $\varphi(S) = \varphi(\bar S)$, trong cả hai trường hợp có một tập $\{v_1, \dots, v_j\}$ có độ dẫn không quá $\sqrt{2 \lambda_2}$.
 :::
 
-Cả hai vế của bất đẳng thức đều chặt, sai khác hằng số. Với siêu lập phương $Q_d$ vế trái đạt được: $\lambda_2 = 2/d$ và $\varphi = 1/d$. Với chu trình $C_n$ có $n$ chẵn, $\lambda_2 = 1 - \cos(2\pi/n)$ xấp xỉ $2 \pi^2 / n^2$, trong khi $\varphi = 2/n$ xấp xỉ $\sqrt{2 \lambda_2} / \pi$. Vậy không thể bỏ căn bậc hai (@exr:spc-cheeger-tight).
+Cả hai vế của bất đẳng thức đều chặt, sai khác hằng số. Với đồ thị siêu lập phương $Q_d$ vế trái đạt được: $\lambda_2 = 2/d$ và $\varphi = 1/d$. Với chu trình $C_n$ có $n$ chẵn, $\lambda_2 = 1 - \cos(2\pi/n)$ xấp xỉ $2 \pi^2 / n^2$, trong khi $\varphi = 2/n$ xấp xỉ $\sqrt{2 \lambda_2} / \pi$. Vậy không thể bỏ căn bậc hai (@exr:spc-cheeger-tight).
 
 Với một đồ thị $k$-chính quy không có trọng số, $L_{\mathrm{sym}} = L / k$ và $\operatorname{vol} S = k \lvert S \rvert$. Vậy $\lambda_2(L_{\mathrm{sym}}) = \mu_2 / k$ và $\varphi(G) = h(G) / k$, với độ liên thông đại số $\mu_2$ và độ giãn nở cạnh $h(G)$ của D3. Định lý trở thành $\mu_2 / 2 \le h(G) \le \sqrt{2 k \mu_2}$, chính là trường hợp $k$-chính quy của @thm:gmx-cheeger. Nửa đầu của nó đúng với mọi đồ thị.
 

@@ -10,8 +10,8 @@ reviewed_by: ""
 
 ::: answer chk:spc-opening
 1. Tổng các bậc bằng hai lần số cạnh, $2 \cdot 78 = 156$. Đường chéo của $L = D - A$ là các bậc, nên vết của $L$ cũng là 156.
-2. Vectơ Fiedler $f$ trực giao với vectơ riêng $\mathbf{1}$ của $\lambda_1 = 0$, nên $\sum_i f_i = 0$. Vì $f \ne 0$, nó có các thành phần mang cả hai dấu.
-3. Nếu giữ quy ước rằng thành phần âm nghĩa là câu lạc bộ của huấn luyện viên, thì cách chia theo dấu đặt sai mọi thành viên trừ 3 và 9. Nhưng cách chia thành hai tập vẫn như cũ. Khi ghép mỗi phía với câu lạc bộ của phần lớn thành viên trong phía đó, cách chia theo dấu lại chỉ đặt sai các thành viên 3 và 9.
+2. Vectơ Fiedler $f$ trực giao với vectơ riêng $\mathbf{1}$ của $\lambda_1 = 0$, nên $\sum_i f_i = 0$. Vì $f \ne 0$, nó có các phần tử mang cả hai dấu.
+3. Nếu giữ quy ước rằng phần tử âm nghĩa là câu lạc bộ của huấn luyện viên, thì cách chia theo dấu xếp sai mọi thành viên trừ 3 và 9. Nhưng cách chia thành hai tập vẫn như cũ. Khi ghép mỗi phía với câu lạc bộ của phần lớn thành viên trong phía đó, cách chia theo dấu lại chỉ xếp sai các thành viên 3 và 9.
 :::
 
 ::: answer chk:spc-graphs
@@ -77,7 +77,7 @@ $\langle L_{\mathrm{rw}} x, y \rangle_D = (D^{-1} L x)^{\mathsf T} D y = x^{\mat
 :::
 
 ::: solution exr:spc-bipartite
-Cho một thành phần liên thông $C$ là hai phía với hai phần $X$ và $Y$, và cho $g = \mathbf{1}_X - \mathbf{1}_Y$. Mỗi cạnh của $C$ có $(g_i - g_j)^2 = 4 = 2 g_i^2 + 2 g_j^2$, và các cạnh khác cho 0 ở cả hai vế. Vậy $g^{\mathsf T} L g = 2 g^{\mathsf T} D g$, và $R(g) = 2$. Trị riêng lớn nhất của $L_{\mathrm{sym}}$ là giá trị lớn nhất của $R(D^{-1/2} v)$, giá trị này không vượt quá 2 và ở đây bằng 2, nên 2 là một trị riêng. Ngược lại, cho $R(g) = 2$. Đẳng thức trong $(g_i - g_j)^2 \le 2 g_i^2 + 2 g_j^2$ có nghĩa là $(g_i + g_j)^2 = 0$, nên $g_j = -g_i$ trên mỗi cạnh. Trên một thành phần liên thông mà $g$ không đồng nhất bằng 0, $\lvert g \rvert$ là hằng số dương, và các tập nơi $g > 0$ và $g < 0$ chia nó thành hai phần mà bên trong mỗi phần không có cạnh nào.
+Cho một thành phần liên thông $C$ là đồ thị hai phía với hai phần $X$ và $Y$, và cho $g = \mathbf{1}_X - \mathbf{1}_Y$. Mỗi cạnh của $C$ có $(g_i - g_j)^2 = 4 = 2 g_i^2 + 2 g_j^2$, và các cạnh khác cho 0 ở cả hai vế. Vậy $g^{\mathsf T} L g = 2 g^{\mathsf T} D g$, và $R(g) = 2$. Trị riêng lớn nhất của $L_{\mathrm{sym}}$ là giá trị lớn nhất của $R(D^{-1/2} v)$, giá trị này không vượt quá 2 và ở đây bằng 2, nên 2 là một trị riêng. Ngược lại, cho $R(g) = 2$. Đẳng thức trong $(g_i - g_j)^2 \le 2 g_i^2 + 2 g_j^2$ có nghĩa là $(g_i + g_j)^2 = 0$, nên $g_j = -g_i$ trên mỗi cạnh. Trên một thành phần liên thông mà $g$ không đồng nhất bằng 0, $\lvert g \rvert$ là hằng số dương, và các tập nơi $g > 0$ và $g < 0$ chia nó thành hai phần mà bên trong mỗi phần không có cạnh nào.
 :::
 
 ::: solution exr:spc-kway-ratio
@@ -110,7 +110,7 @@ $(\pi P)_j = \sum_i (d_i / \operatorname{vol} V) (w_{ij} / d_i) = d_j / \operato
 :::
 
 ::: hint exr:spc-karate-lanczos
-Với vectơ khởi đầu của @sec:spc-algorithm, 17 bước là đủ. Sai số của $\lambda_2$ là $5.3 \cdot 10^{-10}$ sau 16 bước và $3.0 \cdot 10^{-11}$ sau 17 bước. Vectơ hội tụ chậm hơn, đúng như @thm:arn-kaniel-paige khiến ta dự đoán: sau 16 bước, sai số lớn nhất trong các thành phần của nó là $1.0 \cdot 10^{-5}$. Tập quét tốt nhất là câu lạc bộ của người quản lý cùng với thành viên 9, có độ dẫn $10/76 = 0.1316$.
+Với vectơ khởi đầu của @sec:spc-algorithm, 17 bước là đủ. Sai số của $\lambda_2$ là $5.3 \cdot 10^{-10}$ sau 16 bước và $3.0 \cdot 10^{-11}$ sau 17 bước. Vectơ hội tụ chậm hơn, đúng như @thm:arn-kaniel-paige khiến ta dự đoán: sau 16 bước, sai số lớn nhất trong các phần tử của nó là $1.0 \cdot 10^{-5}$. Tập quét tốt nhất là câu lạc bộ của người quản lý cùng với thành viên 9, có độ dẫn $10/76 = 0.1316$.
 :::
 
 ::: hint exr:spc-moons-graph
@@ -118,7 +118,7 @@ Hãy đếm số thành phần liên thông trước. Một đồ thị có nhi�
 :::
 
 ::: hint exr:spc-digits-variants
-Dùng phương pháp Lanczos với trực giao hóa lại đầy đủ cho mỗi đồ thị, với 200 bước, và kiểm tra phần dư của các cặp Ritz. Tìm các cụm chứa các chữ số một từ bảng tương liên, như trong @fig:spc-digits.
+Dùng phương pháp Lanczos với trực giao hóa lại đầy đủ cho mỗi đồ thị, với 200 bước, và kiểm tra phần dư của các cặp Ritz. Tìm các cụm chứa các chữ số một từ bảng tiếp liên, như trong @fig:spc-digits.
 :::
 
 ::: hint exr:spc-blobs-gap

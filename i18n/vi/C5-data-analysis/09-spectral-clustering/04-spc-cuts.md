@@ -69,7 +69,7 @@ Bảng so sánh hai cách chia câu lạc bộ: dấu của vectơ Fiedler của
 | dấu của vectơ Fiedler | 10 | 15, 19 | 66, 90 | 1.1930 | 0.2626 |
 | hai câu lạc bộ | 11 | 17, 17 | 81, 75 | 1.2941 | 0.2825 |
 
-Các cận của hai định lý là $\lambda_2(L) = 0.4685$ và $\lambda_2(L_{\mathrm{sym}}) = 0.1323$, thấp hơn nhiều so với cả hai. Các thành viên không chọn lát cắt nhỏ nhất: cách chia của họ cắt nhiều hơn một mối quan hệ so với cách chia theo dấu. Cách chia theo dấu sai ở các thành viên 3 và 9, còn tập quét của @sec:spc-cheeger chỉ sai ở thành viên 9; cả hai thành viên này đều có nhiều mối quan hệ với cả hai nhóm.
+Các cận của hai định lý là $\lambda_2(L) = 0.4685$ và $\lambda_2(L_{\mathrm{sym}}) = 0.1323$, thấp hơn nhiều so với cả hai. Các thành viên không chọn lát cắt nhỏ nhất: cách chia của họ cắt thêm một mối quan hệ so với cách chia theo dấu. Cách chia theo dấu sai ở các thành viên 3 và 9, còn tập quét của @sec:spc-cheeger chỉ sai ở thành viên 9; cả hai thành viên này đều có nhiều mối quan hệ với cả hai nhóm.
 
 ## Nhiều hơn hai nhóm
 

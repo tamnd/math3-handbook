@@ -65,9 +65,9 @@ Một đồ thị có các thành phần liên thông là các nhóm thật là 
 
 ## Các vành và các chữ số
 
-Hai vành của @fig:kmc-rings có 150 điểm mô phỏng mỗi vành, trên các đường tròn bán kính 1 và 3 với nhiễu có độ lệch chuẩn 0.1. Đồ thị 10 láng giềng gần nhất của chúng có 1674 cạnh và hai thành phần liên thông, là hai vành. Không có cạnh nào nối hai vành: hai điểm thuộc hai vành khác nhau cách nhau ít nhất 1.4506, trong khi láng giềng gần thứ mười của mỗi điểm nằm trong khoảng 1.0872 từ điểm đó.
+Hai vành của @fig:kmc-rings có 150 điểm mô phỏng mỗi vành, trên các đường tròn bán kính 1 và 3 với nhiễu có độ lệch chuẩn 0.1. Đồ thị 10 láng giềng gần nhất của chúng có 1674 cạnh và hai thành phần liên thông, là hai vành. Không có cạnh nào nối hai vành: hai điểm thuộc hai vành khác nhau cách nhau ít nhất 1.4506, trong khi láng giềng gần thứ mười của mỗi điểm cách điểm đó không quá 1.0872.
 
-Tập dữ liệu chữ số viết tay gồm 1797 ảnh chữ số viết tay, mỗi ảnh là một lưới 8 nhân 8 mức xám từ 0 đến 16, nên $p = 64$ [@alpaydin1998]. Mười chữ số có từ 174 đến 183 ảnh mỗi chữ số. Đồ thị 10 láng giềng gần nhất trên các mức xám thô có 12339 cạnh và liên thông. Vì vậy không có thành phần liên thông nào cho ra các lớp, và phổ phải tìm các nhóm được nối với nhau bởi các cạnh. @sec:spc-algorithm phân cụm đồ thị này.
+Tập dữ liệu chữ số viết tay gồm 1797 ảnh, mỗi ảnh là một lưới 8 nhân 8 mức xám từ 0 đến 16, nên $p = 64$ [@alpaydin1998]. Mười chữ số có từ 174 đến 183 ảnh mỗi chữ số. Đồ thị 10 láng giềng gần nhất trên các mức xám thô có 12339 cạnh và liên thông. Vì vậy không có thành phần liên thông nào cho ra các lớp, và phổ phải tìm các nhóm được nối với nhau bởi các cạnh. @sec:spc-algorithm phân cụm đồ thị này.
 
 ::: check chk:spc-graphs
 1. Chứng minh rằng $\sum_i d_i = \operatorname{vol} V = 2 \sum_{i < j} w_{ij}$.

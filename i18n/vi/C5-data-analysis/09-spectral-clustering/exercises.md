@@ -31,7 +31,7 @@ Cho $\langle x, y \rangle_D = x^{\mathsf T} D y$. Chứng minh rằng $\langle L
 :::
 
 ::: exercise exr:spc-bipartite {level=2}
-Chứng minh rằng 2 là một trị riêng của $L_{\mathrm{sym}}$ khi và chỉ khi có một thành phần liên thông nào đó của đồ thị là hai phía. Với chiều ngược lại, hãy dùng trường hợp đẳng thức trong $(a - b)^2 \le 2 a^2 + 2 b^2$ ở chứng minh của @prop:spc-spectrum-range.
+Chứng minh rằng 2 là một trị riêng của $L_{\mathrm{sym}}$ khi và chỉ khi có một thành phần liên thông nào đó của đồ thị là đồ thị hai phía. Với chiều ngược lại, hãy dùng trường hợp đẳng thức trong $(a - b)^2 \le 2 a^2 + 2 b^2$ ở chứng minh của @prop:spc-spectrum-range.
 :::
 
 ::: exercise exr:spc-kway-ratio {level=3}
@@ -55,7 +55,7 @@ Cho $Z$ và $\hat U$ là các ma trận $n \times k$ có các cột trực chu�
 :::
 
 ::: exercise exr:spc-cheeger-tight {level=3}
-1. Chứng minh rằng siêu lập phương $Q_d$ có $\lambda_2(L_{\mathrm{sym}}) = 2/d$, và rằng một tập gồm một nửa số đỉnh với tọa độ đầu tiên cố định có độ dẫn $1/d$. Hãy suy ra từ @thm:spc-cheeger rằng $\varphi(Q_d) = 1/d$, nên vế trái của định lý đạt được.
+1. Chứng minh rằng đồ thị siêu lập phương $Q_d$ có $\lambda_2(L_{\mathrm{sym}}) = 2/d$, và rằng một tập gồm một nửa số đỉnh với tọa độ đầu tiên cố định có độ dẫn $1/d$. Hãy suy ra từ @thm:spc-cheeger rằng $\varphi(Q_d) = 1/d$, nên vế trái của định lý đạt được.
 2. Chứng minh rằng chu trình $C_n$ với $n$ chẵn có $\lambda_2(L_{\mathrm{sym}}) = 1 - \cos(2 \pi / n)$ và $\varphi(C_n) = 2 / n$. Chứng minh rằng $\varphi(C_n) / \sqrt{2 \lambda_2} \to 1 / \pi$ khi $n \to \infty$.
 :::
 
@@ -74,7 +74,7 @@ Với câu lạc bộ karate, hãy tính vectơ Fiedler của $L_{\mathrm{sym}}$
 :::
 
 ::: exercise exr:spc-moons-graph {level=2 compute=true}
-Lấy 200 điểm hình trăng khuyết mô phỏng của @sec:spc-algorithm (hạt giống 20261901). Hãy chạy @alg:spc-njw trên đồ thị $k$ láng giềng gần nhất với $k = 3, \dots, 15$, trên đồ thị láng giềng tương hỗ với cùng các $k$ đó, và trên đồ thị Gauss với $\sigma = 0.05, 0.1, \dots, 0.4$. Vẽ chỉ số Rand hiệu chỉnh theo tham số, và giải thích hình dạng của đồ thị bằng số thành phần liên thông của mỗi đồ thị.
+Lấy 200 điểm hình trăng khuyết mô phỏng của @sec:spc-algorithm (hạt giống 20261901). Hãy chạy @alg:spc-njw trên đồ thị $k$ láng giềng gần nhất với $k = 3, \dots, 15$, trên đồ thị láng giềng tương hỗ với cùng các $k$ đó, và trên đồ thị Gauss với $\sigma = 0.05, 0.1, \dots, 0.4$. Vẽ chỉ số Rand hiệu chỉnh theo tham số, và giải thích hình dạng của đường biểu diễn bằng số thành phần liên thông của mỗi đồ thị.
 :::
 
 ::: exercise exr:spc-digits-variants {level=2 compute=true}

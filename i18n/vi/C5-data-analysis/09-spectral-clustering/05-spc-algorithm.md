@@ -26,7 +26,7 @@ Ma trận $U$ không duy nhất. Các cột của nó sinh ra tổng của các 
 5. trả về các nhãn của các điểm
 :::
 
-Hàm `NJW` của gói `spectral` thực hiện các dòng 2 đến 5. Nó lấy các vectơ riêng từ nơi gọi, hoặc từ một bộ giải dày khi đồ thị nhỏ.
+Hàm `NJW` của gói `spectral` thực hiện các dòng 2 đến 5. Nó nhận các vectơ riêng từ hàm gọi, hoặc từ một bộ giải cho ma trận đầy khi đồ thị nhỏ.
 
 ```go file=examples/C5/spectral/njw.go region=spc-njw
 if U == nil {
@@ -74,11 +74,11 @@ Các hình trăng khuyết của @sec:spc-graphs cho thấy vai trò của đồ
 
 ## Tính các vectơ riêng
 
-Các bộ giải trị riêng dày của C3 tốn $O(n^3)$ phép toán. Các đồ thị của phân cụm phổ là thưa, và ta chỉ cần vài vectơ riêng. Phương pháp Lanczos (@alg:arn-lanczos) chỉ cần tích $v \mapsto L_{\mathrm{sym}} v = v - D^{-1/2} W D^{-1/2} v$. Với một đồ thị $k$ láng giềng gần nhất, tích này tốn $O(nk)$ phép toán. Các trị riêng nhỏ nhất của $L_{\mathrm{sym}}$ nằm ở đầu mút phổ của nó, nên các giá trị Ritz hội tụ tới chúng trước (@thm:arn-kaniel-paige).
+Các bộ giải trị riêng cho ma trận đầy của C3 tốn $O(n^3)$ phép toán. Các đồ thị của phân cụm phổ là thưa, và ta chỉ cần vài vectơ riêng. Phương pháp Lanczos (@alg:arn-lanczos) chỉ cần tích $v \mapsto L_{\mathrm{sym}} v = v - D^{-1/2} W D^{-1/2} v$. Với một đồ thị $k$ láng giềng gần nhất, tích này tốn $O(nk)$ phép toán. Các trị riêng nhỏ nhất của $L_{\mathrm{sym}}$ nằm ở đầu mút phổ của nó, nên các giá trị Ritz hội tụ tới chúng trước (@thm:arn-kaniel-paige).
 
 Trong số học dấu phẩy động, các vectơ Lanczos mất tính trực giao khi các giá trị Ritz hội tụ, và các bản sao của những trị riêng đã hội tụ xuất hiện (@thm:arn-paige). Hàm `Lanczos` của gói `spectral` trực giao hóa mỗi vectơ mới với mọi vectơ trước đó, hai lần. Việc này tốn $O(nm^2)$ phép toán cho $m$ bước, là nhỏ khi $m$ cỡ vài trăm. Phần dư $\lVert L_{\mathrm{sym}} y - \theta y \rVert$ của mỗi cặp Ritz được tính từ ma trận ba đường chéo (@eq:arn-residual).
 
-Trên câu lạc bộ karate, từ một vectơ khởi đầu chuẩn với hạt giống 1, sai số của $\lambda_2(L_{\mathrm{sym}})$ là $1.1 \cdot 10^{-8}$ sau 15 bước và $1.8 \cdot 10^{-12}$ sau 18 bước. Sau 25 bước không gian Krylov là bất biến và phương pháp dừng. Lý do là $L_{\mathrm{sym}}$ của câu lạc bộ có 25 trị riêng phân biệt, một trong số đó là trị riêng 1 với bội 10.
+Trên câu lạc bộ karate, từ một vectơ khởi đầu ngẫu nhiên có phân phối chuẩn, với hạt giống 1, sai số của $\lambda_2(L_{\mathrm{sym}})$ là $1.1 \cdot 10^{-8}$ sau 15 bước và $1.8 \cdot 10^{-12}$ sau 18 bước. Sau 25 bước không gian Krylov là bất biến và phương pháp dừng. Lý do là $L_{\mathrm{sym}}$ của câu lạc bộ có 25 trị riêng phân biệt, một trong số đó là trị riêng 1 với bội 10.
 
 ## Các chữ số viết tay
 
@@ -93,5 +93,5 @@ Phân cụm phổ với 20 lần chạy k-means (hạt giống 1) xếp sai 202 
 ::: check chk:spc-algorithm
 1. Vì sao một cơ sở trực chuẩn khác của cùng các không gian riêng lại cho cùng các cụm?
 2. Trong @thm:spc-ideal, các hàng của $U$ trước khi co giãn là gì, và vì sao một đỉnh có bậc nhỏ nằm gần gốc tọa độ?
-3. Vì sao phương pháp Lanczos hợp với một đồ thị $k$ láng giềng gần nhất hơn một bộ giải dày?
+3. Vì sao phương pháp Lanczos hợp với một đồ thị $k$ láng giềng gần nhất hơn một bộ giải cho ma trận đầy?
 :::
