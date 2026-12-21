@@ -2,7 +2,7 @@
 title: Derivations
 ---
 
-The derivative of a product of functions obeys the product rule $(fg)' = f'g + fg'$. Section 1.2 found the same rule for the map $z \mapsto [x, z]$ in every Lie algebra. This section studies all linear maps with this rule. They form a Lie algebra of their own, and they can be found by solving a linear system.
+Section 1.2 found the product rule $(fg)' = f'g + fg'$ for the map $z \mapsto [x, z]$. This section studies all linear maps with this rule. They form a Lie algebra, and a linear system finds them.
 
 ## Derivations and inner derivations
 
@@ -12,7 +12,7 @@ $$ D[x, y] = [Dx, y] + [x, Dy] \qquad \text{for all } x, y \in L . $$
 We write $\operatorname{Der} L$ for the set of derivations of $L$.
 :::
 
-$\operatorname{Der} L$ is a subspace of $\mathfrak{gl}(L)$, since the rule is linear in $D$. It is not closed under composition. For two derivations $D$ and $D'$, the composite $DD'$ has an extra term, as the second derivative $(fg)'' = f''g + 2f'g' + fg''$ has. The bracket removes the extra term.
+$\operatorname{Der} L$ is a subspace of $\mathfrak{gl}(L)$. It is not closed under composition, as $(fg)'' = f''g + 2f'g' + fg''$ shows, but the bracket removes the extra term.
 
 ::: proposition prop:lalg-der-subalgebra (Derivations form a Lie algebra)
 For every Lie algebra $L$, $\operatorname{Der} L$ is a Lie subalgebra of $\mathfrak{gl}(L)$.
@@ -32,19 +32,19 @@ For $x \in L$ we write $\operatorname{ad} x$ for the linear map $L \to L$, $y \m
 A derivation of $L$ is an **inner derivation** if it equals $\operatorname{ad} x$ for some $x \in L$.
 :::
 
-The inner derivations form the image of the linear map $\operatorname{ad} : L \to \operatorname{Der} L$. Its kernel is the set of $x$ with $[x, y] = 0$ for all $y$, which is the center $Z(L)$. So the inner derivations form a subspace of dimension $\dim L - \dim Z(L)$. It is an ideal of $\operatorname{Der} L$. For $D \in \operatorname{Der} L$ and $x, y \in L$,
+The inner derivations form the image of the linear map $\operatorname{ad} : L \to \operatorname{Der} L$. Its kernel is the set of $x$ with $[x, y] = 0$ for all $y$, which is the center $Z(L)$. So the inner derivations have dimension $\dim L - \dim Z(L)$. They form an ideal of $\operatorname{Der} L$. For $D \in \operatorname{Der} L$ and $x, y \in L$,
 $$ [D, \operatorname{ad} x](y) = D[x, y] - [x, Dy] = [Dx, y] = (\operatorname{ad} Dx)(y) , $$ {#eq:lalg-der-ad}
-so $[D, \operatorname{ad} x] = \operatorname{ad}(Dx)$ is inner again. The quotient of $\operatorname{Der} L$ by the inner derivations measures the derivations that do not come from $L$ itself.
+so $[D, \operatorname{ad} x] = \operatorname{ad}(Dx)$ is inner again.
 
 ::: example ex:lalg-outer-derivations (Derivations that are not inner)
-In the Heisenberg algebra, let $D$ be the linear map with $Dx = x$, $Dy = 0$ and $Dz = z$. Test the rule on the three pairs of basis vectors. For $(x, y)$: $D[x, y] = Dz = z$, and $[Dx, y] + [x, Dy] = [x, y] + 0 = z$. For $(x, z)$: both sides are $0$, since $[x, z] = 0$ and $[x, Dz] = [x, z] = 0$. For $(y, z)$: both sides are $0$ in the same way. So $D$ is a derivation. It is not inner. Every $\operatorname{ad} u$ kills $z$, since $z$ is central, while $Dz = z$.
+In the Heisenberg algebra, let $D$ be the linear map with $Dx = x$, $Dy = 0$ and $Dz = z$. On the pair $(x, y)$, $D[x, y] = Dz = z$ and $[Dx, y] + [x, Dy] = z$. On $(x, z)$ and $(y, z)$ both sides are $0$. So $D$ is a derivation. It is not inner, since every $\operatorname{ad} u$ kills $z$, since $z$ is central, while $Dz = z$.
 
-In $\mathfrak{gl}_2$ over a field of characteristic other than $2$, put $D(x) = (\operatorname{tr} x) I$. Then $D[x, y] = 0$, and $[Dx, y] + [x, Dy] = (\operatorname{tr} x)[I, y] + (\operatorname{tr} y)[x, I] = 0$. So $D$ is a derivation. Again $D$ is not inner, since every $\operatorname{ad} u$ kills the central element $I$ while $D(I) = 2I$.
+In $\mathfrak{gl}_2$ over a field of characteristic other than $2$, put $D(x) = (\operatorname{tr} x) I$. Then $D[x, y] = 0$, and $[Dx, y] + [x, Dy] = (\operatorname{tr} x)[I, y] + (\operatorname{tr} y)[x, I] = 0$. So $D$ is a derivation, and it is not inner, since every $\operatorname{ad} u$ kills the central element $I$ while $D(I) = 2I$.
 :::
 
 ## Derivations by linear algebra
 
-Let $L$ have a basis $x_1, \dots, x_n$ with structure constants $c_{ij}^{k}$. A linear map $D$ is given by its matrix entries $d_{ab}$, with $D x_a = \sum_b d_{ab} x_b$. It is a derivation exactly when the rule holds on all pairs of basis vectors. Expand the three terms of $D[x_i, x_j] = [Dx_i, x_j] + [x_i, Dx_j]$ with the structure constants, and compare the coefficients of $x_l$:
+Let $L$ have a basis $x_1, \dots, x_n$ with structure constants $c_{ij}^{k}$. A linear map $D$ is given by its matrix entries $d_{ab}$, with $D x_a = \sum_b d_{ab} x_b$. Expand $D[x_i, x_j] = [Dx_i, x_j] + [x_i, Dx_j]$ with the structure constants, and compare the coefficients of $x_l$:
 $$ \sum_{k=1}^{n} c_{ij}^{k} d_{kl} - \sum_{a=1}^{n} c_{aj}^{l} d_{ia} - \sum_{a=1}^{n} c_{ia}^{l} d_{ja} = 0 \qquad (1 \le i, j, l \le n) . $$ {#eq:lalg-der-system}
 These are $n^3$ linear equations in the $n^2$ unknowns $d_{ab}$, and $\operatorname{Der} L$ is the space of their solutions.
 
@@ -56,7 +56,7 @@ Input: structure constants $c_{ij}^{k}$ of a Lie algebra $L$ with basis $x_1, \d
 3. For each free unknown, set it to $1$ and the other free unknowns to $0$, and solve for the pivot unknowns. Return the solutions.
 :::
 
-The rows have $n^2$ entries, so step 2 costs about $n^3 \cdot n^2 \cdot n^2 = n^7$ operations at most. For the algebras of this chapter $n \le 8$, and the run takes less than a second. Many rows are $0$, since most structure constants are $0$.
+Step 2 costs at most about $n^7$ operations, and for $n \le 8$ the run takes less than a second.
 
 ```go file=examples/A9/brackets/brackets.go region=derivations
 n := len(t)
@@ -82,7 +82,7 @@ for i := range n {
 return kernel(rows, n)
 ```
 
-The program gives the following dimensions. The inner derivations have dimension $\dim L - \dim Z(L)$, and the program computes the center as the common kernel of the maps $\operatorname{ad} x_i$.
+The program gives the following dimensions. It computes the center as the common kernel of the maps $\operatorname{ad} x_i$.
 
 | Lie algebra $L$ | $\dim L$ | $\dim Z(L)$ | inner | $\dim \operatorname{Der} L$ |
 |---|---|---|---|---|
@@ -93,7 +93,7 @@ The program gives the following dimensions. The inner derivations have dimension
 | $\mathfrak{gl}_2$ | $4$ | $1$ | $3$ | $4$ |
 | $\mathfrak{sl}_3$ | $8$ | $0$ | $8$ | $8$ |
 
-Three patterns stand out. In the algebra with $[x, y] = y$ and in $\mathfrak{sl}_2$ and $\mathfrak{sl}_3$, every derivation is inner. Exercise @exr:lalg-der-two proves this for the first one by hand. The Heisenberg algebra has four dimensions of derivations that are not inner, and @ex:lalg-outer-derivations gives one of them. Exercise @exr:lalg-heisenberg-der finds them all. In $\mathfrak{gl}_2$ the one extra dimension is the derivation $x \mapsto (\operatorname{tr} x) I$ of @ex:lalg-outer-derivations. Chapter 4 explains the rows of $\mathfrak{sl}_2$ and $\mathfrak{sl}_3$: every derivation of a semisimple Lie algebra over $\mathbb{C}$ is inner.
+In the algebra with $[x, y] = y$, in $\mathfrak{sl}_2$ and in $\mathfrak{sl}_3$, every derivation is inner, and Exercise @exr:lalg-der-two proves this for the first one. The Heisenberg algebra has four extra dimensions, which Exercise @exr:lalg-heisenberg-der finds. In $\mathfrak{gl}_2$ the extra dimension is $x \mapsto (\operatorname{tr} x) I$. Chapter 4 explains the rows of $\mathfrak{sl}_2$ and $\mathfrak{sl}_3$: every derivation of a semisimple Lie algebra over $\mathbb{C}$ is inner.
 
 ::: check chk:lalg-derivations
 1. Show that a derivation $D$ maps the center $Z(L)$ into itself.
