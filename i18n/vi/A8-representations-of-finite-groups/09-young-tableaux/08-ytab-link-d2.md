@@ -1,7 +1,7 @@
 ---
 title: "Phân hoạch và bảng trong D1 và D2"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/08-ytab-link-d2.md
-source_hash: "00000000"
+source_hash: "5957584f"
 translator: agent
 reviewed_by: ""
 ---

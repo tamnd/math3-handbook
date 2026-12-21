@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/summary.md
-source_hash: "00000000"
+source_hash: "f8c12d60"
 translator: agent
 reviewed_by: ""
 ---

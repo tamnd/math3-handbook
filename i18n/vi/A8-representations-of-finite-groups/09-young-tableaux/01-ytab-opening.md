@@ -1,7 +1,7 @@
 ---
 title: "Các cách điền một biểu đồ"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/01-ytab-opening.md
-source_hash: "00000000"
+source_hash: "a4a4352c"
 translator: agent
 reviewed_by: ""
 ---

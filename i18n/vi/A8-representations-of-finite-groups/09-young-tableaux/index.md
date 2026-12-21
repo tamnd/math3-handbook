@@ -1,7 +1,7 @@
 ---
 title: "Bảng Young và môđun Specht"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/index.md
-source_hash: "00000000"
+source_hash: "0fa73a59"
 translator: agent
 reviewed_by: ""
 ---

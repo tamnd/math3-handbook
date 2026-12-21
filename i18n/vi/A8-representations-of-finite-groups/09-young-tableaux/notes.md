@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/notes.md
-source_hash: "00000000"
+source_hash: "3f3c41eb"
 translator: agent
 reviewed_by: ""
 ---
