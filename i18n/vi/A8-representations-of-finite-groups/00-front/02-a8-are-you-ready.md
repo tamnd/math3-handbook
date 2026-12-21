@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bài kiểm tra này xem xét các kỹ năng mà cuốn sách dùng từ A1 Đại số tuyến tính, A2 Đại số tuyến tính nâng cao, A3 Nhóm, A4 Vành và A6 Môđun. Bài có 15 câu hỏi. Hãy làm với bút chì và không dùng máy tính. Phần lớn mọi người cần khoảng 45 phút. Đáp án nằm ở cuối sách, trong @sec:a8-answers, và mỗi đáp án nêu tên mục của A1, A2, A3, A4 hoặc A6 dạy kỹ năng đó.
 
-Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn sai một câu, hãy đọc mục mà đáp án của câu đó nêu tên trước khi bạn đến chương của cuốn sách này cần đến nó. Câu 1, 2, 4, 5, 6, 11, 12, 13 và 14 cần từ Chương 1 trở đi, và Câu 3 cần từ Chương 2 trở đi. Câu 7 cần cho Chương 3 và 4, và Câu 8 cần cho Chương 5 và 6. Câu 9 và 10 cần cho Chương 7, và Câu 15 cần cho Chương 11.
+Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn sai một câu, hãy đọc mục mà đáp án của câu đó nêu tên trước khi bạn đến chương của cuốn sách này cần đến nó. Câu 1, 2, 4, 5, 6, 11, 12, 13 và 14 cần cho Chương 1 trở đi, và Câu 3 cần cho Chương 2 trở đi. Câu 7 cần cho Chương 3 và 4, và Câu 8 cần cho Chương 5 và 6. Câu 9 và 10 cần cho Chương 7, và Câu 15 cần cho Chương 11.
 
 ## Ma trận
 
@@ -31,8 +31,8 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 
 ## Môđun
 
-11. Hoán vị vòng quanh $\sigma(x, y, z) = (z, x, y)$ tác động trên $\mathbb{C}^3$. Chứng minh rằng đường thẳng qua $(1, 1, 1)$ và mặt phẳng $x + y + z = 0$ bất biến dưới $\sigma$, và $\mathbb{C}^3$ là tổng trực tiếp của chúng.
+11. Hoán vị vòng $\sigma(x, y, z) = (z, x, y)$ tác động trên $\mathbb{C}^3$. Chứng minh rằng đường thẳng qua $(1, 1, 1)$ và mặt phẳng $x + y + z = 0$ bất biến qua $\sigma$, và $\mathbb{C}^3$ là tổng trực tiếp của chúng.
 12. Cho $f : \mathbb{C}^2 \to \mathbb{C}^2$ là một ánh xạ tuyến tính giao hoán với mọi ma trận phức cỡ $2 \times 2$. Chứng minh rằng $f$ là một bội vô hướng của ánh xạ đồng nhất. Đây là một trường hợp của kết quả nào trong A6?
-13. Cho $V$ và $W$ là các không gian vectơ phức có số chiều 2 và 3, và cho $A$ và $B$ là các ánh xạ tuyến tính của $V$ và $W$. Tìm số chiều của $V \otimes W$. Chứng minh rằng vết của $A \otimes B$ là $\operatorname{tr} A \cdot \operatorname{tr} B$.
+13. Cho $V$ và $W$ là các không gian vectơ phức có số chiều 2 và 3, và cho $A$ và $B$ là các ánh xạ tuyến tính trên $V$ và $W$. Tìm số chiều của $V \otimes W$. Chứng minh rằng vết của $A \otimes B$ là $\operatorname{tr} A \cdot \operatorname{tr} B$.
 14. Chứng minh rằng đại số nhóm $\mathbb{C}[C_3]$ đẳng cấu với $\mathbb{C}[x]/(x^3 - 1)$, rồi với tích $\mathbb{C} \times \mathbb{C} \times \mathbb{C}$ của ba bản sao của $\mathbb{C}$.
 15. Cho $R$ là vành các ma trận tam giác trên cỡ $2 \times 2$ trên $\mathbb{C}$. Tìm căn Jacobson $J$ của nó, và chứng minh rằng $R/J$ đẳng cấu với $\mathbb{C} \times \mathbb{C}$.

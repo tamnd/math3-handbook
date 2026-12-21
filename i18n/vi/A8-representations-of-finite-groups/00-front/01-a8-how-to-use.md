@@ -20,12 +20,12 @@ Khi học xong cuốn sách, bạn có thể:
 
 - viết một biểu diễn của một nhóm nhỏ dưới dạng ma trận, phân biệt hai biểu diễn, và chuyển qua lại giữa biểu diễn và môđun trên đại số nhóm;
 - chứng minh định lý Maschke bằng cách lấy trung bình, làm cho một biểu diễn thành unita, và tách một biểu diễn thành các thành phần đẳng hình;
-- tính các đặc trưng, quyết định tính bất khả quy bằng tích trong, và tìm bội của các phần bất khả quy;
+- tính các đặc trưng, xác định tính bất khả quy bằng tích trong, và tìm bội của các phần bất khả quy;
 - dựng bảng đặc trưng của các nhóm cyclic, nhóm nhị diện và nhóm quaternion và của $A_4$, $S_4$, $A_5$ và $S_5$, và đọc các nhóm con chuẩn tắc và tâm từ một bảng;
 - cảm sinh một đặc trưng, dùng luật thuận nghịch Frobenius và công thức Mackey, và dựng các đặc trưng của một tích nửa trực tiếp với một nhóm con chuẩn tắc abel bằng phương pháp nhóm nhỏ;
 - chứng minh rằng bậc của các đặc trưng bất khả quy chia hết $|G|$, và chứng minh định lý $p^a q^b$ của Burnside;
 - dựng các biểu diễn bất khả quy của $S_n$ từ các bảng Young, dưới dạng các môđun Specht, đếm số chiều của chúng bằng công thức độ dài móc, và tính các đặc trưng của chúng bằng quy tắc Murnaghan-Nakayama;
-- quyết định một biểu diễn là thực, phức hay quaternion bằng chỉ số Frobenius-Schur;
+- xác định một biểu diễn là thực, phức hay quaternion bằng chỉ số Frobenius-Schur;
 - nói điều gì thay đổi khi đặc số của trường chia hết $|G|$, và tính các đặc trưng Brauer và các ma trận phân rã của $S_3$ và $S_4$.
 
 ## Cuốn sách này dành cho ai
@@ -36,7 +36,7 @@ Từ A6 bạn cần các Chương 1 đến 3, 5, 6 và 9 đến 13. A6, Chương
 
 Từ A3 bạn cần tác động nhóm, quỹ đạo, nhóm con ổn định, lớp liên hợp và phương trình lớp của A3, Chương 4, và các định lý Sylow của A3, Chương 5. Bạn cũng cần kiểu chu trình của các hoán vị và tính đơn của $A_5$ của A3, Chương 6, các tích nửa trực tiếp của A3, Chương 7, và các nhóm giải được của A3, Chương 10. A3, Chương 10 phát biểu định lý $p^a q^b$ của Burnside, và Chương 7 của cuốn sách này chứng minh nó. Từ A2 bạn cần không gian đối ngẫu, tích trong Hermite và toán tử unita, định lý phổ cho các toán tử chuẩn tắc giao hoán với nhau, dạng song tuyến tính, tích tensor cùng tích Kronecker của các ma trận, và lũy thừa ngoài và lũy thừa đối xứng. Đó là A2, các Chương 3 và 8 đến 12. Từ A4 bạn cần các vành $k[x]/(f)$ (A4, Chương 2), ánh xạ Frobenius của một vành đặc số $p$ (A4, Chương 3), bổ đề Gauss (A4, Chương 5) và các đa thức chia đường tròn (A4, Chương 6). Bạn cũng cần các môđun hữu hạn sinh trên $\mathbb{Z}$ (A4, Chương 9) và các lớp liên hợp của $\mathrm{GL}_2$ trên một trường hữu hạn (A4, Chương 10).
 
-Bao đóng của cuốn sách này, tức là mọi cuốn mà nó cần trực tiếp hay gián tiếp, cũng chứa A1, F1, N1 và các cuốn cấp phổ thông. A5 Lý thuyết Galois không nằm trong bao đóng. Nhiều bạn đọc đã gặp nó, và các mục cuối của các Chương 3, 6 và 7 là những liên kết tới các đặc trưng, các trường hữu hạn và các trường chia đường tròn của nó. Mục cuối của Chương 9 là một liên kết tới các phân hoạch và bảng Young của D1 và D2. Bạn có thể bỏ qua các mục liên kết này. Hãy làm bài kiểm tra @sec:a8-are-you-ready trước. Bài mất khoảng 45 phút. Mỗi đáp án nêu mục của A1, A2, A3, A4 hay A6 dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
+Bao đóng của cuốn sách này cũng chứa A1, F1, N1 và các cuốn cấp phổ thông. A5 Lý thuyết Galois không nằm trong bao đóng. Nhiều bạn đọc đã gặp nó, và các mục cuối của các Chương 3, 6 và 7 là những liên kết tới các đặc trưng, các trường hữu hạn và các trường chia đường tròn của nó. Mục cuối của Chương 9 là một liên kết tới các phân hoạch và bảng Young của D1 và D2. Bạn có thể bỏ qua các mục liên kết này. Hãy làm bài kiểm tra @sec:a8-are-you-ready trước. Bài mất khoảng 45 phút. Mỗi đáp án nêu mục của A1, A2, A3, A4 hay A6 dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
 ## Một chương diễn ra thế nào
 
@@ -54,7 +54,7 @@ Mỗi chương có cùng các phần.
 
 Một vài định lý được phát biểu không có chứng minh, vì chứng minh của chúng cần nhiều hơn những gì cuốn sách này chứa được. Quy tắc Murnaghan-Nakayama trong Chương 9 và định lý nói rằng các đặc trưng Brauer bất khả quy là một cơ sở trong Chương 11 nằm trong số đó. Văn bản đánh dấu từng định lý như vậy, nói nơi tìm chứng minh của nó, và kiểm tra nó trên các bảng của cuốn sách.
 
-Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh, và F1, Chương 12 dạy cách đọc Lean. Thư viện của bộ sách có một module cho mỗi chương của cuốn sách này. Thư viện Lean Mathlib có biểu diễn và đặc trưng của chúng, các hệ thức trực giao, định lý Maschke, phép cảm sinh cùng luật thuận nghịch Frobenius, kiểu chu trình của các hoán vị, lớp kép, biểu đồ Young và tính nguyên của các giá trị đặc trưng. Nó không có định lý $p^a q^b$ của Burnside, không có công thức Mackey, không có định lý Clifford, không có môđun Specht, không có công thức độ dài móc, không có chỉ số Frobenius-Schur và không có đặc trưng Brauer, nên các kết quả này chưa có chứng minh Lean.
+Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh, và F1, Chương 12 dạy cách đọc Lean. Thư viện của bộ sách có một module cho mỗi chương của cuốn sách này. Thư viện Lean Mathlib có biểu diễn và đặc trưng của chúng, các hệ thức trực giao, định lý Maschke, phép cảm sinh cùng luật thuận nghịch Frobenius, kiểu chu trình của các hoán vị, lớp kề kép, biểu đồ Young và tính nguyên của các giá trị đặc trưng. Nó không có định lý $p^a q^b$ của Burnside, không có công thức Mackey, không có định lý Clifford, không có môđun Specht, không có công thức độ dài móc, không có chỉ số Frobenius-Schur và không có đặc trưng Brauer, nên các kết quả này chưa có chứng minh Lean.
 
 ## Cách đọc
 
@@ -91,17 +91,17 @@ Phần III, gồm các Chương 5 đến 7, là phép cảm sinh và số học.
 
 Phần IV, gồm Chương 8 và 9, bàn về các nhóm đối xứng. Chương 8 gọi tên các đặc trưng bất khả quy của $S_n$ bằng các phân hoạch, qua các đặc trưng hoán vị của các nhóm con Young và thứ tự trội. Chương 9 dựng các môđun Specht từ các bảng Young, chứng minh cơ sở chuẩn, quy tắc rẽ nhánh và công thức độ dài móc, và phát biểu quy tắc Murnaghan-Nakayama.
 
-Phần V, gồm Chương 10 và 11, đi ra ngoài các số phức. Chương 10 quyết định những biểu diễn nào có thể viết trên các số thực, bằng chỉ số Frobenius-Schur, và đếm các căn bậc hai trong một nhóm. Chương 11 là cái nhìn đầu tiên về biểu diễn modula: đặc trưng Brauer, ma trận phân rã và ma trận Cartan, và các khối, được tính cụ thể cho $S_3$ và $S_4$.
+Phần V, gồm Chương 10 và 11, vượt ra ngoài trường số phức. Chương 10 xác định những biểu diễn nào có thể viết trên các số thực, bằng chỉ số Frobenius-Schur, và đếm các căn bậc hai trong một nhóm. Chương 11 là cái nhìn đầu tiên về biểu diễn modula: đặc trưng Brauer, ma trận phân rã và ma trận Cartan, và các khối, được tính cụ thể cho $S_3$ và $S_4$.
 
 ## Các lộ trình đọc
 
-Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn, và mỗi lộ trình dẫn đến một nhóm các cuốn sách sau. Chương trình của @fig:a8-chapter-graph kiểm tra rằng mỗi lộ trình chứa mọi chương mà các chương của nó dùng.
+Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn, và mỗi lộ trình dẫn đến một số cuốn sách sau. Chương trình của @fig:a8-chapter-graph kiểm tra rằng mỗi lộ trình chứa mọi chương mà các chương của nó dùng.
 
 - Phần lõi, cho mọi bạn đọc: các Chương 1 đến 4.
 - Lộ trình đến cột mốc: phần lõi, rồi các Mục 7.1 đến 7.5. Các Mục 7.4 và 7.5 dùng bảng của $A_5$ ở Mục 4.5.
 - Lộ trình đến các nhóm đối xứng: phần lõi, rồi Chương 5, các Mục 6.1 đến 6.4, và các Chương 8 và 9. Chương 8 dùng công thức Mackey ở Mục 6.2 và định lý Clifford ở Mục 6.4.
 - Lộ trình đến biểu diễn thực: phần lõi, rồi Chương 10. Chỉ ví dụ cuối của Mục 10.4 dùng Mục 8.6 và Chương 9.
-- Lộ trình đến biểu diễn modula: phần lõi, rồi Chương 11. Chương 11 dùng bảng của $S_4$ ở Chương 4, và chỉ bài tập Tính toán của nó dùng các môđun Specht của Chương 9.
+- Lộ trình đến biểu diễn modula: phần lõi, rồi Chương 11. Chương 11 dùng bảng của $S_4$ ở Chương 4, và chỉ bài tập tính toán của nó dùng các môđun Specht của Chương 9.
 - Lộ trình đến A15 Lý thuyết nhóm hữu hạn: phần lõi, rồi các Chương 5, 6, 7 và 11.
 - Lộ trình đến D6 Tổ hợp đại số: phần lõi, rồi Chương 5, các Mục 6.1 đến 6.4, và các Chương 8 và 9.
 - Một khóa học một học kỳ: các Chương 1 đến 5, các Mục 6.1 đến 6.4, và Chương 7.
