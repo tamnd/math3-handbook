@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.39pt" height="151.48pt" viewBox="0 0 302.39 151.48">
 <!-- figure c3-qra-secular from figs/C3/c3-qra-secular.py, function sec; fig:qra-secular -->
-<metadata id="m3-figure">{"name": "c3-qra-secular", "source": "figs/C3/c3-qra-secular.py", "function": "sec", "labels": ["fig:qra-secular"], "sha256": "5d0b50e8f7138683116ac4db09bdc41791cb4b9547c35dfbfc6afac95434c682", "alt": "A graph over lambda from 0.5 to 6. Dashed vertical lines mark the poles at 1, 2, 3.5 and 4.5. Between two poles the curve rises from minus infinity to plus infinity and crosses zero once, at an accent dot. Right of the last pole it rises toward the level 1 and crosses zero at 4.87."}</metadata>
+<metadata id="m3-figure">{"name": "c3-qra-secular", "source": "figs/C3/c3-qra-secular.py", "function": "sec", "labels": ["fig:qra-secular"], "sha256": "a3b8408cbb5f89ca7925001c905a7c1e64ca9d62c58bb13229c2d9c833b8209b", "alt": "A graph over lambda from 0.5 to 6. Dashed vertical lines mark the poles at 1, 2, 3.5 and 4.5. Between two poles the curve rises from minus infinity to plus infinity and crosses zero once, at an accent dot. Right of the last pole it rises toward the level 1 and crosses zero at 4.87."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -111,9 +111,11 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="21.761" y="9.995"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 43.09 84.77 L 38.4 84.77 C 37.85 84.77 37.41 85.22 37.41 85.77 L 37.41 91.61 C 37.41 92.15 37.85 92.6 38.4 92.6 L 43.09 92.6 C 43.63 92.6 44.08 92.15 44.08 91.61 L 44.08 85.77 C 44.08 85.22 43.63 84.77 43.09 84.77 Z M 43.09 84.77 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="38.896" y="91.092"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 90.97 84.77 L 86.29 84.77 C 85.73 84.77 85.29 85.22 85.29 85.77 L 85.29 91.62 C 85.29 92.17 85.73 92.61 86.29 92.61 L 90.97 92.61 C 91.52 92.61 91.96 92.17 91.96 91.62 L 91.96 85.77 C 91.96 85.22 91.52 84.77 90.97 84.77 Z M 90.97 84.77 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="86.78" y="91.108"/>
 </g>

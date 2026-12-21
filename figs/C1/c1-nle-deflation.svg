@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.53pt" height="147.72pt" viewBox="0 0 369.53 147.72">
 <!-- figure c1-nle-deflation from figs/C1/c1-nle-deflation.py, function deflation; fig:nle-deflation -->
-<metadata id="m3-figure">{"name": "c1-nle-deflation", "source": "figs/C1/c1-nle-deflation.py", "function": "deflation", "labels": ["fig:nle-deflation"], "sha256": "f767a9a95b15d4a0a3dc5f73095c9ea678b9702d636f5b0d74ed94a58e7ea122", "alt": "A plot of the relative error of the computed root 2^-k against k from 1 to 14, on a scale of powers of ten from 10^-17 to 1. With the small roots found first (solid) every error stays near 10^-15. With the large roots found first (dashed) the error climbs by about three powers of ten per root, from 10^-12 at k = 3 to 10^-3 at k = 6, and sits at the top of the plot from k = 7 on."}</metadata>
+<metadata id="m3-figure">{"name": "c1-nle-deflation", "source": "figs/C1/c1-nle-deflation.py", "function": "deflation", "labels": ["fig:nle-deflation"], "sha256": "11defb9cef4fe6cb69eb40c6feb61e698b62ca912ee13e37a173644dc9f50bf3", "alt": "A plot of the relative error of the computed root 2^-k against k from 1 to 14, on a scale of powers of ten from 10^-17 to 1. With the small roots found first (solid) every error stays near 10^-15. With the large roots found first (dashed) the error climbs by about three powers of ten per root, from 10^-12 at k = 3 to 10^-3 at k = 6, and sits at the top of the plot from k = 7 on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -301,51 +301,51 @@
 <use xlink:href="#glyph-2-0" x="19.634" y="22.023"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-4-0" x="219.792" y="115.907"/>
-<use xlink:href="#glyph-4-1" x="222.895" y="115.907"/>
-<use xlink:href="#glyph-4-2" x="229.179" y="115.907"/>
-<use xlink:href="#glyph-4-3" x="232.814" y="115.907"/>
-<use xlink:href="#glyph-4-3" x="234.915" y="115.907"/>
+<use xlink:href="#glyph-4-0" x="219.792" y="114.124"/>
+<use xlink:href="#glyph-4-1" x="222.895" y="114.124"/>
+<use xlink:href="#glyph-4-2" x="229.179" y="114.124"/>
+<use xlink:href="#glyph-4-3" x="232.814" y="114.124"/>
+<use xlink:href="#glyph-4-3" x="234.915" y="114.124"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-4-4" x="239.004" y="115.907"/>
+<use xlink:href="#glyph-4-4" x="239.004" y="114.124"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-4-5" x="241.907" y="115.907"/>
+<use xlink:href="#glyph-4-5" x="241.907" y="114.124"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-4-5" x="245.964" y="115.907"/>
-<use xlink:href="#glyph-4-6" x="249.974" y="115.907"/>
-<use xlink:href="#glyph-4-0" x="252.487" y="115.907"/>
+<use xlink:href="#glyph-4-5" x="245.964" y="114.124"/>
+<use xlink:href="#glyph-4-6" x="249.974" y="114.124"/>
+<use xlink:href="#glyph-4-0" x="252.487" y="114.124"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-4-7" x="257.579" y="115.907"/>
-<use xlink:href="#glyph-4-4" x="262.033" y="115.907"/>
-<use xlink:href="#glyph-4-0" x="264.993" y="115.907"/>
-<use xlink:href="#glyph-4-6" x="268.095" y="115.907"/>
+<use xlink:href="#glyph-4-7" x="257.579" y="114.124"/>
+<use xlink:href="#glyph-4-4" x="262.033" y="114.124"/>
+<use xlink:href="#glyph-4-0" x="264.993" y="114.124"/>
+<use xlink:href="#glyph-4-6" x="268.095" y="114.124"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-4-3" x="134.567" y="57.685"/>
-<use xlink:href="#glyph-4-2" x="136.667" y="57.685"/>
-<use xlink:href="#glyph-4-4" x="140.303" y="57.685"/>
-<use xlink:href="#glyph-4-8" x="143.262" y="57.685"/>
-<use xlink:href="#glyph-4-9" x="147.24" y="57.685"/>
+<use xlink:href="#glyph-4-3" x="76.978" y="57.685"/>
+<use xlink:href="#glyph-4-2" x="79.078" y="57.685"/>
+<use xlink:href="#glyph-4-4" x="82.714" y="57.685"/>
+<use xlink:href="#glyph-4-8" x="85.673" y="57.685"/>
+<use xlink:href="#glyph-4-9" x="89.65" y="57.685"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-4-4" x="152.784" y="57.685"/>
+<use xlink:href="#glyph-4-4" x="95.195" y="57.685"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-4-5" x="155.688" y="57.685"/>
+<use xlink:href="#glyph-4-5" x="98.099" y="57.685"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-4-5" x="159.745" y="57.685"/>
-<use xlink:href="#glyph-4-6" x="163.754" y="57.685"/>
-<use xlink:href="#glyph-4-0" x="166.268" y="57.685"/>
+<use xlink:href="#glyph-4-5" x="102.156" y="57.685"/>
+<use xlink:href="#glyph-4-6" x="106.165" y="57.685"/>
+<use xlink:href="#glyph-4-0" x="108.679" y="57.685"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-4-7" x="171.359" y="57.685"/>
-<use xlink:href="#glyph-4-4" x="175.814" y="57.685"/>
-<use xlink:href="#glyph-4-0" x="178.773" y="57.685"/>
-<use xlink:href="#glyph-4-6" x="181.876" y="57.685"/>
+<use xlink:href="#glyph-4-7" x="113.77" y="57.685"/>
+<use xlink:href="#glyph-4-4" x="118.225" y="57.685"/>
+<use xlink:href="#glyph-4-0" x="121.184" y="57.685"/>
+<use xlink:href="#glyph-4-6" x="124.287" y="57.685"/>
 </g>
 </svg>

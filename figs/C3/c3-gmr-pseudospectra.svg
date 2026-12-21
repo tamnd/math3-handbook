@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.02pt" height="212.43pt" viewBox="0 0 302.02 212.43">
 <!-- figure c3-gmr-pseudospectra from figs/C3/c3-gmr-pseudospectra.py, function pseudospectra; fig:gmr-pseudospectra -->
-<metadata id="m3-figure">{"name": "c3-gmr-pseudospectra", "source": "figs/C3/c3-gmr-pseudospectra.py", "function": "pseudospectra", "labels": ["fig:gmr-pseudospectra"], "sha256": "a8eb6a628786d2f08b73bbd59365211c9d40765b0a2dd6b2e721590250e55dcd", "alt": "Two panels. (a) The complex plane from -0.5 to 4.5 with the 40 eigenvalues as dots on the real axis between 0.4 and 3.6, and four nested closed curves around them, the boundaries of the pseudospectra for eps = 10^{-8}, 10^{-6}, 10^{-4} and 10^{-2}; the outer one is an oval from 0.1 to 3.9 that reaches height 1. (b) On a log scale against k from 0 to 40: the GMRES residual stays above 0.45 for 30 steps and then drops to 0 at step 40, while the line 0.5^k falls to 10^{-12}."}</metadata>
+<metadata id="m3-figure">{"name": "c3-gmr-pseudospectra", "source": "figs/C3/c3-gmr-pseudospectra.py", "function": "pseudospectra", "labels": ["fig:gmr-pseudospectra"], "sha256": "50ffb73c74b5a07c382b5ae88c29433802e37cbbec41036a45c5306774def388", "alt": "Two panels. (a) The complex plane from -0.5 to 4.5 with the 40 eigenvalues as dots on the real axis between 0.4 and 3.6, and four nested closed curves around them, the boundaries of the pseudospectra for eps = 10^{-8}, 10^{-6}, 10^{-4} and 10^{-2}; the outer one is an oval from 0.1 to 3.9 that reaches height 1. (b) On a log scale against k from 0 to 40: the GMRES residual stays above 0.45 for 30 steps and then drops to 0 at step 40, while the line 0.5^k falls to 10^{-12}."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -152,6 +152,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="93.195" y="118.487"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 123.52 112.15 L 118.84 112.15 C 118.29 112.15 117.84 112.6 117.84 113.14 L 117.84 119 C 117.84 119.55 118.29 119.99 118.84 119.99 L 123.52 119.99 C 124.07 119.99 124.52 119.55 124.52 119 L 124.52 113.14 C 124.52 112.6 124.07 112.15 123.52 112.15 Z M 123.52 112.15 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="119.331" y="118.487"/>
 </g>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="147.49pt" height="251.41pt" viewBox="0 0 147.49 251.41">
 <!-- figure c3-ept-pseudospectra-grcar from figs/C3/c3-ept-pseudospectra-grcar.py, function pseudospectra_grcar; fig:ept-pseudospectra-grcar -->
-<metadata id="m3-figure">{"name": "c3-ept-pseudospectra-grcar", "source": "figs/C3/c3-ept-pseudospectra-grcar.py", "function": "pseudospectra_grcar", "labels": ["fig:ept-pseudospectra-grcar"], "sha256": "31b859ca34636f0af498f8163710a22c35459312e4814d6e595c739d3a53d702", "alt": "The complex plane from -1 to 3 across and -3.5 to 3.5 up. Thirty-two black dots, the eigenvalues of the Grcar matrix, lie on an arch from about 0.1 to 1.7 in real part and up to 2.25 in height, mirrored below the axis. Nested closed curves surround them. For eps = 10^{-5} two curves enclose the six eigenvalues at each end of the arch, and two small ones hold one eigenvalue each. For 10^{-3} two curves enclose ten eigenvalues at each end, one encloses six in the middle, and two small ones hold one each. The curve for 10^{-1} is a large kidney shape from -0.5 to 2.6 that reaches height 2.9."}</metadata>
+<metadata id="m3-figure">{"name": "c3-ept-pseudospectra-grcar", "source": "figs/C3/c3-ept-pseudospectra-grcar.py", "function": "pseudospectra_grcar", "labels": ["fig:ept-pseudospectra-grcar"], "sha256": "06c7ce406bb8055d90a38850b8a40f32394a6a110caf02f5b4119c8e33951c65", "alt": "The complex plane from -1 to 3 across and -3.5 to 3.5 up. Thirty-two black dots, the eigenvalues of the Grcar matrix, lie on an arch from about 0.1 to 1.7 in real part and up to 2.25 in height, mirrored below the axis. Nested closed curves surround them. For eps = 10^{-5} two curves enclose the six eigenvalues at each end of the arch, and two small ones hold one eigenvalue each. For 10^{-3} two curves enclose ten eigenvalues at each end, one encloses six in the middle, and two small ones hold one each. The curve for 10^{-1} is a large kidney shape from -0.5 to 2.6 that reaches height 2.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -116,6 +116,7 @@
 <use xlink:href="#glyph-0-2" x="30.515" y="9.398"/>
 <use xlink:href="#glyph-0-3" x="33.169" y="9.398"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 70.85 138.54 L 66.16 138.54 C 65.62 138.54 65.17 138.98 65.17 139.53 L 65.17 145.37 C 65.17 145.91 65.62 146.36 66.16 146.36 L 70.85 146.36 C 71.4 146.36 71.84 145.91 71.84 145.37 L 71.84 139.53 C 71.84 138.98 71.4 138.54 70.85 138.54 Z M 70.85 138.54 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="66.66" y="144.854"/>
 </g>
