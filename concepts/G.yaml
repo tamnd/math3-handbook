@@ -5658,3 +5658,66 @@
     vi: [bất biến miền]
   home: G5/07-exact-sequences-excision/06-exc-invariance
   prerequisites: [topological-manifold, excision-theorem]
+- id: sphere-map-degree
+  term:
+    en: degree of a map of spheres
+    vi: bậc của một ánh xạ giữa các mặt cầu
+  forms:
+    en: [degrees of maps of spheres]
+    vi: [các bậc của ánh xạ giữa các mặt cầu]
+  home: G5/08-cellular-homology/02-cell-degree
+  prerequisites: [singular-homology, loop-degree]
+- id: local-degree
+  term:
+    en: local degree
+    vi: bậc địa phương
+  forms:
+    en: [local degrees]
+    vi: [các bậc địa phương]
+  home: G5/08-cellular-homology/02-cell-degree
+  prerequisites: [sphere-map-degree]
+- id: cellular-chain-complex
+  term:
+    en: cellular chain complex
+    vi: phức xích tế bào
+  forms:
+    en: [cellular chain complexes, cellular chains]
+    vi: [các phức xích tế bào, các xích tế bào]
+  home: G5/08-cellular-homology/03-cell-cellular
+  prerequisites: [cw-complex, cw-skeleton, singular-homology, chain-complex, sphere-map-degree]
+- id: cellular-homology
+  term:
+    en: cellular homology
+    vi: đồng điều tế bào
+  forms:
+    en: [cellular homology groups]
+    vi: [các nhóm đồng điều tế bào]
+  home: G5/08-cellular-homology/03-cell-cellular
+  prerequisites: [cellular-chain-complex, homology-group]
+- id: euler-characteristic-cw
+  term:
+    en: Euler characteristic of a CW complex
+    vi: đặc trưng Euler của một phức CW
+  forms:
+    en: [Euler characteristics of CW complexes]
+    vi: [các đặc trưng Euler của phức CW]
+  home: G5/08-cellular-homology/05-cell-euler
+  prerequisites: [cw-complex, euler-characteristic, betti-number-space, cellular-homology]
+- id: cellular-map
+  term:
+    en: cellular map
+    vi: ánh xạ tế bào
+  forms:
+    en: [cellular maps]
+    vi: [các ánh xạ tế bào]
+  home: G5/08-cellular-homology/06-cell-approximation
+  prerequisites: [cw-complex, cw-skeleton]
+- id: cellular-approximation-theorem
+  term:
+    en: cellular approximation theorem
+    vi: định lý xấp xỉ tế bào
+  forms:
+    en: [cellular approximation]
+    vi: [xấp xỉ tế bào]
+  home: G5/08-cellular-homology/06-cell-approximation
+  prerequisites: [cellular-map, homotopy, homotopy-extension-property]

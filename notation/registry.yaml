@@ -1555,6 +1555,8 @@ symbols:
         scope: G4/10-de-rham
       - meaning: the degree of a loop in the circle, or of a loop in the plane without the origin
         scope: G5/02-fundamental-group
+      - scope: G5/08-cellular-homology
+        meaning: the degree of a map f of spheres or of closed oriented surfaces, the integer with f_*[X] = deg(f) [Y]
       - scope: F5/11-turing-degrees
         meaning: the Turing degree of a set A, the class of the sets B with B equiv_T A
       - scope: T4/09-isogenies
@@ -1598,6 +1600,8 @@ symbols:
         meaning: a character of a group G, as \chi(g); in Chapter 1 a linear character
       - scope: G5/06-singular-homology
         meaning: the Euler characteristic of a finite chain complex or Delta complex, the alternating sum of the ranks c_n
+      - scope: G5/08-cellular-homology
+        meaning: the Euler characteristic of a finite CW complex, the alternating sum of the numbers c_n of its n-cells
   - latex: "\\chi'(.)"
     meaning: the chromatic index of a graph G, the least k for which G has a proper edge coloring with k colors
     concept: chromatic-index
@@ -6915,6 +6919,19 @@ symbols:
   - latex: '\Psi'
     meaning: the map (y, z) -> k_* y + l_* z of the Mayer-Vietoris sequence in homology
     concept: mayer-vietoris-homology
+    volume: G5
+  # G5 Algebraic Topology, Chapter 8
+  - latex: '\deg . |_{.}'
+    meaning: the local degree of a map f at an isolated point x of the preimage of a point, as deg f|_x
+    concept: local-degree
+    volume: G5
+  - latex: 'C^{\mathrm{CW}}_{.}(.)'
+    meaning: the group of cellular n-chains of a CW complex X, H_n(X^n, X^(n-1)), as C^CW_n(X)
+    concept: cellular-chain-complex
+    volume: G5
+  - latex: 'H^{\mathrm{CW}}_{.}(.)'
+    meaning: the n-th cellular homology of a CW complex X, as H^CW_n(X)
+    concept: cellular-homology
     volume: G5
   # C5 Data Analysis, Chapter 9
   - latex: '\operatorname{RatioCut}(.)'
