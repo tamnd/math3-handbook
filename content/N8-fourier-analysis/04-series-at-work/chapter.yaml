@@ -2,4 +2,4 @@ title: "Fourier series at work: the isoperimetric inequality, Weyl equidistribut
 budget: 28
 concepts: [wirtinger-inequality, weyl-criterion, heat-kernel-circle, vallee-poussin-kernel]
 figures: [n8-fwrk-opening, n8-fwrk-wirtinger, n8-fwrk-curve, n8-fwrk-weyl, n8-fwrk-digits, n8-fwrk-heat, n8-fwrk-heat-kernel, n8-fwrk-weierstrass, n8-fwrk-vallee-poussin]
-sources: [fourier1822, hurwitz1902, weyl1916, hardy1916, bohl1909, sierpinski1910, benford1938, kuipers1974, steinshakarchi2003a, korner1988, mathlib2026]
+sources: [fourier1822, hurwitz1902, weyl1916, hardy1916, bohl1909, sierpinski1910, benford1938, newcomb1881, duboisreymond1875, kuipers1974, steinshakarchi2003a, korner1988, mathlib2026]

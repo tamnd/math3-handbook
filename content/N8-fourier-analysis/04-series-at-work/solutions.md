@@ -24,7 +24,7 @@ title: Solutions
 
 ::: answer chk:fwrk-weyl
 1. The terms take only the ten values $0, 0.1, \dots, 0.9$ modulo $1$. The interval $[0.01, 0.1)$ has length $0.09$ but gets no terms, so the proportion is $0$.
-2. Use condition (3) of @thm:fwrk-weyl-criterion. The averages for $x_n + c$ are those for $x_n$ times $e^{2\pi i k c}$, a number of absolute value $1$, so they still tend to $0$.
+2. Use condition (3) of @thm:fwrk-weyl-criterion. The averages for $x_n + c$ are those for $x_n$ times $e^{2\pi i k c}$, which has absolute value $1$, so they still tend to $0$.
 3. $\log_{10} 3 = 0.47712 \le 0.50515 < 0.60206 = \log_{10} 4$, so the digit is $3$. Indeed $2^5 = 32$.
 :::
 
@@ -158,5 +158,5 @@ example {a b : ℝ} (hab : a < b) {f f' : ℝ → ℂ} {n : ℤ} (hn : n ≠ 0)
   field_simp
 ```
 
-For $b - a = 2\pi$ the factor is $\frac{1}{in}$, which is the rule $\widehat{f'}(n) = in \hat f(n)$ solved for $\hat f(n)$.
+For $b - a = 2\pi$ the factor is $\frac{1}{in}$, which is the rule $\widehat{f'}(n) = in \hat f(n)$ solved for $\hat f(n)$. The code was checked with Lean 4.36.0 and Mathlib.
 :::
