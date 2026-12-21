@@ -1,0 +1,22 @@
+code: D5
+title: Coding Theory
+slug: coding-theory
+level: undergraduate
+year: 4
+budget: 350
+prerequisites: [D2, A5]
+lean_lib: D5
+chapters:
+  - 01-codes-channel
+  - 02-linear-codes
+  - 03-hamming-golay
+  - 04-bounds
+  - 05-finite-fields
+  - 06-cyclic-codes
+  - 07-reed-solomon-bch
+  - 08-berlekamp-welch
+  - 09-reed-muller
+  - 10-macwilliams
+  - 11-assmus-mattson
+  - 12-expander-codes
+  - 13-list-decoding

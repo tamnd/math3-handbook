@@ -5965,3 +5965,80 @@
     vi: [các thớ của đồng cấu vành]
   home: A7/02-localization/07-lclz-fibres
   prerequisites: [prime-spectrum, residue-field-of-prime]
+- id: lie-derived-series
+  term:
+    en: derived series of a Lie algebra
+    vi: dãy dẫn xuất của đại số Lie
+  home: A9/03-nilpotent-solvable/02-nsol-solvable
+  prerequisites: [derived-series]
+  mathlib: LieAlgebra.derivedSeries
+- id: solvable-lie-algebra
+  term:
+    en: solvable Lie algebra
+    vi: đại số Lie giải được
+  forms:
+    en: [solvable Lie algebras]
+    vi: [các đại số Lie giải được]
+  home: A9/03-nilpotent-solvable/02-nsol-solvable
+  prerequisites: [lie-derived-series, solvable-group]
+  mathlib: LieAlgebra.IsSolvable
+- id: lie-radical
+  term:
+    en: radical of a Lie algebra
+    vi: căn của đại số Lie
+  forms:
+    en: [solvable radical]
+    vi: [căn giải được]
+  home: A9/03-nilpotent-solvable/02-nsol-solvable
+  prerequisites: [solvable-lie-algebra]
+  mathlib: LieAlgebra.radical
+- id: lie-lower-central-series
+  term:
+    en: lower central series of an algebra
+    vi: dãy tâm dưới của đại số Lie
+  home: A9/03-nilpotent-solvable/03-nsol-nilpotent
+  prerequisites: [lower-central-series]
+  mathlib: LieModule.lowerCentralSeries
+- id: nilpotent-lie-algebra
+  term:
+    en: nilpotent Lie algebra
+    vi: đại số Lie lũy linh
+  forms:
+    en: [nilpotent Lie algebras]
+    vi: [các đại số Lie lũy linh]
+  home: A9/03-nilpotent-solvable/03-nsol-nilpotent
+  prerequisites: [lie-lower-central-series, nilpotent-group]
+  mathlib: LieRing.IsNilpotent
+- id: ad-nilpotent-element
+  term:
+    en: ad-nilpotent element
+    vi: phần tử ad-lũy linh
+  forms:
+    en: [ad-nilpotent, ad-nilpotent elements]
+    vi: [ad-lũy linh]
+  home: A9/03-nilpotent-solvable/03-nsol-nilpotent
+  prerequisites: [nilpotent-operator]
+- id: engel-theorem
+  term:
+    en: Engel's theorem
+    vi: định lý Engel
+  home: A9/03-nilpotent-solvable/04-nsol-engel
+  prerequisites: [nilpotent-lie-algebra, ad-nilpotent-element, flag]
+  mathlib: LieAlgebra.isNilpotent_iff_forall
+- id: lie-theorem-solvable
+  term:
+    en: Lie's theorem
+    vi: định lý Lie
+  home: A9/03-nilpotent-solvable/05-nsol-lie
+  prerequisites: [solvable-lie-algebra, eigenvector, triangularizable]
+  mathlib: LieModule.exists_nontrivial_weightSpace_of_isSolvable
+- id: semisimple-lie-algebra
+  term:
+    en: semisimple Lie algebra
+    vi: đại số Lie nửa đơn
+  forms:
+    en: [semisimple Lie algebras]
+    vi: [các đại số Lie nửa đơn]
+  home: A9/03-nilpotent-solvable/08-nsol-semisimple
+  prerequisites: [lie-radical]
+  mathlib: LieAlgebra.HasTrivialRadical

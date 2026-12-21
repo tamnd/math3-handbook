@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="160.32pt" height="167.52pt" viewBox="0 0 160.32 167.52">
 <!-- figure s12-mov-two-slides from figs/S12/s12-mov-two-slides.py, function mov_two_slides; fig:mov-two-slides -->
-<metadata id="m3-figure">{"name": "s12-mov-two-slides", "source": "figs/S12/s12-mov-two-slides.py", "function": "mov_two_slides", "labels": ["fig:mov-two-slides"], "sha256": "d3e54a3c5a71d38569239b46b55caadf3e0be95bc8caf92aa7970684d79e07bf", "alt": "Three copies of a flag. An arrow (4, 0) goes from the foot of the first to the foot of the second, an arrow (-1, 3) from the second to the third, and a dashed arrow (3, 3) from the first straight to the third."}</metadata>
+<metadata id="m3-figure">{"name": "s12-mov-two-slides", "source": "figs/S12/s12-mov-two-slides.py", "function": "mov_two_slides", "labels": ["fig:mov-two-slides"], "sha256": "cb89ec13a17caadac6c94439a88c512c576b9d01f6fede08a7399fdc060f1b80", "alt": "Three copies of a flag. An arrow (4, 0) goes from the foot of the first to the foot of the second, an arrow (-1, 3) from the second to the third, and a dashed arrow (3, 3) from the first straight to the third."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -36,12 +36,13 @@
 <path clip-rule="nonzero" d="M 80 0.11 L 139 0.11 L 139 74 L 80 74 Z M 80 0.11 "/>
 </clipPath>
 </defs>
-<path fill="#eddfef" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 75.23 -149.56 L 79.71 -149.56 L 79.71 -113.67 L 111.12 -101.71 L 79.71 -89.75 L 75.23 -89.75 Z M 75.23 -149.56 " transform="matrix(0.996, 0, 0, -0.996, -72.533, 2.493)"/>
+<path fill="#eddfef" d="M 2.38 151.42 L 6.84 151.42 L 6.84 115.68 L 38.12 103.77 L 6.84 91.86 L 2.38 91.86 Z M 2.38 151.42 "/>
 <path fill="#dcc0df" d="M 121.53 151.42 L 125.99 151.42 L 125.99 115.68 L 157.27 103.77 L 125.99 91.86 L 121.53 91.86 Z M 121.53 151.42 "/>
+<path fill="#be8bc5" d="M 91.75 62.05 L 96.21 62.05 L 96.21 26.32 L 127.48 14.4 L 96.21 2.49 L 91.75 2.49 Z M 91.75 62.05 "/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 75.23 -149.56 L 79.71 -149.56 L 79.71 -113.67 L 111.12 -101.71 L 79.71 -89.75 L 75.23 -89.75 Z M 75.23 -149.56 " transform="matrix(0.996, 0, 0, -0.996, -72.533, 2.493)"/>
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 194.88 -149.56 L 199.36 -149.56 L 199.36 -113.67 L 230.77 -101.71 L 199.36 -89.75 L 194.88 -89.75 Z M 194.88 -149.56 " transform="matrix(0.996, 0, 0, -0.996, -72.533, 2.493)"/>
 </g>
-<path fill="#be8bc5" d="M 91.75 62.05 L 96.21 62.05 L 96.21 26.32 L 127.48 14.4 L 96.21 2.49 L 91.75 2.49 Z M 91.75 62.05 "/>
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 164.98 -59.81 L 169.46 -59.81 L 169.46 -23.92 L 200.87 -11.96 L 169.46 0 L 164.98 0 Z M 164.98 -59.81 " transform="matrix(0.996, 0, 0, -0.996, -72.533, 2.493)"/>
 </g>

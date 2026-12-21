@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F7-type-theory/01-untyped-lambda/notes.md
-source_hash: "6299ca98"
+source_hash: "fca60f9a"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,6 @@ Chương 2 gán cho mỗi hạng thức một kiểu, loại bỏ $\lambda x.x x
 
 ## Sách khác
 
-[@hindley2008, Chapter 1 and Appendices A1 and A2] xét các hạng thức, phép thế, phép chuyển đổi α và các chứng minh tính hợp lưu ở mức của chương này, và Chương 2 của nó xét logic tổ hợp, hệ của @exr:ulc-takahashi. [@barendregt1984] là tài liệu tham khảo: các Chương 2 và 3 cho phép chuyển đổi và phép rút gọn, và Phần III cho lý thuyết phép rút gọn, với định lý Church-Rosser, định lý bảo toàn cho phép tính λI và phép tiêu chuẩn hóa trong Chương 11, và các chiến lược trong Chương 13.
+[@hindley2008, Chapter 1 and Appendices A1 and A2] xét các hạng thức, phép thế, phép chuyển đổi α và các chứng minh tính hợp lưu ở mức của chương này, và Chương 2 của nó xét logic tổ hợp, hệ của @exr:ulc-takahashi. [@barendregt1984] là tài liệu tham khảo, với các Chương 2 và 3 cho phép chuyển đổi và phép rút gọn. Phần III của nó là lý thuyết phép rút gọn, với định lý Church-Rosser, định lý bảo toàn cho phép tính λI và phép tiêu chuẩn hóa trong Chương 11, và các chiến lược trong Chương 13.
 
-Lean 4 được de Moura và Ullrich mô tả [@demoura2021]. Mathlib có lý thuyết về các quan hệ của @sec:ulc-confluence [@mathlib2026]. `Relation.ReflTransGen r` là không hoặc nhiều bước của một quan hệ `r`, `Relation.ReflGen r` là nhiều nhất một bước, và `Relation.Join r a b` nói rằng `a` và `b` có một kết quả rút gọn `r` chung. Định lý `Relation.church_rosser` là @lem:ulc-tiling ở một dạng mạnh hơn, với một giả thiết yếu hơn: nếu một bước của `r` và một bước luôn có thể được nối bằng nhiều nhất một bước ở một bên và một số bước bất kỳ ở bên kia, thì hai phép rút gọn bất kỳ có thể được nối.
+Lean 4 được de Moura và Ullrich mô tả [@demoura2021]. Mathlib có lý thuyết về các quan hệ của @sec:ulc-confluence [@mathlib2026]. `Relation.ReflTransGen r` là không hoặc nhiều bước của một quan hệ `r`, `Relation.ReflGen r` là nhiều nhất một bước, và `Relation.Join r a b` nói rằng `a` và `b` có một kết quả rút gọn `r` chung. Định lý `Relation.church_rosser` là @lem:ulc-tiling ở một dạng mạnh hơn, với một giả thiết yếu hơn. Giả thiết của nó là một bước của `r` và một bước luôn có thể được nối bằng nhiều nhất một bước ở một bên và một số bước bất kỳ ở bên kia. Kết luận của nó là hai phép rút gọn bất kỳ có thể được nối.

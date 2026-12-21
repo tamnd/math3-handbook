@@ -1,7 +1,7 @@
 ---
 title: Chỉ số de Bruijn
 source: content/F7-type-theory/01-untyped-lambda/04-ulc-de-bruijn.md
-source_hash: "0f82fca4"
+source_hash: "2ee00990"
 translator: agent
 reviewed_by: ""
 ---
@@ -132,7 +132,9 @@ Bằng quy nạp theo $M$, cho mọi $c$ cùng lúc, vì ngưỡng thay đổi d
 1. đầu vào: một hạng thức có tên $M$ dưới dạng một xâu
 2. phân tích $M$ thành cây của nó, với các quy ước về dấu ngoặc của @sec:ulc-terms
 3. dịch cây sang chỉ số theo @def:ulc-de-bruijn, giữ danh sách $\Gamma$ các tên của các nút $\lambda$ phía trên vị trí hiện tại
-4. để in ra một hạng thức có chỉ số, duyệt cây của nó với một danh sách các tên đã gán cho các nút $\lambda$ phía trên; tại một $\lambda$ lấy gợi ý của nó, và thêm một dấu phẩy trên trong khi gợi ý là tên của một biến xuất hiện trong thân và bị ràng buộc bên ngoài $\lambda$ này hoặc tự do; tại một chỉ số $i$ in ra tên thứ $i$ tính từ cuối danh sách
+4. để in ra một hạng thức có chỉ số, duyệt cây của nó với một danh sách các tên đã gán cho các nút $\lambda$ phía trên
+5. tại một $\lambda$ lấy gợi ý của nó, và thêm một dấu phẩy trên trong khi gợi ý là tên của một biến xuất hiện trong thân và bị ràng buộc bên ngoài $\lambda$ này hoặc tự do
+6. tại một chỉ số $i$ in ra tên thứ $i$ tính từ cuối danh sách
 :::
 
 ```go file=examples/F7/ulc/term.go region=toindex

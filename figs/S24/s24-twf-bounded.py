@@ -26,7 +26,7 @@ def bounded(a, b, c):
         p.segment((-4, lo), (4, lo), color="muted", dash="dashed", width=0.5)
         p.segment((-4, hi), (4, hi), color="muted", dash="dashed", width=0.5)
         ys = sorted({lo, hi} - {0})
-        p.axes(-4, 4.4, -3.3, 3.9, xticks=[-2, 2], yticks=ys, yticklabels=[""] * len(ys), zero="")
+        p.axes(-4, 4.4, -3.3, 3.9, xticks=[-2, 2], yticks=ys, yticklabels=[""] * len(ys), zero="", halo=True)
         for y in ys:   # off the dashed bound: outside the thin bands, inside the wide one (clear of the y)
             out = (y > 0) == (p is not c)
             p.label((0, y), fmt(y), pos="above left" if out else "below left", size="footnotesize", gap=2.6)

@@ -2164,6 +2164,19 @@ D4 Chapter 9 (Janson's inequality) chose these words. The registry gives bất �
 | Stein and Chen method | phương pháp Stein-Chen |
 | 3-term arithmetic progression | cấp số cộng $3$ số hạng |
 
+D4 Chapter 10 (discrepancy) chose these words. The registry gives độ lệch, ma trận Hadamard, tô màu một phần (phép tô màu một phần in prose) and độ lệch di truyền (độ lệch tuyến tính for the linear discrepancy). A standard deviation is độ lệch chuẩn, always with chuẩn, so it does not clash with độ lệch.
+
+| English | Vietnamese |
+|---|---|
+| set system; restriction; degree (of a point) | hệ tập; hạn chế; bậc |
+| coloring (by signs); set sum | phép tô màu (bằng dấu); tổng trên tập |
+| box; round; shaded cell | hộp; vòng; ô được tô đậm |
+| floating coloring; floating, fixed point; active set | phép tô màu thả nổi; điểm nổi, điểm cố định; tập hoạt động |
+| edge walk; frozen; tight | bước đi trên cạnh; đóng băng; chặt |
+| semidefinite program | bài toán quy hoạch nửa xác định |
+| arithmetic progression; step | cấp số cộng; công sai |
+| seed; incidence | hạt giống; quan hệ liên thuộc |
+
 ### 5.11 Type theory (F7)
 
 F7 Chapter 11 (identity types) chose these words. The registry gives kiểu đồng nhất, quy nạp đường, tiên đề K, mô hình grupoit, kiểu co rút được, tiên đề đơn trị, lý thuyết kiểu đồng luân, hàm khử and dạng chuẩn tắc. The kernel is nhân kiểm tra (registry proof-kernel); Chapters 1 to 10 still say hạt nhân in places, and the univalence axiom is tiên đề đơn trị.
@@ -2243,3 +2256,23 @@ A7 Chapter 2 (localization) and the G6 front and back matter chose these words. 
 | hyperelliptic; Klein quartic | siêu eliptic; đường bậc bốn Klein |
 | Laurent tails; canonical curve; moduli | đuôi Laurent; đường cong chính tắc; moduli |
 | properly discontinuously; period parallelogram | gián đoạn thực sự; hình bình hành chu kỳ |
+
+### 5.13 Lie algebras (A9)
+
+A9 Chapter 3 (solvable and nilpotent algebras) chose these words. The registry gives dãy dẫn xuất của đại số Lie, đại số Lie giải được, căn của đại số Lie, dãy tâm dưới của đại số Lie, đại số Lie lũy linh, phần tử ad-lũy linh, định lý Engel, định lý Lie and đại số Lie nửa đơn.
+
+| English | Vietnamese |
+|---|---|
+| bracket; subalgebra; central | móc; đại số con; nằm trong tâm |
+| derived length; lower central length | độ dài dẫn xuất; độ dài tâm dưới |
+| strictly upper triangular | tam giác trên chặt |
+| matrix unit; level of a matrix unit | đơn vị ma trận; mức |
+| common eigenvector; eigenline | vectơ riêng chung; đường thẳng riêng |
+| invariance lemma; weight space | bổ đề bất biến; không gian trọng |
+| codimension; preimage | đối chiều; nghịch ảnh |
+| irreducible module; natural module | môđun bất khả quy; môđun tự nhiên |
+| weakly closed; cyclic shift | đóng yếu; phép dịch vòng |
+| derivation; trace form | phép suy dẫn; dạng vết |
+| Cartan subalgebra; Cartan's criteria | đại số con Cartan; tiêu chuẩn Cartan |
+| Levi splitting; complete reducibility | sự tách Levi; tính hoàn toàn khả quy |
+| solvable by quadrature | giải được bằng cầu phương |

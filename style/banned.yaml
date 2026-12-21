@@ -44,6 +44,7 @@ entries:
     reason: Praise tells the reader how to feel; show the property instead.
     use: say what it needs or what follows
     context: as praise; the depth of a tree or a graph is allowed
+    allow: [deep leaf, deep leaves]
   - phrase: magic
     group: hype
     reason: Praise tells the reader how to feel; show the property instead.
@@ -68,11 +69,118 @@ entries:
     group: hype
     reason: Praise tells the reader how to feel; show the property instead.
     use: main
-  - phrase: key
+  - phrase: key idea
     group: hype
     reason: Praise tells the reader how to feel; show the property instead.
-    use: main
-    context: as praise, as in a key idea; a key of a dictionary or a cipher is allowed
+    use: main idea, or say what follows from it
+  - phrase: key ideas
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main ideas, or say what follows from it
+  - phrase: key step
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main step, or say what follows from it
+  - phrase: key steps
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main steps, or say what follows from it
+  - phrase: key point
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main point, or say what follows from it
+  - phrase: key points
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main points, or say what follows from it
+  - phrase: key fact
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main fact, or say what follows from it
+  - phrase: key facts
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main facts, or say what follows from it
+  - phrase: key insight
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main insight, or say what follows from it
+  - phrase: key insights
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main insights, or say what follows from it
+  - phrase: key result
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main result, or say what follows from it
+  - phrase: key results
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main results, or say what follows from it
+  - phrase: key observation
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main observation, or say what follows from it
+  - phrase: key observations
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main observations, or say what follows from it
+  - phrase: key property
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main property, or say what follows from it
+  - phrase: key properties
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main properties, or say what follows from it
+  - phrase: key role
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main role, or say what follows from it
+  - phrase: key roles
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main roles, or say what follows from it
+  - phrase: key lemma
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main lemma, or say what follows from it
+  - phrase: key lemmas
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main lemmas, or say what follows from it
+  - phrase: key tool
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main tool, or say what follows from it
+  - phrase: key tools
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main tools, or say what follows from it
+  - phrase: key ingredient
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main ingredient, or say what follows from it
+  - phrase: key ingredients
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main ingredients, or say what follows from it
+  - phrase: key concept
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main concept, or say what follows from it
+  - phrase: key concepts
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main concepts, or say what follows from it
+  - phrase: key feature
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main feature, or say what follows from it
+  - phrase: key features
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main features, or say what follows from it
   - phrase: robust
     group: hype
     reason: Praise tells the reader how to feel; show the property instead.

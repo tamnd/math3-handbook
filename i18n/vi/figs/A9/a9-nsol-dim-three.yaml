@@ -1,0 +1,8 @@
+# The labels of figs/A9/a9-nsol-dim-three.py in Vietnamese.
+'$\text{all } 0$': '$\text{mọi móc } 0$'
+'$1,\ \text{central}$': '$1,\ \text{trong tâm}$'
+'$1,\ \text{not central}$': '$1,\ \text{ngoài tâm}$'
+'abelian': 'abel'
+'$[x, y] = y$, plus $\mathbb{C}z$': '$[x, y] = y$, cộng $\mathbb{C}z$'
+'Jordan block': 'khối Jordan'
+'Heisenberg': 'Heisenberg'
