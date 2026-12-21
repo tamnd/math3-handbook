@@ -2177,3 +2177,25 @@ F7 Chapter 13 (consistency and strength) chose these words. The registry gives p
 | forcing; independence results; foundations | phương pháp cưỡng bức; các kết quả độc lập; nền tảng |
 | type-theoretic description / choice (TTDA, TTCA) | tiên đề mô tả; tiên đề chọn |
 | membership; bounded quantifier; successor of a set | quan hệ thuộc; lượng từ bị chặn; tập kế tiếp |
+
+### 5.12 Commutative algebra (A7) and Riemann surfaces (G6)
+
+A7 Chapter 2 (localization) and the G6 front and back matter chose these words. Nullstellensatz stays in German, and a bare "Jacobian" in G6 means the variety, so it is đa tạp Jacobi.
+
+| English | Vietnamese |
+|---|---|
+| split; inert; ramified | phân rã; trơ; rẽ nhánh |
+| Stellenring | “vành của một vị trí” |
+| fibre ring; canonical map | vành thớ; ánh xạ chính tắc |
+| locally free; presentation matrix | tự do địa phương; ma trận biểu diễn |
+| number of minimal generators | số phần tử sinh ít nhất |
+| misses $S$ | không giao với $S$ |
+| Chinese remainder theorem | định lý phần dư Trung Hoa |
+| core; chart; sheet | phần lõi; bản đồ; lá |
+| branch point; deck group | điểm rẽ nhánh; nhóm biến đổi phủ |
+| line bundle; Jacobian | phân thớ đường thẳng; đa tạp Jacobi |
+| modular group / curve / form | nhóm / đường cong / dạng modula |
+| cusp; cusp form | cusp; dạng cusp |
+| hyperelliptic; Klein quartic | siêu eliptic; đường bậc bốn Klein |
+| Laurent tails; canonical curve; moduli | đuôi Laurent; đường cong chính tắc; moduli |
+| properly discontinuously; period parallelogram | gián đoạn thực sự; hình bình hành chu kỳ |
