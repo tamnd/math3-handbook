@@ -72,5 +72,5 @@ def plot(a, b):
         p, q = math.radians(t), math.radians(t) + (0.35 if r < 1 else 0.09)
         b.arrow((c + r * math.cos(p), r * math.sin(p)), (c + r * math.cos(q), r * math.sin(q)), color="accent",
                 width=1.1)
-    b.label((1.14, 0.88), "|x - 1| = 1/2", pos="center", size="scriptsize")
+    b.label((0.5, 0.27), "|x - 1| = 1/2", pos="left", size="scriptsize", gap=1.2, halo=True)
     b.label((-1.45, -1.45), "|x| = 2", pos="below left", size="footnotesize")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.32pt" height="162.03pt" viewBox="0 0 337.32 162.03">
 <!-- figure g6-rsurf-real-hyperelliptic from figs/G6/g6-rsurf-real-hyperelliptic.py, function plot; fig:rsurf-real-hyperelliptic -->
-<metadata id="m3-figure">{"name": "g6-rsurf-real-hyperelliptic", "source": "figs/G6/g6-rsurf-real-hyperelliptic.py", "function": "plot", "labels": ["fig:rsurf-real-hyperelliptic"], "sha256": "89458589a98a4b1c06c41f2552cb25510dea647519a7c94db8d225281ba3d9a1", "alt": "Two panels. (a) Axes x and y. A curve opens to the right from the point (1, 0), where it is vertical, with one arm going up and one going down, mirror images in the x axis. A short dashed vertical segment is its tangent at (1, 0). (b) The complex x-plane with five dots on a grey unit circle, the fifth roots of 1. A small accent circle with an arrow goes round the dot at 1 only, and a large accent circle of radius 2 with an arrow goes round all five."}</metadata>
+<metadata id="m3-figure">{"name": "g6-rsurf-real-hyperelliptic", "source": "figs/G6/g6-rsurf-real-hyperelliptic.py", "function": "plot", "labels": ["fig:rsurf-real-hyperelliptic"], "sha256": "27482498b8aea7de45ed0a4efc091b624f3c8687e1223405e063f2f6988f0b11", "alt": "Two panels. (a) Axes x and y. A curve opens to the right from the point (1, 0), where it is vertical, with one arm going up and one going down, mirror images in the x axis. A short dashed vertical segment is its tangent at (1, 0). (b) The complex x-plane with five dots on a grey unit circle, the fifth roots of 1. A small accent circle with an arrow goes round the dot at 1 only, and a large accent circle of radius 2 with an arrow goes round all five."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -164,24 +164,25 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="284.34" y="81.119"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 274.68 60.69 L 237.88 60.69 C 237.33 60.69 236.88 61.13 236.88 61.68 L 236.88 69.19 C 236.88 69.73 237.33 70.18 237.88 70.18 L 274.68 70.18 C 275.23 70.18 275.68 69.73 275.68 69.19 L 275.68 61.68 C 275.68 61.13 275.23 60.69 274.68 60.69 Z M 274.68 60.69 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-0" x="277.293" y="49.94"/>
-<use xlink:href="#glyph-4-1" x="278.714" y="49.94"/>
+<use xlink:href="#glyph-4-0" x="238.369" y="67.242"/>
+<use xlink:href="#glyph-4-1" x="239.79" y="67.242"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-2" x="284.003" y="49.94"/>
+<use xlink:href="#glyph-4-2" x="245.079" y="67.242"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-3" x="290.035" y="49.94"/>
-<use xlink:href="#glyph-4-0" x="293.258" y="49.94"/>
+<use xlink:href="#glyph-4-3" x="251.11" y="67.242"/>
+<use xlink:href="#glyph-4-0" x="254.334" y="67.242"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-4" x="296.606" y="49.94"/>
+<use xlink:href="#glyph-4-4" x="257.682" y="67.242"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-3" x="303.026" y="49.94"/>
-<use xlink:href="#glyph-4-5" x="306.249" y="49.94"/>
-<use xlink:href="#glyph-4-6" x="309.889" y="49.94"/>
+<use xlink:href="#glyph-4-3" x="264.102" y="67.242"/>
+<use xlink:href="#glyph-4-5" x="267.325" y="67.242"/>
+<use xlink:href="#glyph-4-6" x="270.965" y="67.242"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-10" x="197.839" y="123.177"/>
