@@ -6033,6 +6033,8 @@ symbols:
         meaning: the operator of the string on L^2[0, 1], with the kernel min(x, y) - xy
       - scope: G5
         meaning: the Klein bottle, the square with the word a b a b^{-1}
+      - scope: C5/11-kernel-methods
+        meaning: the Gram matrix (k(x_i, x_j)) of a kernel at the data points
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -6328,6 +6330,8 @@ symbols:
     local:
       - meaning: the density of N(0, 1)
         scope: P3/13-brownian-motion
+      - meaning: a feature map from the data into an inner product space, with k(x, y) = <phi(x), phi(y)>
+        scope: C5/11-kernel-methods
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -6985,4 +6989,17 @@ symbols:
   - latex: '\tau^2'
     meaning: the conditional variance of y given x in a normal pair
     concept: bivariate-normal-distribution
+    volume: C5
+  # C5 Data Analysis, Chapter 11
+  - latex: 'k(., .)'
+    meaning: a positive definite kernel, a symmetric function whose Gram matrices are positive semidefinite
+    concept: positive-definite-kernel
+    volume: C5
+  - latex: '\mathcal{H}_{.}'
+    meaning: the reproducing kernel Hilbert space of a kernel k, as H_k
+    concept: reproducing-kernel-hilbert-space
+    volume: C5
+  - latex: 'z(.)'
+    meaning: the random Fourier features of a point x, a vector in R^D whose inner products approximate the Gaussian kernel
+    concept: random-fourier-features
     volume: C5
