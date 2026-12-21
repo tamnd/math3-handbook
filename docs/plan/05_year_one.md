@@ -1102,7 +1102,7 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Planned figures, exercise
 - Exercises: ★ probabilities from the normal table; exponential waiting times. ★★ the mean and variance of the normal law; if X is normal then aX + b is normal. ★★★ the exponential law is the only memoryless continuous law; the square of a standard normal has the chi-squared law with one degree of freedom. ★★★★ the Maxwell distribution of molecular speeds from the assumption of independent normal velocity components (Maxwell, 1860). (Compute) Φ by numerical integration (N1, chapter 13) against `math.Erf`. (Lean) the normal density integrates to 1, from `ProbabilityTheory.integral_gaussianPDFReal_eq_one`.
 - Lean: module `Math3/P1/Ch06ContinuousLaws.lean`. Mathlib names: `MeasureTheory.pdf.IsUniform`, `MeasureTheory.pdf.uniformPDF`, `ProbabilityTheory.expMeasure`, `ProbabilityTheory.exponentialPDF`, `ProbabilityTheory.exponentialPDFReal`, `ProbabilityTheory.cdf_expMeasure_eq`, `ProbabilityTheory.gaussianReal`, `ProbabilityTheory.gaussianPDF`, `ProbabilityTheory.gaussianPDFReal`, `ProbabilityTheory.integral_gaussianPDFReal_eq_one`, `ProbabilityTheory.lintegral_gaussianPDFReal_eq_one`, `ProbabilityTheory.integral_id_gaussianReal`, `ProbabilityTheory.variance_id_gaussianReal`, `ProbabilityTheory.gaussianReal_map_add_const`, `ProbabilityTheory.gaussianReal_map_const_mul`, `ProbabilityTheory.gammaPDF`, `ProbabilityTheory.gammaPDFReal`, `ProbabilityTheory.gammaMeasure`, `ProbabilityTheory.betaPDF`, `ProbabilityTheory.betaPDFReal`, `ProbabilityTheory.betaMeasure`, `integral_gaussian`, `Real.Gamma`. The Cauchy law is defined in `Math3.P1` with its density.
 
-**P1.C7 Joint distributions.** 32 pages.
+**P1.C7 Joint distributions.** 33 pages.
 
 - Sections:
   - 7.1 Random vectors and joint distribution functions.
@@ -1117,7 +1117,7 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Planned figures, exercise
 - Exercises: ★ marginals and independence checks. ★★ the sum of two independent exponentials has a gamma law; covariance of indicators. ★★★ the convolution formula for densities; uncorrelated but dependent variables. ★★★★ Bertrand's paradox: three answers to "a random chord" from three models (Bertrand, *Calcul des probabilités*, 1889). (Compute) Bertrand's three models simulated. (Lean) independent variables have zero covariance, from `ProbabilityTheory.IndepFun.covariance_eq_zero`.
 - Lean: module `Math3/P1/Ch07JointLaws.lean`. Mathlib names: `ProbabilityTheory.IndepFun`, `ProbabilityTheory.iIndepFun`, `ProbabilityTheory.IndepFun.comp`, `ProbabilityTheory.IndepFun.integral_mul_eq_mul_integral`, `ProbabilityTheory.IndepFun.integral_fun_mul_eq_mul_integral`, `ProbabilityTheory.IndepFun.variance_add`, `ProbabilityTheory.IndepFun.variance_sum`, `ProbabilityTheory.covariance`, `ProbabilityTheory.covariance_add_left`, `ProbabilityTheory.IndepFun.covariance_eq_zero`, `MeasureTheory.Measure.prod`, `MeasureTheory.integral_prod_mul`, `MeasureTheory.Measure.mconv` (the additive form `MeasureTheory.Measure.conv` by `to_additive`), `ProbabilityTheory.gaussianReal_conv_gaussianReal`, `ProbabilityTheory.multivariateGaussian`. The convolution formula for densities is not in Mathlib in this search; it is proved in `Math3.P1` from Fubini (target), else `def ConvolutionDensity : Prop`.
 
-**P1.C8 Conditional distributions and conditional expectation.** 30 pages.
+**P1.C8 Conditional distributions and conditional expectation.** 31 pages.
 
 - Sections:
   - 8.1 Conditional pmf given a discrete variable; conditional expectation E[Y | X = x] as a function of x.
@@ -1132,7 +1132,7 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Planned figures, exercise
 - Exercises: ★ conditional pmfs and densities. ★★ the tower rule on examples; the expected number of tosses until two heads in a row by conditioning. ★★★ the conditional variance formula; Wald's identity. ★★★★ the Borel-Kolmogorov paradox: conditioning on a great circle depends on how it is approached (Kolmogorov, *Grundbegriffe*, 1933, chapter V). (Compute) estimate E[Y | X = x] by binning simulated data. (Lean) the tower rule from `MeasureTheory.integral_condExp`.
 - Lean: module `Math3/P1/Ch08ConditionalExpectation.lean`. D7 applies in the cases: the book's `Math3.P1.condExpDiscrete` and `Math3.P1.condExpDensity`, functions of x, bridged to `MeasureTheory.condExp` with respect to the σ-algebra of X (`ProbabilityTheory.condExp_ae_eq_integral_condDistrib` gives the form through `ProbabilityTheory.condDistrib`). Mathlib names: `MeasureTheory.condExp`, `MeasureTheory.integral_condExp` (tower rule), `MeasureTheory.condExp_condExp_of_le`, `MeasureTheory.condExp_indep_eq`, `ProbabilityTheory.condDistrib`, `ProbabilityTheory.condExp_ae_eq_integral_condDistrib`, `ProbabilityTheory.condVar`. Wald's identity is proved in `Math3.P1` for the case of a count independent of the terms.
 
-**P1.C9 Generating functions and transforms.** 26 pages.
+**P1.C9 Generating functions and transforms.** 25 pages.
 
 - Sections:
   - 9.1 Probability generating functions of variables in ℕ (D1, chapter 7, now with a radius of convergence from N1).
@@ -1195,7 +1195,7 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Planned figures, exercise
 - Algorithms: `examples/P1/markov/`: simulation of a finite chain, the empirical occupation against the stationary law, and power iteration for PageRank (`alg:markov-simulate`, `alg:power-iteration`).
 - Lean: module `Math3/P1/Ch12MarkovChains.lean`. D7 applies: the book's finite chain is `Math3.P1.FiniteChain S` with a transition function `P : S → S → ℝ` with nonnegative entries and row sums 1, and the law of the path is built from it; the theorems of the chapter are proved for this model with finite sums. Bridges: to `Matrix.rowStochastic` through `Matrix.mem_rowStochastic_iff_sum`, to Mathlib's irreducibility `Matrix.IsIrreducible` and primitivity `Matrix.IsPrimitive`, and to Markov kernels `ProbabilityTheory.IsMarkovKernel` with `ProbabilityTheory.Kernel.Invariant` for stationary laws and `ProbabilityTheory.Kernel.IsReversible` for detailed balance. Mathlib has no Markov chain convergence theorem in this search: `thm:stationary-exists-unique` and `thm:markov-convergence` are proved in `Math3.P1` (targets; the coupling proof is in reach for finite chains), else `def StationaryExistsUnique : Prop` and `def MarkovConvergence : Prop`. `thm:polya-recurrence` is `def PolyaRecurrence : Prop` with the proof in the text; the one dimensional case is a target.
 
-**P1.C13 Simulation.** 28 pages.
+**P1.C13 Simulation.** 30 pages.
 
 - Sections:
   - 13.1 Pseudorandom numbers: what a generator is and what it is not; the generators of Go's `math/rand/v2` (PCG and ChaCha8), seeds and reproducibility.
@@ -1211,6 +1211,8 @@ Budget change (2026-12-21, tamnd/math3-handbook#2507). Planned figures, exercise
 - Exercises: ★ inverse transforms for given laws. ★★ the acceptance rate of a rejection sampler; the alias table for a small law by hand. ★★★ the correctness of rejection sampling; Box-Muller in full with the change of variables (Link to N2, section 9; optional). ★★★★ the defect of RANDU: the triples lie on 15 planes (Marsaglia, 1968). (Compute) all the samplers of the chapter with tests against the true laws. (Lean) the correctness of the inverse transform for a distribution function with a continuous inverse.
 - Algorithms: `examples/P1/sampling/`: inverse transform, alias method, rejection, Box-Muller and Metropolis, each with a test (`alg:inverse-transform`, `alg:alias-method`, `alg:rejection`, `alg:box-muller`, `alg:metropolis`); `examples/P1/randu/` (`alg:randu`).
 - Lean: module `Math3/P1/Ch13Simulation.lean`. Mathlib has no sampling algorithms in this search. `thm:inverse-transform` is proved in `Math3.P1` from `ProbabilityTheory.cdf` and the quantile of chapter 3 (target). `thm:rejection-correct` is proved in `Math3.P1` for laws with densities (target), else `def RejectionSamplingCorrect : Prop`. `thm:box-muller` uses `integral_comp_polarCoord_symm` and the Gaussian measure (target), else `def BoxMuller : Prop`. `thm:monte-carlo-error` is a corollary of `thm:clt`. `thm:metropolis-stationary` is detailed balance for the book's `FiniteChain`, proved in `Math3.P1`.
+
+Budget change (2026-12-21, tamnd/math3-handbook#2507). Planned figures, exercises and proofs exceed the first estimate; trims done in tamnd/math3-handbook#2516, #2649 and #2650. After the trims Chapter 7 takes about 34.8 bare pages, Chapter 8 about 32.9 and Chapter 13 about 32.0, and the rest is definitions, proofs, worked examples, figures and code. Chapter 7 goes from 32 to 33 pages, Chapter 8 from 30 to 31 and Chapter 13 from 28 to 30, so that each is within 8 percent of its budget. Chapter 9 (24.4 bare pages) goes from 26 to 25, and the other three pages come from the room of the volume. The sum of the chapter budgets goes from 394 to 397, and the volume budget stays 450.
 
 ## 7. The order of writing
 
