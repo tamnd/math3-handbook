@@ -4,7 +4,7 @@ title: "Link: characteristic functions in P3"
 
 This section compares the chapter with the characteristic functions of P3. The later chapters do not depend on it.
 
-## Characteristic functions and densities {#sec:ftr-link-p3 link=P3}
+## Characteristic functions and densities {#sec:ftr-p3-link link=P3}
 
 P3 Chapter 6 attached to a law $\mu$ on $\mathbb{R}$ its characteristic function $\varphi(t) = \int e^{itx} \, d\mu(x)$ (@def:chf-characteristic). If $\mu$ has the density $f$, then $\varphi(t) = \int f(x) e^{itx} \, dx$, and comparison with @eq:ftr-transform gives
 $$ \varphi(t) = \hat f\Big( {-\frac{t}{2\pi}} \Big) , \qquad \hat f(\xi) = \varphi(-2\pi \xi) . $$ {#eq:ftr-chf}

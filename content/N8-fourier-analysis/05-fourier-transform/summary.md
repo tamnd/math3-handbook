@@ -17,4 +17,4 @@ title: Summary
 | --- | --- | --- |
 | $\hat f(\xi)$ | the Fourier transform of f in L^1(R^n), the integral of f(x) e^{-2 pi i x.xi} dx | @sec:ftr-examples |
 | $\mathcal{S}(\mathbb{R}^n)$ | the Schwartz space of rapidly decreasing smooth functions on R^n | @sec:ftr-schwartz |
-| $\check g$ | the inverse Fourier transform of g, the integral of g(xi) e^{2 pi i x.xi} d xi | @sec:ftr-inversion |
+| $\check{f}$ | the inverse Fourier transform of f, the integral of f(xi) e^{2 pi i x.xi} d xi | @sec:ftr-inversion |

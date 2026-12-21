@@ -7944,7 +7944,7 @@ symbols:
     concept: schwartz-space
     volume: N8
   - latex: '\check{f}'
-    meaning: the inverse Fourier transform of g, the integral of g(xi) e^{2 pi i x.xi} d xi, as \check g
+    meaning: the inverse Fourier transform of f, the integral of f(xi) e^{2 pi i x.xi} d xi
     concept: fourier-inversion-formula
     volume: N8
   # A7 Commutative Algebra, Chapter 1
