@@ -53,7 +53,6 @@ def near(t, a, w):
     return min(abs(t - a), 2 * math.pi - abs(t - a)) < w
 
 
-
 def back(ax, u, v):
     """True for a face of the torus whose outer normal at (u, v) points well away from the eye: it is hidden."""
     n = np.array([math.cos(v) * math.cos(u), math.cos(v) * math.sin(u), math.sin(v)])

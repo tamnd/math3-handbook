@@ -5,7 +5,8 @@ opposite sides glued, for t in [0, 3], [0, 10] and [0, 40]. The image of gamma(t
 on S^1 x S^1 is the same picture. As t grows, the pieces fill the square more and more densely.
 
 The program checks the density: for t in [0, 40] each of the 100 cells of a 10 x 10 grid meets the curve, and for
-t in [0, 3] some cell does not.
+t in [0, 3] some cell does not. The drawn pieces are the exact segments between the times where t or sqrt(2) t
+is an integer; the program checks that they lie in the square and have the slope sqrt(2).
 """
 
 import math

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.2pt" height="122.75pt" viewBox="0 0 369.2 122.75">
 <!-- figure g4-sie-dense-line from figs/G4/g4-sie-dense-line.py, function dense_line; fig:sie-dense-line -->
-<metadata id="m3-figure">{"name": "g4-sie-dense-line", "source": "figs/G4/g4-sie-dense-line.py", "function": "dense_line", "labels": ["fig:sie-dense-line"], "sha256": "e5c93b787bfbff453c06395941502e2a0218fa42c12b083dc327fa908f9bcd8b", "alt": "Three unit squares in a row. Each contains parallel segments of one slope, the pieces of one line wound around the torus. The first square has a few segments, the second more, and the third so many that they almost fill it."}</metadata>
+<metadata id="m3-figure">{"name": "g4-sie-dense-line", "source": "figs/G4/g4-sie-dense-line.py", "function": "dense_line", "labels": ["fig:sie-dense-line"], "sha256": "b3276dade0c9918e8e3fb4dc976aefb41a409c03482857188a6499b13b2df429", "alt": "Three unit squares in a row. Each contains parallel segments of one slope, the pieces of one line wound around the torus. The first square has a few segments, the second more, and the third so many that they almost fill it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

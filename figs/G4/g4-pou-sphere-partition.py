@@ -53,7 +53,8 @@ def mix(name, v, shade):
 
 
 def faces(scene, f, name):
-    """The faces of the grid S, each filled with the colour of f at its centre, in the depth order of the scene."""
+    """The faces of the grid S on the near side of the sphere (the far ones are hidden), each filled with the colour
+    of f at its centre, in the depth order of the scene."""
     for i in range(S.shape[0] - 1):
         for j in range(S.shape[1] - 1):
             q = np.array([S[i, j], S[i + 1, j], S[i + 1, j + 1], S[i, j + 1]])
@@ -75,7 +76,6 @@ ALT = ("Two spheres. On the left the sphere is white on a cap about the south po
        "minus one half, shades to full colour between that circle and the equator, and is fully coloured on the "
        "upper hemisphere. On the right the colours are reversed: full colour on the lower cap and white on the "
        "upper hemisphere. The poles N and S are marked on both.")
-
 
 
 def front(scene, pts):

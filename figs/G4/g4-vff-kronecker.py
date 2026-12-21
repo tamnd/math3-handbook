@@ -36,10 +36,10 @@ ALT = ("Two doughnuts. On the left, one closed curve winds three times around th
        "surface.")
 
 
-
 def back(ax, i, j):
     """True for the face (i, j) of T whose outer normal points well away from the eye: it is hidden."""
-    u, v = (i + 0.5) * 2 * math.pi / 48, (j + 0.5) * 2 * math.pi / 24
+    nu, nv = T.shape[0] - 1, T.shape[1] - 1
+    u, v = (i + 0.5) * 2 * math.pi / nu, (j + 0.5) * 2 * math.pi / nv
     n = np.array([math.cos(v) * math.cos(u), math.cos(v) * math.sin(u), math.sin(v)])
     return float(n @ ax.camera.eye) < -0.2
 

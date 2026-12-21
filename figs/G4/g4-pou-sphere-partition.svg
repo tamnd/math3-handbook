@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.58pt" height="175.32pt" viewBox="0 0 319.58 175.32">
 <!-- figure g4-pou-sphere-partition from figs/G4/g4-pou-sphere-partition.py, function sphere_partition; fig:pou-sphere-partition -->
-<metadata id="m3-figure">{"name": "g4-pou-sphere-partition", "source": "figs/G4/g4-pou-sphere-partition.py", "function": "sphere_partition", "labels": ["fig:pou-sphere-partition"], "sha256": "7bdf519dbe184ce2b244f64b4adb35d17ccd6c4a01dcc69d2d7a29b0bace0342", "alt": "Two spheres. On the left the sphere is white on a cap about the south pole, below the circle at height minus one half, shades to full colour between that circle and the equator, and is fully coloured on the upper hemisphere. On the right the colours are reversed: full colour on the lower cap and white on the upper hemisphere. The poles N and S are marked on both."}</metadata>
+<metadata id="m3-figure">{"name": "g4-pou-sphere-partition", "source": "figs/G4/g4-pou-sphere-partition.py", "function": "sphere_partition", "labels": ["fig:pou-sphere-partition"], "sha256": "c6859ee5059a6f6b96e23fc3c7cf7e487289e57d8047a47bd54e2b143d4341af", "alt": "Two spheres. On the left the sphere is white on a cap about the south pole, below the circle at height minus one half, shades to full colour between that circle and the equator, and is fully coloured on the upper hemisphere. On the right the colours are reversed: full colour on the lower cap and white on the upper hemisphere. The poles N and S are marked on both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
