@@ -1723,6 +1723,8 @@ symbols:
         meaning: hard thresholding H_lambda(v), equal to v when |v| > lambda and to 0 otherwise
       - scope: C5/04-ridge-lasso
         meaning: the hat matrix H_lambda = X (X^T X + lambda I)^{-1} X^T of ridge regression
+      - scope: N8
+        meaning: the heat kernel on the circle H_t, the sum over n of e^{-n^2 t} e^{in theta}
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -2076,6 +2078,8 @@ symbols:
         meaning: the k by k symmetric tridiagonal Lanczos matrix T_k with the alpha_j on the diagonal and the beta_j beside it
       - scope: C3/11-gmres
         meaning: the k by k tridiagonal matrix T_k of the Lanczos process or of the Lanczos biorthogonalization
+      - scope: N8
+        meaning: the de la Vallee Poussin kernel T_N = 2F_{2N+1} - F_N
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -6600,6 +6604,9 @@ symbols:
     meaning: the active set of a feasible point x, the indices i with g_i(x) = 0
     concept: active-constraint
     volume: C4
+    local:
+      - scope: N8
+        meaning: the signed area of a closed curve z(theta) = x + iy, half the integral of x y' - y x'
   - latex: '\mathcal{L}(.)'
     meaning: the Lagrange function of a problem with constraints, L(x, lambda, nu) = f(x) + sum of lambda_i g_i(x) + sum of nu_j h_j(x)
     concept: lagrange-function
