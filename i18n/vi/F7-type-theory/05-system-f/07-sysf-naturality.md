@@ -1,5 +1,5 @@
 ---
-title: "Liên hệ: tính tự nhiên"
+title: "Liên kết: tính tự nhiên"
 source: content/F7-type-theory/05-system-f/07-sysf-naturality.md
 source_hash: "39bb212d"
 translator: agent

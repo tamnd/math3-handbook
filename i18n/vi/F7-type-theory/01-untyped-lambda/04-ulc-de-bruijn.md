@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Tên của các biến ràng buộc gây ra toàn bộ công việc của hai mục trước: tương đương α, phép đổi tên, và quy ước che giấu cả hai. De Bruijn đã bỏ các tên đi. Một biến ràng buộc được viết là một số cho biết $\lambda$ nào ràng buộc nó. Khi đó các hạng thức tương đương α là trùng nhau, và phép thế không cần đổi tên. Mọi chương trình của tập sách này, và hạt nhân của Lean, lưu các hạng thức theo cách này.
+Tên của các biến ràng buộc gây ra toàn bộ công việc của hai mục trước: tương đương α, phép đổi tên, và quy ước che giấu cả hai. De Bruijn đã bỏ các tên đi. Một biến ràng buộc được viết là một số cho biết $\lambda$ nào ràng buộc nó. Khi đó các hạng thức tương đương α là trùng nhau, và phép thế không cần đổi tên. Mọi chương trình của tập sách này, và nhân kiểm tra của Lean, lưu các hạng thức theo cách này.
 
 ## Chỉ số
 
@@ -230,7 +230,7 @@ $$ \ulcorner \lambda x.P \urcorner_\Gamma = \lambda.\ulcorner P \urcorner_{\Gamm
 và tương tự cho $\lambda y.Q$. Vậy các phép dịch bằng nhau khi và chỉ khi $\ulcorner P\{z/x\} \urcorner_{\Gamma, z} = \ulcorner Q\{z/y\} \urcorner_{\Gamma, z}$, điều mà theo giả thiết quy nạp đúng khi và chỉ khi $P\{z/x\} =_\alpha Q\{z/y\}$, tức là, theo điều kiện 3 của @def:ulc-alpha, khi và chỉ khi $\lambda x.P =_\alpha \lambda y.Q$.
 :::
 
-Phép thử `TestSubstNamedAgrees` kiểm tra phần 2 của @thm:ulc-de-bruijn với mọi hạng thức $M$ có kích thước tới $5$ với các biến tự do trong số $x$ và $y$, với bốn cách chọn $N$. De Bruijn đã viết ra các chỉ số cho Automath, một trong những bộ kiểm tra chứng minh đầu tiên [@debruijn1972], cũng là de Bruijn của [[de-bruijn-criterion|tiêu chuẩn de Bruijn]] trong F4. Hạt nhân của Lean (@def:tac-proof-kernel) lưu một biến ràng buộc là `bvar i`, với chỉ số $i$ của mục này, và một biến tự do là `fvar` với một tên duy nhất. Cách trộn chỉ số cho các biến ràng buộc với tên cho các biến tự do này được gọi là locally nameless.
+Phép thử `TestSubstNamedAgrees` kiểm tra phần 2 của @thm:ulc-de-bruijn với mọi hạng thức $M$ có kích thước tới $5$ với các biến tự do trong số $x$ và $y$, với bốn cách chọn $N$. De Bruijn đã viết ra các chỉ số cho Automath, một trong những bộ kiểm tra chứng minh đầu tiên [@debruijn1972], cũng là de Bruijn của [[de-bruijn-criterion|tiêu chuẩn de Bruijn]] trong F4. Nhân kiểm tra của Lean (@def:tac-proof-kernel) lưu một biến ràng buộc là `bvar i`, với chỉ số $i$ của mục này, và một biến tự do là `fvar` với một tên duy nhất. Cách trộn chỉ số cho các biến ràng buộc với tên cho các biến tự do này được gọi là locally nameless.
 
 ```lean
 import Lean

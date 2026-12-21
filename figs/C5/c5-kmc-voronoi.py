@@ -47,7 +47,7 @@ def voronoi(c):
         mark(c, x, j, s=0.045, r=1.3)
     for j, (m, q) in enumerate(zip(C, MEANS)):
         c.point(tuple(m), color="ink", r=2.2)
-        c.label(tuple(m), rf"c_{j + 1}", pos="below right" if j < 2 else "above right", halo=True)
+        c.label(tuple(m), rf"c_{j + 1}", pos="below left" if j < 2 else "above right", halo=True)
         x, y = q
         d = 0.07
         c.polygon([(x - d, y - d), (x + d, y - d), (x + d, y + d), (x - d, y + d)], color="ink", width=0.6)

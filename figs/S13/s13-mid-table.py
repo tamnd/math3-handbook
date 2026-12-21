@@ -15,5 +15,5 @@ def tab(c):
     rows = [[r"\text{goals}", r"\text{matches}", r"\text{goals} \times \text{matches}"]]
     rows += [[str(v), str(k), str(v * k)] for v, k in GOALS.items()]
     rows += [[r"\text{total}", str(sum(GOALS.values())), str(sum(v * k for v, k in GOALS.items()))]]
-    table(c, rows, at=(2.3, 1.6), cw=0.95, rh=0.22, first=0.6, size="scriptsize", top=True,
+    table(c, rows, at=(2.3, 1.6), cw=1.1, rh=0.22, first=0.6, size="scriptsize", top=True,
           shade={(6, 1), (6, 2)})

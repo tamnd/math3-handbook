@@ -36,4 +36,4 @@ def spline_basis(c):
         col = "series1" if j % 2 == 0 else "series2"
         c.curve(list(zip(X, 100 * B[:, j])), color=col, width=1.0)
         top = 100 * B[:, j].max()
-        c.label((PEAK[j], top), rf"B_{{{j}}}", pos="above", color=col, size="scriptsize")
+        c.label((PEAK[j], top), rf"B_{{{j}}}", pos={0: "above right", 6: "above left"}.get(j, "above"), color=col, size="scriptsize")

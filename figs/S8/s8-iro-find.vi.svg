@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.65pt" height="123.21pt" viewBox="0 0 364.65 123.21">
 <!-- figure s8-iro-find from figs/S8/s8-iro-rules.py, function find; fig:iro-find -->
-<metadata id="m3-figure">{"name": "s8-iro-find", "source": "figs/S8/s8-iro-rules.py", "function": "find", "labels": ["fig:iro-find"], "sha256": "2427a4ea9e234507439c725e1a1c5d62eaf9269b2e81b70311eca2a912a7a67c"}</metadata>
+<metadata id="m3-figure">{"name": "s8-iro-find", "source": "figs/S8/s8-iro-rules.py", "function": "find", "labels": ["fig:iro-find"], "sha256": "75ce50199826931c3e4b063565228c832bd7201d30dc1d1694e919740008a8b5"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -75,8 +75,8 @@ def game(c):
     ch.rule(f, 0, 6)
     ch.dots([(0, 3), (4, 15)], r=2.4)
     ch.guide(4, 15, dash="dashed", color="ink")
-    c.label(ch.P(0, 3), "3", pos="right", size="normalsize", color="accent", gap=4)
-    c.label(ch.P(4, 15), "(4, 15)", pos="right", size="normalsize", color="accent", gap=4)
+    c.label(ch.P(0, 3), "3", pos="below right", size="normalsize", color="accent", gap=4)
+    c.label(ch.P(4, 15), "(4, 15)", pos="below right", size="normalsize", color="accent", gap=4)
 
 
 @figure("s8-drw-practice", size=(FULL, 2.7), panels=2)

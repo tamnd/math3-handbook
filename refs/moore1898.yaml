@@ -1,0 +1,12 @@
+key: moore1898
+type: article
+authors: [E. H. Moore]
+title: "An universal invariant for finite groups of linear substitutions: with application in the theory of the canonical form of a linear substitution of finite period"
+journal: Mathematische Annalen
+volume: 50
+number: 2-3
+year: 1898
+pages: 213-219
+doi: 10.1007/BF01448062
+open: false
+note: Shows that a finite group of linear substitutions keeps a positive definite Hermitian form, and applies this to the canonical form of a substitution of finite period.

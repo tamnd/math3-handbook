@@ -27,8 +27,12 @@ check("white beads in 40", sum(kind(m) == "W" for m in range(1, 41)), 13)
 @figure("s8-nxt-opening", size=(FULL, 0.75))
 def opening(c):
     kid(c)
-    pts = beads(c, "".join(kind(m) for m in range(1, 12)) + "?")
-    c.segment((pts[-1][0] + 0.45, 0), (pts[-1][0] + 1.4, 0), color="muted", width=0.6, dash="dashed")
+    # the string stops at the ring of the empty place, so it does not run through the "?"
+    q = bead_places(12)[-1][0]
+    c.segment((-0.45, 0), (q - 0.24, 0), color="muted", width=0.6)
+    c.segment((q + 0.24, 0), (q + 0.45, 0), color="muted", width=0.6)
+    beads(c, "".join(kind(m) for m in range(1, 12)) + "?", string=False)
+    c.segment((q + 0.45, 0), (q + 1.4, 0), color="muted", width=0.6, dash="dashed")
 
 
 @figure("s8-nxt-core", size=(FULL, 1.0))

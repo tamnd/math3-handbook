@@ -31,7 +31,8 @@ ALT = ("A scatter plot of residuals from -13.6 to 16.9 up against fitted values 
 @figure("c5-linm-residuals", size=(WIDE, 2.4), aspect="auto", alt=ALT)
 def residuals(c):
     c.axes(0, 35, -15, 18, xlabel=r"\hat y_i", ylabel=r"r_i",
-           xticks=[10, 20, 30], yticks=[-10, 10], origin=(0, 0), zero="0", over=1.2)
+           xticks=[10, 20, 30], yticks=[-10, 0, 10], origin=(0, -15), zero="", over=1.2)
+    c.segment((0, 0), (35, 0), color="muted", width=0.5)
     for f, r in zip(F, R1):
         c.point((f, r), color="muted", r=0.9)
     c.curve([(f, r) for f, r in zip(FH, CH) if r < 17.5], color="accent")

@@ -34,7 +34,8 @@ def tally_graph(c):
         x = gap + i * (w + gap)
         c.polygon([(x, 0), (x + w, 0), (x + w, n * uy), (x, n * uy)], color="ink", width=0.5, fill=FILL["blue"])
         c.label((x + w / 2, 0), str(i + 1), pos="below", size="footnotesize", gap=2)
-        c.label((x + w / 2, n * uy), str(n), pos="below", size="scriptsize", gap=1.5)
+        # the count sits in the middle of its bar, clear of the dashed line at 10
+        c.label((x + w / 2, n * uy / 2), str(n), pos="center", size="scriptsize")
     c.path([(0, 10 * uy), (right, 10 * uy)], color="series5", width=0.9, dash="dashed")
     c.text((right, 10 * uy), "10", pos="right", size="footnotesize", color="series5")
     c.text((right / 2, -0.3), "the number on the die", pos="below", size="footnotesize")

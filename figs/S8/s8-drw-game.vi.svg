@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="254.14pt" height="180.59pt" viewBox="0 0 254.14 180.59">
 <!-- figure s8-drw-game from figs/S8/s8-drw-reading.py, function game; fig:drw-game -->
-<metadata id="m3-figure">{"name": "s8-drw-game", "source": "figs/S8/s8-drw-reading.py", "function": "game", "labels": ["fig:drw-game"], "sha256": "a49e617e3bf7ca52c1b32af8febfaca1c0f6e679d0f5b9751b2f51a53a6fd690"}</metadata>
+<metadata id="m3-figure">{"name": "s8-drw-game", "source": "figs/S8/s8-drw-reading.py", "function": "game", "labels": ["fig:drw-game"], "sha256": "c183082a95024c878fa87f722f5f43a8344a4868c8b2762fa76f9387a44f1d4a"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -150,16 +150,16 @@
 <use xlink:href="#glyph-0-7" x="8.44" y="175.27"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-0" x="20.595" y="149.34"/>
+<use xlink:href="#glyph-1-0" x="19.436" y="156.903"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-1" x="162.246" y="64.054"/>
-<use xlink:href="#glyph-1-2" x="165.781" y="64.054"/>
-<use xlink:href="#glyph-1-3" x="170.398" y="64.054"/>
+<use xlink:href="#glyph-1-1" x="161.088" y="73.115"/>
+<use xlink:href="#glyph-1-2" x="164.623" y="73.115"/>
+<use xlink:href="#glyph-1-3" x="169.24" y="73.115"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-4" x="174.231" y="64.054"/>
-<use xlink:href="#glyph-1-5" x="178.848" y="64.054"/>
-<use xlink:href="#glyph-1-6" x="183.465" y="64.054"/>
+<use xlink:href="#glyph-1-4" x="173.073" y="73.115"/>
+<use xlink:href="#glyph-1-5" x="177.69" y="73.115"/>
+<use xlink:href="#glyph-1-6" x="182.307" y="73.115"/>
 </g>
 </svg>

@@ -25,4 +25,4 @@ def check(c):
                   color="ink", width=0.6)
         c.path([P((x - 0.38, p)), P((x + 0.38, p))], color="ink", width=1.0, dash="dashed")
         c.label(P((x, 0)), str(h), pos="below", size="scriptsize", gap=2)
-        c.label(P((x + 0.27, r)), nf(r), pos="right", size="scriptsize", gap=1)
+        c.label(P((x, max(r, p))), nf(r), pos="above", size="scriptsize", gap=3)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.24pt" height="150.81pt" viewBox="0 0 276.24 150.81">
 <!-- figure c5-linm-spline-basis from figs/C5/c5-linm-spline-basis.py, function spline_basis; fig:linm-spline-basis -->
-<metadata id="m3-figure">{"name": "c5-linm-spline-basis", "source": "figs/C5/c5-linm-spline-basis.py", "function": "spline_basis", "labels": ["fig:linm-spline-basis"], "sha256": "aab22bd5219fbf8845c18d8917a0510d233b30a6266f32b91d66905131c91c31", "alt": "A plot of seven bell-shaped and corner curves over horsepower from 46 to 230, with values from 0 to 1. Dashed vertical lines mark the knots 46, 75, 93, 125 and 230. The first curve starts at 1 at the left end and the last ends at 1 at the right end; each of the other curves rises from 0 and falls back to 0 over at most four intervals between knots. At every point the seven heights add up to 1."}</metadata>
+<metadata id="m3-figure">{"name": "c5-linm-spline-basis", "source": "figs/C5/c5-linm-spline-basis.py", "function": "spline_basis", "labels": ["fig:linm-spline-basis"], "sha256": "f195bc0424f5f45d6827d2817c77a223a5de150ec20caefe83679e98391f88ee", "alt": "A plot of seven bell-shaped and corner curves over horsepower from 46 to 230, with values from 0 to 1. Dashed vertical lines mark the knots 46, 75, 93, 125 and 230. The first curve starts at 1 at the left end and the last ends at 1 at the right end; each of the other curves rises from 0 and falls back to 0 over at most four intervals between knots. At every point the seven heights add up to 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -179,10 +179,10 @@
 <use xlink:href="#glyph-1-6" x="8.922" y="27.318"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-0" x="20.109" y="19.534"/>
+<use xlink:href="#glyph-2-0" x="26.682" y="20.184"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-3-0" x="24.017" y="20.994"/>
+<use xlink:href="#glyph-3-0" x="30.59" y="21.644"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-2-0" x="33.197" y="70.118"/>
@@ -215,9 +215,9 @@
 <use xlink:href="#glyph-3-5" x="181.504" y="76.99"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-0" x="221.017" y="19.529"/>
+<use xlink:href="#glyph-2-0" x="214.415" y="20.179"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-3-6" x="224.925" y="20.989"/>
+<use xlink:href="#glyph-3-6" x="218.324" y="21.639"/>
 </g>
 </svg>

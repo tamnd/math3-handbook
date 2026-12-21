@@ -27,8 +27,9 @@ ALT = ("A scatter plot of simulated data with x from 0 to 10 across and y from -
 
 @figure("c5-linm-robust", size=(WIDE, 2.3), aspect="auto", alt=ALT)
 def robust(c):
-    c.axes(0, 10.5, -2, 8, xlabel=r"x", ylabel=r"y", xticks=[2, 4, 6, 8, 10], yticks=[2, 4, 6],
-           origin=(0, 0), zero="0", over=0.4)
+    c.axes(0, 10.5, -2, 8, xlabel=r"x", ylabel=r"y", xticks=[2, 4, 6, 8, 10], yticks=[0, 2, 4, 6],
+           origin=(0, -2), zero="", over=0.4)
+    c.segment((0, 0), (10.5, 0), color="muted", width=0.5)
     for x, y in zip(X[:35], Y[:35]):
         c.point((x, y), color="muted", r=1.1)
     for x, y in zip(X[35:], Y[35:]):

@@ -25,12 +25,15 @@ R = 1.2
 def clock(c):
     kid(c)
     t = np.radians(np.linspace(90 - 270, 90, 90))
-    c.polygon([(0, 0)] + [(R * math.cos(x), R * math.sin(x)) for x in t], color="ink", width=0.0, fill=SHADE)
+    c.polygon([(0, 0)] + [(R * math.cos(x), R * math.sin(x)) for x in t], color=None, fill=SHADE)
     c.circle((0, 0), R, color="ink", width=1.2)
     for h in range(12):
         a = math.radians(90 - 30 * h)
         r0 = R * (0.82 if h % 3 == 0 else 0.88)
         c.segment((r0 * math.cos(a), r0 * math.sin(a)), (R * math.cos(a), R * math.sin(a)), color="ink", width=0.8)
+    # 12 and 9 lie on the edges of the shaded part; they move a little into the white quarter, clear of the edge.
+    shift = {0: (-0.13, 0.0), 9: (0.0, 0.1)}
     for h, lab in ((0, "12"), (3, "3"), (6, "6"), (9, "9")):
         a = math.radians(90 - 30 * h)
-        c.label((0.62 * R * math.cos(a), 0.62 * R * math.sin(a)), lab, pos="center")
+        dx, dy = shift.get(h, (0.0, 0.0))
+        c.label((0.62 * R * math.cos(a) + dx, 0.62 * R * math.sin(a) + dy), lab, pos="center")
