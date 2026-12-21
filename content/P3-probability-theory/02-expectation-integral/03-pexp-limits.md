@@ -2,7 +2,7 @@
 title: Limits and expectations
 ---
 
-The opening example had $X_n \to 0$ almost surely and $\mathbb{E}[X_n] = 1$ for each $n$. A simulation with many paths shows both facts at once, and it also shows a third fact: the means converge, but to $1$ and not to the mean $0$ of the limit. In the limit, mass is lost, and no mass is gained.
+The opening example had $X_n \to 0$ almost surely and $\mathbb{E}[X_n] = 1$ for each $n$. A simulation with many paths shows both facts and a third: the means converge, but to $1$ and not to the mean $0$ of the limit. In the limit, mass is lost, and no mass is gained.
 
 ::: example ex:pexp-spike-paths (The spikes on many paths)
 Draw $20\,000$ values of $U$, with seed $20$, and look at the spike $X_n = n \, \mathbf{1}\{U < 1/n\}$ on each path. The table gives the fraction of paths with $X_n > \frac12$, the sample mean of $X_n$, and the fraction of paths with $X_k = 0$ for each $k$ from $n$ to $4n$.
@@ -18,15 +18,15 @@ The first column falls like $1/n$, and the last column rises to $1$, so almost e
 
 ## The three convergence theorems
 
-N6 proves three theorems that exchange a limit and an integral. On a probability space they read as follows. Let $X_1, X_2, \ldots$ and $X$ be random variables.
+N6 proves three theorems that exchange a limit and an integral. For random variables $X_1, X_2, \ldots$ and $X$ they read as follows.
 
 - Monotone convergence (@thm:mct-monotone). If $0 \le X_1 \le X_2 \le \cdots$ and $X_n \to X$ almost surely, then $\mathbb{E}[X_n] \to \mathbb{E}[X]$ in $[0, \infty]$.
 - Fatou's lemma (@thm:mct-fatou). If $X_n \ge 0$, then $\mathbb{E}[\liminf_n X_n] \le \liminf_n \mathbb{E}[X_n]$.
 - Dominated convergence (@thm:mct-dominated). If $X_n \to X$ almost surely and $|X_n| \le Y$ for each $n$ with $\mathbb{E}[Y] < \infty$, then $\mathbb{E}|X_n - X| \to 0$, and so $\mathbb{E}[X_n] \to \mathbb{E}[X]$.
 
-Fatou's lemma explains the third fact of @ex:pexp-spike-paths. For $X_n \ge 0$ with $X_n \to X$ almost surely, the mean of the limit is at most the lower limit of the means. Mass can escape in the limit, and it cannot appear. The spikes have no dominating $Y$ with a finite mean: the smallest candidate is $\sup_n X_n$, and it is about $1/U$, with $\mathbb{E}[1/U] = \infty$.
+Fatou's lemma explains the third fact of @ex:pexp-spike-paths: mass can escape in the limit, and it cannot appear. The spikes have no dominating $Y$ with a finite mean: the smallest candidate is $\sup_n X_n$, and it is about $1/U$, with $\mathbb{E}[1/U] = \infty$.
 
-Monotone convergence gives the expectation of a series of nonnegative terms, $\mathbb{E}\big[\sum_n X_n\big] = \sum_n \mathbb{E}[X_n]$ (N6, @prop:mct-series). With it we can prove a strong form of Wald's identity of P1 (@thm:wald-identity). The new form needs no moment of $N$, and the terms need not be independent of $N$, only of the event that they are used.
+Monotone convergence gives the expectation of a series of nonnegative terms, $\mathbb{E}\big[\sum_n X_n\big] = \sum_n \mathbb{E}[X_n]$ (N6, @prop:mct-series). With it we prove a strong form of Wald's identity of P1 (@thm:wald-identity) that needs no moment of $N$. The terms need not be independent of $N$, only of the event that they are used.
 
 ::: proposition prop:pexp-random-sum (Wald's identity for nonnegative terms)
 Let $X_1, X_2, \ldots \ge 0$ be random variables with one common mean $\mu \in [0, \infty]$, and let $N$ be a random variable with values in $\{0, 1, 2, \ldots\}$. Suppose that for each $i \ge 1$, $X_i$ is independent of the event $\{N \ge i\}$. Then
@@ -40,11 +40,11 @@ $$ \mathbb{E}\Big[\sum_{i=1}^N X_i\Big] = \sum_{i \ge 1} \mathbb{E}\big[X_i \mat
 where the last step is the tail formula for a variable with integer values (@prop:tail-formula).
 :::
 
-The condition holds when $N$ is independent of the whole sequence, as in P1. It also holds when the $X_i$ are independent and the decision $N \ge i$, to use the term $X_i$, depends only on $X_1, \ldots, X_{i-1}$. Then $N$ is a stopping time, the subject of Chapter 10. For $N$ Poisson with mean $3$ and $X_i$ exponential with mean $1$, $200\,000$ runs with seed $6$ give the mean $2.9996$ of the random sum, and the exact value is $3$.
+The condition holds when $N$ is independent of the whole sequence, as in P1. It also holds when the $X_i$ are independent and the decision $N \ge i$, to use the term $X_i$, depends only on $X_1, \ldots, X_{i-1}$. Then $N$ is a stopping time (Chapter 10). For $N$ Poisson with mean $3$ and $X_i$ exponential with mean $1$, $200\,000$ runs with seed $6$ give the mean $2.9996$ of the random sum, and the exact value is $3$.
 
 ## How much mass escapes
 
-The spikes lose all of their mean in the limit. The next proposition measures the loss for each sequence. It splits $X_n$ at a level $K$ into a bounded part, which dominated convergence controls, and the part above $K$.
+The spikes lose all of their mean in the limit. The next proposition measures the loss for each sequence.
 
 ::: proposition prop:pexp-escape (The mass that escapes)
 Let $X_n \ge 0$ and $X_n \to X$ almost surely, with $\mathbb{E}[X] < \infty$. Then

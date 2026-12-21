@@ -1,20 +1,20 @@
 ---
 title: Ghi chú
 source: content/P3-probability-theory/02-expectation-integral/notes.md
-source_hash: "5106a090"
+source_hash: "88da9e6c"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Henri Lebesgue xây dựng tích phân của ông trong luận án năm 1902 và trong các bài giảng năm 1904 [@lebesgue1904], và ông chứng minh định lý hội tụ bị trội cho các dãy bị chặn. Năm 1906, Beppo Levi chứng minh rằng tích phân của một chuỗi các hàm không âm bằng chuỗi các tích phân [@levi1906], tức là định lý hội tụ đơn điệu. Cũng năm 1906, Pierre Fatou thêm bổ đề của ông, trong luận án về chuỗi Taylor. Năm 1907, Giuseppe Vitali tìm ra điều kiện liên tục tuyệt đối đều, dưới điều kiện đó giới hạn của các tích phân bằng tích phân của giới hạn. Charles de la Vallée Poussin đưa điều kiện này về dạng có một hàm $G$ trong bài báo dài năm 1915 của ông [@vallee1915].
+Henri Lebesgue xây dựng tích phân của ông trong luận án năm 1902 và trong các bài giảng năm 1904 [@lebesgue1904], và ông chứng minh định lý hội tụ bị trội cho các dãy bị chặn. Năm 1906, Beppo Levi chứng minh định lý hội tụ đơn điệu cho các chuỗi hàm không âm [@levi1906], và cũng năm đó Pierre Fatou thêm bổ đề của ông. Năm 1907, Giuseppe Vitali tìm ra điều kiện liên tục tuyệt đối đều, dưới điều kiện đó giới hạn của các tích phân bằng tích phân của giới hạn. Charles de la Vallée Poussin đưa điều kiện này về dạng có một hàm $G$ năm 1915 [@vallee1915].
 
-Aleksandr Lyapunov chứng minh bất đẳng thức giữa các mômen của @prop:pexp-lyapunov năm 1901, như một bước trong chứng minh của ông cho định lý giới hạn trung tâm với các mômen bậc lớn hơn $2$ [@lyapunov1901]. Năm 1933, Kolmogorov biến kỳ vọng thành tích phân Lebesgue theo xác suất [@kolmogorov1933], và từ đó các định lý hội tụ của lý thuyết độ đo trở thành các định lý của xác suất. Sơ đồ các kiểu hội tụ đã là nội dung chuẩn trong các sách của thập niên 1950. Henry Scheffé công bố bổ đề của ông năm 1947, cho các phân phối của thống kê [@scheffe1947]. Phép đổi xác suất bằng một hàm mật độ là định lý Radon-Nikodym của các năm 1913 và 1930, viết bằng ngôn ngữ xác suất. Phép nghiêng mũ bắt nguồn từ công trình của Esscher về bảo hiểm năm 1932 và từ các độ lệch lớn của Cramér năm 1938.
+Aleksandr Lyapunov chứng minh bất đẳng thức của @prop:pexp-lyapunov năm 1901, như một bước trong định lý giới hạn trung tâm của ông [@lyapunov1901]. Năm 1933, Kolmogorov biến kỳ vọng thành tích phân Lebesgue theo xác suất [@kolmogorov1933], và từ đó các định lý hội tụ của lý thuyết độ đo trở thành các định lý của xác suất. Henry Scheffé công bố bổ đề của ông năm 1947 [@scheffe1947]. Phép đổi xác suất bằng một hàm mật độ là định lý Radon-Nikodym của các năm 1913 và 1930. Phép nghiêng mũ bắt nguồn từ Esscher năm 1932 và Cramér năm 1938.
 
 ## Đi tiếp từ đây
 
-Chương 3 dùng công thức đổi biến trên các không gian tích để chứng minh rằng kỳ vọng của một tích các biến độc lập bằng tích các kỳ vọng. Chương 4 chứng minh luật mạnh với kỳ vọng hữu hạn, và tính khả tích đều của các trung bình mẫu trong @exr:pexp-ui-sums biến nó thành hội tụ trong $L^1$. Chương 5 nghiên cứu hội tụ theo phân phối, kiểu hội tụ yếu nhất của sơ đồ, và Chương 7 chứng minh định lý giới hạn trung tâm với điều kiện Lindeberg, một điều kiện khả tích đều cho các bình phương. Chương 8 dùng phép nghiêng mũ để chứng minh định lý Cramér. Chương 9 định nghĩa kỳ vọng có điều kiện bằng định lý Radon-Nikodym, và Chương 10 và Chương 11 dùng tính khả tích đều để quyết định khi nào một martingale hội tụ trong $L^1$ và khi nào phép dừng tùy chọn giữ nguyên kỳ vọng.
+Chương 3 dùng công thức đổi biến trên các không gian tích để chứng minh rằng kỳ vọng của một tích các biến độc lập bằng tích các kỳ vọng. Chương 4 chứng minh luật mạnh với kỳ vọng hữu hạn, và tính khả tích đều của các trung bình mẫu trong @exr:pexp-ui-sums biến nó thành hội tụ trong $L^1$. Chương 5 nghiên cứu hội tụ theo phân phối, và Chương 7 chứng minh định lý giới hạn trung tâm dưới điều kiện Lindeberg, một điều kiện khả tích đều cho các bình phương. Chương 8 dùng phép nghiêng mũ để chứng minh định lý Cramér. Chương 9 định nghĩa kỳ vọng có điều kiện bằng định lý Radon-Nikodym, và Chương 10 và Chương 11 dùng tính khả tích đều để quyết định khi nào một martingale hội tụ trong $L^1$ và khi nào phép dừng tùy chọn bảo toàn kỳ vọng.
 
 ## Sách khác
 

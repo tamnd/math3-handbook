@@ -1,12 +1,12 @@
 ---
 title: Giới hạn và kỳ vọng
 source: content/P3-probability-theory/02-expectation-integral/03-pexp-limits.md
-source_hash: "bb590b04"
+source_hash: "22e3db56"
 translator: agent
 reviewed_by: ""
 ---
 
-Ví dụ mở đầu có $X_n \to 0$ hầu chắc chắn và $\mathbb{E}[X_n] = 1$ với mỗi $n$. Một mô phỏng với nhiều quỹ đạo cho thấy cả hai điều đó cùng lúc, và nó còn cho thấy điều thứ ba: các kỳ vọng hội tụ, nhưng tới $1$ chứ không tới kỳ vọng $0$ của giới hạn. Trong giới hạn, khối lượng bị mất đi, và không có khối lượng nào được thêm vào.
+Ví dụ mở đầu có $X_n \to 0$ hầu chắc chắn và $\mathbb{E}[X_n] = 1$ với mỗi $n$. Một mô phỏng với nhiều quỹ đạo cho thấy cả hai điều đó và điều thứ ba: các kỳ vọng hội tụ, nhưng tới $1$ chứ không tới kỳ vọng $0$ của giới hạn. Trong giới hạn, khối lượng bị mất đi, và không có khối lượng nào được thêm vào.
 
 ::: example ex:pexp-spike-paths (Các gai trên nhiều quỹ đạo)
 Rút $20\,000$ giá trị của $U$, với hạt giống $20$, và xét gai $X_n = n \, \mathbf{1}\{U < 1/n\}$ trên mỗi quỹ đạo. Bảng sau cho tỉ lệ các quỹ đạo có $X_n > \frac12$, trung bình mẫu của $X_n$, và tỉ lệ các quỹ đạo có $X_k = 0$ với mọi $k$ từ $n$ đến $4n$.
@@ -22,15 +22,15 @@ Cột đầu giảm như $1/n$, và cột cuối tăng tới $1$, nên hầu h�
 
 ## Ba định lý hội tụ
 
-N6 chứng minh ba định lý cho phép đổi chỗ giới hạn và tích phân. Trên một không gian xác suất, chúng được phát biểu như sau. Cho $X_1, X_2, \ldots$ và $X$ là các biến ngẫu nhiên.
+N6 chứng minh ba định lý cho phép đổi chỗ giới hạn và tích phân. Với các biến ngẫu nhiên $X_1, X_2, \ldots$ và $X$, chúng được phát biểu như sau.
 
 - Hội tụ đơn điệu (@thm:mct-monotone). Nếu $0 \le X_1 \le X_2 \le \cdots$ và $X_n \to X$ hầu chắc chắn thì $\mathbb{E}[X_n] \to \mathbb{E}[X]$ trong $[0, \infty]$.
 - Bổ đề Fatou (@thm:mct-fatou). Nếu $X_n \ge 0$ thì $\mathbb{E}[\liminf_n X_n] \le \liminf_n \mathbb{E}[X_n]$.
 - Hội tụ bị trội (@thm:mct-dominated). Nếu $X_n \to X$ hầu chắc chắn và $|X_n| \le Y$ với mỗi $n$, trong đó $\mathbb{E}[Y] < \infty$, thì $\mathbb{E}|X_n - X| \to 0$, và do đó $\mathbb{E}[X_n] \to \mathbb{E}[X]$.
 
-Bổ đề Fatou giải thích điều thứ ba của @ex:pexp-spike-paths. Với $X_n \ge 0$ và $X_n \to X$ hầu chắc chắn, kỳ vọng của giới hạn không vượt quá giới hạn dưới của các kỳ vọng. Khối lượng có thể thoát đi trong giới hạn, nhưng không thể tự xuất hiện. Các gai không có biến chặn $Y$ nào với kỳ vọng hữu hạn: ứng viên nhỏ nhất là $\sup_n X_n$, và nó xấp xỉ $1/U$, với $\mathbb{E}[1/U] = \infty$.
+Bổ đề Fatou giải thích điều thứ ba của @ex:pexp-spike-paths: khối lượng có thể thoát đi trong giới hạn, nhưng không thể tự xuất hiện. Các gai không có biến chặn $Y$ nào với kỳ vọng hữu hạn: ứng viên nhỏ nhất là $\sup_n X_n$, và nó xấp xỉ $1/U$, với $\mathbb{E}[1/U] = \infty$.
 
-Hội tụ đơn điệu cho kỳ vọng của một chuỗi các số hạng không âm, $\mathbb{E}\big[\sum_n X_n\big] = \sum_n \mathbb{E}[X_n]$ (N6, @prop:mct-series). Nhờ đó ta có thể chứng minh một dạng mạnh của đẳng thức Wald trong P1 (@thm:wald-identity). Dạng mới không cần mômen nào của $N$, và các số hạng không cần độc lập với $N$, mà chỉ cần độc lập với biến cố chúng được dùng.
+Hội tụ đơn điệu cho kỳ vọng của một chuỗi các số hạng không âm, $\mathbb{E}\big[\sum_n X_n\big] = \sum_n \mathbb{E}[X_n]$ (N6, @prop:mct-series). Nhờ đó ta chứng minh một dạng mạnh của đẳng thức Wald trong P1 (@thm:wald-identity), không cần mômen nào của $N$. Các số hạng không cần độc lập với $N$, mà chỉ cần độc lập với biến cố chúng được dùng.
 
 ::: proposition prop:pexp-random-sum (Đẳng thức Wald cho các số hạng không âm)
 Cho $X_1, X_2, \ldots \ge 0$ là các biến ngẫu nhiên có chung một kỳ vọng $\mu \in [0, \infty]$, và cho $N$ là một biến ngẫu nhiên nhận giá trị trong $\{0, 1, 2, \ldots\}$. Giả sử với mỗi $i \ge 1$, $X_i$ độc lập với biến cố $\{N \ge i\}$. Khi đó
@@ -44,11 +44,11 @@ $$ \mathbb{E}\Big[\sum_{i=1}^N X_i\Big] = \sum_{i \ge 1} \mathbb{E}\big[X_i \mat
 trong đó bước cuối là công thức đuôi cho một biến nhận giá trị nguyên (@prop:tail-formula).
 :::
 
-Điều kiện được thỏa khi $N$ độc lập với cả dãy, như trong P1. Nó cũng được thỏa khi các $X_i$ độc lập và quyết định $N \ge i$, tức là dùng số hạng $X_i$, chỉ phụ thuộc vào $X_1, \ldots, X_{i-1}$. Khi đó $N$ là một thời điểm dừng, chủ đề của Chương 10. Với $N$ có phân phối Poisson với kỳ vọng $3$ và các $X_i$ có phân phối mũ với kỳ vọng $1$, $200\,000$ lần chạy với hạt giống $6$ cho kỳ vọng $2.9996$ của tổng ngẫu nhiên, và giá trị chính xác là $3$.
+Điều kiện được thỏa khi $N$ độc lập với cả dãy, như trong P1. Nó cũng được thỏa khi các $X_i$ độc lập và quyết định $N \ge i$, tức là dùng số hạng $X_i$, chỉ phụ thuộc vào $X_1, \ldots, X_{i-1}$. Khi đó $N$ là một thời điểm dừng (Chương 10). Với $N$ có phân phối Poisson với kỳ vọng $3$ và các $X_i$ có phân phối mũ với kỳ vọng $1$, $200\,000$ lần chạy với hạt giống $6$ cho kỳ vọng $2.9996$ của tổng ngẫu nhiên, và giá trị chính xác là $3$.
 
 ## Bao nhiêu khối lượng thoát đi
 
-Các gai mất toàn bộ kỳ vọng của chúng trong giới hạn. Mệnh đề tiếp theo đo lượng mất mát này cho mỗi dãy. Nó tách $X_n$ tại một mức $K$ thành một phần bị chặn, do hội tụ bị trội kiểm soát, và phần nằm trên $K$.
+Các gai mất toàn bộ kỳ vọng của chúng trong giới hạn. Mệnh đề tiếp theo đo lượng mất mát này cho mỗi dãy.
 
 ::: proposition prop:pexp-escape (Khối lượng thoát đi)
 Cho $X_n \ge 0$ và $X_n \to X$ hầu chắc chắn, với $\mathbb{E}[X] < \infty$. Khi đó

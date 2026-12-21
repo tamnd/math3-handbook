@@ -2,7 +2,7 @@
 title: Inequalities
 ---
 
-A mean is one number, and it controls the probabilities of large values. This section collects the inequalities that do this and the inequalities between moments. Each one comes with a case where it is sharp, so that you can see that it cannot be improved in general.
+A mean controls the probabilities of large values. This section collects the inequalities that do this and the inequalities between moments, each with a case where it is sharp.
 
 ::: example ex:pexp-sharp-cases (When Markov and Chebyshev are sharp)
 Fix $a > 0$ and $0 < m \le a$. Let $X$ take the value $a$ with the probability $m/a$ and the value $0$ otherwise. Then $\mathbb{E}[X] = m$ and $\mathbb{P}(X \ge a) = m/a = \mathbb{E}[X]/a$, so Markov's bound is an equality. For Chebyshev, fix $k \ge 1$ and let $Y$ take the values $\pm k$ with the probability $\frac{1}{2k^2}$ each and $0$ otherwise. Then $\mathbb{E}[Y] = 0$, $\operatorname{Var}(Y) = 1$ and $\mathbb{P}(|Y| \ge k) = 1/k^2$, which is the bound. In both cases the variable puts all its mass at $0$ and at the threshold.
@@ -14,7 +14,7 @@ Markov's inequality of P1 (@thm:markov-inequality) holds for each random variabl
 $$ \mathbb{P}(X \ge a) \le \frac{\mathbb{E}[X]}{a} . $$ {#eq:pexp-markov}
 The proof is one line: $a \mathbf{1}\{X \ge a\} \le X$, and expectation keeps the order. Apply it to $\varphi(|X|)$ for a nondecreasing $\varphi \ge 0$ with $\varphi(a) > 0$. Then $\mathbb{P}(|X| \ge a) \le \mathbb{E}[\varphi(|X|)] / \varphi(a)$. With $\varphi(x) = x^2$ and $X - \mathbb{E}[X]$ in place of $X$, this is Chebyshev's inequality (@thm:chebyshev-inequality). With $\varphi(x) = e^{\theta x}$, it is the Chernoff bound of P1, which Chapter 8 makes sharp.
 
-Jensen's inequality of P1 (@thm:jensen) says that $\varphi(\mathbb{E}[X]) \le \mathbb{E}[\varphi(X)]$ for a convex $\varphi$ and an integrable $X$. N6 proves it for each probability measure as @prop:lsp-jensen, by a line of support of $\varphi$ at the point $\mathbb{E}[X]$. If $\varphi$ is strictly convex, equality holds only when $X$ is constant almost surely. For example $(\mathbb{E}[X])^2 \le \mathbb{E}[X^2]$, with equality only for a constant, and the gap is the variance.
+Jensen's inequality of P1 (@thm:jensen) says that $\varphi(\mathbb{E}[X]) \le \mathbb{E}[\varphi(X)]$ for a convex $\varphi$ and an integrable $X$. N6 proves it for each probability measure as @prop:lsp-jensen, by a line of support of $\varphi$ at the point $\mathbb{E}[X]$. If $\varphi$ is strictly convex, equality holds only when $X$ is constant almost surely. For example $(\mathbb{E}[X])^2 \le \mathbb{E}[X^2]$, and the gap is the variance.
 
 ## Hölder and Lyapunov
 
@@ -50,20 +50,20 @@ The norms $(\mathbb{E}|X|^p)^{1/p}$ against $p$ for the uniform law on $[0, 1]$,
 :::
 
 ::: pitfall pit:pexp-lyapunov-needs-probability (Lyapunov's inequality needs a finite measure)
-The proof used $\mathbb{E}[1] = 1$. On the line with Lebesgue measure there is no such inequality. The function $f(x) = 1/x$ on $[1, \infty)$ has $\int f^2 < \infty$ and $\int f = \infty$, so it is in $L^2$ and not in $L^1$. The inclusions $L^q \subseteq L^p$ for $p < q$ hold on a probability space (N6, @prop:lsp-inclusions), and on the line they fail.
+The proof used $\mathbb{E}[1] = 1$. The function $f(x) = 1/x$ on $[1, \infty)$, with Lebesgue measure, has $\int f^2 < \infty$ and $\int f = \infty$, so it is in $L^2$ and not in $L^1$. The inclusions $L^q \subseteq L^p$ for $p < q$ hold on a probability space (N6, @prop:lsp-inclusions), and on the line they fail.
 :::
 
 ## The tail formula
 
-P1 proved that $\mathbb{E}[X] = \int_0^\infty \mathbb{P}(X > t) \, dt$ for a variable $X \ge 0$ with a density, and the sum form for a variable with values in $\{0, 1, 2, \ldots\}$ (@prop:tail-formula). With Tonelli's theorem the formula holds for each $X \ge 0$, and N6 proves it as @prop:fub-tail-formula. The proof writes $X$ as an integral of indicators, $X(\omega) = \int_0^\infty \mathbf{1}\{X(\omega) > t\} \, dt$, and exchanges the two integrals:
+P1 proved that $\mathbb{E}[X] = \int_0^\infty \mathbb{P}(X > t) \, dt$ for $X \ge 0$ with a density, and the sum form for values in $\{0, 1, 2, \ldots\}$ (@prop:tail-formula). By Tonelli's theorem the formula holds for each $X \ge 0$ (N6, @prop:fub-tail-formula): write $X(\omega) = \int_0^\infty \mathbf{1}\{X(\omega) > t\} \, dt$ and exchange the two integrals:
 $$ \mathbb{E}[X] = \mathbb{E} \int_0^\infty \mathbf{1}\{X > t\} \, dt = \int_0^\infty \mathbb{P}(X > t) \, dt . $$ {#eq:pexp-tail}
-In the same way $\mathbb{E}[X^p] = \int_0^\infty p t^{p - 1} \, \mathbb{P}(X > t) \, dt$ for $p > 0$. @fig:pexp-tail-formula shows the formula as an area. The mean is the area between the distribution function and the level $1$.
+In the same way $\mathbb{E}[X^p] = \int_0^\infty p t^{p - 1} \, \mathbb{P}(X > t) \, dt$ for $p > 0$. @fig:pexp-tail-formula shows the formula as an area.
 
 ::: figure fig:pexp-tail-formula {fig=p3-pexp-tail-formula width=1.0 panels=2}
 The mean as the area above the distribution function $F$ and below the level $1$. (a) A fair die: six strips of the heights $\mathbb{P}(X > k) = 1, \frac56, \ldots, \frac16$ for $k = 0, \ldots, 5$, of total area $3.5$. (b) The exponential law of mean $1$: the area under $e^{-t}$, which is $1$.
 :::
 
-The formula holds for each law, so it holds for the empirical law of a sample. Then it is an identity that a program can test. The integral of the fraction of the sample above $t$ is a sum over the sorted sample, and it equals the sample mean.
+The formula holds for each law, so it holds for the empirical law of a sample, and a program can test it. The integral of the fraction of the sample above $t$ is a sum over the sorted sample, and it equals the sample mean.
 
 ```go file=examples/P3/integrability/integrability.go region=tail
 a := append([]float64(nil), xs...)
