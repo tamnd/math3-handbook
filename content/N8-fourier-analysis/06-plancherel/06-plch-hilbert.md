@@ -53,7 +53,7 @@ By the first part of @prop:plch-principal-value this holds almost everywhere. @f
 The box $\mathbf{1}_{[-1, 1]}$ (dashed) and its Hilbert transform $\frac{1}{\pi} \ln \big| \frac{x + 1}{x - 1} \big|$. It is odd, with logarithmic peaks at $\pm 1$. It takes the value $\frac{\ln 3}{\pi} = 0.3497$ at $2$ and at $\frac12$, and it decays like $\frac{2}{\pi x}$. Its integral of the square is $2$, as for the box.
 :::
 
-The example shows what fails outside $L^2$. The box is bounded and integrable, but its Hilbert transform is unbounded near $\pm 1$, and it is not integrable, since it behaves like $\frac{2}{\pi |x|}$ at infinity. For $1 < p < \infty$ there is no such failure. M. Riesz proved in 1928 that there is a constant $C_p$ with $\lVert H f \rVert_p \le C_p \lVert f \rVert_p$ for $f \in L^2 \cap L^p$, so $H$ extends to a bounded operator of $L^p$, and that the same holds for the conjugate function on the circle [@riesz1928]. We state this without proof.
+The example shows what fails outside $L^2$. The box is bounded and integrable, but its Hilbert transform is unbounded near $\pm 1$, and it is not integrable, since it behaves like $\frac{2}{\pi |x|}$ at infinity. For $1 < p < \infty$ there is no such failure. M. Riesz proved in 1928 that there is a constant $C_p$ with $\lVert H f \rVert_p \le C_p \lVert f \rVert_p$ for $f \in L^2 \cap L^p$, so $H$ extends to a bounded operator of $L^p$. The same holds for the conjugate function on the circle [@riesz1928]. We state this without proof.
 
 ## Computing the Hilbert transform
 
