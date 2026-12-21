@@ -1,0 +1,12 @@
+key: demarcokahn2012
+type: article
+authors: [Bobby DeMarco, Jeff Kahn]
+title: Upper tails for triangles
+journal: Random Structures & Algorithms
+volume: 40
+number: 4
+year: 2012
+pages: 452-459
+doi: 10.1002/rsa.20382
+open: false
+note: Finds the order of the logarithm of the probability that the number of triangles in G(n, p) exceeds its mean by a constant factor.

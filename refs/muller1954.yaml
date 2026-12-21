@@ -1,0 +1,12 @@
+key: muller1954
+type: article
+authors: [David E. Muller]
+title: Application of Boolean algebra to switching circuit design and to error detection
+journal: Transactions of the I.R.E. Professional Group on Electronic Computers
+volume: EC-3
+number: 3
+year: 1954
+pages: 6-12
+doi: 10.1109/irepgelc.1954.6499441
+open: false
+note: Studies Boolean functions for switching circuits and gives the codes that later took the names of Reed and Muller.

@@ -462,7 +462,7 @@ code: N17
 title: Calculus of Variations
 slug: calculus-of-variations
 level: graduate
-prereqs: [N11]
+prereqs: [N11, C8]
 pages: 400
 msc: [49J, 49K, 49L]
 status: planned

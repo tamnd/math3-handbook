@@ -8403,6 +8403,45 @@
     vi: []
   home: N8/02-convergence-summability/07-fejr-gibbs
   prerequisites: [dirichlet-kernel, uniform-convergence, fejer-kernel]
+- id: wirtinger-inequality
+  term:
+    en: Wirtinger's inequality
+    vi: bất đẳng thức Wirtinger
+  forms:
+    en: [Wirtinger inequality, inequality of Wirtinger]
+    vi: [bất đẳng thức của Wirtinger]
+  home: N8/04-series-at-work/02-fwrk-wirtinger
+  prerequisites: [fourier-series, parseval-identity, derivative]
+  mathlib: none
+- id: weyl-criterion
+  term:
+    en: Weyl's criterion
+    vi: tiêu chuẩn Weyl
+  forms:
+    en: [Weyl criterion, criterion of Weyl]
+    vi: [tiêu chuẩn của Weyl]
+  home: N8/04-series-at-work/04-fwrk-weyl
+  prerequisites: [trigonometric-polynomial, fejer-theorem, riemann-integral]
+  mathlib: none
+- id: heat-kernel-circle
+  term:
+    en: heat kernel on the circle
+    vi: nhân nhiệt trên đường tròn
+  forms:
+    en: [heat kernels on the circle]
+    vi: [các nhân nhiệt trên đường tròn]
+  home: N8/04-series-at-work/06-fwrk-heat-kernel
+  prerequisites: [heat-equation, fourier-series, approximate-identity]
+  mathlib: none
+- id: vallee-poussin-kernel
+  term:
+    en: de la Vallée Poussin kernel
+    vi: nhân de la Vallée Poussin
+  forms:
+    en: [de la Vallée Poussin kernels, de la Vallee Poussin kernel]
+    vi: [các nhân de la Vallée Poussin]
+  home: N8/04-series-at-work/07-fwrk-nowhere
+  prerequisites: [fejer-kernel, approximate-identity]
 # N7 Functional Analysis, Chapter 10: The spectral theorem for compact self-adjoint operators.
 - id: compact-spectral-theorem
   term:
@@ -8535,10 +8574,10 @@
 - id: maximal-ideal-space
   term:
     en: maximal ideal space
-    vi: không gian các ideal tối đại
+    vi: không gian các iđêan tối đại
   forms:
     en: [maximal ideal spaces]
-    vi: [không gian ideal tối đại]
+    vi: [không gian iđêan tối đại]
   home: N7/11-banach-algebras/03-gelf-characters
   prerequisites: [character-space]
 - id: gelfand-transform
@@ -8590,3 +8629,63 @@
   home: N7/11-banach-algebras/06-gelf-functional-calculus
   prerequisites: [commutative-c-star-algebra, normal-operator, spectral-mapping]
   mathlib: cfc
+- id: riesz-fischer-circle
+  term:
+    en: Riesz-Fischer theorem for the circle
+    vi: định lý Riesz-Fischer trên đường tròn
+  forms:
+    en: [Riesz-Fischer theorem on the circle]
+    vi: []
+  home: N8/03-l2-theory/03-ltwo-riesz-fischer
+  prerequisites: [fourier-coefficient, lp-space, complete-orthonormal-system, parseval-identity, unitary-operator]
+  mathlib: fourierBasis_repr
+- id: sobolev-space-circle
+  term:
+    en: Sobolev space on the circle
+    vi: không gian Sobolev trên đường tròn
+  forms:
+    en: [Sobolev spaces on the circle]
+    vi: [các không gian Sobolev trên đường tròn]
+  home: N8/03-l2-theory/04-ltwo-sobolev
+  prerequisites: [fourier-coefficient, lp-space, hilbert-space, absolutely-continuous-function]
+  mathlib: none
+- id: bernstein-absolute-convergence
+  term:
+    en: Bernstein's theorem on absolute convergence
+    vi: định lý Bernstein về hội tụ tuyệt đối
+  forms:
+    en: [Bernstein's theorem on absolutely convergent Fourier series]
+    vi: []
+  home: N8/03-l2-theory/05-ltwo-absolute
+  prerequisites: [holder-continuous, fourier-series, parseval-identity, absolute-convergence]
+  mathlib: none
+- id: fourier-stieltjes-coefficient
+  term:
+    en: Fourier-Stieltjes coefficient
+    vi: hệ số Fourier-Stieltjes
+  forms:
+    en: [Fourier-Stieltjes coefficients]
+    vi: [các hệ số Fourier-Stieltjes]
+  home: N8/03-l2-theory/06-ltwo-measures
+  prerequisites: [radon-measure, signed-measure, fourier-coefficient]
+  mathlib: none
+- id: positive-definite-sequence
+  term:
+    en: positive definite sequence
+    vi: dãy xác định dương
+  forms:
+    en: [positive definite sequences]
+    vi: [các dãy xác định dương]
+  home: N8/03-l2-theory/06-ltwo-measures
+  prerequisites: [positive-definite, fourier-stieltjes-coefficient]
+  mathlib: none
+- id: herglotz-theorem
+  term:
+    en: Herglotz's theorem
+    vi: định lý Herglotz
+  forms:
+    en: [theorem of Herglotz, Herglotz theorem]
+    vi: [định lý của Herglotz]
+  home: N8/03-l2-theory/06-ltwo-measures
+  prerequisites: [positive-definite-sequence, fourier-stieltjes-coefficient, positive-linear-functional, radon-measure, weak-star-topology, fejer-kernel]
+  mathlib: none

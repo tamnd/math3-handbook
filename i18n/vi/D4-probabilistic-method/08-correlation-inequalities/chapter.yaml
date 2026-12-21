@@ -1,0 +1,9 @@
+title: "Các bất đẳng thức tương quan: Harris, FKG và định lý bốn hàm"
+budget: 26
+concepts: [up-set, down-set, harris-inequality, log-supermodular-function, four-functions-theorem, fkg-inequality]
+figures: [d4-corr-opening, d4-corr-graph-events, d4-corr-harris, d4-corr-exact, d4-corr-four-functions, d4-corr-daykin, d4-corr-fkg, d4-corr-counterexample, d4-corr-bk, d4-corr-spanning-tree]
+sources: [harris1960, kleitman1966, fortuin1971, holley1974, ahlswede1978, vandenbergkesten1985, reimer2000, burtonpemantle1993, kesten1980, kirchhoff1847, alon2016]
+source: content/D4-probabilistic-method/08-correlation-inequalities/chapter.yaml
+source_hash: "59df6abb"
+translator: agent
+reviewed_by: ""

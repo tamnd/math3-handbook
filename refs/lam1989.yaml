@@ -1,0 +1,12 @@
+key: lam1989
+type: article
+authors: [Clement W. H. Lam, Larry Thiel, Stanley Swiercz]
+title: The Non-Existence of Finite Projective Planes of Order 10
+journal: Canadian Journal of Mathematics
+volume: 41
+number: 6
+year: 1989
+pages: 1117-1123
+doi: 10.4153/cjm-1989-049-4
+open: false
+note: "Reports the computer search, based on the code of a putative projective plane of order 10, that shows that no such plane exists."

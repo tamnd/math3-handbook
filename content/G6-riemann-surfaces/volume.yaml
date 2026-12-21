@@ -1,0 +1,19 @@
+code: G6
+title: Riemann Surfaces
+slug: riemann-surfaces
+level: undergraduate
+year: 4
+budget: 400
+prerequisites: [N5, G4, G5]
+lean_lib: G6
+chapters:
+  - 01-riemann-surfaces
+  - 02-branched-coverings
+  - 03-differential-forms
+  - 04-hodge-decomposition
+  - 05-divisors-line-bundles
+  - 06-riemann-roch
+  - 07-abel-jacobi
+  - 08-algebraic-curves
+  - 09-uniformization
+  - 10-fuchsian-groups

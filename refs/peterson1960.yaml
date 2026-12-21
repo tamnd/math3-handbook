@@ -1,0 +1,12 @@
+key: peterson1960
+type: article
+authors: [W. Wesley Peterson]
+title: Encoding and error-correction procedures for the Bose-Chaudhuri codes
+journal: IEEE Transactions on Information Theory
+volume: 6
+number: 4
+year: 1960
+pages: 459-470
+doi: 10.1109/tit.1960.1057586
+open: false
+note: "Gives an encoder and the first algebraic decoder for the binary BCH codes, by a system of linear equations in the syndromes."

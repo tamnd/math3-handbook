@@ -14,7 +14,7 @@ Wilbraham computed the overshoot near a jump in 1848 [@wilbraham1848]. His paper
 
 ## Where it goes
 
-Chapter 3 of this volume studies the series in $L^2(\mathbb{T})$, where the partial sums converge in the norm for every $f$. Chapter 4 adds the heat kernel of the circle to the good kernels, and uses the de la Vallée Poussin kernel of @exr:fejr-vallee-poussin for Hardy's proof that the Weierstrass function has no derivative. Chapter 5 proves the inversion formula for the Fourier transform with the Gaussian as a good kernel on $\mathbb{R}^n$. Chapter 6 states M. Riesz's theorem on the conjugate function, which gives convergence in $L^p(\mathbb{T})$ for $1 < p < \infty$.
+Chapter 3 of this volume studies the series in $L^2(\mathbb{T})$, where the partial sums converge in the norm for every $f$. Chapter 4 adds the heat kernel on the circle to the good kernels, and uses the de la Vallée Poussin kernel of @exr:fejr-vallee-poussin to prove that the Weierstrass function has no derivative. Chapter 5 proves the inversion formula for the Fourier transform with the Gaussian as a good kernel on $\mathbb{R}^n$. Chapter 6 states M. Riesz's theorem on the conjugate function, which gives convergence in $L^p(\mathbb{T})$ for $1 < p < \infty$.
 
 The numerical analysis volume C1 studies the Lebesgue constants of polynomial interpolation, which grow like $\log n$ for the Chebyshev points and exponentially for equally spaced points. Filters in signal processing replace the weights $1$ of $S_N$ by weights that decrease to $0$, as the Fejér means do, and so remove the Gibbs overshoot.
 

@@ -4,6 +4,6 @@ concepts: [statement, truth-value, connective, negation, conjunction, disjunctio
 figures: [f1-statements-opening, f1-switches, f1-truth-rows, f1-venn-connectives, f1-promise-cases, f1-equivalence-chain, f1-argument-forms, f1-lean-anatomy]
 sources: [velleman2019, hammack2018, macbeth2023, boole1854, demorgan1847, post1921, shannon1938, wason1968]
 source: content/F1-proofs/01-statements/chapter.yaml
-source_hash: "0922bc18"
+source_hash: "65ec4131"
 translator: agent
 reviewed_by: ""

@@ -466,7 +466,7 @@ code: G16
 title: Symplectic Geometry
 slug: symplectic-geometry
 level: graduate
-prereqs: [G4, G5]
+prereqs: [G5, C8]
 pages: 450
 msc: [53D, 37J]
 status: planned
