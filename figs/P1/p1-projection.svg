@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.77pt" height="164.05pt" viewBox="0 0 301.77 164.05">
 <!-- figure p1-projection from figs/P1/p1-projection.py, function projection; fig:ce-projection -->
-<metadata id="m3-figure">{"name": "p1-projection", "source": "figs/P1/p1-projection.py", "function": "projection", "labels": ["fig:ce-projection"], "sha256": "1347e9263f0f00e911fd9f1f141243413adc9094601d3ed34b9941d9eddcd15e", "alt": "A shaded horizontal plane, labelled functions of X, with a line in it labelled constants. A point Y above the plane is joined by a vertical segment to its foot E[Y | X] in the plane, with a right angle. From the foot, a segment in the plane meets the line of constants at right angles at E[Y]. Another point h(X) in the plane is joined to Y by a longer segment."}</metadata>
+<metadata id="m3-figure">{"name": "p1-projection", "source": "figs/P1/p1-projection.py", "function": "projection", "labels": ["fig:ce-projection"], "sha256": "d93b93a7bd822accbfeda327de0ae2e76dc7a2da6433376b5dc2fea86796addd", "alt": "A shaded horizontal plane, labelled functions of X, with a line in it labelled constants. A point Y above the plane is joined by a vertical segment to its foot E[Y | X] in the plane, with a right angle. From the foot, a segment in the plane meets the line of constants at right angles at E[Y]. Another point h(X) in the plane is joined to Y by a longer segment."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -111,6 +111,7 @@
 <use xlink:href="#glyph-0-4" x="243.412" y="152.259"/>
 <use xlink:href="#glyph-0-3" x="245.916" y="152.259"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 100.67 48.96 L 52.79 48.96 C 52.24 48.96 51.8 49.41 51.8 49.95 L 51.8 56.58 C 51.8 57.12 52.24 57.57 52.79 57.57 L 100.67 57.57 C 101.21 57.57 101.66 57.12 101.66 56.58 L 101.66 49.95 C 101.66 49.41 101.21 48.96 100.67 48.96 Z M 100.67 48.96 "/>
 <g fill="#2c2c96">
 <use xlink:href="#glyph-0-6" x="53.286" y="55.981"/>
 <use xlink:href="#glyph-0-7" x="55.743" y="55.981"/>

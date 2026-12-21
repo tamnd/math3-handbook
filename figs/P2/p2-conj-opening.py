@@ -20,10 +20,10 @@ ALT = ("Three curves over p from 0 to 1. A low wide dashed hump centred at one h
 @figure("p2-conj-opening", size=(FULL, 2.1), aspect="auto", alt=ALT)
 def opening(a):
     a.axes(0, 1, 0, 4.4, xlabel="p", ylabel="density", xticks=[0, 0.5, 0.7, 1], yticks=[1, 2, 3, 4],
-           origin=(0, 0), zero="", over=0.05)
+           origin=(0, 0), zero="", over=0.05, halo=True)
     a.curve(graph(lambda p: beta_pdf(p, 2, 2), 0, 1), color="muted", width=style.VECTOR, dash="dashed")
     a.curve(graph(lambda p: beta_pdf(p, 15, 7), 0, 1), color="ink", width=style.VECTOR, dash="dotted")
     a.curve(graph(lambda p: beta_pdf(p, 16, 8), 0, 1), color="accent", width=style.CURVE)
-    a.text((0.2, 1.45), "prior", pos="center")
-    a.text((0.74, 3.6), "likelihood", pos="right")
-    a.text((0.6, 3.4), "posterior", pos="left", color="accent")
+    a.text((0.2, 1.45), "prior", pos="center", halo=True)
+    a.text((0.74, 3.6), "likelihood", pos="right", halo=True)
+    a.text((0.6, 3.4), "posterior", pos="left", color="accent", halo=True)

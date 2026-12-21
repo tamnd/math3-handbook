@@ -24,7 +24,7 @@ ALT = ("The graph of e to the x, rising and bending upward, with three dots on i
 
 @figure("p1-jensen", size=(4.2, 2.9), aspect="auto", alt=ALT)
 def jensen(c):
-    c.axes(-0.4, 2.3, 0, 8, xlabel="x", ylabel="", xticks=[1, 2], yticks=[1, 2, 3, 4, 5, 6, 7], origin=(0, 0))
+    c.axes(-0.4, 2.3, 0, 8, xlabel="x", ylabel="", xticks=[1, 2], yticks=[1, 2, 3, 4, 5, 6, 7], origin=(0, 0), halo=True)
     c.function(math.exp, -0.4, 2.1, color="accent", width=style.CURVE)
     c.segment((-0.1, -0.1 * math.e), (2.3, 2.3 * math.e), color="muted", width=style.VECTOR)
     pts = [(x, math.exp(x)) for x in XS]

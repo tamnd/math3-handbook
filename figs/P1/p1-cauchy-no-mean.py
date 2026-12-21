@@ -38,7 +38,7 @@ def normal(x):
 
 @figure("p1-cauchy-no-mean", size=(FULL, 2.3), panels=2, share=False, aspect="auto", alt=ALT)
 def cauchy_no_mean(a, b):
-    a.axes(-6, 6, 0, 0.45, xlabel="x", ylabel="", xticks=[-6, -3, 3, 6], yticks=[0.2, 0.4], origin=(0, 0))
+    a.axes(-6, 6, 0, 0.45, xlabel="x", ylabel="", xticks=[-6, -3, 3, 6], yticks=[0.2, 0.4], origin=(0, 0), halo=True)
     a.function(normal, -6, 6, color="muted", width=style.VECTOR)
     a.function(cauchy, -6, 6, color="accent", width=style.CURVE)
     a.label((2.2, normal(2.2)), r"\text{normal}", pos="above right", size="scriptsize", color="muted")
@@ -46,7 +46,7 @@ def cauchy_no_mean(a, b):
     a.caption = "two densities"
     x = np.log10(IDX + 1)
     b.axes(1, 4, -3, 3, xlabel=r"\log_{10} n", ylabel="", xticks=[1, 2, 3], yticks=[-2, 0, 2], origin=(1, -3),
-           zero="")
+           zero="", halo=True)
     b.helper((1, 0), (4, 0))
     b.curve(list(zip(x, MZ[IDX])), color="muted", width=style.VECTOR)
     b.curve(list(zip(x, MC[IDX])), color="accent", width=style.VECTOR)

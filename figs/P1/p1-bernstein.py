@@ -50,7 +50,7 @@ ALT = ("Two panels. (a) One period of a sine curve in grey, from 0 up to 1, down
 
 @figure("p1-bernstein", size=(FULL, 2.3), panels=2, share=False, aspect="auto", alt=ALT)
 def bernstein(a, b):
-    a.axes(0, 1, -1.1, 1.1, xlabel="x", ylabel="", xticks=[0.5, 1], yticks=[-1, 1], origin=(0, 0), over=0.12)
+    a.axes(0, 1, -1.1, 1.1, xlabel="x", ylabel="", xticks=[0.5, 1], yticks=[-1, 1], origin=(0, 0), over=0.12, halo=True)
     a.function(lambda x: math.sin(2 * math.pi * x), 0, 1, color="muted", width=style.CURVE)
     for n, dash in ((5, "dotted"), (20, "dashed"), (100, "solid")):
         a.curve(list(zip(XS, B[n])), color="accent", width=style.VECTOR, dash=dash)
@@ -58,7 +58,7 @@ def bernstein(a, b):
     a.label((0.25, B[5][200]), "n = 5", pos="below", size="scriptsize", color="accent")
     a.caption = r"$B_n f$ for $n = 5, 20, 100$"
     b.axes(0, 1, 0, 0.21, xlabel=r"k/n", ylabel="", xticks=[0.3, 0.5, 1], yticks=[0.1, 0.2], origin=(0, 0),
-           over=0.012)
+           over=0.012, halo=True)
     for k, w in enumerate(W[20]):
         if w > 1e-4:
             b.segment((k / 20, 0), (k / 20, w), color="muted", width=2.0)

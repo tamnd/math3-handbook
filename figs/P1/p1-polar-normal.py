@@ -49,7 +49,7 @@ def polar(a, b):
     a.point((x, y), r=1.8, color="ink")
     a.label(r_at, "r", pos="center", size="footnotesize")
     a.arc((0, 0), 0.7, 0, math.degrees(t), color="ink", width=style.GRID)
-    a.label(t_at, r"\theta", pos="center", size="footnotesize")
+    a.label(t_at, r"\theta", pos="center", size="footnotesize", halo=True)
     a.label((2, 0), "2", pos="below right", size="footnotesize")
     a.caption = "400 pairs $(X, Y)$"
     for k, h in enumerate(BINS):
@@ -57,5 +57,5 @@ def polar(a, b):
             b.polygon([(k * W, 0), ((k + 1) * W, 0), ((k + 1) * W, h), (k * W, h)], fill=tint("accent", 0.7),
                       color="ink", width=style.GRID)
     b.function(lambda s: s * math.exp(-s * s / 2), 0, TOP, color="ink", width=style.CURVE)
-    b.axes(0, TOP, 0, 0.75, xlabel="r", ylabel="", xticks=[1, 2, 3, 4], yticks=[0.2, 0.4, 0.6])
+    b.axes(0, TOP, 0, 0.75, xlabel="r", ylabel="", xticks=[1, 2, 3, 4], yticks=[0.2, 0.4, 0.6], halo=True)
     b.caption = r"the distances $R$"

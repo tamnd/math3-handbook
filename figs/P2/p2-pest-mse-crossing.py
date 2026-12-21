@@ -27,7 +27,7 @@ ALT = ("Three curves of the mean squared error against theta from minus 4 to 4. 
 @figure("p2-pest-mse-crossing", size=(FULL, 2.0), aspect="auto", alt=ALT)
 def crossing(a):
     a.axes(-4, 4, 0, 2.2, xlabel=r"\theta", ylabel=r"\mathrm{MSE}", xticks=[-4, -3, -2, -1, 1, 2, 3, 4],
-           yticks=[1, 2], over=0.25)
+           yticks=[1, 2], over=0.25, halo=True)
     a.segment((-4, 1), (4, 1), color="ink", width=style.VECTOR)
     a.function(lambda t: mse(0.8, t), -4, 4, color="accent")
     a.function(lambda t: mse(0.5, t), -2.6, 2.6, color="muted", width=style.VECTOR, dash="dashed")

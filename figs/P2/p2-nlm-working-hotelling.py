@@ -54,7 +54,7 @@ def band(m):
 @figure("p2-nlm-working-hotelling", size=(FULL, 2.4), aspect="auto", alt=ALT)
 def wh(a):
     a.axes(0, 6, -3, 11, xlabel="x", ylabel="y", xticks=[1, 2, 3, 4, 5, 6], yticks=[0, 2, 4, 6, 8, 10],
-           origin=(0, 0), zero="0", over=0.3)
+           origin=(0, 0), zero="0", over=0.3, halo=True)
     a.region(band(W), color="series2", edge="series2", width=style.CONSTR)
     a.region(band(T), color="series1", edge="series1", width=style.CONSTR)
     for b0, b1 in LINES:
