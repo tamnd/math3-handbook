@@ -1,15 +1,15 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/D1-discrete-mathematics/00-front/01-d1-how-to-use.md
-source_hash: "83827700"
+source_hash: "e5fa1769"
 translator: agent
 reviewed_by: ""
 ---
 
-Câu đố Tháp Hà Nội với 64 đĩa cần $2^{64} - 1 \approx 1.8 \cdot 10^{19}$ bước, nhiều hơn $5 \cdot 10^{11}$ năm nếu mỗi giây đi một bước. Trong một phòng có 23 người, xác suất để hai người trong đó có cùng ngày sinh là khoảng $0.507$. Có $1296$ cây trên sáu đỉnh được đánh số, nhưng chỉ có 6 cây khi bạn bỏ các số đi. Sắp xếp trộn xếp một triệu số theo thứ tự trong chưa đầy nửa giây, còn sắp xếp chèn cần gần bảy phút cho cùng danh sách đó trên cùng một máy. Mỗi sự kiện này là một định lý của cuốn sách, với một chứng minh ngắn. Cuốn sách dạy bạn đếm các đối tượng hữu hạn, giải các hệ thức truy hồi mà các số đếm cho ra, và chứng minh các định lý đầu tiên về đồ thị, cây, cặp ghép và tô màu. Sách cũng dạy bạn tính xác suất trên các không gian hữu hạn và đo chi phí của một thuật toán. Cuốn sách kết thúc bằng phép phân tích các thuật toán đơn giản bằng ký hiệu O. Sách chứng minh định lý thợ ở dạng đơn giản, và chứng minh rằng thuật toán Dijkstra tìm ra các đường đi ngắn nhất trong một đồ thị. @fig:d1-chapter-graph cho thấy mười sáu chương và cách chúng phụ thuộc vào nhau.
+Câu đố Tháp Hà Nội với 64 đĩa cần $2^{64} - 1 \approx 1.8 \cdot 10^{19}$ bước, nhiều hơn $5 \cdot 10^{11}$ năm nếu mỗi giây đi một bước. Trong một phòng có 23 người, xác suất để hai người trong đó có cùng ngày sinh là khoảng $0.507$. Có $1296$ cây trên sáu đỉnh được đánh số, nhưng chỉ có 6 cây khi bạn bỏ các số đi. Sắp xếp trộn xếp một triệu số theo thứ tự trong chưa đầy nửa giây, còn sắp xếp chèn cần gần bảy phút cho cùng danh sách đó trên cùng một máy. Mỗi sự kiện này đến từ cuốn sách này. Cuốn sách dạy bạn đếm các đối tượng hữu hạn, giải các hệ thức truy hồi mà các số đếm cho ra, và chứng minh các định lý đầu tiên về đồ thị, cây, cặp ghép và tô màu. Sách cũng dạy bạn tính xác suất trên các không gian hữu hạn và đo chi phí của một thuật toán. Cuốn sách kết thúc bằng phép phân tích các thuật toán đơn giản bằng ký hiệu O. Sách chứng minh định lý thợ ở dạng đơn giản, và chứng minh rằng thuật toán Dijkstra tìm ra các đường đi ngắn nhất trong một đồ thị. @fig:d1-chapter-graph cho thấy mười sáu chương và cách chúng phụ thuộc vào nhau.
 
 ::: figure fig:d1-chapter-graph {fig=d1-front-chapter-graph width=0.95}
-Mười sáu chương của cuốn sách này với tên ngắn, tô màu theo phần. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng trực tiếp chương thứ nhất. Các chương đếm nằm ở góc trên bên trái, các chương đồ thị chạy dọc hàng thứ hai từ dưới lên, và hai chương của Phần IV đi lên ở bên phải. Chương 16 dùng cả bốn phần.
+Mười sáu chương của cuốn sách này với tên ngắn, tô màu theo phần. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng trực tiếp chương thứ nhất. Chương 1, 2, 3 và 5 nằm ở góc trên bên trái, và Chương 4, chương mà chỉ Chương 14 dùng đến, nằm ở góc dưới bên trái. Chương 9, 10, 12, 13 và 14 chạy dọc hàng thứ hai từ dưới lên, với Chương 11 ở phía trên chúng, và hai chương của Phần IV đi lên ở bên phải. Chương 16 dùng cả bốn phần.
 :::
 
 ## Vì sao nên đọc
@@ -38,23 +38,23 @@ Học xong cuốn sách, bạn có thể:
 
 ## Cuốn sách này dành cho ai
 
-Cuốn sách dành cho sinh viên năm thứ nhất đại học, ngành toán hay ngành khoa học máy tính, đã học xong F1 Chứng minh. Sách cũng dành cho các lập trình viên muốn biết các chứng minh đằng sau các phương pháp mà họ dùng. Sách cũng dành cho người lớn học theo nhịp của mình, cùng một người bạn hay một nhóm học. Học sinh giỏi chuẩn bị cho một kỳ thi Olympic toán cũng có thể đọc: ngoài các mục Liên kết dưới đây, cuốn sách không dùng giải tích và không dùng đại số tuyến tính, chỉ dùng F1 và đại số phổ thông.
+Cuốn sách dành cho sinh viên năm thứ nhất đại học, ngành toán hay ngành khoa học máy tính, đã học xong F1 Chứng minh. Sách cũng dành cho các lập trình viên muốn biết các chứng minh đằng sau các phương pháp mà họ dùng. Sách cũng dành cho người lớn học theo nhịp của mình, cùng một người bạn hay một nhóm học. Học sinh giỏi chuẩn bị cho một kỳ thi Olympic toán cũng có thể đọc. Ngoài các mục Liên kết dưới đây, cuốn sách không dùng đại số tuyến tính, và từ giải tích nó chỉ dùng ba bất đẳng thức cho $e^x$ và $\ln x$, được nêu tên dưới đây. Mọi thứ khác đến từ F1 và đại số phổ thông.
 
 Bạn cần F1 cho ngôn ngữ của chứng minh và cho các chương sau của nó:
 
 - F1, Chương 4: tập hợp, hợp, giao và phần bù, tích Descartes và tập lũy thừa. Chương 1 đếm chúng.
 - F1, Chương 5: hàm số, nhất là song ánh và hàm ngược của chúng, dãy như hàm trên $[n]$, và phần nguyên $\lfloor x \rfloor$.
-- F1, Chương 6: quan hệ, quan hệ tương đương và các phân hoạch của một tập hợp. Chương 8, 9 và 10 dùng chúng.
+- F1, Chương 6: quan hệ, quan hệ tương đương và các phân hoạch của một tập hợp. Chương 1, 8, 9 và 10 dùng chúng.
 - F1, Chương 7: chứng minh quy nạp và quy nạp mạnh, định nghĩa đệ quy, các số Fibonacci, giai thừa, và hệ số nhị thức với quy tắc Pascal và định lý nhị thức. Gần như mọi chương dùng chúng.
 - F1, Chương 8: phép chia có dư và ước chung lớn nhất, cho Chương 4 và 5.
 - F1, Chương 9: số nguyên tố, đồng dư và hàm phi Euler, cho Mục 3.6 và 5.5.
-- F1, Chương 10: tập hữu hạn và tập vô hạn và nguyên lý chuồng bồ câu, cho Chương 4.
+- F1, Chương 10: tập hữu hạn và tập vô hạn và nguyên lý chuồng bồ câu, cho Chương 4 và 9.
 
-Từ đại số phổ thông, bạn cần đa thức, nghiệm của chúng và công thức nghiệm của phương trình bậc hai cho Chương 6, và phép chia đa thức cho Chương 7. Mục 7.3 nhắc lại phân thức đơn giản. Mục 16.3 dùng lôgarit tự nhiên và hai bất đẳng thức cho nó, và văn bản nói rõ chỗ dùng.
+Từ đại số phổ thông, bạn cần đa thức, nghiệm của chúng và công thức nghiệm của phương trình bậc hai cho Chương 6, và phép chia đa thức cho Chương 7. Mục 7.3 nhắc lại phân thức đơn giản. Mục 15.6 dùng bất đẳng thức $1 - x \le e^{-x}$. Mục 16.3 dùng lôgarit tự nhiên và hai bất đẳng thức cho nó, và văn bản nói rõ chỗ dùng.
 
 Hãy làm bài kiểm tra @sec:d1-are-you-ready trước. Bài này mất khoảng 40 phút. Mỗi đáp án nêu tên mục của F1 dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
-D2 Tổ hợp, D3 Lý thuyết đồ thị, D11 Tổ hợp Olympic và P1 Xác suất bắt đầu từ cuốn sách này. D2 dùng Chương 1 đến 8 và Chương 11. D3 dùng Chương 9 đến 13 và phần xác suất của Chương 15. D11 dùng Chương 1 đến 6 và 9 đến 15. P1 bắt đầu từ các không gian xác suất hữu hạn của Chương 15, và chương về xích Markov của nó dùng các hành trình của Chương 9 và 10 và các hệ thức truy hồi của Chương 6. D12 Thuật toán đi tiếp từ Chương 16.
+D2 Tổ hợp, D3 Lý thuyết đồ thị, D11 Tổ hợp Olympic và P1 Xác suất bắt đầu từ cuốn sách này. D2 dùng Chương 1 đến 9, 11 và 16. D3 dùng Chương 9 đến 13 và phần xác suất của Chương 15. D11 dùng Chương 1 đến 15, và một mục dùng Chương 16. P1 bắt đầu từ các không gian xác suất hữu hạn của Chương 15, và chương về xích Markov của nó dùng các hành trình của Chương 9 và 10 và các hệ thức truy hồi của Chương 6. D12 Thuật toán đi tiếp từ Chương 16.
 
 ## Một chương diễn ra thế nào
 
@@ -69,7 +69,7 @@ Mỗi chương có cùng các phần.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 9. Một bản tóm tắt.
-10. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo nghiên cứu và các cuốn sách kinh điển. Các bài tập đánh dấu (Tính toán) yêu cầu bạn chạy một chương trình của chương, sửa nó, hay viết một chương trình. Các bài tập đánh dấu (Lean) yêu cầu bạn phát biểu hay chứng minh một sự kiện nhỏ trong Lean. Mỗi bài tập có lời giải hoặc gợi ý ở cuối chương của nó. Nhiều chương kết thúc phần bài tập bằng “Cùng trao đổi”: các câu hỏi để thảo luận với một người bạn hay một nhóm.
+10. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo nghiên cứu và các cuốn sách kinh điển. Các bài tập đánh dấu (Tính trên máy) yêu cầu bạn chạy một chương trình của chương, sửa nó, hay viết một chương trình. Các bài tập đánh dấu (Lean) yêu cầu bạn phát biểu hay chứng minh một sự kiện nhỏ trong Lean. Mỗi bài tập có lời giải hoặc gợi ý ở cuối chương của nó. Nhiều chương kết thúc phần bài tập bằng “Cùng trao đổi”: các câu hỏi để thảo luận với một người bạn hay một nhóm.
 
 Một số mục mang dấu của một cuốn sách khác, như “Liên kết: N1”. Các mục Liên kết này dùng giải tích của N1 Giải tích hay ma trận của A1 Đại số tuyến tính, những thứ mà cuốn sách này không cần. Có bốn mục như vậy. Cuối Mục 5.3 chỉ ra rằng tỉ lệ các hoán vị không điểm cố định dần tới $1/e$. Mục 7.7 đọc một chuỗi lũy thừa hình thức như một hàm có bán kính hội tụ. Cuối Mục 9.7 đếm các hành trình bằng các lũy thừa của ma trận kề, và Mục 11.7 đếm các cây khung bằng một định thức. Bạn có thể bỏ qua một mục Liên kết, và không mục nào không mang dấu này phụ thuộc vào nó.
 
@@ -100,8 +100,8 @@ Phần I, Chương 1 đến 5, nói về phép đếm. Phần này bắt đầu 
 Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn, và phần lớn chúng dẫn tới một cuốn sách sau.
 
 - Một khóa học đầu tiên trong một học kỳ: Chương 1 đến 6, 9, 10 và 12, Chương 11 trừ Mục 11.5, và Mục 13.1 đến 13.3. Mục 11.5 dùng các số Catalan của Chương 7.
-- Lộ trình đếm, hướng tới D2 Tổ hợp: Chương 1 đến 8, rồi Chương 9 đến 11 cho cây và công thức Cayley.
+- Lộ trình đếm, hướng tới D2 Tổ hợp: Chương 1 đến 8, rồi Chương 9 đến 11 cho cây và công thức Cayley, và Mục 16.1 đến 16.3 cho ký hiệu O.
 - Lộ trình đồ thị, hướng tới D3 Lý thuyết đồ thị: Chương 1, 2 và 9 đến 13, trừ Mục 11.5. Sau đó thêm Chương 3, 4 và 14 cho lý thuyết Ramsey, và Chương 15 cho phương pháp xác suất ở mục cuối của nó.
-- Lộ trình khoa học máy tính, hướng tới D12 Thuật toán: Chương 1 đến 3, 5, 6, 9 đến 12, 15 và 16, cùng các chương trình Go.
+- Lộ trình khoa học máy tính, hướng tới D12 Thuật toán: Chương 1 đến 3, 5 và 6, Mục 7.1 và 7.4, Chương 9 đến 12, Mục 15.1 đến 15.6 và Chương 16, cùng các chương trình Go.
 - Lộ trình xác suất, hướng tới P1 Xác suất: Chương 1 đến 3, 5 và 6, và Mục 15.1 đến 15.6. Thêm Chương 9 và 10 cho các hành trình trên đồ thị mà P1 dùng trong chương về xích Markov.
-- Lộ trình Olympic, hướng tới D11 Tổ hợp Olympic: Chương 1 đến 6 và 9 đến 15, với nhiều bài tập ba sao và bốn sao.
+- Lộ trình Olympic, hướng tới D11 Tổ hợp Olympic: Chương 1 đến 15, với nhiều bài tập ba sao và bốn sao.

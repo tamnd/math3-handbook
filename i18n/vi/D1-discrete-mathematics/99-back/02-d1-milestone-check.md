@@ -1,7 +1,7 @@
 ---
 title: "Bài kiểm tra cột mốc"
 source: content/D1-discrete-mathematics/99-back/02-d1-milestone-check.md
-source_hash: "e07afe65"
+source_hash: "de769651"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,4 +39,4 @@ Bài kiểm tra này kiểm tra cột mốc của cuốn sách. Ở cột mốc,
 
 ## Bắt đầu từ đâu
 
-Nếu bạn làm đúng từ 13 câu trở lên, bạn đã đạt cột mốc. Khi đó hãy đi tiếp tới các cuốn sách trong @sec:d1-where-next. Nếu bạn làm sai các câu trong một phần, hãy đọc lại các mục mà đáp án của chúng nêu tên, và làm lại các câu hỏi của phần đó sau một tuần.
+Nếu bạn làm đúng từ 14 câu trở lên, bạn đã đạt cột mốc. Khi đó hãy đi tiếp tới các cuốn sách trong @sec:d1-where-next. Nếu bạn làm sai các câu trong một phần, hãy đọc lại các mục mà đáp án của chúng nêu tên, và làm lại các câu hỏi của phần đó sau một tuần.

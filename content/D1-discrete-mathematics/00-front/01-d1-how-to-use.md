@@ -2,10 +2,10 @@
 title: How to use this book
 ---
 
-The puzzle of the Tower of Hanoi with 64 discs needs $2^{64} - 1 \approx 1.8 \cdot 10^{19}$ moves, more than $5 \cdot 10^{11}$ years at one move each second. In a room of 23 people, two of them share a birthday with a probability of about $0.507$. There are $1296$ trees on six numbered vertices, but only 6 when you forget the numbers. Merge sort puts a million numbers in order in less than half a second, and insertion sort needs almost seven minutes for the same list on the same machine. Each of these facts is a theorem of this book, with a short proof. The book teaches you to count finite objects, to solve the recurrences that the counts give, and to prove the first theorems on graphs, trees, matchings and colorings. It also teaches you to compute probabilities in finite spaces and to measure the cost of an algorithm. The book ends with the analysis of simple algorithms in O-notation. It proves the master theorem in its simple form, and it proves that Dijkstra's algorithm finds the shortest paths in a graph. @fig:d1-chapter-graph shows the sixteen chapters and how they depend on each other.
+The puzzle of the Tower of Hanoi with 64 discs needs $2^{64} - 1 \approx 1.8 \cdot 10^{19}$ moves, more than $5 \cdot 10^{11}$ years at one move each second. In a room of 23 people, two of them share a birthday with a probability of about $0.507$. There are $1296$ trees on six numbered vertices, but only 6 when you forget the numbers. Merge sort puts a million numbers in order in less than half a second, and insertion sort needs almost seven minutes for the same list on the same machine. Each of these facts comes from this book. The book teaches you to count finite objects, to solve the recurrences that the counts give, and to prove the first theorems on graphs, trees, matchings and colorings. It also teaches you to compute probabilities in finite spaces and to measure the cost of an algorithm. The book ends with the analysis of simple algorithms in O-notation. It proves the master theorem in its simple form, and it proves that Dijkstra's algorithm finds the shortest paths in a graph. @fig:d1-chapter-graph shows the sixteen chapters and how they depend on each other.
 
 ::: figure fig:d1-chapter-graph {fig=d1-front-chapter-graph width=0.95}
-The sixteen chapters of this book with short titles, colored by part. An arrow from one chapter to another says that the second chapter uses the first directly. The counting chapters fill the upper left, the graph chapters run along the second row from the bottom, and the two chapters of Part IV rise at the right. Chapter 16 uses all four parts.
+The sixteen chapters of this book with short titles, colored by part. An arrow from one chapter to another says that the second chapter uses the first directly. Chapters 1, 2, 3 and 5 fill the upper left, and Chapter 4, which only Chapter 14 uses, sits at the bottom left. Chapters 9, 10, 12, 13 and 14 run along the second row from the bottom, with Chapter 11 above them, and the two chapters of Part IV rise at the right. Chapter 16 uses all four parts.
 :::
 
 ## Why read it
@@ -34,23 +34,23 @@ When you finish the book, you can:
 
 ## Who this book is for
 
-The book is for students in the first year of university, in mathematics or in computer science, who have finished F1 Proofs. It is also for programmers who want the proofs behind the methods that they use. It is also for adults who study at their own pace, with a friend or a study group. Strong school students who prepare for a mathematical olympiad can read it too: outside the Link sections below, the book uses no calculus and no linear algebra, only F1 and school algebra.
+The book is for students in the first year of university, in mathematics or in computer science, who have finished F1 Proofs. It is also for programmers who want the proofs behind the methods that they use. It is also for adults who study at their own pace, with a friend or a study group. Strong school students who prepare for a mathematical olympiad can read it too. Outside the Link sections below, the book uses no linear algebra, and from calculus it uses only three inequalities for $e^x$ and $\ln x$, named below. Everything else comes from F1 and school algebra.
 
 You need F1 for the language of proofs and for these chapters of it:
 
 - F1, Chapter 4: sets, unions, intersections and complements, the Cartesian product and the power set. Chapter 1 counts them.
 - F1, Chapter 5: functions, above all bijections and their inverses, sequences as functions on $[n]$, and the floor $\lfloor x \rfloor$.
-- F1, Chapter 6: relations, equivalence relations and the partitions of a set. Chapters 8, 9 and 10 use them.
+- F1, Chapter 6: relations, equivalence relations and the partitions of a set. Chapters 1, 8, 9 and 10 use them.
 - F1, Chapter 7: proofs by induction and by strong induction, recursive definitions, the Fibonacci numbers, the factorial, and the binomial coefficients with Pascal's rule and the binomial theorem. Almost every chapter uses them.
 - F1, Chapter 8: division with remainder and the greatest common divisor, for Chapters 4 and 5.
 - F1, Chapter 9: primes, congruences and Euler's function, for Sections 3.6 and 5.5.
-- F1, Chapter 10: finite and infinite sets and the pigeonhole principle, for Chapter 4.
+- F1, Chapter 10: finite and infinite sets and the pigeonhole principle, for Chapters 4 and 9.
 
-From school algebra you need polynomials, their roots and the quadratic formula for Chapter 6, and the division of polynomials for Chapter 7. Section 7.3 recalls partial fractions. Section 16.3 uses the natural logarithm and two inequalities for it, and the text says where.
+From school algebra you need polynomials, their roots and the quadratic formula for Chapter 6, and the division of polynomials for Chapter 7. Section 7.3 recalls partial fractions. Section 15.6 uses the inequality $1 - x \le e^{-x}$. Section 16.3 uses the natural logarithm and two inequalities for it, and the text says where.
 
 Take the test @sec:d1-are-you-ready first. It takes about 40 minutes. Each answer names the section of F1 that teaches the skill, so a wrong answer tells you what to read before you start.
 
-D2 Combinatorics, D3 Graph Theory, D11 Olympiad Combinatorics and P1 Probability start from this book. D2 uses Chapters 1 to 8 and 11. D3 uses Chapters 9 to 13 and the probability of Chapter 15. D11 uses Chapters 1 to 6 and 9 to 15. P1 starts from the finite probability spaces of Chapter 15, and its chapter on Markov chains uses the walks of Chapters 9 and 10 and the recurrences of Chapter 6. D12 Algorithms continues from Chapter 16.
+D2 Combinatorics, D3 Graph Theory, D11 Olympiad Combinatorics and P1 Probability start from this book. D2 uses Chapters 1 to 9, 11 and 16. D3 uses Chapters 9 to 13 and the probability of Chapter 15. D11 uses Chapters 1 to 15, and one section uses Chapter 16. P1 starts from the finite probability spaces of Chapter 15, and its chapter on Markov chains uses the walks of Chapters 9 and 10 and the recurrences of Chapter 6. D12 Algorithms continues from Chapter 16.
 
 ## How a chapter goes
 
@@ -96,8 +96,8 @@ Part I, Chapters 1 to 5, is about counting. It starts from the sum rule and the 
 You can read the book in order. The paths below are shorter, and most of them lead to a later book.
 
 - A first course of one semester: Chapters 1 to 6, 9, 10 and 12, Chapter 11 without Section 11.5, and Sections 13.1 to 13.3. Section 11.5 uses the Catalan numbers of Chapter 7.
-- The counting path, toward D2 Combinatorics: Chapters 1 to 8, then Chapters 9 to 11 for trees and Cayley's formula.
+- The counting path, toward D2 Combinatorics: Chapters 1 to 8, then Chapters 9 to 11 for trees and Cayley's formula, and Sections 16.1 to 16.3 for O-notation.
 - The graph path, toward D3 Graph Theory: Chapters 1, 2 and 9 to 13, without Section 11.5. Then add Chapters 3, 4 and 14 for Ramsey theory, and Chapter 15 for the probabilistic method of its last section.
-- The computer science path, toward D12 Algorithms: Chapters 1 to 3, 5, 6, 9 to 12, 15 and 16, with the Go programs.
+- The computer science path, toward D12 Algorithms: Chapters 1 to 3, 5 and 6, Sections 7.1 and 7.4, Chapters 9 to 12, Sections 15.1 to 15.6 and Chapter 16, with the Go programs.
 - The probability path, toward P1 Probability: Chapters 1 to 3, 5 and 6, and Sections 15.1 to 15.6. Add Chapters 9 and 10 for the walks on graphs that P1 uses in its chapter on Markov chains.
-- The olympiad path, toward D11 Olympiad Combinatorics: Chapters 1 to 6 and 9 to 15, with many exercises of three and four stars.
+- The olympiad path, toward D11 Olympiad Combinatorics: Chapters 1 to 15, with many exercises of three and four stars.

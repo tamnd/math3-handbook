@@ -35,4 +35,4 @@ This check tests the milestone of the book. At the milestone you can count finit
 
 ## Where to start
 
-If you get 13 or more right, you have reached the milestone. Then go on to the books in @sec:d1-where-next. If you miss questions in one part, read again the sections that their answers name, and do the questions of that part again a week later.
+If you get 14 or more right, you have reached the milestone. Then go on to the books in @sec:d1-where-next. If you miss questions in one part, read again the sections that their answers name, and do the questions of that part again a week later.

@@ -16,7 +16,7 @@ TITLE = {1: ("Counting", "principles"), 2: ("Permutations", "combinations"), 3: 
          4: ("Pigeonhole", "principle"), 5: ("Inclusion", "and exclusion"), 6: ("Recurrences", ""),
          7: ("Generating", "functions"), 8: ("Partitions", "and Stirling"), 9: ("Graphs", ""),
          10: ("Walks and", "connectivity"), 11: ("Trees", ""), 12: ("Matchings", ""), 13: ("Colorings", "and planarity"),
-         14: ("Ramsey", "theory"), 15: ("Discrete", "probability"), 16: ("Asymptotics", "algorithms")}
+         14: ("Ramsey", "theory"), 15: ("Discrete", "probability"), 16: ("Asymptotics", "and algorithms")}
 USES = {1: [], 2: [1], 3: [1, 2], 4: [1], 5: [1, 2], 6: [1, 2], 7: [2, 3, 5, 6], 8: [2, 5, 7], 9: [1, 2], 10: [9],
         11: [3, 7, 10], 12: [9, 10], 13: [9, 10, 11, 12], 14: [1, 3, 4, 9, 13], 15: [1, 2, 3, 5, 9, 14],
         16: [2, 3, 6, 10, 11, 15]}
@@ -48,7 +48,8 @@ AT = {1: (0, 4), 3: (1, 4),
       6: (1, 2), 11: (2, 2), 15: (4, 2),
       9: (0, 1), 10: (1, 1), 12: (2, 1), 13: (3, 1), 14: (4, 1),
       4: (0, 0)}
-BOX = {n: (STEP * i, ROW * r, STEP * i + W, ROW * r + H) for n, (i, r) in AT.items()}
+WIDE = 0.3   # the last column is a little wider, for "and algorithms"
+BOX = {n: (STEP * i, ROW * r, STEP * i + W + (WIDE if i == 4 else 0), ROW * r + H) for n, (i, r) in AT.items()}
 SMALL = "footnotesize"
 
 ALT = ("Sixteen boxes, one for each chapter of the book, colored by part, in five rows. At the top left, Chapter 1 "
