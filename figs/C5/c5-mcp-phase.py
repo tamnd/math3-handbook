@@ -49,4 +49,4 @@ def phase(c):
             c.label((f, r), rf"{OK[a, b]}", pos="center", size="scriptsize",
                     color="white" if OK[a, b] >= 4 else "ink")
     rs = np.linspace(0.5, 6.5, 61)
-    c.curve([(dof(r), r) for r in rs], color="series2", width=1.0, dash="dashed")
+    c.curve([(dof(r), r) for r in rs], color="ink", width=1.0, dash="dashed")

@@ -1,8 +1,9 @@
 """C5, Chapter 12, fig:mcp-coherent. Two 10 by 10 matrices of rank one and the entries observed by the mask of seed
 12 at the fraction 1/2. (a) e_1 e_1^T: its only nonzero entry is not observed, so the samples are those of the zero
 matrix. (b) x y^T with entries +1 and -1, x and y of independent signs from SplitMix64 with seed 7 (x first). Each
-of its rows and columns is observed, and the observed entries determine x y^T among the matrices of rank one with no zero entry: the program
-checks that the 47 observed entries determine the matrix, by solving for the signs along a spanning tree."""
+of its rows and columns is observed, and the observed entries determine x y^T among the matrices of rank one with
+no zero entry: the program checks that the 47 observed entries determine the matrix, by solving for the signs along
+a spanning tree."""
 
 import numpy as np
 

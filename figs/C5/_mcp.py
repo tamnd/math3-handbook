@@ -107,7 +107,7 @@ def ridge_rows(Y, M, V, lam):
     """Row i of the result minimizes 1/2 sum over observed j of (Y_ij - u^T v_j)^2 + lam/2 ||u||^2."""
     k = V.shape[1]
     W = M.astype(float)
-    G = np.einsum("ij,jk,jl->ikl", W, V, V) + lam * np.eye(k)
+    G = (W @ (V[:, :, None] * V[:, None, :]).reshape(len(V), k * k)).reshape(-1, k, k) + lam * np.eye(k)
     b = (W * Y) @ V
     return np.linalg.solve(G, b[:, :, None])[:, :, 0]
 

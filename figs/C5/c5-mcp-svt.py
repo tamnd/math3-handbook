@@ -35,5 +35,6 @@ def svt(c):
         if h > 0:
             c.point((i, h), color="series2", r=0.8)
         c.point((i, t), color="series1", r=1.2)
-    c.text((40, 175), "singular values", pos="right", size="scriptsize")
-    c.text((8, 220), "soft", pos="above right", color="series1", size="scriptsize")
+    c.text((40, 135), "singular values", pos="right", size="scriptsize")
+    c.text((9, 230), "hard", pos="right", color="series2", size="scriptsize")
+    c.text((4, 60), "soft", pos="center", color="series1", size="scriptsize")

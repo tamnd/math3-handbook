@@ -39,19 +39,19 @@ def circle(r, n=181):
 
 @figure("c5-mcp-balls", size=(FULL, 2.6), panels=2, share=False, alt=ALT)
 def balls(a, b):
-    a.axes(-1.3, 1.3, -1.3, 1.3, xlabel="x", ylabel="z", xticks=[-1, 1], yticks=[-1, 1], over=0.1)
+    a.axes(-1.3, 1.3, -1.3, 1.3, xlabel="x", ylabel="z", xticks=[-0.5, 0.5], yticks=[-0.5, 0.5], zero="", over=0.1)
     a.polygon([(1, 0), (0, 1), (-1, 0), (0, -1)], fill=tint("accent", 0.7), color="accent", width=1.0)
-    a.curve(circle(1), color="series1", width=0.8)
-    a.polygon([(1, 1), (-1, 1), (-1, -1), (1, -1)], color="series2", width=0.8, dash="dashed")
+    a.curve(circle(1), color="ink", width=0.8)
+    a.polygon([(1, 1), (-1, 1), (-1, -1), (1, -1)], color="muted", width=0.8, dash="dashed")
     a.segment((-1.2, 0), (1.2, 0), color="ink", width=1.2)
     a.segment((0, -1.2), (0, 1.2), color="ink", width=1.2)
     for p in ((1, 0), (0, 1), (-1, 0), (0, -1)):
         a.point(p, color="ink", r=1.5)
     a.caption = "diagonal matrices"
-    b.axes(-0.85, 0.85, -0.85, 0.85, xlabel="a", ylabel="b", xticks=[-0.5, 0.5], yticks=[-0.5, 0.5], over=0.05)
+    b.axes(-0.85, 0.85, -0.85, 0.85, xlabel="a", ylabel="b", xticks=[], yticks=[], zero="", over=0.05)
     b.polygon(circle(0.5)[:-1], fill=tint("accent", 0.7), color="accent", width=1.0)
     b.polygon(circle(0.25)[:-1], fill=tint("accent", 0.4), color="ink", width=1.2)
-    b.curve(circle(math.sqrt(7) / 4), color="series1", width=0.8)
-    b.curve(circle(0.75), color="series2", width=0.8, dash="dashed")
+    b.curve(circle(math.sqrt(7) / 4), color="ink", width=0.8)
+    b.curve(circle(0.75), color="muted", width=0.8, dash="dashed")
     b.text((0, -0.25), "rank one", pos="below", size="scriptsize")
     b.caption = "trace $\\tfrac12$"

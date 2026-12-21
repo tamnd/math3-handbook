@@ -43,7 +43,7 @@ def lam_path(c):
         for p in zip(xs, ys):
             c.point(p, color=col, r=1.2)
     for k in (0, 2, 6, 13):
-        c.label((xs[k], TEST[k]), rf"{RANKS[k]}", pos="above", size="scriptsize")
+        c.label((xs[k], TEST[k]), rf"{RANKS[k]}", pos="right" if k == 0 else "above", size="scriptsize")
     c.text((xs[9], TEST[9]), "hidden", pos="below", color="series1", size="scriptsize")
     c.text((xs[9], TRAIN[9]), "observed", pos="above right", color="series2", size="scriptsize")
     c.text((2.4, MEAN), "column means", pos="above left", color="muted", size="scriptsize")

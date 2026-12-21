@@ -254,6 +254,7 @@ func SoftImpute(Y [][]float64, M [][]bool, lam float64, Z0 [][]float64, tol floa
 	}
 	var res Result
 	for it := 1; it <= maxit; it++ {
+		// region mcp-soft-impute
 		Zn, k, nuc := SVT(Fill(Y, M, Z), lam)
 		res.Objs = append(res.Objs, Objective(Y, M, Zn, lam, nuc))
 		d, z := 0.0, 0.0
@@ -268,6 +269,7 @@ func SoftImpute(Y [][]float64, M [][]bool, lam float64, Z0 [][]float64, tol floa
 		if d <= tol*z {
 			break
 		}
+		// endregion
 	}
 	res.Z = Z
 	return res
