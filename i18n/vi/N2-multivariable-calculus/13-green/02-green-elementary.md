@@ -1,12 +1,12 @@
 ---
 title: Miền sơ cấp
 source: content/N2-multivariable-calculus/13-green/02-green-elementary.md
-source_hash: "162b22d3"
+source_hash: "420f2b51"
 translator: agent
 reviewed_by: ""
 ---
 
-Hình chữ nhật là miền đơn giản nhất, nhưng một hình tròn, một tam giác và phần lớn các miền đáng quan tâm không phải là hình chữ nhật. Trong Chương 10, ta đã lấy tích phân trên các miền nằm giữa hai đồ thị, hoặc đồ thị trên trục $x$ hoặc đồ thị trên trục $y$. Chứng minh của mục trước dùng được cho một miền thuộc cả hai loại.
+Trong Chương 10, ta đã lấy tích phân trên các miền nằm giữa hai đồ thị, hoặc đồ thị trên trục $x$ hoặc đồ thị trên trục $y$. Chứng minh của mục trước dùng được cho một miền thuộc cả hai loại.
 
 ::: definition def:elementary-region (Miền sơ cấp)
 Một tập $D \subseteq \mathbb{R}^2$ là một **miền sơ cấp** nếu nó có ba tính chất dưới đây.

@@ -2,7 +2,7 @@
 title: Regions cut into pieces
 ---
 
-Many regions are not elementary, but we can cut them into finitely many elementary pieces. An L-shaped region is the union of two rectangles, and an annulus is the union of four quarters. Green's theorem holds for each piece, and we add the results.
+Many regions are not elementary, but we can cut them into finitely many elementary pieces. An L-shaped region is the union of two rectangles, and an annulus is the union of four quarters.
 
 ::: proposition prop:green-pieces (Green's theorem for a region cut into pieces)
 Let $D$ be a closed and bounded set whose boundary is the union of finitely many piecewise $C^1$ closed curves that do not meet. Suppose that $D = D_1 \cup \dots \cup D_k$, where each $D_i$ is an elementary region and two pieces meet at most in finitely many piecewise $C^1$ curves of their boundaries. Let $\mathbf{F} = (P, Q)$ be of class $C^1$ on an open set that contains $D$. Then
@@ -25,7 +25,7 @@ An L-shaped region $D$ cut into two rectangles $D_1$ and $D_2$ by a dashed segme
 
 Let $A = \{ \mathbf{x} \in \mathbb{R}^2 : 1 \le \lVert \mathbf{x} \rVert \le 2 \}$. The two axes cut $A$ into four quarters, and each quarter is an elementary region. For example, the quarter in the first quadrant is the region between the graphs of $\varphi_1$ and $\varphi_2(x) = \sqrt{4 - x^2}$ for $0 \le x \le 2$, where $\varphi_1(x) = \sqrt{1 - x^2}$ for $x \le 1$ and $\varphi_1(x) = 0$ for $x \ge 1$.
 
-The region lies to the left of its boundary. On the outer circle this means counterclockwise. On the inner circle the region lies outside the circle, so the inner circle runs clockwise. @fig:green-annulus shows this. Write $C_r$ for the circle of radius $r$ around the origin, run counterclockwise. Then for a field $\mathbf{F}$ of class $C^1$ on an open set that contains $A$,
+Since the region lies to the left of its boundary and outside the inner circle, the inner circle runs clockwise and the outer circle counterclockwise, as @fig:green-annulus shows. Write $C_r$ for the circle of radius $r$ around the origin, run counterclockwise. Then for a field $\mathbf{F}$ of class $C^1$ on an open set that contains $A$,
 $$ \int_{C_2} \mathbf{F} \cdot d\mathbf{r} - \int_{C_1} \mathbf{F} \cdot d\mathbf{r} = \iint_A \operatorname{curl} \mathbf{F} \, dA . $$ {#eq:green-annulus}
 
 ::: figure fig:green-annulus {fig=n2-green-annulus width=0.6}
@@ -40,7 +40,7 @@ $$ \int_0^{2\pi} \big( r^4 \sin^4 t + r^4 \cos^4 t \big) \, dt = r^4 \cdot \frac
 since $\int_0^{2\pi} \cos^4 t \, dt = \int_0^{2\pi} \sin^4 t \, dt = 3\pi/4$. So the left side is $16 \cdot 3\pi/2 - 3\pi/2 = 45\pi/2$.
 :::
 
-The formula @eq:green-annulus has a useful consequence. If $\operatorname{curl} \mathbf{F} = 0$ on the annulus, the line integrals over the two circles are equal. The field need not be defined inside the inner circle. We use this in the next section for the angle field, which is not defined at the origin.
+By @eq:green-annulus, if $\operatorname{curl} \mathbf{F} = 0$ on the annulus, the line integrals over the two circles are equal. The field need not be defined inside the inner circle. We use this in the next section for the angle field, which is not defined at the origin.
 
 ::: pitfall pit:green-hole-orientation (The inner boundary runs clockwise)
 For a region with a hole it is a common error to run all the boundary curves counterclockwise. Then the formula for the annulus would read $\int_{C_2} + \int_{C_1}$, and it fails already for $\mathbf{F} = (-y, x)$: the double integral is $2 \operatorname{area}(A) = 6\pi$, while $\int_{C_2} + \int_{C_1} = 8\pi + 2\pi = 10\pi$. With the inner circle clockwise we get $8\pi - 2\pi = 6\pi$.

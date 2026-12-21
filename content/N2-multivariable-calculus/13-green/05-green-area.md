@@ -58,7 +58,7 @@ Their sum is 40, so the area is 20.
 6. return $s/2$
 :::
 
-The algorithm uses $2n$ products and no square roots. The result is the signed area: it is positive when the corners run counterclockwise and negative when they run clockwise. The function `Area` of the examples follows the algorithm.
+The result is the signed area: it is positive when the corners run counterclockwise and negative when they run clockwise. The function `Area` of the examples follows the algorithm.
 
 ```go file=examples/N2/shoelace/shoelace.go region=shoelace
 n := len(x)
