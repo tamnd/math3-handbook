@@ -2,7 +2,7 @@
 title: Uniqueness and absolute convergence
 ---
 
-Two questions remain from Section 1.1. Do the coefficients determine the function? And when does the series converge to it? This section answers the first for all of $L^1(\mathbb{T})$, and the second when the coefficients are summable. Then it sums the series of the triangle wave and the cosine series that N3 left open.
+Two questions remain from Section 1.1. Do the coefficients determine the function? And when does the series converge to it?
 
 ## Uniqueness
 
@@ -22,7 +22,7 @@ $$ \lVert f * h_\delta - f \rVert_1 \le \frac{1}{2\pi} \int_{-\delta}^{\delta} \
 By @lem:fser-translation the right side tends to $0$ as $\delta \to 0$. Since $f * h_\delta = 0$, the left side is $\lVert f \rVert_1$ for every $\delta$. So $\lVert f \rVert_1 = 0$.
 :::
 
-N7 proved the same statement in the real form, as the part "one to one" of @prop:omap-fourier-not-onto. That proof integrated $f$ once and used the Lebesgue differentiation theorem; the proof here smooths $f$ by a convolution instead. Steps 2 and 3 are the first use of the method of the next chapters: a family of kernels $h_\delta$ of mean $1$ that concentrate at $0$ gives $f * h_\delta \to f$.
+N7 proved the same statement in the real form, as the part "one to one" of @prop:omap-fourier-not-onto. That proof integrated $f$ once and used the Lebesgue differentiation theorem; the proof here smooths $f$ by a convolution instead.
 
 ## Absolute convergence
 
@@ -36,8 +36,6 @@ $$ \hat g(m) = \lim_{N \to \infty} \frac{1}{2\pi} \int_{-\pi}^{\pi} S_N f(\theta
 By @thm:fser-uniqueness, $f = g$ almost everywhere. If $f$ is continuous, then $f - g$ is continuous and $0$ almost everywhere, so $f = g$ everywhere.
 :::
 
-With the decay of Section 1.4 this gives an explicit rate.
-
 ::: corollary cor:fser-c2-convergence (Convergence for a smooth function)
 Let $f \in C^1(\mathbb{T})$ with $f'$ piecewise $C^1$. Then for $N \ge 1$
 $$ \sup_{\theta} |f(\theta) - S_N f(\theta)| \le \frac{2 \lVert f'' \rVert_1}{N} . $$
@@ -45,12 +43,6 @@ $$ \sup_{\theta} |f(\theta) - S_N f(\theta)| \le \frac{2 \lVert f'' \rVert_1}{N}
 
 ::: proof
 By @prop:fser-decay with $k = 2$, $|\hat f(n)| \le \lVert f'' \rVert_1 / n^2$ for $n \ne 0$, so the coefficients are summable and $f = \sum \hat f(n) e_n$ uniformly. So $|f - S_N f| \le \sum_{|n| > N} |\hat f(n)| \le 2 \lVert f'' \rVert_1 \sum_{n > N} n^{-2}$. Since $n^{-2} < \int_{n-1}^{n} x^{-2} \, dx$, the last sum is less than $\int_N^\infty x^{-2} \, dx = 1/N$.
-:::
-
-::: remark rem:fser-c1-convergence
-Less smoothness is enough. Let $f$ be continuous on $\mathbb{T}$ and piecewise $C^1$. By @prop:fser-derivative and Bessel's inequality, $\sum_n |n \hat f(n)|^2 = \sum_n |\widehat{f'}(n)|^2 \le \lVert f' \rVert_2^2$. By the Cauchy-Schwarz inequality,
-$$ \sum_{n \ne 0} |\hat f(n)| = \sum_{n \ne 0} \frac{1}{|n|} \, |n \hat f(n)| \le \Big( \sum_{n \ne 0} \frac{1}{n^2} \Big)^{1/2} \lVert f' \rVert_2 < \infty . $$
-So $S_N f \to f$ uniformly. A jump spoils this: by @thm:nsp-uniform-limit a uniform limit of trigonometric polynomials is continuous.
 :::
 
 ## The triangle wave
@@ -73,8 +65,6 @@ and its size is largest at $\theta = 0$ and $\theta = \pm \pi$, where all the co
 ::: figure fig:fser-triangle {fig=n8-fser-triangle width=0.95}
 Left: the triangle wave $|\theta|$ (black) and its partial sums $S_1$ (dashed), $S_5$ (dotted) and $S_{10}$ (solid). Right: the errors $|\theta| - S_N$ in the same styles. Each is largest in size at $0$ and at $\pm\pi$, with the sup errors $0.2976$, $0.1052$ and $0.0635$. Since the even coefficients are $0$, $S_{10} = S_9$.
 :::
-
-A partial sum is evaluated from the coefficients in one loop, pairing $n$ with $-n$.
 
 ::: algorithm alg:fser-partial-sum (A partial sum at a point)
 1. input: the coefficients $c_n$ for $|n| \le N$, the order $N$, a point $\theta$

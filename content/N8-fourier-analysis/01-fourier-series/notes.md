@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Leonhard Euler's Introductio of 1748 treated the sine and the cosine as functions of a real variable and wrote them with the exponential, as $e^{i v} = \cos v + i \sin v$ [@euler1748]. This chapter uses that formula on every page.
+Leonhard Euler's Introductio of 1748 treated the sine and the cosine as functions of a real variable and wrote them with the exponential, as $e^{i v} = \cos v + i \sin v$ [@euler1748].
 
 In 1807 Joseph Fourier claimed in a memoir to the Paris Academy that an arbitrary function on an interval is a sum of sines and cosines. His book of 1822 solves the heat equation in a ring, a sphere and a cube with such series, and it finds the coefficients by integrals [@fourier1822]. Fourier gave no general proof that the series converges. @exr:fser-heat-ring follows his first series.
 
@@ -24,6 +24,6 @@ On $\mathbb{R}^n$ the coefficient becomes the Fourier transform of Chapter 5. Th
 
 ## Other books
 
-[@steinshakarchi2003a, Chapters 2 and 3] treat Fourier series on the circle, convolution, good kernels and uniqueness, with the vibrating string and the heat equation as motivation. [@katznelson2004, Chapter I] works in $L^1(\mathbb{T})$ from the start, studies the decay of the coefficients, and proves that every even convex sequence that tends to $0$ is the sequence of coefficients of an integrable function. Compare @ex:fser-slow-decay, where the coefficients decay as slowly as we like. [@folland1999, Chapter 8] treats convolution and Fourier series on the torus in any dimension.
+[@steinshakarchi2003a, Chapters 2 and 3] treat Fourier series on the circle, convolution, good kernels and uniqueness. [@katznelson2004, Chapter I] works in $L^1(\mathbb{T})$ from the start, studies the decay of the coefficients, and proves that every even convex sequence that tends to $0$ is the sequence of coefficients of an integrable function. Compare @ex:fser-slow-decay, where the coefficients decay as slowly as we like. [@folland1999, Chapter 8] treats convolution and Fourier series on the torus in any dimension.
 
 In Mathlib [@mathlib2026], the circle of length $T$ is `AddCircle T` with the measure `AddCircle.haarAddCircle` of mass $1$, the wave $e_n$ is `fourier n`, and the coefficient is `fourierCoeff`. For a function on an interval, `fourierCoeffOn_eq_integral` gives the integral of @def:fser-fourier-coefficient. @prop:fser-derivative is `fourierCoeffOn_of_hasDerivAt`, @thm:fser-absolute-convergence is `hasSum_fourier_series_of_summable`, and `span_fourier_closure_eq_top` gives the density behind @thm:fser-uniqueness. Mathlib has the Riemann-Lebesgue lemma on $\mathbb{R}$ (`Real.zero_at_infty_fourier`) and on $\mathbb{R}^n$ (`Real.zero_at_infty_vector_fourierIntegral`), but not the lemma on the circle or the product rule for the coefficients of a convolution.

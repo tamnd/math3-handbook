@@ -2,7 +2,7 @@
 title: Functions on the circle
 ---
 
-A function with the period $2\pi$ is fixed by its values on any interval of length $2\pi$. It is cleaner to view it as a function on a space where the period is built in. This section sets up that space, its measure and its spaces $L^p$.
+A function with the period $2\pi$ is fixed by its values on any interval of length $2\pi$. It is cleaner to view it as a function on a space where the period is built in.
 
 ## The circle and its measure
 
@@ -26,11 +26,11 @@ with functions equal almost everywhere identified. $L^\infty(\mathbb{T})$ has th
 
 Since the measure has the mass $1$, the norms increase with $p$ (@prop:lsp-inclusions):
 $$ \lVert f \rVert_1 \le \lVert f \rVert_2 \le \lVert f \rVert_\infty . $$
-So $L^\infty(\mathbb{T}) \subseteq L^2(\mathbb{T}) \subseteq L^1(\mathbb{T})$. The largest space $L^1(\mathbb{T})$ is where the Fourier coefficients make sense. The space $L^2(\mathbb{T})$ has the inner product $\langle f, g \rangle = \frac{1}{2\pi} \int_{-\pi}^{\pi} \overline{f} g$. By @thm:hilb-trig-complete, the functions $e_n(\theta) = e^{i n \theta}$, $n \in \mathbb{Z}$, form a complete orthonormal system of it.
+So $L^\infty(\mathbb{T}) \subseteq L^2(\mathbb{T}) \subseteq L^1(\mathbb{T})$. The space $L^2(\mathbb{T})$ has the inner product $\langle f, g \rangle = \frac{1}{2\pi} \int_{-\pi}^{\pi} \overline{f} g$. By @thm:hilb-trig-complete, the functions $e_n(\theta) = e^{i n \theta}$, $n \in \mathbb{Z}$, form a complete orthonormal system of it.
 
 ## Translation
 
-For $a \in \mathbb{R}$ and $f$ on $\mathbb{T}$, the translate $f(\theta - a)$ is again a function on $\mathbb{T}$. By @eq:fser-shift it has the same norm in each $L^p(\mathbb{T})$. Translation is continuous in $L^p$ for $p < \infty$, as on $\mathbb{R}^n$.
+For $a \in \mathbb{R}$ and $f$ on $\mathbb{T}$, the translate $f(\theta - a)$ is again a function on $\mathbb{T}$. By @eq:fser-shift it has the same norm in each $L^p(\mathbb{T})$.
 
 ::: lemma lem:fser-translation (Continuity of translation on the circle)
 Let $1 \le p < \infty$ and $f \in L^p(\mathbb{T})$. Then $\lVert f(\cdot - a) - f \rVert_p \to 0$ as $a \to 0$.

@@ -2,7 +2,7 @@
 title: Fourier coefficients
 ---
 
-A1 defined the [[fourier-coefficient|Fourier coefficients]] of a vector with respect to an orthonormal system. For the system $e_n(\theta) = e^{i n \theta}$ of $L^2(\mathbb{T})$, the coefficient of $f$ is $\langle e_n, f \rangle$. The integral that defines it makes sense for every $f \in L^1(\mathbb{T})$, and this is the setting of the whole volume.
+A1 defined the [[fourier-coefficient|Fourier coefficients]] of a vector with respect to an orthonormal system. For the system $e_n(\theta) = e^{i n \theta}$ of $L^2(\mathbb{T})$, the coefficient of $f$ is $\langle e_n, f \rangle$. The integral that defines it makes sense for every $f \in L^1(\mathbb{T})$.
 
 ## Coefficients and series
 
@@ -13,14 +13,14 @@ $$ \hat f(n) = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(\theta) e^{-i n \theta} \, d\t
 
 Since $|e^{-i n \theta}| = 1$, each coefficient is bounded by the norm:
 $$ |\hat f(n)| \le \lVert f \rVert_1 \qquad (n \in \mathbb{Z}) . $$ {#eq:fser-coefficient-bound}
-The map $f \mapsto \hat f(n)$ is linear, and by @eq:fser-shift the integral may run over any interval of length $2\pi$. For $f \in L^2(\mathbb{T})$, $\hat f(n) = \langle e_n, f \rangle$.
+The map $f \mapsto \hat f(n)$ is linear, and by @eq:fser-shift the integral may run over any interval of length $2\pi$.
 
 ::: definition def:fser-fourier-series (Fourier series)
 The **Fourier series** of $f \in L^1(\mathbb{T})$ is the formal series $\sum_{n \in \mathbb{Z}} \hat f(n) e^{i n \theta}$. We write
 $$ f \sim \sum_{n \in \mathbb{Z}} \hat f(n) e^{i n \theta} . $$
 :::
 
-The series is formal: it is a list of coefficients, and it says nothing yet about convergence. To speak of convergence we sum symmetrically.
+The series is formal, and says nothing yet about convergence. To speak of convergence we sum symmetrically.
 
 ::: definition def:fser-partial-sum (Partial sum)
 Let $f \in L^1(\mathbb{T})$ and $N \ge 0$. The **partial sum of the Fourier series** of $f$ of order $N$ is the trigonometric polynomial
@@ -28,7 +28,7 @@ $$ S_N f(\theta) = \sum_{n = -N}^{N} \hat f(n) e^{i n \theta} . $$ {#eq:fser-par
 The series converges at $\theta$ when $S_N f(\theta)$ converges as $N \to \infty$.
 :::
 
-By @thm:hilb-parseval and @thm:hilb-trig-complete, $S_N f \to f$ in $L^2(\mathbb{T})$ for each $f \in L^2(\mathbb{T})$, and $\lVert f \rVert_2^2 = \sum |\hat f(n)|^2$. For $f \in L^1(\mathbb{T})$ outside $L^2(\mathbb{T})$ these tools give nothing. Convergence at a point, uniformly or in $L^1$ is the subject of Chapters 2 to 4.
+By @thm:hilb-parseval and @thm:hilb-trig-complete, $S_N f \to f$ in $L^2(\mathbb{T})$ for each $f \in L^2(\mathbb{T})$, and $\lVert f \rVert_2^2 = \sum |\hat f(n)|^2$. Convergence at a point, uniformly or in $L^1$ is the subject of Chapters 2 to 4.
 
 The real form of the series groups the terms for $n$ and $-n$. Put
 $$ a_n = \hat f(n) + \hat f(-n) = \frac{1}{\pi} \int_{-\pi}^{\pi} f(\theta) \cos n \theta \, d\theta , \qquad b_n = i \big( \hat f(n) - \hat f(-n) \big) = \frac{1}{\pi} \int_{-\pi}^{\pi} f(\theta) \sin n \theta \, d\theta . $$ {#eq:fser-real-form}
@@ -86,7 +86,7 @@ The rule is exact for a trigonometric polynomial $P = \sum_{|m| < M/2} p_m e_m$.
 
 N5 introduced the [[poisson-kernel|Poisson kernel]] (@def:harm-poisson-kernel). For $0 \le r < 1$ it is
 $$ P_r(\theta) = \sum_{n \in \mathbb{Z}} r^{|n|} e^{i n \theta} = \frac{1 - r^2}{1 - 2 r \cos \theta + r^2} , $$
-by @eq:harm-kernel. The series gives its coefficients at once.
+by @eq:harm-kernel.
 
 ::: proposition prop:fser-poisson-coefficients (Coefficients of the Poisson kernel)
 For $0 \le r < 1$ and $n \in \mathbb{Z}$, $\hat P_r(n) = r^{|n|}$. In particular $P_r > 0$ and $\frac{1}{2\pi} \int_{-\pi}^{\pi} P_r = 1$.
@@ -106,8 +106,6 @@ Left: the Poisson kernel $P_r$ on $[-\pi, \pi]$ for $r = 0.5$, $0.8$ and $0.95$,
 
 ## Symmetries
 
-The coefficients turn the simple operations on functions into simple operations on sequences.
-
 ::: proposition prop:fser-symmetries (Translation, modulation, conjugation, reflection)
 Let $f \in L^1(\mathbb{T})$, $a \in \mathbb{R}$ and $k \in \mathbb{Z}$. For all $n \in \mathbb{Z}$:
 
@@ -121,7 +119,7 @@ Let $f \in L^1(\mathbb{T})$, $a \in \mathbb{R}$ and $k \in \mathbb{Z}$. For all 
 For 1, substitute $\theta = \varphi + a$ and use @eq:fser-shift: $\hat g(n) = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(\varphi) e^{-i n (\varphi + a)} \, d\varphi = e^{-i n a} \hat f(n)$. For 2, $e^{i k \theta} e^{-i n \theta} = e^{-i (n - k) \theta}$. For 3, take the conjugate of the integral for $\hat f(-n)$. For 4, substitute $\theta = -\varphi$, which maps $[-\pi, \pi]$ onto itself.
 :::
 
-So a translation keeps the sizes $|\hat f(n)|$ and turns the phases, and a modulation moves the coefficients along $\mathbb{Z}$. @fig:fser-modulation shows both for a Poisson kernel. Parts 3 and 4 give the familiar cases. A real $f$ has $\hat f(-n) = \overline{\hat f(n)}$. An even $f$ has $\hat f(-n) = \hat f(n)$, so $b_n = 0$ and its series is a cosine series. An odd $f$ has $\hat f(-n) = -\hat f(n)$, so $a_n = 0$ and its series is a sine series. The triangle wave is real and even, and its coefficients are real. The square wave and the sawtooth are real and odd, and their coefficients are imaginary.
+So a translation keeps the sizes $|\hat f(n)|$ and turns the phases, and a modulation moves the coefficients along $\mathbb{Z}$. @fig:fser-modulation shows both for a Poisson kernel. A real $f$ has $\hat f(-n) = \overline{\hat f(n)}$. An even $f$ has $\hat f(-n) = \hat f(n)$, so $b_n = 0$ and its series is a cosine series. An odd $f$ has $\hat f(-n) = -\hat f(n)$, so $a_n = 0$ and its series is a sine series. The triangle wave is real and even, and its coefficients are real. The square wave and the sawtooth are real and odd, and their coefficients are imaginary.
 
 ::: figure fig:fser-modulation {fig=n8-fser-modulation width=0.95}
 Left: $f = P_{0.6}$ and its translate $f(\theta - \pi/2)$. Right: the sizes of the coefficients for $|n| \le 8$. The function and its translate have the same sizes $0.6^{|n|}$ (filled dots). The modulation $e^{4 i \theta} f$ has the sizes $0.6^{|n - 4|}$ (hollow dots), the same values moved $4$ places to the right.

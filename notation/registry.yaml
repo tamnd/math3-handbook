@@ -231,6 +231,8 @@ symbols:
         meaning: the pure braid group on n strands, as P_n
       - scope: C5/12-matrix-completion
         meaning: the sampling operator P_Omega, which keeps the entries in Omega and sets the others to zero
+      - meaning: the Poisson kernel P_r of the circle, the sum of r^{abs(n)} e^{i n theta}, which is (1 - r^2)/(1 - 2 r cos theta + r^2) for 0 <= r < 1
+        scope: N8
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix

@@ -10,8 +10,6 @@ come closer to the steps as $N$ grows, as @fig:fser-opening shows. Fourier claim
 Left: the square wave on $[-\pi, \pi]$ (black) and the partial sums $S_1$, $S_3$ and $S_5$ of its Fourier series. Each sum is $0$ at the jump $\theta = 0$. Right: the sawtooth $\theta$ on $(-\pi, \pi)$ and the partial sum $S_5$ of its series, which drops back to $0$ at $\pm \pi$.
 :::
 
-This chapter sets up the objects. A function on the circle has Fourier coefficients, and its Fourier series is a formal sum. We compute the coefficients of the basic waves and find the rules for translation, modulation and derivatives. The smoothness of a function shows in the decay of its coefficients. For every integrable function the coefficients tend to $0$, by the Riemann-Lebesgue lemma. Convolution turns into a product of coefficients, and the partial sums become convolutions with one kernel. Last, the coefficients determine the function, and when they are summable the series converges uniformly to it.
-
 ## Goals
 
 After this chapter you can:

@@ -22,8 +22,6 @@ Add over $j$. Since $f$ is continuous, the boundary terms telescope to $f(\pi) e
 The rule needs continuity on $\mathbb{T}$, not only on $(-\pi, \pi)$. The sawtooth has $f' = 1$ on $(-\pi, \pi)$, so $\widehat{f'}(n) = 0$ for $n \ne 0$. But $i n \hat f(n) = i n (-1)^n i / n = (-1)^{n+1}$. The rule fails because the sawtooth jumps at $\pi$, so the boundary terms of the proof do not cancel.
 :::
 
-Repeating the rule gives the decay of the coefficients of a smooth function.
-
 ::: proposition prop:fser-decay (Smoothness gives decay)
 Let $k \ge 1$, and let $f \in C^{k-1}(\mathbb{T})$ with $f^{(k-1)}$ piecewise $C^1$. Then $\widehat{f^{(k)}}(n) = (i n)^k \hat f(n)$, and for $n \ne 0$
 $$ |\hat f(n)| \le \frac{\lVert f^{(k)} \rVert_1}{|n|^k} . $$ {#eq:fser-decay}
@@ -52,7 +50,7 @@ By the Riemann-Lebesgue lemma of the next section, the integral in @eq:fser-jump
 The sizes $|\hat f(n)|$ on logarithmic scales. The square wave has $2/(\pi n)$ for odd $n$ (filled dots, slope $-1$). The triangle wave has $2/(\pi n^2)$ for odd $n$ (hollow dots, slope $-2$). The smooth function $e^{\cos \theta}$ has the coefficients $0.565$, $0.136$, $0.0222$, $0.00274$, $0.000271$ and $0.0000225$ for $n = 1, \dots, 6$, below every line of fixed slope.
 :::
 
-The coefficients of $e^{\cos \theta}$ come from the product $e^{e^{i\theta}/2} e^{e^{-i\theta}/2}$ of two exponential series. The coefficient of $e^{i n \theta}$ for $n \ge 0$ is $\sum_{m \ge 0} 2^{-(2m + n)} / (m! \, (m + n)!)$, and by @eq:fser-decay it is smaller than every power $|n|^{-k}$ times a constant.
+Since $e^{\cos \theta}$ is $C^k$ for every $k$, @eq:fser-decay bounds its coefficients by a constant times $|n|^{-k}$ for every $k$.
 
 ## Bounded variation
 

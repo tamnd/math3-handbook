@@ -19,7 +19,7 @@ $$ |\hat f(n)| \le |\widehat{(f - s)}(n)| + |\hat s(n)| \le \lVert f - s \rVert_
 for all large $|n|$.
 :::
 
-The proof is the pattern of approximation in this volume: prove a statement for a dense class, and carry it to all of $L^1$ with a bound in the norm. N1 proved the same statement for the integral $\int_a^b f(x) \sin \lambda x \, dx$ of a Riemann integrable $f$, with $\lambda \to \infty$ through the reals (@exr:ftc-riemann-lebesgue). @exr:fser-riemann-lebesgue-translation gives a second proof, from the continuity of translation.
+N1 proved the same statement for the integral $\int_a^b f(x) \sin \lambda x \, dx$ of a Riemann integrable $f$, with $\lambda \to \infty$ through the reals (@exr:ftc-riemann-lebesgue). @exr:fser-riemann-lebesgue-translation gives a second proof, from the continuity of translation.
 
 @fig:fser-riemann-lebesgue shows the mechanism. The mean of $f(\theta) \cos n\theta$ is the real part of $\hat f(n)$ for a real $f$. As $n$ grows, $f$ changes little over one period of $\cos n\theta$, and the positive and the negative lobes cancel.
 
@@ -33,11 +33,7 @@ By @eq:fser-coefficient-bound and the lemma, the map $f \mapsto \hat f$ is a bou
 $$ L^1(\mathbb{T}) \to c_0(\mathbb{Z}) , \qquad \sup_n |\hat f(n)| \le \lVert f \rVert_1 , $$
 into the space of the sequences on $\mathbb{Z}$ that tend to $0$ at both ends, with the sup norm. N7 studied this map in the real form, with the coefficients $a_k$ and $b_k$ (@prop:omap-fourier-not-onto). It proved there that the map goes into $c_0$, by the argument above, that it is one to one, and, by the bounded inverse theorem, that it is not onto. Section 1.7 gives a second proof that it is one to one.
 
-So not every null sequence is a sequence of coefficients. Some are: if $(a_n)$ is even, tends to $0$ and is convex on $n \ge 0$, that is $a_{n-1} + a_{n+1} \ge 2 a_n$ for $n \ge 1$, then $a_n = \hat f(n)$ for some $f \in L^1(\mathbb{T})$ with $f \ge 0$. This theorem is stated here without proof, from [@katznelson2004, Chapter I]. It gives, for instance, coefficients $1/\log(|n| + 2)$, which tend to $0$ more slowly than every power.
-
 ## No rate of decay
-
-The lemma gives no rate, and none is possible, even for continuous functions.
 
 ::: example ex:fser-slow-decay (Coefficients that decay as slowly as we like)
 Let $\varepsilon_n > 0$ with $\varepsilon_n \to 0$. Choose $n_1 < n_2 < \dots$ with $\varepsilon_{n_k} \le 2^{-k}$, and let

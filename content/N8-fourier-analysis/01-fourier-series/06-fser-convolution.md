@@ -2,7 +2,7 @@
 title: Convolution on the circle
 ---
 
-N6 defined the convolution of two integrable functions on $\mathbb{R}^n$ (@def:fub-convolution). On the circle the same integral runs over one period, with the measure $d\varphi / 2\pi$. The coefficients turn it into a product, and this is the main tool of the next chapters.
+N6 defined the convolution of two integrable functions on $\mathbb{R}^n$ (@def:fub-convolution). On the circle the same integral runs over one period, with the measure $d\varphi / 2\pi$. The coefficients turn it into a product.
 
 ::: definition def:fser-convolution (Convolution on the circle)
 Let $f, g \in L^1(\mathbb{T})$. The **convolution on the circle** of $f$ and $g$ is
@@ -10,7 +10,7 @@ $$ (f * g)(\theta) = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(\theta - \varphi) \, g(\
 at each $\theta$ where the integral converges absolutely.
 :::
 
-By @eq:fser-shift, $f * g$ has the period $2\pi$, and the integral may run over any interval of length $2\pi$. The value $(f * g)(\theta)$ is a mean of the values of $f$ near $\theta$, weighted by $g$: the point $\theta - \varphi$ is $\theta$ moved back by $\varphi$.
+By @eq:fser-shift, $f * g$ has the period $2\pi$, and the integral may run over any interval of length $2\pi$.
 
 ::: theorem thm:fser-convolution (Convolution on the circle)
 Let $f, g, k \in L^1(\mathbb{T})$.
@@ -41,8 +41,6 @@ $$ S_N f = D_N * f , \qquad D_N(\theta) = \sum_{|n| \le N} e^{i n \theta} . $$ {
 The trigonometric polynomial $D_N$ is the Dirichlet kernel. Chapter 2 finds a closed form for it and studies the convergence of $S_N f$ through it.
 
 In the same way, N5 defined the Poisson integral of $g$ on the circle as $P[g](r e^{i \theta}) = \frac{1}{2\pi} \int_0^{2\pi} P_r(\theta - t) g(t) \, dt$ (@def:harm-poisson-integral). This is $(P_r * g)(\theta)$. By part 2 and @prop:fser-poisson-coefficients, its coefficients are $r^{|n|} \hat g(n)$. So $P_r * g$ is the series of $g$ with the factors $r^{|n|}$ put in, and as $r \to 1$ these factors tend to $1$.
-
-Neither kernel is an identity for the convolution, and no function is. If $u * f = f$ for all $f \in L^1(\mathbb{T})$, then $f = e_n$ gives $\hat u(n) = 1$ for all $n$, against the Riemann-Lebesgue lemma. What exists are families $(u_k)$ with $u_k * f \to f$, and Chapters 2 and 3 build them.
 
 ## Smoothing
 
@@ -88,7 +86,7 @@ for j := range out {
 }
 ```
 
-Steps 4 to 6 give $w_j = \frac{1}{M} \sum_k x_{j-k} y_k$, by the orthogonality of the discrete exponentials. The function `dft` of the package is the direct sum, with $M^2$ terms. A fast transform would give the $M$ values with about $M \log M$ operations, against $M^2$ for the direct cyclic sum. With $M = 1024$ samples, the test of the package recovers the values $1$ at $0$, about $\frac12$ at $\pi/2$ and about $\frac18$ at $\pi/2 + \delta/2$ of @fig:fser-convolution.
+Steps 4 to 6 give $w_j = \frac{1}{M} \sum_k x_{j-k} y_k$, by the orthogonality of the discrete exponentials. The function `dft` of the package is the direct sum, with $M^2$ terms, and a fast transform needs about $M \log M$ operations. With $M = 1024$ samples, the test of the package recovers the values $1$ at $0$, about $\frac12$ at $\pi/2$ and about $\frac18$ at $\pi/2 + \delta/2$ of @fig:fser-convolution.
 
 ::: check chk:fser-convolution
 1. Let $f$ be the square wave. Find $e_2 * f$ and $e_1 * f$.
