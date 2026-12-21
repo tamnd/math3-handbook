@@ -1,7 +1,7 @@
 ---
 title: "Phức xích"
 source: content/G5-algebraic-topology/06-singular-homology/02-shom-chain-complex.md
-source_hash: "00000000"
+source_hash: "78bddde5"
 translator: agent
 reviewed_by: ""
 ---

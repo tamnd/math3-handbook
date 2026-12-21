@@ -1,7 +1,7 @@
 ---
 title: "Đếm các lỗ"
 source: content/G5-algebraic-topology/06-singular-homology/01-shom-examples.md
-source_hash: "00000000"
+source_hash: "a1df90a2"
 translator: agent
 reviewed_by: ""
 ---

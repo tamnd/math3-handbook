@@ -1,7 +1,7 @@
 ---
 title: "Nhóm cơ bản và H₁"
 source: content/G5-algebraic-topology/06-singular-homology/06-shom-hurewicz.md
-source_hash: "00000000"
+source_hash: "3d30e066"
 translator: agent
 reviewed_by: ""
 ---

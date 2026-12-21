@@ -1,7 +1,7 @@
 ---
-title: "Đơn hình và kỳ dị"
+title: "So sánh đơn hình và kỳ dị"
 source: content/G5-algebraic-topology/06-singular-homology/07-shom-comparison.md
-source_hash: "00000000"
+source_hash: "465880b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ và số này chỉ phụ thuộc vào không gian $|X|$. Đây là lý do của
 
 ## Các mặt
 
-Đặc trưng Euler cho $b_2$ của mỗi mặt đóng. Đặt một đỉnh mới ở tâm của đa giác $4 g$ cạnh của $M_g$, và nối nó với các góc. Việc này cắt đa giác thành $4 g$ tam giác, và khi đặt tâm ở cuối trong mỗi tam giác, ta được một phức Delta. Nó có $2$ đỉnh, $2 g + 4 g$ cạnh và $4 g$ tam giác, nên $\chi = 2 - 2 g$. Với $b_0 = 1$ và $b_1 = 2 g$ từ @cor:shom-h1-examples, @eq:shom-euler cho $b_2(M_g) = 1$. Tương tự, đa giác của $N_h$ cho $\chi = 2 - 3 h + 2 h = 2 - h$, và với $b_1(N_h) = h - 1$ ta được $b_2(N_h) = 0$. Vì $H_2$ của một phức $2$ chiều là nhóm các chu trình $2$ chiều, một nhóm con của một nhóm tự do, nên nó không có xoắn.
+Đặc trưng Euler cho $b_2$ của mỗi mặt đóng. Đặt một đỉnh mới ở tâm của đa giác của $M_g$, đa giác có $4 g$ cạnh, và nối nó với các góc. Việc này cắt đa giác thành $4 g$ tam giác, và khi đặt tâm ở cuối trong mỗi tam giác, ta được một phức Delta. Nó có $2$ đỉnh, $2 g + 4 g$ cạnh và $4 g$ tam giác, nên $\chi = 2 - 2 g$. Với $b_0 = 1$ và $b_1 = 2 g$ từ @cor:shom-h1-examples, @eq:shom-euler cho $b_2(M_g) = 1$. Tương tự, đa giác của $N_h$ cho $\chi = 2 - 3 h + 2 h = 2 - h$, và với $b_1(N_h) = h - 1$ ta được $b_2(N_h) = 0$. Vì $H_2$ của một phức $2$ chiều là nhóm các chu trình $2$ chiều, một nhóm con của một nhóm tự do, nên nó không có xoắn.
 
 | Không gian | $b_0$ | $b_1$ | $b_2$ | Xoắn của $H_1$ | $\chi$ |
 | --- | --- | --- | --- | --- | --- |

@@ -1,7 +1,7 @@
 ---
 title: "Phức đơn hình và phức Delta"
 source: content/G5-algebraic-topology/06-singular-homology/03-shom-simplicial.md
-source_hash: "00000000"
+source_hash: "669aceb1"
 translator: agent
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ là một chu trình, và nó sinh ra các chu trình. Không có đơn hình $3
 Mỗi mặt dưới đây là một hình vuông được một đường chéo cắt thành hai tam giác, với các cạnh được dán lại. Các góc của hình vuông là $(0, 0)$, $(1, 0)$, $(1, 1)$ và $(0, 1)$. Đường chéo $c$ chạy từ $(0, 0)$ tới $(1, 1)$. Tam giác dưới $\sigma$ và tam giác trên $\tau$ có các đỉnh được sắp theo một thứ tự khớp với mọi mũi tên. Vậy mỗi mặt là không gian của một phức Delta với hai đơn hình $2$ chiều và ba đơn hình $1$ chiều $a$, $b$, $c$. Trong mỗi trường hợp, họ gồm hai từ của hai tam giác là một họ các từ theo nghĩa của @def:cw-polygon-word, nên @prop:cw-word-surface cho thấy không gian là một mặt đóng.
 
 ::: proposition prop:shom-torus (Đồng điều của mặt xuyến)
-Với phức Delta của @fig:shom-torus-delta, mặt xuyến có $H^\Delta_0 \cong \mathbb{Z}$, $H^\Delta_1 \cong \mathbb{Z}^2$, $H^\Delta_2 \cong \mathbb{Z}$, và $H^\Delta_n = 0$ khi $n \ge 3$.
+Mặt xuyến có $H^\Delta_0 \cong \mathbb{Z}$, $H^\Delta_1 \cong \mathbb{Z}^2$, $H^\Delta_2 \cong \mathbb{Z}$, và $H^\Delta_n = 0$ khi $n \ge 3$, với phức Delta của @fig:shom-torus-delta.
 :::
 
 ::: figure fig:shom-torus-delta {fig=g5-shom-torus-delta width=0.45}
@@ -111,7 +111,7 @@ Vì $\partial_1 = 0$ nên ta được $H^\Delta_0 = \mathbb{Z} v$. Các chu trì
 :::
 
 ::: proposition prop:shom-rp2 (Đồng điều của mặt phẳng xạ ảnh)
-Với phức Delta của @fig:shom-rp2-delta, mặt phẳng xạ ảnh có $H^\Delta_0 \cong \mathbb{Z}$, $H^\Delta_1 \cong \mathbb{Z}/2$ và $H^\Delta_n = 0$ khi $n \ge 2$.
+Mặt phẳng xạ ảnh có $H^\Delta_0 \cong \mathbb{Z}$, $H^\Delta_1 \cong \mathbb{Z}/2$ và $H^\Delta_n = 0$ khi $n \ge 2$, với phức Delta của @fig:shom-rp2-delta.
 :::
 
 ::: figure fig:shom-rp2-delta {fig=g5-shom-rp2-delta width=0.45}
@@ -125,7 +125,7 @@ $$ \partial \sigma = b - a + c , \qquad \partial \tau = a - b + c . $$
 :::
 
 ::: proposition prop:shom-klein (Đồng điều của chai Klein)
-Với phức Delta của @fig:shom-klein-delta, chai Klein có $H^\Delta_0 \cong \mathbb{Z}$, $H^\Delta_1 \cong \mathbb{Z} \oplus \mathbb{Z}/2$ và $H^\Delta_n = 0$ khi $n \ge 2$.
+Chai Klein có $H^\Delta_0 \cong \mathbb{Z}$, $H^\Delta_1 \cong \mathbb{Z} \oplus \mathbb{Z}/2$ và $H^\Delta_n = 0$ khi $n \ge 2$, với phức Delta của @fig:shom-klein-delta.
 :::
 
 ::: figure fig:shom-klein-delta {fig=g5-shom-klein-delta width=0.45}
@@ -142,11 +142,11 @@ Ba mặt này khác nhau ở $H_2$ và ở phần xoắn của $H_1$. Mặt xuy�
 
 ## Tính các ma trận biên bằng máy
 
-Một phức đơn hình hữu hạn được cho bởi các mặt tối đại của nó, tức là các đơn hình không nằm trong đơn hình nào lớn hơn. Chương trình liệt kê các mặt và dựng các ma trận.
+Một phức đơn hình hữu hạn được cho bởi các mặt cực đại của nó, tức là các đơn hình không nằm trong đơn hình nào lớn hơn. Chương trình liệt kê các mặt và dựng các ma trận.
 
-::: algorithm alg:shom-boundary (Các ma trận biên từ các mặt tối đại)
-1. đầu vào: một danh sách các mặt tối đại, mỗi mặt là một tập các đỉnh lấy từ một tập có thứ tự
-2. với mỗi mặt tối đại, thêm mọi tập con khác rỗng của nó vào một tập các đơn hình; viết mỗi đơn hình thành một danh sách đã sắp xếp $[v_0, \ldots, v_n]$
+::: algorithm alg:shom-boundary (Các ma trận biên từ các mặt cực đại)
+1. đầu vào: một danh sách các mặt cực đại, mỗi mặt là một tập các đỉnh lấy từ một tập có thứ tự
+2. với mỗi mặt cực đại, thêm mọi tập con khác rỗng của nó vào một tập các đơn hình; viết mỗi đơn hình thành một danh sách đã sắp xếp $[v_0, \ldots, v_n]$
 3. sắp xếp các đơn hình của mỗi chiều $n$ và đánh số chúng $0, 1, \ldots, c_n - 1$
 4. với mỗi $n \ge 1$, bắt đầu với ma trận không $D_n$ cỡ $c_{n-1} \times c_n$
 5. với mỗi đơn hình $n$ chiều $s$ có số thứ tự $k$ và mỗi $i$ từ $0$ tới $n$, tìm số thứ tự $j$ của $s$ khi bỏ $v_i$ đi. Đặt phần tử $(j, k)$ của $D_n$ bằng $(-1)^i$

@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G5-algebraic-topology/06-singular-homology/exercises.md
-source_hash: "00000000"
+source_hash: "cdd3c7c4"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/G5-algebraic-topology/06-singular-homology/notes.md
-source_hash: "00000000"
+source_hash: "9902c0fd"
 translator: agent
 reviewed_by: ""
 ---

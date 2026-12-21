@@ -1,7 +1,7 @@
 ---
 title: "Đồng điều đơn hình và đồng điều kỳ dị"
 source: content/G5-algebraic-topology/06-singular-homology/index.md
-source_hash: "00000000"
+source_hash: "db82158e"
 translator: agent
 reviewed_by: ""
 ---
