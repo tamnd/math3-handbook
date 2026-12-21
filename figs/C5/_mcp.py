@@ -1,7 +1,8 @@
 """C5, helpers of the figure programs of Chapter 12. They read the 1797 digits of 8 by 8 pixels of
 examples/C5/data/digits8x8.csv and compute what the Go package examples/C5/complete computes: the sampling masks,
 singular value thresholding, soft-impute along a path of penalties, alternating least squares, simulated matrices
-of low rank, and robust principal components by the alternating direction method.
+of low rank, and robust principal components by the alternating direction method. The function cells draws a matrix
+as coloured cells.
 
 Random numbers come from SplitMix64 through the class Rng of _jll.py, which gives the stream of cluster.Rng in Go
 bit for bit, so that both languages hide the same entries and draw the same simulated matrices."""
@@ -10,6 +11,7 @@ import numpy as np
 
 from _eym import digits
 from _jll import Rng
+from mhb.figlib import tint
 
 GRID_STEPS = 14      # the penalties lam_max 0.7^j, j = 1, ..., 14, of the path
 RATIO = 0.7
@@ -145,3 +147,63 @@ def rpca(Mx, lam=None, tol=1e-7, maxit=1000):
         if np.linalg.norm(R) <= tol * norm:
             break
     return L, S, it
+
+
+def cells(c, K, colour, x0, y0, side):
+    """Draws the square matrix of keys K as cells in a square of the given side with lower left corner (x0, y0), row 0
+    on top. A run of equal keys in a row is one rectangle, of the fill colour(key), or none when that is None."""
+    n = K.shape[0]
+    h = side / n
+    for i in range(n):
+        j = 0
+        while j < n:
+            k = j
+            while k + 1 < n and K[i, k + 1] == K[i, j]:
+                k += 1
+            fill = colour(K[i, j])
+            if fill is not None:
+                ya, yb = y0 + side - (i + 1) * h, y0 + side - i * h
+                c.polygon([(x0 + j * h, ya), (x0 + (k + 1) * h, ya), (x0 + (k + 1) * h, yb), (x0 + j * h, yb)],
+                          fill=fill, color=None)
+            j = k + 1
+    c.polygon([(x0, y0), (x0 + side, y0), (x0 + side, y0 + side), (x0, y0 + side)], color="ink", width=0.4)
+
+
+def signed(V, top, levels=4):
+    """Keys -levels, ..., levels for the entries of V on the scale [-top, top]."""
+    return np.clip(np.rint(V / top * levels), -levels, levels).astype(int)
+
+
+def signed_colour(levels=4):
+    """Positive keys in tints of the first series colour, negative ones in the second, zero blank."""
+    def colour(q):
+        if q == 0:
+            return None
+        return tint("series1" if q > 0 else "series2", 1 - 0.85 * abs(q) / levels)
+    return colour
+
+
+def digit_keys(x, m=None, levels=16):
+    """Keys 0, ..., 16 for the grey levels of a digit, rounded and clipped, and -1 for the hidden pixels (m False)."""
+    K = np.clip(np.rint(x), 0, levels).astype(int).reshape(8, 8)
+    if m is not None:
+        K[~m.reshape(8, 8)] = -1
+    return K
+
+
+def digit_colour(levels=16):
+    """White for 0, black for 16, and a tint of the accent for a hidden pixel."""
+    def colour(q):
+        if q < 0:
+            return tint("accent", 0.55)
+        return None if q == 0 else tint("ink", 1 - q / levels)
+    return colour
+
+
+def digits_path(frac=0.5):
+    """The digits, the mask with seed 12 of the fraction, the column means, the penalties and the path."""
+    X, _ = digits()
+    M = mask(12, X.shape, frac)
+    mu, Y = centre(X, M)
+    lams = grid(Y, M)
+    return X, M, mu, Y, lams, path(Y, M, lams)
