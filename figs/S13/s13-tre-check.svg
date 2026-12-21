@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.29pt" height="128.9pt" viewBox="0 0 258.29 128.9">
 <!-- figure s13-tre-check from figs/S13/s13-tre-check.py, function check; fig:tre-check -->
-<metadata id="m3-figure">{"name": "s13-tre-check", "source": "figs/S13/s13-tre-check.py", "function": "check", "labels": ["fig:tre-check"], "sha256": "e0202f9083509eb9037f93784cd3277a9d06aaab0d705d4a20b3f545e2be253d", "alt": "A bar graph for 400 tosses of three coins by the class. The relative frequencies of 0, 1, 2 and 3 heads are 0.13, 0.37, 0.38 and 0.12. A dashed mark across each bar shows the probability: 0.125, 0.375, 0.375 and 0.125. Each bar is close to its mark."}</metadata>
+<metadata id="m3-figure">{"name": "s13-tre-check", "source": "figs/S13/s13-tre-check.py", "function": "check", "labels": ["fig:tre-check"], "sha256": "9d097ae576a508e38b524abe82eb5b6fcc748267a6bc7b481b3ade49cb5d6ebd", "alt": "A bar graph for 400 tosses of three coins by the class. The relative frequencies of 0, 1, 2 and 3 heads are 0.13, 0.37, 0.38 and 0.12. A dashed mark across each bar shows the probability: 0.125, 0.375, 0.375 and 0.125. Each bar is close to its mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -161,36 +161,36 @@
 <use xlink:href="#glyph-1-0" x="66.631" y="124.241"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="82.884" y="98.12"/>
-<use xlink:href="#glyph-1-1" x="86.118" y="98.12"/>
-<use xlink:href="#glyph-1-2" x="87.648" y="98.12"/>
-<use xlink:href="#glyph-1-5" x="90.882" y="98.12"/>
+<use xlink:href="#glyph-1-0" x="62.632" y="91.307"/>
+<use xlink:href="#glyph-1-1" x="65.866" y="91.307"/>
+<use xlink:href="#glyph-1-2" x="67.396" y="91.307"/>
+<use xlink:href="#glyph-1-5" x="70.63" y="91.307"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="110.843" y="124.227"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="127.097" y="60.667"/>
-<use xlink:href="#glyph-1-1" x="130.331" y="60.667"/>
-<use xlink:href="#glyph-1-5" x="131.861" y="60.667"/>
-<use xlink:href="#glyph-1-6" x="135.095" y="60.667"/>
+<use xlink:href="#glyph-1-0" x="106.844" y="53.038"/>
+<use xlink:href="#glyph-1-1" x="110.078" y="53.038"/>
+<use xlink:href="#glyph-1-5" x="111.608" y="53.038"/>
+<use xlink:href="#glyph-1-6" x="114.842" y="53.038"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="155.057" y="124.241"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="171.31" y="59.109"/>
-<use xlink:href="#glyph-1-1" x="174.544" y="59.109"/>
-<use xlink:href="#glyph-1-5" x="176.074" y="59.109"/>
-<use xlink:href="#glyph-1-7" x="179.308" y="59.109"/>
+<use xlink:href="#glyph-1-0" x="151.058" y="52.295"/>
+<use xlink:href="#glyph-1-1" x="154.291" y="52.295"/>
+<use xlink:href="#glyph-1-5" x="155.822" y="52.295"/>
+<use xlink:href="#glyph-1-7" x="159.055" y="52.295"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="199.269" y="124.241"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="215.523" y="99.675"/>
-<use xlink:href="#glyph-1-1" x="218.757" y="99.675"/>
-<use xlink:href="#glyph-1-2" x="220.287" y="99.675"/>
-<use xlink:href="#glyph-1-3" x="223.521" y="99.675"/>
+<use xlink:href="#glyph-1-0" x="195.27" y="92.07"/>
+<use xlink:href="#glyph-1-1" x="198.504" y="92.07"/>
+<use xlink:href="#glyph-1-2" x="200.034" y="92.07"/>
+<use xlink:href="#glyph-1-3" x="203.268" y="92.07"/>
 </g>
 </svg>

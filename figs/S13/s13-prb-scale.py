@@ -15,4 +15,8 @@ EVENTS = {"A": lambda k: k == 7, "B": lambda k: k == 6, "C": lambda k: k % 2 == 
 def scale(c):
     p = {e: Fraction(sum(1 for k in DIE if f(k)), 6) for e, f in EVENTS.items()}
     assert p == {"A": 0, "B": Fraction(1, 6), "C": Fraction(1, 2), "D": Fraction(5, 6), "E": 1}
+    n0 = len(c.items)
     probline(c, 0.3, 5.0, 0.0, marks=[(v, r"\text{" + e + "}", True) for e, v in p.items()])
+    for it in c.items[n0:]:  # the letters clear the ticks above the line
+        if it["kind"] == "label" and it["pos"] == "above":
+            it["gap"] = 5.5
