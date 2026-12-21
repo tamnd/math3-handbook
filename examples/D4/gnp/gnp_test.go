@@ -130,7 +130,7 @@ func TestGiantSize(t *testing.T) {
 }
 
 func TestIsolatedMean(t *testing.T) {
-	// At p = ln n / n the mean number of isolated vertices is n (1 - p)^(n - 1), about 0.99 for n = 1000. The mean of
+	// At p = ln n / n the mean number of isolated vertices is n (1 - p)^(n - 1), about 0.98 for n = 1000. The mean of
 	// 400 samples lies within 0.2 of it.
 	rng := rand.New(rand.NewPCG(11, 2))
 	n := 1000

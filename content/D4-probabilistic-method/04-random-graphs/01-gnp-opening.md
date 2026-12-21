@@ -85,14 +85,19 @@ $$ \mathbb{P}\Big( \Big\lfloor \frac{\ln U}{\ln (1 - p)} \Big\rfloor \ge j \Big)
 3. return the edges
 :::
 
-The program `Sample` keeps the position as the pair $\{w, v\}$; when $w$ passes $v - 1$, it moves to the next $v$.
+The program `Sample` keeps the position as the pair $\{w, v\}$; when $w$ passes $v - 1$, it moves to the next $v$. It uses `Log1p`, so that a tiny $p$ does not give $\ln(1 - p) = 0$, and it stops when a skip passes all the pairs.
 
 ```go file=examples/D4/gnp/gnp.go region=sample
-lq := math.Log(1 - p)
+lq := math.Log1p(-p)
+pairs := float64(n) * float64(n-1) / 2
 v, w := 1, -1
 for v < n {
     r := 1 - rng.Float64() // r lies in (0, 1]
-    w += 1 + int(math.Floor(math.Log(r)/lq))
+    s := math.Floor(math.Log(r) / lq)
+    if s >= pairs { // the skip passes the last pair
+        break
+    }
+    w += 1 + int(s)
     for w >= v && v < n {
         w -= v
         v++

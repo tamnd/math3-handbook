@@ -22,7 +22,7 @@ Containing a triangle and being connected are increasing, or an [increasing grap
 One sample of uniform numbers nests the graphs for all $p$ at once, as in @fig:gnp-coupling.
 
 ::: figure fig:gnp-coupling {fig=d4-gnp-coupling width=1}
-The coupling for $n = 6$, $p = 0.3$ and $p' = 0.6$. (a) A uniform $U_e$ on each pair. (b) $G_p$ (solid) has the pairs with $U_e \le p$, and $G_{p'}$ adds the dashed pairs with $p < U_e \le p'$.
+The coupling for $n = 6$, $p = 0.3$ and $p' = 0.6$ (seed 17). (a) A uniform $U_e$ on each pair. (b) $G_p$ (solid) has the pairs with $U_e \le p$, and $G_{p'}$ adds the dashed pairs with $p < U_e \le p'$.
 :::
 
 ::: proposition prop:gnp-monotone-coupling (The probability of an increasing property grows with p)

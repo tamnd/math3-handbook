@@ -133,7 +133,7 @@ With the generator `rand.NewPCG(2026, 2)` and `Scan(1000, ps, 1000, Connected, r
 | $0$ | 0.372 | 0.368 |
 | $1$ | 0.688 | 0.692 |
 
-The standard errors of the estimates are about $0.008$, $0.015$ and $0.015$, so the differences are within the noise of 1000 samples. The test `TestConnectedScan` checks these values.
+The standard errors of the estimates are about $0.008$, $0.015$ and $0.015$, so the differences are within the noise of 1000 samples. The test `TestConnectedScan` prints these values and checks that each lies within 0.05 of the limit.
 :::
 
 ::: solution exr:gnp-lean-apply

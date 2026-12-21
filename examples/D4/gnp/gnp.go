@@ -29,11 +29,16 @@ func Sample(n int, p float64, rng *rand.Rand) []Edge {
 		return edges
 	}
 	// region sample
-	lq := math.Log(1 - p)
+	lq := math.Log1p(-p)
+	pairs := float64(n) * float64(n-1) / 2
 	v, w := 1, -1
 	for v < n {
 		r := 1 - rng.Float64() // r lies in (0, 1]
-		w += 1 + int(math.Floor(math.Log(r)/lq))
+		s := math.Floor(math.Log(r) / lq)
+		if s >= pairs { // the skip passes the last pair
+			break
+		}
+		w += 1 + int(s)
 		for w >= v && v < n {
 			w -= v
 			v++
