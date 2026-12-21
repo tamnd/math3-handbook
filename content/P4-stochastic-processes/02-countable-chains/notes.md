@@ -1,0 +1,19 @@
+---
+title: Notes
+---
+
+## History
+
+Andrei Markov introduced chains in 1906, to show that the law of large numbers does not need independence [@markov1906]. Paul and Tatiana Ehrenfest proposed their urn model in 1907, to explain how a system that returns to each state can still look irreversible [@ehrenfest1907]. George Pólya proved in 1921 that the simple random walk returns to its start in one and two dimensions, and not in three [@polya1921]. Wolfgang Doeblin proved the convergence of finite chains in 1938 by running two copies until they meet, the first coupling argument [@doeblin1938]. Mark Kac proved in 1947 that the mean return time to a set is the reciprocal of its probability, and used it on the Ehrenfest model [@kac1947]. K. R. Gabriel and J. Neumann fitted a chain with two states to the daily rain at Tel Aviv in 1962 [@gabrielneumann1962]. This chapter uses their model with the record of the NOAA daily network for Los Angeles [@noaaghcnd2026; @menne2012].
+
+## Where it goes
+
+Chapter 3 decides recurrence and positive recurrence by harmonic functions and drift conditions, without the excursion measure. Chapter 4 asks how fast the convergence of @thm:cmc-convergence is, and measures it by the mixing time. Chapter 7 proves the renewal theorem, which gives the convergence of $P^n(x, x)$ from the law of the return time alone. N10 treats the stationary chain as a dynamical system (@sec:cmc-link-n10).
+
+## Further reading
+
+James Norris (1997) proves the results of this chapter by the same excursion arguments, with many examples [@norris1997, Chapter 1]. Rick Durrett (2016) gives a short course with many exercises on chains [@durrett2016]. Rick Durrett (2019) treats chains on general spaces and their ergodic theory [@durrett2019, Chapter 5].
+
+## Lean
+
+Mathlib has Markov kernels as `ProbabilityTheory.IsMarkovKernel`, and a chain on a countable set is a kernel on a discrete space. Invariance is `ProbabilityTheory.Kernel.Invariant`, and detailed balance is `ProbabilityTheory.Kernel.IsReversible`, with `ProbabilityTheory.Kernel.IsReversible.invariant` for P1, @prop:detailed-balance-stationary. @exr:cmc-lean-reversible uses them. Hitting times of a process are `MeasureTheory.hitting`, and the strong law is `ProbabilityTheory.strong_law_ae_real`. Mathlib has no recurrence, excursions, positive recurrence or ergodic theorem for chains [@mathlib2026].
