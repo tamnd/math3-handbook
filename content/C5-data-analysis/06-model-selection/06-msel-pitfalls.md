@@ -8,7 +8,7 @@ Cross-validation is honest only if every step that looks at the responses is rep
 
 A common analysis has many measurements and few rows. It first keeps the measurements that differ most between the classes, and then cross-validates a classifier on the kept measurements. The selection has used the labels of all rows, including the rows that each fold later holds out.
 
-We simulate data without any signal. Each of 50 data sets, with the seeds 1 to 50, has 50 rows. From the generator SplitMix64 with the seed of the set we draw, in this order, a label 0 or 1 per row by a fair coin, 1000 standard normal features per row, and the 10 folds of @alg:msel-kfold. The features are independent of the labels, so every classifier has the true error rate 1/2.
+We simulate data without any signal. Each of 50 data sets, with the seeds 1 to 50, has 50 rows. The generator SplitMix64 with the seed of the set draws three things in this order. First comes a label 0 or 1 per row by a fair coin, then 1000 standard normal features per row, then the 10 folds of @alg:msel-kfold. The features are independent of the labels, so every classifier has the true error rate 1/2.
 
 The classifier is the nearest centroid rule: it assigns a row to the class whose mean of the kept features is nearer. It keeps the $m$ features with the largest difference of the two class means. We cross-validate it in two ways.
 
@@ -16,7 +16,7 @@ The classifier is the nearest centroid rule: it assigns a row to the class whose
 - Inside: in each fold, choose the $m$ features on the 45 training rows of the fold, and measure the rule on the 5 rows held out.
 
 ::: figure fig:msel-pitfall {fig=c5-msel-pitfall width=0.85}
-The 10-fold cross-validated error rate of the nearest centroid rule on simulated noise, averaged over 50 data sets with 50 rows and 1000 features each, against the number $m$ of kept features on a logarithmic scale. With the features chosen inside the folds the estimate stays near the true error 1/2 (dotted). With the features chosen once on all rows it falls toward 0.
+The 10-fold cross-validated error rate of the nearest centroid rule on simulated noise, against the number $m$ of kept features on a logarithmic scale. Each point is the mean over 50 data sets with 50 rows and 1000 features each. With the features chosen inside the folds the estimate stays near the true error 1/2 (dotted). With the features chosen once on all rows it falls toward 0.
 :::
 
 With the selection inside the folds, the mean error rate lies between 0.47 and 0.52 for every $m$, as it should. With the selection outside, it is 0.307 for $m = 1$ and 0.010 for $m = 100$. The second analysis would report an almost perfect classifier for pure noise. Among 1000 features of noise, some differ between the two classes of 50 given rows by chance, and the selection finds them with the help of the rows that it will later predict.

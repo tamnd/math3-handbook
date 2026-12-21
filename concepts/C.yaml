@@ -3958,3 +3958,84 @@
     vi: lưới đàn hồi
   home: C5/04-ridge-lasso/07-rgl-recovery
   prerequisites: [lasso, ridge-regression, soft-thresholding]
+- id: training-error
+  term:
+    en: training error
+    vi: sai số huấn luyện
+  home: C5/06-model-selection/01-msel-opening
+  prerequisites: [mean-squared-error, estimator]
+- id: test-error
+  term:
+    en: test error
+    vi: sai số kiểm tra
+  forms:
+    en: [generalization error]
+    vi: [sai số tổng quát hóa]
+  home: C5/06-model-selection/01-msel-opening
+  prerequisites: [mean-squared-error, expectation, training-error]
+- id: overfitting
+  term:
+    en: overfitting
+    vi: quá khớp
+  home: C5/06-model-selection/01-msel-opening
+  prerequisites: [training-error, test-error]
+- id: bias-variance-decomposition
+  term:
+    en: bias-variance decomposition
+    vi: phân tích độ chệch và phương sai
+  home: C5/06-model-selection/02-msel-bias-variance
+  prerequisites: [test-error, variance, expectation, mean-squared-error]
+- id: optimism-of-training-error
+  term:
+    en: optimism of the training error
+    vi: độ lạc quan của sai số huấn luyện
+  home: C5/06-model-selection/03-msel-optimism
+  prerequisites: [training-error, test-error, hat-matrix, trace]
+- id: mallows-cp
+  term:
+    en: Mallows's Cp
+    vi: tiêu chuẩn Cp của Mallows
+  forms:
+    en: [Cp]
+    vi: [Cp]
+  home: C5/06-model-selection/03-msel-optimism
+  prerequisites: [optimism-of-training-error, effective-degrees-of-freedom]
+- id: akaike-information-criterion
+  term:
+    en: Akaike information criterion
+    vi: tiêu chuẩn thông tin Akaike
+  forms:
+    en: [AIC]
+    vi: [AIC]
+  home: C5/06-model-selection/04-msel-criteria
+  prerequisites: [log-likelihood, maximum-likelihood-estimator, kullback-leibler-divergence]
+- id: bayesian-information-criterion
+  term:
+    en: Bayesian information criterion
+    vi: tiêu chuẩn thông tin Bayes
+  forms:
+    en: [BIC, Schwarz criterion]
+    vi: [BIC]
+  home: C5/06-model-selection/04-msel-criteria
+  prerequisites: [log-likelihood, maximum-likelihood-estimator, akaike-information-criterion]
+- id: k-fold-cross-validation
+  term:
+    en: k-fold cross-validation
+    vi: kiểm định chéo k phần
+  home: C5/06-model-selection/05-msel-cv
+  prerequisites: [cross-validation, test-error]
+- id: generalized-cross-validation
+  term:
+    en: generalized cross-validation
+    vi: kiểm định chéo tổng quát hóa
+  forms:
+    en: [GCV]
+    vi: [GCV]
+  home: C5/06-model-selection/05-msel-cv
+  prerequisites: [cross-validation, hat-matrix, trace, ridge-regression]
+- id: nested-cross-validation
+  term:
+    en: nested cross-validation
+    vi: kiểm định chéo lồng nhau
+  home: C5/06-model-selection/06-msel-pitfalls
+  prerequisites: [k-fold-cross-validation]

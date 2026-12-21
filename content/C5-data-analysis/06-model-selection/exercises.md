@@ -55,7 +55,7 @@ example (y c m : ℝ) :
 :::
 
 ::: exercise exr:msel-ridge-cv {level=2 compute=true}
-For ridge regression of the 1199 training wines with the weights $\lambda = 10^{k/20}$, $k = -40, \dots, 120$, and the intercept not penalized, compute the 10-fold cross-validated error with the folds of the seed 6, the leave-one-out error by @alg:msel-loocv-smoother and GCV. Which weight does each choose, with which $\operatorname{df}(\lambda)$, and what are the test errors of the three choices?
+For ridge regression of the 1199 training wines with the weights $\lambda = 10^{k/20}$, $k = -40, \dots, 120$, and the intercept not penalized, compute three estimates. These are the 10-fold cross-validated error with the folds of the seed 6, the leave-one-out error by @alg:msel-loocv-smoother, and GCV. Which weight does each choose, with which $\operatorname{df}(\lambda)$, and what are the test errors of the three choices?
 :::
 
 ::: exercise exr:msel-cars-folds {level=2 compute=true}

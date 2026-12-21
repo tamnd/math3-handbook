@@ -18,8 +18,8 @@ title: Solutions
 
 ::: answer chk:msel-optimism
 1. The training error is 0, $S = I$ has the trace $n$, and the optimism is $2\sigma^2$: the in-sample error is $E(y^0_i - y_i)^2 = 2\sigma^2$.
-2. The set of nonzero coefficients depends on $y$, so the lasso is not $Sy$ with a fixed $S$, and @prop:msel-smoother-optimism does not apply. @exr:msel-stein shows that for $X = I$ the count is still right in the mean.
-3. Not on that ground alone. One unit of $\operatorname{tr} S$ adds $2\hat\sigma^2/n = 0.00069$ to $C_p$, and the noise of $C_p$ between two similar models is larger than 0.001.
+2. The set of nonzero coefficients depends on $y$, so the lasso is not $Sy$ with a fixed $S$. Thus @prop:msel-smoother-optimism does not apply. @exr:msel-stein shows that for $X = I$ the count is still right in the mean.
+3. Not for that reason only. One unit of $\operatorname{tr} S$ adds $2\hat\sigma^2/n = 0.00069$ to $C_p$, and the noise of $C_p$ between two similar models is larger than 0.001.
 :::
 
 ::: answer chk:msel-criteria
