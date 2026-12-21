@@ -1456,6 +1456,8 @@ symbols:
         meaning: the segment of the points (1 - t) x + t y with 0 <= t <= 1
       - scope: A8/11-modular-representations
         meaning: the span of the commutators ab - ba in an algebra A, as [A, A]
+      - scope: A9
+        meaning: the bracket [x, y] of two elements of a Lie algebra; for subspaces I and J, the span [I, J] of the brackets [x, y] with x in I and y in J
   - latex: '(., .)'
     meaning: the open interval from a to b
     concept: interval
@@ -1496,6 +1498,8 @@ symbols:
         meaning: the eccentricity of a conic, the ratio PF / dist(P, d) of the distances to the focus and to the directrix
       - scope: A8
         meaning: the averaging element (1/|G|) sum_g g of the group algebra k[G]
+      - scope: A9
+        meaning: the element E_12 of sl_2, with [h, e] = 2e
   - latex: '\limsup .'
     meaning: the limit superior of a sequence, the limit of the suprema of its tails
     concept: limit-superior
@@ -2445,6 +2449,8 @@ symbols:
         meaning: the step size of a one-step method
       - scope: G5/06-singular-homology
         meaning: the Hurewicz homomorphism from pi_1(X, x_0) to H_1(X)
+      - scope: A9
+        meaning: the element E_11 - E_22 of sl_2, with [h, e] = 2e and [h, f] = -2f
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -3183,6 +3189,8 @@ symbols:
         meaning: the zeta function exp(sum N_n T^n / n) of E over F_q, with N_n = #E(F_{q^n})
       - scope: A8
         meaning: the center of the group algebra, as Z(C[G])
+      - scope: A9
+        meaning: the center Z(L) of a Lie algebra L, the elements x with [x, y] = 0 for every y
   # N3 Real Analysis, Chapter 1
   - latex: '\ell^p'
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
@@ -6577,6 +6585,8 @@ symbols:
     local:
       - scope: N8/03-l2-theory
         meaning: the n-th Fourier-Stieltjes coefficient of a measure mu on the circle, the integral of e^{-in theta} d mu, as \hat\mu(n)
+      - scope: A9
+        meaning: the skew-symmetric 3 \times 3 matrix \hat{v} of a vector v in R^3, with \hat{v} w = v \times w
   - latex: '\Omega_{.}'
     meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
     concept: chaitin-omega
@@ -8024,6 +8034,58 @@ symbols:
   - latex: '\operatorname{Rad} L'
     meaning: the radical of a Lie algebra L of finite dimension, its largest solvable ideal
     concept: lie-radical
+  # A9 Lie Algebras, Chapter 1
+  - latex: '\mathfrak{gl}(.)'
+    meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx
+    concept: general-linear-lie-algebra
+    volume: A9
+  - latex: '\mathfrak{gl}_n'
+    meaning: the general linear Lie algebra of all n \times n matrices over k, with the bracket xy - yx
+    concept: general-linear-lie-algebra
+    volume: A9
+  - latex: '\mathfrak{sl}_n'
+    meaning: the special linear Lie algebra of the n \times n matrices of trace 0
+    concept: special-linear-lie-algebra
+    volume: A9
+  - latex: '\mathfrak{so}(., .)'
+    meaning: the orthogonal Lie algebra so(V, beta) of the x with beta(xv, w) + beta(v, xw) = 0, for a symmetric form beta
+    concept: orthogonal-lie-algebra
+    volume: A9
+  - latex: '\mathfrak{so}_n'
+    meaning: the orthogonal Lie algebra of the skew-symmetric n \times n matrices, x^T = -x
+    concept: orthogonal-lie-algebra
+    volume: A9
+  - latex: '\mathfrak{sp}(., .)'
+    meaning: the symplectic Lie algebra sp(V, beta) of the x with beta(xv, w) + beta(v, xw) = 0, for an alternating form beta
+    concept: symplectic-lie-algebra
+    volume: A9
+  - latex: '\mathfrak{sp}_{2n}'
+    meaning: the symplectic Lie algebra of the 2n \times 2n matrices x with x^T J_n + J_n x = 0
+    concept: symplectic-lie-algebra
+    volume: A9
+  - latex: '\mathfrak{b}_n'
+    meaning: the Lie algebra of the upper triangular n \times n matrices
+    concept: lie-subalgebra
+    volume: A9
+  - latex: '\mathfrak{n}_n'
+    meaning: the Lie algebra of the strictly upper triangular n \times n matrices; n_3 is the Heisenberg algebra
+    concept: heisenberg-lie-algebra
+    volume: A9
+  - latex: 'c_{ij}^{k}'
+    meaning: the structure constants of a basis x_1, ..., x_n, with [x_i, x_j] the sum of c_ij^k x_k over k
+    concept: structure-constants
+    volume: A9
+  - latex: 'L/I'
+    meaning: the quotient Lie algebra of L by an ideal I, with [x + I, y + I] = [x, y] + I
+    concept: quotient-lie-algebra
+    volume: A9
+  - latex: '\operatorname{ad} .'
+    meaning: the map ad x of a Lie algebra L to itself, y \mapsto [x, y]
+    concept: adjoint-representation
+    volume: A9
+  - latex: '\operatorname{Der} .'
+    meaning: the Lie algebra Der L of the derivations of a Lie algebra L
+    concept: lie-derivation
     volume: A9
   # A7 Commutative Algebra, Chapter 3
   - latex: '(A, \mathfrak{m}, k)'
