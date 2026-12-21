@@ -8,7 +8,7 @@ G1 defined a [[topological-manifold|topological manifold]] of dimension $n$ (@de
 2. $M$ is [[second-countable|second countable]]: its topology has a countable basis;
 3. $M$ is locally Euclidean of dimension $n$: each point $p$ has an open neighbourhood $U$ with a homeomorphism $\varphi \colon U \to \varphi(U)$ onto an open set of $\mathbb{R}^n$.
 
-The pair $(U, \varphi)$ in condition 3 is a chart, and $U$ is its domain. We write $\varphi = (x^1, \dots, x^n)$ for the coordinates of a chart, with upper indices, and call the functions $x^i \colon U \to \mathbb{R}$ the coordinate functions. A chart with $p \in U$ is a chart at $p$, and it is centred at $p$ when $\varphi(p) = 0$. A chart at $p$ gives a chart centred at $p$ after a translation of $\mathbb{R}^n$. This section looks at charts of the sphere and at the reasons for conditions 1 and 2.
+The pair $(U, \varphi)$ in condition 3 is a chart, and $U$ is its domain. We write $\varphi = (x^1, \dots, x^n)$ for the coordinates of a chart, with upper indices, and call the functions $x^i \colon U \to \mathbb{R}$ the coordinate functions. A chart with $p \in U$ is a chart at $p$, and it is centred at $p$ when $\varphi(p) = 0$. A chart at $p$ gives a chart centred at $p$ after a translation of $\mathbb{R}^n$.
 
 ## The stereographic charts of the sphere
 
@@ -42,13 +42,13 @@ A limit that is not unique breaks much of analysis. A function on $L$ that is $0
 
 ## Why second countable
 
-The long line of G1 (@prop:metz-long-line) is Hausdorff, and each of its points has a neighbourhood homeomorphic to an open interval of $\mathbb{R}$. It is too long to have a countable basis. G1 showed that it is not metrizable and not paracompact. A topological manifold, with condition 2, is paracompact, and it has partitions of unity (@thm:ury-partition). Chapter 4 builds smooth partitions of unity on each smooth manifold, and many constructions of this book need them. The long line has no such partitions, and condition 2 excludes it.
+The long line of G1 (@prop:metz-long-line) is Hausdorff, and each of its points has a neighbourhood homeomorphic to an open interval of $\mathbb{R}$. It is too long to have a countable basis. G1 showed that it is not metrizable and not paracompact. A topological manifold, with condition 2, is paracompact, and it has partitions of unity (@thm:ury-partition). Chapter 4 builds smooth partitions of unity on each smooth manifold, and many constructions of this book need them. Condition 2 excludes the long line.
 
 Condition 2 has a second use. A second countable space has at most countably many components, and so has each of its open sets. An uncountable set with the discrete topology is locally Euclidean of dimension $0$, Hausdorff and not second countable. Condition 2 excludes it too, and so it excludes the disjoint union of uncountably many lines.
 
 ## The dimension
 
-The number $n$ in condition 3 is the dimension of $M$. Could a nonempty space have charts onto open sets of $\mathbb{R}^n$ and of $\mathbb{R}^m$ with $m \ne n$? A nonempty open set of $\mathbb{R}^n$ and one of $\mathbb{R}^m$ are never homeomorphic when $m \ne n$. This is the invariance of dimension, a theorem of Brouwer [@brouwer1911b]. Its proof for open sets needs the tools of algebraic topology, and G5 proves it. For smooth manifolds the question is easier. Chapter 2 proves that a diffeomorphism between open sets of $\mathbb{R}^n$ and $\mathbb{R}^m$ forces $m = n$, by the chain rule. So the dimension of a smooth manifold is well defined, and we write $\dim M = n$. We call a manifold of dimension $n$ an $n$-manifold.
+The number $n$ in condition 3 is the dimension of $M$. Could a nonempty space have charts onto open sets of $\mathbb{R}^n$ and of $\mathbb{R}^m$ with $m \ne n$? A nonempty open set of $\mathbb{R}^n$ and one of $\mathbb{R}^m$ are never homeomorphic when $m \ne n$. This is the invariance of dimension, a theorem of Brouwer [@brouwer1911b]. G5 proves it with the tools of algebraic topology. For smooth manifolds the question is easier. Chapter 2 proves that a diffeomorphism between open sets of $\mathbb{R}^n$ and $\mathbb{R}^m$ forces $m = n$, by the chain rule. So the dimension of a smooth manifold is well defined, and we write $\dim M = n$. We call a manifold of dimension $n$ an $n$-manifold.
 
 ::: check chk:smf-charts
 1. Find $\varphi_N(0, 0.6, 0.8)$ and $\varphi_S(0, 0.6, 0.8)$, and check that the second is the first divided by its length squared.

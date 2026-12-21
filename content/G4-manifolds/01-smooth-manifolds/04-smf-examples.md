@@ -2,7 +2,7 @@
 title: First examples
 ---
 
-This section builds the stock of smooth manifolds that the rest of the book uses. Most examples come from three operations: take an open subset, take a graph, take a product. At the end we return to the sphere and show that its two natural atlases give one smooth structure.
+This section builds the stock of smooth manifolds that the rest of the book uses. Most examples come from three operations: take an open subset, take a graph, take a product.
 
 ## Open subsets and vector spaces
 
@@ -40,7 +40,7 @@ with the subspace topology is a topological $n$-manifold, and the one chart $\pi
 $\Gamma(f)$ is Hausdorff and second countable as a subspace of $\mathbb{R}^{n+k}$. The map $\pi \colon \Gamma(f) \to U$ is the restriction of a linear map, so it is continuous. It is one to one and onto, with the inverse $\mathbf{x} \mapsto (\mathbf{x}, f(\mathbf{x}))$, which is continuous because $f$ is. So $\pi$ is a homeomorphism onto the open set $U$, and $\Gamma(f)$ is locally Euclidean. An atlas with one chart is smooth.
 :::
 
-The upper hemisphere $\{ z > 0 \}$ of $S^2$ is the graph of $f(x, y) = \sqrt{1 - x^2 - y^2}$ over the open unit disc. So the graph charts of @sec:smf-four-examples are charts of this kind. The next part of the section shows that they fit together.
+The upper hemisphere $\{ z > 0 \}$ of $S^2$ is the graph of $f(x, y) = \sqrt{1 - x^2 - y^2}$ over the open unit disc. So the graph charts of @sec:smf-four-examples are charts of this kind.
 
 ## Products
 
@@ -66,7 +66,7 @@ The torus $T^n = S^1 \times \dots \times S^1$, with $n$ factors, is a smooth $n$
 The four angle charts of the torus. Each panel shades the domain of one chart. The chart leaves out the circle around the tube at $u = 0$ or $u = \pi$, and the circle around the hole at $v = 0$ or $v = \pi$, as the captions say. Each point of the torus lies in at least one domain.
 :::
 
-Other products give more examples: the cylinder $S^1 \times \mathbb{R}$, the manifold $S^2 \times S^1$ of dimension $3$, and $S^2 \times S^2$ of dimension $4$. Chapter 3 shows that the torus of revolution in $\mathbb{R}^3$ is a smooth manifold in its own right, with the same structure as $S^1 \times S^1$.
+Other products give more examples: the cylinder $S^1 \times \mathbb{R}$, the manifold $S^2 \times S^1$ of dimension $3$, and $S^2 \times S^2$ of dimension $4$.
 
 ## The sphere $S^n$
 
@@ -94,7 +94,7 @@ The stereographic charts and the graph charts of $S^n$ together form a smooth at
 We check the conditions of @lem:smf-ambient-charts. The formula @eq:smf-stereo-n for $\varphi_N$ makes sense on the open set $\{ x^{n+1} < 1 \}$ of $\mathbb{R}^{n+1}$, and it is smooth there. The same holds for $\varphi_S$ on $\{ x^{n+1} > -1 \}$. The inverse $\varphi_N^{-1}$ is a quotient of polynomials with a denominator at least $1$, so it is smooth on $\mathbb{R}^n$, and so is $\varphi_S^{-1}$. The chart $\gamma_i^\pm$ is the restriction of a linear map of $\mathbb{R}^{n+1}$, which forgets a coordinate. Its inverse is smooth on $B^n$, since $1 - \lVert \mathbf{u} \rVert^2 > 0$ there and the square root is smooth on $(0, \infty)$. So any two of the $2n + 4$ charts are compatible, and the charts cover $S^n$. By @thm:smf-maximal-atlas, the stereographic atlas, the graph atlas and their union lie in one maximal atlas.
 :::
 
-The proof never wrote a transition map down. A direct computation is still useful, as a check and as a source of numbers. Take $n = 2$. The third coordinate of $\varphi_N^{-1}(\mathbf{u})$ is $(\lVert \mathbf{u} \rVert^2 - 1)/(\lVert \mathbf{u} \rVert^2 + 1)$, which is positive exactly when $\lVert \mathbf{u} \rVert > 1$. So the overlap of $U_N$ and the upper hemisphere $U_3^+$ is the set $\lVert \mathbf{u} \rVert > 1$ in the north chart, not the unit disc, and there $\gamma_3^+ \circ \varphi_N^{-1}(\mathbf{u}) = 2\mathbf{u}/(\lVert \mathbf{u} \rVert^2 + 1)$. Mistakes of this kind, with the wrong domain, are easy to make, and a computer test finds them.
+The proof never wrote a transition map down. A direct computation is still useful, as a check and as a source of numbers. Take $n = 2$. The third coordinate of $\varphi_N^{-1}(\mathbf{u})$ is $(\lVert \mathbf{u} \rVert^2 - 1)/(\lVert \mathbf{u} \rVert^2 + 1)$, which is positive exactly when $\lVert \mathbf{u} \rVert > 1$. So the overlap of $U_N$ and the upper hemisphere $U_3^+$ is the set $\lVert \mathbf{u} \rVert > 1$ in the north chart, not the unit disc, and there $\gamma_3^+ \circ \varphi_N^{-1}(\mathbf{u}) = 2\mathbf{u}/(\lVert \mathbf{u} \rVert^2 + 1)$. A computer test finds such wrong domains.
 
 The package `examples/G4/atlas` gives the eight charts of $S^2$ in this form. It runs @alg:smf-transition on each ordered pair. Of the $8 \cdot 7 = 56$ ordered pairs, exactly $50$ overlap: only the opposite graph charts $U_i^+$ and $U_i^-$ miss each other. On each overlap the Jacobian determinant stays away from $0$, as @thm:smf-sphere predicts.
 

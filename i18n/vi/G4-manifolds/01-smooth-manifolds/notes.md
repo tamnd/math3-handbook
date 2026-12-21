@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/G4-manifolds/01-smooth-manifolds/notes.md
-source_hash: "385adbd6"
+source_hash: "c7beefe2"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hai câu hỏi phải được giải quyết trước khi các bản đồ có 
 
 ## Đi tiếp từ đây
 
-Chương 2 định nghĩa ánh xạ trơn giữa các đa tạp và không gian tiếp xúc tại một điểm. Nó chứng minh rằng đường thẳng với bản đồ $t \mapsto t^3$ vi phôi với $\mathbb{R}$, và nó chứng minh tính bất biến của biên bằng định lý hàm ngược. Chương 3 tìm các đa tạp dưới dạng tập mức của các ánh xạ trơn, và thu được $S^n$ và nhóm trực giao $O(n)$ theo cách này. Chương 4 chứng minh định lý nhúng Whitney cho các đa tạp compact, và định lý Sard. Chương 9 xác định đa tạp nào trong chương này định hướng được, từ dấu của các định thức Jacobi của các ánh xạ chuyển, và chứng minh định lý Stokes trên đa tạp có biên. Chương 12 biến $SO(3)$ thành một nhóm Lie. G5 chứng minh tính bất biến của số chiều và của biên cho các đa tạp tôpô.
+Chương 2 định nghĩa ánh xạ trơn giữa các đa tạp và không gian tiếp xúc tại một điểm. Chương 3 tìm các đa tạp dưới dạng tập mức của các ánh xạ trơn, và thu được $S^n$ và nhóm trực giao $O(n)$ theo cách này. Chương 4 chứng minh định lý nhúng Whitney cho các đa tạp compact, và định lý Sard. Chương 9 xác định đa tạp nào trong chương này định hướng được, từ dấu của các định thức Jacobi của các ánh xạ chuyển, và chứng minh định lý Stokes trên đa tạp có biên. Chương 12 biến $SO(3)$ thành một nhóm Lie.
 
 ## Sách khác
 

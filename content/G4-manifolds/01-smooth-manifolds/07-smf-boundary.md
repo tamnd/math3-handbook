@@ -2,7 +2,7 @@
 title: Manifolds with boundary
 ---
 
-The closed disc is not a manifold: a point of its edge circle has no neighbourhood homeomorphic to an open set of $\mathbb{R}^2$. But it is close to one. Near an edge point it looks like a piece of a half-plane. Stokes's theorem in Chapter 9 needs such spaces, since it relates an integral over a region to an integral over its edge. This section widens the definitions to allow an edge.
+The closed disc is not a manifold: a point of its edge circle has no neighbourhood homeomorphic to an open set of $\mathbb{R}^2$. Near an edge point it looks like a piece of a half-plane. Stokes's theorem in Chapter 9 needs such spaces, since it relates an integral over a region to an integral over its edge.
 
 ## The half-space
 
