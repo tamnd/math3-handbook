@@ -1,7 +1,7 @@
 ---
 title: Hệ tuyến tính phẳng
 source: content/N4-ordinary-differential-equations/02-linear-systems/04-lsys-planar.md
-source_hash: "9e3a5642"
+source_hash: "cd78113e"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $\lambda_1$ và $\lambda_2$ là các trị riêng của $A$, và giả sử 
 Điểm cân bằng $\mathbf{0}$ của $\mathbf{x}' = A\mathbf{x}$ là một **điểm yên ngựa** nếu các trị riêng là thực với $\lambda_1 < 0 < \lambda_2$.
 :::
 
+::: lean def:lsys-saddle
+:::
+
 Với một điểm yên ngựa, cho $\mathbf{v}_1$ và $\mathbf{v}_2$ là các vectơ riêng. Các nghiệm trên đường thẳng của $\mathbf{v}_1$ đi về $\mathbf{0}$, còn các nghiệm trên đường thẳng của $\mathbf{v}_2$ đi ra xa nó. Trong tọa độ $\mathbf{x} = y_1 \mathbf{v}_1 + y_2 \mathbf{v}_2$, các nghiệm là $y_1 = c_1 e^{\lambda_1 t}$ và $y_2 = c_2 e^{\lambda_2 t}$, nên $|y_1|^{\lambda_2} |y_2|^{-\lambda_1} = |c_1|^{\lambda_2} |c_2|^{-\lambda_1}$ không đổi dọc theo mỗi nghiệm. Các quỹ đạo nằm ngoài hai đường thẳng là các đường cong giống hypebol: chúng đi vào dọc theo đường thẳng của $\mathbf{v}_1$ và đi ra dọc theo đường thẳng của $\mathbf{v}_2$. @fig:lsys-saddle vẽ chúng.
 
 ::: figure fig:lsys-saddle {fig=n4-lsys-saddle width=0.55}
@@ -26,6 +29,9 @@ Chân dung pha của điểm yên ngựa $\mathbf{x}' = A\mathbf{x}$ với $A = 
 
 ::: definition def:lsys-node (Điểm nút)
 Điểm cân bằng $\mathbf{0}$ là một **điểm nút** nếu các trị riêng là thực và cùng dấu. Nó là một điểm nút ổn định nếu cả hai đều âm và một điểm nút không ổn định nếu cả hai đều dương. Một điểm nút với $\lambda_1 = \lambda_2$ là một [điểm nút hình sao]{.idx} nếu $A = \lambda_1 I$, và là một [điểm nút suy biến]{.idx} trong trường hợp còn lại.
+:::
+
+::: lean def:lsys-node
 :::
 
 Xét một điểm nút ổn định với $\lambda_1 < \lambda_2 < 0$ và các vectơ riêng $\mathbf{v}_1$ và $\mathbf{v}_2$. Trong nghiệm $c_1 e^{\lambda_1 t}\mathbf{v}_1 + c_2 e^{\lambda_2 t}\mathbf{v}_2$, cả hai số hạng đều giảm, và số hạng thứ nhất giảm nhanh hơn. Nếu $c_2 \ne 0$ thì
@@ -40,8 +46,14 @@ Ba điểm nút ổn định. (a) $A = \begin{bmatrix} -2 & 1 \\ 1 & -2 \end{bma
 Điểm cân bằng $\mathbf{0}$ là một **điểm tiêu**, hay điểm xoắn ốc, nếu các trị riêng là $a \pm ib$ với $b \ne 0$ và $a \ne 0$. Nó ổn định nếu $a < 0$ và không ổn định nếu $a > 0$.
 :::
 
+::: lean def:lsys-focus
+:::
+
 ::: definition def:lsys-center (Tâm)
 Điểm cân bằng $\mathbf{0}$ là một **tâm** nếu các trị riêng là $\pm ib$ với $b \ne 0$.
+:::
+
+::: lean def:lsys-center
 :::
 
 Theo @prop:lsys-real-pair, trong tọa độ theo cơ sở $(\mathbf{u}, \mathbf{w})$, mỗi nghiệm bằng $e^{at}$ nhân với một phép quay với tốc độ góc $b$. Vậy trong tọa độ này, các quỹ đạo của một điểm tiêu là các đường xoắn ốc lôgarit $r = r_0 e^{-(a/b)\theta}$, và các quỹ đạo của một tâm là các đường tròn. Trong tọa độ ban đầu, các đường tròn trở thành elip và các đường xoắn ốc bị biến dạng, như @fig:lsys-spirals cho thấy. Một đường xoắn ốc vẫn quấn quanh $\mathbf{0}$ vô hạn lần, và một elip vẫn là một quỹ đạo đóng: mỗi nghiệm của một tâm là tuần hoàn với chu kỳ $2\pi/b$.
@@ -73,6 +85,9 @@ Trong các trường hợp 2 và 3, điểm cân bằng ổn định khi $T < 0$
 
 ::: proof
 Tích các trị riêng là $D$ và tổng của chúng là $T$. Nếu $T^2/4 - D \ge 0$ thì các trị riêng là thực theo @eq:lsys-eigen-td. Khi đó $D < 0$ nghĩa là trái dấu, một điểm yên ngựa, và $D > 0$ nghĩa là cùng dấu, một điểm nút, có dấu là dấu của $T$; các trị riêng bằng nhau khi và chỉ khi $D = T^2/4$. Nếu $T^2/4 - D < 0$ thì $D > 0$ và các trị riêng là $T/2 \pm ib$ với $b \ne 0$: một điểm tiêu nếu $T \ne 0$ và một tâm nếu $T = 0$, ổn định khi $T < 0$. Các trường hợp này phủ mọi $(T, D)$ với $D \ne 0$. Khẳng định cuối là @cor:dyn-trace-det; nó cũng suy ra từ các mô tả ở trên, vì các nghiệm dần tới $\mathbf{0}$ với các điểm nút và điểm tiêu ổn định, nhưng không như vậy với các điểm yên ngựa, các loại không ổn định hay các tâm.
+:::
+
+::: lean thm:lsys-classification
 :::
 
 @fig:lsys-trace-det vẽ sự phân loại. Đường thẳng $D = 0$ và parabol $D = T^2/4$ chia mặt phẳng thành các miền, và nửa trục $D$ dương mang các tâm.

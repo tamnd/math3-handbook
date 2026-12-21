@@ -16,6 +16,9 @@ For $x \in U$ we have $d(x, F) > 0$, since $F$ is closed. So $g(x) = 1/d(x, F)$ 
 Let $(x_n)$ be a Cauchy sequence for $\rho$. It is a Cauchy sequence for $d$, so $x_n \to x$ for some $x \in X$. The numbers $g(x_n)$ form a Cauchy sequence in $\mathbb{R}$, so they are bounded by some $M$. Then $d(x_n, F) \ge 1/M$ for each $n$, and $d(x, F) \ge 1/M$, since $d(\cdot, F)$ is continuous. So $x \in U$, and $x_n \to x$ in $U$. The two metrics have the same convergent sequences, so $\rho(x_n, x) \to 0$.
 :::
 
+::: lean thm:cplt-open-subset
+:::
+
 The term $|g(x) - g(y)|$ is large for two points near $F$ at different distances from it. A sequence that runs to the boundary of $U$ is no longer a Cauchy sequence (@fig:cplt-open-subset).
 
 ::: figure fig:cplt-open-subset {fig=g1-cplt-open-subset width=0.9}
@@ -30,6 +33,9 @@ A $G_\delta$ subset of a completely metrizable space is completely metrizable.
 Let $d$ be a complete compatible metric on $X$, and let $G = \bigcap_n U_n$ with each $U_n$ open. We may assume $U_n \ne X$; let $F_n = X \setminus U_n$ and $g_n(x) = 1/d(x, F_n)$ on $G$. Put
 $$ \rho(x, y) = d(x, y) + \sum_{n \ge 1} 2^{-n} \min \bigl( |g_n(x) - g_n(y)|, 1 \bigr) . $$
 As in @thm:metz-countable-product and @thm:cplt-open-subset, $\rho$ is a metric on $G$ with the topology of $G$, since each $g_n$ is continuous on $G$. Let $(x_k)$ be a Cauchy sequence for $\rho$. It is Cauchy for $d$, so $x_k \to x$ in $X$. For each $n$ the numbers $g_n(x_k)$ form a Cauchy sequence, so they are bounded, and as before $x \in U_n$. So $x \in G$, and $\rho(x_k, x) \to 0$.
+:::
+
+::: lean thm:cplt-alexandrov
 :::
 
 The converse holds in each metric space.
@@ -50,6 +56,9 @@ The set $\mathbb{P} = \mathbb{R} \setminus \mathbb{Q}$ of the irrational numbers
 
 ::: proof
 The set $\mathbb{P}$ is the intersection of the countably many open sets $\mathbb{R} \setminus \{ q \}$ with $q \in \mathbb{Q}$. Apply @thm:cplt-alexandrov.
+:::
+
+::: lean thm:cplt-irrationals
 :::
 
 ::: proposition prop:cplt-rationals (The rationals)

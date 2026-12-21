@@ -8,8 +8,14 @@ Connectedness is a property of the whole space. A second property asks for conne
 A topological space $X$ is **locally connected** when for each $x \in X$ and each neighbourhood $N$ of $x$ there is a connected open set $V$ with $x \in V \subseteq N$.
 :::
 
+::: lean def:tcon-locally-connected
+:::
+
 ::: definition def:tcon-locally-path-connected (Locally path-connected space)
 A topological space $X$ is **locally path-connected** when for each $x \in X$ and each neighbourhood $N$ of $x$ there is a path-connected open set $V$ with $x \in V \subseteq N$.
+:::
+
+::: lean def:tcon-locally-path-connected
 :::
 
 By @thm:tcon-paths, a locally path-connected space is locally connected. The space $\mathbb{R}^n$ is locally path-connected, since its open balls are convex, and so is each open subset of $\mathbb{R}^n$. A discrete space is locally path-connected, since each point is an open set, but it is not connected when it has two points or more. So the local property does not give the global one.
@@ -31,6 +37,9 @@ Let $X$ be a topological space.
 *Part 1.* Let $X$ be locally connected, let $C$ be a component of $U$ and let $x \in C$. There is a connected open $V$ with $x \in V \subseteq U$, and $V \subseteq C$ since $C$ is the largest connected subset of $U$ that holds $x$. So $C$ is open. Conversely, let $N$ be a neighbourhood of $x$, and let $U \subseteq N$ be open with $x \in U$. The component of $x$ in $U$ is open and connected, it holds $x$, and it lies in $N$.
 
 *Part 2.* Let $P$ be a path component of $U$ and let $x \in P$. There is a path-connected open $V$ with $x \in V \subseteq U$, and each point of $V$ is joined to $x$ in $V$, so $V \subseteq P$. So $P$ is open. The other path components of $U$ are open too, so $P$ is also closed in $U$. Let $C$ be the component of $x$ in $U$. Then $P \subseteq C$ by @thm:tcon-paths. The set $P \cap C = P$ is clopen in $C$ and not empty, so it is $C$.
+:::
+
+::: lean thm:tcon-open-path-connected
 :::
 
 For $X = \mathbb{R}^n$, part 2 gives @thm:mcon-open-path-connected again. An open set of the plane falls into open components, and inside each of them any two points are joined by a path, as in @fig:tcon-open-set.

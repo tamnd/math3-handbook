@@ -82,6 +82,9 @@ $$ \int_0^{1/2} \frac{s}{2} \, ds + \int_{1/2}^1 \frac{1 - s}{2} \, ds = \frac18
 with the integrals written as `intervalIntegral`.
 :::
 
+::: lean exr:bvp-lean
+:::
+
 ::: exercise exr:bvp-periodic {level=3}
 Consider $y'' + y = g$ on $[0, 2\pi]$ with the periodic conditions $y(0) = y(2\pi)$, $y'(0) = y'(2\pi)$.
 

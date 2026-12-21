@@ -6,7 +6,7 @@ On finite categories, the pointwise formula is an algorithm. The package `kan` s
 
 ## Comma categories
 
-Let $K \colon \mathcal{C} \to \mathcal{D}$ be a functor between finite categories, and let $d$ be an object of $\mathcal{D}$. A morphism $(c_i, a_i) \to (c_j, a_j)$ is a morphism $h \colon c_i \to c_j$ of $\mathcal{C}$ that passes a test in the composition table of $\mathcal{D}$.
+Let $K \colon \mathcal{C} \to \mathcal{D}$ be a functor between finite categories, and let $d$ be an object of $\mathcal{D}$. The comma category $(K \downarrow d)$ has as objects the pairs $(c, a)$ with $c$ an object of $\mathcal{C}$ and $a \colon K(c) \to d$. A morphism $(c_i, a_i) \to (c_j, a_j)$ is a morphism $h \colon c_i \to c_j$ of $\mathcal{C}$ that passes a test in the composition table of $\mathcal{D}$.
 
 ::: algorithm alg:kan-comma (Comma category of a finite functor)
 1. for each object $c$ of $\mathcal{C}$ and each $a \colon K(c) \to d$

@@ -8,6 +8,9 @@ A continuous map sends compact sets to compact sets. Some maps also pull compact
 A continuous map $f \colon X \to Y$ is **proper** when $f^{-1}(K)$ is compact for each compact set $K \subseteq Y$.
 :::
 
+::: lean def:tcpt-proper
+:::
+
 Some examples:
 
 - A continuous map from a compact space to a Hausdorff space is proper. The set $f^{-1}(K)$ is closed, since $K$ is closed, and a closed subset of a compact space is compact.
@@ -27,6 +30,9 @@ Let $f \colon X \to Y$ be proper, and let $Y$ be a locally compact Hausdorff spa
 
 ::: proof
 Let $C \subseteq X$ be closed, and let $y$ be a point of the closure of $f(C)$. Take $U$ open and $K$ compact with $y \in U \subseteq K$. The set $C \cap f^{-1}(K)$ is closed in the compact set $f^{-1}(K)$, so it is compact, and its image $f(C) \cap K$ is compact, so it is closed in $Y$. Each open set $W$ about $y$ gives the open set $W \cap U$ about $y$, which meets $f(C)$ in a point of $K$. So $y$ lies in the closure of $f(C) \cap K$, which is $f(C) \cap K$. Hence $y \in f(C)$, and $f(C)$ is closed.
+:::
+
+::: lean prop:tcpt-proper-closed
 :::
 
 A proper map has compact fibres $f^{-1}(y)$, since a point is compact. The converse fails. The map $\arctan \colon \mathbb{R} \to \mathbb{R}$ is injective, so each fibre has at most one point, and it is not proper. It is not closed either: its image $(-\pi/2, \pi/2)$ is not closed. @exr:tcpt-closed-fibres shows that a closed map with compact fibres is proper. So proper maps are, for nice spaces, the closed maps with compact fibres.

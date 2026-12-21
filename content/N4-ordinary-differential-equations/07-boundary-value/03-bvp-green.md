@@ -15,6 +15,9 @@ Assume that the homogeneous problem $L y = 0$ with @eq:bvp-homogeneous-condition
 $$ y(t) = \int_a^b G(t, s) \, g(s) \, ds . $$ {#eq:bvp-green-integral}
 :::
 
+::: lean def:bvp-green
+:::
+
 There is at most one such $G$. If $G_1$ and $G_2$ both have the property, then for fixed $t$ the continuous function $H(s) = G_1(t, s) - G_2(t, s)$ has $\int_a^b H g \, ds = 0$ for each continuous $g$, and $g = H$ gives $\int_a^b H^2 \, ds = 0$, so $H = 0$.
 
 To build $G$, let $u$ solve $L u = 0$ with $u(a) = \alpha_1$, $u'(a) = -\alpha_0$, and let $v$ solve $L v = 0$ with $v(b) = \beta_1$, $v'(b) = -\beta_0$. Then $u \ne 0$ meets the condition at $a$ and $v \ne 0$ meets the condition at $b$. If $u$ and $v$ were linearly dependent, $u$ would meet both conditions and solve the homogeneous problem, which is excluded. So the Wronskian $W = u v' - u' v$ has no zero on $[a, b]$, by @def:lvar-wronskian and @thm:lvar-abel.
@@ -84,6 +87,9 @@ In particular $G(t, s) = G(s, t)$.
 By @eq:bvp-lagrange with $y = u$ and $z = v$, the function $P (u' v - u v')$ has the derivative $(L u) v - u (L v) = 0$, so $C$ is constant, and $C \ne 0$ since $P \ne 0$ and $W \ne 0$. Divided by $P$, the equation $L y = g$ is $y'' + \frac{P'}{P} y' + \frac{Q}{P} y = \frac{g}{P}$, which has the same $u$, $v$ and $W$. By @thm:bvp-green its solution is
 $$ y(t) = \int_a^b \frac{u(\min(t, s)) \, v(\max(t, s))}{W(s)} \, \frac{g(s)}{P(s)} \, ds , $$
 and $W(s) P(s) = C$.
+:::
+
+::: lean prop:bvp-green-symmetric
 :::
 
 The map $g \mapsto y$ is the integral operator $\mathcal{G} g(t) = \int_a^b G(t, s) g(s) \, ds$ with a continuous kernel. By @thm:asc-integral-operator it is a compact operator on $C[a, b]$, and by the proposition it is symmetric: $\langle \mathcal{G} f, g \rangle = \langle f, \mathcal{G} g \rangle$. The boundary value problem $L y = g$ is thus equivalent to $y = \mathcal{G} g$, and a problem $L y + \lambda y = g$ becomes the [[integral-equation]] $y + \lambda \mathcal{G} y = \mathcal{G} g$ of the kind in @def:cmap-integral-equation. Chapter 8 builds the theory of eigenvalues on this operator.

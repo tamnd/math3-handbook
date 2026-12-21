@@ -30,6 +30,9 @@ The spaces where sequences are enough to find the closed sets have a name.
 A set $A$ of a space $X$ is *sequentially closed* when it contains each limit of each convergent sequence of points of $A$. The space $X$ is a **sequential space** when each sequentially closed set of $X$ is closed.
 :::
 
+::: lean def:fil-sequential-space
+:::
+
 A closed set $A$ is sequentially closed. If $x_n \to x$ with each $x_n \in A$ and $x \notin A$, then the open set $X \setminus A$ is a neighbourhood of $x$, and it holds no $x_n$. So in a sequential space the closed sets are exactly the sequentially closed sets.
 
 ::: proposition prop:fil-first-countable-sequential (First countable spaces are sequential)
@@ -38,6 +41,9 @@ Each first countable space is a sequential space.
 
 ::: proof
 Let $A$ be a sequentially closed set, and let $x \in \overline{A}$. By part 1 of @thm:sax-sequence-lemma some sequence of points of $A$ converges to $x$. So $x \in A$, and $A = \overline{A}$ is closed.
+:::
+
+::: lean prop:fil-first-countable-sequential
 :::
 
 So each metric space is a sequential space, and so is the Sorgenfrey line. The two spaces above are not sequential. In $\mathbb{R}_c$ the set $[0, 1]$ is sequentially closed and not closed. In $[0, \omega_1]$ the set $[0, \omega_1)$ is sequentially closed, since by @prop:fil-omega-one no sequence of its points has the limit $\omega_1$, and it is not closed.

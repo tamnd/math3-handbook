@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G1-topology/07-urysohn-tietze/exercises.md
-source_hash: "0ad70074"
+source_hash: "27a30cc1"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ Dùng chương trình của @alg:ury-dyadic trên lưới rộng $120$ và cao $
 
 ::: exercise exr:ury-lean {level=2 lean=true}
 Trong Lean với Mathlib, hãy chứng minh rằng hai tập đóng rời nhau của một không gian chuẩn tắc nằm trong các tập mở rời nhau, bằng bổ đề Urysohn `exists_continuous_zero_one_of_isClosed`. Nó cho một hàm `f : C(X, ℝ)` bằng $0$ trên tập thứ nhất, bằng $1$ trên tập thứ hai, và nhận giá trị trong $[0, 1]$.
+:::
+
+::: lean exr:ury-lean
 :::
 
 ::: exercise exr:ury-manifold-proof {level=3}

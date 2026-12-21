@@ -87,6 +87,9 @@ Program @alg:lzn-unstable-manifold, or use the Go package `manifold`, for the da
 The pendulum field without damping is $\mathbf{f}(x_1, x_2) = (x_2, -\sin x_1)$. Prove in Lean, with `HasFDerivAt` and `fderiv`, that its derivative at $(0, 0)$ is the linear map $(y_1, y_2) \mapsto (y_2, -y_1)$, the map with the matrix $\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$.
 :::
 
+::: lean exr:lzn-lean
+:::
+
 ::: exercise exr:lzn-quadratic-form {level=3}
 Let all eigenvalues of the real matrix $A$ have negative real part.
 

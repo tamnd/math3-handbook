@@ -12,6 +12,9 @@ $$ L y + \lambda y = 0 , \qquad B_1 y = B_2 y = 0 $$ {#eq:bvp-eigen-problem}
 has a solution $y \ne 0$. Such a $\lambda$ is an eigenvalue of the problem, and such a $y$ is an eigenfunction for $\lambda$.
 :::
 
+::: lean def:bvp-eigenvalue
+:::
+
 With $L y = y''$ the problem is $-y'' = \lambda y$. The operator $y \mapsto -y''$ on the functions that meet the conditions plays the role of a matrix, and the definition is that of an [[eigenvalue]] in A1, with functions in place of vectors. By @thm:bvp-alternative, $\lambda$ is an eigenvalue exactly when the problem $L y + \lambda y = g$ with these conditions is in the second case. So the eigenvalues are the values of $\lambda$ for which solutions of the boundary value problem are not unique.
 
 ::: proposition prop:bvp-dirichlet-eigen (Eigenvalues of $-y'' = \lambda y$)
@@ -32,6 +35,9 @@ The boundary term is $0$ in each case: in the first $y$ vanishes at the ends, in
 Now let $\lambda = \mu^2$ with $\mu > 0$, so $y = c_1 \cos \mu t + c_2 \sin \mu t$ and $y' = \mu (-c_1 \sin \mu t + c_2 \cos \mu t)$. For Dirichlet conditions $y(0) = 0$ gives $c_1 = 0$, and $y(L) = c_2 \sin \mu L = 0$ with $c_2 \ne 0$ needs $\mu L = n\pi$. For Neumann conditions $y'(0) = 0$ gives $c_2 = 0$, and $y'(L) = -c_1 \mu \sin \mu L = 0$ needs $\mu L = n \pi$. For periodic conditions the two equations are
 $$ c_1 (\cos \mu L - 1) + c_2 \sin \mu L = 0 , \qquad -c_1 \sin \mu L + c_2 (\cos \mu L - 1) = 0 . $$
 The determinant of this system is $(\cos \mu L - 1)^2 + \sin^2 \mu L = 2 - 2 \cos \mu L$. It is $0$ exactly when $\mu L = 2n\pi$, and then all four coefficients are $0$, so every pair $(c_1, c_2)$ is a solution.
+:::
+
+::: lean prop:bvp-dirichlet-eigen
 :::
 
 The same integration by parts with the complex conjugate $\bar y$ in place of $y$ shows that there are no other complex eigenvalues. For the Dirichlet problem the eigenfunction $\sin \frac{n\pi t}{L}$ has exactly $n - 1$ zeros inside the interval, as @fig:bvp-eigenfunctions shows for $L = 1$. Chapter 8 proves this count for general equations with Sturm's methods. For the string, $\lambda_n = (n\pi / L)^2$ gives the frequencies $n$ times the lowest one: the overtones of a string are whole multiples of the fundamental tone, unlike those of the drum in Chapter 6.

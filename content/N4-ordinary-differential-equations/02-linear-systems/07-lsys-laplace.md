@@ -13,6 +13,9 @@ Let $f$ be piecewise continuous on $[0, \infty)$ and of exponential order $\alph
 $$ F(s) = \mathcal{L}\{f\}(s) = \int_0^\infty e^{-st} f(t) \, dt \qquad (s > \alpha) . $$ {#eq:lsys-laplace}
 :::
 
+::: lean def:lsys-laplace
+:::
+
 The integral is an [[improper-integral]], and it converges absolutely for $s > \alpha$, since $|e^{-st}f(t)| \le Me^{-(s - \alpha)t}$ and $\int_0^\infty Me^{-(s - \alpha)t} \, dt = M/(s - \alpha)$. The same bound gives $|F(s)| \le M/(s - \alpha)$, so $F(s) \to 0$ as $s \to \infty$. The transform is linear: $\mathcal{L}\{af + bg\} = aF + bG$.
 
 ::: example ex:lsys-laplace-table (The first transforms)

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G1-topology/06-countability-separation/exercises.md
-source_hash: "6e18846a"
+source_hash: "76c03025"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,6 +59,9 @@ Dùng chương trình của @alg:sax-classify.
 
 ::: exercise exr:sax-lean {level=2 lean=true}
 Trong Lean với Mathlib, hãy chứng minh rằng mỗi tập hữu hạn của một không gian $T_1$ là đóng, và một không gian có một phép nhúng đóng vào một không gian chuẩn tắc là chuẩn tắc. Các phát biểu là `s.Finite → IsClosed s` dưới `[T1Space X]`, và `Topology.IsClosedEmbedding f → NormalSpace X` cho `f : X → Y` dưới `[NormalSpace Y]`. `NormalSpace` của Mathlib không chứa điều kiện $T_1$.
+:::
+
+::: lean exr:sax-lean
 :::
 
 ::: exercise exr:sax-well-ordered-1c {level=3}

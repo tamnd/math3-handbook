@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N4-ordinary-differential-equations/03-existence-uniqueness/exercises.md
-source_hash: "b312e9a7"
+source_hash: "9e4ceaf3"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ Theo dõi nghiệm của $y' = y^2 - t$ với $y(0) = 1$ bằng phương pháp R
 
 ::: exercise exr:exu-lean {level=2 lean=true}
 Trong Lean với Mathlib, định lý `ODE_solution_unique` nói rằng hai nghiệm của $\mathbf{x}' = \mathbf{v}(t, \mathbf{x})$ trên $[a, b]$ có cùng giá trị tại $a$ thì trùng nhau trên $[a, b]$, khi $\mathbf{v}(t, \cdot)$ Lipschitz trên một tập chứa cả hai nghiệm. Dùng nó để chứng minh rằng hai hàm $f, g \colon \mathbb{R} \to \mathbb{R}$ với $f' = f$, $g' = g$ và $f(0) = g(0)$ trùng nhau trên $[0, b]$ với mỗi $b$. Sau đó suy ra rằng một hàm với $f' = f$ và $f(0) = 1$ là $\exp$ trên $[0, b]$.
+:::
+
+::: lean exr:exu-lean
 :::
 
 ::: exercise exr:exu-comparison {level=3}

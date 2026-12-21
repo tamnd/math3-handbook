@@ -10,6 +10,9 @@ The Hartman-Grobman theorem says that the points whose solutions tend to a hyper
 Let $\mathbf{p}$ be an equilibrium of @eq:lzn-system. The **stable set** of $\mathbf{p}$ is the set $W^s(\mathbf{p})$ of the points $\boldsymbol{\xi} \in W$ whose solution exists for all $t \ge 0$ and satisfies $\varphi_t(\boldsymbol{\xi}) \to \mathbf{p}$ as $t \to \infty$. The **unstable set** $W^u(\mathbf{p})$ is defined in the same way with $t \le 0$ and $t \to -\infty$. For a neighbourhood $U$ of $\mathbf{p}$, the *local stable set* $W^s_U(\mathbf{p})$ is the set of the points $\boldsymbol{\xi} \in U$ with $\varphi_t(\boldsymbol{\xi}) \in U$ for all $t \ge 0$.
 :::
 
+::: lean def:lzn-stable-set
+:::
+
 Both sets are invariant: with $\boldsymbol{\xi}$ they contain its whole orbit. For the linear system $\mathbf{y}' = A\mathbf{y}$ with a hyperbolic $A$, the stable set of $\mathbf{0}$ is $E^s$ and the unstable set is $E^u$. For a sink, $W^s(\mathbf{p})$ is the basin of attraction, an open set by @thm:lzn-attracting. For a saddle it is thin. For @eq:lzn-quadratic-saddle it is the parabola $y = -x^2/3$, and the unstable set is the $y$-axis.
 
 ::: theorem thm:lzn-stable-manifold (Stable manifold theorem)

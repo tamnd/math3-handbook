@@ -14,6 +14,9 @@ with analytic $\tilde p = t p$ and $\tilde q = t^2 q$. For constant $\tilde p$ a
 A singular point $t_0$ of $y'' + p(t) y' + q(t) y = 0$ is a **regular singular point** if $(t - t_0) p(t)$ and $(t - t_0)^2 q(t)$ are analytic at $t_0$. A singular point that is not regular is an **irregular singular point**.
 :::
 
+::: lean def:frob-regular-singular
+:::
+
 For a regular singular point at $t_0 \ne 0$ we shift the variable to $s = t - t_0$ and use @eq:frob-regular-form in $s$. In what follows the point is $0$, and we drop the tildes: from now on $p$ and $q$ denote the analytic coefficients of @eq:frob-regular-form,
 $$ t^2 y'' + t \, p(t) \, y' + q(t) \, y = 0 . $$ {#eq:frob-regular}
 
@@ -37,6 +40,9 @@ For $k = 0$ the sum is empty, and since $a_0 \ne 0$ we need $F(r) = 0$.
 
 ::: definition def:frob-indicial (Indicial equation)
 The quadratic equation $F(r) = r(r - 1) + p_0 r + q_0 = 0$ with $p_0 = p(0)$ and $q_0 = q(0)$ is the **indicial equation** of @eq:frob-regular at $0$. Its roots are the exponents at $0$.
+:::
+
+::: lean def:frob-indicial
 :::
 
 The indicial equation of @eq:frob-regular is the equation @eq:lvar-indicial of the Euler-Cauchy equation $t^2 y'' + p_0 t y' + q_0 y = 0$, in which the coefficients are frozen at their values at $0$. So the exponents give the powers of the Euler-Cauchy equation that @eq:frob-regular resembles near $0$. The sum of the roots is $1 - p_0$, and their product is $q_0$.

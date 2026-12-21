@@ -55,7 +55,7 @@ Mọi nghịch đảo dọc đường đều tồn tại. Chặn là $(197^{1/4}
 Một chứng chỉ cho $10^9 + 7$ theo @thm:eccr-ecpp. Mỗi mũi tên từ $N$ tới $q$ mang đường cong $y^2 = x^3 + ax + 1$ với $P = (0, 1)$, cho bởi $a$, và thừa số $k = m/q$. Bảy số nguyên tố là $1000000007$, $47620849$, $2380373$, $1189703$, $10631$, $197$ và $37$, và số cuối là nguyên tố theo phép chia thử.
 :::
 
-Goldwasser và Kilian chứng minh rằng phương pháp của họ chạy trong thời gian kỳ vọng đa thức với mọi số nguyên tố trừ một tỉ lệ triệt tiêu. Bước tốn kém là việc đếm điểm. Atkin và Morain tránh được bước đó [@atkin1993]. Họ viết $4N = t^2 + |D|s^2$ với một biệt thức nhỏ $D < 0$, rồi dựng một đường cong có đúng $N + 1 - t$ điểm trên $\mathbb{F}_N$. Đường cong có phép nhân phức bởi một *order* có biệt thức $D$, và cách dựng nó dùng các đa thức lớp của Chương 10.
+Goldwasser và Kilian chứng minh rằng phương pháp của họ chạy trong thời gian kỳ vọng đa thức với mọi số nguyên tố trừ một tỉ lệ triệt tiêu. Bước tốn kém là việc đếm điểm. Atkin và Morain tránh được bước đó [@atkin1993]. Họ viết $4N = t^2 + |D|s^2$ với một biệt thức nhỏ $D < 0$, rồi dựng một đường cong có đúng $N + 1 - t$ điểm trên $\mathbb{F}_N$. Đường cong có phép nhân phức bởi một vành bậc hai ảo có biệt thức $D$, và cách dựng nó dùng các đa thức lớp của Chương 10.
 
 ::: check chk:eccr-ecpp
 1. Kiểm tra chặn của @thm:eccr-ecpp cho mắt xích của @fig:eccr-ecpp từ 10631 tới 197.

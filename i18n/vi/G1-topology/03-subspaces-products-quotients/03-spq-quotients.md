@@ -1,7 +1,7 @@
 ---
 title: Thương
 source: content/G1-topology/03-subspaces-products-quotients/03-spq-quotients.md
-source_hash: "78be1549"
+source_hash: "98316c8f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,16 +12,25 @@ Một quan hệ tương đương $\sim$ trên một tập $X$ cho tập thương
 Cho $X$ là một không gian tôpô với một quan hệ tương đương $\sim$, và cho $q \colon X \to X/{\sim}$ là ánh xạ thương. **Tôpô thương** trên $X/{\sim}$ là tôpô cuối của $q$: một tập $V$ các lớp là mở đúng khi $q^{-1}(V)$ mở trong $X$.
 :::
 
+::: lean def:spq-quotient
+:::
+
 Tập $q^{-1}(V)$ là hợp của các lớp trong $V$. Vậy một tập mở của $X/{\sim}$ là một họ các lớp mà hợp của chúng mở trong $X$. Thường thì một không gian $Y$ đã được cho sẵn, cùng một ánh xạ lên nó, và ta muốn biết $Y$ có phải là một thương như thế không.
 
 ::: definition def:spq-quotient-map (Ánh xạ thương)
 Một toàn ánh $f \colon X \to Y$ giữa các không gian tôpô là một **ánh xạ thương** khi, với mỗi $V \subseteq Y$, tập $V$ mở trong $Y$ đúng khi $f^{-1}(V)$ mở trong $X$.
 :::
 
+::: lean def:spq-quotient-map
+:::
+
 Một ánh xạ thương là liên tục, và $Y$ có tôpô cuối của $f$. Nếu $f$ là một ánh xạ thương và $x \sim x'$ nghĩa là $f(x) = f(x')$, thì song ánh $X/{\sim} \to Y$ gửi lớp của $x$ vào $f(x)$ là một phép đồng phôi. Vậy $Y$ là thương của $X$ theo quan hệ “cùng ảnh”. Tôpô cuối cũng cho tính chất phổ dụng, giờ là cho các ánh xạ hằng trên mỗi lớp.
 
 ::: theorem thm:spq-quotient-universal (Ánh xạ ra khỏi một thương)
 Cho $f \colon X \to Y$ là một ánh xạ thương, và cho $g \colon X \to Z$ liên tục và hằng trên mỗi tập $f^{-1}(y)$. Khi đó có đúng một ánh xạ $h \colon Y \to Z$ với $h \circ f = g$, và $h$ liên tục. Nếu thêm nữa $g$ là một ánh xạ thương, và $g(x) = g(x')$ đúng khi $f(x) = f(x')$, thì $h$ là một phép đồng phôi.
+:::
+
+::: lean thm:spq-quotient-universal
 :::
 
 @exr:spq-quotient-universal chứng minh định lý này. Để dùng nó, ta cần những cách chứng tỏ một ánh xạ là ánh xạ thương, và phép thử sau bao quát nhiều trường hợp.
@@ -32,6 +41,9 @@ Một toàn ánh liên tục $f \colon X \to Y$ là ánh xạ mở hoặc ánh x
 
 ::: proof
 Cho $f^{-1}(V)$ mở. Vì $f$ là toàn ánh, $f(f^{-1}(V)) = V$. Nếu $f$ mở thì $V$ mở. Nếu $f$ đóng thì $f(X \setminus f^{-1}(V)) = Y \setminus V$ đóng, nên một lần nữa $V$ mở. Chiều ngược lại đúng vì $f$ liên tục.
+:::
+
+::: lean prop:spq-closed-surjection
 :::
 
 Trong N3, một ánh xạ liên tục từ một không gian mêtric compact $K$ vào một không gian mêtric là ánh xạ đóng. Một tập con đóng của $K$ là compact (@prop:cpt-closed-subset), ảnh của nó là compact (@thm:mcont-compact-image), và các tập compact là đóng (@prop:cpt-closed-bounded). Chương 5 chứng minh điều tương tự cho các không gian compact nói chung.

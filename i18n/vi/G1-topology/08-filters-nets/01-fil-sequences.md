@@ -1,7 +1,7 @@
 ---
 title: Khi dãy không đủ
 source: content/G1-topology/08-filters-nets/01-fil-sequences.md
-source_hash: "e9804836"
+source_hash: "0420d18c"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Các không gian mà ở đó dãy đủ để tìm ra các tập đóng có m�
 Một tập $A$ của một không gian $X$ là *đóng theo dãy* khi nó chứa mỗi giới hạn của mỗi dãy hội tụ gồm các điểm của $A$. Không gian $X$ là một **không gian dãy** khi mỗi tập đóng theo dãy của $X$ là đóng.
 :::
 
+::: lean def:fil-sequential-space
+:::
+
 Một tập đóng $A$ là đóng theo dãy. Nếu $x_n \to x$ với mỗi $x_n \in A$ và $x \notin A$ thì tập mở $X \setminus A$ là một lân cận của $x$, và nó không chứa $x_n$ nào. Vậy trong một không gian dãy, các tập đóng chính là các tập đóng theo dãy.
 
 ::: proposition prop:fil-first-countable-sequential (Không gian thỏa tiên đề đếm được thứ nhất là không gian dãy)
@@ -42,6 +45,9 @@ Mỗi không gian thỏa tiên đề đếm được thứ nhất là một khô
 
 ::: proof
 Cho $A$ là một tập đóng theo dãy, và cho $x \in \overline{A}$. Theo phần 1 của @thm:sax-sequence-lemma, có một dãy các điểm của $A$ hội tụ tới $x$. Vậy $x \in A$, và $A = \overline{A}$ là đóng.
+:::
+
+::: lean prop:fil-first-countable-sequential
 :::
 
 Vậy mỗi không gian mêtric là một không gian dãy, và đường thẳng Sorgenfrey cũng vậy. Hai không gian ở trên không phải là không gian dãy. Trong $\mathbb{R}_c$, tập $[0, 1]$ đóng theo dãy mà không đóng. Trong $[0, \omega_1]$, tập $[0, \omega_1)$ đóng theo dãy, vì theo @prop:fil-omega-one không có dãy nào gồm các điểm của nó có giới hạn $\omega_1$, và nó không đóng.

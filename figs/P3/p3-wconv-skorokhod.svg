@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.66pt" height="140.73pt" viewBox="0 0 377.66 140.73">
 <!-- figure p3-wconv-skorokhod from figs/P3/p3-wconv-skorokhod.py, function skorokhod; fig:wconv-skorokhod -->
-<metadata id="m3-figure">{"name": "p3-wconv-skorokhod", "source": "figs/P3/p3-wconv-skorokhod.py", "function": "skorokhod", "labels": ["fig:wconv-skorokhod"], "sha256": "205c7dc8264ccd983558f093b52acb3062793ffb9cf3f68315fb73456ef69290"}</metadata>
+<metadata id="m3-figure">{"name": "p3-wconv-skorokhod", "source": "figs/P3/p3-wconv-skorokhod.py", "function": "skorokhod", "labels": ["fig:wconv-skorokhod"], "sha256": "205c7dc8264ccd983558f093b52acb3062793ffb9cf3f68315fb73456ef69290", "alt": "Three panels over u from 0 to 1, each with a rising staircase and a dashed S-shaped curve from about -2.6 to 2.6. For n = 5 the staircase has five coarse steps. For n = 20 and n = 100 the steps get finer and hug the dashed curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

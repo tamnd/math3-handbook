@@ -8,6 +8,9 @@ A sequence is a function on $\mathbb{N}$, and its limit depends only on the orde
 A **directed set** is a nonempty set $D$ with a relation $\le$ that is reflexive and transitive, such that any two $d, e \in D$ have an upper bound: some $f \in D$ with $d \le f$ and $e \le f$.
 :::
 
+::: lean def:fil-directed-set
+:::
+
 The relation need not be antisymmetric, and two indices need not be comparable. These are directed sets.
 
 - $\mathbb{N}$ with its order, and each totally ordered set, as $[0, \omega_1)$.
@@ -26,10 +29,16 @@ Three directed sets. (a) The natural numbers, a chain. (b) The subsets of $\{ 1,
 A **net** in a space $X$ is a function $x \colon D \to X$ from a directed set $D$. We write $x_d$ for $x(d)$ and $(x_d)_{d \in D}$ for the net. The net is *eventually* in a set $A$ when some $d_0 \in D$ has $x_d \in A$ for all $d \ge d_0$. It is *frequently* in $A$ when for each $d_0$ some $d \ge d_0$ has $x_d \in A$.
 :::
 
+::: lean def:fil-net
+:::
+
 A net that is eventually in $A$ and eventually in $B$ is eventually in $A \cap B$: if $d_1$ works for $A$ and $d_2$ for $B$, an upper bound of $d_1$ and $d_2$ works for both. This step uses the upper bounds of a directed set, and the proofs below use it again and again.
 
 ::: definition def:fil-net-limit (Limit of a net)
 A net $(x_d)_{d \in D}$ in $X$ *converges* to $x \in X$, written $x_d \to x$, when it is eventually in each neighbourhood of $x$. Then $x$ is a *limit* of the net.
+:::
+
+::: lean def:fil-net-limit
 :::
 
 For $D = \mathbb{N}$ this is the convergence of sequences (@def:tsp-convergence). The family $(\alpha)_{\alpha < \omega_1}$, with $x_\alpha = \alpha$, is a net in $[0, \omega_1]$ indexed by $[0, \omega_1)$. It converges to $\omega_1$: a neighbourhood of $\omega_1$ contains an interval $(\gamma, \omega_1]$, and $x_\alpha$ lies in it for each $\alpha \ge \gamma + 1$.
@@ -50,6 +59,9 @@ Let $x \in \overline{A}$. Each $N \in \mathcal{N}(x)$ contains an open set about
 Conversely, let $x_d \to x$ with each $x_d \in A$. Each open set about $x$ holds some $x_d$, so it meets $A$, and $x \in \overline{A}$.
 :::
 
+::: lean thm:fil-closure-nets
+:::
+
 The proof chooses a point in each neighbourhood, so it uses the axiom of choice. In $[0, \omega_1]$ the net $(\alpha)_{\alpha < \omega_1}$ above reaches $\omega_1$ with no choice, and in $\mathbb{R}_c$ @exr:fil-cocountable-net gives a net in $[0, 1]$ that converges to $2$.
 
 ::: theorem thm:fil-continuity-nets (Continuity by nets)
@@ -62,12 +74,18 @@ Let $f$ be continuous at $x$, let $x_d \to x$, and let $V$ be a neighbourhood of
 Let $f$ not be continuous at $x$. Then some neighbourhood $V$ of $f(x)$ has $f(N) \not\subseteq V$ for each $N \in \mathcal{N}(x)$. Choose $x_N \in N$ with $f(x_N) \notin V$. As in @thm:fil-closure-nets, $x_N \to x$, and $f(x_N)$ is never in $V$. The last claim follows by @thm:tmap-equivalent-forms, since $f$ is continuous when it is continuous at each point.
 :::
 
+::: lean thm:fil-continuity-nets
+:::
+
 ::: theorem thm:fil-hausdorff-nets (The Hausdorff property by nets)
 A space $X$ is a Hausdorff space exactly when each net in $X$ has at most one limit.
 :::
 
 ::: proof
 @exr:fil-unique-limit proves that in a Hausdorff space a net has at most one limit. Conversely, let $x \ne y$ be points that no two disjoint open sets separate. Then $N \cap M$ is not empty for $N \in \mathcal{N}(x)$ and $M \in \mathcal{N}(y)$, since $N$ and $M$ contain open sets about $x$ and $y$. Index a net by the directed set $\mathcal{N}(x) \times \mathcal{N}(y)$, and choose $z_{(N, M)} \in N \cap M$. For a neighbourhood $N_0$ of $x$, each index $(N, M) \ge (N_0, X)$ has $z_{(N, M)} \in N \subseteq N_0$. So $z \to x$, in the same way $z \to y$, and the net has two limits.
+:::
+
+::: lean thm:fil-hausdorff-nets
 :::
 
 Sequences do not test the Hausdorff property. In $\mathbb{R}_c$ a sequence has at most one limit, since it is constant from some point on. But two nonempty open sets of $\mathbb{R}_c$ have countable complements, so they meet, and $\mathbb{R}_c$ is not a Hausdorff space.
@@ -80,6 +98,9 @@ A sequence has subsequences. A net has subnets, and their indices can come from 
 Let $(x_d)_{d \in D}$ be a net. A net $(y_e)_{e \in E}$ is a **subnet** of it when $y_e = x_{\varphi(e)}$ for a map $\varphi \colon E \to D$ with this property: for each $d_0 \in D$ there is an $e_0 \in E$ with $\varphi(e) \ge d_0$ for all $e \ge e_0$.
 :::
 
+::: lean def:fil-subnet
+:::
+
 The map $\varphi$ need not be injective or increasing. It must only move the indices of $E$ far out in $D$. A subsequence is a subnet, with $E = \mathbb{N}$ and $\varphi(k) = n_k$. A subnet of a sequence need not be a subsequence, as @fig:fil-subnet shows. A subnet of a net that converges to $x$ converges to $x$. If the net is in $N$ for $d \ge d_0$, then the subnet is in $N$ for $e \ge e_0$.
 
 ::: figure fig:fil-subnet {fig=g1-fil-subnet width=1.0}
@@ -88,6 +109,9 @@ The map $\varphi$ need not be injective or increasing. It must only move the ind
 
 ::: definition def:fil-cluster-point (Cluster point of a net)
 A point $x$ is a **cluster point** of a net when the net is frequently in each neighbourhood of $x$.
+:::
+
+::: lean def:fil-cluster-point
 :::
 
 A limit is a cluster point. The sequence of @fig:fil-subnet has the two cluster points $1$ and $-1$, and no limit.
@@ -102,6 +126,9 @@ Let $x$ be a cluster point. Let $E$ be the set of the pairs $(d, N)$ with $d \in
 Let $\varphi(d, N) = d$. For $d_0 \in D$ the pair $(d_0, X)$ is in $E$, and each $(d, N) \ge (d_0, X)$ has $\varphi(d, N) \ge d_0$. So $y_{(d, N)} = x_d$ is a subnet. Let $N_0 \in \mathcal{N}(x)$. Some $d$ has $x_d \in N_0$, and each $(d', N') \ge (d, N_0)$ has $x_{d'} \in N' \subseteq N_0$. So the subnet converges to $x$.
 
 Conversely, let a subnet $(x_{\varphi(e)})_{e \in E}$ converge to $x$. Let $N \in \mathcal{N}(x)$ and $d_0 \in D$. Some $e_1$ has $\varphi(e) \ge d_0$ for $e \ge e_1$, and some $e_2$ has $x_{\varphi(e)} \in N$ for $e \ge e_2$. An upper bound $e$ of $e_1$ and $e_2$ gives the index $d = \varphi(e) \ge d_0$ with $x_d \in N$.
+:::
+
+::: lean thm:fil-cluster-subnet
 :::
 
 For sequences the theorem fails. The sequence of @exr:tcpt-not-sequential has a cluster point, since it lies in a compact space (@thm:fil-compact-nets), and it has no convergent subsequence. The subnet that the proof builds has the index set $E$, which can be much larger than $\mathbb{N}$.

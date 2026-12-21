@@ -12,6 +12,9 @@ Each constant map $X \to Y$ and the identity map of $X$ are continuous. If $f \c
 A constant map with value $c$ has the preimage $X$ or $\varnothing$, as $c \in V$ or not. The identity has $V$ as the preimage of $V$. For $W$ open in $Z$, $(g \circ f)^{-1}(W) = f^{-1}(g^{-1}(W))$, and $g^{-1}(W)$ is open, so its preimage under $f$ is open.
 :::
 
+::: lean prop:tmap-composition
+:::
+
 For a subset $A$ of $X$, the sets $U \cap A$ with $U$ open in $X$ are a topology on $A$. Chapter 3 studies this topology, the subspace topology, and here we use it for restrictions. The closed sets of $A$ are the sets $F \cap A$ with $F$ closed in $X$, since $A \setminus (U \cap A) = (X \setminus U) \cap A$.
 
 If $f \colon X \to Y$ is continuous and $A \subseteq X$, the restriction $f|_A$ is continuous, since $(f|_A)^{-1}(V) = f^{-1}(V) \cap A$. If $f(X) \subseteq B \subseteq Y$, the map $f$ with the target $B$ is continuous, since the preimage of $V \cap B$ is $f^{-1}(V)$. So we can shrink the domain and the target of a continuous map, or enlarge the target, and keep continuity.
@@ -40,6 +43,9 @@ Let $\mathcal{S}$ be a subbasis of the topology of $Y$. A map $f \colon X \to Y$
 
 ::: proof
 The condition is needed, since each $S \in \mathcal{S}$ is open. Conversely, by @prop:tsp-subbasis-generates each open set of $Y$ is a union of finite intersections of members of $\mathcal{S}$. Preimages keep unions and intersections, so the preimage of an open set is a union of finite intersections of open sets, and it is open.
+:::
+
+::: lean prop:tmap-subbasis-test
 :::
 
 The open rays $(a, \infty)$ and $(-\infty, b)$ form a subbasis of $\mathbb{R}$. So $f \colon X \to \mathbb{R}$ is continuous exactly when the sets $\{ f > a \}$ and $\{ f < b \}$ are open for all $a$ and $b$. @exr:tmap-subbasis-order uses this test.

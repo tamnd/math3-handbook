@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N4-ordinary-differential-equations/09-linearization/exercises.md
-source_hash: "8c4926f3"
+source_hash: "eac89a3a"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,6 +89,9 @@ Lập trình @alg:lzn-unstable-manifold, hoặc dùng gói Go `manifold`, cho ph
 
 ::: exercise exr:lzn-lean {level=2 lean=true}
 Trường con lắc không có tắt dần là $\mathbf{f}(x_1, x_2) = (x_2, -\sin x_1)$. Hãy chứng minh trong Lean, với `HasFDerivAt` và `fderiv`, rằng đạo hàm của nó tại $(0, 0)$ là ánh xạ tuyến tính $(y_1, y_2) \mapsto (y_2, -y_1)$, ánh xạ có ma trận $\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$.
+:::
+
+::: lean exr:lzn-lean
 :::
 
 ::: exercise exr:lzn-quadratic-form {level=3}

@@ -8,16 +8,25 @@ An equivalence relation $\sim$ on a set $X$ gives the quotient set $X/{\sim}$ of
 Let $X$ be a topological space with an equivalence relation $\sim$, and let $q \colon X \to X/{\sim}$ be the quotient map. The **quotient topology** on $X/{\sim}$ is the final topology of $q$: a set $V$ of classes is open exactly when $q^{-1}(V)$ is open in $X$.
 :::
 
+::: lean def:spq-quotient
+:::
+
 The set $q^{-1}(V)$ is the union of the classes in $V$. So an open set of $X/{\sim}$ is a family of classes whose union is open in $X$. Often a space $Y$ is already given, with a map onto it, and we want to know if $Y$ is such a quotient.
 
 ::: definition def:spq-quotient-map (Quotient map)
 A surjection $f \colon X \to Y$ between topological spaces is a **quotient map** when, for each $V \subseteq Y$, the set $V$ is open in $Y$ exactly when $f^{-1}(V)$ is open in $X$.
 :::
 
+::: lean def:spq-quotient-map
+:::
+
 A quotient map is continuous, and $Y$ has the final topology of $f$. If $f$ is a quotient map and $x \sim x'$ means $f(x) = f(x')$, the bijection $X/{\sim} \to Y$ that sends the class of $x$ to $f(x)$ is a homeomorphism. So $Y$ is the quotient of $X$ by the relation "same image". The final topology also gives the universal property, now for maps that are constant on the classes.
 
 ::: theorem thm:spq-quotient-universal (Maps out of a quotient)
 Let $f \colon X \to Y$ be a quotient map, and let $g \colon X \to Z$ be continuous and constant on each set $f^{-1}(y)$. Then there is exactly one map $h \colon Y \to Z$ with $h \circ f = g$, and $h$ is continuous. If $g$ is also a quotient map, and $g(x) = g(x')$ exactly when $f(x) = f(x')$, then $h$ is a homeomorphism.
+:::
+
+::: lean thm:spq-quotient-universal
 :::
 
 @exr:spq-quotient-universal proves the theorem. To use it we need ways to show that a map is a quotient map, and the next test covers many cases.
@@ -28,6 +37,9 @@ A continuous surjection $f \colon X \to Y$ that is an open map or a closed map i
 
 ::: proof
 Let $f^{-1}(V)$ be open. Since $f$ is surjective, $f(f^{-1}(V)) = V$. If $f$ is open, $V$ is open. If $f$ is closed, $f(X \setminus f^{-1}(V)) = Y \setminus V$ is closed, so again $V$ is open. The converse holds since $f$ is continuous.
+:::
+
+::: lean prop:spq-closed-surjection
 :::
 
 In N3 a continuous map from a compact metric space $K$ into a metric space is closed. A closed subset of $K$ is compact (@prop:cpt-closed-subset), its image is compact (@thm:mcont-compact-image), and compact sets are closed (@prop:cpt-closed-bounded). Chapter 5 proves the same for compact spaces in general.

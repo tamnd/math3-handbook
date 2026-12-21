@@ -12,6 +12,9 @@ Let $X$ be a set. A **topology** on $X$ is a family $\mathcal{T}$ of subsets of 
 A **topological space** is a pair $(X, \mathcal{T})$, and the members of $\mathcal{T}$ are its **open sets**.
 :::
 
+::: lean def:tsp-topology
+:::
+
 By induction, property 3 gives the intersection of finitely many open sets. We write $X$ for the space when the topology is clear. By @thm:mtop-open-set-algebra the open sets of a metric space form a topology, the topology of the metric. In $\mathbb{R}$ this is the standard topology. Property 3 does not extend to infinite families: in $\mathbb{R}$ the intersection of the open intervals $(-1/n, 1/n)$ is $\{0\}$, which is not open.
 
 ::: example ex:tsp-five (Five topologies)

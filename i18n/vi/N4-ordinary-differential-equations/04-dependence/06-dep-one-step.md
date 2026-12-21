@@ -1,7 +1,7 @@
 ---
 title: Sai số của một phương pháp một bước
 source: content/N4-ordinary-differential-equations/04-dependence/06-dep-one-step.md
-source_hash: "18d60111"
+source_hash: "35d26605"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ \lVert \boldsymbol{\Phi}(t, \mathbf{u}, h) - \boldsymbol{\Phi}(t, \mathbf{v},
 với mọi $t \in [t_0, T]$, mọi $\mathbf{u}, \mathbf{v} \in \mathbb{R}^n$ và mọi $h \in (0, h_0]$.
 :::
 
+::: lean def:dep-increment
+:::
+
 Khi $\mathbf{f}$ thỏa một điều kiện Lipschitz với hằng số $L$, hàm số gia của mỗi phương pháp trong ba phương pháp trên cũng vậy. Với phương pháp Euler, $\Lambda = L$. Với phương pháp Heun, bất đẳng thức tam giác cho
 $$ \lVert \boldsymbol{\Phi}(t, \mathbf{u}, h) - \boldsymbol{\Phi}(t, \mathbf{v}, h) \rVert \le \tfrac12 L \lVert \mathbf{u} - \mathbf{v} \rVert + \tfrac12 L \big( \lVert \mathbf{u} - \mathbf{v} \rVert + hL \lVert \mathbf{u} - \mathbf{v} \rVert \big) , $$
 nên $\Lambda = L(1 + \tfrac12 hL)$. Cách đếm tương tự cho bốn hệ số góc của phương pháp Runge-Kutta cho $\Lambda = L\big(1 + \tfrac12 hL + \tfrac16 h^2L^2 + \tfrac1{24} h^3L^3\big)$ (@exr:dep-rk4-lipschitz). Với $hL \le 1$ cả hai đều nhỏ hơn $2L$.
@@ -34,6 +37,9 @@ Cho $\mathbf{x}$ là nghiệm chính xác trên $[t_0, T]$. Sai số địa phư
 Sai số địa phương của phương pháp tại thời điểm $t$ với bước $h$ là
 $$ \boldsymbol{\tau}(t, h) = \mathbf{x}(t + h) - \mathbf{x}(t) - h \, \boldsymbol{\Phi}\big(t, \mathbf{x}(t), h\big) . $$ {#eq:dep-local-error}
 Phương pháp có cấp $p$ nếu với mỗi $\mathbf{f}$ thuộc lớp $C^p$ có các số $C$ và $h_0 > 0$ sao cho $\lVert \boldsymbol{\tau}(t, h) \rVert \le C h^{p+1}$ với mọi $t \in [t_0, T - h]$ và $h \in (0, h_0]$.
+:::
+
+::: lean def:dep-order
 :::
 
 Số mũ là $p + 1$ chứ không phải $p$. Một phương pháp thực hiện $N = (T - t_0)/h$ bước, và $N$ sai số địa phương cỡ $h^{p+1}$ cộng lại thành một sai số cỡ $h^p$. Định lý dưới đây làm cho cách đếm này chính xác.
@@ -77,6 +83,9 @@ $$ e_k \le (1 + a)^k e_0 + b \big( 1 + (1 + a) + \dots + (1 + a)^{k-1} \big) = (
 Thật vậy, bước từ $k$ sang $k + 1$ nhân chặn này với $1 + a$ và cộng thêm $b$, điều đó cho chặn với $k + 1$. Vì $1 + a \le e^a$ nên $(1 + a)^k \le e^{ka}$, và vế phải tăng khi $(1 + a)^k$ tăng.
 :::
 
+::: lean prop:dep-discrete-gronwall
+:::
+
 Chặn này có cùng dạng với @eq:dep-gronwall-affine, với $ka$ thay cho $L(t - a)$. Phiên bản liên tục suy ra từ phiên bản rời rạc bằng một giới hạn, và phiên bản rời rạc là công cụ cho các phương pháp số.
 
 ## Sai số toàn cục
@@ -90,6 +99,9 @@ $$ \lVert \mathbf{y}_k - \mathbf{x}(t_k) \rVert \le e^{\Lambda(t_k - t_0)} \lVer
 Đặt $e_k = \lVert \mathbf{y}_k - \mathbf{x}(t_k) \rVert$. Theo @eq:dep-local-error, $\mathbf{x}(t_{k+1}) = \mathbf{x}(t_k) + h \boldsymbol{\Phi}(t_k, \mathbf{x}(t_k), h) + \boldsymbol{\tau}(t_k, h)$. Lấy @eq:dep-one-step trừ đi đẳng thức này:
 $$ \mathbf{y}_{k+1} - \mathbf{x}(t_{k+1}) = \mathbf{y}_k - \mathbf{x}(t_k) + h \big( \boldsymbol{\Phi}(t_k, \mathbf{y}_k, h) - \boldsymbol{\Phi}(t_k, \mathbf{x}(t_k), h) \big) - \boldsymbol{\tau}(t_k, h) . $$
 Vậy $e_{k+1} \le (1 + h\Lambda) e_k + C h^{p+1}$. @prop:dep-discrete-gronwall với $a = h\Lambda$ và $b = Ch^{p+1}$ cho @eq:dep-global-error, vì $b/a = Ch^p/\Lambda$ và $ka = \Lambda(t_k - t_0)$.
+:::
+
+::: lean thm:dep-global-error
 :::
 
 Với một điểm xuất phát chính xác, một phương pháp cấp $p$ có sai số toàn cục không quá một hằng số nhân $h^p$ trên một khoảng cố định. Chia đôi bước sẽ chia sai số cho khoảng $2^p$. Hằng số chứa thừa số $e^{\Lambda (T - t_0)}$, như trong @thm:dep-continuous, và trên một khoảng dài nó có thể rất lớn. Định lý không nói gì về bước làm cho sai số nhỏ. Nó nói sai số giảm như thế nào khi bước giảm.

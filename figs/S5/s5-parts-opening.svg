@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.84pt" height="162.38pt" viewBox="0 0 342.84 162.38">
 <!-- figure s5-parts-opening from figs/S5/s5-parts-opening.py, function parts_opening; fig:parts-opening -->
-<metadata id="m3-figure">{"name": "s5-parts-opening", "source": "figs/S5/s5-parts-opening.py", "function": "parts_opening", "labels": ["fig:parts-opening"], "sha256": "bf0151805a029d051977ca353ed2f2cea70d47b622f028f865fb98ac211216db"}</metadata>
+<metadata id="m3-figure">{"name": "s5-parts-opening", "source": "figs/S5/s5-parts-opening.py", "function": "parts_opening", "labels": ["fig:parts-opening"], "sha256": "bf0151805a029d051977ca353ed2f2cea70d47b622f028f865fb98ac211216db", "alt": "Two square cakes cut into four pieces each. In the first the pieces have different widths; in the second all four pieces have the same width."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

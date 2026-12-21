@@ -14,6 +14,9 @@ Let $\lambda_1$ and $\lambda_2$ be the eigenvalues of $A$, and assume $\det A = 
 The equilibrium $\mathbf{0}$ of $\mathbf{x}' = A\mathbf{x}$ is a **saddle** if the eigenvalues are real with $\lambda_1 < 0 < \lambda_2$.
 :::
 
+::: lean def:lsys-saddle
+:::
+
 For a saddle, let $\mathbf{v}_1$ and $\mathbf{v}_2$ be eigenvectors. The solutions on the line of $\mathbf{v}_1$ go to $\mathbf{0}$, and those on the line of $\mathbf{v}_2$ go away from it. In the coordinates $\mathbf{x} = y_1 \mathbf{v}_1 + y_2 \mathbf{v}_2$ the solutions are $y_1 = c_1 e^{\lambda_1 t}$ and $y_2 = c_2 e^{\lambda_2 t}$, so $|y_1|^{\lambda_2} |y_2|^{-\lambda_1} = |c_1|^{\lambda_2} |c_2|^{-\lambda_1}$ is constant along each solution. The orbits off the two lines are curves like hyperbolas: they come in along the line of $\mathbf{v}_1$ and leave along the line of $\mathbf{v}_2$. @fig:lsys-saddle shows them.
 
 ::: figure fig:lsys-saddle {fig=n4-lsys-saddle width=0.55}
@@ -22,6 +25,9 @@ The phase portrait of the saddle $\mathbf{x}' = A\mathbf{x}$ with $A = \begin{bm
 
 ::: definition def:lsys-node (Node)
 The equilibrium $\mathbf{0}$ is a **node** if the eigenvalues are real and of the same sign. It is a stable node if both are negative and an unstable node if both are positive. A node with $\lambda_1 = \lambda_2$ is a [star node]{.idx} if $A = \lambda_1 I$, and a [degenerate node]{.idx} otherwise.
+:::
+
+::: lean def:lsys-node
 :::
 
 Take a stable node with $\lambda_1 < \lambda_2 < 0$ and eigenvectors $\mathbf{v}_1$ and $\mathbf{v}_2$. In the solution $c_1 e^{\lambda_1 t}\mathbf{v}_1 + c_2 e^{\lambda_2 t}\mathbf{v}_2$, both terms decay, and the first decays faster. If $c_2 \ne 0$, then
@@ -36,8 +42,14 @@ Three stable nodes. (a) $A = \begin{bmatrix} -2 & 1 \\ 1 & -2 \end{bmatrix}$ wit
 The equilibrium $\mathbf{0}$ is a **focus**, or spiral point, if the eigenvalues are $a \pm ib$ with $b \ne 0$ and $a \ne 0$. It is stable if $a < 0$ and unstable if $a > 0$.
 :::
 
+::: lean def:lsys-focus
+:::
+
 ::: definition def:lsys-center (Center)
 The equilibrium $\mathbf{0}$ is a **center** if the eigenvalues are $\pm ib$ with $b \ne 0$.
+:::
+
+::: lean def:lsys-center
 :::
 
 By @prop:lsys-real-pair, in the coordinates of the basis $(\mathbf{u}, \mathbf{w})$ each solution is $e^{at}$ times a rotation at the angular speed $b$. So in these coordinates the orbits of a focus are logarithmic spirals $r = r_0 e^{-(a/b)\theta}$, and the orbits of a center are circles. In the original coordinates the circles become ellipses and the spirals are distorted, as @fig:lsys-spirals shows. A spiral still winds around $\mathbf{0}$ infinitely often, and an ellipse is still a closed orbit: each solution of a center is periodic with the period $2\pi/b$.
@@ -69,6 +81,9 @@ In the cases 2 and 3 the equilibrium is stable when $T < 0$ and unstable when $T
 
 ::: proof
 The product of the eigenvalues is $D$ and their sum is $T$. If $T^2/4 - D \ge 0$, the eigenvalues are real by @eq:lsys-eigen-td. Then $D < 0$ means opposite signs, a saddle, and $D > 0$ means equal signs, a node, whose sign is the sign of $T$; the eigenvalues are equal exactly when $D = T^2/4$. If $T^2/4 - D < 0$, then $D > 0$ and the eigenvalues are $T/2 \pm ib$ with $b \ne 0$: a focus if $T \ne 0$ and a center if $T = 0$, stable when $T < 0$. These cases cover all $(T, D)$ with $D \ne 0$. The last statement is @cor:dyn-trace-det; it also follows from the descriptions above, since the solutions tend to $\mathbf{0}$ for stable nodes and foci, and not for saddles, unstable types or centers.
+:::
+
+::: lean thm:lsys-classification
 :::
 
 @fig:lsys-trace-det draws the classification. The line $D = 0$ and the parabola $D = T^2/4$ cut the plane into regions, and the positive $D$ axis carries the centers.

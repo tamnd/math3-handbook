@@ -8,12 +8,18 @@ The line $\mathbb{R}$ is not compact, but each point of it has the compact neigh
 A topological space $X$ is **locally compact** when each point $x$ of $X$ has an open set $U$ and a compact set $K$ with $x \in U \subseteq K$.
 :::
 
+::: lean def:tcpt-locally-compact
+:::
+
 Each compact space is locally compact, with $K = X$. So are $\mathbb{R}^n$, each discrete space, and each open or closed subset of $\mathbb{R}^n$. The space $\mathbb{Q}$ is not locally compact. Suppose that $0 \in U \subseteq K$ with $U$ open and $K$ compact. Then $U$ contains a set $(-\varepsilon, \varepsilon) \cap \mathbb{Q}$. Take an irrational $\delta < \varepsilon$. The set $[-\delta, \delta] \cap \mathbb{Q}$ is closed in $\mathbb{Q}$ and lies in $K$, so it would be compact by @thm:tcpt-closed-subset. It is not: a sequence of its points that tends to $\delta$ in $\mathbb{R}$ has no subsequence that converges in it, against @thm:cpt-sequential-equivalence.
 
 A locally compact Hausdorff space that is not compact lacks only a little. We add one point, called $\infty$, and let the neighbourhoods of $\infty$ be the complements of compact sets.
 
 ::: definition def:tcpt-one-point (One-point compactification)
 Let $X$ be a topological space, and let $\infty$ be a point not in $X$. On $X^* = X \cup \{ \infty \}$, call a set open when it is an open set of $X$, or when it has the form $X^* \setminus K$ with $K$ a closed compact subset of $X$. The space $X^*$ is the **one-point compactification** of $X$.
+:::
+
+::: lean def:tcpt-one-point
 :::
 
 ::: theorem thm:tcpt-one-point (The one-point compactification)
@@ -30,6 +36,9 @@ Let $X$ be a topological space.
 3. Let $g \colon X^* \to Y$ be the bijection of the statement. A set $V \subseteq Y$ with $p \notin V$ is open in $Y$ exactly when it is open in $Y \setminus \{ p \}$, so exactly when $g^{-1}(V)$ is open in $X$. Let $p \in V$, and let $C = Y \setminus V$. If $V$ is open, then $C$ is closed in $Y$, so it is compact, and $g^{-1}(C) = h^{-1}(C)$ is a compact subset of $X$, closed since $X$ is a Hausdorff space. If $g^{-1}(C)$ is compact, then so is $C = h(g^{-1}(C))$, and it is closed in the Hausdorff space $Y$. So $V$ is open exactly when $g^{-1}(V) = X^* \setminus g^{-1}(C)$ is open, and $g$ is a homeomorphism.
 :::
 
+::: lean thm:tcpt-one-point
+:::
+
 When $X$ is compact, the set $X^* \setminus X = \{ \infty \}$ is open, and $\infty$ is an isolated point. So the construction is of interest only for spaces that are not compact. Then $X$ is dense in $X^*$, since each open set about $\infty$ meets $X$.
 
 ::: proposition prop:tcpt-sphere (Spheres)
@@ -40,6 +49,9 @@ For $n \ge 1$ the one-point compactification of $\mathbb{R}^n$ is homeomorphic t
 Let $N = (0, 1)$ be the north pole. The map $\sigma(u, v) = u / (1 - v)$ from $S^n \setminus \{ N \}$ to $\mathbb{R}^n$ is continuous. As in @prop:tmap-stereographic, which treats $n = 1$, a direct computation shows that it is a bijection, with the continuous inverse
 $$ \tau(t) = \Big( \frac{2 t}{|t|^2 + 1}, \frac{|t|^2 - 1}{|t|^2 + 1} \Big) . $$
 The sphere is closed and bounded in $\mathbb{R}^{n + 1}$, so it is compact and Hausdorff. Part 3 of @thm:tcpt-one-point applies to $\tau$.
+:::
+
+::: lean prop:tcpt-sphere
 :::
 
 @fig:tcpt-sphere shows the map for $n = 2$. Points of the plane far from $0$ go to points of the sphere near $N$, so the point at infinity goes to $N$. For $n = 2$ this is the Riemann sphere of complex analysis.

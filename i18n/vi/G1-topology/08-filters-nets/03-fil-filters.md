@@ -1,7 +1,7 @@
 ---
 title: Bộ lọc
 source: content/G1-topology/08-filters-nets/03-fil-filters.md
-source_hash: "dcdf748c"
+source_hash: "d6fbdca7"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Nhắc lại từ F3 (@def:club-filter) rằng một bộ lọc trên một tậ
 
 ::: definition def:fil-filter-base (Cơ sở lọc)
 Một **cơ sở lọc** trên $X$ là một họ khác rỗng $\mathcal{B}$ các tập con khác rỗng của $X$ sao cho giao của hai phần tử của $\mathcal{B}$ chứa một phần tử của $\mathcal{B}$. Bộ lọc *sinh bởi* $\mathcal{B}$ là họ các tập $A \subseteq X$ chứa một phần tử của $\mathcal{B}$.
+:::
+
+::: lean def:fil-filter-base
 :::
 
 Họ được sinh ra là một bộ lọc. Nó chứa $X$, và không chứa $\emptyset$, vì các phần tử của $\mathcal{B}$ khác rỗng. Một tập chứa một tập chứa $B$ thì chứa $B$. Nếu $A \supseteq B$ và $A' \supseteq B'$ với $B, B' \in \mathcal{B}$ thì $A \cap A'$ chứa $B \cap B'$, và tập này chứa một phần tử của $\mathcal{B}$. Sau đây là các cơ sở lọc:
@@ -26,6 +29,9 @@ Họ được sinh ra là một bộ lọc. Nó chứa $X$, và không chứa $\
 **Bộ lọc lân cận** của một điểm $x$ là họ $\mathcal{N}(x)$ các lân cận của $x$.
 :::
 
+::: lean def:fil-neighbourhood-filter
+:::
+
 Nó là một bộ lọc theo các tính chất 1 tới 3 của họ $\mathcal{N}(x)$ trong @def:tsp-neighbourhood: mỗi lân cận chứa $x$, nên không lân cận nào rỗng. Các tập mở quanh $x$ tạo thành một cơ sở lọc sinh ra nó. Một cơ sở lân cận tại $x$ cũng vậy, như các hình cầu $B(x, 1/n)$ trong một không gian mêtric. @fig:fil-neighbourhood-filter vẽ một vài phần tử của nó.
 
 ::: figure fig:fil-neighbourhood-filter {fig=g1-fil-neighbourhood-filter width=0.9}
@@ -34,6 +40,9 @@ Các phần tử của bộ lọc lân cận của một điểm $x$ trong mặt
 
 ::: definition def:fil-filter-limit (Giới hạn của bộ lọc)
 Một bộ lọc $\mathcal{F}$ trên $X$ **hội tụ** tới $x$, viết là $\mathcal{F} \to x$, khi $\mathcal{N}(x) \subseteq \mathcal{F}$. Một điểm $x$ là một *điểm tụ* của $\mathcal{F}$ khi mỗi lân cận của $x$ gặp mỗi phần tử của $\mathcal{F}$, tức là khi $x \in \overline{A}$ với mỗi $A \in \mathcal{F}$.
+:::
+
+::: lean def:fil-filter-limit
 :::
 
 Một bộ lọc hội tụ tới $x$ khi mỗi lân cận của $x$ là lớn. Một cơ sở lọc $\mathcal{B}$ hội tụ tới $x$ khi bộ lọc của nó hội tụ, tức là khi mỗi lân cận của $x$ chứa một phần tử của $\mathcal{B}$. Một dãy hội tụ tới $x$ khi và chỉ khi các phần đuôi của nó hội tụ tới $x$: cả hai đều nói rằng mỗi lân cận chứa mọi số hạng kể từ một chỉ số nào đó. Ba sự kiện suy ra từ định nghĩa.
@@ -48,6 +57,9 @@ Một điểm $x$ là một điểm tụ của một bộ lọc $\mathcal{F}$ kh
 
 ::: proof
 Cho $x$ là một điểm tụ. Các tập $N \cap A$ với $N \in \mathcal{N}(x)$ và $A \in \mathcal{F}$ khác rỗng, và $(N \cap A) \cap (N' \cap A') = (N \cap N') \cap (A \cap A')$ lại có dạng này. Vậy chúng tạo thành một cơ sở lọc. Bộ lọc $\mathcal{G}$ của nó chứa mỗi $A = X \cap A$ và mỗi $N = N \cap X$, nên $\mathcal{G} \supseteq \mathcal{F}$ và $\mathcal{G} \to x$. Ngược lại, nếu $\mathcal{G} \supseteq \mathcal{F}$ hội tụ tới $x$ thì $x$ là một điểm tụ của $\mathcal{G}$, và do đó của họ nhỏ hơn $\mathcal{F}$.
+:::
+
+::: lean lem:fil-cluster-finer
 :::
 
 Đây là @thm:fil-cluster-subnet trong ngôn ngữ bộ lọc, với một bộ lọc mịn hơn thay cho một lưới con. Chứng minh ngắn hơn, vì nó không cần tập chỉ số mới nào.
@@ -72,6 +84,9 @@ Ba định lý của mục trước có dạng bộ lọc, và các chứng minh
 2. Ánh xạ $f$ liên tục tại $x$ khi với mỗi $V \in \mathcal{N}(f(x))$ có một lân cận $U$ của $x$ với $U \subseteq f^{-1}(V)$, tức là khi $f^{-1}(V) \in \mathcal{N}(x)$. Điều này nói rằng $\mathcal{N}(f(x)) \subseteq f(\mathcal{N}(x))$. Nếu $\mathcal{F} \supseteq \mathcal{N}(x)$ thì $f(\mathcal{F}) \supseteq f(\mathcal{N}(x)) \supseteq \mathcal{N}(f(x))$.
 
 3. Cho $X$ là một không gian Hausdorff, và cho $\mathcal{F}$ hội tụ tới $x$ và tới $y \ne x$. Các tập mở rời nhau $U \ni x$ và $V \ni y$ thuộc $\mathcal{F}$, và do đó $U \cap V = \emptyset$ cũng vậy, điều này sai. Ngược lại, nếu không có hai tập mở rời nhau nào tách $x \ne y$ thì các tập $N \cap M$ với $N \in \mathcal{N}(x)$ và $M \in \mathcal{N}(y)$ khác rỗng và tạo thành một cơ sở lọc. Bộ lọc của nó chứa $\mathcal{N}(x)$ và $\mathcal{N}(y)$, nên nó hội tụ tới cả hai điểm.
+:::
+
+::: lean thm:fil-closure-filters
 :::
 
 ## Bộ lọc trong Mathlib

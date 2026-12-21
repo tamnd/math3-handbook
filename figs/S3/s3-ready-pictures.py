@@ -10,6 +10,14 @@ from s3kit import COIN_SIZE, blocks, check, clock, coin
 COINS = (10, 10, 5, 2, 1)
 
 
+def short_minute_hand(c, n0: int, k: float = 0.9):
+    """Make the minute hand (the accent line from the centre) a little shorter, so its tip stops before the 7."""
+    for it in c.items[n0:]:
+        if it["kind"] == "path" and it.get("color") == "accent":
+            pts = it["pts"]
+            pts[1] = pts[0] + k * (pts[1] - pts[0])
+
+
 @figure("s3-ready-pictures", size=(FULL, 1.9), panels=3, ratios=(1.6, 0.85, 0.95))
 def ready(a, b, c):
     for p in (a, b, c):
@@ -17,7 +25,9 @@ def ready(a, b, c):
     blocks(a, 3, 4, 6, at=(0.0, 0.0), u=0.15)
     check("blocks", 3 * 100 + 4 * 10 + 6, 346)
     a.caption = "blocks"
+    n0 = len(b.items)
     clock(b, 4, 35, r=1.45, size="footnotesize")
+    short_minute_hand(b, n0)
     b.caption = "a clock"
     for row, vals in enumerate((COINS[:3], COINS[3:])):
         x = 0.0

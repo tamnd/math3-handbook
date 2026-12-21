@@ -55,6 +55,9 @@ Prove that a universal sequence is constant from some index on. (If the sequence
 Prove in Lean that a sequence in a Hausdorff space has at most one limit, with `tendsto_nhds_unique`. Then prove that a set $s$ is compact when each ultrafilter $\mathcal{U}$ with $s \in \mathcal{U}$ converges to a point of $s$, with `isCompact_iff_ultrafilter_le_nhds`.
 :::
 
+::: lean exr:fil-lean
+:::
+
 ::: exercise exr:fil-nets-filters-proof {level=3}
 1. Prove part 4 of @thm:fil-nets-filters.
 2. Let $(x_d)_{d \in D}$ be a net, and let $\mathcal{G}$ be a filter that contains its filter of tails. Let $E$ be the set of the pairs $(d, A)$ with $A \in \mathcal{G}$ and $x_d \in A$, with $(d, A) \le (d', A')$ when $d \le d'$ and $A' \subseteq A$. Show that $E$ is directed, and that $y_{(d, A)} = x_d$ is a subnet whose filter of tails is $\mathcal{G}$.

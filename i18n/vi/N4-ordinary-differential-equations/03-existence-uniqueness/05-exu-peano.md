@@ -1,7 +1,7 @@
 ---
 title: Khi tính duy nhất không còn
 source: content/N4-ordinary-differential-equations/03-existence-uniqueness/05-exu-peano.md
-source_hash: "d0807ba3"
+source_hash: "ee0938f2"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Cho $\omega \colon [0, \infty) \to [0, \infty)$ liên tục và tăng, với $\o
 $$ \int_0^{1} \frac{dr}{\omega(r)} = \infty . $$ {#eq:exu-osgood-integral}
 Ánh xạ $\mathbf{f} \colon U \to \mathbb{R}^n$ thỏa **điều kiện Osgood** với môđun $\omega$ nếu
 $$ \lVert \mathbf{f}(t, \mathbf{x}) - \mathbf{f}(t, \mathbf{y}) \rVert \le \omega(\lVert \mathbf{x} - \mathbf{y} \rVert) \qquad \text{với mọi } (t, \mathbf{x}), (t, \mathbf{y}) \in U . $$
+:::
+
+::: lean def:exu-osgood-condition
 :::
 
 Điều kiện Lipschitz là trường hợp $\omega(r) = Lr$, khi đó tích phân là $\int_0^1 dr/(Lr) = \infty$. Môđun $\omega(r) = r \log(1/r)$ với $0 < r \le e^{-1}$, kéo dài bởi hằng $e^{-1}$ khi $r > e^{-1}$, cũng thỏa @eq:exu-osgood-integral, vì $\int_\varepsilon^{1/e} dr/(r \log(1/r)) = \log \log(1/\varepsilon)$. Môđun $\omega(r) = 3r^{2/3}$ của ví dụ thì không: $\int_0^1 dr/(3r^{2/3}) = 1$. @fig:exu-osgood so sánh ba tích phân này.

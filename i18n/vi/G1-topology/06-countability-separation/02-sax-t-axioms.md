@@ -1,7 +1,7 @@
 ---
 title: Các tiên đề tách
 source: content/G1-topology/06-countability-separation/02-sax-t-axioms.md
-source_hash: "7e9b6b9a"
+source_hash: "0b65047b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Chương 5 định nghĩa không gian Hausdorff bằng việc tách hai điểm 
 Một không gian $X$ là một **không gian $T_0$** khi với hai điểm khác nhau bất kỳ của $X$, có một tập mở chứa một điểm mà không chứa điểm kia.
 :::
 
+::: lean def:sax-t0
+:::
+
 ::: definition def:sax-t1 (Không gian $T_1$)
 Một không gian $X$ là một **không gian $T_1$** khi với hai điểm khác nhau bất kỳ $x$ và $y$ của $X$, có một tập mở chứa $x$ mà không chứa $y$.
+:::
+
+::: lean def:sax-t1
 :::
 
 Trong một không gian $T_0$, một tập mở phân biệt được hai điểm, nhưng ta không chọn được nó chứa điểm nào. Trong một không gian $T_1$ thì ta chọn được. Các không gian Hausdorff là không gian $T_1$. Dạng tiếp theo của tiên đề là dạng ta dùng nhiều nhất.
@@ -26,14 +32,23 @@ Với một không gian $X$, các mệnh đề sau tương đương.
 3. Mỗi tập con hữu hạn của $X$ là đóng.
 :::
 
+::: lean prop:sax-t1-closed
+:::
+
 Chứng minh là @exr:sax-t1-closed-proof. Các tiên đề mạnh hơn tách một điểm khỏi một tập đóng, hay tách hai tập đóng.
 
 ::: definition def:sax-regular (Không gian chính quy)
 Một không gian $T_1$ $X$ là một **không gian chính quy** khi với mỗi tập đóng $F$ và mỗi điểm $x \notin F$ có các tập mở rời nhau $U \supseteq F$ và $V \ni x$.
 :::
 
+::: lean def:sax-regular
+:::
+
 ::: definition def:sax-normal (Không gian chuẩn tắc)
 Một không gian $T_1$ $X$ là một **không gian chuẩn tắc** khi với hai tập đóng rời nhau bất kỳ $F$ và $G$ có các tập mở rời nhau $U \supseteq F$ và $V \supseteq G$.
+:::
+
+::: lean def:sax-normal
 :::
 
 Theo @prop:sax-t1-closed, các điểm của một không gian $T_1$ là các tập đóng. Vì vậy mỗi không gian chuẩn tắc là chính quy, và mỗi không gian chính quy là một không gian Hausdorff. Một số sách gọi không gian chính quy là không gian $T_3$ và không gian chuẩn tắc là không gian $T_4$. Một số sách khác, và cả Mathlib, bỏ điều kiện $T_1$ khỏi chính quy và chuẩn tắc, và khi đó $T_3$ và $T_4$ có nghĩa là chính quy và chuẩn tắc có thêm $T_1$. Không có $T_1$ thì không gian thô sẽ là chuẩn tắc, nên ta giữ $T_1$ trong cả hai định nghĩa. @fig:sax-ladder vẽ các phép kéo theo giữa các tiên đề của chương này.
@@ -64,6 +79,9 @@ Cho $X$ là một không gian $T_1$.
 
 ::: proof
 Ta chứng minh phần 1; chứng minh phần 2 giống vậy, với $F$ thay cho $x$. Cho $X$ chính quy, và cho $x \in U$ với $U$ mở. Tập $X \setminus U$ đóng và không chứa $x$, nên có các tập mở rời nhau $W \supseteq X \setminus U$ và $V \ni x$. Khi đó $V \subseteq X \setminus W$, tập này đóng, nên $\overline{V} \subseteq X \setminus W \subseteq U$. Ngược lại, cho $F$ đóng với $x \notin F$. Áp dụng điều kiện cho $U = X \setminus F$. Khi đó $V$ và $X \setminus \overline{V}$ là hai tập mở rời nhau, với $x \in V$ và $F \subseteq X \setminus \overline{V}$.
+:::
+
+::: lean prop:sax-regular-nbhd
 :::
 
 ::: figure fig:sax-regular {fig=g1-sax-regular width=0.8}

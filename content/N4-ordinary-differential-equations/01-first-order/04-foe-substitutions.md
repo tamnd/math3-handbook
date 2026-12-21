@@ -12,6 +12,9 @@ $$ y' = F\Big( \frac{y}{t} \Big) , $$ {#eq:foe-homogeneous}
 with $F$ continuous on an interval, is a **homogeneous equation** of first order. It is considered on a set where $t \ne 0$.
 :::
 
+::: lean def:foe-homogeneous
+:::
+
 The right side does not change when $t$ and $y$ are both multiplied by the same $\lambda \ne 0$. So the field of slopes is the same along each ray from the origin, and a scaling $(t, y) \mapsto (\lambda t, \lambda y)$ maps solutions to solutions. An equation $M + N y' = 0$ in which $M$ and $N$ are homogeneous polynomials of the same degree $d$ is of this kind. Divide by $t^d$ to see it.
 
 ::: proposition prop:foe-homogeneous (The substitution v = y/t)
@@ -21,6 +24,9 @@ $$ t \, v' = F(v) - v . $$ {#eq:foe-homogeneous-v}
 
 ::: proof
 From $y = tv$ we get $y' = v + t v'$. So $y' = F(y/t)$ holds if and only if $v + t v' = F(v)$.
+:::
+
+::: lean prop:foe-homogeneous
 :::
 
 ::: example ex:foe-homogeneous (A homogeneous equation)
@@ -39,6 +45,9 @@ $$ y' + p(t) \, y = q(t) \, y^n $$ {#eq:foe-bernoulli}
 is a **Bernoulli equation**.
 :::
 
+::: lean def:foe-bernoulli
+:::
+
 For $n = 0$ or $n = 1$ the equation is linear. For other $n$ it is not, but the power $y^{1 - n}$ satisfies a linear equation.
 
 ::: proposition prop:foe-bernoulli (The substitution w = y^{1-n})
@@ -50,6 +59,9 @@ $$ w' + (1 - n) \, p(t) \, w = (1 - n) \, q(t) . $$ {#eq:foe-bernoulli-linear}
 The chain rule gives $w' = (1 - n) y^{-n} y'$. If $y$ solves @eq:foe-bernoulli, then
 $$ w' = (1 - n) y^{-n} \big( q y^n - p y \big) = (1 - n) \big( q - p \, y^{1 - n} \big) = (1 - n) (q - p w) , $$
 which is @eq:foe-bernoulli-linear. Conversely, if $w$ solves @eq:foe-bernoulli-linear, then $y = w^{1/(1 - n)}$ and the same computation read backward gives @eq:foe-bernoulli, since $y^{-n} \ne 0$.
+:::
+
+::: lean prop:foe-bernoulli
 :::
 
 For integer $n$ the same proof works for negative solutions, and for each solution on an interval where $y \ne 0$. If $n > 0$, the function $y = 0$ is also a solution, and the substitution does not see it.
@@ -76,6 +88,9 @@ $$ y' = q_0(t) + q_1(t) \, y + q_2(t) \, y^2 $$ {#eq:foe-riccati}
 is a **Riccati equation**.
 :::
 
+::: lean def:foe-riccati
+:::
+
 For $q_2 = 0$ the equation is linear, and for $q_0 = 0$ it is a Bernoulli equation with $n = 2$. In general there is no formula for the solutions, and the equation $y' = y^2 - t$ of @fig:foe-opening is an example. But two substitutions make the equation linear.
 
 ::: theorem thm:foe-riccati-linear (Riccati equations become linear)
@@ -95,6 +110,9 @@ So $y$ is a solution if and only if $-v'/v^2 = (q_1 + 2 q_2 y_1)/v + q_2/v^2$. M
 2. Let $z = q_2 y = -u'/u$. Then $z' = -u''/u + (u'/u)^2 = -u''/u + z^2$. On the other side, $y$ is a solution if and only if
 $$ z' = q_2' y + q_2 y' = \frac{q_2'}{q_2} z + q_0 q_2 + q_1 z + z^2 . $$
 Compare the two expressions for $z'$. The function $y$ is a solution if and only if $-u''/u = (q_1 + q_2'/q_2) z + q_0 q_2$, and with $z = -u'/u$ this is @eq:foe-riccati-second divided by $-u$.
+:::
+
+::: lean thm:foe-riccati-linear
 :::
 
 The first part says that one solution gives all others by two integrations, since @eq:foe-riccati-known is a linear equation of first order. The second part connects the Riccati equations with the linear equations of second order, the subject of Chapters 5 and 6. The zeros of $u$ are the points where $y$ goes to infinity.

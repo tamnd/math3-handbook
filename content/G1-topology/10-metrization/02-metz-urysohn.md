@@ -26,6 +26,9 @@ A second countable space is a Lindelöf space by @thm:sax-second-countable, so $
 Let $W$ be open and $x \in W$. Choose $B' \in \mathcal{B}$ with $x \in B' \subseteq W$. By @prop:sax-regular-nbhd there is an open $O$ with $x \in O$ and $\overline{O} \subseteq B'$. Choose $B \in \mathcal{B}$ with $x \in B \subseteq O$. Then $\overline{B} \subseteq \overline{O} \subseteq B'$, so $(B, B')$ is a good pair, and its function $f_n$ has $f_n(x) = 1$ and $f_n = 0$ outside $B'$, so outside $W$. By @lem:metz-embedding the map $F = (f_n)_n$ embeds $X$ in $[0, 1]^{\mathbb{N}}$. The cube is metrizable, for example by the metric $\sum_n 2^{-n} |s_n - t_n|$ of Section 3, and so is each of its subspaces.
 :::
 
+::: lean thm:metz-urysohn
+:::
+
 @fig:metz-hilbert-cube shows the two steps of the proof. The Hilbert cube $H$ of @def:cpt-hilbert-cube is homeomorphic to $[0, 1]^{\mathbb{N}}$, so the theorem places $X$ inside $H$.
 
 ::: figure fig:metz-hilbert-cube {fig=g1-metz-hilbert-cube width=1.0}
@@ -44,6 +47,9 @@ For a regular space $X$ these properties are equivalent.
 
 ::: proof
 The theorem shows that 1 implies 3. A subspace of $[0, 1]^{\mathbb{N}}$ is metrizable. The cube is second countable by @prop:sax-products, and so is each subspace, so it is separable. So 3 implies 2. A separable metrizable space is second countable by @prop:metz-necessary, so 2 implies 1.
+:::
+
+::: lean cor:metz-separable
 :::
 
 So among the regular spaces, the second countable ones are exactly the separable metrizable ones. A metrizable space need not be second countable: an uncountable discrete space is metrizable, and its points form an uncountable family of disjoint open sets. Section 5 removes the countability from the theorem.

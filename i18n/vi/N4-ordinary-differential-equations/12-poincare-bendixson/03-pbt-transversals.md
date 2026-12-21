@@ -1,7 +1,7 @@
 ---
 title: "Đoạn cắt ngang"
 source: content/N4-ordinary-differential-equations/12-poincare-bendixson/03-pbt-transversals.md
-source_hash: "cf59835e"
+source_hash: "1964763a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mặt phẳng đi vào lý thuyết qua một sự kiện: một quỹ đạo c�
 
 ::: definition def:pbt-transversal (Đoạn cắt ngang)
 Cho $\mathbf{p} \in W$ và cho $\mathbf{v} \in \mathbb{R}^2$ là một vectơ đơn vị. Đoạn thẳng mở $L = \{ \mathbf{p} + s \mathbf{v} : a < s < b \}$ với $a < b$ là một **đoạn cắt ngang** nếu bao đóng $\bar L$ của nó nằm trong $W$ và $\mathbf{f}(\mathbf{x})$ không song song với $\mathbf{v}$ tại bất kỳ $\mathbf{x} \in \bar L$ nào. Nói riêng, $\mathbf{f}$ không có không điểm trên $\bar L$.
+:::
+
+::: lean def:pbt-transversal
 :::
 
 Cho $\mathbf{n}$ là một pháp tuyến đơn vị của $\mathbf{v}$. Hàm $\mathbf{n} \cdot \mathbf{f}$ liên tục và không có không điểm trên đoạn $\bar L$, mà đoạn này liên thông, nên hàm có một dấu cố định ở đó. Ta chọn $\mathbf{n}$ với $\mathbf{n} \cdot \mathbf{f} > 0$ trên $\bar L$, và gọi nửa mặt phẳng mở $\{ \mathbf{n} \cdot (\mathbf{x} - \mathbf{p}) > 0 \}$ là *phía dương* của $L$ và nửa kia là *phía âm*. Dọc theo một nghiệm, $\frac{d}{dt} \, \mathbf{n} \cdot (\mathbf{x}(t) - \mathbf{p}) = \mathbf{n} \cdot \mathbf{f}(\mathbf{x}(t))$, đại lượng này dương khi $\mathbf{x}(t) \in \bar L$. Vậy mọi quỹ đạo gặp $L$ đều cắt nó từ phía âm sang phía dương.

@@ -8,10 +8,16 @@ A path in a topological space $X$ is a continuous map $\gamma \colon [0, 1] \to 
 A topological space $X$ is **path-connected** when any two points of $X$ are joined by a path in $X$.
 :::
 
+::: lean def:tcon-path-connected
+:::
+
 Each convex subset of $\mathbb{R}^n$ is path-connected, by segments. The Sierpiński space $\{ 0, 1 \}$, with the open sets $\varnothing$, $\{ 1 \}$ and $\{ 0, 1 \}$, is path-connected. The map $\gamma$ with $\gamma(0) = 0$ and $\gamma(t) = 1$ for $t > 0$ is continuous, since $\gamma^{-1}(\{ 1 \}) = (0, 1]$ is open in $[0, 1]$.
 
 ::: definition def:tcon-path-component (Path component)
 Let $X$ be a topological space. For $x, y \in X$, write $x \simeq y$ when a path in $X$ joins $x$ to $y$. The classes of this relation are the **path components** of $X$.
+:::
+
+::: lean def:tcon-path-component
 :::
 
 The relation is an equivalence relation (@exr:tcon-path-relation). A constant path joins $x$ to $x$, the path $t \mapsto \gamma(1 - t)$ runs back along $\gamma$, and two paths with a common end join by the pasting lemma (@thm:tmap-pasting).
@@ -24,6 +30,9 @@ The relation is an equivalence relation (@exr:tcon-path-relation). A constant pa
 
 ::: proof
 For part 1, let $X$ be path-connected and not empty, and fix $a \in X$. For each $x \in X$ a path $\gamma_x$ joins $a$ to $x$, and its image is connected by @thm:tcon-image, since $[0, 1]$ is connected. All these images contain $a$, and their union is $X$, so $X$ is connected by @thm:tcon-union. Part 2 follows, since a path component is path-connected. For part 3, if $\gamma$ joins $x$ to $y$ in $X$, then $f \circ \gamma$ joins $f(x)$ to $f(y)$.
+:::
+
+::: lean thm:tcon-paths
 :::
 
 The converse of part 1 fails. The topologist's sine curve of @fig:tcon-opening is connected and not path-connected (@prop:mcon-sine-curve). Its path components are the graph $G$ and the segment $J$, and the one component is the whole space. The path component $G$ is not closed. So path components, unlike components, need not be closed.

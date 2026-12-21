@@ -1,7 +1,7 @@
 ---
 title: "Hệ gradient và hệ Hamilton"
 source: content/N4-ordinary-differential-equations/10-lyapunov/06-lyap-gradient-hamiltonian.md
-source_hash: "6b585581"
+source_hash: "43ae6cab"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Với hầu hết các hệ, rất khó tìm một hàm Lyapunov. Có hai lớp 
 Cho $V \colon W \to \mathbb{R}$ thuộc lớp $C^2$ trên một tập mở $W \subseteq \mathbb{R}^n$. Hệ
 $$ \mathbf{x}' = -\nabla V(\mathbf{x}) $$ {#eq:lyap-gradient}
 được gọi là **hệ gradient** của $V$.
+:::
+
+::: lean def:lyap-gradient-system
 :::
 
 Trường $-\nabla V$ thuộc lớp $C^1$, nên nghiệm tồn tại và duy nhất. Các điểm cân bằng là các điểm tới hạn của $V$, nơi [[gradient|gradient]] triệt tiêu. Theo @eq:lyap-vdot,
@@ -34,6 +37,9 @@ Cho $\mathbf{x}' = -\nabla V(\mathbf{x})$ là một hệ gradient trên $W$.
 2. Chọn một hình cầu $B_r$ tâm $\mathbf{p}$ trong $W$ mà trên đó $V(\mathbf{x}) > V(\mathbf{p})$ với $\mathbf{x} \ne \mathbf{p}$ và $\nabla V(\mathbf{x}) \ne \mathbf{0}$ với $\mathbf{x} \ne \mathbf{p}$. Khi đó $V - V(\mathbf{p})$ là một hàm Lyapunov chặt tại $\mathbf{p}$ trên $B_r$, theo @eq:lyap-gradient-vdot. Áp dụng @thm:lyap-asymptotic.
 
 3. Cho $\mathbf{x}(t)$ ở lại trong tập compact $K$. Như trong chứng minh @thm:lyap-lasalle, $V(\mathbf{x}(t))$ giảm tới một giới hạn $L$, $V = L$ trên $\omega(\boldsymbol{\xi})$, và $\dot V = 0$ tại mỗi điểm của $\omega(\boldsymbol{\xi})$, vì $\omega(\boldsymbol{\xi})$ bất biến (@lem:lyap-limit-set). Theo @eq:lyap-gradient-vdot, $\nabla V = \mathbf{0}$ ở đó.
+:::
+
+::: lean prop:lyap-gradient
 :::
 
 Tuyến tính hóa tại một điểm cân bằng $\mathbf{p}$ là $A = -D^2 V(\mathbf{p})$, tức là đối của [[hessian-matrix|ma trận Hesse]] của $V$. Nó đối xứng (@prop:hessian-symmetric), nên các trị riêng của nó là thực. Do đó một hệ gradient không có điểm tiêu và không có tâm gần một điểm cân bằng mà tại đó ma trận Hesse khả nghịch. Khi ma trận Hesse xác định dương, $\mathbf{p}$ là một cực tiểu địa phương chặt (@thm:second-derivative-test-rn), và mọi trị riêng của $A$ đều âm.
@@ -62,6 +68,9 @@ $$ \mathbf{x}' = J \nabla H(\mathbf{x}) , \qquad \text{tức là} \qquad \mathbf
 được gọi là **hệ Hamilton** của $H$. Hàm $H$ là hàm Hamilton của hệ.
 :::
 
+::: lean def:lyap-hamiltonian
+:::
+
 Con lắc $x_1' = x_2$, $x_2' = -\sin x_1$ là hệ Hamilton của năng lượng $H = \frac12 x_2^2 + 1 - \cos x_1$, với $m = 1$. Trong mặt phẳng, $J \nabla H$ là gradient quay đi một góc vuông, nên trường tiếp xúc với các đường mức của $H$.
 
 ::: proposition prop:lyap-hamiltonian (Các tính chất của một hệ Hamilton)
@@ -77,6 +86,9 @@ Cho $\mathbf{x}' = J \nabla H(\mathbf{x})$ là một hệ Hamilton trên $W$.
 2. Tại một cực trị địa phương $\nabla H(\mathbf{p}) = \mathbf{0}$, nên $\mathbf{p}$ là một điểm cân bằng. Cho $\mathbf{p}$ là một cực tiểu địa phương chặt. Trên một hình cầu $B_r$ tâm $\mathbf{p}$, hàm $H - H(\mathbf{p})$ dương trừ tại $\mathbf{p}$, và đạo hàm của nó dọc theo các nghiệm bằng $0$. Vậy nó là một hàm Lyapunov, và $\mathbf{p}$ ổn định theo @thm:lyap-stability. Với một cực đại chặt, dùng $H(\mathbf{p}) - H$, hàm này cũng không đổi dọc theo các nghiệm.
 
 Giả sử $\mathbf{p}$ ổn định tiệm cận, với mọi nghiệm xuất phát từ $B_\eta$ dần tới $\mathbf{p}$. Với $\boldsymbol{\xi} \in B_\eta$, $H(\boldsymbol{\xi}) = H(\varphi_t(\boldsymbol{\xi})) \to H(\mathbf{p})$, nên $H(\boldsymbol{\xi}) = H(\mathbf{p})$. Với $\boldsymbol{\xi} \ne \mathbf{p}$ gần $\mathbf{p}$, điều này mâu thuẫn với tính chặt của cực trị.
+:::
+
+::: lean prop:lyap-hamiltonian
 :::
 
 Mệnh đề nói nhiều hơn tuyến tính hóa. Tại một điểm cân bằng, tuyến tính hóa là $A = J \, D^2 H(\mathbf{p})$. Với $m = 1$, vết của nó bằng $0$, nên các trị riêng của nó là $\pm \lambda$ với $\lambda$ thực hoặc thuần ảo. Khi ma trận Hesse xác định, chúng thuần ảo, và tuyến tính hóa không quyết định được (Mục 10.1). Divergence của $J \nabla H$ cũng bằng $0$, nên theo @thm:dep-liouville mọi ánh xạ thời gian $t$ có đạo hàm với định thức $1$: dòng bảo toàn diện tích.

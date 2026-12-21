@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ mở và ánh xạ đóng
 source: content/G1-topology/02-maps-and-homeomorphisms/04-tmap-open-closed.md
-source_hash: "bf33a96e"
+source_hash: "1182fe28"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Một ánh xạ liên tục kéo các tập mở về thành các tập mở. C�
 Một ánh xạ $f \colon X \to Y$ là một **ánh xạ mở** khi $f(U)$ mở trong $Y$ với mỗi tập mở $U$ của $X$.
 :::
 
+::: lean def:tmap-open-map
+:::
+
 ::: definition def:tmap-closed-map (Ánh xạ đóng)
 Một ánh xạ $f \colon X \to Y$ là một **ánh xạ đóng** khi $f(F)$ đóng trong $Y$ với mỗi tập đóng $F$ của $X$.
+:::
+
+::: lean def:tmap-closed-map
 :::
 
 Ảnh giữ nguyên hợp, $f(\bigcup_i U_i) = \bigcup_i f(U_i)$, nên $f$ mở khi $f(B)$ mở với mỗi $B$ trong một cơ sở của $X$. Ảnh không giữ nguyên giao hay phần bù, và đó là lý do ánh xạ mở và ánh xạ đóng khác nhau, trong khi với nghịch ảnh thì hai khái niệm trùng nhau.
@@ -24,6 +30,9 @@ Với một song ánh liên tục $f \colon X \to Y$, các điều sau là tươ
 
 ::: proof
 Ánh xạ ngược $g = f^{-1}$ có $g^{-1}(U) = f(U)$ với mỗi $U \subseteq X$. Vậy $g$ liên tục đúng khi $f(U)$ mở với mỗi tập mở $U$, tức là khi $f$ mở. Theo (2) của @thm:tmap-equivalent-forms, $g$ liên tục đúng khi $f(F)$ đóng với mỗi tập đóng $F$, tức là khi $f$ đóng.
+:::
+
+::: lean prop:tmap-open-bijection
 :::
 
 ::: example ex:tmap-projection (Phép chiếu của mặt phẳng)

@@ -1,7 +1,7 @@
 ---
 title: Phương trình Legendre
 source: content/N4-ordinary-differential-equations/06-series-solutions/02-frob-legendre.md
-source_hash: "9be248a7"
+source_hash: "71b89bda"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ và tại $t = 1$ số hạng đầu bằng không. Vậy $y^{(m+1)}(1)$ là m�
 
 ::: definition def:frob-legendre-poly (Đa thức Legendre)
 Với $n = 0, 1, 2, \dots$, các **đa thức Legendre** $P_n$ là các nghiệm đa thức của @eq:frob-legendre với $\lambda = n(n + 1)$ và $P_n(1) = 1$.
+:::
+
+::: lean def:frob-legendre-poly
 :::
 
 Sáu đa thức đầu tiên là
@@ -97,6 +100,9 @@ $$ \int_{-1}^{1} P_m(t) P_n(t) \, dt = 0 . $$
 Nhân @eq:frob-legendre-selfadjoint với $P_m$, nhân cùng phương trình đó cho $P_m$ với $P_n$, rồi trừ:
 $$ \big( (1 - t^2) P_n' \big)' P_m - \big( (1 - t^2) P_m' \big)' P_n = \big( m(m + 1) - n(n + 1) \big) P_m P_n . $$
 Theo quy tắc tích, vế trái là đạo hàm của $(1 - t^2)(P_n' P_m - P_m' P_n)$. Lấy tích phân trên $[-1, 1]$. Thừa số $1 - t^2$ bằng không ở cả hai đầu, nên vế trái cho $0$. Vì $m(m + 1) \ne n(n + 1)$ khi $m \ne n \ge 0$, tích phân của $P_m P_n$ bằng $0$.
+:::
+
+::: lean thm:frob-legendre-orthogonal
 :::
 
 Với công thức Rodrigues và tích phân từng phần, ta tìm được các chuẩn,

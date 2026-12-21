@@ -1,7 +1,7 @@
 ---
 title: Không gian chính quy hoàn toàn
 source: content/G1-topology/07-urysohn-tietze/05-ury-completely-regular.md
-source_hash: "793f6d2d"
+source_hash: "04841942"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bổ đề Urysohn tách hai tập đóng bằng một hàm trong một không g
 
 ::: definition def:ury-completely-regular (Không gian chính quy hoàn toàn)
 Một không gian $T_1$ $X$ là **chính quy hoàn toàn** khi với mỗi tập đóng $F$ và mỗi điểm $x \notin F$ có một hàm liên tục $f \colon X \to [0, 1]$ với $f(x) = 0$ và $f = 1$ trên $F$.
+:::
+
+::: lean def:ury-completely-regular
 :::
 
 Không gian chính quy hoàn toàn còn được gọi là không gian Tychonoff, theo tên Tychonoff, người đã nghiên cứu chúng năm 1930 [@tychonoff1930], và không gian $T_{3\frac12}$, vì chúng nằm giữa các không gian chính quy và các không gian chuẩn tắc.
@@ -28,6 +31,9 @@ Không gian chính quy hoàn toàn còn được gọi là không gian Tychonoff
 3. Tính chất $T_1$ truyền sang không gian con và tích theo @prop:sax-products. Cho $A$ là một không gian con của $X$, cho $F$ đóng trong $A$ và $x \in A \setminus F$. Khi đó $F = C \cap A$ với $C$ đóng trong $X$ và $x \notin C$. Một hàm cho $x$ và $C$ trên $X$, thu hẹp về $A$, là một hàm cho $x$ và $F$.
 
 Với một tích $X = \prod_i X_i$, cho $F$ đóng và $x \notin F$. Tập mở $X \setminus F$ chứa một tập mở cơ sở $\prod_i U_i$ chứa $x$, với $U_i = X_i$ khi $i$ nằm ngoài một tập hữu hạn $K$. Nếu $K$ rỗng thì $F$ rỗng và $f = 0$ là được. Nếu không, với mỗi $k \in K$ chọn một hàm liên tục $f_k \colon X_k \to [0, 1]$ với $f_k(x_k) = 0$ và $f_k = 1$ trên $X_k \setminus U_k$, và đặt $f(y) = \max_{k \in K} f_k(y_k)$. Nó liên tục theo @exr:tmap-subbasis-order, và $f(x) = 0$. Một điểm $y \in F$ không thuộc $\prod_i U_i$, nên $y_k \notin U_k$ với một $k \in K$ nào đó, và $f(y) = 1$.
+:::
+
+::: lean prop:ury-hierarchy
 :::
 
 Vậy một không gian con của một không gian chuẩn tắc là chính quy hoàn toàn, ngay cả khi nó không chuẩn tắc. Cả bốn bao hàm trong @fig:ury-hierarchy đều thực sự.

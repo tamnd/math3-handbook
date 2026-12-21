@@ -1,7 +1,7 @@
 ---
 title: Tích
 source: content/G1-topology/03-subspaces-products-quotients/02-spq-products.md
-source_hash: "0ec14391"
+source_hash: "4f409d68"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Tôpô mà chúng sinh ra là tôpô tích của $X \times Y$. Với một họ 
 
 ::: definition def:spq-product (Tôpô tích)
 Cho $(X_i)_{i \in I}$ là một họ các không gian tôpô, cho $\prod_{i \in I} X_i$ là tập các họ $x = (x_i)_{i \in I}$ với $x_i \in X_i$, và cho $p_j(x) = x_j$ là các phép chiếu. **Tôpô tích** là tôpô đầu của các phép chiếu $p_j$. Tiền cơ sở của nó là họ các tập $p_j^{-1}(U_j)$ với $U_j$ mở trong $X_j$.
+:::
+
+::: lean def:spq-product
 :::
 
 Một giao hữu hạn của các tập trong tiền cơ sở là một tập $\prod_i U_i$ trong đó mỗi $U_i$ là mở và $U_i = X_i$ với mọi $i$ trừ hữu hạn chỉ số. Các tập này tạo thành một cơ sở. Vậy một tập mở cơ sở ràng buộc hữu hạn tọa độ và để các tọa độ còn lại tự do, như trong @fig:spq-product-basis (b). Với hai nhân tử, cơ sở là họ các tập $U \times V$, nên định nghĩa này khớp với định nghĩa ở trên.
@@ -28,12 +31,18 @@ Các phép chiếu là liên tục theo định nghĩa, và tôpô đầu có t�
 Một ánh xạ $f \colon Z \to \prod_i X_i$ là liên tục đúng khi mỗi tọa độ $f_i = p_i \circ f$ là liên tục.
 :::
 
+::: lean thm:spq-product-universal
+:::
+
 Vậy một ánh xạ vào $\mathbb{R}^n$ là liên tục khi $n$ tọa độ của nó liên tục. Nếu $f \colon Z \to X$ và $g \colon Z \to Y$ liên tục thì $z \mapsto (f(z), g(z))$ cũng vậy. Nếu $f \colon X \to X'$ và $g \colon Y \to Y'$ liên tục thì $f \times g \colon (x, y) \mapsto (f(x), g(y))$ cũng vậy, vì các tọa độ của nó là $f \circ p_1$ và $g \circ p_2$. Ánh xạ đường chéo $X \to X \times X$, $x \mapsto (x, x)$, là một phép nhúng: nghịch đảo của nó trên ảnh là thu hẹp của $p_1$.
 
 Bao đóng và phép chiếu cũng hành xử tốt.
 
 ::: proposition prop:spq-product-closure (Bao đóng trong một tích)
 Với các tập con $A_i \subseteq X_i$, bao đóng của $\prod_i A_i$ trong tích là $\prod_i \overline{A_i}$. Nói riêng, một tích của các tập đóng là đóng.
+:::
+
+::: lean prop:spq-product-closure
 :::
 
 @exr:spq-product-closure chứng minh điều này. Các phép chiếu gửi tập mở thành tập mở.
@@ -46,10 +55,16 @@ Mỗi phép chiếu $p_j \colon \prod_i X_i \to X_j$ là một ánh xạ mở.
 Ảnh giữ nguyên các hợp, nên chỉ cần xét một tập mở cơ sở $W = \prod_i U_i$. Nếu có $U_i$ rỗng thì $W$ rỗng. Nếu không, $p_j(W) = U_j$, là một tập mở.
 :::
 
+::: lean prop:spq-projection-open
+:::
+
 Các phép chiếu không nhất thiết là ánh xạ đóng: phép chiếu của tập đóng $\{ xy = 1 \}$ của mặt phẳng là $\mathbb{R} \setminus \{ 0 \}$ (@ex:tmap-projection). Một tôpô thứ hai trên một tích cũng tự nhiên.
 
 ::: definition def:spq-box (Tôpô hộp)
 **Tôpô hộp** trên $\prod_i X_i$ là tôpô có cơ sở gồm mọi tập $\prod_i U_i$ với mỗi $U_i$ mở trong $X_i$.
+:::
+
+::: lean def:spq-box
 :::
 
 Tôpô hộp mịn hơn tôpô tích, và hai tôpô trùng nhau khi $I$ hữu hạn. Với các tích vô hạn, tôpô hộp có quá nhiều tập mở, và tính chất phổ dụng không còn đúng. Cho $\mathbb{R}^\omega$ là tích của đếm được bản sao của $\mathbb{R}$, tức tập các dãy số thực.

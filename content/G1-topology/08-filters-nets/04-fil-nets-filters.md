@@ -29,6 +29,9 @@ The tails of the sequence $x_n = (1/n) (\cos n, \sin n)$, which spirals in to th
 4. This is @exr:fil-nets-filters-proof.
 :::
 
+::: lean thm:fil-nets-filters
+:::
+
 So the two languages say the same things, and each theorem in one has a proof in the other. @fig:fil-correspondence draws the two maps between them. The map from filters to nets and back gives the same filter by part 2. The map from nets to filters and back gives a new net, with new indices, that has the same filter of tails and so the same limits.
 
 ::: figure fig:fil-correspondence {fig=g1-fil-correspondence width=0.9}

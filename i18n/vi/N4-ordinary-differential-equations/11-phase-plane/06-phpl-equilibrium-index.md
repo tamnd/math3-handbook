@@ -1,7 +1,7 @@
 ---
 title: "Chỉ số của một điểm cân bằng"
 source: content/N4-ordinary-differential-equations/11-phase-plane/06-phpl-equilibrium-index.md
-source_hash: "74420b01"
+source_hash: "a99f58b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một đường tròn nhỏ quanh một điểm cân bằng cô lập có một 
 
 ::: definition def:phpl-index-equilibrium (Chỉ số của một điểm cân bằng)
 Cho $\mathbf{p}$ là một điểm cân bằng của $\mathbf{f}$, và cho $r_0 > 0$ sao cho hình tròn đóng bán kính $r_0$ tâm $\mathbf{p}$ nằm trong $W$ và không chứa điểm cân bằng nào khác. **Chỉ số của điểm cân bằng** $\mathbf{p}$ là $I_{\mathbf{f}}(\mathbf{p}) = I_{\mathbf{f}}(\gamma_r)$, trong đó $\gamma_r(s) = \mathbf{p} + r(\cos 2\pi s, \sin 2\pi s)$ và $0 < r \le r_0$.
+:::
+
+::: lean def:phpl-index-equilibrium
 :::
 
 Theo phần 1 của @thm:phpl-index-homotopy, với $H(s, \lambda) = \gamma_{r + \lambda(r' - r)}(s)$, chỉ số không phụ thuộc vào $r$. Cùng định nghĩa đó tại một điểm $\mathbf{p}$ có $\mathbf{f}(\mathbf{p}) \ne \mathbf{0}$ cho $0$, theo @cor:phpl-index-disc.

@@ -1,7 +1,7 @@
 ---
 title: Bất đẳng thức Grönwall
 source: content/N4-ordinary-differential-equations/04-dependence/01-dep-gronwall.md
-source_hash: "6845aad7"
+source_hash: "1a549222"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,6 +57,9 @@ $$ w(t) \le C + \frac{\varepsilon}{L} + L \int_a^t u(s) \, ds + \varepsilon (t -
 @thm:dep-gronwall với hằng số $\alpha = C + \varepsilon/L$ và $\beta = L$ cho $w(t) \le (C + \varepsilon/L) e^{L(t - a)}$. Trừ đi $\varepsilon / L$.
 :::
 
+::: lean cor:dep-gronwall-affine
+:::
+
 Với $L$ nhỏ, cận @eq:dep-gronwall-affine gần với $C + \varepsilon (t - a)$, cận mà giả thiết cho khi $L = 0$. Thật vậy $(e^{Lx} - 1)/L \to x$ khi $L \to 0$.
 
 ## Dạng vi phân
@@ -69,6 +72,9 @@ Cho $u$ khả vi trên $[a, b]$ với $u'(t) \le \beta(t) u(t)$, trong đó $\be
 
 ::: proof
 Với $B(t) = \int_a^t \beta$, đạo hàm của $e^{-B} u$ là $e^{-B}(u' - \beta u) \le 0$. Vậy $e^{-B(t)} u(t) \le u(a)$.
+:::
+
+::: lean prop:dep-gronwall-differential
 :::
 
 Dạng tích phân cần $\beta \ge 0$. Với $\beta = -1$ và $\alpha = 1$ trên $[0, 1]$, hằng số $u = \tfrac12$ thỏa $u(t) \le 1 - \int_0^t u = 1 - t/2$. Kết luận của định lý sẽ là $\tfrac12 \le e^{-t}$, điều này sai tại $t = 1$. Dạng vi phân không áp dụng được cho $u$ này, vì $u' = 0$ không nhỏ hơn hay bằng $-u$.

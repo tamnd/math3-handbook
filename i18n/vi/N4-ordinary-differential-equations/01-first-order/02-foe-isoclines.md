@@ -1,7 +1,7 @@
 ---
 title: Trường hướng và đường đẳng tà
 source: content/N4-ordinary-differential-equations/01-first-order/02-foe-isoclines.md
-source_hash: "2a126a2a"
+source_hash: "6e2fbbf4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 Cho $f$ là một hàm trên một tập mở $U$ của mặt phẳng, và cho $c$ là một số thực. **Đường đẳng tà** có hệ số góc $c$ của phương trình $y' = f(t, y)$ là tập
 $$ \{ (t, y) \in U : f(t, y) = c \} . $$
 Đường đẳng tà có hệ số góc $0$ là [đường đẳng khuynh không]{.idx}.
+:::
+
+::: lean def:foe-isocline
 :::
 
 Trên một đường đẳng tà, mọi đoạn thẳng của trường đều song song, nên ta vẽ đường đẳng tà và vài đoạn song song trên nó. Một nghiệm cắt đường đẳng tà có hệ số góc $c$ với hệ số góc $c$. Tại một điểm của đường đẳng khuynh không, một nghiệm có tiếp tuyến nằm ngang. Ở mỗi phía của đường đẳng khuynh không, dấu của $f$ không đổi khi $f$ liên tục và phía đó liên thông, nên các nghiệm đi lên ở một phía và đi xuống ở phía kia.

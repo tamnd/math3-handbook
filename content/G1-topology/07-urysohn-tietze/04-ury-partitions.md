@@ -9,12 +9,18 @@ The **support** of a function $f \colon X \to \mathbb{R}$ is the closed set
 $$ \operatorname{supp} f = \overline{\{ x \in X : f(x) \ne 0 \}} . $$
 :::
 
+::: lean def:ury-support
+:::
+
 The support is the closure, so it can be larger than the set where $f \ne 0$. For $f(x) = x$ on $\mathbb{R}$ the support is $\mathbb{R}$, although $f(0) = 0$. A function is zero on the open set $X \setminus \operatorname{supp} f$.
 
 ::: definition def:ury-partition-of-unity (Partition of unity)
 A **partition of unity** on a space $X$ is a finite family of continuous functions $\varphi_1, \dots, \varphi_n \colon X \to [0, 1]$ with
 $$ \varphi_1(x) + \dots + \varphi_n(x) = 1 \qquad \text{for all } x \in X . $$
 It is dominated by an open cover $U_1, \dots, U_n$ of $X$ when $\operatorname{supp} \varphi_i \subseteq U_i$ for each $i$.
+:::
+
+::: lean def:ury-partition-of-unity
 :::
 
 Infinite families are also in use. They need a condition of local finiteness, and Chapter 10 meets them. Here we keep to finite covers. The first step shrinks a cover.
@@ -29,12 +35,18 @@ $$ C = X \setminus (V_1 \cup \dots \cup V_{k-1} \cup U_{k+1} \cup \dots \cup U_n
 is closed, and $C \subseteq U_k$ since the sets cover $X$. By part 2 of @prop:sax-regular-nbhd there is an open $V_k$ with $C \subseteq V_k \subseteq \overline{V_k} \subseteq U_k$. Then $V_1, \dots, V_k, U_{k+1}, \dots, U_n$ cover $X$: a point outside the other sets is in $C$, so it is in $V_k$. After $n$ steps we have the cover $V_1, \dots, V_n$.
 :::
 
+::: lean lem:ury-shrinking
+:::
+
 ::: theorem thm:ury-partition (Partitions of unity exist)
 Let $U_1, \dots, U_n$ be an open cover of a normal space $X$. Then there is a partition of unity on $X$ dominated by this cover.
 :::
 
 ::: proof
 Apply @lem:ury-shrinking twice: we get open covers $(V_i)$ and $(W_i)$ with $\overline{W_i} \subseteq V_i$ and $\overline{V_i} \subseteq U_i$. The closed sets $\overline{W_i}$ and $X \setminus V_i$ are disjoint, so @thm:ury-urysohn gives a continuous $\psi_i \colon X \to [0, 1]$ with $\psi_i = 1$ on $\overline{W_i}$ and $\psi_i = 0$ on $X \setminus V_i$. Then $\{ \psi_i \ne 0 \} \subseteq V_i$, so $\operatorname{supp} \psi_i \subseteq \overline{V_i} \subseteq U_i$. Each point lies in some $W_i$, so $\psi = \psi_1 + \dots + \psi_n \ge 1$ on $X$. The functions $\varphi_i = \psi_i / \psi$ are continuous, they take values in $[0, 1]$ and add up to $1$, and $\varphi_i$ has the same support as $\psi_i$.
+:::
+
+::: lean thm:ury-partition
 :::
 
 The proof uses three nested covers: the functions $\psi_i$ are $1$ on $\overline{W_i}$, they vanish outside $V_i$, and their supports stay inside $U_i$. @fig:ury-partition shows the functions for a cover of an interval.
@@ -49,6 +61,9 @@ The main use of partitions of unity is on manifolds, the spaces that look like $
 
 ::: definition def:ury-manifold (Topological manifold)
 A **topological manifold** of dimension $n$ is a Hausdorff second countable space $X$ in which each point has an open neighbourhood $U$ with a homeomorphism $h \colon U \to h(U)$ onto an open set of $\mathbb{R}^n$. The pair $(U, h)$ is a chart.
+:::
+
+::: lean def:ury-manifold
 :::
 
 An open set of $\mathbb{R}^n$ is a manifold with one chart. The sphere $S^n$ is a manifold of dimension $n$: the two stereographic projections, from the north and the south pole, are charts that cover it. The torus is a manifold of dimension $2$. The two conditions are not automatic. The line with two origins, the quotient of two copies of $\mathbb{R}$ glued at the points $x \ne 0$, has charts near each point but is not Hausdorff. An uncountable set with the discrete topology has charts of dimension $0$ but is not second countable.

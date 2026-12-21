@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G1-topology/08-filters-nets/exercises.md
-source_hash: "16c98c34"
+source_hash: "ed75f6e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,6 +57,9 @@ Chứng minh rằng một dãy phổ dụng là hằng kể từ một chỉ s�
 
 ::: exercise exr:fil-lean {level=2 lean=true}
 Chứng minh trong Lean rằng một dãy trong một không gian Hausdorff có nhiều nhất một giới hạn, với `tendsto_nhds_unique`. Sau đó chứng minh rằng một tập $s$ compact khi mỗi siêu lọc $\mathcal{U}$ với $s \in \mathcal{U}$ hội tụ tới một điểm của $s$, với `isCompact_iff_ultrafilter_le_nhds`.
+:::
+
+::: lean exr:fil-lean
 :::
 
 ::: exercise exr:fil-nets-filters-proof {level=3}

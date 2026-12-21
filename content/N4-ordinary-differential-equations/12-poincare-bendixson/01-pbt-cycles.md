@@ -12,12 +12,18 @@ with its flow $\varphi$ (@def:exu-flow). Chapter 11 found closed orbits in famil
 A solution $\mathbf{x}$ of @eq:pbt-system is periodic if it is defined on $\mathbb{R}$, it is not constant, and there is a $T > 0$ with $\mathbf{x}(t + T) = \mathbf{x}(t)$ for all $t$. The smallest such $T$ is its period, and its orbit is a **periodic orbit**, or closed orbit.
 :::
 
+::: lean def:pbt-periodic-orbit
+:::
+
 By @exr:exu-periodic, a nonconstant solution that passes the same point at two times $t_1 < t_2$ is periodic, and a smallest period exists. In the notation of the flow, $\boldsymbol{\xi}$ lies on a periodic orbit of period $T$ when $\varphi_T(\boldsymbol{\xi}) = \boldsymbol{\xi}$, $\varphi_t(\boldsymbol{\xi}) \ne \boldsymbol{\xi}$ for $0 < t < T$. In Mathlib this is `Function.IsPeriodicPt` for the map $\varphi_T$. A periodic orbit $\Gamma$ is the image of $[0, T]$, a simple closed curve of class $C^1$ whose tangent $\mathbf{f}$ never vanishes. By @thm:phpl-orbit-encloses its inside contains an equilibrium when $\mathbf{f}$ is of class $C^2$ and the inside lies in $W$.
 
 The closed orbits of Chapter 11 come in families. For the pendulum and the Lotka-Volterra system each closed orbit is a level curve of a first integral, and the nearby level curves are closed orbits too. The same holds for a linear center. In fact a linear system $\mathbf{x}' = A\mathbf{x}$ can never have an isolated closed orbit: if $\mathbf{x}(t)$ is periodic, so is $c\,\mathbf{x}(t)$ for every $c > 0$.
 
 ::: definition def:pbt-limit-cycle (Limit cycle)
 A periodic orbit $\Gamma$ is a **limit cycle** if some neighbourhood of $\Gamma$ contains no other periodic orbit. It is *attracting* if it has a neighbourhood $U$ such that $\operatorname{dist}(\varphi_t(\boldsymbol{\xi}), \Gamma) \to 0$ as $t \to \infty$ for each $\boldsymbol{\xi} \in U$, and *repelling* if the same holds as $t \to -\infty$.
+:::
+
+::: lean def:pbt-limit-cycle
 :::
 
 ## A limit cycle in polar form

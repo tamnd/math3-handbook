@@ -1,7 +1,7 @@
 ---
 title: Nhóm tôpô và không gian quỹ đạo
 source: content/G1-topology/03-subspaces-products-quotients/05-spq-groups.md
-source_hash: "362609c2"
+source_hash: "761708cd"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Nhiều không gian mang một phép toán nhóm, và phép toán đó liên t�
 
 ::: definition def:spq-topological-group (Nhóm tôpô)
 Một **nhóm tôpô** là một nhóm $G$ với một tôpô sao cho phép nhân $G \times G \to G$, $(g, h) \mapsto g h$, liên tục đối với tôpô tích, và phép lấy nghịch đảo $G \to G$, $g \mapsto g^{-1}$, liên tục.
+:::
+
+::: lean def:spq-topological-group
 :::
 
 Các ví dụ là $(\mathbb{R}^n, +)$, các số thực khác không với phép nhân, đường tròn $S^1 = \{ z \in \mathbb{C} : |z| = 1 \}$ với phép nhân, và nhóm $GL_n(\mathbb{R})$ các ma trận khả nghịch như một không gian con của $\mathbb{R}^{n^2}$. Trong $GL_n(\mathbb{R})$, các phần tử của một tích là các đa thức theo các phần tử của các nhân tử, và các phần tử của ma trận nghịch đảo là thương của các đa thức cho định thức, vốn khác không. Mỗi nhóm là một nhóm tôpô với tôpô rời rạc. Một nhóm con của một nhóm tôpô, với tôpô con, lại là một nhóm tôpô, theo @thm:spq-subspace-universal.
@@ -22,6 +25,9 @@ Một nhóm $G$ tác động lên một không gian $X$ bằng các phép đồn
 Cho một nhóm $G$ tác động lên một không gian $X$ bằng các phép đồng phôi. **Không gian quỹ đạo** $X/G$ là tập các quỹ đạo với tôpô thương.
 :::
 
+::: lean def:spq-orbit-space
+:::
+
 Ánh xạ thương của một không gian quỹ đạo có một tính chất mà các ánh xạ thương nói chung không có.
 
 ::: proposition prop:spq-orbit-open (Ánh xạ quỹ đạo là ánh xạ mở)
@@ -30,6 +36,9 @@ Cho $G$ tác động lên $X$ bằng các phép đồng phôi. Ánh xạ thươn
 
 ::: proof
 Cho $U$ mở trong $X$. Hợp của các quỹ đạo giao $U$ là $q^{-1}(q(U)) = \bigcup_{g \in G} g \cdot U$, một hợp của các tập mở, vì mỗi $x \mapsto g \cdot x$ là một phép đồng phôi. Vậy $q(U)$ mở trong $X/G$.
+:::
+
+::: lean prop:spq-orbit-open
 :::
 
 Ví dụ đầu tiên lại là đường tròn. Nhóm $\mathbb{Z}$ tác động lên $\mathbb{R}$ bằng các phép tịnh tiến $x \mapsto x + n$, và không gian quỹ đạo là $\mathbb{R}/\mathbb{Z}$.

@@ -95,6 +95,9 @@ Program @alg:strm-pruefer-shoot with your own Runge-Kutta solver, or use the Go 
 The function $y = \sin(n \pi t)$ is an eigenfunction of $-y'' = \lambda y$ on $[0, 1]$ with Dirichlet conditions. Prove in Lean, with `HasDerivAt`, that its derivative is $n\pi \cos(n \pi t)$, that the derivative of $n\pi \cos(n\pi t)$ is $-(n\pi)^2 \sin(n\pi t)$, and that $\sin(n\pi \cdot 0) = \sin(n \pi \cdot 1) = 0$ for a natural number $n$.
 :::
 
+::: lean exr:strm-lean
+:::
+
 ::: exercise exr:strm-picone {level=3}
 Let $p_1 \ge p_2 > 0$ be of class $C^1$ and $Q_1 \le Q_2$ be continuous on $J$. Let $u \ne 0$ solve $(p_1 u')' + Q_1 u = 0$ with consecutive zeros $t_1 < t_2$, and let $v$ solve $(p_2 v')' + Q_2 v = 0$.
 

@@ -1,7 +1,7 @@
 ---
 title: Lân cận và dãy
 source: content/G1-topology/01-spaces-and-bases/03-tsp-neighbourhoods.md
-source_hash: "eef2694c"
+source_hash: "19c744b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trong mục này, $X$ là một không gian tôpô.
 
 ::: definition def:tsp-neighbourhood (Lân cận)
 Một tập $N \subseteq X$ là một **lân cận** của một điểm $x$ khi có một tập mở $U$ với $x \in U \subseteq N$.
+:::
+
+::: lean def:tsp-neighbourhood
 :::
 
 Một lân cận không nhất thiết mở, như trong @fig:tsp-neighbourhoods. Trong một không gian mêtric, $N$ là một lân cận của $x$ đúng khi nó chứa một hình cầu $B(x, r)$.
@@ -33,6 +36,9 @@ Với tính chất 3, hãy lấy giao của hai tập mở; với tính chất 4
 
 ::: definition def:tsp-convergence (Dãy hội tụ)
 Một dãy $(x_n)$ trong $X$ **hội tụ** tới một điểm $x$ khi với mỗi lân cận $N$ của $x$ có một $n_0$ với $x_n \in N$ với mọi $n \ge n_0$. Khi đó $x$ là một **giới hạn** của dãy, và ta viết $x_n \to x$.
+:::
+
+::: lean def:tsp-convergence
 :::
 
 Trong một không gian mêtric, mỗi hình cầu quanh $x$ là một lân cận, và mỗi lân cận chứa một hình cầu, nên đây là @def:mtop-limit. Trong một không gian tổng quát, giới hạn không nhất thiết duy nhất. Trong tôpô thô, lân cận duy nhất của mỗi điểm là $X$, nên mỗi dãy hội tụ tới mỗi điểm. Trong không gian Sierpiński, dãy hằng $1, 1, 1, \dots$ hội tụ tới $1$ và tới $0$.

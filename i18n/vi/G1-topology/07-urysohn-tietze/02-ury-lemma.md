@@ -1,7 +1,7 @@
 ---
 title: Bổ đề Urysohn
 source: content/G1-topology/07-urysohn-tietze/02-ury-lemma.md
-source_hash: "dc8b2ed9"
+source_hash: "fd235318"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Giờ $\overline{U_r} \subseteq U_s$ đúng với mỗi cặp điểm kề $r < 
 Các tập $(U_r)_{r \in D}$ thỏa các điều kiện của @lem:ury-family, nên hàm $f$ của bổ đề liên tục. Trên $A \subseteq U_0$ ta có $f \le 0$, nên $f = 0$. Một điểm của $B$ không thuộc $U_1$, nên tại đó $f \ge 1$, và $f = 1$.
 :::
 
+::: lean thm:ury-urysohn
+:::
+
 Chứng minh đưa ra một lựa chọn ở mỗi bước, tổng cộng đếm được lựa chọn. @fig:ury-dyadic cho thấy các tập sau bước thứ nhất và sau bước thứ ba, cho hai đĩa trong mặt phẳng.
 
 ::: figure fig:ury-dyadic {fig=g1-ury-dyadic width=0.95}
@@ -40,6 +43,9 @@ Bổ đề có một mệnh đề đảo, nên sự tồn tại của các hàm 
 
 ::: proposition prop:ury-converse (Hàm cho tính chuẩn tắc)
 Cho $X$ là một không gian $T_1$ trong đó hai tập đóng rời nhau bất kỳ $A$ và $B$ có một hàm liên tục $f \colon X \to [0, 1]$ với $f = 0$ trên $A$ và $f = 1$ trên $B$. Khi đó $X$ chuẩn tắc.
+:::
+
+::: lean prop:ury-converse
 :::
 
 Chứng minh ngắn, và @exr:ury-converse-proof yêu cầu bạn viết nó.

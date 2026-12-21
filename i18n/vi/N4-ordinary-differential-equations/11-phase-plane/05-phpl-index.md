@@ -1,7 +1,7 @@
 ---
 title: "Chỉ số của một đường cong đóng"
 source: content/N4-ordinary-differential-equations/11-phase-plane/05-phpl-index.md
-source_hash: "0361138b"
+source_hash: "5febabd7"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Nếu $\theta$ và $\tilde\theta$ là hai hàm như vậy, thì $(\theta - \tild
 ::: definition def:phpl-index-curve (Chỉ số của một đường cong)
 Cho $\gamma$ là một đường cong đóng trong $W$ mà trên đó trường $\mathbf{f}$ không có không điểm. Cho $\theta$ là một góc liên tục của $u = \mathbf{f} \circ \gamma / \lVert \mathbf{f} \circ \gamma \rVert$. **Chỉ số của đường cong đối với trường** $\mathbf{f}$, với đường cong $\gamma$, là
 $$ I_{\mathbf{f}}(\gamma) = \frac{\theta(1) - \theta(0)}{2\pi} . $$ {#eq:phpl-index}
+:::
+
+::: lean def:phpl-index-curve
 :::
 
 Vì $u(1) = u(0)$, chỉ số là một số nguyên. Theo tính duy nhất trong @lem:phpl-lift, việc đổi $\theta_0$ thêm $2\pi k$ cộng $2\pi k$ vào toàn bộ $\theta$, nên chỉ số không phụ thuộc vào nó. Cùng định nghĩa đó cho số vòng quấn của một đường cong đóng bất kỳ $\alpha$ trong $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ quanh gốc tọa độ, với $u = \alpha / \lVert \alpha \rVert$. Vậy $I_{\mathbf{f}}(\gamma)$ là số vòng quấn của đường cong $\mathbf{f} \circ \gamma$ quanh $\mathbf{0}$, và khi đường cong này trơn từng khúc, nó là [[winding-number]] $w(\mathbf{f} \circ \gamma, \mathbf{0})$ của @def:winding-number, theo chứng minh @thm:winding-integer. @fig:phpl-index-curve cho thấy cả hai bức tranh với trường $\mathbf{f}(z) = z^2$ và đường tròn đơn vị: khi $\gamma$ đi một vòng, $\mathbf{f} \circ \gamma$ đi hai vòng, và chỉ số là $2$.

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G1-topology/03-subspaces-products-quotients/exercises.md
-source_hash: "f04b7a25"
+source_hash: "09762733"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ Trong Lean với Mathlib, tích của một họ không gian `X : ι → Type*` 
 
 1. Một ánh xạ `f : Z → ∀ i, X i` là liên tục đúng khi mỗi ánh xạ `fun z => f z i` liên tục.
 2. Ánh xạ `Quot.mk r : X → Quot r` là liên tục.
+:::
+
+::: lean exr:spq-lean
 :::
 
 ::: exercise exr:spq-quotient-universal {level=3}

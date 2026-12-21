@@ -1,7 +1,7 @@
 ---
 title: Đổi thời gian và tích phân đầu
 source: content/N4-ordinary-differential-equations/03-existence-uniqueness/07-exu-time-change.md
-source_hash: "62d6c2a0"
+source_hash: "8de521ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ Vậy một câu hỏi về quỹ đạo, chẳng hạn một quỹ đạo có �
 ::: definition def:exu-first-integral (Tích phân đầu)
 Một hàm $H \colon W \to \mathbb{R}$ thuộc lớp $C^1$ là một **tích phân đầu** của $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ nếu
 $$ \nabla H(\mathbf{x}) \cdot \mathbf{f}(\mathbf{x}) = 0 \qquad \text{với mọi } \mathbf{x} \in W . $$ {#eq:exu-first-integral}
+:::
+
+::: lean def:exu-first-integral
 :::
 
 Với một nghiệm $\mathbf{x}$, quy tắc dây chuyền cho $\frac{d}{dt} H(\mathbf{x}(t)) = \nabla H(\mathbf{x}(t)) \cdot \mathbf{x}'(t) = 0$. Vậy $H$ không đổi dọc theo mỗi nghiệm, và mỗi quỹ đạo nằm trong một tập mức của $H$. Một hàm hằng là một tích phân đầu, và nó không nói lên điều gì. Các tích phân đầu hữu ích là những hàm có tập mức là các đường cong trong mặt phẳng, hoặc các siêu mặt trong $\mathbb{R}^n$. Chương 1 đã gặp ý tưởng này ở @sec:foe-exact: một phương trình vi phân toàn phần có một hàm thế với các tập mức là các nghiệm. Trong cơ học, tích phân đầu thường là năng lượng.

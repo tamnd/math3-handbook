@@ -1,7 +1,7 @@
 ---
 title: Lưới
 source: content/G1-topology/08-filters-nets/02-fil-nets.md
-source_hash: "94c0103d"
+source_hash: "b7f36b9a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một dãy là một hàm trên $\mathbb{N}$, và giới hạn của nó chỉ p
 
 ::: definition def:fil-directed-set (Tập định hướng)
 Một **tập định hướng** là một tập khác rỗng $D$ với một quan hệ $\le$ phản xạ và bắc cầu, sao cho hai phần tử bất kỳ $d, e \in D$ có một cận trên: một $f \in D$ với $d \le f$ và $e \le f$.
+:::
+
+::: lean def:fil-directed-set
 :::
 
 Quan hệ này không nhất thiết phản đối xứng, và hai chỉ số không nhất thiết so sánh được. Sau đây là các tập định hướng.
@@ -30,10 +33,16 @@ Ba tập định hướng. (a) Các số tự nhiên, một xích. (b) Các tậ
 Một **lưới** trong một không gian $X$ là một hàm $x \colon D \to X$ từ một tập định hướng $D$. Ta viết $x_d$ thay cho $x(d)$ và $(x_d)_{d \in D}$ cho lưới. Lưới *cuối cùng nằm trong* một tập $A$ khi có một $d_0 \in D$ với $x_d \in A$ với mọi $d \ge d_0$. Nó *thường xuyên nằm trong* $A$ khi với mỗi $d_0$ có một $d \ge d_0$ với $x_d \in A$.
 :::
 
+::: lean def:fil-net
+:::
+
 Một lưới cuối cùng nằm trong $A$ và cuối cùng nằm trong $B$ thì cuối cùng nằm trong $A \cap B$: nếu $d_1$ dùng được cho $A$ và $d_2$ dùng được cho $B$ thì một cận trên của $d_1$ và $d_2$ dùng được cho cả hai. Bước này dùng các cận trên của một tập định hướng, và các chứng minh dưới đây dùng nó lặp đi lặp lại.
 
 ::: definition def:fil-net-limit (Giới hạn của lưới)
 Một lưới $(x_d)_{d \in D}$ trong $X$ *hội tụ* tới $x \in X$, viết là $x_d \to x$, khi nó cuối cùng nằm trong mỗi lân cận của $x$. Khi đó $x$ là một *giới hạn* của lưới.
+:::
+
+::: lean def:fil-net-limit
 :::
 
 Với $D = \mathbb{N}$, đây là sự hội tụ của dãy (@def:tsp-convergence). Họ $(\alpha)_{\alpha < \omega_1}$, với $x_\alpha = \alpha$, là một lưới trong $[0, \omega_1]$ có chỉ số trong $[0, \omega_1)$. Nó hội tụ tới $\omega_1$: một lân cận của $\omega_1$ chứa một khoảng $(\gamma, \omega_1]$, và $x_\alpha$ nằm trong khoảng đó với mỗi $\alpha \ge \gamma + 1$.
@@ -54,6 +63,9 @@ Cho $x \in \overline{A}$. Mỗi $N \in \mathcal{N}(x)$ chứa một tập mở q
 Ngược lại, cho $x_d \to x$ với mỗi $x_d \in A$. Mỗi tập mở quanh $x$ chứa một $x_d$ nào đó, nên nó gặp $A$, và $x \in \overline{A}$.
 :::
 
+::: lean thm:fil-closure-nets
+:::
+
 Chứng minh chọn một điểm trong mỗi lân cận, nên nó dùng tiên đề chọn. Trong $[0, \omega_1]$, lưới $(\alpha)_{\alpha < \omega_1}$ ở trên đi tới $\omega_1$ mà không cần phép chọn nào, và trong $\mathbb{R}_c$, @exr:fil-cocountable-net cho một lưới trong $[0, 1]$ hội tụ tới $2$.
 
 ::: theorem thm:fil-continuity-nets (Tính liên tục qua lưới)
@@ -66,12 +78,18 @@ Cho $f$ liên tục tại $x$, cho $x_d \to x$, và cho $V$ là một lân cận
 Cho $f$ không liên tục tại $x$. Khi đó có một lân cận $V$ của $f(x)$ với $f(N) \not\subseteq V$ với mỗi $N \in \mathcal{N}(x)$. Chọn $x_N \in N$ với $f(x_N) \notin V$. Như trong @thm:fil-closure-nets, $x_N \to x$, và $f(x_N)$ không bao giờ nằm trong $V$. Khẳng định cuối suy ra từ @thm:tmap-equivalent-forms, vì $f$ liên tục khi nó liên tục tại mỗi điểm.
 :::
 
+::: lean thm:fil-continuity-nets
+:::
+
 ::: theorem thm:fil-hausdorff-nets (Tính chất Hausdorff qua lưới)
 Một không gian $X$ là một không gian Hausdorff khi và chỉ khi mỗi lưới trong $X$ có nhiều nhất một giới hạn.
 :::
 
 ::: proof
 @exr:fil-unique-limit chứng minh rằng trong một không gian Hausdorff, một lưới có nhiều nhất một giới hạn. Ngược lại, cho $x \ne y$ là hai điểm mà không có hai tập mở rời nhau nào tách chúng. Khi đó $N \cap M$ khác rỗng với $N \in \mathcal{N}(x)$ và $M \in \mathcal{N}(y)$, vì $N$ và $M$ chứa các tập mở quanh $x$ và $y$. Lấy chỉ số của một lưới trong tập định hướng $\mathcal{N}(x) \times \mathcal{N}(y)$, và chọn $z_{(N, M)} \in N \cap M$. Với một lân cận $N_0$ của $x$, mỗi chỉ số $(N, M) \ge (N_0, X)$ có $z_{(N, M)} \in N \subseteq N_0$. Vậy $z \to x$, tương tự $z \to y$, và lưới có hai giới hạn.
+:::
+
+::: lean thm:fil-hausdorff-nets
 :::
 
 Dãy không kiểm tra được tính chất Hausdorff. Trong $\mathbb{R}_c$, một dãy có nhiều nhất một giới hạn, vì nó là hằng kể từ một chỉ số nào đó. Nhưng hai tập mở khác rỗng của $\mathbb{R}_c$ có phần bù đếm được, nên chúng gặp nhau, và $\mathbb{R}_c$ không phải là một không gian Hausdorff.
@@ -84,6 +102,9 @@ Một dãy có các dãy con. Một lưới có các lưới con, và chỉ số
 Cho $(x_d)_{d \in D}$ là một lưới. Một lưới $(y_e)_{e \in E}$ là một **lưới con** của nó khi $y_e = x_{\varphi(e)}$ với một ánh xạ $\varphi \colon E \to D$ có tính chất sau: với mỗi $d_0 \in D$ có một $e_0 \in E$ với $\varphi(e) \ge d_0$ với mọi $e \ge e_0$.
 :::
 
+::: lean def:fil-subnet
+:::
+
 Ánh xạ $\varphi$ không nhất thiết đơn ánh hay tăng. Nó chỉ cần đưa các chỉ số của $E$ đi xa trong $D$. Một dãy con là một lưới con, với $E = \mathbb{N}$ và $\varphi(k) = n_k$. Một lưới con của một dãy không nhất thiết là một dãy con, như @fig:fil-subnet cho thấy. Một lưới con của một lưới hội tụ tới $x$ thì hội tụ tới $x$. Nếu lưới nằm trong $N$ với $d \ge d_0$ thì lưới con nằm trong $N$ với $e \ge e_0$.
 
 ::: figure fig:fil-subnet {fig=g1-fil-subnet width=1.0}
@@ -92,6 +113,9 @@ Cho $(x_d)_{d \in D}$ là một lưới. Một lưới $(y_e)_{e \in E}$ là m�
 
 ::: definition def:fil-cluster-point (Điểm tụ của lưới)
 Một điểm $x$ là một **điểm tụ** của một lưới khi lưới thường xuyên nằm trong mỗi lân cận của $x$.
+:::
+
+::: lean def:fil-cluster-point
 :::
 
 Một giới hạn là một điểm tụ. Dãy của @fig:fil-subnet có hai điểm tụ $1$ và $-1$, và không có giới hạn.
@@ -106,6 +130,9 @@ Cho $x$ là một điểm tụ. Cho $E$ là tập các cặp $(d, N)$ với $d \
 Đặt $\varphi(d, N) = d$. Với $d_0 \in D$, cặp $(d_0, X)$ thuộc $E$, và mỗi $(d, N) \ge (d_0, X)$ có $\varphi(d, N) \ge d_0$. Vậy $y_{(d, N)} = x_d$ là một lưới con. Cho $N_0 \in \mathcal{N}(x)$. Có một $d$ với $x_d \in N_0$, và mỗi $(d', N') \ge (d, N_0)$ có $x_{d'} \in N' \subseteq N_0$. Vậy lưới con hội tụ tới $x$.
 
 Ngược lại, cho một lưới con $(x_{\varphi(e)})_{e \in E}$ hội tụ tới $x$. Cho $N \in \mathcal{N}(x)$ và $d_0 \in D$. Có một $e_1$ với $\varphi(e) \ge d_0$ khi $e \ge e_1$, và có một $e_2$ với $x_{\varphi(e)} \in N$ khi $e \ge e_2$. Một cận trên $e$ của $e_1$ và $e_2$ cho chỉ số $d = \varphi(e) \ge d_0$ với $x_d \in N$.
+:::
+
+::: lean thm:fil-cluster-subnet
 :::
 
 Với dãy, định lý này sai. Dãy của @exr:tcpt-not-sequential có một điểm tụ, vì nó nằm trong một không gian compact (@thm:fil-compact-nets), và nó không có dãy con hội tụ nào. Lưới con mà chứng minh dựng ra có tập chỉ số $E$, và tập này có thể lớn hơn $\mathbb{N}$ rất nhiều.

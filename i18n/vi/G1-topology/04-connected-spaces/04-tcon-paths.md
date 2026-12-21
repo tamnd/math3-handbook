@@ -1,7 +1,7 @@
 ---
 title: Đường đi
 source: content/G1-topology/04-connected-spaces/04-tcon-paths.md
-source_hash: "71ad54a2"
+source_hash: "e5d14367"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ Một đường đi trong một không gian tôpô $X$ là một ánh xạ liên
 Một không gian tôpô $X$ là **liên thông đường** khi hai điểm bất kỳ của $X$ được nối bởi một đường đi trong $X$.
 :::
 
+::: lean def:tcon-path-connected
+:::
+
 Mỗi tập con lồi của $\mathbb{R}^n$ là liên thông đường, nhờ các đoạn thẳng. Không gian Sierpiński $\{ 0, 1 \}$, với các tập mở $\varnothing$, $\{ 1 \}$ và $\{ 0, 1 \}$, là liên thông đường. Ánh xạ $\gamma$ với $\gamma(0) = 0$ và $\gamma(t) = 1$ với $t > 0$ là liên tục, vì $\gamma^{-1}(\{ 1 \}) = (0, 1]$ mở trong $[0, 1]$.
 
 ::: definition def:tcon-path-component (Thành phần liên thông đường)
 Cho $X$ là một không gian tôpô. Với $x, y \in X$, viết $x \simeq y$ khi có một đường đi trong $X$ nối $x$ với $y$. Các lớp của quan hệ này là các **thành phần liên thông đường** của $X$.
+:::
+
+::: lean def:tcon-path-component
 :::
 
 Quan hệ này là một quan hệ tương đương (@exr:tcon-path-relation). Một đường đi hằng nối $x$ với $x$, đường đi $t \mapsto \gamma(1 - t)$ chạy ngược lại dọc theo $\gamma$, và hai đường đi có chung một đầu mút được nối với nhau nhờ bổ đề dán (@thm:tmap-pasting).
@@ -28,6 +34,9 @@ Quan hệ này là một quan hệ tương đương (@exr:tcon-path-relation). M
 
 ::: proof
 Với phần 1, cho $X$ liên thông đường và khác rỗng, và cố định $a \in X$. Với mỗi $x \in X$, có một đường đi $\gamma_x$ nối $a$ với $x$, và ảnh của nó liên thông theo @thm:tcon-image, vì $[0, 1]$ liên thông. Mọi ảnh này đều chứa $a$, và hợp của chúng là $X$, nên $X$ liên thông theo @thm:tcon-union. Phần 2 suy ra từ đó, vì một thành phần liên thông đường là liên thông đường. Với phần 3, nếu $\gamma$ nối $x$ với $y$ trong $X$ thì $f \circ \gamma$ nối $f(x)$ với $f(y)$.
+:::
+
+::: lean thm:tcon-paths
 :::
 
 Chiều ngược của phần 1 không đúng. Đường cong sin của nhà tôpô trong @fig:tcon-opening là liên thông nhưng không liên thông đường (@prop:mcon-sine-curve). Các thành phần liên thông đường của nó là đồ thị $G$ và đoạn thẳng $J$, còn thành phần liên thông duy nhất của nó là cả không gian. Thành phần liên thông đường $G$ không đóng. Vậy các thành phần liên thông đường, khác với các thành phần liên thông, không nhất thiết đóng.

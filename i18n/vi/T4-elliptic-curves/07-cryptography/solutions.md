@@ -141,7 +141,7 @@ Vì $1 \leq k < N$ và $N$ là cấp của $G$, $X = kG \neq O$, và $x(X) \bmod
 
 (c) Theo (b), $x$ cho hai điểm khi $\operatorname{Tr}(x^3) = 0$ và không cho điểm nào trong trường hợp còn lại. Theo (a), $x^3$ chạy khắp $\mathbb{F}_q$ khi $x$ chạy khắp trường này. Vậy có $2 \cdot q/2 = q$ điểm afin, và $\#E(\mathbb{F}_q) = q + 1$. Đường cong không kỳ dị, vì đạo hàm riêng theo $y$ là $2y + 1 = 1 \neq 0$. Vết Frobenius của nó là $q + 1 - \#E(\mathbb{F}_q) = 0$, và $2 \mid 0$, nên $E$ siêu kỳ dị.
 
-(d) Cấp $N$ của một điểm cơ sở chia hết $q + 1$, số này chia hết $q^2 - 1$. Vậy cặp Weil chuyển bài toán logarit trong $E(\mathbb{F}_q)$ vào $\mathbb{F}_{q^2}^\times$ [@washington2008, Chapter 5]. Ở đó phương pháp tính chỉ số (index calculus) chạy trong thời gian dưới mũ, nên đường cong này cho độ an toàn kém xa so với kích thước của nó gợi ý.
+(d) Cấp $N$ của một điểm cơ sở chia hết $q + 1$, số này chia hết $q^2 - 1$. Vậy cặp ghép Weil chuyển bài toán logarit trong $E(\mathbb{F}_q)$ vào $\mathbb{F}_{q^2}^\times$ [@washington2008, Chapter 5]. Ở đó phương pháp tính chỉ số (index calculus) chạy trong thời gian dưới mũ, nên đường cong này cho độ an toàn kém xa so với kích thước của nó gợi ý.
 :::
 
 ::: solution exr:eccr-ecm-fixed-order
