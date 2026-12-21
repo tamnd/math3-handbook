@@ -61,7 +61,7 @@ Let $n \geq 1$ be squarefree, and let $s$ be the Selmer rank of $E_n$ from Chapt
 
 We do not prove this. Part 1 is a computation with the functional equation [@koblitz1993, Chapter II; @tian2014, Section 1]. Part 2 is in Monsky's appendix to [@heathbrown1994]. Part 3 follows from part 2 and the Selmer sequence (@thm:tdsc-selmer-sequence), since $s = r + \dim$ Ш$[2]$. A finite Ш is a product $A \times A$ by Cassels's pairing, so Ш$[2]$ has even dimension [@silverman2009, Chapter X].
 
-The table of Chapter 5 checks part 2 for $n \leq 50$. The 17 squarefree $n \leq 50$ with $n \equiv 5, 6, 7 \pmod 8$ all have $s = 1$. The other 14 have $s = 0$, except $n = 17$, 34 and 41 with $s = 2$. The test `TestTunnellDescent` checks this with the package `examples/T4/descent`.
+The table of Chapter 5 checks part 2 for $n \leq 50$. The 17 squarefree $n \leq 50$ with $n \equiv 5, 6, 7 \pmod 8$ all have $s = 1$. The other 14 have $s = 0$, except $n = 17$, 34 and 41 with $s = 2$. The test `TestTunnellDescent` checks, with the package `examples/T4/descent`, the parity of $s$ and that $s = 0$ makes Tunnell's criterion fail.
 
 So, granting the finiteness of Ш, every squarefree $n \equiv 5, 6, 7 \pmod 8$ is congruent. Without that hypothesis the conclusion is open for most $n$, and @sec:cnum-known lists what is proved. For $n \equiv 1, 2, 3 \pmod 8$, parity predicts an even rank, which may be 0 or 2 or more: $n = 41$ is congruent, while $n = 1$ is not.
 

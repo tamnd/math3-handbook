@@ -33,7 +33,7 @@ Let $p$ be an odd prime.
 
 These are the $n$ with one odd prime factor in the classes 5, 6 and 7, since $2p \equiv 6 \pmod 8$ exactly when $p \equiv 3 \pmod 4$. Heegner proved some of these cases in 1952 [@heegner1952], and Birch and Stephens extended them. Monsky completed the proof [@tian2014, Remark 1.2].
 
-We do not prove it, but here is the idea. The curve $E_n$ is the image of a modular curve under a map defined over $\mathbb{Q}$. Special points of the modular curve, with complex multiplication by an imaginary quadratic order, map to points of $E_n$ over a larger number field. A trace of such a point down to $\mathbb{Q}$ gives a rational point, a Heegner point. The hard part is to show that it is not torsion. By @thm:cnum-torsion it is then a point of infinite order, and $n$ is congruent.
+We do not prove it, but here is the idea. The curve $E_n$ is the image of a modular curve under a map defined over $\mathbb{Q}$. Special points of the modular curve, with complex multiplication by an imaginary quadratic order, map to points of $E_n$ over a larger number field. A trace of such a point down to $\mathbb{Q}$ gives a rational point, a Heegner point. The hard part is to show that it is not one of $O$, $(0, 0)$, $(\pm n, 0)$. By @thm:cnum-torsion it is then a point of infinite order, and $n$ is congruent.
 
 The method gives a point, but not a small one. For $n = 157$ the triangle of @sec:cnum-torsion has a hypotenuse with 48 digits in the numerator. For the primes $53 \equiv 5$ and $79 \equiv 7 \pmod 8$, @alg:cnum-search with $H = 200$ finds no point. Both are congruent by @prop:cnum-heegner, and the triangles exist but are larger. So the proposition says more than a search up to a fixed height can see.
 

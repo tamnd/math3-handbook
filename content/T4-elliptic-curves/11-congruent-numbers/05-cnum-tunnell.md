@@ -22,7 +22,7 @@ Let $n \geq 1$ be a squarefree integer.
 
 This is **Tunnell's theorem**. Read the other way, parts 1 and 2 give an unconditional test: if $A(n) \neq 2B(n)$ for odd $n$, or $C(n/2) \neq 2D(n/2)$ for even $n$, then $n$ is not congruent.
 
-We do not prove it. Here is the route [@koblitz1993, Chapter IV]. Tunnell built two modular forms of weight $3/2$ whose $n$-th coefficients are $A(n) - 2B(n)$ and $C(n/2) - 2D(n/2)$, up to a factor. A theorem of Waldspurger relates the square of that coefficient to the value $L(E_n, 1)$ of the L-function of Chapter 12. So the coefficient vanishes exactly when $L(E_n, 1) = 0$. If $L(E_n, 1) \neq 0$, the theorem of Coates and Wiles on curves with complex multiplication gives rank 0, so $n$ is not congruent by @thm:cnum-congruent-rank. If $L(E_n, 1) = 0$, the conjecture predicts a positive rank.
+We do not prove it. Here is the route [@koblitz1993, Chapter IV]. Tunnell built two modular forms of weight $3/2$ whose coefficients at $n$ and at $n/2$ are $A(n) - 2B(n)$ and $C(n/2) - 2D(n/2)$, up to a factor. A theorem of Waldspurger relates the square of that coefficient to the value $L(E_n, 1)$ of the L-function of Chapter 12. So the coefficient vanishes exactly when $L(E_n, 1) = 0$. If $L(E_n, 1) \neq 0$, the theorem of Coates and Wiles on curves with complex multiplication gives rank 0, so $n$ is not congruent by @thm:cnum-congruent-rank. If $L(E_n, 1) = 0$, the conjecture predicts a positive rank.
 
 The counts come from theta series. Expanding the product of three series, the coefficient of $q^m$ in
 $$ \sum_{x \in \mathbb{Z}} q^{x^2} \sum_{y \in \mathbb{Z}} q^{2y^2} \sum_{z \in \mathbb{Z}} q^{8z^2} = \sum_{m \geq 0} A(m)\, q^m $$

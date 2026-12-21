@@ -19,7 +19,7 @@ Step 2: the divisibility. Here $p \nmid 2(4a^3 + 27b^2) = -8n^6$. So by @thm:tor
 Step 3: the primes. The four points of the statement form a subgroup, so $4 \mid m$. Suppose $m \neq 4$. Then $8 \mid m$, or an odd prime $\ell$ divides $m$. If $8 \mid m$, Dirichlet's theorem (@thm:cheb-dirichlet) gives a prime $p \equiv 3 \pmod 8$ with $p > n$. Then $p + 1 \equiv 4 \pmod 8$, so $8 \nmid p + 1$, a contradiction. If $\ell \mid m$, the Chinese remainder theorem gives a class modulo $4\ell$ with $p \equiv 3 \pmod 4$ and $p \equiv 1 \pmod \ell$, prime to $4\ell$. Dirichlet's theorem gives such a prime $p > n$. Then $p + 1 \equiv 2 \pmod \ell$, so $\ell \nmid p + 1$, again a contradiction. So $m = 4$.
 :::
 
-The proof uses Dirichlet's theorem, which T1 states and cites. For a given $n$ two primes usually suffice. If $3 \nmid n$, then $p = 3$ gives $\#\tilde{E}_n(\mathbb{F}_3) = 4$ and $m = 4$ at once. For $n = 6$, the primes 7 and 11 give 8 and 12, with gcd 4, as in @sec:tdsc-examples. @exr:cnum-torsion-proof gives a second proof through Mazur's theorem, without Dirichlet.
+The proof uses Dirichlet's theorem, which T1 states and cites. For a given $n$ two primes usually suffice. If $3 \nmid n$, then $p = 3$ gives $\#\tilde{E}_n(\mathbb{F}_3) = 4$ and $m = 4$ at once. For $n = 6$, the primes 7 and 11 give 8 and 12, with gcd 4; these are the primes that @sec:tdsc-examples uses for $n = 1, 2, 3$. @exr:cnum-torsion-proof gives a second proof through Mazur's theorem, without Dirichlet.
 
 ## One triangle gives infinitely many
 

@@ -9,7 +9,7 @@ Let $n \geq 1$ be an integer. The **congruent number curve** of $n$ is
 $$ E_n : y^2 = x^3 - n^2x = (x + n)\,x\,(x - n) . $$
 :::
 
-Here $a = -n^2$ and $b = 0$, so $4a^3 + 27b^2 = -4n^6 \neq 0$ and $E_n$ is an elliptic curve over $\mathbb{Q}$, with $j = 1728$. Its points of order 2 are $T_1 = (0, 0)$, $T_2 = (n, 0)$ and $T_3 = (-n, 0)$, as in Chapter 5 (@prop:tors-order-two). For a rational $k \neq 0$, the scaling $(x, y) \mapsto (k^2x, k^3y)$ is an admissible change of variables (@def:glaw-change) from $E_n$ to $y^2 = x^3 - n^2k^4x$. So it is an isomorphism of groups $E_n(\mathbb{Q}) \cong E_{nk^2}(\mathbb{Q})$ for integers $k$, which matches the scaling of triangles in @sec:cnum-problem.
+Here $a = -n^2$ and $b = 0$, so $4a^3 + 27b^2 = -4n^6 \neq 0$ and $E_n$ is an elliptic curve over $\mathbb{Q}$, with $j = 1728$. Its points of order 2 are $T_1 = (0, 0)$, $T_2 = (n, 0)$ and $T_3 = (-n, 0)$, as in Chapter 3 (@prop:tors-order-two). For a rational $k \neq 0$, the scaling $(x, y) \mapsto (k^2x, k^3y)$ is an admissible change of variables (@def:glaw-change) from $E_n$ to $y^2 = x^3 - n^2k^4x$. So it is an isomorphism of groups $E_n(\mathbb{Q}) \cong E_{nk^2}(\mathbb{Q})$ for integers $k$, which matches the scaling of triangles in @sec:cnum-problem.
 
 ## The bijection
 
@@ -55,7 +55,7 @@ The addition formulas @eq:glaw-short-add give $P + T_1 = (12, 36)$, $P + T_2 = (
 Left: the triangle with legs $a = 3$, $b = 4$ and hypotenuse $c = 5$, of area 6. Right: the curve $y^2 = x^3 - 36x$ with the point $(12, 36)$. The upper arrow is the map @eq:cnum-to-point, $x = nb/(c - a)$ and $y = 2n^2/(c - a)$. The lower arrow is the inverse @eq:cnum-to-triangle.
 :::
 
-The first six squarefree congruent numbers, with a point and the positive triangle it gives:
+The first six squarefree congruent numbers, with a point and the sides of the triangle it gives (absolute values, shorter leg first):
 
 | $n$ | Point of $E_n$ | Legs | Hypotenuse |
 | --- | --- | --- | --- |
