@@ -18,5 +18,6 @@ def estimate(c):
     q = meet(*L1, *L2)
     assert q == (Fraction(4, 3), Fraction(5, 3))
     assert on_line((1, 2), *L2) and not on_line((1, 2), *L1)
-    dot(c, P, (1, 2), label="(1, 2)", pos="left", hollow=True, color="ink")
+    dot(c, P, (1, 2), hollow=True, color="ink")
+    c.label(P((0.7, 2)), "(1, 2)", pos="below", size="small", gap=4.4)   # between the y-axis and the line
     dot(c, P, q, label="(\\tfrac{4}{3}, \\tfrac{5}{3})", pos="right", check=L1, size="footnotesize")

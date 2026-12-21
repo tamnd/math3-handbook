@@ -319,13 +319,15 @@
   prerequisites: [density, exponential-function]
 # The rate λ of an exponential law, of a gamma law and of a Poisson process. vi: "cường độ", never "tốc độ"
 # (docs/vi-terms-audit.md, section 4). "tốc độ" stays for a rate of convergence, "tốc độ mũ" and "hàm tốc độ".
-# No home yet: no English section prints the rate in bold.
+# Its home is the definition of the exponential law, which prints the rate in bold. The bare form "rate" is also the
+# term of S.yaml rate, homed in S9; the bold text here resolves to this concept, homed here.
 - id: exponential-rate
   term:
     en: rate of an exponential law
     vi: cường độ
+  home: P1/06-continuous-distributions/02-cl-exponential
   forms:
-    en: [rate of a Poisson process, rate of a gamma law]
+    en: [rate, rate of a Poisson process, rate of a gamma law]
     vi: [cường độ của phân phối mũ, cường độ của quá trình Poisson, cường độ của phân phối gamma]
   prerequisites: [exponential-distribution]
 - id: normal-distribution

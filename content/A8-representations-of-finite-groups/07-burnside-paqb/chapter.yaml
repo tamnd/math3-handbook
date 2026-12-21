@@ -1,0 +1,5 @@
+title: Algebraic integers and Burnside's $p^a q^b$ theorem
+budget: 28
+concepts: [algebraic-integer, burnside-pq-theorem, frobenius-group, frobenius-complement, frobenius-kernel]
+figures: [a8-bpq-opening, a8-bpq-orders, a8-bpq-lattice, a8-bpq-sums, a8-bpq-central, a8-bpq-average, a8-bpq-a5-check, a8-bpq-proof, a8-bpq-frobenius, a8-bpq-a4]
+sources: [burnside1904, burnside1911, frobenius1901, goldschmidt1970, bender1972, matsuyama1973, feitthompson1963, serre1977, isaacs1976, jamesliebeck2001, mathlib2026]

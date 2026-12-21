@@ -5865,3 +5865,81 @@
     vi: [các bất biến Hopf]
   home: G5/10-cup-products/07-cup-hopf
   prerequisites: [cup-product, attaching-map, cw-complex]
+- id: dual-cell-decomposition
+  term:
+    en: dual cell decomposition
+    vi: phân tích ô đối ngẫu
+  forms:
+    en: [dual cell decompositions, dual cells, dual cell]
+    vi: [các ô đối ngẫu]
+  home: G5/11-poincare-duality/01-pdual-examples
+  prerequisites: [simplicial-complex, barycentric-subdivision, cw-complex]
+- id: homological-orientation
+  term:
+    en: homological orientation
+    vi: định hướng đồng điều
+  forms:
+    en: [homological orientations, local orientation, local orientations]
+    vi: [các định hướng đồng điều, định hướng địa phương]
+  home: G5/11-poincare-duality/02-pdual-orientation
+  prerequisites: [local-homology, topological-manifold]
+- id: r-orientation
+  term:
+    en: orientation with coefficients in a ring
+    vi: định hướng với hệ số trong một vành
+  forms:
+    en: [orientations with coefficients in a ring]
+    vi: [các định hướng với hệ số trong một vành]
+  home: G5/11-poincare-duality/02-pdual-orientation
+  prerequisites: [homological-orientation, homology-with-coefficients]
+- id: fundamental-class
+  term:
+    en: fundamental class
+    vi: lớp cơ bản
+  forms:
+    en: [fundamental classes]
+    vi: [các lớp cơ bản]
+  home: G5/11-poincare-duality/03-pdual-fundamental-class
+  prerequisites: [homological-orientation, closed-manifold, relative-homology]
+- id: cap-product
+  term:
+    en: cap product
+    vi: tích cap
+  forms:
+    en: [cap products]
+    vi: [các tích cap]
+  home: G5/11-poincare-duality/04-pdual-cap
+  prerequisites: [singular-cohomology, singular-homology]
+- id: direct-limit-of-groups
+  term:
+    en: direct limit
+    vi: giới hạn thuận
+  forms:
+    en: [direct limits, directed system, directed systems]
+    vi: [các giới hạn thuận, hệ thuận]
+  home: G5/11-poincare-duality/05-pdual-duality
+  prerequisites: [directed-set, abelian-group]
+- id: cohomology-with-compact-supports
+  term:
+    en: cohomology with compact supports
+    vi: đối đồng điều với giá compact
+  home: G5/11-poincare-duality/05-pdual-duality
+  prerequisites: [direct-limit-of-groups, singular-cohomology, top-compact-space]
+- id: homological-poincare-duality
+  term:
+    en: Poincaré duality map
+    vi: ánh xạ đối ngẫu Poincaré
+  forms:
+    en: [Poincaré duality maps, Poincaré duality for manifolds]
+    vi: [đối ngẫu Poincaré cho đa tạp]
+  home: G5/11-poincare-duality/05-pdual-duality
+  prerequisites: [cap-product, fundamental-class, cohomology-with-compact-supports, mayer-vietoris-sequence]
+- id: intersection-form
+  term:
+    en: intersection form
+    vi: dạng giao
+  forms:
+    en: [intersection forms]
+    vi: [các dạng giao]
+  home: G5/11-poincare-duality/06-pdual-consequences
+  prerequisites: [fundamental-class, bilinear-form, singular-cohomology]

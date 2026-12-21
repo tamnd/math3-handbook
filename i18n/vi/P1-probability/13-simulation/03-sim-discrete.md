@@ -1,18 +1,18 @@
 ---
 title: Các phân phối rời rạc
 source: content/P1-probability/13-simulation/03-sim-discrete.md
-source_hash: "3e37efd6"
+source_hash: "c2379529"
 translator: agent
 reviewed_by: ""
 ---
 
-Một phân phối trên hữu hạn giá trị $0, 1, \dots, n - 1$ là một danh sách các xác suất $p(0), \dots, p(n - 1)$. Các mô phỏng luôn cần những phân phối như vậy: trạng thái tiếp theo của một xích Markov, mặt của một con xúc xắc lệch, một từ được rút theo tần suất của nó trong một văn bản. Mục này đưa ra hai phương pháp. Phương pháp bảng là phép biến đổi ngược, và chi phí của nó tăng theo $n$. Phương pháp bí danh của Alastair Walker cần một bảng mà việc xây dựng tốn chút công sức, và sau đó mỗi mẫu tốn một thời gian cố định, bất kể $n$ là bao nhiêu.
+Một phân phối trên hữu hạn giá trị $0, 1, \dots, n - 1$ là một danh sách các xác suất $p(0), \dots, p(n - 1)$. Phương pháp bảng là phép biến đổi ngược, và chi phí của nó tăng theo $n$. Phương pháp bí danh của Alastair Walker cần một bảng mà việc xây dựng tốn chút công sức, và sau đó mỗi mẫu tốn một thời gian cố định, bất kể $n$ là bao nhiêu.
 
 ## Phương pháp bảng
 
-Hàm phân phối của phân phối nhảy một lượng $p(i)$ tại $i$. Cho $c(i) = p(0) + \dots + p(i)$ là các tổng tích lũy, với $c(n - 1) = 1$. Theo quy tắc đổi chỗ, hàm phân vị tại $u$ là $i$ đầu tiên với $u \le c(i)$. Vậy phép biến đổi ngược cho một phân phối rời rạc là: rút $U$, và trả về $i$ đầu tiên với $U < c(i)$. Giá trị $i$ xuất hiện khi $c(i - 1) \le U < c(i)$, một khoảng có độ dài $p(i)$. Bước 3 của @alg:markov-simulate chính là phương pháp này cho một hàng của một ma trận chuyển.
+Hàm phân phối của phân phối nhảy một lượng $p(i)$ tại $i$. Cho $c(i) = p(0) + \dots + p(i)$ là các tổng tích lũy, với $c(n - 1) = 1$. Theo quy tắc đổi chỗ, hàm phân vị tại $u$ là $i$ đầu tiên với $u \le c(i)$. Vậy phép biến đổi ngược cho một phân phối rời rạc là: rút $U$, và trả về $i$ đầu tiên với $U < c(i)$. Giá trị $i$ xuất hiện khi $c(i - 1) \le U < c(i)$, một khoảng có độ dài $p(i)$.
 
-Một chương trình có thể tìm $i$ theo hai cách. Tìm kiếm tuyến tính chạy qua $i = 0, 1, 2, \dots$ cho đến khi $U < c(i)$. Nó cần $i + 1$ phép so sánh cho giá trị $i$, nên chi phí trung bình của nó là $\mathbb{E}[X] + 1$ phép so sánh. Tìm kiếm nhị phân trong danh sách đã sắp xếp $c(0) \le c(1) \le \dots$ cần khoảng $\log_2 n$ phép so sánh cho mỗi mẫu. Kiểu `Table` của `examples/P1/sampling` giữ các tổng tích lũy và dùng tìm kiếm nhị phân với hàm `sort.Search` của Go.
+Một chương trình có thể tìm $i$ theo hai cách. Tìm kiếm tuyến tính chạy qua $i = 0, 1, 2, \dots$ cho đến khi $U < c(i)$. Nó cần $i + 1$ phép so sánh cho giá trị $i$, nên chi phí trung bình của nó là $\mathbb{E}[X] + 1$ phép so sánh. Tìm kiếm nhị phân trong danh sách đã sắp xếp $c(0) \le c(1) \le \dots$ cần khoảng $\log_2 n$ phép so sánh cho mỗi mẫu. Kiểu `Table` của `examples/P1/sampling` dùng tìm kiếm nhị phân với hàm `sort.Search` của Go.
 
 ## Bảng bí danh
 
@@ -42,8 +42,6 @@ Chứng minh được để lại cho @exr:sim-alias-split. Ý chính là chỉ 
 5. Với mỗi $i$ còn lại trong Small hoặc Large, đặt $\mathrm{Prob}(i) = 1$ và $\mathrm{Alias}(i) = i$.
 6. Để lấy mẫu: rút $I$ đều trên $\{0, \dots, n - 1\}$ và $V$ đều trên $[0, 1)$. Trả về $I$ nếu $V < \mathrm{Prob}(I)$, nếu không thì trả về $\mathrm{Alias}(I)$.
 :::
-
-Trong số học chính xác, bước 2 dừng với cả hai danh sách đều rỗng hoặc chỉ còn lại các giá trị có chiều cao đúng bằng 1. Trong số học dấu phẩy động, một giá trị có thể còn lại với chiều cao như $0.9999999999999998$, và bước 5 đặt cột của nó thành cột đầy. Sai số có cỡ của sai số làm tròn.
 
 Bộ lấy mẫu dùng một lần gọi `IntN` và một lần gọi `Float64`.
 

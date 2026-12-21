@@ -1,12 +1,12 @@
 ---
 title: Thuật toán tham lam và cận Δ + 1
 source: content/D1-discrete-mathematics/13-colorings-planar/02-greedy-coloring.md
-source_hash: "f991b6e8"
+source_hash: "a0423f02"
 translator: agent
 reviewed_by: ""
 ---
 
-Các cận dưới của mục trước cần một lập luận về mọi cách tô màu. Một cận trên chỉ cần một cách tô màu, và cách dễ nhất để tìm một cách tô là tô lần lượt từng đỉnh và không bao giờ quay lại. Đây là **tô màu tham lam**: mỗi đỉnh lần lượt nhận màu nhỏ nhất mà không đỉnh kề nào đã được tô của nó có.
+Một cận trên chỉ cần một cách tô màu, và cách dễ nhất để tìm một cách tô là tô lần lượt từng đỉnh và không bao giờ quay lại. Đây là **tô màu tham lam**: mỗi đỉnh lần lượt nhận màu nhỏ nhất mà không đỉnh kề nào đã được tô của nó có.
 
 ## Thuật toán
 
@@ -21,7 +21,7 @@ Ta viết $\Delta(G)$ cho bậc lớn nhất của một đỉnh của $G$. Các
 4. trả về $c$
 :::
 
-Bản Go dưới đây đánh số các đỉnh và các màu từ 0, nên các màu của nó là $0, 1, \dots$ chứ không phải $1, 2, \dots$. Một đỉnh bậc $d$ có nhiều nhất $d$ đỉnh kề đã được tô, nên một trong các màu $0, \dots, d$ còn trống, và slice `used` có $d + 1$ vị trí.
+Bản Go dưới đây đánh số các đỉnh và các màu từ 0. Một đỉnh bậc $d$ có nhiều nhất $d$ đỉnh kề đã được tô, nên một trong các màu $0, \dots, d$ còn trống, và slice `used` có $d + 1$ vị trí.
 
 ```go file=examples/D1/coloring/coloring.go region=greedy
 c := make([]int, g.N())
@@ -44,8 +44,6 @@ for _, v := range order {
 return c
 ```
 
-Mỗi đỉnh xem các đỉnh kề của nó một lần, nên khối lượng công việc là một hằng số nhân với $n + m$, trong đó $m$ là số cạnh. Chương 16 làm cho phép đếm số bước này chính xác.
-
 ::: theorem thm:greedy-bound (Cận tham lam)
 Với mọi thứ tự của các đỉnh, @alg:greedy-coloring trả về một cách tô màu $G$ bằng nhiều nhất $\Delta(G) + 1$ màu. Nói riêng $\chi(G) \le \Delta(G) + 1$.
 :::
@@ -57,11 +55,11 @@ Khi thuật toán tô $v_i$, nó cho $v_i$ một màu mà không đỉnh kề n�
 ::: lean thm:greedy-bound
 :::
 
-Cận này đạt được. Đồ thị đầy đủ $K_n$ có $\Delta = n - 1$ và $\chi = n$. Một chu trình lẻ có $\Delta = 2$ và, như Mục 3 cho thấy, $\chi = 3$. Với nhiều đồ thị nó rất xa giá trị thật: một hình sao có $n - 1$ lá có $\Delta = n - 1$ và $\chi = 2$.
+Cận này đạt được ở đồ thị đầy đủ $K_n$, có $\Delta = n - 1$ và $\chi = n$. Với nhiều đồ thị nó rất xa giá trị thật: một hình sao có $n - 1$ lá có $\Delta = n - 1$ và $\chi = 2$.
 
 ## Thứ tự có ảnh hưởng
 
-Thuật toán tham lam có thể làm tốt hoặc làm tệ trên cùng một đồ thị, như @fig:greedy-order cho thấy.
+Kết quả của thuật toán tham lam phụ thuộc vào thứ tự, như @fig:greedy-order cho thấy.
 
 ::: figure fig:greedy-order {fig=d1-greedy-order width=1.0}
 Đồ thị vương miện trên tám đỉnh: $a_i$ được nối với $b_j$ khi $i \ne j$. Các số nhỏ màu xám cho thứ tự của các đỉnh. (a) Theo thứ tự $a_1, b_1, a_2, b_2, \dots$ mỗi cặp $a_i, b_i$ nhận một màu mới, và thuật toán tham lam dùng 4 màu. (b) Theo thứ tự $a_1, \dots, a_4, b_1, \dots, b_4$ thuật toán tham lam dùng 2 màu.
@@ -71,8 +69,6 @@ Thuật toán tham lam có thể làm tốt hoặc làm tệ trên cùng một �
 Đồ thị vương miện trên $2m$ đỉnh có các đỉnh $a_1, \dots, a_m$ và $b_1, \dots, b_m$, và một cạnh $a_i b_j$ với mỗi $i \ne j$. Nó là đồ thị hai phía, nên sắc số của nó là 2. Theo thứ tự $a_1, b_1, a_2, b_2, \dots, a_m, b_m$ thuật toán tham lam cho $a_i$ và $b_i$ màu $i$. Để thấy điều này, giả sử nó đúng với các cặp đứng trước $i$. Khi đó $a_i$ thấy các màu $1, \dots, i - 1$ trên $b_1, \dots, b_{i-1}$, nên nó nhận màu $i$, và $b_i$ thấy cùng các màu đó trên $a_1, \dots, a_{i-1}$ và cũng nhận màu $i$. Vậy thuật toán tham lam dùng $m$ màu trong khi 2 màu là đủ.
 :::
 
-Một thứ tự tệ có thể làm thuật toán tham lam dùng nhiều màu hơn mức cần rất nhiều, nhưng luôn có một thứ tự tốt.
-
 ::: proposition prop:col-good-order (Có một thứ tự tốt)
 Mỗi đồ thị $G$ có một thứ tự các đỉnh mà với nó @alg:greedy-coloring dùng đúng $\chi(G)$ màu.
 :::
@@ -81,11 +77,11 @@ Mỗi đồ thị $G$ có một thứ tự các đỉnh mà với nó @alg:greed
 Cho $k = \chi(G)$ và cố định một cách tô màu $c$ bằng $k$ màu. Sắp xếp các đỉnh sao cho mọi đỉnh có màu 1 theo $c$ đứng đầu, rồi tới mọi đỉnh có màu 2, và cứ thế. Ta chứng minh rằng thuật toán tham lam cho mỗi đỉnh $v$ một màu không vượt quá $c(v)$. Giả sử điều này đúng với mọi đỉnh đứng trước $v$, và cho $c(v) = j$. Các đỉnh kề của $v$ được tô trước $v$ có màu theo $c$ nhỏ hơn $j$, vì lớp của $v$ là một tập độc lập. Theo giả thiết, thuật toán tham lam đã cho chúng các màu trong $\{1, \dots, j - 1\}$. Vậy nhiều nhất $j - 1$ màu bị chặn đối với $v$, và màu trống nhỏ nhất không vượt quá $j$. Do đó thuật toán tham lam dùng nhiều nhất $k$ màu, và nó không thể dùng ít hơn, vì $k = \chi(G)$.
 :::
 
-Chứng minh này không giúp được gì trong thực tế, vì nó bắt đầu từ một cách tô màu tốt nhất. Chưa biết phương pháp nhanh nào tìm được sắc số của mọi đồ thị, và Chương 16 gọi tên lớp các bài toán khó như vậy. Điều ta có thể làm là thử các thứ tự thường cho kết quả tốt.
+Chứng minh này không giúp được gì trong thực tế, vì nó bắt đầu từ một cách tô màu tốt nhất, và chưa biết phương pháp nhanh nào tìm được sắc số của mọi đồ thị. Ta chỉ có thể thử các thứ tự thường cho kết quả tốt.
 
 ## Thứ tự Welsh-Powell
 
-Một đỉnh có bậc lớn khó tô nếu tô muộn, khi nhiều đỉnh kề của nó đã có màu. Năm 1967 D. Welsh và M. Powell đề xuất tô các đỉnh theo thứ tự bậc giảm dần [@welsh1967].
+Một đỉnh có bậc lớn khó tô nếu tô muộn, khi nhiều đỉnh kề của nó có màu. D. Welsh và M. Powell [@welsh1967] đề xuất tô các đỉnh theo thứ tự bậc giảm dần.
 
 ```go file=examples/D1/coloring/coloring.go region=welshpowell
 order := make([]int, g.N())
@@ -108,10 +104,10 @@ màu. Vậy $\chi(G)$ không vượt quá số này.
 Khi $v_i$ được tô, tập $U$ ở bước 2 có nhiều nhất $\deg(v_i)$ phần tử, và cũng có nhiều nhất $i - 1$ phần tử, vì chỉ có $i - 1$ đỉnh đứng trước $v_i$. Vậy $c(v_i) \le \min(\deg(v_i), i - 1) + 1$, và đó là số hạng ứng với $i$ trong @eq:col-welsh-powell.
 :::
 
-Cận này không bao giờ tệ hơn $\Delta(G) + 1$, và nó tốt hơn khi ít đỉnh có bậc lớn. Một hình sao có $n - 1$ lá cho $\max(\min(n, 1), \min(2, 2), \dots) = 2$. Với bánh xe $W_5$ các bậc là $5, 3, 3, 3, 3, 3$, các số hạng là $1, 2, 3, 4, 4, 4$, và cận là 4, bằng $\chi(W_5)$. @exr:col-random-orders thử nhiều thứ tự ngẫu nhiên.
+Cận này không bao giờ tệ hơn $\Delta(G) + 1$, và nó tốt hơn khi ít đỉnh có bậc lớn. Với bánh xe $W_5$ các bậc là $5, 3, 3, 3, 3, 3$, các số hạng là $1, 2, 3, 4, 4, 4$, và cận là 4, bằng $\chi(W_5)$. @exr:col-random-orders thử nhiều thứ tự ngẫu nhiên.
 
 ::: pitfall pit:col-greedy-optimal (Thuật toán tham lam cho một cận trên, không cho đáp số)
-Số màu mà thuật toán tham lam dùng là một cận trên của $\chi(G)$, và không hơn. Khi thuật toán tham lam theo một thứ tự nào đó dùng 5 màu, không suy ra được $\chi(G) = 5$. Để chứng minh $\chi(G) \ge 5$ bạn cần một lập luận riêng, chẳng hạn một clique cỡ 5.
+Khi thuật toán tham lam dùng 5 màu, không suy ra được $\chi(G) = 5$: thuật toán tham lam chỉ cho một cận trên. Để chứng minh $\chi(G) \ge 5$ bạn cần một lập luận riêng, chẳng hạn một clique cỡ 5.
 :::
 
 ::: check chk:col-greedy

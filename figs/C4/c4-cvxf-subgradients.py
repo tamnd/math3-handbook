@@ -31,7 +31,7 @@ ALT = ("Two panels. (a) The V-shaped graph of |x| with five thin lines through t
 @figure("c4-cvxf-subgradients", size=(FULL, 2.0), panels=2, alt=ALT)
 def subgradients(a, b):
     a.view(-2.2, 2.4, -1.3, 2.3)
-    a.axes(-2, 2, -1.2, 2.0, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[1])
+    a.axes(-2, 2, -1.2, 2.0, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[1], halo=("0",))
     for g in G:
         a.line((0, 0), (1, g), color="muted", width=0.5)
     a.curve([(-2, 2), (0, 0), (2, 2)])

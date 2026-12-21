@@ -5472,3 +5472,49 @@
     vi: [quan hệ trội]
   home: A8/08-symmetric-group/03-symr-dominance
   prerequisites: [integer-partition, partial-order]
+- id: algebraic-integer
+  term:
+    en: algebraic integer
+    vi: số nguyên đại số
+  forms:
+    en: [algebraic integers]
+    vi: [các số nguyên đại số]
+  home: A8/07-burnside-paqb/02-bpq-integers
+  prerequisites: [algebraic-number, monic-polynomial, module]
+  mathlib: IsIntegral
+- id: burnside-pq-theorem
+  term:
+    en: Burnside's $p^a q^b$ theorem
+    vi: định lý $p^a q^b$ của Burnside
+  forms:
+    en: [Burnside's theorem, $p^a q^b$ theorem]
+    vi: [định lý Burnside về nhóm cấp $p^a q^b$]
+  home: A8/07-burnside-paqb/05-bpq-milestone
+  prerequisites: [solvable-group, sylow-subgroup, irreducible-character, algebraic-integer]
+- id: frobenius-group
+  term:
+    en: Frobenius group
+    vi: nhóm Frobenius
+  forms:
+    en: [Frobenius groups]
+    vi: [các nhóm Frobenius]
+  home: A8/07-burnside-paqb/06-bpq-frobenius
+  prerequisites: [subgroup, conjugate-element, normal-subgroup]
+- id: frobenius-complement
+  term:
+    en: Frobenius complement
+    vi: phần bù Frobenius
+  forms:
+    en: [Frobenius complements]
+    vi: [các phần bù Frobenius]
+  home: A8/07-burnside-paqb/06-bpq-frobenius
+  prerequisites: [frobenius-group, subgroup]
+- id: frobenius-kernel
+  term:
+    en: Frobenius kernel
+    vi: hạt nhân Frobenius
+  forms:
+    en: [Frobenius kernels]
+    vi: [các hạt nhân Frobenius]
+  home: A8/07-burnside-paqb/06-bpq-frobenius
+  prerequisites: [frobenius-group, normal-subgroup, induced-character]

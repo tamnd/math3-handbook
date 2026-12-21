@@ -1,0 +1,4 @@
+# The labels of figs/C4/c4-sgd-adaptive.py in Vietnamese.
+"$\\text{SGD}$": "$\\text{SGD}$"
+"$\\text{AdaGrad}$": "$\\text{AdaGrad}$"
+"$\\text{Adam}$": "$\\text{Adam}$"

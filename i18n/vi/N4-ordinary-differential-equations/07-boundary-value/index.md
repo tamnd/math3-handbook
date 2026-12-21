@@ -1,20 +1,20 @@
 ---
 title: "Bài toán biên và hàm Green"
 source: content/N4-ordinary-differential-equations/07-boundary-value/index.md
-source_hash: "459ac196"
+source_hash: "c2bb2da6"
 translator: agent
 reviewed_by: ""
 ---
 
-Một khẩu pháo bắn từ một điểm cố định và phải trúng một mục tiêu ở một khoảng cách cho trước. Người pháo thủ biết viên đạn xuất phát từ đâu nhưng không biết góc bắn, và tìm góc bắn bằng cách thử: bắn, xem viên đạn rơi ở đâu, rồi chỉnh lại. @fig:bvp-opening làm điều tương tự cho một phương trình vi phân. Mỗi đường cong xuất phát từ cùng một điểm với một hệ số góc khác nhau, và hai trong số các hệ số góc đó trúng điểm đích. Bài toán cố định nghiệm tại hai điểm, chứ không cố định giá trị và hệ số góc của nó tại một điểm, và nó có hai nghiệm.
+Một pháo thủ biết viên đạn xuất phát từ đâu nhưng không biết góc bắn sẽ tìm góc bắn tới mục tiêu bằng cách thử: bắn, xem viên đạn rơi ở đâu, rồi chỉnh lại. @fig:bvp-opening làm điều tương tự cho một phương trình vi phân. Mỗi đường cong xuất phát từ cùng một điểm với một hệ số góc khác nhau, và hai trong số các hệ số góc đó trúng điểm đích. Bài toán cố định nghiệm tại hai điểm, và nó có hai nghiệm.
 
 ::: figure fig:bvp-opening {fig=n4-bvp-opening width=1.0}
 Phương pháp bắn cho $y'' = \frac32 y^2$ trên $[0, 1]$ với $y(0) = 4$ và $y(1) = 1$. Mỗi đường cong xám là nghiệm của bài toán giá trị ban đầu với $y(0) = 4$ và một hệ số góc $y'(0) = m$. Các hệ số góc $m = -44$, $-40$ và $-4$ kết thúc phía trên đích, và các hệ số góc $-30$, $-20$ và $-12$ kết thúc phía dưới đích. Hệ số góc $m = -8$ cho nghiệm $4/(1 + t)^2$ (nét liền), và hệ số góc $m = -35.86$ cho một nghiệm thứ hai (nét đứt) giảm xuống $-10.69$ trước khi tăng lên tới đích.
 :::
 
-Chương này xét các phương trình cấp hai với một điều kiện tại mỗi đầu của một khoảng $[a, b]$. Những bài toán như vậy đến từ các trạng thái dừng: nhiệt độ trong một thanh, hình dạng của một sợi dây hay một dây cáp chịu tải, các mode của một sợi dây dao động. Với một bài toán giá trị ban đầu, Chương 3 cho một nghiệm trên một khoảng nhỏ, và Chương 5 cho một nghiệm trên toàn bộ khoảng với các phương trình tuyến tính. Với một bài toán có hai đầu, không phát biểu nào trong hai phát biểu đó đúng: có thể không có nghiệm, có một nghiệm hoặc nhiều nghiệm, và câu trả lời phụ thuộc vào độ dài của khoảng.
+Chương này xét các phương trình cấp hai với một điều kiện tại mỗi đầu của một khoảng $[a, b]$. Những bài toán như vậy đến từ các trạng thái dừng: nhiệt độ trong một thanh, hình dạng của một sợi dây hay một dây cáp chịu tải, các mode của một sợi dây dao động. Khác với một bài toán giá trị ban đầu, một bài toán như vậy có thể không có nghiệm, có một nghiệm hoặc nhiều nghiệm, và câu trả lời phụ thuộc vào độ dài của khoảng.
 
-Với các phương trình tuyến tính, câu trả lời là một định lý luân phiên: bài toán có đúng một nghiệm với mọi dữ kiện khi bài toán thuần nhất chỉ có nghiệm không. Khi đó nghiệm là một tích phân của vế phải với một nhân, hàm Green, là đáp ứng của hệ với một nguồn đơn vị tại một điểm. Một nguyên lý cực đại cho dấu của nhân này và các cận cho nghiệm. Các giá trị của một tham số mà với chúng bài toán thuần nhất có nghiệm khác không là các trị riêng, và các hàm riêng $\sin n\pi t$ của chúng dẫn tới chuỗi Fourier. Với các phương trình phi tuyến, hàm Green biến bài toán thành một bài toán điểm bất động, bài toán này có một nghiệm trên các khoảng ngắn. Hai phương pháp số khép lại chương: phương pháp bắn, như trong @fig:bvp-opening, và sai phân hữu hạn, phương pháp cho một hệ tuyến tính ba đường chéo.
+Với các phương trình tuyến tính, bài toán có đúng một nghiệm với mọi dữ kiện khi bài toán thuần nhất chỉ có nghiệm không, và khi đó nghiệm là một tích phân với một nhân, hàm Green. Một nguyên lý cực đại cho dấu của nhân này, và bài toán trị riêng dẫn tới chuỗi Fourier. Với các phương trình phi tuyến, hàm Green cho một bài toán điểm bất động. Phương pháp bắn và sai phân hữu hạn khép lại chương.
 
 ## Mục tiêu
 

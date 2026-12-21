@@ -56,6 +56,6 @@ def projection(c):
     c.angle(f(P), f(Y), (0, 0), r=12)
     c.right_angle(f(P), f(Y), (2, 3), s=5)
     c.point(f(Y), label="y", pos="right", color="accent")
-    c.point(f(P), label="P(y)", pos="right")
+    c.point(f(P), label="P(y)", pos=20, gap=8)
     c.point((0, 0), label="z", pos="below left")
     c.label((1.3, 1.2), "C", size="")

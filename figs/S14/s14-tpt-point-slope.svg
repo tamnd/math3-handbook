@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="151.91pt" height="195.59pt" viewBox="0 0 151.91 195.59">
 <!-- figure s14-tpt-point-slope from figs/S14/s14-tpt-point-slope.py, function point_slope; fig:tpt-point-slope -->
-<metadata id="m3-figure">{"name": "s14-tpt-point-slope", "source": "figs/S14/s14-tpt-point-slope.py", "function": "point_slope", "labels": ["fig:tpt-point-slope"], "sha256": "80f9b2283ac6b40c8455623bffff822066e0b51eef3d01ffa856dcfd92c2e4be", "alt": "A coordinate plane from -2 to 8 across and -4 to 10 up. A line rises through the point (2, 1) and a point labelled (x, y). A shaded right triangle between them has the horizontal side labelled x - 2 and the vertical side labelled y - 1."}</metadata>
+<metadata id="m3-figure">{"name": "s14-tpt-point-slope", "source": "figs/S14/s14-tpt-point-slope.py", "function": "point_slope", "labels": ["fig:tpt-point-slope"], "sha256": "c5870f65a623ead9eaeca42a86b5610893f10dd0ec67b97aa2b6f4a45ff175cc", "alt": "A coordinate plane from -2 to 8 across and -4 to 10 up. A line rises through the point (2, 1) and a point labelled (x, y). A shaded right triangle between them has the horizontal side labelled x - 2 and the vertical side labelled y - 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -162,13 +162,13 @@
 <use xlink:href="#glyph-0-4" x="121.088" y="94.156"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="36.864" y="118.293"/>
-<use xlink:href="#glyph-0-3" x="40.049" y="118.293"/>
-<use xlink:href="#glyph-0-6" x="44.21" y="118.293"/>
+<use xlink:href="#glyph-0-5" x="42.652" y="117.416"/>
+<use xlink:href="#glyph-0-3" x="45.837" y="117.416"/>
+<use xlink:href="#glyph-0-6" x="49.998" y="117.416"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="47.664" y="118.293"/>
-<use xlink:href="#glyph-0-7" x="51.824" y="118.293"/>
+<use xlink:href="#glyph-0-4" x="53.452" y="117.416"/>
+<use xlink:href="#glyph-0-7" x="57.612" y="117.416"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="78.51" y="53.368"/>

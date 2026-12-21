@@ -1,0 +1,11 @@
+key: karimi2016
+type: inproceedings
+authors: [Hamed Karimi, Julie Nutini, Mark Schmidt]
+title: Linear convergence of gradient and proximal-gradient methods under the Polyak-Łojasiewicz condition
+venue: "Machine Learning and Knowledge Discovery in Databases (ECML PKDD 2016), Lecture Notes in Computer Science 9851"
+publisher: Springer
+pages: 795-811
+year: 2016
+doi: 10.1007/978-3-319-46128-1_50
+open: false
+note: Compares the Polyak-Łojasiewicz inequality with other conditions that give linear rates without strong convexity, shows that it is among the weakest, and extends it to proximal gradient methods.

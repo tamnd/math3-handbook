@@ -18,6 +18,7 @@ def workshop(c):
     line(c, P, -2, 20, BOX, color="ink", label="2x + y = 20", at=1.5, pos="right")
     line(c, P, -1, 12, BOX, color="ink", label="x + y = 12", at=11.5, pos="above right")
     dot(c, P, (0, 0), label="0", pos="above right")
-    dot(c, P, (10, 0), label="300", pos="above left")
+    dot(c, P, (10, 0))
+    c.label(P((10, 0)), "300", pos="above left", size="small", gap=4.4, halo=True)   # two lines and the axis meet here
     dot(c, P, (8, 4), label="320", pos="left")
     dot(c, P, (0, 12), label="240", pos="above right")

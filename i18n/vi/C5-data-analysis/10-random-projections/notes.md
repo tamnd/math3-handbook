@@ -16,7 +16,7 @@ T. Sarlós áp dụng bổ đề cho toàn bộ các không gian con năm 2006, 
 
 ## Đi tiếp từ đây
 
-Chương về các phương pháp hàm nhân xấp xỉ một hàm nhân bằng các tích trong của các đặc trưng ngẫu nhiên. Tập C26 Đại số tuyến tính số ngẫu nhiên phát triển các bản phác thảo của @sec:jll-sketch: các phép nhúng nhanh và thưa, việc lấy mẫu các hàng, và các bản phác thảo cho xấp xỉ hạng thấp. Tập P3 Lý thuyết xác suất trình bày sự tập trung của độ đo, mà các cận đuôi của chương này là bước khởi đầu.
+Chương về các phương pháp hạch xấp xỉ một hạch bằng các tích trong của các đặc trưng ngẫu nhiên. Tập C26 Đại số tuyến tính số ngẫu nhiên phát triển các bản phác thảo của @sec:jll-sketch: các phép nhúng nhanh và thưa, việc lấy mẫu các hàng, và các bản phác thảo cho xấp xỉ hạng thấp. Tập P3 Lý thuyết xác suất trình bày sự tập trung của độ đo, mà các cận đuôi của chương này là bước khởi đầu.
 
 ## Sách khác
 

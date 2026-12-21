@@ -1,7 +1,7 @@
 ---
 title: Vì sao cần tính điều kiện
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/01-cond-opening.md
-source_hash: "013da71c"
+source_hash: "209433ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,15 +24,9 @@ C1 đã phát biểu quy tắc này cho hàm một biến (@def:flp-condition-nu
 
 ## Kế hoạch của cuốn sách
 
-Cuốn sách có năm phần.
+Cuốn sách có năm phần. Chương 1 và 2 bàn về tính điều kiện và làm tròn, Chương 3 đến 5 về các phép phân tích, Chương 6 và 7 về trị riêng, Chương 8 và 9 về ma trận thưa và phép lặp cổ điển, Chương 10 đến 13 về phương pháp không gian con Krylov.
 
-1. Tính điều kiện và làm tròn (Chương 1 và 2): chuẩn và số điều kiện, và phân tích sai số của các phép toán cơ bản của đại số tuyến tính trong dấu phẩy động.
-2. Các phép phân tích (Chương 3 đến 5): LU và Cholesky với chọn trụ và ước lượng số điều kiện, QR và bình phương tối thiểu, và việc tính phân tích giá trị kỳ dị.
-3. Trị riêng (Chương 6 và 7): lý thuyết nhiễu của trị riêng và không gian con bất biến, và thuật toán QR với phép dịch.
-4. Ma trận thưa và phép lặp cổ điển (Chương 8 và 9): các phương pháp trực tiếp giữ lại các số không, và các phương pháp Jacobi, Gauss-Seidel và SOR với lý thuyết của Young.
-5. Phương pháp không gian con Krylov (Chương 10 đến 13): Arnoldi và Lanczos, GMRES, gradient liên hợp và tiền điều kiện.
-
-Cột mốc của cuốn sách nằm ở Chương 12. C1 đã chứng minh rằng gradient liên hợp giảm sai số trong chuẩn năng lượng ít nhất với hệ số $2\sigma^k$ sau $k$ bước, với $\sigma = (\sqrt\kappa - 1)/(\sqrt\kappa + 1)$. Chương 12 giải chính xác bài toán đứng sau cận này: trong mọi đa thức $p$ bậc $k$ với $p(0) = 1$, đa thức nào nhỏ nhất trên một khoảng $[a, b]$ với $0 < a$? Đáp số là một đa thức Chebyshev được chia tỉ lệ, và nó cho cận của C1 với hằng số tốt nhất. Số điều kiện $\kappa = b/a$ của chương này là con số điều khiển nó.
+Cột mốc của cuốn sách nằm ở Chương 12. C1 đã chứng minh rằng gradient liên hợp giảm sai số trong chuẩn năng lượng ít nhất với hệ số $2\sigma^k$ sau $k$ bước, với $\sigma = (\sqrt\kappa - 1)/(\sqrt\kappa + 1)$. Chương 12 tìm đa thức $p$ bậc $k$ với $p(0) = 1$ nhỏ nhất trên một khoảng $[a, b]$ với $0 < a$. Đó là một đa thức Chebyshev được chia tỉ lệ, và nó cho cận của C1 với hằng số tốt nhất, được điều khiển bởi số điều kiện $\kappa = b/a$ của chương này.
 
 ::: check chk:cond-opening
 1. Tìm $\kappa_\infty(A)$ với $\delta = 1$, và giải $Ax = b$ với $b = (2, 3)$ và $b = (2, 4)$.

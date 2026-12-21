@@ -1,7 +1,7 @@
 ---
 title: Chuẩn và tính điều kiện
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/index.md
-source_hash: "61908e68"
+source_hash: "240f9252"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Lấy ma trận có các hàng $(1, 1)$ và $(1, 1 + 10^{-10})$. Hai hàng của
 Các đường thẳng $x_1 + x_2 = 2$ và $x_1 + 1.2 x_2 = 2.2$ cắt nhau tại $(1, 1)$. Khi vế phải của đường thứ hai đổi từ $2.2$ thành $2.4$ (nét đứt), giao điểm dời tới $(0, 2)$. Ở đây $\delta = 0.2$ và $\kappa_\infty(A) = (2 + \delta)^2/\delta = 24.2$. Với $\delta = 10^{-10}$, không thể phân biệt hai đường thẳng trong hình, và $\kappa_\infty(A) \approx 4 \cdot 10^{10}$.
 :::
 
-Ở đây không có thuật toán nào đáng trách. Chính bài toán phóng đại các thay đổi của dữ liệu, và số điều kiện $\kappa(A) = \lVert A \rVert \, \lVert A^{-1} \rVert$ đo mức phóng đại đó. Chương này làm cho phép đo ấy chính xác. Nó cần các chuẩn của vectơ và của ma trận với nhiều dạng hơn những gì A1 và A2 đã dùng, nên nó bắt đầu với chúng. Sau đó nó tìm số điều kiện của các bài toán cơ bản của đại số tuyến tính. Nó chứng minh rằng $1/\kappa(A)$ là khoảng cách tương đối từ $A$ tới ma trận suy biến gần nhất. Tiếp theo nó đo các thay đổi theo từng phần tử, điều dẫn tới số điều kiện Skeel và phép co giãn các hàng. Mục cuối vẽ số điều kiện của hai họ ma trận nổi tiếng.
+Ở đây không có thuật toán nào đáng trách. Chính bài toán phóng đại các thay đổi của dữ liệu, và số điều kiện $\kappa(A) = \lVert A \rVert \, \lVert A^{-1} \rVert$ đo mức phóng đại đó. Chương này làm cho phép đo ấy chính xác. Nó cần các chuẩn của vectơ và của ma trận với nhiều dạng hơn những gì A1 và A2 đã dùng, nên nó bắt đầu với chúng.
 
 Các chương trình nằm trong `examples/C3/mat/` và `examples/C3/norms/`, và mỗi hình được vẽ bởi một chương trình trong `figs/C3/`, chương trình này kiểm tra các số liệu của hình.
 

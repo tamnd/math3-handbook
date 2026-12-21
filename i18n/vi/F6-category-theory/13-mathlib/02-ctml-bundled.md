@@ -1,7 +1,7 @@
 ---
 title: Phạm trù đóng gói
 source: content/F6-category-theory/13-mathlib/02-ctml-bundled.md
-source_hash: "39fe8d27"
+source_hash: "1d43c665"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Cùng khuôn mẫu đó cho các phạm trù của Chương 1 và 2.
 | `ModuleCat R` | môđun trên một vành `R` | `hom' : M →ₗ[R] N` |
 | `TopCat` | không gian tôpô | `hom' : C(X, Y)` |
 
-Vậy các nhóm abel lập thành phạm trù `AddCommGrpCat`, các vành lập thành `RingCat` và các không gian lập thành `TopCat`, với các ánh xạ liên tục `C(X, Y)` làm đồng cấu của không gian. Đây là ba sự kiện đọc ra từ trường `hom`.
+Vậy các nhóm abel lập thành phạm trù `AddCommGrpCat`, các vành lập thành `RingCat` và các không gian lập thành `TopCat`, với các ánh xạ liên tục `C(X, Y)` làm đồng cấu của không gian. Đây là ba sự kiện đọc ra từ trường `hom'`.
 
 ```lean
 example (G H : GrpCat) (f : G ⟶ H) : G →* H := f.hom

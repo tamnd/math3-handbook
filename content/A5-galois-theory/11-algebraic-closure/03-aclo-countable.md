@@ -2,7 +2,7 @@
 title: Countable algebraic numbers and Liouville's theorem
 ---
 
-Is every complex number algebraic? Cantor answered in 1874 by counting: the algebraic numbers can be listed, and the real numbers cannot. Thirty years earlier Liouville had found explicit numbers that are not algebraic, by showing that fractions approach them too fast. This section gives both arguments.
+Is every complex number algebraic? Cantor answered in 1874 by counting: the algebraic numbers can be listed, and the real numbers cannot. Thirty years earlier Liouville had found explicit numbers that are not algebraic. This section gives both arguments.
 
 ## Counting the algebraic numbers
 
@@ -10,7 +10,7 @@ Is every complex number algebraic? Cantor answered in 1874 by counting: the alge
 A complex number is a **transcendental number** when it is not algebraic over $\mathbb{Q}$, that is, when it is a root of no nonzero polynomial with rational coefficients.
 :::
 
-This is the case $K = \mathbb{Q}$, $L = \mathbb{C}$ of a [[transcendental-element|transcendental element]] (@def:fext-algebraic). The complex transcendental numbers form the set $\mathbb{C} \setminus \overline{\mathbb{Q}}$.
+This is the case $K = \mathbb{Q}$, $L = \mathbb{C}$ of a [[transcendental-element|transcendental element]] (@def:fext-algebraic).
 
 ::: proposition prop:aclo-countable (The algebraic numbers are countable)
 The field $\overline{\mathbb{Q}}$ is countable. So the set of real transcendental numbers is uncountable, and in particular it is not empty.
@@ -22,7 +22,7 @@ Clearing denominators, every algebraic number is a root of a nonzero polynomial 
 The set $\mathbb{R}$ is uncountable (@ex:card-reals-uncountable), and it is the union of $\mathbb{R} \cap \overline{\mathbb{Q}}$ and the real transcendental numbers. If both were countable, then $\mathbb{R}$ would be countable. So the real transcendental numbers form an uncountable set.
 :::
 
-The proof is a proof of existence. It does not name a single transcendental number. It can be made into a construction. The height of an integer polynomial is the largest absolute value of a coefficient. List the real algebraic numbers by the heights of their polynomials, and then build a real number that differs from the $k$-th number in the $k$-th decimal digit, as in Cantor's diagonal argument (@thm:cantor-diagonal). The list is effective, by the following algorithm.
+The proof names no transcendental number, but it can be made into a construction. The height of an integer polynomial is the largest absolute value of a coefficient. List the real algebraic numbers by the heights of their polynomials and build a real number that differs from the $k$-th number in the $k$-th decimal digit, as in Cantor's diagonal argument (@thm:cantor-diagonal). The following algorithm makes the list.
 
 ::: algorithm alg:aclo-enumerate (List the real algebraic numbers)
 1. for $h = 1, 2, 3, \dots$:
@@ -84,7 +84,7 @@ func AlgebraicPoints(d, h int) []float64 {
 }
 ```
 
-The counts grow fast. The polynomials of degree at most 2 with coefficients in $\{-1, 0, 1\}$ have 7 distinct real roots, $0$, $\pm 1$, $\pm\varphi$ and $\pm 1/\varphi$ with $\varphi = (1 + \sqrt 5)/2$. With degree at most 3 and coefficients in $\{-2, \dots, 2\}$ there are 187, the points of @fig:aclo-opening.
+With degree at most 3 and coefficients in $\{-2, \dots, 2\}$ there are 187 real roots, the points of @fig:aclo-opening.
 
 @fig:aclo-diagonal runs the diagonal construction on the first eight numbers of the list between 0 and 1.
 
@@ -94,7 +94,7 @@ The first eight algebraic numbers between 0 and 1 in the order of @alg:aclo-enum
 
 ## Liouville's theorem
 
-An irrational number $\alpha$ can be approximated by fractions $p/q$ as closely as we like. The question is how close a fraction with denominator $q$ can come. For $\sqrt 2$ the answer is "not closer than about $0.34/q^2$, and provably not closer than $0.26/q^2$". The reason is algebraic: $p^2 - 2q^2$ is a nonzero integer, so it is at least 1 in absolute value.
+An irrational number $\alpha$ can be approximated by fractions $p/q$ as closely as we like. The question is how close a fraction with denominator $q$ can come. For $\sqrt 2$ the answer comes from algebra: $p^2 - 2q^2$ is a nonzero integer, so it is at least 1 in absolute value.
 
 ::: example ex:aclo-sqrt2 (How well fractions approach the square root of 2)
 Let $p/q$ be a fraction with $|\sqrt 2 - p/q| < 1$. Then
@@ -120,7 +120,7 @@ $$ \frac{1}{q^d} \leq |f(p/q)| = |f(p/q) - f(\alpha)| = |f'(\xi)|\,\Big|\frac pq
 So $|\alpha - p/q| \geq 1/(Mq^d) \geq c/q^d$.
 :::
 
-For $\alpha = \sqrt 2$ the proof uses $f = x^2 - 2$ and $M = 2(\sqrt 2 + 1)$, so $c = 1/(2\sqrt 2 + 2) \approx 0.207$. The direct argument of @ex:aclo-sqrt2 gives the better constant $0.261$. The theorem does not try to find the best constant. What matters is the exponent $d$.
+For $\alpha = \sqrt 2$ the proof gives $c = 1/(2\sqrt 2 + 2) \approx 0.207$, while @ex:aclo-sqrt2 gives $0.261$. What matters is the exponent $d$, not the constant.
 
 ## Liouville numbers
 
@@ -147,7 +147,7 @@ $$ 0 < L - \frac{p_n}{q_n} < 2 \cdot 10^{-(n+1)!} = \frac{2}{q_n^{\,n+1}} . $$
 Given $m$, take $n \geq m$. Since $q_n \geq 10$, we get $2/q_n^{n+1} < 1/q_n^n \leq 1/q_n^m$. So $L$ is a Liouville number, and it is transcendental by @cor:aclo-liouville-transcendental.
 :::
 
-The size of the error is easy to read off. The number $q_n^d\,|L - p_n/q_n|$ is about $10^{d \cdot n! - (n+1)!}$. For $n = 3$ the exponents are $-12$, $-6$ and $0$ for $d = 2, 3, 4$. So $q_3^3|L - p_3/q_3| \approx 10^{-6}$, and as $n$ grows, $q_n^3|L - p_n/q_n|$ tends to 0. So it falls below the constant $c$ of any cubic irrational. For each $d$ the exponent tends to $-\infty$ as $n$ grows, which is why no degree $d$ is possible (@fig:aclo-liouville).
+The number $q_n^d\,|L - p_n/q_n|$ is about $10^{d \cdot n! - (n+1)!}$. For $n = 3$ the exponents are $-12$, $-6$ and $0$ for $d = 2, 3, 4$. For each $d$ the exponent tends to $-\infty$ as $n$ grows, which is why no degree $d$ is possible (@fig:aclo-liouville).
 
 ::: algorithm alg:aclo-liouville (Partial sums of Liouville's number and their errors)
 1. $q \gets 10^{n!}$, and $p \gets \sum_{k=1}^{n} 10^{n! - k!}$, so that $p/q = \sum_{k=1}^{n} 10^{-k!}$
@@ -187,7 +187,7 @@ Liouville's theorem gives a test that proves transcendence for few numbers. The 
 
 ## The numbers e and pi
 
-Hermite proved in 1873 that $e$ is transcendental [@hermite1873], and Lindemann proved in 1882 that $\pi$ is [@lindemann1882]. Both proofs use integrals of polynomials times $e^{-x}$. We state the results without proof. S16 used the second to show that the circle cannot be squared (@thm:cns-lindemann).
+Hermite proved in 1873 that $e$ is transcendental [@hermite1873], and Lindemann proved in 1882 that $\pi$ is [@lindemann1882]. We state the results without proof. S16 used the second to show that the circle cannot be squared (@thm:cns-lindemann).
 
 ::: proposition prop:aclo-hermite-lindemann (Hermite and Lindemann) {lean="none: the proofs of Hermite and Lindemann are quoted for their consequences, and they need analysis beyond this volume"}
 The numbers $e$ and $\pi$ are transcendental. More generally, if $\alpha \neq 0$ is algebraic, then $e^\alpha$ is transcendental.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="262.58pt" height="161.58pt" viewBox="0 0 262.58 161.58">
 <!-- figure s20-gsq-two-answers from figs/S20/s20-gsq-two-answers.py, function two_answers; fig:gsq-two-answers -->
-<metadata id="m3-figure">{"name": "s20-gsq-two-answers", "source": "figs/S20/s20-gsq-two-answers.py", "function": "two_answers", "labels": ["fig:gsq-two-answers"], "sha256": "8f60a6bff14f817c0be84fd5c40e3601a503af51d32f6bfb4498a22a04938ca1", "alt": "Axes with n from 0 to 4 and values from minus 60 to 60. Filled dots at 2, 6, 18 and 54 rise. Hollow dots at 2, minus 6, 18 and minus 54 jump above and below the axis. At n equal to 1 and 3 the two kinds of dots are at the same place."}</metadata>
+<metadata id="m3-figure">{"name": "s20-gsq-two-answers", "source": "figs/S20/s20-gsq-two-answers.py", "function": "two_answers", "labels": ["fig:gsq-two-answers"], "sha256": "db4a990a72187756cfda02e7f17f6de2d1e0026b090bc691fa0f5c07f99504e9", "alt": "Axes with n from 0 to 4 and values from minus 60 to 60. Filled dots at 2, 6, 18 and 54 rise. Hollow dots at 2, minus 6, 18 and minus 54 jump above and below the axis. At n equal to 1 and 3 the two kinds of dots are at the same place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -148,20 +148,20 @@
 <use xlink:href="#glyph-2-12" x="199.782" y="26.989"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="160.766" y="139.234"/>
-<use xlink:href="#glyph-2-5" x="165.917" y="139.234"/>
-<use xlink:href="#glyph-2-3" x="169.614" y="139.234"/>
+<use xlink:href="#glyph-2-4" x="157.769" y="139.234"/>
+<use xlink:href="#glyph-2-5" x="162.92" y="139.234"/>
+<use xlink:href="#glyph-2-3" x="166.617" y="139.234"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-9" x="175.512" y="139.234"/>
-<use xlink:href="#glyph-2-10" x="178.342" y="139.234"/>
+<use xlink:href="#glyph-2-9" x="172.515" y="139.234"/>
+<use xlink:href="#glyph-2-10" x="175.345" y="139.234"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-11" x="183.573" y="139.234"/>
+<use xlink:href="#glyph-2-11" x="180.576" y="139.234"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="190.934" y="139.234"/>
-<use xlink:href="#glyph-2-2" x="196.085" y="139.234"/>
-<use xlink:href="#glyph-2-12" x="199.782" y="139.234"/>
+<use xlink:href="#glyph-2-4" x="187.937" y="139.234"/>
+<use xlink:href="#glyph-2-2" x="193.088" y="139.234"/>
+<use xlink:href="#glyph-2-12" x="196.785" y="139.234"/>
 </g>
 </svg>

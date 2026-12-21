@@ -1,12 +1,12 @@
 ---
 title: Định lý luân phiên
 source: content/N4-ordinary-differential-equations/07-boundary-value/02-bvp-alternative.md
-source_hash: "0846fd7a"
+source_hash: "c811f4ab"
 translator: agent
 reviewed_by: ""
 ---
 
-Mục trước đã đưa một bài toán biên tuyến tính về một hệ tuyến tính $2 \times 2$. Một hệ tuyến tính vuông có đúng một nghiệm với mỗi vế phải khi hệ thuần nhất của nó chỉ có nghiệm không. Nếu không, nó không có nghiệm với một số vế phải và có nhiều nghiệm với các vế phải còn lại. Mục này chuyển phát biểu đó sang bài toán biên.
+Mục trước đã đưa một bài toán biên tuyến tính về một hệ tuyến tính $2 \times 2$. Một hệ tuyến tính vuông có đúng một nghiệm với mỗi vế phải khi hệ thuần nhất của nó chỉ có nghiệm không. Mục này chuyển phát biểu đó sang bài toán biên.
 
 ## Định lý
 
@@ -34,9 +34,9 @@ Nếu bài toán thuần nhất có một nghiệm $z \ne 0$, thì $\det M = 0$,
 ::: lean thm:bvp-alternative
 :::
 
-Hai trường hợp này là **định lý luân phiên Fredholm cho bài toán biên**. Cái tên đến từ phương trình tích phân, nơi Fredholm đã chứng minh cùng phát biểu đó cho $f - \lambda K f = g$ với một toán tử tích phân $K$, như trong N3, Chương 10. Mục tiếp theo chỉ ra rằng một bài toán biên ở trường hợp thứ nhất tương đương với một phương trình tích phân như vậy.
+Hai trường hợp này là **định lý luân phiên Fredholm cho bài toán biên**. Fredholm đã chứng minh cùng phát biểu đó cho các phương trình tích phân $f - \lambda K f = g$, như trong N3, Chương 10.
 
-Định lý đưa câu hỏi về sự tồn tại về một câu hỏi về bài toán thuần nhất. Với @ex:bvp-three-cases khi $b = \pi$, bài toán thuần nhất có nghiệm $\sin t$, điều này giải thích trường hợp thứ hai và thứ ba ở đó. Số chiều của không gian các nghiệm thuần nhất phụ thuộc vào các điều kiện.
+Số chiều của không gian các nghiệm thuần nhất phụ thuộc vào các điều kiện.
 
 ::: proposition prop:bvp-kernel-dimension (Điều kiện tách cho một hạt nhân có số chiều không quá một)
 Nếu các điều kiện là tách, các nghiệm của bài toán thuần nhất tạo thành một không gian vectơ có số chiều $0$ hoặc $1$.
@@ -78,7 +78,7 @@ Với $g = \cos t$, tích phân $\int_0^\pi \cos t \sin t \, dt$ bằng $0$, nê
 Với $g = 1$, tích phân $\int_0^\pi \sin t \, dt = 2$ khác $0$, nên không có nghiệm. Các nghiệm của phương trình với $y(0) = 0$ là $1 - \cos t + c \sin t$, và tất cả chúng kết thúc tại $y(\pi) = 2$.
 :::
 
-@fig:bvp-alternative cho thấy hai trường hợp. Lực không đổi đẩy sợi dây về một phía tại mọi điểm, và điều kiện tại đầu mút $\pi$ không thể được thỏa. Theo ngôn ngữ của Chương 2, lực $\cos t$ có tần số riêng của sợi dây, như trong hiện tượng cộng hưởng của @prop:lsys-resonance. Nhưng trên $[0, \pi]$ nó trực giao với $\sin t$, và thừa số tăng $t$ trong $\frac{t}{2} \sin t$ không lộ ra tại hai đầu.
+@fig:bvp-alternative cho thấy hai trường hợp. Theo ngôn ngữ của Chương 2, lực $\cos t$ có tần số riêng của sợi dây, như trong hiện tượng cộng hưởng của @prop:lsys-resonance. Nhưng trên $[0, \pi]$ nó trực giao với $\sin t$, và thừa số tăng $t$ trong $\frac{t}{2} \sin t$ không lộ ra tại hai đầu.
 
 ::: figure fig:bvp-alternative {fig=n4-bvp-alternative width=1.0}
 Bài toán $y'' + y = g$ trên $[0, \pi]$ với $y(0) = y(\pi) = 0$. (a) Với $g = \cos t$ có vô số nghiệm $\frac{t}{2} \sin t + c \sin t$, được vẽ với một vài giá trị $c$. (b) Với $g = 1$, mọi nghiệm của phương trình với $y(0) = 0$ có dạng $1 - \cos t + c \sin t$, và tất cả chúng kết thúc tại $y(\pi) = 2$, nên không nghiệm nào tới được điểm rỗng $(\pi, 0)$.

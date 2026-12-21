@@ -1,7 +1,7 @@
 ---
 title: Tính dương và nguyên lý cực đại
 source: content/N4-ordinary-differential-equations/07-boundary-value/04-bvp-maximum.md
-source_hash: "8c489975"
+source_hash: "619c5ef9"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $$ w'' + p w' = (y'' + p y') + \varepsilon (z'' + p z') > 0 , $$
 trong khi $w'' + p w' = w''(t_1) \le 0$. Mâu thuẫn này chứng tỏ $y(d) = M$ với mỗi $d$.
 :::
 
-Định lý này là **nguyên lý cực đại mạnh**. Nó không cần điều kiện nhỏ nào: $p$ có thể là một hàm liên tục bất kỳ. Áp dụng cho $-y$, định lý nói rằng một nghiệm của $y'' + p y' \le 0$ không có cực tiểu bên trong trừ khi nó là hằng. Có thể thêm một số hạng $q y$ với $q \le 0$. Cho $y'' + p y' + q y \ge 0$ với $q \le 0$, và cho $y$ có một giá trị lớn nhất dương tại một điểm bên trong. Trên khoảng quanh điểm đó nơi $y > 0$, ta có $y'' + p y' \ge -q y \ge 0$, và định lý làm cho $y$ là hằng tại đó và sau đó trên toàn bộ $[a, b]$. Với $q > 0$ phát biểu sai: $y = \sin t$ là nghiệm của $y'' + y = 0$ trên $[0, \pi]$ và có cực đại $1$ tại $\frac{\pi}{2}$ (@exr:bvp-maximum-q).
+Định lý này là **nguyên lý cực đại mạnh**. Áp dụng cho $-y$, định lý nói rằng một nghiệm của $y'' + p y' \le 0$ không có cực tiểu bên trong trừ khi nó là hằng. Định lý không mở rộng được cho một số hạng $q y$ với $q > 0$: $y = \sin t$ là nghiệm của $y'' + y = 0$ trên $[0, \pi]$ và có cực đại $1$ tại $\frac{\pi}{2}$ (@exr:bvp-maximum-q).
 
 ## Dấu của hàm Green
 
@@ -48,7 +48,7 @@ Với phần thứ nhất, đặt $e = v - w$, nên $-e'' + q e \le 0$ và $e \l
 Nếu $y$ là nghiệm của bài toán thuần nhất, phần thứ nhất với $(v, w) = (y, 0)$ và với $(v, w) = (0, y)$ cho $y = 0$. Vậy @thm:bvp-alternative cho đúng một nghiệm, và @thm:bvp-green cho hàm Green. Nếu $g \ge 0$, phần thứ nhất với $(v, w) = (0, y)$ cho $y \ge 0$, đó là phần thứ ba. Giả sử $G(t_0, s_0) < 0$ tại một điểm nào đó của hình vuông. Khi đó $G(t_0, s) < 0$ với $s$ trong một khoảng $J$ quanh $s_0$ do tính liên tục. Cho $g \ge 0$ là một hàm liên tục dương trên một khoảng nhỏ hơn nằm trong $J$ và bằng $0$ bên ngoài $J$. Khi đó $y(t_0) = \int_J G(t_0, s) g(s) \, ds < 0$, trái với phần thứ ba. Vậy $G \ge 0$.
 :::
 
-Một hàm $v$ với $-v'' + q v \le g$ và $v \le 0$ tại cả hai đầu là một nghiệm dưới, và một hàm $w$ với $-w'' + q w \ge g$ và $w \ge 0$ tại hai đầu là một nghiệm trên. Phần thứ nhất của mệnh đề cho $v \le y \le w$ với nghiệm $y$. Ta có được các cận cho $y$ mà không phải giải gì cả.
+Một hàm $v$ với $-v'' + q v \le g$ và $v \le 0$ tại cả hai đầu là một nghiệm dưới, và một hàm $w$ với $-w'' + q w \ge g$ và $w \ge 0$ tại hai đầu là một nghiệm trên. Phần thứ nhất của mệnh đề cho $v \le y \le w$ với nghiệm $y$.
 
 ::: example ex:bvp-sub-super (Các cận cho thanh)
 Với $-u'' = 1$ trên $[0, 1]$ với $u(0) = u(1) = 0$, hàm $v = 0.09 \sin \pi t$ có $-v'' = 0.09 \pi^2 \sin \pi t \le 0.89 < 1$ và $v = 0$ tại hai đầu, nên nó là một nghiệm dưới. Hàm $w = 0.6 \big( t (1 - t) + 0.1 \big)$ có $-w'' = 1.2 \ge 1$ và $w = 0.06 \ge 0$ tại hai đầu, nên nó là một nghiệm trên. Do đó

@@ -1,0 +1,12 @@
+key: kurdyka1998
+type: article
+authors: [Krzysztof Kurdyka]
+title: On gradients of functions definable in o-minimal structures
+journal: Annales de l'Institut Fourier
+volume: 48
+number: 3
+year: 1998
+pages: 769-783
+doi: 10.5802/aif.1638
+open: true
+note: Extends the inequality of Łojasiewicz to functions definable in an o-minimal structure, in the form ‖∇(ψ ∘ (f - f(a)))‖ ≥ 1 with a concave function ψ, and proves that the bounded gradient curves of such functions have finite length.

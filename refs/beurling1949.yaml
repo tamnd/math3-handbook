@@ -1,0 +1,11 @@
+key: beurling1949
+type: article
+authors: [Arne Beurling]
+title: On two problems concerning linear transformations in Hilbert space
+journal: Acta Mathematica
+volume: 81
+year: 1949
+pages: 239-255
+doi: 10.1007/BF02395019
+open: false
+note: Describes the closed subspaces of the Hardy space of the disc that the multiplication by z maps into themselves, as the multiples of inner functions, and studies the shift operator on them.

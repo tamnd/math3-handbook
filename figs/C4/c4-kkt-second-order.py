@@ -50,7 +50,7 @@ ALT = ("Hyperbolas around the saddle point (0, -1): the level curves of f, with 
 @figure("c4-kkt-second-order", size=(WIDE, 2.9), alt=ALT)
 def second_order(c):
     c.view(X0, X1 + 0.6, Y0, Y1)
-    c.axes(X0, X1, Y0, Y1 - 0.1, xlabel="x", ylabel="y", xticks=[-1, 1], yticks=[-1, 1])
+    c.axes(X0, X1, Y0, Y1 - 0.4, xlabel="x", ylabel="y", xticks=[-1, 1], yticks=[-1, 1])
     c.segment((-2.0, -3.0), (2.2, 1.2), color="muted", width=0.4, dash="dashed")
     c.segment((2.0, -3.0), (-2.2, 1.2), color="muted", width=0.4, dash="dashed")
     for cv in LEVELS:
@@ -62,5 +62,5 @@ def second_order(c):
     c.label((X1, -1 + math.sqrt(2.5 + X1 * X1)), "f = 1.5", pos="right", size="footnotesize")
     c.label((math.sqrt(1 + 1.4 ** 2), 0.4), "f = -2", pos="right", size="footnotesize")
     c.label((1.55, 2.4), "y = x^2", pos="left", size="footnotesize", color="accent")
-    c.point((0, -1), label="(0, -1)", pos="below right")
+    c.point((0, -1), label="(0, -1)", pos="right", size="footnotesize", gap=6)
     c.point((0, 0), color="accent")

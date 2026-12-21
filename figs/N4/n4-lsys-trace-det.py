@@ -69,7 +69,7 @@ def mini(c, A, at):
         t1 = 8.0 / float(min(abs(np.linalg.eigvals(B))))
     c.rounded_rect(box[0], box[2], box[1], box[3], 0.05, color="light", width=style.GRID, fill="white")
     for p in starts:
-        pts = linear_orbit(M, p, 0.0, t1, 1500)
+        pts = linear_orbit(M, p, 0.0, t1, 400)
         if rev:
             pts = pts[::-1]
         mapped = [(at[0] + RX * x, at[1] + RY * y) for x, y in pts]

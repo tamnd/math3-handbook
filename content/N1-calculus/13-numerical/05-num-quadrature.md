@@ -19,6 +19,10 @@ and $\ln 2 = 0.69315$. Both are too large, and @fig:num-trapezoid shows the reas
 The trapezoidal rule for $\int_1^2 dx/x$. (a) $T_2 = 17/24$. (b) $T_4 = 1171/1680$. The chords lie above the convex graph, so both sums are larger than $\ln 2$. (c) The weight $w(t) = (t - c)(t - d)/2$ of @lem:num-trapezoid-panel on one panel $[c, d]$: it is 0 at the ends and negative between them.
 :::
 
+The **midpoint rule** uses the value of $f$ at the midpoint of each panel instead of the values at its two ends,
+$$ M_n(f) = h \sum_{k=1}^n f\bigl(a + (k - \tfrac12) h\bigr) , $$
+and @exr:num-midpoint shows that for a convex $f$ it lies below the integral, while $T_n$ lies above it.
+
 The error of one panel has an exact formula.
 
 ::: lemma lem:num-trapezoid-panel (The error on one panel)

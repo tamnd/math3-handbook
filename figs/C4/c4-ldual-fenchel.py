@@ -36,7 +36,7 @@ ALT = ("Axes x and t. An upward parabola f through the origin, and below it a do
 @figure("c4-ldual-fenchel", size=(WIDE, 2.8), aspect="auto", alt=ALT)
 def fenchel(c):
     c.view(X0 - 0.3, X1 + 0.7, -T - 0.4, T + 0.6)
-    c.axes(X0, X1, -T, T, xlabel="x", ylabel="t", xticks=[1, 3], yticks=[-4, -2, 2, 4])
+    c.axes(X0, X1, -T, T, xlabel="x", ylabel="t", xticks=[1, 3], yticks=[-4, -2, 2, 4], halo=("x1",))
     c.function(lambda x: 2 * x - 1, X0, X1, n=2, ymax=T, color="muted", width=0.7, dash="dashed")
     c.function(lambda x: 2 * x - 4, X0, X1, n=2, ymax=T, color="muted", width=0.7, dash="dashed")
     c.function(f, X0, X1, ymax=T)
