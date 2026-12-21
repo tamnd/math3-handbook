@@ -12,7 +12,7 @@ $$ t_M(n) = \max \{ t_M(w) : w \in \Sigma^*, \ |w| = n \} . $$
 
 The time complexity is a worst case. Succ of @prop:turm-binary-successor adds $1$ to a number in binary. It takes $2n + 2$ steps on each word of length $n$ other than $1^n$, and $2n + 3$ on $1^n$, also for $n = 0$, so $t_{\mathrm{Succ}}(n) = 2n + 3$. The machine Pal of @prop:turm-palindromes takes $(n + 1)(n + 2)/2 + 1$ steps on each palindrome of length $n$ and fewer on other words, so this is $t_{\mathrm{Pal}}(n)$. `TestWorst` checks both for $n \le 10$.
 
-A number $x$ has length $x$ in unary and $\ell(x)$ in binary. The multiplication program of @sec:rgm-computable takes about $7xy$ steps, quadratic in unary but exponential in binary, since $x \ge 2^{\ell(x) - 1}$. From now on numbers are in binary.
+A number $x$ has length $x$ in unary and $\ell(x)$ in binary, so the $7xy$ steps of the multiplication program of @sec:rgm-computable are exponential in binary. From now on numbers are in binary.
 
 ::: algorithm alg:pnp-steps (Counting steps)
 Input: a Turing machine $M$ and a length $n$.
@@ -21,7 +21,7 @@ Input: a Turing machine $M$ and a length $n$.
 2. Return the largest count, which is $t_M(n)$.
 :::
 
-@fig:pnp-steps plots three machines for the palindromes on $0^n$, $n \le 64$. Pal has one tape, Pal2 of @sec:turm-variants has two and takes $3n + 4$ steps, and the third simulates Pal2 on one tape (@thm:turm-multitape). At $n = 64$ the counts are $2146$, $196$ and $26\,467$.
+@fig:pnp-steps plots three machines for the palindromes on $0^n$, $n \le 64$. Pal has one tape, Pal2 of @sec:turm-variants has two and takes $3n + 4$ steps, and the third simulates Pal2 on one tape (@thm:turm-multitape).
 
 ::: figure fig:pnp-steps {fig=f5-pnp-steps width=1.0}
 The steps of three machines for the palindromes on $0^n$, $n = 1, 2, 4, \dots, 64$, on logarithmic axes, with the dashed lines $n$ and $n^2$. Pal2 with two tapes follows a line of slope $1$. Pal and the one-tape simulation of Pal2 follow lines of slope $2$.

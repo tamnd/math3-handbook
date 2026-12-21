@@ -23,8 +23,6 @@ The square cannot be removed in general: Pal2 takes $3n + 4$ steps, and by @thm:
 
 ## Register programs
 
-With only $\mathrm{inc}$ and $\mathrm{dec}$, counting to $x$ takes $x$ steps, exponential in $\ell(x)$, so we use the arithmetic of @def:pnp-time.
-
 ::: theorem thm:pnp-register-cost (Register programs and machines)
 Inputs and outputs are numbers in binary, with no leading zeros and $0$ as the empty word, and $n$ is the length of the input.
 
@@ -37,7 +35,7 @@ Inputs and outputs are numbers in binary, with no leading zeros and $0$ as the e
 2. We follow @thm:turm-regm-simulates with the base $d = 2^b \ge |\Gamma|$ and the tape in the numbers $L$ and $R$ of @eq:turm-move-numbers. Multiplying by $d$ is $b$ instructions $\mathrm{add}(i, i, i)$, $\lfloor R / d \rfloor$ is $b$ instructions $\mathrm{half}$, and $R \bmod d = R \mathbin{\dot -} d \lfloor R / d \rfloor$. $P$ first moves the digits of its input into $R$ from the lowest, by $R := d R + i$ for the index $i$ of each, in $O(n)$ instructions. Then each step of $M$ costs at most $c$ instructions. The cells that are not blank lie in at most $n + t$ cells, so each instruction is charged at most $1 + 3b(n + t + 2)$.
 :::
 
-So a set is in P exactly when a register program decides it with logarithmic cost bounded by a polynomial in $n$. Part 2 gives the program, and part 1 with @thm:pnp-multitape gives one tape in time $O((n + C)^4)$.
+So by both parts and @thm:pnp-multitape, a set is in P exactly when a register program decides it with logarithmic cost bounded by a polynomial in $n$.
 
 ## Unit cost
 
@@ -55,13 +53,13 @@ After $r$ passes through lines $3$ to $5$, of three instructions each, $R_1 = n 
 
 Since $\ell(n) \le 3n + 4$, no polynomial in the unit cost bounds the time of a Turing machine, unlike the logarithmic cost of @thm:pnp-register-cost.
 
-On the input $10$, `Run` gives Square the unit cost $34$ and the logarithmic cost $4188$, with $1025$ digits of output (@fig:pnp-unit-cost). Without $\mathrm{mul}$ the two costs are polynomially related (@exr:pnp-unit-add).
+On the input $10$, `Run` gives Square the unit cost $34$ and the logarithmic cost $4188$, with $1025$ digits of output (@fig:pnp-unit-cost).
 
 ::: figure fig:pnp-unit-cost {fig=f5-pnp-unit-cost width=1.0}
 Square on the inputs $n = 0, \dots, 10$, on a logarithmic scale. The unit cost $3n + 4$ grows slowly, while the length $2^n + 1$ of the output and the logarithmic cost double with each $n$.
 :::
 
-The **Cobham-Edmonds thesis** says that the problems that can be solved in practice are those in P [@cobham1965; @edmonds1965]. Like the Church-Turing thesis (@def:murec-church-turing) it cannot be proved, and $n^{100}$ steps are polynomial but too many.
+The **Cobham-Edmonds thesis** says that the problems that can be solved in practice are those in P [@cobham1965; @edmonds1965]. Like the Church-Turing thesis (@def:murec-church-turing) it cannot be proved.
 
 ::: check chk:pnp-invariance
 1. A machine with three tapes runs in time $5n^2 + n$. What exponent does @thm:pnp-multitape give for one tape?
