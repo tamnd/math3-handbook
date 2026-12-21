@@ -1,7 +1,7 @@
 ---
 title: Tổng của các biến độc lập
 source: content/P1-probability/07-joint-distributions/04-jd-sums.md
-source_hash: "f9a64e3c"
+source_hash: "6a89f410"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Với hai con xúc xắc cân đối, $p * p (k)$ đếm các ô trên đường
 
 ## Tổng của các biến Poisson
 
-Các cuộc gọi đến từ hai nguồn độc lập với số cuộc gọi có phân phối Poisson, trung bình 2 và 1 cuộc mỗi phút. Tổng số cuộc gọi có phân phối Poisson với trung bình 3. Chương 5 để điều này lại thành @exr:dl-poisson-sum, và bây giờ ta chứng minh nó.
+Chương 5 để định lý tiếp theo lại thành @exr:dl-poisson-sum, và bây giờ ta chứng minh nó.
 
 ::: theorem thm:jd-poisson-sum (Tổng của các biến Poisson độc lập)
 Cho $X \sim \operatorname{Poisson}(\lambda)$ và $Y \sim \operatorname{Poisson}(\mu)$ độc lập. Khi đó $X + Y \sim \operatorname{Poisson}(\lambda + \mu)$. Tổng quát hơn, nếu $X_1, \ldots, X_n$ độc lập và $X_i \sim \operatorname{Poisson}(\lambda_i)$ thì $X_1 + \cdots + X_n \sim \operatorname{Poisson}(\lambda_1 + \cdots + \lambda_n)$.

@@ -32,7 +32,7 @@ For two fair dice, $p * p (k)$ counts the cells on the diagonal $x + y = k$, div
 
 ## Sums of Poisson variables
 
-Calls arrive from two independent sources with Poisson counts, on average 2 and 1 per minute. The total count is Poisson with the mean 3. Chapter 5 left this as @exr:dl-poisson-sum, and now we prove it.
+Chapter 5 left the next theorem as @exr:dl-poisson-sum, and now we prove it.
 
 ::: theorem thm:jd-poisson-sum (Sums of independent Poisson variables)
 Let $X \sim \operatorname{Poisson}(\lambda)$ and $Y \sim \operatorname{Poisson}(\mu)$ be independent. Then $X + Y \sim \operatorname{Poisson}(\lambda + \mu)$. More generally, if $X_1, \ldots, X_n$ are independent and $X_i \sim \operatorname{Poisson}(\lambda_i)$, then $X_1 + \cdots + X_n \sim \operatorname{Poisson}(\lambda_1 + \cdots + \lambda_n)$.

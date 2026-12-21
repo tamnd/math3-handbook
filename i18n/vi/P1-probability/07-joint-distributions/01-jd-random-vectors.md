@@ -1,12 +1,12 @@
 ---
 title: Vectơ ngẫu nhiên và hàm phân phối đồng thời
 source: content/P1-probability/07-joint-distributions/01-jd-random-vectors.md
-source_hash: "755a59d4"
+source_hash: "3ba67120"
 translator: agent
 reviewed_by: ""
 ---
 
-Một phi tiêu cắm vào tấm bảng. Gọi $X$ là tọa độ ngang và $Y$ là tọa độ dọc của nó, cả hai đều đo từ tâm. Câu hỏi “phi tiêu có trúng hồng tâm bán kính $r$ không?” là biến cố $\{X^2 + Y^2 \le r^2\}$. Để trả lời, phân phối của $X$ và phân phối của $Y$ là chưa đủ. Ta cần biết mỗi miền của mặt phẳng có khả năng chứa cặp $(X, Y)$ đến mức nào. Mục này biến cặp đó thành một đối tượng duy nhất, với một phân phối duy nhất.
+Một phi tiêu cắm vào tấm bảng. Gọi $X$ là tọa độ ngang và $Y$ là tọa độ dọc của nó, cả hai đều đo từ tâm. Câu hỏi “phi tiêu có trúng hồng tâm bán kính $r$ không?” là biến cố $\{X^2 + Y^2 \le r^2\}$. Để trả lời, phân phối của $X$ và phân phối của $Y$ là chưa đủ. Ta cần biết mỗi miền của mặt phẳng có khả năng chứa cặp $(X, Y)$ đến mức nào.
 
 ## Vectơ ngẫu nhiên
 
@@ -15,8 +15,6 @@ Cho $X_1, \ldots, X_n$ là các biến ngẫu nhiên trên cùng một không gi
 $$ \omega \mapsto \big(X_1(\omega), \ldots, X_n(\omega)\big) $$
 từ $\Omega$ vào $\mathbb{R}^n$ là một **vectơ ngẫu nhiên**. Ta viết nó là $(X_1, \ldots, X_n)$, và với $n = 2$ ta viết $(X, Y)$ và gọi nó là một cặp ngẫu nhiên.
 :::
-
-Các ví dụ khác là các số trên hai con xúc xắc, hoặc chiều cao và cân nặng của một người. Các biến phải sống trên cùng một không gian xác suất, để mỗi kết cục $\omega$ cho đúng một điểm của $\mathbb{R}^n$.
 
 Các biến cố về một biến ngẫu nhiên là các tập $\{X \in B\}$ với $B$ là các tập Borel của đường thẳng. Với một cặp, ta cần các tập Borel của mặt phẳng. Các hình chữ nhật $(a, b] \times (c, d]$ đóng vai trò của các khoảng: σ-đại số $\mathcal{B}(\mathbb{R}^2)$ các tập Borel của mặt phẳng là σ-đại số nhỏ nhất gồm các tập con của $\mathbb{R}^2$ chứa mọi hình chữ nhật. Mỗi tập mở của mặt phẳng là một hợp đếm được của các hình chữ nhật có đỉnh hữu tỉ, nên các tập mở, tập đóng, hình tròn, tam giác và nửa mặt phẳng đều là tập Borel. Cùng cách xây dựng đó với các hình hộp cho $\mathcal{B}(\mathbb{R}^n)$.
 
@@ -73,7 +71,7 @@ $$ F(b, d) = \mathbb{P}(a < X \le b, c < Y \le d) + F(a, d) + F(b, c) - F(a, c) 
 
 Phần 1 là điều mới so với trường hợp một biến: tính đơn điệu theo từng biến là chưa đủ. Lấy $F(x, y) = 1$ khi $x + y \ge 0$ và $F(x, y) = 0$ trong trường hợp còn lại. Hàm $F$ này không giảm theo từng biến và có các giới hạn 0 và 1. Nhưng với hình vuông $(-1, 1] \times (-1, 1]$, phần 1 sẽ cho $F(1, 1) - F(-1, 1) - F(1, -1) + F(-1, -1) = 1 - 1 - 1 + 0 = -1$. Vậy $F$ này không phải là hàm phân phối đồng thời của bất kỳ vectơ ngẫu nhiên nào.
 
-Như với một biến, hàm phân phối đồng thời xác định phân phối đồng thời. Họ các hình chữ nhật đóng với phép giao và sinh ra $\mathcal{B}(\mathbb{R}^2)$, nên tính duy nhất của độ đo mà ta đã dùng cho @thm:rv-uniqueness áp dụng được. N6 chứng minh điều này.
+Như với một biến, hàm phân phối đồng thời xác định phân phối đồng thời. Họ các hình chữ nhật đóng với phép giao và sinh ra $\mathcal{B}(\mathbb{R}^2)$, nên tính duy nhất của độ đo mà ta đã dùng cho @thm:rv-uniqueness áp dụng được.
 
 ::: theorem thm:jd-joint-cdf-determines (Hàm phân phối đồng thời xác định phân phối đồng thời)
 Nếu hai vectơ ngẫu nhiên $(X, Y)$ và $(X', Y')$ có cùng hàm phân phối đồng thời thì $\mathbb{P}((X, Y) \in B) = \mathbb{P}((X', Y') \in B)$ với mọi tập Borel $B \subseteq \mathbb{R}^2$. (Chứng minh trong N6.)
