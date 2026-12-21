@@ -1,12 +1,12 @@
 ---
 title: "Phép biến đổi phủ và tác động nhóm"
 source: content/G5-algebraic-topology/04-covering-spaces/04-covr-deck.md
-source_hash: "b8ef2e4a"
+source_hash: "7bfaf06f"
 translator: agent
 reviewed_by: ""
 ---
 
-Các phép tịnh tiến $x \mapsto x + n$ của đường thẳng dời mỗi thớ của $p \colon \mathbb{R} \to S^1$ dọc theo chính nó và giao hoán với $p$. Chúng tạo thành một nhóm, và nhóm này là $\pi_1(S^1)$. Mục này nghiên cứu những phép đối xứng như vậy, rồi chỉ ra rằng một nhóm tác động tốt lên một không gian đơn liên là nhóm cơ bản của không gian quỹ đạo.
+Mục này nghiên cứu các phép đối xứng của một không gian phủ, chẳng hạn các phép tịnh tiến của $\mathbb{R}$ trên $S^1$. Sau đó nó chỉ ra rằng một nhóm tác động tốt lên một không gian đơn liên là nhóm cơ bản của không gian quỹ đạo.
 
 ## Nhóm biến đổi phủ
 
@@ -51,7 +51,7 @@ $$ \varphi_g \varphi_h (\tilde{x}_0) = \varphi_g(\tilde{x}_0 \cdot [h]) = \varph
 Vậy $\varphi_g \varphi_h$ và $\varphi_{gh}$ trùng nhau tại $\tilde{x}_0$, và chúng bằng nhau. Ánh xạ là toàn ánh: một phép biến đổi phủ $\varphi$ ánh xạ $\tilde{x}_0$ tới một $\tilde{x}_0 \cdot [g]$ nào đó, và khi đó $[g] \in N(H)$ và $\varphi = \varphi_g$. Hạt nhân của nó là tập các $[g]$ với $\tilde{x}_0 \cdot [g] = \tilde{x}_0$, tập này là $H$ theo @prop:covr-injective. Đẳng cấu @eq:covr-deck-group suy ra từ định lý đẳng cấu thứ nhất (@thm:hom-first-isomorphism). Nếu $H$ chuẩn tắc, thì $N(H)$ là toàn bộ nhóm, và nếu $\tilde{X}$ đơn liên, thì $H$ tầm thường.
 :::
 
-Nhóm cơ bản tác động lên thớ từ bên phải, còn nhóm biến đổi phủ tác động từ bên trái. Đẳng cấu của định lý biến tác động này thành tác động kia: $\varphi_g(\tilde{x}_0) = \tilde{x}_0 \cdot [g]$. Mục 4.6 chỉ ra rằng hình số tám có một không gian phủ $3$ lá với nhóm biến đổi phủ tầm thường, nên không gian phủ đó không chuẩn tắc.
+Nhóm cơ bản tác động lên thớ từ bên phải, còn nhóm biến đổi phủ tác động từ bên trái. Đẳng cấu của định lý biến tác động này thành tác động kia: $\varphi_g(\tilde{x}_0) = \tilde{x}_0 \cdot [g]$.
 
 ## Tác động phủ
 
@@ -61,7 +61,7 @@ Bây giờ ta bắt đầu từ một nhóm $G$ tác động lên một không g
 Cho một nhóm $G$ tác động lên một không gian $Y$ bằng các phép đồng phôi. Tác động là một **tác động phủ** khi mỗi điểm $y \in Y$ có một lân cận mở $V$ sao cho các tập $g V$, $g \in G$, đôi một rời nhau.
 :::
 
-Vì $g V \cap h V = g (V \cap g^{-1} h V)$, chỉ cần $V \cap g V$ rỗng với mỗi $g \ne 1$. Một tác động phủ là tự do: $g y = y$ buộc $g = 1$. Một số sách gọi là tác động gián đoạn chặt chẽ, nhưng tên này còn có những nghĩa khác, và Mathlib dùng nó cho một điều kiện khác.
+Vì $g V \cap h V = g (V \cap g^{-1} h V)$, chỉ cần $V \cap g V$ rỗng với mỗi $g \ne 1$. Một tác động phủ là tự do: $g y = y$ buộc $g = 1$. Một số sách gọi là tác động gián đoạn chặt chẽ, nhưng tên này còn có những nghĩa khác.
 
 ::: lemma lem:covr-finite-free (Tác động tự do của các nhóm hữu hạn)
 Một tác động tự do của một nhóm hữu hạn $G$ lên một không gian Hausdorff $Y$ là một tác động phủ.
@@ -125,10 +125,10 @@ Tác động @eq:covr-lens-action là một tác động phủ, và $\pi_1(L(m, 
 Cho $k \cdot (z_1, z_2) = (z_1, z_2)$. Một trong hai số $z_1$ và $z_2$ khác $0$. Nếu $z_1 \ne 0$, thì $\zeta^k = 1$, nên $m$ chia hết $k$. Nếu $z_2 \ne 0$, thì $\zeta^{k r} = 1$, nên $m$ chia hết $k r$, và vì $r$ nguyên tố cùng nhau với $m$, $m$ chia hết $k$. Vậy tác động là tự do. Nhóm hữu hạn và $S^3$ là Hausdorff, nên tác động là một tác động phủ (@lem:covr-finite-free). Mặt cầu $S^3$ đơn liên và liên thông đường địa phương, và @thm:covr-orbit cho $\pi_1(L(m, r)) \cong \mathbb{Z}/m$.
 :::
 
-Các không gian thấu kính $L(m, r)$ với $m$ cố định có cùng nhóm cơ bản, nhưng chúng không nhất thiết đồng phôi. Năm 1935 Reidemeister chỉ ra rằng $L(m, r)$ và $L(m, r')$ tương đương đúng khi $r' \equiv \pm r^{\pm 1} \pmod m$ [@reidemeister1935]. Ông chứng minh điều này cho một quan hệ tương đương theo các ô, và các công trình về sau mở rộng nó cho các phép đồng phôi. Chẳng hạn $L(7, 1)$ và $L(7, 2)$ tương đương đồng luân nhưng không đồng phôi.
+Các không gian thấu kính $L(m, r)$ với $m$ cố định có cùng nhóm cơ bản, nhưng chúng không nhất thiết đồng phôi. Chẳng hạn $L(7, 1)$ và $L(7, 2)$ tương đương đồng luân nhưng không đồng phôi [@reidemeister1935].
 
 ::: check chk:covr-deck
 1. Hãy tìm phép biến đổi phủ $\varphi_g$ của mặt phẳng trên mặt xuyến ứng với lớp $g = (2, -1)$ trong $\pi_1(T^2) \cong \mathbb{Z}^2$.
 2. Cho $G = \mathbb{Z}$ tác động lên $\mathbb{R}$ bởi $n \cdot x = 2^n x$. Đây có phải là một tác động phủ không? Còn cùng tác động đó trên $(0, \infty)$ thì sao?
-3. Vòng $t \mapsto (e^{2 \pi i t / m}, 0)$, đọc trong $L(m, r)$, cho phần tử nào của $\mathbb{Z}/m$ qua đẳng cấu của @prop:covr-lens?
+3. Phần tử nào của $\mathbb{Z}/m$ được cho bởi vòng $t \mapsto (e^{2 \pi i t / m}, 0)$, đọc trong $L(m, r)$, qua đẳng cấu của @prop:covr-lens?
 :::

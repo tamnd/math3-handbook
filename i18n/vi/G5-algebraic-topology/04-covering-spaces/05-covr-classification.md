@@ -1,12 +1,12 @@
 ---
 title: "Phủ phổ dụng và sự phân loại"
 source: content/G5-algebraic-topology/04-covering-spaces/05-covr-classification.md
-source_hash: "e642622c"
+source_hash: "ad788ede"
 translator: agent
 reviewed_by: ""
 ---
 
-Theo @prop:covr-isomorphic, một không gian phủ liên thông đường của $X$ được xác định bởi một nhóm con của $\pi_1(X, x_0)$. Mục này chỉ ra rằng mọi nhóm con đều xuất hiện. Bước chính là nhóm con $1$: một không gian phủ đơn liên. Ta dựng nó từ các lớp đường, dưới một điều kiện địa phương trên $X$.
+Mục này chỉ ra rằng mọi nhóm con của $\pi_1(X, x_0)$ đều thuộc về một không gian phủ. Bước chính là nhóm con $1$, một không gian phủ đơn liên, được dựng từ các lớp đường dưới một điều kiện địa phương trên $X$.
 
 ## Một điều kiện địa phương
 
@@ -36,8 +36,6 @@ Cố định $n$, và cho $r_n \colon W \to C_n$ là ánh xạ đồng nhất tr
 Mỗi lân cận $U$ của $0$ chứa một đĩa quanh $0$ với một bán kính $\varepsilon > 0$ nào đó. Đường tròn $C_n$ nằm trong đĩa bán kính $2/n$ quanh $0$, nên $U$ chứa $C_n$ với $n > 2 / \varepsilon$. Khi đó $f_n$ là một vòng trong $U$ tại $0$ không đồng luân không trong $W$. Vậy $W$ không nửa địa phương đơn liên tại $0$, và @lem:covr-slsc-necessary chỉ ra rằng nó không có không gian phủ đơn liên nào.
 :::
 
-Vậy bông tai không phải là một tổng nêm của đếm được đường tròn: gần $0$, một lân cận phải chứa mọi đường tròn trừ hữu hạn đường tròn.
-
 ## Phủ phổ dụng
 
 ::: theorem thm:covr-universal (Phủ phổ dụng)
@@ -45,13 +43,6 @@ Cho $X$ liên thông đường, liên thông đường địa phương và nửa
 :::
 
 ::: proof
-Chứng minh có bốn bước.
-
-1. Ta định nghĩa $\tilde{X}$ là một tập các lớp đường, với một ánh xạ $p$ lên $X$.
-2. Ta trang bị cho $\tilde{X}$ một tôpô bằng một cơ sở.
-3. Ta chỉ ra rằng $p$ là một ánh xạ phủ.
-4. Ta chỉ ra rằng $\tilde{X}$ đơn liên, duy nhất, và là một phủ của mỗi không gian phủ liên thông đường.
-
 *Tập hợp.* Cho $\tilde{X}$ là tập các lớp $[\gamma]$, rel $\partial I$, của các đường $\gamma$ trong $X$ bắt đầu tại $x_0$, và đặt $p[\gamma] = \gamma(1)$. Một đồng luân rel $\partial I$ không di chuyển điểm cuối của một đường, nên $p$ được định nghĩa tốt. Nó là toàn ánh, vì $X$ liên thông đường.
 
 *Một cơ sở của $X$.* Cho $\mathcal{U}$ là tập các tập mở liên thông đường $U \subseteq X$ sao cho mỗi vòng trong $U$ là đồng luân không trong $X$. Một tập con mở liên thông đường của một tập thuộc $\mathcal{U}$ thì thuộc $\mathcal{U}$. Cho $A$ mở và $x \in A$. Cho $U$ là một lân cận của $x$ như trong @def:covr-slsc. Vì $X$ liên thông đường địa phương, có một tập mở liên thông đường $V$ với $x \in V \subseteq U \cap A$. Mỗi vòng trong $V$ tại $x$ là đồng luân không trong $X$, và mỗi vòng trong $V$ tại mỗi điểm khác của $V$ cũng vậy, theo @thm:fgrp-basepoint với một đường trong $V$. Vậy $V \in \mathcal{U}$, và $\mathcal{U}$ là một cơ sở của tôpô của $X$.
@@ -90,11 +81,7 @@ Số lá của $X_H$ là chỉ số của $H$, và $X_H$ chuẩn tắc đúng kh
 :::
 
 ::: proof
-Các phần 2 và 3 suy ra từ phần 1 và @prop:covr-isomorphic, và các khẳng định cuối suy ra từ @prop:covr-sheets và @thm:covr-deck-group. Ta chứng minh phần 1 qua ba bước.
-
-1. Trong nhóm biến đổi phủ của phủ phổ dụng, ta lấy nhóm $D_H$ ứng với $H$, và ta chỉ ra rằng nó tác động bởi một tác động phủ.
-2. Ta chỉ ra rằng ánh xạ $p_H \colon \tilde{X} / D_H \to X$ là một ánh xạ phủ.
-3. Ta chỉ ra rằng một vòng nâng lên thành một vòng trong $\tilde{X} / D_H$ đúng khi lớp của nó nằm trong $H$.
+Các phần 2 và 3 suy ra từ phần 1 và @prop:covr-isomorphic, và các khẳng định cuối suy ra từ @prop:covr-sheets và @thm:covr-deck-group. Ta chứng minh phần 1.
 
 Cho $p \colon (\tilde{X}, \tilde{x}_0) \to (X, x_0)$ là phủ phổ dụng, và với $[g] \in \pi_1(X, x_0)$ cho $\varphi_g$ là phép biến đổi phủ với $\varphi_g(\tilde{x}_0) = \tilde{x}_0 \cdot [g]$, như trong @thm:covr-deck-group. Tập $D_H = \{ \varphi_h : [h] \in H \}$ là một nhóm các phép biến đổi phủ. Tác động của nó lên $\tilde{X}$ là một tác động phủ. Để thấy điều này, cho $U$ là một tập mở liên thông đường được phủ đều, và cho $V$ là một lá trên $U$. Các lá trên $U$ là các thành phần liên thông đường của $p^{-1}(U)$, và một phép biến đổi phủ $\varphi$ biến tập liên thông đường $V$ vào một trong số chúng, chẳng hạn $V'$. Vì $p \circ \varphi = p$, tập $\varphi(V)$ được biến lên $U$, và $p$ là đơn ánh trên $V'$, nên $\varphi(V) = V'$. Nếu $\varphi(V) = V$, thì với $v \in V$ các điểm $\varphi(v)$ và $v$ nằm trong $V$ và có cùng ảnh, nên $\varphi(v) = v$ và $\varphi = \mathrm{id}$. Vậy các lá $\varphi(V)$, $\varphi \in D_H$, đôi một rời nhau.
 
