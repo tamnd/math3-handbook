@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:rgl-coordinate
 1. Ở đây $a_j = 1$ và $r = y$, nên bước cập nhật là $S_{0.1}(0.3) = 0.2$.
 2. Bước cập nhật cần phần dư $r_j = r + x_j b_j$ không có cột $j$. Khi đó $x_j^{\mathsf T} r_j / n = x_j^{\mathsf T} r / n + a_j b_j$.
-3. Trên một lưới mịn, các nghiệm tại những trọng số liền kề nằm gần nhau, nên điểm khởi động ấm gần nghiệm mới và chỉ cần ít lượt quét. Trên một lưới thưa, điểm khởi đầu ở xa hơn.
+3. Trên một lưới mịn, các nghiệm tại những trọng số liền kề nằm gần nhau, nên điểm khởi động ấm gần nghiệm mới và chỉ cần ít lượt quét. Trên một lưới thô, điểm khởi đầu ở xa hơn.
 :::
 
 ::: answer chk:rgl-path
@@ -65,7 +65,7 @@ Cho $\tilde X$ và $\tilde y$ là ma trận và vectơ đã xếp chồng. Khi �
 :::
 
 ::: solution exr:rgl-equal-columns
-Phép khớp chỉ phụ thuộc vào $s = b_1 + b_2$. Với $s$ cố định, $b_1^2 + b_2^2$ nhỏ nhất tại $b_1 = b_2 = s/2$, nơi nó bằng $s^2/2$. Vậy $s$ cực tiểu hóa $\lVert y - xs \rVert^2 + \frac{\lambda}{2} s^2$, và điều này cho $s = x^{\mathsf T} y / (x^{\mathsf T} x + \lambda/2)$. Hồi quy ridge chia đều trọng số cho hai cột. Lasso có cùng phép khớp, nhưng mọi cách chia $s$ thành hai phần cùng dấu đều là điểm cực tiểu, nên nó không có lý do gì để giữ cả hai cột.
+Phép khớp chỉ phụ thuộc vào $s = b_1 + b_2$. Với $s$ cố định, $b_1^2 + b_2^2$ nhỏ nhất tại $b_1 = b_2 = s/2$, nơi nó bằng $s^2/2$. Vậy $s$ cực tiểu hóa $\lVert y - xs \rVert^2 + \frac{\lambda}{2} s^2$, và điều này cho $s = x^{\mathsf T} y / (x^{\mathsf T} x + \lambda/2)$. Hồi quy ridge chia đều hệ số cho hai cột. Lasso có cùng phép khớp, nhưng mọi cách chia $s$ thành hai phần cùng dấu đều là điểm cực tiểu, nên nó không có lý do gì để giữ cả hai cột.
 :::
 
 ::: solution exr:rgl-lambda-max
@@ -160,9 +160,9 @@ Vậy $\lVert \Delta \rVert \le 3\sqrt{k}\lambda/\kappa$, và khi đó $\frac1n 
 :::
 
 ::: solution exr:rgl-tibshirani
-1. Cho $\hat b$ là điểm cực tiểu của @eq:rgl-lasso, và cho $t = \lVert \hat b \rVert_1$. Với mỗi $b$ có $\lVert b \rVert_1 \le t$, $F(b) \ge F(\hat b)$ cho $\frac{1}{2n}\lVert y - Xb \rVert^2 \ge \frac{1}{2n}\lVert y - X\hat b \rVert^2 + \lambda(t - \lVert b \rVert_1) \ge \frac{1}{2n}\lVert y - X\hat b \rVert^2$. Vậy $\hat b$ giải bài toán có ràng buộc. Mọi nghiệm $b'$ của bài toán có ràng buộc cũng là điểm cực tiểu của @eq:rgl-lasso: $\lVert y - Xb' \rVert^2 \le \lVert y - X\hat b \rVert^2$ và $\lVert b' \rVert_1 \le t$ cho $F(b') \le F(\hat b)$. Vậy hai bài toán có cùng tập nghiệm. Ngược lại, cho $0 < t$ nhỏ hơn chuẩn 1 nhỏ nhất của một nghiệm bình phương tối thiểu, và cho $\hat b$ giải bài toán có ràng buộc. Ràng buộc là lồi và có một điểm trong, nên điều kiện KKT cho một nhân tử $\lambda \ge 0$ sao cho $\hat b$ cực tiểu hóa $\frac{1}{2n}\lVert y - Xb \rVert^2 + \lambda \lVert b \rVert_1$. Nếu $\lambda = 0$, thì $\hat b$ sẽ là một nghiệm bình phương tối thiểu với $\lVert \hat b \rVert_1 \le t$, điều này không thể xảy ra. Vậy $\lambda > 0$, và điều kiện bù cho $\lVert \hat b \rVert_1 = t$. Khi đó nửa đầu với $\lambda$ này cho thấy hai bài toán có cùng tập nghiệm.
+1. Cho $\hat b$ là điểm cực tiểu của @eq:rgl-lasso, và cho $t = \lVert \hat b \rVert_1$. Với mỗi $b$ có $\lVert b \rVert_1 \le t$, $F(b) \ge F(\hat b)$ cho $\frac{1}{2n}\lVert y - Xb \rVert^2 \ge \frac{1}{2n}\lVert y - X\hat b \rVert^2 + \lambda(t - \lVert b \rVert_1) \ge \frac{1}{2n}\lVert y - X\hat b \rVert^2$. Vậy $\hat b$ giải bài toán có ràng buộc. Mọi nghiệm $b'$ của bài toán có ràng buộc cũng là điểm cực tiểu của @eq:rgl-lasso: $\lVert y - Xb' \rVert^2 \le \lVert y - X\hat b \rVert^2$ và $\lVert b' \rVert_1 \le t$ cho $F(b') \le F(\hat b)$. Vậy hai bài toán có cùng tập nghiệm. Ngược lại, cho $0 < t$ nhỏ hơn chuẩn 1 nhỏ nhất của một nghiệm bình phương tối thiểu, và cho $\hat b$ giải bài toán có ràng buộc. Ràng buộc là lồi và có một điểm trong, nên điều kiện KKT cho một nhân tử $\lambda \ge 0$ sao cho $\hat b$ cực tiểu hóa $\frac{1}{2n}\lVert y - Xb \rVert^2 + \lambda \lVert b \rVert_1$. Nếu $\lambda = 0$, thì $\hat b$ sẽ là một nghiệm bình phương tối thiểu với $\lVert \hat b \rVert_1 \le t$, điều này không thể xảy ra. Vậy $\lambda > 0$, và điều kiện bù yếu cho $\lVert \hat b \rVert_1 = t$. Khi đó nửa đầu với $\lambda$ này cho thấy hai bài toán có cùng tập nghiệm.
 2. Với mỗi $s$, $s^{\mathsf T} b \le \lVert b \rVert_1$, với dấu bằng khi $s_j = \operatorname{sign} b_j$. Vậy $\lVert b \rVert_1 = \max_s s^{\mathsf T} b$. Bài toán cực tiểu hóa một hàm bậc hai lồi dưới $2^p$ ràng buộc tuyến tính.
-3. Theo @thm:rgl-orthonormal, $\lVert \hat\beta_\lambda \rVert_1 = \sum_j (\lvert z_j \rvert - \lambda)_+$. Hàm này liên tục và tuyến tính từng khúc theo $\lambda$, và nó giảm thực sự cho đến khi chạm 0. Cho trước $t$, sắp xếp $\lvert z_{(1)} \rvert \ge \dots \ge \lvert z_{(p)} \rvert$, đặt $z_{(p+1)} = 0$, và lấy $m$ nhỏ nhất với $\sum_{i \le m} (\lvert z_{(i)} \rvert - \lvert z_{(m+1)} \rvert) \ge t$. Khi đó $\lambda = \big( \sum_{i \le m} \lvert z_{(i)} \rvert - t \big)/m$.
+3. Theo @thm:rgl-orthonormal, $\lVert \hat\beta_\lambda \rVert_1 = \sum_j (\lvert z_j \rvert - \lambda)_+$. Hàm này liên tục và tuyến tính từng khúc theo $\lambda$, và nó giảm ngặt cho đến khi chạm 0. Cho trước $t$, sắp xếp $\lvert z_{(1)} \rvert \ge \dots \ge \lvert z_{(p)} \rvert$, đặt $z_{(p+1)} = 0$, và lấy $m$ nhỏ nhất với $\sum_{i \le m} (\lvert z_{(i)} \rvert - \lvert z_{(m+1)} \rvert) \ge t$. Khi đó $\lambda = \big( \sum_{i \le m} \lvert z_{(i)} \rvert - t \big)/m$.
 :::
 
 ::: solution exr:rgl-lars

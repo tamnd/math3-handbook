@@ -63,7 +63,7 @@ Hai số hạng cuối không phụ thuộc vào $b$. Vậy mỗi bài toán tro
 3. Với mỗi $j$, lựa chọn $b_j \ne 0$ tốn ít nhất $\frac{\lambda^2}{2}$, với chi phí nhỏ nhất tại $b_j = z_j$. Lựa chọn $b_j = 0$ tốn $\frac12 z_j^2$. Lựa chọn thứ nhất nhỏ hơn đúng khi $\lvert z_j \rvert > \lambda$.
 :::
 
-@fig:rgl-soft vẽ ba ánh xạ với $\lambda = 1$ cho lasso và ngưỡng cứng, và $\lambda = n$ cho hồi quy ridge. Ngưỡng mềm liên tục, nhưng nó dời mọi hệ số lớn về phía 0 một lượng $\lambda$, một độ chệch không mất đi. Ngưỡng hóa cứng giữ nguyên các hệ số lớn, nhưng nó nhảy tại $\pm\lambda$, nên một thay đổi nhỏ trong dữ liệu có thể thêm hoặc bỏ một biến. Hồi quy ridge không bao giờ cho 0. Số hạng phạt của phần 3 đếm số biến, và với $X$ tổng quát điểm cực tiểu của nó là tập con tốt nhất có kích thước do trọng số chọn, một phép tìm kiếm trên $2^p$ tập con. Lasso là họ hàng lồi của nó.
+@fig:rgl-soft vẽ ba ánh xạ với $\lambda = 1$ cho lasso và ngưỡng cứng, và $\lambda = n$ cho hồi quy ridge. Ngưỡng mềm liên tục, nhưng nó dời mọi hệ số lớn về phía 0 một lượng $\lambda$, một độ chệch không mất đi. Ngưỡng cứng giữ nguyên các hệ số lớn, nhưng nó nhảy tại $\pm\lambda$, nên một thay đổi nhỏ trong dữ liệu có thể thêm hoặc bỏ một biến. Hồi quy ridge không bao giờ cho 0. Số hạng phạt của phần 3 đếm số biến, và với $X$ tổng quát điểm cực tiểu của nó là tập con tốt nhất có kích thước do trọng số chọn, một phép tìm kiếm trên $2^p$ tập con. Lasso là họ hàng lồi của nó.
 
 ::: figure fig:rgl-soft {fig=c5-rgl-soft width=0.6}
 Hệ số của ba ước lượng theo hệ số bình phương tối thiểu $z$, với các cột trực chuẩn: ngưỡng mềm $S_1(z)$ của lasso (nét liền), ngưỡng cứng tại 1 (nét đứt), và hồi quy ridge $z/2$ với $\lambda = n$ (nét chấm). Đường nhạt là chính $z$.

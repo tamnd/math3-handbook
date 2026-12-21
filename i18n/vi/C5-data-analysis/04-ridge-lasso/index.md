@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bình phương tối thiểu trên các loại rượu vang đỏ của Chương 1 dùng cả mười một phép đo, và một số hệ số của nó không phân biệt được với 0 (@fig:rgl-opening). Hai ước lượng chấp nhận một độ chệch nhỏ để đổi lấy một phương sai nhỏ hơn. Hồi quy ridge thêm số hạng phạt $\lambda \lVert b \rVert^2$ và co phép khớp theo các hướng chính. Lasso thêm $\lambda \lVert b \rVert_1$ và đặt một số hệ số bằng đúng 0, nên nó cũng chọn ra các phép đo.
+Bình phương tối thiểu trên các mẫu rượu vang đỏ của Chương 1 dùng cả mười một phép đo, và một số hệ số của nó không phân biệt được với 0 (@fig:rgl-opening). Hai ước lượng chấp nhận một độ chệch nhỏ để đổi lấy một phương sai nhỏ hơn. Hồi quy ridge thêm số hạng phạt $\lambda \lVert b \rVert^2$ và co phép khớp theo các hướng chính. Lasso thêm $\lambda \lVert b \rVert_1$ và đặt một số hệ số bằng đúng 0, nên nó cũng chọn ra các phép đo.
 
 ::: figure fig:rgl-opening {fig=c5-rgl-opening width=0.85}
 Bình phương tối thiểu trên 1199 mẫu rượu vang huấn luyện đã chuẩn hóa của @sec:rgl-opening. Mỗi hàng là một phép đo: dấu chấm là hệ số của nó, và thanh kéo dài hai sai số chuẩn về mỗi phía. Các hàng được sắp xếp theo hệ số.

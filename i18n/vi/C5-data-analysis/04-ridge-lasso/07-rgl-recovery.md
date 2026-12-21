@@ -40,7 +40,7 @@ Cho $S \subseteq \{1, \dots, p\}$ và $\kappa > 0$. Ma trận $X$ thỏa mãn **
 $$ \frac{1}{n} \lVert X\Delta \rVert^2 \ge \kappa \lVert \Delta \rVert^2 \quad \text{for all } \Delta \text{ with } \sum_{j \notin S} \lvert \Delta_j \rvert \le 3 \sum_{j \in S} \lvert \Delta_j \rvert . $$
 :::
 
-Nếu $X^{\mathsf T} X / n$ xác định dương, trị riêng nhỏ nhất của nó là một $\kappa$ như vậy. Khi $p > n$, $X$ có một không gian null, và điều kiện này chỉ đòi hỏi không gian không đó tránh một nón quanh các tọa độ của $S$.
+Nếu $X^{\mathsf T} X / n$ xác định dương, trị riêng nhỏ nhất của nó là một $\kappa$ như vậy. Khi $p > n$, $X$ có một không gian null, và điều kiện này chỉ đòi hỏi không gian null đó tránh một nón quanh các tọa độ của $S$.
 
 ::: proposition prop:rgl-fast-rate (Tốc độ nhanh)
 Cho $X$ thỏa mãn điều kiện giá trị riêng hạn chế trên giá $S$ của $\beta^*$, có cỡ $k$, với hằng số $\kappa$. Nếu $\lambda \ge 2 \lVert X^{\mathsf T} \varepsilon \rVert_\infty / n$, thì

@@ -1,12 +1,12 @@
 ---
-title: "Mười một phép đo của một loại rượu vang"
+title: "Mười một phép đo của một mẫu rượu vang"
 source: content/C5-data-analysis/04-ridge-lasso/01-rgl-opening.md
 source_hash: "40ca2bcc"
 translator: agent
 reviewed_by: ""
 ---
 
-1599 loại rượu vang đỏ của Chương 1 đi kèm mười một phép đo hóa học và một điểm chất lượng, là giá trị ở giữa của các điểm do ít nhất ba người nếm rượu cho [@cortez2009]. Các điểm trong tệp chạy từ 3 đến 8. Các phép đo có dự đoán được điểm không?
+1599 mẫu rượu vang đỏ của Chương 1 đi kèm mười một phép đo hóa học và một điểm chất lượng, là giá trị ở giữa của các điểm do ít nhất ba người nếm rượu cho [@cortez2009]. Các điểm trong tệp chạy từ 3 đến 8. Các phép đo có dự đoán được điểm không?
 
 ## Một tập kiểm tra
 

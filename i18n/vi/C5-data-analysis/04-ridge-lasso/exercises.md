@@ -19,7 +19,7 @@ Hãy chứng minh rằng ước lượng ridge @eq:rgl-ridge là ước lượng
 :::
 
 ::: exercise exr:rgl-equal-columns {level=1}
-Cho $X$ có hai cột bằng nhau $x_1 = x_2 = x$. Hãy chứng minh rằng hồi quy ridge cho chúng các hệ số bằng nhau, mỗi hệ số bằng $\frac12 x^{\mathsf T} y / (x^{\mathsf T} x + \lambda/2)$. So sánh với lasso, phương pháp có thể chia trọng lượng theo nhiều cách (@exr:rgl-unique).
+Cho $X$ có hai cột bằng nhau $x_1 = x_2 = x$. Hãy chứng minh rằng hồi quy ridge cho chúng các hệ số bằng nhau, mỗi hệ số bằng $\frac12 x^{\mathsf T} y / (x^{\mathsf T} x + \lambda/2)$. So sánh với lasso, phương pháp có thể chia hệ số theo nhiều cách (@exr:rgl-unique).
 :::
 
 ::: exercise exr:rgl-lambda-max {level=1}

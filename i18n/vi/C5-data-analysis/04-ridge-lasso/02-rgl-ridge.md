@@ -22,12 +22,12 @@ Tại $\lambda = 0$ nó là [[hat-matrix|ma trận mũ]] của bình phương t�
 
 Cho $X = U D V^{\mathsf T}$ là một phân tích giá trị kỳ dị rút gọn, với các giá trị kỳ dị $d_1 \ge \dots \ge d_p > 0$, các cột $u_j$ của $U$ và $v_j$ của $V$. Các cột của $X$ có trung bình 0, nên các $v_j$ là các hướng chính của các mẫu rượu vang huấn luyện và $X v_j = d_j u_j$ là các điểm thành phần chính của chúng (@def:eym-scores). Theo @prop:ols-ridge-svd,
 $$ X \hat\beta_\lambda = \sum_{j=1}^p \frac{d_j^2}{d_j^2 + \lambda} \, u_j u_j^{\mathsf T} y . $$ {#eq:rgl-ridge-svd}
-Bình phương tối thiểu giữ toàn bộ thành phần $u_j u_j^{\mathsf T} y$ của $y$ theo mỗi điểm thành phần chính. Hồi quy ridge nhân thành phần đó với hệ số co $d_j^2 / (d_j^2 + \lambda)$. Hệ số co gần 1 ở chỗ $d_j^2$ lớn so với $\lambda$, và gần 0 ở chỗ nó nhỏ.
+Bình phương tối thiểu giữ toàn bộ thành phần $u_j u_j^{\mathsf T} y$ của $y$ theo mỗi điểm thành phần chính. Hồi quy ridge nhân thành phần đó với thừa số co $d_j^2 / (d_j^2 + \lambda)$. Thừa số co gần 1 ở chỗ $d_j^2$ lớn so với $\lambda$, và gần 0 ở chỗ nó nhỏ.
 
-Trên các mẫu rượu vang, $d_1^2 = 3707$ và $d_{11}^2 = 71.9$, nên số điều kiện của $X$ là 7.18. @fig:rgl-shrink vẽ các hệ số co cho ba trọng số. Tại $\lambda = 224$, trọng số mà @sec:rgl-choose chọn, hệ số co giảm từ 0.943 cho hướng thứ nhất xuống 0.243 cho hướng cuối cùng.
+Trên các mẫu rượu vang, $d_1^2 = 3707$ và $d_{11}^2 = 71.9$, nên số điều kiện của $X$ là 7.18. @fig:rgl-shrink vẽ các thừa số co cho ba trọng số. Tại $\lambda = 224$, trọng số mà @sec:rgl-choose chọn, thừa số co giảm từ 0.943 cho hướng thứ nhất xuống 0.243 cho hướng cuối cùng.
 
 ::: figure fig:rgl-shrink {fig=c5-rgl-shrink width=0.8}
-Các hệ số co $d_j^2/(d_j^2 + \lambda)$ của hồi quy ridge trên các mẫu rượu vang huấn luyện, theo các hướng chính $j = 1, \dots, 11$, với $\lambda = 100$, 224 và 1000.
+Các thừa số co $d_j^2/(d_j^2 + \lambda)$ của hồi quy ridge trên các mẫu rượu vang huấn luyện, theo các hướng chính $j = 1, \dots, 11$, với $\lambda = 100$, 224 và 1000.
 :::
 
 Phương sai của điểm thành phần chính $j$ là $d_j^2/n$, nên các hướng cuối là các hướng mà các mẫu rượu vang biến thiên ít nhất. Ở đó dữ liệu cho biết ít nhất về $y$, và phép khớp bình phương tối thiểu có nhiều nhiễu nhất. Hồi quy ridge tin các hướng này ít nhất.
@@ -99,10 +99,10 @@ Theo @prop:ols-ridge-svd, một phân tích giá trị kỳ dị cho ước lư�
 6. trả về các hệ số và số bậc tự do
 :::
 
-SVD tốn $O(np^2)$ phép tính, và sau đó mỗi trọng số tốn $O(p^2)$. Kiểu `Ridge` của `examples/C5/shrink/ridge.go` lưu $D$, $V$ và $c$, và các phương thức `Coef`, `Shrink` và `DF` của nó trả về các hệ số, các hệ số co và số bậc tự do.
+SVD tốn $O(np^2)$ phép tính, và sau đó mỗi trọng số tốn $O(p^2)$. Kiểu `Ridge` của `examples/C5/shrink/ridge.go` lưu $D$, $V$ và $c$, và các phương thức `Coef`, `Shrink` và `DF` của nó trả về các hệ số, các thừa số co và số bậc tự do.
 
 ::: check chk:rgl-ridge
 1. $H_\lambda$ và $\operatorname{df}(\lambda)$ bằng bao nhiêu khi $X^{\mathsf T} X = n I$?
-2. Trên các mẫu rượu vang, hồi quy ridge với $\lambda = 224$ co hướng chính nào nhiều nhất, và với hệ số co nào?
+2. Trên các mẫu rượu vang, hồi quy ridge với $\lambda = 224$ co hướng chính nào nhiều nhất, và với thừa số co nào?
 3. Trong cách hiểu qua phân phối hậu nghiệm, điều gì xảy ra với $\lambda$ khi phương sai nhiễu $\sigma^2$ tăng gấp đôi?
 :::

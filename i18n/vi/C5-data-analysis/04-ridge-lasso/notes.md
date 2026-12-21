@@ -20,7 +20,7 @@ Lý thuyết khôi phục phát triển trong cùng những năm đó. P. Zhao v
 
 ## Đi tiếp từ đây
 
-Chương 5 về phân loại khớp hồi quy logistic. Các số hạng phạt của chương này cũng áp dụng được ở đó, và hạ theo tọa độ khớp chúng với một bước bình phương tối thiểu có trọng số bên trong. Chương 6 về chọn mô hình trình bày kiểm định chéo, phương pháp chọn $\lambda$ mà không cần một tập kiểm tra riêng. Nó thay cho tập kiểm tra của @sec:rgl-choose, tập chỉ được dùng một lần. Chương 12 về hoàn thiện ma trận dùng chuẩn hạt nhân của một ma trận, tức tổng các giá trị kỳ dị của nó, ở vị trí của chuẩn 1 của một vectơ. Khi đó ngưỡng mềm tác động lên các giá trị kỳ dị, và cùng những ý tưởng về một sự thật thưa và về một điều kiện hạn chế trên ma trận thiết kế quay trở lại.
+Chương 5 về phân loại khớp hồi quy logistic. Các số hạng phạt của chương này cũng áp dụng được ở đó, và hạ theo tọa độ khớp chúng với một bước bình phương tối thiểu có trọng số bên trong. Chương 6 về chọn mô hình trình bày kiểm định chéo, phương pháp chọn $\lambda$ mà không cần một tập kiểm tra riêng. Nó thay cho tập kiểm tra của @sec:rgl-choose, tập chỉ được dùng một lần. Chương 12 về hoàn thiện ma trận dùng chuẩn hạt nhân của một ma trận, tức tổng các giá trị kỳ dị của nó, ở vị trí của chuẩn 1 của một vectơ. Khi đó ngưỡng mềm tác động lên các giá trị kỳ dị, và cùng những ý tưởng về một vectơ hệ số thật thưa và về một điều kiện hạn chế trên ma trận thiết kế quay trở lại.
 
 Các phương pháp gradient gần kề của C4 giải tất cả các bài toán này trong một khuôn khổ chung, với ngưỡng mềm là bước gần kề.
 
