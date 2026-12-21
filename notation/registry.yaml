@@ -3868,6 +3868,8 @@ symbols:
     local:
       - scope: F6/09-abelian-categories
         meaning: the cokernel of a morphism f, a universal morphism c with c f = 0
+      - scope: N7/09-compact-fredholm
+        meaning: the cokernel Y / ran F of a bounded operator F from X to Y
   # A4 Rings, Chapter 9
   - latex: '\Delta_{.}(.)'
     meaning: the determinantal divisor Delta_k(A), a gcd of the k by k minors of a matrix A over a principal ideal domain
@@ -6850,6 +6852,11 @@ symbols:
   - latex: '\sigma_r(.)'
     meaning: the residual spectrum of a bounded operator T, the z for which z - T is one to one and its range is not dense
     concept: residual-spectrum
+    volume: N7
+  # N7 Functional Analysis, Chapter 9
+  - latex: '\operatorname{ind} .'
+    meaning: the index of a Fredholm operator F, dim ker F - dim coker F
+    concept: fredholm-index
     volume: N7
   # G5 Algebraic Topology, Chapter 2
   - latex: '. \simeq_p .'

@@ -1,0 +1,12 @@
+key: lomonosov1973
+type: article
+authors: [Victor I. Lomonosov]
+title: Invariant subspaces for the family of operators which commute with a completely continuous operator
+journal: Functional Analysis and Its Applications
+volume: 7
+number: 3
+year: 1973
+pages: 213-214
+doi: 10.1007/BF01080698
+open: false
+note: Proves that a nonzero compact operator on a complex Banach space, together with all operators that commute with it, has a common closed invariant subspace other than 0 and the whole space.

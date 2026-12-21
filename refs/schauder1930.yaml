@@ -1,0 +1,11 @@
+key: schauder1930
+type: article
+authors: [Juliusz Schauder]
+title: Der Fixpunktsatz in Funktionalraümen
+journal: Studia Mathematica
+volume: 2
+year: 1930
+pages: 171-180
+doi: 10.4064/sm-2-1-171-180
+open: true
+note: In German. Proves that a continuous map of a compact convex subset of a Banach space into itself has a fixed point, the theorem of Section 9.8, and applies it to differential and integral equations. Verified through the DOI record of the Institute of Mathematics of the Polish Academy of Sciences.
