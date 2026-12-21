@@ -1,0 +1,11 @@
+key: tennison1975
+type: book
+authors: [B. R. Tennison]
+title: Sheaf Theory
+publisher: Cambridge University Press
+series: London Mathematical Society Lecture Note Series 20
+year: 1975
+isbn: 978-0-521-20784-3
+doi: 10.1017/CBO9780511661761
+open: false
+note: A short introduction to sheaves on topological spaces. It defines presheaves, sheaves, stalks and étalé spaces, builds the sheaf associated with a presheaf, and goes on to sheaf cohomology.

@@ -5506,6 +5506,55 @@ symbols:
     meaning: the coend of a functor H on the product of the opposite of C and C
     concept: coend
     volume: F6
+  # F6 Category Theory, Chapter 12
+  - latex: '\mathsf{Open}(X)'
+    meaning: the category of the open sets of a space X, with one morphism from U to V when U is contained in V
+    concept: open-set-category
+    volume: F6
+  - latex: 's|_V'
+    meaning: the restriction of a section s of a presheaf to an open set V
+    concept: restriction-map
+    volume: F6
+  - latex: '\mathsf{PSh}(X)'
+    meaning: the category of the presheaves of sets on a space X
+    concept: presheaf-section
+    volume: F6
+  - latex: '\mathsf{Sh}(X)'
+    meaning: the category of the sheaves of sets on a space X
+    concept: sheaf
+    volume: F6
+  - latex: 'F_x'
+    meaning: the stalk of a presheaf F at a point x, the colimit of the sets F(U) over the open sets U that contain x
+    concept: stalk
+    volume: F6
+  - latex: '[s]_x'
+    meaning: the germ at a point x of a section s of a presheaf
+    concept: germ
+    volume: F6
+  - latex: '\operatorname{Et}(F)'
+    meaning: the étalé space of a presheaf F, the disjoint union of its stalks with the topology from its sections
+    concept: etale-space
+    volume: F6
+  - latex: 'F^{\#}'
+    meaning: the sheafification of a presheaf F
+    concept: sheafification
+    volume: F6
+  - latex: '\underline{A}'
+    meaning: the constant sheaf with the value A, the locally constant functions to A
+    concept: constant-sheaf
+    volume: F6
+  - latex: 'x_\ast A'
+    meaning: the skyscraper sheaf at a point x with the value A
+    concept: skyscraper-sheaf
+    volume: F6
+  - latex: 'f_\ast F'
+    meaning: the direct image of a sheaf F along a continuous map f, with the sections F(f^{-1}(V)) over V
+    concept: direct-image-sheaf
+    volume: F6
+  - latex: 'f^{-1} G'
+    meaning: the inverse image of a sheaf G along a continuous map f
+    concept: inverse-image-sheaf
+    volume: F6
   # A6 Modules, Chapter 2
   - latex: 'i(.)'
     meaning: the index of a map f, the order of its cokernel over the order of its kernel

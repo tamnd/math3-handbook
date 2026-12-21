@@ -1,10 +1,10 @@
 """F6, Chapter 11, fig:kan-coend. The cowedge condition, and the coend of the hom functor of B S_3.
 
-(a) A cowedge of H : C^op × C → E is a family w_c : H(c, c) → e such that w_c ∘ H(f, c) = w_{c'} ∘ H(c', f) for each
-f : c → c'. The coend is the universal cowedge. (b) For C = B S_3 and H the hom functor, H(∗, ∗) = S_3, and f acts by
-x ↦ x f and by x ↦ f x. The coend is S_3 up to x f ~ f x, the set of conjugacy classes: 3 classes, with 1, 2 and 3
-elements. The program computes the classes, and the end, the set of the elements a with f a = a f for all f. The end has
-1 element, since the center of S_3 is {e}.
+(a) A cowedge of H : C^op × C → E is a family w_c : H(c, c) → e such that w_c ∘ H(f, c) = w_{c'} ∘ H(c', f) for
+each f : c → c'. The coend is the universal cowedge. (b) For C = B S_3 and H the hom functor, H(∗, ∗) = S_3, and f
+acts by x ↦ x f and by x ↦ f x. The coend is S_3 up to x f ~ f x, the set of conjugacy classes: 3 classes, with 1, 2
+and 3 elements. The program computes the classes, and the end, the set of the elements a with f a = a f for all f.
+The end has 1 element, since the center of S_3 is {1}.
 """
 
 from itertools import permutations
@@ -49,11 +49,11 @@ def cycles(p):
                 c.append(str(j))
                 j = p[j - 1]
             out.append("(" + r"\,".join(c) + ")")
-    return "".join(out) or "e"
+    return "".join(out) or "1"
 
 
 ORDERED = sorted(conj, key=len)
-assert [cycles(x) for x in sorted(ORDERED[0])] == ["e"]
+assert [cycles(x) for x in sorted(ORDERED[0])] == ["1"]
 assert sorted(cycles(x) for x in ORDERED[1]) == [r"(1\,2\,3)", r"(1\,3\,2)"]
 assert sorted(cycles(x) for x in ORDERED[2]) == [r"(1\,2)", r"(1\,3)", r"(2\,3)"]
 
