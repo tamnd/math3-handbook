@@ -1,7 +1,7 @@
 ---
 title: Các luật của đại số tập hợp
 source: content/F1-proofs/04-sets/04-set-algebra.md
-source_hash: "67a8f449"
+source_hash: "eec03e68"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,9 +43,7 @@ $$ x \in A \cup (B \cap C) \iff P \lor (Q \land R) \iff (P \lor Q) \land (P \lor
 trong đó $P$, $Q$ và $R$ là các mệnh đề $x \in A$, $x \in B$ và $x \in C$. Bước ở giữa là luật phân phối của “hoặc” đối với “và” ở Chương 1.
 :::
 
-Chứng minh bằng hai bao hàm đã dùng một phép chứng minh theo từng trường hợp: “$x \in B$ hoặc $x \in C$” tách lập luận thành hai phần. Phần lớn các chứng minh về hợp cần chia trường hợp theo cách này.
-
-Một biểu đồ Venn giúp bạn đoán một luật và kiểm tra nó. Trong @fig:venn-three, $B \cup C$ là tập các miền từ 2 đến 7, nên $A \cap (B \cup C)$ gồm các miền 4, 5 và 7. Ở vế phải, $A \cap B$ gồm các miền 4 và 7, còn $A \cap C$ gồm các miền 5 và 7, nên hợp của chúng gồm các miền 4, 5 và 7. Hai vế khớp nhau. Phép kiểm tra này thật ra là một chứng minh, vì tám miền phủ hết cả tám khả năng thuộc hay không thuộc. Nó hoạt động giống như một bảng chân trị có tám dòng. Với bốn tập hợp trở lên, các hình tròn không thể thể hiện hết mọi khả năng, và khi đó logic của chứng minh ở trên an toàn hơn một hình vẽ.
+Một biểu đồ Venn giúp bạn đoán một luật và kiểm tra nó. Trong @fig:venn-three, $B \cup C$ là tập các miền từ 2 đến 7, nên $A \cap (B \cup C)$ gồm các miền 4, 5 và 7. Ở vế phải, $A \cap B$ gồm các miền 4 và 7, còn $A \cap C$ gồm các miền 5 và 7, nên hợp của chúng gồm các miền 4, 5 và 7. Hai vế khớp nhau. Phép kiểm tra này thật ra là một chứng minh, vì tám miền phủ hết cả tám khả năng thuộc hay không thuộc. Với bốn tập hợp trở lên, các hình tròn không thể thể hiện hết mọi khả năng, và khi đó logic của chứng minh ở trên an toàn hơn một hình vẽ.
 
 ## Các luật De Morgan
 
@@ -65,15 +63,13 @@ Bước ở giữa là luật De Morgan cho mệnh đề. Luật thứ hai có c
 ::: lean thm:de-morgan-sets
 :::
 
-@fig:de-morgan-sets minh họa luật thứ nhất. Nói bằng lời: một phần tử nằm ngoài hợp khi nó nằm ngoài cả hai tập. Cùng chứng minh đó cho các luật với một tập $C$ bất kỳ thay cho $U$, chẳng hạn $C \setminus (A \cup B) = (C \setminus A) \cap (C \setminus B)$.
+@fig:de-morgan-sets minh họa luật thứ nhất. Cùng chứng minh đó cho các luật với một tập $C$ bất kỳ thay cho $U$, chẳng hạn $C \setminus (A \cup B) = (C \setminus A) \cap (C \setminus B)$.
 
 ::: figure fig:de-morgan-sets {fig=f1-de-morgan-sets width=1.0}
 Luật De Morgan $(A \cup B)^{c} = A^{c} \cap B^{c}$. (a) Hợp của $A$ và $B$. (b) Phần bù của nó trong $U$. (c) Phần bù của $A$ và phần bù của $B$, mỗi phần được tô một màu nhạt. Hai màu nhạt chồng lên nhau ở miền tô đậm, đó chính là miền của (b).
 :::
 
 ## Các luật về bao hàm
-
-Một số tính chất của tập hợp là những mệnh đề về bao hàm. Sau đây là một tính chất hữu ích.
 
 ::: proposition prop:sets-subset-intersection (Bao hàm và giao)
 Với các tập hợp $A$ và $B$, $A \subseteq B$ khi và chỉ khi $A \cap B = A$.
@@ -89,7 +85,7 @@ Tính chất tương tự cũng đúng với hợp: $A \subseteq B$ khi và ch�
 
 ## Một luật sai
 
-Không phải công thức nào trông có vẻ đúng cũng là một luật. Có phải $(A \cup B) \setminus B = A$ với mọi tập hợp không? Hãy thử $A = B = \{1\}$. Vế trái là $\{1\} \setminus \{1\} = \varnothing$, còn vế phải là $\{1\}$. Vậy công thức này sai, và một phản ví dụ là đủ để chứng minh điều đó. Luật đúng là $(A \cup B) \setminus B = A \setminus B$: bỏ $B$ đi thì cũng bỏ đi phần của $A$ nằm trong $B$. Một biểu đồ Venn cho thấy ngay những lỗi như vậy, và vẽ một biểu đồ trước khi thử chứng minh một luật là một thói quen tốt.
+Không phải công thức nào trông có vẻ đúng cũng là một luật. Có phải $(A \cup B) \setminus B = A$ với mọi tập hợp không? Hãy thử $A = B = \{1\}$. Vế trái là $\{1\} \setminus \{1\} = \varnothing$, còn vế phải là $\{1\}$. Vậy công thức này sai, và một phản ví dụ là đủ để chứng minh điều đó. Luật đúng là $(A \cup B) \setminus B = A \setminus B$: bỏ $B$ đi thì cũng bỏ đi phần của $A$ nằm trong $B$.
 
 ::: check chk:sets-laws
 1. Dùng các miền của @fig:venn-three để kiểm tra $A \cup (B \cap C) = (A \cup B) \cap (A \cup C)$.

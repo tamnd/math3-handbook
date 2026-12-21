@@ -2,7 +2,7 @@
 title: Sets and elements
 ---
 
-We do not define the word "set" from simpler words. No simpler words are available: a set is one of the first ideas of mathematics, as a point is one of the first ideas of geometry. Instead we say what a set is for and how it behaves. The rules of this chapter are all that the rest of the book needs.
+We do not define the word "set" from simpler words. No simpler words are available: a set is one of the first ideas of mathematics, as a point is one of the first ideas of geometry. Instead we say what a set is for and how it behaves.
 
 ::: definition def:set (Set and element)
 A **set** is a collection of objects, taken together as one object. The objects in the collection are the **elements** of the set. We write $x \in A$ when $x$ is an element of the set $A$, and $x \notin A$ when it is not.
@@ -11,7 +11,7 @@ A **set** is a collection of objects, taken together as one object. The objects 
 ::: lean def:set
 :::
 
-You can read $x \in A$ as "$x$ is in $A$", "$x$ belongs to $A$" or "$A$ contains $x$". For each object $x$ and each set $A$, the statement $x \in A$ is true or false, and $x \notin A$ is its negation. A set has no other content: it is fixed by the answers to the questions "is $x$ in it?".
+You can read $x \in A$ as "$x$ is in $A$", "$x$ belongs to $A$" or "$A$ contains $x$". For each object $x$ and each set $A$, the statement $x \in A$ is true or false, and $x \notin A$ is its negation.
 
 ## Sets given by a list
 
@@ -21,7 +21,7 @@ So $4 \in A$ and $5 \notin A$. The set of the vowels of the English alphabet is 
 
 A list puts its elements in an order, and it can name an element twice. A set has neither of these features. The sets $\{1, 2, 3\}$, $\{3, 1, 2\}$ and $\{1, 1, 2, 3\}$ are the same set, because each number is an element of one of them exactly when it is an element of the others. @sec:subsets-and-equality makes this rule exact.
 
-A set with a finite number of elements is a finite set, and $\lvert A \rvert$ is the number of its elements. So $\lvert \{a, e, i, o, u\} \rvert = 5$ and $\lvert \{1, 1, 2, 3\} \rvert = 3$. The same bars stand for the absolute value of a number. The context always tells you which meaning is used: inside the bars there is a set or a number.
+A set with a finite number of elements is a finite set, and $\lvert A \rvert$ is the number of its elements. So $\lvert \{a, e, i, o, u\} \rvert = 5$ and $\lvert \{1, 1, 2, 3\} \rvert = 3$. The same bars stand for the absolute value of a number.
 
 ## The number sets
 
@@ -35,7 +35,7 @@ Most sets of mathematics are too large to list. We give them by a property of th
 $$ \{x \in A \mid P(x)\} $$
 is the set of the elements $x$ of $A$ for which $P(x)$ is true. Read it as "the set of $x$ in $A$ such that $P(x)$". So for each object $y$,
 $$ y \in \{x \in A \mid P(x)\} \quad\text{if and only if}\quad y \in A \text{ and } P(y) . $$
-This rule is all that you need to work with such a set. Some books write a colon in place of the bar, as $\{x \in A : P(x)\}$.
+Some books write a colon in place of the bar, as $\{x \in A : P(x)\}$.
 
 ::: example ex:sets-builder (Sets given by a property)
 1. $\{x \in \mathbb{Z} \mid x^2 < 10\} = \{-3, -2, -1, 0, 1, 2, 3\}$, since $3^2 = 9 < 10$ and $4^2 = 16 \geq 10$.

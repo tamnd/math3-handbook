@@ -1,7 +1,7 @@
 ---
 title: Tập lũy thừa và tích
 source: content/F1-proofs/04-sets/06-power-sets-and-products.md
-source_hash: "e9dfc843"
+source_hash: 85fb5593
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Viết $A = \{a_1, a_2, \dots, a_n\}$ với các $a_i$ đôi một khác nhau. �
 ::: lean prop:sets-power-set-size
 :::
 
-Chứng minh đã đếm bằng một quy tắc mà bạn biết từ chương trình phổ thông: hai lựa chọn, rồi hai lựa chọn, và cứ thế, cho $2^n$ kết quả. Chương 7 đưa ra một chứng minh bằng quy nạp không dựa vào quy tắc này, và @exr:sets-power-set-induction chuẩn bị cho chứng minh đó. @fig:power-set-cube vẽ các danh sách câu trả lời với $n = 3$ như các đỉnh của một hình lập phương. Một đỉnh $(x_1, x_2, x_3)$, với $x_i = 1$ nghĩa là có và $x_i = 0$ nghĩa là không, đại diện cho một tập con.
+Chương 7 đưa ra một chứng minh bằng quy nạp không dựa vào quy tắc đếm của chương trình phổ thông, và @exr:sets-power-set-induction chuẩn bị cho chứng minh đó. @fig:power-set-cube vẽ các danh sách câu trả lời với $n = 3$ như các đỉnh của một hình lập phương. Một đỉnh $(x_1, x_2, x_3)$, với $x_i = 1$ nghĩa là có và $x_i = 0$ nghĩa là không, đại diện cho một tập con.
 
 ::: figure fig:power-set-cube {fig=f1-power-set-cube width=0.55}
 Tám tập con của $\{1, 2, 3\}$ là tám đỉnh của một hình lập phương. Mỗi tọa độ cho biết một phần tử thuộc tập con (1) hay không (0). Một cạnh nối hai tập con khác nhau ở đúng một phần tử, và đường đi được đánh dấu lần lượt thêm 1, rồi 2, rồi 3.
@@ -53,7 +53,7 @@ $$ (a, b) = (c, d) \quad\text{khi và chỉ khi}\quad a = c \text{ và } b = d .
 Vậy $(1, 2) \neq (2, 1)$, trong khi $\{1, 2\} = \{2, 1\}$. Ngoài ra, $(1, 1)$ là một cặp có hai thành phần bằng nhau, trong khi $\{1, 1\} = \{1\}$ chỉ có một phần tử. Tương tự, một bộ ba có thứ tự $(a, b, c)$ có ba thành phần, và một danh sách $(a_1, \dots, a_n)$ có độ dài $n$ có $n$ thành phần theo thứ tự.
 
 ::: remark rem:sets-kuratowski
-Có thể dựng một cặp từ các tập hợp. Năm 1921, Kazimierz Kuratowski đề xuất $(a, b) = \{\{a\}, \{a, b\}\}$. Tập hợp này nhớ được thành phần nào đứng trước: $a$ thuộc cả hai phần tử của nó, còn $b$ chỉ thuộc một, trừ khi $a = b$. Với định nghĩa này, quy tắc của @def:sets-ordered-pair trở thành một định lý, và @exr:sets-kuratowski yêu cầu bạn chứng minh nó. Trong cuốn sách này, ta không cần định nghĩa đó. Ta chỉ dùng quy tắc.
+Có thể dựng một cặp từ các tập hợp. Năm 1921, Kazimierz Kuratowski đề xuất $(a, b) = \{\{a\}, \{a, b\}\}$. Tập hợp này nhớ được thành phần nào đứng trước: $a$ thuộc cả hai phần tử của nó, còn $b$ chỉ thuộc một, trừ khi $a = b$. Với định nghĩa này, quy tắc của @def:sets-ordered-pair trở thành một định lý, và @exr:sets-kuratowski yêu cầu bạn chứng minh nó. Cuốn sách này chỉ dùng quy tắc.
 :::
 
 ## Tích Descartes
@@ -74,8 +74,6 @@ có $3 \cdot 2 = 6$ phần tử. @fig:product-grid vẽ chúng thành một lư�
 ::: figure fig:product-grid {fig=f1-product-grid width=0.55}
 Tích $\{1, 2, 3\} \times \{p, q\}$ dưới dạng một lưới: các phần tử của $A$ trên trục nằm ngang, các phần tử của $B$ trên trục thẳng đứng, và mỗi cặp là một điểm. Hàng được tô đậm chứa các cặp có thành phần thứ hai là $q$, tức là tập $A \times \{q\}$.
 :::
-
-Lưới trong hình có một hàng cho mỗi phần tử của $B$, và mỗi hàng chứa một cặp cho mỗi phần tử của $A$. Cách đếm này đúng với mọi tập hữu hạn.
 
 ::: proposition prop:sets-product-size (Số các cặp)
 Nếu $A$ có $m$ phần tử và $B$ có $n$ phần tử, thì $A \times B$ có $mn$ phần tử: $\lvert A \times B \rvert = \lvert A \rvert \cdot \lvert B \rvert$.

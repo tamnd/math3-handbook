@@ -1,7 +1,7 @@
 ---
 title: Nghịch lý Russell
 source: content/F1-proofs/04-sets/07-russell-paradox.md
-source_hash: "4d1525ca"
+source_hash: "3c32fc30"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Giả sử tồn tại một tập hợp $R$ như vậy. Tính chất trên đú
 ::: lean thm:russell
 :::
 
-Định lý này là một chứng minh bằng phản chứng thuộc loại ở Chương 3, và không có mẹo nào trong đó. Nghịch lý chỉ nằm ở sự trông đợi rằng mọi tính chất đều cho một tập hợp. Định lý nói rằng tính chất “$x \notin x$” không cho một tập hợp.
+Nghịch lý chỉ nằm ở sự trông đợi rằng mọi tính chất đều cho một tập hợp. Định lý nói rằng tính chất “$x \notin x$” không cho một tập hợp.
 
 Có một câu chuyện với cùng logic đó. Một ngôi làng có một người thợ cạo, người cạo râu cho đúng những người đàn ông trong làng không tự cạo râu cho mình. Người thợ cạo có tự cạo râu cho mình không? Nếu có, thì anh ta không được cạo, và nếu không, thì anh ta phải cạo. Lối thoát cũng giống như trên: không ngôi làng nào có một người thợ cạo như vậy.
 
@@ -47,7 +47,7 @@ Câu trả lời thứ nhất là của Ernst Zermelo, năm 1908. Các tiên đ�
 
 Câu trả lời thứ hai là lý thuyết kiểu, do chính Russell đề xuất năm 1908. Mỗi đối tượng có một kiểu, chẳng hạn “số tự nhiên”, “số thực” hoặc “tập hợp các số tự nhiên”, và một tập hợp có kiểu “tập hợp các phần tử kiểu $T$” chỉ chứa các đối tượng có kiểu $T$. Khi đó $x \in x$ không phải là một mệnh đề sai mà là một mệnh đề không viết ra được, vì kiểu của $x$ không thể vừa là $T$ vừa là “tập hợp các phần tử kiểu $T$”. Lean, trợ lý chứng minh của cuốn sách này, làm việc trong một lý thuyết kiểu. Ở đó, một tập hợp các số tự nhiên có kiểu `Set ℕ`, và nó cũng chính là một tính chất của các số tự nhiên.
 
-Trong thực hành, cả hai câu trả lời đều phù hợp với thói quen của chương này. Mỗi tập hợp mà ta dựng đều nằm bên trong một tập hợp đã có từ trước: một tập hợp số nằm trong $\mathbb{R}$, một tập hợp các cặp nằm trong $A \times B$, một tập hợp các tập con nằm trong $\mathcal{P}(A)$. Khi đó không nghịch lý nào có thể nảy sinh. Tập sách về logic và nền tảng của toán học quay lại với các tiên đề của Zermelo và lý thuyết kiểu một cách chi tiết.
+Trong thực hành, cả hai câu trả lời đều phù hợp với thói quen của chương này. Mỗi tập hợp mà ta dựng đều nằm bên trong một tập hợp đã có từ trước: một tập hợp số nằm trong $\mathbb{R}$, một tập hợp các cặp nằm trong $A \times B$, một tập hợp các tập con nằm trong $\mathcal{P}(A)$. Khi đó không nghịch lý nào có thể nảy sinh.
 
 ::: check chk:sets-russell
 1. Trong bảng của @fig:russell-table, $s_2 \in s_2$ có đúng không? $s_2$ có là phần tử của bộ sưu tập $R$ không?

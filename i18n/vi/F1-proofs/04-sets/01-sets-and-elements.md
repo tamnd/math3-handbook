@@ -1,12 +1,12 @@
 ---
 title: Tập hợp và phần tử
 source: content/F1-proofs/04-sets/01-sets-and-elements.md
-source_hash: "c80459e5"
+source_hash: "365b82b9"
 translator: agent
 reviewed_by: ""
 ---
 
-Ta không định nghĩa từ “tập hợp” bằng những từ đơn giản hơn. Không có từ nào đơn giản hơn để dùng: tập hợp là một trong những ý tưởng đầu tiên của toán học, cũng như điểm là một trong những ý tưởng đầu tiên của hình học. Thay vào đó, ta nói tập hợp dùng để làm gì và nó vận hành ra sao. Các quy tắc của chương này là tất cả những gì phần còn lại của cuốn sách cần.
+Ta không định nghĩa từ “tập hợp” bằng những từ đơn giản hơn. Không có từ nào đơn giản hơn để dùng: tập hợp là một trong những ý tưởng đầu tiên của toán học, cũng như điểm là một trong những ý tưởng đầu tiên của hình học. Thay vào đó, ta nói tập hợp dùng để làm gì và nó vận hành ra sao.
 
 ::: definition def:set (Tập hợp và phần tử)
 Một **tập hợp** là một bộ sưu tập các đối tượng, được gộp lại thành một đối tượng duy nhất. Các đối tượng trong bộ sưu tập là các **phần tử** của tập hợp. Ta viết $x \in A$ khi $x$ là một phần tử của tập hợp $A$, và $x \notin A$ khi không phải vậy.
@@ -15,7 +15,7 @@ Một **tập hợp** là một bộ sưu tập các đối tượng, được g
 ::: lean def:set
 :::
 
-Bạn có thể đọc $x \in A$ là “$x$ thuộc $A$”, “$x$ nằm trong $A$” hoặc “$A$ chứa $x$”. Với mỗi đối tượng $x$ và mỗi tập hợp $A$, mệnh đề $x \in A$ hoặc đúng hoặc sai, và $x \notin A$ là phủ định của nó. Một tập hợp không có nội dung nào khác: nó được xác định bởi các câu trả lời cho câu hỏi “$x$ có thuộc nó không?”.
+Bạn có thể đọc $x \in A$ là “$x$ thuộc $A$”, “$x$ nằm trong $A$” hoặc “$A$ chứa $x$”. Với mỗi đối tượng $x$ và mỗi tập hợp $A$, mệnh đề $x \in A$ hoặc đúng hoặc sai, và $x \notin A$ là phủ định của nó.
 
 ## Tập hợp cho bằng cách liệt kê
 
@@ -25,7 +25,7 @@ Vậy $4 \in A$ và $5 \notin A$. Tập hợp các nguyên âm của bảng ch�
 
 Một danh sách xếp các phần tử của nó theo một thứ tự, và nó có thể ghi một phần tử hai lần. Một tập hợp không có đặc điểm nào trong hai đặc điểm đó. Các tập hợp $\{1, 2, 3\}$, $\{3, 1, 2\}$ và $\{1, 1, 2, 3\}$ là cùng một tập hợp, vì mỗi số là phần tử của một trong chúng khi và chỉ khi nó là phần tử của các tập còn lại. @sec:subsets-and-equality làm cho quy tắc này trở nên chính xác.
 
-Một tập hợp có hữu hạn phần tử là một tập hữu hạn, và $\lvert A \rvert$ là số phần tử của nó. Vậy $\lvert \{a, e, i, o, u\} \rvert = 5$ và $\lvert \{1, 1, 2, 3\} \rvert = 3$. Cũng hai vạch đó còn dùng để chỉ giá trị tuyệt đối của một số. Ngữ cảnh luôn cho bạn biết nghĩa nào đang được dùng: giữa hai vạch là một tập hợp hoặc là một số.
+Một tập hợp có hữu hạn phần tử là một tập hữu hạn, và $\lvert A \rvert$ là số phần tử của nó. Vậy $\lvert \{a, e, i, o, u\} \rvert = 5$ và $\lvert \{1, 1, 2, 3\} \rvert = 3$. Cũng hai vạch đó còn dùng để chỉ giá trị tuyệt đối của một số.
 
 ## Các tập hợp số
 
@@ -39,7 +39,7 @@ Phần lớn các tập hợp của toán học quá lớn để liệt kê. Ta 
 $$ \{x \in A \mid P(x)\} $$
 là tập hợp các phần tử $x$ của $A$ mà $P(x)$ đúng. Hãy đọc nó là “tập hợp các $x$ thuộc $A$ sao cho $P(x)$”. Vậy với mỗi đối tượng $y$,
 $$ y \in \{x \in A \mid P(x)\} \quad\text{khi và chỉ khi}\quad y \in A \text{ và } P(y) . $$
-Quy tắc này là tất cả những gì bạn cần để làm việc với một tập hợp như vậy. Một số sách viết dấu hai chấm thay cho vạch đứng, như $\{x \in A : P(x)\}$.
+Một số sách viết dấu hai chấm thay cho vạch đứng, như $\{x \in A : P(x)\}$.
 
 ::: example ex:sets-builder (Tập hợp cho bằng một tính chất)
 1. $\{x \in \mathbb{Z} \mid x^2 < 10\} = \{-3, -2, -1, 0, 1, 2, 3\}$, vì $3^2 = 9 < 10$ và $4^2 = 16 \geq 10$.

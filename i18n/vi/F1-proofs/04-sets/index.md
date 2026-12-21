@@ -1,7 +1,7 @@
 ---
 title: Tập hợp
 source: content/F1-proofs/04-sets/index.md
-source_hash: "582994a1"
+source_hash: "228f611d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Hãy viết ra các ước của 12: đó là 1, 2, 3, 4, 6 và 12. Bây giờ h
 Các ước của 12 (tập $A$) và các ước của 18 (tập $B$). Phần chung được tô đậm chứa các số thuộc cả hai tập, $\{1, 2, 3, 6\}$: đó là các ước của 6.
 :::
 
-Một bộ sưu tập các đối tượng mà ta xem như một đối tượng duy nhất là một tập hợp. Tập hợp là ngôn ngữ chung của toán học. Một đường thẳng trong mặt phẳng là một tập hợp các điểm, các nghiệm của một phương trình tạo thành một tập hợp, và trong hai chương tiếp theo, một hàm và một quan hệ sẽ là các tập hợp gồm các cặp. Chương này cho bạn các từ và các ký hiệu của ngôn ngữ đó: phần tử, tập con, hợp, giao, hiệu và phần bù. Chương này cũng cho bạn một phương pháp chứng minh mà bạn sẽ dùng trong suốt phần còn lại của cuốn sách. Để chứng minh hai tập hợp bằng nhau, bạn lấy một phần tử của tập này và chỉ ra rằng nó thuộc tập kia, rồi bạn làm như vậy theo chiều ngược lại. Mỗi bước của một chứng minh như thế dùng logic của các Chương 1 đến 3: “và”, “hoặc”, “không”, “nếu thì” và các lượng từ. Chương kết thúc bằng một lời cảnh báo. Không phải bộ sưu tập nào ta mô tả được cũng là một tập hợp, và năm 1901 Bertrand Russell đã tìm ra một mô tả dẫn tới mâu thuẫn.
+Một bộ sưu tập các đối tượng mà ta xem như một đối tượng duy nhất là một tập hợp. Tập hợp là ngôn ngữ chung của toán học. Một đường thẳng trong mặt phẳng là một tập hợp các điểm, các nghiệm của một phương trình tạo thành một tập hợp, và trong hai chương tiếp theo, một hàm và một quan hệ sẽ là các tập hợp gồm các cặp. Chương này cho bạn các từ và các ký hiệu của ngôn ngữ đó: phần tử, tập con, hợp, giao, hiệu và phần bù. Chương này cũng cho bạn một phương pháp chứng minh mà bạn sẽ dùng trong suốt phần còn lại của cuốn sách. Để chứng minh hai tập hợp bằng nhau, bạn lấy một phần tử của tập này và chỉ ra rằng nó thuộc tập kia, rồi bạn làm như vậy theo chiều ngược lại. Chương kết thúc bằng một lời cảnh báo. Không phải bộ sưu tập nào ta mô tả được cũng là một tập hợp, và năm 1901 Bertrand Russell đã tìm ra một mô tả dẫn tới mâu thuẫn.
 
 ## Mục tiêu
 
