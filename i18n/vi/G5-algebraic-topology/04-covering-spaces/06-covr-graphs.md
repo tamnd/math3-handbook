@@ -1,12 +1,12 @@
 ---
 title: "Các phủ của đồ thị"
 source: content/G5-algebraic-topology/04-covering-spaces/06-covr-graphs.md
-source_hash: "1b38b395"
+source_hash: "04057797"
 translator: agent
 reviewed_by: ""
 ---
 
-A3 đã vẽ một đồ thị Schreier cho mỗi nhóm con của một nhóm tự do và nói rằng nó là một không gian phủ của một bó đường tròn. Mục này chứng minh khẳng định đó. Sau đó sự phân loại cho định lý Nielsen-Schreier với mọi nhóm con, một phép thử để biết một phần tử có thuộc một nhóm con hay không, một cách đếm các nhóm con có chỉ số cho trước, và các nhóm bện.
+A3 đã vẽ một đồ thị Schreier cho mỗi nhóm con của một nhóm tự do và nói rằng nó là một không gian phủ của một bó đường tròn. Mục này chứng minh khẳng định đó. Sau đó sự phân loại cho định lý Nielsen-Schreier, một cách kiểm tra phần tử thuộc nhóm con, một cách đếm các nhóm con và các nhóm bện.
 
 ## Đồ thị Schreier là không gian phủ
 

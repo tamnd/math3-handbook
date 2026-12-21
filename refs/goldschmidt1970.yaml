@@ -1,0 +1,12 @@
+key: goldschmidt1970
+type: article
+authors: [David M. Goldschmidt]
+title: "A group theoretic proof of the p^a q^b theorem for odd primes"
+journal: Mathematische Zeitschrift
+volume: 113
+number: 5
+year: 1970
+pages: 373-375
+doi: 10.1007/bf01110506
+open: false
+note: Proves Burnside's theorem without characters when both primes are odd.

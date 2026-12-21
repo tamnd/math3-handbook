@@ -1,7 +1,7 @@
 ---
 title: Công thức hình thang và công thức Simpson
 source: content/N1-calculus/13-numerical/05-num-quadrature.md
-source_hash: "51339a05"
+source_hash: "1c9c65fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,10 @@ và $\ln 2 = 0.69315$. Cả hai đều quá lớn, và @fig:num-trapezoid cho th
 ::: figure fig:num-trapezoid {fig=n1-trapezoid width=0.9}
 Công thức hình thang cho $\int_1^2 dx/x$. (a) $T_2 = 17/24$. (b) $T_4 = 1171/1680$. Các dây cung nằm phía trên đồ thị lồi, nên cả hai tổng đều lớn hơn $\ln 2$. (c) Trọng số $w(t) = (t - c)(t - d)/2$ của @lem:num-trapezoid-panel trên một đoạn con $[c, d]$: nó bằng 0 tại hai đầu và âm ở giữa.
 :::
+
+**Công thức trung điểm** dùng giá trị của $f$ tại trung điểm của mỗi đoạn con thay cho các giá trị tại hai đầu mút của nó,
+$$ M_n(f) = h \sum_{k=1}^n f\bigl(a + (k - \tfrac12) h\bigr) , $$
+và @exr:num-midpoint chỉ ra rằng với $f$ lồi, công thức này cho giá trị nằm dưới tích phân, còn $T_n$ nằm trên tích phân.
 
 Sai số trên một đoạn con có một công thức chính xác.
 

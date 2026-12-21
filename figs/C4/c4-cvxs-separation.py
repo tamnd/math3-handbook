@@ -43,7 +43,7 @@ def separation(c):
     c.segment(L0, L1, color="accent", width=1.1)
     c.right_angle(f(M), f(Y), L1, s=5)
     c.point(f(Y), label="y", pos="right", color="accent")
-    c.point(f(P), label="P(y)", pos="below right")
+    c.point(f(P), label="P(y)", pos="below left")
     c.point(f(M), r=1.2)
     c.label(L0, r"\langle a, x \rangle = 4", pos="left", color="accent", size="footnotesize")
     c.label((-0.3, -0.2), "C")

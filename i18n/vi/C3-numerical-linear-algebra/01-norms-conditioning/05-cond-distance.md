@@ -1,12 +1,12 @@
 ---
 title: Khoảng cách tới tập ma trận suy biến
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/05-cond-distance.md
-source_hash: "b61d3f93"
+source_hash: "8873b986"
 translator: agent
 reviewed_by: ""
 ---
 
-Ma trận của phần mở đầu ở gần một ma trận suy biến: thay đổi phần tử cuối của nó một lượng $10^{-10}$ thì các hàng trở nên bằng nhau. Số điều kiện của nó lớn. Đây không phải là ngẫu nhiên. Số điều kiện đo chính xác một ma trận ở gần các ma trận suy biến đến mức nào.
+Ma trận của phần mở đầu ở gần một ma trận suy biến: thay đổi phần tử cuối của nó một lượng $10^{-10}$ thì các hàng trở nên bằng nhau. Số điều kiện lớn của nó không phải là ngẫu nhiên. Số điều kiện đo chính xác một ma trận ở gần các ma trận suy biến đến mức nào.
 
 ## Định lý Gastinel và Kahan
 
@@ -44,7 +44,7 @@ Với ma trận của phần mở đầu với $\delta = 10^{-10}$, các giá tr
 Mặt phẳng các ma trận $A + s E_1 + t E_2$ qua $A = \operatorname{diag}(2, 0.5)$, với $E_1 = e_2 e_2^{\mathsf T}$ và $E_2 = (e_1 e_2^{\mathsf T} + e_2 e_1^{\mathsf T})/\sqrt2$. Các ma trận suy biến của mặt phẳng tạo thành parabol $s = t^2/4 - 0.5$. Hình tròn bán kính $\sigma_2 = 0.5$ tâm $A$ chỉ chạm nó tại đỉnh, ma trận $A - \sigma_2 u_2 v_2^{\mathsf T} = \operatorname{diag}(2, 0)$.
 :::
 
-Định lý nói rằng số điều kiện là một đại lượng hình học: nó là nghịch đảo của khoảng cách tương đối tới ma trận suy biến gần nhất. Chương 6 gặp cùng ý tưởng này cho các trị riêng: một trị riêng với số điều kiện lớn thuộc về một ma trận ở gần một ma trận có trị riêng kép.
+Chương 6 liên hệ số điều kiện và khoảng cách theo cùng cách này cho các trị riêng: một trị riêng với số điều kiện lớn thuộc về một ma trận ở gần một ma trận có trị riêng kép.
 
 ::: check chk:cond-distance
 1. Tìm khoảng cách theo chuẩn 2 từ $\operatorname{diag}(3, 0.01)$ tới các ma trận suy biến, và một ma trận suy biến gần nhất.

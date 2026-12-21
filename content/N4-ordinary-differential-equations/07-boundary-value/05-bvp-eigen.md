@@ -2,7 +2,7 @@
 title: "The eigenvalue problem y'' + λy = 0"
 ---
 
-A string of length $L$ with fixed ends vibrates in modes: shapes $y(t)$ that keep their form and only change their size in time. Each mode solves $y'' + \lambda y = 0$ with $y(0) = y(L) = 0$, where $\lambda$ is tied to the frequency. Such a nonzero solution exists only for special $\lambda$. This section finds them for three kinds of conditions.
+A string of length $L$ with fixed ends vibrates in modes: shapes $y(t)$ that keep their form and only change their size in time. Each mode solves $y'' + \lambda y = 0$ with $y(0) = y(L) = 0$, where $\lambda$ is tied to the frequency. Such a nonzero solution exists only for special $\lambda$.
 
 ## Eigenvalues and eigenfunctions
 
@@ -15,7 +15,7 @@ has a solution $y \ne 0$. Such a $\lambda$ is an eigenvalue of the problem, and 
 ::: lean def:bvp-eigenvalue
 :::
 
-With $L y = y''$ the problem is $-y'' = \lambda y$. The operator $y \mapsto -y''$ on the functions that meet the conditions plays the role of a matrix, and the definition is that of an [[eigenvalue]] in A1, with functions in place of vectors. By @thm:bvp-alternative, $\lambda$ is an eigenvalue exactly when the problem $L y + \lambda y = g$ with these conditions is in the second case. So the eigenvalues are the values of $\lambda$ for which solutions of the boundary value problem are not unique.
+With $L y = y''$ the problem is $-y'' = \lambda y$. The operator $y \mapsto -y''$ on the functions that meet the conditions plays the role of a matrix, and the definition is that of an [[eigenvalue]] in A1, with functions in place of vectors. By @thm:bvp-alternative, $\lambda$ is an eigenvalue exactly when the problem $L y + \lambda y = g$ with these conditions is in the second case.
 
 ::: proposition prop:bvp-dirichlet-eigen (Eigenvalues of $-y'' = \lambda y$)
 On $[0, L]$ the real eigenvalues and the eigenfunctions of $-y'' = \lambda y$ are the following.
@@ -40,7 +40,7 @@ The determinant of this system is $(\cos \mu L - 1)^2 + \sin^2 \mu L = 2 - 2 \co
 ::: lean prop:bvp-dirichlet-eigen
 :::
 
-The same integration by parts with the complex conjugate $\bar y$ in place of $y$ shows that there are no other complex eigenvalues. For the Dirichlet problem the eigenfunction $\sin \frac{n\pi t}{L}$ has exactly $n - 1$ zeros inside the interval, as @fig:bvp-eigenfunctions shows for $L = 1$. Chapter 8 proves this count for general equations with Sturm's methods. For the string, $\lambda_n = (n\pi / L)^2$ gives the frequencies $n$ times the lowest one: the overtones of a string are whole multiples of the fundamental tone, unlike those of the drum in Chapter 6.
+The same integration by parts with the complex conjugate $\bar y$ in place of $y$ shows that there are no other complex eigenvalues. For the Dirichlet problem the eigenfunction $\sin \frac{n\pi t}{L}$ has exactly $n - 1$ zeros inside the interval, as @fig:bvp-eigenfunctions shows for $L = 1$.
 
 ::: figure fig:bvp-eigenfunctions {fig=n4-bvp-eigenfunctions width=1.0}
 The eigenfunctions $\sin n\pi t$ of $-y'' = \lambda y$ on $[0, 1]$ with $y(0) = y(1) = 0$, for $n = 1$ (solid), $2$ (dashed), $3$ (dotted) and $4$ (dash-dotted). The eigenvalues are $\pi^2$, $4\pi^2$, $9\pi^2$ and $16\pi^2$. The $n$-th function has $n - 1$ zeros inside the interval.
@@ -72,7 +72,7 @@ That the series converges to $f$, and not to another function, is a statement of
 
 The eigenfunctions solve boundary value problems. If $g = \sum_n g_n \sin n\pi t$, then $-y'' = g$ with $y(0) = y(1) = 0$ has the solution $y = \sum_n \frac{g_n}{n^2 \pi^2} \sin n\pi t$, since $-y''$ multiplies the $n$-th term by $n^2 \pi^2$. In the language of @sec:bvp-green, the operator $\mathcal{G}$ with the kernel @eq:bvp-green-tent satisfies
 $$ \int_0^1 G_0(t, s) \sin (n\pi s) \, ds = \frac{1}{n^2 \pi^2} \sin n\pi t . $$ {#eq:bvp-green-eigen}
-So $\sin n\pi t$ is an eigenfunction of the compact symmetric operator $\mathcal{G}$ with the eigenvalue $1 / \lambda_n$. The eigenvalues $\lambda_n$ grow to infinity, while the eigenvalues $1/\lambda_n$ of $\mathcal{G}$ tend to $0$, as those of a compact operator must. Chapter 8 derives the existence of eigenvalues and the completeness of the eigenfunctions from this operator.
+So $\sin n\pi t$ is an eigenfunction of the compact symmetric operator $\mathcal{G}$ with the eigenvalue $1 / \lambda_n$, and these eigenvalues tend to $0$, as those of a compact operator must.
 
 ::: check chk:bvp-eigen
 1. Find the eigenvalues and eigenfunctions of $-y'' = \lambda y$ on $[0, 2]$ with $y(0) = y(2) = 0$.

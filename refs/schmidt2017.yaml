@@ -1,0 +1,12 @@
+key: schmidt2017
+type: article
+authors: [Mark Schmidt, Nicolas Le Roux, Francis Bach]
+title: Minimizing finite sums with the stochastic average gradient
+journal: Mathematical Programming
+volume: 162
+number: 1-2
+year: 2017
+pages: 83-112
+doi: 10.1007/s10107-016-1030-6
+open: false
+note: Analyzes SAG, which steps along the mean of the last gradients of all the terms, updating one of them at each step, and proves a linear rate for strongly convex finite sums.

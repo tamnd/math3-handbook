@@ -1,7 +1,7 @@
 ---
 title: Tính điều kiện của một bài toán
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/04-cond-problems.md
-source_hash: "9a7352a8"
+source_hash: "7eb006b5"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ Cận thứ hai là cận của A2 với $\lVert E \rVert / \lVert A \rVert$ và
 
 Hàm `WorstPerturbation` của gói `norms` dựng các thay đổi của chứng minh cho chuẩn $\infty$. Ở đó $w$ là vectơ các dấu của hàng của $A^{-1}$ có chuẩn 1 lớn nhất, và $y$ là vectơ đối ngẫu của $x$ với chuẩn $\infty$. Với $A$ có các hàng $(1, 2)$ và $(3, 4)$, hàng thứ nhất của $A^{-1}$ có chuẩn 1 lớn nhất, nên $w = (-1, 1)$, $x = A^{-1} w = (3, -2)$ và $y = (1, 0)$. Với $\varepsilon = 10^{-3}$, thay đổi tương đối của $x$ là $0.022/0.979 \approx 0.02247$. Phép thử `TestWorstPerturbation` kiểm tra đẳng thức tới sáu chữ số với mười ma trận ngẫu nhiên cấp 4.
 
-@fig:cond-perturbation so sánh cận với các thay đổi ngẫu nhiên. Với các thay đổi ngẫu nhiên, sai số thường nằm khá dưới cận, nhưng cận là ước đoán an toàn duy nhất, và độ lớn của nó do $\kappa(A)$ quyết định.
+@fig:cond-perturbation so sánh cận với các thay đổi ngẫu nhiên, với sai số thường nằm khá dưới cận. Nhưng cận là ước đoán an toàn duy nhất, và độ lớn của nó do $\kappa(A)$ quyết định.
 
 ::: figure fig:cond-perturbation {fig=c3-cond-perturbation width=0.8}
 Các ma trận cấp 8 với $\kappa_2(A) = 1, 10, \dots, 10^7$ và các vế phải ngẫu nhiên, bị thay đổi một lượng $\varepsilon = 10^{-8}$ theo chuẩn $\infty$. Đồ thị cho thấy $\lVert \Delta x \rVert_\infty / (\varepsilon \lVert x \rVert_\infty)$ theo $\kappa_\infty(A)$. Các thay đổi của chứng minh của @thm:cond-perturbation (chấm) nằm trên đường liền $\kappa$, vì cận của chúng là $\kappa + 1$. 20 thay đổi ngẫu nhiên cho mỗi ma trận (vòng tròn) nằm dưới nó, phần lớn với một hệ số từ 3 đến 100. Đường nét đứt là $2\kappa$, cận thứ hai của @eq:cond-perturbation.

@@ -15,5 +15,6 @@ def point_slope(c):
     P = plane(c, *BOX, ux=0.3, xevery=2, yevery=2)
     line(c, P, M, B, BOX)
     assert slope_triangle(c, P, (2, 1), (6, 7), run="x - 2", rise="y - 1") == M
-    dot(c, P, (2, 1), label="(2, 1)", pos="above left", check=(M, B))
+    dot(c, P, (2, 1), check=(M, B))
+    c.label(P((1.25, 1)), "(2, 1)", pos="above", size="small", gap=4)   # between the y-axis and the line
     dot(c, P, (6, 7), label="(x, y)", pos="above left", check=(M, B))

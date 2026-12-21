@@ -1,12 +1,12 @@
 ---
 title: Các ma trận có điều kiện xấu qua hình ảnh
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/07-cond-pictures.md
-source_hash: "aab5343e"
+source_hash: "cd4c3f93"
 translator: agent
 reviewed_by: ""
 ---
 
-Hai họ ma trận xuất hiện lặp đi lặp lại như các ví dụ về điều kiện xấu: các ma trận Hilbert và các ma trận Vandermonde. Cả hai đều đến từ các đơn thức $1, x, x^2, \dots$, những hàm trông ngày càng giống nhau trên một khoảng khi bậc tăng. Mục này tính số điều kiện của chúng và cho thấy chúng tăng nhanh đến mức nào.
+Hai họ ma trận xuất hiện lặp đi lặp lại như các ví dụ về điều kiện xấu: các ma trận Hilbert và các ma trận Vandermonde. Cả hai đều đến từ các đơn thức $1, x, x^2, \dots$, những hàm trông ngày càng giống nhau trên một khoảng khi bậc tăng.
 
 ## Ma trận Hilbert
 
@@ -94,7 +94,7 @@ Vậy vấn đề nằm ở cơ sở đơn thức, không nằm ở các nút. B
 
 Mục này nối chương với các tích phân của N6. Chứng minh của @thm:cond-holder chỉ dùng bất đẳng thức Young @eq:cond-young và một tổng. Thay tổng bằng một tích phân thì cùng chứng minh đó cho bất đẳng thức Hölder cho các hàm: với các hàm đo được $f$ và $g$ trên một không gian độ đo và các số mũ liên hợp $1 < p, q < \infty$,
 $$ \int |f g| \le \Big( \int |f|^p \Big)^{1/p} \Big( \int |g|^q \Big)^{1/q} . $$ {#eq:cond-holder-integral}
-Khi hai tích phân ở vế phải hữu hạn và dương, chuẩn hóa $f$ và $g$ để chúng bằng 1, áp dụng @eq:cond-young tại mỗi điểm cho $a = |f|$ và $b = |g|$, rồi lấy tích phân. Như với vectơ, bất đẳng thức này cho bất đẳng thức Minkowski, và do đó cho các chuẩn $\lVert f \rVert_p = (\int |f|^p)^{1/p}$ của các không gian $L^p$. Chuẩn đối ngẫu của @def:cond-dual-norm cũng chuyển sang được: với $1 < p < \infty$, mọi phiếm hàm tuyến tính liên tục trên $L^p$ có dạng $f \mapsto \int f g$ với một hàm $g$ trong $L^q$, và chuẩn của nó là $\lVert g \rVert_q$. Các vectơ của ta là trường hợp một không gian độ đo với $n$ điểm, mỗi điểm có khối lượng 1. Theo cách này, các chuẩn $p$ của chương này là một mô hình hữu hạn của các không gian hàm mà N6 xây dựng.
+Khi hai tích phân ở vế phải hữu hạn và dương, chuẩn hóa $f$ và $g$ để chúng bằng 1, áp dụng @eq:cond-young tại mỗi điểm cho $a = |f|$ và $b = |g|$, rồi lấy tích phân. Như với vectơ, bất đẳng thức này cho bất đẳng thức Minkowski, và do đó cho các chuẩn $\lVert f \rVert_p = (\int |f|^p)^{1/p}$ của các không gian $L^p$. Chuẩn đối ngẫu của @def:cond-dual-norm cũng chuyển sang được: với $1 < p < \infty$, mọi phiếm hàm tuyến tính liên tục trên $L^p$ có dạng $f \mapsto \int f g$ với một hàm $g$ trong $L^q$, và chuẩn của nó là $\lVert g \rVert_q$. Các vectơ của ta là trường hợp một không gian độ đo với $n$ điểm, mỗi điểm có khối lượng 1, nên các chuẩn $p$ của chương này là một mô hình hữu hạn của các không gian hàm mà N6 xây dựng.
 
 ::: check chk:cond-pictures
 1. Dùng @eq:cond-hilbert-two để giải $H_2 x = (1, 0)$ và $H_2 x = (1, 1)$.

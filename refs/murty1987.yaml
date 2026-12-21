@@ -1,0 +1,12 @@
+key: murty1987
+type: article
+authors: [Katta G. Murty, Santosh N. Kabadi]
+title: Some NP-complete problems in quadratic and nonlinear programming
+journal: Mathematical Programming
+volume: 39
+number: 2
+year: 1987
+pages: 117-129
+doi: 10.1007/BF02592948
+open: false
+note: Proves by a reduction from subset sum that deciding whether a matrix is not copositive is NP-complete, and deduces that deciding whether a point is a local minimum of a quadratic program, or of a polynomial of degree four, is NP-hard.

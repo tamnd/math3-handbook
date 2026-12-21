@@ -1,0 +1,12 @@
+key: mackey1951
+type: article
+authors: [George W. Mackey]
+title: On Induced Representations of Groups
+journal: American Journal of Mathematics
+volume: 73
+number: 3
+year: 1951
+pages: 576-592
+doi: 10.2307/2372309
+open: false
+note: Studies the representations of a group induced from a subgroup. It gives the decomposition of the restriction of an induced representation over the double cosets, and the test for an induced representation to be irreducible.

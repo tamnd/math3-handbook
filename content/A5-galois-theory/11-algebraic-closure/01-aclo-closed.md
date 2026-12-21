@@ -2,7 +2,7 @@
 title: Algebraically closed fields
 ---
 
-Over $\mathbb{Q}$ the polynomial $x^2 - 2$ has no root, and over $\mathbb{R}$ the polynomial $x^2 + 1$ has none. Over $\mathbb{C}$ every polynomial has a root, by the fundamental theorem of algebra. This section names that property, gives four forms of it, and proves that the algebraic numbers have it too.
+Over $\mathbb{C}$ every polynomial has a root, by the fundamental theorem of algebra. This section names that property, gives four forms of it, and proves that the algebraic numbers have it too.
 
 ## Four equivalent conditions
 
@@ -29,7 +29,7 @@ For a field $F$ the following are equivalent.
 (4) implies (1). Let $f$ have degree at least 1, and let $p$ be an irreducible factor of $f$. Then $E = F[x]/(p)$ is a field and a finite extension of $F$ of degree $\deg p$, by @thm:rquo-adjoin-root. A finite extension is algebraic (@thm:fext-finite-algebraic), so $E = F$ by (4), and $\deg p = 1$. The root of $p$ is a root of $f$ in $F$.
 :::
 
-Condition (2) says that every polynomial splits over $F$ (@def:splf-splits), so $F$ is its own splitting field for every polynomial. Condition (4) says that $F$ has no room left for algebraic elements. In terms of degrees, every finite extension of $F$ has degree 1.
+Condition (2) says that every polynomial splits over $F$ (@def:splf-splits). Condition (4) says that every finite extension of $F$ has degree 1.
 
 ::: example ex:aclo-closed-examples (Which fields are algebraically closed)
 1. $\mathbb{C}$ is algebraically closed. This is the fundamental theorem of algebra (@thm:fta-fundamental), proved in Chapter 6 as @thm:ftgt-fta.
@@ -38,11 +38,11 @@ Condition (2) says that every polynomial splits over $F$ (@def:splf-splits), so 
 4. $\mathbb{F}_p$ is not. Every $a \in \mathbb{F}_p$ has $a^p = a$, so $x^p - x + 1$ takes the value 1 at every element of $\mathbb{F}_p$. For $p = 3$ it is $x^3 - x + 1$, with the values $1, 1, 1$ at $0, 1, 2$.
 :::
 
-Part 4 of the example extends to every finite field (@exr:ffld-closure). For a finite field $K$ the polynomial $1 + \prod_{a \in K}(x - a)$ takes the value 1 at each element. So an algebraically closed field is infinite.
+Part 4 of the example extends to every finite field $K$ (@exr:ffld-closure): the polynomial $1 + \prod_{a \in K}(x - a)$ takes the value 1 at each element. So an algebraically closed field is infinite.
 
 ## The algebraic numbers
 
-The field $\overline{\mathbb{Q}}$ of the algebraic numbers is the set of complex numbers that are algebraic over $\mathbb{Q}$ (@ex:fext-algebraic-numbers). It is a subfield of $\mathbb{C}$ by @thm:fext-algebraic-subfield. It is much smaller than $\mathbb{C}$, and still every polynomial over it has a root in it. The proof works in any algebraically closed field.
+The field $\overline{\mathbb{Q}}$ of the algebraic numbers is the set of complex numbers that are algebraic over $\mathbb{Q}$ (@ex:fext-algebraic-numbers). It is much smaller than $\mathbb{C}$, and still algebraically closed, by a proof that works in any algebraically closed field.
 
 ::: proposition prop:aclo-qbar-closed (The algebraic elements of an algebraically closed field)
 Let $L/K$ be an extension with $L$ algebraically closed, and let $K'$ be the set of the elements of $L$ that are algebraic over $K$. Then $K'$ is a field, and it is algebraically closed. In particular $\overline{\mathbb{Q}}$ is algebraically closed.
@@ -52,7 +52,7 @@ Let $L/K$ be an extension with $L$ algebraically closed, and let $K'$ be the set
 $K'$ is an intermediate field of $L/K$ by @thm:fext-algebraic-subfield. Let $f \in K'[x]$ have degree at least 1. Since $L$ is algebraically closed, $f$ has a root $\alpha \in L$. The element $\alpha$ is algebraic over $K'$, since $f(\alpha) = 0$, and every element of $K'$ is algebraic over $K$. So $\alpha$ is algebraic over $K$ by @thm:fext-algebraic-tower, and $\alpha \in K'$. For the last sentence take $K = \mathbb{Q}$ and $L = \mathbb{C}$.
 :::
 
-The proof finds the root of $f$ in $\mathbb{C}$ and then shows that it lies in $\overline{\mathbb{Q}}$. It does not say how to find a polynomial with integer coefficients for the root. Take $f = x^2 - \sqrt 2$, with a root $\alpha = \sqrt[4]{2}$. Then $\alpha^4 = 2$, so $x^4 - 2$ is such a polynomial. In general one multiplies $f$ by its conjugates over $\mathbb{Q}$, as in Chapter 1.
+The proof does not say how to find a polynomial with integer coefficients for the root. For the root $\sqrt[4]{2}$ of $x^2 - \sqrt 2$ it is $x^4 - 2$, and in general one multiplies $f$ by its conjugates over $\mathbb{Q}$, as in Chapter 1.
 
 ::: pitfall pit:aclo-real-algebraic (Real algebraic numbers are not enough)
 The set $\overline{\mathbb{Q}} \cap \mathbb{R}$ of real algebraic numbers is a field, but it is not algebraically closed: $x^2 + 1$ has no root in it. @prop:aclo-qbar-closed needs a field $L$ that is algebraically closed, and $\mathbb{R}$ is not.

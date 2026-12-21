@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="187.83pt" height="188.39pt" viewBox="0 0 187.83 188.39">
 <!-- figure s14-slp-steeper from figs/S14/s14-slp-steeper.py, function steeper; fig:slp-steeper -->
-<metadata id="m3-figure">{"name": "s14-slp-steeper", "source": "figs/S14/s14-slp-steeper.py", "function": "steeper", "labels": ["fig:slp-steeper"], "sha256": "7e8200f1fce9406cc725365bbd3b42d74923722454feefca034ac4dfd0744a6a", "alt": "A coordinate plane from -4 to 4 in both directions. Three solid lines through the origin go up to the right: y = 1/3 x is the flattest, y = x is in the middle, and y = 3x is the steepest. A dashed line y = -x goes down to the right."}</metadata>
+<metadata id="m3-figure">{"name": "s14-slp-steeper", "source": "figs/S14/s14-slp-steeper.py", "function": "steeper", "labels": ["fig:slp-steeper"], "sha256": "3df17789dac15ea552e8b9ec00d1b5bf08c96bd885b1a3f6b933e83272305428", "alt": "A coordinate plane from -4 to 4 in both directions. Three solid lines through the origin go up to the right: y = 1/3 x is the flattest, y = x is in the middle, and y = 3x is the steepest. A dashed line y = -x goes down to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -79,40 +79,51 @@
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 35.67 -38.7 L 160.29 -163.32 " transform="matrix(0.997, 0, 0, -0.997, -10.643, 0.294)"/>
 <path fill="#1f2328" stroke-width="0.889" stroke="#1f2328" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(-0.705, -0.705, -0.705, 0.705, 26.385, 40.345)"/>
 <path fill="#1f2328" stroke-width="0.889" stroke="#1f2328" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0.705, 0.705, 0.705, -0.705, 147.658, 161.618)"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 184.46 103.17 L 178.64 103.17 C 178.09 103.17 177.64 103.62 177.64 104.16 L 177.64 109.17 C 177.64 109.72 178.09 110.16 178.64 110.16 L 184.46 110.16 C 185.01 110.16 185.46 109.72 185.46 109.17 L 185.46 104.16 C 185.46 103.62 185.01 103.17 184.46 103.17 Z M 184.46 103.17 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="179.132" y="108.585"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 83.84 1.98 L 78.02 1.98 C 77.47 1.98 77.03 2.43 77.03 2.98 L 77.03 9.98 C 77.03 10.54 77.47 10.98 78.02 10.98 L 83.84 10.98 C 84.39 10.98 84.83 10.54 84.83 9.98 L 84.83 2.98 C 84.83 2.43 84.39 1.98 83.84 1.98 Z M 83.84 1.98 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="78.515" y="7.398"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 27.04 103.17 L 18.3 103.17 C 17.76 103.17 17.31 103.62 17.31 104.16 L 17.31 109.41 C 17.31 109.96 17.76 110.41 18.3 110.41 L 27.04 110.41 C 27.58 110.41 28.03 109.96 28.03 109.41 L 28.03 104.16 C 28.03 103.62 27.58 103.17 27.04 103.17 Z M 27.04 103.17 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="18.802" y="108.902"/>
 <use xlink:href="#glyph-1-1" x="23.306" y="108.902"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 59.22 103.17 L 50.49 103.17 C 49.94 103.17 49.5 103.62 49.5 104.16 L 49.5 109.41 C 49.5 109.96 49.94 110.41 50.49 110.41 L 59.22 110.41 C 59.77 110.41 60.21 109.96 60.21 109.41 L 60.21 104.16 C 60.21 103.62 59.77 103.17 59.22 103.17 Z M 59.22 103.17 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="50.984" y="108.902"/>
 <use xlink:href="#glyph-1-2" x="55.489" y="108.902"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 121.3 103.17 L 117.08 103.17 C 116.53 103.17 116.09 103.62 116.09 104.16 L 116.09 109.41 C 116.09 109.96 116.53 110.41 117.08 110.41 L 121.3 110.41 C 121.85 110.41 122.3 109.96 122.3 109.41 L 122.3 104.16 C 122.3 103.62 121.85 103.17 121.3 103.17 Z M 121.3 103.17 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="117.574" y="108.902"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 153.48 103.17 L 149.26 103.17 C 148.71 103.17 148.27 103.62 148.27 104.16 L 148.27 109.41 C 148.27 109.96 148.71 110.41 149.26 110.41 L 153.48 110.41 C 154.04 110.41 154.48 109.96 154.48 109.41 L 154.48 104.16 C 154.48 103.62 154.04 103.17 153.48 103.17 Z M 153.48 103.17 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="149.757" y="108.902"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 83.84 161.71 L 75.11 161.71 C 74.56 161.71 74.11 162.16 74.11 162.71 L 74.11 167.96 C 74.11 168.5 74.56 168.95 75.11 168.95 L 83.84 168.95 C 84.39 168.95 84.83 168.5 84.83 167.96 L 84.83 162.71 C 84.83 162.16 84.39 161.71 83.84 161.71 Z M 83.84 161.71 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="75.605" y="167.446"/>
 <use xlink:href="#glyph-1-1" x="80.109" y="167.446"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 83.84 129.54 L 75.11 129.54 C 74.56 129.54 74.11 129.98 74.11 130.53 L 74.11 135.77 C 74.11 136.32 74.56 136.77 75.11 136.77 L 83.84 136.77 C 84.39 136.77 84.83 136.32 84.83 135.77 L 84.83 130.53 C 84.83 129.98 84.39 129.54 83.84 129.54 Z M 83.84 129.54 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="75.605" y="135.263"/>
 <use xlink:href="#glyph-1-2" x="80.109" y="135.263"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 83.84 65.2 L 79.61 65.2 C 79.06 65.2 78.62 65.64 78.62 66.19 L 78.62 71.44 C 78.62 71.98 79.06 72.43 79.61 72.43 L 83.84 72.43 C 84.39 72.43 84.83 71.98 84.83 71.44 L 84.83 66.19 C 84.83 65.64 84.39 65.2 83.84 65.2 Z M 83.84 65.2 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="80.109" y="70.926"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 83.84 33.01 L 79.61 33.01 C 79.06 33.01 78.62 33.46 78.62 34.01 L 78.62 39.25 C 78.62 39.8 79.06 40.25 79.61 40.25 L 83.84 40.25 C 84.39 40.25 84.83 39.8 84.83 39.25 L 84.83 34.01 C 84.83 33.46 84.39 33.01 83.84 33.01 Z M 83.84 33.01 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="80.109" y="38.743"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 84.77 102.24 L 80.55 102.24 C 80 102.24 79.55 102.68 79.55 103.23 L 79.55 108.54 C 79.55 109.09 80 109.53 80.55 109.53 L 84.77 109.53 C 85.32 109.53 85.76 109.09 85.76 108.54 L 85.76 103.23 C 85.76 102.68 85.32 102.24 84.77 102.24 Z M 84.77 102.24 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="81.042" y="107.97"/>
 </g>

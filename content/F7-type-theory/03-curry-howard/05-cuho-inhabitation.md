@@ -2,13 +2,13 @@
 title: Inhabitation
 ---
 
-By @thm:cuho-curry-howard, a formula is derivable in intuitionistic logic if and only if, as a type, it has a closed term. This section asks the second question directly: given a type, find a closed term or show that there is none. For the formulas without $\vee$ a search through normal terms answers it, and the search tree that fails explains why a formula such as Peirce's law has no proof.
+This section seeks, for a given type, a closed term or a proof that there is none. For the formulas without $\vee$ a search through normal terms answers it, and the search tree that fails explains why a formula such as Peirce's law has no proof.
 
 ## The problem
 
-A type $A$ is *inhabited* if there is a closed term $M$ with $\vdash M : A$, and $M$ is an inhabitant of $A$. The **inhabitation problem** asks, for a given type, whether it is inhabited. It is the type checking problem of Chapter 2 turned round: there the term is given and the type is sought, and here the type is given and a term is sought. Under the correspondence it is the problem of deciding $\vdash_{\mathrm{i}} A$, the provability problem of intuitionistic logic.
+A type $A$ is *inhabited* if there is a closed term $M$ with $\vdash M : A$, and $M$ is an inhabitant of $A$. The **inhabitation problem** asks, for a given type, whether it is inhabited. Under the correspondence it is the problem of deciding $\vdash_{\mathrm{i}} A$, the provability problem of intuitionistic logic.
 
-The search has two facts to work with. By @thm:cuho-normalization, if $A$ is inhabited then it has a normal inhabitant, so the search can look at normal terms only. And by @thm:cuho-subformula, all the types in a normal inhabitant of $A$ are subformulas of $A$, so the search sees only the finitely many formulas of $\operatorname{Sub}(A)$. In this section the formulas have no $\vee$; @sec:cuho-kripke deals with all formulas.
+By @thm:cuho-normalization, if $A$ is inhabited then it has a normal inhabitant, so the search can look at normal terms only. And by @thm:cuho-subformula, all the types in a normal inhabitant of $A$ are subformulas of $A$, so the search sees only the finitely many formulas of $\operatorname{Sub}(A)$. In this section the formulas have no $\vee$; @sec:cuho-kripke deals with all formulas.
 
 ## Goals and the search
 
@@ -136,7 +136,7 @@ func Inhabit(a *Prop) (*Term, *Node, error) {
 }
 ```
 
-The function `key` writes a goal with its formulas sorted, so that two contexts with the same set of formulas give the same goal, and `paths` lists the paths in a type. `ExampleInhabit` prints the search tree of the syllogism, with the goal and the note of each node:
+`ExampleInhabit` prints the search tree of the syllogism, with the goal and the note of each node:
 
 ```text
 ⊢ (p → q) → (q → r) → p → r   λx1
@@ -148,11 +148,11 @@ The function `key` writes a goal with its formulas sorted, so that two contexts 
 term: λx1:p → q.λx2:q → r.λx3:p.x2 (x1 x3)
 ```
 
-The first three steps introduce $\lambda$s until the goal is the variable $r$. Then the only formula that ends in $r$ is $q \to r$, so the term is $x_2$ applied to an argument of $q$, and the same reasoning gives $x_1 x_3$ for $q$. This is the term that @fig:cuho-opening drew. On $p \to p \to p$ the search returns $\lambda x_1{:}p.\lambda x_2{:}p.x_2$, since it tries the latest variable first; $\lambda x_1{:}p.\lambda x_2{:}p.x_1$ is the other normal inhabitant. A goal can repeat. On $\neg\neg\neg p \to \neg p$ the tree reaches the goal $p, \neg p, \neg\neg\neg p \vdash p$ and tries $x_3 : \neg p$ first, since $p \to \bot$ ends at $\bot$ and an abort would give $p$; but the argument of $x_3$ is the same goal again, and that branch fails before the search uses $x_2 : p$.
+The first three steps introduce $\lambda$s until the goal is the variable $r$. Then the only formula that ends in $r$ is $q \to r$, so the term is $x_2$ applied to an argument of $q$, and the same reasoning gives $x_1 x_3$ for $q$. This is the term that @fig:cuho-opening drew.
 
 ## Peirce's law
 
-F2 proved with a table of three truth values that Peirce's law $((p \to q) \to p) \to p$ has no intuitionistic derivation (@prop:psc-peirce-not-intuitionistic). The table shows that a derivation does not exist, but not why. The search tree shows why:
+F2 proved with a table of three truth values that Peirce's law $((p \to q) \to p) \to p$ has no intuitionistic derivation (@prop:psc-peirce-not-intuitionistic). The search tree shows why:
 
 ```text
 ⊢ ((p → q) → p) → p   λx1: fail
@@ -161,7 +161,7 @@ F2 proved with a table of three truth values that Peirce's law $((p \to q) \to p
       (p → q) → p, p ⊢ q   no hypothesis ends in q: fail
 ```
 
-@fig:cuho-search draws this tree beside the tree of the syllogism. In the tree of the syllogism each goal has one way to succeed; in the tree of Peirce's law the only way at each goal leads to a goal that no hypothesis can meet.
+@fig:cuho-search draws this tree beside the tree of the syllogism.
 
 ::: figure fig:cuho-search {fig=f7-cuho-search width=1.0}
 Two search trees of @alg:cuho-inhabit, with the root at the top. Each node is a goal $\Gamma \vdash A$, and each edge is marked with what the search does: a $\lambda$ for an implication, or the variable at the head of a spine. Left: the syllogism $(p \to q) \to (q \to r) \to p \to r$, where every goal is met and the term $\lambda x_1.\lambda x_2.\lambda x_3.x_2(x_1 x_3)$ can be read off the edges. Right: Peirce's law $((p \to q) \to p) \to p$, where the leaf goal $(p \to q) \to p, p \vdash q$ fails, since no hypothesis ends in $q$, and the failure goes back to the root.
@@ -174,8 +174,6 @@ The type $((p \to q) \to p) \to p$ has no closed term. So $\nvdash_{\mathrm{i}} 
 ::: proof
 Suppose it has a closed term. By @thm:cuho-normalization it has a closed normal term $N$, and by @lem:cuho-normal-shape $N$ is an introduction, since a closed term is not a spine, an abort or a case. So $N = \lambda x{:}(p \to q) \to p.N_1$ with $x : (p \to q) \to p \vdash N_1 : p$. The term $N_1$ is not an introduction, since $p$ is a variable, and it is not a case, since there is no $\vee$. A spine in this context has the head $x$, and its type is $(p \to q) \to p$ or $p$; none ends at $\bot$, so $N_1$ is not an abort, and $N_1 = x\,M$ with $x : (p \to q) \to p \vdash M : p \to q$. A spine in this context does not have the type $p \to q$, and $M$ is not an abort, since no spine type ends at $\bot$, nor a case, since there is no $\vee$; so $M$ is an introduction, $M = \lambda y{:}p.M_1$ with $x : (p \to q) \to p, y : p \vdash M_1 : q$. Now $M_1$ is not an introduction, since $q$ is a variable, and it is not a spine or an abort of a spine, since the types of the spines with the heads $x$ and $y$ are $(p \to q) \to p$, $p$ and $p$, none of which is $q$ or $\bot$. This is a contradiction.
 :::
-
-The proof follows the tree: to prove $p$, the only way is to use $(p \to q) \to p$, which asks for $p \to q$; to prove that, we may assume $p$, but nothing then gives $q$. The classical proof uses the excluded middle at this place: if $p$ holds we are done, and if $\neg p$ holds then $p \to q$ holds and the hypothesis gives $p$.
 
 ## Decidability
 
@@ -205,9 +203,7 @@ A branch is short, but the tree can be wide: a node can try many variables and p
 The inhabitation problem for the simply typed λ-calculus with $\to$ only, and so the provability problem of the implicational fragment of intuitionistic propositional logic, is PSPACE-complete [@statman1979].
 :::
 
-PSPACE is the class of problems that a machine can decide with an amount of memory that is bounded by a polynomial in the size of the input. The search of @alg:cuho-inhabit is in this class if it keeps only the current branch, of at most $s(s + 1)$ goals, and forgets each subtree when it has searched it. The program of the package keeps the whole tree so that it can print it, so it uses more memory. Statman's proof of the lower bound codes the truth of quantified Boolean formulas, a standard PSPACE-complete problem, into the inhabitation of implicational types. We do not prove it; @exr:cuho-statman1979 gives a simpler reduction of the same kind.
-
-The program on twenty formulas, `cuho -twenty`, prints a term for each formula with an inhabitant and a countermodel of @sec:cuho-kripke for each without. Fifteen of the twenty are inhabited. The five others are Peirce's law, $\neg\neg p \to p$, $(\neg q \to \neg p) \to p \to q$, $(\neg p \to p) \to p$ and $((p \to q) \to q) \to (q \to p) \to p$, all of them classical tautologies.
+PSPACE is the class of problems that a machine can decide with an amount of memory that is bounded by a polynomial in the size of the input. The search of @alg:cuho-inhabit is in this class if it keeps only the current branch, of at most $s(s + 1)$ goals, and forgets each subtree when it has searched it. We do not prove the lower bound; @exr:cuho-statman1979 gives a simpler reduction.
 
 ::: check chk:cuho-inhabitation
 1. Run the search by hand on $(p \to q \to r) \to q \to p \to r$ and give the term.

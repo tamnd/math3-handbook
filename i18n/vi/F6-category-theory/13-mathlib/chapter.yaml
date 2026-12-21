@@ -1,0 +1,9 @@
+title: "Lý thuyết phạm trù trong Mathlib"
+budget: 26
+concepts: [bundled-category]
+figures: [f6-ctml-map, f6-ctml-universes, f6-ctml-notation, f6-ctml-bundled, f6-ctml-reassoc, f6-ctml-limits, f6-ctml-folders, f6-ctml-project]
+sources: [mathlib2020, mathlib2026]
+source: content/F6-category-theory/13-mathlib/chapter.yaml
+source_hash: "f7c50385"
+translator: agent
+reviewed_by: ""

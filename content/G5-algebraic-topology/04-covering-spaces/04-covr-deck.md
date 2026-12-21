@@ -2,7 +2,7 @@
 title: Deck transformations and group actions
 ---
 
-The translations $x \mapsto x + n$ of the line move each fiber of $p \colon \mathbb{R} \to S^1$ along itself and commute with $p$. They form a group, and this group is $\pi_1(S^1)$. This section studies such symmetries, and then shows that a group that acts well on a simply connected space is the fundamental group of the orbit space.
+This section studies the symmetries of a covering space, such as the translations of $\mathbb{R}$ over $S^1$. Then it shows that a group that acts well on a simply connected space is the fundamental group of the orbit space.
 
 ## The deck group
 
@@ -47,7 +47,7 @@ $$ \varphi_g \varphi_h (\tilde{x}_0) = \varphi_g(\tilde{x}_0 \cdot [h]) = \varph
 So $\varphi_g \varphi_h$ and $\varphi_{gh}$ agree at $\tilde{x}_0$, and they are equal. The map is onto: a deck transformation $\varphi$ maps $\tilde{x}_0$ to some $\tilde{x}_0 \cdot [g]$, and then $[g] \in N(H)$ and $\varphi = \varphi_g$. Its kernel is the set of the $[g]$ with $\tilde{x}_0 \cdot [g] = \tilde{x}_0$, which is $H$ by @prop:covr-injective. The isomorphism @eq:covr-deck-group follows from the first isomorphism theorem (@thm:hom-first-isomorphism). If $H$ is normal, then $N(H)$ is the whole group, and if $\tilde{X}$ is simply connected, then $H$ is trivial.
 :::
 
-The fundamental group acts on the fiber from the right, and the deck group acts from the left. The isomorphism of the theorem turns one action into the other: $\varphi_g(\tilde{x}_0) = \tilde{x}_0 \cdot [g]$. Section 4.6 shows that the figure eight has a covering space with $3$ sheets whose deck group is trivial, so that covering space is not normal.
+The fundamental group acts on the fiber from the right, and the deck group acts from the left. The isomorphism of the theorem turns one action into the other: $\varphi_g(\tilde{x}_0) = \tilde{x}_0 \cdot [g]$.
 
 ## Covering space actions
 
@@ -57,7 +57,7 @@ Now we start from a group $G$ that acts on a space $Y$ by homeomorphisms (@def:a
 Let a group $G$ act on a space $Y$ by homeomorphisms. The action is a **covering space action** when each point $y \in Y$ has an open neighbourhood $V$ such that the sets $g V$, $g \in G$, are pairwise disjoint.
 :::
 
-Since $g V \cap h V = g (V \cap g^{-1} h V)$, it is enough that $V \cap g V$ is empty for each $g \ne 1$. A covering space action is free: $g y = y$ forces $g = 1$. Some books say properly discontinuous action, but this name has other meanings, and Mathlib uses it for a different condition.
+Since $g V \cap h V = g (V \cap g^{-1} h V)$, it is enough that $V \cap g V$ is empty for each $g \ne 1$. A covering space action is free: $g y = y$ forces $g = 1$. Some books say properly discontinuous action, but this name has other meanings.
 
 ::: lemma lem:covr-finite-free (Free actions of finite groups)
 A free action of a finite group $G$ on a Hausdorff space $Y$ is a covering space action.
@@ -121,7 +121,7 @@ The action @eq:covr-lens-action is a covering space action, and $\pi_1(L(m, r)) 
 Let $k \cdot (z_1, z_2) = (z_1, z_2)$. One of $z_1$ and $z_2$ is not $0$. If $z_1 \ne 0$, then $\zeta^k = 1$, so $m$ divides $k$. If $z_2 \ne 0$, then $\zeta^{k r} = 1$, so $m$ divides $k r$, and since $r$ is prime to $m$, $m$ divides $k$. So the action is free. The group is finite and $S^3$ is Hausdorff, so the action is a covering space action (@lem:covr-finite-free). The sphere $S^3$ is simply connected and locally path-connected, and @thm:covr-orbit gives $\pi_1(L(m, r)) \cong \mathbb{Z}/m$.
 :::
 
-The lens spaces $L(m, r)$ for a fixed $m$ have the same fundamental group, but they need not be homeomorphic. Reidemeister showed in 1935 that $L(m, r)$ and $L(m, r')$ are equivalent exactly when $r' \equiv \pm r^{\pm 1} \pmod m$ [@reidemeister1935]. He proved this for an equivalence by cells, and later work extended it to homeomorphisms. For instance $L(7, 1)$ and $L(7, 2)$ are homotopy equivalent but not homeomorphic.
+The lens spaces $L(m, r)$ for a fixed $m$ have the same fundamental group, but they need not be homeomorphic. For instance $L(7, 1)$ and $L(7, 2)$ are homotopy equivalent but not homeomorphic [@reidemeister1935].
 
 ::: check chk:covr-deck
 1. Find the deck transformation $\varphi_g$ of the plane over the torus for the class $g = (2, -1)$ in $\pi_1(T^2) \cong \mathbb{Z}^2$.

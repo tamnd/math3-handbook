@@ -1,7 +1,7 @@
 ---
 title: Chuẩn hóa chứng minh
 source: content/F7-type-theory/03-curry-howard/04-cuho-normalization.md
-source_hash: "58566363"
+source_hash: "6b977628"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,11 +10,9 @@ Một phép suy dẫn có thể chứng minh một công thức theo một lối
 
 ## Đường vòng
 
-Hãy nhìn một phép suy dẫn kết thúc bằng ${\to}\mathrm{E}$ mà tiền đề chính $A \to B$ của nó được suy dẫn bằng ${\to}\mathrm{I}$. Bên trái là một phép suy dẫn $D$ của $B$ từ giả thiết $A$ có nhãn $n$, được biến thành một phép suy dẫn của $A \to B$; bên phải là một phép suy dẫn $E$ của $A$. Khi đó quy tắc ${\to}\mathrm{E}$ cho $B$. Nhưng cùng $B$ đó có thể suy dẫn được mà không cần hai quy tắc này: lấy $D$, và thay vào chỗ mỗi lá $A$ có nhãn $n$ một bản sao của $E$. Kết quả là một phép suy dẫn của $B$ trong đó lần xuất hiện này của $A \to B$ không còn nữa. Trên các hạng thức, phép suy dẫn thứ nhất là $(\lambda x_n{:}A.M) N$ và phép thứ hai là $M[x_n := N]$, nên sự thay đổi là một bước $\beta$.
+Hãy nhìn một phép suy dẫn kết thúc bằng ${\to}\mathrm{E}$ mà tiền đề chính $A \to B$ của nó được suy dẫn bằng ${\to}\mathrm{I}$. Tiền đề $A \to B$ đến từ một phép suy dẫn $D$ của $B$ từ giả thiết $A$ có nhãn $n$, và tiền đề $A$ đến từ một phép suy dẫn $E$. Cùng $B$ đó có thể suy dẫn được mà không cần hai quy tắc này và không có lần xuất hiện này của $A \to B$: trong $D$, đặt một bản sao của $E$ vào chỗ mỗi lá $A$ có nhãn $n$. Trên các hạng thức, phép suy dẫn thứ nhất là $(\lambda x_n{:}A.M) N$ và phép thứ hai là $M[x_n := N]$, nên sự thay đổi là một bước $\beta$.
 
-Điều tương tự xảy ra với các phép nối khác. Một cặp bị tháo ra ngay lập tức, $\operatorname{fst} \langle M, N \rangle$, là một phép suy dẫn của $A$ suy dẫn ra $A \wedge B$ chỉ để quên $B$; phép suy dẫn $M$ của $A$ làm cùng việc đó mà không có đường vòng. Một case trên một phép nhúng, $\operatorname{case} (\operatorname{inl}_B M) \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2$, suy dẫn ra $A \vee B$ từ $A$ rồi lập luận theo các trường hợp; nhánh thứ nhất với phép suy dẫn $M$ của $A$ đặt vào chỗ $x$ làm cùng việc đó.
-
-Còn hai loại nữa, đến từ $\bot$ và $\vee$. Theo ký hiệu của các hạng thức, một *phép loại bỏ* là một hạng thức có một trong các dạng $M N$, $\operatorname{fst} M$, $\operatorname{snd} M$, $\operatorname{case} M \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2$ và $\operatorname{abort}_A M$, và $M$ là *phần chính* của nó; đó là hạng thức của tiền đề chính của quy tắc. Một *phép đưa vào* là một hạng thức có một trong các dạng $\lambda x{:}A.M$, $\langle M, N \rangle$, $\operatorname{inl}_B M$ và $\operatorname{inr}_A M$. Một phép loại bỏ $E[M]$ với phần chính $M$ nói phép loại bỏ làm gì với $M$: chẳng hạn, $E[M] = M N$ hoặc $E[M] = \operatorname{fst} M$.
+Các phép nối khác có các đường vòng cùng loại, và còn hai loại nữa, đến từ $\bot$ và $\vee$. Theo ký hiệu của các hạng thức, một *phép loại bỏ* là một hạng thức có một trong các dạng $M N$, $\operatorname{fst} M$, $\operatorname{snd} M$, $\operatorname{case} M \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2$ và $\operatorname{abort}_A M$, và $M$ là *phần chính* của nó; đó là hạng thức của tiền đề chính của quy tắc. Một *phép đưa vào* là một hạng thức có một trong các dạng $\lambda x{:}A.M$, $\langle M, N \rangle$, $\operatorname{inl}_B M$ và $\operatorname{inr}_A M$. Một phép loại bỏ $E[M]$ với phần chính $M$ nói phép loại bỏ làm gì với $M$: chẳng hạn, $E[M] = M N$ hoặc $E[M] = \operatorname{fst} M$.
 
 ::: definition def:cuho-detour (Đường vòng)
 Một **đường vòng** trong một hạng thức chứng minh là một hạng thức con thuộc một trong ba loại, và mỗi loại có một kết quả rút gọn.
@@ -29,9 +27,9 @@ và tương tự cho $\operatorname{inr}_A M$ với $N_2[y := M]$. Ta gọi chú
 Một bước $M \to M'$ thay một đường vòng trong $M$ bằng kết quả rút gọn của nó. Một hạng thức chứng minh là *chuẩn tắc* nếu nó không có đường vòng. Một phép suy dẫn có một đường vòng, hoặc là chuẩn tắc, nếu hạng thức chứng minh của nó có một đường vòng, hoặc là chuẩn tắc.
 :::
 
-Các bước thuộc loại thứ ba là các *phép chuyển giao hoán*. Một phép suy dẫn có ${\vee}\mathrm{E}$ suy dẫn ra $C$ hai lần, mỗi nhánh một lần, rồi loại bỏ $C$ ở dưới quy tắc; phép chuyển dời phép loại bỏ lên vào hai nhánh, nơi nó có thể gặp phép đưa vào của $C$ và tạo thành một đường vòng thuộc loại thứ nhất. Không có các bước này, một hạng thức chuẩn tắc vẫn có thể đưa vào một phép nối trong một nhánh của một case và loại bỏ nó ở dưới case, và tính chất công thức con dưới đây sẽ không đúng. Loại thứ hai làm điều tương tự cho ${\bot}\mathrm{E}$: một phép suy dẫn suy dẫn ra $B$ từ $\bot$ rồi loại bỏ $B$ có thể suy dẫn ra kết quả từ $\bot$ ngay lập tức.
+Các bước thuộc loại thứ ba là các *phép chuyển giao hoán*. Một phép suy dẫn có ${\vee}\mathrm{E}$ suy dẫn ra $C$ hai lần, mỗi nhánh một lần, rồi loại bỏ $C$ ở dưới quy tắc; phép chuyển dời phép loại bỏ lên vào hai nhánh, nơi nó có thể gặp phép đưa vào của $C$ và tạo thành một đường vòng thuộc loại thứ nhất. Không có các bước này, một hạng thức chuẩn tắc vẫn có thể đưa vào một phép nối trong một nhánh của một case và loại bỏ nó ở dưới case, và tính chất công thức con dưới đây sẽ không đúng.
 
-Mỗi bước giữ nguyên kiểu: với loại thứ nhất chứng minh là chứng minh của @thm:stlc-subject-reduction với bổ đề thế @prop:stlc-substitution, và với hai loại kia kết quả rút gọn được định kiểu bằng cùng các quy tắc như hạng thức, theo thứ tự ngược lại. Vậy một bước biến một hạng thức chứng minh của $A$ thành một hạng thức chứng minh của $A$, và theo @thm:cuho-curry-howard biến một phép suy dẫn của $A$ thành một phép suy dẫn khác của $A$ từ cùng các giả thiết mở hoặc ít hơn.
+Mỗi bước giữ nguyên kiểu: với loại thứ nhất chứng minh là chứng minh của @thm:stlc-subject-reduction với bổ đề thế @prop:stlc-substitution, và với hai loại kia kết quả rút gọn được định kiểu bằng cùng các quy tắc như hạng thức, theo thứ tự ngược lại. Vậy, theo @thm:cuho-curry-howard, một bước biến một phép suy dẫn của $A$ thành một phép suy dẫn khác của $A$ từ cùng các giả thiết mở hoặc ít hơn.
 
 @fig:cuho-detour cho thấy một đường vòng loại $\wedge$. Phép suy dẫn tạo cặp $\langle \operatorname{snd} x_1, \operatorname{fst} x_1 \rangle$ của $q \wedge p$ và lấy nửa thứ nhất của nó, tức là $\operatorname{snd} x_1$. Phép suy dẫn chuẩn tắc lấy nửa thứ hai của $x_1$ ngay lập tức.
 
@@ -161,8 +159,6 @@ func Normalize(g Context, m *Term, limit int) ([]*Term, []string, bool) {
 3  normal     λz:p ∨ p.λw:q.case z of inl x ⇒ ⟨x, w⟩ | inr y ⇒ ⟨y, w⟩
 ```
 
-Trong dãy thứ nhất, hạng thức chuẩn tắc nói: áp dụng nửa thứ hai của $z$, một chứng minh của $p \to q$, cho nửa thứ nhất. Đường vòng đã tạo một cặp gồm hai nửa của $z$ rồi tháo nó ra lại. Lệnh `cuho -normalize` in cùng vết đó cho một hạng thức đóng bất kỳ; với hạng thức $\lambda f{:}\bot.\operatorname{fst} (\operatorname{abort}_{p \wedge q} f)$ nó làm một bước loại $\bot$ tới $\lambda f{:}\bot.\operatorname{abort}_p f$.
-
 ## Chuẩn hóa
 
 ::: theorem thm:cuho-normalization (Chuẩn hóa chứng minh)
@@ -170,7 +166,7 @@ Trong dãy thứ nhất, hạng thức chuẩn tắc nói: áp dụng nửa th�
 2. Mọi hạng thức chứng minh đều có một dạng chuẩn tắc: một dãy bước nào đó xuất phát từ nó kết thúc ở một hạng thức chuẩn tắc [@prawitz1965].
 :::
 
-Vậy mọi phép suy dẫn trực giác đều có thể biến thành một phép suy dẫn chuẩn tắc của cùng công thức từ cùng các giả thiết mở hoặc ít hơn. Ta chứng minh phần 1 và lấy phần 2 từ Prawitz.
+Ta chứng minh phần 1 và lấy phần 2 từ Prawitz.
 
 ::: proof
 Phần 1 là chứng minh của Tait cho @thm:stlc-strong-normalization với các tích của @exr:stlc-products, và với hai thay đổi cho $\bot$. Đặt $\mathrm{Red}_\bot = \mathrm{SN}$, như với một nguyên tử, và gọi một hạng thức là *trung tính* nếu nó không phải là một phép trừu tượng hóa, không phải là một cặp và không phải là một abort. Khi đó các chứng minh của CR1 tới CR3 cho $A \to B$ và cho $A \wedge B$ đi qua như trước: trong trường hợp của CR3, một phép áp dụng $M N$ hoặc một phép chiếu $\operatorname{fst} M$ của một $M$ trung tính không có bước nào ở gốc, vì chỉ một phép đưa vào hoặc một abort ở đầu mới tạo ra một đường vòng ở gốc. Các biến là trung tính và vì thế khả quy, như trước. Còn lại là thêm trường hợp ${\bot}\mathrm{E}$ vào @thm:stlc-tait: nếu $M = \operatorname{abort}_A P$ với $\Gamma \vdash P : \bot$, thì $P[\vec{x} := \vec{N}] \in \mathrm{Red}_\bot = \mathrm{SN}$ theo giả thiết quy nạp, và @lem:cuho-abort cho $M[\vec{x} := \vec{N}] \in \mathrm{Red}_A$. Khi đó mọi hạng thức đều khả quy, và vì thế nằm trong SN theo CR1.
@@ -190,7 +186,7 @@ Nếu $A$ là một nguyên tử hoặc $\bot$, ta phải chỉ ra $\operatornam
 Nếu $A = B \to C$, lấy $N \in \mathrm{Red}_B$; ta chỉ ra $(\operatorname{abort}_A P) N \in \mathrm{Red}_C$ bằng CR3 cho $C$, vì phép áp dụng này là trung tính. Ở đây $N \in \mathrm{SN}$ theo CR1, và ta dùng quy nạp theo $\nu(N)$ và cặp của $P$. Các kết quả rút gọn một bước của nó là: kết quả rút gọn $\operatorname{abort}_C P$ của đường vòng ở gốc, nằm trong $\mathrm{Red}_C$ theo giả thiết quy nạp theo kiểu; và các hạng thức $(\operatorname{abort}_A P') N$, $(\operatorname{abort}_A Q) N$ và $(\operatorname{abort}_A P) N'$, nằm trong $\mathrm{Red}_C$ theo quy nạp theo $\nu(N)$ và cặp của $P$, với CR2 cho $N'$. Nếu $A = B \wedge C$, cùng lập luận đó áp dụng cho $\operatorname{fst} (\operatorname{abort}_A P)$ và $\operatorname{snd} (\operatorname{abort}_A P)$.
 :::
 
-Các phép chuyển giao hoán là lý do định lý được tách làm hai. Tính chuẩn hóa mạnh cũng đúng khi có chúng, nhưng chứng minh cần nhiều hơn phương pháp của Tait như Chương 2 trình bày: các hạng thức khả quy của $A \vee B$ phải được định nghĩa thông qua các hạng thức case tháo chúng ra, và Girard cho chứng minh theo dạng này [@girard1989]. Các phép thử của gói kiểm tra định lý trên các ví dụ không có $\vee$: `TestNormalize` lấy 400 công thức ngẫu nhiên không có $\vee$, dựng một đường vòng từ hạng thức của mỗi công thức có hạng thức, rút gọn nó về một dạng chuẩn tắc, và kiểm tra rằng mỗi bước giữ nguyên kiểu. Các công thức không có $\vee$, nên phép thử không chạm tới các phép chuyển giao hoán của phần 2.
+Các phép chuyển giao hoán là lý do định lý được tách làm hai. Tính chuẩn hóa mạnh cũng đúng khi có chúng, nhưng chứng minh cần nhiều hơn phương pháp của Tait như Chương 2 trình bày: các hạng thức khả quy của $A \vee B$ phải được định nghĩa thông qua các hạng thức case tháo chúng ra, và Girard cho chứng minh theo dạng này [@girard1989].
 
 ## Hình dạng của một hạng thức chuẩn tắc
 
@@ -208,8 +204,6 @@ trong đó các đối số $N$ trong các xương sống cũng là chuẩn tắ
 Bằng quy nạp theo hạng thức chuẩn tắc $M$. Nếu $M$ là một biến hoặc một phép đưa vào, nó có một trong các dạng, và các phần của nó là chuẩn tắc. Nếu $M$ là một phép loại bỏ, phần chính $P$ của nó là chuẩn tắc. Nó không phải là một phép đưa vào, vì khi đó $M$ sẽ là một đường vòng thuộc loại thứ nhất (một hạng thức có kiểu không thể loại bỏ một phép đưa vào của một phép nối khác). Nó không phải là một abort hay một case, vì khi đó $M$ sẽ là một đường vòng thuộc loại thứ hai hoặc thứ ba. Vậy theo giả thiết quy nạp $P$ là một xương sống, và $M$ là một xương sống dài hơn, hoặc $\operatorname{abort}_A P$, hoặc một case trên $P$.
 :::
 
-Bổ đề nói rằng một hạng thức chuẩn tắc được dựng thành hai tầng. Ở dưới, từ ngoài vào trong, là các phép đưa vào và các case; ở trên chúng, tại các lá, là các xương sống, bắt đầu từ một biến và chỉ tháo ra. Trong một phép suy dẫn, xương sống là một đường đi từ một giả thiết đi xuống qua các quy tắc loại bỏ, và các phép đưa vào đứng dưới nó. Prawitz gọi một đường đi như thế là một nhánh, và bổ đề nói rằng trên mỗi nhánh mọi phép loại bỏ đều đứng trước mọi phép đưa vào.
-
 ## Tính chất công thức con
 
 ::: theorem thm:cuho-subformula (Tính chất công thức con)
@@ -224,7 +218,7 @@ Trước hết ta chứng minh, với một xương sống $S$ có $\Gamma \vdas
 Bây giờ ta chứng minh định lý bằng quy nạp theo $N$, dùng các dạng của @lem:cuho-normal-shape. Nếu $N = \lambda x{:}B.N_1$ với $A = B \to C$, các kiểu trong $N_1$, theo giả thiết quy nạp, là các công thức con của $C$, của $B$ hoặc của $\Gamma$, và $B$ và $C$ là các công thức con của $A$. Các cặp và các phép nhúng cũng vậy. Nếu $N$ là một xương sống $x\,E_1 \cdots E_k$, đầu có kiểu $\Gamma(x)$, và mỗi tiền tố $x\,E_1 \cdots E_i$ có kiểu là một công thức con của $\Gamma(x)$. Một đối số $N_i$ trong $E_i$ có kiểu là vế trái $D$ của kiểu $D \to D'$ của tiền tố đứng trước nó, nên theo giả thiết quy nạp các kiểu trong $N_i$ là các công thức con của $D$ hoặc của $\Gamma$, và $D$ là một công thức con của $\Gamma(x)$. Nếu $N = \operatorname{abort}_A S$, các kiểu trong $S$ là các công thức con của $\Gamma$ theo trường hợp của xương sống, và kiểu của $N$ là chính $A$. Nếu $N = \operatorname{case} S \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2$, thì $S$ có một kiểu $B \vee C$ thuộc $\operatorname{Sub}$ của một công thức của $\Gamma$, và các kiểu trong $N_1$ là các công thức con của $A$, của $B$ hoặc của $\Gamma$ theo giả thiết quy nạp; $B$ là một công thức con của $B \vee C$. Điều tương tự đúng cho $N_2$.
 :::
 
-Chứng minh dùng hình dạng của các hạng thức chuẩn tắc ở một chỗ: trong trường hợp của xương sống, kiểu đến từ đầu, không phải từ kết luận. Không có các phép chuyển giao hoán thì chứng minh thất bại ở chỗ này, vì phần chính của một phép loại bỏ có thể là một case mà kiểu của nó không là công thức con của cái gì cả. Phép suy dẫn của @fig:cuho-detour cho thấy sự thất bại đối với một đường vòng thuộc loại thứ nhất: $q \wedge p$ không phải là một công thức con của $p \wedge q \to q$, dù $p$ và $q$ là.
+Chứng minh dùng hình dạng của các hạng thức chuẩn tắc ở một chỗ: trong trường hợp của xương sống, kiểu đến từ đầu, không phải từ kết luận. Phép suy dẫn của @fig:cuho-detour cho thấy tính chất này không đúng cho một phép suy dẫn có một đường vòng thuộc loại thứ nhất: $q \wedge p$ không phải là một công thức con của $p \wedge q \to q$, dù $p$ và $q$ là.
 
 ## Tính phi mâu thuẫn và tính chất tuyển
 
@@ -244,9 +238,9 @@ Nếu $\vdash_{\mathrm{i}} A \vee B$, thì $\vdash_{\mathrm{i}} A$ hoặc $\vdas
 Lấy một hạng thức đóng của $A \vee B$ và dạng chuẩn tắc $N$ của nó. Như trong chứng minh trước, $N$ không phải là một xương sống, một abort hay một case, vì các dạng này có một biến tự do. Vậy $N$ là một phép đưa vào có kiểu $A \vee B$, tức là $\operatorname{inl}_B N_1$ với $\vdash N_1 : A$ hoặc $\operatorname{inr}_A N_2$ với $\vdash N_2 : B$. Theo @thm:cuho-curry-howard, $\vdash_{\mathrm{i}} A$ trong trường hợp thứ nhất và $\vdash_{\mathrm{i}} B$ trong trường hợp thứ hai.
 :::
 
-**Tính chất tuyển** là cách đọc BHK của $\vee$ trở thành sự thật: một chứng minh của $A \vee B$ cho biết vế nào đúng, và dạng chuẩn tắc của chứng minh chỉ ra vế nào. Logic cổ điển không có tính chất này: theo lối cổ điển $\vdash p \vee \neg p$, nhưng cả $p$ lẫn $\neg p$ đều không suy dẫn được, vì mỗi công thức sai dưới một phép gán giá trị. Vậy mệnh đề cho thêm một chứng minh rằng $\nvdash_{\mathrm{i}} p \vee \neg p$.
+**Tính chất tuyển** là cách đọc BHK của $\vee$ trở thành sự thật: một chứng minh của $A \vee B$ cho biết vế nào đúng, và dạng chuẩn tắc của chứng minh chỉ ra vế nào. Logic cổ điển không có tính chất này: theo lối cổ điển $\vdash p \vee \neg p$, nhưng cả $p$ lẫn $\neg p$ đều không suy dẫn được, vì mỗi công thức sai dưới một phép gán giá trị.
 
-Chứng minh cũng cho một phương pháp. Để tìm xem vế nào của một chứng minh đóng của $A \vee B$ là đúng, hãy chuẩn hóa nó và nhìn vào hàm tạo ngoài cùng. Hạng thức $(\lambda x{:}p \to p.\operatorname{inl}_q x)(\lambda y{:}p.y)$ có kiểu $(p \to p) \vee q$, và một bước loại $\to$ cho $\operatorname{inl}_q (\lambda y{:}p.y)$, nên vế trái đúng và $\lambda y{:}p.y$ chứng minh nó.
+Chứng minh cũng cho một phương pháp: để tìm xem vế nào của một chứng minh đóng của $A \vee B$ là đúng, hãy chuẩn hóa nó và nhìn vào hàm tạo ngoài cùng.
 
 ::: check chk:cuho-normalization
 1. $\operatorname{snd} (\operatorname{abort}_{p \wedge q} f)$ là đường vòng loại nào, và kết quả rút gọn của nó là gì?

@@ -28,8 +28,6 @@ In each frame the two points of a crossing stay opposite, so each frame is a loo
 
 The belt trick of G4 is the same homotopy made from a belt (@fig:lgp-belt). Fix one end of a belt and turn the other end by $4 \pi$ about the belt's line. By the proposition, a motion that undoes this twist exists, and no motion undoes a twist of $2 \pi$.
 
-In physics, the double cover $\rho$ is the reason for spin: the state of an electron changes sign under the rotation by $2 \pi$. For $n \ge 3$ the group $SO(n)$ also has $\pi_1 \cong \mathbb{Z}/2$, and its universal cover is the spin group.
-
 ::: check chk:covr-link-g4
 1. In the ball model, a loop of rotations crosses the boundary sphere five times. Is it nullhomotopic in $SO(3)$?
 2. Find the two points of $S^3$ over the rotation $R(\mathbf{n}, \pi)$, by part 2 of @thm:lgp-su2-so3.

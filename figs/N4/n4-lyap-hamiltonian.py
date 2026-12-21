@@ -58,7 +58,7 @@ def hamiltonian(c):
     for e in EIGHT:
         c.path(e, color="accent", width=style.CTRL, closed=True)
     for o in ORB:
-        draw_orbit(c, o, BOX, at=0.12, width=style.VECTOR)
+        draw_orbit(c, o[::8], BOX, at=0.12, width=style.VECTOR)   # every 8th of the 7001 checked points
     c.point((-1.0, 0.0), r=2.0)
     c.point((1.0, 0.0), r=2.0)
     c.point((0.0, 0.0), hollow=True, r=2.0)

@@ -72,7 +72,7 @@ Dạng môđun là $\operatorname{Ind}(W \otimes \operatorname{Res}V) \cong \ope
 $$ \operatorname{Ind}\operatorname{Res}\chi = \chi \cdot \operatorname{Ind}1 = (2, 0, -1) \cdot (3, 1, 0) = 6, 0, 0, $$
 đó là đặc trưng chính quy $1 + \operatorname{sgn} + 2\chi$. Ta có thể kiểm tra điều này bằng bảng của $S_3$ và $C_2$. Từ $\operatorname{Res}\chi = 1 + \varepsilon$, luật thuận nghịch cho $\operatorname{Ind}1 = 1 + \chi$ và $\operatorname{Ind}\varepsilon = \operatorname{sgn} + \chi$, và tổng của chúng là $1 + \operatorname{sgn} + 2\chi$.
 
-Luật thuận nghịch cũng cho chuẩn của một đặc trưng cảm sinh, $\langle \operatorname{Ind}\psi, \operatorname{Ind}\psi \rangle_G = \langle \psi, \operatorname{Res}\operatorname{Ind}\psi \rangle_H$. Để dùng nó, ta cần $\operatorname{Res}\operatorname{Ind}\psi$. Chương 6 tính nó bằng các lớp kề kép $HxH$. Trong mục tiếp theo, $\psi = 1$, và các lớp kề kép trở thành các quỹ đạo của $H$.
+Luật thuận nghịch cũng cho chuẩn của một đặc trưng cảm sinh, $\langle \operatorname{Ind}\psi, \operatorname{Ind}\psi \rangle_G = \langle \psi, \operatorname{Res}\operatorname{Ind}\psi \rangle_H$. Để dùng nó, ta cần $\operatorname{Res}\operatorname{Ind}\psi$. Chương 6 tính nó bằng các lớp kép $HxH$. Trong mục tiếp theo, $\psi = 1$, và các lớp kép trở thành các quỹ đạo của $H$.
 
 ::: check chk:indr-reciprocity
 1. Dùng @fig:indr-reciprocity để tìm $\operatorname{Ind}_{C_3}^{S_3}\bar\lambda$, trong đó $\bar\lambda(r) = \omega^2$. Kiểm tra kết quả bằng công thức theo lớp.

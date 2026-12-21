@@ -55,7 +55,8 @@ ALT = ("A convex curve, rising from left to right, with two parabolas that touch
 @figure("c4-cvxf-strong-smooth", size=(WIDE, 2.5), aspect="auto", alt=ALT)
 def strong_smooth(c):
     c.view(-4.3, 5.4, -1.2, YMAX + 0.4)
-    c.axes(-4, 5, -1, YMAX, xlabel="x", ylabel="", xticks=[-2, 1, 2, 4], yticks=[2, 4])
+    c.axes(-4, 5, -1, YMAX, xlabel="x", ylabel="", xticks=[-2, 1, 2, 4], yticks=[2, 4],
+           halo=("x-2",))
     c.function(tang, -4, 5, n=2, ymax=YMAX, color="muted", width=0.5, dash="dashed")
     c.function(up, -4, 5, ymax=YMAX, color="ink", width=0.8)
     c.function(low, -4, 5, ymax=YMAX, color="ink", width=0.8, dash="dashed")

@@ -18,4 +18,5 @@ def family(c):
     assert q == (7, 3)
     vline(c, P, 7, BOX, color="ink", width=0.8, dash="dotted", label="x = 7", pos="above")
     line(c, P, 0, 3, BOX, color="ink", width=0.8, dash="dotted", label="y = 3", at=0.2, pos="above right")
-    dot(c, P, q, label="(7, 3)", pos="below right", check=L1)
+    dot(c, P, q, check=L1)
+    c.label(P(q), "(7, 3)", pos="below right", size="small", gap=4.4, halo=True)   # four lines meet at the dot

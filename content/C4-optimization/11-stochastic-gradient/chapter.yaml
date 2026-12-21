@@ -1,0 +1,5 @@
+title: Stochastic gradient methods
+budget: 30
+concepts: [finite-sum-problem, empirical-risk-minimization, stochastic-gradient, logistic-loss, stochastic-gradient-descent, robbins-monro-conditions, mini-batch, iterate-averaging, variance-reduction, svrg, adagrad, adam-method]
+figures: [c4-sgd-opening, c4-sgd-logistic, c4-sgd-mean, c4-sgd-two-phases, c4-sgd-rates, c4-sgd-minibatch, c4-sgd-averaging, c4-sgd-svrg, c4-sgd-adaptive]
+sources: [robbins1951, kiefer1952, polyak1992, nemirovski2009, johnson2013, schmidt2017, defazio2014, duchi2011, kingma2015, reddi2018, bottou2018, nesterov2018, nocedal2006]

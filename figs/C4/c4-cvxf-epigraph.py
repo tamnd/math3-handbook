@@ -43,5 +43,5 @@ def epigraph(a, b):
     b.point((-1, 0), color="ink")
     b.point((1, 0), color="ink")
     b.point((0, 0), color="ink", hollow=True)
-    b.point((0, 1), label="g(0) = 1", pos="above", color="accent")
+    b.point((0, 1), label="g(0) = 1", pos="above right", color="accent")
     b.caption = r"$g(x) = (x^2 - 1)^2$, not convex"

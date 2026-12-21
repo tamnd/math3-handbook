@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.18pt" height="136.77pt" viewBox="0 0 306.18 136.77">
 <!-- figure s16-cop-varignon from figs/S16/s16-cop-figs.py, function varignon; fig:cop-varignon -->
-<metadata id="m3-figure">{"name": "s16-cop-varignon", "source": "figs/S16/s16-cop-figs.py", "function": "varignon", "labels": ["fig:cop-varignon"], "sha256": "fea7a005fd09c082345e0ef6cff7f62bdf4dde73001da1ace7b0600b4a571aa2"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cop-varignon", "source": "figs/S16/s16-cop-figs.py", "function": "varignon", "labels": ["fig:cop-varignon"], "sha256": "86c00f22f7946074826f19bccfe3165a7b8c90cba74b5708f58a1c98725ce0a5"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

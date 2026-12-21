@@ -1,12 +1,12 @@
 ---
 title: Ước lượng Monte Carlo và sai số của chúng
 source: content/P1-probability/13-simulation/06-sim-monte-carlo.md
-source_hash: "72c002db"
+source_hash: "6a1c785a"
 translator: agent
 reviewed_by: ""
 ---
 
-Một mô phỏng thường kết thúc bằng một con số: một kỳ vọng, một xác suất, một tích phân. Chương 10 ước lượng những con số như vậy bằng các trung bình mẫu, với một khoảng sai số từ bất đẳng thức Hoeffding cho các biến bị chặn (@alg:monte-carlo). Chương 11 cho một khoảng sai số sắc hơn từ định lý giới hạn trung tâm (@ex:clt-monte-carlo). Mục này gộp hai điều đó lại thành sai số chuẩn của một ước lượng Monte Carlo, rồi chỉ ra hai cách làm sai số nhỏ hơn với cùng số mẫu.
+Một mô phỏng thường kết thúc bằng một con số: một kỳ vọng, một xác suất, một tích phân. Chương 10 ước lượng những con số như vậy bằng các trung bình mẫu, với một khoảng sai số từ bất đẳng thức Hoeffding cho các biến bị chặn (@alg:monte-carlo). Chương 11 cho một khoảng sai số sắc hơn từ định lý giới hạn trung tâm (@ex:clt-monte-carlo).
 
 ## Ước lượng và sai số của nó
 
@@ -16,7 +16,7 @@ $$ \hat\theta_n = \frac1n \sum_{k=1}^{n} h(X_k) . $$
 Với phương sai mẫu $s_n^2 = \frac{1}{n - 1} \sum_{k=1}^{n} \big( h(X_k) - \hat\theta_n \big)^2$, số $s_n / \sqrt n$ là [sai số chuẩn]{.idx} của ước lượng.
 :::
 
-Ước lượng này bao quát nhiều trường hợp. Một xác suất $\mathbb{P}(X \in A)$ là kỳ vọng của $h = \mathbf{1}_A$. Một tích phân $\int_0^1 h(u) \, du$ là $\mathbb{E}[h(U)]$ với một biến đều $U$. Lấy một đại lượng mà một mô phỏng tính ra, chẳng hạn độ dài của một hàng đợi sau một giờ. Kỳ vọng của nó là $\mathbb{E}[h(U_1, U_2, \dots)]$, trong đó $h$ chạy mô phỏng trên các số đều mà nó rút ra.
+Ước lượng này bao quát nhiều trường hợp. Một xác suất $\mathbb{P}(X \in A)$ là kỳ vọng của $h = \mathbf{1}_A$. Một tích phân $\int_0^1 h(u) \, du$ là $\mathbb{E}[h(U)]$ với một biến đều $U$.
 
 ::: theorem thm:monte-carlo-error (Sai số của một ước lượng Monte Carlo)
 Cho $\hat\theta_n$ là ước lượng Monte Carlo của $\theta = \mathbb{E}[h(X)]$, và cho $\sigma^2 = \operatorname{Var}(h(X))$. Khi đó:
@@ -31,13 +31,13 @@ $$ \mathbb{P}\Big( |\hat\theta_n - \theta| \le z \frac{\sigma}{\sqrt n} \Big) \t
 Các biến $Y_k = h(X_k)$ độc lập với phân phối của $h(X)$ (@prop:jd-functions-independent), với kỳ vọng $\theta$ và phương sai $\sigma^2$. Phần 1 là tính tuyến tính của kỳ vọng và @thm:variance-of-sum cho các biến độc lập: $\operatorname{Var}(\hat\theta_n) = \frac{1}{n^2} \cdot n \sigma^2$. Phần 2 là luật mạnh số lớn (@thm:strong-law) cho các $Y_k$. Với phần 3, tổng chuẩn hóa $Z_n = \sqrt n (\hat\theta_n - \theta) / \sigma$ hội tụ theo phân phối đến $\mathcal N(0, 1)$ theo @thm:clt. Vì $\Phi$ liên tục, $\mathbb{P}(-z \le Z_n \le z) \to \Phi(z) - \Phi(-z) = 2\Phi(z) - 1$.
 :::
 
-Trong thực hành $\sigma$ chưa biết, và chương trình dùng $s_n$ thay cho nó. Khi đó khoảng $\hat\theta_n \pm 1.96 \, s_n / \sqrt n$ có mức tiệm cận $0.95$, như @def:confidence-interval và nhận xét sau nó đã nói. Đây là khoảng sai số của một ước lượng Monte Carlo: hãy báo cáo ước lượng cùng với sai số chuẩn của nó, và người đọc có thể tự lập khoảng.
+Trong thực hành $\sigma$ chưa biết, và chương trình dùng $s_n$ thay cho nó. Khi đó khoảng $\hat\theta_n \pm 1.96 \, s_n / \sqrt n$ có mức tiệm cận $0.95$, như @def:confidence-interval và nhận xét sau nó đã nói.
 
 Ba sự kiện suy ra từ định lý, và chúng chi phối thực hành mô phỏng.
 
 - Sai số giảm như $1/\sqrt n$. Thêm một chữ số đúng cần gấp 100 lần số mẫu.
 - Hằng số là độ lệch chuẩn $\sigma$ của một mẫu. Để giảm sai số đi một nửa, ta có thể lấy gấp bốn lần số mẫu, hoặc tìm một biến có cùng kỳ vọng và độ lệch chuẩn bằng một nửa.
-- Tốc độ không phụ thuộc vào số chiều. Một tổng Riemann trên một lưới có $n$ điểm trong $d$ chiều có sai số bậc $n^{-1/d}$ với một hàm trơn, còn Monte Carlo giữ được $n^{-1/2}$. Trong 1 chiều, Monte Carlo thua công thức hình thang. Trong 10 chiều, nó thắng.
+- Tốc độ không phụ thuộc vào số chiều. Một tổng Riemann trên một lưới có $n$ điểm trong $d$ chiều có sai số bậc $n^{-1/d}$ với một hàm trơn, còn Monte Carlo giữ được $n^{-1/2}$.
 
 Các hàm `MonteCarlo` và `estimate` của `examples/P1/sampling` tính ước lượng và sai số chuẩn của nó.
 
@@ -61,7 +61,7 @@ Sai số chuẩn bám sát $\sigma / \sqrt n$, ngay cả với $n = 100$. Các s
 
 Trước một lần chạy dài, một lần chạy ngắn cho một ước lượng của $\sigma$. Để đạt nửa độ rộng $\varepsilon$ của một khoảng 95 phần trăm, giải $1.96 \, \sigma / \sqrt n = \varepsilon$:
 $$ n = \Big( \frac{1.96 \, \sigma}{\varepsilon} \Big)^2 . $$
-Với một xác suất $p = 10^{-6}$, $\sigma \approx 10^{-3}$, và sai số tương đối 10 phần trăm ($\varepsilon = 10^{-7}$) cần $3.84 \cdot 10^8$ mẫu. Phần lớn chúng không cho thấy gì. Các biến cố hiếm cần các phương pháp của phần tiếp theo hoặc của @exr:sim-importance.
+Với một xác suất $p = 10^{-6}$, $\sigma \approx 10^{-3}$, và sai số tương đối 10 phần trăm ($\varepsilon = 10^{-7}$) cần $3.84 \cdot 10^8$ mẫu. Các biến cố hiếm cần các phương pháp của phần tiếp theo hoặc của @exr:sim-importance.
 
 ## Biến đối nghịch
 
@@ -85,7 +85,7 @@ Một cặp tốn hai lần tính $h$. Phép so sánh công bằng là với tru
 
 Với $h(u) = e^u$, tích $h(U) h(1 - U) = e$ là một hằng số. Vậy
 $$ \operatorname{Cov}\big(e^U, e^{1-U}\big) = e - (e - 1)^2 \approx -0.234211 , \qquad \rho \approx \frac{-0.234211}{0.242036} \approx -0.968 . $$
-Phương sai của một cặp là $\frac{0.242036}{2} \cdot 0.0323 \approx 0.00391$, so với $0.121018$ của hai mẫu độc lập: một thừa số khoảng 31. Với $10^5$ lần tính $h$, phép kiểm thử của gói tìm được sai số chuẩn $0.000279$ với các cặp đối nghịch, so với $0.001557$ của Monte Carlo thông thường, một tỉ số phương sai bằng $31.1$.
+Phương sai của một cặp là $\frac{0.242036}{2} \cdot 0.0323 \approx 0.00391$, so với $0.121018$ của hai mẫu độc lập: một thừa số khoảng 31.
 
 ## Biến điều khiển
 
@@ -97,7 +97,7 @@ trong đó $h$ và $c$ thay cho $h(X)$ và $c(X)$. Hàm bậc hai theo $b$ này 
 $$ b^* = \frac{\operatorname{Cov}(h, c)}{\operatorname{Var}(c)} , \qquad v(b^*) = \sigma^2 \big( 1 - \rho_{hc}^2 \big) , $$ {#eq:sim-control}
 trong đó $\rho_{hc}$ là hệ số tương quan của $h(X)$ và $c(X)$ (@exr:sim-control-optimal). Một biến điều khiển tương quan mạnh với $h$, theo chiều nào cũng được, loại bỏ phần lớn phương sai. Chương trình không biết $b^*$, và nó ước lượng hệ số này bằng hiệp phương sai mẫu và phương sai mẫu. Hàm `Control` của gói làm việc đó.
 
-Với $h(u) = e^u$, lấy $c(u) = u$, với $\mu_c = \frac12$ và $\operatorname{Var}(c) = \frac1{12}$. Khi đó $\operatorname{Cov}(e^U, U) = \mathbb{E}[U e^U] - \frac{e - 1}{2} = 1 - \frac{e-1}{2} \approx 0.140859$, nên $b^* \approx 1.690$ và $\rho_{hc}^2 \approx 0.9837$. Phương sai giảm theo thừa số $1 / (1 - 0.9837) \approx 61$. Phép thử tìm được sai số chuẩn $0.000198$ và tỉ số $61.7$, với $b$ được ước lượng từ chính $10^5$ mẫu đó.
+Với $h(u) = e^u$, lấy $c(u) = u$, với $\mu_c = \frac12$ và $\operatorname{Var}(c) = \frac1{12}$. Khi đó $\operatorname{Cov}(e^U, U) = \mathbb{E}[U e^U] - \frac{e - 1}{2} = 1 - \frac{e-1}{2} \approx 0.140859$, nên $b^* \approx 1.690$ và $\rho_{hc}^2 \approx 0.9837$. Phương sai giảm theo thừa số $1 / (1 - 0.9837) \approx 61$.
 
 ::: pitfall pit:sim-dependent-error (Một sai số chuẩn từ các mẫu phụ thuộc)
 Sai số chuẩn $s_n / \sqrt n$ giả định các mẫu độc lập. Hai giá trị của một cặp đối nghịch phụ thuộc nhau, nên chương trình phải tính sai số chuẩn từ $n/2$ trung bình của các cặp, không phải từ $n$ giá trị, như hàm `Antithetic` làm. Điều tương tự đúng với các trạng thái của một xích Markov trong @sec:sim-metropolis, nơi sai số có thể lớn gấp nhiều lần $s_n / \sqrt n$.

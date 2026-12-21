@@ -1,0 +1,9 @@
+key: reddi2018
+type: inproceedings
+authors: [Sashank J. Reddi, Satyen Kale, Sanjiv Kumar]
+title: On the convergence of Adam and beyond
+venue: 6th International Conference on Learning Representations (ICLR 2018)
+year: 2018
+url: https://arxiv.org/abs/1904.09237
+open: true
+note: Gives a convex online problem on an interval on which Adam converges to the worst point, traces the failure to the exponential average of the squared gradients, and proposes AMSGrad, which keeps the maximum of these averages.

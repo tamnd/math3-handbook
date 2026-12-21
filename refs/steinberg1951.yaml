@@ -1,0 +1,12 @@
+key: steinberg1951
+type: article
+authors: [Robert Steinberg]
+title: A geometric approach to the representations of the full linear group over a Galois field
+journal: Transactions of the American Mathematical Society
+volume: 71
+number: 2
+year: 1951
+pages: 274-282
+doi: 10.1090/S0002-9947-1951-0043784-0
+open: true
+note: Builds representations of the general linear group over a finite field from its action on flags of subspaces.

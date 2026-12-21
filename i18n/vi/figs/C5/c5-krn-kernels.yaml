@@ -1,0 +1,4 @@
+# The labels of figs/C5/c5-krn-kernels.py in Vietnamese.
+"(a)~linear, $xy$": "(a)~tuyến tính, $xy$"
+"(b)~polynomial, $(1 + xy)^2$": "(b)~đa thức, $(1 + xy)^2$"
+"(c)~Gaussian, $e^{-(x - y)^2 / 2}$": "(c)~Gauss, $e^{-(x - y)^2 / 2}$"

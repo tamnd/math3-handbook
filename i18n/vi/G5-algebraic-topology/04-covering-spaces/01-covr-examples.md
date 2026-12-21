@@ -1,12 +1,12 @@
 ---
 title: "Tháo cuộn"
 source: content/G5-algebraic-topology/04-covering-spaces/01-covr-examples.md
-source_hash: "0f96bda4"
+source_hash: "1f48b9b0"
 translator: agent
 reviewed_by: ""
 ---
 
-Chương 2 đã tính $\pi_1(S^1)$ bằng cách nâng các vòng từ đường tròn lên đường thẳng, và phía trên mỗi cung ngắn của đường tròn, đường thẳng là một chồng các bản sao của cung đó. Mục này thu thập thêm những ánh xạ thuộc loại này. Mỗi ánh xạ tháo cuộn một không gian thành một không gian đơn giản hơn, và các vòng trở thành các đường.
+Mục này thu thập thêm những ánh xạ giống như đường thẳng nằm trên đường tròn ở Chương 2. Mỗi ánh xạ tháo cuộn một không gian thành một không gian đơn giản hơn, và các vòng trở thành các đường.
 
 ## Năm bức tranh
 
@@ -41,7 +41,7 @@ Mặt cầu phía trên mặt phẳng xạ ảnh. (a) Mặt cầu $S^2$ với ba
 :::
 
 ::: example ex:covr-tree (Cây phía trên hình số tám)
-Cho $\Gamma$ là đồ thị Cayley của $F_2$ và $S^1 \vee S^1$ là hình số tám của @ex:svk-figure-eight, với các vòng $a$ và $b$ tại $x_0$. Ánh xạ $p \colon \Gamma \to S^1 \vee S^1$ của @sec:svk-graphs gửi mỗi đỉnh tới $x_0$, mỗi cạnh mang nhãn $a$ đi một vòng quanh đường tròn $a$, và mỗi cạnh mang nhãn $b$ đi một vòng quanh đường tròn $b$. Cho $U$ là tập mở gồm các điểm của $S^1 \vee S^1$ có khoảng cách tới $x_0$ dọc theo các đường tròn nhỏ hơn $\frac12$, tức sao mở của $x_0$. Nó là một hình chữ thập có bốn nhánh. Tạo ảnh của nó là hợp của các sao mở của các đỉnh của $\Gamma$, đó là các hình chữ thập rời nhau, và $p$ ánh xạ mỗi hình đồng phôi lên $U$. Một từ theo $a$ và $b$ nâng thành đường đi từ $1$ đọc từ đó, và đường đi này khép kín đúng khi từ đó rút gọn về $1$ (@fig:covr-tree).
+Cho $\Gamma$ là đồ thị Cayley của $F_2$ và $S^1 \vee S^1$ là hình số tám của @ex:svk-figure-eight, với các vòng $a$ và $b$ tại $x_0$. Ánh xạ $p \colon \Gamma \to S^1 \vee S^1$ của @sec:svk-graphs gửi mỗi đỉnh tới $x_0$, mỗi cạnh mang nhãn $a$ đi một vòng quanh đường tròn $a$, và mỗi cạnh mang nhãn $b$ đi một vòng quanh đường tròn $b$. Cho $U$ là tập mở gồm các điểm của $S^1 \vee S^1$ có khoảng cách nhỏ hơn $\frac12$ tới $x_0$ dọc theo các đường tròn, tức sao mở của $x_0$. Nó là một hình chữ thập có bốn nhánh. Tạo ảnh của nó là hợp của các sao mở của các đỉnh của $\Gamma$, đó là các hình chữ thập rời nhau, và $p$ ánh xạ mỗi hình đồng phôi lên $U$. Một từ theo $a$ và $b$ nâng thành đường đi từ $1$ đọc từ đó, và đường đi này khép kín đúng khi từ đó rút gọn về $1$ (@fig:covr-tree).
 :::
 
 ::: figure fig:covr-tree {fig=g5-covr-tree width=0.95}
@@ -58,9 +58,7 @@ Trong mỗi ví dụ, một nhóm tác động lên một không gian và $p$ l�
 
 Ánh xạ lũy thừa $z \mapsto z^n$ là ánh xạ quỹ đạo của các căn bậc $n$ của đơn vị, chúng tác động bởi phép nhân. Cây là ánh xạ quỹ đạo của $F_2$, nhóm này tác động lên $\Gamma$ bởi phép nhân trái (@sec:covr-deck).
 
-Trong mỗi trường hợp, mỗi điểm $y$ có một lân cận $V$ mà các ảnh $g V$ đôi một rời nhau, chẳng hạn một hình vuông mở cạnh $1$ trong mặt phẳng. Khi đó các ảnh $g V$ là các lá nằm trên $p(V)$. Mục 4.4 tính $\pi_1$ của các không gian quỹ đạo như vậy từ nhóm.
-
-Không phải ánh xạ quỹ đạo nào cũng có tính chất này. Các phép tịnh tiến bởi $\mathbb{Q}$ có các quỹ đạo trù mật, nên không khoảng nào có các ảnh rời nhau, và $\mathbb{R} / \mathbb{Q}$ có tôpô thô (@exr:spq-r-mod-q).
+Trong mỗi trường hợp, mỗi điểm $y$ có một lân cận $V$ mà các ảnh $g V$ đôi một rời nhau, chẳng hạn một hình vuông mở cạnh $1$ trong mặt phẳng. Khi đó các ảnh $g V$ là các lá nằm trên $p(V)$.
 
 ::: check chk:covr-examples
 1. Hãy liệt kê ba tạo ảnh của $-1$ qua ánh xạ $z \mapsto z^3$, và phép nâng từ $1$ của vòng $\omega_2$ qua ánh xạ này. Phép nâng đó có phải là một vòng không?

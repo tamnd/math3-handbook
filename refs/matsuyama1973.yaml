@@ -1,0 +1,13 @@
+key: matsuyama1973
+type: article
+authors: [Hiroshi Matsuyama]
+title: "Solvability of groups of order 2^a p^b"
+journal: Osaka Journal of Mathematics
+volume: 10
+number: 2
+year: 1973
+pages: 375-378
+doi: 10.18910/9541
+url: https://hdl.handle.net/11094/9541
+open: true
+note: Treats the case of the prime 2 without characters, which completes with Goldschmidt's paper a short proof of Burnside's theorem without characters.

@@ -88,6 +88,6 @@ def markowitz(c):
     c.curve(HYP, color="muted", width=0.6)
     c.curve(FRONT, color="accent", width=1.4)
     for i in range(3):
-        c.point((np.sqrt(SIGMA[i, i]), MU[i]), label=str(i + 1), pos="above left" if i == 2 else "below right")
+        c.point((np.sqrt(SIGMA[i, i]), MU[i]), label=str(i + 1), pos="below left" if i == 0 else "below right")
     c.label((S1, LO), "0.0661", pos="right", size="footnotesize")
     c.label((S1, HI), "0.1223", pos="right", size="footnotesize")

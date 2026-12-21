@@ -1,9 +1,9 @@
 """N4, Chapter 4, fig:dep-lorenz. The Lorenz attractor seen in the (x, z) plane.
 
 The solution starts at the point xi of n4kit.lorenz_start, near the attractor, and runs for 0 <= t <= 40 by rk4
-with h = 0.002. The figure draws (x(t), z(t)) and the three equilibria: the origin and C+- = (+-sqrt(72),
-+-sqrt(72), 27). The program checks that C+- are zeros of the field, and that the solution stays in the box
-|x| < 20, 0 < z < 50 and visits both halves x > 0 and x < 0 many times.
+with h = 0.002. The figure draws (x(t), z(t)) at every second step, and the three equilibria: the origin and
+C+- = (+-sqrt(72), +-sqrt(72), 27). The program checks that C+- are zeros of the field, and that the solution
+(at every step) stays in the box |x| < 20, 0 < z < 50 and visits both halves x > 0 and x < 0 many times.
 """
 
 import math
@@ -31,9 +31,9 @@ H_IN = 2.6
 def lorenz_fig(c):
     c.view(-23, 24, -4, 53)
     c.axes(-20, 20, 0, 48, xlabel="x", ylabel="z", xticks=[-10, 10], yticks=[10, 20, 30, 40], zero="")
-    pts = [(float(x), float(z)) for x, z in zip(XS[:, 0], XS[:, 2])]
-    for k in range(0, len(pts) - 1, 2000):
-        c.path(pts[k:k + 2001], color="ink", width=0.3)
+    pts = [(float(x), float(z)) for x, z in zip(XS[::2, 0], XS[::2, 2])]   # every 2nd of the checked points
+    for k in range(0, len(pts) - 1, 1000):
+        c.path(pts[k:k + 1001], color="ink", width=0.3)
     for s in (1, -1):
         c.point((s * Q, 27), r=2.0, color="accent")
     c.label((Q, 27), r"C_+", pos="right", color="accent", size="footnotesize", halo=True, gap=5)

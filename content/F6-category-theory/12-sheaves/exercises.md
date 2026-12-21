@@ -89,4 +89,4 @@ example {X : TopCat.{0}} (F : TopCat.Sheaf (Type 0) X) {ι : Type} (U : ι → O
 
 - Continuity, differentiability and local constancy are local, and boundedness is not. Find another condition on functions, and decide whether it gives a sheaf.
 - A sheaf is a functor, a space over $X$, and a family of stalks glued by sections. Which of the three views made each proof of the chapter easiest?
-- A small project: with the package `sheaf`, compute the sheafifications of random presheaves on the $29$ topologies on $3$ points, and check @thm:shv-stalks-iso on the units.
+- A small project: with the package `sheaf`, compute the sheafifications of random presheaves on the $29$ topologies on $3$ points, and check that each unit map $\eta \colon P \to P^{\#}$ is a bijection on stalks.

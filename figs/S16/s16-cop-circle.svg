@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.52pt" height="115.62pt" viewBox="0 0 291.52 115.62">
 <!-- figure s16-cop-circle from figs/S16/s16-cop-figs.py, function circle; fig:cop-circle -->
-<metadata id="m3-figure">{"name": "s16-cop-circle", "source": "figs/S16/s16-cop-figs.py", "function": "circle", "labels": ["fig:cop-circle"], "sha256": "fea7a005fd09c082345e0ef6cff7f62bdf4dde73001da1ace7b0600b4a571aa2"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cop-circle", "source": "figs/S16/s16-cop-figs.py", "function": "circle", "labels": ["fig:cop-circle"], "sha256": "86c00f22f7946074826f19bccfe3165a7b8c90cba74b5708f58a1c98725ce0a5"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

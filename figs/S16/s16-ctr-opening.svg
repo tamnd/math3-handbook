@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.09pt" height="154.98pt" viewBox="0 0 311.09 154.98">
 <!-- figure s16-ctr-opening from figs/S16/s16-ctr-figs.py, function opening; fig:ctr-opening -->
-<metadata id="m3-figure">{"name": "s16-ctr-opening", "source": "figs/S16/s16-ctr-figs.py", "function": "opening", "labels": ["fig:ctr-opening"], "sha256": "c37ef3393fe05d64b03e434bb543cd19106695841764b1e8eb6d6d1c23999a0a"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ctr-opening", "source": "figs/S16/s16-ctr-figs.py", "function": "opening", "labels": ["fig:ctr-opening"], "sha256": "a4401d1200c7f00ff2a3d3ced298990e00f14d4447df5d4b838368deaee7fc47"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -56,6 +56,7 @@
 <path fill="none" stroke-width="0.797" stroke="#b45309" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 62.45 -119.06 L 62.45 -13.44 " transform="matrix(0.997, 0, 0, -0.997, -11.409, 2.601)"/>
 <path fill="none" stroke-width="0.498" stroke="#b45309" stroke-miterlimit="10" d="M 67.92 -112.51 L 67.92 -107.04 L 62.45 -107.04 " transform="matrix(0.997, 0, 0, -0.997, -11.409, 2.601)"/>
 <path fill="#b45309" d="M 52.55 79.03 C 52.55 78.09 51.79 77.34 50.86 77.34 C 49.93 77.34 49.17 78.09 49.17 79.03 C 49.17 79.96 49.93 80.71 50.86 80.71 C 51.79 80.71 52.55 79.96 52.55 79.03 Z M 52.55 79.03 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 63.46 74.64 L 55.33 74.64 C 54.78 74.64 54.34 75.08 54.34 75.63 L 54.34 82.43 C 54.34 82.97 54.78 83.42 55.33 83.42 L 63.46 83.42 C 64 83.42 64.45 82.97 64.45 82.43 L 64.45 75.63 C 64.45 75.08 64 74.64 63.46 74.64 Z M 63.46 74.64 "/>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-0" x="55.824" y="81.911"/>
 </g>

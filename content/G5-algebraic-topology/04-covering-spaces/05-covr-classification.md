@@ -2,7 +2,7 @@
 title: The universal cover and the classification
 ---
 
-By @prop:covr-isomorphic, a path-connected covering space of $X$ is fixed by a subgroup of $\pi_1(X, x_0)$. This section shows that every subgroup occurs. The main step is the subgroup $1$: a simply connected covering space. We build it from the classes of paths, under a local condition on $X$.
+This section shows that every subgroup of $\pi_1(X, x_0)$ belongs to a covering space. The main step is the subgroup $1$, a simply connected covering space, built from the classes of paths under a local condition on $X$.
 
 ## A local condition
 
@@ -32,8 +32,6 @@ Fix $n$, and let $r_n \colon W \to C_n$ be the identity on $C_n$ and the constan
 Each neighbourhood $U$ of $0$ holds a disc round $0$ of some radius $\varepsilon > 0$. The circle $C_n$ lies in the disc of radius $2/n$ round $0$, so $U$ holds $C_n$ for $n > 2 / \varepsilon$. Then $f_n$ is a loop in $U$ at $0$ that is not nullhomotopic in $W$. So $W$ is not semilocally simply connected at $0$, and @lem:covr-slsc-necessary shows that it has no simply connected covering space.
 :::
 
-So the earring is not a wedge of countably many circles: near $0$, a neighbourhood must hold all but finitely many circles.
-
 ## The universal cover
 
 ::: theorem thm:covr-universal (The universal cover)
@@ -41,13 +39,6 @@ Let $X$ be path-connected, locally path-connected and semilocally simply connect
 :::
 
 ::: proof
-The proof has four steps.
-
-1. We define $\tilde{X}$ as a set of classes of paths, with a map $p$ onto $X$.
-2. We give $\tilde{X}$ a topology by a basis.
-3. We show that $p$ is a covering map.
-4. We show that $\tilde{X}$ is simply connected, unique, and a cover of each path-connected covering space.
-
 *The set.* Let $\tilde{X}$ be the set of the classes $[\gamma]$, rel $\partial I$, of the paths $\gamma$ in $X$ that start at $x_0$, and let $p[\gamma] = \gamma(1)$. A homotopy rel $\partial I$ does not move the end of a path, so $p$ is well defined. It is onto, since $X$ is path-connected.
 
 *A basis of $X$.* Let $\mathcal{U}$ be the set of the path-connected open sets $U \subseteq X$ such that each loop in $U$ is nullhomotopic in $X$. A path-connected open subset of a set in $\mathcal{U}$ lies in $\mathcal{U}$. Let $A$ be open and $x \in A$. Let $U$ be a neighbourhood of $x$ as in @def:covr-slsc. Since $X$ is locally path-connected, there is a path-connected open set $V$ with $x \in V \subseteq U \cap A$. Each loop in $V$ at $x$ is nullhomotopic in $X$, and so is each loop in $V$ at each other point of $V$, by @thm:fgrp-basepoint with a path in $V$. So $V \in \mathcal{U}$, and $\mathcal{U}$ is a basis of the topology of $X$.
@@ -86,11 +77,7 @@ The number of sheets of $X_H$ is the index of $H$, and $X_H$ is normal exactly w
 :::
 
 ::: proof
-Parts 2 and 3 follow from part 1 and @prop:covr-isomorphic, and the last claims follow from @prop:covr-sheets and @thm:covr-deck-group. We prove part 1 in three steps.
-
-1. In the deck group of the universal cover, we take the group $D_H$ that matches $H$, and we show that it acts by a covering space action.
-2. We show that the map $p_H \colon \tilde{X} / D_H \to X$ is a covering map.
-3. We show that a loop lifts to a loop in $\tilde{X} / D_H$ exactly when its class lies in $H$.
+Parts 2 and 3 follow from part 1 and @prop:covr-isomorphic, and the last claims follow from @prop:covr-sheets and @thm:covr-deck-group. We prove part 1.
 
 Let $p \colon (\tilde{X}, \tilde{x}_0) \to (X, x_0)$ be the universal cover, and for $[g] \in \pi_1(X, x_0)$ let $\varphi_g$ be the deck transformation with $\varphi_g(\tilde{x}_0) = \tilde{x}_0 \cdot [g]$, as in @thm:covr-deck-group. The set $D_H = \{ \varphi_h : [h] \in H \}$ is a group of deck transformations. Its action on $\tilde{X}$ is a covering space action. To see this, let $U$ be a path-connected evenly covered open set, and let $V$ be a sheet over $U$. The sheets over $U$ are the path components of $p^{-1}(U)$, and a deck transformation $\varphi$ maps the path-connected set $V$ into one of them, say $V'$. Since $p \circ \varphi = p$, the set $\varphi(V)$ maps onto $U$, and $p$ is injective on $V'$, so $\varphi(V) = V'$. If $\varphi(V) = V$, then for $v \in V$ the points $\varphi(v)$ and $v$ lie in $V$ and have the same image, so $\varphi(v) = v$ and $\varphi = \mathrm{id}$. So the sheets $\varphi(V)$, $\varphi \in D_H$, are pairwise disjoint.
 

@@ -54,7 +54,7 @@ for k in range(0, N, 12):
         assert abs(d[j] - R) < 1e-3 and min(abs(j - k), N - abs(j - k)) <= 2
 FR = [(knot(TS[k]), V[k], Z[k]) for k in range(0, N, N // 16)]
 TUBE = np.array([[knot(TS[k]) + R * (math.cos(a) * V[k] + math.sin(a) * Z[k])
-                  for a in np.linspace(0, 2 * math.pi, 13)] for k in range(0, N + 1, 8)])
+                  for a in np.linspace(0, 2 * math.pi, 13)] for k in range(0, N + 1, 12)])
 
 
 def mob(t, s):
@@ -88,7 +88,7 @@ def normal(a, b):
     s.draw()
     s = Scene(b)
     s.surface(M, color="muted", edge="muted", width=0.03, k=(0.75, 0.93), opacity=0.4)
-    s.curve([mob(t, 0) for t in np.linspace(0, 2 * math.pi, 241)], color="ink", width=0.8)
+    s.curve([mob(t, 0) for t in np.linspace(0, 2 * math.pi, 121)], color="ink", width=0.8)
     for t in np.linspace(0, 2 * math.pi, 16, endpoint=False):
         p = mob(t, 0)
         s.arrow(p, p + 0.7 * nvec(t), color="series1", width=0.7, bias=0.1)

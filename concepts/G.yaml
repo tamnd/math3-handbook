@@ -5805,3 +5805,141 @@
     vi: [định lý hệ số phổ dụng cho đối đồng điều]
   home: G5/09-cohomology/05-coh-uct
   prerequisites: [singular-cohomology, ext-group, split-exact-sequence]
+- id: cup-product
+  term:
+    en: cup product
+    vi: tích cup
+  forms:
+    en: [cup products]
+    vi: [các tích cup]
+  home: G5/10-cup-products/02-cup-product
+  prerequisites: [singular-cohomology, delta-complex]
+- id: cohomology-ring
+  term:
+    en: cohomology ring
+    vi: vành đối đồng điều
+  forms:
+    en: [cohomology rings]
+    vi: [các vành đối đồng điều]
+  home: G5/10-cup-products/02-cup-product
+  prerequisites: [cup-product]
+- id: graded-commutative-ring
+  term:
+    en: graded commutative ring
+    vi: vành giao hoán phân bậc
+  forms:
+    en: [graded commutative rings]
+    vi: [các vành giao hoán phân bậc]
+  home: G5/10-cup-products/02-cup-product
+  prerequisites: [exterior-algebra, polynomial-ring]
+- id: cohomology-cross-product
+  term:
+    en: cross product in cohomology
+    vi: tích chéo trong đối đồng điều
+  forms:
+    en: [cross products in cohomology]
+    vi: [các tích chéo trong đối đồng điều]
+  home: G5/10-cup-products/04-cup-kunneth
+  prerequisites: [cup-product, product-topology]
+- id: kunneth-formula
+  term:
+    en: Künneth formula
+    vi: công thức Künneth
+  forms:
+    en: [Künneth theorem]
+    vi: [định lý Künneth]
+  home: G5/10-cup-products/04-cup-kunneth
+  prerequisites: [cohomology-cross-product, cohomology-ring, cw-complex, tor-group]
+- id: borsuk-ulam-theorem
+  term:
+    en: Borsuk-Ulam theorem
+    vi: định lý Borsuk-Ulam
+  home: G5/10-cup-products/06-cup-borsuk-ulam
+  prerequisites: [cohomology-ring, cw-complex]
+- id: hopf-invariant
+  term:
+    en: Hopf invariant
+    vi: bất biến Hopf
+  forms:
+    en: [Hopf invariants]
+    vi: [các bất biến Hopf]
+  home: G5/10-cup-products/07-cup-hopf
+  prerequisites: [cup-product, attaching-map, cw-complex]
+- id: dual-cell-decomposition
+  term:
+    en: dual cell decomposition
+    vi: phân tích ô đối ngẫu
+  forms:
+    en: [dual cell decompositions, dual cells, dual cell]
+    vi: [các ô đối ngẫu]
+  home: G5/11-poincare-duality/01-pdual-examples
+  prerequisites: [simplicial-complex, barycentric-subdivision, cw-complex]
+- id: homological-orientation
+  term:
+    en: homological orientation
+    vi: định hướng đồng điều
+  forms:
+    en: [homological orientations, local orientation, local orientations]
+    vi: [các định hướng đồng điều, định hướng địa phương]
+  home: G5/11-poincare-duality/02-pdual-orientation
+  prerequisites: [local-homology, topological-manifold]
+- id: r-orientation
+  term:
+    en: orientation with coefficients in a ring
+    vi: định hướng với hệ số trong một vành
+  forms:
+    en: [orientations with coefficients in a ring]
+    vi: [các định hướng với hệ số trong một vành]
+  home: G5/11-poincare-duality/02-pdual-orientation
+  prerequisites: [homological-orientation, homology-with-coefficients]
+- id: fundamental-class
+  term:
+    en: fundamental class
+    vi: lớp cơ bản
+  forms:
+    en: [fundamental classes]
+    vi: [các lớp cơ bản]
+  home: G5/11-poincare-duality/03-pdual-fundamental-class
+  prerequisites: [homological-orientation, closed-manifold, relative-homology]
+- id: cap-product
+  term:
+    en: cap product
+    vi: tích cap
+  forms:
+    en: [cap products]
+    vi: [các tích cap]
+  home: G5/11-poincare-duality/04-pdual-cap
+  prerequisites: [singular-cohomology, singular-homology]
+- id: direct-limit-of-groups
+  term:
+    en: direct limit
+    vi: giới hạn thuận
+  forms:
+    en: [direct limits, directed system, directed systems]
+    vi: [các giới hạn thuận, hệ thuận]
+  home: G5/11-poincare-duality/05-pdual-duality
+  prerequisites: [directed-set, abelian-group]
+- id: cohomology-with-compact-supports
+  term:
+    en: cohomology with compact supports
+    vi: đối đồng điều với giá compact
+  home: G5/11-poincare-duality/05-pdual-duality
+  prerequisites: [direct-limit-of-groups, singular-cohomology, top-compact-space]
+- id: homological-poincare-duality
+  term:
+    en: Poincaré duality map
+    vi: ánh xạ đối ngẫu Poincaré
+  forms:
+    en: [Poincaré duality maps, Poincaré duality for manifolds]
+    vi: [đối ngẫu Poincaré cho đa tạp]
+  home: G5/11-poincare-duality/05-pdual-duality
+  prerequisites: [cap-product, fundamental-class, cohomology-with-compact-supports, mayer-vietoris-sequence]
+- id: intersection-form
+  term:
+    en: intersection form
+    vi: dạng giao
+  forms:
+    en: [intersection forms]
+    vi: [các dạng giao]
+  home: G5/11-poincare-duality/06-pdual-consequences
+  prerequisites: [fundamental-class, bilinear-form, singular-cohomology]
