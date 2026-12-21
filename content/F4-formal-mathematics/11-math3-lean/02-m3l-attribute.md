@@ -2,7 +2,7 @@
 title: The attribute book
 ---
 
-A statement of the book and a declaration of math3-lean meet in one string: the label of the statement. This section makes that precise.
+A statement of the book and a declaration of math3-lean meet in one string: the label of the statement.
 
 ## Ties
 

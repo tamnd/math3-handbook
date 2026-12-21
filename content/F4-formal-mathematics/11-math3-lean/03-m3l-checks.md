@@ -2,7 +2,7 @@
 title: The checks
 ---
 
-A tie promises more than a name. At the school and undergraduate levels, the tied declaration must have a complete proof that uses only the three standard axioms of @def:tac-standard-axioms. Nobody can check this by reading 1398 declarations. Programs check it, on each change.
+A tie promises more than a name. At the school and undergraduate levels, the tied declaration must have a complete proof that uses only the three standard axioms of @def:tac-standard-axioms. Programs check this on each change.
 
 ## Axioms and sorry
 
@@ -16,7 +16,7 @@ Let $d$ be a declaration of a main library or of `Solutions`. Then `checkaxioms`
 The command `#print axioms` calls the function `collectAxioms` of Lean on $d$ and prints its result. The program `checkaxioms` calls the same function on $d$, in an environment that holds $d$ and all that $d$ uses, so it gets the same list. It then rejects $d$ when the list has an axiom $a$ that is not allowed. Outside `Exercises`, $a$ is allowed exactly when it is one of the three standard axioms. So $d$ is rejected exactly when the printed list has another axiom.
 :::
 
-The proposition is a fact about two programs, not about mathematics, so it has no Lean form. The test library has one theorem with `sorry` and one with an extra axiom, and on it the program reports these.
+The test library has one theorem with `sorry` and one with an extra axiom, and on it the program reports these.
 
 ```text
 Math3Test.double_ne_one (Math3Test) uses [Math3Test.fixtureAxiom]

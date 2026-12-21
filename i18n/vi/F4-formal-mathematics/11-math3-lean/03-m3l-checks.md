@@ -1,12 +1,12 @@
 ---
 title: Các bước kiểm tra
 source: content/F4-formal-mathematics/11-math3-lean/03-m3l-checks.md
-source_hash: "404cd8cd"
+source_hash: "b6fbc298"
 translator: agent
 reviewed_by: ""
 ---
 
-Một liên kết hứa hẹn nhiều hơn một cái tên. Ở cấp phổ thông và đại học, khai báo được liên kết phải có một chứng minh đầy đủ chỉ dùng ba tiên đề chuẩn của @def:tac-standard-axioms. Không ai có thể kiểm tra điều này bằng cách đọc 1398 khai báo. Các chương trình kiểm tra nó, trên mỗi thay đổi.
+Một liên kết hứa hẹn nhiều hơn một cái tên. Ở cấp phổ thông và đại học, khai báo được liên kết phải có một chứng minh đầy đủ chỉ dùng ba tiên đề chuẩn của @def:tac-standard-axioms. Các chương trình kiểm tra điều này trên mỗi thay đổi.
 
 ## Tiên đề và sorry
 
@@ -20,7 +20,7 @@ Cho $d$ là một khai báo của một thư viện chính hoặc của `Solutio
 Lệnh `#print axioms` gọi hàm `collectAxioms` của Lean trên $d$ và in kết quả của nó. Chương trình `checkaxioms` gọi cùng hàm đó trên $d$, trong một môi trường chứa $d$ và mọi thứ mà $d$ dùng, nên nó nhận được cùng danh sách. Sau đó nó từ chối $d$ khi danh sách có một tiên đề $a$ không được phép. Bên ngoài `Exercises`, $a$ được phép khi và chỉ khi nó là một trong ba tiên đề chuẩn. Vậy $d$ bị từ chối khi và chỉ khi danh sách được in ra có một tiên đề khác.
 :::
 
-Mệnh đề này là một sự kiện về hai chương trình, không phải về toán học, nên nó không có dạng Lean. Thư viện kiểm thử có một định lý với `sorry` và một định lý với một tiên đề thêm, và trên thư viện đó chương trình báo cáo như sau.
+Thư viện kiểm thử có một định lý với `sorry` và một định lý với một tiên đề thêm, và trên thư viện đó chương trình báo cáo như sau.
 
 ```text
 Math3Test.double_ne_one (Math3Test) uses [Math3Test.fixtureAxiom]

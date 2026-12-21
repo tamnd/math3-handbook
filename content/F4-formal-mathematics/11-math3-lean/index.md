@@ -8,8 +8,6 @@ The volumes of this series state their definitions and theorems in Markdown, and
 Three ties between the handbook and math3-lean. On the left, labels of A1 Linear Algebra as they occur in the Markdown. On the right, the Lean declarations that carry the same labels. The program `bookexport` collects the ties in `book.json`, and the file `EDITION` of the handbook pins the commit of math3-lean that the book uses. All names come from that commit.
 :::
 
-Section 11.1 shows the layout of the libraries. Section 11.2 defines a tie and the attribute `book` that makes it. Section 11.3 gives the checks that run on each change. Section 11.4 explains the pin of the toolchain and what a new version of Mathlib breaks. Section 11.5 follows a statement and an exercise from the book to Lean and back.
-
 ## Goals
 
 After this chapter you can:

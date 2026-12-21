@@ -1,7 +1,7 @@
 ---
 title: Điểm ghim
 source: content/F4-formal-mathematics/11-math3-lean/04-m3l-pin.md
-source_hash: "8a68d471"
+source_hash: "2d09cc68"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Một chứng minh dùng tên cũ vẫn biên dịch được, kèm một cảnh
 warning: `Nat.infinite_setOf_prime` has been deprecated: Use `Nat.infinite_setOfPred_prime` instead
 ```
 
-Lean thêm một gợi ý với tên mới. Dưới `--wfail`, cảnh báo làm lần dựng thất bại, nên sự lỗi thời lộ ra ở lần nâng cấp đầu tiên sau khi đổi tên. Cách sửa là dùng tên mới.
+Dưới `--wfail`, cảnh báo làm lần dựng thất bại, nên sự lỗi thời lộ ra ở lần nâng cấp đầu tiên sau khi đổi tên. Cách sửa là dùng tên mới.
 
 ```lean
 example : {p | Nat.Prime p}.Infinite :=
@@ -68,7 +68,7 @@ Hướng dẫn phong cách của Mathlib cho phép xóa bí danh sau sáu tháng
 Một bổ đề bị đổi tên qua các phiên bản của Mathlib. Trước khi đổi tên, tên cũ là bổ đề. Sau đó, tên cũ là một bí danh lỗi thời: chứng minh biên dịch được kèm một cảnh báo, và `--wfail` dừng lần dựng. Khi bí danh bị xóa, chứng minh thất bại. Cách sửa, màu xanh mòng két, dùng được ở mỗi giai đoạn sau khi đổi tên.
 :::
 
-Các chỗ hỏng khác hiếm hơn: một tactic như `simp` dùng một tập bổ đề đã thay đổi, một thể hiện bị dời chỗ, hoặc một chứng minh trở nên chậm hơn. Các nhãn không bao giờ thay đổi. Một khai báo Lean của math3-lean bị đổi tên làm đổi trường `name` trong `book.json`, và không đổi gì trong văn bản.
+Các chỗ hỏng khác hiếm hơn: một tactic như `simp` dùng một tập bổ đề đã thay đổi, một thể hiện bị dời chỗ, hoặc một chứng minh trở nên chậm hơn.
 
 ::: check chk:m3l-pin
 1. Tệp nào cho `elan` biết chạy Lean nào, và tệp nào chứa commit của Mathlib?

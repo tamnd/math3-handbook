@@ -10,7 +10,7 @@ Ties between a text and Lean declarations came before math3-lean. The command `\
 
 ## Where it goes
 
-Each volume of the series that gets a library is tied in the way of Section 11.5, so the counts of @fig:m3l-coverage grow with each release of math3-lean. This volume will get its library too. Mathlib itself runs the same kind of checks on each pull request, on a much larger scale [@mathlib2026].
+Each volume of the series that gets a library is tied in the way of Section 11.5, so the counts of @fig:m3l-coverage grow with each release of math3-lean. Mathlib itself runs the same kind of checks on each pull request, on a much larger scale [@mathlib2026].
 
 ## Other books
 
