@@ -861,11 +861,12 @@
   prerequisites: [trapezoidal-rule]
 # A quadrature rule for an integral (and, in C1, the explicit and implicit midpoint ODE methods). vi: "công thức
 # trung điểm", never "quy tắc trung điểm". It is not S.yaml midpoint-formula, the coordinates of a midpoint, which has
-# the same vi words; the context shows which one is meant. No home yet: no English section prints it in bold.
+# the same vi words; the context shows which one is meant.
 - id: midpoint-rule
   term:
     en: midpoint rule
     vi: công thức trung điểm
+  home: N1/13-numerical/05-num-quadrature
   forms:
     en: [midpoint rules, explicit midpoint rule, implicit midpoint rule]
     vi: [công thức trung điểm hiện, công thức trung điểm ẩn]
