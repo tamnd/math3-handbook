@@ -48,7 +48,7 @@ $$ (-1)^{\alpha_m} \frac{W(y_m) - W(x)}{y_m - x} > c \, (ab)^m , \qquad (-1)^{\a
 If $W$ had a finite derivative $L$ at $x$, both quotients would tend to $L$, and their difference would tend to $0$. By @eq:baire-weierstrass-quotients their difference has an absolute value above $2c (ab)^m \to \infty$. So $W$ has no finite derivative at $x$.
 :::
 
-For $a = \tfrac12$ the condition needs $b \ge 13$. In 1916 Hardy proved that $W$ has no finite derivative at any point whenever $0 < a < 1$, $b > 1$ and $ab \ge 1$ [@hardy1916]. His proof is longer. It covers the function $\sum 2^{-k} \cos(3^k \pi x)$ of the opening figure of the chapter, for which $ab = \tfrac32$.
+For $a = \tfrac12$ the condition needs $b \ge 13$. In 1916 Hardy proved that $W$ has no finite derivative at any point whenever $0 < a < 1$, $b > 1$ and $ab \ge 1$ [@hardy1916]. His theorem covers the function $\sum 2^{-k} \cos(3^k \pi x)$ of the opening figure of the chapter, for which $ab = \tfrac32$.
 
 ## Most continuous functions have no derivative
 
@@ -79,7 +79,7 @@ Each $E_n$ is closed with an empty interior, so it is nowhere dense, and $\bigcu
 The step of the proof of @thm:baire-nowhere-differentiable with $p(t) = 0.2 + 1.2 t - t^2$ (dashed), $\varepsilon = 0.2$ and $m = 12$. The function $g = p + \varepsilon s(12 t)$ stays in the band of height $0.1$ above $p$. Its slopes are $\pm 2.4$ plus a slope of $p$ of size at most $1.2$, so each piece has a slope of size at least $1.2$.
 :::
 
-The theorem proves that nowhere differentiable functions exist, without a formula. It also says that each continuous function is a uniform limit of such functions. A picture of a typical continuous function looks like the graph of $W$, not like the graph of a polynomial.
+The theorem proves that nowhere differentiable functions exist, without a formula. A picture of a typical continuous function looks like the graph of $W$, not like the graph of a polynomial.
 
 ## Difference quotients by computer
 

@@ -1,7 +1,7 @@
 ---
 title: Giới hạn từng điểm của các hàm liên tục
 source: content/N3-real-analysis/09-baire/05-baire-class-one.md
-source_hash: "863ebe97"
+source_hash: "6cc1abcf"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,8 +26,6 @@ Baire gọi các hàm liên tục là các hàm lớp không. Một hàm liên t
 2. Cho $F$ là một tập đóng của một không gian mêtric $X$, và đặt $f_n(x) = \max(0, 1 - n \, d(x, F))$. Mỗi $f_n$ liên tục, với giá trị trong $[0, 1]$. Với $x \in F$, $f_n(x) = 1$. Với $x \notin F$, ta có $d(x, F) > 0$ vì $F$ đóng, và $f_n(x) = 0$ khi $n > 1/d(x, F)$. Vậy hàm chỉ thị $\mathbf{1}_F$ thuộc lớp Baire một. Một ví dụ là hàm $\mathbf{1}_C$ của tập Cantor trong @ex:baire-continuity-sets.
 3. Cho $f$ khả vi trên một khoảng mở $I$, và cho $[c, d] \subseteq I$ với $d + \delta \in I$ cho một $\delta > 0$ nào đó. Với $n > 1/\delta$, các hàm $g_n(x) = n \big( f(x + \tfrac1n) - f(x) \big)$ liên tục trên $[c, d]$, và $g_n(x) \to f'(x)$ theo @def:derivative. Vậy $f'$ thuộc lớp Baire một trên $[c, d]$.
 :::
-
-Chứng minh định lý Baire về những giới hạn như vậy dùng các tập đóng trên đó các $f_n$ nằm gần nhau.
 
 ::: theorem thm:baire-class-one (Định lý Baire về giới hạn của các hàm liên tục)
 Cho $X$ là một không gian mêtric đầy đủ, và cho $f \colon X \to \mathbb{R}$ thuộc lớp Baire một. Khi đó tập các điểm mà $f$ liên tục tại đó là một tập $G_\delta$ trù mật của $X$. Đặc biệt nó là tập phần dư.
@@ -64,7 +62,7 @@ Theo @thm:baire-continuity-points, áp dụng cho $f' \colon I \to \mathbb{R}$, 
 2. Hàm Dirichlet $\mathbf{1}_{\mathbb{Q}}$ không liên tục tại điểm nào (@prop:cont-dirichlet). Theo @thm:baire-class-one, nó không thuộc lớp Baire một trên $\mathbb{R}$. Vậy nó không phải là một giới hạn từng điểm của các hàm liên tục, và theo @cor:baire-derivative, nó không phải là đạo hàm của một hàm nào trên $\mathbb{R}$.
 :::
 
-Định lý Darboux cho một tính chất khác của đạo hàm: chúng nhận mọi giá trị nằm giữa hai giá trị của chúng (@prop:darboux). Hàm Dirichlet cũng không qua được phép thử này. Hệ quả của mục này có bản chất khác. Nó cho phép đạo hàm có bước nhảy tại nhiều điểm, nhưng chỉ tại các điểm của một tập gầy.
+Định lý Darboux cho một tính chất khác của đạo hàm: chúng nhận mọi giá trị nằm giữa hai giá trị của chúng (@prop:darboux). Hàm Dirichlet cũng không qua được phép thử này. Hệ quả của mục này cho phép đạo hàm có bước nhảy tại nhiều điểm, nhưng chỉ tại các điểm của một tập gầy.
 
 Hàm Dirichlet là một giới hạn của các giới hạn của các hàm liên tục. Với mỗi $x$,
 $$ \mathbf{1}_{\mathbb{Q}}(x) = \lim_{m \to \infty} \lim_{n \to \infty} \big( \cos(m! \, \pi x) \big)^{2n} . $$

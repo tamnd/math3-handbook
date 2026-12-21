@@ -2,7 +2,7 @@
 title: Nowhere dense and meagre sets
 ---
 
-There are several ways to say that a set of real numbers is small. A finite set is small, and a countable set is small in the sense of N1, since the reals are uncountable (@thm:reals-uncountable). This chapter uses a third sense, which depends only on the open sets. A set is small in this sense when it is thin near each point: each ball contains a smaller ball that misses the set. A countable union of such thin sets is still small, and the theorem of Baire in the next section says that it cannot fill a complete space.
+There are several ways to say that a set of real numbers is small. A finite set is small, and a countable set is small in the sense of N1, since the reals are uncountable (@thm:reals-uncountable). This chapter uses a third sense, which depends only on the open sets. A set is small in this sense when it is thin near each point: each ball contains a smaller ball that misses the set.
 
 ## Nowhere dense sets
 
@@ -53,7 +53,7 @@ Top: the fifth stage of the Cantor set on $[0, 1]$, and the ball $B(\tfrac14, 0.
 
 ## Meagre sets and residual sets
 
-The rationals are a countable union of points, and each point is nowhere dense in $\mathbb{R}$. Baire called a countable union of nowhere dense sets a set of the first category. The modern name is shorter.
+The rationals are a countable union of points, and each point is nowhere dense in $\mathbb{R}$.
 
 ::: definition def:baire-meagre (Meagre set)
 Let $X$ be a metric space. A set $M \subseteq X$ is a **meagre set** of $X$, or is **meagre** in $X$, when it is a countable union $M = \bigcup_{n \ge 1} A_n$ of nowhere dense sets $A_n$ of $X$.
@@ -113,7 +113,7 @@ A set of a metric space $X$ is an **F-sigma set**, written $F_\sigma$, when it i
 ::: lean def:baire-f-sigma
 :::
 
-The letters come from Hausdorff. The letter $G$ stands for the German Gebiet, an open region, and $\delta$ for Durchschnitt, an intersection. The letter $F$ stands for the French fermé, closed, and $\sigma$ for Summe, a union. By the rules of de Morgan, a set is $G_\delta$ exactly when its complement is $F_\sigma$.
+By the rules of de Morgan, a set is $G_\delta$ exactly when its complement is $F_\sigma$.
 
 ::: example ex:baire-g-delta (G-delta and F-sigma sets)
 1. Each open set is $G_\delta$, and each closed set is $F_\sigma$.

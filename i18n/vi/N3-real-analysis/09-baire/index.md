@@ -1,12 +1,12 @@
 ---
 title: Định lý phạm trù Baire và các hàm không đâu khả vi
 source: content/N3-real-analysis/09-baire/index.md
-source_hash: "aaa5c611"
+source_hash: "5a48f9a5"
 translator: agent
 reviewed_by: ""
 ---
 
-Năm 1872, Weierstrass trình bày trước Viện Hàn lâm Berlin một hàm liên tục không có đạo hàm tại bất kỳ điểm nào. @fig:baire-opening vẽ hàm của ông gần giá trị lớn nhất, trong ba khung, mỗi khung rộng bằng một phần ba và cao bằng một nửa khung trước. Ba hình trông giống nhau, và mỗi hình đều có góc ở mọi tỉ lệ. Vào thời đó, những hàm như vậy có vẻ kỳ lạ. Chương này chỉ ra rằng chúng mới là quy luật. Trong không gian đầy đủ $C[0, 1]$, các hàm có đạo hàm tại một điểm nào đó tạo thành một tập nhỏ.
+Năm 1872, Weierstrass trình bày trước Viện Hàn lâm Berlin một hàm liên tục không có đạo hàm tại bất kỳ điểm nào. @fig:baire-opening vẽ hàm của ông gần giá trị lớn nhất, trong ba khung, mỗi khung rộng bằng một phần ba và cao bằng một nửa khung trước. Vào thời đó, những hàm như vậy có vẻ kỳ lạ. Chương này chỉ ra rằng chúng mới là quy luật. Trong không gian đầy đủ $C[0, 1]$, các hàm có đạo hàm tại một điểm nào đó tạo thành một tập nhỏ.
 
 ::: figure fig:baire-opening {fig=n3-baire-opening width=1}
 Hàm Weierstrass $W(x) = \sum_{k \ge 0} 2^{-k} \cos(3^k \pi x)$ gần giá trị lớn nhất $W(0) = 2$. (a) Khung $|x| \le \tfrac13$. (b) Hộp nét đứt của (a), rộng bằng một phần ba và cao bằng một nửa. (c) Hộp nét đứt của (b). Vì $W(x) = \cos \pi x + \tfrac12 W(3x)$, mỗi khung chứa một bản sao nhỏ hơn của khung trước, và đồ thị có góc ở mọi tỉ lệ.
