@@ -1,12 +1,12 @@
 ---
 title: Sự tồn tại tiếp của các điểm bất động hyperbolic
 source: content/N10-dynamical-systems/04-structural-stability/02-sst-persistence.md
-source_hash: "7a039f05"
+source_hash: "e2ab5161"
 translator: agent
 reviewed_by: ""
 ---
 
-Một điểm bất động của $f$ là một không điểm của $f(x) - x$. Nếu đạo hàm $Df(p) - I$ của hàm này khả nghịch tại không điểm $p$, thì một thay đổi nhỏ của hàm dịch chuyển không điểm một chút và không phá hủy nó. Đó là nội dung của định lý hàm ẩn, và tính khả nghịch của $Df(p) - I$ nghĩa là $1$ không phải là một trị riêng của $Df(p)$. Một điểm bất động hyperbolic thỏa điều này, và nó vẫn là hyperbolic. Mục này chứng minh cả hai sự kiện bằng một ánh xạ co, rồi chứng minh rằng một vi phôi của một khoảng có các điểm bất động hyperbolic là ổn định cấu trúc.
+Một điểm bất động của $f$ là một không điểm của $f(x) - x$. Nếu $Df(p) - I$ khả nghịch tại không điểm $p$, tức là $1$ không phải là một trị riêng của $Df(p)$, thì định lý hàm ẩn cho thấy một thay đổi nhỏ của hàm dịch chuyển không điểm một chút và không phá hủy nó. Mục này chứng minh điều đó cho một điểm bất động hyperbolic bằng một ánh xạ co, và chỉ ra rằng điểm đó vẫn là hyperbolic.
 
 ## Các điểm bất động dịch chuyển liên tục
 
@@ -29,7 +29,7 @@ $$ \lVert \Phi(x) - p \rVert \le \lVert \Phi(x) - \Phi(p) \rVert + \lVert \Phi(p
 và $\Phi$ ánh xạ tập đầy đủ $B$ vào chính nó. Theo @thm:cmap-banach nó có đúng một điểm bất động $p_g$ trong $B$. Cùng ước lượng đó với $x = p_g$ cho $\lVert p_g - p \rVert \le \frac12 \lVert p_g - p \rVert + \lVert L \rVert \delta$, đó là @eq:sst-move. Cuối cùng $\lVert Dg(p_g) - A \rVert \le \eta + \delta \le 2m(A)/3 < m(A)$, nên theo nhận xét trước định lý, $Dg(p_g)$ là hyperbolic với số trị riêng bên trong đường tròn bằng $A$.
 :::
 
-Nói riêng, một điểm hút vẫn là một điểm hút và một điểm yên ngựa vẫn là một điểm yên ngựa với cùng các số chiều, và điểm bất động phụ thuộc liên tục vào $g$. Chứng minh cũng cho một thuật toán: lặp $\Phi$ bắt đầu từ $p$. Đây là phương pháp Newton với đạo hàm được giữ cố định tại $p$, và nó hội tụ với tốc độ $\frac12$ hoặc tốt hơn.
+Nói riêng, một điểm hút vẫn là một điểm hút và một điểm yên ngựa vẫn là một điểm yên ngựa với cùng các số chiều, và điểm bất động phụ thuộc liên tục vào $g$. Chứng minh cũng cho một thuật toán: lặp $\Phi$ bắt đầu từ $p$, và phép lặp hội tụ với tốc độ $\frac12$ hoặc tốt hơn.
 
 Với một họ ánh xạ, định lý hàm ẩn nói nhiều hơn. Cho $f_\mu(x)$ là $C^1$ theo $(\mu, x) \in \mathbb{R} \times U$, và cho $p_0$ là một điểm bất động của $f_{\mu_0}$ sao cho $1$ không phải là một trị riêng của $D_x f_{\mu_0}(p_0)$. Áp dụng @thm:bder-implicit-function cho $F(\mu, x) = f_\mu(x) - x$, có đạo hàm theo $x$ khả nghịch tại $(\mu_0, p_0)$. Gần $\mu_0$, các điểm bất động của $f_\mu$ gần $p_0$ tạo thành một đường cong $C^1$ $p(\mu)$, và lấy đạo hàm $f_\mu(p(\mu)) = p(\mu)$ cho
 $$ p'(\mu) = -\big( D_x f_\mu(p(\mu)) - I \big)^{-1} \, \partial_\mu f_\mu(p(\mu)) . $$ {#eq:sst-branch}
@@ -39,7 +39,7 @@ Công thức không dùng được ở nơi $D_x f_\mu - I$ suy biến. Ở đó
 Cho $f_\mu(x) = x + 0.2(\mu + x - x^3)$ trên $\mathbb{R}$. Các điểm bất động của nó là các nghiệm của $\mu = x^3 - x$, và $f_\mu'(x) = 1 + 0.2(1 - 3x^2)$. Một điểm bất động với $|x| < \sqrt{11/3}$, tức là với $|\mu| < 5.1$, là hyperbolic trừ khi $x = \pm 1/\sqrt3$, nơi $\mu = \mp 2/(3\sqrt3) = \mp 0.385$. Tại $x = \pm\sqrt{11/3}$ đạo hàm bằng $-1$. Với $|\mu| < 0.385$ có ba điểm bất động, hai điểm ngoài hút và điểm giữa đẩy. Với $|\mu| > 0.385$ có một điểm. Dọc mỗi nhánh, @eq:sst-branch cho $p'(\mu) = 1/(3p^2 - 1)$, và giá trị này tiến ra vô cùng tại các nếp gấp (@exr:sst-persistence-family).
 :::
 
-@fig:sst-persistence vẽ các điểm bất động trong mặt phẳng $(\mu, x)$. Xa hai nếp gấp, mỗi điểm bất động là hyperbolic và dịch chuyển trơn theo $\mu$, như @thm:sst-persistence nói. Tại một nếp gấp, một điểm bất động hút và một điểm bất động đẩy gặp nhau, và với $\mu$ vượt quá nếp gấp thì cả hai biến mất. Đây là các rẽ nhánh yên-nút của Chương 5.
+@fig:sst-persistence vẽ các điểm bất động trong mặt phẳng $(\mu, x)$. Tại một nếp gấp, một điểm bất động hút và một điểm bất động đẩy gặp nhau, và với $\mu$ vượt quá nếp gấp thì cả hai biến mất.
 
 ::: figure fig:sst-persistence {fig=n10-sst-persistence width=0.65}
 Các điểm bất động của $f_\mu(x) = x + 0.2(\mu + x - x^3)$ theo $\mu$, tức là đường bậc ba $\mu = x^3 - x$: hút (màu nhấn) và đẩy (nét đứt). Chương trình theo dõi các nhánh theo $\mu$ bằng ánh xạ co của @thm:sst-persistence và kiểm tra rằng chúng nằm trên đường bậc ba. Chúng dịch chuyển liên tục khi còn là hyperbolic, và va nhau tại hai nếp gấp $\mu = \pm 0.385$ (các chấm rỗng, với các đường thẳng đứng nét đứt), nơi $f_\mu'(x) = 1$.
@@ -49,7 +49,7 @@ Các điểm bất động của $f_\mu(x) = x + 0.2(\mu + x - x^3)$ theo $\mu$,
 
 ## Các vi phôi của một khoảng
 
-Trên một khoảng, động lực của một ánh xạ tăng được quyết định bởi các điểm bất động của nó. Giữa hai điểm bất động kề nhau, mọi quỹ đạo dịch chuyển theo một hướng, về phía một trong hai điểm đó. Hai ánh xạ như vậy có cùng một mẫu điểm bất động thì liên hợp với nhau.
+Trên một khoảng, động lực của một ánh xạ tăng được quyết định bởi các điểm bất động của nó. Giữa hai điểm bất động kề nhau, mọi quỹ đạo dịch chuyển theo một hướng, về phía một trong hai điểm đó.
 
 ::: lemma lem:sst-fundamental-domain (Không có điểm bất động ở bên trong)
 Cho $f$ là một phép đồng phôi tăng của $[a, b]$ và $g$ là một phép đồng phôi tăng của $[c, d]$, với $f(x) > x$ khi $a < x < b$ và $g(y) > y$ khi $c < y < d$. Khi đó có một phép đồng phôi tăng $h$ từ $[a, b]$ lên $[c, d]$ với $h \circ f = g \circ h$. Điều tương tự đúng nếu $f(x) < x$ và $g(y) < y$ bên trong các khoảng.
@@ -63,7 +63,7 @@ $$ h(f(x)) = g^{k+1}\big( h_0( f^{-k-1}(f(x)) ) \big) = g\big( g^k( h_0( f^{-k}(
 Trường hợp thứ hai là trường hợp thứ nhất áp dụng cho $f^{-1}$ và $g^{-1}$.
 :::
 
-Chứng minh cho thấy một phép liên hợp có bao nhiêu tự do: $h_0$ trên miền cơ bản $[x_0, f(x_0)]$ là tùy ý. Nói riêng, phép liên hợp không nhất thiết trơn ngay cả khi $f$ và $g$ trơn, vì không có lý do gì để $h$ khả vi tại $a$ và $b$.
+Chứng minh cho thấy một phép liên hợp có bao nhiêu tự do: $h_0$ trên miền cơ bản $[x_0, f(x_0)]$ là tùy ý. Vì vậy $h$ không nhất thiết khả vi tại $a$ và $b$, ngay cả khi $f$ và $g$ trơn.
 
 ::: theorem thm:sst-interval (Các vi phôi ổn định của một khoảng)
 Cho $f$ là một vi phôi $C^1$ tăng của $[0, 1]$ mà mọi điểm bất động đều hyperbolic, tức là $f'(p) \ne 1$ tại mọi điểm bất động $p$. Khi đó $f$ là ổn định cấu trúc.
@@ -77,7 +77,7 @@ Chọn $r > 0$ nhỏ hơn một nửa các khoảng cách giữa các $p_i$, v�
 Theo @lem:sst-fundamental-domain, áp dụng cho $f$ trên $[p_{i-1}, p_i]$ và $g$ trên $[q_{i-1}, q_i]$, có một phép đồng phôi tăng $h_i$ từ $[p_{i-1}, p_i]$ lên $[q_{i-1}, q_i]$ với $h_i \circ f = g \circ h_i$. Các ánh xạ $h_i$ trùng nhau tại các đầu mút chung, vì mỗi ánh xạ gửi $p_i$ tới $q_i$. Gộp lại, chúng tạo thành một phép đồng phôi $h$ của $[0, 1]$ với $h \circ f = g \circ h$.
 :::
 
-Không thể bỏ điều kiện này. Gần một điểm bất động với $f'(p) = 1$, một thay đổi nhỏ của $f$ có thể tạo ra hoặc phá hủy các điểm bất động (@exr:sst-cubic, @exr:sst-linear-line). Đây là trường hợp một chiều của các hệ Morse-Smale ở @sec:sst-morse-smale.
+Không thể bỏ điều kiện này. Gần một điểm bất động với $f'(p) = 1$, một thay đổi nhỏ của $f$ có thể tạo ra hoặc phá hủy các điểm bất động (@exr:sst-cubic, @exr:sst-linear-line).
 
 ::: check chk:sst-persistence
 1. Với $f(x) = 2x$ và $g(x) = 2x + \delta \cos x$, ước lượng điểm bất động của $g$ gần $0$ bằng @eq:sst-move, và so sánh nó với một bước lặp của $\Phi$ bắt đầu từ $0$.
