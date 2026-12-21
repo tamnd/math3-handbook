@@ -63,7 +63,7 @@ since $\cos \frac{\delta}{2} < 1$. So $(V_n)$ is a sequence of good kernels. Sin
 :::
 
 ::: figure fig:fejr-good-kernel {fig=n8-fejr-good-kernel width=0.95}
-(a) Landau's kernels $V_5$, $V_{20}$ and $V_{80}$ on the circle, with the peaks $\kappa_5 = 4.06$, $\kappa_{20} = 7.98$ and $\kappa_{80} = 15.87$; the band $|t| < 0.5$ is shaded. (b) The mass $\frac{1}{2\pi} \int_{\delta \le |t| \le \pi} V_n$ outside the band, for $\delta = 0.5$ and $\delta = 0.25$ and $n \le 60$. It tends to $0$ for each $\delta$, more slowly for the smaller $\delta$.
+(a) Landau's kernels $V_5$, $V_{20}$ and $V_{80}$ on the circle, with the peaks $\kappa_5 = 4.06$, $\kappa_{20} = 7.98$ and $\kappa_{80} = 15.88$; the band $|t| < 0.5$ is shaded. (b) The mass $\frac{1}{2\pi} \int_{\delta \le |t| \le \pi} V_n$ outside the band, for $\delta = 0.5$ and $\delta = 0.25$ and $n \le 60$. It tends to $0$ for each $\delta$, more slowly for the smaller $\delta$.
 :::
 
 The kernels $V_n * f$ use the coefficients $\hat f(k)$ with the weights $\hat V_n(k)$, which are not $1$ for $|k| \le n$. They give good approximations, but not means of the partial sums. The next section finds good kernels made from the partial sums themselves.

@@ -169,6 +169,21 @@ func TestGibbs(t *testing.T) {
 	if pct := 100 * (g - 1) / 2; math.Abs(pct-8.95) > 5e-3 {
 		t.Errorf("overshoot = %v percent, want 8.95", pct)
 	}
+	if math.Abs(g-1-0.17898) > 5e-6 {
+		t.Errorf("overshoot = %v, want 0.17898", g-1)
+	}
+	// the same fraction of the jump pi for the sawtooth of A2
+	if fr := (si - math.Pi/2) / math.Pi; math.Abs(fr-0.0895) > 5e-5 {
+		t.Errorf("sawtooth overshoot fraction = %v, want 0.0895", fr)
+	}
+	// the peaks approach the limit like 1/(3 (N + 1)^2)
+	sharp := 2 / math.Pi * Si(math.Pi, 20000)
+	for _, n := range []int{99, 999} {
+		_, p := GibbsPeak(n)
+		if r := float64((n+1)*(n+1)) * (p - sharp); math.Abs(r-1.0/3) > 2e-3 {
+			t.Errorf("(N + 1)^2 (peak - limit) = %v for N = %d, want 1/3", r, n)
+		}
+	}
 }
 
 func TestSquareMeans(t *testing.T) {
