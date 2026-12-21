@@ -6042,3 +6042,33 @@
   home: A9/03-nilpotent-solvable/08-nsol-semisimple
   prerequisites: [lie-radical]
   mathlib: LieAlgebra.HasTrivialRadical
+- id: noetherian-induction
+  term:
+    en: Noetherian induction
+    vi: quy nạp Noether
+  forms:
+    en: [induction on ideals of a Noetherian ring]
+    vi: [quy nạp trên các iđêan của vành Noether]
+  home: A7/03-noetherian-artinian/02-nart-noetherian
+  prerequisites: [noetherian-ring]
+  mathlib: IsNoetherian.induction
+- id: artinian-structure-theorem
+  term:
+    en: structure theorem for Artinian rings
+    vi: định lý cấu trúc cho vành Artin
+  forms:
+    en: [structure theorem of Artinian rings]
+    vi: [định lý cấu trúc của vành Artin]
+  home: A7/03-noetherian-artinian/06-nart-structure
+  prerequisites: [artinian-ring, ring-chinese-remainder, ring-localization]
+  mathlib: MaximalSpectrum.toPiLocalizationEquiv
+- id: artinian-local-ring
+  term:
+    en: Artinian local ring
+    vi: vành địa phương Artin
+  forms:
+    en: [Artinian local rings]
+    vi: [các vành địa phương Artin]
+  home: A7/03-noetherian-artinian/07-nart-local
+  prerequisites: [artinian-ring, local-ring]
+  mathlib: IsArtinianRing

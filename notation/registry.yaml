@@ -2511,6 +2511,8 @@ symbols:
         meaning: the binary length of a natural number x, with ell(0) = 0
       - scope: C4/11-stochastic-gradient
         meaning: 'the logistic loss $\log(1 + e^{-m})$ of the margin $m$'
+      - scope: A7/03-noetherian-artinian
+        meaning: the length of a module M, the length of a composition series
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
