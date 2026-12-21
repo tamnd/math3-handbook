@@ -3,7 +3,7 @@ title: Giải tích thực
 slug: real-analysis
 level: undergraduate
 year: 2
-budget: 450
+budget: 464
 prerequisites: [N1]
 lean_lib: N3
 chapters:
@@ -22,6 +22,6 @@ chapters:
   - 13-lebesgue
   - 14-stone-weierstrass
 source: content/N3-real-analysis/volume.yaml
-source_hash: "85ecc012"
+source_hash: "615950a8"
 translator: agent
 reviewed_by: ""

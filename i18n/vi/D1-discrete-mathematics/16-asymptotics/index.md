@@ -1,18 +1,18 @@
 ---
 title: Tiệm cận và thuật toán
 source: content/D1-discrete-mathematics/16-asymptotics/index.md
-source_hash: "35bd16c5"
+source_hash: "24cdf43e"
 translator: agent
 reviewed_by: ""
 ---
 
-Trên máy chủ mà chúng tôi dùng để thử các chương trình của chương này, sắp xếp trộn sắp xếp một danh sách một triệu số ngẫu nhiên trong chưa đầy nửa giây. Sắp xếp chèn cần gần bảy phút cho cùng danh sách đó. Máy là một, và cả hai chương trình đều ngắn. Sự khác biệt nằm ở cách số bước tăng theo độ dài của danh sách: như $n \log_2 n$ với sắp xếp trộn và như $n^2$ với sắp xếp chèn. Chương này đo tốc độ tăng như vậy. @fig:growth-curves cho thấy các hàm xuất hiện thường xuyên nhất.
+Trên máy chủ mà chúng tôi dùng để thử các chương trình của chương này, sắp xếp trộn sắp xếp một danh sách một triệu số ngẫu nhiên trong chưa đầy nửa giây. Sắp xếp chèn cần gần bảy phút cho cùng danh sách đó. Sự khác biệt nằm ở cách số bước tăng theo độ dài của danh sách: như $n \log_2 n$ với sắp xếp trộn và như $n^2$ với sắp xếp chèn. Chương này đo tốc độ tăng như vậy. @fig:growth-curves cho thấy các hàm xuất hiện thường xuyên nhất.
 
 ::: figure fig:growth-curves {fig=d1-growth-curves width=1.0}
 Các hàm $\log_2 n$, $n$, $n \log_2 n$, $n^2$ và $2^n$. (a) Thang tuyến tính, với $n$ đến 8; $2^n$ vẫn còn nhỏ hơn $n^2$ tại $n = 3$. (b) Thang dọc lôgarit, với $n$ đến 40: mỗi bước của thang nhân với 1000. Ở đó $2^n$ là một đường thẳng và bỏ xa mọi hàm khác.
 :::
 
-Mục đầu tiên xác định một bước của thuật toán là gì, và định nghĩa thời gian chạy là số bước lớn nhất trên các đầu vào có kích thước cho trước. Tìm kiếm nhị phân là ví dụ đầu tiên, với một bất biến vòng lặp chứng minh nó đúng. Các Mục 2 và 3 đưa ra ngôn ngữ của tốc độ tăng. Ký hiệu $O$, $\Omega$ và $\Theta$ giữ lại tốc độ tăng của một hàm và bỏ qua các hằng số nhân, và một danh sách ngắn các quy tắc làm phần lớn công việc. Sau đó ta so sánh lôgarit, lũy thừa, hàm mũ và giai thừa, và ta chặn các số điều hòa của Chương 15.
+Mục đầu tiên xác định một bước của thuật toán là gì, và định nghĩa thời gian chạy là số bước lớn nhất trên các đầu vào có kích thước cho trước. Các Mục 2 và 3 đưa ra ngôn ngữ của tốc độ tăng. Ký hiệu $O$, $\Omega$ và $\Theta$ giữ lại tốc độ tăng của một hàm và bỏ qua các hằng số nhân. Sau đó ta so sánh lôgarit, lũy thừa, hàm mũ và giai thừa, và ta chặn các số điều hòa của Chương 15.
 
 Bốn mục cuối áp dụng ngôn ngữ này vào thuật toán. Mục 4 chứng minh rằng sắp xếp chèn và sắp xếp trộn là đúng và đếm số phép so sánh của chúng. Mục 5 giải các hệ thức truy hồi của chia để trị, như Chương 6 đã báo trước, bằng định lý thợ ở một dạng đơn giản. Mục 6 tìm các đường đi ngắn nhất trong một đồ thị có trọng số bằng thuật toán Dijkstra. Mục 7 chứng minh rằng không phương pháp sắp xếp nào chỉ so sánh các phần tử có thể vượt sắp xếp trộn hơn một hằng số nhân, và giới thiệu các lớp P và NP.
 

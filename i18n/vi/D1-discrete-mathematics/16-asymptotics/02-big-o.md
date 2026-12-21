@@ -1,12 +1,12 @@
 ---
 title: Ký hiệu O, Ω và Θ
 source: content/D1-discrete-mathematics/16-asymptotics/02-big-o.md
-source_hash: "1013fbb7"
+source_hash: "dc844d42"
 translator: agent
 reviewed_by: ""
 ---
 
-Giả sử một thuật toán mất $T(n) = 3n^2 + 5n + 7$ bước. Trên một máy nhanh hơn, mỗi bước ngắn hơn, và một trình biên dịch khác có thể biến số 3 thành số 2. Số hạng $3n^2$ là số hạng quan trọng khi $n$ lớn: tại $n = 1000$ nó là 3 000 000, trong khi $5n + 7$ là 5007. Điều không đổi trên mọi máy là $T(n)$ tăng như $n^2$. Ký hiệu của mục này giữ lại đúng thông tin đó.
+Giả sử một thuật toán mất $T(n) = 3n^2 + 5n + 7$ bước. Trên một máy nhanh hơn, mỗi bước ngắn hơn, và một trình biên dịch khác có thể biến số 3 thành số 2. Số hạng $3n^2$ là số hạng quan trọng khi $n$ lớn: tại $n = 1000$ nó là 3 000 000, trong khi $5n + 7$ là 5007. Điều không đổi trên mọi máy là $T(n)$ tăng như $n^2$.
 
 ## O lớn
 
@@ -17,7 +17,7 @@ Ta viết $f(n) = O(g(n))$, và nói rằng $f$ là **O lớn** của $g$, nếu
 $$ |f(n)| \le C \, |g(n)| \qquad \text{với mọi } n \ge n_0 . $$ {#eq:asy-big-o}
 :::
 
-Vậy, sai khác một thừa số hằng, $|f|$ không vượt quá $|g|$ kể từ một điểm nào đó trở đi. @fig:big-o-definition cho thấy hình ảnh này. Hằng số $C$ hấp thụ các khác biệt giữa các máy, và $n_0$ cho phép ta bỏ qua các đầu vào nhỏ.
+@fig:big-o-definition cho thấy hình ảnh này. Hằng số $C$ hấp thụ các khác biệt giữa các máy, và $n_0$ cho phép ta bỏ qua các đầu vào nhỏ.
 
 ::: figure fig:big-o-definition {fig=d1-big-o-definition width=0.9}
 Ý nghĩa của $f(n) = O(g(n))$. Dãy $f$ (các chấm) có thể nằm trên $g$ khi $n$ nhỏ, thậm chí nằm trên $C g$. Từ $n_0$ trở đi, nó nằm dưới $C g$ (đường cong nét đứt).
@@ -37,7 +37,7 @@ Vậy $T(n) = O(n^2)$ với $C = 15$ và $n_0 = 1$. Một hằng số nhỏ hơn
 Giả sử $n^2 \le C n$ với mọi $n \ge n_0$. Chia cho $n$: khi đó $n \le C$ với mọi $n \ge n_0$. Điều này sai với $n = \max(n_0, \lceil C \rceil + 1)$. Vậy $n^2$ không là $O(n)$.
 :::
 
-Dấu $=$ trong $f(n) = O(g(n))$ là một truyền thống, và nó không phải là một phương trình. Ta có $n = O(n^2)$ và $n^2 = O(n^2)$, nhưng không có $n = n^2$. Hãy đọc $O(g(n))$ là “một hàm nào đó không vượt quá một hằng số nhân với $|g(n)|$ khi $n$ lớn”, và đọc dấu $=$ là “là”. Mệnh đề chỉ có nghĩa khi đọc từ trái sang phải: không ai viết $O(n) = n$. Trong cuốn sách này, $O$ cho các dãy luôn nói về $n \to \infty$. N1 dùng cùng chữ cái đó cho các hàm gần một điểm, với cùng ý tưởng.
+Dấu $=$ trong $f(n) = O(g(n))$ là một truyền thống, và nó không phải là một phương trình. Ta có $n = O(n^2)$ và $n^2 = O(n^2)$, nhưng không có $n = n^2$. Hãy đọc $O(g(n))$ là “một hàm nào đó không vượt quá một hằng số nhân với $|g(n)|$ khi $n$ lớn”, và đọc dấu $=$ là “là”. Mệnh đề chỉ có nghĩa khi đọc từ trái sang phải: không ai viết $O(n) = n$. Trong cuốn sách này, $O$ cho các dãy luôn nói về $n \to \infty$.
 
 ## Omega lớn và Theta lớn
 
@@ -55,7 +55,7 @@ $$ c \, |g(n)| \le |f(n)| \le C \, |g(n)| \qquad \text{với mọi } n \ge n_0 .
 Vậy $f(n) = \Omega(g(n))$ đúng khi $g(n) = O(f(n))$: lấy $C = 1/c$. Và $f(n) = \Theta(g(n))$ nói rằng $f$ và $g$ có cùng tốc độ tăng, sai khác các thừa số hằng. Trong @ex:asy-quadratic, $T(n) \ge 3n^2$ với mọi $n$, nên $T(n) = \Theta(n^2)$.
 
 ::: pitfall pit:asy-big-o-is-not-theta (O chỉ là một cận trên)
-Mệnh đề “sắp xếp chèn mất $O(n^2)$ bước” là đúng, và mệnh đề “tìm kiếm nhị phân mất $O(n^2)$ bước” cũng vậy. Mệnh đề thứ hai yếu, vì tìm kiếm nhị phân mất $O(\log n)$ bước. Khi bạn muốn nói rằng một chi phí tăng đúng như $g$, hãy viết $\Theta(g)$. Nhiều tài liệu viết $O$ khi họ muốn nói $\Theta$; hãy đọc chúng một cách cẩn thận.
+Mệnh đề “sắp xếp chèn mất $O(n^2)$ bước” là đúng, và mệnh đề “tìm kiếm nhị phân mất $O(n^2)$ bước” cũng vậy. Mệnh đề thứ hai yếu, vì tìm kiếm nhị phân mất $O(\log n)$ bước. Khi bạn muốn nói rằng một chi phí tăng đúng như $g$, hãy viết $\Theta(g)$.
 :::
 
 ## Các quy tắc
@@ -79,7 +79,7 @@ Chứng minh được để lại cho @exr:asy-big-o-rules.
 ::: lean thm:big-o-rules
 :::
 
-Quy tắc 2 nói rằng trong một tổng, số hạng lớn nhất thắng. Quy tắc 3 nói rằng $O$ đi qua các tích. Quy tắc 4 nói rằng các cận có thể nối tiếp nhau. Quy tắc 5 cho phép bạn chặn một vòng lặp từng số hạng một, nhưng hãy lưu ý rằng hằng số $C$ phải như nhau với mọi $k$.
+Quy tắc 2 nói rằng trong một tổng, số hạng lớn nhất thắng. Quy tắc 5 cho phép bạn chặn một vòng lặp từng số hạng một, nhưng hãy lưu ý rằng hằng số $C$ phải như nhau với mọi $k$.
 
 ::: corollary cor:asy-polynomial (Đa thức)
 Cho $p(n) = a_d n^d + a_{d-1} n^{d-1} + \dots + a_0$ với các hệ số thực và $a_d > 0$. Khi đó $p(n) = \Theta(n^d)$.

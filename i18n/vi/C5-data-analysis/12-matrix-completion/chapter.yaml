@@ -1,0 +1,9 @@
+title: "Hoàn thiện ma trận"
+budget: 26
+concepts: [matrix-completion, nuclear-norm, singular-value-thresholding, sampling-operator, incoherence, soft-impute, alternating-least-squares, robust-pca]
+figures: [c5-mcp-opening, c5-mcp-error, c5-mcp-balls, c5-mcp-svt, c5-mcp-coherent, c5-mcp-phase, c5-mcp-soft-impute, c5-mcp-path, c5-mcp-als, c5-mcp-rpca]
+sources: [vonneumann1937, fazel2002, srebro2005, candes2009, candes2010, caicandesshen2010, mazumder2010, recht2011, candes2011, koren2009, ge2016, halko2011, hastie2009, wainwright2019, vershynin2018]
+source: content/C5-data-analysis/12-matrix-completion/chapter.yaml
+source_hash: "e8ce1eae"
+translator: agent
+reviewed_by: ""

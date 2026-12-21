@@ -1,18 +1,18 @@
 ---
 title: Sắp xếp
 source: content/D1-discrete-mathematics/16-asymptotics/04-sorting.md
-source_hash: "31019041"
+source_hash: "f0c839de"
 translator: agent
 reviewed_by: ""
 ---
 
-Sắp xếp một danh sách là đặt các phần tử của nó theo thứ tự tăng dần. Sắp xếp là một trong những nhiệm vụ phổ biến nhất của máy tính, và một danh sách đã sắp xếp làm cho các nhiệm vụ khác trở nên nhanh, như tìm kiếm nhị phân đã cho thấy. Trong mục này, đầu vào là một danh sách số $a_0, a_1, \dots, a_{n-1}$, và các thuật toán chỉ biết về các số thông qua các phép so sánh $a_i \le a_j$. Ta đếm các phép so sánh này. Các bước khác của hai thuật toán dưới đây không quá một hằng số nhân với số phép so sánh, cộng với một hằng số nhân với $n$.
+Sắp xếp một danh sách là đặt các phần tử của nó theo thứ tự tăng dần. Trong mục này, đầu vào là một danh sách số $a_0, a_1, \dots, a_{n-1}$, và các thuật toán chỉ biết về các số thông qua các phép so sánh $a_i \le a_j$. Ta đếm các phép so sánh này. Các bước khác của hai thuật toán dưới đây không quá một hằng số nhân với số phép so sánh, cộng với một hằng số nhân với $n$.
 
 Đầu ra phải là một danh sách đã sắp xếp với cùng các phần tử như đầu vào, mỗi phần tử xuất hiện số lần như trong đầu vào. Nói cách khác, đầu ra là $a_{\pi(0)} \le a_{\pi(1)} \le \dots \le a_{\pi(n-1)}$ với một hoán vị $\pi$ của $\{0, \dots, n-1\}$.
 
 ## Sắp xếp chèn
 
-Sắp xếp chèn làm việc theo cách nhiều người sắp một tay bài. Nó lấy từng phần tử một, và chèn mỗi phần tử vào chỗ của nó giữa các phần tử đứng trước.
+Sắp xếp chèn lấy từng phần tử một, và chèn mỗi phần tử vào chỗ của nó giữa các phần tử đứng trước.
 
 ::: algorithm alg:insertion-sort (Sắp xếp chèn)
 1. với $i = 1, \dots, n - 1$:
@@ -52,7 +52,7 @@ Vậy thời gian chạy của sắp xếp chèn là $\Theta(n^2)$. Trên một 
 
 ## Sắp xếp trộn
 
-Sắp xếp trộn chia danh sách thành hai nửa, sắp xếp mỗi nửa bằng cùng phương pháp, và trộn hai nửa đã sắp xếp. Việc trộn thì dễ: phần tử nhỏ nhất của kết quả là phần tử nhỏ hơn trong hai phần tử đầu tiên.
+Sắp xếp trộn chia danh sách thành hai nửa, sắp xếp mỗi nửa bằng cùng phương pháp, và trộn hai nửa đã sắp xếp.
 
 ::: algorithm alg:merge-sort (Sắp xếp trộn)
 Để sắp xếp một danh sách $a$ có độ dài $n$:
@@ -101,7 +101,7 @@ Bằng quy nạp mạnh theo $n$. Với $n = 1$, không có phép so sánh nào.
 $$ C(n) \le \lfloor n/2 \rfloor (k - 1) + \lceil n/2 \rceil (k - 1) + (n - 1) = n(k - 1) + n - 1 < n k . $$
 :::
 
-Trường hợp xấu nhất chính xác là $C(n) = n \lceil \log_2 n \rceil - 2^{\lceil \log_2 n \rceil} + 1$, tức là $0, 1, 3, 5, 8, 11, 14, 17$ với $n = 1, \dots, 8$. Các kiểm thử của `examples/D1/sorting` kiểm tra công thức này trên mọi hoán vị của tối đa 7 phần tử.
+Trường hợp xấu nhất chính xác là $C(n) = n \lceil \log_2 n \rceil - 2^{\lceil \log_2 n \rceil} + 1$, tức là $0, 1, 3, 5, 8, 11, 14, 17$ với $n = 1, \dots, 8$.
 
 ## Thời gian đo được
 
@@ -113,7 +113,7 @@ Thời gian đo được của sắp xếp chèn (các hình vuông) và sắp x
 
 Hệ số góc của sắp xếp chèn gần bằng 2, như số đếm $\Theta(n^2)$ dự đoán. Sắp xếp trộn cho một hệ số góc gần bằng 1. Thừa số $\log_2 n$ tăng từ 10 đến 17 trên khoảng này, quá chậm để thấy được trong một hệ số góc, và các chương trình khác trên máy chủ làm nhiễu các lần chạy ngắn. Tại $n = 128\,000$, sắp xếp chèn mất 3.9 giây và sắp xếp trộn mất 0.06 giây. Với một triệu phần tử, sắp xếp trộn mất 0.42 giây và sắp xếp chèn mất 6 phút 54 giây.
 
-Còn nhiều thuật toán sắp xếp khác. Quicksort, một thuật toán được dùng rộng rãi, chọn ngẫu nhiên một phần tử và chia danh sách thành các phần tử nhỏ hơn và các phần tử lớn hơn. Nó thực hiện $\binom{n}{2}$ phép so sánh trong trường hợp xấu nhất, nhưng trung bình khoảng $2 n \ln n$, như @exr:dp-quicksort chỉ ra bằng các biến chỉ thị.
+Quicksort, một thuật toán được dùng rộng rãi, chọn ngẫu nhiên một phần tử và chia danh sách thành các phần tử nhỏ hơn và các phần tử lớn hơn. Nó thực hiện $\binom{n}{2}$ phép so sánh trong trường hợp xấu nhất, nhưng trung bình khoảng $2 n \ln n$, như @exr:dp-quicksort chỉ ra bằng các biến chỉ thị.
 
 ::: check chk:asy-sorting
 1. Danh sách $3, 1, 2, 5, 4$ có bao nhiêu nghịch thế? Sắp xếp chèn thực hiện bao nhiêu phép so sánh trên nó?

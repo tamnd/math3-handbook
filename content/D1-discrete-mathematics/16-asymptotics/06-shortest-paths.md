@@ -2,7 +2,7 @@
 title: Shortest paths
 ---
 
-A map of roads is a graph whose edges have lengths. To find the shortest route from one town to all others, breadth-first search is not enough: it counts edges, and a route with more edges can be shorter. In 1956 E. W. Dijkstra found a method that solves this problem in about twenty minutes of thought, and he published it in 1959 [@dijkstra1959]. It is still the basis of route planners today.
+A map of roads is a graph whose edges have lengths. To find the shortest route from one town to all others, breadth-first search is not enough: it counts edges, and a route with more edges can be shorter. In 1956 E. W. Dijkstra found a method that solves this problem, and he published it in 1959 [@dijkstra1959].
 
 ## Distances with weights
 

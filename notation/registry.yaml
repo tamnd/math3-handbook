@@ -309,6 +309,8 @@ symbols:
         scope: P3/07-lindeberg-feller
       - meaning: the normal law with the mean 0 and the variance t
         scope: P3/13-brownian-motion
+      - scope: G5/12-lefschetz
+        meaning: the Nielsen number of a map f, the number of the classes of fixed points with a nonzero index
       - scope: G5/04-covering-spaces
         meaning: the normalizer N(H) of a subgroup H in the fundamental group
       - scope: D4/05-local-lemma
@@ -667,6 +669,8 @@ symbols:
         meaning: the Sigma_1 formula that defines the halting set K
       - meaning: a probability kernel, or a regular conditional law of X given Y = y, as \kappa(y, B)
         scope: P3/09-conditional-expectations
+      - scope: C5/06-model-selection
+        meaning: the fold of row i in k-fold cross-validation, as kappa(i)
   - latex: 'A^{+}'
     meaning: the pseudoinverse of a matrix
     concept: pseudoinverse
@@ -688,6 +692,8 @@ symbols:
         meaning: the right shift on a sequence space
       - scope: C5/10-random-projections
         meaning: a sketch matrix, a random matrix with m rows that multiplies a tall matrix or a vector of length n
+      - scope: C5/06-model-selection
+        meaning: the smoother matrix of a linear fit, with y-hat = S y
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -993,6 +999,8 @@ symbols:
         scope: C1/08-iterative-methods
       - scope: T4/10-complex-multiplication
         meaning: the cube root of 1 given by (-1 + sqrt(-3))/2
+      - scope: C5/06-model-selection
+        meaning: the expected optimism of the training error
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -1538,6 +1546,8 @@ symbols:
         meaning: the lens space L(m, r), the orbit space of S^3 by Z/m
       - scope: T4/12-bsd-modularity
         meaning: the L-function L(E, s) of an elliptic curve E over Q
+      - scope: G5/12-lefschetz
+        meaning: the Lefschetz number of a map f of X to itself, the alternating sum of the traces of f_* on rational homology
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -4500,6 +4510,9 @@ symbols:
     meaning: the leave-one-out cross-validation error of a model
     concept: cross-validation
     volume: P2
+    local:
+      - scope: C5/06-model-selection
+        meaning: the cross-validated error of a model, from k folds or from leave-one-out
   # P2 Statistics, Chapter 9
   - latex: 'P^{*}'
     meaning: the probability under resampling from the data, given the data; E^{*} and \operatorname{Var}^{*} are its mean and variance
@@ -7557,6 +7570,11 @@ symbols:
     meaning: the intersection form of a closed oriented manifold M of even dimension
     concept: intersection-form
     volume: G5
+  # G5 Algebraic Topology, Chapter 12
+  - latex: '\operatorname{St}'
+    meaning: the open star St v of a vertex v of a simplicial complex, the points whose coordinate x_v is positive
+    concept: open-star
+    volume: G5
   # C5 Data Analysis, Chapter 9
   - latex: '\operatorname{RatioCut}(.)'
     meaning: the ratio cut of a partition of the vertices, the sum of w(A_j, complement of A_j) / |A_j|
@@ -7760,6 +7778,48 @@ symbols:
   - latex: '\operatorname{softmax}(.)'
     meaning: the softmax function of a vector, with the entries e^{eta_k} divided by their sum
     concept: softmax-function
+    volume: C5
+  # C5 Data Analysis, Chapter 6
+  - latex: '\overline{\operatorname{err}}'
+    meaning: the training error, the mean loss of a fit on the rows that fitted it
+    concept: training-error
+    volume: C5
+  - latex: '\operatorname{Err}_{\mathcal T}'
+    meaning: the test error given the training data T, the mean loss of the fit on a new row
+    concept: test-error
+    volume: C5
+  - latex: '\operatorname{Err}'
+    meaning: the test error averaged over the training data, the mean of Err_T
+    concept: test-error
+    volume: C5
+  - latex: 'N_k(.)'
+    meaning: the k design points nearest to a point x_0, as N_k(x_0)
+    volume: C5
+  - latex: '\operatorname{Err}_{\text{in}}'
+    meaning: the in-sample error, the mean loss of a fit on new responses at the training inputs
+    concept: optimism-of-training-error
+    volume: C5
+  - latex: 'C_p'
+    meaning: Mallows's Cp, the training error plus 2 d sigma^2 / n
+    concept: mallows-cp
+    volume: C5
+  - latex: '\operatorname{AIC}'
+    meaning: the Akaike information criterion of a fitted model, -2 log L + 2 d
+    concept: akaike-information-criterion
+    volume: C5
+  - latex: '\operatorname{BIC}'
+    meaning: the Bayesian information criterion of a fitted model, -2 log L + d log n
+    concept: bayesian-information-criterion
+    volume: C5
+  - latex: '\operatorname{GCV}'
+    meaning: the generalized cross-validated error of a linear smoother
+    concept: generalized-cross-validation
+    volume: C5
+  - latex: '\widehat{\operatorname{Err}}^{(1)}'
+    meaning: the leave-one-out bootstrap estimate of the test error
+    volume: C5
+  - latex: '\widehat{\operatorname{Err}}^{(.632)}'
+    meaning: the .632 bootstrap estimate of the test error
     volume: C5
   # N8 Fourier Analysis, Chapter 2
   - latex: '\operatorname{Si}'

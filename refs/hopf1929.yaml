@@ -1,0 +1,11 @@
+key: hopf1929
+type: article
+authors: [Heinz Hopf]
+title: Über die algebraische Anzahl von Fixpunkten
+journal: Mathematische Zeitschrift
+volume: 29
+year: 1929
+pages: 493-524
+doi: 10.1007/BF01180550
+open: false
+note: In German. Proves the trace formula for the alternating sum of chain traces and extends the Lefschetz fixed point theorem to all finite polyhedra by simplicial approximation.

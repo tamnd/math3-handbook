@@ -5943,3 +5943,84 @@
     vi: [các dạng giao]
   home: G5/11-poincare-duality/06-pdual-consequences
   prerequisites: [fundamental-class, bilinear-form, singular-cohomology]
+- id: lefschetz-number
+  term:
+    en: Lefschetz number
+    vi: số Lefschetz
+  forms:
+    en: [Lefschetz numbers]
+    vi: [các số Lefschetz]
+  home: G5/12-lefschetz/02-lef-number
+  prerequisites: [homology-with-coefficients, trace, euler-characteristic-cw]
+- id: simplicial-map
+  term:
+    en: simplicial map
+    vi: ánh xạ đơn hình
+  forms:
+    en: [simplicial maps]
+    vi: [các ánh xạ đơn hình]
+  home: G5/12-lefschetz/03-lef-simplicial-approximation
+  prerequisites: [simplicial-complex, continuous-map]
+- id: simplicial-approximation
+  term:
+    en: simplicial approximation
+    vi: xấp xỉ đơn hình
+  forms:
+    en: [simplicial approximations]
+    vi: [các xấp xỉ đơn hình]
+  home: G5/12-lefschetz/03-lef-simplicial-approximation
+  prerequisites: [simplicial-map, barycentric-subdivision, lebesgue-number]
+- id: lefschetz-fixed-point-theorem
+  term:
+    en: Lefschetz fixed point theorem
+    vi: định lý điểm bất động Lefschetz
+  forms:
+    en: [Lefschetz theorem]
+    vi: [định lý Lefschetz]
+  home: G5/12-lefschetz/04-lef-theorem
+  prerequisites: [lefschetz-number, simplicial-approximation, fixed-point, cellular-chain-complex]
+- id: fixed-point-property
+  term:
+    en: fixed point property
+    vi: tính chất điểm bất động
+  forms:
+    en: []
+    vi: []
+  home: G5/12-lefschetz/04-lef-theorem
+  prerequisites: [fixed-point, continuous-map]
+- id: simplex-carrier
+  term:
+    en: carrier of a point
+    vi: giá của một điểm
+  forms:
+    en: [carriers of a point]
+    vi: [các giá của một điểm]
+  home: G5/12-lefschetz/03-lef-simplicial-approximation
+  prerequisites: [simplicial-complex]
+- id: open-star
+  term:
+    en: open star
+    vi: sao mở
+  forms:
+    en: [open stars]
+    vi: [các sao mở]
+  home: G5/12-lefschetz/03-lef-simplicial-approximation
+  prerequisites: [simplicial-complex]
+- id: simplicial-approximation-theorem
+  term:
+    en: simplicial approximation theorem
+    vi: định lý xấp xỉ đơn hình
+  forms:
+    en: []
+    vi: []
+  home: G5/12-lefschetz/03-lef-simplicial-approximation
+  prerequisites: [simplicial-approximation, barycentric-subdivision, lebesgue-number]
+- id: nielsen-number
+  term:
+    en: Nielsen number
+    vi: số Nielsen
+  forms:
+    en: [Nielsen numbers]
+    vi: [các số Nielsen]
+  home: G5/12-lefschetz/05-lef-tori
+  prerequisites: [lefschetz-fixed-point-theorem, homotopy]

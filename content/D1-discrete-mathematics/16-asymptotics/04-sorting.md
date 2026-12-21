@@ -2,13 +2,13 @@
 title: Sorting
 ---
 
-To sort a list is to put its elements in increasing order. Sorting is one of the most common tasks of a computer, and a sorted list makes other tasks fast, as binary search showed. In this section the input is a list $a_0, a_1, \dots, a_{n-1}$ of numbers, and the algorithms learn about the numbers only by comparisons $a_i \le a_j$. We count these comparisons. The other steps of the two algorithms below are at most a constant times the comparisons, plus a constant times $n$.
+To sort a list is to put its elements in increasing order. In this section the input is a list $a_0, a_1, \dots, a_{n-1}$ of numbers, and the algorithms learn about the numbers only by comparisons $a_i \le a_j$. We count these comparisons. The other steps of the two algorithms below are at most a constant times the comparisons, plus a constant times $n$.
 
 The output must be a sorted list with the same elements as the input, each as often as in the input. In other words, the output is $a_{\pi(0)} \le a_{\pi(1)} \le \dots \le a_{\pi(n-1)}$ for a permutation $\pi$ of $\{0, \dots, n-1\}$.
 
 ## Insertion sort
 
-Insertion sort works the way many people sort a hand of cards. It takes the elements one by one, and it inserts each one into its place among the elements before it.
+Insertion sort takes the elements one by one, and it inserts each one into its place among the elements before it.
 
 ::: algorithm alg:insertion-sort (Insertion sort)
 1. for $i = 1, \dots, n - 1$:
@@ -48,7 +48,7 @@ So the running time of insertion sort is $\Theta(n^2)$. On a sorted list it make
 
 ## Merge sort
 
-Merge sort splits the list into two halves, sorts each half by the same method, and merges the two sorted halves. Merging is easy: the smallest element of the result is the smaller of the two first elements.
+Merge sort splits the list into two halves, sorts each half by the same method, and merges the two sorted halves.
 
 ::: algorithm alg:merge-sort (Merge sort)
 To sort a list $a$ of length $n$:
@@ -97,7 +97,7 @@ By strong induction on $n$. For $n = 1$ there is no comparison. Let $n \ge 2$ an
 $$ C(n) \le \lfloor n/2 \rfloor (k - 1) + \lceil n/2 \rceil (k - 1) + (n - 1) = n(k - 1) + n - 1 < n k . $$
 :::
 
-The exact worst case is $C(n) = n \lceil \log_2 n \rceil - 2^{\lceil \log_2 n \rceil} + 1$, which is $0, 1, 3, 5, 8, 11, 14, 17$ for $n = 1, \dots, 8$. The tests of `examples/D1/sorting` check this formula against all permutations of up to 7 elements.
+The exact worst case is $C(n) = n \lceil \log_2 n \rceil - 2^{\lceil \log_2 n \rceil} + 1$, which is $0, 1, 3, 5, 8, 11, 14, 17$ for $n = 1, \dots, 8$.
 
 ## Measured times
 
@@ -109,7 +109,7 @@ Measured times of insertion sort (squares) and merge sort (dots) on random lists
 
 The slope for insertion sort is close to 2, as the count $\Theta(n^2)$ predicts. Merge sort gives a slope close to 1. The factor $\log_2 n$ grows from 10 to 17 over this range, too slowly to see in a slope, and other programs on the server disturb the short runs. At $n = 128\,000$, insertion sort took 3.9 seconds and merge sort took 0.06 seconds. For a million elements, merge sort took 0.42 seconds and insertion sort took 6 minutes and 54 seconds.
 
-Many other sorting algorithms exist. Quicksort, a widely used one, chooses an element at random and splits the list into the smaller and the larger elements. It makes $\binom{n}{2}$ comparisons in the worst case, but about $2 n \ln n$ on average, as @exr:dp-quicksort shows with indicators.
+Quicksort, a widely used one, chooses an element at random and splits the list into the smaller and the larger elements. It makes $\binom{n}{2}$ comparisons in the worst case, but about $2 n \ln n$ on average, as @exr:dp-quicksort shows with indicators.
 
 ::: check chk:asy-sorting
 1. How many inversions does the list $3, 1, 2, 5, 4$ have? How many comparisons does insertion sort make on it?

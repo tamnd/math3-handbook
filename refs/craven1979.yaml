@@ -1,0 +1,12 @@
+key: craven1979
+type: article
+authors: [Peter Craven, Grace Wahba]
+title: "Smoothing noisy data with spline functions: estimating the correct degree of smoothing by the method of generalized cross-validation"
+journal: Numerische Mathematik
+volume: 31
+number: 4
+year: 1979
+pages: 377-403
+doi: 10.1007/BF01404567
+open: false
+note: Chooses the weight of a smoothing spline by generalized cross-validation, the residual sum of squares divided by the square of one minus the mean diagonal entry of the smoother matrix, and shows that the choice is close to the best for large samples. The issue appeared online in December 1978.
