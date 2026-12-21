@@ -53,7 +53,7 @@ ALT = ("A curve of the log-likelihood against the standard deviation s of the se
 
 @figure("c5-gmm-unbounded", size=(FULL, 2.2), aspect="auto", alt=ALT)
 def unbounded(c):
-    c.axes(-9, 1.5, -1380, -1100, xlabel="s", ylabel=r"\ell", xticks=[-8, -6, -4, -2, 0],
+    c.axes(-9, 1.5, -1380, -1075, xlabel="s", ylabel=r"\ell", xticks=[-8, -6, -4, -2, 0],
            xticklabels=["10^{-8}", "10^{-6}", "10^{-4}", "10^{-2}", "1"], yticks=[-1350, -1300, -1250, -1200, -1150],
            origin=(-9, -1380), zero="", over=0.4)
     c.segment((-9, FIT), (1.5, FIT), color="muted", width=0.6, dash="dashed")

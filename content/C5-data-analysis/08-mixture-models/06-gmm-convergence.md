@@ -10,9 +10,9 @@ C. F. J. Wu found conditions under which the limits of EM are critical points of
 Let the parameters range over an open set $\Theta \subseteq \mathbb{R}^d$, let $f(x, z; \theta)$ be differentiable in $\theta$ for every $z$, and let $Q(\theta \mid \theta')$ be continuous in both arguments. Assume that for every $\theta' \in \Theta$ the M step has a maximizer of $Q(\cdot \mid \theta')$ in $\Theta$, and that the set $\{\theta \in \Theta : \ell(\theta) \ge \ell(\theta_0)\}$ is compact. Then every limit point $\theta^*$ of an EM sequence $\theta_0, \theta_1, \dots$ is a [[critical-point|critical point]] of $\ell$, and $\ell(\theta_t)$ increases to $\ell(\theta^*)$.
 :::
 
-@exr:gmm-wu gives the proof. A critical point can be a [[local-maximum|local maximum]], a saddle or even a local minimum, and the theorem does not say that the sequence $\theta_t$ converges. Wu also showed that it converges when the critical points with the limit value of $\ell$ form one point, or form a discrete set and $\lVert \theta_{t+1} - \theta_t \rVert \to 0$.
+@exr:gmm-wu gives the proof. A critical point can be a [[local-maximum|local maximum]] or a saddle, or even a local minimum if the run lands on it exactly. The theorem does not say that the sequence $\theta_t$ converges. Wu also showed that it converges when the critical points with the limit value of $\ell$ form one point, or form a discrete set and $\lVert \theta_{t+1} - \theta_t \rVert \to 0$.
 
-For a Gaussian mixture the compact set fails to exist, by part 1 of @thm:gmm-unbounded: a sequence can approach a spike, where $\Sigma_j$ becomes singular. The floor bounds $\ell$, but the set of the theorem can still fail to be compact, for example when a weight tends to 0. So we check each fit, and @alg:gmm-bic discards the fits that the floor holds.
+For a Gaussian mixture the compact set fails to exist, by part 1 of @thm:gmm-unbounded: a sequence can approach a spike, where $\Sigma_j$ becomes singular. The floor bounds $\ell$, but the set of the theorem can still fail to be compact, for example when a weight tends to 0. With the floor the parameter set is also not open, so a limit that the floor holds need not be a critical point of $\ell$. So we check each fit, and @alg:gmm-bic discards the fits that the floor holds.
 
 ## How fast EM converges
 
@@ -24,7 +24,7 @@ where $J$ is the derivative of the map at $\theta^*$. Dempster, Laird and Rubin 
 Simulated data: 200 points from $\mathcal{N}(0, 1)$ and 200 from $\mathcal{N}(\Delta, 1)$, seed 20261221. The gap $\ell^* - \ell(\theta_t)$ on a log scale against the step $t$ of EM with $k = 2$, started from the weights $\frac12$, the means $\bar x \pm s$ and both variances $s^2$. For $\Delta = 4$ the gap shrinks by about 0.55 a step and is below $10^{-6}$ after 26 steps. For $\Delta = 1.5$ it shrinks by about 0.9986 a step and needs 2288 steps.
 :::
 
-With $\Delta = 4$ the fit is close to the truth, with the weights 0.485 and 0.515 and the means 0.05 and 4.07. With $\Delta = 1.5$ the humps merge, and the fit, with the weights 0.769 and 0.231 and the means 0.45 and 2.28, is far from the truth. A slow EM is often a sign of a flat likelihood.
+With $\Delta = 4$ the fit is close to the truth. With $\Delta = 1.5$ the humps merge, and the fit is far from the truth. A slow EM is often a sign of a flat likelihood.
 
 ## Restarts
 
@@ -69,13 +69,13 @@ for range runs {
 | penguins, $\ell_k$ | $-1516.15$ | $-1206.79$ | $-1146.43$ | $-1121.63$ | $-1102.37$ |
 | penguins, BIC | 3113.99 | 2582.79 | 2549.60 | 2587.50 | 2636.51 |
 
-In @fig:gmm-bic, BIC picks $k = 3$ for the penguins, the number of species. At $k = 5$, 5 of the 20 runs end at a spike, with $\ell$ up to $-1081.30$, and step 4 discards them. BIC means nothing for a fit that the floor holds. Its $\ell$ grows by $\frac12 \log 10$ for each eigenvalue at the floor each time $\varepsilon$ falls by a factor of 10, so a small enough floor makes such a fit win.
+In @fig:gmm-bic, BIC picks $k = 3$ for the penguins, the number of species. At $k = 5$, 4 of the 20 runs end at a spike, with $\ell$ up to $-1081.30$, and step 4 discards them. BIC means nothing for a fit that the floor holds. Each time $\varepsilon$ falls by a factor of 10, its $\ell$ grows by about $\frac{N_j}{2} \log 10$ for each eigenvalue of $\Sigma_j$ at the floor, where $N_j$ is the soft count of the spike. So a small enough floor makes such a fit win.
 
 ::: figure fig:gmm-bic {fig=c5-gmm-bic width=0.95}
 BIC against the number $k$ of components, each fit the best of 20 runs that the floor does not hold. Left: the 221 measured eruptions of Old Faithful, with the least value 2111.68 at $k = 4$. Right: the 342 standardized penguins, with the least value 2549.60 at $k = 3$.
 :::
 
-For Old Faithful BIC picks $k = 4$, and $k = 3$ is close. With $k = 3$ the long eruptions split by the wait before them, and $k = 4$ adds a component of weight 0.13 among the eruptions of middle duration. These components describe the density well, and none of them needs to be a physical type of eruption.
+For Old Faithful BIC picks $k = 4$, with $k = 3$ close, and these components describe the density without being physical types of eruption.
 
 ::: check chk:gmm-convergence
 1. Why does the largest likelihood never fall when $k$ grows?

@@ -167,10 +167,10 @@ def start(rng, X, k):
 
 
 def held(m, n, floor=FLOOR):
-    """Whether a fit to n points is held by the floor, as Held in Go: an eigenvalue of a covariance below twice the
-    floor, or a weight below (p + 1) / n."""
+    """Whether a fit to n points is held by the floor, as Held in Go: an eigenvalue of a covariance at the floor, up to
+    rounding, or a weight below (p + 1) / n."""
     p = len(m.mu[0])
-    return any(w < (p + 1) / n or np.linalg.eigvalsh(np.asarray(S, float))[0] < 2 * floor for w, S in zip(m.w, m.S))
+    return any(w < (p + 1) / n or np.linalg.eigvalsh(np.asarray(S, float))[0] < floor * (1 + 1e-9) for w, S in zip(m.w, m.S))
 
 
 def fit(rng, X, k, runs=20, iters=ITERS, floor=FLOOR, tol=TOL):

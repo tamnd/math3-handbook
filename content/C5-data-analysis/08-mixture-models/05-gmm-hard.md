@@ -29,7 +29,7 @@ The assumptions matter. With a tie and $M$ fixed, the limit of part 1 splits the
 Simulated data: 60 points from $\mathcal{N}((0, 0), I)$ and 60 from $\mathcal{N}((3, 0), I)$, seed 20261222. EM with $\pi_j = \frac12$ and $\Sigma_j = \sigma^2 I$ from the first two points as means, for $\sigma = 2$, $0.5$ and $0.1$. Each run stops when no hard label changes, and each point is shaded by its responsibility. For $\sigma = 2$ all 120 points have responsibilities between 0.1 and 0.9, for $\sigma = 0.5$ there are 7 such points, and for $\sigma = 0.1$ there are none.
 :::
 
-For $\sigma = 2$ every point is shared, and the means are pulled together, to $(1.60, 0.22)$ and $(1.03, 0.18)$. Lloyd's algorithm ends at $(2.87, 0.30)$ and $(-0.35, 0.09)$. For $\sigma = 0.1$ the final clusters are those of Lloyd's algorithm from the same start, which stops after 6 steps.
+For $\sigma = 0.1$ the final clusters are those of Lloyd's algorithm from the same start, which stops after 6 steps.
 
 So k-means is EM for round components of equal size and weight, with the responsibilities rounded to 0 or 1. The full Gaussian mixture drops the first two assumptions.
 
@@ -49,7 +49,7 @@ The mixture misplaces 5 birds (@fig:gmm-penguins), and its adjusted Rand index w
 The 342 penguins by bill length and bill depth in mm, with the clusters of the Gaussian mixture with $k = 3$ fitted to the four standardized measurements. Each bird has the mark of the species that its cluster matches, as in Chapter 7. A ring marks the 5 birds whose cluster does not match their species, and a square marks the 8 birds whose largest responsibility is below 0.9. The dashed ellipses are the fitted laws for the two bill measurements, in mm, at Mahalanobis distance 2.
 :::
 
-The responsibilities also measure doubt: the 8 uncertain birds of @fig:gmm-penguins all lie between the Adelie and the Chinstrap clusters. A biologist would check these birds first.
+The responsibilities also measure doubt: the 8 uncertain birds of @fig:gmm-penguins all lie between the Adelie and the Chinstrap clusters.
 
 ::: check chk:gmm-hard
 1. In @eq:gmm-spherical with $k = 2$, a point is at squared distance 1 from $\mu_1$ and 3 from $\mu_2$. What is $\gamma_{i1}$ for $\sigma = 1$?

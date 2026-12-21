@@ -24,7 +24,7 @@ With known parameters, Bayes' formula gives the chance that eruption $i$ is of k
 $$ P(z_i = 1 \mid x_i) = \frac{\pi_1 \, f(x_i; \mu_1, \sigma_1^2)}{\pi_1 \, f(x_i; \mu_1, \sigma_1^2) + \pi_2 \, f(x_i; \mu_2, \sigma_2^2)} . $$
 For the fitted parameters and a wait of 65 minutes this chance is 0.336.
 
-The real problem has neither the kinds nor the parameters. The EM algorithm alternates between the two easy problems. It computes the chances of the kinds from the current parameters, and then it fits the parameters with each eruption split between the kinds in proportion to those chances. @sec:gmm-em proves that each round raises the likelihood.
+The real problem has neither the kinds nor the parameters. The EM algorithm alternates between the two easy problems, and @sec:gmm-em proves that each round raises the likelihood.
 
 ::: check chk:gmm-opening
 1. In the model of @eq:gmm-two with the fitted values, what share of eruptions have a wait from the long kind?

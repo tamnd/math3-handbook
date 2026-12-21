@@ -202,12 +202,12 @@ func Start(r *cluster.Rng, X [][]float64, k int) Model {
 
 // Held reports whether a fit to n points is held by the floor: an eigenvalue of a covariance is at the floor, up to
 // rounding, or a component has a weight below (p+1)/n, so that it rests on fewer than p+1 points. Such a fit sits
-// near a spike of the likelihood (part 1 of the theorem on the unbounded likelihood), and its value depends on floor.
+// near a spike of the likelihood (part 1 of the theorem on the unbounded likelihood).
 func Held(m Model, n int, floor float64) bool {
 	p := len(m.Mu[0])
 	for j, S := range m.Sigma {
 		ev, _ := describe.Eigen(S)
-		if m.W[j] < float64(p+1)/float64(n) || ev[len(ev)-1] < 2*floor {
+		if m.W[j] < float64(p+1)/float64(n) || ev[len(ev)-1] < floor*(1+1e-9) {
 			return true
 		}
 	}

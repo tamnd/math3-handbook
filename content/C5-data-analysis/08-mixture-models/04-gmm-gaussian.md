@@ -38,7 +38,7 @@ A component on fewer than $p + 1$ distinct points has a singular $\hat\Sigma_j$.
 
 ## The algorithm
 
-The densities can be smaller than the least positive floating-point number, so the E step works with logarithms. It computes $a_{ij} = \log \pi_j + \log f(x_i; \mu_j, \Sigma_j)$ from the [[cholesky-factorization|Cholesky factor]] of $\Sigma_j$, and the [[log-sum-exp|log-sum-exp]] $\ell_i = \log \sum_j e^{a_{ij}}$ with the largest $a_{ij}$ taken out first. Then $\gamma_{ij} = e^{a_{ij} - \ell_i}$ and $\ell(\theta) = \sum_i \ell_i$.
+The densities can underflow, so the E step uses $a_{ij} = \log \pi_j + \log f(x_i; \mu_j, \Sigma_j)$ from the [[cholesky-factorization|Cholesky factor]] of $\Sigma_j$, the [[log-sum-exp|log-sum-exp]] $\ell_i = \log \sum_j e^{a_{ij}}$ with the largest $a_{ij}$ taken out first, and $\gamma_{ij} = e^{a_{ij} - \ell_i}$.
 
 ::: algorithm alg:gmm-em (EM for a Gaussian mixture)
 1. input: the points $x_1, \dots, x_n$, a start $\theta_0$, the floor $\varepsilon$, a tolerance $\tau$ and a bound $T$ on the steps
@@ -70,25 +70,23 @@ Each step costs $O(nkp^2 + kp^3)$ operations. The package starts with the means 
 
 ## Old Faithful in two dimensions
 
-The 221 eruptions with a measured duration give points $x_i \in \mathbb{R}^2$: the wait before the eruption and its duration, in minutes, with the mean $(72.16, 3.49)$ as in Chapter 1.
+The 221 eruptions with a measured duration give points $x_i \in \mathbb{R}^2$: the wait before the eruption and its duration, in minutes.
 
-@fig:gmm-steps follows one run of $k = 2$ from the means $(50, 5.45)$ and $(70, 3.70)$. After 3 steps the means are $(59.79, 4.49)$ and $(80.16, 2.84)$.
+@fig:gmm-steps follows one run of $k = 2$ from the means $(50, 5.45)$ and $(70, 3.70)$.
 
 ::: figure fig:gmm-steps {fig=c5-gmm-steps width=0.95}
 EM with $k = 2$ on the 221 measured eruptions of Old Faithful, wait against duration in minutes. The four panels show the start and the fit after 3, 10 and 21 steps, with $\ell = -1262.39$, $-1108.49$, $-1054.88$ and $-1046.39$. Each ellipse is the set of points at Mahalanobis distance 2 from the mean of a component, for its covariance. The two colours show the hard clusters of the fit in each panel. The start ellipses run past the frame.
 :::
 
 The fitted components are
-$$ \pi_1 = 0.3706 , \quad \mu_1 = (83.98, 1.97) , \qquad \pi_2 = 0.6294 , \quad \mu_2 = (65.20, 4.38) , $$
-with the standard deviations 6.79 and 0.31 minutes in the first component and 13.29 and 0.39 in the second. The first component holds the short eruptions, after long waits. The second holds the long eruptions, after waits of any length, and in it the wait and the duration have the correlation $-0.46$.
+$$ \pi_1 = 0.3706 , \quad \mu_1 = (83.98, 1.97) , \qquad \pi_2 = 0.6294 , \quad \mu_2 = (65.20, 4.38) . $$
+The first component holds the short eruptions, after long waits. The second holds the long eruptions, after waits of any length.
 
 In @fig:gmm-responsibilities no point has a responsibility between 0.1 and 0.9, and the hard clusters hold 82 and 139 eruptions. For the waits on the line, 19 of 299 points were uncertain: the duration separates the kinds.
 
 ::: figure fig:gmm-responsibilities {fig=c5-gmm-responsibilities width=0.95}
 Two fits of $k = 2$ components to the 221 measured eruptions, with the ellipses of Mahalanobis distance 2. Each point is shaded by its responsibility for the first component, the one with the longer mean wait. Left: the best of 20 runs, with $\ell = -1046.39$. Right: a local maximum with $\ell = -1094.62$, which 7 of the 20 runs reach. It splits the eruptions by the wait, with the means $(82.01, 2.85)$ and $(55.63, 4.55)$.
 :::
-
-The right panel is a warning: which local maximum EM finds depends on the start.
 
 ::: check chk:gmm-gaussian
 1. Three points on the line have the responsibilities 1, 0.5 and 0 for component 1 and the values 0, 2 and 4. What are $N_1$ and $\hat\mu_1$?

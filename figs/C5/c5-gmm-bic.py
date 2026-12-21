@@ -3,8 +3,7 @@ runs of EM from k-means++ starts that are not held by the floor, with one genera
 ChooseBIC does; d = k - 1 + kp + kp(p + 1)/2. Left: the 221 eruptions of Old Faithful with a measured duration (p =
 2). Right: the 342 standardized penguins (p = 4). The program checks the log-likelihoods and the BIC values of the
 text, the least values 2111.68 at k = 4 and 2549.60 at k = 3, that no kept fit is held, and that for the penguins at
-k = 5 the rule discards 5 of the 20 runs, 4 of them with a larger log-likelihood than the kept fit, the largest
--1081.30."""
+k = 5 the rule discards 4 of the 20 runs, all with a larger log-likelihood than the kept fit, the largest -1081.30."""
 
 import numpy as np
 
@@ -28,8 +27,8 @@ rng = Rng(1)
 for k in range(1, 6):
     runs = [em(Z, start(rng, Z, k))[:2] for _ in range(20)]
     H = [tr[-1] for m, tr in runs if held(m, len(Z), FLOOR)]
-    assert len(H) == (5 if k == 5 else 0)
-assert sum(h > PL[4] for h in H) == 4 and round(max(H), 2) == -1081.30
+    assert len(H) == (4 if k == 5 else 0)
+assert min(H) > PL[4] and round(max(H), 2) == -1081.30
 
 ALT = ("Two small plots of BIC against the number of components k from 1 to 5. Left, Old Faithful: BIC falls steeply"
        " from 2410 at k = 1 to 2152 at k = 2, then slowly to its least value 2112 at k = 4, ringed, and rises to "

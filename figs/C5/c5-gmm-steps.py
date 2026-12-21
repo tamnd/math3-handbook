@@ -42,7 +42,7 @@ BOX = (38, 112, 0.4, 6.4)
 def steps(*panels):
     x0, x1, y0, y1 = BOX
     for c, (t, m, lab) in zip(panels, PANELS):
-        c.view(x0, x1 + 0.3, y0, y1 + 0.3)
+        c.view(x0, x1 + 0.3, y0, y1)
         c.axes(x0, x1, y0, y1, xlabel=r"\text{wait}", ylabel=r"\text{duration}", xticks=[50, 70, 90, 110],
                yticks=[1, 2, 3, 4, 5, 6], origin=(x0, y0), zero="", over=0.3)
         for p, j in zip(X, lab):

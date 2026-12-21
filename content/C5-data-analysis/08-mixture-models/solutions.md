@@ -70,7 +70,7 @@ All four have $k - 1$ weights and $kp$ means. The covariances add (a) $kp(p+1)/2
 ::: solution exr:gmm-elbo-kl
 Here $F(q, \theta) = E \log Y$ and
 $$ E \, Y = \sum_{z} q(z) \frac{f(x, z; \theta)}{q(z)} = f(x; \theta) . $$
-The logarithm is concave, so Jensen's inequality gives $E \log Y \le \log E \, Y = \ell(\theta)$. For the case of equality this route needs the strict form of Jensen's inequality, which @thm:jensen does not state: for a strictly concave function, equality holds only when $Y$ is constant. Then $f(x, z; \theta) = c \, q(z)$ for all $z$, adding over $z$ gives $c = f(x; \theta)$, and $q = f(\cdot \mid x; \theta)$.
+The logarithm is concave, so Jensen's inequality gives $E \log Y \le \log E \, Y = \ell(\theta)$. For the case of equality this route needs the strict form of Jensen's inequality, from part 3 of @exr:exp-jensen-cases: for a strictly concave function, equality holds only when $Y$ is constant. Then $f(x, z; \theta) = c \, q(z)$ for all $z$, adding over $z$ gives $c = f(x; \theta)$, and $q = f(\cdot \mid x; \theta)$.
 :::
 
 ::: solution exr:gmm-label-switching
@@ -121,7 +121,7 @@ The program prints the values of the table in @sec:gmm-convergence. For $k = 3$ 
 :::
 
 ::: solution exr:gmm-waits-bic
-The log-likelihoods are $-1210.49$, $-1157.54$, $-1156.28$ and $-1150.34$, and the BIC values are 2432.38, 2343.59, 2358.17 and 2363.39, so $k = 2$ has the least BIC. At $k = 4$ the rule discards 3 of the 20 runs. Each ends at $\ell = -1141.51$, with the weights 0.0636, 0.2594, 0.6736 and 0.0033 and the means 49.52, 55.96, 80.59 and 108.00. The variances are 1.04, 27.27, 48.06 and $10^{-6}$. The last component sits on the longest wait, 108 minutes, which occurs once. Its weight is $1/299 < 2/299$ and its variance is at the floor: it is the spike of part 1 of @thm:gmm-unbounded. Its BIC is 2345.72. With the floor $10^{-7}$ the variance falls to $10^{-7}$, $\ell$ rises by $\frac12 \log 10 = 1.15$, and BIC falls by $\log 10 = 2.30$ to 2343.41, below the value for $k = 2$. Without the rule, the choice of $k$ would depend on the floor.
+The log-likelihoods are $-1210.49$, $-1157.54$, $-1156.28$ and $-1150.34$, and the BIC values are 2432.38, 2343.59, 2358.17 and 2363.39, so $k = 2$ has the least BIC. At $k = 4$ the rule discards 3 of the 20 runs. Each ends at $\ell = -1141.51$, with the weights 0.0636, 0.2594, 0.6736 and 0.0033 and the means 49.52, 55.96, 80.59 and 108.00. The variances are 1.04, 27.27, 48.06 and $10^{-6}$. The last component sits on the longest wait, 108 minutes, which occurs once. Its weight is $1/299 < 2/299$ and its variance is at the floor: it is the spike of part 1 of @thm:gmm-unbounded. Its BIC is 2345.72. With the floor $10^{-7}$ the variance falls to $10^{-7}$. The spike holds one point and has one eigenvalue, so $\ell$ rises by $\frac12 \log 10 = 1.15$ and BIC falls by $\log 10 = 2.30$ to 2343.41, below the value for $k = 2$. Without the rule, the choice of $k$ would depend on the floor.
 :::
 
 ::: solution exr:gmm-penguins-doubt

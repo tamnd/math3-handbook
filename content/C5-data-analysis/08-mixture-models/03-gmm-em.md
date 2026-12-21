@@ -4,7 +4,7 @@ title: The EM algorithm
 
 The EM algorithm works for any model with a latent variable, so we state it in general. Write $x$ for all the observed data and $z$ for all the latent variables, with values in a finite set $\mathcal{Z}$. The model gives a joint density $f(x, z; \theta)$, and we assume that $f(x, z; \theta) > 0$ for all $z$ and all $\theta$. For a mixture this holds when all weights $\pi_j$ are positive, and we take them so. The data have the density
 $$ f(x; \theta) = \sum_{z \in \mathcal{Z}} f(x, z; \theta) , $$
-and the log-likelihood is $\ell(\theta) = \log f(x; \theta)$. The [[conditional-density|conditional law]] of $z$ given the data is $f(z \mid x; \theta) = f(x, z; \theta) / f(x; \theta)$. When $z$ has a density, the sums over $z$ become integrals, and the proofs below hold with the same steps.
+and the log-likelihood is $\ell(\theta) = \log f(x; \theta)$. The [[conditional-density|conditional law]] of $z$ given the data is $f(z \mid x; \theta) = f(x, z; \theta) / f(x; \theta)$.
 
 ## The complete-data likelihood
 
@@ -88,8 +88,6 @@ This is [[coordinate-descent|coordinate ascent]] on $F$ (@fig:gmm-elbo), with th
 ::: figure fig:gmm-elbo {fig=c5-gmm-elbo width=0.85}
 EM on the 299 waits with $k = 2$, started at the weights $\frac12$, the means 84 and 50, and both variances 192.30. The solid curve is $\ell$ as a function of the second mean $\mu_2$ with the other parameters fixed. The dashed curve is $F(q_0, \theta)$ along the same line, with $q_0$ the responsibilities at the start. It lies below $\ell$ and touches it at $\mu_2 = 50$, where $\ell = -1268.08$. Its top is at $\mu_2 = 58.81$, where $\ell = -1232.45$.
 :::
-
-In @fig:gmm-elbo the full M step moves all five parameters and reaches $\ell = -1184.25$.
 
 ::: check chk:gmm-em
 1. For a mixture with $n = 299$ and $k = 2$, how many elements has $\mathcal{Z}$, and how many responsibilities does the E step compute?

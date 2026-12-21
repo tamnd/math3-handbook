@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.27pt" height="144.38pt" viewBox="0 0 373.27 144.38">
 <!-- figure c5-gmm-convergence from figs/C5/c5-gmm-convergence.py, function conv; fig:gmm-convergence -->
-<metadata id="m3-figure">{"name": "c5-gmm-convergence", "source": "figs/C5/c5-gmm-convergence.py", "function": "conv", "labels": ["fig:gmm-convergence"], "sha256": "01d24afbc42806c3dc40ab6444ae578de487e635caf553594f1d8ebc69c2d884", "alt": "Two plots of the gap to the final log-likelihood on a log scale against the step. Left, for two groups 4 apart: the gap falls along a straight line from about 100 to 10 to the minus 12 in 50 steps, and crosses the dotted level 10 to the minus 6 at step 26. Right, for two groups 1.5 apart: after a fall in the first step the gap stays near 0.2 for some hundred steps, then falls along a nearly flat straight line and crosses 10 to the minus 6 only at step 2288, of 3382."}</metadata>
+<metadata id="m3-figure">{"name": "c5-gmm-convergence", "source": "figs/C5/c5-gmm-convergence.py", "function": "conv", "labels": ["fig:gmm-convergence"], "sha256": "16fd906d53ef646d1c48cd69ab8237d4af0462fe54e5a03d2ac1e1768248139b", "alt": "Two plots of the gap to the final log-likelihood on a log scale against the step. Left, for two groups 4 apart: the gap falls along a straight line from about 100 to 10 to the minus 12 in 50 steps, and crosses the dotted level 10 to the minus 6 at step 26. Right, for two groups 1.5 apart: after a fall in the first step the gap stays near 0.2 for some hundred steps, then falls along a nearly flat straight line and crosses 10 to the minus 6 only at step 2288, of 3382."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

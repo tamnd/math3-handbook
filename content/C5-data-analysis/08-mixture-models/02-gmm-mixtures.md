@@ -65,7 +65,7 @@ For part 2, let $\Sigma$ have all eigenvalues at least $\varepsilon$. Then $\det
 The log-likelihood of the waits for the mixture $\frac12 \mathcal{N}(72.31, 13.87^2) + \frac12 \mathcal{N}(80, s^2)$ against $s$ on a log scale. It is least, $-1362.98$, near $s = 0.26$, and then it grows without bound as $s \to 0$. The dashed line is the log-likelihood $-1157.54$ of the fit of @sec:gmm-opening, which the curve passes at $s = 3.3 \cdot 10^{-8}$.
 :::
 
-A spike on one point is a bad model of data rounded to whole minutes. We can bound the eigenvalues below, as in part 2, add a prior that penalizes small variances, or start EM away from the spikes. This chapter does the first and the third. Every fit puts a variance floor $\varepsilon = 10^{-6}$ on the eigenvalues. In the two-dimensional fits that the text quotes, it is not active. @exr:gmm-waits-bic shows a fit where it is, and @sec:gmm-convergence discards such fits.
+A spike on one point is a bad model of data rounded to whole minutes. We can bound the eigenvalues below, as in part 2, add a prior that penalizes small variances, or start EM away from the spikes. This chapter does the first and the third. Every fit puts a variance floor $\varepsilon = 10^{-6}$ on the eigenvalues. In the fits that the text keeps, it is not active. @exr:gmm-waits-bic shows a fit where it is, and @sec:gmm-convergence discards such fits.
 
 ## Responsibilities
 

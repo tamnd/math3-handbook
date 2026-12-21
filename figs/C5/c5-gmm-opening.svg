@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.44pt" height="153.89pt" viewBox="0 0 370.44 153.89">
 <!-- figure c5-gmm-opening from figs/C5/c5-gmm-opening.py, function opening; fig:gmm-opening -->
-<metadata id="m3-figure">{"name": "c5-gmm-opening", "source": "figs/C5/c5-gmm-opening.py", "function": "opening", "labels": ["fig:gmm-opening"], "sha256": "7bbfa2f505b262e781ca46e8d3748e2ff83850b16fe16a4fd74492cd00eb9f28", "alt": "A histogram of 299 waits between 40 and 112 minutes in bins of 4 minutes. It has two humps: a smaller one near 54 minutes and a larger one near 80 minutes, with few waits near 65. A solid curve follows both humps. Two dashed curves under it are the two normal parts. A dotted single bell curve with its top near 72 minutes is too low at both humps and too high in the dip between them."}</metadata>
+<metadata id="m3-figure">{"name": "c5-gmm-opening", "source": "figs/C5/c5-gmm-opening.py", "function": "opening", "labels": ["fig:gmm-opening"], "sha256": "60c3269a81416dbe5c3d0193a47a64fd341993c8efd9780c315989bc0bf5f7ff", "alt": "A histogram of 299 waits between 40 and 112 minutes in bins of 4 minutes. It has two humps: a smaller one near 54 minutes and a larger one near 80 minutes, with few waits near 65. A solid curve follows both humps. Two dashed curves under it are the two normal parts. A dotted single bell curve with its top near 72 minutes is too low at both humps and too high in the dip between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -462,27 +462,42 @@ func TestBICTables(t *testing.T) {
 	if best != 3 {
 		t.Errorf("BIC picks k = %d for the penguins, want 3", best)
 	}
-	// k = 5: 5 of the 20 runs end at a spike, 4 of them with a larger l than the kept best, the largest -1081.30
-	held := []int{0, 0, 0, 0, 5}
+	// k = 5: 4 of the 20 runs end at a spike, all with a larger l than the kept best, the largest -1081.30
+	held := []int{0, 0, 0, 0, 4}
 	for k := range hm {
 		if len(hm[k]) != held[k] {
 			t.Errorf("penguins k = %d: %d runs held, want %d", k+1, len(hm[k]), held[k])
 		}
 	}
-	above, top := 0, math.Inf(-1)
+	top := math.Inf(-1)
 	for i, m := range hm[4] {
-		if hl[4][i] > ll[4] {
-			above++
+		if hl[4][i] <= ll[4] {
+			t.Errorf("held run %d has l = %g, not above the kept fit", i, hl[4][i])
 		}
 		top = math.Max(top, hl[4][i])
 		if !Held(m, len(Z), floor) {
 			t.Errorf("run %d is not held", i)
 		}
 	}
-	if above != 4 {
-		t.Errorf("%d held runs above the kept fit, want 4", above)
-	}
 	near(t, "largest held l", top, -1081.3023, 5e-5)
+	// with the floor 1e-7 a held run gains (N_j/2) log 10 for each eigenvalue of Sigma_j at the floor; the largest
+	// rests on 2 birds with 3 eigenvalues at the floor, and gains 3 log 10
+	for i, m := range hm[4] {
+		gain := 0.0
+		for j, S := range m.Sigma {
+			ev, _ := describe.Eigen(S)
+			for _, e := range ev {
+				if e < floor*(1+1e-9) {
+					gain += m.W[j] * float64(len(Z)) / 2 * math.Log(10)
+				}
+			}
+		}
+		_, tr, _ := EM(Z, m, iters, 1e-7, tol)
+		near(t, "gain with floor 1e-7", tr[len(tr)-1]-hl[4][i], gain, 0.05*math.Log(10))
+		if hl[4][i] == top {
+			near(t, "gain of the largest held run", tr[len(tr)-1]-top, 3*math.Log(10), 1e-3)
+		}
+	}
 	for _, m := range ms {
 		if Held(m, len(Z), floor) {
 			t.Errorf("a kept fit is held")

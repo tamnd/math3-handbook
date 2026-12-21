@@ -102,4 +102,4 @@ The matrix $J$ of the theorem gives the rate. Its upper left entry is $\frac{m}{
 
 ## Link: EM and relative entropy {#sec:gmm-link-p3 link=P3}
 
-The proofs of @sec:gmm-em used sums over a finite set of latent values. P3 builds probability on measure, and there the Kullback-Leibler divergence becomes the relative entropy of one probability measure with respect to another, defined through a density of one measure with respect to the other. With it, the identity $\ell(\theta) - F(q, \theta) = D(q \,\|\, f(\cdot \mid x; \theta))$ holds for any latent variable, discrete, continuous or mixed, and the proof of ascent is the same. Variational methods maximize $F$ over a restricted family of $q$, and the gap is then a relative entropy that need not vanish.
+The proofs of @sec:gmm-em used sums over a finite set of latent values. With the relative entropy of P3, the identity $\ell(\theta) - F(q, \theta) = D(q \,\|\, f(\cdot \mid x; \theta))$ holds for any latent variable, discrete, continuous or mixed, and the proof of ascent is the same.
