@@ -24,7 +24,7 @@ ALT = ("Three broken lines over the principal directions 1 to 11 of the wines, w
 @figure("c5-rgl-shrink", size=(FULL, 2.3), aspect="auto", alt=ALT)
 def shrink(c):
     c.axes(0.5, 11.5, 0, 1.0, xlabel="j", ylabel="", xticks=list(range(1, 12)), yticks=[0.25, 0.5, 0.75, 1],
-           origin=(0.5, 0), zero="0", over=0.4)
+           origin=(0.5, 0), zero="0", over=0.1)
     names = {100.0: r"\lambda = 100", 10 ** 2.35: r"\lambda = 224", 1000.0: r"\lambda = 1000"}
     for lam, col, dash in LAMS:
         pts = list(zip(range(1, 12), F[lam]))

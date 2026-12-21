@@ -27,10 +27,14 @@ ALT = ("Three closed curves around the origin, all through the points (1, 0), (0
 
 @figure("c5-rgl-elastic", size=(FULL, 2.4), aspect="equal", alt=ALT)
 def elastic(c):
-    c.axes(-1.3, 1.3, -1.3, 1.3, xlabel="b_1", ylabel="b_2", xticks=[-1, 1], yticks=[-1, 1], over=0.2)
+    c.axes(-1.3, 1.3, -1.3, 1.3, xlabel="b_1", ylabel="b_2", xticks=[-1, 1], yticks=[-1, 1], over=0.2,
+           bare=("x1", "x-1", "y1", "y-1"))
+    for p, lab, pos in (((1, 0), "1", "below right"), ((-1, 0), "-1", "below left"), ((0, 1), "1", "above left"),
+                        ((0, -1), "-1", "below left")):
+        c.label(p, lab, pos=pos, size="footnotesize", gap=4)
     c.path([tuple(p) for p in L1[::90]] + [tuple(L1[0])], color="series1", width=1.0)
     c.path([tuple(p) for p in EN], color="series2", width=1.0, dash="dashed")
     c.path([tuple(p) for p in U], color="series3", width=1.0, dash="dotted")
     c.text((0.45, 0.45), r"$\ell_1$", pos="below left", size="footnotesize", color="series1")
-    c.text(tuple(EN[90]), "elastic net", pos="above right", size="footnotesize", color="series2")
-    c.text(tuple(U[120]), r"$\ell_2$", pos="above right", size="footnotesize", color="series3")
+    c.text((0.75, 0.75), "elastic net", pos="above right", size="footnotesize", color="series2")
+    c.text((-0.78, 0.78), r"$\ell_2$", pos="above left", size="footnotesize", color="series3")

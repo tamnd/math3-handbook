@@ -36,10 +36,10 @@ ALT = ("Eleven rows, one per measurement of the wines, sorted by the least squar
 
 @figure("c5-rgl-opening", size=(FULL, 2.6), aspect="auto", alt=ALT)
 def opening(c):
-    c.axes(-0.3, 0.42, 0.3, 11.5, xlabel="b_j", ylabel="", xticks=[-0.2, -0.1, 0, 0.1, 0.2, 0.3, 0.4],
-           yticks=[], origin=(-0.3, 0.3), zero="", over=0.03)
+    c.axes(-0.47, 0.42, 0.3, 11.5, xlabel="b_j", ylabel="", xticks=[-0.2, -0.1, 0, 0.1, 0.2, 0.3, 0.4],
+           yticks=[], origin=(-0.47, 0.3), zero="", over=0.03)
     c.path([(0, 0.4), (0, 11.4)], color="light", width=0.5)
     for row, j in enumerate(ORDER, start=1):
         c.path([(B[j] - 2 * SE[j], row), (B[j] + 2 * SE[j], row)], color="accent", width=0.9)
         c.point((B[j], row), color="accent", r=1.6)
-        c.text((-0.29, row), W.names[j], pos="right", size="footnotesize")
+        c.text((-0.46, row), W.names[j], pos="right", size="footnotesize")

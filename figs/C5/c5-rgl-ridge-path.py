@@ -30,8 +30,9 @@ ALT = ("Eleven curves of ridge coefficients against the effective degrees of fre
 
 @figure("c5-rgl-ridge-path", size=(FULL, 2.6), aspect="auto", alt=ALT)
 def ridge_path(c):
-    c.axes(0, 11, -0.22, 0.34, xlabel=r"\operatorname{df}(\lambda)", ylabel="", xticks=[0, 2, 4, 6, 8, 10],
-           yticks=[-0.2, -0.1, 0.1, 0.2, 0.3], origin=(0, 0), zero="0", over=0.4)
+    c.axes(0, 12.9, -0.22, 0.34, xlabel=r"\operatorname{df}(\lambda)", ylabel="", xticks=[0, 2, 4, 6, 8, 10],
+           yticks=[-0.2, -0.1, 0, 0.1, 0.2, 0.3], origin=(0, -0.22), zero="", over=0.03)
+    c.path([(0, 0), (11, 0)], color="light", width=0.5)
     c.path([(W.df(BEST), -0.22), (W.df(BEST), 0.34)], color="muted", width=0.5, dash="dashed")
     colour = dict(SHOW)
     for j, name in enumerate(W.names):
@@ -44,9 +45,9 @@ def ridge_path(c):
         j = ix[name]
         if name == "density":
             k = int(np.argmin(PATH[:, j]))
-            c.text((DF[k], PATH[k, j]), name, pos="below", size="footnotesize", color=col)
+            c.text((DF[k], PATH[k, j]), name, pos="below", size="footnotesize", color=col, halo=True)
         elif name == "fixed acidity":
             k = int(np.argmax(PATH[:, j]))
-            c.text((DF[k], PATH[k, j]), name, pos="above", size="footnotesize", color=col)
+            c.text((DF[k], PATH[k, j]), name, pos="above", size="footnotesize", color=col, halo=True)
         else:
-            c.text((DF[-1], PATH[-1, j]), name, pos="left", size="footnotesize", color=col, halo=True)
+            c.text((DF[-1], PATH[-1, j]), name, pos="right", size="footnotesize", color=col)

@@ -44,7 +44,6 @@ def coordinate(c):
     show(c, A, "series1", "solid")
     show(c, B, "series2", "dashed")
     show(c, I, "series3", "dotted")
-    k = max(k for k, g in enumerate(A) if g > 1e-13)
-    c.label((k, np.log10(A[k])), r"\lambda = 0.03", pos="right", size="footnotesize", color="series1")
+    c.label((11, np.log10(A[11])), r"\lambda = 0.03", pos="right", size="footnotesize", color="series1")
     c.label((30, np.log10(B[30])), r"\lambda = 0.003", pos="above right", size="footnotesize", color="series2")
     c.text((40, np.log10(I[40])), "proximal gradient", pos="below left", size="footnotesize", color="series3")

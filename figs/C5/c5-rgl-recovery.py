@@ -29,14 +29,14 @@ ALT = ("Two rows of dots, the share of 100 simulated problems in which the lasso
 
 @figure("c5-rgl-recovery", size=(FULL, 2.3), aspect="auto", alt=ALT)
 def rec(c):
-    c.axes(0, 300, 0, 1, xlabel="n", ylabel="", xticks=[0, 50, 100, 150, 200, 250, 300],
-           yticks=[0.25, 0.5, 0.75, 1], origin=(0, 0), zero="", over=10)
+    c.axes(0, 315, 0, 1.05, xlabel="n", ylabel="", xticks=[0, 50, 100, 150, 200, 250, 300],
+           yticks=[0.25, 0.5, 0.75, 1], origin=(0, 0), zero="", over=0.02)
     for R, col, dash, name in ((R5, "series1", "solid", "k = 5"), (R10, "series2", "dashed", "k = 10")):
         pts = list(zip(ROWS_SIM, R[:, 0]))
         c.path(pts, color=col, width=0.8, dash=dash)
         for p in pts:
             c.point(p, color=col, r=1.5)
-    c.label((80, 0.82), "k = 5", pos="left", size="footnotesize", color="series1")
-    c.label((140, 0.65), "k = 10", pos="right", size="footnotesize", color="series2")
+    c.label((60, 0.75), "k = 5", pos="left", size="footnotesize", color="series1")
+    c.label((160, 0.55), "k = 10", pos="right", size="footnotesize", color="series2")
     for t, col in ((T5, "series1"), (T10, "series2")):
         c.path([(t, 0), (t, 0.06)], color=col, width=1.0)

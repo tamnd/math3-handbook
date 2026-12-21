@@ -20,8 +20,8 @@ ALT = ("Three functions of the least squares coefficient z from -3 to 3, with th
 
 @figure("c5-rgl-soft", size=(FULL, 2.6), aspect="equal", alt=ALT)
 def soft_fig(c):
-    c.axes(-3, 3, -3, 3, xlabel="z", ylabel="", xticks=[-3, -2, -1, 1, 2, 3], yticks=[-3, -2, -1, 1, 2, 3],
-           over=0.25)
+    c.axes(-3, 3, -3, 3, xlabel="z", ylabel="", xticks=[-3, -2, -1, 1, 2], yticks=[-3, -2, -1, 1, 2, 3],
+           zero="", over=0.25)
     c.path([(-3, -3), (3, 3)], color="light", width=0.6)
     c.path([(z, float(soft(z, 1))) for z in (-3, -1, 1, 3)], color="series1", width=1.1)
     c.path([(-3, -3), (-1, -1)], color="series2", width=1.0, dash="dashed")
@@ -34,4 +34,4 @@ def soft_fig(c):
     c.path([(-3, -1.5), (3, 1.5)], color="series3", width=1.0, dash="dotted")
     c.text((2.95, 2.0), "soft", pos="below right", size="footnotesize", color="series1")
     c.text((2.3, 2.75), "hard", pos="left", size="footnotesize", color="series2")
-    c.text((3, 1.5), "ridge", pos="right", size="footnotesize", color="series3")
+    c.text((-2.4, -1.2), "ridge", pos="above left", size="footnotesize", color="series3")

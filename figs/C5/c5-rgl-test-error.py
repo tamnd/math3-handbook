@@ -32,17 +32,17 @@ ALT = ("Two panels of test error against the weight, which falls to the right on
 
 @figure("c5-rgl-test-error", size=(FULL, 2.4), panels=2, aspect="auto", share=False, alt=ALT)
 def test_error(a, b):
-    a.axes(-6, 2, 0.42, 0.65, xlabel=r"\lambda", ylabel="", xticks=[-6, -4, -2, 0, 2],
+    a.axes(-6, 2.4, 0.42, 0.65, xlabel=r"\lambda", ylabel="", xticks=[-6, -4, -2, 0, 2],
            xticklabels=["10^{6}", "10^{4}", "10^{2}", "1", "10^{-2}"], yticks=[0.45, 0.5, 0.55, 0.6, 0.65],
-           origin=(-6, 0.42), zero="", over=0.3)
+           origin=(-6, 0.42), zero="", over=0.01)
     a.path([(-6, LS), (2, LS)], color="muted", width=0.6, dash="dotted")
     a.path(list(zip(-np.log10(RL), RE)), color="series1", width=1.0)
     a.point((-np.log10(RL[kr]), RE[kr]), color="series1", r=1.8)
     a.caption = "ridge"
     x = -np.log10(LL)
-    b.axes(x[0], x[-1], 0.42, 0.65, xlabel=r"\lambda", ylabel="", xticks=[1, 2, 3],
+    b.axes(x[0], x[-1] + 0.15, 0.42, 0.65, xlabel=r"\lambda", ylabel="", xticks=[1, 2, 3],
            xticklabels=["10^{-1}", "10^{-2}", "10^{-3}"], yticks=[0.45, 0.5, 0.55, 0.6, 0.65],
-           origin=(x[0], 0.42), zero="", over=0.12)
+           origin=(x[0], 0.42), zero="", over=0.01)
     b.path([(x[0], LS), (x[-1], LS)], color="muted", width=0.6, dash="dotted")
     b.path(list(zip(x, LE)), color="series2", width=1.0)
     b.point((x[kl], LE[kl]), color="series2", r=1.8)

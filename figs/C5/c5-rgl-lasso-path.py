@@ -53,9 +53,10 @@ ALT = ("Eleven lasso coefficients of the wines against the weight, which falls f
 @figure("c5-rgl-lasso-path", size=(FULL, 2.6), aspect="auto", alt=ALT)
 def lasso_path(c):
     x0, x1 = X[0], X[-1]
-    c.axes(x0, x1, -0.22, 0.34, xlabel=r"\lambda", ylabel="", xticks=[1, 2, 3],
-           xticklabels=["10^{-1}", "10^{-2}", "10^{-3}"], yticks=[-0.2, -0.1, 0.1, 0.2, 0.3], origin=(x0, 0),
-           zero="", over=0.12)
+    c.axes(x0, x1 + 0.75, -0.22, 0.34, xlabel=r"\lambda", ylabel="", xticks=[1, 2, 3],
+           xticklabels=["10^{-1}", "10^{-2}", "10^{-3}"], yticks=[-0.2, -0.1, 0, 0.1, 0.2, 0.3],
+           origin=(x0, -0.22), zero="", over=0.01)
+    c.path([(x0, 0), (x1, 0)], color="light", width=0.5)
     c.path([(-np.log10(BEST), -0.22), (-np.log10(BEST), 0.34)], color="muted", width=0.5, dash="dashed")
     colour = dict(SHOW)
     for j, name in enumerate(W.names):
@@ -65,10 +66,4 @@ def lasso_path(c):
         c.path(list(zip(X, PATH[:, ix[name]])), color=col, width=1.0)
     for name, col in SHOW:
         j = ix[name]
-        if name in ("density", "fixed acidity"):
-            continue
-        c.text((x1, PATH[-1, j]), name, pos="left", size="footnotesize", color=col, halo=True)
-    fa, de = ix["fixed acidity"], ix["density"]
-    k = int(np.argmax(PATH[:, fa] * (X < 1.4)))
-    c.text((X[k], PATH[k, fa]), "fixed acidity", pos="above", size="footnotesize", color="series5")
-    c.text((x1, PATH[-1, de]), "density", pos="below left", size="footnotesize", color="series4")
+        c.text((x1, PATH[-1, j]), name, pos="right", size="footnotesize", color=col)
