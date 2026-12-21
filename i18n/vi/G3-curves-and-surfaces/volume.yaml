@@ -3,7 +3,7 @@ title: Đường cong và mặt
 slug: curves-and-surfaces
 level: undergraduate
 year: 2
-budget: 400
+budget: 413
 prerequisites: [N2, A2]
 lean_lib: G3
 chapters:
@@ -20,6 +20,6 @@ chapters:
   - 11-minimal-surfaces
   - 12-constant-curvature
 source: content/G3-curves-and-surfaces/volume.yaml
-source_hash: "da88a3e5"
+source_hash: "dd24255d"
 translator: agent
 reviewed_by: ""
