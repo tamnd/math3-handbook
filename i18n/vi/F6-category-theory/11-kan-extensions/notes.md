@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F6-category-theory/11-kan-extensions/notes.md
-source_hash: "3ebfe180"
+source_hash: "2b2e712d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Gabriel và Ulmer nghiên cứu các mở rộng Kan và các hàm tử trù m�
 
 ## Đi tiếp từ đây
 
-Chương 12 nghiên cứu các tiền bó và các bó trên một không gian tôpô. Phép mở rộng dọc theo phép nhúng Yoneda cho hiện thực hình học của một tập đơn hình và thần kinh của một phạm trù, và tập G5 phát triển các phương pháp đơn hình này. Tập A6 trình bày tích tensor của các môđun, vốn là một đối mút.
+Chương 12 nghiên cứu các tiền bó và các bó trên một không gian tôpô. Phép mở rộng dọc theo phép nhúng Yoneda cho hiện thực hình học của một tập đơn hình. Với hàm tử gửi $[n]$ tới xích $[n]$ xem như một phạm trù, liên hợp phải của phép mở rộng là thần kinh của một phạm trù, và tập G5 phát triển các phương pháp đơn hình này. Tập A6 trình bày tích tensor của các môđun, vốn là một đối mút.
 
 Gói `kan` cài đặt các thuật toán của @sec:kan-compute, và các phép thử của nó kiểm tra các kết quả của chương này trên các phạm trù nhỏ và các nhóm nhỏ.
 
