@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp đến đâu
 source: content/F7-type-theory/99-back/02-f7-where-next.md
-source_hash: "f311e193"
+source_hash: "ed4c1579"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,10 @@ Chương 11 đã đọc một chứng minh của một đẳng thức như một
 ## F24 Hình thức hóa quy mô lớn
 
 Chương 12 đã đọc nhân kiểm tra của Lean và các tiên đề mà một định lý dùng. F24 nói về đầu bên kia: một dự án lớn về toán học hình thức được thiết kế, lập kế hoạch và kiểm tra thế nào, với Mathlib là ví dụ chính. Nó cũng cần A10 Đại số đồng điều.
+
+## F3 Lý thuyết tập hợp
+
+Các mục Liên kết của các Chương 10 và 13 đã nêu tên ZFC, phân cấp tích lũy và các bản số không đạt tới được, và Chương 13 đã đặt các lý thuyết kiểu của cuốn sách này giữa các lý thuyết tập hợp. F3 phát triển các khái niệm này từ các tiên đề: các số thứ tự và các bản số, tiên đề chọn, và phân cấp tích lũy, trong đó tầng tại một bản số không đạt tới được là một mô hình của ZFC. Chương cuối của nó đọc các tập hợp trong Lean.
 
 ## F6 Lý thuyết phạm trù
 
