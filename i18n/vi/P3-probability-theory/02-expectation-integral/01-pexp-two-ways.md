@@ -1,7 +1,7 @@
 ---
 title: Hai cách tính một kỳ vọng
 source: content/P3-probability-theory/02-expectation-integral/01-pexp-two-ways.md
-source_hash: "9f3018d8"
+source_hash: "4269c2f5"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ return s
 
 Trong P1, kỳ vọng được xây dựng qua ba bước, cho các biến rời rạc, cho các mật độ và trong trường hợp tổng quát (@def:expectation-general), và với N6 chúng trở thành một. Một biến ngẫu nhiên $X$ trên $(\Omega, \mathcal{F}, \mathbb{P})$ là một hàm đo được, và [[expectation|kỳ vọng]] của nó là tích phân của nó theo xác suất,
 $$ \mathbb{E}[X] = \int_\Omega X \, d\mathbb{P} . $$ {#eq:pexp-expectation}
-Với $X \ge 0$, tích phân là cận trên đúng của tích phân các hàm đơn giản nằm dưới $X$ (N6, Chương 5), và nó có thể bằng $+\infty$. Một biến ngẫu nhiên $X$ là khả tích khi $\mathbb{E}|X| < \infty$, và khi đó $\mathbb{E}[X] = \mathbb{E}[X^+] - \mathbb{E}[X^-]$. Vì vậy các định lý của N6 đúng ngay cho kỳ vọng, và P1, @thm:exp-general-agrees đã chứng tỏ rằng định nghĩa tổng quát khớp với hai trường hợp đặc biệt.
+Với $X \ge 0$, tích phân là cận trên đúng của tích phân các hàm đơn giản nằm dưới $X$ (N6, Chương 5), và nó có thể bằng $+\infty$. Một biến ngẫu nhiên $X$ là khả tích khi $\mathbb{E}|X| < \infty$, và khi đó $\mathbb{E}[X] = \mathbb{E}[X^+] - \mathbb{E}[X^-]$. Vì vậy các định lý của N6 đúng ngay cho kỳ vọng. P1, @thm:exp-general-agrees đã chứng tỏ rằng định nghĩa tổng quát khớp với hai trường hợp đặc biệt.
 
 Định lý tiếp theo, dạng tổng quát của luật của nhà thống kê vô thức trong P1 (@thm:lotus), chuyển một kỳ vọng từ không gian mẫu sang phân phối.
 

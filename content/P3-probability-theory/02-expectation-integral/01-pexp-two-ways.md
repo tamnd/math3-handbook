@@ -47,7 +47,7 @@ return s
 
 In P1 the expectation came in three steps, for discrete variables, for densities and in general (@def:expectation-general), and with N6 they become one. A random variable $X$ on $(\Omega, \mathcal{F}, \mathbb{P})$ is a measurable function, and its [[expectation]] is its integral against the probability,
 $$ \mathbb{E}[X] = \int_\Omega X \, d\mathbb{P} . $$ {#eq:pexp-expectation}
-For $X \ge 0$ the integral is the supremum of the integrals of simple functions below $X$ (N6, Chapter 5), and it can be $+\infty$. A random variable $X$ is integrable when $\mathbb{E}|X| < \infty$, and then $\mathbb{E}[X] = \mathbb{E}[X^+] - \mathbb{E}[X^-]$. So the theorems of N6 hold for expectations at once, and P1, @thm:exp-general-agrees showed that the general definition agrees with the two special cases.
+For $X \ge 0$ the integral is the supremum of the integrals of simple functions below $X$ (N6, Chapter 5), and it can be $+\infty$. A random variable $X$ is integrable when $\mathbb{E}|X| < \infty$, and then $\mathbb{E}[X] = \mathbb{E}[X^+] - \mathbb{E}[X^-]$. So the theorems of N6 hold for expectations at once. P1, @thm:exp-general-agrees showed that the general definition agrees with the two special cases.
 
 The next theorem, the general form of P1's law of the unconscious statistician (@thm:lotus), moves a mean from the sample space to the law.
 

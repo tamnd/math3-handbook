@@ -1,7 +1,7 @@
 ---
 title: Giới hạn và kỳ vọng
 source: content/P3-probability-theory/02-expectation-integral/03-pexp-limits.md
-source_hash: "22e3db56"
+source_hash: "cc2ef68c"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ N6 chứng minh ba định lý cho phép đổi chỗ giới hạn và tích ph�
 
 Bổ đề Fatou giải thích điều thứ ba của @ex:pexp-spike-paths: khối lượng có thể thoát đi trong giới hạn, nhưng không thể tự xuất hiện. Các gai không có biến chặn $Y$ nào với kỳ vọng hữu hạn: ứng viên nhỏ nhất là $\sup_n X_n$, và nó xấp xỉ $1/U$, với $\mathbb{E}[1/U] = \infty$.
 
-Hội tụ đơn điệu cho kỳ vọng của một chuỗi các số hạng không âm, $\mathbb{E}\big[\sum_n X_n\big] = \sum_n \mathbb{E}[X_n]$ (N6, @prop:mct-series). Nhờ đó ta chứng minh một dạng mạnh của đẳng thức Wald trong P1 (@thm:wald-identity), không cần mômen nào của $N$. Các số hạng không cần độc lập với $N$, mà chỉ cần độc lập với biến cố chúng được dùng.
+Hội tụ đơn điệu cho kỳ vọng của một chuỗi các số hạng không âm, $\mathbb{E}\big[\sum_n X_n\big] = \sum_n \mathbb{E}[X_n]$ (N6, @prop:mct-series). Nhờ đó ta chứng minh một dạng mạnh của đẳng thức Wald trong P1 (@thm:wald-identity). Dạng này không cần mômen nào của $N$. Các số hạng không cần độc lập với $N$, mà chỉ cần độc lập với biến cố chúng được dùng.
 
 ::: proposition prop:pexp-random-sum (Đẳng thức Wald cho các số hạng không âm)
 Cho $X_1, X_2, \ldots \ge 0$ là các biến ngẫu nhiên có chung một kỳ vọng $\mu \in [0, \infty]$, và cho $N$ là một biến ngẫu nhiên nhận giá trị trong $\{0, 1, 2, \ldots\}$. Giả sử với mỗi $i \ge 1$, $X_i$ độc lập với biến cố $\{N \ge i\}$. Khi đó

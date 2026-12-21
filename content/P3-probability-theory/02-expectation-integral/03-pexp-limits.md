@@ -26,7 +26,7 @@ N6 proves three theorems that exchange a limit and an integral. For random varia
 
 Fatou's lemma explains the third fact of @ex:pexp-spike-paths: mass can escape in the limit, and it cannot appear. The spikes have no dominating $Y$ with a finite mean: the smallest candidate is $\sup_n X_n$, and it is about $1/U$, with $\mathbb{E}[1/U] = \infty$.
 
-Monotone convergence gives the expectation of a series of nonnegative terms, $\mathbb{E}\big[\sum_n X_n\big] = \sum_n \mathbb{E}[X_n]$ (N6, @prop:mct-series). With it we prove a strong form of Wald's identity of P1 (@thm:wald-identity) that needs no moment of $N$. The terms need not be independent of $N$, only of the event that they are used.
+Monotone convergence gives the expectation of a series of nonnegative terms, $\mathbb{E}\big[\sum_n X_n\big] = \sum_n \mathbb{E}[X_n]$ (N6, @prop:mct-series). With it we prove a strong form of Wald's identity of P1 (@thm:wald-identity). This form needs no moment of $N$. The terms need not be independent of $N$, only of the event that they are used.
 
 ::: proposition prop:pexp-random-sum (Wald's identity for nonnegative terms)
 Let $X_1, X_2, \ldots \ge 0$ be random variables with one common mean $\mu \in [0, \infty]$, and let $N$ be a random variable with values in $\{0, 1, 2, \ldots\}$. Suppose that for each $i \ge 1$, $X_i$ is independent of the event $\{N \ge i\}$. Then
