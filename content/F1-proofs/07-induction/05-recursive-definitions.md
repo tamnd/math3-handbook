@@ -6,7 +6,7 @@ A puzzle has a stack of discs on one peg, and you must move the stack to another
 $$ a_0 = 0, \quad a_1 = 1, \quad a_2 = 3, \quad a_3 = 7, \quad a_4 = 15, \quad a_5 = 31 . $$
 The values are one less than the powers of 2, and induction proves it. Base case: $a_0 = 0 = 2^0 - 1$. Inductive step: if $a_k = 2^k - 1$, then $a_{k+1} = 2(2^k - 1) + 1 = 2^{k+1} - 1$. So $a_n = 2^n - 1$ for each $n$.
 
-Here the sequence came first as a rule that gives each value from the value before it, and the formula came second, with a proof by induction. This section studies such rules. They define most of the sequences of this book, and induction is the tool that proves facts about them.
+Rules that give each value from the value before it define most of the sequences of this book. This section studies them.
 
 ## Definitions by recursion
 
@@ -80,7 +80,7 @@ The rule reaches back two places, so the definition gives two start values. The 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | $F_n$ | 0 | 1 | 1 | 2 | 3 | 5 | 8 | 13 | 21 | 34 | 55 |
 
-A rule that uses two earlier values defines at most one sequence too: if two sequences obey it and agree at 0 and 1, strong induction shows that they agree everywhere. Facts about the Fibonacci numbers come by induction, and often by strong induction, since the rule uses two earlier values. Here is a fact with a picture, @fig:fibonacci-squares.
+A rule that uses two earlier values defines at most one sequence too: if two sequences obey it and agree at 0 and 1, strong induction shows that they agree everywhere. Here is a fact with a picture, @fig:fibonacci-squares.
 
 ::: proposition prop:fibonacci-squares (A sum of squares of Fibonacci numbers)
 For each $n \in \mathbb{N}$,

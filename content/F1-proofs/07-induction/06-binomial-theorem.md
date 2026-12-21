@@ -14,7 +14,7 @@ $$ \binom{n}{0} = 1, \qquad \binom{0}{k + 1} = 0, \qquad \binom{n + 1}{k + 1} = 
 We read $\binom{n}{k}$ as "$n$ choose $k$". The third equation is Pascal's rule.
 :::
 
-The values for one $n$ come from the values for $n - 1$, so the definition is a recursion on $n$ with a whole row of values at each step. Written in rows, the binomial coefficients make **Pascal's triangle**, @fig:pascal-triangle: row $n$ lists $\binom{n}{0}, \binom{n}{1}, \dots, \binom{n}{n}$, and each inner entry is the sum of the two entries above it.
+Written in rows, the binomial coefficients make **Pascal's triangle**, @fig:pascal-triangle: row $n$ lists $\binom{n}{0}, \binom{n}{1}, \dots, \binom{n}{n}$, and each inner entry is the sum of the two entries above it.
 
 ::: figure fig:pascal-triangle {fig=f1-pascal-triangle width=0.64}
 Pascal's triangle, rows 0 to 7. Each entry is the sum of the two entries above it; the marked entries show $\binom{4}{1} + \binom{4}{2} = 4 + 6 = 10 = \binom{5}{2}$.
@@ -34,8 +34,6 @@ By induction on $n$. For $n = 0$: $\binom{0}{0} = 1$, and $\binom{0}{k} = 0$ for
 :::
 
 ## Two other faces of the same numbers
-
-The binomial coefficients appear in two other ways: as a formula with factorials, and as a count of subsets.
 
 ::: proposition prop:ind-choose-factorial (The factorial formula)
 For $0 \leq k \leq n$,
@@ -91,8 +89,6 @@ In the first sum, write $j = k + 1$; it becomes $\sum_{j=1}^{n+1} \binom{n}{j-1}
 So $(a + b)^{n+1} = \sum_{j=0}^{n+1} \binom{n+1}{j} a^j b^{n+1-j}$, which is the formula for $n + 1$.
 :::
 
-The proof is the computation of the start of the section, done once for each $n$. Pascal's rule is there because each term of the product gets one share from $a$ times the row above and one share from $b$ times the row above.
-
 ::: corollary cor:ind-row-sums (Row sums)
 For each $n \in \mathbb{N}$, $\sum_{k=0}^{n} \binom{n}{k} = 2^n$, and for each $n \geq 1$, $\sum_{k=0}^{n} (-1)^k \binom{n}{k} = 0$.
 :::
@@ -120,7 +116,7 @@ for m := 1; m <= n; m++ {
 return row
 ```
 
-The program does only additions, and it never forms the large factorials of @prop:ind-choose-factorial. The entries stay as small as they can be. With 64-bit words, the rows up to row 67 fit.
+The program does only additions, and it never forms the large factorials of @prop:ind-choose-factorial. With 64-bit words, the rows up to row 67 fit.
 
 ::: pitfall pit:ind-freshman-power
 The binomial theorem shows that $(a + b)^2 = a^2 + b^2$ is false unless $2ab = 0$, and that $(a + b)^n = a^n + b^n$ is false in general for $n \geq 2$: the inner terms $\binom{n}{k} a^k b^{n-k}$ with $0 < k < n$ are missing. For example, $(1 + 1)^3 = 8$, but $1^3 + 1^3 = 2$. The same mistake appears as $\sqrt{a + b} = \sqrt{a} + \sqrt{b}$, which fails for $a = b = 1$. When you see a power of a sum, expand it with the binomial theorem.

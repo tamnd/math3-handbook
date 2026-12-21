@@ -1,12 +1,12 @@
 ---
 title: Nguyên lý sắp thứ tự tốt
 source: content/F1-proofs/07-induction/04-well-ordering.md
-source_hash: "e65209e5"
+source_hash: "6fc6ca26"
 translator: agent
 reviewed_by: ""
 ---
 
-Hãy lấy một tập số tự nhiên bất kỳ có ít nhất một phần tử. Chẳng hạn tập các năm mà bạn đã thấy tuyết, tập các số chẵn lớn hơn 1000, và tập $\{14, 9, 3, 10, 6, 5\}$. Mỗi tập này đều có một phần tử bé nhất. Với tập cuối cùng, đó là 3. Điều này có vẻ hiển nhiên đến mức không cần chứng minh, nhưng nó không đúng với các hệ số khác: các số hữu tỉ dương không có phần tử bé nhất, vì $q / 2$ nhỏ hơn $q$. Mục này chứng minh rằng mỗi tập số tự nhiên khác rỗng đều có một phần tử nhỏ nhất, và cho thấy sự kiện này là quy nạp dưới một dạng khác.
+Hãy lấy một tập số tự nhiên bất kỳ có ít nhất một phần tử, chẳng hạn tập các số chẵn lớn hơn 1000. Tập đó có một phần tử bé nhất. Điều này có vẻ hiển nhiên đến mức không cần chứng minh, nhưng nó không đúng với các hệ số khác: các số hữu tỉ dương không có phần tử bé nhất, vì $q / 2$ nhỏ hơn $q$. Mục này chứng minh rằng mỗi tập số tự nhiên khác rỗng đều có một phần tử nhỏ nhất, và cho thấy sự kiện này là quy nạp dưới một dạng khác.
 
 ## Phần tử nhỏ nhất
 
@@ -29,7 +29,7 @@ Một tập có nhiều nhất một phần tử nhỏ nhất: nếu $m$ và $m'
 (a) Một tập số tự nhiên khác rỗng có một phần tử nhỏ nhất. (b) Tập $\{1, \tfrac12, \tfrac13, \dots\}$ gồm các số hữu tỉ không có phần tử nhỏ nhất: các phần tử của nó dồn về phía 0, mà 0 không thuộc tập.
 :::
 
-Tập ở @fig:least-element (b) là một ví dụ không có tính chất này. Nó là một tập các số hữu tỉ dương, nó khác rỗng, và với mỗi phần tử $1/n$, phần tử $1/(n + 1)$ nhỏ hơn. Tập các số nguyên $\mathbb{Z}$ cũng không có phần tử nhỏ nhất, vì $z - 1 < z$.
+Trong tập ở @fig:least-element (b), với mỗi phần tử $1/n$, phần tử $1/(n + 1)$ nhỏ hơn. Tập các số nguyên $\mathbb{Z}$ cũng không có phần tử nhỏ nhất, vì $z - 1 < z$.
 
 ::: theorem thm:well-ordering (Nguyên lý sắp thứ tự tốt)
 Mỗi tập con khác rỗng của $\mathbb{N}$ đều có một phần tử nhỏ nhất.
@@ -76,7 +76,7 @@ $$ b' \sqrt{2} = a\sqrt{2} - b\sqrt{2} = \frac{a^2}{b} - a = 2b - a , $$
 vì $a^2 = 2b^2$. Số $2b - a$ là một số nguyên dương, vì $a < 2b$. Vậy $b' \in D$ và $b' < b$, điều này mâu thuẫn với việc chọn $b$ là phần tử nhỏ nhất của $D$. Vậy $\sqrt{2}$ không phải là số hữu tỉ.
 :::
 
-Chứng minh của @thm:no-rational-square-two ở Chương 3 dùng các số chẵn và số lẻ. Nó cũng viết $\sqrt{2} = p/q$ với $p$ và $q$ không cùng chẵn, bằng cách giản ước 2 cho đến khi không giản ước được nữa; nguyên lý sắp thứ tự tốt là lý do việc giản ước dừng lại. Chứng minh ở đây không hề dùng số chẵn và số lẻ. Nó lấy một phân số bằng $\sqrt{2}$ và tạo ra một phân số có mẫu số nhỏ hơn, và nguyên lý sắp thứ tự tốt ngăn việc này kéo dài mãi mãi. @exr:ind-sqrt-three dùng cùng ý tưởng đó cho $\sqrt{3}$.
+Chứng minh của @thm:no-rational-square-two ở Chương 3 dùng các số chẵn và số lẻ. Nó cũng viết $\sqrt{2} = p/q$ với $p$ và $q$ không cùng chẵn, bằng cách giản ước 2 cho đến khi không giản ước được nữa; nguyên lý sắp thứ tự tốt là lý do việc giản ước dừng lại. Chứng minh ở đây lấy một phân số bằng $\sqrt{2}$ và tạo ra một phân số có mẫu số nhỏ hơn, và nguyên lý sắp thứ tự tốt ngăn việc này kéo dài mãi mãi. @exr:ind-sqrt-three dùng cùng ý tưởng đó cho $\sqrt{3}$.
 
 ::: example ex:ind-prime-divisor (Một ước nguyên tố)
 Ta chứng minh rằng mỗi $n \geq 2$ đều có một ước nguyên tố. Giả sử không phải vậy, và gọi $n$ là phản ví dụ nhỏ nhất. Khi đó $n$ không là số nguyên tố, vì một số nguyên tố chia hết chính nó. Vậy $n = ab$ với $2 \leq a < n$. Vì $a < n$, số $a$ không phải là một phản ví dụ, nên $a$ có một ước nguyên tố $p$. Khi đó $p$ chia hết $a$, và $a$ chia hết $n$, nên $p$ chia hết $n$. Điều này mâu thuẫn với việc chọn $n$.
