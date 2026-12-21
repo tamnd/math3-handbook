@@ -1,0 +1,12 @@
+key: chatterjee2012
+type: article
+authors: [Sourav Chatterjee]
+title: The missing log in large deviations for triangle counts
+journal: Random Structures & Algorithms
+volume: 40
+number: 4
+year: 2012
+pages: 437-451
+doi: 10.1002/rsa.20381
+open: false
+note: Proves an upper bound on the probability that the number of triangles in G(n, p) exceeds its mean by a constant factor, with the factor log(1/p) in the exponent.

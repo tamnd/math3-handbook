@@ -1,0 +1,5 @@
+title: "Janson's inequality and the clique number of G(n, 1/2)"
+budget: 28
+concepts: [janson-inequality, poisson-paradigm]
+figures: [d4-jsn-opening, d4-jsn-bounds, d4-jsn-pairs, d4-jsn-extended, d4-jsn-poisson, d4-jsn-clique, d4-jsn-tail, d4-jsn-coloring, d4-jsn-chromatic, d4-jsn-progressions]
+sources: [janson1990, boppanaspencer1989, jansonluczakrucinski2000, bollobaserdos1976, bollobas1988, grimmettmcdiarmid1975, jansonrucinski2002, chatterjee2012, demarcokahn2012, kimvu2000, alon2016]

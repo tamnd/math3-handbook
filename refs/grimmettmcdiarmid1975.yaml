@@ -1,0 +1,12 @@
+key: grimmettmcdiarmid1975
+type: article
+authors: [G. R. Grimmett, C. J. H. McDiarmid]
+title: On colouring random graphs
+journal: Mathematical Proceedings of the Cambridge Philosophical Society
+volume: 77
+number: 2
+year: 1975
+pages: 313-324
+doi: 10.1017/S0305004100051124
+open: false
+note: Shows that the greedy coloring of G(n, 1/2) uses about n / log_2 n colors, and that the chromatic number is at least about n / (2 log_2 n).

@@ -4612,3 +4612,19 @@
   home: D4/08-correlation-inequalities/04-corr-fkg
   prerequisites: [log-supermodular-function, four-functions-theorem, up-set, expectation]
   mathlib: fkg
+# D4 Probabilistic Method, Chapter 9
+- id: janson-inequality
+  term:
+    en: Janson's inequality
+    vi: bất đẳng thức Janson
+  forms:
+    en: [extended Janson inequality, Janson inequality]
+    vi: [bất đẳng thức Janson mở rộng]
+  home: D4/09-janson/02-jsn-janson
+  prerequisites: [up-set, harris-inequality, independent-events]
+- id: poisson-paradigm
+  term:
+    en: Poisson paradigm
+    vi: nguyên lý Poisson
+  home: D4/09-janson/03-jsn-poisson
+  prerequisites: [poisson-distribution, inclusion-exclusion]
