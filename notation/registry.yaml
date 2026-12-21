@@ -1853,6 +1853,8 @@ symbols:
         meaning: the halting set for pairs, the numbers pi(e, x) with phi_e(x) defined, as K_0
       - scope: F5/12-kolmogorov-complexity
         meaning: the complexity K_M(x) for a prefix-free machine M
+      - scope: A8/06-mackey-theory
+        meaning: the intersection K_s = K n sHs^-1 in the Mackey formula
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -3472,6 +3474,8 @@ symbols:
         meaning: the field of values of a matrix A, the set of x^* A x over the unit vectors x
       - scope: C5/07-k-means
         meaning: the within-cluster sum of squares of a partition or of one cluster
+      - scope: A8/06-mackey-theory
+        meaning: the principal series character induced from B
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -4097,6 +4101,8 @@ symbols:
         scope: G3/10-global-gauss-bonnet
       - meaning: the intersection multiplicity of the curve C and the line L at R
         scope: T4
+      - meaning: the inertia group I_G(theta) of a character theta of a normal subgroup
+        scope: A8/06-mackey-theory
   # C1 Numerical Analysis, Chapter 3
   - latex: 'f[.]'
     meaning: the divided difference f[x_0, ..., x_k] of f at the nodes x_0, ..., x_k
@@ -7145,7 +7151,7 @@ symbols:
     volume: C5
   # A8 Representations of Finite Groups, Chapter 3
   - latex: '\operatorname{Irr}(.)'
-    meaning: the set of the irreducible characters of a finite group G
+    meaning: the set of the irreducible characters of a finite group G; with a bar, as \operatorname{Irr}(G \mid \theta), those whose restriction to a normal subgroup N contains theta (Chapter 6)
     concept: irreducible-character
     volume: A8
   - latex: '\chi_{\mathrm{reg}}'
@@ -7221,3 +7227,20 @@ symbols:
   - latex: 'v_{.}'
     meaning: the number of vertices of a graph H, as v_H
     volume: D4
+  # A8 Representations of Finite Groups, Chapter 6
+  - latex: 'H \backslash G / K'
+    meaning: the set of the double cosets HgK
+    concept: double-coset
+    volume: A8
+  - latex: '{}^s\psi'
+    meaning: the conjugate of psi by s, a class function on sHs^{-1}
+    concept: conjugate-representation
+    volume: A8
+  - latex: '\operatorname{Aff}(F)'
+    meaning: the affine group of the maps x to ax + b of a finite field
+    concept: affine-group
+    volume: A8
+  - latex: '\mathrm{St}'
+    meaning: the Steinberg character of GL2 over a finite field
+    concept: steinberg-representation
+    volume: A8

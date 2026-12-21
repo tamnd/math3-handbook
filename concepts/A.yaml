@@ -5335,3 +5335,94 @@
     vi: [định lý cảm sinh của Brauer]
   home: A8/05-induction-reciprocity/06-indr-artin-brauer
   prerequisites: [induced-character, virtual-character, p-group, artin-induction-theorem]
+- id: double-coset
+  term:
+    en: double coset
+    vi: lớp kép
+  forms:
+    en: [double cosets, double coset decomposition]
+    vi: [các lớp kép, lớp ghép kép]
+  home: A8/06-mackey-theory/01-mck-opening
+  prerequisites: [coset, subgroup, orbit]
+  mathlib: DoubleCoset.doubleCoset
+- id: conjugate-representation
+  term:
+    en: conjugate representation
+    vi: biểu diễn liên hợp
+  forms:
+    en: [conjugate representations, conjugate character, conjugate characters]
+    vi: [các biểu diễn liên hợp, đặc trưng liên hợp]
+  home: A8/06-mackey-theory/02-mck-formula
+  prerequisites: [irreducible-representation, conjugate-element, class-function]
+- id: mackey-formula
+  term:
+    en: Mackey formula
+    vi: công thức Mackey
+  forms:
+    en: [Mackey's formula, Mackey decomposition formula]
+    vi: [công thức của Mackey]
+  home: A8/06-mackey-theory/02-mck-formula
+  prerequisites: [double-coset, induced-character, restricted-representation, conjugate-representation]
+- id: mackey-criterion
+  term:
+    en: Mackey's irreducibility criterion
+    vi: tiêu chuẩn bất khả quy Mackey
+  forms:
+    en: [Mackey criterion, Mackey's criterion]
+    vi: [tiêu chuẩn Mackey]
+  home: A8/06-mackey-theory/03-mck-criterion
+  prerequisites: [mackey-formula, irreducible-character, frobenius-reciprocity, character-inner-product]
+- id: inertia-group-character
+  term:
+    en: inertia group of a character
+    vi: nhóm quán tính của một đặc trưng
+  forms:
+    en: [inertia group, inertia groups, inertia subgroup]
+    vi: [nhóm quán tính]
+  home: A8/06-mackey-theory/04-mck-clifford
+  prerequisites: [normal-subgroup, irreducible-character, stabilizer, conjugate-representation]
+- id: clifford-theorem
+  term:
+    en: Clifford's theorem
+    vi: định lý Clifford
+  forms:
+    en: [Clifford theorem, Clifford theory, Clifford correspondence]
+    vi: [lý thuyết Clifford, tương ứng Clifford]
+  home: A8/06-mackey-theory/04-mck-clifford
+  prerequisites: [normal-subgroup, restricted-representation, inertia-group-character, mackey-formula]
+- id: little-group-method
+  term:
+    en: little group method
+    vi: phương pháp nhóm nhỏ
+  forms:
+    en: [little groups, little group, method of little groups]
+    vi: [nhóm nhỏ]
+  home: A8/06-mackey-theory/05-mck-little-group
+  prerequisites: [semidirect-product, abelian-group, linear-character, clifford-theorem]
+- id: principal-series-representation
+  term:
+    en: principal series representation
+    vi: biểu diễn chuỗi chính
+  forms:
+    en: [principal series, principal series representations, principal series character]
+    vi: [chuỗi chính]
+  home: A8/06-mackey-theory/06-mck-gl2
+  prerequisites: [general-linear-group, finite-field, induced-character, linear-character]
+- id: steinberg-representation
+  term:
+    en: Steinberg representation
+    vi: biểu diễn Steinberg
+  forms:
+    en: [Steinberg character, Steinberg characters]
+    vi: [đặc trưng Steinberg]
+  home: A8/06-mackey-theory/06-mck-gl2
+  prerequisites: [general-linear-group, finite-field, permutation-character, doubly-transitive-action]
+- id: cuspidal-representation
+  term:
+    en: cuspidal representation
+    vi: biểu diễn cusp
+  forms:
+    en: [cuspidal, cuspidal character, cuspidal characters, cuspidal representations]
+    vi: [đặc trưng cusp]
+  home: A8/06-mackey-theory/06-mck-gl2
+  prerequisites: [general-linear-group, principal-series-representation, irreducible-representation]

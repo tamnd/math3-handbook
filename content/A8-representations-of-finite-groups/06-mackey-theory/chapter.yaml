@@ -1,0 +1,5 @@
+title: Mackey theory
+budget: 28
+concepts: [double-coset, mackey-formula, mackey-criterion, conjugate-representation, clifford-theorem, inertia-group-character, little-group-method, principal-series-representation, steinberg-representation, cuspidal-representation]
+figures: [a8-mck-opening, a8-mck-double-cosets, a8-mck-formula, a8-mck-criterion, a8-mck-clifford, a8-mck-little-group, a8-mck-affine, a8-mck-gl2-classes, a8-mck-gl2-degrees, a8-mck-lines]
+sources: [frobenius1887, mackey1951, clifford1937, jordan1907, schur1907, steinberg1951, serre1977, fultonharris1991, isaacs1976, curtisreiner1962, mathlib2026]
