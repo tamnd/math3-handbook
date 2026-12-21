@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/A8-representations-of-finite-groups/11-modular-representations/notes.md
-source_hash: "00000000"
+source_hash: "cca6e9eb"
 translator: agent
 reviewed_by: ""
 ---

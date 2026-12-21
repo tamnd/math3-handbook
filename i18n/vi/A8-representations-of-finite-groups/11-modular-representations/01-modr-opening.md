@@ -1,7 +1,7 @@
 ---
 title: "Khi p chia hết cấp của nhóm"
 source: content/A8-representations-of-finite-groups/11-modular-representations/01-modr-opening.md
-source_hash: "00000000"
+source_hash: "3d631d07"
 translator: agent
 reviewed_by: ""
 ---

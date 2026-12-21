@@ -1,7 +1,7 @@
 ---
 title: "Bước đầu về biểu diễn modular"
 source: content/A8-representations-of-finite-groups/11-modular-representations/index.md
-source_hash: "00000000"
+source_hash: "3f91ac50"
 translator: agent
 reviewed_by: ""
 ---

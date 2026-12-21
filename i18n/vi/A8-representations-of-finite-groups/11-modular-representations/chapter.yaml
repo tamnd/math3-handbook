@@ -4,6 +4,6 @@ concepts: [modular-representation, p-regular-element, brauer-character, reductio
 figures: [a8-modr-opening, a8-modr-jordan, a8-modr-loewy, a8-modr-regular-classes, a8-modr-lift, a8-modr-decomposition, a8-modr-cartan, a8-modr-blocks, a8-modr-defect, a8-modr-map]
 sources: [brauernesbitt1941, curtis1999, alperin1986, webb2016, serre1977, mathlib2026]
 source: content/A8-representations-of-finite-groups/11-modular-representations/chapter.yaml
-source_hash: "00000000"
+source_hash: "513f997a"
 translator: agent
 reviewed_by: ""

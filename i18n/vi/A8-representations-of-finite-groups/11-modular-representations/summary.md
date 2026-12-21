@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A8-representations-of-finite-groups/11-modular-representations/summary.md
-source_hash: "00000000"
+source_hash: "b844f3e3"
 translator: agent
 reviewed_by: ""
 ---
