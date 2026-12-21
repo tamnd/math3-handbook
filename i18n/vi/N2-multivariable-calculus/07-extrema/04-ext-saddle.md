@@ -1,7 +1,7 @@
 ---
 title: Điểm yên ngựa và các trường hợp suy biến
 source: content/N2-multivariable-calculus/07-extrema/04-ext-saddle.md
-source_hash: "6ef0ef53"
+source_hash: "1d53bc10"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,15 +27,13 @@ Theo @thm:second-derivative-test-rn, một điểm tới hạn có ma trận Hes
 
 ## Các điểm tới hạn suy biến
 
-Tại một điểm tới hạn suy biến, các số hạng cấp ba hay cấp bốn quyết định. Các ví dụ dưới đây đều xét tại gốc tọa độ, nơi mỗi hàm có gradient $\mathbf{0}$.
+Trong các ví dụ dưới đây, gốc tọa độ là một điểm tới hạn suy biến, và các số hạng cấp ba hay cấp bốn quyết định.
 
 ::: example ex:ext-same-hessian (Ba hàm có cùng ma trận Hesse)
 Các hàm
 $$ x^2 + y^4, \qquad x^2 - y^4, \qquad x^2 + y^3 $$
 đều có ma trận Hesse $\operatorname{diag}(2, 0)$ tại gốc tọa độ. Hàm thứ nhất dương trừ tại gốc tọa độ, nên nó có cực tiểu ngặt tại đó. Hàm thứ hai bằng $-y^4 < 0$ trên trục $y$ và bằng $x^2 > 0$ trên trục $x$, nên gốc tọa độ là một điểm yên ngựa. Hàm thứ ba bằng $y^3$ trên trục $y$, nhận cả hai dấu, nên gốc tọa độ lại là một điểm yên ngựa. Các đạo hàm cấp hai không thể phân biệt ba trường hợp này.
 :::
-
-Ma trận Hesse thậm chí có thể bằng không. Khi đó tại gốc tọa độ, $x^4 + y^4$ có cực tiểu ngặt, $-x^4 - y^4$ có cực đại ngặt, và $x^4 - y^4$ có một điểm yên ngựa.
 
 ::: example ex:ext-monkey-saddle (Yên ngựa con khỉ)
 Cho $f(x, y) = x^3 - 3xy^2$. Gradient của nó là $(3x^2 - 3y^2, \ -6xy)$, chỉ bằng không tại gốc tọa độ, và mọi đạo hàm riêng cấp hai của nó đều bằng không tại đó. Trong tọa độ cực $x = r\cos\theta$ và $y = r\sin\theta$,
@@ -49,7 +47,7 @@ Yên ngựa con khỉ $x^3 - 3xy^2 = r^3 \cos 3\theta$. (a) Đồ thị trên h�
 
 ## Các đường thẳng là chưa đủ
 
-Để chứng tỏ một điểm tới hạn là cực tiểu địa phương ngặt, ta dễ muốn kiểm tra mỗi đường thẳng đi qua nó. Nếu $f$ có cực tiểu ngặt tại $\mathbf{a}$ dọc theo mỗi đường thẳng qua $\mathbf{a}$, thì $f$ có nhất thiết có cực tiểu địa phương ngặt tại $\mathbf{a}$ không? Một ví dụ của Peano cho thấy câu trả lời là không.
+Nếu $f$ có cực tiểu ngặt tại $\mathbf{a}$ dọc theo mỗi đường thẳng qua $\mathbf{a}$, thì $f$ có nhất thiết có cực tiểu địa phương ngặt tại $\mathbf{a}$ không? Một ví dụ của Peano cho thấy câu trả lời là không.
 
 ::: example ex:ext-peano (Cực tiểu trên mỗi đường thẳng, nhưng không có cực tiểu)
 Cho
