@@ -98,6 +98,6 @@ You can read the book in order. The paths below are shorter, and most of them le
 - A first course of one semester: Chapters 1 to 6, 9, 10 and 12, Chapter 11 without Section 11.5, and Sections 13.1 to 13.3. Section 11.5 uses the Catalan numbers of Chapter 7.
 - The counting path, toward D2 Combinatorics: Chapters 1 to 8, then Chapters 9 to 11 for trees and Cayley's formula, and Sections 16.1 to 16.3 for O-notation.
 - The graph path, toward D3 Graph Theory: Chapters 1, 2 and 9 to 13, without Section 11.5. Then add Chapters 3, 4 and 14 for Ramsey theory, and Chapter 15 for the probabilistic method of its last section.
-- The computer science path, toward D12 Algorithms: Chapters 1 to 3, 5 and 6, Sections 7.1 and 7.4, Chapters 9 to 12, Sections 15.1 to 15.6 and Chapter 16, with the Go programs.
+- The computer science path, toward D12 Algorithms: Chapters 1 to 3, 5 and 6, Sections 7.1 and 7.4, Chapters 9 to 12, Sections 15.1 to 15.6 and Chapter 16. Run the Go programs too.
 - The probability path, toward P1 Probability: Chapters 1 to 3, 5 and 6, and Sections 15.1 to 15.6. Add Chapters 9 and 10 for the walks on graphs that P1 uses in its chapter on Markov chains.
 - The olympiad path, toward D11 Olympiad Combinatorics: Chapters 1 to 15, with many exercises of three and four stars.

@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/D1-discrete-mathematics/00-front/01-d1-how-to-use.md
-source_hash: "e5fa1769"
+source_hash: "03981819"
 translator: agent
 reviewed_by: ""
 ---
@@ -102,6 +102,6 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Một khóa học đầu tiên trong một học kỳ: Chương 1 đến 6, 9, 10 và 12, Chương 11 trừ Mục 11.5, và Mục 13.1 đến 13.3. Mục 11.5 dùng các số Catalan của Chương 7.
 - Lộ trình đếm, hướng tới D2 Tổ hợp: Chương 1 đến 8, rồi Chương 9 đến 11 cho cây và công thức Cayley, và Mục 16.1 đến 16.3 cho ký hiệu O.
 - Lộ trình đồ thị, hướng tới D3 Lý thuyết đồ thị: Chương 1, 2 và 9 đến 13, trừ Mục 11.5. Sau đó thêm Chương 3, 4 và 14 cho lý thuyết Ramsey, và Chương 15 cho phương pháp xác suất ở mục cuối của nó.
-- Lộ trình khoa học máy tính, hướng tới D12 Thuật toán: Chương 1 đến 3, 5 và 6, Mục 7.1 và 7.4, Chương 9 đến 12, Mục 15.1 đến 15.6 và Chương 16, cùng các chương trình Go.
+- Lộ trình khoa học máy tính, hướng tới D12 Thuật toán: Chương 1 đến 3, 5 và 6, Mục 7.1 và 7.4, Chương 9 đến 12, Mục 15.1 đến 15.6 và Chương 16. Hãy chạy cả các chương trình Go.
 - Lộ trình xác suất, hướng tới P1 Xác suất: Chương 1 đến 3, 5 và 6, và Mục 15.1 đến 15.6. Thêm Chương 9 và 10 cho các hành trình trên đồ thị mà P1 dùng trong chương về xích Markov.
 - Lộ trình Olympic, hướng tới D11 Tổ hợp Olympic: Chương 1 đến 15, với nhiều bài tập ba sao và bốn sao.
