@@ -90,7 +90,7 @@ and the two measures on the right have norm $1$ and are different. So each open 
 
 For complex scalars the same proof shows that the extreme points are the measures $a \, \delta_t$ with $t \in K$, $a \in \mathbb{C}$ and $|a| = 1$. In the first part, $1$ is an extreme point of the closed unit disc of $\mathbb{C}$, so again $\mu(\{t\}) = \nu(\{t\}) = 1$.
 
-By @thm:wtop-alaoglu and @thm:wtop-krein-milman, $\overline{B}_{C(K)^*}$ is the weak-star closure of the combinations $\sum_i b_i \delta_{t_i}$ with $\sum_i |b_i| \le 1$. So each signed measure of total variation at most $1$ is a weak-star limit of measures with finitely many atoms, as the Riemann sums of Section 7.4 are for Lebesgue measure.
+By @thm:wtop-alaoglu and @thm:wtop-krein-milman, $\overline{B}_{C(K)^*}$ is the weak-star closure of the combinations $\sum_i b_i \delta_{t_i}$ with $\sum_i |b_i| \le 1$. So each signed measure of total variation at most $1$ is a weak-star limit of a net of measures with finitely many atoms, as the Riemann sums of Section 7.4 are for Lebesgue measure.
 
 ::: proposition prop:wtop-c0-not-dual (Spaces that are not duals)
 1. For each normed space $Y$, the ball $\overline{B}_{Y^*}$ has an extreme point.
@@ -121,7 +121,7 @@ Let $W$ be the set of the $\mu \in \overline{B}_{C(K)^*}$ with $\int g \, d\mu =
 
 Let $h \in \mathcal{A}$ with $\lVert h \rVert_\infty \le 1$, and let $g = \frac14 (h + 2)$, so $g \in \mathcal{A}$ and $\frac14 \le g \le \frac34$. Let $a = \int g \, d|\mu|$, so $\frac14 \le a \le \frac34$. The measures $\mu_1 = g \mu / a$ and $\mu_2 = (1 - g) \mu / (1 - a)$ have norm $1$, by @prop:radn-density-parts. They lie in $W$, since $\int v g \, d\mu = 0$ for $v \in \mathcal{A}$, as $v g \in \mathcal{A}$. And $\mu = a \mu_1 + (1 - a) \mu_2$. Since $\mu$ is extreme, $\mu_1 = \mu$, so $(g - a) \mu = 0$ and $\int |g - a| \, d|\mu| = 0$. Thus $|\mu|$ is $0$ on the open set $\{ g \ne a \}$, where $h$ differs from the constant $4 a - 2$.
 
-For each such $h$, let $r_h = 4 a - 2$, and let $P$ be the set of the points $t$ with $h(t) = r_h$ for each such $h$. The complement of $P$ is a union of open sets of $|\mu|$-measure $0$. Each compact subset of the complement lies in finitely many of them, so it has measure $0$, and $|\mu|(K \setminus P) = 0$ by inner regularity (@def:rmk-radon). So $P$ is not empty. Each $h$ is constant on $P$, and $\mathcal{A}$ separates points, so $P = \{ t \}$ for one point $t$. Then $|\mu| = \delta_t$, and $\mu = \pm \delta_t$. But $1 \in \mathcal{A}$ and $\int 1 \, d\mu = \pm 1 \ne 0$. This contradiction shows that $\mathcal{A}$ is dense.
+For each such $h$, let $r_h = 4 a - 2$, and let $P$ be the set of the points $t$ with $h(t) = r_h$ for each such $h$. The complement of $P$ is a union of open sets of $|\mu|$-measure $0$. Each compact subset of the complement lies in the union of finitely many of them, so it has measure $0$, and $|\mu|(K \setminus P) = 0$ by inner regularity (@def:rmk-radon). So $P$ is not empty. Each $h$ is constant on $P$, and $\mathcal{A}$ separates points, so $P = \{ t \}$ for one point $t$. Then $|\mu| = \delta_t$, and $\mu = \pm \delta_t$. But $1 \in \mathcal{A}$ and $\int 1 \, d\mu = \pm 1 \ne 0$. This contradiction shows that $\mathcal{A}$ is dense.
 :::
 
 The proof finds no approximation. It shows that a functional that vanishes on $\mathcal{A}$ vanishes on $C(K)$, and the extreme points make the measure simple enough to see this. N3 needed a compact metric space, and this proof works on each compact Hausdorff space.

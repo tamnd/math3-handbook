@@ -1,0 +1,12 @@
+key: erdosspencer1991
+type: article
+authors: [Paul Erdős, Joel Spencer]
+title: Lopsided Lovász Local Lemma and Latin transversals
+journal: Discrete Applied Mathematics
+volume: 30
+number: 2-3
+year: 1991
+pages: 151-154
+doi: 10.1016/0166-218X(91)90040-4
+open: false
+note: States the local lemma with negative dependence in place of independence, the lopsided form, and uses it to show that an n by n array in which no entry occurs more than (n - 1)/(4e) times has a Latin transversal.

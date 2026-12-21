@@ -39,7 +39,7 @@ Chapter 1 stated that each normed space has a completion (@thm:bsp-completion), 
 
 Let $X$ be a normed space. The bidual $X^{**}$ is the dual of $X^*$, so it is a Banach space by @prop:bop-dual-complete. Let $\widehat{X}$ be the closure of $J(X)$ in $X^{**}$. Then $\widehat{X}$ is a closed subspace of a Banach space, so it is a Banach space. The map $J \colon X \to \widehat{X}$ keeps norms by @prop:hahn-bidual-isometry, and $J(X)$ is dense in $\widehat{X}$ by its definition. So $(\widehat{X}, J)$ is a completion of $X$ in the sense of @thm:bsp-completion. The uniqueness part of that theorem shows that it is the same, up to an isometric isomorphism, as the completion by Cauchy sequences.
 
-For example, let $X = c_{00}$ with the sup norm. Its dual is $\ell^1$, by Section 4.1 and Chapter 3, so $X^{**} = \ell^\infty$. As in @ex:hahn-bidual-c0, $J(c_{00})$ is $c_{00}$ inside $\ell^\infty$. Its closure in $\ell^\infty$ is $c_0$, the completion of $c_{00}$.
+For example, let $X = c_{00}$ with the sup norm. Its dual is $\ell^1$, by @sec:bop-dual, so $X^{**} = \ell^\infty$. As in @ex:hahn-bidual-c0, $J(c_{00})$ is $c_{00}$ inside $\ell^\infty$. Its closure in $\ell^\infty$ is $c_0$, the completion of $c_{00}$.
 
 ::: check chk:hahn-bidual
 1. Let $X = \mathbb{R}^2$ with $\lVert \cdot \rVert_1$. Identify $X^*$ with $\mathbb{R}^2$ and $\lVert \cdot \rVert_\infty$, and $X^{**}$ with $\mathbb{R}^2$ and $\lVert \cdot \rVert_1$, by the pairing $\langle a, x \rangle$. What is $J$ in these coordinates?

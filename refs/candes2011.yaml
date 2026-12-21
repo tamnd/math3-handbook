@@ -1,0 +1,13 @@
+key: candes2011
+type: article
+authors: [Emmanuel J. Candès, Xiaodong Li, Yi Ma, John Wright]
+title: Robust principal component analysis?
+journal: Journal of the ACM
+volume: 58
+number: 3
+year: 2011
+pages: 1-37
+doi: 10.1145/1970392.1970395
+url: https://arxiv.org/abs/0912.3599
+open: true
+note: Article 11. Proves that principal component pursuit with the penalty 1/sqrt(n) recovers an incoherent low rank matrix and a sparse matrix with a random support from their sum.

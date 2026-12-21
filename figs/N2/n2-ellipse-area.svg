@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.15pt" height="173.29pt" viewBox="0 0 342.15 173.29">
 <!-- figure n2-ellipse-area from figs/N2/n2-ellipse-area.py, function ellipse; fig:cov-ellipse-area -->
-<metadata id="m3-figure">{"name": "n2-ellipse-area", "source": "figs/N2/n2-ellipse-area.py", "function": "ellipse", "labels": ["fig:cov-ellipse-area"], "sha256": "8a7301383cc48c06aedd5d2ad03a4c4846226164675ebe12bde3ad01a2c91950", "alt": "Two panels at the same scale. Left: three circles about the origin of radius 0.5, 1 and 1.5, the middle one shaded inside, with two perpendicular arrows of length 1. Right: their images, three ellipses about the origin, long along the line y = -x and short along the line y = x; the middle ellipse is shaded, and the two arrows go to its half axes."}</metadata>
+<metadata id="m3-figure">{"name": "n2-ellipse-area", "source": "figs/N2/n2-ellipse-area.py", "function": "ellipse", "labels": ["fig:cov-ellipse-area"], "sha256": "85141d4609fbcf037d21f4b9e61be7c56fd5f0a360d4ce65fe626761df47e800", "alt": "Two panels at the same scale. Left: three circles about the origin of radius 0.5, 1 and 1.5, the middle one shaded inside, with two perpendicular arrows of length 1. Right: their images, three ellipses about the origin, long along the line y = -x and short along the line y = x; the middle ellipse is shaded, and the two arrows go to its half axes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -229,6 +229,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="256.913" y="96.179"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 231.82 89.85 L 222 89.85 C 221.45 89.85 221 90.29 221 90.84 L 221 96.68 C 221 97.22 221.45 97.67 222 97.67 L 231.82 97.67 C 232.37 97.67 232.82 97.22 232.82 96.68 L 232.82 90.84 C 232.82 90.29 232.37 89.85 231.82 89.85 Z M 231.82 89.85 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="222.494" y="96.163"/>
 <use xlink:href="#glyph-2-2" x="227.637" y="96.163"/>

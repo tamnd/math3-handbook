@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.99pt" height="155.13pt" viewBox="0 0 377.99 155.13">
-<!-- figure n7-hahn-one-step from figs/N7/n7-hahn-one-step.py, function one_step; no label -->
-<metadata id="m3-figure">{"name": "n7-hahn-one-step", "source": "figs/N7/n7-hahn-one-step.py", "function": "one_step", "labels": [], "sha256": "5a3f56bd8fb4ec955550b80e15b18aa5e8d2d92369b53a586351c4a5ada23b79", "alt": "Two panels with the t axis across. In each, a falling curve on top, the upper bound p(t, 1) - t, and a rising curve below, the lower bound t - p(t, -1). Left, for the norm with index 1, the top curve comes down to the level 1 and stays there for t &gt; 0, the bottom curve rises to -1 for t &gt; 0, and a shaded band between -1 and 1 marks the allowed values. Right, for the Euclidean norm, both curves tend to 0 as t grows, and only the value 0 is allowed, marked by a line."}</metadata>
+<!-- figure n7-hahn-one-step from figs/N7/n7-hahn-one-step.py, function one_step; fig:hahn-one-step -->
+<metadata id="m3-figure">{"name": "n7-hahn-one-step", "source": "figs/N7/n7-hahn-one-step.py", "function": "one_step", "labels": ["fig:hahn-one-step"], "sha256": "5a3f56bd8fb4ec955550b80e15b18aa5e8d2d92369b53a586351c4a5ada23b79", "alt": "Two panels with the t axis across. In each, a falling curve on top, the upper bound p(t, 1) - t, and a rising curve below, the lower bound t - p(t, -1). Left, for the norm with index 1, the top curve comes down to the level 1 and stays there for t &gt; 0, the bottom curve rises to -1 for t &gt; 0, and a shaded band between -1 and 1 marks the allowed values. Right, for the Euclidean norm, both curves tend to 0 as t grows, and only the value 0 is allowed, marked by a line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -102,11 +102,11 @@
 <path clip-rule="nonzero" d="M 219 59 L 376.93 59 L 376.93 150 L 219 150 Z M 219 59 "/>
 </clipPath>
 </defs>
+<path fill="#cfeae7" d="M 17.62 92.15 L 168.73 92.15 L 168.73 50.34 L 17.62 50.34 Z M 17.62 92.15 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 18.2 -69.39 L 176.71 -69.39 " transform="matrix(0.994, 0, 0, -0.994, -0.482, 2.225)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.94 L 1.68 0 L 0.82 -0.93 Z M 3.4 0 " transform="matrix(0.994, 0, 0, -0.994, 173.7, 71.231)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 18.2 -132.49 L 18.2 -2.58 " transform="matrix(0.994, 0, 0, -0.994, -0.482, 2.225)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0, -0.994, -0.994, 0, 17.615, 6.336)"/>
-<path fill="#cfeae7" d="M 17.62 92.15 L 168.73 92.15 L 168.73 50.34 L 17.62 50.34 Z M 17.62 92.15 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 16.7 -90.43 L 19.67 -90.43 " transform="matrix(0.994, 0, 0, -0.994, -0.482, 2.225)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 16.7 -48.39 L 19.67 -48.39 " transform="matrix(0.994, 0, 0, -0.994, -0.482, 2.225)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 78.97 -132.49 L 78.97 -6.32 " transform="matrix(0.994, 0, 0, -0.994, -0.482, 2.225)"/>

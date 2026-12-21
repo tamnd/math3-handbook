@@ -3858,6 +3858,106 @@
     vi: đặc trưng Fourier ngẫu nhiên
   home: C5/11-kernel-methods/07-krn-random-features
   prerequisites: [gaussian-kernel, normal-distribution, uniform-distribution, expected-value]
+- id: matrix-completion
+  term:
+    en: matrix completion
+    vi: hoàn thiện ma trận
+  home: C5/12-matrix-completion/01-mcp-opening
+  prerequisites: [rank-of-matrix, missing-data]
+- id: nuclear-norm
+  term:
+    en: nuclear norm
+    vi: chuẩn hạt nhân
+  forms:
+    en: [trace norm, nuclear norms]
+  home: C5/12-matrix-completion/02-mcp-nuclear
+  prerequisites: [schatten-norm, singular-value]
+- id: singular-value-thresholding
+  term:
+    en: singular value thresholding
+    vi: ngưỡng hóa giá trị kỳ dị
+  forms:
+    en: [SVT]
+  home: C5/12-matrix-completion/03-mcp-svt
+  prerequisites: [nuclear-norm, proximal-operator, soft-thresholding]
+- id: sampling-operator
+  term:
+    en: sampling operator
+    vi: toán tử lấy mẫu
+  home: C5/12-matrix-completion/04-mcp-problem
+  prerequisites: [orthogonal-projection, matrix-completion]
+- id: incoherence
+  term:
+    en: incoherence
+    vi: tính phi kết hợp
+  forms:
+    en: [incoherent]
+  home: C5/12-matrix-completion/04-mcp-problem
+  prerequisites: [orthogonal-projection, singular-value]
+- id: soft-impute
+  term:
+    en: soft-impute
+    vi: thuật toán soft-impute
+  home: C5/12-matrix-completion/05-mcp-soft-impute
+  prerequisites: [singular-value-thresholding, sampling-operator]
+- id: alternating-least-squares
+  term:
+    en: alternating least squares
+    vi: bình phương tối thiểu luân phiên
+  forms:
+    en: [ALS]
+  home: C5/12-matrix-completion/06-mcp-als
+  prerequisites: [ridge-regression, sampling-operator]
+- id: robust-pca
+  term:
+    en: robust principal component analysis
+    vi: phân tích thành phần chính bền vững
+  forms:
+    en: [robust PCA]
+  home: C5/12-matrix-completion/07-mcp-beyond
+  prerequisites: [nuclear-norm, principal-direction, admm]
+- id: effective-degrees-of-freedom
+  term:
+    en: effective degrees of freedom
+    vi: số bậc tự do hiệu dụng
+  home: C5/04-ridge-lasso/02-rgl-ridge
+  prerequisites: [ridge-regression, hat-matrix, trace, singular-value]
+- id: regularization-path
+  term:
+    en: regularization path
+    vi: đường chính quy hóa
+  forms:
+    en: [lasso path]
+    vi: [đường lasso]
+  home: C5/04-ridge-lasso/05-rgl-path
+  prerequisites: [lasso, ridge-regression]
+- id: least-angle-regression
+  term:
+    en: least angle regression
+    vi: hồi quy góc nhỏ nhất
+  forms:
+    en: [LARS]
+    vi: [LARS]
+  home: C5/04-ridge-lasso/05-rgl-path
+  prerequisites: [regularization-path, lasso, subdifferential]
+- id: restricted-eigenvalue-condition
+  term:
+    en: restricted eigenvalue condition
+    vi: điều kiện giá trị riêng hạn chế
+  home: C5/04-ridge-lasso/07-rgl-recovery
+  prerequisites: [lasso, eigenvalue, positive-definite]
+- id: irrepresentable-condition
+  term:
+    en: irrepresentable condition
+    vi: điều kiện không biểu diễn được
+  home: C5/04-ridge-lasso/07-rgl-recovery
+  prerequisites: [lasso, least-squares-solution]
+- id: elastic-net
+  term:
+    en: elastic net
+    vi: lưới đàn hồi
+  home: C5/04-ridge-lasso/07-rgl-recovery
+  prerequisites: [lasso, ridge-regression, soft-thresholding]
 # C5 Data Analysis, Chapter 5
 - id: confusion-matrix
   term:

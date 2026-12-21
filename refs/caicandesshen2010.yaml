@@ -1,0 +1,13 @@
+key: caicandesshen2010
+type: article
+authors: [Jian-Feng Cai, Emmanuel J. Candès, Zuowei Shen]
+title: A singular value thresholding algorithm for matrix completion
+journal: SIAM Journal on Optimization
+volume: 20
+number: 4
+year: 2010
+pages: 1956-1982
+doi: 10.1137/080738970
+url: https://arxiv.org/abs/0810.3286
+open: true
+note: Introduces the singular value thresholding operator as the proximal operator of the nuclear norm, and an iterative algorithm built on it for large completion problems.

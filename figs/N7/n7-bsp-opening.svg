@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="237.35pt" height="168.64pt" viewBox="0 0 237.35 168.64">
-<!-- figure n7-bsp-opening from figs/N7/n7-bsp-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "n7-bsp-opening", "source": "figs/N7/n7-bsp-opening.py", "function": "opening", "labels": [], "sha256": "90174fb3f5683ac3f33bbb76f16702e686573a7ac489b439b27d95f413accfda", "alt": "On the interval from 0 to 1, the straight line g(x) = x inside a shaded band of half-width 1/4 above and below it, and the parabola f(x) = x squared. The parabola stays inside the band and touches its lower edge at x = 1/2, where a short vertical segment of length 1/4 joins the two graphs."}</metadata>
+<!-- figure n7-bsp-opening from figs/N7/n7-bsp-opening.py, function opening; fig:bsp-opening -->
+<metadata id="m3-figure">{"name": "n7-bsp-opening", "source": "figs/N7/n7-bsp-opening.py", "function": "opening", "labels": ["fig:bsp-opening"], "sha256": "90174fb3f5683ac3f33bbb76f16702e686573a7ac489b439b27d95f413accfda", "alt": "On the interval from 0 to 1, the straight line g(x) = x inside a shaded band of half-width 1/4 above and below it, and the parabola f(x) = x squared. The parabola stays inside the band and touches its lower edge at x = 1/2, where a short vertical segment of length 1/4 joins the two graphs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -36,6 +36,7 @@
 <path clip-rule="nonzero" d="M 8 0.05 L 25 0.05 L 25 13 L 8 13 Z M 8 0.05 "/>
 </clipPath>
 </defs>
+<path fill="#efdfe9" d="M 16.91 111.75 L 204.45 13.14 L 204.45 62.45 L 16.91 161.08 Z M 16.91 111.75 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 22.34 -134.48 L 237.91 -134.48 " transform="matrix(0.997, 0, 0, -0.997, -5.368, 2.289)"/>
 <path fill="#1f2328" d="M 233.73 136.4 L 231.17 135.46 L 232.02 136.4 L 231.17 137.33 Z M 233.73 136.4 "/>
 <g clip-path="url(#clip-0)">
@@ -46,7 +47,6 @@
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.93 L 1.68 0 L 0.82 -0.93 Z M 3.4 0 " transform="matrix(0, -0.997, -0.997, 0, 16.908, 6.412)"/>
 </g>
-<path fill="#efdfe9" d="M 16.91 111.75 L 204.45 13.14 L 204.45 62.45 L 16.91 161.08 Z M 16.91 111.75 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 116.36 -135.98 L 116.36 -133 " transform="matrix(0.997, 0, 0, -0.997, -5.368, 2.289)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 210.39 -135.98 L 210.39 -133 " transform="matrix(0.997, 0, 0, -0.997, -5.368, 2.289)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 20.84 -85.04 L 23.84 -85.04 " transform="matrix(0.997, 0, 0, -0.997, -5.368, 2.289)"/>

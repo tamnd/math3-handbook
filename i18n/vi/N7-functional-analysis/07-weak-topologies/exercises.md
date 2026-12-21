@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N7-functional-analysis/07-weak-topologies/exercises.md
-source_hash: "1d0f91ed"
+source_hash: "0695bc7c"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ Cho $S$ là mặt cầu đơn vị của không gian.
 1. Suy ra phần 2 của @thm:wtop-mazur từ phần 1. Trước hết chứng minh rằng $\overline{\operatorname{conv}} \{ x_n, x_{n+1}, \ldots \}$ đóng yếu và chứa $x_m$ với $m \ge n$.
 2. Cho các $u_n \in C[0, 1]$ có một cận chung, và cho $u_n(t) \to 0$ với mỗi $t$. Chứng minh rằng $u_n \rightharpoonup 0$, nhờ @thm:rmk-dual và định lý hội tụ bị trội cho $|\nu|$.
 3. Cho $u_n$ là hàm có đồ thị là một hình lều chiều cao $1$ trên $[\frac{1}{n+1}, \frac1n]$, và bằng $0$ ở những chỗ khác. Tìm các tổ hợp lồi của các $u_n$ dần tới $0$ theo chuẩn, như phần 2 của @thm:wtop-mazur hứa hẹn.
-4. Cho $\varphi \colon X \to (-\infty, \infty]$ lồi, và cho mỗi tập $\{ \varphi \le c \}$ với $c \in \mathbb{R}$ đóng theo chuẩn. Chứng minh rằng $x_n \rightharpoonup x$ kéo theo $\varphi(x) \le \liminf_n \varphi(x_n)$. Áp dụng điều này cho $\varphi(x) = \sum_k k x_k^2$ trên $\ell^2$: chứng minh rằng $\varphi$ là cận trên đúng của các tổng riêng của nó, nên mỗi tập $\{ \varphi \le c \}$ đóng, và $\varphi$ không liên tục tại $0$, với $x = e_n / \sqrt{n}$. Suy ra rằng $x_n \rightharpoonup x$ và $\varphi(x_n) \le C$ kéo theo $\varphi(x) \le C$.
+4. Cho $\varphi \colon X \to (-\infty, \infty]$ lồi, và cho mỗi tập $\{ \varphi \le c \}$ với $c \in \mathbb{R}$ đóng theo chuẩn. Chứng minh rằng $x_n \rightharpoonup x$ kéo theo $\varphi(x) \le \liminf_n \varphi(x_n)$. Áp dụng điều này cho $\varphi(x) = \sum_k k x_k^2$ trên $\ell^2$: chứng minh rằng $\varphi$ là cận trên đúng của các tổng riêng của nó, nên mỗi tập $\{ \varphi \le c \}$ đóng, và $\varphi$ không liên tục tại $0$, với $x_n = e_n / \sqrt{n}$. Suy ra rằng $x_n \rightharpoonup x$ và $\varphi(x_n) \le C$ kéo theo $\varphi(x) \le C$.
 :::
 
 ::: exercise exr:wtop-polar-compact {level=3}
@@ -109,7 +109,7 @@ Cho $X$ là một không gian định chuẩn vô hạn chiều. Chứng minh r�
 ::: exercise exr:wtop-alaoglu-1940 {level=4 source=alaoglu1940}
 Alaoglu đã chứng minh @thm:wtop-alaoglu năm 1940. Hãy chứng minh lại nó bằng siêu lọc, không dùng định lý Tychonoff.
 
-1. Cho $\mathcal{U}$ là một siêu lọc trên $\overline{B}_{X^*}$, và cho $x \in X$. Chứng minh rằng ảnh của $\mathcal{U}$ qua $f \mapsto f(x)$ hội tụ tới đúng một điểm $f(x)$ của $[-\lVert x \rVert, \lVert x \rVert]$, nhờ @prop:fil-image-ultrafilter và @thm:fil-compact-ultrafilters.
+1. Cho $\mathcal{U}$ là một siêu lọc trên $\overline{B}_{X^*}$, và cho $x \in X$. Chứng minh rằng ảnh của $\mathcal{U}$ qua $h \mapsto h(x)$ hội tụ tới đúng một điểm của $[-\lVert x \rVert, \lVert x \rVert]$, nhờ @prop:fil-image-ultrafilter và @thm:fil-compact-ultrafilters. Gọi điểm này là $f(x)$.
 2. Chứng minh rằng $f$ tuyến tính với $\lVert f \rVert \le 1$. Với $\varepsilon > 0$, tìm một $g \in \overline{B}_{X^*}$ với $|g(z) - f(z)| < \varepsilon$ với $z = x$, $y$ và $x + y$.
 3. Chứng minh rằng $\mathcal{U}$ hội tụ tới $f$ theo tôpô yếu-sao, và suy ra @thm:wtop-alaoglu.
 :::

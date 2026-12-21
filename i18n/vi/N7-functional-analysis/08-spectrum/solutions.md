@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N7-functional-analysis/08-spectrum/solutions.md
-source_hash: "336b7199"
+source_hash: "f3e91df1"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,8 @@ reviewed_by: ""
 2. $E = \{ F_x : x_1 = x_2 = 0 \}$, là hạt nhân của hai phiếm hàm bị chặn, nên nó đóng. Phép dịch bảo toàn điều kiện $x_1 = x_2 = 0$. Hàm $u = z^2$ là một hàm trong, và $z^2 H^2 = \{ F_x : x_1 = x_2 = 0 \} = E$.
 3. Các không điểm là $0$, cấp $1$, và $\frac12$. Vậy $B(z) = z \, \frac{\frac12 - z}{1 - \frac{z}{2}}$, và $u = h/B = -(1 - \frac{z}{2}) = \frac{z}{2} - 1$, hàm này không có không điểm trong $\mathbb{D}$. Trên đường tròn $|h| = |z - \frac12|$, với giá trị lớn nhất $\frac32$ tại $z = -1$, nên $c = \frac32$ theo @cor:cif-maximum-boundary. Ngoài ra $\sup_{\mathbb{D}} |u| = \frac32$.
 :::
+
+## Bài tập
 
 ::: solution exr:sptr-integral-adjoint
 1. Hàm $\overline{g(x)} k(x, y) f(y)$ khả tích trên $[0, 1]^2$, vì $|k|$ bị chặn và $\lVert g \rVert_1 \lVert f \rVert_1 \le \lVert g \rVert \lVert f \rVert$. Theo định lý Fubini,

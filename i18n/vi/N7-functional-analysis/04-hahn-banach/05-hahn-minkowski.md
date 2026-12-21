@@ -1,7 +1,7 @@
 ---
 title: Phiếm hàm Minkowski
 source: content/N7-functional-analysis/04-hahn-banach/05-hahn-minkowski.md
-source_hash: "8310c7e6"
+source_hash: "cfe848aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Giá trị lớn nhất này không bao giờ âm. Với $v = (1, \frac12)$ ta �
 :::
 
 ::: figure fig:hahn-gauge {fig=n7-hahn-gauge width=0.5}
-Tam giác $C$ có các đỉnh $(-1, -1)$, $(2, -1)$ và $(-1, 2)$ là tập mức $p_C \le 1$. Các tập mức $p_C = \frac12$ và $p_C = \frac32$ là các tam giác $\frac12 C$ và $\frac32 C$. Điểm $v = (1, \frac12)$ nằm trên $p_C = \frac32$, và tia từ $0$ qua $v$ gặp biên của $C$ tại $(\frac23, \frac13)$.
+Tam giác $C$ có các đỉnh $(-1, -1)$, $(2, -1)$ và $(-1, 2)$ là tập mức dưới $p_C \le 1$. Các tập mức $p_C = \frac12$ và $p_C = \frac32$ là biên của các tam giác $\frac12 C$ và $\frac32 C$. Điểm $v = (1, \frac12)$ nằm trên $p_C = \frac32$, và tia từ $0$ qua $v$ gặp biên của $C$ tại $(\frac23, \frac13)$.
 :::
 
 ## Tính cỡ của một đa giác

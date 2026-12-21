@@ -1,7 +1,7 @@
 ---
 title: Bán kính phổ
 source: content/N7-functional-analysis/08-spectrum/05-sptr-radius.md
-source_hash: "51d08224"
+source_hash: "1bb7a3fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ Các ước lượng $\lVert V^n \rVert^{1/n}$ với $n = 1, \dots, 20$ (các ch
 Công thức này cho một phương pháp ước lượng bán kính phổ của một ma trận từ chuẩn của các lũy thừa của nó.
 
 ::: algorithm alg:sptr-radius (Các ước lượng bán kính phổ)
-1. cho một ma trận phức cỡ $n \times n$, ký hiệu $A$, và một số lũy thừa $N$
+1. cho một ma trận phức cỡ $m \times m$, ký hiệu $A$, và một số lũy thừa $N$
 2. đặt $P = A$
 3. với $n = 1, \dots, N$: trả về $e_n = \lVert P \rVert^{1/n}$, với chuẩn của @alg:sptr-resolvent, và thay $P$ bởi $P A$
 :::

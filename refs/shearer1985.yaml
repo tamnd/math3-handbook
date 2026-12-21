@@ -1,0 +1,12 @@
+key: shearer1985
+type: article
+authors: [James B. Shearer]
+title: On a problem of Spencer
+journal: Combinatorica
+volume: 5
+number: 3
+year: 1985
+pages: 241-245
+doi: 10.1007/BF02579368
+open: false
+note: For a fixed dependency graph of events, finds the exact set of the probabilities for which every family of events with this dependency graph avoids all its events with positive probability. It shows that in the symmetric case with maximum degree d the bound (d - 1)^(d - 1)/d^d is optimal.

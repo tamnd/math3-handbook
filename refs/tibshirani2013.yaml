@@ -1,0 +1,11 @@
+key: tibshirani2013
+type: article
+authors: [Ryan J. Tibshirani]
+title: The lasso problem and uniqueness
+journal: Electronic Journal of Statistics
+volume: 7
+year: 2013
+pages: 1456-1490
+doi: 10.1214/13-EJS815
+open: true
+note: Shows that the lasso fit is always unique, and that the lasso solution is unique when the columns of the design are in general position, which holds for continuous data with probability one.
