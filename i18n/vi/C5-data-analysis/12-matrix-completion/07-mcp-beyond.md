@@ -24,7 +24,7 @@ Giá trị của $\lambda$ không cần tinh chỉnh, và một tỉ lệ hằng
 $$ L \leftarrow \mathcal{D}_{1/\rho}(M - S + W / \rho) , \qquad S \leftarrow S_{\lambda / \rho}(M - L + W / \rho) , \qquad W \leftarrow W + \rho (M - L - S) , $$
 trong đó các giá trị kỳ dị được ngưỡng hóa cho $L$ và các phần tử được ngưỡng hóa cho $S$. Hàm `RPCA` của gói `complete` dùng $\rho = n^2 / (4 \lVert M \rVert_1)$ và dừng khi $\lVert M - L - S \rVert_F \le 10^{-7} \lVert M \rVert_F$.
 
-@fig:mcp-rpca cho một ví dụ mô phỏng. $L_0 = A B^{\mathsf T}$ có cỡ $30 \times 30$ và hạng 2, với $A$ và $B$ có các phần tử chuẩn tắc của hạt giống 21. Mỗi phần tử của $S_0$ bằng $\pm 10$ với xác suất $0.1$, theo các số ngẫu nhiên đều của hạt giống 22, và 86 phần tử bị sai. Sau 41 vòng cả hai phần đều có sai số tương đối dưới $10^{-6}$, $L$ có hạng 2, và $S$ có cùng giá với $S_0$. Với xác suất $0.15$, 143 phần tử bị sai. Phương pháp vẫn tìm được cả hai phần với sai số tương đối dưới $10^{-5}$, nhưng nó cần 629 vòng.
+@fig:mcp-rpca cho một ví dụ mô phỏng. $L_0 = A B^{\mathsf T}$ có cỡ $30 \times 30$ và hạng 2, với $A$ và $B$ có các phần tử theo phân phối chuẩn tắc của hạt giống 21. Mỗi phần tử của $S_0$ bằng $\pm 10$ với xác suất $0.1$, theo các số ngẫu nhiên đều của hạt giống 22, và 86 phần tử bị sai. Sau 41 vòng cả hai phần đều có sai số tương đối dưới $10^{-6}$, $L$ có hạng 2, và $S$ có cùng giá với $S_0$. Với xác suất $0.15$, 143 phần tử bị sai. Phương pháp vẫn tìm được cả hai phần với sai số tương đối dưới $10^{-5}$, nhưng nó cần 629 vòng.
 
 ::: figure fig:mcp-rpca {fig=c5-mcp-rpca width=0.95}
 PCA bền vững mô phỏng: $M = L_0 + S_0$ với $L_0$ hạng 2 và 86 phần tử của $S_0$ bằng $\pm 10$, cùng các phần $L$ và $S$ của truy đuổi thành phần chính. Màu xanh là dương và màu cam là âm.
@@ -34,7 +34,7 @@ PCA bền vững mô phỏng: $M = L_0 + S_0$ với $L_0$ hạng 2 và 86 phần
 
 Các mặt nạ của chương này che các phần tử hoàn toàn ngẫu nhiên. Các điểm đánh giá của một dịch vụ phim thì không như vậy, vì người dùng đánh giá những bộ phim mà họ đoán là sẽ thích. Khi đó các điểm đánh giá bị thiếu không ngẫu nhiên theo nghĩa của @def:dmx-missing-mechanisms, và mô hình đều của @thm:mcp-recovery không còn đúng. Một mô hình cho khả năng một phần tử được quan sát có thể đánh trọng số cho các mẫu và sửa một phần độ chệch.
 
-Phân tích nhân tử ma trận không âm viết một ma trận có các phần tử không âm thành $W H$ với $W \ge 0$ và $H \ge 0$ theo từng phần tử. Trên ảnh, các cột của $W$ là các bộ phận, như các nét chữ, chứ không phải các mẫu có dấu như trong các thành phần chính. Ràng buộc làm bài toán khó hơn, và không có nới lỏng lồi nào của chương này áp dụng được.
+Phân tích nhân tử ma trận không âm viết một ma trận có các phần tử không âm thành $W H$ với $W \ge 0$ và $H \ge 0$ theo từng phần tử. Trên ảnh, các cột của $W$ là các bộ phận, như các nét chữ, chứ không phải các hình mẫu mang dấu như trong các thành phần chính. Ràng buộc làm bài toán khó hơn, và không có nới lỏng lồi nào của chương này áp dụng được.
 
 Tập Toán học của học máy xem các phân tích nhân tử như các mô hình học, và hỏi khi nào hạ gradient trên $U V^{\mathsf T}$ ưu tiên các nghiệm có chuẩn hạt nhân nhỏ mà không cần số hạng phạt. Tập Đại số tuyến tính số ngẫu nhiên thay SVD đầy đủ trong mỗi bước của soft-impute bằng SVD ngẫu nhiên của @prop:svdc-randomized [@halko2011]. Phương pháp đó chỉ cần các tích với $P_\Omega(Y) + P_{\Omega^\perp}(Z) = P_\Omega(Y - Z) + Z$, một ma trận thưa cộng với các nhân tử của $Z$.
 

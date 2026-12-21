@@ -38,11 +38,11 @@ Các cột của $U_0$ trực giao với các cột của $U_1$, và các cột 
 
 Vì $A v_i = \sigma_i u_i$, bước 3 cho $\sum_i (\sigma_i - \lambda)_+ u_i v_i^{\mathsf T}$. Hàm `SVT` của gói `complete` làm theo thuật toán này, với bộ giải trị riêng đối xứng của Chương 10. Với các chữ số $n = 64$, nên bài toán trị riêng nhỏ ngay cả khi $m = 1797$. Khi bình phương các giá trị kỳ dị, các $\sigma_i$ nhỏ bị mất do làm tròn, nhưng dù sao chúng cũng bị đặt bằng không.
 
-## Ngưỡng hóa cứng
+## Ngưỡng cứng
 
-Ngưỡng hóa cứng $H_\tau(A)$ giữ các số hạng của SVD có $\sigma_i > \tau$ và bỏ các số hạng còn lại. Nó giải một bài toán có hạng thay cho chuẩn hạt nhân:
+Ngưỡng cứng $H_\tau(A)$ giữ các số hạng của SVD có $\sigma_i > \tau$ và bỏ các số hạng còn lại. Nó giải một bài toán có hạng thay cho chuẩn hạt nhân:
 $$ H_\tau(A) \in \operatorname*{arg\,min}_Z \ \tfrac12 \lVert A - Z \rVert_F^2 + \tfrac{\tau^2}{2} \operatorname{rank} Z . $$
-Trong các $Z$ có hạng $k$, tốt nhất là $A_k$, với giá trị $\frac12 \sum_{j > k} \sigma_j^2 + \frac12 \tau^2 k$, theo @thm:eym-mirsky-approximation. Đi từ $k$ lên $k + 1$ làm giá trị thay đổi một lượng $\frac12 (\tau^2 - \sigma_{k+1}^2)$, lượng này âm đúng khi $\sigma_{k+1} > \tau$. Vậy $k$ tốt nhất là số các $\sigma_i$ lớn hơn $\tau$. Ngưỡng hóa cứng giữ nguyên các giá trị kỳ dị lớn nhưng nhảy khi một $\sigma_i$ vượt qua $\tau$. Ngưỡng mềm thay đổi liên tục theo $A$, và co mỗi giá trị được giữ lại một lượng $\lambda$.
+Trong các $Z$ có hạng $k$, tốt nhất là $A_k$, với giá trị $\frac12 \sum_{j > k} \sigma_j^2 + \frac12 \tau^2 k$, theo @thm:eym-mirsky-approximation. Đi từ $k$ lên $k + 1$ làm giá trị thay đổi một lượng $\frac12 (\tau^2 - \sigma_{k+1}^2)$, lượng này âm đúng khi $\sigma_{k+1} > \tau$. Vậy $k$ tốt nhất là số các $\sigma_i$ lớn hơn $\tau$. Ngưỡng cứng giữ nguyên các giá trị kỳ dị lớn nhưng nhảy khi một $\sigma_i$ vượt qua $\tau$. Ngưỡng mềm thay đổi liên tục theo $A$, và co mỗi giá trị được giữ lại một lượng $\lambda$.
 
 @fig:mcp-svt cho thấy cả hai trên các chữ số của @sec:mcp-opening tại $f = \frac12$. Ma trận là các chữ số đã quy tâm với số không ở các phần tử bị ẩn, và $\lambda = 105.90$, tham số phạt thứ ba của đường đi theo tham số phạt trong @sec:mcp-soft-impute. Trong 64 giá trị kỳ dị, từ $\sigma_1 = 308.75$ trở xuống, có 33 giá trị vượt quá $\lambda$.
 

@@ -28,7 +28,7 @@ Cho $\Omega$ tuân theo mô hình Bernoulli với $q < 1$ trong $\mathbb{R}^{m \
 2. Nếu $\Omega$ không có vị trí nào trong hàng $i$ và hàng $i$ của $M$ khác không, thì ma trận $M'$ nhân đôi hàng $i$ của $M$ thỏa mãn $M' \ne M$, $\operatorname{rank} M' = \operatorname{rank} M$ và $P_\Omega(M') = P_\Omega(M)$. Hàng $i$ rỗng với xác suất $(1 - q)^n$.
 :::
 
-Chứng minh là @exr:mcp-unrecoverable. Phần 1 nói rằng một ma trận có khối lượng tập trung ở một vài phần tử cần gần như mọi phần tử. Phần 2 nói rằng mỗi hàng và mỗi cột phải chứa một mẫu. Theo cận hợp, mọi $m$ hàng đều chứa một mẫu với xác suất ít nhất $1 - m (1 - q)^n \ge 1 - m e^{-q n}$, và điều này đòi hỏi $q n$ cỡ $\log m$. Vậy cần khoảng $n \log n$ mẫu ngay cả với hạng một, như trong bài toán sưu tập phiếu.
+Chứng minh là @exr:mcp-unrecoverable. Phần 1 nói rằng một ma trận có khối lượng tập trung ở một vài phần tử cần gần như mọi phần tử. Phần 2 nói rằng mỗi hàng và mỗi cột phải chứa một mẫu. Theo cận hợp, mọi $m$ hàng đều chứa một mẫu với xác suất ít nhất $1 - m (1 - q)^n \ge 1 - m e^{-q n}$, và điều này đòi hỏi $q n$ cỡ $\log m$. Vậy cần khoảng $n \log n$ mẫu ngay cả với hạng một, như trong bài toán người sưu tầm phiếu.
 
 @fig:mcp-coherent cho thấy cả hai loại ma trận hạng một trên mặt nạ $10 \times 10$ của hạt giống 12 tại $f = \frac12$. Mặt nạ này quan sát 47 phần tử, và không quan sát phần tử $(1, 1)$. Ma trận $e_1 e_1^{\mathsf T}$ trông giống như ma trận không. Ma trận $x y^{\mathsf T}$ với các phần tử $\pm 1$ có một mẫu trong mỗi hàng và mỗi cột. Các mẫu của nó cố định các tích $x_i y_j$, và dọc theo một chuỗi mẫu chúng cố định mỗi dấu của $x$ và $y$ sai khác một dấu chung, dấu này không làm thay đổi $x y^{\mathsf T}$.
 
