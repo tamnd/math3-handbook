@@ -1,5 +1,5 @@
 title: Linear models in practice
-budget: 28
+budget: 30
 concepts: [basis-expansion, regression-spline, b-spline-basis, interaction-term, huber-loss, m-estimator, iteratively-reweighted-least-squares, breakdown-point, check-loss, quantile-regression]
 figures: [c5-linm-opening, c5-linm-condition, c5-linm-polynomial, c5-linm-spline-basis, c5-linm-spline-fit, c5-linm-interaction, c5-linm-residuals, c5-linm-robust, c5-linm-huber, c5-linm-quantile]
 sources: [legendre1805, gauss1809, deboor1978, huber1964, koenker1978, rousseeuw1984, quinlan1993, hastie2009, huber1981, seber2003, deboor2001]

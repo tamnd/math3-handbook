@@ -1,9 +1,9 @@
 title: "Hồi quy ridge và lasso"
-budget: 30
+budget: 29
 concepts: [effective-degrees-of-freedom, regularization-path, least-angle-regression, elastic-net, restricted-eigenvalue-condition, irrepresentable-condition]
 figures: [c5-rgl-opening, c5-rgl-shrink, c5-rgl-ridge-path, c5-rgl-balls, c5-rgl-soft, c5-rgl-coordinate, c5-rgl-lasso-path, c5-rgl-test-error, c5-rgl-recovery, c5-rgl-elastic]
 sources: [cortez2009, hoerl1970, tikhonov1963, tibshirani1996, efron2004, friedman2010, tseng2001, tibshirani2013, zou2007, bickel2009, zhao2006, wainwright2009, zou2005, hastie2009, wainwright2019]
 source: content/C5-data-analysis/04-ridge-lasso/chapter.yaml
-source_hash: "aa4fe3e4"
+source_hash: "1562e6b9"
 translator: agent
 reviewed_by: ""
