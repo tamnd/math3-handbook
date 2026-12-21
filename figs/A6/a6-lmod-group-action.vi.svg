@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.11pt" height="162.09pt" viewBox="0 0 338.11 162.09">
 <!-- figure a6-lmod-group-action from figs/A6/a6-lmod-group-action.py, function group_action; fig:lmod-group-action -->
-<metadata id="m3-figure">{"name": "a6-lmod-group-action", "source": "figs/A6/a6-lmod-group-action.py", "function": "group_action", "labels": ["fig:lmod-group-action"], "sha256": "3e8fadd01447543f00703c0e36066255f157ae961ed80cc9131087aeaa8d5c06", "alt": "Two panels. Left: axes in the plane with three arrows v, gv and g squared v from the origin, at angles of 120 degrees, whose tips are joined into an equilateral triangle; a curved arrow marks the rotation g. Right: three axes e1, e2, e3 in space with curved arrows from e1 to e2, e2 to e3 and e3 to e1; a line through the origin and (1, 1, 1) is marked as fixed by g, and a shaded hexagon in the plane x + y + z = 0 is marked as rotated by g."}</metadata>
+<metadata id="m3-figure">{"name": "a6-lmod-group-action", "source": "figs/A6/a6-lmod-group-action.py", "function": "group_action", "labels": ["fig:lmod-group-action"], "sha256": "0a03a7d7a89f75cb7efc11c128673f64ac5d8020a78d12fb866dd998b2c1ca29", "alt": "Two panels. Left: axes in the plane with three arrows v, gv and g squared v from the origin, at angles of 120 degrees, whose tips are joined into an equilateral triangle; a curved arrow marks the rotation g. Right: three axes e1, e2, e3 in space with curved arrows from e1 to e2, e2 to e3 and e3 to e1; a line through the origin and (1, 1, 1) is marked as fixed by g, and a shaded hexagon in the plane x + y + z = 0 is marked as rotated by g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -196,18 +196,18 @@
 <use xlink:href="#glyph-1-1" x="265.22" y="14.047"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-2-1" x="275.342" y="72.21"/>
-<use xlink:href="#glyph-2-2" x="280.24" y="72.21"/>
-<use xlink:href="#glyph-2-3" x="283.062" y="72.21"/>
-<use xlink:href="#glyph-2-4" x="286.747" y="72.21"/>
+<use xlink:href="#glyph-2-1" x="266.321" y="87.093"/>
+<use xlink:href="#glyph-2-2" x="271.219" y="87.093"/>
+<use xlink:href="#glyph-2-3" x="274.041" y="87.093"/>
+<use xlink:href="#glyph-2-4" x="277.726" y="87.093"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-2-3" x="289.806" y="72.21"/>
-<use xlink:href="#glyph-2-4" x="293.492" y="72.21"/>
+<use xlink:href="#glyph-2-3" x="280.786" y="87.093"/>
+<use xlink:href="#glyph-2-4" x="284.471" y="87.093"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-2-3" x="296.559" y="72.21"/>
-<use xlink:href="#glyph-2-5" x="300.244" y="72.21"/>
+<use xlink:href="#glyph-2-3" x="287.538" y="87.093"/>
+<use xlink:href="#glyph-2-5" x="291.224" y="87.093"/>
 </g>
 <g fill="#962c54">
 <use xlink:href="#glyph-2-6" x="220.454" y="136.305"/>

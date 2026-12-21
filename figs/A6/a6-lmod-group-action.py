@@ -68,7 +68,8 @@ def group_action(a, b):
     hexagon = [math.cos(k * math.pi / 3) * U1 + math.sin(k * math.pi / 3) * U2 for k in range(6)]
     b.polygon3([tuple(0.75 * h) for h in hexagon], fill="accent", k=0.8, opacity=0.6, edge="accent")
     b.segment3((-0.5, -0.5, -0.5), (0.9, 0.9, 0.9), color="accent", width=1.0)
-    b.label((0.9, 0.9, 0.9), r"\mathbb{R}(1,1,1)", pos="right", color="accent", size="footnotesize")
+    # beside the lower part of the line, where the hexagon is wide enough for the name
+    b.label((0.25, 0.25, 0.25), r"\mathbb{R}(1,1,1)", pos="right", color="accent", size="footnotesize")
     low = min((0.75 * h for h in hexagon), key=lambda h: b.P(h)[1])   # the lowest corner on the page
     b.label(tuple(low), r"x + y + z = 0", pos="below", color="accent", size="footnotesize")
     b.caption = r"$\mathbb{R}[C_3] = \mathbb{R}^3$"

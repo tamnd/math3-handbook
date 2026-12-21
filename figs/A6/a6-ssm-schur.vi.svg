@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.51pt" height="95.34pt" viewBox="0 0 377.51 95.34">
 <!-- figure a6-ssm-schur from figs/A6/a6-ssm-schur.py, function schur; fig:ssm-schur -->
-<metadata id="m3-figure">{"name": "a6-ssm-schur", "source": "figs/A6/a6-ssm-schur.py", "function": "schur", "labels": ["fig:ssm-schur"], "sha256": "edd724f59dd7c44e64772898b3471aa618087973fac68a2835d1e1f6822040a6", "alt": "Two panels, each with an oval S on the left and an oval T on the right, each with four dots. In the left panel, arrows from all four dots of S meet at the dot 0 of T. In the right panel, the arrows join the dots of S to the dots of T one to one, in the accent colour."}</metadata>
+<metadata id="m3-figure">{"name": "a6-ssm-schur", "source": "figs/A6/a6-ssm-schur.py", "function": "schur", "labels": ["fig:ssm-schur"], "sha256": "f3ae95e7d2cd99a569df4bfe3795fde7379de4b9063cfd6205fac23d585a8aa2", "alt": "Two panels, each with an oval S on the left and an oval T on the right, each with four dots. In the left panel, arrows from all four dots of S meet at the dot 0 of T. In the right panel, the arrows join the dots of S to the dots of T one to one, in the accent colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -92,7 +92,7 @@
 <use xlink:href="#glyph-0-1" x="135.694" y="8.731"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="141.859" y="78.96"/>
+<use xlink:href="#glyph-0-2" x="141.239" y="73.305"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="78.57" y="89.339"/>
