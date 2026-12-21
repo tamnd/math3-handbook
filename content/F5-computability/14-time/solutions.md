@@ -17,7 +17,7 @@ title: Solutions
 :::
 
 ::: answer chk:pnp-feasible
-1. A binary counter counts the $1$s in polynomial time. The converse writes $t$ symbols, about $2^k$ for a numeral of length $k$.
+1. A binary counter counts the $1$s. The converse writes $t \ge 2^{k - 1}$ symbols for a numeral of length $k$.
 2. To find a code $u$ of $N$ with $p(|u|) < 2^{|u|}$.
 3. Not as written, since it uses the time bound of $D$. Without clocks it becomes the proof of @thm:halt-halting.
 :::
@@ -40,7 +40,7 @@ By @prop:turm-binary-successor the average is $2n + 2 + 2^{-n}$, against $t_{\ma
 :::
 
 ::: solution exr:pnp-polynomial
-The first claim is transitivity of $O$. For the complement, add rows at the halting configurations that swap $0$ and $1$, move right and come back, two more steps. For union and intersection, a machine with two tapes runs one machine on each copy of the input and combines the answers; @thm:pnp-multitape gives one tape.
+The first claim is transitivity of $O$. For the complement, add rows that swap $0$ and $1$ at the end, two more steps. For union and intersection, a machine with two tapes runs one machine on each copy of the input and combines the answers; @thm:pnp-multitape gives one tape.
 :::
 
 ::: solution exr:pnp-bh
@@ -48,7 +48,7 @@ Pal takes $16$ steps on the palindrome $0110$, so the first word is not in $\mat
 :::
 
 ::: solution exr:pnp-pal-two-tapes
-Rows of the form $p, (a, b) \mapsto (a', b'), (D_1, D_2), p'$ with $D_i \in \{ \mathrm{L}, \mathrm{R}, \mathrm{S} \}$. In $\mathit{copy}$, $(x, \sqcup) \mapsto (x, x)$, RR, and $(\sqcup, \sqcup) \mapsto (\sqcup, \sqcup)$, LL, $\mathit{rewind}$: $n + 1$ steps. In $\mathit{rewind}$, $(x, y)$ moves L, S over the $n$ symbols, and $(\sqcup, y)$ moves R, S to $\mathit{cmp}$: $n + 1$ steps. In $\mathit{cmp}$, $(x, x) \mapsto (\sqcup, x)$, RL, and $(x, y) \mapsto (\sqcup, y)$, RS, $\mathit{rej}$ for $x \ne y$; $\mathit{rej}$ erases the rest with RS. That is $n$ steps. On $(\sqcup, y)$, $\mathit{cmp}$ writes $1$ and $\mathit{rej}$ writes $0$, moving L to $\mathit{fin}$, and $\mathit{fin}$ moves R and halts: $2$ steps. The total is $3n + 4$ on every word.
+Rows have the form $p, (a, b) \mapsto (a', b'), (D_1, D_2), p'$. $\mathit{copy}$ writes $(x, \sqcup) \mapsto (x, x)$, RR, and at $(\sqcup, \sqcup)$ moves LL to $\mathit{rewind}$: $n + 1$ steps. $\mathit{rewind}$ moves L, S over the $n$ symbols, then R, S to $\mathit{cmp}$: $n + 1$ steps. In $\mathit{cmp}$, $(x, x) \mapsto (\sqcup, x)$, RL, and $(x, y) \mapsto (\sqcup, y)$, RS, $\mathit{rej}$ for $x \ne y$; $\mathit{rej}$ erases the rest with RS. That is $n$ steps. On $(\sqcup, y)$, $\mathit{cmp}$ writes $1$ and $\mathit{rej}$ writes $0$, moving L to $\mathit{fin}$, and $\mathit{fin}$ moves R and halts: $2$ steps. The total is $3n + 4$ on every word.
 :::
 
 ::: solution exr:pnp-simulation
@@ -80,9 +80,7 @@ Schoolbook division compares and subtracts the shifted $R_k$ once for each of th
 :::
 
 ::: solution exr:pnp-two-way-tableau
-Use the cells $-T, \dots, T$, and the local rule without the special case at cell $0$. There are $(T + 1)(2T + 1)s$ variables and
-$$ (T + 1)(2T + 1) \Bigl( 1 + \frac{s(s - 1)}{2} \Bigr) + (2T + 1) + T \bigl( 2 g^2 (1 + 2q) + (2T - 1) g^3 (1 + 3q) \bigr) + 1 $$
-clauses, still $O(T^2)$.
+Use the cells $-T, \dots, T$, and the local rule without the special case at cell $0$. In @eq:pnp-tableau-count, replace the $(T + 1)^2$ cells of (a) by $(T + 1)(2T + 1)$, the $T + 1$ clauses (b) by $2T + 1$, and the $T - 1$ inner cells of (c) by $2T - 1$. The count is still $O(T^2)$.
 :::
 
 ::: solution exr:pnp-conp
@@ -98,7 +96,7 @@ A falsifying assignment certifies that a formula is not a tautology. For $A \in 
 :::
 
 ::: solution exr:pnp-baker1975
-List the oracle machines $M_1, M_2, \dots$, each with a clock that stops it after $n^i$ steps, with every machine listed infinitely often so that every polynomial clock occurs. Let $n_0 = 0$ and $B_0 = \emptyset$. At stage $i$ choose $n_i > n_{i - 1}^{i - 1}$ with $n_i^i < 2^{n_i}$. $M_i$ queries at most $n_i^i$ words on $1^{n_i}$, all of length at most $n_i^i < n_{i + 1}$. If it answers $1$, let $B_i = B_{i - 1}$; otherwise add a word of length $n_i$ that it did not query. $B = \bigcup B_i$ agrees with $B_{i - 1}$ on the words that $M_i$ queries, so $M_i^B$ answers as at stage $i$ and is wrong on $1^{n_i}$. Each machine in polynomial time is some $M_i$, so $L_B \notin \mathrm{P}^B$.
+List the oracle machines $M_1, M_2, \dots$ with clocks $n^i$, each machine infinitely often. Let $n_0 = 0$ and $B_0 = \emptyset$. At stage $i$ choose $n_i > n_{i - 1}^{i - 1}$ with $n_i^i < 2^{n_i}$. $M_i$ queries at most $n_i^i$ words on $1^{n_i}$, all of length at most $n_i^i < n_{i + 1}$. If it answers $1$, let $B_i = B_{i - 1}$; otherwise add a word of length $n_i$ that it did not query. $B = \bigcup B_i$ agrees with $B_{i - 1}$ on the words that $M_i$ queries, so $M_i^B$ answers as at stage $i$ and is wrong on $1^{n_i}$. Each machine in polynomial time is some $M_i$, so $L_B \notin \mathrm{P}^B$.
 :::
 
 ::: solution exr:pnp-compute
