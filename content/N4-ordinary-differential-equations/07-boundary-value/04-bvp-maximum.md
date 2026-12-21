@@ -24,7 +24,7 @@ $$ w'' + p w' = (y'' + p y') + \varepsilon (z'' + p z') > 0 , $$
 while $w'' + p w' = w''(t_1) \le 0$. This contradiction shows that $y(d) = M$ for each $d$.
 :::
 
-The theorem is the **strong maximum principle**. It needs no smallness condition: $p$ can be any continuous function. Applied to $-y$, the theorem says that a solution of $y'' + p y' \le 0$ has no interior minimum unless it is constant. A term $q y$ with $q \le 0$ can be added. Let $y'' + p y' + q y \ge 0$ with $q \le 0$, and let $y$ have a positive largest value at an interior point. On the interval around that point where $y > 0$ we have $y'' + p y' \ge -q y \ge 0$, and the theorem makes $y$ constant there and then on all of $[a, b]$. For $q > 0$ the statement fails: $y = \sin t$ solves $y'' + y = 0$ on $[0, \pi]$ and has its maximum $1$ at $\frac{\pi}{2}$ (@exr:bvp-maximum-q).
+The theorem is the **strong maximum principle**. Applied to $-y$, the theorem says that a solution of $y'' + p y' \le 0$ has no interior minimum unless it is constant. The theorem does not extend to a term $q y$ with $q > 0$: $y = \sin t$ solves $y'' + y = 0$ on $[0, \pi]$ and has its maximum $1$ at $\frac{\pi}{2}$ (@exr:bvp-maximum-q).
 
 ## The sign of the Green's function
 
@@ -44,7 +44,7 @@ For the first part let $e = v - w$, so $-e'' + q e \le 0$ and $e \le 0$ at $a$ a
 If $y$ solves the homogeneous problem, the first part with $(v, w) = (y, 0)$ and with $(v, w) = (0, y)$ gives $y = 0$. So @thm:bvp-alternative gives exactly one solution, and @thm:bvp-green gives the Green's function. If $g \ge 0$, the first part with $(v, w) = (0, y)$ gives $y \ge 0$, which is the third part. Suppose $G(t_0, s_0) < 0$ for some point of the square. Then $G(t_0, s) < 0$ for $s$ in an interval $J$ around $s_0$ by continuity. Let $g \ge 0$ be a continuous function that is positive on a smaller interval inside $J$ and $0$ outside $J$. Then $y(t_0) = \int_J G(t_0, s) g(s) \, ds < 0$, against the third part. So $G \ge 0$.
 :::
 
-A function $v$ with $-v'' + q v \le g$ and $v \le 0$ at both ends is a subsolution, and a function $w$ with $-w'' + q w \ge g$ and $w \ge 0$ at the ends is a supersolution. The first part of the proposition gives $v \le y \le w$ for the solution $y$. One gets bounds for $y$ without solving anything.
+A function $v$ with $-v'' + q v \le g$ and $v \le 0$ at both ends is a subsolution, and a function $w$ with $-w'' + q w \ge g$ and $w \ge 0$ at the ends is a supersolution. The first part of the proposition gives $v \le y \le w$ for the solution $y$.
 
 ::: example ex:bvp-sub-super (Bounds for the rod)
 For $-u'' = 1$ on $[0, 1]$ with $u(0) = u(1) = 0$, the function $v = 0.09 \sin \pi t$ has $-v'' = 0.09 \pi^2 \sin \pi t \le 0.89 < 1$ and $v = 0$ at the ends, so it is a subsolution. The function $w = 0.6 \big( t (1 - t) + 0.1 \big)$ has $-w'' = 1.2 \ge 1$ and $w = 0.06 \ge 0$ at the ends, so it is a supersolution. Hence
@@ -58,8 +58,6 @@ A subsolution $v = 0.09 \sin \pi t$ (dashed) and a supersolution $w = 0.6 (t(1 -
 
 A supersolution of a simple form gives a bound that we use twice later. Let $q \ge 0$, let $-y'' + q y = g$ with $y(a) = y(b) = 0$, and let $|g| \le K$. The function $w = \frac{K}{2} (t - a)(b - t)$ has $-w'' = K$ and $q w \ge 0$, so $-w'' + q w \ge \pm g$, and $w = 0$ at the ends. The proposition, applied to $y$ and to $-y$, gives
 $$ |y(t)| \le \frac{K}{2} (t - a)(b - t) \le \frac{K (b - a)^2}{8} . $$ {#eq:bvp-max-bound}
-The same reasoning on a grid will give the error bound for finite differences in @sec:bvp-numerics.
-
 ::: check chk:bvp-maximum
 1. Give a function $y$ with $y'' \ge 0$ on $(-1, 1)$ that has an interior minimum. Why does this not contradict @thm:bvp-maximum?
 2. Show that the solution of $-y'' + e^t y = 1$ on $[0, 1]$ with $y(0) = y(1) = 0$ satisfies $0 \le y \le \frac18$.

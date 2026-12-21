@@ -2,7 +2,7 @@
 title: The alternative
 ---
 
-The last section reduced a linear boundary value problem to a $2 \times 2$ linear system. A square linear system has exactly one solution for each right side when its homogeneous system has only the zero solution. Otherwise it has no solution for some right sides and many for the others. This section transfers that statement to the boundary value problem.
+The last section reduced a linear boundary value problem to a $2 \times 2$ linear system. A square linear system has exactly one solution for each right side when its homogeneous system has only the zero solution. This section transfers that statement to the boundary value problem.
 
 ## The theorem
 
@@ -30,9 +30,9 @@ If the homogeneous problem has a solution $z \ne 0$, then $\det M = 0$, and the 
 ::: lean thm:bvp-alternative
 :::
 
-The two cases are the **Fredholm alternative for boundary value problems**. The name comes from integral equations, where Fredholm proved the same statement for $f - \lambda K f = g$ with an integral operator $K$, as in N3, Chapter 10. The next section shows that a boundary value problem in the first case is equivalent to such an integral equation.
+The two cases are the **Fredholm alternative for boundary value problems**. Fredholm proved the same statement for integral equations $f - \lambda K f = g$, as in N3, Chapter 10.
 
-The theorem reduces the question of existence to a question about the homogeneous problem. For @ex:bvp-three-cases with $b = \pi$, the homogeneous problem has the solution $\sin t$, which explains the second and third cases there. The size of the space of homogeneous solutions depends on the conditions.
+The size of the space of homogeneous solutions depends on the conditions.
 
 ::: proposition prop:bvp-kernel-dimension (Separated conditions give a kernel of dimension at most one)
 If the conditions are separated, the solutions of the homogeneous problem form a vector space of dimension $0$ or $1$.
@@ -74,7 +74,7 @@ For $g = \cos t$ the integral $\int_0^\pi \cos t \sin t \, dt$ is $0$, so there 
 For $g = 1$ the integral $\int_0^\pi \sin t \, dt = 2$ is not $0$, so there is no solution. The solutions of the equation with $y(0) = 0$ are $1 - \cos t + c \sin t$, and they all end at $y(\pi) = 2$.
 :::
 
-@fig:bvp-alternative shows the two cases. The constant force pushes the string to one side at every point, and the end condition at $\pi$ cannot be met. In the language of Chapter 2, the force $\cos t$ has the natural frequency of the string, as in the resonance of @prop:lsys-resonance. But on $[0, \pi]$ it is orthogonal to $\sin t$, and the growing factor $t$ in $\frac{t}{2} \sin t$ does not show at the ends.
+@fig:bvp-alternative shows the two cases. In the language of Chapter 2, the force $\cos t$ has the natural frequency of the string, as in the resonance of @prop:lsys-resonance. But on $[0, \pi]$ it is orthogonal to $\sin t$, and the growing factor $t$ in $\frac{t}{2} \sin t$ does not show at the ends.
 
 ::: figure fig:bvp-alternative {fig=n4-bvp-alternative width=1.0}
 The problem $y'' + y = g$ on $[0, \pi]$ with $y(0) = y(\pi) = 0$. (a) For $g = \cos t$ there are infinitely many solutions $\frac{t}{2} \sin t + c \sin t$, drawn for several $c$. (b) For $g = 1$ every solution of the equation with $y(0) = 0$ is $1 - \cos t + c \sin t$, and all of them end at $y(\pi) = 2$, so no solution reaches the hollow point $(\pi, 0)$.

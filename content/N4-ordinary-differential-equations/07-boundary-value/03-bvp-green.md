@@ -41,9 +41,7 @@ since $u v' - u' v = W$. With $L u = L v = 0$ this gives $L y = A \, L v + B \, 
 For fixed $s$, the function $t \mapsto G(t, s)$ is a multiple of $u$ on $[a, s]$ and a multiple of $v$ on $[s, b]$, which gives the equation and the conditions. The jump of the derivative at $t = s$ is $\frac{u(s) v'(s) - u'(s) v(s)}{W(s)} = 1$.
 :::
 
-The kernel of variation of constants, @eq:lvar-green, is zero for $s > t$: the solution of an initial value problem at time $t$ depends only on the force before $t$. The Green's function of a boundary value problem is not zero on either side of the diagonal. A source at any point of the rod changes the temperature at every point.
-
-The last part of the theorem gives a physical reading. If $g$ is concentrated near $s$, with $\int g = 1$, then $y$ is close to $G(\cdot, s)$. So $G(\cdot, s)$ is the response to a unit source at $s$: a solution of the homogeneous equation on both sides of $s$ whose slope jumps by $1$ at $s$. This was the idea of Green in 1828, for the electric potential of a unit charge near a conductor [@green1828].
+The last part of the theorem gives a physical reading. If $g$ is concentrated near $s$, with $\int g = 1$, then $y$ is close to $G(\cdot, s)$. So $G(\cdot, s)$ is the response to a unit source at $s$.
 
 ## The string and the rod
 
@@ -57,7 +55,7 @@ $$ \int_0^1 G_0(t, s) \, ds = (1 - t) \int_0^t s \, ds + t \int_t^1 (1 - s) \, d
 which is the temperature of @ex:bvp-rod. On an interval $[a, b]$ the Green's function of $-y''$ is $G_0(t, s) = \frac{(t - a)(b - s)}{b - a}$ for $t \le s$ and $\frac{(s - a)(b - t)}{b - a}$ for $s \le t$, and $\int_a^b G_0(t, s) \, ds = \frac12 (t - a)(b - t)$.
 :::
 
-@fig:bvp-green shows three of the tents, and @fig:bvp-green-3d shows $G_0$ on the whole square by its level curves. In the rod, $G_0(t, s)$ is the temperature at $t$ when a unit of heat enters at the point $s$. In a string under unit tension, it is the shape of the string under a unit point load at $s$, which explains the corner.
+@fig:bvp-green shows three of the tents, and @fig:bvp-green-3d shows $G_0$ on the whole square by its level curves. In a string under unit tension, $G_0(\cdot, s)$ is the shape of the string under a unit point load at $s$, which explains the corner.
 
 ::: figure fig:bvp-green {fig=n4-bvp-green width=1.0}
 The Green's function $G_0(t, s)$ of $-y''$ on $[0, 1]$ with $y(0) = y(1) = 0$, as a function of $t$ for $s = 0.2$, $0.5$ and $0.8$. Each graph is a tent with its corner at $t = s$, where its height is $s(1 - s)$ and its slope drops by $1$.
@@ -92,7 +90,7 @@ and $W(s) P(s) = C$.
 ::: lean prop:bvp-green-symmetric
 :::
 
-The map $g \mapsto y$ is the integral operator $\mathcal{G} g(t) = \int_a^b G(t, s) g(s) \, ds$ with a continuous kernel. By @thm:asc-integral-operator it is a compact operator on $C[a, b]$, and by the proposition it is symmetric: $\langle \mathcal{G} f, g \rangle = \langle f, \mathcal{G} g \rangle$. The boundary value problem $L y = g$ is thus equivalent to $y = \mathcal{G} g$, and a problem $L y + \lambda y = g$ becomes the [[integral-equation]] $y + \lambda \mathcal{G} y = \mathcal{G} g$ of the kind in @def:cmap-integral-equation. Chapter 8 builds the theory of eigenvalues on this operator.
+The map $g \mapsto y$ is the integral operator $\mathcal{G} g(t) = \int_a^b G(t, s) g(s) \, ds$ with a continuous kernel. By @thm:asc-integral-operator it is a compact operator on $C[a, b]$, and by the proposition it is symmetric: $\langle \mathcal{G} f, g \rangle = \langle f, \mathcal{G} g \rangle$. A problem $L y + \lambda y = g$ becomes the [[integral-equation]] $y + \lambda \mathcal{G} y = \mathcal{G} g$ of the kind in @def:cmap-integral-equation.
 
 ::: check chk:bvp-green
 1. Use @eq:bvp-green-tent to solve $-y'' = t$ on $[0, 1]$ with $y(0) = y(1) = 0$, and find $y(\frac12)$.

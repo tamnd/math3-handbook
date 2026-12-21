@@ -1,12 +1,12 @@
 ---
 title: "Bài toán trị riêng y'' + λy = 0"
 source: content/N4-ordinary-differential-equations/07-boundary-value/05-bvp-eigen.md
-source_hash: "8e529323"
+source_hash: "1febcbfb"
 translator: agent
 reviewed_by: ""
 ---
 
-Một sợi dây độ dài $L$ với hai đầu cố định dao động theo các mode: các hình dạng $y(t)$ giữ nguyên dáng của chúng và chỉ thay đổi độ lớn theo thời gian. Mỗi mode là nghiệm của $y'' + \lambda y = 0$ với $y(0) = y(L) = 0$, trong đó $\lambda$ gắn với tần số. Một nghiệm khác không như vậy chỉ tồn tại với những $\lambda$ đặc biệt. Mục này tìm chúng với ba loại điều kiện.
+Một sợi dây độ dài $L$ với hai đầu cố định dao động theo các mode: các hình dạng $y(t)$ giữ nguyên dáng của chúng và chỉ thay đổi độ lớn theo thời gian. Mỗi mode là nghiệm của $y'' + \lambda y = 0$ với $y(0) = y(L) = 0$, trong đó $\lambda$ gắn với tần số. Một nghiệm khác không như vậy chỉ tồn tại với những $\lambda$ đặc biệt.
 
 ## Trị riêng và hàm riêng
 
@@ -19,7 +19,7 @@ có một nghiệm $y \ne 0$. Một số $\lambda$ như vậy là một trị ri
 ::: lean def:bvp-eigenvalue
 :::
 
-Với $L y = y''$, bài toán là $-y'' = \lambda y$. Toán tử $y \mapsto -y''$ trên các hàm thỏa các điều kiện đóng vai trò của một ma trận, và định nghĩa là định nghĩa [[eigenvalue|trị riêng]] trong A1, với các hàm thay cho các vectơ. Theo @thm:bvp-alternative, $\lambda$ là một trị riêng khi và chỉ khi bài toán $L y + \lambda y = g$ với các điều kiện này rơi vào trường hợp thứ hai. Vậy các trị riêng là các giá trị của $\lambda$ mà với chúng nghiệm của bài toán biên không duy nhất.
+Với $L y = y''$, bài toán là $-y'' = \lambda y$. Toán tử $y \mapsto -y''$ trên các hàm thỏa các điều kiện đóng vai trò của một ma trận, và định nghĩa là định nghĩa [[eigenvalue|trị riêng]] trong A1, với các hàm thay cho các vectơ. Theo @thm:bvp-alternative, $\lambda$ là một trị riêng khi và chỉ khi bài toán $L y + \lambda y = g$ với các điều kiện này rơi vào trường hợp thứ hai.
 
 ::: proposition prop:bvp-dirichlet-eigen (Các trị riêng của $-y'' = \lambda y$)
 Trên $[0, L]$, các trị riêng thực và các hàm riêng của $-y'' = \lambda y$ như sau.
@@ -44,7 +44,7 @@ $$ c_1 (\cos \mu L - 1) + c_2 \sin \mu L = 0 , \qquad -c_1 \sin \mu L + c_2 (\co
 ::: lean prop:bvp-dirichlet-eigen
 :::
 
-Cùng phép lấy tích phân từng phần đó với liên hợp phức $\bar y$ thay cho $y$ chỉ ra rằng không có trị riêng phức nào khác. Với bài toán Dirichlet, hàm riêng $\sin \frac{n\pi t}{L}$ có đúng $n - 1$ không điểm bên trong khoảng, như @fig:bvp-eigenfunctions cho thấy với $L = 1$. Chương 8 chứng minh cách đếm này cho các phương trình tổng quát bằng các phương pháp của Sturm. Với sợi dây, $\lambda_n = (n\pi / L)^2$ cho các tần số bằng $n$ lần tần số thấp nhất: các họa âm của một sợi dây là các bội nguyên của âm cơ bản, khác với các họa âm của mặt trống trong Chương 6.
+Cùng phép lấy tích phân từng phần đó với liên hợp phức $\bar y$ thay cho $y$ chỉ ra rằng không có trị riêng phức nào khác. Với bài toán Dirichlet, hàm riêng $\sin \frac{n\pi t}{L}$ có đúng $n - 1$ không điểm bên trong khoảng, như @fig:bvp-eigenfunctions cho thấy với $L = 1$.
 
 ::: figure fig:bvp-eigenfunctions {fig=n4-bvp-eigenfunctions width=1.0}
 Các hàm riêng $\sin n\pi t$ của $-y'' = \lambda y$ trên $[0, 1]$ với $y(0) = y(1) = 0$, với $n = 1$ (nét liền), $2$ (nét đứt), $3$ (nét chấm) và $4$ (nét gạch chấm). Các trị riêng là $\pi^2$, $4\pi^2$, $9\pi^2$ và $16\pi^2$. Hàm thứ $n$ có $n - 1$ không điểm bên trong khoảng.
@@ -76,7 +76,7 @@ Việc chuỗi hội tụ tới $f$, chứ không tới một hàm khác, là m�
 
 Các hàm riêng giải được các bài toán biên. Nếu $g = \sum_n g_n \sin n\pi t$, thì $-y'' = g$ với $y(0) = y(1) = 0$ có nghiệm $y = \sum_n \frac{g_n}{n^2 \pi^2} \sin n\pi t$, vì $-y''$ nhân số hạng thứ $n$ với $n^2 \pi^2$. Theo ngôn ngữ của @sec:bvp-green, toán tử $\mathcal{G}$ với nhân @eq:bvp-green-tent thỏa
 $$ \int_0^1 G_0(t, s) \sin (n\pi s) \, ds = \frac{1}{n^2 \pi^2} \sin n\pi t . $$ {#eq:bvp-green-eigen}
-Vậy $\sin n\pi t$ là một hàm riêng của toán tử compact đối xứng $\mathcal{G}$ với trị riêng $1 / \lambda_n$. Các trị riêng $\lambda_n$ tăng ra vô cùng, trong khi các trị riêng $1/\lambda_n$ của $\mathcal{G}$ dần tới $0$, như các trị riêng của một toán tử compact phải thế. Chương 8 suy ra sự tồn tại của trị riêng và tính đầy đủ của các hàm riêng từ toán tử này.
+Vậy $\sin n\pi t$ là một hàm riêng của toán tử compact đối xứng $\mathcal{G}$ với trị riêng $1 / \lambda_n$, và các trị riêng này dần tới $0$, như các trị riêng của một toán tử compact phải thế.
 
 ::: check chk:bvp-eigen
 1. Tìm các trị riêng và hàm riêng của $-y'' = \lambda y$ trên $[0, 2]$ với $y(0) = y(2) = 0$.
