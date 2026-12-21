@@ -1,5 +1,5 @@
 ---
-title: 'Liên hệ: tương đương phạm trù'
+title: 'Liên kết: tương đương phạm trù'
 source: content/F7-type-theory/11-identity-types/08-idty-link-f6.md
 source_hash: "81c7e2cd"
 translator: agent

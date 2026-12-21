@@ -1,5 +1,5 @@
 ---
-title: "Liên hệ: cỡ của các vũ trụ"
+title: "Liên kết: cỡ của các vũ trụ"
 source: content/F7-type-theory/10-universes/07-univ-sizes.md
 source_hash: "2f339d17"
 translator: agent

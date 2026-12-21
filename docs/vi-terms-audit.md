@@ -1911,6 +1911,8 @@ F7 Chapter 11 (identity types) chose these words. The registry gives kiểu đ�
 | univalent foundations; Rezk completion | nền tảng đơn trị; đầy đủ hóa Rezk |
 | formation, introduction, elimination, computation rule | quy tắc hình thành, đưa vào, khử, tính toán |
 | sort (Sort); the kernel checks | loại; nhân kiểm tra xét |
+| Link (section title) | Liên kết (as the other volumes; Chapters 5, 10 and 11 said Liên hệ) |
+| the kernel (Chapters 1 to 10) | nhân kiểm tra (they said hạt nhân) |
 
 F7 Chapter 12 (the Lean kernel) chose these words. The front and back matter now say nhân kiểm tra for the kernel. Tactic stays chiến thuật and elaborator stays bộ tinh chế, as in Chapters 1 to 10.
 
