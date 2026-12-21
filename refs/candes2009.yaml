@@ -10,4 +10,4 @@ pages: 717-772
 doi: 10.1007/s10208-009-9045-5
 url: https://arxiv.org/abs/0805.4471
 open: true
-note: Proves that nuclear norm minimization recovers an incoherent low rank matrix from a number of random entries of the order of n^1.2 r log n, by a dual certificate.
+note: Proves that nuclear norm minimization recovers an incoherent low rank matrix from a number of random entries of the order of n^{5/4} r log n in general and n^{6/5} r log n when r <= n^{1/5} (Theorem 1.1), by a dual certificate.

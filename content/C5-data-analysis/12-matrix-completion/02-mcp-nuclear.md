@@ -23,10 +23,12 @@ The next result says that on the spectral unit ball no convex function below the
 Let $\mathcal{B} = \{ A \in \mathbb{R}^{m \times n} : \lVert A \rVert_2 \le 1 \}$. If $g \colon \mathcal{B} \to \mathbb{R}$ is convex and $g(A) \le \operatorname{rank} A$ for all $A \in \mathcal{B}$, then $g(A) \le \lVert A \rVert_*$ for all $A \in \mathcal{B}$ [@fazel2002].
 :::
 
+The nuclear norm is itself such a $g$: on $\mathcal{B}$ each $\sigma_i(A) \le 1$, so $\lVert A \rVert_* = \sum_{i \le \operatorname{rank} A} \sigma_i(A) \le \operatorname{rank} A$. So it is the largest convex function below the rank on $\mathcal{B}$, the convex envelope of the rank.
+
 @fig:mcp-balls compares the unit balls on the symmetric $2 \times 2$ matrices. On the diagonal matrices the nuclear ball is the square $|x| + |z| \le 1$, with its corners on the axes, which hold the matrices of rank one. A small ball that meets a line in general position touches it first at a corner, so it picks a matrix of rank one.
 
 ::: figure fig:mcp-balls {fig=c5-mcp-balls width=0.95}
-The unit balls of the nuclear norm (shaded), the Frobenius norm and the spectral norm (dashed) on the symmetric $2 \times 2$ matrices. (a) The diagonal matrices $\operatorname{diag}(x, z)$. (b) The matrices of trace $\frac12$, in coordinates where the balls are discs of radius $\frac12$, $\frac{\sqrt 7}{4}$ and $\frac34$, and the matrices of rank one form the circle of radius $\frac14$.
+The unit balls of the nuclear norm (shaded), the Frobenius norm and the spectral norm (dashed) on the symmetric $2 \times 2$ matrices. (a) The diagonal matrices $\operatorname{diag}(x, z)$. (b) The matrices of trace $\frac12$, in coordinates where the balls are discs of radius $\frac12$, $\frac{\sqrt 7}{4}$ and $\frac34$, and the matrices of rank one form the circle of radius $\frac14$. The darker disc inside it holds the positive semidefinite matrices, where the nuclear norm is the trace $\frac12$.
 :::
 
 ## The subdifferential

@@ -25,6 +25,7 @@ for a, r in enumerate(RANKS):
             OK[a, b] += rel(Z, A, np.ones((N, N), bool)) < 1e-3
 assert list(OK[0]) == [0, 0, 2, 2, 5, 5, 5, 5, 5]
 assert list(OK[5]) == [0, 0, 0, 0, 0, 0, 1, 3, 5]
+assert OK[0, 4] == 5 > OK[0, 3] and OK[5, 8] == 5 > OK[5, 7]
 
 
 def dof(r):
@@ -33,8 +34,9 @@ def dof(r):
 
 ALT = ("A grid of cells, the fraction observed from 0.1 to 0.9 across and the rank from 1 to 6 up. Dark cells, where "
        "all five matrices are recovered, fill the right side, and blank cells, with no recovery, the left. The "
-       "border between them moves right as the rank grows, from 0.3 for rank 1 to 0.9 for rank 6. A dashed curve, "
-       "the number of degrees of freedom, runs from 0.07 to 0.36, to the left of the border.")
+       "border between them moves right as the rank grows, from 0.5 for rank 1 to 0.9 for rank 6. A dashed curve, "
+       "the number of degrees of freedom, runs from about 0.03 to 0.39, to the left of the border.")
+assert round(dof(0.5), 2) == 0.03 and round(dof(6.5), 2) == 0.39
 
 
 @figure("c5-mcp-phase", size=(FULL, 2.5), aspect="auto", alt=ALT)

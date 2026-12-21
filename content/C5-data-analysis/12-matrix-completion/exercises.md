@@ -51,7 +51,7 @@ Let $Z^*$ minimize @eq:mcp-objective. Extend @thm:mcp-soft-impute: show that the
 :::
 
 ::: exercise exr:mcp-certificate {level=4 source=candes2009}
-Let $M$ have rank $r$ and the compact SVD $U \Sigma V^{\mathsf T}$. Let $T$ be the set of matrices $U X^{\mathsf T} + Y V^{\mathsf T}$, and let $P_{T^\perp}(H) = (I - U U^{\mathsf T}) H (I - V V^{\mathsf T})$ and $P_T = I - P_{T^\perp}$. Suppose that (a) the only $H \in T$ with $P_\Omega(H) = 0$ is $H = 0$, and (b) some $Y$ with $P_\Omega(Y) = Y$ has $P_T(Y) = U V^{\mathsf T}$ and $\lVert P_{T^\perp}(Y) \rVert_2 < 1$. Prove that $M$ is the unique solution of @eq:mcp-nuclear-min.
+Let $M$ have rank $r$ and the compact SVD $U \Sigma V^{\mathsf T}$. Let $T$ be the set of matrices $U A^{\mathsf T} + B V^{\mathsf T}$, and let $P_{T^\perp}(H) = (I - U U^{\mathsf T}) H (I - V V^{\mathsf T})$ and $P_T = I - P_{T^\perp}$. Suppose that (a) the only $H \in T$ with $P_\Omega(H) = 0$ is $H = 0$, and (b) some $\Lambda$ with $P_\Omega(\Lambda) = \Lambda$ has $P_T(\Lambda) = U V^{\mathsf T}$ and $\lVert P_{T^\perp}(\Lambda) \rVert_2 < 1$. Prove that $M$ is the unique solution of @eq:mcp-nuclear-min.
 :::
 
 ::: exercise exr:mcp-tangent-bound {level=4 source=recht2011}
