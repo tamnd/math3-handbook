@@ -8,7 +8,7 @@ title: Summary
 - The Gelfand transform is a homomorphism into $C(\Delta(A))$, $\hat{a}$ has the range $\sigma(a)$, and $\lVert \hat{a} \rVert_\infty = r(a)$ (@thm:gelf-transform). For $\ell^1(\mathbb{Z})$ it is the Fourier series, and this gives Wiener's lemma (@thm:gelf-wiener). The coefficients of $1/f$ are computed by the FFT (@alg:gelf-inverse).
 - In a C*-algebra, $\lVert a^* a \rVert = \lVert a \rVert^2$ (@def:gelf-c-star). Self-adjoint elements have real spectra, and $r(a) = \lVert a \rVert$ for normal $a$ (@prop:gelf-self-adjoint-real). A commutative C*-algebra with unit is $C(\Delta(A))$ (@thm:gelf-naimark).
 - For a normal $T \in B(H)$ there is exactly one isometric map $f \mapsto f(T)$ of $C(\sigma(T))$ onto $C^*(T)$ that respects the operations and sends $z$ to $T$ (@thm:gelf-functional-calculus). It satisfies $\sigma(f(T)) = f(\sigma(T))$ (@prop:gelf-spectral-mapping). It gives the square root of a positive operator and the polar decomposition (@prop:gelf-square-root).
-- For $g \in C[0, 1]$, $M_g = g(M)$ and $\sigma(M_g) = g([0, 1])$ (@cor:gelf-multiplication). The characters of $L^1(\mathbb{R})$ are the values of the Fourier transform. Wiener's Tauberian theorem, with $\zeta(1 + i t) \ne 0$, gives the prime number theorem (@sec:gelf-tauberian).
+- For $g \in C[0, 1]$, $M_g = g(M)$ and $\sigma(M_g) = g([0, 1])$ (@cor:gelf-multiplication). The characters of $L^1(\mathbb{R})$ are the values of the Fourier transform. Wiener's Tauberian theorem, with $\zeta(1 + i t) \ne 0$, gives the prime number theorem.
 
 ## Symbols
 
