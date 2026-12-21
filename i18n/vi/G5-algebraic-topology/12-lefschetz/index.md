@@ -1,7 +1,7 @@
 ---
 title: "Định lý điểm bất động Lefschetz"
 source: content/G5-algebraic-topology/12-lefschetz/index.md
-source_hash: "00000000"
+source_hash: "90787a0d"
 translator: agent
 reviewed_by: ""
 ---

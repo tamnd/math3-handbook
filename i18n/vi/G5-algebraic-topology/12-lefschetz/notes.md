@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G5-algebraic-topology/12-lefschetz/notes.md
-source_hash: "00000000"
+source_hash: "b03141cf"
 translator: agent
 reviewed_by: ""
 ---

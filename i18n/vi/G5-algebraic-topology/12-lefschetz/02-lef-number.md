@@ -1,7 +1,7 @@
 ---
 title: "Số Lefschetz"
 source: content/G5-algebraic-topology/12-lefschetz/02-lef-number.md
-source_hash: "00000000"
+source_hash: "17504690"
 translator: agent
 reviewed_by: ""
 ---

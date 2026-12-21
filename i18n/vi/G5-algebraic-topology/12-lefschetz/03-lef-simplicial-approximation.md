@@ -1,7 +1,7 @@
 ---
 title: "Xấp xỉ đơn hình"
 source: content/G5-algebraic-topology/12-lefschetz/03-lef-simplicial-approximation.md
-source_hash: "00000000"
+source_hash: "639d2a67"
 translator: agent
 reviewed_by: ""
 ---

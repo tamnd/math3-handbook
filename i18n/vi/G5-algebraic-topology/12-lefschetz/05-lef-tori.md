@@ -1,7 +1,7 @@
 ---
 title: "Các ánh xạ của mặt xuyến"
 source: content/G5-algebraic-topology/12-lefschetz/05-lef-tori.md
-source_hash: "00000000"
+source_hash: "83244de9"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ $5$ điểm bất động của $f_{A^2}$ trên hình vuông đơn vị, là cá
 :::
 
 ::: algorithm alg:lef-torus (Điểm bất động của một ánh xạ tuyến tính của mặt xuyến)
-1. đầu vào: một ma trận nguyên $A$ cỡ $n \times n$ với $D = \det(I - A) \neq 0$
+1. đầu vào: một ma trận nguyên cỡ $n \times n$, ký hiệu $A$, với $D = \det(I - A) \neq 0$
 2. trả về số đếm $|D|$ của @thm:lef-torus
 3. để liệt kê các điểm, lưu ý rằng $D (A - I)^{-1}$ là một ma trận nguyên theo công thức ma trận phụ hợp, nên mỗi điểm bất động $x$ có $|D| x \in \mathbb{Z}^n$
 4. với $n = 2$: với mỗi $i \in \{ 0, \ldots, |D| - 1 \}$, giải hai đồng dư $(A - I) (i, j) \equiv 0$ theo modulo $|D|$ với ẩn $j$, và liệt kê các điểm $\frac{1}{|D|}(i, j)$

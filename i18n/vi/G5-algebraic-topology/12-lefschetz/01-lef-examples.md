@@ -1,7 +1,7 @@
 ---
 title: "Đếm các điểm bất động"
 source: content/G5-algebraic-topology/12-lefschetz/01-lef-examples.md
-source_hash: "00000000"
+source_hash: "0f0ba898"
 translator: agent
 reviewed_by: ""
 ---

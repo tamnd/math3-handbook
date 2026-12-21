@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G5-algebraic-topology/12-lefschetz/summary.md
-source_hash: "00000000"
+source_hash: "79c3b896"
 translator: agent
 reviewed_by: ""
 ---

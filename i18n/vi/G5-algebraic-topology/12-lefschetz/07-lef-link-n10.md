@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: điểm tuần hoàn và hàm zeta"
 source: content/G5-algebraic-topology/12-lefschetz/07-lef-link-n10.md
-source_hash: "00000000"
+source_hash: "5589a30b"
 translator: agent
 reviewed_by: ""
 ---
