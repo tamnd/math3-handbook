@@ -60,14 +60,14 @@ The presheaf $O$ of open subsets is isomorphic to $C(-, S)$, so it is a sheaf. T
 3. *Too many sections.* On the discrete space $\{p, q\}$, let $F(\{p, q\}) = \{0, 1\}$ and let $F$ be a point on the other open sets. Gluing holds, but locality fails for the cover by $\{p\}$ and $\{q\}$, since $0$ and $1$ have the same restrictions.
 :::
 
-If $P_A(\varnothing)$ were $A$, the empty cover by itself would make $P_A$ fail to be a sheaf. Whether $P_A$ is a sheaf with a point at $\varnothing$ depends on the connected open sets.
+If $P_A(\varnothing)$ were $A$ with $|A| \ne 1$, the empty cover by itself would make $P_A$ fail to be a sheaf. Whether $P_A$ is a sheaf with a point at $\varnothing$ depends on the connected open sets.
 
 ::: proposition prop:shv-constant-connected (When the constant presheaf is a sheaf)
 Let $|A| \ge 2$. The constant presheaf $P_A$ on $X$ is a sheaf exactly when each nonempty open set of $X$ is [[top-connected-space|connected]].
 :::
 
 ::: proof
-Suppose that each nonempty open set is connected, and let $(a_i)$ be a compatible family for a cover of $U \ne \varnothing$. Call $i$ and $j$ linked when $U_i \cap U_j \ne \varnothing$, so that $a_i = a_j$, and join linked indices into classes. The unions of the $U_i$ over two classes are open and disjoint, so $U$ connected gives one class of nonempty sets $U_i$. So all the $a_i$ with $U_i \ne \varnothing$ are equal to one $a \in A$, which glues them. Locality holds, since $P_A(U) \to P_A(U_i)$ is the identity for $U_i \ne \varnothing$. Conversely, if $U = V \cup W$ with $V$ and $W$ open, disjoint and nonempty, then two elements $a \ne b$ over $V$ and $W$ form a compatible family that does not glue.
+Suppose that each nonempty open set is connected, and let $(a_i)$ be a compatible family for a cover of $U \ne \varnothing$. Call $i$ and $j$ linked when $U_i \cap U_j \ne \varnothing$, so that $a_i = a_j$, and join linked indices into classes. The union of the $U_i$ in one class and the union of the $U_i$ in all the other classes are open and disjoint, so $U$ connected gives one class of nonempty sets $U_i$. So all the $a_i$ with $U_i \ne \varnothing$ are equal to one $a \in A$, which glues them. Locality holds, since $P_A(U) \to P_A(U_i)$ is the identity for $U_i \ne \varnothing$. Conversely, if $U = V \cup W$ with $V$ and $W$ open, disjoint and nonempty, then two elements $a \ne b$ over $V$ and $W$ form a compatible family that does not glue.
 :::
 
 ## Sheaves on small spaces
