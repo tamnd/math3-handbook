@@ -1461,6 +1461,9 @@ symbols:
     meaning: the class of the functions with k continuous derivatives on an interval, as C^k(I); C^{\infty} for all k
     concept: continuously-differentiable
     volume: N1
+    local:
+      - scope: G5/09-cohomology
+        meaning: the group of singular n-cochains C^n(X; G) of a space X with values in G
   # N1 Calculus, Chapter 10
   - latex: 'L(.)'
     meaning: the lower sum L(f, P) of a bounded function f for a partition P; with f only, the lower integral L(f), the supremum of the lower sums
@@ -2408,7 +2411,7 @@ symbols:
       - scope: A6
         meaning: the k-th homology of a chain complex C
       - scope: G5
-        meaning: the n-th homology H_n(C) of a chain complex, the singular homology H_n(X) of a space, and the relative homology H_n(X, A) of a pair
+        meaning: the n-th homology H_n(C) of a chain complex, the singular homology H_n(X) of a space, the relative homology H_n(X, A) of a pair, and the homology H_n(X; G) with coefficients in G
       - scope: T4/10-complex-multiplication
         meaning: the Hilbert class polynomial of D
   - latex: '\partial^{.}'
@@ -2591,6 +2594,8 @@ symbols:
         scope: F6
       - scope: T4/09-isogenies
         meaning: the group of isogenies from E to E' together with the zero map
+      - scope: G5
+        meaning: the group of homomorphisms from an abelian group A to an abelian group G
   - latex: '\operatorname{End}(.)'
     meaning: the space of linear maps from a space to itself
     concept: hom-space
@@ -2633,6 +2638,8 @@ symbols:
         meaning: the monoidal product of two objects or of two morphisms of a monoidal category
       - scope: N6
         meaning: the product of two σ-algebras or of two measures, as \mathcal{A} \otimes \mathcal{B} and \mu \otimes \nu
+      - scope: G5
+        meaning: the tensor product of two abelian groups and its elements a \otimes b
   - latex: '. \otimes_{.} .'
     meaning: the tensor product over the field in the subscript, as V \otimes_{\mathbb{R}} W
     concept: tensor-product
@@ -3865,6 +3872,9 @@ symbols:
     meaning: the unit roundoff of a floating point format, half the machine epsilon; 2^-53 in double precision
     concept: unit-roundoff
     volume: C1
+    local:
+      - scope: G5/09-cohomology
+        meaning: the class in H^1(S^1) that gives the degree of each loop
   - latex: '\operatorname{ulp}(.)'
     meaning: the unit in the last place of x, the gap from |x| to the next larger floating point number
     concept: unit-in-the-last-place
@@ -4416,6 +4426,8 @@ symbols:
     local:
       - scope: F6/10-monoidal-closed
         meaning: the evaluation morphism of an internal hom or of an exponential object
+      - scope: G5
+        meaning: the evaluation H^n(C; G) -> Hom(H_n(C), G), ev[phi]([z]) = phi(z)
   - latex: '\hat{f}'
     meaning: the map of the exponential law that sends x to the map y to f(x, y)
     concept: evaluation-map
@@ -4723,6 +4735,8 @@ symbols:
         scope: G4/10-de-rham
       - scope: C5/09-spectral-clustering
         meaning: the eigenvalue gap lambda_(k+1)(L_0) - lambda_k(L) in the Davis-Kahan bound
+      - scope: G5/09-cohomology
+        meaning: the coboundary of cochains, and the connecting homomorphism of a long exact sequence in cohomology
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -5844,6 +5858,9 @@ symbols:
     meaning: the k-th de Rham cohomology group H^k(M) of a manifold M
     concept: de-rham-cohomology
     volume: G4
+    local:
+      - scope: G5
+        meaning: the n-th cohomology H^n(C; G) of a cochain complex, the singular cohomology H^n(X; G) of a space and H^n(X, A; G) of a pair
   - latex: '[\omega]'
     meaning: the cohomology class of a closed form omega
     concept: cohomology-class
@@ -6087,6 +6104,8 @@ symbols:
     local:
       - scope: G5/01-homotopy
         meaning: the theta graph
+      - scope: G5/09-cohomology
+        meaning: the isomorphism [X, S^1] -> H^1(X; Z), [f] -> f^* u
       - meaning: the random bias whose law is \beta_{r,b}
         scope: P3/11-martingale-convergence
   - latex: '\mathsf{S}'
@@ -7062,6 +7081,27 @@ symbols:
   - latex: 'H^{\mathrm{CW}}_{.}(.)'
     meaning: the n-th cellular homology of a CW complex X, as H^CW_n(X)
     concept: cellular-homology
+    volume: G5
+  # G5 Algebraic Topology, Chapter 9
+  - latex: '\operatorname{Ext}(., .)'
+    meaning: the Ext group of two abelian groups, as Ext(A, G)
+    concept: ext-group
+    volume: G5
+  - latex: '\operatorname{Tor}(., .)'
+    meaning: the Tor group of two abelian groups, as Tor(A, G)
+    concept: tor-group
+    volume: G5
+  - latex: 'Z^{.}(.)'
+    meaning: the group of n-cocycles Z^n(C) of a cochain complex
+    concept: cochain-complex-abelian
+    volume: G5
+  - latex: 'B^{.}(.)'
+    meaning: the group of n-coboundaries B^n(C) of a cochain complex
+    concept: cochain-complex-abelian
+    volume: G5
+  - latex: 'f^\sharp'
+    meaning: the cochain map induced by a map f, the composition with f_sharp
+    concept: singular-cohomology
     volume: G5
   # C5 Data Analysis, Chapter 9
   - latex: '\operatorname{RatioCut}(.)'
