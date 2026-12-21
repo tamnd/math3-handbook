@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.55pt" height="162.05pt" viewBox="0 0 377.55 162.05">
-<!-- figure c5-krn-hinge from figs/C5/c5-krn-hinge.py, function losses; no label -->
-<metadata id="m3-figure">{"name": "c5-krn-hinge", "source": "figs/C5/c5-krn-hinge.py", "function": "losses", "labels": [], "sha256": "76f4ef4dcbc2ad270b673f7fb06cc6a30edb76677d99f1a7481475eb77064975", "alt": "Four losses over the margin from -2 to 3. The 0-1 loss is a step from 1 down to 0 at margin 0. The hinge loss is a straight line falling to 0 at margin 1 and flat after it. The logistic loss is a smooth curve through 1 at margin 0 that tends to 0. The squared loss is a parabola with its lowest point 0 at margin 1, rising again to the right."}</metadata>
+<!-- figure c5-krn-hinge from figs/C5/c5-krn-hinge.py, function losses; fig:krn-hinge -->
+<metadata id="m3-figure">{"name": "c5-krn-hinge", "source": "figs/C5/c5-krn-hinge.py", "function": "losses", "labels": ["fig:krn-hinge"], "sha256": "f6539dd7122a01aecb49ada4159588784976814f95cea6020ca7d47e89fe4a97", "alt": "Four losses over the margin from -2 to 3. The 0-1 loss is a step from 1 down to 0 at margin 0. The hinge loss is a straight line falling to 0 at margin 1 and flat after it. The logistic loss is a smooth curve through 1 at margin 0 that tends to 0. The squared loss is a parabola with its lowest point 0 at margin 1, rising again to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.76pt" height="198.07pt" viewBox="0 0 183.76 198.07">
-<!-- figure c5-krn-svm from figs/C5/c5-krn-svm.py, function svm; no label -->
-<metadata id="m3-figure">{"name": "c5-krn-svm", "source": "figs/C5/c5-krn-svm.py", "function": "svm", "labels": [], "sha256": "a3eafaf18a16fb28795253b8f5ce41bb4e15c1628c4f2f247030b340799aec4a", "alt": "About 40 points in two overlapping clouds, filled dots up and to the right and hollow dots down and to the left. A solid line runs from upper left to lower right between them, with a dashed line on each side bounding a strip. Eight points are circled: three on the dashed lines, four inside the strip and one filled dot beyond the solid line on the side of the hollow dots."}</metadata>
+<!-- figure c5-krn-svm from figs/C5/c5-krn-svm.py, function svm; fig:krn-svm -->
+<metadata id="m3-figure">{"name": "c5-krn-svm", "source": "figs/C5/c5-krn-svm.py", "function": "svm", "labels": ["fig:krn-svm"], "sha256": "633d7dfe711bf271d6f7cd9dfeb627476da1558f693b529ca537b3a590deafdc", "alt": "About 40 points in two overlapping clouds, filled dots up and to the right and hollow dots down and to the left. A solid line runs from upper left to lower right between them, with a dashed line on each side bounding a strip. Eight points are circled: three on the dashed lines, four inside the strip and one filled dot beyond the solid line on the side of the hollow dots."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 24 1.98 L 181.23 1.98 L 181.23 195.16 L 24 195.16 Z M 24 1.98 "/>
