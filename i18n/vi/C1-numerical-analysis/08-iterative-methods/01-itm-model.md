@@ -1,7 +1,7 @@
 ---
 title: Bài toán mẫu
 source: content/C1-numerical-analysis/08-iterative-methods/01-itm-model.md
-source_hash: "0702809a"
+source_hash: "88fc41e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,8 +60,6 @@ Phản ví dụ: ma trận $\frac{1}{h^{2}} \operatorname{tridiag}(-1, 2, -1)$ t
 
 ## Trị riêng và vectơ riêng
 
-Bài toán mẫu là một trong số ít ma trận lớn mà ta biết các trị riêng dưới dạng tường minh.
-
 ::: proposition prop:itm-laplacian-eigen (Trị riêng của toán tử Laplace rời rạc)
 Cho $h = 1/(m + 1)$.
 
@@ -80,7 +78,7 @@ Với $j = 1$, số hạng đầu là $\sin 0 = 0$, và với $j = m$, số hạ
 3. Cả hai ma trận đối xứng với các trị riêng dương, nên chúng xác định dương, và $\kappa_2$ là trị riêng lớn nhất chia cho trị riêng nhỏ nhất. Với $A_1$, thương này là $\sin^{2}(m\pi h/2) / \sin^{2}(\pi h/2)$. Vì $m\pi h/2 = \pi/2 - \pi h/2$, tử số là $\cos^{2}(\pi h/2)$, và thương là $\cot^{2}(\pi h/2)$. Với $A_2$, thương là $2\lambda_m / 2\lambda_1$, cùng một số. Cuối cùng, $\cot x \approx 1/x$ với $x$ nhỏ.
 :::
 
-@fig:itm-eigenvectors cho thấy ba vectơ riêng với $m = 7$. Các vectơ trơn, với $k$ nhỏ, có trị riêng nhỏ. Vectơ với $k = m$ đổi dấu từ mỗi điểm sang điểm kế tiếp và có trị riêng lớn nhất. Theo ngôn ngữ của Chương 5, các vectơ riêng là các sóng sin rời rạc, và chỉ số $k$ là một tần số.
+@fig:itm-eigenvectors cho thấy ba vectơ riêng với $m = 7$. Theo ngôn ngữ của Chương 5, các vectơ riêng là các sóng sin rời rạc, và chỉ số $k$ là một tần số.
 
 ::: figure fig:itm-eigenvectors {fig=c1-itm-eigenvectors width=0.95}
 Các vectơ riêng $v_1$, $v_2$ và $v_7$ của $A_1$ với $m = 7$, $h = 1/8$: các giá trị lưới (màu nhấn) nằm trên các đường cong $\sin(k\pi x)$, và các chấm rỗng là các giá trị biên 0. Dưới mỗi khung là $\lambda_k h^{2} = 4 \sin^{2}(k\pi/16)$. Vectơ trơn có trị riêng nhỏ nhất, và vectơ đi zíc zắc từ điểm này sang điểm kia có trị riêng lớn nhất.

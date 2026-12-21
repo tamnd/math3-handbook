@@ -1,14 +1,14 @@
 ---
 title: Jacobi và Gauss-Seidel
 source: content/C1-numerical-analysis/08-iterative-methods/03-itm-jacobi-gs.md
-source_hash: "b49e7614"
+source_hash: "98d97f4e"
 translator: agent
 reviewed_by: ""
 ---
 
 Xét một phương trình của bài toán mẫu, tại điểm lưới $(i, j)$:
 $$ 4 u_{ij} - u_{i - 1, j} - u_{i + 1, j} - u_{i, j - 1} - u_{i, j + 1} = h^{2} f_{ij} . $$
-Nếu ta biết bốn điểm lân cận, phương trình này cho ngay $u_{ij}$. Phương pháp đơn giản nhất giải mỗi phương trình theo ẩn của chính nó, với các phỏng đoán hiện tại thay cho các điểm lân cận. Phương pháp thứ hai dùng mỗi giá trị mới ngay khi nó được biết.
+Phương pháp đơn giản nhất giải mỗi phương trình theo ẩn của chính nó, với các phỏng đoán hiện tại thay cho các điểm lân cận. Phương pháp thứ hai dùng mỗi giá trị mới ngay khi nó được biết.
 
 ## Phép lặp Jacobi
 

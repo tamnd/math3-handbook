@@ -1,12 +1,12 @@
 ---
 title: Phương pháp giảm dư liên tiếp
 source: content/C1-numerical-analysis/08-iterative-methods/04-itm-sor.md
-source_hash: "97025c99"
+source_hash: "f547ae78"
 translator: agent
 reviewed_by: ""
 ---
 
-Tại mỗi điểm, phép lặp Gauss-Seidel dời $x_i$ về phía giá trị làm cho phương trình $i$ đúng. Vì sai số trơn, các điểm lân cận sai lệch khoảng cùng một lượng như chính điểm đó, và bước dời bị hụt. Phương pháp nhích dần đến đáp án qua nhiều bước nhỏ theo cùng một hướng. Cách khắc phục, do Frankel và Young tìm ra vào khoảng năm 1950 [@frankel1950; @young1954], là đi xa hơn mức mà Gauss-Seidel chỉ ra.
+Tại mỗi điểm, phép lặp Gauss-Seidel dời $x_i$ về phía giá trị làm cho phương trình $i$ đúng. Vì sai số trơn, các điểm lân cận sai lệch khoảng cùng một lượng như chính điểm đó, và bước dời bị hụt. Cách khắc phục, do Frankel và Young tìm ra vào khoảng năm 1950 [@frankel1950; @young1954], là đi xa hơn mức mà Gauss-Seidel chỉ ra.
 
 ## Phương pháp
 
@@ -97,7 +97,7 @@ $$ t^{2} - \omega \mu t + (\omega - 1) = 0 . $$
 Biệt thức $\omega^{2} \mu^{2} - 4(\omega - 1)$ của nó triệt tiêu tại $\omega_\mu = 2 / (1 + \sqrt{1 - \mu^{2}})$. Với $\omega \ge \omega_\mu$, hai nghiệm là hai số phức liên hợp, có tích bằng $\omega - 1$, nên $\lvert \lambda \rvert = \lvert t \rvert^{2} = \omega - 1$. Với $\omega < \omega_\mu$, các nghiệm là thực, và nghiệm lớn hơn là $t = \frac{1}{2} \bigl( \omega\mu + \sqrt{\omega^{2}\mu^{2} - 4(\omega - 1)} \bigr)$. Nghiệm này tăng theo $\mu$, nên $\rho(G_\omega)$ được cho bởi $\mu = \bar{\mu}$, và $\omega_{\bar{\mu}}$ là số lớn nhất trong các $\omega_\mu$. Trên $[\omega_{\bar{\mu}}, 2)$, mọi trị riêng có $\lvert \lambda \rvert \le \omega - 1$, với dấu bằng khi $\mu = \bar{\mu}$, nên $\rho(G_\omega) = \omega - 1$ tăng trên đó. Trên $(0, \omega_{\bar{\mu}})$, nghiệm $t^{2}$ giảm khi $\omega$ tăng, đây là một bài tập giải tích [@young1954, Section 4]. Vậy giá trị nhỏ nhất đạt tại $\omega_{\bar{\mu}}$, đó là @eq:itm-omega-opt với $\sqrt{1 - \cos^{2} \pi h} = \sin \pi h$.
 :::
 
-Hệ thức đúng với mọi ma trận được sắp thứ tự nhất quán có các trị riêng Jacobi thực, và Young đã chứng minh nó ở mức tổng quát này trong luận án năm 1950 của ông [@young1954]. @fig:itm-sor-omega cho thấy $\rho(G_\omega)$ với $h = 1/16$. Đường cong có một góc nhọn tại $\omega_{\mathrm{opt}} \approx 1.67$. Bên trái góc đó, đường cong dốc, và bên phải, nó là đường thẳng $\omega - 1$.
+Hệ thức đúng với mọi ma trận được sắp thứ tự nhất quán có các trị riêng Jacobi thực, và Young đã chứng minh nó ở mức tổng quát này trong luận án năm 1950 của ông [@young1954]. @fig:itm-sor-omega cho thấy $\rho(G_\omega)$ với $h = 1/16$. Đường cong có một góc nhọn tại $\omega_{\mathrm{opt}} \approx 1.67$.
 
 ::: figure fig:itm-sor-omega {fig=c1-itm-sor-omega width=0.8}
 Bán kính phổ của SOR theo $\omega$ với bài toán mẫu khi $h = 1/16$. Đường cong là công thức Young từ @prop:itm-optimal-omega, và các chấm là các trị riêng lớn nhất của $G_\omega$ được tính bằng numpy với $m = 15$. Tại $\omega = 1$ (Gauss-Seidel), bán kính là $\cos^{2}(\pi/16) \approx 0.96$; tại $\omega_{\mathrm{opt}} \approx 1.67$ (nét đứt), nó khoảng $0.67$.
@@ -107,7 +107,7 @@ Vì đường cong dốc ở bên trái, đoán $\omega$ hơi lớn quá thì t�
 
 Với $h$ nhỏ, $\sin \pi h \approx \pi h$, và
 $$ \rho(G_{\omega_{\mathrm{opt}}}) \approx 1 - 2\pi h . $$
-Khoảng cách $1 - \rho$ có bậc $h$ với SOR và bậc $h^{2}$ với Gauss-Seidel. @fig:itm-spectral-radius cho thấy ba khoảng cách trên các thang logarit. Đường của SOR có hệ số góc 1, còn hai đường kia có hệ số góc 2. Với $h = 1/1{,}000$, một bước SOR tối ưu có giá trị bằng khoảng $2/(\pi h) \approx 640$ bước Gauss-Seidel.
+Khoảng cách $1 - \rho$ có bậc $h$ với SOR và bậc $h^{2}$ với Gauss-Seidel. @fig:itm-spectral-radius cho thấy ba khoảng cách trên các thang logarit. Với $h = 1/1{,}000$, một bước SOR tối ưu có giá trị bằng khoảng $2/(\pi h) \approx 640$ bước Gauss-Seidel.
 
 ::: figure fig:itm-spectral-radius {fig=c1-itm-spectral-radius width=0.8}
 Khoảng cách $1 - \rho$ theo $h$ trên các thang logarit với Jacobi ($1 - \cos \pi h$), Gauss-Seidel ($1 - \cos^{2} \pi h$) và SOR với $\omega_{\mathrm{opt}}$ ($1 - \rho \approx 2\pi h$). Các điểm là các trị riêng được tính với $m = 3$, 7 và 15. Các hệ số góc là 2, 2 và 1, nên số bước tăng như $h^{-2}$ với hai phương pháp đầu và như $h^{-1}$ với SOR.
