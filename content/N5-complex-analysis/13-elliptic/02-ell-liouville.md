@@ -2,7 +2,7 @@
 title: Liouville's theorems
 ---
 
-Liouville found the first general facts about elliptic functions in 1847. They all come from two tools of the earlier chapters: Liouville's theorem for entire functions, and the residue theorem on the boundary of a fundamental parallelogram. Throughout, $\Lambda$ is a lattice with basis $(\omega_1, \omega_2)$, and $P_a$ is the fundamental parallelogram of @def:ell-fundamental-parallelogram.
+The theorems of this section all come from two tools of the earlier chapters: Liouville's theorem for entire functions, and the residue theorem on the boundary of a fundamental parallelogram. Throughout, $\Lambda$ is a lattice with basis $(\omega_1, \omega_2)$, and $P_a$ is the fundamental parallelogram of @def:ell-fundamental-parallelogram.
 
 ## No poles, no change
 
@@ -21,8 +21,6 @@ If two elliptic functions for $\Lambda$ have the same poles with the same princi
 ::: proof
 Their difference is elliptic, and at each pole the principal parts cancel, so the difference has removable singularities only (@thm:laur-riemann-removable). By @thm:ell-liouville-constant it is constant.
 :::
-
-So an elliptic function is fixed, up to an additive constant, by its poles and their principal parts. The next theorems say which poles are possible.
 
 ## The residues add up to zero
 
@@ -64,7 +62,7 @@ The sum in @thm:ell-residue-sum does not depend on $a$. Each pole in $P_a$ is co
 The **order of an elliptic function** $f$ is the number of its poles in a fundamental parallelogram $P_a$, each counted with its order (@def:laur-order).
 :::
 
-The order does not depend on $a$, by the same argument as for the residues. A constant has order $0$, and by @thm:ell-liouville-constant it is the only kind of elliptic function with order $0$. By @cor:ell-no-order-one there is no elliptic function of order $1$. So a nonconstant elliptic function has order at least $2$. @sec:ell-weierstrass-p constructs one of order $2$.
+The order does not depend on $a$, by the same argument as for the residues. A constant has order $0$, and by @thm:ell-liouville-constant it is the only kind of elliptic function with order $0$. By @cor:ell-no-order-one there is no elliptic function of order $1$. So a nonconstant elliptic function has order at least $2$.
 
 ::: theorem thm:ell-zeros-poles (Liouville's third theorem)
 Let $f$ be a nonconstant elliptic function of order $n$, and $c \in \mathbb{C}$. Then the equation $f(z) = c$ has exactly $n$ solutions in $P_a$, each counted with its multiplicity.
@@ -76,11 +74,7 @@ $$ \frac{1}{2\pi i} \int_{\partial P_a} \frac{g'(z)}{g(z)} \, dz = Z - N , $$
 where $Z$ is the number of zeros and $N = n$ the number of poles in $P_a$, counted with multiplicity. The integral is $0$ by @lem:ell-opposite-sides, so $Z = n$.
 :::
 
-So an elliptic function of order $n$ maps the torus onto the sphere $\mathbb{C} \cup \{ \infty \}$, and it takes each value exactly $n$ times. For $c = \infty$ this is the definition of the order.
-
 ## Abel's relation
-
-The positions of the zeros and the poles are not free.
 
 ::: theorem thm:ell-abel (Abel's relation)
 Let $f$ be a nonconstant elliptic function. Let $a_1, \dots, a_n$ be its zeros and $b_1, \dots, b_n$ its poles in $P_a$, each listed as often as its multiplicity, with none on $\partial P_a$. Then
@@ -94,8 +88,6 @@ The factor $z$ is not periodic, so the sides no longer cancel. On the bottom sid
 $$ -\omega_2 \int_a^{a + \omega_1} \frac{f'(z)}{f(z)} \, dz . $$
 Along the segment from $a$ to $a + \omega_1$, the integral of $f'/f$ is the change of a continuous logarithm of $f$. The values $f(a)$ and $f(a + \omega_1)$ agree, so the change is $2\pi i k$ for an integer $k$. The left and the right side give $2\pi i l \, \omega_1$ for an integer $l$ in the same way. Dividing by $2\pi i$, the sum $\sum a_j - \sum b_j$ is $l \omega_1 - k \omega_2 \in \Lambda$.
 :::
-
-The converse holds too: if points $a_j$ and $b_j$ satisfy @eq:ell-abel and no $a_j$ is congruent to a $b_k$, then an elliptic function with exactly these zeros and poles exists. The proof needs the Weierstrass $\sigma$-function, an entire function with a simple zero at each lattice point, built as in Chapter 11; we do not give it.
 
 ::: example ex:ell-order-two (Order two)
 Let $f$ have order $2$ with two simple poles $b_1, b_2$ in $P_a$. By @thm:ell-residue-sum their residues are $r$ and $-r$. By @thm:ell-zeros-poles, for each $c$ the equation $f = c$ has two solutions $z_1, z_2$, and by @thm:ell-abel $z_1 + z_2 \equiv b_1 + b_2$. So the solutions come in pairs $z$ and $b_1 + b_2 - z$, and $f(b_1 + b_2 - z) = f(z)$ for all $z$.

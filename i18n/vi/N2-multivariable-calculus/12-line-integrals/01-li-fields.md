@@ -1,7 +1,7 @@
 ---
 title: Trường vectơ và đường dòng
 source: content/N2-multivariable-calculus/12-line-integrals/01-li-fields.md
-source_hash: "73ba0ab1"
+source_hash: "f0c035ef"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,8 +18,6 @@ Cho $U$ là một tập mở của $\mathbb{R}^n$. Một **trường vectơ** tr
 :::
 
 Ta vẽ một trường vectơ bằng các mũi tên của nó: tại một điểm $\mathbf{p}$ ta vẽ vectơ $\mathbf{F}(\mathbf{p})$ với gốc tại $\mathbf{p}$. Các mũi tên của một trường thực tế thường quá dài so với hình vẽ, nên ta vẽ $c \, \mathbf{F}(\mathbf{p})$ với một hệ số cố định $c > 0$ cho cả hình. Trong mặt phẳng ta viết $\mathbf{F} = (P, Q)$, với hai hàm $P, Q \colon U \to \mathbb{R}$, và trong không gian $\mathbf{F} = (P, Q, R)$.
-
-Một trường vectơ và một ánh xạ $U \to \mathbb{R}^n$ là cùng một thứ. Cách gọi cho thấy ta nghĩ về ánh xạ như thế nào: một ánh xạ biến một điểm thành một điểm, còn một trường vectơ gắn một mũi tên vào mỗi điểm.
 
 ::: example ex:li-gallery (Bốn trường của mặt phẳng)
 @fig:li-gallery cho thấy bốn trường trên $\mathbb{R}^2$.
@@ -41,8 +39,6 @@ Một khối lượng $M$ tại gốc tọa độ của không gian hút một k
 $$ \mathbf{F}(\mathbf{x}) = -\frac{G M m}{\lVert \mathbf{x} \rVert^3} \, \mathbf{x} , $$ {#eq:li-gravity}
 trong đó $G$ là hằng số hấp dẫn. Đây là một trường vectơ thuộc lớp $C^1$ trên tập mở $\mathbb{R}^3 \setminus \{ \mathbf{0} \}$. Các mũi tên của nó chỉ về gốc tọa độ, và độ dài $GMm / \lVert \mathbf{x} \rVert^2$ của chúng giảm theo bình phương khoảng cách. Một trường có dạng $\mathbf{F}(\mathbf{x}) = g(\lVert \mathbf{x} \rVert) \, \mathbf{x} / \lVert \mathbf{x} \rVert$ là một trường xuyên tâm. Ở đây $g(r) = -GMm/r^2$.
 :::
-
-Không phải mọi quy tắc cho ra các vectơ đều là một trường vectơ theo nghĩa của @def:vector-field. Tiếp tuyến đơn vị của đường tròn đơn vị cho một vectơ tại mỗi điểm của đường tròn, nhưng đường tròn không phải là một tập mở, và quy tắc này không nói gì về các điểm khác của mặt phẳng. Trường quay mở rộng nó: trên đường tròn, $(-y, x)$ là tiếp tuyến đơn vị.
 
 ## Đường dòng
 
@@ -68,7 +64,7 @@ Với $\mathbf{F} = (x, -y)$, hệ là $x' = x$, $y' = -y$, với các nghiệm 
 Các đường dòng của hai trường, với các mũi tên của trường màu xám. (a) Với trường quay, các đường dòng là các đường tròn, được đi ngược chiều kim đồng hồ. (b) Với trường $(x, -y)$, chúng là các phần của các hypebol $xy = c$ và bốn nửa trục. Các đầu mũi tên chỉ hướng chuyển động. Tại gốc tọa độ cả hai trường bằng 0, và đường dòng đi qua đó đứng yên tại đó.
 :::
 
-Các đường dòng của một trường gradient $\nabla f$ là các đường dốc lên nhất của $f$. Dọc theo một đường như vậy, $(f \circ \boldsymbol{\gamma})'(t) = \nabla f(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t) = \lVert \nabla f(\boldsymbol{\gamma}(t)) \rVert^2 \ge 0$ theo quy tắc dây chuyền, nên $f$ tăng dọc theo đường dòng. Nước mưa chảy xuống một ngọn đồi dọc theo các đường dòng của $-\nabla h$, trong đó $h$ là độ cao.
+Các đường dòng của một trường gradient $\nabla f$ là các đường dốc lên nhất của $f$. Dọc theo một đường như vậy, $(f \circ \boldsymbol{\gamma})'(t) = \nabla f(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t) = \lVert \nabla f(\boldsymbol{\gamma}(t)) \rVert^2 \ge 0$ theo quy tắc dây chuyền, nên $f$ tăng dọc theo đường dòng.
 
 ::: remark rem:li-flow-existence (Các đường dòng có tồn tại không?)
 Với một trường thuộc lớp $C^1$, có một đường dòng đi qua mỗi điểm, và hai đường dòng đi qua cùng một điểm tại cùng một thời điểm thì trùng nhau. Đây là định lý Picard và Lindelöf về phương trình vi phân, nằm ngoài phạm vi chương này. Ta không dùng nó: trong chương này các đường dòng giúp ta hình dung một trường, và trong mỗi ví dụ ta tìm chúng bằng một công thức.

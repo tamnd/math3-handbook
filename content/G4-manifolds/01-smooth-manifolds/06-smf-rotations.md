@@ -26,8 +26,6 @@ The trace gives $\cos\theta$, and so $\theta \in [0, \pi]$. From @eq:smf-rodrigu
 
 ## The ball of radius $\pi$
 
-The lemma suggests a picture. Send the rotation $R(\mathbf{n}, \theta)$ to the vector $\theta\mathbf{n}$, of length $\theta \le \pi$. Each rotation of angle less than $\pi$ gets one point of the open ball of radius $\pi$, and each rotation of angle $\pi$ gets two opposite points of its boundary sphere.
-
 ::: proposition prop:smf-so3-ball (The rotation group as a ball)
 Let $\bar B$ be the closed ball of radius $\pi$ in $\mathbb{R}^3$, and define $F \colon \bar B \to SO(3)$ by $F(\mathbf{v}) = R(\mathbf{v}/\lVert \mathbf{v} \rVert, \lVert \mathbf{v} \rVert)$ and $F(\mathbf{0}) = I$.
 
@@ -46,13 +44,11 @@ The two coefficients extend to continuous functions at $\mathbf{v} = \mathbf{0}$
 3. Let $G(\mathbf{v}) = \big( \sin(\lVert \mathbf{v} \rVert/2) \, \mathbf{v}/\lVert \mathbf{v} \rVert, \ \cos(\lVert \mathbf{v} \rVert/2) \big)$, with $G(\mathbf{0}) = (0, 0, 0, 1)$. It is a homeomorphism of $\bar B$ onto the closed upper hemisphere $\{ \mathbf{x} \in S^3 : x^4 \ge 0 \}$, with the inverse $\mathbf{x} \mapsto 2\arccos(x^4) \, (x^1, x^2, x^3)/\lVert (x^1, x^2, x^3) \rVert$, and $(0, 0, 0, 1) \mapsto \mathbf{0}$. For $\lVert \mathbf{v} \rVert = \pi$ it gives $G(-\mathbf{v}) = -G(\mathbf{v})$, a point of the equator $x^4 = 0$. Each line through $0$ in $\mathbb{R}^4$ meets the closed upper hemisphere in one point, or in two opposite points of the equator. So $\mathbb{R}P^3$ is the closed upper hemisphere with opposite points of the equator glued, as for $\mathbb{R}P^2$ in @sec:smf-four-examples. Through $G$, this is $\bar B/{\sim}$.
 :::
 
-@fig:smf-so3-ball shows the picture. Near a rotation of angle less than $\pi$, the open ball is a good chart. Near a rotation of angle $\pi$, a small neighbourhood is two half-balls at opposite ends of a diameter, glued along their flat faces through the centre of the ball. So the picture is not a chart there, and we need other charts.
+@fig:smf-so3-ball shows this ball. Near a rotation of angle less than $\pi$, the open ball is a good chart. Near a rotation of angle $\pi$, a small neighbourhood is two half-balls at opposite ends of a diameter, glued along their flat faces through the centre of the ball. So the picture is not a chart there, and we need other charts.
 
 ::: figure fig:smf-so3-ball {fig=g4-smf-so3-ball width=0.55}
 The rotation group as the closed ball of radius $\pi$. The centre is the identity $I$. The point $R_1$ is the rotation by $\pi/2$ about the vertical axis, and $R_2$ is the rotation by $2\pi/3$ about an axis toward the reader. The two ends of the dashed diameter are one rotation $R_3$, the rotation by $\pi$ about the first coordinate axis.
 :::
-
-The ball shows a fact that is hard to see from the matrices. Start at $I$ and move out along a diameter to the boundary. You arrive at the opposite end and move back to $I$. This loop of rotations, the turns about one axis by angles from $0$ to $2\pi$, cannot be shrunk to $I$ in $SO(3)$, while the same loop run twice can. This is the reason for the "belt trick" of physics, and Chapter 12 proves it by lifting loops through the double cover $S^3 \to SO(3)$.
 
 ## The Cayley charts
 
@@ -92,8 +88,6 @@ Let $A \in SO(3)$. If its angle is less than $\pi$, then $A \in V_I$. Otherwise 
 $$ \operatorname{tr}(B^{\mathsf T} A) = \operatorname{tr}\big( 4 (\mathbf{e}_i \cdot \mathbf{n}) \, \mathbf{e}_i\mathbf{n}^{\mathsf T} - 2\mathbf{e}_i\mathbf{e}_i^{\mathsf T} - 2\mathbf{n}\mathbf{n}^{\mathsf T} + I \big) = 4(n^i)^2 - 1 > -1 , $$
 so $B^{\mathsf T} A$ has an angle less than $\pi$, and $A \in V_B$.
 :::
-
-Chapter 3 shows more: $SO(3)$ is a submanifold of $\mathbb{R}^9$, and this structure is the one of the theorem. Chapter 12 makes $SO(3)$ the first example of a Lie group.
 
 ## Computing with rotations
 

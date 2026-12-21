@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/P3-probability-theory/13-brownian-motion/notes.md
-source_hash: "6e36c3b9"
+source_hash: "d0fe3a37"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Louis Bachelier mô hình hóa giá trên sở giao dịch Paris bằng một gi
 
 ## Đi tiếp từ đây
 
-P4 dựng chuyển động Brown trong trường hợp tổng quát, chứng minh tính Markov mạnh, nguyên lý phản xạ cho chính chuyển động Brown, luật Blumenthal và định lý Donsker, và nghiên cứu các quá trình Lévy và các quá trình khuếch tán. Giải tích ngẫu nhiên xây dựng tích phân Itô dựa trên @thm:brown-quadratic-variation. P7 dùng cầu Brown cho kiểm định Kolmogorov-Smirnov, P8 nghiên cứu cận trên đúng của các quá trình Gauss, và N16 nghiên cứu phép dịch trên độ đo Wiener.
+P4 dựng chuyển động Brown trong trường hợp tổng quát, chứng minh tính Markov mạnh, nguyên lý phản xạ cho chính chuyển động Brown, luật Blumenthal và định lý Donsker, và giới thiệu bước đầu các quá trình Lévy. P6 xây dựng tích phân Itô dựa trên @thm:brown-quadratic-variation và nghiên cứu các quá trình khuếch tán. P7 dùng cầu Brown cho kiểm định Kolmogorov-Smirnov, P8 nghiên cứu cận trên đúng của các quá trình Gauss, và N16 nghiên cứu phép dịch trên độ đo Wiener.
 
 ## Sách khác
 

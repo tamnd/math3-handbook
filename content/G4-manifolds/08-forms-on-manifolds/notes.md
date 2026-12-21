@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Grassmann built the algebra of extensive quantities in 1844, with a product of lines and planes that changes sign when the factors are swapped [@grassmann1844]. His book was hard to read, and few mathematicians followed it for decades. The alternating tensors and the wedge product of @sec:dfm-alternating are his products in modern form.
+Grassmann built the algebra of extensive quantities in 1844, with a product of lines and planes that changes sign when the factors are swapped [@grassmann1844]. The alternating tensors and the wedge product of @sec:dfm-alternating are his products in modern form.
 
 Multiple integrals led to forms by another road. In a change of variables, the element $dx \, dy$ changes by the Jacobian determinant, with its sign, as in @eq:dfm-top-change. Poincaré studied the double integrals of functions of two complex variables in 1887, with the conditions under which such an integral depends only on its boundary [@poincare1887]. These conditions are the first cases of the statement that closed forms are exact on a ball.
 

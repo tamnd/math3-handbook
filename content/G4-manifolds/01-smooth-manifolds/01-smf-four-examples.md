@@ -2,7 +2,7 @@
 title: Four spaces to start
 ---
 
-Before the definitions, we look at the four test spaces of @fig:smf-opening one at a time. For each one we ask two questions. Where does the space live? And how do we give a point of it a set of coordinates?
+Before the definitions, we look at the four test spaces of @fig:smf-opening one at a time. For each one we ask where it lives and how we give its points coordinates.
 
 ## The sphere
 
@@ -18,7 +18,7 @@ The torus of revolution with the radii $a > b > 0$ is the image of
 $$ \mathbf{x}(u, v) = \big( (a + b\cos v)\cos u, \ (a + b\cos v)\sin u, \ b\sin v \big) . $$ {#eq:smf-torus}
 The angle $u$ goes around the axis of revolution, and $v$ goes around the tube. A point of the torus has many pairs of angles: $(u, v)$, $(u + 2\pi, v)$, $(u, v + 2\pi)$ and so on. To get one pair, we choose an interval of length $2\pi$ for each angle. If we take $u \in (0, 2\pi)$ and $v \in (0, 2\pi)$, we lose the circle $u = 0$ and the circle $v = 0$. Four choices of the open intervals, $(0, 2\pi)$ or $(-\pi, \pi)$ for each angle, give four coordinate maps that together cover the torus (@fig:smf-torus-charts).
 
-The torus has a second description: as the product $S^1 \times S^1$ of two circles. A point of $S^1 \times S^1$ is a pair $(e^{iu}, e^{iv})$ of unit complex numbers, and the map $(e^{iu}, e^{iv}) \mapsto \mathbf{x}(u, v)$ is a homeomorphism onto the torus of revolution. This second description does not use $\mathbb{R}^3$ at all. It lives in $\mathbb{C}^2 = \mathbb{R}^4$, and the numbers $a$ and $b$ play no part.
+The torus has a second description: as the product $S^1 \times S^1$ of two circles. A point of $S^1 \times S^1$ is a pair $(e^{iu}, e^{iv})$ of unit complex numbers, and the map $(e^{iu}, e^{iv}) \mapsto \mathbf{x}(u, v)$ is a homeomorphism onto the torus of revolution.
 
 ## The projective plane
 
@@ -38,7 +38,7 @@ Three good numbers come from geometry. Each rotation other than $I$ turns space 
 
 In each case we found coordinate maps that cover the space, and each map is one to one from a piece of the space onto an open set of $\mathbb{R}^2$ or $\mathbb{R}^3$. Where two maps overlap, a point has two sets of coordinates, and the change from one set to the other is a map between open sets of $\mathbb{R}^n$. On the sphere and the torus, these changes are smooth, as N2 can check. On $\mathbb{R}P^2$ the change from $(x/z, y/z)$ to $(y/x, z/x)$ is $(s, t) \mapsto (t/s, 1/s)$ on $s \ne 0$, also smooth.
 
-The idea of this chapter is to make these smooth changes of coordinates the definition. A smooth manifold is a space with a family of coordinate maps whose changes are smooth. It need not sit in any $\mathbb{R}^N$. This matters for $\mathbb{R}P^2$ and $SO(3)$, and later for spaces that come from physics and from group theory. G3 worked with surfaces in $\mathbb{R}^3$, where the space around the surface did much of the work. From now on, the charts do all of it.
+The idea of this chapter is to make these smooth changes of coordinates the definition. A smooth manifold is a space with a family of coordinate maps whose changes are smooth. It need not sit in any $\mathbb{R}^N$. This matters for $\mathbb{R}P^2$ and $SO(3)$.
 
 ::: check chk:smf-four-examples
 1. Find the coordinates $(x/z, y/z)$ of the line through $(2, -4, 2)$, and its coordinates $(y/x, z/x)$.

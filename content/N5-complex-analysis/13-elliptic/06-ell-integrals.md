@@ -2,7 +2,7 @@
 title: Elliptic integrals and the AGM
 ---
 
-Historically the inverse problem came first. Elliptic integrals appeared in the length of an ellipse and in the motion of a pendulum, and elliptic functions were found as their inverses. This section shows how $\wp$ inverts an elliptic integral, and how the arithmetic-geometric mean of Gauss computes the periods.
+This section shows how $\wp$ inverts an elliptic integral, and how the arithmetic-geometric mean of Gauss computes the periods.
 
 ## Inverting an integral
 
@@ -12,11 +12,11 @@ An **elliptic integral** is an integral $\int R(t, \sqrt{p(t)}) \, dt$, where $R
 
 The integral $K$ of @eq:conf-k is one example, with $p(t) = (1 - t^2)(1 - k^2 t^2)$. With $t = \sin \varphi$ it becomes
 $$ K(k) = \int_0^{\pi/2} \frac{d\varphi}{\sqrt{1 - k^2 \sin^2 \varphi}} , \qquad E(k) = \int_0^{\pi/2} \sqrt{1 - k^2 \sin^2 \varphi} \, d\varphi , $$ {#eq:ell-legendre-k}
-the complete integrals of the first and second kind, in the notation of Legendre. The ellipse $x = a \sin \varphi$, $y = b \cos \varphi$ with $a \ge b$ and eccentricity $e = \sqrt{1 - b^2/a^2}$ has length $4 \int_0^{\pi/2} \sqrt{a^2 \cos^2 \varphi + b^2 \sin^2 \varphi} \, d\varphi = 4 a E(e)$. This was the first elliptic integral, and it gave the name.
+the complete integrals of the first and second kind, in the notation of Legendre. The ellipse $x = a \sin \varphi$, $y = b \cos \varphi$ with $a \ge b$ and eccentricity $e = \sqrt{1 - b^2/a^2}$ has length $4 \int_0^{\pi/2} \sqrt{a^2 \cos^2 \varphi + b^2 \sin^2 \varphi} \, d\varphi = 4 a E(e)$.
 
 The function $\wp$ inverts the integral with $p(t) = 4t^3 - g_2 t - g_3$. Take a rectangular lattice with $\omega_1 > 0$ and $\omega_2 \in i \mathbb{R}$. As @fig:ell-wp-real shows, $\wp$ is real on $(0, \frac{\omega_1}{2}]$ and falls from $+\infty$ to $e_1$, so $\wp' < 0$ there. By @eq:ell-differential-equation, $\wp' = -\sqrt{4 \wp^3 - g_2 \wp - g_3}$ on this interval. For $0 < z \le \frac{\omega_1}{2}$, the substitution $t = \wp(s)$ gives
 $$ z = \int_{\wp(z)}^{\infty} \frac{dt}{\sqrt{4t^3 - g_2 t - g_3}} , \qquad \frac{\omega_1}{2} = \int_{e_1}^{\infty} \frac{dt}{\sqrt{4t^3 - g_2 t - g_3}} . $$ {#eq:ell-inversion}
-So $z \mapsto \wp(z)$ is the inverse function of the integral, and the half period is a complete elliptic integral. Abel and Jacobi studied the inverse functions in this way, and they saw that the inverse functions are simpler than the integrals [@abel1827b; @jacobi1829].
+So $z \mapsto \wp(z)$ is the inverse function of the integral, and the half period is a complete elliptic integral.
 
 ## The pendulum
 
@@ -33,8 +33,6 @@ The period $T$ of a pendulum that swings to the angle $\theta_0$, divided by the
 :::
 
 ## The arithmetic-geometric mean
-
-Gauss found a fast way to compute these integrals.
 
 ::: definition def:ell-agm (Arithmetic-geometric mean)
 For $a \ge b > 0$ let $a_0 = a$, $b_0 = b$ and
@@ -69,7 +67,7 @@ By induction $J(a, b) = J(a_n, b_n)$ for all $n$. Since $b_n \le a_n$, the integ
 
 With $a = 1$ and $b = k' = \sqrt{1 - k^2}$, the first integral in @eq:ell-agm-period is $K(k)$ of @eq:ell-legendre-k, since $\cos^2 \varphi + k'^2 \sin^2 \varphi = 1 - k^2 \sin^2 \varphi$. So
 $$ K(k) = \frac{\pi}{2 M(1, \sqrt{1 - k^2})} . $$ {#eq:ell-k-agm}
-This is the value that @alg:conf-schwarz-christoffel uses as a check. For the lemniscate constant $\varpi$ of @exr:conf-lemniscate, $\varpi = \sqrt2 \, K(\frac{1}{\sqrt 2}) = \pi / M(\sqrt 2, 1)$. Gauss found this relation numerically on 30 May 1799, and he wrote in his diary that it opens a new field of analysis [@cox1984].
+This is the value that @alg:conf-schwarz-christoffel uses as a check. For the lemniscate constant $\varpi$ of @exr:conf-lemniscate, $\varpi = \sqrt2 \, K(\frac{1}{\sqrt 2}) = \pi / M(\sqrt 2, 1)$.
 
 The theorem also gives the periods of $\wp$. In @eq:ell-inversion substitute $t = e_1 + s^2$. With @eq:ell-roots, $4t^3 - g_2 t - g_3 = 4 s^2 (s^2 + e_1 - e_2)(s^2 + e_1 - e_3)$, and so
 $$ \frac{\omega_1}{2} = \int_0^\infty \frac{ds}{\sqrt{(s^2 + e_1 - e_2)(s^2 + e_1 - e_3)}} = \frac{\pi}{2 M(\sqrt{e_1 - e_3}, \sqrt{e_1 - e_2})} . $$ {#eq:ell-half-period}
@@ -86,7 +84,7 @@ The lattice sum @eq:ell-wp converges slowly, but with an error bound. @eq:ell-wp
 4. return the two sums and the two bounds
 :::
 
-The error is of order $n^{-2}$, so each extra digit costs ten times the work. The program below follows the algorithm.
+The error is of order $n^{-2}$, so each extra digit costs ten times the work.
 
 ```go file=examples/N5/elliptic/elliptic.go region=wp
 // Wp returns the values of the Weierstrass function and of its derivative at

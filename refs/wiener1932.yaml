@@ -9,4 +9,4 @@ year: 1932
 pages: 1-100
 doi: 10.2307/1968102
 open: false
-note: Proves the general Tauberian theorem for the line and the lemma that the reciprocal of a nowhere vanishing function with an absolutely convergent Fourier series has an absolutely convergent Fourier series.
+note: Proves that the reciprocal of an absolutely convergent Fourier series with no zero is again absolutely convergent, and the general Tauberian theorem for kernels whose Fourier transform has no zero. Deduces the prime number theorem from it.

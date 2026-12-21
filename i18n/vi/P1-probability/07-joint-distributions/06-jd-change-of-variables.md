@@ -1,16 +1,16 @@
 ---
 title: Hàm của hai biến và nghịch lý Bertrand
 source: content/P1-probability/07-joint-distributions/06-jd-change-of-variables.md
-source_hash: "272063b9"
+source_hash: "2a1161a8"
 translator: agent
 reviewed_by: ""
 ---
 
-Một mũi phi tiêu rơi tại điểm $(X, Y)$, trong đó $X$ và $Y$ độc lập và có phân phối chuẩn tắc, như trong @fig:jd-joint-density-surface. Nó rơi cách tâm bao xa? Khoảng cách $R = \sqrt{X^2 + Y^2}$ và góc $\Theta$ của điểm là hai biến ngẫu nhiên mới, là các hàm của cặp $(X, Y)$. Trong mục này ta tìm phân phối đồng thời của chúng. Với một biến, @thm:density-transform cho mật độ của $g(X)$ với $g$ đơn điệu, với thừa số $|h'|$ của hàm ngược $h$. Trong mặt phẳng, thừa số này là một định thức. Sau đó ta quay lại các dây cung của Bertrand.
+Một mũi phi tiêu rơi tại điểm $(X, Y)$, trong đó $X$ và $Y$ độc lập và có phân phối chuẩn tắc, như trong @fig:jd-joint-density-surface. Khoảng cách $R = \sqrt{X^2 + Y^2}$ và góc $\Theta$ của điểm là hai biến ngẫu nhiên mới, là các hàm của cặp $(X, Y)$. Trong mục này ta tìm phân phối đồng thời của chúng. Với một biến, @thm:density-transform cho mật độ của $g(X)$ với $g$ đơn điệu, với thừa số $|h'|$ của hàm ngược $h$. Trong mặt phẳng, thừa số này là một định thức. Sau đó ta quay lại các dây cung của Bertrand.
 
 ## Đổi biến trong mặt phẳng {#sec:jd-plane-link link=N2}
 
-Phần này dùng phép đổi biến trong tích phân bội hai từ N2, Chương 11. Ta phát biểu công thức, giải thích nó cho các ánh xạ tuyến tính và tọa độ cực, và chỉ đến N2 cho chứng minh. Không có phần nào sau đó trong P1 phụ thuộc vào phần này.
+Phần này dùng phép đổi biến trong tích phân bội hai từ N2, Chương 11. Không có phần nào sau đó trong P1 phụ thuộc vào phần này.
 
 Cho $D$ và $E$ là các tập mở của mặt phẳng, và cho $T : D \to E$ là một song ánh với ánh xạ ngược $S : E \to D$. Viết $S(u, v) = (x(u, v), y(u, v))$, và giả sử $T$ và $S$ có các đạo hàm riêng liên tục. Định thức Jacobi của $S$ là
 $$ J_S(u, v) = \frac{\partial x}{\partial u} \frac{\partial y}{\partial v} - \frac{\partial x}{\partial v} \frac{\partial y}{\partial u} . $$
@@ -60,7 +60,7 @@ Bây giờ ta quay lại các dây cung của @fig:jd-bertrand-chords. Lấy đ�
 2. Một khoảng cách trên một bán kính. Chọn một hướng có phân phối đều, và trên bán kính theo hướng này chọn một khoảng cách $d$ có phân phối đều trên $[0, 1]$; lấy dây cung vuông góc với bán kính tại điểm đó. Khi đó $\mathbb{P}(d < \frac12) = \frac12$.
 3. Một trung điểm. Chọn một điểm $M$ có phân phối đều trong hình tròn, và lấy dây cung có trung điểm $M$. Khoảng cách từ nó đến tâm là $|M|$, và $|M| < \frac12$ có nghĩa là $M$ nằm trong hình tròn bán kính $\frac12$. Xác suất là tỉ số các diện tích, $\frac{\pi/4}{\pi} = \frac14$.
 
-Ba câu trả lời đều đúng, cho ba phép thử khác nhau. Gói `examples/P1/bertrand` vẽ các dây cung theo ba phương pháp. Đây là phương pháp thứ hai:
+Gói `examples/P1/bertrand` vẽ các dây cung theo ba phương pháp. Đây là phương pháp thứ hai:
 
 ```go file=examples/P1/bertrand/bertrand.go region=radius
 d := r.Float64() // the distance of the chord from the centre

@@ -2,7 +2,7 @@
 title: New bundles from old
 ---
 
-Linear algebra makes new vector spaces from old ones: sums, duals, tensor products and spaces of linear maps. Each of these operations works on bundles too, fibre by fibre. The recipe is always the same. We apply the operation to each fibre, and to the transition functions, and @thm:vbd-cocycle gives the smooth structure.
+Linear algebra makes new vector spaces from old ones: sums, duals, tensor products and spaces of linear maps. Each of these operations works on bundles too. We apply it to each fibre and to the transition functions, and @thm:vbd-cocycle gives the smooth structure.
 
 ## Subbundles
 
@@ -21,13 +21,13 @@ Let $E$ and $F$ be vector bundles over $M$ of ranks $k$ and $l$. Their **Whitney
 $$ \begin{pmatrix} g_{\alpha\beta} & 0 \\ 0 & h_{\alpha\beta} \end{pmatrix} . $$ {#eq:vbd-sum-transition}
 :::
 
-The block matrices satisfy @eq:vbd-cocycle since each block does, so @thm:vbd-cocycle applies. We can always use one cover for both bundles: take the intersections $U_\alpha \cap V_\beta$ of the two covers. The trivializations $\Phi_\alpha \oplus \Psi_\alpha$ identify $E_p \oplus F_p$ with $\mathbb{R}^k \times \mathbb{R}^l$, and their transition functions are @eq:vbd-sum-transition. The name recalls Whitney, who began the study of sphere bundles in 1935.
+The block matrices satisfy @eq:vbd-cocycle since each block does, so @thm:vbd-cocycle applies. We can always use one cover for both bundles: take the intersections $U_\alpha \cap V_\beta$ of the two covers. The trivializations $\Phi_\alpha \oplus \Psi_\alpha$ identify $E_p \oplus F_p$ with $\mathbb{R}^k \times \mathbb{R}^l$, and their transition functions are @eq:vbd-sum-transition.
 
 ::: example ex:vbd-sum-tangent-normal (Tangent plus normal)
 Let $\nu$ be the line subbundle $\{ (p, cp) : p \in S^2, c \in \mathbb{R} \}$ of $S^2 \times \mathbb{R}^3$. Each fibre $\mathbb{R}^3$ is the orthogonal sum $T_pS^2 \oplus \mathbb{R}p$. So $S^2 \times \mathbb{R}^3$ is the Whitney sum of $TS^2$ and $\nu$. The line bundle $\nu$ is trivial, with the global frame $p \mapsto (p, p)$.
 :::
 
-The surprise is the following result. A nontrivial bundle can become trivial when we add a trivial bundle to it.
+A nontrivial bundle can become trivial when we add a trivial bundle to it.
 
 ::: proposition prop:vbd-ts2-sum (The tangent bundle of S^2 plus a line)
 The map
@@ -53,7 +53,7 @@ Let $E$ and $F$ have the transition functions $g_{\alpha\beta}$ and $h_{\alpha\b
 2. The tensor product $E \otimes F$ has the fibres $E_p \otimes F_p$, the [[tensor-product|tensor product]] of the fibres, and the transition functions $g_{\alpha\beta} \otimes h_{\alpha\beta}$, the Kronecker products.
 3. The bundle $\mathrm{Hom}(E, F)$ has the fibres $\mathrm{Hom}(E_p, F_p)$, and its transition functions send a $l \times k$ matrix $A$ to $h_{\alpha\beta} A g_{\alpha\beta}^{-1}$.
 
-Each of these families is a cocycle, since the operation respects products: $(g g')^{-1 \mathsf T} = g^{-1 \mathsf T} g'^{-1 \mathsf T}$, and $(g \otimes h)(g' \otimes h') = gg' \otimes hh'$. The cotangent bundle is the dual of the tangent bundle: $T^*M = (TM)^*$. With the transition functions @eq:tgt-change-components of $TM$, the rule $(g^{-1})^{\mathsf T}$ gives the change of the components of a covector. The usual isomorphism $V^* \otimes W \to \mathrm{Hom}(V, W)$, $\lambda \otimes w \mapsto \lambda(\cdot) w$, does not depend on a basis, so it gives an isomorphism $E^* \otimes F \cong \mathrm{Hom}(E, F)$. A section of $\mathrm{Hom}(E, F)$ is a bundle homomorphism $E \to F$ over the identity. Chapter 7 uses these constructions to build the tensor bundles of $M$.
+Each of these families is a cocycle, since the operation respects products: $(g g')^{-1 \mathsf T} = g^{-1 \mathsf T} g'^{-1 \mathsf T}$, and $(g \otimes h)(g' \otimes h') = gg' \otimes hh'$. The cotangent bundle is the dual of the tangent bundle: $T^*M = (TM)^*$. With the transition functions @eq:tgt-change-components of $TM$, the rule $(g^{-1})^{\mathsf T}$ gives the change of the components of a covector. The usual isomorphism $V^* \otimes W \to \mathrm{Hom}(V, W)$, $\lambda \otimes w \mapsto \lambda(\cdot) w$, does not depend on a basis, so it gives an isomorphism $E^* \otimes F \cong \mathrm{Hom}(E, F)$. A section of $\mathrm{Hom}(E, F)$ is a bundle homomorphism $E \to F$ over the identity.
 
 For line bundles, the transition functions are nonzero numbers, and they commute. Then $L \otimes L'$ has the transition functions $g_{\alpha\beta} h_{\alpha\beta}$, and $L^*$ has $1/g_{\alpha\beta}$. For the Möbius band, $g_{12} = \pm 1$, so $E_1 \otimes E_1$ has the transition function $1$ and is trivial (@exr:vbd-line-bundles).
 

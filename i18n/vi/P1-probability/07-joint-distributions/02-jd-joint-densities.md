@@ -1,12 +1,12 @@
 ---
 title: Hàm khối xác suất đồng thời, mật độ đồng thời và phân phối biên
 source: content/P1-probability/07-joint-distributions/02-jd-joint-densities.md
-source_hash: "191be46c"
+source_hash: "e6d1748b"
 translator: agent
 reviewed_by: ""
 ---
 
-Tung một đồng xu cân đối ba lần. Gọi $X$ là số mặt ngửa trong hai lần tung đầu và $Y$ là số mặt ngửa trong cả ba lần. Mỗi dãy trong 8 dãy có xác suất $\frac18$. Cặp $(X, Y)$ chỉ nhận sáu giá trị, và ta có thể liệt kê xác suất của mỗi giá trị trong một bảng. Với một biến, một danh sách các xác suất là một hàm khối xác suất. Với một cặp, nó là một bảng hai chiều.
+Tung một đồng xu cân đối ba lần. Gọi $X$ là số mặt ngửa trong hai lần tung đầu và $Y$ là số mặt ngửa trong cả ba lần. Mỗi dãy trong 8 dãy có xác suất $\frac18$. Cặp $(X, Y)$ chỉ nhận sáu giá trị, và ta có thể liệt kê xác suất của mỗi giá trị trong một bảng.
 
 ## Hàm khối xác suất đồng thời
 
@@ -18,7 +18,7 @@ $$ p_{X,Y}(x, y) = \mathbb{P}(X = x, \ Y = y) , \qquad (x, y) \in \mathbb{R}^2 .
 Cặp này rời rạc khi và chỉ khi $X$ và $Y$ rời rạc: nếu $X$ nhận giá trị trong $S_1$ và $Y$ trong $S_2$ thì $(X, Y)$ nhận giá trị trong tập đếm được $S_1 \times S_2$. Hàm khối xác suất đồng thời không âm, bằng 0 ngoài $S$, và các giá trị của nó có tổng bằng 1 theo tính cộng tính đếm được. Với một tập $B$ của mặt phẳng,
 $$ \mathbb{P}\big((X, Y) \in B\big) = \sum_{(x, y) \in B \cap S} p_{X,Y}(x, y) . $$
 
-Trong ví dụ đồng xu, $X = Y$ khi lần tung thứ ba ra mặt sấp, và $Y = X + 1$ khi nó ra mặt ngửa. Vậy $p_{X,Y}(x, x) = p_{X,Y}(x, x + 1) = \frac12 \, \mathbb{P}(X = x)$, lần lượt bằng $\frac18$, $\frac28$, $\frac18$ với $x = 0, 1, 2$. @fig:jd-joint-pmf-table vẽ bảng này. Tổng theo các hàng và theo các cột, ghi ở lề, là các xác suất của $X$ và của $Y$.
+Trong ví dụ đồng xu, $X = Y$ khi lần tung thứ ba ra mặt sấp, và $Y = X + 1$ khi nó ra mặt ngửa. Vậy $p_{X,Y}(x, x) = p_{X,Y}(x, x + 1) = \frac12 \, \mathbb{P}(X = x)$, lần lượt bằng $\frac18$, $\frac28$, $\frac18$ với $x = 0, 1, 2$. @fig:jd-joint-pmf-table vẽ bảng này.
 
 ::: figure fig:jd-joint-pmf-table {fig=p1-joint-pmf-table width=0.8}
 Hàm khối xác suất đồng thời của $X$, số mặt ngửa trong hai lần đầu của ba lần tung, và $Y$, số mặt ngửa trong cả ba lần, tính theo đơn vị $\frac18$. Tổng mỗi hàng là xác suất của $X$ (lề phải), tổng mỗi cột là xác suất của $Y$ (lề dưới). Các ô trống có xác suất 0.
@@ -29,8 +29,6 @@ Hàm khối xác suất đồng thời của $X$, số mặt ngửa trong hai l�
 ::: definition def:marginal (Phân phối biên)
 Cho $(X, Y)$ là một vectơ ngẫu nhiên. Phân phối của $X$ và phân phối của $Y$ là các **phân phối biên** của $(X, Y)$. Tương tự, các phân phối biên của $(X_1, \ldots, X_n)$ là các phân phối của các tọa độ $X_i$.
 :::
-
-Tên gọi này đến từ những bảng như bảng trong hình, nơi các phân phối của $X$ và $Y$ được ghi ở lề.
 
 ::: proposition prop:jd-marginal-pmf (Hàm khối xác suất biên)
 Cho $(X, Y)$ rời rạc với các giá trị trong $S_1 \times S_2$. Khi đó
@@ -44,7 +42,7 @@ Biến cố $\{X = x\}$ là hợp rời của đếm được các biến cố $
 ::: lean prop:jd-marginal-pmf
 :::
 
-Trong ví dụ đồng xu, $p_X = (\frac14, \frac12, \frac14)$ trên $\{0, 1, 2\}$ và $p_Y = (\frac18, \frac38, \frac38, \frac18)$ trên $\{0, 1, 2, 3\}$. Đây là các phân phối $\operatorname{Bin}(2, \frac12)$ và $\operatorname{Bin}(3, \frac12)$ của Chương 5, đúng như phải thế.
+Trong ví dụ đồng xu, $p_X = (\frac14, \frac12, \frac14)$ trên $\{0, 1, 2\}$ và $p_Y = (\frac18, \frac38, \frac38, \frac18)$ trên $\{0, 1, 2, 3\}$. Đây là các phân phối $\operatorname{Bin}(2, \frac12)$ và $\operatorname{Bin}(3, \frac12)$ của Chương 5.
 
 ## Mật độ đồng thời
 
@@ -77,8 +75,6 @@ Biến cố $\{X \le x\}$ là $\{(X, Y) \in B\}$ với nửa mặt phẳng $B = 
 $$ F_X(x) = \iint_B f = \int_{-\infty}^{x} \Big( \int_{-\infty}^{\infty} f(u, y) \, dy \Big) du = \int_{-\infty}^{x} f_X(u) \, du . $$
 Đây là định nghĩa của mật độ (@def:density). Chứng minh cho $Y$ tương tự, với tích phân theo $x$ ở bên trong.
 :::
-
-Mật độ biên gom thể tích dọc theo mỗi đường thẳng đứng.
 
 ::: example ex:jd-x-plus-y (Một mật độ trên hình vuông)
 Cho $(X, Y)$ có mật độ đồng thời $f(x, y) = x + y$ trên hình vuông đơn vị $[0, 1]^2$, và bằng 0 bên ngoài. Tổng thể tích là $\int_0^1 \int_0^1 (x + y) \, dy \, dx = \int_0^1 (x + \frac12) \, dx = 1$, nên $f$ là một mật độ. Tích phân bên trong chính là mật độ biên: $f_X(x) = x + \frac12$ trên $[0, 1]$, và do tính đối xứng, $f_Y(y) = y + \frac12$. Xác suất để $X + Y \le 1$ là thể tích trên tam giác nằm dưới đường thẳng $x + y = 1$:

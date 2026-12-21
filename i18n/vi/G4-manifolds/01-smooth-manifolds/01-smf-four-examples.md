@@ -1,12 +1,12 @@
 ---
 title: Bốn không gian để bắt đầu
 source: content/G4-manifolds/01-smooth-manifolds/01-smf-four-examples.md
-source_hash: "e687ceca"
+source_hash: "d8da339e"
 translator: agent
 reviewed_by: ""
 ---
 
-Trước khi đến các định nghĩa, ta xem lần lượt bốn không gian thử của @fig:smf-opening. Với mỗi không gian, ta đặt hai câu hỏi. Không gian đó nằm ở đâu? Và làm thế nào để gán cho một điểm của nó một bộ tọa độ?
+Trước khi đến các định nghĩa, ta xem lần lượt bốn không gian thử của @fig:smf-opening. Với mỗi không gian, ta hỏi nó nằm ở đâu và làm thế nào để gán tọa độ cho các điểm của nó.
 
 ## Mặt cầu
 
@@ -22,7 +22,7 @@ Mặt xuyến tròn xoay với các bán kính $a > b > 0$ là ảnh của
 $$ \mathbf{x}(u, v) = \big( (a + b\cos v)\cos u, \ (a + b\cos v)\sin u, \ b\sin v \big) . $$ {#eq:smf-torus}
 Góc $u$ chạy quanh trục tròn xoay, còn $v$ chạy quanh ống. Một điểm của mặt xuyến có nhiều cặp góc: $(u, v)$, $(u + 2\pi, v)$, $(u, v + 2\pi)$, v.v. Để có một cặp duy nhất, ta chọn cho mỗi góc một khoảng có độ dài $2\pi$. Nếu lấy $u \in (0, 2\pi)$ và $v \in (0, 2\pi)$, ta mất đường tròn $u = 0$ và đường tròn $v = 0$. Bốn cách chọn khoảng mở, $(0, 2\pi)$ hoặc $(-\pi, \pi)$ cho mỗi góc, cho bốn ánh xạ tọa độ cùng nhau phủ mặt xuyến (@fig:smf-torus-charts).
 
-Mặt xuyến còn có một mô tả thứ hai: tích $S^1 \times S^1$ của hai đường tròn. Một điểm của $S^1 \times S^1$ là một cặp $(e^{iu}, e^{iv})$ gồm hai số phức có môđun 1, và ánh xạ $(e^{iu}, e^{iv}) \mapsto \mathbf{x}(u, v)$ là một phép đồng phôi lên mặt xuyến tròn xoay. Mô tả thứ hai này hoàn toàn không dùng $\mathbb{R}^3$. Nó nằm trong $\mathbb{C}^2 = \mathbb{R}^4$, và các số $a$ và $b$ không đóng vai trò gì.
+Mặt xuyến còn có một mô tả thứ hai: tích $S^1 \times S^1$ của hai đường tròn. Một điểm của $S^1 \times S^1$ là một cặp $(e^{iu}, e^{iv})$ gồm hai số phức có môđun 1, và ánh xạ $(e^{iu}, e^{iv}) \mapsto \mathbf{x}(u, v)$ là một phép đồng phôi lên mặt xuyến tròn xoay.
 
 ## Mặt phẳng xạ ảnh
 
@@ -42,7 +42,7 @@ Ba số tốt đến từ hình học. Mỗi phép quay khác $I$ xoay không gi
 
 Trong mỗi trường hợp, ta tìm được các ánh xạ tọa độ phủ không gian, và mỗi ánh xạ là song ánh từ một mảnh của không gian lên một tập mở của $\mathbb{R}^2$ hoặc $\mathbb{R}^3$. Ở chỗ hai ánh xạ chồng lên nhau, một điểm có hai bộ tọa độ, và phép đổi từ bộ này sang bộ kia là một ánh xạ giữa các tập mở của $\mathbb{R}^n$. Trên mặt cầu và mặt xuyến, các phép đổi này trơn, như N2 có thể kiểm tra. Trên $\mathbb{R}P^2$, phép đổi từ $(x/z, y/z)$ sang $(y/x, z/x)$ là $(s, t) \mapsto (t/s, 1/s)$ trên $s \ne 0$, cũng trơn.
 
-Ý tưởng của chương này là lấy các phép đổi tọa độ trơn đó làm định nghĩa. Một đa tạp trơn là một không gian với một họ ánh xạ tọa độ có các phép đổi tọa độ trơn. Nó không cần nằm trong một $\mathbb{R}^N$ nào. Điều này quan trọng với $\mathbb{R}P^2$ và $SO(3)$, và về sau với các không gian đến từ vật lý và từ lý thuyết nhóm. Cuốn G3 làm việc với các mặt trong $\mathbb{R}^3$, nơi không gian bao quanh mặt làm phần lớn công việc. Từ nay trở đi, các bản đồ làm toàn bộ công việc đó.
+Ý tưởng của chương này là lấy các phép đổi tọa độ trơn đó làm định nghĩa. Một đa tạp trơn là một không gian với một họ ánh xạ tọa độ có các phép đổi tọa độ trơn. Nó không cần nằm trong một $\mathbb{R}^N$ nào. Điều này quan trọng với $\mathbb{R}P^2$ và $SO(3)$.
 
 ::: check chk:smf-four-examples
 1. Tìm tọa độ $(x/z, y/z)$ của đường thẳng qua $(2, -4, 2)$, và tọa độ $(y/x, z/x)$ của nó.

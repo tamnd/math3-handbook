@@ -39,7 +39,7 @@ The quotient of a nonnegative number by a positive one is nonnegative, and $\int
 
 The formulas of Section 1 hold with integrals in place of sums. The multiplication rule is $f_{X,Y}(x, y) = f_X(x) \, f_{Y \mid X}(y \mid x)$. Integrate it over $x$ to get the law of total probability for densities,
 $$ f_Y(y) = \int_{-\infty}^{\infty} f_{Y \mid X}(y \mid x) \, f_X(x) \, dx , $$
-and divide to get Bayes's rule, $f_{X \mid Y}(x \mid y) = f_{Y \mid X}(y \mid x) \, f_X(x) / f_Y(y)$ for $f_Y(y) > 0$. Once more, a model often gives $f_X$ and $f_{Y \mid X}$ first, and the multiplication rule builds the joint density.
+and divide to get Bayes's rule, $f_{X \mid Y}(x \mid y) = f_{Y \mid X}(y \mid x) \, f_X(x) / f_Y(y)$ for $f_Y(y) > 0$.
 
 ::: example ex:ce-density-examples (Conditional densities)
 1. The two buses: $f_X(x) = e^{-x}$ for $x > 0$ and $f_{Y \mid X}(y \mid x) = e^{-(y - x)}$ for $y > x$. In the other direction, $f_Y(y) = \int_0^y e^{-y} \, dx = y e^{-y}$ for $y > 0$, so $f_{X \mid Y}(x \mid y) = \frac{e^{-y}}{y e^{-y}} = \frac1y$ for $0 < x < y$. Given the second bus at the time $y$, the first one came at a uniform time in $(0, y)$.
@@ -51,7 +51,7 @@ Here is a non-example. Let $X$ be uniform on $(0, 1)$ and $Y = X$. All the mass 
 
 ## Mixed pairs and Bayes's rule
 
-The variable we condition on can be continuous while the other one is discrete, and the same rules hold with a sum on one side and an integral on the other. Here is a classic case. A coin has an unknown head probability $P$, and we model our ignorance by a uniform $P$ on $(0, 1)$. Given $P = p$, we toss the coin $n$ times, and the number of heads $K$ is binomial with $n$ trials and the probability $p$. Suppose all $n$ tosses show heads. By total probability,
+The variable we condition on can be continuous while the other one is discrete, and the same rules hold with a sum on one side and an integral on the other. A coin has an unknown head probability $P$, and we model our ignorance by a uniform $P$ on $(0, 1)$. Given $P = p$, we toss the coin $n$ times, and the number of heads $K$ is binomial with $n$ trials and the probability $p$. Suppose all $n$ tosses show heads. By total probability,
 $$ \mathbb{P}(K = n) = \int_0^1 p^n \, dp = \frac{1}{n + 1} , $$
 and by Bayes's rule the conditional density of $P$ given $K = n$ is $p^n \cdot 1 / \frac{1}{n+1} = (n + 1) p^n$ on $(0, 1)$. The next toss is a head with the conditional probability
 $$ \int_0^1 p \, (n + 1) p^n \, dp = \frac{n + 1}{n + 2} . $$

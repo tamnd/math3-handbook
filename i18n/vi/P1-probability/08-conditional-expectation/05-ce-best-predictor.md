@@ -1,14 +1,14 @@
 ---
 title: Dự đoán tốt nhất
 source: content/P1-probability/08-conditional-expectation/05-ce-best-predictor.md
-source_hash: "0bc8bdae"
+source_hash: "be0f0bc7"
 translator: agent
 reviewed_by: ""
 ---
 
 Bạn phải đoán một số $Y$ trước khi thấy nó, và bạn trả giá bằng bình phương sai số của mình. Nếu bạn không biết gì khác, dự đoán tốt nhất là hằng số $c = \mathbb{E}[Y]$: @exr:exp-best-constant đã cho thấy $\mathbb{E}[(Y - c)^2] = \operatorname{Var}(Y) + (\mathbb{E}[Y] - c)^2$, nhỏ nhất tại $c = \mathbb{E}[Y]$. Giờ giả sử bạn thấy $X$ trước và được phép để dự đoán của mình phụ thuộc vào nó. Khi đó dự đoán của bạn là $h(X)$ với một hàm $h$ do bạn chọn. Hàm nào làm chi phí trung bình $\mathbb{E}[(Y - h(X))^2]$ nhỏ nhất?
 
-Trong mỗi nhóm $\{X = x\}$, bài toán là bài toán cũ cho phân phối có điều kiện: hằng số tốt nhất là kỳ vọng có điều kiện $g(x) = \mathbb{E}[Y \mid X = x]$. Vậy hàm tốt nhất hẳn là $g$, và dự đoán tốt nhất là $\mathbb{E}[Y \mid X]$. Mục này chứng minh điều đó, rồi trình bày cùng sự kiện ấy như một hình vẽ của đại số tuyến tính.
+Trong mỗi nhóm $\{X = x\}$, bài toán là bài toán cũ cho phân phối có điều kiện: hằng số tốt nhất là kỳ vọng có điều kiện $g(x) = \mathbb{E}[Y \mid X = x]$. Vậy hàm tốt nhất hẳn là $g$, và dự đoán tốt nhất là $\mathbb{E}[Y \mid X]$. Mục này chứng minh điều đó và vẽ nó như một phép chiếu.
 
 ## Định lý
 
@@ -28,8 +28,6 @@ vì $\sum_y y \, p_{X,Y}(x, y) = g(x) \, p_X(x)$ và $\sum_y p_{X,Y}(x, y) = p_X
 
 ::: lean thm:best-predictor
 :::
-
-Số hạng ở giữa của chứng minh nói rằng sai số $Y - \mathbb{E}[Y \mid X]$ không tương quan với mọi hàm của $X$ có mômen bậc hai hữu hạn.
 
 ## Hình ảnh của một phép chiếu
 
@@ -64,7 +62,7 @@ Hàm hồi quy là một đường thẳng, và phương sai có điều kiện 
 Đường các kỳ vọng có điều kiện của một cặp chuẩn hai chiều với $\rho = 0.6$. 800 điểm, đường thẳng $y = 0.6x$ của các kỳ vọng có điều kiện (tô màu) và đường chéo $y = x$ (nét đứt). Tại $x = 1.5$, mật độ có điều kiện của $Y$ được vẽ nằm ngang: chuẩn với kỳ vọng $0.9$ và độ lệch chuẩn $0.8$.
 :::
 
-Hệ số góc $\rho$ có giá trị tuyệt đối nhỏ hơn 1. Một người cha cao hơn trung bình 2 độ lệch chuẩn thì tính trung bình có một người con trai chỉ cao hơn trung bình $2\rho$ độ lệch chuẩn. Galton thấy điều này năm 1886 ở chiều cao của cha mẹ và con cái, và ông gọi nó là sự hồi quy về trung bình [@galton1886]. Nó không cần một nguyên nhân sinh học nào: nó đúng với mọi cặp có $|\rho| < 1$ và độ phân tán bằng nhau, cả theo chiều ngược lại. Những người con trai cao nhất có những người cha mà tính trung bình thấp hơn họ.
+Hệ số góc $\rho$ có giá trị tuyệt đối nhỏ hơn 1. Một người cha cao hơn trung bình 2 độ lệch chuẩn thì tính trung bình có một người con trai chỉ cao hơn trung bình $2\rho$ độ lệch chuẩn. Galton gọi điều này là sự hồi quy về trung bình [@galton1886]. Nó không cần một nguyên nhân sinh học nào: nó đúng với mọi cặp có $|\rho| < 1$ và độ phân tán bằng nhau, cả theo chiều ngược lại. Những người con trai cao nhất có những người cha mà tính trung bình thấp hơn họ.
 
 ## Ví dụ mẫu: một phép đo có nhiễu
 

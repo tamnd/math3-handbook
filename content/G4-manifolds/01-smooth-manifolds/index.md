@@ -2,13 +2,13 @@
 title: Smooth manifolds
 ---
 
-The four spaces of @fig:smf-opening are the test spaces of this book. The sphere $S^2$ and the torus $T^2$ sit in $\mathbb{R}^3$, and we can see them. The other two are harder to see. The real projective plane $\mathbb{R}P^2$ is the set of lines through $0$ in $\mathbb{R}^3$, and the rotation group $SO(3)$ is the set of rotations of space. The figure draws $\mathbb{R}P^2$ as a disc whose opposite boundary points are one point, and $SO(3)$ as a ball whose opposite boundary points are one point. These pictures do not sit in $\mathbb{R}^3$ in a natural way. All four spaces have one thing in common: near each point, they look like a piece of the plane or of space, and we can do calculus there.
+The four spaces of @fig:smf-opening are the test spaces of this book. The sphere $S^2$ and the torus $T^2$ sit in $\mathbb{R}^3$, and we can see them. The other two are harder to see. The real projective plane $\mathbb{R}P^2$ is the set of lines through $0$ in $\mathbb{R}^3$, and the rotation group $SO(3)$ is the set of rotations of space. The figure draws $\mathbb{R}P^2$ as a disc and $SO(3)$ as a ball, each with its opposite boundary points glued. All four spaces have one thing in common: near each point, they look like a piece of the plane or of space, and we can do calculus there.
 
 ::: figure fig:smf-opening {fig=g4-smf-opening width=1.0}
 The four test spaces. (a) The sphere $S^2$. (b) The torus $T^2$. (c) The real projective plane: a disc whose boundary points $p$ and $-p$ are glued, as the matching arrows show. (d) The rotation group: the vector $t\mathbf{n}$ of the ball of radius $\pi$ is the rotation by the angle $t$ about the axis $\mathbf{n}$, and the boundary points $\pi\mathbf{n}$ and $-\pi\mathbf{n}$ are the same rotation.
 :::
 
-A chart is a map from a piece of a space to an open set of $\mathbb{R}^n$. G1 used charts to define a topological manifold. To do calculus, we need more: where two charts overlap, the change from one to the other must be smooth. A family of such charts is a smooth atlas, and a smooth manifold is a space with a smooth atlas. This chapter gives the definitions, checks them on the four test spaces, and builds many more examples: products, projective spaces, Grassmannians and manifolds with boundary. The next chapters do calculus on these spaces.
+A chart is a map from a piece of a space to an open set of $\mathbb{R}^n$. G1 used charts to define a topological manifold. To do calculus, we need more: where two charts overlap, the change from one to the other must be smooth. A family of such charts is a smooth atlas, and a smooth manifold is a space with a smooth atlas. This chapter gives the definitions, checks them on the four test spaces, and builds many more examples: products, projective spaces, Grassmannians and manifolds with boundary.
 
 ## Goals
 

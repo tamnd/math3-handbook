@@ -22,6 +22,6 @@ chapters:
   - 11-n-to-q
   - 12-lean-proofs
 source: content/F1-proofs/volume.yaml
-source_hash: "3622d078"
+source_hash: "6b7c84dc"
 translator: agent
 reviewed_by: ""

@@ -4,6 +4,6 @@ concepts: [conic-matrix, dandelin-sphere, degenerate-conic, quadric, ellipsoid, 
 figures: [g2-cnq-opening, g2-cnq-focus-directrix, g2-cnq-dandelin, g2-cnq-reflective, g2-cnq-normal-form, g2-cnq-quadrics, g2-cnq-rulings, g2-cnq-five-points, g2-cnq-pencil]
 sources: [dandelin1822, heath1896, sylvester1852, brannan2012, glaeser2016, bergerpansu1984, mathlib2026]
 source: content/G2-classical-geometry/06-conics-quadrics/chapter.yaml
-source_hash: "b9b093f3"
+source_hash: "0453e9c1"
 translator: agent
 reviewed_by: ""

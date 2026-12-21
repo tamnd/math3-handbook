@@ -1,7 +1,7 @@
 ---
 title: Hàm eliptic
 source: content/N5-complex-analysis/13-elliptic/index.md
-source_hash: "049366ec"
+source_hash: "005a3dfd"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Các hàm $\sin z$ và $e^{z}$ lặp lại chính mình theo một hướng: $e^
 Một dàn $\Lambda = \mathbb{Z} \omega_1 + \mathbb{Z} \omega_2$ với một hình bình hành cơ bản $P$ (tô bóng) và một số ảnh tịnh tiến của nó theo các điểm dàn. Một hàm eliptic nhận cùng một giá trị tại $z$ và tại mỗi điểm $z + \omega$, $\omega \in \Lambda$.
 :::
 
-Các hàm như vậy được gọi là hàm eliptic, vì lần đầu chúng xuất hiện như hàm ngược của các tích phân cho độ dài của một elip. Lý thuyết này nối ba lĩnh vực: giải tích phức, cho ra các hàm; đại số, cho ra phương trình bậc ba $y^2 = 4x^3 - g_2 x - g_3$ mà chúng thỏa mãn; và số học của các dàn, phân loại chúng. Cung của một con lắc, độ dài của một elip và luật nhóm trên một đường cong bậc ba đều xuất phát từ một hàm duy nhất, hàm Weierstrass $\wp$.
+Các hàm như vậy được gọi là hàm eliptic, vì lần đầu chúng xuất hiện như hàm ngược của các tích phân cho độ dài của một elip. Cung của một con lắc, độ dài của một elip và luật nhóm trên một đường cong bậc ba đều xuất phát từ một hàm duy nhất, hàm Weierstrass $\wp$.
 
 ## Mục tiêu
 

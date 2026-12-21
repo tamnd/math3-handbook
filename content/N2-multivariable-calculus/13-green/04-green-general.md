@@ -2,7 +2,7 @@
 title: The general theorem
 ---
 
-So far the region came first, and its boundary followed. In many problems a closed curve comes first, and we ask about the region that it encloses. For this the curve must not cross itself.
+In many problems a closed curve comes first, and we ask about the region that it encloses. For this the curve must not cross itself.
 
 ::: definition def:simple-closed-curve (Simple closed curve)
 A **simple closed curve** is a curve $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^2$ with $\boldsymbol{\gamma}(a) = \boldsymbol{\gamma}(b)$ that is injective on $[a, b)$.
@@ -19,9 +19,9 @@ It seems clear that a simple closed curve cuts the plane into an inside and an o
 Let $C$ be the trace of a simple closed curve in $\mathbb{R}^2$. Then $\mathbb{R}^2 \setminus C$ is the union of two disjoint open sets that are path connected, the [inside]{.idx} of $C$, which is bounded, and the [outside]{.idx} of $C$, which is not bounded. The curve $C$ is the boundary of each of them.
 :::
 
-We do not prove the **Jordan curve theorem**. For a polygon there is a short proof, which counts the crossings of a ray with the sides, and for a piecewise $C^1$ curve the proof is longer but uses no new ideas. For a continuous curve the proof needs the tools of topology.
+We do not prove the **Jordan curve theorem**.
 
-With the inside of the curve in hand, we can state Green's theorem in its general form. The region $D$ is the inside of a curve together with the curve, and $\partial D$ is the curve run with $D$ on its left. Equivalently, the winding number of $\partial D$ around each point inside is $+1$ (@def:winding-number). A region can also have holes, each of them the inside of another simple closed curve.
+In the general form of Green's theorem, the region $D$ is the inside of a curve together with the curve, and $\partial D$ is the curve run with $D$ on its left. Equivalently, the winding number of $\partial D$ around each point inside is $+1$ (@def:winding-number). A region can also have holes, each of them the inside of another simple closed curve.
 
 ::: theorem thm:green-general (Green's theorem)
 Let $C_0, C_1, \dots, C_k$ be piecewise $C^1$ simple closed curves that do not meet, such that $C_1, \dots, C_k$ lie inside $C_0$ and each $C_i$ with $i \ge 1$ lies outside the other curves $C_j$ with $j \ge 1$. Let $D$ be the set of points that lie on $C_0$ or inside it, and do not lie inside any $C_i$ with $i \ge 1$. Let $\mathbf{F} = (P, Q)$ be of class $C^1$ on an open set that contains $D$. Then
@@ -29,7 +29,7 @@ $$ \int_{\partial D} P \, dx + Q \, dy = \iint_D \Big( \frac{\partial Q}{\partia
 where $\partial D$ consists of $C_0$ run counterclockwise and of $C_1, \dots, C_k$ run clockwise.
 :::
 
-When $D$ can be cut into finitely many elementary regions, the theorem is @prop:green-pieces. This covers the regions of this book and of nearly all applications. The general proof approximates $D$ by unions of small squares of a grid, as in @fig:green-circulation-cells, and controls the error near the boundary curve. We do not give it.
+When $D$ can be cut into finitely many elementary regions, the theorem is @prop:green-pieces. The general proof approximates $D$ by unions of small squares of a grid, as in @fig:green-circulation-cells, and controls the error near the boundary curve. We do not give it.
 
 ## The angle field
 
@@ -54,8 +54,6 @@ So $\int_C \mathbf{A} \cdot d\mathbf{r} = \int_{C_{r/2}} \mathbf{A} \cdot d\math
 ::: figure fig:green-hole {fig=n2-green-hole width=0.6}
 A simple closed curve $C$ around the origin, run counterclockwise, and a small circle around the origin, run clockwise. The shaded region between them contains no point where the angle field fails to be defined, and its scalar curl is 0 there. So the line integrals of the angle field over the two curves, both run counterclockwise, are equal.
 :::
-
-The value $2\pi$ is $2\pi$ times the winding number of $C$ around the origin. @prop:green-angle-field says that a simple closed curve, run counterclockwise, winds once around each point of its inside and zero times around each point of its outside.
 
 ::: remark rem:green-simply-connected (Zero curl and conservative fields)
 Let $\mathbf{F}$ be of class $C^1$ on an open set $U$ with $\operatorname{curl} \mathbf{F} = 0$. If $U$ contains the inside of each simple closed curve in $U$, then Green's theorem gives $\int_C \mathbf{F} \cdot d\mathbf{r} = 0$ for each piecewise $C^1$ simple closed curve $C$ in $U$. From this one can show that $\mathbf{F}$ is a gradient field. The plane without the origin fails the condition, and the angle field shows that the conclusion fails there too. In topology these open sets without holes are the sets in which each closed curve can be shrunk to a point.

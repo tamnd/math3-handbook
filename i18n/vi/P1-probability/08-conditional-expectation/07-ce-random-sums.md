@@ -1,7 +1,7 @@
 ---
 title: Tổng ngẫu nhiên và đẳng thức Wald
 source: content/P1-probability/08-conditional-expectation/07-ce-random-sums.md
-source_hash: "7d75b498"
+source_hash: "32684710"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ một tổng có số số hạng ngẫu nhiên gồm các số hạng ngẫu nh
 Một tổng có số số hạng ngẫu nhiên. (a) Sáu ván chơi con xúc xắc và các đồng xu: mỗi hàng có $N$ lần tung, một ô vuông tô đặc cho một lần mặt ngửa, và tổng $H$ ở bên phải. (b) Phân phối của $H$, $\mathbb{P}(H = h) = \frac16 \sum_{n=1}^{6} \binom{n}{h} 2^{-n}$, với kỳ vọng $\frac74$ được đánh dấu bằng một tam giác.
 :::
 
-Nếu $N$ là một số cố định $n$, kỳ vọng sẽ là $n\mu$, trong đó $\mu$ là kỳ vọng của một số hạng. Khi $N$ ngẫu nhiên nhưng độc lập với các số hạng, hãy lấy điều kiện theo nó. Khi biết $N = n$, tổng là $X_1 + \cdots + X_n$, nên kỳ vọng có điều kiện của nó là $n\mu$. Khi đó quy tắc tháp cho $\mathbb{E}[S] = \mathbb{E}[N\mu] = \mathbb{E}[N] \, \mu$: số số hạng trung bình nhân với kỳ vọng của một số hạng. Abraham Wald đã chứng minh quy tắc này năm 1944, ở một dạng mạnh hơn mà ta bàn ở dưới [@wald1944].
+Nếu $N$ là một số cố định $n$, kỳ vọng sẽ là $n\mu$, trong đó $\mu$ là kỳ vọng của một số hạng. Khi $N$ ngẫu nhiên nhưng độc lập với các số hạng, kỳ vọng có điều kiện khi biết $N = n$ là $n\mu$, và quy tắc tháp cho $\mathbb{E}[S] = \mathbb{E}[N\mu] = \mathbb{E}[N] \, \mu$: số số hạng trung bình nhân với kỳ vọng của một số hạng.
 
 ## Đẳng thức Wald
 
@@ -41,7 +41,7 @@ $$ \operatorname{Var}(S) = \mathbb{E}[N\sigma^2] + \operatorname{Var}(N\mu) = \m
 ::: lean thm:wald-identity
 :::
 
-Phương sai lại có hai phần. Phần thứ nhất, $\mathbb{E}[N] \sigma^2$, là nhiễu của các số hạng. Phần thứ hai, $\mu^2 \operatorname{Var}(N)$, đến từ số số hạng không chắc chắn. Với con xúc xắc và các đồng xu, $\mu = \frac12$, $\sigma^2 = \frac14$, $\mathbb{E}[N] = \frac72$ và $\operatorname{Var}(N) = \frac{35}{12}$, nên $\operatorname{Var}(H) = \frac78 + \frac{35}{48} = \frac{77}{48}$, như ở Mục 4.
+Với con xúc xắc và các đồng xu, $\mu = \frac12$, $\sigma^2 = \frac14$, $\mathbb{E}[N] = \frac72$ và $\operatorname{Var}(N) = \frac{35}{12}$, nên $\operatorname{Var}(H) = \frac78 + \frac{35}{48} = \frac{77}{48}$, như ở Mục 4.
 
 ::: example ex:ce-wald-examples (Các tổng ngẫu nhiên)
 1. Một công ty bảo hiểm dự kiến $\mathbb{E}[N] = 200$ yêu cầu bồi thường với phương sai $\operatorname{Var}(N) = 200$, như với một số đếm Poisson (@def:poisson). Các yêu cầu có kỳ vọng 1000 euro và độ lệch chuẩn 1500 euro. Khi đó $\mathbb{E}[S] = 200\,000$ euro và $\operatorname{Var}(S) = 200 \cdot 1500^2 + 1000^2 \cdot 200 = 6.5 \cdot 10^8$, một độ lệch chuẩn khoảng $25\,500$ euro.
@@ -55,8 +55,6 @@ Trong nhiều ứng dụng, $N$ không độc lập với các số hạng. Mộ
 ::: example ex:ce-wald-stopping (Gieo cho đến lần ra mặt sáu đầu tiên)
 Gieo một con xúc xắc cân đối cho đến lần ra 6 đầu tiên, và cho $S$ là tổng của mọi lần gieo, kể cả số 6. Số lần gieo $N$ là một thời điểm dừng với $\mathbb{E}[N] = 6$, nên $\mathbb{E}[S] = 6 \cdot 3.5 = 21$. Một phép kiểm tra: $N - 1$ lần gieo trước số 6 phân phối đều trên $\{1, \dots, 5\}$ với kỳ vọng 3, nên $\mathbb{E}[S] = 3 \cdot 5 + 6 = 21$.
 :::
-
-Một hệ quả liên quan đến các trò chơi công bằng. Nếu mỗi vòng của một trò chơi có tiền thắng trung bình $\mu = 0$ thì không quy tắc dừng nào với $\mathbb{E}[N] < \infty$ cho tiền thắng trung bình dương: $\mathbb{E}[S] = \mathbb{E}[N] \cdot 0 = 0$. Quy tắc “dừng khi bạn đang thắng” thất bại vì thời gian cho đến khi bạn đang thắng có kỳ vọng vô hạn.
 
 Đây là một phản ví dụ. Cho $X_1, X_2, \dots$ là các bit cân đối độc lập với $\mathbb{P}(X_i = 1) = \mathbb{P}(X_i = 0) = \frac12$, và cho $N = 2$ nếu $X_2 = 1$ và $N = 1$ trong trường hợp ngược lại. $N$ này nhìn trước: để quyết định có dừng sau bit thứ nhất hay không, nó đọc bit thứ hai. Khi đó $S = X_1 + X_2$ trong cả hai trường hợp, nên $\mathbb{E}[S] = 1$. Nhưng $\mathbb{E}[N] \, \mu = \frac32 \cdot \frac12 = \frac34$. Đẳng thức không đúng.
 

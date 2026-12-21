@@ -25,7 +25,7 @@ The sum telescopes: each inner value is added once and taken away once. If $\bol
 ::: lean thm:gradient-theorem
 :::
 
-@fig:li-gradient-contours shows the theorem at work. The gradient is orthogonal to the level curves of $f$ and points to higher values. A curve gains $\nabla f \cdot \boldsymbol{\gamma}' \, dt$ in each short time, which is the change of $f$ along that short piece. The total gain is the change of $f$ from the start to the end, and it does not depend on the path between them.
+@fig:li-gradient-contours shows the theorem at work. The gradient is orthogonal to the level curves of $f$ and points to higher values. A curve gains $\nabla f \cdot \boldsymbol{\gamma}' \, dt$ in each short time, which is the change of $f$ along that short piece.
 
 ::: figure fig:li-gradient-contours {fig=n2-gradient-field-contours width=0.85}
 The gradient field of $f(x, y) = \frac{x^2}{2} + y^2$ with the level curves of $f$. Two curves run from $A = (1, 0)$, where $f = 0.5$, to $B = (-1, \sqrt{1.5})$, where $f = 2$. The arrows of $\nabla f$ cross the level curves at right angles. Along each curve the line integral of $\nabla f$ is $f(B) - f(A) = 1.5$.
@@ -50,7 +50,7 @@ Let $g$ be continuous on $(0, \infty)$, let $h$ be an antiderivative of $g$, and
 The function $r(\mathbf{x}) = \lVert \mathbf{x} \rVert = \sqrt{x_1^2 + \dots + x_n^2}$ is of class $C^1$ on $\mathbb{R}^n \setminus \{\mathbf{0}\}$ with $\partial r / \partial x_i = x_i / r$, so $\nabla r = \mathbf{x} / \lVert \mathbf{x} \rVert$. By the chain rule $\nabla (h \circ r) = h'(r) \, \nabla r = g(\lVert \mathbf{x} \rVert) \, \mathbf{x} / \lVert \mathbf{x} \rVert = \mathbf{F}$. This gradient is continuous, so $f$ is of class $C^1$, and @thm:gradient-theorem gives the work.
 :::
 
-For gravity, $g(r) = -GMm/r^2$ and $h(r) = GMm/r$. A body of mass $m$ that moves from the distance $r_1$ to the distance $r_2$ from the centre of the Earth receives the work $GMm(1/r_2 - 1/r_1)$, along any path. If $r_2 < r_1$ the work is positive: the body falls and gains speed. The function $-h(r) = -GMm/r$ is the potential energy of physics. Physicists put a minus sign in front of the potential, so that the force points to lower potential energy.
+For gravity, $g(r) = -GMm/r^2$ and $h(r) = GMm/r$. A body of mass $m$ that moves from the distance $r_1$ to the distance $r_2$ from the centre of the Earth receives the work $GMm(1/r_2 - 1/r_1)$, along any path. If $r_2 < r_1$ the work is positive: the body falls and gains speed. The function $-h(r) = -GMm/r$ is the potential energy of physics.
 
 ::: remark rem:li-energy (Conservation of energy)
 Let a particle of mass $m$ move along a curve $\boldsymbol{\gamma}$ of class $C^2$ under a force $\mathbf{F} = \nabla f$, so that Newton's law $m \boldsymbol{\gamma}'' = \nabla f(\boldsymbol{\gamma})$ holds. The work from time $a$ to time $b$ is

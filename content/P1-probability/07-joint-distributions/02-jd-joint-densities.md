@@ -2,7 +2,7 @@
 title: Joint mass functions, joint densities and marginals
 ---
 
-Toss a fair coin three times. Let $X$ be the number of heads in the first two tosses and $Y$ the number of heads in all three. Each of the 8 sequences has the probability $\frac18$. The pair $(X, Y)$ takes only six values, and we can list the probability of each one in a table. For one variable, a list of probabilities is a probability mass function. For a pair, it is a table with two entries.
+Toss a fair coin three times. Let $X$ be the number of heads in the first two tosses and $Y$ the number of heads in all three. Each of the 8 sequences has the probability $\frac18$. The pair $(X, Y)$ takes only six values, and we can list the probability of each one in a table.
 
 ## Joint probability mass functions
 
@@ -14,7 +14,7 @@ $$ p_{X,Y}(x, y) = \mathbb{P}(X = x, \ Y = y) , \qquad (x, y) \in \mathbb{R}^2 .
 The pair is discrete exactly when $X$ and $Y$ are discrete: if $X$ takes the values in $S_1$ and $Y$ in $S_2$, then $(X, Y)$ takes its values in the countable set $S_1 \times S_2$. The joint pmf is at least 0, it is 0 outside $S$, and its values add up to 1 by countable additivity. For a set $B$ of the plane,
 $$ \mathbb{P}\big((X, Y) \in B\big) = \sum_{(x, y) \in B \cap S} p_{X,Y}(x, y) . $$
 
-In the coin example, $X = Y$ when the third toss is a tail, and $Y = X + 1$ when it is a head. So $p_{X,Y}(x, x) = p_{X,Y}(x, x + 1) = \frac12 \, \mathbb{P}(X = x)$, which is $\frac18$, $\frac28$, $\frac18$ for $x = 0, 1, 2$. @fig:jd-joint-pmf-table shows the table. The sums of the rows and of the columns, written in the margins, are the probabilities of $X$ and of $Y$.
+In the coin example, $X = Y$ when the third toss is a tail, and $Y = X + 1$ when it is a head. So $p_{X,Y}(x, x) = p_{X,Y}(x, x + 1) = \frac12 \, \mathbb{P}(X = x)$, which is $\frac18$, $\frac28$, $\frac18$ for $x = 0, 1, 2$. @fig:jd-joint-pmf-table shows the table.
 
 ::: figure fig:jd-joint-pmf-table {fig=p1-joint-pmf-table width=0.8}
 The joint pmf of $X$, the number of heads in the first two of three tosses, and $Y$, the number of heads in all three, in units of $\frac18$. Each row adds up to the probability of $X$ (right margin), each column to the probability of $Y$ (bottom margin). The empty cells have the probability 0.
@@ -25,8 +25,6 @@ The joint pmf of $X$, the number of heads in the first two of three tosses, and 
 ::: definition def:marginal (Marginal distribution)
 Let $(X, Y)$ be a random vector. The distribution of $X$ and the distribution of $Y$ are the **marginal distributions** of $(X, Y)$, or the marginals. In the same way, the marginals of $(X_1, \ldots, X_n)$ are the distributions of the coordinates $X_i$.
 :::
-
-The name comes from tables like the one of the figure, where the laws of $X$ and $Y$ stand in the margins.
 
 ::: proposition prop:jd-marginal-pmf (Marginal pmfs)
 Let $(X, Y)$ be discrete with the values in $S_1 \times S_2$. Then
@@ -40,7 +38,7 @@ The event $\{X = x\}$ is the disjoint union of the countably many events $\{X = 
 ::: lean prop:jd-marginal-pmf
 :::
 
-In the coin example, $p_X = (\frac14, \frac12, \frac14)$ on $\{0, 1, 2\}$ and $p_Y = (\frac18, \frac38, \frac38, \frac18)$ on $\{0, 1, 2, 3\}$. These are the laws $\operatorname{Bin}(2, \frac12)$ and $\operatorname{Bin}(3, \frac12)$ of Chapter 5, as they must be.
+In the coin example, $p_X = (\frac14, \frac12, \frac14)$ on $\{0, 1, 2\}$ and $p_Y = (\frac18, \frac38, \frac38, \frac18)$ on $\{0, 1, 2, 3\}$. These are the laws $\operatorname{Bin}(2, \frac12)$ and $\operatorname{Bin}(3, \frac12)$ of Chapter 5.
 
 ## Joint densities
 
@@ -73,8 +71,6 @@ The event $\{X \le x\}$ is $\{(X, Y) \in B\}$ for the half-plane $B = (-\infty, 
 $$ F_X(x) = \iint_B f = \int_{-\infty}^{x} \Big( \int_{-\infty}^{\infty} f(u, y) \, dy \Big) du = \int_{-\infty}^{x} f_X(u) \, du . $$
 This is the definition of a density (@def:density). The proof for $Y$ is the same with the integral in $x$ inside.
 :::
-
-The marginal density collects the volume along each vertical line.
 
 ::: example ex:jd-x-plus-y (A density on the square)
 Let $(X, Y)$ have the joint density $f(x, y) = x + y$ on the unit square $[0, 1]^2$, and 0 outside. The total volume is $\int_0^1 \int_0^1 (x + y) \, dy \, dx = \int_0^1 (x + \frac12) \, dx = 1$, so $f$ is a density. The inner integral is the marginal: $f_X(x) = x + \frac12$ on $[0, 1]$, and by symmetry $f_Y(y) = y + \frac12$. The probability that $X + Y \le 1$ is the volume over the triangle under the line $x + y = 1$:

@@ -1,18 +1,18 @@
 ---
 title: Đa tạp trơn
 source: content/G4-manifolds/01-smooth-manifolds/index.md
-source_hash: "22af8ce7"
+source_hash: "87cbc326"
 translator: agent
 reviewed_by: ""
 ---
 
-Bốn không gian trong @fig:smf-opening là các không gian thử của cuốn sách này. Mặt cầu $S^2$ và mặt xuyến $T^2$ nằm trong $\mathbb{R}^3$, và ta có thể nhìn thấy chúng. Hai không gian còn lại khó hình dung hơn. Mặt phẳng xạ ảnh thực $\mathbb{R}P^2$ là tập các đường thẳng qua $0$ trong $\mathbb{R}^3$, và nhóm các phép quay $SO(3)$ là tập các phép quay của không gian. Hình vẽ $\mathbb{R}P^2$ như một đĩa mà các điểm biên đối nhau là một điểm, và vẽ $SO(3)$ như một quả cầu mà các điểm biên đối nhau là một điểm. Các hình ảnh này không nằm trong $\mathbb{R}^3$ theo một cách tự nhiên. Cả bốn không gian có một điểm chung: gần mỗi điểm, chúng trông như một mảnh của mặt phẳng hay của không gian, và ta có thể làm vi tích phân ở đó.
+Bốn không gian trong @fig:smf-opening là các không gian thử của cuốn sách này. Mặt cầu $S^2$ và mặt xuyến $T^2$ nằm trong $\mathbb{R}^3$, và ta có thể nhìn thấy chúng. Hai không gian còn lại khó hình dung hơn. Mặt phẳng xạ ảnh thực $\mathbb{R}P^2$ là tập các đường thẳng qua $0$ trong $\mathbb{R}^3$, và nhóm các phép quay $SO(3)$ là tập các phép quay của không gian. Hình vẽ $\mathbb{R}P^2$ như một đĩa và $SO(3)$ như một quả cầu, mỗi hình có các điểm biên đối nhau được dán lại. Cả bốn không gian có một điểm chung: gần mỗi điểm, chúng trông như một mảnh của mặt phẳng hay của không gian, và ta có thể làm vi tích phân ở đó.
 
 ::: figure fig:smf-opening {fig=g4-smf-opening width=1.0}
 Bốn không gian thử. (a) Mặt cầu $S^2$. (b) Mặt xuyến $T^2$. (c) Mặt phẳng xạ ảnh thực: một đĩa mà các điểm biên $p$ và $-p$ được dán với nhau, như các mũi tên tương ứng cho thấy. (d) Nhóm các phép quay: vectơ $t\mathbf{n}$ của quả cầu bán kính $\pi$ là phép quay một góc $t$ quanh trục $\mathbf{n}$, và các điểm biên $\pi\mathbf{n}$ và $-\pi\mathbf{n}$ là cùng một phép quay.
 :::
 
-Một bản đồ là một ánh xạ từ một mảnh của một không gian vào một tập mở của $\mathbb{R}^n$. G1 dùng bản đồ để định nghĩa đa tạp tôpô. Để làm vi tích phân, ta cần nhiều hơn: nơi hai bản đồ chồng lên nhau, phép chuyển từ bản đồ này sang bản đồ kia phải trơn. Một họ các bản đồ như vậy là một tập bản đồ trơn, và một đa tạp trơn là một không gian cùng với một tập bản đồ trơn. Chương này đưa ra các định nghĩa, kiểm tra chúng trên bốn không gian thử, và dựng thêm nhiều ví dụ: tích, không gian xạ ảnh, đa tạp Grassmann và đa tạp có biên. Các chương sau làm vi tích phân trên những không gian này.
+Một bản đồ là một ánh xạ từ một mảnh của một không gian vào một tập mở của $\mathbb{R}^n$. G1 dùng bản đồ để định nghĩa đa tạp tôpô. Để làm vi tích phân, ta cần nhiều hơn: nơi hai bản đồ chồng lên nhau, phép chuyển từ bản đồ này sang bản đồ kia phải trơn. Một họ các bản đồ như vậy là một tập bản đồ trơn, và một đa tạp trơn là một không gian cùng với một tập bản đồ trơn. Chương này đưa ra các định nghĩa, kiểm tra chúng trên bốn không gian thử, và dựng thêm nhiều ví dụ: tích, không gian xạ ảnh, đa tạp Grassmann và đa tạp có biên.
 
 ## Mục tiêu
 

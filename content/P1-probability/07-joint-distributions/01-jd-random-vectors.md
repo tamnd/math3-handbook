@@ -2,7 +2,7 @@
 title: Random vectors and joint distribution functions
 ---
 
-A dart lands on a board. Let $X$ be its horizontal coordinate and $Y$ its vertical coordinate, both measured from the centre. The question "does the dart hit the bull's eye of radius $r$?" is the event $\{X^2 + Y^2 \le r^2\}$. To answer it, the law of $X$ and the law of $Y$ are not enough. We need to know how likely each region of the plane is for the pair $(X, Y)$. This section makes the pair into one object, with one distribution.
+A dart lands on a board. Let $X$ be its horizontal coordinate and $Y$ its vertical coordinate, both measured from the centre. The question "does the dart hit the bull's eye of radius $r$?" is the event $\{X^2 + Y^2 \le r^2\}$. To answer it, the law of $X$ and the law of $Y$ are not enough. We need to know how likely each region of the plane is for the pair $(X, Y)$.
 
 ## Random vectors
 
@@ -11,8 +11,6 @@ Let $X_1, \ldots, X_n$ be random variables on one probability space $(\Omega, \m
 $$ \omega \mapsto \big(X_1(\omega), \ldots, X_n(\omega)\big) $$
 from $\Omega$ to $\mathbb{R}^n$ is a **random vector**. We write it $(X_1, \ldots, X_n)$, and for $n = 2$ we write $(X, Y)$ and speak of a random pair.
 :::
-
-Other examples are the numbers on two dice, or the height and the weight of one person. The variables must live on one probability space, so that each outcome $\omega$ gives one point of $\mathbb{R}^n$.
 
 The events about a random variable are the sets $\{X \in B\}$ for Borel sets $B$ of the line. For a pair we need Borel sets of the plane. The rectangles $(a, b] \times (c, d]$ play the part of the intervals: the σ-algebra $\mathcal{B}(\mathbb{R}^2)$ of the Borel sets of the plane is the smallest σ-algebra of subsets of $\mathbb{R}^2$ that contains all rectangles. Each open set of the plane is a countable union of rectangles with rational corners, so open sets, closed sets, discs, triangles and half-planes are Borel sets. The same construction with boxes gives $\mathcal{B}(\mathbb{R}^n)$.
 
@@ -69,7 +67,7 @@ This is the formula, and a probability is at least 0.
 
 Part 1 is new compared with one variable: monotonicity in each variable is not enough. Take $F(x, y) = 1$ when $x + y \ge 0$ and $F(x, y) = 0$ otherwise. This $F$ is nondecreasing in each variable and has the limits 0 and 1. But for the square $(-1, 1] \times (-1, 1]$ part 1 would give $F(1, 1) - F(-1, 1) - F(1, -1) + F(-1, -1) = 1 - 1 - 1 + 0 = -1$. So this $F$ is not the joint distribution function of any random vector.
 
-As for one variable, the joint distribution function fixes the joint distribution. The rectangles are closed under intersections and generate $\mathcal{B}(\mathbb{R}^2)$, so the uniqueness of measures that we used for @thm:rv-uniqueness applies. N6 proves it.
+As for one variable, the joint distribution function fixes the joint distribution. The rectangles are closed under intersections and generate $\mathcal{B}(\mathbb{R}^2)$, so the uniqueness of measures that we used for @thm:rv-uniqueness applies.
 
 ::: theorem thm:jd-joint-cdf-determines (A joint distribution function determines the joint distribution)
 If two random vectors $(X, Y)$ and $(X', Y')$ have the same joint distribution function, then $\mathbb{P}((X, Y) \in B) = \mathbb{P}((X', Y') \in B)$ for each Borel set $B \subseteq \mathbb{R}^2$. (Proof in N6.)

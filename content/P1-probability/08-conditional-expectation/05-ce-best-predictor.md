@@ -4,7 +4,7 @@ title: The best predictor
 
 You must guess a number $Y$ before you see it, and you pay the square of your error. If you know nothing else, the best guess is the constant $c = \mathbb{E}[Y]$: @exr:exp-best-constant showed that $\mathbb{E}[(Y - c)^2] = \operatorname{Var}(Y) + (\mathbb{E}[Y] - c)^2$, which is smallest at $c = \mathbb{E}[Y]$. Now suppose that you see $X$ first and may let your guess depend on it. Your guess is then $h(X)$ for a function $h$ of your choice. Which function makes the mean cost $\mathbb{E}[(Y - h(X))^2]$ smallest?
 
-In each group $\{X = x\}$, the problem is the old one for the conditional law: the best constant is the conditional mean $g(x) = \mathbb{E}[Y \mid X = x]$. So the best function should be $g$, and the best guess $\mathbb{E}[Y \mid X]$. This section proves it, and then shows the same fact as a picture from linear algebra.
+In each group $\{X = x\}$, the problem is the old one for the conditional law: the best constant is the conditional mean $g(x) = \mathbb{E}[Y \mid X = x]$. So the best function should be $g$, and the best guess $\mathbb{E}[Y \mid X]$. This section proves it and draws it as a projection.
 
 ## The theorem
 
@@ -24,8 +24,6 @@ because $\sum_y y \, p_{X,Y}(x, y) = g(x) \, p_X(x)$ and $\sum_y p_{X,Y}(x, y) =
 
 ::: lean thm:best-predictor
 :::
-
-The middle term of the proof says that the error $Y - \mathbb{E}[Y \mid X]$ is uncorrelated with every function of $X$ with a finite second moment.
 
 ## The picture of a projection
 
@@ -60,7 +58,7 @@ The regression function is a straight line, and the conditional variance does no
 The line of conditional means of a bivariate normal pair with $\rho = 0.6$. 800 points, the line $y = 0.6x$ of the conditional means (colour) and the diagonal $y = x$ (dashed). At $x = 1.5$, the conditional density of $Y$ is drawn sideways: normal with the mean $0.9$ and the standard deviation $0.8$.
 :::
 
-The slope $\rho$ is smaller than 1 in absolute value. A father who is 2 standard deviations taller than the mean has, on average, a son who is only $2\rho$ standard deviations taller. Galton saw this in 1886 in the heights of parents and children, and he called it regression towards the mean [@galton1886]. It needs no cause in biology: it holds for any pair with $|\rho| < 1$ and equal spreads, also in the other direction. The tallest sons have fathers who are, on average, less tall than they are.
+The slope $\rho$ is smaller than 1 in absolute value. A father who is 2 standard deviations taller than the mean has, on average, a son who is only $2\rho$ standard deviations taller. Galton called this regression towards the mean [@galton1886]. It needs no cause in biology: it holds for any pair with $|\rho| < 1$ and equal spreads, also in the other direction. The tallest sons have fathers who are, on average, less tall than they are.
 
 ## A worked example: a noisy measurement
 

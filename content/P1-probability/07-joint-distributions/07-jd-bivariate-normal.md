@@ -15,7 +15,7 @@ $$ f_\rho(x, y) = \frac{1}{2\pi\sqrt{1 - \rho^2}} \exp\Big( -\frac{x^2 - 2\rho x
 More generally, for $\mu_1, \mu_2 \in \mathbb{R}$ and $\sigma_1, \sigma_2 > 0$, the vector $(\mu_1 + \sigma_1 X, \ \mu_2 + \sigma_2 Y)$ has the bivariate normal distribution with the means $\mu_1, \mu_2$, the standard deviations $\sigma_1, \sigma_2$ and the correlation $\rho$.
 :::
 
-For $\rho = 0$ the density is $\varphi(x) \varphi(y)$, with the standard normal density $\varphi(t) = e^{-t^2/2} / \sqrt{2\pi}$: this is the dart of @fig:jd-joint-density-surface. The next proposition justifies the word "correlation".
+For $\rho = 0$ the density is $\varphi(x) \varphi(y)$, with the standard normal density $\varphi(t) = e^{-t^2/2} / \sqrt{2\pi}$: this is the dart of @fig:jd-joint-density-surface.
 
 ::: proposition prop:jd-bivariate-normal (Properties of the bivariate normal law)
 Let $-1 < \rho < 1$ and $s = \sqrt{1 - \rho^2}$.
@@ -38,7 +38,7 @@ by part 1. So $f_\rho$ is a joint density of $(Z_1, Y')$, and in particular part
 ::: lean prop:jd-bivariate-normal
 :::
 
-Part 3 is how a computer makes bivariate normal pairs: two independent normal numbers, then one linear step. By part 2 and the rules of the covariance, the general law of @def:bivariate-normal has the marginals $\mathcal{N}(\mu_1, \sigma_1^2)$ and $\mathcal{N}(\mu_2, \sigma_2^2)$, and the correlation $\rho$.
+By part 2 and the rules of the covariance, the general law of @def:bivariate-normal has the marginals $\mathcal{N}(\mu_1, \sigma_1^2)$ and $\mathcal{N}(\mu_2, \sigma_2^2)$, and the correlation $\rho$.
 
 ## Uncorrelated means independent
 

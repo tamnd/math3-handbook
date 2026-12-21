@@ -1,12 +1,12 @@
 ---
 title: Không gian xạ ảnh và đa tạp Grassmann
 source: content/G4-manifolds/01-smooth-manifolds/05-smf-projective.md
-source_hash: "1d4fe50d"
+source_hash: "7a223ac6"
 translator: agent
 reviewed_by: ""
 ---
 
-Mặt phẳng xạ ảnh của @sec:smf-four-examples không nằm trong một không gian Euclid theo một cách hiển nhiên. Mỗi điểm của nó là một đường thẳng. Mục này cho nó, và cho các không gian gồm các không gian con $k$ chiều, những cấu trúc trơn xuất phát từ chính tọa độ của chúng.
+Mỗi điểm của mặt phẳng xạ ảnh của @sec:smf-four-examples là một đường thẳng. Mục này cho nó, và cho các không gian gồm các không gian con $k$ chiều, những cấu trúc trơn xuất phát từ chính tọa độ của chúng.
 
 ## Không gian xạ ảnh thực
 

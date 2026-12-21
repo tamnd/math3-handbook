@@ -1,12 +1,12 @@
 ---
 title: Định lý tổng quát
 source: content/N2-multivariable-calculus/13-green/04-green-general.md
-source_hash: "6a82ed8b"
+source_hash: "427b3145"
 translator: agent
 reviewed_by: ""
 ---
 
-Cho đến giờ, miền có trước, rồi mới đến biên của nó. Trong nhiều bài toán, một đường cong đóng có trước, và ta hỏi về miền mà nó bao quanh. Muốn vậy, đường cong không được tự cắt.
+Trong nhiều bài toán, một đường cong đóng có trước, và ta hỏi về miền mà nó bao quanh. Muốn vậy, đường cong không được tự cắt.
 
 ::: definition def:simple-closed-curve (Đường cong đóng đơn)
 Một **đường cong đóng đơn** là một đường cong $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^2$ với $\boldsymbol{\gamma}(a) = \boldsymbol{\gamma}(b)$ và là đơn ánh trên $[a, b)$.
@@ -23,9 +23,9 @@ Có vẻ hiển nhiên rằng một đường cong đóng đơn cắt mặt ph�
 Cho $C$ là vết của một đường cong đóng đơn trong $\mathbb{R}^2$. Khi đó $\mathbb{R}^2 \setminus C$ là hợp của hai tập mở rời nhau và liên thông đường: [phần trong]{.idx} của $C$, là tập bị chặn, và [phần ngoài]{.idx} của $C$, là tập không bị chặn. Đường cong $C$ là biên của mỗi tập đó.
 :::
 
-Ta không chứng minh **định lý đường cong Jordan**. Với một đa giác, có một chứng minh ngắn, đếm số giao điểm của một tia với các cạnh, và với một đường cong $C^1$ từng khúc, chứng minh dài hơn nhưng không dùng ý tưởng mới nào. Với một đường cong liên tục, chứng minh cần đến các công cụ của tôpô.
+Ta không chứng minh **định lý đường cong Jordan**.
 
-Khi đã có phần trong của đường cong, ta có thể phát biểu định lý Green ở dạng tổng quát. Miền $D$ là phần trong của một đường cong cùng với đường cong đó, và $\partial D$ là đường cong chạy sao cho $D$ ở bên trái. Một cách tương đương, số vòng quấn của $\partial D$ quanh mỗi điểm ở phần trong là $+1$ (@def:winding-number). Một miền cũng có thể có lỗ, mỗi lỗ là phần trong của một đường cong đóng đơn khác.
+Trong dạng tổng quát của định lý Green, miền $D$ là phần trong của một đường cong cùng với đường cong đó, và $\partial D$ là đường cong chạy sao cho $D$ ở bên trái. Một cách tương đương, số vòng quấn của $\partial D$ quanh mỗi điểm ở phần trong là $+1$ (@def:winding-number). Một miền cũng có thể có lỗ, mỗi lỗ là phần trong của một đường cong đóng đơn khác.
 
 ::: theorem thm:green-general (Định lý Green)
 Cho $C_0, C_1, \dots, C_k$ là các đường cong đóng đơn $C^1$ từng khúc không cắt nhau, sao cho $C_1, \dots, C_k$ nằm trong $C_0$ và mỗi $C_i$ với $i \ge 1$ nằm ngoài các đường cong khác $C_j$ với $j \ge 1$. Cho $D$ là tập các điểm nằm trên $C_0$ hoặc ở trong nó, và không nằm trong bất kỳ $C_i$ nào với $i \ge 1$. Cho $\mathbf{F} = (P, Q)$ thuộc lớp $C^1$ trên một tập mở chứa $D$. Khi đó
@@ -33,7 +33,7 @@ $$ \int_{\partial D} P \, dx + Q \, dy = \iint_D \Big( \frac{\partial Q}{\partia
 trong đó $\partial D$ gồm $C_0$ chạy ngược chiều kim đồng hồ và $C_1, \dots, C_k$ chạy theo chiều kim đồng hồ.
 :::
 
-Khi $D$ có thể được cắt thành hữu hạn miền sơ cấp, định lý chính là @prop:green-pieces. Điều này bao gồm các miền trong cuốn sách này và gần như mọi ứng dụng. Chứng minh tổng quát xấp xỉ $D$ bằng hợp của các hình vuông nhỏ của một lưới, như trong @fig:green-circulation-cells, và kiểm soát sai số gần đường cong biên. Ta không trình bày nó.
+Khi $D$ có thể được cắt thành hữu hạn miền sơ cấp, định lý chính là @prop:green-pieces. Chứng minh tổng quát xấp xỉ $D$ bằng hợp của các hình vuông nhỏ của một lưới, như trong @fig:green-circulation-cells, và kiểm soát sai số gần đường cong biên. Ta không trình bày nó.
 
 ## Trường góc
 
@@ -58,8 +58,6 @@ Vậy $\int_C \mathbf{A} \cdot d\mathbf{r} = \int_{C_{r/2}} \mathbf{A} \cdot d\m
 ::: figure fig:green-hole {fig=n2-green-hole width=0.6}
 Một đường cong đóng đơn $C$ quanh gốc tọa độ, chạy ngược chiều kim đồng hồ, và một đường tròn nhỏ quanh gốc tọa độ, chạy theo chiều kim đồng hồ. Miền tô bóng giữa chúng không chứa điểm nào mà tại đó trường góc không xác định, và rot vô hướng của nó bằng 0 ở đó. Vậy các tích phân đường của trường góc trên hai đường cong, cả hai đều chạy ngược chiều kim đồng hồ, bằng nhau.
 :::
-
-Giá trị $2\pi$ là $2\pi$ nhân với số vòng quấn của $C$ quanh gốc tọa độ. @prop:green-angle-field nói rằng một đường cong đóng đơn, chạy ngược chiều kim đồng hồ, quấn một vòng quanh mỗi điểm ở phần trong của nó và không vòng nào quanh mỗi điểm ở phần ngoài của nó.
 
 ::: remark rem:green-simply-connected (Rot bằng không và trường bảo toàn)
 Cho $\mathbf{F}$ thuộc lớp $C^1$ trên một tập mở $U$ với $\operatorname{curl} \mathbf{F} = 0$. Nếu $U$ chứa phần trong của mỗi đường cong đóng đơn trong $U$, thì định lý Green cho $\int_C \mathbf{F} \cdot d\mathbf{r} = 0$ với mỗi đường cong đóng đơn $C^1$ từng khúc $C$ trong $U$. Từ đó ta có thể chứng minh rằng $\mathbf{F}$ là một trường gradient. Mặt phẳng bỏ đi gốc tọa độ không thỏa điều kiện này, và trường góc cho thấy kết luận cũng không đúng ở đó. Trong tôpô, các tập mở không có lỗ này là các tập mà trong đó mỗi đường cong đóng có thể co lại thành một điểm.

@@ -1,7 +1,7 @@
 ---
 title: Định nghĩa tổng quát
 source: content/P1-probability/08-conditional-expectation/06-ce-general.md
-source_hash: "e889cb8f"
+source_hash: "a8ab0630"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,11 +46,11 @@ Tính duy nhất có cái giá của nó. Một kỳ vọng có điều kiện c
 3. Cho $W = \max(U, \frac12)$ như ở phần mở đầu, và $Y = U$. Biến $g(W)$ với $g(w) = w$ khi $w > \frac12$ và $g(\frac12) = \frac14$ là một phiên bản của $\mathbb{E}[U \mid W]$. Trên $\{W > \frac12\}$ ta biết $U = W$, và trên $\{W = \frac12\}$ biến $U$ đều trên $(0, \frac12)$ với kỳ vọng $\frac14$. @exr:ce-general-check yêu cầu bạn kiểm tra tính chất 2.
 :::
 
-Định nghĩa cũng giải thích lấy điều kiện có nghĩa là gì. Tính chất 2 chỉ dùng $X$ thông qua các biến cố $\{X \in B\}$. Các biến cố này tạo thành một σ-đại số, σ-đại số $\sigma(X)$ của thông tin mà $X$ cho. Vậy $\mathbb{E}[Y \mid X]$ phụ thuộc vào thông tin của $X$, không phụ thuộc vào các giá trị của nó: $\mathbb{E}[Y \mid X] = \mathbb{E}[Y \mid 2X + 1]$, vì $X$ và $2X + 1$ quyết định cùng những biến cố. Tổng quát, người ta lấy điều kiện theo một σ-đại số $\mathcal{G}$ nằm trong $\mathcal{F}$: $\mathbb{E}[Y \mid \mathcal{G}]$ là biến $Z$ có các biến cố $\{Z \le z\}$ thuộc $\mathcal{G}$ và có $\mathbb{E}[Y \mathbf{1}_G] = \mathbb{E}[Z \mathbf{1}_G]$ với mọi $G \in \mathcal{G}$. Joseph Doob đã xây dựng lý thuyết martingale trên dạng này trong cuốn sách năm 1953 của ông [@doob1953], và Tập P3 sẽ tiếp tục nó. Với $\mathbb{E}[Y^2] < \infty$, sự tồn tại là phép chiếu của Mục 5 trong một không gian vô hạn chiều, như @rem:ce-link-a1 gợi ý.
+Tính chất 2 chỉ dùng $X$ thông qua các biến cố $\{X \in B\}$. Các biến cố này tạo thành một σ-đại số, σ-đại số $\sigma(X)$ của thông tin mà $X$ cho. Vậy $\mathbb{E}[Y \mid X]$ phụ thuộc vào thông tin của $X$, không phụ thuộc vào các giá trị của nó: $\mathbb{E}[Y \mid X] = \mathbb{E}[Y \mid 2X + 1]$, vì $X$ và $2X + 1$ quyết định cùng những biến cố. Tổng quát, người ta lấy điều kiện theo một σ-đại số $\mathcal{G}$ nằm trong $\mathcal{F}$: $\mathbb{E}[Y \mid \mathcal{G}]$ là biến $Z$ có các biến cố $\{Z \le z\}$ thuộc $\mathcal{G}$ và có $\mathbb{E}[Y \mathbf{1}_G] = \mathbb{E}[Z \mathbf{1}_G]$ với mọi $G \in \mathcal{G}$. Với $\mathbb{E}[Y^2] < \infty$, sự tồn tại là phép chiếu của Mục 5 trong một không gian vô hạn chiều, như @rem:ce-link-a1 gợi ý.
 
 ## Lấy điều kiện theo một biến cố có xác suất 0
 
-Định nghĩa tổng quát không chia cho thứ gì cả, và giá trị $g(x)$ của nó tại một điểm $x$ với $\mathbb{P}(X = x) = 0$ không được xác định: phiên bản nào cũng có thể thay đổi nó ở đó. Nhận xét sau cho thấy đây không phải là một chi tiết kỹ thuật.
+Định nghĩa tổng quát không chia cho thứ gì cả, và phiên bản nào cũng có thể thay đổi $g(x)$ tại một điểm $x$ với $\mathbb{P}(X = x) = 0$. Nhận xét sau cho thấy đây không phải là một chi tiết kỹ thuật.
 
 ::: remark rem:ce-borel-kolmogorov (Nghịch lý Borel và Kolmogorov)
 Chọn một điểm đều trên bề mặt Trái Đất, một mặt cầu. Khi biết nó nằm trên một đường tròn lớn cố định, phân phối của nó trên đường tròn là gì? Tính đối xứng nói là đều. Émile Borel đã bàn về câu hỏi này năm 1909 [@borel1909elements], và năm 1933 Kolmogorov đã giải thích nghịch lý [@kolmogorov1933, Chapter V]: câu trả lời phụ thuộc vào cách mô tả đường tròn.
