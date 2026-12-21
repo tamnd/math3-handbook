@@ -151,7 +151,7 @@ Với các ảnh bitmap và $\beta = 1$, vế phải bằng $\frac{6}{4}$ lần 
 :::
 
 ::: solution exr:jll-sketch-coefficients
-1. $X \tilde b - y = X (\tilde b - \hat b) + \hat r$. Theo hệ phương trình chuẩn (@thm:normal-equations), $X^{\mathsf T} \hat r = 0$, nên $(Xc)^{\mathsf T} \hat r = c^{\mathsf T} X^{\mathsf T} \hat r = 0$ với mọi $c$. Định lý Pythagore cho đẳng thức cần chứng minh.
+1. $X \tilde b - y = X (\tilde b - \hat b) + \hat r$. Theo hệ phương trình chuẩn (@thm:normal-equations), $X^{\mathsf T} \hat r = 0$, nên $(Xc)^{\mathsf T} \hat r = c^{\mathsf T} X^{\mathsf T} \hat r = 0$ với mọi $c$. Định lý Pythagoras cho đẳng thức cần chứng minh.
 2. Theo @eq:jll-sketch và phần 1, $\lVert X (\tilde b - \hat b) \rVert^2 \le \big( \frac{1 + \varepsilon}{1 - \varepsilon} - 1 \big) \lVert \hat r \rVert^2 = \frac{2\varepsilon}{1 - \varepsilon} \lVert \hat r \rVert^2$.
 3. Gọi $\sigma_p$ là giá trị kỳ dị nhỏ nhất của $X$. Khi đó $\lVert Xc \rVert \ge \sigma_p \lVert c \rVert$, nên
 $$ \lVert \tilde b - \hat b \rVert \le \frac{1}{\sigma_p} \sqrt{\frac{2\varepsilon}{1 - \varepsilon}} \, \lVert \hat r \rVert . $$
