@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N8-fourier-analysis/01-fourier-series/solutions.md
-source_hash: "211435eb"
+source_hash: "0ea7931d"
 translator: agent
 reviewed_by: ""
 ---
@@ -176,7 +176,7 @@ Lấy tích phân theo $\theta$ với $d\theta/2\pi$, rồi dùng định lý To
 $$ R = \sum_{k = 1}^{K} f_k E_k - \sum_{k = 0}^{K - 1} f_{k+1} E_k = \sum_{k = 1}^{K} f_k E_k - \sum_{k = 1}^{K} f_{k+1} E_k , $$
 vì số hạng $f_1 E_0$ bằng $f_{K+1} E_K$. Vậy $|R| \le \frac{1}{|n|} \sum_{k = 1}^{K} |f_k - f_{k+1}|$. Số hạng cuối là $|f(\pi) - f(\theta_1)| = |f(-\pi) - f(\theta_1)|$, nên tổng chạy trên phân hoạch $-\pi < \theta_1 < \dots < \theta_K = \pi$ và không vượt quá $W$. Ước lượng tổng Riemann của chứng minh không đổi, và $2\pi |\hat f(n)| \le W/|n|$.
 2. Với $f(0) = f(\pm\pi) = 0$, biến phân bằng $1 + 2 + 1 = 4$: từ $0$ xuống $-1$ tại $-\pi$, từ $-1$ lên $1$ qua $0$, và từ $1$ về $0$ tại $\pi$. Vậy $W/(2\pi |n|) = 2/(\pi |n|)$, đúng bằng $|\hat f(n)|$ với $n$ lẻ.
-3. Cho $\tilde g = g$ trên $[-\pi, \pi)$ và $\tilde g(\pi) = g(-\pi)$. Hàm này có cùng các hệ số như $g$. Trong một tổng dùng cho biến phân của $\tilde g$, chỉ số hạng cuối thay đổi, và thay đổi không quá $|g(\pi) - g(-\pi)| \le V$. Vậy $\tilde g$ có biến phân $W \le 2V$, và phần 1 cho $|\hat g(n)| \le 2V/(2\pi |n|) = V/(\pi |n|)$.
+3. Cho $\tilde g = g$ trên $[-\pi, \pi)$ và $\tilde g(\pi) = g(-\pi)$. Hàm này có cùng các hệ số như $g$. Trong một tổng biến phân của $\tilde g$ trên một phân hoạch của $[-\pi, \pi]$, chỉ số hạng cuối thay đổi, và thay đổi không quá $|g(\pi) - g(-\pi)| \le V$. Vậy $\tilde g$ có biến phân $W \le 2V$, và phần 1 cho $|\hat g(n)| \le 2V/(2\pi |n|) = V/(\pi |n|)$.
 :::
 
 ::: solution exr:fser-odd-fourth
