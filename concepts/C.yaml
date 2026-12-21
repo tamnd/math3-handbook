@@ -3870,6 +3870,7 @@
     vi: chuẩn hạt nhân
   forms:
     en: [trace norm, nuclear norms]
+    vi: [chuẩn vết]
   home: C5/12-matrix-completion/02-mcp-nuclear
   prerequisites: [schatten-norm, singular-value]
 - id: singular-value-thresholding
@@ -3878,6 +3879,7 @@
     vi: ngưỡng hóa giá trị kỳ dị
   forms:
     en: [SVT]
+    vi: [SVT]
   home: C5/12-matrix-completion/03-mcp-svt
   prerequisites: [nuclear-norm, proximal-operator, soft-thresholding]
 - id: sampling-operator
@@ -3892,6 +3894,7 @@
     vi: tính phi kết hợp
   forms:
     en: [incoherent]
+    vi: [phi kết hợp]
   home: C5/12-matrix-completion/04-mcp-problem
   prerequisites: [orthogonal-projection, singular-value]
 - id: soft-impute
@@ -3906,6 +3909,7 @@
     vi: bình phương tối thiểu luân phiên
   forms:
     en: [ALS]
+    vi: [ALS]
   home: C5/12-matrix-completion/06-mcp-als
   prerequisites: [ridge-regression, sampling-operator]
 - id: robust-pca
@@ -3914,6 +3918,7 @@
     vi: phân tích thành phần chính bền vững
   forms:
     en: [robust PCA]
+    vi: [PCA bền vững]
   home: C5/12-matrix-completion/07-mcp-beyond
   prerequisites: [nuclear-norm, principal-direction, admm]
 - id: effective-degrees-of-freedom
