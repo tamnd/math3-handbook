@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/D5-coding-theory/00-front/01-d5-how-to-use.md
-source_hash: "de54dca5"
+source_hash: "01723d0e"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,14 +9,14 @@ reviewed_by: ""
 Một người bạn chọn một đa thức $f(x) = a + bx$ trên trường $\mathbb{F}_7$ và gửi cho bạn bảy giá trị $f(0), f(1), \dots, f(6)$ của nó. Kênh truyền có nhiễu, và bạn nhận được $2, 5, 0, 4, 0, 1, 6$. Nhiều nhất hai trong bảy giá trị bị sai. Người bạn đã chọn đa thức nào? Hai đa thức khác nhau có bậc nhiều nhất 1 trùng nhau tại không quá một điểm. Vậy một đa thức sai khớp với nhiều nhất một giá trị đúng và với nhiều nhất hai giá trị sai. Tổng cộng là nhiều nhất ba giá trị, trong khi đa thức đúng khớp với ít nhất năm giá trị. Một phép tìm qua cả 49 đa thức cho câu trả lời, $f(x) = 2 + 3x$, chỉ lệch ở các giá trị tại 2 và 5. Người bạn có hai số cần gửi và đã gửi bảy số, và năm giá trị thêm vào là cái giá để sửa hai lỗi. Một chiếc đĩa hay một mã QR hoạt động theo cùng cách đó, trên một trường có 256 phần tử. Ở đó, tìm kiếm là vô vọng: có khoảng $10^{25}$ cách chọn 16 vị trí sai trong 255 vị trí. Cuốn sách này tìm những lỗi như vậy bằng đại số. @fig:d5-chapter-graph cho thấy mười ba chương của cuốn sách và cách chúng phụ thuộc vào nhau.
 
 ::: figure fig:d5-chapter-graph {fig=d5-front-chapter-graph width=0.95}
-Mười ba chương của cuốn sách này trong bốn phần, với tên ngắn. RS là viết tắt của Reed-Solomon. Các ô của mỗi phần có cùng một màu. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng dùng mọi chương mà từ đó có một đường đi theo các mũi tên tới nó. Chương 4 và 6 lấy một số ví dụ từ Chương 3, và Mục 10.6 so sánh các chặn của nó với các chặn của Chương 4.
+Mười ba chương của cuốn sách này trong bốn phần, với tên ngắn. RS là viết tắt của Reed-Solomon. Các ô của mỗi phần có cùng một màu. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng dùng mọi chương mà từ đó có một đường đi theo các mũi tên tới nó. Chương 4, 6, 7 và 9 lấy một số ví dụ từ Chương 3, và người đọc có thể bỏ qua các ví dụ đó.
 :::
 
 ## Vì sao nên đọc
 
 Kênh truyền nào cũng gây lỗi. Tín hiệu vô tuyến từ một tàu thăm dò không gian thì yếu, một chiếc đĩa có vết xước, và một mã in trên giấy có vết nhòe. Cách chữa là gửi nhiều ký hiệu hơn mức thông điệp cần, theo một khuôn mẫu mà người nhận biết. Tập các khuôn mẫu được phép là một mã. Có ba yêu cầu kéo về ba phía khác nhau: một mã phải lãng phí ít ký hiệu, phải sửa được nhiều lỗi, và việc sửa phải nhanh.
 
-Năm 1948, Shannon chứng minh rằng mọi kênh có nhiễu đều có mã tốt, nhưng chứng minh của ông chọn mã một cách ngẫu nhiên. Không lâu sau, Hamming và Golay viết ra những mã tốt đầu tiên. Từ đó đến nay, các công cụ tốt nhất đến từ đại số: không gian con của $\mathbb{F}_q^n$, iđêan trong vành đa thức và nghiệm trong trường hữu hạn. Cuốn sách kết thúc bằng thuật toán của Guruswami và Sudan (1999). Thuật toán này giải mã một mã Reed-Solomon có tốc độ $R$ trong thời gian đa thức khi tỉ lệ lỗi gần tới $1 - \sqrt{R}$. Giới hạn thông thường, một nửa khoảng cách nhỏ nhất, là một tỉ lệ khoảng $(1 - R)/2$. Với $R = 1/4$, các tỉ lệ này là 0.5 và 0.375.
+Năm 1948, Shannon chứng minh rằng mọi kênh có nhiễu đều có mã tốt, nhưng chứng minh của ông chọn mã một cách ngẫu nhiên. Vào khoảng cùng thời gian đó, Hamming và Golay viết ra những mã tốt đầu tiên. Từ đó đến nay, các công cụ tốt nhất đến từ đại số: không gian con của $\mathbb{F}_q^n$, iđêan trong vành đa thức và nghiệm trong trường hữu hạn. Cuốn sách kết thúc bằng thuật toán của Guruswami và Sudan (1999). Thuật toán này giải mã một mã Reed-Solomon có tốc độ $R$ trong thời gian đa thức khi tỉ lệ lỗi gần tới $1 - \sqrt{R}$. Giới hạn thông thường, một nửa khoảng cách nhỏ nhất, là một tỉ lệ khoảng $(1 - R)/2$. Với $R = 1/4$, các tỉ lệ này là 0.5 và 0.375.
 
 Học xong cuốn sách, bạn có thể:
 
@@ -34,7 +34,7 @@ Học xong cuốn sách, bạn có thể:
 
 Cuốn sách dành cho sinh viên năm thứ tư đại học đã học xong D2 Tổ hợp và A5 Lý thuyết Galois. Sách cũng dành cho người lớn tự học. Bạn có thể học cùng bạn bè hoặc một lớp, cùng chạy các chương trình và so sánh kết quả. Bốn cuốn sách bắt đầu từ cuốn sách này: C38 Tính toán lượng tử, D16 Giả ngẫu nhiên, D19 Thiết kế và Phân tích và P19 Lý thuyết mã hiện đại.
 
-Cuốn sách có hai gốc rễ: đại số tuyến tính trên một trường hữu hạn, mà D2 đã đếm, và các trường hữu hạn của A5. Từ D2, bạn cần Mục 4.6, mục đếm các không gian con của $\mathbb{F}_q^n$ bằng các hệ số nhị thức Gauss. Mục đó đã hứa rằng một mã tuyến tính là một không gian con như vậy, và Chương 2 của cuốn sách này bắt đầu ở đó. Bạn cũng cần phép đếm các đa thức bất khả quy bằng phép đảo Möbius của D2, Mục 9.6.
+Cuốn sách có hai gốc rễ: đại số tuyến tính trên một trường hữu hạn, với các không gian con mà D2 đã đếm, và các trường hữu hạn của A5. Từ D2, bạn cần Mục 4.4, mục đếm các không gian con của $\mathbb{F}_p^n$ bằng các hệ số nhị thức Gauss. Chứng minh đó cũng đúng trên mọi trường hữu hạn. D2, Mục 4.6 đã hứa rằng một mã tuyến tính là một không gian con như vậy, và Chương 2 của cuốn sách này bắt đầu ở đó. Bạn cũng cần phép đếm các đa thức bất khả quy bằng phép đảo Möbius của D2, Mục 9.6.
 
 Từ A5, trước hết bạn cần Chương 5: một trường có $q$ phần tử tồn tại và duy nhất, nhóm nhân của nó là cyclic, và ta biết các trường con và ánh xạ Frobenius của nó. Nếu bạn đã theo lộ trình của A5 tới trường hữu hạn và mã, qua A5, Chương 1, 2, 4, 5, 6 và 7, thì cuốn sách này là bước tiếp theo của nó. Không mục nào của cuốn sách này cần định lý chính của lý thuyết Galois cho các mở rộng vô hạn hay định lý về các phương trình giải được bằng căn thức.
 
@@ -88,7 +88,7 @@ Một tham chiếu như “A5, Mệnh đề 5.3” chỉ đến một kết qu�
 
 Phần I, Chương 1 đến 4, nói về mã và các giới hạn của chúng. Chương 1 định nghĩa mã, khoảng cách và kênh có nhiễu, và chứng minh định lý Shannon cho kênh đối xứng nhị phân. Chương 2 biến một mã thành một không gian con, cho bởi một ma trận sinh hoặc một ma trận kiểm tra, và giải mã nó bằng hội chứng. Chương 3 dựng các mã Hamming và Golay, có các hình cầu lấp đầy không gian mà không chồng lên nhau. Chương 4 chứng minh các chặn mà mọi mã đều tuân theo, và chặn Gilbert-Varshamov mà các mã tốt đạt tới.
 
-Phần II, Chương 5 đến 9, dựng mã từ đại số. Chương 5 chuẩn bị số học của trường hữu hạn và gói Go cho nó. Chương 6 chỉ ra rằng các mã cyclic là các iđêan. Chương 7 dựng các mã Reed-Solomon và BCH từ các giá trị và các nghiệm của đa thức. Chương 8 giải mã chúng tới một nửa khoảng cách bằng bốn thuật toán, và bắt đầu với thuật toán của Berlekamp và Welch. Chương 9 dùng đa thức nhiều biến cho các mã Reed-Muller, và giải mã chúng bằng bỏ phiếu.
+Phần II, Chương 5 đến 9, dựng mã từ đại số. Chương 5 chuẩn bị số học của trường hữu hạn và gói Go cho nó. Chương 6 chỉ ra rằng các mã cyclic là các iđêan. Chương 7 dựng các mã Reed-Solomon và BCH từ các giá trị và các nghiệm của đa thức. Chương 8 giải mã các mã Reed-Solomon tới một nửa khoảng cách bằng bốn thuật toán, và bắt đầu với thuật toán của Berlekamp và Welch. Chương 9 dùng đa thức nhiều biến cho các mã Reed-Muller, và giải mã chúng bằng bỏ phiếu.
 
 Phần III, Chương 10 và 11, nối mã với tổ hợp. Chương 10 chứng minh đồng nhất thức MacWilliams, cho các trọng số của một mã đối ngẫu từ các trọng số của mã. Chương 11 chứng minh định lý Assmus-Mattson và tìm thấy hệ Steiner $S(5, 8, 24)$ trong mã Golay.
 

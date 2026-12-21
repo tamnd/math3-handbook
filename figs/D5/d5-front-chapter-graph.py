@@ -14,7 +14,7 @@ TITLES = {1: "1 Codes, channel", 2: "2 Linear codes", 3: "3 Hamming, Golay", 4: 
           11: "11 Designs", 12: "12 Expander codes", 13: "13 List decoding"}
 PART = {c: "I" if c <= 4 else "II" if c <= 9 else "III" if c <= 11 else "IV" for c in TITLES}
 # The chapters that each chapter uses, from the section plans of docs/plan/53_d5.md, Section 3.
-USES = {1: [], 2: [1], 3: [2], 4: [2], 5: [], 6: [2, 5], 7: [4, 5, 6], 8: [5, 7], 9: [4], 10: [3, 5], 11: [6, 10],
+USES = {1: [], 2: [1], 3: [2], 4: [2], 5: [], 6: [2, 5], 7: [4, 5, 6], 8: [5, 7], 9: [4], 10: [3, 4, 5], 11: [6, 10],
         12: [4], 13: [4, 7, 8]}
 
 
@@ -52,13 +52,13 @@ def reaches(edges, a, b):
 
 
 ARROWS = sorted(e for e in EDGES if not reaches(EDGES - {e}, *e))
-assert ARROWS == [(1, 2), (2, 3), (2, 4), (2, 6), (3, 10), (4, 7), (4, 9), (4, 12), (5, 6), (5, 10), (6, 7),
-                  (6, 11), (7, 8), (8, 13), (10, 11)]
+assert ARROWS == [(1, 2), (2, 3), (2, 4), (2, 6), (3, 10), (4, 7), (4, 9), (4, 10), (4, 12), (5, 6), (5, 10),
+                  (6, 7), (6, 11), (7, 8), (8, 13), (10, 11)]
 assert all(reaches(ARROWS, a, b) for a, b in EDGES)   # every use is shown by a path of arrows
 
 # The layout, in centimetres. Each box is wide enough for its title, and no arrow meets a box that is not its end.
-ROW = {1: 0, 2: 1, 4: 2, 5: 2, 3: 2, 9: 3, 6: 3, 10: 3, 12: 4, 7: 4, 11: 4, 8: 5, 13: 6}
-X = {1: 5.2, 2: 5.2, 4: 3.0, 5: 8.0, 3: 11.7, 9: 1.3, 6: 6.7, 10: 10.4, 12: 2.5, 7: 5.5, 11: 8.7, 8: 5.5, 13: 5.5}
+ROW = {1: 0, 2: 1, 5: 1, 4: 2, 3: 3, 6: 3, 9: 4, 7: 4, 10: 5, 12: 5, 8: 5, 11: 6, 13: 6}
+X = {1: 3.6, 2: 3.6, 5: 8.6, 4: 2.8, 3: 11.4, 6: 7.6, 9: 1.4, 7: 5.8, 10: 10.6, 12: 3.0, 8: 6.0, 11: 9.2, 13: 6.0}
 BW = {c: 2.5 for c in TITLES} | {3: 2.7, 4: 2.1, 12: 2.75, 13: 2.75}
 BH, STEP = 0.85, 1.25
 Y = {c: -STEP * ROW[c] for c in TITLES}
@@ -77,7 +77,7 @@ COLOUR = {"I": "series1", "II": "series2", "III": "series3", "IV": "series4"}
 
 ALT = ("Thirteen boxes, one for each chapter, in seven rows with all arrows pointing down. Chapter 1 has an arrow to "
        "Chapter 2, and Chapter 2 has arrows to Chapters 3, 4 and 6. Chapter 5 has no arrow into it, and has arrows to "
-       "Chapters 6 and 10. Chapter 4 has arrows to Chapters 7, 9 and 12, and Chapter 3 has an arrow to Chapter 10. "
+       "Chapters 6 and 10. Chapter 4 has arrows to Chapters 7, 9, 10 and 12, and Chapter 3 has an arrow to Chapter 10. "
        "Chapter 6 has arrows to Chapters 7 and 11, and Chapter 10 has an arrow to Chapter 11. A chain of arrows leads "
        "from Chapter 7 to Chapter 8 and to Chapter 13 at the bottom. Each box names its part on a second line, and "
        "the boxes of each part share a color.")
