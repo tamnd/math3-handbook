@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.77pt" height="182.12pt" viewBox="0 0 358.77 182.12">
 <!-- figure p3-pexp-modes from figs/P3/p3-pexp-modes.py, function modes; fig:pexp-modes -->
-<metadata id="m3-figure">{"name": "p3-pexp-modes", "source": "figs/P3/p3-pexp-modes.py", "function": "modes", "labels": ["fig:pexp-modes"], "sha256": "f7926557c4c48f2743dd899436bd016cdde223ed541cacf8abcaeb940c27f113"}</metadata>
+<metadata id="m3-figure">{"name": "p3-pexp-modes", "source": "figs/P3/p3-pexp-modes.py", "function": "modes", "labels": ["fig:pexp-modes"], "sha256": "f7926557c4c48f2743dd899436bd016cdde223ed541cacf8abcaeb940c27f113", "alt": "Four boxes: almost surely at the top left, in L^p at the top right, in probability in the middle and in law at the bottom. Solid arrows go from almost surely and from L^p down to in probability, and from in probability down to in law. Notes say how to go back: along a subsequence (the typewriter shows why), if uniformly integrable (the spikes show why), and if the limit is a constant (the flip shows why). Two dashed arrows between the top boxes fail both ways: the spikes and the typewriter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

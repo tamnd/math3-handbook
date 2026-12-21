@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.33pt" height="156.89pt" viewBox="0 0 295.33 156.89">
 <!-- figure p3-pexp-lyapunov from figs/P3/p3-pexp-lyapunov.py, function lyapunov; fig:pexp-lyapunov -->
-<metadata id="m3-figure">{"name": "p3-pexp-lyapunov", "source": "figs/P3/p3-pexp-lyapunov.py", "function": "lyapunov", "labels": ["fig:pexp-lyapunov"], "sha256": "0b54c6d698f0e47b45461a5c7b4819142b9d1af7f0fa40014f97581c56bf5cfb"}</metadata>
+<metadata id="m3-figure">{"name": "p3-pexp-lyapunov", "source": "figs/P3/p3-pexp-lyapunov.py", "function": "lyapunov", "labels": ["fig:pexp-lyapunov"], "sha256": "0b54c6d698f0e47b45461a5c7b4819142b9d1af7f0fa40014f97581c56bf5cfb", "alt": "Three increasing curves against p from 0 to 6. The lowest, for the uniform law, rises from near 0.4 towards 1. The middle one, for the standard normal law, passes 1 at p = 2. The top one, for the exponential law, passes 1 at p = 1 and climbs to about 3 at p = 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

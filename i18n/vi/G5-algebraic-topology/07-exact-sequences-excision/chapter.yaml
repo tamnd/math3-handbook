@@ -1,0 +1,9 @@
+title: "Dãy khớp và định lý cắt bỏ"
+budget: 38
+concepts: [long-exact-sequence-homology, relative-homology, excision-theorem, good-pair, barycentric-subdivision, mayer-vietoris-homology, local-homology, invariance-of-domain]
+figures: [g5-exc-opening, g5-exc-zigzag, g5-exc-subdivision, g5-exc-small-simplices, g5-exc-excision, g5-exc-mv-torus, g5-exc-mv-klein, g5-exc-jordan, g5-exc-local-homology]
+sources: [jordan1887, veblen1905, brouwer1911b, brouwer1911c, brouwer1912, alexander1922, mayer1929, vietoris1930, eilenbergsteenrod1952, mccord1966, massey1991, hatcher2002, mathlib2026]
+source: content/G5-algebraic-topology/07-exact-sequences-excision/chapter.yaml
+source_hash: "06e7271e"
+translator: agent
+reviewed_by: ""
