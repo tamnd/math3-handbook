@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F6-category-theory/12-sheaves/exercises.md
-source_hash: "2e906faa"
+source_hash: "fa4142f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -93,4 +93,4 @@ example {X : TopCat.{0}} (F : TopCat.Sheaf (Type 0) X) {ι : Type} (U : ι → O
 
 - Tính liên tục, tính khả vi và tính hằng địa phương là các tính chất địa phương, còn tính bị chặn thì không. Hãy tìm một điều kiện khác trên các hàm, và xác định xem nó có cho một bó hay không.
 - Một bó là một hàm tử, một không gian trên $X$, và một họ các thớ được dán bởi các lát cắt. Trong ba cách nhìn này, cách nào làm cho mỗi chứng minh của chương dễ nhất?
-- Một dự án nhỏ: với gói `sheaf`, hãy tính bó hóa của các tiền bó ngẫu nhiên trên $29$ tôpô trên $3$ điểm, và kiểm tra @thm:shv-stalks-iso trên các ánh xạ đơn vị.
+- Một dự án nhỏ: với gói `sheaf`, hãy tính bó hóa của các tiền bó ngẫu nhiên trên $29$ tôpô trên $3$ điểm, và kiểm tra rằng mỗi ánh xạ đơn vị $\eta \colon P \to P^{\#}$ là một song ánh trên các thớ.

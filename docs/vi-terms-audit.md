@@ -1328,6 +1328,24 @@ F6 Chapter 12 (presheaves and sheaves) chose these words. The registry gives ph�
 | unit (of a ring); proper ideal; ring homomorphism | phần tử khả nghịch; iđêan thực sự; đồng cấu vành |
 | Talk about it | Cùng trao đổi |
 
+F6 Chapter 13 (category theory in Mathlib) chose these words. Lean names, tactic names and file paths stay in English. The words for the Lean side follow vi F7: lớp kiểu, thể hiện, hạng thức, ép kiểu, tactic. Bundled is đóng gói, and the carrier of a bundled object is kiểu nền in every file. Sections of a functor into types are lát cắt, as in Chapter 12.
+
+| English | Vietnamese |
+|---|---|
+| bundled; semi-bundled; unbundled | đóng gói; nửa đóng gói; không đóng gói |
+| carrier; instance; type class | kiểu nền; thể hiện; lớp kiểu |
+| coercion; conversion; proof term | ép kiểu; phép chuyển đổi; hạng thức chứng minh |
+| namespace; declaration; attribute; abbreviation | không gian tên; khai báo; thuộc tính; viết tắt |
+| wrapper; wrap; unwrap | lớp bọc; bọc; gỡ lớp bọc |
+| default proof; auto-param; rule set | chứng minh mặc định; tham số tự động; bộ luật |
+| extensionality lemmas; imports | các bổ đề tính ngoại diên; các lệnh nhập |
+| at the version the book pins | ở phiên bản Mathlib mà cuốn sách dùng |
+| lives in (a universe); locally small | sống trong; nhỏ địa phương |
+| lift (in a lifting property) | cấu xạ nâng |
+| monadic adjunction; free group adjunction | phép liên hợp có tính đơn tử; phép liên hợp nhóm tự do |
+| residues modulo 4; reduction modulo 2 | số dư modulo 4; rút gọn modulo 2 |
+| front matter | phần đầu tập |
+
 ### 5.7 Modules (A6)
 
 The A6 front matter chose these words. They are not registry concepts. When the A6 chapters make some of them registry concepts, the registry term rules.
