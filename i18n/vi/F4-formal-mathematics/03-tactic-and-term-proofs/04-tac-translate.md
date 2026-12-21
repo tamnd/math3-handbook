@@ -1,12 +1,12 @@
 ---
 title: Từ dạng này sang dạng kia
 source: content/F4-formal-mathematics/03-tactic-and-term-proofs/04-tac-translate.md
-source_hash: "8e09ce08"
+source_hash: "30612211"
 translator: agent
 reviewed_by: ""
 ---
 
-Một chứng minh bằng tactic dựng nên một hạng thức, và Lean có thể cho bạn xem hạng thức đó. Lean cũng có thể tìm trong thư viện một hạng thức đóng được một mục tiêu. Mục này dùng cả hai công cụ: `show_term` biến các tactic thành một hạng thức, và `exact?` tìm một hạng thức trong Mathlib.
+Mục này dùng hai công cụ: `show_term` biến các tactic thành một hạng thức, và `exact?` tìm trong Mathlib một hạng thức đóng được một mục tiêu.
 
 ## Hạng thức của một khối tactic
 
@@ -32,7 +32,7 @@ Try this:
 
 Hạng thức thứ nhất là hạng thức của @fig:tac-opening. Dòng thứ hai dùng bộ kết hợp `<;>` của Mục 3.6: nó chạy `assumption` trên mỗi mục tiêu mà `constructor` tạo ra. Việc tìm kiếm mà `assumption` làm không để lại dấu vết nào trong hạng thức, hạng thức đó là cặp `⟨hp, hq⟩`. Trong trình soạn thảo, một cú nhấp vào gợi ý sẽ đặt `exact ⟨hp, hq⟩` vào chỗ của dòng `show_term`.
 
-Vậy hạng thức của một chứng minh bằng tactic có thể ngắn hơn nhiều so với quá trình tìm kiếm của nó, và dài hơn nhiều so với mã nguồn của nó. Một tactic như `simp` hay `linarith` tìm kiếm rồi viết ra các bước nó tìm được, và hạng thức của nó có thể dài. Hạng thức của `rw` dùng `Eq.mpr` và `congrArg`, mà Mục 3.5 sẽ giải thích. Hãy đọc những hạng thức như vậy để biết một tactic làm gì, nhưng đừng dán chúng vào tệp: tactic là mã nguồn rõ ràng hơn.
+Vậy hạng thức của một chứng minh bằng tactic có thể ngắn hơn nhiều so với quá trình tìm kiếm của nó, và dài hơn nhiều so với mã nguồn của nó. Hạng thức của `rw` dùng `Eq.mpr` và `congrArg`, mà Mục 3.5 sẽ giải thích. Hãy đọc những hạng thức như vậy để biết một tactic làm gì, nhưng đừng dán chúng vào tệp: tactic là mã nguồn rõ ràng hơn.
 
 ## Tìm trong thư viện
 
@@ -62,7 +62,7 @@ Khi không tìm được gì, `exact?` báo lỗi. Điều này có thể có ng
 
 ## Một hạng thức giữa một chứng minh bằng tactic
 
-Hai dạng trộn lẫn ở mỗi bước. Tactic `exact t` đóng mục tiêu bằng hạng thức `t`, và `refine t` dùng một hạng thức có các lỗ `?_`, mỗi lỗ trở thành một mục tiêu mới. Tactic `have h : A := t` thêm một sự kiện với một chứng minh bằng hạng thức, và `have h : A := by tac` thêm một sự kiện với một chứng minh bằng tactic. Vậy việc chọn giữa hạng thức và tactic được làm theo từng dòng, không phải một lần cho cả chứng minh.
+Hai dạng trộn lẫn ở mỗi bước, qua `exact`, `refine` và `have`. Vậy việc chọn giữa hạng thức và tactic được làm theo từng dòng, không phải một lần cho cả chứng minh.
 
 ```lean
 example (p q r : Prop) (hp : p) (hqr : q ∧ r) : (p ∧ q) ∧ r := by

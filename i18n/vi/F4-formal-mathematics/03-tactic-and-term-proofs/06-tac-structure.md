@@ -1,12 +1,12 @@
 ---
 title: Chứng minh có cấu trúc
 source: content/F4-formal-mathematics/03-tactic-and-term-proofs/06-tac-structure.md
-source_hash: "719ceeb7"
+source_hash: "260fa6fe"
 translator: agent
 reviewed_by: ""
 ---
 
-Một chứng minh mười dòng có thể đọc như một danh sách. Một chứng minh năm mươi dòng cần một cấu trúc: người đọc phải thấy những sự kiện nào được chứng minh, theo thứ tự nào, và mỗi trường hợp kết thúc ở đâu. Lean có các công cụ cho việc này, và đó cũng là những công cụ một chứng minh trên giấy dùng: các bước có tên, sự quy giản mục tiêu, và các trường hợp. Mục này trình bày chúng, cùng các quy tắc trình bày mà Mathlib tuân theo.
+Một chứng minh mười dòng có thể đọc như một danh sách. Một chứng minh năm mươi dòng cần một cấu trúc: người đọc phải thấy những sự kiện nào được chứng minh, theo thứ tự nào, và mỗi trường hợp kết thúc ở đâu. Lean có các công cụ cho việc này, và đó cũng là những công cụ một chứng minh trên giấy dùng: các bước có tên, sự quy giản mục tiêu, và các trường hợp.
 
 ## Các bước có tên: have và suffices
 
@@ -123,8 +123,6 @@ Mathlib giữ một phong cách cho các chứng minh, và các quy tắc của 
 - Một tên cho mỗi giả thiết mà chứng minh dùng về sau, đặt tại chỗ nó xuất hiện: trong `intro`, `obtain`, `case` hoặc `have`.
 - Một `have` cùng kiểu của nó cho mỗi sự kiện mà người đọc cần biết, và `suffices` khi một sự quy giản mục tiêu là ý tưởng.
 - Không để lại `show_term` hay `exact?` trong một chứng minh đã xong.
-
-Một chứng minh theo các quy tắc này dài hơn một chứng minh không theo, vài dòng. Nhưng mỗi dòng nói một điều, và khung infoview chỉ cần để kiểm tra một bước, không phải để tìm hiểu chứng minh làm gì.
 
 ::: check chk:tac-structure
 1. Hãy viết lại chứng minh bằng `suffices` ở trên với `have` ở chỗ của `suffices`.

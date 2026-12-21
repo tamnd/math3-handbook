@@ -2,7 +2,7 @@
 title: The tactic state
 ---
 
-A proof in tactic mode starts with `by`, and after `by` comes a list of tactics. Between two tactics, Lean keeps a record of what is left to prove. The infoview shows this record, and it is the thing that a tactic acts on. This section says what the record is, and how a list of tactics turns into a term.
+A proof in tactic mode starts with `by`, and after `by` comes a list of tactics. Between two tactics, Lean keeps a record of what is left to prove. The infoview shows this record, and it is the thing that a tactic acts on.
 
 ## Goals and hypotheses
 
@@ -74,7 +74,7 @@ The **proof term** of a theorem is the term, with no metavariables, that Lean st
 A **tactic proof** of a statement $B$ is a list of tactics after `by`. Lean runs it on the state with the one goal $B$. Each tactic changes the state and fills some holes of the proof term. The proof is complete when the state has no goals, and then the filled term is the proof term.
 :::
 
-A tactic proof is a program, and the proof term is its output. You do not need to see the term to write the proof, in the same way as you do not need to see the machine code of a program. But the term is there, and some questions about a proof are questions about its term: how long it is, which lemmas it uses, which axioms it needs.
+A tactic proof is a program, and the proof term is its output. You do not need to see the term to write the proof, but some questions about a proof are questions about its term: how long it is, which lemmas it uses, which axioms it needs.
 
 ## Several goals and the focus dot
 
@@ -97,7 +97,7 @@ hq : q
 ⊢ q
 ```
 
-The error lists the goals that are left, with their names. With the focus dot, each part of a proof says where it ends. This is the same as in a proof on paper with cases, where each case ends with its own conclusion. Section 3.6 returns to the layout of long proofs.
+The error lists the goals that are left, with their names. With the focus dot, each part of a proof says where it ends. Section 3.6 returns to the layout of long proofs.
 
 ::: check chk:tac-state
 1. In the proof of `F4.and_intro'`, which metavariables are there after `constructor`, and what are their types?
