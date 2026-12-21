@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/solutions.md
-source_hash: "a568b4cd"
+source_hash: "0d575d03"
 translator: agent
 reviewed_by: ""
 ---
