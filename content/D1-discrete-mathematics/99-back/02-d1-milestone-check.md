@@ -8,7 +8,7 @@ This check tests the milestone of the book: you can count finite objects and pro
 
 1. A password has 6 characters, each a letter from the 26 letters or a digit from the 10 digits. How many passwords contain at least one digit? Name the rules that you use.
 2. How many words can you make from all nine letters of COMMITTEE? How many solutions does $x_1 + x_2 + x_3 = 15$ have in integers with $x_1 \ge 2$, $x_2 \ge 3$ and $x_3 \ge 0$?
-3. Prove by counting that $\sum_{k=0}^{n} k \binom{n}{k} = n \, 2^{n-1}$ for $n \ge 1$. Then count the lattice paths from $(0, 0)$ to $(5, 3)$ with unit steps right and up, and the ones among them that do not pass through $(2, 2)$.
+3. Prove by counting that $\sum_{k=0}^{n} k^2 \binom{n}{k} = n(n + 1) \, 2^{n-2}$ for $n \ge 2$. Then count the lattice paths from $(0, 0)$ to $(5, 3)$ with unit steps right and up, and the ones among them that do not pass through $(2, 2)$.
 4. Prove that every sequence of 17 distinct real numbers has an increasing or a decreasing subsequence of length 5. Give a sequence of 16 distinct numbers that has neither.
 5. Compute the number $D_5$ of derangements of $[5]$. How many integers in $\{1, \dots, 105\}$ are divisible by none of 3, 5 and 7?
 
@@ -24,7 +24,7 @@ This check tests the milestone of the book: you can count finite objects and pro
 10. Does $K_{2,3}$ have an Eulerian circuit, an Eulerian trail, a Hamiltonian cycle or a Hamiltonian path? Prove each answer.
 11. Find the Prüfer code of the tree on $[6]$ with the edges $12$, $13$, $34$, $35$ and $56$. Which tree on $[6]$ has the code $(4, 4, 4, 4)$? How many trees are there on the vertex set $[5]$?
 12. The bipartite graph $G$ has the parts $\{x_1, x_2, x_3, x_4\}$ and $\{y_1, y_2, y_3, y_4\}$, and the edges $x_1 y_1$, $x_1 y_2$, $x_2 y_1$, $x_3 y_1$, $x_4 y_2$, $x_4 y_3$ and $x_4 y_4$. Find a set that fails Hall's condition. Find a largest matching and a smallest vertex cover, and check Kőnig's theorem on them.
-13. A connected plane graph has 8 vertices, and each of its faces is bounded by a triangle. How many edges and faces does it have? Prove that if $G$ is a simple graph with 11 vertices, then $G$ or its complement is not planar. Find the chromatic index of $K_5$.
+13. A connected plane graph has 8 vertices, and each of its faces is bounded by a triangle. How many edges and faces does it have? Prove that if $G$ is a simple graph with 11 vertices, then $G$ or its complement is not planar. The wheel $W_n$ is the cycle $C_n$ with one more vertex joined to all $n$ vertices of the cycle. Find the chromatic numbers of $W_5$ and $W_6$.
 14. Prove that $R(3, 3) = 6$. Then use the split at a vertex to prove that $R(3, 4) \le 10$.
 
 ## Chance and cost
