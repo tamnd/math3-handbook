@@ -38,7 +38,7 @@ By induction on $A$. For a variable this is the condition on $V$, and for $\bot$
 Take two worlds $w_0 \leq w_1$, with $V(w_0) = \emptyset$ and $V(w_1) = \{p\}$. At $w_0$ the fact $p$ is not yet established, but it will be. Then $w_0 \nVdash p$, and $w_0 \nVdash \neg p$ since $w_1 \Vdash p$. So $w_0 \nVdash p \vee \neg p$. In the same model, neither world forces $\neg p$, so $w_0 \Vdash \neg\neg p$; since $w_0 \nVdash p$, $w_0 \nVdash \neg\neg p \to p$. For Peirce's law, $w_0 \nVdash p \to q$ since $w_1 \Vdash p$ and $w_1 \nVdash q$, and $w_1 \Vdash p$; so both worlds force $(p \to q) \to p$, and $w_0$ does not force $p$. @fig:cuho-kripke draws this model with two others.
 
 ::: figure fig:cuho-kripke {fig=f7-cuho-kripke width=1.0}
-Three Kripke models, drawn with the order going up. Each world shows its variables, and the formulas under each model are not forced at its root. Left: $w_0 \leq w_1$ with $p$ at $w_1$, which refutes $p \vee \neg p$, $\neg\neg p \to p$ and Peirce's law. Middle: a root $w_0$ with two worlds above it, $p$ at one and nothing at the other, which refutes $\neg p \vee \neg\neg p$: the root forces neither $\neg p$, because of the left world, nor $\neg\neg p$, because of the right world. Right: a root with $p$ and $q$ at one world above it and $p$ and $r$ at the other, which refutes $(p \to q \vee r) \to (p \to q) \vee (p \to r)$.
+Three Kripke models, drawn with the order going up. Each world shows its variables, and the formulas under each model are not forced at its root. Left: $w_0 \leq w_1$ with $p$ at $w_1$, which refutes $p \vee \neg p$, $\neg\neg p \to p$ and Peirce's law. Middle: a root $w_0$ with two worlds above it, $p$ at one and nothing at the other, which refutes $\neg p \vee \neg\neg p$. The root forces neither $\neg p$, because of the left world, nor $\neg\neg p$, because of the right world. Right: a root with $p$ and $q$ at one world above it and $p$ and $r$ at the other, which refutes $(p \to q \vee r) \to (p \to q) \vee (p \to r)$.
 :::
 
 ## Soundness
@@ -58,7 +58,7 @@ The rule RAA is not sound for Kripke models: the model above forces $\neg\neg p$
 The program tries all small models. It takes the orders to be trees with the root $w_0$, which is enough by @exr:cuho-unravel, and it takes $V$ to be given by a set of worlds for each variable, closed upwards.
 
 ::: algorithm alg:cuho-kripke (Search for a countermodel)
-Input: a formula $A$ and a number $m$. Output: a Kripke model whose order is a tree with at most $m$ worlds and whose root does not force $A$, with the fewest worlds possible, or the answer that there is none of that size.
+Input: a formula $A$ and a number $m$. Output: a Kripke model whose order is a tree with at most $m$ worlds and whose root does not force $A$, with the fewest worlds possible, or the answer that none exists.
 
 1. For $n = 1, 2, \dots, m$:
 2. For each tree on the worlds $w_0, \dots, w_{n-1}$, given by a parent $w_j$ with $j < i$ for each $w_i$ with $i \geq 1$:
@@ -219,7 +219,7 @@ w0 {}; w1 > w0 {}; w2 > w0 {}; w3 > w1 {}; w4 > w1, w2 {p}
 @fig:cuho-canonical draws the model. The world $w_2$ knows $\neg\neg p$ but not $p$, and $w_4$ above it knows $p$; so $w_2$ does not force $\neg\neg p \to p$, and neither does $w_0$ below it. This is the two-world countermodel again, inside a larger model.
 
 ::: figure fig:cuho-canonical {fig=f7-cuho-canonical width=0.8}
-The canonical model of $\neg\neg p \to p$. Each world is a prime theory of the five subformulas, drawn as a box with its formulas, and a line joins two worlds when the lower one is a subset of the upper one with no world between. The worlds that do not force $\neg\neg p \to p$, $w_0$ and $w_2$, are marked. Only $w_4$ contains $p$.
+The canonical model of $\neg\neg p \to p$. Each world is a prime theory of the five subformulas, drawn as a box with its formulas. A line joins two worlds when the lower one is a subset of the upper one with no world between. The worlds that do not force $\neg\neg p \to p$, $w_0$ and $w_2$, are marked. Only $w_4$ contains $p$.
 :::
 
 The theorem gives a second decision method, which works for all formulas: by the proof of the theorem, $A$ is derivable if and only if every world of the canonical model of $A$ forces $A$.
