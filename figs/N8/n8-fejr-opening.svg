@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.93pt" height="139.84pt" viewBox="0 0 358.93 139.84">
 <!-- figure n8-fejr-opening from figs/N8/n8-fejr-opening.py, function opening; fig:fejr-opening -->
-<metadata id="m3-figure">{"name": "n8-fejr-opening", "source": "figs/N8/n8-fejr-opening.py", "function": "opening", "labels": ["fig:fejr-opening"], "sha256": "24419746d8aef5c77262f8c9907c270716a0ed273ebc64b4c83aca708fee790c", "alt": "On the interval from -pi to pi, the square wave is a step at height -1 on the left half and 1 on the right half. Its partial sum S_9 is a wavy curve that passes through 0 at the jump, rises past 1 to the marked peak 1.18233 at pi/10, and then oscillates around 1 with smaller waves."}</metadata>
+<metadata id="m3-figure">{"name": "n8-fejr-opening", "source": "figs/N8/n8-fejr-opening.py", "function": "opening", "labels": ["fig:fejr-opening"], "sha256": "15997c5a19ea253e813dee675004ed59a4ab0341464925f275243e54b4d30785", "alt": "On the interval from -pi to pi, the square wave is a step at height -1 on the left half and 1 on the right half. Its partial sum S_9 is a wavy curve that passes through 0 at the jump, rises past 1 to the marked peak 1.18233 at pi/10, and then oscillates around 1 with smaller waves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -67,7 +67,6 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 9.95 -74.55 L 9.95 -71.55 " transform="matrix(0.999, 0, 0, -0.999, -1.353, 2.242)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 187.37 -74.55 L 187.37 -71.55 " transform="matrix(0.999, 0, 0, -0.999, -1.353, 2.242)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 332.54 -74.55 L 332.54 -71.55 " transform="matrix(0.999, 0, 0, -0.999, -1.353, 2.242)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 169.74 -116.02 L 172.75 -116.02 " transform="matrix(0.999, 0, 0, -0.999, -1.353, 2.242)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 169.74 -30.07 L 172.75 -30.07 " transform="matrix(0.999, 0, 0, -0.999, -1.353, 2.242)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 9.95 -116.02 L 171.24 -116.02 " transform="matrix(0.999, 0, 0, -0.999, -1.353, 2.242)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 171.24 -30.07 L 332.54 -30.07 " transform="matrix(0.999, 0, 0, -0.999, -1.353, 2.242)"/>
@@ -93,10 +92,6 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="328.451" y="82.892"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="156.565" y="120.544"/>
-<use xlink:href="#glyph-1-2" x="161.724" y="120.544"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="161.724" y="34.695"/>

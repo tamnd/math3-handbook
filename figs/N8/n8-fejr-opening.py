@@ -31,7 +31,7 @@ ALT = ("On the interval from -pi to pi, the square wave is a step at height -1 o
 @figure("n8-fejr-opening", size=(FULL * 0.95, 2.0), aspect="auto", alt=ALT)
 def opening(c):
     c.axes(-PI - 0.1, PI + 0.3, -1.45, 1.5, xlabel=r"\theta", ylabel="", xticks=[-PI, PI / 10, PI],
-           xticklabels=[r"-\pi", r"\frac{\pi}{10}", r"\pi"], yticks=[-1, 1], over=0.2, zero="")
+           xticklabels=[r"-\pi", r"\frac{\pi}{10}", r"\pi"], yticks=[1], over=0.2, zero="")
     c.segment((-PI, -1), (0, -1), color="ink", width=1.0)
     c.segment((0, 1), (PI, 1), color="ink", width=1.0)
     c.function(S, -PI, PI, n=900, color="accent")

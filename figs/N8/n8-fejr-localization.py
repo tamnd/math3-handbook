@@ -48,7 +48,7 @@ ALT = ("Two panels. Left: the square wave w and the function g, which is 1 betwe
 def localization(left, right):
     for c in (left, right):
         c.axes(-PI - 0.1, PI + 0.3, -1.4, 1.5, xlabel=r"\theta", ylabel="", xticks=[-PI, PI / 2, PI],
-               xticklabels=[r"-\pi", r"\frac{\pi}{2}", r"\pi"], yticks=[-1, 1], over=0.2, zero="")
+               xticklabels=[r"-\pi", r"\frac{\pi}{2}", r"\pi"], yticks=[1], over=0.2, zero="")
         c.region([(A, -1.4), (B, -1.4), (B, 1.5), (A, 1.5)], color="muted", k=0.88)
     left.function(lambda x: Sw(20, x), -PI, PI, n=700, color="series1", width=0.8)
     left.function(lambda x: Sg(20, x), -PI, PI, n=700, color="series2", width=0.8, dash="dashed")

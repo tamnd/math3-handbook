@@ -38,7 +38,7 @@ ALT = ("Two panels. Left: on the interval from -pi to pi, the Fejer means sigma_
 @figure("n8-fejr-fejer-means", size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", alt=ALT)
 def means(left, right):
     left.axes(-PI - 0.1, PI + 0.3, -1.4, 1.5, xlabel=r"\theta", ylabel="", xticks=[-PI, PI],
-              xticklabels=[r"-\pi", r"\pi"], yticks=[-1, 1], over=0.2, zero="")
+              xticklabels=[r"-\pi", r"\pi"], yticks=[1], over=0.2, zero="")
     left.function(lambda x: sigma(9, x), -PI, PI, n=600, color="series1", width=0.9, dash="dashed")
     left.function(lambda x: sigma(99, x), -PI, PI, n=1200, color="series2", width=0.9)
     left.label((1.5, sigma(9, 1.5)), r"\sigma_9 w", pos="below", size="scriptsize", color="series1", gap=4)
