@@ -1,7 +1,7 @@
 ---
 title: Cônic trong mặt phẳng
 source: content/G2-classical-geometry/06-conics-quadrics/01-cnq-conics.md
-source_hash: "d4ec84f1"
+source_hash: "19425047"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ là cônic với tiêu điểm $F$, đường chuẩn $d$ và tâm sai $e$.
 Cônic của @def:cnq-conic-focus là một elip khi $e < 1$, một parabol khi $e = 1$ và một hypebol khi $e > 1$. Số $e$ là [[eccentricity|tâm sai]] của nó.
 :::
 
-@fig:cnq-focus-directrix cho thấy một cônic của mỗi loại với cùng một tiêu điểm và đường chuẩn. Tâm sai đo đường cong cách một đường tròn bao xa: một $e$ nhỏ cho một elip gần tròn, và một $e$ lớn cho một hypebol với các nhánh gần thẳng.
+@fig:cnq-focus-directrix cho thấy một cônic của mỗi loại với cùng một tiêu điểm và đường chuẩn.
 
 ::: figure fig:cnq-focus-directrix {fig=g2-cnq-focus-directrix}
 Ba cônic với tiêu điểm $F$ và đường chuẩn $d$. (a) Elip với $e = 1/2$. (b) Parabol với $e = 1$. (c) Hypebol với $e = 2$, với cả hai nhánh. Tại mỗi điểm $P$ được đánh dấu, đoạn $PF$ có độ dài bằng $e$ lần độ dài đoạn từ $P$ đến $d$.
@@ -105,7 +105,7 @@ theo bất đẳng thức tam giác. Bây giờ cho $g(X) = x^2/a^2 + y^2/b^2 - 
 Với phần 2, cho $\ell$ là đường phân giác của góc $FPD$. Vì $|PF| = |PD|$, phép phản xạ qua $\ell$ hoán đổi $F$ và $D$. Với $X \in \ell$ và $X \ne P$, ta có $|XF| = |XD| > \operatorname{dist}(X, d)$, vì $XD$ không vuông góc với $d$. Vậy $q(X) = |XF|^2 - \operatorname{dist}(X, d)^2$, một đa thức bậc $2$, dương trên $\ell$ trừ tại $P$.
 :::
 
-Vậy một tia sáng từ một tiêu điểm của một gương elip đi đến tiêu điểm kia, và các tia song song với trục của một gương parabol gặp nhau tại tiêu điểm. @fig:cnq-reflective cho thấy cả hai. Đây là lý do một ăng-ten chảo có hình dạng một mặt paraboloid, mặt quét ra bởi một parabol quay quanh trục của nó. Hypebol cũng có một tính chất phản xạ (@exr:cnq-hyperbola-reflect).
+Vậy một tia sáng từ một tiêu điểm của một gương elip đi đến tiêu điểm kia, và các tia song song với trục của một gương parabol gặp nhau tại tiêu điểm. @fig:cnq-reflective cho thấy cả hai. Hypebol cũng có một tính chất phản xạ (@exr:cnq-hyperbola-reflect).
 
 ::: figure fig:cnq-reflective {fig=g2-cnq-reflective}
 Tính chất phản xạ. (a) Tại một điểm $P$ của một elip, tiếp tuyến tạo các góc bằng nhau với $PF_1$ và $PF_2$. (b) Tại một điểm $P$ của một parabol, tiếp tuyến tạo các góc bằng nhau với $PF$ và với tia đi vào $P$ song song với trục.

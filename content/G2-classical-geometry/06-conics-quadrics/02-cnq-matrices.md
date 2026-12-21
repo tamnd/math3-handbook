@@ -31,7 +31,7 @@ Let $x = M x' + t$ be an affine map with an invertible matrix $M$. In the coordi
 $$ \hat M = \begin{pmatrix} M & t \\ 0 & 1 \end{pmatrix} . $$
 So $q(M x' + t) = \hat x'^{\mathsf T} (\hat M^{\mathsf T} \hat A \hat M) \hat x'$. In the new coordinates the conic has the matrix
 $$ \hat A' = \hat M^{\mathsf T} \hat A \hat M , \qquad \text{with the quadratic part} \qquad A' = M^{\mathsf T} A M . $$ {#eq:cnq-change}
-The new matrices are congruent to the old ones (@def:form-congruent). By Sylvester's law of inertia (@thm:form-sylvester), $A'$ has the signature of $A$, and $\hat A'$ has the signature of $\hat A$. The determinants change by a positive factor: $\det \hat A' = (\det M)^2 \det \hat A$ and $\det A' = (\det M)^2 \det A$. Replacing $q$ by $\lambda q$ multiplies the determinants by $\lambda^3$ and $\lambda^2$. If $\lambda < 0$, it swaps the two numbers of each signature.
+The new matrices are congruent to the old ones (@def:form-congruent). By Sylvester's law of inertia (@thm:form-sylvester), $A'$ has the signature of $A$, and $\hat A'$ has the signature of $\hat A$. The determinants change by a positive factor: $\det \hat A' = (\det M)^2 \det \hat A$ and $\det A' = (\det M)^2 \det A$.
 
 A translation $x = x' + t$ changes the linear part to $A t + b$ and the constant to $q(t)$. If $A$ is invertible, the point $t = -A^{-1} b$ removes the linear part. It is the centre of the conic, and $q(t + x') = x'^{\mathsf T} A x' + q(t)$. If $\det A = 0$, there may be no centre: the parabola $x_1^2 - x_2$ has none.
 

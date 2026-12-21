@@ -1,12 +1,12 @@
 ---
 title: Năm điểm
 source: content/G2-classical-geometry/06-conics-quadrics/06-cnq-five-points.md
-source_hash: "4e3d7961"
+source_hash: "2aac2ca4"
 translator: agent
 reviewed_by: ""
 ---
 
-Hai điểm xác định một đường thẳng. Bao nhiêu điểm xác định một cônic? Một cônic $q = a_{11} x^2 + 2 a_{12} xy + a_{22} y^2 + 2 b_1 x + 2 b_2 y + c$ có sáu hệ số, và chỉ các tỉ số của chúng là quan trọng. Mỗi điểm mà cônic phải đi qua cho một phương trình tuyến tính đối với chúng. Vậy ta chờ đợi năm điểm xác định một cônic, như hai điểm xác định một đường thẳng và ba điểm xác định một đường tròn. @fig:cnq-five-points cho thấy năm điểm và cônic của chúng. Mục này chứng minh rằng phép đếm là đúng, và cho biết khi nào nó sai.
+Hai điểm xác định một đường thẳng. Bao nhiêu điểm xác định một cônic? Một cônic $q = a_{11} x^2 + 2 a_{12} xy + a_{22} y^2 + 2 b_1 x + 2 b_2 y + c$ có sáu hệ số, và chỉ các tỉ số của chúng là quan trọng. Mỗi điểm mà cônic phải đi qua cho một phương trình tuyến tính đối với chúng. Vậy ta chờ đợi năm điểm xác định một cônic. @fig:cnq-five-points cho thấy năm điểm và cônic của chúng.
 
 ## Tiếp tuyến
 
@@ -28,7 +28,7 @@ Nếu $A P + b = 0$, thì $\hat A \hat P = 0$, mỗi đường thẳng đi qua $
 Đường thẳng với phương $v$ là một tiếp tuyến khi và chỉ khi $v \cdot (A P + b) = 0$. Nếu $A P + b \ne 0$, các phương $v$ này tạo thành một đường thẳng đi qua $0$, và tiếp tuyến là $(A P + b) \cdot (x - P) = 0$. Khai triển: $(A P + b) \cdot x - P^{\mathsf T} A P - b \cdot P = (A P + b) \cdot x + b \cdot P + c - q(P)$. Vì $q(P) = 0$, biểu thức này là $\hat P^{\mathsf T} \hat A \hat x$. Nếu $A P + b = 0$, thì $0 = q(P) = P^{\mathsf T} (A P + b) + b \cdot P + c = b \cdot P + c$, chính là phần tử cuối của $\hat A \hat P$. Vậy $\hat A \hat P = 0$, và $\det \hat A = 0$.
 :::
 
-Vậy $A P + b$, một nửa gradient của $q$ tại $P$, là một pháp vectơ của tiếp tuyến. Một điểm của một cônic không suy biến có đúng một tiếp tuyến. Giao điểm của hai đường thẳng là một điểm mà mỗi đường thẳng đi qua nó là một tiếp tuyến, và chỉ các cônic suy biến mới có những điểm như vậy.
+Vậy $A P + b$, một nửa gradient của $q$ tại $P$, là một pháp vectơ của tiếp tuyến. Một điểm của một cônic không suy biến có đúng một tiếp tuyến.
 
 Công thức $\hat X^{\mathsf T} \hat A \hat x = 0$ có nghĩa với mỗi điểm $X$. Nếu $X$ không nằm trên cônic, nó cho [[pole-and-polar>|đường đối cực]] của $X$, mà Chương 9 nghiên cứu. Nếu tiếp tuyến tại $T$ đi qua $X$, thì $\hat X^{\mathsf T} \hat A \hat T = \hat T^{\mathsf T} \hat A \hat X = 0$, nên $T$ nằm trên đường đối cực của $X$. Chẳng hạn, đường đối cực của $(2, 0)$ đối với đường tròn $x^2 + y^2 - 1$ là $2x - 1 = 0$, và các tiếp tuyến kẻ từ $(2, 0)$ tiếp xúc với đường tròn tại $(1/2, \pm \sqrt3/2)$.
 
@@ -64,7 +64,7 @@ Với phần 2, cho $q_1$ và $q_2$ là các cônic đi qua năm điểm mà kh�
 Với phần 3, nhắc lại từ @sec:cnq-matrices rằng các điểm thực của một cônic suy biến nằm trên nhiều nhất hai đường thẳng. Nếu cônic đi qua năm điểm suy biến, ba trong các điểm sẽ nằm trên một trong các đường thẳng này. Ngược lại, nếu ba trong các điểm nằm trên một đường thẳng, mỗi cônic đi qua chúng chứa đường thẳng đó theo @lem:cnq-line-in-conic.
 :::
 
-Trong phần 2 điều kiện là cần thiết: nếu $P_1, \dots, P_4$ nằm trên một đường thẳng $\ell$, mỗi tích $\ell m$ với một đường thẳng $m$ đi qua $P_5$ là một cônic đi qua năm điểm. Để tính cônic, ta giải năm phương trình.
+Trong phần 2 điều kiện là cần thiết: nếu $P_1, \dots, P_4$ nằm trên một đường thẳng $\ell$, mỗi tích $\ell m$ với một đường thẳng $m$ đi qua $P_5$ là một cônic đi qua năm điểm.
 
 ::: example ex:cnq-five-points (Cônic đi qua năm điểm)
 Cho $P_1 = (0, 0)$, $P_2 = (3, 1)$, $P_3 = (1, 3)$, $P_4 = (-1, 2)$, $P_5 = (2, -1)$, và viết $q = a x^2 + h xy + a' y^2 + d x + e y + c$. Điểm $P_1$ cho $c = 0$. Đổi chỗ $x$ và $y$ hoán đổi $P_2$ với $P_3$ và $P_4$ với $P_5$, nên cônic đối xứng, với $a' = a$ và $e = d$. Các điểm còn lại cho
