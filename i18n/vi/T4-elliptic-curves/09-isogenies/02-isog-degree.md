@@ -1,7 +1,7 @@
 ---
 title: "Bậc của một đẳng giống"
 source: content/T4-elliptic-curves/09-isogenies/02-isog-degree.md
-source_hash: "00000000"
+source_hash: "1edc96b2"
 translator: agent
 reviewed_by: ""
 ---

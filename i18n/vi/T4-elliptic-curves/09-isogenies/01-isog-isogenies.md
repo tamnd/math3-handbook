@@ -1,7 +1,7 @@
 ---
 title: "Đẳng giống"
 source: content/T4-elliptic-curves/09-isogenies/01-isog-isogenies.md
-source_hash: "00000000"
+source_hash: "a8469ea8"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Trường hàm $\overline{K}(E)$ là trường các phân thức của $\overlin
 
 Một $h$ khác không chỉ triệt tiêu tại hữu hạn điểm. Thật vậy, $N = a^2 - b^2f \neq 0$ vì $f$ không phải là một bình phương, và $h(P) = 0$ cho $N(x_0) = h(P)\,(a(x_0) - b(x_0)y_0) = 0$.
 
-Cho $E' : y^2 = g(x)$ là một đường cong thứ hai có dạng @eq:isog-curve. Một *ánh xạ hữu tỉ* $\phi : E \to E'$ là một cặp $(R_1, R_2)$ gồm các phần tử của $\overline{K}(E)$ với $R_2^2 = g(R_1)$. Nó gửi $P$ tới $(R_1(P), R_2(P))$ ở mọi nơi cả hai đều xác định. Ta tạm công nhận rằng nó mở rộng được lên toàn bộ $E(\overline{K})$ [@silverman2009, Proposition II.2.1]. Theo đoạn trước, hai ánh xạ hữu tỉ trùng nhau tại vô hạn điểm thì bằng nhau. Ánh xạ nhận giá trị $O'$ tại mọi điểm được coi là ánh xạ hằng. Ánh xạ được gọi là *xác định trên* $K$ khi $R_1, R_2 \in K(E)$.
+Cho $E' : y^2 = g(x)$ là một đường cong thứ hai có dạng @eq:isog-curve. Một *ánh xạ hữu tỉ* $\phi : E \to E'$ là một cặp $(R_1, R_2)$ gồm các phần tử của $\overline{K}(E)$ với $R_2^2 = g(R_1)$. Nó gửi $P$ tới $(R_1(P), R_2(P))$ ở mọi nơi cả hai đều xác định. Ta tạm thừa nhận rằng nó mở rộng được lên toàn bộ $E(\overline{K})$ [@silverman2009, Proposition II.2.1]. Theo đoạn trước, hai ánh xạ hữu tỉ trùng nhau tại vô hạn điểm thì bằng nhau. Ánh xạ nhận giá trị $O'$ tại mọi điểm được coi là ánh xạ hằng. Ánh xạ được gọi là *xác định trên* $K$ khi $R_1, R_2 \in K(E)$.
 
 ::: definition def:isog-isogeny (Đẳng giống)
 Cho $E$ và $E'$ là các đường cong eliptic trên $K$. Một **đẳng giống** $\phi : E \to E'$ là một ánh xạ hữu tỉ không phải ánh xạ hằng và gửi $O$ tới $O'$. Hai đường cong được gọi là *đẳng giống* khi có một đẳng giống từ $E$ tới $E'$. Một đẳng giống từ $E$ tới chính nó được gọi là một *tự đồng cấu* của $E$.

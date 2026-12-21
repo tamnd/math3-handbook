@@ -1,7 +1,7 @@
 ---
 title: Cặp ghép Weil và môđun Tate
 source: content/T4-elliptic-curves/09-isogenies/06-isog-weil.md
-source_hash: "00000000"
+source_hash: "57455e7c"
 translator: agent
 reviewed_by: ""
 ---

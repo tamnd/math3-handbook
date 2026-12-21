@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/T4-elliptic-curves/09-isogenies/notes.md
-source_hash: "00000000"
+source_hash: "fc45e174"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Weil định nghĩa cặp ghép của ông vào những năm 1940, như một ph
 
 ## Liên kết
 
-Chương 4 dùng đẳng giống bậc 2 của @prop:mord-two-isogeny cho định lý Mordell yếu (@thm:mord-weak). Chương 6 tạm công nhận các sự kiện của @prop:ecff-degree để chứng minh chặn Hasse. Mục 9.4 chứng minh chúng từ các sự kiện được trích dẫn về đẳng giống đối ngẫu và về $c_\phi$. A5, Chương 12, đã định nghĩa tôpô Krull và đặc trưng chia đường tròn được dùng trong @prop:isog-galois-gl2. A6, Chương 1, cho vành tự đồng cấu của một môđun được dùng trong mục cuối.
+Chương 4 dùng đẳng giống bậc 2 của @prop:mord-two-isogeny cho định lý Mordell yếu (@thm:mord-weak). Chương 6 tạm thừa nhận các sự kiện của @prop:ecff-degree để chứng minh chặn Hasse. Mục 9.4 chứng minh chúng từ các sự kiện được trích dẫn về đẳng giống đối ngẫu và về $c_\phi$. A5, Chương 12, đã định nghĩa tôpô Krull và đặc trưng chia đường tròn được dùng trong @prop:isog-galois-gl2. A6, Chương 1, cho vành tự đồng cấu của một môđun được dùng trong mục cuối.
 
 ## Đi tiếp từ đây
 

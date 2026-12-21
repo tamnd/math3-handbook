@@ -4,6 +4,6 @@ concepts: [isogeny, multiplication-by-n, isogeny-degree, velu-formulas, dual-iso
 figures: [t4-isog-opening, t4-isog-kernel, t4-isog-velu, t4-isog-graph, t4-isog-dual, t4-isog-i-action, t4-isog-weil, t4-isog-tate-tower]
 sources: [velu1971, deuring1941, hasse1936, tate1966, miller2004, weil1949, silverman2009, washington2008]
 source: content/T4-elliptic-curves/09-isogenies/chapter.yaml
-source_hash: "00000000"
+source_hash: "09f849a5"
 translator: agent
 reviewed_by: ""

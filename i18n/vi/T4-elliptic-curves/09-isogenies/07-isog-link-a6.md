@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: các tự đồng cấu tác động lên môđun Tate"
 source: content/T4-elliptic-curves/09-isogenies/07-isog-link-a6.md
-source_hash: "00000000"
+source_hash: "89ff3315"
 translator: agent
 reviewed_by: ""
 ---

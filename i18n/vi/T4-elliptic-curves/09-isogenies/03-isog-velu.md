@@ -1,7 +1,7 @@
 ---
 title: "Công thức Vélu"
 source: content/T4-elliptic-curves/09-isogenies/03-isog-velu.md
-source_hash: "00000000"
+source_hash: "b2351129"
 translator: agent
 reviewed_by: ""
 ---

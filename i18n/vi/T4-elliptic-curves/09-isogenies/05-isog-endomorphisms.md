@@ -1,7 +1,7 @@
 ---
 title: Vành tự đồng cấu
 source: content/T4-elliptic-curves/09-isogenies/05-isog-endomorphisms.md
-source_hash: "00000000"
+source_hash: "cc4d268f"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Các tiên đề vành đúng vì mỗi $\alpha$ là một đồng cấu. Ánh x
 Cho $E$ là một đường cong eliptic trên $K$, và $\alpha \in \operatorname{End}(E)$.
 
 1. $t = \alpha + \hat{\alpha}$ là một số nguyên, và $\alpha^2 - t\alpha + \deg \alpha = 0$. Nếu $\alpha \notin \mathbb{Z}$ thì $t^2 < 4\deg \alpha$, và $\mathbb{Z}[\alpha]$ đẳng cấu với $\mathbb{Z}[T]/(T^2 - tT + \deg \alpha)$, một vành con của một trường bậc hai ảo.
-2. Vành $\operatorname{End}(E)$ là $\mathbb{Z}$, một vành bậc hai ảo, hoặc một order trong một đại số quaternion xác định trên $\mathbb{Q}$.
+2. Vành $\operatorname{End}(E)$ là $\mathbb{Z}$, một order trong một trường bậc hai ảo, hoặc một order trong một đại số quaternion xác định trên $\mathbb{Q}$.
 3. Nếu $p = 0$ thì $\operatorname{End}(E)$ giao hoán. Với $E$ trên $\mathbb{F}_q$, nó là một order trong một đại số quaternion khi và chỉ khi $E$ siêu kỳ dị.
 :::
 
