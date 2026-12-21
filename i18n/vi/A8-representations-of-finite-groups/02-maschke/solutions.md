@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:msk-averaging
 1. $\rho(e) = \frac{1}{6}\sum_g \operatorname{sgn}(g) = \frac{3 - 3}{6} = 0$, nên $V^G = 0$.
-2. Có $6$ phép chuyển vị, $3$ tích của hai phép chuyển vị rời nhau, $8$ $3$-chu trình và $6$ $4$-chu trình, nên số đếm là $(12 + 6 \cdot 2)/24 = 1$. Tác động là bắc cầu.
+2. Có $6$ phép chuyển vị, $3$ tích của hai phép chuyển vị rời nhau, $8$ chu trình độ dài ba và $6$ chu trình độ dài bốn, nên số đếm là $(12 + 6 \cdot 2)/24 = 1$. Tác động là bắc cầu.
 3. $\rho(e)$ chiếu lên $V^G$, một biểu diễn con. Nếu $V^G = V$, thì mọi $g \in G$ tác động như ánh xạ đồng nhất và $V$ là biểu diễn tầm thường. Vậy $V^G = 0$, và $\rho(e) = 0$.
 :::
 

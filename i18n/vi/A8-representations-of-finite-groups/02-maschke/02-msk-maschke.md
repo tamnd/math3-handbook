@@ -97,7 +97,7 @@ Biểu diễn chính quy là $k[G]$ xem như môđun trên chính nó, và nó c
 Điều kiện về đặc số không thể bỏ đi, với bất kỳ nhóm nào.
 
 ::: proposition prop:msk-converse (Mệnh đề đảo của định lý Maschke)
-Nếu $\operatorname{char} k$ chia hết $|G|$, thì $k[G]$ không nửa đơn. Phần tử $N = \sum_{g \in G} g$ sinh ra một biểu diễn con $kN$ của biểu diễn chính quy, và $kN$ không có phần bù bất biến, và $N^2 = 0$.
+Nếu $\operatorname{char} k$ chia hết $|G|$, thì $k[G]$ không nửa đơn. Phần tử $N = \sum_{g \in G} g$ sinh ra một biểu diễn con $kN$ của biểu diễn chính quy, và biểu diễn con này không có phần bù bất biến, và $N^2 = 0$.
 :::
 
 ::: proof
