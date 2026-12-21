@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N8-fourier-analysis/02-convergence-summability/summary.md
-source_hash: "00000000"
+source_hash: "03b621a3"
 translator: agent
 reviewed_by: ""
 ---

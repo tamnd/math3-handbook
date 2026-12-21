@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/N8-fourier-analysis/02-convergence-summability/notes.md
-source_hash: "00000000"
+source_hash: "1168df00"
 translator: agent
 reviewed_by: ""
 ---

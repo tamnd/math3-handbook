@@ -1,7 +1,7 @@
 ---
 title: "Sự hội tụ tại một điểm"
 source: content/N8-fourier-analysis/02-convergence-summability/03-fejr-pointwise.md
-source_hash: "00000000"
+source_hash: "94a8e383"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ $$ S_N f(\theta) \to \tfrac12 \big( f(\theta+) + f(\theta-) \big) \qquad (N \to 
 :::
 
 ::: proof
-Theo @thm:bv-jordan, trên $[\theta - \eta, \theta + \eta]$, $f$ là một hằng số cộng với hiệu của hai hàm tăng. Các hàm đơn điệu có giới hạn một phía, nên $f(\theta\pm)$ tồn tại. Đặt $c = \frac12 (f(\theta+) + f(\theta-))$ và cho $\varphi$ như trong @eq:fejr-symmetric.
+Theo @thm:bv-jordan, $f$ là một hằng số cộng với hiệu của hai hàm tăng trên $[\theta - \eta, \theta + \eta]$. Các hàm đơn điệu có giới hạn một phía, nên $f(\theta\pm)$ tồn tại. Đặt $c = \frac12 (f(\theta+) + f(\theta-))$ và cho $\varphi$ như trong @eq:fejr-symmetric.
 
 Bước 1: tách $\varphi$. Trên $(0, \eta]$, $\varphi$ là tổng của $t \mapsto f(\theta + t)$ và $t \mapsto f(\theta - t)$, trừ đi một hằng số, nên nó có biến phân bị chặn ở đó, và $\varphi(t) \to 0$ khi $t \to 0+$. Đặt $\varphi(0) = 0$; thay đổi tại một điểm giữ biến phân hữu hạn và không làm thay đổi tích phân @eq:fejr-symmetric. Theo @thm:bv-jordan trên $[0, \eta]$, $\varphi = p - n$ với $p$ và $n$ tăng và $p(0) = n(0) = 0$. Các giới hạn $p(0+)$ và $n(0+)$ tồn tại và bằng nhau, vì $\varphi(0+) = 0$; gọi chúng là $d$. Đặt $\psi_1 = p - d$ và $\psi_2 = n - d$ trên $(0, \eta]$, và $\psi_1(0) = \psi_2(0) = 0$. Khi đó $\psi_1$ và $\psi_2$ tăng và không âm trên $[0, \eta]$, chúng dần tới $0$ khi $t \to 0+$, và $\varphi = \psi_1 - \psi_2$.
 

@@ -1,7 +1,7 @@
 ---
 title: "Nhân tốt"
 source: content/N8-fourier-analysis/02-convergence-summability/04-fejr-good-kernels.md
-source_hash: "00000000"
+source_hash: "884a9498"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Trên đường tròn, $\cos^2 \frac{t}{2}$ đóng vai trò của $1 - t^2$ tron
 $$ \frac{1}{2\pi} \int_{-\pi}^{\pi} \cos^{2n} \frac{t}{2} \, dt \ge \frac{1}{2\pi} \int_{-1}^{1} (1 - s^2)^n \, 2 \, ds = \frac{1}{\pi c_n} > \frac{1}{\pi \sqrt n} $$
 theo phần 2 của @lem:sw-landau-kernel. Vậy $\kappa_n < \pi \sqrt n$. Các $V_n$ dương với trung bình $1$, và với $\delta \le |t| \le \pi$,
 $$ V_n(t) \le \pi \sqrt n \, \cos^{2n} \frac{\delta}{2} \to 0 , $$
-vì $\cos \frac{\delta}{2} < 1$. Vậy các $V_n$ là các nhân tốt. Vì $\cos^2 \frac{t}{2} = \frac{1}{4} (2 + e^{it} + e^{-it})$, $V_n$ và $V_n * f$ là các đa thức lượng giác bậc $n$, và phần 2 của @thm:fejr-good-kernel chứng minh lại @cor:sw-trigonometric.
+vì $\cos \frac{\delta}{2} < 1$. Vậy các $V_n$ là các nhân tốt. Vì $\cos^2 \frac{t}{2} = \frac{1}{4} (2 + e^{it} + e^{-it})$, $V_n$ và $V_n * f$ là các đa thức lượng giác bậc $n$, và phần 2 của @thm:fejr-good-kernel chứng minh lại @cor:sw-trigonometric một lần nữa.
 :::
 
 ::: figure fig:fejr-good-kernel {fig=n8-fejr-good-kernel width=0.95}

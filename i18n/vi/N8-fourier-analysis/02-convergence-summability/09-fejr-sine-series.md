@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: chuỗi sin trong N4"
 source: content/N8-fourier-analysis/02-convergence-summability/09-fejr-sine-series.md
-source_hash: "00000000"
+source_hash: "7859e060"
 translator: agent
 reviewed_by: ""
 ---

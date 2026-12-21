@@ -1,7 +1,7 @@
 ---
 title: "Hiện tượng Gibbs"
 source: content/N8-fourier-analysis/02-convergence-summability/07-fejr-gibbs.md
-source_hash: "00000000"
+source_hash: "c71cacc7"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ for step := 0; step < 50; step++ {
 return x, Square(n, x)
 ```
 
-Các phép kiểm thử tìm được các đỉnh $1.18233$, $1.17901$ và $1.17898$ với $N = 9$, $99$ và $999$, tại các vị trí cách $\frac{\pi}{N + 1}$ không quá $10^{-12}$, và $\frac{2}{\pi} \operatorname{Si}(\pi) = 1.17898$ theo quy tắc Simpson.
+Các phép kiểm thử tìm được các đỉnh $1.18233$, $1.17901$ và $1.17898$ với $N = 9$, $99$ và $999$, tại các vị trí lệch không quá $10^{-12}$ so với $\frac{\pi}{N + 1}$, và $\frac{2}{\pi} \operatorname{Si}(\pi) = 1.17898$ theo quy tắc Simpson.
 
 ## Các bước nhảy khác, và các trung bình Fejér
 

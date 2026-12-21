@@ -1,7 +1,7 @@
 ---
 title: "Trung bình Abel và nhân Poisson"
 source: content/N8-fourier-analysis/02-convergence-summability/06-fejr-abel.md
-source_hash: "00000000"
+source_hash: "18a00ba1"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Cách thứ hai để lấy tổng một chuỗi là làm tắt dần các số hạng của nó bằng các lũy thừa của $r < 1$ rồi cho $r \to 1$. Theo định lý Abel (@thm:abel), cách này giữ nguyên tổng của các chuỗi hội tụ.
 
 ::: definition def:fejr-abel-mean (Trung bình Abel)
-Cho $\sum_{n \ge 0} a_n$ là một chuỗi số phức với $\sum_n a_n r^n$ hội tụ khi $0 \le r < 1$. **Trung bình Abel** của nó tại $r$ là $A(r) = \sum_{n \ge 0} a_n r^n$, và chuỗi khả tổng Abel về $s$ nếu $A(r) \to s$ khi $r \to 1-$. Với một hàm khả tích $f$ trên đường tròn, các trung bình Abel của chuỗi Fourier của nó là
+Cho $\sum_{n \ge 0} a_n$ là một chuỗi số phức với $\sum_n a_n r^n$ hội tụ khi $0 \le r < 1$. Tại $r$, **trung bình Abel** của nó là $A(r) = \sum_{n \ge 0} a_n r^n$, và chuỗi khả tổng Abel về $s$ nếu $A(r) \to s$ khi $r \to 1-$. Với một hàm khả tích $f$ trên đường tròn, các trung bình Abel của chuỗi Fourier của nó là
 $$ A_r f(\theta) = \sum_{n \in \mathbb{Z}} r^{|n|} \hat f(n) e^{in\theta} . $$ {#eq:fejr-abel-mean}
 :::
 
@@ -81,7 +81,7 @@ Chiều ngược lại không đúng (@exr:fejr-abel-not-cesaro). Các điều k
 1. đầu vào: các số hạng $a_0, \dots, a_{M-1}$ và một số $r \in [0, 1)$
 2. đặt $s = 0$ và $t = 0$
 3. với $n = 0, \dots, M - 1$: cộng $a_n$ vào $s$, cộng $s$ vào $t$, và đặt $\sigma_n = t / (n + 1)$
-4. đặt $v = 0$; với $n$ chạy từ $M - 1$ giảm xuống $0$, đặt $v = vr + a_n$
+4. đặt $v = 0$; với $n = M - 1$ giảm dần xuống $0$, đặt $v = vr + a_n$
 5. trả về $\sigma_0, \dots, \sigma_{M-1}$ và trung bình Abel đã cắt cụt $v$
 :::
 
@@ -96,7 +96,7 @@ for n, an := range a {
 return sigma
 ```
 
-Với chuỗi Grandi, các phép kiểm thử tìm được $\sigma_2 = \frac23$ và $\sigma_{100000}$ cách $\frac12$ không quá $10^{-5}$. Với $\sum (-1)^n n$, trung bình Abel tại $r = 0.999$ cách $-\frac14$ không quá $10^{-6}$, trong khi $\sigma_{9999}$ và $\sigma_{10000}$ gần $-\frac12$ và $0$.
+Với chuỗi Grandi, các phép kiểm thử tìm được $\sigma_2 = \frac23$ và $\sigma_{100000}$ lệch không quá $10^{-5}$ so với $\frac12$. Với $\sum (-1)^n n$, trung bình Abel tại $r = 0.999$ lệch không quá $10^{-6}$ so với $-\frac14$, trong khi $\sigma_{9999}$ và $\sigma_{10000}$ gần $-\frac12$ và $0$.
 
 ::: check chk:fejr-abel
 1. Tính trung bình Abel của $f(\theta) = \cos 2\theta$, và so sánh nó với hàm điều hòa $x^2 - y^2$ của N5.

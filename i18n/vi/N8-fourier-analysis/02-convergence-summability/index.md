@@ -1,7 +1,7 @@
 ---
 title: "Hội tụ và khả tổng: nhân Dirichlet và nhân Fejér"
 source: content/N8-fourier-analysis/02-convergence-summability/index.md
-source_hash: "00000000"
+source_hash: "b8eae8dc"
 translator: agent
 reviewed_by: ""
 ---

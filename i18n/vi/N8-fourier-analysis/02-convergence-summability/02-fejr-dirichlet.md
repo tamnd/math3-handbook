@@ -1,7 +1,7 @@
 ---
 title: "Nhân Dirichlet"
 source: content/N8-fourier-analysis/02-convergence-summability/02-fejr-dirichlet.md
-source_hash: "00000000"
+source_hash: "d29a7a60"
 translator: agent
 reviewed_by: ""
 ---

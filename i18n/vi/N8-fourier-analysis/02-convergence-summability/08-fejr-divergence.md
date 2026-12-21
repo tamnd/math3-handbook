@@ -1,7 +1,7 @@
 ---
 title: "Sự phân kỳ"
 source: content/N8-fourier-analysis/02-convergence-summability/08-fejr-divergence.md
-source_hash: "00000000"
+source_hash: "c08219d3"
 translator: agent
 reviewed_by: ""
 ---

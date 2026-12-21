@@ -1,7 +1,7 @@
 ---
 title: "Hai sóng và một lời cảnh báo"
 source: content/N8-fourier-analysis/02-convergence-summability/01-fejr-examples.md
-source_hash: "00000000"
+source_hash: "932636b2"
 translator: agent
 reviewed_by: ""
 ---
