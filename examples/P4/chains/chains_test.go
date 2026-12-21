@@ -274,3 +274,73 @@ func TestConvergence(t *testing.T) {
 	near(t, "P^122(0, 4) -> 3 pi(4) = 4/7", pow[122][4], 4.0/7, 1e-9)
 	near(t, "3 pi(0)", 3*pi[0], 5.0/7, 1e-15)
 }
+
+// TestExercises checks the numbers that the exercises, the solutions and the answers to the checks quote.
+func TestExercises(t *testing.T) {
+	a, b := 269.0/2148, 0.5
+	piWet := a / (a + b)
+	near(t, "wet followed by wet", 265.0/530, 0.5, 0)
+	near(t, "(1 - a)^14", math.Pow(1-a, 14), 0.1536, 0.00005)
+	near(t, "(1 - a)^43", math.Pow(1-a, 43), 0.0032, 0.00005)
+	near(t, "241 (1 - a)^43", 241*math.Pow(1-a, 43), 0.76, 0.005)
+	near(t, "mean excursion from dry 1 + 2a", 1+2*a, 1343.0/1074, 1e-12)
+	p2 := TwoStatePower(a, b, 2)
+	near(t, "P^2(0, 1)", p2[0][1], 0.1722, 0.00005)
+	near(t, "P^2(0, 1) = a(2 - a - b)", p2[0][1], a*(2-a-b), 1e-12)
+	near(t, "P^2(1, 1)", p2[1][1], 0.3126, 0.00005)
+	lam := 1 - a - b
+	if math.Pow(lam, 5)*piWet < 1e-3 || math.Pow(lam, 6)*piWet >= 1e-3 {
+		t.Errorf("lambda^n pi(1) crosses 1e-3 elsewhere")
+	}
+	near(t, "stationary mean of the dry counter", piWet*b/(a*a), 6.39, 0.005)
+	pi0 := 1 - piWet
+	near(t, "pi_2(0, 0)", pi0*(1-a), 0.6996, 0.00005)
+	near(t, "dry pairs of the record", 1879.0/2678, 0.7016, 0.00005)
+
+	// The walk on Z with p = 0.6 visits 0 on average 1/|p - q| = 5 times.
+	s, u := 0.0, 1.0
+	for n := 0; n < 3000; n++ {
+		s += u
+		u *= float64(2*n+1) * float64(2*n+2) / float64((n+1)*(n+1)) * 0.6 * 0.4
+	}
+	near(t, "sum of P^2n(0, 0) for p = 0.6", s, 5, 1e-9)
+
+	near(t, "1024/252", 1024.0/252, 4.06, 0.005)
+	near(t, "sqrt(pi N / 2) for N = 10", math.Sqrt(5*math.Pi), 3.96, 0.005)
+	years := math.Pow(2, 100) / (365.25 * 24 * 3600)
+	near(t, "2^100 seconds in units of 10^22 years", years/1e22, 4, 0.05)
+
+	// The compute exercise: 1000 sets of 30 simulated winters with the lengths of the record.
+	var lens []int
+	for _, w := range Winters(rain(t)) {
+		lens = append(lens, len(w))
+	}
+	rng := newRNG(11)
+	const sets = 1000
+	means := make([]float64, sets)
+	low, wetSum := 0, 0.0
+	for k := range means {
+		var dry, wet []int
+		for _, w := range SimulateWinters(rng, a, b, lens) {
+			dry = append(dry, Spells(w, 0)...)
+			wet = append(wet, Spells(w, 1)...)
+		}
+		means[k] = Mean(dry)
+		wetSum += Mean(wet)
+		if means[k] <= 7.17 {
+			low++
+		}
+	}
+	m, v := 0.0, 0.0
+	for _, x := range means {
+		m += x / sets
+	}
+	for _, x := range means {
+		v += (x - m) * (x - m) / (sets - 1)
+	}
+	t.Logf("mean %.4f, sd %.4f, fraction %.4f, wet %.4f", m, math.Sqrt(v), float64(low)/sets, wetSum/sets)
+	near(t, "mean of the means of the complete dry spells", m, 7.31, 0.005)
+	near(t, "their standard deviation", math.Sqrt(v), 0.41, 0.005)
+	near(t, "fraction of sets at most 7.17", float64(low)/sets, 0.383, 0.0005)
+	near(t, "mean of the complete wet spells", wetSum/sets, 1.98, 0.005)
+}

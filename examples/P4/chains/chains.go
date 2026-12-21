@@ -245,3 +245,17 @@ func TwoStatePower(a, b float64, n int) [2][2]float64 {
 		{p0 - l*p0, p1 + l*p0},
 	}
 }
+
+// SimulateWinters draws one path of the chain TwoState(a, b) for each length in lengths. Each path starts from the
+// stationary law, wet with the probability a / (a + b), as a model of a set of winters of these lengths.
+func SimulateWinters(rng *rand.Rand, a, b float64, lengths []int) [][]int {
+	out := make([][]int, len(lengths))
+	for i, n := range lengths {
+		x0 := 0
+		if rng.Float64() < a/(a+b) {
+			x0 = 1
+		}
+		out[i] = Simulate(rng, TwoState(a, b), x0, n-1)
+	}
+	return out
+}
