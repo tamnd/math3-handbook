@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="194.14pt" height="148.62pt" viewBox="0 0 194.14 148.62">
 <!-- figure s12-dist-parallelogram from figs/S12/s12-dist-parallelogram.py, function parallelogram; fig:dist-parallelogram -->
-<metadata id="m3-figure">{"name": "s12-dist-parallelogram", "source": "figs/S12/s12-dist-parallelogram.py", "function": "parallelogram", "labels": ["fig:dist-parallelogram"], "sha256": "3598b8faebab901ac25cad4e25eb744ef02f02e965d25ad8cd190417e7a5c130", "alt": "A coordinate plane from -3 to 6 across and -2 to 5 up. A parallelogram has the corners A at (-2, -1), B at (3, 0), C at (5, 4) and D at (0, 3). The two diagonals AC and BD cross at M at (1.5, 1.5)."}</metadata>
+<metadata id="m3-figure">{"name": "s12-dist-parallelogram", "source": "figs/S12/s12-dist-parallelogram.py", "function": "parallelogram", "labels": ["fig:dist-parallelogram"], "sha256": "2fd228924c5a48857dcabbdfa79c6432cc3fb67cc9a6d2666221fe7bb8083145", "alt": "A coordinate plane from -3 to 6 across and -2 to 5 up. A parallelogram has the corners A at (-2, -1), B at (3, 0), C at (5, 4) and D at (0, 3). The two diagonals AC and BD cross at M at (1.5, 1.5)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -63,6 +63,7 @@
 <path clip-rule="nonzero" d="M 63 0.14 L 85 0.14 L 85 20 L 63 20 Z M 63 0.14 "/>
 </clipPath>
 </defs>
+<path fill="#eddfef" d="M 39.66 120.01 L 125.54 102.82 L 159.91 34.1 L 74 51.29 Z M 39.66 120.01 "/>
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 27.3 -137.34 L 27.3 -16.55 " transform="matrix(0.996, 0, 0, -0.996, -4.707, 0.46)"/>
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 44.56 -137.34 L 44.56 -16.55 " transform="matrix(0.996, 0, 0, -0.996, -4.707, 0.46)"/>
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 61.8 -137.34 L 61.8 -16.55 " transform="matrix(0.996, 0, 0, -0.996, -4.707, 0.46)"/>
@@ -91,7 +92,7 @@
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 3.48 0 L 1.16 0.85 L 1.94 0 L 1.16 -0.85 Z M 3.48 0 " transform="matrix(0, -0.996, -0.996, 0, 74.004, 11.106)"/>
 </g>
-<path fill="#eddfef" stroke-width="1.196" stroke="#892c96" stroke-miterlimit="10" d="M 44.56 -120.08 L 130.82 -102.81 L 165.35 -33.79 L 79.06 -51.05 Z M 44.56 -120.08 " transform="matrix(0.996, 0, 0, -0.996, -4.707, 0.46)"/>
+<path fill="none" stroke-width="1.196" stroke="#892c96" stroke-miterlimit="10" d="M 44.56 -120.08 L 130.82 -102.81 L 165.35 -33.79 L 79.06 -51.05 Z M 44.56 -120.08 " transform="matrix(0.996, 0, 0, -0.996, -4.707, 0.46)"/>
 <path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 44.56 -120.08 L 165.35 -33.79 " transform="matrix(0.996, 0, 0, -0.996, -4.707, 0.46)"/>
 <path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 130.82 -102.81 L 79.06 -51.05 " transform="matrix(0.996, 0, 0, -0.996, -4.707, 0.46)"/>
 <path fill="#1f2328" d="M 101.55 77.05 C 101.55 76.07 100.76 75.27 99.77 75.27 C 98.79 75.27 97.98 76.07 97.98 77.05 C 97.98 78.04 98.79 78.84 99.77 78.84 C 100.76 78.84 101.55 78.04 101.55 77.05 Z M 101.55 77.05 "/>

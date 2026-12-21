@@ -21,7 +21,7 @@ ALT = ("An ellipse centred at the origin inside a dashed box from -3 to 3 across
 
 @figure("s24-rfc-ellipse", size=(WIDE, 2.3), aspect="equal", alt=ALT)
 def ellipse(c):
-    c.axes(-3.6, 3.6, -2.5, 2.5, xticks=[-2, -1, 1, 2], yticks=[-1, 1], over=0.3, zero="")
+    c.axes(-3.6, 3.6, -2.5, 2.5, xticks=[-2, -1, 1, 2], yticks=[-1, 1], over=0.3, zero="", halo=True)
     c.path([(-3, -2), (3, -2), (3, 2), (-3, 2)], closed=True, color="muted", dash="dashed", width=0.5)
     t = [2 * math.pi * k / 240 for k in range(241)]
     c.curve([(3 * math.cos(s), 2 * math.sin(s)) for s in t])
