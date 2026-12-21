@@ -6,7 +6,7 @@ A2 defined the [[operator-norm|operator norm]] of a square matrix (@def:man-oper
 $$ \lVert A \rVert = \max_{x \ne 0} \frac{\lVert Ax \rVert}{\lVert x \rVert} . $$ {#eq:cond-operator-norm}
 With the $p$-norm on both sides we write $\lVert A \rVert_p$. The formulas of A2 hold for rectangular matrices with the same proofs: $\lVert A \rVert_1$ is the largest column sum of $|A|$, $\lVert A \rVert_\infty$ is the largest row sum, and $\lVert A \rVert_2 = \sigma_1(A)$. Here $|A|$ is the matrix of the moduli $|a_{ij}|$. Since the column sums of $A$ are the row sums of $A^*$, $\lVert A \rVert_1 = \lVert A^* \rVert_\infty$.
 
-The rank-one matrices have a simple operator norm, and we use it several times in this chapter.
+The rank-one matrices have a simple operator norm.
 
 ::: lemma lem:cond-rank-one (The norm of a rank-one matrix)
 Let $a \in F^m$ and $b \in F^n$, with norms on $F^n$ and $F^m$ and the dual norm $\lVert \cdot \rVert_D$ of the norm on $F^n$. Then $\lVert a b^* \rVert = \lVert a \rVert \, \lVert b \rVert_D$.
@@ -98,7 +98,7 @@ for steps = 1; steps <= maxit; steps++ {
 
 ## Unitarily invariant norms
 
-The 2-norm and the Frobenius norm do not change when $A$ is multiplied by a unitary matrix. These norms see only the singular values.
+The 2-norm and the Frobenius norm do not change when $A$ is multiplied by a unitary matrix.
 
 ::: definition def:cond-unitarily-invariant (Unitarily invariant norm)
 A norm on the $m \times n$ matrices is **unitarily invariant** if $\lVert UAV \rVert = \lVert A \rVert$ for all $A$ and all unitary $U$ of order $m$ and $V$ of order $n$.

@@ -1,12 +1,12 @@
 ---
 title: Chuẩn vectơ
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/02-cond-vector-norms.md
-source_hash: "b162cb41"
+source_hash: "a55c077c"
 translator: agent
 reviewed_by: ""
 ---
 
-Một [[norm|chuẩn]] trên $F^n$, với $F = \mathbb{R}$ hoặc $\mathbb{C}$, là một hàm $x \mapsto \lVert x \rVert$ dương với $x \ne 0$, thỏa $\lVert cx \rVert = |c| \, \lVert x \rVert$, và thỏa bất đẳng thức tam giác (@def:rn-norm). A2 đã dùng ba chuẩn, chuẩn 1, chuẩn 2 và chuẩn max (@eq:man-p-norms). Chúng là ba thành viên của một họ. Các vectơ của $F^n$ là cột, và $y^* = \bar y^{\mathsf T}$ là chuyển vị liên hợp, nên $y^* x = \sum_i \bar y_i x_i$.
+Một [[norm|chuẩn]] trên $F^n$, với $F = \mathbb{R}$ hoặc $\mathbb{C}$, là một hàm $x \mapsto \lVert x \rVert$ dương với $x \ne 0$, thỏa $\lVert cx \rVert = |c| \, \lVert x \rVert$, và thỏa bất đẳng thức tam giác (@def:rn-norm). Chuẩn 1, chuẩn 2 và chuẩn max của A2 (@eq:man-p-norms) là ba thành viên của một họ. Các vectơ của $F^n$ là cột, và $y^* = \bar y^{\mathsf T}$ là chuyển vị liên hợp, nên $y^* x = \sum_i \bar y_i x_i$.
 
 ## Các chuẩn p
 
@@ -84,7 +84,7 @@ Các chuẩn $p$ chỉ nhìn thấy môđun của các phần tử. Không phả
 Một chuẩn trên $F^n$ là **tuyệt đối** nếu $\lVert\, |x| \,\rVert = \lVert x \rVert$ với mọi $x$. Nó là **đơn điệu** nếu $|x| \le |y|$ kéo theo $\lVert x \rVert \le \lVert y \rVert$.
 :::
 
-Các chuẩn $p$ có cả hai tính chất. Hai tính chất trông khác nhau, nhưng Bauer, Stoer và Witzgall đã chứng minh rằng chúng là một [@bauerstoerwitzgall1961]. Một dạng thứ ba của tính chất này nói về ma trận đường chéo, và đó là dạng mà các chương sau dùng.
+Các chuẩn $p$ có cả hai tính chất, và Bauer, Stoer và Witzgall đã chứng minh rằng hai tính chất này là một [@bauerstoerwitzgall1961]. Một dạng thứ ba của tính chất này, về ma trận đường chéo, là dạng mà các chương sau dùng.
 
 ::: proposition prop:cond-absolute-monotone (Chuẩn tuyệt đối là đơn điệu)
 Với một chuẩn trên $F^n$, các điều sau là tương đương.

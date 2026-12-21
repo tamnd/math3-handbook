@@ -54,7 +54,7 @@ $$ \lVert A^{-1} D^{-1} \rVert_\infty = \lVert\, |A^{-1}| \, |D^{-1}| e \,\rVert
 Hence $\kappa_\infty(DA) = 1 \cdot \operatorname{cond}(A)$.
 :::
 
-This scaling is called row **equilibration**: the rows are scaled so that they have the same norm. In practice one scales the rows and often the columns as well, and one rounds the scale factors to powers of 2, so that the scaling itself makes no rounding errors. The LAPACK routine `xGEEQUB` computes scale factors of this kind. The theorem explains why row equilibration helps an analysis in the $\infty$-norm: after it, $\kappa_\infty$ is Skeel's number, which does not depend on the scaling. The algorithm below computes $\operatorname{cond}(A)$ and the equilibrated matrix.
+This scaling is called row **equilibration**: the rows are scaled so that they have the same norm. In practice one scales the rows and often the columns as well, and one rounds the scale factors to powers of 2, so that the scaling itself makes no rounding errors. The LAPACK routine `xGEEQUB` computes scale factors of this kind. The algorithm below computes $\operatorname{cond}(A)$ and the equilibrated matrix.
 
 ::: algorithm alg:cond-skeel (Skeel's condition number and row equilibration)
 1. compute $X = A^{-1}$ by LU with partial pivoting

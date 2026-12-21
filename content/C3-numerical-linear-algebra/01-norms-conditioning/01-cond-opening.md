@@ -20,15 +20,9 @@ C1 stated this rule for functions of one variable (@def:flp-condition-number). H
 
 ## The plan of the volume
 
-The volume has five parts.
+The volume has five parts: conditioning and rounding (Chapters 1 and 2), factorizations (Chapters 3 to 5), eigenvalues (Chapters 6 and 7), sparse matrices and classical iteration (Chapters 8 and 9), and Krylov subspace methods (Chapters 10 to 13).
 
-1. Conditioning and rounding (Chapters 1 and 2): norms and condition numbers, and the error analysis of the basic operations of linear algebra in floating point.
-2. Factorizations (Chapters 3 to 5): LU and Cholesky with pivoting and condition estimation, QR and least squares, and the computation of the singular value decomposition.
-3. Eigenvalues (Chapters 6 and 7): the perturbation theory of eigenvalues and invariant subspaces, and the QR algorithm with shifts.
-4. Sparse matrices and classical iteration (Chapters 8 and 9): direct methods that keep the zeros, and the methods of Jacobi, Gauss-Seidel and SOR with Young's theory.
-5. Krylov subspace methods (Chapters 10 to 13): Arnoldi and Lanczos, GMRES, conjugate gradients and preconditioning.
-
-The milestone of the volume is in Chapter 12. C1 proved that conjugate gradients reduce the error in the energy norm by at least the factor $2\sigma^k$ in $k$ steps, with $\sigma = (\sqrt\kappa - 1)/(\sqrt\kappa + 1)$. Chapter 12 solves exactly the problem behind this bound: among all polynomials $p$ of degree $k$ with $p(0) = 1$, which one is smallest on an interval $[a, b]$ with $0 < a$? The answer is a scaled Chebyshev polynomial, and it gives C1's bound with its best constant. The condition number $\kappa = b/a$ of this chapter is the number that controls it.
+The milestone of the volume is in Chapter 12. C1 proved that conjugate gradients reduce the error in the energy norm by at least the factor $2\sigma^k$ in $k$ steps, with $\sigma = (\sqrt\kappa - 1)/(\sqrt\kappa + 1)$. Chapter 12 finds the polynomial $p$ of degree $k$ with $p(0) = 1$ that is smallest on an interval $[a, b]$ with $0 < a$. It is a scaled Chebyshev polynomial, and it gives C1's bound with its best constant, controlled by the condition number $\kappa = b/a$ of this chapter.
 
 ::: check chk:cond-opening
 1. Find $\kappa_\infty(A)$ for $\delta = 1$, and solve $Ax = b$ for $b = (2, 3)$ and $b = (2, 4)$.
