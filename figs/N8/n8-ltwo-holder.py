@@ -64,10 +64,10 @@ def holder(left, right):
     right.axes(0, 3.05, 0, 6.0, xlabel="N", ylabel="", xticks=[0, 1, 2, 3], xticklabels=["1", "10", "100", "1000"],
                yticks=[2, LIMIT, 4, 6], yticklabels=["2", "", "4", "6"], over=0.12, zero="")
     right.segment((0, LIMIT), (3.05, LIMIT), color="muted", width=0.7, dash="dashed")
-    right.label((3.05, LIMIT), "2.4843", pos="below left", size="scriptsize", color="muted", gap=2)
+    right.label((3.05, LIMIT), "2.4843", pos="above left", size="scriptsize", color="muted", gap=2)
     right.polyline([(L(N), float(SUMS[N])) for N in NS], color="series1", width=0.9)
     right.polyline([(L(N), float(SQ[N])) for N in NS], color="series2", width=0.9, dash="dashed")
-    right.label((L(30), float(SUMS[30])), r"|\theta|^{0.6}", pos="above left", size="scriptsize", color="series1",
+    right.label((L(100), float(SUMS[100])), r"|\theta|^{0.6}", pos="below", size="scriptsize", color="series1",
                 gap=3)
     right.label((L(200), float(SQ[200])), r"\operatorname{sgn}\theta", pos="above left", size="scriptsize",
                 color="series2", gap=3)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.42pt" height="133.34pt" viewBox="0 0 350.42 133.34">
 <!-- figure n8-ltwo-herglotz from figs/N8/n8-ltwo-herglotz.py, function herglotz; fig:ltwo-herglotz -->
-<metadata id="m3-figure">{"name": "n8-ltwo-herglotz", "source": "figs/N8/n8-ltwo-herglotz.py", "function": "herglotz", "labels": ["fig:ltwo-herglotz"], "sha256": "ce3b39b8e87b5ef25114af642ab02c0f8f2415a16a2a04aed34d09b9235cc795", "alt": "Two panels. Left: stems at the integers n from -6 to 6 with heights 1 - |n|/4: 1 at 0, then 3/4, 1/2, 1/4 on each side and 0 for |n| &gt;= 4, a tent. Right: the Fejer kernel F_3 on the interval from -pi to pi, a peak of height 4 at 0, touching 0 at -pi/2 and pi/2 with small bumps beyond, and 0 again at the ends."}</metadata>
+<metadata id="m3-figure">{"name": "n8-ltwo-herglotz", "source": "figs/N8/n8-ltwo-herglotz.py", "function": "herglotz", "labels": ["fig:ltwo-herglotz"], "sha256": "774674896750201b1accbb338f50cd90386122247fd641c7e3fa52e754bffad0", "alt": "Two panels. Left: stems at the integers n from -6 to 6 with heights 1 - |n|/4: 1 at 0, then 3/4, 1/2, 1/4 on each side and 0 for |n| &gt;= 4, a tent. Right: the Fejer kernel F_3 on the interval from -pi to pi, a peak of height 4 at 0, touching 0 at -pi/2 and pi/2 with small bumps beyond, and 0 again at the ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -231,6 +231,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-6" x="246.983" y="60.065"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 251.17 12.7 L 246.49 12.7 C 245.94 12.7 245.5 13.14 245.5 13.69 L 245.5 19.54 C 245.5 20.08 245.94 20.53 246.49 20.53 L 251.17 20.53 C 251.71 20.53 252.16 20.08 252.16 19.54 L 252.16 13.69 C 252.16 13.14 251.71 12.7 251.17 12.7 Z M 251.17 12.7 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="246.983" y="19.024"/>
 </g>

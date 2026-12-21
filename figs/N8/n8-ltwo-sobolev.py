@@ -68,6 +68,6 @@ def sobolev(left, right):
     right.label((L(41), L(2 / (PI * 41))), r"\tfrac{2}{\pi n}", pos="above", size="scriptsize", color="series1",
                 gap=3)
     right.label((L(41), L(2 / (PI * 41 ** 2))), r"\tfrac{2}{\pi n^2}", pos="above", size="scriptsize",
-                color="series2", gap=3)
+                color="series2", gap=5)
     right.label((L(9), L(2.0 ** -9)), r"2^{-n}", pos="left", size="scriptsize", color="series3", gap=4)
     right.caption = r"$|\hat f(n)|$"

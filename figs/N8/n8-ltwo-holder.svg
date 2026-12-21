@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.5pt" height="156.38pt" viewBox="0 0 361.5 156.38">
 <!-- figure n8-ltwo-holder from figs/N8/n8-ltwo-holder.py, function holder; fig:ltwo-holder -->
-<metadata id="m3-figure">{"name": "n8-ltwo-holder", "source": "figs/N8/n8-ltwo-holder.py", "function": "holder", "labels": ["fig:ltwo-holder"], "sha256": "5207c1373bd1256d901c60fc4bb17a8497e01ee11c89bf1fe8ef88272b645c03", "alt": "Two panels. Left: the graph of |theta|^0.6 on the interval from -pi to pi, a cusp at 0 rising to about 1.99 at the ends. Right: on a logarithmic N-axis from 1 to 1000, the partial sums of the moduli of the coefficients. For |theta|^0.6 they rise quickly and level off under a dashed line at 2.4843. For the square wave they grow along a straight line in log N, past 5 at N = 1000."}</metadata>
+<metadata id="m3-figure">{"name": "n8-ltwo-holder", "source": "figs/N8/n8-ltwo-holder.py", "function": "holder", "labels": ["fig:ltwo-holder"], "sha256": "ef680d34137a8e42ef50995a69b9a865be2d9420e4a80fea59614e5dbb63ae21", "alt": "Two panels. Left: the graph of |theta|^0.6 on the interval from -pi to pi, a cusp at 0 rising to about 1.99 at the ends. Right: on a logarithmic N-axis from 1 to 1000, the partial sums of the moduli of the coefficients. For |theta|^0.6 they rise quickly and level off under a dashed line at 2.4843. For the square wave they grow along a straight line in log N, past 5 at N = 1000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -226,24 +226,24 @@
 <use xlink:href="#glyph-1-6" x="192.679" y="10.285"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-4-0" x="319.838" y="81.083"/>
-<use xlink:href="#glyph-4-1" x="323.068" y="81.083"/>
-<use xlink:href="#glyph-4-2" x="324.597" y="81.083"/>
-<use xlink:href="#glyph-4-3" x="327.827" y="81.083"/>
-<use xlink:href="#glyph-4-2" x="331.057" y="81.083"/>
-<use xlink:href="#glyph-4-4" x="334.287" y="81.083"/>
+<use xlink:href="#glyph-4-0" x="319.838" y="70.607"/>
+<use xlink:href="#glyph-4-1" x="323.068" y="70.607"/>
+<use xlink:href="#glyph-4-2" x="324.597" y="70.607"/>
+<use xlink:href="#glyph-4-3" x="327.827" y="70.607"/>
+<use xlink:href="#glyph-4-2" x="331.057" y="70.607"/>
+<use xlink:href="#glyph-4-4" x="334.287" y="70.607"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-4-5" x="252.425" y="70.514"/>
-<use xlink:href="#glyph-4-6" x="253.849" y="70.514"/>
+<use xlink:href="#glyph-4-5" x="286.31" y="84.967"/>
+<use xlink:href="#glyph-4-6" x="287.734" y="84.967"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-4-5" x="257.017" y="70.514"/>
+<use xlink:href="#glyph-4-5" x="290.901" y="84.967"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-5-0" x="258.441" y="67.909"/>
-<use xlink:href="#glyph-5-1" x="260.748" y="67.909"/>
-<use xlink:href="#glyph-5-2" x="261.839" y="67.909"/>
+<use xlink:href="#glyph-5-0" x="292.325" y="82.362"/>
+<use xlink:href="#glyph-5-1" x="294.633" y="82.362"/>
+<use xlink:href="#glyph-5-2" x="295.724" y="82.362"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-6-0" x="288.176" y="36.497"/>

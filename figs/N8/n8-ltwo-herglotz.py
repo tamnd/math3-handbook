@@ -50,6 +50,6 @@ def herglotz(left, right):
         left.point((n, c(n)), r=1.1, color="series1", hollow=c(n) == 0)
     left.caption = r"$c_n = (1 - |n|/4)^{+}$"
     right.axes(-PI - 0.1, PI + 0.5, 0, 4.4, xlabel=r"\theta", ylabel="", xticks=[-PI, -PI / 2, PI / 2, PI],
-               xticklabels=[r"-\pi", r"-\tfrac{\pi}{2}", r"\tfrac{\pi}{2}", r"\pi"], yticks=[2, 4], over=0.3)
+               xticklabels=[r"-\pi", r"-\tfrac{\pi}{2}", r"\tfrac{\pi}{2}", r"\pi"], yticks=[2, 4], over=0.3, halo=("y4",))
     right.function(F3, -PI, PI, n=600, color="series2", width=1.0)
     right.caption = r"$F_3$"

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.4pt" height="163.33pt" viewBox="0 0 359.4 163.33">
 <!-- figure n8-ltwo-sobolev from figs/N8/n8-ltwo-sobolev.py, function sobolev; fig:ltwo-sobolev -->
-<metadata id="m3-figure">{"name": "n8-ltwo-sobolev", "source": "figs/N8/n8-ltwo-sobolev.py", "function": "sobolev", "labels": ["fig:ltwo-sobolev"], "sha256": "bf74470f3a2c5ecc95e1f65602c35ac766707f6e8aa39d5096b9c84aadd1772c", "alt": "Two panels. Left: on the interval from -pi to pi, the square wave (-1 then 1), the triangle wave |theta| (a V from pi down to 0 and back) and the Poisson kernel P_1/2, a bump of height 3 at 0 that falls to 1/3 at the ends. Right: both axes logarithmic, n from 1 to 41; the coefficients of the square wave lie on a line of slope -1, those of the triangle wave on a line of slope -2, and those of P_1/2, 2^-n, plunge below both and leave the picture after n = 13."}</metadata>
+<metadata id="m3-figure">{"name": "n8-ltwo-sobolev", "source": "figs/N8/n8-ltwo-sobolev.py", "function": "sobolev", "labels": ["fig:ltwo-sobolev"], "sha256": "ab541f72e90f27ac3fbf8b34eec2d59516052fd1afae489e8b493257ab8a1ccf", "alt": "Two panels. Left: on the interval from -pi to pi, the square wave (-1 then 1), the triangle wave |theta| (a V from pi down to 0 and back) and the Poisson kernel P_1/2, a bump of height 3 at 0 that falls to 1/3 at the ends. Right: both axes logarithmic, n from 1 to 41; the coefficients of the square wave lie on a line of slope -1, those of the triangle wave on a line of slope -2, and those of P_1/2, 2^-n, plunge below both and leave the picture after n = 13."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -349,17 +349,17 @@
 <use xlink:href="#glyph-4-4" x="336.092" y="58.639"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-4-2" x="334.641" y="99.145"/>
+<use xlink:href="#glyph-4-2" x="334.641" y="97.169"/>
 </g>
-<path fill="none" stroke-width="0.453" stroke="#b45309" stroke-miterlimit="10" d="M -71.34 71.57 L -63.23 71.57 " transform="matrix(0.996, 0, 0, -0.996, 402.807, 171.952)"/>
+<path fill="none" stroke-width="0.453" stroke="#b45309" stroke-miterlimit="10" d="M -71.34 71.57 L -63.23 71.57 " transform="matrix(0.996, 0, 0, -0.996, 402.807, 169.976)"/>
 <g fill="#b45309">
-<use xlink:href="#glyph-4-3" x="331.759" y="105.813"/>
-</g>
-<g fill="#b45309">
-<use xlink:href="#glyph-4-4" x="334.691" y="105.813"/>
+<use xlink:href="#glyph-4-3" x="331.759" y="103.837"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-4-2" x="337.027" y="104.275"/>
+<use xlink:href="#glyph-4-4" x="334.691" y="103.837"/>
+</g>
+<g fill="#b45309">
+<use xlink:href="#glyph-4-2" x="337.027" y="102.299"/>
 </g>
 <g fill="#0d9488">
 <use xlink:href="#glyph-3-3" x="270.599" y="92.074"/>

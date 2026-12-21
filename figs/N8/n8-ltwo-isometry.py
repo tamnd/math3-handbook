@@ -38,8 +38,8 @@ def isometry(left, right):
     left.path([(-PI, -1), (0, -1)], color="series1", width=1.2)
     left.path([(0, 1), (PI, 1)], color="series1", width=1.2)
     left.caption = r"$f \in L^2(\mathbb{T})$"
-    right.axes(-16, 16, 0, 0.75, xlabel="n", ylabel="", xticks=[-15, -1, 1, 15],
-               yticks=[2 / PI], yticklabels=[r"\tfrac{2}{\pi}"], over=1.0, zero="")
+    right.axes(-16.5, 16, 0, 0.75, xlabel="n", ylabel="", xticks=[-15, -1, 1, 15],
+               yticks=[2 / PI], yticklabels=[r"\tfrac{2}{\pi}"], over=1.0, zero="", origin=(-16.5, 0))
     for n in range(-15, 16):
         if mod(n) > 0:
             right.segment((n, 0), (n, mod(n)), color="series2", width=0.8)

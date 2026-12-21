@@ -46,7 +46,7 @@ ALT = ("The graphs of four periodic functions on the interval from -2 pi to 2 pi
 def bernoulli(c):
     c.axes(-2 * PI - 0.1, 2 * PI + 0.7, -0.58, 0.62, xlabel=r"\theta", ylabel="", xticks=[-2 * PI, -PI, PI, 2 * PI],
            xticklabels=[r"-2\pi", r"-\pi", r"\pi", r"2\pi"], yticks=[-0.5, 1 / 6, 0.5],
-           yticklabels=[r"-\tfrac12", r"\tfrac16", r"\tfrac12"], over=0.1, zero="")
+           yticklabels=[r"-\tfrac12", r"\tfrac16", r"\tfrac12"], over=0.1, zero="", halo=True)
     for j in (-1, 0):
         a, b = j * 2 * PI, (j + 1) * 2 * PI
         c.segment((a, -0.5), (b, 0.5), color="series1", width=0.9)
