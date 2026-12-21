@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/F1-proofs/99-back/02-f1-where-next.md
-source_hash: "e30158cc"
+source_hash: "c1b115cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Giờ đây bạn có thể đọc một chứng minh và kiểm tra từng bư�
 
 ## N1 Giải tích
 
-Mục 11.5 đã thấy rằng tập các số hữu tỉ có bình phương nhỏ hơn 2 không có cận trên nhỏ nhất trong $\mathbb{Q}$. N1 bắt đầu từ đó. Chương 1 của N1 nhận các số thực là một trường có thứ tự, trong đó mọi tập khác rỗng bị chặn trên đều có cận trên nhỏ nhất, như ở Mục 6.7. Sau đó N1 định nghĩa giới hạn bằng các lượng từ của Chương 2, ở dạng “với mọi $\varepsilon > 0$ tồn tại $N$”. Cột mốc của N1 là định lý cơ bản của giải tích, ở Chương 11 của nó. Từ cuốn sách này, N1 dùng nhiều nhất Chương 2, 3, 5, 6, 7, 10 và 11. A2 Đại số tuyến tính nâng cao, N2 Giải tích nhiều biến, N3 Giải tích thực và P1 Xác suất bắt đầu từ N1, và cả bốn đều đã được viết.
+Mục 11.5 đã thấy rằng tập các số hữu tỉ có bình phương nhỏ hơn 2 không có cận trên nhỏ nhất trong $\mathbb{Q}$. N1 bắt đầu từ đó. Chương 1 của N1 nhận các số thực là một trường có thứ tự, trong đó mọi tập khác rỗng bị chặn trên đều có cận trên nhỏ nhất, như ở Mục 6.7. Sau đó N1 định nghĩa giới hạn bằng các lượng từ của Chương 2, ở dạng “với mọi $\varepsilon > 0$ tồn tại $N$”. Cột mốc của N1 là định lý cơ bản của giải tích, ở Chương 11 của nó. Từ cuốn sách này, N1 dùng nhiều nhất Chương 2, 3, 5, 6, 7, 10 và 11. A2 Đại số tuyến tính nâng cao, N2 Giải tích nhiều biến, N3 Giải tích thực và P1 Xác suất bắt đầu từ N1, và cả bốn đều đã được viết. A2 và N2 cũng cần A1 Đại số tuyến tính, và P1 cần D1.
 
 ## D1 Toán rời rạc
 
@@ -38,4 +38,4 @@ F4 dạy bạn viết chứng minh trong Lean 4 với thư viện Mathlib của 
 
 ## Các sách khác
 
-Cuốn How to Prove It của Velleman và cuốn Book of Proof của Hammack, được đọc miễn phí, bao quát phần lớn cuốn sách này, với nhiều bài tập hơn. Cuốn The Mechanics of Proof của Macbeth cho mỗi chứng minh trong Lean bên cạnh chứng minh bằng lời, ở trình độ của cuốn sách này. Cuốn How to Solve It của Pólya là một cuốn sách ngắn về cách tìm ý tưởng của một chứng minh. Cuốn Naive Set Theory của Halmos đi xa hơn Chương 4 và 10, và F3 còn đi xa hơn nữa. Cuốn An Introduction to the Theory of Numbers của Hardy và Wright bàn về mọi kết quả của Chương 8 và 9, cùng với nhiều kết quả khác. Cuốn Foundations of Analysis của Landau và cuốn Analysis I của Tao xây dựng các số từ các tiên đề Peano, như Chương 11 làm, rồi đi tiếp đến các số thực. Natural Number Game chứng minh các quy tắc của Mục 11.2 trong Lean, mỗi lần một màn, trong một trình duyệt web. Phần ghi chú của mỗi chương nêu tên những cuốn sách này và các cuốn khác.
+Cuốn How to Prove It của Velleman và cuốn Book of Proof của Hammack, được đọc miễn phí, bao quát phần lớn cuốn sách này, với nhiều bài tập hơn. Cuốn The Mechanics of Proof của Macbeth cho mỗi chứng minh trong Lean bên cạnh chứng minh bằng lời, ở trình độ của cuốn sách này. Cuốn How to Solve It của Pólya là một cuốn sách ngắn về cách tìm ý tưởng của một chứng minh. Cuốn Naive Set Theory của Halmos đi xa hơn Chương 4 và 10, và F3 còn đi xa hơn nữa. Cuốn An Introduction to the Theory of Numbers của Hardy và Wright là tài liệu tham khảo kinh điển cho các kết quả của Chương 8 và 9, và đi xa hơn nhiều. Cuốn Foundations of Analysis của Landau và cuốn Analysis I của Tao xây dựng các số từ các tiên đề Peano, như Chương 11 làm, rồi đi tiếp đến các số thực. Natural Number Game chứng minh các quy tắc của Mục 11.2 trong Lean, mỗi lần một màn, trong một trình duyệt web. Phần ghi chú của mỗi chương nêu tên những cuốn sách này và các cuốn khác.

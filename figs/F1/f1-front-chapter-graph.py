@@ -9,8 +9,8 @@ Part I, and checks that the arrows form no cycle.
 The parts are blocks of chapters in order. A plan that put Chapter 11 with the numbers of Part III would make a cycle,
 since Chapter 11 uses the pigeonhole principle of Chapter 10, and Chapter 10 uses Chapters 7 and 9. The list keeps
 two uses that the Prerequisites sections name for a small part of a chapter only: Chapter 8 uses the Hasse diagrams of
-Chapter 6 for one figure and some exercises, and Section 10.4 uses the fundamental theorem of arithmetic of Chapter 9.
-Neither changes an arrow, since Chapters 7 and 8 use Chapters 4 and 5, and Chapter 10 uses Chapter 7.
+Chapter 6 for one figure and some exercises, and Section 10.4 uses the primes of Sections 9.2 and 9.3. Neither changes
+an arrow, since Chapter 7 uses Chapters 4 and 5 and Chapter 9 uses Chapter 6, and Chapter 10 uses Chapter 7.
 """
 
 from mhb.figlib import FULL, figure, tint
