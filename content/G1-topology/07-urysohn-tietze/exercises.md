@@ -50,6 +50,9 @@ Use the program of @alg:ury-dyadic on the grid of width $120$ and height $60$, w
 In Lean with Mathlib, prove that two disjoint closed sets of a normal space lie in disjoint open sets, with the Urysohn lemma `exists_continuous_zero_one_of_isClosed`. It gives a function `f : C(X, ℝ)` that is $0$ on the first set, $1$ on the second, and takes values in $[0, 1]$.
 :::
 
+::: lean exr:ury-lean
+:::
+
 ::: exercise exr:ury-manifold-proof {level=3}
 Prove @thm:ury-manifold-embedding with the map $F$ of @sec:ury-partitions.
 

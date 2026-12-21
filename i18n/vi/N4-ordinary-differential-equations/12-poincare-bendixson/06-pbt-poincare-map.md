@@ -1,7 +1,7 @@
 ---
 title: "Ánh xạ Poincaré và tính ổn định của chu trình"
 source: content/N4-ordinary-differential-equations/12-poincare-bendixson/06-pbt-poincare-map.md
-source_hash: "d3467bf7"
+source_hash: "04b31f2d"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Theo định lý hàm ẩn (@thm:implicit-function) có một hàm $\tau$ thuộ
 **Ánh xạ Poincaré**, hay ánh xạ quay về, của $\Gamma$ trên $L$ là hàm $P$ xác định với $|s|$ nhỏ bởi
 $$ \varphi_{\tau(\mathbf{p} + s \mathbf{v})}(\mathbf{p} + s \mathbf{v}) = \mathbf{p} + P(s) \, \mathbf{v} . $$
 Số $\tau(\mathbf{p} + s \mathbf{v})$ là *thời gian quay về*.
+:::
+
+::: lean def:pbt-poincare-map
 :::
 
 Hàm $P$ thuộc lớp $C^1$, với $P(0) = 0$. Với $s$ nhỏ, thời gian $\tau$ là thời điểm $t > 0$ đầu tiên mà nghiệm gặp $L$. Thật vậy, quỹ đạo $\Gamma$ chỉ gặp $L$ tại $\mathbf{p}$ (@prop:pbt-one-crossing). Vậy $\varphi_t(\mathbf{p})$ cách $L$ một khoảng dương khi $\varepsilon \le t \le T - \varepsilon$, và do tính liên tục $\varphi_t(\boldsymbol{\eta})$ cũng vậy khi $\boldsymbol{\eta}$ gần $\mathbf{p}$. Các điểm bất động của $P$ là các quỹ đạo tuần hoàn cắt $L$, và các phép lặp $P^k(s)$ là các điểm cắt liên tiếp của một nghiệm. Theo @thm:pbt-monotone ánh xạ này tăng: hai nghiệm không thể đổi thứ tự của chúng trên $L$.

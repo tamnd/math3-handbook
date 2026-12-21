@@ -10,6 +10,9 @@ $$ x' = x (a - b y) , \qquad y' = y (-c + d x) $$ {#eq:phpl-lotka-volterra}
 on the closed quadrant $x, y \ge 0$. Here $x$ is the size of the prey population and $y$ that of the predators.
 :::
 
+::: lean def:phpl-lotka-volterra
+:::
+
 The prey grows at the rate $a$ when there are no predators, and each meeting of a prey and a predator, at a rate proportional to $xy$, removes prey and feeds predators. Without prey the predators die out at the rate $c$. As for the competing species of @sec:phpl-nullclines, the axes are invariant, so the open quadrant $Q$ is invariant. On the axes the solutions are explicit: $x = x_0 e^{at}$ with $y = 0$, and $y = y_0 e^{-ct}$ with $x = 0$. So the origin is a saddle with the axes as its separatrices. The only equilibrium in $Q$ is $\mathbf{p} = (c/d, \, a/b)$.
 
 The time change of @ex:exu-lotka-volterra-time-change, with the factor $1/(xy)$, finds a first integral in the case $a = b = c = d = 1$, and the same works in general. Let
@@ -30,6 +33,9 @@ Let $\mathbf{x}$ be a solution through a point $\mathbf{q} \ne \mathbf{p}$ of $Q
 So the solution comes back to the half-line $\{ y = a/b , \, x > c/d \}$ after it leaves it. On this half-line $H(x, a/b) = \varphi(x) + \psi(a/b)$, and $\varphi$ increases strictly for $x > c/d$, so the level $h$ meets the half-line in one point. The solution therefore returns to the same point, and it is periodic by @exr:exu-periodic. In each region the level set is one arc from one half-line to the next, since there $y$ is a monotone function of $x$ along it, and the solution runs along the whole arc. So the orbit is the whole level curve.
 
 For the averages, divide the first equation by $x$: $(\log x)' = a - b y$. Integration over one period gives $0 = \log x(T) - \log x(0) = aT - b \int_0^T y \, dt$. In the same way $(\log y)' = -c + d x$ gives the average of $x$.
+:::
+
+::: lean thm:phpl-lotka-volterra
 :::
 
 The averages do not depend on the orbit. A large cycle and a small one have the same mean populations, and these are the coordinates of the equilibrium.

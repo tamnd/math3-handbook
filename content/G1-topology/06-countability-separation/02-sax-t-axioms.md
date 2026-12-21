@@ -8,8 +8,14 @@ Chapter 5 defined a Hausdorff space by the separation of two points (@def:tcpt-h
 A space $X$ is a **$T_0$ space** when for any two different points of $X$ some open set holds one of them and not the other.
 :::
 
+::: lean def:sax-t0
+:::
+
 ::: definition def:sax-t1 ($T_1$ space)
 A space $X$ is a **$T_1$ space** when for any two different points $x$ and $y$ of $X$ some open set holds $x$ and not $y$.
+:::
+
+::: lean def:sax-t1
 :::
 
 In a $T_0$ space an open set tells the two points apart, but we cannot choose which point it holds. In a $T_1$ space we can. Hausdorff spaces are $T_1$ spaces. The next form of the axiom is the one we use most.
@@ -22,14 +28,23 @@ For a space $X$ these statements are equivalent.
 3. Each finite subset of $X$ is closed.
 :::
 
+::: lean prop:sax-t1-closed
+:::
+
 The proof is @exr:sax-t1-closed-proof. The stronger axioms separate a point from a closed set, or two closed sets.
 
 ::: definition def:sax-regular (Regular space)
 A $T_1$ space $X$ is a **regular space** when for each closed set $F$ and each point $x \notin F$ there are disjoint open sets $U \supseteq F$ and $V \ni x$.
 :::
 
+::: lean def:sax-regular
+:::
+
 ::: definition def:sax-normal (Normal space)
 A $T_1$ space $X$ is a **normal space** when for any two disjoint closed sets $F$ and $G$ there are disjoint open sets $U \supseteq F$ and $V \supseteq G$.
+:::
+
+::: lean def:sax-normal
 :::
 
 By @prop:sax-t1-closed the points of a $T_1$ space are closed sets. So each normal space is regular, and each regular space is a Hausdorff space. Some books call regular spaces $T_3$ spaces and normal spaces $T_4$ spaces. Others, and Mathlib, drop the condition $T_1$ from regular and normal, and then $T_3$ and $T_4$ mean regular and normal with $T_1$ added. Without $T_1$ the indiscrete space would be normal, so we keep $T_1$ in both definitions. @fig:sax-ladder shows the implications among the axioms of this chapter.
@@ -60,6 +75,9 @@ Let $X$ be a $T_1$ space.
 
 ::: proof
 We prove part 1; the proof of part 2 is the same with $F$ in place of $x$. Let $X$ be regular, and let $x \in U$ with $U$ open. The set $X \setminus U$ is closed and misses $x$, so there are disjoint open sets $W \supseteq X \setminus U$ and $V \ni x$. Then $V \subseteq X \setminus W$, which is closed, so $\overline{V} \subseteq X \setminus W \subseteq U$. Conversely, let $F$ be closed with $x \notin F$. Apply the condition to $U = X \setminus F$. Then $V$ and $X \setminus \overline{V}$ are disjoint open sets, with $x \in V$ and $F \subseteq X \setminus \overline{V}$.
+:::
+
+::: lean prop:sax-regular-nbhd
 :::
 
 ::: figure fig:sax-regular {fig=g1-sax-regular width=0.8}

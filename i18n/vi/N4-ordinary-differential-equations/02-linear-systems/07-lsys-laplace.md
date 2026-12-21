@@ -1,7 +1,7 @@
 ---
 title: Phép biến đổi Laplace
 source: content/N4-ordinary-differential-equations/02-linear-systems/07-lsys-laplace.md
-source_hash: "e9000aef"
+source_hash: "b1cac5ea"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Một hàm $f \colon [0, \infty) \to \mathbb{C}$ có [cấp mũ]{.idx} $\alpha$ 
 ::: definition def:lsys-laplace (Phép biến đổi Laplace)
 Cho $f$ liên tục từng khúc trên $[0, \infty)$ và có cấp mũ $\alpha$. **Phép biến đổi Laplace** của $f$ là hàm
 $$ F(s) = \mathcal{L}\{f\}(s) = \int_0^\infty e^{-st} f(t) \, dt \qquad (s > \alpha) . $$ {#eq:lsys-laplace}
+:::
+
+::: lean def:lsys-laplace
 :::
 
 Tích phân này là một [[improper-integral]], và nó hội tụ tuyệt đối với $s > \alpha$, vì $|e^{-st}f(t)| \le Me^{-(s - \alpha)t}$ và $\int_0^\infty Me^{-(s - \alpha)t} \, dt = M/(s - \alpha)$. Cùng chặn đó cho $|F(s)| \le M/(s - \alpha)$, nên $F(s) \to 0$ khi $s \to \infty$. Phép biến đổi là tuyến tính: $\mathcal{L}\{af + bg\} = aF + bG$.

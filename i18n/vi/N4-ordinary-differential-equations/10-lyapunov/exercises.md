@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N4-ordinary-differential-equations/10-lyapunov/exercises.md
-source_hash: "f653d16d"
+source_hash: "23ba5cf1"
 translator: agent
 reviewed_by: ""
 ---
@@ -99,6 +99,9 @@ Hệ van der Pol đảo ngược là $x_1' = -x_2$, $x_2' = x_1 + (x_1^2 - 1) x_
 
 ::: exercise exr:lyap-lean {level=2 lean=true}
 Cho $x, y \colon \mathbb{R} \to \mathbb{R}$ là nghiệm của $x' = -x$, $y' = -y$, cho dưới dạng `HasDerivAt x (-x t) t` và `HasDerivAt y (-y t) t` với mọi `t`. Hãy chứng minh trong Lean rằng $V(t) = x(t)^2 + y(t)^2$ có đạo hàm $-2 V(t)$, và rằng $V$ là hàm không tăng.
+:::
+
+::: lean exr:lyap-lean
 :::
 
 ::: exercise exr:lyap-basin-exact {level=3}

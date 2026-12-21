@@ -1,7 +1,7 @@
 ---
 title: Tích
 source: content/G1-topology/04-connected-spaces/02-tcon-products.md
-source_hash: "0f751824"
+source_hash: "681cd948"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Nếu có $X_i$ rỗng thì tích rỗng và liên thông. Nếu không, cho $X 
 *Hai nhân tử.* Cố định $b \in X_2$. Với $x \in X_1$, tập $T_x = (X_1 \times \{ b \}) \cup (\{ x \} \times X_2)$ là hợp của hai tập liên thông gặp nhau tại $(x, b)$. Mỗi tập là một bản sao đồng phôi của một nhân tử, vì ánh xạ $y \mapsto (x, y)$ là một phép nhúng. Vậy $T_x$ liên thông theo @thm:tcon-union. Mọi tập $T_x$ đều chứa đường $X_1 \times \{ b \}$, và hợp của chúng là $X_1 \times X_2$. Vậy $X_1 \times X_2$ liên thông. Bằng quy nạp, mỗi tích hữu hạn là liên thông.
 
 *Một họ bất kỳ.* Cố định một điểm $a \in X$. Với một tập hữu hạn $F \subseteq I$, cho $X_F$ là tập các điểm $x \in X$ với $x_i = a_i$ với mỗi $i \notin F$. Đây là một bản sao đồng phôi của $\prod_{i \in F} X_i$, nên nó liên thông, và nó chứa $a$. Theo @thm:tcon-union, hợp $D$ của mọi tập $X_F$ là liên thông. Một tập mở cơ sở $\prod_i U_i$ ràng buộc các tọa độ trong một tập hữu hạn $F$, và nó giao $X_F$, nên nó giao $D$. Vậy $D$ trù mật trong $X$, và $X = \overline{D}$ liên thông theo @thm:tcon-closure.
+:::
+
+::: lean thm:tcon-products
 :::
 
 Bước cuối dùng tôpô tích: một tập mở cơ sở chỉ ràng buộc hữu hạn tọa độ. Trong tôpô hộp của @def:spq-box, điều này không còn đúng, và định lý cũng vậy.

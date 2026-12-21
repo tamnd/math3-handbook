@@ -8,6 +8,9 @@ In this section $X$ is a topological space.
 A set $N \subseteq X$ is a **neighbourhood** of a point $x$ when there is an open set $U$ with $x \in U \subseteq N$.
 :::
 
+::: lean def:tsp-neighbourhood
+:::
+
 A neighbourhood need not be open, as in @fig:tsp-neighbourhoods. In a metric space, $N$ is a neighbourhood of $x$ exactly when it contains a ball $B(x, r)$.
 
 ::: figure fig:tsp-neighbourhoods {fig=g1-tsp-neighbourhoods width=0.9}
@@ -29,6 +32,9 @@ For property 3, intersect the two open sets; for property 4, take $M$ to be the 
 
 ::: definition def:tsp-convergence (Convergent sequence)
 A sequence $(x_n)$ in $X$ **converges** to a point $x$ when for each neighbourhood $N$ of $x$ there is an $n_0$ with $x_n \in N$ for all $n \ge n_0$. Then $x$ is a **limit** of the sequence, and we write $x_n \to x$.
+:::
+
+::: lean def:tsp-convergence
 :::
 
 In a metric space each ball about $x$ is a neighbourhood, and each neighbourhood contains a ball, so this is @def:mtop-limit. In a general space limits need not be unique. In the indiscrete topology the only neighbourhood of each point is $X$, so each sequence converges to each point. In the Sierpiński space the constant sequence $1, 1, 1, \dots$ converges to $1$ and to $0$.

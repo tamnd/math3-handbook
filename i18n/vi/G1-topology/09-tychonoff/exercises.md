@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G1-topology/09-tychonoff/exercises.md
-source_hash: "1340924b"
+source_hash: "b692b7ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ Hãy cho hai ánh xạ liên tục từ $[0, 1]$ tới không gian Sierpiński $
 
 ::: exercise exr:tych-lean {level=2 lean=true}
 Trong Lean với Mathlib, hãy phát biểu và chứng minh định lý Tychonoff cho một tích của các tập con compact: nếu $s_i \subseteq X_i$ compact với mỗi $i$ thì tập $\prod_i s_i$ compact. Sau đó chứng tỏ rằng tích của các không gian compact là một không gian compact, và in ra các tiên đề mà chứng minh dùng.
+:::
+
+::: lean exr:tych-lean
 :::
 
 ::: exercise exr:tych-alexander-proof {level=3}

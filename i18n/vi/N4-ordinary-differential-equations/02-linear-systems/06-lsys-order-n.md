@@ -1,7 +1,7 @@
 ---
 title: Phương trình cấp n
 source: content/N4-ordinary-differential-equations/02-linear-systems/06-lsys-order-n.md
-source_hash: "5018aca4"
+source_hash: "45a7f46a"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,6 +83,9 @@ Nếu $c^2 \ge 2\omega_0^2$ thì $a$ giảm trên $(0, \infty)$. Với $c = 0$ v
 
 ::: proof
 Đặt $u = \omega^2$ và $h(u) = (\omega_0^2 - u)^2 + c^2 u$, để $a = h^{-1/2}$. Khi đó $h'(u) = 2(u - \omega_0^2) + c^2$, bằng không tại $u = \omega_0^2 - c^2/2$, âm trước điểm đó và dương sau điểm đó. Nếu điểm này dương thì $h$ đạt cực tiểu tại đó, với $h = c^4/4 + c^2(\omega_0^2 - c^2/2) = c^2(\omega_0^2 - c^2/4)$. Trong trường hợp còn lại, $h$ tăng trên $u > 0$. Trường hợp $c = 0$ là phần thứ hai của @ex:lsys-undetermined với $\omega_0$ thay cho $1$.
+:::
+
+::: lean prop:lsys-resonance
 :::
 
 Với ma sát nhỏ, đỉnh nằm gần $\omega_0$ và có độ cao khoảng $1/(c\omega_0)$, nên giảm ma sát đi một nửa thì đỉnh cao gấp đôi. @fig:lsys-resonance vẽ các đường cong. Các kỹ sư thiết kế cầu, nhà và máy móc sao cho tần số của các lực chúng gặp phải nằm xa các đỉnh.

@@ -1,7 +1,7 @@
 ---
 title: Dòng
 source: content/N4-ordinary-differential-equations/03-existence-uniqueness/06-exu-flow.md
-source_hash: "ccc6a030"
+source_hash: "193d4130"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ là ôtônôm, như trong Chương 1: vế phải không phụ thuộc vào $t$.
 
 ::: definition def:exu-flow (Dòng)
 Với $\boldsymbol{\xi} \in W$, gọi $J(\boldsymbol{\xi})$ là khoảng cực đại của nghiệm của @eq:exu-autonomous với $\mathbf{x}(0) = \boldsymbol{\xi}$, và gọi $\varphi_t(\boldsymbol{\xi})$ là giá trị của nghiệm này tại thời điểm $t \in J(\boldsymbol{\xi})$. Ánh xạ $(t, \boldsymbol{\xi}) \mapsto \varphi_t(\boldsymbol{\xi})$, trên tập $\Omega$ các cặp với $\boldsymbol{\xi} \in W$ và $t \in J(\boldsymbol{\xi})$, là **dòng** của @eq:exu-autonomous. Ánh xạ $\varphi_t$ là ánh xạ thời gian $t$.
+:::
+
+::: lean def:exu-flow
 :::
 
 Vậy $t \mapsto \varphi_t(\boldsymbol{\xi})$ là nghiệm cực đại đi qua $\boldsymbol{\xi}$, và $\boldsymbol{\xi} \mapsto \varphi_t(\boldsymbol{\xi})$ dịch chuyển mọi điểm trong khoảng thời gian $t$. Ánh xạ thời gian $t$ xác định trên các điểm $\boldsymbol{\xi}$ với $t \in J(\boldsymbol{\xi})$. Khi mọi nghiệm tồn tại với mọi thời gian thì $\Omega = \mathbb{R} \times W$, và mỗi $\varphi_t$ xác định trên toàn bộ $W$.
@@ -87,6 +90,9 @@ Các bài kiểm thử của chương trình kiểm tra phép quay $x' = -y$, $y
 **Quỹ đạo** của một điểm $\boldsymbol{\xi} \in W$ là tập $\{ \varphi_t(\boldsymbol{\xi}) : t \in J(\boldsymbol{\xi}) \}$ các điểm của nghiệm cực đại của nó. Các phần với $t \ge 0$ và với $t \le 0$ là quỹ đạo thuận và quỹ đạo nghịch.
 :::
 
+::: lean def:exu-orbit
+:::
+
 Quỹ đạo quên đi thời gian: nó là ảnh của nghiệm, không phải đồ thị của nghiệm. Đồ thị nằm trong $\mathbb{R} \times W$, còn quỹ đạo nằm trong $W$. Trong mặt phẳng, các chân dung pha của Chương 2 vẽ các quỹ đạo, với một mũi tên chỉ chiều thời gian. Một điểm cân bằng, tức một điểm với $\mathbf{f}(\boldsymbol{\xi}) = \mathbf{0}$, có nghiệm hằng, và quỹ đạo của nó là điểm duy nhất $\boldsymbol{\xi}$.
 
 ::: proposition prop:exu-orbits-disjoint (Các quỹ đạo không cắt nhau)
@@ -103,6 +109,9 @@ Mệnh đề này là lý do các quỹ đạo trong một chân dung pha không
 
 ::: definition def:exu-invariant (Tập bất biến)
 Một tập $S \subseteq W$ là một **tập bất biến** của @eq:exu-autonomous nếu quỹ đạo của mỗi điểm của $S$ nằm trong $S$: $\varphi_t(\boldsymbol{\xi}) \in S$ với mọi $\boldsymbol{\xi} \in S$ và $t \in J(\boldsymbol{\xi})$. Nó là bất biến dương nếu điều này đúng với $t \ge 0$.
+:::
+
+::: lean def:exu-invariant
 :::
 
 Mỗi quỹ đạo là bất biến, và mỗi hợp các quỹ đạo cũng vậy. Một điểm cân bằng là bất biến, và tập các điểm có nghiệm dần tới nó khi $t \to \infty$ cũng vậy. Phần bù của một tập bất biến là bất biến, vì các quỹ đạo hoặc bằng nhau hoặc rời nhau. Với điểm yên ngựa tuyến tính của Chương 2, hai đường thẳng riêng là bất biến, và bốn góc phần tư mở giữa chúng cũng bất biến. Với các mô hình hai quần thể trong Chương 9 và 11, góc phần tư mở $x > 0$, $y > 0$ là bất biến, và điều này nói rằng các quần thể luôn dương. Tính bất biến dương yếu hơn. Một đĩa đóng mà trường hướng vào trong tại mỗi điểm trên biên của nó là bất biến dương (@exr:exu-sublevel): nghiệm có thể đi vào nhưng không thể đi ra.

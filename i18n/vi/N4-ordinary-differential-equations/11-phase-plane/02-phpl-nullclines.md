@@ -1,7 +1,7 @@
 ---
 title: "Đường đẳng khuynh không và các miền"
 source: content/N4-ordinary-differential-equations/11-phase-plane/02-phpl-nullclines.md
-source_hash: "663e298b"
+source_hash: "7aebbf5c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Các điểm cân bằng và loại của chúng mô tả chân dung pha gần m
 
 ::: definition def:phpl-nullcline (Đường đẳng khuynh không)
 **Đường đẳng khuynh không** của $x'$ đối với hệ @eq:phpl-system là tập $\{ f = 0 \}$, và đường đẳng khuynh không của $y'$ là tập $\{ g = 0 \}$.
+:::
+
+::: lean def:phpl-nullcline
 :::
 
 Các điểm cân bằng là những điểm mà hai đường đẳng khuynh không gặp nhau. Trên đường đẳng khuynh không của $x'$, trường $(0, g)$ thẳng đứng, và trên đường đẳng khuynh không của $y'$, nó nằm ngang. Chương 1 đã dùng cùng ý tưởng này cho một phương trình, ở đó đường đẳng tà có hệ số góc $0$ là đường cong trên đó các nghiệm nằm ngang.

@@ -20,6 +20,9 @@ For the left side, let $\mathbf{g}(s, \mathbf{y}) = -\mathbf{f}(2t_0 - s, \mathb
 Let $\mathbf{x}$ be $\mathbf{x}_-$ on $[t_0 - h, t_0]$ and $\mathbf{x}_+$ on $[t_0, t_0 + h]$. Both satisfy the integral equation @eq:exu-integral on their intervals, so $\mathbf{x}$ satisfies it on $[t_0 - h, t_0 + h]$. It is continuous, so it is a solution by @lem:ode-integral-equation. A solution on the whole interval with values in the ball restricts to solutions on the two halves, and these are $\mathbf{x}_-$ and $\mathbf{x}_+$. The iterates converge on each half by N3, so they converge on the whole interval.
 :::
 
+::: lean thm:exu-picard-lindelof
+:::
+
 The bound $h \le r/M$ has a picture. A solution starts at $\mathbf{x}_0$ and moves with the speed $\lVert \mathbf{x}' \rVert \le M$ while it stays in the box. In the time $|t - t_0|$ it moves at most the distance $M|t - t_0|$, so it can not leave the ball before $|t - t_0| = r/M$. @fig:exu-picard-box shows this for one equation: the solution stays in the cone of slopes $\pm M$ about the initial point, and the cone leaves the box through its sides when $r/M < a$.
 
 ::: figure fig:exu-picard-box {fig=n4-exu-picard-box width=0.75}

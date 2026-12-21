@@ -12,6 +12,9 @@ $$ \mathbf{x}' = -\nabla V(\mathbf{x}) $$ {#eq:lyap-gradient}
 is the **gradient system** of $V$.
 :::
 
+::: lean def:lyap-gradient-system
+:::
+
 The field $-\nabla V$ is of class $C^1$, so solutions exist and are unique. The equilibria are the critical points of $V$, where the [[gradient|gradient]] vanishes. By @eq:lyap-vdot,
 $$ \dot V = \nabla V \cdot (-\nabla V) = -\lVert \nabla V \rVert^2 , $$ {#eq:lyap-gradient-vdot}
 and this is negative at every point that is not an equilibrium. At a regular point the field is orthogonal to the level set of $V$ through the point, and it points to lower values.
@@ -30,6 +33,9 @@ Let $\mathbf{x}' = -\nabla V(\mathbf{x})$ be a gradient system on $W$.
 2. Choose a ball $B_r$ about $\mathbf{p}$ in $W$ on which $V(\mathbf{x}) > V(\mathbf{p})$ for $\mathbf{x} \ne \mathbf{p}$ and $\nabla V(\mathbf{x}) \ne \mathbf{0}$ for $\mathbf{x} \ne \mathbf{p}$. Then $V - V(\mathbf{p})$ is a strict Lyapunov function at $\mathbf{p}$ on $B_r$, by @eq:lyap-gradient-vdot. Apply @thm:lyap-asymptotic.
 
 3. Let $\mathbf{x}(t)$ stay in the compact set $K$. As in the proof of @thm:lyap-lasalle, $V(\mathbf{x}(t))$ decreases to a limit $L$, $V = L$ on $\omega(\boldsymbol{\xi})$, and $\dot V = 0$ at each point of $\omega(\boldsymbol{\xi})$, since $\omega(\boldsymbol{\xi})$ is invariant (@lem:lyap-limit-set). By @eq:lyap-gradient-vdot, $\nabla V = \mathbf{0}$ there.
+:::
+
+::: lean prop:lyap-gradient
 :::
 
 The linearization at an equilibrium $\mathbf{p}$ is $A = -D^2 V(\mathbf{p})$, minus the [[hessian-matrix|Hessian]] of $V$. It is symmetric (@prop:hessian-symmetric), so its eigenvalues are real. Thus a gradient system has no spirals and no centers near an equilibrium where the Hessian is invertible. When the Hessian is positive definite, $\mathbf{p}$ is a strict local minimum (@thm:second-derivative-test-rn), and all eigenvalues of $A$ are negative.
@@ -58,6 +64,9 @@ $$ \mathbf{x}' = J \nabla H(\mathbf{x}) , \qquad \text{that is,} \qquad \mathbf{
 is the **Hamiltonian system** of $H$. The function $H$ is its Hamiltonian.
 :::
 
+::: lean def:lyap-hamiltonian
+:::
+
 The pendulum $x_1' = x_2$, $x_2' = -\sin x_1$ is the Hamiltonian system of the energy $H = \frac12 x_2^2 + 1 - \cos x_1$, with $m = 1$. In the plane, $J \nabla H$ is the gradient turned by a right angle, so the field is tangent to the level curves of $H$.
 
 ::: proposition prop:lyap-hamiltonian (Properties of a Hamiltonian system)
@@ -73,6 +82,9 @@ Let $\mathbf{x}' = J \nabla H(\mathbf{x})$ be a Hamiltonian system on $W$.
 2. At a local extremum $\nabla H(\mathbf{p}) = \mathbf{0}$, so $\mathbf{p}$ is an equilibrium. Let $\mathbf{p}$ be a strict local minimum. On a ball $B_r$ about $\mathbf{p}$ the function $H - H(\mathbf{p})$ is positive except at $\mathbf{p}$, and its derivative along solutions is $0$. So it is a Lyapunov function, and $\mathbf{p}$ is stable by @thm:lyap-stability. For a strict maximum use $H(\mathbf{p}) - H$, which is also constant along solutions.
 
 Suppose $\mathbf{p}$ were asymptotically stable, with every solution from $B_\eta$ tending to $\mathbf{p}$. For $\boldsymbol{\xi} \in B_\eta$, $H(\boldsymbol{\xi}) = H(\varphi_t(\boldsymbol{\xi})) \to H(\mathbf{p})$, so $H(\boldsymbol{\xi}) = H(\mathbf{p})$. For $\boldsymbol{\xi} \ne \mathbf{p}$ close to $\mathbf{p}$ this contradicts the strict extremum.
+:::
+
+::: lean prop:lyap-hamiltonian
 :::
 
 The proposition says more than the linearization. At an equilibrium the linearization is $A = J \, D^2 H(\mathbf{p})$. For $m = 1$ its trace is $0$, so its eigenvalues are $\pm \lambda$ with $\lambda$ real or purely imaginary. When the Hessian is definite they are purely imaginary, and the linearization does not decide (Section 10.1). The divergence of $J \nabla H$ is also $0$, so by @thm:dep-liouville every time-$t$ map has a derivative with the determinant $1$: the flow preserves area.

@@ -20,6 +20,9 @@ The product topology has the subbasis of the sets $p_i^{-1}(U)$ with $U$ open in
 Let $\mathcal{C}$ be a cover of $\prod_i X_i$ by subbasic sets. For each $i$, let $\mathcal{C}_i$ be the family of the open sets $U \subseteq X_i$ with $p_i^{-1}(U) \in \mathcal{C}$. Assume that no $\mathcal{C}_i$ covers $X_i$. Then choose, for each $i$, a point $x_i \in X_i$ in no member of $\mathcal{C}_i$. The point $x = (x_i)$ lies in no member of $\mathcal{C}$, which is false. So some $\mathcal{C}_i$ covers $X_i$. As $X_i$ is compact, finitely many members $U_1, \dots, U_n$ of $\mathcal{C}_i$ cover $X_i$, and then $p_i^{-1}(U_1), \dots, p_i^{-1}(U_n)$ cover the product. By @thm:tych-alexander the product is compact.
 :::
 
+::: lean thm:tych-alexander
+:::
+
 Here choice enters again twice: in Zorn's lemma, and in the choice of the points $x_i$.
 
 A third proof uses nets. Each net has a universal subnet (@exr:fil-universal-subnet), and a space is compact exactly when each universal net in it converges. The image of a universal net under a map is universal, so its projection to each compact factor converges. By @lem:tych-projection and part 1 of @thm:fil-nets-filters, the universal net converges in the product. This is the proof with ultrafilters, written in the language of nets.

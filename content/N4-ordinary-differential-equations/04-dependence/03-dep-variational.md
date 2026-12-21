@@ -16,6 +16,9 @@ $$ X' = A(t) X , \qquad A(t) = D_{\mathbf{x}} \mathbf{f}\big(t, \mathbf{x}(t)\bi
 for an $n \times n$ matrix $X(t)$, is the **variational equation** along $\mathbf{x}$.
 :::
 
+::: lean def:dep-variational
+:::
+
 The matrix $A(t)$ is continuous on $J$, since $D_{\mathbf{x}} \mathbf{f}$ and $\mathbf{x}$ are. The system @eq:dep-variational is a linear system for the $n^2$ entries of $X$, and it satisfies the growth condition @eq:exu-linear-growth with $a = 0$ and $b = \lVert A(t) \rVert$. So by @prop:exu-linear-growth it has exactly one solution on all of $J$. Its $j$-th column $\mathbf{v}(t) = X(t) \mathbf{e}_j$ solves the system $\mathbf{v}' = A(t) \mathbf{v}$ with $\mathbf{v}(t_0) = \mathbf{e}_j$, and $X(t) \mathbf{h}$ solves it with the initial value $\mathbf{h}$.
 
 The system $\mathbf{v}' = A(t) \mathbf{v}$ is the linear part of the equation along the solution. If $\mathbf{y} = \mathbf{x} + \mathbf{v}$ is a second solution, then

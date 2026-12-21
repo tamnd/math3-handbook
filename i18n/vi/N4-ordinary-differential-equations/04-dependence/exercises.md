@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N4-ordinary-differential-equations/04-dependence/exercises.md
-source_hash: "bc99d79e"
+source_hash: "5e46b41c"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ Dùng @alg:dep-order (hàm `Order`) để đo cấp của phương pháp Runge-K
 
 ::: exercise exr:dep-lean {level=2 lean=true}
 Trong Lean với Mathlib, hãy chứng minh rằng một hàm $f$ trên $[0, b]$ với $\lVert f(0) \rVert \le 1$ và $\lVert f'(x) \rVert \le 2 \lVert f(x) \rVert$ thỏa $\lVert f(x) \rVert \le e^{2x}$, từ `norm_le_gronwallBound_of_norm_deriv_right_le`. Sau đó chứng minh từ `discrete_gronwall` rằng $u_{n+1} \le (1 + h) u_n + C$ với $u_0 = 0$ cho $u_n \le nCe^{nh}$.
+:::
+
+::: lean exr:dep-lean
 :::
 
 ::: exercise exr:dep-gronwall-zero {level=3}

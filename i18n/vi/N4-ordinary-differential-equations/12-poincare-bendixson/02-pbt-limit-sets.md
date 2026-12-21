@@ -1,7 +1,7 @@
 ---
 title: "Tập giới hạn"
 source: content/N4-ordinary-differential-equations/12-poincare-bendixson/02-pbt-limit-sets.md
-source_hash: "a9122cb1"
+source_hash: "fa4f77f7"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các ví dụ của @sec:pbt-cycles gợi ra câu hỏi của chương này: m�
 
 ::: definition def:pbt-omega-limit (Tập giới hạn)
 Cho $\boldsymbol{\xi} \in W$ là một điểm có nghiệm tồn tại với mọi $t \ge 0$. **Tập giới hạn $\omega$** $\omega(\boldsymbol{\xi})$ là tập các điểm $\mathbf{q}$ mà có các thời điểm $t_k \to \infty$ với $\varphi_{t_k}(\boldsymbol{\xi}) \to \mathbf{q}$. Khi nghiệm tồn tại với mọi $t \le 0$, **tập giới hạn $\alpha$** $\alpha(\boldsymbol{\xi})$ là tập các điểm $\mathbf{q}$ với $\varphi_{t_k}(\boldsymbol{\xi}) \to \mathbf{q}$ với một dãy thời điểm $t_k \to -\infty$ nào đó.
+:::
+
+::: lean def:pbt-omega-limit
 :::
 
 Chương 10 đã dùng tập giới hạn $\omega$ để chứng minh nguyên lý LaSalle. Các tên gọi đến từ chữ cái đầu và chữ cái cuối của bảng chữ cái Hy Lạp: $\alpha$ cho quá khứ xa và $\omega$ cho tương lai xa. Tập giới hạn $\alpha$ của $\boldsymbol{\xi}$ đối với $\mathbf{f}$ là tập giới hạn $\omega$ đối với trường đảo ngược $-\mathbf{f}$, có dòng là $\varphi_{-t}$, nên mỗi sự kiện về $\omega$ cho một sự kiện về $\alpha$.
@@ -36,6 +39,9 @@ Cho nghiệm của $\boldsymbol{\xi}$ nằm trong một tập compact $K \subset
 Mọi điều trừ tính liên thông là @lem:lyap-limit-set. Viết $\mathbf{x}(t) = \varphi_t(\boldsymbol{\xi})$ và $\Omega = \omega(\boldsymbol{\xi})$. Giả sử $\Omega = A \cup B$ với $A$, $B$ khác rỗng, đóng và rời nhau. Cả hai đều compact, nên $d = \operatorname{dist}(A, B) > 0$. Đặt $g(\mathbf{y}) = \operatorname{dist}(\mathbf{y}, A)$, một hàm liên tục với $g = 0$ trên $A$ và $g \ge d$ trên $B$.
 
 Nghiệm đến gần $A$ và đến gần $B$ ở những thời điểm muộn tùy ý. Vậy có các thời điểm $s_1 < t_1 < s_2 < t_2 < \cdots \to \infty$ với $g(\mathbf{x}(s_k)) < d/2$ và $g(\mathbf{x}(t_k)) > d/2$. Theo định lý giá trị trung gian có một $\tau_k \in (s_k, t_k)$ với $g(\mathbf{x}(\tau_k)) = d/2$. Các điểm $\mathbf{x}(\tau_k)$ nằm trong $K$, nên có một dãy con hội tụ tới một $\mathbf{q}$ nào đó. Khi đó $\mathbf{q} \in \Omega$ và $g(\mathbf{q}) = d/2$. Nhưng $g = 0$ trên $A$ và $g \ge d$ trên $B$, nên $\mathbf{q} \notin A \cup B = \Omega$. Đây là một mâu thuẫn.
+:::
+
+::: lean thm:pbt-limit-set
 :::
 
 Tính compact là quan trọng. Trong @exr:pbt-connected một nghiệm trong dải $|x| < 1$ cuộn quanh những vòng ngày càng dài, vươn ngày càng xa lên trên và xuống dưới dải. Tập giới hạn $\omega$ của nó là cặp đường thẳng $x = \pm 1$, tập này không liên thông. Nghiệm ở đó không bị chặn.

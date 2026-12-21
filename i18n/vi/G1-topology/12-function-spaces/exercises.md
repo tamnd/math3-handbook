@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G1-topology/12-function-spaces/exercises.md
-source_hash: "a9702bf4"
+source_hash: "f2204014"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Cho $C \subseteq \mathbb{R}^n$ lồi và $X$ là một không gian tôpô. Chứ
 
 ::: exercise exr:fsp-lean {level=2 lean=true}
 Trong Lean với Mathlib, chứng minh rằng phép định giá $C(X, Y) \times X \to Y$ liên tục khi $X$ là một không gian compact địa phương, rằng một ánh xạ liên tục $X \times Y \to Z$ cho một ánh xạ liên tục $X \to C(Y, Z)$, và chiều ngược lại khi $Y$ compact địa phương. In ra các tiên đề mà các chứng minh sử dụng.
+:::
+
+::: lean exr:fsp-lean
 :::
 
 ::: exercise exr:fsp-closure-dense {level=3}

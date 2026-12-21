@@ -24,12 +24,18 @@ The interval $(0, 1)$ as the graph $\Gamma$ of $f(x) = 1/(x (1 - x))$, a closed 
 A topological space $X$ is **completely metrizable** when it has a compatible metric that is complete.
 :::
 
+::: lean def:cplt-completely-metrizable
+:::
+
 A space homeomorphic to a completely metrizable space is completely metrizable, so this is a topological property. Each complete metric space is completely metrizable, and so is $(0, 1)$. A closed subspace of a completely metrizable space is completely metrizable, by @thm:cmpl-closed-subspace. The space $\mathbb{Q}$ is metrizable and not completely metrizable (@prop:cplt-rationals).
 
 The Baire property is topological. A set is open and dense in $X$ independently of the choice of compatible metric. So @thm:baire-category gives the following.
 
 ::: corollary cor:cplt-baire (Completely metrizable spaces are Baire spaces)
 In a completely metrizable space each countable intersection of dense open sets is dense.
+:::
+
+::: lean cor:cplt-baire
 :::
 
 ::: check chk:cplt-recall

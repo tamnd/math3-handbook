@@ -81,3 +81,6 @@ Write a program that draws $25$ random $2 \times 2$ matrices with entries unifor
 ::: exercise exr:lsys-lean {level=2 lean=true}
 In Lean with Mathlib, the exponential of a matrix is `NormedSpace.exp`. Prove that the exponential of the zero $2 \times 2$ matrix is the identity, and that the exponential of a diagonal matrix is the diagonal matrix of the exponentials, with `Matrix.exp_diagonal`. Then state the case $\operatorname{diag}(a, b)$ with `Real.exp`.
 :::
+
+::: lean exr:lsys-lean
+:::

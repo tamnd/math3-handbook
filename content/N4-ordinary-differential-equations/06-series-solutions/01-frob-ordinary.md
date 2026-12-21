@@ -22,6 +22,9 @@ The right side contains only $a_0, \dots, a_{k+1}$, so again $a_0$ and $a_1$ dec
 A point $t_0$ is an **ordinary point** of @eq:frob-second-order if $p$ and $q$ are analytic at $t_0$, that is, they are given by power series in $t - t_0$ with a positive radius of convergence. A point that is not ordinary is a singular point.
 :::
 
+::: lean def:frob-ordinary-point
+:::
+
 For an equation $P(t) y'' + Q(t) y' + R(t) y = 0$ with polynomial coefficients, we divide by $P$. A point with $P(t_0) \ne 0$ is ordinary, since $Q/P$ and $R/P$ are then analytic at $t_0$ ([[analytic-function]]). A zero of $P$ is in general a singular point. For Legendre's equation $(1 - t^2) y'' - 2t y' + 2y = 0$ of @ex:lvar-legendre the points $\pm 1$ are singular and all other points are ordinary.
 
 ## Convergence by majorants

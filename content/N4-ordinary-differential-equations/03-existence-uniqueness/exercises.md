@@ -54,6 +54,9 @@ Follow the solution of $y' = y^2 - t$ with $y(0) = 1$ by the classical Runge-Kut
 In Lean with Mathlib, the theorem `ODE_solution_unique` says that two solutions of $\mathbf{x}' = \mathbf{v}(t, \mathbf{x})$ on $[a, b]$ with the same value at $a$ agree on $[a, b]$, when $\mathbf{v}(t, \cdot)$ is Lipschitz on a set that contains both solutions. Use it to prove that two functions $f, g \colon \mathbb{R} \to \mathbb{R}$ with $f' = f$, $g' = g$ and $f(0) = g(0)$ agree on $[0, b]$ for each $b$. Then deduce that a function with $f' = f$ and $f(0) = 1$ is $\exp$ on $[0, b]$.
 :::
 
+::: lean exr:exu-lean
+:::
+
 ::: exercise exr:exu-comparison {level=3}
 Let $f$ be continuous and locally Lipschitz on $\mathbb{R}^2$, and let $y$ be the maximal solution of $y' = f(t, y)$ with $y(t_0) = b$, on $(\omega_-, \omega_+)$.
 

@@ -39,6 +39,9 @@ Show that an open subspace of a Baire space is a Baire space. Is a closed subspa
 In Lean with Mathlib, prove that in a Baire space a countable intersection of dense open sets is dense, and that a $G_\delta$ subset of a Polish space is Polish. Print the axioms that the proofs use.
 :::
 
+::: lean exr:cplt-lean
+:::
+
 ::: exercise exr:cplt-uniform-topology {level=3}
 Let $X$ be a uniform space. Call $N$ a neighbourhood of $x$ when $U[x] \subseteq N$ for an entourage $U$.
 

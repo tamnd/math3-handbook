@@ -20,6 +20,9 @@ $$ r r' = x x' + y y' = \varepsilon r^2 (x^2 + y^2) = \varepsilon r^4 , \qquad r
 so $r' = \varepsilon r^3$ and $\theta' = 1$ wherever $r > 0$. The equation $r' = \varepsilon r^3$ separates: $(r^{-2})' = -2 r^{-3} r' = -2\varepsilon$, so $r(t)^{-2} = r_0^{-2} - 2\varepsilon t$, which is @eq:lzn-center-radius. For $\varepsilon < 0$ it is defined for all $t \ge 0$ and tends to $0$. For $\varepsilon > 0$ it is defined for all $t \le 0$, tends to $0$ as $t \to -\infty$, and tends to $\infty$ as $t \to 1/(2\varepsilon r_0^2)$. For $\varepsilon = 0$ it is constant.
 :::
 
+::: lean prop:lzn-center-fails
+:::
+
 So the origin is attracting for $\varepsilon < 0$, repelling for $\varepsilon > 0$, and a center for $\varepsilon = 0$. These three are pairwise not conjugate: a conjugacy maps solutions that tend to the equilibrium to solutions that do. @fig:lzn-center-spiral shows the two spirals. They are slow: for $\varepsilon < 0$ the distance falls like $t^{-1/2}$, slower than any exponential, so @thm:lzn-attracting could not hold here with any rate $\mu > 0$.
 
 ::: figure fig:lzn-center-spiral {fig=n4-lzn-center-spiral width=0.8}

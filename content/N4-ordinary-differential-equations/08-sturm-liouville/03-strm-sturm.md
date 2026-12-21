@@ -66,6 +66,9 @@ The functions $\sqrt{x} \, J_0$ (solid) and $\sqrt{x} \, J_1$ (dashed) on $[0, 2
 The equation $(p y')' + Q y = 0$ on $[t_0, \infty)$ is an **oscillatory equation** when one of its solutions $y \ne 0$ has infinitely many zeros. Otherwise it is nonoscillatory.
 :::
 
+::: lean def:strm-oscillatory
+:::
+
 By @thm:strm-separation, if one solution has infinitely many zeros, then every solution has, since each gap of the first solution holds a zero of the second. The zeros of an oscillatory solution tend to infinity, since a bounded interval holds only finitely many. If $Q \ge m > 0$ and $p = 1$, the equation is oscillatory by @ex:strm-spacing, with gaps at most $\pi / \sqrt{m}$. The borderline case is the Euler equation.
 
 ::: example ex:strm-kneser (The Euler equation decides)

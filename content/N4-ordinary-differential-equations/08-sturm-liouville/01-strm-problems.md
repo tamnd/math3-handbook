@@ -13,10 +13,16 @@ $$ \cos\alpha \; y(a) - \sin\alpha \; p(a) y'(a) = 0 , \qquad \cos\beta \; y(b) 
 with $0 \le \alpha < \pi$ and $0 < \beta \le \pi$. A number $\lambda$ is an eigenvalue when the problem has a solution $y \ne 0$, an eigenfunction for $\lambda$.
 :::
 
+::: lean def:strm-problem
+:::
+
 We write $L y = -(p y')' + q y$, so the equation is $L y = \lambda w y$. The function $p$ is the stiffness, $q$ a restoring force and $w$ the weight, the density of the string. For $p = w = 1$, $q = 0$ and $L y = -y''$ this is the problem of @def:bvp-eigenvalue. The conditions @eq:strm-conditions are the separated conditions @eq:bvp-separated with $\gamma_a = \gamma_b = 0$, written with one angle at each end. The vector of the coefficients of a separated condition is not zero, so it is a multiple of $(\cos\alpha, -\sin\alpha)$ for exactly one $\alpha$ in $[0, \pi)$. For the end $b$ we take the angle $\beta$ in $(0, \pi]$, for a reason that @sec:strm-oscillation explains. The Dirichlet condition $y(a) = 0$ is $\alpha = 0$, and $y(b) = 0$ is $\beta = \pi$. The Neumann conditions $y'(a) = 0$ and $y'(b) = 0$ are $\alpha = \beta = \frac{\pi}{2}$. The condition $p(b) y'(b) + c \, y(b) = 0$ with $c > 0$ has $\cot\beta = -c$, so $\beta$ lies in $(\frac{\pi}{2}, \pi)$.
 
 ::: definition def:strm-regular (Regular problem)
 A Sturm-Liouville problem is a **regular Sturm-Liouville problem** when $[a, b]$ is a bounded closed interval, $p$ is of class $C^1$ with $p > 0$ on $[a, b]$, and $q$ and $w$ are continuous with $w > 0$ on $[a, b]$. Otherwise it is singular.
+:::
+
+::: lean def:strm-regular
 :::
 
 A regular problem has no singular points. In the form $y'' + \frac{p'}{p} y' + \frac{\lambda w - q}{p} y = 0$ the coefficients are continuous on $[a, b]$, so by @thm:lvar-global each initial value problem has exactly one solution on all of $[a, b]$, of class $C^2$. In the rest of the chapter every problem is regular, unless it is called singular.

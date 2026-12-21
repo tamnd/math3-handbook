@@ -1,7 +1,7 @@
 ---
 title: Một chứng minh bằng siêu lọc
 source: content/G1-topology/09-tychonoff/02-tych-proof.md
-source_hash: "92d38bef"
+source_hash: "3b74cb97"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một bộ lọc $\mathcal{F}$ trên $\prod_i X_i$ hội tụ tới $x$ khi và 
 
 ::: proof
 Mỗi $p_i$ liên tục, nên $\mathcal{F} \to x$ cho $p_i(\mathcal{F}) \to x_i$ theo phần 2 của @thm:fil-closure-filters. Với chiều ngược lại, cho $N$ là một lân cận của $x$. Nó chứa một tập mở cơ sở $B = \prod_i U_i$ quanh $x$, với $U_i = X_i$ khi $i$ nằm ngoài một tập hữu hạn $\{ i_1, \dots, i_n \}$. Mỗi $U_{i_k}$ là một lân cận của $x_{i_k}$, nên nó thuộc $p_{i_k}(\mathcal{F})$, và $p_{i_k}^{-1}(U_{i_k}) \in \mathcal{F}$. Giao của $n$ tập này là $B$, nên $B \in \mathcal{F}$, và khi đó $N \in \mathcal{F}$. Vậy $\mathcal{F} \to x$.
+:::
+
+::: lean lem:tych-projection
 :::
 
 Tính hữu hạn của các tập mở cơ sở là mấu chốt của chứng minh: một bộ lọc đóng với các phép giao hữu hạn, không đóng với các phép giao vô hạn. Với tôpô hộp, bổ đề sai, và định lý cũng sai (@prop:tych-box).
@@ -49,6 +52,9 @@ Một tích của các không gian Hausdorff là một không gian Hausdorff.
 
 ::: proof
 Cho $x \ne y$ trong $\prod_i X_i$. Khi đó $x_i \ne y_i$ với một $i$ nào đó. Lấy các tập mở rời nhau $U \ni x_i$ và $V \ni y_i$ trong $X_i$. Các tập $p_i^{-1}(U)$ và $p_i^{-1}(V)$ mở, rời nhau, và chứa $x$ và $y$.
+:::
+
+::: lean prop:tych-hausdorff-product
 :::
 
 Vậy với các không gian Hausdorff compact, chứng minh chỉ dùng bổ đề siêu lọc. Đây là một nguyên lý yếu hơn tiên đề chọn, và Mục 3 phát biểu rằng trường hợp này của định lý tương đương với nó.

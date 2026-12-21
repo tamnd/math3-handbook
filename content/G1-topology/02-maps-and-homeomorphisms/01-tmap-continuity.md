@@ -8,6 +8,9 @@ Throughout this chapter, $X$, $Y$ and $Z$ are topological spaces (@def:tsp-topol
 A map $f \colon X \to Y$ is **continuous** when $f^{-1}(V)$ is open in $X$ for each open set $V$ of $Y$.
 :::
 
+::: lean def:tmap-continuous
+:::
+
 When $X$ and $Y$ are metric spaces with their metric topologies, this is the continuity of N3, by @thm:mcont-open-preimage, the theorem on continuity by open sets. So each map that N3 proves continuous, such as a polynomial in the coordinates on $\mathbb{R}^n$, is continuous here.
 
 ::: example ex:tmap-sierpinski (Maps on the Sierpiński space)
@@ -20,6 +23,9 @@ N3 also defines continuity at one point. With neighbourhoods (@def:tsp-neighbour
 
 ::: definition def:tmap-continuous-at (Continuity at a point)
 A map $f \colon X \to Y$ is continuous at $x \in X$ when for each neighbourhood $V$ of $f(x)$ there is a neighbourhood $U$ of $x$ with $f(U) \subseteq V$.
+:::
+
+::: lean def:tmap-continuous-at
 :::
 
 ::: theorem thm:tmap-equivalent-forms (Forms of continuity)
@@ -39,6 +45,9 @@ For a map $f \colon X \to Y$ these statements are equivalent.
 (3) implies (1). Let $V$ be open in $Y$ and let $x \in f^{-1}(V)$. Then $V$ is a neighbourhood of $f(x)$, so some neighbourhood $U$ of $x$ has $f(U) \subseteq V$. Choose an open $O_x$ with $x \in O_x \subseteq U$. Then $O_x \subseteq f^{-1}(V)$, and $f^{-1}(V)$ is the union of the open sets $O_x$, so it is open.
 
 (1) implies (4), since each member of a basis is open. (4) implies (1): each open $V$ is a union $\bigcup_i B_i$ of members of $\mathcal{B}$, so $f^{-1}(V) = \bigcup_i f^{-1}(B_i)$ is open.
+:::
+
+::: lean thm:tmap-equivalent-forms
 :::
 
 Form (4) means that we need to test only a few open sets. For a map $f \colon X \to \mathbb{R}$, the open intervals form a basis, so $f$ is continuous when each $f^{-1}((a, b))$ is open. @exr:tmap-closure-image gives one more form: $f$ is continuous exactly when $f(\overline{A}) \subseteq \overline{f(A)}$ for each $A \subseteq X$ (@def:tsp-closure).

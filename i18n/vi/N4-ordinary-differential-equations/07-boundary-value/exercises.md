@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N4-ordinary-differential-equations/07-boundary-value/exercises.md
-source_hash: "99c51ae3"
+source_hash: "7a0ace08"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,6 +84,9 @@ Xét $y'' + y = g$ trên $[0, \pi]$ với $y(0) = y(\pi) = 0$.
 Tại $t = \frac12$, cái lều $G_0(\frac12, s)$ của @eq:bvp-green-tent bằng $\frac{s}{2}$ với $s \le \frac12$ và $\frac{1 - s}{2}$ với $s \ge \frac12$, và nghiệm của $-y'' = 1$ với các giá trị đầu mút bằng không có $y(\frac12) = \frac18$. Chứng minh trong Lean rằng
 $$ \int_0^{1/2} \frac{s}{2} \, ds + \int_{1/2}^1 \frac{1 - s}{2} \, ds = \frac18 , $$
 với các tích phân được viết bằng `intervalIntegral`.
+:::
+
+::: lean exr:bvp-lean
 :::
 
 ::: exercise exr:bvp-periodic {level=3}

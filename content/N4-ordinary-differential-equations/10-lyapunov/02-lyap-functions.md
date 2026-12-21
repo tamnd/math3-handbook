@@ -37,6 +37,9 @@ Let $\mathbf{p}$ be an equilibrium of $\mathbf{x}' = \mathbf{f}(\mathbf{x})$, an
 2. $\dot V(\mathbf{x}) \le 0$ for every $\mathbf{x} \in U$.
 :::
 
+::: lean def:lyap-function
+:::
+
 Condition 1 says that $V$ has a strict minimum at $\mathbf{p}$ with the value $0$. A function with a strict minimum at $\mathbf{p}$ becomes such a $V$ when we subtract its value at $\mathbf{p}$, and $\dot V$ does not change. The set $U$ may be small: only the behaviour near $\mathbf{p}$ counts.
 
 ::: theorem thm:lyap-stability (Lyapunov's stability theorem)

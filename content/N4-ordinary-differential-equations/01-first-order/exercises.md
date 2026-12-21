@@ -105,3 +105,6 @@ State these facts in Lean 4 with Mathlib, where `HasDerivAt g a t` says that $g$
 3. For each constant $c$, the function $t \mapsto c \, e^{2t}$ solves $y' = 2y$.
 4. The product $e^{-t} \cdot e^{t}$ has the derivative $0$ at each $t$, the computation behind the integrating factor $e^{-t}$ in @prop:foe-integrating-factor.
 :::
+
+::: lean exr:foe-lean
+:::

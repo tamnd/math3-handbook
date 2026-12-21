@@ -1,7 +1,7 @@
 ---
 title: "Góc Prüfer"
 source: content/N4-ordinary-differential-equations/08-sturm-liouville/04-strm-pruefer.md
-source_hash: "b5a85de5"
+source_hash: "23530f17"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cố định $\lambda$ và đặt $Q = \lambda w - q$. Một nghiệm thực $y 
 Cho $y \ne 0$ là một nghiệm thực của $(p y')' + Q y = 0$ trên $[a, b]$. **Phép biến đổi Prüfer** của nó là cặp hàm $\rho > 0$ và $\theta$, liên tục trên $[a, b]$, với
 $$ y = \rho \sin\theta , \qquad p y' = \rho \cos\theta . $$ {#eq:strm-polar}
 Hàm $\theta$ là góc Prüfer của $y$.
+:::
+
+::: lean def:strm-pruefer
 :::
 
 Bán kính là $\rho = \sqrt{y^2 + (p y')^2}$. Góc được xác định sai khác một bội của $2\pi$ tại một điểm, và sau đó trên toàn bộ $[a, b]$ nhờ tính liên tục, như góc của một đường cong kín trong N2. Lấy đạo hàm $\tan\theta = y / (p y')$, hoặc $\theta = \operatorname{atan2}(y, p y')$, ta được

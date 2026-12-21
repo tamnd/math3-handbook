@@ -10,6 +10,9 @@ The examples of @sec:pbt-cycles suggest the question of this chapter: where does
 Let $\boldsymbol{\xi} \in W$ be a point whose solution exists for all $t \ge 0$. The **$\omega$-limit set** $\omega(\boldsymbol{\xi})$ is the set of points $\mathbf{q}$ for which there are times $t_k \to \infty$ with $\varphi_{t_k}(\boldsymbol{\xi}) \to \mathbf{q}$. When the solution exists for all $t \le 0$, the **$\alpha$-limit set** $\alpha(\boldsymbol{\xi})$ is the set of points $\mathbf{q}$ with $\varphi_{t_k}(\boldsymbol{\xi}) \to \mathbf{q}$ for some times $t_k \to -\infty$.
 :::
 
+::: lean def:pbt-omega-limit
+:::
+
 Chapter 10 used the $\omega$-limit set to prove LaSalle's principle. The names come from the first and last letters of the Greek alphabet: $\alpha$ for the distant past and $\omega$ for the distant future. The $\alpha$-limit set of $\boldsymbol{\xi}$ for $\mathbf{f}$ is the $\omega$-limit set for the reversed field $-\mathbf{f}$, whose flow is $\varphi_{-t}$, so each fact about $\omega$ gives one about $\alpha$.
 
 An equivalent form is
@@ -32,6 +35,9 @@ Let the solution of $\boldsymbol{\xi}$ lie in a compact set $K \subseteq W$ for 
 All but connectedness is @lem:lyap-limit-set. Write $\mathbf{x}(t) = \varphi_t(\boldsymbol{\xi})$ and $\Omega = \omega(\boldsymbol{\xi})$. Suppose $\Omega = A \cup B$ with $A$, $B$ nonempty, closed and disjoint. Both are compact, so $d = \operatorname{dist}(A, B) > 0$. Let $g(\mathbf{y}) = \operatorname{dist}(\mathbf{y}, A)$, a continuous function with $g = 0$ on $A$ and $g \ge d$ on $B$.
 
 The solution comes near $A$ and near $B$ at arbitrarily late times. So there are times $s_1 < t_1 < s_2 < t_2 < \cdots \to \infty$ with $g(\mathbf{x}(s_k)) < d/2$ and $g(\mathbf{x}(t_k)) > d/2$. By the intermediate value theorem there is a $\tau_k \in (s_k, t_k)$ with $g(\mathbf{x}(\tau_k)) = d/2$. The points $\mathbf{x}(\tau_k)$ lie in $K$, so a subsequence converges to some $\mathbf{q}$. Then $\mathbf{q} \in \Omega$ and $g(\mathbf{q}) = d/2$. But $g = 0$ on $A$ and $g \ge d$ on $B$, so $\mathbf{q} \notin A \cup B = \Omega$. This is a contradiction.
+:::
+
+::: lean thm:pbt-limit-set
 :::
 
 Compactness matters. In @exr:pbt-connected a solution in the strip $|x| < 1$ winds around ever longer loops that reach further up and down the strip. Its $\omega$-limit set is the pair of lines $x = \pm 1$, which is not connected. The solution there is not bounded.

@@ -1,7 +1,7 @@
 ---
 title: Lưới và bộ lọc là một lý thuyết
 source: content/G1-topology/08-filters-nets/04-fil-nets-filters.md
-source_hash: "08e87fa2"
+source_hash: "3d8cf271"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ Các phần đuôi của dãy $x_n = (1/n) (\cos n, \sin n)$, dãy này xoắn �
 3. Điều này suy ra từ các phần 1 và 2.
 
 4. Đây là @exr:fil-nets-filters-proof.
+:::
+
+::: lean thm:fil-nets-filters
 :::
 
 Vậy hai ngôn ngữ nói cùng những điều, và mỗi định lý trong ngôn ngữ này có một chứng minh trong ngôn ngữ kia. @fig:fil-correspondence vẽ hai ánh xạ giữa chúng. Ánh xạ từ bộ lọc sang lưới rồi quay lại cho cùng bộ lọc, theo phần 2. Ánh xạ từ lưới sang bộ lọc rồi quay lại cho một lưới mới, với các chỉ số mới, có cùng bộ lọc các phần đuôi và do đó cùng các giới hạn.

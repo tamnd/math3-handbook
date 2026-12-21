@@ -34,6 +34,9 @@ and at $t = 1$ the first term vanishes. So $y^{(m+1)}(1)$ is a multiple of $y^{(
 For $n = 0, 1, 2, \dots$ the **Legendre polynomials** $P_n$ are the polynomial solutions of @eq:frob-legendre with $\lambda = n(n + 1)$ and $P_n(1) = 1$.
 :::
 
+::: lean def:frob-legendre-poly
+:::
+
 The first six are
 $$ \begin{aligned} P_0 &= 1 , & P_1 &= t , & P_2 &= \tfrac12 (3t^2 - 1) , \\ P_3 &= \tfrac12 (5t^3 - 3t) , & P_4 &= \tfrac18 (35 t^4 - 30 t^2 + 3) , & P_5 &= \tfrac18 (63 t^5 - 70 t^3 + 15 t) . \end{aligned} $$
 $P_n$ has the parity of $n$ and degree $n$. @fig:frob-legendre draws them. Each $P_n$ has $n$ zeros in $(-1, 1)$, and $|P_n| \le 1$ there.
@@ -93,6 +96,9 @@ $$ \int_{-1}^{1} P_m(t) P_n(t) \, dt = 0 . $$
 Multiply @eq:frob-legendre-selfadjoint by $P_m$, the same equation for $P_m$ by $P_n$, and subtract:
 $$ \big( (1 - t^2) P_n' \big)' P_m - \big( (1 - t^2) P_m' \big)' P_n = \big( m(m + 1) - n(n + 1) \big) P_m P_n . $$
 The left side is the derivative of $(1 - t^2)(P_n' P_m - P_m' P_n)$, by the product rule. Integrate over $[-1, 1]$. The factor $1 - t^2$ vanishes at both ends, so the left side gives $0$. Since $m(m + 1) \ne n(n + 1)$ for $m \ne n \ge 0$, the integral of $P_m P_n$ is $0$.
+:::
+
+::: lean thm:frob-legendre-orthogonal
 :::
 
 With Rodrigues' formula and integration by parts one finds the norms,

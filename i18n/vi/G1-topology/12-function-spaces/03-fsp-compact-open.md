@@ -1,7 +1,7 @@
 ---
 title: Tôpô compact-mở
 source: content/G1-topology/12-function-spaces/03-fsp-compact-open.md
-source_hash: "b832d884"
+source_hash: "0173b550"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Tôpô hội tụ compact dùng mêtric của $Y$. Trên tập $C(X, Y)$ các á
 Cho $X$ và $Y$ là các không gian tôpô. Với $K \subseteq X$ compact và $U \subseteq Y$ mở, đặt
 $$ V(K, U) = \{ f \in C(X, Y) : f(K) \subseteq U \} . $$
 **Tôpô compact-mở** trên $C(X, Y)$ là tôpô có các tập này làm một tiền cơ sở.
+:::
+
+::: lean def:fsp-compact-open
 :::
 
 Từ đây về sau, $C(X, Y)$ mang tôpô compact-mở, trừ khi ta nói khác. Một tập một điểm là compact, nên các tập $V(\{ x \}, U)$ là mở, và tôpô compact-mở mịn hơn tôpô hội tụ điểm trên $C(X, Y)$. @fig:fsp-opening vẽ một tập $V(K, U)$.
@@ -38,6 +41,9 @@ Nếu $Y$ là một không gian Hausdorff thì $C(X, Y)$ là một không gian H
 
 ::: proof
 Cho $f \ne g$, chẳng hạn $f(x) \ne g(x)$. Lấy các tập mở rời nhau $U \ni f(x)$ và $U' \ni g(x)$. Khi đó $V(\{ x \}, U)$ và $V(\{ x \}, U')$ là các tập mở rời nhau chứa $f$ và $g$.
+:::
+
+::: lean prop:fsp-hausdorff
 :::
 
 Theo cùng chứng minh đó, tôpô hội tụ điểm trên $C(X, Y)$ cũng là Hausdorff. Tôpô compact-mở giữ lại nhiều hơn cấu trúc của $Y$: nếu $Y$ chính quy thì $C(X, Y)$ cũng chính quy (@exr:fsp-regular).

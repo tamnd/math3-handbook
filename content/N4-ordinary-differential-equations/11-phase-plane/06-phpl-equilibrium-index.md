@@ -8,6 +8,9 @@ A small circle around an isolated equilibrium has an index that does not depend 
 Let $\mathbf{p}$ be an equilibrium of $\mathbf{f}$, and let $r_0 > 0$ be such that the closed disc of radius $r_0$ about $\mathbf{p}$ lies in $W$ and contains no other equilibrium. The **index of an equilibrium** $\mathbf{p}$ is $I_{\mathbf{f}}(\mathbf{p}) = I_{\mathbf{f}}(\gamma_r)$, where $\gamma_r(s) = \mathbf{p} + r(\cos 2\pi s, \sin 2\pi s)$ and $0 < r \le r_0$.
 :::
 
+::: lean def:phpl-index-equilibrium
+:::
+
 By part 1 of @thm:phpl-index-homotopy, with $H(s, \lambda) = \gamma_{r + \lambda(r' - r)}(s)$, the index does not depend on $r$. The same definition at a point $\mathbf{p}$ with $\mathbf{f}(\mathbf{p}) \ne \mathbf{0}$ gives $0$, by @cor:phpl-index-disc.
 
 ::: proposition prop:phpl-index-types (The index of a simple equilibrium)

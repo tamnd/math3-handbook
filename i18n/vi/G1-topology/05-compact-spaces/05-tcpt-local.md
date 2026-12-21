@@ -1,7 +1,7 @@
 ---
 title: Tính compact địa phương
 source: content/G1-topology/05-compact-spaces/05-tcpt-local.md
-source_hash: "689c7aa0"
+source_hash: "629c813a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,12 +12,18 @@ reviewed_by: ""
 Một không gian tôpô $X$ là **compact địa phương** khi mỗi điểm $x$ của $X$ có một tập mở $U$ và một tập compact $K$ với $x \in U \subseteq K$.
 :::
 
+::: lean def:tcpt-locally-compact
+:::
+
 Mỗi không gian compact là compact địa phương, với $K = X$. Các không gian $\mathbb{R}^n$, mỗi không gian rời rạc, và mỗi tập con mở hay đóng của $\mathbb{R}^n$ cũng vậy. Không gian $\mathbb{Q}$ không compact địa phương. Giả sử $0 \in U \subseteq K$ với $U$ mở và $K$ compact. Khi đó $U$ chứa một tập $(-\varepsilon, \varepsilon) \cap \mathbb{Q}$. Lấy một số vô tỉ $\delta < \varepsilon$. Tập $[-\delta, \delta] \cap \mathbb{Q}$ đóng trong $\mathbb{Q}$ và nằm trong $K$, nên nó sẽ compact theo @thm:tcpt-closed-subset. Nhưng nó không compact: một dãy các điểm của nó tiến tới $\delta$ trong $\mathbb{R}$ không có dãy con nào hội tụ trong nó, trái với @thm:cpt-sequential-equivalence.
 
 Một không gian Hausdorff compact địa phương mà không compact chỉ thiếu một chút. Ta thêm một điểm, gọi là $\infty$, và cho các lân cận của $\infty$ là phần bù của các tập compact.
 
 ::: definition def:tcpt-one-point (Compact hóa một điểm)
 Cho $X$ là một không gian tôpô, và cho $\infty$ là một điểm không thuộc $X$. Trên $X^* = X \cup \{ \infty \}$, gọi một tập là mở khi nó là một tập mở của $X$, hoặc khi nó có dạng $X^* \setminus K$ với $K$ là một tập con đóng và compact của $X$. Không gian $X^*$ là **compact hóa một điểm** của $X$.
+:::
+
+::: lean def:tcpt-one-point
 :::
 
 ::: theorem thm:tcpt-one-point (Compact hóa một điểm)
@@ -34,6 +40,9 @@ Cho $X$ là một không gian tôpô.
 3. Cho $g \colon X^* \to Y$ là song ánh trong phát biểu. Một tập $V \subseteq Y$ với $p \notin V$ là mở trong $Y$ đúng khi nó mở trong $Y \setminus \{ p \}$, tức là đúng khi $g^{-1}(V)$ mở trong $X$. Cho $p \in V$, và cho $C = Y \setminus V$. Nếu $V$ mở thì $C$ đóng trong $Y$, nên nó compact, và $g^{-1}(C) = h^{-1}(C)$ là một tập con compact của $X$, đóng vì $X$ là một không gian Hausdorff. Nếu $g^{-1}(C)$ compact thì $C = h(g^{-1}(C))$ cũng vậy, và nó đóng trong không gian Hausdorff $Y$. Vậy $V$ mở đúng khi $g^{-1}(V) = X^* \setminus g^{-1}(C)$ mở, và $g$ là một phép đồng phôi.
 :::
 
+::: lean thm:tcpt-one-point
+:::
+
 Khi $X$ compact, tập $X^* \setminus X = \{ \infty \}$ là mở, và $\infty$ là một điểm cô lập. Vì vậy cách dựng này chỉ đáng quan tâm với các không gian không compact. Khi đó $X$ trù mật trong $X^*$, vì mỗi tập mở chứa $\infty$ đều giao với $X$.
 
 ::: proposition prop:tcpt-sphere (Mặt cầu)
@@ -44,6 +53,9 @@ Với $n \ge 1$, compact hóa một điểm của $\mathbb{R}^n$ đồng phôi v
 Cho $N = (0, 1)$ là cực bắc. Ánh xạ $\sigma(u, v) = u / (1 - v)$ từ $S^n \setminus \{ N \}$ vào $\mathbb{R}^n$ là liên tục. Như trong @prop:tmap-stereographic, nơi xét trường hợp $n = 1$, một phép tính trực tiếp cho thấy nó là một song ánh, với ánh xạ ngược liên tục
 $$ \tau(t) = \Big( \frac{2 t}{|t|^2 + 1}, \frac{|t|^2 - 1}{|t|^2 + 1} \Big) . $$
 Mặt cầu đóng và bị chặn trong $\mathbb{R}^{n + 1}$, nên nó compact và Hausdorff. Phần 3 của @thm:tcpt-one-point áp dụng được cho $\tau$.
+:::
+
+::: lean prop:tcpt-sphere
 :::
 
 @fig:tcpt-sphere vẽ ánh xạ này khi $n = 2$. Các điểm của mặt phẳng ở xa $0$ đi tới các điểm của mặt cầu ở gần $N$, nên điểm ở vô cùng đi tới $N$. Khi $n = 2$, đây là mặt cầu Riemann của giải tích phức.

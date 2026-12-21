@@ -1,7 +1,7 @@
 ---
 title: "Ổn định tiệm cận và miền hút"
 source: content/N4-ordinary-differential-equations/10-lyapunov/03-lyap-asymptotic.md
-source_hash: "b4ad4971"
+source_hash: "6e8837f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Một điểm cân bằng ổn định tiệm cận hút các điểm của mộ
 
 ::: definition def:lyap-basin (Miền hút)
 Cho $\mathbf{p}$ là một điểm cân bằng ổn định tiệm cận của $\mathbf{x}' = \mathbf{f}(\mathbf{x})$. **Miền hút** của $\mathbf{p}$ là tập $\mathcal{A}(\mathbf{p})$ gồm các điểm $\boldsymbol{\xi} \in W$ mà nghiệm $\varphi_t(\boldsymbol{\xi})$ tồn tại với mọi $t \ge 0$ và dần tới $\mathbf{p}$ khi $t \to \infty$.
+:::
+
+::: lean def:lyap-basin
 :::
 
 Theo @def:lyap-asymptotic, miền hút chứa hình cầu $B_\eta$. Nó là một tập bất biến (@def:exu-invariant), vì hai điểm trên cùng một quỹ đạo có cùng tương lai sai khác một phép tịnh tiến thời gian. Nó cũng là tập mở, do tính liên tục của dòng (@exr:lyap-basin-open). Khi $\mathcal{A}(\mathbf{p}) = W$, ta nói $\mathbf{p}$ ổn định tiệm cận toàn cục. Trong @ex:lyap-cubic-pair gốc tọa độ ổn định tiệm cận toàn cục, vì $V$ chặt trên toàn bộ $\mathbb{R}^2$ và mọi đĩa $V \le c$ đều compact. Mệnh đề sau trình bày lập luận này trong trường hợp tổng quát.

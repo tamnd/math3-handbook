@@ -28,6 +28,9 @@ Two solutions of $y' = y^2 - t$ with $y(0) = 0.5$: one on $[-2, 0.5]$ (blue, sol
 A solution $\mathbf{x} \colon J \to \mathbb{R}^n$ of @eq:exu-system is a **maximal solution** if there is no solution on an interval $\tilde J \supsetneq J$ that agrees with $\mathbf{x}$ on $J$. Its interval $J$ is then the **maximal interval** of the solution.
 :::
 
+::: lean def:exu-maximal
+:::
+
 So a maximal solution can not be extended. The next theorem says that each point of $U$ lies on the graph of exactly one maximal solution, and that every other solution through the point is a part of it.
 
 ::: theorem thm:exu-maximal (The maximal solution)

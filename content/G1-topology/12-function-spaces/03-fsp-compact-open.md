@@ -10,6 +10,9 @@ $$ V(K, U) = \{ f \in C(X, Y) : f(K) \subseteq U \} . $$
 The **compact-open topology** on $C(X, Y)$ is the topology with these sets as a subbasis.
 :::
 
+::: lean def:fsp-compact-open
+:::
+
 From here on, $C(X, Y)$ has the compact-open topology, unless we say otherwise. A one-point set is compact, so the sets $V(\{ x \}, U)$ are open, and the compact-open topology is finer than the pointwise topology on $C(X, Y)$. @fig:fsp-opening shows a set $V(K, U)$.
 
 ::: theorem thm:fsp-compact-open-metric (The compact-open topology of a metric target)
@@ -34,6 +37,9 @@ If $Y$ is a Hausdorff space, then $C(X, Y)$ is a Hausdorff space.
 
 ::: proof
 Let $f \ne g$, say $f(x) \ne g(x)$. Take disjoint open sets $U \ni f(x)$ and $U' \ni g(x)$. Then $V(\{ x \}, U)$ and $V(\{ x \}, U')$ are disjoint open sets that contain $f$ and $g$.
+:::
+
+::: lean prop:fsp-hausdorff
 :::
 
 The pointwise topology on $C(X, Y)$ is also Hausdorff, by the same proof. The compact-open topology keeps more of the structure of $Y$: if $Y$ is regular, so is $C(X, Y)$ (@exr:fsp-regular).

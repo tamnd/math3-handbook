@@ -1,7 +1,7 @@
 ---
 title: "Đa tạp ổn định và đa tạp không ổn định"
 source: content/N4-ordinary-differential-equations/09-linearization/05-lzn-stable-manifold.md
-source_hash: "3aab25e7"
+source_hash: "1de52be1"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:lzn-stable-set (Tập ổn định và tập không ổn định)
 Cho $\mathbf{p}$ là một điểm cân bằng của @eq:lzn-system. **Tập ổn định** của $\mathbf{p}$ là tập $W^s(\mathbf{p})$ gồm các điểm $\boldsymbol{\xi} \in W$ mà nghiệm của nó tồn tại với mọi $t \ge 0$ và thỏa mãn $\varphi_t(\boldsymbol{\xi}) \to \mathbf{p}$ khi $t \to \infty$. **Tập không ổn định** $W^u(\mathbf{p})$ được định nghĩa theo cùng cách với $t \le 0$ và $t \to -\infty$. Với một lân cận $U$ của $\mathbf{p}$, *tập ổn định địa phương* $W^s_U(\mathbf{p})$ là tập các điểm $\boldsymbol{\xi} \in U$ với $\varphi_t(\boldsymbol{\xi}) \in U$ với mọi $t \ge 0$.
+:::
+
+::: lean def:lzn-stable-set
 :::
 
 Cả hai tập đều bất biến: cùng với $\boldsymbol{\xi}$, chúng chứa toàn bộ quỹ đạo của nó. Với hệ tuyến tính $\mathbf{y}' = A\mathbf{y}$ với $A$ hyperbolic, tập ổn định của $\mathbf{0}$ là $E^s$ và tập không ổn định là $E^u$. Với một điểm hút, $W^s(\mathbf{p})$ là miền hút, một tập mở theo @thm:lzn-attracting. Với một điểm yên ngựa, nó mỏng. Với @eq:lzn-quadratic-saddle nó là parabol $y = -x^2/3$, và tập không ổn định là trục $y$.

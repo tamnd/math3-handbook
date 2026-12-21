@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ riêng
 source: content/G1-topology/05-compact-spaces/06-tcpt-proper.md
-source_hash: "3c3169ee"
+source_hash: "4227594a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một ánh xạ liên tục biến các tập compact thành các tập compact.
 
 ::: definition def:tcpt-proper (Ánh xạ riêng)
 Một ánh xạ liên tục $f \colon X \to Y$ là **riêng** khi $f^{-1}(K)$ compact với mỗi tập compact $K \subseteq Y$.
+:::
+
+::: lean def:tcpt-proper
 :::
 
 Một số ví dụ:
@@ -31,6 +34,9 @@ Cho $f \colon X \to Y$ là riêng, và cho $Y$ là một không gian Hausdorff c
 
 ::: proof
 Cho $C \subseteq X$ là đóng, và cho $y$ là một điểm thuộc bao đóng của $f(C)$. Lấy $U$ mở và $K$ compact với $y \in U \subseteq K$. Tập $C \cap f^{-1}(K)$ đóng trong tập compact $f^{-1}(K)$, nên nó compact, và ảnh $f(C) \cap K$ của nó là compact, nên đóng trong $Y$. Mỗi tập mở $W$ chứa $y$ cho tập mở $W \cap U$ chứa $y$, tập này giao $f(C)$ tại một điểm của $K$. Vậy $y$ nằm trong bao đóng của $f(C) \cap K$, tức là trong $f(C) \cap K$. Do đó $y \in f(C)$, và $f(C)$ là đóng.
+:::
+
+::: lean prop:tcpt-proper-closed
 :::
 
 Một ánh xạ riêng có các thớ $f^{-1}(y)$ compact, vì một điểm là compact. Chiều ngược lại sai. Ánh xạ $\arctan \colon \mathbb{R} \to \mathbb{R}$ là đơn ánh, nên mỗi thớ có nhiều nhất một điểm, nhưng nó không riêng. Nó cũng không đóng: ảnh $(-\pi/2, \pi/2)$ của nó không đóng. @exr:tcpt-closed-fibres chứng minh rằng một ánh xạ đóng có các thớ compact là riêng. Vậy với các không gian tốt, ánh xạ riêng chính là các ánh xạ đóng có các thớ compact.

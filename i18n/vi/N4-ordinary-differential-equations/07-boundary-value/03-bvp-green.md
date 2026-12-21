@@ -1,7 +1,7 @@
 ---
 title: "Hàm Green"
 source: content/N4-ordinary-differential-equations/07-boundary-value/03-bvp-green.md
-source_hash: "3c1b8fc1"
+source_hash: "1519b0ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Dữ kiện khác không $\gamma_a$, $\gamma_b$ không làm mất tính tổng q
 ::: definition def:bvp-green (Hàm Green)
 Giả sử bài toán thuần nhất $L y = 0$ với @eq:bvp-homogeneous-conditions chỉ có nghiệm $y = 0$. Một **hàm Green** của bài toán là một hàm liên tục $G$ trên hình vuông $[a, b] \times [a, b]$ sao cho với mỗi $g$ liên tục, nghiệm của $L y = g$ với @eq:bvp-homogeneous-conditions là
 $$ y(t) = \int_a^b G(t, s) \, g(s) \, ds . $$ {#eq:bvp-green-integral}
+:::
+
+::: lean def:bvp-green
 :::
 
 Có nhiều nhất một hàm $G$ như vậy. Nếu $G_1$ và $G_2$ đều có tính chất này, thì với $t$ cố định, hàm liên tục $H(s) = G_1(t, s) - G_2(t, s)$ có $\int_a^b H g \, ds = 0$ với mỗi $g$ liên tục, và $g = H$ cho $\int_a^b H^2 \, ds = 0$, nên $H = 0$.
@@ -88,6 +91,9 @@ $$ G(t, s) = \frac{u\big( \min(t, s) \big) \, v\big( \max(t, s) \big)}{C} . $$
 Theo @eq:bvp-lagrange với $y = u$ và $z = v$, hàm $P (u' v - u v')$ có đạo hàm $(L u) v - u (L v) = 0$, nên $C$ là hằng số, và $C \ne 0$ vì $P \ne 0$ và $W \ne 0$. Chia cho $P$, phương trình $L y = g$ trở thành $y'' + \frac{P'}{P} y' + \frac{Q}{P} y = \frac{g}{P}$, phương trình này có cùng $u$, $v$ và $W$. Theo @thm:bvp-green, nghiệm của nó là
 $$ y(t) = \int_a^b \frac{u(\min(t, s)) \, v(\max(t, s))}{W(s)} \, \frac{g(s)}{P(s)} \, ds , $$
 và $W(s) P(s) = C$.
+:::
+
+::: lean prop:bvp-green-symmetric
 :::
 
 Ánh xạ $g \mapsto y$ là toán tử tích phân $\mathcal{G} g(t) = \int_a^b G(t, s) g(s) \, ds$ với một nhân liên tục. Theo @thm:asc-integral-operator, nó là một toán tử compact trên $C[a, b]$, và theo mệnh đề trên nó đối xứng: $\langle \mathcal{G} f, g \rangle = \langle f, \mathcal{G} g \rangle$. Như vậy bài toán biên $L y = g$ tương đương với $y = \mathcal{G} g$, và một bài toán $L y + \lambda y = g$ trở thành [[integral-equation|phương trình tích phân]] $y + \lambda \mathcal{G} y = \mathcal{G} g$ thuộc loại trong @def:cmap-integral-equation. Chương 8 xây dựng lý thuyết trị riêng trên toán tử này.

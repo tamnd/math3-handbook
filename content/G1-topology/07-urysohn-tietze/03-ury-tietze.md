@@ -33,6 +33,9 @@ It remains to show that $F$ is continuous at a point $x$. Let $\varepsilon > 0$,
 $$ |F(y) - F(x)| \le |F(y) - S_N(y)| + |S_N(y) - S_N(x)| + |S_N(x) - F(x)| < \varepsilon . $$
 :::
 
+::: lean thm:ury-tietze
+:::
+
 @fig:ury-tietze-steps shows the first three partial sums for a function on two intervals. Each step uses the Urysohn lemma once, for two closed sets where the error is large.
 
 ::: figure fig:ury-tietze-steps {fig=g1-ury-tietze-steps width=0.95}
@@ -49,6 +52,9 @@ Let $A$ be a closed set of a normal space $X$ and let $f \colon A \to \mathbb{R}
 We prove the second claim first. By @thm:ury-tietze, $f$ has a continuous extension $G \colon X \to [-1, 1]$. The set $D = G^{-1}(\{ -1, 1 \})$ is closed and does not meet $A$, since $|G| = |f| < 1$ on $A$. If $D$ is empty, take $F = G$. Otherwise @thm:ury-urysohn gives a continuous $\varphi \colon X \to [0, 1]$ with $\varphi = 1$ on $A$ and $\varphi = 0$ on $D$. Put $F = \varphi G$. Then $F = G = f$ on $A$. At a point of $D$, $F = 0$; at any other point $|F| \le |G| < 1$.
 
 For the first claim, let $h \colon \mathbb{R} \to (-1, 1)$ be the homeomorphism $h(t) = t/(1 + |t|)$. Extend $h \circ f$ to $F' \colon X \to (-1, 1)$ by the second claim, and put $F = h^{-1} \circ F'$.
+:::
+
+::: lean thm:ury-tietze-unbounded
 :::
 
 A map into $\mathbb{R}^n$, or into a cube $[0, 1]^J$, extends one coordinate at a time, by @thm:spq-product-universal. Not every target works. The identity map of the circle $S^1$, a closed set of the plane, has no continuous extension to a map from the closed disc onto $S^1$. The proof of this fact uses the tools of algebraic topology.

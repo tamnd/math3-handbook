@@ -14,6 +14,9 @@ $$ y = \rho \sin\theta , \qquad p y' = \rho \cos\theta . $$ {#eq:strm-polar}
 The function $\theta$ is the Prüfer angle of $y$.
 :::
 
+::: lean def:strm-pruefer
+:::
+
 The radius is $\rho = \sqrt{y^2 + (p y')^2}$. The angle is determined up to a multiple of $2\pi$ at one point, and then on all of $[a, b]$ by continuity, as for the angle of a closed curve in N2. Differentiation of $\tan\theta = y / (p y')$, or of $\theta = \operatorname{atan2}(y, p y')$, gives
 $$ \theta' = \frac{(p y') \, y' - y \, (p y')'}{\rho^2} = \frac{(p y')^2 / p + Q y^2}{\rho^2} . $$
 With @eq:strm-polar this becomes

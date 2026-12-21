@@ -8,6 +8,9 @@ N3 gives each subset $Y$ of a metric space its own open sets, and proves that th
 Let $X$ be a topological space and let $A \subseteq X$. The **subspace topology** on $A$ is the family of the sets $U \cap A$ with $U$ open in $X$. With this topology $A$ is a subspace of $X$.
 :::
 
+::: lean def:spq-subspace
+:::
+
 These sets form a topology on $A$. The sets $\varnothing \cap A$ and $X \cap A$ are $\varnothing$ and $A$. For unions and finite intersections,
 $$ \bigcup_i (U_i \cap A) = \Big( \bigcup_i U_i \Big) \cap A , \qquad (U_1 \cap A) \cap (U_2 \cap A) = (U_1 \cap U_2) \cap A . $$
 The topology depends on $X$. In $Y = [0, 1]$ the set $[0, \tfrac12)$ is open, as the trace of $(-\tfrac12, \tfrac12)$, but it is not open in $\mathbb{R}$ (@fig:spq-subspace). The open sets of the subspace topology are the relatively open sets of N3 when $X$ is a metric space, so each subset of $\mathbb{R}^n$ keeps the topology it had there.
@@ -24,6 +27,9 @@ The inclusion $\iota \colon A \to X$ is continuous, since $\iota^{-1}(U) = U \ca
 
 ::: theorem thm:spq-subspace-universal (Maps into a subspace)
 Let $A$ be a subspace of $X$ with the inclusion $\iota \colon A \to X$. A map $g \colon Z \to A$ is continuous exactly when $\iota \circ g \colon Z \to X$ is continuous.
+:::
+
+::: lean thm:spq-subspace-universal
 :::
 
 The theorem gives two rules that we use all the time. If $f \colon X \to Y$ is continuous and $A \subseteq X$, the restriction $f|_A = f \circ \iota$ is continuous. If $f(X) \subseteq B \subseteq Y$, the map $f$ with its range cut down to $B$ is continuous, since its composite with the inclusion of $B$ is $f$. For example, $x \mapsto (\cos x, \sin x)$ is continuous from $\mathbb{R}$ into the subspace $S^1$ of the plane, since its coordinates are continuous.

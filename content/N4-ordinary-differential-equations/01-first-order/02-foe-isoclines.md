@@ -10,6 +10,9 @@ $$ \{ (t, y) \in U : f(t, y) = c \} . $$
 The isocline of slope $0$ is the [nullcline]{.idx}.
 :::
 
+::: lean def:foe-isocline
+:::
+
 On an isocline all segments of the field are parallel, so one draws the isocline and a few parallel segments on it. A solution crosses the isocline of slope $c$ with the slope $c$. At a point of the nullcline a solution has a horizontal tangent. On each side of the nullcline the sign of $f$ is constant where $f$ is continuous and the side is connected, so the solutions rise on one side and fall on the other.
 
 ::: example ex:foe-circles (Isoclines that are circles)
