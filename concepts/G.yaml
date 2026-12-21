@@ -5805,3 +5805,63 @@
     vi: [định lý hệ số phổ dụng cho đối đồng điều]
   home: G5/09-cohomology/05-coh-uct
   prerequisites: [singular-cohomology, ext-group, split-exact-sequence]
+- id: cup-product
+  term:
+    en: cup product
+    vi: tích cup
+  forms:
+    en: [cup products]
+    vi: [các tích cup]
+  home: G5/10-cup-products/02-cup-product
+  prerequisites: [singular-cohomology, delta-complex]
+- id: cohomology-ring
+  term:
+    en: cohomology ring
+    vi: vành đối đồng điều
+  forms:
+    en: [cohomology rings]
+    vi: [các vành đối đồng điều]
+  home: G5/10-cup-products/02-cup-product
+  prerequisites: [cup-product]
+- id: graded-commutative-ring
+  term:
+    en: graded commutative ring
+    vi: vành giao hoán phân bậc
+  forms:
+    en: [graded commutative rings]
+    vi: [các vành giao hoán phân bậc]
+  home: G5/10-cup-products/02-cup-product
+  prerequisites: [exterior-algebra, polynomial-ring]
+- id: cohomology-cross-product
+  term:
+    en: cross product in cohomology
+    vi: tích chéo trong đối đồng điều
+  forms:
+    en: [cross products in cohomology]
+    vi: [các tích chéo trong đối đồng điều]
+  home: G5/10-cup-products/04-cup-kunneth
+  prerequisites: [cup-product, product-topology]
+- id: kunneth-formula
+  term:
+    en: Künneth formula
+    vi: công thức Künneth
+  forms:
+    en: [Künneth theorem]
+    vi: [định lý Künneth]
+  home: G5/10-cup-products/04-cup-kunneth
+  prerequisites: [cohomology-cross-product, cohomology-ring, cw-complex, tor-group]
+- id: borsuk-ulam-theorem
+  term:
+    en: Borsuk-Ulam theorem
+    vi: định lý Borsuk-Ulam
+  home: G5/10-cup-products/06-cup-borsuk-ulam
+  prerequisites: [cohomology-ring, real-projective-space, antipodal-point]
+- id: hopf-invariant
+  term:
+    en: Hopf invariant
+    vi: bất biến Hopf
+  forms:
+    en: [Hopf invariants]
+    vi: [các bất biến Hopf]
+  home: G5/10-cup-products/07-cup-hopf
+  prerequisites: [cup-product, attaching-map, cw-complex]
