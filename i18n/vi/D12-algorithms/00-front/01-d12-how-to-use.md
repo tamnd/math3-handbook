@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/D12-algorithms/00-front/01-d12-how-to-use.md
-source_hash: "13ea2985"
+source_hash: "012be748"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Học xong cuốn sách, bạn có thể:
 
 Cuốn sách dành cho sinh viên năm thứ hai đại học đã học xong P1 Xác suất, và do đó cả D1 Toán rời rạc, N1 Giải tích và F1 Chứng minh. Sách cũng dành cho các lập trình viên muốn biết các chứng minh đằng sau các thuật toán mà họ dùng. D14 Độ phức tạp tính toán, D15 Thuật toán ngẫu nhiên hóa và C7 Tối ưu tổ hợp bắt đầu từ cuốn sách này.
 
-Bạn cần P1, và qua nó cần D1, N1 và F1. Cuốn sách này dùng một số chương của chúng nhiều nhất. Từ D1 sách dùng Chương 16 về tiệm cận và thuật toán, Chương 9 đến 12 về đồ thị, cây và cặp ghép, và Chương 15 về xác suất rời rạc. Từ P1 sách dùng Chương 4 và 5 về kỳ vọng và phân phối hình học. Từ N1 sách dùng tổng và tích phân, và từ F1 dùng các chứng minh quy nạp của Chương 7. Từ trường phổ thông bạn cần các căn của đơn vị trong mặt phẳng phức (S23, Chương 10) cho Chương 3. Nhiều bạn đọc cũng đã đọc D3 Lý thuyết đồ thị, F2 Logic và A1 Đại số tuyến tính. Cuốn sách này không cần chúng, nhưng nó nói chỗ chúng gặp nhau. Hãy làm bài kiểm tra @sec:d12-are-you-ready trước. Bài mất khoảng 40 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
+Bạn cần P1, và qua nó cần D1, N1 và F1. Cuốn sách này dùng một số chương của chúng nhiều nhất. Từ D1 sách dùng Chương 16 về tiệm cận và thuật toán, Chương 9 đến 13 về đồ thị, cây, cặp ghép và đồ thị phẳng, và Chương 15 về xác suất rời rạc. Từ P1 sách dùng Chương 4 và 5 về kỳ vọng và phân phối hình học. Từ N1 sách dùng tổng và tích phân, và từ F1 dùng các chứng minh quy nạp của Chương 7. Từ trường phổ thông bạn cần các căn của đơn vị trong mặt phẳng phức (S23, Chương 10) cho Chương 3. Nhiều bạn đọc cũng đã đọc D3 Lý thuyết đồ thị, F2 Logic và A1 Đại số tuyến tính. Cuốn sách này không cần chúng, nhưng nó nói chỗ chúng gặp nhau. Hãy làm bài kiểm tra @sec:d12-are-you-ready trước. Bài mất khoảng 40 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
 ## Một chương diễn ra thế nào
 
