@@ -8,7 +8,7 @@ Section 1.8 found the classical algebras as the tangent vectors of matrix groups
 
 G4 defines a [[lie-group|Lie group]] as a smooth manifold with a group law whose product and inverse are smooth maps (@def:lgp-lie-group). A [[left-invariant-vector-field|left-invariant vector field]] is a vector field that every left translation carries to itself (@def:lgp-left-invariant). The [[lie-bracket-vector-fields|bracket]] of two such fields is again left-invariant. So the tangent space $T_eG$ at the identity gets a bracket, and @thm:lgp-lie-algebra proves that it satisfies the axioms. With this bracket $T_eG$ is the [[lie-algebra-of-group|Lie algebra of the Lie group]] $G$.
 
-G4 states the axioms for real vector spaces, with antisymmetry in the place of $[x, x] = 0$ (@def:lgp-lie-algebra). Over $\mathbb{R}$ the two rules are equivalent, by Section 1.2. So a Lie algebra in the sense of G4 is a real Lie algebra in the sense of @def:lalg-lie-algebra, of finite dimension when it comes from a Lie group.
+G4 states the axioms for real vector spaces, with antisymmetry in the place of $[x, x] = 0$ (@def:lgp-lie-algebra). Over $\mathbb{R}$ the two rules are equivalent, by Section 1.2. So a Lie algebra in the sense of G4 is a real Lie algebra in the sense of @def:lalg-lie-algebra.
 
 For the [[matrix-lie-group|matrix Lie groups]] of G4, @prop:lgp-commutator shows that the bracket of left-invariant fields is the commutator $AB - BA$ at the identity. So the algebras of Section 1.8 are the Lie algebras of their groups in the sense of G4. @prop:lgp-so3-cross is @prop:lalg-so3-cross, and @prop:lgp-det-exp is @prop:lalg-det-exp. The affine group of the maps $x \mapsto ax + b$ with $a > 0$ has the Lie algebra with $[v_1, v_2] = v_2$ of @prop:lalg-dim-two.
 

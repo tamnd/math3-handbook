@@ -106,7 +106,7 @@ Work by the dimension of $L' = [L, L]$. For $\dim L' = 2$, show first that $L'$ 
 :::
 
 ::: exercise exr:lalg-su2 {level=4 source=stillwell2008}
-Let $SU(2)$ be the group of complex $2 \times 2$ matrices $g$ with $g^{*} g = I$ and $\det g = 1$, where $g^{*}$ is the conjugate transpose, and let $\mathfrak{su}_2$ be the real space of those $x$ with $x^{*} = -x$ and $\operatorname{tr} x = 0$.
+Let $SU(2)$ be the group of complex $2 \times 2$ matrices $g$ with $g^{*} g = I$ and $\det g = 1$, where $g^{*}$ is the conjugate transpose. Let $\mathfrak{su}_2$ be the real space of those $x$ with $x^{*} = -x$ and $\operatorname{tr} x = 0$.
 
 1. Show that $e^{tx} \in SU(2)$ for $x \in \mathfrak{su}_2$ and $t \in \mathbb{R}$, and that $\mathfrak{su}_2$ is a real Lie algebra of dimension $3$.
 2. Let $\sigma_1$, $\sigma_2$, $\sigma_3$ be the matrices with rows $(0, 1), (1, 0)$, rows $(0, -i), (i, 0)$ and rows $(1, 0), (0, -1)$. Put $u_k = -\tfrac{i}{2} \sigma_k$. Show that $[u_1, u_2] = u_3$, $[u_2, u_3] = u_1$ and $[u_3, u_1] = u_2$.

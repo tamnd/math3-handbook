@@ -6,7 +6,7 @@ This section makes the picture of Section 1.1 precise. The curves $e^{tX}$ throu
 
 ## Curves in matrix groups
 
-We use the invertible matrices $GL_n(\mathbb{R})$, the matrices $SL_n(\mathbb{R})$ of determinant $1$, the orthogonal matrices $O_n$ with $g^{\mathsf T} g = I$, the rotations $SO(3)$ in $O_3$, and the symplectic group $Sp_{2n}(\mathbb{R})$ of A2, with $g^{\mathsf T} J_n g = J_n$.
+We use the invertible matrices $GL_n(\mathbb{R})$, the matrices $SL_n(\mathbb{R})$ of determinant $1$, the orthogonal matrices $O_n$ with $g^{\mathsf T} g = I$ and the rotations $SO(3)$ in $O_3$. We also use the symplectic group $Sp_{2n}(\mathbb{R})$ of A2, with $g^{\mathsf T} J_n g = J_n$.
 
 The matrix exponential of @def:matrix-exponential gives curves in these groups. The entries of $e^{tX}$ are power series in $t$ that converge for all $t$. The derivative of $e^{tX}$ is $X e^{tX}$, and $e^{tX} e^{-tX} = I$ (@thm:linear-ode). So $t \mapsto e^{tX}$ is a curve in $GL_n(\mathbb{R})$ with value $I$ and tangent vector $X$ at $t = 0$. Also $(e^{X})^{\mathsf T} = e^{X^{\mathsf T}}$.
 

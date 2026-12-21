@@ -56,7 +56,7 @@ Input: linearly independent $n \times n$ matrices $B_1, \dots, B_m$ with rationa
 4. Record the solution as $c_{ij}^{1}, \dots, c_{ij}^{m}$.
 :::
 
-For $E_{12}$ and $E_{21}$ alone it stops at step 3, since $E_{11} - E_{22}$ is not in their span.
+For the span of $E_{12}$ and $E_{21}$ it stops at step 3, since $E_{11} - E_{22}$ is not in it.
 
 ::: algorithm alg:lalg-jacobi (The Jacobi identity on all triples of basis vectors)
 Input: structure constants $c_{ij}^{k}$ for $1 \le i, j, k \le n$. Output: the number of ordered triples of basis vectors tested, and the number on which the Jacobi identity fails.

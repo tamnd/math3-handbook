@@ -31,7 +31,7 @@ Then $\operatorname{ad} e \operatorname{ad} f - \operatorname{ad} f \operatornam
 :::
 
 ::: figure fig:lalg-adjoint {fig=a9-lalg-adjoint width=0.95}
-The matrices @eq:lalg-ad-sl2 above the arrows they define on the line of $f$, $h$, $e$: $\operatorname{ad} e$ moves one step right, $\operatorname{ad} f$ one step left, and $\operatorname{ad} h$ scales by $-2$, $0$, $2$.
+The matrices @eq:lalg-ad-sl2 above their action on the line of $f$, $h$, $e$. Here $\operatorname{ad} e$ moves one step right, $\operatorname{ad} f$ one step left, and $\operatorname{ad} h$ scales by $-2$, $0$, $2$.
 :::
 
 When $Z(L) = 0$, the adjoint representation is injective, so $L$ is a Lie algebra of matrices. Ado's theorem, stated in Chapter 5, says this holds for every Lie algebra of finite dimension.
