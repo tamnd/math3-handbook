@@ -3,7 +3,7 @@ title: Summary
 ---
 
 - Let $R$ be a random subset of a finite set, let $A_i$ be the event $B_i \subseteq R$, and let $\mu$ and $\Delta$ be the mean and the sum over dependent ordered pairs. Then $\prod_i (1 - \mathbb{P}(A_i)) \le \mathbb{P}(\text{no } A_i) \le e^{-\mu + \Delta/2}$. The lower bound is Harris's inequality, and the upper bound is Janson's inequality.
-- If $\Delta \ge \mu > 0$, the extended form gives $\mathbb{P}(\text{no } A_i) \le e^{-\mu^2/(2\Delta)}$. The two forms together give $\exp(-\frac12 \min(\mu, \mu^2/\Delta))$ in all cases.
+- If $\Delta \ge \mu > 0$, the extended form gives $\mathbb{P}(\text{no } A_i) \le e^{-\mu^2/(2\Delta)}$. The two forms together give $\exp(-\frac12 \min(\mu, \mu^2/\Delta))$ for all $\mu > 0$.
 - The probability that $G(n, p)$ has no triangle is $e^{-(1 + o(1))\mu}$ when $p n^{1/2} \to 0$ and $p > 0$, and at most $e^{-n^2 p/36}$ when $3(n - 3)p^2 \ge 1$.
 - Brun's sieve bounds $\mathbb{P}(X = 0)$ by the alternating partial sums of $S_r = \mathbb{E}\binom{X}{r}$. If $S_r \to \lambda^r/r!$ for each $r$, then $X$ tends in law to the Poisson law with mean $\lambda$. This gives the Poisson limits for copies of a strictly balanced graph at its threshold and for the isolated vertices of $G(n, (\ln n + c)/n)$.
 - For all large $n$, $\mathbb{P}(\omega(G(n, 1/2)) < k_0 - 3) \le \exp(-n^2/(6(2\log_2 n + 1)^8))$. The second moment of Chapter 3 gives a bound that decays only as a power of $n$.

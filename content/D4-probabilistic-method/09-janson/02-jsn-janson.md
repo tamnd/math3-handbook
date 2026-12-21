@@ -96,7 +96,7 @@ $$ \mathbb{P}\Big( \bigcap_{i=1}^{m} A_i^c \Big) \le \mathbb{P}\Big( \bigcap_{i 
 Now let $S$ be random, with each $i$ in $S$ with probability $q \in [0, 1]$, independently. A single index is in $S$ with probability $q$, and a pair $i \ne j$ with probability $q^2$, so $\mathbb{E}[\mu_S - \Delta_S/2] = q \mu - q^2 \Delta / 2$. Some set $S$ has $\mu_S - \Delta_S/2$ at least this mean. Take $q = \mu / \Delta$, which lies in $(0, 1]$. Then $q \mu - q^2 \Delta/2 = \mu^2/\Delta - \mu^2/(2\Delta) = \mu^2/(2\Delta)$.
 :::
 
-The forms "Janson's inequality" and "extended Janson inequality" together give, for $\mu > 0$,
+The two forms together give, for $\mu > 0$,
 $$ \mathbb{P}\Big( \bigcap_{i=1}^{m} A_i^c \Big) \le \exp\Big( -\frac12 \min\Big( \mu, \frac{\mu^2}{\Delta} \Big) \Big) , $$ {#eq:jsn-combined}
 where $\mu^2/\Delta$ is read as $+\infty$ for $\Delta = 0$. Indeed, for $\Delta < \mu$ the exponent of @eq:jsn-janson is at most $-\mu/2$.
 
