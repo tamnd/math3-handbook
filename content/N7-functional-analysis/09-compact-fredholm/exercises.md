@@ -46,7 +46,7 @@ Let $H$ be a Hilbert space, with the adjoint $T^*$ of @def:sptr-hilbert-adjoint.
 Take complex scalars. Let $T$ be the integral operator on $L^2[0, 1]$ with the kernel $\sum_{i=1}^m a_i(x) b_i(y)$, with continuous $a_i, b_i$ and linearly independent $a_1, \dots, a_m$. Let $B_{ij} = \int_0^1 b_i a_j$, as in Section 9.1.
 
 1. Show that $z \ne 0$ is an eigenvalue of $T$ if and only if it is an eigenvalue of the matrix $B$, with the same dimension of the eigenspace.
-2. Find the spectrum of the integral operator with the kernel $\cos(x - y)$ on $L^2[0, 2\pi]$, and the eigenspaces.
+2. Part 1 holds on $[0, 2\pi]$, with the integrals over $[0, 2\pi]$. Find the spectrum of the integral operator with the kernel $\cos(x - y)$ on $L^2[0, 2\pi]$, and the eigenspaces.
 :::
 
 ::: exercise exr:fred-power-compact {level=3}
@@ -59,19 +59,21 @@ Let $X$ be a complex Banach space, and let $T \in B(X)$ with $T^m$ compact for s
 :::
 
 ::: exercise exr:fred-alternative-index {level=3}
-This exercise proves part 1 of @thm:fred-alternative with the index. Let $T \in B(X)$ be compact.
+This exercise proves @thm:fred-alternative with the index. Let $T \in B(X)$ be compact.
 
 1. Show that the range of $I - T$ has finite codimension. Use only @thm:fred-schauder, @thm:fred-riesz and the first half of the proof of part 2 of @prop:fred-solvability.
 2. Deduce from @prop:fred-open, applied along the path $I - t T$, that $\operatorname{ind} (I - T) = 0$.
-3. Deduce part 1 of @thm:fred-alternative. Check that no step uses the theorem.
+3. Deduce part 1 of @thm:fred-alternative.
+4. Show that the codimension of the range of $I - T$ is $\dim \ker(I - T')$, and deduce part 2 of @thm:fred-alternative. Check that no step uses the theorem.
 :::
 
 ::: exercise exr:fred-schauder-weak-star {level=3}
-This exercise proves that $T'$ is compact for a compact $T \in B(X, Y)$ by the weak-star topology. Let $(g_n)$ be a bounded sequence in $Y^*$.
+This exercise proves @thm:fred-schauder with the weak-star topology. Let $T \in B(X, Y)$ be compact, and let $(g_n)$ be a bounded sequence in $Y^*$.
 
 1. Show that the closure $Y_0$ of $T(X)$ is separable.
 2. Show that a subsequence $(g_{n_k})$ converges at each point of $Y_0$. Use @prop:wtop-sequential.
 3. Show that $(g_{n_k})$ converges uniformly on the compact closure of $T(\overline{B}_X)$, and deduce that $(T' g_{n_k})$ converges in $X^*$.
+4. Let $S \in B(X, Y)$ with $S'$ compact. Apply parts 1 to 3 to $S'$, and deduce that $S$ is compact.
 :::
 
 ::: exercise exr:fred-coordinate-projections {level=3}
@@ -89,7 +91,7 @@ with $c_0 = 1$.
 
 1. For the kernel $\sum_{i=1}^m a_i(x) b_i(y)$ and the matrix $B$ of Section 9.1, show that $c_n$ is $n!$ times the sum of the principal minors of size $n$ of $B$. Deduce that $d(\lambda) = \det(I - \lambda B)$.
 2. Compute $d$ for the kernel $1 + x y$ in two ways.
-3. Let $|k| \le m$. Show with Hadamard's inequality, $|\det(v_1, \dots, v_n)| \le \prod_i |v_i|$, that $|c_n| \le n^{n/2} m^n$. Deduce that $d$ is an entire function of $\lambda$ for each continuous kernel.
+3. Let $|k| \le \beta$. Show with Hadamard's inequality, $|\det(v_1, \dots, v_n)| \le \prod_i |v_i|$, that $|c_n| \le n^{n/2} \beta^n$. Deduce that $d$ is an entire function of $\lambda$ for each continuous kernel.
 :::
 
 ::: exercise exr:fred-riesz1918 {level=4 source=riesz1918}

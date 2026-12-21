@@ -2,7 +2,7 @@
 title: The Riesz theory
 ---
 
-N3 proved Riesz's lemma: in each infinite-dimensional normed space there are unit vectors at a distance at least $\theta$ from a given closed subspace $Y \ne X$, for each $\theta < 1$ (@thm:nsp-riesz-lemma). Riesz used it in 1918 to study $z - T$ for a compact operator $T$ and a scalar $z \ne 0$. Since $z - T = z (I - T/z)$, and $T/z$ is compact, it is enough to treat $I - T$. In this section $X$ is a Banach space and $T \in B(X)$ is compact.
+N3 proved Riesz's lemma: in each normed space $V$ with a closed subspace $W \ne V$ there are unit vectors at a distance at least $\theta$ from $W$, for each $0 < \theta < 1$ (@thm:nsp-riesz-lemma). Riesz used it in 1918 to study $z - T$ for a compact operator $T$ and a scalar $z \ne 0$. Since $z - T = z (I - T/z)$, and $T/z$ is compact, it is enough to treat $I - T$. In this section $X$ is a Banach space and $T \in B(X)$ is compact.
 
 ## The kernel and the range
 

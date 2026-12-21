@@ -1,8 +1,8 @@
 ---
-title: Integral equations with a parameter
+title: Fredholm's equation
 ---
 
-This section solves the equation of the opening for each $\lambda$, and then each equation whose kernel is a finite sum of products. The answers already show the pattern of the whole chapter.
+This section solves the equation of the opening for each $\lambda$, and then each equation whose kernel is a finite sum of products. The answers already show the pattern of the whole chapter. N3 Section 8.3 solved the equation only for small $|\lambda|$, and promised Fredholm's theory for the other values. Section 9.5 keeps that promise for each continuous kernel.
 
 ## The kernel xy
 

@@ -72,9 +72,9 @@ Let $d_n \to 0$, and let $d^{(N)}$ keep the first $N$ entries of $d$ and replace
 ::: solution exr:fred-sum-kernel
 1. Write $x + y = x \cdot 1 + 1 \cdot y$, with $a_1 = x$, $b_1 = 1$, $a_2 = 1$ and $b_2 = y$. Then
 $$ B = \begin{pmatrix} \frac12 & 1 \\ \frac13 & \frac12 \end{pmatrix} , \qquad \det(I - \lambda B) = 1 - \lambda - \frac{\lambda^2}{12} , \qquad r = \Big( 1, \frac12 \Big) . $$
-If the determinant $D$ is not $0$, Cramer's rule gives $c_1 = \frac{1}{D}$ and $c_2 = \frac{1}{D} \big( \frac12 + \frac{\lambda}{12} \big)$, so
+If the determinant $\Delta$ is not $0$, Cramer's rule gives $c_1 = \frac{1}{\Delta}$ and $c_2 = \frac{1}{\Delta} \big( \frac12 + \frac{\lambda}{12} \big)$, so
 $$ f = 1 + \lambda \, \frac{x + \frac12 + \frac{\lambda}{12}}{1 - \lambda - \frac{\lambda^2}{12}} . $$
-$D = 0$ for $\lambda = -6 \pm 4 \sqrt3$. Then the matrix has rank $1$, and its second column $(-\lambda, 1 - \frac{\lambda}{2})$ is not $0$. The determinant of $r$ and this column is $1 - \frac{\lambda}{2} + \frac{\lambda}{2} = 1 \ne 0$, so $r$ is not in the range, and there is no solution. There is never more than one solution.
+$\Delta = 0$ for $\lambda = -6 \pm 4 \sqrt3$. Then the matrix has rank $1$, and its second column $(-\lambda, 1 - \frac{\lambda}{2})$ is not $0$. The determinant of $r$ and this column is $1 - \frac{\lambda}{2} + \frac{\lambda}{2} = 1 \ne 0$, so $r$ is not in the range, and there is no solution. There is never more than one solution.
 2. A solution of $(I - \lambda_0 B) c = 0$ has $c_1 = \frac{3 (1 - \lambda_0 / 2)}{\lambda_0} c_2 = \sqrt3 \, c_2$, since $1 - \frac{\lambda_0}{2} = 4 - 2 \sqrt3$ and $\lambda_0 = 2 \sqrt3 (2 - \sqrt3)$. So the kernel is spanned by $h = x + \frac{1}{\sqrt3}$. The kernel is symmetric, so by Section 9.5 the equation is solvable exactly when $\int_0^1 (a + b x) \, h(x) \, dx = 0$, that is, $a \big( \frac12 + \frac{1}{\sqrt3} \big) + b \big( \frac13 + \frac{1}{2 \sqrt3} \big) = 0$. The second bracket is $\frac{1}{\sqrt3}$ times the first, so the condition is $a + \frac{b}{\sqrt3} = 0$.
 :::
 
@@ -107,13 +107,15 @@ so $(T x_{n_k})$ is a Cauchy sequence, and it converges.
 ::: solution exr:fred-alternative-index
 1. The range $R$ of $I - T$ is closed by @thm:fred-riesz. The first half of the proof of part 2 of @prop:fred-solvability shows that the codimension of $R$ is at most $\dim R^0 = \dim \ker(I - T')$. By @thm:fred-schauder, $T'$ is compact, so this dimension is finite by @thm:fred-riesz.
 2. With part 1 and @thm:fred-riesz, $I - t T$ is a Fredholm operator for each $t$. Its index is locally constant in $t$ by @prop:fred-open, so constant on $[0, 1]$. At $t = 0$ it is $\operatorname{ind} I = 0$.
-3. Since $\dim \ker(I - T) = \dim \operatorname{coker}(I - T)$, $I - T$ is injective exactly when it is onto, and @thm:omap-bounded-inverse bounds the inverse. For $z \ne 0$ apply this to $T / z$. The proofs of @prop:fred-open and @prop:fred-index-product use only linear algebra, the bounded inverse theorem, the Neumann series and @prop:hahn-finite-complemented, so no step uses @thm:fred-alternative.
+3. Since $\dim \ker(I - T) = \dim \operatorname{coker}(I - T)$, $I - T$ is injective exactly when it is onto, and @thm:omap-bounded-inverse bounds the inverse. For $z \ne 0$ apply this to $T / z$.
+4. Let $k$ be the codimension of $R$, with $X = R \oplus \operatorname{span}(x_1, \dots, x_k)$. Each $f \in R^0$ is fixed by $f(x_1), \dots, f(x_k)$, so $\dim R^0 \le k$. With part 1, $k = \dim R^0 = \dim \ker(I - T')$, since $R^0 = \ker(I - T')$. By part 2, $\dim \ker(I - T) = k$. For $z \ne 0$ apply this to $T / z$, since $\ker(z - T') = \ker(I - (T/z)')$. The proofs of @prop:fred-open and @prop:fred-index-product use only linear algebra, the bounded inverse theorem, the Neumann series and @prop:hahn-finite-complemented, so no step uses @thm:fred-alternative.
 :::
 
 ::: solution exr:fred-schauder-weak-star
 1. $T(X)$ is the union of the sets $T(n \overline{B}_X)$. Each is relatively compact, so totally bounded, and it has a countable dense subset made of finite $\frac1k$-nets. So $T(X)$ is separable, and so is its closure.
 2. The restrictions of the $g_n$ to $Y_0$ form a bounded sequence in $Y_0^*$. By @prop:wtop-sequential, a subsequence converges weak-star in $Y_0^*$, that is, at each point of $Y_0$.
 3. Let $L$ be the closure of $T(\overline{B}_X)$, compact and contained in $Y_0$, and let $\lVert g_n \rVert \le c$ with $c > 0$. Given $\varepsilon > 0$, take a finite $\frac{\varepsilon}{3 c}$-net $y_1, \dots, y_r$ of $L$, and $k_0$ with $|g_{n_k}(y_i) - g_{n_j}(y_i)| < \frac{\varepsilon}{3}$ for $k, j \ge k_0$ and each $i$. For $y \in L$ take $y_i$ with $\lVert y - y_i \rVert < \frac{\varepsilon}{3 c}$. Then $|g_{n_k}(y) - g_{n_j}(y)| < \varepsilon$. So $\lVert T' g_{n_k} - T' g_{n_j} \rVert = \sup_{\lVert x \rVert \le 1} |(g_{n_k} - g_{n_j})(T x)| \le \varepsilon$, and $(T' g_{n_k})$ converges in the Banach space $X^*$.
+4. Parts 1 to 3 for $S' \in B(Y^*, X^*)$ show that $S''$ is compact. As in the proof of @thm:fred-schauder, $J_Y S = S'' J_X$ for the canonical embeddings, so $J_Y(S(B_X))$ lies in $S''$ of the unit ball of $X^{**}$, and it is totally bounded. Since $J_Y$ is an isometry (@prop:hahn-bidual-isometry), $S(B_X)$ is totally bounded, and its closure in the complete space $Y$ is compact (@cor:cpt-closed-totally-bounded).
 :::
 
 ::: solution exr:fred-coordinate-projections
@@ -127,7 +129,7 @@ so $(T x_{n_k})$ is a Cauchy sequence, and it converges.
 2. $B = \begin{pmatrix} 1 & \frac12 \\ \frac12 & \frac13 \end{pmatrix}$ from @chk:fred-examples, so $d(\lambda) = (1 - \lambda)(1 - \frac{\lambda}{3}) - \frac{\lambda^2}{4} = 1 - \frac{4 \lambda}{3} + \frac{\lambda^2}{12}$. Directly, $c_1 = \int_0^1 (1 + x^2) \, dx = \frac43$, and
 $$ c_2 = \int_0^1 \!\! \int_0^1 \big( (1 + x^2)(1 + y^2) - (1 + x y)^2 \big) \, dx \, dy = \int_0^1 \!\! \int_0^1 (x - y)^2 \, dx \, dy = \frac16 . $$
 The matrices $(k(x_i, x_j))$ have rank at most $2$, so $c_n = 0$ for $n \ge 3$, and $d(\lambda) = 1 - \frac43 \lambda + \frac{1}{12} \lambda^2$ again.
-3. The columns of $(k(x_i, x_j))$ have the length at most $\sqrt{n} \, m$, so $|\det| \le n^{n/2} m^n$, and $|c_n| \le n^{n/2} m^n$. Since $e^n \ge n^n / n!$, $n! \ge (n/e)^n$. So the term of order $n$ of $d(\lambda)$ has the absolute value at most $(e \, m \, |\lambda| / \sqrt{n})^n$. Its root of order $n$ tends to $0$, so the series converges for each $\lambda$, and $d$ is entire.
+3. The columns of $(k(x_i, x_j))$ have the length at most $\sqrt{n} \, \beta$, so $|\det| \le n^{n/2} \beta^n$, and $|c_n| \le n^{n/2} \beta^n$. Since $e^n \ge n^n / n!$, $n! \ge (n/e)^n$. So the term of order $n$ of $d(\lambda)$ has the absolute value at most $(e \, \beta \, |\lambda| / \sqrt{n})^n$. Its root of order $n$ tends to $0$, so the series converges for each $\lambda$, and $d$ is entire.
 :::
 
 ::: solution exr:fred-riesz1918
@@ -148,10 +150,10 @@ Put $U = I - T$.
 | $2$ | $3.750 \cdot 10^{-2}$ | $3.061 \cdot 10^{-4}$ | $3.006 \cdot 10^{-6}$ |
 | $2.9$ | $9.485$ | $6.445 \cdot 10^{-2}$ | $6.320 \cdot 10^{-4}$ |
 
-Each step divides $h$ by about $11$ and the error by about $100$. By Section 9.5 the Nyström value at $1$ is $1 + \frac{\lambda}{2} / (D - \frac{\lambda h^2}{6})$ with $D = 1 - \frac{\lambda}{3}$. So the error is
-$$ \frac{\lambda}{2} \cdot \frac{\lambda h^2 / 6}{D \, (D - \lambda h^2 / 6)} \approx \frac{\lambda^2 h^2}{12 D^2} = C h^2 , \qquad C = \frac{3 \lambda^2}{4 (3 - \lambda)^2} . $$
+Each step divides $h$ by about $10$ and the error by about $100$. By Section 9.5 the Nyström value at $1$ is $1 + \frac{\lambda}{2} / (\Delta - \frac{\lambda h^2}{6})$ with $\Delta = 1 - \frac{\lambda}{3}$. So the error is
+$$ \frac{\lambda}{2} \cdot \frac{\lambda h^2 / 6}{\Delta \, (\Delta - \lambda h^2 / 6)} \approx \frac{\lambda^2 h^2}{12 \Delta^2} = C h^2 , \qquad C = \frac{3 \lambda^2}{4 (3 - \lambda)^2} . $$
 $C$ is $0.1875$, $3$ and $630.75$ for the three values of $\lambda$. For $\lambda = 1$ and $n = 10$, $C h^2 = 2.315 \cdot 10^{-3}$.
-2. $\lambda = 2.9$ is close to the exceptional value $3$, where $I - \lambda A$ is not invertible, and $D = \frac{1}{30}$ is small. The value at $1$ depends on the quadrature through $1 / (D - \frac{\lambda h^2}{6})$, and the derivative of $1 / D$ in $D$ has the size $1 / D^2 = 900$. So the quadrature error $\frac{\lambda h^2}{6}$ is multiplied by about $900 \cdot \frac{\lambda}{2}$, against $\frac94 \cdot \frac{\lambda}{2}$ for $\lambda = 1$. For $n = 10$ the change $\frac{\lambda h^2}{6} \approx 0.006$ is not even small against $D$, so $C h^2 \approx 7.8$ underestimates the error.
+2. $\lambda = 2.9$ is close to the exceptional value $3$, where $I - \lambda A$ is not invertible, and $\Delta = \frac{1}{30}$ is small. The value at $1$ depends on the quadrature through $1 / (\Delta - \frac{\lambda h^2}{6})$, and the derivative of $1 / \Delta$ in $\Delta$ has the size $1 / \Delta^2 = 900$. So the quadrature error $\frac{\lambda h^2}{6}$ is multiplied by about $900 \cdot \frac{\lambda}{2}$, against $\frac94 \cdot \frac{\lambda}{2}$ for $\lambda = 1$. For $n = 10$ the change $\frac{\lambda h^2}{6} \approx 0.006$ is not even small against $\Delta$, so $C h^2 \approx 7.8$ underestimates the error.
 :::
 
 ::: solution exr:fred-lean

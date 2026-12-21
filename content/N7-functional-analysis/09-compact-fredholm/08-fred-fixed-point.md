@@ -28,10 +28,10 @@ Left: a continuous map $f$ of a closed disc into itself, drawn as arrows from po
 This is the **Schauder fixed point theorem**.
 
 ::: proof
-1. Let $\varepsilon > 0$. Since $C$ is compact, it has a finite $\varepsilon$-net $x_1, \dots, x_m \in C$. Put $\mu_i(x) = \max(0, \varepsilon - \lVert x - x_i \rVert)$. Each $\mu_i$ is continuous, and $\sum_i \mu_i(x) > 0$ for $x \in C$. Let
+1. Let $\varepsilon > 0$. Since $C$ is compact, it has points $x_1, \dots, x_m \in C$ such that each $x \in C$ has $\lVert x - x_i \rVert < \varepsilon$ for some $i$. Put $\mu_i(x) = \max(0, \varepsilon - \lVert x - x_i \rVert)$. Each $\mu_i$ is continuous, and $\sum_i \mu_i(x) > 0$ for $x \in C$. Let
 $$ P_\varepsilon(x) = \frac{\sum_i \mu_i(x) \, x_i}{\sum_i \mu_i(x)} . $$
 $P_\varepsilon$ is continuous on $C$, with values in the convex hull $C_\varepsilon$ of $x_1, \dots, x_m$. $C_\varepsilon$ lies in $C$, and it is compact as the image of the standard simplex of $\mathbb{R}^m$ under a continuous map. Also $\lVert P_\varepsilon(x) - x \rVert < \varepsilon$, since $P_\varepsilon(x)$ is a convex combination of points $x_i$ with $\lVert x_i - x \rVert < \varepsilon$. By @lem:fred-brouwer-convex in the span of the $x_i$, the map $P_\varepsilon \circ f$ of $C_\varepsilon$ into itself has a fixed point $x_\varepsilon$. Then $\lVert f(x_\varepsilon) - x_\varepsilon \rVert = \lVert f(x_\varepsilon) - P_\varepsilon(f(x_\varepsilon)) \rVert < \varepsilon$. Take $\varepsilon = 1/k$. A subsequence of the $x_{1/k}$ converges to some $x \in C$, and $f(x) = x$ by continuity.
-2. Let $K$ be the closure of the convex hull of $f(D)$. Since $D$ is closed and convex, $K \subseteq D$, and $f(K) \subseteq f(D) \subseteq K$. The set $f(D)$ is totally bounded. Let $N$ be a finite $\varepsilon$-net of it. The convex hull of $N$ is compact, as in part 1, so it has a finite $\varepsilon$-net. Each convex combination $\sum_j t_j s_j$ of points of $f(D)$ lies within $\varepsilon$ of $\sum_j t_j n_j$, where $n_j \in N$ is within $\varepsilon$ of $s_j$. So that net is a $2 \varepsilon$-net of the convex hull of $f(D)$. Thus $K$ is closed and totally bounded, and compact by @cor:cpt-closed-totally-bounded. Apply part 1 to $f$ on $K$.
+2. Let $C_0$ be the closure of the convex hull of $f(D)$. Since $D$ is closed and convex, $C_0 \subseteq D$, and $f(C_0) \subseteq f(D) \subseteq C_0$. The set $f(D)$ is totally bounded. Let $N$ be a finite $\varepsilon$-net of it. The convex hull of $N$ is compact, as in part 1, so it has a finite $\varepsilon$-net. Each convex combination $\sum_j t_j s_j$ of points of $f(D)$ lies within $\varepsilon$ of $\sum_j t_j n_j$, where $n_j \in N$ is within $\varepsilon$ of $s_j$. So that net is a $2 \varepsilon$-net of the convex hull of $f(D)$. Thus $C_0$ is closed and totally bounded, and compact by @cor:cpt-closed-totally-bounded. Apply part 1 to $f$ on $C_0$.
 :::
 
 ## Two equations
@@ -39,13 +39,13 @@ $P_\varepsilon$ is continuous on $C$, with values in the convex hull $C_\varepsi
 N3 proved Peano's theorem with Euler polygons (@thm:asc-peano, and @exr:asc-peano-rn for systems). Schauder's theorem gives a second proof, with no approximate solutions.
 
 ::: corollary cor:fred-peano (Peano's theorem for systems)
-Let $u_0 \in \mathbb{R}^n$ and $a, r > 0$. Let $F$ be continuous on $R = [t_0, t_0 + a] \times \{ u : |u - u_0| \le r \}$, with $|F| \le M$ on $R$. Put $h = \min(a, r/M)$. Then the problem $u' = F(t, u)$, $u(t_0) = u_0$ has a solution on $J = [t_0, t_0 + h]$.
+Let $t_0 \in \mathbb{R}$, $u_0 \in \mathbb{R}^n$ and $a, r, b > 0$. Let $G$ be continuous on $R = [t_0, t_0 + a] \times \{ u : |u - u_0| \le r \}$, with $|G| \le b$ on $R$. Put $h = \min(a, r/b)$. Then the problem $u' = G(t, u)$, $u(t_0) = u_0$ has a solution on $J = [t_0, t_0 + h]$.
 :::
 
 ::: proof
 Let $D$ be the set of the continuous $u \colon J \to \mathbb{R}^n$ with $|u(t) - u_0| \le r$ for all $t$. It is a closed bounded convex subset of the Banach space $C(J, \mathbb{R}^n)$ with the supremum norm. For $u \in D$ put
-$$ (\Phi u)(t) = u_0 + \int_{t_0}^t F(s, u(s)) \, ds . $$
-Then $|(\Phi u)(t) - u_0| \le M h \le r$, so $\Phi(D) \subseteq D$. Also $|(\Phi u)(t) - (\Phi u)(t')| \le M |t - t'|$. So $\Phi(D)$ is bounded and equicontinuous, and relatively compact by @thm:asc-arzela-ascoli, applied to each coordinate. $F$ is uniformly continuous on the compact set $R$. So $u_k \to u$ uniformly gives $F(s, u_k(s)) \to F(s, u(s))$ uniformly, and $\Phi u_k \to \Phi u$. By @thm:fred-schauder-fixed-point, $\Phi u = u$ for some $u \in D$, and this $u$ solves the problem.
+$$ (\Phi u)(t) = u_0 + \int_{t_0}^t G(s, u(s)) \, ds . $$
+Then $|(\Phi u)(t) - u_0| \le b h \le r$, so $\Phi(D) \subseteq D$. Also $|(\Phi u)(t) - (\Phi u)(t')| \le b |t - t'|$. So $\Phi(D)$ is bounded and equicontinuous, and relatively compact by @thm:asc-arzela-ascoli, applied to each coordinate. $G$ is uniformly continuous on the compact set $R$. So $u_k \to u$ uniformly gives $G(s, u_k(s)) \to G(s, u(s))$ uniformly, and $\Phi u_k \to \Phi u$. By @thm:fred-schauder-fixed-point, $\Phi u = u$ for some $u \in D$, and this $u$ solves the problem.
 :::
 
 The theorem gives existence only. The problem $u' = 2 \sqrt{|u|}$, $u(0) = 0$ has the solutions $u = 0$ and $u = t^2$, so the contraction principle, which gives exactly one solution, does not apply to it.
@@ -60,7 +60,7 @@ has a solution $u \in C[0, 1]$.
 Let $\Phi u$ be the right side, and let $m = \max |k|$. Then $\lVert \Phi u \rVert_\infty \le \lVert g \rVert_\infty + m$ for each $u \in C[0, 1]$. So $\Phi$ maps the closed ball $D$ of radius $\lVert g \rVert_\infty + m$ into itself. Let $T$ be the integral operator of $k$ on $C[0, 1]$, compact by @thm:asc-integral-operator. Then $\Phi u = g + T(\sin \circ u)$, and $\sin \circ u$ lies in the closed unit ball. So $\Phi(D)$ is relatively compact. Since $|\sin s - \sin t| \le |s - t|$, the map $u \mapsto \sin \circ u$ is continuous, and so is $\Phi$. Apply @thm:fred-schauder-fixed-point.
 :::
 
-The kernel can be as large as we like. The contraction principle of N3 needs $m < 1$. For $k = 3$ and $g = 0$, each solution is a constant $c$ with $c = 3 \sin c$. So there are three solutions: $c = 0$ and $c = \pm c^*$ with $c^* \approx 2.2789$. This keeps the promise of N3 Section 8.7: Brouwer's theorem extends to compact convex sets, and it solves differential equations whose right sides are continuous and not Lipschitz.
+The kernel can be as large as we like. The contraction principle of N3 applies when $m < 1$. For $k = 3$ and $g = 0$, each solution is a constant $c$ with $c = 3 \sin c$. So there are three solutions: $c = 0$ and $c = \pm c^*$ with $c^* \approx 2.2789$. This keeps the promise of N3 Section 8.7: Brouwer's theorem extends to compact convex sets, and it solves differential equations whose right sides are continuous and not Lipschitz.
 
 ::: check chk:fred-fixed-point
 1. On the closed unit ball of $\ell^2$, let $f(x) = (\sqrt{1 - \lVert x \rVert^2}, x_1, x_2, \ldots)$. Show that $f$ is continuous, maps the ball into itself and has no fixed point. Which hypothesis of @thm:fred-schauder-fixed-point fails?

@@ -68,7 +68,7 @@ Let $X$ and $Y$ be Banach spaces, let $F \in B(X, Y)$ be a Fredholm operator, an
 :::
 
 ::: proof
-Take $X_1$ and $Y_1$ as in the last proof. The map $F$ sends $X_1$ bijectively onto the Banach space $\operatorname{ran} F$, so it has a bounded inverse there. Let $Q$ be the projection of $Y$ onto $\operatorname{ran} F$ along $Y_1$, bounded by @thm:omap-complemented, and put $G = (F|_{X_1})^{-1} Q \in B(Y, X)$. Then
+Take $X_1$ and $Y_1$ as in the last proof. The map $F$ sends $X_1$ bijectively onto the Banach space $\operatorname{ran} F$ (closed by @lem:fred-closed-range), so it has a bounded inverse there. Let $Q$ be the projection of $Y$ onto $\operatorname{ran} F$ along $Y_1$, bounded by @thm:omap-complemented, and put $G = (F|_{X_1})^{-1} Q \in B(Y, X)$. Then
 $$ G F = I - P_1 , \qquad F G = I - P_2 , $$
 where $P_1$ is the projection of $X$ onto $\ker F$ along $X_1$, and $P_2 = I - Q$. Both have finite rank. So $G (F + T) = I - T_1$ and $(F + T) G = I - T_2$ with $T_1 = P_1 - G T$ and $T_2 = P_2 - T G$ compact (@prop:fred-ideal). Now $\ker (F + T) \subseteq \ker (I - T_1)$, which has finite dimension by @thm:fred-riesz. And $\operatorname{ran} (F + T) \supseteq \operatorname{ran} (I - T_2)$, which has finite codimension by @prop:fred-solvability. So $F + T$ is Fredholm.
 

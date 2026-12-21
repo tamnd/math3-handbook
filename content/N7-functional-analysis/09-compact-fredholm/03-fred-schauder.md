@@ -1,5 +1,5 @@
 ---
-title: The adjoint of a compact operator
+title: Schauder's theorem
 ---
 
 Section 9.1 found that the condition for solving $f - 3 A f = g$ involves the homogeneous equation for the transposed kernel. In a Banach space the transpose of $T$ is its Banach space adjoint $T' \colon Y^* \to X^*$, with $(T' g)(x) = g(T x)$ (@def:sptr-banach-adjoint). This section proves that $T'$ is compact when $T$ is compact. Section 9.5 then applies the theory of compact operators to $T'$ as well as to $T$.
