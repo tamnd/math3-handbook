@@ -54,7 +54,7 @@ The **Frobenius kernel** is thus a normal subgroup with $H$ as a complement. For
 
 The characters $\theta_\psi$ are $\psi(1)$ on $N$, so they come from $G/N \cong H$. The other characters of $G$ need more work. Take the maps $x \mapsto ax + b$ of $\mathbb{F}_7$ with $a \in \{1, 2, 4\}$, a Frobenius group of order $21$ with $|H| = 3$. The $7$ conjugates of $H$ hold $7 \cdot 2 = 14$ elements other than $1$, and the kernel holds the other $21 - 14 = 7$. The group has $5$ classes: $\{1\}$, two classes of $3$ translations, and the $7$ maps with $a = 2$ and the $7$ maps with $a = 4$. The three $\theta_\psi$ are linear. The other two characters have squared degrees adding up to $21 - 3 = 18$, and each degree divides $21$ by @thm:bpq-degree-divides. So both have degree $3$.
 
-The proof never shows directly that a product of two elements of $N$ lies in $N$. It finds $N$ as an intersection of kernels of characters. The condition on the conjugates of $H$ enters through the norm of $\theta_\psi$. No proof of Frobenius's theorem without characters is known. Proofs by group theory alone cover special cases, such as a solvable complement or a complement of even order.
+The proof never shows directly that a product of two elements of $N$ lies in $N$. It finds $N$ as an intersection of kernels of characters. The condition on the conjugates of $H$ enters through the norm of $\theta_\psi$. No proof of Frobenius's theorem without characters is known. Proofs that use only group theory cover special cases, such as a solvable complement or a complement of even order.
 
 ::: check chk:bpq-frobenius
 1. Show that $D_5$ is a Frobenius group, with a reflection generating $H$. What is its kernel?

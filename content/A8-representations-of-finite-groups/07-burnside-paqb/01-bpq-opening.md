@@ -8,7 +8,7 @@ Throughout the chapter, $G$ is a finite group, and characters are the characters
 
 ## Two primes are not enough
 
-For primes $p$ and $q$, a group of order $p^a$ is nilpotent, so it is solvable (A3, @prop:solv-p-group-nilpotent and @prop:solv-nilpotent-solvable), and A3 proved by counting that the groups of order $pq$ and $p^2q$ are solvable (A3, @cor:solv-pq). The general case of two primes does not yield to Sylow counts. Burnside's theorem settles it: for primes $p$ and $q$, every group of order $p^aq^b$ is solvable. A3 stated it as @thm:solv-burnside, and Section 7.5 proves it as @thm:bpq-burnside.
+For primes $p$ and $q$, a group of order $p^a$ is nilpotent, so it is solvable (A3, @prop:solv-p-group-nilpotent and @prop:solv-nilpotent-solvable). A3 also proved by counting that the groups of order $pq$ and $p^2q$ are solvable (A3, @cor:solv-pq). The general case of two primes does not yield to Sylow counts. Burnside's theorem settles it: for primes $p$ and $q$, every group of order $p^aq^b$ is solvable. A3 stated it as @thm:solv-burnside, and Section 7.5 proves it as @thm:bpq-burnside.
 
 With @lem:solv-simple, the theorem says that the order of a simple group that is not abelian has at least three distinct prime factors. The bound is sharp, since $A_5$ has the order $2^2 \cdot 3 \cdot 5$. @fig:bpq-orders shows how many orders the theorem covers.
 
