@@ -1209,6 +1209,8 @@ symbols:
         meaning: the mean number of cliques of size k in G(n, 1/2), as f(k)
       - scope: C5/12-matrix-completion
         meaning: the penalized objective of soft-impute
+      - scope: N7/10-compact-spectral-theorem
+        meaning: a function f(T) of a compact self-adjoint operator T, which acts on the eigenvalues
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -4358,6 +4360,8 @@ symbols:
         scope: T4/11-congruent-numbers
       - scope: A7/01-prime-spectrum
         meaning: the set of the prime ideals of a ring that do not contain an element f, a basic open set, as D(f)
+      - scope: N7/10-compact-spectral-theorem
+        meaning: the energy form D(y, z) of a Sturm-Liouville problem
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -7070,6 +7074,14 @@ symbols:
   - latex: '\operatorname{ind} .'
     meaning: the index of a Fredholm operator F, dim ker F - dim coker F
     concept: fredholm-index
+    volume: N7
+  # N7 Functional Analysis, Chapter 10
+  - latex: '\tilde{e}_{.}'
+    meaning: the vectors T e_n / s_n of the Schmidt expansion of a compact operator T
+    concept: singular-value
+    volume: N7
+  - latex: 'L^2_{.}'
+    meaning: the space L^2[a, b] with the weight w, with the inner product the integral of conj(f) g w
     volume: N7
   # G5 Algebraic Topology, Chapter 2
   - latex: '. \simeq_p .'

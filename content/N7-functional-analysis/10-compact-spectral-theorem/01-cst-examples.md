@@ -4,11 +4,7 @@ title: A vibrating string
 
 A string of length $1$ is fixed at both ends. A mode is a motion that keeps its shape $u(x)$ and changes only its size, as $u(x) \cos(\omega t)$. By the wave equation the shape solves
 $$ -u'' = \lambda u , \qquad u(0) = u(1) = 0 , $$
-with $\lambda = \omega^2$ in suitable units. The solutions other than $0$ are the multiples of $\sin(n \pi x)$, with $\lambda = n^2 \pi^2$ for $n = 1, 2, \ldots$. @fig:cst-opening shows the first four modes. The frequency $\omega = n \pi$ of the mode $n$ is $n$ times the lowest one.
-
-::: figure fig:cst-opening {fig=n7-cst-opening width=0.8}
-The first four modes $\sin(n \pi x)$ of the string on $[0, 1]$, for $n = 1, 2, 3, 4$. The mode $n$ has $n - 1$ zeros inside the interval, and the string is fixed at $0$ and $1$.
-:::
+with $\lambda = \omega^2$ in suitable units. The solutions other than $0$ are the multiples of $\sin(n \pi x)$, with $\lambda = n^2 \pi^2$ for $n = 1, 2, \ldots$. They are the modes of @fig:cst-opening. The frequency $\omega = n \pi$ of the mode $n$ is $n$ times the lowest one.
 
 ## The string as an integral equation
 
