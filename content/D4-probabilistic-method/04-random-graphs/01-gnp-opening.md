@@ -39,7 +39,7 @@ So more than 90 percent of the samples have between 198 and 297 edges. The norma
 
 The theorems are about $n \to \infty$, with $p = p(n)$ and $m = m(n)$. An event holds with high probability, or whp, when its probability tends to 1. A property $Q$ is then a sequence of properties $Q_n$.
 
-The models can disagree: "exactly $m$ edges" holds in $G(n, m)$ with probability 1, and in $G(n, p)$ with $pN = m$ with probability about $1 / \sqrt{2 \pi m}$. They agree for properties $Q$ that are increasing: adding edges to a graph in $Q$ gives a graph in $Q$.
+The models can disagree: "exactly $m$ edges" holds in $G(n, m)$ with probability 1, and in $G(n, p)$ with $pN = m$ with probability about $1 / \sqrt{2 \pi m (1 - p)}$. They agree for properties $Q$ that are increasing: adding edges to a graph in $Q$ gives a graph in $Q$.
 
 ::: lemma lem:gnp-process (Adding one edge)
 Let $0 \le m < N$, and let $G'$ be $G(n, m)$ with one more edge, chosen uniformly from the $N - m$ pairs that are not edges. Then $G'$ has the law of $G(n, m + 1)$. So $\mathbb{P}(G(n, m) \in Q) \le \mathbb{P}(G(n, m + 1) \in Q)$ for an increasing property $Q$.
