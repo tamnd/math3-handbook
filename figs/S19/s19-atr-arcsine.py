@@ -17,7 +17,7 @@ assert all(math.asin(xs[k]) < math.asin(xs[k + 1]) for k in range(100))
 def arcsine(c):
     c.axes(-1.8, 1.8, -1.8, 1.8, xticks=[-H, -1, 1, H], yticks=[-H, -1, 1, H],
            xticklabels=["-\\tfrac{\\pi}{2}", "-1", "1", "\\tfrac{\\pi}{2}"],
-           yticklabels=["-\\tfrac{\\pi}{2}", "-1", "1", "\\tfrac{\\pi}{2}"])
+           yticklabels=["-\\tfrac{\\pi}{2}", "-1", "1", "\\tfrac{\\pi}{2}"], halo=True)
     c.segment((-1.7, -1.7), (1.7, 1.7), dash="dashed", color="muted")
     c.function(math.sin, -H, H, color="ink")
     c.function(math.asin, -1, 1, n=400, color="accent")

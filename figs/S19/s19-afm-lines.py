@@ -12,7 +12,7 @@ assert abs(math.degrees(t1 - t2) - 45) < 1e-9
 
 @figure("s19-afm-lines", size=(3.4, 3.0), aspect="equal", alt="Two lines through the origin: the steep line y = 3x and the flat line y = x/2. Arcs mark the angle theta 1 of the steep line with the x-axis, the angle theta 2 of the flat line, and the angle of 45 degrees between the two lines.")
 def lines(c):
-    c.axes(-1.2, 3.2, -1.2, 3.4, xticks=[1, 2, 3], yticks=[1, 2, 3])
+    c.axes(-1.2, 3.2, -1.2, 3.4, xticks=[1, 2, 3], yticks=[1, 2, 3], halo=True)
     c.function(lambda x: 3 * x, -0.4, 1.1, color="ink")
     c.function(lambda x: 0.5 * x, -1.1, 3.1, color="accent")
     c.label((1.05, 3.15), "y = 3x", pos="right", size="footnotesize")
