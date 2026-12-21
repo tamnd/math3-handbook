@@ -1,0 +1,12 @@
+key: absil2005
+type: article
+authors: [P.-A. Absil, R. Mahony, B. Andrews]
+title: Convergence of the iterates of descent methods for analytic cost functions
+journal: SIAM Journal on Optimization
+volume: 16
+number: 2
+year: 2005
+pages: 531-547
+doi: 10.1137/040605266
+open: false
+note: Proves by the inequality of Łojasiewicz that the iterates of a descent method with a strong decrease condition on a real analytic function either go to infinity or converge to a single point.

@@ -467,6 +467,8 @@ symbols:
     concept: graph-laplacian
     volume: A1
     local:
+      - scope: C4/12-nonconvex
+        meaning: a Lipschitz constant, of the gradient of f, or of f itself for a global method
       - scope: N1/17-differential-equations
         meaning: a Lipschitz constant of f in y
       - scope: N2/09-lagrange
@@ -751,6 +753,8 @@ symbols:
     concept: normal-curve
     volume: S22
     local:
+      - scope: C4/12-nonconvex
+        meaning: the constant mu > 0 of the Polyak-Lojasiewicz inequality
       - scope: C4/09-interior-point
         meaning: the duality measure <x, s>/n of a primal-dual point
       - scope: S22/03-standard-deviation
@@ -3568,6 +3572,8 @@ symbols:
     concept: graph-spectrum
     volume: D3
     local:
+      - scope: C4/12-nonconvex
+        meaning: the i-th largest eigenvalue of a symmetric matrix, as lambda_i
       - scope: F6/10-monoidal-closed
         meaning: 'the left unitor of a monoidal category, from $I \otimes A$ to $A$'
       - scope: C5/09-spectral-clustering
@@ -3995,6 +4001,8 @@ symbols:
     concept: least-squares-solution
     volume: C3
     local:
+      - scope: C4/12-nonconvex
+        meaning: the exponent theta in [1/2, 1) of the Lojasiewicz inequality
       - scope: C4/09-interior-point
         meaning: the width of the neighbourhood N_2(theta) of the central path
   - latex: '\Pi'
@@ -5560,6 +5568,8 @@ symbols:
     concept: adjunction-counit
     volume: F6
     local:
+      - scope: C4/12-nonconvex
+        meaning: a tolerance epsilon > 0, on the norm of the gradient or on the value of f
       - scope: G5/06-singular-homology
         meaning: the augmentation C_0(X) -> Z that sends each point to 1
       - scope: C5/08-mixture-models
@@ -6571,6 +6581,14 @@ symbols:
     meaning: the weight of the mean of the squares of the gradients in Adam
     concept: adam-method
     volume: C4
+  # C4 Optimization, Chapter 12
+  - latex: '\lambda_{\min}(.)'
+    meaning: the smallest eigenvalue of a symmetric matrix
+    volume: C4
+  - latex: '\ell_{.}'
+    meaning: the sawtooth lower bound ell_k of Piyavskii's algorithm after k evaluations
+    concept: piyavskii-algorithm
+    volume: C4
   # N6 Measure, Chapter 11
   - latex: 'S^{n-1}'
     meaning: the unit sphere of R^n, the vectors of length 1
@@ -7026,6 +7044,8 @@ symbols:
     meaning: a ratio of two probabilities or two rates
     volume: P3
     local:
+      - scope: C4/12-nonconvex
+        meaning: the Lipschitz constant rho of the Hessian matrix of f
       - meaning: the ratio q/p in the gambler's ruin
         scope: P3/10-martingales
       - meaning: the load \lambda / \mu of a queue

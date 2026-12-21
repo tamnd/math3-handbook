@@ -1,0 +1,10 @@
+key: du2017
+type: inproceedings
+authors: [Simon S. Du, Chi Jin, Jason D. Lee, Michael I. Jordan, Aarti Singh, Barnabás Póczos]
+title: Gradient descent can take exponential time to escape saddle points
+venue: Advances in Neural Information Processing Systems 30 (NIPS 2017)
+publisher: Curran Associates
+year: 2017
+url: https://papers.nips.cc/paper_files/paper/2017/hash/f79921bbae40a577928b76d2fc3edc2a-Abstract.html
+open: true
+note: Builds a smooth function in n variables, with strict saddles only, on which gradient descent from a random start passes near n saddles in turn and needs a number of steps exponential in n to reach a local minimum.

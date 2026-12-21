@@ -3367,6 +3367,76 @@
     vi: Adam
   home: C4/11-stochastic-gradient/06-sgd-adaptive
   prerequisites: [adagrad, heavy-ball-method]
+# C4 Chapter 12 Nonconvex optimization
+- id: approximate-stationary-point
+  term:
+    en: ε-stationary point
+    vi: điểm ε-dừng
+  forms:
+    en: [ε-stationary points, approximate stationary point]
+    vi: [các điểm ε-dừng]
+  home: C4/12-nonconvex/01-ncvx-stationary
+  prerequisites: [critical-point-rn, gradient-descent]
+- id: polyak-lojasiewicz-inequality
+  term:
+    en: Polyak-Łojasiewicz inequality
+    vi: bất đẳng thức Polyak-Łojasiewicz
+  forms:
+    en: [PL inequality, Polyak-Łojasiewicz condition]
+    vi: [bất đẳng thức PL]
+  home: C4/12-nonconvex/02-ncvx-pl
+  prerequisites: [l-smooth-function, strongly-convex-function]
+- id: kurdyka-lojasiewicz-inequality
+  term:
+    en: Kurdyka-Łojasiewicz inequality
+    vi: bất đẳng thức Kurdyka-Łojasiewicz
+  forms:
+    en: [Łojasiewicz inequality, KL inequality]
+    vi: [bất đẳng thức Łojasiewicz]
+  home: C4/12-nonconvex/02-ncvx-pl
+  prerequisites: [polyak-lojasiewicz-inequality, analytic-function]
+- id: second-order-stationary-point
+  term:
+    en: second-order stationary point
+    vi: điểm dừng bậc hai
+  forms:
+    en: [second-order stationary points]
+    vi: [các điểm dừng bậc hai]
+  home: C4/12-nonconvex/03-ncvx-saddles
+  prerequisites: [approximate-stationary-point, hessian-matrix]
+- id: strict-saddle-point
+  term:
+    en: strict saddle point
+    vi: điểm yên ngựa chặt
+  forms:
+    en: [strict saddle points, strict saddle, strict saddles]
+    vi: [các điểm yên ngựa chặt]
+  home: C4/12-nonconvex/03-ncvx-saddles
+  prerequisites: [saddle-point, hessian-matrix]
+- id: piyavskii-algorithm
+  term:
+    en: Piyavskii's algorithm
+    vi: thuật toán Piyavskii
+  forms:
+    en: [Piyavskii-Shubert algorithm]
+    vi: [thuật toán Piyavskii-Shubert]
+  home: C4/12-nonconvex/05-ncvx-hard
+  prerequisites: [lipschitz-condition]
+- id: branch-and-bound
+  term:
+    en: branch and bound
+    vi: nhánh và cận
+  home: C4/12-nonconvex/05-ncvx-hard
+  prerequisites: [linear-program]
+- id: benign-function
+  term:
+    en: benign function
+    vi: hàm lành tính
+  forms:
+    en: [benign functions]
+    vi: [các hàm lành tính]
+  home: C4/12-nonconvex/06-ncvx-benign
+  prerequisites: [strict-saddle-point, local-minimum]
 # Chapter 2 Linear models in practice
 - id: basis-expansion
   term:

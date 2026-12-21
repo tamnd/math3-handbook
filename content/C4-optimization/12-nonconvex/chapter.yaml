@@ -1,0 +1,5 @@
+title: "Nonconvex optimization: what can be guaranteed"
+budget: 30
+concepts: [approximate-stationary-point, polyak-lojasiewicz-inequality, kurdyka-lojasiewicz-inequality, second-order-stationary-point, strict-saddle-point, piyavskii-algorithm, branch-and-bound, benign-function]
+figures: [c4-ncvx-opening, c4-ncvx-cubic, c4-ncvx-pl, c4-ncvx-stable-manifold, c4-ncvx-slow-escape, c4-ncvx-piyavskii, c4-ncvx-branch-bound, c4-ncvx-rayleigh, c4-ncvx-factorization]
+sources: [polyak1963, lojasiewicz1963, kurdyka1998, absil2005, karimi2016, carmon2020, lee2016, du2017, jin2017, ge2015, piyavskii1972, shubert1972, land1960, murty1987, baldi1989, sun2018, ge2016, nesterov2018, nocedal2006, boyd2004]

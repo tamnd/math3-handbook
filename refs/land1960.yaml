@@ -1,0 +1,12 @@
+key: land1960
+type: article
+authors: [A. H. Land, A. G. Doig]
+title: An automatic method of solving discrete programming problems
+journal: Econometrica
+volume: 28
+number: 3
+year: 1960
+pages: 497-520
+doi: 10.2307/1910129
+open: false
+note: Solves linear programs with integer variables by splitting the feasible set on a fractional variable of the linear relaxation and discarding the parts whose relaxed value is worse than the best integer point found, the method now called branch and bound.
