@@ -1,0 +1,12 @@
+key: reimer2000
+type: article
+authors: [David Reimer]
+title: Proof of the van den Berg-Kesten conjecture
+journal: Combinatorics, Probability and Computing
+volume: 9
+number: 1
+year: 2000
+pages: 27-32
+doi: 10.1017/S0963548399004113
+open: false
+note: Proves the inequality of van den Berg and Kesten for the disjoint occurrence of any two events of a product measure, not only increasing ones.

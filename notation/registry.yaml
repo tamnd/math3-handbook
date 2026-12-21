@@ -1134,6 +1134,8 @@ symbols:
         scope: A2/12-exterior-algebra
       - meaning: the minimum of two numbers, as \tau \wedge n
         scope: P3
+      - scope: D4/08-correlation-inequalities
+        meaning: the family of the intersections S \cap T of a set S of one family and a set T of another
   - latex: '. \vee .'
     meaning: or (inclusive), the disjunction of two statements
     concept: disjunction
@@ -1143,6 +1145,8 @@ symbols:
         scope: G1
       - meaning: the maximum of two numbers, as \tau \vee \sigma
         scope: P3
+      - scope: D4/08-correlation-inequalities
+        meaning: the family of the unions S \cup T of a set S of one family and a set T of another
   - latex: '. \Rightarrow .'
     meaning: if ... then, the implication between two statements
     concept: implication
@@ -3688,6 +3692,8 @@ symbols:
     local:
       - scope: T4/09-isogenies
         meaning: the group mu_n of n-th roots of 1 in an algebraic closure
+      - scope: D4/08-correlation-inequalities
+        meaning: a measure on the subsets of [n], as the product measure mu_p with the probabilities p_i
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -5369,6 +5375,9 @@ symbols:
     meaning: the sort of the kinds in a pure type system
     concept: pure-type-system
     volume: F7
+    local:
+      - scope: D4/08-correlation-inequalities
+        meaning: the disjoint occurrence of two families of sets, as A \square B
   - latex: '\lambda C'
     meaning: the calculus of constructions, the corner of the λ-cube with all four rules
     concept: calculus-of-constructions
