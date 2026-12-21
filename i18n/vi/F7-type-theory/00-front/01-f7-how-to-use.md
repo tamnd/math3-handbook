@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/F7-type-theory/00-front/01-f7-how-to-use.md
-source_hash: "acb2d4ad"
+source_hash: "dd9586f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Khi đọc xong cuốn sách, bạn có thể:
 
 Cuốn sách dành cho sinh viên năm thứ ba đại học đã học xong F2 Logic và F4 Toán học hình thức. Nó cũng dành cho những người lớn tự học muốn biết vì sao có thể tin một trợ lý chứng minh, với các chứng minh đầy đủ, nhiều hình vẽ và các chương trình để chạy. Những lập trình viên muốn biết lý thuyết đằng sau các ngôn ngữ hàm có kiểu có thể đọc một lộ trình ngắn hơn qua cuốn sách (xem “Các lộ trình đọc” bên dưới). F11 Lý thuyết kiểu đồng luân, F13 Lý thuyết chứng minh và F24 Hình thức hóa quy mô lớn bắt đầu từ cuốn sách này.
 
-Bạn cần suy diễn tự nhiên của F2 cho logic mệnh đề và logic bậc nhất, với các giả thiết mở và các giả thiết đã rút bỏ, sự khác nhau giữa logic trực giác và logic cổ điển, điều kiện biến riêng, và các phát biểu của các định lý bất toàn. Từ F4 bạn cần đọc và viết được các hạng thức và chứng minh ngắn trong Lean 4, và biết các kiểu hàm, các kiểu hàm phụ thuộc, các vũ trụ `Prop` và `Type`, các kiểu quy nạp và các hàm đệ quy nguyên thủy của chúng, đẳng thức định nghĩa, và ba tiên đề của Lean. Hãy làm bài kiểm tra @sec:f7-are-you-ready trước. Nó mất khoảng 45 phút. Mỗi đáp án nêu tên mục của F2 hoặc F4 dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
+Bạn cần suy diễn tự nhiên của F2 cho logic mệnh đề và logic bậc nhất, với các giả thiết mở và các giả thiết đã rút bỏ, sự khác nhau giữa logic trực giác và logic cổ điển, điều kiện biến riêng, và các phát biểu của các định lý bất toàn. Từ F4 bạn cần đọc và viết được các hạng thức và chứng minh ngắn trong Lean 4. Bạn cũng cần biết các kiểu hàm, các kiểu hàm phụ thuộc, các vũ trụ `Prop` và `Type`, các kiểu quy nạp và các hàm đệ quy nguyên thủy của chúng, đẳng thức định nghĩa, và ba tiên đề của Lean. Hãy làm bài kiểm tra @sec:f7-are-you-ready trước. Nó mất khoảng 45 phút. Mỗi đáp án nêu tên mục của F2 hoặc F4 dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
 ## Một chương diễn ra thế nào
 
@@ -92,4 +92,4 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các Chương 1, 2, 3, 5, 7
 - Cho lập trình viên: phần cốt lõi, rồi Chương 9.
 - Một khóa học một học kỳ: các Chương 1 tới 3, 5, 7 tới 10 và 12.
 
-Một số mục ở cuối một chương có chữ “Liên kết” trong tiêu đề. Chúng nối chương với một cuốn sách không phải là kiến thức cần có của cuốn sách này. Các cuốn sách đó là F5 Tính toán được cho phép tính λ không định kiểu như một mô hình tính toán, F6 Lý thuyết phạm trù cho các phạm trù đóng cartesian, các phép biến đổi tự nhiên và các phép tương đương phạm trù, và F3 Lý thuyết tập hợp cho các vũ trụ và các bản số không đạt tới được. Bạn có thể bỏ qua chúng, và không chương nào về sau cần đến chúng.
+Một số mục ở cuối một chương có chữ “Liên kết” trong tiêu đề. Chúng nối chương với một cuốn sách không phải là kiến thức cần có của cuốn sách này. Các cuốn sách đó là F5 Tính toán được, cho phép tính λ không định kiểu như một mô hình tính toán, và F6 Lý thuyết phạm trù, cho các phạm trù đóng cartesian, các phép biến đổi tự nhiên và các phép tương đương phạm trù. Cuốn thứ ba là F3 Lý thuyết tập hợp, cho các vũ trụ và các bản số không đạt tới được. Bạn có thể bỏ qua chúng, và không chương nào về sau cần đến chúng.

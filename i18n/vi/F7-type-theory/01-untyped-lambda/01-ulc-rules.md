@@ -1,7 +1,7 @@
 ---
 title: Hàm như các quy tắc
 source: content/F7-type-theory/01-untyped-lambda/01-ulc-rules.md
-source_hash: "d382479f"
+source_hash: "0ea79bfc"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ fun x y => x - y : Nat → Nat → Nat
 
 ## Chỉ có quy tắc, không gì khác
 
-Phép tính của Church đi xa hơn các ví dụ trên một bước: nó bỏ các số, dấu $+$ và dấu $-$, và chỉ giữ lại các biến, phép áp dụng và $\lambda$. Phép tính thuần không có hạng thức nào khác. Khi đó mỗi hạng thức là một hàm, và mỗi hạng thức có thể được áp dụng cho mỗi hạng thức, kể cả cho chính nó: $\lambda x.\, x x$ áp dụng đối số của nó cho chính đối số đó. Khi không có kiểu nào nói cái gì được áp dụng cho cái gì, một hạng thức có thể tính mãi mãi, và @sec:ulc-beta-eta đưa ra ví dụ ngắn nhất. Chương 2 thêm các kiểu, các kiểu này cấm $x x$, và phần còn lại của tập sách xây dựng trên chúng cho tới lý thuyết kiểu của Lean. Phép tính không định kiểu đi trước vì mọi phép tính có kiểu của tập sách đều có các hạng thức của nó và quy tắc β của nó, và vì các định lý của nó về phép thế và phép rút gọn đều đúng, với cùng các chứng minh, trong tất cả các phép tính đó.
+Phép tính của Church đi xa hơn các ví dụ trên một bước: nó bỏ các số, dấu $+$ và dấu $-$, và chỉ giữ lại các biến, phép áp dụng và $\lambda$. Phép tính thuần không có hạng thức nào khác. Khi đó mỗi hạng thức là một hàm, và mỗi hạng thức có thể được áp dụng cho mỗi hạng thức, kể cả cho chính nó: $\lambda x.\, x x$ áp dụng đối số của nó cho chính đối số đó. Khi không có kiểu nào nói cái gì được áp dụng cho cái gì, một hạng thức có thể tính mãi mãi, và @sec:ulc-beta-eta đưa ra ví dụ ngắn nhất. Chương 2 thêm các kiểu, các kiểu này cấm $x x$, và phần còn lại của tập sách xây dựng trên chúng cho tới lý thuyết kiểu của Lean. Phép tính không định kiểu đi trước vì mọi phép tính có kiểu của tập sách đều có các hạng thức của nó và quy tắc β của nó. Các định lý của phép tính không định kiểu về phép thế và phép rút gọn cũng đúng, với cùng các chứng minh, trong tất cả các phép tính đó.
 
 ::: check chk:ulc-rules
 1. Hãy viết hàm $x \mapsto 2x + 1$ bằng ký hiệu λ, áp dụng nó cho $4$, và thực hiện bước β.

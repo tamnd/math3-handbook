@@ -8033,3 +8033,16 @@ symbols:
     meaning: the linear discrepancy of a set system, the worst error of rounding a vector in [-1, 1]^n to signs
     concept: hereditary-discrepancy
     volume: D4
+  # A9 Lie Algebras, Chapter 3
+  - latex: 'L^{(i)}'
+    meaning: the i-th term of the derived series of a Lie algebra L, with L^(0) = L and L^(i+1) = [L^(i), L^(i)]
+    concept: lie-derived-series
+    volume: A9
+  - latex: 'L^{i}'
+    meaning: the i-th term of the lower central series of a Lie algebra L, with L^0 = L and L^{i+1} = [L, L^i]
+    concept: lie-lower-central-series
+    volume: A9
+  - latex: '\operatorname{Rad} L'
+    meaning: the radical of a Lie algebra L of finite dimension, its largest solvable ideal
+    concept: lie-radical
+    volume: A9

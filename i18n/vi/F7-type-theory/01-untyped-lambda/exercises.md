@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F7-type-theory/01-untyped-lambda/exercises.md
-source_hash: "9b399669"
+source_hash: "91609e12"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Hãy chứng minh thêm rằng $\operatorname{FV}(M[x := N]) = (\operatorname{FV
 :::
 
 ::: exercise exr:ulc-de-bruijn-proof {level=3}
-Hãy chứng minh phần 2 của @thm:ulc-de-bruijn. Hãy chọn các biến ràng buộc của $M$ khác $x$ và khác các biến tự do của $N$, và chứng minh, bằng quy nạp theo $M$, một phát biểu cho mọi danh sách $\Gamma$ các tên của các biến ràng buộc của $M$, có độ dài $k$: $\ulcorner M[x := N] \urcorner_\Gamma = \ulcorner M \urcorner_{x, \Gamma}[k := \ulcorner N \urcorner]$.
+Hãy chứng minh phần 2 của @thm:ulc-de-bruijn. Hãy chọn các biến ràng buộc của $M$ khác $x$ và khác các biến tự do của $N$. Sau đó hãy chứng minh, bằng quy nạp theo $M$, một phát biểu cho mọi danh sách $\Gamma$ các tên của các biến ràng buộc của $M$, có độ dài $k$: $\ulcorner M[x := N] \urcorner_\Gamma = \ulcorner M \urcorner_{x, \Gamma}[k := \ulcorner N \urcorner]$.
 :::
 
 ::: exercise exr:ulc-triangle-proof {level=3}

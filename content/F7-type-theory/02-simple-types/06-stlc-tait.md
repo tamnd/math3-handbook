@@ -8,7 +8,7 @@ The terms in this section are pure λ-terms, and the typing is in the style of C
 
 ## Why induction on terms fails
 
-A proof that every typed term is in SN by induction on the term breaks at the application. If $M$ and $N$ are in SN, then $M N$ need not be: $\lambda x.x x$ is in normal form, and $(\lambda x.x x)(\lambda x.x x) = \Omega$ has no normal form. The typing must enter the induction, and it must say something stronger about a term of a function type than that it is in SN: that it gives a strongly normalizing term when it is applied to a strongly normalizing argument of the right type. Tait's idea is to make this the definition, by induction on the type.
+A proof that every typed term is in SN by induction on the term breaks at the application. If $M$ and $N$ are in SN, then $M N$ need not be: $\lambda x.x x$ is in normal form, and $(\lambda x.x x)(\lambda x.x x) = \Omega$ has no normal form. The typing must enter the induction, and it must say something stronger about a term of a function type than that it is in SN. It must say that the term gives a strongly normalizing term when it is applied to a strongly normalizing argument of the right type. Tait's idea is to make this the definition, by induction on the type.
 
 ::: definition def:stlc-reducible (Reducible term)
 For each type $A$ define a set $\mathrm{Red}_A$ of pure terms by induction on $A$:
@@ -71,7 +71,7 @@ For CR2, let $M \in \mathrm{Red}_{A \to B}$, $M \to_\beta M'$ and $N \in \mathrm
 For CR3, which carries the idea, let $M$ be neutral with all its one-step reducts in $\mathrm{Red}_{A \to B}$, and let $N \in \mathrm{Red}_A$. We must show $M N \in \mathrm{Red}_B$. By CR1 for $A$, $N \in \mathrm{SN}$, and we prove the claim by induction on $\nu(N)$. The term $M N$ is neutral, so by CR3 for $B$ it is enough to show that each one-step reduct of $M N$ is in $\mathrm{Red}_B$. Since $M$ is not an abstraction, $M N$ is not a redex, and a step of $M N$ is a step inside $M$ or a step inside $N$. A step $M N \to_\beta M' N$ gives $M' \in \mathrm{Red}_{A \to B}$ by the hypothesis, so $M' N \in \mathrm{Red}_B$. A step $M N \to_\beta M N'$ gives $N' \in \mathrm{Red}_A$ by CR2 for $A$, and $\nu(N') < \nu(N)$, so $M N' \in \mathrm{Red}_B$ by the induction hypothesis.
 :::
 
-CR3 is where neutral terms are needed. If $M$ were an abstraction $\lambda x.P$, then $M N$ would have the step $(\lambda x.P) N \to_\beta P[x := N]$ at the root, which is not a step inside $M$ or $N$, and the hypothesis on the reducts of $M$ would say nothing about it. Step 2 deals with this case.
+CR3 is where neutral terms are needed. If $M$ were an abstraction $\lambda x.P$, then $M N$ would have the step $(\lambda x.P) N \to_\beta P[x := N]$ at the root, which is not a step inside $M$ or $N$. The hypothesis on the reducts of $M$ would say nothing about this step. Step 2 deals with this case.
 
 ## Step 2: abstractions
 
@@ -101,9 +101,9 @@ The term $(\lambda x.P) N$ is neutral, so by CR3 for $B$ it is enough to show th
 
 ## Step 3: every typed term is reducible
 
-The induction of step 3 puts terms for all the free variables at once. For different variables $x_1, \dots, x_n$ and terms $N_1, \dots, N_n$, the simultaneous substitution $M[x_1 := N_1, \dots, x_n := N_n]$ is defined by the clauses of @def:ulc-substitution with all the variables at once: a variable $x_i$ becomes $N_i$, another variable stays, an application is done part by part, and $(\lambda y.P)[x_1 := N_1, \dots, x_n := N_n] = \lambda y.P[x_1 := N_1, \dots, x_n := N_n]$ after $y$ is renamed to differ from each $x_i$ and from the free variables of each $N_i$. Write $\vec{x} := \vec{N}$ for the list. With $y$ renamed in this way,
+The induction of step 3 puts terms for all the free variables at once. For different variables $x_1, \dots, x_n$ and terms $N_1, \dots, N_n$, the simultaneous substitution $M[x_1 := N_1, \dots, x_n := N_n]$ is defined by the clauses of @def:ulc-substitution with all the variables at once. A variable $x_i$ becomes $N_i$, another variable stays, and an application is done part by part. For an abstraction, $(\lambda y.P)[x_1 := N_1, \dots, x_n := N_n] = \lambda y.P[x_1 := N_1, \dots, x_n := N_n]$ after $y$ is renamed to differ from each $x_i$ and from the free variables of each $N_i$. Write $\vec{x} := \vec{N}$ for the list. With $y$ renamed in this way,
 $$ P[\vec{x} := \vec{N}][y := N] = P[\vec{x} := \vec{N}, y := N] $$ {#eq:stlc-simultaneous}
-for every term $N$, by induction on $P$: both sides put $N_i$ for $x_i$ and $N$ for $y$, and since $y$ is not free in any $N_i$, the second substitution changes nothing inside the copies of the $N_i$.
+for every term $N$, by induction on $P$. Both sides put $N_i$ for $x_i$ and $N$ for $y$, and since $y$ is not free in any $N_i$, the second substitution changes nothing inside the copies of the $N_i$.
 
 ::: theorem thm:stlc-tait (Typed terms are reducible)
 Let $x_1 : A_1, \dots, x_n : A_n \vdash M : B$, and let $N_i \in \mathrm{Red}_{A_i}$ for $i = 1, \dots, n$. Then $M[x_1 := N_1, \dots, x_n := N_n] \in \mathrm{Red}_B$.

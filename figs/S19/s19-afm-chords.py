@@ -22,7 +22,7 @@ assert abs(math.dist(P, Q) ** 2 - (2 - 2 * math.cos(math.radians(A_DEG - B_DEG))
 @figure("s19-afm-chords", size=(FULL, 2.6), panels=2, share=False, aspect="equal", alt="Two unit circles. Left: the points P at the angle a and Q at the angle b, joined by a chord. Right: the same picture turned through minus b, so that Q lands on A = (1, 0) and P lands on P prime at the angle a minus b; the chord P prime A has the same length.")
 def chords(a, b):
     for c in (a, b):
-        c.axes(-1.3, 1.3, -1.3, 1.3, xticks=(), yticks=())
+        c.axes(-1.3, 1.3, -1.3, 1.3, xticks=(), yticks=(), halo=True)
         c.circle((0, 0), 1, color="muted")
     a.segment((0, 0), P, color="muted")
     a.segment((0, 0), Q, color="muted")

@@ -76,7 +76,7 @@ Also prove that $\operatorname{FV}(M[x := N]) = (\operatorname{FV}(M) \setminus 
 :::
 
 ::: exercise exr:ulc-de-bruijn-proof {level=3}
-Prove part 2 of @thm:ulc-de-bruijn. Choose the bound variables of $M$ different from $x$ and from the free variables of $N$, and prove, by induction on $M$, a statement for all lists $\Gamma$ of names of bound variables of $M$, of length $k$: $\ulcorner M[x := N] \urcorner_\Gamma = \ulcorner M \urcorner_{x, \Gamma}[k := \ulcorner N \urcorner]$.
+Prove part 2 of @thm:ulc-de-bruijn. Choose the bound variables of $M$ different from $x$ and from the free variables of $N$. Then prove, by induction on $M$, a statement for all lists $\Gamma$ of names of bound variables of $M$, of length $k$: $\ulcorner M[x := N] \urcorner_\Gamma = \ulcorner M \urcorner_{x, \Gamma}[k := \ulcorner N \urcorner]$.
 :::
 
 ::: exercise exr:ulc-triangle-proof {level=3}
