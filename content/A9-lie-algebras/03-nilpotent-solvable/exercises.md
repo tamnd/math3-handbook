@@ -60,11 +60,11 @@ Let $k = \mathbb{C}$ and $L = \mathfrak{b}_2$.
 :::
 
 ::: exercise exr:nsol-dim-three-series {level=2}
-For each algebra in the list of @prop:nsol-dim-three, find the dimensions of the derived series, of the lower central series and of the center. Which of the algebras are solvable, and which are nilpotent? Check your answers with the Go tests in `examples/A9/series`.
+For each algebra in the list of @prop:nsol-dim-three, find the dimensions of the derived series, of the lower central series and of the center. Which of the algebras are solvable, and which are nilpotent?
 :::
 
 ::: exercise exr:nsol-compute-series {level=2 compute=true}
-Use `DerivedSeries`, `LowerCentralSeries`, `Borel` and `StrictUpper` from @alg:nsol-derived-series and @alg:nsol-lower-central to find the dimensions of the derived series and of the lower central series of $\mathfrak{b}_n$ and of $\mathfrak{n}_n$ for $n = 3, 4, 5, 6$. Check the table of @fig:nsol-series-table. For which $n$ is the derived length of $\mathfrak{n}_n$ smaller than its lower central length?
+Use the Go functions `DerivedSeries`, `LowerCentralSeries`, `Borel` and `StrictUpper` of @alg:nsol-derived-series and @alg:nsol-lower-central. Find the dimensions of the two series of $\mathfrak{b}_n$ and of $\mathfrak{n}_n$ for $n = 3, 4, 5, 6$. Check the table of @fig:nsol-series-table. For which $n$ is the derived length of $\mathfrak{n}_n$ smaller than its lower central length?
 :::
 
 ::: exercise exr:nsol-lean {level=2 lean=true}
@@ -98,7 +98,7 @@ Let $k$ be algebraically closed of characteristic $p > 0$, and let $V$ have dime
 ::: exercise exr:nsol-char-p {level=3}
 Let $k$ have characteristic $p > 0$, and let $x$ and $y$ be the maps of $k^p$ in @prop:nsol-char-p.
 
-1. For $p = 3$, write the matrices $x$, $y$, $xy$ and $yx$, and check that $[y, x] = x$.
+1. For $p = 5$, find all eigenvectors of $x$ and all eigenvectors of $y$ over $\mathbb{F}_5$. Check that none is common.
 2. Show that $k^p$ is an irreducible module over the span $L$ of $x$ and $y$. So the conclusion of @cor:nsol-irreducible-one fails in characteristic $p$.
 3. Now let $x, y \in \mathfrak{gl}_n(\mathbb{C})$ with $[y, x] = x$. Show that $[y, x^j] = jx^j$ and that $\operatorname{tr}(x^j) = 0$ for all $j \ge 1$. Deduce that $x$ is nilpotent. Why does this argument fail for the map $x$ of part 2?
 :::

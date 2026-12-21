@@ -102,7 +102,7 @@ Here $x^2 = E_{13}$ and $x^3 = 0$. For $j = 4$ the only term with $i \le 2$ and 
 :::
 
 ::: solution exr:nsol-sl2-nilpotent-basis
-1. There are $n(n-1)$ matrices $E_{ij}$ with $i \ne j$ and $n - 1$ matrices $u_i = h_i + E_{i,i+1} - E_{i+1,i}$, so $n^2 - 1 = \dim \mathfrak{sl}_n$ in all. They are independent: in a relation, the diagonal part is a combination of the $h_i$, which are independent, so the coefficients of the $u_i$ are $0$, and then those of the $E_{ij}$ are $0$. Each $E_{ij}$ with $i \ne j$ has square $0$. The matrix $u_i$ is the block $\begin{pmatrix} 1 & 1 \\ -1 & -1 \end{pmatrix}$ in rows and columns $i$ and $i + 1$, and this block has square $0$.
+1. There are $n(n-1)$ matrices $E_{ij}$ with $i \ne j$ and $n - 1$ matrices $u_i = h_i + E_{i,i+1} - E_{i+1,i}$, so $n^2 - 1 = \dim \mathfrak{sl}_n$ in all. They are independent. In a relation, the diagonal part is a combination of the independent $h_i$, so the coefficients of the $u_i$ are $0$. Then those of the $E_{ij}$ are $0$. Each $E_{ij}$ with $i \ne j$ has square $0$. The matrix $u_i$ is the block $\begin{pmatrix} 1 & 1 \\ -1 & -1 \end{pmatrix}$ in rows and columns $i$ and $i + 1$, and this block has square $0$.
 2. The span of $E_{12}$, $E_{21}$ and $h_1$ is a copy of $\mathfrak{sl}_2$, which is not solvable. By @prop:nsol-solvable-closed, $\mathfrak{sl}_n$ is not solvable, so it is not nilpotent by @prop:nsol-nilpotent-solvable. The element $h_1$ has $[h_1, E_{12}] = 2E_{12}$, so it is not ad-nilpotent.
 3. A nilpotent matrix has characteristic polynomial $t^n$, so its trace is $0$. So all nilpotent matrices lie in $\mathfrak{sl}_n \ne \mathfrak{gl}_n$, and they do not span $\mathfrak{gl}_n$.
 :::
@@ -166,15 +166,9 @@ The name `LieAlgebra.isNilpotent_iff_forall` is @thm:nsol-engel in Mathlib. The 
 :::
 
 ::: solution exr:nsol-char-p
-1. With $e_0, e_1, e_2$ as basis,
-
-$$
-x = \begin{pmatrix} 0 & 0 & 1 \\ 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix}, \quad y = \begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 2 \end{pmatrix}, \quad xy = \begin{pmatrix} 0 & 0 & 2 \\ 0 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix}, \quad yx = \begin{pmatrix} 0 & 0 & 0 \\ 1 & 0 & 0 \\ 0 & 2 & 0 \end{pmatrix}.
-$$
-
-So $yx - xy$ has the entries of $x$, except the corner entry $-2$, and $-2 = 1$ in $\mathbb{F}_3$.
+1. Here $x e_i = e_{i+1}$ with indices modulo $5$, so $x^5 = 1$. An eigenvalue $c$ of $x$ has $c^5 = 1$, and $c^5 - 1 = (c - 1)^5$ in $\mathbb{F}_5$, so $c = 1$. The vector $v = \sum v_i e_i$ has $xv = \sum v_{i-1} e_i$. So $xv = v$ means $v_0 = v_1 = \dots = v_4$, and the eigenvectors of $x$ are the nonzero multiples of $u = e_0 + e_1 + e_2 + e_3 + e_4$. The eigenvalues $0, 1, 2, 3, 4$ of $y$ are distinct, so the eigenvectors of $y$ are the nonzero multiples of the five vectors $e_i$. The vector $u$ has five nonzero coordinates, so it is not a multiple of any $e_i$, and no eigenvector is common. The Go function `CommonEigenvectorsMod` finds the same lines.
 2. Let $W \ne 0$ be a submodule. It is invariant under $y$, and $y$ is diagonal with distinct eigenvalues, so $W$ is spanned by the $e_i$ that it contains. So some $e_i \in W$. Then $x$ gives $e_{i+1}, e_{i+2}, \dots$, all indices taken modulo $p$, so $W = k^p$. The module is irreducible of dimension $p > 1$, although $L$ is solvable.
-3. Since $\operatorname{ad} y$ is a derivation, $[y, x^j] = [y, x]x^{j-1} + x[y, x^{j-1}] = x^j + (j - 1)x^j = jx^j$ by induction. A commutator has trace $0$, so $j\operatorname{tr}(x^j) = 0$ and $\operatorname{tr}(x^j) = 0$ for $j \ge 1$. So the power sums of the eigenvalues of $x$ are $0$. By Newton's identities all coefficients of the characteristic polynomial except the leading one are $0$, so it is $t^n$ and $x$ is nilpotent. In characteristic $p$ the step from $j\operatorname{tr}(x^j) = 0$ to $\operatorname{tr}(x^j) = 0$ fails for $j = p$. Indeed the shift has $x^p = 1$ and $\operatorname{tr}(x^p) = p = 0$ in $k$, but it is not nilpotent.
+3. Since $\operatorname{ad} y$ is a derivation, $[y, x^j] = [y, x]x^{j-1} + x[y, x^{j-1}] = x^j + (j - 1)x^j = jx^j$ by induction. A commutator has trace $0$, so $j\operatorname{tr}(x^j) = 0$ and $\operatorname{tr}(x^j) = 0$ for $j \ge 1$. So the power sums of the eigenvalues of $x$ are $0$. By Newton's identities all coefficients of the characteristic polynomial except the leading one are $0$, so it is $t^n$ and $x$ is nilpotent. In characteristic $p$ the argument fails twice: $j\operatorname{tr}(x^j) = 0$ says nothing for $j = p$, and Newton's identities divide by the integers up to $n$. Indeed the shift of $k^p$ has $\operatorname{tr}(x^j) = 0$ for every $j \ge 1$, since $x^j$ moves every $e_i$ when $p$ does not divide $j$, and $x^j = 1$ with trace $p = 0$ otherwise. But it is not nilpotent.
 :::
 
 ::: solution exr:nsol-no-abelian

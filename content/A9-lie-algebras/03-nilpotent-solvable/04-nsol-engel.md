@@ -31,7 +31,7 @@ The three steps of the proof. Left: inside $L$, a maximal subalgebra $K$ and an 
 :::
 
 ::: example ex:nsol-engel-n3 (The proof run on $\mathfrak{n}_3$)
-Take $L = \mathfrak{n}_3$ acting on $V = k^3$. The span $K$ of $E_{23}$ and $E_{13}$ is a subalgebra of dimension $2$, so it is maximal. It is an ideal, since $[E_{12}, E_{23}] = E_{13}$ and $[E_{12}, E_{13}] = 0$. A vector $w = (w_1, w_2, w_3)$ has $E_{23} w = w_3 e_2$ and $E_{13} w = w_3 e_1$. So $W$ is the plane $w_3 = 0$, spanned by $e_1$ and $e_2$. The element $y = E_{12}$ maps $W$ into $W$, by $e_1 \mapsto 0$ and $e_2 \mapsto e_1$. Its kernel in $W$ is $k e_1$. So $v = e_1$ is killed by all of $\mathfrak{n}_3$. With the other ideal $K = k E_{12} + k E_{13}$, the space $W$ is already the line $k e_1$.
+Take $L = \mathfrak{n}_3$ acting on $V = k^3$. The span $K$ of $E_{23}$ and $E_{13}$ is a subalgebra of dimension $2$, so it is maximal. It is an ideal, since $[E_{12}, E_{23}] = E_{13}$ and $[E_{12}, E_{13}] = 0$. A vector $w = (w_1, w_2, w_3)$ has $E_{23} w = w_3 e_2$ and $E_{13} w = w_3 e_1$. So $W$ is the plane $w_3 = 0$, spanned by $e_1$ and $e_2$. The element $y = E_{12}$ maps $W$ into $W$, by $e_1 \mapsto 0$ and $e_2 \mapsto e_1$. Its kernel in $W$ is $k e_1$. So $v = e_1$ is killed by all of $\mathfrak{n}_3$.
 :::
 
 Applied again and again, the theorem gives a basis in which every element of $L$ is strictly upper triangular.
@@ -63,7 +63,7 @@ If $L^n = 0$, then $(\operatorname{ad} x)^n y \in L^n = 0$ for all $x$ and $y$, 
 For example, each element of $\mathfrak{n}_n$ is ad-nilpotent by @lem:nsol-ad-of-nilpotent, which proves again that $\mathfrak{n}_n$ is nilpotent. In $\mathfrak{b}_2$ the element $E_{11}$ is not ad-nilpotent, so $\mathfrak{b}_2$ is not nilpotent.
 
 ::: pitfall
-Two different statements are easy to confuse. A nilpotent Lie algebra of matrices need not consist of nilpotent matrices: the diagonal matrices form an abelian, so nilpotent, Lie algebra, and $I$ is not nilpotent. What Engel's theorem asks is that each $\operatorname{ad} x$ is nilpotent. It also asks this of every element, not of a basis. @sec:nsol-limits shows that $\mathfrak{sl}_2$ has a basis of nilpotent matrices, and $\mathfrak{sl}_2$ is not nilpotent.
+A nilpotent Lie algebra of matrices need not consist of nilpotent matrices: the diagonal matrices form an abelian, so nilpotent, Lie algebra, and $I$ is not nilpotent. What Engel's theorem asks is that each $\operatorname{ad} x$ is nilpotent. It also asks this of every element, not of a basis. @sec:nsol-limits shows that $\mathfrak{sl}_2$ has a basis of nilpotent matrices, and $\mathfrak{sl}_2$ is not nilpotent.
 :::
 
 ::: check chk:nsol-engel

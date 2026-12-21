@@ -70,7 +70,7 @@ Let $L$ be a Lie algebra.
 2. Let $\pi \colon L \to L/Z(L)$ be the quotient map. As in part 2 of @prop:nsol-solvable-closed, $\pi(L^i) = (L/Z(L))^i$ for all $i$. If $(L/Z(L))^n = 0$, then $L^n \subseteq Z(L)$, and $L^{n+1} = [L, L^n] \subseteq [L, Z(L)] = 0$.
 :::
 
-For the Heisenberg algebra $\mathfrak{n}_3$, the center is $k E_{13}$ and the quotient $\mathfrak{n}_3/kE_{13}$ is abelian of dimension $2$. Part 1 fails for solvable algebras: in the algebra with $[x, y] = y$, an element $ax + by$ commutes with $x$ only if $b = 0$ and with $y$ only if $a = 0$, so the center is $0$.
+Part 1 fails for solvable algebras. In the algebra with $[x, y] = y$, an element $ax + by$ commutes with $x$ only if $b = 0$, and with $y$ only if $a = 0$. So the center is $0$.
 
 In a nilpotent $L$, each $\operatorname{ad} x$ is a nilpotent operator on $L$, since $(\operatorname{ad} x)^n y \in L^n$. This property of single elements gets a name.
 

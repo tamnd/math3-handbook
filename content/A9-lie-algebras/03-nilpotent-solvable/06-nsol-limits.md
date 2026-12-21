@@ -54,7 +54,7 @@ $$
 Each squares to $0$: for the third, the product has entries $1 - 1$, $1 - 1$, $-1 + 1$ and $-1 + 1$. The three are independent, since $h = (h + e - f) - e + f$, so they form a basis of $\mathfrak{sl}_2$. Each is an ad-nilpotent element by @lem:nsol-ad-of-nilpotent. Yet $\mathfrak{sl}_2$ is not nilpotent, and not even solvable, by @ex:nsol-solvable-examples. The element $h$ is not ad-nilpotent: $\operatorname{ad} h$ has the eigenvalues $2$, $0$ and $-2$, with the eigenvectors $e$, $h$ and $f$.
 :::
 
-So Engel's theorem needs all elements of $L$. The nilpotent matrices in $\mathfrak{sl}_2$ form the cone $a^2 + bc = 0$ of the matrices $\begin{pmatrix} a & b \\ c & -a \end{pmatrix}$, which is not a subspace.
+So Engel's theorem needs all elements of $L$.
 
 ::: check chk:nsol-limits
 1. For $p = 2$, write down $x$ and $y$ and check that $[y, x] = x$ over $\mathbb{F}_2$.

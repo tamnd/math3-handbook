@@ -59,7 +59,7 @@ $$
 \operatorname{ad} x = \begin{pmatrix} 0 & 0 \\ 0 & 1 \end{pmatrix}, \qquad \operatorname{ad} y = \begin{pmatrix} 0 & 0 \\ -1 & 0 \end{pmatrix},
 $$
 
-since $[x, y] = y$. Here $[L, L] = \mathbb{C} y$ has codimension $1$, so $K = \mathbb{C} y$. The operator $\operatorname{ad} y$ is nilpotent, with the only eigenvalue $0$, and the common eigenvector $w = y$ of $K$ has $\lambda(y) = 0$. The space $W$ is the kernel of $\operatorname{ad} y$, the line $\mathbb{C} y$. It is invariant under $\operatorname{ad} x$, as the lemma says, since $[x, y] = y$. So $z = x$ has the eigenvector $v = y$ in $W$ with eigenvalue $1$. The common eigenvector is $y$, with $\lambda(x) = 1$ and $\lambda(y) = 0$.
+Here $[L, L] = \mathbb{C} y$ has codimension $1$, so $K = \mathbb{C} y$. The common eigenvector $w = y$ of $K$ has $\lambda(y) = 0$. The space $W$ is the kernel of $\operatorname{ad} y$, the line $\mathbb{C} y$. It is invariant under $\operatorname{ad} x$, as the lemma says, since $[x, y] = y$. So $z = x$ has the eigenvector $v = y$ in $W$ with eigenvalue $1$. The common eigenvector is $y$, with $\lambda(x) = 1$ and $\lambda(y) = 0$.
 :::
 
 The proof is an algorithm when the eigenvalues are rational.
@@ -106,7 +106,7 @@ Let $L$ be a solvable Lie algebra of finite dimension over $\mathbb{C}$. Then $[
 By @cor:nsol-triangular, part 1, applied to the solvable algebra $\operatorname{ad} L \subseteq \mathfrak{gl}(L)$, there is a basis of $L$ in which every $\operatorname{ad} x$ is upper triangular. The bracket of two upper triangular matrices is strictly upper triangular, as in @sec:nsol-opening, and $\operatorname{ad}[x, y] = [\operatorname{ad} x, \operatorname{ad} y]$. So $\operatorname{ad}_L u$ is strictly upper triangular, so nilpotent, for every $u \in [L, L]$. The restriction of $\operatorname{ad}_L u$ to $[L, L]$ is then nilpotent too. By @thm:nsol-engel, $[L, L]$ is nilpotent.
 :::
 
-For example $[\mathfrak{b}_n, \mathfrak{b}_n] = \mathfrak{n}_n$ is nilpotent. The converse holds over every field: if $[L, L]$ is nilpotent, it is solvable by @prop:nsol-nilpotent-solvable, and $L/[L, L]$ is abelian, so $L$ is solvable by @prop:nsol-solvable-closed. The last corollary is about modules, the representations of Chapter 1.
+For example $[\mathfrak{b}_n, \mathfrak{b}_n] = \mathfrak{n}_n$ is nilpotent. The converse holds over every field. If $[L, L]$ is nilpotent, it is solvable by @prop:nsol-nilpotent-solvable. Also $L/[L, L]$ is abelian, so $L$ is solvable by @prop:nsol-solvable-closed. The last corollary is about modules, the representations of Chapter 1.
 
 ::: corollary cor:nsol-irreducible-one (Irreducible modules of solvable algebras)
 Let $L$ be a solvable Lie algebra over $\mathbb{C}$, and let $V$ be an irreducible $L$-module of finite dimension. Then $\dim V = 1$.

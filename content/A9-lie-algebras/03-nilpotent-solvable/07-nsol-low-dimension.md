@@ -34,14 +34,13 @@ $$
 so $[y, z] \in \mathbb{C}x$, the kernel of $\operatorname{ad} x$. Write $[y, z] = cx$. Here $c \ne 0$, since otherwise $[L, L]$ lies in the span of $y$ and $z$. Put $h = 2x/\alpha$, $e = y$ and $f = 2z/(c\alpha)$. Then $[h, e] = 2e$, $[h, f] = -2f$ and $[e, f] = 2cx/(c\alpha) = h$, the brackets of $\mathfrak{sl}_2$.
 :::
 
-So $\mathfrak{sl}_2$ is the only Lie algebra of dimension $3$ over $\mathbb{C}$ that is not solvable. The proof of item 5 used Engel's theorem to find $x$, and the proof of item 4 used Lie's theorem through @cor:nsol-derived-nilpotent.
+So $\mathfrak{sl}_2$ is the only Lie algebra of dimension $3$ over $\mathbb{C}$ that is not solvable.
 
 ::: example ex:nsol-dim-three-examples (Finding an algebra in the list)
-1. The algebra $\mathfrak{b}_2$ has $[\mathfrak{b}_2, \mathfrak{b}_2] = \mathbb{C}E_{12}$, and $E_{12}$ is not central. So it is in item 3. The proof finds $x = E_{11}$, $y = E_{12}$, and the central element $z = E_{11} + E_{22}$.
-2. Let $L$ have basis $J, P, Q$ with $[J, P] = Q$, $[J, Q] = -P$ and $[P, Q] = 0$, the motions of the plane, made complex. Here $D = [L, L]$ is the span of $P$ and $Q$, and $\operatorname{ad} J|_D$ has the matrix $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, with eigenvalues $i$ and $-i$. Replacing $J$ by $J/i$ gives the eigenvalues $1$ and $-1$. So $L \cong L_{-1}$, with $y = P - iQ$ and $z = P + iQ$.
+The algebra $\mathfrak{b}_2$ has $[\mathfrak{b}_2, \mathfrak{b}_2] = \mathbb{C}E_{12}$, and $E_{12}$ is not central. So it is in item 3. The proof of item 3 starts with $x = E_{11}$ and $y = E_{12}$. Then $w = E_{22}$ has $[x, w] = 0$ and $[y, w] = E_{12}$, so $b = 0$ and $c = 1$, and the central element is $z = E_{22} + E_{11}$.
 :::
 
-The Go tests realize each algebra of the list as above, with $\mu = 3$, and check the dimensions of $[L, L]$ and $Z(L)$ that tell the items apart.
+The Go tests build each algebra of the list, with $\mu = 3$, and check the dimensions of $[L, L]$ and $Z(L)$.
 
 ::: check chk:nsol-low-dimension
 1. In which item of @prop:nsol-dim-three is $L_1$? What is $\operatorname{ad} x$ on $D$ there?

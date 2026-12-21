@@ -8,7 +8,7 @@ Every Lie algebra $L$ of finite dimension has a largest solvable ideal $\operato
 A Lie algebra $L$ of finite dimension is a **semisimple Lie algebra** when $L \ne 0$ and $\operatorname{Rad} L = 0$.
 :::
 
-So $L$ is semisimple when it is not $0$ and its only solvable ideal is $0$. The zero algebra is excluded by convention, as the zero ring is excluded from the fields.
+So $L$ is semisimple when it is not $0$ and its only solvable ideal is $0$.
 
 ::: example ex:nsol-semisimple-examples (Semisimple or not)
 1. Let $L$ be simple, as in Chapter 1: $L$ is not abelian, and its only ideals are $0$ and $L$. Then $[L, L]$ is a nonzero ideal, so $[L, L] = L$ and $L^{(i)} = L$ for all $i$. So $L$ is not solvable, and $\operatorname{Rad} L$ is $0$. Thus each simple Lie algebra is semisimple. In particular $\mathfrak{sl}_2$ is semisimple when $k$ has characteristic other than $2$.
@@ -19,8 +19,6 @@ So $L$ is semisimple when it is not $0$ and its only solvable ideal is $0$. The 
 ::: pitfall
 The hypothesis on the characteristic in item 1 matters. If $k$ has characteristic $2$, then $[h, e] = 2e = 0$ and $[h, f] = -2f = 0$ in $\mathfrak{sl}_2$, and $[e, f] = h$. So $h$ is central, and $\mathfrak{sl}_2$ is the Heisenberg algebra. It is nilpotent, and $\operatorname{Rad} \mathfrak{sl}_2 = \mathfrak{sl}_2$.
 :::
-
-The quotient by the radical removes all of the solvable part at once.
 
 ::: proposition prop:nsol-quotient-semisimple (The quotient by the radical)
 Let $L$ be a Lie algebra of finite dimension that is not solvable. Then $L/\operatorname{Rad} L$ is semisimple.
@@ -40,7 +38,7 @@ Let $L \ne 0$ be a Lie algebra of finite dimension. Then $L$ is semisimple if an
 An abelian ideal is solvable, so it lies in $\operatorname{Rad} L$. Thus if $L$ is semisimple, every abelian ideal is $0$. Conversely, suppose that $R = \operatorname{Rad} L \ne 0$. Since $R$ is solvable, some derived term $R^{(m)}$ is not $0$ while $R^{(m+1)} = 0$. Each $R^{(i)}$ is an ideal of $L$, by induction on $i$, since $[I, J]$ is an ideal of $L$ when $I$ and $J$ are ideals (@sec:nsol-solvable). So $R^{(m)}$ is a nonzero ideal of $L$, and $[R^{(m)}, R^{(m)}] = R^{(m+1)} = 0$ shows that it is abelian.
 :::
 
-The proof gives more: when $R \ne 0$, the last nonzero term of its derived series is an abelian ideal of $L$. @exr:nsol-no-abelian replaces abelian ideals by nilpotent ideals.
+@exr:nsol-no-abelian replaces abelian ideals by nilpotent ideals.
 
 ::: example ex:nsol-radical-gl2 (The radical of the general linear algebra)
 Let $k = \mathbb{C}$. Define $\pi \colon \mathfrak{gl}_2 \to \mathfrak{sl}_2$ by
@@ -61,10 +59,10 @@ The splitting of $\mathfrak{gl}_2$ is a case of a general theorem of Levi. Let $
 The subalgebra $S$ need not commute with $\operatorname{Rad} L$, as the next example shows. So $L$ need not be the direct sum of $S$ and $\operatorname{Rad} L$ as Lie algebras.
 
 ::: example ex:nsol-levi-affine (A Levi splitting that is not a product)
-In $\mathfrak{gl}_3$ over $\mathbb{C}$, let $L$ be the set of matrices with a block $a \in \mathfrak{sl}_2$ in the top left corner, any entries in column $3$ above the diagonal, and $0$ elsewhere. Let $V$ be the span of $E_{13}$ and $E_{23}$, and let $S$ be the copy of $\mathfrak{sl}_2$ in the block. For $a \in S$, the bracket $[a, E_{i3}]$ is the column $a e_i$ placed in column $3$, and $[E_{13}, E_{23}] = 0$. So $V$ is an abelian ideal, and $L/V \cong \mathfrak{sl}_2$. As in @ex:nsol-radical-gl2, $\operatorname{Rad} L = V$, and $L = S \oplus V$. But $[E_{11} - E_{22}, E_{13}] = E_{13}$, so $S$ acts on $V$ as on the natural module $\mathbb{C}^2$, and $[S, V] = V$.
+In $\mathfrak{gl}_3$ over $\mathbb{C}$, let $L$ be the set of matrices with a block $a \in \mathfrak{sl}_2$ in the top left corner. The entries in column $3$ above the diagonal are free, and all other entries are $0$. Let $V$ be the span of $E_{13}$ and $E_{23}$, and let $S$ be the copy of $\mathfrak{sl}_2$ in the block. For $a \in S$, the bracket $[a, E_{i3}]$ is the column $a e_i$ placed in column $3$, and $[E_{13}, E_{23}] = 0$. So $V$ is an abelian ideal, and $L/V \cong \mathfrak{sl}_2$. As in @ex:nsol-radical-gl2, $\operatorname{Rad} L = V$, and $L = S \oplus V$. But $[E_{11} - E_{22}, E_{13}] = E_{13}$, so $S$ acts on $V$ as on the natural module $\mathbb{C}^2$, and $[S, V] = V$.
 :::
 
-The chapter now has its two ends. Engel and Lie describe the solvable part: over $\mathbb{C}$, a solvable algebra acts on each module of finite dimension by triangular matrices. Levi's theorem splits off a semisimple part. Chapter 4 gives the Killing form, a test for semisimplicity with a trace. Chapter 5 shows that each semisimple algebra is a direct sum of simple ones.
+So Engel and Lie describe the solvable part, and Levi's theorem splits off a semisimple part. Chapters 4 and 5 study the semisimple part with the Killing form.
 
 ::: check chk:nsol-semisimple
 1. Is the algebra $L_\mu$ of @prop:nsol-dim-three semisimple? Give its radical.

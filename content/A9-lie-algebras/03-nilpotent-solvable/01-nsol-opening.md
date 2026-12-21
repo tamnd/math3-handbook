@@ -12,7 +12,7 @@ $$
 
 Both $xy$ and $yx$ have the diagonal $(2, 3, 5)$, so the diagonal cancels in the bracket. This holds for all upper triangular matrices: entry $(i, i)$ of $xy$ and of $yx$ is $x_{ii} y_{ii}$.
 
-The matrix units tell the whole story. Since $E_{ij} E_{kl}$ is $E_{il}$ when $j = k$ and $0$ otherwise,
+Since $E_{ij} E_{kl}$ is $E_{il}$ when $j = k$ and $0$ otherwise,
 
 $$
 [E_{ij}, E_{kl}] = \delta_{jk} E_{il} - \delta_{li} E_{kj},
@@ -34,7 +34,7 @@ Take $L = \mathfrak{n}_4$, of dimension $6$, spanned by $E_{12}, E_{23}, E_{34}$
 Next, $[L, N_2] \subseteq N_3 = k E_{14}$, and $E_{14} = [E_{12}, E_{24}]$ lies in it. So $[L, [L, L]] = k E_{14}$, of dimension $1$. Last, $[L, k E_{14}] \subseteq N_4 = 0$. The dimensions are $6, 3, 1, 0$.
 :::
 
-The next two sections turn the two ways into definitions: solvable and nilpotent Lie algebras. The question of the chapter goes the other way. Is every Lie algebra of nilpotent matrices strictly upper triangular in some basis? Is every solvable Lie algebra of matrices upper triangular in some basis? @sec:nsol-engel answers yes to the first question over every field. @sec:nsol-lie answers yes to the second over $\mathbb{C}$, and @sec:nsol-limits shows that the second answer is no in characteristic $p$ and over $\mathbb{R}$.
+The next two sections turn the two ways into definitions: solvable and nilpotent Lie algebras. Then the chapter asks the converse. Is every Lie algebra of nilpotent matrices strictly upper triangular in some basis, and every solvable one upper triangular? @sec:nsol-engel answers yes to the first over every field. @sec:nsol-lie answers yes to the second over $\mathbb{C}$, and @sec:nsol-limits shows that it fails in characteristic $p$ and over $\mathbb{R}$.
 
 ::: check chk:nsol-opening
 1. Find $[E_{11} + E_{23}, E_{12} + E_{33}]$ in $\mathfrak{b}_3$, and check that its diagonal is $0$.

@@ -18,7 +18,7 @@ The derived series of $\mathfrak{b}_3$, with dimensions $6$, $3$, $1$ and $0$. E
 A Lie algebra $L$ is a **solvable Lie algebra** when $L^{(n)} = 0$ for some $n \ge 0$.
 :::
 
-In A3 a group is solvable when it has a subnormal series with abelian factors (@def:solv-solvable), and @prop:solv-derived-criterion links this with the derived series. The same holds here. Suppose $L = L_0 \supseteq L_1 \supseteq \dots \supseteq L_n = 0$ are subalgebras, each an ideal of the one before, with abelian quotients $L_i/L_{i+1}$. An abelian quotient means $[L_i, L_i] \subseteq L_{i+1}$. If $L^{(i)} \subseteq L_i$, then $L^{(i+1)} \subseteq [L_i, L_i] \subseteq L_{i+1}$. So by induction $L^{(n)} \subseteq L_n = 0$. Conversely the derived series of a solvable $L$ is such a chain.
+In A3 a group is solvable when it has a subnormal series with abelian factors (@def:solv-solvable), and @prop:solv-derived-criterion links this with the derived series. The same holds here: $L$ is solvable exactly when it has a chain of subalgebras $L = L_0 \supseteq \dots \supseteq L_n = 0$, each an ideal of the one before, with $[L_i, L_i] \subseteq L_{i+1}$. Indeed $L^{(i)} \subseteq L_i$ by induction, and the derived series is such a chain.
 
 ::: example ex:nsol-solvable-examples (Solvable and not solvable)
 1. An abelian Lie algebra has $L^{(1)} = 0$, so it is solvable.
@@ -38,14 +38,14 @@ Input: matrices $x_1, \dots, x_m$ in $\mathfrak{gl}_n(\mathbb{Q})$ whose span $L
 3. Record $|B'|$. If $B'$ is empty or $|B'| = |B|$, stop. Otherwise replace $B$ by $B'$ and go to step 2.
 :::
 
-The stop in step 3 is right: $L^{(i+1)} \subseteq L^{(i)}$, so equal dimensions mean equal terms, and from there on the series is constant and not $0$. Then $L$ is not solvable.
+Equal dimensions in step 3 mean equal terms, since $L^{(i+1)} \subseteq L^{(i)}$. Then the series stays at a nonzero term, and $L$ is not solvable.
 
 ```go file=examples/A9/series/series.go region=derived-series
 ```
 
-The tests run it on $\mathfrak{b}_n$ for $n = 2, \dots, 6$ and on $\mathfrak{sl}_2$, with exact entries in `big.Rat`.
+The tests run it on $\mathfrak{b}_n$ for $n = 2, \dots, 6$ and on $\mathfrak{sl}_2$.
 
-Solvable Lie algebras behave like solvable groups under the usual constructions. The next result follows A3, @thm:solv-closure.
+The next result follows A3, @thm:solv-closure.
 
 ::: proposition prop:nsol-solvable-closed (Subalgebras, quotients and extensions)
 Let $L$ be a Lie algebra.
@@ -83,7 +83,7 @@ The ideal $0$ is solvable, so there are solvable ideals. Since $L$ has finite di
 The ideal of @prop:nsol-radical is the **radical of a Lie algebra** $L$, written $\operatorname{Rad} L$.
 :::
 
-If $L$ is solvable, then $\operatorname{Rad} L = L$, as for $\mathfrak{b}_n$. Let $k$ have characteristic other than $2$. Chapter 1 shows that the only ideals of $\mathfrak{sl}_2$ are $0$ and $\mathfrak{sl}_2$. The second is not solvable, so $\operatorname{Rad} \mathfrak{sl}_2 = 0$. @sec:nsol-semisimple finds that $\operatorname{Rad} \mathfrak{gl}_2$ is the line of scalar matrices.
+If $L$ is solvable, then $\operatorname{Rad} L = L$, as for $\mathfrak{b}_n$. Let $k$ have characteristic other than $2$. Chapter 1 shows that the only ideals of $\mathfrak{sl}_2$ are $0$ and $\mathfrak{sl}_2$. The second is not solvable, so $\operatorname{Rad} \mathfrak{sl}_2 = 0$.
 
 ::: check chk:nsol-solvable
 1. In the Lie algebra with basis $x, y$ and $[x, y] = y$, is the line $k x$ an ideal? Is $k y$?
