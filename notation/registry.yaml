@@ -8092,3 +8092,7 @@ symbols:
     meaning: a local ring A with maximal ideal m and residue field k
     concept: local-ring
     volume: A7
+  - latex: 'f'
+    meaning: the element E_21 of sl_2, with [h, f] = -2f and [e, f] = h
+    concept: special-linear-lie-algebra
+    volume: A9

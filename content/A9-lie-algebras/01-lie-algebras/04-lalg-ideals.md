@@ -2,8 +2,6 @@
 title: Subalgebras and ideals
 ---
 
-A Lie algebra has subalgebras, ideals and quotients, as a ring does.
-
 ## Subalgebras, ideals and quotients
 
 ::: definition def:lalg-subalgebra (Lie subalgebra)
@@ -79,9 +77,9 @@ In characteristic $2$, $h = \operatorname{diag}(1, -1)$ is the identity matrix. 
 ## The ideals of two small algebras
 
 ::: example ex:lalg-ideals-b2-gl2 (The ideals of $\mathfrak{b}_2$ and $\mathfrak{gl}_2$)
-In $\mathfrak{b}_2$ take the basis $a = E_{11}$, $n = E_{12}$, $d = E_{22}$, and put $z = a + d = I$. The brackets are $[a, n] = n$, $[d, n] = -n$ and $[a, d] = 0$. Let $I$ be an ideal, and $u = \alpha a + \beta n + \gamma d \in I$. Then $[a, u] = \beta n$ and $[n, u] = (\gamma - \alpha) n$ lie in $I$. So $n \in I$ unless $u \in kz$. Hence either $I \subseteq kz$, or $n \in I$, and then every subspace that contains $n$ is an ideal, since every bracket lies in $kn$. So the ideals of $\mathfrak{b}_2$ are $0$, $kz$, $kn$, every plane that contains $n$, and $\mathfrak{b}_2$.
+In $\mathfrak{b}_2$ take the basis $a = E_{11}$, $n = E_{12}$, $d = E_{22}$, and put $z = a + d = I$. The brackets are $[a, n] = n$, $[d, n] = -n$ and $[a, d] = 0$. Let $K$ be an ideal, and $u = \alpha a + \beta n + \gamma d \in K$. Then $[a, u] = \beta n$ and $[n, u] = (\gamma - \alpha) n$ lie in $K$. So $n \in K$ unless $u \in kz$. Hence either $K \subseteq kz$, or $n \in K$, and then every subspace that contains $n$ is an ideal, since every bracket lies in $kn$. So the ideals of $\mathfrak{b}_2$ are $0$, $kz$, $kn$, every plane that contains $n$, and $\mathfrak{b}_2$.
 
-Now let the characteristic of $k$ be other than $2$, and let $I$ be an ideal of $\mathfrak{gl}_2$. The intersection $I \cap \mathfrak{sl}_2$ is an ideal of $\mathfrak{sl}_2$, so by @thm:lalg-sl2-simple it is $\mathfrak{sl}_2$ or $0$. In the first case $I$ is $\mathfrak{sl}_2$ or $\mathfrak{gl}_2$. In the second, $[\mathfrak{gl}_2, I] \subseteq I \cap \mathfrak{sl}_2 = 0$, so $I \subseteq Z(\mathfrak{gl}_2) = kI$ by @prop:lalg-derived-gl. The ideals of $\mathfrak{gl}_2$ are $0$, $kI$, $\mathfrak{sl}_2$ and $\mathfrak{gl}_2$ (@fig:lalg-ideal-lattice).
+Now let the characteristic of $k$ be other than $2$, and let $K$ be an ideal of $\mathfrak{gl}_2$. The intersection $K \cap \mathfrak{sl}_2$ is an ideal of $\mathfrak{sl}_2$, so by @thm:lalg-sl2-simple it is $\mathfrak{sl}_2$ or $0$. In the first case $K$ is $\mathfrak{sl}_2$ or $\mathfrak{gl}_2$. In the second, $[\mathfrak{gl}_2, K] \subseteq K \cap \mathfrak{sl}_2 = 0$, so $K \subseteq Z(\mathfrak{gl}_2) = kI$ by @prop:lalg-derived-gl. The ideals of $\mathfrak{gl}_2$ are $0$, $kI$, $\mathfrak{sl}_2$ and $\mathfrak{gl}_2$ (@fig:lalg-ideal-lattice).
 :::
 
 ::: figure fig:lalg-ideal-lattice {fig=a9-lalg-ideal-lattice width=0.95}

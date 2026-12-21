@@ -45,7 +45,7 @@ Let $L$ be a vector space with basis $x_1, \dots, x_n$, and with a bilinear map 
 Put $J(x, y, z) = [x, [y, z]] + [y, [z, x]] + [z, [x, y]]$. It is trilinear, and $J(x, y, z) = J(y, z, x)$. In $J(x, x, z) = [x, [x, z]] + [x, [z, x]] + [z, [x, x]]$ the first two terms cancel and the third is $0$. By the cycle, $J$ vanishes whenever two letters are equal, so it changes sign when two letters are swapped. Write $x = \sum a_i x_i$, $y = \sum b_j x_j$ and $z = \sum c_k x_k$. Then $J(x, y, z) = \sum_{i, j, k} a_i b_j c_k J(x_i, x_j, x_k)$. Every term is $0$ or $\pm J(x_p, x_q, x_r)$ with $p < q < r$, which is $0$ by hypothesis. If $n \le 2$, there are no such triples.
 :::
 
-So dimension $3$ needs one test, and $\mathfrak{sl}_3$, of dimension $8$, needs $\binom{8}{3} = 56$. The program below tests all $8^3 = 512$ ordered triples, which checks the program as well.
+So dimension $3$ needs one test, and the $3 \times 3$ matrices of trace $0$, of dimension $8$, need $\binom{8}{3} = 56$. Section 1.3 names this algebra $\mathfrak{sl}_3$.
 
 ::: algorithm alg:lalg-structure-constants (The structure constants of a Lie algebra of matrices)
 Input: linearly independent $n \times n$ matrices $B_1, \dots, B_m$ with rational entries. Output: the structure constants $c_{ij}^{k}$ of their span $L$, or the answer that $L$ is not closed under the bracket.

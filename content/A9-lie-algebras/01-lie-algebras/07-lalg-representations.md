@@ -2,15 +2,13 @@
 title: Representations and modules
 ---
 
-A Lie algebra acts on vector spaces by linear maps, with its bracket turned into the commutator $xy - yx$ of operators.
-
 ## Representations
 
 ::: definition def:lalg-representation (Representation)
 A **representation of a Lie algebra** $L$ on a vector space $V$ is a homomorphism of Lie algebras $\rho : L \to \mathfrak{gl}(V)$.
 :::
 
-So $\rho([x, y]) = \rho(x)\rho(y) - \rho(y)\rho(x)$ for all $x, y \in L$. The inclusion of $\mathfrak{sl}_n$, $\mathfrak{so}_n$ or $\mathfrak{sp}_{2n}$ in $\mathfrak{gl}_n$ or $\mathfrak{gl}_{2n}$ is a representation, the natural representation. The zero map is the trivial representation.
+So $\rho([x, y]) = \rho(x)\rho(y) - \rho(y)\rho(x)$ for all $x, y \in L$. The inclusion of $\mathfrak{sl}_n$, $\mathfrak{so}_n$ or $\mathfrak{sp}_{2n}$ in $\mathfrak{gl}_n$ or $\mathfrak{gl}_{2n}$ is a representation, the natural representation. So is the identity map of $\mathfrak{gl}(V)$, on $V$. The zero map is the trivial representation.
 
 ::: proposition prop:lalg-adjoint (The adjoint representation)
 For every Lie algebra $L$, the map $\operatorname{ad} : L \to \mathfrak{gl}(L)$, $x \mapsto \operatorname{ad} x$, is a representation, the **adjoint representation**. Its kernel is the center $Z(L)$.
@@ -21,8 +19,6 @@ The map is linear. The form @eq:lalg-jacobi-leibniz of the Jacobi identity gives
 $$ (\operatorname{ad}[x, y])(z) = [x, [y, z]] - [y, [x, z]] = (\operatorname{ad} x \operatorname{ad} y - \operatorname{ad} y \operatorname{ad} x)(z) . $$
 So $\operatorname{ad}[x, y] = [\operatorname{ad} x, \operatorname{ad} y]$, and the kernel is $Z(L)$ by definition.
 :::
-
-So the Jacobi identity has two readings: each $\operatorname{ad} x$ is a derivation, and $\operatorname{ad}$ keeps brackets.
 
 ::: example ex:lalg-adjoint-sl2 (The adjoint representation of $\mathfrak{sl}_2$)
 In the basis $e, h, f$, by @eq:lalg-sl2-table, $\operatorname{ad} e$ sends $e, h, f$ to $0, -2e, h$, and $\operatorname{ad} f$ sends them to $-h, 2f, 0$. So
@@ -48,7 +44,7 @@ We also say $L$-module, and we write $xv$ for $x \cdot v$. A representation $\rh
 An **irreducible Lie module** over $L$ is a nonzero Lie module $V$ whose only submodules are $0$ and $V$.
 :::
 
-The submodules of the adjoint module are the subspaces $I$ with $[L, I] \subseteq I$, which are the ideals. So the adjoint module of a simple Lie algebra, such as $\mathfrak{sl}_2$ by @thm:lalg-sl2-simple, is irreducible. The natural module $k^2$ of $\mathfrak{sl}_2$ is irreducible over every field. For $v = (a, b) \ne 0$ in a submodule $W$, $ev = (b, 0)$ and $fv = (0, a)$ lie in $W$, so $W$ contains $\mathbf{e}_1$ or $\mathbf{e}_2$. Since $f\mathbf{e}_1 = \mathbf{e}_2$ and $e\mathbf{e}_2 = \mathbf{e}_1$, $W = k^2$. Chapter 2 finds all irreducible modules of $\mathfrak{sl}_2$ over $\mathbb{C}$, one for each dimension.
+The submodules of the adjoint module are the subspaces $I$ with $[L, I] \subseteq I$, which are the ideals. So the adjoint module of a simple Lie algebra, such as $\mathfrak{sl}_2$ by @thm:lalg-sl2-simple, is irreducible. The natural module $k^2$ of $\mathfrak{sl}_2$ is irreducible over every field. For $v = (a, b) \ne 0$ in a submodule $W$, $ev = (b, 0)$ and $fv = (0, a)$ lie in $W$, so $W$ contains $\mathbf{e}_1$ or $\mathbf{e}_2$. Since $f\mathbf{e}_1 = \mathbf{e}_2$ and $e\mathbf{e}_2 = \mathbf{e}_1$, $W = k^2$. Chapter 2 finds all irreducible modules of finite dimension of $\mathfrak{sl}_2$ over $\mathbb{C}$, one for each dimension.
 
 ## New modules from old
 
@@ -72,7 +68,7 @@ $$ x(y(v \otimes w)) = xyv \otimes w + yv \otimes xw + xv \otimes yw + v \otimes
 In $x(y(v \otimes w)) - y(x(v \otimes w))$ the two middle terms cancel, and what is left is $[x, y]v \otimes w + v \otimes [x, y]w = [x, y](v \otimes w)$. The pure tensors span $V \otimes W$, so the rule holds on all of it.
 :::
 
-The rules come from groups, which act by $g(v \otimes w) = gv \otimes gw$ and $(g\varphi)(v) = \varphi(g^{-1}v)$. Put $g = e^{tx}$ and take the derivative at $t = 0$. In the dual basis, $x$ acts on $(k^n)^*$ by the matrix $-x^{\mathsf T}$ (@exr:lalg-dual-module).
+For $V = k^n$, in the dual basis, $x$ acts on $(k^n)^*$ by the matrix $-x^{\mathsf T}$ (@exr:lalg-dual-module).
 
 Chapter 10 builds an associative algebra $U(L)$ whose left modules, in the sense of @def:lmod-left-module, are the Lie modules over $L$.
 

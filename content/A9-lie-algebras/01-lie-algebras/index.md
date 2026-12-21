@@ -2,13 +2,13 @@
 title: Lie algebras and examples
 ---
 
-Turn a cube by a small angle $t$ about the $x$ axis and then about the $y$ axis. Then do the two turns in the other order. The two results differ by a turn about the $z$ axis, through an angle close to $t^2$ (@fig:lalg-opening). So the failure of two small rotations to commute is a small rotation. What rules does this product obey?
+Turn a cube by a small angle $t$ about the $x$ axis and then about the $y$ axis. Then do the two turns in the other order. The two results differ by a turn about an axis near the $z$ axis, through an angle close to $t^2$ (@fig:lalg-opening). So the failure of two small rotations to commute is a small rotation. What rules does this product obey?
 
 ::: figure fig:lalg-opening {fig=a9-lalg-opening width=0.9}
 A cube turned by $t = 0.5$ about the $x$ axis and then the $y$ axis (left), and in the other order (middle). Seen together from above (right), they differ by a turn of $0.245$ about an axis near the $z$ axis, close to $t^2 = 0.25$.
 :::
 
-The answer is the Lie algebra: a vector space with a bilinear product $[x, y]$ with $[x, x] = 0$ that satisfies the Jacobi identity. The classical algebras $\mathfrak{gl}_n$, $\mathfrak{sl}_n$, $\mathfrak{so}_n$ and $\mathfrak{sp}_{2n}$ are the tangent vectors at the identity of the matrix groups $GL_n$, $SL_n$, $O_n$ and $Sp_{2n}$. The smallest simple algebra is $\mathfrak{sl}_2$, and the rest of the volume grows out of it.
+The answer is the Lie algebra: a vector space with a bilinear product $[x, y]$ with $[x, x] = 0$ that satisfies the Jacobi identity. The classical algebras $\mathfrak{gl}_n$, $\mathfrak{sl}_n$, $\mathfrak{so}_n$ and $\mathfrak{sp}_{2n}$ are the tangent vectors at the identity of the matrix groups $GL_n$, $SL_n$, $O_n$ and $Sp_{2n}$. The smallest simple algebra over $\mathbb{C}$ is $\mathfrak{sl}_2$, and the rest of the volume grows out of it.
 
 ## Goals
 

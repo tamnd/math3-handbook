@@ -12,11 +12,9 @@ We write $L \cong L'$ when an isomorphism exists. Inclusions of subalgebras and 
 
 The kernel of a homomorphism is an ideal, since $\varphi(y) = 0$ gives $\varphi([x, y]) = [\varphi(x), 0] = 0$. The image is a Lie subalgebra.
 
-For two Lie algebras $L_1$ and $L_2$, the product $L_1 \times L_2$ is the space of pairs with the bracket $[(x_1, x_2), (y_1, y_2)] = ([x_1, y_1], [x_2, y_2])$. The copies $L_1 \times 0$ and $0 \times L_2$ are ideals, and they commute with each other. Conversely, if $L = I \oplus J$ with ideals $I$ and $J$, then $[I, J] \subseteq I \cap J = 0$, so $L \cong I \times J$.
+For two Lie algebras $L$ and $M$, the product $L \times M$ is the space of pairs with the bracket $[(x, y), (x', y')] = ([x, x'], [y, y'])$. The copies $L \times 0$ and $0 \times M$ are ideals, and they commute with each other. Conversely, if $L = I \oplus J$ with ideals $I$ and $J$, then $[I, J] \subseteq I \cap J = 0$, so $L \cong I \times J$.
 
 ## The isomorphism theorems
-
-The isomorphism theorems of A2 carry over, since their linear bijections keep brackets.
 
 ::: theorem thm:lalg-isomorphism (Isomorphism theorems)
 Let $L$ be a Lie algebra.
@@ -59,7 +57,7 @@ $$ \begin{aligned} [h', e'] &= 2i(L_2 - iL_1) = 2(L_1 + iL_2) = 2e', \\ [h', f']
 So $e \mapsto e'$, $h \mapsto h'$, $f \mapsto f'$ keeps the table @eq:lalg-sl2-table and is an isomorphism $\mathfrak{sl}_2 \to \mathfrak{so}_3$.
 
 In $\mathfrak{so}_4$ put $P_1 = M_{23}$, $P_2 = M_{31}$, $P_3 = M_{12}$, the matrices $L_i$ in the upper left corner, and $Q_i = M_{i4}$. For $(i, j, k)$ a cyclic order of $(1, 2, 3)$, the rule @eq:lalg-so-rule gives
-$$ [P_i, P_j] = P_k, \qquad [P_i, Q_j] = Q_k, \qquad [Q_i, Q_j] = P_k, \qquad [P_i, Q_i] = 0 . $$
+$$ [P_i, P_j] = P_k, \qquad [P_i, Q_j] = [Q_i, P_j] = Q_k, \qquad [Q_i, Q_j] = P_k, \qquad [P_i, Q_i] = 0 . $$
 For example $[P_1, Q_2] = [M_{23}, M_{24}] = -[M_{32}, M_{24}] = -M_{43} = Q_3$, and $[Q_1, Q_2] = -[M_{14}, M_{42}] = -M_{21} = P_3$. Also $[P_1, Q_1] = [M_{23}, M_{14}] = 0$.
 
 Now put $X_i = \tfrac12 (P_i + Q_i)$ and $Y_i = \tfrac12 (P_i - Q_i)$. For $(i, j, k)$ cyclic,

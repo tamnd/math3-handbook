@@ -56,9 +56,7 @@ Let $L$ have the basis $x, y$ with $[x, y] = y$. Show that $\operatorname{Der} L
 :::
 
 ::: exercise exr:lalg-gl-split {level=2}
-Let the characteristic of $k$ not divide $n$.
-
-1. Show that the map $\mathfrak{gl}_n \to \mathfrak{sl}_n \times k$, $x \mapsto \left(x - \tfrac{1}{n}(\operatorname{tr} x) I, \ \operatorname{tr} x\right)$, is an isomorphism of Lie algebras, with $k$ abelian.
+1. Let the characteristic of $k$ not divide $n$. Show that the map $\mathfrak{gl}_n \to \mathfrak{sl}_n \times k$, $x \mapsto \left(x - \tfrac{1}{n}(\operatorname{tr} x) I, \ \operatorname{tr} x\right)$, is an isomorphism of Lie algebras, with $k$ abelian.
 2. Let $k$ have characteristic $2$. Use the derived algebras to show that $\mathfrak{gl}_2 \not\cong \mathfrak{sl}_2 \times k$.
 :::
 
@@ -92,7 +90,7 @@ Show that the real Lie algebras $\mathfrak{so}_3$ and $\mathfrak{sl}_2(\mathbb{R
 3. Use @prop:lalg-so3-cross to show that in $\mathfrak{so}_3$ no map $\operatorname{ad} x$ has a real eigenvalue other than $0$. Hint: $\mathbf{v} \times \mathbf{w}$ is orthogonal to $\mathbf{w}$.
 :::
 
-::: exercise exr:lalg-dim-three {level=4 source=lie1888}
+::: exercise exr:lalg-dim-three {level=4 source=erdmannwildon2006}
 Show that every Lie algebra $L$ of dimension $3$ over $\mathbb{C}$ is isomorphic to exactly one of the following.
 
 1. The abelian algebra.
@@ -123,6 +121,8 @@ In Mathlib the cross product of two vectors `u v : Fin 3 → R` is `u ⨯₃ v`.
 
 ```lean
 import Mathlib
+
+open Matrix
 
 example (u v w : Fin 3 → ℝ) :
     u ⨯₃ (v ⨯₃ w) + v ⨯₃ (w ⨯₃ u) + w ⨯₃ (u ⨯₃ v) = 0 := by

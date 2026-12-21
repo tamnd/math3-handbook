@@ -2,7 +2,7 @@
 title: "Link: Lie groups"
 ---
 
-Section 1.8 found the classical algebras as the tangent vectors of matrix groups, with curves and the matrix exponential. G4 does the same for every Lie group, with the tools of smooth manifolds. A reader who comes from G4 can read this volume as the algebra behind the Lie groups of G4. The later chapters do not depend on this section.
+Section 1.8 found the classical algebras as the tangent vectors of matrix groups, with curves and the matrix exponential. G4 does the same for every Lie group, with the tools of smooth manifolds. A reader who comes from G4 can read this volume as the algebra behind the Lie groups of G4.
 
 ## The Lie algebra of a Lie group {#sec:lalg-link-g4-groups link=G4}
 
@@ -24,4 +24,4 @@ Lie's third theorem says that every Lie algebra comes from a group. We state it 
 
 Every real Lie algebra $L$ of finite dimension is the Lie algebra of a connected Lie group $G$ with trivial fundamental group. Such a $G$ is unique up to isomorphism [@hall2015, Section 5.10].
 
-One proof uses Ado's theorem to embed $L$ in some $\mathfrak{gl}_n(\mathbb{R})$. Then @prop:lgp-subalgebra gives a connected subgroup of $GL_n(\mathbb{R})$ with the Lie algebra $L$, and one takes its universal cover. The groups $SU(2)$ and $SO(3)$ share the Lie algebra $\mathfrak{so}_3$, and $SU(2)$, the sphere $S^3$, is the one with trivial fundamental group. So the classification of Lie algebras in this volume is, through G4, a classification of these groups.
+One proof uses Ado's theorem to embed $L$ in some $\mathfrak{gl}_n(\mathbb{R})$. Then @prop:lgp-subalgebra gives a connected subgroup of $GL_n(\mathbb{R})$ with the Lie algebra $L$, and one takes its universal cover. The groups $SU(2)$ and $SO(3)$ share the Lie algebra $\mathfrak{so}_3$, and $SU(2)$, the sphere $S^3$, is the one with trivial fundamental group.

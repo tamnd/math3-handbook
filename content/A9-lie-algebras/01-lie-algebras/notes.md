@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Sophus Lie studied continuous groups of transformations from the 1870s on. He found that their infinitesimal transformations close up under a bracket. The three volumes he wrote with Friedrich Engel set out the theory, with the bracket and its rules and the low dimensional cases [@lie1888]. Wilhelm Killing took the algebra of the infinitesimal transformations as the object of study, without the groups. In four papers from 1888 to 1890 he studied the structure of these algebras and found the simple ones over $\mathbb{C}$ [@killing1888]. The words "Lie algebra" came in the 1930s; before that the objects were infinitesimal groups. Hawkins traces the subject from Lie and Killing to Cartan and Weyl [@hawkins2000], and Stillwell builds it from matrix groups [@stillwell2008].
+Sophus Lie studied continuous groups of transformations from the 1870s on. He found that their infinitesimal transformations close up under a bracket. He set out the theory in three volumes with Friedrich Engel, and the first appeared in 1888 [@lie1888]. Wilhelm Killing took the algebra of the infinitesimal transformations as the object of study, without the groups. In four papers from 1888 to 1890 he studied the structure of these algebras and found the simple ones over $\mathbb{C}$ [@killing1888]. The words "Lie algebra" came in the 1930s; before that the objects were infinitesimal groups. Hawkins traces the subject from Lie and Killing to Cartan and Weyl [@hawkins2000], and Stillwell builds it from matrix groups [@stillwell2008].
 
 ## Where it goes
 

@@ -45,14 +45,14 @@ For $x$ with rows $(a, b)$ and $(c, d)$, $J_1 x$ has rows $(c, d)$ and $(-a, -b)
 ::: example ex:lalg-block-shapes (Block shapes)
 Write a $2n \times 2n$ matrix in blocks as $x = \begin{bmatrix} A & B \\ C & D \end{bmatrix}$ with $n \times n$ blocks. Then $J_n x = \begin{bmatrix} C & D \\ -A & -B \end{bmatrix}$. This is symmetric exactly when $B^{\mathsf T} = B$, $C^{\mathsf T} = C$ and $D = -A^{\mathsf T}$. So
 $$ \mathfrak{sp}_{2n} = \left\{ \begin{bmatrix} A & B \\ C & -A^{\mathsf T} \end{bmatrix} : B^{\mathsf T} = B, \ C^{\mathsf T} = C \right\} . $$
-The count is $n^2 + n(n + 1) = n(2n + 1)$. For the symmetric form with matrix $S = \begin{bmatrix} 0 & I_n \\ I_n & 0 \end{bmatrix}$, the same computation gives $Sx = \begin{bmatrix} C & D \\ A & B \end{bmatrix}$. This is skew-symmetric exactly when $B$ and $C$ are skew-symmetric and $D = -A^{\mathsf T}$, which gives $n^2 + n(n - 1) = 2n(2n - 1)/2$ dimensions (@fig:lalg-classical-shapes).
+The count is $n^2 + n(n + 1) = n(2n + 1)$. For the symmetric form with matrix $S = \begin{bmatrix} 0 & I_n \\ I_n & 0 \end{bmatrix}$, the same computation gives $Sx = \begin{bmatrix} C & D \\ A & B \end{bmatrix}$. This is skew-symmetric exactly when $B$ and $C$ are skew-symmetric and $D = -A^{\mathsf T}$, which gives $n^2 + n(n - 1) = 2n(2n - 1)/2$ dimensions outside characteristic $2$ (@fig:lalg-classical-shapes).
 :::
 
 ::: figure fig:lalg-classical-shapes {fig=a9-lalg-classical-shapes width=0.95}
 The block shapes for $n = 3$: the orthogonal algebra of $S$ (left), with skew-symmetric corner blocks, and $\mathfrak{sp}_6$ (right), with symmetric corner blocks. Free entries are shaded, entries fixed by others are white, and forced zeros are marked $0$.
 :::
 
-If $S' = P^{\mathsf T} S P$, then $x \mapsto P^{-1} x P$ takes the algebra of $S$ onto that of $S'$ and keeps brackets. Over $\mathbb{C}$ every nondegenerate symmetric form has an orthonormal basis (@thm:form-orthogonal-basis), so the algebra of $S$ above is a copy of $\mathfrak{so}_{2n}(\mathbb{C})$.
+If $S' = P^{\mathsf T} S P$, then $x \mapsto P^{-1} x P$ takes the algebra of $S$ onto that of $S'$ and keeps brackets. Over $\mathbb{C}$ every nondegenerate symmetric form has an orthogonal basis (@thm:form-orthogonal-basis). Dividing each $v$ in it by a square root of its value on $(v, v)$ makes it orthonormal, so the algebra of $S$ above is a copy of $\mathfrak{so}_{2n}(\mathbb{C})$.
 
 ## Triangular matrices and the Heisenberg algebra
 
@@ -67,8 +67,6 @@ By @prop:lalg-jacobi-basis, one test is enough: $[x, [y, z]] + [y, [z, x]] + [z,
 ::: figure fig:lalg-heisenberg {fig=a9-lalg-heisenberg width=0.8}
 The Heisenberg algebra as $\mathfrak{n}_3$, with $x = E_{12}$, $y = E_{23}$ and $z = E_{13}$ above the diagonal. The arrows show the one nonzero bracket $[x, y] = z$.
 :::
-
-The name comes from quantum mechanics: in the Weyl algebra of A6, $\partial$, $X$ and $1$ span a Heisenberg algebra.
 
 ## Rotations and the cross product
 

@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:lalg-representations
 1. $\operatorname{ad} x$ sends $x \mapsto 0$ and $y \mapsto y$, so its matrix has the rows $(0, 0)$ and $(0, 1)$. $\operatorname{ad} y$ sends $x \mapsto -y$ and $y \mapsto 0$, so its matrix has the rows $(0, 0)$ and $(-1, 0)$.
 2. No. Every element acts by $0$, so every line is a submodule.
-3. The map is not linear in $x$, since $2x$ acts by $4$ times the action of $x$. The bracket rule fails as well. For the abelian algebra $L = k$ acting on $V = W = k$ by multiplication, $x$ acts on $V \otimes W$ by $x^2$, and $(x + y)^2 \ne x^2 + y^2$ in general.
+3. The map is not linear in $x$, since $2x$ acts by $4$ times the action of $x$. The bracket rule fails as well. Let $\mathfrak{sl}_2$ act on $V = W = k^2$ outside characteristic $2$. On $\mathbf{e}_2 \otimes \mathbf{e}_2$, applying $f$ and then $e$ gives $\mathbf{0}$, and applying $e$ and then $f$ gives $\mathbf{e}_2 \otimes \mathbf{e}_2$. So the difference is $-\mathbf{e}_2 \otimes \mathbf{e}_2$, while $h = [e, f]$ gives $(-\mathbf{e}_2) \otimes (-\mathbf{e}_2) = \mathbf{e}_2 \otimes \mathbf{e}_2$.
 :::
 
 ::: answer chk:lalg-matrix-groups
@@ -171,7 +171,7 @@ Suppose instead that $\lambda = 0$ for every $x$. Then every $\operatorname{ad} 
 1. From the series of @def:matrix-exponential, $(e^{tx})^{*} = e^{tx^{*}} = e^{-tx} = (e^{tx})^{-1}$. By @prop:lalg-det-exp, $\det e^{tx} = e^{t \operatorname{tr} x} = 1$. So $e^{tx} \in SU(2)$. The conditions are real linear, so $\mathfrak{su}_2$ is a real space. It is closed under the bracket: $[x, y]^{*} = [y^{*}, x^{*}] = [-y, -x] = -[x, y]$, and $\operatorname{tr}[x, y] = 0$. A matrix in $\mathfrak{su}_2$ has the rows $(ia, b + ic)$ and $(-b + ic, -ia)$ with $a, b, c$ real, so the dimension is $3$.
 2. $\sigma_1 \sigma_2 = i\sigma_3$ and $\sigma_2 \sigma_1 = -i\sigma_3$, so $[\sigma_1, \sigma_2] = 2i\sigma_3$. In the same way $[\sigma_2, \sigma_3] = 2i\sigma_1$ and $[\sigma_3, \sigma_1] = 2i\sigma_2$. Then $[u_1, u_2] = (-\tfrac{i}{2})^2 \cdot 2i\sigma_3 = -\tfrac{i}{2}\sigma_3 = u_3$, and the other two rules follow in the same way.
 3. $u_1$ has the rows $(0, -\tfrac{i}{2})$ and $(-\tfrac{i}{2}, 0)$. $u_2$ has the rows $(0, -\tfrac12)$ and $(\tfrac12, 0)$. $u_3 = \operatorname{diag}(-\tfrac{i}{2}, \tfrac{i}{2})$. These are the cases $c = -\tfrac12$, $b = -\tfrac12$ and $a = -\tfrac12$ of part 1, so they form a basis. The linear map with $u_k \mapsto L_k$ keeps the brackets $[L_1, L_2] = L_3$, $[L_2, L_3] = L_1$ and $[L_3, L_1] = L_2$, so it is an isomorphism onto $\mathfrak{so}_3$.
-4. $-I$ is unitary with $\det(-I) = 1$, and it commutes with everything. Let $g \in SO(3)$ be central. It commutes with $R_1 = \operatorname{diag}(1, -1, -1)$, so it maps the eigenspace $\mathbb{R} \mathbf{e}_1$ of $R_1$ into itself. With $\operatorname{diag}(-1, 1, -1)$ and $\operatorname{diag}(-1, -1, 1)$ the same holds for $\mathbf{e}_2$ and $\mathbf{e}_3$. So $g = \operatorname{diag}(d_1, d_2, d_3)$ with $d_i = \pm 1$. The matrix $P$ with $P\mathbf{e}_1 = \mathbf{e}_2$, $P\mathbf{e}_2 = \mathbf{e}_3$, $P\mathbf{e}_3 = \mathbf{e}_1$ lies in $SO(3)$. Then $gP\mathbf{e}_1 = d_2 \mathbf{e}_2$ and $Pg\mathbf{e}_1 = d_1 \mathbf{e}_2$, so $d_1 = d_2$, and in the same way $d_2 = d_3$. Since $\det(-I) = -1$ for $3 \times 3$ matrices, $g = I$. An isomorphism of groups maps the center onto the center, and the centers have $2$ and $1$ elements.
+4. $-I$ is unitary with $\det(-I) = 1$, and it commutes with everything. Let $g \in SO(3)$ be central. It commutes with $R_1 = \operatorname{diag}(1, -1, -1)$, so it maps the eigenspace $\mathbb{R} \mathbf{e}_1$ of $R_1$ into itself. With $\operatorname{diag}(-1, 1, -1)$ and $\operatorname{diag}(-1, -1, 1)$ the same holds for $\mathbf{e}_2$ and $\mathbf{e}_3$. So $g = \operatorname{diag}(d_1, d_2, d_3)$ with $d_i = \pm 1$. The matrix $P$ with $P\mathbf{e}_1 = \mathbf{e}_2$, $P\mathbf{e}_2 = \mathbf{e}_3$, $P\mathbf{e}_3 = \mathbf{e}_1$ lies in $SO(3)$. Then $gP\mathbf{e}_1 = d_2 \mathbf{e}_2$ and $Pg\mathbf{e}_1 = d_1 \mathbf{e}_2$, so $d_1 = d_2$, and in the same way $d_2 = d_3$. Since $\det(-I) = -1$ for $3 \times 3$ matrices, $g = I$. An isomorphism of groups maps the center onto the center, but the center of $SU(2)$ has at least the two elements $\pm I$, and that of $SO(3)$ has only one.
 :::
 
 ::: solution exr:lalg-sl3-compute
@@ -181,6 +181,8 @@ Of the $64$ ordered pairs, $42$ have a nonzero bracket. The others are the $8$ p
 ::: solution exr:lalg-cross-lean
 ```lean
 import Mathlib
+
+open Matrix
 
 example (u v w : Fin 3 → ℝ) :
     u ⨯₃ (v ⨯₃ w) + v ⨯₃ (w ⨯₃ u) + w ⨯₃ (u ⨯₃ v) = 0 := by

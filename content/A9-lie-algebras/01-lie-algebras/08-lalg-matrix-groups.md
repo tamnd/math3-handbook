@@ -23,7 +23,7 @@ By @thm:inv-triangularization over $\mathbb{C}$, $X = PTP^{-1}$ with $T$ upper t
 So $\det e^{tX} = e^{t \operatorname{tr} X}$, and the curves $e^{tX}$ with $X \in \mathfrak{sl}_n$ stay in $SL_n(\mathbb{R})$.
 
 ::: example ex:lalg-exp-sl2 (Curves in $SL_2$)
-For the basis of @eq:lalg-efh, $e^2 = 0$ gives $e^{te} = I + te$, the shear with rows $(1, t)$ and $(0, 1)$. The diagonal matrix $h$ gives $e^{th} = \operatorname{diag}(e^{t}, e^{-t})$. Both have determinant $1$. For a matrix with trace other than $0$, take $X$ with rows $(1, 1)$ and $(0, 2)$. Its eigenvalues are $1$ and $2$, and $e^{X}$ has rows $(e, e^2 - e)$ and $(0, e^2)$. Its determinant is $e^3 = e^{\operatorname{tr} X}$.
+For the basis of @eq:lalg-efh, $e^2 = 0$ gives $e^{te} = I + te$, the shear with rows $(1, t)$ and $(0, 1)$. The diagonal matrix $h$ gives $e^{th} = \operatorname{diag}(e^{t}, e^{-t})$. Both have determinant $1$. For a matrix with trace other than $0$, take $X$ with rows $(1, 1)$ and $(0, 2)$. Its eigenvalues are $1$ and $2$, and $e^{X}$ has rows $(e, e^2 - e)$ and $(0, e^2)$, where $e$ in the entries is Euler's number. Its determinant is $e^3 = e^{\operatorname{tr} X}$.
 :::
 
 ## Tangent vectors at the identity
@@ -34,15 +34,13 @@ Conversely, let $g(t)$ be a differentiable curve of matrices with $g(0) = I$, an
 2. If $g(t) \in Sp_{2n}(\mathbb{R})$ for all $t$, the derivative of $g(t)^{\mathsf T} J_n g(t) = J_n$ at $t = 0$ is $X^{\mathsf T} J_n + J_n X = 0$. So $X \in \mathfrak{sp}_{2n}$.
 3. If $g(t) \in SL_n(\mathbb{R})$ for all $t$, write $\det g(t)$ as the sum over permutations $\sigma$ of $\operatorname{sgn}(\sigma) \prod_i g_{i\sigma(i)}(t)$. For $\sigma \ne \mathrm{id}$ the product has two factors that vanish at $t = 0$, so its derivative there is $0$. The product of the diagonal entries has the derivative $\operatorname{tr} X$ at $0$. So $0 = (\det g)'(0) = \operatorname{tr} X$, and $X \in \mathfrak{sl}_n$.
 
-With the curves $e^{tX}$, the tangent vectors at $I$ of $O_n$, $SL_n(\mathbb{R})$ and $Sp_{2n}(\mathbb{R})$ are exactly $\mathfrak{so}_n$, $\mathfrak{sl}_n(\mathbb{R})$ and $\mathfrak{sp}_{2n}(\mathbb{R})$, and those of $GL_n(\mathbb{R})$ are all of $\mathfrak{gl}_n(\mathbb{R})$. $SO(3)$ has the tangent vectors $\mathfrak{so}_3$ of $O_3$ (@fig:lalg-tangent).
+With the curves $e^{tX}$, the tangent vectors at $I$ of $O_n$, $SL_n(\mathbb{R})$ and $Sp_{2n}(\mathbb{R})$ are exactly $\mathfrak{so}_n$, $\mathfrak{sl}_n(\mathbb{R})$ and $\mathfrak{sp}_{2n}(\mathbb{R})$, and those of $GL_n(\mathbb{R})$ are all of $\mathfrak{gl}_n(\mathbb{R})$. For $X \in \mathfrak{so}_3$, $\det e^{tX} = e^{t \operatorname{tr} X} = 1$, so $SO(3)$ has the same tangent vectors as $O_3$ (@fig:lalg-tangent).
 
 ::: figure fig:lalg-tangent {fig=a9-lalg-tangent width=0.8}
 The symmetric matrices of $SL_2(\mathbb{R})$ with rows $(1 + a, b)$ and $(b, 1 + d)$ form the surface $(1 + a)(1 + d) - b^2 = 1$. Its tangent plane at $I$, the origin, is $a + d = 0$. The curve $e^{th}$ lies on the surface and touches the line of $h$.
 :::
 
 ## The group commutator
-
-The group commutator shows why the tangent vectors are closed under the bracket.
 
 ::: proposition prop:lalg-group-commutator (The group commutator)
 Let $X$ and $Y$ be real $n \times n$ matrices, and put $C(t) = e^{tX} e^{tY} e^{-tX} e^{-tY}$. Then
@@ -56,7 +54,7 @@ $$ C_2 = \tfrac12 \sum_m A_m^2 + \sum_{m < m'} A_m A_{m'} = (X^2 + Y^2) + (XY - 
 Put $R(t) = \sum_{k \ge 3} t^{k - 3} C_k$. Its entries converge for all $t$, as those of $C(t)$ do, so they are continuous and bounded on $[-1, 1]$.
 :::
 
-So the four steps along $X$, $Y$, $-X$ and $-Y$ do not close up. The gap is $t^2 [X, Y]$ up to terms of order $t^3$ (@fig:lalg-group-commutator). If $X$ and $Y$ are tangent vectors of a group $G$ above, then $C(t) \in G$, and the curve $s \mapsto C(\sqrt{s})$ has the tangent vector $[X, Y]$ at $s = 0$. So the bracket of two tangent vectors is again a tangent vector.
+So the four steps along $X$, $Y$, $-X$ and $-Y$ do not close up. The gap is $t^2 [X, Y]$ up to terms of order $t^3$ (@fig:lalg-group-commutator). If $X$ and $Y$ are tangent vectors of a group $G$ above, then $C(t) \in G$, and the curve $s \mapsto C(\sqrt{s})$, $s \ge 0$, has the one-sided derivative $[X, Y]$ at $s = 0$. The computations above need only a one-sided derivative. So the bracket of two tangent vectors is again a tangent vector.
 
 ::: figure fig:lalg-group-commutator {fig=a9-lalg-group-commutator width=0.85}
 The point $\mathbf{e}_1$ moved by $e^{-tY}$, $e^{-tX}$, $e^{tY}$ and $e^{tX}$ in turn, for $X = L_1$, $Y = L_2$ and $t = 0.5$, seen from the positive $x$ axis. It ends at $C(t)\mathbf{e}_1 = (0.972, 0.226, 0.065)$, a gap of $0.237$, near the predicted $t^2 L_3 \mathbf{e}_1 = 0.25\,\mathbf{e}_2$.

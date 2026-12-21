@@ -2,14 +2,12 @@
 title: Products that are not associative
 ---
 
-The product of this volume is not associative. This section meets it in the cross product and in $XY - YX$.
-
 ## The cross product
 
 The cross product of @def:cross-product takes two vectors of $\mathbb{R}^3$ to a third. By @prop:cross-rules it is bilinear and anticommutative: $\mathbf{v} \times \mathbf{u} = -(\mathbf{u} \times \mathbf{v})$, and in particular $\mathbf{u} \times \mathbf{u} = \mathbf{0}$. On the standard basis it gives
 $$ \mathbf{e}_1 \times \mathbf{e}_2 = \mathbf{e}_3, \qquad \mathbf{e}_2 \times \mathbf{e}_3 = \mathbf{e}_1, \qquad \mathbf{e}_3 \times \mathbf{e}_1 = \mathbf{e}_2 . $$ {#eq:lalg-cross-basis}
 
-But $\mathbf{e}_1 \times (\mathbf{e}_1 \times \mathbf{e}_2) = -\mathbf{e}_2$, but $(\mathbf{e}_1 \times \mathbf{e}_1) \times \mathbf{e}_2 = \mathbf{0}$.
+But $\mathbf{e}_1 \times (\mathbf{e}_1 \times \mathbf{e}_2) = -\mathbf{e}_2$, while $(\mathbf{e}_1 \times \mathbf{e}_1) \times \mathbf{e}_2 = \mathbf{0}$. So the product is not associative.
 
 A weaker rule holds. A1 proves $\mathbf{u} \times (\mathbf{v} \times \mathbf{w}) = (\mathbf{u} \cdot \mathbf{w})\mathbf{v} - (\mathbf{u} \cdot \mathbf{v})\mathbf{w}$ in @exr:double-cross. Write it three times, with the letters moved in a cycle, and add. The six terms on the right cancel in pairs, since the dot product is symmetric. So
 $$ \mathbf{u} \times (\mathbf{v} \times \mathbf{w}) + \mathbf{v} \times (\mathbf{w} \times \mathbf{u}) + \mathbf{w} \times (\mathbf{u} \times \mathbf{v}) = \mathbf{0} . $$ {#eq:lalg-cross-jacobi}
@@ -30,11 +28,11 @@ On the plane of the second and third coordinates, $L_1$ acts as the matrix $J$ o
 
 Now compare the two orders of two small rotations. Multiply the series of $e^{tX}$ and $e^{tY}$ and keep the terms up to $t^2$:
 $$ e^{tX} e^{tY} = I + t(X + Y) + t^2 \left( \tfrac12 X^2 + XY + \tfrac12 Y^2 \right) + t^3 (\dots) . $$
-The product $e^{tY} e^{tX}$ has the same terms with $YX$ in the place of $XY$. So the difference is $t^2 [X, Y]$ plus terms of order $t^3$. For $X = L_1$ and $Y = L_2$ it is $t^2 L_3$, the first step of a rotation about the $z$ axis, as @fig:lalg-opening shows. Section 1.8 controls the terms of order $t^3$ (@prop:lalg-group-commutator).
+The product $e^{tY} e^{tX}$ has the same terms with $YX$ in the place of $XY$. So the difference is $t^2 [X, Y]$ plus terms of order $t^3$. For $X = L_1$ and $Y = L_2$ the first term is $t^2 L_3$, the first step of a rotation about the $z$ axis, as @fig:lalg-opening shows. Section 1.8 controls the terms of order $t^3$ (@prop:lalg-group-commutator).
 
 ## The question of this volume
 
-Three products have shown the same two rules. Section 1.2 takes them as axioms. Which spaces of matrices are closed under the bracket? Which of them cannot be cut into smaller ones, and how do the others break up? Chapter 9 answers over $\mathbb{C}$. It lists the simple Lie algebras of finite dimension, and the classical algebras fill four of its infinite families.
+Three products have shown the same two rules. Section 1.2 takes them as axioms. Which spaces of matrices are closed under the bracket? Which of them cannot be cut into smaller ones, and how do the others break up? Chapter 9 answers over $\mathbb{C}$. It lists the simple Lie algebras of finite dimension, and the classical algebras fill its four infinite families.
 
 ::: check chk:lalg-opening
 1. Compute $\mathbf{e}_2 \times (\mathbf{e}_2 \times \mathbf{e}_3)$ and $(\mathbf{e}_2 \times \mathbf{e}_2) \times \mathbf{e}_3$.
