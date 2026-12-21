@@ -1,0 +1,5 @@
+title: Newton's equations and the two-body problem
+budget: 30
+concepts: [inertial-frame, galilean-group, newtons-equations, linear-momentum, angular-momentum, kinetic-energy, total-energy, central-force, effective-potential, reduced-mass, two-body-problem, kepler-problem, kepler-laws, kepler-equation, runge-lenz-vector, bertrand-theorem]
+figures: [c8-nwtn-opening, c8-nwtn-galilean, c8-nwtn-pendulum-phase, c8-nwtn-period, c8-nwtn-areal, c8-nwtn-effective-potential, c8-nwtn-two-body, c8-nwtn-conics, c8-nwtn-runge-lenz, c8-nwtn-rosette]
+sources: [kepler1609, kepler1619, newton1687, galilei1914, bertrand1873, lenz1924, goldstein1975, arnold1989, josesaletan1998, landau1976, goldsteinpoolesafko2002]

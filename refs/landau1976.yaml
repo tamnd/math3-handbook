@@ -1,0 +1,11 @@
+key: landau1976
+type: book
+authors: [Lev D. Landau, Evgeny M. Lifshitz]
+title: Mechanics
+edition: 3
+publisher: Pergamon Press
+series: Course of Theoretical Physics 1
+year: 1976
+isbn: 0-08-021022-8
+open: false
+note: Translated from the Russian by J. B. Sykes and J. S. Bell. A short course that starts from the principle of least action. Sections 13 to 15 treat the reduced mass, the motion in a central field and the Kepler problem.
