@@ -1,20 +1,20 @@
 ---
 title: Bao đóng đại số và cơ sở siêu việt
 source: content/A5-galois-theory/11-algebraic-closure/index.md
-source_hash: "000efbd7"
+source_hash: "059a2870"
 translator: agent
 reviewed_by: ""
 ---
 
-Mọi đa thức trên $\mathbb{C}$ đều có một nghiệm trong $\mathbb{C}$. Chương này đòi hỏi cùng tính chất đó trên một trường $K$ bất kỳ. Nó dựng một trường $\overline{K}$ đại số trên $K$ mà trong đó mọi đa thức đều có nghiệm. Sau đó nó chỉ ra rằng $\overline{K}$ là duy nhất sai khác một đẳng cấu trên $K$. Với $\mathbb{Q}$, câu trả lời là trường $\overline{\mathbb{Q}}$ các số đại số, và với $\mathbb{F}_p$, nó là hợp của các trường hữu hạn $\mathbb{F}_{p^{n!}}$.
+Mọi đa thức trên $\mathbb{C}$ đều có một nghiệm trong $\mathbb{C}$. Với một trường $K$ bất kỳ, chương này dựng một trường $\overline{K}$ đại số trên $K$ mà trong đó mọi đa thức đều có nghiệm, và chỉ ra rằng nó là duy nhất sai khác một đẳng cấu trên $K$. Với $\mathbb{Q}$, đó là trường $\overline{\mathbb{Q}}$ các số đại số, và với $\mathbb{F}_p$, đó là hợp của các trường hữu hạn $\mathbb{F}_{p^{n!}}$.
 
-Trường $\overline{\mathbb{Q}}$ đếm được, còn $\mathbb{R}$ thì không. Vậy phần lớn các số thực không phải là số đại số. @fig:aclo-opening cho thấy các nghiệm thực của các đa thức nguyên có bậc không quá 3 với các hệ số có giá trị tuyệt đối không quá 2. Có 187 nghiệm như vậy. Số $\sum_k 10^{-k!} = 0.110001000\dots$ gần các phân số có mẫu nhỏ, gần hơn mức mà một số đại số bất kỳ có thể đạt. Năm 1844, Liouville dùng điều này để đưa ra những số đầu tiên được chứng minh là siêu việt.
+Trường $\overline{\mathbb{Q}}$ đếm được, còn $\mathbb{R}$ thì không. Vậy phần lớn các số thực không phải là số đại số. @fig:aclo-opening cho thấy 187 số đại số thực. Số $\sum_k 10^{-k!} = 0.110001000\dots$ gần các phân số có mẫu nhỏ hơn mức mà một số đại số bất kỳ có thể đạt, và năm 1844, Liouville dùng điều này để đưa ra những số đầu tiên được chứng minh là siêu việt.
 
 ::: figure fig:aclo-opening {fig=a5-aclo-opening width=0.95}
 187 nghiệm thực của các đa thức nguyên có bậc không quá 3 với mọi hệ số trong $\{-2, \dots, 2\}$. Tất cả nằm giữa $-3$ và $3$. Chiều cao của mỗi vạch là bậc của nghiệm trên $\mathbb{Q}$. Số của Liouville $\sum_k 10^{-k!}$, $e$ và $\pi$ được đánh dấu; cả ba số đều siêu việt.
 :::
 
-Nửa sau của chương đo xem một mở rộng cách xa tính đại số đến mức nào. Các phần tử $t_1, \dots, t_n$ độc lập đại số khi chúng không thỏa mãn phương trình đa thức nào, như các biến của $K(x_1, \dots, x_n)$. Một tập tối đại các phần tử như vậy là một cơ sở siêu việt, và mọi cơ sở siêu việt có cùng lực lượng, đó là bậc siêu việt. Các chứng minh đi theo đại số tuyến tính của A1, với “đại số trên” thay cho “nằm trong bao tuyến tính của”. Chương kết thúc bằng định lý Lüroth: mọi trường nằm thực sự giữa $K$ và $K(t)$ lại có dạng $K(u)$. Đường tròn $x^2 + y^2 = 1$ cho một ví dụ, với tham số $t = y/(1 + x)$.
+Nửa sau của chương đo xem một mở rộng cách xa tính đại số đến mức nào. Các phần tử $t_1, \dots, t_n$ độc lập đại số khi chúng không thỏa mãn phương trình đa thức nào. Một tập tối đại các phần tử như vậy là một cơ sở siêu việt, và mọi cơ sở siêu việt có cùng lực lượng, đó là bậc siêu việt. Các chứng minh đi theo đại số tuyến tính của A1, với “đại số trên” thay cho “nằm trong bao tuyến tính của”. Chương kết thúc bằng định lý Lüroth: mọi trường nằm thực sự giữa $K$ và $K(t)$ lại có dạng $K(u)$.
 
 ## Mục tiêu
 
