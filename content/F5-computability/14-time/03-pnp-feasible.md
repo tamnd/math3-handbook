@@ -27,7 +27,7 @@ Let $m$ be the length of the input.
 The proof is the diagonal argument of @thm:halt-halting with a clock (@fig:pnp-hierarchy). Hartmanis and Stearns refined it with machines that count their own steps: if $t_1(n)^2 / t_2(n) \to 0$ and $t_2$ is computable in time $O(t_2)$, then machines with several tapes decide more sets in time $O(t_2)$ than in time $O(t_1)$ [@hartmanis1965]. D14 proves this time hierarchy theorem.
 
 ::: figure fig:pnp-hierarchy {fig=f5-pnp-hierarchy width=1.0}
-The diagonal of the proof that $\mathrm{BH}_2 \notin \mathrm{P}$, in the picture of Chapter 6. Entry $(u, v)$ says whether the machine coded by $u$ halts on $v$ within $2^{|v|}$ steps. $N$ would flip the diagonal and contradict itself at its own code.
+The machine $N$ of the proof that $\mathrm{BH}_2 \notin \mathrm{P}$, drawn as @fig:halt-diagonal. $N$ loops when $D$ answers $1$ on $z(u)$ and halts when it answers $0$, so both answers are wrong at its own code.
 :::
 
 A set outside P need not look artificial. Presburger arithmetic is decidable (@thm:pa-presburger-complete), but every decision procedure for it is slow.

@@ -12,7 +12,7 @@ $$ t_M(n) = \max \{ t_M(w) : w \in \Sigma^*, \ |w| = n \} . $$
 
 The time complexity is a worst case. Succ of @prop:turm-binary-successor adds $1$ to a number in binary. It takes $2n + 2$ steps on a word of length $n$, and $2n + 3$ on $1^n$, so $t_{\mathrm{Succ}}(n) = 2n + 3$. The machine Pal of @prop:turm-palindromes takes $(n + 1)(n + 2)/2 + 1$ steps on each palindrome of length $n$ and fewer on other words, so this is $t_{\mathrm{Pal}}(n)$. `TestWorst` checks both for $n \le 10$.
 
-A number $x$ has length $x$ in unary and $\ell(x)$ in binary. So $x$ steps are linear in unary and exponential in binary, since $x \ge 2^{\ell(x) - 1}$. From now on numbers are in binary.
+A number $x$ has length $x$ in unary and $\ell(x)$ in binary. The multiplication program of @sec:rgm-computable takes about $7xy$ steps, quadratic in unary but exponential in binary, since $x \ge 2^{\ell(x) - 1}$. From now on numbers are in binary.
 
 ::: algorithm alg:pnp-steps (Counting steps)
 Input: a Turing machine $M$ and a length $n$.

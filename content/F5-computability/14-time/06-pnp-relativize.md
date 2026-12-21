@@ -2,7 +2,7 @@
 title: What diagonalization cannot do
 ---
 
-The diagonal argument separated the decidable sets from the c.e. sets, and P from $\mathrm{BH}_2$. Both proofs survive when every machine may query a fixed set, and that is why it cannot separate P from NP.
+The diagonal argument separated the decidable sets from the c.e. sets, and P from $\mathrm{BH}_2$. Both proofs survive when every machine may query a fixed set, so it cannot separate P from NP.
 
 An *oracle machine* is a Turing machine with a second tape, the query tape, and three more states $q_?$, $q_{\mathrm{yes}}$ and $q_{\mathrm{no}}$. A run has an oracle $A \subseteq \{ 0, 1 \}^*$. From $q_?$ the machine goes in one step to $q_{\mathrm{yes}}$ if the word on the query tape is in $A$, and to $q_{\mathrm{no}}$ if not. This is the oracle machine of @def:ahier-oracle with a query tape in place of $\mathrm{ask}$. $\mathrm{P}^A$ and $\mathrm{NP}^A$ are P and NP for oracle machines with the oracle $A$.
 

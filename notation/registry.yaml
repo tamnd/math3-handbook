@@ -2361,6 +2361,8 @@ symbols:
         meaning: the length of a nonzero element a of a principal ideal domain, the number of its irreducible factors with multiplicity
       - scope: C5/08-mixture-models
         meaning: the log-likelihood of a mixture for the data
+      - scope: F5/14-time
+        meaning: the binary length of a natural number x, with ell(0) = 0
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -3519,6 +3521,9 @@ symbols:
     meaning: the number t_r(n) of edges of the Turán graph T_r(n)
     concept: turan-graph
     volume: D3
+    local:
+      - scope: F5/14-time
+        meaning: the time complexity t_M(n) of a Turing machine M, its most steps on an input of length n
   - latex: '\operatorname{ER}_{.}'
     meaning: the polarity graph of the projective plane over the field with p elements
     concept: polarity-graph
@@ -6250,6 +6255,31 @@ symbols:
   - latex: 'y_{.}(.)'
     meaning: the Pell sequence y_n(a), with x_n(a) + y_n(a) sqrt(a^2 - 1) = (a + sqrt(a^2 - 1))^n
     concept: pell-sequence
+    volume: F5
+  # F5 Computability, Chapter 14
+  - latex: '\mathrm{TIME}(.)'
+    meaning: the class TIME(t) of the sets decided by a one-tape Turing machine in time O(t(n))
+    concept: time-complexity
+    volume: F5
+  - latex: '\mathrm{BH}'
+    meaning: the bounded halting problem, with the bound on the steps in unary
+    concept: bounded-halting-problem
+    volume: F5
+  - latex: '\mathrm{BH}_2'
+    meaning: the bounded halting problem, with the bound on the steps in binary
+    concept: bounded-halting-problem
+    volume: F5
+  - latex: '\mathrm{P}^{.}'
+    meaning: the sets decided in polynomial time by oracle machines with the oracle A, as P^A
+    concept: oracle-machine
+    volume: F5
+  - latex: '\mathrm{NP}^{.}'
+    meaning: the sets with a polynomial-time verifier that may query the oracle A, as NP^A
+    concept: oracle-machine
+    volume: F5
+  - latex: 'z_{., ., .}'
+    meaning: the variable z_{t, x, sigma} of the bounded tableau, true when cell x holds sigma after t steps
+    concept: cook-levin-theorem
     volume: F5
   # C4 Optimization, Chapter 2
   - latex: '\operatorname{epi} .'
