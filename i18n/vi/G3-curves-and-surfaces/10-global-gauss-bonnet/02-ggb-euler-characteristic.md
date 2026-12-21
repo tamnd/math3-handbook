@@ -1,12 +1,12 @@
 ---
 title: Đặc trưng Euler
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/02-ggb-euler-characteristic.md
-source_hash: "9edd725d"
+source_hash: "080f7870"
 translator: agent
 reviewed_by: ""
 ---
 
-Đếm các đỉnh, các cạnh và các mặt của một hình lập phương: $8$, $12$ và $6$. Khi đó $8 - 12 + 6 = 2$. Với tứ diện của @sec:ggb-triangulations ta được $4 - 6 + 4 = 2$, và với khối bát diện $6 - 12 + 8 = 2$. Với lưới trên mặt xuyến ta được $mn - 3mn + 2mn = 0$, và với mặt xuyến bảy đỉnh $7 - 21 + 14 = 0$. Số $V - E + F$ dường như không quan tâm ta cắt một mặt thế nào. Nó dường như chỉ quan tâm đến bản thân mặt.
+Đếm các đỉnh, các cạnh và các mặt của một hình lập phương: $8$, $12$ và $6$. Khi đó $8 - 12 + 6 = 2$. Với tứ diện và khối bát diện của @sec:ggb-triangulations ta cũng được $2$, và với cả hai phép tam giác phân của mặt xuyến ta được $0$. Số $V - E + F$ dường như không quan tâm ta cắt một mặt thế nào, mà chỉ quan tâm đến bản thân mặt.
 
 ## Định nghĩa
 
@@ -15,7 +15,7 @@ Cho $\mathcal{T}$ là một phép tam giác phân của một miền chính quy 
 $$ \chi(\mathcal{T}) = V - E + F . $$ {#eq:ggb-chi}
 :::
 
-Ta viết $\chi$ cho chữ cái Hy Lạp chi. Trong @sec:ggb-consequences ta chứng minh rằng mọi phép tam giác phân của $R$ có cùng đặc trưng Euler, và khi đó ta viết $\chi(R)$. Cho tới lúc đó, số này thuộc về phép tam giác phân. Sau đây là các giá trị ta biết cho tới giờ.
+Trong @sec:ggb-consequences ta chứng minh rằng mọi phép tam giác phân của $R$ có cùng đặc trưng Euler, và khi đó ta viết $\chi(R)$. Cho tới lúc đó, số này thuộc về phép tam giác phân. Sau đây là các giá trị ta biết cho tới giờ.
 
 ::: example ex:ggb-chi-values (Các giá trị đầu tiên)
 1. Mặt cầu: tứ diện, khối bát diện và khối hai mươi mặt của @sec:ggb-triangulations cho $4 - 6 + 4$, $6 - 12 + 8$ và $12 - 30 + 20$, đều bằng $2$.
@@ -28,7 +28,7 @@ Một phản ví dụ cho thấy phép đếm cần các điều kiện của @d
 
 ## Làm mịn
 
-Lý do đầu tiên khiến $V - E + F$ không thay đổi là các cách đơn giản nhất để cắt một phép tam giác phân mịn hơn không làm thay đổi nó. @fig:ggb-refinement cho thấy ba bước biến đổi.
+Các cách đơn giản nhất để cắt một phép tam giác phân mịn hơn không làm thay đổi $V - E + F$. @fig:ggb-refinement cho thấy ba bước biến đổi.
 
 ::: figure fig:ggb-refinement {fig=g3-ggb-refinement width=1.0}
 Ba bước biến đổi làm mịn một phép tam giác phân. Bên trái: một đỉnh mới bên trong một tam giác, nối với ba đỉnh của nó. Ở giữa: một đỉnh mới bên trong một cạnh giữa hai tam giác, nối với các đỉnh đối diện của chúng. Bên phải: một đỉnh mới bên trong một cạnh trên biên của $R$, nối với đỉnh đối diện. Dưới mỗi hình là các thay đổi của $V$, $E$ và $F$. Trong mỗi trường hợp, thay đổi của $V - E + F$ là $0$.
@@ -56,11 +56,11 @@ Khẳng định cuối suy ra bằng quy nạp theo số bước biến đổi.
 
 Định lý giả thiết rằng các cạnh mới có thể được chọn sao cho $\mathcal{T}'$ là một phép tam giác phân. Trong một bản đồ mà ở đó tam giác lồi, các đoạn thẳng làm được điều này.
 
-Định lý chưa cho thấy mọi phép tam giác phân của $R$ có cùng đặc trưng Euler. Để có điều đó, chỉ cần chứng tỏ rằng hai phép tam giác phân có một phép làm mịn chung, là một phép tam giác phân thứ ba nhận được từ mỗi phép bằng các bước biến đổi. Điều này đúng, nhưng chứng minh tinh tế, vì các cạnh của hai phép tam giác phân có thể cắt nhau vô hạn lần. Ta đi theo một con đường khác. Trong @sec:ggb-consequences, định lý Gauss-Bonnet cho ngay tính bất biến.
+Định lý chưa cho thấy mọi phép tam giác phân của $R$ có cùng đặc trưng Euler. Để có điều đó, chỉ cần chứng tỏ rằng hai phép tam giác phân có một phép làm mịn chung, là một phép tam giác phân thứ ba nhận được từ mỗi phép bằng các bước biến đổi. Điều này đúng, nhưng chứng minh tinh tế, vì các cạnh của chúng có thể cắt nhau vô hạn lần. Thay vào đó, trong @sec:ggb-consequences, định lý Gauss-Bonnet cho ngay tính bất biến.
 
 ## Công thức Euler cho khối đa diện lồi
 
-Một khối đa diện lồi là một tập bị chặn $P \subseteq \mathbb{R}^3$ là giao của hữu hạn nửa không gian đóng và có một điểm trong. Biên của nó được tạo từ các đa giác lồi, gọi là các mặt của nó, gặp nhau dọc theo các cạnh và tại các đỉnh. Euler phát biểu năm 1758 rằng $V - E + F = 2$ với mọi khối đa diện lồi [@euler1758]. Chứng minh đầu tiên đúng cho tất cả các khối đó là của Legendre [@legendre1794], và đó là một chứng minh bằng diện tích. Ta trình bày nó bằng ngôn ngữ của chương trước.
+Một khối đa diện lồi là một tập bị chặn $P \subseteq \mathbb{R}^3$ là giao của hữu hạn nửa không gian đóng và có một điểm trong. Biên của nó được tạo từ các đa giác lồi, gọi là các mặt của nó, gặp nhau dọc theo các cạnh và tại các đỉnh. Euler phát biểu năm 1758 rằng $V - E + F = 2$ với mọi khối đa diện lồi [@euler1758]. Chứng minh đầu tiên đúng cho tất cả các khối đó là của Legendre [@legendre1794], và đó là một chứng minh bằng diện tích.
 
 ::: theorem thm:ggb-euler-polyhedra (Công thức Euler cho khối đa diện lồi)
 Cho $P$ là một khối đa diện lồi với $V$ đỉnh, $E$ cạnh và $F$ mặt. Khi đó
@@ -77,8 +77,6 @@ $$ 4\pi = 2\pi V - \pi \sum_f n_f + 2\pi F = 2\pi V - 2\pi E + 2\pi F , $$
 và $V - E + F = 2$.
 :::
 
-Chứng minh không dùng phép tam giác phân nào của các mặt trong phép đếm: một mặt có $n_f$ cạnh được đếm một lần. Nếu ta cắt mỗi mặt thành các tam giác bằng các đường chéo, mỗi đường chéo thêm một cạnh và một mặt, và $V - E + F$ vẫn bằng $2$. Vậy phép chiếu xuyên tâm của khối đa diện đã cắt là một phép tam giác phân của $S^2$ với $\chi = 2$, như trong @ex:ggb-chi-values.
-
 ::: example ex:ggb-chi-worked (Một phép đếm cụ thể: khối lập phương cụt)
 Cắt mỗi góc của một hình lập phương bằng một mặt phẳng cắt ba cạnh tại góc đó ở một phần ba độ dài của chúng. Khối mới có $8$ tam giác, mỗi tam giác ở một góc cũ, và $6$ hình bát giác, mỗi hình trong một mặt cũ, nên $F = 14$. Mỗi tam giác có $3$ đỉnh, và mỗi đỉnh của khối mới nằm trên đúng một tam giác, nên $V = 8 \cdot 3 = 24$. Mỗi đỉnh nằm trên $3$ cạnh và mỗi cạnh có $2$ đầu mút, nên $E = 24 \cdot 3/2 = 36$. Khi đó $V - E + F = 24 - 36 + 14 = 2$, như @thm:ggb-euler-polyhedra khẳng định. Một phép đếm các cạnh theo các mặt kiểm tra điều này: các mặt có $8 \cdot 3 + 6 \cdot 8 = 72$ cạnh, và mỗi cạnh là cạnh của hai mặt.
 :::
@@ -86,10 +84,6 @@ Cắt mỗi góc của một hình lập phương bằng một mặt phẳng c�
 ::: pitfall pit:ggb-nonconvex
 Công thức $V - E + F = 2$ cần khối đa diện lồi, hoặc ít nhất có hình dạng của một mặt cầu. Một khung tranh làm từ bốn thanh dầm vuông có một lỗ. Cắt mặt của nó thành $16$ mặt lồi: bốn hình thang ở mặt trên, bốn ở mặt dưới và tám hình chữ nhật ở các mặt bên. Có $16$ đỉnh và $32$ cạnh. Khi đó $V - E + F = 16 - 32 + 16 = 0$, giá trị của mặt xuyến. Định lý Gauss-Bonnet giải thích điều này: chính độ cong toàn phần quyết định.
 :::
-
-## Mặt xuyến kép
-
-Các giá trị $2$ cho mặt cầu và $0$ cho mặt xuyến có một người bạn đồng hành thứ ba. @sec:ggb-genus dựng một mặt có hai lỗ, mặt xuyến kép, và tìm được $\chi = -2$ cho nó. Cùng phép đếm đó dùng được cho mặt của một khối có hai lỗ vuông, làm từ các hình lập phương đơn vị: chương trình của @sec:ggb-discrete đếm được $48$ đỉnh, $150$ cạnh và $100$ tam giác, và $48 - 150 + 100 = -2$. Mỗi lỗ mới làm $V - E + F$ giảm đi $2$.
 
 ::: check chk:ggb-euler-characteristic
 1. Một hình chóp có đáy vuông. Tìm $V$, $E$ và $F$, và kiểm tra @eq:ggb-euler-polyhedra.

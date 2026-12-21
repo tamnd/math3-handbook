@@ -1,7 +1,7 @@
 ---
 title: Nâng lũy đẳng
 source: content/A6-modules/12-jacobson-radical/06-jrad-idempotents.md
-source_hash: "83dd6851"
+source_hash: "1d456311"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ $72$ phần tử của $\mathbb{Z}/72$ trên một đường tròn, với lớp 
 3. kiểm tra rằng $a^2 = a$, và trả về $e = a$
 :::
 
-Hàm `Lift` của `examples/A6/radical` hoạt động trên mọi kiểu có các phép toán vành mà nó cần. Các phép thử chạy nó trong $\mathbb{Z}/72$, $\mathbb{Z}/100$ và các ma trận $2 \times 2$ trên $\mathbb{Z}/4$. Chúng cũng cho thấy hàm từ chối một $a$ với $a^2 - a \notin N$, một phép kiểm tra tính thuộc sai, chẳng hạn $N = \{0, 6\}$, vì bước đầu tiên rời khỏi lớp, và một cận $s$ quá nhỏ.
+Hàm `Lift` của `examples/A6/radical` hoạt động trên mọi kiểu có các phép toán vành mà nó cần. Các phép thử chạy nó trong $\mathbb{Z}/72$, $\mathbb{Z}/100$ và các ma trận $2 \times 2$ trên $\mathbb{Z}/4$.
 
 ```go file=examples/A6/radical/radical.go region=lift
 for range maxSteps {

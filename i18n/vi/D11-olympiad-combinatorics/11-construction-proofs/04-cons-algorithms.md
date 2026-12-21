@@ -1,12 +1,12 @@
 ---
 title: Thuật toán chứng minh sự tồn tại
 source: content/D11-olympiad-combinatorics/11-construction-proofs/04-cons-algorithms.md
-source_hash: "da55077e"
+source_hash: "1e3d6337"
 translator: agent
 reviewed_by: ""
 ---
 
-Để chứng tỏ một đối tượng tồn tại, ta có thể mô tả một thủ tục dựng nên nó và chứng minh rằng thủ tục đó hoạt động. Chứng minh có hai phần như mọi thuật toán. Mỗi bước phải được phép, và thủ tục phải kết thúc ở đối tượng ta muốn. Các số lớn không phải là trở ngại: thủ tục chỉ cần tồn tại, và không ai phải chạy nó.
+Để chứng tỏ một đối tượng tồn tại, ta có thể mô tả một thủ tục dựng nên nó và chứng minh rằng thủ tục đó hoạt động. Chứng minh có hai phần như mọi thuật toán. Mỗi bước phải được phép, và thủ tục phải kết thúc ở đối tượng ta muốn.
 
 ## Sáu hộp đồng xu
 
@@ -62,7 +62,7 @@ Bây giờ ta so sánh $A$ với $P_{16}$. Vì $2010 < 2^{11}$, ta được $A <
 Số $A$ chia hết cho 4, vì 2010 chẵn và số mũ ít nhất là 2. Một thao tác loại 2 trên $B_4$ lấy một đồng xu khỏi $B_4$ và đổi chỗ hai hộp rỗng $B_5$ và $B_6$. Dùng $P_{16} - A/4$ thao tác như vậy để đạt $(0, 0, 0, A/4, 0, 0)$. Sau đó $A/4$ thao tác loại 1 trên $B_4$ cho $(0, 0, 0, 0, A/2, 0)$, và $A/2$ thao tác loại 1 trên $B_5$ cho $(0, 0, 0, 0, 0, A)$.
 :::
 
-Chứng minh là một thuật toán gồm hai phần. Các bổ đề tạo ra nhiều đồng xu hơn ta cần, và phần cuối hạ xuống đúng con số đó. Các đồng xu của hộp đầu tiên điều khiển các vòng của một bổ đề, giống như bộ đếm của một vòng lặp. @exr:cons-boxes-finite chứng tỏ rằng mọi dãy thao tác đều phải dừng, nên các số lớn đến từ thứ tự của các thao tác chứ không phải từ một quá trình chạy mãi.
+Các đồng xu của hộp đầu tiên điều khiển các vòng của một bổ đề, giống như bộ đếm của một vòng lặp. @exr:cons-boxes-finite chứng tỏ rằng mọi dãy thao tác đều phải dừng, nên các số lớn đến từ thứ tự của các thao tác chứ không phải từ một quá trình chạy mãi.
 
 ## Những lá bài của nhà ảo thuật
 
@@ -97,8 +97,6 @@ Trường hợp 1: có một chỗ chuyển $n, n + 1$ mà hộp thứ ba của 
 
 Trường hợp 2: với mọi chỗ chuyển, hộp thứ ba không chứa lá bài nào từ 2 đến 99. Giả sử có hai lá bài từ 2 đến 99 nằm ở hai hộp khác nhau. Khi đó có một chỗ chuyển $t, t + 1$ với $2 \le t < t + 1 \le 99$, chẳng hạn từ $X$ sang $Y$, và hộp thứ ba $Z$ là tập con của $\{1, 100\}$. Nếu 1 thuộc $Z$, các lá bài 1 và 2 tạo thành một chỗ chuyển, và hộp thứ ba của nó chứa $t$ hoặc $t + 1$, một lá bài từ 2 đến 99. Nếu 100 thuộc $Z$, các lá bài 99 và 100 tạo thành một chỗ chuyển với cùng vấn đề. Cả hai đều mâu thuẫn với Trường hợp 2. Vậy các lá bài từ 2 đến 99 nằm trong cùng một hộp. Hai hộp còn lại không rỗng và chỉ dùng các lá bài 1 và 100, nên một hộp chứa 1 và hộp kia chứa 100. Đây là một trong sáu cách đặt của họ thứ hai.
 :::
-
-Script vẽ hình cũng đếm các cách đặt tốt của các lá bài từ 1 đến $n$ bằng cách thử tất cả, và tìm được 12 với mỗi $n$ từ 4 đến 10. Với $n = 3$ hai họ trùng nhau và có 6 cách.
 
 ::: check chk:cons-algorithms
 1. Chỉ với các thao tác loại 1, vì sao $B_6$ không bao giờ chứa quá 63 đồng xu?

@@ -1,12 +1,12 @@
 ---
 title: Dãy suy diễn cổ điển
 source: content/F7-type-theory/04-cut-elimination/07-cutel-lk.md
-source_hash: "6961dbe5"
+source_hash: "b83d1611"
 translator: agent
 reviewed_by: ""
 ---
 
-Gentzen đưa ra hai phép tính trong [@gentzen1935]: LJ cho logic trực giác và LK cho logic cổ điển. Sự khác biệt là nhỏ. Trong LK, một dãy suy diễn cũng có một đa tập các công thức ở bên phải, và các quy tắc là các quy tắc của LJ với vế phải tự do. Mục này đưa ra LK theo dạng của Kleene, được gọi là G3cp trong [@troelstra2000], chỉ ra rằng một phép tìm kiếm trong nó quyết định được chân lý cổ điển, và từ đó rút ra một chứng minh ngắn của khử cắt cho LK.
+Gentzen đưa ra hai phép tính trong [@gentzen1935]: LJ cho logic trực giác và LK cho logic cổ điển. Trong LK, một dãy suy diễn cũng có một đa tập các công thức ở bên phải, và các quy tắc là các quy tắc của LJ với vế phải tự do. Mục này đưa ra LK theo dạng của Kleene, được gọi là G3cp trong [@troelstra2000], chỉ ra rằng một phép tìm kiếm trong nó quyết định được chân lý cổ điển, và từ đó rút ra một chứng minh ngắn của khử cắt cho LK.
 
 ## Phép tính LK
 

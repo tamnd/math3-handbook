@@ -1,12 +1,12 @@
 ---
 title: Biến cố khả hoán và luật Hewitt-Savage
 source: content/P3-probability-theory/03-independence-zero-one/06-indep-hewitt-savage.md
-source_hash: "5dd10c25"
+source_hash: "b8ec23dc"
 translator: agent
 reviewed_by: ""
 ---
 
-Luật Kolmogorov bao quát các biến cố không nhìn thấy các số hạng đầu của một dãy. Có những biến cố nhìn thấy mọi số hạng mà vẫn có xác suất $0$ hoặc $1$. Bước ngẫu nhiên $S_n = X_1 + \cdots + X_n$ là ví dụ chính: việc nó quay lại $0$ vô hạn lần hay không phụ thuộc vào từng bước, nhưng không phụ thuộc vào thứ tự của các bước đầu.
+Có những biến cố không phải biến cố đuôi mà vẫn có xác suất $0$ hoặc $1$. Việc bước ngẫu nhiên $S_n = X_1 + \cdots + X_n$ quay lại $0$ vô hạn lần hay không phụ thuộc vào từng bước, nhưng không phụ thuộc vào thứ tự của các bước đầu.
 
 ::: example ex:indep-walk-returns (Các lần quay lại của một bước ngẫu nhiên)
 Cho các bước $X_n$ độc lập, bằng $+1$ với xác suất $p$ và bằng $-1$ với xác suất $1 - p$. Chương trình chạy $10000$ bước ngẫu nhiên, mỗi bước ngẫu nhiên gồm $10^4$ bước, và ghi lại xem mỗi bước ngẫu nhiên có quay lại $0$ tại một thời điểm nào đó không, và có quay lại tại một thời điểm nào đó từ bước $1000$ trở đi không.
@@ -68,11 +68,9 @@ Các tập đối xứng lập thành một σ-đại số, vì các điều ki�
 2. $\{\limsup_n S_n > 0\}$, và biến $\limsup_n S_n$;
 3. $\{S_n \in C \text{ với vô hạn } n\}$ với một tập Borel bị chặn $C$ như $[-1, 1]$.
 
-Trong mỗi trường hợp, một hoán vị của $k$ vị trí đầu tiên không làm thay đổi $S_n$ với $n \ge k$.
-
 ## Luật 0-1 Hewitt-Savage
 
-Chứng minh xấp xỉ một biến cố khả hoán bằng một biến cố của $n$ bước đầu tiên. Bổ đề sau đây nói rằng mỗi biến cố của $\sigma(X_1, X_2, \ldots)$ đều có những xấp xỉ như vậy.
+Chứng minh xấp xỉ một biến cố khả hoán bằng một biến cố của $n$ bước đầu tiên.
 
 ::: lemma lem:indep-approximation (Xấp xỉ bằng một phần hữu hạn)
 Cho $\mathcal{F}_1 \subseteq \mathcal{F}_2 \subseteq \cdots$ là các σ-đại số, và cho $A \in \sigma\big(\bigcup_n \mathcal{F}_n\big)$. Với mỗi $\varepsilon > 0$ có $n$ và $A_n \in \mathcal{F}_n$ với $\mathbb{P}(A \mathbin{\triangle} A_n) < \varepsilon$.

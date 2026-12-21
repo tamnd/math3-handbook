@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.12pt" height="154.24pt" viewBox="0 0 299.12 154.24">
 <!-- figure c3-cgm-chebyshev-scaled from figs/C3/c3-cgm-chebyshev-scaled.py, function scaled; fig:cgm-chebyshev-scaled -->
-<metadata id="m3-figure">{"name": "c3-cgm-chebyshev-scaled", "source": "figs/C3/c3-cgm-chebyshev-scaled.py", "function": "scaled", "labels": ["fig:cgm-chebyshev-scaled"], "sha256": "3375bbe48cf541895c8311e6a6f94d23b62bc218f855bf9e484ebc7233ee8d86", "alt": "Two polynomial curves on x from 0 to 10, both starting at the value 1 at x = 0 and falling steeply to x = 1. On the interval from 1 to 10 the degree 3 curve swings between about 0.27 and -0.27, touching each level twice. The degree 6 curve swings between about 0.04 and -0.04 seven times."}</metadata>
+<metadata id="m3-figure">{"name": "c3-cgm-chebyshev-scaled", "source": "figs/C3/c3-cgm-chebyshev-scaled.py", "function": "scaled", "labels": ["fig:cgm-chebyshev-scaled"], "sha256": "aea527b685c787d2a17bd13ce27db10ca159e1b56f8f8244e016c2f81fc28d84", "alt": "Two polynomial curves on x from 0 to 10, both starting at the value 1 at x = 0 and falling steeply to x = 1. On the interval from 1 to 10 the degree 3 curve swings between about 0.27 and -0.27, touching each level twice. The degree 6 curve swings between about 0.04 and -0.04 seven times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -83,6 +83,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="49.452" y="128.736"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 104.3 122.43 L 99.62 122.43 C 99.07 122.43 98.62 122.87 98.62 123.42 L 98.62 129.33 C 98.62 129.88 99.07 130.32 99.62 130.32 L 104.3 130.32 C 104.84 130.32 105.29 129.88 105.29 129.33 L 105.29 123.42 C 105.29 122.87 104.84 122.43 104.3 122.43 Z M 104.3 122.43 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="100.114" y="128.752"/>
 </g>

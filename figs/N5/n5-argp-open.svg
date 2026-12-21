@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.64pt" height="158.89pt" viewBox="0 0 350.64 158.89">
 <!-- figure n5-argp-open from figs/N5/n5-argp-open.py, function open_map; fig:argp-open -->
-<metadata id="m3-figure">{"name": "n5-argp-open", "source": "figs/N5/n5-argp-open.py", "function": "open_map", "labels": ["fig:argp-open"], "sha256": "5c6528bff362bb61983c44571ca69fa65e5be540c12bf17e486a5b059a3f20fc", "alt": "Two panels. On the left, the unit disc with a point a in the first quadrant and a small disc around it. On the right, a heart shaped closed curve, the image of the unit circle, and inside it a small closed curve around the point f of a, with a shaded disc about f of a that fits inside the small curve."}</metadata>
+<metadata id="m3-figure">{"name": "n5-argp-open", "source": "figs/N5/n5-argp-open.py", "function": "open_map", "labels": ["fig:argp-open"], "sha256": "f8bff1a44df719b664d892286505b634f2274d5f271592c73a335a123e650e9a", "alt": "Two panels. On the left, the unit disc with a point a in the first quadrant and a small disc around it. On the right, a heart shaped closed curve, the image of the unit circle, and inside it a small closed curve around the point f of a, with a shaded disc about f of a that fits inside the small curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -230,6 +230,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="242.621" y="84.182"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 266.32 61.38 L 253.1 61.38 C 252.55 61.38 252.11 61.82 252.11 62.38 L 252.11 70.11 C 252.11 70.66 252.55 71.11 253.1 71.11 L 266.32 71.11 C 266.87 71.11 267.32 70.66 267.32 70.11 L 267.32 62.38 C 267.32 61.82 266.87 61.38 266.32 61.38 Z M 266.32 61.38 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="253.597" y="67.959"/>
 </g>

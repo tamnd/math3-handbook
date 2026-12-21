@@ -60,5 +60,5 @@ def open_map(a, b):
     b.region([(FA.real + DELTA * math.cos(t), FA.imag + DELTA * math.sin(t))
               for t in [2 * math.pi * k / 100 for k in range(100)]], color="accent", k=0.6)
     b.point((FA.real, FA.imag), color="ink", r=1.5)
-    b.label((FA.real, FA.imag), "f(a)", pos="below", size="scriptsize", gap=1.2)
+    b.label((FA.real, FA.imag), "f(a)", pos="below", size="scriptsize", gap=1.2, halo=True)
     b.caption = "The disc $D(f(a), \\delta)$ inside $f(D(a, 0.25))$"

@@ -1,12 +1,12 @@
 ---
 title: Phép thế
 source: content/F7-type-theory/01-untyped-lambda/03-ulc-substitution.md
-source_hash: "d71a4b92"
+source_hash: "49d4963c"
 translator: agent
 reviewed_by: ""
 ---
 
-Quy tắc β đặt đối số của một hàm vào chỗ biến ràng buộc của nó. Mục này định nghĩa phép toán đó, phép thế, cho mọi hạng thức. Khó khăn là khó khăn mà F2 đã gặp với các công thức: một biến tự do của đối số có thể rơi vào dưới một $\lambda$ và bị nó ràng buộc. Ở đây cách khắc phục là đổi tên $\lambda$ trước.
+Quy tắc β đặt đối số của một hàm vào chỗ biến ràng buộc của nó. Mục này định nghĩa phép toán đó, phép thế, cho mọi hạng thức.
 
 ## Bắt biến
 
@@ -84,7 +84,7 @@ func SubstNamed(m *Named, x string, n *Named, log *[]string) *Named {
 
 ## Bổ đề thế
 
-Hai phép thế làm lần lượt có thể đổi chỗ cho nhau, nếu phép thế thứ hai được đẩy vào trong phép thế thứ nhất. Bổ đề này chỉ nói về cú pháp, khác với bổ đề thế của F2, bổ đề nói về giá trị của các công thức. Các chứng minh tính hợp lưu dưới đây dựa trên nó.
+Hai phép thế làm lần lượt có thể đổi chỗ cho nhau, nếu phép thế thứ hai được đẩy vào trong phép thế thứ nhất. Các chứng minh tính hợp lưu dưới đây dựa trên bổ đề này.
 
 ::: theorem thm:ulc-substitution-lemma (Bổ đề thế)
 Cho $x \neq y$ là các biến với $x \notin \operatorname{FV}(L)$. Khi đó với mọi hạng thức $M$ và $N$,

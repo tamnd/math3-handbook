@@ -1,7 +1,7 @@
 ---
 title: Căn Jacobson
 source: content/A6-modules/12-jacobson-radical/01-jrad-radical.md
-source_hash: "7f4e5383"
+source_hash: "79cba4ea"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Cùng công thức đó với hai chữ $x$ và $r$ đổi chỗ cho nhau cho ch
 Điều kiện 2 cho $J(R) = \bigcap_S \operatorname{Ann}(S)$, một giao của các iđêan hai phía. Điều kiện 5 không nhắc đến iđêan trái. Áp dụng 1 ⇔ 4 cho vành đối $R^{\mathrm{op}}$ (@def:lmod-opposite-ring), có các iđêan trái là các iđêan phải của $R$. Nó nói rằng $x$ nằm trong mỗi iđêan phải tối đại đúng khi 5 đúng.
 :::
 
-Căn là tập các phần tử tác động như $0$ trên mọi môđun đơn. Trong $\mathbb{Z}/72$, các môđun đơn là $\mathbb{Z}/2$ và $\mathbb{Z}/3$, và $x$ linh hóa cả hai đúng khi $6 \mid x$. Điều kiện 4 cho một phép kiểm tra không cần danh sách các iđêan tối đại. Trong $\mathbb{Z}$, phần tử $x = 2$ không qua được phép kiểm tra đó, vì $1 - 2 \cdot 2 = -3$ không khả nghịch. Thực ra $J(\mathbb{Z}) = 0$, vì $\bigcap_p p\mathbb{Z} = 0$.
+Trong $\mathbb{Z}/72$, các môđun đơn là $\mathbb{Z}/2$ và $\mathbb{Z}/3$, và $x$ linh hóa cả hai đúng khi $6 \mid x$. Điều kiện 4 cho một phép kiểm tra không cần danh sách các iđêan tối đại. Trong $\mathbb{Z}$, phần tử $x = 2$ không qua được phép kiểm tra đó, vì $1 - 2 \cdot 2 = -3$ không khả nghịch.
 
 ## Phần tử khả nghịch và phần tử lũy linh
 
@@ -70,8 +70,6 @@ Cho $R$ là một vành.
 :::
 
 Trong $\mathbb{Z}/72$, nghịch đảo của $1 + 6$ là $1 - 6 + 36 = 31$, vì $6^3 = 0$. Kiểm tra: $7 \cdot 31 = 217 = 3 \cdot 72 + 1$.
-
-Căn của một thương là ảnh của căn, khi iđêan đủ nhỏ.
 
 ::: proposition prop:jrad-quotient (Căn của một thương)
 Cho $f : R \to R'$ là một đồng cấu vành toàn ánh. Khi đó $f(J(R)) \subseteq J(R')$. Nếu $I$ là một iđêan hai phía với $I \subseteq J(R)$, thì $J(R/I) = J(R)/I$. Nói riêng $J(R/J(R)) = 0$.

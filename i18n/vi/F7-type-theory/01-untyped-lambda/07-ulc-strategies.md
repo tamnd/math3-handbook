@@ -1,12 +1,12 @@
 ---
 title: Các chiến lược
 source: content/F7-type-theory/01-untyped-lambda/07-ulc-strategies.md
-source_hash: "804cd3d9"
+source_hash: "1a33157f"
 translator: agent
 reviewed_by: ""
 ---
 
-Một hạng thức có thể có nhiều redex. Một chiến lược chọn redex cho bước tiếp theo. Theo @thm:ulc-church-rosser, hai chiến lược đạt tới một dạng chuẩn tắc thì đạt tới cùng một dạng chuẩn tắc, nhưng một chiến lược có thể đạt tới nó trong khi một chiến lược khác chạy mãi mãi. Mục này so sánh hai chiến lược chính, và phát biểu định lý nói rằng một trong hai chiến lược luôn tìm ra dạng chuẩn tắc khi có một dạng chuẩn tắc.
+Một chiến lược chọn redex cho bước tiếp theo. Theo @thm:ulc-church-rosser, hai chiến lược đạt tới một dạng chuẩn tắc thì đạt tới cùng một dạng chuẩn tắc, nhưng một chiến lược có thể đạt tới nó trong khi một chiến lược khác chạy mãi mãi. Mục này so sánh hai chiến lược chính.
 
 ## Thứ tự chuẩn tắc và thứ tự áp dụng
 
@@ -77,7 +77,7 @@ Thứ tự áp dụng thất bại trên $(\lambda x.y)\,\Omega$ vì nó rút g�
 Nếu $M$ có một dạng chuẩn tắc $N$, thì phép rút gọn của $M$ theo thứ tự chuẩn tắc là hữu hạn và kết thúc tại $N$.
 :::
 
-Ta không chứng minh định lý này ở đây. Chứng minh thông thường đi qua định lý tiêu chuẩn hóa của Curry [@curry1958]: nếu $M \twoheadrightarrow_\beta N$, thì có một phép rút gọn từ $M$ tới $N$ làm việc từ trái sang phải: sau mỗi bước, không bước nào về sau co một bản sao của một redex nằm bên trái redex của bước đó. Takahashi đưa ra một chứng minh ngắn của cả hai định lý bằng phép rút gọn song song [@takahashi1995], và Barendregt đưa ra các chứng minh cổ điển [@barendregt1984, Chapters 11 and 13]. Theo @prop:ulc-unique-normal-form, điểm cuối của phép rút gọn là dạng chuẩn tắc $N$ của $M$; định lý thêm vào rằng thứ tự chuẩn tắc đạt tới nó.
+Ta không chứng minh định lý này ở đây. Chứng minh thông thường đi qua định lý tiêu chuẩn hóa của Curry [@curry1958]: nếu $M \twoheadrightarrow_\beta N$, thì có một phép rút gọn từ $M$ tới $N$ làm việc từ trái sang phải: sau mỗi bước, không bước nào về sau co một bản sao của một redex nằm bên trái redex của bước đó. Takahashi đưa ra một chứng minh ngắn của cả hai định lý bằng phép rút gọn song song [@takahashi1995], và Barendregt đưa ra các chứng minh cổ điển [@barendregt1984, Chapters 11 and 13].
 
 ## Hai mươi hạng thức
 
@@ -110,7 +110,7 @@ Ba quy luật hiện ra trong bảng. Ở chỗ cả hai chiến lược đều 
 
 ## Chiến lược trong các ngôn ngữ lập trình
 
-Một ngôn ngữ lập trình cố định một chiến lược, và nó không rút gọn bên dưới một $\lambda$: một hàm là một giá trị, và thân của nó chỉ chạy khi hàm được gọi. Gọi theo giá trị rút gọn đối số về một giá trị trước khi gọi, giống thứ tự áp dụng; phần lớn các ngôn ngữ làm việc theo cách này, và mã mà Lean biên dịch cũng vậy. Gọi theo tên truyền đối số chưa được rút gọn, giống thứ tự chuẩn tắc. Haskell dùng gọi theo nhu cầu, tức là gọi theo tên nhưng các bản sao của một đối số dùng chung một phép rút gọn, để đối số được rút gọn nhiều nhất một lần.
+Một ngôn ngữ lập trình cố định một chiến lược, và nó không rút gọn bên dưới một $\lambda$: một hàm là một giá trị, và thân của nó chỉ chạy khi hàm được gọi. Gọi theo giá trị rút gọn đối số về một giá trị trước khi gọi, giống thứ tự áp dụng; phần lớn các ngôn ngữ làm việc theo cách này, và mã mà Lean biên dịch cũng vậy. Gọi theo tên truyền đối số chưa được rút gọn, giống thứ tự chuẩn tắc.
 
 Nhân kiểm tra của Lean và các tactic của nó cũng rút gọn các hạng thức. Một hạng thức ở dạng chuẩn tắc đầu yếu nếu nó là một phép λ-trừu tượng hóa, hoặc nó có dạng $x M_1 \dots M_n$ với một biến $x$ và $n \ge 0$. Hàm `whnf` của Lean dừng tại một hạng thức như vậy, và không rút gọn bên trong một λ hay bên trong các đối số. Lệnh `#reduce` rút gọn về dạng chuẩn tắc đầy đủ.
 

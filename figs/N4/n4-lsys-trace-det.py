@@ -15,7 +15,7 @@ from n4kit import draw_orbit, inflow_starts, linear_orbit
 
 from mhb.figlib import FULL, figure, style
 
-PLACES = [("saddle", (-2.4, -1.3)), ("stable node", (-3.3, 1.2)), ("unstable node", (3.3, 1.2)),
+PLACES = [("saddle", (-2.4, -1.3)), ("stable node", (-3.5, 1.35)), ("unstable node", (3.5, 1.35)),
           ("stable focus", (-1.4, 3.3)), ("unstable focus", (1.4, 3.3)), ("center", (0.0, 5.0))]
 
 

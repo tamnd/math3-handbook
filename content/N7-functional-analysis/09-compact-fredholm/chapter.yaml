@@ -1,0 +1,5 @@
+title: "Compact operators and the Fredholm alternative"
+budget: 34
+concepts: [finite-rank-operator, schauder-theorem-adjoint, riesz-schauder-theory, fredholm-alternative, fredholm-operator, fredholm-index, schauder-fixed-point-theorem]
+figures: [n7-fred-opening, n7-fred-ellipsoid, n7-fred-weak-norm, n7-fred-chains, n7-fred-alternative, n7-fred-nystrom, n7-fred-spectrum, n7-fred-index, n7-fred-schauder]
+sources: [fredholm1903, hilbert1904, riesz1918, schauder1930, schauder1930b, nystrom1930, aronszajnsmith1954, enflo1973, lomonosov1973, pietsch2007, brezis2011, mathlib2026]

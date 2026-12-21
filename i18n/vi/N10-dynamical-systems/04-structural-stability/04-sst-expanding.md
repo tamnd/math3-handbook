@@ -1,12 +1,12 @@
 ---
 title: Các ánh xạ giãn của đường tròn
 source: content/N10-dynamical-systems/04-structural-stability/04-sst-expanding.md
-source_hash: "1c69518d"
+source_hash: "691bdc78"
 translator: agent
 reviewed_by: ""
 ---
 
-Ánh xạ nhân đôi $E_2(x) = 2x \bmod 1$ của Chương 1 kéo giãn mọi cung của đường tròn theo hệ số $2$. Các điểm tuần hoàn của nó trù mật, và các quỹ đạo của nó được mô tả bằng các chữ số nhị phân (@eq:orb-doubling-binary). Một thay đổi nhỏ của $E_2$ vẫn là một ánh xạ kéo giãn mọi cung. Mục này chỉ ra rằng một ánh xạ như vậy liên hợp với $E_2$, bằng một ánh xạ co trong không gian các hàm tuần hoàn, và tính phép liên hợp từ các chữ số nhị phân.
+Ánh xạ nhân đôi $E_2(x) = 2x \bmod 1$ của Chương 1 kéo giãn mọi cung của đường tròn theo hệ số $2$. Các quỹ đạo của nó được mô tả bằng các chữ số nhị phân (@eq:orb-doubling-binary). Một thay đổi nhỏ của $E_2$ vẫn là một ánh xạ kéo giãn mọi cung. Mục này chỉ ra rằng một ánh xạ như vậy liên hợp với $E_2$ và tính phép liên hợp từ các chữ số nhị phân.
 
 ## Các ánh xạ giãn
 
@@ -18,7 +18,7 @@ Một ánh xạ $C^1$ $f$ của đường tròn là một **ánh xạ giãn** n�
 
 Đường tròn là compact, nên một ánh xạ giãn có $|f'| \ge \mu$ với một $\mu > 1$ nào đó. Đạo hàm không có không điểm, nên nó có một dấu. Nếu $F' \ge \mu$ thì $d = F(x + 1) - F(x) \ge \mu > 1$, nên bậc của $f$ ít nhất là $2$; nếu $F' \le -\mu$ thì bậc nhiều nhất là $-2$. Ánh xạ $E_d$ là giãn với $f' = d$. Phép nâng $F(x) = 2x + 0.12 \sin 2\pi x$ của @fig:orb-lift có $F' \ge 2 - 0.24\pi > 1.24$, nên nó là giãn với bậc $2$.
 
-Một ánh xạ giãn không phải là đơn ánh: mỗi điểm có $|d|$ nghịch ảnh. Mọi $x$ có một quỹ đạo kéo giãn các khoảng cách. Nếu $x$ và $y$ gần nhau và $f^n$ ánh xạ cung ngắn giữa chúng lên một cung ngắn với $n = 0, \ldots, k$, thì cung giữa $f^k(x)$ và $f^k(y)$ có độ dài ít nhất bằng $\mu^k$ lần cung đầu tiên. Vậy các điểm gần nhau tách xa nhau nhanh theo hàm mũ, cho đến khi khoảng cách của chúng có bậc độ lớn $1$.
+Một ánh xạ giãn không phải là đơn ánh: mỗi điểm có $|d|$ nghịch ảnh.
 
 ## Phép liên hợp
 
@@ -44,13 +44,13 @@ Giả sử $H(x) = H(y)$ với một cặp $x < y$ nào đó. Khi đó $H$ là h
 Với khẳng định cuối, cho $\mu > 1$ là giá trị nhỏ nhất của $f'$ và cho $g$ là một ánh xạ $C^1$ với $d_1(f, g) < \mu - 1$. Khi đó $g' > 1$, và $g$ có cùng bậc với $f$ vì $d_1(f, g)$ hữu hạn. Theo phần đầu, cả $f$ và $g$ đều liên hợp với $E_d$, nên chúng liên hợp với nhau.
 :::
 
-Với một ánh xạ có $f' < -1$, và do đó có bậc $d \le -2$, cùng chứng minh đó dùng được với $H_n = F^n/d^n$, lại là một hàm tăng (@exr:sst-expanding-reversing). Phép liên hợp chỉ là một phép đồng phôi. Tại một điểm bất động $p$ của $f$, một phép liên hợp $C^1$ sẽ cho $f'(p) = d$, nên $h$ không phải là một vi phôi $C^1$ trừ khi mọi điểm tuần hoàn của $f$ có nhân tử của $E_d$.
+Với một ánh xạ có $f' < -1$, và do đó có bậc $d \le -2$, cùng chứng minh đó dùng được với $H_n = F^n/d^n$, lại là một hàm tăng (@exr:sst-expanding-reversing).
 
 ## Tính phép liên hợp bằng các chữ số nhị phân
 
 Cho $d = 2$ và giả sử $F(0) = 0$; một điểm bất động luôn tồn tại, vì $F(x) - x$ nhận mọi giá trị thực, và một phép quay dời nó về $0$. Khi đó $u(0) = u(0)/2$, nên $H(0) = 0$. Có đúng một $c \in (0, 1)$ với $F(c) = 1$, và $H(c) = H(F(c))/2 = H(1)/2 = \frac12$. Vậy $h$ ánh xạ $[0, c)$ lên $[0, \frac12)$ và $[c, 1)$ lên $[\frac12, 1)$. Chữ số nhị phân đầu tiên của $h(x)$ bằng $1$ đúng khi $x \in [c, 1)$. Vì $h(f(x)) = 2h(x) \bmod 1$ dịch các chữ số nhị phân, chữ số thứ $k$ của $h(x)$ bằng $1$ đúng khi $f^k(x) \in [c, 1)$. Vậy
 $$ h(x) = \sum_{k \ge 0} b_k 2^{-k-1} , \qquad b_k = \begin{cases} 1 & f^k(x) \in [c, 1) , \\ 0 & f^k(x) \in [0, c) . \end{cases} $$ {#eq:sst-coding}
-Các chữ số $b_k$ ghi lại quỹ đạo đi qua cung nào trong hai cung nghịch ảnh, $[0, c)$ hay $[c, 1)$, ở mỗi bước. Đây là phép mã hóa các điểm bằng các nghịch ảnh của chúng. Các điểm có $n$ chữ số đầu cho trước tạo thành một cung có độ dài không quá $\mu^{-n}$, vì $f^n$ ánh xạ nó lên đường tròn với hệ số kéo giãn ít nhất $\mu^n$.
+Các chữ số $b_k$ ghi lại quỹ đạo đi qua cung nào trong hai cung nghịch ảnh, $[0, c)$ hay $[c, 1)$, ở mỗi bước. Các điểm có $n$ chữ số đầu cho trước tạo thành một cung có độ dài không quá $\mu^{-n}$, vì $f^n$ ánh xạ nó lên đường tròn với hệ số kéo giãn ít nhất $\mu^n$.
 
 ::: algorithm alg:sst-circle-conjugacy (Phép liên hợp với ánh xạ nhân đôi)
 1. đầu vào: một phép nâng tăng $F$ của một ánh xạ giãn bậc $2$ với $F(0) = 0$, một điểm $x \in [0, 1)$, một số chữ số $n$

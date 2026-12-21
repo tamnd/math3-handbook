@@ -18,7 +18,7 @@ About $30$ percent of the values are exactly $1$. No other value appears twice. 
 
 ## Distribution functions
 
-P1 showed that the distribution function $F(x) = \mathbb{P}(X \le x)$ determines the law of a random variable (P1, @thm:cdf-determines-distribution), and @thm:pspace-law-unique gave the reason with the π-λ theorem. N6 gives the converse, which lets us build laws from functions.
+The distribution function $F(x) = \mathbb{P}(X \le x)$ determines the law of a random variable (P1, @thm:cdf-determines-distribution, and @thm:pspace-law-unique). N6 gives the converse, which lets us build laws from functions.
 
 Recall (N6, @thm:omeas-stieltjes). Let $F \colon \mathbb{R} \to [0, 1]$ be nondecreasing and right-continuous, with $F(x) \to 0$ as $x \to -\infty$ and $F(x) \to 1$ as $x \to \infty$. Then there is exactly one probability $\mu$ on the Borel sets of $\mathbb{R}$ with $\mu((-\infty, x]) = F(x)$ for all $x$.
 
@@ -151,7 +151,7 @@ $$ \nu(B') = \int_{B'} h \, d\nu + \int_{B'} h \, d\gamma = \int_{B'} h \, d\nu 
 So $\int_{B'} (1 - h) \, d\nu = 0$. Since $1 - h > 0$ on $B'$, this gives $\nu(B') = 0$. So $\mu_{ac}$ is absolutely continuous, and $\mu = \mu_d + \mu_{ac} + \mu_{sc}$.
 :::
 
-The trick of adding $\gamma$ to $\nu$ comes from von Neumann's proof of the Radon-Nikodym theorem. It turns a question about two measures into one Radon-Nikodym derivative. The same proof works for laws on $\mathbb{R}^n$, with the standard normal law of $\mathbb{R}^n$ as $\gamma$.
+The same proof works for laws on $\mathbb{R}^n$, with the standard normal law of $\mathbb{R}^n$ as $\gamma$.
 
 ::: example ex:pspace-mixed-parts (The parts of the mixed law)
 For the mixed law, $\mu_d$ is the mass $0.3$ at $1$. The part $\mu_{ac}$ has the density $0.2$ on $[0, 2]$. The part $\mu_{sc}$ is $0.3$ times the Cantor law moved to $[2, 3]$, and it lives on the null set $2 + K$. You can read the parts from $F$. The jump $F(1) - F(1-) = 0.5 - 0.2 = 0.3$ is the atom. The slope $0.2$ on $(0, 2)$ is the density. The rise $F(3) - F(2) = 0.3$ happens on $2 + K$, where $F$ has no slope.

@@ -10,9 +10,7 @@ The number $K_n$ of cycles of a uniform random permutation of $n$ elements. (a) 
 
 The central limit theorem of Chapter 6 needs terms with the same law. This chapter removes that condition. Lindeberg's condition says that no single term carries a fixed part of the variance, and under it the standardized sum is close to normal. Feller proved that the condition is also necessary when each term is small. We give two proofs: one with characteristic functions, and Lindeberg's own proof, which replaces the terms by normal ones, one at a time.
 
-Then we go in three directions. Gaussian vectors and the central limit theorem in $\mathbb{R}^d$ give the law of Pearson's chi-squared statistic, which P1 stated without proof. The Berry-Esseen theorem bounds the error of the normal approximation by $3\rho/(\sigma^3 \sqrt{n})$, and we prove it with a smoothing inequality. Last, when the variance is infinite, sums of Pareto variables need the scale $n^{1/\alpha}$ and converge to stable laws.
-
-The Go examples compute exact laws of sums of independent indicators, Lindeberg's sums for arrays of discrete laws, and exact distances between lattice laws and the normal law. They name a seed $s$ for the generator `rand.New(rand.NewPCG(s, 2026))` of Go. The figure programs use the generator of numpy, so their samples differ from those of the Go examples.
+The Go examples name a seed $s$ for the generator `rand.New(rand.NewPCG(s, 2026))` of Go. The figure programs use the generator of numpy, so their samples differ from those of the Go examples.
 
 ## Goals
 

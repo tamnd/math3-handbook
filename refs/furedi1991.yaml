@@ -1,0 +1,12 @@
+key: furedi1991
+type: article
+authors: [Zoltán Füredi]
+title: On a Turán type problem of Erdős
+journal: Combinatorica
+volume: 11
+number: 1
+year: 1991
+pages: 75-79
+doi: 10.1007/BF01375476
+open: false
+note: Proves that ex(n, H) = O(n^(2-1/r)) for a bipartite graph H in which every vertex of one part has degree at most r.

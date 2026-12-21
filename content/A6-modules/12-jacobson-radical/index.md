@@ -8,7 +8,7 @@ The ring $T_3(k)$ of upper triangular $3 \times 3$ matrices over a field $k$ is 
 Left: a matrix of $T_3(k)$. The three entries above the diagonal, in the accent colour, form the radical $J$. Right: the quotient $T_3(k)/J$ keeps the three diagonal entries, and it is the product $k \times k \times k$.
 :::
 
-The radical also gives Nakayama's lemma: a finitely generated module $M$ with $J(R) M = M$ is $0$. It is a short statement with many uses. Generators of $M/J(R)M$ lift to generators of $M$, and over a local ring all minimal sets of generators have the same size.
+The radical also gives Nakayama's lemma: a finitely generated module $M$ with $J(R) M = M$ is $0$. Generators of $M/J(R)M$ lift to generators of $M$, and over a local ring all minimal sets of generators have the same size.
 
 ## Goals
 

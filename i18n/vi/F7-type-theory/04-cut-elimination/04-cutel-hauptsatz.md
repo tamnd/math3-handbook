@@ -1,12 +1,12 @@
 ---
 title: Khử cắt
 source: content/F7-type-theory/04-cut-elimination/04-cutel-hauptsatz.md
-source_hash: "b32364df"
+source_hash: "343b97ee"
 translator: agent
 reviewed_by: ""
 ---
 
-Mục này chứng minh Hauptsatz của Gentzen, định lý chính trong bài báo của ông [@gentzen1935]: mọi dãy suy diễn mà LJ + Cut suy dẫn được thì LJ suy dẫn được mà không cần phép cắt. Chứng minh là một chương trình lấy các phép cắt ra khỏi một phép suy dẫn từng cái một, và chương trình cho thấy cái giá phải trả: một phép suy dẫn có thể tăng theo hàm mũ khi các phép cắt của nó bị khử.
+Mục này chứng minh Hauptsatz của Gentzen, định lý chính trong bài báo của ông [@gentzen1935]. Chứng minh là một chương trình khử các phép cắt từng cái một, và nó cho thấy cái giá phải trả: một phép suy dẫn có thể tăng theo hàm mũ.
 
 ::: theorem thm:cutel-hauptsatz (Hauptsatz, Gentzen)
 Nếu một dãy suy diễn suy dẫn được trong LJ + Cut thì nó suy dẫn được trong LJ.
@@ -40,7 +40,7 @@ Nếu $D = A \to B$, tiền đề của $d_1$ suy dẫn $\Gamma, A \Rightarrow B
 Phép cắt thứ hai và thứ ba có các tiền đề với chiều cao bất kỳ, điều mà phép quy nạp cho phép vì $|A| < |D|$ và $|B| < |D|$. Giả thiết quy nạp lần lượt khử từng phép cắt.
 :::
 
-@fig:cutel-principal vẽ trường hợp của một phép kéo theo. Đó là bước của chứng minh mà tại đó công thức cắt trở nên nhỏ hơn. Giống như các trường hợp 1 và 2, nó có thể làm phép suy dẫn lớn hơn: phép suy dẫn $d_1$ được dùng hai lần, một lần trong phép cắt mới thứ nhất và một lần, qua tiền đề của nó, trong phép cắt thứ hai.
+@fig:cutel-principal vẽ trường hợp của một phép kéo theo. Giống như các trường hợp 1 và 2, nó có thể làm phép suy dẫn lớn hơn: phép suy dẫn $d_1$ được dùng hai lần, một lần trong phép cắt mới thứ nhất và một lần, qua tiền đề của nó, trong phép cắt thứ hai.
 
 ::: figure fig:cutel-principal {fig=f7-cutel-principal width=1.0}
 Phép cắt chính trên $A \to B$. Phía trên, phép cắt: tiền đề trái $d_1$ của nó kết thúc bằng $\mathrm{R}{\to}$ từ một phép suy dẫn $f_1$ của $\Gamma, A \Rightarrow B$, và tiền đề phải $d_2$ của nó kết thúc bằng $\mathrm{L}{\to}$ từ các phép suy dẫn $e_1$ của $\Gamma, A \to B \Rightarrow A$ và $e_2$ của $\Gamma, B \Rightarrow C$. Phía dưới, ba phép cắt của chứng minh @lem:cutel-cut thay thế nó: lại là phép cắt trên $A \to B$, nhưng với tiền đề thấp hơn $e_1$; sau đó là một phép cắt trên $A$ với $f_1$; rồi một phép cắt trên $B$ với $e_2$. Mỗi phép cắt có công thức cắt của nó ghi bên cạnh tên.
@@ -52,7 +52,7 @@ Quy nạp theo số phép cắt. Nếu một phép suy dẫn có một phép c�
 
 ## Chương trình
 
-Chứng minh của bổ đề là hàm `elim`, với cùng ba trường hợp. Mỗi lần gọi là một bước, và các bước được đếm.
+Chứng minh của bổ đề là hàm `elim`, với cùng ba trường hợp.
 
 ```go file=examples/F7/seq/cut.go region=cutel-elim
 // elim takes cut-free derivations d1 of Γ ⇒ D and d2 of Γ, D ⇒ C and gives a cut-free derivation of Γ ⇒ C, by the
@@ -210,8 +210,6 @@ n  cuts  rules  cut-free  G4ip
 ::: figure fig:cutel-growth {fig=f7-cutel-growth width=0.8}
 Kích thước của ba phép suy dẫn của $\Gamma_n \Rightarrow q_n$, theo thang logarit, với $n = 0, \ldots, 10$: phép suy dẫn $D_n$ với $n$ phép cắt ($12n + 1$ quy tắc), phép suy dẫn không có phép cắt được tạo ra từ nó bởi @alg:cutel-eliminate ($10 \cdot 2^n - 9$ quy tắc), và phép suy dẫn mà bộ chứng minh G4ip tìm được. Các giá trị là những giá trị được in ra bởi `seq -growth 10`.
 :::
-
-Chứng minh của @lem:cutel-cut cũng cho thấy vì sao phép quy nạp của nó là theo cặp. Một phép cắt trên $D$ có thể tạo ra các phép cắt trên cùng công thức $D$ (các trường hợp 1 và 2), nhưng với các tiền đề thấp hơn, và trường hợp chính tạo ra các phép cắt trên các công thức nhỏ hơn, nhưng với các tiền đề có chiều cao bất kỳ.
 
 ::: check chk:cutel-hauptsatz
 1. Trong chứng minh của @lem:cutel-cut, trường hợp nào áp dụng cho một phép cắt có tiền đề trái là tiên đề $p \Rightarrow p$? Nó trở thành gì?

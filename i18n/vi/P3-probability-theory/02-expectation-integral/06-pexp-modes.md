@@ -1,12 +1,12 @@
 ---
 title: Các kiểu hội tụ
 source: content/P3-probability-theory/02-expectation-integral/06-pexp-modes.md
-source_hash: "29c01619"
+source_hash: "4a7487b8"
 translator: agent
 reviewed_by: ""
 ---
 
-P1 đã so sánh ba kiểu hội tụ: [[almost-sure-convergence]], [[convergence-in-probability]] và [[convergence-in-distribution]]. Có tích phân, ta thêm được kiểu thứ tư, hội tụ theo trung bình, và hoàn thiện sơ đồ. Một mô phỏng bốn dãy cho thấy từng kiểu hội tụ và từng trường hợp không hội tụ.
+P1 đã so sánh ba kiểu hội tụ: [[almost-sure-convergence]], [[convergence-in-probability]] và [[convergence-in-distribution]]. Có tích phân, ta thêm được kiểu thứ tư, hội tụ theo trung bình, và hoàn thiện sơ đồ.
 
 ::: example ex:pexp-four-sequences (Bốn dãy trên nhiều đường đi)
 Chương trình mô phỏng $20\,000$ đường đi của mỗi dãy trong bốn dãy, với các hạt giống từ $20$ đến $23$:
@@ -42,7 +42,7 @@ Với $p = 1$, đây là **hội tụ theo trung bình**, và với $p = 2$, đ�
 
 Theo ngôn ngữ của N6, đây là sự hội tụ theo chuẩn của không gian $L^p$ của không gian xác suất. Trên một không gian xác suất, các kiểu hội tụ này có thứ tự: theo bất đẳng thức Lyapunov (@prop:pexp-lyapunov), hội tụ trong $L^p$ kéo theo hội tụ trong $L^q$ với mọi $q < p$.
 
-Bốn kiểu hội tụ gặp nhau trong một sơ đồ. @fig:pexp-modes vẽ sơ đồ đó, cùng với điều kiện cho mỗi chiều ngược lại và phản ví dụ cho thấy điều kiện ấy là cần.
+@fig:pexp-modes vẽ bốn kiểu hội tụ trong một sơ đồ, cùng với điều kiện cho mỗi chiều ngược lại và một phản ví dụ cho thấy điều kiện ấy là cần.
 
 ::: figure fig:pexp-modes {fig=p3-pexp-modes width=1.0}
 Các kiểu hội tụ. Mỗi mũi tên liền là một phép kéo theo của @thm:pexp-modes. Ghi chú cạnh mũi tên cho biết khi nào có thể đảo ngược mũi tên, và nêu tên dãy trong @ex:pexp-four-sequences cho thấy mũi tên ngược không đúng trong trường hợp tổng quát. Các mũi tên nét đứt giữa hội tụ hầu chắc chắn và hội tụ trong $L^p$ không đúng theo cả hai chiều.
@@ -74,13 +74,13 @@ $$ \mathbb{P}(|X_n - c| > \varepsilon) \le F_n(c - \varepsilon) + 1 - F_n(c + \v
 Các phản ví dụ: các gai có $\mathbb{E}|X_n| = 1$, và chúng tiến tới $0$ hầu chắc chắn. Với dãy máy chữ, $\mathbb{E}|X_n|^p = 2^{-k} \to 0$, và mỗi điểm bị chạm đúng một lần trong mỗi khối $2^k \le n < 2^{k + 1}$, nên $X_n(\omega)$ không hội tụ với bất kỳ $\omega$ nào. Phép lật có $|X_n - X| = 1$ và $X_n$ có cùng phân phối với $X$.
 :::
 
-@fig:pexp-typewriter vẽ dãy máy chữ thành một hình của không gian mẫu theo $n$. Đường nét đứt là một điểm mẫu $\omega$, và nó gặp một thanh trong mỗi khối.
+@fig:pexp-typewriter vẽ dãy máy chữ thành một hình của không gian mẫu theo $n$.
 
 ::: figure fig:pexp-typewriter {fig=p3-pexp-typewriter width=1.0}
 Dãy máy chữ với $n = 1, \ldots, 63$. Cột $n$ là khoảng các $\omega$ mà tại đó $X_n = 1$, có độ dài $2^{-k}$ khi $2^k \le n < 2^{k + 1}$. Các khoảng quét qua $[0, 1)$ một lần trong mỗi khối. Điểm $\omega = 0.3$ (nét đứt) bị chạm một lần trong mỗi khối trong sáu khối, tại các chấm, nên $X_n(0.3) = 1$ với vô hạn $n$.
 :::
 
-Mô phỏng của @ex:pexp-four-sequences làm theo thuật toán dưới đây. Nó cần cả đường đi, không chỉ phân phối của mỗi $X_n$, vì hội tụ hầu chắc chắn là một tính chất của đường đi.
+Mô phỏng của @ex:pexp-four-sequences làm theo thuật toán dưới đây, vốn cần cả đường đi, vì hội tụ hầu chắc chắn là một tính chất của đường đi.
 
 ::: algorithm alg:pexp-modes (Mô phỏng các kiểu hội tụ)
 Đầu vào: một cách rút một đường đi $n \mapsto X_n(\omega)$ cùng giới hạn $X(\omega)$ của nó, một chỉ số $n$, một số $m$ các đường đi và một dung sai $\varepsilon$.
@@ -121,7 +121,7 @@ theo một tích thu gọn, bằng $0.2344$ khi $n = 16$ và $0.2490$ khi $n = 2
 
 ## Dãy con
 
-Hội tụ theo xác suất không kéo theo hội tụ hầu chắc chắn, nhưng kéo theo hội tụ hầu chắc chắn dọc theo một dãy con. Chứng minh chọn dãy con tiến nhanh đến mức áp dụng được bổ đề thứ nhất của Borel và Cantelli (N6, @prop:mct-borel-cantelli). N6 chứng minh cùng kết quả này cho hội tụ theo độ đo (@prop:lsp-riesz-subsequence).
+Hội tụ theo xác suất không kéo theo hội tụ hầu chắc chắn, nhưng kéo theo hội tụ hầu chắc chắn dọc theo một dãy con. Chứng minh chọn dãy con tiến nhanh đến mức áp dụng được bổ đề thứ nhất của Borel và Cantelli (N6, @prop:mct-borel-cantelli).
 
 ::: proposition prop:pexp-subsequence (Có một dãy con hội tụ hầu chắc chắn)
 1. Nếu $X_n \to X$ theo xác suất thì có các chỉ số $n_1 < n_2 < \cdots$ với $X_{n_k} \to X$ hầu chắc chắn.
@@ -136,7 +136,7 @@ Hội tụ theo xác suất không kéo theo hội tụ hầu chắc chắn, nh�
 
 Với dãy máy chữ, dãy con $n_k = 2^k$ cho các khoảng $[0, 2^{-k})$, và $X_{2^k}(\omega) = 0$ ngay khi $2^{-k} \le \omega$. Vậy $X_{2^k} \to 0$ tại mọi $\omega > 0$.
 
-Phần 2 là một tính chất mà mọi sự hội tụ trong một không gian mêtric đều có: một dãy hội tụ về $x$ nếu mỗi dãy con của nó lại có một dãy con hội tụ về $x$. Thật ra hội tụ theo xác suất đến từ một khoảng cách.
+Hội tụ theo xác suất đến từ một khoảng cách.
 
 ::: proposition prop:pexp-metric-probability (Một khoảng cách cho hội tụ theo xác suất)
 Với các biến ngẫu nhiên $X$ và $Y$, đặt $d(X, Y) = \mathbb{E}\big[\min(|X - Y|, 1)\big]$. Khi đó $d$ là một khoảng cách trên tập các biến ngẫu nhiên, nếu ta đồng nhất các biến bằng nhau hầu chắc chắn, và $X_n \to X$ theo xác suất khi và chỉ khi $d(X_n, X) \to 0$.
@@ -151,7 +151,7 @@ Bất đẳng thức bên trái là bất đẳng thức Markov cho $\min(|X - Y
 Không có khoảng cách như vậy cho hội tụ hầu chắc chắn. Trong một không gian mêtric, một dãy hội tụ khi mỗi dãy con của nó lại có một dãy con với cùng giới hạn. Vậy theo phần 2 của @prop:pexp-subsequence, một khoảng cách như vậy sẽ làm dãy máy chữ hội tụ hầu chắc chắn về $0$. @exr:pexp-metric-probability yêu cầu bạn làm chi tiết điều này.
 
 ::: pitfall pit:pexp-flip (Hội tụ theo phân phối không nói về các giá trị)
-Phép lật $X_n = 1 - X$ có cùng phân phối với $X$ với mọi $n$, nên nó hội tụ theo phân phối về $X$, và cũng về $1 - X$ và về mọi đồng xu cân đối khác trên bất kỳ không gian nào. Một giới hạn theo phân phối là một phân phối, không phải một biến ngẫu nhiên. Chỉ có phần 6 của @thm:pexp-modes đi theo chiều ngược lại, và chỉ khi giới hạn là một hằng số.
+Phép lật $X_n = 1 - X$ có cùng phân phối với $X$ với mọi $n$, nên nó hội tụ theo phân phối về $X$, về $1 - X$ và về mọi đồng xu cân đối khác trên bất kỳ không gian nào. Một giới hạn theo phân phối là một phân phối, không phải một biến ngẫu nhiên. Chỉ có phần 6 của @thm:pexp-modes đi theo chiều ngược lại, và chỉ khi giới hạn là một hằng số.
 :::
 
 ::: check chk:pexp-modes

@@ -1,9 +1,9 @@
 title: "Kiểu đồng nhất và một cái nhìn về tính đơn trị"
-budget: 26
+budget: 25
 concepts: [identity-type, path-induction, transport-along-path, uniqueness-of-identity-proofs, axiom-k, groupoid-model, contractible-type, bi-invertible-map, univalence-axiom, homotopy-type-theory]
 figures: [f7-idty-opening, f7-idty-j, f7-idty-groupoid, f7-idty-transport, f7-idty-groupoid-model, f7-idty-hlevels, f7-idty-univalence, f7-idty-bool, f7-idty-lean]
 sources: [martinlof1975, martinlof1984, hofmann1998, hedberg1998, lumsdaine2010, vandenberg2011, hofmann1997, awodey2009, kapulkin2021, hottbook2013, cohen2018, ahrens2015]
 source: content/F7-type-theory/11-identity-types/chapter.yaml
-source_hash: "ddfaafcb"
+source_hash: "4fa1b9bd"
 translator: agent
 reviewed_by: ""

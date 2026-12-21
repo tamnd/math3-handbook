@@ -2,7 +2,7 @@
 title: Substitution
 ---
 
-The rule β puts the argument of a function for its bound variable. This section defines that operation, substitution, for all terms. The difficulty is the one that F2 met for formulas: a free variable of the argument can fall under a $\lambda$ and be bound by it. Here the remedy is to rename the $\lambda$ first.
+The rule β puts the argument of a function for its bound variable. This section defines that operation, substitution, for all terms.
 
 ## Capture
 
@@ -80,7 +80,7 @@ In the second line the first new name $y'$ is free in $N = y y'$, so clause 5 ta
 
 ## The substitution lemma
 
-Two substitutions done one after the other can be exchanged, if the second is pushed into the first. The lemma is about syntax only, unlike the substitution lemma of F2, which is about the values of formulas. The proofs of confluence below rest on it.
+Two substitutions done one after the other can be exchanged, if the second is pushed into the first. The proofs of confluence below rest on this lemma.
 
 ::: theorem thm:ulc-substitution-lemma (Substitution lemma)
 Let $x \neq y$ be variables with $x \notin \operatorname{FV}(L)$. Then for all terms $M$ and $N$,

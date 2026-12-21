@@ -6,7 +6,7 @@ title: Notes
 
 Émile Borel asked in 1909 for the probability that a number picked at random has a given property of its digits [@borel1909]. He treated the binary digits of a point of $[0, 1]$ as independent tosses of a fair coin, and he proved that almost every number is normal. This is the model of binary digits of Section 1.1. His countable additivity, the "denumerable probabilities" of his title, was the step beyond the finite games of the earlier theory.
 
-Andrey Kolmogorov gave the axioms in 1933 [@kolmogorov1933]. A probability is a measure of mass $1$ on a σ-algebra, a random variable is a measurable function, and the expectation is the integral of Lebesgue. His book also builds a probability on a space of sequences from consistent finite-dimensional laws, the extension theorem that Chapter 3 states. With it, the questions of Borel about infinite sequences of trials became questions about one probability space.
+Andrey Kolmogorov gave the axioms in 1933 [@kolmogorov1933]. A probability is a measure of mass $1$ on a σ-algebra, a random variable is a measurable function, and the expectation is the integral of Lebesgue. His book also builds a probability on a space of sequences from consistent finite-dimensional laws, the extension theorem that Chapter 3 states.
 
 The σ-algebra of a random variable and the factorization of @thm:pspace-doob-dynkin come from the theory of conditional expectation. Joseph Doob used the factorization in his book of 1953 [@doob1953], where he built conditional expectations and martingales on the axioms of Kolmogorov. The lemma carries the names of Doob and of Eugene Dynkin.
 
@@ -14,7 +14,7 @@ The Cantor set appeared in a paper of Georg Cantor of 1884 [@cantor1884], with a
 
 ## Where it goes
 
-Chapter 2 turns the expectation of P1 into the integral of N6 and proves the convergence theorems for random variables. Chapter 3 defines independence through σ-algebras such as $\sigma(X)$, builds product spaces, and proves Kolmogorov's 0-1 law for the tail events of a sequence. Chapter 4 proves the strong law with a finite mean on the space of @prop:pspace-quantile-sample. Chapter 5 studies the convergence of laws, where the distribution functions of Section 1.5 converge at their points of continuity. Chapter 9 defines the conditional expectation given a σ-algebra, and the Doob-Dynkin lemma turns $\mathbb{E}[Y \mid \sigma(X)]$ into a function of $X$. Chapter 10 uses increasing families of σ-algebras, as in @ex:pspace-digits-information, for martingales. P4 treats random functions as random elements of a space of paths, as in @ex:pspace-random-function.
+Chapter 2 turns the expectation of P1 into the integral of N6 and proves the convergence theorems for random variables. Chapter 3 defines independence through σ-algebras such as $\sigma(X)$, builds product spaces, and proves Kolmogorov's 0-1 law for the tail events of a sequence. Chapter 4 proves the strong law with a finite mean on the space of @prop:pspace-quantile-sample. Chapter 9 defines the conditional expectation given a σ-algebra, and the Doob-Dynkin lemma turns $\mathbb{E}[Y \mid \sigma(X)]$ into a function of $X$. Chapter 10 uses increasing families of σ-algebras, as in @ex:pspace-digits-information, for martingales. P4 treats random functions as random elements of a space of paths, as in @ex:pspace-random-function.
 
 ## Further reading
 

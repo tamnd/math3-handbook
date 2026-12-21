@@ -2,7 +2,7 @@
 title: Morse-Smale systems
 ---
 
-On a surface, a stable flow has finitely many equilibria and periodic orbits, all hyperbolic, and no saddle connections. In higher dimensions a stable manifold and an unstable manifold can meet without being fragile, provided they meet transversally. This section states the conditions in general, checks them for a gradient flow on the torus, and explains why stable systems can still be complicated.
+In higher dimensions a stable manifold and an unstable manifold can meet without being fragile, provided they meet transversally.
 
 ## The conditions
 
@@ -43,9 +43,9 @@ Not every gradient flow is Morse-Smale. Stand a torus of revolution upright on a
 A Morse-Smale flow on a compact manifold, and a Morse-Smale diffeomorphism of a compact manifold, is structurally stable.
 :::
 
-The theorem is due to Palis and Smale [@palis1970], and it is stated here without proof. The proof extends Peixoto's proof of @thm:sst-peixoto. Near each equilibrium and periodic orbit the Hartman-Grobman theorem gives a conjugacy. Transversality lets one extend it along the stable and unstable manifolds, from the sources towards the sinks, while the manifolds of a nearby system stay transverse. In the plane and on orientable surfaces Morse-Smale flows are dense, by Peixoto's theorem.
+The theorem is due to Palis and Smale [@palis1970], and it is stated here without proof. The proof extends Peixoto's proof of @thm:sst-peixoto. Near each equilibrium and periodic orbit the Hartman-Grobman theorem gives a conjugacy. Transversality lets one extend it along the stable and unstable manifolds, from the sources towards the sinks, while the manifolds of a nearby system stay transverse.
 
-In higher dimensions they are not, and stable systems can be much more complicated. The cat map is structurally stable by @thm:sst-cat-map, but its periodic points are dense, so every point is nonwandering and it is not Morse-Smale. It is the simplest example of a diffeomorphism that is hyperbolic at every point. Anosov [@anosov1967] proved that all such diffeomorphisms and flows are structurally stable, among them the geodesic flows of surfaces of negative curvature. A transverse homoclinic point (@sec:stm-homoclinic) survives a small change of a map, and Chapter 9 shows that near it there is a horseshoe with infinitely many periodic points. So the maps with a transverse homoclinic point form an open set, and none of them is Morse-Smale. Smale's survey [@smale1967] proposed hyperbolicity of the set of nonwandering points, not finiteness, as the condition for stability, and this programme shaped the subject for the next decades.
+In higher dimensions Morse-Smale systems are not dense, and stable systems can be much more complicated. The cat map is structurally stable by @thm:sst-cat-map, but its periodic points are dense, so every point is nonwandering and it is not Morse-Smale. It is the simplest example of a diffeomorphism that is hyperbolic at every point. Anosov [@anosov1967] proved that all such diffeomorphisms and flows are structurally stable. A transverse homoclinic point (@sec:stm-homoclinic) survives a small change of a map, and Chapter 9 shows that near it there is a horseshoe with infinitely many periodic points. So the maps with a transverse homoclinic point form an open set, and none of them is Morse-Smale. Smale's survey [@smale1967] proposed hyperbolicity of the set of nonwandering points, not finiteness, as the condition for stability.
 
 ::: check chk:sst-morse-smale
 1. Find the critical points of $V(x, y) = \cos 2\pi x$ on the torus. Are they nondegenerate?

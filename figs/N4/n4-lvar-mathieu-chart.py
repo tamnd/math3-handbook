@@ -110,6 +110,7 @@ def chart(c):
     c.view(-1.6, 10.9, -0.45, 4.45)
     for P in POLYS:
         c.region(P, color="accent", edge="accent", width=style.CTRL)
-    c.axes(-1, 10, 0, 4, xlabel="a", ylabel="q", xticks=[0, 1, 4, 9], yticks=[1, 2, 3, 4], zero="0")
+    c.axes(-1, 10, 0, 4, xlabel="a", ylabel="q", xticks=[0, 1, 4, 9], yticks=[1, 2, 3, 4], zero="0",
+           halo=["y4"])
     for p in DOTS:
         c.point(p, r=1.3)

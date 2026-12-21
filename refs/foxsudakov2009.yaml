@@ -1,0 +1,12 @@
+key: foxsudakov2009
+type: article
+authors: [Jacob Fox, Benny Sudakov]
+title: Density theorems for bipartite graphs and related Ramsey-type results
+journal: Combinatorica
+volume: 29
+number: 2
+year: 2009
+pages: 153-196
+doi: 10.1007/s00493-009-2475-5
+open: false
+note: Proves density theorems for bipartite graphs by dependent random choice, and uses them for the Ramsey numbers of sparse bipartite graphs.

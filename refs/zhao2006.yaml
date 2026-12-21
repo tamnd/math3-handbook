@@ -1,0 +1,12 @@
+key: zhao2006
+type: article
+authors: [Peng Zhao, Bin Yu]
+title: On model selection consistency of lasso
+journal: Journal of Machine Learning Research
+volume: 7
+number: 90
+year: 2006
+pages: 2541-2563
+url: https://jmlr.org/papers/v7/zhao06a.html
+open: true
+note: Shows that the lasso selects the true set of predictors with a probability that tends to one when the irrepresentable condition holds, and that the condition is almost necessary.

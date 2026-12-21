@@ -1,7 +1,7 @@
 ---
 title: Tính độc lập, độ đo tích và luật 0-1 Kolmogorov
 source: content/P3-probability-theory/03-independence-zero-one/index.md
-source_hash: "08492aaa"
+source_hash: "0781aecb"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Vậy tỉ số $L_n / \log_2 n$ dường như tiến tới $1$ với mỗi dãy
 
 Nhiều biến cố loại này có xác suất $0$ hoặc $1$ vì một lý do đơn giản. Chúng không thay đổi khi vài lần tung đầu tiên thay đổi. Luật 0-1 Kolmogorov nói rằng một biến cố đuôi như thế của một dãy độc lập có xác suất $0$ hoặc $1$. Luật Hewitt-Savage nói điều tương tự cho các biến cố không thay đổi khi ta hoán vị hữu hạn số hạng của một dãy độc lập cùng phân phối, chẳng hạn “bước ngẫu nhiên đi qua $0$ vô hạn lần”. Các luật này không cho biết giá trị nào trong hai giá trị là đúng, nhưng chúng đưa câu hỏi về dạng có hoặc không. Khi đó một cận, một bổ đề hay một mô phỏng thường quyết định được câu trả lời.
 
-Chương này cũng xây dựng các công cụ nằm dưới những kết quả đó. Tính độc lập được kiểm tra trên một π-hệ, nhờ định lý π-λ của N6. Các khối rời nhau của một họ độc lập là độc lập. Phân phối đồng thời của các biến độc lập là một độ đo tích, nên định lý Fubini cho $\mathbb{E}[XY] = \mathbb{E}[X] \, \mathbb{E}[Y]$. Độc lập đôi một yếu hơn độc lập toàn phần, và nó đủ cho phương sai và cho các thuật toán khử ngẫu nhiên. Một gói Go tính từng ví dụ với các hạt giống cố định. Các chương trình vẽ hình dùng bộ sinh của Python, nên các dãy của chúng khác các dãy của các ví dụ Go.
+Một gói Go tính từng ví dụ với các hạt giống cố định. Các chương trình vẽ hình dùng bộ sinh của Python, nên các dãy của chúng khác các dãy của các ví dụ Go.
 
 ## Mục tiêu
 

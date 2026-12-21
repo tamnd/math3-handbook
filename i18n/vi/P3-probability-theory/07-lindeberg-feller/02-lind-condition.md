@@ -1,7 +1,7 @@
 ---
 title: Điều kiện Lindeberg
 source: content/P3-probability-theory/07-lindeberg-feller/02-lind-condition.md
-source_hash: "b2961197"
+source_hash: "24d9dab3"
 translator: agent
 reviewed_by: ""
 ---
@@ -94,7 +94,7 @@ Biến ở bên trong tiến tới $0$ theo từng điểm và bị chặn bởi
 4. Khi $c_n \le \varepsilon$, mọi số hạng của $L_n(\varepsilon)$ đều bằng $0$.
 :::
 
-Phần 4 bao gồm các chu trình và các kỷ lục, với $c_n = 1/s_n$. Phần 2 cho thấy vì sao mảng nặng không thỏa: phương sai lớn nhất của nó là $\frac34$. Các giá trị hiếm thỏa điều kiện Feller, vì mỗi tỉ phần bằng $1/n$, nhưng vẫn không thỏa điều kiện Lindeberg. Điều kiện Lyapunov với $\delta = 1$ là điều kiện được dùng nhiều nhất: nó đòi hỏi $\sum_k \mathbb{E} \lvert X_{n,k} \rvert^3 \to 0$, và cùng tổng đó xuất hiện trong cận Berry-Esseen của @sec:lind-berry-esseen.
+Phần 4 bao gồm các chu trình và các kỷ lục, với $c_n = 1/s_n$. Phần 2 cho thấy vì sao mảng nặng không thỏa: phương sai lớn nhất của nó là $\frac34$. Điều kiện Lyapunov với $\delta = 1$ là điều kiện được dùng nhiều nhất: nó đòi hỏi $\sum_k \mathbb{E} \lvert X_{n,k} \rvert^3 \to 0$, và cùng tổng đó xuất hiện trong cận Berry-Esseen của @sec:lind-berry-esseen.
 
 ::: example ex:lind-lyapunov-signs (Điều kiện Lyapunov cho các dấu có trọng số)
 Với các dấu có $a_k = k$, $\mathbb{E}\lvert X_{n,k} \rvert^3 = k^3 / s_n^3$. Với $\sum_{k \le n} k^3 = n^2 (n + 1)^2 / 4$ và $s_n^2 \ge n^3/3$,

@@ -8,9 +8,7 @@ Toss a fair coin again and again, and ask: what is the chance that the first hea
 The event "the first head comes at an even place" in three models of a fair coin, with 1 for a head. (a) In the tree of $\{0, 1\}^{\mathbb{N}}$ it is the set of the branches that start with $01$, $0001$, $000001$, and so on. (b) In the model of binary digits it is the union of the intervals $[\frac14, \frac12)$, $[\frac1{16}, \frac18)$, and so on, of total length $\frac13$. (c) In a simulation it is a frequency, which settles near $\frac13$.
 :::
 
-P1 built probability on a σ-algebra, and N6 built the measure and the integral. This chapter puts the two together and fixes the language of the volume. A probability space is a measure space of mass $1$. A random variable is a measurable map, and its law is the image of the probability under the map. Two models with the same law give the same answer to each question about the variable. So in most of the volume the probability space stays in the background, and the laws come to the front.
-
-The chapter adds four tools that P1 did not need. A random element can take its values in any measurable space: a sequence, a vector or a continuous function. The σ-algebra of a random variable holds the events that the variable decides, and the Doob-Dynkin lemma says that a variable that these events decide is a function of the first one. Each law on the line is a mixture of a discrete law, a law with a density and a singular law such as the Cantor law. Finally, one uniform number gives a whole sequence of independent variables with any laws we like. A Go program does each of these steps, with fixed seeds and numbers that the tests check.
+P1 built probability on a σ-algebra, and N6 built the measure and the integral. This chapter puts the two together and fixes the language of the volume. A probability space is a measure space of mass $1$. A random variable is a measurable map, and its law is the image of the probability under the map. Each method of the chapter has a Go program, with fixed seeds and numbers that the tests check.
 
 ## Goals
 

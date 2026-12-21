@@ -1,12 +1,12 @@
 ---
 title: Suy diễn tự nhiên và dãy suy diễn
 source: content/F7-type-theory/04-cut-elimination/03-cutel-translation.md
-source_hash: "ab01d585"
+source_hash: "94b79f8a"
 translator: agent
 reviewed_by: ""
 ---
 
-Mục này dịch các hạng thức chứng minh của Chương 3, tức là các phép suy dẫn của suy diễn tự nhiên, thành các phép suy dẫn của LJ + Cut, và dịch ngược lại. Hai phép tính suy dẫn được cùng các dãy suy diễn. Phép dịch cũng cho thấy các phép cắt đến từ đâu: một phép loại bỏ có tiền đề chính không phải là một giả thiết trở thành một phép cắt, và một đường vòng trở thành một phép cắt trên một công thức mà một quy tắc phải đã đưa vào ở bước ngay trước.
+Mục này dịch các hạng thức chứng minh của Chương 3, tức là các phép suy dẫn của suy diễn tự nhiên, thành các phép suy dẫn của LJ + Cut, dịch ngược lại, và cho thấy các phép cắt đến từ đâu.
 
 Trong suốt mục này, $\Gamma = A_1, \ldots, A_n$ và $g$ là một ngữ cảnh $x_1 : A_1, \ldots, x_n : A_n$ gồm các biến phân biệt, sao cho các hạng thức chứng minh $M$ với $g \vdash M : C$ là các phép suy dẫn của $C$ từ các giả thiết $\Gamma$ (@thm:cuho-curry-howard).
 
@@ -35,7 +35,7 @@ Nếu phép suy dẫn không có phép cắt, mọi phép loại bỏ mà cách 
 Câu cuối cùng của định lý suy ra từ các phần 1 và 2 và @thm:cuho-curry-howard.
 :::
 
-Phần thứ nhất là hàm `FromTerm`, hàm này kiểm tra kiểu của hạng thức và gọi `fromTerm`. Hàm `left`, được `fromTerm` gọi, dựng quy tắc trái cho một phép loại bỏ, như trong chứng minh. Khi phần chính không phải là một biến, một phép cắt trên kiểu của nó đến trước, và `left` làm yếu các phép suy dẫn của các phần khác bằng kiểu đó:
+Phần thứ nhất là hàm `FromTerm`, hàm này kiểm tra kiểu của hạng thức và gọi `fromTerm`. Hàm phụ `left` của `fromTerm` dựng quy tắc trái cho một phép loại bỏ, như trong chứng minh. Khi phần chính không phải là một biến, một phép cắt trên kiểu của nó đến trước, và `left` làm yếu các phép suy dẫn của các phần khác bằng kiểu đó:
 
 ```go file=examples/F7/seq/translate.go region=cutel-from-nd
 // fromTerm is FromTerm for a term that has a type in g, and so has each of its parts.
@@ -93,8 +93,6 @@ rules 9, cuts 1
 Tiền đề trái của phép cắt kết thúc bằng $\mathrm{R}{\wedge}$, phép đưa vào của $q \wedge p$, và tiền đề phải kết thúc bằng $\mathrm{L}{\wedge}$ tác động lên $q \wedge p$, phép loại bỏ. Tổng quát, một đường vòng loại thứ nhất (@def:cuho-detour) là một phép loại bỏ có phần chính là một phép đưa vào của cùng phép nối, nên phép cắt của nó có tiền đề trái kết thúc bằng quy tắc phải cho công thức cắt và tiền đề phải kết thúc bằng quy tắc trái cho công thức đó. @sec:cutel-hauptsatz gọi một phép cắt như vậy là *phép cắt chính*, và khử nó bằng các phép cắt trên các phần của công thức cắt, giống như một bước rút gọn khử đường vòng.
 
 Không phải phép cắt nào cũng là một đường vòng. Hạng thức $\lambda x{:}(p \to q) \wedge (p \to r).\lambda y{:}p.\langle \operatorname{fst} x\, y, \operatorname{snd} x\, y \rangle$ là chuẩn tắc, nhưng hai phép áp dụng của nó có các phần chính $\operatorname{fst} x$ và $\operatorname{snd} x$, không phải là biến, và `seq -cut` tạo ra một phép suy dẫn gồm $21$ quy tắc với hai phép cắt, trên $p \to q$ và trên $p \to r$. Các tiền đề trái của chúng kết thúc bằng $\mathrm{L}{\wedge}$, không phải bằng một quy tắc phải. Khử chúng cho một phép suy dẫn gồm $11$ quy tắc mà hạng thức của nó là cùng hạng thức chuẩn tắc đó. Các quy tắc trái của phép tính dãy suy diễn chỉ có thể tác động lên các công thức của vế trái, trong khi một phép loại bỏ của suy diễn tự nhiên có thể tác động lên kết luận của một phép loại bỏ khác; các phép cắt của phép dịch bù đắp cho sự khác biệt này.
-
-Theo chiều ngược lại, phần 2 của định lý đọc một phép cắt trên $D$ thành redex $(\lambda x{:}D.P) N$, một đường vòng loại $\to$. Vậy các phép suy dẫn không có phép cắt của LJ cho các hạng thức chuẩn tắc, và các phép cắt cho các đường vòng, sai khác các phép cắt mà phép dịch tạo ra vì lý do nêu trên.
 
 ::: check chk:cutel-translation
 1. Phép dịch tạo ra bao nhiêu phép cắt cho hạng thức $\lambda x{:}p \to q.\lambda y{:}q \to r.\lambda z{:}p.y (x z)$? Vì sao?

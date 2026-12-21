@@ -8183,10 +8183,10 @@
 - id: approximate-eigenvalue
   term:
     en: approximate eigenvalue
-    vi: giá trị riêng xấp xỉ
+    vi: trị riêng xấp xỉ
   forms:
     en: [approximate eigenvalues, approximate eigenvector, approximate eigenvectors]
-    vi: [các giá trị riêng xấp xỉ, vectơ riêng xấp xỉ, các vectơ riêng xấp xỉ]
+    vi: [các trị riêng xấp xỉ, vectơ riêng xấp xỉ, các vectơ riêng xấp xỉ]
   home: N7/08-spectrum/03-sptr-spectrum
   prerequisites: [spectrum-of-operator, bounded-below]
   mathlib: none
@@ -8220,3 +8220,60 @@
   home: N7/08-spectrum/05-sptr-radius
   prerequisites: [spectrum-of-operator, polynomial]
   mathlib: none
+- id: finite-rank-operator
+  term:
+    en: finite rank operator
+    vi: toán tử hạng hữu hạn
+  forms:
+    en: [finite rank operators, operator of finite rank, operators of finite rank]
+    vi: [các toán tử hạng hữu hạn]
+  home: N7/09-compact-fredholm/02-fred-compact
+  prerequisites: [bounded-operator, compact-operator]
+- id: schauder-theorem-adjoint
+  term:
+    en: Schauder's theorem on the adjoint
+    vi: định lý Schauder về toán tử liên hợp
+  home: N7/09-compact-fredholm/03-fred-schauder
+  prerequisites: [compact-operator, dual-space, relatively-compact]
+- id: riesz-schauder-theory
+  term:
+    en: Riesz-Schauder theory
+    vi: lý thuyết Riesz-Schauder
+  home: N7/09-compact-fredholm/04-fred-riesz
+  prerequisites: [compact-operator, banach-space]
+- id: fredholm-alternative
+  term:
+    en: Fredholm alternative
+    vi: định lý luân phiên Fredholm
+  home: N7/09-compact-fredholm/05-fred-alternative
+  prerequisites: [riesz-schauder-theory, schauder-theorem-adjoint, integral-equation]
+  mathlib: IsCompactOperator.hasEigenvalue_or_mem_resolventSet
+- id: fredholm-operator
+  term:
+    en: Fredholm operator
+    vi: toán tử Fredholm
+  forms:
+    en: [Fredholm operators]
+    vi: [các toán tử Fredholm]
+  home: N7/09-compact-fredholm/07-fred-index
+  prerequisites: [bounded-operator, kernel, codimension]
+  mathlib: ContinuousLinearMap.IsFredholm
+- id: fredholm-index
+  term:
+    en: index of a Fredholm operator
+    vi: chỉ số của toán tử Fredholm
+  forms:
+    en: [Fredholm index, indices of Fredholm operators]
+    vi: [chỉ số Fredholm]
+  home: N7/09-compact-fredholm/07-fred-index
+  prerequisites: [fredholm-operator, quotient-space]
+  mathlib: LinearMap.index
+- id: schauder-fixed-point-theorem
+  term:
+    en: Schauder fixed point theorem
+    vi: định lý điểm bất động Schauder
+  forms:
+    en: [Schauder's fixed point theorem]
+    vi: [định lý điểm bất động của Schauder]
+  home: N7/09-compact-fredholm/08-fred-fixed-point
+  prerequisites: [brouwer-fixed-point-theorem, convex-set, banach-space, relatively-compact]

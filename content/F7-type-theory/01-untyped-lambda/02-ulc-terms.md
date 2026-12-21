@@ -2,7 +2,7 @@
 title: Pure λ-terms
 ---
 
-This section defines the terms of the calculus, draws them as trees, and defines their free and bound variables. Two terms that differ only in the names of their bound variables denote the same function, and the section ends with the convention that treats them as equal.
+This section defines the terms, draws them as trees, and defines their free and bound variables. It ends with the convention that treats two terms that differ only in the names of their bound variables as equal.
 
 ## Terms and trees
 

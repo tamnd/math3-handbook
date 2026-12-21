@@ -1,7 +1,7 @@
 ---
 title: Nguyên lý mômen bậc nhất
 source: content/D4-probabilistic-method/01-first-moment/02-fmm-principle.md
-source_hash: "184dd2ce"
+source_hash: "9138dd68"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,17 +10,17 @@ Chứng minh của @thm:fmm-erdos-tournament có một khuôn mẫu mà cuốn s
 
 ## Số đếm và trung bình của chúng
 
-Cho $A_1, \dots, A_m$ là các biến cố trong một không gian xác suất, và cho $X = \mathbf{1}_{A_1} + \dots + \mathbf{1}_{A_m}$ là số biến cố xảy ra trong chúng. Mỗi [[indicator-variable|biến chỉ thị]] có trung bình $\mathbb{E}\,\mathbf{1}_{A_i} = P(A_i)$. Theo tính tuyến tính của kỳ vọng (@thm:linearity-expectation, và @thm:linearity-expectation-finite trên một không gian hữu hạn),
+Cho $A_1, \dots, A_m$ là các biến cố trong một không gian xác suất, và cho $X = \mathbf{1}_{A_1} + \dots + \mathbf{1}_{A_m}$ là số biến cố xảy ra trong chúng. Mỗi [[indicator-variable|biến chỉ thị]] có trung bình $\mathbb{E}\,\mathbf{1}_{A_i} = \mathbb{P}(A_i)$. Theo tính tuyến tính của kỳ vọng (@thm:linearity-expectation, và @thm:linearity-expectation-finite trên một không gian hữu hạn),
 $$
-\mathbb{E} X = P(A_1) + \dots + P(A_m).
+\mathbb{E} X = \mathbb{P}(A_1) + \dots + \mathbb{P}(A_m).
 $$ {#eq:fmm-mean-count}
 Đẳng thức này đúng với mọi biến cố, độc lập hay không, và ta không bao giờ cần đến phân phối của $X$.
 
 Một biến ngẫu nhiên trên một không gian hữu hạn nhận một giá trị ít nhất bằng trung bình của nó và một giá trị nhiều nhất bằng trung bình của nó (@prop:dp-first-moment). Điều này cũng đúng trên mọi không gian xác suất mà ở đó $\mathbb{E} X$ tồn tại. Với một số đếm, ta có một dạng mạnh hơn. Một số đếm nhận giá trị trong $\{0, 1, 2, \dots\}$, nên $X > 0$ nghĩa là $X \ge 1$, và bất đẳng thức Markov (@thm:markov-inequality) cho
 $$
-P(X > 0) = P(X \ge 1) \le \mathbb{E} X.
+\mathbb{P}(X > 0) = \mathbb{P}(X \ge 1) \le \mathbb{E} X.
 $$ {#eq:fmm-first-moment}
-Vậy nếu $\mathbb{E} X < 1$ thì $P(X = 0) > 0$, và có một kết cục không chứa biến cố $A_i$ nào. Cận hợp (@thm:union-bound) chính là @eq:fmm-first-moment cho số đếm các biến cố xảy ra.
+Vậy nếu $\mathbb{E} X < 1$ thì $\mathbb{P}(X = 0) > 0$, và có một kết cục không chứa biến cố $A_i$ nào. Cận hợp (@thm:union-bound) chính là @eq:fmm-first-moment cho số đếm các biến cố xảy ra.
 
 ::: remark rem:fmm-method
 **Phương pháp mômen bậc nhất** chứng minh sự tồn tại của một đối tượng có một tính chất qua bốn bước. Thứ nhất, chọn một không gian xác suất gồm các đối tượng. Thứ hai, viết số đặc điểm xấu của một đối tượng ngẫu nhiên thành một tổng các biến chỉ thị $X$. Thứ ba, tính $\mathbb{E} X$ bằng @eq:fmm-mean-count. Thứ tư, từ $\mathbb{E} X < 1$ suy ra có một đối tượng không có đặc điểm xấu nào, hoặc từ $\mathbb{E} X \ge t$ suy ra có một đối tượng có ít nhất $t$ đặc điểm tốt. Chữ “bậc nhất” chỉ mômen bậc nhất $\mathbb{E} X$; Chương 3 dùng mômen bậc hai $\mathbb{E} X^2$.
@@ -80,6 +80,6 @@ Các giá trị đã biết là $R(3,3) = 6$ và $R(4,4) = 18$, và $43 \le R(5,
 
 ::: check chk:fmm-principle
 1. Cho $X$ đếm số điểm bất động của một hoán vị ngẫu nhiên của $\{1, \dots, n\}$. $\mathbb{E} X$ bằng bao nhiêu?
-2. Một số đếm $X$ có $\mathbb{E} X = 0.3$. @eq:fmm-first-moment nói gì về $P(X = 0)$?
+2. Một số đếm $X$ có $\mathbb{E} X = 0.3$. @eq:fmm-first-moment nói gì về $\mathbb{P}(X = 0)$?
 3. Số trung bình các tam giác đơn sắc trong một cách tô ngẫu nhiên của $K_5$ là bao nhiêu? Nó có chứng minh được $R(3,3) > 5$ không?
 :::

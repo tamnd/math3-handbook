@@ -3,7 +3,7 @@ title: Probability Theory
 slug: probability-theory
 level: undergraduate
 year: 3
-budget: 450
+budget: 466
 prerequisites: [P1, N6]
 lean_lib: P3
 chapters:

@@ -2,7 +2,7 @@
 title: Cut elimination
 ---
 
-This section proves Gentzen's Hauptsatz, the main theorem of his paper [@gentzen1935]: every sequent that LJ + Cut derives, LJ derives without the cut. The proof is a program that takes cuts out of a derivation one at a time, and the program shows the cost: a derivation can grow exponentially when its cuts are removed.
+This section proves Gentzen's Hauptsatz, the main theorem of his paper [@gentzen1935]. The proof is a program that removes cuts one at a time, and it shows the cost: a derivation can grow exponentially.
 
 ::: theorem thm:cutel-hauptsatz (Hauptsatz, Gentzen)
 If a sequent is derivable in LJ + Cut, it is derivable in LJ.
@@ -36,7 +36,7 @@ If $D = A \to B$, the premise of $d_1$ derives $\Gamma, A \Rightarrow B$, and th
 The second and third cuts have premises of any height, which the induction allows since $|A| < |D|$ and $|B| < |D|$. The induction hypothesis removes each cut in turn.
 :::
 
-@fig:cutel-principal draws the case of an implication. It is the step of the proof in which the cut formula becomes smaller. Like cases 1 and 2, it can make the derivation larger: the derivation $d_1$ is used twice, once in the first new cut and once, through its premise, in the second.
+@fig:cutel-principal draws the case of an implication. Like cases 1 and 2, it can make the derivation larger: the derivation $d_1$ is used twice, once in the first new cut and once, through its premise, in the second.
 
 ::: figure fig:cutel-principal {fig=f7-cutel-principal width=1.0}
 The principal cut on $A \to B$. Top, the cut: its left premise $d_1$ ends with $\mathrm{R}{\to}$ from a derivation $f_1$ of $\Gamma, A \Rightarrow B$, and its right premise $d_2$ ends with $\mathrm{L}{\to}$ from derivations $e_1$ of $\Gamma, A \to B \Rightarrow A$ and $e_2$ of $\Gamma, B \Rightarrow C$. Bottom, the three cuts of the proof of @lem:cutel-cut that replace it: the cut on $A \to B$ again, but against the lower premise $e_1$; then a cut on $A$ with $f_1$; then a cut on $B$ with $e_2$. Each cut has its cut formula next to its name.
@@ -48,7 +48,7 @@ Induction on the number of cuts. If a derivation has a cut, take a cut with no c
 
 ## The program
 
-The proof of the lemma is the function `elim`, with the same three cases. Each call is one step, and the steps are counted.
+The proof of the lemma is the function `elim`, with the same three cases.
 
 ```go file=examples/F7/seq/cut.go region=cutel-elim
 // elim takes cut-free derivations d1 of Γ ⇒ D and d2 of Γ, D ⇒ C and gives a cut-free derivation of Γ ⇒ C, by the
@@ -206,8 +206,6 @@ n  cuts  rules  cut-free  G4ip
 ::: figure fig:cutel-growth {fig=f7-cutel-growth width=0.8}
 The sizes of three derivations of $\Gamma_n \Rightarrow q_n$, on a logarithmic scale, for $n = 0, \ldots, 10$: the derivation $D_n$ with $n$ cuts ($12n + 1$ rules), the cut-free derivation made from it by @alg:cutel-eliminate ($10 \cdot 2^n - 9$ rules), and the derivation found by the prover G4ip. The values are those printed by `seq -growth 10`.
 :::
-
-The proof of @lem:cutel-cut also shows why its induction is on the pair. A cut on $D$ can create cuts on the same formula $D$ (cases 1 and 2), but with lower premises, and the principal case creates cuts on smaller formulas, but with premises of any height.
 
 ::: check chk:cutel-hauptsatz
 1. In the proof of @lem:cutel-cut, which case applies to a cut whose left premise is the axiom $p \Rightarrow p$? What does it become?

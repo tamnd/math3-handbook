@@ -1,12 +1,12 @@
 ---
 title: Ví dụ và các trường hợp thất bại
 source: content/P3-probability-theory/07-lindeberg-feller/04-lind-examples.md
-source_hash: "293e5131"
+source_hash: "8bdac54d"
 translator: agent
 reviewed_by: ""
 ---
 
-Mục này áp dụng @thm:lind-lindeberg-feller cho các mảng của @sec:lind-arrays. Hai trong số đó thỏa mãn điều kiện Lindeberg. Hai mảng còn lại vi phạm điều kiện này theo những cách khác nhau, và tổng của chúng có các giới hạn khác.
+Mục này áp dụng @thm:lind-lindeberg-feller cho các mảng của @sec:lind-arrays.
 
 ## Chu trình, kỷ lục và dấu có trọng số
 
@@ -56,7 +56,7 @@ Cho $Y_k = \pm k$ với xác suất $1/(2k^2)$ mỗi giá trị, và $Y_k = 0$ t
 Thật ra $S_n / \sqrt{n} \to 0$ hầu chắc chắn. Vì $\sum_k \mathbb{P}(Y_k \ne 0) = \sum_k 1/k^2 < \infty$, bổ đề thứ nhất của Borel và Cantelli (@thm:borel-cantelli-first) nói rằng hầu chắc chắn chỉ có hữu hạn $Y_k$ khác $0$. Trên biến cố đó, $S_n$ là hằng số với $n$ lớn, và $S_n / \sqrt{n} \to 0$.
 :::
 
-Phương sai của $S_n$ bằng $n$, nhưng nó nằm trên các biến cố có xác suất nhỏ. Ở đây, thang đo đúng cho $S_n$ không phải là $s_n$. Khi phương sai vô hạn, hoàn toàn không có $s_n$. @sec:lind-stable chỉ ra rằng khi đó tổng các biến Pareto cần thang đo $n^{1/\alpha}$, và giới hạn của chúng là các phân phối ổn định, không phải phân phối chuẩn.
+Phương sai của $S_n$ bằng $n$, nhưng nó nằm trên các biến cố có xác suất nhỏ, nên ở đây $s_n$ không phải là thang đo đúng. Khi phương sai vô hạn, hoàn toàn không có $s_n$, và @sec:lind-stable chỉ ra rằng tổng các biến Pareto cần thang đo $n^{1/\alpha}$ và hội tụ tới các phân phối ổn định, không phải phân phối chuẩn.
 
 ::: check chk:lind-examples
 1. Với $a_k = 1/\sqrt{k}$, hãy xác định xem $S_n / s_n \Rightarrow Z$ hay không.

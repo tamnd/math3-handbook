@@ -1,7 +1,7 @@
 ---
 title: Tôpô của mặt phẳng xạ ảnh thực
 source: content/G2-classical-geometry/08-projective-plane/06-rpp-topology.md
-source_hash: "7bb74722"
+source_hash: "e49abe60"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,13 +38,13 @@ Hai đường thẳng thì chia cắt $\mathbb{RP}^2$. Với các đường th�
 
 ## Dải Möbius
 
-Lấy dải $|y| \le \frac{1}{2}$ trong đĩa, quanh đường kính $y = 0$. Hai đầu của nó là hai cung của đường tròn biên, và phép dán $(x, y) \mapsto (-x, -y)$ biến đầu này lên đầu kia với một nửa vòng quay. Một dải có hai đầu được dán với một nửa vòng quay là một dải Möbius. August Ferdinand Möbius mô tả mặt chỉ có một phía này vào năm 1865 [@mobius1865].
+Lấy dải $|y| \le \frac{1}{2}$ trong đĩa, quanh đường kính $y = 0$. Hai đầu của nó là hai cung của đường tròn biên, và phép dán $(x, y) \mapsto (-x, -y)$ biến đầu này lên đầu kia với một nửa vòng quay. Một dải có hai đầu được dán với một nửa vòng quay là một dải Möbius.
 
 Vậy mỗi đường thẳng của $\mathbb{RP}^2$ có một lân cận là một dải Möbius. Đi một vòng dọc theo đường thẳng $y = 0$ với một mũi tên nhỏ chỉ về phía $y > 0$. Khi bạn quay lại, mũi tên chỉ về phía $y < 0$. Vậy đường thẳng chỉ có một phía, điều này giải thích lại @prop:rpp-line-not-separating. Một mặt chứa một dải Möbius thì không định hướng được, nên $\mathbb{RP}^2$ không định hướng được. Phần còn lại của đĩa là hai chỏm $|y| \ge \frac{1}{2}$, và phép dán nối chúng dọc theo các cung biên thành một đĩa. Vậy $\mathbb{RP}^2$ là một dải Möbius và một đĩa được dán dọc theo các đường tròn biên của chúng.
 
 ## Một đường cônic và phần trong của nó
 
-Đường cônic $x^2 + y^2 = z^2$ là đường tròn đơn vị trong bản đồ $z \ne 0$. Nó không gặp đường thẳng $z = 0$. Phần trong của nó, gồm các điểm với $x^2 + y^2 < z^2$, là một đĩa mở của bản đồ. Phần ngoài của nó, gồm các điểm với $x^2 + y^2 > z^2$, chứa toàn bộ đường thẳng $z = 0$, và là một dải Möbius. Vậy một đường cônic thì chia cắt $\mathbb{RP}^2$, nhưng hai phía của nó có hình dạng khác nhau. Chương 9 cho thấy mọi đường cônic thực không suy biến có một điểm đều trông giống nhau trong $\mathbb{RP}^2$, nên mỗi đường có một đĩa ở trong và một dải Möbius ở ngoài. Hyperbol và parabol của mặt phẳng là những đường cônic như vậy có gặp đường thẳng ở vô cực.
+Đường cônic $x^2 + y^2 = z^2$ là đường tròn đơn vị trong bản đồ $z \ne 0$. Nó không gặp đường thẳng $z = 0$. Phần trong của nó, gồm các điểm với $x^2 + y^2 < z^2$, là một đĩa mở của bản đồ. Phần ngoài của nó, gồm các điểm với $x^2 + y^2 > z^2$, chứa toàn bộ đường thẳng $z = 0$, và là một dải Möbius. Vậy một đường cônic thì chia cắt $\mathbb{RP}^2$, nhưng hai phía của nó có hình dạng khác nhau. Chương 9 cho thấy mọi đường cônic thực không suy biến có một điểm đều trông giống nhau trong $\mathbb{RP}^2$, nên mỗi đường có một đĩa ở trong và một dải Möbius ở ngoài.
 
 ::: check chk:rpp-topology
 1. Trong mô hình đĩa, điểm nào được dán với điểm biên $(\frac{3}{5}, \frac{4}{5})$?

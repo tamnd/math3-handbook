@@ -1,7 +1,7 @@
 ---
 title: Tiêu chuẩn đạo hàm cấp hai
 source: content/N2-multivariable-calculus/07-extrema/03-ext-second-test.md
-source_hash: "529a36c0"
+source_hash: "5d39c91b"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Vậy $f$ có cực tiểu địa phương ngặt tại $\mathbf{a}$.
 3. Vì $H$ không xác định dấu, có các vectơ $\mathbf{u}$ và $\mathbf{v}$ sao cho $\mathbf{u}^{\mathsf T} H \mathbf{u} > 0$ và $\mathbf{v}^{\mathsf T} H \mathbf{v} < 0$. Đặt $\varphi(t) = f(\mathbf{a} + t\mathbf{u})$ với $|t|$ nhỏ. Theo quy tắc dây chuyền, $\varphi'(0) = \nabla f(\mathbf{a}) \cdot \mathbf{u} = 0$, và theo @eq:hder-second-along-segment, $\varphi''(0) = \mathbf{u}^{\mathsf T} H \mathbf{u} > 0$. Tiêu chuẩn của N1 (@thm:second-derivative-test) cho $\varphi$ một cực tiểu địa phương ngặt tại 0, nên $f(\mathbf{a} + t\mathbf{u}) > f(\mathbf{a})$ với $t \ne 0$ nhỏ. Tương tự, $f(\mathbf{a} + t\mathbf{v}) < f(\mathbf{a})$ với $t \ne 0$ nhỏ. Vậy mỗi quả cầu quanh $\mathbf{a}$ chứa những giá trị lớn hơn và những giá trị nhỏ hơn $f(\mathbf{a})$.
 :::
 
-Chứng minh phần 1 cần chặn đều $m$. Nếu không có chặn đó, dạng toàn phương có thể dương theo mỗi hướng nhưng dần tới không trên một dãy các hướng, và phần dư có thể lấn át. @exr:ext-second-test-full cho một chứng minh thứ hai, với phần dư dạng Lagrange.
+@exr:ext-second-test-full cho một chứng minh thứ hai, với phần dư dạng Lagrange.
 
 Định lý không nói gì khi $H$ nửa xác định nhưng không xác định dương hay âm. Khi đó có một trị riêng bằng 0, và các số hạng cấp ba và cao hơn quyết định. @sec:ext-saddle cho thấy những gì có thể xảy ra.
 

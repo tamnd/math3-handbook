@@ -1,12 +1,12 @@
 ---
 title: Chỉ số de Bruijn
 source: content/F7-type-theory/01-untyped-lambda/04-ulc-de-bruijn.md
-source_hash: "0755f890"
+source_hash: "0f82fca4"
 translator: agent
 reviewed_by: ""
 ---
 
-Tên của các biến ràng buộc gây ra toàn bộ công việc của hai mục trước: tương đương α, phép đổi tên, và quy ước che giấu cả hai. De Bruijn đã bỏ các tên đi. Một biến ràng buộc được viết là một số cho biết $\lambda$ nào ràng buộc nó. Khi đó các hạng thức tương đương α là trùng nhau, và phép thế không cần đổi tên. Mọi chương trình của tập sách này, và nhân kiểm tra của Lean, lưu các hạng thức theo cách này.
+Tên của các biến ràng buộc gây ra toàn bộ công việc của hai mục trước: tương đương α, phép đổi tên, và quy ước che giấu cả hai. De Bruijn đã bỏ các tên đi. Một biến ràng buộc được viết là một số cho biết $\lambda$ nào ràng buộc nó. Khi đó các hạng thức tương đương α là trùng nhau, và phép thế không cần đổi tên.
 
 ## Chỉ số
 
@@ -22,7 +22,7 @@ Các hạng thức có chỉ số được định nghĩa bởi các quy tắc s
 Phép dịch của $M$ là $\ulcorner M \urcorner = \ulcorner M \urcorner_{\varnothing}$, với danh sách rỗng. Số thay cho một lần xuất hiện ràng buộc là **chỉ số de Bruijn** của nó: số nút $\lambda$ nằm ngặt giữa lần xuất hiện đó và toán tử ràng buộc của nó.
 :::
 
-Danh sách $\Gamma$ chứa tên của các nút $\lambda$ phía trên vị trí hiện tại, nút gần nhất ở cuối. Một biến tự do giữ tên của nó, như trong Lean, hệ lưu các biến ràng buộc bằng chỉ số và các biến tự do bằng tên. Các chỉ số bắt đầu từ $0$, như các chỉ số của Lean. Chính de Bruijn bắt đầu từ $1$ [@debruijn1972]. Ví dụ,
+Danh sách $\Gamma$ chứa tên của các nút $\lambda$ phía trên vị trí hiện tại, nút gần nhất ở cuối. Một biến tự do giữ tên của nó. Các chỉ số bắt đầu từ $0$, như các chỉ số của Lean. Chính de Bruijn bắt đầu từ $1$ [@debruijn1972]. Ví dụ,
 $$ \ulcorner \lambda x.x(\lambda y.y x)z \urcorner = \lambda.0\,(\lambda.0\,1)\,z. $$
 Biến $x$ thứ nhất nằm dưới một $\lambda$, của chính nó, nên nó nhận $0$; $x$ thứ hai nằm dưới $\lambda y$ rồi tới $\lambda x$, nên nó nhận $1$. @fig:ulc-de-bruijn cho thấy hạng thức này và một hạng thức tương đương α với nó, có cùng phép dịch. Thêm các ví dụ, như gói in ra:
 
@@ -53,7 +53,7 @@ Bước β trên chỉ số là
 $$ (\lambda.M)\, N \;\to\; \mathrm{shift}^{-1}_0\big(M[0 := \mathrm{shift}^1_0(N)]\big). $$ {#eq:ulc-beta-indices}
 :::
 
-Dưới $\lambda$ ngưỡng tăng thêm $1$, vì các chỉ số nhỏ hơn nó giờ trỏ tới các toán tử ràng buộc bên trong hạng thức. Trong phép thế, chỉ số của biến bị thay tăng thêm $1$ dưới mỗi $\lambda$, và $N$ được dịch chuyển $1$ để các chỉ số tự do của nó vẫn trỏ ra ngoài. Trong @eq:ulc-beta-indices, $\lambda$ biến mất, nên các chỉ số của thân trỏ vượt qua nó giảm đi $1$; đối số được dịch chuyển lên trước để việc giảm này giữ nó như cũ. Không bước nào chọn một tên, nên không có gì bị đổi tên. Thuật toán sau đây là ba định nghĩa này; @alg:ulc-parse đưa ra phép dịch.
+Dưới $\lambda$ ngưỡng tăng thêm $1$, vì các chỉ số nhỏ hơn nó giờ trỏ tới các toán tử ràng buộc bên trong hạng thức. Trong phép thế, chỉ số của biến bị thay tăng thêm $1$ dưới mỗi $\lambda$, và $N$ được dịch chuyển $1$ để các chỉ số tự do của nó vẫn trỏ ra ngoài. Trong @eq:ulc-beta-indices, $\lambda$ biến mất, nên các chỉ số của thân trỏ vượt qua nó giảm đi $1$; đối số được dịch chuyển lên trước để việc giảm này giữ nó như cũ. Thuật toán sau đây là ba định nghĩa này; @alg:ulc-parse đưa ra phép dịch.
 
 ::: algorithm alg:ulc-subst (Dịch chuyển và thế trên chỉ số)
 1. đầu vào: một hạng thức $M$ có chỉ số, và $d, c$ cho một phép dịch chuyển, hoặc $j, N$ cho một phép thế
@@ -126,7 +126,7 @@ Bằng quy nạp theo $M$, cho mọi $c$ cùng lúc, vì ngưỡng thay đổi d
 
 ## Trở lại với tên
 
-Để in ra một hạng thức có chỉ số, mỗi $\lambda$ lại cần một tên. Gói giữ tên mà mỗi $\lambda$ từng có, như một gợi ý, và thêm các dấu phẩy trên trong khi tên đó được dùng bên trong thân cho một biến khác. Phép dịch đi và dịch về là một thuật toán.
+Để in ra một hạng thức có chỉ số, mỗi $\lambda$ lại cần một tên. Gói giữ tên mà mỗi $\lambda$ từng có, như một gợi ý. Phép dịch đi và dịch về là một thuật toán.
 
 ::: algorithm alg:ulc-parse (Phân tích, dịch và in ra)
 1. đầu vào: một hạng thức có tên $M$ dưới dạng một xâu

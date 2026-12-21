@@ -2,7 +2,7 @@
 title: A bound and an example
 ---
 
-A problem that asks for the largest number with some property has two halves. Suppose the answer is $N$. The bound shows that no object has more than $N$. The example is one object with exactly $N$. Neither half is enough without the other. A bound without an example may be too generous, and an example without a bound may be too small. The two halves often use different ideas, and an attempt can fail in either of them.
+A problem that asks for the largest number with some property has two halves. Suppose the answer is $N$. The bound shows that no object has more than $N$. The example is one object with exactly $N$. A bound without an example may be too generous, and an example without a bound may be too small.
 
 ## Kings on a chessboard
 
@@ -48,7 +48,7 @@ Neighbours in this list differ by $m$ or by $m - 1$. The first column is at most
 Now let $n < m^2$. Keep the top left $n \times n$ corner of the board for $m^2$, with its rooks. Some rows of the corner lose their rook, and so do some columns. The rooks of the corner number $n$ minus the number of empty rows, and also $n$ minus the number of empty columns. So the corner has as many empty rows as empty columns. Pair them up, and put a new rook at the crossing of each pair. The result is a peaceful placement of $n$ rooks. Each $m \times m$ square of it is an $m \times m$ square of the large board, and it holds a rook of the large board, which we kept. Here we need $m \le n$, which holds since $m - 1 = k \ge 1$ and $n > (m - 1)^2 \ge m - 1$.
 :::
 
-The right side of @fig:cons-opening shows the example for $m = 3$. The rooks climb in steps of three columns, and each group of three rows meets each block of three columns. The bound told us what to aim for: the $k$ blocks of the bound may never all be empty, so the rooks of any $m$ consecutive rows must be spread out.
+The right side of @fig:cons-opening shows the example for $m = 3$. The rooks climb in steps of three columns, and each group of three rows meets each block of three columns.
 
 The case $n = m^2$ also shows how to find an example. The proof of the bound used $k$ consecutive rows and blocks of $k$ columns. In an example where the bound is exact, every set of $m$ consecutive rows must meet every block of $m$ consecutive columns. Rows and columns play the same part, which suggests the swap of $i$ and $j$.
 

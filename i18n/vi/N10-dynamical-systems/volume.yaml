@@ -3,7 +3,7 @@ title: Hệ động lực
 slug: dynamical-systems
 level: undergraduate
 year: 3
-budget: 400
+budget: 429
 prerequisites: [N4, G1]
 lean_lib: N10
 chapters:
@@ -21,6 +21,6 @@ chapters:
   - 12-area-preserving
   - 13-julia-sets
 source: content/N10-dynamical-systems/volume.yaml
-source_hash: "11d1d713"
+source_hash: "96906fe0"
 translator: agent
 reviewed_by: ""

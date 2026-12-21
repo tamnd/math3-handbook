@@ -1,7 +1,7 @@
 ---
 title: Đối ngẫu
 source: content/G2-classical-geometry/08-projective-plane/04-rpp-duality.md
-source_hash: "24af82ca"
+source_hash: "a4f1421f"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Trong $\Pi^*$, tiên đề P1 nói rằng hai đường thẳng phân biệt c�
 Bây giờ cho $S$ là một mệnh đề được chứng minh từ các tiên đề. Chứng minh của nó đúng trong mọi mặt phẳng xạ ảnh, nói riêng trong $\Pi^*$. Đọc trong $\Pi^*$ bằng các từ của $\Pi$, mệnh đề $S$ cho $\Pi^*$ là mệnh đề đối ngẫu cho $\Pi$.
 :::
 
-Đây là **đối ngẫu xạ ảnh**. Chứng minh một định lý là chứng minh luôn định lý đối ngẫu của nó, không tốn thêm gì. Trong mặt phẳng afin không có nguyên lý như vậy, vì hai điểm luôn có một đường thẳng, còn hai đường thẳng có thể không có điểm chung.
+Đây là **đối ngẫu xạ ảnh**. Chứng minh một định lý là chứng minh luôn định lý đối ngẫu của nó, không tốn thêm gì.
 
 ::: example ex:rpp-dual-statements (Các mệnh đề đối ngẫu)
 1. Đối ngẫu của P3 là: có bốn đường thẳng, không có ba đường nào đi qua một điểm.
@@ -33,7 +33,7 @@ Bây giờ cho $S$ là một mệnh đề được chứng minh từ các tiên 
 
 ## Đối ngẫu của $\mathbf{P}^2(F)$
 
-Với mặt phẳng trên một trường, đối ngẫu lại chính là mặt phẳng đó. Điểm $[x : y : z]$ nằm trên đường thẳng $[a : b : c]$ khi $ax + by + cz = 0$. Điều kiện này không đổi khi hai bộ ba đổi vai trò. Vậy ánh xạ gửi điểm $[a : b : c]$ tới đường thẳng $[a : b : c]$, và đường thẳng $[a : b : c]$ tới điểm $[a : b : c]$, là một đẳng cấu từ $\mathbf{P}^2(F)^*$ lên $\mathbf{P}^2(F)$. Trong ngôn ngữ đại số tuyến tính, một đường thẳng là một không gian con $W$ có số chiều $2$ của $F^3$. Nó là hạt nhân của một phần tử khác không của [[dual-space|không gian đối ngẫu]] của $F^3$, duy nhất sai khác một vô hướng. Vậy các đường thẳng của $\mathbf{P}^2(F)$ là các điểm của không gian xạ ảnh của không gian đối ngẫu. @thm:rpp-join-meet đã cho thấy tính đối xứng này: cùng một tích có hướng tìm ra cả đường nối và giao điểm.
+Với mặt phẳng trên một trường, đối ngẫu lại chính là mặt phẳng đó. Điểm $[x : y : z]$ nằm trên đường thẳng $[a : b : c]$ khi $ax + by + cz = 0$. Điều kiện này không đổi khi hai bộ ba đổi vai trò. Vậy ánh xạ gửi điểm $[a : b : c]$ tới đường thẳng $[a : b : c]$, và đường thẳng $[a : b : c]$ tới điểm $[a : b : c]$, là một đẳng cấu từ $\mathbf{P}^2(F)^*$ lên $\mathbf{P}^2(F)$. Trong ngôn ngữ đại số tuyến tính, một đường thẳng là một không gian con $W$ có số chiều $2$ của $F^3$. Nó là hạt nhân của một phần tử khác không của [[dual-space|không gian đối ngẫu]] của $F^3$, duy nhất sai khác một vô hướng. Vậy các đường thẳng của $\mathbf{P}^2(F)$ là các điểm của không gian xạ ảnh của không gian đối ngẫu.
 
 Vậy trong $\mathbf{P}^2(F)$, đối ngẫu của mỗi mệnh đề đúng về điểm và đường thẳng đều đúng, kể cả khi mệnh đề dùng nhiều hơn các tiên đề. @cor:rpp-dual-desargues là một ứng dụng đầu tiên.
 

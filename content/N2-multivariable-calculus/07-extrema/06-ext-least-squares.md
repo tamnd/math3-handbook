@@ -2,7 +2,7 @@
 title: Least squares
 ---
 
-A1 solved the system $A\mathbf{x} = \mathbf{b}$ with more equations than unknowns in the sense of least squares (@def:least-squares-solution). A least squares solution makes the error $\lVert A\mathbf{x} - \mathbf{b} \rVert$ as small as possible. A1 found it with orthogonal projections, and it led to the normal equations $A^{\mathsf T}A\hat{\mathbf{x}} = A^{\mathsf T}\mathbf{b}$ (@thm:normal-equations). Here we find the same equations with calculus, as the critical points of a function of $n$ variables.
+A1 solved the system $A\mathbf{x} = \mathbf{b}$ with more equations than unknowns in the sense of least squares (@def:least-squares-solution): a least squares solution makes the error $\lVert A\mathbf{x} - \mathbf{b} \rVert$ as small as possible. A1 found it with orthogonal projections, which led to the normal equations $A^{\mathsf T}A\hat{\mathbf{x}} = A^{\mathsf T}\mathbf{b}$ (@thm:normal-equations). Here calculus finds them again, as the critical points of a function of $n$ variables.
 
 ## The error as a function
 
@@ -31,7 +31,7 @@ So $\hat{\mathbf{x}}$ is a global minimum point. Conversely, a global minimum po
 ::: lean prop:least-squares-minimum
 :::
 
-The proof does not use the second derivative test. For a polynomial of degree two, Taylor's formula is exact, and @eq:ext-lsq-expansion shows the whole function at once. The Hessian matrix $2A^{\mathsf T}A$ is positive semidefinite for every $A$. In @sec:ext-convex this means that $E$ is convex, and it explains why each critical point is a global minimum.
+The proof does not use the second derivative test: for a polynomial of degree two, Taylor's formula is exact, and @eq:ext-lsq-expansion shows the whole function at once. Since $2A^{\mathsf T}A$ is positive semidefinite, $E$ is convex, and @sec:ext-convex explains why each critical point is a global minimum.
 
 ## Fitting a plane
 

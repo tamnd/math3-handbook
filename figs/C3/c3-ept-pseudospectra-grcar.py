@@ -74,7 +74,8 @@ ALT = ("The complex plane from -1 to 3 across and -3.5 to 3.5 up. Thirty-two bla
 @figure("c3-ept-pseudospectra-grcar", size=(WIDE, 3.6), alt=ALT)
 def pseudospectra_grcar(c):
     c.axes(-1, 3, -3.4, 3.4, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[1, 2],
-           yticks=[-3, -2, -1, 1, 2, 3], origin=(0, 0), zero="", grid=False, over=0.3)
+           yticks=[-3, -2, -1, 1, 2, 3], origin=(0, 0), zero="", grid=False, over=0.3,
+           halo=["x1"])  # the outer contour passes the 1
     for e, col in zip(LEVELS, ("ink", "accent", "muted")):
         for line in LINES[e]:
             c.path(line, color=col, width=0.7)

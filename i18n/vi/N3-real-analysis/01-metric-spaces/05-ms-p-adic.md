@@ -1,12 +1,12 @@
 ---
 title: Khoảng cách p-adic
 source: content/N3-real-analysis/01-metric-spaces/05-ms-p-adic.md
-source_hash: "525c8818"
+source_hash: "fee1da5f"
 translator: agent
 reviewed_by: ""
 ---
 
-Trên đường thẳng, hai số nguyên gần nhau khi hiệu của chúng nhỏ. Lý thuyết số thường dùng một khái niệm khác: hai số nguyên gần nhau khi hiệu của chúng chia hết cho một lũy thừa bậc cao của một số nguyên tố $p$ cố định. Trong hệ cơ số 10, các số 1984 và 3984 có ba chữ số cuối trùng nhau, vì $10^3$ chia hết hiệu của chúng. Với một số nguyên tố thay cho 10, ý tưởng này cho một mêtric trên các số hữu tỉ không giống bất kỳ mêtric nào trước đây.
+Trên đường thẳng, hai số nguyên gần nhau khi hiệu của chúng nhỏ. Lý thuyết số thường dùng một khái niệm khác: hai số nguyên gần nhau khi hiệu của chúng chia hết cho một lũy thừa bậc cao của một số nguyên tố $p$ cố định. Trong hệ cơ số 10, các số 1984 và 3984 có ba chữ số cuối trùng nhau, vì $10^3$ chia hết hiệu của chúng. Với một số nguyên tố thay cho 10, ý tưởng này cho một mêtric trên các số hữu tỉ.
 
 ## Định giá p-adic và giá trị tuyệt đối p-adic
 
@@ -75,9 +75,9 @@ Một không gian mêtric với một siêu mêtric là một **không gian siê
 
 Bất đẳng thức siêu mêtric kéo theo bất đẳng thức tam giác, vì giá trị lớn nhất của hai số không âm không quá tổng của chúng. Khoảng cách $p$-adic trên $\mathbb{Q}$ là một siêu mêtric, và mêtric rời rạc cũng vậy: nếu $x \ne z$ thì $y$ khác $x$ hoặc khác $z$, và giá trị lớn nhất ở vế phải bằng 1. Khoảng cách thông thường trên $\mathbb{R}$ thì không, vì $d(0, 2) = 2 > \max(d(0, 1), d(1, 2)) = 1$.
 
-Hình học của một không gian siêu mêtric thật lạ đối với con mắt quen với mặt phẳng. Trong đó mỗi tam giác đều cân, với hai cạnh bằng nhau dài ít nhất bằng cạnh thứ ba. Thật vậy, cho $x$, $y$ và $z$ là ba điểm, và giả sử $d(x, y) \ne d(y, z)$, với $d(x, y) < d(y, z)$. Bất đẳng thức siêu mêtric cho $d(x, z) \le d(y, z)$. Nó cũng cho $d(y, z) \le \max(d(y, x), d(x, z))$, và giá trị lớn nhất không thể là $d(x, y)$, số này nhỏ hơn $d(y, z)$. Vậy $d(y, z) \le d(x, z)$, và $d(x, z) = d(y, z)$. Hai trong ba cạnh luôn bằng nhau, và cạnh thứ ba không dài hơn.
+Trong một không gian siêu mêtric, mỗi tam giác đều cân, với hai cạnh bằng nhau dài ít nhất bằng cạnh thứ ba. Thật vậy, cho $x$, $y$ và $z$ là ba điểm, và giả sử $d(x, y) \ne d(y, z)$, với $d(x, y) < d(y, z)$. Bất đẳng thức siêu mêtric cho $d(x, z) \le d(y, z)$. Nó cũng cho $d(y, z) \le \max(d(y, x), d(x, z))$, và giá trị lớn nhất không thể là $d(x, y)$, số này nhỏ hơn $d(y, z)$. Vậy $d(y, z) \le d(x, z)$, và $d(x, z) = d(y, z)$. Hai trong ba cạnh luôn bằng nhau, và cạnh thứ ba không dài hơn.
 
-Các hình cầu của một không gian siêu mêtric còn lạ hơn nữa. Với một điểm $a$ của một không gian mêtric và $r > 0$, @sec:ms-balls gọi tập $B(a, r) = \{x \in X : d(a, x) < r\}$ là hình cầu mở, và tập $\overline{B}(a, r)$ gồm các điểm với $d(a, x) \le r$ là hình cầu đóng, bán kính $r$ quanh $a$.
+Với một điểm $a$ của một không gian mêtric và $r > 0$, @sec:ms-balls gọi tập $B(a, r) = \{x \in X : d(a, x) < r\}$ là hình cầu mở, và tập $\overline{B}(a, r)$ gồm các điểm với $d(a, x) \le r$ là hình cầu đóng, bán kính $r$ quanh $a$.
 
 ::: theorem thm:ms-ultrametric-balls (Hình cầu trong một không gian siêu mêtric)
 Cho $(X, d)$ là một không gian siêu mêtric.

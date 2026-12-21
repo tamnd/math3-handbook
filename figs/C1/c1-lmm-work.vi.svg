@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.69pt" height="180.65pt" viewBox="0 0 362.69 180.65">
 <!-- figure c1-lmm-work from figs/C1/c1-lmm-work.py, function plot; fig:lmm-work -->
-<metadata id="m3-figure">{"name": "c1-lmm-work", "source": "figs/C1/c1-lmm-work.py", "function": "plot", "labels": ["fig:lmm-work"], "sha256": "03b4745f689af12a29bf490fa24ae1747ff37b947f676ce974ecea6aed5d4eee", "alt": "Two panels of the error against the number of evaluations of f, both on scales of powers of ten, the evaluations from 10^3 to 10^5 and the error from 10^-12 to 10. Left, e = 0.2: the PECE pair of order 6 has the steepest line and lies below the Dormand-Prince line, by about a factor 30 at 8000 evaluations; the order 4 pair is near Dormand-Prince and the order 2 pair far above. Right, e = 0.5: all PECE lines move up and to the right, Dormand-Prince is now the lowest line, and the order 6 pair comes close to it only for errors below 10^-6."}</metadata>
+<metadata id="m3-figure">{"name": "c1-lmm-work", "source": "figs/C1/c1-lmm-work.py", "function": "plot", "labels": ["fig:lmm-work"], "sha256": "19d9ca79812b298cefc59469fa770da8699395d6ae14fbeaa55e0779b68b37ca", "alt": "Two panels of the error against the number of evaluations of f, both on scales of powers of ten, the evaluations from 10^3 to 10^5 and the error from 10^-12 to 10. Left, e = 0.2: the PECE pair of order 6 has the steepest line and lies below the Dormand-Prince line, by about a factor 30 at 8000 evaluations; the order 4 pair is near Dormand-Prince and the order 2 pair far above. Right, e = 0.5: all PECE lines move up and to the right, Dormand-Prince is now the lowest line, and the order 6 pair comes close to it only for errors below 10^-6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -238,6 +238,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="17.287" y="26.741"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 119.11 48.48 L 96.11 48.48 C 95.56 48.48 95.12 48.93 95.12 49.48 L 95.12 55.79 C 95.12 56.34 95.56 56.78 96.11 56.78 L 119.11 56.78 C 119.66 56.78 120.1 56.34 120.1 55.79 L 120.1 49.48 C 120.1 48.93 119.66 48.48 119.11 48.48 Z M 119.11 48.48 "/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-3-0" x="96.607" y="55.21"/>
 <use xlink:href="#glyph-3-1" x="100.911" y="55.21"/>

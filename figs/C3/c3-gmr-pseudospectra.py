@@ -43,7 +43,8 @@ ALT = ("Two panels. (a) The complex plane from -0.5 to 4.5 with the 40 eigenvalu
 @figure("c3-gmr-pseudospectra", size=(WIDE, 3.0), panels=2, share=False, aspect="auto", alt=ALT)
 def pseudospectra(a, b):
     a.axes(-0.5, 4.5, -1.6, 1.6, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[1, 2, 3, 4],
-           yticks=[-1, 1], origin=(0, 0), zero="0", grid=False, over=0.2)
+           yticks=[-1, 1], origin=(0, 0), zero="0", grid=False, over=0.2,
+           halo=["x4"])
     for e, col in zip(LEVELS, ("ink", "accent", "muted", "accent")):
         for line in LINES[e]:
             a.path(line, color=col, width=0.6)

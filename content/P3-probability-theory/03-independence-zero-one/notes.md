@@ -12,11 +12,11 @@ Pairwise independent bits from a few random bits became a tool of computer scien
 
 ## Where it goes
 
-Chapter 4 proves the strong law of large numbers in general and Kolmogorov's three series theorem, which decides the convergence of the random series of @ex:indep-sign-series. Their events are tail events, so this chapter says that the probability is $0$ or $1$, and Chapter 4 says which. Chapter 9 defines conditional expectation, and the 0-1 laws come back in Chapter 11 as theorems on martingales. Lévy's 0-1 law says that $\mathbb{P}(A \mid X_1, \ldots, X_n) \to \mathbf{1}_A$, and it gives a second proof of Kolmogorov's law. The proof of the strong law by backward martingales uses the Hewitt-Savage law to show that the limit is a constant. Chapter 13 states Blumenthal's 0-1 law for Brownian motion, a 0-1 law for the start of the path. P4 proves the extension theorem of Kolmogorov.
+Chapter 4 proves the strong law of large numbers in general and Kolmogorov's three series theorem, which decides the convergence of the random series of @ex:indep-sign-series. Chapter 9 defines conditional expectation, and the 0-1 laws come back in Chapter 11 as theorems on martingales. Lévy's 0-1 law says that $\mathbb{P}(A \mid X_1, \ldots, X_n) \to \mathbf{1}_A$, and it gives a second proof of Kolmogorov's law. The proof of the strong law by backward martingales uses the Hewitt-Savage law to show that the limit is a constant. Chapter 13 states Blumenthal's 0-1 law for Brownian motion, a 0-1 law for the start of the path. P4 proves the extension theorem of Kolmogorov.
 
 ## Further reading
 
-Rick Durrett (2019) treats independence, the lemmas of Borel and Cantelli, and both 0-1 laws in his second and fourth chapters [@durrett2019, Sections 2.1, 2.3, 2.5 and 4.1]. The longest run of heads is one of his examples. David Williams (1991) gives a short and clear account of the π-system lemma, of independence and of Kolmogorov's law [@williams1991, Chapter 4]. Patrick Billingsley (1995) builds infinite sequences of independent variables on the unit interval and proves both lemmas and the 0-1 law with many examples on runs [@billingsley1995, Sections 4 and 5].
+Rick Durrett (2019) treats independence, the lemmas of Borel and Cantelli, and both 0-1 laws in his second and fourth chapters [@durrett2019, Sections 2.1, 2.3, 2.5 and 4.1]. David Williams (1991) gives a short and clear account of the π-system lemma, of independence and of Kolmogorov's law [@williams1991, Chapter 4]. Patrick Billingsley (1995) builds infinite sequences of independent variables on the unit interval and proves both lemmas and the 0-1 law with many examples on runs [@billingsley1995, Sections 4 and 5].
 
 ## Lean
 

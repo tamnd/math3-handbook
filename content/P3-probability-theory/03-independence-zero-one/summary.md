@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- σ-algebras $\mathcal{F}_i$ are independent when the product rule holds for one event from each of finitely many of them (@def:indep-sigma-algebras). Random variables are independent when their σ-algebras are. On two dice, $\sigma(X)$ and $\sigma(Y)$ pass all $4096$ tests of the product rule.
+- σ-algebras $\mathcal{F}_i$ are independent when the product rule holds for one event from each of finitely many of them (@def:indep-sigma-algebras). Random variables are independent when their σ-algebras are.
 - It is enough to check the product rule on π-systems that generate the σ-algebras (@thm:indep-pi-system). Disjoint groups of independent σ-algebras generate independent σ-algebras (@thm:indep-grouping), so functions of disjoint blocks of an independent sequence are independent.
 - The joint law of independent variables is the product of their laws (@prop:indep-product-law), and the mean of a product is the product of the means (@prop:indep-mean-product). Independent sequences with given laws exist, and Kolmogorov's extension theorem builds a sequence from consistent laws of its finite parts.
 - Pairwise independence is weaker than independence. From $k$ fair bits the sums modulo $2$ give $2^k - 1$ pairwise independent fair bits (@prop:indep-xor). Variances of pairwise independent variables add (@prop:indep-variance-pairwise), so Chebyshev's inequality and the weak law still hold. Such bits need fewer random bits, and this derandomizes algorithms.

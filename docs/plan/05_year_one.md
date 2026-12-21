@@ -521,7 +521,7 @@ The reader has finished school algebra and trigonometry. F1 teaches the reader t
 - Exercises: ★ norms and distances. ★★ the operator norm of a diagonal matrix; the reverse triangle inequality. ★★★ all norms on ℝ^n are equivalent (with compactness from chapter 2); the operator norm of a 2 by 2 matrix from its entries. ★★★★ the unit ball of a norm is a compact convex set, symmetric with 0 inside, and each such set is the unit ball of a norm (Minkowski, 1896). (Lean) the triangle inequality in `EuclideanSpace ℝ (Fin 3)`.
 - Lean: module `Math3/N2/Ch01Rn.lean`. The book's ℝ^n is `EuclideanSpace ℝ (Fin n)`. Mathlib names: `EuclideanSpace`, `EuclideanSpace.norm_eq`, `EuclideanSpace.inner_eq_star_dotProduct`, `EuclideanSpace.single`, `EuclideanSpace.basisFun`, `real_inner_le_norm`, `norm_add_le`, `ContinuousLinearMap.opNorm_le_bound`.
 
-**N2.C2 Open sets, limits and continuity.** 26 pages.
+**N2.C2 Open sets, limits and continuity.** 24 pages.
 
 - Sections:
   - 2.1 Balls, open sets, closed sets, interior, closure, boundary.
@@ -550,7 +550,7 @@ The reader has finished school algebra and trigonometry. F1 teaches the reader t
 - Algorithms: `examples/N2/arclength/`: arc length by inscribed polygons and by Simpson's rule on |γ'|, compared (`alg:arc-length`).
 - Lean: module `Math3/N2/Ch03Curves.lean`. D7 applies: the book's `Math3.N2.arcLength γ a b` is the supremum over partitions, bridged to `eVariationOn` (the total variation, which for a curve in a normed space is its length). The formula `thm:arc-length-integral` for C¹ curves is not in Mathlib in this search; it is proved in `Math3.N2` (target), else `def ArcLengthIntegralFormula : Prop`. Mathlib names: `eVariationOn`, `BoundedVariationOn`, `Path`, `HasDerivAt`, `crossProduct` (for the Frenet frame).
 
-**N2.C4 Partial derivatives and the total derivative.** 28 pages.
+**N2.C4 Partial derivatives and the total derivative.** 26 pages.
 
 - Sections:
   - 4.1 Partial derivatives and directional derivatives.
@@ -592,7 +592,7 @@ The reader has finished school algebra and trigonometry. F1 teaches the reader t
 - Exercises: ★ Hessians of given functions. ★★ the counterexample to Schwarz; x² − y² and log(x² + y²) are harmonic. ★★★ Taylor's formula of order 3 in two variables; a harmonic function on a disc has the mean value property on circles (with the integral of chapter 12). ★★★★ the maximum principle for harmonic functions on bounded domains (Gauss, 1840, in the setting of potential theory). (Lean) symmetry of the second derivative from `second_derivative_symmetric`.
 - Lean: module `Math3/N2/Ch06HigherDerivatives.lean`. D7 applies: `Math3.N2.hessian f x : Matrix (Fin n) (Fin n) ℝ` from second partial derivatives, bridged to `fderiv ℝ (fderiv ℝ f) x` applied to basis vectors. Mathlib names: `second_derivative_symmetric`, `second_derivative_symmetric_of_eventually`, `ContDiffAt.isSymmSndFDerivAt`, `IsSymmSndFDerivAt`, `iteratedFDeriv`, `ftaylorSeries`, `HasFTaylorSeriesUpToOn`, `ContDiff`. Taylor's formula with remainder in several variables is not a named theorem in Mathlib in this search; `thm:taylor-second-order-rn` is proved in `Math3.N2` from N1's Taylor along a segment (target); `thm:taylor-higher-order-rn` is `def TaylorHigherOrderRn : Prop` unless the proof is in reach.
 
-**N2.C7 Extrema.** 24 pages.
+**N2.C7 Extrema.** 28 pages.
 
 - Sections:
   - 7.1 Local extrema and critical points; the gradient vanishes at an interior extremum.
@@ -607,6 +607,8 @@ The reader has finished school algebra and trigonometry. F1 teaches the reader t
 - Exercises: ★ find and classify critical points. ★★ the global maximum of a function on a triangle; the 2 by 2 test from the general test. ★★★ the second derivative test in full; the least squares line by calculus agrees with A1's normal equations. ★★★★ the mountain pass lemma in finite dimensions for coercive functions with two strict local minima (Courant, 1950). (Compute) gradient descent with a fixed step and with a line search on a quadratic and on Rosenbrock's function. (Lean) Fermat's rule from `IsLocalMin.hasFDerivAt_eq_zero`.
 - Algorithms: `examples/N2/graddescent/`: gradient descent with a fixed step and with backtracking (`alg:gradient-descent`).
 - Lean: module `Math3/N2/Ch07Extrema.lean`. The book uses `Matrix.PosDef` for definiteness, with its home in A1 (section 9 of this file). Mathlib names: `IsLocalMin.hasFDerivAt_eq_zero`, `IsLocalMin.fderiv_eq_zero`, `Matrix.PosDef`, `Matrix.det_fin_two`, `ConvexOn`. The second derivative test in several variables is not in Mathlib in this search: `thm:second-derivative-test-rn` is proved in `Math3.N2` from `thm:taylor-second-order-rn` and the compactness of the unit sphere (target), else `def SecondDerivativeTestRn : Prop`.
+
+Budget change (2026-12-21, tamnd/math3-handbook#2507). Chapter 7 came out at about 29.4 bare pages after a trim of its repetition, and the rest is statements, proofs, worked examples and code. Its budget goes from 24 to 28 pages, Chapter 2 (20.5 bare pages) goes from 26 to 24, and Chapter 4 (22.6 bare pages) from 28 to 26. The sum of the chapter budgets stays 425.
 
 **N2.C8 The inverse and implicit function theorems.** 32 pages.
 

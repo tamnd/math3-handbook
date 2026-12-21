@@ -18,8 +18,6 @@ Each ball contains its centre $x$, since $d(x, x) = 0 < r$. In $\mathbb{R}$ the 
 
 ## A gallery of balls
 
-In other metrics the balls take shapes far from discs, and the shapes tell much about a metric.
-
 ::: example ex:ms-ball-gallery (Balls in several metrics)
 1. In the discrete metric, $B(x, r) = \{x\}$ for $r \le 1$ and $B(x, r) = X$ for $r > 1$. The closed ball $\overline{B}(x, 1)$ is all of $X$, while the open ball of the same radius is $\{x\}$.
 2. In the 3-adic distance on $\mathbb{Z}$, the open ball $B(0, 1)$ is the set of the integers $n$ with $|n|_3 < 1$, that is the multiples of 3. It contains $-6$, $-3$, 0, 3 and 6, and none of the integers between them.
@@ -66,7 +64,7 @@ A nonempty set is bounded exactly when its diameter is finite. If $A \subseteq B
 
 ## The distance from a point to a set
 
-The distance from a town to a coast, or from a point to a line in the plane, is a distance from a point to a set. It is the least distance from the point to a point of the set, if there is a least one.
+The distance from a point to a set is the least distance from the point to a point of the set, if there is a least one.
 
 ::: definition def:ms-distance-to-set (Distance from a point to a set)
 Let $A$ be a nonempty set of a metric space $X$, and $x \in X$. The **distance to a set** $A$ from the point $x$ is
@@ -101,7 +99,7 @@ For each $a \in A$, the triangle inequality gives $d(x, A) \le d(x, a) \le d(x, 
 ::: lean prop:ms-distance-to-set-lipschitz
 :::
 
-For $A = \{z\}$ this is @prop:ms-reverse-triangle. In the language of N1, the function $x \mapsto d(x, A)$ satisfies a Lipschitz condition with constant 1. Chapter 5 uses this function to build continuous functions with given values on two disjoint closed sets.
+For $A = \{z\}$ this is @prop:ms-reverse-triangle. In the language of N1, the function $x \mapsto d(x, A)$ satisfies a Lipschitz condition with constant 1.
 
 ::: check chk:ms-balls
 1. Describe the open ball $B(0, 1)$ of $\mathbb{R}$ with the metric $|\arctan x - \arctan y|$.

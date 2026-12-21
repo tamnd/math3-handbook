@@ -1,0 +1,9 @@
+key: fazel2002
+type: thesis
+authors: [Maryam Fazel]
+title: Matrix rank minimization with applications
+school: Stanford University
+year: 2002
+url: https://faculty.washington.edu/mfazel/thesis-final.pdf
+open: true
+note: The PhD thesis that proves the nuclear norm is the convex envelope of the rank on the spectral unit ball, and uses it as a heuristic for rank minimization in control and system identification.

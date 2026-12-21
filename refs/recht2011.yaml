@@ -1,0 +1,12 @@
+key: recht2011
+type: article
+authors: [Benjamin Recht]
+title: A simpler approach to matrix completion
+journal: Journal of Machine Learning Research
+volume: 12
+number: 104
+year: 2011
+pages: 3413-3430
+url: https://www.jmlr.org/papers/v12/recht11a.html
+open: true
+note: Proves exact recovery by nuclear norm minimization from a number of samples of the order of r (n1 + n2) log^2 n2, with a short argument based on a Bernstein inequality for random matrices.
