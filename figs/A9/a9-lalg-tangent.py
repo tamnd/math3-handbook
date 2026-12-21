@@ -67,5 +67,5 @@ def tangent(c):
     c.segment3((-0.6, 0, 0.6), (0.6, 0, -0.6), color="ink", width=0.8, dash="dashed")
     c.label((0.6, 0, -0.6), "h", pos="right", size="footnotesize")
     c.label(tuple(curve(TS[-1])), "e^{th}", pos="right", size="footnotesize", halo=True)
-    c.point((0, 0, 0), label="I", pos="above left")
+    c.point((0, 0, 0), label="I", pos="below left", halo=True)
     c.axes3(length=0.9, labels=("a", "b", "d"))

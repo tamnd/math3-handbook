@@ -70,9 +70,11 @@ def shape(c, M, sp, title):
     c.segment((3 * s, 0), (3 * s, 6 * s), color="ink", width=1.0)
     c.segment((0, 3 * s), (6 * s, 3 * s), color="ink", width=1.0)
     c.polygon([(0, 0), (6 * s, 0), (6 * s, 6 * s), (0, 6 * s)], color="ink", width=1.0)
-    for (bx, by), n in (((1.5, 4.5), "A"), ((4.5, 4.5), "B"), ((1.5, 1.5), "C"), ((4.5, 1.5), "-A^{\\mathsf T}")):
-        c.label((bx * s, by * s), n, pos="center", halo=True)
-    c.text((3 * s, -0.25), title, size="footnotesize")
+    for bx, n in ((1.5, "A"), (4.5, "B")):
+        c.label((bx * s, 6 * s), n, pos="above")
+    for bx, n in ((1.5, "C"), (4.5, "-A^{\\mathsf T}")):
+        c.label((bx * s, 0), n, pos="below")
+    c.text((3 * s, -0.55), title, size="footnotesize")
 
 
 @figure("a9-lalg-classical-shapes", size=(FULL, 2.4), panels=2, alt=ALT)

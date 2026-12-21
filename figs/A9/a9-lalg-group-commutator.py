@@ -49,7 +49,7 @@ def group_commutator(c):
     c.arrow((0, -0.15), (0, 0.65), color="muted", width=0.5)
     c.label((0.6, 0), "y", pos="right", size="footnotesize")
     c.label((0, 0.65), "z", pos="above", size="footnotesize")
-    places = ["left", "above", "right", "left"]
+    places = ["left", "above", "right", "below right"]
     for k, ((pts, name), pos) in enumerate(zip(ARCS, places)):
         yz = [(q[1], q[2]) for q in pts]
         c.path(yz, color="accent" if k < 3 else "ink", width=0.9 if k < 3 else 1.4, arrow="->")
@@ -57,6 +57,6 @@ def group_commutator(c):
         c.label(mid, name, pos=pos, size="footnotesize", halo=True)
     c.point((0, 0), label=r"\mathbf{e}_1", pos="below left")
     c.point((END[1], END[2]), color="accent")
-    c.label((END[1], END[2]), r"C(t)\mathbf{e}_1", pos="right", size="footnotesize", halo=True)
+    c.label((END[1], END[2]), r"C(t)\mathbf{e}_1", pos="above right", size="footnotesize", halo=True)
     c.arrow((0, 0), (0.25, 0), color="ink", dash="dashed")
-    c.label((0.25, 0), r"t^2 L_3 \mathbf{e}_1", pos="below right", size="footnotesize", halo=True)
+    c.label((0.125, 0), r"t^2 L_3 \mathbf{e}_1", pos="below", size="footnotesize", halo=True)

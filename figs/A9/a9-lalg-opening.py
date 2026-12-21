@@ -49,23 +49,23 @@ def cube(c, M, colour):
         c.polygon3([M @ V[i] for i in f], fill=colour, k=0.82, opacity=0.8, edge="ink")
     for i, j in EDGES:
         c.segment3(V[i], V[j], color="muted", width=0.4, dash="dashed")
-    c.segment3((0, 0, 0), (1.05, 0, 0), color="muted", width=0.5)
-    c.label((1.05, 0, 0), "x", pos="right", size="footnotesize")
-    c.segment3((0, 0, 0), (0, 1.05, 0), color="muted", width=0.5)
-    c.label((0, 1.05, 0), "y", pos="right", size="footnotesize")
-    c.segment3((0, 0, 0), (0, 0, 1.05), color="muted", width=0.5)
-    c.label((0, 0, 1.05), "z", pos="above", size="footnotesize")
+    c.segment3((0, 0, 0), (1.2, 0, 0), color="muted", width=0.5)
+    c.label((1.2, 0, 0), "x", pos="right", size="footnotesize", halo=True)
+    c.segment3((0, 0, 0), (0, 1.2, 0), color="muted", width=0.5)
+    c.label((0, 1.2, 0), "y", pos="right", size="footnotesize", halo=True)
+    c.segment3((0, 0, 0), (0, 0, 1.2), color="muted", width=0.5)
+    c.label((0, 0, 1.2), "z", pos="above", size="footnotesize", halo=True)
 
 
 @figure("a9-lalg-opening", size=(FULL, 2.0), panels=3, view=(-35, 22), alt=ALT)
 def opening(a, b, c):
     cube(a, XY, "accent")
-    a.text((0, -1.05), "x, then y", size="footnotesize")
+    a.text((0, -1.05), "x, then y", size="footnotesize", halo=True)
     cube(b, YX, "accent")
-    b.text((0, -1.05), "y, then x", size="footnotesize")
+    b.text((0, -1.05), "y, then x", size="footnotesize", halo=True)
     for M, colour, dash in ((XY, "accent", "solid"), (YX, "ink", "dashed")):
         for i, j in EDGES:
             p, q = M @ V[i], M @ V[j]
             c.segment((p[0], p[1]), (q[0], q[1]), color=colour, width=0.8, dash=dash)
     c.point((0, 0))
-    c.text((0, -1.05), "both, from above", size="footnotesize")
+    c.text((0, -1.05), "both, from above", size="footnotesize", halo=True)

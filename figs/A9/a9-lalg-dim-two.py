@@ -49,5 +49,5 @@ def dim_two(left, right):
         right.arrow((a, b), (float(img[0]), float(img[1])), color="accent", width=0.8)
         right.point((a, b))
         right.point((0, b), hollow=True, color="accent")
-    left.text((0, -1.95), "[x, y] = 0", size="footnotesize")
-    right.text((0, -1.95), "[x, y] = y", size="footnotesize")
+    left.label((0, -1.95), "[x, y] = 0", pos="center", size="footnotesize")
+    right.label((0, -1.95), "[x, y] = y", pos="center", size="footnotesize")

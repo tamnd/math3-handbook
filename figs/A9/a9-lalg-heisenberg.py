@@ -29,7 +29,7 @@ ALT = ("A 3 by 3 grid. The diagonal and the cells below it are grey. Above the d
        "from x and from y to z, marked [x, y] = z.")
 
 
-@figure("a9-lalg-heisenberg", size=(WIDE, 2.2), alt=ALT)
+@figure("a9-lalg-heisenberg", size=(WIDE, 1.9), alt=ALT)
 def heisenberg(c):
     s = 0.7
     names = {(1, 2): "x", (2, 3): "y", (1, 3): "z"}
@@ -42,4 +42,4 @@ def heisenberg(c):
     cx, cy = 2.5 * s, 2.5 * s
     c.path([(1.5 * s, 3.05 * s), (2 * s, 3.35 * s), (cx - 0.05, 3.05 * s)], color="accent", arrow="->", smooth=True)
     c.path([(3.05 * s, 1.5 * s), (3.35 * s, 2 * s), (3.05 * s, cy - 0.05)], color="accent", arrow="->", smooth=True)
-    c.label((3.4 * s, 2.9 * s), "[x, y] = z", pos="right", size="footnotesize")
+    c.label((3.3 * s, 3.2 * s), "[x, y] = z", pos="right", size="footnotesize")

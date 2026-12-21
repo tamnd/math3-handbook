@@ -48,8 +48,10 @@ def sl2_table(left, right):
     for p, n in ((pe, "e"), (ph, "h"), (pf, "f")):
         left.circle(p, 0.22, color="accent", fill=tint("accent", 0.85))
         left.label(p, n, pos="center")
-    left.arrow((1.05, 1.55), (0.15, 0.25), color="accent", label=r"\times 2", pos="left")
-    left.arrow((1.35, 1.55), (2.25, 0.25), color="accent", label=r"\times (-2)", pos="right")
+    left.arrow((1.05, 1.55), (0.15, 0.25), color="accent")
+    left.label((0.6, 0.9), r"\times 2", pos="left", color="accent")
+    left.arrow((1.35, 1.55), (2.25, 0.25), color="accent")
+    left.label((1.8, 0.9), r"\times (-2)", pos="right", color="accent")
     left.segment((0.25, 0), (2.15, 0), color="muted", width=0.6)
     left.arrow((1.2, 0.05), (1.2, 1.5), color="ink", dash="dashed")
     left.label((1.2, 0), "[e, f] = h", pos="below", size="footnotesize")
