@@ -49,6 +49,9 @@ symbols:
     meaning: degree, one of 360 equal parts of a full turn
     concept: degree
     volume: S7
+    local:
+      - meaning: the polar set of a set A of a normed space, the functionals f with |f(x)| <= 1 on A, as A^\circ
+        scope: N7/07-weak-topologies
   # S9 Ratio and Rate
   - latex: ". : ."
     meaning: "the ratio of two quantities, read \"to\", as in 3 : 2 for 3 cups of flour to 2 eggs"
@@ -4628,6 +4631,8 @@ symbols:
     local:
       - scope: N6
         meaning: the Dirac measure at a point
+      - scope: N7
+        meaning: the Dirac measure at a point t of a compact space, the functional u -> u(t) on C(K)
       - scope: G5/06-singular-homology
         meaning: the i-th face map of the standard simplex, as delta_i
       - scope: A8
@@ -4889,6 +4894,9 @@ symbols:
     meaning: a partial function from one set to another
     concept: partial-function
     volume: F5
+    local:
+      - meaning: x_n tends weakly to x in a normed space, as x_n \rightharpoonup x
+        scope: N7
   - latex: '. \downarrow'
     meaning: is defined, said of the value of a partial function
     concept: partial-function
@@ -6707,6 +6715,15 @@ symbols:
   - latex: '\operatorname{ba}(.)'
     meaning: the space of the bounded additive set functions that vanish on the null sets of a measure mu, with the total variation norm
     concept: signed-measure
+    volume: N7
+  # N7 Functional Analysis, Chapter 7
+  - latex: '\overline{B}_X'
+    meaning: the closed unit ball of a normed space X, the x with ||x|| <= 1
+    concept: closed-ball
+    volume: N7
+  - latex: '\overline{\operatorname{conv}} .'
+    meaning: the closed convex hull of a set, the closure of its convex hull
+    concept: closed-convex-hull
     volume: N7
   # G5 Algebraic Topology, Chapter 2
   - latex: '. \simeq_p .'
