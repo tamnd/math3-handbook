@@ -1,0 +1,9 @@
+title: "Đồng điều đơn hình và đồng điều kỳ dị"
+budget: 38
+concepts: [chain-complex-abelian, boundary-homomorphism, homology-group, chain-map, chain-homotopy, standard-simplex, simplicial-complex, delta-complex, simplicial-homology, singular-simplex, singular-chain, singular-homology, reduced-homology, hurewicz-homomorphism, betti-number-space]
+figures: [g5-shom-opening, g5-shom-simplices, g5-shom-boundary, g5-shom-torus-delta, g5-shom-rp2-delta, g5-shom-klein-delta, g5-shom-snf, g5-shom-prism, g5-shom-hurewicz]
+sources: [euler1758, riemann1857, betti1871, poincare1895, poincare1899b, poincare1900, alexander1915, noether1925, eilenberg1944, dieudonne1989, hatcher2002, eilenbergsteenrod1952, mathlib2026]
+source: content/G5-algebraic-topology/06-singular-homology/chapter.yaml
+source_hash: "00000000"
+translator: agent
+reviewed_by: ""
