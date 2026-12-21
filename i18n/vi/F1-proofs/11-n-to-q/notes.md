@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F1-proofs/11-n-to-q/notes.md
-source_hash: "12ab0b76"
+source_hash: "3b7b6436"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,4 +22,4 @@ Chương 1 của N1 lấy số thực là một trường sắp thứ tự đầ
 
 ## Sách khác
 
-Cuốn “Analysis I” của Tao bắt đầu từ các tiên đề Peano và xây dựng các số nguyên, các số hữu tỉ và các số thực trong những chương đầu, với nhiều bài tập yêu cầu bạn chứng minh từng quy tắc [@tao2016]. Cuốn “Foundations of Analysis” của Landau trình bày mọi chứng minh một cách đầy đủ [@landau1930]. Tiểu luận của Dedekind đến nay vẫn dễ đọc, và bản dịch tiếng Anh của nó được phát hành miễn phí [@dedekind1888]. Cuốn “How to Prove It” của Velleman xây dựng các số nguyên và các số hữu tỉ dưới dạng tập thương trong chương về quan hệ [@velleman2019], và cuốn “Book of Proof” của Hammack đưa ra cùng các phép xây dựng ở dạng ngắn hơn [@hammack2018]. Cuốn “Naive Set Theory” của Halmos xây dựng các số tự nhiên từ các tập hợp và chứng minh định lý đệ quy [@halmos1960]. Natural Number Game cho bạn chứng minh các quy tắc của @sec:nat-arithmetic bằng Lean, trong một trình duyệt web, từng màn một [@buzzard2023]. Bản thân Lean định nghĩa $\mathbb{Q}$. Trong Mathlib, tệp `Mathlib/Data/Rat/Defs.lean` chứng minh các quy tắc đầu tiên của nó, và tệp `Mathlib/Basic/Real/Basic.lean` định nghĩa $\mathbb{R}$ [@mathlib2026].
+Cuốn “Analysis I” của Tao bắt đầu từ các tiên đề Peano và xây dựng các số nguyên, các số hữu tỉ và các số thực trong những chương đầu, với nhiều bài tập yêu cầu bạn chứng minh từng quy tắc [@tao2016]. Cuốn “Foundations of Analysis” của Landau trình bày mọi chứng minh một cách đầy đủ [@landau1930]. Tiểu luận của Dedekind đến nay vẫn dễ đọc, và bản dịch tiếng Anh của nó được phát hành miễn phí [@dedekind1888]. Cuốn “How to Prove It” của Velleman xây dựng các số nguyên và các số hữu tỉ dưới dạng tập thương trong chương về quan hệ [@velleman2019], và cuốn “Book of Proof” của Hammack đưa ra cùng các phép xây dựng ở dạng ngắn hơn [@hammack2018]. Cuốn “Naive Set Theory” của Halmos xây dựng các số tự nhiên từ các tập hợp và chứng minh định lý đệ quy [@halmos1960]. Natural Number Game cho bạn chứng minh các quy tắc của @sec:nat-arithmetic bằng Lean, trong một trình duyệt web, từng màn một [@buzzard2023]. Bản thân Lean định nghĩa $\mathbb{Q}$. Trong Mathlib, tệp `Mathlib/Data/Rat/Defs.lean` chứng minh các quy tắc đầu tiên về số hữu tỉ, và tệp `Mathlib/Basic/Real/Basic.lean` định nghĩa $\mathbb{R}$ [@mathlib2026].
