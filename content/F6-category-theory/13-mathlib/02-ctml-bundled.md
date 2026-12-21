@@ -39,7 +39,7 @@ The same pattern gives the categories of Chapters 1 and 2.
 | `ModuleCat R` | modules over a ring `R` | `hom' : M →ₗ[R] N` |
 | `TopCat` | topological spaces | `hom' : C(X, Y)` |
 
-So the abelian groups form the category `AddCommGrpCat`, the rings `RingCat` and the spaces `TopCat`, with the continuous maps `C(X, Y)` as the homomorphisms of spaces. Here are three facts read off the field `hom`.
+So the abelian groups form the category `AddCommGrpCat`, the rings `RingCat` and the spaces `TopCat`, with the continuous maps `C(X, Y)` as the homomorphisms of spaces. Here are three facts read off the field `hom'`.
 
 ```lean
 example (G H : GrpCat) (f : G ⟶ H) : G →* H := f.hom
