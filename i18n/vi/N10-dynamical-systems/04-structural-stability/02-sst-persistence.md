@@ -1,12 +1,12 @@
 ---
 title: Sự tồn tại tiếp của các điểm bất động hyperbolic
 source: content/N10-dynamical-systems/04-structural-stability/02-sst-persistence.md
-source_hash: "e2ab5161"
+source_hash: "a4a2f162"
 translator: agent
 reviewed_by: ""
 ---
 
-Một điểm bất động của $f$ là một không điểm của $f(x) - x$. Nếu $Df(p) - I$ khả nghịch tại không điểm $p$, tức là $1$ không phải là một trị riêng của $Df(p)$, thì định lý hàm ẩn cho thấy một thay đổi nhỏ của hàm dịch chuyển không điểm một chút và không phá hủy nó. Mục này chứng minh điều đó cho một điểm bất động hyperbolic bằng một ánh xạ co, và chỉ ra rằng điểm đó vẫn là hyperbolic.
+Một điểm bất động của $f$ là một không điểm của $f(x) - x$. Nếu $Df(p) - I$ khả nghịch tại không điểm $p$, tức là $1$ không phải là một trị riêng của $Df(p)$, thì một thay đổi nhỏ của hàm dịch chuyển không điểm một chút và không phá hủy nó. Đó là nội dung của định lý hàm ẩn. Mục này chứng minh điều đó cho một điểm bất động hyperbolic bằng một ánh xạ co, và chỉ ra rằng điểm đó vẫn là hyperbolic.
 
 ## Các điểm bất động dịch chuyển liên tục
 

@@ -2,7 +2,7 @@
 title: Persistence of hyperbolic fixed points
 ---
 
-A fixed point of $f$ is a zero of $f(x) - x$. If $Df(p) - I$ is invertible at the zero $p$, that is if $1$ is not an eigenvalue of $Df(p)$, the implicit function theorem shows that a small change of the function moves the zero a little and does not destroy it. This section proves this for a hyperbolic fixed point by a contraction, and shows that the point stays hyperbolic.
+A fixed point of $f$ is a zero of $f(x) - x$. If $Df(p) - I$ is invertible at the zero $p$, that is if $1$ is not an eigenvalue of $Df(p)$, a small change of the function moves the zero a little and does not destroy it. This is the implicit function theorem. This section proves this for a hyperbolic fixed point by a contraction, and shows that the point stays hyperbolic.
 
 ## Fixed points move continuously
 

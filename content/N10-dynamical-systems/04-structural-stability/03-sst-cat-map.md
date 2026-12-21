@@ -81,7 +81,7 @@ for s := 0; s < n*n; s++ {
 }
 ```
 
-On the grid of $5 \times 5$ points the fixed point $0$ is one orbit, and the other $24$ points form two orbits of length $2$ and two of length $10$, so the period is $10$. A picture of $101 \times 101$ pixels returns after $25$ steps, and one of $100 \times 100$ pixels only after $150$.
+The package `torus` also computes the order of $A$ modulo $N$ and the Pisano period, and its tests check that the three agree for $3 \le N \le 120$. On the grid of $5 \times 5$ points the fixed point $0$ is one orbit, and the other $24$ points form two orbits of length $2$ and two of length $10$, so the period is $10$. A picture of $101 \times 101$ pixels returns after $25$ steps, and one of $100 \times 100$ pixels only after $150$.
 
 ::: figure fig:sst-cat-periods {fig=n10-sst-cat-periods width=0.7}
 The period of the cat map on the grid of $N \times N$ points, computed by @alg:sst-cat-period, for $N = 2, \ldots, 120$, with the line $3N$ (dashed). The period never exceeds $3N$, and it equals $3N$ only at $N = 10$ and $N = 50$. It can be much smaller: $25$ for $N = 101$ and $12$ for $N = 144$.

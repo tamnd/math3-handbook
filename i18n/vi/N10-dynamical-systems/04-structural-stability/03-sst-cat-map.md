@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ con mèo
 source: content/N10-dynamical-systems/04-structural-stability/03-sst-cat-map.md
-source_hash: "8d91ce57"
+source_hash: "2e1149aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ for s := 0; s < n*n; s++ {
 }
 ```
 
-Trên lưới $5 \times 5$ điểm, điểm bất động $0$ là một quỹ đạo, và $24$ điểm còn lại tạo thành hai quỹ đạo độ dài $2$ và hai quỹ đạo độ dài $10$, nên chu kỳ là $10$. Một bức ảnh $101 \times 101$ điểm ảnh trở lại sau $25$ bước, còn một bức ảnh $100 \times 100$ điểm ảnh chỉ trở lại sau $150$ bước.
+Gói `torus` cũng tính cấp của $A$ modulo $N$ và chu kỳ Pisano, và các bài kiểm thử của nó kiểm tra rằng ba giá trị trùng nhau với $3 \le N \le 120$. Trên lưới $5 \times 5$ điểm, điểm bất động $0$ là một quỹ đạo, và $24$ điểm còn lại tạo thành hai quỹ đạo độ dài $2$ và hai quỹ đạo độ dài $10$, nên chu kỳ là $10$. Một bức ảnh $101 \times 101$ điểm ảnh trở lại sau $25$ bước, còn một bức ảnh $100 \times 100$ điểm ảnh chỉ trở lại sau $150$ bước.
 
 ::: figure fig:sst-cat-periods {fig=n10-sst-cat-periods width=0.7}
 Chu kỳ của ánh xạ con mèo trên lưới $N \times N$ điểm, tính bằng @alg:sst-cat-period, với $N = 2, \ldots, 120$, cùng đường thẳng $3N$ (nét đứt). Chu kỳ không bao giờ vượt quá $3N$, và nó bằng $3N$ chỉ tại $N = 10$ và $N = 50$. Nó có thể nhỏ hơn nhiều: $25$ với $N = 101$ và $12$ với $N = 144$.
