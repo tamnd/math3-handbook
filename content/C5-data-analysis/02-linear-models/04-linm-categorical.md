@@ -14,6 +14,7 @@ At the same weight, a European car gets 0.97 miles per gallon more than an Ameri
 
 The model @eq:linm-additive fits parallel lines. To let the slopes differ, add the columns $x d_{\mathrm E}$ and $x d_{\mathrm J}$. An **interaction term** is a column that is the product of two columns of the design. It lets the effect of one predictor depend on the other. P2 used one for two lines (@ex:ols-interaction), and the [[interaction-effect|interaction]] of two factors is the same idea (@def:anova-interaction). The full model has six columns, $\mathbf{1}, d_{\mathrm E}, d_{\mathrm J}, x, x d_{\mathrm E}, x d_{\mathrm J}$, and fits the lines of @fig:linm-interaction:
 $$ \hat y = 43.148 + 1.125\, d_{\mathrm E} + 11.112\, d_{\mathrm J} - 6.854\, x + 0.004\, x d_{\mathrm E} - 3.865\, x d_{\mathrm J} , \qquad \mathrm{RSS} = 6982.8 . $$ {#eq:linm-full}
+
 | region | cars | line | weight in the data |
 | --- | --- | --- | --- |
 | USA | 245 | $43.148 - 6.854\, x$ | 1800 to 5140 pounds |
