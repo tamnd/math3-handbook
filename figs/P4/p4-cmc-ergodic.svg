@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.04pt" height="159.73pt" viewBox="0 0 376.04 159.73">
 <!-- figure p4-cmc-ergodic from figs/P4/p4-cmc-ergodic.py, function ergodic; fig:cmc-ergodic -->
-<metadata id="m3-figure">{"name": "p4-cmc-ergodic", "source": "figs/P4/p4-cmc-ergodic.py", "function": "ergodic", "labels": ["fig:cmc-ergodic"], "sha256": "243a14850bd9d5123e00391c8868b9253b3cb2003841f549a279f189cfdaf9cb", "alt": "Five wiggly curves against n from 10 to 100000 on a log scale. Two start near 0, the others near 10, 20 and 40. All five come together and settle at the dashed level 2 by the right end."}</metadata>
+<metadata id="m3-figure">{"name": "p4-cmc-ergodic", "source": "figs/P4/p4-cmc-ergodic.py", "function": "ergodic", "labels": ["fig:cmc-ergodic"], "sha256": "bd64bcd4131a2994706dc6a233457f24a63fcb9041e890f635996e7542819bc2", "alt": "Five wiggly curves against n from 10 to 100000 on a log scale. Two start near 0, the others near 10, 20 and 40. All five come together and settle at the dashed level 2 by the right end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

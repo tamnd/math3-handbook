@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.28pt" height="136.37pt" viewBox="0 0 374.28 136.37">
 <!-- figure p4-cmc-invariant from figs/P4/p4-cmc-invariant.py, function invariant; fig:cmc-invariant -->
-<metadata id="m3-figure">{"name": "p4-cmc-invariant", "source": "figs/P4/p4-cmc-invariant.py", "function": "invariant", "labels": ["fig:cmc-invariant"], "sha256": "005a65c5f7abc09052ff3150006c91cc34b35d73c15e2f8f641cc980fc77ce53", "alt": "Bars at y = 0 to 10 that fall from 1 by a factor of about two thirds at each step, with a dot on top of each bar at the value (2/3) to the power y."}</metadata>
+<metadata id="m3-figure">{"name": "p4-cmc-invariant", "source": "figs/P4/p4-cmc-invariant.py", "function": "invariant", "labels": ["fig:cmc-invariant"], "sha256": "f1152e779bcb3df85045d24debc762dc25f490aaf6ea4a7a28d25f2cd9c93de7", "alt": "Bars at y = 0 to 10 that fall from 1 by a factor of about two thirds at each step, with a dot on top of each bar at the value (2/3) to the power y."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

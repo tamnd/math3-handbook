@@ -15,20 +15,29 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $S$ | a countable state space | @sec:cmc-opening |
-| $P$, $P^n(x, y)$ | the transition matrix and its $n$-step entries | @sec:cmc-opening |
-| $a$, $b$ | the probabilities of the steps from dry to wet and from wet to dry | @sec:cmc-opening |
-| $\mathbb{P}_x$, $\mathbb{E}_x$ | the law of the chain from $x$ and its expectation | @sec:cmc-hitting |
-| $\mathbb{P}_\mu$ | the law of the chain with the initial law $\mu$ | @sec:cmc-hitting |
+| $P$ | the transition matrix of a chain on $S$ | @sec:cmc-opening |
+| $P^n(x, y)$ | the $n$-step transition probability from $x$ to $y$ | @sec:cmc-opening |
+| $a$ | the probability of a step from dry to wet | @sec:cmc-opening |
+| $b$ | the probability of a step from wet to dry | @sec:cmc-opening |
+| $\mathbb{P}_x$ | the law of the canonical chain that starts at $x$ | @sec:cmc-hitting |
+| $\mathbb{E}_x$ | the expectation under $\mathbb{P}_x$ | @sec:cmc-hitting |
+| $\mathbb{P}_\mu$ | the law of the canonical chain with the initial law $\mu$ | @sec:cmc-hitting |
 | $\theta_n$ | the shift by $n$ steps of a path | @sec:cmc-hitting |
-| $\tau_A$, $\tau_x$ | the first time in $A$, and the first time at $x$ | @sec:cmc-hitting |
-| $\tau_x^+$, $\tau_x^{(k)}$ | the first return time to $x$, and the time of the $k$-th return | @sec:cmc-hitting |
-| $m_x$ | the mean return time $\mathbb{E}_x[\tau_x^+]$ | @sec:cmc-hitting |
-| $E_k$, $L_k$ | the $k$-th excursion from $x$ and its length | @sec:cmc-excursions |
+| $\tau_A$ | the hitting time of a set $A$ | @sec:cmc-hitting |
+| $\tau_x^+$ | the first return time to $x$ | @sec:cmc-hitting |
+| $\tau_x^{(k)}$ | the time of the $k$-th return to $x$ | @sec:cmc-hitting |
+| $m_x$ | the mean return time to $x$ | @sec:cmc-hitting |
+| $E_k$ | the $k$-th excursion from a state | @sec:cmc-excursions |
+| $L_k$ | the length of the $k$-th excursion | @sec:cmc-excursions |
 | $V_x(n)$ | the number of visits to $x$ before the time $n$ | @sec:cmc-excursions |
-| $\lambda$ | an invariant measure, and $1 - a - b$ in @ex:cmc-rain-forecast | @sec:cmc-invariant |
-| $\mu_x$ | the excursion measure, the mean visits in an excursion from $x$ | @sec:cmc-invariant |
-| $\pi$, $\pi(f)$ | the stationary law, and the mean of $f$ under it | @sec:cmc-positive |
-| $p_k$, $q_k$, $w_k$ | the rates of a birth and death chain and its invariant measure | @sec:cmc-positive |
+| $\lambda$ | an invariant measure of a chain | @sec:cmc-invariant |
+| $\mu_x$ | the excursion measure, the mean number of visits in an excursion from $x$ | @sec:cmc-invariant |
+| $\pi$ | a stationary law | @sec:cmc-positive |
+| $\pi(f)$ | the mean of $f$ under the stationary law | @sec:cmc-ergodic |
+| $p_k$ | the probability of a step up from $k$ in a birth and death chain | @sec:cmc-positive |
+| $q_k$ | the probability of a step down from $k$ in a birth and death chain | @sec:cmc-positive |
+| $w_k$ | the invariant measure of a birth and death chain | @sec:cmc-positive |
 | $\tilde P$ | the product chain of two copies of $P$ | @sec:cmc-convergence |
-| $d_{TV}$ | the total variation distance | @sec:cmc-convergence |
-| $d$, $C_r$ | the period and the cyclic classes | @sec:cmc-convergence |
+| $d_{TV}(\mu, \nu)$ | the total variation distance | @sec:cmc-convergence |
+| $d$ | the period of a chain | @sec:cmc-convergence |
+| $C_r$ | a cyclic class of a chain of period $d$ | @sec:cmc-convergence |

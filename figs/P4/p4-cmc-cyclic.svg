@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.77pt" viewBox="0 0 378.1 154.77">
 <!-- figure p4-cmc-cyclic from figs/P4/p4-cmc-cyclic.py, function cyclic; fig:cmc-cyclic -->
-<metadata id="m3-figure">{"name": "p4-cmc-cyclic", "source": "figs/P4/p4-cmc-cyclic.py", "function": "cyclic", "labels": ["fig:cmc-cyclic"], "sha256": "a3233218243b1aea8447ee83f5bd5c8adbaf914c91edcfaec915ea2b6887af79", "alt": "Two panels. (a) Six circles in three pairs at the corners of a triangle, labelled C_0 with 0 and 1, C_1 with 2 and 3, and C_2 with 4 and 5. Arrows go only from C_0 to C_1, from C_1 to C_2 and from C_2 to C_0. (b) Dots for P^n(0, 0) against n from 0 to 36: zero unless n is a multiple of 3, and on the multiples of 3 they approach the dashed level 5/7. A curve of running means approaches the lower level 5/21."}</metadata>
+<metadata id="m3-figure">{"name": "p4-cmc-cyclic", "source": "figs/P4/p4-cmc-cyclic.py", "function": "cyclic", "labels": ["fig:cmc-cyclic"], "sha256": "ea33a88ec4235f8c2c5c683c4a0f4285e6943a575487985ab1df8c9ae1d2f052", "alt": "Two panels. (a) Six circles in three pairs at the corners of a triangle, labelled C_0 with 0 and 1, C_1 with 2 and 3, and C_2 with 4 and 5. Arrows go only from C_0 to C_1, from C_1 to C_2 and from C_2 to C_0. (b) Dots for P^n(0, 0) against n from 0 to 36: zero unless n is a multiple of 3, and on the multiples of 3 they approach the dashed level 5/7. A curve of running means approaches the lower level 5/21."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

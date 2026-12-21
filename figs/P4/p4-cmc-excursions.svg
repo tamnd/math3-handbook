@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.48pt" height="155.13pt" viewBox="0 0 376.48 155.13">
 <!-- figure p4-cmc-excursions from figs/P4/p4-cmc-excursions.py, function excursions; fig:cmc-excursions -->
-<metadata id="m3-figure">{"name": "p4-cmc-excursions", "source": "figs/P4/p4-cmc-excursions.py", "function": "excursions", "labels": ["fig:cmc-excursions"], "sha256": "5406615ebe72fb5205afb2a79cc743e6752d295a65adc69d6c3aa9fdd59a5c54", "alt": "Two panels. (a) A path that starts at 0, rises in small bumps and falls back to 0 many times over 120 steps; the stretches between returns to 0 are shaded in turn. (b) Bars for the lengths 1, 2, 4, 6 and so on of 20000 excursions, falling fast, with a dot on top of each bar at its probability."}</metadata>
+<metadata id="m3-figure">{"name": "p4-cmc-excursions", "source": "figs/P4/p4-cmc-excursions.py", "function": "excursions", "labels": ["fig:cmc-excursions"], "sha256": "afcc8c778e2b5eb787e6f62b053cc2353207ecbdf05c1df85f296b24eaa5ec64", "alt": "Two panels. (a) A path that starts at 0, rises in small bumps and falls back to 0 many times over 120 steps; the stretches between returns to 0 are shaded in turn. (b) Bars for the lengths 1, 2, 4, 6 and so on of 20000 excursions, falling fast, with a dot on top of each bar at its probability."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

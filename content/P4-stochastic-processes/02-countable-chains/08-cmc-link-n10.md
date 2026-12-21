@@ -4,7 +4,7 @@ title: "Link: stationary chains in N10"
 
 This section compares Section 2.6 with the ergodic theory of N10. Nothing later depends on it.
 
-## Stationary chains as dynamical systems {#sec:cmc-link-n10 link=N10}
+## Stationary chains as dynamical systems {#sec:cmc-stationary-shift link=N10}
 
 N10 studies a continuous map $f$ of a compact metric space $X$, and the Birkhoff averages $A_n \varphi(x)$ of a function $\varphi$ along the orbit of $x$ (@def:erg-birkhoff-average). A chain on a finite set $S$ gives such a map. Let $X = S^{\mathbb{N}}$ be the space of paths, with the distance $2^{-k}$ between two paths that first differ at the time $k$. This space is compact. The shift $\theta(\omega)_n = \omega_{n+1}$ is continuous, and $\theta^k \omega$ is the path from the time $k$ on. For $\varphi(\omega) = f(\omega_0)$, the Birkhoff average $A_n \varphi(\omega)$ is the time average $\frac1n \sum_{k<n} f(\omega_k)$ of @thm:cmc-ergodic.
 

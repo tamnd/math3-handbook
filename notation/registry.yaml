@@ -590,6 +590,8 @@ symbols:
         meaning: 'the block diagonal preconditioner $\operatorname{diag}(A, S)$'
       - scope: G5/06-singular-homology
         meaning: the prism operator of a homotopy, from C_n(X) to C_{n+1}(Y)
+      - scope: P4/02-countable-chains
+        meaning: the transition matrix of a chain on a countable space
   - latex: 'Q'
     meaning: a matrix with orthonormal columns
     concept: qr-factorization
@@ -699,6 +701,8 @@ symbols:
         meaning: a sketch matrix, a random matrix with m rows that multiplies a tall matrix or a vector of length n
       - scope: C5/06-model-selection
         meaning: the smoother matrix of a linear fit, with y-hat = S y
+      - scope: P4/02-countable-chains
+        meaning: a countable state space
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -1901,6 +1905,8 @@ symbols:
         scope: P3/12-markov-processes
       - scope: A8/05-induction-reciprocity
         meaning: the permutation character of an action of G on a finite set, pi(g) the number of points that g fixes
+      - scope: P4/02-countable-chains
+        meaning: a stationary law
   - latex: '\tan .'
     meaning: the tangent, sin x / cos x
     concept: tangent-function
@@ -3377,6 +3383,8 @@ symbols:
         meaning: the prior density of the parameter theta; pi(theta | x) is the posterior density given the data x
       - meaning: the Lévy-Prokhorov distance of two laws
         scope: P3/05-weak-convergence
+      - scope: P4/02-countable-chains
+        meaning: the mean of a function under the stationary law
   - latex: '\theta(.)'
     meaning: Chebyshev's function, the sum of log p over the primes p at most x
     concept: chebyshev-function
@@ -4205,6 +4213,8 @@ symbols:
     local:
       - scope: C4/11-stochastic-gradient
         meaning: 'the size of a mini-batch'
+      - scope: P4/02-countable-chains
+        meaning: the probability of a step from wet to dry
   - latex: '\lambda'
     meaning: the largest entry off the diagonal in column k of the active block, in Bunch-Kaufman pivoting
     concept: bunch-kaufman-pivoting
@@ -4224,6 +4234,8 @@ symbols:
         scope: C5/11-kernel-methods
       - scope: C5/04-ridge-lasso
         meaning: the weight of the penalty of ridge regression, of the lasso and of the elastic net
+      - scope: P4/02-countable-chains
+        meaning: an invariant measure of a chain
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -8018,3 +8030,22 @@ symbols:
     meaning: the radical of a Lie algebra L of finite dimension, its largest solvable ideal
     concept: lie-radical
     volume: A9
+  # P4 Stochastic Processes, Chapter 2, symbol tables
+  - latex: 'a'
+    meaning: the probability of a step from dry to wet
+    volume: P4
+  - latex: 'q_k'
+    meaning: the probability of a step down from k in a birth and death chain
+    concept: birth-death-chain
+    volume: P4
+  - latex: 'w_k'
+    meaning: the invariant measure of a birth and death chain
+    concept: birth-death-chain
+    volume: P4
+  - latex: '\tilde P'
+    meaning: the product chain of two copies of P
+    volume: P4
+  - latex: 'd'
+    meaning: the period of a chain
+    concept: aperiodic-chain
+    volume: P4

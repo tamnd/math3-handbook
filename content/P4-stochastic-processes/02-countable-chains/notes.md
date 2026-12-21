@@ -8,7 +8,7 @@ Andrei Markov introduced chains in 1906, to show that the law of large numbers d
 
 ## Where it goes
 
-Chapter 3 decides recurrence and positive recurrence by harmonic functions and drift conditions, without the excursion measure. Chapter 4 asks how fast the convergence of @thm:cmc-convergence is, and measures it by the mixing time. Chapter 7 proves the renewal theorem, which gives the convergence of $P^n(x, x)$ from the law of the return time alone. N10 treats the stationary chain as a dynamical system (@sec:cmc-link-n10).
+Chapter 3 decides recurrence and positive recurrence by harmonic functions and drift conditions, without the excursion measure. Chapter 4 asks how fast the convergence of @thm:cmc-convergence is, and measures it by the mixing time. Chapter 7 proves the renewal theorem, which gives the convergence of $P^n(x, x)$ from the law of the return time and nothing more. N10 treats the stationary chain as a dynamical system, and the Link section at the end of this chapter compares the two views.
 
 ## Further reading
 

@@ -2,7 +2,7 @@
 title: Winter rain in Los Angeles
 ---
 
-Los Angeles gets most of its rain in winter. The record of this book holds the daily rain at the station Los Angeles Downtown/USC for the 30 winters from December 1991 to February 2021, 2708 days in all [@noaaghcnd2026; @menne2012]. A day is wet when the gauge measures rain, at least 0.3 mm, and dry otherwise. Of the 2708 days, 536 are wet, a fraction of $0.1979$. Two questions guide this section. What fraction of the days is wet in the long run? How long does a dry spell last?
+Los Angeles gets most of its rain in winter. The record of this book holds the daily rain at the station Los Angeles Downtown/USC for the 30 winters from December 1991 to February 2021, 2708 days in all [@noaaghcnd2026; @menne2012]. A day is wet when the gauge measures rain, at least 0.3 mm, and dry otherwise. Of the 2708 days, 536 are wet, a fraction of $0.1979$, and @fig:cmc-opening shows them. Two questions guide this section. What fraction of the days is wet in the long run? How long does a dry spell last?
 
 ::: figure fig:cmc-opening {fig=p4-cmc-opening width=1.0 panels=2}
 (a) The 30 winters from 1991/92 (top) to 2020/21 (bottom), one row of 90 or 91 days each, from 1 December on the left. A dark cell is a wet day. (b) The chain with two states fitted to these days, with the probabilities $a = 269/2148$ of a step from dry to wet and $b = 265/530$ of a step from wet to dry.

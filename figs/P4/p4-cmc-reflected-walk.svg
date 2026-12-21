@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.04pt" height="156.3pt" viewBox="0 0 375.04 156.3">
 <!-- figure p4-cmc-reflected-walk from figs/P4/p4-cmc-reflected-walk.py, function reflected_walk; fig:cmc-reflected-walk -->
-<metadata id="m3-figure">{"name": "p4-cmc-reflected-walk", "source": "figs/P4/p4-cmc-reflected-walk.py", "function": "reflected_walk", "labels": ["fig:cmc-reflected-walk"], "sha256": "d7673c3865b181a3b9ad031a9919af4c053cd7a47a95ee4348ace45aef95b04b", "alt": "Three random paths over 1000 steps, starting at 0. The path for p = 0.6 climbs roughly along a line to about 200. The path for p = 0.5 wanders up and down and touches 0 now and then. The path for p = 0.4 stays in a low band near 0."}</metadata>
+<metadata id="m3-figure">{"name": "p4-cmc-reflected-walk", "source": "figs/P4/p4-cmc-reflected-walk.py", "function": "reflected_walk", "labels": ["fig:cmc-reflected-walk"], "sha256": "77581d52779257f63b67ccb8e9f2d39f77b057aefa8602183c7ab7ce88b57bb3", "alt": "Three random paths over 1000 steps, starting at 0. The path for p = 0.6 climbs roughly along a line to about 200. The path for p = 0.5 wanders up and down and touches 0 now and then. The path for p = 0.4 stays in a low band near 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
