@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Frobenius defined induced characters in 1898 by the formula of @def:indr-induced-character, and he proved the reciprocity law @thm:indr-frobenius-reciprocity in the same paper [@frobenius1898]. Burnside's book of 1911 used permutation characters to study doubly transitive groups [@burnside1911]. Artin proved @thm:indr-artin in 1931 to extend his L-series from linear characters to all characters of a Galois group [@artin1931b]. Brauer proved @thm:indr-brauer in 1947, and deduced that these L-series are meromorphic in the whole plane [@brauer1947].
+Frobenius defined induced characters in 1898 by the formula of @def:indr-induced-character, and he proved the reciprocity law @thm:indr-frobenius-reciprocity in the same paper [@frobenius1898]. Burnside's book of 1911 used permutation characters to study doubly transitive groups [@burnside1911]. Artin proved @thm:indr-artin in 1931, and used it to write a power of each of his L-series as a product of integer powers of L-series of linear characters [@artin1931b]. Brauer proved @thm:indr-brauer in 1947, and deduced that these L-series are meromorphic in the whole plane [@brauer1947].
 
 ## Where it goes
 
@@ -14,4 +14,4 @@ In Mathlib [@mathlib2026], the induced representation is `Representation.ind`, w
 
 ## Other books
 
-[@serre1977, Chapters 7, 9 and 10] proves the formula for induced characters, the reciprocity law, and both induction theorems in full. [@fultonharris1991, Lecture 3] induces representations with many small examples. [@jamesliebeck2001, Chapters 21 and 22] computes induced characters slowly and builds tables with them. [@isaacs1976, Chapters 5 and 8] treats induction, permutation characters and Brauer's theorem with more general coefficients.
+[@serre1977, Chapters 7, 9 and 10] proves the formula for induced characters, the reciprocity law, and both induction theorems in full. [@fultonharris1991, Lecture 3] induces representations with many small examples. [@jamesliebeck2001, Chapters 20, 21 and 29] computes induced characters slowly and builds tables with them. [@isaacs1976, Chapters 5 and 8] treats induction, permutation characters and Brauer's theorem with more general coefficients.

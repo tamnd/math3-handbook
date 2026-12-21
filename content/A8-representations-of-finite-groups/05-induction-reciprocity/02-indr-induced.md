@@ -64,13 +64,13 @@ The induced character is reducible here. Section 5.3 shows how to predict this.
 
 ## Computing an induced character
 
-The class formula needs one pass over the elements of $H$. The package `examples/A8/induce` uses it, with the classes and the exact values of the package `examples/A8/characters` of Chapter 3.
+The class formula needs one pass over the elements of $G$, to find those in $H$. The package `examples/A8/induce` uses it, with the classes and the exact values of the package `examples/A8/characters` of Chapter 3.
 
 ::: algorithm alg:indr-induce (Induced character)
 Input: the classes of $G$ with their sizes, a subgroup $H$ with its classes, and a class function $\psi$ on $H$. Output: $\operatorname{Ind}_H^G\psi$ on the classes of $G$.
 
 1. Start with the value $0$ at each class of $G$.
-2. For each $h \in H$, add $\psi(h)$ to the value at the class of $h$ in $G$.
+2. For each $x \in G$ that lies in $H$, add $\psi(x)$ to the value at the class of $x$ in $G$.
 3. Multiply the value at each class $C$ by $|G|/(|H|\,|C|)$, and return the values.
 :::
 
@@ -91,7 +91,7 @@ for c := range ind {
 return ind
 ```
 
-Here `in[x]` is the index in $H$ of $x \in G$, or $-1$ when $x \notin H$. The cost is one pass over $G$. The tests of the package compute the induced characters of this section and of Section 5.5.
+Here `in[x]` is the index in $H$ of $x \in G$, or $-1$ when $x \notin H$. The cost is one pass over $G$. The tests compute the characters induced from $C_3$ to $S_3$ and those of Section 5.5.
 
 ## Induction in steps
 

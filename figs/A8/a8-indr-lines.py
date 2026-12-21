@@ -55,16 +55,17 @@ DIRS = [((1, 0), r"\langle (1, 0) \rangle", 180, "left"), ((0, 1), r"\langle (0,
 
 @figure("a8-indr-lines", size=(4.2, 3.2), alt=ALT)
 def lines(c):
-    t = 1.3 * S
+    R = 1.8 * S
     for k, (d, name, _, pos) in enumerate(DIRS):
         hot = k == 0
+        t = R / (d[0] * d[0] + d[1] * d[1]) ** 0.5
         p, q = (-t * d[0], -t * d[1]), (t * d[0], t * d[1])
         c.segment(p, q, color="accent" if hot else "muted", width=1.1 if hot else 0.6)
         c.label(p, name, pos=pos, size="scriptsize", color="accent" if hot else "ink")
     for x in (-1, 0, 1):
         for y in (-1, 0, 1):
             c.point((S * x, S * y), r=1.6)
-    r = 1.95 * S
+    r = 1.9 * S
     for a0, a1 in ((50, 85), (-40, 40), (-85, -50)):
         c.arc((0, 0), r, a0, a1, color="ink", width=0.6, arrow="<-")
     c.label((r, 0), "U", pos="right", size="scriptsize")

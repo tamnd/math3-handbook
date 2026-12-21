@@ -43,7 +43,7 @@ Build the character table of $Q_8$. Find four linear characters from $Q_8/\{\pm 
 :::
 
 ::: exercise exr:indr-compute {level=2 compute=true}
-Build $S_5$ as permutations of $\{1, \dots, 5\}$ and of its action on the $10$ pairs $\{i, j\}$. Use `induce.PermRank` to find the permutation character and the rank. Decompose it into $1$, the character $\chi_4 = \pi - 1$ of the points, and one more irreducible character $\chi_5$, and check that $\chi_5$ has norm $1$.
+Build $S_5$ as permutations of $\{1, \dots, 5\}$ and of its action on the $10$ pairs $\{i, j\}$. Use `induce.PermRank` to find the permutation character and the rank. Decompose it into $1$, the character $\chi_4 = \pi - 1$ of the points, and one more irreducible character $\chi_5$, and check that $\chi_5$ has norm $1$. Do the same for $A_5$ acting by conjugation on its $6$ subgroups of order $5$, and check that the rank is $2$.
 :::
 
 ::: exercise exr:indr-lean-char-tensor {level=2 lean=true}

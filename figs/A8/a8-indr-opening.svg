@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.08pt" height="122.48pt" viewBox="0 0 382.08 122.48">
 <!-- figure a8-indr-opening from figs/A8/a8-indr-opening.py, function opening; fig:indr-opening -->
-<metadata id="m3-figure">{"name": "a8-indr-opening", "source": "figs/A8/a8-indr-opening.py", "function": "opening", "labels": ["fig:indr-opening"], "sha256": "c52e9da6a0de0700030a957258c7bccdd6d08f176f5732042441a5c0487c5890", "alt": "Left: a triangle with vertices 1 at the bottom left, 2 at the bottom right and 3 at the top. Next to vertex 3 is the coset H, next to vertex 1 the coset (1 3)H, next to vertex 2 the coset (2 3)H. Right: two copies of the three cosets as dots. In the first, arrows show (1 3) exchanging H and (1 3)H and fixing (2 3)H, with the text 1 fixed below. In the second, arrows show (1 2 3) moving the cosets in a cycle, with 0 fixed below."}</metadata>
+<metadata id="m3-figure">{"name": "a8-indr-opening", "source": "figs/A8/a8-indr-opening.py", "function": "opening", "labels": ["fig:indr-opening"], "sha256": "e292600c056d6616a2119ea57b09c11e9ddc95e3ab409ba651dd45ce7469429e", "alt": "Left: a triangle with vertices 1 at the bottom left, 2 at the bottom right and 3 at the top. Next to vertex 3 is the coset H, next to vertex 1 the coset (1 3)H, next to vertex 2 the coset (2 3)H. Right: two copies of the triangle, with the cosets at the vertices. In the first, arrows show (1 3) exchanging H and (1 3)H and fixing (2 3)H, with the text 1 fixed below. In the second, arrows show (1 2 3) moving the cosets in a cycle, with 0 fixed below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

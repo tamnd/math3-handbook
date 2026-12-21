@@ -45,7 +45,7 @@ assert FIXED == {"t": 1, "r": 0}
 
 ALT = ("Left: a triangle with vertices 1 at the bottom left, 2 at the bottom right and 3 at the top. Next to vertex 3 "
        "is the coset H, next to vertex 1 the coset (1 3)H, next to vertex 2 the coset (2 3)H. Right: two copies of "
-       "the three cosets as dots. In the first, arrows show (1 3) exchanging H and (1 3)H and fixing (2 3)H, with "
+       "the triangle, with the cosets at the vertices. In the first, arrows show (1 3) exchanging H and (1 3)H and fixing (2 3)H, with "
        "the text 1 fixed below. In the second, arrows show (1 2 3) moving the cosets in a cycle, with 0 fixed below.")
 
 POS = {1: (-0.9, 0.0), 2: (0.9, 0.0), 3: (0.0, 1.45)}

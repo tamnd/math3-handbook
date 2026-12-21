@@ -2,7 +2,7 @@
 title: The theorems of Artin and Brauer
 ---
 
-Cyclic subgroups are the easiest subgroups, since their characters are known. Can each character of $G$ be written with characters induced from cyclic subgroups? Take $G = V_4$. Its cyclic subgroups are $1$ and three subgroups $\langle a \rangle$ of order $2$, and each character induced from them has an even degree. So the trivial character is no integer combination of them. With rational coefficients it is:
+Cyclic subgroups are the easiest subgroups, since their characters are known. Can each character of $G$ be written with characters induced from cyclic subgroups? Take $G = V_4$. Its cyclic subgroups are $1$ and three subgroups $\langle a \rangle$ of order $2$, and each character induced from them has an even degree. So the trivial character is not an integer combination of them. With rational coefficients it is:
 $$ 1 = \tfrac{1}{2}\Bigl(\sum_{a \ne 1}\operatorname{Ind}_{\langle a \rangle}^{V_4}1 - \operatorname{Ind}_1^{V_4}1\Bigr), $$
 since the sum is $6$ at $1$ and $2$ elsewhere, and $\operatorname{Ind}_1 1$ is $4$ at $1$ and $0$ elsewhere.
 
@@ -26,7 +26,7 @@ $$ |G|\chi = \sum_A \operatorname{Ind}_A^G(\theta_A \cdot \operatorname{Res}\chi
 Each $\theta_A \cdot \operatorname{Res}\chi$ lies in $R(A)$, since a product of characters is a character. Each element of $R(A)$ is an integer combination of linear characters of $A$, by @thm:rgal-abelian-degree-one. Since $\operatorname{Ind}$ is linear, the claim follows.
 :::
 
-@fig:indr-artin follows the proof for $\operatorname{sgn}$ on $S_3$. On the subgroups of order $2$, $\theta_{C_2} \cdot \operatorname{Res}\operatorname{sgn} = 0, -2$ is $\varepsilon - 1$. On $C_3$, $\theta_{C_3} = 0, 3, 3$ is $2 - \lambda - \bar\lambda$, and $\operatorname{sgn} = 1$ there. The four induced characters add up to $6\operatorname{sgn}$.
+@fig:indr-artin follows the proof for $\operatorname{sgn}$ on $S_3$. On the subgroups of order $2$, $\theta_{C_2} \cdot \operatorname{Res}\operatorname{sgn} = 0, -2$ is $\varepsilon - 1$. On $C_3$, $\theta_{C_3} = 0, 3, 3$ is $2 - \lambda - \bar\lambda$, and $\operatorname{sgn} = 1$ there. The five induced characters add up to $6\operatorname{sgn}$.
 
 ::: figure fig:indr-artin {fig=a8-indr-artin width=0.95}
 The proof of Artin's theorem for $\chi = \operatorname{sgn}$ of $S_3$, on the classes of $1$, $(1\ 2)$ and $(1\ 2\ 3)$. Each bar chart is one term $\operatorname{Ind}_A(\theta_A \cdot \operatorname{Res}\operatorname{sgn})$: $6, 0, 0$ from $A = 1$, three times $0, -2, 0$ from the subgroups of order $2$, and $0, 0, 6$ from $C_3$. Their sum is $6, -6, 6 = 6\operatorname{sgn}$.
@@ -45,7 +45,7 @@ We call this result **Brauer's induction theorem**, and we do not prove it here.
 The coefficients may be negative, so the theorem writes $\chi$ as a virtual character, not as a sum. For $V_4$, the group itself is elementary, and $1 = \operatorname{Ind}_{V_4}^{V_4}1$. For $S_3$, the subgroups $C_2$ and $C_3$ are elementary, and
 $$ \operatorname{sgn} = \operatorname{Ind}_{C_2}^{S_3}\varepsilon - \operatorname{Ind}_{C_3}^{S_3}\lambda = (3, -1, 0) - (2, 0, -1). $$
 
-Let $m$ be the exponent of $G$. The linear characters of the subgroups take their values in $\mathbb{Q}(\zeta_m)$. From this, Brauer deduced that each representation of $G$ is equivalent to one with all matrix entries in $\mathbb{Q}(\zeta_m)$ [@serre1977, Section 12.3].
+Let $m$ be the exponent of $G$. The linear characters of the subgroups take their values in $\mathbb{Q}(\zeta_m)$. Brauer's theorem implies that each representation of $G$ is equivalent to one with all matrix entries in $\mathbb{Q}(\zeta_m)$ [@serre1977, Section 12.3].
 
 ::: check chk:indr-artin-brauer
 1. Show that $S_3$ is not elementary.

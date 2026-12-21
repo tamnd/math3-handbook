@@ -43,7 +43,7 @@ If $\chi(g) \ne 0$ for some $g \notin H$, the norm is less than $2$. It is a pos
 :::
 
 ::: answer chk:indr-functions
-1. For $H = G$, $f(x) = \sigma(x)f(1)$, so $f$ is fixed by $f(1)$, and each $w \in W$ gives such an $f$. Also $(g \cdot f)(1) = f(g) = \sigma(g)f(1)$, so $f \mapsto f(1)$ commutes with $G$.
+1. For $H = G$, $f(x) = \sigma(x)f(1)$, so $f$ is determined by $f(1)$, and each $w \in W$ gives such an $f$. Also $(g \cdot f)(1) = f(g) = \sigma(g)f(1)$, so $f \mapsto f(1)$ commutes with $G$.
 2. $\dim F = [G : H]\dim W = 3$.
 3. A fixed $f$ has $f(xg) = f(x)$ for all $x, g$, so it is constant, and the constants lie in $F$. The fixed space has dimension $1 = \langle \pi, 1 \rangle$.
 :::
@@ -98,7 +98,7 @@ The classes are $\{1\}$, $\{-1\}$, $\{\pm i\}$, $\{\pm j\}$ and $\{\pm k\}$. The
 ::: solution exr:indr-compute
 The test `TestS5Pairs` in `examples/A8/induce/induce_test.go` does this. It extends each permutation of the points to the $10$ pairs, builds $S_5$ with `Closure`, and calls `PermRank` on the points and on the pairs. On the classes of the types $1^5$, $2\,1^3$, $3\,1^2$, $2^2\,1$, $4\,1$, $3\,2$ and $5$, of sizes $1, 10, 20, 15, 30, 20, 24$, the pairs give $\pi = 10, 4, 1, 2, 0, 1, 0$, and
 $$ \langle \pi, \pi \rangle = \tfrac{1}{120}(100 + 160 + 20 + 60 + 20) = 3. $$
-With $\chi_4 = 4, 2, 1, 0, 0, -1, -1$, $\langle \pi, \chi_4 \rangle = \frac{1}{120}(40 + 80 + 20 - 20) = 1$. So $\chi_5 = \pi - 1 - \chi_4 = 5, 1, -1, 1, -1, 1, 0$, with the norm $\frac{1}{120}(25 + 10 + 20 + 15 + 30 + 20) = 1$. The test checks that $1$, $\chi_4$ and $\chi_5$ are orthonormal.
+With $\chi_4 = 4, 2, 1, 0, 0, -1, -1$, $\langle \pi, \chi_4 \rangle = \frac{1}{120}(40 + 80 + 20 - 20) = 1$. So $\chi_5 = \pi - 1 - \chi_4 = 5, 1, -1, 1, -1, 1, 0$, with the norm $\frac{1}{120}(25 + 10 + 20 + 15 + 30 + 20) = 1$. The test checks that $1$, $\chi_4$ and $\chi_5$ are orthonormal. For $A_5$, the test `TestA5SixPoints` finds the $6$ subgroups of order $5$, lets $A_5$ act on them by conjugation, and finds the rank $2$, so the action is doubly transitive by @thm:indr-doubly-transitive.
 :::
 
 ::: solution exr:indr-lean-char-tensor
