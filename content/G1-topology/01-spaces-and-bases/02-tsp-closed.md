@@ -8,18 +8,30 @@ In this section $X$ is a topological space.
 A set $F \subseteq X$ is a **closed set** of $X$ when $X \setminus F$ is open. We then say that $F$ is **closed**.
 :::
 
+::: lean def:tsp-closed
+:::
+
 By De Morgan, the empty set and $X$ are closed, each intersection of closed sets is closed, and each finite union of closed sets is closed. A set can be both open and closed, as each set in a discrete space, or neither, as $[0, 1)$ in $\mathbb{R}$. In the cofinite topology the closed sets are $X$ and the finite sets.
 
 ::: definition def:tsp-closure (Closure)
 The **closure** $\overline{A}$ of a set $A \subseteq X$ is the intersection of all closed sets that contain $A$.
 :::
 
+::: lean def:tsp-closure
+:::
+
 ::: definition def:tsp-interior (Interior)
 The **interior** $\operatorname{int} A$ of $A$ is the union of all open sets inside $A$.
 :::
 
+::: lean def:tsp-interior
+:::
+
 ::: definition def:tsp-boundary (Boundary)
 The **boundary** of $A$ is $\partial A = \overline{A} \setminus \operatorname{int} A$.
+:::
+
+::: lean def:tsp-boundary
 :::
 
 So $\overline{A}$ is the smallest closed set that contains $A$, and $\operatorname{int} A$ is the largest open set inside $A$. A set $F$ is closed exactly when $\overline{F} = F$, and $U$ is open exactly when $\operatorname{int} U = U$. The complement turns one into the other: $X \setminus \overline{A} = \operatorname{int}(X \setminus A)$, since the complement of a closed set $F \supseteq A$ is an open set inside $X \setminus A$. @fig:tsp-closure-interior shows the three sets for a set of the plane.
@@ -32,12 +44,18 @@ The set $A$ is the open disc without a slit from its centre to its edge, with a 
 A point $x \in X$ is a **limit point** of $A$ when each open set that contains $x$ contains a point of $A$ other than $x$.
 :::
 
+::: lean def:tsp-limit-point
+:::
+
 ::: proposition prop:tsp-closure-limit-points (Closure and limit points)
 A point $x$ lies in $\overline{A}$ exactly when each open set that contains $x$ meets $A$. So $\overline{A}$ is the union of $A$ and the set of its limit points.
 :::
 
 ::: proof
 The point $x$ is not in $\overline{A}$ exactly when some closed $F \supseteq A$ misses $x$, that is, when the open set $U = X \setminus F$ contains $x$ and misses $A$. This proves the first claim. If $x \in A$ or $x$ is a limit point, each open set about $x$ meets $A$. Conversely, if $x \in \overline{A}$ and $x \notin A$, each open set about $x$ meets $A$ in a point other than $x$.
+:::
+
+::: lean prop:tsp-closure-limit-points
 :::
 
 In a metric space this is @thm:mtop-closure-limits. In the indiscrete topology the closure of each nonempty set is $X$. In the Sierpiński space $\overline{\{1\}} = \{0, 1\}$, since the only open set that contains $0$ is the whole space, and $\overline{\{0\}} = \{0\}$.
@@ -53,6 +71,9 @@ A **Kuratowski closure operator** on a set $X$ is a map $c$ that sends each set 
 4. $c(A \cup B) = c(A) \cup c(B)$.
 :::
 
+::: lean def:tsp-kuratowski
+:::
+
 ::: theorem thm:tsp-closure-axioms (Closure operators and topologies)
 1. In each topological space, the map $A \mapsto \overline{A}$ is a Kuratowski closure operator.
 2. Let $c$ be a Kuratowski closure operator on $X$. Then the sets $F$ with $c(F) = F$ are the closed sets of exactly one topology on $X$, and the closure in this topology is $c$.
@@ -64,6 +85,9 @@ For part 1, the empty set is closed, so it is its own closure. Property 2 holds 
 For part 2, first $c$ keeps inclusions: if $A \subseteq B$, then $c(B) = c(A \cup B) = c(A) \cup c(B) \supseteq c(A)$. Let $\mathcal{F}$ be the family of the sets $F$ with $c(F) = F$. It contains $\varnothing$ by property 1, and $X$ since $X \subseteq c(X) \subseteq X$. It is closed under finite unions by property 4. Let $F$ be the intersection of a family of members $F_i$ of $\mathcal{F}$. For each $i$, $c(F) \subseteq c(F_i) = F_i$, so $c(F) \subseteq F$, and $F \subseteq c(F)$ by property 2. By De Morgan the complements of the members of $\mathcal{F}$ form a topology, and $\mathcal{F}$ is its family of closed sets.
 
 In this topology $c(A)$ is closed by property 3 and contains $A$, so $\overline{A} \subseteq c(A)$. Each closed $F \supseteq A$ has $c(A) \subseteq c(F) = F$, so $c(A) \subseteq \overline{A}$. A topology with closure $c$ has the sets with $c(F) = F$ as its closed sets, so it is this topology.
+:::
+
+::: lean thm:tsp-closure-axioms
 :::
 
 So a topology can be given by its open sets, by its closed sets or by its closure operator.

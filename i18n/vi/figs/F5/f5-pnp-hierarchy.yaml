@@ -1,0 +1,8 @@
+# The labels of figs/F5/f5-pnp-hierarchy.py in Vietnamese.
+'input $u$': 'đầu vào $u$'
+'write $z(u)$': 'viết $z(u)$'
+'$D$: is $z(u) \in \mathrm{BH}_2$?': '$D$: $z(u) \in \mathrm{BH}_2$?'
+'Loop: never halt': 'Loop: lặp mãi'
+'halt': 'dừng'
+'at the code $u$ of $N$, on $1$: $z(u) \in \mathrm{BH}_2$, so $N$ halts on $u$, but $N$ loops': 'tại mã $u$ của $N$, với $1$: $z(u) \in \mathrm{BH}_2$, nên $N$ dừng trên $u$, nhưng $N$ lặp mãi'
+'on $0$: $N$ halts within $p(|u|) < 2^{|u|}$ steps, so $z(u) \in \mathrm{BH}_2$, but $D$ said no': 'với $0$: $N$ dừng trong $p(|u|) < 2^{|u|}$ bước, nên $z(u) \in \mathrm{BH}_2$, nhưng $D$ trả lời không'

@@ -62,6 +62,9 @@ In Lean with Mathlib, the product of a family of spaces `X : ι → Type*` is th
 2. The map `Quot.mk r : X → Quot r` is continuous.
 :::
 
+::: lean exr:spq-lean
+:::
+
 ::: exercise exr:spq-quotient-universal {level=3}
 Prove @thm:spq-quotient-universal. For the last part, apply the first part twice, once to $f$ and $g$ and once to $g$ and $f$.
 :::

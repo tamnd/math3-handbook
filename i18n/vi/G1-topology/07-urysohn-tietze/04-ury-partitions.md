@@ -1,7 +1,7 @@
 ---
 title: Phân hoạch đơn vị
 source: content/G1-topology/07-urysohn-tietze/04-ury-partitions.md
-source_hash: "3d7a51a1"
+source_hash: "52da4f96"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,12 +13,18 @@ Nhiều cách dựng dễ trên một tập mở nhỏ nhưng khó trên toàn k
 $$ \operatorname{supp} f = \overline{\{ x \in X : f(x) \ne 0 \}} . $$
 :::
 
+::: lean def:ury-support
+:::
+
 Giá là một bao đóng, nên nó có thể lớn hơn tập nơi $f \ne 0$. Với $f(x) = x$ trên $\mathbb{R}$, giá là $\mathbb{R}$, dù $f(0) = 0$. Một hàm bằng không trên tập mở $X \setminus \operatorname{supp} f$.
 
 ::: definition def:ury-partition-of-unity (Phân hoạch đơn vị)
 Một **phân hoạch đơn vị** trên một không gian $X$ là một họ hữu hạn các hàm liên tục $\varphi_1, \dots, \varphi_n \colon X \to [0, 1]$ với
 $$ \varphi_1(x) + \dots + \varphi_n(x) = 1 \qquad \text{với mọi } x \in X . $$
 Nó phụ thuộc một phủ mở $U_1, \dots, U_n$ của $X$ khi $\operatorname{supp} \varphi_i \subseteq U_i$ với mỗi $i$.
+:::
+
+::: lean def:ury-partition-of-unity
 :::
 
 Các họ vô hạn cũng được dùng. Chúng cần một điều kiện hữu hạn địa phương, và Chương 10 sẽ gặp chúng. Ở đây ta chỉ xét các phủ hữu hạn. Bước đầu tiên là co một phủ.
@@ -33,12 +39,18 @@ $$ C = X \setminus (V_1 \cup \dots \cup V_{k-1} \cup U_{k+1} \cup \dots \cup U_n
 đóng, và $C \subseteq U_k$ vì các tập trên phủ $X$. Theo phần 2 của @prop:sax-regular-nbhd có một tập mở $V_k$ với $C \subseteq V_k \subseteq \overline{V_k} \subseteq U_k$. Khi đó $V_1, \dots, V_k, U_{k+1}, \dots, U_n$ phủ $X$: một điểm nằm ngoài các tập khác thì thuộc $C$, nên nó thuộc $V_k$. Sau $n$ bước ta có phủ $V_1, \dots, V_n$.
 :::
 
+::: lean lem:ury-shrinking
+:::
+
 ::: theorem thm:ury-partition (Sự tồn tại của phân hoạch đơn vị)
 Cho $U_1, \dots, U_n$ là một phủ mở của một không gian chuẩn tắc $X$. Khi đó có một phân hoạch đơn vị trên $X$ phụ thuộc phủ này.
 :::
 
 ::: proof
 Áp dụng @lem:ury-shrinking hai lần: ta được các phủ mở $(V_i)$ và $(W_i)$ với $\overline{W_i} \subseteq V_i$ và $\overline{V_i} \subseteq U_i$. Các tập đóng $\overline{W_i}$ và $X \setminus V_i$ rời nhau, nên @thm:ury-urysohn cho một hàm liên tục $\psi_i \colon X \to [0, 1]$ với $\psi_i = 1$ trên $\overline{W_i}$ và $\psi_i = 0$ trên $X \setminus V_i$. Khi đó $\{ \psi_i \ne 0 \} \subseteq V_i$, nên $\operatorname{supp} \psi_i \subseteq \overline{V_i} \subseteq U_i$. Mỗi điểm nằm trong một $W_i$ nào đó, nên $\psi = \psi_1 + \dots + \psi_n \ge 1$ trên $X$. Các hàm $\varphi_i = \psi_i / \psi$ liên tục, nhận giá trị trong $[0, 1]$ và có tổng bằng $1$, và $\varphi_i$ có cùng giá với $\psi_i$.
+:::
+
+::: lean thm:ury-partition
 :::
 
 Chứng minh dùng ba phủ lồng nhau: các hàm $\psi_i$ bằng $1$ trên $\overline{W_i}$, triệt tiêu bên ngoài $V_i$, và giá của chúng nằm trong $U_i$. @fig:ury-partition cho thấy các hàm cho một phủ của một khoảng.
@@ -53,6 +65,9 @@ Một phân hoạch đơn vị trên $[0, 4]$ cho phủ bởi bốn khoảng m�
 
 ::: definition def:ury-manifold (Đa tạp tôpô)
 Một **đa tạp tôpô** số chiều $n$ là một không gian Hausdorff đếm được thứ hai $X$ trong đó mỗi điểm có một lân cận mở $U$ với một phép đồng phôi $h \colon U \to h(U)$ lên một tập mở của $\mathbb{R}^n$. Cặp $(U, h)$ là một bản đồ.
+:::
+
+::: lean def:ury-manifold
 :::
 
 Một tập mở của $\mathbb{R}^n$ là một đa tạp với một bản đồ. Mặt cầu $S^n$ là một đa tạp số chiều $n$: hai phép chiếu nổi, từ cực bắc và từ cực nam, là các bản đồ phủ nó. Mặt xuyến là một đa tạp số chiều $2$. Hai điều kiện kia không tự động đúng. Đường thẳng có hai gốc, tức thương của hai bản sao của $\mathbb{R}$ dán tại các điểm $x \ne 0$, có bản đồ gần mỗi điểm nhưng không Hausdorff. Một tập không đếm được với tôpô rời rạc có các bản đồ số chiều $0$ nhưng không đếm được thứ hai.

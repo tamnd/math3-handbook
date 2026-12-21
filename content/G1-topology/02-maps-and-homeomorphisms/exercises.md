@@ -55,6 +55,9 @@ Decide whether each map is open and whether it is closed.
 In Mathlib, `Continuous f` says that a map `f : X → Y` between topological spaces is continuous, and `IsClosed s` says that `s` is closed. Prove in Lean that $f$ is continuous exactly when the preimage of each closed set is closed, and that the composite of two continuous maps is continuous.
 :::
 
+::: lean exr:tmap-lean
+:::
+
 ::: exercise exr:tmap-initial-proof {level=3}
 1. Prove @thm:tmap-initial-universal.
 2. Let $\mathcal{T}'$ be a topology on $X$ such that, for each space $Z$, a map $g \colon Z \to (X, \mathcal{T}')$ is continuous exactly when each $f_i \circ g$ is continuous. Show that $\mathcal{T}'$ is the initial topology. Use the identity maps of $X$.

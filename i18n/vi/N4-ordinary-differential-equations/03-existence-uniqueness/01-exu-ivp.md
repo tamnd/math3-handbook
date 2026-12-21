@@ -1,7 +1,7 @@
 ---
 title: Bài toán giá trị ban đầu cho các hệ
 source: content/N4-ordinary-differential-equations/03-existence-uniqueness/01-exu-ivp.md
-source_hash: "030a8b86"
+source_hash: "8d4bca7e"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ N3 đòi một điều kiện Lipschitz theo $\mathbf{x}$ trên toàn bộ dải
 $$ \lVert \mathbf{f}(t, \mathbf{x}) - \mathbf{f}(t, \mathbf{y}) \rVert \le L \, \lVert \mathbf{x} - \mathbf{y} \rVert \qquad \text{với mọi } (t, \mathbf{x}), (t, \mathbf{y}) \in V . $$
 :::
 
+::: lean def:exu-locally-lipschitz
+:::
+
 Hằng số $L$ có thể thay đổi từ điểm này sang điểm khác. Hàm $f(t, x) = x^2$ trên $\mathbb{R}^2$ là Lipschitz địa phương, vì $|x^2 - y^2| = |x + y| \, |x - y| \le 2R |x - y|$ với $|x|, |y| \le R$. Nó không thỏa một điều kiện Lipschitz trên bất kỳ dải $[a, b] \times \mathbb{R}$ nào. Hàm $f(t, x) = |x|^{2/3}$ không Lipschitz địa phương: gần một điểm $(t, 0)$, thương $|x|^{2/3}/|x| = |x|^{-1/3}$ không bị chặn. @sec:exu-peano chỉ ra điều gì sai với hàm này.
 
 Điều kiện này đúng với mọi vế phải trơn. Với một ánh xạ $\mathbf{f}$ trên $U$, ta viết $D_{\mathbf{x}}\mathbf{f}(t, \mathbf{x})$ cho ma trận $n \times n$ các đạo hàm riêng $\partial f_i/\partial x_j$ tại $(t, \mathbf{x})$.
@@ -45,6 +48,9 @@ Giả sử các đạo hàm riêng $\partial f_i / \partial x_j$ tồn tại và
 
 ::: proof
 Cho $(t_0, \mathbf{x}_0) \in U$. Vì $U$ mở nên có $a, r > 0$ sao cho tập $V = [t_0 - a, t_0 + a] \times \bar B$ nằm trong $U$, với $\bar B$ là hình cầu đóng bán kính $r$ quanh $\mathbf{x}_0$. Tập $V$ đóng và bị chặn, nên nó compact (@thm:cpt-heine-borel). Hàm $(t, \mathbf{x}) \mapsto \lVert D_{\mathbf{x}}\mathbf{f}(t, \mathbf{x}) \rVert$ liên tục, nên nó có một giá trị lớn nhất $L$ trên $V$ (@thm:mcont-extreme-value). Cố định $t$ với $|t - t_0| \le a$. Ánh xạ $\mathbf{x} \mapsto \mathbf{f}(t, \mathbf{x})$ khả vi trên một lân cận của hình cầu $\bar B$, vì các đạo hàm riêng của nó liên tục, và hình cầu là lồi. Theo @cor:chain-convex-lipschitz, áp dụng cho hình cầu mở bán kính $r$ rồi mở rộng lên bao đóng của nó nhờ tính liên tục, $\lVert \mathbf{f}(t, \mathbf{x}) - \mathbf{f}(t, \mathbf{y}) \rVert \le L \lVert \mathbf{x} - \mathbf{y} \rVert$ với $\mathbf{x}, \mathbf{y} \in \bar B$. Phần trong của $V$ là một lân cận của $(t_0, \mathbf{x}_0)$ với hằng số này.
+:::
+
+::: lean prop:exu-c1-lipschitz
 :::
 
 Con lắc @eq:exu-pendulum có $D_{\mathbf{x}}\mathbf{f} = \begin{bmatrix} 0 & 1 \\ -\cos x_1 & 0 \end{bmatrix}$, với chuẩn toán tử không vượt quá $1$ đối với chuẩn Euclid. Cận này đúng trên toàn bộ $\mathbb{R}^2$, một tập lồi, nên con lắc thỏa một điều kiện Lipschitz với $L = 1$ trên toàn mặt phẳng. Một hệ tuyến tính $\mathbf{x}' = A(t)\mathbf{x} + \mathbf{b}(t)$ với các hệ số liên tục có $D_{\mathbf{x}}\mathbf{f} = A(t)$, nên nó thỏa một điều kiện Lipschitz trên mỗi dải $[a, b] \times \mathbb{R}^n$.

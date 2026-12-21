@@ -1,7 +1,7 @@
 ---
 title: Không gian Ba Lan
 source: content/G1-topology/11-complete-baire/03-cplt-polish.md
-source_hash: "f125f7ef"
+source_hash: "d4e900f5"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,12 +12,18 @@ Giải tích và xác suất làm việc trong các không gian như $\mathbb{R}
 Một **không gian Ba Lan** là một không gian [[separable-space|khả li]] khả mêtric đầy đủ.
 :::
 
+::: lean def:cplt-polish
+:::
+
 Các không gian $\mathbb{R}^n$, $[0, 1]$, tập Cantor và khối lập phương Hilbert là không gian Ba Lan, và $\mathbb{P}$ cũng vậy, vì một không gian con của một không gian mêtric khả li là khả li. Một không gian con đóng hoặc mở của một không gian Ba Lan là không gian Ba Lan, và mỗi không gian con $G_\delta$ cũng vậy, theo @thm:cplt-alexandrov. Một tích đếm được các không gian Ba Lan là không gian Ba Lan (@exr:cplt-product-polish). Một không gian Ba Lan thỏa tiên đề đếm được thứ hai, theo @prop:metz-necessary. Không gian $\mathbb{Q}$ khả li và không phải là không gian Ba Lan.
 
 ## Không gian các dãy số tự nhiên
 
 ::: definition def:cplt-baire-sequence-space (Không gian Baire của các dãy)
 **Không gian Baire của các dãy** là tích $\mathcal{N} = \mathbb{N}^{\mathbb{N}}$ của đếm được bản sao của không gian rời rạc $\mathbb{N} = \{ 0, 1, 2, \dots \}$. Các điểm của nó là các dãy số tự nhiên $x = (x_0, x_1, x_2, \dots)$.
+:::
+
+::: lean def:cplt-baire-sequence-space
 :::
 
 Lý thuyết tập mô tả gọi $\mathcal{N}$ là không gian Baire. Ta thêm “của các dãy” để phân biệt nó với các không gian Baire của @def:baire-space. Với một dãy hữu hạn $s = (s_0, \dots, s_{k - 1})$, *tập trụ* $N_s$ là tập các $x \in \mathcal{N}$ bắt đầu bằng $s$. Các tập trụ là các tập mở cơ sở của tôpô tích, và chúng cũng đóng: phần bù của $N_s$ là hợp của các tập trụ $N_t$ với $t$ có độ dài $k$ và $t \ne s$. Các dãy hữu hạn tạo thành một cây, và một điểm của $\mathcal{N}$ là một nhánh vô hạn của cây (@fig:cplt-opening).
@@ -52,6 +58,9 @@ Cho $d$ là một mêtric tương thích đầy đủ trên $X$. Mỗi tập đ�
 Nhờ nhận xét này, với mỗi dãy hữu hạn $s$ ta chọn một tập đóng khác rỗng $F_s$. Cho $F_{()} = X$. Khi đã có $F_s$ với $s$ có độ dài $k$, cho $F_s = \bigcup_n F_{s n}$ với mỗi $F_{s n}$ khác rỗng, đóng và có đường kính không quá $2^{-k}$; lặp lại các tập nếu hợp chỉ có hữu hạn số hạng. Với $x \in \mathcal{N}$ các tập $F_{(x_0, \dots, x_k)}$ lồng nhau, đóng và khác rỗng, và đường kính của chúng dần tới $0$. Theo @thm:cmpl-cantor-intersection chúng có đúng một điểm chung $f(x)$ (@fig:cplt-polish-image).
 
 Nếu $x$ và $y$ trùng nhau tới chỉ số $k$ thì $f(x)$ và $f(y)$ nằm trong $F_{(x_0, \dots, x_k)}$, nên $d(f(x), f(y)) \le 2^{-k}$. Vậy $f$ liên tục. Cho $p \in X$. Chọn $n_0$ với $p \in F_{(n_0)}$, rồi $n_1$ với $p \in F_{(n_0, n_1)}$, và cứ thế. Khi đó $p = f(n_0, n_1, \dots)$, nên $f$ ánh xạ lên $X$.
+:::
+
+::: lean thm:cplt-polish-image
 :::
 
 ::: figure fig:cplt-polish-image {fig=g1-cplt-polish-image width=0.95}

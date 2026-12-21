@@ -47,6 +47,9 @@ Let $X \times Y$ be compact, and let $Y$ be nonempty. Show that $X$ is compact. 
 In Lean with Mathlib, prove that a closed subset of a compact space is compact, and that a compact subset of a Hausdorff space is closed. The statements are `IsClosed s → IsCompact s` under `[CompactSpace X]`, and `IsCompact s → IsClosed s` under `[T2Space X]`.
 :::
 
+::: lean exr:tcpt-lean
+:::
+
 ::: exercise exr:tcpt-omega-one-closed {level=3}
 1. Show that $[0, \omega_1]$ with its order topology is compact. (Let $\mathcal{U}$ be an open cover, and let $\beta$ be the least ordinal such that $[\beta, \omega_1]$ is covered by finitely many sets of $\mathcal{U}$. Show that $\beta = 0$.)
 2. Deduce that $[0, \omega_1]$ is the one-point compactification of $[0, \omega_1)$.

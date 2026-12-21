@@ -1,0 +1,11 @@
+key: shor1985
+type: book
+authors: [Naum Z. Shor]
+title: Minimization Methods for Non-Differentiable Functions
+publisher: Springer
+address: Berlin
+series: Springer Series in Computational Mathematics 3
+year: 1985
+doi: 10.1007/978-3-642-82118-9
+open: false
+note: Translated from the Russian. Shor's account of the subgradient method, which he proposed in the 1960s, with its step rules and its variants with a change of the space.

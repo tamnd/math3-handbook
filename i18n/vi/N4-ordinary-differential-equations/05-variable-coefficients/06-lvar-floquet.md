@@ -1,7 +1,7 @@
 ---
 title: Hệ số tuần hoàn
 source: content/N4-ordinary-differential-equations/05-variable-coefficients/06-lvar-floquet.md
-source_hash: "e461088d"
+source_hash: "5846ea27"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ \Phi(t + T) = \Phi(t) M , \qquad M = \Phi(T) . $$ {#eq:lvar-shift}
 
 ::: definition def:lvar-monodromy (Ma trận đơn đạo)
 Ma trận $M = \Phi(T, 0)$ là **ma trận đơn đạo** của hệ $T$-tuần hoàn @eq:lvar-homogeneous.
+:::
+
+::: lean def:lvar-monodromy
 :::
 
 Nghiệm với $\mathbf{x}(0) = \boldsymbol{\xi}$ có $\mathbf{x}(T) = M\boldsymbol{\xi}$, và theo @eq:lvar-shift, $\mathbf{x}(kT) = M^k \boldsymbol{\xi}$ với mỗi số nguyên $k$. Vậy ánh xạ ghi lại trạng thái một lần trong mỗi chu kỳ, tại các thời điểm $0, T, 2T, \dots$, là ánh xạ tuyến tính $M$. Với $t = kT + \tau$, $0 \le \tau < T$, ta có $\mathbf{x}(t) = \Phi(\tau) M^k \boldsymbol{\xi}$, và các ma trận $\Phi(\tau)$ và $\Phi(\tau)^{-1}$ bị chặn trên $[0, T]$. Vậy dáng điệu của mọi nghiệm khi $t$ lớn là dáng điệu của các lũy thừa $M^k$.
@@ -68,6 +71,9 @@ Thừa số $P(t)$ bị chặn, với nghịch đảo bị chặn, nên sự tă
 Các trị riêng $\rho$ của ma trận đơn đạo là các **nhân tử Floquet** của hệ tuần hoàn. Một số phức $\mu$ với $e^{\mu T} = \rho$ là một **số mũ Floquet** ứng với $\rho$.
 :::
 
+::: lean def:lvar-floquet-multiplier
+:::
+
 Các số mũ chỉ được xác định sai khác các bội của $2\pi i/T$, nhưng phần thực $\frac1T \ln |\rho|$ của chúng được xác định. Các trị riêng của ma trận $B$ trong @thm:lvar-floquet là các số mũ, vì $e^{TB} = M$. Theo @eq:lvar-det-m, tích các nhân tử là $\exp \int_0^T \operatorname{tr} A$, và tổng các số mũ là $\frac1T \int_0^T \operatorname{tr} A$, sai khác một bội của $2\pi i/T$.
 
 ::: proposition prop:lvar-floquet-solution (Nghiệm Floquet)
@@ -78,6 +84,9 @@ với một hàm $\mathbf{p}$ có chu kỳ $T$. Nói riêng, một nhân tử $1
 
 ::: proof
 Theo @eq:lvar-shift, $\mathbf{x}(t + T) = \Phi(t) M \mathbf{v} = \rho \Phi(t)\mathbf{v} = \rho \, \mathbf{x}(t)$. Đặt $\mathbf{p}(t) = e^{-\mu t}\mathbf{x}(t)$. Khi đó $\mathbf{p}(t + T) = e^{-\mu t} e^{-\mu T} \rho \, \mathbf{x}(t) = \mathbf{p}(t)$. Với $\rho = -1$, $\mathbf{x}(t + 2T) = \mathbf{x}(t)$.
+:::
+
+::: lean prop:lvar-floquet-solution
 :::
 
 @fig:lvar-floquet vẽ một nghiệm Floquet với một nhân tử thực $\rho > 1$: một hàm tuần hoàn nhân với một hàm mũ tăng.
@@ -98,6 +107,9 @@ Với hệ $T$-tuần hoàn @eq:lvar-homogeneous:
 
 ::: proof
 Theo nhận xét sau @def:lvar-monodromy, một nghiệm bị chặn trên $[0, \infty)$ hay dần tới $\mathbf{0}$ đúng khi dãy $M^k \boldsymbol{\xi}$ cũng vậy. Vậy mọi nghiệm bị chặn, hay mọi nghiệm dần tới $\mathbf{0}$, đúng khi các lũy thừa $M^k$ bị chặn, hay dần tới $0$. Viết $M = S J S^{-1}$ (@cor:jor-complex). Theo @prop:jor-power, các phần tử của $J_m(\rho)^k$ là $\binom{k}{j} \rho^{k-j}$ với $0 \le j < m$. Chúng dần tới $0$ với mọi $j$ khi $|\rho| < 1$, điều này cho phần 1 cùng với phần 2 của @cor:jor-stability. Khi $|\rho| = 1$, chúng vẫn bị chặn với $m = 1$, và phần tử $k \rho^{k-1}$ không bị chặn với $m \ge 2$. Khi $|\rho| > 1$, các phần tử đường chéo $\rho^k$ không bị chặn. Điều này cho phần 2. Với phần 3, lấy nghiệm của @prop:lvar-floquet-solution, nghiệm này có $\mathbf{x}(kT) = \rho^k \mathbf{x}(0)$.
+:::
+
+::: lean prop:lvar-multiplier-stability
 :::
 
 Với một ma trận hằng $A$, các nhân tử là $e^{T\lambda}$ với các trị riêng $\lambda$ của $A$, và $|e^{T\lambda}| < 1$ đúng khi $\operatorname{Re} \lambda < 0$. Rất dễ bị cám dỗ để kết luận rằng một hệ tuần hoàn ổn định khi mỗi ma trận đóng băng $A(t)$ có các trị riêng với phần thực âm. Ví dụ tiếp theo cho thấy điều này sai.

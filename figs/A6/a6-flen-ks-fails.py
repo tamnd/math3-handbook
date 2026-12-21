@@ -35,18 +35,19 @@ ALT = ("Left: two boxes R and R side by side, the module R plus R. Right: two bo
        "root minus 5, isomorphic to R. Below: I is not isomorphic to R.")
 
 W, H = 1.0, 0.55
+GAP = 0.22                 # room between the two boxes for the plus sign
 
 
 @figure("a6-flen-ks-fails", size=(FULL, 1.9), alt=ALT)
 def ks_fails(c):
     for x0, names, color in ((0.0, ["R", "R"], "ink"), (5.0, ["I", "J"], "accent")):
         for k, t in enumerate(names):
-            x = x0 + k * (W + 0.15)
+            x = x0 + k * (W + GAP)
             c.rounded_rect(x, 0, x + W, H, 0.08, color=color, width=0.8)
             c.label((x + W / 2, H / 2), t, pos="center", size="footnotesize", color=color)
-        c.label((x0 + W + 0.075, H / 2), r"\oplus", pos="center", size="footnotesize")
+        c.label((x0 + W + GAP / 2, H / 2), r"\oplus", pos="center", size="footnotesize")
     c.label((3.6, 0.55), r"I \oplus J \cong R \oplus IJ", pos="center", size="footnotesize")
     c.label((3.6, 0.05), r"IJ = (1 + \sqrt{-5}) \cong R", pos="center", size="footnotesize")
-    c.label((5.0 + W + 0.075, -0.35), r"I = (2, 1 + \sqrt{-5}), \ J = (3, 1 + \sqrt{-5})", pos="center",
+    c.label((5.0 + W + GAP / 2, -0.35), r"I = (2, 1 + \sqrt{-5}), \ J = (3, 1 + \sqrt{-5})", pos="center",
             size="footnotesize", color="accent")
     c.label((3.6, -0.4), r"I \not\cong R", pos="center", size="footnotesize")

@@ -1,7 +1,7 @@
 ---
 title: Định lý luân phiên
 source: content/N4-ordinary-differential-equations/07-boundary-value/02-bvp-alternative.md
-source_hash: "f9afab0f"
+source_hash: "0846fd7a"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Với $g = 0$ ta có $y_p = 0$, nên các nghiệm của bài toán thuần nh�
 Nếu bài toán thuần nhất chỉ có nghiệm không, thì $M c = 0$ chỉ khi $c = 0$, nên $\det M \ne 0$, và @eq:bvp-matrix có đúng một nghiệm $c$ với mỗi vế phải. Đây là trường hợp thứ nhất.
 
 Nếu bài toán thuần nhất có một nghiệm $z \ne 0$, thì $\det M = 0$, và ảnh của $M$ là một không gian con của $\mathbb{R}^2$ có số chiều không quá $1$. Lấy $g = 0$ và một vectơ $(\gamma_1, \gamma_2)$ nằm ngoài ảnh này. Khi đó $y_p = 0$, và @eq:bvp-matrix không có nghiệm. Nếu $y$ là nghiệm của @eq:bvp-full, thì $L(y + c z) = g$ và $B_j(y + c z) = B_j y = \gamma_j$ với mỗi $c$, và các hàm này khác nhau với các $c$ khác nhau. Hai trường hợp loại trừ nhau, vì trong trường hợp thứ nhất nghiệm của bài toán thuần nhất là duy nhất.
+:::
+
+::: lean thm:bvp-alternative
 :::
 
 Hai trường hợp này là **định lý luân phiên Fredholm cho bài toán biên**. Cái tên đến từ phương trình tích phân, nơi Fredholm đã chứng minh cùng phát biểu đó cho $f - \lambda K f = g$ với một toán tử tích phân $K$, như trong N3, Chương 10. Mục tiếp theo chỉ ra rằng một bài toán biên ở trường hợp thứ nhất tương đương với một phương trình tích phân như vậy.
@@ -62,6 +65,9 @@ vì $y$ và $z$ triệt tiêu tại cả hai đầu. Điều này chứng minh �
 Ngược lại, cho $y_p$ là nghiệm của $y'' + q y = g$ với $y_p(a) = y_p'(a) = 0$. Vì $z(a) = 0$ và $z \ne 0$, tính duy nhất cho $z'(a) \ne 0$ và $z'(b) \ne 0$. Cho $w$ là nghiệm của phương trình $w'' + q w = 0$ với $w(a) = 1$, $w'(a) = 0$. Định thức Wronski của nó với $z$ tại $a$ là $z(a) w'(a) - z'(a) w(a) = -z'(a) \ne 0$, nên $z$, $w$ là một hệ nghiệm cơ bản, và các nghiệm của $y'' + q y = g$ là $y_p + c z + d w$. Điều kiện $y(a) = 0$ cho $d = 0$, và khi đó $y(b) = y_p(b) + c z(b) = y_p(b)$. Vậy một nghiệm tồn tại khi và chỉ khi $y_p(b) = 0$. Phép tính ở phần đầu, áp dụng cho $y_p$, cho
 $$ \int_a^b g z \, dt = \big[ y_p' z - y_p z' \big]_a^b = -y_p(b) \, z'(b) , $$
 và vì $z'(b) \ne 0$, $y_p(b) = 0$ đúng khi và chỉ khi @eq:bvp-solvability đúng.
+:::
+
+::: lean prop:bvp-solvability
 :::
 
 ::: example ex:bvp-alternative (Cộng hưởng trên một sợi dây)

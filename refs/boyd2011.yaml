@@ -1,0 +1,12 @@
+key: boyd2011
+type: article
+authors: [Stephen Boyd, Neal Parikh, Eric Chu, Borja Peleato, Jonathan Eckstein]
+title: Distributed optimization and statistical learning via the alternating direction method of multipliers
+journal: Foundations and Trends in Machine Learning
+volume: 3
+number: 1
+year: 2011
+pages: 1-122
+doi: 10.1561/2200000016
+open: false
+note: A survey of ADMM with the scaled form, the residuals and the stopping test, the lasso and consensus problems, and a short proof of convergence in Appendix A.

@@ -1,7 +1,7 @@
 ---
 title: Không gian compact
 source: content/G1-topology/05-compact-spaces/01-tcpt-covers.md
-source_hash: "9750d54d"
+source_hash: "43d7328c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một phủ mở của một không gian tôpô $X$ là một họ các tập m�
 
 ::: definition def:tcpt-compact (Không gian compact)
 Một không gian tôpô $X$ là **compact** khi mỗi phủ mở của $X$ có một phủ con hữu hạn. Một tập con $K$ của $X$ là compact khi nó compact với tư cách là một không gian con.
+:::
+
+::: lean def:tcpt-compact
 :::
 
 Với một không gian mêtric, đây là @def:cpt-compact. Một tập con $K$ của $X$ là compact đúng khi mỗi họ các tập mở của $X$ có hợp chứa $K$ đều có một phần hữu hạn có hợp chứa $K$. Thật vậy, các tập mở của không gian con $K$ là các tập $U \cap K$ với $U$ mở trong $X$ (@def:spq-subspace). Vì vậy tính compact của một tập con không phụ thuộc vào không gian chứa nó, như trong @prop:cpt-intrinsic.
@@ -34,6 +37,9 @@ Một không gian tôpô $X$ là compact đúng khi mỗi họ các tập đóng
 
 ::: proof
 Cho $\mathcal{F}$ là một họ các tập đóng, và cho $\mathcal{U}$ là họ các phần bù của chúng, đây là các tập mở. Theo các luật De Morgan, $\bigcap \mathcal{F} = \varnothing$ đúng khi $\mathcal{U}$ phủ $X$. Một phần hữu hạn của $\mathcal{F}$ có giao rỗng đúng khi phần tương ứng của $\mathcal{U}$ phủ $X$. Vì vậy mệnh đề “mỗi phủ mở có một phủ con hữu hạn” nói rằng một họ tập đóng có giao rỗng thì có một phần hữu hạn có giao rỗng. Đó là phản đảo của mệnh đề trong định lý.
+:::
+
+::: lean thm:tcpt-fip
 :::
 
 Ví dụ, các tập đóng $[n, \infty)$ của $\mathbb{R}$ có tính chất giao hữu hạn nhưng có giao rỗng. Đây là thêm một chứng minh rằng $\mathbb{R}$ không compact.

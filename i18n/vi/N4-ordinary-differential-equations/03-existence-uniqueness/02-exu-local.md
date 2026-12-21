@@ -1,7 +1,7 @@
 ---
 title: Sự tồn tại và tính duy nhất địa phương
 source: content/N4-ordinary-differential-equations/03-existence-uniqueness/02-exu-local.md
-source_hash: "9a2153e2"
+source_hash: "c832b8cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Hộp $R$ compact, nên @lem:exu-compact-lipschitz cho một hằng số Lipschi
 Với phía bên trái, đặt $\mathbf{g}(s, \mathbf{y}) = -\mathbf{f}(2t_0 - s, \mathbf{y})$ trên hộp phản xạ. Nó có cùng cận $M$ và cùng hằng số $L$. Theo quy tắc dây chuyền, một ánh xạ $\mathbf{x}$ trên $[t_0 - h, t_0]$ giải bài toán cho $\mathbf{f}$ khi và chỉ khi $\mathbf{y}(s) = \mathbf{x}(2t_0 - s)$ giải $\mathbf{y}' = \mathbf{g}(s, \mathbf{y})$, $\mathbf{y}(t_0) = \mathbf{x}_0$ trên $[t_0, t_0 + h]$. Vậy có đúng một nghiệm $\mathbf{x}_-$ trên $[t_0 - h, t_0]$ với các giá trị trong hình cầu.
 
 Cho $\mathbf{x}$ bằng $\mathbf{x}_-$ trên $[t_0 - h, t_0]$ và bằng $\mathbf{x}_+$ trên $[t_0, t_0 + h]$. Cả hai thỏa phương trình tích phân @eq:exu-integral trên các khoảng của chúng, nên $\mathbf{x}$ thỏa nó trên $[t_0 - h, t_0 + h]$. Nó liên tục, nên nó là một nghiệm theo @lem:ode-integral-equation. Một nghiệm trên toàn khoảng với các giá trị trong hình cầu thu hẹp thành các nghiệm trên hai nửa, và đó là $\mathbf{x}_-$ và $\mathbf{x}_+$. Các phép lặp hội tụ trên mỗi nửa theo N3, nên chúng hội tụ trên toàn khoảng.
+:::
+
+::: lean thm:exu-picard-lindelof
 :::
 
 Cận $h \le r/M$ có một hình ảnh. Một nghiệm xuất phát tại $\mathbf{x}_0$ và di chuyển với tốc độ $\lVert \mathbf{x}' \rVert \le M$ khi nó còn ở trong hộp. Trong thời gian $|t - t_0|$, nó di chuyển nhiều nhất một quãng $M|t - t_0|$, nên nó không thể rời hình cầu trước khi $|t - t_0| = r/M$. @fig:exu-picard-box cho thấy điều này với một phương trình: nghiệm nằm trong hình nón có các hệ số góc $\pm M$ quanh điểm ban đầu, và hình nón rời hộp qua các cạnh của nó khi $r/M < a$.

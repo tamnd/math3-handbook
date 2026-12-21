@@ -1,7 +1,7 @@
 ---
 title: Điểm kỳ dị chính quy
 source: content/N4-ordinary-differential-equations/06-series-solutions/04-frob-regular-singular.md
-source_hash: "6fd627c7"
+source_hash: "a1b25497"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ với $\tilde p = t p$ và $\tilde q = t^2 q$ giải tích. Khi $\tilde p$ và $
 
 ::: definition def:frob-regular-singular (Điểm kỳ dị chính quy và không chính quy)
 Một điểm kỳ dị $t_0$ của $y'' + p(t) y' + q(t) y = 0$ là một **điểm kỳ dị chính quy** nếu $(t - t_0) p(t)$ và $(t - t_0)^2 q(t)$ giải tích tại $t_0$. Một điểm kỳ dị không phải là điểm kỳ dị chính quy là một **điểm kỳ dị không chính quy**.
+:::
+
+::: lean def:frob-regular-singular
 :::
 
 Với một điểm kỳ dị chính quy tại $t_0 \ne 0$, ta đổi biến thành $s = t - t_0$ và dùng @eq:frob-regular-form theo $s$. Trong phần tiếp theo điểm đó là $0$, và ta bỏ các dấu ngã: từ giờ $p$ và $q$ ký hiệu các hệ số giải tích của @eq:frob-regular-form,
@@ -41,6 +44,9 @@ Với $k = 0$ tổng là rỗng, và vì $a_0 \ne 0$ ta cần $F(r) = 0$.
 
 ::: definition def:frob-indicial (Phương trình chỉ số)
 Phương trình bậc hai $F(r) = r(r - 1) + p_0 r + q_0 = 0$ với $p_0 = p(0)$ và $q_0 = q(0)$ là **phương trình chỉ số** của @eq:frob-regular tại $0$. Các nghiệm của nó là các số mũ tại $0$.
+:::
+
+::: lean def:frob-indicial
 :::
 
 Phương trình chỉ số của @eq:frob-regular là phương trình @eq:lvar-indicial của phương trình Euler-Cauchy $t^2 y'' + p_0 t y' + q_0 y = 0$, trong đó các hệ số được cố định tại giá trị của chúng ở $0$. Vậy các số mũ cho các lũy thừa của phương trình Euler-Cauchy mà @eq:frob-regular giống ở gần $0$. Tổng hai nghiệm là $1 - p_0$, và tích của chúng là $q_0$.

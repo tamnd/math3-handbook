@@ -10,6 +10,9 @@ $$ \mathbf{x}'(t) = A\mathbf{x}(t) + \mathbf{b}(t) \qquad (t \in J) $$ {#eq:lsys
 is a **linear system with constant coefficients**. A solution is a differentiable function $\mathbf{x} \colon J \to \mathbb{R}^n$ that satisfies @eq:lsys-system at each $t \in J$. The system is homogeneous if $\mathbf{b} = \mathbf{0}$, and $\mathbf{b}$ is the forcing term.
 :::
 
+::: lean def:lsys-linear-system
+:::
+
 Two facts follow from the linearity. The solutions of the homogeneous system $\mathbf{x}' = A\mathbf{x}$ form a vector space, since a combination $c\mathbf{x} + d\mathbf{y}$ of solutions is again a solution. If $\mathbf{x}_p$ is one solution of @eq:lsys-system, then the solutions of @eq:lsys-system are exactly the functions $\mathbf{x}_p + \mathbf{y}$ with $\mathbf{y}$ a solution of the homogeneous system: the difference of two solutions of @eq:lsys-system solves $\mathbf{y}' = A\mathbf{y}$. So the work splits into two parts, the homogeneous system and one particular solution. This is the same split as for one linear equation in N1.
 
 ## Equations of higher order

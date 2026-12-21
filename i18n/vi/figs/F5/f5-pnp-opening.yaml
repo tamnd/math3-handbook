@@ -1,0 +1,10 @@
+# The labels of figs/F5/f5-pnp-opening.py in Vietnamese.
+'computability': 'tính toán được'
+'complexity': 'độ phức tạp'
+'decidable sets': 'tập quyết định được'
+'c.e. sets': 'tập c.e.'
+'the halting set $K$': 'tập dừng $K$'
+'many-one reductions': 'quy dẫn nhiều-một'
+'reductions in polynomial time': 'quy dẫn trong thời gian đa thức'
+'NP': 'NP'
+'SAT': 'SAT'

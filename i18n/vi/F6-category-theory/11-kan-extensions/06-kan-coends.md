@@ -1,7 +1,7 @@
 ---
 title: Mút và đối mút
 source: content/F6-category-theory/11-kan-extensions/06-kan-coends.md
-source_hash: "af15cf01"
+source_hash: "a9add4eb"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $$ \int^{c} H(c, c) = \Big( \coprod_c H(c, c) \Big) \Big/ \big( H(f, c)(x) \sim 
 lấy thương theo quan hệ tương đương sinh bởi quy tắc này. Nó là bộ đối cân bằng của hai ánh xạ $\coprod_{f} H(c', c) \to \coprod_c H(c, c)$, như trong @def:lim-equalizer. Mút là tập các họ $(x_c) \in \prod_c H(c, c)$ với $H(c, f)(x_c) = H(f, c')(x_{c'})$ với mỗi $f \colon c \to c'$. @fig:kan-coend vẽ điều kiện @eq:kan-cowedge, và tính một đối mút và một mút.
 
 ::: figure fig:kan-coend {fig=f6-kan-coend width=0.95}
-Điều kiện đối nêm, và đối mút của hàm tử hom của $\mathsf{B}S_3$. Bên trái: một đối nêm của $H \colon \mathcal{C}^{\mathrm{op}} \times \mathcal{C} \to \mathcal{E}$ là một họ $w_c \colon H(c, c) \to e$ sao cho $w_c \circ H(f, c) = w_{c'} \circ H(c', f)$ với mỗi $f \colon c \to c'$. Đối mút là đối nêm phổ dụng. Bên phải: với $\mathcal{C} = \mathsf{B}S_3$ và $H$ là hàm tử hom, $H(\ast, \ast) = S_3$, và $f$ tác động bởi $x \mapsto x f$ và bởi $x \mapsto f x$. Đối mút là $S_3$ lấy thương theo $x f \sim f x$, tức là tập các lớp liên hợp: $3$ lớp, với $1$, $2$ và $3$ phần tử. Chương trình tính các lớp, và tính mút, tức là tập các phần tử $a$ với $f a = a f$ với mọi $f$. Mút có $1$ phần tử, vì tâm của $S_3$ là $\{e\}$.
+Điều kiện đối nêm, và đối mút của hàm tử hom của $\mathsf{B}S_3$. Bên trái: một đối nêm của $H \colon \mathcal{C}^{\mathrm{op}} \times \mathcal{C} \to \mathcal{E}$ là một họ $w_c \colon H(c, c) \to e$ sao cho $w_c \circ H(f, c) = w_{c'} \circ H(c', f)$ với mỗi $f \colon c \to c'$. Đối mút là đối nêm phổ dụng. Bên phải: với $\mathcal{C} = \mathsf{B}S_3$ và $H$ là hàm tử hom, $H(\ast, \ast) = S_3$, và $f$ tác động bởi $x \mapsto x f$ và bởi $x \mapsto f x$. Đối mút là $S_3$ lấy thương theo $x f \sim f x$, tức là tập các lớp liên hợp: $3$ lớp, với $1$, $2$ và $3$ phần tử. Chương trình tính các lớp, và tính mút, tức là tập các phần tử $a$ với $f a = a f$ với mọi $f$. Mút có $1$ phần tử, vì tâm của $S_3$ là $\{1\}$.
 :::
 
 Sau đây là ba ví dụ.
@@ -53,7 +53,7 @@ $$ (\operatorname{Lan}_K F)(d) \cong \int^{c} \mathcal{D}(K(c), d) \times F(c) .
 Đặt $H(c', c) = \mathcal{D}(K(c'), d) \times F(c)$. Với $f \colon c \to c'$, ánh xạ $H(f, c)$ biến $(a, x)$ thành $(a \circ K(f), x)$, và $H(c', f)$ biến $(a, x)$ thành $(a, F(f)(x))$. Vậy đối mút là tập các cặp $(a, x)$ lấy thương theo $(a \circ K(f), x) \sim (a, F(f)(x))$. Đây là quan hệ mà @sec:kan-pointwise cho đối với đối giới hạn của $F \circ P_d$, với $f \colon (c, a \circ K(f)) \to (c', a)$, nên @eq:kan-pointwise cho khẳng định.
 :::
 
-Với $\mathcal{E}$ đối đầy đủ, tích $\mathcal{D}(K(c), d) \times F(c)$ trở thành đối tích của các bản sao của $F(c)$, mỗi bản sao ứng với một cấu xạ $K(c) \to d$, và công thức đúng ở cùng dạng.
+Với $\mathcal{E}$ đối đầy đủ và $F \colon \mathcal{C} \to \mathcal{E}$, tích $\mathcal{D}(K(c), d) \times F(c)$ trở thành đối tích của các bản sao của $F(c)$, mỗi bản sao ứng với một cấu xạ $K(c) \to d$, và công thức đúng ở cùng dạng.
 
 ## Tích tensor của các môđun như một đối mút {#sec:kan-link-a6 link=A6}
 

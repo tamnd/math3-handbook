@@ -1,7 +1,7 @@
 ---
 title: Câu hỏi mêtric hóa
 source: content/G1-topology/10-metrization/01-metz-question.md
-source_hash: "707f915f"
+source_hash: "97644cf4"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Chương 1 đã gặp các tôpô đến từ một mêtric và các tôpô khô
 
 ::: definition def:metz-metrizable (Không gian khả mêtric)
 Một không gian tôpô $(X, \mathcal{T})$ là **khả mêtric** khi có một mêtric $d$ trên $X$ mà các tập mở của nó đúng là các tập của $\mathcal{T}$. Một mêtric như vậy được gọi là tương thích với $\mathcal{T}$.
+:::
+
+::: lean def:metz-metrizable
 :::
 
 Một không gian khả mêtric có nhiều mêtric tương thích. Nếu $d$ là một mêtric như vậy thì $2d$ và $\min(d, 1)$ cũng vậy, vì chúng có cùng các tập mở. Vậy một mêtric là cấu trúc thêm vào, còn tính khả mêtric là một tính chất của tôpô. Một phép đồng phôi chuyển một mêtric tương thích thành một mêtric tương thích, nên một không gian đồng phôi với một không gian khả mêtric thì khả mêtric.
@@ -31,6 +34,9 @@ Một không gian khả mêtric $X$ là Hausdorff, chuẩn tắc và thỏa tiê
 
 ::: proof
 Cố định một mêtric tương thích $d$. Với $x \ne y$ đặt $r = d(x, y)$; các quả cầu $B(x, r/2)$ và $B(y, r/2)$ rời nhau, nên $X$ là Hausdorff. Nó chuẩn tắc theo @thm:sax-metric-normal. Mỗi tập mở $U$ chứa $x$ chứa một quả cầu $B(x, r)$, và do đó chứa $B(x, 2^{-n})$ khi $2^{-n} < r$. Vậy các quả cầu $B(x, 2^{-n})$ tạo thành một cơ sở lân cận đếm được tại $x$. Khẳng định cuối là phần 2 của @thm:sax-second-countable.
+:::
+
+::: lean prop:metz-necessary
 :::
 
 Mỗi tính chất trong @prop:metz-necessary cho một phép thử. Một không gian không có một trong các tính chất đó thì không khả mêtric. @fig:metz-necessary đặt ba không gian như vậy vào hình.

@@ -1,7 +1,7 @@
 ---
 title: Chuẩn hóa và tính chính tắc
 source: content/F7-type-theory/13-strength/02-tstr-canonicity.md
-source_hash: "3f1e54e4"
+source_hash: "dcb719d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -101,7 +101,7 @@ func Canonical(k *cic.Kernel, t cic.Term) Result {
 }
 ```
 
-Theo @thm:tstr-canonicity, trong một môi trường không có tiên đề, vòng lặp kết thúc ở bước 3. Mỗi vòng bỏ đi một $\mathrm{Nat.succ}$, và @thm:cic-sn chặn số bước của mỗi vòng. Môi trường của Chương 9 với `double`, được mở rộng bởi một kiểu quy nạp `Nonempty` trong `Prop` và tiên đề `choice : Π(α : Type). Nonempty α → α`, cho ba lần chạy. Lệnh `tstr -canon 'double 2'` in ra
+Theo @thm:tstr-canonicity, trong một môi trường không có tiên đề, vòng lặp kết thúc ở bước 3. Mỗi vòng bỏ đi một $\mathrm{Nat.succ}$, và @thm:cic-sn chặn số bước của mỗi vòng. Môi trường của Chương 9 với `double`, được mở rộng bởi một kiểu quy nạp `Nonempty` trong `Prop` và tiên đề `choice : Π(α : Type). Nonempty α → α`, cho hai lần chạy. Lệnh `tstr -canon 'double 2'` in ra
 
 ```text
 1  δ double, β, δ Nat.add, β, β, ι Nat.rec, β, β  ⇒  Nat.succ ·

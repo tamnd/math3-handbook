@@ -20,6 +20,9 @@ $$ J_\nu(x) = \sum_{m \ge 0} \frac{(-1)^m}{m! \, \Gamma(m + \nu + 1)} \Big( \fra
 where $1/\Gamma(m + \nu + 1)$ is read as $0$ when $m + \nu + 1$ is $0$ or a negative integer.
 :::
 
+::: lean def:frob-bessel
+:::
+
 The convention for $1/\Gamma$ agrees with the limit, since $|\Gamma(s)| \to \infty$ as $s$ tends to $0$ or to a negative integer. For $\nu = 0$ and $\nu = 1$,
 $$ J_0(x) = 1 - \frac{x^2}{4} + \frac{x^4}{64} - \frac{x^6}{2304} + \cdots , \qquad J_1(x) = \frac{x}{2} - \frac{x^3}{16} + \frac{x^5}{384} - \cdots . $$
 

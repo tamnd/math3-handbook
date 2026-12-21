@@ -10,10 +10,16 @@ Tychonoff's theorem turns a family of finite problems into one compact space. If
 For a set $J$, the **Cantor cube** $\{ 0, 1 \}^J$ is the product of copies of the discrete space $\{ 0, 1 \}$, one for each $j \in J$.
 :::
 
+::: lean def:tych-cantor-cube
+:::
+
 A point of $\{ 0, 1 \}^J$ is a function $J \to \{ 0, 1 \}$, that is, the indicator function of a subset of $J$. A basic open set fixes the values at finitely many points of $J$.
 
 ::: theorem thm:tych-cantor-cube (Cantor cubes)
 Each Cantor cube is a compact Hausdorff space. The cube $\{ 0, 1 \}^{\mathbb{N}}$ is homeomorphic to the Cantor set $C$, by the map $h(a) = \sum_{k \ge 0} 2 a_k 3^{-(k + 1)}$.
+:::
+
+::: lean thm:tych-cantor-cube
 :::
 
 The first statement follows from @thm:tych-tychonoff and @prop:tych-hausdorff-product. For the second, $h$ is a bijection onto $C$ by @prop:cpt-cantor-digits. It is continuous, since the first $n$ coordinates of $a$ fix $h(a)$ up to $3^{-n}$. A continuous bijection from a compact space onto a Hausdorff space is a homeomorphism (@thm:tcpt-homeomorphism). @exr:tych-cantor-set asks for the details, and @fig:tych-cantor-cube shows the map.
@@ -34,6 +40,9 @@ Let $G$ be a graph and $k \ge 1$. If the subgraph on each finite set of vertices
 
 ::: proof
 Give $\{ 1, \dots, k \}$ the discrete topology. The space $X = \{ 1, \dots, k \}^V$ of all maps $V \to \{ 1, \dots, k \}$ is compact by @thm:tych-tychonoff. For a finite set $F$ of vertices, let $C_F$ be the set of the maps whose restriction to $F$ is a colouring of the subgraph on $F$. Whether $c \in C_F$ depends only on the finitely many values $c(v)$ with $v \in F$. So $C_F$ is a union of basic open sets, and so is its complement: $C_F$ is closed. It is not empty, since a colouring of the subgraph on $F$ extends to $V$ by any values outside $F$. For finite sets $F_1, \dots, F_n$ we have $C_{F_1 \cup \dots \cup F_n} \subseteq C_{F_1} \cap \dots \cap C_{F_n}$, so the sets $C_F$ have the finite intersection property. By @thm:tcpt-fip some $c$ lies in all of them. For each edge $uv$, $c \in C_{\{ u, v \}}$ gives $c(u) \ne c(v)$. So $c$ is a $k$-colouring of $G$.
+:::
+
+::: lean thm:tych-de-bruijn-erdos
 :::
 
 @fig:tych-colouring shows a graph to which the theorem applies. Its colouring is easy to find by hand, but for a graph with uncountably many vertices no step-by-step method is available, and compactness does the work.

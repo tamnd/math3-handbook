@@ -1,7 +1,7 @@
 ---
 title: Hội tụ điểm
 source: content/G1-topology/12-function-spaces/01-fsp-pointwise.md
-source_hash: "641af267"
+source_hash: "e77a7bbc"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Cho $X$ là một tập và $Y$ là một không gian tôpô. Tập $Y^X$ gồm 
 
 ::: definition def:fsp-pointwise (Tôpô hội tụ điểm)
 **Tôpô hội tụ điểm** trên $Y^X$ là tôpô tích. Các tập mở tiền cơ sở của nó là các tập $\{ f : f(x) \in U \}$ với $x \in X$ và $U$ mở trong $Y$. Khi $X$ và $Y$ là các không gian tôpô, tập $C(X, Y)$ gồm các ánh xạ liên tục mang tôpô con.
+:::
+
+::: lean def:fsp-pointwise
 :::
 
 Một lân cận cơ sở của $f$ cố định hữu hạn điểm $x_1, \dots, x_k$ và các tập mở $U_i \ni f(x_i)$. Nó chứa các ánh xạ $g$ có $g(x_i) \in U_i$ với mọi $i$. Đồ thị của $g$ phải đi qua $k$ cửa sổ, và ở các chỗ khác nó tự do (@fig:fsp-pointwise).
@@ -22,6 +25,9 @@ Tên gọi đến từ mệnh đề sau, chính là @lem:tych-projection cho lư
 
 ::: proposition prop:fsp-pointwise-product (Hội tụ trong tích)
 Một lưới $(f_i)$ trong $Y^X$ hội tụ về $f$ theo tôpô hội tụ điểm khi và chỉ khi $f_i(x) \to f(x)$ trong $Y$ với mỗi $x \in X$.
+:::
+
+::: lean prop:fsp-pointwise-product
 :::
 
 @exr:fsp-pointwise-product yêu cầu chứng minh mệnh đề này. Giới hạn từng điểm của các ánh xạ liên tục có thể không liên tục, nên nói chung $C(X, Y)$ không phải là một tập con đóng của $Y^X$. Các ánh xạ $f_n(x) = x^n$ trên $[0, 1]$ là ví dụ của N3 (@ex:nsp-two-failures). Chúng hội tụ từng điểm về ánh xạ bằng $0$ trên $[0, 1)$ và bằng $1$ tại $1$ (@fig:fsp-power).

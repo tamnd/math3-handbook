@@ -1,0 +1,12 @@
+key: erdosrenyi1966
+type: article
+authors: [Paul Erdős, Alfréd Rényi]
+title: On the existence of a factor of degree one of a connected random graph
+journal: Acta Mathematica Academiae Scientiarum Hungaricae
+volume: 17
+number: 3-4
+year: 1966
+pages: 359-368
+doi: 10.1007/BF01894879
+open: false
+note: Proves that the threshold of a perfect matching in a random graph with an even number of vertices is that of having no isolated vertex.

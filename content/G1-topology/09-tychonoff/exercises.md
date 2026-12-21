@@ -42,6 +42,9 @@ Give two continuous maps from $[0, 1]$ to the Sierpiński space $\{ 0, 1 \}$, wi
 In Lean with Mathlib, state and prove Tychonoff's theorem for a product of compact subsets: if $s_i \subseteq X_i$ is compact for each $i$, then the set $\prod_i s_i$ is compact. Then show that the product of compact spaces is a compact space, and print the axioms that the proof uses.
 :::
 
+::: lean exr:tych-lean
+:::
+
 ::: exercise exr:tych-alexander-proof {level=3}
 Prove @thm:tych-alexander. Assume that $X$ is not compact.
 

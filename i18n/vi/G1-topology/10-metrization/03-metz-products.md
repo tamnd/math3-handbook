@@ -1,7 +1,7 @@
 ---
 title: Tích của các không gian khả mêtric
 source: content/G1-topology/10-metrization/03-metz-products.md
-source_hash: "1b6d7a26"
+source_hash: "9824e403"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Chuỗi hội tụ, vì các số hạng của nó không vượt quá $2^{-n}$,
 Mỗi quả cầu của $D$ chứa một tập mở cơ sở quanh tâm của nó. Cho $r > 0$, và chọn $N$ với $2^{1 - N} < r/2$. Cho $y$ thỏa $d_n(x_n, y_n) < r/4$ với mỗi $n < N$. Các số hạng với $n < N$ có tổng nhỏ hơn $(r/4) \sum_n 2^{-n} = r/2$, và các số hạng với $n \ge N$ có tổng không vượt quá $\sum_{n \ge N} 2^{-n} = 2^{1 - N} < r/2$. Vậy $D(x, y) < r$. Tập các $y$ như vậy là một tập mở cơ sở chứa $x$. Mỗi quả cầu mở của $D$ là một hợp các quả cầu quanh các điểm của nó, nên mỗi tập mở của $D$ mở trong tôpô tích.
 
 Mỗi tập mở cơ sở chứa một quả cầu của $D$ quanh mỗi điểm của nó. Cho $x \in \prod_n U_n$, với $U_n$ mở và $U_n = X_n$ khi $n$ nằm ngoài một tập hữu hạn $F$. Với $n \in F$ chọn $0 < \varepsilon_n < 1$ với $B_{d_n}(x_n, \varepsilon_n) \subseteq U_n$, và cho $r$ là số nhỏ nhất trong các số $2^{-n} \varepsilon_n$ với $n \in F$. Nếu $D(x, y) < r$ thì với $n \in F$ ta có $2^{-n} \min(d_n(x_n, y_n), 1) < 2^{-n} \varepsilon_n$. Vì $\varepsilon_n < 1$, điều này cho $d_n(x_n, y_n) < \varepsilon_n$, nên $y_n \in U_n$. Vậy $B_D(x, r) \subseteq \prod_n U_n$.
+:::
+
+::: lean thm:metz-countable-product
 :::
 
 @fig:metz-weights cho thấy các trọng số. Các điểm trùng nhau ở nhiều tọa độ đầu thì gần nhau theo $D$, bất kể các tọa độ sau của chúng ra sao. Đây là tôpô tích nhìn qua một mêtric: một tập mở cơ sở chỉ ràng buộc hữu hạn tọa độ.

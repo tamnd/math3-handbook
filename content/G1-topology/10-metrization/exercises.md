@@ -50,6 +50,9 @@ Show that a closed subspace of a paracompact space is paracompact.
 In Lean with Mathlib, state and prove three theorems of this chapter: the Urysohn metrization theorem, Stone's theorem for metric spaces and Dieudonné's theorem. Mathlib's `T3Space` is a regular space in the sense of @def:sax-regular. Print the axioms that the proofs use.
 :::
 
+::: lean exr:metz-lean
+:::
+
 ::: exercise exr:metz-partition {level=3}
 Prove @thm:metz-partition. Let $X$ be paracompact Hausdorff and $(U_i)_{i \in I}$ an open cover.
 

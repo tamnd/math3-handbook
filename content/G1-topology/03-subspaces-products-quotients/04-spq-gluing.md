@@ -8,10 +8,16 @@ To glue two spaces we first put them side by side. The disjoint union $X \sqcup 
 Let $X$ and $Y$ be spaces with chosen points $x_0 \in X$ and $y_0 \in Y$. The **wedge sum** $X \vee Y$ is the quotient of $X \sqcup Y$ that glues $x_0$ to $y_0$ and nothing else.
 :::
 
+::: lean def:spq-wedge
+:::
+
 The wedge $S^1 \vee S^1$ is the figure eight of @fig:spq-wedge (a). In the plane, the circles of radius $1$ about $(-1, 0)$ and $(1, 0)$ meet only at the origin, and their union is a copy of $S^1 \vee S^1$. The map from $S^1 \sqcup S^1$ onto it is continuous and closed, since the disjoint union of two compact sets is compact. A wedge of $n$ circles is a bouquet of $n$ loops at one point. The general gluing attaches one space to another along a map.
 
 ::: definition def:spq-adjunction (Adjunction space)
 Let $X$ and $Y$ be spaces, let $A \subseteq X$ be closed, and let $f \colon A \to Y$ be continuous. The **adjunction space** $X \cup_f Y$ is the quotient of $X \sqcup Y$ by the smallest equivalence relation in which $a \sim f(a)$ for each $a \in A$.
+:::
+
+::: lean def:spq-adjunction
 :::
 
 The classes are the sets $\{ y \} \cup f^{-1}(y)$ for $y \in Y$, and the single points of $X \setminus A$. Two cases are already known. If $A = \{ x_0 \}$ and $f(x_0) = y_0$, the adjunction space is the wedge $X \vee Y$. If $Y$ is a single point, it is the collapsed space $X/A$. Since $A$ is closed, the map from $Y$ into $X \cup_f Y$ is an embedding, which we do not prove here. So $Y$ sits inside the new space, and $X \setminus A$ is glued to it along its edge. For example, attaching the disc $D^2$ to the circle along the map $z \mapsto z^2$ of its boundary, in complex notation, gives the projective plane of @sec:spq-quotients.

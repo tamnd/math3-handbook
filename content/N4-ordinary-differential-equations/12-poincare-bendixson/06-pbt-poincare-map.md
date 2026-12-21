@@ -16,6 +16,9 @@ $$ \varphi_{\tau(\mathbf{p} + s \mathbf{v})}(\mathbf{p} + s \mathbf{v}) = \mathb
 The number $\tau(\mathbf{p} + s \mathbf{v})$ is the *return time*.
 :::
 
+::: lean def:pbt-poincare-map
+:::
+
 The function $P$ is of class $C^1$, with $P(0) = 0$. For small $s$ the time $\tau$ is the first time $t > 0$ at which the solution meets $L$. Indeed, the orbit $\Gamma$ meets $L$ only at $\mathbf{p}$ (@prop:pbt-one-crossing). So $\varphi_t(\mathbf{p})$ stays at a positive distance from $L$ for $\varepsilon \le t \le T - \varepsilon$, and by continuity so does $\varphi_t(\boldsymbol{\eta})$ for $\boldsymbol{\eta}$ near $\mathbf{p}$. The fixed points of $P$ are the periodic orbits that cross $L$, and the iterates $P^k(s)$ are the successive crossings of a solution. By @thm:pbt-monotone the map is increasing: two solutions cannot exchange their order on $L$.
 
 For @eq:pbt-polar with $L$ on the positive $x$ axis and $s = r - 1$, @eq:pbt-polar-solution gives

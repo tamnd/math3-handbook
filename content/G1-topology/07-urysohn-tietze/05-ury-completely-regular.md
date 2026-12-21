@@ -8,6 +8,9 @@ The Urysohn lemma separates two closed sets by a function in a normal space. Nor
 A $T_1$ space $X$ is **completely regular** when for each closed set $F$ and each point $x \notin F$ there is a continuous $f \colon X \to [0, 1]$ with $f(x) = 0$ and $f = 1$ on $F$.
 :::
 
+::: lean def:ury-completely-regular
+:::
+
 Completely regular spaces are also called Tychonoff spaces, after Tychonoff, who studied them in 1930 [@tychonoff1930], and $T_{3\frac12}$ spaces, since they lie between the regular and the normal spaces.
 
 ::: proposition prop:ury-hierarchy (Completely regular spaces)
@@ -24,6 +27,9 @@ Completely regular spaces are also called Tychonoff spaces, after Tychonoff, who
 3. The $T_1$ property passes to subspaces and products by @prop:sax-products. Let $A$ be a subspace of $X$, let $F$ be closed in $A$ and $x \in A \setminus F$. Then $F = C \cap A$ with $C$ closed in $X$ and $x \notin C$. A function for $x$ and $C$ on $X$, restricted to $A$, is a function for $x$ and $F$.
 
 For a product $X = \prod_i X_i$, let $F$ be closed and $x \notin F$. The open set $X \setminus F$ contains a basic open set $\prod_i U_i$ that holds $x$, with $U_i = X_i$ for $i$ outside a finite set $K$. If $K$ is empty, then $F$ is empty and $f = 0$ will do. Otherwise, for each $k \in K$ choose a continuous $f_k \colon X_k \to [0, 1]$ with $f_k(x_k) = 0$ and $f_k = 1$ on $X_k \setminus U_k$, and put $f(y) = \max_{k \in K} f_k(y_k)$. It is continuous by @exr:tmap-subbasis-order, and $f(x) = 0$. A point $y \in F$ is not in $\prod_i U_i$, so $y_k \notin U_k$ for some $k \in K$, and $f(y) = 1$.
+:::
+
+::: lean prop:ury-hierarchy
 :::
 
 So a subspace of a normal space is completely regular, even when it is not normal. All four inclusions in @fig:ury-hierarchy are strict.

@@ -31,6 +31,9 @@ The map $\mathbf{f} \colon U \to \mathbb{R}^n$ is **locally Lipschitz** in $\mat
 $$ \lVert \mathbf{f}(t, \mathbf{x}) - \mathbf{f}(t, \mathbf{y}) \rVert \le L \, \lVert \mathbf{x} - \mathbf{y} \rVert \qquad \text{for all } (t, \mathbf{x}), (t, \mathbf{y}) \in V . $$
 :::
 
+::: lean def:exu-locally-lipschitz
+:::
+
 The constant $L$ may change from point to point. The function $f(t, x) = x^2$ on $\mathbb{R}^2$ is locally Lipschitz, since $|x^2 - y^2| = |x + y| \, |x - y| \le 2R |x - y|$ for $|x|, |y| \le R$. It does not satisfy a Lipschitz condition on any strip $[a, b] \times \mathbb{R}$. The function $f(t, x) = |x|^{2/3}$ is not locally Lipschitz: near a point $(t, 0)$ the quotient $|x|^{2/3}/|x| = |x|^{-1/3}$ is unbounded. @sec:exu-peano shows what goes wrong for this function.
 
 The condition holds for all smooth right sides. For a map $\mathbf{f}$ on $U$ we write $D_{\mathbf{x}}\mathbf{f}(t, \mathbf{x})$ for the $n \times n$ matrix of the partial derivatives $\partial f_i/\partial x_j$ at $(t, \mathbf{x})$.
@@ -41,6 +44,9 @@ Let the partial derivatives $\partial f_i / \partial x_j$ exist and be continuou
 
 ::: proof
 Let $(t_0, \mathbf{x}_0) \in U$. Since $U$ is open, there are $a, r > 0$ such that the set $V = [t_0 - a, t_0 + a] \times \bar B$ lies in $U$, where $\bar B$ is the closed ball of radius $r$ about $\mathbf{x}_0$. The set $V$ is closed and bounded, so it is compact (@thm:cpt-heine-borel). The function $(t, \mathbf{x}) \mapsto \lVert D_{\mathbf{x}}\mathbf{f}(t, \mathbf{x}) \rVert$ is continuous, so it has a maximum $L$ on $V$ (@thm:mcont-extreme-value). Fix $t$ with $|t - t_0| \le a$. The map $\mathbf{x} \mapsto \mathbf{f}(t, \mathbf{x})$ is differentiable on a neighbourhood of the ball $\bar B$, since its partial derivatives are continuous, and the ball is convex. By @cor:chain-convex-lipschitz, applied to the open ball of radius $r$ and then extended to its closure by continuity, $\lVert \mathbf{f}(t, \mathbf{x}) - \mathbf{f}(t, \mathbf{y}) \rVert \le L \lVert \mathbf{x} - \mathbf{y} \rVert$ for $\mathbf{x}, \mathbf{y} \in \bar B$. The interior of $V$ is a neighbourhood of $(t_0, \mathbf{x}_0)$ with this constant.
+:::
+
+::: lean prop:exu-c1-lipschitz
 :::
 
 The pendulum @eq:exu-pendulum has $D_{\mathbf{x}}\mathbf{f} = \begin{bmatrix} 0 & 1 \\ -\cos x_1 & 0 \end{bmatrix}$, with the operator norm at most $1$ for the Euclidean norm. The bound holds on all of $\mathbb{R}^2$, which is convex, so the pendulum satisfies a Lipschitz condition with $L = 1$ on the whole plane. A linear system $\mathbf{x}' = A(t)\mathbf{x} + \mathbf{b}(t)$ with continuous coefficients has $D_{\mathbf{x}}\mathbf{f} = A(t)$, so it satisfies a Lipschitz condition on each strip $[a, b] \times \mathbb{R}^n$.

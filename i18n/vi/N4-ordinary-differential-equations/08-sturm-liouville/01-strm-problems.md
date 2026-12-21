@@ -1,7 +1,7 @@
 ---
 title: "Bài toán Sturm-Liouville"
 source: content/N4-ordinary-differential-equations/08-sturm-liouville/01-strm-problems.md
-source_hash: "0bb5fd8f"
+source_hash: "62b0d5c3"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,10 +17,16 @@ $$ \cos\alpha \; y(a) - \sin\alpha \; p(a) y'(a) = 0 , \qquad \cos\beta \; y(b) 
 với $0 \le \alpha < \pi$ và $0 < \beta \le \pi$. Một số $\lambda$ là một trị riêng khi bài toán có một nghiệm $y \ne 0$, gọi là một hàm riêng ứng với $\lambda$.
 :::
 
+::: lean def:strm-problem
+:::
+
 Ta viết $L y = -(p y')' + q y$, nên phương trình là $L y = \lambda w y$. Hàm $p$ là độ cứng, $q$ là một lực hồi phục và $w$ là trọng, tức là mật độ của sợi dây. Với $p = w = 1$, $q = 0$ và $L y = -y''$, đây là bài toán của @def:bvp-eigenvalue. Các điều kiện @eq:strm-conditions là các điều kiện tách @eq:bvp-separated với $\gamma_a = \gamma_b = 0$, được viết bằng một góc tại mỗi đầu. Vectơ các hệ số của một điều kiện tách khác không, nên nó là một bội của $(\cos\alpha, -\sin\alpha)$ với đúng một $\alpha$ trong $[0, \pi)$. Với đầu $b$, ta lấy góc $\beta$ trong $(0, \pi]$, vì một lý do mà @sec:strm-oscillation giải thích. Điều kiện Dirichlet $y(a) = 0$ ứng với $\alpha = 0$, và $y(b) = 0$ ứng với $\beta = \pi$. Các điều kiện Neumann $y'(a) = 0$ và $y'(b) = 0$ ứng với $\alpha = \beta = \frac{\pi}{2}$. Điều kiện $p(b) y'(b) + c \, y(b) = 0$ với $c > 0$ có $\cot\beta = -c$, nên $\beta$ nằm trong $(\frac{\pi}{2}, \pi)$.
 
 ::: definition def:strm-regular (Bài toán chính quy)
 Một bài toán Sturm-Liouville là một **bài toán Sturm-Liouville chính quy** khi $[a, b]$ là một khoảng đóng bị chặn, $p$ thuộc lớp $C^1$ với $p > 0$ trên $[a, b]$, và $q$, $w$ liên tục với $w > 0$ trên $[a, b]$. Trong trường hợp ngược lại, bài toán là kỳ dị.
+:::
+
+::: lean def:strm-regular
 :::
 
 Một bài toán chính quy không có điểm kỳ dị. Ở dạng $y'' + \frac{p'}{p} y' + \frac{\lambda w - q}{p} y = 0$, các hệ số liên tục trên $[a, b]$, nên theo @thm:lvar-global mỗi bài toán giá trị ban đầu có đúng một nghiệm trên toàn bộ $[a, b]$, thuộc lớp $C^2$. Trong phần còn lại của chương, mọi bài toán đều chính quy, trừ khi nó được gọi là kỳ dị.

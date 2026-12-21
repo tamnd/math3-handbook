@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N4-ordinary-differential-equations/08-sturm-liouville/exercises.md
-source_hash: "6ac62e76"
+source_hash: "760652c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -97,6 +97,9 @@ Lập trình @alg:strm-pruefer-shoot với bộ giải Runge-Kutta của riêng 
 
 ::: exercise exr:strm-lean {level=2 lean=true}
 Hàm $y = \sin(n \pi t)$ là một hàm riêng của $-y'' = \lambda y$ trên $[0, 1]$ với các điều kiện Dirichlet. Chứng minh trong Lean, với `HasDerivAt`, rằng đạo hàm của nó là $n\pi \cos(n \pi t)$, rằng đạo hàm của $n\pi \cos(n\pi t)$ là $-(n\pi)^2 \sin(n\pi t)$, và rằng $\sin(n\pi \cdot 0) = \sin(n \pi \cdot 1) = 0$ với một số tự nhiên $n$.
+:::
+
+::: lean exr:strm-lean
 :::
 
 ::: exercise exr:strm-picone {level=3}

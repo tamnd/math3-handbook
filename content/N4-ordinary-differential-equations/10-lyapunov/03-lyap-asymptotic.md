@@ -38,6 +38,9 @@ An asymptotically stable equilibrium attracts the points of some ball. The set o
 Let $\mathbf{p}$ be an asymptotically stable equilibrium of $\mathbf{x}' = \mathbf{f}(\mathbf{x})$. The **basin of attraction** of $\mathbf{p}$ is the set $\mathcal{A}(\mathbf{p})$ of the points $\boldsymbol{\xi} \in W$ whose solution $\varphi_t(\boldsymbol{\xi})$ exists for all $t \ge 0$ and tends to $\mathbf{p}$ as $t \to \infty$.
 :::
 
+::: lean def:lyap-basin
+:::
+
 By @def:lyap-asymptotic the basin contains the ball $B_\eta$. It is an invariant set (@def:exu-invariant), since two points on one orbit have the same future up to a shift of time. It is also open, by the continuity of the flow (@exr:lyap-basin-open). When $\mathcal{A}(\mathbf{p}) = W$, we say that $\mathbf{p}$ is globally asymptotically stable. In @ex:lyap-cubic-pair the origin is globally asymptotically stable, since $V$ is strict on all of $\mathbb{R}^2$ and every disk $V \le c$ is compact. The next proposition gives this argument in general.
 
 ::: proposition prop:lyap-sublevel (Sublevel sets lie in the basin)

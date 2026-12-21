@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G1-topology/02-maps-and-homeomorphisms/exercises.md
-source_hash: "034e6966"
+source_hash: "40a8e6c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,6 +57,9 @@ Xác định xem mỗi ánh xạ sau có mở không và có đóng không.
 
 ::: exercise exr:tmap-lean {level=2 lean=true}
 Trong Mathlib, `Continuous f` nói rằng một ánh xạ `f : X → Y` giữa hai không gian tôpô là liên tục, và `IsClosed s` nói rằng `s` là tập đóng. Hãy chứng minh trong Lean rằng $f$ liên tục đúng khi nghịch ảnh của mỗi tập đóng là tập đóng, và rằng hợp của hai ánh xạ liên tục là ánh xạ liên tục.
+:::
+
+::: lean exr:tmap-lean
 :::
 
 ::: exercise exr:tmap-initial-proof {level=3}

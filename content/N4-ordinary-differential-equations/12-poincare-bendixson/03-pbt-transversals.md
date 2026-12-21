@@ -10,6 +10,9 @@ The plane enters the theory through one fact: an orbit that crosses a segment tw
 Let $\mathbf{p} \in W$ and let $\mathbf{v} \in \mathbb{R}^2$ be a unit vector. The open segment $L = \{ \mathbf{p} + s \mathbf{v} : a < s < b \}$ with $a < b$ is a **transversal** if its closure $\bar L$ lies in $W$ and $\mathbf{f}(\mathbf{x})$ is not parallel to $\mathbf{v}$ at any $\mathbf{x} \in \bar L$. In particular $\mathbf{f}$ has no zero on $\bar L$.
 :::
 
+::: lean def:pbt-transversal
+:::
+
 Let $\mathbf{n}$ be a unit normal of $\mathbf{v}$. The function $\mathbf{n} \cdot \mathbf{f}$ is continuous and has no zero on the segment $\bar L$, which is connected, so it has one sign there. We choose $\mathbf{n}$ with $\mathbf{n} \cdot \mathbf{f} > 0$ on $\bar L$, and call the open half plane $\{ \mathbf{n} \cdot (\mathbf{x} - \mathbf{p}) > 0 \}$ the *plus side* of $L$ and the other one the *minus side*. Along a solution, $\frac{d}{dt} \, \mathbf{n} \cdot (\mathbf{x}(t) - \mathbf{p}) = \mathbf{n} \cdot \mathbf{f}(\mathbf{x}(t))$, which is positive when $\mathbf{x}(t) \in \bar L$. So every orbit that meets $L$ crosses it from the minus side to the plus side.
 
 Each point $\mathbf{z}$ that is not an equilibrium lies on a transversal. Take $\mathbf{n} = \mathbf{f}(\mathbf{z}) / \lVert \mathbf{f}(\mathbf{z}) \rVert$ and $\mathbf{v}$ perpendicular to it. Then $\mathbf{n} \cdot \mathbf{f}(\mathbf{z}) > 0$, and by continuity $\mathbf{n} \cdot \mathbf{f} > 0$ on the closed segment $\{ \mathbf{z} + s \mathbf{v} : |s| \le \delta \}$ for a small $\delta > 0$.

@@ -10,6 +10,9 @@ title: The Hartman-Grobman theorem
 An equilibrium $\mathbf{p}$ of @eq:lzn-system is a **hyperbolic equilibrium** if no eigenvalue of $D\mathbf{f}(\mathbf{p})$ has real part $0$.
 :::
 
+::: lean def:lzn-hyperbolic
+:::
+
 So in the plane saddles, nodes and foci are hyperbolic, and centers and equilibria with a zero eigenvalue are not. Let $A = D\mathbf{f}(\mathbf{p})$ be hyperbolic. The *stable subspace* $E^s$ is the sum of the generalized eigenspaces (@def:jor-generalized-eigenspace) of the eigenvalues with negative real part, and the *unstable subspace* $E^u$ the sum of those with positive real part. For a pair of complex eigenvalues one takes the real and imaginary parts of the generalized eigenvectors, so both are real subspaces. By @thm:jor-decomposition they are invariant under $A$, and
 $$ \mathbb{R}^n = E^s \oplus E^u . $$
 On $E^s$ all eigenvalues of $A$ have negative real part, so $e^{tA}\mathbf{y} \to \mathbf{0}$ as $t \to \infty$ for $\mathbf{y} \in E^s$. On $E^u$ all have positive real part, and $e^{tA}\mathbf{y} \to \mathbf{0}$ as $t \to -\infty$. Every other solution of $\mathbf{y}' = A\mathbf{y}$ is unbounded in both directions of time. At a saddle in the plane, $E^s$ and $E^u$ are the two eigenvector lines.
@@ -22,6 +25,9 @@ The right notion of "looks like" compares two flows near two equilibria, up to a
 Let $\varphi_t$ be the flow of $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ and $\psi_t$ the flow of $\mathbf{y}' = \mathbf{g}(\mathbf{y})$, with equilibria $\mathbf{p}$ and $\mathbf{q}$. A **topological conjugacy** near $\mathbf{p}$ and $\mathbf{q}$ is a homeomorphism $\mathbf{h} \colon U \to V$ between open neighbourhoods $U$ of $\mathbf{p}$ and $V$ of $\mathbf{q}$, with $\mathbf{h}(\mathbf{p}) = \mathbf{q}$, such that
 $$ \mathbf{h}(\varphi_t(\mathbf{x})) = \psi_t(\mathbf{h}(\mathbf{x})) $$ {#eq:lzn-conjugacy}
 for all $\mathbf{x} \in U$ and $t$ with $\varphi_s(\mathbf{x}) \in U$ for all $s$ between $0$ and $t$. The two equilibria are then **topologically conjugate**.
+:::
+
+::: lean def:lzn-conjugate
 :::
 
 The condition says that $\mathbf{h}$ maps each piece of an orbit inside $U$ to a piece of an orbit inside $V$, with the same times. So $\mathbf{h}$ maps equilibria to equilibria and periodic orbits to periodic orbits, and a solution in $U$ that tends to $\mathbf{p}$ to one that tends to $\mathbf{q}$. In one dimension the conjugacy can be written down.

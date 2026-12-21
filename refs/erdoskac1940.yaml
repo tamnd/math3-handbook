@@ -1,0 +1,12 @@
+key: erdoskac1940
+type: article
+authors: [Paul Erdős, Mark Kac]
+title: The Gaussian law of errors in the theory of additive number theoretic functions
+journal: American Journal of Mathematics
+volume: 62
+number: 1/4
+year: 1940
+pages: 738-742
+doi: 10.2307/2371483
+open: false
+note: Proves that the number of distinct prime factors of n, less log log n and divided by its square root, has the standard normal law as its limit.

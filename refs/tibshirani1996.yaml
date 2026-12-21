@@ -1,0 +1,12 @@
+key: tibshirani1996
+type: article
+authors: [Robert Tibshirani]
+title: Regression shrinkage and selection via the lasso
+journal: Journal of the Royal Statistical Society, Series B
+volume: 58
+number: 1
+year: 1996
+pages: 267-288
+doi: 10.1111/j.2517-6161.1996.tb02080.x
+open: false
+note: Defines the lasso, least squares with a bound on the 1-norm of the coefficients, and shows that it sets some coefficients to zero and so selects variables.

@@ -1,0 +1,12 @@
+key: rado1964
+type: article
+authors: [Richard Rado]
+title: Universal graphs and universal functions
+journal: Acta Arithmetica
+volume: 9
+number: 4
+year: 1964
+pages: 331-340
+doi: 10.4064/aa-9-4-331-340
+open: true
+note: Builds a countable graph from the binary digits of the integers that contains every countable graph as an induced subgraph, the graph now called the Rado graph.

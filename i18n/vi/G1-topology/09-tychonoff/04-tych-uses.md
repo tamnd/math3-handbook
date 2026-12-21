@@ -1,7 +1,7 @@
 ---
 title: Ứng dụng
 source: content/G1-topology/09-tychonoff/04-tych-uses.md
-source_hash: "8846cb3f"
+source_hash: "8091d5d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ reviewed_by: ""
 Với một tập $J$, **khối lập phương Cantor** $\{ 0, 1 \}^J$ là tích của các bản sao của không gian rời rạc $\{ 0, 1 \}$, mỗi bản sao cho một $j \in J$.
 :::
 
+::: lean def:tych-cantor-cube
+:::
+
 Một điểm của $\{ 0, 1 \}^J$ là một hàm $J \to \{ 0, 1 \}$, tức là hàm chỉ thị của một tập con của $J$. Một tập mở cơ sở cố định các giá trị tại hữu hạn điểm của $J$.
 
 ::: theorem thm:tych-cantor-cube (Các khối lập phương Cantor)
 Mỗi khối lập phương Cantor là một không gian Hausdorff compact. Khối lập phương $\{ 0, 1 \}^{\mathbb{N}}$ đồng phôi với tập Cantor $C$, qua ánh xạ $h(a) = \sum_{k \ge 0} 2 a_k 3^{-(k + 1)}$.
+:::
+
+::: lean thm:tych-cantor-cube
 :::
 
 Khẳng định thứ nhất suy ra từ @thm:tych-tychonoff và @prop:tych-hausdorff-product. Với khẳng định thứ hai, $h$ là một song ánh lên $C$ theo @prop:cpt-cantor-digits. Nó liên tục, vì $n$ tọa độ đầu của $a$ xác định $h(a)$ với sai số $3^{-n}$. Một song ánh liên tục từ một không gian compact lên một không gian Hausdorff là một phép đồng phôi (@thm:tcpt-homeomorphism). @exr:tych-cantor-set yêu cầu các chi tiết, và @fig:tych-cantor-cube minh họa ánh xạ này.
@@ -38,6 +44,9 @@ Cho $G$ là một đồ thị và $k \ge 1$. Nếu đồ thị con trên mỗi t
 
 ::: proof
 Trang bị cho $\{ 1, \dots, k \}$ tôpô rời rạc. Không gian $X = \{ 1, \dots, k \}^V$ gồm mọi ánh xạ $V \to \{ 1, \dots, k \}$ là compact theo @thm:tych-tychonoff. Với một tập hữu hạn $F$ các đỉnh, cho $C_F$ là tập các ánh xạ có thu hẹp lên $F$ là một cách tô màu của đồ thị con trên $F$. Việc $c \in C_F$ hay không chỉ phụ thuộc vào hữu hạn giá trị $c(v)$ với $v \in F$. Vậy $C_F$ là một hợp của các tập mở cơ sở, và phần bù của nó cũng vậy: $C_F$ đóng. Nó khác rỗng, vì một cách tô màu của đồ thị con trên $F$ mở rộng được lên $V$ bằng các giá trị tùy ý bên ngoài $F$. Với các tập hữu hạn $F_1, \dots, F_n$, ta có $C_{F_1 \cup \dots \cup F_n} \subseteq C_{F_1} \cap \dots \cap C_{F_n}$, nên các tập $C_F$ có tính chất giao hữu hạn. Theo @thm:tcpt-fip, có một $c$ nằm trong mọi tập đó. Với mỗi cạnh $uv$, $c \in C_{\{ u, v \}}$ cho $c(u) \ne c(v)$. Vậy $c$ là một cách tô bằng $k$ màu của $G$.
+:::
+
+::: lean thm:tych-de-bruijn-erdos
 :::
 
 @fig:tych-colouring cho thấy một đồ thị mà định lý áp dụng được. Cách tô màu của nó dễ tìm bằng tay, nhưng với một đồ thị có không đếm được đỉnh thì không có phương pháp từng bước nào, và tính compact làm thay công việc đó.

@@ -8,6 +8,9 @@ N3 proved that a product of two compact metric spaces is compact with sequences 
 Let $X$ be a topological space, let $Y$ be compact, and let $x \in X$. Then each open set $N$ of $X \times Y$ that contains the slice $\{ x \} \times Y$ contains a tube $W \times Y$ about it.
 :::
 
+::: lean thm:tcpt-tube
+:::
+
 The idea of the proof is in @fig:tcpt-tube: cover the slice by finitely many basic open sets inside $N$, and take $W$ as the intersection of their first factors. @exr:tcpt-tube-proof asks for the details.
 
 ::: figure fig:tcpt-tube {fig=g1-tcpt-tube width=0.85}
@@ -22,6 +25,9 @@ A product of finitely many compact spaces is compact.
 
 ::: proof
 It is enough to treat two spaces $X$ and $Y$, by induction. Let $\mathcal{U}$ be an open cover of $X \times Y$. For each $x \in X$ the slice $\{ x \} \times Y$ is homeomorphic to $Y$, so it is compact, and finitely many sets of $\mathcal{U}$ cover it. Let $N_x$ be their union. By @thm:tcpt-tube, $N_x$ contains a tube $W_x \times Y$. The open sets $W_x$ cover $X$, so finitely many of them, $W_{x_1}, \dots, W_{x_m}$, cover $X$. Then the tubes $W_{x_j} \times Y$ cover $X \times Y$. Finitely many sets of $\mathcal{U}$ cover each tube, so finitely many sets of $\mathcal{U}$ cover $X \times Y$.
+:::
+
+::: lean thm:tcpt-finite-product
 :::
 
 With this theorem we get the Heine-Borel theorem again. A box $[a_1, b_1] \times \dots \times [a_n, b_n]$ is compact as a product of compact intervals. A closed bounded subset of $\mathbb{R}^n$ lies in such a box, so it is compact by @thm:tcpt-closed-subset. Conversely, a compact subset of $\mathbb{R}^n$ is closed by @thm:tcpt-compact-closed, and it is bounded, since the open balls of radius $k$ about $0$ cover it.

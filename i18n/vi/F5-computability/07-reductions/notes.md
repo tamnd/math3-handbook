@@ -12,7 +12,7 @@ Hilbert và Ackermann đặt ra bài toán quyết định cho logic bậc nhấ
 
 ## Đi tiếp từ đây
 
-Chương 8 chỉ ra rằng $\mathrm{Tot}$ không liệt kê được, và chứng minh lại định lý Rice từ định lý đệ quy. Chương 11 thay các phép quy dẫn nhiều-một bằng các phép quy dẫn có thể hỏi nhiều câu hỏi, và Chương 13 chứng minh bài toán thứ mười của Hilbert không giải được. Chương 14 chặn thời gian của một phép quy dẫn và thu được các phép quy dẫn giữa các bài toán trong NP.
+Chương 8 chỉ ra rằng $\mathrm{Tot}$ không liệt kê được, và chứng minh lại định lý Rice từ định lý đệ quy. Chương 11 thay các phép quy dẫn nhiều-một bằng các phép quy dẫn có thể hỏi nhiều câu hỏi, và Chương 13 chứng minh bài toán thứ mười của Hilbert không giải được. Chương 14 chặn thời gian của một phép quy dẫn và quy mọi bài toán trong NP về bài toán thỏa được.
 
 ## Sách khác
 

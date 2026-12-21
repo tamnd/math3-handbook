@@ -25,6 +25,9 @@ Let $\gamma$ be a closed curve in $W$ on which the field $\mathbf{f}$ has no zer
 $$ I_{\mathbf{f}}(\gamma) = \frac{\theta(1) - \theta(0)}{2\pi} . $$ {#eq:phpl-index}
 :::
 
+::: lean def:phpl-index-curve
+:::
+
 Since $u(1) = u(0)$, the index is an integer. By the uniqueness in @lem:phpl-lift, a change of $\theta_0$ by $2\pi k$ adds $2\pi k$ to all of $\theta$, so the index does not depend on it. The same definition gives the winding number of any closed curve $\alpha$ in $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ about the origin, with $u = \alpha / \lVert \alpha \rVert$. So $I_{\mathbf{f}}(\gamma)$ is the winding number of the curve $\mathbf{f} \circ \gamma$ about $\mathbf{0}$, and when this curve is piecewise smooth it is the [[winding-number]] $w(\mathbf{f} \circ \gamma, \mathbf{0})$ of @def:winding-number, by the proof of @thm:winding-integer. @fig:phpl-index-curve shows both pictures for the field $\mathbf{f}(z) = z^2$ and the unit circle: as $\gamma$ goes around once, $\mathbf{f} \circ \gamma$ goes around twice, and the index is $2$.
 
 ::: figure fig:phpl-index-curve {fig=n4-phpl-index-curve panels=2 width=1.0}

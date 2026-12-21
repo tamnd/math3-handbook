@@ -1,7 +1,7 @@
 ---
 title: Các chứng minh khác và cái giá về phép chọn
 source: content/G1-topology/09-tychonoff/03-tych-choice.md
-source_hash: "64d34d5b"
+source_hash: "4aff6768"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Tôpô tích có tiền cơ sở gồm các tập $p_i^{-1}(U)$ với $U$ mở t
 
 ::: proof (Chứng minh thứ hai của @thm:tych-tychonoff)
 Cho $\mathcal{C}$ là một phủ của $\prod_i X_i$ bởi các tập tiền cơ sở. Với mỗi $i$, cho $\mathcal{C}_i$ là họ các tập mở $U \subseteq X_i$ với $p_i^{-1}(U) \in \mathcal{C}$. Giả sử không $\mathcal{C}_i$ nào phủ $X_i$. Khi đó với mỗi $i$, chọn một điểm $x_i \in X_i$ không nằm trong phần tử nào của $\mathcal{C}_i$. Điểm $x = (x_i)$ không nằm trong phần tử nào của $\mathcal{C}$, điều này sai. Vậy có một $\mathcal{C}_i$ phủ $X_i$. Vì $X_i$ compact, hữu hạn phần tử $U_1, \dots, U_n$ của $\mathcal{C}_i$ phủ $X_i$, và khi đó $p_i^{-1}(U_1), \dots, p_i^{-1}(U_n)$ phủ tích. Theo @thm:tych-alexander, tích là compact.
+:::
+
+::: lean thm:tych-alexander
 :::
 
 Ở đây phép chọn lại xuất hiện hai lần: trong bổ đề Zorn, và trong việc chọn các điểm $x_i$.

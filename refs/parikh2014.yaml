@@ -1,0 +1,12 @@
+key: parikh2014
+type: article
+authors: [Neal Parikh, Stephen Boyd]
+title: Proximal algorithms
+journal: Foundations and Trends in Optimization
+volume: 1
+number: 3
+year: 2014
+pages: 127-239
+doi: 10.1561/2400000003
+open: false
+note: A survey of proximal operators, their properties and their formulas for many functions, and of the methods built on them, among them the proximal gradient method and ADMM.

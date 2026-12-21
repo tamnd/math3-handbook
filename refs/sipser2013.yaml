@@ -1,0 +1,10 @@
+key: sipser2013
+type: book
+authors: [Michael Sipser]
+title: Introduction to the Theory of Computation
+edition: 3
+publisher: Cengage Learning
+year: 2013
+isbn: 978-1-133-18779-0
+open: false
+note: A textbook on automata, computability and complexity. Chapter 7 defines the classes P and NP with Turing machines, proves the Cook-Levin theorem by a tableau, and Chapter 9 proves the time hierarchy theorem and discusses relativization.

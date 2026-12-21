@@ -1,7 +1,7 @@
 ---
 title: Định lý Baire bên ngoài không gian mêtric
 source: content/G1-topology/11-complete-baire/04-cplt-baire.md
-source_hash: "0e7868d0"
+source_hash: "fc34a69d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ Cho $X$ là một không gian Hausdorff compact địa phương, cho $W$ mở tr
 Compact hóa một điểm $X^*$ là một không gian Hausdorff compact (@thm:tcpt-one-point), nên nó chuẩn tắc theo @thm:sax-compact-normal, và các điểm của nó là đóng. Tập $W$ mở trong $X^*$. Vậy có một tập mở $V$ của $X^*$ với $x \in V$ và bao đóng trong $X^*$ nằm trong $W$; ta có thể lấy $V \subseteq W$, nên $V$ mở trong $X$. Bao đóng của nó trong $X^*$ là một tập con đóng của một không gian compact, nên nó compact, và nó nằm trong $X$. Vậy nó cũng là bao đóng của $V$ trong $X$.
 :::
 
+::: lean lem:cplt-lch-closures
+:::
+
 ::: theorem thm:cplt-baire-lch (Định lý Baire cho không gian compact địa phương)
 Mỗi không gian Hausdorff compact địa phương là một không gian Baire.
 :::
 
 ::: proof
 Cho $U_1, U_2, \dots$ là các tập mở trù mật của $X$, và cho $W$ là một tập mở khác rỗng. Ta tìm một điểm của $\bigcap_n U_n$ trong $W$. Tập $W \cap U_1$ mở và khác rỗng, vì $U_1$ trù mật. Theo @lem:cplt-lch-closures có một tập mở khác rỗng $V_1$ với $\overline{V_1}$ compact và $\overline{V_1} \subseteq W \cap U_1$. Khi đã có $V_n$, tập $V_n \cap U_{n + 1}$ mở và khác rỗng, và ta chọn một tập mở khác rỗng $V_{n + 1}$ với $\overline{V_{n + 1}} \subseteq V_n \cap U_{n + 1}$ (@fig:cplt-baire-lch). Các tập đóng $\overline{V_n}$ khác rỗng và lồng nhau, và chúng nằm trong tập compact $\overline{V_1}$. Một họ hữu hạn các tập đó có giao là tập nhỏ nhất trong họ, tập này khác rỗng. Vậy theo @thm:tcpt-fip chúng có một điểm chung $p$. Khi đó $p \in \overline{V_1} \subseteq W$, và $p \in \overline{V_{n + 1}} \subseteq U_{n + 1}$ với mỗi $n$, và $p \in U_1$.
+:::
+
+::: lean thm:cplt-baire-lch
 :::
 
 ::: figure fig:cplt-baire-lch {fig=g1-cplt-baire-lch width=0.75}
@@ -36,6 +42,9 @@ Một không gian Hausdorff compact địa phương đếm được khác rỗng
 
 ::: proof
 Cho $X = \{ x_1, x_2, \dots \}$. Mỗi điểm là đóng, vì $X$ là một không gian Hausdorff. Nếu không có điểm nào cô lập thì mỗi tập $X \setminus \{ x_n \}$ mở và trù mật, và giao của chúng rỗng. Điều này mâu thuẫn với @thm:cplt-baire-lch. Với một nhóm $G$, có một $\{ g \}$ mở. Với mỗi $h \in G$ ánh xạ $x \mapsto h g^{-1} x$ là một phép đồng phôi của $G$ biến $g$ thành $h$, nên $\{ h \}$ mở.
+:::
+
+::: lean prop:cplt-countable-lch
 :::
 
 Vậy $\mathbb{Q}$, vốn không có điểm cô lập, không compact địa phương, và nhóm $\mathbb{Q}/\mathbb{Z}$ với tôpô không gian con của đường tròn không compact địa phương. Không gian $\mathbb{Q}$ cũng không phải là không gian Baire: chứng minh trên áp dụng nguyên văn cho nó.

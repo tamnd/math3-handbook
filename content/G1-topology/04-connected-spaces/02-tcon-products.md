@@ -16,6 +16,9 @@ If some $X_i$ is empty, the product is empty and connected. Otherwise let $X = \
 *Any family.* Fix a point $a \in X$. For a finite set $F \subseteq I$, let $X_F$ be the set of the points $x \in X$ with $x_i = a_i$ for each $i \notin F$. This is a homeomorphic copy of $\prod_{i \in F} X_i$, so it is connected, and it contains $a$. By @thm:tcon-union the union $D$ of all the sets $X_F$ is connected. A basic open set $\prod_i U_i$ restricts the coordinates in a finite set $F$, and it meets $X_F$, so it meets $D$. So $D$ is dense in $X$, and $X = \overline{D}$ is connected by @thm:tcon-closure.
 :::
 
+::: lean thm:tcon-products
+:::
+
 The last step used the product topology: a basic open set restricts only finitely many coordinates. In the box topology of @def:spq-box this fails, and so does the theorem.
 
 ::: proposition prop:tcon-box (The box topology)

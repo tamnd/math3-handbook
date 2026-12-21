@@ -1,7 +1,7 @@
 ---
 title: Phương trình Bessel
 source: content/N4-ordinary-differential-equations/06-series-solutions/06-frob-bessel.md
-source_hash: "f11e101d"
+source_hash: "cf28f775"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Tích $(\nu + 1) \cdots (\nu + m)$ bằng $\Gamma(\nu + m + 1)/\Gamma(\nu + 1)$,
 Với $\nu$ thực, **hàm Bessel** loại một cấp $\nu$ là
 $$ J_\nu(x) = \sum_{m \ge 0} \frac{(-1)^m}{m! \, \Gamma(m + \nu + 1)} \Big( \frac{x}{2} \Big)^{2m + \nu} , \qquad x > 0 , $$ {#eq:frob-bessel-series}
 trong đó $1/\Gamma(m + \nu + 1)$ được hiểu là $0$ khi $m + \nu + 1$ bằng $0$ hoặc là một số nguyên âm.
+:::
+
+::: lean def:frob-bessel
 :::
 
 Quy ước cho $1/\Gamma$ khớp với giới hạn, vì $|\Gamma(s)| \to \infty$ khi $s$ dần tới $0$ hoặc tới một số nguyên âm. Với $\nu = 0$ và $\nu = 1$,

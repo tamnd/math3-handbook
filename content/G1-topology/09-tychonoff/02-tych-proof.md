@@ -12,6 +12,9 @@ A filter $\mathcal{F}$ on $\prod_i X_i$ converges to $x$ exactly when $p_i(\math
 Each $p_i$ is continuous, so $\mathcal{F} \to x$ gives $p_i(\mathcal{F}) \to x_i$ by part 2 of @thm:fil-closure-filters. For the converse, let $N$ be a neighbourhood of $x$. It contains a basic open set $B = \prod_i U_i$ about $x$, with $U_i = X_i$ for $i$ outside a finite set $\{ i_1, \dots, i_n \}$. Each $U_{i_k}$ is a neighbourhood of $x_{i_k}$, so it is in $p_{i_k}(\mathcal{F})$, and $p_{i_k}^{-1}(U_{i_k}) \in \mathcal{F}$. The intersection of these $n$ sets is $B$, so $B \in \mathcal{F}$, and then $N \in \mathcal{F}$. Thus $\mathcal{F} \to x$.
 :::
 
+::: lean lem:tych-projection
+:::
+
 The finiteness of the basic open sets is the point of the proof: a filter is closed under finite intersections, not under infinite ones. With the box topology the lemma fails, and so does the theorem (@prop:tych-box).
 
 ## The proof
@@ -45,6 +48,9 @@ A product of Hausdorff spaces is a Hausdorff space.
 
 ::: proof
 Let $x \ne y$ in $\prod_i X_i$. Then $x_i \ne y_i$ for some $i$. Take disjoint open sets $U \ni x_i$ and $V \ni y_i$ in $X_i$. The sets $p_i^{-1}(U)$ and $p_i^{-1}(V)$ are open, disjoint, and contain $x$ and $y$.
+:::
+
+::: lean prop:tych-hausdorff-product
 :::
 
 So for compact Hausdorff spaces the proof uses only the ultrafilter lemma. This is a weaker principle than the axiom of choice, and Section 3 states that this case of the theorem is equivalent to it.

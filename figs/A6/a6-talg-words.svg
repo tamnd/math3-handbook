@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.46pt" height="134.68pt" viewBox="0 0 377.46 134.68">
 <!-- figure a6-talg-words from figs/A6/a6-talg-words.py, function words; fig:talg-words -->
-<metadata id="m3-figure">{"name": "a6-talg-words", "source": "figs/A6/a6-talg-words.py", "function": "words", "labels": ["fig:talg-words"], "sha256": "14442921fa904ab40b657ca87b6745cfa09ffc5c6acec7ae48fdbc26516e4ae2", "alt": "A binary tree with four levels. The root is 1. Its children are x and y, their children are xx, xy, yx and yy, and the bottom level holds the eight words xxx to yyy. Each left edge is labelled x and each right edge y. The path from 1 to x to xy to xyx is drawn in the accent colour."}</metadata>
+<metadata id="m3-figure">{"name": "a6-talg-words", "source": "figs/A6/a6-talg-words.py", "function": "words", "labels": ["fig:talg-words"], "sha256": "4a3d47350f5325649ffb15da52167a7c4df42556fed547ba9e24f1105d17607d", "alt": "A binary tree with four levels. The root is 1. Its children are x and y, their children are xx, xy, yx and yy, and the bottom level holds the eight words xxx to yyy. Each left edge is labelled x and each right edge y. The path from 1 to x to xy to xyx is drawn in the accent colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -36,46 +36,46 @@
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 344.04 -95.56 L 318.5 -120.08 " transform="matrix(0.998, 0, 0, -0.998, -1.881, 0.243)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 344.04 -95.56 L 369.59 -120.08 " transform="matrix(0.998, 0, 0, -0.998, -1.881, 0.243)"/>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-0" x="129.878" y="27.781"/>
+<use xlink:href="#glyph-0-0" x="130.5" y="22.974"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-1" x="243.296" y="27.001"/>
+<use xlink:href="#glyph-0-1" x="242.674" y="21.415"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="53.438" y="68.531"/>
+<use xlink:href="#glyph-0-0" x="54.088" y="63.753"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-1" x="115.925" y="67.752"/>
+<use xlink:href="#glyph-0-1" x="115.274" y="62.194"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="257.249" y="68.531"/>
+<use xlink:href="#glyph-0-0" x="257.9" y="63.753"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-1" x="319.736" y="67.752"/>
+<use xlink:href="#glyph-0-1" x="319.085" y="62.194"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="15.232" y="109.311"/>
+<use xlink:href="#glyph-0-0" x="15.855" y="104.504"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-1" x="52.21" y="108.531"/>
+<use xlink:href="#glyph-0-1" x="51.588" y="102.945"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-0" x="117.124" y="109.311"/>
+<use xlink:href="#glyph-0-0" x="117.774" y="104.504"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-1" x="154.13" y="108.531"/>
+<use xlink:href="#glyph-0-1" x="153.48" y="102.945"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="219.044" y="109.311"/>
+<use xlink:href="#glyph-0-0" x="219.694" y="104.504"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-1" x="256.05" y="108.531"/>
+<use xlink:href="#glyph-0-1" x="255.399" y="102.945"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="320.963" y="109.311"/>
+<use xlink:href="#glyph-0-0" x="321.585" y="104.504"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-1" x="357.942" y="108.531"/>
+<use xlink:href="#glyph-0-1" x="357.319" y="102.945"/>
 </g>
 <g fill="#962c54">
 <use xlink:href="#glyph-1-0" x="186.62" y="8.308"/>

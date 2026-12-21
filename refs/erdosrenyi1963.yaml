@@ -1,0 +1,12 @@
+key: erdosrenyi1963
+type: article
+authors: [Paul Erdős, Alfréd Rényi]
+title: Asymmetric graphs
+journal: Acta Mathematica Academiae Scientiarum Hungaricae
+volume: 14
+number: 3-4
+year: 1963
+pages: 295-315
+doi: 10.1007/BF01895716
+open: false
+note: Proves that almost every finite graph has no nontrivial automorphism, and that the countable random graph is unique up to isomorphism with probability 1.

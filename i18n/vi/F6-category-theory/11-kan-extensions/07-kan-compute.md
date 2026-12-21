@@ -1,7 +1,7 @@
 ---
 title: Mở rộng Kan bằng máy tính
 source: content/F6-category-theory/11-kan-extensions/07-kan-compute.md
-source_hash: "938ec72e"
+source_hash: "29c15e8e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Trên các phạm trù hữu hạn, công thức theo điểm là một thuật 
 
 ## Các phạm trù dấu phẩy
 
-Cho $K \colon \mathcal{C} \to \mathcal{D}$ là một hàm tử giữa các phạm trù hữu hạn, và cho $d$ là một vật của $\mathcal{D}$. Một cấu xạ $(c_i, a_i) \to (c_j, a_j)$ là một cấu xạ $h \colon c_i \to c_j$ của $\mathcal{C}$ vượt qua một phép kiểm tra trong bảng hợp thành của $\mathcal{D}$.
+Cho $K \colon \mathcal{C} \to \mathcal{D}$ là một hàm tử giữa các phạm trù hữu hạn, và cho $d$ là một vật của $\mathcal{D}$. Phạm trù dấu phẩy $(K \downarrow d)$ có các vật là các cặp $(c, a)$ với $c$ là một vật của $\mathcal{C}$ và $a \colon K(c) \to d$. Một cấu xạ $(c_i, a_i) \to (c_j, a_j)$ là một cấu xạ $h \colon c_i \to c_j$ của $\mathcal{C}$ vượt qua một phép kiểm tra trong bảng hợp thành của $\mathcal{D}$.
 
 ::: algorithm alg:kan-comma (Phạm trù dấu phẩy của một hàm tử hữu hạn)
 1. với mỗi vật $c$ của $\mathcal{C}$ và mỗi $a \colon K(c) \to d$

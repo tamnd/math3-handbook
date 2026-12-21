@@ -28,6 +28,9 @@ A basis of $S$ is the right way to write down all solutions at once.
 A basis $\mathbf{x}_1, \dots, \mathbf{x}_n$ of the space $S$ of solutions of @eq:lvar-homogeneous is a **fundamental system**. The matrix function $X(t)$ with the columns $\mathbf{x}_1(t), \dots, \mathbf{x}_n(t)$ is a **fundamental matrix**. For $s \in J$, the fundamental matrix with $X(s) = I$ is the **principal matrix solution** $\Phi(t, s)$.
 :::
 
+::: lean def:lvar-fundamental-matrix
+:::
+
 A matrix function $X$ solves the matrix equation $X' = A(t) X$ exactly when each of its columns solves @eq:lvar-homogeneous. By @thm:lvar-dimension a solution $X$ of the matrix equation is a fundamental matrix exactly when $X(t_0)$ is invertible for one $t_0$, and then $X(t)$ is invertible for every $t \in J$. The $k$th column of $\Phi(t, s)$ is the solution with the value $\mathbf{e}_k$ at $t = s$, so $\Phi(t, s)$ exists by @thm:lvar-global, and the solution with $\mathbf{x}(s) = \boldsymbol{\xi}$ is
 $$ \mathbf{x}(t) = \Phi(t, s) \boldsymbol{\xi} . $$ {#eq:lvar-principal-solution}
 So $\Phi(t, s)$ is the linear map that carries the state at the time $s$ to the state at the time $t$. For a constant matrix, $\Phi(t, s) = e^{(t - s)A}$.

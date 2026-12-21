@@ -1,7 +1,7 @@
 ---
 title: Phát biểu
 source: content/G1-topology/09-tychonoff/01-tych-statement.md
-source_hash: "b1cf306d"
+source_hash: "34bab00e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Cho $(X_i)_{i \in I}$ là một họ không gian, và trang bị cho $\prod_{i \
 
 ::: theorem thm:tych-tychonoff (Định lý Tychonoff)
 Một tích của các không gian compact là compact.
+:::
+
+::: lean thm:tych-tychonoff
 :::
 
 Mục 2 đưa ra chứng minh. Nếu một $X_i$ nào đó rỗng thì tích rỗng và do đó compact. Trong trường hợp còn lại, tích khác rỗng, nhưng điều này đã cần đến tiên đề chọn: một điểm của $\prod_i X_i$ là một hàm chọn cho họ $(X_i)$.

@@ -1,7 +1,7 @@
 ---
 title: "Tuyến tính hóa"
 source: content/N4-ordinary-differential-equations/09-linearization/02-lzn-linearization.md
-source_hash: "3c4aa47b"
+source_hash: "e4bfc0e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Vậy $\mathbf{x} = \mathbf{p} + \mathbf{y}$ là nghiệm của @eq:lzn-system �
 Cho $\mathbf{p}$ là một điểm cân bằng của $\mathbf{x}' = \mathbf{f}(\mathbf{x})$, với $\mathbf{f}$ thuộc lớp $C^1$. Hệ tuyến tính
 $$ \mathbf{y}' = A \mathbf{y} , \qquad A = D\mathbf{f}(\mathbf{p}) , $$ {#eq:lzn-linear}
 là **tuyến tính hóa** của hệ tại $\mathbf{p}$.
+:::
+
+::: lean def:lzn-linearization
 :::
 
 Trong mặt phẳng, loại của tuyến tính hóa suy ra từ vết và định thức của $A$ theo @thm:lsys-classification. Phần còn lại của chương hỏi khi nào loại này cũng là loại của hệ phi tuyến gần $\mathbf{p}$.

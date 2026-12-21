@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N4-ordinary-differential-equations/12-poincare-bendixson/exercises.md
-source_hash: "f9264b91"
+source_hash: "f8f0e63f"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,6 +84,9 @@ Hãy tính chu trình van der Pol với $\mu = 0.1, 0.5, 1, 2, 5, 10$ bằng gó
 
 ::: exercise exr:pbt-lean {level=2 lean=true}
 Chứng minh trong Lean rằng hàm hằng $r(t) = 1$ là nghiệm của $r' = r(1 - r^2)$, dùng `norm_num` cho giá trị của trường và `hasDerivAt_const`. Sau đó chứng minh rằng một điểm bất động $\mathbf{p}$ của một dòng $\varphi \colon \mathbb{R} \to \alpha \to \alpha$ trên một không gian tôpô nằm trong chính tập giới hạn $\omega$ của nó, tức là `omegaLimit atTop ϕ {p}` của Mathlib.
+:::
+
+::: lean exr:pbt-lean
 :::
 
 ::: exercise exr:pbt-semistable {level=3}

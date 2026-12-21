@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F7-type-theory/11-identity-types/solutions.md
-source_hash: "20493cf5"
+source_hash: "d0a57805"
 translator: agent
 reviewed_by: ""
 ---
@@ -103,7 +103,7 @@ Một kiểu đóng là một grupoit $G$, một hạng thức đóng là một 
 :::
 
 ::: solution exr:idty-hott-paths
-Mỗi đường được chứng minh bằng quy nạp theo $p$, và tại $p = \mathrm{refl}_a$ vế trái rút gọn về $q$ nhờ @prop:idty-transport. Với đường thứ nhất, vế phải $\mathrm{trans}(q, \mathrm{refl}_a)$ rút gọn về $q$, và $\mathrm{refl}_q$ chứng minh nó. Với đường thứ hai, vế phải là $\mathrm{trans}(\mathrm{refl}_a, q)$, hạng thức này bị kẹt, và luật đơn vị trái của @thm:idty-groupoid cho ra đường. Với đường thứ ba, vế phải rút gọn về $\mathrm{trans}(\mathrm{refl}_a, q)$, và luật đơn vị trái lại hoàn tất chứng minh. Cuốn sách HoTT chứng minh cùng ba đường này trong Bổ đề 2.11.2, với phép hợp thành được viết theo thứ tự của biểu đồ.
+Mỗi đường được chứng minh bằng quy nạp theo $p$, và tại $p = \mathrm{refl}_a$ vế trái rút gọn về $q$ nhờ @prop:idty-transport. Với đường thứ nhất, vế phải $\mathrm{trans}(q, \mathrm{refl}_a)$ rút gọn về $q$, và $\mathrm{refl}_q$ chứng minh nó. Với đường thứ hai, vế phải $\mathrm{trans}(\mathrm{sym}(\mathrm{refl}_a), q)$ rút gọn về $\mathrm{trans}(\mathrm{refl}_a, q)$, vì $\mathrm{sym}(\mathrm{refl}_a) \equiv \mathrm{refl}_a$, và hạng thức này bị kẹt, và luật đơn vị trái của @thm:idty-groupoid cho ra đường. Với đường thứ ba, vế phải rút gọn về $\mathrm{trans}(\mathrm{refl}_a, q)$, và luật đơn vị trái lại hoàn tất chứng minh. Cuốn sách HoTT chứng minh cùng ba đường này trong Bổ đề 2.11.2, với phép hợp thành được viết theo thứ tự của biểu đồ.
 :::
 
 ::: solution exr:idty-compute-laws

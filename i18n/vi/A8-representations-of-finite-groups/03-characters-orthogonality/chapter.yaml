@@ -1,0 +1,9 @@
+title: "Đặc trưng và các hệ thức trực giao"
+budget: 30
+concepts: [group-character, irreducible-character, class-function, character-inner-product, orthogonality-relations, regular-character, virtual-character, class-sum, central-character]
+figures: [a8-chor-opening, a8-chor-eigenvalues, a8-chor-fixed-points, a8-chor-orthogonality, a8-chor-decompose, a8-chor-sym-alt, a8-chor-class-functions, a8-chor-sum-squares, a8-chor-idempotent, a8-chor-fourier]
+sources: [frobenius1896b, hawkins1971, molien1893, schur1905, burnside1911, serre1977, fultonharris1991, jamesliebeck2001, isaacs1976, mathlib2026]
+source: content/A8-representations-of-finite-groups/03-characters-orthogonality/chapter.yaml
+source_hash: "6c22f20c"
+translator: agent
+reviewed_by: ""

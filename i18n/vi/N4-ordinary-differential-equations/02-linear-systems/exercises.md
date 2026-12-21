@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N4-ordinary-differential-equations/02-linear-systems/exercises.md
-source_hash: "9c69bf23"
+source_hash: "f0ab5397"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,4 +84,7 @@ Viết một chương trình chọn ngẫu nhiên $25$ ma trận $2 \times 2$ v�
 
 ::: exercise exr:lsys-lean {level=2 lean=true}
 Trong Lean với Mathlib, hàm mũ của một ma trận là `NormedSpace.exp`. Chứng minh rằng hàm mũ của ma trận không cỡ $2 \times 2$ là ma trận đơn vị, và hàm mũ của một ma trận đường chéo là ma trận đường chéo của các hàm mũ, với `Matrix.exp_diagonal`. Sau đó phát biểu trường hợp $\operatorname{diag}(a, b)$ với `Real.exp`.
+:::
+
+::: lean exr:lsys-lean
 :::

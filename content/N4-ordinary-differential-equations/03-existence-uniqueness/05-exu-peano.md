@@ -39,6 +39,9 @@ The map $\mathbf{f} \colon U \to \mathbb{R}^n$ satisfies the **Osgood condition*
 $$ \lVert \mathbf{f}(t, \mathbf{x}) - \mathbf{f}(t, \mathbf{y}) \rVert \le \omega(\lVert \mathbf{x} - \mathbf{y} \rVert) \qquad \text{for all } (t, \mathbf{x}), (t, \mathbf{y}) \in U . $$
 :::
 
+::: lean def:exu-osgood-condition
+:::
+
 The Lipschitz condition is the case $\omega(r) = Lr$, where the integral is $\int_0^1 dr/(Lr) = \infty$. The modulus $\omega(r) = r \log(1/r)$ for $0 < r \le e^{-1}$, continued by the constant $e^{-1}$ for $r > e^{-1}$, also satisfies @eq:exu-osgood-integral, since $\int_\varepsilon^{1/e} dr/(r \log(1/r)) = \log \log(1/\varepsilon)$. The modulus $\omega(r) = 3r^{2/3}$ of the example does not: $\int_0^1 dr/(3r^{2/3}) = 1$. @fig:exu-osgood compares the three integrals.
 
 ::: figure fig:exu-osgood {fig=n4-exu-osgood width=0.75}

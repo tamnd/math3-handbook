@@ -58,6 +58,9 @@ Use @alg:dep-order (the function `Order`) to measure the order of the classical 
 In Lean with Mathlib, prove that a function $f$ on $[0, b]$ with $\lVert f(0) \rVert \le 1$ and $\lVert f'(x) \rVert \le 2 \lVert f(x) \rVert$ satisfies $\lVert f(x) \rVert \le e^{2x}$, from `norm_le_gronwallBound_of_norm_deriv_right_le`. Then prove from `discrete_gronwall` that $u_{n+1} \le (1 + h) u_n + C$ with $u_0 = 0$ gives $u_n \le nCe^{nh}$.
 :::
 
+::: lean exr:dep-lean
+:::
+
 ::: exercise exr:dep-gronwall-zero {level=3}
 Let $u \ge 0$ be continuous on $[a, b]$ with $u(t) \le \int_a^t \beta(s) u(s) \, ds$, where $\beta \ge 0$ is continuous. Show that $u = 0$. Use this to give a proof of the uniqueness of solutions of $\mathbf{x}' = \mathbf{f}(t, \mathbf{x})$ for a locally Lipschitz $\mathbf{f}$ that does not use the contraction principle.
 :::

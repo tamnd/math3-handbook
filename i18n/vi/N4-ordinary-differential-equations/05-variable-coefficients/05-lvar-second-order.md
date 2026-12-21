@@ -1,7 +1,7 @@
 ---
 title: Phương trình cấp hai
 source: content/N4-ordinary-differential-equations/05-variable-coefficients/05-lvar-second-order.md
-source_hash: "1131807b"
+source_hash: "7fae0c8f"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ Cho $r_1$, $r_2$ là các nghiệm của @eq:lvar-indicial. Một hệ nghiệm 
 Đặt $t = e^s$ và $u(s) = y(e^s)$. Khi đó $u'(s) = t y'(t)$ và $u''(s) = t^2 y''(t) + t y'(t)$, nên $t^2 y'' = u'' - u'$ và @eq:lvar-euler-cauchy trở thành
 $$ u'' + (a - 1) u' + b u = 0 . $$
 Đa thức đặc trưng $\lambda^2 + (a - 1)\lambda + b$ của nó chính là đa thức của @eq:lvar-indicial. Theo @thm:lsys-order-n-basis, một hệ nghiệm cơ bản là $e^{r_1 s}, e^{r_2 s}$, hoặc $e^{rs}, s e^{rs}$, hoặc $e^{\alpha s}\cos \beta s, e^{\alpha s} \sin \beta s$ trong ba trường hợp. Với $s = \ln t$, đó là các hàm trong danh sách. Ánh xạ $u \mapsto y = u \circ \ln$ là một song ánh tuyến tính giữa các không gian nghiệm, nên các hàm độc lập vẫn độc lập.
+:::
+
+::: lean prop:lvar-euler-cauchy
 :::
 
 Trên $(-\infty, 0)$, điều tương tự đúng với $|t|$ thay cho $t$. Tại $t = 0$, hệ số dẫn đầu $t^2$ triệt tiêu, và các nghiệm cho thấy điều gì có thể xảy ra tại một điểm như vậy. Chúng có thể trơn tại đó, như $t$ và $t^2$ với $t^2 y'' - 2ty' + 2y = 0$. Chúng có thể tiến ra vô cùng, như $t^{-1}$. Hoặc chúng có thể dao động vô hạn lần, như trong trường hợp thứ ba. Chương 6 cho thấy gần một điểm kỳ dị chính quy, mọi phương trình đều trông giống một phương trình Euler-Cauchy.

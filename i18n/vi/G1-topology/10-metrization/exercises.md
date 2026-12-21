@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G1-topology/10-metrization/exercises.md
-source_hash: "53dafaab"
+source_hash: "243ff020"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ Chứng minh rằng một không gian con đóng của một không gian paracom
 
 ::: exercise exr:metz-lean {level=2 lean=true}
 Trong Lean với Mathlib, hãy phát biểu và chứng minh ba định lý của chương này: định lý mêtric hóa Urysohn, định lý Stone cho các không gian mêtric và định lý Dieudonné. `T3Space` của Mathlib là một không gian chính quy theo nghĩa của @def:sax-regular. Hãy in ra các tiên đề mà các chứng minh dùng.
+:::
+
+::: lean exr:metz-lean
 :::
 
 ::: exercise exr:metz-partition {level=3}

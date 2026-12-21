@@ -1,7 +1,7 @@
 ---
 title: Hệ phương trình và phương trình cấp cao
 source: content/N4-ordinary-differential-equations/02-linear-systems/01-lsys-systems.md
-source_hash: "4092f1f2"
+source_hash: "01fa88ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một hệ phương trình vi phân cấp một có nhiều hàm ẩn $x_1, \dot
 Cho $A$ là một ma trận thực cỡ $n \times n$ và $\mathbf{b}$ là một hàm liên tục từ một khoảng $J$ vào $\mathbb{R}^n$. Hệ
 $$ \mathbf{x}'(t) = A\mathbf{x}(t) + \mathbf{b}(t) \qquad (t \in J) $$ {#eq:lsys-system}
 là một **hệ tuyến tính hệ số hằng**. Một nghiệm là một hàm khả vi $\mathbf{x} \colon J \to \mathbb{R}^n$ thỏa mãn @eq:lsys-system tại mỗi $t \in J$. Hệ là thuần nhất nếu $\mathbf{b} = \mathbf{0}$, và $\mathbf{b}$ là số hạng cưỡng bức.
+:::
+
+::: lean def:lsys-linear-system
 :::
 
 Từ tính tuyến tính suy ra hai sự kiện. Các nghiệm của hệ thuần nhất $\mathbf{x}' = A\mathbf{x}$ tạo thành một không gian vectơ, vì một tổ hợp $c\mathbf{x} + d\mathbf{y}$ của các nghiệm lại là một nghiệm. Nếu $\mathbf{x}_p$ là một nghiệm của @eq:lsys-system thì các nghiệm của @eq:lsys-system đúng là các hàm $\mathbf{x}_p + \mathbf{y}$ với $\mathbf{y}$ là một nghiệm của hệ thuần nhất: hiệu của hai nghiệm của @eq:lsys-system giải $\mathbf{y}' = A\mathbf{y}$. Vậy công việc tách thành hai phần, hệ thuần nhất và một nghiệm riêng. Đây cũng là cách tách như với một phương trình tuyến tính trong N1.

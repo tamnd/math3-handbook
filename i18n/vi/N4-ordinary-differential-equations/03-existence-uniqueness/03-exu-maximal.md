@@ -1,7 +1,7 @@
 ---
 title: Nghiệm cực đại
 source: content/N4-ordinary-differential-equations/03-existence-uniqueness/03-exu-maximal.md
-source_hash: "aecbfd67"
+source_hash: "d3173ab5"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Hai nghiệm của $y' = y^2 - t$ với $y(0) = 0.5$: một nghiệm trên $[-2,
 
 ::: definition def:exu-maximal (Nghiệm cực đại)
 Một nghiệm $\mathbf{x} \colon J \to \mathbb{R}^n$ của @eq:exu-system là một **nghiệm cực đại** nếu không có nghiệm nào trên một khoảng $\tilde J \supsetneq J$ trùng với $\mathbf{x}$ trên $J$. Khi đó khoảng $J$ của nó là **khoảng cực đại** của nghiệm.
+:::
+
+::: lean def:exu-maximal
 :::
 
 Vậy một nghiệm cực đại không thể được kéo dài. Định lý tiếp theo nói rằng mỗi điểm của $U$ nằm trên đồ thị của đúng một nghiệm cực đại, và mọi nghiệm khác đi qua điểm đó là một phần của nó.

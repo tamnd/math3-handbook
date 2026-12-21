@@ -1,0 +1,11 @@
+key: bollobas2001
+type: book
+authors: [Béla Bollobás]
+title: Random Graphs
+edition: 2
+publisher: Cambridge University Press
+year: 2001
+isbn: 978-0-521-79722-1
+doi: 10.1017/CBO9780511814068
+open: false
+note: The classic monograph on random graphs, with the evolution of G(n, p), connectivity, matchings, Hamilton cycles and the hitting time results.

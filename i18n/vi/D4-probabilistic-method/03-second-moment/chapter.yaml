@@ -1,0 +1,9 @@
+title: "Phương pháp mômen bậc hai"
+budget: 28
+concepts: [second-moment-method, with-high-probability, paley-zygmund-inequality, distinct-subset-sums, two-point-concentration]
+figures: [d4-smm-opening, d4-smm-chebyshev, d4-smm-delta, d4-smm-paley, d4-smm-prime-factors, d4-smm-subset-sums, d4-smm-k4, d4-smm-clique-f, d4-smm-clique, d4-smm-unbalanced]
+sources: [alon2016, paleyzygmund1932, hardyramanujan1917, turan1934, mertens1874, hardy2008, erdoskac1940, erdosrenyi1960, bollobaserdos1976, jansonluczakrucinski2000]
+source: content/D4-probabilistic-method/03-second-moment/chapter.yaml
+source_hash: "8def1590"
+translator: agent
+reviewed_by: ""

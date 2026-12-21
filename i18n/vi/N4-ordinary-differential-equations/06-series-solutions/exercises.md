@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N4-ordinary-differential-equations/06-series-solutions/exercises.md
-source_hash: "0a06dfe7"
+source_hash: "5c05289a"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,6 +79,9 @@ Cho $A$ là một ma trận hằng $n \times n$.
 
 ::: exercise exr:frob-lean {level=2 lean=true}
 Chứng minh trong Lean rằng $P_2(t) = \frac12 (3t^2 - 1)$ giải phương trình Legendre $(1 - t^2) y'' - 2t y' + 6 y = 0$ với mọi $t$ thực, với các đạo hàm được viết bằng `deriv`.
+:::
+
+::: lean exr:frob-lean
 :::
 
 ::: exercise exr:frob-legendre-norm {level=3}

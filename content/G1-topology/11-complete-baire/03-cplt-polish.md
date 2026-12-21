@@ -8,12 +8,18 @@ Analysis and probability work in spaces such as $\mathbb{R}^n$, the Cantor set a
 A **Polish space** is a [[separable-space|separable]] completely metrizable space.
 :::
 
+::: lean def:cplt-polish
+:::
+
 The spaces $\mathbb{R}^n$, $[0, 1]$, the Cantor set and the Hilbert cube are Polish, and so is $\mathbb{P}$, since a subspace of a separable metric space is separable. A closed or open subspace of a Polish space is Polish, and so is each $G_\delta$ subspace, by @thm:cplt-alexandrov. A countable product of Polish spaces is Polish (@exr:cplt-product-polish). A Polish space is second countable, by @prop:metz-necessary. The space $\mathbb{Q}$ is separable and not Polish.
 
 ## The space of sequences of natural numbers
 
 ::: definition def:cplt-baire-sequence-space (Baire space of sequences)
 The **Baire space of sequences** is the product $\mathcal{N} = \mathbb{N}^{\mathbb{N}}$ of countably many copies of the discrete space $\mathbb{N} = \{ 0, 1, 2, \dots \}$. Its points are the sequences $x = (x_0, x_1, x_2, \dots)$ of natural numbers.
+:::
+
+::: lean def:cplt-baire-sequence-space
 :::
 
 Descriptive set theory calls $\mathcal{N}$ the Baire space. We add "of sequences" to keep it apart from the Baire spaces of @def:baire-space. For a finite sequence $s = (s_0, \dots, s_{k - 1})$, the *cylinder* $N_s$ is the set of the $x \in \mathcal{N}$ that begin with $s$. The cylinders are the basic open sets of the product topology, and they are also closed: the complement of $N_s$ is the union of the cylinders $N_t$ with $t$ of length $k$ and $t \ne s$. The finite sequences form a tree, and a point of $\mathcal{N}$ is an infinite branch of the tree (@fig:cplt-opening).
@@ -48,6 +54,9 @@ Let $d$ be a complete compatible metric on $X$. Each nonempty closed set $F$ of 
 By this remark we choose, for each finite sequence $s$, a nonempty closed set $F_s$. Let $F_{()} = X$. Given $F_s$ with $s$ of length $k$, let $F_s = \bigcup_n F_{s n}$ with each $F_{s n}$ nonempty, closed and of diameter at most $2^{-k}$; repeat sets if the union has finitely many terms. For $x \in \mathcal{N}$ the sets $F_{(x_0, \dots, x_k)}$ are nested, closed and nonempty, and their diameters tend to $0$. By @thm:cmpl-cantor-intersection they have exactly one common point $f(x)$ (@fig:cplt-polish-image).
 
 If $x$ and $y$ agree up to index $k$, then $f(x)$ and $f(y)$ lie in $F_{(x_0, \dots, x_k)}$, so $d(f(x), f(y)) \le 2^{-k}$. So $f$ is continuous. Let $p \in X$. Choose $n_0$ with $p \in F_{(n_0)}$, then $n_1$ with $p \in F_{(n_0, n_1)}$, and so on. Then $p = f(n_0, n_1, \dots)$, so $f$ maps onto $X$.
+:::
+
+::: lean thm:cplt-polish-image
 :::
 
 ::: figure fig:cplt-polish-image {fig=g1-cplt-polish-image width=0.95}

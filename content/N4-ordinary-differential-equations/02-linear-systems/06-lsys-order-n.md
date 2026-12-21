@@ -81,6 +81,9 @@ If $c^2 \ge 2\omega_0^2$, then $a$ decreases on $(0, \infty)$. For $c = 0$ and $
 Put $u = \omega^2$ and $h(u) = (\omega_0^2 - u)^2 + c^2 u$, so that $a = h^{-1/2}$. Then $h'(u) = 2(u - \omega_0^2) + c^2$, which is zero at $u = \omega_0^2 - c^2/2$, negative before and positive after. If this point is positive, $h$ has its minimum there, with $h = c^4/4 + c^2(\omega_0^2 - c^2/2) = c^2(\omega_0^2 - c^2/4)$. Otherwise $h$ increases on $u > 0$. The case $c = 0$ is the second part of @ex:lsys-undetermined with $\omega_0$ in place of $1$.
 :::
 
+::: lean prop:lsys-resonance
+:::
+
 For small friction the peak sits close to $\omega_0$ and has the height about $1/(c\omega_0)$, so halving the friction doubles the peak. @fig:lsys-resonance shows the curves. Engineers design bridges, buildings and machines so that the frequencies of the forces they meet stay away from the peaks.
 
 ::: figure fig:lsys-resonance {fig=n4-lsys-resonance width=0.75}

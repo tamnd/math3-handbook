@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="60.59pt" viewBox="0 0 377.76 60.59">
 <!-- figure a6-artw-qcn from figs/A6/a6-artw-qcn.py, function qcn; fig:artw-qcn -->
-<metadata id="m3-figure">{"name": "a6-artw-qcn", "source": "figs/A6/a6-artw-qcn.py", "function": "qcn", "labels": ["fig:artw-qcn"], "sha256": "91e946d0afa442ca673aca118932e9026ef98195bb825ff309a1d164d2064375", "alt": "A row of 12 unit squares split into six boxes of widths 1, 1, 2, 2, 2 and 4. Above the boxes are the divisors d = 1, 2, 3, 4, 6, 12, and inside them the fields Q, Q, Q of zeta 3, Q of i, Q of zeta 6 and Q of zeta 12. Below each box is its width phi of d. Boxes of the same width have the same colour."}</metadata>
+<metadata id="m3-figure">{"name": "a6-artw-qcn", "source": "figs/A6/a6-artw-qcn.py", "function": "qcn", "labels": ["fig:artw-qcn"], "sha256": "ac53b43ea6221c3951ead0c7e0884b3a35f22ec97dbc5592ab2ad866465623ec", "alt": "A row of 12 unit squares split into six boxes of widths 1, 1, 2, 2, 2 and 4. Above the boxes are the divisors d = 1, 2, 3, 4, 6, 12, and inside them the fields Q, Q, Q of zeta 3, Q of i, Q of zeta 6 and Q of zeta 12. Below each box is its width phi of d. Boxes of the same width have the same colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -63,11 +63,15 @@
 <path fill="#f0ddce" stroke-width="0.797" stroke="#b45309" stroke-miterlimit="10" d="M 128.64 -45.13 L 190.8 -45.13 L 190.8 -14.06 L 128.64 -14.06 Z M 128.64 -45.13 " transform="matrix(0.993, 0, 0, -0.993, -0.754, -0.188)"/>
 <path fill="#f0ddce" stroke-width="0.797" stroke="#b45309" stroke-miterlimit="10" d="M 190.8 -45.13 L 252.97 -45.13 L 252.97 -14.06 L 190.8 -14.06 Z M 190.8 -45.13 " transform="matrix(0.993, 0, 0, -0.993, -0.754, -0.188)"/>
 <path fill="#cfeae7" stroke-width="0.797" stroke="#0d9488" stroke-miterlimit="10" d="M 252.97 -45.13 L 377.29 -45.13 L 377.29 -14.06 L 252.97 -14.06 Z M 252.97 -45.13 " transform="matrix(0.993, 0, 0, -0.993, -0.754, -0.188)"/>
-<path fill="none" stroke-width="0.299" stroke="#b45309" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 97.57 -45.13 L 97.57 -14.06 " transform="matrix(0.993, 0, 0, -0.993, -0.754, -0.188)"/>
-<path fill="none" stroke-width="0.299" stroke="#b45309" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 159.73 -45.13 L 159.73 -14.06 " transform="matrix(0.993, 0, 0, -0.993, -0.754, -0.188)"/>
-<path fill="none" stroke-width="0.299" stroke="#b45309" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 221.87 -45.13 L 221.87 -14.06 " transform="matrix(0.993, 0, 0, -0.993, -0.754, -0.188)"/>
+<path fill="none" stroke-width="0.299" stroke="#b45309" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 97.57 -45.13 L 97.57 -35.8 " transform="matrix(0.993, 0, 0, -0.993, -0.754, -0.188)"/>
+<path fill="none" stroke-width="0.299" stroke="#b45309" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 97.57 -23.38 L 97.57 -14.06 " transform="matrix(0.993, 0, 0, -0.993, -0.754, -0.188)"/>
+<path fill="none" stroke-width="0.299" stroke="#b45309" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 159.73 -45.13 L 159.73 -35.8 " transform="matrix(0.993, 0, 0, -0.993, -0.754, -0.188)"/>
+<path fill="none" stroke-width="0.299" stroke="#b45309" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 159.73 -23.38 L 159.73 -14.06 " transform="matrix(0.993, 0, 0, -0.993, -0.754, -0.188)"/>
+<path fill="none" stroke-width="0.299" stroke="#b45309" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 221.87 -45.13 L 221.87 -35.8 " transform="matrix(0.993, 0, 0, -0.993, -0.754, -0.188)"/>
+<path fill="none" stroke-width="0.299" stroke="#b45309" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 221.87 -23.38 L 221.87 -14.06 " transform="matrix(0.993, 0, 0, -0.993, -0.754, -0.188)"/>
 <path fill="none" stroke-width="0.299" stroke="#0d9488" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 284.03 -45.13 L 284.03 -14.06 " transform="matrix(0.993, 0, 0, -0.993, -0.754, -0.188)"/>
-<path fill="none" stroke-width="0.299" stroke="#0d9488" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 315.13 -45.13 L 315.13 -14.06 " transform="matrix(0.993, 0, 0, -0.993, -0.754, -0.188)"/>
+<path fill="none" stroke-width="0.299" stroke="#0d9488" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 315.13 -45.13 L 315.13 -35.8 " transform="matrix(0.993, 0, 0, -0.993, -0.754, -0.188)"/>
+<path fill="none" stroke-width="0.299" stroke="#0d9488" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 315.13 -23.38 L 315.13 -14.06 " transform="matrix(0.993, 0, 0, -0.993, -0.754, -0.188)"/>
 <path fill="none" stroke-width="0.299" stroke="#0d9488" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 346.2 -45.13 L 346.2 -14.06 " transform="matrix(0.993, 0, 0, -0.993, -0.754, -0.188)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="16.552" y="30.762"/>

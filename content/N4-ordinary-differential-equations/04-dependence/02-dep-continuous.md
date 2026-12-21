@@ -25,6 +25,9 @@ $$ u(s) \le u(t_0) + \int_{t_0}^{s} \big( L u(r) + \varepsilon \big) \, dr \qqua
 For $t < t_0$ reverse the time. The maps $\tilde{\mathbf{x}}(s) = \mathbf{x}(-s)$ and $\tilde{\mathbf{y}}(s) = \mathbf{y}(-s)$ solve $\tilde{\mathbf{x}}' = -\mathbf{f}(-s, \tilde{\mathbf{x}})$ and $\tilde{\mathbf{y}}' = -\mathbf{g}(-s, \tilde{\mathbf{y}})$ on $-J$. The new right sides satisfy the same two inequalities with the same $L$ and $\varepsilon$ on the reflected set. The first part, at the time $-t > -t_0$, gives the bound with $e^{L(t_0 - t)}$.
 :::
 
+::: lean thm:dep-continuous
+:::
+
 Two special cases are worth a name. With $\mathbf{g} = \mathbf{f}$ we may take $\varepsilon = 0$, and two solutions of one equation satisfy
 $$ \lVert \mathbf{x}(t) - \mathbf{y}(t) \rVert \le \lVert \mathbf{x}(t_0) - \mathbf{y}(t_0) \rVert \, e^{L|t - t_0|} . $$ {#eq:dep-two-starts}
 With $\mathbf{x}(t_0) = \mathbf{y}(t_0)$ only the second term remains: an error $\varepsilon$ in the field gives an error of at most $\varepsilon (e^{L|t - t_0|} - 1)/L$ in the solution. For small $L|t - t_0|$ this is about $\varepsilon |t - t_0|$, the error of a constant drift. N3 had the bound $\big( \lVert \mathbf{x}(t_0) - \mathbf{y}(t_0) \rVert + \varepsilon (t - t_0) \big) e^{L(t - t_0)}$. Since $e^{Lx} - 1 = \int_0^x L e^{Ls} \, ds \le L x e^{Lx}$, the bound @eq:dep-continuous is never larger.
