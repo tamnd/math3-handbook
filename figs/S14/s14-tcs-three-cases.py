@@ -5,6 +5,7 @@ from fractions import Fraction
 
 from mhb.figlib import FULL, figure
 from _s14 import dot, line, meet, plane
+from halo_plane import halo   # the numbers of the axes on white boxes: a line runs through them
 
 H = Fraction(1, 2)
 BOX = (-2, 4, -2, 4)
@@ -16,7 +17,7 @@ GAP = 3.4
 def three(c):
     words = ("one solution", "no solution", "infinitely many")
     for i in range(3):
-        P = plane(c, *BOX, ux=U, uy=U, xevery=2, yevery=2, at=(i * GAP, 0))
+        P = plane(halo(c), *BOX, ux=U, uy=U, xevery=2, yevery=2, at=(i * GAP, 0))
         if i == 0:
             line(c, P, 1, 1, BOX)
             line(c, P, -1, 3, BOX, dash="dashed")

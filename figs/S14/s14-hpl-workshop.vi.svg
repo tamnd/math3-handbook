@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="205.73pt" height="185.77pt" viewBox="0 0 205.73 185.77">
 <!-- figure s14-hpl-workshop from figs/S14/s14-hpl-workshop.py, function workshop; fig:hpl-workshop -->
-<metadata id="m3-figure">{"name": "s14-hpl-workshop", "source": "figs/S14/s14-hpl-workshop.py", "function": "workshop", "labels": ["fig:hpl-workshop"], "sha256": "e854082260edcccf0e7054189b42c92eae15f0f48e985deb5b47c6465892a82b", "alt": "A coordinate plane with tables x across, from 0 to 13, and chairs y up, from 0 to 21. The solid lines 2x + y = 20 and x + y = 12 cross at (8, 4). The region under both lines, down to the axes, is shaded, with the corners (0, 0), (10, 0), (8, 4) and (0, 12). The earnings at the corners are 0, 300, 320 and 240, and the corner (8, 4) with 320 is the best."}</metadata>
+<metadata id="m3-figure">{"name": "s14-hpl-workshop", "source": "figs/S14/s14-hpl-workshop.py", "function": "workshop", "labels": ["fig:hpl-workshop"], "sha256": "a5868bccd3e5d3927f4db58b46a8b4b17058cfd593f5270e0e88e6e73a353512", "alt": "A coordinate plane with tables x across, from 0 to 13, and chairs y up, from 0 to 21. The solid lines 2x + y = 20 and x + y = 12 cross at (8, 4). The region under both lines, down to the axes, is shaded, with the corners (0, 0), (10, 0), (8, 4) and (0, 12). The earnings at the corners are 0, 300, 320 and 240, and the corner (8, 4) with 320 is the best."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -232,6 +232,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-5" x="18.723" y="169.181"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 111.64 162.23 L 98.15 162.23 C 97.6 162.23 97.16 162.67 97.16 163.22 L 97.16 169.77 C 97.16 170.32 97.6 170.76 98.15 170.76 L 111.64 170.76 C 112.19 170.76 112.63 170.32 112.63 169.77 L 112.63 163.22 C 112.63 162.67 112.19 162.23 111.64 162.23 Z M 111.64 162.23 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-7" x="98.648" y="169.181"/>
 <use xlink:href="#glyph-2-5" x="102.812" y="169.181"/>

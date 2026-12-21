@@ -5,6 +5,7 @@ from fractions import Fraction
 
 from mhb.figlib import FULL, figure
 from _s14 import line, plane
+from halo_plane import halo   # the numbers of the axes on white boxes: a line runs through them
 
 BOX = (-3, 2, -2, 5)
 U = 0.42
@@ -16,7 +17,7 @@ def cases(c):
     m, b = 2, 3
     # 4x - 2y = r gives y = 2x - r/2; substitution gives 4x - 2(2x + 3) = -6 = r
     for i, r in enumerate((1, -6)):
-        P = plane(c, *BOX, ux=U, uy=U, xevery=2, yevery=2, at=(i * GAP, 0))
+        P = plane(halo(c), *BOX, ux=U, uy=U, xevery=2, yevery=2, at=(i * GAP, 0))
         b2 = Fraction(-r, 2)
         line(c, P, m, b, BOX, width=2.2 if b2 == b else 1.1, label="y = 2x + 3", at=-2.4, pos="left")
         if b2 == b:

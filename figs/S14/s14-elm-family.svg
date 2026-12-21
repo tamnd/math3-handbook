@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="205.71pt" height="173.86pt" viewBox="0 0 205.71 173.86">
 <!-- figure s14-elm-family from figs/S14/s14-elm-family.py, function family; fig:elm-family -->
-<metadata id="m3-figure">{"name": "s14-elm-family", "source": "figs/S14/s14-elm-family.py", "function": "family", "labels": ["fig:elm-family"], "sha256": "ffd5410162bef0db09234152afca1bf6af4497884e00d69362274bbd12509b64", "alt": "A coordinate plane from 0 to 10 across and 0 to 8 up. The line x + y = 10 falls, and the line x - y = 4 rises. They meet at the point (7, 3). A dotted vertical line x = 7 and a dotted horizontal line y = 3 also pass through (7, 3)."}</metadata>
+<metadata id="m3-figure">{"name": "s14-elm-family", "source": "figs/S14/s14-elm-family.py", "function": "family", "labels": ["fig:elm-family"], "sha256": "155b2cae32106269da4c8030a4ae862e8ac9aaf42e588519952eef3b9ad7c803", "alt": "A coordinate plane from 0 to 10 across and 0 to 8 up. The line x + y = 10 falls, and the line x - y = 4 rises. They meet at the point (7, 3). A dotted vertical line x = 7 and a dotted horizontal line y = 3 also pass through (7, 3)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -220,6 +220,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-9" x="34.242" y="108.832"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 147.02 117.66 L 127.86 117.66 C 127.3 117.66 126.86 118.1 126.86 118.65 L 126.86 127.85 C 126.86 128.4 127.3 128.84 127.86 128.84 L 147.02 128.84 C 147.56 128.84 148.01 128.4 148.01 127.85 L 148.01 118.65 C 148.01 118.1 147.56 117.66 147.02 117.66 Z M 147.02 117.66 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-10" x="128.353" y="125.686"/>
 <use xlink:href="#glyph-0-8" x="131.54" y="125.686"/>

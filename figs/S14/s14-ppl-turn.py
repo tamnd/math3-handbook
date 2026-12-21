@@ -6,6 +6,7 @@ from fractions import Fraction
 
 from mhb.figlib import FILL, FULL, figure, tint
 from _s14 import dot, line, plane, slope_triangle
+from halo_plane import halo   # the numbers of the axes on white boxes: a line runs through them
 
 PP, A, E = (2, 1), (4, 5), (4, 1)
 BOX = (-3, 6, -1, 6)
@@ -19,7 +20,7 @@ def turn(pt):
 
 @figure("s14-ppl-turn", size=(FULL * 0.6, 3.0), alt="A coordinate plane from -3 to 6 across and -1 to 6 up. A shaded right triangle has the corners P = (2, 1), (4, 1) and A = (4, 5), with a run of 2 and a rise of 4. A second shaded triangle has the corners P, (2, 3) and A' = (-2, 3), with a vertical side of 2 and a horizontal side of 4. The line through P and A rises steeply, the line through P and A' falls gently, and a square mark shows a right angle at P.")
 def quarter(c):
-    P = plane(c, *BOX, ux=0.4, uy=0.4)
+    P = plane(halo(c), *BOX, ux=0.4, uy=0.4)
     E2, A2 = turn(E), turn(A)
     assert E2 == (2, 3) and A2 == (-2, 3)
     m1 = slope_triangle(c, P, PP, A, run="")
