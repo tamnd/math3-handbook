@@ -991,6 +991,37 @@ P3 back matter (where to go next, symbol tables) chose these words.
 | Donsker's invariance principle | nguyên lý bất biến Donsker |
 | one-semester path leaves out a section | lộ trình này bỏ qua một mục |
 
+The P4 front and back matter chose these words. The registry gives phân phối dừng, trạng thái tạm thời, trạng thái hồi quy dương, ghép cặp, khoảng cách biến phân toàn phần, chặt, quá trình phân nhánh, xác suất tuyệt chủng, ma trận Q, luật logarit lặp, quá trình Gauss and chuyển động Brown. The P4 chapters follow these rows unless the registry later gives another word.
+
+| English | Vietnamese |
+| --- | --- |
+| Stochastic Processes (title of P4) | Quá trình ngẫu nhiên |
+| index set, product σ-algebra, Polish space | tập chỉ số, σ-đại số tích, không gian Ba Lan |
+| transient, null recurrent, positive recurrent | tạm thời, hồi quy không, hồi quy dương (as P1) |
+| excursion, test function, superharmonic | chuyến đi (as P3), hàm thử, siêu điều hòa |
+| Foster's criterion, Foster-Lyapunov criteria | tiêu chuẩn Foster, các tiêu chuẩn Foster-Lyapunov |
+| mixing time, strong stationary time, separation distance | thời gian trộn, thời điểm cân bằng mạnh (not thời điểm dừng, which is a stopping time), khoảng cách tách |
+| spectral gap, absolute spectral gap, relaxation time | khe phổ, khe phổ tuyệt đối, thời gian hồi phục |
+| conductance, flow from $A$ to $B$ | độ dẫn, luồng từ $A$ đến $B$ |
+| riffle shuffle, cutoff (phenomenon) | phép xáo bài kiểu riffle (as P1), hiện tượng ngưỡng |
+| Poisson point process, intensity measure, mapping, thinning, marking | quá trình điểm Poisson, độ đo cường độ, phép ánh xạ, phép tỉa, phép đánh dấu |
+| Campbell's theorem, Poisson clocks | định lý Campbell, các đồng hồ Poisson |
+| explosion, explosion time; network (of queues) | sự bùng nổ, thời điểm bùng nổ; mạng hàng đợi |
+| renewal function, renewal reward, renewal equation, residual life | hàm đổi mới, phần thưởng đổi mới, phương trình đổi mới, thời gian còn lại (as P3) |
+| arithmetic law (renewal theory) | phân phối có dạng lưới |
+| total progeny, offspring law, criticality, several types | tổng số hậu duệ, phân phối số con, tính tới hạn, nhiều kiểu |
+| epidemic, basic reproduction number, family line, male line | dịch bệnh, số sinh sản cơ bản, dòng họ, dòng nam |
+| covariance function, spectral measure, Gaussian process regression | hàm hiệp phương sai, độ đo phổ, hồi quy quá trình Gauss |
+| Wiener's series, Kolmogorov-Chentsov theorem, Blumenthal's law | chuỗi Wiener, định lý Kolmogorov-Chentsov, luật Blumenthal |
+| Lévy's modulus (of continuity), zero set, last zero | môđun liên tục Lévy, tập không điểm, không điểm cuối cùng |
+| (first) passage time at $a$ | thời điểm chạm mức $a$ (lần đầu) |
+| Dynkin's formula, Skorokhod embedding, sup norm | công thức Dynkin, phép nhúng Skorokhod, chuẩn sup |
+| milestone, link section | cột mốc, mục liên kết |
+| record (of a data set), licence, trace (of rain) | bản ghi, giấy phép, mưa vết |
+| chi-square statistic, sample variance | thống kê khi bình phương, phương sai mẫu |
+| spin system, giant component, Dirichlet process | hệ spin, thành phần khổng lồ, quá trình Dirichlet |
+| P10, P13, P17, C13, C23, C24 (titles) | P10 Thấm và các mô hình lưới, P13 Hệ hạt tương tác và tính phổ quát KPZ, P17 Thống kê Bayes phi tham số, C13 Phương pháp Monte Carlo, C23 Toán sinh học, C24 Lý thuyết điều khiển |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.
