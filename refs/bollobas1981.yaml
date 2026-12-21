@@ -1,0 +1,12 @@
+key: bollobas1981
+type: article
+authors: [Béla Bollobás]
+title: Threshold functions for small subgraphs
+journal: Mathematical Proceedings of the Cambridge Philosophical Society
+volume: 90
+number: 2
+year: 1981
+pages: 197-206
+doi: 10.1017/S0305004100058655
+open: false
+note: Finds the threshold of the appearance of every fixed graph H in G(n, p) from its maximum density, without a balance condition.

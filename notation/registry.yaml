@@ -147,6 +147,8 @@ symbols:
     local:
       - meaning: the coefficients a_1, a_2, a_3, a_4, a_6 of a Weierstrass equation
         scope: T4
+      - meaning: the class algebra constant a_{ijk}, the coefficient of z_k in z_i z_j
+        scope: A8/04-character-tables
       - scope: D4/03-second-moment
         meaning: the number of automorphisms of a graph H, as a_H
   - latex: '[A \mid \mathbf{b}]'
@@ -403,6 +405,8 @@ symbols:
         meaning: the kernel of a group homomorphism, the elements that it sends to the identity
       - scope: F6/09-abelian-categories
         meaning: the kernel of a morphism f, a universal morphism k with f k = 0
+      - scope: A8/04-character-tables
+        meaning: the kernel of a character chi, the elements g with chi(g) = chi(1)
   - latex: '\operatorname{im} .'
     meaning: the image of a linear map, the vectors T v that it reaches
     concept: image
@@ -1599,6 +1603,8 @@ symbols:
     local:
       - meaning: the power function of a test, the chance that the test rejects at the parameter value theta, as beta(theta)
         scope: P2/06-hypothesis-tests
+      - scope: D4/04-random-graphs
+        meaning: the fraction of the vertices in the giant component of G(n, c/n), the root in (0, 1) of 1 - beta = exp(-c beta), as beta(c)
   - latex: '\operatorname{odd}(.)'
     meaning: the number of components of H with an odd number of vertices
     concept: perfect-matching
@@ -2280,6 +2286,8 @@ symbols:
         scope: N7/01-banach-spaces
       - meaning: the hyperbolic distance of two points of the hyperboloid model, with cosh d(x, y) = -<x, y>
         scope: G2/10-hyperboloid
+      - scope: D4/04-random-graphs
+        meaning: the density e_H / v_H of a graph H, as d(H)
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -2363,6 +2371,8 @@ symbols:
         meaning: the length of a nonzero element a of a principal ideal domain, the number of its irreducible factors with multiplicity
       - scope: C5/08-mixture-models
         meaning: the log-likelihood of a mixture for the data
+      - scope: F5/14-time
+        meaning: the binary length of a natural number x, with ell(0) = 0
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -3521,6 +3531,9 @@ symbols:
     meaning: the number t_r(n) of edges of the Turán graph T_r(n)
     concept: turan-graph
     volume: D3
+    local:
+      - scope: F5/14-time
+        meaning: the time complexity t_M(n) of a Turing machine M, its most steps on an input of length n
   - latex: '\operatorname{ER}_{.}'
     meaning: the polarity graph of the projective plane over the field with p elements
     concept: polarity-graph
@@ -4384,6 +4397,8 @@ symbols:
     local:
       - meaning: the least number of edges of a k-uniform hypergraph without property B
         scope: D4/01-first-moment
+      - scope: D4/04-random-graphs
+        meaning: the maximum density of a subgraph of a graph H, the largest e_K / v_K over its subgraphs K, as m(H)
   - latex: 'r(\pi, \delta)'
     meaning: the Bayes risk of the estimator delta under the prior pi
     concept: bayes-risk
@@ -4712,6 +4727,8 @@ symbols:
         meaning: the Weil pairing e_n on E[n], with values in the n-th roots of 1
       - scope: A8
         meaning: the central idempotent of the group algebra for an irreducible character chi, as e_\chi
+      - scope: D4/04-random-graphs
+        meaning: the number of edges of a graph H, as e_H
   - latex: '\operatorname{Res}(.)'
     meaning: the resultant of two polynomials f and g, as Res(f, g)
     concept: resultant
@@ -5223,6 +5240,9 @@ symbols:
     meaning: the graph of a matrix with a symmetric pattern, with an edge for each nonzero off the diagonal
     concept: matrix-graph
     volume: C3
+    local:
+      - scope: D4/04-random-graphs
+        meaning: the binomial random graph G(n, p) on [n], each pair an edge with probability p independently; with an integer m in place of p, the uniform random graph G(n, m)
   - latex: '\operatorname{parent}(.)'
     meaning: the parent of a column in the elimination tree, the first nonzero below its diagonal in L
     concept: elimination-tree
@@ -5845,6 +5865,8 @@ symbols:
         meaning: the covering space that belongs to a subgroup H of the fundamental group
       - scope: D4/03-second-moment
         meaning: the number of copies of a graph H in G(n, p)
+      - scope: D4/04-random-graphs
+        meaning: the number of copies of a graph H in G(n, p)
   # G4 Manifolds, Chapter 9
   - latex: '\widetilde{M}'
     meaning: the orientation double cover of a manifold M
@@ -6255,6 +6277,31 @@ symbols:
     meaning: the Pell sequence y_n(a), with x_n(a) + y_n(a) sqrt(a^2 - 1) = (a + sqrt(a^2 - 1))^n
     concept: pell-sequence
     volume: F5
+  # F5 Computability, Chapter 14
+  - latex: '\mathrm{TIME}(.)'
+    meaning: the class TIME(t) of the sets decided by a one-tape Turing machine in time O(t(n))
+    concept: time-complexity
+    volume: F5
+  - latex: '\mathrm{BH}'
+    meaning: the bounded halting problem, with the bound on the steps in unary
+    concept: bounded-halting-problem
+    volume: F5
+  - latex: '\mathrm{BH}_2'
+    meaning: the bounded halting problem, with the bound on the steps in binary
+    concept: bounded-halting-problem
+    volume: F5
+  - latex: '\mathrm{P}^{.}'
+    meaning: the sets decided in polynomial time by oracle machines with the oracle A, as P^A
+    concept: complexity-class-p
+    volume: F5
+  - latex: '\mathrm{NP}^{.}'
+    meaning: the sets with a polynomial-time verifier that may query the oracle A, as NP^A
+    concept: complexity-class-np
+    volume: F5
+  - latex: 'z_{., ., .}'
+    meaning: the variable z_{t, x, sigma} of the bounded tableau, true when cell x holds sigma after t steps
+    concept: cook-levin-theorem
+    volume: F5
   # C4 Optimization, Chapter 2
   - latex: '\operatorname{epi} .'
     meaning: the epigraph of a function f, the set of the points (x, s) with f(x) <= s
@@ -6465,6 +6512,8 @@ symbols:
         meaning: the logarithmic barrier -sum_i log(-g_i)
       - meaning: the density of N(0, 1)
         scope: P3/13-brownian-motion
+      - meaning: the golden ratio (1 + sqrt 5)/2
+        scope: A8/04-character-tables
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -7131,6 +7180,15 @@ symbols:
     meaning: the Fourier transform of a function f on a finite group at a representation rho, as hat f(rho)
     concept: group-fourier-transform
     volume: A8
+  # A8 Representations of Finite Groups, Chapter 4
+  - latex: '\tilde{\chi}'
+    meaning: the lift psi composed with the quotient map G -> G/N of a character psi of G/N
+    concept: lifted-character
+    volume: A8
+  - latex: 'U_{.}'
+    meaning: the weighted character table, with the entry chi(g_C) sqrt(|C|/|G|) in row chi and column C
+    concept: column-orthogonality
+    volume: A8
   # A8 Representations of Finite Groups, Chapter 5
   - latex: '\operatorname{Ind}_H^G'
     meaning: induction from a subgroup H to G, of a representation or of a class function
@@ -7161,6 +7219,14 @@ symbols:
   - latex: 'k_0'
     meaning: the largest k with f(k) at least 1, where f(k) is the mean number of cliques of size k in G(n, 1/2)
     concept: two-point-concentration
+    volume: D4
+  # D4 Probabilistic Method, Chapter 4
+  - latex: '\mathbb{P}_p(.)'
+    meaning: the probability that G(n, p) has the property Q, as P_p(Q)
+    concept: monotone-graph-property
+    volume: D4
+  - latex: 'v_{.}'
+    meaning: the number of vertices of a graph H, as v_H
     volume: D4
   # C5 Data Analysis, Chapter 10
   - latex: '\operatorname{subG}(.)'

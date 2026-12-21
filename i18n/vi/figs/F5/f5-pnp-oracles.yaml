@@ -1,0 +1,11 @@
+# The labels of figs/F5/f5-pnp-oracles.py in Vietnamese.
+'oracle machine $M$': 'máy có oracle $M$'
+'query tape: $w$': 'băng hỏi: $w$'
+'$B$, built in stages': '$B$, dựng theo giai đoạn'
+'$w \in A$?': '$w \in A$?'
+'$w \in B$?': '$w \in B$?'
+'yes, no': 'có, không'
+'one query settles': 'một câu hỏi giải quyết'
+'an exponential run': 'một lần chạy mũ'
+'the witness hides': 'nhân chứng ẩn'
+'among $2^n$ words': 'giữa $2^n$ từ'

@@ -5966,3 +5966,29 @@
     vi: [Diophantus mũ]
   home: F5/13-hilberts-tenth-problem/04-mrdp-exponential
   prerequisites: [diophantine-set]
+- id: time-complexity
+  term:
+    en: time complexity
+    vi: độ phức tạp thời gian
+  forms:
+    en: [running time, worst-case time]
+    vi: [thời gian chạy]
+  home: F5/14-time/01-pnp-time
+  prerequisites: [turing-machine-model]
+- id: cobham-edmonds-thesis
+  term:
+    en: Cobham-Edmonds thesis
+    vi: luận đề Cobham-Edmonds
+  forms:
+    en: [Cobham's thesis]
+  home: F5/14-time/02-pnp-invariance
+  prerequisites: [time-complexity, church-turing-thesis]
+- id: bounded-halting-problem
+  term:
+    en: bounded halting problem
+    vi: bài toán dừng bị chặn
+  forms:
+    en: [bounded halting]
+    vi: [dừng bị chặn]
+  home: F5/14-time/03-pnp-feasible
+  prerequisites: [halting-problem, time-complexity]

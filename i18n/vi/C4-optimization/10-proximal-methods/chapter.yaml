@@ -1,0 +1,9 @@
+title: "Các phương pháp gần kề"
+budget: 30
+concepts: [subgradient-method, proximal-operator, moreau-envelope, soft-thresholding, nonexpansive-map, firmly-nonexpansive-map, lasso, proximal-gradient-method, fista, admm]
+figures: [c4-prox-opening, c4-prox-subgradient, c4-prox-operator, c4-prox-soft, c4-prox-firmly, c4-prox-huber, c4-prox-ista-fista, c4-prox-lasso-path, c4-prox-admm]
+sources: [shor1985, moreau1965, martinet1970, rockafellar1976, lions1979, glowinski1975, gabay1976, tibshirani1996, daubechies2004, beck2009, boyd2011, parikh2014, beck2017, nesterov2018, boyd2004]
+source: content/C4-optimization/10-proximal-methods/chapter.yaml
+source_hash: "46d574a1"
+translator: agent
+reviewed_by: ""

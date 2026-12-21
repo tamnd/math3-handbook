@@ -4378,3 +4378,85 @@
     vi: tập trung tại hai điểm
   home: D4/03-second-moment/06-smm-clique
   prerequisites: [clique, with-high-probability]
+# D4 Probabilistic Method, Chapter 4
+- id: binomial-random-graph
+  term:
+    en: binomial random graph
+    vi: đồ thị ngẫu nhiên nhị thức
+  forms:
+    en: [binomial random graphs, G(n,p), Erdős-Rényi random graph]
+    vi: [các đồ thị ngẫu nhiên nhị thức, đồ thị ngẫu nhiên Erdős-Rényi]
+  home: D4/04-random-graphs/01-gnp-opening
+  prerequisites: [simple-graph, bernoulli-distribution, finite-probability-space]
+- id: uniform-random-graph
+  term:
+    en: uniform random graph
+    vi: đồ thị ngẫu nhiên đều
+  forms:
+    en: [uniform random graphs, G(n,m)]
+    vi: [các đồ thị ngẫu nhiên đều]
+  home: D4/04-random-graphs/01-gnp-opening
+  prerequisites: [simple-graph, uniform-distribution]
+- id: monotone-graph-property
+  term:
+    en: monotone graph property
+    vi: tính chất đồ thị đơn điệu
+  forms:
+    en: [monotone graph properties, increasing graph property, increasing graph properties]
+    vi: [các tính chất đồ thị đơn điệu, tính chất đồ thị tăng]
+  home: D4/04-random-graphs/02-gnp-monotone
+  prerequisites: [simple-graph, graph-isomorphism]
+- id: threshold-function
+  term:
+    en: threshold function
+    vi: hàm ngưỡng
+  forms:
+    en: [threshold functions]
+    vi: [các hàm ngưỡng]
+  home: D4/04-random-graphs/02-gnp-monotone
+  prerequisites: [monotone-graph-property, binomial-random-graph]
+- id: sharp-threshold
+  term:
+    en: sharp threshold
+    vi: ngưỡng sắc
+  forms:
+    en: [sharp thresholds]
+    vi: [các ngưỡng sắc]
+  home: D4/04-random-graphs/04-gnp-connectivity
+  prerequisites: [threshold-function]
+- id: balanced-graph
+  term:
+    en: balanced graph
+    vi: đồ thị cân bằng
+  forms:
+    en: [balanced graphs]
+    vi: [các đồ thị cân bằng]
+  home: D4/04-random-graphs/03-gnp-subgraphs
+  prerequisites: [subgraph]
+- id: strictly-balanced-graph
+  term:
+    en: strictly balanced graph
+    vi: đồ thị cân bằng chặt
+  forms:
+    en: [strictly balanced graphs]
+    vi: [các đồ thị cân bằng chặt]
+  home: D4/04-random-graphs/03-gnp-subgraphs
+  prerequisites: [balanced-graph]
+- id: giant-component
+  term:
+    en: giant component
+    vi: thành phần khổng lồ
+  forms:
+    en: [giant components]
+    vi: [các thành phần khổng lồ]
+  home: D4/04-random-graphs/06-gnp-giant
+  prerequisites: [connected-component, binomial-random-graph, branching-process]
+- id: rado-graph
+  term:
+    en: Rado graph
+    vi: đồ thị Rado
+  forms:
+    en: [Rado graphs, countable random graph]
+    vi: [các đồ thị Rado, đồ thị ngẫu nhiên đếm được]
+  home: D4/04-random-graphs/07-gnp-beyond
+  prerequisites: [graph-isomorphism, countable-set]
