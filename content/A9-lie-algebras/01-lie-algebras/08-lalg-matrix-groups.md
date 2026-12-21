@@ -2,7 +2,7 @@
 title: Lie algebras from matrix groups
 ---
 
-This section makes the picture of Section 1.1 precise for the classical groups of matrices. The curves $e^{tX}$ through the identity have tangent vectors $X$, and these tangent vectors form the classical Lie algebras of Section 1.3.
+This section makes the picture of Section 1.1 precise. The curves $e^{tX}$ through the identity have tangent vectors $X$, and these tangent vectors form the classical Lie algebras of Section 1.3.
 
 ## Curves in matrix groups
 

@@ -2,8 +2,6 @@
 title: The classical algebras
 ---
 
-This section builds the main examples, spaces of matrices closed under $[x, y] = xy - yx$, from the trace and from bilinear forms.
-
 ## Matrices of trace zero
 
 ::: definition def:lalg-classical (The classical Lie algebras)
@@ -23,7 +21,7 @@ $$ [h, e] = 2e, \qquad [h, f] = -2f, \qquad [e, f] = h . $$ {#eq:lalg-sl2-table}
 (@fig:lalg-sl2-table). Chapter 2 builds all representations of $\mathfrak{sl}_2$ from these three rules.
 
 ::: figure fig:lalg-sl2-table {fig=a9-lalg-sl2-table width=0.7}
-The bracket table of $\mathfrak{sl}_2$ as a triangle: $h$ scales $e$ by $2$ and $f$ by $-2$, and $[e, f] = h$. The table on the right lists $[x, y]$ for $x$ in the row and $y$ in the column.
+The bracket table of $\mathfrak{sl}_2$ as a triangle: $h$ scales $e$ by $2$ and $f$ by $-2$, and $[e, f] = h$. The table on the right lists $[x, y]$ with $x$ in the row.
 :::
 
 ## Matrices that preserve a form
@@ -47,7 +45,7 @@ For $x$ with rows $(a, b)$ and $(c, d)$, $J_1 x$ has rows $(c, d)$ and $(-a, -b)
 ::: example ex:lalg-block-shapes (Block shapes)
 Write a $2n \times 2n$ matrix in blocks as $x = \begin{bmatrix} A & B \\ C & D \end{bmatrix}$ with $n \times n$ blocks. Then $J_n x = \begin{bmatrix} C & D \\ -A & -B \end{bmatrix}$. This is symmetric exactly when $B^{\mathsf T} = B$, $C^{\mathsf T} = C$ and $D = -A^{\mathsf T}$. So
 $$ \mathfrak{sp}_{2n} = \left\{ \begin{bmatrix} A & B \\ C & -A^{\mathsf T} \end{bmatrix} : B^{\mathsf T} = B, \ C^{\mathsf T} = C \right\} . $$
-The count is $n^2 + 2 \cdot n(n + 1)/2 = n(2n + 1)$ again. For the symmetric form with matrix $S = \begin{bmatrix} 0 & I_n \\ I_n & 0 \end{bmatrix}$, the same computation gives $Sx = \begin{bmatrix} C & D \\ A & B \end{bmatrix}$. This is skew-symmetric exactly when $B$ and $C$ are skew-symmetric and $D = -A^{\mathsf T}$, which gives $n^2 + n(n - 1) = 2n(2n - 1)/2$ dimensions (@fig:lalg-classical-shapes).
+The count is $n^2 + n(n + 1) = n(2n + 1)$. For the symmetric form with matrix $S = \begin{bmatrix} 0 & I_n \\ I_n & 0 \end{bmatrix}$, the same computation gives $Sx = \begin{bmatrix} C & D \\ A & B \end{bmatrix}$. This is skew-symmetric exactly when $B$ and $C$ are skew-symmetric and $D = -A^{\mathsf T}$, which gives $n^2 + n(n - 1) = 2n(2n - 1)/2$ dimensions (@fig:lalg-classical-shapes).
 :::
 
 ::: figure fig:lalg-classical-shapes {fig=a9-lalg-classical-shapes width=0.95}
@@ -58,7 +56,7 @@ If $S' = P^{\mathsf T} S P$, then $x \mapsto P^{-1} x P$ takes the algebra of $S
 
 ## Triangular matrices and the Heisenberg algebra
 
-The upper triangular $n \times n$ matrices form a Lie algebra $\mathfrak{b}_n$, and the strictly upper triangular ones form $\mathfrak{n}_n$. Every bracket in $\mathfrak{b}_n$ lies in $\mathfrak{n}_n$, since the diagonal of $xy$ is the product of the diagonals.
+The upper triangular $n \times n$ matrices form a Lie algebra $\mathfrak{b}_n$, and the strictly upper triangular ones form $\mathfrak{n}_n$. Every bracket in $\mathfrak{b}_n$ lies in $\mathfrak{n}_n$.
 
 ::: definition def:lalg-heisenberg (Heisenberg Lie algebra)
 The **Heisenberg Lie algebra** over $k$ is the Lie algebra with basis $x, y, z$ and the brackets $[x, y] = z, [x, z] = 0, [y, z] = 0$.
@@ -89,7 +87,7 @@ The map is linear, and it is a bijection since $L_1$, $L_2$, $L_3$ form a basis.
 Both sides of the last rule are bilinear and alternating, so it is enough to check it on the pairs $(\mathbf{e}_1, \mathbf{e}_2)$, $(\mathbf{e}_2, \mathbf{e}_3)$, $(\mathbf{e}_3, \mathbf{e}_1)$. Since $\hat{\mathbf{e}}_i = L_i$, Section 1.1 and @eq:lalg-cross-basis give $\widehat{\mathbf{e}_1 \times \mathbf{e}_2} = L_3 = [L_1, L_2]$, and the other two in the same way.
 :::
 
-Exercise @exr:lalg-so3-cross gives a second proof of the bracket rule. The isomorphism explains the opening figure: $e^{t\hat{\mathbf{v}}}$ turns space about the axis $\mathbf{v}$, and the bracket of two small rotations is the small rotation about the cross product of their axes.
+Exercise @exr:lalg-so3-cross gives a second proof. This explains the opening figure: the bracket of two small rotations is the small rotation about the cross product of their axes.
 
 ::: check chk:lalg-classical
 1. Write down a basis of $\mathfrak{so}_4$ and check its dimension against @prop:lalg-classical-dimensions.

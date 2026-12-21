@@ -2,15 +2,13 @@
 title: Homomorphisms
 ---
 
-This section gives the isomorphism theorems for maps that keep the bracket and compares the small classical algebras. Over $\mathbb{C}$, $\mathfrak{so}_3$ is a copy of $\mathfrak{sl}_2$, and $\mathfrak{so}_4$ is a copy of two of them.
-
 ## Homomorphisms and kernels
 
 ::: definition def:lalg-homomorphism (Homomorphism of Lie algebras)
 Let $L$ and $L'$ be Lie algebras over $k$. A **homomorphism of Lie algebras** is a linear map $\varphi : L \to L'$ with $\varphi([x, y]) = [\varphi(x), \varphi(y)]$ for all $x, y \in L$. An isomorphism of Lie algebras is a bijective homomorphism.
 :::
 
-The inverse of an isomorphism keeps brackets too. We write $L \cong L'$ when an isomorphism exists. Inclusions of subalgebras and quotient maps are homomorphisms. So is the trace $\mathfrak{gl}_n \to k$, with $k$ abelian, since $\operatorname{tr}[x, y] = 0$. By @prop:lalg-so3-cross, $\mathbf{v} \mapsto \hat{\mathbf{v}}$ is an isomorphism from $\mathbb{R}^3$ with the cross product onto $\mathfrak{so}_3$.
+We write $L \cong L'$ when an isomorphism exists. Inclusions of subalgebras and quotient maps are homomorphisms. So is the trace $\mathfrak{gl}_n \to k$, with $k$ abelian, since $\operatorname{tr}[x, y] = 0$. By @prop:lalg-so3-cross, $\mathbf{v} \mapsto \hat{\mathbf{v}}$ is an isomorphism from $\mathbb{R}^3$ with the cross product onto $\mathfrak{so}_3$.
 
 The kernel of a homomorphism is an ideal, since $\varphi(y) = 0$ gives $\varphi([x, y]) = [\varphi(x), 0] = 0$. The image is a Lie subalgebra.
 
@@ -69,7 +67,7 @@ $$ [X_i, X_j] = \tfrac14 (P_k + Q_k + Q_k + P_k) = X_k, \qquad [Y_i, Y_j] = \tfr
 For all $i$ and $j$, $[X_i, Y_j] = \tfrac14 ([P_i, P_j] - [P_i, Q_j] + [Q_i, P_j] - [Q_i, Q_j]) = 0$, since the first and last terms cancel and so do the middle two. So the spans of the $X_i$ and of the $Y_i$ are ideals with the table of the $L_i$, and $\mathfrak{so}_4$ is their direct sum. Hence $\mathfrak{so}_4 \cong \mathfrak{so}_3 \times \mathfrak{so}_3 \cong \mathfrak{sl}_2 \times \mathfrak{sl}_2$.
 :::
 
-The second half of the proof divides only by $2$, so $\mathfrak{so}_4 \cong \mathfrak{so}_3 \times \mathfrak{so}_3$ over $\mathbb{R}$ as well (@fig:lalg-so4). Exercise @exr:lalg-so4 gives a second proof by letting $\mathfrak{sl}_2 \times \mathfrak{sl}_2$ act on the $2 \times 2$ matrices.
+The second half of the proof holds over $\mathbb{R}$, so $\mathfrak{so}_4 \cong \mathfrak{so}_3 \times \mathfrak{so}_3$ there too (@fig:lalg-so4). Exercise @exr:lalg-so4 gives a second proof by letting $\mathfrak{sl}_2 \times \mathfrak{sl}_2$ act on the $2 \times 2$ matrices.
 
 ::: figure fig:lalg-so4 {fig=a9-lalg-so4 width=0.95}
 The six basis matrices of $\mathfrak{so}_4$: $P_1$, $P_2$, $P_3$ on top and $Q_1$, $Q_2$, $Q_3$ below. The triples $X_i = \frac12(P_i + Q_i)$ and $Y_i = \frac12(P_i - Q_i)$ each have the table of $\mathfrak{so}_3$, and they commute with each other.

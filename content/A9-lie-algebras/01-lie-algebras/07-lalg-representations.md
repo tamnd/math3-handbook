@@ -2,7 +2,7 @@
 title: Representations and modules
 ---
 
-A Lie algebra acts on vector spaces by linear maps, with its bracket turned into the commutator $xy - yx$ of operators. This section defines these actions and builds new ones from old.
+A Lie algebra acts on vector spaces by linear maps, with its bracket turned into the commutator $xy - yx$ of operators.
 
 ## Representations
 

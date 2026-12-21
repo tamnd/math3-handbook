@@ -16,11 +16,11 @@ For the [[matrix-lie-group|matrix Lie groups]] of G4, @prop:lgp-commutator shows
 
 A smooth homomorphism of Lie groups has a derivative at the identity, and @thm:lgp-homomorphism shows that this derivative is a homomorphism of Lie algebras. In the other direction, @prop:lgp-subalgebra builds from each Lie subalgebra of the Lie algebra of $G$ a connected subgroup of $G$ with that Lie algebra. So the subalgebras of Section 1.4 match the connected subgroups.
 
-The match is not perfect, since different groups can have the same Lie algebra. G4 builds a homomorphism from $SU(2)$, the unit quaternions, onto $SO(3)$ with kernel $\{\pm 1\}$ (@thm:lgp-su2-so3). Its derivative is an isomorphism of Lie algebras, and exercise @exr:lalg-su2 finds it by matrices. The two groups differ in their centers and in their fundamental groups. The exercise finds the first difference by matrices, and neither difference shows in the Lie algebras.
+The match is not perfect, since different groups can have the same Lie algebra. G4 builds a homomorphism from $SU(2)$, the unit quaternions, onto $SO(3)$ with kernel $\{\pm 1\}$ (@thm:lgp-su2-so3). Its derivative is an isomorphism of Lie algebras, and exercise @exr:lalg-su2 finds it by matrices. The two groups differ in their centers and their fundamental groups, but not in their Lie algebras.
 
 ## Lie's third theorem {#sec:lalg-link-g4-third link=G4}
 
-The last question is whether every Lie algebra comes from a group. Lie's third theorem says yes. We state it without proof.
+Lie's third theorem says that every Lie algebra comes from a group. We state it without proof.
 
 Every real Lie algebra $L$ of finite dimension is the Lie algebra of a connected Lie group $G$ with trivial fundamental group. Such a $G$ is unique up to isomorphism [@hall2015, Section 5.10].
 

@@ -2,7 +2,7 @@
 title: Subalgebras and ideals
 ---
 
-A Lie algebra has subalgebras, ideals and quotients, as a ring does. This section defines them, with the center and the derived algebra, and finds the first simple Lie algebra.
+A Lie algebra has subalgebras, ideals and quotients, as a ring does.
 
 ## Subalgebras, ideals and quotients
 

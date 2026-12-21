@@ -2,8 +2,6 @@
 title: The definition
 ---
 
-This section makes the two rules of Section 1.1 the axioms, describes a Lie algebra by the brackets of a basis, and finds all Lie algebras of dimension $2$.
-
 ## Lie algebras
 
 In this volume $k$ is a field. From Chapter 4 on it is $\mathbb{C}$, unless a section says otherwise.
@@ -58,7 +56,7 @@ Input: linearly independent $n \times n$ matrices $B_1, \dots, B_m$ with rationa
 4. Record the solution as $c_{ij}^{1}, \dots, c_{ij}^{m}$.
 :::
 
-For $E_{12}$ and $E_{21}$ alone the program stops at step 3, since $[E_{12}, E_{21}] = E_{11} - E_{22}$ is not in their span.
+For $E_{12}$ and $E_{21}$ alone it stops at step 3, since $E_{11} - E_{22}$ is not in their span.
 
 ::: algorithm alg:lalg-jacobi (The Jacobi identity on all triples of basis vectors)
 Input: structure constants $c_{ij}^{k}$ for $1 \le i, j, k \le n$. Output: the number of ordered triples of basis vectors tested, and the number on which the Jacobi identity fails.
@@ -104,7 +102,7 @@ Let $A$ be an associative algebra over $k$. Then $A$ with the bracket $[a, b] = 
 The bracket is bilinear, and $[a, a] = 0$. The Jacobi identity is the expansion of Section 1.1, which uses only bilinearity and associativity. Last, $[a, b] = 0$ means $ab = ba$.
 :::
 
-The main cases are $M_n(k)$ and $\operatorname{End}(V)$. The Weyl algebra $A_1(k)$ of @def:lmod-weyl-algebra gives one of infinite dimension, with $[\partial, X] = 1$ by @eq:lmod-weyl. A subspace closed under $ab - ba$ is a Lie algebra too, even when it is not closed under $ab$, as the matrices of trace $0$ show.
+The Weyl algebra $A_1(k)$ of @def:lmod-weyl-algebra gives one of infinite dimension, with $[\partial, X] = 1$ by @eq:lmod-weyl. A subspace closed under $ab - ba$ is a Lie algebra too, even when it is not closed under $ab$, as the matrices of trace $0$ show.
 
 ## Dimension two
 
@@ -119,7 +117,7 @@ Suppose $\beta \ne 0$. Put $x = \beta^{-1} u$ and $y = \alpha u + \beta v = [u, 
 
 Suppose $\beta = 0$ and $\alpha \ne 0$. Put $x = -\alpha^{-1} v$ and $y = u$. These form a basis, and $[x, y] = -\alpha^{-1}[v, u] = \alpha^{-1}[u, v] = \alpha^{-1} \alpha u = y$.
 
-If $L$ and $L'$ have bases with $[x, y] = y$ and $[x', y'] = y'$, the linear map with $x \mapsto x'$ and $y \mapsto y'$ keeps all brackets. A linear bijection that keeps brackets takes zero brackets to zero brackets, so it cannot take the abelian algebra to the other.
+If $[x, y] = y$ and $[x', y'] = y'$, the linear map with $x \mapsto x'$ and $y \mapsto y'$ keeps brackets. A linear bijection that keeps brackets keeps zero brackets, so the abelian algebra is not isomorphic to the other.
 :::
 
 The algebra with $[x, y] = y$ exists over every field, by @prop:lalg-jacobi-basis, and sits inside the matrices as $x = E_{11}$, $y = E_{12}$. The map $z \mapsto [x, z]$ is the projection onto the line $ky$ along the line $kx$ (@fig:lalg-dim-two).

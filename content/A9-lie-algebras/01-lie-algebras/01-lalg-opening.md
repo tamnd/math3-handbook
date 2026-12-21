@@ -2,14 +2,14 @@
 title: Products that are not associative
 ---
 
-The product of this volume is not associative. This section meets it in the cross product of A1 and in the products $XY - YX$ of square matrices.
+The product of this volume is not associative. This section meets it in the cross product and in $XY - YX$.
 
 ## The cross product
 
 The cross product of @def:cross-product takes two vectors of $\mathbb{R}^3$ to a third. By @prop:cross-rules it is bilinear and anticommutative: $\mathbf{v} \times \mathbf{u} = -(\mathbf{u} \times \mathbf{v})$, and in particular $\mathbf{u} \times \mathbf{u} = \mathbf{0}$. On the standard basis it gives
 $$ \mathbf{e}_1 \times \mathbf{e}_2 = \mathbf{e}_3, \qquad \mathbf{e}_2 \times \mathbf{e}_3 = \mathbf{e}_1, \qquad \mathbf{e}_3 \times \mathbf{e}_1 = \mathbf{e}_2 . $$ {#eq:lalg-cross-basis}
 
-It is not associative: $\mathbf{e}_1 \times (\mathbf{e}_1 \times \mathbf{e}_2) = -\mathbf{e}_2$, but $(\mathbf{e}_1 \times \mathbf{e}_1) \times \mathbf{e}_2 = \mathbf{0}$.
+But $\mathbf{e}_1 \times (\mathbf{e}_1 \times \mathbf{e}_2) = -\mathbf{e}_2$, but $(\mathbf{e}_1 \times \mathbf{e}_1) \times \mathbf{e}_2 = \mathbf{0}$.
 
 A weaker rule holds. A1 proves $\mathbf{u} \times (\mathbf{v} \times \mathbf{w}) = (\mathbf{u} \cdot \mathbf{w})\mathbf{v} - (\mathbf{u} \cdot \mathbf{v})\mathbf{w}$ in @exr:double-cross. Write it three times, with the letters moved in a cycle, and add. The six terms on the right cancel in pairs, since the dot product is symmetric. So
 $$ \mathbf{u} \times (\mathbf{v} \times \mathbf{w}) + \mathbf{v} \times (\mathbf{w} \times \mathbf{u}) + \mathbf{w} \times (\mathbf{u} \times \mathbf{v}) = \mathbf{0} . $$ {#eq:lalg-cross-jacobi}
@@ -20,7 +20,7 @@ This is the Jacobi identity.
 
 For $n \times n$ matrices $X$ and $Y$ over a field, put $[X, Y] = XY - YX$. This product is bilinear, with $[X, X] = 0$ and $[Y, X] = -[X, Y]$. The Jacobi identity also holds. Expand $[X, [Y, Z]] = XYZ - XZY - YZX + ZYX$ and its two cyclic shifts: each of the six words in $X$, $Y$, $Z$ appears once with each sign, so the sum is $0$. The product is not associative either. Take
 $$ e = \begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix}, \qquad h = \begin{bmatrix} 1 & 0 \\ 0 & -1 \end{bmatrix}, \qquad f = \begin{bmatrix} 0 & 0 \\ 1 & 0 \end{bmatrix} . $$ {#eq:lalg-efh}
-Then $[e, f] = h$ and $[e, h] = -2e$. So $[e, [e, f]] = -2e$, while $[[e, e], f] = 0$. The matrices $e$, $h$, $f$ span the matrices of trace $0$, and they come back in Section 1.3.
+Then $[e, f] = h$ and $[e, h] = -2e$. So $[e, [e, f]] = -2e$, while $[[e, e], f] = 0$. The matrices $e$, $h$, $f$ span the matrices of trace $0$.
 
 ## Small rotations
 
@@ -34,7 +34,7 @@ The product $e^{tY} e^{tX}$ has the same terms with $YX$ in the place of $XY$. S
 
 ## The question of this volume
 
-Three products have shown the same two rules, bilinearity with $[x, x] = 0$ and the Jacobi identity. Section 1.2 takes them as axioms. Which spaces of matrices are closed under the bracket? Which of them cannot be cut into smaller ones, and how do the others break up? Chapter 9 answers over $\mathbb{C}$. It lists the simple Lie algebras of finite dimension, and the classical algebras fill four of its infinite families.
+Three products have shown the same two rules. Section 1.2 takes them as axioms. Which spaces of matrices are closed under the bracket? Which of them cannot be cut into smaller ones, and how do the others break up? Chapter 9 answers over $\mathbb{C}$. It lists the simple Lie algebras of finite dimension, and the classical algebras fill four of its infinite families.
 
 ::: check chk:lalg-opening
 1. Compute $\mathbf{e}_2 \times (\mathbf{e}_2 \times \mathbf{e}_3)$ and $(\mathbf{e}_2 \times \mathbf{e}_2) \times \mathbf{e}_3$.

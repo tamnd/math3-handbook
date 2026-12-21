@@ -2,7 +2,7 @@
 title: Derivations
 ---
 
-Section 1.2 found the product rule $(fg)' = f'g + fg'$ for the map $z \mapsto [x, z]$. This section studies all linear maps with this rule. They form a Lie algebra, and a linear system finds them.
+Section 1.2 found the product rule $(fg)' = f'g + fg'$ for the map $z \mapsto [x, z]$. This section studies all linear maps with this rule.
 
 ## Derivations and inner derivations
 
