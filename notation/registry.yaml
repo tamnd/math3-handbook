@@ -1597,6 +1597,8 @@ symbols:
     local:
       - meaning: the power function of a test, the chance that the test rejects at the parameter value theta, as beta(theta)
         scope: P2/06-hypothesis-tests
+      - scope: D4/04-random-graphs
+        meaning: the fraction of the vertices in the giant component of G(n, c/n), the root in (0, 1) of 1 - beta = exp(-c beta), as beta(c)
   - latex: '\operatorname{odd}(.)'
     meaning: the number of components of H with an odd number of vertices
     concept: perfect-matching
@@ -2278,6 +2280,8 @@ symbols:
         scope: N7/01-banach-spaces
       - meaning: the hyperbolic distance of two points of the hyperboloid model, with cosh d(x, y) = -<x, y>
         scope: G2/10-hyperboloid
+      - scope: D4/04-random-graphs
+        meaning: the density e_H / v_H of a graph H, as d(H)
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -4382,6 +4386,8 @@ symbols:
     local:
       - meaning: the least number of edges of a k-uniform hypergraph without property B
         scope: D4/01-first-moment
+      - scope: D4/04-random-graphs
+        meaning: the maximum density of a subgraph of a graph H, the largest e_K / v_K over its subgraphs K, as m(H)
   - latex: 'r(\pi, \delta)'
     meaning: the Bayes risk of the estimator delta under the prior pi
     concept: bayes-risk
@@ -4710,6 +4716,8 @@ symbols:
         meaning: the Weil pairing e_n on E[n], with values in the n-th roots of 1
       - scope: A8
         meaning: the central idempotent of the group algebra for an irreducible character chi, as e_\chi
+      - scope: D4/04-random-graphs
+        meaning: the number of edges of a graph H, as e_H
   - latex: '\operatorname{Res}(.)'
     meaning: the resultant of two polynomials f and g, as Res(f, g)
     concept: resultant
@@ -5221,6 +5229,9 @@ symbols:
     meaning: the graph of a matrix with a symmetric pattern, with an edge for each nonzero off the diagonal
     concept: matrix-graph
     volume: C3
+    local:
+      - scope: D4/04-random-graphs
+        meaning: the binomial random graph G(n, p) on [n], each pair an edge with probability p independently; with an integer m in place of p, the uniform random graph G(n, m)
   - latex: '\operatorname{parent}(.)'
     meaning: the parent of a column in the elimination tree, the first nonzero below its diagonal in L
     concept: elimination-tree
@@ -5840,6 +5851,8 @@ symbols:
       - scope: G5/04-covering-spaces
         meaning: the covering space that belongs to a subgroup H of the fundamental group
       - scope: D4/03-second-moment
+        meaning: the number of copies of a graph H in G(n, p)
+      - scope: D4/04-random-graphs
         meaning: the number of copies of a graph H in G(n, p)
   # G4 Manifolds, Chapter 9
   - latex: '\widetilde{M}'
@@ -7154,4 +7167,12 @@ symbols:
   - latex: 'k_0'
     meaning: the largest k with f(k) at least 1, where f(k) is the mean number of cliques of size k in G(n, 1/2)
     concept: two-point-concentration
+    volume: D4
+  # D4 Probabilistic Method, Chapter 4
+  - latex: '\mathbb{P}_p(.)'
+    meaning: the probability that G(n, p) has the property Q, as P_p(Q)
+    concept: monotone-graph-property
+    volume: D4
+  - latex: 'v_{.}'
+    meaning: the number of vertices of a graph H, as v_H
     volume: D4

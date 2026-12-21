@@ -1,0 +1,12 @@
+key: komlosszemeredi1983
+type: article
+authors: [János Komlós, Endre Szemerédi]
+title: Limit distribution for the existence of hamiltonian cycles in a random graph
+journal: Discrete Mathematics
+volume: 43
+number: 1
+year: 1983
+pages: 55-63
+doi: 10.1016/0012-365X(83)90021-3
+open: false
+note: Proves that at p = (ln n + ln ln n + c)/n the probability of a Hamilton cycle in G(n, p) tends to exp(-exp(-c)).

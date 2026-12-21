@@ -1,0 +1,10 @@
+key: friezekaronski2015
+type: book
+authors: [Alan Frieze, Michał Karoński]
+title: Introduction to Random Graphs
+publisher: Cambridge University Press
+year: 2015
+isbn: 978-1-107-11850-8
+doi: 10.1017/CBO9781316339831
+open: false
+note: A textbook on random graphs, from the evolution of G(n, p) and its thresholds to matchings, Hamilton cycles and the chromatic number.
