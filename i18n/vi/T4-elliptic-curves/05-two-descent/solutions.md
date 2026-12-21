@@ -86,7 +86,7 @@ Các ứng viên cho $\alpha$ là $\pm 1$, $\pm 3$, và tất cả đều đư�
 :::
 
 ::: solution exr:tdsc-x3-5x
-Với $d < 0$, cả hai số hạng của $dM^4 + (5/d)e^4$ đều âm, nên $\alpha$ có ảnh $\{1, 5\}$, với $5 = \alpha(T)$. Trên $y^2 = x^3 - 20x$, $\bar{\alpha}(\bar{T}) = -20 \equiv -5$, và $(-4, 4)$ là một điểm, vì $-64 + 80 = 16$, với $\bar{\alpha} = -4 \equiv -1$. Vậy ảnh của $\bar{\alpha}$ chứa $\{1, -1, 5, -5\}$, và lớp ghép còn lại chứa 2. Với $d = 2$, phương trình bậc bốn là $N^2 = 2M^4 - 10e^4$. Nếu 5 không chia hết $M$ thì $N^2 \equiv 2M^4 \equiv 2 \pmod 5$, nhưng các bình phương modulo 5 là 0, 1 và 4. Nếu 5 chia hết $M$ thì nó chia hết $N$, rồi 25 chia hết $10e^4$, và 5 chia hết $e$. Vậy $2^r = 2 \cdot 4/4 = 2$ và $r = 1$. Điểm $(1/4, 9/8)$ không nguyên, nên nó có cấp vô hạn theo @thm:tors-nagell-lutz.
+Với $d < 0$, cả hai số hạng của $dM^4 + (5/d)e^4$ đều âm, nên $\alpha$ có ảnh $\{1, 5\}$, với $5 = \alpha(T)$. Trên $y^2 = x^3 - 20x$, $\bar{\alpha}(\bar{T}) = -20 \equiv -5$, và $(-4, 4)$ là một điểm, vì $-64 + 80 = 16$, với $\bar{\alpha} = -4 \equiv -1$. Vậy ảnh của $\bar{\alpha}$ chứa $\{1, -1, 5, -5\}$, và lớp kề còn lại chứa 2. Với $d = 2$, phương trình bậc bốn là $N^2 = 2M^4 - 10e^4$. Nếu 5 không chia hết $M$ thì $N^2 \equiv 2M^4 \equiv 2 \pmod 5$, nhưng các bình phương modulo 5 là 0, 1 và 4. Nếu 5 chia hết $M$ thì nó chia hết $N$, rồi 25 chia hết $10e^4$, và 5 chia hết $e$. Vậy $2^r = 2 \cdot 4/4 = 2$ và $r = 1$. Điểm $(1/4, 9/8)$ không nguyên, nên nó có cấp vô hạn theo @thm:tors-nagell-lutz.
 :::
 
 ::: solution exr:tdsc-n7
