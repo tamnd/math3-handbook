@@ -2061,6 +2061,8 @@ symbols:
         meaning: the Turán graph T_r(n), the complete r-partite graph on n vertices with parts of almost equal sizes
       - scope: T4/09-isogenies
         meaning: the Tate module T_l(E) of an elliptic curve E at a prime l, the inverse limit of the groups E[l^k]
+      - scope: N8
+        meaning: the de la Vallee Poussin kernel T_N(t) = 2F_{2N+1}(t) - F_N(t)
   - latex: 'S_{.}(.)'
     meaning: Simpson's rule with n panels for the integral of f, n even, as S_n(f)
     concept: simpson-rule
@@ -2534,6 +2536,8 @@ symbols:
         meaning: the n-th homology H_n(C) of a chain complex, the singular homology H_n(X) of a space, the relative homology H_n(X, A) of a pair, and the homology H_n(X; G) with coefficients in G
       - scope: T4/10-complex-multiplication
         meaning: the Hilbert class polynomial of D
+      - scope: N8
+        meaning: the heat kernel on the circle H_t(theta), the sum over n of e^{-n^2 t} e^{in theta}
   - latex: '\partial^{.}'
     meaning: the partial derivative of the multi-index alpha
     concept: multi-index

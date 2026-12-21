@@ -34,7 +34,7 @@ The last term tends to $0$, and $\varepsilon$ was arbitrary.
 
 (2) implies (1). Fix $0 \le a < b \le 1$ and $\varepsilon > 0$. The case $a = 0$, $b = 1$ is trivial, so let $b - a < 1$. Let $E$ be the set of points $x$ with $x - \lfloor x \rfloor \in [a, b)$, and $\chi$ its indicator function. Let $d_+(x)$ be the distance from $x$ to $E$, and $d_-(x)$ the distance from $x$ to the complement of the interior of $E$. Put
 $$ g_+ = \max\Big(0, 1 - \frac{d_+}{\varepsilon}\Big) , \qquad g_- = \min\Big(1, \frac{d_-}{\varepsilon}\Big) . $$
-Distance functions are continuous, and these have period $1$. Then $g_- \le \chi \le g_+$, $g_+ = 0$ at distance at least $\varepsilon$ from $E$, and $g_- = 1$ on $[a + \varepsilon, b - \varepsilon]$. So $I(g_+) \le b - a + 2\varepsilon$ and $I(g_-) \ge b - a - 2\varepsilon$. By monotonicity, $\operatorname{av}_N(g_-) \le \frac1N \# \{ n \le N : x_n \in E \} \le \operatorname{av}_N(g_+)$. Letting $N \to \infty$ and using (2) for $g_\pm$, every limit point of the middle term lies in $[b - a - 2\varepsilon, b - a + 2\varepsilon]$.
+Distance functions are continuous, and these have period $1$. Then $g_- \le \chi \le g_+$, $g_+ = 0$ at distance at least $\varepsilon$ from $E$, and $g_- = 1$ on $[a + \varepsilon, b - \varepsilon]$. So $I(g_+) \le b - a + 2\varepsilon$ and $I(g_-) \ge b - a - 2\varepsilon$. By monotonicity, $\operatorname{av}_N(g_-) \le \frac1N \# \{ n \le N : x_n \in E \} \le \operatorname{av}_N(g_+)$. Letting $N \to \infty$ and using (2) for $g_\pm$, every limit point of the middle term lies in $[b - a - 2\varepsilon, b - a + 2\varepsilon]$. Since $\varepsilon$ is arbitrary, the proportion tends to $b - a$.
 :::
 
 The equivalence of (1) and (3) is **Weyl's criterion** [@weyl1916]. It replaces infinitely many intervals by countably many sums, and each sum can be estimated by algebra.
@@ -46,12 +46,12 @@ The sequence $x_n = n\alpha$ is uniformly distributed modulo $1$ exactly when $\
 :::
 
 ::: proof
-Let $\alpha$ be irrational and $k \ne 0$. Then $k\alpha$ is not an integer, so $q = e^{2\pi i k \alpha} \ne 1$. The geometric sum gives
-$$ \Big| \frac1N \sum_{n=1}^{N} e^{2\pi i k n \alpha} \Big| = \frac{1}{N} \Big| q \, \frac{q^N - 1}{q - 1} \Big| \le \frac{2}{N |q - 1|} = \frac{1}{N |\sin \pi k \alpha|} , $$ {#eq:fwrk-geometric}
+Let $\alpha$ be irrational and $k \ne 0$. Then $k\alpha$ is not an integer, so $r = e^{2\pi i k \alpha} \ne 1$. The geometric sum gives
+$$ \Big| \frac1N \sum_{n=1}^{N} e^{2\pi i k n \alpha} \Big| = \frac{1}{N} \Big| r \, \frac{r^N - 1}{r - 1} \Big| \le \frac{2}{N |r - 1|} = \frac{1}{N |\sin \pi k \alpha|} , $$ {#eq:fwrk-geometric}
 which tends to $0$. By @thm:fwrk-weyl-criterion the sequence is uniformly distributed. Let $\alpha = p/q$ with integers $p$ and $q \ge 1$. Then every fractional part $n\alpha - \lfloor n\alpha \rfloor$ is one of $0, \frac1q, \dots, \frac{q-1}{q}$. The interval $[\frac{1}{2q}, \frac1q)$ of length $\frac{1}{2q}$ contains none of them.
 :::
 
-The theorem was proved independently by Bohl, Sierpiński and Weyl in 1909 and 1910 [@bohl1909; @sierpinski1910]. For $\alpha = \sqrt2$, $N = 1000$ and $k = 1$, the average in (3) has the absolute value $0.00064$, and the bound @eq:fwrk-geometric is $0.00104$. The bound grows when $k\sqrt2$ is close to an integer: for $k = 12$, $12\sqrt2 = 16.97$, the average is $0.01062$ and the bound $0.01083$. Of the first $10^6$ fractional parts, exactly $500002$ lie in $[0, \frac12)$.
+For $\alpha = \sqrt2$, $N = 1000$ and $k = 1$, the average in (3) has the absolute value $0.00064$, and the bound @eq:fwrk-geometric is $0.00104$. The bound grows when $k\sqrt2$ is close to an integer: for $k = 12$, $12\sqrt2 = 16.97$, the average is $0.01062$ and the bound $0.01083$. Of the first $10^6$ fractional parts, exactly $500002$ lie in $[0, \frac12)$.
 
 Weyl proved much more in 1916. The following result is stated without proof.
 
@@ -67,8 +67,6 @@ For $p(x) = \alpha x^2$ the averages in (3) are no longer geometric sums. The mo
 3. for $n = 1, \dots, N$: $x \leftarrow n\alpha - \lfloor n\alpha \rfloor$; if $a \le x < b$ then $c \leftarrow c + 1$; for each $k$, $S_k \leftarrow S_k + e^{2\pi i k x}$
 4. return $c$ and $|S_k|/N$ for $1 \le k \le K$
 :::
-
-Floating point puts $n\sqrt2$ for $n \le 10^6$ off by about $10^{-10}$, so the test of the package checks the count $500002$ exactly. The number $n\sqrt2$ has fractional part below $\frac12$ exactly when $\lfloor 2n\sqrt2 \rfloor$ is even, and $\lfloor 2n\sqrt2 \rfloor$ is the integer square root of $8n^2$.
 
 ```go file=examples/N8/heat/heat.go region=equidistribution
 count := 0
@@ -97,7 +95,7 @@ For each digit $d \in \{1, \dots, 9\}$, the proportion of $n \le N$ for which $2
 The number $2^n$ begins with $d$ exactly when $d \cdot 10^m \le 2^n < (d + 1) 10^m$ for some integer $m \ge 0$. Taking logarithms, this says $\log_{10} d \le n \log_{10} 2 - m < \log_{10}(d + 1)$. Both ends lie in $[0, 1]$, so $n \log_{10} 2 - m \in [0, 1)$, which forces $m = \lfloor n \log_{10} 2 \rfloor$. So the condition is that the fractional part of $n \log_{10} 2$ lies in $[\log_{10} d, \log_{10}(d + 1))$. The number $\log_{10} 2$ is irrational. Indeed, $\log_{10} 2 = p/q$ with integers $p, q \ge 1$ would give $2^q = 10^p$, but $5$ divides $10^p$ and not $2^q$. By @thm:fwrk-equidistribution the proportion tends to $\log_{10}(d + 1) - \log_{10} d$.
 :::
 
-For $d = 1$ the limit is $\log_{10} 2 = 0.30103$, and for $d = 9$ it is $0.04576$. Benford found these proportions in twenty tables of data, from river areas to street addresses [@benford1938]. The law bears his name, and N10 returns to it. @fig:fwrk-digits shows the mechanism. The fractional parts of $n \log_{10} 2$ spread evenly over $[0, 1)$, and the digit $d$ owns an interval of length $\log_{10}(1 + \frac1d)$.
+For $d = 1$ the limit is $\log_{10} 2 = 0.30103$, and for $d = 9$ it is $0.04576$. Benford found these proportions in twenty tables of data, from river areas to street addresses [@benford1938]. N10 calls this Benford's law and proves the same result. @fig:fwrk-digits shows the mechanism. The fractional parts of $n \log_{10} 2$ spread evenly over $[0, 1)$, and the digit $d$ owns an interval of length $\log_{10}(1 + \frac1d)$.
 
 ::: figure fig:fwrk-digits {fig=n8-fwrk-digits panels=2 width=1.0}
 (a)~The fractional parts of $n \log_{10} 2$ for $n = 1, \dots, 60$ on $[0, 1)$, cut at the points $\log_{10} d$ into the intervals of the digits $1$ to $9$. (b)~The proportion of $n \le N$ for which $2^n$ begins with $1$, for $10 \le N \le 1000$ on a logarithmic scale, against the limit $0.30103$. It is $0.3$ at $N = 10$ and $N = 100$, and $0.301$ at $N = 1000$.

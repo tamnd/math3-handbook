@@ -31,7 +31,6 @@ title: Solutions
 ::: answer chk:fwrk-heat
 1. Here $\hat f(0) = 2$ and $\hat f(\pm 1) = \pm \frac{1}{2i}$, so $u = 2 + e^{-t} \sin\theta$. It tends to the mean $2$.
 2. At an interior maximum of $u$ itself we only learn $u_t \ge 0$ and $u_{\theta\theta} \le 0$. This agrees with $u_t = u_{\theta\theta}$ when both vanish, so there is no contradiction. The term $-\varepsilon t$ makes $v_t - v_{\theta\theta} = -\varepsilon$ strictly negative.
-3. The coefficient of $n = 0$ in @eq:fwrk-heat-series is $e^{0} \hat f(0) = \hat f(0)$ for every $t$. The total heat on the ring is conserved: heat moves around but does not leave the ring.
 :::
 
 ::: answer chk:fwrk-heat-kernel
@@ -69,7 +68,7 @@ As in the proof of @cor:fwrk-benford, $2^n$ begins with $7$ exactly when the fra
 ::: solution exr:fwrk-deltoid
 1. $c_1 = 2$ and $c_{-2} = 1$, so $A = \pi (1 \cdot 4 + (-2) \cdot 1) = 2\pi$.
 2. $z' = 2i (e^{i\theta} - e^{-2i\theta}) = 2i e^{-i\theta/2} (e^{3i\theta/2} - e^{-3i\theta/2}) = -4 e^{-i\theta/2} \sin \frac{3\theta}{2}$, so $|z'| = 4 |\sin \frac{3\theta}{2}|$. The function $|\sin \frac{3\theta}{2}|$ has period $\frac{2\pi}{3}$, and its integral over a period is $\frac23 \int_0^\pi \sin u \, du = \frac43$. So $L = 4 \cdot 3 \cdot \frac43 = 16$.
-3. $4\pi A/L^2 = 8\pi^2/256 = \frac{\pi^2}{32} = 0.30843$. The proof needs the nonzero velocity to make the arc length parametrization $\gamma$ of class $C^1$. At a cusp the unit tangent reverses, so here $\gamma$ is only continuous and piecewise $C^1$. That suffices: @prop:fser-derivative needs only this, so @prop:fwrk-area and @eq:fwrk-deficit still hold.
+3. $4\pi A/L^2 = 8\pi^2/256 = \frac{\pi^2}{32} = 0.30843$. The proof needs the nonzero velocity to make the arc length parametrization $\gamma$ of class $C^1$. At a cusp the unit tangent reverses, so here $\gamma$ is only continuous and piecewise $C^1$. That suffices. The proofs of @prop:fwrk-area and @eq:fwrk-deficit hold for continuous piecewise $C^1$ $z$, with Green's theorem of N2 (@thm:green-general) for the area.
 :::
 
 ::: solution exr:fwrk-wirtinger-neumann
@@ -78,7 +77,7 @@ Put $F(x) = f(|x|)$ on $[-\pi, \pi]$ and extend with period $2\pi$. The two halv
 
 ::: solution exr:fwrk-squares
 1. Let $x_n = n^2 \alpha$ and $h \ge 1$. Then $x_{n+h} - x_n = 2h\alpha \, n + h^2 \alpha$. The number $2h\alpha$ is irrational, so $2h\alpha \, n$ is uniformly distributed modulo $1$ by @thm:fwrk-equidistribution. By part 2 of @chk:fwrk-weyl, so is its shift by $h^2 \alpha$. Van der Corput's theorem gives the claim.
-2. Let $P(d)$ say: for every real polynomial $p$ of degree $d$ with an irrational leading coefficient, $p(n)$ is uniformly distributed modulo $1$. Base case $d = 1$: $p(n) = \alpha n + \beta$, which is part 1 of the argument above with @thm:fwrk-equidistribution and the shift. Step: assume $P(d)$, and let $p$ have degree $d + 1$ and the leading coefficient $\alpha$. For $h \ge 1$, $p(n + h) - p(n)$ is a polynomial in $n$ of degree $d$ with the leading coefficient $(d + 1) h \alpha$, which is irrational. By $P(d)$ these differences are uniformly distributed, and van der Corput's theorem gives $P(d + 1)$.
+2. Let $P(d)$ say: for every real polynomial $p$ of degree $d$ with an irrational leading coefficient, $p(n)$ is uniformly distributed modulo $1$. Base case $d = 1$: $p(n) = \alpha n + \beta$, which is uniformly distributed by @thm:fwrk-equidistribution and part 2 of @chk:fwrk-weyl, as in part 1. Step: assume $P(d)$, and let $p$ have degree $d + 1$ and the leading coefficient $\alpha$. For $h \ge 1$, $p(n + h) - p(n)$ is a polynomial in $n$ of degree $d$ with the leading coefficient $(d + 1) h \alpha$, which is irrational. By $P(d)$ these differences are uniformly distributed, and van der Corput's theorem gives $P(d + 1)$.
 :::
 
 ::: solution exr:fwrk-log
@@ -119,13 +118,13 @@ So the coefficients of $z$ are summable, and $z$ is the sum of its series by @th
 ::: solution exr:fwrk-backward
 1. The coefficients $a_n(t)$ of $u(\cdot, t)$ must satisfy $a_n' = n^2 a_n$, since $-u_{\theta\theta}$ has the coefficients $n^2 a_n$. With $a_n(0) = \hat f(n)$ this gives $a_n(t) = e^{n^2 t} \hat f(n)$.
 2. $|f_N| \le \frac1N$, so $f_N \to 0$ uniformly. The backward solution is $\frac1N e^{N^2 t} \cos N\theta$, with the largest value $\frac1N e^{N^2}$ at $t = 1$. Small changes of the data cause huge changes of the solution.
-3. Let $g = u(\cdot, T)$. By part 1, $\hat g(n) = e^{n^2 T} \hat f(n)$, and $|\hat g(n)| \le \lVert g \rVert_2$ by Bessel's inequality. So $|\hat f(n)| \le \lVert g \rVert_2 e^{-n^2 T}$. Then $\sum |n|^k |\hat f(n)| < \infty$ for every $k$, and by @thm:uniform-limit-derivative the series of $f$ can be differentiated term by term any number of times. For $|\theta|$ the coefficients $-\frac{2}{\pi n^2}$ for odd $n$ are not $O(e^{-n^2 T})$, and indeed $|\theta|$ has no derivative at $0$.
+3. Let $g = u(\cdot, T)$. By part 1, $\hat g(n) = e^{n^2 T} \hat f(n)$, and $|\hat g(n)| \le \lVert g \rVert_2$ by Bessel's inequality. So $|\hat f(n)| \le \lVert g \rVert_2 e^{-n^2 T}$. Then $\sum |n|^k |\hat f(n)| < \infty$ for every $k$. So $f$, a continuous initial temperature, is the sum of its series by @thm:fser-absolute-convergence, and by @thm:uniform-limit-derivative the series can be differentiated term by term any number of times. For $|\theta|$ the coefficients $-\frac{2}{\pi n^2}$ for odd $n$ are not $O(e^{-n^2 T})$, and indeed $|\theta|$ has no derivative at $0$.
 :::
 
 ::: solution exr:fwrk-weyl-differencing
 1. Expand $\big| \sum_n u_n \big|^2 = \sum_{n, m} u_n \overline{u_m}$. The terms with $n = m$ give $\sum |u_n|^2 \le N$. The terms with $n - m = h \ne 0$ give $\sum_{h=1}^{N-1} 2 \operatorname{Re} \sum_{m=1}^{N-h} u_{m+h} \overline{u_m}$, and each real part is at most the absolute value.
 2. $u_{n+h} \overline{u_n} = e^{2\pi i k ((n + h)^2 - n^2) \alpha} = e^{2\pi i k h^2 \alpha} r^n$ with $r = e^{4\pi i k h \alpha}$. The inner sum has at most $N$ terms of absolute value $1$. Since $r \ne 1$ it is at most $\frac{2}{|1 - r|} = \frac{1}{|\sin 2\pi k h \alpha|}$.
-3. Let $c = \frac1\pi \arcsin \delta$. Then $|\sin 2\pi k h \alpha| < \delta$ exactly when the fractional part of $2kh\alpha$ lies in $[0, c) \cup (1 - c, 1)$, up to the endpoints. By @thm:fwrk-equidistribution for the irrational $2k\alpha$, the proportion of such $h \le N$ tends to $2c$, which tends to $0$ with $\delta$. Bound the bad $h$ by $N$ and the others by $\frac1\delta$. Part 1 gives $\frac{1}{N^2} \big| \sum_{n \le N} u_n \big|^2 \le \frac1N + 2 \cdot \frac{\#\{\text{bad } h\}}{N} + \frac{2}{N\delta}$. The upper limit is at most $4c$ for every $\delta$, so the averages tend to $0$, and @thm:fwrk-weyl-criterion applies.
+3. Let $0 < \delta \le 1$ and $c = \frac1\pi \arcsin \delta$. Then $|\sin 2\pi k h \alpha| < \delta$ exactly when the fractional part of $2kh\alpha$ lies in $[0, c) \cup (1 - c, 1)$, up to the endpoints. By @thm:fwrk-equidistribution for the irrational $2k\alpha$, the proportion of such $h \le N$ tends to $2c$, which tends to $0$ with $\delta$. Bound the bad $h$ by $N$ and the others by $\frac1\delta$. Part 1 gives $\frac{1}{N^2} \big| \sum_{n \le N} u_n \big|^2 \le \frac1N + 2 \cdot \frac{\#\{\text{bad } h\}}{N} + \frac{2}{N\delta}$. The upper limit is at most $4c$ for every $\delta$, so the averages tend to $0$, and @thm:fwrk-weyl-criterion applies.
 :::
 
 ::: solution exr:fwrk-hurwitz

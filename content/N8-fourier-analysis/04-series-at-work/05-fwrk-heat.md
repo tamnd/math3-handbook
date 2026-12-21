@@ -26,18 +26,18 @@ Part 2. By @thm:fser-absolute-convergence, $f(\theta) = \sum_n \hat f(n) e^{in\t
 $$ |u(\theta, t) - f(\theta)| \le \sum_n |\hat f(n)| \big( 1 - e^{-n^2 t} \big) . $$
 Let $\varepsilon > 0$, and choose $K$ with $\sum_{|n| > K} |\hat f(n)| < \varepsilon$. The terms with $|n| \le K$ add up to at most $(1 - e^{-K^2 t}) \sum_n |\hat f(n)|$, which is below $\varepsilon$ for small $t$. So $|u(\cdot, t) - f| < 2\varepsilon$ for small $t$. Continuity at a point $(\theta_0, 0)$ follows from $|u(\theta, t) - f(\theta_0)| \le \sup |u(\cdot, t) - f| + |f(\theta) - f(\theta_0)|$, and part 1 gives continuity for $t > 0$.
 
-Part 3. Let $M = \max f$, and let $\varepsilon, T > 0$. The function $v = u - \varepsilon t$ is continuous on the compact set $\mathbb{T} \times [0, T]$, so it has a largest value, at some $(\theta_1, t_1)$. Suppose $t_1 > 0$. As a function of $\theta$, $v(\cdot, t_1)$ has its maximum at $\theta_1$, so $v_{\theta\theta}(\theta_1, t_1) \le 0$. As a function of $t$ on $(0, T]$, $v(\theta_1, \cdot)$ has its maximum at $t_1$, so its difference quotients from the left are at least $0$, and $v_t(\theta_1, t_1) \ge 0$. Then $0 \le v_t - v_{\theta\theta} = u_t - u_{\theta\theta} - \varepsilon = -\varepsilon$ at this point, a contradiction. So $t_1 = 0$, and $u - \varepsilon t \le M$ on $\mathbb{T} \times [0, T]$. Letting $\varepsilon \to 0$ gives $u \le M$, and the same argument for $-f$ gives $u \ge \min f$.
+Part 3. Since $f$ is real, $\hat f(-n) = \overline{\hat f(n)}$, so $u$ is real. Let $M = \max f$, and let $\varepsilon, T > 0$. The function $v = u - \varepsilon t$ is continuous on the compact set $\mathbb{T} \times [0, T]$, so it has a largest value, at some $(\theta_1, t_1)$. Suppose $t_1 > 0$. As a function of $\theta$, $v(\cdot, t_1)$ has its maximum at $\theta_1$, so $v_{\theta\theta}(\theta_1, t_1) \le 0$. As a function of $t$ on $(0, T]$, $v(\theta_1, \cdot)$ has its maximum at $t_1$, so its difference quotients from the left are at least $0$, and $v_t(\theta_1, t_1) \ge 0$. Then $0 \le v_t - v_{\theta\theta} = u_t - u_{\theta\theta} - \varepsilon = -\varepsilon$ at this point, a contradiction. So $t_1 = 0$, and $u - \varepsilon t \le M$ on $\mathbb{T} \times [0, T]$. Letting $\varepsilon \to 0$ gives $u \le M$, and the same argument for $-f$ gives $u \ge \min f$.
 
 Part 4. Fix $n$ and let $a(t) = \frac{1}{2\pi} \int_{-\pi}^{\pi} v(\theta, t) e^{-in\theta} \, d\theta$. For $t$ in a bounded open interval $J$ whose closure lies in $(0, \infty)$, $v_t$ is bounded on $\mathbb{T} \times J$ by continuity. So @thm:mct-parameter-derivative lets us differentiate under the integral. Then @prop:fser-derivative, used twice for the function $v(\cdot, t)$ of class $C^2$, gives
 $$ a'(t) = \frac{1}{2\pi} \int_{-\pi}^{\pi} v_{\theta\theta}(\theta, t) e^{-in\theta} \, d\theta = -n^2 a(t) . $$
 So $e^{n^2 t} a(t)$ is constant on $(0, \infty)$, and $a(t) = e^{-n^2 (t - \tau)} a(\tau)$ for $0 < \tau \le t$. The function $v$ is uniformly continuous on $\mathbb{T} \times [0, 1]$, so $a(\tau) \to \hat f(n)$ as $\tau \to 0$. Hence $a(t) = e^{-n^2 t} \hat f(n)$, which is the coefficient of $u(\cdot, t)$ by part 1. By @thm:fser-uniqueness, $v(\cdot, t) = u(\cdot, t)$.
 :::
 
-Part 1 settles the first part of @exr:fser-heat-ring, since it uses only the bound $|\hat f(n)| \le \lVert f \rVert_1$, which holds for every $f \in L^1(\mathbb{T})$. Part 3 is the maximum principle: the temperature never rises above the hottest initial point. Section 4.6 extends parts 2 and 3 to every continuous $f$, and @exr:fwrk-energy measures the decay in $L^2$.
+Part 3 is the maximum principle: the temperature never rises above the hottest initial point. Section 4.6 extends the theorem to every continuous $f$, and @exr:fwrk-energy measures the decay in $L^2$.
 
 ## The square wave
 
-The square wave $w$ of Chapter 2 has the coefficients $\frac{2}{\pi i n}$ for odd $n$ and $0$ for even $n$. Their sum is infinite, so @thm:fwrk-heat does not apply as stated. Part 1 does apply, since its proof used only the bound $|\hat w(n)| \le 1$. So the temperature that starts as $w$ is smooth for every $t > 0$:
+The square wave $w$ of Chapter 2 has the coefficients $\frac{2}{\pi i n}$ for odd $n$ and $0$ for even $n$. Their sum is infinite, so @thm:fwrk-heat does not apply as stated. Part 1 does apply, since its proof used only a bound on the coefficients. So the temperature that starts as $w$ is smooth for every $t > 0$:
 $$ u(\theta, t) = \frac{4}{\pi} \sum_{k \text{ odd}, \, k > 0} \frac{e^{-k^2 t}}{k} \sin k\theta . $$ {#eq:fwrk-heat-square}
 @fig:fwrk-heat draws it. The jumps are gone at once, the profile flattens, and for large $t$ only the first wave $\frac{4}{\pi} e^{-t} \sin\theta$ is left.
 
@@ -73,5 +73,4 @@ The square wave is sampled with the value $0$ at its jumps. For $M = 1024$ the t
 ::: check chk:fwrk-heat
 1. Solve the heat equation on the circle with $f(\theta) = 2 + \sin\theta$. What is the limit as $t \to \infty$?
 2. In part 3 of the proof, why is the function $u - \varepsilon t$ used instead of $u$?
-3. Show from @eq:fwrk-heat-series that the mean $\hat u(0, t)$ does not change with $t$. What does this say about heat?
 :::

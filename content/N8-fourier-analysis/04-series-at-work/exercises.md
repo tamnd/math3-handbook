@@ -99,7 +99,7 @@ Weyl's paper of 1916 bounds a sum of numbers of absolute value $1$ by sums of th
 :::
 
 ::: exercise exr:fwrk-hurwitz {level=4 source=hurwitz1902}
-Hurwitz wrote his proof with real series. Let a curve of length $L$ run with constant speed in the time $2\pi$, with $x = \frac{a_0}{2} + \sum_{n \ge 1} (a_n \cos n\theta + b_n \sin n\theta)$ and $y = \frac{c_0}{2} + \sum_{n \ge 1} (c_n \cos n\theta + d_n \sin n\theta)$.
+Hurwitz wrote his proof with real series. Let a simple closed curve of length $L$, enclosing the area $A$, run counterclockwise with constant speed in the time $2\pi$, with $x = \frac{a_0}{2} + \sum_{n \ge 1} (a_n \cos n\theta + b_n \sin n\theta)$ and $y = \frac{c_0}{2} + \sum_{n \ge 1} (c_n \cos n\theta + d_n \sin n\theta)$.
 
 1. Prove that $L^2 = 2\pi^2 \sum_{n \ge 1} n^2 (a_n^2 + b_n^2 + c_n^2 + d_n^2)$ and $A = \pi \sum_{n \ge 1} n (a_n d_n - b_n c_n)$.
 2. Deduce Hurwitz's identity $L^2 - 4\pi A = 2\pi^2 \sum_{n \ge 1} \big( (n a_n - d_n)^2 + (n b_n + c_n)^2 + (n^2 - 1)(c_n^2 + d_n^2) \big)$.

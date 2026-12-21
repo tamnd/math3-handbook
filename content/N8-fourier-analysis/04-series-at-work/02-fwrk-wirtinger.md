@@ -16,7 +16,7 @@ $$ \lVert f' \rVert_2^2 - \lVert f \rVert_2^2 = \sum_{n \ne 0} n^2 |\hat f(n)|^2
 Every term on the right is at least $0$, which proves @eq:fwrk-wirtinger. Equality holds exactly when every term is $0$. Since $n^2 - 1 > 0$ for $|n| \ge 2$, this means $\hat f(n) = 0$ for $|n| \ge 2$. Then $f$ and $g = \hat f(1) e^{i\theta} + \hat f(-1) e^{-i\theta}$ are continuous with the same coefficients, so $f = g$ by @thm:fser-uniqueness. With $a = \hat f(1) + \hat f(-1)$ and $b = i(\hat f(1) - \hat f(-1))$ we get $g = a \cos\theta + b \sin\theta$. Conversely, $f = a \cos\theta + b \sin\theta$ has $\hat f(n) = 0$ for $|n| \ne 1$, and the sum @eq:fwrk-wirtinger-gap is $0$.
 :::
 
-The inequality @eq:fwrk-wirtinger is **Wirtinger's inequality**. The mean condition excludes the constants, which have $f' = 0$. The proof uses only the rule $\widehat{f'}(n) = in \hat f(n)$, and Chapter 3 extends it to every $f$ with a derivative in $L^2(\mathbb{T})$.
+The inequality @eq:fwrk-wirtinger is **Wirtinger's inequality**. The mean condition excludes the constants, which have $f' = 0$. The proof uses only the rule $\widehat{f'}(n) = in \hat f(n)$, so it applies to every $f$ with a derivative in $L^2$, the Sobolev space of order $1$ of Chapter 3.
 
 For an example, take the triangle wave of Chapter 1 minus its mean, $f(\theta) = |\theta| - \frac{\pi}{2}$ on $[-\pi, \pi]$. It is continuous and piecewise $C^1$, with $f' = -1$ on $(-\pi, 0)$ and $f' = 1$ on $(0, \pi)$. So $\lVert f' \rVert_2 = 1$, and
 $$ \lVert f \rVert_2^2 = \frac{1}{2\pi} \int_{-\pi}^{\pi} \Big( |\theta| - \frac{\pi}{2} \Big)^2 d\theta = \frac{\pi^2}{12} , $$

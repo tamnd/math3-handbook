@@ -26,8 +26,6 @@ Chapter 1 began with the temperature $u(\theta, t)$ of a thin ring, which obeys 
 $$ u(\theta, t) = \sum_{n \in \mathbb{Z}} \hat f(n) e^{-n^2 t} e^{in\theta} . $$ {#eq:fwrk-heat-series}
 Start with the square wave $w$, equal to $1$ on $(0, \pi)$ and $-1$ on $(-\pi, 0)$, as in Chapter 2. Its series has the terms $\frac{4}{\pi k} \sin k\theta$ for odd $k$. The wave with $k = 1$ decays like $e^{-t}$ and the next like $e^{-9t}$, so after a short time the ring holds nearly a single sine wave.
 
-Three things need proof. The series converges and solves the equation for $t > 0$, although the square wave has jumps. As $t \to 0$ the temperature returns to $f$. And the temperature never leaves the range of $f$. Sections 4.5 and 4.6 prove all three.
-
 ## The plan
 
 Section 4.2 proves Wirtinger's inequality by Parseval's identity, and Section 4.3 derives the isoperimetric inequality from it. Section 4.4 proves Weyl's criterion with Fejér's theorem and applies it. Sections 4.5 and 4.6 treat the heat equation and its kernel. Section 4.7 returns to the Weierstrass function of N3 and shows, with the de la Vallée Poussin kernel, that some of these functions have no derivative at any point. Section 4.8 compares Section 4.4 with the proof of Weyl's theorem by ergodic theory in N10.

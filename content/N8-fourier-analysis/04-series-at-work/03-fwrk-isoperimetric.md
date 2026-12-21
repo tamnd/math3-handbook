@@ -48,7 +48,7 @@ For every integer $n$, $n^2 - n = n(n - 1) \ge 0$, since $n$ and $n - 1$ are nev
 This is Hurwitz's proof of 1902 [@hurwitz1902]. Wirtinger's inequality gives the inequality, without the case of equality, in one line. Translate the curve so that $c_0 = 0$. Then $A = \frac12 \operatorname{Im} \int \overline{z} z' \le \frac12 \int |z| \, |z'|$, and the Cauchy-Schwarz inequality and @thm:fwrk-wirtinger give
 $$ A \le \pi \lVert z \rVert_2 \lVert z' \rVert_2 \le \pi \lVert z' \rVert_2^2 = \pi \frac{L^2}{4\pi^2} = \frac{L^2}{4\pi} . $$
 
-The deficit $L^2 - 4\pi A$ in @eq:fwrk-deficit controls how far $C$ is from a circle, and @exr:fwrk-stability turns this into a bound on the distance. For a closed curve that crosses itself, @eq:fwrk-deficit still gives $4\pi \mathcal{A}(z) \le L^2$ for the signed area. The inequality holds for all rectifiable curves, and G3 Chapter 2 proves it by a comparison with a circle due to Erhard Schmidt.
+The deficit $L^2 - 4\pi A$ in @eq:fwrk-deficit controls how far $C$ is from a circle, and @exr:fwrk-stability turns this into a bound on the distance. For a closed curve that crosses itself, @eq:fwrk-deficit still gives $4\pi \mathcal{A}(z) \le L^2$ for the signed area. G3 Chapter 2 proves the isoperimetric inequality for piecewise $C^1$ curves by Schmidt's comparison circle, and it holds for all rectifiable closed curves [@hurwitz1902].
 
 The ellipse with semi-axes $2$ and $1$ shows the size of the deficit. Its length is an elliptic integral, $L = 9.68845$, and its area is $2\pi$, so $4\pi A/L^2 = 0.84117$ (@exr:fwrk-ellipse).
 

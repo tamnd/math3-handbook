@@ -1,0 +1,9 @@
+key: blaschke1916
+type: book
+authors: [Wilhelm Blaschke]
+title: "Kreis und Kugel"
+publisher: Veit
+address: Leipzig
+year: 1916
+open: false
+note: In German. A book on the extremal properties of the circle and the sphere; page 105 gives Wirtinger's proof of the inequality for periodic functions with mean 0.

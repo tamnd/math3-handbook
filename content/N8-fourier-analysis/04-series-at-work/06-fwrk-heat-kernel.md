@@ -23,8 +23,8 @@ The peak $H_1(0) = \sum_n e^{-n^2} = 1.7726372$ is close to $\sqrt\pi = 1.772453
 
 ## A good kernel
 
-::: proposition prop:fwrk-heat-kernel-good (The heat kernel is a good kernel)
-The family $(H_t)_{t > 0}$ is a family of good kernels as $t \to 0$, in the sense of @def:fejr-good-kernel. More precisely, for every $t > 0$:
+::: proposition prop:fwrk-heat-kernel-good (The heat kernel on the circle is a good kernel)
+The family $(H_t)_{t > 0}$ is a family of good kernels as $t \to 0$, in the sense of @def:fejr-good-kernel with $t \to 0$ in place of $n \to \infty$. More precisely, for every $t > 0$:
 
 1. $\frac{1}{2\pi} \int_{-\pi}^{\pi} H_t = 1$;
 2. $H_t \ge 0$, so that $\frac{1}{2\pi} \int_{-\pi}^{\pi} |H_t| = 1$;
@@ -41,13 +41,13 @@ $$ \frac{1}{2\pi} \int_{-\pi}^{\pi} H_t(\theta) (1 - \cos\theta) \, d\theta = \h
 On $\delta \le |\theta| \le \pi$ we have $1 - \cos\theta \ge 1 - \cos\delta$, and the integrand is at least $0$ everywhere by part 2. So $(1 - \cos\delta) \frac{1}{2\pi} \int_{\delta \le |\theta| \le \pi} H_t \le 1 - e^{-t}$.
 :::
 
-Chapter 7 writes $H_t$ as a sum of Gaussians by Poisson summation, which shows the stronger fact $H_t > 0$. The kernel is concentrated: for $\delta = \frac12$ and $t = 0.01$ the bound of part 3 is $0.51$, against the total $2\pi$.
+The kernel is concentrated: for $\delta = \frac12$ and $t = 0.01$ the bound of part 3 is $0.51$, against the total $2\pi$.
 
 ## Every continuous initial temperature
 
 With the kernel, @thm:fwrk-heat extends to every continuous $f$. Put $u(\cdot, t) = H_t * f$ for $t > 0$ and $u(\cdot, 0) = f$.
 
-1. Part 1 of @thm:fwrk-heat holds, since its proof used only $|\hat f(n)| \le \lVert f \rVert_1$.
+1. Part 1 of @thm:fwrk-heat holds, as for the square wave.
 2. $u(\cdot, t) \to f$ uniformly, by part 2 of @thm:fejr-good-kernel.
 3. For real $f$, $\min f \le u \le \max f$, since $H_t \ge 0$ has mean $1$.
 4. The proof of part 4 of @thm:fwrk-heat used only the continuity of $f$, so $u$ is the only solution.

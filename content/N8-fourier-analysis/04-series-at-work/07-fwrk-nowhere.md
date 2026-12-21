@@ -30,7 +30,7 @@ $$ |(T_N * f)(\theta_0) - f(\theta_0)| \le C \, \frac{\log(N + 2)}{N + 1} , \qqu
 ::: proof
 The difference quotients $(f(\theta_0 - t) - f(\theta_0))/t$ have a limit as $t \to 0$, so they are bounded for $0 < |t| \le \delta$, for some $\delta > 0$. For $\delta \le |t| \le \pi$ they are at most $2 \max |f| / \delta$. So there is a $K$ with $|f(\theta_0 - t) - f(\theta_0)| \le K |t|$ for $|t| \le \pi$.
 
-The first bound. By part 1 of @def:fejr-good-kernel for $T_N$,
+The first bound. By property 1 of @def:fejr-good-kernel for $T_N$,
 $$ (T_N * f)(\theta_0) - f(\theta_0) = \frac{1}{2\pi} \int_{-\pi}^{\pi} T_N(t) \big( f(\theta_0 - t) - f(\theta_0) \big) \, dt , $$
 so its absolute value is at most $K$ times $\frac{1}{2\pi} \int |t| \, |T_N(t)| \, dt \le 2 m_{2N+1} + m_N$, where $m_M = \frac{1}{2\pi} \int_{-\pi}^{\pi} |t| F_M(t) \, dt$. Split at $|t| = \frac{1}{M + 1}$ and use part 4 of @prop:fejr-fejer-formula, $F_M \le M + 1$ and $F_M(t) \le \pi^2/((M + 1) t^2)$:
 $$ m_M \le \frac{1}{\pi} \Big( \int_0^{1/(M+1)} (M + 1) t \, dt + \int_{1/(M+1)}^{\pi} \frac{\pi^2}{(M + 1) t} \, dt \Big) = \frac{1}{\pi (M + 1)} \Big( \frac12 + \pi^2 \log\big( \pi (M + 1) \big) \Big) . $$
@@ -69,7 +69,7 @@ The proof uses only the shape of the coefficients: they live on the sparse frequ
 The Weierstrass function $W(x) = \sum_{k \ge 0} 2^{-k} \cos(3^k \pi x)$, summed through $k = 14$. (a)~On $[-1, 1]$. (b)~On the box of width $\frac29$ around $x = 0.3$ marked in (a). (c)~On the box of width $\frac{2}{81}$ marked in (b). The heights of the three views are $4.00$, $1.52$ and $0.43$. Each zoom by the factor $9$ shrinks the height by less than $4$, and the graph stays as rough as before.
 :::
 
-At $ab = 1$ the bound $n (ab)^{-n} = n$ no longer tends to $0$, and the factor $\log N$ of @prop:fwrk-vallee-poussin costs the theorem. Hardy proved in 1916 that $W$ has no finite derivative at any point for every real $b > 1$ with $ab \ge 1$, by a finer argument [@hardy1916]. We state his theorem without proof.
+At $ab = 1$ the bound $n (ab)^{-n} = n$ no longer tends to $0$, and the factor $\log N$ of @prop:fwrk-vallee-poussin costs the theorem. Hardy proved in 1916 that $W$ has no finite derivative at any point for every real $b > 1$ with $ab \ge 1$, by a finer argument [@hardy1916].
 
 ::: check chk:fwrk-nowhere
 1. Compute $\hat T_2(n)$ for all $n$, and check $T_2(0) = 2 F_5(0) - F_2(0)$.
