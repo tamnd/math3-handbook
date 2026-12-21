@@ -1,12 +1,12 @@
 ---
 title: Giống và sự phân loại các mặt
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/05-ggb-genus.md
-source_hash: "5927bdc6"
+source_hash: "8881b620"
 translator: agent
 reviewed_by: ""
 ---
 
-Lấy một mặt cầu, khoét hai lỗ tròn nhỏ trên nó, và nối mép của hai lỗ bằng một ống. Kết quả trông giống một mặt xuyến. Mỗi ống như vậy là một quai. Một mặt cầu có hai quai trông giống một chiếc bánh quy xoắn có hai lỗ. Trong mục này ta đếm xem một quai làm gì với đặc trưng Euler, và ta phát biểu định lý rằng mọi mặt compact trong không gian là một mặt cầu có gắn quai.
+Lấy một mặt cầu, khoét hai lỗ tròn nhỏ trên nó, và nối mép của hai lỗ bằng một ống. Kết quả trông giống một mặt xuyến. Mỗi ống như vậy là một quai.
 
 ## Dán các miền
 
@@ -30,7 +30,7 @@ $$ \chi(P_k) = 2 - k . $$ {#eq:ggb-holes}
 Cho $S$ là một mặt compact liên thông. Một **quai** của $S$ là một miền chính quy $H \subseteq S$ có hai đường cong biên trơn, sao cho một vi phôi từ một lân cận của $H$ lên một lân cận của dải $Z = \{ x^2 + y^2 = 1, \ 0 \le z \le 1 \}$ của mặt trụ ánh xạ $H$ lên $Z$. Mặt $S$ có **giống** $g$ nếu nó chứa $g$ quai rời nhau $H_1, \dots, H_g$ sao cho $S$ bỏ đi phần trong của các quai vi phôi, theo cùng nghĩa đó, với mặt cầu có $2g$ lỗ $P_{2g}$.
 :::
 
-Mặt cầu có giống $0$, không có quai nào. Mặt xuyến tròn xoay có giống $1$: nửa trong $\cos v \le 0$ của nó là một quai, và nửa ngoài $\cos v \ge 0$ của nó là một dải, vi phôi với $P_2$. Một hình lập phương bị khoan một lỗ vuông xuyên qua, với các cạnh được bo tròn, có giống $1$. Một tập không phải là mặt compact thì không có giống theo nghĩa này. Hai mặt cầu tiếp xúc nhau tại một điểm không tạo thành một mặt, vì không có lân cận nào của điểm tiếp xúc là đồ thị của một hàm trên một mặt phẳng.
+Mặt cầu có giống $0$, không có quai nào. Mặt xuyến tròn xoay có giống $1$: nửa trong $\cos v \le 0$ của nó là một quai, và nửa ngoài $\cos v \ge 0$ của nó là một dải, vi phôi với $P_2$. Một hình lập phương bị khoan một lỗ vuông xuyên qua, với các cạnh được bo tròn, có giống $1$.
 
 Với mỗi $g \ge 1$ có một mặt $\Sigma_g$ giống $g$ trong $\mathbb{R}^3$. Lấy $g$ mặt xuyến tròn xoay có tâm trên trục $x$, mỗi mặt gần mặt kế tiếp tới mức chúng chồng lên nhau, và bo tròn các mép nơi chúng gặp nhau. @fig:ggb-genus cho thấy các mặt này với $g = 0, 1, 2, 3$. Thành trong của mỗi lỗ là một quai, và phần còn lại là một mặt cầu có $2g$ lỗ.
 
@@ -51,7 +51,7 @@ Các phép đếm trên các mặt voxel trong @sec:ggb-discrete cho thấy cùn
 
 ## Sự phân loại
 
-Có phải mọi mặt compact là một mặt cầu có gắn quai? Đúng vậy, và khẳng định này là **định lý phân loại mặt compact**. Nó được tìm ra vào thế kỷ mười chín, bởi Möbius [@mobius1863] cùng những người khác, và các chứng minh đầy đủ đầu tiên của nó dùng các phép tam giác phân của Radó. Ta phát biểu nó, và chứng minh nằm trong Cuốn G5.
+Có phải mọi mặt compact là một mặt cầu có gắn quai? Đúng vậy, và khẳng định này là **định lý phân loại mặt compact**. Nó được tìm ra vào thế kỷ mười chín, bởi Möbius [@mobius1863] cùng những người khác. Ta phát biểu nó, và chứng minh nằm trong Cuốn G5.
 
 ::: theorem thm:ggb-classification (Phân loại các mặt compact)
 Mọi mặt compact liên thông trong $\mathbb{R}^3$ có một giống $g \ge 0$. Hai mặt compact liên thông trong $\mathbb{R}^3$ vi phôi với nhau khi và chỉ khi chúng có cùng giống, hay tương đương, cùng đặc trưng Euler.
