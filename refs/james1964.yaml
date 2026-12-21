@@ -9,4 +9,4 @@ year: 1964
 pages: 205-216
 doi: 10.4064/sm-23-3-205-216
 open: true
-note: Proves that a Banach space is reflexive when each bounded functional attains its norm on the closed unit ball, first for separable spaces and then in general.
+note: Proves for every Banach space that the space is reflexive when each bounded functional attains its norm on the closed unit ball. James had proved the separable case in 1957.

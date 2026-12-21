@@ -30,13 +30,13 @@ The functional $\Lambda$ is bounded on $L^\infty[0, 1]$, with $\lVert \Lambda \r
 We have $\lVert \Lambda \rVert \le 1$, and $\Lambda(\mathbf{1}) = 1$. Suppose $\Lambda = \varphi_h$ with $h \in L^1$. Let $0 < c < 1$. For $n > 1/c$ the interval $[0, \frac1n]$ misses $[c, 1]$, so $a_n(\mathbf{1}_{[c, 1]}) = 0$, and $\Lambda(\mathbf{1}_{[c, 1]}) = 0$. Hence $\int_c^1 h = 0$ for each $c \in (0, 1)$. As $c \to 0$, dominated convergence gives $\int_0^1 h = 0$. But $\int_0^1 h = \varphi_h(\mathbf{1}) = \Lambda(\mathbf{1}) = 1$, a contradiction. The image of $L^1$ is closed, since $h \mapsto \varphi_h$ keeps norms and $L^1$ is complete.
 :::
 
-@exr:refl-linfty-dual-hb gives a second proof, by the Hahn-Banach theorem and without a Banach limit.
+@exr:refl-linfty-dual-hb proves the last claim again, by the Hahn-Banach theorem and without a Banach limit, and it finds the distance from $\Lambda$ to the image of $L^1$.
 
 ## Finitely additive measures
 
 Let $\rho(A) = \Lambda(\mathbf{1}_A)$ for each Lebesgue measurable $A \subseteq [0, 1]$. Then $\rho \ge 0$, $\rho([0, 1]) = 1$, and $\rho$ is additive on disjoint sets. It vanishes on the null sets and on each set $[c, 1]$ with $c > 0$. But $[0, 1]$ is the union of $\{ 0 \}$ and the intervals $(\frac1{k + 1}, \frac1k]$ for $k \ge 1$, and each of these sets has $\rho = 0$. So $\rho$ is not countably additive.
 
-Each functional on $L^\infty$ comes from such a set function. Let $\operatorname{ba}(\mu)$ be the space of the bounded and additive set functions $\lambda \colon \mathcal{A} \to \mathbb{R}$ that vanish on the $\mu$-null sets. Its norm is the total variation, the supremum of $\sum_i |\lambda(A_i)|$ over the finite partitions of $\Omega$ into sets of $\mathcal{A}$. For a simple function $s = \sum_i c_i \mathbf{1}_{A_i}$, let $\int s \, d\lambda = \sum_i c_i \lambda(A_i)$. This integral extends to $L^\infty$ by uniform limits. Yosida and Hewitt proved the following theorem; we state it without a proof [@yosidahewitt1952].
+Each functional on $L^\infty$ comes from such a set function. Let $\operatorname{ba}(\mu)$ be the space of the bounded and additive set functions $\lambda \colon \mathcal{A} \to \mathbb{R}$ that vanish on the $\mu$-null sets. Its norm is the total variation, the supremum of $\sum_i |\lambda(A_i)|$ over the finite partitions of $\Omega$ into sets of $\mathcal{A}$. For a simple function $s = \sum_i c_i \mathbf{1}_{A_i}$, let $\int s \, d\lambda = \sum_i c_i \lambda(A_i)$. This integral extends to $L^\infty$ by uniform limits. Hildebrandt and also Fichtenholz and Kantorovich found the following theorem in 1934, and Yosida and Hewitt studied it further. We state it without a proof [@hildebrandt1934; @fichtenholzkantorovich1934; @yosidahewitt1952].
 
 ::: theorem thm:refl-ba (The dual of $L^\infty$)
 Let $\mu$ be a measure. The map $\lambda \mapsto \big( f \mapsto \int f \, d\lambda \big)$ is an isometric isomorphism of $\operatorname{ba}(\mu)$ onto $L^\infty(\mu)^*$. If $\mu$ is $\sigma$-finite, the functional is $\varphi_h$ for an $h \in L^1(\mu)$ exactly when $\lambda$ is countably additive.

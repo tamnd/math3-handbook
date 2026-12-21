@@ -15,7 +15,7 @@ By @prop:refl-holder-norm, $g \mapsto \varphi_g$ keeps norms, so $g$ is unique i
 
 *Step 1: $\mu$ is finite.* Then $\mathbf{1}_A \in L^p$ for each $A \in \mathcal{A}$, and we let $\nu(A) = \varphi(\mathbf{1}_A)$. Since $\varphi$ is linear, $\nu$ is finitely additive and $\nu(\varnothing) = 0$. Let $A$ be the union of the disjoint sets $A_1, A_2, \ldots$, and let $B_n = A_1 \cup \dots \cup A_n$. Then
 $$ \lVert \mathbf{1}_A - \mathbf{1}_{B_n} \rVert_p = \mu(A \setminus B_n)^{1/p} \to 0 , $$
-since $p < \infty$. So $\nu(B_n) \to \nu(A)$, and $\nu$ is a signed measure. If $\mu(A) = 0$, then $\mathbf{1}_A = 0$ in $L^p$, so $\nu(A) = 0$, and $\nu \ll \mu$. By @thm:radn-radon-nikodym there is an integrable $g$ with $\varphi(\mathbf{1}_A) = \int_A g \, d\mu$ for each $A$. By linearity, $\varphi(s) = \int s g \, d\mu$ for each simple function $s$.
+since $p < \infty$. So $\nu(B_n) \to \nu(A)$. The sets $A_k$ have the union $A$ in each order, so the series $\sum_k \nu(A_k)$ converges to $\nu(A)$ in each order. A series of real numbers that converges in each order converges absolutely, by Riemann's rearrangement theorem. So $\nu$ is a signed measure. If $\mu(A) = 0$, then $\mathbf{1}_A = 0$ in $L^p$, so $\nu(A) = 0$, and $\nu \ll \mu$. By @thm:radn-radon-nikodym there is an integrable $g$ with $\varphi(\mathbf{1}_A) = \int_A g \, d\mu$ for each $A$. By linearity, $\varphi(s) = \int s g \, d\mu$ for each simple function $s$.
 
 Let $f$ be bounded and measurable. There are simple functions $s_k$ with $|s_k| \le |f|$ that converge to $f$ uniformly. Since $\mu$ is finite, $s_k \to f$ in $L^p$, so $\varphi(s_k) \to \varphi(f)$. Also $\int s_k g \to \int f g$ by dominated convergence, with the bound $\lVert f \rVert_\infty |g|$. So $\varphi(f) = \int f g \, d\mu$ for each bounded $f$.
 
@@ -30,7 +30,7 @@ The integral on the left is finite. We divide by its power $1/p$ and get $\big( 
 For a $\sigma$-finite $F \supseteq E$, we have $\lVert g_F \rVert_q^q = s + \int_{F \setminus E} |g_F|^q \le s$, so $g_F = 0$ almost everywhere on $F \setminus E$. Now let $f \in L^p$. Each set $\{ |f| > 1/k \}$ has finite measure, since $\mu\{|f| > 1/k\} \le k^p \lVert f \rVert_p^p$. So $F = E \cup \{ f \ne 0 \}$ is $\sigma$-finite, and $\varphi(f) = \int f g_F = \int f g$.
 :::
 
-The proof uses $p < \infty$ twice: for the countable additivity of $\nu$, and for the density of the simple functions. Both fail for $p = \infty$, and Section 6.3 shows that the theorem fails too. @exr:refl-lp-dual-convex gives a second proof, by uniform convexity and without the Radon-Nikodym theorem. For the counting measure on $\mathbb{N}$ the theorem is @thm:bop-dual-ellp.
+The proof uses $p < \infty$ for the countable additivity of $\nu$. For $p = \infty$, $\lVert \mathbf{1}_A - \mathbf{1}_{B_n} \rVert_\infty = 1$ whenever $\mu(A \setminus B_n) > 0$, so $\nu$ need not be countably additive, and Section 6.3 shows that the theorem fails. Step 3 uses $p < \infty$ again, in the bound $\mu\{ |f| > 1/k \} \le k^p \lVert f \rVert_p^p$. @exr:refl-lp-dual-convex gives a second proof, by uniform convexity and without the Radon-Nikodym theorem. For the counting measure on $\mathbb{N}$ the theorem is @thm:bop-dual-ellp.
 
 ## A functional and its density
 
@@ -53,5 +53,5 @@ Left: $F(x) = \nu([0, x]) = x - \frac12 x^2$ for the functional of @ex:refl-volt
 ::: check chk:refl-lp-dual
 1. Let $\varphi(f) = \int_0^{1/2} f - 2 \int_{1/2}^1 f$ on $L^3[0, 1]$. Find the function $g$ of @thm:refl-lp-dual and the norm of $\varphi$.
 2. In Step 1, where does the proof use that $\mu$ is finite?
-3. Let $\varphi(f) = \int_0^1 t f(t) \, dt$ on $L^3[0, 1]$. Find $\lVert \varphi \rVert$.
+3. Let $\varphi(f) = \int_0^{1/2} \big( \int_0^t f(s) \, ds \big) dt$ on $L^3[0, 1]$. Find the density $g$ of $\varphi$, as in @ex:refl-volterra-density, and $\lVert \varphi \rVert$.
 :::

@@ -20,10 +20,10 @@ Since $(p - 1) q = p$, we have $|u_f|^q = |f|^p / \lVert f \rVert_p^p$ and $f u_
 $$ \lVert u_f \rVert_q = 1 , \qquad \varphi_{u_f}(f) = \int f u_f \, d\mu = \lVert f \rVert_p . $$
 So $\varphi_{u_f}$ is a norming functional of $f$ in the sense of @thm:hahn-norming, and here it has a formula. For $p = 2$ the norming function is the unit vector $f / \lVert f \rVert_2$, as in the Riesz-Fréchet theorem (@thm:hilb-riesz-frechet). The definition also applies to $g \in L^q$ with $p$ and $q$ exchanged, and then $u_g \in L^p$.
 
-In the plane with $\lVert \cdot \rVert_3$, let $f = (2, 1)$. Then $\lVert f \rVert_3 = 9^{1/3}$ and $u_f = 9^{-2/3} (4, 1)$. The line where $\varphi_{u_f} = 1$ touches the unit ball at $f / \lVert f \rVert_3$, and the ball lies on one side of it. @fig:refl-holder-equality shows the line and the two unit balls.
+Hölder's inequality is an equality exactly when $f g \ge 0$ and $|f|^p$ and $|g|^q$ are in proportion, by the case of equality in @thm:lsp-holder. The pair $f$ and $u_f$ has both properties, since $|u_f|^q = |f|^p / \lVert f \rVert_p^p$. @fig:refl-holder-equality shows such a pair, and a pair that is not in proportion.
 
 ::: figure fig:refl-holder-equality {fig=n7-refl-holder-equality width=0.9}
-Left: the unit ball of $\lVert \cdot \rVert_3$ in the plane, the unit vector of $f = (2, 1)$, and the line where $\varphi_{u_f} = 1$, which touches the ball there. Right: the unit ball of $\lVert \cdot \rVert_{3/2}$, with the norming function $u_f = 9^{-2/3} (4, 1)$ on its boundary.
+The function $f(t) = 2 - 3t$ of $L^3[0, 1]$ and two functions $g$ with $f g \ge 0$. Left: $g = u_f$. The curves $|f|^3$ and $|g|^{3/2}$ are in proportion, and $\int_0^1 f g = \lVert f \rVert_3 \lVert g \rVert_{3/2}$. Right: $g = f$. The curves are not in proportion, and $\int_0^1 f g < \lVert f \rVert_3 \lVert g \rVert_{3/2}$.
 :::
 
 ## The norm of $\varphi_g$
@@ -50,7 +50,7 @@ Let $\Omega = \{ a \}$ with $\mu(\{ a \}) = \infty$. A function $f$ with $\int |
 
 ## The plan of the chapter
 
-The map $g \mapsto \varphi_g$ is an isometry of $L^q$ into $(L^p)^*$. The question is whether it is onto. Section 6.2 proves that it is onto for $1 < p < \infty$ and each measure, and Section 6.3 does the same for $p = 1$ and a $\sigma$-finite measure. For $p = \infty$ it is not onto. Section 6.4 then defines reflexive spaces, and Sections 6.5 to 6.7 study them.
+The map $g \mapsto \varphi_g$ is an isometry of $L^q$ into $(L^p)^*$, for $p = 1$ when $\mu$ is $\sigma$-finite. The question is whether it is onto. Section 6.2 proves that it is onto for $1 < p < \infty$ and each measure, and Section 6.3 does the same for $p = 1$ and a $\sigma$-finite measure. For $p = \infty$ it is not onto. Section 6.4 then defines reflexive spaces, and Sections 6.5 to 6.7 study them.
 
 For a step function on $[0, 1]$ the norming function is again a step function, and a program can compute it. Let $f$ take the value $f_i$ on the $i$th of $m$ intervals of the length $1 / m$.
 
@@ -81,6 +81,6 @@ The pairing equals $N$ up to rounding, which checks the identity $\int f u_f = \
 
 ::: check chk:refl-examples
 1. Find the norming function of $\mathbf{1}_{[0, 1/2]}$ in $L^p[0, 1]$, for $1 < p < \infty$.
-2. Let $g(t) = t$ on $[0, 1]$. Find the norm of $\varphi_g$ on $L^4[0, 1]$, and the unit vector where it is attained.
+2. Let $g(t) = t^2$ on $[0, 1]$. Find the norm of $\varphi_g$ on $L^4[0, 1]$, and the unit vector where it is attained.
 3. In @ex:refl-infinite-atom, what is $L^p(\mu)$ for $1 < p < \infty$? Does this contradict @prop:refl-holder-norm?
 :::

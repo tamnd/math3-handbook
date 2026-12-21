@@ -6688,9 +6688,12 @@ symbols:
     concept: modulus-of-convexity
     volume: N7
   - latex: 'W^{1,p}'
-    meaning: the space of the absolutely continuous f on [0, 1] with f' in L^p, with the norm ||f||_p + ||f'||_p
+    meaning: a Sobolev space, the functions with a first derivative in L^p
     concept: lp-space
     volume: N7
+    local:
+      - scope: N7/06-lp-duals-reflexivity
+        meaning: the space of the absolutely continuous f on [0, 1] with f' in L^p, with the norm ||f||_p + ||f'||_p
   - latex: '\operatorname{ba}(.)'
     meaning: the space of the bounded additive set functions that vanish on the null sets of a measure mu, with the total variation norm
     concept: signed-measure

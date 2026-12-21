@@ -1,60 +1,57 @@
-"""N7, Chapter 6, fig:refl-holder-equality. The vector f = (2, 1) of the plane with ||.||_3 and its norming vector.
+"""N7, Chapter 6, fig:refl-holder-equality. The case of equality in Hoelder's inequality for f(t) = 2 - 3t in L^3[0, 1].
 
-||f||_3 = 9^{1/3}, and u_f = |f|^2 sgn f/||f||_3^2 = 9^{-2/3} (4, 1). The program checks that ||u_f||_{3/2} = 1, that
-<u_f, f/||f||_3> = 1, and that <u_f, x> <= 1 on many points x of the unit sphere of ||.||_3, so the line <u_f, x> = 1
-touches the ball at f/||f||_3.
+||f||_3^3 = 17/12, and the norming function u_f = |f|^2 sgn f / ||f||_3^2 has |u_f|^{3/2} = (12/17) |f|^3, so the two
+curves are in proportion and int f u_f = ||f||_3 ||u_f||_{3/2}. For g = f the curves |f|^3 and |g|^{3/2} are not in
+proportion, and int f g = 1 is less than ||f||_3 ||g||_{3/2}. The program checks the norms, the ratio and the two
+integrals with the midpoint rule.
 """
-
-import math
 
 from mhb.figlib import FULL, figure
 
-N = 720
-CIRCLE = [(math.cos(2 * math.pi * i / N), math.sin(2 * math.pi * i / N)) for i in range(N)]
+M = 20000
+MID = [(i + 0.5) / M for i in range(M)]
+N3 = (17 / 12) ** (1 / 3)
 
 
-def norm(p, v):
-    return (abs(v[0]) ** p + abs(v[1]) ** p) ** (1 / p)
+def f(t):
+    return 2 - 3 * t
 
 
-def sphere(p):
-    return [(x / norm(p, (x, y)), y / norm(p, (x, y))) for x, y in CIRCLE]
+def u(t):
+    return f(t) * abs(f(t)) / N3 ** 2
 
 
-F = (2, 1)
-NF = norm(3, F)
-X0 = (F[0] / NF, F[1] / NF)
-U = (4 * 9 ** (-2 / 3), 9 ** (-2 / 3))
-assert abs(NF - 9 ** (1 / 3)) < 1e-12
-assert abs(norm(1.5, U) - 1) < 1e-12
-assert abs(U[0] * X0[0] + U[1] * X0[1] - 1) < 1e-12
-assert max(U[0] * x + U[1] * y for x, y in sphere(3)) <= 1 + 1e-12
-
-ALT = ("Two panels, each with a unit ball in the plane. Left: the rounded square of the norm with index 3, a "
-       "point on its boundary in the direction of (2, 1), and a line that touches the ball at this point and "
-       "leaves the ball on one side. Right: the unit ball of the norm with index 3/2, which is between a diamond "
-       "and a disc, with the point u_f, near (1, 0.25), on its boundary.")
+def mean(fn):
+    return sum(fn(t) for t in MID) / M
 
 
-def axes(c):
-    c.view(-1.3, 1.9, -1.25, 1.25)
-    c.path([(-1.4, 0), (1.7, 0)], color="muted", width=0.4)
-    c.path([(0, -1.3), (0, 1.4)], color="muted", width=0.4)
+assert abs(mean(lambda t: abs(f(t)) ** 3) - 17 / 12) < 1e-6
+assert abs(mean(lambda t: abs(u(t)) ** 1.5) - 1) < 1e-6
+assert abs(mean(lambda t: f(t) * u(t)) - N3) < 1e-6
+assert all(abs(abs(u(t)) ** 1.5 - 12 / 17 * abs(f(t)) ** 3) < 1e-9 for t in MID[::100])
+N32 = mean(lambda t: abs(f(t)) ** 1.5) ** (2 / 3)
+assert abs(mean(lambda t: f(t) ** 2) - 1) < 1e-6
+assert 1 < 0.97 * N3 * N32
+
+T = [i / 200 for i in range(201)]
+
+ALT = ("Two panels over the interval from 0 to 1. Left: the curve of the cube of the absolute value of f = 2 - 3t, "
+       "from 8 down to 0 at t = 2/3 and up to 1, and a lower curve of the same shape, about 0.7 times as high, for "
+       "the norming function. Right: the same curve for f, and a flatter curve from about 2.8 down to 0 at t = 2/3 "
+       "and up to 1, which is not a fixed multiple of the first one.")
 
 
-@figure("n7-refl-holder-equality", size=(FULL, 2.1), panels=2, share=True, aspect="equal", alt=ALT)
+def panel(c, other, name):
+    c.axes(0, 1.05, 0, 8.6, xlabel="t", ylabel="", xticks=[1], yticks=[2, 4, 6, 8], over=0.08)
+    c.path([(t, abs(f(t)) ** 3) for t in T], color="series1", width=0.9)
+    c.path([(t, abs(other(t)) ** 1.5) for t in T], color="series2", width=0.9)
+    c.label((0.13, abs(f(0.13)) ** 3), "|f|^3", pos="above right", size="scriptsize", gap=2)
+    c.label((0.25, abs(other(0.25)) ** 1.5), name, pos="below left", size="scriptsize", gap=2)
+
+
+@figure("n7-refl-holder-equality", size=(FULL, 2.1), panels=2, share=True, aspect="auto", alt=ALT)
 def holder(left, right):
-    axes(left)
-    left.region(sphere(3), color="series1", k=0.82, edge="series1", width=0.9)
-    d = (1 / math.sqrt(17), -4 / math.sqrt(17))  # the direction of the line, orthogonal to (4, 1)
-    a, b = (X0[0] - 0.6 * d[0], X0[1] - 0.6 * d[1]), (X0[0] + 0.6 * d[0], X0[1] + 0.6 * d[1])
-    left.segment(a, b, color="series2", width=0.9)
-    left.point(X0, r=1.5)
-    left.label(X0, r"f / \lVert f \rVert_3", pos="below right", size="scriptsize", gap=3)
-    left.label(a, r"\varphi_{u_f} = 1", pos="right", size="scriptsize")
-    left.caption = r"$\lVert \cdot \rVert_3$"
-    axes(right)
-    right.region(sphere(1.5), color="series1", k=0.82, edge="series1", width=0.9)
-    right.point(U, r=1.5)
-    right.label(U, "u_f", pos="above right", size="scriptsize", gap=3)
-    right.caption = r"$\lVert \cdot \rVert_{3/2}$"
+    panel(left, u, "|u_f|^{3/2}")
+    left.caption = "$g = u_f$: in proportion"
+    panel(right, f, "|g|^{3/2}")
+    right.caption = "$g = f$: not in proportion"

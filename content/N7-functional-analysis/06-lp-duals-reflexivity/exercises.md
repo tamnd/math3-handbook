@@ -10,7 +10,7 @@ In $L^3[0, 1]$ let $f(t) = t$. Find $\lVert f \rVert_3$ and the norming function
 Let $\psi(x) = \sum_{k \ge 1} 2^{-k} x_k$.
 
 1. Show that $\psi$ has the norm $1$ on $\ell^\infty$ and on the space $c$ of convergent sequences, and that it attains its norm on both.
-2. Does $\psi$ attain its norm on $c_0$?
+2. Let $x_0 = e_1$. Find the distance from $x_0$ to $\ker \psi$ in $c$ and in $c_0$. In each space, find all the points of $\ker \psi$ at this distance.
 3. The space $c$ is not reflexive. Explain why part 1 does not contradict James's theorem of Section 6.7.
 4. Let $\chi(x) = \psi(x) - \lim_k x_k$ on $c$. Show that $\lVert \chi \rVert = 2$, and that $\chi$ does not attain its norm.
 :::
@@ -43,16 +43,17 @@ Let $c$ be the space of convergent sequences with $\lVert \cdot \rVert_\infty$. 
 1. Show that $c^{**}$ is isometric to $\ell^\infty(\mathbb{N}_0)$, where $b$ acts by $f_a \mapsto \sum_{k \ge 0} a_k b_k$.
 2. Find the sequence $b$ that corresponds to $J x$ for $x \in c$.
 3. Show that $J(c)$ is the set of the $b$ with $b_k \to b_0$. Find a $b$ outside $J(c)$, and the functional on $c^*$ that it gives.
-4. Let $T x = (\lim x, x_1 - \lim x, x_2 - \lim x, \ldots)$. Show that $T$ is an isomorphism of $c$ onto $c_0$, with $\lVert T x \rVert_\infty \le 2 \lVert x \rVert_\infty$ and $\lVert x \rVert_\infty \le 2 \lVert T x \rVert_\infty$. Deduce part 3 again from @prop:refl-c0-bidual and @prop:refl-isomorphic.
-5. Show that no linear isometry maps $c$ onto $c_0$. Compare the points of the two unit balls that are not the midpoint of two other points of the ball.
+4. Let $T x = (\lim x, x_1 - \lim x, x_2 - \lim x, \ldots)$ be the isomorphism of $c$ onto $c_0$ of @prop:bsp-c-c0. By part 1 and @prop:refl-c0-bidual, $T^{**}$ maps $\ell^\infty(\mathbb{N}_0)$ into $\ell^\infty$. Find $T^{**} b$, and show that $T^{**}$ maps $J(c)$ onto $J(c_0) = c_0$. Deduce again that $c$ is not reflexive.
+5. Let $b = (0, 1, 1, \ldots)$. Show that the distance from $b$ to $J(c)$ is $\frac12$. Find the distance from $T^{**} b$ to $c_0$ in $\ell^\infty$, and compare it with the distance from $\mathbf{1}$ to $c_0$. Deduce that $\lVert T^{**} \rVert \ge 2$.
 :::
 
 ::: exercise exr:refl-l1-dual {level=2}
 Prove @thm:refl-l1-dual for the Lebesgue measure on $[0, 1]$. Let $\varphi \in L^1[0, 1]^*$.
 
 1. Show that $\nu(A) = \varphi(\mathbf{1}_A)$ is a signed measure with $\nu \ll m$, and find an integrable $g$ with $\varphi(\mathbf{1}_A) = \int_A g$.
-2. Show that $|g| \le \lVert \varphi \rVert$ almost everywhere. Test $\varphi$ on $\mathbf{1}_B \operatorname{sgn} g$ with $B \subseteq \{ |g| > c \}$.
+2. Show that $|g| \le \lVert \varphi \rVert$ almost everywhere.
 3. Show that $\varphi = \varphi_g$ and $\lVert g \rVert_\infty = \lVert \varphi \rVert$.
+4. Let $\mu$ be the counting measure on the Borel sets of $[0, 1]$, which is not $\sigma$-finite, and let $N \subseteq [0, 1]$ be a set that is not a Borel set. Show that $\varphi(f) = \sum_{t \in N} f(t)$ is a bounded functional on $L^1(\mu)$, and that it is not $\varphi_g$ for any $g \in L^\infty(\mu)$.
 :::
 
 ::: exercise exr:refl-subspace {level=2}
@@ -64,7 +65,12 @@ Prove @thm:refl-subspace. Let $\Phi \in M^{**}$.
 :::
 
 ::: exercise exr:refl-ell1-explicit {level=2}
-The dual of $\ell^1$ is $\ell^\infty$ by @thm:bop-dual-ell1. Let $L$ be a Banach limit, and let $\Phi(\varphi_b) = L(b)$ for $b \in \ell^\infty$. Show that $\Phi \in (\ell^1)^{**}$ with $\lVert \Phi \rVert = 1$, and that $\Phi \ne J x$ for each $x \in \ell^1$. This proves again that $\ell^1$ is not reflexive, with an explicit vector of the bidual.
+By @thm:bop-dual-ell1, $(\ell^1)^{**}$ is $(\ell^\infty)^*$, and $J x$ is $\varphi_x(b) = \sum_k x_k b_k$. By @exr:hahn-ellinfty-annihilator, each $\Phi \in (\ell^\infty)^*$ is $\Phi = \varphi_x + \Psi$ in exactly one way, with $x_k = \Phi(e_k)$, $x \in \ell^1$, and $\Psi = 0$ on $c_0$.
+
+1. Show that $\lVert \Phi \rVert = \lVert x \rVert_1 + \lVert \Psi \rVert$.
+2. Show that the distance from $\Phi$ to $J(\ell^1)$ is $\lVert \Psi \rVert$, and that $J x$ is the only nearest point.
+3. Let $\Phi$ be a Banach limit. Find $x$, $\lVert \Phi - J x \rVert$ and the distance from $\Phi$ to $J(\ell^1)$. Deduce that $\ell^1$ is not reflexive.
+4. For the counting measure on $\mathbb{N}$, @thm:refl-ba writes $\Phi$ through the set function $\lambda(A) = \Phi(\mathbf{1}_A)$. Show that $\lambda$ is countably additive exactly when $\Psi = 0$.
 :::
 
 ::: exercise exr:refl-compute {level=2 compute=true}
@@ -97,7 +103,7 @@ Let $X$ and $Y$ be normed spaces, and give $X \times Y$ the norm $\lVert x \rVer
 :::
 
 ::: exercise exr:refl-kernel-l1 {level=2}
-In $L^1[0, 1]$ let $\varphi(f) = \int_0^1 t f(t) \, dt$, as in @exr:refl-l1-not-attained, and let $f_0 = 1$. Find the distance from $f_0$ to $\ker \varphi$. Show that no $f \in \ker \varphi$ attains it, and find $f_n \in \ker \varphi$ with $\lVert f_0 - f_n \rVert_1$ tending to the distance.
+In $L^1[0, 1]$ let $\varphi(f) = \int_0^1 t f(t) \, dt$, as in @exr:refl-l1-not-attained, and let $x_0 = 1$. Find the distance from $x_0$ to $\ker \varphi$. Show that no $f \in \ker \varphi$ attains it, and find $f_n \in \ker \varphi$ with $\lVert x_0 - f_n \rVert_1$ tending to the distance.
 :::
 
 ::: exercise exr:refl-lp-dual-convex {level=3}
@@ -112,7 +118,7 @@ This exercise proves @thm:refl-lp-dual for $1 < p < \infty$ and each measure, by
 Prove @lem:refl-helly.
 
 1. Show that condition 1 implies condition 2.
-2. Assume condition 2 and that $f_1, \dots, f_n$ are linearly independent. Let $T x = (f_1(x), \dots, f_n(x))$, and let $U$ be the image under $T$ of the open ball of the radius $M + \varepsilon$. Show that $U$ is convex and open in $\mathbb{R}^n$. If $c = (c_1, \dots, c_n) \notin U$, separate $c$ from $U$ by a linear functional on $\mathbb{R}^n$, and get a contradiction.
+2. Assume condition 2 and that $f_1, \dots, f_n$ are linearly independent. Let $T x = (f_1(x), \dots, f_n(x))$, and let $U$ be the image under $T$ of the open ball of the radius $M + \eta$. Show that $U$ is convex and open in $\mathbb{R}^n$. If $c = (c_1, \dots, c_n) \notin U$, separate $c$ from $U$ by a linear functional on $\mathbb{R}^n$, and get a contradiction.
 3. Remove the assumption of linear independence.
 :::
 
@@ -133,11 +139,12 @@ $$ |||x||| = \lVert x \rVert_\infty + \Big( \sum_{k \ge 1} 2^{-k} x_k^2 \Big)^{1
 :::
 
 ::: exercise exr:refl-linfty-dual-hb {level=3}
-This exercise proves the second claim of @prop:refl-linfty-dual with the Hahn-Banach theorem. Regard $C[0, 1]$ as a closed subspace of $L^\infty[0, 1]$.
+This exercise shows with the Hahn-Banach theorem, and without a Banach limit, that the image of $L^1[0, 1]$ in $L^\infty[0, 1]^*$ is a proper subspace. Then it measures how far the functional $\Lambda$ of Section 6.3 is from this image. Regard $C[0, 1]$ as a closed subspace of $L^\infty[0, 1]$.
 
 1. Show that the distance from $\mathbf{1}_{[0, 1/2]}$ to $C[0, 1]$ in $L^\infty$ is $\frac12$.
-2. Deduce a $\Lambda \in L^\infty[0, 1]^*$ that vanishes on $C[0, 1]$ and has $\Lambda(\mathbf{1}_{[0, 1/2]}) = \frac12$.
-3. Show that $\Lambda \ne \varphi_h$ for each $h \in L^1[0, 1]$.
+2. Deduce a $\Theta \in L^\infty[0, 1]^*$ that vanishes on $C[0, 1]$ and has $\Theta(\mathbf{1}_{[0, 1/2]}) = \frac12$.
+3. Show that $\Theta \ne \varphi_h$ for each $h \in L^1[0, 1]$.
+4. Show that $\lVert \Lambda - \varphi_h \rVert = 1 + \lVert h \rVert_1$ for each $h \in L^1[0, 1]$. Find the distance from $\Lambda$ to the image of $L^1[0, 1]$.
 :::
 
 ::: exercise exr:refl-small-p {level=3}

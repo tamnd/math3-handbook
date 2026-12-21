@@ -1,44 +1,59 @@
-"""N7, Chapter 6, fig:refl-uniform-convex. The slice where x_1 > 1 - delta of the unit disc and of the unit square.
+"""N7, Chapter 6, fig:refl-uniform-convex. Two unit vectors at the distance 1 and their midpoint, in the disc and in the square.
 
-For delta = 0.1 the slice of the disc is a cap; its diameter in the Euclidean norm is the chord at x_1 = 0.9, of the
-length 2 sqrt(1 - 0.81), about 0.87. The slice of the square is the strip [0.9, 1] x [-1, 1], and its diameter in
-the norm ||.||_inf is 2. The program checks both diameters on points of the two slices.
+In the disc, x = (sqrt3/2, 1/2) and y = (sqrt3/2, -1/2) have |x - y| = 1, and their midpoint (sqrt3/2, 0) lies at
+the depth 1 - sqrt3/2 below the sphere; by the parallelogram law each pair of unit vectors at the distance 1 has its
+midpoint on the circle of the radius sqrt3/2. In the square, x = (1, 1/2) and y = (1, -1/2) have ||x - y||_inf = 1,
+and their midpoint (1, 0) lies on the sphere. The program checks these numbers on many pairs of the circle.
 """
 
 import math
 
 from mhb.figlib import FULL, figure
 
-D = 0.1
-H = 1 - D
-N = 400
-ARC = [(math.cos(t), math.sin(t)) for t in (math.acos(H) * (2 * i / N - 1) for i in range(N + 1))]
-CAP = ARC + [ARC[0]]
-chord = 2 * math.sqrt(1 - H * H)
-assert abs(chord - 0.87) < 5e-3
-diam = max(math.dist(p, q) for p in ARC[::10] for q in ARC[::10])
-assert abs(diam - chord) < 1e-9
-STRIP = [(H, -1), (1, -1), (1, 1), (H, 1)]
-assert max(max(abs(p[0] - q[0]), abs(p[1] - q[1])) for p in STRIP for q in STRIP) == 2
+R = math.sqrt(3) / 2
+X, Y = (R, 0.5), (R, -0.5)
+assert abs(math.dist(X, Y) - 1) < 1e-12 and abs(math.hypot(*X) - 1) < 1e-12
+for i in range(360):
+    a = 2 * math.pi * i / 360
+    p, q = (math.cos(a), math.sin(a)), (math.cos(a + math.pi / 3), math.sin(a + math.pi / 3))
+    assert abs(math.dist(p, q) - 1) < 1e-12
+    assert abs(math.hypot((p[0] + q[0]) / 2, (p[1] + q[1]) / 2) - R) < 1e-12
+SX, SY = (1, 0.5), (1, -0.5)
+assert max(abs(SX[0] - SY[0]), abs(SX[1] - SY[1])) == 1
+assert max(abs((SX[0] + SY[0]) / 2), abs((SX[1] + SY[1]) / 2)) == 1
 
-ALT = ("Two panels. Left: the unit disc with a thin shaded cap at its right side, cut off by a dashed vertical "
-       "line at x_1 = 0.9; the cap is short. Right: the unit square with a thin shaded strip along its right side, "
-       "cut off by a dashed vertical line at x_1 = 0.9; the strip runs the full height of the square.")
+DISC = [(math.cos(2 * math.pi * i / 360), math.sin(2 * math.pi * i / 360)) for i in range(360)]
+INNER = [(R * x, R * y) for x, y in DISC]
+
+ALT = ("Two panels. Left: the unit disc, two points x and y on its circle at the distance 1, the chord between "
+       "them, and its midpoint m inside the disc; a dashed circle of radius about 0.87 passes through m, and a "
+       "short segment from m out to the circle marks the depth. Right: the unit square, two points x and y on its "
+       "right side at the distance 1, and their midpoint m, which lies on the same side.")
 
 
-def panel(c, ball, part, caption):
-    c.view(-1.3, 1.45, -1.3, 1.3)
-    c.path([(-1.25, 0), (1.4, 0)], color="muted", width=0.4)
-    c.path([(0, -1.25), (0, 1.25)], color="muted", width=0.4)
-    c.region(ball, color="series1", k=0.88, edge="series1", width=0.9)
-    c.region(part, color="series2", k=0.5, edge="series2", width=0.7)
-    c.segment((H, -1.25), (H, 1.25), color="muted", width=0.6, dash="dashed")
-    c.label((H, -1.25), "x_1 = 0.9", pos="left", size="scriptsize")
-    c.caption = caption
+def frame(c):
+    c.view(-1.3, 1.6, -1.3, 1.3)
+
+
+def pair(c, x, y):
+    m = ((x[0] + y[0]) / 2, (x[1] + y[1]) / 2)
+    c.segment(x, y, color="series2", width=0.9)
+    for p, name, pos in ((x, "x", "above right"), (y, "y", "below right"), (m, "m", "left")):
+        c.point(p, r=1.5)
+        c.label(p, name, pos=pos, size="scriptsize", gap=2)
+    return m
 
 
 @figure("n7-refl-uniform-convex", size=(FULL, 2.1), panels=2, share=True, aspect="equal", alt=ALT)
 def uniform_convex(left, right):
-    disc = [(math.cos(2 * math.pi * i / 360), math.sin(2 * math.pi * i / 360)) for i in range(360)]
-    panel(left, disc, CAP, r"$\lVert \cdot \rVert_2$: a cap")
-    panel(right, [(1, -1), (1, 1), (-1, 1), (-1, -1)], STRIP, r"$\lVert \cdot \rVert_\infty$: a strip")
+    frame(left)
+    left.region(DISC, color="series1", k=0.88, edge="series1", width=0.9)
+    left.path(INNER + [INNER[0]], color="muted", width=0.6, dash="dashed")
+    m = pair(left, X, Y)
+    left.segment(m, (1, 0), color="ink", width=1.1)
+    left.label((1, 0), r"\delta_X(1)", pos="right", size="scriptsize", gap=2)
+    left.caption = r"$\lVert \cdot \rVert_2$"
+    frame(right)
+    right.region([(1, -1), (1, 1), (-1, 1), (-1, -1)], color="series1", k=0.88, edge="series1", width=0.9)
+    pair(right, SX, SY)
+    right.caption = r"$\lVert \cdot \rVert_\infty$"

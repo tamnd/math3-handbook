@@ -6,14 +6,14 @@ title: Solutions
 
 ::: answer chk:refl-examples
 1. Let $f = \mathbf{1}_{[0, 1/2]}$. Then $\lVert f \rVert_p = 2^{-1/p}$ and $|f|^{p - 1} \operatorname{sgn} f = f$. So $u_f = 2^{(p - 1)/p} f = 2^{1/q} \mathbf{1}_{[0, 1/2]}$.
-2. Here $q = \frac43$, and $\lVert \varphi_g \rVert = \lVert g \rVert_{4/3} = \big( \int_0^1 t^{4/3} \, dt \big)^{3/4} = (\frac37)^{3/4}$. It is attained at the norming function of $g$ in $L^4$, which is $u_g = t^{1/3} / (\frac37)^{1/4}$.
+2. Here $q = \frac43$, and $\lVert \varphi_g \rVert = \lVert g \rVert_{4/3} = \big( \int_0^1 t^{8/3} \, dt \big)^{3/4} = (\frac{3}{11})^{3/4}$. It is attained at the norming function of $g$ in $L^4$. Since $q - 1 = \frac13$, it is $u_g = t^{2/3} / (\frac{3}{11})^{1/4}$.
 3. A function with $\int |f|^p \, d\mu < \infty$ has $f(a) = 0$, so $L^p(\mu) = \{ 0 \}$. Its dual is $\{ 0 \}$, and $L^q(\mu) = \{ 0 \}$ too. So $g \mapsto \varphi_g$ is an isometry, and there is no contradiction.
 :::
 
 ::: answer chk:refl-lp-dual
 1. $\varphi = \varphi_g$ with $g = 1$ on $[0, \frac12]$ and $g = -2$ on $(\frac12, 1]$. With $q = \frac32$, $\lVert \varphi \rVert = \lVert g \rVert_{3/2} = \big( \frac12 + \frac12 \cdot 2^{3/2} \big)^{2/3} = \big( \frac{1 + 2 \sqrt2}{2} \big)^{2/3}$.
 2. It uses that $\mathbf{1}_A \in L^p$ for each $A$, that uniform convergence of the $s_k$ gives convergence in $L^p$, that $\int_{E_n} |g|^q \le n^q \mu(E_n)$ is finite, and that the Radon-Nikodym theorem applies.
-3. $\lVert \varphi \rVert = \lVert t \rVert_{3/2} = \big( \int_0^1 t^{3/2} \, dt \big)^{2/3} = (\frac25)^{2/3}$.
+3. For $A = [0, x]$, $F(x) = \nu(A) = \int_0^{1/2} \min(t, x) \, dt$. This is $\frac{x}{2} - \frac{x^2}{2}$ for $x \le \frac12$, and $\frac18$ for $x \ge \frac12$. So $g(s) = \frac12 - s$ on $[0, \frac12]$ and $g = 0$ on $(\frac12, 1]$. With $q = \frac32$, $\lVert \varphi \rVert = \big( \int_0^{1/2} (\frac12 - s)^{3/2} \, ds \big)^{2/3} = \big( \frac25 \cdot 2^{-5/2} \big)^{2/3} = \frac{1}{2 \cdot 5^{2/3}} \approx 0.171$.
 :::
 
 ::: answer chk:refl-l1-dual
@@ -54,7 +54,7 @@ $\lVert f \rVert_3 = (\int_0^1 t^3)^{1/3} = 4^{-1/3}$, so $u_f = t^2 / \lVert f 
 
 ::: solution exr:refl-c-attain
 1. $|\psi(x)| \le \sum_k 2^{-k} |x_k| \le \lVert x \rVert_\infty$, and $\mathbf{1} \in c \subseteq \ell^\infty$ gives $\psi(\mathbf{1}) = 1$.
-2. No, by @ex:bsp-no-nearest: $\psi(x) = 1$ needs $\lVert x \rVert_\infty > 1$ in $c_0$.
+2. On both spaces $\lVert \psi \rVert = 1$ and $\psi(e_1) = \frac12$, so the distance is $\frac12$ by @eq:refl-kernel-distance. Let $z \in \ker \psi$ with $\lVert e_1 - z \rVert_\infty = \frac12$. Then $u = 2 (e_1 - z)$ has $\lVert u \rVert_\infty = 1$ and $\psi(u) = 1$, and this forces $u_k = 1$ for each $k$. So $z = e_1 - \frac12 \mathbf{1} = (\frac12, -\frac12, -\frac12, \ldots)$. In $c$ this is the only nearest point. In $c_0$ there is none, since $\mathbf{1} \notin c_0$.
 3. James's theorem says that a space that is not reflexive has some bounded functional that does not attain its norm. It does not say that each functional fails. Part 4 gives such a functional on $c$.
 4. $|\chi(x)| \le \lVert x \rVert_\infty + |\lim x| \le 2 \lVert x \rVert_\infty$. Let $x^{(n)}$ be $1$ for $k \le n$ and $-1$ for $k > n$. Then $\chi(x^{(n)}) = (1 - 2^{-n}) - 2^{-n} + 1 = 2 - 2^{1 - n} \to 2$. If $\lVert x \rVert_\infty \le 1$ and $\chi(x) = 2$, then $\psi(x) = 1$ and $\lim x = -1$. But $\psi(x) = 1$ forces $x_k = 1$ for each $k$.
 :::
@@ -81,14 +81,17 @@ On $L^1$: $\lVert w \rVert_\infty = 1$, and the norm is not attained, as in @exr
 1. The map $a \mapsto f_a$ is an isometric isomorphism of $\ell^1(\mathbb{N}_0)$ onto $c^*$. By @thm:bop-dual-ell1, on the index set $\mathbb{N}_0$, each functional on $\ell^1(\mathbb{N}_0)$ is $a \mapsto \sum_{k \ge 0} a_k b_k$ for one $b \in \ell^\infty(\mathbb{N}_0)$, with the norm $\lVert b \rVert_\infty$. Composing the two maps gives the claim.
 2. $(J x)(f_a) = f_a(x) = a_0 \lim x + \sum_{k \ge 1} a_k x_k$. So $b_0 = \lim x$ and $b_k = x_k$ for $k \ge 1$.
 3. By part 2, each $J x$ has $b_k = x_k \to \lim x = b_0$. Conversely, if $b_k \to b_0$, then $x = (b_1, b_2, \ldots) \in c$ has $J x = b$. The sequence $b = (0, 1, 1, \ldots)$ has $b_k \to 1 \ne 0$, so it is outside $J(c)$. It gives the functional $f_a \mapsto \sum_{k \ge 1} a_k$. So $c$ is not reflexive.
-4. $|\lim x| \le \lVert x \rVert_\infty$ and $|x_k - \lim x| \le 2 \lVert x \rVert_\infty$, and $x_k - \lim x \to 0$, so $T x \in c_0$. Let $z \in c_0$, and let $x_k = z_{k + 1} + z_1$. Then $x \in c$ with $\lim x = z_1$, and $T x = z$. So $T$ is onto, and $|x_k| \le 2 \lVert z \rVert_\infty$. The space $c_0$ is not reflexive (@prop:refl-c0-bidual), so neither is $c$, by @prop:refl-isomorphic.
-5. In $c$ the sequence $\mathbf{1}$ is not such a midpoint: if $\mathbf{1} = \frac12 (y + z)$ with $\lVert y \rVert_\infty, \lVert z \rVert_\infty \le 1$, then $y_k = z_k = 1$ for each $k$, so $y = z$. In $c_0$ each $x$ of the unit ball is such a midpoint: some $|x_k| < \frac12$, and $x = \frac12 \big( (x + \frac12 e_k) + (x - \frac12 e_k) \big)$. A linear isometry onto $c_0$ would map $\mathbf{1}$ to a point of the unit ball of $c_0$ that is not such a midpoint.
+4. Each $a \in \ell^1$ acts on $c_0$ by $z \mapsto \sum_{k \ge 1} a_k z_k$. Then $(T^* a)(x) = a_1 \lim x + \sum_{k \ge 1} a_{k + 1} (x_k - \lim x)$, so $T^* a = f_{a'}$ with $a'_0 = a_1 - \sum_{k \ge 2} a_k$ and $a'_k = a_{k + 1}$ for $k \ge 1$. For $b \in \ell^\infty(\mathbb{N}_0)$,
+$$ (T^{**} b)(a) = \sum_{k \ge 0} a'_k b_k = a_1 b_0 + \sum_{k \ge 2} a_k (b_{k - 1} - b_0) . $$
+So $T^{**} b = (b_0, b_1 - b_0, b_2 - b_0, \ldots)$, the formula of $T$ with $b_0$ in place of $\lim x$. It is onto $\ell^\infty$, with the inverse $z \mapsto (z_1, z_2 + z_1, z_3 + z_1, \ldots)$. By part 3, $b \in J(c)$ exactly when $b_k \to b_0$, that is, when $T^{**} b \in c_0$. So $T^{**}$ maps $J(c)$ onto $c_0$, and the rest of $c^{**}$ onto $\ell^\infty \setminus c_0$. This set is not empty, so $J(c) \ne c^{**}$.
+5. Let $\beta \in J(c)$, so $\beta_k \to \beta_0$. Then $\lVert b - \beta \rVert_\infty \ge \max \big( |\beta_0|, \lim_k |1 - \beta_k| \big) = \max(|\beta_0|, |1 - \beta_0|) \ge \frac12$, and $\beta = \frac12 \mathbf{1}$ gives $\frac12$. By part 4, $T^{**} b = (0, 1, 1, \ldots)$. Each $z \in c_0$ has $\lVert T^{**} b - z \rVert_\infty \ge \lim_k |1 - z_k| = 1$, and $z = 0$ gives $1$. The same argument gives the distance $1$ from $\mathbf{1}$ to $c_0$. Since $T^{**}$ maps $J(c)$ onto $c_0$, $1 = \operatorname{dist}(T^{**} b, c_0) \le \lVert T^{**} \rVert \operatorname{dist}(b, J(c)) = \frac12 \lVert T^{**} \rVert$. So $T^{**}$ doubles this distance, and $\lVert T^{**} \rVert \ge 2$.
 :::
 
 ::: solution exr:refl-l1-dual
 1. Each $\mathbf{1}_A$ lies in $L^1$, and $\nu$ is additive since $\varphi$ is linear. For disjoint $A_k$ with the union $A$ and $B_n = A_1 \cup \dots \cup A_n$, $\lVert \mathbf{1}_A - \mathbf{1}_{B_n} \rVert_1 = m(A \setminus B_n) \to 0$, so $\nu(B_n) \to \nu(A)$. If $m(A) = 0$, then $\mathbf{1}_A = 0$ in $L^1$ and $\nu(A) = 0$. The Radon-Nikodym theorem (@thm:radn-radon-nikodym) gives $g$.
 2. Let $c > \lVert \varphi \rVert$, and suppose $B = \{ |g| > c \}$ has $m(B) > 0$. The function $f = m(B)^{-1} \mathbf{1}_B \operatorname{sgn} g$ has $\lVert f \rVert_1 = 1$. Part 1 and linearity give $\varphi(f) = m(B)^{-1} \int_B |g| > c$, which is impossible.
 3. By part 1 and linearity, $\varphi(s) = \int s g$ for each simple $s$. Both $\varphi$ and $\varphi_g$ are bounded, by part 2 and Hölder's inequality, and the simple functions are dense in $L^1$ (@thm:lsp-dense). So $\varphi = \varphi_g$. Part 2 gives $\lVert g \rVert_\infty \le \lVert \varphi \rVert$, and Hölder's inequality gives $\lVert \varphi \rVert \le \lVert g \rVert_\infty$.
+4. A Borel function $f$ with $\int |f| \, d\mu = \sum_t |f(t)| < \infty$ is $\ne 0$ at countably many points only. So the sum converges absolutely, and $|\varphi(f)| \le \sum_t |f(t)| = \lVert f \rVert_1$. The only $\mu$-null set is $\varnothing$, so $L^\infty(\mu)$ is the space of the bounded Borel functions. If $\varphi = \varphi_g$, then $g(t) = \varphi_g(\mathbf{1}_{\{t\}}) = \varphi(\mathbf{1}_{\{t\}}) = \mathbf{1}_N(t)$ for each $t$. So $g = \mathbf{1}_N$, which is not a Borel function, a contradiction.
 :::
 
 ::: solution exr:refl-subspace
@@ -98,11 +101,14 @@ On $L^1$: $\lVert w \rVert_\infty = 1$, and the norm is not attained, as in @exr
 :::
 
 ::: solution exr:refl-ell1-explicit
-The map $b \mapsto \varphi_b$ is an isometric isomorphism of $\ell^\infty$ onto $(\ell^1)^*$, so $\Phi$ is a well-defined linear functional. $|\Phi(\varphi_b)| = |L(b)| \le \lVert b \rVert_\infty = \lVert \varphi_b \rVert$, and $\Phi(\varphi_{\mathbf{1}}) = L(\mathbf{1}) = 1$. So $\lVert \Phi \rVert = 1$. Suppose $\Phi = J x$ with $x \in \ell^1$. Then $L(b) = \sum_k x_k b_k$ for each $b$. The sequence $e_k$ tends to $0$, so $L(e_k) = 0$ by @thm:hahn-banach-limit-exists, and $x_k = 0$. So $x = 0$, but $L(\mathbf{1}) = 1$.
+1. The triangle inequality and $\lVert \varphi_x \rVert = \lVert x \rVert_1$ give $\le$. Let $\eta > 0$. Choose $n$ with $\sum_{k > n} |x_k| < \eta$, and $b$ with $\lVert b \rVert_\infty \le 1$ and $\Psi(b) > \lVert \Psi \rVert - \eta$. Let $b'_k = \operatorname{sgn} x_k$ for $k \le n$ and $b'_k = b_k$ for $k > n$. Then $\lVert b' \rVert_\infty \le 1$, and $b' - b$ has finitely many terms $\ne 0$, so $\Psi(b') = \Psi(b)$. Also $\varphi_x(b') \ge \sum_{k \le n} |x_k| - \sum_{k > n} |x_k| \ge \lVert x \rVert_1 - 2 \eta$. So $\Phi(b') \ge \lVert x \rVert_1 + \lVert \Psi \rVert - 3 \eta$.
+2. For $y \in \ell^1$, $\Phi - J y = \varphi_{x - y} + \Psi$ is the decomposition of $\Phi - J y$. By part 1, $\lVert \Phi - J y \rVert = \lVert x - y \rVert_1 + \lVert \Psi \rVert$. This is at least $\lVert \Psi \rVert$, with equality exactly when $y = x$.
+3. $\Phi(e_k) = 0$ by @thm:hahn-banach-limit-exists, since $e_k \to 0$. So $x = 0$ and $\Psi = \Phi$. Since $|\Phi(b)| \le \lVert b \rVert_\infty$ and $\Phi(\mathbf{1}) = 1$, $\lVert \Phi - J x \rVert = \lVert \Phi \rVert = 1$, and by part 2 the distance from $\Phi$ to $J(\ell^1)$ is $1$. So $\Phi \notin J(\ell^1)$, and $\ell^1$ is not reflexive.
+4. $\lambda(A) = \sum_{k \in A} x_k + \Psi(\mathbf{1}_A)$. The first term is countably additive, since $x \in \ell^1$. So $\lambda$ is countably additive exactly when $\lambda_\Psi(A) = \Psi(\mathbf{1}_A)$ is. If $\Psi = 0$, it is. Let $\Psi \ne 0$. The sequences with finitely many values are dense in $\ell^\infty$, so $\lambda_\Psi(A) \ne 0$ for some $A$. But $\lambda_\Psi(\{ k \}) = \Psi(e_k) = 0$ for each $k$. If $\lambda_\Psi$ were countably additive, then $\lambda_\Psi(A) = \sum_{k \in A} \lambda_\Psi(\{ k \}) = 0$.
 :::
 
 ::: solution exr:refl-compute
-1. With $K = 720$ angles, `Modulus` gave $0.00524$, $0.04354$, $0.16694$ for $p = 3$ and $0.00098$, $0.01601$, $0.09072$ for $p = 4$. The formula gives the same numbers within $2 \cdot 10^{-5}$. For $p \ge 2$ the bound from the proof of @prop:bsp-clarkson is the modulus of the plane.
+1. With $K = 720$ angles, `Modulus` gave $0.00524$, $0.04354$, $0.16694$ for $p = 3$ and $0.00098$, $0.01601$, $0.09072$ for $p = 4$. For $p = 4$, the values at $\varepsilon = \frac12$ and $\varepsilon = 1$ are the numbers of @chk:bsp-convexity and @ex:bsp-delta-numbers. The formula gives the same numbers within $2 \cdot 10^{-5}$. For $p \ge 2$ the bound from the proof of @prop:bsp-clarkson is the modulus of the plane.
 2. For $p = \frac32$ the program gave $0.01588$, $0.06712$, $0.17378$, and the bound with $q = 3$ is $0.00524$, $0.04353$, $0.16694$. The modulus is larger, and the bound is not sharp for $p < 2$.
 3. The program gave $\delta_X(1) \approx 0.0132$, $0.00131$ and $0.000131$. The modulus tends to $0$ as $p \to 1$, about like $0.13 (p - 1)$. For $\ell^1$ in the plane, $\delta_X(1) = 0$ by @chk:refl-milman-pettis.
 :::
@@ -139,7 +145,7 @@ The code was checked with Lean 4.36.0 and Mathlib.
 :::
 
 ::: solution exr:refl-kernel-l1
-By @exr:refl-l1-not-attained, $\lVert \varphi \rVert = 1$, and $\varphi$ does not attain its norm. Since $\varphi(f_0) = \frac12$, @eq:refl-kernel-distance gives the distance $\frac12$, and by @prop:refl-no-nearest no point of $\ker \varphi$ attains it. Let $u_n = n \mathbf{1}_{[1 - 1/n, 1]}$, with $\lVert u_n \rVert_1 = 1$ and $\varphi(u_n) = 1 - \frac{1}{2n}$. As in the proof of @prop:refl-no-nearest, $f_n = f_0 - c_n u_n$ with $c_n = \varphi(f_0) / \varphi(u_n) = \frac{n}{2n - 1}$ lies in $\ker \varphi$, and $\lVert f_0 - f_n \rVert_1 = c_n \to \frac12$.
+By @exr:refl-l1-not-attained, $\lVert \varphi \rVert = 1$, and $\varphi$ does not attain its norm. Since $\varphi(x_0) = \frac12$, @eq:refl-kernel-distance gives the distance $\frac12$, and by @prop:refl-no-nearest no point of $\ker \varphi$ attains it. Let $u_n = n \mathbf{1}_{[1 - 1/n, 1]}$, with $\lVert u_n \rVert_1 = 1$ and $\varphi(u_n) = 1 - \frac{1}{2n}$. As in the proof of @prop:refl-no-nearest, $f_n = x_0 - c_n u_n$ with $c_n = \varphi(x_0) / \varphi(u_n) = \frac{n}{2n - 1}$ lies in $\ker \varphi$, and $\lVert x_0 - f_n \rVert_1 = c_n \to \frac12$.
 :::
 
 ::: solution exr:refl-lp-dual-convex
@@ -149,8 +155,8 @@ By @exr:refl-l1-not-attained, $\lVert \varphi \rVert = 1$, and $\varphi$ does no
 :::
 
 ::: solution exr:refl-helly
-1. With $x$ as in condition 1, $|\sum_i a_i c_i| = |(\sum_i a_i f_i)(x)| \le (M + \varepsilon) \lVert \sum_i a_i f_i \rVert$. Let $\varepsilon \to 0$.
-2. The map $T$ is onto $\mathbb{R}^n$: otherwise some $a \ne 0$ is orthogonal to $T(X)$, and then $\sum_i a_i f_i = 0$. Choose $x_j$ with $T x_j = e_j$. The set $U$ is convex. If $x$ is in the open ball, so is $x + \sum_j t_j x_j$ for small $t$, and $T$ maps it to $T x + t$. So $U$ is open. If $c \notin U$, then @thm:hahn-separation-open in $\mathbb{R}^n$ gives $a \ne 0$ with $\sum_i a_i u_i < \sum_i a_i c_i$ for $u \in U$. The supremum of the left side over $U$ is $(M + \varepsilon) \lVert \sum_i a_i f_i \rVert$. With condition 2, $(M + \varepsilon) \lVert \sum_i a_i f_i \rVert \le M \lVert \sum_i a_i f_i \rVert$, so $\sum_i a_i f_i = 0$, and $a = 0$ by independence. So $c \in U$.
+1. With $x$ as in condition 1, $|\sum_i a_i c_i| = |(\sum_i a_i f_i)(x)| \le (M + \eta) \lVert \sum_i a_i f_i \rVert$. Let $\eta \to 0$.
+2. The map $T$ is onto $\mathbb{R}^n$: otherwise some $a \ne 0$ is orthogonal to $T(X)$, and then $\sum_i a_i f_i = 0$. Choose $x_j$ with $T x_j = e_j$. The set $U$ is convex. If $x$ is in the open ball, so is $x + \sum_j t_j x_j$ for small $t$, and $T$ maps it to $T x + t$. So $U$ is open. If $c \notin U$, then @thm:hahn-separation-open in $\mathbb{R}^n$ gives $a \ne 0$ with $\sum_i a_i u_i < \sum_i a_i c_i$ for $u \in U$. The supremum of the left side over $U$ is $(M + \eta) \lVert \sum_i a_i f_i \rVert$. With condition 2, $(M + \eta) \lVert \sum_i a_i f_i \rVert \le M \lVert \sum_i a_i f_i \rVert$, so $\sum_i a_i f_i = 0$, and $a = 0$ by independence. So $c \in U$.
 3. If all $f_i = 0$, condition 2 gives $c = 0$, and $x = 0$ works. Otherwise choose a maximal independent subfamily $f_{i_1}, \dots, f_{i_r}$, and write $f_j = \sum_l \lambda_{j l} f_{i_l}$. Condition 2 with $a = e_j - \sum_l \lambda_{j l} e_{i_l}$ gives $c_j = \sum_l \lambda_{j l} c_{i_l}$. The vector $x$ of part 2 for the subfamily then has $f_j(x) = c_j$ for each $j$.
 :::
 
@@ -167,8 +173,9 @@ By @exr:refl-l1-not-attained, $\lVert \varphi \rVert = 1$, and $\varphi$ does no
 
 ::: solution exr:refl-linfty-dual-hb
 1. The constant $\frac12$ is at the distance $\frac12$. Let $f$ be continuous, let $v = f(\frac12)$, and let $\eta > 0$. By continuity, $|1 - f| > |1 - v| - \eta$ on an interval to the left of $\frac12$, and $|f| > |v| - \eta$ on an interval to the right. Both intervals have positive measure. So $\lVert \mathbf{1}_{[0, 1/2]} - f \rVert_\infty \ge \max(|1 - v|, |v|) - \eta \ge \frac12 - \eta$.
-2. By @prop:hahn-distance there is a $\Lambda \in L^\infty[0, 1]^*$ with $\Lambda = 0$ on $C[0, 1]$, $\lVert \Lambda \rVert \le 1$ and $\Lambda(\mathbf{1}_{[0, 1/2]}) = \frac12$.
-3. Suppose $\Lambda = \varphi_h$. Then $\int f h = 0$ for each continuous $f$. Each $\mathbf{1}_{[a, b]}$ is the limit at each point of continuous functions $f_n$ with $|f_n| \le 1$. By dominated convergence $\int_a^b h = 0$. So $\int_0^x h = 0$ for each $x$, and $h = 0$ almost everywhere by @thm:ldiff-ftc. Then $\varphi_h(\mathbf{1}_{[0, 1/2]}) = 0 \ne \frac12$.
+2. By @prop:hahn-distance there is a $\Theta \in L^\infty[0, 1]^*$ with $\Theta = 0$ on $C[0, 1]$, $\lVert \Theta \rVert \le 1$ and $\Theta(\mathbf{1}_{[0, 1/2]}) = \frac12$.
+3. Suppose $\Theta = \varphi_h$. Then $\int f h = 0$ for each continuous $f$. Each $\mathbf{1}_{[a, b]}$ is the limit at each point of continuous functions $f_n$ with $|f_n| \le 1$. By dominated convergence $\int_a^b h = 0$. So $\int_0^x h = 0$ for each $x$, and $h = 0$ almost everywhere by @thm:ldiff-ftc. Then $\varphi_h(\mathbf{1}_{[0, 1/2]}) = 0 \ne \frac12$.
+4. $\lVert \Lambda - \varphi_h \rVert \le \lVert \Lambda \rVert + \lVert \varphi_h \rVert = 1 + \lVert h \rVert_1$, by @prop:refl-linfty-dual and @prop:refl-holder-norm. Let $\eta > 0$, and choose $c \in (0, 1)$ with $\int_0^c |h| < \eta$, by dominated convergence. Let $f = \mathbf{1}_{[0, c]} - \mathbf{1}_{(c, 1]} \operatorname{sgn} h$, with $\lVert f \rVert_\infty \le 1$. For $n > 1/c$, $a_n(f) = 1$, so $\Lambda(f) = 1$. Also $\int f h = \int_0^c h - \int_c^1 |h| \le 2 \eta - \lVert h \rVert_1$. So $(\Lambda - \varphi_h)(f) \ge 1 + \lVert h \rVert_1 - 2 \eta$. The distance from $\Lambda$ to the image of $L^1$ is $1$, attained only at $h = 0$. This proves the second claim of @prop:refl-linfty-dual again.
 :::
 
 ::: solution exr:refl-small-p

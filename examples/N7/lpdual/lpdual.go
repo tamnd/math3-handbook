@@ -119,13 +119,13 @@ func sgnMean(cuts, vals []float64, a, b float64) float64 {
 func Attain(cuts, vals []float64, n, m int) (float64, float64) {
 	// region attain
 	h := 1 / (2 * float64(n))
-	norm, value := 0.0, 0.0
+	total, value := 0.0, 0.0
 	for j := 0; j < m; j++ {
 		t := (float64(j) + 0.5) / float64(m)
 		w := step(cuts, vals, t)
-		norm += math.Abs(w) / float64(m)
+		total += math.Abs(w) / float64(m)
 		value += sgnMean(cuts, vals, t-h, t+h) * w / float64(m)
 	}
-	return norm, value
+	return total, value
 	// endregion
 }
