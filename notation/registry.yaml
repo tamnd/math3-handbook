@@ -7341,6 +7341,31 @@ symbols:
     meaning: the cup product of two cochains or of two cohomology classes
     concept: cup-product
     volume: G5
+  # G5 Algebraic Topology, Chapter 11
+  - latex: '[M]'
+    meaning: the fundamental class of a closed oriented manifold M
+    concept: fundamental-class
+    volume: G5
+  - latex: '. \frown .'
+    meaning: the cap product of a cochain and a chain, or of a cohomology class and a homology class
+    concept: cap-product
+    volume: G5
+  - latex: '\varinjlim'
+    meaning: the direct limit of a directed system of abelian groups
+    concept: direct-limit-of-groups
+    volume: G5
+  - latex: 'H^{.}_c(.)'
+    meaning: the cohomology with compact supports H^k_c(M; R) of a manifold M
+    concept: cohomology-with-compact-supports
+    volume: G5
+  - latex: 'D_M'
+    meaning: the Poincaré duality map from H^k_c(M; R) to H_(n-k)(M; R) of an oriented manifold M
+    concept: homological-poincare-duality
+    volume: G5
+  - latex: 'Q_M'
+    meaning: the intersection form of a closed oriented manifold M of even dimension
+    concept: intersection-form
+    volume: G5
   # C5 Data Analysis, Chapter 9
   - latex: '\operatorname{RatioCut}(.)'
     meaning: the ratio cut of a partition of the vertices, the sum of w(A_j, complement of A_j) / |A_j|
