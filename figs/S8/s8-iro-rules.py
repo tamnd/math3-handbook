@@ -80,8 +80,8 @@ def game(c):
              at=(2.3, 0.7), w=0.95, blank=((1, 4),))
     # the hidden rule: a folded card with a question mark
     c.polygon([(0, -0.6), (1.6, -0.6), (1.6, 0.6), (0, 0.6)], color="ink", width=0.8, fill=tint("accent", 0.6))
-    c.polygon([(1.2, 0.6), (1.6, 0.6), (1.6, 0.2)], color="ink", width=0.5, fill="white")
-    c.text((0.8, 0.35), "my rule", size="normalsize")
+    c.polygon([(1.35, 0.6), (1.6, 0.6), (1.6, 0.35)], color="ink", width=0.5, fill="white")
+    c.text((0.8, 0.3), "my rule", size="normalsize")
     c.label((0.75, -0.15), "?", pos="center", size="Huge")
 
 

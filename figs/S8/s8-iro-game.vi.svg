@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.62pt" height="72.29pt" viewBox="0 0 377.62 72.29">
 <!-- figure s8-iro-game from figs/S8/s8-iro-rules.py, function game; fig:iro-game -->
-<metadata id="m3-figure">{"name": "s8-iro-game", "source": "figs/S8/s8-iro-rules.py", "function": "game", "labels": ["fig:iro-game"], "sha256": "2427a4ea9e234507439c725e1a1c5d62eaf9269b2e81b70311eca2a912a7a67c"}</metadata>
+<metadata id="m3-figure">{"name": "s8-iro-game", "source": "figs/S8/s8-iro-rules.py", "function": "game", "labels": ["fig:iro-game"], "sha256": "75ce50199826931c3e4b063565228c832bd7201d30dc1d1694e919740008a8b5"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -98,7 +98,7 @@
 <path fill="none" stroke-width="0.697" stroke="#892c96" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 368.08 -61.99 L 368.71 -61.91 L 369.3 -61.68 L 369.78 -61.28 L 370.18 -60.78 L 370.41 -60.21 L 370.49 -59.58 L 370.49 -42.12 L 370.41 -41.5 L 370.18 -40.93 L 369.78 -40.42 L 369.3 -40.03 L 368.71 -39.8 L 368.08 -39.72 L 340.47 -39.72 L 339.85 -39.8 L 339.25 -40.03 L 338.77 -40.42 L 338.38 -40.93 L 338.12 -41.5 L 338.06 -42.12 L 338.06 -59.58 L 338.12 -60.21 L 338.38 -60.78 L 338.77 -61.28 L 339.25 -61.68 L 339.85 -61.91 L 340.47 -61.99 Z M 368.08 -61.99 " transform="matrix(0.99, 0, 0, -0.99, -0.251, 2.222)"/>
 </g>
 <path fill="#d0abd5" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 4.31 -62.96 L 81.81 -62.96 L 81.81 -4.85 L 4.31 -4.85 Z M 4.31 -62.96 " transform="matrix(0.99, 0, 0, -0.99, -0.251, 2.222)"/>
-<path fill="#ffffff" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 62.45 -4.85 L 81.81 -4.85 L 81.81 -24.21 Z M 62.45 -4.85 " transform="matrix(0.99, 0, 0, -0.99, -0.251, 2.222)"/>
+<path fill="#ffffff" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 69.71 -4.85 L 81.81 -4.85 L 81.81 -16.95 Z M 69.71 -4.85 " transform="matrix(0.99, 0, 0, -0.99, -0.251, 2.222)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="133.696" y="23.164"/>
 <use xlink:href="#glyph-0-1" x="139.686" y="23.164"/>
@@ -144,23 +144,23 @@
 <use xlink:href="#glyph-1-6" x="305.023" y="56.133"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="14.109" y="21.514"/>
-<use xlink:href="#glyph-2-1" x="19.071" y="21.514"/>
-<use xlink:href="#glyph-2-2" x="24.31" y="21.514"/>
+<use xlink:href="#glyph-2-0" x="14.109" y="23.9"/>
+<use xlink:href="#glyph-2-1" x="19.071" y="23.9"/>
+<use xlink:href="#glyph-2-2" x="24.31" y="23.9"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="31.857" y="21.514"/>
-<use xlink:href="#glyph-2-4" x="34.975" y="21.514"/>
-<use xlink:href="#glyph-2-5" x="39.484" y="21.514"/>
+<use xlink:href="#glyph-2-3" x="31.857" y="23.9"/>
+<use xlink:href="#glyph-2-4" x="34.975" y="23.9"/>
+<use xlink:href="#glyph-2-5" x="39.484" y="23.9"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="46.173" y="21.514"/>
-<use xlink:href="#glyph-2-6" x="50.395" y="21.514"/>
-<use xlink:href="#glyph-2-7" x="55.634" y="21.514"/>
+<use xlink:href="#glyph-2-5" x="46.173" y="23.9"/>
+<use xlink:href="#glyph-2-6" x="50.395" y="23.9"/>
+<use xlink:href="#glyph-2-7" x="55.634" y="23.9"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="62.609" y="21.514"/>
-<use xlink:href="#glyph-2-8" x="65.726" y="21.514"/>
+<use xlink:href="#glyph-2-3" x="62.609" y="23.9"/>
+<use xlink:href="#glyph-2-8" x="65.726" y="23.9"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="34.665" y="50.946"/>

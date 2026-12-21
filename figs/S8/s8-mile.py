@@ -85,7 +85,9 @@ def pie(c):
         c.polygon(pts, color="ink", width=0.6, fill=tint(col, 0.55))
         m = math.radians((a + b) / 2)
         if n >= 6:
-            c.label((0.55 * r * math.cos(m), 0.55 * r * math.sin(m)), word, pos="center", size="footnotesize",
+            # the long word "swimming" turns 10 degrees away from the vertical edge, so it does not touch it
+            mt, rt = (m - math.radians(10), 0.58) if word == "swimming" else (m, 0.55)
+            c.label((rt * r * math.cos(mt), rt * r * math.sin(mt)), word, pos="center", size="footnotesize",
                     math=False)
         else:
             c.path([(0.8 * r * math.cos(m), 0.8 * r * math.sin(m)), (1.2 * r * math.cos(m), 1.2 * r * math.sin(m))],
