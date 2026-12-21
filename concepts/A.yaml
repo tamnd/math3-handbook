@@ -5535,7 +5535,6 @@
     vi: [các số Kostka]
   home: A8/09-young-tableaux/05-ytab-rules
   prerequisites: [semistandard-tableau, young-diagram]
-  mathlib: SemistandardYoungTableau
 - id: young-rule
   term:
     en: Young's rule

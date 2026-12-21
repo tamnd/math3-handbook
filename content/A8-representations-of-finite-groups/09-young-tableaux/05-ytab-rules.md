@@ -78,7 +78,7 @@ The orbits of $S_\mu$ on the tabloids of shape $\lambda$ correspond to the row c
 Let $T$ be one of our fillings, and $U = T \circ q$. In column $c$ of $T$, the $a_c(k)$ entries $\le k$ occupy the top $a_c(k)$ boxes. In column $c$ of $U$ they are anywhere, so at most $\min(a_c(k), r)$ of them lie in the first $r$ rows. Summing over $c$, $m_{rk}(U) \le m_{rk}(T)$. If equality holds for all $r$ and $k$, then each column of $U$ has its entries $\le k$ on top, for each $k$, so it increases and $U = T$. The entries of a column of $T$ are distinct, so this happens only for $q = 1$. Hence $O_{[T]}$ occurs in $E_T$ with a nonzero coefficient, and every other $O_{[U]}$ in $E_T$ has $[U] \triangleleft [T]$. Since the rows of $T$ increase, $T$ is determined by $[T]$. Now the argument for independence in @thm:ytab-standard-basis applies to a maximal $[T]$ in a relation $\sum b_T E_T = 0$.
 :::
 
-A vector $v \in (S^\lambda)^{S_\mu}$ defines the homomorphism $M^\mu \to S^\lambda$ that sends the tabloid with the rows $R_1, \dots, R_l$ to $v$. These are the homomorphisms of James, and the $E_T$ give a basis of them.
+A vector $v \in (S^\lambda)^{S_\mu}$ defines the homomorphism $M^\mu \to S^\lambda$ that sends the tabloid with the rows $R_1, \dots, R_l$ to $v$. Up to taking adjoints, these are the semistandard homomorphisms $S^\lambda \to M^\mu$ of James, and the $E_T$ give a basis of them.
 
 This is **Young's rule**. By the remarks after @def:ytab-kostka, it refines @prop:symr-triangular: the integer $m_{\mu\lambda}$ there is $K_{\lambda\mu}$. For $\mu = (2, 1, 1)$, the fillings $1123$, $112|3$, $113|2$, $11|23$ and $11|2|3$ give
 $$ \xi^{(2, 1, 1)} = \chi^{(4)} + 2\chi^{(3, 1)} + \chi^{(2, 2)} + \chi^{(2, 1, 1)} , $$

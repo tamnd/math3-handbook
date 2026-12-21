@@ -72,7 +72,7 @@ This is Young's natural representation. It improves @cor:ytab-rational from rati
 
 ## Computing the matrices
 
-The proof of independence also finds coordinates. Write a tabloid as the word of the rows of $1, 2, \dots, n$. If $\{s\} \triangleright \{t\}$, then at the first number $k$ in different rows, part 1 of the lemma shows that $k$ lies higher in $\{s\}$. So the word of $\{s\}$ is smaller in lexicographic order. Hence, for $v = \sum_t c_t e_t$ over standard $t$, the tabloid of $v$ with the smallest word is $\{t\}$ for some $t$ with $c_t \ne 0$, and its coefficient in $v$ is $c_t$.
+The proof of independence also finds coordinates. Write a tabloid as the word of the rows of $1, 2, \dots, n$. If $\{s\} \triangleright \{t\}$, then at the first number $k$ in different rows, the definition of $m_{ik}$ shows that $k$ lies higher in $\{s\}$. So the word of $\{s\}$ is smaller in lexicographic order. Hence, for $v = \sum_t c_t e_t$ over standard $t$, the tabloid of $v$ with the smallest word is $\{t\}$ for some $t$ with $c_t \ne 0$, and its coefficient in $v$ is $c_t$.
 
 ::: algorithm alg:ytab-specht (Matrices of a Specht module)
 Input: a partition $\lambda$ of $n$ and $\sigma \in S_n$. Output: the matrix of $\sigma$ on $S^\lambda$ in the basis of the standard polytabloids.

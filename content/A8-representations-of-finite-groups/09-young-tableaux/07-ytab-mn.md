@@ -9,7 +9,7 @@ The hook length formula gives $\chi^\lambda(1)$. The values of $\chi^\lambda$ at
 Let $\nu \subseteq \lambda$ be partitions, with the diagram of $\nu$ inside that of $\lambda$. The skew diagram $\lambda/\nu$ is the set of the boxes of $\lambda$ that are not in $\nu$. Two boxes are adjacent if they share an edge.
 
 ::: definition def:ytab-border-strip (Border strip)
-A skew diagram $\xi = \lambda/\nu$ is a **border strip** of $\lambda$ if it has these properties. It is not empty, any two of its boxes are joined by a chain of adjacent boxes of $\xi$, and it contains no $2 \times 2$ square of boxes. Its size $|\xi|$ is the number of its boxes, and its height $\operatorname{ht}(\xi)$ is the number of its rows minus $1$.
+A skew diagram $\gamma = \lambda/\nu$ is a **border strip** of $\lambda$ if it has these properties. It is not empty, any two of its boxes are joined by a chain of adjacent boxes of $\gamma$, and it contains no $2 \times 2$ square of boxes. Its size $|\gamma|$ is the number of its boxes, and its height $\operatorname{ht}(\gamma)$ is the number of its rows minus $1$.
 :::
 
 A border strip is also called a rim hook. It runs along the lower right edge of $\lambda$, and removing it leaves the diagram $\nu$. @fig:ytab-border-strips shows the three border strips of size $3$ of $(4, 3, 2, 1)$.
@@ -24,8 +24,8 @@ The strips of size $1$ are the corners, with the height $0$. A diagram $\lambda$
 
 ::: theorem thm:ytab-murnaghan-nakayama (The Murnaghan-Nakayama rule)
 Let $\lambda$ be a partition of $n$, and let $\sigma \in S_n$ have the cycles of the lengths $\rho_1, \dots, \rho_l$, in any order. Let $\sigma'$ be a permutation of $n - \rho_1$ numbers with the cycles of the lengths $\rho_2, \dots, \rho_l$. Then
-$$ \chi^\lambda(\sigma) = \sum_\xi (-1)^{\operatorname{ht}(\xi)}\,\chi^{\lambda \setminus \xi}(\sigma') , $$ {#eq:ytab-murnaghan-nakayama}
-where $\xi$ runs over the border strips of $\lambda$ of size $\rho_1$, $\lambda \setminus \xi$ is the diagram that remains, and $\chi^\emptyset = 1$.
+$$ \chi^\lambda(\sigma) = \sum_\gamma (-1)^{\operatorname{ht}(\gamma)}\,\chi^{\lambda \setminus \gamma}(\sigma') , $$ {#eq:ytab-murnaghan-nakayama}
+where $\gamma$ runs over the border strips of $\lambda$ of size $\rho_1$, $\lambda \setminus \gamma$ is the diagram that remains, and $\chi^\emptyset = 1$.
 :::
 
 We state the rule without proof. @exr:ytab-mn-proof outlines a proof from the formula of Frobenius, and @exr:ytab-n-cycle-mn proves the case of one cycle from the rule. This is the **Murnaghan-Nakayama rule**. For $\rho_1 = 1$, the strips are the corners, and the rule is the branching rule of @thm:ytab-branching at $\sigma \in S_{n - 1}$.

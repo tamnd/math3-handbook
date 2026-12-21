@@ -7634,7 +7634,7 @@ symbols:
     concept: polytabloid
     volume: A8
   - latex: '\operatorname{ht}(.)'
-    meaning: the height of a border strip xi, its number of rows minus one
+    meaning: the height of a border strip gamma, its number of rows minus one
     concept: border-strip
     volume: A8
   # C5 Data Analysis, Chapter 12

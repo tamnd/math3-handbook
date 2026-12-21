@@ -49,8 +49,9 @@ Straighten $e_{123|54}$ with Garnir relations. Show that $e_{123|54} = e_{123|45
 Prove $f^{\lambda'} = f^\lambda$ in two ways: by reflecting the standard tableaux in the diagonal, and by @thm:ytab-hook-length. Explain why this agrees with $\chi^{\lambda'} = \varepsilon\chi^\lambda$ of @prop:symr-conjugate.
 :::
 
-::: exercise exr:ytab-hook-shapes {level=2}
-Show $f^{(n - k, 1^k)} = \binom{n - 1}{k}$ by the hook length formula and by counting tableaux. Deduce that the hooks of size $n$ give $2^{n - 1}$ standard tableaux in all.
+::: exercise exr:ytab-dominance-tabloids {level=2}
+1. Let $t$ be the tableau of shape $(2, 1)$ with the rows $1\ 3$ and $2$. Apply part 1 of @lem:ytab-dominance-tabloids with $k = 2$ and $l = 3$, and check the claim on the numbers $m_{ir}$.
+2. Show that part 2 of @lem:ytab-dominance-tabloids needs $t$ to be standard. Find a tableau $t$ of shape $(2, 1)$ and $q \in C_t$ with $\{qt\} \triangleright \{t\}$.
 :::
 
 ::: exercise exr:ytab-hooks-ten {level=2 compute=true}
