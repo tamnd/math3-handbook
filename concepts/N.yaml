@@ -8277,3 +8277,36 @@
     vi: [định lý điểm bất động của Schauder]
   home: N7/09-compact-fredholm/08-fred-fixed-point
   prerequisites: [brouwer-fixed-point-theorem, convex-set, banach-space, relatively-compact]
+- id: fourier-series
+  term:
+    en: Fourier series
+    vi: chuỗi Fourier
+  forms:
+    vi: [các chuỗi Fourier]
+  home: N8/01-fourier-series/03-fser-coefficients
+  prerequisites: [fourier-coefficient, trigonometric-polynomial, lebesgue-integral]
+  mathlib: fourierBasis
+- id: partial-sum-fourier
+  term:
+    en: partial sum of a Fourier series
+    vi: tổng riêng của chuỗi Fourier
+  forms:
+    en: [partial sum of the Fourier series, partial sums of a Fourier series, partial sums of the Fourier series]
+    vi: [các tổng riêng của chuỗi Fourier]
+  home: N8/01-fourier-series/03-fser-coefficients
+  prerequisites: [fourier-series, partial-sum]
+- id: riemann-lebesgue-lemma
+  term:
+    en: Riemann-Lebesgue lemma
+    vi: bổ đề Riemann-Lebesgue
+  home: N8/01-fourier-series/05-fser-riemann-lebesgue
+  prerequisites: [fourier-coefficient, lp-space]
+- id: convolution-on-circle
+  term:
+    en: convolution on the circle
+    vi: tích chập trên đường tròn
+  forms:
+    en: [convolutions on the circle]
+    vi: [các tích chập trên đường tròn]
+  home: N8/01-fourier-series/06-fser-convolution
+  prerequisites: [convolution-of-functions, lp-space]

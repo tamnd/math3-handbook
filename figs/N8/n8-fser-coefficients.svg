@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="275.34pt" height="157.95pt" viewBox="0 0 275.34 157.95">
-<!-- figure n8-fser-coefficients from figs/N8/n8-fser-coefficients.py, function coefficients; no label -->
-<metadata id="m3-figure">{"name": "n8-fser-coefficients", "source": "figs/N8/n8-fser-coefficients.py", "function": "coefficients", "labels": [], "sha256": "de7213a9c2107ed851cdc6c7960b98bf3538adf64f35b7572a9b7ed9e6719e83", "alt": "Both axes logarithmic, n from 1 to 100 across and the size of the n-th Fourier coefficient from 10^-5 to 1 up. The coefficients of the square wave lie on a line of slope -1, those of the triangle wave on a steeper line of slope -2. The coefficients of the smooth function e^(cos theta) plunge below both lines and leave the picture after n = 6."}</metadata>
+<!-- figure n8-fser-coefficients from figs/N8/n8-fser-coefficients.py, function coefficients; fig:fser-coefficients -->
+<metadata id="m3-figure">{"name": "n8-fser-coefficients", "source": "figs/N8/n8-fser-coefficients.py", "function": "coefficients", "labels": ["fig:fser-coefficients"], "sha256": "de7213a9c2107ed851cdc6c7960b98bf3538adf64f35b7572a9b7ed9e6719e83", "alt": "Both axes logarithmic, n from 1 to 100 across and the size of the n-th Fourier coefficient from 10^-5 to 1 up. The coefficients of the square wave lie on a line of slope -1, those of the triangle wave on a steeper line of slope -2. The coefficients of the smooth function e^(cos theta) plunge below both lines and leave the picture after n = 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

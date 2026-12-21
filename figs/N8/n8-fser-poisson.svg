@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.41pt" height="147.74pt" viewBox="0 0 358.41 147.74">
-<!-- figure n8-fser-poisson from figs/N8/n8-fser-poisson.py, function poisson; no label -->
-<metadata id="m3-figure">{"name": "n8-fser-poisson", "source": "figs/N8/n8-fser-poisson.py", "function": "poisson", "labels": [], "sha256": "00b542eee6f7eda7354509dcf8402e8529bf47313d0ba740c408a4727738a6df", "alt": "Two panels. Left: the Poisson kernel P_r on the interval from -pi to pi for r = 0.5, 0.8 and 0.95: bumps centred at 0 with peaks 3, 9 and 39, flat and close to 0 away from 0, sharper as r grows. Right: its Fourier coefficients r^|n| for n from -10 to 10, three tents of dots, each 1 at n = 0 and falling geometrically on both sides, slowest for r = 0.95."}</metadata>
+<!-- figure n8-fser-poisson from figs/N8/n8-fser-poisson.py, function poisson; fig:fser-poisson -->
+<metadata id="m3-figure">{"name": "n8-fser-poisson", "source": "figs/N8/n8-fser-poisson.py", "function": "poisson", "labels": ["fig:fser-poisson"], "sha256": "00b542eee6f7eda7354509dcf8402e8529bf47313d0ba740c408a4727738a6df", "alt": "Two panels. Left: the Poisson kernel P_r on the interval from -pi to pi for r = 0.5, 0.8 and 0.95: bumps centred at 0 with peaks 3, 9 and 39, flat and close to 0 away from 0, sharper as r grows. Right: its Fourier coefficients r^|n| for n from -10 to 10, three tents of dots, each 1 at n = 0 and falling geometrically on both sides, slowest for r = 0.95."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.93pt" height="118.83pt" viewBox="0 0 358.93 118.83">
-<!-- figure n8-fser-riemann-lebesgue from figs/N8/n8-fser-riemann-lebesgue.py, function riemann_lebesgue; no label -->
-<metadata id="m3-figure">{"name": "n8-fser-riemann-lebesgue", "source": "figs/N8/n8-fser-riemann-lebesgue.py", "function": "riemann_lebesgue", "labels": [], "sha256": "6e3ffcb344211c2330965483f2d0e326996edd71454a42a6b5505010d83161b2", "alt": "Three panels on the interval from -pi to pi, for n = 1, 5 and 20. Each shows the curve e^(theta/2) cos(n theta) between the dashed envelopes e^(theta/2) and -e^(theta/2). For n = 1 the curve makes one slow swing and its mean is -0.2930; for n = 5 and n = 20 it oscillates faster, the lobes above and below cancel, and the means are -0.01451 and 0.000915."}</metadata>
+<!-- figure n8-fser-riemann-lebesgue from figs/N8/n8-fser-riemann-lebesgue.py, function riemann_lebesgue; fig:fser-riemann-lebesgue -->
+<metadata id="m3-figure">{"name": "n8-fser-riemann-lebesgue", "source": "figs/N8/n8-fser-riemann-lebesgue.py", "function": "riemann_lebesgue", "labels": ["fig:fser-riemann-lebesgue"], "sha256": "6e3ffcb344211c2330965483f2d0e326996edd71454a42a6b5505010d83161b2", "alt": "Three panels on the interval from -pi to pi, for n = 1, 5 and 20. Each shows the curve e^(theta/2) cos(n theta) between the dashed envelopes e^(theta/2) and -e^(theta/2). For n = 1 the curve makes one slow swing and its mean is -0.2930; for n = 5 and n = 20 it oscillates faster, the lobes above and below cancel, and the means are -0.01451 and 0.000915."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="274.27pt" height="154.24pt" viewBox="0 0 274.27 154.24">
-<!-- figure n8-fser-cosine-series from figs/N8/n8-fser-cosine-series.py, function cosine_series; no label -->
-<metadata id="m3-figure">{"name": "n8-fser-cosine-series", "source": "figs/N8/n8-fser-cosine-series.py", "function": "cosine_series", "labels": [], "sha256": "0194a371662ff79967b7aa57bb503b37ec8bb1079a1ccbdcb7e1493d2662dc9a", "alt": "On the interval from 0 to 2 pi, the parabola pi^2/6 - pi x/2 + x^2/4, the sum of the whole series, inside a shaded band of half width 0.395. The parabola starts at pi^2/6 = 1.645, dips to -0.822 at pi and returns to 1.645 at 2 pi. The dashed partial sum cos x + cos(2x)/4 stays in the band and touches its lower edge at both ends."}</metadata>
+<!-- figure n8-fser-cosine-series from figs/N8/n8-fser-cosine-series.py, function cosine_series; fig:fser-cosine-series -->
+<metadata id="m3-figure">{"name": "n8-fser-cosine-series", "source": "figs/N8/n8-fser-cosine-series.py", "function": "cosine_series", "labels": ["fig:fser-cosine-series"], "sha256": "0194a371662ff79967b7aa57bb503b37ec8bb1079a1ccbdcb7e1493d2662dc9a", "alt": "On the interval from 0 to 2 pi, the parabola pi^2/6 - pi x/2 + x^2/4, the sum of the whole series, inside a shaded band of half width 0.395. The parabola starts at pi^2/6 = 1.645, dips to -0.822 at pi and returns to 1.645 at 2 pi. The dashed partial sum cos x + cos(2x)/4 stays in the band and touches its lower edge at both ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.13pt" height="141.05pt" viewBox="0 0 339.13 141.05">
-<!-- figure n8-fser-circle from figs/N8/n8-fser-circle.py, function circle; no label -->
-<metadata id="m3-figure">{"name": "n8-fser-circle", "source": "figs/N8/n8-fser-circle.py", "function": "circle", "labels": [], "sha256": "32375ae709c73bd494e963a6ca1c26eddd80a3af1462b5d8838b2524e08f6c7c", "alt": "Two panels. Left: the graph of a function f over the interval from -pi to pi; its values at the two ends are equal. Right: the unit circle, with the same function drawn as a closed curve outside it: the point at angle theta carries the value f(theta). The two ends -pi and pi of the interval both go to the point -1 of the circle, where the curve closes up."}</metadata>
+<!-- figure n8-fser-circle from figs/N8/n8-fser-circle.py, function circle; fig:fser-circle -->
+<metadata id="m3-figure">{"name": "n8-fser-circle", "source": "figs/N8/n8-fser-circle.py", "function": "circle", "labels": ["fig:fser-circle"], "sha256": "32375ae709c73bd494e963a6ca1c26eddd80a3af1462b5d8838b2524e08f6c7c", "alt": "Two panels. Left: the graph of a function f over the interval from -pi to pi; its values at the two ends are equal. Right: the unit circle, with the same function drawn as a closed curve outside it: the point at angle theta carries the value f(theta). The two ends -pi and pi of the interval both go to the point -1 of the circle, where the curve closes up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

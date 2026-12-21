@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.9pt" height="147.75pt" viewBox="0 0 358.9 147.75">
-<!-- figure n8-fser-triangle from figs/N8/n8-fser-triangle.py, function triangle; no label -->
-<metadata id="m3-figure">{"name": "n8-fser-triangle", "source": "figs/N8/n8-fser-triangle.py", "function": "triangle", "labels": [], "sha256": "a96debae5c9862cad98e0d3f9babbdc747534af54ab9d7c4bad05c5a09adb576", "alt": "Two panels on the interval from -pi to pi. Left: the triangle wave y = |theta| with the partial sums S_1, S_5 and S_10 of its Fourier series; S_1 is a single cosine wave, and S_5 and S_10 are hard to tell from the triangle except at the corners. Right: the errors |theta| - S_N, which oscillate and are largest in size at 0 and at plus or minus pi, with sup errors 0.2976, 0.1052 and 0.0635."}</metadata>
+<!-- figure n8-fser-triangle from figs/N8/n8-fser-triangle.py, function triangle; fig:fser-triangle -->
+<metadata id="m3-figure">{"name": "n8-fser-triangle", "source": "figs/N8/n8-fser-triangle.py", "function": "triangle", "labels": ["fig:fser-triangle"], "sha256": "a96debae5c9862cad98e0d3f9babbdc747534af54ab9d7c4bad05c5a09adb576", "alt": "Two panels on the interval from -pi to pi. Left: the triangle wave y = |theta| with the partial sums S_1, S_5 and S_10 of its Fourier series; S_1 is a single cosine wave, and S_5 and S_10 are hard to tell from the triangle except at the corners. Right: the errors |theta| - S_N, which oscillate and are largest in size at 0 and at plus or minus pi, with sup errors 0.2976, 0.1052 and 0.0635."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

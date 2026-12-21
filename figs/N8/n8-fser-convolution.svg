@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.76pt" height="140.73pt" viewBox="0 0 357.76 140.73">
-<!-- figure n8-fser-convolution from figs/N8/n8-fser-convolution.py, function convolution; no label -->
-<metadata id="m3-figure">{"name": "n8-fser-convolution", "source": "figs/N8/n8-fser-convolution.py", "function": "convolution", "labels": [], "sha256": "17ac9d4c8411627aa0797cbf9d5b5601b64f335103d1deb1755081e043fdba68", "alt": "Two panels. Left: the hat h, a narrow triangle of height about 12.6 over the interval from -0.5 to 0.5. Right: on the interval from -pi to pi, the step function that is 1 between -pi/2 and pi/2 and 0 outside, and its convolution with the hat: the same plateau, with the two jumps replaced by smooth ramps of width 1 that pass through 1/2 at plus and minus pi/2."}</metadata>
+<!-- figure n8-fser-convolution from figs/N8/n8-fser-convolution.py, function convolution; fig:fser-convolution -->
+<metadata id="m3-figure">{"name": "n8-fser-convolution", "source": "figs/N8/n8-fser-convolution.py", "function": "convolution", "labels": ["fig:fser-convolution"], "sha256": "17ac9d4c8411627aa0797cbf9d5b5601b64f335103d1deb1755081e043fdba68", "alt": "Two panels. Left: the hat h, a narrow triangle of height about 12.6 over the interval from -0.5 to 0.5. Right: on the interval from -pi to pi, the step function that is 1 between -pi/2 and pi/2 and 0 outside, and its convolution with the hat: the same plateau, with the two jumps replaced by smooth ramps of width 1 that pass through 1/2 at plus and minus pi/2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

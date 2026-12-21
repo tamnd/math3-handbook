@@ -7737,3 +7737,8 @@ symbols:
     meaning: the softmax function of a vector, with the entries e^{eta_k} divided by their sum
     concept: softmax-function
     volume: C5
+  # N8 Fourier Analysis, Chapter 1
+  - latex: 'S_N f'
+    meaning: the partial sum of order N of the Fourier series of f, the sum of hat f(n) e^{i n theta} over |n| <= N
+    concept: partial-sum-fourier
+    volume: N8

@@ -24,7 +24,7 @@ title: Solutions
 
 ::: answer chk:fser-decay
 1. $f(\pm\pi) = 0$ and $f'(\theta) = \pi^2 - 3\theta^2$ has $f'(\pm\pi) = -2\pi^2$, so $f$ is $C^1$ on $\mathbb{T}$. $f'$ is continuous on $\mathbb{T}$ and piecewise $C^1$, with $f'' = -6\theta$, $-6$ times the sawtooth. By @prop:fser-decay with $k = 2$, $\hat f(n) = \widehat{f''}(n) / (i n)^2 = -6 (-1)^n i / (n \cdot (-n^2)) = 6 (-1)^n i / n^3$.
-2. No. For $f \in C^2(\mathbb{T})$, @prop:fser-decay with $k = 2$ gives $\sum n^4 |\hat f(n)|^2 < \infty$. But $n^4 / (1 + n^2)^2 \to 1$, so this sum diverges for $1/(1 + n^2)$. The bound @eq:fser-decay alone does not decide it.
+2. No. For $f \in C^2(\mathbb{T})$, @prop:fser-decay with $k = 2$ gives $\sum n^4 |\hat f(n)|^2 < \infty$. But $n^4 / (1 + n^2)^2 \to 1$, so this sum diverges for $1/(1 + n^2)$. The bound @eq:fser-decay by itself does not decide it.
 3. $|\theta|$ falls from $\pi$ to $0$ and rises to $\pi$, so $V = 2\pi$ and the bound is $2/|n|$. The true coefficients are $2/(\pi n^2)$ in size for odd $n$ and $0$ for even $n \ne 0$. The bound has the wrong order, since the triangle wave has no jump.
 :::
 

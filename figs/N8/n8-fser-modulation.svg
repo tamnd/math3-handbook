@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.41pt" height="140.73pt" viewBox="0 0 358.41 140.73">
-<!-- figure n8-fser-modulation from figs/N8/n8-fser-modulation.py, function modulation; no label -->
-<metadata id="m3-figure">{"name": "n8-fser-modulation", "source": "figs/N8/n8-fser-modulation.py", "function": "modulation", "labels": [], "sha256": "badd43ea6e00f14963c0affd50f596f46c8ef903bc2cd1d54db205db98e59439", "alt": "Two panels. Left: on the interval from -pi to pi, a bump f with its peak 4 at 0, and its translate, the same bump moved right by pi/2. Right: the sizes of the Fourier coefficients for n from -8 to 8. The function and its translate share one tent of dots, peaked at n = 0; the modulation by e^(4 i theta) has the same tent moved 4 places to the right, peaked at n = 4."}</metadata>
+<!-- figure n8-fser-modulation from figs/N8/n8-fser-modulation.py, function modulation; fig:fser-modulation -->
+<metadata id="m3-figure">{"name": "n8-fser-modulation", "source": "figs/N8/n8-fser-modulation.py", "function": "modulation", "labels": ["fig:fser-modulation"], "sha256": "badd43ea6e00f14963c0affd50f596f46c8ef903bc2cd1d54db205db98e59439", "alt": "Two panels. Left: on the interval from -pi to pi, a bump f with its peak 4 at 0, and its translate, the same bump moved right by pi/2. Right: the sizes of the Fourier coefficients for n from -8 to 8. The function and its translate share one tent of dots, peaked at n = 0; the modulation by e^(4 i theta) has the same tent moved 4 places to the right, peaked at n = 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
