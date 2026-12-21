@@ -1,7 +1,7 @@
 ---
 title: Sự phụ thuộc liên tục
 source: content/N4-ordinary-differential-equations/04-dependence/02-dep-continuous.md
-source_hash: "5aefd911"
+source_hash: "cab49140"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ N3 đã chứng minh rằng nghiệm của một bài toán giá trị ban đầ
 
 ## Hai phương trình và hai điểm xuất phát
 
-Cho $U \subseteq \mathbb{R} \times \mathbb{R}^n$ mở, và cho $\mathbf{f}$ và $\mathbf{g}$ liên tục trên $U$. Ta so sánh một nghiệm của $\mathbf{x}' = \mathbf{f}(t, \mathbf{x})$ với một nghiệm của $\mathbf{y}' = \mathbf{g}(t, \mathbf{y})$. Phương trình thứ hai là một mô hình của một sai số trong phương trình thứ nhất: một hằng số tự nhiên chỉ biết tới ba chữ số, hay một số hạng mà mô hình bỏ qua. Một phương pháp số cũng giải một phương trình hơi khác, như @sec:dep-one-step chỉ ra.
+Cho $U \subseteq \mathbb{R} \times \mathbb{R}^n$ mở, và cho $\mathbf{f}$ và $\mathbf{g}$ liên tục trên $U$. Ta so sánh một nghiệm của $\mathbf{x}' = \mathbf{f}(t, \mathbf{x})$ với một nghiệm của $\mathbf{y}' = \mathbf{g}(t, \mathbf{y})$. Phương trình thứ hai là một mô hình của một sai số trong phương trình thứ nhất. Chẳng hạn, một phương pháp số giải một phương trình hơi khác, như @sec:dep-one-step chỉ ra.
 
 ::: theorem thm:dep-continuous (Sự phụ thuộc liên tục vào dữ kiện)
 Cho $J$ là một khoảng với $t_0 \in J$, và cho $\mathbf{x}, \mathbf{y} \colon J \to \mathbb{R}^n$ là nghiệm của $\mathbf{x}' = \mathbf{f}(t, \mathbf{x})$ và $\mathbf{y}' = \mathbf{g}(t, \mathbf{y})$. Cho $D \subseteq U$ chứa các đồ thị của $\mathbf{x}$ và $\mathbf{y}$, và cho $L > 0$ và $\varepsilon \ge 0$ là các số với
@@ -36,7 +36,7 @@ Hai trường hợp riêng đáng được đặt tên. Với $\mathbf{g} = \mat
 $$ \lVert \mathbf{x}(t) - \mathbf{y}(t) \rVert \le \lVert \mathbf{x}(t_0) - \mathbf{y}(t_0) \rVert \, e^{L|t - t_0|} . $$ {#eq:dep-two-starts}
 Với $\mathbf{x}(t_0) = \mathbf{y}(t_0)$ chỉ còn lại số hạng thứ hai: một sai số $\varepsilon$ trong trường cho một sai số không quá $\varepsilon (e^{L|t - t_0|} - 1)/L$ trong nghiệm. Với $L|t - t_0|$ nhỏ, sai số này xấp xỉ $\varepsilon |t - t_0|$, sai số của một sự trôi đều. N3 có cận $\big( \lVert \mathbf{x}(t_0) - \mathbf{y}(t_0) \rVert + \varepsilon (t - t_0) \big) e^{L(t - t_0)}$. Vì $e^{Lx} - 1 = \int_0^x L e^{Ls} \, ds \le L x e^{Lx}$, cận @eq:dep-continuous không bao giờ lớn hơn.
 
-Hằng số $L$ chỉ cần đúng trên tập $D$ nơi hai nghiệm chạy, và $D$ không cần lồi. Một tập nhỏ hơn cho một $L$ nhỏ hơn và một cận tốt hơn. Nhưng định lý đòi biết trước các đồ thị của cả hai nghiệm, và ta thường chỉ biết một trong hai. Bổ đề của phần tiếp theo lấp khoảng trống này.
+Hằng số $L$ chỉ cần đúng trên tập $D$ nơi hai nghiệm chạy, và $D$ không cần lồi. Nhưng định lý đòi biết trước các đồ thị của cả hai nghiệm, và ta thường chỉ biết một trong hai. Bổ đề của phần tiếp theo lấp khoảng trống này.
 
 @fig:dep-tube cho thấy định lý hoạt động với phương trình $y' = \sin y + \cos t$, với $L = 1$. Năm nghiệm xuất phát trong một khoảng độ dài $0.2$, và @eq:dep-two-starts giữ chúng trong một ống quanh nghiệm ở giữa, ống có độ rộng tăng như $0.2 e^t$. Độ trải thực sự lúc đầu tăng một chút rồi co lại. Cận chỉ tính đến sự tăng với tốc độ lớn nhất.
 
@@ -88,7 +88,7 @@ Tính liên tục đúng trên mỗi khoảng thời gian compact, nhưng các h
 
 ## Tham số
 
-Nhiều phương trình chứa các số chỉ được biết một cách thô: một tốc độ tăng trưởng, một khối lượng, một hệ số ma sát. Cho $P \subseteq \mathbb{R}^m$ mở, và xét
+Cho $P \subseteq \mathbb{R}^m$ mở, và xét
 $$ \mathbf{x}' = \mathbf{f}(t, \mathbf{x}, \boldsymbol{\mu}) , \qquad \mathbf{x}(t_0) = \boldsymbol{\xi} , $$ {#eq:dep-parameter-system}
 trong đó $\mathbf{f}$ liên tục trên một tập mở $V \subseteq \mathbb{R} \times \mathbb{R}^n \times P$ và Lipschitz địa phương theo $(\mathbf{x}, \boldsymbol{\mu})$. Cho $\mathbf{x}(t; \boldsymbol{\xi}, \boldsymbol{\mu})$ là nghiệm cực đại. Mẹo là coi tham số như một ẩn nữa không thay đổi.
 
@@ -102,7 +102,7 @@ $$ \mathbf{x}' = \mathbf{f}(t, \mathbf{x}, \mathbf{m}) , \qquad \mathbf{m}' = \m
 với ẩn $(\mathbf{x}, \mathbf{m})$ trong $\mathbb{R}^{n + m}$ có vế phải liên tục và Lipschitz địa phương theo $(\mathbf{x}, \mathbf{m})$. Nghiệm của nó với giá trị ban đầu $(\boldsymbol{\eta}, \boldsymbol{\nu})$ là $(\mathbf{x}(t; \boldsymbol{\eta}, \boldsymbol{\nu}), \boldsymbol{\nu})$, vì $\mathbf{m}$ luôn bằng $\boldsymbol{\nu}$. Dùng chuẩn $\lVert \mathbf{x} \rVert + \lVert \mathbf{m} \rVert$ trên $\mathbb{R}^{n + m}$, và áp dụng @lem:dep-near cho hệ này. Nó cho sự tồn tại trên $[t_0, t_1]$ và cận $\lVert \mathbf{x}(t; \boldsymbol{\eta}, \boldsymbol{\nu}) - \mathbf{x}(t; \boldsymbol{\xi}, \boldsymbol{\mu}) \rVert \le \big( \lVert \boldsymbol{\eta} - \boldsymbol{\xi} \rVert + \lVert \boldsymbol{\nu} - \boldsymbol{\mu} \rVert \big) e^{L(t_1 - t_0)}$.
 :::
 
-Cùng mẹo đó loại thời gian khỏi vế phải. Với ẩn $(\tau, \mathbf{x})$, hệ ôtônôm $\tau' = 1$, $\mathbf{x}' = \mathbf{f}(\tau, \mathbf{x})$ có nghiệm $(t_0 + t, \mathbf{x}(t_0 + t))$ với điểm xuất phát $(t_0, \boldsymbol{\xi})$. Dòng của nó chứa cùng lúc các nghiệm với mọi thời điểm ban đầu. Để dòng của hệ này liên tục ta cần một trường Lipschitz địa phương theo $(\tau, \mathbf{x})$, điều này đúng khi $\mathbf{f}$ thuộc lớp $C^1$. Khi đó @prop:dep-flow-continuous nói rằng nghiệm phụ thuộc liên tục vào $(t, t_0, \boldsymbol{\xi})$ đồng thời. Cái giá của mẹo này là thêm một chiều, và cái được là mỗi định lý về các hệ ôtônôm áp dụng được cho mọi hệ.
+Cùng mẹo đó loại thời gian khỏi vế phải. Với ẩn $(\tau, \mathbf{x})$, hệ ôtônôm $\tau' = 1$, $\mathbf{x}' = \mathbf{f}(\tau, \mathbf{x})$ có nghiệm $(t_0 + t, \mathbf{x}(t_0 + t))$ với điểm xuất phát $(t_0, \boldsymbol{\xi})$. Dòng của nó chứa cùng lúc các nghiệm với mọi thời điểm ban đầu. Để dòng của hệ này liên tục ta cần một trường Lipschitz địa phương theo $(\tau, \mathbf{x})$, điều này đúng khi $\mathbf{f}$ thuộc lớp $C^1$. Khi đó @prop:dep-flow-continuous nói rằng nghiệm phụ thuộc liên tục vào $(t, t_0, \boldsymbol{\xi})$ đồng thời.
 
 ::: example ex:dep-parameter-growth (Một tốc độ tăng trưởng)
 Với $x' = \mu x$, $x(0) = \xi$, nghiệm là $x(t; \xi, \mu) = \xi e^{\mu t}$. Nó liên tục theo $(t, \xi, \mu)$, như mệnh đề nói. Với $\xi = 1$, một sai số $0.01$ trong $\mu = 1$ làm $x(t)$ thay đổi khoảng $0.01\, t e^t$: khoảng $0.03$ tại $t = 1$ và khoảng $7.4$ tại $t = 5$. Trên một khoảng dài, một sai số nhỏ trong một tham số cho một sai số lớn trong nghiệm, và thừa số $t$ đứng trước $e^t$ là một dấu hiệu đầu tiên của các số hạng thế kỷ của @sec:dep-differentiable.

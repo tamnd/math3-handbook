@@ -10,8 +10,6 @@ The first coordinates $x(t)$ of two solutions of the Lorenz equations @eq:dep-lo
 
 The theorems of this chapter say that the picture is not a contradiction. On each bounded interval of time the solution depends continuously on its initial value, and even smoothly when the right side is smooth. The tool is Grönwall's inequality, which N1 used for uniqueness. It bounds how fast a small difference can grow, by a factor $e^{L t}$, and not that it stays small for a long time.
 
-The chapter proves continuous dependence, finds the derivative of a solution with respect to its initial value from a linear system, the variational equation, and proves that the flow of a smooth field is smooth. Liouville's formula gives the determinant of this derivative, and so the change of volume under the flow. The same estimates bound the error of a numerical method and lead to a solver that chooses its own steps. The last section returns to the Lorenz equations and to what a long computation can give.
-
 ## Goals
 
 After this chapter you can:

@@ -1,12 +1,12 @@
 ---
 title: Công thức Liouville
 source: content/N4-ordinary-differential-equations/04-dependence/05-dep-liouville.md
-source_hash: "e4d2e14c"
+source_hash: "a2e78ea6"
 translator: agent
 reviewed_by: ""
 ---
 
-Đạo hàm $D\varphi_t(\boldsymbol{\xi})$ của một dòng là một ma trận, và định thức của nó cho biết ánh xạ thời gian $t$ thay đổi thể tích gần $\boldsymbol{\xi}$ như thế nào. Ta không cần cả ma trận để tìm số này. Định thức của nó thỏa một phương trình tuyến tính cấp một, và hệ số là độ phân kỳ của trường. Con lắc trong @ex:dep-variational-pendulum có $\det X(1.5) = 1$, và công thức của mục này giải thích điều đó.
+Đạo hàm $D\varphi_t(\boldsymbol{\xi})$ của một dòng là một ma trận, và định thức của nó cho biết ánh xạ thời gian $t$ thay đổi thể tích gần $\boldsymbol{\xi}$ như thế nào. Định thức này thỏa một phương trình tuyến tính cấp một, và hệ số là độ phân kỳ của trường. Con lắc trong @ex:dep-variational-pendulum có $\det X(1.5) = 1$, và công thức của mục này giải thích điều đó.
 
 ## Định thức của một nghiệm của hệ tuyến tính
 
@@ -27,7 +27,6 @@ Trừ đi $\det X(t)$, chia cho $h$ và cho $h \to 0$. Đây là công thức th
 
 Đặc biệt $\det X(t)$ hoặc không bao giờ bằng $0$ hoặc luôn bằng $0$. Một ma trận nghiệm khả nghịch tại một thời điểm thì khả nghịch tại mọi thời điểm. Với một ma trận hằng $A$ và $X(t) = e^{tA}$ bổ đề cho
 $$ \det e^{tA} = e^{t \operatorname{tr} A} . $$ {#eq:dep-det-exp}
-Với một ma trận đường chéo đây là quy tắc $e^{a_1 t} \cdots e^{a_n t} = e^{(a_1 + \dots + a_n)t}$. Với một ma trận tổng quát nó nói rằng tích các trị riêng của $e^{tA}$ là hàm mũ của $t$ nhân với tổng của chúng, điều này cũng suy ra từ dạng Jordan của Chương 2.
 
 ## Công thức cho một dòng
 
@@ -46,7 +45,7 @@ Theo @thm:dep-differentiable, $D\varphi_t(\boldsymbol{\xi}) = X(t)$, trong đó 
 
 Ta gọi @eq:dep-liouville và @eq:dep-det là **công thức Liouville**. Với một hệ $\mathbf{x}' = \mathbf{f}(t, \mathbf{x})$ phụ thuộc vào thời gian, cùng một chứng minh cho $\det D_{\boldsymbol{\xi}} \mathbf{x}(t; \boldsymbol{\xi}) = \exp \int_{t_0}^t \operatorname{div}_{\mathbf{x}} \mathbf{f}(s, \mathbf{x}(s; \boldsymbol{\xi})) \, ds$, với độ phân kỳ theo biến $\mathbf{x}$.
 
-Vế phải của @eq:dep-liouville dương. Vậy đạo hàm của mỗi ánh xạ thời gian $t$ có định thức dương: một dòng không lật ngược không gian. Điều này phù hợp với sự kiện rằng $\varphi_t$ được nối với ánh xạ đồng nhất $\varphi_0$ bởi các ánh xạ $\varphi_s$, $0 \le s \le t$, mà dọc theo đó định thức không thể đi qua $0$.
+Vế phải của @eq:dep-liouville dương. Vậy đạo hàm của mỗi ánh xạ thời gian $t$ có định thức dương: một dòng không lật ngược không gian.
 
 ## Thể tích
 
@@ -80,7 +79,7 @@ Ma sát làm mất tính chất thứ hai. Con lắc tắt dần $x' = v$, $v' =
 Một đĩa bán kính $0.4$ quanh $(0, 1.5)$ và các ảnh của nó qua dòng tại các thời điểm $1.5$, $3$ và $4.5$. Các đường cong xám là các đường mức của $H = \tfrac12 v^2 - \cos x$. Ở con lắc không ma sát các ảnh bị kéo dài, và mỗi ảnh có diện tích $0.503$ của đĩa. Ở con lắc có ma sát $c = 0.4$ các diện tích là $0.276$, $0.151$ và $0.083$, tức là $0.503 e^{-0.4t}$.
 :::
 
-Một dòng bảo toàn thể tích không thể có một điểm cân bằng hút mọi điểm của một quả cầu quanh nó, vì khi đó một quả cầu sẽ được mang vào một quả cầu nhỏ hơn, có thể tích nhỏ hơn. Một dòng có độ phân kỳ âm đưa mọi miền bị chặn tới thể tích $0$ khi $t \to \infty$. Phương trình Lorenz trong @sec:dep-sensitive có độ phân kỳ $-41/3$, nhưng các nghiệm của nó không xích lại gần nhau: một miền trở nên mỏng theo một số hướng trong khi nó bị kéo dài theo một hướng khác.
+Một dòng bảo toàn thể tích không thể có một điểm cân bằng hút mọi điểm của một quả cầu quanh nó, vì khi đó một quả cầu sẽ được mang vào một quả cầu nhỏ hơn, có thể tích nhỏ hơn.
 
 ::: example ex:dep-liouville-linear (Một hệ tuyến tính phẳng)
 Với $\mathbf{x}' = A\mathbf{x}$ với $A = \begin{bmatrix} a & b \\ c & d \end{bmatrix}$ độ phân kỳ là $a + d = \operatorname{tr} A$. Một điểm yên ngựa như $x' = x$, $y' = -y$ bảo toàn diện tích, và một điểm tiêu với $\operatorname{tr} A < 0$ làm co diện tích theo hệ số $e^{t \operatorname{tr} A}$.

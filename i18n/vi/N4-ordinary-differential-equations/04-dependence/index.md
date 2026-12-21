@@ -1,7 +1,7 @@
 ---
 title: "Sự phụ thuộc vào dữ kiện ban đầu và bất đẳng thức Grönwall"
 source: content/N4-ordinary-differential-equations/04-dependence/index.md
-source_hash: "4009eb30"
+source_hash: "dbcf6b24"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,8 +13,6 @@ Các tọa độ thứ nhất $x(t)$ của hai nghiệm của các phương trì
 :::
 
 Các định lý của chương này nói rằng hình vẽ không phải là một mâu thuẫn. Trên mỗi khoảng thời gian bị chặn, nghiệm phụ thuộc liên tục vào giá trị ban đầu của nó, và thậm chí phụ thuộc trơn khi vế phải trơn. Công cụ là bất đẳng thức Grönwall, mà N1 đã dùng cho tính duy nhất. Nó chặn tốc độ mà một hiệu nhỏ có thể tăng, bởi một thừa số $e^{L t}$, chứ không nói rằng hiệu đó còn nhỏ trong một thời gian dài.
-
-Chương này chứng minh sự phụ thuộc liên tục, tìm đạo hàm của một nghiệm theo giá trị ban đầu của nó từ một hệ tuyến tính, phương trình biến phân, và chứng minh rằng dòng của một trường trơn là trơn. Công thức Liouville cho định thức của đạo hàm này, và do đó cho sự thay đổi thể tích dưới dòng. Cũng các ước lượng đó chặn sai số của một phương pháp số và dẫn tới một bộ giải tự chọn các bước của nó. Mục cuối quay lại các phương trình Lorenz và những gì một phép tính dài có thể cho ta.
 
 ## Mục tiêu
 
