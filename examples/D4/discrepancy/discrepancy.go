@@ -149,12 +149,33 @@ func coloring(c uint32, n int) []int {
 	return x
 }
 
+// ErrInvalid reports a system with N < 0 or with a point of a set outside 0, ..., N-1.
+var ErrInvalid = errors.New("discrepancy: invalid system")
+
+// Valid returns ErrInvalid when N < 0 or a set has a point outside 0, ..., N-1, and nil otherwise.
+func (s *System) Valid() error {
+	if s.N < 0 {
+		return ErrInvalid
+	}
+	for _, set := range s.Sets {
+		for _, j := range set {
+			if j < 0 || j >= s.N {
+				return ErrInvalid
+			}
+		}
+	}
+	return nil
+}
+
 // ErrTooLarge reports a system with too many points for an exhaustive search.
 var ErrTooLarge = errors.New("discrepancy: too many points for an exhaustive search")
 
 // ExactDisc returns the discrepancy of s and a coloring that attains it, by a search of all 2^N colorings. It
-// returns ErrTooLarge for N > 24.
+// returns ErrInvalid for an invalid system and ErrTooLarge for N > 24.
 func ExactDisc(s *System) (int, []int, error) {
+	if err := s.Valid(); err != nil {
+		return 0, nil, err
+	}
 	if s.N > 24 {
 		return 0, nil, ErrTooLarge
 	}
@@ -172,9 +193,12 @@ func ExactDisc(s *System) (int, []int, error) {
 // the 2^N colorings into the box of its set sums, with boxes of width 2 delta centered at the multiples of
 // 2 delta. In a box with the most colorings it takes the first coloring and the coloring farthest from it in
 // Hamming distance, and it returns their half difference, a partial coloring y with |y(S)| < delta for every set.
-// With one coloring in that box (N = 0, or a box of one) y is 0. It returns ErrTooLarge for N > 20 and an error
-// for delta <= 0.
+// With one coloring in that box (N = 0, or a box of one) y is 0. It returns ErrInvalid for an invalid system,
+// ErrTooLarge for N > 20 and an error for delta <= 0.
 func PartialSearch(s *System, delta float64) ([]int, error) {
+	if err := s.Valid(); err != nil {
+		return nil, err
+	}
 	if s.N > 20 {
 		return nil, ErrTooLarge
 	}
@@ -275,8 +299,12 @@ func kernel(a [][]float64, p int) []float64 {
 // BeckFiala returns a coloring with every set sum at most 2t - 1, where t >= 1 is the largest number of sets that
 // contain one point, by the floating coloring of thm:dsc-beck-fiala (alg:dsc-beck-fiala). A set is active while
 // more than t of its points float. Each move goes along a vector of the kernel of the active sets, restricted to
-// the floating points, until one more point reaches +1 or -1; so there are at most N moves.
+// the floating points, until one more point reaches +1 or -1; so there are at most N moves. It panics with
+// ErrInvalid for an invalid system.
 func BeckFiala(s *System) []int {
+	if err := s.Valid(); err != nil {
+		panic(err)
+	}
 	n, t := s.N, s.MaxDegree()
 	x := make([]float64, n)
 	fixed := make([]bool, n)
@@ -338,8 +366,11 @@ func BeckFiala(s *System) []int {
 }
 
 // Greedy colors the points in the order 0, ..., N-1. Each point takes the color that makes the sum of the squares
-// of the set sums smaller; for a tie it takes +1.
+// of the set sums smaller; for a tie it takes +1. It panics with ErrInvalid for an invalid system.
 func Greedy(s *System) []int {
+	if err := s.Valid(); err != nil {
+		panic(err)
+	}
 	in := make([][]int, s.N) // the sets that contain each point
 	for i, set := range s.Sets {
 		for _, j := range set {
@@ -369,9 +400,9 @@ func Greedy(s *System) []int {
 // it reaches +1 or -1, and a set becomes tight when |x(S)| reaches its bound, which starts at delta. A step that
 // would leave the polytope stops on its boundary. When the walk stops at a vertex of the polytope before every
 // point is frozen, all bounds rise by delta and no set is tight. It returns the coloring, the last bound and
-// true, or false when delta or gamma is not positive or maxSteps steps are not enough.
+// true, or false when the system is invalid, delta or gamma is not positive, or maxSteps steps are not enough.
 func Walk(s *System, delta, gamma float64, rng *rand.Rand, maxSteps int) ([]int, float64, bool) {
-	if !(delta > 0) || !(gamma > 0) {
+	if s.Valid() != nil || !(delta > 0) || !(gamma > 0) {
 		return nil, 0, false
 	}
 	n, m := s.N, len(s.Sets)

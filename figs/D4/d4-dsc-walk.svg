@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="205.64pt" height="181.06pt" viewBox="0 0 205.64 181.06">
-<!-- figure d4-dsc-walk from figs/D4/d4-dsc-walk.py, function walk; no label -->
-<metadata id="m3-figure">{"name": "d4-dsc-walk", "source": "figs/D4/d4-dsc-walk.py", "function": "walk", "labels": [], "sha256": "c692eb9b98f1e600300efbbb1e03dab491e8b59154976abd78a248473f3dd5b5", "alt": "A square with corners at plus and minus 1, crossed by a shaded diagonal strip around the line x_1 + x_2 = 0. A wider and lighter strip, |x_1 + x_2| at most 1, lies around it. A path starts at the center, wanders in small steps to the edge of the inner strip, runs along that edge to the right side of the square, and then goes down that side to the corner (1, -1)."}</metadata>
+<!-- figure d4-dsc-walk from figs/D4/d4-dsc-walk.py, function walk; fig:dsc-walk -->
+<metadata id="m3-figure">{"name": "d4-dsc-walk", "source": "figs/D4/d4-dsc-walk.py", "function": "walk", "labels": ["fig:dsc-walk"], "sha256": "dba3efe02f8363cce587505040dcc951924634f4d5acad0b72c32e11cb152ff7", "alt": "A square with corners at plus and minus 1, crossed by a shaded diagonal strip around the line x_1 + x_2 = 0. A wider and lighter strip, |x_1 + x_2| at most 1, lies around it. A path starts at the center and wanders in small steps to the edge of the inner strip. It runs along that edge to the right side of the square, and then goes down that side to the corner (1, -1)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -83,8 +83,8 @@ assert all(abs(p) <= 1 + 1e-9 and abs(q) <= 1 + 1e-9 and abs(p + q) <= b + 1e-9 
 assert (STEPS, bound, END, RISES) == (92, 1.0, (1, -1), 1), (STEPS, bound, END, RISES)
 
 ALT = ("A square with corners at plus and minus 1, crossed by a shaded diagonal strip around the line x_1 + x_2 = 0. "
-       "A wider and lighter strip, |x_1 + x_2| at most 1, lies around it. A path starts at the center, wanders in "
-       "small steps to the edge of the inner strip, runs along that edge to the right side of the square, and then "
+       "A wider and lighter strip, |x_1 + x_2| at most 1, lies around it. A path starts at the center and wanders in "
+       "small steps to the edge of the inner strip. It runs along that edge to the right side of the square, and then "
        "goes down that side to the corner (1, -1).")
 
 

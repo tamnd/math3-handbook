@@ -14,7 +14,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\chi(S)$ | the sum of the colors of the points of a set S under a coloring | @sec:dsc-opening |
+| $\chi(S)$ | the sum of the colors of the points of a set $S$ under a coloring | @sec:dsc-opening |
 | $\operatorname{disc}(\mathcal{S})$ | the discrepancy of a set system | @sec:dsc-opening |
 | $h(\alpha)$ | the binary entropy function $-\alpha \log_2 \alpha - (1 - \alpha) \log_2 (1 - \alpha)$ | @sec:dsc-partial |
 | $\operatorname{herdisc}(\mathcal{S})$ | the hereditary discrepancy of a set system | @sec:dsc-hereditary |

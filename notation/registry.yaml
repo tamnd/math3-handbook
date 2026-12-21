@@ -7990,6 +7990,13 @@ symbols:
     meaning: the discrepancy of a set system, the least over all colorings of the largest absolute set sum
     concept: discrepancy
     volume: D4
+    local:
+      - meaning: the discriminant of a polynomial f, as disc(f)
+        scope: T4/02-group-law
+      - meaning: the discriminant of a polynomial f, as disc(f)
+        scope: T4/04-mordell
+      - meaning: the discriminant of an order O of an imaginary quadratic field, as disc(O)
+        scope: T4/10-complex-multiplication
   - latex: '\operatorname{herdisc}(.)'
     meaning: the hereditary discrepancy of a set system, the largest discrepancy of a restriction
     concept: hereditary-discrepancy

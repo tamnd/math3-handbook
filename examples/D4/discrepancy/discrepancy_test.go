@@ -241,3 +241,31 @@ func TestProgressions(t *testing.T) {
 		t.Fatalf("disc of the alternating coloring = %d, want 4", d)
 	}
 }
+
+func TestInvalid(t *testing.T) {
+	bad := []*System{{N: -1}, {N: 3, Sets: [][]int{{0, 3}}}, {N: 3, Sets: [][]int{{-1}}}}
+	for _, s := range bad {
+		if _, _, err := ExactDisc(s); err != ErrInvalid {
+			t.Fatalf("ExactDisc(%v): want ErrInvalid, got %v", s, err)
+		}
+		if _, err := PartialSearch(s, 1); err != ErrInvalid {
+			t.Fatalf("PartialSearch(%v): want ErrInvalid, got %v", s, err)
+		}
+		if _, _, ok := Walk(s, 1, 0.1, rand.New(rand.NewPCG(1, 1)), 10); ok {
+			t.Fatalf("Walk(%v): want false", s)
+		}
+		for _, f := range []func(*System) []int{BeckFiala, Greedy} {
+			func() {
+				defer func() {
+					if recover() != ErrInvalid {
+						t.Fatalf("%v: want a panic with ErrInvalid", s)
+					}
+				}()
+				f(s)
+			}()
+		}
+	}
+	if (&System{N: 0}).Valid() != nil {
+		t.Fatal("the empty system is valid")
+	}
+}

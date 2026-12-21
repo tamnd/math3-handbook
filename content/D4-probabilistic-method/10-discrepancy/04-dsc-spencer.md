@@ -33,7 +33,7 @@ A partial coloring that colors a fifth of the points, with $\lambda$ chosen anew
 Spencer proved in 1985 that $n$ sets on $n$ points have discrepancy at most $6 \sqrt{n}$ [@spencer1985]. His proof follows the same plan of rounds, with finer estimates of the number of colorings in a box. For $m \ge n$ sets he proved a bound of order $\sqrt{n \ln(2m/n)}$. Under a random coloring, the sum over a set of $n$ points has standard deviation $\sqrt{n}$. So $6 \sqrt{n}$ is six standard deviations, and this gives the theorem its name.
 :::
 
-The order $\sqrt{n}$ is best possible. By @thm:dsc-hadamard-lower the Hadamard sets of order $n$ have discrepancy at least $\sqrt{n}/2$, and by @prop:dsc-random-lower so do most random systems, with $\sqrt{n}/8$. So the best constant $K$ such that every system of $n$ sets on $n$ points, for every $n$, has $\operatorname{disc} \le K \sqrt{n}$ lies between $1/2$ and 6.
+The order $\sqrt{n}$ is best possible. By @thm:dsc-hadamard-lower the Hadamard sets of order $n$ have discrepancy at least $\sqrt{n}/2$, and by @prop:dsc-random-lower so do most random systems, with $\sqrt{n}/8$. So the best constant $K$ such that every system of $n$ sets on $n$ points, for every $n$, has $\operatorname{disc} \le K \sqrt{n}$ lies between 1 and 6, since one set of one point already needs $K \ge 1$.
 
 ::: pitfall pit:dsc-constants (Large constants)
 The bound of @thm:dsc-random is $\sqrt{2 n \ln(2n)}$, and the bound of @thm:dsc-spencer is $120 \sqrt{n}$. For $n = 10^6$ these are about $5\,386$ and $120\,000$. The bound $120 \sqrt{n}$ is the smaller one only when $2 \ln(2n) > 14\,400$, and even $6 \sqrt{n}$ is smaller only for $n > e^{18}/2 > 3 \cdot 10^7$. The theorem is a statement about the order of growth.
