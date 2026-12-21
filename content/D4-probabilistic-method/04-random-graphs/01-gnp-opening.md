@@ -2,7 +2,7 @@
 title: Two models of a random graph
 ---
 
-D3, Chapter 5 built a random graph from coins. On the vertex set $[n] = \{1, \dots, n\}$ there are $N = \binom{n}{2}$ pairs, and a coin decides for each pair whether it is an edge. A graph with $m$ edges gets the probability $p^m (1 - p)^{N - m}$, and by @lem:vcol-random-pairs a fixed set of $f$ pairs are all edges with probability $p^f$. Here this space becomes the main object, with a second model that fixes the number of edges.
+D3, Chapter 5 built a random graph from one coin for each of the $N = \binom{n}{2}$ pairs of $[n] = \{1, \dots, n\}$. By @lem:vcol-random-pairs a fixed set of $f$ pairs are all edges with probability $p^f$. Here this space is the main object, with a second model that fixes the number of edges.
 
 ::: definition def:gnp-model (Binomial and uniform random graphs)
 Let $n \ge 1$ and $N = \binom{n}{2}$.
@@ -13,46 +13,45 @@ Let $n \ge 1$ and $N = \binom{n}{2}$.
 A property of graphs on $[n]$ is a set $Q$ of graphs with the vertex set $[n]$. We write $\mathbb{P}_p(Q) = \mathbb{P}(G(n, p) \in Q)$.
 :::
 
-The binomial model is due to E. N. Gilbert and the uniform model to P. Erdős and A. Rényi, and the name [Erdős-Rényi random graph]{.idx} often means the first one. In $G(n, p)$ the pairs are independent, which makes computations easy. In $G(n, m)$ the number of edges is fixed.
+The binomial model is due to E. N. Gilbert and the uniform model to P. Erdős and A. Rényi. The name [Erdős-Rényi random graph]{.idx} often means the first one, where the pairs are independent.
 
 ## The number of edges
 
-The number $e(G(n, p))$ of edges is a sum of $N$ independent indicators with mean $p$, so it has the binomial law with $N$ trials:
+The number $e(G(n, p))$ of edges is a sum of $N$ independent indicators with mean $p$, so
 $$ \mathbb{E}\, e(G(n, p)) = pN , \qquad \operatorname{Var} e(G(n, p)) = N p (1 - p) . $$ {#eq:gnp-edges}
-When $pN$ is large, the standard deviation is small next to the mean, and $G(n, p)$ looks like $G(n, m)$ with $m$ near $pN$. The next lemma makes this exact.
+When $pN$ is large, the standard deviation is small next to the mean, and $G(n, p)$ looks like $G(n, m)$ with $m$ near $pN$.
 
 ::: lemma lem:gnp-conditional (The binomial model given its number of edges)
 For $0 < p < 1$ and $0 \le m \le N$, the law of $G(n, p)$ given $e(G(n, p)) = m$ is the law of $G(n, m)$.
 :::
 
 ::: proof
-Each graph with $m$ edges has the probability $p^m (1 - p)^{N - m}$ in $G(n, p)$. These numbers do not depend on the graph, so given the event $e(G(n, p)) = m$, the $\binom{N}{m}$ graphs with $m$ edges are equally likely.
+Each graph with $m$ edges has the probability $p^m (1 - p)^{N - m}$ in $G(n, p)$, the same for all of them.
 :::
 
 ::: example ex:gnp-edge-count (The edges of G(100, 0.05))
 Let $n = 100$ and $p = 0.05$. Then $N = 4950$, the mean number of edges is $247.5$, and the variance is $4950 \cdot 0.05 \cdot 0.95 = 235.125$, so the standard deviation is about $15.3$. By Chebyshev's inequality (@thm:chebyshev-inequality),
 $$ \mathbb{P}\big( \lvert e(G(100, 0.05)) - 247.5 \rvert \ge 50 \big) \le \frac{235.125}{50^2} < 0.095 . $$
-So more than 90 percent of the graphs of $G(100, 0.05)$ have between 198 and 297 edges. The normal approximation of the binomial law says more: about 95 percent have between 218 and 277 edges.
+So more than 90 percent of the samples have between 198 and 297 edges. The normal approximation gives about 95 percent between 218 and 277.
 :::
 
 ## Asymptotic statements
 
-The theorems of this chapter are about $n \to \infty$, with $p = p(n)$ and $m = m(n)$ allowed to depend on $n$. As in Chapter 3, an event holds with high probability, or whp, when its probability tends to 1 as $n \to \infty$. A property $Q$ is then a sequence of properties $Q_n$ of graphs on $[n]$.
+The theorems are about $n \to \infty$, with $p = p(n)$ and $m = m(n)$. An event holds with high probability, or whp, when its probability tends to 1. A property $Q$ is then a sequence of properties $Q_n$.
 
-The models can disagree. The property "the graph has exactly $m$ edges" holds in $G(n, m)$ with probability 1, and in $G(n, p)$ with $pN = m$ with probability about $1 / \sqrt{2 \pi m}$. They agree for properties that do not care about a few edges more or less. A property $Q$ is increasing when adding edges to a graph in $Q$ gives a graph in $Q$; @sec:gnp-monotone studies these properties.
+The models can disagree: "exactly $m$ edges" holds in $G(n, m)$ with probability 1, and in $G(n, p)$ with $pN = m$ with probability about $1 / \sqrt{2 \pi m}$. They agree for properties $Q$ that are increasing: adding edges to a graph in $Q$ gives a graph in $Q$.
 
 ::: lemma lem:gnp-process (Adding one edge)
-Let $0 \le m < N$, and let $G'$ be $G(n, m)$ with one more edge, chosen uniformly from the $N - m$ pairs that are not edges. Then $G'$ has the law of $G(n, m + 1)$. So for an increasing property $Q$,
-$$ \mathbb{P}(G(n, m) \in Q) \le \mathbb{P}(G(n, m + 1) \in Q) . $$
+Let $0 \le m < N$, and let $G'$ be $G(n, m)$ with one more edge, chosen uniformly from the $N - m$ pairs that are not edges. Then $G'$ has the law of $G(n, m + 1)$. So $\mathbb{P}(G(n, m) \in Q) \le \mathbb{P}(G(n, m + 1) \in Q)$ for an increasing property $Q$.
 :::
 
 ::: proof
-A graph $F$ with $m + 1$ edges arises from $m + 1$ graphs with $m$ edges, one for each edge of $F$ that is removed. Each of them is $G(n, m)$ with probability $1 / \binom{N}{m}$, and then the missing edge is chosen with probability $1/(N - m)$. So
+A graph $F$ with $m + 1$ edges arises from $m + 1$ graphs with $m$ edges. Each is $G(n, m)$ with probability $1 / \binom{N}{m}$, and then the missing edge is chosen with probability $1/(N - m)$. So
 $$ \mathbb{P}(G' = F) = \frac{m + 1}{\binom{N}{m} (N - m)} = \frac{1}{\binom{N}{m + 1}} , $$
-the same for all $F$. If $G(n, m) \in Q$ and $Q$ is increasing, then $G' \in Q$, since $G'$ contains $G(n, m)$. So $\mathbb{P}(G(n, m) \in Q) \le \mathbb{P}(G' \in Q) = \mathbb{P}(G(n, m + 1) \in Q)$.
+the same for all $F$. Since $G'$ contains $G(n, m)$, $G(n, m) \in Q$ gives $G' \in Q$ for increasing $Q$.
 :::
 
-The proof puts $G(n, m)$ and $G(n, m + 1)$ on one probability space, with one graph inside the other. Such a joint construction is a [[coupling|coupling]] (@def:coupling), and the next section uses one for $G(n, p)$.
+The proof puts $G(n, m)$ inside $G(n, m + 1)$ on one probability space, a [[coupling|coupling]] (@def:coupling).
 
 ::: proposition prop:gnp-models (From one model to the other)
 Let $\omega = \omega(n) \to \infty$, and let $Q = (Q_n)$ be a sequence of properties.
@@ -68,16 +67,16 @@ $$ \mathbb{P}_p(Q_n) = \sum_{k = 0}^{N} \mathbb{P}(X = k) \, \mathbb{P}(G(n, k) 
 Part 1. Let $W$ be the set of $k$ with $\lvert k - pN \rvert \le \omega \sqrt{pN}$, and let $\mu$ be the least of $\mathbb{P}(G(n, k) \in Q_n)$ over $k \in W$. By assumption $\mu \to 1$. By @eq:gnp-total and Chebyshev's inequality,
 $$ \mathbb{P}_p(Q_n) \ge \mu \, \mathbb{P}(X \in W) \ge \mu \Big( 1 - \frac{N p (1 - p)}{\omega^2 p N} \Big) \ge \mu \Big( 1 - \frac{1}{\omega^2} \Big) \to 1 . $$
 
-Part 2. By @lem:gnp-process, $\mathbb{P}(G(n, k) \in Q_n) \le \mathbb{P}(G(n, m) \in Q_n)$ for $k \le m$. Split @eq:gnp-total at $k = m$ and bound the terms with $k > m$ by $\mathbb{P}(X = k)$:
+Part 2. By @lem:gnp-process, $\mathbb{P}(G(n, k) \in Q_n) \le \mathbb{P}(G(n, m) \in Q_n)$ for $k \le m$. Split @eq:gnp-total at $k = m$:
 $$ \mathbb{P}_p(Q_n) \le \mathbb{P}(G(n, m) \in Q_n) + \mathbb{P}(X > m) . $$
-The mean of $X$ is $m - \omega \sqrt{m}$ and its variance is at most $pN \le m$. By Chebyshev's inequality $\mathbb{P}(X > m) \le m / (\omega^2 m) = 1/\omega^2$. So $\mathbb{P}(G(n, m) \in Q_n) \ge \mathbb{P}_p(Q_n) - 1/\omega^2 \to 1$.
+$X$ has mean $m - \omega \sqrt{m}$ and variance at most $m$, so $\mathbb{P}(X > m) \le 1/\omega^2$ by Chebyshev's inequality. So $\mathbb{P}(G(n, m) \in Q_n) \ge \mathbb{P}_p(Q_n) - 1/\omega^2 \to 1$.
 :::
 
-In the rest of the chapter we work in $G(n, p)$, and part 2 carries the results on increasing properties to $G(n, m)$ with $m$ about $pN$.
+From now on we work in $G(n, p)$, and part 2 carries results to $G(n, m)$.
 
 ## Sampling G(n, p)
 
-One coin for each pair costs time $N$, about $n^2 / 2$. When $p = c/n$ the graph has only about $cn/2$ edges, so a faster method jumps over the non-edges. In a fixed order of the pairs, the number $J$ of non-edges before the first edge has the geometric law $\mathbb{P}(J = j) = (1 - p)^j p$, and after each edge the count starts again, independently. If $U$ is uniform on $(0, 1]$, then $\lfloor \ln U / \ln(1 - p) \rfloor$ has this law, since for each $j \ge 0$
+One coin for each pair costs time $N$. When $p = c/n$ there are only about $cn/2$ edges, so we jump over the non-edges. In a fixed order of the pairs, the number $J$ of non-edges before the next edge has the law $\mathbb{P}(J = j) = (1 - p)^j p$, independently after each edge. If $U$ is uniform on $(0, 1]$, then $\lfloor \ln U / \ln(1 - p) \rfloor$ has this law, since
 $$ \mathbb{P}\Big( \Big\lfloor \frac{\ln U}{\ln (1 - p)} \Big\rfloor \ge j \Big) = \mathbb{P}\big( U \le (1 - p)^j \big) = (1 - p)^j . $$
 
 ::: algorithm alg:gnp-sample (Sampling G(n, p) by geometric skips)
@@ -86,7 +85,7 @@ $$ \mathbb{P}\Big( \Big\lfloor \frac{\ln U}{\ln (1 - p)} \Big\rfloor \ge j \Big)
 3. return the edges
 :::
 
-The program `Sample` in `examples/D4/gnp` keeps the position as the pair $\{w, v\}$. A skip adds to $w$, and when $w$ passes $v - 1$ the position moves to the next value of $v$.
+The program `Sample` keeps the position as the pair $\{w, v\}$; when $w$ passes $v - 1$, it moves to the next $v$.
 
 ```go file=examples/D4/gnp/gnp.go region=sample
 lq := math.Log(1 - p)
@@ -104,7 +103,7 @@ for v < n {
 }
 ```
 
-Each pass of the inner loop increases $v$, and each other pass of the outer loop gives an edge. So the time is about $n + pN$. For $n = 10^6$ and $p = 2/n$ this is about $2 \cdot 10^6$ steps instead of $5 \cdot 10^{11}$.
+Each inner pass increases $v$ and each other outer pass gives an edge, so the time is about $n + pN$: for $n = 10^6$ and $p = 2/n$, about $2 \cdot 10^6$ steps instead of $5 \cdot 10^{11}$.
 
 ::: check chk:gnp-opening
 1. What is the probability that $G(4, 1/2)$ has no edge? What is the probability that $G(4, 3)$ is a triangle?

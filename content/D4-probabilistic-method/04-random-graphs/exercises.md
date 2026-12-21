@@ -14,10 +14,6 @@ Let $H$ be a triangle with one more edge from a vertex of the triangle to a new 
 Find $\beta(2)$ to three digits from $1 - \beta = e^{-2\beta}$, by @alg:gnp-giant-fraction or by bisection. About how many vertices of $G(10^5, 2/10^5)$ lie in the giant component?
 :::
 
-::: exercise exr:gnp-edges-chebyshev {level=1}
-Let $X$ be the number of edges of $G(n, p)$ and $N = \binom{n}{2}$. Use Chebyshev's inequality to show that $\lvert X - pN \rvert \le 3\sqrt{pN}$ with probability at least $8/9$. Apply it to $G(100, 0.05)$.
-:::
-
 ::: exercise exr:gnp-union-coupling {level=2}
 Let $0 \le p \le p' \le 1$ and let $r$ satisfy $1 - p' = (1 - p)(1 - r)$. Show that the union of $G(n, p)$ and an independent $G(n, r)$ on the same vertices has the law of $G(n, p')$. Deduce part 1 of @prop:gnp-monotone-coupling from this coupling.
 :::

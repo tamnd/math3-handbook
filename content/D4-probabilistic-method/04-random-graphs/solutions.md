@@ -60,10 +60,6 @@ $H$ has 4 vertices and 4 edges, so $d(H) = 1$. The triangle has ratio 1, and eve
 The iteration from 1 gives $0.8647, 0.8226, 0.8070, 0.8009, \dots$, and it settles at $\beta(2) = 0.797$. So about $0.797 \cdot 10^5 \approx 79\,700$ vertices lie in the giant component.
 :::
 
-::: solution exr:gnp-edges-chebyshev
-The variance is $pN(1 - p) \le pN$. By Chebyshev's inequality, $\mathbb{P}(\lvert X - pN \rvert \ge 3\sqrt{pN}) \le pN / (9 pN) = 1/9$. For $G(100, 0.05)$, $pN = 247.5$ and $3\sqrt{pN} = 47.2$, so with probability at least $8/9$ the graph has between 201 and 294 edges.
-:::
-
 ::: solution exr:gnp-union-coupling
 If $p = 1$, then $p' = 1$ and both graphs are complete. Otherwise $r = 1 - (1 - p')/(1 - p)$ lies in $[0, 1]$. A pair is not an edge of the union exactly when it is not an edge of either graph, which has probability $(1 - p)(1 - r) = 1 - p'$. Different pairs are independent, so the union has the law of $G(n, p')$. It contains $G(n, p)$, so an increasing $Q$ that holds for $G(n, p)$ holds for the union, and $\mathbb{P}_p(Q) \le \mathbb{P}_{p'}(Q)$.
 :::
