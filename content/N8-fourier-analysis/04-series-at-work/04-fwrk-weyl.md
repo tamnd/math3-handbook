@@ -74,14 +74,14 @@ Rounding needs a word. In floating point, $n\sqrt2$ for $n \le 10^6$ is off by a
 count := 0
 sums := make([]complex128, k+1)
 for n := 1; n <= length; n++ {
-	x := float64(n) * alpha
-	x -= math.Floor(x)
-	if a <= x && x < b {
-		count++
-	}
-	for j := 1; j <= k; j++ {
-		sums[j] += cmplx.Exp(complex(0, 2*math.Pi*float64(j)*x))
-	}
+    x := float64(n) * alpha
+    x -= math.Floor(x)
+    if a <= x && x < b {
+        count++
+    }
+    for j := 1; j <= k; j++ {
+        sums[j] += cmplx.Exp(complex(0, 2*math.Pi*float64(j)*x))
+    }
 }
 ```
 

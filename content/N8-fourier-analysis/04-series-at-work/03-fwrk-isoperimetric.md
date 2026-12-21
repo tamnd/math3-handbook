@@ -63,19 +63,19 @@ The ellipse with semi-axes $2$ and $1$ shows the size of the deficit. Its length
 Step 4 is the trapezoid rule for $\int |z'|$, which converges fast because $|z'|$ is smooth and periodic when $z'$ does not vanish.
 
 ```go file=examples/N8/heat/heat.go region=area
-area := 0.0
+area = 0.0
 for n, cn := range c {
-	area += float64(n) * real(cn*cmplx.Conj(cn))
+    area += float64(n) * real(cn*cmplx.Conj(cn))
 }
 area *= math.Pi
-length := 0.0
+length = 0.0
 for j := 0; j < m; j++ {
-	theta := 2 * math.Pi * float64(j) / float64(m)
-	var v complex128
-	for n, cn := range c {
-		v += complex(0, float64(n)) * cn * cmplx.Exp(complex(0, float64(n)*theta))
-	}
-	length += cmplx.Abs(v)
+    theta := 2 * math.Pi * float64(j) / float64(m)
+    var v complex128
+    for n, cn := range c {
+        v += complex(0, float64(n)) * cn * cmplx.Exp(complex(0, float64(n)*theta))
+    }
+    length += cmplx.Abs(v)
 }
 length *= 2 * math.Pi / float64(m)
 ```

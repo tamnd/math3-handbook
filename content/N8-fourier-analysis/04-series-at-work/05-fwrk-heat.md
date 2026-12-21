@@ -59,11 +59,11 @@ The program replaces the series by a finite sum over sampled values. Let $M$ be 
 ```go file=examples/N8/heat/heat.go region=heat
 c := dft(f)
 for k := range c {
-	n := k
-	if k > m/2 {
-		n = k - m
-	}
-	c[k] *= complex(math.Exp(-float64(n*n)*t), 0)
+    n := k
+    if k > m/2 {
+        n = k - m
+    }
+    c[k] *= complex(math.Exp(-float64(n*n)*t), 0)
 }
 u := idft(c)
 ```
