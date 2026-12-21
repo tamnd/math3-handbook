@@ -2,7 +2,7 @@
 title: Divergence
 ---
 
-N3 proved by Baire's theorem that some continuous function has a Fourier series that diverges at $0$ (@cor:baire-fourier-divergence), and promised one built by hand. This section builds it, after Fejér [@fejer1910]; the first example was du Bois-Reymond's of 1876 [@duboisreymond1876].
+N3 showed by Baire's theorem that some continuous function has a series divergent at $0$ (@cor:baire-fourier-divergence). This section builds one by hand. It follows Fejér [@fejer1910]; the first example was du Bois-Reymond's [@duboisreymond1876].
 
 We add blocks that are small in the sup norm but have large partial sums at $0$. Each block is built from
 $$ Q_n(\theta) = \sum_{k=1}^{n} \frac{\sin k\theta}{k} , $$
@@ -35,8 +35,6 @@ where the second form comes from $2 \sin m\theta \sin k\theta = \cos (m - k)\the
 3. $S_m B_{m,n}$ keeps the terms $\cos (m - k)\theta$, of frequency less than $m$, and drops the terms $\cos (m + k)\theta$. So
 $$ S_m B_{m,n}(0) = \sum_{k=1}^{n} \frac1k \ge \log (n + 1) , $$
 by the comparison of the sum with $\int_1^{n+1} \frac{dx}{x}$.
-
-So a block is bounded and vanishes at $0$, yet one of its partial sums at $0$ is about $\log n$.
 
 ::: theorem thm:fejr-divergent (Fejér's continuous function with a divergent series)
 Let $n_q = 2^{q^3}$ and $m_q = 2 n_q$ for $q \ge 1$, and
@@ -74,8 +72,6 @@ There is an $f \in L^1(\mathbb{T})$ whose Fourier series diverges at almost ever
 ::: remark rem:fejr-carleson (Carleson's theorem, stated)
 If $f \in L^2(\mathbb{T})$, then $S_N f \to f$ almost everywhere. This was Luzin's problem, and Lennart Carleson solved it in 1966 [@carleson1966]. In particular the Fourier series of every continuous function converges almost everywhere. So the set where the series of the function of @thm:fejr-divergent diverges has measure $0$.
 :::
-
-For continuous functions the series converges almost everywhere but possibly not everywhere, while the Fejér means converge everywhere. So the later chapters prefer means to partial sums.
 
 ::: check chk:fejr-divergence
 1. Write out $B_{3,1}$ and $B_{4,2}$ as sums of cosines, and compute $S_3 B_{3,1}(0)$ and $S_4 B_{4,2}(0)$.

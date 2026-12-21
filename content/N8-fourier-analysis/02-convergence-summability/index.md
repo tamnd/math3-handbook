@@ -2,13 +2,13 @@
 title: "Convergence and summability: the Dirichlet and Fejér kernels"
 ---
 
-The square wave is $1$ on $(0, \pi)$ and $-1$ on $(-\pi, 0)$. Its Fourier series is $\frac{4}{\pi} \big( \sin\theta + \frac13 \sin 3\theta + \frac15 \sin 5\theta + \cdots \big)$. Does this series converge, and to what? At $\theta = 0$ every term is $0$, so the series gives $0$, the mean of the two sides of the jump. Next to the jump the partial sums do something stranger. @fig:fejr-opening shows that $S_9$ rises past $1$ to $1.18233$ before it settles. Adding more terms moves this peak toward the jump, but does not lower it.
+The square wave is $1$ on $(0, \pi)$ and $-1$ on $(-\pi, 0)$. Its Fourier series is $\frac{4}{\pi} \big( \sin\theta + \frac13 \sin 3\theta + \frac15 \sin 5\theta + \cdots \big)$. At $\theta = 0$ every term is $0$, so the series gives $0$, the mean of the two sides of the jump. @fig:fejr-opening shows that $S_9$ rises past $1$ to $1.18233$ before it settles. Adding more terms moves this peak toward the jump, but does not lower it.
 
 ::: figure fig:fejr-opening {fig=n8-fejr-opening width=0.95}
 The square wave and its partial sum $S_9$ on $[-\pi, \pi]$. At the jump the partial sum takes the mean value $0$. Its largest value is $1.18233$, at $\theta = \pi/10$, above the level $1$ of the wave.
 :::
 
-Chapter 1 wrote the partial sum $S_N f$ as the convolution of $f$ with the Dirichlet kernel $D_N$. All questions of convergence are questions about this kernel. It has mean $1$, but it changes sign, and its absolute value has a mean that grows like $\log N$. For this reason the partial sums of some continuous functions diverge. Averages of the partial sums use the Fejér kernel instead, which is positive. Its averages converge for every continuous function, and they do not overshoot.
+Chapter 1 wrote the partial sum $S_N f$ as the convolution of $f$ with the Dirichlet kernel $D_N$. It has mean $1$, but it changes sign, and its absolute value has a mean that grows like $\log N$. For this reason the partial sums of some continuous functions diverge. Averages of the partial sums use the Fejér kernel instead, which is positive. Its averages converge for every continuous function, and they do not overshoot.
 
 ## Goals
 

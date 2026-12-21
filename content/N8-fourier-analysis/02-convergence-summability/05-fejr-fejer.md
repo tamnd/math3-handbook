@@ -2,8 +2,6 @@
 title: Fejér's theorem
 ---
 
-The partial sums of a Fourier series may fail to converge, but their averages behave better.
-
 ::: definition def:fejr-cesaro-mean (Cesàro mean)
 Let $\sum_{n \ge 0} a_n$ be a series of complex numbers with the partial sums $s_N = a_0 + \dots + a_N$. Its **Cesàro mean** of order $N$ is
 $$ \sigma_N = \frac{s_0 + s_1 + \dots + s_N}{N + 1} . $$
@@ -66,7 +64,7 @@ $$ \int_{\delta \le |t| \le \pi} F_N(t) \, dt \le \frac{2\pi}{(N + 1) \sin^2 (\d
 Each $F_N$ is even. Parts 2, 3 and 4 of @thm:fejr-good-kernel give parts 1, 2 and 3.
 :::
 
-This is **Fejér's theorem** [@fejer1900]. It needs no condition beyond continuity, unlike the tests of Section 2.3. It has three consequences.
+This is **Fejér's theorem** [@fejer1900]. Unlike the tests of Section 2.3, it needs only continuity. It has three consequences.
 
 First, the trigonometric polynomials are dense in $C(\mathbb{T})$, since by part 2 of @prop:fejr-fejer-formula
 $$ \sigma_N f(\theta) = \sum_{n=-N}^{N} \Big( 1 - \frac{|n|}{N + 1} \Big) \hat f(n) e^{in\theta} $$ {#eq:fejr-fejer-mean}

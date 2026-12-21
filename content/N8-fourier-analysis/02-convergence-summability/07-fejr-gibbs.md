@@ -43,7 +43,7 @@ Henry Wilbraham found the overshoot in 1848 [@wilbraham1848], and J. Willard Gib
 
 ## Computing the peak
 
-The program below finds the peak without part 2, by Newton's method on the derivative $\sum_{k \text{ odd}} \cos k\theta$, from $\frac{3}{N + 1}$.
+The program below finds the peak without part 2.
 
 ::: algorithm alg:fejr-gibbs (The peak of the partial sum)
 1. given an odd $N$

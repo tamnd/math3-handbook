@@ -2,8 +2,6 @@
 title: The Dirichlet kernel
 ---
 
-The partial sum $S_N f$ is a convolution, and its kernel decides everything about convergence.
-
 ::: definition def:fejr-dirichlet-kernel (Dirichlet kernel)
 For $N \ge 0$ the **Dirichlet kernel** is the trigonometric polynomial
 $$ D_N(t) = \sum_{n=-N}^{N} e^{int} = 1 + 2 \sum_{k=1}^{N} \cos kt . $$
@@ -36,8 +34,6 @@ Part 3. The terms for $\pm n$ add up to $2 \cos nt$, whose mean is $0$.
 ::: figure fig:fejr-dirichlet {fig=n8-fejr-dirichlet width=0.95}
 The Dirichlet kernels $D_5$ and $D_{10}$ on $[-\pi, \pi]$, with the peaks $11$ and $21$ at $0$ and the envelope $\pm 1/\sin \frac{t}{2}$ (dashed). Both have mean $1$, and both take negative values.
 :::
-
-The next algorithm evaluates $D_N$, the Fejér kernel $F_N$ of Section 2.5 and the Poisson kernel $P_r$ of Section 2.6 by their closed forms.
 
 ::: algorithm alg:fejr-kernels (Three kernels by their closed forms)
 1. given $N$ or $r$ and a point $t$

@@ -31,8 +31,6 @@ The closed form is @eq:harm-kernel.
 Part 2. Positivity and the mean are parts 1 and 2 of @prop:harm-kernel-properties. The denominator $(1 - r)^2 + 2r (1 - \cos t)$ is at least $2r (1 - \cos \delta)$ when $\delta \le |t| \le \pi$. So $\int_{\delta \le |t| \le \pi} P_r \le \frac{2\pi (1 - r^2)}{2r(1 - \cos \delta)} \to 0$ as $r \to 1$.
 :::
 
-The proof of @thm:fejr-good-kernel uses only the three properties, so it holds for $r \to 1$ with the same words.
-
 ::: corollary cor:fejr-dirichlet-problem (Abel means and the Dirichlet problem)
 1. If $f$ is continuous on the circle, then $A_r f \to f$ uniformly as $r \to 1$. The function $u$ with $u(re^{i\theta}) = A_r f(\theta)$ for $r < 1$ and $u(e^{i\theta}) = f(\theta)$ is harmonic in the open unit disc and continuous on the closed disc.
 2. If $f \in L^p(\mathbb{T})$ with $1 \le p < \infty$, then $\lVert A_r f - f \rVert_p \to 0$.
@@ -73,7 +71,7 @@ $$ \sum_n a_n r^n - s = (1 - r)^2 \sum_n (n + 1) (\sigma_n - s) r^n . $$
 Let $\varepsilon > 0$ and choose $K$ with $|\sigma_n - s| < \varepsilon$ for $n > K$. The terms with $n > K$ contribute at most $\varepsilon (1 - r)^2 \sum (n + 1) r^n = \varepsilon$. The terms with $n \le K$ are a polynomial in $r$ times $(1 - r)^2$, which tends to $0$ as $r \to 1$.
 :::
 
-The series $\sum (-1)^n n$ shows that the converse fails. Conditions under which a summable series converges are called Tauberian, after Tauber's theorem of 1897 [@tauber1897] (@exr:fejr-tauber). The next algorithm computes both means from the terms, the Abel mean by Horner's rule.
+The series $\sum (-1)^n n$ shows that the converse fails. Conditions under which a summable series converges are called Tauberian, after Tauber's theorem of 1897 [@tauber1897] (@exr:fejr-tauber). The next algorithm computes both means, the Abel mean by Horner's rule.
 
 ::: algorithm alg:fejr-means (Cesàro and Abel means)
 1. given the terms $a_0, \dots, a_{M-1}$ and a number $r \in [0, 1)$

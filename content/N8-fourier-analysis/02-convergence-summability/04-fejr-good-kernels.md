@@ -64,8 +64,6 @@ since $\cos \frac{\delta}{2} < 1$. So the $V_n$ are good kernels. Since $\cos^2 
 (a) Landau's kernels $V_5$, $V_{20}$ and $V_{80}$ on the circle, with the peaks $\kappa_5 = 4.06$, $\kappa_{20} = 7.98$ and $\kappa_{80} = 15.88$; the band $|t| < 0.5$ is shaded. (b) The mass $\frac{1}{2\pi} \int_{\delta \le |t| \le \pi} V_n$ outside the band, for $\delta = 0.5$ and $\delta = 0.25$ and $n \le 60$. It tends to $0$ for each $\delta$, more slowly for the smaller $\delta$.
 :::
 
-The weights $\hat V_n(k)$ are not means of partial sums. The next section finds good kernels that are.
-
 ::: check chk:fejr-good-kernels
 1. Show that $K_n = (n + 1) \mathbf{1}_{[0, 2\pi/(n+1)]}$ is a sequence of good kernels. Is $K_n * f$ a trigonometric polynomial?
 2. Why does property 2 follow from property 1 when $K_n \ge 0$?

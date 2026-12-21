@@ -91,10 +91,6 @@ Step 3: the limit. Let $\varepsilon > 0$. By Step 1 there is $\delta \in (0, \et
 
 This is the **Dirichlet-Jordan test**. Dirichlet proved it in 1829 for functions with finitely many maxima, minima and jumps [@dirichlet1829], and Jordan extended it to bounded variation in 1881, when he introduced the notion [@jordan1881]. For a complex valued $f$, apply it to the real and imaginary parts. A function of bounded variation on $[-\pi, \pi]$, like the square wave, has a Fourier series that converges everywhere to the mean of the one-sided limits.
 
-::: remark rem:fejr-dini-jordan (Neither test contains the other)
-Let $f(t) = 1/\log(2\pi/|t|)$ for $0 < |t| \le \pi$ and $f(0) = 0$. It is continuous, even, and increasing on $[0, \pi]$, so it has bounded variation, and the Dirichlet-Jordan test gives $S_N f(0) \to 0$. Dini's test fails at $0$ for every $c$: for $c = 0$, $\int_0 \frac{dt}{t \log(2\pi/t)}$ diverges like $\log \log \frac{2\pi}{t}$, and for $c \ne 0$ the quotient $|\varphi(t)|/t$ is near $2|c|/t$. In the other direction, $g(t) = t \sin \frac1t$ satisfies $|g(t)| \le |t|$, so Dini's test holds at $0$, but $g$ has unbounded variation on every interval $[0, \eta]$.
-:::
-
 ::: check chk:fejr-pointwise
 1. Let $f = 0$ on $(-1, 1)$, extended in any integrable way to the circle. What is $\lim_N S_N f(0)$?
 2. In the proof of @thm:fejr-dini, where is the hypothesis used, and where only the integrability of $f$?
