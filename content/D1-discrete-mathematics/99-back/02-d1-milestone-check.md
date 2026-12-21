@@ -2,7 +2,7 @@
 title: Milestone check
 ---
 
-This check tests the milestone of the book: you can count finite objects and prove the first theorems on graphs, and you can measure the cost of an algorithm with the master theorem and prove that Dijkstra's algorithm is correct. It has 17 questions, one for each chapter and two for the last chapter, in the four parts of the book. Do them with a pencil, and use the programs of the book only to check an answer. Most people need about 90 minutes. The answers are in @sec:d1-milestone-answers, and each answer names the sections to read again.
+This check tests the milestone of the book. At the milestone you can count finite objects and prove the first theorems on graphs. You can also measure the cost of an algorithm with the master theorem, and prove that Dijkstra's algorithm is correct. It has 17 questions, one for each chapter and two for the last chapter, in the four parts of the book. Do them with a pencil, and use the programs of the book only to check an answer. Most people need about 90 minutes. The answers are in @sec:d1-milestone-answers, and each answer names the sections to read again.
 
 ## Counting
 

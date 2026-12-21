@@ -10,7 +10,7 @@ Chapters 1 to 8 counted with bijections, with inclusion and exclusion, and with 
 
 ## D3 Graph Theory
 
-Chapters 9 to 13 stated five theorems without a full proof. D3 proves all of them: Tutte's theorem on perfect matchings in its Chapter 2, Brooks's theorem in Chapter 5, Vizing's theorem in Chapter 6, the matrix-tree theorem in Chapter 10 and Kuratowski's theorem in Chapter 12. Along the way it proves Menger's theorem on disjoint paths, Turán's theorem on graphs with no complete subgraph, and Thomassen's theorem that every planar graph can be colored from lists of size 5. It also reads the structure of a graph from the eigenvalues of its matrices. D3 needs A1 as well as this book.
+Chapters 9 to 13 stated five theorems without a full proof. D3 proves all of them. Tutte's theorem on perfect matchings is in its Chapter 2, Brooks's theorem in Chapter 5 and Vizing's theorem in Chapter 6. The matrix-tree theorem is in Chapter 10, and Kuratowski's theorem in Chapter 12. Along the way it proves Menger's theorem on disjoint paths, Turán's theorem on graphs with no complete subgraph, and Thomassen's theorem that every planar graph can be colored from lists of size 5. It also reads the structure of a graph from the eigenvalues of its matrices. D3 needs A1 as well as this book.
 
 ## D11 Olympiad Combinatorics
 
