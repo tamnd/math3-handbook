@@ -1392,6 +1392,8 @@ symbols:
         meaning: the eccentricity of a conic, the ratio PF / d(P, l) of the distances to the focus and to the directrix
       - scope: G2/06-conics-quadrics
         meaning: the eccentricity of a conic, the ratio PF / dist(P, d) of the distances to the focus and to the directrix
+      - scope: A8
+        meaning: the averaging element (1/|G|) sum_g g of the group algebra k[G]
   - latex: '\limsup .'
     meaning: the limit superior of a sequence, the limit of the suprema of its tails
     concept: limit-superior
@@ -5513,6 +5515,8 @@ symbols:
         meaning: the p by k matrix of the first k loadings
       - scope: C5/07-k-means
         meaning: the Voronoi cell of the centre m_j, the points with no nearer centre
+      - scope: A8
+        meaning: the isotypic component of type W of a representation V, as V_W
   - latex: '\tilde{H}_{.}'
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration
@@ -6899,3 +6903,20 @@ symbols:
     meaning: the normalized cut of a partition of the vertices, the sum of w(A_j, complement of A_j) / vol A_j
     concept: normalized-cut
     volume: C5
+  # A8 Representations of Finite Groups, Chapter 2
+  - latex: '\bar{\pi}'
+    meaning: the average over G of the conjugates rho(g) pi rho(g)^{-1} of a projection pi
+    concept: maschke-theorem
+    volume: A8
+  - latex: '\langle ., . \rangle_G'
+    meaning: the inner product averaged over a finite group G, invariant under G
+    concept: invariant-inner-product
+    volume: A8
+  - latex: 'm_{.}(.)'
+    meaning: the multiplicity of an irreducible representation W in a representation V, as m_W(V)
+    concept: isotypic-component
+    volume: A8
+  - latex: '\hat{f}(.)'
+    meaning: the Fourier transform of a function f on a finite group at a representation rho, as hat f(rho)
+    concept: group-fourier-transform
+    volume: A8
