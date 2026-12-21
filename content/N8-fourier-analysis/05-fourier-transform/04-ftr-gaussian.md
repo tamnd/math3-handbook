@@ -56,10 +56,10 @@ for j := 0; j <= M; j++ {
 return s
 ```
 
-For $e^{-\pi x^2}$ with $A = 40$ and $h = 0.001$ it returns $0.0432139$ at $\xi = 1$, which is $e^{-\pi}$ to twelve digits. The cut costs nothing, since $e^{-\pi \cdot 1600}$ is far below the precision. The trapezoid rule is also far more accurate here than its usual error $O(h^2)$, because the integrand is smooth and small at the ends. Chapter 7 explains this by the Poisson summation formula. For $e^{-|x|}$ the corner at $0$ restores the error $O(h^2)$ (@exr:ftr-trapezoid).
+For $e^{-\pi x^2}$ with $A = 40$ and $h = 0.001$ it returns $0.0432139$ at $\xi = 1$, which is $e^{-\pi}$ to twelve decimals. The cut costs nothing, since $e^{-\pi \cdot 1600}$ is far below the precision. The trapezoid rule is also far more accurate here than its usual error $O(h^2)$, because the integrand is smooth and small at the ends. Chapter 7 explains this by the Poisson summation formula. For $e^{-|x|}$ the corner at $0$ restores the error $O(h^2)$ (@exr:ftr-trapezoid).
 
 ::: check chk:ftr-gaussian
-1. Find the transform of $e^{-x^2/2}$ on $\mathbb{R}$ from part 2 of @thm:ftr-gaussian.
+1. Find the transform of $e^{-\pi (x - 1)^2 / 4}$ on $\mathbb{R}$ from part 2 of @thm:ftr-gaussian and part 1 of @prop:ftr-rules.
 2. Compute $M_2$ and $M_4$, and check them against the formula for $M_{2m}$.
 3. Find the transform of $e^{-\pi (x_1^2 + 4 x_2^2)}$ on $\mathbb{R}^2$ with @eq:ftr-gaussian-matrix.
 :::

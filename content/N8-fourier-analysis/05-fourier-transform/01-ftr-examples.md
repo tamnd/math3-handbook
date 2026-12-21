@@ -4,12 +4,12 @@ title: From series to integrals
 
 Let $f$ be integrable on $\mathbb{R}$ and $L > 0$. On $[-\frac{L}{2}, \frac{L}{2}]$ the series of period $L$ of $f$ has the coefficients
 $$ c_n = \frac{1}{L} \int_{-L/2}^{L/2} f(x) \, e^{-2\pi i n x / L} \, dx , \qquad n \in \mathbb{Z} . $$
-For $L = 2\pi$ these are the coefficients $\hat f(n)$ of @def:fser-fourier-coefficient. Write $F_L(\xi) = \int_{-L/2}^{L/2} f(x) e^{-2\pi i x \xi} \, dx$ for real $\xi$. Then $L c_n = F_L(\frac{n}{L})$, and the series reads
+For $L = 2\pi$ these are the coefficients $\hat f(n)$ of @def:fser-fourier-coefficient. Write $F_L(\xi) = \int_{-L/2}^{L/2} f(x) e^{-2\pi i x \xi} \, dx$ for real $\xi$. Then $L c_n = F_L(\frac{n}{L})$, and formally, for $|x| < \frac{L}{2}$, the series reads
 $$ f(x) = \sum_{n \in \mathbb{Z}} F_L\Big(\frac{n}{L}\Big) \, e^{2\pi i (n/L) x} \, \frac{1}{L} . $$ {#eq:ftr-riemann-sum}
 
 The right side is a Riemann sum with the step $\frac{1}{L}$. As $L \to \infty$, $F_L$ tends to the integral of $f(x) e^{-2\pi i x \xi}$ over the whole line, and the sum suggests the integral of that function times $e^{2\pi i x \xi}$ over all $\xi$. For $f(x) = e^{-|x|}$ both are explicit. The computation of part 2 of @ex:ftr-four, on $[0, \frac{L}{2}]$ in place of $[0, \infty)$, gives
 $$ L c_n = \big( 1 - (-1)^n e^{-L/2} \big) \, \frac{2}{1 + 4\pi^2 \xi^2} , \qquad \xi = \frac{n}{L} , $$
-which is the curve of @fig:ftr-opening up to the factor $1 - (-1)^n e^{-L/2}$. Fourier reached the integral this way. Section 5.6 turns the limit of @eq:ftr-riemann-sum into a theorem.
+which is the curve of @fig:ftr-opening up to the factor $1 - (-1)^n e^{-L/2}$. Fourier reached the integral by a similar passage between sums and integrals. Section 5.6 turns the limit of @eq:ftr-riemann-sum into a theorem.
 
 ::: definition def:ftr-fourier-transform (Fourier transform)
 Let $f \in L^1(\mathbb{R}^n)$. The **Fourier transform** of $f$ is the function on $\mathbb{R}^n$
@@ -39,7 +39,7 @@ The jump of the indicator shows in the slow decay of its transform, like $\frac{
 
 The constant $2\pi$ in the exponent is a choice. N5 computed integrals of the form $\int f(x) e^{-i \xi x} \, dx$, which is $\hat f(\frac{\xi}{2\pi})$ in the notation of @eq:ftr-transform. For example, @prop:res-gaussian-fourier gives $\int e^{-x^2} e^{-i \xi x} \, dx = \sqrt{\pi} \, e^{-\xi^2/4}$. With $g(x) = e^{-x^2}$ this says $\hat g(\eta) = \sqrt{\pi} \, e^{-\pi^2 \eta^2}$, where $\eta = \frac{\xi}{2\pi}$. Probability uses $\int e^{itx} f(x) \, dx = \hat f(-\frac{t}{2\pi})$, and Section 5.8 relates the two. The choice of @eq:ftr-transform is the one of Stein and Shakarchi and of Mathlib. It puts no constant in front of the inversion formula and makes $e^{-\pi x^2}$ its own transform.
 
-The notes of N5 Chapter 6 said that its Fourier integrals return in N8, where the transform is studied in general. Parts 2 and 4 of @ex:ftr-four are two of them, and Section 5.7 recovers the others by inversion.
+The notes of N5 Chapter 6 said that its Fourier integrals return in N8, where the transform is studied in general. Parts 3 and 4 of @ex:ftr-four are two of them, and Section 5.7 uses the Dirichlet integral to invert the box.
 
 ::: check chk:ftr-examples
 1. Compute the transform of $\mathbf{1}_{[0, 1]}$ and check its value at $0$.

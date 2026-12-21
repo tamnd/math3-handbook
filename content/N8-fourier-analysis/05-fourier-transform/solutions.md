@@ -23,7 +23,7 @@ title: Solutions
 :::
 
 ::: answer chk:ftr-gaussian
-1. $e^{-x^2/2} = e^{-\pi \delta x^2}$ with $\delta = \frac{1}{2\pi}$, so the transform is $\sqrt{2\pi} \, e^{-2\pi^2 \xi^2}$.
+1. $e^{-\pi y^2/4}$ is $e^{-\pi \delta y^2}$ with $\delta = \frac14$, with the transform $2 e^{-4\pi \xi^2}$. The translation by $1$ multiplies it by $e^{-2\pi i \xi}$, so the transform is $2 e^{-2\pi i \xi} e^{-4\pi \xi^2}$.
 2. $M_2 = \frac{1}{2\pi} M_0 = \frac{1}{2\pi}$ and $M_4 = \frac{3}{2\pi} M_2 = \frac{3}{4\pi^2}$. The formula gives $\frac{2!}{1! \cdot 4\pi}$ and $\frac{4!}{2! \cdot 16\pi^2}$, the same values.
 3. $A = \operatorname{diag}(1, 4)$ with $\sqrt{\det A} = 2$, so the transform is $\frac12 e^{-\pi (\xi_1^2 + \xi_2^2/4)}$.
 :::
@@ -31,7 +31,7 @@ title: Solutions
 ::: answer chk:ftr-schwartz
 1. Yes: it is a polynomial times the Gaussian. No: the $k$-th derivative of $\sin(e^{x^2})$ contains $(2x)^k e^{k x^2} \sin^{(k)}(e^{x^2})$, and for $k = 4 > \pi$ the product with $e^{-\pi x^2}$ is unbounded.
 2. The maximum of $x e^{-\pi x^2}$ is at $x = (2\pi)^{-1/2}$, with the value $(2\pi)^{-1/2} e^{-1/2} = 0.24197$.
-3. With $\alpha = 0$ and $\beta = 1$, $\hat f\,'(\xi) = -2\pi i \, \widehat{xf}(\xi)$. Since $\hat f\,'(\xi) = -2\pi \xi e^{-\pi \xi^2}$, the transform of $x e^{-\pi x^2}$ is $-i \xi e^{-\pi \xi^2}$.
+3. Take $\alpha = (1, 0)$ and $\beta = (0, 1)$. The constant is $\frac{-2\pi i}{2\pi i} = -1$, and $g = \partial_1 (x_2 f) = x_2 \, \partial_1 f$. So $\xi_1 \, \partial_2 \hat f = -\widehat{x_2 \, \partial_1 f}$.
 :::
 
 ::: answer chk:ftr-inversion
@@ -125,7 +125,7 @@ The code was checked with Lean 4.36.0 and Mathlib.
 :::
 
 ::: solution exr:ftr-trapezoid
-The test `TestTrapezoidError` of the package checks that the error is $\frac{h^2}{6} = 1.6667 \cdot 10^{-5}$ to within $2 \cdot 10^{-8}$ at all ten points, and that the sum over $[-40, 40]$ agrees with the closed form to $10^{-12}$. Let $w = q e^{-i\theta}$ with $\theta = 2\pi h \xi$. The sum over $h\mathbb{Z}$ is $h \big( 1 + \frac{w}{1 - w} + \frac{\overline w}{1 - \overline w} \big) = h \, \frac{1 - |w|^2}{|1 - w|^2} = \frac{h(1 - q^2)}{1 - 2q\cos\theta + q^2}$. At $\xi = 0$ it is $h \frac{1 + q}{1 - q} = h \coth \frac h2$, which the test gives as $2.0000167$. From $\coth y = \frac1y + \frac y3 + O(y^3)$, $h \coth \frac h2 = 2 + \frac{h^2}{6} + O(h^4)$. At other $\xi$, expand the closed form in $h$ for fixed $\xi$: the error is $\frac{h^2}{6} + O(h^4 \xi^2)$. Chapter 7 explains this error as $\sum_{k \ne 0} \hat f(\xi + \frac kh) \approx \sum_{k \ne 0} \frac{h^2}{2\pi^2 k^2} = \frac{h^2}{6}$.
+The test `TestTrapezoidError` of the package checks that the error is $\frac{h^2}{6} = 1.6667 \cdot 10^{-5}$ to within $2 \cdot 10^{-8}$ at all ten points, and that the sum over $[-40, 40]$ agrees with the closed form to $10^{-12}$. Let $w = q e^{-i\theta}$ with $\theta = 2\pi h \xi$. The sum over $h\mathbb{Z}$ is $h \big( 1 + \frac{w}{1 - w} + \frac{\overline w}{1 - \overline w} \big) = h \, \frac{1 - |w|^2}{|1 - w|^2} = \frac{h(1 - q^2)}{1 - 2q\cos\theta + q^2}$. At $\xi = 0$ it is $h \frac{1 + q}{1 - q} = h \coth \frac h2$, which the test gives as $2.0000167$. From $\coth y = \frac1y + \frac y3 + O(y^3)$, $h \coth \frac h2 = 2 + \frac{h^2}{6} + O(h^4)$. At other $\xi$, expand the closed form in $h$ for fixed $\xi$: the error is $\frac{h^2}{6} + O(h^4)$. Chapter 7 explains this error as $\sum_{k \ne 0} \hat f(\xi + \frac kh) \approx \sum_{k \ne 0} \frac{h^2}{2\pi^2 k^2} = \frac{h^2}{6}$.
 :::
 
 ::: hint exr:ftr-rl-translation
@@ -137,17 +137,17 @@ For part 1, $\int |f| \le \int \frac{dx}{1 + x^2} \cdot \sup (1 + x^2)|f|$. For 
 :::
 
 ::: hint exr:ftr-abel-inversion
-$P_t(x) = \frac1t C(\frac xt)$ with the Cauchy density $C$, so part 3 of @prop:ftr-rules and the Cauchy row give $\hat P_t$. For part 2, apply @thm:ftr-multiplication with $g(\xi) = e^{2\pi i x \xi} e^{-2\pi t|\xi|}$, whose transform is $P_t(y - x)$ by @eq:ftr-exp-inverted. The tails $\int_{|x| > \eta} P_t = 1 - \frac2\pi \arctan \frac\eta t$ tend to $0$.
+$P_t(x) = \frac1t C(\frac xt)$ with the Cauchy density $C$, so part 3 of @prop:ftr-rules and the Cauchy row give $\hat P_t$. For part 2, apply @thm:ftr-multiplication with $g(\xi) = e^{2\pi i x \xi} e^{-2\pi t|\xi|}$, whose transform is $P_t(y - x)$ by part 2 of @ex:ftr-four and part 3 of @prop:ftr-rules. The tails $\int_{|x| > \eta} P_t = 1 - \frac2\pi \arctan \frac\eta t$ tend to $0$.
 :::
 
 ::: hint exr:ftr-gaussian-ode
-By part 2 of @prop:ftr-derivative, $\hat g\,'$ is the transform of $-2\pi i x g = i g'$, and by part 1 this is $i \cdot 2\pi i \xi \hat g = -2\pi \xi \hat g$. Then $(e^{\pi\xi^2} \hat g)' = 0$, and $\hat g(0) = \int e^{-\pi x^2} \, dx = 1$. For part 2, $e^{-\pi|x|^2}$ is a product of functions of one variable, and Fubini's theorem splits its transform into a product.
+By part 2 of @prop:ftr-derivative, $\hat g\,'$ is the transform of $-2\pi i x g = i g'$, and by part 1 this is $i \cdot 2\pi i \xi \hat g = -2\pi \xi \hat g$. Then $(e^{\pi\xi^2} \hat g)' = 0$, and $\hat g(0) = \int e^{-\pi x^2} \, dx = 1$. For part 3, $e^{-\pi|x|^2}$ is a product of functions of one variable, and Fubini's theorem splits its transform into a product.
 :::
 
 ::: hint exr:ftr-fourier-integral
-For even $F$, $\hat F(\xi) = 2 \int_0^\infty F(\alpha) \cos 2\pi \xi \alpha \, d\alpha$ and $F(x) = 2 \int_0^\infty \hat F(\xi) \cos 2\pi x \xi \, d\xi$; put $q = 2\pi\xi$. The odd part gives a sine formula, and adding the two gives $\pi F(x) = \int_0^\infty dq \int F(\alpha) \cos q(x - \alpha) \, d\alpha$. Fourier lets $L \to \infty$ in a series whose terms also depend on $L$, which is the exchange of a limit and an infinite sum.
+For even $F$, $\hat F(\xi) = 2 \int_0^\infty F(\alpha) \cos 2\pi \xi \alpha \, d\alpha$ and $F(x) = 2 \int_0^\infty \hat F(\xi) \cos 2\pi x \xi \, d\xi$; put $q = 2\pi\xi$. The odd part gives a sine formula, and adding the two gives $\pi F(x) = \int_0^\infty dq \int F(\alpha) \cos q(x - \alpha) \, d\alpha$. Fourier treats the integral over $q$ as a sum over the points $q = k \, dq$, a cosine series of period $\frac{2\pi}{dq}$, finds $Q$ from the coefficients of that series, and lets $dq \to 0$. This exchanges a limit with an infinite sum. For the box, @prop:ftr-dirichlet-integral gives the limit at every point, with the value $\frac12$ at the jumps.
 :::
 
 ::: hint exr:ftr-schwartz-book
-For part 1, if every $x^\alpha \partial^\beta f$ is bounded, then $x^\alpha \partial^\beta f = \frac{x^{\alpha} x_j^2 \partial^\beta f}{x_j^2}$ shows decay; compare the seminorms with weights $(1 + |x|^2)^N$. For part 2, $|f|^p \le C (1 + |x|^2)^{-n}$, and $C_c^\infty \subset \mathcal{S}$ is dense in $L^p$ by @prop:lsp-mollify. For part 3, $T(\hat\varphi)$ must be defined, which needs $\hat\varphi \in \mathcal{S}$, and @thm:ftr-multiplication shows that it agrees with $\hat f$ when $T$ is integration against $f \in L^1$.
+For part 1, if every $x^\alpha \partial^\beta f$ is bounded, then $|x|^2 = \sum_j x_j^2$ gives $|x^\alpha \partial^\beta f(x)| \le |x|^{-2} \sum_j \lVert f \rVert_{\alpha + 2e_j, \beta}$, which shows decay; compare the seminorms with weights $(1 + |x|^2)^N$. For part 2, $\lVert g \rVert_p^p \le \lVert g \rVert_\infty^{p-1} \lVert g \rVert_1$, and $\lVert g \rVert_1 \le C \sup (1 + |x|^2)^n |g(x)|$ is at most a finite sum of seminorms of $g = f_k - f$. For part 3, $T(\hat\varphi)$ must be defined, which needs $\hat\varphi \in \mathcal{S}$, and @thm:ftr-multiplication shows that it agrees with $\hat f$ when $T$ is integration against $f \in L^1$.
 :::

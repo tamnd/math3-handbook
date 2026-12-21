@@ -20,7 +20,7 @@ The other results correspond in the same way.
 - Laplace and Cauchy. @ex:chf-laplace-cauchy inverts $\frac{1}{1 + t^2}$, the characteristic function of the density $\frac12 e^{-|x|}$, to get the Cauchy row. This is @eq:ftr-exp-inverted after the substitution of Section 5.7.
 - Triangles. Inverting $\hat \Lambda = \big( \frac{\sin \pi \xi}{\pi \xi} \big)^2$ with $\xi = \frac{x}{2\pi}$ gives $\Lambda(t) = \int \frac{1 - \cos x}{\pi x^2} e^{itx} \, dx$. This is part 1 of @prop:chf-polya.
 
-The Gaussian row also matches. The standard normal density $\frac{1}{\sqrt{2\pi}} e^{-x^2/2}$ is $\frac{1}{\sqrt{2\pi}} e^{-\pi y^2}$ with $y = \frac{x}{\sqrt{2\pi}}$. Part 3 of @prop:ftr-rules gives the transform $e^{-2\pi^2 \xi^2}$, and @eq:ftr-chf gives $\varphi(t) = e^{-t^2/2}$.
+The Gaussian row also matches: @thm:ftr-gaussian with a dilation and @eq:ftr-chf give the characteristic function $e^{-t^2/2}$ of the standard normal density.
 
 ::: check chk:ftr-link-p3
 1. Find the characteristic function of the uniform law on $[-\frac12, \frac12]$ from the box row.

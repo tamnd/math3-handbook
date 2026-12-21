@@ -84,7 +84,7 @@ for j := 0; j <= M; j++ {
 return s
 ```
 
-For $g(\xi) = \frac{2}{1 + 4\pi^2 \xi^2}$ the integral over $[-R, R]$ at $x = 0$ is $\frac{2}{\pi} \arctan(2\pi R)$. It returns $0.8995$ for $R = 1$ and $0.9747$ for $R = 4$. The limit is $e^{0} = 1$, approached like $1 - \frac{1}{\pi^2 R}$. @fig:ftr-inversion shows the truncated integrals as functions of $x$. They are smooth, and they round off the corner of $e^{-|x|}$.
+For $g(\xi) = \frac{2}{1 + 4\pi^2 \xi^2}$ the integral over $[-R, R]$ at $x = 0$ is $\frac{2}{\pi} \arctan(2\pi R)$. @alg:ftr-inverse returns $0.8995$ for $R = 1$ and $0.9747$ for $R = 4$. The limit is $e^{0} = 1$, approached like $1 - \frac{1}{\pi^2 R}$. @fig:ftr-inversion shows the truncated integrals as functions of $x$. They are smooth, and they round off the corner of $e^{-|x|}$.
 
 ::: figure fig:ftr-inversion {fig=n8-ftr-inversion width=0.85}
 The integrals $\int_{-R}^{R} \frac{2}{1 + 4\pi^2 \xi^2} \, e^{2\pi i x \xi} \, d\xi$ for $R = 1$ (dotted) and $R = 4$ (dashed), and their limit $e^{-|x|}$ (solid), on $[-2, 2]$. At $x = 0$ they are $0.8995$ and $0.9747$. Away from $0$ the curves are close to $e^{-|x|}$, with small ripples.

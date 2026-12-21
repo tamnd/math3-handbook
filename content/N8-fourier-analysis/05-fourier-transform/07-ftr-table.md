@@ -70,7 +70,7 @@ The step is $h = 0.001$ in four rows and $0.01$ for the Cauchy row. The corners 
 ::: example ex:ftr-exp-rn (The function $e^{-|x|}$ on $\mathbb{R}^n$)
 The Cauchy row with $2\pi \xi = \beta \ge 0$ gives $e^{-\beta} = \int \frac{e^{-i\beta t}}{\pi(1 + t^2)} \, dt$. Write $\frac{1}{1 + t^2} = \int_0^\infty e^{-u(1 + t^2)} \, du$. By @thm:fub-fubini and the Gaussian transform $\int e^{-ut^2} e^{-i\beta t} \, dt = \sqrt{\pi / u} \, e^{-\beta^2/(4u)}$,
 $$ e^{-\beta} = \frac{1}{\sqrt \pi} \int_0^\infty \frac{e^{-u}}{\sqrt u} \, e^{-\beta^2/(4u)} \, du . $$ {#eq:ftr-subordination}
-With $\beta = |x|$, this writes $e^{-|x|}$ on $\mathbb{R}^n$ as a positive mixture of Gaussians. By part 2 of @thm:ftr-gaussian with $\delta = \frac{1}{4\pi u}$, the transform of $e^{-|x|^2/(4u)}$ is $(4\pi u)^{n/2} e^{-4\pi^2 u |\xi|^2}$. Tonelli's theorem (@thm:fub-tonelli) moves the transform inside the $u$ integral, and the Gamma integral gives
+With $\beta = |x|$, this writes $e^{-|x|}$ on $\mathbb{R}^n$ as a positive mixture of Gaussians. By part 2 of @thm:ftr-gaussian with $\delta = \frac{1}{4\pi u}$, the transform of $e^{-|x|^2/(4u)}$ is $(4\pi u)^{n/2} e^{-4\pi^2 u |\xi|^2}$. Tonelli's theorem (@thm:fub-tonelli) shows that the double integral converges absolutely. So Fubini's theorem (@thm:fub-fubini) moves the transform inside the $u$ integral, and the Gamma integral gives
 $$ \widehat{e^{-|x|}}(\xi) = \frac{2^n \pi^{(n-1)/2} \, \Gamma\big(\frac{n+1}{2}\big)}{(1 + 4\pi^2 |\xi|^2)^{(n+1)/2}} . $$ {#eq:ftr-exp-rn}
 For $n = 1$ this is $\frac{2}{1 + 4\pi^2 \xi^2}$. At $\xi = 0$ it is $2$, $2\pi$ and $8\pi$ for $n = 1, 2, 3$, the integrals of $e^{-|x|}$; for $n = 3$ the integral is $4\pi \int_0^\infty r^2 e^{-r} \, dr = 8\pi$.
 :::

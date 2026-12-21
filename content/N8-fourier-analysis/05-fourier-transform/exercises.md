@@ -51,7 +51,7 @@ $$ \int_{-\infty}^{\infty} e^{-|x|} \, \frac{\sin \pi x}{\pi x} \, dx = \frac{2}
 :::
 
 ::: exercise exr:ftr-heat {level=2}
-Let $f \in \mathcal{S}(\mathbb{R})$. Suppose that $u(t, x)$ solves $\partial_t u = \partial_x^2 u$ for $t > 0$, with $u(t, \cdot) \in \mathcal{S}(\mathbb{R})$, derivatives under the integral allowed, and $u(t, \cdot) \to f$ as $t \to 0$.
+Let $f \in \mathcal{S}(\mathbb{R})$. Suppose that $u(t, x)$ solves $\partial_t u = \partial_x^2 u$ for $t > 0$, with $u(t, \cdot) \in \mathcal{S}(\mathbb{R})$, derivatives under the integral allowed, and $u(t, \cdot) \to f$ in $L^1$ as $t \to 0$.
 
 1. Show that $\hat u(t, \xi) = e^{-4\pi^2 t \xi^2} \hat f(\xi)$.
 2. Deduce $u(t, \cdot) = H_t * f$ with $H_t(x) = \frac{1}{\sqrt{4\pi t}} e^{-x^2/(4t)}$, and relate $H_t$ to the kernel $G_\delta$ of @eq:ftr-gauss-kernel.
@@ -98,18 +98,18 @@ Prove part 1 of @thm:ftr-gaussian without contours. Let $g(x) = e^{-\pi x^2}$.
 ::: exercise exr:ftr-fourier-integral {level=4 source=fourier1822}
 In Chapter IX of the Théorie analytique, Fourier wrote an even function $F$ on the line as
 $$ \frac{\pi}{2} F(x) = \int_0^\infty \cos qx \Big( \int_0^\infty F(\alpha) \cos q\alpha \, d\alpha \Big) dq . $$
-He reached it as the limit of the cosine series of period $L$ as $L \to \infty$, much as in @eq:ftr-riemann-sum.
+In Art. 346 he found it by replacing the outer integral by a sum with a small step in $q$, much as in @eq:ftr-riemann-sum.
 
 1. Show that for even $F$ with $F, \hat F \in L^1$ the formula is part 2 of @thm:ftr-inversion.
 2. Write the general form for $F$ neither even nor odd, as Fourier did by splitting $F$ into its even and odd parts.
-3. Read Fourier's passage from series to integral, and say which exchange of limits it uses without proof. Show that the formula holds at every point of the box $\chi$ in the improper sense of @prop:ftr-dirichlet-integral.
+3. Read Fourier's passage between sum and integral, and say which exchange of limits it uses without proof. Show that the formula holds at every point of the box $\chi$ in the improper sense of @prop:ftr-dirichlet-integral.
 :::
 
 ::: exercise exr:ftr-schwartz-book {level=4 source=schwartz1950}
 In Chapter VII of the second volume of his Théorie des distributions, Schwartz defines $\mathcal{S}$ by asking that $x^\alpha \partial^\beta f(x) \to 0$ as $|x| \to \infty$ for all $\alpha$ and $\beta$.
 
 1. Show that this gives the same space as @def:ftr-schwartz, and the same convergence of sequences.
-2. Show that $\mathcal{S}(\mathbb{R}^n)$ is contained in $L^p(\mathbb{R}^n)$ for $1 \le p \le \infty$, and is dense in it for $1 \le p < \infty$.
+2. Show that if $f_k \to f$ in $\mathcal{S}(\mathbb{R}^n)$, then $f_k \to f$ in $L^p(\mathbb{R}^n)$ for $1 \le p \le \infty$. With @prop:ftr-schwartz-dense, $\mathcal{S}(\mathbb{R}^n)$ is a dense subspace of $L^p$ for $p < \infty$, with a finer convergence.
 3. Schwartz proves that the transform maps $\mathcal{S}$ onto itself before he transforms distributions. Explain why the transform of a tempered distribution, $\hat T(\varphi) = T(\hat\varphi)$, needs both @thm:ftr-schwartz-invariant and @thm:ftr-multiplication.
 :::
 

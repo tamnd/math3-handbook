@@ -177,3 +177,22 @@ func TestDirichlet(t *testing.T) {
 		}
 	}
 }
+
+// chk:ftr-schwartz: the seminorm of e^{-pi x^2} with alpha = 1, beta = 0 is
+// the maximum of x e^{-pi x^2}, at x = (2 pi)^{-1/2}, with the value
+// (2 pi)^{-1/2} e^{-1/2} = 0.24197. A scan of [0, 3] agrees.
+func TestSeminormGaussian(t *testing.T) {
+	x0 := 1 / math.Sqrt(2*math.Pi)
+	v := x0 * math.Exp(-math.Pi*x0*x0)
+	if round(v, 5) != 0.24197 || math.Abs(v-x0*math.Exp(-0.5)) > 1e-15 {
+		t.Errorf("max = %.8f", v)
+	}
+	best := 0.0
+	for k := 0; k <= 300000; k++ {
+		x := float64(k) * 1e-5
+		best = math.Max(best, x*Gauss(x))
+	}
+	if math.Abs(best-v) > 1e-9 {
+		t.Errorf("scan max = %.10f", best)
+	}
+}

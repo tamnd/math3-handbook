@@ -12,7 +12,7 @@ for all multi-indices $\alpha$ and $\beta$. Its elements are the **rapidly decre
 
 The quantities $\lVert \cdot \rVert_{\alpha, \beta}$ are the Schwartz seminorms. Each is a seminorm, and together they separate the functions. N7 Chapter 12 studies spaces with such a family of seminorms in general. Here we need only the convergence of sequences that they define. A linear map $T$ of $\mathcal{S}(\mathbb{R}^n)$ into itself is continuous when each $\lVert Tf \rVert_{\alpha, \beta}$ is at most a constant times a finite sum of seminorms of $f$. Then $f_k \to f$ implies $T f_k \to T f$.
 
-The condition says that $\partial^\beta f(x)$ decays faster than any power of $|x|$. Since $(1 + |x|^2)^N$ is a finite sum of monomials $x^{2\alpha}$, it is equivalent to
+The condition says that $\partial^\beta f(x)$ decays faster than any power of $|x|$. Since $(1 + |x|^2)^N$ is a finite sum of monomials $x^{2\alpha}$, and $|x^\alpha| \le (1 + |x|^2)^{|\alpha|}$, it is equivalent to
 $$ \sup_{x} \, (1 + |x|^2)^N |\partial^\beta f(x)| < \infty \quad \text{for all } N \text{ and } \beta . $$ {#eq:ftr-schwartz-weight}
 With $N = n$ this shows $|\partial^\beta f(x)| \le C (1 + |x|^2)^{-n}$, which is integrable by polar coordinates (@thm:cvar-polar). So every $\partial^\beta f$ lies in $L^1(\mathbb{R}^n)$, and so does every $x^\alpha \partial^\beta f$.
 
@@ -38,10 +38,10 @@ $$ \lVert \hat f \rVert_{\alpha, \beta} \le (2\pi)^{|\beta| - |\alpha|} \, \lVer
 with $C = (2\pi)^{|\beta| - |\alpha|} \int (1 + |x|^2)^{-n} \, dx$. The Leibniz rule writes $\partial^\alpha (x^\beta f)$ as a finite sum of terms $c \, x^{\beta'} \partial^{\alpha'} f$. Expanding $(1 + |x|^2)^n$, the right side is at most a finite sum of seminorms of $f$. So every seminorm of $\hat f$ is finite, and the map is continuous.
 :::
 
-@fig:ftr-schwartz shows three rapidly decreasing functions with their transforms. The Gaussian is its own transform. By part 2 of @prop:ftr-derivative, $x e^{-\pi x^2}$ has the transform $-i \xi e^{-\pi \xi^2}$ (@exr:ftr-derivative-gaussian). The mollifier has compact support, but its transform does not. A function and its transform cannot both have compact support, because the transform of a function with compact support extends to an entire function of $\xi$. Chapter 11 proves this as the Paley-Wiener theorem.
+@fig:ftr-schwartz shows three rapidly decreasing functions with their transforms. The Gaussian is its own transform. The transform of $x e^{-\pi x^2}$ is odd and purely imaginary, by parts 3 and 4 of @prop:ftr-rules, and @exr:ftr-derivative-gaussian computes it. The mollifier has compact support, but its transform does not. A nonzero function and its transform cannot both have compact support, because the transform of a function with compact support extends to an entire function of $\xi$. Chapter 11 proves this as the Paley-Wiener theorem.
 
 ::: figure fig:ftr-schwartz {fig=n8-ftr-schwartz width=0.95}
-Three functions of $\mathcal{S}(\mathbb{R})$ (solid) and their transforms (dashed), on $[-3, 3]$. (a) $e^{-\pi x^2}$, its own transform. (b) $x e^{-\pi x^2}$ and the imaginary part $-\xi e^{-\pi \xi^2}$ of its transform; the real part is $0$. (c) The mollifier $\psi(x) = e^{-1/(1 - x^2)}$ on $(-1, 1)$, and its transform, computed by quadrature, with $\hat \psi(0) = \int \psi = 0.4440$ and its first zero near $\xi = 0.80$.
+Three functions of $\mathcal{S}(\mathbb{R})$ (solid) and their transforms (dashed), on $[-3, 3]$. (a) $e^{-\pi x^2}$, its own transform. (b) $x e^{-\pi x^2}$ and the imaginary part of its transform; the real part is $0$. (c) The mollifier $\psi(x) = e^{-1/(1 - x^2)}$ on $(-1, 1)$, and its transform, computed by quadrature, with $\hat \psi(0) = \int \psi = 0.4440$ and its first zero near $\xi = 0.80$.
 :::
 
 Section 5.6 shows that the map of @thm:ftr-schwartz-invariant is onto, with an inverse of the same form. The theorems proved on $\mathcal{S}(\mathbb{R}^n)$ then pass to larger spaces by density. The density holds in every $L^p$ with $p < \infty$.
@@ -51,7 +51,7 @@ Let $1 \le p < \infty$. Then $C_c^\infty(\mathbb{R}^n)$, and so $\mathcal{S}(\ma
 :::
 
 ::: proof
-Let $f \in L^p(\mathbb{R}^n)$ and $\varepsilon > 0$. By @thm:lsp-dense there is a continuous $g$ with compact support and $\lVert f - g \rVert_p < \varepsilon$. Let $\varphi$ be a mollifier. By @prop:lsp-mollify, $\lVert g * \varphi_r - g \rVert_p < \varepsilon$ for small $r > 0$. The function $g * \varphi_r$ has compact support. It has derivatives of all orders, since $\partial^\beta (g * \varphi_r) = g * \partial^\beta \varphi_r$ by @thm:mct-parameter-derivative. So $g * \varphi_r \in C_c^\infty(\mathbb{R}^n)$, at the distance less than $2\varepsilon$ from $f$.
+Let $f \in L^p(\mathbb{R}^n)$ and $\varepsilon > 0$. By @thm:lsp-dense there is a continuous $g$ with compact support and $\lVert f - g \rVert_p < \varepsilon$. Let $\varphi$ be a mollifier. By @prop:lsp-mollify, $\lVert g * \varphi_r - g \rVert_p < \varepsilon$ for small $r > 0$. The function $g * \varphi_r$ has compact support. It has derivatives of all orders, since $\partial^\beta (g * \varphi_r) = g * \partial^\beta \varphi_r$ by @thm:mct-parameter-derivative. So $g * \varphi_r \in C_c^\infty(\mathbb{R}^n)$, at the distance less than $2\varepsilon$ from $f$. Finally $\mathcal{S}(\mathbb{R}^n) \subset L^p(\mathbb{R}^n)$: each $f \in \mathcal{S}(\mathbb{R}^n)$ is bounded and integrable, and $|f|^p \le \lVert f \rVert_\infty^{p-1} |f|$.
 :::
 
 Mathlib has $\mathcal{S}(\mathbb{R}^n)$ as `SchwartzMap`, with the seminorms of @eq:ftr-seminorm, and the transform as a continuous linear map of it. The notes of the chapter give the names.
@@ -59,5 +59,5 @@ Mathlib has $\mathcal{S}(\mathbb{R}^n)$ as `SchwartzMap`, with the seminorms of 
 ::: check chk:ftr-schwartz
 1. Is $x^3 e^{-\pi x^2}$ in $\mathcal{S}(\mathbb{R})$? Is $e^{-\pi x^2} \sin(e^{x^2})$?
 2. Compute $\lVert e^{-\pi x^2} \rVert_{1, 0}$, the supremum of $|x| e^{-\pi x^2}$.
-3. Use @eq:ftr-schwartz-rule with $\alpha = 0$ and $\beta = 1$ to find the transform of $x e^{-\pi x^2}$.
+3. Let $f \in \mathcal{S}(\mathbb{R}^2)$. Use @eq:ftr-schwartz-rule to write $\xi_1 \, \partial_2 \hat f(\xi)$ as the transform of a function built from $f$.
 :::
