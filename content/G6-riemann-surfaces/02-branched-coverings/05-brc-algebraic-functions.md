@@ -40,7 +40,7 @@ Let $F$ be as in @eq:brc-algebraic, irreducible. There is a compact Riemann surf
 The surface $X$ of @thm:brc-algebraic-function, with the functions $x$ and $y$, is the **Riemann surface of an algebraic function** $y$ of $x$ defined by $F(x, y) = 0$.
 :::
 
-It is unique up to a biholomorphic map that preserves $x$ and $y$: over $\mathbb{C} \setminus S$ any such surface is the curve $X_0$, and the points over $S \cup \{ \infty \}$ are the ends of the components over the punctured discs. This keeps the promise of N5 Chapter 12. The surface of $y^2 = x^5 - 1$ is the surface of Section 2.1, with $S$ the five fifth roots of unity and one point over $\infty$.
+It is unique up to a biholomorphic map that preserves $x$ and $y$: over $\mathbb{C} \setminus S$ any such surface is the curve $X_0$, and the points over $S \cup \{ \infty \}$ are the ends of the components over the punctured discs. This keeps the promise of N5, Chapter 12. The surface of $y^2 = x^5 - 1$ is the surface of Section 2.1, with $S$ the five fifth roots of unity and one point over $\infty$.
 
 ## Puiseux series
 

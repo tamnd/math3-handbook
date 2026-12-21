@@ -13,6 +13,12 @@ holds. The sum is finite, since only the ramification points contribute.
 :::
 
 ::: proof
+The proof has three steps.
+
+1. Triangulate $Y$ so that the branch points are vertices and each triangle is small.
+2. Lift each triangle to $n$ triangles of $X$.
+3. Count the cells of $X$.
+
 Let $B$ be the branch locus. For each $b \in B$ choose a disc $D_b$ as in @eq:brc-over-disc, with the discs pairwise disjoint.
 
 *A triangulation of $Y$.* By Section 1.2, $Y$ is a compact smooth surface, so it has a triangulation by @thm:pou-triangulation: a finite simplicial complex with a homeomorphism from its space to $Y$. If $b \in B$ lies inside a triangle, join it to the three vertices, which cuts the triangle into three. If $b$ lies inside an edge, join it to the opposite vertices of the two triangles on that edge. After these steps each point of $B$ is a vertex. Barycentric subdivision keeps the vertices, and it shrinks the simplices (@lem:exc-diameter). By the Lebesgue number of the open cover of $Y$ by $Y \setminus B$ and the discs $D_b$ (@thm:cpt-lebesgue-number), after enough subdivisions each closed triangle lies in one of these sets. A closed triangle meets $B$ only in its vertices. So a closed triangle with a vertex $b \in B$ lies in $D_b$, and the others lie in $Y \setminus B$.
