@@ -85,6 +85,16 @@ Written by `mhb figs --index --volume C5`; do not edit. Each picture is drawn fr
 | <img src="c5-mcp-rpca.svg" width="220" alt="c5-mcp-rpca"><br>c5-mcp-rpca | [c5-mcp-rpca.py `robust`](c5-mcp-rpca.py#L28) | fig:mcp-rpca | [C5-data-analysis/12-matrix-completion/07-mcp-beyond.md:25](../../content/C5-data-analysis/12-matrix-completion/07-mcp-beyond.md#L25) |
 | <img src="c5-mcp-soft-impute.svg" width="220" alt="c5-mcp-soft-impute"><br>c5-mcp-soft-impute | [c5-mcp-soft-impute.py `descent`](c5-mcp-soft-impute.py#L33) | fig:mcp-soft-impute | [C5-data-analysis/12-matrix-completion/05-mcp-soft-impute.md:75](../../content/C5-data-analysis/12-matrix-completion/05-mcp-soft-impute.md#L75) |
 | <img src="c5-mcp-svt.svg" width="220" alt="c5-mcp-svt"><br>c5-mcp-svt | [c5-mcp-svt.py `svt`](c5-mcp-svt.py#L27) | fig:mcp-svt | [C5-data-analysis/12-matrix-completion/03-mcp-svt.md:45](../../content/C5-data-analysis/12-matrix-completion/03-mcp-svt.md#L45) |
+| <img src="c5-msel-bias-variance.svg" width="220" alt="c5-msel-bias-variance"><br>c5-msel-bias-variance | [c5-msel-bias-variance.py `bias_variance`](c5-msel-bias-variance.py#L36) |  |  |
+| <img src="c5-msel-bootstrap.svg" width="220" alt="c5-msel-bootstrap"><br>c5-msel-bootstrap | [c5-msel-bootstrap.py `bootstrap`](c5-msel-bootstrap.py#L25) |  |  |
+| <img src="c5-msel-criteria.svg" width="220" alt="c5-msel-criteria"><br>c5-msel-criteria | [c5-msel-criteria.py `criteria`](c5-msel-criteria.py#L26) |  |  |
+| <img src="c5-msel-cv-curve.svg" width="220" alt="c5-msel-cv-curve"><br>c5-msel-cv-curve | [c5-msel-cv-curve.py `cv_curve`](c5-msel-cv-curve.py#L35) |  |  |
+| <img src="c5-msel-fits.svg" width="220" alt="c5-msel-fits"><br>c5-msel-fits | [c5-msel-fits.py `fits`](c5-msel-fits.py#L35) |  |  |
+| <img src="c5-msel-folds.svg" width="220" alt="c5-msel-folds"><br>c5-msel-folds | [c5-msel-folds.py `fold_grid`](c5-msel-folds.py#L22) |  |  |
+| <img src="c5-msel-knn.svg" width="220" alt="c5-msel-knn"><br>c5-msel-knn | [c5-msel-knn.py `knn`](c5-msel-knn.py#L24) |  |  |
+| <img src="c5-msel-opening.svg" width="220" alt="c5-msel-opening"><br>c5-msel-opening | [c5-msel-opening.py `opening`](c5-msel-opening.py#L27) |  |  |
+| <img src="c5-msel-optimism.svg" width="220" alt="c5-msel-optimism"><br>c5-msel-optimism | [c5-msel-optimism.py `optimism`](c5-msel-optimism.py#L33) |  |  |
+| <img src="c5-msel-pitfall.svg" width="220" alt="c5-msel-pitfall"><br>c5-msel-pitfall | [c5-msel-pitfall.py `pitfall`](c5-msel-pitfall.py#L27) |  |  |
 | <img src="c5-rgl-balls.svg" width="220" alt="c5-rgl-balls"><br>c5-rgl-balls | [c5-rgl-balls.py `balls`](c5-rgl-balls.py#L53) | fig:rgl-balls | [C5-data-analysis/04-ridge-lasso/03-rgl-lasso.md:34](../../content/C5-data-analysis/04-ridge-lasso/03-rgl-lasso.md#L34) |
 | <img src="c5-rgl-coordinate.svg" width="220" alt="c5-rgl-coordinate"><br>c5-rgl-coordinate | [c5-rgl-coordinate.py `coordinate`](c5-rgl-coordinate.py#L40) | fig:rgl-coordinate | [C5-data-analysis/04-ridge-lasso/04-rgl-coordinate.md:53](../../content/C5-data-analysis/04-ridge-lasso/04-rgl-coordinate.md#L53) |
 | <img src="c5-rgl-elastic.svg" width="220" alt="c5-rgl-elastic"><br>c5-rgl-elastic | [c5-rgl-elastic.py `elastic`](c5-rgl-elastic.py#L28) | fig:rgl-elastic | [C5-data-analysis/04-ridge-lasso/07-rgl-recovery.md:90](../../content/C5-data-analysis/04-ridge-lasso/07-rgl-recovery.md#L90) |
@@ -108,4 +118,13 @@ Written by `mhb figs --index --volume C5`; do not edit. Each picture is drawn fr
 
 ## Figures no text uses
 
-None.
+- c5-msel-bias-variance
+- c5-msel-bootstrap
+- c5-msel-criteria
+- c5-msel-cv-curve
+- c5-msel-fits
+- c5-msel-folds
+- c5-msel-knn
+- c5-msel-opening
+- c5-msel-optimism
+- c5-msel-pitfall
