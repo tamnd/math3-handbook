@@ -69,7 +69,7 @@ The estimates $\lVert V^n \rVert^{1/n}$ for $n = 1, \dots, 20$ (dots), computed 
 The formula gives a method to estimate the spectral radius of a matrix from the norms of its powers.
 
 ::: algorithm alg:sptr-radius (Estimates of the spectral radius)
-1. given a complex $n \times n$ matrix $A$ and a number $N$ of powers
+1. given a complex $m \times m$ matrix $A$ and a number $N$ of powers
 2. set $P = A$
 3. for $n = 1, \dots, N$: return $e_n = \lVert P \rVert^{1/n}$, with the norm of @alg:sptr-resolvent, and replace $P$ by $P A$
 :::

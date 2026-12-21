@@ -3,7 +3,7 @@ title: Lý thuyết xác suất
 slug: probability-theory
 level: undergraduate
 year: 3
-budget: 450
+budget: 466
 prerequisites: [P1, N6]
 lean_lib: P3
 chapters:
@@ -21,6 +21,6 @@ chapters:
   - 12-markov-processes
   - 13-brownian-motion
 source: content/P3-probability-theory/volume.yaml
-source_hash: "7bcff539"
+source_hash: "7ee88a67"
 translator: agent
 reviewed_by: ""

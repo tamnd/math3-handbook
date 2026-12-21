@@ -1,7 +1,7 @@
 ---
 title: Các ví dụ
 source: content/A6-modules/12-jacobson-radical/02-jrad-examples.md
-source_hash: "a7d78feb"
+source_hash: "f990f604"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Mỗi iđêan trái nil $I$ của $R$ nằm trong $J(R)$.
 Cho $x \in I$ và $r \in R$. Khi đó $rx \in I$ lũy linh, nên $1 - rx$ khả nghịch theo @prop:jrad-unit-criterion. Theo @thm:jrad-characterizations, $x \in J(R)$.
 :::
 
-Trong một vành giao hoán, các phần tử lũy linh tạo thành một iđêan, nên chúng nằm trong $J(R)$. Hai tập này có thể khác nhau: trong $k[[x]]$ dưới đây, $J = (x)$ và $0$ là phần tử lũy linh duy nhất.
+Trong một vành giao hoán, các phần tử lũy linh tạo thành một iđêan, nên chúng nằm trong $J(R)$.
 
 ## Số nguyên và vành địa phương
 

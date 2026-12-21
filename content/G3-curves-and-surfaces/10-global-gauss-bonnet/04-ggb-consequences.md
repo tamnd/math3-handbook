@@ -2,7 +2,7 @@
 title: First consequences
 ---
 
-Two people triangulate the same torus. One uses a grid with $40$ triangles, and the other uses a cut with $14$ triangles and seven vertices. Must they get the same $V - E + F$? The refinement moves of @sec:ggb-euler-characteristic do not answer this. The Gauss-Bonnet theorem does, in one line: both counts equal $\frac{1}{2\pi}\iint K\,dA$, and the torus does not know which triangulation we chose.
+Two people triangulate the same torus, one with a grid of $40$ triangles and the other with $14$ triangles and seven vertices. Must they get the same $V - E + F$? The refinement moves of @sec:ggb-euler-characteristic do not answer this, but the Gauss-Bonnet theorem does: both counts equal $\frac{1}{2\pi}\iint K\,dA$, and the torus does not know which triangulation we chose.
 
 ## The Euler characteristic of a region
 
@@ -20,7 +20,7 @@ So we may write $\chi(R)$, the Euler characteristic of the regular region $R$, a
 $$ \iint_S K\,dA = 2\pi\chi(S) . $$
 The same number $\chi(S)$ is defined, and does not change, under homeomorphisms that are only continuous. Its proof needs the homology of Volume G5, and we do not give it here.
 
-The first values are these. A simple region has $\chi = 1$, by the remark after @thm:ggb-gauss-bonnet-region. A band between two latitudes has $\chi = 0$ (@ex:ggb-region-worked). The sphere has $\chi(S^2) = 2$, by the tetrahedron. A surface diffeomorphic to the sphere, such as any ellipsoid, has $\chi = 2$ by the second claim of the theorem. The torus of revolution has $\chi = 0$, by the grid.
+A surface diffeomorphic to the sphere, such as any ellipsoid, has $\chi = 2$ by the second claim of the theorem.
 
 ## Surfaces of the type of the sphere and of the torus
 
@@ -31,8 +31,6 @@ Let $S$ be a compact oriented surface. If $S$ is diffeomorphic to the unit spher
 ::: proof
 By @thm:ggb-chi-invariant, $\chi(S) = 2$ in the first case and $\chi(S) = 0$ in the second, and @thm:ggb-gauss-bonnet gives the totals $4\pi$ and $0$. In the second case $S$ has a point where $K > 0$, by @thm:gcv-compact-elliptic. Since $K$ is continuous, $K > 0$ on a neighbourhood of this point. If $K \ge 0$ held everywhere, the total would be positive, not $0$. So $K < 0$ somewhere.
 :::
-
-Bend a torus of revolution into a lumpy doughnut, with bumps and dents. The bumps add positive curvature and the dents negative curvature, but the total stays $0$. The torus of revolution itself has $K > 0$ on its outer half and $K < 0$ on its inner half, with totals $4\pi$ and $-4\pi$.
 
 The same argument proves more. On a compact surface $K$ cannot be $\le 0$ everywhere (@thm:gcv-compact-elliptic), so if $\chi(S) \le 0$ then the total curvature $2\pi\chi(S) \le 0$ forces points with $K < 0$. And if $K > 0$ everywhere, then $2\pi\chi(S) > 0$, so $\chi(S) \ge 1$. In @sec:ggb-genus we see that $\chi(S)$ is even and at most $2$, so then $\chi(S) = 2$.
 
@@ -49,8 +47,6 @@ The theorem for a region gives facts about closed geodesics. A closed geodesic i
 ::: pitfall pit:ggb-region-not-simple
 A regular region with one boundary curve need not be a simple region, and then item 1 of @ex:ggb-geodesic-regions fails. Let $D$ be a small simple region of the torus of revolution with a smooth boundary, and let $R$ be the rest of the torus together with the boundary of $D$. Then $R$ has one boundary curve, the boundary of $D$ run in the opposite direction. Add @eq:ggb-gauss-bonnet-region for $R$ and for $D$: the integrals of $\kappa_g$ cancel, and the integrals of $K$ add up to $0$. So $2\pi\chi(R) + 2\pi = 0$, and $\chi(R) = -1$. The left side of @eq:ggb-gauss-bonnet-region for $R$ is $-2\pi$, not $2\pi$. Always use the general rule with $\chi(R)$.
 :::
-
-In @sec:ggb-genus these facts, with the classification of surfaces, show that two closed geodesics on a compact surface with $K > 0$ always meet.
 
 ::: example ex:ggb-annulus-disc (A disc and an annulus in the plane)
 The plane has $K = 0$. A disc $x^2 + y^2 \le r^2$ has a boundary with $\kappa_g = 1/r$ and the length $2\pi r$, so the left side of @eq:ggb-gauss-bonnet-region is $2\pi$ and $\chi = 1$. The annulus $r_1^2 \le x^2 + y^2 \le r_2^2$ has the outer circle run counterclockwise with $\kappa_g = 1/r_2$, and the inner circle run clockwise with $\kappa_g = -1/r_1$. The left side is $2\pi - 2\pi = 0$, so $\chi = 0$. A disc with $k$ holes has $\chi = 1 - k$, by the same count.

@@ -1,7 +1,7 @@
 ---
 title: "Phép tính dãy suy diễn và khử cắt"
 source: content/F7-type-theory/04-cut-elimination/index.md
-source_hash: "e354a2ef"
+source_hash: "a7f42fbf"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Chương 3 đã chứng minh rằng mọi phép suy dẫn của suy diễn tự 
 Một dãy suy diễn, hai phép suy dẫn. Bên trái, một phép suy dẫn của $p \wedge q \Rightarrow q$ với một phép cắt trên $q \wedge p$, được tạo từ hạng thức chứng minh $\lambda x{:}p \wedge q.\operatorname{fst} \langle \operatorname{snd} x, \operatorname{fst} x \rangle$ của Chương 3; phép cắt và hai quy tắc cho $q \wedge p$ phía trên nó được đánh dấu. Bên phải, phép suy dẫn không có phép cắt mà chương trình của @alg:cutel-eliminate tạo ra từ nó. Các số dưới các cây là kích thước của chúng, $8$ và $2$ quy tắc.
 :::
 
-Đọc từ dưới lên, một quy tắc không phải phép cắt là một bước của việc tìm kiếm chứng minh, và mọi công thức trong quá trình tìm kiếm là một phần của công thức xuất phát. Điều này khiến phép tính dãy suy diễn là chỗ tự nhiên cho các thủ tục quyết định, và chương kết thúc với hai thủ tục như vậy. Phép tính G4ip của Dyckhoff thay đổi quy tắc cho phép kéo theo ở bên trái để việc tìm kiếm không thể lặp vô hạn, và phép tính cổ điển LK, với nhiều công thức ở bên phải, quyết định các hằng đúng cổ điển mà hoàn toàn không cần quay lui. Gói Go `examples/F7/seq` kiểm tra các phép suy dẫn, biến hạng thức chứng minh thành phép suy dẫn và ngược lại, khử các phép cắt kèm một vết, chứng minh và bác bỏ các dãy suy diễn bằng G4ip, đọc ra công thức nội suy từ các phép suy dẫn và chạy LK, để bạn có thể chạy lại mỗi ví dụ của văn bản. Tactic `itauto` của Lean là một cài đặt của G4ip, và ta dùng nó bên cạnh chương trình.
+Đọc từ dưới lên, một quy tắc không phải phép cắt là một bước của việc tìm kiếm chứng minh, và mọi công thức trong quá trình tìm kiếm là một phần của công thức xuất phát. Điều này khiến phép tính dãy suy diễn là chỗ tự nhiên cho các thủ tục quyết định, và chương kết thúc với hai thủ tục như vậy. Phép tính G4ip của Dyckhoff thay đổi quy tắc cho phép kéo theo ở bên trái để việc tìm kiếm không thể lặp vô hạn, và phép tính cổ điển LK, với nhiều công thức ở bên phải, quyết định các hằng đúng cổ điển mà hoàn toàn không cần quay lui. Bạn có thể chạy lại mỗi ví dụ của văn bản bằng gói Go `examples/F7/seq`, và bên cạnh nó ta dùng tactic `itauto` của Lean, một cài đặt của G4ip.
 
 ## Mục tiêu
 

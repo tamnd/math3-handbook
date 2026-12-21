@@ -4,8 +4,6 @@ title: The radical of an Artinian ring
 
 ## The radical is nilpotent
 
-In the examples of Section 12.2 the radicals of the finite rings were nilpotent, and the radical $(x)$ of $k[[x]]$, which is not Artinian, was not even nil. The descending chain condition explains the difference.
-
 ::: theorem thm:jrad-artinian-nilpotent (The radical of an Artinian ring is nilpotent)
 Let $R$ be a left Artinian ring and $J = J(R)$. Then $J^k = 0$ for some $k$. So $J$ is the largest nilpotent left ideal of $R$, and also the largest nil left ideal.
 :::
@@ -16,7 +14,7 @@ The chain $J \supseteq J^2 \supseteq J^3 \supseteq \cdots$ of left ideals stops,
 A nilpotent left ideal is nil, and a nil left ideal lies in $J$ by @prop:jrad-nil-in-radical. Since $J$ is nilpotent, it is the largest left ideal of both kinds.
 :::
 
-So in a left Artinian ring the radical consists of nilpotent elements. Each simple module is killed by $J$, so the simple $R$-modules are the simple $R/J$-modules. The next theorem shows that $R/J$ is semisimple, so Chapter 11 lists them.
+Each simple module is killed by $J$, so the simple $R$-modules are the simple $R/J$-modules. The next theorem shows that $R/J$ is semisimple, so Chapter 11 lists them.
 
 ## The quotient is semisimple
 
@@ -59,8 +57,6 @@ Let $A$ be an algebra of finite dimension over a field $k$.
 :::
 
 Part 2 fails in characteristic $p$. In $\mathbb{F}_2[C_2]$ the map $L_1$ is the identity of a plane, with trace $2 = 0$, and $L_g$ swaps the basis $1, g$, with trace $0$. So all traces vanish, while $J = \mathbb{F}_2(1 + g)$ is a line.
-
-The proposition gives a way to compute $J(A)$.
 
 ::: algorithm alg:jrad-radical (The radical of a small algebra)
 Input: an algebra $A$ over $\mathbb{Q}$ or a small field $\mathbb{F}_p$, by its structure constants $e_i e_j = \sum_l c_{ijl} e_l$. Output: a basis of $J(A)$.
@@ -113,7 +109,7 @@ for _, x := range all {
 }
 ```
 
-Both functions end with step 3, and the tests show that the check rejects a set that is not an ideal, a set that is not a subspace and the whole algebra. For $T_4(\mathbb{Q})$ the program finds $\dim J = 6$. For the symmetric group $S_3$ it finds $\dim J(\mathbb{F}_3[S_3]) = 4$, and $J(\mathbb{F}_2[S_3])$ of dimension $1$, spanned by the sum of the group. So the semisimple quotient $\mathbb{F}_2[S_3]/J$ has dimension $5$, and $\mathbb{F}_3[S_3]/J$ has dimension $2$.
+For $T_4(\mathbb{Q})$ the program finds $\dim J = 6$. For the symmetric group $S_3$ it finds $\dim J(\mathbb{F}_3[S_3]) = 4$, and $J(\mathbb{F}_2[S_3])$ of dimension $1$, spanned by the sum of the group. So the semisimple quotient $\mathbb{F}_2[S_3]/J$ has dimension $5$, and $\mathbb{F}_3[S_3]/J$ has dimension $2$.
 
 ::: check chk:jrad-artinian
 1. Find the least $k$ with $J^k = 0$ for $R = \mathbb{Z}/72$, and the simple modules of $R$.

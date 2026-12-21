@@ -48,7 +48,7 @@ The same formula with the letters $x$ and $r$ exchanged gives the converse.
 Condition 2 gives $J(R) = \bigcap_S \operatorname{Ann}(S)$, an intersection of two-sided ideals. Condition 5 does not mention left ideals. Apply 1 ⇔ 4 to the opposite ring $R^{\mathrm{op}}$ (@def:lmod-opposite-ring), whose left ideals are the right ideals of $R$. It says that $x$ lies in each maximal right ideal exactly when 5 holds.
 :::
 
-The radical is the set of elements that act as $0$ on every simple module. In $\mathbb{Z}/72$ the simple modules are $\mathbb{Z}/2$ and $\mathbb{Z}/3$, and $x$ kills both exactly when $6 \mid x$. Condition 4 gives a test that needs no list of maximal ideals. In $\mathbb{Z}$, the element $x = 2$ fails it, since $1 - 2 \cdot 2 = -3$ is not a unit. In fact $J(\mathbb{Z}) = 0$, since $\bigcap_p p\mathbb{Z} = 0$.
+In $\mathbb{Z}/72$ the simple modules are $\mathbb{Z}/2$ and $\mathbb{Z}/3$, and $x$ kills both exactly when $6 \mid x$. Condition 4 gives a test that needs no list of maximal ideals. In $\mathbb{Z}$, the element $x = 2$ fails it, since $1 - 2 \cdot 2 = -3$ is not a unit.
 
 ## Units and nilpotent elements
 
@@ -66,8 +66,6 @@ Let $R$ be a ring.
 :::
 
 In $\mathbb{Z}/72$ the inverse of $1 + 6$ is $1 - 6 + 36 = 31$, since $6^3 = 0$. Check: $7 \cdot 31 = 217 = 3 \cdot 72 + 1$.
-
-The radical of a quotient is the image of the radical, when the ideal is small enough.
 
 ::: proposition prop:jrad-quotient (The radical of a quotient)
 Let $f : R \to R'$ be an onto ring homomorphism. Then $f(J(R)) \subseteq J(R')$. If $I$ is a two-sided ideal with $I \subseteq J(R)$, then $J(R/I) = J(R)/I$. In particular $J(R/J(R)) = 0$.

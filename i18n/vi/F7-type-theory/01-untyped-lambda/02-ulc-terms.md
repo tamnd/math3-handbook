@@ -1,12 +1,12 @@
 ---
 title: Các λ-hạng thức thuần
 source: content/F7-type-theory/01-untyped-lambda/02-ulc-terms.md
-source_hash: "ceeb2d39"
+source_hash: "df9efde0"
 translator: agent
 reviewed_by: ""
 ---
 
-Mục này định nghĩa các hạng thức của phép tính, vẽ chúng thành cây, và định nghĩa các biến tự do và các biến ràng buộc của chúng. Hai hạng thức chỉ khác nhau ở tên của các biến ràng buộc biểu thị cùng một hàm, và mục này kết thúc với quy ước coi chúng là bằng nhau.
+Mục này định nghĩa các hạng thức, vẽ chúng thành cây, và định nghĩa các biến tự do và các biến ràng buộc của chúng. Mục kết thúc với quy ước coi hai hạng thức chỉ khác nhau ở tên của các biến ràng buộc là bằng nhau.
 
 ## Hạng thức và cây
 

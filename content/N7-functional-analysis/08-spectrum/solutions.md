@@ -46,6 +46,8 @@ title: Solutions
 3. The zeros are $0$, of order $1$, and $\frac12$. So $B(z) = z \, \frac{\frac12 - z}{1 - \frac{z}{2}}$, and $u = h/B = -(1 - \frac{z}{2}) = \frac{z}{2} - 1$, which has no zero in $\mathbb{D}$. On the circle $|h| = |z - \frac12|$, with the largest value $\frac32$ at $z = -1$, so $c = \frac32$ by @cor:cif-maximum-boundary. Also $\sup_{\mathbb{D}} |u| = \frac32$.
 :::
 
+## Exercises
+
 ::: solution exr:sptr-integral-adjoint
 1. The function $\overline{g(x)} k(x, y) f(y)$ is integrable on $[0, 1]^2$, since $|k|$ is bounded and $\lVert g \rVert_1 \lVert f \rVert_1 \le \lVert g \rVert \lVert f \rVert$. By Fubini's theorem,
 $$ \langle g, T_k f \rangle = \int_0^1 \overline{ \Big( \int_0^1 \overline{k(x, y)} \, g(x) \, dx \Big) } f(y) \, dy . $$

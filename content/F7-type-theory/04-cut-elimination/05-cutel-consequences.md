@@ -2,7 +2,7 @@
 title: Consequences of cut elimination
 ---
 
-A cut-free derivation builds its end sequent from the parts of its formulas and from nothing else. This section draws four consequences: the subformula property, consistency with the disjunction property, decidability, and the interpolation theorem of Craig. Chapter 3 proved the first three from normal proof terms; here they come from the form of the rules, and the proofs are shorter.
+A cut-free derivation builds its end sequent from the parts of its formulas and from nothing else. This section draws four consequences: the subformula property, consistency with the disjunction property, decidability, and the interpolation theorem of Craig. Chapter 3 proved the first three from normal proof terms; here they come from the form of the rules.
 
 ## The subformula property
 
@@ -14,7 +14,7 @@ Every formula in a derivation in LJ is a subformula of a formula of its end sequ
 For each rule of LJ, every formula of a premise is a subformula of a formula of the conclusion: the right rules and the left rules for $\wedge$ and $\vee$ replace a formula by its parts, and the premises of $\mathrm{L}{\to}$ have $A$ on the right and $B$ on the left, both parts of $A \to B$. Induction on the height gives the claim for the whole derivation.
 :::
 
-With @thm:cutel-hauptsatz, a sequent derivable in LJ + Cut has a derivation in which every formula is a subformula of the end sequent. This is the sense in which a proof by lemmas can always be replaced by a direct proof.
+With @thm:cutel-hauptsatz, a sequent derivable in LJ + Cut has a derivation in which every formula is a subformula of the end sequent.
 
 ## Consistency and the disjunction property
 
@@ -47,8 +47,6 @@ Now build for each derivable sequent $T$ a derivation $e(T)$, by induction on $h
 
 So $S$ is derivable if and only if it has a derivation of height at most $s \cdot 2^s$. Each sequent is the conclusion of finitely many instances of the rules, so there are finitely many such derivations, and a search through all of them decides the question.
 :::
-
-The bound is large, and the search that it gives is slow. @sec:cutel-g4ip gives a calculus in which every search stops by itself.
 
 ## Interpolation
 

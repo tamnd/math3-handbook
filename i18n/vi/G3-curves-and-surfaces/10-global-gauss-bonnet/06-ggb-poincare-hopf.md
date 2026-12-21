@@ -1,12 +1,12 @@
 ---
 title: Trường vectơ và định lý Poincaré-Hopf
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/06-ggb-poincare-hopf.md
-source_hash: "65f998f7"
+source_hash: "b87301e6"
 translator: agent
 reviewed_by: ""
 ---
 
-Tại mỗi thời điểm, gió trên Trái Đất có một hướng và một tốc độ tại mỗi nơi. Có phải luôn có một nơi không có gió? Câu trả lời là có, và lý do là số $\chi(S^2) = 2$. Trên một hành tinh có hình mặt xuyến, gió có thể thổi ở mọi nơi cùng một lúc. Mục này giải thích vì sao. Công cụ là chỉ số của một không điểm của một trường vectơ, một số nguyên đếm xem trường quay thế nào quanh không điểm đó, và định lý nói rằng các số này cộng lại bằng $\chi(S)$.
+Tại mỗi thời điểm, gió trên Trái Đất có một hướng và một tốc độ tại mỗi nơi. Có phải luôn có một nơi không có gió? Câu trả lời là có, và lý do là số $\chi(S^2) = 2$. Trên một hành tinh có hình mặt xuyến, gió có thể thổi ở mọi nơi cùng một lúc. Công cụ là chỉ số của một không điểm của một trường vectơ, một số nguyên đếm xem trường quay thế nào quanh không điểm đó, và định lý nói rằng các số này cộng lại bằng $\chi(S)$.
 
 ## Các không điểm trong mặt phẳng
 
@@ -36,7 +36,7 @@ Cho $\mathbf{p}$ là một không điểm cô lập của một trường vectơ
 $$ I_{\mathbf{p}}(\mathbf{w}) = w(\mathbf{c} \circ \boldsymbol{\beta}_r, \mathbf{0}) . $$ {#eq:ggb-index}
 :::
 
-Nó là một số nguyên theo @thm:winding-integer. Nó đếm số vòng quay của $\mathbf{w}$ so với hệ khung khi ta đi một vòng quanh $\mathbf{p}$ ngược chiều kim đồng hồ. Tại một điểm $\mathbf{p}$ với $\mathbf{w}(\mathbf{p}) \ne \mathbf{0}$, cùng số đó bằng $0$, vì với $r$ nhỏ đường cong $\mathbf{c} \circ \boldsymbol{\beta}_r$ ở gần $\mathbf{c}(\mathbf{q}) \ne \mathbf{0}$, trong một nửa mặt phẳng mở không chứa $\mathbf{0}$ (@prop:li-winding-rules). Định nghĩa dùng một bản đồ, một hệ khung và một bán kính. Các kết quả tiếp theo cho thấy chỉ số không phụ thuộc vào chúng.
+Nó là một số nguyên theo @thm:winding-integer. Nó đếm số vòng quay của $\mathbf{w}$ so với hệ khung khi ta đi một vòng quanh $\mathbf{p}$ ngược chiều kim đồng hồ. Tại một điểm $\mathbf{p}$ với $\mathbf{w}(\mathbf{p}) \ne \mathbf{0}$, cùng số đó bằng $0$, vì với $r$ nhỏ đường cong $\mathbf{c} \circ \boldsymbol{\beta}_r$ ở gần $\mathbf{c}(\mathbf{q}) \ne \mathbf{0}$, trong một nửa mặt phẳng mở không chứa $\mathbf{0}$ (@prop:li-winding-rules).
 
 Viết $\mathbf{c} = (c_1, c_2)$. Tại những nơi $\mathbf{c} \ne \mathbf{0}$, đặt
 $$ P = \frac{c_1 \, \partial_u c_2 - c_2 \, \partial_u c_1}{c_1^2 + c_2^2} , \qquad Q = \frac{c_1 \, \partial_v c_2 - c_2 \, \partial_v c_1}{c_1^2 + c_2^2} . $$
@@ -87,7 +87,7 @@ $$ 2\pi \sum_{\mathbf{p}_j \in T_i} I_{\mathbf{p}_j}(\mathbf{w}) = \oint_{\parti
 với mỗi $i$, với $\mathbf{u} = \mathbf{w}/\lVert \mathbf{w} \rVert$. Cộng $F$ phương trình này. Mỗi không điểm nằm trong đúng một tam giác, nên các vế trái cộng lại bằng $2\pi$ nhân tổng của mọi chỉ số. Mỗi cạnh nằm trong hai tam giác, chạy qua nó theo hai hướng ngược nhau. Nếu $\tilde{\boldsymbol{\alpha}}(s) = \boldsymbol{\alpha}(\ell - s)$ và $\tilde{\mathbf{u}}(s) = \mathbf{u}(\ell - s)$, thì $\tilde{\mathbf{u}}' = -\mathbf{u}'$ và @eq:lgb-algebraic cho $[D\tilde{\mathbf{u}}/ds] = -[D\mathbf{u}/ds]$. Vậy các tích phân đường triệt tiêu nhau từng cặp. Các tích phân của $K$ cộng lại bằng $\iint_S K\,dA$, bằng $2\pi\chi(S)$ theo @thm:ggb-gauss-bonnet.
 :::
 
-Chứng minh cho thấy hai vế của định lý Gauss-Bonnet gặp nhau thế nào. Một trường vectơ không có không điểm trên một tam giác quay so với hệ khung theo đúng mức mà độ cong bên trong quy định. Các không điểm là những nơi mà trường buộc phải bù phần chênh lệch. Với mặt phẳng, hệ khung là hằng, $K = 0$, và mục 1 của @lem:ggb-index-region là quy tắc quen thuộc rằng số vòng quấn dọc theo một đường cong lớn bằng tổng các chỉ số bên trong.
+Với mặt phẳng, hệ khung là hằng, $K = 0$, và mục 1 của @lem:ggb-index-region là quy tắc quen thuộc rằng số vòng quấn dọc theo một đường cong lớn bằng tổng các chỉ số bên trong.
 
 Định lý tiếp theo được gọi là **định lý quả cầu lông**: bạn không thể chải phẳng lông trên một quả cầu mà không có một xoáy, một điểm mà tại đó lông dựng đứng.
 
@@ -99,7 +99,7 @@ Cho $S$ là một mặt định hướng compact với $\chi(S) \ne 0$, chẳng 
 Nếu $\mathbf{w}$ không có không điểm nào, các không điểm của nó là cô lập, vì không có không điểm nào, và @eq:ggb-poincare-hopf sẽ trở thành $0 = \chi(S)$.
 :::
 
-Vậy luôn có một nơi trên Trái Đất không có gió, và một quả cầu phủ lông được chải phẳng có một xoáy ở đâu đó. Trên một mặt compact giống $g \ge 2$ ta có $\chi(S) < 0$. Mọi trường trên nó cũng có không điểm, và nếu chúng cô lập, ít nhất một trong số chúng có chỉ số âm.
+Trên một mặt compact giống $g \ge 2$ ta có $\chi(S) < 0$. Mọi trường trên nó cũng có không điểm, và nếu chúng cô lập, ít nhất một trong số chúng có chỉ số âm.
 
 ## Các ví dụ
 

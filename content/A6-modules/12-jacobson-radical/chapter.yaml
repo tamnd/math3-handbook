@@ -1,5 +1,5 @@
 title: The Jacobson radical and Nakayama's lemma
-budget: 22
+budget: 24
 concepts: [jacobson-radical, nil-ideal, nilpotent-ideal, nakayama-lemma, primitive-idempotent, principal-indecomposable-module]
 figures: [a6-jrad-opening, a6-jrad-maximal, a6-jrad-triangular, a6-jrad-group-algebra, a6-jrad-nakayama, a6-jrad-filtration, a6-jrad-loewy, a6-jrad-lifting, a6-jrad-pims]
 sources: [jacobson1945, nakayama1951, azumaya1951, hopkins1939, levitzki1940, lam2001, andersonfuller1992, mathlib2026]

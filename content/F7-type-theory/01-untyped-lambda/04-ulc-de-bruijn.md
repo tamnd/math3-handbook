@@ -2,7 +2,7 @@
 title: De Bruijn indices
 ---
 
-Names of bound variables cause all the work of the last two sections: α-equivalence, renaming, and the convention that hides both. De Bruijn removed the names. A bound variable is written as a number that says which $\lambda$ binds it. Then α-equivalent terms are the same, and substitution needs no renaming. Every program of this volume, and the kernel of Lean, stores terms in this way.
+Names of bound variables cause all the work of the last two sections: α-equivalence, renaming, and the convention that hides both. De Bruijn removed the names. A bound variable is written as a number that says which $\lambda$ binds it. Then α-equivalent terms are the same, and substitution needs no renaming.
 
 ## Indices
 
@@ -18,7 +18,7 @@ The terms with indices are defined by these rules: each natural number $i$ is a 
 The translation of $M$ is $\ulcorner M \urcorner = \ulcorner M \urcorner_{\varnothing}$, with the empty list. The number that replaces a bound occurrence is its **de Bruijn index**: the number of $\lambda$ nodes strictly between the occurrence and its binder.
 :::
 
-The list $\Gamma$ holds the names of the $\lambda$ nodes above the current place, the nearest one last. A free variable keeps its name, as in Lean, which stores bound variables by index and free variables by name. The indices start at $0$, as the indices of Lean do. De Bruijn himself started at $1$ [@debruijn1972]. For example,
+The list $\Gamma$ holds the names of the $\lambda$ nodes above the current place, the nearest one last. A free variable keeps its name. The indices start at $0$, as the indices of Lean do. De Bruijn himself started at $1$ [@debruijn1972]. For example,
 $$ \ulcorner \lambda x.x(\lambda y.y x)z \urcorner = \lambda.0\,(\lambda.0\,1)\,z. $$
 The first $x$ is under one $\lambda$, its own, so it gets $0$; the second $x$ is under $\lambda y$ and then $\lambda x$, so it gets $1$. @fig:ulc-de-bruijn shows this term and an α-equivalent one, with the same translation. More examples, as the package prints them:
 
@@ -49,7 +49,7 @@ The step of β on indices is
 $$ (\lambda.M)\, N \;\to\; \mathrm{shift}^{-1}_0\big(M[0 := \mathrm{shift}^1_0(N)]\big). $$ {#eq:ulc-beta-indices}
 :::
 
-Under $\lambda$ the cutoff rises by $1$, because the indices below it now point to binders inside the term. In the substitution, the index of the replaced variable rises by $1$ under each $\lambda$, and $N$ is shifted by $1$ to keep its free indices pointing out. In @eq:ulc-beta-indices the $\lambda$ disappears, so the indices of the body that pointed past it go down by $1$; the argument is shifted up first so that this lowering leaves it as it was. No step chooses a name, so nothing is renamed. The following algorithm is these three definitions; @alg:ulc-parse gives the translation.
+Under $\lambda$ the cutoff rises by $1$, because the indices below it now point to binders inside the term. In the substitution, the index of the replaced variable rises by $1$ under each $\lambda$, and $N$ is shifted by $1$ to keep its free indices pointing out. In @eq:ulc-beta-indices the $\lambda$ disappears, so the indices of the body that pointed past it go down by $1$; the argument is shifted up first so that this lowering leaves it as it was. The following algorithm is these three definitions; @alg:ulc-parse gives the translation.
 
 ::: algorithm alg:ulc-subst (Shift and substitute on indices)
 1. input: a term $M$ with indices, and $d, c$ for a shift, or $j, N$ for a substitution
@@ -122,7 +122,7 @@ By induction on $M$, for all $c$ at once, since the cutoff changes under $\lambd
 
 ## Back to names
 
-To print a term with indices, each $\lambda$ needs a name again. The package keeps the name that each $\lambda$ had, as a hint, and adds primes while the name is used inside the body for another variable. The translation back and forth is one algorithm.
+To print a term with indices, each $\lambda$ needs a name again. The package keeps the name that each $\lambda$ had, as a hint. The translation back and forth is one algorithm.
 
 ::: algorithm alg:ulc-parse (Parse, translate and print)
 1. input: a named term $M$ as a string
