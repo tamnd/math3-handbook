@@ -30,7 +30,7 @@ Both books need A1 Linear Algebra as well as this book.
 
 A3 starts from the eight symmetries of a square. The cosets of a subgroup are the equivalence classes of Chapter 6, and the quotient sets of Section 6.5 become quotient groups. The congruences of Chapter 9 give the groups $\mathbb{Z}_n$, and Fermat's little theorem becomes a case of Lagrange's theorem. Its milestone is the theorems of Sylow, in its Chapter 5. A3 asks for all of this book, and it uses Chapters 5 to 9 most. A4 Rings starts from A3 and A2 Advanced Linear Algebra, and it is written.
 
-F4 teaches you to write proofs in Lean 4 with its library Mathlib. It asks for all of this book, and Chapter 12 most of all. It explains terms, types and tactics, the names of Mathlib, and how to find a lemma. Its Chapter 8 does the sets, functions and quotients of Chapters 4 to 6 in Lean. Its Chapter 9 formalizes Chapter 6 of A1, up to the rank-nullity theorem, which is its milestone. F7 Type Theory starts from F4 and F2, and it is written.
+F4 teaches you to write proofs in Lean 4 with its library Mathlib. It asks for all of this book, and Chapter 12 most of all. Its Chapter 8 does the sets, functions and quotients of Chapters 4 to 6 in Lean. Its Chapter 9 formalizes Chapter 6 of A1, up to the rank-nullity theorem, which is its milestone. F7 Type Theory starts from F4 and F2, and it is written.
 
 ## Other books
 
