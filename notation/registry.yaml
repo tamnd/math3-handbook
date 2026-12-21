@@ -7076,7 +7076,7 @@ symbols:
     concept: fredholm-index
     volume: N7
   # N7 Functional Analysis, Chapter 10
-  - latex: '\tilde{e}_{.}'
+  - latex: '\tilde e_{.}'
     meaning: the vectors T e_n / s_n of the Schmidt expansion of a compact operator T
     concept: singular-value
     volume: N7
