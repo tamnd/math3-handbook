@@ -957,7 +957,7 @@ volumes:
     shelf: N
     level: graduate
     budget: 400
-    prerequisites: [N11]
+    prerequisites: [N11, C8]
     msc: ["49J", "49K", "49L"]
     status: planned
   - code: N18
@@ -1423,7 +1423,7 @@ volumes:
     shelf: G
     level: graduate
     budget: 450
-    prerequisites: [G4, G5]
+    prerequisites: [G5, C8]
     msc: ["53D", "37J"]
     status: planned
   - code: G17
