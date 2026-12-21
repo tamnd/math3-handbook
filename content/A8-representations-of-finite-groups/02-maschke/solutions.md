@@ -25,7 +25,7 @@ title: Solutions
 ::: answer chk:msk-unitary
 1. $\rho(g)^*\rho(g) = \begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix}$, so $H = \begin{pmatrix} 1 & 1/2 \\ 1/2 & 3/2 \end{pmatrix}$.
 2. The sixth roots of unity $e^{2\pi ij/6}$, $j = 0, \dots, 5$, since $\rho(g)^6 = I$.
-3. An orthogonal matrix is normal, so it is diagonalizable over $\mathbb{C}$. The shear has the only eigenvalue $1$ and is not $I$, so it is not diagonalizable. Also it changes lengths: $Ae_2 = (1, 1)$.
+3. An orthogonal matrix is normal, so it is diagonalizable over $\mathbb{C}$. The shear has $1$ as its only eigenvalue and is not $I$, so it is not diagonalizable. Also it changes lengths: $Ae_2 = (1, 1)$.
 :::
 
 ::: answer chk:msk-isotypic
@@ -62,7 +62,7 @@ Let $v = \sum_x a_x x$ with $hv = v$ for all $h$. The coefficient of $hx$ in $hv
 :::
 
 ::: solution exr:msk-square-vertices
-Number the vertices $1, 2, 3, 4$ around the square. The identity fixes $4$ vertices. The rotations by $90^\circ$, $180^\circ$ and $270^\circ$ fix none. The two reflections in the diagonals fix $2$ each, and the two reflections in the lines through the midpoints of opposite sides fix none. So there are $(4 + 2 + 2)/8 = 1$ orbit on the vertices and $(16 + 4 + 4)/8 = 3$ orbits on the pairs. By @sec:msk-isotypic, $\dim\operatorname{End}_G(\mathbb{C}^4) = 3 = 1 + 1 + 1$, so $\mathbb{C}^4$ is a sum of three inequivalent irreducible representations, each once.
+Number the vertices $1, 2, 3, 4$ around the square. The identity fixes $4$ vertices. The rotations by $90^\circ$, $180^\circ$ and $270^\circ$ fix none. The two reflections in the diagonals fix $2$ each, and the two reflections in the lines through the midpoints of opposite sides fix none. So there are $(4 + 2 + 2)/8 = 1$ orbit on the vertices and $(16 + 4 + 4)/8 = 3$ orbits on the ordered pairs. By @sec:msk-isotypic, $\dim\operatorname{End}_G(\mathbb{C}^4) = 3 = 1 + 1 + 1$, so $\mathbb{C}^4$ is a sum of three inequivalent irreducible representations, each once.
 :::
 
 ::: solution exr:msk-converse-augmentation
@@ -75,7 +75,7 @@ Since $\varepsilon(ha) = \varepsilon(a)$, $I$ is a subrepresentation, of dimensi
 :::
 
 ::: solution exr:msk-diagonalizable
-By @sec:msk-unitary there is a basis in which $U = \rho(g)$ is unitary. Then $U^*U = I = UU^*$, so $U$ is normal, and the complex spectral theorem (A2, @thm:spec-complex) gives an orthonormal basis of eigenvectors. From $U^n = I$, each eigenvalue has $\lambda^n = 1$. Over $\mathbb{F}_2$ the shear satisfies $A^2 = I$ but has the only eigenvalue $1$ and is not $I$, so it is not diagonalizable. Over $\mathbb{R}$ the rotation by $120^\circ$ satisfies $r^3 = I$ but has no real eigenvalue.
+By @sec:msk-unitary there is a basis in which $U = \rho(g)$ is unitary. Then $U^*U = I = UU^*$, so $U$ is normal, and the complex spectral theorem (A2, @thm:spec-complex) gives an orthonormal basis of eigenvectors. From $U^n = I$, each eigenvalue has $\lambda^n = 1$. Over $\mathbb{F}_2$ the shear satisfies $A^2 = I$ but has $1$ as its only eigenvalue and is not $I$, so it is not diagonalizable. Over $\mathbb{R}$ the rotation by $120^\circ$ satisfies $r^3 = I$ but has no real eigenvalue.
 :::
 
 ::: solution exr:msk-unitary-subgroup

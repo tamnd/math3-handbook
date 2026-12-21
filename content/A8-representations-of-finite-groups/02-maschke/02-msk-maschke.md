@@ -23,7 +23,7 @@ In the language of modules, this is the step that A6, @exr:ssm-maschke1899, give
 ::: example ex:msk-s3-line (A complement in $k^3$)
 Let $S_3$ permute the coordinates of $k^3$, with $\operatorname{char} k \ne 2, 3$, and let $W$ be the line of $(1, 1, 1)$. Take $\pi(x) = x_1(1, 1, 1)$, the projection onto $W$ along the span of $e_2$ and $e_3$. Since $\rho(g)^{-1}x$ has the first coordinate $x_{g(1)}$, and $\rho(g)$ fixes $(1, 1, 1)$, the conjugate $\rho(g)\pi\rho(g)^{-1}$ sends $x$ to $x_{g(1)}(1, 1, 1)$. As $g$ runs over $S_3$, $g(1)$ takes each value $1, 2, 3$ twice. So
 $$ \bar{\pi}(x) = \frac{x_1 + x_2 + x_3}{3}\,(1, 1, 1), $$
-and the complement $\ker\bar{\pi}$ is the plane $x_1 + x_2 + x_3 = 0$, the standard representation $V_0$. The same computation for $S_n$ gives the complement $V_0$ of the line of $(1, \dots, 1)$ whenever $\operatorname{char} k$ does not divide $n!$.
+and the complement $\ker\bar{\pi}$ is the plane $x_1 + x_2 + x_3 = 0$, the standard representation $V_0$. The same computation for $S_n$ gives the complement $V_0$ of the line of $(1, \dots, 1)$ whenever $\operatorname{char} k$ does not divide $n$.
 :::
 
 The subspace $W$ must be invariant. If it is not, the average of a projection onto $W$ is still an intertwining map, but it need not be a projection.
@@ -100,7 +100,7 @@ If $\operatorname{char} k$ divides $|G|$, then $k[G]$ is not semisimple. The ele
 For $h \in G$, $hN = \sum_g hg = N$, so $kN$ is a left ideal, and every $g \in G$ acts on it as the identity. Also $N^2 = \sum_h hN = |G|N = 0$, since $|G| = 0$ in $k$. Suppose that $k[G] = kN \oplus L$ for a left ideal $L$. Write $1 = cN + l$ with $c \in k$ and $l \in L$. Multiply on the left by $N$: $N = cN^2 + Nl = Nl$. Since $L$ is a left ideal, $Nl \in L$, so $N \in kN \cap L = 0$. But $N \neq 0$, as its coefficients are all $1$. So $kN$ has no complement, and $k[G]$ is not semisimple by A6, @thm:ssm-equivalent.
 :::
 
-For $C_2$ over $\mathbb{F}_2$ the element $N = 1 + g$ is the vector $e_1 + e_2$ of the shear in the basis $1, g$ (@fig:msk-converse), which is A6, @prop:ssm-f2-c2.
+For $C_2$ over $\mathbb{F}_2$, the regular representation in the basis $1 + g, 1$ has the matrix $A$ of the shear, and $N = 1 + g$ is the vector $e_1$ that spans its invariant line (@fig:msk-converse). This is A6, @prop:ssm-f2-c2.
 
 ::: figure fig:msk-converse {fig=a8-msk-converse width=0.85}
 The element $N = 1 + g$ of $\mathbb{F}_2[C_2]$ acting by left multiplication on the four elements $0, 1, g, 1 + g$. It sends $1$ and $g$ to $1 + g$, and $1 + g$ to $0$. Its image and its kernel are the same line, so $N^2 = 0$.

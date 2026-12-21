@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.52pt" height="131.94pt" viewBox="0 0 355.52 131.94">
 <!-- figure a8-msk-real-complex from figs/A8/a8-msk-real-complex.py, function real_complex; fig:msk-real-complex -->
-<metadata id="m3-figure">{"name": "a8-msk-real-complex", "source": "figs/A8/a8-msk-real-complex.py", "function": "real_complex", "labels": ["fig:msk-real-complex"], "sha256": "5204158d5feac0a8f450bab0237ab1356be6ef51562527e440634ff4ead1da82", "alt": "Two panels. Left: the real plane with a vector v and its images r v and r squared v at 120 degree steps, and the three different lines through them, so no line is kept. Right: the complex plane with the unit circle and the two eigenvalues omega and omega squared of r, labeled with the eigenvectors (1, -i) and (1, i)."}</metadata>
+<metadata id="m3-figure">{"name": "a8-msk-real-complex", "source": "figs/A8/a8-msk-real-complex.py", "function": "real_complex", "labels": ["fig:msk-real-complex"], "sha256": "a7fec1debbae2b157db744b1ee6f0ed36e7ecb9d17d5704e8a0083bbcce9b57a", "alt": "Two panels. Left: the real plane with a vector v and its images r v and r squared v at 120 degree steps, and the three different lines through them, so no line is kept. Right: the complex plane with the unit circle and the two eigenvalues omega and omega squared of r, labeled with the eigenvectors (1, -i) and (1, i)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -119,7 +119,6 @@
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 348.01 -54.85 C 348.01 -32.64 330.01 -14.63 307.79 -14.63 C 285.57 -14.63 267.57 -32.64 267.57 -54.85 C 267.57 -77.07 285.57 -95.08 307.79 -95.08 C 330.01 -95.08 348.01 -77.07 348.01 -54.85 Z M 348.01 -54.85 " transform="matrix(0.999, 0, 0, -0.999, -12.998, 2.294)"/>
 <path fill="#b45309" d="M 276.5 22.28 C 276.5 21.07 275.52 20.09 274.3 20.09 C 273.1 20.09 272.12 21.07 272.12 22.28 C 272.12 23.49 273.1 24.47 274.3 24.47 C 275.52 24.47 276.5 23.49 276.5 22.28 Z M 276.5 22.28 "/>
 <path fill="#b45309" d="M 276.5 91.84 C 276.5 90.62 275.52 89.64 274.3 89.64 C 273.1 89.64 272.12 90.62 272.12 91.84 C 272.12 93.04 273.1 94.02 274.3 94.02 C 275.52 94.02 276.5 93.04 276.5 91.84 Z M 276.5 91.84 "/>
-<path fill="#1f2328" d="M 336.24 57.07 C 336.24 56.14 335.48 55.38 334.55 55.38 C 333.61 55.38 332.86 56.14 332.86 57.07 C 332.86 58 333.61 58.76 334.55 58.76 C 335.48 58.76 336.24 58 336.24 57.07 Z M 336.24 57.07 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="102.609" y="53.076"/>
 </g>
@@ -219,8 +218,8 @@
 <use xlink:href="#glyph-0-7" x="266.395" y="101.709"/>
 <use xlink:href="#glyph-0-8" x="268.218" y="101.709"/>
 </g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="338.559" y="65.923"/>
+<g fill="#6b7280">
+<use xlink:href="#glyph-2-0" x="337.795" y="64.526"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-4-1" x="267.506" y="126.446"/>

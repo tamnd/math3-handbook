@@ -56,11 +56,11 @@ For the plane of the triangle, $\dim\operatorname{End}_G(V) = (4 + 1 + 1)/6 = 1$
 ## Computing the invariants
 
 ::: algorithm alg:msk-average (The averaging operator)
-Input: the matrices $\rho(g)$ for all $g \in G$, over $\mathbb{Q}$ or over $\mathbb{F}_p$ with $p \nmid |G|$. Output: the matrix of $\rho(e)$ and $\dim V^G$.
+Input: the matrices $\rho(g)$ for all $g \in G$, over $\mathbb{Q}$ or over $\mathbb{F}_p$ with $p \nmid |G|$. Output: the matrix of $\rho(e)$.
 
 1. Add up the matrices $\rho(g)$.
 2. Multiply the sum by $1/|G|$.
-3. Find the rank $r$ of the result by row reduction, and return the matrix and $r$. Its columns span $V^G$.
+3. Return the result. Its columns span $V^G$, and `Rank` then gives $\dim V^G$ by row reduction.
 :::
 
 The output is correct by the three properties of $e$. The cost is $|G|n^2$ additions and one row reduction.
@@ -81,7 +81,7 @@ for i := range e {
 }
 ```
 
-The tests build the matrices of $V$, $V \otimes V$ and $V^{\otimes 3}$ for the plane of the triangle with Kronecker products and find the ranks $0, 1, 1$. Over $\mathbb{F}_5$ and $\mathbb{F}_7$ the plane has rank $0$ too. For the $6$ edges of the tetrahedron the rank is $1$. The tests also average the matrices $g \mapsto \rho(g) \otimes \rho(g^{-1})^{\mathsf{T}}$ on $\operatorname{Hom}(V, V)$ for the edges, and find $\dim\operatorname{End}_G(V) = 3$, which @sec:msk-isotypic explains.
+The tests build the matrices of $V$, $V \otimes V$ and $V^{\otimes 3}$ for the plane of the triangle with Kronecker products and find the ranks $0, 1, 1$. Over $\mathbb{F}_5$ and $\mathbb{F}_7$ the averaging matrix of the plane has rank $0$ too. For the $6$ edges of the tetrahedron the rank is $1$. The tests also average the matrices $g \mapsto \rho(g) \otimes \rho(g^{-1})^{\mathsf{T}}$ on $\operatorname{Hom}(V, V)$ for the edges, and find $\dim\operatorname{End}_G(V) = 3$, which @sec:msk-isotypic explains.
 
 ::: check chk:msk-averaging
 1. Find $\rho(e)$ for the sign representation of $S_3$, with $\operatorname{char} k = 0$.

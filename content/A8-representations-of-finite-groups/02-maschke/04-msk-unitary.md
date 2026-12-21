@@ -32,8 +32,6 @@ Let $V$ be a unitary representation and $W$ a subrepresentation. Then the orthog
 Let $u \in W^{\perp}$, $w \in W$ and $g \in G$. Then $\rho(g)^{-1}w \in W$, so $\langle w, \rho(g)u \rangle = \langle \rho(g)^{-1}w, u \rangle = 0$, using that $\rho(g)^{-1}$ is unitary. So $\rho(g)u \in W^{\perp}$. The sum $V = W \oplus W^{\perp}$ holds in every inner product space.
 :::
 
-With @thm:msk-invariant-inner-product this is a second proof of Maschke's theorem over $\mathbb{C}$.
-
 ## The triangle made unitary
 
 The integer matrices of the triangle in the basis $v_1, v_2$ are not orthogonal. The matrix $\rho(r) = \begin{pmatrix} 0 & -1 \\ 1 & -1 \end{pmatrix}$ sends $(0, 1)$ to $(-1, -1)$, a longer vector. Averaging $\rho(g)^{\mathsf{T}}\rho(g)$ over the six matrices gives the matrix of $\langle \cdot , \cdot \rangle_G$ for the standard inner product $u^*v$:
@@ -66,7 +64,7 @@ The eigenvalues of the permutation matrices of $S_4$ on the unit circle, for the
 
 ## Unitary trick
 
-The proof of @thm:msk-invariant-inner-product needs only a way to average over $G$ that does not change when we shift by $h$. For a compact group such as the circle or $SU(2)$, an invariant integral plays this part, and Weyl used it to show that the continuous representations of such groups are completely reducible. He then passed to $SL_2(\mathbb{C})$ and other complex groups, whose representations are fixed by those of a compact subgroup. This passage is the **unitary trick**. @exr:msk-weyl-compact treats the circle group.
+The proof of @thm:msk-invariant-inner-product needs only a way to average over $G$ that does not change when we shift by $h$. For a compact group such as the circle or $SU(2)$, an invariant integral plays this part, and Weyl used it in 1925 to show that the continuous representations of such groups are completely reducible. He then passed to $SL_2(\mathbb{C})$ and other complex groups, whose holomorphic representations are determined by their restrictions to a compact subgroup. This passage is the **unitary trick**. @exr:msk-weyl-compact treats the circle group.
 
 ## Computing a unitary form
 

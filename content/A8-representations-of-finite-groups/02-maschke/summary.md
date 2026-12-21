@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- A representation is completely reducible when every subrepresentation has an invariant complement (@def:msk-completely-reducible).
+- A representation is completely reducible when it is a direct sum of irreducible ones (@def:msk-completely-reducible), equivalently when every subrepresentation has an invariant complement.
 - Maschke's theorem: when $\operatorname{char} k \nmid |G|$, the average $\bar{\pi}$ of a projection is an intertwining projection, so every representation is completely reducible (@thm:msk-maschke) and $k[G]$ is semisimple (@cor:msk-semisimple). When $\operatorname{char} k$ divides $|G|$, $N = \sum_g g$ has $N^2 = 0$, and $k[G]$ is not semisimple (@prop:msk-converse).
 - The averaging element $e$ is a central idempotent, and $\rho(e)$ projects onto $V^G$ (@def:msk-averaging). In characteristic $0$, $\dim V^G$ is the average of the traces (@prop:msk-invariants-dim), which gives Burnside's lemma.
 - Over $\mathbb{C}$, averaging an inner product gives an invariant one (@thm:msk-invariant-inner-product), so every representation is unitary in a suitable basis (@def:msk-unitary). Orthogonal complements are then invariant (@cor:msk-unitary-complement), and each $\rho(g)$ is diagonalizable with roots of unity as eigenvalues (@prop:msk-diagonalizable).

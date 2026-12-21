@@ -10,7 +10,7 @@ $$ \mathbb{C}[G] \cong W_1^{\dim W_1} \oplus \dots \oplus W_r^{\dim W_r}, \qquad
 :::
 
 ::: proof
-Send an intertwining map $f$ to $f(1) \in W$. Since $f(a) = f(a \cdot 1) = af(1)$, the map $f$ is fixed by $f(1)$. For each $w \in W$, the map $a \mapsto aw$ is $G$-linear and sends $1$ to $w$. So $f \mapsto f(1)$ is an isomorphism onto $W$, and $m_W(\mathbb{C}[G]) = \dim W$ by @prop:msk-multiplicity-hom. Each irreducible $W$ thus occurs in $\mathbb{C}[G]$, which has finite dimension $|G|$, so there are finitely many. Counting dimensions gives the sum of squares.
+Send an intertwining map $f$ to $f(1) \in W$. Since $f(a) = f(a \cdot 1) = af(1)$, the map $f$ is determined by $f(1)$. For each $w \in W$, the map $a \mapsto aw$ is $G$-linear and sends $1$ to $w$. So $f \mapsto f(1)$ is an isomorphism onto $W$, and $m_W(\mathbb{C}[G]) = \dim W$ by @prop:msk-multiplicity-hom. Each irreducible $W$ thus occurs in $\mathbb{C}[G]$, which has finite dimension $|G|$, so there are finitely many. Counting dimensions gives the sum of squares.
 :::
 
 For $S_4$ the degrees are $1, 1, 2, 3, 3$, and $24 = 1 + 1 + 4 + 9 + 9$, as in @fig:msk-isotypic. For $S_3$ the degrees are $1, 1, 2$, and $6 = 1 + 1 + 4$. The map $a \mapsto (\varepsilon(a), \operatorname{sgn}(a), \rho(a))$ is the isomorphism $\mathbb{C}[S_3] \cong \mathbb{C} \times \mathbb{C} \times M_2(\mathbb{C})$ of A6, @prop:artw-cs3. @fig:msk-regular shows it as a block matrix.

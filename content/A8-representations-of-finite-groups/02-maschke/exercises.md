@@ -18,7 +18,7 @@ Let $G$ act on $k[G]$ by left multiplication. Show that the invariant vectors ar
 :::
 
 ::: exercise exr:msk-square-vertices {level=1}
-Let $D_4$ act on the $4$ vertices of a square. Count the fixed vertices of each of the $8$ elements. Use them to find the number of orbits on the vertices and on the pairs of vertices. Deduce that $\mathbb{C}^4$ is a sum of three inequivalent irreducible representations.
+Let $D_4$ act on the $4$ vertices of a square. Count the fixed vertices of each of the $8$ elements. Use them to find the number of orbits on the vertices and on the ordered pairs of vertices. Deduce that $\mathbb{C}^4$ is a sum of three inequivalent irreducible representations.
 :::
 
 ::: exercise exr:msk-converse-augmentation {level=2}

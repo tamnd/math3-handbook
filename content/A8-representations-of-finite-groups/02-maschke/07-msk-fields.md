@@ -15,7 +15,7 @@ Now take the plane of the triangle, with the integer matrices of $S_3$, over fie
 - Characteristic $0$: $k[S_3] \cong k \times k \times M_2(k)$ for $k = \mathbb{Q}, \mathbb{R}, \mathbb{C}$ (A6, @prop:artw-cs3), and the plane is irreducible over each.
 - $\mathbb{F}_5$ and $\mathbb{F}_7$: $p \nmid 6$, so $k[S_3]$ is semisimple. A search of all lines shows that the plane has no invariant line.
 - $\mathbb{F}_2$: $2 \mid 6$, so $\mathbb{F}_2[S_3]$ is not semisimple by @prop:msk-converse. The sign representation equals the trivial one, since $-1 = 1$. The plane has no invariant line.
-- $\mathbb{F}_3$: the vector $v_1 - v_2$ is fixed by $r$, since $r(v_1 - v_2) = v_2 - v_3 = v_1 + 2v_2 = v_1 - v_2$. Each reflection sends it to its negative, so its line is the sign representation. It is the only invariant line, so it has no invariant complement.
+- $\mathbb{F}_3$: the vector $v_1 - v_2$ is fixed by $r$, since $r(v_1 - v_2) = v_2 - v_3 = v_1 + 2v_2 = v_1 - v_2$. Each reflection sends it to its negative, so its line is the sign representation. It is the only invariant line, so it has no invariant complement. Over $\mathbb{F}_3$ this plane is not $V_0$: in $V_0$ the invariant line is that of $(1, 1, 1)$, which is trivial.
 
 ::: figure fig:msk-fields {fig=a8-msk-fields width=0.95}
 The plane of $S_3$ over a field of characteristic $p$. For $p = 0, 5, 7$ the algebra $k[S_3]$ is semisimple and the plane is irreducible. For $p = 2$ the sign equals the trivial representation; for $p = 3$ the plane has an invariant line with no complement.

@@ -8,7 +8,7 @@ A subrepresentation $W$ of $V$ has an invariant complement when $V = W \oplus U$
 
 Let $C_2 = \{1, s\}$ act on $\mathbb{R}^2$ by $s(x, y) = (y, x)$. The line $W$ of $(1, 1)$ is a subrepresentation. To find a complement, start with any projection onto $W$, for example $\pi(x, y) = (x, x)$. Its image is $W$, and $\pi$ is the identity on $W$, but its kernel is the $y$-axis, which $s$ moves to the $x$-axis. So $\pi$ is not an intertwining map: $s\pi \neq \pi s$. Now average $\pi$ over the group:
 $$ \bar{\pi} = \tfrac{1}{2}\left(\pi + s\pi s^{-1}\right), \qquad s\pi s^{-1}(x, y) = s\pi(y, x) = (y, y), \qquad \bar{\pi}(x, y) = \left(\tfrac{x + y}{2}, \tfrac{x + y}{2}\right) . $$
-The map $\bar{\pi}$ has three properties. Its image is $W$. It is the identity on $W$, since $\pi$ and $s\pi s^{-1}$ both are. And it commutes with $s$, since $s\bar{\pi}s^{-1} = \tfrac{1}{2}(s\pi s^{-1} + \pi) = \bar{\pi}$. So $\bar{\pi}$ is a projection onto $W$ and an intertwining map, and its kernel, the line $U$ of $(1, -1)$, is a subrepresentation by @prop:rgal-kernel-image. Thus $\mathbb{R}^2 = W \oplus U$. In the right panel of @fig:msk-opening, $\bar{\pi}v$ is the midpoint of $v$ and $sv$.
+The map $\bar{\pi}$ has three properties. Its image is $W$. It is the identity on $W$, since $\pi$ and $s\pi s^{-1}$ both are. And it commutes with $s$, since $s\bar{\pi}s^{-1} = \tfrac{1}{2}(s\pi s^{-1} + \pi) = \bar{\pi}$. So $\bar{\pi}$ is a projection onto $W$ and an intertwining map, and its kernel, the line $U$ of $(1, -1)$, is a subrepresentation by @prop:rgal-kernel-image. Thus $\mathbb{R}^2 = W \oplus U$.
 
 ## The shear over the field with two elements
 
@@ -31,7 +31,7 @@ The group $C_2$ is cyclic, so a representation of $C_2$ is one matrix $A$ with $
 - For the swap over $\mathbb{R}$, $x^2 - 1 = (x - 1)(x + 1)$ has two distinct roots, and $V_s \cong \mathbb{R}[x]/(x - 1) \oplus \mathbb{R}[x]/(x + 1)$. These are the lines $W$ and $U$.
 - For the shear over $\mathbb{F}_2$, $x^2 - 1 = (x + 1)^2$. The vector $e_2$ generates $V_A$, since $(A + I)e_2 = e_1$, so $V_A \cong \mathbb{F}_2[x]/((x + 1)^2)$. This is one elementary divisor in the form of A4, @thm:snf-elementary. The module is indecomposable, but it is not simple.
 
-So for cyclic groups the structure theorem of A4, Chapter 9, already sees the difference. For a group that is not cyclic, $k[G]$ is not a quotient of $k[x]$. When $G$ is not abelian, $k[G]$ is not even commutative, and the structure theorem of A4 does not hold for group rings in this form. Maschke's theorem replaces it: it does not describe all modules, but it says that all of them are semisimple when the characteristic does not divide $|G|$.
+So for cyclic groups the structure theorem of A4, Chapter 9, already sees the difference. For a group that is not cyclic, a representation is not one matrix, and when $G$ is not abelian, $k[G]$ is not even commutative. Maschke's theorem takes its place: it does not describe all modules, but it says that all of them are semisimple when the characteristic does not divide $|G|$.
 
 ::: check chk:msk-opening
 1. For the swap, average the projection $\pi(x, y) = (y, y)$ onto $W$. Do you get the same $\bar{\pi}$?

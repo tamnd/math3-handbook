@@ -58,5 +58,5 @@ def real_complex(c):
         p = (ox + 1.1 * z.real, 1.1 * z.imag)
         c.point(p, None, color="series2", r=2.2)
         c.label(p, name, pos=pos, color="series2", size="footnotesize")
-    c.point((ox + 1.1, 0), "1", pos="below right", size="footnotesize")
+    c.label((ox + 1.1, 0), "1", pos="below right", color="muted", size="scriptsize")
     c.label((ox, -1.85), r"\text{eigenvalues in } \mathbb{C}", pos="center", size="footnotesize")
