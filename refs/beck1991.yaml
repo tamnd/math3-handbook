@@ -9,4 +9,4 @@ year: 1991
 pages: 343-365
 doi: 10.1002/rsa.3240020402
 open: false
-note: Gives the first polynomial-time algorithm that finds a 2-coloring of a k-uniform hypergraph with no monochromatic edge when each edge meets at most about 2^(k/48) others, a weaker condition than that of the local lemma.
+note: Gives the first polynomial-time algorithm that finds a 2-coloring of a k-uniform hypergraph with no monochromatic edge when each edge meets at most about 2^(k/48) others, a stronger condition than that of the local lemma.

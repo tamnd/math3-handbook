@@ -20,9 +20,12 @@ type Event struct {
 
 // Resample runs the algorithm of Moser and Tardos. The n variables are independent and uniform on {0, ..., q-1}.
 // While some event holds, it takes the first such event in the order of the slice and draws its variables again. It
-// stops when no event holds, or when it has made maxSteps resamplings. It returns the assignment, the number of
-// resamplings, and true when no event holds.
+// stops when no event holds, or when it has made maxSteps resamplings; a negative maxSteps acts as 0. It returns
+// the assignment, the number of resamplings, and true when no event holds. It panics if q < 1.
 func Resample(n, q int, events []Event, maxSteps int, rng *rand.Rand) ([]int, int, bool) {
+	if q < 1 {
+		panic("locallemma: Resample needs q >= 1")
+	}
 	// region resample
 	x := make([]int, n)
 	for v := range x {
@@ -40,7 +43,7 @@ func Resample(n, q int, events []Event, maxSteps int, rng *rand.Rand) ([]int, in
 		if bad < 0 {
 			return x, steps, true
 		}
-		if steps == maxSteps {
+		if steps >= maxSteps {
 			return x, steps, false
 		}
 		for _, v := range events[bad].Vars {
@@ -51,8 +54,12 @@ func Resample(n, q int, events []Event, maxSteps int, rng *rand.Rand) ([]int, in
 	// endregion
 }
 
-// Monochromatic reports whether all vertices of the edge have the same color under x.
+// Monochromatic reports whether all vertices of the edge have the same color under x. An empty edge counts as
+// monochromatic, so a hypergraph with an empty edge has no good coloring.
 func Monochromatic(edge []int, x []int) bool {
+	if len(edge) == 0 {
+		return true
+	}
 	for _, v := range edge[1:] {
 		if x[v] != x[edge[0]] {
 			return false

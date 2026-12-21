@@ -37,7 +37,7 @@ for {
     if bad < 0 {
         return x, steps, true
     }
-    if steps == maxSteps {
+    if steps >= maxSteps {
         return x, steps, false
     }
     for _, v := range events[bad].Vars {

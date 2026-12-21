@@ -116,6 +116,26 @@ func TestFanoFails(t *testing.T) {
 	}
 }
 
+func TestEdgeCases(t *testing.T) {
+	rng := rand.New(rand.NewPCG(2, 0))
+	// An empty edge is always monochromatic, so the run stops at maxSteps, and a negative maxSteps acts as 0.
+	if !Monochromatic(nil, nil) {
+		t.Fatal("an empty edge should count as monochromatic")
+	}
+	if _, steps, ok := ColorHypergraph(3, [][]int{{0, 1}, {}}, 5, rng); ok || steps != 5 {
+		t.Fatalf("empty edge: ok = %v after %d steps", ok, steps)
+	}
+	if _, steps, ok := ColorHypergraph(3, [][]int{{}}, -1, rng); ok || steps != 0 {
+		t.Fatalf("negative maxSteps: ok = %v after %d steps", ok, steps)
+	}
+	defer func() {
+		if recover() == nil {
+			t.Fatal("Resample with q = 0 should panic")
+		}
+	}()
+	Resample(3, 0, nil, 10, rng)
+}
+
 func TestHypergraphColorings(t *testing.T) {
 	// A random 8-uniform hypergraph in which each vertex lies in at most 6 edges. Each edge meets at most
 	// 8 * 5 = 40 others, and e * 2^(-7) * 41 < 1, so the general condition holds with x = 1/(d+1).

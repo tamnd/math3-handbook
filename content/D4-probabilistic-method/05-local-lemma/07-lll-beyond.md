@@ -14,7 +14,7 @@ If no entry of $M$ appears more than $(n - 1)/(4e)$ times, then $M$ has a Latin 
 
 The proof takes $\pi$ uniform among the $n!$ permutations. For two cells $(i, j)$ and $(i', j')$ with $i \ne i'$, $j \ne j'$ and the same entry, let $A$ be the event that $\pi(i) = j$ and $\pi(i') = j'$. Then $\mathbb{P}(A) = 1/(n(n - 1))$, and $\pi$ gives a Latin transversal when no such event happens. An event of this kind is not independent of the events far from it, since a permutation ties all rows together. So the proof uses @prop:lll-lopsided. Join $A$ to every event whose two cells meet one of the rows $i, i'$ or the columns $j, j'$. Erdős and Spencer proved the hypothesis of @prop:lll-lopsided for this graph by a counting argument with transpositions.
 
-Let each entry appear at most $k$ times. The four lines of $A$ hold at most $4n$ cells, and each of these cells forms an event with at most $k - 1$ other cells. So each event has at most $d = 4n(k - 1)$ neighbors, and the condition $e \, (d + 1)/(n(n - 1)) \le 1$ of @cor:lll-symmetric holds when $k \le (n - 1)/(4e)$, since then $d + 1 \le 4nk \le n(n - 1)/e$. For example, if each entry appears at most twice, $n \ge 23$ is enough, since $(23 - 1)/(4e) \approx 2.02$.
+Let each entry appear at most $k$ times. The four lines of $A$ hold at most $4n$ cells, and each of these cells forms an event with at most $k - 1$ other cells. So each event has at most $d = 4n(k - 1)$ neighbors. The symmetric form of @prop:lll-lopsided, with the weights $x = 1/(d + 1)$ as in the proof of @cor:lll-symmetric, asks that $e \, (d + 1)/(n(n - 1)) \le 1$. This holds when $k \le (n - 1)/(4e)$, since then $d + 1 \le 4nk \le n(n - 1)/e$. For example, if each entry appears at most twice, $n \ge 23$ is enough, since $(23 - 1)/(4e) \approx 2.02$.
 
 ## List colorings of edges
 
@@ -24,7 +24,7 @@ The proof colors the edges in many rounds. In each round every uncolored edge ta
 
 ## Limits of the method
 
-The local lemma proves that a good point exists, and in the setting of variables @thm:lll-moser-tardos finds one. The lemma itself needs no variables, as in the example of permutations above. The bounds of this chapter have the form $e \, p \, (d + 1) \le 1$, and @rem:lll-shearer shows that the constant $e$ cannot go down for general events and large $d$, since $(d - 1)^{d - 1}/d^d$ is close to $1/(ed)$. Better results for one problem come from more structure. For $R(3, k)$ the triangle-free process gives a better constant than @prop:lll-r3k.
+The local lemma proves that a good point exists, and in the setting of variables @thm:lll-moser-tardos finds one. The lemma itself needs no variables, as in the example of permutations above. The bounds of this chapter have the form $e \, p \, (d + 1) \le 1$, and @rem:lll-shearer shows that the constant $e$ cannot go down for general events and large $d$, since $(d - 1)^{d - 1}/d^d$ is close to $1/(ed)$. Better results for one problem come from more structure. For $R(3, k)$ the triangle-free process [@bohman2009] and the semi-random method of Kim [@kim1995] give the right order $k^2/\ln k$, a factor $\ln k$ better than @prop:lll-r3k.
 
 The lemma gives only a lower bound on $\mathbb{P}\big( \bigcap_i A_i^c \big)$, which is often exponentially small. Chapter 9 proves Janson's inequality, which gives an upper bound on this probability for events of a special kind. Chapter 8 proves the correlation inequality of Harris, which gives the lower bound $\prod_i \mathbb{P}(A_i^c)$ for increasing events, with no condition on the dependencies.
 

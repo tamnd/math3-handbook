@@ -25,7 +25,7 @@ title: Solutions
 ::: answer chk:lll-ramsey
 1. For $k = 4$ and $n \ge 4$ we have $\binom{n}{2} \ge 6$, so the left side of @eq:lll-ramsey is at least $e \cdot 37 \cdot 2^{-5} \approx 3.1 > 1$.
 2. There are $N = \binom{n}{k}$ events $B_S$, and each event has nearly all of them as neighbors. The factor $(1 - z)^N$ is close to $e^{-zN}$, so it stays away from 0 only when $z$ is of the order $1/N$ or less. The events $B_S$ are so rare that this small weight is still enough.
-3. A progression with difference $r$ has $n - (k - 1) r$ possible first terms. With $R = \lfloor (n - 1)/(k - 1) \rfloor$ the number is $f(R) = R n - (k - 1) R (R + 1)/2$. As a function of a real $R$, $f$ has its maximum $n^2/(2(k - 1)) - (k - 1)/8$. So the mean number of monochromatic progressions is less than $n^2 2^{1 - k}/(2(k - 1)) = n^2/((k - 1) 2^k)$. For $n = \lfloor \sqrt{(k - 1) 2^k} \rfloor$ it is less than 1, so some coloring of $[n]$ has no monochromatic progression, and $W(k) > n$. Since $W(k)$ is an integer, $W(k) > \sqrt{(k - 1) 2^k}$.
+3. A progression with difference $r$ has $n - (k - 1) r$ possible first terms. With $R = \lfloor (n - 1)/(k - 1) \rfloor$ the number is $f(R) = R n - (k - 1) R (R + 1)/2$. As a function of a real $R$, $f$ has its maximum at $R = n/(k - 1) - 1/2$, and the maximum is $(n - (k - 1)/2)^2/(2(k - 1)) = n^2/(2(k - 1)) - n/2 + (k - 1)/8$. For $n > (k - 1)/4$ this is less than $n^2/(2(k - 1))$. So the mean number of monochromatic progressions is less than $n^2 2^{1 - k}/(2(k - 1)) = n^2/((k - 1) 2^k)$. For $n = \lfloor \sqrt{(k - 1) 2^k} \rfloor$ it is less than 1, so some coloring of $[n]$ has no monochromatic progression, and $W(k) > n$. Since $W(k)$ is an integer, $W(k) > \sqrt{(k - 1) 2^k}$.
 :::
 
 ::: answer chk:lll-colorings

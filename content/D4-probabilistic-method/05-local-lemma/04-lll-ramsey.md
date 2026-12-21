@@ -45,7 +45,7 @@ Let $k = \lceil 20 \sqrt{n} \ln n \rceil$. If $k \ge n$, color one edge of $K_n$
 
 Color each edge of $K_n$ red with probability $p = 1/(5 \sqrt{n})$, independently. For a set $T$ of 3 vertices let $A_T$ be the event that $T$ spans a red triangle. For a set $S$ of $k$ vertices let $B_S$ be the event that all edges inside $S$ are blue. Then
 $$ \mathbb{P}(A_T) = p^3 , \qquad \mathbb{P}(B_S) = (1 - p)^{\binom{k}{2}} \le e^{-p \binom{k}{2}} . $$
-Join two events when their sets share two or more vertices; by @lem:lll-variables this is a dependency graph of events. An event $A_T$ has fewer than $3n$ neighbors $A_{T'}$, and at most $N = \binom{n}{k}$ neighbors $B_S$. An event $B_S$ has at most $\binom{k}{2}(n - 2) + \binom{k}{3} < k^2 n/2$ neighbors $A_T$, using $k < n$, and at most $N$ neighbors $B_{S'}$.
+Join two events when their sets share two or more vertices; by @lem:lll-variables this is a dependency graph of events. An event $A_T$ has fewer than $3n$ neighbors $A_{T'}$, and at most $N = \binom{n}{k}$ neighbors $B_S$. A triangle that shares two or three vertices with $S$ has two vertices in $S$ and the third outside, or all three in $S$. So an event $B_S$ has at most $\binom{k}{2}(n - k) + \binom{k}{3} \le \binom{k}{2} n < k^2 n/2$ neighbors $A_T$, and at most $N$ neighbors $B_{S'}$.
 
 Give each $A_T$ the weight $y = 5p^3$ and each $B_S$ the weight $z = 1/N$. Since $k < n$ we have $N \ge n \ge 3$, so $(1 - z)^N \ge 1/4$. By Bernoulli's inequality $(1 - y)^{3n} \ge 1 - 15 p^3 n = 1 - \frac{3}{25 \sqrt{n}} \ge \frac{4}{5}$. So the condition @eq:lll-general for $A_T$ holds:
 $$ y (1 - y)^{3n} (1 - z)^N \ge 5p^3 \cdot \frac{4}{5} \cdot \frac{1}{4} = p^3 . $$

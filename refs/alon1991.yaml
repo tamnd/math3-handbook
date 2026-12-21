@@ -1,0 +1,12 @@
+key: alon1991
+type: article
+authors: [Noga Alon]
+title: A parallel algorithmic version of the local lemma
+journal: Random Structures & Algorithms
+volume: 2
+number: 4
+year: 1991
+pages: 367-378
+doi: 10.1002/rsa.3240020403
+open: false
+note: Simplifies the algorithm of Beck for the local lemma, improves the exponent in its condition on the degrees, and gives a parallel version.
