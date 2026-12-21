@@ -1,7 +1,7 @@
 ---
 title: Đáp án bài kiểm tra
 source: content/C4-optimization/99-back/01-c4-answers.md
-source_hash: "830735c6"
+source_hash: "e89ecb5c"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,9 +19,9 @@ reviewed_by: ""
 7. $\nabla f(x, y) = (x, 10y)$, nên $\nabla f(u) - \nabla f(v) = D(u - v)$, trong đó $D$ là ma trận đường chéo với các phần tử $1$ và $10$. Với $w = (w_1, w_2)$, $\lVert Dw \rVert^2 = w_1^2 + 100 w_2^2 \le 100 \lVert w \rVert^2$, cho ta cận cần tìm. Với $u = (0, 1)$ và $v = (0, 0)$ cả hai vế đều bằng $10$, nên không có hằng số nào nhỏ hơn thỏa mãn. (N2, Mục 1.4; N3, Mục 5.5.)
 8. $A^{\mathsf{T}} A$ có các hàng $(25, 20)$ và $(20, 25)$, với các trị riêng $45$ và $5$. Chuẩn là căn bậc hai của trị riêng lớn nhất, $\lVert A \rVert = \sqrt{45} = 3\sqrt{5} \approx 6.708$. (N2, Mục 1.4; A1, Mục 13.4; A2, Mục 13.1.)
 9. $g'(x) = 1/2 - 1/x^2$, nằm giữa $-1/2$ và $1/4$ trên $[1, 2]$. Do đó $\lvert g(x) - g(y) \rvert \le \tfrac12 \lvert x - y \rvert$ theo định lý giá trị trung bình. $g$ giảm trên $[1, \sqrt{2}]$ và tăng trên $[\sqrt{2}, 2]$, nên các giá trị của nó trên $[1, 2]$ nằm giữa $g(\sqrt{2}) = \sqrt{2}$ và $g(1) = g(2) = 3/2$, bên trong $[1, 2]$. Điểm bất động là nghiệm của $x/2 + 1/x = x$, nên $x^2 = 2$ và $x^* = \sqrt{2}$. Mỗi bước giảm khoảng cách đến nó ít nhất một nửa, nên $\lvert x_k - \sqrt{2} \rvert \le 2^{-k} (\sqrt{2} - 1)$. Phép lặp này là phương pháp Newton cho $x^2 = 2$, và nó nhanh hơn cận nhiều: $x_1 = 1.5$, $x_2 \approx 1.41667$ và $x_3 \approx 1.414216$. (N3, Mục 5.5 và 8.1.)
-10. Vết là $7$ và định thức là $6$, nên các trị riêng là $6$ và $1$. Các vectơ riêng đơn vị là $(2, 1)/\sqrt{5}$ cho $6$ và $(1, -2)/\sqrt{5}$ cho $1$, sai khác một dấu. Trên đường tròn đơn vị $x^{\mathsf{T}} A x$ có giá trị lớn nhất $6$, tại $\pm (2, 1)/\sqrt{5}$, và giá trị nhỏ nhất $1$, tại $\pm (1, -2)/\sqrt{5}$. (A1, Mục 12.2, 12.3 và 12.6.)
+10. Vết là $7$ và định thức là $6$, nên các trị riêng là $6$ và $1$. Các vectơ riêng đơn vị là $(2, 1)/\sqrt{5}$ cho $6$ và $(1, -2)/\sqrt{5}$ cho $1$, sai khác một dấu. Trên đường tròn đơn vị $x^{\mathsf{T}} A x$ có giá trị lớn nhất $6$, tại $\pm (2, 1)/\sqrt{5}$, và giá trị nhỏ nhất $1$, tại $\pm (1, -2)/\sqrt{5}$. (A1, Mục 12.2, 12.3 và 12.6; A2, Mục 13.5.)
 11. Các trị riêng là $2 + t$, với vectơ riêng $(1, 1)$, và $2 - t$, với vectơ riêng $(1, -1)$. Ma trận xác định dương khi cả hai đều dương, tức là khi $\lvert t \rvert < 2$, và nửa xác định dương khi $\lvert t \rvert \le 2$. (A1, Mục 12.4; A2, Mục 9.6.)
 12. $T^*(\varphi)(x) = 2(x_1 + x_2) - (x_2 - x_3) = 2x_1 + x_2 + x_3$. Ma trận của $T$ có các hàng $(1, 1, 0)$ và $(0, 1, -1)$, và ma trận của $T^*$ trong các cơ sở đối ngẫu là chuyển vị của nó, với các hàng $(1, 0)$, $(1, 1)$ và $(0, -1)$. Nó biến các tọa độ $(2, -1)$ của $\varphi$ thành $(2, 1, 1)$. (A2, Mục 3.2 và 3.5.)
-13. Trừ phương trình thứ nhất khỏi phương trình thứ hai: $x_2 + 2x_3 = 0$. Do đó $x_2 = -2x_3$ và $x_1 = x_3$, và không gian không là đường thẳng sinh bởi $(1, -2, 1)$. Hai hàng độc lập, nên hạng là $2$ và không gian ảnh là toàn bộ $\mathbb{R}^2$. Hạng cộng số chiều không gian không là $2 + 1 = 3$, số cột. (A1, Mục 4.5 và 6.3.)
+13. Trừ phương trình thứ nhất khỏi phương trình thứ hai: $x_2 + 2x_3 = 0$. Do đó $x_2 = -2x_3$ và $x_1 = x_3$, và không gian không là đường thẳng sinh bởi $(1, -2, 1)$. Hai hàng độc lập, nên hạng là $2$ và không gian ảnh là toàn bộ $\mathbb{R}^2$. Hạng cộng số chiều không gian không là $2 + 1 = 3$, số cột. (A1, Mục 4.5 và 6.3; A2, Mục 2.3.)
 14. Hình chiếu là $(a^{\mathsf{T}} b / a^{\mathsf{T}} a)\, a = (5/5)(1, 2) = (1, 2)$. Phần dư $b - (1, 2) = (2, -1)$ trực giao với $a$, và khoảng cách là độ dài $\sqrt{5}$ của nó. (A1, Mục 10.4; N2, Mục 1.5.)
 15. Trừ phương trình thứ hai khỏi phương trình thứ nhất: $x = 1$, rồi $y = 2$. Đây là khẩu phần rẻ nhất của bài toán ở đầu sách, góc nơi hai nhu cầu đầu tiên được đáp ứng vừa đúng. (A1, Mục 2.2.)

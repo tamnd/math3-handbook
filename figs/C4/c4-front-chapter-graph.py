@@ -2,8 +2,8 @@
 
 Every part uses Part I, so Part I sits as a band under the other four parts. An arrow between two upper parts says that
 a chapter of the second part uses a chapter of the first. The program checks the arrows against the list of chapter
-prerequisites below: it draws the arrows that no path of other arrows already gives, checks that every part uses
-Part I, and checks that the arrows form no cycle.
+prerequisites below: it draws an arrow for every use between two upper parts, checks that every part uses Part I, and
+checks that the arrows form no cycle.
 """
 
 from mhb.figlib import FULL, figure, tint
@@ -19,29 +19,13 @@ PARTS = {
 }
 PART_OF = {n: p for p, (_, chs) in PARTS.items() for n in (int(c.split()[0]) for c in chs)}
 # The chapters that each chapter uses (the "Prerequisites" of its index).
-USES = {2: [1], 3: [1, 2], 4: [1, 2, 3], 5: [1, 3, 4], 6: [2], 7: [6], 8: [2, 6], 9: [3, 4, 5, 8],
-        10: [1, 2, 6, 7], 11: [2, 6], 12: [3, 6, 8, 11]}
+USES = {2: [1], 3: [1, 2], 4: [1, 2, 3], 5: [1, 4], 6: [1, 2, 3], 7: [2, 6], 8: [2, 3, 6], 9: [3, 4, 5, 8],
+        10: [1, 2, 6, 7], 11: [2, 6, 7, 10], 12: [2, 3, 5, 6, 8]}
 ALL = sorted({(PART_OF[u], PART_OF[c]) for c, us in USES.items() for u in us if PART_OF[u] != PART_OF[c]})
 assert {b for a, b in ALL if a == "I"} == {"II", "III", "IV", "V"}   # every part uses Part I
-UPPER = [(a, b) for a, b in ALL if a != "I"]
-
-
-def reaches(edges, a, b):
-    """Whether a path of the given edges leads from a to b."""
-    seen, todo = set(), [a]
-    while todo:
-        x = todo.pop()
-        for u, v in edges:
-            if u == x and v not in seen:
-                seen.add(v)
-                todo.append(v)
-    return b in seen
-
-
-# Draw an arrow only when no path through the other arrows gives it.
-ARROWS = [e for e in UPPER if not reaches([f for f in UPPER if f != e], *e)]
-assert sorted(ARROWS) == sorted([("II", "IV"), ("II", "V"), ("III", "IV"), ("III", "V")])
-assert all(reaches(ARROWS, a, b) for a, b in UPPER)   # every use is shown by a path of arrows
+ARROWS = [(a, b) for a, b in ALL if a != "I"]
+# Each upper part uses every upper part before it.
+assert sorted(ARROWS) == sorted([("II", "III"), ("II", "IV"), ("II", "V"), ("III", "IV"), ("III", "V"), ("IV", "V")])
 ORDER = ["I", "II", "III", "IV", "V"]
 assert all(ORDER.index(a) < ORDER.index(b) for a, b in ALL)   # no cycle: every arrow goes forward
 
@@ -60,16 +44,18 @@ Y.update({p: 1.55 + ROW_H[0] + 1.0 for p in ROWS[1]})
 BOX = {p: (X[p], Y[p], X[p] + W, Y[p] + ROW_H[r]) for r, row in enumerate(ROWS) for p in row}
 BOX["I"] = (0.0, 0.0, 16.3, 1.15)
 assert BOX["II"][3] < BOX["IV"][1] and BOX["III"][3] < BOX["V"][1]   # the rows do not overlap
-# Where an arrow leaves or meets a box, as a fraction of its width: the arrows straight up start at the middle, and
-# the two that cross start and end nearer the inner sides, so that they do not touch the straight ones.
+# Where an arrow that goes up leaves or meets a box, as a fraction of its width: the arrows straight up start at the
+# middle, and the two that cross start and end nearer the inner sides, so that they do not touch the straight ones.
+# The arrows within a row go across, from the right side of the left box to the left side of the right box.
 AT = {("II", "IV"): (0.5, 0.5), ("III", "V"): (0.5, 0.5), ("II", "V"): (0.8, 0.2), ("III", "IV"): (0.2, 0.8)}
-assert set(AT) == set(ARROWS)
+ACROSS = [("II", "III"), ("IV", "V")]
+assert set(AT) | set(ACROSS) == set(ARROWS)
 
 ALT = ("Five rounded boxes, one for each part of the book, with the numbers and titles of its chapters. Part I is a "
        "wide band along the bottom, under the other four parts. Above it, Part II is on the left and Part III on the "
-       "right. In the top row, Part IV is on the left and Part V on the right. Arrows go straight up from Part II to "
-       "Part IV and from Part III to Part V, and two arrows that cross go from Part II to Part V and from Part III to "
-       "Part IV.")
+       "right, with an arrow from Part II to Part III. In the top row, Part IV is on the left and Part V on the right, "
+       "with an arrow from Part IV to Part V. Arrows go straight up from Part II to Part IV and from Part III to "
+       "Part V, and two arrows that cross go from Part II to Part V and from Part III to Part IV.")
 
 
 @figure("c4-front-chapter-graph", size=(FULL, 3.4), alt=ALT)
@@ -87,6 +73,9 @@ def chapter_graph(c):
         for i, ch in enumerate(chapters):
             c.text((x0 + 0.2, y1 - TOP - LINE * i - 0.15), ch, pos="right")
     gap = 0.08
-    for a, b in ARROWS:
+    for a, b in ACROSS:   # within a row: across, at the middle of the boxes
+        y = (BOX[a][1] + BOX[a][3]) / 2
+        c.arrow((BOX[a][2] + gap, y), (BOX[b][0] - gap, y), width=0.6)
+    for a, b in AT:
         fa, fb = AT[(a, b)]
         c.arrow((BOX[a][0] + fa * W, BOX[a][3] + gap), (BOX[b][0] + fb * W, BOX[b][1] - gap), width=0.6)
