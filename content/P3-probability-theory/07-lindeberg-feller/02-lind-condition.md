@@ -90,7 +90,7 @@ The variable inside tends to $0$ pointwise and is bounded by $(Y_1 - \mu)^2$, wh
 4. Once $c_n \le \varepsilon$, every term of $L_n(\varepsilon)$ is $0$.
 :::
 
-Part 4 covers the cycles and the records, with $c_n = 1/s_n$. Part 2 shows why the heavy array fails: its largest variance is $\frac34$. The rare values satisfy Feller's condition, since each share is $1/n$, and still fail Lindeberg's condition. Lyapunov's condition with $\delta = 1$ is the one used most: it asks that $\sum_k \mathbb{E} \lvert X_{n,k} \rvert^3 \to 0$, and the same sum appears in the Berry-Esseen bound of @sec:lind-berry-esseen.
+Part 4 covers the cycles and the records, with $c_n = 1/s_n$. Part 2 shows why the heavy array fails: its largest variance is $\frac34$. Lyapunov's condition with $\delta = 1$ is the one used most: it asks that $\sum_k \mathbb{E} \lvert X_{n,k} \rvert^3 \to 0$, and the same sum appears in the Berry-Esseen bound of @sec:lind-berry-esseen.
 
 ::: example ex:lind-lyapunov-signs (Lyapunov's condition for weighted signs)
 For the signs with $a_k = k$, $\mathbb{E}\lvert X_{n,k} \rvert^3 = k^3 / s_n^3$. With $\sum_{k \le n} k^3 = n^2 (n + 1)^2 / 4$ and $s_n^2 \ge n^3/3$,

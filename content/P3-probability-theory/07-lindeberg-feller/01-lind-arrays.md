@@ -21,7 +21,7 @@ $$ \frac{x (x + 1) \cdots (x + n - 1)}{n!} = \prod_{k=1}^{n} \frac{x + k - 1}{k}
 The factor $1 - 1/k + x/k$ is the generating function of $I_k$. By @thm:pgf-sum-independent, the product is the generating function of $I_1 + \cdots + I_n$. Two laws on $\{0, \ldots, n\}$ with the same generating polynomial have the same masses, so the laws agree. The mean and the variance add over independent terms.
 :::
 
-The proof says nothing about which cycle is which, but there is a direct picture. Build the permutation by writing its cycles one element at a time. At step $k$, close the current cycle with the probability $1/(n - k + 1)$. The record count of @ex:clt-records has the same law, since the $k$-th position is a record with the probability $1/k$, independently of the others. The Go program also counts the records in the $20\,000$ shuffles of the opening, and their mean is $7.5049$, close to $H_{1000} = 7.4855$.
+The record count of @ex:clt-records has the same law as $K_n$, since the $k$-th position is a record with the probability $1/k$, independently of the others. The Go program also counts the records in the $20\,000$ shuffles of the opening, and their mean is $7.5049$, close to $H_{1000} = 7.4855$.
 
 The table gives the exact mean and standard deviation, from the law computed by @alg:lind-cycles.
 
@@ -30,7 +30,7 @@ The table gives the exact mean and standard deviation, from the law computed by 
 | $H_n$ | $2.9290$ | $5.1874$ | $7.4855$ | $9.7876$ |
 | $s_n$ | $1.1744$ | $1.8848$ | $2.4169$ | $2.8536$ |
 
-Both grow like $\log n$ and $\sqrt{\log n}$, since $H_n = \log n + 0.5772 + O(1/n)$ and $\sum 1/k^2 \to \pi^2/6$. The variance is a sum of $n$ terms, each at most $\frac14$, and it grows without bound. This makes a normal limit possible, but the growth is slow.
+Both grow like $\log n$ and $\sqrt{\log n}$, since $H_n = \log n + 0.5772 + O(1/n)$ and $\sum 1/k^2 \to \pi^2/6$. The variance grows without bound, which makes a normal limit possible, but it grows slowly.
 
 ::: algorithm alg:lind-cycles (The exact law of a sum of indicators)
 Given $n$, start with the law $p = (1)$ of the empty sum. For $k = 1, \ldots, n$, replace $p_j$ by $(1 - q) p_j + q p_{j-1}$ with $q = 1/k$, from the top index down. Return $p_0, \ldots, p_n$, the law of $I_1 + \cdots + I_n$.
@@ -49,7 +49,7 @@ return p
 ```
 :::
 
-The loop takes $O(n^2)$ operations. The function `CycleCount` of the same file simulates one shuffle: it follows each cycle, marks its elements as seen, and counts the cycles.
+The loop takes $O(n^2)$ operations.
 
 ## Triangular arrays
 
