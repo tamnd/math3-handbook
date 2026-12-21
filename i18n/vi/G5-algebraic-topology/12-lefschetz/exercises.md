@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G5-algebraic-topology/12-lefschetz/exercises.md
-source_hash: "5d803cd1"
+source_hash: "ff2c938f"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Cho $a$ là ánh xạ xuyên tâm của $S^n$, $n \ge 1$.
 Cho $f_d(z) = z^d$ trên $S^1$.
 
 1. Hãy tính $L(f_d)$ bằng công thức vết Hopf, với một cấu trúc tế bào mà trên đó $f_d$ là ánh xạ tế bào.
-2. Hãy tìm cấu trúc tế bào có $|d - 1|$ đỉnh tại các điểm bất động khi $d \ge 2$, và các ma trận của $f_d$ trên cấu trúc đó.
+2. Hãy tìm một cấu trúc tế bào có $|d - 1|$ đỉnh tại các điểm bất động khi $d \ge 2$, và các ma trận của $f_d$ trên cấu trúc đó.
 3. Hãy chứng tỏ rằng mỗi ánh xạ đồng luân với $f_d$, trong đó $d \neq 1$, đều có một điểm bất động.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Định lý điểm bất động"
 source: content/G5-algebraic-topology/12-lefschetz/04-lef-theorem.md
-source_hash: "caa4d9e1"
+source_hash: "7fbc1baf"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Mỗi đa tạp compact, và mỗi phức CW hữu hạn, là một co rút củ
 Ta nói một không gian $X$ có **tính chất điểm bất động** nếu mỗi ánh xạ $X \to X$ đều có một điểm bất động.
 
 ::: proposition prop:lef-brouwer (Lại là định lý Brouwer)
-Cho $X$ là một co rút của một phức đơn hình hữu hạn với $H_0(X; \mathbb{Q}) \cong \mathbb{Q}$ và $H_k(X; \mathbb{Q}) = 0$ với $k > 0$. Khi đó $X$ có tính chất điểm bất động. Điều này đúng với mỗi $X$ như vậy mà co rút được, và nói riêng với hình đĩa $D^n$.
+Cho $X$ là một co rút của một phức đơn hình hữu hạn với $H_0(X; \mathbb{Q}) \cong \mathbb{Q}$ và $H_k(X; \mathbb{Q}) = 0$ với $k > 0$. Khi đó $X$ có tính chất điểm bất động. Nói riêng, điều này đúng khi $X$ co rút được, như hình đĩa $D^n$.
 :::
 
 ::: proof
