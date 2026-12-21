@@ -1760,6 +1760,8 @@ symbols:
         meaning: the Mostowski collapse of a well-founded extensional relation
       - meaning: a stationary law
         scope: P3/12-markov-processes
+      - scope: A8/05-induction-reciprocity
+        meaning: the permutation character of an action of G on a finite set, pi(g) the number of points that g fixes
   - latex: '\tan .'
     meaning: the tangent, sin x / cos x
     concept: tangent-function
@@ -6954,4 +6956,17 @@ symbols:
   - latex: '\hat{f}(.)'
     meaning: the Fourier transform of a function f on a finite group at a representation rho, as hat f(rho)
     concept: group-fourier-transform
+    volume: A8
+  # A8 Representations of Finite Groups, Chapter 5
+  - latex: '\operatorname{Ind}_H^G'
+    meaning: induction from a subgroup H to G, of a representation or of a class function
+    concept: induced-character
+    volume: A8
+  - latex: '\operatorname{Res}^G_H'
+    meaning: restriction from G to a subgroup H, of a representation or of a class function
+    concept: restricted-representation
+    volume: A8
+  - latex: '\psi^{\circ}'
+    meaning: the function psi on H extended to G by 0 outside H
+    concept: induced-character
     volume: A8

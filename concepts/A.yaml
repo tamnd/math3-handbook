@@ -5206,3 +5206,78 @@
     vi: [biến đổi Fourier trên các nhóm hữu hạn]
   home: A8/02-maschke/06-msk-group-algebra
   prerequisites: [group-algebra, irreducible-representation, discrete-fourier-transform]
+- id: restricted-representation
+  term:
+    en: restriction of a representation
+    vi: thu hẹp của biểu diễn
+  forms:
+    en: [restricted representation, restricted representations, restriction, restricted character, restricted characters]
+    vi: [biểu diễn thu hẹp, đặc trưng thu hẹp]
+  home: A8/05-induction-reciprocity/01-indr-opening
+  prerequisites: [group-representation, subgroup, group-character]
+  mathlib: Rep.resFunctor
+- id: induced-character
+  term:
+    en: induced character
+    vi: đặc trưng cảm sinh
+  forms:
+    en: [induced characters, induced class function]
+    vi: [các đặc trưng cảm sinh]
+  home: A8/05-induction-reciprocity/02-indr-induced
+  prerequisites: [induced-module, group-character, class-function, coset]
+- id: frobenius-reciprocity
+  term:
+    en: Frobenius reciprocity
+    vi: luật thuận nghịch Frobenius
+  forms:
+    en: [reciprocity law of Frobenius, Frobenius reciprocity theorem]
+    vi: [định lý thuận nghịch Frobenius]
+  home: A8/05-induction-reciprocity/03-indr-reciprocity
+  prerequisites: [induced-character, restricted-representation, character-inner-product]
+  mathlib: Rep.indResAdjunction
+- id: permutation-character
+  term:
+    en: permutation character
+    vi: đặc trưng hoán vị
+  forms:
+    en: [permutation characters]
+    vi: [các đặc trưng hoán vị]
+  home: A8/05-induction-reciprocity/04-indr-permutation
+  prerequisites: [permutation-representation, group-character, fixed-point-set]
+- id: permutation-rank
+  term:
+    en: rank of a transitive action
+    vi: hạng của tác động bắc cầu
+  forms:
+    en: [rank of an action, rank of the action, rank of a permutation group]
+    vi: [hạng của tác động]
+  home: A8/05-induction-reciprocity/04-indr-permutation
+  prerequisites: [transitive-action, orbit, stabilizer]
+- id: doubly-transitive-action
+  term:
+    en: doubly transitive action
+    vi: tác động bắc cầu kép
+  forms:
+    en: [2-transitive, doubly transitive, doubly transitive actions, doubly transitively]
+    vi: [bắc cầu kép, 2-bắc cầu]
+  home: A8/05-induction-reciprocity/04-indr-permutation
+  prerequisites: [transitive-action, permutation-rank]
+  mathlib: MulAction.IsMultiplyPretransitive
+- id: artin-induction-theorem
+  term:
+    en: Artin's induction theorem
+    vi: định lý cảm sinh Artin
+  forms:
+    en: [induction theorem of Artin]
+    vi: [định lý cảm sinh của Artin]
+  home: A8/05-induction-reciprocity/06-indr-artin-brauer
+  prerequisites: [induced-character, cyclic-group, virtual-character, frobenius-reciprocity]
+- id: brauer-induction-theorem
+  term:
+    en: Brauer's induction theorem
+    vi: định lý cảm sinh Brauer
+  forms:
+    en: [induction theorem of Brauer]
+    vi: [định lý cảm sinh của Brauer]
+  home: A8/05-induction-reciprocity/06-indr-artin-brauer
+  prerequisites: [induced-character, virtual-character, p-group, artin-induction-theorem]
