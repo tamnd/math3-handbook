@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226.17pt" height="226.14pt" viewBox="0 0 226.17 226.14">
 <!-- figure a5-ftgt-fixed-field from figs/A5/a5-ftgt-fixed-field.py, function orbit; fig:ftgt-fixed-field -->
-<metadata id="m3-figure">{"name": "a5-ftgt-fixed-field", "source": "figs/A5/a5-ftgt-fixed-field.py", "function": "orbit", "labels": ["fig:ftgt-fixed-field"], "sha256": "1cbbfed5920316e8913c8cd066607be0a5636aca77ebc319bacbed53d29d91ba", "alt": "The unit circle with the seven 7th roots of unity. The roots zeta, zeta squared and zeta to the fourth are drawn in the accent colour, joined by arrows zeta to zeta squared to zeta to the fourth and back, the orbit of sigma 2. Their sum eta, the point minus one half plus i root 7 over 2, is marked outside the circle. Its mirror image eta prime, the sum of the other three roots, is marked below the real axis."}</metadata>
+<metadata id="m3-figure">{"name": "a5-ftgt-fixed-field", "source": "figs/A5/a5-ftgt-fixed-field.py", "function": "orbit", "labels": ["fig:ftgt-fixed-field"], "sha256": "629ec319a8d4551217bd6d3284dfeb6353386a2de6311c9bd32cbf32ea045899", "alt": "The unit circle with the seven 7th roots of unity. The roots zeta, zeta squared and zeta to the fourth are drawn in the accent colour, joined by arrows zeta to zeta squared to zeta to the fourth and back, the orbit of sigma 2. Their sum eta, the point minus one half plus i root 7 over 2, is marked outside the circle. Its mirror image eta prime, the sum of the other three roots, is marked below the real axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -64,10 +64,10 @@
 <use xlink:href="#glyph-0-1" x="161.095" y="51.093"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-1" x="84.69" y="45.557"/>
+<use xlink:href="#glyph-0-1" x="93.227" y="36.38"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-1-0" x="88.572" y="42.58"/>
+<use xlink:href="#glyph-1-0" x="97.109" y="33.402"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="36.344" y="84.104"/>

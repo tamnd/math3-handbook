@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="234.3pt" height="174.54pt" viewBox="0 0 234.3 174.54">
-<!-- figure a5-ftgt-quotient from figs/A5/a5-ftgt-quotient.py, function quotient; no label -->
-<metadata id="m3-figure">{"name": "a5-ftgt-quotient", "source": "figs/A5/a5-ftgt-quotient.py", "function": "quotient", "labels": [], "sha256": "ca55fc8c7bad474a35ec501c53377a0897944e8dbe0a788b0c8059415adcc93b", "alt": "Left, a column of six elements of S_3: 1, rho, rho squared in the accent colour, the coset A_3, and kappa, rho kappa, rho squared kappa, the other coset. Arrows labelled restriction to Q of omega send the first three to the identity of Gal(Q(omega)/Q) and the other three to the conjugation omega to omega squared. Below: kernel A_3 equals Gal(L/Q(omega)), and Gal(Q(omega)/Q) is S_3 over A_3."}</metadata>
+<!-- figure a5-ftgt-quotient from figs/A5/a5-ftgt-quotient.py, function quotient; fig:ftgt-quotient -->
+<metadata id="m3-figure">{"name": "a5-ftgt-quotient", "source": "figs/A5/a5-ftgt-quotient.py", "function": "quotient", "labels": ["fig:ftgt-quotient"], "sha256": "ca55fc8c7bad474a35ec501c53377a0897944e8dbe0a788b0c8059415adcc93b", "alt": "Left, a column of six elements of S_3: 1, rho, rho squared in the accent colour, the coset A_3, and kappa, rho kappa, rho squared kappa, the other coset. Arrows labelled restriction to Q of omega send the first three to the identity of Gal(Q(omega)/Q) and the other three to the conjugation omega to omega squared. Below: kernel A_3 equals Gal(L/Q(omega)), and Gal(Q(omega)/Q) is S_3 over A_3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
