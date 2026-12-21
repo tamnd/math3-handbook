@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="127.58pt" height="112.05pt" viewBox="0 0 127.58 112.05">
 <!-- figure s23-dot-thales from figs/S23/s23-dot-thales.py; fig:dot-thales -->
-<metadata id="m3-figure">{"name": "s23-dot-thales", "source": "figs/S23/s23-dot-thales.py", "function": "", "labels": ["fig:dot-thales"], "sha256": "85cef3e6ec2c8ea6f7c6a341e04d5e443028fb945b30c6d304b86abe30e89bce"}</metadata>
+<metadata id="m3-figure">{"name": "s23-dot-thales", "source": "figs/S23/s23-dot-thales.py", "function": "", "labels": ["fig:dot-thales"], "sha256": "92d03db699e511db4fbda136520ac4bc52592dd13ffe54d30cc9b11de743145e"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -64,6 +64,6 @@
 <use xlink:href="#glyph-1-2" x="117.293" y="60.568"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="85.211" y="10.217"/>
+<use xlink:href="#glyph-1-3" x="90.14" y="10.217"/>
 </g>
 </svg>

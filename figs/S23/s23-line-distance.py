@@ -63,7 +63,7 @@ def tikz() -> str:
             rf"\draw[curve, ink] {f(add(A, dline, -0.15), S)} -- {f(add(A, dline, 1.0), S)};",  # stops at (0, 3), off the tick label 3
             rf"\draw[constr, dashed] {f(A, S)} -- {f(add(A, un, 5.2), S)};",
             rf"\draw[constr] {f(P, S)} -- {f(Nn, S)};",
-            rf"\draw[vec, ink] {f(A, S)} -- {f(add(A, N, 0.4), S)} node[pos=0.6, right, lbl] {{$\mathbf{{n}}$}};",
+            rf"\draw[vec, ink] {f(A, S)} -- {f(add(A, N, 0.4), S)} node[pos=0.6, right=4pt, lbl] {{$\mathbf{{n}}$}};",
             rf"\draw[vec, ink] {f(A, S)} -- {f(P, S)} node[pos=0.62, right, lbl] {{$\overrightarrow{{AP}}$}};",
             rf"\draw[curve, accent] {f(A, S)} -- {f(Nn, S)};",
             rf"\draw[curve, accent] {f(F, S)} -- {f(P, S)};",

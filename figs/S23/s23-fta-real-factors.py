@@ -160,6 +160,6 @@ def tikz() -> str:
             lab(c1.conjugate(), r"$\frac{\sqrt{2}}{2} - \frac{\sqrt{2}}{2}\,i$", "below right"),
             lab(c2, r"$-\frac{\sqrt{2}}{2} + \frac{\sqrt{2}}{2}\,i$", "above left"),
             lab(c2.conjugate(), r"$-\frac{\sqrt{2}}{2} - \frac{\sqrt{2}}{2}\,i$", "below left")]
-    out += [lab(complex(c1.real + 0.15, 0.3), r"$z^2 - \sqrt{2}\,z + 1$", "right", "accent"),
-            lab(complex(c2.real - 0.15, 0.3), r"$z^2 + \sqrt{2}\,z + 1$", "left", "accent")]
+    out += [lab(complex(c1.real + 0.15, 0.3), r"$z^2 - \sqrt{2}\,z + 1$", "right", "accent, fill=white, fill opacity=0.85, text opacity=1"),
+            lab(complex(c2.real - 0.15, 0.3), r"$z^2 + \sqrt{2}\,z + 1$", "left", "accent, fill=white, fill opacity=0.85, text opacity=1")]
     return "\n".join(out)

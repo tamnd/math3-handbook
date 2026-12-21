@@ -120,7 +120,7 @@ def tikz() -> str:
     un = tuple(0.3 * x / norm3(N) for x in N)
     uu = tuple(0.3 * x / norm3(u) for x in u)
     out.append(rf"\draw[constr] {f(add3(F, uu), S)} -- {f(add3(add3(F, uu), un), S)} -- {f(add3(F, un), S)};")
-    out.append(rf"\draw[curve, accent] {f(F, S)} -- {f(P, S)} node[midway, above left, lbl] {{$3$}};")
+    out.append(rf"\draw[curve, accent] {f(F, S)} -- {f(P, S)} node[pos=0.8, below right, lbl] {{$3$}};")
     out.append(rf"\fill[accent] {f(F, S)} circle (2pt) node[below left, lbl] {{$F$}};")
     out.append(rf"\fill[ink] {f(P, S)} circle (1.6pt) node[above, lbl] {{$P$}};")
     return "\n".join(out)
