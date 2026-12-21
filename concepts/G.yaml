@@ -6024,3 +6024,93 @@
     vi: [các số Nielsen]
   home: G5/12-lefschetz/05-lef-tori
   prerequisites: [lefschetz-fixed-point-theorem, homotopy]
+- id: ramification-index
+  term:
+    en: ramification index
+    vi: chỉ số rẽ nhánh
+  forms:
+    en: [ramification indices, multiplicity of a holomorphic map]
+    vi: [các chỉ số rẽ nhánh, bội của ánh xạ chỉnh hình]
+  home: G6/02-branched-coverings/02-brc-degree
+  prerequisites: [holomorphic-function]
+  mathlib: none
+- id: ramification-point
+  term:
+    en: ramification point
+    vi: điểm rẽ nhánh
+  forms:
+    en: [ramification points, branch point, branch points]
+    vi: [các điểm rẽ nhánh, điểm nhánh, các điểm nhánh]
+  home: G6/02-branched-coverings/02-brc-degree
+  prerequisites: [ramification-index]
+  mathlib: none
+- id: degree-holomorphic-map
+  term:
+    en: degree of a holomorphic map
+    vi: bậc của ánh xạ chỉnh hình
+  forms:
+    en: [degrees of holomorphic maps]
+    vi: [các bậc của ánh xạ chỉnh hình]
+  home: G6/02-branched-coverings/02-brc-degree
+  prerequisites: [ramification-index]
+  mathlib: none
+- id: branched-covering
+  term:
+    en: branched covering
+    vi: phủ rẽ nhánh
+  forms:
+    en: [branched coverings, branched cover, branched covers]
+    vi: [các phủ rẽ nhánh]
+  home: G6/02-branched-coverings/03-brc-coverings
+  prerequisites: [degree-holomorphic-map, ramification-point, covering-map]
+  mathlib: none
+- id: monodromy-representation
+  term:
+    en: monodromy representation
+    vi: biểu diễn đơn đạo
+  forms:
+    en: [monodromy representations, monodromy group, monodromy groups]
+    vi: [các biểu diễn đơn đạo, nhóm đơn đạo]
+  home: G6/02-branched-coverings/03-brc-coverings
+  prerequisites: [branched-covering, fundamental-group, permutation]
+  mathlib: IsCoveringMap.monodromy
+- id: riemann-hurwitz-formula
+  term:
+    en: Riemann-Hurwitz formula
+    vi: công thức Riemann-Hurwitz
+  forms:
+    en: []
+    vi: []
+  home: G6/02-branched-coverings/04-brc-riemann-hurwitz
+  prerequisites: [branched-covering, ramification-index, euler-characteristic]
+  mathlib: none
+- id: hyperelliptic-riemann-surface
+  term:
+    en: hyperelliptic Riemann surface
+    vi: mặt Riemann siêu elliptic
+  forms:
+    en: [hyperelliptic Riemann surfaces, hyperelliptic curve, hyperelliptic curves, hyperelliptic]
+    vi: [các mặt Riemann siêu elliptic, đường cong siêu elliptic]
+  home: G6/02-branched-coverings/04-brc-riemann-hurwitz
+  prerequisites: [degree-holomorphic-map]
+  mathlib: none
+- id: algebraic-function-surface
+  term:
+    en: Riemann surface of an algebraic function
+    vi: mặt Riemann của một hàm đại số
+  forms:
+    en: [Riemann surfaces of algebraic functions]
+    vi: [các mặt Riemann của hàm đại số]
+  home: G6/02-branched-coverings/05-brc-algebraic-functions
+  prerequisites: [analytic-continuation, function-element, branched-covering]
+  mathlib: none
+- id: hurwitz-automorphism-theorem
+  term:
+    en: Hurwitz's automorphism theorem
+    vi: định lý tự đẳng cấu Hurwitz
+  forms:
+    en: [Hurwitz bound]
+    vi: [cận Hurwitz]
+  home: G6/02-branched-coverings/07-brc-quotients
+  prerequisites: [riemann-hurwitz-formula, orbit-space, automorphism]
+  mathlib: none
