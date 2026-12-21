@@ -1,7 +1,7 @@
 ---
 title: "Các định lý của Sturm"
 source: content/N4-ordinary-differential-equations/08-sturm-liouville/03-strm-sturm.md
-source_hash: "f957ec7a"
+source_hash: "4187a5ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,6 +68,9 @@ Các hàm $\sqrt{x} \, J_0$ (nét liền) và $\sqrt{x} \, J_1$ (nét đứt) tr
 
 ::: definition def:strm-oscillatory (Phương trình dao động)
 Phương trình $(p y')' + Q y = 0$ trên $[t_0, \infty)$ là một **phương trình dao động** khi một nghiệm $y \ne 0$ của nó có vô số không điểm. Trong trường hợp ngược lại, nó là không dao động.
+:::
+
+::: lean def:strm-oscillatory
 :::
 
 Theo @thm:strm-separation, nếu một nghiệm có vô số không điểm thì mọi nghiệm cũng vậy, vì mỗi khoảng trống của nghiệm thứ nhất chứa một không điểm của nghiệm thứ hai. Các không điểm của một nghiệm dao động dần tới vô cùng, vì một khoảng bị chặn chỉ chứa hữu hạn không điểm. Nếu $Q \ge m > 0$ và $p = 1$, phương trình là dao động theo @ex:strm-spacing, với các khoảng cách nhiều nhất là $\pi / \sqrt{m}$. Trường hợp ranh giới là phương trình Euler.

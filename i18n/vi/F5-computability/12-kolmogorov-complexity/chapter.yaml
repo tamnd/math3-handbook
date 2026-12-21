@@ -1,0 +1,9 @@
+title: "Độ phức tạp Kolmogorov"
+budget: 20
+concepts: [kolmogorov-complexity, invariance-theorem, incompressible-string, prefix-free-machine, prefix-free-complexity, chaitin-omega]
+figures: [f5-kolm-opening, f5-kolm-invariance, f5-kolm-counting, f5-kolm-berry, f5-kolm-chaitin, f5-kolm-kraft, f5-kolm-omega, f5-kolm-crossing]
+sources: [russell1908, solomonoff1964, kolmogorov1965, chaitin1966, chaitin1974, chaitin1975, martinlof1966, levin1974, hennie1965, li2019, mathlib2026]
+source: content/F5-computability/12-kolmogorov-complexity/chapter.yaml
+source_hash: "079e7dd4"
+translator: agent
+reviewed_by: ""

@@ -8,6 +8,9 @@ Let $X$ be a set and $Y$ a topological space. The set $Y^X$ of all maps $X \to Y
 The **topology of pointwise convergence** on $Y^X$ is the product topology. Its subbasic open sets are the sets $\{ f : f(x) \in U \}$ with $x \in X$ and $U$ open in $Y$. When $X$ and $Y$ are spaces, the set $C(X, Y)$ of the continuous maps has the subspace topology.
 :::
 
+::: lean def:fsp-pointwise
+:::
+
 A basic neighbourhood of $f$ fixes finitely many points $x_1, \dots, x_k$ and open sets $U_i \ni f(x_i)$, and it holds the maps $g$ with $g(x_i) \in U_i$ for each $i$. The graph of $g$ must pass through $k$ windows, and it is free elsewhere (@fig:fsp-pointwise).
 
 ::: figure fig:fsp-pointwise {fig=g1-fsp-pointwise width=0.7}
@@ -18,6 +21,9 @@ The name comes from the next proposition, which is @lem:tych-projection for nets
 
 ::: proposition prop:fsp-pointwise-product (Convergence in the product)
 A net $(f_i)$ in $Y^X$ converges to $f$ in the topology of pointwise convergence exactly when $f_i(x) \to f(x)$ in $Y$ for each $x \in X$.
+:::
+
+::: lean prop:fsp-pointwise-product
 :::
 
 @exr:fsp-pointwise-product asks for the proof. Pointwise limits of continuous maps need not be continuous, so $C(X, Y)$ is not a closed subset of $Y^X$ in general. The maps $f_n(x) = x^n$ on $[0, 1]$ are the example of N3 (@ex:nsp-two-failures). They converge pointwise to the map that is $0$ on $[0, 1)$ and $1$ at $1$ (@fig:fsp-power).

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G1-topology/05-compact-spaces/exercises.md
-source_hash: "e49d1a3e"
+source_hash: "d2fe05ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ Cho $X \times Y$ là compact, và cho $Y$ khác rỗng. Chứng minh rằng $X$ 
 
 ::: exercise exr:tcpt-lean {level=2 lean=true}
 Trong Lean với Mathlib, hãy chứng minh rằng một tập con đóng của một không gian compact là compact, và một tập con compact của một không gian Hausdorff là đóng. Các phát biểu là `IsClosed s → IsCompact s` với `[CompactSpace X]`, và `IsCompact s → IsClosed s` với `[T2Space X]`.
+:::
+
+::: lean exr:tcpt-lean
 :::
 
 ::: exercise exr:tcpt-omega-one-closed {level=3}

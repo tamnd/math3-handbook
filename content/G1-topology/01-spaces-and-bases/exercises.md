@@ -99,3 +99,6 @@ Use the program of @alg:tsp-count and @alg:tsp-orbit.
 ::: exercise exr:tsp-lean {level=2 lean=true}
 In Mathlib, `IsOpen s` says that a set `s` is open, `nhds x` is the family of the neighbourhoods of `x`, and `closure s` is the closure. Prove in Lean that a set is open exactly when it is a neighbourhood of each of its points, and that $\overline{A \cup B} = \overline{A} \cup \overline{B}$.
 :::
+
+::: lean exr:tsp-lean
+:::

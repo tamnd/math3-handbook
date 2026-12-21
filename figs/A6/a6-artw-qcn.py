@@ -63,7 +63,10 @@ def qcn(c):
         col, w = COLS[PHI[d]], PHI[d] * s
         c.region([(x, 0), (x + w, 0), (x + w, s), (x, s)], color=col, k=0.8, edge=col)
         for k in range(1, PHI[d]):
-            c.path([(x + k * s, 0), (x + k * s, s)], color=col, width=0.3, dash="dotted")
+            # the middle line stops short of the field name, which sits on it
+            parts = [(0, 0.3 * s), (0.7 * s, s)] if 2 * k == PHI[d] else [(0, s)]
+            for y0, y1 in parts:
+                c.path([(x + k * s, y0), (x + k * s, y1)], color=col, width=0.3, dash="dotted")
         c.label((x + w / 2, s / 2), FIELD[d], pos="center", size="scriptsize")
         c.label((x + w / 2, s + 0.05), rf"d = {d}", pos="above", size="scriptsize", color=col)
         c.label((x + w / 2, -0.05), rf"\varphi(d) = {PHI[d]}", pos="below", size="scriptsize", color="muted")

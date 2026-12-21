@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.15pt" height="146.63pt" viewBox="0 0 372.15 146.63">
 <!-- figure p3-pexp-tail-formula from figs/P3/p3-pexp-tail-formula.py, function tail_formula; fig:pexp-tail-formula -->
-<metadata id="m3-figure">{"name": "p3-pexp-tail-formula", "source": "figs/P3/p3-pexp-tail-formula.py", "function": "tail_formula", "labels": ["fig:pexp-tail-formula"], "sha256": "d699608ecf9289874a905dc17cddf6f79a96c2da60618475bee975f5eb28847a"}</metadata>
+<metadata id="m3-figure">{"name": "p3-pexp-tail-formula", "source": "figs/P3/p3-pexp-tail-formula.py", "function": "tail_formula", "labels": ["fig:pexp-tail-formula"], "sha256": "d699608ecf9289874a905dc17cddf6f79a96c2da60618475bee975f5eb28847a", "alt": "Two panels. (a) The distribution function of a fair die, a staircase with steps of 1/6 at 1, 2, ..., 6; the region between the staircase and the level 1 is shaded, six strips of heights 1, 5/6, ..., 1/6 and area 3.5 in all. (b) The curve 1 - e^{-t} rising to 1; the region between it and the level 1 is shaded, of area 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

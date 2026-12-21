@@ -71,6 +71,9 @@ $$ \dot V(\mathbf{x}) = 2 \mathbf{y}^{\mathsf T} P A \mathbf{y} + 2 \mathbf{y}^{
 where $2 \mathbf{y}^{\mathsf T} P A \mathbf{y} = \mathbf{y}^{\mathsf T} (A^{\mathsf T} P + PA) \mathbf{y}$. Choose $\rho > 0$ with $\overline{B}_\rho \subseteq W$ and $\omega(\rho) < 1 / (4 \lVert P \rVert)$. Then $\dot V \le -\frac12 \lVert \mathbf{y} \rVert^2 < 0$ on $B_\rho$ minus $\mathbf{p}$, and @thm:lyap-asymptotic applies.
 :::
 
+::: lean cor:lyap-linearization
+:::
+
 The corollary gives more than the theorem of Chapter 9: it gives the decay rate (@exr:lyap-exponential), and with @prop:lyap-sublevel it gives a region in the basin.
 
 ::: example ex:lyap-pendulum-quadratic (The damped pendulum)

@@ -1,0 +1,13 @@
+key: fischer1974
+type: inproceedings
+authors: [Michael J. Fischer, Michael O. Rabin]
+title: Super-exponential complexity of Presburger arithmetic
+booktitle: "Complexity of Computation"
+editors: [Richard M. Karp]
+publisher: American Mathematical Society
+series: SIAM-AMS Proceedings
+volume: 7
+pages: 27-41
+year: 1974
+open: false
+note: Proves that every decision procedure for Presburger arithmetic, even a nondeterministic one, takes more than doubly exponential time on some sentences of each large length, and a singly exponential lower bound for the theory of the real numbers with addition.

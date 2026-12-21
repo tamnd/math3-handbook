@@ -1,7 +1,7 @@
 ---
 title: Dựng các ánh xạ liên tục
 source: content/G1-topology/02-maps-and-homeomorphisms/02-tmap-building.md
-source_hash: "79029c76"
+source_hash: "01e26d91"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Mỗi ánh xạ hằng $X \to Y$ và ánh xạ đồng nhất của $X$ đều l
 
 ::: proof
 Một ánh xạ hằng với giá trị $c$ có nghịch ảnh là $X$ hay $\varnothing$, tùy theo $c \in V$ hay không. Ánh xạ đồng nhất có $V$ là nghịch ảnh của $V$. Với $W$ mở trong $Z$, $(g \circ f)^{-1}(W) = f^{-1}(g^{-1}(W))$, và $g^{-1}(W)$ mở, nên nghịch ảnh của nó qua $f$ là mở.
+:::
+
+::: lean prop:tmap-composition
 :::
 
 Với một tập con $A$ của $X$, các tập $U \cap A$ với $U$ mở trong $X$ tạo thành một tôpô trên $A$. Chương 3 nghiên cứu tôpô này, tôpô con, còn ở đây ta dùng nó cho các phép thu hẹp. Các tập đóng của $A$ là các tập $F \cap A$ với $F$ đóng trong $X$, vì $A \setminus (U \cap A) = (X \setminus U) \cap A$.
@@ -44,6 +47,9 @@ Cho $\mathcal{S}$ là một tiền cơ sở của tôpô của $Y$. Một ánh x
 
 ::: proof
 Điều kiện là cần, vì mỗi $S \in \mathcal{S}$ đều mở. Ngược lại, theo @prop:tsp-subbasis-generates, mỗi tập mở của $Y$ là một hợp của các giao hữu hạn của các phần tử của $\mathcal{S}$. Nghịch ảnh giữ nguyên hợp và giao, nên nghịch ảnh của một tập mở là một hợp của các giao hữu hạn của các tập mở, và nó mở.
+:::
+
+::: lean prop:tmap-subbasis-test
 :::
 
 Các tia mở $(a, \infty)$ và $(-\infty, b)$ tạo thành một tiền cơ sở của $\mathbb{R}$. Vậy $f \colon X \to \mathbb{R}$ liên tục đúng khi các tập $\{ f > a \}$ và $\{ f < b \}$ mở với mọi $a$ và $b$. @exr:tmap-subbasis-order dùng phép kiểm tra này.

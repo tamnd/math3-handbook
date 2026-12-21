@@ -1,7 +1,7 @@
 ---
 title: Định lý mở rộng Tietze
 source: content/G1-topology/07-urysohn-tietze/03-ury-tietze.md
-source_hash: "7788d599"
+source_hash: "6b63e6f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ Còn phải chứng minh $F$ liên tục tại một điểm $x$. Cho $\varepsil
 $$ |F(y) - F(x)| \le |F(y) - S_N(y)| + |S_N(y) - S_N(x)| + |S_N(x) - F(x)| < \varepsilon . $$
 :::
 
+::: lean thm:ury-tietze
+:::
+
 @fig:ury-tietze-steps cho thấy ba tổng riêng đầu tiên cho một hàm trên hai khoảng. Mỗi bước dùng bổ đề Urysohn một lần, cho hai tập đóng nơi sai số lớn.
 
 ::: figure fig:ury-tietze-steps {fig=g1-ury-tietze-steps width=0.95}
@@ -53,6 +56,9 @@ Cho $A$ là một tập đóng của một không gian chuẩn tắc $X$ và cho
 Ta chứng minh khẳng định thứ hai trước. Theo @thm:ury-tietze, $f$ có một mở rộng liên tục $G \colon X \to [-1, 1]$. Tập $D = G^{-1}(\{ -1, 1 \})$ đóng và không giao $A$, vì $|G| = |f| < 1$ trên $A$. Nếu $D$ rỗng, lấy $F = G$. Nếu không, @thm:ury-urysohn cho một hàm liên tục $\varphi \colon X \to [0, 1]$ với $\varphi = 1$ trên $A$ và $\varphi = 0$ trên $D$. Đặt $F = \varphi G$. Khi đó $F = G = f$ trên $A$. Tại một điểm của $D$, $F = 0$; tại mọi điểm khác $|F| \le |G| < 1$.
 
 Với khẳng định thứ nhất, cho $h \colon \mathbb{R} \to (-1, 1)$ là phép đồng phôi $h(t) = t/(1 + |t|)$. Mở rộng $h \circ f$ thành $F' \colon X \to (-1, 1)$ theo khẳng định thứ hai, và đặt $F = h^{-1} \circ F'$.
+:::
+
+::: lean thm:ury-tietze-unbounded
 :::
 
 Một ánh xạ vào $\mathbb{R}^n$, hay vào một khối lập phương $[0, 1]^J$, được mở rộng từng tọa độ một, theo @thm:spq-product-universal. Không phải tập đích nào cũng được. Ánh xạ đồng nhất của đường tròn $S^1$, một tập đóng của mặt phẳng, không có mở rộng liên tục thành một ánh xạ từ đĩa đóng lên $S^1$. Chứng minh điều này dùng các công cụ của tôpô đại số.

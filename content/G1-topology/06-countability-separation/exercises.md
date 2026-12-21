@@ -57,6 +57,9 @@ Use the program of @alg:sax-classify.
 In Lean with Mathlib, prove that each finite set of a $T_1$ space is closed, and that a space with a closed embedding into a normal space is normal. The statements are `s.Finite → IsClosed s` under `[T1Space X]`, and `Topology.IsClosedEmbedding f → NormalSpace X` for `f : X → Y` under `[NormalSpace Y]`. Mathlib's `NormalSpace` does not contain the condition $T_1$.
 :::
 
+::: lean exr:sax-lean
+:::
+
 ::: exercise exr:sax-well-ordered-1c {level=3}
 Show that $[0, \omega_1)$ is first countable, and that $[0, \omega_1]$ is not first countable at the point $\omega_1$.
 :::

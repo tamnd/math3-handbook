@@ -30,7 +30,7 @@ def orbit(c):
     c.segment((-1.55, 0), (1.55, 0), color="light", width=0.4)
     c.segment((0, -1.55), (0, 1.55), color="light", width=0.4)
     c.circle((0, 0), 1, color="muted", width=0.5)
-    pos = {0: "right", 1: "above right", 2: "left", 3: "left", 4: "below left", 5: "below", 6: "below right"}
+    pos = {0: "right", 1: "above right", 2: "above", 3: "left", 4: "below left", 5: "below", 6: "below right"}
     names = {0: "1", 1: r"\zeta", 2: r"\zeta^2", 3: r"\zeta^3", 4: r"\zeta^4", 5: r"\zeta^5", 6: r"\zeta^6"}
     for k, z in enumerate(Z):
         col = "accent" if k in (1, 2, 4) else "ink"

@@ -1,7 +1,7 @@
 ---
 title: Các đường lập thành một grupoit
 source: content/F7-type-theory/11-identity-types/03-idty-groupoid.md
-source_hash: "2456126f"
+source_hash: "4fc05634"
 translator: agent
 reviewed_by: ""
 ---

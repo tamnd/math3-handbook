@@ -1,7 +1,7 @@
 ---
 title: "Dạng tự liên hợp"
 source: content/N4-ordinary-differential-equations/08-sturm-liouville/02-strm-self-adjoint.md
-source_hash: "4e0a410d"
+source_hash: "30142466"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một ma trận đối xứng thực có các trị riêng thực và các vect�
 Cho $w$ liên tục với $w > 0$ trên $[a, b]$. **Tích trong có trọng** của hai hàm liên tục $f$ và $g$ trên $[a, b]$ là
 $$ \langle f, g \rangle_w = \int_a^b f(t) \, \overline{g(t)} \, w(t) \, dt , $$ {#eq:strm-weighted}
 với chuẩn $\| f \|_w = \langle f, f \rangle_w^{1/2}$.
+:::
+
+::: lean def:strm-weighted
 :::
 
 Đây là một [[inner-product|tích trong]] theo nghĩa của A2: nó tuyến tính theo $f$, nó thỏa $\langle g, f \rangle_w = \overline{\langle f, g \rangle_w}$, và $\langle f, f \rangle_w = \int |f|^2 w \, dt > 0$ với một hàm liên tục $f \ne 0$, vì hàm dưới dấu tích phân liên tục, không âm và dương tại một điểm nào đó. Vì $w$ nằm giữa hai hằng số dương $m_w$ và $M_w$,
@@ -35,6 +38,9 @@ Quy tắc đạo hàm của tích cho $\big( p (y' z - y z') \big)' = (p y')' z 
 Tại đầu $a$, các vectơ $\big( y(a), p(a) y'(a) \big)$ và $\big( z(a), p(a) z'(a) \big)$ đều trực giao với vectơ khác không $(\cos\alpha, -\sin\alpha)$. Vậy chúng nằm trên cùng một đường thẳng qua $0$ trong mặt phẳng, và định thức $y(a) \, p(a) z'(a) - p(a) y'(a) \, z(a)$ bằng $0$. Điều tương tự đúng tại $b$.
 :::
 
+::: lean prop:strm-lagrange
+:::
+
 Đồng nhất thức @eq:strm-lagrange là **đồng nhất thức Lagrange** cho toán tử $L$. Hàm $p (y' z - y z')$ là $p$ nhân với định thức Wronski của $z$ và $y$. Chương 7 đã gặp cùng đồng nhất thức này ở @eq:bvp-lagrange, cho toán tử $(P y')' + Q y$ ở đó. Khẳng định cuối của mệnh đề nói rằng $L$ đối xứng với tích trong tích phân thông thường:
 $$ \int_a^b (L y) \, z \, dt = \int_a^b y \, (L z) \, dt $$
 với mọi $y$ và $z$ thuộc lớp $C^2$ thỏa các điều kiện. Với $z$ phức, ta áp dụng điều này cho $\bar z$, hàm này cũng thỏa các điều kiện vì các góc là thực.
@@ -51,6 +57,9 @@ $$ 0 = \int_a^b \big( \bar y \, L y - y \, L \bar y \big) \, dt = (\lambda - \ba
 Tích phân dương, nên $\lambda = \bar\lambda$.
 
 Bây giờ cho $L y = \lambda w y$ và $L z = \mu w z$ với $\lambda \ne \mu$ thực. Ta có thể lấy $y$ và $z$ thực, vì phần thực hoặc phần ảo của một hàm riêng là một hàm riêng thực. Khi đó @eq:strm-green cho $0 = \int (z L y - y L z) \, dt = (\lambda - \mu) \int y z w \, dt$, nên $\langle y, z \rangle_w = 0$.
+:::
+
+::: lean thm:strm-real-orthogonal
 :::
 
 Trọng tham gia vào tính trực giao. Với @ex:strm-euler, định lý nói rằng

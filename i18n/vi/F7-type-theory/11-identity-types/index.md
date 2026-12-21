@@ -1,12 +1,12 @@
 ---
 title: Kiểu đồng nhất và một cái nhìn về tính đơn trị
 source: content/F7-type-theory/11-identity-types/index.md
-source_hash: "211888c5"
+source_hash: "9c28fd4e"
 translator: agent
 reviewed_by: ""
 ---
 
-Chương 8 đã khai báo đẳng thức như một họ quy nạp với một hàm tạo, và Chương 9 đã kiểm tra nó trong một nhân kiểm tra. Chương này hỏi một chứng minh của $a = b$ là gì, và đưa ra hai câu trả lời. Trong Lean, một chứng minh của một phương trình là một mệnh đề không có nội dung: hai chứng minh bất kỳ đều bằng nhau. Trong lý thuyết kiểu của Martin-Löf, một chứng minh của một phương trình có thể mang thông tin, và hình ảnh đúng là một đường giữa hai điểm của một không gian. @fig:idty-opening cho thấy hình ảnh này.
+Chương 8 đã khai báo đẳng thức như một họ quy nạp với một hàm tạo, và Chương 9 đã kiểm tra nó trong một nhân kiểm tra. Chương này hỏi một chứng minh của $a = b$ là gì, và đưa ra hai câu trả lời. Trong Lean, một chứng minh của một phương trình không mang nội dung gì: một phương trình là một mệnh đề, và hai chứng minh bất kỳ của nó đều bằng nhau. Trong lý thuyết kiểu của Martin-Löf, một chứng minh của một phương trình có thể mang thông tin, và hình ảnh đúng là một đường giữa hai điểm của một không gian. @fig:idty-opening cho thấy hình ảnh này.
 
 ::: figure fig:idty-opening {fig=f7-idty-opening width=1.0}
 Hai điểm $a$ và $b$ của một không gian có một lỗ thủng, và hai đường $p$ và $q$ từ $a$ tới $b$. Mỗi đường là một chứng minh của $\mathrm{Id}_A(a, b)$. Bên trái, hai đường đi vòng qua cùng một phía của lỗ thủng, và một đồng luân, vẽ thành dải tô bóng, chuyển $p$ thành $q$: nó là một chứng minh của $\mathrm{Id}_{\mathrm{Id}_A(a, b)}(p, q)$. Bên phải, hai đường đi vòng qua hai phía khác nhau, và không có đồng luân nào nối chúng.

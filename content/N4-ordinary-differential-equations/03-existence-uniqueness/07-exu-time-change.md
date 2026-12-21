@@ -35,6 +35,9 @@ A function $H \colon W \to \mathbb{R}$ of class $C^1$ is a **first integral** of
 $$ \nabla H(\mathbf{x}) \cdot \mathbf{f}(\mathbf{x}) = 0 \qquad \text{for all } \mathbf{x} \in W . $$ {#eq:exu-first-integral}
 :::
 
+::: lean def:exu-first-integral
+:::
+
 For a solution $\mathbf{x}$, the chain rule gives $\frac{d}{dt} H(\mathbf{x}(t)) = \nabla H(\mathbf{x}(t)) \cdot \mathbf{x}'(t) = 0$. So $H$ is constant along each solution, and each orbit lies in a level set of $H$. A constant function is a first integral, and it says nothing. The useful first integrals are those whose level sets are curves in the plane, or hypersurfaces in $\mathbb{R}^n$. Chapter 1 met this idea in @sec:foe-exact: an exact equation has a potential whose level sets are the solutions. In mechanics the first integral is often the energy.
 
 The definition does not change under a time change: if $H$ is a first integral of $\mathbf{f}$, it is one of $g\mathbf{f}$ for each function $g$. So we may look for a first integral after a time change that simplifies the field.

@@ -20,6 +20,9 @@ Now $\overline{U_r} \subseteq U_s$ holds for each two neighbours $r < s$ in $D_n
 The sets $(U_r)_{r \in D}$ satisfy the conditions of @lem:ury-family, so the function $f$ of the lemma is continuous. On $A \subseteq U_0$ we have $f \le 0$, so $f = 0$. A point of $B$ is not in $U_1$, so $f \ge 1$ there, and $f = 1$.
 :::
 
+::: lean thm:ury-urysohn
+:::
+
 The proof makes a choice at each step, countably many choices in all. @fig:ury-dyadic shows the sets after the first step and after the third, for two discs of the plane.
 
 ::: figure fig:ury-dyadic {fig=g1-ury-dyadic width=0.95}
@@ -36,6 +39,9 @@ The lemma has a converse, so the existence of Urysohn functions is another form 
 
 ::: proposition prop:ury-converse (Functions give normality)
 Let $X$ be a $T_1$ space in which any two disjoint closed sets $A$ and $B$ have a continuous $f \colon X \to [0, 1]$ with $f = 0$ on $A$ and $f = 1$ on $B$. Then $X$ is normal.
+:::
+
+::: lean prop:ury-converse
 :::
 
 The proof is short, and @exr:ury-converse-proof asks for it.

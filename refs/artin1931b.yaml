@@ -1,0 +1,11 @@
+key: artin1931b
+type: article
+authors: [Emil Artin]
+title: Zur Theorie der L-Reihen mit allgemeinen Gruppencharakteren
+journal: Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg
+volume: 8
+number: 1
+year: 1931
+pages: 292-306
+doi: 10.1007/BF02941010
+note: In German. Proves that every character of a finite group is a rational combination of characters induced from cyclic subgroups, and uses it to study the L-series of Galois extensions.

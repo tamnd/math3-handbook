@@ -18,6 +18,9 @@ Each ball of $D$ contains a basic open set about its centre. Let $r > 0$, and ch
 Each basic open set contains a ball of $D$ about each of its points. Let $x \in \prod_n U_n$, with $U_n$ open and $U_n = X_n$ for $n$ outside a finite set $F$. For $n \in F$ choose $0 < \varepsilon_n < 1$ with $B_{d_n}(x_n, \varepsilon_n) \subseteq U_n$, and let $r$ be the least of the numbers $2^{-n} \varepsilon_n$ with $n \in F$. If $D(x, y) < r$, then for $n \in F$ we have $2^{-n} \min(d_n(x_n, y_n), 1) < 2^{-n} \varepsilon_n$. As $\varepsilon_n < 1$, this gives $d_n(x_n, y_n) < \varepsilon_n$, so $y_n \in U_n$. So $B_D(x, r) \subseteq \prod_n U_n$.
 :::
 
+::: lean thm:metz-countable-product
+:::
+
 @fig:metz-weights shows the weights. Points that agree in many first coordinates are close for $D$, whatever their later coordinates are. This is the product topology seen through a metric: a basic open set restricts finitely many coordinates.
 
 ::: figure fig:metz-weights {fig=g1-metz-weights width=0.85}

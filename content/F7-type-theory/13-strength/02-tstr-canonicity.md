@@ -97,7 +97,7 @@ func Canonical(k *cic.Kernel, t cic.Term) Result {
 }
 ```
 
-By @thm:tstr-canonicity, in an environment with no axioms the loop ends at step 3. Each round removes one $\mathrm{Nat.succ}$, and @thm:cic-sn bounds the steps of each round. The environment of Chapter 9 with `double`, extended by an inductive `Nonempty` in `Prop` and the axiom `choice : Π(α : Type). Nonempty α → α`, gives three runs. The command `tstr -canon 'double 2'` prints
+By @thm:tstr-canonicity, in an environment with no axioms the loop ends at step 3. Each round removes one $\mathrm{Nat.succ}$, and @thm:cic-sn bounds the steps of each round. The environment of Chapter 9 with `double`, extended by an inductive `Nonempty` in `Prop` and the axiom `choice : Π(α : Type). Nonempty α → α`, gives two runs. The command `tstr -canon 'double 2'` prints
 
 ```text
 1  δ double, β, δ Nat.add, β, β, ι Nat.rec, β, β  ⇒  Nat.succ ·

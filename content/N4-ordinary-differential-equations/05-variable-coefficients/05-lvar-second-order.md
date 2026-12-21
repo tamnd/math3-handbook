@@ -53,6 +53,9 @@ $$ u'' + (a - 1) u' + b u = 0 . $$
 Its characteristic polynomial $\lambda^2 + (a - 1)\lambda + b$ is the polynomial of @eq:lvar-indicial. By @thm:lsys-order-n-basis a fundamental system is $e^{r_1 s}, e^{r_2 s}$, or $e^{rs}, s e^{rs}$, or $e^{\alpha s}\cos \beta s, e^{\alpha s} \sin \beta s$ in the three cases. With $s = \ln t$ these are the functions of the list. The map $u \mapsto y = u \circ \ln$ is a linear bijection between the solution spaces, so independent functions stay independent.
 :::
 
+::: lean prop:lvar-euler-cauchy
+:::
+
 On $(-\infty, 0)$ the same holds with $|t|$ in place of $t$. At $t = 0$ the leading coefficient $t^2$ vanishes, and the solutions show what can happen at such a point. They can be smooth there, as $t$ and $t^2$ for $t^2 y'' - 2ty' + 2y = 0$. They can tend to infinity, as $t^{-1}$. Or they can oscillate infinitely often, as in the third case. Chapter 6 shows that near a regular singular point every equation looks like an Euler-Cauchy equation.
 
 ::: example ex:lvar-euler-double (A double root)

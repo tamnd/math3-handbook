@@ -18,6 +18,9 @@ $$ B_K(f, \varepsilon) = \Bigl\{ g \in Y^X : \sup_{x \in K} d(f(x), g(x)) < \var
 The **topology of compact convergence** on $Y^X$ has the sets $B_K(f, \varepsilon)$ as a basis.
 :::
 
+::: lean def:fsp-compact-convergence
+:::
+
 These sets form a basis. If $g \in B_K(f, \varepsilon)$, let $\delta = \varepsilon - \sup_K d(f, g) > 0$. Then $B_K(g, \delta) \subseteq B_K(f, \varepsilon)$ by the triangle inequality. So for $g$ in $B_{K_1}(f_1, \varepsilon_1) \cap B_{K_2}(f_2, \varepsilon_2)$, with the numbers $\delta_1$ and $\delta_2$ found in this way, the set $B_{K_1 \cup K_2}(g, \min(\delta_1, \delta_2))$ lies in the intersection. A net $f_i$ converges to $f$ in this topology exactly when it converges uniformly on each compact set. So $f_n(x) = x/n$ converges to $0$ (@fig:fsp-compact).
 
 ::: figure fig:fsp-compact {fig=g1-fsp-compact width=0.7}

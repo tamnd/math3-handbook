@@ -13,6 +13,9 @@ Most properties of this chapter pass to subspaces and to products, with care abo
 We prove a few parts; the others are similar, and @exr:sax-subspace-regular and @exr:sax-closed-subspace-normal treat two of them. For a product $X = \prod_i X_i$ of regular spaces, let $x \in U$ with $U$ open. Then $U$ contains a basic set $\prod_i U_i$ about $x$ with $U_i = X_i$ for all $i$ outside a finite set $J$. For $i \in J$ choose an open $V_i$ with $x_i \in V_i \subseteq \overline{V_i} \subseteq U_i$, and put $V_i = X_i$ for $i \notin J$. By @prop:spq-product-closure the closure of $\prod_i V_i$ is $\prod_i \overline{V_i}$, which lies in $U$. So $X$ is regular by @prop:sax-regular-nbhd. For a countable product of second countable spaces with countable bases $\mathcal{B}_i$, the products $\prod_i B_i$ with $B_i \in \mathcal{B}_i$ for finitely many $i$ and $B_i = X_i$ for all other $i$ form a countable basis.
 :::
 
+::: lean prop:sax-products
+:::
+
 Separability does not pass to subspaces, and normality and the Lindelöf property do not pass to products. One counting argument shows all three. It compares the subsets of a closed discrete set with the subsets of a countable dense set.
 
 ::: theorem thm:sax-jones (Jones's lemma)

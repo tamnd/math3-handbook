@@ -1,0 +1,13 @@
+key: powell1969
+type: incollection
+authors: [M. J. D. Powell]
+title: A method for nonlinear constraints in minimization problems
+booktitle: Optimization
+editors: [R. Fletcher]
+publisher: Academic Press
+address: London
+year: 1969
+pages: 283-298
+url: https://cir.nii.ac.jp/crid/1574231876073595264
+open: false
+note: Proposes, independently of Hestenes, to shift the quadratic penalty and to update the shifts, which is the method of multipliers.

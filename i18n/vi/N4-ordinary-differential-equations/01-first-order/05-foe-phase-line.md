@@ -1,7 +1,7 @@
 ---
 title: Phương trình ôtônôm và đường pha
 source: content/N4-ordinary-differential-equations/01-first-order/05-foe-phase-line.md
-source_hash: "c6bb71bc"
+source_hash: "e2266565"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ Phương trình logistic $y' = ry(1 - y/K)$ có vế phải không phụ thuộc
 Một phương trình $y' = f(y)$, trong đó vế phải phụ thuộc vào $y$ và không phụ thuộc vào $t$, là một **phương trình ôtônôm**. Ta lấy $f$ thuộc lớp $C^1$ trên một khoảng mở $I$, để $f$ Lipschitz địa phương và @thm:picard-lindelof cho một nghiệm duy nhất đi qua mỗi điểm của $\mathbb{R} \times I$.
 :::
 
+::: lean def:foe-autonomous
+:::
+
 Nếu $y$ là một nghiệm của một phương trình ôtônôm thì mỗi phép dịch $t \mapsto y(t - s)$ cũng vậy, vì $\frac{d}{dt} y(t - s) = f(y(t - s))$. Vậy các nghiệm với $y(t_0) = y_0$ là các phép dịch của nghiệm với $y(0) = y_0$, và chỉ cần nghiên cứu thời điểm ban đầu $0$.
 
 ::: definition def:foe-equilibrium (Điểm cân bằng)
 Một điểm $c \in I$ với $f(c) = 0$ là một **điểm cân bằng** của $y' = f(y)$. Khi đó hàm hằng $y = c$ là một nghiệm, một nghiệm cân bằng.
+:::
+
+::: lean def:foe-equilibrium
 :::
 
 ## Hành vi của một nghiệm

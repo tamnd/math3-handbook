@@ -1,0 +1,11 @@
+key: mclachlan2000
+type: book
+authors: [Geoffrey McLachlan, David Peel]
+title: Finite Mixture Models
+series: Wiley Series in Probability and Statistics
+publisher: Wiley
+year: 2000
+isbn: 978-0-471-00626-8
+doi: 10.1002/0471721182
+open: false
+note: A standard reference on finite mixture models, with identifiability, fitting by the EM algorithm, the unbounded likelihood of normal mixtures with unequal covariances, and the choice of the number of components.

@@ -53,6 +53,9 @@ $$ w(t) \le C + \frac{\varepsilon}{L} + L \int_a^t u(s) \, ds + \varepsilon (t -
 @thm:dep-gronwall with the constant $\alpha = C + \varepsilon/L$ and $\beta = L$ gives $w(t) \le (C + \varepsilon/L) e^{L(t - a)}$. Subtract $\varepsilon / L$.
 :::
 
+::: lean cor:dep-gronwall-affine
+:::
+
 For a small $L$ the bound @eq:dep-gronwall-affine is close to $C + \varepsilon (t - a)$, the bound that the hypothesis gives when $L = 0$. Indeed $(e^{Lx} - 1)/L \to x$ as $L \to 0$.
 
 ## The differential form
@@ -65,6 +68,9 @@ Let $u$ be differentiable on $[a, b]$ with $u'(t) \le \beta(t) u(t)$, where $\be
 
 ::: proof
 With $B(t) = \int_a^t \beta$, the derivative of $e^{-B} u$ is $e^{-B}(u' - \beta u) \le 0$. So $e^{-B(t)} u(t) \le u(a)$.
+:::
+
+::: lean prop:dep-gronwall-differential
 :::
 
 The integral form needs $\beta \ge 0$. With $\beta = -1$ and $\alpha = 1$ on $[0, 1]$, the constant $u = \tfrac12$ satisfies $u(t) \le 1 - \int_0^t u = 1 - t/2$. The conclusion of the theorem would be $\tfrac12 \le e^{-t}$, which is false at $t = 1$. The differential form does not apply to this $u$, since $u' = 0$ is not at most $-u$.

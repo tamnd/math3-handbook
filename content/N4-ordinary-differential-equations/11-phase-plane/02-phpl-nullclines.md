@@ -8,6 +8,9 @@ The equilibria and their types describe the portrait near a few points. The null
 The **nullcline** of $x'$ for the system @eq:phpl-system is the set $\{ f = 0 \}$, and the nullcline of $y'$ is the set $\{ g = 0 \}$.
 :::
 
+::: lean def:phpl-nullcline
+:::
+
 The equilibria are the points where the two nullclines meet. On the nullcline of $x'$ the field $(0, g)$ is vertical, and on the nullcline of $y'$ it is horizontal. Chapter 1 used the same idea for one equation, where the isocline of slope $0$ is the curve on which solutions are flat.
 
 Let $U$ be the set of the points of $W$ that lie on neither nullcline. It is open, and on each connected component $R$ of $U$ the functions $f$ and $g$ have no zero. By the intermediate value theorem along paths in $R$, each of them keeps one sign on $R$. So in $R$ the field points into one open quadrant: to the upper right where $f > 0$ and $g > 0$, to the upper left where $f < 0$ and $g > 0$, and so on. Along each orbit in $R$ both coordinates are monotone.

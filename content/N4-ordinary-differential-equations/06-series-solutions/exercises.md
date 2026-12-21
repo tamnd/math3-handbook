@@ -77,6 +77,9 @@ Let $A$ be a constant $n \times n$ matrix.
 Prove in Lean that $P_2(t) = \frac12 (3t^2 - 1)$ solves Legendre's equation $(1 - t^2) y'' - 2t y' + 6 y = 0$ for all real $t$, with the derivatives written as `deriv`.
 :::
 
+::: lean exr:frob-lean
+:::
+
 ::: exercise exr:frob-legendre-norm {level=3}
 Let $u = (t^2 - 1)^n$ with $n \ge 1$.
 

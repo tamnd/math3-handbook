@@ -1,0 +1,12 @@
+key: hestenes1969
+type: article
+authors: [Magnus R. Hestenes]
+title: Multiplier and gradient methods
+journal: Journal of Optimization Theory and Applications
+volume: 4
+number: 5
+year: 1969
+pages: 303-320
+doi: 10.1007/BF00927673
+open: false
+note: Proposes the method of multipliers, the minimization of the augmented Lagrangian followed by the update of the multipliers by the penalty times the constraint.

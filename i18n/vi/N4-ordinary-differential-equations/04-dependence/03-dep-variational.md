@@ -1,7 +1,7 @@
 ---
 title: Phương trình biến phân
 source: content/N4-ordinary-differential-equations/04-dependence/03-dep-variational.md
-source_hash: "e67801b8"
+source_hash: "0e85f1fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ theo $\boldsymbol{\xi}$. Theo quy tắc dây chuyền (@thm:chain-rule-rn) vế 
 Cho $D_{\mathbf{x}} \mathbf{f}$ liên tục trên $U$, và cho $\mathbf{x}$ là một nghiệm của $\mathbf{x}' = \mathbf{f}(t, \mathbf{x})$ trên một khoảng mở $J$ với $t_0 \in J$. Hệ tuyến tính
 $$ X' = A(t) X , \qquad A(t) = D_{\mathbf{x}} \mathbf{f}\big(t, \mathbf{x}(t)\big) , \qquad X(t_0) = I , $$ {#eq:dep-variational}
 với một ma trận $n \times n$ $X(t)$, là **phương trình biến phân** dọc theo $\mathbf{x}$.
+:::
+
+::: lean def:dep-variational
 :::
 
 Ma trận $A(t)$ liên tục trên $J$, vì $D_{\mathbf{x}} \mathbf{f}$ và $\mathbf{x}$ liên tục. Hệ @eq:dep-variational là một hệ tuyến tính cho $n^2$ phần tử của $X$, và nó thỏa điều kiện tăng trưởng @eq:exu-linear-growth với $a = 0$ và $b = \lVert A(t) \rVert$. Vậy theo @prop:exu-linear-growth nó có đúng một nghiệm trên toàn $J$. Cột thứ $j$ của nó $\mathbf{v}(t) = X(t) \mathbf{e}_j$ là nghiệm của hệ $\mathbf{v}' = A(t) \mathbf{v}$ với $\mathbf{v}(t_0) = \mathbf{e}_j$, và $X(t) \mathbf{h}$ là nghiệm của hệ này với giá trị ban đầu $\mathbf{h}$.

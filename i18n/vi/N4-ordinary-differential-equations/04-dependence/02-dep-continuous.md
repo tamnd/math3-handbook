@@ -1,7 +1,7 @@
 ---
 title: Sự phụ thuộc liên tục
 source: content/N4-ordinary-differential-equations/04-dependence/02-dep-continuous.md
-source_hash: "8afb37d7"
+source_hash: "5aefd911"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $$ u(s) \le u(t_0) + \int_{t_0}^{s} \big( L u(r) + \varepsilon \big) \, dr \qqua
 @cor:dep-gronwall-affine trên $[t_0, t]$ cho @eq:dep-continuous tại $s = t$.
 
 Với $t < t_0$ ta đảo ngược thời gian. Các ánh xạ $\tilde{\mathbf{x}}(s) = \mathbf{x}(-s)$ và $\tilde{\mathbf{y}}(s) = \mathbf{y}(-s)$ là nghiệm của $\tilde{\mathbf{x}}' = -\mathbf{f}(-s, \tilde{\mathbf{x}})$ và $\tilde{\mathbf{y}}' = -\mathbf{g}(-s, \tilde{\mathbf{y}})$ trên $-J$. Các vế phải mới thỏa cùng hai bất đẳng thức với cùng $L$ và $\varepsilon$ trên tập đối xứng. Phần đầu, tại thời điểm $-t > -t_0$, cho cận với $e^{L(t_0 - t)}$.
+:::
+
+::: lean thm:dep-continuous
 :::
 
 Hai trường hợp riêng đáng được đặt tên. Với $\mathbf{g} = \mathbf{f}$ ta có thể lấy $\varepsilon = 0$, và hai nghiệm của một phương trình thỏa

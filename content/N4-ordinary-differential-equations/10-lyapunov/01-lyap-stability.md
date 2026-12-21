@@ -12,10 +12,16 @@ $$ \lVert \varphi_t(\boldsymbol{\xi}) - \mathbf{p} \rVert < \varepsilon \qquad \
 An equilibrium that is not stable is an **unstable equilibrium**.
 :::
 
+::: lean def:lyap-stable
+:::
+
 Some books say "stable in the sense of Lyapunov". The definition asks for each $\varepsilon$, small or large. It is enough to check it for small $\varepsilon$, since a $\delta$ that works for $\varepsilon$ also works for every larger one. Unstable means the negation: there is an $\varepsilon > 0$ such that every ball $B_\delta$ contains a point whose solution leaves $B_\varepsilon$ at some time $t \ge 0$, or ceases to exist. One solution that leaves is enough, even if all others stay.
 
 ::: definition def:lyap-asymptotic (Asymptotically stable equilibrium)
 The point $\mathbf{p}$ is an **asymptotically stable equilibrium** if it is stable and there is an $\eta > 0$ such that $\varphi_t(\boldsymbol{\xi}) \to \mathbf{p}$ as $t \to \infty$ for every $\boldsymbol{\xi} \in B_\eta$.
+:::
+
+::: lean def:lyap-asymptotic
 :::
 
 The second condition by itself says that $\mathbf{p}$ attracts the points near it. For a linear system $\mathbf{x}' = A\mathbf{x}$, A1 called the system stable when every solution tends to $\mathbf{0}$ (@def:stable). In the language of this chapter this says that $\mathbf{0}$ is an asymptotically stable equilibrium. By @cor:jor-stability it happens exactly when every eigenvalue of $A$ has a negative real part.

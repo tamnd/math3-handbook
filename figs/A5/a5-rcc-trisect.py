@@ -31,7 +31,9 @@ def trisect(a, b):
     p20 = (math.cos(math.pi / 9), math.sin(math.pi / 9))
     a.segment((0, 0), p60, color="ink", width=0.7)
     a.segment((0, 0), p20, color="accent", width=1.0)
-    a.angle((0, 0), (1, 0), p60, r=12, label=r"60^\circ")
+    a.angle((0, 0), (1, 0), p60, r=12)
+    # the label of the 60 degree angle sits at 40 degrees, between the two rays, clear of the 20 degree ray
+    a.label((0.34 * math.cos(math.radians(40)), 0.34 * math.sin(math.radians(40))), r"60^\circ", pos="center")
     a.angle((0, 0), (1, 0), p20, r=26, color="accent", label=r"20^\circ")
     a.point((1, 0), "1", pos="below", r=1.8)
     a.point(p60, r"e^{i\pi/3}", pos="above right", r=2.0)

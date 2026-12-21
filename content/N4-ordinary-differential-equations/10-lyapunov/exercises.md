@@ -97,6 +97,9 @@ The reversed van der Pol system is $x_1' = -x_2$, $x_2' = x_1 + (x_1^2 - 1) x_2$
 Let $x, y \colon \mathbb{R} \to \mathbb{R}$ solve $x' = -x$, $y' = -y$, given as `HasDerivAt x (-x t) t` and `HasDerivAt y (-y t) t` for all `t`. Prove in Lean that $V(t) = x(t)^2 + y(t)^2$ has the derivative $-2 V(t)$, and that $V$ is antitone.
 :::
 
+::: lean exr:lyap-lean
+:::
+
 ::: exercise exr:lyap-basin-exact {level=3}
 Consider the system @eq:lyap-basin-system, $x_1' = -x_1 + x_1^2 x_2$, $x_2' = -x_2$, from @ex:lyap-basin.
 

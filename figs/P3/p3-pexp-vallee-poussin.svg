@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.48pt" height="153.85pt" viewBox="0 0 376.48 153.85">
 <!-- figure p3-pexp-vallee-poussin from figs/P3/p3-pexp-vallee-poussin.py, function vallee_poussin; fig:pexp-vallee-poussin -->
-<metadata id="m3-figure">{"name": "p3-pexp-vallee-poussin", "source": "figs/P3/p3-pexp-vallee-poussin.py", "function": "vallee_poussin", "labels": ["fig:pexp-vallee-poussin"], "sha256": "d7139d750fc33ffdb50a3750b7713175e51452c702285425852debffd8f8b7ef"}</metadata>
+<metadata id="m3-figure">{"name": "p3-pexp-vallee-poussin", "source": "figs/P3/p3-pexp-vallee-poussin.py", "function": "vallee_poussin", "labels": ["fig:pexp-vallee-poussin"], "sha256": "d7139d750fc33ffdb50a3750b7713175e51452c702285425852debffd8f8b7ef", "alt": "Two panels. (a) On [0, 4], the line y = x and two convex curves above it for large x, x log(1 + x) and x squared, which bend up away from the line. (b) Against n from 1 to 40, a curve log(1 + n) that keeps rising, for the spikes n 1{U &lt; 1/n}, and a flat line at 1 for the spikes sqrt(n) 1{U &lt; 1/n}."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

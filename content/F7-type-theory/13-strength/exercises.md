@@ -15,7 +15,7 @@ For each pair, say which theory is stronger, or that they are equiconsistent. Na
 :::
 
 ::: exercise exr:tstr-count-functionals {level=2}
-Over $X = \{0, 1\}$, count the members of $(o \to o) \to o$ and of $(o \to o) \to o \to o$. How many of the 256 members of the second set are values of closed terms of type $N$ of Chapter 2? Check the counts with `tstr -card`.
+Over $X = \{0, 1\}$, count the members of $[\![(o \to o) \to o]\!]$ and of $[\![(o \to o) \to o \to o]\!]$. How many of the 256 members of the second set are values of closed terms of type $N$ of Chapter 2? Check the counts with `tstr -card`.
 :::
 
 ::: exercise exr:tstr-canonicity-bool {level=2}
@@ -63,7 +63,7 @@ Let `r : Bool → Bool → Prop` be the relation that holds of all pairs, and `h
 :::
 
 ::: exercise exr:tstr-infinite-faithful {level=3}
-Show that in the model over an infinite set $X$, different numerals $\overline{m} \ne \overline{n}$ have different values. Conclude that two closed terms of type $N$ have the same value over every finite $X$ if and only if they are βη-equal.
+Show that in the model over an infinite set $X$, different numerals $\overline{m} \ne \overline{n}$ have different values. Then show with @prop:tstr-finite-model that two closed terms of type $N$ have the same value over every finite $X$ if and only if they are βη-equal.
 :::
 
 ::: exercise exr:tstr-werner1997 {level=4 source=werner1997}

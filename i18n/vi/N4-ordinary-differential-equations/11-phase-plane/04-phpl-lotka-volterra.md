@@ -1,7 +1,7 @@
 ---
 title: "Vật săn mồi và con mồi"
 source: content/N4-ordinary-differential-equations/11-phase-plane/04-phpl-lotka-volterra.md
-source_hash: "41044a7c"
+source_hash: "50eb4f27"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong những năm 1920, Lotka và Volterra, vì những lý do khác nhau, đã
 Cho $a, b, c, d > 0$. **Hệ Lotka-Volterra** là
 $$ x' = x (a - b y) , \qquad y' = y (-c + d x) $$ {#eq:phpl-lotka-volterra}
 trên góc phần tư đóng $x, y \ge 0$. Ở đây $x$ là kích thước của quần thể con mồi và $y$ là kích thước của quần thể vật săn mồi.
+:::
+
+::: lean def:phpl-lotka-volterra
 :::
 
 Con mồi tăng với tốc độ $a$ khi không có vật săn mồi, và mỗi lần một con mồi gặp một vật săn mồi, với tốc độ tỉ lệ với $xy$, làm mất con mồi và nuôi vật săn mồi. Khi không có con mồi, vật săn mồi chết dần với tốc độ $c$. Như với các loài cạnh tranh của @sec:phpl-nullclines, các trục là bất biến, nên góc phần tư mở $Q$ bất biến. Trên các trục, các nghiệm là tường minh: $x = x_0 e^{at}$ với $y = 0$, và $y = y_0 e^{-ct}$ với $x = 0$. Vậy gốc tọa độ là một điểm yên ngựa với các trục là các đường phân lưu của nó. Điểm cân bằng duy nhất trong $Q$ là $\mathbf{p} = (c/d, \, a/b)$.
@@ -34,6 +37,9 @@ Cho $\mathbf{x}$ là một nghiệm đi qua một điểm $\mathbf{q} \ne \mathb
 Vậy nghiệm trở lại nửa đường thẳng $\{ y = a/b , \, x > c/d \}$ sau khi rời khỏi nó. Trên nửa đường thẳng này $H(x, a/b) = \varphi(x) + \psi(a/b)$, và $\varphi$ tăng ngặt với $x > c/d$, nên mức $h$ gặp nửa đường thẳng tại một điểm. Do đó nghiệm trở lại cùng một điểm, và nó tuần hoàn theo @exr:exu-periodic. Trong mỗi miền, tập mức là một cung đi từ một nửa đường thẳng tới nửa đường thẳng kế tiếp, vì ở đó dọc theo cung $y$ là một hàm đơn điệu của $x$, và nghiệm chạy dọc theo toàn bộ cung. Vậy quỹ đạo là toàn bộ đường mức.
 
 Với các giá trị trung bình, chia phương trình thứ nhất cho $x$: $(\log x)' = a - b y$. Lấy tích phân trên một chu kỳ cho $0 = \log x(T) - \log x(0) = aT - b \int_0^T y \, dt$. Tương tự, $(\log y)' = -c + d x$ cho giá trị trung bình của $x$.
+:::
+
+::: lean thm:phpl-lotka-volterra
 :::
 
 Các giá trị trung bình không phụ thuộc vào quỹ đạo. Một chu trình lớn và một chu trình nhỏ có cùng các quần thể trung bình, và đó là các tọa độ của điểm cân bằng.

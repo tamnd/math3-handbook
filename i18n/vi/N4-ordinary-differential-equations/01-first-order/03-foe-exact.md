@@ -1,7 +1,7 @@
 ---
 title: Phương trình vi phân toàn phần
 source: content/N4-ordinary-differential-equations/01-first-order/03-foe-exact.md
-source_hash: "ee591f48"
+source_hash: "a2c55014"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ F_t = M \qquad\text{và}\qquad F_y = N \qquad \text{trên } U . $$
 Một hàm $F$ như vậy là một hàm thế của phương trình.
 :::
 
+::: lean def:foe-exact
+:::
+
 Theo ngôn ngữ của N2, phương trình là toàn phần nếu trường $(M, N)$ là một [[conservative-field|trường bảo toàn]], và khi đó $F$ là một [[potential-function|hàm thế]] của nó (@def:conservative-field). Các nghiệm nằm trên các đường mức của hàm thế.
 
 ::: proposition prop:foe-exact-levels (Nghiệm của một phương trình vi phân toàn phần)
@@ -31,6 +34,9 @@ Cho $M + N y' = 0$ là toàn phần trên $U$ với hàm thế $F$.
 
 ::: proof
 Phần 1 suy ra từ @eq:foe-chain: đạo hàm của $t \mapsto F(t, y(t))$ là $M + N y'$, và một hàm trên một khoảng là hằng khi và chỉ khi đạo hàm của nó bằng không. Với phần 2, áp dụng định lý hàm ẩn (@thm:implicit-function-two-variables) cho $G = F - F(t_0, y_0)$, với $G_y(t_0, y_0) = N(t_0, y_0) \ne 0$. Định lý cho các khoảng $I \ni t_0$ và $K \ni y_0$ cùng một hàm $\varphi \colon I \to K$ thuộc lớp $C^1$ sao cho tập mức trong $I \times K$ là đồ thị của $\varphi$. Theo phần 1, $\varphi$ là một nghiệm. Nếu $y$ là một nghiệm thứ hai với $y(t_0) = y_0$ thì $y(t) \in K$ với $t$ gần $t_0$, và $F(t, y(t)) = F(t_0, y_0)$ theo phần 1. Vậy $y(t) = \varphi(t)$ gần $t_0$.
+:::
+
+::: lean prop:foe-exact-levels
 :::
 
 Chứng minh tính duy nhất không dùng điều kiện Lipschitz. Nó dùng hàm thế, một đại lượng bảo toàn. Chương 3 gọi một hàm như vậy là một tích phân đầu, và tìm các quỹ đạo của con lắc theo cách này.

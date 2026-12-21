@@ -1,7 +1,7 @@
 ---
 title: Tập đóng, bao đóng và phần trong
 source: content/G1-topology/01-spaces-and-bases/02-tsp-closed.md
-source_hash: "6879164f"
+source_hash: "2733d8ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,18 +12,30 @@ Trong mục này, $X$ là một không gian tôpô.
 Một tập $F \subseteq X$ là một **tập đóng** của $X$ khi $X \setminus F$ mở. Khi đó ta nói $F$ là **đóng**.
 :::
 
+::: lean def:tsp-closed
+:::
+
 Theo De Morgan, tập rỗng và $X$ là đóng, mỗi giao của các tập đóng là đóng, và mỗi hợp hữu hạn của các tập đóng là đóng. Một tập có thể vừa mở vừa đóng, như mỗi tập trong một không gian rời rạc, hoặc không mở cũng không đóng, như $[0, 1)$ trong $\mathbb{R}$. Trong tôpô đối hữu hạn, các tập đóng là $X$ và các tập hữu hạn.
 
 ::: definition def:tsp-closure (Bao đóng)
 **Bao đóng** $\overline{A}$ của một tập $A \subseteq X$ là giao của mọi tập đóng chứa $A$.
 :::
 
+::: lean def:tsp-closure
+:::
+
 ::: definition def:tsp-interior (Phần trong)
 **Phần trong** $\operatorname{int} A$ của $A$ là hợp của mọi tập mở nằm trong $A$.
 :::
 
+::: lean def:tsp-interior
+:::
+
 ::: definition def:tsp-boundary (Biên)
 **Biên** của $A$ là $\partial A = \overline{A} \setminus \operatorname{int} A$.
+:::
+
+::: lean def:tsp-boundary
 :::
 
 Vậy $\overline{A}$ là tập đóng nhỏ nhất chứa $A$, và $\operatorname{int} A$ là tập mở lớn nhất nằm trong $A$. Một tập $F$ đóng đúng khi $\overline{F} = F$, và $U$ mở đúng khi $\operatorname{int} U = U$. Phép lấy phần bù biến cái này thành cái kia: $X \setminus \overline{A} = \operatorname{int}(X \setminus A)$, vì phần bù của một tập đóng $F \supseteq A$ là một tập mở nằm trong $X \setminus A$. @fig:tsp-closure-interior cho thấy ba tập này với một tập của mặt phẳng.
@@ -36,12 +48,18 @@ Tập $A$ là hình tròn mở bỏ đi một khe đi từ tâm ra mép, cùng m
 Một điểm $x \in X$ là một **điểm giới hạn** của $A$ khi mỗi tập mở chứa $x$ đều chứa một điểm của $A$ khác $x$.
 :::
 
+::: lean def:tsp-limit-point
+:::
+
 ::: proposition prop:tsp-closure-limit-points (Bao đóng và điểm giới hạn)
 Một điểm $x$ nằm trong $\overline{A}$ đúng khi mỗi tập mở chứa $x$ đều gặp $A$. Vậy $\overline{A}$ là hợp của $A$ và tập các điểm giới hạn của nó.
 :::
 
 ::: proof
 Điểm $x$ không nằm trong $\overline{A}$ đúng khi có một tập đóng $F \supseteq A$ không chứa $x$, tức là khi tập mở $U = X \setminus F$ chứa $x$ và không gặp $A$. Điều này chứng minh khẳng định thứ nhất. Nếu $x \in A$ hay $x$ là một điểm giới hạn, mỗi tập mở quanh $x$ đều gặp $A$. Ngược lại, nếu $x \in \overline{A}$ và $x \notin A$, mỗi tập mở quanh $x$ gặp $A$ tại một điểm khác $x$.
+:::
+
+::: lean prop:tsp-closure-limit-points
 :::
 
 Trong một không gian mêtric, đây là @thm:mtop-closure-limits. Trong tôpô thô, bao đóng của mỗi tập khác rỗng là $X$. Trong không gian Sierpiński, $\overline{\{1\}} = \{0, 1\}$, vì tập mở duy nhất chứa $0$ là cả không gian, và $\overline{\{0\}} = \{0\}$.
@@ -57,6 +75,9 @@ Một **toán tử bao đóng Kuratowski** trên một tập $X$ là một ánh 
 4. $c(A \cup B) = c(A) \cup c(B)$.
 :::
 
+::: lean def:tsp-kuratowski
+:::
+
 ::: theorem thm:tsp-closure-axioms (Toán tử bao đóng và tôpô)
 1. Trong mỗi không gian tôpô, ánh xạ $A \mapsto \overline{A}$ là một toán tử bao đóng Kuratowski.
 2. Cho $c$ là một toán tử bao đóng Kuratowski trên $X$. Khi đó các tập $F$ với $c(F) = F$ là các tập đóng của đúng một tôpô trên $X$, và bao đóng trong tôpô này là $c$.
@@ -68,6 +89,9 @@ Với phần 1, tập rỗng là đóng, nên nó là bao đóng của chính n�
 Với phần 2, trước hết $c$ giữ quan hệ bao hàm: nếu $A \subseteq B$, thì $c(B) = c(A \cup B) = c(A) \cup c(B) \supseteq c(A)$. Cho $\mathcal{F}$ là họ các tập $F$ với $c(F) = F$. Họ này chứa $\varnothing$ theo tính chất 1, và chứa $X$ vì $X \subseteq c(X) \subseteq X$. Nó đóng với các hợp hữu hạn theo tính chất 4. Cho $F$ là giao của một họ các phần tử $F_i$ của $\mathcal{F}$. Với mỗi $i$, $c(F) \subseteq c(F_i) = F_i$, nên $c(F) \subseteq F$, và $F \subseteq c(F)$ theo tính chất 2. Theo De Morgan, các phần bù của các phần tử của $\mathcal{F}$ tạo thành một tôpô, và $\mathcal{F}$ là họ các tập đóng của nó.
 
 Trong tôpô này, $c(A)$ đóng theo tính chất 3 và chứa $A$, nên $\overline{A} \subseteq c(A)$. Mỗi tập đóng $F \supseteq A$ có $c(A) \subseteq c(F) = F$, nên $c(A) \subseteq \overline{A}$. Một tôpô có bao đóng $c$ thì có các tập đóng là các tập với $c(F) = F$, nên nó chính là tôpô này.
+:::
+
+::: lean thm:tsp-closure-axioms
 :::
 
 Vậy một tôpô có thể được cho bởi các tập mở, bởi các tập đóng, hay bởi toán tử bao đóng của nó.

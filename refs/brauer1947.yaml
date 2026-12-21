@@ -1,0 +1,11 @@
+key: brauer1947
+type: article
+authors: [Richard Brauer]
+title: On Artin's L-series with general group characters
+journal: Annals of Mathematics
+volume: 48
+number: 2
+year: 1947
+pages: 502-514
+doi: 10.2307/1969183
+note: Proves that every character of a finite group is an integer combination of characters induced from linear characters of elementary subgroups, and deduces that Artin's L-series are meromorphic.

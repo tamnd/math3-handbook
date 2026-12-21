@@ -8,6 +8,9 @@ N3 defines a separation of a metric space by open sets (@def:mcon-separation). T
 Let $X$ be a topological space. A separation of $X$ is a pair $(U, V)$ of disjoint nonempty open sets with $U \cup V = X$. The space $X$ is **connected** when it has no separation. A subset of $X$ is connected when it is connected as a subspace.
 :::
 
+::: lean def:tcon-connected
+:::
+
 For a metric space this is @def:mcon-connected, since the two definitions use the same open sets. By @def:spq-subspace, a subset $A$ of $X$ is not connected exactly when there are open sets $U$ and $V$ of $X$ that both meet $A$, with $A \subseteq U \cup V$ and $A \cap U \cap V = \varnothing$. @fig:tcon-separation shows such a pair. The sets $U$ and $V$ can meet outside $A$.
 
 ::: figure fig:tcon-separation {fig=g1-tcon-separation width=0.8}
@@ -24,6 +27,9 @@ For a topological space $X$, the following are equivalent.
 
 ::: proof
 If $(U, V)$ is a separation, then $U$ is open, and closed as the complement of $V$. Conversely, if $U$ is open and closed with $U \ne \varnothing, X$, then $(U, X \setminus U)$ is a separation. So 1 and 2 are equivalent. A continuous map $g \colon X \to \{ 0, 1 \}$ gives the open and closed set $g^{-1}(0)$, and an open and closed set $U$ gives the continuous map that is $0$ on $U$ and $1$ off $U$. So 2 and 3 are equivalent.
+:::
+
+::: lean prop:tcon-clopen
 :::
 
 We call a set that is both open and closed a clopen set. Some examples:
@@ -43,6 +49,9 @@ Let $f \colon X \to Y$ be continuous and let $A \subseteq X$ be connected. Then 
 Let $g \colon f(A) \to \{ 0, 1 \}$ be continuous. Then $g \circ f$ is continuous on $A$, so it is constant, and $g$ is constant since each point of $f(A)$ has the form $f(a)$.
 :::
 
+::: lean thm:tcon-image
+:::
+
 So connectedness is a topological property: a space homeomorphic to a connected space is connected. A quotient of a connected space is connected, as the image of the quotient map. The circle, the torus and the projective plane of Chapter 3 are connected for this reason.
 
 ::: theorem thm:tcon-union (Unions of connected sets)
@@ -52,6 +61,9 @@ So connectedness is a topological property: a space homeomorphic to a connected 
 
 ::: proof
 For part 1, let $g$ be a continuous map from $B = \bigcup_i A_i$ to $\{ 0, 1 \}$. On each $A_i$ it is constant with the value $g(p)$, so it is constant on $B$. Part 2 is @exr:tcon-union-proof.
+:::
+
+::: lean thm:tcon-union
 :::
 
 @fig:tcon-chain shows the two parts. In part 2 the sets need not have a common point.
@@ -66,6 +78,9 @@ Let $A$ be a connected subset of $X$ and let $A \subseteq B \subseteq \overline{
 
 ::: proof
 Let $g \colon B \to \{ 0, 1 \}$ be continuous, and suppose that $g$ takes the value $0$ on $A$ and is not constant on $B$. The set $W = g^{-1}(1)$ is open in $B$, so $W = B \cap U$ for an open set $U$ of $X$. A point $b \in W$ lies in $\overline{A}$, so the open set $U$ about $b$ meets $A$. At a point of $A \cap U$ the value of $g$ is $1$, which is false. So $g$ is constant on $B$.
+:::
+
+::: lean thm:tcon-closure
 :::
 
 The proof in N3 used sequences. Here we used open sets, since in a topological space sequences need not find the closure.

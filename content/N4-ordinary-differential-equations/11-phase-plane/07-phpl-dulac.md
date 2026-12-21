@@ -18,6 +18,9 @@ $$ \frac{d}{dt} V(\mathbf{x}(t)) = \nabla V(\mathbf{x}(t)) \cdot \mathbf{x}'(t) 
 If $\mathbf{x}'(t_0) = \mathbf{0}$ for some $t_0$, then $\mathbf{x}(t_0)$ is an equilibrium, and by uniqueness $\mathbf{x}$ is constant. So for a solution that is not an equilibrium the derivative is negative at every time, and $V(\mathbf{x}(t))$ decreases strictly. If such a solution had a period $T > 0$, then $V(\mathbf{x}(T)) = V(\mathbf{x}(0))$, which contradicts the strict decrease.
 :::
 
+::: lean prop:phpl-gradient-no-cycle
+:::
+
 The proof does not use the plane, and the result holds in $\mathbb{R}^n$. To recognize a gradient system, recall from N2 that on a star-shaped open set a field of class $C^1$ is a gradient exactly when its scalar curl is $0$ (@prop:li-conservative-closed, @thm:poincare-lemma). So when $W$ is star-shaped, the system @eq:phpl-system is a gradient system if and only if $\partial f / \partial y = \partial g / \partial x$ on $W$.
 
 ::: example ex:phpl-gradient (A gradient system and a conservative one)
@@ -34,6 +37,9 @@ So $\operatorname{div} \mathbf{f} = \partial f / \partial x + \partial g / \part
 Let $D \subseteq W$ be open. A function $B \colon D \to \mathbb{R}$ of class $C^1$ is a **Dulac function** for $\mathbf{f}$ on $D$ if
 $$ \operatorname{div} (B \mathbf{f}) = \frac{\partial (B f)}{\partial x} + \frac{\partial (B g)}{\partial y} $$
 is $\ge 0$ at every point of $D$ or $\le 0$ at every point of $D$, and is not identically $0$ on any nonempty open subset of $D$.
+:::
+
+::: lean def:phpl-dulac
 :::
 
 The constant $B = 1$ is a Dulac function on $D$ when $\operatorname{div} \mathbf{f}$ has one sign there. The condition on open subsets allows $\operatorname{div}(B \mathbf{f})$ to vanish on a curve or at a few points.

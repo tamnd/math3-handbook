@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.43pt" height="121.44pt" viewBox="0 0 367.43 121.44">
 <!-- figure a6-hadj-cyclic from figs/A6/a6-hadj-cyclic.py, function cyclic; fig:hadj-cyclic -->
-<metadata id="m3-figure">{"name": "a6-hadj-cyclic", "source": "figs/A6/a6-hadj-cyclic.py", "function": "cyclic", "labels": ["fig:hadj-cyclic"], "sha256": "854d9ff55948b134edf4bf284d19ae6045f0793b9c5d83e6d7536fd5031c7cec", "alt": "Two panels. Left: two circles of points, the clock Z mod 4 with points 0 to 3 and the clock Z mod 6 with points 0 to 5. Arrows in the accent colour send 0 and 2 to 0 and 1 and 3 to 3, the map x to 3x. Right: a column of the six elements y of Z mod 6, each with the value of 4y mod 6: 0, 4, 2, 0, 4, 2. The rows y equal to 0 and y equal to 3, where 4y is 0, are shaded in the accent colour."}</metadata>
+<metadata id="m3-figure">{"name": "a6-hadj-cyclic", "source": "figs/A6/a6-hadj-cyclic.py", "function": "cyclic", "labels": ["fig:hadj-cyclic"], "sha256": "2394d812a4f19c01ffacc44ab15763f26cffc8fc4c942500f5cbeb526950f217", "alt": "Two panels. Left: two circles of points, the clock Z mod 4 with points 0 to 3 and the clock Z mod 6 with points 0 to 5. Arrows in the accent colour send 0 and 2 to 0 and 1 and 3 to 3, the map x to 3x. Right: a column of the six elements y of Z mod 6, each with the value of 4y mod 6: 0, 4, 2, 0, 4, 2. The rows y equal to 0 and y equal to 3, where 4y is 0, are shaded in the accent colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -129,7 +129,7 @@
 <use xlink:href="#glyph-0-0" x="39.753" y="16.958"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="75.447" y="52.701"/>
+<use xlink:href="#glyph-0-1" x="59.166" y="52.701"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="39.753" y="88.402"/>
@@ -150,10 +150,10 @@
 <use xlink:href="#glyph-0-3" x="140.684" y="88.374"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="109.759" y="70.541"/>
+<use xlink:href="#glyph-0-4" x="123.867" y="62.386"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="109.759" y="34.819"/>
+<use xlink:href="#glyph-0-5" x="123.867" y="42.973"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="34.544" y="97.299"/>

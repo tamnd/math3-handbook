@@ -1,0 +1,12 @@
+key: courant1943
+type: article
+authors: [R. Courant]
+title: Variational methods for the solution of problems of equilibrium and vibrations
+journal: Bulletin of the American Mathematical Society
+volume: 49
+number: 1
+year: 1943
+pages: 1-23
+doi: 10.1090/S0002-9904-1943-07818-4
+open: true
+note: Adds a large multiple of the squared constraint to a variational problem, the first quadratic penalty, and introduces the finite element idea of piecewise linear trial functions.

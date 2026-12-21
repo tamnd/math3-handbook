@@ -1,7 +1,7 @@
 ---
 title: "Quỹ đạo tuần hoàn và chu trình giới hạn"
 source: content/N4-ordinary-differential-equations/12-poincare-bendixson/01-pbt-cycles.md
-source_hash: "9f51f547"
+source_hash: "745f460b"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ với dòng $\varphi$ của nó (@def:exu-flow). Chương 11 đã tìm thấy c�
 Một nghiệm $\mathbf{x}$ của @eq:pbt-system là tuần hoàn nếu nó xác định trên $\mathbb{R}$, nó không là hằng, và có một $T > 0$ với $\mathbf{x}(t + T) = \mathbf{x}(t)$ với mọi $t$. Số $T$ nhỏ nhất như vậy là chu kỳ của nó, và quỹ đạo của nó là một **quỹ đạo tuần hoàn**, hay quỹ đạo đóng.
 :::
 
+::: lean def:pbt-periodic-orbit
+:::
+
 Theo @exr:exu-periodic, một nghiệm không hằng đi qua cùng một điểm tại hai thời điểm $t_1 < t_2$ thì tuần hoàn, và có một chu kỳ nhỏ nhất. Theo ký hiệu của dòng, $\boldsymbol{\xi}$ nằm trên một quỹ đạo tuần hoàn chu kỳ $T$ khi $\varphi_T(\boldsymbol{\xi}) = \boldsymbol{\xi}$, $\varphi_t(\boldsymbol{\xi}) \ne \boldsymbol{\xi}$ với $0 < t < T$. Trong Mathlib đây là `Function.IsPeriodicPt` cho ánh xạ $\varphi_T$. Một quỹ đạo tuần hoàn $\Gamma$ là ảnh của $[0, T]$, một đường cong đóng đơn thuộc lớp $C^1$ mà tiếp tuyến $\mathbf{f}$ của nó không bao giờ triệt tiêu. Theo @thm:phpl-orbit-encloses, phần bên trong của nó chứa một điểm cân bằng khi $\mathbf{f}$ thuộc lớp $C^2$ và phần bên trong nằm trong $W$.
 
 Các quỹ đạo đóng của Chương 11 đến thành từng họ. Với con lắc và hệ Lotka-Volterra, mỗi quỹ đạo đóng là một đường mức của một tích phân đầu, và các đường mức ở gần cũng là quỹ đạo đóng. Điều đó cũng đúng với một tâm tuyến tính. Thật ra một hệ tuyến tính $\mathbf{x}' = A\mathbf{x}$ không bao giờ có một quỹ đạo đóng cô lập: nếu $\mathbf{x}(t)$ tuần hoàn thì $c\,\mathbf{x}(t)$ cũng vậy với mọi $c > 0$.
 
 ::: definition def:pbt-limit-cycle (Chu trình giới hạn)
 Một quỹ đạo tuần hoàn $\Gamma$ là một **chu trình giới hạn** nếu có một lân cận của $\Gamma$ không chứa quỹ đạo tuần hoàn nào khác. Nó là *hút* nếu nó có một lân cận $U$ sao cho $\operatorname{dist}(\varphi_t(\boldsymbol{\xi}), \Gamma) \to 0$ khi $t \to \infty$ với mỗi $\boldsymbol{\xi} \in U$, và là *đẩy* nếu điều đó đúng khi $t \to -\infty$.
+:::
+
+::: lean def:pbt-limit-cycle
 :::
 
 ## Một chu trình giới hạn ở dạng cực

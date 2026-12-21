@@ -1,7 +1,7 @@
 ---
 title: "Hệ tuyến tính và phương trình Lyapunov"
 source: content/N4-ordinary-differential-equations/10-lyapunov/04-lyap-linear.md
-source_hash: "f8550d67"
+source_hash: "6b30fab0"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,6 +73,9 @@ $$ \mathbf{g}(\mathbf{x}) = \int_0^1 \big( D\mathbf{f}(\mathbf{p} + s\mathbf{y})
 nên $\lVert \mathbf{g}(\mathbf{x}) \rVert \le \omega(r) \lVert \mathbf{y} \rVert$ với $\lVert \mathbf{y} \rVert \le r$ và mỗi $r > 0$ mà $\overline{B}_r \subseteq W$, trong đó $\omega(r)$ là giá trị lớn nhất của $\lVert D\mathbf{f}(\mathbf{z}) - A \rVert$ trên $\overline{B}_r$. Vì $D\mathbf{f}$ liên tục, $\omega(r) \to 0$ khi $r \to 0$. Bây giờ $\nabla V(\mathbf{x}) = 2P\mathbf{y}$, và
 $$ \dot V(\mathbf{x}) = 2 \mathbf{y}^{\mathsf T} P A \mathbf{y} + 2 \mathbf{y}^{\mathsf T} P \mathbf{g}(\mathbf{x}) = -\lVert \mathbf{y} \rVert^2 + 2 \mathbf{y}^{\mathsf T} P \mathbf{g}(\mathbf{x}) \le \big( -1 + 2 \lVert P \rVert \omega(r) \big) \lVert \mathbf{y} \rVert^2 , $$
 trong đó $2 \mathbf{y}^{\mathsf T} P A \mathbf{y} = \mathbf{y}^{\mathsf T} (A^{\mathsf T} P + PA) \mathbf{y}$. Chọn $\rho > 0$ với $\overline{B}_\rho \subseteq W$ và $\omega(\rho) < 1 / (4 \lVert P \rVert)$. Khi đó $\dot V \le -\frac12 \lVert \mathbf{y} \rVert^2 < 0$ trên $B_\rho$ bỏ đi $\mathbf{p}$, và ta áp dụng được @thm:lyap-asymptotic.
+:::
+
+::: lean cor:lyap-linearization
 :::
 
 Hệ quả cho nhiều hơn định lý của Chương 9: nó cho tốc độ suy giảm (@exr:lyap-exponential), và cùng với @prop:lyap-sublevel nó cho một miền nằm trong miền hút.

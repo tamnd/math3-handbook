@@ -3112,6 +3112,164 @@
     vi: phương pháp Levenberg-Marquardt
   home: C4/08-newton-quasi-newton/06-qnwt-gauss-newton
   prerequisites: [gauss-newton-method, trust-region-method]
+# C4 Chapter 9 Interior point methods
+- id: quadratic-penalty-method
+  term:
+    en: quadratic penalty method
+    vi: phương pháp phạt bậc hai
+  forms:
+    en: [penalty method, penalty methods]
+    vi: [phương pháp phạt]
+  home: C4/09-interior-point/01-ipm-penalty
+  prerequisites: [lagrange-multiplier, condition-number]
+- id: exact-penalty-function
+  term:
+    en: exact penalty function
+    vi: hàm phạt chính xác
+  home: C4/09-interior-point/01-ipm-penalty
+  prerequisites: [quadratic-penalty-method, lagrange-multiplier]
+- id: augmented-lagrangian
+  term:
+    en: augmented Lagrangian
+    vi: hàm Lagrange tăng cường
+  forms:
+    en: [method of multipliers]
+    vi: [phương pháp nhân tử]
+  home: C4/09-interior-point/02-ipm-augmented
+  prerequisites: [quadratic-penalty-method, lagrange-function, lagrange-dual-function]
+- id: logarithmic-barrier
+  term:
+    en: logarithmic barrier
+    vi: hàm chắn logarit
+  forms:
+    en: [log barrier, barrier method, barrier function]
+    vi: [hàm chắn, phương pháp hàm chắn]
+  home: C4/09-interior-point/03-ipm-barrier
+  prerequisites: [convex-function, convex-optimization-problem]
+- id: central-path
+  term:
+    en: central path
+    vi: đường trung tâm
+  home: C4/09-interior-point/03-ipm-barrier
+  prerequisites: [logarithmic-barrier, lagrange-dual-function, weak-duality]
+- id: self-concordant-function
+  term:
+    en: self-concordant
+    vi: tự tương hợp
+  forms:
+    en: [self-concordant function, self-concordant functions]
+    vi: [hàm tự tương hợp]
+  home: C4/09-interior-point/04-ipm-self-concordance
+  prerequisites: [convex-function, newton-decrement, newton-method-minimization]
+- id: path-following-method
+  term:
+    en: path-following method
+    vi: phương pháp bám đường
+  home: C4/09-interior-point/05-ipm-path-following
+  prerequisites: [central-path, linear-program, complementary-slackness]
+- id: primal-dual-interior-point-method
+  term:
+    en: primal-dual interior point method
+    vi: phương pháp điểm trong gốc-đối ngẫu
+  forms:
+    en: [interior point method, interior point methods]
+    vi: [phương pháp điểm trong]
+  home: C4/09-interior-point/06-ipm-primal-dual
+  prerequisites: [path-following-method, cholesky-factorization]
+- id: semidefinite-program
+  term:
+    en: semidefinite program
+    vi: quy hoạch nửa xác định
+  forms:
+    en: [semidefinite programs, semidefinite programming, SDP]
+    vi: [bài toán quy hoạch nửa xác định]
+  home: C4/09-interior-point/07-ipm-conic
+  prerequisites: [positive-semidefinite, dual-cone, linear-program]
+- id: second-order-cone-program
+  term:
+    en: second-order cone program
+    vi: quy hoạch nón bậc hai
+  forms:
+    en: [second-order cone programs]
+    vi: [bài toán quy hoạch nón bậc hai]
+  home: C4/09-interior-point/07-ipm-conic
+  prerequisites: [convex-cone, dual-cone, linear-program]
+# C4 Chapter 10 Proximal methods
+- id: subgradient-method
+  term:
+    en: subgradient method
+    vi: phương pháp dưới gradient
+  home: C4/10-proximal-methods/01-prox-subgradient
+  prerequisites: [subgradient, step-size, first-order-method]
+- id: proximal-operator
+  term:
+    en: proximal operator
+    vi: toán tử gần kề
+  forms:
+    en: [proximal map, prox]
+    vi: [ánh xạ gần kề, prox]
+  home: C4/10-proximal-methods/02-prox-operator
+  prerequisites: [subdifferential, convex-projection, indicator-function-set]
+- id: soft-thresholding
+  term:
+    en: soft thresholding
+    vi: ngưỡng mềm
+  home: C4/10-proximal-methods/02-prox-operator
+  prerequisites: [proximal-operator]
+- id: nonexpansive-map
+  term:
+    en: nonexpansive
+    vi: không giãn
+  forms:
+    en: [nonexpansive map]
+    vi: [ánh xạ không giãn]
+  home: C4/10-proximal-methods/03-prox-moreau
+  prerequisites: [lipschitz-map]
+- id: firmly-nonexpansive-map
+  term:
+    en: firmly nonexpansive
+    vi: không giãn chặt
+  forms:
+    en: [firmly nonexpansive map]
+    vi: [ánh xạ không giãn chặt]
+  home: C4/10-proximal-methods/03-prox-moreau
+  prerequisites: [nonexpansive-map]
+- id: moreau-envelope
+  term:
+    en: Moreau envelope
+    vi: bao Moreau
+  home: C4/10-proximal-methods/03-prox-moreau
+  prerequisites: [proximal-operator, l-smooth-function]
+- id: lasso
+  term:
+    en: lasso
+    vi: lasso
+  home: C4/10-proximal-methods/04-prox-gradient
+  prerequisites: [soft-thresholding]
+- id: proximal-gradient-method
+  term:
+    en: proximal gradient method
+    vi: phương pháp gradient gần kề
+  forms:
+    en: [ISTA, forward-backward splitting]
+    vi: [ISTA, tách tiến-lùi]
+  home: C4/10-proximal-methods/04-prox-gradient
+  prerequisites: [proximal-operator, l-smooth-function, projected-gradient-method]
+- id: fista
+  term:
+    en: FISTA
+    vi: FISTA
+  home: C4/10-proximal-methods/05-prox-fista
+  prerequisites: [proximal-gradient-method, accelerated-gradient-method]
+- id: admm
+  term:
+    en: alternating direction method of multipliers
+    vi: phương pháp nhân tử hướng luân phiên
+  forms:
+    en: [ADMM]
+    vi: [ADMM]
+  home: C4/10-proximal-methods/06-prox-admm
+  prerequisites: [proximal-operator, lagrangian-saddle-point]
 # Chapter 2 Linear models in practice
 - id: basis-expansion
   term:
@@ -3346,3 +3504,68 @@
     vi: lát cắt quét
   home: C5/09-spectral-clustering/07-spc-cheeger
   prerequisites: [conductance, eigenvector, normalized-laplacian]
+- id: mixture-model
+  term:
+    en: mixture model
+    vi: mô hình hỗn hợp
+  forms:
+    en: [mixture models, finite mixture, finite mixtures]
+    vi: [hỗn hợp hữu hạn]
+  home: C5/08-mixture-models/02-gmm-mixtures
+  prerequisites: [density, random-variable, probability-mass-function]
+- id: latent-variable
+  term:
+    en: latent variable
+    vi: biến ẩn
+  forms:
+    en: [latent variables, hidden variable, hidden variables]
+  home: C5/08-mixture-models/02-gmm-mixtures
+  prerequisites: [random-variable, mixture-model]
+- id: gaussian-mixture-model
+  term:
+    en: Gaussian mixture model
+    vi: mô hình hỗn hợp Gauss
+  forms:
+    en: [Gaussian mixture models, Gaussian mixture, Gaussian mixtures]
+    vi: [hỗn hợp Gauss]
+  home: C5/08-mixture-models/02-gmm-mixtures
+  prerequisites: [mixture-model, multivariate-normal-distribution]
+- id: label-switching
+  term:
+    en: label switching
+    vi: hoán đổi nhãn
+  home: C5/08-mixture-models/02-gmm-mixtures
+  prerequisites: [mixture-model, identifiable-model]
+- id: responsibility-of-component
+  term:
+    en: responsibility
+    vi: độ trách nhiệm
+  forms:
+    en: [responsibilities]
+  home: C5/08-mixture-models/02-gmm-mixtures
+  prerequisites: [conditional-probability, mixture-model, latent-variable]
+- id: complete-data-likelihood
+  term:
+    en: complete-data likelihood
+    vi: hợp lý của dữ liệu đầy đủ
+  forms:
+    en: [complete-data likelihoods, complete-data log-likelihood, complete-data log-likelihoods]
+  home: C5/08-mixture-models/03-gmm-em
+  prerequisites: [log-likelihood, latent-variable]
+- id: em-algorithm
+  term:
+    en: EM algorithm
+    vi: thuật toán EM
+  forms:
+    en: [EM algorithms, expectation-maximization algorithm]
+  home: C5/08-mixture-models/03-gmm-em
+  prerequisites: [maximum-likelihood-estimator, complete-data-likelihood, conditional-expectation]
+- id: evidence-lower-bound
+  term:
+    en: evidence lower bound
+    vi: cận dưới của bằng chứng
+  forms:
+    en: [ELBO, evidence lower bounds]
+    vi: [ELBO, các cận dưới của bằng chứng]
+  home: C5/08-mixture-models/03-gmm-em
+  prerequisites: [log-likelihood, concave-function, kullback-leibler-divergence]

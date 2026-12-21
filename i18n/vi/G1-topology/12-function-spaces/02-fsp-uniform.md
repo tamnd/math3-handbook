@@ -1,7 +1,7 @@
 ---
 title: Hội tụ đều và hội tụ trên các tập compact
 source: content/G1-topology/12-function-spaces/02-fsp-uniform.md
-source_hash: "6d8b17bf"
+source_hash: "b2efd54b"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Với các ánh xạ trên $\mathbb{R}$, mêtric đều đòi hỏi quá nhiều
 Cho $X$ là một không gian tôpô và $(Y, d)$ là một không gian mêtric. Với $f \in Y^X$, một tập compact $K \subseteq X$ và $\varepsilon > 0$, đặt
 $$ B_K(f, \varepsilon) = \Bigl\{ g \in Y^X : \sup_{x \in K} d(f(x), g(x)) < \varepsilon \Bigr\} . $$
 **Tôpô hội tụ compact** trên $Y^X$ là tôpô có các tập $B_K(f, \varepsilon)$ làm một cơ sở.
+:::
+
+::: lean def:fsp-compact-convergence
 :::
 
 Các tập này lập thành một cơ sở. Nếu $g \in B_K(f, \varepsilon)$, đặt $\delta = \varepsilon - \sup_K d(f, g) > 0$. Khi đó $B_K(g, \delta) \subseteq B_K(f, \varepsilon)$ theo bất đẳng thức tam giác. Vậy với $g$ thuộc $B_{K_1}(f_1, \varepsilon_1) \cap B_{K_2}(f_2, \varepsilon_2)$, và các số $\delta_1$, $\delta_2$ tìm theo cách này, tập $B_{K_1 \cup K_2}(g, \min(\delta_1, \delta_2))$ nằm trong giao. Một lưới $f_i$ hội tụ về $f$ theo tôpô này khi và chỉ khi nó hội tụ đều trên mỗi tập compact. Vậy $f_n(x) = x/n$ hội tụ về $0$ (@fig:fsp-compact).

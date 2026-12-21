@@ -1,7 +1,7 @@
 ---
 title: Không gian nghiệm
 source: content/N4-ordinary-differential-equations/05-variable-coefficients/02-lvar-solution-space.md
-source_hash: "29db6aca"
+source_hash: "6bd0bb76"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Một cơ sở của $S$ là cách đúng để viết ra mọi nghiệm cùng m
 
 ::: definition def:lvar-fundamental-matrix (Hệ nghiệm cơ bản và ma trận cơ bản)
 Một cơ sở $\mathbf{x}_1, \dots, \mathbf{x}_n$ của không gian $S$ các nghiệm của @eq:lvar-homogeneous là một **hệ nghiệm cơ bản**. Hàm ma trận $X(t)$ với các cột $\mathbf{x}_1(t), \dots, \mathbf{x}_n(t)$ là một **ma trận cơ bản**. Với $s \in J$, ma trận cơ bản với $X(s) = I$ là **ma trận nghiệm chính** $\Phi(t, s)$.
+:::
+
+::: lean def:lvar-fundamental-matrix
 :::
 
 Một hàm ma trận $X$ là nghiệm của phương trình ma trận $X' = A(t) X$ đúng khi mỗi cột của nó là nghiệm của @eq:lvar-homogeneous. Theo @thm:lvar-dimension, một nghiệm $X$ của phương trình ma trận là một ma trận cơ bản đúng khi $X(t_0)$ khả nghịch tại một $t_0$, và khi đó $X(t)$ khả nghịch với mọi $t \in J$. Cột thứ $k$ của $\Phi(t, s)$ là nghiệm có giá trị $\mathbf{e}_k$ tại $t = s$, nên $\Phi(t, s)$ tồn tại theo @thm:lvar-global, và nghiệm với $\mathbf{x}(s) = \boldsymbol{\xi}$ là

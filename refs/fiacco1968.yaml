@@ -1,0 +1,11 @@
+key: fiacco1968
+type: book
+authors: [Anthony V. Fiacco, Garth P. McCormick]
+title: "Nonlinear Programming: Sequential Unconstrained Minimization Techniques"
+publisher: John Wiley and Sons
+address: New York
+year: 1968
+isbn: 978-0-89871-254-4
+doi: 10.1137/1.9781611971316
+open: false
+note: Reprinted by SIAM in the series Classics in Applied Mathematics in 1990, with the ISBN and DOI given here. The theory of penalty and barrier methods (SUMT), with the convergence of the minimizers and the multiplier estimates.

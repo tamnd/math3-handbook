@@ -8,8 +8,14 @@ In a metric space the balls $B(x, 1/n)$ about a point $x$ form a countable famil
 A family $\mathcal{B}_x$ of neighbourhoods of a point $x$ is a neighbourhood basis at $x$ when each neighbourhood of $x$ contains a set of $\mathcal{B}_x$. A space $X$ is a **first countable space** when each point of $X$ has a countable neighbourhood basis.
 :::
 
+::: lean def:sax-first-countable
+:::
+
 ::: definition def:sax-second-countable (Second countable space)
 A space is a **second countable space** when its topology has a countable basis (@def:tsp-basis).
+:::
+
+::: lean def:sax-second-countable
 :::
 
 A metric space is first countable, with the balls $B(x, 1/n)$. The space $\mathbb{R}^n$ is second countable: the balls with rational centres and rational radii form a countable basis. A subspace of a second countable space is second countable, since the traces $B \cap A$ of a countable basis form a basis of the subspace $A$ (@def:spq-subspace).
@@ -18,6 +24,9 @@ N3 called a metric space separable when it has a countable dense subset (@def:mt
 
 ::: definition def:sax-lindelof (Lindelöf space)
 A space $X$ is a **Lindelöf space** when each open cover of $X$ has a countable subcover.
+:::
+
+::: lean def:sax-lindelof
 :::
 
 A compact space is a Lindelöf space, and so is a countable space. An uncountable set with the discrete topology is not: the cover by the sets $\{ x \}$ has no countable subcover.
@@ -36,6 +45,9 @@ Let $X$ be a first countable space.
 2. A continuous map keeps limits by @prop:tmap-sequential. Conversely, suppose that $f$ keeps limits, and let $F \subseteq Y$ be closed. Let $x \in \overline{f^{-1}(F)}$. By part 1 there are $x_n \in f^{-1}(F)$ with $x_n \to x$. Then $f(x_n) \to f(x)$, and $f(x) \in \overline{F} = F$ by the first half of part 1. So $x \in f^{-1}(F)$, and $f^{-1}(F)$ is closed. By @thm:tmap-equivalent-forms, $f$ is continuous.
 :::
 
+::: lean thm:sax-sequence-lemma
+:::
+
 The cocountable line of @ex:tmap-cocountable is not first countable, since part 2 fails for it. Part 1 fails too: $0$ lies in the closure of $\mathbb{R} \setminus \{ 0 \}$, and by @prop:tsp-cocountable-sequences no sequence of nonzero points converges to $0$.
 
 ::: theorem thm:sax-second-countable (Second countable spaces)
@@ -45,6 +57,9 @@ The cocountable line of @ex:tmap-cocountable is not first countable, since part 
 
 ::: proof
 Part 1 is @exr:sax-second-countable-proof. For part 2, a separable metric space is second countable by @exr:mtop-countable-base, and part 1 gives the other implications. It remains to show that a Lindelöf metric space is separable. For each $n \ge 1$ the balls $B(x, 1/n)$ with $x \in X$ cover $X$, so countably many of them cover $X$. Let $D_n$ be the set of their centres, and let $D$ be the union of all the sets $D_n$. Then $D$ is countable. Let $y \in X$ and $\varepsilon > 0$, and take $n$ with $1/n < \varepsilon$. Some ball $B(c, 1/n)$ with $c \in D_n$ holds $y$, so $d(c, y) < \varepsilon$. So $D$ is dense.
+:::
+
+::: lean thm:sax-second-countable
 :::
 
 The Sorgenfrey line $\mathbb{R}_{\ell}$ of @ex:tsp-sorgenfrey has the intervals $[a, b)$ as a basis. It shows that part 2 fails without a metric.

@@ -13,6 +13,9 @@ The Wronskian of $n$ functions $y_1, \dots, y_n \colon J \to \mathbb{R}$ of clas
 $$ W(y_1, \dots, y_n)(t) = \det \begin{bmatrix} y_1(t) & \cdots & y_n(t) \\ y_1'(t) & \cdots & y_n'(t) \\ \vdots & & \vdots \\ y_1^{(n-1)}(t) & \cdots & y_n^{(n-1)}(t) \end{bmatrix} . $$ {#eq:lvar-wronskian-scalar}
 :::
 
+::: lean def:lvar-wronskian
+:::
+
 The second form is the first one for the vectors $(y_k, y_k', \dots, y_k^{(n-1)})$, which are the states of the companion system. For two functions, $W(y_1, y_2) = y_1 y_2' - y_1' y_2$. For $n$ vectors in $\mathbb{R}^n$ the determinant is the signed volume of the box that they span, so $W(t)$ is the signed volume of the box spanned by the solution vectors at the time $t$.
 
 ## Abel's formula
@@ -28,6 +31,9 @@ $$ W(y_1, \dots, y_n)(t) = W(y_1, \dots, y_n)(s) \exp \Big( -\int_s^t p_{n-1}(r)
 The first statement is @lem:dep-det of Chapter 4, which differentiates the determinant row by row. For the second, the vectors $(y_k, \dots, y_k^{(n-1)})$ solve the companion system. The companion matrix has the entries $1$ above the diagonal and the last row $(-p_0, \dots, -p_{n-1})$, so its only nonzero diagonal entry is $-p_{n-1}$ and its trace is $-p_{n-1}$.
 :::
 
+::: lean thm:lvar-abel
+:::
+
 For an equation of second order $y'' + p(t) y' + q(t) y = 0$ the formula reads
 $$ y_1 y_2' - y_1' y_2 = C \exp\Big( -\int p \Big) , $$ {#eq:lvar-abel-two}
 and this is the form in which Abel found it (@exr:lvar-abel-direct). The coefficient $q$ does not appear. In particular, if $p = 0$, as for $y'' + q(t) y = 0$, then the Wronskian of two solutions is constant.
@@ -38,6 +44,9 @@ Let $\mathbf{x}_1, \dots, \mathbf{x}_n$ be solutions of @eq:lvar-homogeneous on 
 
 ::: proof
 The exponential in @eq:lvar-abel has no zero, so $W(t) = 0$ for one $t$ implies $W = 0$ everywhere. By @thm:lvar-dimension the solutions are a basis exactly when their values at one point are a basis of $\mathbb{R}^n$, that is, when $W$ does not vanish there. For an equation of order $n$ apply this to the companion system.
+:::
+
+::: lean prop:lvar-wronskian-zero
 :::
 
 ::: example ex:lvar-airy-wronskian (The Wronskian of the Airy functions)

@@ -10,6 +10,9 @@ A metric space need not have a countable basis, so Urysohn's theorem misses many
 A family $(A_i)_{i \in I}$ of subsets of a space $X$ is **locally finite** when each point of $X$ has a neighbourhood that meets $A_i$ for only finitely many $i$.
 :::
 
+::: lean def:metz-locally-finite
+:::
+
 A finite family is locally finite. In $\mathbb{R}$ the intervals $[n, n + 2]$ with $n \in \mathbb{Z}$ form a locally finite family: the neighbourhood $(x - 1, x + 1)$ of $x$ meets at most four of them. The intervals $[1/(n+1), 1/n]$ with $n \ge 1$ form a locally finite family in $(0, 1]$ but not in $[0, 1]$, since each neighbourhood of $0$ meets infinitely many of them (@fig:metz-locally-finite).
 
 ::: figure fig:metz-locally-finite {fig=g1-metz-locally-finite width=1.0}
@@ -28,6 +31,9 @@ In particular, a union of a locally finite family of closed sets is closed.
 An open set that misses $A_i$ misses $\overline{A_i}$. Each point has an open neighbourhood that meets finitely many sets $A_i$, so it meets finitely many sets $\overline{A_i}$. The inclusion $\supseteq$ holds since each $\overline{A_i}$ lies in the closed set $\overline{\bigcup_i A_i}$. Let $x \notin \bigcup_i \overline{A_i}$. Take an open $W \ni x$ that meets only $A_{i_1}, \dots, A_{i_k}$. Then $W \setminus (\overline{A_{i_1}} \cup \dots \cup \overline{A_{i_k}})$ is an open set that contains $x$ and meets no $A_i$. So $x \notin \overline{\bigcup_i A_i}$.
 :::
 
+::: lean lem:metz-closure-union
+:::
+
 In $[0, 1]$ the points $1/n$ form a family of closed sets that is not locally finite, and their union is not closed. So the theorem needs the condition.
 
 ## Refinements and paracompactness
@@ -36,8 +42,14 @@ In $[0, 1]$ the points $1/n$ form a family of closed sets that is not locally fi
 Let $\mathcal{U}$ and $\mathcal{V}$ be covers of $X$. Then $\mathcal{V}$ is a *refinement* of $\mathcal{U}$ when each set of $\mathcal{V}$ lies in some set of $\mathcal{U}$. It is an open refinement when its sets are open.
 :::
 
+::: lean def:metz-refinement
+:::
+
 ::: definition def:metz-paracompact (Paracompact space)
 A space $X$ is **paracompact** when each open cover of $X$ has a locally finite open refinement.
+:::
+
+::: lean def:metz-paracompact
 :::
 
 Some books, Engelking among them, put the Hausdorff property into the definition. We keep it out, as Mathlib does, and add it to the theorems that need it. A subcover is a refinement, so a compact space is paracompact. A discrete space is paracompact: the cover by its points refines each cover and is locally finite.
@@ -62,10 +74,16 @@ First we show that $X$ is regular. Let $C$ be closed and $x \notin C$. For each 
 For normality, repeat the argument with a closed set $D$ disjoint from $C$ in place of $x$. For each $y \in C$, @prop:sax-regular-nbhd gives an open $U_y \ni y$ with $\overline{U_y} \cap D = \emptyset$. The same steps give an open $W \supseteq C$ with $\overline{W} \cap D = \emptyset$.
 :::
 
+::: lean thm:metz-paracompact-normal
+:::
+
 Chapter 7 built partitions of unity for finite open covers of a normal space. Paracompactness gives them for all open covers. A family $(\varphi_i)_{i \in I}$ of continuous functions $X \to [0, 1]$ is a partition of unity when the supports $\operatorname{supp} \varphi_i$ form a locally finite family and $\sum_i \varphi_i(x) = 1$ for each $x$. Near each point only finitely many terms of the sum are not zero, so the sum is a continuous function. The family is dominated by an open cover $(U_i)_{i \in I}$ when $\operatorname{supp} \varphi_i \subseteq U_i$ for each $i$.
 
 ::: theorem thm:metz-partition (Partitions of unity on paracompact spaces)
 Let $X$ be a paracompact Hausdorff space, and let $(U_i)_{i \in I}$ be an open cover. Then there is a partition of unity $(\varphi_i)_{i \in I}$ dominated by $(U_i)$.
+:::
+
+::: lean thm:metz-partition
 :::
 
 The proof follows the proof of @thm:ury-partition, with a shrinking lemma for locally finite covers in place of the finite one; @exr:metz-partition asks for it. In this form partitions of unity glue local objects on a manifold, such as metrics on tangent spaces or local solutions of an equation, into global ones.
@@ -96,6 +114,9 @@ The family is locally finite. Let $x \in X$. Choose $\alpha$ and $n$ with $x \in
 (b) Let $i < n + j$, and let $\beta < \gamma$ (@fig:metz-rudin). Let $c$ and $c'$ be centres of rank $i$ for $\beta$ and $\gamma$. By condition 1, $c' \notin U_\beta$, and by condition 3, $B(c, 3 \cdot 2^{-i}) \subseteq U_\beta$. So $d(c, c') \ge 3 \cdot 2^{-i}$, and each point of $B(c, 2^{-i})$ has distance more than $2^{-i}$ from each point of $B(c', 2^{-i})$. Then each point of $V_{\beta, i}$ has distance more than $2^{-i}$ from each point of $V_{\gamma, i}$. Two points of $B(x, \varepsilon)$ have distance less than $2 \varepsilon \le 2^{-i}$. So $B(x, \varepsilon)$ meets $V_{\beta, i}$ for at most one $\beta$.
 
 By (a) and (b), $B(x, \varepsilon)$ meets at most one set for each $i$ from $1$ to $n + j - 1$, and no others.
+:::
+
+::: lean thm:metz-stone
 :::
 
 ::: figure fig:metz-rudin {fig=g1-metz-rudin width=0.85}

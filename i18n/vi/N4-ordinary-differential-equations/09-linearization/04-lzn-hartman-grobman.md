@@ -1,7 +1,7 @@
 ---
 title: "Định lý Hartman-Grobman"
 source: content/N4-ordinary-differential-equations/09-linearization/04-lzn-hartman-grobman.md
-source_hash: "abf1e948"
+source_hash: "a99fe6e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:lzn-hyperbolic (Điểm cân bằng hyperbolic)
 Một điểm cân bằng $\mathbf{p}$ của @eq:lzn-system là một **điểm cân bằng hyperbolic** nếu không có trị riêng nào của $D\mathbf{f}(\mathbf{p})$ có phần thực bằng $0$.
+:::
+
+::: lean def:lzn-hyperbolic
 :::
 
 Vậy trong mặt phẳng, các điểm yên ngựa, các điểm nút và các điểm tiêu là hyperbolic, còn các tâm và các điểm cân bằng có một trị riêng bằng không thì không. Cho $A = D\mathbf{f}(\mathbf{p})$ là hyperbolic. *Không gian con ổn định* $E^s$ là tổng các không gian riêng suy rộng (@def:jor-generalized-eigenspace) của các trị riêng có phần thực âm, và *không gian con không ổn định* $E^u$ là tổng các không gian riêng suy rộng của các trị riêng có phần thực dương. Với một cặp trị riêng phức, ta lấy phần thực và phần ảo của các vectơ riêng suy rộng, nên cả hai đều là các không gian con thực. Theo @thm:jor-decomposition chúng bất biến dưới $A$, và
@@ -26,6 +29,9 @@ Khái niệm đúng của “trông giống” so sánh hai dòng gần hai đi�
 Cho $\varphi_t$ là dòng của $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ và $\psi_t$ là dòng của $\mathbf{y}' = \mathbf{g}(\mathbf{y})$, với các điểm cân bằng $\mathbf{p}$ và $\mathbf{q}$. Một **liên hợp tôpô** gần $\mathbf{p}$ và $\mathbf{q}$ là một phép đồng phôi $\mathbf{h} \colon U \to V$ giữa các lân cận mở $U$ của $\mathbf{p}$ và $V$ của $\mathbf{q}$, với $\mathbf{h}(\mathbf{p}) = \mathbf{q}$, sao cho
 $$ \mathbf{h}(\varphi_t(\mathbf{x})) = \psi_t(\mathbf{h}(\mathbf{x})) $$ {#eq:lzn-conjugacy}
 với mọi $\mathbf{x} \in U$ và $t$ với $\varphi_s(\mathbf{x}) \in U$ với mọi $s$ nằm giữa $0$ và $t$. Khi đó hai điểm cân bằng là **liên hợp tôpô**.
+:::
+
+::: lean def:lzn-conjugate
 :::
 
 Điều kiện này nói rằng $\mathbf{h}$ biến mỗi đoạn của một quỹ đạo nằm trong $U$ thành một đoạn của một quỹ đạo nằm trong $V$, với cùng các thời gian. Vậy $\mathbf{h}$ biến điểm cân bằng thành điểm cân bằng và quỹ đạo tuần hoàn thành quỹ đạo tuần hoàn, và biến một nghiệm trong $U$ dần tới $\mathbf{p}$ thành một nghiệm dần tới $\mathbf{q}$. Trong số chiều một, có thể viết ra liên hợp một cách tường minh.

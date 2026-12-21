@@ -8,10 +8,16 @@ The logistic equation $y' = ry(1 - y/K)$ has a right side that does not depend o
 An equation $y' = f(y)$, in which the right side depends on $y$ and not on $t$, is an **autonomous equation**. We take $f$ of class $C^1$ on an open interval $I$, so that $f$ is locally Lipschitz and @thm:picard-lindelof gives a unique solution through each point of $\mathbb{R} \times I$.
 :::
 
+::: lean def:foe-autonomous
+:::
+
 If $y$ is a solution of an autonomous equation, then so is each shift $t \mapsto y(t - s)$, since $\frac{d}{dt} y(t - s) = f(y(t - s))$. So the solutions with $y(t_0) = y_0$ are shifts of the solution with $y(0) = y_0$, and it is enough to study the initial time $0$.
 
 ::: definition def:foe-equilibrium (Equilibrium)
 A point $c \in I$ with $f(c) = 0$ is an **equilibrium** of $y' = f(y)$. The constant function $y = c$ is then a solution, an equilibrium solution.
+:::
+
+::: lean def:foe-equilibrium
 :::
 
 ## The behaviour of one solution

@@ -8,7 +8,7 @@ Hilbert and Ackermann posed the decision problem for first-order logic in 1928 [
 
 ## Where it goes
 
-Chapter 8 shows that $\mathrm{Tot}$ is not listable, and it proves Rice's theorem again from the recursion theorem. Chapter 11 replaces many-one reductions by reductions that may ask many questions, and Chapter 13 proves Hilbert's tenth problem unsolvable. Chapter 14 bounds the time of a reduction and obtains the reductions between problems in NP.
+Chapter 8 shows that $\mathrm{Tot}$ is not listable, and it proves Rice's theorem again from the recursion theorem. Chapter 11 replaces many-one reductions by reductions that may ask many questions, and Chapter 13 proves Hilbert's tenth problem unsolvable. Chapter 14 bounds the time of a reduction and reduces every problem in NP to satisfiability.
 
 ## Other books
 

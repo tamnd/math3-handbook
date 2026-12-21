@@ -8,6 +8,9 @@ An open cover of a topological space $X$ is a family of open sets whose union is
 A topological space $X$ is **compact** when each open cover of $X$ has a finite subcover. A subset $K$ of $X$ is compact when it is compact as a subspace.
 :::
 
+::: lean def:tcpt-compact
+:::
+
 For a metric space this is @def:cpt-compact. A subset $K$ of $X$ is compact exactly when each family of open sets of $X$ whose union contains $K$ has a finite part whose union contains $K$. Indeed, the open sets of the subspace $K$ are the sets $U \cap K$ with $U$ open in $X$ (@def:spq-subspace). So compactness of a subset does not depend on the space around it, as in @prop:cpt-intrinsic.
 
 Some examples:
@@ -30,6 +33,9 @@ A topological space $X$ is compact exactly when each family of closed sets of $X
 
 ::: proof
 Let $\mathcal{F}$ be a family of closed sets, and let $\mathcal{U}$ be the family of their complements, which are open. By De Morgan's laws, $\bigcap \mathcal{F} = \varnothing$ exactly when $\mathcal{U}$ covers $X$. A finite part of $\mathcal{F}$ has an empty intersection exactly when the matching part of $\mathcal{U}$ covers $X$. So the statement "each open cover has a finite subcover" says that a family of closed sets with an empty intersection has a finite part with an empty intersection. That is the contrapositive of the statement of the theorem.
+:::
+
+::: lean thm:tcpt-fip
 :::
 
 As an example, the closed sets $[n, \infty)$ of $\mathbb{R}$ have the finite intersection property and an empty intersection. This is one more proof that $\mathbb{R}$ is not compact.

@@ -1,7 +1,7 @@
 ---
 title: Bài toán hai điểm
 source: content/N4-ordinary-differential-equations/07-boundary-value/01-bvp-problems.md
-source_hash: "9d622f8b"
+source_hash: "4a645e10"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,10 +36,16 @@ $$ L y = y'' + p(t) y' + q(t) y = g(t) , \qquad a \le t \le b , $$ {#eq:bvp-line
 cùng với hai điều kiện $B_1 y = \gamma_1$ và $B_2 y = \gamma_2$, trong đó $\gamma_1, \gamma_2$ là các số và mỗi $B_j$ là một dạng tuyến tính theo bốn giá trị $y(a)$, $y'(a)$, $y(b)$, $y'(b)$, và $B_1$, $B_2$ độc lập tuyến tính. Một nghiệm là một hàm $y$ thuộc lớp $C^2$ trên $[a, b]$ thỏa phương trình và cả hai điều kiện. Bài toán là thuần nhất khi $g = 0$ và $\gamma_1 = \gamma_2 = 0$. Một bài toán biên phi tuyến thay phương trình bởi $y'' = f(t, y, y')$.
 :::
 
+::: lean def:bvp-problem
+:::
+
 ::: definition def:bvp-separated (Điều kiện biên tách)
 Các điều kiện của một bài toán biên là **điều kiện biên tách** khi điều kiện thứ nhất chỉ liên quan tới đầu mút $a$ và điều kiện thứ hai chỉ liên quan tới đầu mút $b$:
 $$ \alpha_0 \, y(a) + \alpha_1 \, y'(a) = \gamma_a , \qquad \beta_0 \, y(b) + \beta_1 \, y'(b) = \gamma_b , $$ {#eq:bvp-separated}
 với $(\alpha_0, \alpha_1) \ne (0, 0)$ và $(\beta_0, \beta_1) \ne (0, 0)$. Chúng là điều kiện Dirichlet khi $\alpha_1 = \beta_1 = 0$, các điều kiện cố định giá trị tại hai đầu, và là điều kiện Neumann khi $\alpha_0 = \beta_0 = 0$, các điều kiện cố định hệ số góc.
+:::
+
+::: lean def:bvp-separated
 :::
 
 Các điều kiện tách còn lại, với cả hai hệ số khác không, thường được gọi là điều kiện Robin. Với thanh, $u'(1) + h u(1) = 0$ với $h > 0$ nói rằng đầu mút truyền nhiệt cho không khí với tốc độ tỉ lệ với nhiệt độ của nó. Các điều kiện tuần hoàn $y(a) = y(b)$ và $y'(a) = y'(b)$ không tách, vì mỗi điều kiện liên quan tới cả hai đầu. Chúng mô tả một vòng, nơi $a$ và $b$ là cùng một điểm.

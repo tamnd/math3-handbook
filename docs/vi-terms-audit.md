@@ -1312,6 +1312,22 @@ F6 Chapter 11 (Kan extensions) chose these words. The registry gives mở rộng
 | full subposet; permutation module | tập sắp thứ tự bộ phận con đầy; môđun hoán vị |
 | cone point, apex; compatible family | đỉnh nón, đỉnh; họ tương thích |
 
+F6 Chapter 12 (presheaves and sheaves) chose these words. The registry gives phạm trù các tập mở, lát cắt của tiền bó, ánh xạ thu hẹp, bó, tiên đề dán, thớ, mầm, không gian étalé, bó hằng, bó hằng địa phương, bó hóa, bó chọc trời, ảnh trực tiếp của bó and ảnh ngược của bó. The registry vi of restriction-map was ánh xạ hạn chế; it now says ánh xạ thu hẹp, as the rule for restriction asks.
+
+| English | Vietnamese |
+|---|---|
+| span space; span of sets | không gian span; span tập hợp |
+| cover; empty cover; basic open set | phủ; phủ rỗng; tập mở cơ sở |
+| compatible family; agree on overlaps; locality | họ tương thích; trùng nhau trên các phần giao; tính địa phương |
+| sheet (of an étalé space); lift (of an arc); lift (of a path) | tầng; phần nâng; phép nâng |
+| presheaf quotient; presheaf cokernel; sheaf cohomology | tiền bó thương; đối hạt nhân tiền bó; đối đồng điều bó |
+| helix; open arc; winding number | đường xoắn ốc; cung mở; số vòng quấn |
+| index category; filtered category; forgetful functor | phạm trù chỉ số; phạm trù lọc; hàm tử quên |
+| push forward; pull back; double colimit | đẩy tới; kéo lùi; đối giới hạn kép |
+| coherent sheaves; schemes; spectral sequence | bó mạch lạc; lược đồ; dãy phổ |
+| unit (of a ring); proper ideal; ring homomorphism | phần tử khả nghịch; iđêan thực sự; đồng cấu vành |
+| Talk about it | Cùng trao đổi |
+
 ### 5.7 Modules (A6)
 
 The A6 front matter chose these words. They are not registry concepts. When the A6 chapters make some of them registry concepts, the registry term rules.
@@ -1893,6 +1909,23 @@ D4 Chapter 2 (alterations and deletion) chose these words. The registry gives ph
 | multigraph; multiplicity; bisector line | đa đồ thị; bội; đường trung trực |
 | falling power | lũy thừa giảm |
 
+D4 Chapter 3 (the second moment method) chose these words. The registry gives phương pháp mômen bậc hai (the registry had mô-men; it now says mômen, as every other entry does), với xác suất cao, bất đẳng thức Paley-Zygmund, tập có tổng tập con phân biệt and tập trung tại hai điểm.
+
+| English | Vietnamese |
+|---|---|
+| least largest element; Conway and Guy sets | phần tử lớn nhất tối thiểu; các tập của Conway và Guy |
+| spread; samples; true value | độ phân tán; mẫu; giá trị thực |
+| 4-set (of vertices); k-set; spans a copy | tập 4 đỉnh; tập $k$ phần tử; sinh ra một bản sao |
+| clique of size k; color class; branch and bound | clique có $k$ đỉnh; lớp màu; nhánh và cận |
+| densest part; dense part; pendant edge | phần đặc nhất; phần đặc; cạnh treo |
+| small subgraphs; automorphism; overlap | đồ thị con nhỏ; tự đẳng cấu; phần giao |
+| binomial law; normal law; Poisson law | phân phối nhị thức; phân phối chuẩn; phân phối Poisson |
+| central limit theorem; method of moments; Janson inequalities | định lý giới hạn trung tâm; phương pháp mômen; các bất đẳng thức Janson |
+| almost all; exponentially small; in probability | hầu hết; nhỏ theo hàm mũ; theo xác suất |
+| counted with multiplicity; normal order | tính cả bội; bậc chuẩn |
+| run of heads; tails; toss | chuỗi mặt ngửa liên tiếp; mặt sấp; lần tung |
+| identity; transposition; cycle of length 2 | phép đồng nhất; phép chuyển vị; chu trình độ dài 2 |
+
 ### 5.11 Type theory (F7)
 
 F7 Chapter 11 (identity types) chose these words. The registry gives kiểu đồng nhất, quy nạp đường, tiên đề K, mô hình grupoit, kiểu co rút được, tiên đề đơn trị, lý thuyết kiểu đồng luân, hàm khử and dạng chuẩn tắc. The kernel is nhân kiểm tra (registry proof-kernel); Chapters 1 to 10 still say hạt nhân in places, and the univalence axiom is tiên đề đơn trị.
@@ -1933,3 +1966,20 @@ F7 Chapter 12 (the Lean kernel) chose these words. The front and back matter now
 | toolchain; header; replay; spine; fragment | bộ công cụ; phần đầu tệp; chạy lại; xương sống; mảnh |
 | compiler; cache; metadata; ill-typed | trình biên dịch; bộ nhớ đệm; siêu dữ liệu; định kiểu sai |
 | verified kernel; reference manual | nhân kiểm tra đã được kiểm chứng; tài liệu tham khảo |
+
+F7 Chapter 13 (consistency and strength) chose these words. The registry gives phi mâu thuẫn tương đối, độ mạnh phi mâu thuẫn, tính chính tắc and mô hình tập hợp. The ZF axioms keep their F3 names (tiên đề mở rộng, tiên đề cặp, tiên đề tách, tiên đề tập lũy thừa), and well-founded trees stay cây bị chặn dưới tốt as in Chapter 8.
+
+| English | Vietnamese |
+|---|---|
+| equiconsistent; consistent relative to S | phi mâu thuẫn ngang nhau; phi mâu thuẫn so với S |
+| falsity; closed proof; sentence (of arithmetic) | mệnh đề sai; chứng minh đóng; câu |
+| shape lemma; existence property; disjunction property | bổ đề hình dạng; tính chất tồn tại; tính chất tuyển |
+| witness; major premise; reduct; common reduct | nhân chứng; tiền đề chính; kết quả rút gọn; hạng thức rút gọn chung |
+| subject reduction; provably total | tính bảo toàn kiểu qua rút gọn; chứng minh được là toàn phần |
+| decidable set of axioms; derivability conditions | tập tiên đề quyết định được; các điều kiện suy dẫn được |
+| ladder; rung; interleave | chiếc thang; bậc; đan xen |
+| Grothendieck universe; strong limit cardinal | vũ trụ Grothendieck; bản số giới hạn mạnh |
+| constructive set theory; bar induction; Δ^1_2 comprehension | lý thuyết tập hợp kiến thiết; quy nạp thanh; tiên đề hiểu Δ^1_2 |
+| forcing; independence results; foundations | phương pháp cưỡng bức; các kết quả độc lập; nền tảng |
+| type-theoretic description / choice (TTDA, TTCA) | tiên đề mô tả; tiên đề chọn |
+| membership; bounded quantifier; successor of a set | quan hệ thuộc; lượng từ bị chặn; tập kế tiếp |

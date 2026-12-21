@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.63pt" height="152.95pt" viewBox="0 0 327.63 152.95">
-<!-- figure a5-ftgt-zeta7-preview from figs/A5/a5-ftgt-zeta7-preview.py, function preview; no label -->
-<metadata id="m3-figure">{"name": "a5-ftgt-zeta7-preview", "source": "figs/A5/a5-ftgt-zeta7-preview.py", "function": "preview", "labels": [], "sha256": "eed83afb26c24aaf31e8a2ada75c73ba77e19196807957fca7d4d927fadafc04", "alt": "Two diamonds side by side. Left, the subgroups of the unit group mod 7: the trivial group at the top, the subgroups {1, 6} of order 2 and {1, 2, 4} of order 3 in the middle, the whole group at the bottom. Right, the fields: Q of zeta at the top, Q of zeta plus zeta inverse of degree 3 and Q of root minus 7 of degree 2 in the middle, Q at the bottom. Edges are marked 2 or 3, and the arrow between the diamonds marks the correspondence."}</metadata>
+<!-- figure a5-ftgt-zeta7-preview from figs/A5/a5-ftgt-zeta7-preview.py, function preview; fig:ftgt-zeta7-preview -->
+<metadata id="m3-figure">{"name": "a5-ftgt-zeta7-preview", "source": "figs/A5/a5-ftgt-zeta7-preview.py", "function": "preview", "labels": ["fig:ftgt-zeta7-preview"], "sha256": "eed83afb26c24aaf31e8a2ada75c73ba77e19196807957fca7d4d927fadafc04", "alt": "Two diamonds side by side. Left, the subgroups of the unit group mod 7: the trivial group at the top, the subgroups {1, 6} of order 2 and {1, 2, 4} of order 3 in the middle, the whole group at the bottom. Right, the fields: Q of zeta at the top, Q of zeta plus zeta inverse of degree 3 and Q of root minus 7 of degree 2 in the middle, Q at the bottom. Edges are marked 2 or 3, and the arrow between the diamonds marks the correspondence."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

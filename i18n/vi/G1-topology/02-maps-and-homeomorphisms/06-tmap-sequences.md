@@ -1,7 +1,7 @@
 ---
 title: Dãy và tính liên tục
 source: content/G1-topology/02-maps-and-homeomorphisms/06-tmap-sequences.md
-source_hash: "97add47b"
+source_hash: "6843fa7a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $f \colon X \to Y$ liên tục tại $x$, và cho $x_n \to x$ trong $X$ (@de
 
 ::: proof
 Cho $V$ là một lân cận của $f(x)$. Có một lân cận $U$ của $x$ với $f(U) \subseteq V$. Có một $N$ sao cho $x_n \in U$ với $n \ge N$, và khi đó $f(x_n) \in V$ với $n \ge N$.
+:::
+
+::: lean prop:tmap-sequential
 :::
 
 Chiều ngược lại không đúng. Chứng minh của nó trong N3 dùng các hình cầu bán kính $1/n$ quanh một điểm, một họ đếm được các lân cận co lại về điểm đó. Có những không gian không có họ như vậy.

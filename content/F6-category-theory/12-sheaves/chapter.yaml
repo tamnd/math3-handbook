@@ -1,0 +1,5 @@
+title: Presheaves and sheaves on a topological space
+budget: 32
+concepts: [open-set-category, presheaf-section, restriction-map, sheaf, gluing-axiom, stalk, germ, etale-space, constant-sheaf, locally-constant-sheaf, sheafification, skyscraper-sheaf, direct-image-sheaf, inverse-image-sheaf]
+figures: [f6-shv-opening, f6-shv-open-sets, f6-shv-presheaf, f6-shv-equalizer, f6-shv-stalk, f6-shv-etale, f6-shv-covering, f6-shv-sheafification, f6-shv-skyscraper, f6-shv-images]
+sources: [leray1946, godement1958, serre1955, tennison1975, maclanemoerdijk1992, mathlib2026]

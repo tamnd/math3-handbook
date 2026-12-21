@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N4-ordinary-differential-equations/05-variable-coefficients/exercises.md
-source_hash: "0a1cab68"
+source_hash: "efb7811d"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ Tính $\Delta$ cho phương trình Mathieu với $a = 1$ và $q = 0.05, 0.1, 0.2
 
 ::: exercise exr:lvar-lean {level=2 lean=true}
 Chứng minh trong Lean rằng $\det \begin{bmatrix} e^t & e^{2t} \\ e^t & 2e^{2t} \end{bmatrix} = e^{3t}$ với mọi $t$ thực, tức là định thức Wronski của @exr:lvar-wronskian-exp.
+:::
+
+::: lean exr:lvar-lean
 :::
 
 ::: exercise exr:lvar-normal-form {level=3}

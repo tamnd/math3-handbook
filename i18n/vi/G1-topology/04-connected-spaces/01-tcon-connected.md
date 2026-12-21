@@ -1,7 +1,7 @@
 ---
 title: Không gian liên thông
 source: content/G1-topology/04-connected-spaces/01-tcon-connected.md
-source_hash: "6448902f"
+source_hash: "6d68d541"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ N3 định nghĩa một phép tách của một không gian mêtric bằng các 
 
 ::: definition def:tcon-connected (Không gian liên thông)
 Cho $X$ là một không gian tôpô. Một phép tách của $X$ là một cặp $(U, V)$ các tập mở khác rỗng rời nhau với $U \cup V = X$. Không gian $X$ là **liên thông** khi nó không có phép tách nào. Một tập con của $X$ là liên thông khi nó liên thông như một không gian con.
+:::
+
+::: lean def:tcon-connected
 :::
 
 Với một không gian mêtric, đây là @def:mcon-connected, vì hai định nghĩa dùng cùng các tập mở. Theo @def:spq-subspace, một tập con $A$ của $X$ không liên thông đúng khi có các tập mở $U$ và $V$ của $X$ cùng giao $A$, với $A \subseteq U \cup V$ và $A \cap U \cap V = \varnothing$. @fig:tcon-separation vẽ một cặp như thế. Các tập $U$ và $V$ có thể giao nhau bên ngoài $A$.
@@ -30,6 +33,9 @@ Với một không gian tôpô $X$, các điều sau tương đương.
 Nếu $(U, V)$ là một phép tách thì $U$ mở, và đóng vì là phần bù của $V$. Ngược lại, nếu $U$ vừa mở vừa đóng với $U \ne \varnothing, X$ thì $(U, X \setminus U)$ là một phép tách. Vậy 1 và 2 tương đương. Một ánh xạ liên tục $g \colon X \to \{ 0, 1 \}$ cho tập vừa mở vừa đóng $g^{-1}(0)$, và một tập vừa mở vừa đóng $U$ cho ánh xạ liên tục bằng $0$ trên $U$ và bằng $1$ ngoài $U$. Vậy 2 và 3 tương đương.
 :::
 
+::: lean prop:tcon-clopen
+:::
+
 Ta gọi một tập vừa mở vừa đóng là một tập clopen. Vài ví dụ:
 
 - Một không gian thô là liên thông, vì các tập mở duy nhất của nó là $\varnothing$ và $X$. Không gian Sierpiński $\{ 0, 1 \}$ với các tập mở $\varnothing$, $\{ 1 \}$ và $\{ 0, 1 \}$ cũng vậy, vì $\{ 1 \}$ không đóng.
@@ -47,6 +53,9 @@ Cho $f \colon X \to Y$ liên tục và cho $A \subseteq X$ liên thông. Khi đ�
 Cho $g \colon f(A) \to \{ 0, 1 \}$ liên tục. Khi đó $g \circ f$ liên tục trên $A$, nên nó là hằng, và $g$ là hằng vì mỗi điểm của $f(A)$ có dạng $f(a)$.
 :::
 
+::: lean thm:tcon-image
+:::
+
 Vậy tính liên thông là một tính chất tôpô: một không gian đồng phôi với một không gian liên thông thì liên thông. Một thương của một không gian liên thông là liên thông, vì nó là ảnh của ánh xạ thương. Đường tròn, mặt xuyến và mặt phẳng xạ ảnh của Chương 3 liên thông vì lý do này.
 
 ::: theorem thm:tcon-union (Hợp của các tập liên thông)
@@ -56,6 +65,9 @@ Vậy tính liên thông là một tính chất tôpô: một không gian đồn
 
 ::: proof
 Với phần 1, cho $g$ là một ánh xạ liên tục từ $B = \bigcup_i A_i$ vào $\{ 0, 1 \}$. Trên mỗi $A_i$, nó là hằng với giá trị $g(p)$, nên nó là hằng trên $B$. Phần 2 là @exr:tcon-union-proof.
+:::
+
+::: lean thm:tcon-union
 :::
 
 @fig:tcon-chain vẽ hai phần này. Ở phần 2, các tập không nhất thiết có một điểm chung.
@@ -70,6 +82,9 @@ Cho $A$ là một tập con liên thông của $X$ và cho $A \subseteq B \subse
 
 ::: proof
 Cho $g \colon B \to \{ 0, 1 \}$ liên tục, và giả sử $g$ nhận giá trị $0$ trên $A$ và không là hằng trên $B$. Tập $W = g^{-1}(1)$ mở trong $B$, nên $W = B \cap U$ với một tập mở $U$ của $X$. Một điểm $b \in W$ nằm trong $\overline{A}$, nên tập mở $U$ quanh $b$ giao $A$. Tại một điểm của $A \cap U$, giá trị của $g$ là $1$, điều này sai. Vậy $g$ là hằng trên $B$.
+:::
+
+::: lean thm:tcon-closure
 :::
 
 Chứng minh trong N3 dùng dãy. Ở đây ta dùng tập mở, vì trong một không gian tôpô, dãy không nhất thiết tìm được bao đóng.

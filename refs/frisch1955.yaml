@@ -1,0 +1,10 @@
+key: frisch1955
+type: report
+authors: [Ragnar Frisch]
+title: The logarithmic potential method of convex programming
+publisher: Universitetets socialøkonomiske institutt
+address: Oslo
+year: 1955
+url: https://books.google.com/books/about/The_Logarithmic_Potential_Method_of_Conv.html?id=MMEtGwAACAAJ
+open: false
+note: Memorandum of 13 May 1955, 35 pages. Proposes to add a multiple of the sum of the logarithms of the slacks to the objective, the logarithmic barrier.

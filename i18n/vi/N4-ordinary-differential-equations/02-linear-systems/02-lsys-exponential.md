@@ -1,7 +1,7 @@
 ---
 title: Hàm mũ giải hệ
 source: content/N4-ordinary-differential-equations/02-linear-systems/02-lsys-exponential.md
-source_hash: "125cf382"
+source_hash: "1e46143e"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \frac{(A + B)^k}{k!} = \sum_{j = 0}^{k} \frac{A^j}{j!} \cdot \frac{B^{k - j}}
 và $\sum_k (A + B)^k/k!$ là tích Cauchy của hai chuỗi $\sum_j A^j/j!$ và $\sum_m B^m/m!$. Cả hai chuỗi đều hội tụ tuyệt đối. Chứng minh của @thm:cauchy-product vẫn đúng nguyên vẹn cho các chuỗi ma trận hội tụ tuyệt đối, với chuẩn thay cho giá trị tuyệt đối và $\lVert XY \rVert \le \lVert X \rVert \lVert Y \rVert$ thay cho $|xy| = |x||y|$. Vậy tích Cauchy hội tụ tới tích của hai tổng, $e^A e^B$.
 :::
 
+::: lean lem:lsys-exp-commute
+:::
+
 Với mọi $s$ và $t$, các ma trận $sA$ và $tA$ giao hoán, nên bổ đề cho
 $$ e^{(s + t)A} = e^{sA} e^{tA}, \qquad e^{tA} e^{-tA} = e^{0} = I . $$ {#eq:lsys-group}
 Vậy mỗi $e^{tA}$ khả nghịch, với nghịch đảo $e^{-tA}$. Họ $t \mapsto e^{tA}$ biến tổng các thời điểm thành tích các ma trận, như $e^{ta}$ làm với các số. @pit:dyn-exp-sum đã chỉ ra rằng bổ đề sai nếu không có $AB = BA$.
@@ -45,6 +48,9 @@ $$ \frac{e^{(t + h)A} - e^{tA}}{h} = e^{tA} \, \frac{e^{hA} - I}{h} = \frac{e^{h
 và các vế phải dần tới $e^{tA}A$ và $Ae^{tA}$. Phép nhân với ma trận cố định $e^{tA}$ là liên tục, nên các giới hạn tồn tại và bằng nhau.
 :::
 
+::: lean prop:lsys-exp-derivative
+:::
+
 ## Sự tồn tại và tính duy nhất
 
 ::: theorem thm:lsys-exp-solution (Nghiệm của $\mathbf{x}' = A\mathbf{x}$)
@@ -59,6 +65,9 @@ Theo @prop:lsys-exp-derivative và quy tắc dây chuyền, $\mathbf{x}'(t) = Ae
 Cho $\mathbf{y}$ là một nghiệm trên $J$ với $\mathbf{y}(t_0) = \mathbf{x}_0$, và đặt $\mathbf{z}(t) = e^{-(t - t_0)A}\mathbf{y}(t)$. Quy tắc tích đúng cho một hàm ma trận nhân với một hàm vectơ, với các thừa số giữ nguyên thứ tự, vì mỗi phần tử là một tổng các tích của các hàm thực. Do đó
 $$ \mathbf{z}'(t) = -Ae^{-(t - t_0)A}\mathbf{y}(t) + e^{-(t - t_0)A}A\mathbf{y}(t) = \mathbf{0} , $$
 vì $A$ giao hoán với $e^{-(t - t_0)A}$. Mỗi phần tử của $\mathbf{z}$ có đạo hàm $0$ trên khoảng $J$, nên $\mathbf{z}$ là hằng, $\mathbf{z}(t) = \mathbf{z}(t_0) = \mathbf{x}_0$. Nhân với $e^{(t - t_0)A}$: $\mathbf{y}(t) = \mathbf{x}(t)$.
+:::
+
+::: lean thm:lsys-exp-solution
 :::
 
 Chứng minh không cần định lý Picard và Lindelöf, cũng không cần một hằng số Lipschitz, và nó cho nhiều hơn định lý đó: nghiệm tồn tại với mọi $t$. Một hệ phi tuyến có thể mất nghiệm trong thời gian hữu hạn, như $y' = y^2$, và Chương 3 nghiên cứu khi nào điều này xảy ra. Một hệ tuyến tính thì không thể: theo @eq:lsys-exp-bound, $\lVert \mathbf{x}(t) \rVert \le e^{|t - t_0| \lVert A \rVert} \lVert \mathbf{x}_0 \rVert$, nên một nghiệm tăng nhiều nhất theo hàm mũ.

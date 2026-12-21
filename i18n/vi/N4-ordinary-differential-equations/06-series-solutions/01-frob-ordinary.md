@@ -1,7 +1,7 @@
 ---
 title: Nghiệm dạng chuỗi lũy thừa
 source: content/N4-ordinary-differential-equations/06-series-solutions/01-frob-ordinary.md
-source_hash: "2e8f0d77"
+source_hash: "0fda378c"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Vế phải chỉ chứa $a_0, \dots, a_{k+1}$, nên một lần nữa $a_0$ và
 
 ::: definition def:frob-ordinary-point (Điểm thường)
 Một điểm $t_0$ là một **điểm thường** của @eq:frob-second-order nếu $p$ và $q$ giải tích tại $t_0$, tức là chúng được cho bởi các chuỗi lũy thừa theo $t - t_0$ với bán kính hội tụ dương. Một điểm không phải là điểm thường là một điểm kỳ dị.
+:::
+
+::: lean def:frob-ordinary-point
 :::
 
 Với một phương trình $P(t) y'' + Q(t) y' + R(t) y = 0$ có các hệ số đa thức, ta chia cho $P$. Một điểm với $P(t_0) \ne 0$ là điểm thường, vì khi đó $Q/P$ và $R/P$ giải tích tại $t_0$ ([[analytic-function|hàm giải tích]]). Một không điểm của $P$ nói chung là một điểm kỳ dị. Với phương trình Legendre $(1 - t^2) y'' - 2t y' + 2y = 0$ của @ex:lvar-legendre, các điểm $\pm 1$ là kỳ dị và mọi điểm khác là điểm thường.

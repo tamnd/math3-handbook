@@ -8,8 +8,14 @@ For metric spaces N3 proved that compactness by covers and compactness by sequen
 A topological space $X$ is **limit point compact** when each infinite subset of $X$ has a limit point in $X$.
 :::
 
+::: lean def:tcpt-limit-point-compact
+:::
+
 ::: definition def:tcpt-countably-compact (Countably compact space)
 A topological space $X$ is **countably compact** when each countable open cover of $X$ has a finite subcover.
+:::
+
+::: lean def:tcpt-countably-compact
 :::
 
 A space is sequentially compact when each sequence in it has a convergent subsequence, as in @def:cpt-sequentially-compact, with convergence in the sense of @def:tsp-convergence.
@@ -28,6 +34,9 @@ Let $X$ be a topological space.
 2. Let $A$ be an infinite set with no limit point. Take distinct points $b_1, b_2, \dots$ of $A$, and let $B$ be the set of them. Then $B$ has no limit point either, so it is closed, and each $b_n$ has an open set $V_n$ with $V_n \cap B = \{ b_n \}$. The sets $X \setminus B$ and $V_1, V_2, \dots$ form a countable open cover, and no finite part of it covers $B$.
 3. Let $U_1, U_2, \dots$ be an open cover with no finite subcover, and choose $x_n \notin U_1 \cup \dots \cup U_n$ as before. Each point lies in some $U_N$, and then it differs from $x_n$ for all $n \ge N$. So no point is equal to infinitely many terms, and the set $A$ of the points $x_n$ is infinite. Let $x$ be a limit point of $A$, and take $N$ with $x \in U_N$. The finite set $F = \{ x_1, \dots, x_{N - 1} \} \setminus \{ x \}$ is closed, since points are closed in a Hausdorff space. So $U_N \setminus F$ is an open set about $x$, and it holds no point of $A$ other than $x$. This is not possible for a limit point of $A$.
 4. By @thm:cpt-sequential-equivalence and parts 1 and 2, it is enough to show that a limit point compact metric space is sequentially compact. If a sequence takes some value infinitely often, then it has a constant subsequence. If not, then its set of values is infinite and has a limit point $x$. Each ball $B(x, 1/k)$ holds infinitely many terms, so we can choose $n_1 < n_2 < \cdots$ with $d(x_{n_k}, x) < 1/k$.
+:::
+
+::: lean thm:tcpt-variants
 :::
 
 @fig:tcpt-variants shows the four forms with the arrows of the theorem, and an example on each arrow that fails. Let $Y = \{ a, b \}$ have the indiscrete topology, and let $X = \mathbb{N} \times Y$. Each nonempty subset of $X$ has a limit point: the point $(n, b)$ is a limit point of each set that contains $(n, a)$, and $(n, a)$ is a limit point of each set that contains $(n, b)$. But the sets $\{ n \} \times Y$ form a countable open cover with no finite subcover. So $X$ is limit point compact and not countably compact. Part 3 shows that such an example cannot be a Hausdorff space.
