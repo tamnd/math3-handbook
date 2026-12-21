@@ -17,8 +17,6 @@ The **Taylor method** of order $p$ is the one-step method with
 $$ \Phi(t, y; h) = \sum_{k = 1}^{p} \frac{h^{k - 1}}{k!} f^{[k - 1]}(t, y) , \qquad y_{n + 1} = y_n + h f(t_n, y_n) + \frac{h^{2}}{2} f^{[1]}(t_n, y_n) + \dots + \frac{h^{p}}{p!} f^{[p - 1]}(t_n, y_n) . $$ {#eq:osm-taylor}
 :::
 
-For $p = 1$ it is Euler's method.
-
 ::: proposition prop:osm-taylor-order (Order of Taylor methods)
 If $f$ has continuous partial derivatives of all orders up to $p$ on $[t_0, T] \times \mathbb{R}^{n}$, the Taylor method of order $p$ has order $p$.
 :::
@@ -39,9 +37,9 @@ For the scalar equation the next derivative is already long:
 $$ f^{[2]} = f_{tt} + 2 f_{ty} f + f_{yy} f^{2} + f_y (f_t + f_y f) . $$
 The number of terms grows fast with $k$, and for a system each term is a vector built from Jacobians and higher derivative tensors of $f$. A program for a Taylor method of high order therefore needs code for these derivatives. It cannot work with a black box that only returns $f(t, y)$, which is what most programs offer.
 
-There is a way around the formulas. [Automatic differentiation]{.idx} computes the Taylor coefficients of $y(t_n + s) = \sum_{k} a_k s^{k}$ directly from the program for $f$, by rules for sums, products and the standard functions [@griewank2008]. For $y' = y^{2}$ the rule for a product gives
+[Automatic differentiation]{.idx} computes the Taylor coefficients of $y(t_n + s) = \sum_{k} a_k s^{k}$ directly from the program for $f$, by rules for sums, products and the standard functions [@griewank2008]. For $y' = y^{2}$ the rule for a product gives
 $$ (k + 1) \, a_{k + 1} = \sum_{j = 0}^{k} a_j a_{k - j} , \qquad a_0 = y_n , $$
-so the coefficients up to degree $p$ cost $O(p^{2})$ operations, and no formula for $f^{[k]}$ is needed. Taylor methods of order 20 or 30 computed this way are used where high accuracy is needed, for example for long orbits in celestial mechanics, and in interval methods that prove bounds for solutions. For most problems, the Runge-Kutta methods of the next section reach high order with values of $f$ and nothing else.
+so the coefficients up to degree $p$ cost $O(p^{2})$ operations, and no formula for $f^{[k]}$ is needed. Taylor methods of order 20 or 30 computed this way are used where high accuracy is needed, for example for long orbits in celestial mechanics, and in interval methods that prove bounds for solutions.
 
 ::: check chk:osm-taylor
 1. Write the Taylor method of order 2 for $y' = -y + t$.
