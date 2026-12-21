@@ -20,7 +20,7 @@ Chương 10 xây dựng các đường cong có phép nhân phức mà Atkin và
 
 ## Sách khác
 
-[@washington2008, Chapters 5 to 7] trình bày logarit rời rạc trên đường cong, các tấn công vào nó bằng cặp Weil, ECM và ECPP, ở mức độ của chương này. [@crandall2005, Chapter 7] trình bày ECM, ECPP và số học nhanh từ phía tính toán, với nhiều chi tiết cài đặt. [@knuth1997, Section 3.1] phân tích các ánh xạ ngẫu nhiên, và do đó phương pháp rho.
+[@washington2008, Chapters 5 to 7] trình bày logarit rời rạc trên đường cong, các tấn công vào nó bằng cặp ghép Weil, ECM và ECPP, ở mức độ của chương này. [@crandall2005, Chapter 7] trình bày ECM, ECPP và số học nhanh từ phía tính toán, với nhiều chi tiết cài đặt. [@knuth1997, Section 3.1] phân tích các ánh xạ ngẫu nhiên, và do đó phương pháp rho.
 
 Trong Mathlib [@mathlib2026], các điểm của một đường cong tạo thành `WeierstrassCurve.Affine.Point`, một `AddCommGroup`, nên $nP$ là `n • P` với `nsmul`. Tọa độ Jacobi là `WeierstrassCurve.Jacobian.Point`. Các định lý về ECM và ECPP của chương này chưa có trong Mathlib.
 
