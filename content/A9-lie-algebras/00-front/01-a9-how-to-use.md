@@ -76,7 +76,7 @@ All Lie algebras are over a field $k$, and from Chapter 4 on over $\mathbb{C}$ u
 
 $\mathfrak{h}$ is a Cartan subalgebra, $\Phi$ the set of roots and $L_\alpha$ the root space of a root $\alpha$. $\langle \beta, \alpha \rangle = 2(\beta, \alpha)/(\alpha, \alpha)$, and $s_\alpha$ is the reflection in $\alpha$. $\alpha_1, \dots, \alpha_\ell$ are the simple roots, $\Phi^+$ the positive roots, $W$ the Weyl group, $\omega_1, \dots, \omega_\ell$ the fundamental weights and $\rho$ the Weyl vector. $U(L)$ is the universal enveloping algebra, $M(\lambda)$ the Verma module and $L(\lambda)$ its irreducible quotient.
 
-Weights are written in the basis of fundamental weights, as $(2, 2)$ for $2\omega_1 + 2\omega_2$. Cartan matrices and the numbering of simple roots follow Bourbaki: the entry $(i, j)$ is $\langle \alpha_i, \alpha_j \rangle$. The letter $h$ names the element of $\mathfrak{sl}_2$, and $\mathfrak{h}$ a Cartan subalgebra. A reference such as "A2, Theorem 5.4" points to a result of A2.
+Roots are written in the basis of simple roots, and weights in the basis of fundamental weights, as $(2, 2)$ for $2\omega_1 + 2\omega_2$. Cartan matrices and the numbering of simple roots follow Bourbaki: the entry $(i, j)$ is $\langle \alpha_i, \alpha_j \rangle$. The letter $h$ names the element of $\mathfrak{sl}_2$, and $\mathfrak{h}$ a Cartan subalgebra. A reference such as "A2, Theorem 5.4" points to a result of A2.
 
 ## The five parts
 
@@ -95,8 +95,8 @@ Part V, Chapters 10 to 12, is about modules. Chapter 10 builds the universal env
 You can read the book in order. The paths below are shorter, and each one leads to a group of later books. The program of @fig:a9-chapter-graph checks that each path holds every chapter that its chapters use.
 
 - The core, for every reader: Chapters 1 to 6.
-- The path to the milestone, and to A11 Algebraic Groups and A19 Quiver Representations: the core, then Chapters 7, 8 and 9.
-- The path to G12 Lie Groups: the core, then Chapters 7, 8, 10, 11 and 12.
+- The path to the milestone, and to A11 Algebraic Groups and A19 Quiver Representations: the core, then Chapters 7, 8 and 9. Section 9.7 states what a Lie algebra with generators and relations is, and Section 10.6 builds the free Lie algebra behind it.
+- The path to G12 Lie Groups: the core, then Chapters 7, 8, 10, 11 and 12. Sections 11.2, 11.7 and 12.7 quote the Cartan matrices and the exceptional types of Chapter 9, which the tables of Section 9.2 give.
 - The path to A20 Kac-Moody Algebras, F25 Tensor Categories, A28 Tensor Rank and C14 Quantum Mechanics: Chapters 1 to 12, in order.
 - The path for a reader who wants the theory of $\mathfrak{sl}_2$ first: Chapters 1 and 2, then Sections 10.1 to 10.5 on the universal enveloping algebra of $\mathfrak{sl}_2$.
 - A course of one semester: Chapters 1 to 7.

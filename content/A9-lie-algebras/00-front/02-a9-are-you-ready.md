@@ -20,7 +20,7 @@ If you get 12 or more right, start with Chapter 1. If you miss a question, read 
 7. Find the derived series of the symmetric group $S_4$.
 8. Find the lower central series of the dihedral group $D_4$ of order 8.
 9. Show that $S_3$ is solvable and not nilpotent.
-10. Find the order of the group of all symmetries of the cube in $\mathbb{R}^3$, the rotations and the reflections together.
+10. Find the order of the group of all symmetries of the cube in $\mathbb{R}^3$, the rotations and the symmetries that reverse orientation together.
 11. Give a presentation of the dihedral group $D_3$ of order 6 by two generators that are reflections.
 
 ## Modules

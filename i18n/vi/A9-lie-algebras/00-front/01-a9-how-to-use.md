@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/A9-lie-algebras/00-front/01-a9-how-to-use.md
-source_hash: "2027ff88"
+source_hash: "ec490990"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Mọi đại số Lie đều trên một trường $k$, và từ Chương 4 tr�
 
 $\mathfrak{h}$ là một đại số con Cartan, $\Phi$ là tập các nghiệm và $L_\alpha$ là không gian nghiệm của một nghiệm $\alpha$. $\langle \beta, \alpha \rangle = 2(\beta, \alpha)/(\alpha, \alpha)$, và $s_\alpha$ là phép phản xạ theo $\alpha$. $\alpha_1, \dots, \alpha_\ell$ là các nghiệm đơn, $\Phi^+$ là các nghiệm dương, $W$ là nhóm Weyl, $\omega_1, \dots, \omega_\ell$ là các trọng cơ bản và $\rho$ là vectơ Weyl. $U(L)$ là đại số bao phổ dụng, $M(\lambda)$ là môđun Verma và $L(\lambda)$ là thương bất khả quy của nó.
 
-Các trọng được viết trong cơ sở các trọng cơ bản, như $(2, 2)$ cho $2\omega_1 + 2\omega_2$. Các ma trận Cartan và cách đánh số các nghiệm đơn theo Bourbaki: phần tử $(i, j)$ là $\langle \alpha_i, \alpha_j \rangle$. Chữ $h$ là tên của phần tử của $\mathfrak{sl}_2$, và $\mathfrak{h}$ là một đại số con Cartan. Một tham chiếu như "A2, Định lý 5.4" chỉ đến một kết quả của A2.
+Các nghiệm được viết trong cơ sở các nghiệm đơn, và các trọng trong cơ sở các trọng cơ bản, như $(2, 2)$ cho $2\omega_1 + 2\omega_2$. Các ma trận Cartan và cách đánh số các nghiệm đơn theo Bourbaki: phần tử $(i, j)$ là $\langle \alpha_i, \alpha_j \rangle$. Chữ $h$ là tên của phần tử của $\mathfrak{sl}_2$, và $\mathfrak{h}$ là một đại số con Cartan. Một tham chiếu như "A2, Định lý 5.4" chỉ đến một kết quả của A2.
 
 ## Năm phần
 
@@ -99,8 +99,8 @@ Phần V, gồm các Chương 10 đến 12, bàn về môđun. Chương 10 dựn
 Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn, và mỗi lộ trình dẫn đến một nhóm các cuốn sách sau. Chương trình của @fig:a9-chapter-graph kiểm tra rằng mỗi lộ trình chứa mọi chương mà các chương của nó dùng.
 
 - Phần lõi, cho mọi bạn đọc: các Chương 1 đến 6.
-- Lộ trình đến cột mốc, và đến A11 Nhóm đại số và A19 Biểu diễn quiver: phần lõi, rồi các Chương 7, 8 và 9.
-- Lộ trình đến G12 Nhóm Lie: phần lõi, rồi các Chương 7, 8, 10, 11 và 12.
+- Lộ trình đến cột mốc, và đến A11 Nhóm đại số và A19 Biểu diễn quiver: phần lõi, rồi các Chương 7, 8 và 9. Mục 9.7 phát biểu thế nào là một đại số Lie cho bởi phần tử sinh và hệ thức, và Mục 10.6 dựng đại số Lie tự do đứng sau nó.
+- Lộ trình đến G12 Nhóm Lie: phần lõi, rồi các Chương 7, 8, 10, 11 và 12. Các Mục 11.2, 11.7 và 12.7 dẫn các ma trận Cartan và các kiểu ngoại lệ của Chương 9, có trong các bảng của Mục 9.2.
 - Lộ trình đến A20 Đại số Kac-Moody, F25 Phạm trù tensor, A28 Hạng tensor và C14 Cơ học lượng tử: các Chương 1 đến 12, theo thứ tự.
 - Lộ trình cho bạn đọc muốn học lý thuyết của $\mathfrak{sl}_2$ trước: các Chương 1 và 2, rồi các Mục 10.1 đến 10.5 về đại số bao phổ dụng của $\mathfrak{sl}_2$.
 - Một khóa học một học kỳ: các Chương 1 đến 7.

@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/A9-lie-algebras/99-back/02-a9-where-next.md
-source_hash: "96080230"
+source_hash: "32217d1a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Mục 1.9 đã nối một nhóm ma trận với đại số Lie của nó, khô
 
 ## A11 Nhóm đại số
 
-Các nhóm $\mathrm{GL}_n$, $\mathrm{SL}_n$ và các nhóm trực giao và nhóm symplectic được xác định bởi các phương trình đa thức, nên chúng tồn tại trên mọi trường. A11 nghiên cứu các nhóm như vậy. Nó xử lý các xuyến, các nhóm con Borel, phân tích Bruhat và các nhóm rút gọn. Các hệ nghiệm của Chương 7 trở thành dữ liệu nghiệm, ghi lại thêm dàn các đặc trưng của một xuyến tối đại. Cột mốc của nó là các nhóm rút gọn chẻ ra trên một trường tương ứng một đối một với các dữ liệu nghiệm rút gọn. Trên một trường đặc số nguyên tố các môđun của các nhóm này không nửa đơn, và định lý Weyl của Chương 5 không còn đúng. Các đặc trưng của các môđun đơn của chúng vẫn chưa được biết với các số nguyên tố nhỏ. Nó cũng cần A10 Đại số đồng điều và G7 Đa tạp đại số.
+Các nhóm $\mathrm{GL}_n$, $\mathrm{SL}_n$ và các nhóm trực giao và nhóm symplectic được xác định bởi các phương trình đa thức, nên chúng tồn tại trên mọi trường. A11 nghiên cứu các nhóm như vậy. Nó xử lý các xuyến, các nhóm con Borel, phân tích Bruhat và các nhóm rút gọn. Các hệ nghiệm của Chương 7 trở thành dữ liệu nghiệm, ghi lại thêm dàn các đặc trưng của một xuyến tối đại. Cột mốc của nó là các nhóm rút gọn chẻ ra trên một trường tương ứng một đối một với các dữ liệu nghiệm rút gọn. Trên một trường đặc số nguyên tố các môđun của các nhóm này không phải đều nửa đơn, và định lý Weyl của Chương 5 không còn đúng. Các đặc trưng của các môđun đơn của chúng vẫn chưa được biết với các số nguyên tố nhỏ. Nó cũng cần A10 Đại số đồng điều và G7 Đa tạp đại số.
 
 ## A19 Biểu diễn quiver
 
@@ -22,7 +22,7 @@ Một quiver là một đồ thị có hướng, và một biểu diễn đặt 
 
 ## A20 Đại số Kac-Moody
 
-Định lý Serre trong Chương 9 dựng một đại số nửa đơn từ ma trận Cartan của nó bằng các phần tử sinh và hệ thức. A20 giữ các hệ thức và bỏ điều kiện ma trận xác định dương. Kết quả là một đại số Kac-Moody, vô hạn chiều, với các nghiệm thực và nghiệm ảo và một nhóm Weyl vô hạn. Các đại số afin trong số đó là các mở rộng tâm của các đại số vòng lặp trong một đại số Lie đơn. Đại số nhỏ nhất đến từ $\mathfrak{sl}_2 \otimes \mathbb{C}[t, t^{-1}]$, và ma trận Cartan $\begin{pmatrix} 2 & -2 \\ -2 & 2 \end{pmatrix}$ của nó có định thức 0, nên nó không nằm trong danh sách của Chương 9. Cột mốc của nó là công thức đặc trưng Weyl-Kac, mở rộng Chương 12, và các đồng nhất thức mẫu số của nó là các đồng nhất thức Macdonald.
+Định lý Serre trong Chương 9 dựng một đại số nửa đơn từ ma trận Cartan của nó bằng các phần tử sinh và hệ thức. A20 giữ các hệ thức và bỏ điều kiện ma trận xác định dương. Kết quả là một đại số Kac-Moody, vô hạn chiều, với các nghiệm thực và nghiệm ảo và một nhóm Weyl vô hạn. Các đại số afin không xoắn trong số đó được dựng từ các mở rộng tâm của các đại số vòng lặp trong một đại số Lie đơn. Đại số nhỏ nhất đến từ $\mathfrak{sl}_2 \otimes \mathbb{C}[t, t^{-1}]$, và ma trận Cartan $\begin{pmatrix} 2 & -2 \\ -2 & 2 \end{pmatrix}$ của nó có định thức 0, nên nó không nằm trong danh sách của Chương 9. Cột mốc của nó là công thức đặc trưng Weyl-Kac, mở rộng Chương 12, và các đồng nhất thức mẫu số của nó là các đồng nhất thức Macdonald.
 
 ## C14 Cơ học lượng tử
 
@@ -46,8 +46,8 @@ Mathlib có các đại số Lie của cuốn sách này, các định lý Engel
 
 ## Song song với cuốn sách này
 
-G4 Đa tạp dựng các trường vectơ bất biến trái mà Mục 1.9 dùng móc của chúng. A8 Biểu diễn của nhóm hữu hạn xử lý đặc trưng và định lý Maschke, các mô hình của các Mục 5.8 và 12.10. D2 Tổ hợp xử lý các hệ số nhị thức Gauss của Mục 2.9, và Mục 2.4 chứng minh bằng một môđun của $\mathfrak{sl}_2$ rằng chúng tăng rồi giảm.
+G4 Đa tạp dựng các trường vectơ bất biến trái mà Mục 1.9 dùng móc của chúng. A8 Biểu diễn của nhóm hữu hạn xử lý đặc trưng và định lý Maschke, các mô hình của các Mục 5.8 và 12.10. D2 Tổ hợp xử lý các hệ số nhị thức Gauss của Mục 2.9, và Mục 2.9, cùng với Mục 2.4, chỉ ra bằng một môđun của $\mathfrak{sl}_2$ rằng chúng tăng rồi giảm.
 
 ## Sách
 
-Cuốn Introduction to Lie Algebras and Representation Theory của Humphreys là giáo trình nhập môn chuẩn, và phần lớn cuốn sách này theo thứ tự của nó [@humphreys1972]. Cuốn Introduction to Lie Algebras của Erdmann và Wildon đi đến phép phân loại với nhiều ví dụ số chiều thấp [@erdmannwildon2006]. Cuốn Representation Theory của Fulton và Harris tính trọn vẹn các môđun của mỗi đại số cổ điển, với nhiều hình vẽ các trọng [@fultonharris1991]. Cuốn Algèbres de Lie semi-simples complexes của Serre là một giáo trình ngắn từ các đại số con Cartan đến định lý của Chương 9 [@serre1966]. Cuốn Groupes et algèbres de Lie, Chương 4 đến 6, của Bourbaki là tài liệu tham khảo cho hệ nghiệm và nhóm Weyl [@bourbaki1968]. Các bảng của nó cố định cách đánh số các nghiệm đơn của cuốn sách này. Cuốn Lie Algebras of Finite and Affine Type của Carter và cuốn Infinite-Dimensional Lie Algebras của Kac dẫn từ cuốn sách này vào A20 [@carter2005; @kac1990].
+Cuốn Introduction to Lie Algebras and Representation Theory của Humphreys là giáo trình nhập môn chuẩn, và phần lớn cuốn sách này theo thứ tự của nó [@humphreys1972]. Cuốn Introduction to Lie Algebras của Erdmann và Wildon đi đến phép phân loại với nhiều ví dụ số chiều thấp [@erdmannwildon2006]. Cuốn Representation Theory của Fulton và Harris tính trọn vẹn các môđun của mỗi đại số cổ điển, với nhiều hình vẽ các trọng [@fultonharris1991]. Cuốn Algèbres de Lie semi-simples complexes của Serre là một giáo trình ngắn từ các đại số lũy linh và giải được, qua phép phân loại và các hệ thức Serre, đến các môđun bất khả quy và công thức Weyl [@serre1966]. Cuốn Groupes et algèbres de Lie, Chương 4 đến 6, của Bourbaki là tài liệu tham khảo cho hệ nghiệm và nhóm Weyl [@bourbaki1968]. Các bảng của nó cố định cách đánh số các nghiệm đơn của cuốn sách này. Cuốn Lie Algebras of Finite and Affine Type của Carter và cuốn Infinite-Dimensional Lie Algebras của Kac dẫn từ cuốn sách này vào A20 [@carter2005; @kac1990].

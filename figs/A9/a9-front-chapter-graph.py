@@ -18,6 +18,7 @@ PART = {1: "I", 2: "I", 3: "II", 4: "II", 5: "II", 6: "III", 7: "III", 8: "III",
 # The units that each unit uses, from the chapter entries of docs/plan/49_a9.md, Sections 3 and 5. "10a" is Sections
 # 10.1 to 10.5 (the enveloping algebra, the PBW theorem and computing in U), and "10" is the rest of Chapter 10.
 # Section 10.7 names the Serre relations of Chapter 9 as a pointer forward; that is not counted as a use.
+# In the same way Section 9.7 points forward to the free Lie algebra of Section 10.6, and that is not a use either.
 USES = {1: [], 2: [1], 3: [1], 4: [1, 3], 5: [2, 4], 6: [2, 5], 7: [6], 8: [7], 9: [6, 7, 8], "10a": [1, 2],
         10: ["10a"], 11: [2, 6, 7, 8, 10], 12: [2, 5, 8, 10, 11]}
 CHAPTER = {u: int(str(u).rstrip("a")) for u in USES}
@@ -75,8 +76,11 @@ assert all(reaches(ARROWS, a, b) for a, b in EDGES)   # every use is shown by a 
 CELL = {1: (0, 0), 3: (0, 1), 4: (0, 2), 2: (1, 0), 5: (1, 2), 6: (1, 3), 7: (1, 4), 10: (2, 1), 8: (2, 4),
         11: (3, 2), 12: (3, 3), 9: (3, 4)}
 ROW = {c: r for c, (r, k) in CELL.items()}
-X = {c: 1.3 + 2.8 * k for c, (r, k) in CELL.items()}
-BW = {c: 2.55 for c in TITLES}
+# The columns with a gap of 0.25 between them. The second one holds short titles, and the fourth one is wider, because the
+# Vietnamese title of Chapter 6 is 2.64 wide.
+COLW = [2.55, 2.3, 2.55, 2.8, 2.55]
+X = {c: 0.025 + sum(COLW[:k]) + 0.25 * k + COLW[k] / 2 for c, (r, k) in CELL.items()}
+BW = {c: COLW[k] for c, (r, k) in CELL.items()}
 BH, STEP = 0.84, 1.3
 Y = {c: -STEP * ROW[c] for c in TITLES}
 for r in range(4):

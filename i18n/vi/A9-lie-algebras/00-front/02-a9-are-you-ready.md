@@ -1,7 +1,7 @@
 ---
 title: "Bạn đã sẵn sàng chưa?"
 source: content/A9-lie-algebras/00-front/02-a9-are-you-ready.md
-source_hash: "d0c8b42a"
+source_hash: "ff604c40"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 7. Tìm dãy dẫn xuất của nhóm đối xứng $S_4$.
 8. Tìm dãy tâm dưới của nhóm nhị diện $D_4$ cấp 8.
 9. Chứng minh rằng $S_3$ giải được và không lũy linh.
-10. Tìm cấp của nhóm mọi phép đối xứng của hình lập phương trong $\mathbb{R}^3$, gồm cả các phép quay và các phép phản xạ.
+10. Tìm cấp của nhóm mọi phép đối xứng của hình lập phương trong $\mathbb{R}^3$, gồm cả các phép quay và các phép đối xứng đảo hướng.
 11. Cho một phép trình bày của nhóm nhị diện $D_3$ cấp 6 bằng hai phần tử sinh là các phép phản xạ.
 
 ## Môđun
