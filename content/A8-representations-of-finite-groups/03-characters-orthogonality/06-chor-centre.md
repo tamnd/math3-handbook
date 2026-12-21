@@ -30,7 +30,7 @@ $$ e_\chi = \frac{\chi(1)}{|G|}\sum_{g \in G}\overline{\chi(g)}\,g. $$
 3. By part 2, on each irreducible representation the elements $e_\chi e_\psi$, $e_\chi^2 - e_\chi$ and $\sum_\chi e_\chi - 1$ act as $0$. So they act as $0$ on the regular representation $\mathbb{C}[G]$, a direct sum of irreducible ones. An element $x$ acts on $\mathbb{C}[G]$ as left multiplication, and $x \cdot 1 = x$. So an element that acts as $0$ is $0$.
 :::
 
-So $\mathbb{C}[G] = \bigoplus_\chi e_\chi\mathbb{C}[G]$, a product of two-sided ideals. These are the factors $M_{n_i}(\mathbb{C})$ of A6, @thm:artw-sum-of-squares, and the $e_\chi$ are their identity elements. By @cor:chor-regular, the isotypic component of $\chi$ in $\mathbb{C}[G]$ has the dimension $\chi(1)^2$. The trace of $e_\chi$ on $\mathbb{C}[G]$ confirms this: only the coefficient of $1$ contributes, and it gives $\frac{\chi(1)}{|G|}\chi(1) \cdot |G| = \chi(1)^2$.
+So $\mathbb{C}[G] = \bigoplus_\chi e_\chi\mathbb{C}[G]$, a direct sum of two-sided ideals. These are the factors $M_{n_i}(\mathbb{C})$ of A6, @thm:artw-sum-of-squares, and the $e_\chi$ are their identity elements. By @cor:chor-regular, the isotypic component of $\chi$ in $\mathbb{C}[G]$ has the dimension $\chi(1)^2$. The trace of $e_\chi$ on $\mathbb{C}[G]$ confirms this: only the coefficient of $1$ contributes, and it gives $\frac{\chi(1)}{|G|}\chi(1) \cdot |G| = \chi(1)^2$.
 
 For $S_3$,
 $$ e_1 = \tfrac{1}{6}\textstyle\sum_g g, \qquad e_{\operatorname{sgn}} = \tfrac{1}{6}\textstyle\sum_g \operatorname{sgn}(g)\,g, \qquad e_\chi = \tfrac{1}{3}(2 - r - r^2). $$
@@ -42,7 +42,7 @@ The three central idempotents of $\mathbb{C}[S_3]$ as $6 \times 6$ matrices on t
 
 ## Central characters
 
-Let $\chi \in \operatorname{Irr}(G)$ have the representation $\rho$. By the argument of part 2, each central element $z$ acts on $V$ as a scalar.
+Let $\chi \in \operatorname{Irr}(G)$ have the representation $\rho$ on $V$. By the argument of part 2, each central element $z$ acts on $V$ as a scalar.
 
 ::: definition def:chor-central-character (Central character)
 The **central character** of $\chi \in \operatorname{Irr}(G)$ is the map $\omega_\chi: Z(\mathbb{C}[G]) \to \mathbb{C}$ with $\rho(z) = \omega_\chi(z)I$.

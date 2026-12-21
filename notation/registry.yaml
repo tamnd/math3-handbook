@@ -6933,4 +6933,4 @@ symbols:
   - latex: 'z_{.}'
     meaning: the class sum of a conjugacy class C in the group algebra, as z_C
     concept: class-sum
-    volume: A8
+    volume: A6

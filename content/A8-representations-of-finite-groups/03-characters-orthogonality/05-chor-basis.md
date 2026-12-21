@@ -29,7 +29,7 @@ The first claim is the count in the proof of @thm:chor-basis, and the second is 
 This is the form of A6, @thm:artw-sum-of-squares, that A6 promised: the $n_i$ there are the degrees $\chi(1)$. @fig:chor-sum-squares shows it for $S_4$. Here the corollary by itself fixes the degrees. There are $5$ classes, so $24$ must be a sum of five squares, one of them the $1$ of the trivial character. A short search shows that $1 + 1 + 4 + 9 + 9$ is the only such sum.
 
 ::: figure fig:chor-sum-squares {fig=a8-chor-sum-squares width=0.9}
-The degrees of the irreducible characters of $S_4$ as squares of the sides $1, 1, 2, 3$ and $3$. Their areas $1 + 1 + 4 + 9 + 9$ fill a strip of $24$ unit cells, one cell for each element of $S_4$.
+The degrees of the irreducible characters of $S_4$ as squares of the sides $1, 1, 2, 3$ and $3$. Their areas $1 + 1 + 4 + 9 + 9$ fill a $4 \times 6$ rectangle of $24$ unit cells, one cell for each element of $S_4$.
 :::
 
 ## Fourier inversion

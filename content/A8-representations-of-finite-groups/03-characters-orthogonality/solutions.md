@@ -72,7 +72,7 @@ $\pi = 3, 1, 0$ on the classes of sizes $1, 3, 2$. So $\langle \pi, \pi \rangle 
 ::: solution exr:chor-basic-proof
 1. $\langle u, v \rangle_G$ is a sum of Hermitian inner products, so it is linear and conjugate symmetric, and $\langle v, v \rangle_G \ge (v, v) > 0$ for $v \ne 0$ from the term $g = 1$. Also $\langle \rho(h)u, \rho(h)v \rangle_G = \sum_g (\rho(gh)u, \rho(gh)v) = \langle u, v \rangle_G$, since $gh$ runs over $G$.
 2. In an orthonormal basis, a matrix that keeps the inner product has orthonormal columns, so it is unitary.
-3. A unitary matrix is normal, so by the spectral theorem of A2, Chapter 8, it is diagonalizable in an orthonormal basis. An eigenvector $v$ with $\rho(g)v = \lambda v$ gives $\langle v, v \rangle_G = |\lambda|^2\langle v, v \rangle_G$, so $|\lambda| = 1$. Then $\rho(g^{-1}) = \rho(g)^{-1}$ is the conjugate transpose of $\rho(g)$, so its trace is $\overline{\chi(g)}$.
+3. A unitary matrix is normal, so by A2, @thm:spec-complex, it is diagonalizable in an orthonormal basis. An eigenvector $v$ with $\rho(g)v = \lambda v$ gives $\langle v, v \rangle_G = |\lambda|^2\langle v, v \rangle_G$, so $|\lambda| = 1$. Then $\rho(g^{-1}) = \rho(g)^{-1}$ is the conjugate transpose of $\rho(g)$, so its trace is $\overline{\chi(g)}$.
 :::
 
 ::: solution exr:chor-sym-alt-proof
@@ -135,11 +135,12 @@ The lemma `Representation.char_one` is the statement. By hand, `rw [Representati
 :::
 
 ::: solution exr:chor-idempotents-proof
-1. Let $\rho$ and $\sigma$ have the characters $\chi$ and $\psi$, of degree $n$. Then $\chi(h)\psi(h^{-1}g) = \sum_{i, j, k}\rho(h)_{ii}\,\sigma(h^{-1})_{jk}\,\sigma(g)_{kj}$. If $\psi \ne \chi$, the relation $\frac{1}{|G|}\sum_h \rho(h)_{ii}\sigma(h^{-1})_{jk} = 0$ of the proof, with the roles of $\rho$ and $\sigma$ exchanged, makes the average $0$. If $\psi = \chi$, take $\sigma = \rho$. Then $\frac{1}{|G|}\sum_h \rho(h)_{ii}\rho(h^{-1})_{jk} = \delta_{ij}\delta_{ik}/n$, and the average is $\sum_i \rho(g)_{ii}/n = \chi(g)/\chi(1)$.
+1. Let $\rho$ and $\sigma$ have the characters $\chi$ and $\psi$, and let $\rho$ have degree $n$. Then $\chi(h)\psi(h^{-1}g) = \sum_{i, j, k}\rho(h)_{ii}\,\sigma(h^{-1})_{jk}\,\sigma(g)_{kj}$. If $\psi \ne \chi$, the relation $\frac{1}{|G|}\sum_h \rho(h)_{ii}\sigma(h^{-1})_{jk} = 0$ of the proof, with the roles of $\rho$ and $\sigma$ exchanged, makes the average $0$. If $\psi = \chi$, take $\sigma = \rho$. Then $\frac{1}{|G|}\sum_h \rho(h)_{ii}\rho(h^{-1})_{jk} = \delta_{ij}\delta_{ik}/n$, and the average is $\sum_i \rho(g)_{ii}/n = \chi(g)/\chi(1)$.
 2. The coefficient of $g$ in $e_\chi e_\psi$ comes from the pairs $h \cdot h^{-1}g$:
 $$ \frac{\chi(1)\psi(1)}{|G|^2}\sum_h \overline{\chi(h)}\,\overline{\psi(h^{-1}g)}. $$
 By part 1 this is $0$ for $\psi \ne \chi$, and $\frac{\chi(1)^2}{|G|} \cdot \frac{\overline{\chi(g)}}{\chi(1)} = \frac{\chi(1)}{|G|}\overline{\chi(g)}$ for $\psi = \chi$, the coefficient of $g$ in $e_\chi$.
-3. The coefficient of $g$ in $\sum_\chi e_\chi$ is $\frac{1}{|G|}\sum_\chi \chi(1)\overline{\chi(g)} = \frac{1}{|G|}\overline{\chi_{\mathrm{reg}}(g)}$ by @cor:chor-regular. This is $1$ at $g = 1$ and $0$ elsewhere, so the sum is $1$. Part 1 of the theorem holds since the coefficients of $e_\chi$ are constant on classes.
+3. The coefficient of $g$ in $\sum_\chi e_\chi$ is $\frac{1}{|G|}\sum_\chi \chi(1)\overline{\chi(g)} = \frac{1}{|G|}\overline{\chi_{\mathrm{reg}}(g)}$ by @cor:chor-regular. This is $1$ at $g = 1$ and $0$ elsewhere, so the sum is $1$.
+4. The coefficients of $e_\chi$ are constant on classes, so $e_\chi$ is central.
 :::
 
 ::: solution exr:chor-fourier-proof

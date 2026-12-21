@@ -83,7 +83,7 @@ A representation $V \ne 0$ is irreducible exactly when $\langle \chi_V, \chi_V \
 With the decomposition above, $\langle \chi_V, \chi_V \rangle = \sum_{i, j}a_ia_j\langle \chi_i, \chi_j \rangle = a_1^2 + \dots + a_k^2$. The $a_i$ are nonnegative integers, not all $0$. The sum is $1$ exactly when one $a_i$ is $1$ and the others are $0$, that is, when $V$ is irreducible.
 :::
 
-The plane of the square has the character $2, -2, 0, 0, 0$ on the classes of $1$, $r^2$, $\{r, r^3\}$, $\{s, sr^2\}$ and $\{sr, sr^3\}$ of $D_4$, of sizes $1, 1, 2, 2, 2$. Its norm is $\frac{1}{8}(4 + 4) = 1$, so it is irreducible. The standard character of $S_4$ has the norm $\frac{1}{24}(9 + 6 \cdot 1 + 3 \cdot 1 + 0 + 6 \cdot 1) = 1$, so it is irreducible too. In general a norm of $2$ means two summands that are not equivalent, and a norm of $4$ means either four summands or one summand that appears twice.
+The plane of the square has the character $2, -2, 0, 0, 0$ on the classes of $1$, $r^2$, $\{r, r^3\}$, $\{s, sr^2\}$ and $\{sr, sr^3\}$ of $D_4$, of sizes $1, 1, 2, 2, 2$. Its norm is $\frac{1}{8}(4 + 4) = 1$, so it is irreducible. The standard character of $S_4$ has the norm $\frac{1}{24}(9 + 6 \cdot 1 + 3 \cdot 1 + 0 + 6 \cdot 1) = 1$, so it is irreducible too. In general a norm of $2$ means two summands that are not equivalent, and a norm of $4$ means four irreducible summands that are pairwise not equivalent, or one irreducible summand that appears twice.
 
 ::: check chk:chor-orthogonality
 1. Show that the character of $Q_8$ of degree $2$ has the norm $1$.

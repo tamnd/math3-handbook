@@ -106,6 +106,7 @@ Prove parts 1 and 3 of @thm:chor-central-idempotents by computing in $\mathbb{C}
 $$ \frac{1}{|G|}\sum_{h \in G}\chi(h)\psi(h^{-1}g) = \begin{cases} \chi(g)/\chi(1) & \text{if } \psi = \chi, \\ 0 & \text{otherwise.} \end{cases} $$
 2. Deduce that $e_\chi e_\psi = 0$ for $\psi \ne \chi$ and $e_\chi^2 = e_\chi$.
 3. Use @cor:chor-regular to show that $\sum_\chi e_\chi = 1$.
+4. Show that $e_\chi$ is central.
 :::
 
 ::: exercise exr:chor-fourier-proof {level=3}
