@@ -21,14 +21,14 @@ $$ \operatorname{Err}_{\mathcal T} = E\big[(Y^0 - \hat f(X^0))^2 \mid \mathcal T
 where $\mathcal T$ is the training data. Its mean over the training sets is the expected test error $\operatorname{Err} = E\,\operatorname{Err}_{\mathcal T}$. The test error is also called the generalization error.
 :::
 
-A test set of $m$ new pairs estimates $\operatorname{Err}_{\mathcal T}$ by the mean squared error $\frac{1}{m}\sum_k (y^0_k - \hat f(x^0_k))^2$. For a classifier the loss is $0$ for a right label and $1$ for a wrong one, and both errors become error rates.
+A test set of $m$ new pairs estimates $\operatorname{Err}_{\mathcal T}$ by the mean squared error $\frac{1}{m}\sum_k (y^0_k - \hat f(x^0_k))^2$. For a classifier the loss is $0$ for a right label and $1$ for a wrong one. Then the test error is the misclassification rate on new data, and the count of errors on a test set of $m$ pairs estimates $m$ times it. Chapter 5 calls that count the test errors (@sec:clf-opening).
 
 ## Training error and test error against the degree
 
 @fig:msel-fits shows three of the fits, and @fig:msel-opening gives both errors for the degrees 1 to 12.
 
 ::: figure fig:msel-fits {fig=c5-msel-fits width=0.85}
-The polynomial fits of degree 1, 3 and 12 of the fuel economy on the horsepower, fitted to the 50 training cars (dark). The 342 test cars are grey. The curve of degree 12 bends toward single training cars, and between 180 and 200 horsepower it leaves the frame, with 433 miles per gallon at 195 horsepower, and falls below the frame past 200 horsepower.
+The polynomial fits of degree 1, 3 and 12 of the fuel economy on the horsepower, fitted to the 50 training cars (dark). The 342 test cars are grey. The curve of degree 12 bends toward single training cars, and between 180 and 200 horsepower it leaves the frame, with 433 miles per gallon at 195 horsepower. Past 200 horsepower it falls below the frame.
 :::
 
 The training error falls at every step, from 25.4 at degree 1 to 17.2 at degree 12. It must fall: the columns of degree $d$ are among the columns of degree $d + 1$, so the larger fit can do whatever the smaller fit does. The test error falls from 24.5 at degree 1 to 19.1 at degree 2. Then it rises at every step: 19.5 at degree 3, 5268 at degree 8 and $6.6 \cdot 10^{8}$ at degree 12.

@@ -37,7 +37,7 @@ $$ E\,T(\hat\theta) - E\big[-2\ell(\hat\theta)\big] \to 2p \qquad (n \to \infty)
 
 We give a sketch, and @exr:msel-aic asks for the details. Let $I$ be the Fisher information of one observation (@def:mle-fisher-information). A Taylor expansion of $\ell$ about $\hat\theta$ gives $-2\ell(\theta_0) \approx -2\ell(\hat\theta) + n(\hat\theta - \theta_0)^{\mathsf T} I (\hat\theta - \theta_0)$. A Taylor expansion of $T$ about $\theta_0$, where $T$ is least, gives $T(\hat\theta) \approx T(\theta_0) + n(\hat\theta - \theta_0)^{\mathsf T} I (\hat\theta - \theta_0)$. By the several-parameter form of @thm:mle-asymptotic-normal the quadratic form tends in law to $\chi^2_p$, with the mean $p$, so both differences have this limit law. And $E[-2\ell(\theta_0)] = T(\theta_0)$. By the assumption on the means each difference contributes $p$, and the two give $2p$.
 
-The assumption on the means is necessary, because convergence in law does not control means. For Bernoulli data, $\hat\theta = 0$ has the probability $(1 - \theta_0)^n > 0$, and then $T(\hat\theta)$ is infinite. So $E\,T(\hat\theta)$ is infinite for every $n$.
+Convergence in law does not control means, so the assumption is necessary. For Bernoulli data, $\hat\theta = 0$ has the probability $(1 - \theta_0)^n > 0$, and then $T(\hat\theta)$ and its mean are infinite.
 
 ## What BIC approximates
 
@@ -72,7 +72,7 @@ The function `Criteria` of `examples/C5/selection/selection.go` does lines 3 and
 AIC and BIC of the polynomial fits of degree 1 to 10 to all 392 cars. Both fall steeply from degree 1 to degree 2. BIC is least at degree 2 and then rises. AIC has a flat valley and is least at degree 7.
 :::
 
-The RSS falls from 9385.9 at degree 1 to 7442.0 at degree 2, then slowly to 7150.3 at degree 6, 7086.6 at degree 7 and 7081.9 at degree 8. BIC is least at degree 2, 2290.2. AIC is least at degree 7, 2265.2, against 2274.4 at degree 2. So the drop of RSS by 4.8 percent from degree 2 to degree 7 is worth five more parameters for AIC but not for BIC. The test set of @sec:msel-opening also chose degree 2, but it measured fits on 50 cars, where the variance of a large model costs much more.
+The RSS falls from 9385.9 at degree 1 to 7442.0 at degree 2, then slowly to 7086.6 at degree 7. BIC is least at degree 2, 2290.2. AIC is least at degree 7, 2265.2, against 2274.4 at degree 2. So the drop of RSS by 4.8 percent from degree 2 to degree 7 is worth five more parameters for AIC but not for BIC. The test set of @sec:msel-opening also chose degree 2, but it measured fits on 50 cars, where the variance of a large model costs much more.
 
 ::: check chk:msel-criteria
 1. Two nested normal linear models on $n = 100$ rows differ by one coefficient. By how much must $-2\ell$ fall for AIC to prefer the larger one? For BIC?

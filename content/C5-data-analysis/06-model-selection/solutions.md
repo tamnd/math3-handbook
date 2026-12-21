@@ -140,6 +140,6 @@ using $u^{\mathsf T} X^{\mathsf T} y = x_i^{\mathsf T} \hat b = \hat y_i$ and $u
 
 ::: solution exr:msel-ambroise
 1. With thousands of noise genes and few tissues, some genes separate the two classes of the given tissues by chance. Selection on all tissues finds them, and they also separate the held-out tissues, because those tissues took part in the selection. @fig:msel-pitfall shows the error falling to 0.010 with 100 of 1000 features.
-2. Inside the folds: for each fold, select the genes and fit the rule on the other tissues, and count the errors on the fold. Bootstrap: for each sample, select the genes and fit the rule on the sample only, and measure it on the tissues that the sample misses; then combine with the training error by the .632+ weights of Efron and Tibshirani [@efron1997]. In both, the held-out tissues are used only to count errors.
+2. Inside the folds: for each fold, select the genes and fit the rule on the other tissues, and count the errors on the fold. Bootstrap: for each sample, select the genes and fit the rule on the sample only, and measure it on the tissues that the sample misses. Then combine with the training error by the .632+ weights of Efron and Tibshirani [@efron1997]. In both, the held-out tissues are used only to count errors.
 3. The held-out label is independent of the genes and of all other rows, so it is independent of the prediction $\hat c$. Then $P(\text{error}) = P(\hat c = 0)P(\text{label} = 1) + P(\hat c = 1)P(\text{label} = 0) = \frac12$.
 :::

@@ -29,7 +29,7 @@ Every choice made with the responses belongs inside the folds: the choice of the
 
 The error of the chosen model is a second trap. In @sec:msel-cv the least cross-validated error of the lasso, 0.422, is the least of 100 noisy values, so it is biased downward as an estimate of the error of the chosen fit. The choice and the estimate need different data.
 
-Both can happen inside one data set, by **nested cross-validation**. The outer loop splits the rows into $K$ folds. For each outer fold, an inner cross-validation on the other rows chooses the model, the chosen model is fitted to these rows, and its loss is measured on the outer fold. The mean of the outer losses estimates the error of the whole procedure, the choice included. With $K = 10$ outer folds and 10 inner folds and 100 weights, it needs $10 \cdot 10 \cdot 100$ fits plus the 10 refits, which warm starts make cheap for the lasso.
+Both can happen inside one data set, by **nested cross-validation**. The outer loop splits the rows into $K$ folds. For each outer fold, an inner cross-validation on the other rows chooses the model, the chosen model is fitted to these rows, and its loss is measured on the outer fold. The mean of the outer losses estimates the error of the whole procedure, the choice included. With 10 outer folds, 10 inner folds and 100 weights, it needs $10 \cdot 10 \cdot 100$ fits plus 10 refits.
 
 The outer estimate measures a procedure, not one fitted model. Each outer fold may choose a different weight. The final model is the choice of the inner procedure on all the rows, and the nested estimate is its honest error.
 

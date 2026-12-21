@@ -18,7 +18,7 @@ In a bootstrap sample of size $n$, a given row appears with the probability $1 -
 Each of the $n$ draws misses the row $i$ with the probability $1 - 1/n$, independently of the others. So all draws miss it with the probability $(1 - 1/n)^n$. The number of distinct rows is the sum of the $n$ indicators of the events that row $i$ appears, and its mean is $n(1 - (1 - 1/n)^n)$. Finally $n \log(1 - 1/n) \to -1$, since $\log(1 - h)/h \to -1$ as $h \to 0$, so $(1 - 1/n)^n \to e^{-1}$.
 :::
 
-The probability is 1 for $n = 1$, 0.75 for $n = 2$, 0.672 for $n = 5$, 0.651 for $n = 10$, 0.634 for $n = 100$ and 0.632 for $n = 1000$ (@fig:msel-bootstrap). The test `TestBootstrap` draws 1000 samples of size 1000 with the seed 1 and finds the mean fraction of distinct rows within 0.01 of 0.632. So about 63 percent of the rows in the plain estimate are rows the fit has seen.
+The probability is 0.75 for $n = 2$, 0.651 for $n = 10$ and 0.632 for $n = 1000$ (@fig:msel-bootstrap). The test `TestBootstrap` draws 1000 samples of size 1000 with the seed 1 and finds the mean fraction of distinct rows within 0.01 of 0.632. So about 63 percent of the rows in the plain estimate are rows the fit has seen.
 
 ::: figure fig:msel-bootstrap {fig=c5-msel-bootstrap width=0.85}
 The probability $1 - (1 - 1/n)^n$ that a given row appears in a bootstrap sample of size $n$, against $n$ from 1 to 1000 on a logarithmic scale. It falls from 1 at $n = 1$ toward the dotted limit $1 - 1/e = 0.632$.
@@ -30,7 +30,6 @@ The leave-one-out bootstrap measures each row only on the samples that miss it. 
 $$ \widehat{\operatorname{Err}}^{(1)} = \frac{1}{n} \sum_{i=1}^n \frac{1}{\lvert C_i \rvert} \sum_{b \in C_i} L\big(y_i, \hat f^{*b}(x_i)\big) . $$
 Each row is now a true test row for its fits. But each fit used only about $0.632n$ distinct rows, so it is worse than a fit to all $n$ rows, and $\widehat{\operatorname{Err}}^{(1)}$ is too large. Efron's .632 estimator mixes the two biases [@efron1983]:
 $$ \widehat{\operatorname{Err}}^{(.632)} = 0.368\, \overline{\operatorname{err}} + 0.632\, \widehat{\operatorname{Err}}^{(1)} . $$
-The training error pulls down and the leave-one-out bootstrap pulls up.
 
 ## Least squares on the wines
 

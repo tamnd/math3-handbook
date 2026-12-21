@@ -7745,6 +7745,7 @@ symbols:
   - latex: '\operatorname{softmax}(.)'
     meaning: the softmax function of a vector, with the entries e^{eta_k} divided by their sum
     concept: softmax-function
+    volume: C5
   # C5 Data Analysis, Chapter 6
   - latex: '\overline{\operatorname{err}}'
     meaning: the training error, the mean loss of a fit on the rows that fitted it
