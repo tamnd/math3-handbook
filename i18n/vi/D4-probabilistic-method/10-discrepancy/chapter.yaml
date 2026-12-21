@@ -1,0 +1,9 @@
+title: "Độ lệch và định lý sáu độ lệch chuẩn của Spencer"
+budget: 28
+concepts: [discrepancy, hadamard-matrix, partial-coloring, hereditary-discrepancy]
+figures: [d4-dsc-opening, d4-dsc-random, d4-dsc-hadamard, d4-dsc-boxes, d4-dsc-partial, d4-dsc-binomial, d4-dsc-iterate, d4-dsc-beck-fiala, d4-dsc-progressions, d4-dsc-walk]
+sources: [spencer1985, beckfiala1981, lovaszspencervesztergombi1986, roth1964, matousekspencer1996, banaszczyk1998, bansal2010, lovettmeka2015, hoeffding1963, alon2016, matousek1999]
+source: content/D4-probabilistic-method/10-discrepancy/chapter.yaml
+source_hash: "00000000"
+translator: agent
+reviewed_by: ""
