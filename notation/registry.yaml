@@ -83,6 +83,9 @@ symbols:
     meaning: the set of the numbers listed between the braces, as the solution set \{3\}
     concept: solution-set
     volume: S11
+    local:
+      - scope: A8/08-symmetric-group
+        meaning: the tabloid of a filling t, the filling up to the order inside each row, as {t}
   - latex: \le
     macro: \le
     meaning: is less than or equal to
@@ -3566,6 +3569,8 @@ symbols:
     concept: graph-spectrum
     volume: D3
     local:
+      - scope: A8/08-symmetric-group
+        meaning: the i-th part of a partition lambda, as lambda_i
       - scope: F6/10-monoidal-closed
         meaning: 'the left unitor of a monoidal category, from $I \otimes A$ to $A$'
       - scope: C5/09-spectral-clustering
@@ -4021,6 +4026,8 @@ symbols:
     concept: bunch-kaufman-pivoting
     volume: C3
     local:
+      - scope: A8/08-symmetric-group
+        meaning: a partition of n, as lambda = (lambda_1, lambda_2, ...)
       - scope: C3/05-singular-value-decomposition
         meaning: the regularization parameter of Tikhonov regularization
       - meaning: the tautological one-form on a cotangent bundle
@@ -5542,6 +5549,8 @@ symbols:
     concept: adjunction-counit
     volume: F6
     local:
+      - scope: A8/08-symmetric-group
+        meaning: the sign character of S_n
       - scope: G5/06-singular-homology
         meaning: the augmentation C_0(X) -> Z that sends each point to 1
       - scope: C5/08-mixture-models
@@ -6495,6 +6504,9 @@ symbols:
     meaning: soft thresholding at lambda, S_lambda(v) = sign(v) max(|v| - lambda, 0)
     concept: soft-thresholding
     volume: C4
+    local:
+      - scope: A8/08-symmetric-group
+        meaning: the Young subgroup S_lambda of the permutations that keep each block of the partition lambda
   - latex: '\lambda_{\max}'
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
@@ -7271,6 +7283,9 @@ symbols:
     meaning: the class sum of a conjugacy class C in the group algebra, as z_C
     concept: class-sum
     volume: A6
+    local:
+      - scope: A8/08-symmetric-group
+        meaning: the order z_lambda of the centralizer of a permutation of cycle type lambda
   # A8 Representations of Finite Groups, Chapter 2
   - latex: '\bar{\pi}'
     meaning: the average over G of the conjugates rho(g) pi rho(g)^{-1} of a projection pi
@@ -7371,3 +7386,31 @@ symbols:
     meaning: the random Fourier features of a point x, a vector in R^D whose inner products approximate the Gaussian kernel
     concept: random-fourier-features
     volume: C5
+  # A8 Representations of Finite Groups, Chapter 8
+  - latex: '\lambda'''
+    meaning: the conjugate partition of lambda, with the column lengths of the diagram of lambda as its parts
+    concept: conjugate-partition
+    volume: A8
+  - latex: 'M^{.}'
+    meaning: the Young permutation module of S_n on the tabloids of shape lambda, as M^lambda
+    concept: young-permutation-module
+    volume: A8
+  - latex: '\xi^{.}'
+    meaning: the character of the Young permutation module M^lambda, the number of fixed tabloids, as xi^lambda
+    concept: young-permutation-module
+    volume: A8
+  - latex: '. \trianglerighteq .'
+    meaning: the dominance order on the partitions of n, as mu dominates lambda
+    concept: dominance-order
+    volume: A8
+  - latex: '. \triangleright .'
+    meaning: strict dominance of partitions, mu dominates lambda and mu is not lambda
+    concept: dominance-order
+    volume: A8
+  - latex: '\chi^{.}'
+    meaning: the irreducible character of S_n for the partition lambda, as chi^lambda
+    volume: A8
+  - latex: 'f^{.}'
+    meaning: the number of paths from the empty diagram to lambda in Young's lattice, as f^lambda
+    concept: young-diagram
+    volume: A8

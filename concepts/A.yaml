@@ -5426,3 +5426,49 @@
     vi: [đặc trưng cusp]
   home: A8/06-mackey-theory/06-mck-gl2
   prerequisites: [general-linear-group, principal-series-representation, irreducible-representation]
+- id: young-diagram
+  term:
+    en: Young diagram
+    vi: biểu đồ Young
+  forms:
+    en: [Young diagrams, diagram of a partition]
+    vi: [các biểu đồ Young]
+  home: A8/08-symmetric-group/01-symr-opening
+  prerequisites: [integer-partition, conjugate-partition]
+  mathlib: YoungDiagram
+- id: young-subgroup
+  term:
+    en: Young subgroup
+    vi: nhóm con Young
+  forms:
+    en: [Young subgroups]
+    vi: [các nhóm con Young]
+  home: A8/08-symmetric-group/02-symr-young-modules
+  prerequisites: [symmetric-group, integer-partition, subgroup]
+- id: tabloid
+  term:
+    en: tabloid
+    vi: tabloid
+  forms:
+    en: [tabloids]
+    vi: [các tabloid]
+  home: A8/08-symmetric-group/02-symr-young-modules
+  prerequisites: [young-diagram, young-subgroup]
+- id: young-permutation-module
+  term:
+    en: Young permutation module
+    vi: môđun hoán vị Young
+  forms:
+    en: [Young permutation modules]
+    vi: [các môđun hoán vị Young]
+  home: A8/08-symmetric-group/02-symr-young-modules
+  prerequisites: [tabloid, permutation-representation, induced-character]
+- id: dominance-order
+  term:
+    en: dominance order
+    vi: thứ tự trội
+  forms:
+    en: [dominance, dominance ordering]
+    vi: [quan hệ trội]
+  home: A8/08-symmetric-group/03-symr-dominance
+  prerequisites: [integer-partition, partial-order]
