@@ -36,14 +36,14 @@ title: Solutions
 
 ::: answer chk:fejr-abel
 1. $\cos 2\theta = \frac12 (e^{2i\theta} + e^{-2i\theta})$, so $A_r f(\theta) = r^2 \cos 2\theta$. With $z = re^{i\theta} = x + iy$ this is $\operatorname{Re} z^2 = x^2 - y^2$, the harmonic function of N5.
-2. $P_{0.8}(\pi) = \frac{0.36}{1 + 1.6 + 0.64} = \frac{1}{9}$, the lower bound $\frac{1 - r}{1 + r}$ of N5. The bound @eq:fejr-poisson-bound with $\delta = \pi$ is $\frac{0.36}{1.6 \cdot 2} = \frac{9}{80}$, which is larger than $\frac19$.
+2. $P_{0.8}(\pi) = \frac{0.36}{1 + 1.6 + 0.64} = \frac{1}{9}$, which is $\frac{1 - r}{1 + r}$, the smallest value of $P_r$. The bound @eq:fejr-poisson-bound with $\delta = \pi$ is $\frac{0.36}{1.6 \cdot 2} = \frac{9}{80}$, which is larger than $\frac19$.
 3. The Abel mean is $\frac{1 - r^2}{1 - r^3} = \frac{1 + r}{1 + r + r^2}$, which tends to $\frac23$.
 :::
 
 ::: answer chk:fejr-gibbs
 1. The derivative is $\frac{4}{\pi} (\cos \theta + \cos 3\theta) = \frac{8}{\pi} \cos 2\theta \cos \theta$, with the zeros $\frac{\pi}{4}$, $\frac{\pi}{2}$ and $\frac{3\pi}{4}$ in $(0, \pi)$. The maxima are at $\frac{\pi}{4}$ and $\frac{3\pi}{4}$, with the value $\frac{8\sqrt2}{3\pi}$, and $\frac{\pi}{2}$ is a minimum with the value $\frac{8}{3\pi}$. Here $m = 2$, and $\frac{\pi}{4} = \frac{\pi}{N + 1}$, as part 2 says.
 2. A constant $c$ changes only the coefficient $\hat f(0)$, so it adds $c$ to every partial sum and to the function. The jump and the overshoot stay the same.
-3. $0 \le \sigma_N f \le 1$ for all $N$, since $F_N \ge 0$ has mean $1$. The partial sums may leave $[0, 1]$: for the indicator of $(0, \pi)$, which is $\frac12 (1 + w)$, they rise to about $1.0895$ near $0+$.
+3. $0 \le \sigma_N f \le 1$ for all $N$, since $F_N \ge 0$ has mean $1$. The partial sums may leave $[0, 1]$: for the indicator of $(0, \pi)$, which is $\frac12 (1 + w)$, they rise above $1$ near $0+$, by 8.95 percent of the jump $1$, as in @thm:fejr-gibbs.
 :::
 
 ::: answer chk:fejr-divergence

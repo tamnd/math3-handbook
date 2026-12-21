@@ -7750,3 +7750,24 @@ symbols:
     meaning: the softmax function of a vector, with the entries e^{eta_k} divided by their sum
     concept: softmax-function
     volume: C5
+  # N8 Fourier Analysis, Chapter 2
+  - latex: 'D_N'
+    meaning: the Dirichlet kernel of order N, the sum of e^{int} over |n| <= N
+    concept: dirichlet-kernel
+    volume: N8
+  - latex: 'L_N'
+    meaning: the Lebesgue constant of order N, the mean of |D_N| over the circle
+    concept: dirichlet-kernel
+    volume: N8
+  - latex: 'F_N'
+    meaning: the Fejér kernel of order N, the mean of D_0, ..., D_N
+    concept: fejer-kernel
+    volume: N8
+  - latex: '\sigma_N f'
+    meaning: the N-th Fejér mean of f, the mean of the partial sums S_0 f, ..., S_N f
+    concept: cesaro-mean
+    volume: N8
+  - latex: '\operatorname{Si}'
+    meaning: the sine integral, Si(x) the integral of sin(t)/t from 0 to x
+    concept: gibbs-phenomenon
+    volume: N8
