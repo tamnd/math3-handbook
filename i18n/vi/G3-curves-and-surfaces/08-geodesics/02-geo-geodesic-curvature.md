@@ -1,7 +1,7 @@
 ---
 title: Độ cong trắc địa
 source: content/G3-curves-and-surfaces/08-geodesics/02-geo-geodesic-curvature.md
-source_hash: "0d3a6f21"
+source_hash: "e3f5bed6"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ \kappa_g = \langle \boldsymbol{\alpha}'', \mathbf{N} \times \mathbf{T} \rangl
 Với một đường cong chính quy có tham số bất kỳ, $\kappa_g$ tại một điểm là độ cong trắc địa tại điểm đó của phép tham số hóa lại theo độ dài cung cùng chiều.
 :::
 
+::: lean def:geo-geodesic-curvature
+:::
+
 Trên một mặt phẳng với pháp tuyến $\mathbf{N} = (0, 0, 1)$, vectơ $\mathbf{N} \times \mathbf{T}$ là $J\mathbf{T}$, và $\kappa_g$ là độ cong có dấu $\kappa_s$ của @def:gpc-signed-curvature. Vậy độ cong trắc địa có dấu, giống như $\kappa_s$. Nó đổi dấu khi ta đổi $\mathbf{N}$ hoặc đổi chiều của đường cong.
 
 ::: theorem thm:geo-curvature-split (Độ cong tách thành hai phần)
@@ -30,6 +33,9 @@ $$ \boldsymbol{\alpha}'' = k_n\,\mathbf{N} + \kappa_g\,\mathbf{N} \times \mathbf
 Vì $\langle \mathbf{T}, \mathbf{T} \rangle = 1$, lấy đạo hàm ta được $\langle \boldsymbol{\alpha}'', \mathbf{T} \rangle = 0$. Vậy $\boldsymbol{\alpha}''$ là một tổ hợp của hai vectơ còn lại của cơ sở trực chuẩn, với các hệ số $\langle \boldsymbol{\alpha}'', \mathbf{N} \rangle = k_n$ (@eq:gmap-kn) và $\langle \boldsymbol{\alpha}'', \mathbf{N} \times \mathbf{T} \rangle = \kappa_g$. Phép chiếu lên mặt phẳng tiếp xúc bỏ đi số hạng chứa $\mathbf{N}$, và ta được công thức thứ hai. Công thức thứ ba là định lý Pythagoras, vì $\kappa = \lVert \boldsymbol{\alpha}'' \rVert$.
 
 Với khẳng định cuối, công thức thứ hai cho $\kappa_g = \langle D\boldsymbol{\alpha}'/ds, \mathbf{N} \times \mathbf{T} \rangle$. Trong một bản đồ $\mathbf{x}$ cùng hướng với $\mathbf{N}$, vectơ $\mathbf{N} \times \mathbf{T}$ là vectơ tiếp xúc đơn vị $\mathbf{w}$ với $\langle \mathbf{w}, \mathbf{T} \rangle = 0$ mà $(\mathbf{T}, \mathbf{w})$ có định thức dương trong cơ sở $\mathbf{x}_u$, $\mathbf{x}_v$. Vậy các hệ số của nó trong cơ sở này chỉ phụ thuộc vào $E$, $F$, $G$ và các hệ số của $\mathbf{T}$. Các hệ số của $D\boldsymbol{\alpha}'/ds$ chỉ phụ thuộc vào $E$, $F$, $G$ theo @thm:geo-covariant-intrinsic. Một phép đẳng cự địa phương $\boldsymbol{\varphi}$ giữ nguyên hướng biến $\mathbf{x}$ thành một bản đồ $\boldsymbol{\varphi} \circ \mathbf{x}$ có cùng $E$, $F$, $G$ và có hướng của ảnh. Vậy nó không làm thay đổi các hệ số.
+:::
+
+::: lean thm:geo-curvature-split
 :::
 
 Vậy vectơ độ cong $\kappa\,\mathbf{n}$ của một đường cong trên $S$ có một phần cắt ngang mặt và một phần nằm dọc theo mặt. Phần thứ nhất như nhau cho mọi đường cong có cùng tiếp tuyến, theo @thm:gmap-meusnier. Phần thứ hai là sự rẽ mà một con bọ trên mặt cảm nhận được, và chỉ phần thứ hai là nội tại.

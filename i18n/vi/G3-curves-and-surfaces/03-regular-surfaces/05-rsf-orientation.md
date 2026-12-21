@@ -1,7 +1,7 @@
 ---
 title: Định hướng
 source: content/G3-curves-and-surfaces/03-regular-surfaces/05-rsf-orientation.md
-source_hash: "40daec06"
+source_hash: "3dee7e30"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,8 +14,14 @@ Tại mỗi điểm của một mặt chính quy có hai pháp tuyến đơn v�
 Cho $S$ là một mặt chính quy và $A$ là một tập mở của $S$. Một **trường pháp tuyến đơn vị** trên $A$ là một ánh xạ liên tục $\mathbf{N} \colon A \to \mathbb{R}^3$ sao cho $\mathbf{N}(\mathbf{p})$ là một vectơ đơn vị trực giao với $T_{\mathbf{p}}S$ với mọi $\mathbf{p} \in A$.
 :::
 
+::: lean def:rsf-unit-normal-field
+:::
+
 ::: definition def:rsf-orientable (Mặt định hướng được)
 Một mặt chính quy $S$ là **định hướng được** khi có một trường pháp tuyến đơn vị trên toàn bộ $S$. Một cách chọn trường như vậy là một [định hướng]{.idx} của $S$, và một mặt cùng với một định hướng là một [mặt đã định hướng]{.idx}.
+:::
+
+::: lean def:rsf-orientable
 :::
 
 Mỗi bản đồ $\mathbf{x} \colon U \to S$ cho một trường pháp tuyến đơn vị trên $\mathbf{x}(U)$,
@@ -40,6 +46,9 @@ Cho $S = F^{-1}(c)$ với $c$ là một giá trị chính quy của một hàm t
 
 ::: proof
 Ánh xạ $\mathbf{N}$ liên tục, vì $\nabla F$ liên tục và không triệt tiêu trên $S$. Theo @cor:rsf-level-tangent, $\mathbf{N}(\mathbf{p})$ trực giao với $T_{\mathbf{p}}S$.
+:::
+
+::: lean prop:rsf-level-orientable
 :::
 
 ::: example ex:rsf-sphere-orientation (Hai định hướng của mặt cầu)

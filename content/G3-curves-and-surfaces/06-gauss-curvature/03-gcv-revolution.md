@@ -38,6 +38,9 @@ $$ \iint_R K \, dA = \iint_Q K\,\sqrt{EG - F^2} \, du \, dv . $$
 For a region that is not inside one chart, and for a compact surface, we cut it into pieces that are, along curves, and add the integrals of the pieces.
 :::
 
+::: lean def:gcv-total-curvature
+:::
+
 The integrand is $K$ times the area element of @eq:ffm-area, so the total curvature does not depend on the chart or on the cut, as for the area. For the surface of @prop:gcv-revolution over $a \le v \le b$ the area element is $\varphi\,du\,dv$, and
 $$ \iint K \, dA = \int_0^{2\pi} \!\! \int_a^b -\frac{\varphi''}{\varphi}\,\varphi \, dv \, du = -2\pi \big( \varphi'(b) - \varphi'(a) \big) . $$ {#eq:gcv-revolution-total}
 For the unit sphere, $\varphi(v) = \cos v$ on $[-\pi/2, \pi/2]$, and the total curvature is $-2\pi(-1 - 1) = 4\pi$. The total curvature depends only on the slope of the profile at its two ends.

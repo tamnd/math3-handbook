@@ -10,6 +10,9 @@ How does a curve look near one of its points? The Frenet frame at the point is t
 Let $\boldsymbol{\beta}$ be a unit speed curve with $\kappa(s) > 0$, and let $\mathbf{T}, \mathbf{N}, \mathbf{B}$ be its frame at $s$. The plane through $\boldsymbol{\beta}(s)$ spanned by $\mathbf{T}$ and $\mathbf{N}$ is the **osculating plane** of the curve at $s$. The plane through $\boldsymbol{\beta}(s)$ spanned by $\mathbf{N}$ and $\mathbf{B}$ is its **normal plane**, and the plane through $\boldsymbol{\beta}(s)$ spanned by $\mathbf{T}$ and $\mathbf{B}$ is its **rectifying plane**.
 :::
 
+::: lean def:scv-osculating-plane
+:::
+
 So the osculating plane is the set of points $\mathbf{x}$ with $(\mathbf{x} - \boldsymbol{\beta}(s)) \cdot \mathbf{B} = 0$, the normal plane has the normal vector $\mathbf{T}$ and the rectifying plane has the normal vector $\mathbf{N}$. The osculating circle of N2 (@def:osculating-circle) lies in the osculating plane. For a curve in any parameter, @eq:scv-frame-any shows that the osculating plane at $t$ is the plane through $\boldsymbol{\gamma}(t)$ spanned by $\boldsymbol{\gamma}'(t)$ and $\boldsymbol{\gamma}''(t)$, with the normal vector $\boldsymbol{\gamma}' \times \boldsymbol{\gamma}''$.
 
 ## The expansion

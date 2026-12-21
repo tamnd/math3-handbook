@@ -13,6 +13,9 @@ Let $\mathbf{w}$ be a tangent field along a curve $\boldsymbol{\alpha} \colon I 
 $$ \frac{D\mathbf{w}}{dt} = \mathbf{w}' - \langle \mathbf{w}', \mathbf{N} \rangle \, \mathbf{N} . $$ {#eq:geo-covariant}
 :::
 
+::: lean def:geo-covariant-derivative
+:::
+
 The projection does not depend on the sign of $\mathbf{N}$, so we need no orientation of $S$. On a plane the normal is constant and $\langle \mathbf{w}, \mathbf{N} \rangle = 0$, so $\langle \mathbf{w}', \mathbf{N} \rangle = 0$ and $D\mathbf{w}/dt = \mathbf{w}'$. On a curved surface the two differ. Along the equator $\boldsymbol{\alpha}(t) = (\cos t, \sin t, 0)$ of the unit sphere, the velocity has the derivative $\boldsymbol{\alpha}'' = -\boldsymbol{\alpha}$, which is normal, so $D\boldsymbol{\alpha}'/dt = \mathbf{0}$. The equator does not turn as seen from the sphere, although it turns in space.
 
 The definition uses the normal, an extrinsic object. The next theorem shows that the result depends only on $E$, $F$, $G$.
@@ -27,6 +30,9 @@ with the Christoffel symbols at $(u(t), v(t))$. So $D\mathbf{w}/dt$ depends only
 By the chain rule, $(\mathbf{x}_u)' = u'\,\mathbf{x}_{uu} + v'\,\mathbf{x}_{uv}$ and $(\mathbf{x}_v)' = u'\,\mathbf{x}_{uv} + v'\,\mathbf{x}_{vv}$. So
 $$ \mathbf{w}' = a'\,\mathbf{x}_u + b'\,\mathbf{x}_v + a u'\,\mathbf{x}_{uu} + (a v' + b u')\,\mathbf{x}_{uv} + b v'\,\mathbf{x}_{vv} . $$
 Replace the second derivatives by @eq:egr-frame. The terms with $\mathbf{N}$ are the normal part of $\mathbf{w}'$, and the projection removes them. The other terms are @eq:geo-covariant-chart. The symbols depend only on $E$, $F$, $G$ and their first derivatives, by @prop:egr-christoffel-formulas.
+:::
+
+::: lean thm:geo-covariant-intrinsic
 :::
 
 With the index notation of Chapter 7, write $x^1 = u$, $x^2 = v$ and $\mathbf{w} = w^1\mathbf{x}_u + w^2\mathbf{x}_v$. Then @eq:geo-covariant-chart reads
@@ -48,10 +54,16 @@ $$ \frac{D(\mathbf{v} + \mathbf{w})}{dt} = \frac{D\mathbf{v}}{dt} + \frac{D\math
 The projection onto $T_{\boldsymbol{\alpha}(t)}S$ is linear, so the first rule follows from $(\mathbf{v} + \mathbf{w})' = \mathbf{v}' + \mathbf{w}'$. The second follows from $(f\mathbf{w})' = f'\mathbf{w} + f\mathbf{w}'$, since $f'\mathbf{w}$ is tangent. For the third, $\langle \mathbf{v}, \mathbf{w} \rangle' = \langle \mathbf{v}', \mathbf{w} \rangle + \langle \mathbf{v}, \mathbf{w}' \rangle$. The vector $\mathbf{w}$ is tangent, so $\langle \mathbf{v}', \mathbf{w} \rangle = \langle D\mathbf{v}/dt, \mathbf{w} \rangle$, and in the same way $\langle \mathbf{v}, \mathbf{w}' \rangle = \langle \mathbf{v}, D\mathbf{w}/dt \rangle$.
 :::
 
+::: lean prop:geo-covariant-rules
+:::
+
 ## Parallel fields and parallel transport
 
 ::: definition def:geo-parallel-field (Parallel field)
 A tangent field $\mathbf{w}$ along $\boldsymbol{\alpha}$ is a **parallel field**, or is parallel, if $D\mathbf{w}/dt = \mathbf{0}$ at all $t$.
+:::
+
+::: lean def:geo-parallel-field
 :::
 
 A parallel field changes only in the normal direction, so a bug on the surface sees it as constant. On a plane the parallel fields are the constant fields. The velocity of the equator of the sphere is parallel along the equator. By @eq:geo-covariant-chart, a field $\mathbf{w} = a\,\mathbf{x}_u + b\,\mathbf{x}_v$ is parallel exactly when
@@ -70,12 +82,18 @@ First let $\boldsymbol{\alpha}$ lie in the image of one chart. Then @eq:geo-tran
 Let $\boldsymbol{\alpha} \colon [t_0, t_1] \to S$ be a curve from $\mathbf{p} = \boldsymbol{\alpha}(t_0)$ to $\mathbf{q} = \boldsymbol{\alpha}(t_1)$. The **parallel transport** along $\boldsymbol{\alpha}$ is the map $P_{\boldsymbol{\alpha}} \colon T_{\mathbf{p}}S \to T_{\mathbf{q}}S$ that sends $\mathbf{w}_0$ to $\mathbf{w}(t_1)$, where $\mathbf{w}$ is the parallel field with $\mathbf{w}(t_0) = \mathbf{w}_0$. For a piecewise smooth curve, transport along each smooth piece in turn.
 :::
 
+::: lean def:geo-parallel-transport
+:::
+
 ::: theorem thm:geo-transport-isometry (Transport keeps inner products)
 The parallel transport $P_{\boldsymbol{\alpha}}$ is a linear isometry of $T_{\mathbf{p}}S$ onto $T_{\mathbf{q}}S$.
 :::
 
 ::: proof
 If $\mathbf{v}$ and $\mathbf{w}$ are parallel, then so is $c\mathbf{v} + \mathbf{w}$ for each number $c$, by @eq:geo-covariant-rules. By uniqueness it is the parallel field with the initial value $c\mathbf{v}_0 + \mathbf{w}_0$, so $P_{\boldsymbol{\alpha}}$ is linear. By the third rule of @eq:geo-covariant-rules, $\langle \mathbf{v}, \mathbf{w} \rangle' = 0$, so $\langle \mathbf{v}(t_1), \mathbf{w}(t_1) \rangle = \langle \mathbf{v}_0, \mathbf{w}_0 \rangle$. A linear map that keeps inner products is one to one, and $T_{\mathbf{p}}S$ and $T_{\mathbf{q}}S$ have the same dimension, so $P_{\boldsymbol{\alpha}}$ is onto.
+:::
+
+::: lean thm:geo-transport-isometry
 :::
 
 So a parallel field keeps its length, and two parallel fields keep the angle between them. On a plane the transport along every curve from $\mathbf{p}$ to $\mathbf{q}$ is the identity. On a curved surface the transport depends on the curve, and transport around a closed curve can turn a vector.

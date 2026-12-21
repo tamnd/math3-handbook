@@ -17,6 +17,9 @@ Input: a chart $\mathbf{x}$, a point $(u, v)$, a step $h$ and a tolerance $\epsi
 4. To test a rectangle, run steps 1 and 2 on a grid of points and return the least $a$ and the point where it occurs.
 :::
 
+::: lean alg:rsf-surface
+:::
+
 ```go file=examples/G3/surface/surface.go region=normal
 // Partials returns central difference approximations of x_u and x_v at (u, v) with the step h. The errors are
 // of order h^2.
@@ -55,6 +58,9 @@ Input: a chart $\mathbf{x}$, a rectangle $[u_0, u_1] \times [v_0, v_1]$ and numb
 1. Let $\mathbf{p}_{ij} = \mathbf{x}(u_i, v_j)$ on the grid of $(n_u + 1)(n_v + 1)$ equally spaced points.
 2. Cut each cell into the triangles $\mathbf{p}_{ij}\mathbf{p}_{i+1,j}\mathbf{p}_{i+1,j+1}$ and $\mathbf{p}_{ij}\mathbf{p}_{i+1,j+1}\mathbf{p}_{i,j+1}$.
 3. Return the sum of the triangle areas $\tfrac12 \lVert (\mathbf{b} - \mathbf{a}) \times (\mathbf{c} - \mathbf{a}) \rVert$.
+:::
+
+::: lean alg:rsf-mesh
 :::
 
 ```go file=examples/G3/surface/surface.go region=mesh

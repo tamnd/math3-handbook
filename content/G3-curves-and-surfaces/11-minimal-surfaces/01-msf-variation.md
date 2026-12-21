@@ -15,6 +15,9 @@ Its area function is
 $$ A(t) = \iint_D \lVert \mathbf{x}^t_u \times \mathbf{x}^t_v \rVert \, du \, dv . $$
 :::
 
+::: lean def:msf-normal-variation
+:::
+
 For $t = 0$ the map $\mathbf{x}^0$ is $\mathbf{x}$, and $A(0)$ is the area of $\mathbf{x}(D)$ by @def:ffm-area. If $\varphi = 0$ near the boundary of $D$, then all the maps $\mathbf{x}^t$ have the same boundary curve, as for a soap film whose wire frame is fixed. A variation of this kind is in @fig:msf-variation.
 
 ::: figure fig:msf-variation {fig=g3-msf-variation width=0.75}
@@ -50,6 +53,9 @@ $$ \Big\lvert A(t) - A(0) + 2t \iint_D H \varphi \sqrt{EG - F^2} \, du \, dv \Bi
 with a constant $C'$. Divide by $t$ and let $t \to 0$.
 :::
 
+::: lean thm:msf-first-variation
+:::
+
 ::: example ex:msf-sphere-variation (A sphere that grows)
 On the sphere of radius $r$ about the origin, take the outer normal $N = \mathbf{x}/r$ and $\varphi = 1$. Then $N_u = \mathbf{x}_u / r$, so $e = -E/r$, $f = -F/r$, $g = -G/r$, and $H = -1/r$. The variation $\mathbf{x}^t = (1 + t/r)\mathbf{x}$ is the sphere of radius $r + t$. The formula gives $A'(0) = -2 \cdot (-1/r) \cdot 4\pi r^2 = 8\pi r$, which is the derivative of $4\pi(r + t)^2$ at $t = 0$.
 :::
@@ -60,6 +66,9 @@ The sign in @eq:msf-first-variation has a meaning. The vector $HN$ does not depe
 
 ::: definition def:msf-minimal-surface (Minimal surface)
 A regular surface is a **minimal surface** if its mean curvature is $0$ at each point. A parametrization $\mathbf{x}$ is minimal if $H = 0$ on its domain.
+:::
+
+::: lean def:msf-minimal-surface
 :::
 
 The condition $H = 0$ does not depend on the choice of the unit normal, so it is defined on all regular surfaces, also on surfaces that are not orientable. The name comes from the next theorem: minimal surfaces are the critical points of area. Many of them do not have the least area for their boundary (@sec:msf-plateau), so "minimal" means "critical" here.
@@ -87,6 +96,9 @@ $$ (1 + h_y^2) \, h_{xx} - 2 h_x h_y \, h_{xy} + (1 + h_x^2) \, h_{yy} = 0 . $$ 
 
 ::: proof
 The chart $\mathbf{x}(x, y) = (x, y, h)$ has $\mathbf{x}_x = (1, 0, h_x)$ and $\mathbf{x}_y = (0, 1, h_y)$. So $E = 1 + h_x^2$, $F = h_x h_y$, $G = 1 + h_y^2$ and $EG - F^2 = W^2$, and $\mathbf{x}_x \times \mathbf{x}_y = (-h_x, -h_y, 1)$ gives $N$. The second derivatives are $(0, 0, h_{xx})$, $(0, 0, h_{xy})$ and $(0, 0, h_{yy})$, so $e = h_{xx}/W$, $f = h_{xy}/W$ and $g = h_{yy}/W$ by @lem:gmap-second-form-coefficients. Put these into @eq:msf-mean.
+:::
+
+::: lean prop:msf-minimal-equation
 :::
 
 The equation @eq:msf-minimal-equation is the **minimal surface equation**. Its left side $M$ is also $W^3 \operatorname{div}(\nabla h / W)$, the form that Lagrange found as the condition for a critical area (@exr:msf-graph-equation). Affine functions $h = a + bx + cy$ solve it, and their graphs are planes. Lagrange found no other solution, and Meusnier found the first ones that are not planes: the catenoid and the helicoid of @sec:msf-examples.

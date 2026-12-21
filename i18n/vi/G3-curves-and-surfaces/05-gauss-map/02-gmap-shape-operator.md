@@ -1,7 +1,7 @@
 ---
 title: "Toán tử hình dạng"
 source: content/G3-curves-and-surfaces/05-gauss-map/02-gmap-shape-operator.md
-source_hash: "dc40eaa5"
+source_hash: "3461d197"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Vi phân của ánh xạ Gauss là một ánh xạ tuyến tính từ mỗi mặ
 Cho $S$ là một mặt chính quy được định hướng với ánh xạ Gauss $\mathbf{N}$, và cho $\mathbf{p} \in S$. **Toán tử hình dạng** của $S$ tại $\mathbf{p}$ là ánh xạ tuyến tính
 $$ W_{\mathbf{p}} = -d\mathbf{N}_{\mathbf{p}} \colon T_{\mathbf{p}}S \to T_{\mathbf{p}}S . $$
 Nó còn được gọi là [ánh xạ Weingarten]{.idx}. Trong một bản đồ, $W(\mathbf{x}_u) = -\mathbf{N}_u$ và $W(\mathbf{x}_v) = -\mathbf{N}_v$.
+:::
+
+::: lean def:gmap-shape-operator
 :::
 
 Khi ta đổi định hướng, $\mathbf{N}$ và $W_{\mathbf{p}}$ đổi dấu. Mặt phẳng tiếp xúc mang tích trong của $\mathbb{R}^3$, tức dạng cơ bản thứ nhất của Chương 4. Đối với tích trong này, toán tử hình dạng là [[self-adjoint-operator|tự liên hợp]] (@def:cip-self-adjoint).
@@ -29,6 +32,9 @@ $$ \langle \mathbf{N}_v, \mathbf{x}_u \rangle + \langle \mathbf{N}, \mathbf{x}_{
 Bản đồ là trơn, nên $\mathbf{x}_{uv} = \mathbf{x}_{vu}$ theo @thm:schwarz. Trừ hai đẳng thức cho nhau.
 :::
 
+::: lean thm:gmap-self-adjoint
+:::
+
 ## Dạng cơ bản thứ hai
 
 Một ánh xạ tự liên hợp $W$ của một không gian tích trong cho [[quadratic-form|dạng toàn phương]] $\mathbf{w} \mapsto \langle W\mathbf{w}, \mathbf{w} \rangle$ (@def:quadratic-form), và dạng này xác định ánh xạ.
@@ -36,6 +42,9 @@ Một ánh xạ tự liên hợp $W$ của một không gian tích trong cho [[q
 ::: definition def:gmap-second-form (Dạng cơ bản thứ hai)
 **Dạng cơ bản thứ hai** của $S$ tại $\mathbf{p}$ là dạng toàn phương trên $T_{\mathbf{p}}S$
 $$ II_{\mathbf{p}}(\mathbf{w}) = \langle W_{\mathbf{p}}(\mathbf{w}), \mathbf{w} \rangle = -\langle d\mathbf{N}_{\mathbf{p}}(\mathbf{w}), \mathbf{w} \rangle . $$
+:::
+
+::: lean def:gmap-second-form
 :::
 
 Giống như $W_{\mathbf{p}}$, dạng $II_{\mathbf{p}}$ đổi dấu theo định hướng. Dạng cơ bản thứ nhất $I_{\mathbf{p}}$ đo các vectơ tiếp xúc, còn $II_{\mathbf{p}}$ đo cách pháp tuyến quay dọc theo chúng. Trong một bản đồ, dạng thứ hai có ba hệ số, giống như dạng thứ nhất.
@@ -50,6 +59,9 @@ $$ II_{\mathbf{p}}(a\,\mathbf{x}_u + b\,\mathbf{x}_v) = e\,a^2 + 2f\,ab + g\,b^2
 ::: proof
 Đạo hàm của $\langle \mathbf{N}, \mathbf{x}_u \rangle = 0$ theo $u$ là $\langle \mathbf{N}_u, \mathbf{x}_u \rangle + \langle \mathbf{N}, \mathbf{x}_{uu} \rangle = 0$, và điều này cho $e$. Các công thức cho $f$ là các đẳng thức trong chứng minh của @thm:gmap-self-adjoint, và đạo hàm của $\langle \mathbf{N}, \mathbf{x}_v \rangle = 0$ theo $v$ cho $g$. Cuối cùng,
 $$ II(a\,\mathbf{x}_u + b\,\mathbf{x}_v) = -\langle a\,\mathbf{N}_u + b\,\mathbf{N}_v, \ a\,\mathbf{x}_u + b\,\mathbf{x}_v \rangle = e\,a^2 + 2f\,ab + g\,b^2 . $$
+:::
+
+::: lean lem:gmap-second-form-coefficients
 :::
 
 Gauss viết dạng thứ hai bằng các chữ $D$, $D'$, $D''$, và nhiều sách viết $L$, $M$, $N$. Chúng ta theo do Carmo với $e$, $f$, $g$ [@docarmo2016]. Ma trận $M$ của @eq:ffm-matrix và ma trận $B$ đều đối xứng, nhưng chỉ $M$ là xác định dương.

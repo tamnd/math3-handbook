@@ -15,6 +15,9 @@ The **signed curvature** of a unit speed plane curve $\boldsymbol{\beta}$ of cla
 $$ \mathbf{T}'(s) = \kappa_s(s)\, J\mathbf{T}(s) , \qquad \text{that is,} \qquad \kappa_s = \mathbf{T}' \cdot J\mathbf{T} = \det(\mathbf{T}, \mathbf{T}') . $$ {#eq:gpc-signed}
 :::
 
+::: lean def:gpc-signed-curvature
+:::
+
 The curvature is $\kappa = \lVert \mathbf{T}' \rVert = \lvert \kappa_s \rvert$. The sign says to which side the curve turns: $\kappa_s > 0$ where it turns to the left, counterclockwise, and $\kappa_s < 0$ where it turns to the right. N2 wrote $k$ for this function (@eq:cur-signed-curvature). Where $\kappa_s \ne 0$, the principal normal is $\mathbf{N} = \pm J\mathbf{T}$ with the sign of $\kappa_s$. The normal $J\mathbf{T}$ is continuous everywhere, also where the curve has an inflection point and $\mathbf{N}$ jumps.
 
 ::: proposition prop:gpc-signed-formula (Signed curvature in any parameter)
@@ -48,6 +51,9 @@ The unit tangent of a plane curve is a point of the unit circle $S^1$, so at eac
 Let $K \subseteq \mathbb{R}^m$ and let $\boldsymbol{\varphi} : K \to S^1$ be continuous. An **angle function** of $\boldsymbol{\varphi}$ is a continuous function $\theta : K \to \mathbb{R}$ with $\boldsymbol{\varphi}(\mathbf{p}) = \mathbf{e}(\theta(\mathbf{p}))$ for all $\mathbf{p} \in K$. An angle function of a regular plane curve is an angle function of its unit tangent.
 :::
 
+::: lean def:gpc-angle-function
+:::
+
 The proof that angle functions exist uses one small fact about two unit vectors $\mathbf{u}$ and $\mathbf{w}$ with $\mathbf{u} \cdot \mathbf{w} > 0$. Put
 $$ \operatorname{ang}(\mathbf{u}, \mathbf{w}) = \arcsin \det(\mathbf{u}, \mathbf{w}) \in (-\pi/2, \pi/2) . $$ {#eq:gpc-ang}
 The vectors $\mathbf{u}$ and $J\mathbf{u}$ form an orthonormal basis, and $\mathbf{w} = (\mathbf{u} \cdot \mathbf{w})\mathbf{u} + \det(\mathbf{u}, \mathbf{w})\,J\mathbf{u}$. With $\delta = \operatorname{ang}(\mathbf{u}, \mathbf{w})$ the second coefficient is $\sin\delta$, and the first is the positive root $\cos\delta$ of $1 - \sin^2\delta$. Since $\mathbf{e}(\alpha + \delta) = \cos\delta\,\mathbf{e}(\alpha) + \sin\delta\,J\mathbf{e}(\alpha)$, we get
@@ -66,6 +72,9 @@ $$ \theta(\mathbf{p}) = \theta_0 + \sum_{k=1}^{n} \operatorname{ang}\big(\boldsy
 By @eq:gpc-ang-step and induction on $k$, $\boldsymbol{\varphi}(\mathbf{p}_k) = \mathbf{e}(\theta_0 + \text{the first } k \text{ terms})$, so $\boldsymbol{\varphi}(\mathbf{p}) = \mathbf{e}(\theta(\mathbf{p}))$. Each $\mathbf{p}_k$ depends continuously on $\mathbf{p}$, and each pair of neighbouring values has a positive dot product, so each term is continuous in $\mathbf{p}$. For $\mathbf{p} = \mathbf{p}_0$ all terms are $\operatorname{ang}(\mathbf{u}, \mathbf{u}) = 0$, so $\theta(\mathbf{p}_0) = \theta_0$.
 :::
 
+::: lean thm:gpc-lifting
+:::
+
 For a regular curve on $[a, b]$ we use the theorem with $K = [a, b]$. Two angle functions of the same curve differ by a constant $2\pi k$, since by uniqueness each is fixed by its value at $a$. On an open interval, angle functions also exist: build them on an increasing sequence of compact intervals, and they agree by uniqueness. @sec:gpc-rotation-index uses the theorem on a rectangle, and @sec:gpc-turning-tangents on a triangle.
 
 ::: proposition prop:gpc-angle-derivative (The angle changes at the rate of the curvature)
@@ -74,6 +83,9 @@ Let $\boldsymbol{\beta}$ be a unit speed plane curve of class $C^2$ and $\theta$
 
 ::: proof
 Fix $s_1$. For $s$ near $s_1$, $\mathbf{T}(s_1) \cdot \mathbf{T}(s) > 0$, and $\theta(s_1) + \operatorname{ang}(\mathbf{T}(s_1), \mathbf{T}(s))$ is an angle function there by @eq:gpc-ang-step. It agrees with $\theta$ at $s_1$, so by uniqueness it equals $\theta$ near $s_1$. The arcsine has derivative $1/\sqrt{1 - y^2}$, and $\det(\mathbf{T}(s_1), \mathbf{T}(s)) = 0$ at $s = s_1$. So $\theta'(s_1) = \det(\mathbf{T}(s_1), \mathbf{T}'(s_1)) = \kappa_s(s_1)$, and $\kappa_s$ is continuous.
+:::
+
+::: lean prop:gpc-angle-derivative
 :::
 
 ## Curves from their curvature
@@ -90,6 +102,9 @@ Then $\boldsymbol{\beta}$ is a unit speed curve of class $C^2$ with signed curva
 By the fundamental theorem of calculus, $\boldsymbol{\beta}' = \mathbf{e}(\theta)$, which has length $1$, and $\mathbf{T}' = \theta'\,J\mathbf{e}(\theta) = \kappa\,J\mathbf{T}$. So $\boldsymbol{\beta}$ has the signed curvature $\kappa$, and the values at $s_0$ are right.
 
 Let $\tilde{\boldsymbol{\beta}}$ be another unit speed curve with the signed curvature $\kappa$, and let $\tilde\theta$ be an angle function of it. By @prop:gpc-angle-derivative, $\tilde\theta' = \kappa = \theta'$, so $\tilde\theta = \theta + c$ for a constant $c$. Let $R$ be the rotation by $c$, so that $R\,\mathbf{e}(\alpha) = \mathbf{e}(\alpha + c)$. Then $\tilde{\mathbf{T}} = \mathbf{e}(\theta + c) = R\mathbf{T}$, so $\tilde{\boldsymbol{\beta}} - R\boldsymbol{\beta}$ has the derivative $\mathbf{0}$ and is a constant $\mathbf{b}$. The map $\mathbf{x} \mapsto R\mathbf{x} + \mathbf{b}$ is a proper rigid motion (@def:scv-rigid-motion).
+:::
+
+::: lean thm:gpc-plane-fundamental
 :::
 
 ::: example ex:gpc-clothoid (The Euler spiral)

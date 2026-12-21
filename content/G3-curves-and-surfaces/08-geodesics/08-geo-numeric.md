@@ -38,6 +38,9 @@ Input: the symbols, an initial state $\mathbf{y}_0 = (u_0, v_0, u_0', v_0')$, a 
 3. Return $\mathbf{y}_0, \dots, \mathbf{y}_n$.
 :::
 
+::: lean alg:geo-integrate
+:::
+
 The tests check the program against answers that we know. On the unit sphere, the geodesic from $(u, v) = (0, 0)$ with the unit velocity $(\cos 0.7, \sin 0.7)$ is a great circle by @prop:geo-sphere. Over $0 \le t \le 2.5$ with $2500$ steps the largest error in space is $2.9 \times 10^{-14}$. On the torus with $A = 2$ and $R = 0.8$, the Clairaut constants of three geodesics stay constant to about $10^{-14}$ over the time $40$, as @thm:geo-clairaut says. With the symbols from differences of the metric, a geodesic ends $9.3 \times 10^{-7}$ away from the one with the exact symbols after the time $5$.
 
 ## Shooting
@@ -51,6 +54,9 @@ Input: the symbols, the points $(p_1, p_2)$ and $(q_1, q_2)$ in the chart, a fir
 2. If $\lVert \mathbf{F}(\mathbf{w}) \rVert$ is below the tolerance, or the iterations are used up, return $\mathbf{w}$ and $\lVert \mathbf{F}(\mathbf{w}) \rVert$.
 3. For $j = 1, 2$, form the $j$-th column of the matrix $J$ of $\mathbf{F}'(\mathbf{w})$ as $(\mathbf{F}(\mathbf{w} + \delta\mathbf{e}_j) - \mathbf{F}(\mathbf{w} - \delta\mathbf{e}_j))/(2\delta)$.
 4. Replace $\mathbf{w}$ by $\mathbf{w} - J^{-1}\mathbf{F}(\mathbf{w})$, and go to step 1.
+:::
+
+::: lean alg:geo-shooting
 :::
 
 The function `Shoot` of the program does these steps. The test shoots on the torus with $A = 2$ and $R = 0.8$ from $\mathbf{p} = \mathbf{x}(0, 0.3)$ to $\mathbf{q} = \mathbf{x}(1.5, 2.0)$, with $400$ steps and $\delta = 10^{-6}$. The guess $\mathbf{w} = (1.5, 1.7)$ is poor, and the first Newton step overshoots to $(0.0147, 14.32)$, but after seven steps it stops at $\mathbf{w} = (0.687829470, 3.442596155)$, and the geodesic misses $\mathbf{q}$ by $6.7 \times 10^{-15}$ in the chart. Its length is the speed $\sqrt{E u_0'^2 + G v_0'^2} = 3.346648$. @fig:geo-shooting shows the trials and the miss. In the last steps the number of correct digits about doubles at each step, as Newton's method promises near a simple root.
@@ -71,6 +77,9 @@ Input: the symbols, a curve $c(t) = (u(t), v(t))$ with its derivative, the compo
 1. Let $\mathbf{f}(t, 0, a, b) = (1, 0, r_1, r_2)$, where $r_k = -\sum_{i, j} \Gamma^k_{ij}(c(t))\,c_i'(t)\,w_j$ with $w = (a, b)$.
 2. Solve $\mathbf{y}' = \mathbf{f}(\mathbf{y})$ from $(0, 0, a_0, b_0)$ by @alg:geo-integrate with the time $T$ and $n$ steps.
 3. Return the last two components of $\mathbf{y}_n$.
+:::
+
+::: lean alg:geo-transport
 :::
 
 The test carries the unit vector $\mathbf{x}_u/\lVert \mathbf{x}_u \rVert$ around circles of latitude of the unit sphere, with $4000$ steps, and compares the result with @eq:geo-latitude-rotation. For $v_0 = 0.3$, $\pi/6$ and $1.2$ the error is at most $2.2 \times 10^{-13}$. For $v_0 = \pi/6$ the vector comes back as its negative.

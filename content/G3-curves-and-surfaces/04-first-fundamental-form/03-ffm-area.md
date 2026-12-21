@@ -17,6 +17,9 @@ Let $\mathbf{x} \colon U \to S$ be a chart, and let $Q \subseteq U$ be a closed 
 $$ A(R) = \iint_Q \sqrt{EG - F^2} \, du \, dv . $$ {#eq:ffm-area}
 :::
 
+::: lean def:ffm-area
+:::
+
 ::: theorem thm:ffm-area-invariant (Area does not depend on the chart)
 Let $\bar{\mathbf{x}} \colon \bar U \to S$ be a second chart and $\bar Q \subseteq \bar U$ a region with $\bar{\mathbf{x}}(\bar Q) = R$. Then @eq:ffm-area gives the same number for $\bar{\mathbf{x}}$ and $\bar Q$ as for $\mathbf{x}$ and $Q$.
 :::

@@ -11,6 +11,9 @@ The **hyperbolic plane** $\mathbb{H}$ is the abstract surface on the open half-p
 $$ E = G = \frac{1}{v^2} , \qquad F = 0 , \qquad ds^2 = \frac{du^2 + dv^2}{v^2} . $$ {#eq:ccs-hyperbolic-metric}
 :::
 
+::: lean def:ccs-hyperbolic-plane
+:::
+
 A curve $\boldsymbol{\alpha}(t) = (u(t), v(t))$, $a \le t \le b$, has the length $\int_a^b \sqrt{u'^2 + v'^2}\,/\,v\;dt$. Its length is the Euclidean length with the weight $1/v$, so lengths grow without bound near the $u$-axis. A region $R$ has the area $\iint_R du\,dv/v^2$. The metric is a multiple of the Euclidean one at each point, so the angle of two curves in $\mathbb{H}$ is their Euclidean angle. We write a point as $z = u + iv$ when complex numbers make a formula shorter.
 
 ::: theorem thm:ccs-hyperbolic-curvature (Curvature and isometries of the hyperbolic plane)
@@ -21,6 +24,9 @@ The hyperbolic plane has the Gauss curvature $K = -1$ at each point. The followi
 The coordinates are isothermal with $\lambda = 1/v^2$. By @thm:egr-isothermal,
 $$ K = -\frac{\Delta \log\lambda}{2\lambda} = -\frac{v^2}{2}\,\frac{\partial^2}{\partial v^2}(-2\log v) = -\frac{v^2}{2} \cdot \frac{2}{v^2} = -1 . $$
 Each of the maps is a diffeomorphism of $\mathbb{H}$ onto itself, so by @thm:ffm-isometry-criterion it is enough to show that it keeps $\lvert dz \rvert / v$. A translation and the reflection keep $\lvert dz \rvert$ and $v$. A dilation multiplies both by $c$. The inversion is $w = z/\lvert z \rvert^2 = 1/\bar z$, so $\lvert dw \rvert = \lvert dz \rvert/\lvert z \rvert^2$ and $\operatorname{Im} w = v/\lvert z \rvert^2$, and the ratio is $\lvert dz \rvert/v$.
+:::
+
+::: lean thm:ccs-hyperbolic-curvature
 :::
 
 ## Geodesics
@@ -46,6 +52,9 @@ The geodesic runs along the half-circle with centre $(a, 0)$ and radius $r = 1/\
 Through a point $q$ in a vertical direction passes one vertical half-line. In any other direction, the line through $q$ orthogonal to the direction meets the $u$-axis at one point $(a, 0)$. The half-circle with this centre through $q$ is the only one of the curves with this tangent at $q$. The geodesic with these initial values (@thm:geo-existence) runs along one of the curves, so it runs along this one. In the angle $\phi$ of $u = a + r\cos\phi$, $v = r\sin\phi$, the element of length is $d\phi/\sin\phi$, whose integral diverges at $\phi = 0$ and at $\phi = \pi$. So a geodesic on a half-circle needs infinite time to reach either end, and it is defined for all $t$.
 :::
 
+::: lean thm:ccs-hyperbolic-geodesics
+:::
+
 @fig:ccs-half-plane shows the geodesics through one point. Each two points of $\mathbb{H}$ lie on exactly one geodesic. Through a point off a geodesic $\gamma$ pass infinitely many geodesics that do not meet $\gamma$. So Euclid's axiom of parallels fails in $\mathbb{H}$, and the other axioms of plane geometry hold. This is the model of a non-Euclidean geometry that Beltrami found in 1868 [@beltrami1868]. The distance of the points $(0, v_1)$ and $(0, v_2)$ is $\lvert \log(v_2/v_1) \rvert$ (@exr:ccs-distance).
 
 ## Triangles
@@ -58,6 +67,9 @@ A geodesic triangle $T$ in $\mathbb{H}$ with the angles $\alpha$, $\beta$, $\gam
 
 ::: proof
 The half-plane is one chart, and $T$ is a simple region in it. By @thm:lgb-angle-sum, $\alpha + \beta + \gamma = \pi + \iint_T K\,dA = \pi - \operatorname{area}(T)$.
+:::
+
+::: lean prop:ccs-hyperbolic-area
 :::
 
 ::: figure fig:ccs-half-plane {fig=g3-ccs-half-plane width=1.0}

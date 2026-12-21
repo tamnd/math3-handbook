@@ -1,7 +1,7 @@
 ---
 title: Đường cong phẳng bằng máy tính
 source: content/G3-curves-and-surfaces/02-global-plane-curves/07-gpc-numeric.md
-source_hash: "f3865aaf"
+source_hash: "29ac3dda"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Tại đỉnh $\mathbf{p}_i$, đa giác đi đến dọc theo cạnh $\mathbf{a}
 2. Cho $\theta_0$ là góc của cạnh đầu tiên, trong $(-\pi, \pi]$, và $\theta_i = \theta_{i-1} + \varepsilon_i$ với $i = 1, \dots, n - 1$. Khi đó $\theta_i$ là một góc của cạnh từ $\mathbf{p}_i$ đến $\mathbf{p}_{i+1}$.
 3. Ước lượng độ cong có dấu tại $\mathbf{p}_i$ bằng $k_i = \varepsilon_i / \big( \tfrac12(\lVert \mathbf{a} \rVert + \lVert \mathbf{b} \rVert) \big)$, lượng quay trên một đơn vị độ dài.
 4. Trả về $\theta_0, \dots, \theta_{n-1}$ và $k_0, \dots, k_{n-1}$.
+:::
+
+::: lean alg:gpc-angle
 :::
 
 ```go file=examples/G3/planecurve/planecurve.go region=angle
@@ -72,6 +75,9 @@ Bước 2 là phép nâng của @thm:gpc-lifting ở dạng rời rạc. Một g
 Đầu vào: các đỉnh của một đa giác đóng. Tính các góc quay $\varepsilon_i$ như trong @alg:gpc-angle và trả về $\frac{1}{2\pi}\sum_{i=0}^{n-1} \varepsilon_i$ cùng số nguyên gần nhất.
 :::
 
+::: lean alg:gpc-rotation-index
+:::
+
 ```go file=examples/G3/planecurve/planecurve.go region=rotation
 // RotationIndex returns the sum of the turning angles divided by 2 pi, and the nearest integer. For a closed
 // polygon the sum is an integer multiple of 2 pi, so the two agree up to rounding.
@@ -99,6 +105,9 @@ Diện tích của một đa giác cho bởi công thức dây giày của cuố
 1. Tính diện tích có dấu $A = \frac12 \sum_{i=0}^{n-1} (x_i y_{i+1} - x_{i+1} y_i)$.
 2. Tính độ dài $L = \sum_{i=0}^{n-1} \lVert \mathbf{p}_{i+1} - \mathbf{p}_i \rVert$.
 3. Trả về $Q = 4\pi\lvert A \rvert/L^2$.
+:::
+
+::: lean alg:gpc-isoperimetric
 :::
 
 ```go file=examples/G3/planecurve/planecurve.go region=iso

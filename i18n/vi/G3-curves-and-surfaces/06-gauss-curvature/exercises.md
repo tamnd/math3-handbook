@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G3-curves-and-surfaces/06-gauss-curvature/exercises.md
-source_hash: "07a6d6a6"
+source_hash: "02cd8966"
 translator: agent
 reviewed_by: ""
 ---
@@ -142,4 +142,7 @@ example (a b c d t H K : ℝ) (hK : K ≤ H ^ 2) :
       (H + Real.sqrt (H ^ 2 - K)) * (H - Real.sqrt (H ^ 2 - K)) = K := by
   sorry
 ```
+:::
+
+::: lean exr:gcv-lean
 :::

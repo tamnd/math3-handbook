@@ -138,3 +138,6 @@ example (a b c k₁ k₂ θ : ℝ) :
   sorry
 ```
 :::
+
+::: lean exr:gmap-lean
+:::

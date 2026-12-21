@@ -12,6 +12,9 @@ Around an interior vertex $\mathbf{x}_i$ lie triangles with the angles $\theta_1
 The **angle defect** of a mesh at the vertex $\mathbf{x}_i$ is $D_i = 2\pi - (\theta_1 + \cdots + \theta_m)$. Let $A_i$ be a third of the total area of the triangles at $\mathbf{x}_i$. The quotient $D_i/A_i$ is the discrete Gauss curvature at $\mathbf{x}_i$.
 :::
 
+::: lean def:gcv-angle-defect
+:::
+
 Cut the triangles at $\mathbf{x}_i$ along one edge and lay them flat in the plane, each with its own side lengths, as in @fig:gcv-angle-defect. If $D_i > 0$ they leave a gap, and the vertex is the top of a cone. If $D_i < 0$ they overlap, and the vertex is a saddle. If $D_i = 0$ they close up, and the triangles can be laid flat without stretching.
 
 ::: figure fig:gcv-angle-defect {fig=g3-gcv-angle-defect width=0.85}
@@ -49,6 +52,9 @@ Input: a closed mesh, with the vertices $\mathbf{x}_i$ and the triangles.
 1. Set $D_i = 2\pi$, $A_i = 0$ and $\mathbf{L}_i = \mathbf{0}$ for each vertex.
 2. For each triangle and each of its three corners $\mathbf{x}_l$, with the opposite edge $\mathbf{x}_i\mathbf{x}_j$: find the angle $\theta$ at $\mathbf{x}_l$ and its cotangent. Subtract $\theta$ from $D_l$, add a third of the area of the triangle to $A_l$, add $\frac12\cot\theta\,(\mathbf{x}_j - \mathbf{x}_i)$ to $\mathbf{L}_i$ and subtract it from $\mathbf{L}_j$.
 3. Return $A_i$, $D_i$ and $\mathbf{L}_i$. Then $D_i/A_i$ approximates $K$, and $\langle \mathbf{L}_i, \mathbf{N}_i \rangle/(2A_i)$ approximates $H$.
+:::
+
+::: lean alg:gcv-discrete
 :::
 
 Each angle is found with `atan2` of the norm of a cross product and a dot product, which is accurate for small and for large angles.

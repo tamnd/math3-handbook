@@ -12,6 +12,9 @@ Choose an orthonormal basis of $T_{\mathbf{p}}S$. By @thm:gmap-self-adjoint the 
 The eigenvalues $k_1 \ge k_2$ of the shape operator $W_{\mathbf{p}}$ are the **principal curvatures** of $S$ at $\mathbf{p}$. A unit eigenvector of $W_{\mathbf{p}}$ is a **principal direction** of $S$ at $\mathbf{p}$.
 :::
 
+::: lean def:gmap-principal-curvatures
+:::
+
 The principal curvatures change sign with the orientation, and then $k_1$ and $k_2$ exchange their names. When $k_1 > k_2$ there are two principal directions up to sign, $\pm\mathbf{e}_1$ and $\pm\mathbf{e}_2$, and they are orthogonal. When $k_1 = k_2$, every unit vector of $T_{\mathbf{p}}S$ is a principal direction.
 
 On the unit sphere with the outward normal, $W = -\mathrm{id}$ by @ex:gmap-forms, so $k_1 = k_2 = -1$. On the cylinder of radius $r$ with the outward normal, the ruling direction $(0, 0, 1)$ has the eigenvalue $0$ and the horizontal direction has $-1/r$, so $k_1 = 0$ and $k_2 = -1/r$. On the saddle $z = xy$ at the origin, $W$ has the matrix with the entries $0, 1, 1, 0$ in the basis $(1, 0, 0)$, $(0, 1, 0)$. So $k_1 = 1$ in the direction $(1, 1, 0)/\sqrt{2}$ and $k_2 = -1$ in the direction $(1, -1, 0)/\sqrt{2}$.
@@ -28,6 +31,9 @@ In particular $k_1$ is the largest and $k_2$ the smallest normal curvature at $\
 $W\mathbf{T} = k_1\cos\theta\,\mathbf{e}_1 + k_2\sin\theta\,\mathbf{e}_2$, so $\langle W\mathbf{T}, \mathbf{T} \rangle = k_1\cos^2\theta + k_2\sin^2\theta$. This is $k_2 + (k_1 - k_2)\cos^2\theta$, which lies between $k_2$ and $k_1$ and takes both values.
 :::
 
+::: lean thm:gmap-euler
+:::
+
 The last statement is also the [[rayleigh-quotient|Rayleigh]] theorem (@thm:rayleigh) for the self-adjoint map $W_{\mathbf{p}}$. With $\cos^2\theta = (1 + \cos 2\theta)/2$ the formula becomes
 $$ k_n(\theta) = \frac{k_1 + k_2}{2} + \frac{k_1 - k_2}{2} \cos 2\theta . $$
 So the normal curvature is a wave of period $\pi$ about the mean value $(k_1 + k_2)/2$, with the amplitude $(k_1 - k_2)/2$. Two orthogonal directions $\theta$ and $\theta + \pi/2$ have the sum $k_1 + k_2$ of their normal curvatures, and the mean of $k_n$ over all directions is $(k_1 + k_2)/2$. @fig:gmap-euler draws the wave for two points.
@@ -42,6 +48,9 @@ Euler published this formula in 1767, in the Berlin memoirs for 1760, with the r
 
 ::: definition def:gmap-umbilical (Umbilical point)
 A point $\mathbf{p}$ of $S$ is an **umbilical point**, or an umbilic, when $k_1 = k_2$. Then $W_{\mathbf{p}} = k\,\mathrm{id}$ with $k = k_1 = k_2$, and all normal sections at $\mathbf{p}$ have the same curvature $\lvert k \rvert$.
+:::
+
+::: lean def:gmap-umbilical
 :::
 
 All points of a plane are umbilical with $k = 0$, and all points of a sphere of radius $r$ are umbilical with $k = \pm 1/r$. A cylinder has no umbilics. An ellipsoid with three different axes has exactly four (@exr:gmap-ellipsoid-umbilics), and @fig:gmap-lines-curvature in the next section shows them. The plane and the sphere are the only connected surfaces with no other points.

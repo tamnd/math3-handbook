@@ -12,6 +12,9 @@ $$ W_{\mathbf{p}} = -d\mathbf{N}_{\mathbf{p}} \colon T_{\mathbf{p}}S \to T_{\mat
 It is also called the [Weingarten map]{.idx}. In a chart, $W(\mathbf{x}_u) = -\mathbf{N}_u$ and $W(\mathbf{x}_v) = -\mathbf{N}_v$.
 :::
 
+::: lean def:gmap-shape-operator
+:::
+
 When we change the orientation, $\mathbf{N}$ and $W_{\mathbf{p}}$ change sign. The tangent plane carries the inner product of $\mathbb{R}^3$, the first fundamental form of Chapter 4. For this inner product the shape operator is [[self-adjoint-operator|self-adjoint]] (@def:cip-self-adjoint).
 
 ::: theorem thm:gmap-self-adjoint (The shape operator is self-adjoint)
@@ -25,6 +28,9 @@ $$ \langle \mathbf{N}_v, \mathbf{x}_u \rangle + \langle \mathbf{N}, \mathbf{x}_{
 The chart is smooth, so $\mathbf{x}_{uv} = \mathbf{x}_{vu}$ by @thm:schwarz. Subtract the two identities.
 :::
 
+::: lean thm:gmap-self-adjoint
+:::
+
 ## The second fundamental form
 
 A self-adjoint map $W$ of an inner product space gives the [[quadratic-form|quadratic form]] $\mathbf{w} \mapsto \langle W\mathbf{w}, \mathbf{w} \rangle$ (@def:quadratic-form), and the form determines the map.
@@ -32,6 +38,9 @@ A self-adjoint map $W$ of an inner product space gives the [[quadratic-form|quad
 ::: definition def:gmap-second-form (Second fundamental form)
 The **second fundamental form** of $S$ at $\mathbf{p}$ is the quadratic form on $T_{\mathbf{p}}S$
 $$ II_{\mathbf{p}}(\mathbf{w}) = \langle W_{\mathbf{p}}(\mathbf{w}), \mathbf{w} \rangle = -\langle d\mathbf{N}_{\mathbf{p}}(\mathbf{w}), \mathbf{w} \rangle . $$
+:::
+
+::: lean def:gmap-second-form
 :::
 
 Like $W_{\mathbf{p}}$, the form $II_{\mathbf{p}}$ changes sign with the orientation. The first fundamental form $I_{\mathbf{p}}$ measures tangent vectors, and $II_{\mathbf{p}}$ measures how the normal turns along them. In a chart the second form has three coefficients, as the first one does.
@@ -46,6 +55,9 @@ $$ II_{\mathbf{p}}(a\,\mathbf{x}_u + b\,\mathbf{x}_v) = e\,a^2 + 2f\,ab + g\,b^2
 ::: proof
 The derivative of $\langle \mathbf{N}, \mathbf{x}_u \rangle = 0$ in $u$ is $\langle \mathbf{N}_u, \mathbf{x}_u \rangle + \langle \mathbf{N}, \mathbf{x}_{uu} \rangle = 0$, which gives $e$. The formulas for $f$ are the identities in the proof of @thm:gmap-self-adjoint, and the derivative of $\langle \mathbf{N}, \mathbf{x}_v \rangle = 0$ in $v$ gives $g$. Finally,
 $$ II(a\,\mathbf{x}_u + b\,\mathbf{x}_v) = -\langle a\,\mathbf{N}_u + b\,\mathbf{N}_v, \ a\,\mathbf{x}_u + b\,\mathbf{x}_v \rangle = e\,a^2 + 2f\,ab + g\,b^2 . $$
+:::
+
+::: lean lem:gmap-second-form-coefficients
 :::
 
 Gauss wrote the second form with the letters $D$, $D'$, $D''$, and many books write $L$, $M$, $N$. We follow do Carmo with $e$, $f$, $g$ [@docarmo2016]. The matrix $M$ of @eq:ffm-matrix and the matrix $B$ are both symmetric, but only $M$ is positive definite.

@@ -1,7 +1,7 @@
 ---
 title: Định nghĩa của Gauss
 source: content/G3-curves-and-surfaces/06-gauss-curvature/04-gcv-area-ratio.md
-source_hash: "eb35fac8"
+source_hash: "12e36e32"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Trong một bản đồ với pháp tuyến bản đồ, $\mathbf{N}_u \times \m
 
 ::: proof
 Cho $L$ là một ánh xạ tuyến tính của mặt phẳng $T_{\mathbf{p}}S$, với ma trận $(l_{ij})$ trong một cơ sở trực chuẩn $\mathbf{e}_1$, $\mathbf{e}_2$. Khi đó $L\mathbf{e}_1 \times L\mathbf{e}_2 = (l_{11}l_{22} - l_{21}l_{12})\,\mathbf{e}_1 \times \mathbf{e}_2 = \det L\;\mathbf{e}_1 \times \mathbf{e}_2$. Cả hai vế của $L\mathbf{a} \times L\mathbf{b} = \det L\;\mathbf{a} \times \mathbf{b}$ đều song tuyến tính và thay phiên theo $\mathbf{a}$, $\mathbf{b}$, nên đẳng thức đúng với mọi $\mathbf{a}, \mathbf{b} \in T_{\mathbf{p}}S$. Áp dụng nó với $L = -W$, $\mathbf{a} = \mathbf{x}_u$ và $\mathbf{b} = \mathbf{x}_v$. Khi đó $L\mathbf{x}_u = \mathbf{N}_u$, $L\mathbf{x}_v = \mathbf{N}_v$, và $\det(-W) = \det W = K$ với một ma trận $2 \times 2$.
+:::
+
+::: lean lem:gcv-normal-cross
 :::
 
 Mặt cầu đơn vị $S^2$ có pháp tuyến hướng ra ngoài $\mathbf{y}$ tại điểm $\mathbf{y}$, nên pháp tuyến của nó tại $\mathbf{N}(\mathbf{p})$ là $\mathbf{N}(\mathbf{p})$. Theo bổ đề, $\langle \mathbf{N}_u \times \mathbf{N}_v, \mathbf{N} \rangle = K\,\lVert \mathbf{x}_u \times \mathbf{x}_v \rVert$. Vậy ở nơi $K > 0$ ánh xạ Gauss giữ nguyên hướng, và ở nơi $K < 0$ nó đảo ngược hướng.

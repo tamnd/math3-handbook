@@ -1,7 +1,7 @@
 ---
 title: "Các độ cong chính"
 source: content/G3-curves-and-surfaces/05-gauss-map/04-gmap-principal.md
-source_hash: "b4e4169e"
+source_hash: "ecb88886"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Chọn một cơ sở trực chuẩn của $T_{\mathbf{p}}S$. Theo @thm:gmap-sel
 
 ::: definition def:gmap-principal-curvatures (Độ cong chính và phương chính)
 Các trị riêng $k_1 \ge k_2$ của toán tử hình dạng $W_{\mathbf{p}}$ là các **độ cong chính** của $S$ tại $\mathbf{p}$. Một vectơ riêng đơn vị của $W_{\mathbf{p}}$ là một **phương chính** của $S$ tại $\mathbf{p}$.
+:::
+
+::: lean def:gmap-principal-curvatures
 :::
 
 Các độ cong chính đổi dấu theo định hướng, và khi đó $k_1$ và $k_2$ đổi tên cho nhau. Khi $k_1 > k_2$ có hai phương chính sai khác dấu, $\pm\mathbf{e}_1$ và $\pm\mathbf{e}_2$, và chúng trực giao. Khi $k_1 = k_2$, mọi vectơ đơn vị của $T_{\mathbf{p}}S$ đều là phương chính.
@@ -32,6 +35,9 @@ Nói riêng, $k_1$ là độ cong pháp tuyến lớn nhất và $k_2$ là độ
 $W\mathbf{T} = k_1\cos\theta\,\mathbf{e}_1 + k_2\sin\theta\,\mathbf{e}_2$, nên $\langle W\mathbf{T}, \mathbf{T} \rangle = k_1\cos^2\theta + k_2\sin^2\theta$. Biểu thức này bằng $k_2 + (k_1 - k_2)\cos^2\theta$, nằm giữa $k_2$ và $k_1$ và đạt cả hai giá trị đó.
 :::
 
+::: lean thm:gmap-euler
+:::
+
 Khẳng định cuối cùng cũng là định lý [[rayleigh-quotient|Rayleigh]] (@thm:rayleigh) cho ánh xạ tự liên hợp $W_{\mathbf{p}}$. Với $\cos^2\theta = (1 + \cos 2\theta)/2$, công thức trở thành
 $$ k_n(\theta) = \frac{k_1 + k_2}{2} + \frac{k_1 - k_2}{2} \cos 2\theta . $$
 Vậy độ cong pháp tuyến là một sóng chu kỳ $\pi$ quanh giá trị trung bình $(k_1 + k_2)/2$, với biên độ $(k_1 - k_2)/2$. Hai phương trực giao $\theta$ và $\theta + \pi/2$ có tổng độ cong pháp tuyến bằng $k_1 + k_2$, và trung bình của $k_n$ trên mọi phương là $(k_1 + k_2)/2$. @fig:gmap-euler vẽ sóng này cho hai điểm.
@@ -46,6 +52,9 @@ Euler công bố công thức này năm 1767, trong tập kỷ yếu Berlin năm
 
 ::: definition def:gmap-umbilical (Điểm rốn)
 Một điểm $\mathbf{p}$ của $S$ là một **điểm rốn** khi $k_1 = k_2$. Khi đó $W_{\mathbf{p}} = k\,\mathrm{id}$ với $k = k_1 = k_2$, và mọi thiết diện pháp tuyến tại $\mathbf{p}$ có cùng độ cong $\lvert k \rvert$.
+:::
+
+::: lean def:gmap-umbilical
 :::
 
 Mọi điểm của một mặt phẳng là điểm rốn với $k = 0$, và mọi điểm của một mặt cầu bán kính $r$ là điểm rốn với $k = \pm 1/r$. Một mặt trụ không có điểm rốn nào. Một ellipsoid với ba trục khác nhau có đúng bốn điểm rốn (@exr:gmap-ellipsoid-umbilics), và @fig:gmap-lines-curvature trong mục tiếp theo cho thấy chúng. Mặt phẳng và mặt cầu là những mặt liên thông duy nhất không có điểm nào khác.

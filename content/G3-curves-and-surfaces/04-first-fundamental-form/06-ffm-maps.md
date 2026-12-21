@@ -47,6 +47,9 @@ A chart is a map of an open set of the plane onto a piece of $S$. It is conforma
 A parametrization $\mathbf{x} \colon U \to S$ has **isothermal coordinates** if $E = G$ and $F = 0$ on $U$.
 :::
 
+::: lean def:ffm-isothermal
+:::
+
 By @thm:ffm-conformal-criterion, with the chart $(u, v, 0)$ of the plane, the coordinates of $\mathbf{x}$ are isothermal exactly when $\mathbf{x}^{-1}$ is a conformal map of $\mathbf{x}(U)$ onto $U$. The stereographic chart, the catenoid and the helicoid of @ex:ffm-catenoid have isothermal coordinates. On the sphere, the Mercator coordinates $(\theta, \psi)$ with $\varphi = 2\arctan e^{\psi} - \pi/2$ are isothermal, with $E = G = \cos^2\varphi$. The longitude and the latitude are not.
 
 ::: theorem thm:ffm-isothermal-existence (Isothermal coordinates exist)

@@ -34,6 +34,9 @@ The solutions of @eq:ccs-profile are $as + b$ for $K = 0$, and $\lvert a \rvert 
 The case $A = B = 0$ does not occur, since $\varphi > 0$.
 :::
 
+::: lean thm:ccs-revolution
+:::
+
 ## Curvature 1 and curvature 0
 
 For $K = 1$ and $C = 1$ the profile is $(\cos s, \sin s)$, and $S$ is the unit sphere without its poles. For $C < 1$ we have $\lvert \varphi' \rvert = C\lvert \sin s \rvert < 1$, and the profile on $(-\pi/2, \pi/2)$ reaches the axis at both ends. There it makes a nonzero angle with the axis, since $\boldsymbol{\beta}' = (\mp C, \sqrt{1 - C^2})$ at $s = \pm\pi/2$. The surface is a [spindle]{.idx} with two vertices like those of a cone. For $C > 1$ the profile exists only where $\lvert \sin s \rvert \le 1/C$. At the two ends $\psi' = 0$, so the tangent plane is horizontal, and the profile cannot go on with $\lvert \varphi' \rvert \le 1$. The surface is a [bulge]{.idx}, a barrel between two circles of radius $\sqrt{C^2 - 1}$. @fig:ccs-revolution shows a spindle and a bulge. Only $C = 1$ gives a compact surface without vertices or edges, and Liebmann's theorem in @sec:ccs-liebmann says that this is no accident.
@@ -62,6 +65,9 @@ $$ \boldsymbol{\beta}(v) = \Big( \sin v, \ \cos v + \log\tan\frac{v}{2} \Big) , 
 in the $xz$-plane. The **pseudosphere** is the surface of revolution of its part with $\pi/2 < v < \pi$ about the $z$-axis.
 :::
 
+::: lean def:ccs-pseudosphere
+:::
+
 The tractrix has $\boldsymbol{\beta}(\pi/2) = (1, 0)$ and $\boldsymbol{\beta}(\pi - v) = (x, -z)$ when $\boldsymbol{\beta}(v) = (x, z)$. So its two halves are mirror images in the $x$-axis. Its velocity is
 $$ \boldsymbol{\beta}'(v) = \Big( \cos v, \ -\sin v + \frac{1}{\sin v} \Big) = \frac{\cos v}{\sin v}\,(\sin v, \cos v) , $$
 which is $\mathbf{0}$ at $v = \pi/2$, where the curve has a cusp. The name comes from the Latin *trahere*, to drag. A weight on a string of length $1$ in the plane, dragged by a hand that walks along the $z$-axis, moves along a tractrix, since the string is always tangent to its path. @fig:ccs-tractrix shows this property.
@@ -74,6 +80,9 @@ which is $\mathbf{0}$ at $v = \pi/2$, where the curve has a cusp. The name comes
 ::: proof
 1. The tangent line is $\boldsymbol{\beta}(v) + \lambda\,(\sin v, \cos v)$. It meets the axis $x = 0$ at $\lambda = -1$, and $(\sin v, \cos v)$ is a unit vector.
 2. For $\pi/2 < v < \pi$, $\lVert \boldsymbol{\beta}' \rVert = -\cos v/\sin v = ds/dv$. So $s$ increases with $v$, from $0$ at $v = \pi/2$ to $\infty$ at $v = \pi$, and it is an arc length. Then $\varphi = \sin v = e^{-s}$, and $K = -\varphi''/\varphi = -1$ by @prop:gcv-revolution.
+:::
+
+::: lean prop:ccs-pseudosphere
 :::
 
 ::: figure fig:ccs-tractrix {fig=g3-ccs-tractrix width=0.8}

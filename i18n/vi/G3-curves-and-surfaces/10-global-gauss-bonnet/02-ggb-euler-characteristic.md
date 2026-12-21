@@ -1,7 +1,7 @@
 ---
 title: Đặc trưng Euler
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/02-ggb-euler-characteristic.md
-source_hash: "080f7870"
+source_hash: "fac4e630"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ reviewed_by: ""
 ::: definition def:ggb-euler-characteristic (Đặc trưng Euler)
 Cho $\mathcal{T}$ là một phép tam giác phân của một miền chính quy $R$ với $V$ đỉnh, $E$ cạnh và $F$ tam giác. **Đặc trưng Euler** của $\mathcal{T}$ là số nguyên
 $$ \chi(\mathcal{T}) = V - E + F . $$ {#eq:ggb-chi}
+:::
+
+::: lean def:ggb-euler-characteristic
 :::
 
 Trong @sec:ggb-consequences ta chứng minh rằng mọi phép tam giác phân của $R$ có cùng đặc trưng Euler, và khi đó ta viết $\chi(R)$. Cho tới lúc đó, số này thuộc về phép tam giác phân. Sau đây là các giá trị ta biết cho tới giờ.
@@ -52,6 +55,9 @@ Ta đếm những gì mỗi bước thêm vào và bớt đi.
 3. Một đỉnh mới. Cạnh $e$ trở thành hai cạnh, và đường cắt thêm một cạnh nữa. Mất một tam giác và có hai tam giác mới. Vậy các thay đổi là $+1$, $+2$ và $+1$, và $1 - 2 + 1 = 0$.
 
 Khẳng định cuối suy ra bằng quy nạp theo số bước biến đổi.
+:::
+
+::: lean thm:ggb-refinement
 :::
 
 Định lý giả thiết rằng các cạnh mới có thể được chọn sao cho $\mathcal{T}'$ là một phép tam giác phân. Trong một bản đồ mà ở đó tam giác lồi, các đoạn thẳng làm được điều này.

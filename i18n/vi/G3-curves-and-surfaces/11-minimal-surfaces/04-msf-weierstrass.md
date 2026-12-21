@@ -1,7 +1,7 @@
 ---
 title: "Các công thức Weierstrass-Enneper"
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/04-msf-weierstrass.md
-source_hash: "7b23afb6"
+source_hash: "6a758a5b"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Vậy với $\mathbf{x} = \operatorname{Re}(P_1, P_2, P_3)$ các số $\phi_k$ c
 $$ \phi_1 = \tfrac12 f \, (1 - g^2) , \qquad \phi_2 = \tfrac{i}{2} f \, (1 + g^2) , \qquad \phi_3 = f g . $$ {#eq:msf-weierstrass}
 :::
 
+::: lean def:msf-weierstrass-data
+:::
+
 ::: theorem thm:msf-weierstrass (Các công thức Weierstrass-Enneper)
 Cho $(f, g)$ là dữ liệu Weierstrass với mặt $\mathbf{x}$. Khi đó
 $$ E = G = \lambda^2 = \tfrac14 \lvert f \rvert^2 \big( 1 + \lvert g \rvert^2 \big)^2 , \qquad F = 0 . $$
@@ -47,6 +50,9 @@ $$ \sum_k n_k \phi_k = f \big( (1 - g^2)\operatorname{Re} g + i(1 + g^2)\operato
 Phần thực và phần ảo của tổng này là $\langle \mathbf{n}, \mathbf{x}_u \rangle$ và $-\langle \mathbf{n}, \mathbf{x}_v \rangle$. Vậy $\mathbf{n}$ pháp tuyến với mặt, và $\lVert \mathbf{n} \rVert = 1 + \lvert g \rvert^2$. Về dấu, tọa độ thứ ba của $\mathbf{x}_u \times \mathbf{x}_v$ là
 $$ \operatorname{Re}\phi_2 \operatorname{Im}\phi_1 - \operatorname{Re}\phi_1 \operatorname{Im}\phi_2 = \operatorname{Im}\big( \phi_1 \bar\phi_2 \big) = \tfrac14 \lvert f \rvert^2 \big( \lvert g \rvert^4 - 1 \big) = \lambda^2 \, \frac{\lvert g \rvert^2 - 1}{1 + \lvert g \rvert^2} , $$
 chính là tọa độ thứ ba của $\lambda^2 \mathbf{n}/\lVert \mathbf{n} \rVert$. Điều này xác định dấu tại nơi $\lvert g \rvert \ne 1$. Nếu $g$ không là hằng số, các điểm này trù mật, và dấu đúng ở khắp nơi theo tính liên tục. Nếu $g$ là hằng số, mặt nằm trong một mặt phẳng, và một phép tính trực tiếp $\mathbf{x}_u \times \mathbf{x}_v$ cho dấu.
+:::
+
+::: lean thm:msf-weierstrass
 :::
 
 Pháp tuyến @eq:msf-normal là điểm của mặt cầu đơn vị có phép chiếu nổi @eq:rsf-stereo là $g(z)$, theo @eq:rsf-stereo-inverse. Vậy $g$ là ánh xạ Gauss, đọc trong bản đồ chiếu nổi, và $f$ xác định kích thước của mặt.
@@ -69,6 +75,9 @@ Gói `minimal` tính mặt của dữ liệu đa thức. Nó lưu một đa th�
 1. Lập các đa thức $\phi_1$, $\phi_2$, $\phi_3$ của @eq:msf-weierstrass.
 2. Thay $c_n z^n$ bằng $c_n z^{n+1}/(n + 1)$ trong mỗi đa thức, để được $\Phi_1$, $\Phi_2$, $\Phi_3$.
 3. Trả về $\operatorname{Re}\big( e^{it} \Phi_k(u + iv) \big)$ với $k = 1, 2, 3$, mỗi đa thức được tính giá trị bằng quy tắc Horner.
+:::
+
+::: lean alg:msf-weierstrass
 :::
 
 ```go file=examples/G3/minimal/minimal.go region=weierstrass
@@ -128,6 +137,9 @@ và $\Delta x^*_k = \partial_u\partial_v x_k - \partial_v\partial_u x_k = 0$. Á
 Với pháp tuyến, viết $\phi = \mathbf{a} + i\mathbf{b}$ với các vectơ thực $\mathbf{a} = \mathbf{x}_u$ và $\mathbf{b} = -\mathbf{x}_v$. Tích có hướng, mở rộng cho các vectơ phức bằng cùng công thức, cho $\phi \times \bar\phi = -2i \, \mathbf{a} \times \mathbf{b}$, nên
 $$ \mathbf{x}_u \times \mathbf{x}_v = -\mathbf{a} \times \mathbf{b} = -\tfrac{i}{2} \, \phi \times \bar\phi . $$
 Với $\phi_t = e^{it}\phi$ thừa số $e^{it} e^{-it} = 1$ biến mất, nên $\mathbf{x}_{t,u} \times \mathbf{x}_{t,v} = \mathbf{x}_u \times \mathbf{x}_v$. Khẳng định cuối suy ra từ @thm:ffm-isometry-criterion.
+:::
+
+::: lean prop:msf-associate-family
 :::
 
 Với dữ liệu đa thức, mặt liên hợp là mặt của dữ liệu $(if, g)$, và $\mathbf{x}_t$ là mặt của $(e^{it} f, g)$. Với mặt dây xích $\mathbf{c}(u, v) = (\cosh v\cos u, \cosh v\sin u, v)$ các số @eq:msf-phi là

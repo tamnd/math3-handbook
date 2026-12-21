@@ -1,7 +1,7 @@
 ---
 title: Mặt phẳng tiếp xúc và vi phân
 source: content/G3-curves-and-surfaces/03-regular-surfaces/04-rsf-tangent-plane.md
-source_hash: "72250610"
+source_hash: "d00b9eac"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một [đường cong trên mặt]{.idx} $S$ là một ánh xạ trơn $\boldsym
 
 ::: definition def:rsf-tangent-plane (Mặt phẳng tiếp xúc)
 Cho $S$ là một mặt chính quy và $\mathbf{p} \in S$. Một vectơ $\mathbf{w} \in \mathbb{R}^3$ là một [vectơ tiếp xúc]{.idx} của $S$ tại $\mathbf{p}$ khi $\mathbf{w} = \boldsymbol{\alpha}'(0)$ với một đường cong $\boldsymbol{\alpha}$ trên $S$ có $\boldsymbol{\alpha}(0) = \mathbf{p}$. Tập các vectơ tiếp xúc tại $\mathbf{p}$ là **mặt phẳng tiếp xúc** $T_{\mathbf{p}}S$.
+:::
+
+::: lean def:rsf-tangent-plane
 :::
 
 Đây là [[tangent-space-level-set|không gian tiếp xúc]] của N2 (@def:tangent-space-level-set), với các đường cong trơn thay cho các đường cong lớp $C^1$. Định lý tiếp theo cho thấy tên gọi "mặt phẳng" là đúng.
@@ -30,6 +33,9 @@ $$ \boldsymbol{\alpha}'(0) = u'(0)\,\mathbf{x}_u(\mathbf{q}) + v'(0)\,\mathbf{x}
 Định nghĩa của $T_{\mathbf{p}}S$ không nhắc đến bản đồ nào, nên mặt phẳng này như nhau với mọi bản đồ.
 :::
 
+::: lean thm:rsf-tangent-plane
+:::
+
 @fig:rsf-tangent-plane cho thấy một đường cong trên một mặt và vận tốc của nó trong mặt phẳng tiếp xúc. Đường cong $\boldsymbol{\beta} = (u(t), v(t))$ trong chứng minh là đường cong $\boldsymbol{\alpha}$ viết trong tọa độ, và @eq:rsf-velocity nói rằng vận tốc của nó có tọa độ $(u'(0), v'(0))$ trong cơ sở $\mathbf{x}_u$, $\mathbf{x}_v$ của $T_{\mathbf{p}}S$. Mặt phẳng afin $\mathbf{p} + T_{\mathbf{p}}S$ là mặt phẳng chạm vào $S$ tại $\mathbf{p}$. Nó là [[tangent-plane|mặt phẳng tiếp xúc]] của một đồ thị trong N2, và là mặt phẳng của @def:surf-tangent-plane với một mảnh mặt.
 
 ::: figure fig:rsf-tangent-plane {fig=g3-rsf-tangent-plane width=0.75}
@@ -44,6 +50,9 @@ Cho $S = F^{-1}(c)$ như trong @thm:rsf-level-set. Khi đó $T_{\mathbf{p}}S = \
 Với một đường cong $\boldsymbol{\alpha}$ trên $S$ đi qua $\mathbf{p}$, ta có $F(\boldsymbol{\alpha}(t)) = c$ với mọi $t$, nên $\nabla F(\mathbf{p}) \cdot \boldsymbol{\alpha}'(0) = 0$. Vậy $T_{\mathbf{p}}S \subseteq \nabla F(\mathbf{p})^\perp$. Cả hai đều là mặt phẳng, vì $\nabla F(\mathbf{p}) \ne \mathbf{0}$, nên chúng bằng nhau. Đây cũng là @prop:tangent-space-kernel.
 :::
 
+::: lean cor:rsf-level-tangent
+:::
+
 Một vectơ đơn vị trực giao với $T_{\mathbf{p}}S$ là một [pháp tuyến đơn vị]{.idx} của $S$ tại $\mathbf{p}$. Có hai pháp tuyến như vậy, và trong một bản đồ chúng là
 $$ \pm \frac{\mathbf{x}_u \times \mathbf{x}_v}{\lVert \mathbf{x}_u \times \mathbf{x}_v \rVert} . $$ {#eq:rsf-unit-normal}
 Với một tập mức, chúng là $\pm \nabla F/\lVert \nabla F \rVert$. Trên mặt cầu $S^2$, các pháp tuyến đơn vị tại $\mathbf{p}$ là $\pm\mathbf{p}$, vì $\nabla(x^2 + y^2 + z^2) = 2\mathbf{p}$, và $T_{\mathbf{p}}S^2 = \mathbf{p}^\perp$.
@@ -54,6 +63,9 @@ Với một tập mức, chúng là $\pm \nabla F/\lVert \nabla F \rVert$. Trên
 Cho $\boldsymbol{\varphi} \colon A \to S_2$ là một ánh xạ trơn trên một tập mở $A$ của một mặt chính quy $S_1$, và cho $\mathbf{p} \in A$. **Vi phân của ánh xạ** tại $\mathbf{p}$ là ánh xạ $d\boldsymbol{\varphi}_{\mathbf{p}} \colon T_{\mathbf{p}}S_1 \to T_{\boldsymbol{\varphi}(\mathbf{p})}S_2$ với
 $$ d\boldsymbol{\varphi}_{\mathbf{p}}(\boldsymbol{\alpha}'(0)) = (\boldsymbol{\varphi} \circ \boldsymbol{\alpha})'(0) $$
 với mọi đường cong $\boldsymbol{\alpha}$ trên $S_1$ có $\boldsymbol{\alpha}(0) = \mathbf{p}$.
+:::
+
+::: lean def:rsf-differential
 :::
 
 ::: proposition prop:rsf-differential (Vi phân là tuyến tính)

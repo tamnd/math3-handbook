@@ -43,6 +43,9 @@ $$ \iint_S K\,dA = 4\pi(1 - g) . $$ {#eq:ggb-genus-total}
 Each handle $H_i$ has $\chi(H_i) = \chi(Z) = 0$, by @thm:ggb-chi-invariant and item 4 of @ex:ggb-chi-values. The rest $P$ of $S$ has $\chi(P) = \chi(P_{2g}) = 2 - 2g$, by @thm:ggb-chi-invariant and @eq:ggb-holes. Glue the handles to $P$ one at a time. Each handle meets the rest along its two boundary curves, which are smooth. By @lem:ggb-gluing each step adds $0$, so $\chi(S) = 2 - 2g$. Then $g = (2 - \chi(S))/2$ depends only on $S$, and @thm:ggb-gauss-bonnet gives @eq:ggb-genus-total.
 :::
 
+::: lean prop:ggb-genus-chi
+:::
+
 The counts of the voxel surfaces in @sec:ggb-discrete show the same law for meshes. A count of triangles shows why a handle costs $2$. Remove two triangles that do not touch from a triangulated surface, and join their boundaries by a tube made of six triangles, as on the side of a prism. The tube adds no vertices, it adds $3$ edges along the tube and $3$ diagonals, and it adds $6$ triangles while $2$ triangles go. So $V - E + F$ changes by $0 - 6 + 4 = -2$.
 
 ## The classification

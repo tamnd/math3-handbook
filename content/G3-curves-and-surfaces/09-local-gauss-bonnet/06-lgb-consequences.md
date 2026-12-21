@@ -18,6 +18,9 @@ $$ \iint_P K\,dA = 2\pi - \theta_1 - \theta_2 > 0 , $$
 but $K \le 0$ on $P$, so the integral is at most $0$.
 :::
 
+::: lean prop:lgb-no-digon
+:::
+
 @fig:lgb-digon shows the contrast. The proposition does not say that two geodesics from a point never meet again where $K \le 0$. On a cylinder the vertical line and a helix through a point meet again after the helix has gone once around (@exr:lgb-cylinder-geodesics). But the two arcs do not bound a simple region: the curve they form goes around the cylinder.
 
 ::: figure fig:lgb-digon {fig=g3-lgb-digon width=1.0}
