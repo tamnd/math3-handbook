@@ -8,7 +8,7 @@ A bilinear form $B$ on a representation $V$ (A2, @def:form-bilinear) is *invaria
 
 Here are two examples, and @fig:fsi-forms draws them. Let $D_3$ act on $\mathbb{C}^2$ by the integer matrices
 $$ \rho(r) = \begin{pmatrix} 0 & -1 \\ 1 & -1 \end{pmatrix}, \qquad \rho(s) = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}. $$
-Then $q(x, y) = x^2 - xy + y^2$ satisfies $q(-y, x - y) = q(x, y) = q(y, x)$. So the symmetric form $B$ with $B(u, u) = q(u)$ is invariant, and the group keeps the ellipse $q = 1$. For $Q_8$ with the matrices $\sigma$ of @sec:fsi-opening, take the determinant form $\delta(u, v) = u_1 v_2 - u_2 v_1$. Since $\delta(Au, Av) = \det(A)\,\delta(u, v)$ and each $\sigma(g)$ has determinant $1$, $\omega$ is invariant, and it is alternating.
+Then $q(x, y) = x^2 - xy + y^2$ satisfies $q(-y, x - y) = q(x, y) = q(y, x)$. So the symmetric form $B$ with $B(u, u) = q(u)$ is invariant, and the group keeps the ellipse $q = 1$. For $Q_8$ with the matrices $\sigma$ of @sec:fsi-opening, take the determinant form $\delta(u, v) = u_1 v_2 - u_2 v_1$. Since $\delta(Au, Av) = \det(A)\,\delta(u, v)$ and each $\sigma(g)$ has determinant $1$, $\delta$ is invariant, and it is alternating.
 
 ::: figure fig:fsi-forms {fig=a8-fsi-forms width=0.95}
 Left: the matrices of $D_3$ keep the ellipse $x^2 - xy + y^2 = 1$ and permute the six points $\pm(1, 0)$, $\pm(0, 1)$, $\pm(1, 1)$. Right: $\sigma(j)$ keeps the oriented area $u_1 v_2 - u_2 v_1$ of the parallelogram of $u$ and $v$.
