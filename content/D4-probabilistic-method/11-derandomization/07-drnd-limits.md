@@ -2,11 +2,11 @@
 title: What the method cannot reach
 ---
 
-The method of conditional expectations needs a quantity that is easy to compute and that does not increase. A proof by a first moment gives such a quantity, or at least a pessimistic estimator. Other proofs of this volume are harder to turn into algorithms.
+The method needs a quantity that is easy to compute and does not increase. Some proofs of this volume give none.
 
 ## The local lemma
 
-The local lemma of Chapter 5 shows that bad events of small probability and limited dependence can all fail together. The probability of this good event can be exponentially small. A conditional mean of the number of bad events is then of no use, since the mean is large. The algorithm of Moser and Tardos in Chapter 5 finds a good point by random repairs [@mosertardos2010]. J. Beck gave the first deterministic polynomial algorithm, under a condition much stronger than that of the local lemma [@beck1991]. K. Chandrasekaran, N. Goyal and B. Haeupler made the algorithm of Moser and Tardos deterministic. They applied the method of conditional expectations to the record of its repairs, under a condition a little stronger than that of the local lemma [@chandrasekarangoyalhaeupler2013].
+The local lemma of Chapter 5 shows that bad events of limited dependence can all fail together, even when the mean number of bad events is large. A conditional mean of that number is then of no use. The algorithm of Moser and Tardos in Chapter 5 finds a good point by random repairs [@mosertardos2010]. J. Beck gave the first deterministic polynomial algorithm, under a condition much stronger than that of the local lemma [@beck1991]. K. Chandrasekaran, N. Goyal and B. Haeupler made the algorithm of Moser and Tardos deterministic. They applied the method of conditional expectations to the record of its repairs, under a condition a little stronger than that of the local lemma [@chandrasekarangoyalhaeupler2013].
 
 ## Spencer's theorem
 
@@ -14,7 +14,7 @@ Spencer's theorem (@thm:dsc-spencer) gives a coloring of $n$ sets on $n$ points 
 
 ## Randomness as a resource
 
-For each problem in this chapter, a proof by a random choice gave a deterministic algorithm. No general rule is known that makes every randomized algorithm of polynomial time deterministic in polynomial time. This question belongs to the theory of computational complexity. D14 Computational Complexity treats it, and D15 Randomized Algorithms treats randomized algorithms in their own right. Small sample spaces with weaker properties than $k$-wise independence, with far fewer points, are a part of that theory. This chapter does not treat them.
+No general rule is known that makes every randomized algorithm of polynomial time deterministic in polynomial time. This question belongs to D14 Computational Complexity, and D15 Randomized Algorithms treats randomized algorithms in their own right. Sample spaces with weaker properties than $k$-wise independence and far fewer points are a part of that theory.
 
 Chapter 12 turns to thresholds: a property of a random structure that appears suddenly as a parameter grows.
 

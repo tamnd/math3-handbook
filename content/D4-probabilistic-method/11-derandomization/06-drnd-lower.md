@@ -2,7 +2,7 @@
 title: A lower bound for sample spaces
 ---
 
-The polynomial space of @thm:drnd-polynomial-space has $p^k$ points, about $n^k$ for $n$ variables. Can a $k$-wise independent space be much smaller? Linear algebra gives a limit. The argument is due to Alon, Babai and Itai [@alonbabaiitai1986].
+The polynomial space has $p^k$ points, about $n^k$ for $n$ variables. Can a $k$-wise independent space be much smaller? Linear algebra gives a limit, found by Alon, Babai and Itai [@alonbabaiitai1986].
 
 ## The bound
 
@@ -23,7 +23,7 @@ where $S \triangle T$ is the set of indices in exactly one of $S$ and $T$. The v
 Thus the functions $W_S$ form an orthonormal family. By @thm:orthogonal-independent they are linearly independent. There is one for each set of at most $\lfloor k/2 \rfloor$ indices, and the count of these sets is the right side of @eq:drnd-sample-lower.
 :::
 
-For fixed $k$ and large $n$, the bound is about $n^{\lfloor k/2 \rfloor} / \lfloor k/2 \rfloor !$. A search over a $k$-wise independent space therefore takes time that grows like a power of $n$ whose exponent grows with $k$. Small sample spaces are useful for small $k$ only. For $k = n$, full independence, the bound is at least $2^{n-1}$, since the binomial coefficients with $i \le n/2$ make up at least half of the sum $2^n$.
+For fixed $k$ the bound is about $n^{\lfloor k/2 \rfloor} / \lfloor k/2 \rfloor !$, so a search takes time that grows like a power of $n$ whose exponent grows with $k$. Small sample spaces are useful for small $k$ only. For $k = n$ the bound is at least $2^{n-1}$.
 
 ## How close are the constructions?
 
@@ -33,7 +33,7 @@ For $k = 2$ the bound is $n + 1$. The space of @prop:drnd-pairwise-bits has $n =
 Sizes of 4-wise independent sample spaces for $n$ variables, $5 \le n \le 100$, on a logarithmic scale. The lower bound $1 + n + \binom{n}{2}$ of @thm:drnd-sample-lower, against the size $p^4$ of the polynomial space with the least prime $p \ge n$. At $n = 100$ the bound is $5051$ and the space has $101^4 = 104060401$ points.
 :::
 
-@fig:drnd-lower shows the gap for $k = 4$. The bound grows like $n^2$ and the polynomial space like $n^4$. The theorem holds for all random variables, not only for bits. Also it needs no condition on the distributions of the $X_j$ other than that they are not constant.
+In @fig:drnd-lower, for $k = 4$, the bound grows like $n^2$ and the polynomial space like $n^4$. The theorem holds for all nonconstant random variables, not only for bits.
 
 ::: check chk:drnd-lower
 1. What does @thm:drnd-sample-lower give for $n = 7$ and $k = 3$? How many points does the space of @prop:drnd-pairwise-bits for $b = 3$ have?
