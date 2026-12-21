@@ -28,7 +28,7 @@ On the line, let $f(x) = x e^{-\pi x^2}$. By the rule for moments in Chapter 5, 
 
 The constant in the theorem depends on the convention. If $F(\xi) = \int f(x) e^{-i x \xi} \, dx$ on the line, then $F(\xi) = \hat f(\frac{\xi}{2\pi})$, and the substitution $\xi = 2\pi \eta$ gives
 $$ \int_{-\infty}^{\infty} |F(\xi)|^2 \, d\xi = 2\pi \int_{-\infty}^{\infty} |f(x)|^2 \, dx . $$ {#eq:plch-other-convention}
-Section 6.5 uses this form for integrals of powers of $\frac{\sin x}{x}$.
+@exr:plch-sinc-cube uses this form for an integral of a power of $\frac{\sin x}{x}$.
 
 ## The dense subspace
 
