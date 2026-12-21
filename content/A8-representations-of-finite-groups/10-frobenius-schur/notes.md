@@ -8,7 +8,7 @@ Frobenius and Schur introduced the indicator in 1906 [@frobeniusschur1906]. They
 
 ## Where it goes
 
-Chapter 9 constructs the irreducible representations of $S_n$ over $\mathbb{Q}$, and @cor:fsi-symmetric-involutions uses this. Chapter 11 works over fields of positive characteristic.
+Chapter 9 constructs the irreducible representations of $S_n$ over $\mathbb{Q}$ (@cor:ytab-rational), and @cor:fsi-symmetric-involutions uses this. Chapter 11 works over fields of positive characteristic.
 
 In Mathlib [@mathlib2026], `QuaternionGroup n` is the generalized quaternion group of order $4n$, with `QuaternionGroup.orderOf_xa` and `QuaternionGroup.xa_sq` for its elements of order $4$, as in @exr:fsi-lean-quaternion. The theorem `Representation.char_dual` says that the dual has the character $g \mapsto \chi(g^{-1})$, the first step of @prop:fsi-self-dual. The Frobenius-Schur indicator and the Schur index are not yet in Mathlib.
 

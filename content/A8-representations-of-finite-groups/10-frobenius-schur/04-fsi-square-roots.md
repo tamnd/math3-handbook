@@ -50,14 +50,14 @@ For the eleven groups of the book the test finds agreement at every class. For e
 
 ## Involutions in the symmetric group
 
-Section 8.6 found that $\sum_\lambda f^\lambda$ is $1, 2, 4, 10, 26$ for $n = 1, \dots, 5$, with $f^\lambda$ the number of paths to $\lambda$ in Young's lattice (@sec:symr-lattice). This section uses two facts from Chapter 9. By Chapter 9, every irreducible character of $S_n$ is the character of a representation over $\mathbb{Q}$. Chapter 9 also proves that $\chi^\lambda(1) = f^\lambda$.
+Section 8.6 found that $\sum_\lambda f^\lambda$ is $1, 2, 4, 10, 26$ for $n = 1, \dots, 5$, with $f^\lambda$ the number of paths to $\lambda$ in Young's lattice (@sec:symr-lattice). This section uses two facts from Chapter 9. By @cor:ytab-rational, every irreducible character of $S_n$ is the character of a representation over $\mathbb{Q}$. By @cor:ytab-dimension, $\chi^\lambda(1) = f^\lambda$.
 
 ::: corollary cor:fsi-symmetric-involutions (Involutions and Young's lattice)
 The number of permutations $\sigma \in S_n$ with $\sigma^2 = 1$ is $\sum_\lambda f^\lambda$, with the sum over the partitions $\lambda$ of $n$.
 :::
 
 ::: proof
-A representation over $\mathbb{Q}$ is a representation by real matrices. So each $\chi^\lambda$ has real type, and $\nu(\chi^\lambda) = 1$ by @thm:fsi-indicator. By @thm:fsi-square-roots and @thm:symr-irreducibles, $r(1) = \sum_\lambda \chi^\lambda(1) = \sum_\lambda f^\lambda$.
+A representation over $\mathbb{Q}$ is a representation by real matrices. So each $\chi^\lambda$ has real type, and $\nu(\chi^\lambda) = 1$ by @thm:fsi-indicator. By @thm:fsi-square-roots, @thm:symr-irreducibles and @cor:ytab-dimension, $r(1) = \sum_\lambda \chi^\lambda(1) = \sum_\lambda f^\lambda$.
 :::
 
 @exr:fsi-young-real proves the real type without Chapter 9. A permutation with $\sigma^2 = 1$ either fixes $n$ or swaps $n$ with one of the other $n - 1$ points. So the counts $a_n$ satisfy $a_n = a_{n-1} + (n - 1)a_{n-2}$, and they are $1, 2, 4, 10, 26, 76, 232, 764$ for $n = 1, \dots, 8$. @fig:fsi-involutions compares the two sides up to $n = 10$, and the tests check them for $n \le 8$.
