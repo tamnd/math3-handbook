@@ -1,0 +1,13 @@
+key: koren2009
+type: article
+authors: [Yehuda Koren, Robert Bell, Chris Volinsky]
+title: Matrix factorization techniques for recommender systems
+journal: Computer
+volume: 42
+number: 8
+year: 2009
+pages: 30-37
+doi: 10.1109/MC.2009.263
+url: https://doi.org/10.1109/MC.2009.263
+open: false
+note: Describes the factor models of ratings, fitted by alternating least squares and stochastic gradient descent, of the kind used by the winning teams of the Netflix prize.

@@ -226,6 +226,8 @@ symbols:
         scope: C4
       - scope: G5/04-covering-spaces
         meaning: the pure braid group on n strands, as P_n
+      - scope: C5/12-matrix-completion
+        meaning: the sampling operator P_Omega, which keeps the entries in Omega and sets the others to zero
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -1161,6 +1163,8 @@ symbols:
         meaning: the density of a mixture, or the normal density
       - scope: D4/03-second-moment
         meaning: the mean number of cliques of size k in G(n, 1/2), as f(k)
+      - scope: C5/12-matrix-completion
+        meaning: the penalized objective of soft-impute
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -1727,6 +1731,8 @@ symbols:
         scope: F5/05-lambda-calculus
       - scope: F5/12-kolmogorov-complexity
         meaning: Chaitin's Omega, the halting probability of the universal prefix-free machine V
+      - scope: C5/12-matrix-completion
+        meaning: the set of observed positions of a matrix
   - latex: '\mathcal{F}'
     meaning: a σ-algebra on the sample space, the family of events
     concept: sigma-algebra
@@ -3159,6 +3165,8 @@ symbols:
         meaning: the measure of a set under a measure
       - meaning: the mean function of a process
         scope: P3/13-brownian-motion
+      - scope: C5/12-matrix-completion
+        meaning: the coherence of a subspace
   - latex: '\omega(.)'
     meaning: the number of the distinct prime factors of n
     volume: T1
@@ -4154,6 +4162,8 @@ symbols:
         meaning: the free group F(S) on a set S
       - scope: C5/08-mixture-models
         meaning: the evidence lower bound F(q, theta) of a law q of the latent variables and parameters theta
+      - scope: C5/12-matrix-completion
+        meaning: the objective of alternating least squares in the factors
       - scope: C5/04-ridge-lasso
         meaning: the objective of the lasso, F(b) = ||y - X b||^2/(2n) + lambda ||b||_1
   - latex: 'F_{.}'
@@ -7535,6 +7545,11 @@ symbols:
   - latex: 'z(.)'
     meaning: the random Fourier features of a point x, a vector in R^D whose inner products approximate the Gaussian kernel
     concept: random-fourier-features
+    volume: C5
+  # C5 Data Analysis, Chapter 12
+  - latex: '\mathcal{D}_{.}(.)'
+    meaning: the singular value thresholding of a matrix A at lambda, which soft thresholds its singular values
+    concept: singular-value-thresholding
     volume: C5
   # C5 Data Analysis, Chapter 4
   - latex: '\operatorname{df}(.)'
