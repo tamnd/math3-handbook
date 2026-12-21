@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F7-type-theory/03-curry-howard/notes.md
-source_hash: "cb36ac03"
+source_hash: "7491f7fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,8 +14,8 @@ Năm 1934 Curry thấy rằng các kiểu của các tổ hợp tử là các ti
 
 ## Đi tiếp từ đây
 
-Chương 4 chứng minh định lý khử phép cắt cho một phép tính dãy của logic trực giác. Nó cho tính chất công thức con theo một cách khác, và một phương pháp quyết định tìm kiếm chứng minh từ kết luận đi lên. Chương 5 thêm các lượng từ trên các kiểu. Qua sự tương ứng Hệ F của nó là logic mệnh đề bậc hai, trong đó $\wedge$, $\vee$ và $\bot$ có thể định nghĩa từ $\to$ và $\forall$, và Chương 6 chứng minh tính chuẩn hóa của nó. Chương 7 thêm các kiểu phụ thuộc $\Pi$ và $\Sigma$, các kiểu này mở rộng sự tương ứng tới các lượng từ của logic bậc nhất, như @exr:cuho-howard1980 bắt đầu làm. Chương 8 thêm các kiểu quy nạp, mà các hàm khử của chúng là các chứng minh bằng quy nạp. Chương 12 quay lại Lean, mà nhân của nó kiểm tra các hạng thức chứng minh thuộc loại này với các tiên đề cổ điển của @sec:cuho-classical là các hằng. F6, trong chương về các phạm trù đóng Descartes, cho các phạm trù trong đó các hạng thức chứng minh của mảnh kéo theo và hội là các cấu xạ.
+Chương 4 chứng minh định lý khử phép cắt cho một phép tính dãy của logic trực giác. Nó cho tính chất công thức con theo một cách khác, và một phương pháp quyết định tìm kiếm chứng minh từ kết luận đi lên. Chương 5 thêm các lượng từ trên các kiểu. Qua sự tương ứng Hệ F của nó là logic mệnh đề bậc hai, trong đó $\wedge$, $\vee$ và $\bot$ có thể định nghĩa từ $\to$ và $\forall$, và Chương 6 chứng minh tính chuẩn hóa của nó. Chương 7 thêm các kiểu phụ thuộc $\Pi$ và $\Sigma$, các kiểu này mở rộng sự tương ứng tới các lượng từ của logic bậc nhất, như @exr:cuho-howard1980 bắt đầu làm. Chương 8 thêm các kiểu quy nạp, mà các hàm khử của chúng là các chứng minh bằng quy nạp. Chương 12 quay lại Lean, mà nhân của nó kiểm tra các hạng thức chứng minh thuộc loại này với các tiên đề cổ điển của @sec:cuho-classical là các hằng.
 
 ## Sách khác
 
-[@sorensen2006] bao quát chương này và nhiều hơn: logic trực giác, suy diễn tự nhiên và tính chuẩn hóa của nó, các mô hình Kripke, độ phức tạp của bài toán cư trú, logic cổ điển với các toán tử điều khiển, và sự tương ứng cho Hệ F và các kiểu phụ thuộc. [@girard1989, Chapter 3] cho sự tương ứng trong vài trang, Chương 4 chứng minh tính chuẩn hóa theo bậc, và Chương 10 xử lý các tổng và các phép chuyển giao hoán. [@vandalen2013] là một giáo trình logic có một chương về logic trực giác và ngữ nghĩa Kripke của nó, cùng tính đầy đủ của chúng, và một chương về tính chuẩn hóa của suy diễn tự nhiên. [@lambek1986] phát triển mặt phạm trù, mà mục cuối của chương này cho một cái nhìn thoáng qua.
+[@sorensen2006] bao quát chương này và nhiều hơn, kể cả sự tương ứng cho Hệ F và các kiểu phụ thuộc. [@girard1989, Chapter 3] cho sự tương ứng trong vài trang, Chương 4 chứng minh tính chuẩn hóa theo bậc, và Chương 10 xử lý các tổng và các phép chuyển giao hoán. [@vandalen2013] là một giáo trình logic có các chương về logic trực giác, ngữ nghĩa Kripke của nó và tính đầy đủ của chúng, và tính chuẩn hóa của suy diễn tự nhiên. [@lambek1986] phát triển mặt phạm trù, mà mục cuối của chương này cho một cái nhìn thoáng qua.
