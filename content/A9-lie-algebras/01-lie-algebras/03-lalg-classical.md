@@ -75,7 +75,7 @@ The name comes from quantum mechanics: in the Weyl algebra of A6, $\partial$, $X
 Over $\mathbb{R}$, the matrices $L_1$, $L_2$, $L_3$ of @eq:lalg-l-matrices form a basis of $\mathfrak{so}_3$. For $\mathbf{v} = (v_1, v_2, v_3)$ put
 $$ \hat{\mathbf{v}} = v_1 L_1 + v_2 L_2 + v_3 L_3 = \begin{bmatrix} 0 & -v_3 & v_2 \\ v_3 & 0 & -v_1 \\ -v_2 & v_1 & 0 \end{bmatrix} . $$ {#eq:lalg-hat}
 
-::: proposition prop:lalg-so3-cross (so_3 is the cross product)
+::: proposition prop:lalg-so3-cross ($\mathfrak{so}_3$ is the cross product)
 The map $\mathbf{v} \mapsto \hat{\mathbf{v}}$ is a linear bijection $\mathbb{R}^3 \to \mathfrak{so}_3$. For all $\mathbf{v}, \mathbf{w} \in \mathbb{R}^3$,
 $$ \hat{\mathbf{v}} \mathbf{w} = \mathbf{v} \times \mathbf{w} \qquad \text{and} \qquad \widehat{\mathbf{v} \times \mathbf{w}} = [\hat{\mathbf{v}}, \hat{\mathbf{w}}] . $$
 So $\mathbb{R}^3$ with the cross product is isomorphic to the real Lie algebra $\mathfrak{so}_3$.
@@ -87,7 +87,7 @@ The map is linear, and it is a bijection since $L_1$, $L_2$, $L_3$ form a basis.
 Both sides of the last rule are bilinear and alternating, so it is enough to check it on the pairs $(\mathbf{e}_1, \mathbf{e}_2)$, $(\mathbf{e}_2, \mathbf{e}_3)$, $(\mathbf{e}_3, \mathbf{e}_1)$. Since $\hat{\mathbf{e}}_i = L_i$, Section 1.1 and @eq:lalg-cross-basis give $\widehat{\mathbf{e}_1 \times \mathbf{e}_2} = L_3 = [L_1, L_2]$, and the other two in the same way.
 :::
 
-Exercise @exr:lalg-so3-cross gives a second proof. This explains the opening figure: the bracket of two small rotations is the small rotation about the cross product of their axes.
+@exr:lalg-so3-cross gives a second proof. This explains the opening figure: the bracket of two small rotations is the small rotation about the cross product of their axes.
 
 ::: check chk:lalg-classical
 1. Write down a basis of $\mathfrak{so}_4$ and check its dimension against @prop:lalg-classical-dimensions.

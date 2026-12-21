@@ -49,7 +49,7 @@ For $a \ne b$ put $M_{ab} = E_{ba} - E_{ab} = -M_{ba}$. For distinct $a$, $b$, $
 $$ [M_{ab}, M_{bc}] = M_{ca} \quad (a, b, c \text{ distinct}), \qquad [M_{ab}, M_{cd}] = 0 \quad (\{a, b\} \cap \{c, d\} = \emptyset) . $$ {#eq:lalg-so-rule}
 The $M_{ab}$ with $a < b$ form a basis of $\mathfrak{so}_n$ outside characteristic $2$.
 
-::: proposition prop:lalg-so4 (so_3 and so_4 over the complex numbers)
+::: proposition prop:lalg-so4 ($\mathfrak{so}_3$ and $\mathfrak{so}_4$ over the complex numbers)
 Over $\mathbb{C}$, $\mathfrak{so}_3 \cong \mathfrak{sl}_2$ and $\mathfrak{so}_4 \cong \mathfrak{sl}_2 \times \mathfrak{sl}_2$.
 :::
 
@@ -67,13 +67,13 @@ $$ [X_i, X_j] = \tfrac14 (P_k + Q_k + Q_k + P_k) = X_k, \qquad [Y_i, Y_j] = \tfr
 For all $i$ and $j$, $[X_i, Y_j] = \tfrac14 ([P_i, P_j] - [P_i, Q_j] + [Q_i, P_j] - [Q_i, Q_j]) = 0$, since the first and last terms cancel and so do the middle two. So the spans of the $X_i$ and of the $Y_i$ are ideals with the table of the $L_i$, and $\mathfrak{so}_4$ is their direct sum. Hence $\mathfrak{so}_4 \cong \mathfrak{so}_3 \times \mathfrak{so}_3 \cong \mathfrak{sl}_2 \times \mathfrak{sl}_2$.
 :::
 
-The second half of the proof holds over $\mathbb{R}$, so $\mathfrak{so}_4 \cong \mathfrak{so}_3 \times \mathfrak{so}_3$ there too (@fig:lalg-so4). Exercise @exr:lalg-so4 gives a second proof by letting $\mathfrak{sl}_2 \times \mathfrak{sl}_2$ act on the $2 \times 2$ matrices.
+The second half of the proof holds over $\mathbb{R}$, so $\mathfrak{so}_4 \cong \mathfrak{so}_3 \times \mathfrak{so}_3$ there too (@fig:lalg-so4). @exr:lalg-so4 gives a second proof by letting $\mathfrak{sl}_2 \times \mathfrak{sl}_2$ act on the $2 \times 2$ matrices.
 
 ::: figure fig:lalg-so4 {fig=a9-lalg-so4 width=0.95}
 The six basis matrices of $\mathfrak{so}_4$: $P_1$, $P_2$, $P_3$ on top and $Q_1$, $Q_2$, $Q_3$ below. The triples $X_i = \frac12(P_i + Q_i)$ and $Y_i = \frac12(P_i - Q_i)$ each have the table of $\mathfrak{so}_3$, and they commute with each other.
 :::
 
-The complexification of @def:tp-complexification turns a real Lie algebra $L$ into $L_{\mathbb{C}} = \mathbb{C} \otimes_{\mathbb{R}} L$, with the same structure constants. So the real algebras $\mathfrak{so}_3$ and $\mathfrak{sl}_2(\mathbb{R})$ have isomorphic complexifications by @prop:lalg-so4. They are not isomorphic. In $\mathfrak{sl}_2(\mathbb{R})$ the map $y \mapsto [h, y]$ has the real eigenvalues $2$, $0$ and $-2$, while in $\mathfrak{so}_3$ no such map has a real eigenvalue other than $0$. Exercise @exr:lalg-so3-sl2r proves this, and Chapter 4 explains it with the Killing form.
+The complexification of @def:tp-complexification turns a real Lie algebra $L$ into $L_{\mathbb{C}} = \mathbb{C} \otimes_{\mathbb{R}} L$, with the same structure constants. So the real algebras $\mathfrak{so}_3$ and $\mathfrak{sl}_2(\mathbb{R})$ have isomorphic complexifications by @prop:lalg-so4. They are not isomorphic. In $\mathfrak{sl}_2(\mathbb{R})$ the map $y \mapsto [h, y]$ has the real eigenvalues $2$, $0$ and $-2$, while in $\mathfrak{so}_3$ no such map has a real eigenvalue other than $0$. @exr:lalg-so3-sl2r proves this, and Chapter 4 explains it with the Killing form.
 
 ::: check chk:lalg-homomorphisms
 1. Is the determinant $\mathfrak{gl}_2 \to k$ a homomorphism of Lie algebras?

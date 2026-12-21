@@ -22,7 +22,7 @@ By @thm:inv-triangularization over $\mathbb{C}$, $X = PTP^{-1}$ with $T$ upper t
 
 So $\det e^{tX} = e^{t \operatorname{tr} X}$, and the curves $e^{tX}$ with $X \in \mathfrak{sl}_n$ stay in $SL_n(\mathbb{R})$.
 
-::: example ex:lalg-exp-sl2 (Curves in SL_2)
+::: example ex:lalg-exp-sl2 (Curves in $SL_2$)
 For the basis of @eq:lalg-efh, $e^2 = 0$ gives $e^{te} = I + te$, the shear with rows $(1, t)$ and $(0, 1)$. The diagonal matrix $h$ gives $e^{th} = \operatorname{diag}(e^{t}, e^{-t})$. Both have determinant $1$. For a matrix with trace other than $0$, take $X$ with rows $(1, 1)$ and $(0, 2)$. Its eigenvalues are $1$ and $2$, and $e^{X}$ has rows $(e, e^2 - e)$ and $(0, e^2)$. Its determinant is $e^3 = e^{\operatorname{tr} X}$.
 :::
 

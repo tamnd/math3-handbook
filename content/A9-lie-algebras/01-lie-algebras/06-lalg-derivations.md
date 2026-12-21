@@ -87,7 +87,7 @@ The program gives the following dimensions. It computes the center as the common
 | $\mathfrak{gl}_2$ | $4$ | $1$ | $3$ | $4$ |
 | $\mathfrak{sl}_3$ | $8$ | $0$ | $8$ | $8$ |
 
-In the algebra with $[x, y] = y$, in $\mathfrak{sl}_2$ and in $\mathfrak{sl}_3$, every derivation is inner, and Exercise @exr:lalg-der-two proves this for the first one. The Heisenberg algebra has four extra dimensions, which Exercise @exr:lalg-heisenberg-der finds. In $\mathfrak{gl}_2$ the extra dimension is $x \mapsto (\operatorname{tr} x) I$. Chapter 4 explains the rows of $\mathfrak{sl}_2$ and $\mathfrak{sl}_3$: every derivation of a semisimple Lie algebra over $\mathbb{C}$ is inner.
+In the algebra with $[x, y] = y$, in $\mathfrak{sl}_2$ and in $\mathfrak{sl}_3$, every derivation is inner, and @exr:lalg-der-two proves this for the first one. The Heisenberg algebra has four extra dimensions, which @exr:lalg-heisenberg-der finds. In $\mathfrak{gl}_2$ the extra dimension is $x \mapsto (\operatorname{tr} x) I$. Chapter 4 explains the rows of $\mathfrak{sl}_2$ and $\mathfrak{sl}_3$: every derivation of a semisimple Lie algebra over $\mathbb{C}$ is inner.
 
 ::: check chk:lalg-derivations
 1. Show that a derivation $D$ maps the center $Z(L)$ into itself.

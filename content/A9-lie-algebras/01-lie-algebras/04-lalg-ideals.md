@@ -40,7 +40,7 @@ Both are ideals, since $[x, z] = 0 \in Z(L)$ and every bracket lies in $[L, L]$.
 
 In the algebra with $[x, y] = y$, the derived algebra is $ky$. In $\mathfrak{sl}_2$ the brackets $2e$, $-2f$ and $h$ show that the derived algebra is $\mathfrak{sl}_2$ outside characteristic $2$.
 
-::: proposition prop:lalg-derived-gl (The derived algebra and the center of gl_n)
+::: proposition prop:lalg-derived-gl (The derived algebra and the center of $\mathfrak{gl}_n$)
 For $n \ge 1$ and every field $k$, $[\mathfrak{gl}_n, \mathfrak{gl}_n] = \mathfrak{sl}_n$, and $Z(\mathfrak{gl}_n)$ is the line $kI$ of scalar matrices.
 :::
 
@@ -60,7 +60,7 @@ A Lie algebra $L$ is a **simple Lie algebra** if it is not abelian and its only 
 
 A simple algebra has $Z(L) = 0$ and $[L, L] = L$, since both are ideals and the other choice would make $L$ abelian. The condition "not abelian" leaves out the algebra of dimension $1$.
 
-::: theorem thm:lalg-sl2-simple (sl_2 is simple)
+::: theorem thm:lalg-sl2-simple ($\mathfrak{sl}_2$ is simple)
 If the characteristic of $k$ is not $2$, then $\mathfrak{sl}_2$ is a simple Lie algebra. In characteristic $2$, the line $kh$ is an ideal of $\mathfrak{sl}_2$.
 :::
 
@@ -74,11 +74,11 @@ If $c \ne 0$, then $e \in I$, so $h = [e, f] \in I$ and $-2f = [h, f] \in I$. If
 In characteristic $2$, the table @eq:lalg-sl2-table reads $[h, e] = 0$ and $[h, f] = 0$. So $h$ lies in the center, and the line $kh$ is an ideal.
 :::
 
-In characteristic $2$, $h = \operatorname{diag}(1, -1)$ is the identity matrix. Exercise @exr:lalg-sl2-simple gives a second proof by the eigenvectors of the map $y \mapsto [h, y]$, and shows that $\mathfrak{sl}_2$ in characteristic $2$ is a copy of the Heisenberg algebra.
+In characteristic $2$, $h = \operatorname{diag}(1, -1)$ is the identity matrix. @exr:lalg-sl2-simple gives a second proof by the eigenvectors of the map $y \mapsto [h, y]$, and shows that $\mathfrak{sl}_2$ in characteristic $2$ is a copy of the Heisenberg algebra.
 
 ## The ideals of two small algebras
 
-::: example ex:lalg-ideals-b2-gl2 (The ideals of b_2 and gl_2)
+::: example ex:lalg-ideals-b2-gl2 (The ideals of $\mathfrak{b}_2$ and $\mathfrak{gl}_2$)
 In $\mathfrak{b}_2$ take the basis $a = E_{11}$, $n = E_{12}$, $d = E_{22}$, and put $z = a + d = I$. The brackets are $[a, n] = n$, $[d, n] = -n$ and $[a, d] = 0$. Let $I$ be an ideal, and $u = \alpha a + \beta n + \gamma d \in I$. Then $[a, u] = \beta n$ and $[n, u] = (\gamma - \alpha) n$ lie in $I$. So $n \in I$ unless $u \in kz$. Hence either $I \subseteq kz$, or $n \in I$, and then every subspace that contains $n$ is an ideal, since every bracket lies in $kn$. So the ideals of $\mathfrak{b}_2$ are $0$, $kz$, $kn$, every plane that contains $n$, and $\mathfrak{b}_2$.
 
 Now let the characteristic of $k$ be other than $2$, and let $I$ be an ideal of $\mathfrak{gl}_2$. The intersection $I \cap \mathfrak{sl}_2$ is an ideal of $\mathfrak{sl}_2$, so by @thm:lalg-sl2-simple it is $\mathfrak{sl}_2$ or $0$. In the first case $I$ is $\mathfrak{sl}_2$ or $\mathfrak{gl}_2$. In the second, $[\mathfrak{gl}_2, I] \subseteq I \cap \mathfrak{sl}_2 = 0$, so $I \subseteq Z(\mathfrak{gl}_2) = kI$ by @prop:lalg-derived-gl. The ideals of $\mathfrak{gl}_2$ are $0$, $kI$, $\mathfrak{sl}_2$ and $\mathfrak{gl}_2$ (@fig:lalg-ideal-lattice).

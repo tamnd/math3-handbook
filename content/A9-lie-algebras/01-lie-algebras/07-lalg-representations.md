@@ -24,7 +24,7 @@ So $\operatorname{ad}[x, y] = [\operatorname{ad} x, \operatorname{ad} y]$, and t
 
 So the Jacobi identity has two readings: each $\operatorname{ad} x$ is a derivation, and $\operatorname{ad}$ keeps brackets.
 
-::: example ex:lalg-adjoint-sl2 (The adjoint representation of sl_2)
+::: example ex:lalg-adjoint-sl2 (The adjoint representation of $\mathfrak{sl}_2$)
 In the basis $e, h, f$, by @eq:lalg-sl2-table, $\operatorname{ad} e$ sends $e, h, f$ to $0, -2e, h$, and $\operatorname{ad} f$ sends them to $-h, 2f, 0$. So
 $$ \operatorname{ad} e = \begin{bmatrix} 0 & -2 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{bmatrix}, \qquad \operatorname{ad} h = \begin{bmatrix} 2 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & -2 \end{bmatrix}, \qquad \operatorname{ad} f = \begin{bmatrix} 0 & 0 & 0 \\ -1 & 0 & 0 \\ 0 & 2 & 0 \end{bmatrix} . $$ {#eq:lalg-ad-sl2}
 Then $\operatorname{ad} e \operatorname{ad} f - \operatorname{ad} f \operatorname{ad} e = \operatorname{diag}(2, 2, 0) - \operatorname{diag}(0, 2, 2) = \operatorname{ad} h$, as @prop:lalg-adjoint promises for $[e, f] = h$ (@fig:lalg-adjoint).
