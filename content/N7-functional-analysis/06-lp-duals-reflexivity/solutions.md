@@ -6,7 +6,7 @@ title: Solutions
 
 ::: answer chk:refl-examples
 1. Let $f = \mathbf{1}_{[0, 1/2]}$. Then $\lVert f \rVert_p = 2^{-1/p}$ and $|f|^{p - 1} \operatorname{sgn} f = f$. So $u_f = 2^{(p - 1)/p} f = 2^{1/q} \mathbf{1}_{[0, 1/2]}$.
-2. Here $q = \frac43$, and $\lVert \varphi_g \rVert = \lVert g \rVert_{4/3} = \big( \int_0^1 t^{8/3} \, dt \big)^{3/4} = (\frac{3}{11})^{3/4}$. It is attained at the norming function of $g$ in $L^4$. Since $q - 1 = \frac13$, it is $u_g = t^{2/3} / (\frac{3}{11})^{1/4}$.
+2. Here $q = \frac43$, and $\lVert \varphi_g \rVert = \lVert g \rVert_{4/3} = \big( \int_0^1 t^{8/3} \, dt \big)^{3/4} = (\frac{3}{11})^{3/4}$. It is attained at $u_g \in L^4$, the norming function of $g$ as a vector of $L^{4/3}$. Since $q - 1 = \frac13$, it is $u_g = t^{2/3} / (\frac{3}{11})^{1/4}$.
 3. A function with $\int |f|^p \, d\mu < \infty$ has $f(a) = 0$, so $L^p(\mu) = \{ 0 \}$. Its dual is $\{ 0 \}$, and $L^q(\mu) = \{ 0 \}$ too. So $g \mapsto \varphi_g$ is an isometry, and there is no contradiction.
 :::
 

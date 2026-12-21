@@ -70,7 +70,7 @@ Let $S$ be the unit sphere of the space.
 1. Deduce part 2 of @thm:wtop-mazur from part 1. Show first that $\overline{\operatorname{conv}} \{ x_n, x_{n+1}, \ldots \}$ is weakly closed and contains $x_m$ for $m \ge n$.
 2. Let $u_n \in C[0, 1]$ have a common bound, and let $u_n(t) \to 0$ for each $t$. Show that $u_n \rightharpoonup 0$, with @thm:rmk-dual and the dominated convergence theorem for $|\nu|$.
 3. Let $u_n$ be the function with the graph of a tent of height $1$ on $[\frac{1}{n+1}, \frac1n]$, and $0$ elsewhere. Find convex combinations of the $u_n$ that tend to $0$ in norm, as part 2 of @thm:wtop-mazur promises.
-4. Let $\varphi \colon X \to (-\infty, \infty]$ be convex, and let each set $\{ \varphi \le c \}$ with $c \in \mathbb{R}$ be closed in norm. Show that $x_n \rightharpoonup x$ gives $\varphi(x) \le \liminf_n \varphi(x_n)$. Apply this to $\varphi(x) = \sum_k k x_k^2$ on $\ell^2$: show that $\varphi$ is the supremum of its partial sums, so that each set $\{ \varphi \le c \}$ is closed, and that $\varphi$ is not continuous at $0$, with $x = e_n / \sqrt{n}$. Deduce that $x_n \rightharpoonup x$ and $\varphi(x_n) \le C$ give $\varphi(x) \le C$.
+4. Let $\varphi \colon X \to (-\infty, \infty]$ be convex, and let each set $\{ \varphi \le c \}$ with $c \in \mathbb{R}$ be closed in norm. Show that $x_n \rightharpoonup x$ gives $\varphi(x) \le \liminf_n \varphi(x_n)$. Apply this to $\varphi(x) = \sum_k k x_k^2$ on $\ell^2$: show that $\varphi$ is the supremum of its partial sums, so that each set $\{ \varphi \le c \}$ is closed, and that $\varphi$ is not continuous at $0$, with $x_n = e_n / \sqrt{n}$. Deduce that $x_n \rightharpoonup x$ and $\varphi(x_n) \le C$ give $\varphi(x) \le C$.
 :::
 
 ::: exercise exr:wtop-polar-compact {level=3}
@@ -105,7 +105,7 @@ Let $X$ be a normed space of infinite dimension. Prove that the weak topology of
 ::: exercise exr:wtop-alaoglu-1940 {level=4 source=alaoglu1940}
 Alaoglu proved @thm:wtop-alaoglu in 1940. Prove it again with ultrafilters, without Tychonoff's theorem.
 
-1. Let $\mathcal{U}$ be an ultrafilter on $\overline{B}_{X^*}$, and let $x \in X$. Show that the image of $\mathcal{U}$ under $f \mapsto f(x)$ converges to exactly one point $f(x)$ of $[-\lVert x \rVert, \lVert x \rVert]$, with @prop:fil-image-ultrafilter and @thm:fil-compact-ultrafilters.
+1. Let $\mathcal{U}$ be an ultrafilter on $\overline{B}_{X^*}$, and let $x \in X$. Show that the image of $\mathcal{U}$ under $h \mapsto h(x)$ converges to exactly one point of $[-\lVert x \rVert, \lVert x \rVert]$, with @prop:fil-image-ultrafilter and @thm:fil-compact-ultrafilters. Call this point $f(x)$.
 2. Show that $f$ is linear with $\lVert f \rVert \le 1$. For $\varepsilon > 0$, find a $g \in \overline{B}_{X^*}$ with $|g(z) - f(z)| < \varepsilon$ for $z = x$, $y$ and $x + y$.
 3. Show that $\mathcal{U}$ converges to $f$ in the weak-star topology, and deduce @thm:wtop-alaoglu.
 :::
