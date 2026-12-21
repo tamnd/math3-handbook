@@ -2,7 +2,7 @@
 title: Sequents
 ---
 
-In natural deduction an elimination takes a formula apart from above: the rule ${\wedge}\mathrm{E}$ derives $A$ from a derivation of $A \wedge B$ that may be large. Gentzen wanted a calculus in which every rule builds a formula. He kept the introductions and turned the eliminations into rules that introduce a connective in an assumption, so a line of a derivation has to list its assumptions; such a line is a sequent.
+In natural deduction an elimination takes a formula apart from above: the rule ${\wedge}\mathrm{E}$ derives $A$ from a derivation of $A \wedge B$ that may be large. Gentzen wanted a calculus in which every rule builds a formula. He kept the introductions and turned the eliminations into rules that introduce a connective in an assumption. So a line of a derivation has to list its assumptions, and such a line is a sequent.
 
 ## Sequents and the rules of LJ
 
@@ -25,7 +25,7 @@ The sequents above the line are the *premises* and the one below is the *conclus
 
 The right rules are the introductions of natural deduction, with the assumptions written on the left. The left rules do the work of the eliminations: $\mathrm{L}{\wedge}$ says that whatever follows from $A$ and $B$ follows from $A \wedge B$, and $\mathrm{L}{\to}$ says that if $\Gamma$ gives $A$, then $A \to B$ may be replaced by $B$. The left premise of $\mathrm{L}{\to}$ keeps $A \to B$, and no other premise keeps its principal formula; @sec:cutel-g4ip shows why this matters for a search.
 
-Gentzen's own LJ also had rules that add a formula to the left side, remove a second copy of it, or change the order of the formulas [@gentzen1935]; @sec:cutel-structural shows that the calculus above does not need them. The calculus in this form goes back to Kleene's calculus G3 [@kleene1952], and in [@troelstra2000] it is called G3ip. We keep the name LJ for it.
+Gentzen's own LJ also had rules that add a formula to the left side, remove a second copy of it, or change the order of the formulas [@gentzen1935]. The order is gone here because $\Gamma$ is a multiset, and @sec:cutel-structural shows that the other two can be done without a rule. The calculus in this form goes back to Kleene's calculus G3 [@kleene1952], and in [@troelstra2000] it is called G3ip. We keep the name LJ for it.
 
 Here is a derivation of $p \wedge q \Rightarrow q \wedge p$:
 $$ \dfrac{\dfrac{\dfrac{}{p, q \Rightarrow q}\ \mathrm{Ax} \qquad \dfrac{}{p, q \Rightarrow p}\ \mathrm{Ax}}{p, q \Rightarrow q \wedge p}\ \mathrm{R}{\wedge}}{p \wedge q \Rightarrow q \wedge p}\ \mathrm{L}{\wedge} $$
@@ -37,7 +37,7 @@ The *height* of a derivation is the number of rules on its longest branch, and i
 
 The derivation above has height $3$ and size $4$. The proofs of this chapter go by induction on the height. Since a premise of a rule has a derivation of smaller height than its conclusion, this is the induction on derivations of F2 (@lem:pnd-induction-derivations) in another form.
 
-The axiom needs an atom; for a compound $A$, the derivation of $\Gamma, A \Rightarrow A$ takes $A$ apart on both sides.
+The axiom needs an atom, but $\Gamma, A \Rightarrow A$ with a compound $A$ is still derivable: the derivation takes $A$ apart on both sides.
 
 ::: lemma lem:cutel-identity (Identity)
 For every multiset $\Gamma$ and formula $A$, the sequent $\Gamma, A \Rightarrow A$ is derivable in LJ.
