@@ -123,6 +123,8 @@ func TestReflectedWalk(t *testing.T) {
 	for y := 1; y <= 5; y++ {
 		near(t, "mu(y)", mu[y], math.Pow(2.0/3, float64(y)), 0.03)
 	}
+	near(t, "mu(1)", mu[1], 0.6706, 0.00005)
+	near(t, "mu(2)", mu[2], 0.4441, 0.00005)
 
 	x := Simulate(newRNG(3), ReflectedWalk(p), 0, 1_000_000)
 	m := TimeAverage(x, func(k int) float64 { return float64(k) })
@@ -157,6 +159,8 @@ func TestReturnTail(t *testing.T) {
 	near(t, "u_1", u[1], 0.5, 1e-15)
 	near(t, "u_5", u[5], 63.0/256, 1e-15)
 	near(t, "sqrt(pi n) u_n at n = 1000", math.Sqrt(math.Pi*1000)*u[1000], 1, 0.0005)
+	near(t, "one in 56 is away after 2000 steps", 1/u[1000], 56, 0.5)
+	near(t, "upper bound 1/sqrt(201) for n = 100", 1/math.Sqrt(201), 0.0705, 0.00005)
 	r := ReturnTimes(newRNG(6), 100_000, 2000)
 	for _, n := range []int{1, 5, 50, 500} {
 		c := 0
@@ -176,4 +180,25 @@ func TestEhrenfest(t *testing.T) {
 	near(t, "m_10", m, 1023.0, 0.05)
 	_, m5 := ExcursionMeasure(newRNG(8), Ehrenfest(10), 5, 100_000)
 	near(t, "m_5 = 256/63", m5, 1024.0/252, 0.05)
+}
+
+// TestBirthDeath checks the example with p_k = 1/(k + 2) and q_k = 1/2, and Kac's formula for the reflected walk.
+func TestBirthDeath(t *testing.T) {
+	pi0 := 2 / (math.E*math.E - 1)
+	near(t, "pi(0) = 2/(e^2 - 1)", pi0, 0.31304, 0.000005)
+	pi, bound := StationaryTruncated(func(k int) float64 { return 1 / float64(k+2) },
+		func(int) float64 { return 0.5 }, 10, 1.0/6)
+	t.Logf("pi_K(0) %.6f, bound %.4g", pi[0], bound)
+	near(t, "pi_K(0)", pi[0], 0.31304, 0.000005)
+	if bound >= 2e-6 || bound < 1e-6 {
+		t.Errorf("bound %g", bound)
+	}
+	if math.Abs(pi[0]-pi0) > bound {
+		t.Errorf("pi_K(0) - pi(0) = %g above the bound", pi[0]-pi0)
+	}
+	near(t, "m_0 for p = 0.25 is (1 - p)/(1 - 2p)", (1-0.25)/(1-2*0.25), 1.5, 0)
+	_, m0 := ExcursionMeasure(newRNG(9), ReflectedWalk(0.25), 0, 100_000)
+	near(t, "simulated m_0 for p = 0.25", m0, 1.5, 0.01)
+	a := 269.0 / 2148
+	t.Logf("(1 - a)^14 = %.4f", math.Pow(1-a, 14))
 }
