@@ -228,3 +228,49 @@ func TestSlowStart(t *testing.T) {
 	near(t, "the first piece at n = 1000", 4500.0/1000, 4.5, 0)
 	near(t, "pi(X >= 3) = (2/3)^3", math.Pow(2.0/3, 3), 8.0/27, 1e-15)
 }
+
+// TestConvergence checks the numbers of Section 2.7: the first n with |P^n(dry, wet) - pi_wet| < 10^-3 for the rain
+// chain, and the chain with the period 3 of the figure fig:cmc-cyclic.
+func TestConvergence(t *testing.T) {
+	a, b := 269.0/2148, 0.5
+	piWet := a / (a + b)
+	first := 0
+	for n := 0; n < 100; n++ {
+		if math.Abs(TwoStatePower(a, b, n)[0][1]-piWet) < 1e-3 {
+			first = n
+			break
+		}
+	}
+	if first != 6 {
+		t.Errorf("first n = %d", first)
+	}
+	P := [6][6]float64{}
+	P[0][2], P[0][3], P[1][2] = 0.5, 0.5, 1
+	P[2][4], P[2][5], P[3][4] = 1.0/3, 2.0/3, 1
+	P[4][0], P[4][1], P[5][0] = 0.5, 0.5, 1
+	pi := [6]float64{10.0 / 42, 4.0 / 42, 9.0 / 42, 5.0 / 42, 8.0 / 42, 6.0 / 42}
+	for j := 0; j < 6; j++ {
+		s := 0.0
+		for i := 0; i < 6; i++ {
+			s += pi[i] * P[i][j]
+		}
+		near(t, "pi P = pi", s, pi[j], 1e-15)
+	}
+	// Row 0 of P^n for n up to 3 * 40 + 2.
+	row := [6]float64{1}
+	pow := map[int][6]float64{0: row}
+	for n := 1; n <= 122; n++ {
+		var next [6]float64
+		for i := 0; i < 6; i++ {
+			for j := 0; j < 6; j++ {
+				next[j] += row[i] * P[i][j]
+			}
+		}
+		row = next
+		pow[n] = row
+	}
+	near(t, "P^120(0, 0) -> 3 pi(0) = 5/7", pow[120][0], 5.0/7, 1e-9)
+	near(t, "P^121(0, 4) = 0", pow[121][4], 0, 0)
+	near(t, "P^122(0, 4) -> 3 pi(4) = 4/7", pow[122][4], 4.0/7, 1e-9)
+	near(t, "3 pi(0)", 3*pi[0], 5.0/7, 1e-15)
+}
