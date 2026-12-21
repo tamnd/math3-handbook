@@ -43,7 +43,7 @@ clauses, and $N \le (T + 1)^2 \bigl( s^2 + g^3 (1 + 3q) \bigr)$.
 The four terms count (a), (b), (c) and (d). In (c) the cells $0$ and $T$ have pairs, $g^2$ without a head and $2 q g^2$ with one, and the $T - 1$ others have triples, $g^3 + 3 q g^3$. For the bound, $1 + s(s - 1)/2 \le s^2 / 2$ and $T(T - 1) \le (T + 1)^2$. Since $T \le (T + 1)^2 / 4$ and $T + 2 \le 3(T + 1)^2 / 4 \le (T + 1)^2 g^2 q^2 / 2$, the remaining terms are at most $(T + 1)^2 s^2 / 2$.
 :::
 
-This proves the theorem of Cook and Levin, that CNF-SAT is NP-complete (@thm:ckl-cook-levin). CNF-SAT is in NP by @prop:ckl-sat-in-np. Let $A \in \mathrm{NP}$, and let $M$ and $p$ be built as in the proof of @prop:pnp-np-sigma-one, 1 ⇒ 2, so that $M$ halts on $x \# y$ within $p(|x|)$ steps or not at all. By @thm:turm-one-way, part 2, $M$ may be one-way. For $|x| = n$ put $u = x \#$, $m = p(n)$ and $T = n + 1 + p(n)$, so that $|u| + m = T$. Then $x \in A$ exactly when the formula $\varphi$ is satisfiable. It has $O(T^2)$ clauses of at most $s$ literals, written in time polynomial in $n$, so $x \mapsto \varphi$ reduces $A$ to CNF-SAT in polynomial time.
+This proves the theorem of Cook and Levin, that CNF-SAT is NP-complete (@thm:ckl-cook-levin). CNF-SAT is in NP, with a satisfying assignment as the certificate. Let $A \in \mathrm{NP}$, with $M$ and $p$ as in the proof of @prop:pnp-np-sigma-one, so that $M$ halts on $x \# y$ within $p(|x|)$ steps or not at all. By @thm:turm-one-way, part 2, $M$ may be one-way. For $|x| = n$ put $u = x \#$, $m = p(n)$ and $T = n + 1 + p(n)$. Then $x \in A$ exactly when $\varphi$ is satisfiable. Its $O(T^2)$ clauses have at most $s$ literals, except (d) with at most $(T + 1) s$, so $x \mapsto \varphi$ is a reduction in polynomial time.
 
 The legal windows of D12 (@def:ckl-window) are the clauses (c).
 
@@ -54,34 +54,7 @@ Input: a one-way machine $M$, a word $u$, a number $m$ of free cells and $T \ge 
 2. For each $t < T$, each $x$ and each window $(l, c, r)$ with at most one head, compute $f(l, c, r)$ and write the clause (c).
 :::
 
-```go file=examples/F5/time/tableau.go region=next
-if c.State != "" {
-    a, ok := tb.M.Delta[tm.Key{State: c.State, Sym: c.C}]
-    switch {
-    case !ok:
-        return c // the run has halted: the cell is copied
-    case a.Move == tm.L && l == nil:
-        return Sym{a.Next, a.Write} // a move left at cell 0 stays
-    default:
-        return Sym{"", a.Write} // the head leaves the cell
-    }
-}
-if l != nil && l.State != "" {
-    a, ok := tb.M.Delta[tm.Key{State: l.State, Sym: l.C}]
-    if ok && a.Move == tm.R {
-        return Sym{a.Next, c.C} // the head comes from the left
-    }
-}
-if r != nil && r.State != "" {
-    a, ok := tb.M.Delta[tm.Key{State: r.State, Sym: r.C}]
-    if ok && a.Move == tm.L {
-        return Sym{a.Next, c.C} // the head comes from the right
-    }
-}
-return c
-```
-
-`Build` writes the formula, and `Solve` runs DPLL (@alg:bool-dpll). Our example is the one-way machine Parity. It moves right in the states $E$ and $O$ and switches between them at each $1$. At a blank, $E$ moves on forever and $O$ moves left into the halting state $H$. So it halts on $w$ exactly when $w$ has an odd number of $1$s, after $|w| + 1$ steps. Here $g = 3$, $q = 3$ and $s = 12$ (@fig:pnp-tableau, @fig:pnp-clauses).
+`Build` writes the formula, and `Solve` runs DPLL (@alg:bool-dpll). Our example is the one-way machine Parity, which moves right and switches between the states $E$ and $O$ at each $1$. At a blank, $E$ moves on forever and $O$ moves left into the halting state $H$. So it halts on $w$ exactly when $w$ has an odd number of $1$s, after $|w| + 1$ steps. Here $g = 3$, $q = 3$ and $s = 12$ (@fig:pnp-tableau, @fig:pnp-clauses).
 
 ::: figure fig:pnp-tableau {fig=f5-pnp-tableau width=1.0}
 The rows $R_0, \dots, R_5$ of Parity on $1011$, on the cells $0, \dots, 5$, with the state at the head. The run halts after $5$ steps in $H$, so clause (d) holds.

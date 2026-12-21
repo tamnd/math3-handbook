@@ -4,27 +4,12 @@ title: "Link: P and NP in D12"
 
 ## The classes of D12 {#sec:pnp-link-classes link=D12}
 
-This section links to D12, Chapters 11 and 12. D12 defines [[complexity-class-p|the class P]] with one-tape machines (@def:npc-class-p), as in @def:pnp-time-class. A [[np-verifier|verifier]] for $A$ is a machine $V$ with two inputs that runs in polynomial time, with a polynomial $p$, such that $x \in A$ exactly when $V(x, y) = 1$ for some $y$ with $|y| \le p(|x|)$ (@def:npc-verifier). [[complexity-class-np|The class NP]] is the class of the sets with a verifier (@def:npc-class-np). A [[polynomial-time-reduction|reduction in polynomial time]] is a many-one reduction computed in polynomial time (@def:npc-reduction), and [[np-complete|NP-complete]] sets are defined from it (@def:npc-complete).
+This section links to D12, Chapters 11 and 12. P is [[complexity-class-p|the class P]] of D12 (@def:npc-class-p). A verifier of @def:pnp-np is a [[np-verifier|verifier]] of D12 (@def:npc-verifier) with the input $x \# y$, so NP is [[complexity-class-np|the class NP]] (@def:npc-class-np). $\le_p$ is the [[polynomial-time-reduction|reduction in polynomial time]] of @def:npc-reduction, and [[np-complete|NP-complete]] has the meaning of @def:npc-complete.
 
-A set is c.e. exactly when it is the set of $x$ for which some $y$ satisfies a decidable relation (form 4 of @thm:cenum-equivalent-forms). NP is the same with polynomial bounds on $y$ and on the time.
-
-::: proposition prop:pnp-np-sigma-one (NP is bounded $\Sigma_1$)
-For $A \subseteq \{ 0, 1 \}^*$ these are equivalent.
-
-1. $A \in \mathrm{NP}$.
-2. There are a one-tape machine $M$ and a polynomial $p$ such that $x \in A$ exactly when $M$ halts on $x \# y$ within $p(|x|)$ steps for some $y$ with $|y| = p(|x|)$.
-:::
-
-::: proof
-(1 ⇒ 2) Let $V$ and $p_0$ be a verifier for $A$. Code a certificate $y$ as $y' = y\,1\,0^{k}$ of a fixed length $p(|x|) > p_0(|x|)$; $y$ is $y'$ without its last $1$ and the $0$s after it. $M$ on $x \# y'$ decodes $y$, runs $V$, halts if $V$ answers $1$, and runs forever if it answers $0$. By @thm:pnp-multitape a large enough polynomial $p$ bounds both $|y'|$ and the steps of $M$ on one tape.
-
-(2 ⇒ 1) $V(x, y)$ answers $0$ if $|y| \ne p(|x|)$. Otherwise it runs $M$ on $x \# y$ with a counter for $p(|x|)$ steps, and answers $1$ if $M$ has halted.
-:::
-
-So the table of @fig:pnp-opening continues. P corresponds to the decidable sets, NP to the c.e. sets, and [[complexity-class-conp|coNP]] to the co-c.e. sets. The [[cook-levin-theorem|theorem of Cook and Levin]] (@thm:ckl-cook-levin) corresponds to the completeness of $K$ (@exr:rice-k-complete), and Karp's reductions from SAT [@karp1972] to the reductions of Chapter 7. But the diagonal proves that $K$ is not decidable, while [[p-versus-np|P versus NP]] is open.
+In the table of @fig:pnp-opening, P corresponds to the decidable sets, NP to the c.e. sets by @prop:pnp-np-sigma-one, and [[complexity-class-conp|coNP]] to the co-c.e. sets. The [[cook-levin-theorem|theorem of Cook and Levin]] (@thm:ckl-cook-levin) corresponds to the completeness of $K$ (@exr:rice-k-complete), and Karp's reductions from SAT [@karp1972] to the reductions of Chapter 7. But the diagonal proves that $K$ is not decidable, while [[p-versus-np|P versus NP]] is open.
 
 The bound of Fischer and Rabin holds for machines that guess as well [@fischer1974], so Presburger arithmetic is not in NP (@fig:pnp-classes).
 
 ::: figure fig:pnp-classes {fig=f5-pnp-classes width=1.0}
-P inside NP inside the decidable sets inside the c.e. sets, with sample sets. The palindromes and $\mathrm{BH}$ are in P. SAT is NP-complete. Presburger arithmetic is decidable and not in NP. $K$ is c.e. and not decidable, and its complement is not c.e.
+P inside NP inside the decidable sets inside the c.e. sets. The palindromes and $\mathrm{BH}$ are in P. SAT is NP-complete. Presburger arithmetic is decidable and not in NP. $K$ is c.e. and not decidable, and its complement is not c.e.
 :::

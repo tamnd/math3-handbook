@@ -46,7 +46,7 @@ Left: the run of Pal on $w_{011} = 011000000110$, one row for each of its $92$ s
 
 If a decompressor turns the bytes $z$ into $x$, then $C(x) \le 8 |z| + c$, where $c$ depends on the decompressor and on $U$. For strings of length $8192$, `compress/flate` makes $14$ bytes of the pattern, and $1034$ bytes each of the digits of $\pi$ and of the flips. For most strings this is close to $C$, by @thm:kolm-incompressible. For $\pi$ it is far off: the machine $p \mapsto \mathrm{PiBits}(\mathrm{num}(p))$ gives $C \le \log_2(n + 1) + c$ for the first $n$ bits. A compressor finds only the patterns built into it.
 
-Chapter 13 turns the halting problem into a question about polynomial equations. Chapter 14 measures computations by their time, and crossing sequences return there. The theory of random sequences that starts from $K$ and $\Omega$ is the subject of F21.
+Chapter 13 turns the halting problem into a question about polynomial equations. Chapter 14 measures computations by their time, and the bound for the palindromes shows there that one tape can cost a square. The theory of random sequences that starts from $K$ and $\Omega$ is the subject of F21.
 
 ::: check chk:kolm-uses
 1. In the proof of @prop:kolm-primes, why is it enough that the exponents $e_i$ are short?

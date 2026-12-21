@@ -23,7 +23,7 @@ Evaluate the bound @eq:turm-square-bound for Pal2 on $0^{64}$, with $t = 3n + 4$
 :::
 
 ::: exercise exr:pnp-np-sigma {level=2}
-Show that NP is closed under union and intersection, and that $A \in \mathrm{NP}$ when $A \le_{\mathrm{p}} B$ and $B \in \mathrm{NP}$.
+Show that NP is closed under union and intersection, and that $A \in \mathrm{NP}$ when $A \le_p B$ and $B \in \mathrm{NP}$.
 :::
 
 ::: exercise exr:pnp-two-step {level=2}
@@ -38,7 +38,7 @@ Let $P$ be a register program without $\mathrm{mul}$ that runs with unit cost $U
 Show that $\mathrm{BH}_2$ is decided in time $2^{O(m)}$, where $m$ is the length of the input.
 :::
 
-::: exercise exr:pnp-multitape-general {level=3}
+::: exercise exr:pnp-multitape-general {level=2}
 Show that the one-tape machine of @thm:turm-multitape takes at most $(4k + 23) t^2$ steps before the clean-up when $1 \le n \le t$. What happens when $t < n$?
 :::
 
@@ -59,7 +59,7 @@ Let $\mathrm{BH}_N$ be the set of the words $\langle M \rangle \# x \# 1^t$ such
 :::
 
 ::: exercise exr:pnp-cook1971 {level=4 source=cook1971}
-Cook showed that the formulas in disjunctive normal form that are tautologies are complete for coNP. Prove this from @thm:ckl-cook-levin.
+Cook showed that recognizing tautologies in disjunctive normal form is as hard as satisfiability, before coNP was named. Prove from @thm:ckl-cook-levin that these tautologies form a coNP-complete set.
 :::
 
 ::: exercise exr:pnp-baker1975 {level=4 source=baker1975}
@@ -74,5 +74,5 @@ Use the Go package `examples/F5/time`.
 :::
 
 ::: exercise exr:pnp-lean {level=2 lean=true}
-Mathlib has machines with several stacks and the predicate `Turing.TM2ComputableInPolyTime`. Show that the identity on `Bool` is computable in polynomial time with `Turing.idComputableInPolyTime`, and that its time bound is the constant polynomial $1$.
+In Mathlib, show that the identity on `Bool` is computable in polynomial time with `Turing.idComputableInPolyTime`, and that its time bound is the constant polynomial $1$.
 :::

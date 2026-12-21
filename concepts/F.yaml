@@ -5982,7 +5982,7 @@
   forms:
     en: [Cobham's thesis]
   home: F5/14-time/02-pnp-invariance
-  prerequisites: [time-complexity, church-turing-thesis, complexity-class-p]
+  prerequisites: [time-complexity, church-turing-thesis]
 - id: bounded-halting-problem
   term:
     en: bounded halting problem

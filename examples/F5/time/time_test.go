@@ -12,9 +12,10 @@ import (
 
 // The worst case of the binary successor is 1^n, with 2n + 3 steps
 // (prop:turm-binary-successor), and the worst case of Pal is a palindrome,
-// with (n + 1)(n + 2)/2 + 1 steps (prop:turm-palindromes).
+// with (n + 1)(n + 2)/2 + 1 steps (prop:turm-palindromes). Both hold for the
+// empty word too, as def:pnp-time needs.
 func TestWorst(t *testing.T) {
-	for n := 1; n <= 10; n++ {
+	for n := 0; n <= 10; n++ {
 		if s, ok := Worst(tm.Succ(), n, 1000); !ok || s != 2*n+3 {
 			t.Errorf("Succ, n = %d: %d steps, want %d", n, s, 2*n+3)
 		}

@@ -48,7 +48,7 @@ Pal takes $16$ steps on the palindrome $0110$, so the first word is not in $\mat
 :::
 
 ::: solution exr:pnp-pal-two-tapes
-Rows have the form $p, (a, b) \mapsto (a', b'), (D_1, D_2), p'$. $\mathit{copy}$ writes $(x, \sqcup) \mapsto (x, x)$, RR, and at $(\sqcup, \sqcup)$ moves LL to $\mathit{rewind}$: $n + 1$ steps. $\mathit{rewind}$ moves L, S over the $n$ symbols, then R, S to $\mathit{cmp}$: $n + 1$ steps. In $\mathit{cmp}$, $(x, x) \mapsto (\sqcup, x)$, RL, and $(x, y) \mapsto (\sqcup, y)$, RS, $\mathit{rej}$ for $x \ne y$; $\mathit{rej}$ erases the rest with RS. That is $n$ steps. On $(\sqcup, y)$, $\mathit{cmp}$ writes $1$ and $\mathit{rej}$ writes $0$, moving L to $\mathit{fin}$, and $\mathit{fin}$ moves R and halts: $2$ steps. The total is $3n + 4$ on every word.
+A row $p, (a, b) \mapsto (a', b'), D_1 D_2, p'$ acts on both tapes. $\mathit{copy}$ has $(x, \sqcup) \mapsto (x, x)$, RR, and $(\sqcup, \sqcup)$, LL, to $\mathit{rewind}$: $n + 1$ steps. $\mathit{rewind}$ moves LS over the input, then RS to $\mathit{cmp}$: $n + 1$ steps. In $\mathit{cmp}$, $(x, x) \mapsto (\sqcup, x)$, RL, and $(x, y) \mapsto (\sqcup, y)$, RS, $\mathit{rej}$ for $x \ne y$; $\mathit{rej}$ erases the rest with RS. That is $n$ steps. On $(\sqcup, y)$, $\mathit{cmp}$ writes $1$ and $\mathit{rej}$ writes $0$, moving L to $\mathit{fin}$, and $\mathit{fin}$ moves R and halts: $2$ steps. The total is $3n + 4$ on every word.
 :::
 
 ::: solution exr:pnp-simulation
@@ -84,7 +84,7 @@ Use the cells $-T, \dots, T$, and the local rule without the special case at cel
 :::
 
 ::: solution exr:pnp-conp
-Let $A$ be NP-complete with $A \in \mathrm{coNP}$. For $B \in \mathrm{NP}$, $B \le_{\mathrm{p}} A$ gives $\overline{B} \le_{\mathrm{p}} \overline{A} \in \mathrm{NP}$, so $\overline{B} \in \mathrm{NP}$ by @exr:pnp-np-sigma and $B \in \mathrm{coNP}$. So $\mathrm{NP} \subseteq \mathrm{coNP}$. If $B \in \mathrm{coNP}$, then $\overline{B} \in \mathrm{NP} \subseteq \mathrm{coNP}$, so $B \in \mathrm{NP}$.
+Let $A$ be NP-complete with $A \in \mathrm{coNP}$. For $B \in \mathrm{NP}$, $B \le_p A$ gives $\overline{B} \le_p \overline{A} \in \mathrm{NP}$, so $\overline{B} \in \mathrm{NP}$ by @exr:pnp-np-sigma and $B \in \mathrm{coNP}$. So $\mathrm{NP} \subseteq \mathrm{coNP}$. If $B \in \mathrm{coNP}$, then $\overline{B} \in \mathrm{NP} \subseteq \mathrm{coNP}$, so $B \in \mathrm{NP}$.
 :::
 
 ::: solution exr:pnp-bh-np-complete

@@ -3,6 +3,7 @@ type: inproceedings
 authors: [Michael J. Fischer, Michael O. Rabin]
 title: Super-exponential complexity of Presburger arithmetic
 booktitle: "Complexity of Computation"
+editors: [Richard M. Karp]
 publisher: American Mathematical Society
 series: SIAM-AMS Proceedings
 volume: 7

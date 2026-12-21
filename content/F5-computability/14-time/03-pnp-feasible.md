@@ -4,7 +4,7 @@ title: Decidable but not feasible
 
 No computable function bounds the time of the halting runs (@prop:halt-time-bound). With a bound in the input, halting becomes decidable, and feasible only if the bound is in unary.
 
-We code a Turing machine $M$ by a word $\langle M \rangle$ over $\{ 0, 1 \}$ that lists its rows. Rows for states that are never reached change nothing, so every machine has codes of every large length. Words over $\{ 0, 1, \# \}$ are coded with two bits a symbol, which changes times only by a constant factor. $\mathrm{bin}(t)$ is $t$ in binary.
+We code a Turing machine $M$ by a word $\langle M \rangle$ over $\{ 0, 1 \}$ that lists its rows. Rows for states that are never reached change nothing, so every machine has arbitrarily long codes. Words over $\{ 0, 1, \# \}$ are coded with two bits a symbol, which changes times only by a constant factor. $\mathrm{bin}(t)$ is $t$ in binary.
 
 ::: definition def:pnp-bounded-halting (Bounded halting)
 The **bounded halting problem** is the set
@@ -24,10 +24,10 @@ Let $m$ be the length of the input.
 2. A binary counter in place of the pointer decides $\mathrm{BH}_2$. Suppose a machine $D$ decided $\mathrm{BH}_2$ in time $q(m)$ for a polynomial $q$. Let $z(u) = u \# u \# 1 0^{|u|}$, which asks whether the machine coded by $u$ halts on $u$ within $2^{|u|}$ steps. Let $N$ on $u$ write $z(u)$, of length $3|u| + 3$, and run $D$ on it. $N$ runs forever if $D$ answers $1$ and halts if it answers $0$, so when it halts it takes at most $p(|u|)$ steps for a polynomial $p$. Take a code $u$ of $N$ with $p(|u|) < 2^{|u|}$. If $D$ answers $1$ on $z(u)$, then $z(u) \in \mathrm{BH}_2$ and $N$ halts on $u$, but $N$ runs forever. If $D$ answers $0$, then $N$ halts on $u$ within $p(|u|) < 2^{|u|}$ steps, so $z(u) \in \mathrm{BH}_2$. Both cases are impossible.
 :::
 
-The proof is the diagonal argument of @thm:halt-halting with a clock (@fig:pnp-hierarchy). Hartmanis and Stearns refined it with machines that count their own steps [@hartmanis1965]. If $t_1(n)^2 / t_2(n) \to 0$ and $t_2$ is computable in time $O(t_2)$, then machines with several tapes decide more sets in time $O(t_2)$ than in time $O(t_1)$.
+The proof is the diagonal argument of @thm:halt-halting with a clock (@fig:pnp-hierarchy). Hartmanis and Stearns refined it with machines that count their own steps [@hartmanis1965]. If $t_1(n)^2 / t_2(n) \to 0$ and $t_2$ is computable in time $O(t_2)$, then machines with several tapes decide more sets in time $O(t_2)$ than in time $O(t_1)$, the time hierarchy theorem of D14.
 
 ::: figure fig:pnp-hierarchy {fig=f5-pnp-hierarchy width=1.0}
-The machine $N$ of the proof that $\mathrm{BH}_2 \notin \mathrm{P}$, drawn as @fig:halt-diagonal. $N$ loops when $D$ answers $1$ on $z(u)$ and halts when it answers $0$, so both answers are wrong at its own code.
+The machine $N$ of the proof that $\mathrm{BH}_2 \notin \mathrm{P}$, drawn as @fig:halt-diagonal. Both answers of $D$ on $z(u)$ are wrong at the code $u$ of $N$.
 :::
 
 A set outside P need not look artificial. Presburger arithmetic is decidable (@thm:pa-presburger-complete), but every decision procedure for it is slow.
@@ -36,8 +36,29 @@ A set outside P need not look artificial. Presburger arithmetic is decidable (@t
 There is a $c > 0$ such that every Turing machine that decides $\mathfrak{N}_+ \models \sigma$ for the sentences $\sigma$ of $\mathcal{L}_+$ (@def:pa-presburger) takes more than $2^{2^{c n}}$ steps on some sentence of length $n$, for all large $n$ [@fischer1974].
 :::
 
+## Guessing
+
+A set is c.e. exactly when it is the set of the $x$ for which some $y$ satisfies a decidable relation (form 4 of @thm:cenum-equivalent-forms). NP asks for a short $y$ and a fast check.
+
+::: definition def:pnp-np (NP)
+A *verifier* for $A \subseteq \{ 0, 1 \}^*$ is a machine $V$ with a polynomial $p$. It decides a set of words $x \# y$ in polynomial time, and $x \in A$ exactly when $V$ answers $1$ on $x \# y$ for some $y \in \{ 0, 1 \}^*$ with $|y| \le p(|x|)$. NP is the class of the sets with a verifier, and coNP the class of their complements. $A \le_p B$ if a function $f$ computable in polynomial time has $f(x) \in B$ exactly when $x \in A$. A set $B \in \mathrm{NP}$ is *NP-complete* if $A \le_p B$ for every $A \in \mathrm{NP}$, and coNP-complete sets are defined in the same way.
+:::
+
+::: proposition prop:pnp-np-sigma-one (NP is bounded $\Sigma_1$)
+For $A \subseteq \{ 0, 1 \}^*$ these are equivalent.
+
+1. $A \in \mathrm{NP}$.
+2. There are a one-tape machine $M$ and a polynomial $p$ such that $x \in A$ exactly when $M$ halts on $x \# y$ within $p(|x|)$ steps for some $y$ with $|y| = p(|x|)$.
+:::
+
+::: proof
+(1 ⇒ 2) Let $V$ and $p_0$ be a verifier for $A$. Code a certificate $y = b_1 \cdots b_k$ by the word $y'$ that starts with $1 b_1 \cdots 1 b_k\,0 0$ and has $0$s after it, up to a fixed length $p(|x|) \ge 2 p_0(|x|) + 2$. $M$ on $x \# y'$ reads at most $p_0(|x|) + 1$ pairs of $y'$. If they hold the code of some $y$, it runs $V$ on $x \# y$ and halts if $V$ answers $1$. Otherwise, or if $V$ answers $0$, it runs forever. $M$ never reads past the cell $2 p_0(|x|) + 2$ of $y'$, so by @thm:pnp-multitape a large enough polynomial $p$ bounds its steps on one tape.
+
+(2 ⇒ 1) $V(x, y)$ answers $0$ if $|y| \ne p(|x|)$. Otherwise it runs $M$ on $x \# y$ with a counter for $p(|x|)$ steps, and answers $1$ if $M$ has halted.
+:::
+
 ::: check chk:pnp-feasible
 1. Why is $1^t \mapsto \mathrm{bin}(t)$ computable in polynomial time, while the converse map is not?
-2. In the proof that $\mathrm{BH}_2 \notin \mathrm{P}$, where are codes of every large length used?
+2. In the proof that $\mathrm{BH}_2 \notin \mathrm{P}$, where are arbitrarily long codes used?
 3. Does the proof of part 2 show that the halting problem is undecidable?
 :::
