@@ -1,0 +1,9 @@
+title: "Chọn mô hình và kiểm định chéo"
+budget: 26
+concepts: [training-error, test-error, overfitting, bias-variance-decomposition, optimism-of-training-error, mallows-cp, akaike-information-criterion, bayesian-information-criterion, k-fold-cross-validation, generalized-cross-validation, nested-cross-validation]
+figures: [c5-msel-opening, c5-msel-fits, c5-msel-bias-variance, c5-msel-knn, c5-msel-optimism, c5-msel-criteria, c5-msel-folds, c5-msel-cv-curve, c5-msel-pitfall, c5-msel-bootstrap]
+sources: [quinlan1993, cortez2009, stone1974, mallows1973, akaike1974, schwarz1978, craven1979, golub1979, efron1979, efron1983, efron1986, efron2004b, efron1997, ambroise2002, hastie2009]
+source: content/C5-data-analysis/06-model-selection/chapter.yaml
+source_hash: "d95bd958"
+translator: agent
+reviewed_by: ""
