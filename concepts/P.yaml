@@ -2907,7 +2907,7 @@
     vi: [các thời điểm chạm]
   home: P4/02-countable-chains/02-cmc-hitting
   prerequisites: [canonical-markov-chain, stopping-time]
-  mathlib: MeasureTheory.hitting
+  mathlib: MeasureTheory.hittingAfter
 - id: return-time
   term:
     en: first return time
