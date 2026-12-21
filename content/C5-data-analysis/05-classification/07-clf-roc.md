@@ -40,7 +40,7 @@ $$ \frac{b_g}{n_0} \cdot \frac{P_g + a_g / 2}{n_1} = \frac{1}{n_0 n_1} \Big( b_g
 Here $b_g P_g$ is the number of pairs of a negative in group $g$ and a positive with a higher score. Also, $a_g b_g$ is the number of pairs of a negative and a positive both in group $g$. Each pair of a positive and a negative is counted once, at the group of its negative. Summing over $g$ gives @eq:clf-auc.
 :::
 
-The sum in @eq:clf-auc is the Mann-Whitney statistic divided by $n_0 n_1$. An AUC of 1 means that every positive scores above every negative, and 1/2 is the value of a score with no information. The AUC does not change when an increasing function is applied to the scores, so it measures the ranking and not the probabilities.
+The sum in @eq:clf-auc is the Mann-Whitney statistic divided by $n_0 n_1$. An AUC of 1 means that every positive scores above every negative, and 1/2 is the value of a score with no information. The AUC does not change when a strictly increasing function is applied to the scores, so it measures the ranking and not the probabilities.
 
 ## Four classifiers on the test tumours
 

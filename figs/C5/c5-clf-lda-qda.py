@@ -35,7 +35,7 @@ ALT = ("A scatter plot of 200 points: filled dots of class 0 in a round cloud ar
 def lda_qda(c):
     c.view(X0, X1, Y0, Y1)
     c.axes(X0, X1 - 0.3, Y0, Y1 - 0.3, xlabel="x_1", ylabel="x_2", xticks=[-2, 2, 4, 6], yticks=[-2, 2, 4],
-           over=0.3)
+           over=0.3, bare=("0",), halo=("y-2",))
     for x, y in zip(X, Y):
         mark(c, x, y, r=1.0)
     for l in LINES["LDA"]:

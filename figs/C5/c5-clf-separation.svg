@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.78pt" height="167.97pt" viewBox="0 0 377.78 167.97">
 <!-- figure c5-clf-separation from figs/C5/c5-clf-separation.py, function separation; fig:clf-separation -->
-<metadata id="m3-figure">{"name": "c5-clf-separation", "source": "figs/C5/c5-clf-separation.py", "function": "separation", "labels": ["fig:clf-separation"], "sha256": "de8bd90013368fc2e2e8595df3c040bb2cda93589443cd1140b7daacaa6d3baa", "alt": "Two panels. Left: 20 filled dots around the origin and 20 hollow dots around (2, 2), with a straight line between them that no point crosses. Right: a curve of the log-likelihood against t from 0 to 8, rising steeply from -27.73 and flattening just under 0."}</metadata>
+<metadata id="m3-figure">{"name": "c5-clf-separation", "source": "figs/C5/c5-clf-separation.py", "function": "separation", "labels": ["fig:clf-separation"], "sha256": "ebcfcb55894c781f52e21f728597cc3bde6663097026b8ef062ae7114b345973", "alt": "Two panels. Left: 20 filled dots around the origin and 20 hollow dots around (2, 2), with a straight line between them that no point crosses. Right: a curve of the log-likelihood against t from 0 to 8, rising steeply from -27.73 and flattening below 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -194,6 +194,7 @@
 <use xlink:href="#glyph-2-0" x="33.985" y="142.304"/>
 <use xlink:href="#glyph-2-1" x="39.147" y="142.304"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 43.35 82.99 L 38.65 82.99 C 38.1 82.99 37.65 83.44 37.65 83.98 L 37.65 89.84 C 37.65 90.39 38.1 90.84 38.65 90.84 L 43.35 90.84 C 43.9 90.84 44.34 90.39 44.34 89.84 L 44.34 83.98 C 44.34 83.44 43.9 82.99 43.35 82.99 Z M 43.35 82.99 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="39.147" y="89.327"/>
 </g>
@@ -203,6 +204,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-3" x="39.147" y="36.325"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 44.11 115.41 L 39.41 115.41 C 38.86 115.41 38.42 115.86 38.42 116.41 L 38.42 122.34 C 38.42 122.89 38.86 123.34 39.41 123.34 L 44.11 123.34 C 44.66 123.34 45.11 122.89 45.11 122.34 L 45.11 116.41 C 45.11 115.86 44.66 115.41 44.11 115.41 Z M 44.11 115.41 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-4" x="39.912" y="121.767"/>
 </g>
@@ -269,9 +271,11 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="223.293" y="10.065"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 256.45 20 L 251.75 20 C 251.2 20 250.76 20.45 250.76 20.99 L 250.76 26.86 C 250.76 27.41 251.2 27.86 251.75 27.86 L 256.45 27.86 C 257 27.86 257.45 27.41 257.45 26.86 L 257.45 20.99 C 257.45 20.45 257 20 256.45 20 Z M 256.45 20 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-2" x="252.251" y="26.35"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 292.12 20 L 287.42 20 C 286.87 20 286.43 20.45 286.43 20.99 L 286.43 26.86 C 286.43 27.41 286.87 27.86 287.42 27.86 L 292.12 27.86 C 292.67 27.86 293.12 27.41 293.12 26.86 L 293.12 20.99 C 293.12 20.45 292.67 20 292.12 20 Z M 292.12 20 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-8" x="287.918" y="26.35"/>
 </g>

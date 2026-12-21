@@ -3,6 +3,8 @@ package classify
 import "math"
 
 // Softmax is a fitted multinomial logistic model: row k of B holds the intercept and the weights of class k.
+// LogLik holds the penalized log-likelihood l - (lambda/2) sum_k |beta_k|^2 at each iterate, and Grad the length
+// of its gradient.
 type Softmax struct {
 	B      [][]float64
 	LogLik []float64

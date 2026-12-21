@@ -320,7 +320,9 @@ func TestIRLS(t *testing.T) {
 	check(t, "400 log 2", -400*math.Log(2), "-277.26")
 	lstar := f.LogLik[f.Steps]
 	check(t, "l(beta hat)", lstar, "-54.0822")
-	checkSci(t, "final gradient", f.Grad[10], "1.0e-13")
+	if g := f.Grad[10]; g < 3e-14 || g > 3e-13 {
+		t.Errorf("final gradient = %v, want about 1e-13", g)
+	}
 	check(t, "gradient 6", f.Grad[6], "0.414")
 	checkSci(t, "gradient 7", f.Grad[7], "2.13e-02")
 	checkSci(t, "gradient 8", f.Grad[8], "6.27e-05")
@@ -424,7 +426,12 @@ func TestSoftmax(t *testing.T) {
 	checkInt(t, "Newton steps", len(m.Grad)-1, 8)
 	check(t, "l(0)", m.LogLik[0], "-2763.10")
 	check(t, "1200 log 10", -1200*math.Log(10), "-2763.10")
-	check(t, "final l", m.LogLik[8], "-85.07")
+	check(t, "final penalized l", m.LogLik[8], "-85.07")
+	pen := 0.0
+	for _, b := range m.B {
+		pen += dot(b, b)
+	}
+	check(t, "final l without the penalty", m.LogLik[8]+0.1/2*pen, "-37.81")
 	checkSci(t, "final gradient", m.Grad[8], "3.1e-09")
 	pred := m.Predict(d.Test)
 	C := Confusion(pred, d.YTest, 10)

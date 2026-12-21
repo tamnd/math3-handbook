@@ -55,33 +55,33 @@ On the tumours we take the 10 mean measurements and the split of @sec:clf-openin
 ## Fisher's discriminant
 
 Fisher asked a different question, with no Gaussian model: along which direction do the classes separate best? Measure the spread inside the classes and the spread between them by the within-class and between-class matrices
-$$ W = \sum_{k=1}^K \sum_{i : y_i = k} (x_i - \hat\mu_k)(x_i - \hat\mu_k)^T , \qquad B = \sum_{k=1}^K n_k (\hat\mu_k - \bar x)(\hat\mu_k - \bar x)^T , $$
-with $\bar x$ the mean of all $n$ points. Note that $W = (n - K) \hat\Sigma$. The projection $w^T x$ has the within-class sum of squares $w^T W w$ and the between-class sum of squares $w^T B w$.
+$$ S_W = \sum_{k=1}^K \sum_{i : y_i = k} (x_i - \hat\mu_k)(x_i - \hat\mu_k)^T , \qquad B = \sum_{k=1}^K n_k (\hat\mu_k - \bar x)(\hat\mu_k - \bar x)^T , $$
+with $\bar x$ the mean of all $n$ points. Note that $S_W = (n - K) \hat\Sigma$. The projection $w^T x$ has the within-class sum of squares $w^T S_W w$ and the between-class sum of squares $w^T B w$.
 
 ::: definition def:clf-fisher (Fisher's linear discriminant)
-Let $W$ be positive definite. For $w \ne 0$, put $J(w) = w^T B w / w^T W w$. **Fisher's linear discriminant** is a direction $w_1$ that maximizes $J$. For $j > 1$, the direction $w_j$ maximizes $J$ among the $w \ne 0$ with $w^T W w_i = 0$ for all $i < j$. The values $w_j^T x$ are the discriminant coordinates of $x$.
+Let $S_W$ be positive definite. For $w \ne 0$, put $J(w) = w^T B w / w^T S_W w$. **Fisher's linear discriminant** is a direction $w_1$ that maximizes $J$. For $j > 1$, the direction $w_j$ maximizes $J$ among the $w \ne 0$ with $w^T S_W w_i = 0$ for all $i < j$. The values $w_j^T x$ are the discriminant coordinates of $x$.
 :::
 
 ::: theorem thm:clf-fisher (Fisher's directions solve a generalized eigenproblem)
-Let $W = L L^T$ be the Cholesky factorization, and let $C = L^{-1} B L^{-T}$ have eigenvalues $\lambda_1 \ge \dots \ge \lambda_p \ge 0$ with orthonormal eigenvectors $v_1, \dots, v_p$. Then $w_j = L^{-T} v_j$ satisfies
-$$ B w_j = \lambda_j W w_j , \qquad J(w_j) = \lambda_j , $$
+Let $S_W = L L^T$ be the Cholesky factorization, and let $C = L^{-1} B L^{-T}$ have eigenvalues $\lambda_1 \ge \dots \ge \lambda_p \ge 0$ with orthonormal eigenvectors $v_1, \dots, v_p$. Then $w_j = L^{-T} v_j$ satisfies
+$$ B w_j = \lambda_j S_W w_j , \qquad J(w_j) = \lambda_j , $$
 and $w_j$ is a $j$-th direction of @def:clf-fisher. At most $K - 1$ of the $\lambda_j$ are positive.
 :::
 
 ::: proof
-The map $w \mapsto v = L^T w$ is a bijection of the nonzero vectors. It gives $w^T W w = v^T v$ and $w^T B w = v^T C v$, so $J(w)$ is the [[rayleigh-quotient|Rayleigh quotient]] of $C$ at $v$. The matrix $C$ is symmetric and positive semidefinite, so it has the eigenvectors of the statement (@thm:spectral-real). The constraint $w^T W w_i = 0$ reads $v^T v_i = 0$. Write $v = \sum_i c_i v_i$. Under the constraints for $i < j$ we have $c_i = 0$ for $i < j$, and
+The map $w \mapsto v = L^T w$ is a bijection of the nonzero vectors. It gives $w^T S_W w = v^T v$ and $w^T B w = v^T C v$, so $J(w)$ is the [[rayleigh-quotient|Rayleigh quotient]] of $C$ at $v$. The matrix $C$ is symmetric and positive semidefinite, so it has the eigenvectors of the statement (@thm:spectral-real). The constraint $w^T S_W w_i = 0$ reads $v^T v_i = 0$. Write $v = \sum_i c_i v_i$. Under the constraints for $i < j$ we have $c_i = 0$ for $i < j$, and
 $$ J(w) = \frac{\sum_{i \ge j} \lambda_i c_i^2}{\sum_{i \ge j} c_i^2} \le \lambda_j , $$
-with equality at $v = v_j$. Since $B = L C L^T$, we get $B w_j = L C v_j = \lambda_j L v_j = \lambda_j W w_j$. Last, $B = \sum_k n_k d_k d_k^T$ with $d_k = \hat\mu_k - \bar x$ and $\sum_k n_k d_k = 0$, so the $d_k$ span at most $K - 1$ dimensions. Hence $C$ has rank at most $K - 1$, and so at most $K - 1$ positive eigenvalues.
+with equality at $v = v_j$. Since $B = L C L^T$, we get $B w_j = L C v_j = \lambda_j L v_j = \lambda_j S_W w_j$. Last, $B = \sum_k n_k d_k d_k^T$ with $d_k = \hat\mu_k - \bar x$ and $\sum_k n_k d_k = 0$, so the $d_k$ span at most $K - 1$ dimensions. Hence $C$ has rank at most $K - 1$, and so at most $K - 1$ positive eigenvalues.
 :::
 
-The equation $B w = \lambda W w$ is a generalized eigenproblem, and the Cholesky factor turns it into an ordinary symmetric one. For two classes Fisher's direction is the normal of the LDA boundary.
+The equation $B w = \lambda S_W w$ is a generalized eigenproblem, and the Cholesky factor turns it into an ordinary symmetric one. For two classes Fisher's direction is the normal of the LDA boundary.
 
 ::: proposition prop:clf-fisher-lda (Fisher and LDA agree for two classes)
-Let $K = 2$ and $d = \hat\mu_1 - \hat\mu_0 \ne 0$. Then $B = (n_0 n_1 / n) \, d d^T$, and $w_1$ is a multiple of $W^{-1} d$, which is a multiple of the LDA normal $\hat\Sigma^{-1} (\hat\mu_1 - \hat\mu_0)$.
+Let $K = 2$ and $d = \hat\mu_1 - \hat\mu_0 \ne 0$. Then $B = (n_0 n_1 / n) \, d d^T$, and $w_1$ is a multiple of $S_W^{-1} d$, which is a multiple of the LDA normal $\hat\Sigma^{-1} (\hat\mu_1 - \hat\mu_0)$.
 :::
 
 ::: proof
-Since $\bar x = (n_0 \hat\mu_0 + n_1 \hat\mu_1) / n$, we have $\hat\mu_0 - \bar x = -(n_1 / n) d$ and $\hat\mu_1 - \bar x = (n_0 / n) d$. Hence $B = (n_0 n_1^2 + n_1 n_0^2) n^{-2} \, d d^T = (n_0 n_1 / n) \, d d^T$. Then $B w_1 = (n_0 n_1 / n)(d^T w_1) \, d$, and $B w_1 = \lambda_1 W w_1$ with $\lambda_1 > 0$ gives $W w_1 \propto d$. Last, $W = (n - 2) \hat\Sigma$.
+Since $\bar x = (n_0 \hat\mu_0 + n_1 \hat\mu_1) / n$, we have $\hat\mu_0 - \bar x = -(n_1 / n) d$ and $\hat\mu_1 - \bar x = (n_0 / n) d$. Hence $B = (n_0 n_1^2 + n_1 n_0^2) n^{-2} \, d d^T = (n_0 n_1 / n) \, d d^T$. This is not 0, so $C = L^{-1} B L^{-T}$ is positive semidefinite and nonzero, and $\lambda_1 > 0$. Then $B w_1 = (n_0 n_1 / n)(d^T w_1) \, d$, and $B w_1 = \lambda_1 S_W w_1$ with $\lambda_1 > 0$ gives $S_W w_1 \propto d$. Last, $S_W = (n - 2) \hat\Sigma$.
 :::
 
 Fisher gives a direction and no threshold; LDA adds the threshold $c$ of @eq:clf-lda-odds from the priors. On the tumours the program finds the Fisher direction and the LDA normal parallel to 15 digits.

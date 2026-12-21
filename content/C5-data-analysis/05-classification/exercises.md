@@ -66,7 +66,7 @@ For two classes, show that every classifier $g$ has $R(g) - R^* = E\big[ |2 p(X)
 :::
 
 ::: exercise exr:clf-fisher-nearest-mean {level=3}
-Scale the directions of @thm:clf-fisher so that $w_j^T W w_j = 1$. Show that $W^{-1} = \sum_j w_j w_j^T$, and that $w_j^T \hat\mu_k$ is the same for all $k$ when $\lambda_j = 0$. Deduce that LDA with equal priors calls $x$ the class whose mean is nearest in the first $K - 1$ discriminant coordinates.
+Scale the directions of @thm:clf-fisher so that $w_j^T S_W w_j = 1$. Show that $S_W^{-1} = \sum_j w_j w_j^T$, and that $w_j^T \hat\mu_k$ is the same for all $k$ when $\lambda_j = 0$. Deduce that LDA with equal priors calls $x$ the class whose mean is nearest in the first $K - 1$ discriminant coordinates.
 :::
 
 ::: exercise exr:clf-separation-limits {level=3}

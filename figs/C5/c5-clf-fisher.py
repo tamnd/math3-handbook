@@ -1,5 +1,5 @@
 """C5, Chapter 5, fig:clf-fisher. The 342 penguins, with the four measurements standardized, on their two
-discriminant coordinates z = (w_1^T x, w_2^T x). The directions are the eigenvectors of W^{-1} B for the eigenvalues
+discriminant coordinates z = (w_1^T x, w_2^T x). The directions are the eigenvectors of S_W^{-1} B for the eigenvalues
 15.02 and 2.32, scaled so that the pooled variance within the species along each is 1: w_1 = (-0.48, 2.05, -1.21,
 -1.04) and w_2 = (2.28, 0.04, -0.19, -1.37). LDA fitted to all 342 penguins misplaces 4, circled: one Adelie called a
 Chinstrap and three Chinstraps called Adelie. The program checks these numbers."""
@@ -33,7 +33,7 @@ ALT = ("A scatter plot of 342 penguins on two axes. The Gentoo crosses form a cl
 @figure("c5-clf-fisher", size=(WIDE, 2.9), aspect="equal", alt=ALT)
 def fisher_plot(c):
     c.axes(-7.5, 6.5, -4.5, 7.5, xlabel="z_1", ylabel="z_2", xticks=[-6, -4, -2, 2, 4, 6], yticks=[-4, -2, 2, 4, 6],
-           over=0.4)
+           over=0.4, halo=("x-6", "x-4", "x2", "x4", "x6"))
     for z, y in zip(Z, Y):
         mark(c, z, y, s=0.11, r=0.9)
     for i in BAD:

@@ -1,6 +1,6 @@
 """C5, Chapter 5, fig:clf-digits-confusion. The confusion matrix of the multinomial logistic model on the digits: the
 1797 digits of 8 by 8 pixels, divided by 16 and split by seed 20260505 into 1200 training and 597 test digits. Newton's
-method with the penalty lambda = 0.1 stops after 8 steps at l = -85.07, from -1200 log 10 = -2763.10. A row is the
+method with the penalty lambda = 0.1 stops after 8 steps at the penalized l = -85.07, from -1200 log 10 = -2763.10. A row is the
 true digit and a column the predicted digit; the diagonal holds the 574 right calls, and the 23 errors are printed off
 it, the largest four fives called nine and three eights called one. The program checks these numbers."""
 

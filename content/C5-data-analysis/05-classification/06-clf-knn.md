@@ -33,11 +33,11 @@ The k-NN regions for $k = 1$, 5 and 25 (left to right) on simulated data (seed 2
 A small $k$ follows the noise of the training set, and a large $k$ averages over regions where $p(x)$ changes. In the limit $k = n$ the rule calls every point the majority class. Even $k = 1$ is not hopeless, as Cover and Hart showed.
 
 ::: proposition prop:clf-cover-hart (Cover and Hart)
-Let the training pairs be independent copies of $(X, Y)$, with two classes and a posterior $p(x)$ that is continuous. As $n \to \infty$, the error rate of the 1-NN classifier tends to $R_{\mathrm{NN}} = E[2 p(X) (1 - p(X))]$, and
+Let the training pairs be independent copies of $(X, Y)$, with two classes, posterior $p(x)$ and any law of $X$ on $\mathbb{R}^p$. As $n \to \infty$, the expected error rate of the 1-NN classifier tends to $R_{\mathrm{NN}} = E[2 p(X) (1 - p(X))]$, and
 $$ R^* \le R_{\mathrm{NN}} \le 2 R^* (1 - R^*) \le 2 R^* . $$
 :::
 
-We do not prove the limit here; @exr:clf-cover-hart derives the bounds from it. The new point and its nearest neighbour have nearly the same posterior, and the rule errs when their two classes, drawn independently, differ. That has probability $2 p (1 - p)$. In the simulation the 1-NN test error 0.2035 lies between $R^* = 0.1444$ and $2 R^* (1 - R^*) = 0.2471$.
+Cover and Hart proved the limit for class densities that are continuous almost everywhere, and the general case is in [@devroye1996, Chapter 5]. We do not prove it here; @exr:clf-cover-hart derives the bounds from it. The new point and its nearest neighbour have nearly the same posterior, and the rule errs when their two classes, drawn independently, differ. That has probability $2 p (1 - p)$. In the simulation the 1-NN test error 0.2035 lies between $R^* = 0.1444$ and $2 R^* (1 - R^*) = 0.2471$.
 
 ## Scaling and dimension
 

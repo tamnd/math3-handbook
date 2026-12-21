@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="233.32pt" height="205.27pt" viewBox="0 0 233.32 205.27">
 <!-- figure c5-clf-digits-confusion from figs/C5/c5-clf-digits-confusion.py, function confusion_plot; fig:clf-digits-confusion -->
-<metadata id="m3-figure">{"name": "c5-clf-digits-confusion", "source": "figs/C5/c5-clf-digits-confusion.py", "function": "confusion_plot", "labels": ["fig:clf-digits-confusion"], "sha256": "68a14891a0d803266a12a7cbb0354be944e14f0736f71bd94540c51c70b07627", "alt": "A ten by ten table with the true digits 0 to 9 down the left and the predicted digits 0 to 9 across the top. The diagonal cells are dark and hold the counts of right calls, from 47 to 64. Most other cells are empty. The off-diagonal cells with errors are shaded and hold small counts; the largest are 4 in row 5, column 9 and 3 in row 8, column 1."}</metadata>
+<metadata id="m3-figure">{"name": "c5-clf-digits-confusion", "source": "figs/C5/c5-clf-digits-confusion.py", "function": "confusion_plot", "labels": ["fig:clf-digits-confusion"], "sha256": "013c74f0f8263fbbe960f24363f29ece8c2877652e5f166e1f1eb71371a04a69", "alt": "A ten by ten table with the true digits 0 to 9 down the left and the predicted digits 0 to 9 across the top. The diagonal cells are dark and hold the counts of right calls, from 47 to 64. Most other cells are empty. The off-diagonal cells with errors are shaded and hold small counts; the largest are 4 in row 5, column 9 and 3 in row 8, column 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

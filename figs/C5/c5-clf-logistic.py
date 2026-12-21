@@ -31,8 +31,8 @@ ALT = ("An S-shaped curve rising from 0 on the left to 1 on the right, crossing 
 
 @figure("c5-clf-logistic", size=(WIDE, 2.2), aspect="auto", alt=ALT)
 def logistic(c):
-    c.axes(LO, HI, 0, 1.08, xlabel=r"\eta", ylabel="", xticks=[-10, -5, 5, 10, 15], yticks=[0.5, 1],
-           origin=(0, 0), over=0.6, halo=("y0.5", "y1"))
+    c.axes(LO, HI, 0, 1.1, xlabel=r"\eta", ylabel="", xticks=[-10, -5, 5, 10, 15], yticks=[0.5, 1],
+           origin=(0, 0), over=0.6, halo=("y0.5", "y1", "x-10", "x-5"))
     c.path([(LO, 1), (HI, 1)], color="light", width=0.4)
     xs = np.linspace(LO, HI, 300)
     c.curve(list(zip(xs, sigmoid(xs))), color="ink")
@@ -40,10 +40,10 @@ def logistic(c):
         if e > HI:
             continue
         if y == 1:
-            c.segment((e, 1.02), (e, 1.08), color="series1", width=0.4)
+            c.segment((e, 1.04), (e, 1.1), color="series1", width=0.4)
         else:
             c.segment((e, 0.0), (e, -0.06), color="series2", width=0.4)
     c.label((-6, sigmoid(-6)), r"\sigma(\eta)", pos="above", size="footnotesize")
-    c.text((LO, 1.05), "malignant", pos="left", size="footnotesize", color="series1")
+    c.text((LO, 1.07), "malignant", pos="left", size="footnotesize", color="series1")
     c.text((LO, -0.03), "benign", pos="left", size="footnotesize", color="series2")
-    c.text((HI, 1.05), f"{FAR} beyond", pos="right", size="footnotesize", color="series1")
+    c.text((HI, 1.07), f"{FAR} beyond", pos="right", size="footnotesize", color="series1")

@@ -17,9 +17,9 @@ title: Solutions
 :::
 
 ::: answer chk:clf-lda
-1. Each pair of classes ties on a line. In general the boundaries are three half-lines from one point. If the three means lie on a line, the boundaries are two parallel lines.
+1. Each pair of classes ties on a line. In general the boundaries are three half-lines from one point. If the three means lie on a line, the boundaries are at most two parallel lines (one if the middle class is never the most probable).
 2. Two means give 20 numbers, two covariance matrices give $2 \cdot 55 = 110$, and one prior gives 1: 131 in all. LDA needs $20 + 55 + 1 = 76$.
-3. Both $w^T B w$ and $w^T W w$ are multiplied by $c^2$. So only the direction of $w_1$ is fixed, and its length is a choice, such as $w_1^T W w_1 = 1$.
+3. Both $w^T B w$ and $w^T S_W w$ are multiplied by $c^2$. So only the direction of $w_1$ is fixed, and its length is a choice, such as $w_1^T S_W w_1 = 1$.
 :::
 
 ::: answer chk:clf-logistic
@@ -79,7 +79,7 @@ the variance of $a_Y$ when $P(Y = k) = p_{ik}$. It is at least 0. In matrix form
 :::
 
 ::: solution exr:clf-first-step-midpoint
-The least squares intercept is $a = \bar r - b^T \bar x$. Here $\bar r = 4 n_1 / n - 2 = 0$ and $\bar x = (\hat\mu_0 + \hat\mu_1) / 2$. So the first step calls class 1 when $b^T \big( x - \frac12 (\hat\mu_0 + \hat\mu_1) \big) > 0$. By @prop:clf-first-step and $W = (n - 2) \hat\Sigma$, the slopes are $b = c' \hat\Sigma^{-1} d$ with $c' > 0$. So the rule is $w^T x - \frac12 (\hat\mu_1 + \hat\mu_0)^T w > 0$ with $w = \hat\Sigma^{-1} d$. This is the LDA rule of @eq:clf-lda-odds, whose term $\log (\hat\pi_1 / \hat\pi_0)$ is 0 for equal sizes.
+The least squares intercept is $a = \bar r - \gamma^T \bar x$. Here $\bar r = 4 n_1 / n - 2 = 0$ and $\bar x = (\hat\mu_0 + \hat\mu_1) / 2$. So the first step calls class 1 when $\gamma^T \big( x - \frac12 (\hat\mu_0 + \hat\mu_1) \big) > 0$. By @prop:clf-first-step and $S_W = (n - 2) \hat\Sigma$, the slopes are $\gamma = c' \hat\Sigma^{-1} d$ with $c' > 0$. So the rule is $w^T x - \frac12 (\hat\mu_1 + \hat\mu_0)^T w > 0$ with $w = \hat\Sigma^{-1} d$. This is the LDA rule of @eq:clf-lda-odds, whose term $\log (\hat\pi_1 / \hat\pi_0)$ is 0 for equal sizes.
 :::
 
 ::: solution exr:clf-auc-small
@@ -114,13 +114,13 @@ By the proof of @thm:clf-bayes-optimal, $1 - R(g) = E[p_{g(X)}(X)]$, so $R(g) - 
 :::
 
 ::: solution exr:clf-fisher-nearest-mean
-With $w_j = L^{-T} v_j$ we have $w_j^T W w_j = v_j^T v_j = 1$, and $\sum_j w_j w_j^T = L^{-T} \big( \sum_j v_j v_j^T \big) L^{-1} = L^{-T} L^{-1} = W^{-1}$. If $\lambda_j = 0$, then $0 = w_j^T B w_j = \sum_k n_k (w_j^T (\hat\mu_k - \bar x))^2$, so $w_j^T \hat\mu_k = w_j^T \bar x$ for all $k$. With equal priors LDA minimizes
+With $w_j = L^{-T} v_j$ we have $w_j^T S_W w_j = v_j^T v_j = 1$, and $\sum_j w_j w_j^T = L^{-T} \big( \sum_j v_j v_j^T \big) L^{-1} = L^{-T} L^{-1} = S_W^{-1}$. If $\lambda_j = 0$, then $0 = w_j^T B w_j = \sum_k n_k (w_j^T (\hat\mu_k - \bar x))^2$, so $w_j^T \hat\mu_k = w_j^T \bar x$ for all $k$. With equal priors LDA minimizes
 $$ (x - \hat\mu_k)^T \hat\Sigma^{-1} (x - \hat\mu_k) = (n - K) \sum_j \big( w_j^T x - w_j^T \hat\mu_k \big)^2 . $$
 The terms with $\lambda_j = 0$ do not depend on $k$. At most $K - 1$ eigenvalues are positive, so the first $K - 1$ coordinates decide.
 :::
 
 ::: solution exr:clf-separation-limits
-The design rows are $(1, -1)$, $(1, 0)$, $(1, 0)$, $(1, 1)$. The vector $b = (0, 1)$ gives $x_i^T b = -1, 0$ on class 0 and $0, 1$ on class 1, so it separates, with equality at the two points $x = 0$. The two points at $x = 0$ have the same $\eta = \beta_0$, one in each class, so their terms sum to $\log \sigma(\beta_0) + \log (1 - \sigma(\beta_0)) \le -2 \log 2$. Hence $\ell \le -2 \log 2$. Along $\beta = (0, t)$ the other two terms tend to 0 and the sum tends to $-2 \log 2$. No maximizer exists by @thm:clf-logistic-existence. Under complete separation by $b$, each term $-\log (1 + e^{-t s_i x_i^T b})$ tends to 0 as $t \to \infty$, and $\ell < 0$ always, so $\sup \ell = 0$.
+The design rows are $(1, -1)$, $(1, 0)$, $(1, 0)$, $(1, 1)$. The vector $b = (0, 1)$ gives $x_i^T b = -1, 0$ on class 0 and $0, 1$ on class 1, so it separates, with equality at the two points $x = 0$. The two points at $x = 0$ have the same $\eta = \beta_0$, one in each class, so their terms sum to $\log \sigma(\beta_0) + \log (1 - \sigma(\beta_0)) \le -2 \log 2$. Hence $\ell \le -2 \log 2$. Along $\beta = (0, t)$ the other two terms tend to 0 and the sum tends to $-2 \log 2$. No maximizer exists by @thm:clf-logistic-existence. No $b$ separates completely: the two points $x = 0$ need $b_0 < 0$ for class 0 and $b_0 > 0$ for class 1. Under complete separation by $b$, each term $-\log (1 + e^{-t s_i x_i^T b})$ tends to 0 as $t \to \infty$, and $\ell < 0$ always, so $\sup \ell = 0$.
 :::
 
 ::: solution exr:clf-auc-ranks
