@@ -64,7 +64,7 @@ Let $r = 3$, with $m_1 \le m_2 \le m_3$, so that $A = 1 - (1/m_1 + 1/m_2 + 1/m_3
 This is **Hurwitz's automorphism theorem** [@hurwitz1893], and $84 (g - 1)$ is the Hurwitz bound. @fig:brc-hurwitz-values shows the values of $A$ for $h = 0$ and $r = 3$. A later chapter shows that the whole group of automorphisms of a surface of genus $g \ge 2$ is finite, so the theorem bounds it.
 
 ::: figure fig:brc-hurwitz-values {fig=g6-brc-hurwitz-values width=0.8}
-The positive values of $A = 1 - (1/m_1 + 1/m_2 + 1/m_3)$ for triples $2 \le m_1 \le m_2 \le m_3$, each plotted at its value on a line from $0$ to $1/6$. The least ones are $1/42$ at $(2, 3, 7)$, $1/24$ at $(2, 3, 8)$, $1/20$ at $(2, 4, 5)$ and $1/12$ at $(3, 3, 4)$, so $|G| = (2g - 2)/A$ is largest for $(2, 3, 7)$.
+The values $0 < A \le 1/6$ of $A = 1 - (1/m_1 + 1/m_2 + 1/m_3)$ for triples $2 \le m_1 \le m_2 \le m_3$, each plotted on a line from $0$ to $1/6$; the values $1/6 - 1/m_3$ of $(2, 3, m_3)$ pile up at $1/6$. The three least are $1/42$ at $(2, 3, 7)$, $1/24$ at $(2, 3, 8)$ and $1/20$ at $(2, 4, 5)$, and the least with $m_1 = 3$ is $1/12$ at $(3, 3, 4)$, so $|G| = (2g - 2)/A$ is largest for $(2, 3, 7)$.
 :::
 
 ## The Klein quartic

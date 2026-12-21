@@ -53,7 +53,7 @@ For $F = y^3 - x^2$ the coefficient $a_0$ is $1$, and $F = F_y = 0$ only at $(0,
 :::
 
 ::: figure fig:brc-puiseux {fig=g6-brc-puiseux width=0.7}
-The three branches of $y = x^{2/3}$ over the circle $|x| = 1$: the real parts of the three values, drawn against the angle $\theta$ of $x$ from $0$ to $2 \pi$. Each branch ends where the next one starts, so one turn of $x$ permutes them cyclically.
+The three branches of $y = x^{2/3}$ over the circle $|x| = 1$: the imaginary parts of the three values, drawn against the angle $\theta$ of $x$ from $0$ to $2 \pi$. Each branch ends where the next one starts, so one turn of $x$ permutes them cyclically.
 :::
 
 ::: check chk:brc-algebraic-functions
