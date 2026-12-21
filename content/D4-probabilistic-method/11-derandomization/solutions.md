@@ -99,6 +99,7 @@ The rest of the proof does not change.
 import Mathlib
 
 open Finset
+open scoped BigOperators
 
 /-- One step of the method of conditional expectations: a weighted average
 of two values with equal weights is at most one of them. -/
@@ -115,7 +116,7 @@ theorem drnd_step {ι : Type*} (s : Finset ι) (hs : s.Nonempty) (f : ι → ℝ
 /-- The root of the tree in the figure is the average of its children. -/
 example : (25 : ℚ) / 8 = (11 / 4 + 7 / 2) / 2 := by norm_num
 ```
-The code was checked with Lean 4.36.0 and Mathlib.
+The code is written for Lean 4.36.0 and Mathlib.
 :::
 
 ::: solution exr:drnd-compute-cut
