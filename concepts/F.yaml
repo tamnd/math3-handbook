@@ -4597,6 +4597,17 @@
   home: F6/12-sheaves/07-shv-images
   prerequisites: [direct-image-sheaf, sheafification, adjunction]
   mathlib: TopCat.Presheaf.pullback
+# F6 Chapter 13: Category theory in Mathlib
+- id: bundled-category
+  term:
+    en: bundled category
+    vi: phạm trù đóng gói
+  forms:
+    en: [bundled categories]
+    vi: [các phạm trù đóng gói]
+  home: F6/13-mathlib/02-ctml-bundled
+  prerequisites: [category, concrete-category, bundled-structure]
+  mathlib: CategoryTheory.Bundled
 # F5 Chapter 2: Turing machines
 - id: turing-machine-model
   term:

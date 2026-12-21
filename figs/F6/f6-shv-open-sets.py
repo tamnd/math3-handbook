@@ -54,7 +54,7 @@ def open_sets(a, b):
     for x, name in enumerate("abc"):
         a.point((x, 0), color="ink")
         a.label((x, 0), name, pos="below", size="small")
-    a.label((1.1, 0.45), r"\{a, b\}", pos="above", color="series2", size="scriptsize")
+    a.label((1.5, 0.3), r"\{a, b\}", pos="right", color="series2", size="scriptsize")
     a.label((2.15, 0.65), r"X", pos="above", color="muted", size="scriptsize")
     a.caption = r"the span space"
     d = Diagram(b)

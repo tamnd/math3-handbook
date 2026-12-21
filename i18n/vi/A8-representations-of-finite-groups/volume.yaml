@@ -11,7 +11,7 @@ chapters:
   - 02-maschke
   - 03-characters-orthogonality
   - 04-character-tables
-  - 05-induction
+  - 05-induction-reciprocity
   - 06-mackey-theory
   - 07-burnside-paqb
   - 08-symmetric-group
@@ -19,6 +19,6 @@ chapters:
   - 10-frobenius-schur
   - 11-modular-representations
 source: content/A8-representations-of-finite-groups/volume.yaml
-source_hash: "73f8cef4"
+source_hash: "ece83fcf"
 translator: agent
 reviewed_by: ""

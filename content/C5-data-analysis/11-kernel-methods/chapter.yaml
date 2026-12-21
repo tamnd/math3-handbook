@@ -1,0 +1,5 @@
+title: Kernel methods
+budget: 30
+concepts: [feature-map, kernel-trick, positive-definite-kernel, gaussian-kernel, reproducing-kernel-hilbert-space, reproducing-property, representer-theorem, kernel-ridge-regression, hinge-loss, soft-margin-svm, kernel-pca, random-fourier-features]
+figures: [c5-krn-opening, c5-krn-kernels, c5-krn-gram, c5-krn-ridge, c5-krn-hinge, c5-krn-svm, c5-krn-svm-rings, c5-krn-tumours, c5-krn-kpca, c5-krn-features]
+sources: [mercer1909, schur1911, bochner1932, aronszajn1950, kimeldorf1971, boser1992, cortes1995, platt1998, scholkopf1998, scholkopf2001, rahimi2007, quinlan1993, street1993, hastie2009, scholkopf2002, berlinet2004]

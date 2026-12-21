@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.77pt" height="77.8pt" viewBox="0 0 301.77 77.8">
-<!-- figure c3-pcd-ilu-pattern from figs/C3/c3-pcd-ilu-pattern.py, function ilu_pattern; no label -->
-<metadata id="m3-figure">{"name": "c3-pcd-ilu-pattern", "source": "figs/C3/c3-pcd-ilu-pattern.py", "function": "ilu_pattern", "labels": [], "sha256": "925866262b95018b0881b82d9f37628218de64d5fc923c4775dc40e7a32ff309", "alt": "Four spy plots of 64 by 64 matrices side by side, for levels 0, 1 and 2 and the exact factors. The first has the five diagonals of A. Fill appears inside the band and grows level by level until the exact factors fill most of the band."}</metadata>
+<!-- figure c3-pcd-ilu-pattern from figs/C3/c3-pcd-ilu-pattern.py, function ilu_pattern; fig:pcd-ilu-pattern -->
+<metadata id="m3-figure">{"name": "c3-pcd-ilu-pattern", "source": "figs/C3/c3-pcd-ilu-pattern.py", "function": "ilu_pattern", "labels": ["fig:pcd-ilu-pattern"], "sha256": "925866262b95018b0881b82d9f37628218de64d5fc923c4775dc40e7a32ff309", "alt": "Four spy plots of 64 by 64 matrices side by side, for levels 0, 1 and 2 and the exact factors. The first has the five diagonals of A. Fill appears inside the band and grows level by level until the exact factors fill most of the band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

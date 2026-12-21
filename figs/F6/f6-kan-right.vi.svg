@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.53pt" height="142.48pt" viewBox="0 0 345.53 142.48">
 <!-- figure f6-kan-right from figs/F6/f6-kan-right.py, function right_fig; fig:kan-right -->
-<metadata id="m3-figure">{"name": "f6-kan-right", "source": "figs/F6/f6-kan-right.py", "function": "right_fig", "labels": ["fig:kan-right"], "sha256": "fdf2735d139f1a907601b5fc14be259c786111921613e420a6700841c8207a9c", "alt": "Left: a triangle of categories. C at the top left, D below it with the arrow K, and E at the right with the arrow F from C. A dashed arrow Ran K F goes from D to E, and a double arrow epsilon sits inside the triangle. Right: a column of three dots over the object 0 and one dot over the object 1, with arrows from each of the three dots to the single dot."}</metadata>
+<metadata id="m3-figure">{"name": "f6-kan-right", "source": "figs/F6/f6-kan-right.py", "function": "right_fig", "labels": ["fig:kan-right"], "sha256": "f3812eb6e75a6c7ac546ec95a2ed5717eaf671c9ddcbada224105ffa8626bc5c", "alt": "Left: a triangle of categories. C at the top left, D below it with the arrow K, and E at the right with the arrow F from C. A dashed arrow Ran K F goes from D to E, and a double arrow epsilon sits inside the triangle. Right: a column of three dots over the object 0 and one dot over the object 1, with arrows from each of the three dots to the single dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -154,15 +154,15 @@
 <use xlink:href="#glyph-1-1" x="91.79" y="35.427"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="82.37" y="95.371"/>
-<use xlink:href="#glyph-2-1" x="87.032" y="95.371"/>
-<use xlink:href="#glyph-2-2" x="90.661" y="95.371"/>
+<use xlink:href="#glyph-2-0" x="83.613" y="99.552"/>
+<use xlink:href="#glyph-2-1" x="88.275" y="99.552"/>
+<use xlink:href="#glyph-2-2" x="91.904" y="99.552"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="94.965" y="97.039"/>
+<use xlink:href="#glyph-3-0" x="96.208" y="101.22"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="101.21" y="95.371"/>
+<use xlink:href="#glyph-1-1" x="102.453" y="99.552"/>
 </g>
 <g fill="#962c8d">
 <use xlink:href="#glyph-1-2" x="56.301" y="64.862"/>

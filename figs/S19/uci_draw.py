@@ -9,9 +9,9 @@ def P(deg, r=1.0):
 
 
 def frame(a, lim=1.4, ticks=True):
-    """Axes from -lim to lim and the unit circle."""
+    """Axes from -lim to lim and the unit circle; the numbers of the axes are on white boxes."""
     t = [-1, 1] if ticks else []
-    a.axes(-lim, lim, -lim, lim, xticks=t, yticks=t, zero="")
+    a.axes(-lim, lim, -lim, lim, xticks=t, yticks=t, zero="", halo=True)   # the circle runs through 1 and -1
     a.circle((0, 0), 1.0, color="muted")
 
 

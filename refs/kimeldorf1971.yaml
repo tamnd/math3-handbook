@@ -1,0 +1,12 @@
+key: kimeldorf1971
+type: article
+authors: [George Kimeldorf, Grace Wahba]
+title: Some results on Tchebycheffian spline functions
+journal: Journal of Mathematical Analysis and Applications
+volume: 33
+number: 1
+year: 1971
+pages: 82-95
+doi: 10.1016/0022-247X(71)90184-3
+open: false
+note: Shows that the smoothing and interpolating splines that minimize a quadratic norm in a reproducing kernel Hilbert space are combinations of the kernel at the data points, the first form of the representer theorem.

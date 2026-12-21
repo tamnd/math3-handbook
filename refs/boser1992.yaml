@@ -1,0 +1,11 @@
+key: boser1992
+type: inproceedings
+authors: [Bernhard E. Boser, Isabelle M. Guyon, Vladimir N. Vapnik]
+title: A training algorithm for optimal margin classifiers
+venue: Proceedings of the Fifth Annual Workshop on Computational Learning Theory (COLT 1992)
+publisher: ACM
+pages: 144-152
+year: 1992
+doi: 10.1145/130385.130401
+open: false
+note: Trains the classifier of widest margin through its dual, with the inner products replaced by a kernel, so that the boundary may be curved. Tested on handwritten digits.

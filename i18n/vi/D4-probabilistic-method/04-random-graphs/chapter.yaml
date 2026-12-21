@@ -1,0 +1,9 @@
+title: "Đồ thị ngẫu nhiên G(n, p) và các ngưỡng đầu tiên của chúng"
+budget: 30
+concepts: [binomial-random-graph, uniform-random-graph, monotone-graph-property, threshold-function, sharp-threshold, balanced-graph, strictly-balanced-graph, giant-component, rado-graph]
+figures: [d4-gnp-opening, d4-gnp-coupling, d4-gnp-thresholds, d4-gnp-density, d4-gnp-isolated, d4-gnp-connectivity, d4-gnp-sparse, d4-gnp-exploration, d4-gnp-giant, d4-gnp-rado]
+sources: [gilbert1959, erdosrenyi1959b, erdosrenyi1960, erdosrenyi1963, erdosrenyi1966, rado1964, bollobas1981, bollobasthomason1987, posa1976, komlosszemeredi1983, jansonluczakrucinski2000, bollobas2001, friezekaronski2015, alon2016]
+source: content/D4-probabilistic-method/04-random-graphs/chapter.yaml
+source_hash: "7ec1d396"
+translator: agent
+reviewed_by: ""

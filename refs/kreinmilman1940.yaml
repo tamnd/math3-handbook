@@ -1,0 +1,12 @@
+key: kreinmilman1940
+type: article
+authors: [Mark Krein, David Milman]
+title: On extreme points of regular convex sets
+journal: Studia Mathematica
+volume: 9
+number: 1
+year: 1940
+pages: 133-138
+doi: 10.4064/sm-9-1-133-138
+open: true
+note: Proves that a convex set in a dual space that is compact for the weak-star topology is the closed convex hull of its extreme points. Verified through the DOI record of the Institute of Mathematics of the Polish Academy of Sciences.

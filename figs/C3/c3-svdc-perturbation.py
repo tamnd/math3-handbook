@@ -47,6 +47,6 @@ def perturbation(c):
         c.point((x - 0.13, SA[i]), r=1.5, color="ink")
         c.point((x + 0.13, SE[i]), r=1.5, color="accent")
     c.label((1.25, SE[0]), r"\sigma_1(A + E)", pos="right", size="footnotesize", color="accent", gap=3)
-    c.label((0.87, SA[0]), r"\sigma_1(A)", pos="below", size="footnotesize", gap=4)
+    c.label((0.87, SA[0]), r"\sigma_1(A)", pos="below left", size="footnotesize", gap=3)
     c.label((4.1, 1.75), r"\sigma_4(A) \pm \lVert E \rVert_2", pos="right", size="footnotesize", color="muted",
             gap=3)

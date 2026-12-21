@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="165pt" height="96.71pt" viewBox="0 0 165 96.71">
 <!-- figure s16-pll-zigzag from figs/S16/s16-pll-sum.py, function zigzag; fig:pll-zigzag -->
-<metadata id="m3-figure">{"name": "s16-pll-zigzag", "source": "figs/S16/s16-pll-sum.py", "function": "zigzag", "labels": ["fig:pll-zigzag"], "sha256": "44563ae6b6f547039515203f6780a08cc1e810c5b9c5f1ae467fee4c84c7d7ea"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pll-zigzag", "source": "figs/S16/s16-pll-sum.py", "function": "zigzag", "labels": ["fig:pll-zigzag"], "sha256": "944a0733e06e4ba725523c44d53448be3a98664cfee2a70025aa7bb631aab441"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

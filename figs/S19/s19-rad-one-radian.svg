@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="155.06pt" height="154.56pt" viewBox="0 0 155.06 154.56">
 <!-- figure s19-rad-one-radian from figs/S19/s19-rad-one-radian.py, function one; fig:rad-one-radian -->
-<metadata id="m3-figure">{"name": "s19-rad-one-radian", "source": "figs/S19/s19-rad-one-radian.py", "function": "one", "labels": ["fig:rad-one-radian"], "sha256": "1f04957d9d9bcfab23811716ea681e21c506fd00cc0aa14c81facae5579989ed", "alt": "A circle with the centre O and the radius r. Two radii make an angle of 1 radian at O. The arc between their ends is drawn thick, and it is labelled r, the same as the two radii."}</metadata>
+<metadata id="m3-figure">{"name": "s19-rad-one-radian", "source": "figs/S19/s19-rad-one-radian.py", "function": "one", "labels": ["fig:rad-one-radian"], "sha256": "ca36a3e445322ab48638f1ff7c62e28fb27cdc1e81a4a68dd7cdc6883c1521ed", "alt": "A circle with the centre O and the radius r. Two radii make an angle of 1 radian at O. The arc between their ends is drawn thick, and it is labelled r, the same as the two radii."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

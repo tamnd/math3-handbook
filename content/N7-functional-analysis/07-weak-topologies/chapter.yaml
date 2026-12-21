@@ -1,0 +1,5 @@
+title: "Weak and weak-star topologies and the Banach-Alaoglu theorem"
+budget: 34
+concepts: [weak-topology-normed, weak-convergence-normed, weakly-compact, closed-convex-hull, mazur-lemma, weak-star-topology, polar-set, banach-alaoglu-theorem, goldstine-theorem, eberlein-smulian-theorem, extreme-point-convex, krein-milman-theorem]
+figures: [n7-wtop-opening, n7-wtop-sin, n7-wtop-neighbourhood, n7-wtop-mazur, n7-wtop-dirac, n7-wtop-alaoglu, n7-wtop-goldstine, n7-wtop-extreme, n7-wtop-krein-milman, n7-wtop-ball-c0]
+sources: [hilbert1906, riesz1909, helly1912, banach1932, mazur1933, tychonoff1935, goldstine1938, alaoglu1940, kreinmilman1940, debranges1959, folland1999, brezis2011, albiackalton2016, mathlib2026]

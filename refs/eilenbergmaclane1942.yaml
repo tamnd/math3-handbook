@@ -1,0 +1,12 @@
+key: eilenbergmaclane1942
+type: article
+authors: [Samuel Eilenberg, Saunders Mac Lane]
+title: Group extensions and homology
+journal: Annals of Mathematics
+volume: 43
+number: 4
+year: 1942
+pages: 757-831
+doi: 10.2307/1968966
+open: false
+note: Classifies the extensions of abelian groups by the group Ext and shows that the same group gives the cohomology of a space with coefficients.

@@ -1,0 +1,10 @@
+key: goebelkirk1990
+type: book
+authors: [Kazimierz Goebel, W. A. Kirk]
+title: Topics in Metric Fixed Point Theory
+publisher: Cambridge University Press, Cambridge
+year: 1990
+isbn: 978-0-521-38289-2
+doi: 10.1017/CBO9780511526152
+open: false
+note: A graduate text on fixed points of nonexpansive maps. It studies the modulus of convexity of a Banach space, shows that the pairs of unit vectors at the distance epsilon give it, and finds its values for the spaces l^p and L^p.

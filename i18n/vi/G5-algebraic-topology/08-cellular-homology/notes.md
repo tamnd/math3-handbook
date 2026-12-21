@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G5-algebraic-topology/08-cellular-homology/notes.md
-source_hash: "0a604525"
+source_hash: "86afe4cd"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Hopf đã đưa bậc đi xa hơn nhiều. Năm 1926, ông chứng tỏ rằng b
 
 ## Đi tiếp từ đây
 
-Chương 9 đối ngẫu hóa phức xích tế bào thành phức đối xích tế bào, với các ma trận biên chuyển vị, và tìm đối đồng điều của $\mathbb{R}P^n$ và của các không gian thấu kính từ các ô của @sec:cell-computations. Ở đó xấp xỉ tế bào cũng chứng tỏ rằng $H^1(X; \mathbb{Z})$ là tập các lớp đồng luân của các ánh xạ $X \to S^1$. Chương 10 đặt một phép nhân lên đối đồng điều và tìm vành của $\mathbb{C}P^n$, mà các nhóm của nó đến từ @prop:cell-cpn. Chương 11 chứng minh đối ngẫu Poincaré cho các đa tạp đóng, điều giải thích tính đối xứng của các số Betti của các mặt và của các không gian xạ ảnh có số chiều lẻ. Chương 12 chứng minh định lý điểm bất động Lefschetz, trong đó số Lefschetz của ánh xạ đồng nhất là đặc trưng Euler của @def:cell-euler, và nó chứng minh @cor:cell-spheres-homotopy bằng xấp xỉ đơn hình.
+Chương 9 đối ngẫu hóa phức xích tế bào thành phức đối xích tế bào, với các ma trận biên chuyển vị, và tìm đối đồng điều của $\mathbb{R}P^n$ và của các không gian thấu kính từ các ô của @sec:cell-computations. Ở đó phép nâng và phép mở rộng qua các ô cũng chứng tỏ rằng $H^1(X; \mathbb{Z})$ là nhóm các lớp đồng luân của các ánh xạ $X \to S^1$. Chương 10 đặt một phép nhân lên đối đồng điều và tìm vành của $\mathbb{C}P^n$, mà các nhóm của nó đến từ @prop:cell-cpn. Chương 11 chứng minh đối ngẫu Poincaré cho các đa tạp đóng, điều giải thích tính đối xứng của các số Betti của các mặt và của các không gian xạ ảnh có số chiều lẻ. Chương 12 chứng minh định lý điểm bất động Lefschetz, trong đó số Lefschetz của ánh xạ đồng nhất là đặc trưng Euler của @def:cell-euler, và nó chứng minh @cor:cell-spheres-homotopy bằng xấp xỉ đơn hình.
 
 Trong Mathlib [@mathlib2026], `HomologicalComplex.eulerChar` là tổng đan dấu các hạng của một phức xích hữu hạn các môđun, tức đặc trưng Euler của @def:cell-euler áp dụng cho phức xích tế bào với hệ số hữu tỉ. Tổng đan dấu các hạng của đồng điều là `HomologicalComplex.homologyEulerChar`, cả hai đều nằm trong tệp `Algebra/Homology/EulerCharacteristic.lean`. Bước đi từ cái này sang cái kia là định lý hạng và số khuyết, `LinearMap.finrank_range_add_finrank_ker`, mà @exr:cell-lean-rank-nullity dùng đến. Các phức CW là `Topology.RelCWComplex` và `Topology.CWComplex`. Bậc của một ánh xạ giữa các mặt cầu, đồng điều tế bào và định lý xấp xỉ tế bào hiện chưa có trong Mathlib.
 

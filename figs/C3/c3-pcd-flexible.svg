@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.67pt" height="136.37pt" viewBox="0 0 299.67 136.37">
-<!-- figure c3-pcd-flexible from figs/C3/c3-pcd-flexible.py, function flexible; no label -->
-<metadata id="m3-figure">{"name": "c3-pcd-flexible", "source": "figs/C3/c3-pcd-flexible.py", "function": "flexible", "labels": [], "sha256": "585082e51726adaffc17322b5b8d80d45bd2040de1ceb552b75b5cfbc30c16ea", "alt": "A plot on a log scale of the GMRES residual against the outer step from 0 to 20. GMRES with ILU(0) reaches 10^{-8} at step 15. Flexible GMRES with five inner ILU(0) GMRES steps needs 5 outer steps, and with five plain inner steps it needs 19."}</metadata>
+<!-- figure c3-pcd-flexible from figs/C3/c3-pcd-flexible.py, function flexible; fig:pcd-flexible -->
+<metadata id="m3-figure">{"name": "c3-pcd-flexible", "source": "figs/C3/c3-pcd-flexible.py", "function": "flexible", "labels": ["fig:pcd-flexible"], "sha256": "585082e51726adaffc17322b5b8d80d45bd2040de1ceb552b75b5cfbc30c16ea", "alt": "A plot on a log scale of the GMRES residual against the outer step from 0 to 20. GMRES with ILU(0) reaches 10^{-8} at step 15. Flexible GMRES with five inner ILU(0) GMRES steps needs 5 outer steps, and with five plain inner steps it needs 19."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

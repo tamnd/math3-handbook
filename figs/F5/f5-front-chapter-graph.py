@@ -19,9 +19,10 @@ PARTS = {
                                                        "14 Time, P and NP"]),
 }
 PART_OF = {n: p for p, (_, chs) in PARTS.items() for n in (int(c.split()[0]) for c in chs)}
-# The chapters that each chapter uses (the "Prerequisites" of its index in the plan).
-USES = {2: [1], 3: [1], 4: [1, 2, 3], 5: [3, 4], 6: [1, 4], 7: [2, 6], 8: [6, 7], 9: [3, 4, 8], 10: [8, 9],
-        11: [7, 8, 10], 12: [6, 9], 13: [1, 8, 9], 14: [2, 7, 10]}
+# The chapters that each chapter uses: the chapters whose statements its sections cite, as merged.
+USES = {2: [1], 3: [1], 4: [1, 2, 3], 5: [1, 3, 4], 6: [1, 2, 3, 4], 7: [1, 2, 6], 8: [4, 5, 6, 7], 9: [1, 6, 7, 8],
+        10: [1, 3, 4, 6, 7, 8, 9], 11: [1, 6, 7, 8, 9, 10], 12: [1, 2, 6, 7, 8, 9, 10, 11], 13: [1, 6, 8, 9],
+        14: [1, 2, 4, 6, 7, 8, 10, 12]}
 assert all(u < c for c, us in USES.items() for u in us)   # no cycle among the chapters
 ORDER = ["I", "II", "III", "IV"]
 USED = {(PART_OF[u], PART_OF[c]) for c, us in USES.items() for u in us if PART_OF[u] != PART_OF[c]}

@@ -3605,6 +3605,92 @@
     vi: [phác thảo]
   home: C5/10-random-projections/06-jll-sketch
   prerequisites: [subspace-embedding, least-squares-solution, residual]
+- id: feature-map
+  term:
+    en: feature map
+    vi: ánh xạ đặc trưng
+  forms:
+    en: [feature maps, feature space]
+  home: C5/11-kernel-methods/01-krn-opening
+  prerequisites: [inner-product-space]
+- id: kernel-trick
+  term:
+    en: kernel trick
+    vi: thủ thuật hạch
+  home: C5/11-kernel-methods/01-krn-opening
+  prerequisites: [feature-map, inner-product]
+- id: positive-definite-kernel
+  term:
+    en: positive definite kernel
+    vi: hạch xác định dương
+  forms:
+    en: [positive definite kernels]
+  home: C5/11-kernel-methods/02-krn-kernels
+  prerequisites: [symmetric-matrix, positive-semidefinite]
+- id: gaussian-kernel
+  term:
+    en: Gaussian kernel
+    vi: hạch Gauss
+  forms:
+    en: [Gaussian kernels]
+  home: C5/11-kernel-methods/02-krn-kernels
+  prerequisites: [positive-definite-kernel, exponential-function, euclidean-distance]
+- id: reproducing-kernel-hilbert-space
+  term:
+    en: reproducing kernel Hilbert space
+    vi: không gian Hilbert hạch tái sinh
+  forms:
+    en: [reproducing kernel Hilbert spaces, RKHS]
+  home: C5/11-kernel-methods/03-krn-rkhs
+  prerequisites: [positive-definite-kernel, inner-product-space, completion]
+- id: reproducing-property
+  term:
+    en: reproducing property
+    vi: tính chất tái sinh
+  home: C5/11-kernel-methods/03-krn-rkhs
+  prerequisites: [reproducing-kernel-hilbert-space]
+- id: representer-theorem
+  term:
+    en: representer theorem
+    vi: định lý biểu diễn
+  home: C5/11-kernel-methods/04-krn-representer
+  prerequisites: [reproducing-kernel-hilbert-space, orthogonal-projection]
+- id: kernel-ridge-regression
+  term:
+    en: kernel ridge regression
+    vi: hồi quy ridge hạch
+  home: C5/11-kernel-methods/04-krn-representer
+  prerequisites: [representer-theorem, ridge-regression]
+- id: hinge-loss
+  term:
+    en: hinge loss
+    vi: hàm mất mát bản lề
+  forms:
+    en: [hinge losses]
+  home: C5/11-kernel-methods/05-krn-svm
+  prerequisites: [support-vector-machine]
+- id: soft-margin-svm
+  term:
+    en: soft-margin support vector machine
+    vi: máy vectơ hỗ trợ lề mềm
+  forms:
+    en: [soft-margin support vector machines]
+  home: C5/11-kernel-methods/05-krn-svm
+  prerequisites: [support-vector-machine, hinge-loss, reproducing-kernel-hilbert-space]
+- id: kernel-pca
+  term:
+    en: kernel principal component analysis
+    vi: phân tích thành phần chính hạch
+  forms:
+    en: [kernel PCA, kernel principal components]
+  home: C5/11-kernel-methods/06-krn-kpca
+  prerequisites: [principal-direction, positive-definite-kernel, double-centring]
+- id: random-fourier-features
+  term:
+    en: random Fourier features
+    vi: đặc trưng Fourier ngẫu nhiên
+  home: C5/11-kernel-methods/07-krn-random-features
+  prerequisites: [gaussian-kernel, normal-distribution, uniform-distribution, expected-value]
 - id: effective-degrees-of-freedom
   term:
     en: effective degrees of freedom

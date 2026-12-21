@@ -1,0 +1,9 @@
+title: "Bảng đặc trưng"
+budget: 30
+concepts: [character-table, column-orthogonality, kernel-of-character, lifted-character, class-algebra-constants, burnside-dixon-algorithm]
+figures: [a8-ctab-opening, a8-ctab-columns, a8-ctab-kernels, a8-ctab-dihedral, a8-ctab-d4-q8, a8-ctab-a4, a8-ctab-icosahedron, a8-ctab-a5, a8-ctab-class-algebra, a8-ctab-dixon]
+sources: [frobenius1896b, burnside1911, dixon1967, serre1977, fultonharris1991, jamesliebeck2001, isaacs1976, mathlib2026]
+source: content/A8-representations-of-finite-groups/04-character-tables/chapter.yaml
+source_hash: "c6d48cef"
+translator: agent
+reviewed_by: ""

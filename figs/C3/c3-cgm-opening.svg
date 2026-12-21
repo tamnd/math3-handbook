@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.29pt" height="150.77pt" viewBox="0 0 299.29 150.77">
 <!-- figure c3-cgm-opening from figs/C3/c3-cgm-opening.py, function opening; fig:cgm-opening -->
-<metadata id="m3-figure">{"name": "c3-cgm-opening", "source": "figs/C3/c3-cgm-opening.py", "function": "opening", "labels": ["fig:cgm-opening"], "sha256": "fb4fe822ebf22f31daeeac1bcbad7c9c1d8efdf18591aa1b2965cefe1189196c", "alt": "A plot on a log scale of the energy norm of the error of CG against the step k from 0 to 200, for grids of 15, 31 and 63 points a side. Each curve lies under a dashed straight bound line of its own. The curves fall below 10^{-6} at steps 42, 83 and 166, and they bend down while the bound lines stay straight."}</metadata>
+<metadata id="m3-figure">{"name": "c3-cgm-opening", "source": "figs/C3/c3-cgm-opening.py", "function": "opening", "labels": ["fig:cgm-opening"], "sha256": "16b103268a22d2a16127d1c6f3c2af89c282eb6ea4ff0be13dba1a27cb64b6e2", "alt": "A plot on a log scale of the energy norm of the error of CG against the step k from 0 to 200, for grids of 15, 31 and 63 points a side. Each curve lies under a dashed straight bound line of its own. The curves fall below 10^{-6} at steps 42, 83 and 166, and they bend down while the bound lines stay straight."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -189,14 +189,14 @@
 <use xlink:href="#glyph-1-1" x="56.981" y="53.533"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-4" x="170.762" y="110.825"/>
+<use xlink:href="#glyph-1-4" x="135.182" y="114.524"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-5" x="178.642" y="110.825"/>
+<use xlink:href="#glyph-1-5" x="143.062" y="114.524"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-6" x="186.005" y="110.825"/>
-<use xlink:href="#glyph-1-2" x="189.702" y="110.825"/>
+<use xlink:href="#glyph-1-6" x="150.424" y="114.524"/>
+<use xlink:href="#glyph-1-2" x="154.122" y="114.524"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="261.455" y="81.265"/>

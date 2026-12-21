@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="199.89pt" height="104.02pt" viewBox="0 0 199.89 104.02">
 <!-- figure s16-pll-exterior-angle from figs/S16/s16-pll-sum.py, function exterior_angle; fig:pll-exterior-angle -->
-<metadata id="m3-figure">{"name": "s16-pll-exterior-angle", "source": "figs/S16/s16-pll-sum.py", "function": "exterior_angle", "labels": ["fig:pll-exterior-angle"], "sha256": "44563ae6b6f547039515203f6780a08cc1e810c5b9c5f1ae467fee4c84c7d7ea"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pll-exterior-angle", "source": "figs/S16/s16-pll-sum.py", "function": "exterior_angle", "labels": ["fig:pll-exterior-angle"], "sha256": "944a0733e06e4ba725523c44d53448be3a98664cfee2a70025aa7bb631aab441"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

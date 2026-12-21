@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.68pt" height="168.64pt" viewBox="0 0 298.68 168.64">
-<!-- figure c4-nest-chebyshev from figs/C4/c4-nest-chebyshev.py, function chebyshev; no label -->
-<metadata id="m3-figure">{"name": "c4-nest-chebyshev", "source": "figs/C4/c4-nest-chebyshev.py", "function": "chebyshev", "labels": [], "sha256": "49056358e84e4ba56e8e85d763e4c75daea7310446b21808e356184ebdf92365", "alt": "Two curves over lambda from 0 to 100, both equal to 1 at lambda = 0. The gradient polynomial (1 - lambda/100)^8 starts near 0.92 at lambda = 1 and falls slowly to 0 at lambda = 100. The Chebyshev polynomial drops to 0.386 at lambda = 1 and then waves between -0.386 and 0.386 on the shaded band over [1, 100], touching these levels nine times."}</metadata>
+<!-- figure c4-nest-chebyshev from figs/C4/c4-nest-chebyshev.py, function chebyshev; fig:nest-chebyshev -->
+<metadata id="m3-figure">{"name": "c4-nest-chebyshev", "source": "figs/C4/c4-nest-chebyshev.py", "function": "chebyshev", "labels": ["fig:nest-chebyshev"], "sha256": "49056358e84e4ba56e8e85d763e4c75daea7310446b21808e356184ebdf92365", "alt": "Two curves over lambda from 0 to 100, both equal to 1 at lambda = 0. The gradient polynomial (1 - lambda/100)^8 starts near 0.92 at lambda = 1 and falls slowly to 0 at lambda = 100. The Chebyshev polynomial drops to 0.386 at lambda = 1 and then waves between -0.386 and 0.386 on the shaded band over [1, 100], touching these levels nine times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -102,6 +102,7 @@
 <path clip-rule="nonzero" d="M 14 0 L 279 0 L 279 168.28 L 14 168.28 Z M 14 0 "/>
 </clipPath>
 </defs>
+<path fill="#e3dfef" d="M 31.95 154.22 L 263.19 154.22 L 263.19 74.17 L 31.95 74.17 Z M 31.95 154.22 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 34.75 -112.19 L 299.12 -112.19 " transform="matrix(0.998, 0, 0, -0.998, -5.08, 2.239)"/>
 <path fill="#1f2328" d="M 295.24 114.2 L 292.67 113.27 L 293.52 114.2 L 292.67 115.13 Z M 295.24 114.2 "/>
 <g clip-path="url(#clip-0)">
@@ -109,7 +110,6 @@
 </g>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 34.75 -164.16 L 34.75 -2.58 " transform="matrix(0.998, 0, 0, -0.998, -5.08, 2.239)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.94 L 1.68 0 L 0.82 -0.93 Z M 3.4 0 " transform="matrix(0, -0.998, -0.998, 0, 29.599, 6.365)"/>
-<path fill="#e3dfef" d="M 31.95 154.22 L 263.19 154.22 L 263.19 74.17 L 31.95 74.17 Z M 31.95 154.22 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 37.1 -113.7 L 37.1 -110.72 " transform="matrix(0.998, 0, 0, -0.998, -5.08, 2.239)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 151.8 -113.7 L 151.8 -110.72 " transform="matrix(0.998, 0, 0, -0.998, -5.08, 2.239)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 268.84 -113.7 L 268.84 -110.72 " transform="matrix(0.998, 0, 0, -0.998, -5.08, 2.239)"/>

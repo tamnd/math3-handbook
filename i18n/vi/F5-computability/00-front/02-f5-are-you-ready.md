@@ -1,14 +1,14 @@
 ---
 title: Bạn đã sẵn sàng chưa?
 source: content/F5-computability/00-front/02-f5-are-you-ready.md
-source_hash: "adc25765"
+source_hash: "23179200"
 translator: agent
 reviewed_by: ""
 ---
 
 Bài kiểm tra này kiểm tra các kỹ năng mà cuốn sách dùng từ F1 Chứng minh và F2 Logic. Bài có 15 câu hỏi. Hãy làm bằng bút chì và không dùng máy tính. Phần lớn mọi người cần khoảng 45 phút. Đáp án nằm ở cuối sách, trong @sec:f5-answers, và mỗi đáp án nêu tên mục dạy kỹ năng đó.
 
-Nếu bạn làm đúng 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn làm sai một câu, hãy đọc mục mà đáp án của câu đó nêu tên trước khi bạn tới chương của cuốn sách này cần đến nó. Các câu 1 đến 5 cần từ Chương 1 trở đi. Các câu 6 và 7 cần cho các Chương 7 và 14. Các câu 8 đến 10 cần cho các Chương 7 đến 9. Các câu 11 đến 15 cần cho các Chương 9, 10 và 13.
+Nếu bạn làm đúng 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn làm sai một câu, hãy đọc mục mà đáp án của câu đó nêu tên trước khi bạn tới chương của cuốn sách này cần đến nó. Các câu 1 đến 5 cần từ Chương 1 trở đi. Các câu 6 và 7 cần cho các Chương 1 và 14. Các câu 8 đến 10 cần cho các Chương 7 đến 9. Các câu 11 đến 15 cần cho các Chương 9, 10 và 13, và các câu 12 và 13 cũng cần cho các Chương 1 và 3.
 
 ## Quy nạp, đệ quy và đếm
 
