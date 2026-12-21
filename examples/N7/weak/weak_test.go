@@ -26,18 +26,18 @@ func TestPairingsUnitVectors(t *testing.T) {
 }
 
 func TestEmpiricalIrrational(t *testing.T) {
-	alpha := math.Sqrt2
+	theta := math.Sqrt2
 	for _, n := range []int{100, 1000, 10000} {
-		c := Empirical(5, n, 0, alpha)
+		c := Empirical(5, n, 0, theta)
 		for k := 1; k <= 5; k++ {
-			bound := 1 / (float64(n) * math.Abs(math.Sin(math.Pi*float64(k)*alpha)))
+			bound := 1 / (float64(n) * math.Abs(math.Sin(math.Pi*float64(k)*theta)))
 			if math.Abs(c[k-1]) > bound+1e-12 {
 				t.Errorf("n = %d: c_%d = %v above the bound %v", n, k, c[k-1], bound)
 			}
 		}
 		t.Logf("n = %d: c = %.5f", n, c)
 	}
-	if c := Empirical(1, 10000, 0, alpha); math.Abs(c[0]) >= 1e-3 {
+	if c := Empirical(1, 10000, 0, theta); math.Abs(c[0]) >= 1e-3 {
 		t.Errorf("c_1 after 10^4 steps = %v, want below 1e-3", c[0])
 	}
 }
@@ -52,7 +52,7 @@ func TestEmpiricalRational(t *testing.T) {
 	if math.Abs(c[4]-1) > 1e-9 {
 		t.Errorf("c_5 = %v, want 1", c[4])
 	}
-	t.Logf("alpha = 2/5: c = %.5f", c)
+	t.Logf("theta = 2/5: c = %.5f", c)
 }
 
 func TestHullSquare(t *testing.T) {

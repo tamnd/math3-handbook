@@ -2,7 +2,7 @@
 title: The weak-star topology
 ---
 
-The dual $X^*$ of a normed space is a normed space, so it has its own weak topology, the initial topology of all $\Phi \in X^{**}$. A smaller family of functionals on $X^*$ is the image $J(X)$ of the canonical embedding (@def:hahn-bidual): the evaluations $f \mapsto f(x)$ at the points $x \in X$. It gives a coarser topology, and that topology has more compact sets.
+The dual $X^*$ of a normed space is a normed space, so it has its own weak topology, the initial topology of all $\xi \in X^{**}$. A smaller family of functionals on $X^*$ is the image $J(X)$ of the canonical embedding (@def:hahn-bidual): the evaluations $f \mapsto f(x)$ at the points $x \in X$. It gives a coarser topology, and that topology has more compact sets.
 
 ::: definition def:wtop-weak-star (Weak-star topology)
 Let $X$ be a normed space. The **weak-star topology** of $X^*$ is the initial topology of the maps $f \mapsto f(x)$, for $x \in X$. A net $(f_\alpha)$ in $X^*$ converges weak-star to $f$ if $f_\alpha(x) \to f(x)$ for each $x \in X$.
@@ -14,7 +14,7 @@ with $x_1, \dots, x_n \in X$ and $\varepsilon > 0$ form a basis of the weak-star
 
 The weak-star topology is Hausdorff. If $f \ne g$ in $X^*$, then $f(x) \ne g(x)$ for some $x \in X$, and the sets $V(f; x; \varepsilon)$ and $V(g; x; \varepsilon)$ are disjoint for $\varepsilon = \frac12 |f(x) - g(x)|$. Each map $f \mapsto f(x)$ is $J x \in X^{**}$, so it is continuous for the weak topology of $X^*$. Hence the weak-star topology is coarser than the weak topology of $X^*$, which is coarser than the norm topology. If $J(X) = X^{**}$, then the weak and the weak-star topologies of $X^*$ are equal.
 
-The two topologies differ on $\ell^1 = c_0^*$ (@sec:bop-dual). The unit vectors $e_n \in \ell^1$ act on $x \in c_0$ by $e_n(x) = x_n$, which tends to $0$. So $e_n \to 0$ weak-star. But $b = (1, 1, \ldots) \in \ell^\infty = (\ell^1)^*$ (@thm:bop-dual-ell1) gives $\sum_k b_k (e_n)_k = 1$ for each $n$. So $(e_n)$ does not tend weakly to $0$ in $\ell^1$. By Schur's theorem it has no weak limit at all, since it has no limit in norm.
+The two topologies differ on $\ell^1 = c_0^*$ (@sec:bop-dual). The unit vectors $e_n \in \ell^1$ act on $x \in c_0$ by $e_n(x) = x_n$, which tends to $0$. So $e_n \to 0$ weak-star. In the weak topology of $\ell^1$ the sequence $(e_n)$ has no limit, as @exr:wtop-unit-vectors shows. So the weak-star topology of $\ell^1$ is strictly coarser than its weak topology.
 
 ## Measures
 
@@ -55,7 +55,7 @@ The polar is the intersection of the sets $\{ f : |f(x)| \le 1 \}$ for $x \in A$
 A weak-star closed convex set of $X^*$ is separated from each point outside it by a point of $X$, not only by a point of $X^{**}$. Let $C \subseteq X^*$ be convex and weak-star closed, and let $f_0 \in X^* \setminus C$. Then there is an $x \in X$ with
 $$ \sup_{f \in C} f(x) < f_0(x) . $$ {#eq:wtop-separation}
 
-To see this, take a basic set $V(f_0; x_1, \dots, x_n; \varepsilon)$ that misses $C$. Let $T f = (f(x_1), \dots, f(x_n))$, a linear map from $X^*$ to $\mathbb{R}^n$. Then $T(C)$ is convex, and its points are at the distance at least $\varepsilon$ from $T f_0$ in the max norm. So $T f_0$ is not in the closure $D$ of $T(C)$, which is closed and convex. @thm:hahn-separation-strict in $\mathbb{R}^n$, with the sets $D$ and $\{ T f_0 \}$, gives numbers $a_1, \dots, a_n$ with $\sup_{y \in D} \sum_i a_i y_i < \sum_i a_i f_0(x_i)$. The point $x = \sum_i a_i x_i$ satisfies @eq:wtop-separation, since $f(x) = \sum_i a_i f(x_i)$.
+To see this, take a basic set $V(f_0; x_1, \dots, x_n; \varepsilon)$ that misses $C$. Let $Q f = (f(x_1), \dots, f(x_n))$, a linear map from $X^*$ to $\mathbb{R}^n$. Then $Q(C)$ is convex, and its points are at the distance at least $\varepsilon$ from $Q f_0$ in the max norm. So $Q f_0$ is not in the closure $D$ of $Q(C)$, which is closed and convex. @thm:hahn-separation-strict in $\mathbb{R}^n$, with the sets $D$ and $\{ Q f_0 \}$, gives numbers $a_1, \dots, a_n$ with $\sup_{y \in D} \sum_i a_i y_i < \sum_i a_i f_0(x_i)$. The point $x = \sum_i a_i x_i$ satisfies @eq:wtop-separation, since $f(x) = \sum_i a_i f(x_i)$.
 
 ::: check chk:wtop-weak-star
 1. Let $f_n = n e_n$ in $\ell^1 = c_0^*$. Does $(f_n)$ converge weak-star? Is it bounded?

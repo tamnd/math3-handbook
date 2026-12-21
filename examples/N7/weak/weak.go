@@ -8,7 +8,7 @@
 // is the coordinate k of the vector x_n and y has finitely many coordinates.
 //
 // Empirical returns c_k = (1/n) sum_{j < n} cos(2 pi k x_j) for k = 1, ..., m,
-// where x_0 is given and x_{j+1} = x_j + alpha modulo 1. These are the
+// where x_0 is given and x_{j+1} = x_j + theta modulo 1. These are the
 // pairings of the empirical measure of the orbit with cos(2 pi k x).
 //
 // Hull returns the extreme points of the convex hull of a finite set of
@@ -38,8 +38,8 @@ func Pairings(m int, y []float64, x func(n, k int) float64) []float64 {
 }
 
 // Empirical returns c_1, ..., c_m for the first n points of the orbit of x0
-// under the rotation by alpha.
-func Empirical(m, n int, x0, alpha float64) []float64 {
+// under the rotation by theta.
+func Empirical(m, n int, x0, theta float64) []float64 {
 	// region empirical
 	c := make([]float64, m)
 	x := x0
@@ -47,7 +47,7 @@ func Empirical(m, n int, x0, alpha float64) []float64 {
 		for k := 1; k <= m; k++ {
 			c[k-1] += math.Cos(2 * math.Pi * float64(k) * x)
 		}
-		x += alpha
+		x += theta
 		x -= math.Floor(x)
 	}
 	for k := range c {

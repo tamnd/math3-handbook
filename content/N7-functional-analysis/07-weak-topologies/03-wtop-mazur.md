@@ -40,7 +40,7 @@ Now expand the square of the norm of the sum. Each of the $m$ diagonal terms is 
 $$ \Big\lVert \sum_{k=1}^m x_{n_k} \Big\rVert^2 \le m M^2 + 2 \sum_{k=2}^m (k - 1) \cdot \frac{1}{k - 1} \le m (M^2 + 2) . $$
 Divide by $m^2$. The norm of the average is at most $\sqrt{(M^2 + 2)/m}$, and it tends to $0$. This proves @eq:wtop-banach-saks.
 
-The subsequence is necessary. In $\ell^2$ let $x_n = e_j$ for $2^{j - 1} \le n < 2^j$, so that $e_j$ appears $2^{j - 1}$ times. For each $y \in \ell^2$, $\langle x_n, y \rangle = y_j \to 0$, so $x_n \rightharpoonup 0$. The sum of the first $N = 2^J - 1$ terms is $\sum_{j=1}^{J} 2^{j - 1} e_j$. Its norm is at least $2^{J - 1} > N/2$. So the averages of the whole sequence have norms above $\frac12$ along these $N$, and they do not tend to $0$.
+The subsequence is necessary. In $\ell^2$ let $x_n = e_j$ for $2^{j - 1} \le n < 2^j$, so that $e_j$ appears $2^{j - 1}$ times. For each $y \in \ell^2$, $\langle x_n, y \rangle = y_j \to 0$, so $x_n \rightharpoonup 0$. The sum of the first $N = 2^r - 1$ terms is $\sum_{j=1}^{r} 2^{j - 1} e_j$. Its norm is at least $2^{r - 1} > N/2$. So the averages of the whole sequence have norms above $\frac12$ along these $N$, and they do not tend to $0$.
 
 The proof uses the inner product, and the averages of a subsequence need not converge in a general Banach space. Mazur's lemma holds in each normed space, but it asks for convex combinations with weights that depend on the sequence.
 
@@ -65,9 +65,7 @@ In particular, if $x_n \rightharpoonup x$, then $\lVert x \rVert \le \liminf_n \
 The set in part 1 is convex, since $\varphi$ is convex, and it is closed in norm, since $\varphi$ is continuous and $A$ is closed. So it is weakly closed by @thm:wtop-mazur. For part 2, $A$ is weakly closed, so $x \in A$. Let $L = \liminf_n \varphi(x_n)$ and suppose $\varphi(x) > L$. Choose $c$ with $L < c < \varphi(x)$. Infinitely many $x_n$ lie in the weakly closed set $\{ \varphi \le c \}$, and these $x_n$ form a subsequence that tends weakly to $x$. So $\varphi(x) \le c$, which is false. The norm is convex and continuous on $A = X$.
 :::
 
-The inequality can be strict: $e_n \rightharpoonup 0$ in $\ell^2$, and $\lVert 0 \rVert = 0 < 1$. A weak limit can lose norm, and it cannot gain any. In a Hilbert space the loss decides convergence in norm. If $x_n \rightharpoonup x$ and $\lVert x_n \rVert \to \lVert x \rVert$, then
-$$ \lVert x_n - x \rVert^2 = \lVert x_n \rVert^2 - 2 \langle x_n, x \rangle + \lVert x \rVert^2 \to \lVert x \rVert^2 - 2 \lVert x \rVert^2 + \lVert x \rVert^2 = 0 . $$ {#eq:wtop-hilbert-norms}
-@exr:wtop-norms shows that this fails in $c_0$.
+The inequality can be strict: $e_n \rightharpoonup 0$ in $\ell^2$, and $\lVert 0 \rVert = 0 < 1$. A weak limit can lose norm, and it cannot gain any. In a Hilbert space the loss decides convergence in norm: if $x_n \rightharpoonup x$ and $\lVert x_n \rVert \to \lVert x \rVert$, then $\lVert x_n - x \rVert \to 0$. @exr:wtop-norms proves this, and shows that it fails in $c_0$.
 
 ::: check chk:wtop-mazur
 1. Is the closed half-space $\{ x \in \ell^2 : x_1 + x_2 \le 1 \}$ weakly closed? Is the unit sphere of $\ell^2$ weakly closed?

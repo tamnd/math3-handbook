@@ -2,7 +2,7 @@
 
 A is the convex hull of the unit disc and the point p = (2.6, 0). The tangents from p touch the circle at the angles
 +-theta with cos(theta) = 1/2.6. The extreme points of A are p and the far arc from theta to 360 - theta degrees. For
-the functional l(x) = cos(theta) x_1 + sin(theta) x_2 the largest value on A is 1, taken on the segment from the
+the functional psi(x) = cos(theta) x_1 + sin(theta) x_2 the largest value on A is 1, taken on the segment from the
 tangent point to p. The program checks these facts on samples of the disc.
 """
 
@@ -26,7 +26,7 @@ HULL = ARC + [tuple(P)]
 
 ALT = ("Two panels. Left: a shaded set shaped like an ice cream cone lying on its side: a disc and a point to its "
        "right, joined by two tangent segments. The point and the far arc of the circle are drawn thick. Right: the "
-       "same set with an arrow for a functional l and dashed parallel level lines of l; the last level line touches "
+       "same set with an arrow for a functional psi and dashed parallel level lines of psi; the last level line touches "
        "the set along the upper tangent segment, which is drawn thick, with dots at its two ends.")
 
 
@@ -45,9 +45,9 @@ def krein_milman(left, right):
         base = lev * L
         right.segment(tuple(base - 1.6 * d), tuple(base + 1.6 * d), color="muted", width=0.4, dash="dashed")
     right.arrow((0, 0), tuple(0.6 * L), color="ink", width=0.7)
-    right.label(tuple(0.6 * L), r"\ell", pos="above left", size="scriptsize", gap=2)
+    right.label(tuple(0.6 * L), r"\psi", pos="above left", size="scriptsize", gap=2)
     right.segment(tuple(T), tuple(P), color="ink", width=2.0)
     right.point(tuple(T), r=2.0, color="ink")
     right.point(tuple(P), r=2.0, color="ink")
-    right.label(tuple((T + P) / 2), r"A_\ell", pos="above right", size="scriptsize", color="ink", gap=2)
-    right.caption = r"the face $A_\ell$ where $\ell$ is largest"
+    right.label(tuple((T + P) / 2), r"A_\psi", pos="above right", size="scriptsize", color="ink", gap=2)
+    right.caption = r"the face $A_\psi$ where $\psi$ is largest"

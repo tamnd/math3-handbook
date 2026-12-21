@@ -55,23 +55,23 @@ Let $X$ be a normed space, and let $A$ be a nonempty convex set that is compact 
 ::: proof
 Let $E$ be the space with the topology of the theorem, and let $\Lambda$ be $X^*$ in the first case and the set of the maps $f \mapsto f(x)$ with $x \in X$ in the second case. We use three facts.
 
-- Each $\ell \in \Lambda$ is linear and continuous on $E$, and addition and multiplication by scalars are continuous on $E$. So the closure of a convex set is convex, as in Section 7.3, with nets in place of sequences.
-- If $p \ne q$ in $E$, some $\ell \in \Lambda$ has $\ell(p) \ne \ell(q)$ (Sections 7.2 and 7.4).
-- If $C \subseteq E$ is convex and closed in $E$, and $p \notin C$, some $\ell \in \Lambda$ has $\ell(p) > \sup_C \ell$. In the second case this is @eq:wtop-separation. In the first case $C$ is closed in norm, since the weak topology is coarser, and @cor:hahn-closed-convex applies. It rests on @thm:hahn-separation-strict.
+- Each $\psi \in \Lambda$ is linear and continuous on $E$, and addition and multiplication by scalars are continuous on $E$. So the closure of a convex set is convex, as in Section 7.3, with nets in place of sequences.
+- If $p \ne q$ in $E$, some $\psi \in \Lambda$ has $\psi(p) \ne \psi(q)$ (Sections 7.2 and 7.4).
+- If $C \subseteq E$ is convex and closed in $E$, and $p \notin C$, some $\psi \in \Lambda$ has $\psi(p) > \sup_C \psi$. In the second case this is @eq:wtop-separation. In the first case $C$ is closed in norm, since the weak topology is coarser, and @cor:hahn-closed-convex applies. It rests on @thm:hahn-separation-strict.
 
 Call a nonempty closed set $F \subseteq A$ a face of $A$ if $y, z \in A$, $0 < t < 1$ and $(1 - t) y + t z \in F$ give $y, z \in F$. A face $\{ u \}$ with one point is the same as an extreme point $u$.
 
-Step 1. Let $F$ be a face and $\ell \in \Lambda$. The closed subset $F$ of $A$ is compact, so $\ell$ has a largest value $M$ on $F$, and $F_\ell = \{ u \in F : \ell(u) = M \}$ is nonempty and closed. It is a face. If $(1 - t) y + t z \in F_\ell$ with $y, z \in A$, then $y, z \in F$, so $\ell(y), \ell(z) \le M$, and $(1 - t) \ell(y) + t \ell(z) = M$ gives $\ell(y) = \ell(z) = M$.
+Step 1. Let $F$ be a face and $\psi \in \Lambda$. The closed subset $F$ of $A$ is compact, so $\psi$ has a largest value $M$ on $F$, and $F_\psi = \{ u \in F : \psi(u) = M \}$ is nonempty and closed. It is a face. If $(1 - t) y + t z \in F_\psi$ with $y, z \in A$, then $y, z \in F$, so $\psi(y), \psi(z) \le M$, and $(1 - t) \psi(y) + t \psi(z) = M$ gives $\psi(y) = \psi(z) = M$.
 
-Step 2. Order the faces by inclusion. The intersection of a chain of faces is nonempty, by the finite intersection property of the closed sets of the compact space $A$ (@thm:tcpt-fip), and it is a face. By Zorn's lemma (@thm:cho-zorn), with the order reversed, there is a minimal face $F$. If $F$ had two points $p \ne q$, take $\ell \in \Lambda$ with $\ell(p) < \ell(q)$. The face $F_\ell$ of step 1 lies in $F$ and misses $p$, against the minimality of $F$. So $F = \{ u \}$, and $u$ is an extreme point of $A$.
+Step 2. Order the faces by inclusion. The intersection of a chain of faces is nonempty, by the finite intersection property of the closed sets of the compact space $A$ (@thm:tcpt-fip), and it is a face. By Zorn's lemma (@thm:cho-zorn), with the order reversed, there is a minimal face $F$. If $F$ had two points $p \ne q$, take $\psi \in \Lambda$ with $\psi(p) < \psi(q)$. The face $F_\psi$ of step 1 lies in $F$ and misses $p$, against the minimality of $F$. So $F = \{ u \}$, and $u$ is an extreme point of $A$.
 
-Step 3. Let $B$ be the closure of $\operatorname{conv}(\operatorname{ext} A)$ in $E$. It is convex, and $B \subseteq A$, since $A$ is convex and closed in the Hausdorff space $E$ (@thm:tcpt-compact-closed). Suppose that $p \in A \setminus B$, and take $\ell \in \Lambda$ with $\ell(p) > \sup_B \ell$. The face $A_\ell$ of step 1 is compact and convex. Step 2, applied to $A_\ell$ in place of $A$, gives an extreme point $u$ of $A_\ell$. It is an extreme point of $A$: if $u = (1 - t) y + t z$ with $y, z \in A$, then $y, z \in A_\ell$, since $A_\ell$ is a face of $A$, so $y = z = u$. Thus $u \in B$. But $\ell(u) = \max_A \ell \ge \ell(p) > \sup_B \ell$, which is false. So $B = A$.
+Step 3. Let $A_0$ be the closure of $\operatorname{conv}(\operatorname{ext} A)$ in $E$. It is convex, and $A_0 \subseteq A$, since $A$ is convex and closed in the Hausdorff space $E$ (@thm:tcpt-compact-closed). Suppose that $p \in A \setminus A_0$, and take $\psi \in \Lambda$ with $\psi(p) > \sup_{A_0} \psi$. The face $A_\psi$ of step 1 is compact and convex. Step 2, applied to $A_\psi$ in place of $A$, gives an extreme point $u$ of $A_\psi$. It is an extreme point of $A$: if $u = (1 - t) y + t z$ with $y, z \in A$, then $y, z \in A_\psi$, since $A_\psi$ is a face of $A$, so $y = z = u$. Thus $u \in A_0$. But $\psi(u) = \max_A \psi \ge \psi(p) > \sup_{A_0} \psi$, which is false. So $A_0 = A$.
 :::
 
 @fig:wtop-krein-milman shows the steps for a set in the plane. With the Banach-Alaoglu theorem, the theorem applies to $\overline{B}_{X^*}$ for each normed space $X$. In a reflexive space it applies to $\overline{B}_X$ by @thm:wtop-reflexive-ball.
 
 ::: figure fig:wtop-krein-milman {fig=n7-wtop-krein-milman width=0.95}
-Left: the convex hull $A$ of a disc and a point outside it. Its extreme points are the point and the far arc of the circle, drawn thick, and $A$ is their convex hull. Right: a functional $\ell$, its level lines, and the face $A_\ell$ where $\ell$ is largest on $A$. Here $A_\ell$ is a segment of the boundary, and its two ends are extreme points of $A$.
+Left: the convex hull $A$ of a disc and a point outside it. Its extreme points are the point and the far arc of the circle, drawn thick, and $A$ is their convex hull. Right: a functional $\psi$, its level lines, and the face $A_\psi$ where $\psi$ is largest on $A$. Here $A_\psi$ is a segment of the boundary, and its two ends are extreme points of $A$.
 :::
 
 ## Extreme points of some unit balls
@@ -83,12 +83,14 @@ Let $K$ be a compact Hausdorff space. The extreme points of $\overline{B}_{C(K)^
 ::: proof
 Let $\delta_t = \frac12 (\mu + \nu)$ with $|\mu|(K), |\nu|(K) \le 1$. Then $1 = \frac12 (\mu(\{t\}) + \nu(\{t\}))$ with $|\mu(\{t\})|, |\nu(\{t\})| \le 1$, so $\mu(\{t\}) = \nu(\{t\}) = 1$. Then $|\mu|(K \setminus \{t\}) \le 1 - 1 = 0$, so $\mu = \delta_t$, and in the same way $\nu = \delta_t$. So $\delta_t$ is extreme, and so is $-\delta_t$.
 
-Conversely, let $\mu$ be extreme. If $|\mu|(K) < 1$, then $\mu$ is the midpoint of $\mu \pm \varepsilon \delta_s$ for any $s \in K$ and $\varepsilon = 1 - |\mu|(K)$. So $|\mu|(K) = 1$. Let $U$ be open, and suppose that $a = |\mu|(U)$ has $0 < a < 1$. Let $\mu_U(E) = \mu(E \cap U)$, and define $\mu_{K \setminus U}$ in the same way. Then
+Conversely, let $\mu$ be extreme. If $|\mu|(K) < 1$, then $\mu$ is the midpoint of $\mu \pm \varepsilon \delta_s$ for any $s \in K$ and $\varepsilon = 1 - |\mu|(K)$. So $|\mu|(K) = 1$. Let $U$ be open, and suppose that $a = |\mu|(U)$ has $0 < a < 1$. Let $\mu_U(D) = \mu(D \cap U)$ for the Borel sets $D$, and define $\mu_{K \setminus U}$ in the same way. Then
 $$ \mu = a \, \frac{\mu_U}{a} + (1 - a) \, \frac{\mu_{K \setminus U}}{1 - a} , $$
 and the two measures on the right have norm $1$ and are different. So each open set has $|\mu|(U) \in \{ 0, 1 \}$. If each point of $K$ had an open neighbourhood $U$ with $|\mu|(U) = 0$, finitely many of them would cover $K$, and $|\mu|(K) = 0$. So some $t$ has $|\mu|(U) = 1$ for each open $U \ni t$. The measure $|\mu|$ is outer regular (@def:rmk-radon), so $|\mu|(\{t\}) = 1$ and $|\mu|(K \setminus \{t\}) = 0$. Hence $\mu = \mu(\{t\}) \, \delta_t$ with $|\mu(\{t\})| = 1$.
 :::
 
-By @thm:wtop-alaoglu and @thm:wtop-krein-milman, $\overline{B}_{C(K)^*}$ is the weak-star closure of the combinations $\sum_i c_i \delta_{t_i}$ with $\sum_i |c_i| \le 1$. So each signed measure of total variation at most $1$ is a weak-star limit of measures with finitely many atoms, as the Riemann sums of Section 7.4 are for Lebesgue measure.
+For complex scalars the same proof shows that the extreme points are the measures $a \, \delta_t$ with $t \in K$, $a \in \mathbb{C}$ and $|a| = 1$. In the first part, $1$ is an extreme point of the closed unit disc of $\mathbb{C}$, so again $\mu(\{t\}) = \nu(\{t\}) = 1$.
+
+By @thm:wtop-alaoglu and @thm:wtop-krein-milman, $\overline{B}_{C(K)^*}$ is the weak-star closure of the combinations $\sum_i b_i \delta_{t_i}$ with $\sum_i |b_i| \le 1$. So each signed measure of total variation at most $1$ is a weak-star limit of measures with finitely many atoms, as the Riemann sums of Section 7.4 are for Lebesgue measure.
 
 ::: proposition prop:wtop-c0-not-dual (Spaces that are not duals)
 1. For each normed space $Y$, the ball $\overline{B}_{Y^*}$ has an extreme point.
@@ -97,16 +99,14 @@ By @thm:wtop-alaoglu and @thm:wtop-krein-milman, $\overline{B}_{C(K)^*}$ is the 
 :::
 
 ::: proof
-Part 1 follows from @thm:wtop-alaoglu and @thm:wtop-krein-milman. For $c_0$, part 2 is in @sec:bsp-isomorphism: a point $x$ of the ball has $|x_N| < \frac12$ for some $N$, and it is the midpoint of $x \pm \frac12 e_N$. @fig:wtop-ball-c0 shows these points. In $L^1[0, 1]$, let $\lVert f \rVert_1 < 1$. Then $f$ is the midpoint of $f \pm \varepsilon \mathbb{1}$ with $\varepsilon = 1 - \lVert f \rVert_1$. Let $\lVert f \rVert_1 = 1$. The function $F(s) = \int_0^s |f|$ is continuous, with $F(0) = 0$ and $F(1) = 1$, so $F(s) = \frac12$ for some $s$. Let $g = 2 f \mathbb{1}_{[0, s]}$ and $h = 2 f \mathbb{1}_{(s, 1]}$. Then $\lVert g \rVert_1 = \lVert h \rVert_1 = 1$, $g \ne h$, and $f = \frac12 (g + h)$.
+Part 1 follows from @thm:wtop-alaoglu and @thm:wtop-krein-milman. For $c_0$, part 2 is proved in @sec:bsp-isomorphism, and @fig:wtop-ball-c0 recalls the argument. In $L^1[0, 1]$, let $\lVert f \rVert_1 < 1$. Then $f$ is the midpoint of the functions $f + \varepsilon$ and $f - \varepsilon$, with the constant $\varepsilon = 1 - \lVert f \rVert_1$. Let $\lVert f \rVert_1 = 1$. The function $I(s) = \int_0^s |f|$ is continuous, with $I(0) = 0$ and $I(1) = 1$, so $I(s) = \frac12$ for some $s$. Let $f_1 = 2 f \mathbb{1}_{[0, s]}$ and $f_2 = 2 f \mathbb{1}_{(s, 1]}$, with the indicator functions of the two intervals. Then $\lVert f_1 \rVert_1 = \lVert f_2 \rVert_1 = 1$, $f_1 \ne f_2$, and $f = \frac12 (f_1 + f_2)$.
 
-For part 3, an isometric isomorphism $T$ of $Z$ onto $Y^*$ maps $\overline{B}_Z$ onto $\overline{B}_{Y^*}$ and keeps convex combinations. So it maps extreme points to extreme points, and parts 1 and 2 show that $Z$ is neither $c_0$ nor $L^1[0, 1]$.
+For part 3, an isometric isomorphism $V$ of $Z$ onto $Y^*$ maps $\overline{B}_Z$ onto $\overline{B}_{Y^*}$ and keeps convex combinations. So it maps extreme points to extreme points, and parts 1 and 2 show that $Z$ is neither $c_0$ nor $L^1[0, 1]$.
 :::
 
 ::: figure fig:wtop-ball-c0 {fig=n7-wtop-ball-c0 width=0.95}
 A point $x$ of the unit ball of $c_0$, drawn by its first twelve coordinates, which tend to $0$. At a place $N$ with $|x_N| < \frac12$, the points $x + \frac12 e_N$ and $x - \frac12 e_N$ differ from $x$ only in the coordinate $N$, and they stay in the ball. So $x$ is the midpoint of a segment in the ball.
 :::
-
-The space $c_0$ is isomorphic to $c$ (@prop:bsp-c-c0), but the ball of $c$ has extreme points (@exr:wtop-ball-c). So the test by extreme points depends on the norm, and it is a test for isometric isomorphisms only.
 
 ## De Branges's proof of the Stone-Weierstrass theorem
 
@@ -117,11 +117,11 @@ Let $K$ be a compact Hausdorff space, and let $\mathcal{A}$ be a subalgebra of $
 :::
 
 ::: proof
-Let $S$ be the set of the $\mu \in \overline{B}_{C(K)^*}$ with $\int g \, d\mu = 0$ for each $g \in \mathcal{A}$. It is convex and weak-star closed, so it is weak-star compact by @thm:wtop-alaoglu. Suppose that $\mathcal{A}$ is not dense, and let $u \notin \overline{\mathcal{A}}$. By @cor:hahn-closed-convex there is an $f \in C(K)^*$ with $\sup_{\overline{\mathcal{A}}} f < f(u)$. Since $\overline{\mathcal{A}}$ is a subspace, $f = 0$ on it, so $f / \lVert f \rVert$ is a point of $S$ other than $0$. By @thm:wtop-krein-milman, $S$ is not the closure of $\operatorname{conv} \{ 0 \}$, so $S$ has an extreme point $\mu \ne 0$. Then $|\mu|(K) = 1$, since otherwise $\mu$ lies inside the segment from $0$ to $\mu / |\mu|(K)$ in $S$.
+Let $W$ be the set of the $\mu \in \overline{B}_{C(K)^*}$ with $\int g \, d\mu = 0$ for each $g \in \mathcal{A}$. It is convex and weak-star closed, so it is weak-star compact by @thm:wtop-alaoglu. Suppose that $\mathcal{A}$ is not dense, and let $u \notin \overline{\mathcal{A}}$. By @cor:hahn-closed-convex there is an $f \in C(K)^*$ with $\sup_{\overline{\mathcal{A}}} f < f(u)$. Since $\overline{\mathcal{A}}$ is a subspace, $f = 0$ on it, so $f / \lVert f \rVert$ is a point of $W$ other than $0$. By @thm:wtop-krein-milman, $W$ is not the closure of $\operatorname{conv} \{ 0 \}$, so $W$ has an extreme point $\mu \ne 0$. Then $|\mu|(K) = 1$, since otherwise $\mu$ lies inside the segment from $0$ to $\mu / |\mu|(K)$ in $W$.
 
-Let $h \in \mathcal{A}$ with $\lVert h \rVert_\infty \le 1$, and let $g = \frac14 (h + 2)$, so $g \in \mathcal{A}$ and $\frac14 \le g \le \frac34$. Let $a = \int g \, d|\mu|$, so $\frac14 \le a \le \frac34$. The measures $\mu_1 = g \mu / a$ and $\mu_2 = (1 - g) \mu / (1 - a)$ have norm $1$, by @prop:radn-density-parts. They lie in $S$, since $\int k g \, d\mu = 0$ for $k \in \mathcal{A}$, as $k g \in \mathcal{A}$. And $\mu = a \mu_1 + (1 - a) \mu_2$. Since $\mu$ is extreme, $\mu_1 = \mu$, so $(g - a) \mu = 0$ and $\int |g - a| \, d|\mu| = 0$. Thus $|\mu|$ is $0$ on the open set $\{ g \ne a \}$, where $h$ differs from the constant $4 a - 2$.
+Let $h \in \mathcal{A}$ with $\lVert h \rVert_\infty \le 1$, and let $g = \frac14 (h + 2)$, so $g \in \mathcal{A}$ and $\frac14 \le g \le \frac34$. Let $a = \int g \, d|\mu|$, so $\frac14 \le a \le \frac34$. The measures $\mu_1 = g \mu / a$ and $\mu_2 = (1 - g) \mu / (1 - a)$ have norm $1$, by @prop:radn-density-parts. They lie in $W$, since $\int v g \, d\mu = 0$ for $v \in \mathcal{A}$, as $v g \in \mathcal{A}$. And $\mu = a \mu_1 + (1 - a) \mu_2$. Since $\mu$ is extreme, $\mu_1 = \mu$, so $(g - a) \mu = 0$ and $\int |g - a| \, d|\mu| = 0$. Thus $|\mu|$ is $0$ on the open set $\{ g \ne a \}$, where $h$ differs from the constant $4 a - 2$.
 
-For each such $h$, let $c_h = 4 a - 2$, and let $F$ be the set of the points $t$ with $h(t) = c_h$ for each such $h$. The complement of $F$ is a union of open sets of $|\mu|$-measure $0$. Each compact subset of the complement lies in finitely many of them, so it has measure $0$, and $|\mu|(K \setminus F) = 0$ by inner regularity (@def:rmk-radon). So $F$ is not empty. Each $h$ is constant on $F$, and $\mathcal{A}$ separates points, so $F = \{ t \}$ for one point $t$. Then $|\mu| = \delta_t$, and $\mu = \pm \delta_t$. But $1 \in \mathcal{A}$ and $\int 1 \, d\mu = \pm 1 \ne 0$. This contradiction shows that $\mathcal{A}$ is dense.
+For each such $h$, let $r_h = 4 a - 2$, and let $P$ be the set of the points $t$ with $h(t) = r_h$ for each such $h$. The complement of $P$ is a union of open sets of $|\mu|$-measure $0$. Each compact subset of the complement lies in finitely many of them, so it has measure $0$, and $|\mu|(K \setminus P) = 0$ by inner regularity (@def:rmk-radon). So $P$ is not empty. Each $h$ is constant on $P$, and $\mathcal{A}$ separates points, so $P = \{ t \}$ for one point $t$. Then $|\mu| = \delta_t$, and $\mu = \pm \delta_t$. But $1 \in \mathcal{A}$ and $\int 1 \, d\mu = \pm 1 \ne 0$. This contradiction shows that $\mathcal{A}$ is dense.
 :::
 
 The proof finds no approximation. It shows that a functional that vanishes on $\mathcal{A}$ vanishes on $C(K)$, and the extreme points make the measure simple enough to see this. N3 needed a compact metric space, and this proof works on each compact Hausdorff space.

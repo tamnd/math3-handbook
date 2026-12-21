@@ -14,7 +14,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\overline{B}_X$ | the closed unit ball of a normed space $X$ | @sec:wtop-weak |
+| $\overline{B}_X$ | the closed unit ball of a normed space $X$ | @sec:weak-topologies |
 | $x_n \rightharpoonup x$ | $x_n$ tends weakly to $x$ | @sec:wtop-weak |
 | $\overline{\operatorname{conv}} A$ | the closed convex hull of $A$ | @sec:wtop-mazur |
 | $\delta_t$ | the Dirac measure at $t$, the functional $u \mapsto u(t)$ on $C(K)$ | @sec:wtop-weak-star |
