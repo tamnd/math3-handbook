@@ -3958,6 +3958,95 @@
     vi: lưới đàn hồi
   home: C5/04-ridge-lasso/07-rgl-recovery
   prerequisites: [lasso, ridge-regression, soft-thresholding]
+# C5 Data Analysis, Chapter 5
+- id: confusion-matrix
+  term:
+    en: confusion matrix
+    vi: ma trận nhầm lẫn
+  forms:
+    en: [confusion matrices]
+  home: C5/05-classification/01-clf-opening
+  prerequisites: [false-positive]
+- id: bayes-classifier
+  term:
+    en: Bayes classifier
+    vi: bộ phân loại Bayes
+  forms:
+    en: [Bayes error]
+    vi: [sai số Bayes]
+  home: C5/05-classification/02-clf-bayes
+  prerequisites: [conditional-probability, bayes-risk, loss-function]
+- id: linear-discriminant-analysis
+  term:
+    en: linear discriminant analysis
+    vi: phân tích biệt thức tuyến tính
+  forms:
+    en: [LDA]
+    vi: [LDA]
+  home: C5/05-classification/03-clf-lda
+  prerequisites: [bayes-classifier, multivariate-normal-distribution, sample-covariance, mahalanobis-distance]
+- id: quadratic-discriminant-analysis
+  term:
+    en: quadratic discriminant analysis
+    vi: phân tích biệt thức bậc hai
+  forms:
+    en: [QDA]
+    vi: [QDA]
+  home: C5/05-classification/03-clf-lda
+  prerequisites: [bayes-classifier, multivariate-normal-distribution, sample-covariance]
+- id: fisher-discriminant
+  term:
+    en: Fisher's linear discriminant
+    vi: biệt thức tuyến tính Fisher
+  forms:
+    en: [Fisher's discriminant, discriminant coordinates]
+  home: C5/05-classification/03-clf-lda
+  prerequisites: [rayleigh-quotient, cholesky-factorization, eigenvalue]
+- id: logistic-regression-model
+  term:
+    en: logistic regression model
+    vi: mô hình hồi quy logistic
+  forms:
+    en: [logistic regression models, logistic model]
+    vi: [mô hình logistic]
+  home: C5/05-classification/04-clf-logistic
+  prerequisites: [logistic-function, maximum-likelihood-estimator, log-likelihood, odds-school]
+- id: softmax-function
+  term:
+    en: softmax function
+    vi: hàm softmax
+  forms:
+    en: [softmax]
+    vi: [softmax]
+  home: C5/05-classification/05-clf-irls
+  prerequisites: [log-sum-exp]
+- id: multinomial-logistic-model
+  term:
+    en: multinomial logistic model
+    vi: mô hình logistic đa thức
+  forms:
+    en: [multinomial logistic regression]
+    vi: [hồi quy logistic đa thức]
+  home: C5/05-classification/05-clf-irls
+  prerequisites: [softmax-function, logistic-regression-model]
+- id: k-nearest-neighbour-classifier
+  term:
+    en: k-nearest neighbour classifier
+    vi: bộ phân loại k láng giềng gần nhất
+  forms:
+    en: [k-NN, nearest neighbour rule]
+    vi: [k-NN]
+  home: C5/05-classification/06-clf-knn
+  prerequisites: [euclidean-distance, bayes-classifier]
+- id: roc-curve
+  term:
+    en: ROC curve
+    vi: đường cong ROC
+  forms:
+    en: [ROC curves, AUC, area under the ROC curve]
+    vi: [AUC, diện tích dưới đường cong ROC]
+  home: C5/05-classification/07-clf-roc
+  prerequisites: [test-sensitivity, test-specificity, false-positive]
 - id: training-error
   term:
     en: training error

@@ -1,14 +1,14 @@
 ---
 title: Ghi chú
 source: content/N3-real-analysis/09-baire/notes.md
-source_hash: "6dc0536e"
+source_hash: "06293365"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Karl Weierstrass trình bày hàm liên tục không có đạo hàm của ông trước Viện Hàn lâm Berlin ngày 18 tháng 7 năm 1872. Ông không tự công bố nó. Paul du Bois-Reymond in hàm và chứng minh vào năm 1875, trong một bài báo phân loại các hàm theo dáng điệu của chúng trên các khoảng nhỏ [@duboisreymond1875]. Chứng minh của @prop:baire-weierstrass-function là chứng minh của Weierstrass, với điều kiện $ab > 1 + \tfrac{3\pi}{2}$ của ông cho một số nguyên lẻ $b$. Teiji Takagi đưa ra ví dụ đơn giản hơn bằng các sóng răng cưa trong một ghi chú dài hai trang năm 1903 [@takagi1903]. Pieter Allaart và Kiko Kawamura tổng quan các công trình sau này về hàm đó [@allaart2012]. Godfrey Harold Hardy bỏ được điều kiện phụ vào năm 1916. Ông chứng minh rằng $W$ không có đạo hàm hữu hạn mỗi khi $ab \ge 1$, và rằng nó thỏa mãn cận của @exr:baire-holder [@hardy1916].
+Karl Weierstrass trình bày hàm liên tục không có đạo hàm của ông trước Viện Hàn lâm Berlin ngày 18 tháng 7 năm 1872. Ông không tự công bố nó. Paul du Bois-Reymond in hàm và chứng minh vào năm 1875 [@duboisreymond1875]. Chứng minh của @prop:baire-weierstrass-function là chứng minh của Weierstrass, với điều kiện $ab > 1 + \tfrac{3\pi}{2}$ của ông cho một số nguyên lẻ $b$. Teiji Takagi đưa ra ví dụ đơn giản hơn bằng các sóng răng cưa trong một ghi chú dài hai trang năm 1903 [@takagi1903]. Pieter Allaart và Kiko Kawamura tổng quan các công trình sau này về hàm đó [@allaart2012]. Godfrey Harold Hardy bỏ được điều kiện phụ vào năm 1916. Ông chứng minh rằng $W$ không có đạo hàm hữu hạn mỗi khi $ab \ge 1$, và rằng nó thỏa mãn cận của @exr:baire-holder [@hardy1916].
 
 Định lý của chương có hai nguồn gốc. Năm 1897, William Fogg Osgood chứng minh rằng một dãy hàm liên tục hội tụ tại mỗi điểm của một khoảng thì bị chặn trên một khoảng con nào đó. Chứng minh của ông dùng một dạng của định lý cho đường thẳng thực [@osgood1897]. René Baire chứng minh định lý trong $\mathbb{R}^n$ trong luận án năm 1899 của ông. Ông đặt tên cho các tập thuộc phạm trù thứ nhất và thứ hai, nghiên cứu các giới hạn của các hàm liên tục, và chứng minh @thm:baire-class-one cùng chiều ngược lại của @exr:baire-class-one-closed [@baire1899]. Năm 1881, khi còn là sinh viên ở Pisa, Vito Volterra đã chỉ ra rằng không hàm nào trên đường thẳng liên tục đúng tại các số hữu tỉ (@cor:baire-no-rational-continuity) [@oconnor2013v].
 

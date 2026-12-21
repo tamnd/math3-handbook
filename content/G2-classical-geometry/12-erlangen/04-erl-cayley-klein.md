@@ -2,7 +2,7 @@
 title: Cayley-Klein geometries
 ---
 
-In Chapter 10 the central projection $\kappa(x) = (x_1 / x_3, x_2 / x_3)$ mapped $\mathbf{H}^2$ onto the open unit disc and its lines onto chords (@sec:hyb-parallels). Now we read this picture inside $\mathbb{RP}^2$. The disc is the inside of a conic, the motions are projective maps, and the distance is made from a cross ratio. Cayley found the distance in 1859 [@cayley1859], and Klein saw in 1871 that it gives the hyperbolic plane [@klein1871].
+In Chapter 10 the central projection $\kappa(x) = (x_1 / x_3, x_2 / x_3)$ mapped $\mathbf{H}^2$ onto the open unit disc and its lines onto chords (@sec:hyb-parallels). Now we read this picture inside $\mathbb{RP}^2$, with a distance made from a cross ratio. Cayley found this distance in 1859 [@cayley1859], and Klein saw in 1871 that it gives the hyperbolic plane [@klein1871].
 
 Throughout, $\langle x, y \rangle = x_1 y_1 + x_2 y_2 - x_3 y_3$ is the Lorentz form and $J = \operatorname{diag}(1, 1, -1)$ its matrix. The conic $C = \{[x] : \langle x, x \rangle = 0\}$ of @def:pmap-projective-conic is the unit circle of the chart $z \ne 0$. It has no point on the line $z = 0$, since $x_3 = 0$ and $x_1^2 + x_2^2 = 0$ give $x = 0$.
 
@@ -20,7 +20,7 @@ and $d_K(P, P) = 0$.
 
 Exchanging $A$ and $B$ inverts the cross ratio (@thm:pmap-six-values), which changes only the sign of the logarithm, so $d_K$ does not depend on the names of the ends. If $A, P, Q, B$ lie in this order with the coordinates $a < p < q < b$ along the line, then by @lem:pmap-cross-ratio-coordinates
 $$(A, B; P, Q) = \frac{(p - a)(b - q)}{(b - p)(q - a)},$$
-a number between $0$ and $1$. As $Q$ moves toward $B$, the factor $b - q$ tends to $0$, and the distance grows without bound. The circle $C$ is infinitely far away, though the disc has the diameter $2$ in the chart.
+a number between $0$ and $1$. As $Q$ moves toward $B$, the factor $b - q$ tends to $0$, and the distance grows without bound.
 
 ::: figure fig:erl-klein-model {fig=g2-erl-klein-model width=0.55}
 The Klein model. The chord through $P = (-0.2, 0.1)$ and $Q = (0.5, 0.3)$ ends at $A$ and $B$ on the circle $C$. The cross ratio $(A, B; P, Q)$ is $0.196$, so $d_K(P, Q) = \tfrac12 \left| \log 0.196 \right| = 0.815$.
@@ -86,7 +86,7 @@ $$-\log (A, B; P, Q) = \log \frac{q - a}{p - a} + \log \frac{b - p}{b - q} = \lo
 Here $p - a = |PA|$ and $b - q = |QB|$ lie between $R - c$ and $R + c$, since $A$ and $B$ lie on the circle of radius $R$. So $R / (p - a) \to 1$, and since $\log(1 + s) / s \to 1$ as $s \to 0$, the first term times $R/2$ tends to $\delta / 2$. The second term does the same, and the sum tends to $\delta$.
 :::
 
-The map $u \mapsto u / R$ keeps cross ratios, so the disc of radius $R$ with $d_R$ is the hyperbolic plane with all distances multiplied by $R$. By @thm:pdh-area-defect the area of a triangle of $\mathbf{H}^2$ is its defect, so in the scaled plane a triangle has the angle sum $\pi - \text{area} / R^2$. As $R$ grows, the defects tend to $0$ and the geometry of a fixed region tends to the Euclidean one. In the same way the sphere of radius $R$ tends to the plane. So in Klein's scheme the Euclidean plane sits between the elliptic and the hyperbolic plane, as a limit of both.
+The map $u \mapsto u / R$ keeps cross ratios, so the disc of radius $R$ with $d_R$ is the hyperbolic plane with all distances multiplied by $R$. By @thm:pdh-area-defect the area of a triangle of $\mathbf{H}^2$ is its defect, so in the scaled plane a triangle has the angle sum $\pi - \text{area} / R^2$. As $R$ grows, the defects tend to $0$ and the geometry of a fixed region tends to the Euclidean one. In the same way the sphere of radius $R$ tends to the plane.
 
 ::: check chk:erl-cayley-klein
 1. Find $d_K(0, (0.6, 0))$ in the Klein model.

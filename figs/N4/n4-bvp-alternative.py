@@ -46,7 +46,7 @@ COL = ["series1", "series2", "series3", "series4", "series5"]
 def panel(c, y, cap):
     c.view(-0.3, 3.55, -1.15, 2.45)
     c.axes(0, 3.4, -1.0, 2.3, xlabel="t", ylabel="y", xticks=[math.pi / 2, math.pi], yticks=[-1, 1, 2],
-           xticklabels=[r"\pi/2", r"\pi"])
+           xticklabels=[r"\pi/2", r"\pi"], halo=True)
     for k, cc in enumerate(CS):
         c.path([(float(t), y(float(t), cc)) for t in TS], color=COL[k], width=style.VECTOR)
     c.caption = cap

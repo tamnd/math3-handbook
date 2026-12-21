@@ -31,7 +31,7 @@ H_IN = 2.6
 def opening(c):
     c.view(T0 - 0.15, T1 + 0.3, -0.9, Y1 + 0.9)
     c.axes(T0, T1, 0, Y1, xlabel="t", ylabel="y", xticks=[-2, -1, 0.25, 0.5, 1],
-           xticklabels=["-2", "-1", r"\tfrac14", r"\tfrac12", "1"], yticks=[2, 4, 6, 8])
+           xticklabels=["-2", "-1", r"\tfrac14", r"\tfrac12", "1"], yticks=[2, 4, 6, 8], halo=True)
     for k, c0 in enumerate(CS):
         tend = (1 - c0 / Y1) / c0
         n = 300

@@ -2,7 +2,7 @@
 title: Preconditioning
 ---
 
-Conjugate gradients need about $\sqrt{\kappa}$ steps, and the model problem has $\kappa \approx 0.4/h^{2}$. We cannot change the problem, but we can change the system. If $M \approx A$ and $M^{-1}$ is cheap to apply, then $M^{-1} A x = M^{-1} b$ has the same solution and a matrix close to the identity. The choice $M = A$ needs one step, but that step is a solve with $A$; the choice $M = I$ changes nothing. Good preconditioners lie in between, and in large computations they matter more than the choice of the Krylov method.
+Conjugate gradients need about $\sqrt{\kappa}$ steps, and the model problem has $\kappa \approx 0.4/h^{2}$. If $M \approx A$ and $M^{-1}$ is cheap to apply, then $M^{-1} A x = M^{-1} b$ has the same solution and a matrix close to the identity. The choice $M = A$ needs one step, but that step is a solve with $A$; the choice $M = I$ changes nothing. Good preconditioners lie in between, and in large computations they matter more than the choice of the Krylov method.
 
 ## Preconditioned conjugate gradients
 
@@ -70,7 +70,7 @@ Conjugate gradient steps to reduce the residual by $10^{8}$ on the model problem
 
 An IC(0) step costs about $26n$ flops against $16n$, so the saving in work is about $1.5$ for $m = 128$. Better preconditioners keep more fill or change the diagonal, as modified incomplete Cholesky does, which makes $\hat{\kappa}$ of order $h^{-1}$ [@saad2003]. [Multigrid]{.idx} preconditioners make it independent of $h$.
 
-@fig:itm-work puts the chapter together. It shows the work $W$, in flops, to reduce the residual by $10^{8}$ on the model problem against $n = m^{2}$. Jacobi, Gauss-Seidel and band Cholesky grow like $n^{2}$. Optimal SOR, conjugate gradients and IC(0) grow like $n^{3/2}$. For $n = 16{,}384$ the fast iterative methods are about four times cheaper than Cholesky, and the gap grows with $n$. In three dimensions it grows much faster.
+@fig:itm-work puts the chapter together. It shows the work $W$, in flops, to reduce the residual by $10^{8}$ on the model problem against $n = m^{2}$. Jacobi, Gauss-Seidel and band Cholesky grow like $n^{2}$. Optimal SOR, conjugate gradients and IC(0) grow like $n^{3/2}$. For $n = 16{,}384$ the fast iterative methods are about four times cheaper than Cholesky, and the gap grows with $n$.
 
 ::: figure fig:itm-work {fig=c1-itm-work width=0.85}
 The work $W$ in flops to reduce the residual of the model problem by $10^{8}$, against $n = m^{2}$ for $m = 16, 32, 64, 128$, on log scales. The steps of SOR, conjugate gradients and IC(0) are measured; those of Jacobi and Gauss-Seidel are predicted from the spectral radius. A step costs $6n$ (Jacobi, Gauss-Seidel), $8n$ (SOR), $16n$ (conjugate gradients) or $26n$ flops (IC(0)). Band Cholesky costs about $n m^{2} + 4nm$ flops.

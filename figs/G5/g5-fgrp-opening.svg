@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.59pt" height="91.06pt" viewBox="0 0 358.59 91.06">
 <!-- figure g5-fgrp-opening from figs/G5/g5-fgrp-opening.py, function plot; fig:fgrp-opening -->
-<metadata id="m3-figure">{"name": "g5-fgrp-opening", "source": "figs/G5/g5-fgrp-opening.py", "function": "plot", "labels": ["fig:fgrp-opening"], "sha256": "10c2d715cdbbb1bc110e630e7e06e98f0159693287031c18b3dacc035687d622", "alt": "Three pictures of the same torus, a doughnut seen from above and in front. In each a point x_0 on the upper front of the surface. On the left a small loop c beside x_0. In the middle a loop a that goes once round the tube, with its back half dashed. On the right a loop b that goes once round the hole, on the upper side of the surface, where all of it is in view."}</metadata>
+<metadata id="m3-figure">{"name": "g5-fgrp-opening", "source": "figs/G5/g5-fgrp-opening.py", "function": "plot", "labels": ["fig:fgrp-opening"], "sha256": "c5d349c6847010b3474c45ccaeba2600f892e24a96c9622ae0899f21dd6afa4d", "alt": "Three pictures of the same torus, a doughnut seen from above and in front. In each a point x_0 on the upper front of the surface. On the left a small loop c beside x_0. In the middle a loop a that goes once round the tube, with its back half dashed. On the right a loop b that goes once round the hole, on the upper side of the surface, where all of it is in view."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -59,9 +59,11 @@
 <path fill="none" stroke-width="0.996" stroke="#6e962c" stroke-miterlimit="10" d="M 69.71 -36.28 L 72.45 -35.37 " transform="matrix(0.99, 0, 0, -0.99, -0.318, 2.313)"/>
 <path fill="#6e962c" stroke-width="0.857" stroke="#6e962c" stroke-miterlimit="10" d="M 3.81 0 L 1.42 0.87 L 2.23 0 L 1.42 -0.87 Z M 3.81 0 " transform="matrix(-0.939, 0.313, 0.313, 0.939, 73.277, 36.692)"/>
 <path fill="#1f2328" d="M 76.76 43.08 C 76.76 42.21 76.05 41.5 75.18 41.5 C 74.31 41.5 73.61 42.21 73.61 43.08 C 73.61 43.95 74.31 44.66 75.18 44.66 C 76.05 44.66 76.76 43.95 76.76 43.08 Z M 76.76 43.08 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 65.98 29.54 L 61.62 29.54 C 61.07 29.54 60.63 29.98 60.63 30.53 L 60.63 35.5 C 60.63 36.04 61.07 36.48 61.62 36.48 L 65.98 36.48 C 66.52 36.48 66.96 36.04 66.96 35.5 L 66.96 30.53 C 66.96 29.98 66.52 29.54 65.98 29.54 Z M 65.98 29.54 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="62.111" y="34.918"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 71.75 45.49 L 63.44 45.49 C 62.9 45.49 62.46 45.93 62.46 46.48 L 62.46 53.29 C 62.46 53.83 62.9 54.27 63.44 54.27 L 71.75 54.27 C 72.3 54.27 72.74 53.83 72.74 53.29 L 72.74 46.48 C 72.74 45.93 72.3 45.49 71.75 45.49 Z M 71.75 45.49 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="63.936" y="50.869"/>
 </g>
@@ -86,9 +88,11 @@
 <path fill="none" stroke-width="0.996" stroke="#6e962c" stroke-miterlimit="10" d="M 206.79 -59.87 L 206.51 -62.64 " transform="matrix(0.99, 0, 0, -0.99, -0.318, 2.313)"/>
 <path fill="#6e962c" stroke-width="0.857" stroke="#6e962c" stroke-miterlimit="10" d="M 3.82 0 L 1.42 0.87 L 2.23 0 L 1.42 -0.87 Z M 3.82 0 " transform="matrix(0.098, -0.985, -0.985, -0.098, 203.891, 66.293)"/>
 <path fill="#1f2328" d="M 201.11 43.08 C 201.11 42.21 200.41 41.5 199.53 41.5 C 198.66 41.5 197.96 42.21 197.96 43.08 C 197.96 43.95 198.66 44.66 199.53 44.66 C 200.41 44.66 201.11 43.95 201.11 43.08 Z M 201.11 43.08 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 212.75 58.1 L 207.73 58.1 C 207.19 58.1 206.75 58.54 206.75 59.09 L 206.75 64.05 C 206.75 64.6 207.19 65.04 207.73 65.04 L 212.75 65.04 C 213.29 65.04 213.73 64.6 213.73 64.05 L 213.73 59.09 C 213.73 58.54 213.29 58.1 212.75 58.1 Z M 212.75 58.1 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="208.224" y="63.473"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 196.11 45.49 L 187.79 45.49 C 187.25 45.49 186.8 45.93 186.8 46.48 L 186.8 53.29 C 186.8 53.83 187.25 54.27 187.79 54.27 L 196.11 54.27 C 196.65 54.27 197.09 53.83 197.09 53.29 L 197.09 46.48 C 197.09 45.93 196.65 45.49 196.11 45.49 Z M 196.11 45.49 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="188.285" y="50.869"/>
 </g>
@@ -117,9 +121,11 @@
 </g>
 <path fill="#6e962c" stroke-width="0.857" stroke="#6e962c" stroke-miterlimit="10" d="M 3.81 0 L 1.42 0.87 L 2.23 0 L 1.42 -0.88 Z M 3.81 0 " transform="matrix(0.528, -0.837, -0.837, -0.528, 339.996, 34.706)"/>
 <path fill="#1f2328" d="M 325.49 43.08 C 325.49 42.21 324.78 41.5 323.91 41.5 C 323.04 41.5 322.33 42.21 322.33 43.08 C 322.33 43.95 323.04 44.66 323.91 44.66 C 324.78 44.66 325.49 43.95 325.49 43.08 Z M 325.49 43.08 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 339.64 20.04 L 334.81 20.04 C 334.27 20.04 333.82 20.48 333.82 21.02 L 333.82 28.29 C 333.82 28.83 334.27 29.27 334.81 29.27 L 339.64 29.27 C 340.19 29.27 340.63 28.83 340.63 28.29 L 340.63 21.02 C 340.63 20.48 340.19 20.04 339.64 20.04 Z M 339.64 20.04 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="335.301" y="27.707"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 320.48 45.49 L 312.17 45.49 C 311.62 45.49 311.18 45.93 311.18 46.48 L 311.18 53.29 C 311.18 53.83 311.62 54.27 312.17 54.27 L 320.48 54.27 C 321.03 54.27 321.47 53.83 321.47 53.29 L 321.47 46.48 C 321.47 45.93 321.03 45.49 320.48 45.49 Z M 320.48 45.49 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="312.663" y="50.869"/>
 </g>

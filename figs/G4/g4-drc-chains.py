@@ -97,4 +97,4 @@ def chains(a, b):
             at=0.6)
     b.path([(1.0, 0), (TWO_PI, TWO_PI - 1.0)], color="series3", width=1.0, arrow="->")
     b.path([(0, TWO_PI - 1.0), (1.0, TWO_PI)], color="series3", width=1.0, arrow="->")
-    b.label((3.6, 2.6), r"a + b: 2\pi", pos="right", color="series3", size="footnotesize")
+    b.label((3.6, 2.6), r"a + b: 2\pi", pos="right", color="series3", size="footnotesize", halo=True)

@@ -1,12 +1,12 @@
 ---
 title: Cực tiểu hóa và phương pháp đường dốc nhất
 source: content/C1-numerical-analysis/08-iterative-methods/05-itm-descent.md
-source_hash: "ba676d93"
+source_hash: "35439f59"
 translator: agent
 reviewed_by: ""
 ---
 
-Một quả bóng trên một mặt cong lăn xuống dốc và dừng lại ở điểm thấp nhất. Với một ma trận đối xứng xác định dương, có một mặt mà điểm thấp nhất của nó là nghiệm của $Ax = b$. Ta có thể giải hệ bằng cách đi xuống dốc, chỉ với các phép nhân với $A$. Cách nhìn này dẫn đến phương pháp gradient liên hợp; dạng đơn giản nhất của nó là phương pháp đường dốc nhất.
+Với một ma trận đối xứng xác định dương, có một mặt mà điểm thấp nhất của nó là nghiệm của $Ax = b$. Ta có thể giải hệ bằng cách đi xuống dốc, chỉ với các phép nhân với $A$. Cách nhìn này dẫn đến phương pháp gradient liên hợp; dạng đơn giản nhất của nó là phương pháp đường dốc nhất.
 
 ## Hàm bậc hai
 
@@ -90,8 +90,6 @@ Các tập mức của $f$ với một ma trận $2 \times 2$ có các trị ri�
 ::: pitfall pit:itm-descent-residual
 Phương pháp đường dốc nhất làm cho $f$, và do đó chuẩn A của sai số, nhỏ hơn ở mỗi bước. Nó không nhất thiết làm cho phần dư nhỏ hơn. Với $A = \operatorname{diag}(1, 100)$ và $e_0 = (1, 0.001)$, bước đầu tiên nhân $\lVert e \rVert_A$ với 0.70 nhưng nhân $\lVert r \rVert_2$ với khoảng 4.9 (@exr:itm-cg-monotone).
 :::
-
-Cách chữa đường đi zíc zắc không phải là chọn một độ dài bước tốt hơn mà là chọn một hướng tốt hơn. Sau bước đầu tiên, hướng tiếp theo không được làm mất những gì đã đạt được theo các hướng trước. Đây là ý tưởng của các hướng liên hợp.
 
 ::: check chk:itm-descent
 1. Tìm $f$, $x^{*}$ và $f(x^{*})$ với $A = \operatorname{diag}(2, 4)$ và $b = (2, 4)$.

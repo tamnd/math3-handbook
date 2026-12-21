@@ -1,12 +1,12 @@
 ---
 title: Những ứng dụng đầu tiên
 source: content/N3-real-analysis/09-baire/03-baire-first-uses.md
-source_hash: "523151e1"
+source_hash: "bbd7e496"
 translator: agent
 reviewed_by: ""
 ---
 
-Mục này rút ra ba hệ quả của định lý phạm trù Baire. Một không gian đầy đủ không có điểm cô lập thì không đếm được. Tập số hữu tỉ không phải là một tập $G_\delta$. Và không hàm nào trên $\mathbb{R}$ liên tục đúng tại các điểm hữu tỉ, dù hàm Thomae của N1 liên tục đúng tại các điểm vô tỉ.
+Mục này rút ra ba hệ quả của định lý phạm trù Baire.
 
 ## Không gian đầy đủ không có điểm cô lập
 
@@ -22,8 +22,6 @@ Giả sử $X$ đếm được, chẳng hạn $X = \{ a_1, a_2, a_3, \dots \}$, 
 :::
 
 Đây là lập luận của @sec:cmpl-nested viết bằng ngôn ngữ phạm trù. Với $X = \mathbb{R}$, nó chứng minh lại rằng $\mathbb{R}$ không đếm được. Tập Cantor đóng trong $\mathbb{R}$, nên nó đầy đủ, và nó không có điểm cô lập. Mỗi điểm $x$ của $C$ có các chữ số tam phân $0$ và $2$ (@prop:cpt-cantor-digits), và đổi chữ số thứ $n$ cho một điểm của $C$ cách $x$ một khoảng $2 \cdot 3^{-n}$. Vậy mệnh đề chứng minh lại rằng $C$ không đếm được.
-
-Chứng minh cho nhiều hơn thế. Trong một không gian đầy đủ không có điểm cô lập, một tập đếm được là tập gầy, nên phần bù của nó là tập phần dư, và đặc biệt là trù mật. Điều này cũng đúng trong mỗi tập mở khác rỗng của không gian.
 
 ## Tập số hữu tỉ không phải là tập G-delta
 
@@ -44,7 +42,7 @@ Cùng chứng minh đó cho thấy một tập con đếm được trù mật c�
 
 ## Các điểm liên tục
 
-Cho $f \colon X \to Y$ là một ánh xạ giữa các không gian mêtric. Ta chỉ ra rằng tập các điểm mà $f$ liên tục tại đó là một tập $G_\delta$. Ý tưởng là đo, tại mỗi điểm, mức độ $f$ biến thiên gần điểm đó. Chương 13 đặt tên cho đại lượng này và dùng nó cho tích phân. Ở đây ta chỉ cần các tập nơi nó nhỏ hơn $1/n$.
+Cho $f \colon X \to Y$ là một ánh xạ giữa các không gian mêtric. Ta chỉ ra rằng tập các điểm mà $f$ liên tục tại đó là một tập $G_\delta$. Ý tưởng là đo, tại mỗi điểm, mức độ $f$ biến thiên gần điểm đó. Ở đây ta chỉ cần các tập nơi nó nhỏ hơn $1/n$.
 
 ::: theorem thm:baire-continuity-points (Các điểm liên tục tạo thành một tập G-delta)
 Cho $f \colon X \to Y$ là một ánh xạ giữa các không gian mêtric. Với $n \ge 1$, gọi $G_n$ là tập các điểm $x \in X$ sao cho có một $r > 0$ thỏa mãn
@@ -90,7 +88,7 @@ Với một ánh xạ như vậy, tập các điểm liên tục sẽ là $\math
 ::: lean cor:baire-no-rational-continuity
 :::
 
-N1 đã đặt câu hỏi này trong @exr:cont-thomae-volterra. Vito Volterra trả lời nó năm 1881 bằng một chứng minh khác, trước khi định lý Baire ra đời [@oconnor2013v]. Định lý cho nhiều hơn thế. Nếu $f \colon \mathbb{R} \to Y$ liên tục tại mỗi điểm của một tập trù mật $D$ thì tập $\bigcap_n G_n$ các điểm liên tục của nó là một tập $G_\delta$ trù mật, nên nó là tập phần dư và không đếm được (@exr:baire-dense-g-delta). Một hàm liên tục trên một tập trù mật thì liên tục trên một tập lớn.
+N1 đã đặt câu hỏi này trong @exr:cont-thomae-volterra. Vito Volterra trả lời nó năm 1881 bằng một chứng minh khác, trước khi định lý Baire ra đời [@oconnor2013v]. Định lý cho nhiều hơn thế. Nếu $f \colon \mathbb{R} \to Y$ liên tục tại mỗi điểm của một tập trù mật $D$ thì tập $\bigcap_n G_n$ các điểm liên tục của nó là một tập $G_\delta$ trù mật, nên nó là tập phần dư và không đếm được (@exr:baire-dense-g-delta).
 
 ::: check chk:baire-first-uses
 1. Tập $\{ 0 \} \cup \{ 1/n : n \ge 1 \}$, với khoảng cách của $\mathbb{R}$, có phải là một không gian đầy đủ không có điểm cô lập không?

@@ -1,7 +1,7 @@
 ---
 title: Tính bị chặn đều
 source: content/N3-real-analysis/09-baire/06-baire-uniform-boundedness.md
-source_hash: "be4e74df"
+source_hash: "b99052c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Vậy $\lVert T_i u \rVert \le 2n/s$, và cho $s \to r$ ta được $\lVert T_i 
 ::: lean thm:baire-uniform-boundedness
 :::
 
-Banach và Steinhaus gọi phần 2 là nguyên lý ngưng tụ các điểm kỳ dị [@banachsteinhaus1927]. Nếu các chuẩn không bị chặn thì các điểm xấu không hiếm, mà là điển hình.
+Banach và Steinhaus gọi phần 2 là nguyên lý ngưng tụ các điểm kỳ dị [@banachsteinhaus1927].
 
 ::: corollary cor:baire-pointwise-limit (Giới hạn từng điểm của các ánh xạ tuyến tính bị chặn)
 Cho $V$ là một không gian Banach, $W$ là một không gian định chuẩn, và $T_k \colon V \to W$ là các ánh xạ tuyến tính bị chặn sao cho $T x = \lim_k T_k x$ tồn tại với mỗi $x \in V$. Khi đó $T$ là một ánh xạ tuyến tính bị chặn, và $\lVert T \rVert \le \sup_k \lVert T_k \rVert < \infty$.
@@ -95,7 +95,7 @@ Các số $L_n$ là các hằng số Lebesgue. Chúng tăng như $\log n$, nên 
 Các hàm liên tục $f$ với $f(-\pi) = f(\pi)$ mà chuỗi Fourier có các tổng riêng không bị chặn tại $0$ tạo thành một tập phần dư của $V$. Đặc biệt có một hàm liên tục mà chuỗi Fourier phân kỳ tại $0$.
 :::
 
-Chứng minh không cho công thức nào cho một hàm như vậy, nhưng nó cho thấy những hàm như vậy là điển hình. Một tập sau về giải tích Fourier sẽ nghiên cứu khi nào chuỗi Fourier hội tụ, và dựng những hàm như vậy bằng tay.
+Chứng minh không cho công thức nào cho một hàm như vậy, nhưng nó cho thấy những hàm như vậy là điển hình.
 
 ::: check chk:baire-uniform-boundedness
 1. Cho $T_n \colon \mathbb{R} \to \mathbb{R}$ là $T_n x = n x$. Họ này có bị chặn tại mỗi điểm không?

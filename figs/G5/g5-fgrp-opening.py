@@ -142,8 +142,8 @@ def loop(c, name, at, pos):
     pts = [screen(p) for p in LOOPS[name]]
     i = int(at * (len(pts) - 1))
     c.arrow(pts[i], pts[i + 1], color="accent", width=1.0)
-    c.label(pts[i], name, pos=pos)
-    c.point(screen(X0), "x_0", pos="below left", r=1.6)
+    c.label(pts[i], name, pos=pos, halo=True)
+    c.point(screen(X0), "x_0", pos="below left", r=1.6, halo=True)
 
 
 @figure("g5-fgrp-opening", size=(FULL * 0.95, 1.45), panels=3, alt=ALT)

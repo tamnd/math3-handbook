@@ -80,7 +80,7 @@ ALT = ("Two panels over one interval of angles. On the left, two smooth curves t
 def ticks(ax, ymax, yticks):
     ax.axes(-math.pi, math.pi, 0, ymax, xlabel=r"\theta", ylabel="",
             xticks=(-math.pi, -math.pi / 2, math.pi / 2, math.pi),
-            xticklabels=(r"-\pi", r"-\pi/2", r"\pi/2", r"\pi"), yticks=yticks, origin=(0.0, 0.0))
+            xticklabels=(r"-\pi", r"-\pi/2", r"\pi/2", r"\pi"), yticks=yticks, origin=(0.0, 0.0), halo=True)
 
 
 @figure("g4-tlie-metric-glue", size=(FULL, 2.2), panels=2, share=False, aspect="auto", alt=ALT)

@@ -52,8 +52,8 @@ def differential(a, b):
     s.dot(P, r=0.03)
     s.draw()
     a.label(P, "p", pos="below right", gap=4, halo=True)
-    a.label(P + 0.5 * DG, r"\gamma'(0)", pos="above", color="series2")
-    a.label(gamma(-1.0), r"\gamma", pos="left", color="series1")
+    a.label(P + 0.5 * DG, r"\gamma'(0)", pos="above", color="series2", halo=True)
+    a.label(gamma(-1.0), r"\gamma", pos="left", color="series1", halo=True)
     b.circle((0, 0), 1, color="muted", width=0.5, dash="dashed")
     b.point((0, 0), hollow=True)
     C = [stereo_north(gamma(t)) for t in TS]

@@ -1,7 +1,7 @@
 ---
 title: Định lý Picard-Lindelöf
 source: content/N3-real-analysis/08-contractions/04-cmap-picard.md
-source_hash: "a9ec3eaf"
+source_hash: "4ab1244a"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ Các bước lặp Picard $\varphi_1, \dots, \varphi_5$ của $y' = -2ty$, $y(0)
 
 ## Định lý địa phương
 
-Điều kiện Lipschitz @eq:cmap-lipschitz với mọi $y \in \mathbb{R}^n$ là một đòi hỏi mạnh. Hàm $f(t, y) = y^2$ không thỏa mãn nó, và nghiệm $1/(1 - t)$ của $y' = y^2$, $y(0) = 1$ không tồn tại trên $[0, 1]$. N1 đã tìm ra phát biểu đúng: một điều kiện Lipschitz gần giá trị ban đầu cho một nghiệm trên một đoạn ngắn. Chuẩn có trọng chứng minh điều này trong vài dòng.
+Điều kiện Lipschitz @eq:cmap-lipschitz với mọi $y \in \mathbb{R}^n$ là một đòi hỏi mạnh. Hàm $f(t, y) = y^2$ không thỏa mãn nó, và nghiệm $1/(1 - t)$ của $y' = y^2$, $y(0) = 1$ không tồn tại trên $[0, 1]$. N1 đã tìm ra phát biểu đúng: một điều kiện Lipschitz gần giá trị ban đầu cho một nghiệm trên một đoạn ngắn.
 
 ::: theorem thm:cmap-picard-local (Sự tồn tại và duy nhất địa phương)
 Cho $\alpha, r > 0$, cho $B = \{ y \in \mathbb{R}^n : |y - y_0| \le r \}$, và cho $f \colon [a, a + \alpha] \times B \to \mathbb{R}^n$ liên tục. Cho $|f| \le M$ trên tập này với một số $M > 0$, và cho $f$ thỏa mãn @eq:cmap-lipschitz với $y, z \in B$. Đặt $h = \min(\alpha, r/M)$. Khi đó bài toán @eq:cmap-ivp có đúng một nghiệm $y$ trên $[a, a + h]$ với các giá trị trong $B$.
@@ -78,11 +78,11 @@ Cho $\alpha, r > 0$, cho $B = \{ y \in \mathbb{R}^n : |y - y_0| \le r \}$, và c
 Cho $F$ là tập các ánh xạ liên tục $y \colon [a, a + h] \to B$. Giới hạn đều của các ánh xạ vào tập đóng $B$ có các giá trị trong $B$, nên $F$ là một tập đóng của $C([a, a + h], \mathbb{R}^n)$. Theo @thm:cmpl-closed-subspace, nó đầy đủ, cả với $\lVert \cdot \rVert_K$. Với $y \in F$, $|\Phi y(t) - y_0| \le M(t - a) \le Mh \le r$, nên $\Phi$ biến $F$ vào $F$. Ước lượng trong chứng minh của @thm:cmap-picard-lindelof, với $K = 2L$, cho thấy $\Phi$ là một ánh xạ co của $F$.
 :::
 
-Với phép đổi biến $t \mapsto 2a - t$, định lý cũng cho một nghiệm trên $[a - h, a]$. Cận $h \le r/M$ giữ các bước lặp trong $B$, nơi $f$ được xác định: một ánh xạ có tốc độ nhiều nhất là $M$ cần thời gian $r/M$ để rời khỏi $B$. Với $y' = y^2$, $y(0) = 1$, cách chọn $\alpha = r = 1$ cho $M = 4$, $L = 4$ và $h = \tfrac14$.
+Với phép đổi biến $t \mapsto 2a - t$, định lý cũng cho một nghiệm trên $[a - h, a]$. Với $y' = y^2$, $y(0) = 1$, cách chọn $\alpha = r = 1$ cho $M = 4$, $L = 4$ và $h = \tfrac14$.
 
 ## Phép lặp Picard trên một lưới
 
-Máy tính không lưu được một hàm, nhưng nó lưu được các giá trị của hàm trên một lưới, và công thức hình thang của N1 tính tích phân của chúng (@thm:trapezoidal-error). Thuật toán sau chạy phép lặp Picard trên một lưới. Nó dừng theo cận hậu nghiệm của @prop:cmap-a-posteriori trong chuẩn có trọng.
+Máy tính không lưu được một hàm, nhưng nó lưu được các giá trị của hàm trên một lưới, và công thức hình thang của N1 tính tích phân của chúng (@thm:trapezoidal-error). Thuật toán sau chạy phép lặp Picard trên một lưới và dừng theo cận hậu nghiệm của @prop:cmap-a-posteriori trong chuẩn có trọng.
 
 ::: algorithm alg:cmap-picard (Phép lặp Picard trên một lưới)
 1. cho $f$ với một hằng số Lipschitz $L > 0$ theo $y$, một đoạn $[a, b]$, một giá trị $y_0$, một số ô $m$ và một sai số cho phép $\tau$
@@ -115,7 +115,7 @@ for i := 1; i <= m; i++ {
 y = z
 ```
 
-Với $y' = y$ trên $[0, 1]$, $m = 1000$ ô và $\tau = 10^{-10}$, chương trình dừng sau 13 bước, và giá trị của nó tại $1$ lệch khỏi $e$ một lượng $2.3 \times 10^{-7}$. Với hệ $y_1' = y_2$, $y_2' = -y_1$ và với $y' = -2ty$, các phép thử so sánh kết quả với các nghiệm chính xác.
+Với $y' = y$ trên $[0, 1]$, $m = 1000$ ô và $\tau = 10^{-10}$, chương trình dừng sau 13 bước, và giá trị của nó tại $1$ lệch khỏi $e$ một lượng $2.3 \times 10^{-7}$.
 
 ::: check chk:cmap-picard
 1. Tìm một hằng số Lipschitz theo $y$ cho $f(t, y) = t \sin y + \cos t$ trên $[0, 2] \times \mathbb{R}$. Phương trình $y' = f(t, y)$, $y(0) = 0$ có nghiệm trên $[0, 2]$ không?

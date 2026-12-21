@@ -151,7 +151,7 @@ ALT = ("Three panels. Left: a graph of an S-shaped curve against u that rises fr
 def sine_gordon(a, b, c):
     a.aspect = "auto"
     a.axes(-5, 5, 0, 7.4, xlabel="u", ylabel=r"\theta", xticks=[-4, -2, 2, 4],
-           yticks=[math.pi, 2 * math.pi], yticklabels=[r"\pi", r"2\pi"], origin=(0, 0))
+           yticks=[math.pi, 2 * math.pi], yticklabels=[r"\pi", r"2\pi"], origin=(0, 0), halo=True)
     a.path([(u, kink(u, 0)) for u in np.linspace(-5, 5, 201)], color="accent", width=1.1)
     a.path([(-5, math.pi), (5, math.pi)], color="muted", width=0.4, dash="dashed")
     b.camera = Camera(AZ, 15)

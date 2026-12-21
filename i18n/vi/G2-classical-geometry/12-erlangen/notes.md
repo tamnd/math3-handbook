@@ -1,16 +1,16 @@
 ---
 title: Ghi chú
 source: content/G2-classical-geometry/12-erlangen/notes.md
-source_hash: "c1135c27"
+source_hash: "3139e021"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Arthur Cayley định nghĩa khoảng cách của hai điểm qua tỉ số kép của chúng với một cônic cố định, cái tuyệt đối, trong hồi ký thứ sáu của ông về các dạng (quantics) năm 1859 [@cayley1859]. Ông viết rằng "hình học mêtric là một phần của hình học mô tả", và ông thu được mêtric elliptic và mêtric Euclid theo cách này. Năm 1871 Felix Klein thấy rằng lấy một cônic thực làm cái tuyệt đối thì cho hình học của Lobachevsky và Bolyai, và từ đó dựng mô hình của @def:erl-klein-model [@klein1871].
+Arthur Cayley định nghĩa khoảng cách của hai điểm qua tỉ số kép của chúng với một cônic cố định, cái tuyệt đối, trong hồi ký thứ sáu của ông về các dạng (quantics) năm 1859 [@cayley1859]. Ông viết rằng “hình học mêtric là một phần của hình học mô tả”, và ông thu được mêtric elliptic và mêtric Euclid theo cách này. Năm 1871 Felix Klein thấy rằng lấy một cônic thực làm cái tuyệt đối thì cho hình học của Lobachevsky và Bolyai, và từ đó dựng mô hình của @def:erl-klein-model [@klein1871].
 
-Năm 1872 Klein, khi đó 23 tuổi, viết một chương trình để nhận chức ở khoa tại Erlangen [@klein1872]. Nó sắp xếp các hình học thời đó theo các nhóm của chúng. Trong các nhóm này có nhóm chính gồm các chuyển động và các phép đồng dạng, nhóm afin và nhóm xạ ảnh, nhóm các phép nghịch đảo, và các nhóm phép biến đổi tiếp xúc từ công trình của ông với Sophus Lie. Mellen Haskell dịch nó sang tiếng Anh năm 1893. Thomas Hawkins chỉ ra rằng chương trình ít được đọc trong hai mươi năm đầu, và việc dùng nhóm trong hình học nhờ ơn Lie và Poincaré nhiều như nhờ ơn Klein [@hawkins1984]. Nó chỉ trở nên nổi tiếng rộng rãi vào những năm 1890, với một lần in lại và các bản dịch sang nhiều thứ tiếng.
+Năm 1872 Klein, khi đó 23 tuổi, viết một chương trình để nhận chức ở khoa tại Erlangen [@klein1872]. Nó sắp xếp các hình học thời đó theo các nhóm của chúng. Trong các nhóm này có nhóm chính gồm các chuyển động và các phép đồng dạng, nhóm afin và nhóm xạ ảnh, nhóm các phép nghịch đảo, và các nhóm phép biến đổi tiếp xúc từ công trình của ông với Sophus Lie. Mellen Haskell dịch nó sang tiếng Anh năm 1893. Thomas Hawkins chỉ ra rằng chương trình ít được đọc trong hai mươi năm đầu, và việc dùng nhóm trong hình học nhờ ơn Lie và Poincaré nhiều như nhờ ơn Klein [@hawkins1984].
 
 Élie Cartan chứng minh rằng mỗi ánh xạ trực giao là tích của các phép phản xạ trong các bài giảng của ông về spinor [@cartan1938]. Jean Dieudonné chứng minh cận $n$ cho các dạng trên mọi trường có đặc số khác $2$ [@dieudonne1948]. Emil Artin cho một chứng minh với mọi trường có đặc số khác $2$ trong Chương III của cuốn sách của ông [@artin1957]. William Thurston liệt kê tám hình học chiều ba năm 1982, và danh sách đó đưa chương trình của Klein vào tôpô [@thurston1982].
 

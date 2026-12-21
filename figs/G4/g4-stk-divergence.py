@@ -79,7 +79,7 @@ def divergence(a, b, c):
     b.path([(-1, 1), (1, -1)], color="series1", width=1.0)
     b.label((0.5, -0.5), r"-2z", pos="right", gap=3.0, size="footnotesize", color="series1")
     c.axes(-1, 1, -2, 0.2, xlabel="c", ylabel="", xticks=(-1, C, 1), yticks=(-2,), xticklabels=("-1", "0.3", "1"),
-           yticklabels=(r"-2\pi",), origin=(0, 0), over=0.3)
+           yticklabels=(r"-2\pi",), origin=(0, 0), over=0.3, halo=True)
     c.path([(x, side(x) / math.pi) for x in np.linspace(-1, 1, 121)], color="series1", width=1.0)
     for x in np.linspace(-0.9, 0.9, 7):
         c.point((x, side(x) / math.pi), color="series2", r=1.5)

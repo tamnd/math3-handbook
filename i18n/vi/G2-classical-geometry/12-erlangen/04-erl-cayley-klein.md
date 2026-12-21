@@ -1,12 +1,12 @@
 ---
 title: Các hình học Cayley-Klein
 source: content/G2-classical-geometry/12-erlangen/04-erl-cayley-klein.md
-source_hash: "3eef31ae"
+source_hash: "c01518d0"
 translator: agent
 reviewed_by: ""
 ---
 
-Trong Chương 10, phép chiếu xuyên tâm $\kappa(x) = (x_1 / x_3, x_2 / x_3)$ biến $\mathbf{H}^2$ lên đĩa đơn vị mở và biến các đường thẳng của nó thành các dây cung (@sec:hyb-parallels). Bây giờ ta đọc hình ảnh này bên trong $\mathbb{RP}^2$. Đĩa là phần trong của một cônic, các chuyển động là các ánh xạ xạ ảnh, và khoảng cách được làm từ một tỉ số kép. Cayley tìm ra khoảng cách này năm 1859 [@cayley1859], và năm 1871 Klein nhận ra rằng nó cho mặt phẳng hyperbolic [@klein1871].
+Trong Chương 10, phép chiếu xuyên tâm $\kappa(x) = (x_1 / x_3, x_2 / x_3)$ biến $\mathbf{H}^2$ lên đĩa đơn vị mở và biến các đường thẳng của nó thành các dây cung (@sec:hyb-parallels). Bây giờ ta đọc hình ảnh này bên trong $\mathbb{RP}^2$, với một khoảng cách được làm từ một tỉ số kép. Cayley tìm ra khoảng cách này năm 1859 [@cayley1859], và năm 1871 Klein nhận ra rằng nó cho mặt phẳng hyperbolic [@klein1871].
 
 Trong suốt mục này, $\langle x, y \rangle = x_1 y_1 + x_2 y_2 - x_3 y_3$ là dạng Lorentz và $J = \operatorname{diag}(1, 1, -1)$ là ma trận của nó. Cônic $C = \{[x] : \langle x, x \rangle = 0\}$ của @def:pmap-projective-conic là đường tròn đơn vị của bản đồ $z \ne 0$. Nó không có điểm nào trên đường thẳng $z = 0$, vì $x_3 = 0$ và $x_1^2 + x_2^2 = 0$ cho $x = 0$.
 
@@ -24,7 +24,7 @@ và $d_K(P, P) = 0$.
 
 Đổi chỗ $A$ và $B$ thì tỉ số kép được nghịch đảo (@thm:pmap-six-values), điều này chỉ đổi dấu của logarit, nên $d_K$ không phụ thuộc vào cách đặt tên hai đầu mút. Nếu $A, P, Q, B$ nằm theo thứ tự này với các tọa độ $a < p < q < b$ dọc theo đường thẳng, thì theo @lem:pmap-cross-ratio-coordinates
 $$(A, B; P, Q) = \frac{(p - a)(b - q)}{(b - p)(q - a)},$$
-một số nằm giữa $0$ và $1$. Khi $Q$ tiến về $B$, thừa số $b - q$ dần tới $0$, và khoảng cách tăng không bị chặn. Đường tròn $C$ ở xa vô hạn, dù đĩa có đường kính $2$ trong bản đồ.
+một số nằm giữa $0$ và $1$. Khi $Q$ tiến về $B$, thừa số $b - q$ dần tới $0$, và khoảng cách tăng không bị chặn.
 
 ::: figure fig:erl-klein-model {fig=g2-erl-klein-model width=0.55}
 Mô hình Klein. Dây cung qua $P = (-0.2, 0.1)$ và $Q = (0.5, 0.3)$ có hai đầu mút $A$ và $B$ trên đường tròn $C$. Tỉ số kép $(A, B; P, Q)$ bằng $0.196$, nên $d_K(P, Q) = \tfrac12 \left| \log 0.196 \right| = 0.815$.
@@ -90,7 +90,7 @@ $$-\log (A, B; P, Q) = \log \frac{q - a}{p - a} + \log \frac{b - p}{b - q} = \lo
 Ở đây $p - a = |PA|$ và $b - q = |QB|$ nằm giữa $R - c$ và $R + c$, vì $A$ và $B$ nằm trên đường tròn bán kính $R$. Vậy $R / (p - a) \to 1$, và vì $\log(1 + s) / s \to 1$ khi $s \to 0$, số hạng thứ nhất nhân với $R/2$ dần tới $\delta / 2$. Số hạng thứ hai cũng vậy, và tổng dần tới $\delta$.
 :::
 
-Ánh xạ $u \mapsto u / R$ giữ tỉ số kép, nên đĩa bán kính $R$ với $d_R$ là mặt phẳng hyperbolic với mọi khoảng cách được nhân với $R$. Theo @thm:pdh-area-defect, diện tích của một tam giác của $\mathbf{H}^2$ bằng độ hụt của nó, nên trong mặt phẳng đã co giãn một tam giác có tổng các góc $\pi - \text{diện tích} / R^2$. Khi $R$ tăng, các độ hụt dần tới $0$ và hình học của một miền cố định dần tới hình học Euclid. Cũng vậy, mặt cầu bán kính $R$ dần tới mặt phẳng. Vậy trong sơ đồ của Klein, mặt phẳng Euclid nằm giữa mặt phẳng eliptic và mặt phẳng hyperbolic, như một giới hạn của cả hai.
+Ánh xạ $u \mapsto u / R$ giữ tỉ số kép, nên đĩa bán kính $R$ với $d_R$ là mặt phẳng hyperbolic với mọi khoảng cách được nhân với $R$. Theo @thm:pdh-area-defect, diện tích của một tam giác của $\mathbf{H}^2$ bằng độ hụt của nó, nên trong mặt phẳng đã co giãn một tam giác có tổng các góc $\pi - \text{diện tích} / R^2$. Khi $R$ tăng, các độ hụt dần tới $0$ và hình học của một miền cố định dần tới hình học Euclid. Cũng vậy, mặt cầu bán kính $R$ dần tới mặt phẳng.
 
 ::: check chk:erl-cayley-klein
 1. Hãy tìm $d_K(0, (0.6, 0))$ trong mô hình Klein.

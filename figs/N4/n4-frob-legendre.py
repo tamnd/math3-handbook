@@ -80,7 +80,7 @@ DASH = ["solid", "solid", "dashed", "solid", "dashed", "solid"]
 @figure("n4-frob-legendre", size=(WIDE, H_IN), aspect="auto", alt=ALT)
 def legendre_fig(c):
     c.view(-1.25, 1.3, -1.2, 1.3)
-    c.axes(-1.1, 1.15, -1.1, 1.2, xlabel="t", ylabel="y", xticks=[-1, -0.5, 0.5, 1], yticks=[-1, -0.5, 0.5, 1])
+    c.axes(-1.1, 1.15, -1.1, 1.2, xlabel="t", ylabel="y", xticks=[-1, -0.5, 0.5, 1], yticks=[-1, -0.5, 0.5, 1], halo=True)
     for n in range(6):
         c.path([(float(t), float(y)) for t, y in zip(TS, VALS[n])], color=COLORS[n], width=style.VECTOR,
                dash=DASH[n])

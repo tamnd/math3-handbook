@@ -37,7 +37,7 @@ ALT = ("Two panels over the interval from 0 to 4. Left: four hump-shaped curves 
 
 def frame(c):
     c.view(-0.3, 4.4, -0.62, 1.2)
-    c.axes(0, 4, 0, 1.08, xlabel="x", ylabel="", xticks=(1, 2, 3, 4), yticks=(1,), over=0.25)
+    c.axes(0, 4, 0, 1.08, xlabel="x", ylabel="", xticks=(1, 2, 3, 4), yticks=(1,), over=0.25, halo=True)
 
 
 @figure("g1-ury-partition", size=(FULL, 1.95), panels=2, alt=ALT)

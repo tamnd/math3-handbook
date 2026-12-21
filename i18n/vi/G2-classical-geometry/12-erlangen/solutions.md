@@ -111,7 +111,7 @@ có hai tọa độ đầu là $H x'$, với $H$ là phép phản xạ của $\m
 :::
 
 ::: solution exr:erl-principal-group
-Một chuyển động theo sau bởi một phép vị tự $u \mapsto k u$ là một phép đồng dạng, và mỗi phép đồng dạng có dạng này (@prop:ipl-similarity-form). Các phép phản xạ thuộc $\mathrm{E}(2)$, nên nhóm sinh bởi ba loại ánh xạ là $\mathrm{Sim}(2)$. Một phép đồng dạng $u \mapsto k Q u + b$ giữ cố định $0$ khi và chỉ khi $b = 0$. Các phép đồng dạng giữ nguyên góc, nên "tam giác có một góc vuông" là tính chất hình học. Ánh xạ $u \mapsto 2u$ nhân đôi độ dài của $AB$, nên "độ dài bằng $1$" không phải là tính chất hình học.
+Một chuyển động theo sau bởi một phép vị tự $u \mapsto k u$ là một phép đồng dạng, và mỗi phép đồng dạng có dạng này (@prop:ipl-similarity-form). Các phép phản xạ thuộc $\mathrm{E}(2)$, nên nhóm sinh bởi ba loại ánh xạ là $\mathrm{Sim}(2)$. Một phép đồng dạng $u \mapsto k Q u + b$ giữ cố định $0$ khi và chỉ khi $b = 0$. Các phép đồng dạng giữ góc, nên “tam giác có một góc vuông” là tính chất hình học. Ánh xạ $u \mapsto 2u$ nhân đôi độ dài của $AB$, nên “độ dài bằng $1$” không phải là tính chất hình học.
 :::
 
 ::: solution exr:erl-laguerre

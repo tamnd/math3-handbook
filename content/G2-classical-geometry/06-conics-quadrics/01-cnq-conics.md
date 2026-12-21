@@ -14,7 +14,7 @@ is the conic with the focus $F$, the directrix $d$ and the eccentricity $e$.
 The conic of @def:cnq-conic-focus is an ellipse when $e < 1$, a parabola when $e = 1$ and a hyperbola when $e > 1$. The number $e$ is its [[eccentricity]].
 :::
 
-@fig:cnq-focus-directrix shows one conic of each type with the same focus and directrix. The eccentricity measures how far the curve is from a circle: a small $e$ gives an almost round ellipse, and a large $e$ gives a hyperbola with almost straight branches.
+@fig:cnq-focus-directrix shows one conic of each type with the same focus and directrix.
 
 ::: figure fig:cnq-focus-directrix {fig=g2-cnq-focus-directrix}
 Three conics with the focus $F$ and the directrix $d$. (a) The ellipse with $e = 1/2$. (b) The parabola with $e = 1$. (c) The hyperbola with $e = 2$, with both branches. At each marked point $P$ the segment $PF$ has $e$ times the length of the segment from $P$ to $d$.
@@ -101,7 +101,7 @@ by the triangle inequality. Now let $g(X) = x^2/a^2 + y^2/b^2 - 1$ in standard c
 For part 2, let $\ell$ be the bisector of the angle $FPD$. Since $|PF| = |PD|$, the reflection in $\ell$ swaps $F$ and $D$. For $X \in \ell$ with $X \ne P$, we get $|XF| = |XD| > \operatorname{dist}(X, d)$, since $XD$ is not at right angles to $d$. So $q(X) = |XF|^2 - \operatorname{dist}(X, d)^2$, a polynomial of degree $2$, is positive on $\ell$ except at $P$.
 :::
 
-So a ray of light from one focus of an elliptic mirror goes to the other focus, and rays parallel to the axis of a parabolic mirror meet at the focus. @fig:cnq-reflective shows both. This is why a dish antenna has the shape of a paraboloid, the surface swept out by a parabola that turns about its axis. The hyperbola has a reflective property too (@exr:cnq-hyperbola-reflect).
+So a ray of light from one focus of an elliptic mirror goes to the other focus, and rays parallel to the axis of a parabolic mirror meet at the focus. @fig:cnq-reflective shows both. The hyperbola has a reflective property too (@exr:cnq-hyperbola-reflect).
 
 ::: figure fig:cnq-reflective {fig=g2-cnq-reflective}
 The reflective property. (a) At a point $P$ of an ellipse, the tangent makes equal angles with $PF_1$ and $PF_2$. (b) At a point $P$ of a parabola, the tangent makes equal angles with $PF$ and with the ray into $P$ parallel to the axis.

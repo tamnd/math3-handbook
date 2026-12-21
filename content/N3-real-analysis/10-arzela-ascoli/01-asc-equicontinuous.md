@@ -2,13 +2,13 @@
 title: Equicontinuous families
 ---
 
-A closed bounded set of $C[0, 1]$ need not be compact (@cor:nsp-compact-ball). The functions $x^n$ show what goes wrong. They all lie in the closed unit ball, and they converge at each point, to $0$ on $[0, 1)$ and to $1$ at $1$. This limit is not continuous, so no subsequence converges uniformly. @fig:asc-power-functions shows the cause. Near $x = 1$ the graphs grow steeper with $n$, and for a fixed $\delta$ the later functions change by almost $1$ on the strip $[1 - \delta, 1]$.
+A closed bounded set of $C[0, 1]$ need not be compact (@cor:nsp-compact-ball). The functions $x^n$ show what goes wrong. They all lie in the closed unit ball, and they converge at each point, to $0$ on $[0, 1)$ and to $1$ at $1$. This limit is not continuous, so no subsequence converges uniformly. @fig:asc-power-functions shows the cause: near $x = 1$ the graphs grow steeper with $n$.
 
 ::: figure fig:asc-power-functions {fig=n3-asc-power-functions width=0.55}
 The functions $x^n$ on $[0, 1]$ for $n = 2, 5, 12, 30$ and $80$. All of them take the value $1$ at $x = 1$. On the shaded strip $[1 - \delta, 1]$ with $\delta = 0.1$, the later functions rise from almost $0$ to $1$. A smaller $\delta$ fails in the same way for larger $n$.
 :::
 
-Each function $x^n$ is continuous at $1$, but the $\delta$ for a given $\varepsilon$ shrinks as $n$ grows. The condition that forbids this asks for one $\delta$ that serves all the functions of the family.
+At $1$ the $\delta$ for a given $\varepsilon$ shrinks as $n$ grows. The condition that forbids this asks for one $\delta$ that serves all the functions of the family.
 
 ## Definitions
 
@@ -53,7 +53,7 @@ Three functions $0.6 \sin(1.5 x + c) + 0.9 c$ for $c = 0, 1, 2$, with slopes at 
 
 ## Lipschitz families
 
-The examples suggest a test by slopes. A family of maps with one Lipschitz constant is uniformly equicontinuous.
+The examples suggest a test by slopes.
 
 ::: proposition prop:asc-lipschitz-family (Families with one Lipschitz constant)
 Let $L \ge 0$, and let each map $f \in \mathcal{F}$ satisfy $d_Y(f(x), f(x')) \le L \, d_X(x, x')$ for all $x, x' \in X$. Then $\mathcal{F}$ is uniformly equicontinuous. In particular, a family of differentiable functions on an interval with $|f'| \le L$ for each $f$ is uniformly equicontinuous.
@@ -66,7 +66,7 @@ Let $\varepsilon > 0$ and $\delta = \varepsilon/(L + 1)$. If $d_X(x, x') < \delt
 ::: lean prop:asc-lipschitz-family
 :::
 
-Two families of this kind appear often. For each $g \in C[a, b]$ with $\lVert g \rVert_\infty \le 1$ the function $F_g(x) = \int_a^x g$ satisfies $|F_g(x) - F_g(x')| \le |x - x'|$. So the family of the functions $F_g$ is uniformly equicontinuous. And a solution of $y' = f(t, y)$ with $|f| \le M$ has slopes at most $M$, so the solutions of one such equation form a uniformly equicontinuous family. @sec:asc-peano uses this.
+For each $g \in C[a, b]$ with $\lVert g \rVert_\infty \le 1$ the function $F_g(x) = \int_a^x g$ satisfies $|F_g(x) - F_g(x')| \le |x - x'|$. So the family of the functions $F_g$ is uniformly equicontinuous. And a solution of $y' = f(t, y)$ with $|f| \le M$ has slopes at most $M$, so the solutions of one such equation form a uniformly equicontinuous family. @sec:asc-peano uses this.
 
 ## Compact spaces
 
@@ -84,8 +84,6 @@ The space $K$ is sequentially compact (@thm:cpt-sequential-equivalence), so a su
 
 ::: lean thm:asc-uniform-equicontinuity
 :::
-
-The family $x^n$ shows that the theorem needs equicontinuity at each point of $K$, including the points where it is hardest. On $[0, q]$ with $q < 1$ these functions are equicontinuous, and so uniformly equicontinuous.
 
 ::: check chk:asc-equicontinuous
 1. Is the family of all constant functions on $\mathbb{R}$ equicontinuous? Is it bounded?

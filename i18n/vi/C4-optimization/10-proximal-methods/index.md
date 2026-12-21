@@ -1,7 +1,7 @@
 ---
 title: "Các phương pháp gần kề"
 source: content/C4-optimization/10-proximal-methods/index.md
-source_hash: "a0a7ba2f"
+source_hash: "25b84db9"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,4 +33,4 @@ Sau chương này bạn có thể:
 
 ## Kiến thức cần có
 
-Bạn cần Chương 1: phép chiếu lên một tập lồi đóng (@thm:cvxs-projection) và tính không giãn của nó (@prop:cvxs-nonexpansive). Bạn cần Chương 2: hàm chỉ thị (@def:cvxf-indicator), các hàm L-trơn và lồi mạnh (@def:cvxf-l-smooth, @def:cvxf-strongly-convex) với bổ đề giảm (@thm:cvxf-descent-lemma), các dưới gradient (@def:cvxf-subgradient) với các quy tắc của chúng (@prop:cvxf-subdifferential-rules), và hàm liên hợp (@def:cvxf-conjugate). Bạn cần Chương 6: phương pháp gradient chiếu (@def:gdes-projected-gradient) và tốc độ của nó (@thm:gdes-projected-rate). Bạn cần Chương 7: phương pháp Nesterov (@def:nest-accelerated) và năng lượng của nó (@prop:nest-lyapunov). Chương 9 trình bày hàm Lagrange tăng cường và phương pháp nhân tử, mà @sec:prox-admm dùng đến; mục đó nhắc lại những gì nó cần. Từ A1 bạn cần [[cholesky-factorization|phân tích Cholesky]].
+Bạn cần Chương 1: phép chiếu lên một tập lồi đóng (@thm:cvxs-projection) và tính không giãn của nó (@prop:cvxs-nonexpansive). Bạn cần Chương 2: hàm chỉ thị (@def:cvxf-indicator), các hàm L-trơn và lồi mạnh (@def:cvxf-l-smooth, @def:cvxf-strongly-convex) với bổ đề giảm (@thm:cvxf-descent-lemma), các dưới gradient (@def:cvxf-subgradient) với các quy tắc của chúng (@prop:cvxf-subdifferential-rules), và hàm liên hợp (@def:cvxf-conjugate). Bạn cần Chương 4: bài toán đối ngẫu của lasso (@eq:ldual-lasso-dual) và đối ngẫu Fenchel (@thm:ldual-fenchel). Bạn cần Chương 6: phương pháp gradient chiếu (@def:gdes-projected-gradient) và tốc độ của nó (@thm:gdes-projected-rate). Bạn cần Chương 7: phương pháp Nesterov (@def:nest-accelerated) và năng lượng của nó (@prop:nest-lyapunov). Chương 9 trình bày hàm Lagrange tăng cường và phương pháp nhân tử, mà @sec:prox-admm dùng đến; mục đó nhắc lại những gì nó cần. Từ A1 bạn cần [[cholesky-factorization|phân tích Cholesky]].

@@ -33,7 +33,7 @@ func (g GCircle) Value(z complex128) float64 {
 }
 ```
 
-The function Value gives the left side $A|z|^2 + \overline{B} z + B \overline{z} + C$, which the tests use to check that a point lies on a circle. They also check that each inversion is an involution and that it fixes each circle orthogonal to its circle (@thm:pdh-orthogonal-fixed).
+The tests use Value to check that a point lies on a circle. They also check that each inversion is an involution and that it fixes each circle orthogonal to its circle (@thm:pdh-orthogonal-fixed).
 
 ## The line through two points
 
@@ -133,7 +133,7 @@ func seen(tiles []Tile, c complex128) bool {
 }
 ```
 
-For $\{7, 3\}$ the program finds $1$, $8$, $29$, $85$, $232$ and $617$ tiles to the depths $0$ to $5$. The layers have $7$, $21$, $56$, $147$ and $385$ tiles, which is $7$ times the Fibonacci numbers $1$, $3$, $8$, $21$, $55$. Each layer is about $2.6$ times the one before it, which is the exponential growth of @prop:pdh-circumference seen in the tiles. The test checks these counts, and checks that all the sides of all the tiles have the same hyperbolic length. The check for a repeated tile compares each new centre with all the tiles, so the cost grows like the square of the number of tiles; for a few thousand tiles this is still fast.
+For $\{7, 3\}$ the program finds $1$, $8$, $29$, $85$, $232$ and $617$ tiles to the depths $0$ to $5$. The layers have $7$, $21$, $56$, $147$ and $385$ tiles, which is $7$ times the Fibonacci numbers $1$, $3$, $8$, $21$, $55$. Each layer is about $2.6$ times the one before it, which is the exponential growth of @prop:pdh-circumference seen in the tiles. The test checks these counts, and checks that all the sides of all the tiles have the same hyperbolic length.
 
 The centres near the unit circle need care. Two points with $|z| = 1 - \varepsilon$ have a hyperbolic distance that the formula of @prop:pdh-distance-disc computes from $1 - |z|^2 \approx 2\varepsilon$, and a rounding error of $10^{-16}$ in $|z|^2$ is a relative error of $10^{-16}/\varepsilon$ there. At the depth $5$ the centres have $\varepsilon$ above $10^{-3}$, so the test for repeats is safe. For tilings to a large depth a program should store the tiles as matrices of $\mathrm{O}^+(2,1)$, as in Chapter 10, and project only to draw.
 

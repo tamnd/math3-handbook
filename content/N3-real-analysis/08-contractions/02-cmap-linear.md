@@ -29,7 +29,7 @@ The terms of a convergent series tend to $0$, so $\lVert T^{n+1} \rVert \to 0$. 
 
 The series $\sum_k T^k$ is the **Neumann series** of $T$. It is the geometric series $1/(1 - t) = \sum t^k$, with an operator in place of the number $t$. Its partial sums are the iterates above, so @prop:cmap-a-posteriori gives an error bound for them. The condition $\sum \lVert T^k \rVert < \infty$ is weaker than $\lVert T \rVert < 1$. @sec:cmap-integral-equations uses it for operators whose powers shrink fast while the operator itself is not small.
 
-The proposition also shows that a bounded operator close to an invertible one is invertible. This fact returns in Chapter 11, in the proof of the inverse function theorem.
+Chapter 11 uses the next corollary in the proof of the inverse function theorem.
 
 ::: corollary cor:cmap-invertible-open (Small changes keep an inverse)
 Let $V$ be a Banach space, and let $A \in L(V)$ have a bounded inverse. If $B \in L(V)$ satisfies $\lVert B - A \rVert < 1/\lVert A^{-1} \rVert$, then $B$ has a bounded inverse too.
@@ -62,7 +62,7 @@ From $(0, 0)$ the iterates are $(2.25, 1.8)$, $(1.8, 0.9)$, $(2.025, 1.08)$, $(1
 The Jacobi iterates of the system $4x + y = 9$, $2x + 5y = 9$ from the origin. The two lines are the solution sets of the two equations, and they meet at $(2, 1)$. The iterates jump to alternate sides of the solution, and the distance to it shrinks by a factor of at most $\tfrac25$ at each step.
 :::
 
-Each step of the iteration needs one product of $R$ with a vector. For a large system with few nonzero entries in each row, a step is cheap, much cheaper than Gaussian elimination. The method of Gauss and Seidel uses each new value as soon as it is known. It also converges for strictly diagonally dominant matrices (@exr:cmap-jacobi-practice).
+For a large system with few nonzero entries in each row, a step of the iteration is much cheaper than Gaussian elimination. The method of Gauss and Seidel uses each new value as soon as it is known. It also converges for strictly diagonally dominant matrices (@exr:cmap-jacobi-practice).
 
 ::: check chk:cmap-linear
 1. Find the Neumann series of the matrix $T$ with the rows $(0, a)$ and $(0, 0)$, and the inverse of $I - T$. For which $a$ does the series converge?

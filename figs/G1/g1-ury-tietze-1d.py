@@ -46,7 +46,7 @@ ALT = ("A graph over the line from -0.4 to 3. Dots mark the values of f at the p
 
 @figure("g1-ury-tietze-1d", size=(FULL * 0.82, 1.7), alt=ALT)
 def tietze1d(c):
-    c.axes(-0.4, 3.0, -1.1, 1.0, xlabel="x", ylabel="", xticks=(1, 1.5, 2, 2.5), yticks=(-1, 1))
+    c.axes(-0.4, 3.0, -1.1, 1.0, xlabel="x", ylabel="", xticks=(1, 1.5, 2, 2.5), yticks=(-1, 1), halo=True)
     c.curve(EXT, color="accent", width=0.8)
     c.curve([(1.5 + k / 100, f_int(1.5 + k / 100)) for k in range(101)], color="ink", width=1.8)
     for x, y in PTS:

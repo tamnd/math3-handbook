@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.66pt" height="137.02pt" viewBox="0 0 298.66 137.02">
 <!-- figure g2-wpg-crystallographic from figs/G2/g2-wpg-crystallographic.py, function crystallographic; fig:wpg-crystallographic -->
-<metadata id="m3-figure">{"name": "g2-wpg-crystallographic", "source": "figs/G2/g2-wpg-crystallographic.py", "function": "crystallographic", "labels": ["fig:wpg-crystallographic"], "sha256": "a93bdaf48f8bbfbc884474173f42285fee943c6babe368e5623a2a8c7ebfea8c", "alt": "Two panels. Left: five arrows of equal length from a point O to the corners of a regular pentagon, labelled u to rho to the fourth u; a coloured arrow u plus rho squared u, shorter than u, points up and right. Right: arrows u and rho u at 45 degrees, with a short coloured arrow from the tip of u to the tip of rho u."}</metadata>
+<metadata id="m3-figure">{"name": "g2-wpg-crystallographic", "source": "figs/G2/g2-wpg-crystallographic.py", "function": "crystallographic", "labels": ["fig:wpg-crystallographic"], "sha256": "671c85e9425867e2da6452f9d346b0c56b28aa1eb05131b39906ad60ed0fb124", "alt": "Two panels. Left: five arrows of equal length from a point O to the corners of a regular pentagon, labelled u to rho to the fourth u; a coloured arrow u plus rho squared u, shorter than u, points up and right. Right: arrows u and rho u at 45 degrees, with a short coloured arrow from the tip of u to the tip of rho u."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -103,6 +103,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="84.028" y="112.408"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 91.78 43.16 L 64.19 43.16 C 63.64 43.16 63.2 43.6 63.2 44.14 L 63.2 54.18 C 63.2 54.73 63.64 55.18 64.19 55.18 L 91.78 55.18 C 92.32 55.18 92.77 54.73 92.77 54.18 L 92.77 44.14 C 92.77 43.6 92.32 43.16 91.78 43.16 Z M 91.78 43.16 "/>
 <g fill="#6e962c">
 <use xlink:href="#glyph-0-0" x="64.683" y="51.598"/>
 </g>

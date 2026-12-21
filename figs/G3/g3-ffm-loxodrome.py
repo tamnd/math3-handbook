@@ -59,4 +59,4 @@ def loxodrome(a, b):
         b.path([(0, 0), (math.cos(t), math.sin(t))], color="light", width=0.4)
     b.path(NORTH, color="ink", width=0.8)
     b.point((0, 0), r=1.2)
-    b.label((0, 0), r"\mathbf{n}", pos="above right", size="footnotesize")
+    b.label((0, 0), r"\mathbf{n}", pos="above right", size="footnotesize", halo=True)

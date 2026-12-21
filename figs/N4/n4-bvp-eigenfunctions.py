@@ -37,7 +37,7 @@ LAB = [(0.5, 1.0, "above"), (0.25, 1.0, "above"), (0.833, 1.0, "above"), (0.375,
 @figure("n4-bvp-eigenfunctions", size=(WIDE, H_IN), aspect="auto", alt=ALT)
 def eigenfunctions(c):
     c.view(-0.08, 1.12, -1.35, 1.4)
-    c.axes(0, 1.06, -1.2, 1.25, xlabel="t", ylabel="y", xticks=[0.5, 1], yticks=[-1, 1], over=0.06)
+    c.axes(0, 1.06, -1.2, 1.25, xlabel="t", ylabel="y", xticks=[0.5, 1], yticks=[-1, 1], over=0.06, halo=True)
     for n in range(1, 5):
         c.path([(float(t), math.sin(n * math.pi * t)) for t in TS], color=COL[n - 1],
                width=style.CURVE if n == 1 else style.VECTOR, dash=DASH[n - 1])

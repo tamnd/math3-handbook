@@ -58,7 +58,7 @@ def plot(a, b):
     a.circle((0, 0), RHO, color="accent", width=1.3)
     spokes(a, ANGLES)
     a.point((0, 0), "x", pos="below", hollow=True)
-    a.label((0.75, 0.85), "\\mathbb{R}^2", pos="center")
+    a.label((0.95, 1.0), "\\mathbb{R}^2", pos="center")
     a.label((-1.15, -1.15), "(a)", pos="right", math=False)
     b.view(-1.15, 1.15, -0.45, 1.15)
     b.path(disc_pts(0, math.pi), closed=True, fill=tint("accent", 0.12), color="muted", width=0.6, dash="dashed")

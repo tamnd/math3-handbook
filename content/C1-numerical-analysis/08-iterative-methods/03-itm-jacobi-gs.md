@@ -4,7 +4,7 @@ title: Jacobi and Gauss-Seidel
 
 Look at one equation of the model problem, at the grid point $(i, j)$:
 $$ 4 u_{ij} - u_{i - 1, j} - u_{i + 1, j} - u_{i, j - 1} - u_{i, j + 1} = h^{2} f_{ij} . $$
-If we knew the four neighbours, this equation would give $u_{ij}$ at once. The simplest method solves each equation for its own unknown, with the current guesses in place of the neighbours. The second method uses each new value as soon as it is known.
+The simplest method solves each equation for its own unknown, with the current guesses in place of the neighbours. The second method uses each new value as soon as it is known.
 
 ## The Jacobi iteration
 

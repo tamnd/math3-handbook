@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.01pt" height="147.63pt" viewBox="0 0 292.01 147.63">
 <!-- figure g5-svk-trefoil from figs/G5/g5-svk-trefoil.py, function plot; fig:svk-trefoil -->
-<metadata id="m3-figure">{"name": "g5-svk-trefoil", "source": "figs/G5/g5-svk-trefoil.py", "function": "plot", "labels": ["fig:svk-trefoil"], "sha256": "34f5ef7f6fb5b00d4f26fe637ecd7c0388ddbeb34914c57e459fa0dc7607fb68", "alt": "Two pictures. On the left a shaded ring seen from above with a dashed circle along its middle and a dot in the centre. A knotted curve winds round the ring: it goes twice round the centre and three times round the dashed circle, with three crossings where one strand passes under the other. On the right a square with parallel line segments of slope three halves, solid for the knot k and dashed for the curve k prime between them."}</metadata>
+<metadata id="m3-figure">{"name": "g5-svk-trefoil", "source": "figs/G5/g5-svk-trefoil.py", "function": "plot", "labels": ["fig:svk-trefoil"], "sha256": "527b397a9ae2cd4e2b8758baa94a11764e81249f8f5f984edb3db55f543e70a7", "alt": "Two pictures. On the left a shaded ring seen from above with a dashed circle along its middle and a dot in the centre. A knotted curve winds round the ring: it goes twice round the centre and three times round the dashed circle, with three crossings where one strand passes under the other. On the right a square with parallel line segments of slope three halves, solid for the knot k and dashed for the curve k prime between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -82,6 +82,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="65.208" y="76.708"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 112.96 59.79 L 104.36 59.79 C 103.8 59.79 103.36 60.23 103.36 60.79 L 103.36 68.68 C 103.36 69.23 103.8 69.68 104.36 69.68 L 112.96 69.68 C 113.51 69.68 113.95 69.23 113.95 68.68 L 113.95 60.79 C 113.95 60.23 113.51 59.79 112.96 59.79 Z M 112.96 59.79 "/>
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-0" x="104.85" y="66.507"/>
 </g>

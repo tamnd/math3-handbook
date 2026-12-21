@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.06pt" height="183.98pt" viewBox="0 0 336.06 183.98">
 <!-- figure g3-scv-involute from figs/G3/g3-scv-involute.py, function involute; fig:scv-involute -->
-<metadata id="m3-figure">{"name": "g3-scv-involute", "source": "figs/G3/g3-scv-involute.py", "function": "involute", "labels": ["fig:scv-involute"], "sha256": "4e96a8e4cd1648765201c8f29ec576134719c406754cf86948264c197fea39f8", "alt": "Two panels. Left: a unit circle with a spiral that starts on it and winds outward; five straight strings leave the circle along tangents and end on the spiral. Right: an upward parabola with several of its normal lines; the lines touch a curve with a sharp point above the vertex of the parabola, its evolute."}</metadata>
+<metadata id="m3-figure">{"name": "g3-scv-involute", "source": "figs/G3/g3-scv-involute.py", "function": "involute", "labels": ["fig:scv-involute"], "sha256": "742e05417a7314265274ad44886b50b799f82b5dde22df0846de4e1011ae50d8", "alt": "Two panels. Left: a unit circle with a spiral that starts on it and winds outward; five straight strings leave the circle along tangents and end on the spiral. Right: an upward parabola with several of its normal lines; the lines touch a curve with a sharp point above the vertex of the parabola, its evolute."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -132,6 +132,7 @@
 <path fill="#6e962c" d="M 229.18 85.18 C 229.18 84.63 228.74 84.18 228.19 84.18 C 227.64 84.18 227.2 84.63 227.2 85.18 C 227.2 85.72 227.64 86.17 228.19 86.17 C 228.74 86.17 229.18 85.72 229.18 85.18 Z M 229.18 85.18 "/>
 <path fill="#6e962c" d="M 203.15 53.32 C 203.15 52.77 202.7 52.32 202.15 52.32 C 201.61 52.32 201.16 52.77 201.16 53.32 C 201.16 53.87 201.61 54.31 202.15 54.31 C 202.7 54.31 203.15 53.87 203.15 53.32 Z M 203.15 53.32 "/>
 <path fill="#1f2328" d="M 237.06 103.12 C 237.06 102.19 236.3 101.44 235.37 101.44 C 234.44 101.44 233.68 102.19 233.68 103.12 C 233.68 104.06 234.44 104.82 235.37 104.82 C 236.3 104.82 237.06 104.06 237.06 103.12 Z M 237.06 103.12 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 244.93 106.6 L 225.8 106.6 C 225.25 106.6 224.81 107.05 224.81 107.6 L 224.81 116.78 C 224.81 117.33 225.25 117.77 225.8 117.77 L 244.93 117.77 C 245.48 117.77 245.93 117.33 245.93 116.78 L 245.93 107.6 C 245.93 107.05 245.48 106.6 244.93 106.6 Z M 244.93 106.6 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="226.299" y="114.621"/>
 <use xlink:href="#glyph-2-1" x="229.482" y="114.621"/>

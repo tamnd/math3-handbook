@@ -69,8 +69,8 @@ def clutching(a, b):
         s.arrow(p * 1.01, p * 1.01 + 0.4 * vn, color="series1", width=0.8)
         s.arrow(p * 1.01, p * 1.01 + 0.4 * vs, color="series2", width=0.8)
     s.draw()
-    a.label((0, 0, 1.0), "N", pos="above", size="footnotesize")
-    a.label((0, 0, -1.0), "S", pos="below", size="footnotesize")
+    a.label((0, 0, 1.0), "N", pos="above", size="footnotesize", halo=True)
+    a.label((0, 0, -1.0), "S", pos="below", size="footnotesize", halo=True)
     b.view(-1.5, 1.5, -1.5, 1.5)
     b.circle((0, 0), 1.0, color="ink", width=0.6)
     for th in np.linspace(0, 2 * math.pi, 12, endpoint=False):

@@ -38,4 +38,4 @@ def opening(c):
     c.point(A, "A", pos="below left")
     c.point(B, "B", pos="below right")
     c.point(C, "C", pos="above")
-    c.point(X, "X", pos="right", r=2.2)
+    c.point(X, "X", pos="right", r=2.2, halo=True)

@@ -67,7 +67,7 @@ def plot(a, b):
             side = "left" if NODES[d][0] < NODES[n][0] or (NODES[d][0] == NODES[n][0] and n == 3) else "right"
             if (n, d) == (2, 1):
                 side = "left"
-            b.label(mid, f"z^{{{n // d}}}" if n // d > 1 else "z", pos=side, size="footnotesize")
+            b.label(mid, f"z^{{{n // d}}}" if n // d > 1 else "z", pos=side, size="footnotesize", halo=True)
     x0, y0 = NODES[0]
     b.segment((x0 - 0.45, y0), (x0 + 0.45, y0), color="accent", width=1.4)
     b.label((x0 + 0.45, y0), "\\mathbb{R}", pos="right")

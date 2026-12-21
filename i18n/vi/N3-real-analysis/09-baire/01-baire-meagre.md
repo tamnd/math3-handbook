@@ -1,12 +1,12 @@
 ---
 title: Tập không đâu trù mật và tập gầy
 source: content/N3-real-analysis/09-baire/01-baire-meagre.md
-source_hash: "843fa296"
+source_hash: "59d5c5e6"
 translator: agent
 reviewed_by: ""
 ---
 
-Có nhiều cách để nói rằng một tập số thực là nhỏ. Một tập hữu hạn là nhỏ, và một tập đếm được là nhỏ theo nghĩa của N1, vì tập số thực không đếm được (@thm:reals-uncountable). Chương này dùng một nghĩa thứ ba, chỉ phụ thuộc vào các tập mở. Một tập là nhỏ theo nghĩa này khi nó mỏng gần mỗi điểm: mỗi hình cầu chứa một hình cầu nhỏ hơn không giao với tập. Một hợp đếm được của những tập mỏng như vậy vẫn là nhỏ, và định lý Baire ở mục sau nói rằng nó không thể lấp đầy một không gian đầy đủ.
+Có nhiều cách để nói rằng một tập số thực là nhỏ. Một tập hữu hạn là nhỏ, và một tập đếm được là nhỏ theo nghĩa của N1, vì tập số thực không đếm được (@thm:reals-uncountable). Chương này dùng một nghĩa thứ ba, chỉ phụ thuộc vào các tập mở. Một tập là nhỏ theo nghĩa này khi nó mỏng gần mỗi điểm: mỗi hình cầu chứa một hình cầu nhỏ hơn không giao với tập.
 
 ## Tập không đâu trù mật
 
@@ -57,7 +57,7 @@ Trên: bước thứ năm của tập Cantor trên $[0, 1]$, và hình cầu $B(
 
 ## Tập gầy và tập phần dư
 
-Tập số hữu tỉ là một hợp đếm được của các điểm, và mỗi điểm không đâu trù mật trong $\mathbb{R}$. Baire gọi một hợp đếm được của các tập không đâu trù mật là một tập thuộc phạm trù thứ nhất. Tên hiện đại thì ngắn hơn.
+Tập số hữu tỉ là một hợp đếm được của các điểm, và mỗi điểm không đâu trù mật trong $\mathbb{R}$.
 
 ::: definition def:baire-meagre (Tập gầy)
 Cho $X$ là một không gian mêtric. Một tập $M \subseteq X$ là một **tập gầy** của $X$, hay **gầy** trong $X$, khi nó là một hợp đếm được $M = \bigcup_{n \ge 1} A_n$ của các tập không đâu trù mật $A_n$ của $X$.
@@ -117,7 +117,7 @@ Một tập của một không gian mêtric $X$ là một **tập F-sigma**, vi�
 ::: lean def:baire-f-sigma
 :::
 
-Các chữ cái này đến từ Hausdorff. Chữ $G$ là từ tiếng Đức Gebiet, một miền mở, và $\delta$ là từ Durchschnitt, một phép giao. Chữ $F$ là từ tiếng Pháp fermé, đóng, và $\sigma$ là từ Summe, một phép hợp. Theo các quy tắc de Morgan, một tập là $G_\delta$ khi và chỉ khi phần bù của nó là $F_\sigma$.
+Theo các quy tắc de Morgan, một tập là $G_\delta$ khi và chỉ khi phần bù của nó là $F_\sigma$.
 
 ::: example ex:baire-g-delta (Các tập G-delta và F-sigma)
 1. Mỗi tập mở là $G_\delta$, và mỗi tập đóng là $F_\sigma$.

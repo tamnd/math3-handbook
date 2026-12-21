@@ -22,7 +22,7 @@ The sets $B_n$ are nonempty, closed and nested, and their diameters are at most 
 ::: lean thm:baire-category
 :::
 
-@fig:baire-nested-balls shows the construction in the plane, where each $U_n$ is the complement of a curve. The curves are closed and contain no disc, so their complements are dense open sets. Each new ball lies in the one before and misses the next curve.
+@fig:baire-nested-balls shows the construction in the plane, where each $U_n$ is the complement of a curve. The curves are closed and contain no disc, so their complements are dense open sets.
 
 ::: figure fig:baire-nested-balls {fig=n3-baire-nested-balls width=0.8}
 The proof of @thm:baire-category in the plane, with $U_n$ the complement of the curve $C_n$. (a) The ball $B_1$ misses the curve $C_1$, and the ball $B_2$ inside it misses $C_2$. (b) The dashed square of (a), enlarged: $B_3$ lies in $B_2$ and misses $C_3$, and $B_4$ lies in $B_3$ and misses $C_4$. Each radius is less than half the one before, so the balls close in on one point, which lies on none of the curves.
@@ -51,7 +51,7 @@ Let $X$ be a nonempty complete metric space.
 ::: lean cor:baire-category
 :::
 
-Part 3 is the form that most applications use. A complete space covered by countably many closed sets has a ball inside one of them. The uses in the next sections choose closed sets $F_n$ by a bound with the number $n$, and then part 3 gives a ball on which the bound holds.
+Part 3 is the form that most applications use. The uses in the next sections choose closed sets $F_n$ by a bound with the number $n$, and then part 3 gives a ball on which the bound holds.
 
 ## Baire spaces
 
@@ -72,11 +72,11 @@ So @thm:baire-category says that each complete metric space is a Baire space. Th
 3. The interval $(0, 1)$ with the distance $|x - y|$ is not complete. The map $h(t) = \tan(\pi t - \tfrac{\pi}{2})$ is a continuous bijection onto $\mathbb{R}$ with a continuous inverse. It maps open sets to open sets and dense sets to dense sets, in both directions. So $(0, 1)$ is a Baire space, since $\mathbb{R}$ is one.
 :::
 
-Example 3 shows that the Baire property is a property of the open sets, while completeness depends on the metric. A theorem of Alexandroff, proved in Chapter 1 of [@kechris1995], says that each $G_\delta$ subset of a complete metric space has a complete metric with the same open sets. So each such set is a Baire space.
+Example 3 shows that the Baire property is a property of the open sets, while completeness depends on the metric.
 
 ## Category and size
 
-In the language of Baire, a meagre set is of the first category, and a set that is not meagre is of the second category. The theorem says that a nonempty complete space is of the second category in itself, and this explains its name. A meagre set is small, and a residual set is large, in a sense that differs from size by counting. The Cantor set is uncountable and meagre. Chapter 13 introduces a third sense, the sets of measure zero. The two senses do not agree, and the book of Oxtoby compares them [@oxtoby1980].
+In the language of Baire, a meagre set is of the first category, and a set that is not meagre is of the second category. The theorem says that a nonempty complete space is of the second category in itself, and this explains its name. A meagre set is small, and a residual set is large, in a sense that differs from size by counting. Chapter 13 introduces a third sense, the sets of measure zero. The two senses do not agree, and the book of Oxtoby compares them [@oxtoby1980].
 
 ::: check chk:baire-theorem
 1. In the proof of @thm:baire-category, why are the closed balls $B_n$ used, and not the open balls $B(c_n, r_n)$?

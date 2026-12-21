@@ -48,4 +48,4 @@ def circumference(a):
     a.label((RMAX, 1.0), NAME[0], pos="right", color=COL[0], size="footnotesize")
     a.label((RMAX, RATIO[1][-1]), NAME[1], pos="right", color=COL[1], size="footnotesize")
     k = int(np.argmax(RATIO[-1] > 2.4))
-    a.label((rs[k], 2.4), NAME[-1], pos="left", color=COL[-1], size="footnotesize")
+    a.label((rs[k], 2.4), NAME[-1], pos="left", color=COL[-1], size="footnotesize", halo=True)

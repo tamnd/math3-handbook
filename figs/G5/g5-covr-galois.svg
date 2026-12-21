@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="268.86pt" height="160.03pt" viewBox="0 0 268.86 160.03">
 <!-- figure g5-covr-galois from figs/G5/g5-covr-galois.py, function plot; fig:covr-galois -->
-<metadata id="m3-figure">{"name": "g5-covr-galois", "source": "figs/G5/g5-covr-galois.py", "function": "plot", "labels": ["fig:covr-galois"], "sha256": "a9baff5f0b31585c7249f972e0018d13145a53d0611f68cba390dc139a428423", "alt": "Two diagrams of the same shape. In the first, the subgroup 0 at the top, below it 6Z, below that 2Z on the left and 3Z on the right, and Z at the bottom, joined by lines. In the second, the same places hold a line R at the top and small circles below it, marked z^6, z^2, z^3 and S^1; the lines between them are marked with the maps z^3, z^2, z^2 and z^3."}</metadata>
+<metadata id="m3-figure">{"name": "g5-covr-galois", "source": "figs/G5/g5-covr-galois.py", "function": "plot", "labels": ["fig:covr-galois"], "sha256": "03b283fdec824afe54befff8732d8311bd414f7241cacb082ec36f95e31c913c", "alt": "Two diagrams of the same shape. In the first, the subgroup 0 at the top, below it 6Z, below that 2Z on the left and 3Z on the right, and Z at the bottom, joined by lines. In the second, the same places hold a line R at the top and small circles below it, marked z^6, z^2, z^3 and S^1; the lines between them are marked with the maps z^3, z^2, z^2 and z^3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -99,24 +99,28 @@
 <path fill="none" stroke-width="1.196" stroke="#6e962c" stroke-miterlimit="10" d="M 266.2 -89.12 C 266.2 -84.08 262.12 -79.99 257.08 -79.99 C 252.04 -79.99 247.95 -84.08 247.95 -89.12 C 247.95 -94.16 252.04 -98.25 257.08 -98.25 C 262.12 -98.25 266.2 -94.16 266.2 -89.12 Z M 266.2 -89.12 " transform="matrix(0.994, 0, 0, -0.994, -10.783, 0.241)"/>
 </g>
 <path fill="none" stroke-width="1.196" stroke="#6e962c" stroke-miterlimit="10" d="M 224.76 -130.57 C 224.76 -125.52 220.68 -121.44 215.63 -121.44 C 210.59 -121.44 206.51 -125.52 206.51 -130.57 C 206.51 -135.61 210.59 -139.69 215.63 -139.69 C 220.68 -139.69 224.76 -135.61 224.76 -130.57 Z M 224.76 -130.57 " transform="matrix(0.994, 0, 0, -0.994, -10.783, 0.241)"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 179.57 63.4 L 171.73 63.4 C 171.18 63.4 170.74 63.84 170.74 64.39 L 170.74 72.07 C 170.74 72.62 171.18 73.06 171.73 73.06 L 179.57 73.06 C 180.12 73.06 180.56 72.62 180.56 72.07 L 180.56 64.39 C 180.56 63.84 180.12 63.4 179.57 63.4 Z M 179.57 63.4 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="172.227" y="71.48"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="175.816" y="68.509"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 235.34 63.4 L 227.51 63.4 C 226.96 63.4 226.52 63.84 226.52 64.39 L 226.52 72.07 C 226.52 72.62 226.96 73.06 227.51 73.06 L 235.34 73.06 C 235.89 73.06 236.33 72.62 236.33 72.07 L 236.33 64.39 C 236.33 63.84 235.89 63.4 235.34 63.4 Z M 235.34 63.4 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="228.001" y="71.48"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-1" x="231.59" y="68.509"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 179.57 104.59 L 171.73 104.59 C 171.18 104.59 170.74 105.04 170.74 105.58 L 170.74 113.26 C 170.74 113.81 171.18 114.25 171.73 114.25 L 179.57 114.25 C 180.12 114.25 180.56 113.81 180.56 113.26 L 180.56 105.58 C 180.56 105.04 180.12 104.59 179.57 104.59 Z M 179.57 104.59 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="172.227" y="112.673"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-1" x="175.816" y="109.702"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 220.79 104.59 L 212.95 104.59 C 212.41 104.59 211.96 105.04 211.96 105.58 L 211.96 113.26 C 211.96 113.81 212.41 114.25 212.95 114.25 L 220.79 114.25 C 221.34 114.25 221.78 113.81 221.78 113.26 L 221.78 105.58 C 221.78 105.04 221.34 104.59 220.79 104.59 Z M 220.79 104.59 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="213.449" y="112.673"/>
 </g>

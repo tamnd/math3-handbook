@@ -41,7 +41,7 @@ So $\lVert T_i u \rVert \le 2n/s$, and with $s \to r$ we get $\lVert T_i u \rVer
 ::: lean thm:baire-uniform-boundedness
 :::
 
-Banach and Steinhaus called part 2 the principle of the condensation of singularities [@banachsteinhaus1927]. If the norms are unbounded, then the bad points are not rare, but typical.
+Banach and Steinhaus called part 2 the principle of the condensation of singularities [@banachsteinhaus1927].
 
 ::: corollary cor:baire-pointwise-limit (Pointwise limits of bounded linear maps)
 Let $V$ be a Banach space, $W$ a normed space, and $T_k \colon V \to W$ bounded linear maps such that $T x = \lim_k T_k x$ exists for each $x \in V$. Then $T$ is a bounded linear map, and $\lVert T \rVert \le \sup_k \lVert T_k \rVert < \infty$.
@@ -91,7 +91,7 @@ The numbers $L_n$ are the Lebesgue constants. They grow like $\log n$, so $\sup_
 The continuous functions $f$ with $f(-\pi) = f(\pi)$ whose Fourier series has unbounded partial sums at $0$ form a residual set of $V$. In particular there is a continuous function whose Fourier series diverges at $0$.
 :::
 
-The proof gives no formula for such a function, but it shows that they are typical. A later volume on Fourier analysis studies when Fourier series converge, and builds such functions by hand.
+The proof gives no formula for such a function, but it shows that they are typical.
 
 ::: check chk:baire-uniform-boundedness
 1. Let $T_n \colon \mathbb{R} \to \mathbb{R}$ be $T_n x = n x$. Is the family bounded at each point?

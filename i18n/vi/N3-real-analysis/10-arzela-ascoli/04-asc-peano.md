@@ -1,12 +1,12 @@
 ---
 title: Định lý tồn tại Peano
 source: content/N3-real-analysis/10-arzela-ascoli/04-asc-peano.md
-source_hash: "690f194a"
+source_hash: "9e64d648"
 translator: agent
 reviewed_by: ""
 ---
 
-Định lý Picard-Lindelöf (@thm:cmap-picard-local) giải $y' = f(t, y)$ khi $f$ thỏa một điều kiện Lipschitz theo $y$. Thiếu điều kiện đó, nghiệm vẫn tồn tại khi $f$ liên tục. Tính duy nhất có thể không còn, nên không ánh xạ co nào tìm được nghiệm. Thay vào đó, chứng minh lấy các đa giác Euler với bước ngày càng nhỏ, và dùng định lý Arzelà-Ascoli để trích ra một dãy con hội tụ.
+Định lý Picard-Lindelöf (@thm:cmap-picard-local) giải $y' = f(t, y)$ khi $f$ thỏa một điều kiện Lipschitz theo $y$. Thiếu điều kiện đó, nghiệm vẫn tồn tại khi $f$ liên tục. Tính duy nhất có thể không còn, nên không ánh xạ co nào tìm được nghiệm.
 
 Ta làm việc với một phương trình thực. Cho $\alpha, r > 0$, và cho $f$ liên tục trên hình chữ nhật
 $$ R = [a, a + \alpha] \times [y_0 - r, y_0 + r] . $$ {#eq:asc-rectangle}
@@ -29,7 +29,7 @@ $$ \varphi_m(t) = y_0 + \int_a^t g_m(s) \, ds \qquad (t \in J) . $$ {#eq:asc-eul
 Ta chứng minh bằng quy nạp theo $i$ rằng $|y_i - y_0| \le M(t_i - a)$. Điều này đúng với $i = 0$. Nếu nó đúng với $i < m$, thì $|y_i - y_0| \le Mh \le r$, nên $(t_i, y_i) \in R$ và $|f(t_i, y_i)| \le M$. Khi đó @eq:asc-euler-step cho $|y_{i+1} - y_0| \le M(t_i - a) + M\tau = M(t_{i+1} - a)$. Vậy mỗi đoạn có độ dốc $f(t_i, y_i)$ với giá trị tuyệt đối nhiều nhất là $M$, điều này cho @eq:asc-euler-lipschitz và cận $|\varphi_m(t) - y_0| \le M(t - a)$. Hàm $g_m$ là độ dốc của $\varphi_m$ trên mỗi đoạn, điều này cho @eq:asc-euler-integral.
 :::
 
-@fig:asc-euler-polygons cho thấy bốn đa giác Euler của một phương trình. Chúng tiến gần tới nghiệm khi bước co lại, và tất cả đều có độ dốc nhiều nhất là $\tfrac54$.
+@fig:asc-euler-polygons cho thấy bốn đa giác Euler của một phương trình.
 
 ::: figure fig:asc-euler-polygons {fig=n3-asc-euler-polygons width=0.62}
 Các đa giác Euler của $y' = t - y^2$, $y(0) = 1$ trên $[0, 3]$ với $m = 2, 4, 8$ và $16$ bước, và nghiệm màu đen. Các đa giác kết thúc tại $1.375$, $1.559$, $1.639$ và $1.636$, còn nghiệm kết thúc tại $1.633$. Tất cả đều có độ dốc nhiều nhất là $\tfrac54$, nên chúng tạo thành một họ đồng liên tục.
@@ -53,7 +53,7 @@ $$ \varphi(t) = y_0 + \int_a^t f(s, \varphi(s)) \, ds \qquad (t \in J) . $$
 Hàm dưới dấu tích phân liên tục, nên $\varphi$ là nghiệm của bài toán theo @lem:ode-integral-equation.
 :::
 
-Chứng minh không cho công thức nào và không cho tốc độ nào cho dãy con. Khi nghiệm là duy nhất, không cần đến dãy con.
+Khi nghiệm là duy nhất, không cần đến dãy con.
 
 ::: corollary cor:asc-euler-convergence (Phương pháp Euler hội tụ)
 Nếu bài toán của @thm:asc-peano có đúng một nghiệm $y$ trên $J$ với giá trị trong $[y_0 - r, y_0 + r]$, thì cả dãy $\varphi_m$ hội tụ đều tới $y$ trên $J$.
@@ -81,7 +81,7 @@ Bài toán $y' = \sqrt{|y|}$, $y(0) = 0$. (a) Các nghiệm của @eq:asc-sqrt-s
 
 ## Một chương trình
 
-Chứng minh gợi ý một chương trình. Chương trình chia đôi bước hết lần này tới lần khác, kiểm tra các cận của @lem:asc-euler-polygons, và báo cáo khoảng cách giữa hai đa giác liên tiếp.
+Chứng minh gợi ý một chương trình.
 
 ::: algorithm alg:asc-euler-polygon (Các đa giác Euler với bước chia đôi)
 1. cho $f$, khoảng $[a, b]$ với $b - a \le r/M$, giá trị $y_0$, các cận $r$ và $M$, số bước ban đầu $m_0$ và số mức

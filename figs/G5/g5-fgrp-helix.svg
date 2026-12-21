@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="171.51pt" height="185.62pt" viewBox="0 0 171.51 185.62">
 <!-- figure g5-fgrp-helix from figs/G5/g5-fgrp-helix.py, function plot; fig:fgrp-helix -->
-<metadata id="m3-figure">{"name": "g5-fgrp-helix", "source": "figs/G5/g5-fgrp-helix.py", "function": "plot", "labels": ["fig:fgrp-helix"], "sha256": "764b25238c9a857944306bedad67fc84d6ba4be14c500f125d45e75766ff0b82", "alt": "A helix above a flat circle drawn as an ellipse. On the helix three points 0, 1 and 2, one above the other, straight above the point x_0 of the circle. The part of the helix from 0 to 2 is thick and marked with the lift of f; the circle is marked f. An arrow p points down from the helix to the circle."}</metadata>
+<metadata id="m3-figure">{"name": "g5-fgrp-helix", "source": "figs/G5/g5-fgrp-helix.py", "function": "plot", "labels": ["fig:fgrp-helix"], "sha256": "55004629aa934a4a6406c625561e6cb5f8a53ead2a311802b468471c2ceb0127", "alt": "A helix above a flat circle drawn as an ellipse. On the helix three points 0, 1 and 2, one above the other, straight above the point x_0 of the circle. The part of the helix from 0 to 2 is thick and marked with the lift of f; the circle is marked f. An arrow p points down from the helix to the circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -117,12 +117,15 @@
 <path fill="#1f2328" d="M 157.83 81.83 C 157.83 80.95 157.12 80.24 156.24 80.24 C 155.36 80.24 154.65 80.95 154.65 81.83 C 154.65 82.71 155.36 83.42 156.24 83.42 C 157.12 83.42 157.83 82.71 157.83 81.83 Z M 157.83 81.83 "/>
 <path fill="#1f2328" d="M 157.83 56.54 C 157.83 55.66 157.12 54.95 156.24 54.95 C 155.36 54.95 154.65 55.66 154.65 56.54 C 154.65 57.41 155.36 58.12 156.24 58.12 C 157.12 58.12 157.83 57.41 157.83 56.54 Z M 157.83 56.54 "/>
 <path fill="#1f2328" d="M 157.83 155.24 C 157.83 154.36 157.12 153.65 156.24 153.65 C 155.36 153.65 154.65 154.36 154.65 155.24 C 154.65 156.12 155.36 156.83 156.24 156.83 C 157.12 156.83 157.83 156.12 157.83 155.24 Z M 157.83 155.24 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 165.75 102.84 L 160.6 102.84 C 160.05 102.84 159.61 103.29 159.61 103.84 L 159.61 110.37 C 159.61 110.92 160.05 111.36 160.6 111.36 L 165.75 111.36 C 166.3 111.36 166.74 110.92 166.74 110.37 L 166.74 103.84 C 166.74 103.29 166.3 102.84 165.75 102.84 Z M 165.75 102.84 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="161.094" y="109.785"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 165.75 77.62 L 160.6 77.62 C 160.05 77.62 159.61 78.06 159.61 78.61 L 159.61 85.05 C 159.61 85.61 160.05 86.05 160.6 86.05 L 165.75 86.05 C 166.3 86.05 166.74 85.61 166.74 85.05 L 166.74 78.61 C 166.74 78.06 166.3 77.62 165.75 77.62 Z M 165.75 77.62 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="161.094" y="84.542"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 165.75 52.31 L 160.6 52.31 C 160.05 52.31 159.61 52.75 159.61 53.3 L 159.61 59.77 C 159.61 60.32 160.05 60.76 160.6 60.76 L 165.75 60.76 C 166.3 60.76 166.74 60.32 166.74 59.77 L 166.74 53.3 C 166.74 52.75 166.3 52.31 165.75 52.31 Z M 165.75 52.31 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="161.094" y="59.253"/>
 </g>

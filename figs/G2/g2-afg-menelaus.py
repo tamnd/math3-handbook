@@ -37,4 +37,4 @@ def menelaus(c):
     c.segment(Q - 0.25 * (P - Q), P + 0.15 * (P - Q), color="accent", width=1.0)
     for p, n, pos in ((A, "A", "below left"), (B, "B", "below"), (C, "C", "above"),
                       (P, "P", "below left"), (Q, "Q", 200), (R, "R", "below")):
-        c.point(p, n, pos=pos)
+        c.point(p, n, pos=pos, halo=n == "Q")

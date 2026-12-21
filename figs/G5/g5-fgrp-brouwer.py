@@ -46,6 +46,6 @@ def plot(c):
     c.point(X, "x", pos="right")
     c.point(RX, "r(x)", pos="above left")
     c.segment(GY, Y, color="muted", width=0.6, dash="dashed")
-    c.point(GY, "g(y)", pos="below")
+    c.point(GY, "g(y)", pos="below left")
     c.point(Y, "y = r(y)", pos="left")
     c.label((0.75, -0.75), "D^2", pos="below right")

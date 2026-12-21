@@ -1,12 +1,12 @@
 ---
 title: Điểm bất động không cần tính co
 source: content/N3-real-analysis/08-contractions/07-cmap-beyond.md
-source_hash: "0e2ec81c"
+source_hash: 9a37d2d8
 translator: agent
 reviewed_by: ""
 ---
 
-Nguyên lý ánh xạ co đòi hỏi một hệ số đều $L < 1$, và @ex:cmap-no-fixed-point đã cho thấy điều kiện yếu hơn $d(f(x), f(y)) < d(x, y)$ là không đủ trên $\mathbb{R}$. Trên một không gian compact thì điều kiện đó đủ. Tính compact thay cho hệ số đều, giống như nó đã thay cho các cận đều trong Chương 4 và 5.
+Nguyên lý ánh xạ co đòi hỏi một hệ số đều $L < 1$, và @ex:cmap-no-fixed-point đã cho thấy điều kiện yếu hơn $d(f(x), f(y)) < d(x, y)$ là không đủ trên $\mathbb{R}$. Trên một không gian compact thì điều kiện đó đủ.
 
 ::: proposition prop:cmap-edelstein (Định lý Edelstein)
 Cho $X$ là một không gian mêtric compact không rỗng, và cho $f \colon X \to X$ thỏa mãn
@@ -39,9 +39,7 @@ Chương 6 đã tìm một điểm bất động của mỗi ánh xạ liên t�
 Cho $\bar B$ là hình cầu đơn vị đóng của $\mathbb{R}^n$. Mỗi ánh xạ liên tục $f \colon \bar B \to \bar B$ có một điểm bất động.
 :::
 
-Chứng minh cho $n \ge 2$ cần những công cụ mà tập sách này không xây dựng. Tập sách về tôpô, G1, chứng minh trường hợp $n = 2$ bằng nhóm cơ bản, và trường hợp tổng quát bằng đồng điều. Kết quả là một tính chất tôpô của hình cầu (@def:mcont-topological-property), nên nó đúng cho mỗi tập đồng phôi với $\bar B$, chẳng hạn một hình vuông đóng hay một tam giác đóng. Tập sách về giải tích hàm, N7, mở rộng nó cho các tập lồi compact của không gian Banach, đó là định lý Schauder, và dùng nó cho các phương trình vi phân có vế phải liên tục mà không Lipschitz.
-
-Ba định lý của chương này trả lời những câu hỏi khác nhau. Nguyên lý ánh xạ co cho một điểm bất động duy nhất, một phương pháp và một cận sai số, dưới một điều kiện mạnh. Định lý Edelstein cho cùng các kết luận đó nhưng không có cận sai số, dưới một điều kiện yếu hơn và có thêm tính compact. Định lý Brouwer chỉ cho sự tồn tại, dưới điều kiện yếu nhất, và các chứng minh của nó không cho một phương pháp nào nhanh trong trường hợp tổng quát.
+Chứng minh cho $n \ge 2$ cần những công cụ mà tập sách này không xây dựng. Tập sách về tôpô, G1, chứng minh trường hợp $n = 2$ bằng nhóm cơ bản, và trường hợp tổng quát bằng đồng điều. Kết quả là một tính chất tôpô của hình cầu (@def:mcont-topological-property), nên nó đúng cho mỗi tập đồng phôi với $\bar B$, chẳng hạn một hình vuông đóng hay một tam giác đóng. Tập sách về giải tích hàm, N7, mở rộng nó cho các tập lồi compact của không gian Banach, đó là định lý Schauder, và dùng nó cho các phương trình vi phân có vế phải liên tục mà không Lipschitz. Định lý Brouwer chỉ cho sự tồn tại, và các chứng minh của nó không cho một phương pháp nào nhanh trong trường hợp tổng quát.
 
 ::: check chk:cmap-beyond
 1. Hàm $f(x) = \sqrt{x^2 + 1}$ có thỏa mãn điều kiện của @prop:cmap-edelstein trên $[0, 10]$ không? Vì sao mệnh đề không áp dụng được?

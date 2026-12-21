@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.02pt" height="162.35pt" viewBox="0 0 344.02 162.35">
 <!-- figure g4-tlie-angle-form from figs/G4/g4-tlie-angle-form.py, function angle_form; fig:tlie-angle-form -->
-<metadata id="m3-figure">{"name": "g4-tlie-angle-form", "source": "figs/G4/g4-tlie-angle-form.py", "function": "angle_form", "labels": ["fig:tlie-angle-form"], "sha256": "773d58d344a5823b53a5a6dc7ee7e7c50b58e127c2c9f22b5d29d9972baa5678", "alt": "Two panels. On the left, eleven rays leave the origin at equal angles, and a dashed ray goes to the left along the negative x-axis; the rays crowd together near the origin. On the right, the graph of a rising line on an interval, which jumps down by two pi in the middle and rises again."}</metadata>
+<metadata id="m3-figure">{"name": "g4-tlie-angle-form", "source": "figs/G4/g4-tlie-angle-form.py", "function": "angle_form", "labels": ["fig:tlie-angle-form"], "sha256": "9cae2cd639c401f0e6cc157d6b43760e6c22785b426a472ce74bd78cd693e974", "alt": "Two panels. On the left, eleven rays leave the origin at equal angles, and a dashed ray goes to the left along the negative x-axis; the rays crowd together near the origin. On the right, the graph of a rising line on an interval, which jumps down by two pi in the middle and rises again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -114,19 +114,24 @@
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 289.99 -134.03 L 289.99 -20.72 " transform="matrix(0.996, 0, 0, -0.996, -18.089, 2.552)"/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 291.58 -20.72 C 291.58 -19.84 290.87 -19.13 289.99 -19.13 C 289.11 -19.13 288.4 -19.84 288.4 -20.72 C 288.4 -21.6 289.11 -22.31 289.99 -22.31 C 290.87 -22.31 291.58 -21.6 291.58 -20.72 Z M 291.58 -20.72 " transform="matrix(0.996, 0, 0, -0.996, -18.089, 2.552)"/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 291.58 -134.03 C 291.58 -133.14 290.87 -132.43 289.99 -132.43 C 289.11 -132.43 288.4 -133.14 288.4 -134.03 C 288.4 -134.9 289.11 -135.62 289.99 -135.62 C 290.87 -135.62 291.58 -134.9 291.58 -134.03 Z M 291.58 -134.03 " transform="matrix(0.996, 0, 0, -0.996, -18.089, 2.552)"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 338.02 81.21 L 333.83 81.21 C 333.28 81.21 332.84 81.66 332.84 82.2 L 332.84 87.21 C 332.84 87.75 333.28 88.2 333.83 88.2 L 338.02 88.2 C 338.57 88.2 339.01 87.75 339.01 87.21 L 339.01 82.2 C 339.01 81.66 338.57 81.21 338.02 81.21 Z M 338.02 81.21 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="334.325" y="86.621"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 216.84 5.4 L 211.77 5.4 C 211.22 5.4 210.78 5.85 210.78 6.39 L 210.78 13.73 C 210.78 14.28 211.22 14.72 211.77 14.72 L 216.84 14.72 C 217.38 14.72 217.83 14.28 217.83 13.73 L 217.83 6.39 C 217.83 5.85 217.38 5.4 216.84 5.4 Z M 216.84 5.4 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="212.267" y="13.124"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 273.59 82.4 L 267.9 82.4 C 267.35 82.4 266.91 82.84 266.91 83.39 L 266.91 87.88 C 266.91 88.43 267.35 88.88 267.9 88.88 L 273.59 88.88 C 274.13 88.88 274.58 88.43 274.58 87.88 L 274.58 83.39 C 274.58 82.84 274.13 82.4 273.59 82.4 Z M 273.59 82.4 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="268.396" y="87.292"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 210.54 132.8 L 199.71 132.8 C 199.17 132.8 198.72 133.25 198.72 133.79 L 198.72 138.29 C 198.72 138.84 199.17 139.28 199.71 139.28 L 210.54 139.28 C 211.09 139.28 211.54 138.84 211.54 138.29 L 211.54 133.79 C 211.54 133.25 211.09 132.8 210.54 132.8 Z M 210.54 132.8 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="200.211" y="137.696"/>
 <use xlink:href="#glyph-0-3" x="205.355" y="137.696"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 210.54 19.95 L 204.86 19.95 C 204.31 19.95 203.87 20.39 203.87 20.95 L 203.87 25.44 C 203.87 25.98 204.31 26.43 204.86 26.43 L 210.54 26.43 C 211.09 26.43 211.54 25.98 211.54 25.44 L 211.54 20.95 C 211.54 20.39 211.09 19.95 210.54 19.95 Z M 210.54 19.95 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="205.355" y="24.846"/>
 </g>
