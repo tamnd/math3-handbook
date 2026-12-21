@@ -45,6 +45,16 @@ Written by `mhb figs --index --volume C5`; do not edit. Each picture is drawn fr
 | <img src="c5-kmc-plusplus.svg" width="220" alt="c5-kmc-plusplus"><br>c5-kmc-plusplus | [c5-kmc-plusplus.py `plusplus`](c5-kmc-plusplus.py#L52) | fig:kmc-plusplus | [C5-data-analysis/07-k-means/04-kmc-plusplus.md:98](../../content/C5-data-analysis/07-k-means/04-kmc-plusplus.md#L98) |
 | <img src="c5-kmc-rings.svg" width="220" alt="c5-kmc-rings"><br>c5-kmc-rings | [c5-kmc-rings.py `rings_figure`](c5-kmc-rings.py#L29) | fig:kmc-rings | [C5-data-analysis/07-k-means/07-kmc-limits.md:27](../../content/C5-data-analysis/07-k-means/07-kmc-limits.md#L27) |
 | <img src="c5-kmc-voronoi.svg" width="220" alt="c5-kmc-voronoi"><br>c5-kmc-voronoi | [c5-kmc-voronoi.py `voronoi`](c5-kmc-voronoi.py#L42) | fig:kmc-voronoi | [C5-data-analysis/07-k-means/02-kmc-problem.md:54](../../content/C5-data-analysis/07-k-means/02-kmc-problem.md#L54) |
+| <img src="c5-krn-features.svg" width="220" alt="c5-krn-features"><br>c5-krn-features | [c5-krn-features.py `rff_figure`](c5-krn-features.py#L37) |  |  |
+| <img src="c5-krn-gram.svg" width="220" alt="c5-krn-gram"><br>c5-krn-gram | [c5-krn-gram.py `gram`](c5-krn-gram.py#L29) |  |  |
+| <img src="c5-krn-hinge.svg" width="220" alt="c5-krn-hinge"><br>c5-krn-hinge | [c5-krn-hinge.py `losses`](c5-krn-hinge.py#L45) |  |  |
+| <img src="c5-krn-kernels.svg" width="220" alt="c5-krn-kernels"><br>c5-krn-kernels | [c5-krn-kernels.py `kernels`](c5-krn-kernels.py#L25) |  |  |
+| <img src="c5-krn-kpca.svg" width="220" alt="c5-krn-kpca"><br>c5-krn-kpca | [c5-krn-kpca.py `kpca_figure`](c5-krn-kpca.py#L34) |  |  |
+| <img src="c5-krn-opening.svg" width="220" alt="c5-krn-opening"><br>c5-krn-opening | [c5-krn-opening.py `opening`](c5-krn-opening.py#L31) |  |  |
+| <img src="c5-krn-ridge.svg" width="220" alt="c5-krn-ridge"><br>c5-krn-ridge | [c5-krn-ridge.py `ridge_fit`](c5-krn-ridge.py#L36) |  |  |
+| <img src="c5-krn-svm-rings.svg" width="220" alt="c5-krn-svm-rings"><br>c5-krn-svm-rings | [c5-krn-svm-rings.py `svm_rings`](c5-krn-svm-rings.py#L45) |  |  |
+| <img src="c5-krn-svm.svg" width="220" alt="c5-krn-svm"><br>c5-krn-svm | [c5-krn-svm.py `svm`](c5-krn-svm.py#L49) |  |  |
+| <img src="c5-krn-tumours.svg" width="220" alt="c5-krn-tumours"><br>c5-krn-tumours | [c5-krn-tumours.py `grid`](c5-krn-tumours.py#L20) |  |  |
 | <img src="c5-linm-condition.svg" width="220" alt="c5-linm-condition"><br>c5-linm-condition | [c5-linm-condition.py `condition`](c5-linm-condition.py#L31) | fig:linm-condition | [C5-data-analysis/02-linear-models/03-linm-basis.md:38](../../content/C5-data-analysis/02-linear-models/03-linm-basis.md#L38) |
 | <img src="c5-linm-huber.svg" width="220" alt="c5-linm-huber"><br>c5-linm-huber | [c5-linm-huber.py `huber_loss`](c5-linm-huber.py#L24) | fig:linm-huber | [C5-data-analysis/02-linear-models/06-linm-robust.md:41](../../content/C5-data-analysis/02-linear-models/06-linm-robust.md#L41) |
 | <img src="c5-linm-interaction.svg" width="220" alt="c5-linm-interaction"><br>c5-linm-interaction | [c5-linm-interaction.py `interaction`](c5-linm-interaction.py#L31) | fig:linm-interaction | [C5-data-analysis/02-linear-models/04-linm-categorical.md:24](../../content/C5-data-analysis/02-linear-models/04-linm-categorical.md#L24) |
@@ -68,4 +78,13 @@ Written by `mhb figs --index --volume C5`; do not edit. Each picture is drawn fr
 
 ## Figures no text uses
 
-None.
+- c5-krn-features
+- c5-krn-gram
+- c5-krn-hinge
+- c5-krn-kernels
+- c5-krn-kpca
+- c5-krn-opening
+- c5-krn-ridge
+- c5-krn-svm-rings
+- c5-krn-svm
+- c5-krn-tumours
