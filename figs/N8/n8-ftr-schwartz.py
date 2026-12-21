@@ -48,17 +48,19 @@ ALT = ("Three panels over [-3, 3], each with a function drawn solid and its tran
 
 @figure("n8-ftr-schwartz", size=(FULL * 0.95, 1.7), panels=3, share=False, aspect="auto", alt=ALT)
 def schwartz(a, b, c):
-    a.axes(-3.1, 3.1, 0, 1.1, xlabel="", ylabel="", xticks=[-3, 3], yticks=[1], halo=True, over=0.15)
+    a.axes(-3.1, 3.1, 0, 1.1, xlabel="", ylabel="", xticks=[-3, 3], yticks=[1], origin=(-3.1, 0), over=0.15)
     a.function(g, -3, 3, n=300, color="series1", width=0.9)
     a.function(g, -3, 3, n=300, color="series2", width=0.9, dash="dashed")
     a.caption = r"$e^{-\pi x^2}$"
-    b.axes(-3.1, 3.1, -0.4, 0.4, xlabel="", ylabel="", xticks=[-3, 3], yticks=[-0.3, 0.3], halo=True,
+    b.axes(-3.1, 3.1, -0.4, 0.4, xlabel="", ylabel="", xticks=[-3, 3], yticks=[-0.3, 0, 0.3], origin=(-3.1, -0.4),
            over=0.08, zero="")
+    b.path([(-3.1, 0), (3.1, 0)], color="muted", width=0.4)
     b.function(lambda x: x * g(x), -3, 3, n=300, color="series1", width=0.9)
     b.function(lambda x: -x * g(x), -3, 3, n=300, color="series2", width=0.9, dash="dashed")
     b.caption = r"$x e^{-\pi x^2}$"
-    c.axes(-3.1, 3.1, -0.1, 0.5, xlabel="", ylabel="", xticks=[-3, -1, 1, 3], yticks=[0.4], halo=True,
+    c.axes(-3.1, 3.1, -0.1, 0.5, xlabel="", ylabel="", xticks=[-3, -1, 1, 3], yticks=[0, 0.4], origin=(-3.1, -0.1),
            over=0.08, zero="")
+    c.path([(-3.1, 0), (3.1, 0)], color="muted", width=0.4)
     c.function(psi, -3, 3, n=600, color="series1", width=0.9)
     c.function(psi_hat, -3, 3, n=240, color="series2", width=0.9, dash="dashed")
     c.caption = r"$\psi$"

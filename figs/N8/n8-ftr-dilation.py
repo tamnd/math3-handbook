@@ -39,9 +39,9 @@ ALT = ("Two panels. Left: two Gaussians of height 1, a narrow one for delta = 1/
 
 @figure("n8-ftr-dilation", size=(FULL * 0.95, 1.9), panels=2, share=False, aspect="auto", alt=ALT)
 def dilation(left, right):
-    left.axes(-3.1, 3.1, 0, 1.1, xlabel="x", ylabel="", xticks=[-3, -1, 1, 3], yticks=[1], halo=True, over=0.15)
+    left.axes(-3.1, 3.1, 0, 1.1, xlabel="x", ylabel="", xticks=[-3, -1, 1, 3], yticks=[1], origin=(-3.1, 0), over=0.15)
     right.axes(-3.1, 3.1, 0, 2.1, xlabel=r"\xi", ylabel="", xticks=[-3, -1, 1, 3], yticks=[0.5, 1, 2],
-               yticklabels=[r"\tfrac12", "1", "2"], halo=True, over=0.15)
+               yticklabels=[r"\tfrac12", "1", "2"], origin=(-3.1, 0), over=0.15)
     for d, dash, col in ((0.5, "solid", "series1"), (2.0, "dashed", "series2")):
         left.function(lambda x, d=d: f(d, x), -3, 3, n=400, color=col, width=0.9, dash=dash)
         right.function(lambda xi, d=d: g(d, xi), -3, 3, n=400, color=col, width=0.9, dash=dash)

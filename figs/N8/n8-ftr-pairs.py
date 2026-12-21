@@ -52,8 +52,11 @@ TOPS = [1.1, 2.1, 1.1, 1.1]
 def pairs(*cs):
     for c, (f, g, _, _), cap, top in zip(cs, PAIRS, CAPS, TOPS):
         lo = -0.3 if f is box else 0
-        c.axes(-3.1, 3.1, lo, top, xlabel="", ylabel="", xticks=[-3, -1, 1, 3], yticks=[1] if top < 2 else [1, 2],
-               halo=True, over=0.15, zero="")
+        yt = [0, 1] if lo < 0 else [1] if top < 2 else [1, 2]
+        c.axes(-3.1, 3.1, lo, top, xlabel="", ylabel="", xticks=[-3, -1, 1, 3], yticks=yt, origin=(-3.1, lo),
+               over=0.15, zero="")
+        if lo < 0:
+            c.path([(-3.1, 0), (3.1, 0)], color="muted", width=0.4)
         if f is box:
             c.path([(-3, 0), (-0.5, 0)], color="series1", width=0.9)
             c.path([(-0.5, 1), (0.5, 1)], color="series1", width=0.9)

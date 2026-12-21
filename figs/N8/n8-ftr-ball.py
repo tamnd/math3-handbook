@@ -71,7 +71,8 @@ ALT = ("Two panels. Left: the transform of the unit disc against rho from 0 to 2
 
 @figure("n8-ftr-ball", size=(FULL * 0.95, 2.0), panels=2, share=False, aspect="auto", ratios=(1.5, 1), alt=ALT)
 def ball(left, right):
-    left.axes(0, 2.6, -0.6, 3.4, xlabel=r"\rho", ylabel="", xticks=[1, 2], yticks=[1, 3], over=0.12)
+    left.axes(0, 2.6, -0.6, 3.4, xlabel=r"\rho", ylabel="", xticks=[1, 2], yticks=[0, 1, 3], origin=(0, -0.6), over=0.12)
+    left.path([(0, 0), (2.6, 0)], color="muted", width=0.4)
     left.function(lambda r: r ** -1.5 / PI, E1, 2.5, n=300, color="muted", width=0.6, dash="dashed")
     left.function(lambda r: -r ** -1.5 / PI, E0, 2.5, n=300, color="muted", width=0.6, dash="dashed")
     left.function(disc, 0, 2.5, n=500, color="series1", width=0.9)
