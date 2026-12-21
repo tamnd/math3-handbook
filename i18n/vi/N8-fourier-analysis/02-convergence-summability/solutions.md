@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N8-fourier-analysis/02-convergence-summability/solutions.md
-source_hash: "e9909090"
+source_hash: "d2112a8d"
 translator: agent
 reviewed_by: ""
 ---
@@ -126,7 +126,7 @@ $s_N - \sum_n a_n r^n = \sum_{n \le N} a_n (1 - r^n) - \sum_{n > N} a_n r^n$. V�
 ::: solution exr:fejr-lebesgue-fejer-1900
 1. Theo @eq:fejr-symmetric với $F_N$ thay cho $D_N$, $\sigma_N f(\theta) - c = \frac{1}{2\pi} \int_0^\pi F_N(t) \varphi(t) \, dt$, với $\varphi(t) = f(\theta + t) + f(\theta - t) - 2c$. Đặt $\Psi(r) = \int_0^r |\varphi|$, khi đó $\Psi(r) \le \varepsilon r$ với $r \le \eta$. Ba phần của chứng minh @cor:fejr-lebesgue-points, trên $[0, a]$, trên các vành và trên $[\frac{\eta}{2}, \pi]$, cho các cận $\frac{\varepsilon}{2\pi}$, $2\pi\varepsilon$ và $\frac{4\pi^2}{(N + 1)\eta^2} \cdot \frac{1}{2\pi} \int_0^\pi |\varphi|$.
 2. Nếu các $f(\theta\pm)$ tồn tại và $c = \frac12 (f(\theta+) + f(\theta-))$, thì $\varphi(t) \to 0$ khi $t \to 0+$, nên $\Psi(h) = o(h)$. Không cần cận nào của $f$ ở xa $\theta$.
-3. Tại $\frac{\pi}{2}$, $f$ trơn gần điểm đó, nên cả ba đều áp dụng được. Tại $0$, $\varphi(t) = 2 \log t - 2c$ với mọi $c$, và $\int_0^h |\varphi| \ge h \log \frac1h$ với $h$ nhỏ, nên phần 1 không áp dụng được. Tiêu chuẩn Dini cũng không áp dụng được, và $f$ có biến phân không bị chặn gần $0$, nên không tiêu chuẩn nào áp dụng được. Thật vậy, $f(0\pm) = -\infty$.
+3. Tại $\frac{\pi}{2}$, $f$ trơn gần điểm đó, nên cả ba đều áp dụng được. Tại $0$, $\varphi(t) = 2 \log t - 2c$ với mọi $c$, và $\int_0^h |\varphi| \ge h \log \frac1h$ với $h$ nhỏ, nên phần 1 không áp dụng được. Tiêu chuẩn Dini cũng không áp dụng được, và tiêu chuẩn Dirichlet-Jordan cũng vậy, vì $f$ có biến phân không bị chặn gần $0$. Vậy không tiêu chuẩn nào trong ba tiêu chuẩn áp dụng được tại $0$; thật vậy, $f(0\pm) = -\infty$.
 :::
 
 ::: solution exr:fejr-dense-divergence
