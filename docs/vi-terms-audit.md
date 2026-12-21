@@ -1893,6 +1893,23 @@ D4 Chapter 2 (alterations and deletion) chose these words. The registry gives ph
 | multigraph; multiplicity; bisector line | đa đồ thị; bội; đường trung trực |
 | falling power | lũy thừa giảm |
 
+D4 Chapter 3 (the second moment method) chose these words. The registry gives phương pháp mômen bậc hai (the registry had mô-men; it now says mômen, as every other entry does), với xác suất cao, bất đẳng thức Paley-Zygmund, tập có tổng tập con phân biệt and tập trung tại hai điểm.
+
+| English | Vietnamese |
+|---|---|
+| least largest element; Conway and Guy sets | phần tử lớn nhất tối thiểu; các tập của Conway và Guy |
+| spread; samples; true value | độ phân tán; mẫu; giá trị thực |
+| 4-set (of vertices); k-set; spans a copy | tập 4 đỉnh; tập $k$ phần tử; sinh ra một bản sao |
+| clique of size k; color class; branch and bound | clique có $k$ đỉnh; lớp màu; nhánh và cận |
+| densest part; dense part; pendant edge | phần đặc nhất; phần đặc; cạnh treo |
+| small subgraphs; automorphism; overlap | đồ thị con nhỏ; tự đẳng cấu; phần giao |
+| binomial law; normal law; Poisson law | phân phối nhị thức; phân phối chuẩn; phân phối Poisson |
+| central limit theorem; method of moments; Janson inequalities | định lý giới hạn trung tâm; phương pháp mômen; các bất đẳng thức Janson |
+| almost all; exponentially small; in probability | hầu hết; nhỏ theo hàm mũ; theo xác suất |
+| counted with multiplicity; normal order | tính cả bội; bậc chuẩn |
+| run of heads; tails; toss | chuỗi mặt ngửa liên tiếp; mặt sấp; lần tung |
+| identity; transposition; cycle of length 2 | phép đồng nhất; phép chuyển vị; chu trình độ dài 2 |
+
 ### 5.11 Type theory (F7)
 
 F7 Chapter 11 (identity types) chose these words. The registry gives kiểu đồng nhất, quy nạp đường, tiên đề K, mô hình grupoit, kiểu co rút được, tiên đề đơn trị, lý thuyết kiểu đồng luân, hàm khử and dạng chuẩn tắc. The kernel is nhân kiểm tra (registry proof-kernel); Chapters 1 to 10 still say hạt nhân in places, and the univalence axiom is tiên đề đơn trị.
