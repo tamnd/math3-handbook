@@ -32,12 +32,12 @@ Conversely, let $A \neq 0$ be Noetherian with every prime maximal. By @sec:prsp-
 
 This keeps the promise of A4, @sec:noeth-artinian: an Artinian ring is Noetherian. For the first half of the proof one can also quote the Hopkins-Levitzki theorem of A6, which holds for rings that are not commutative (A6, @thm:jrad-hopkins-levitzki). It gives more: an Artinian ring has finite length as a module over itself, and so has every finitely generated module over it.
 
-The second half fails for rings that are not commutative, and it is the half that needs the Noetherian condition. The ring $k[x_1, x_2, \dots]/(x_1^2, x_2^2, \dots)$ has dimension $0$ and is not Artinian.
+The second half fails for rings that are not commutative. The first Weyl algebra over $\mathbb{Q}$ is Noetherian and simple, so $(0)$ is its only prime and is maximal, but it is not Artinian. The second half is also the one that needs the Noetherian condition. The ring $k[x_1, x_2, \dots]/(x_1^2, x_2^2, \dots)$ has dimension $0$ and is not Artinian.
 
 ::: example ex:nart-akizuki-tests (Testing with the theorem)
 1. $k[x, y]/(x^2, xy)$ is Noetherian. Its primes contain $x$, so they match the primes of $k[y]$, and $(x) \subsetneq (x, y)$ is a chain of length $1$. So it is not Artinian. This is the line with an embedded point of @ex:prsp-embedded (@exr:nart-embedded).
 2. $\mathbb{Z}[x]/(4, x^2)$ is Noetherian, and its primes contain $2$ and $x$, so $(2, x)$ is its only prime. So it is Artinian, with $16$ elements.
-3. $(\mathbb{Z}/12)[x]$ is Noetherian of dimension $1$, as $(2) \subsetneq (2, x)$ shows, so it is not Artinian.
+3. $(\mathbb{Z}/12)[x]$ is Noetherian, and $(2) \subsetneq (2, x)$ is a chain of primes. So its dimension is at least $1$, and it is not Artinian.
 :::
 
 ::: check chk:nart-akizuki

@@ -27,7 +27,7 @@ Prove the formula @eq:nart-finite-algebra. Show first that a simple module over 
 :::
 
 ::: exercise exr:nart-idempotents {level=2}
-Show that an Artinian ring with $r$ maximal ideals has exactly $2^r$ idempotents. Recover the count of A4, @prop:rcrt-idempotents-zn, for $\mathbb{Z}/n$.
+Show that an Artinian ring with $r$ maximal ideals has exactly $2^r$ idempotents. Recover the count of A4, @prop:rcrt-idempotents-zn, for $\mathbb{Z}/n$. Match the idempotents of $\mathbb{Z}/n$ with the sets of primes that divide $n$.
 :::
 
 ::: exercise exr:nart-embedded {level=2}

@@ -37,7 +37,7 @@ Let $A$ be a Noetherian ring. If the step of @def:nart-noetherian-induction hold
 Suppose the set $\Sigma$ of the ideals without $P$ is not empty. Since $A$ is Noetherian, $\Sigma$ has a maximal element $I$. Every ideal that strictly contains $I$ lies outside $\Sigma$, so it has $P$. By the step $I$ has $P$, a contradiction.
 :::
 
-The same argument works for the closed sets of a Noetherian space with minimal elements. That was the proof of @thm:prsp-components. @exr:nart-product-primes gives another use: in a Noetherian ring every proper ideal contains a product of primes that contain it.
+The same argument works for the closed sets of a Noetherian space with minimal elements. That was the existence part of the proof of @thm:prsp-components. @exr:nart-product-primes gives another use: in a Noetherian ring every proper ideal contains a product of primes that contain it.
 
 ## Radicals and their powers
 

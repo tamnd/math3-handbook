@@ -6071,4 +6071,3 @@
     vi: [các vành địa phương Artin]
   home: A7/03-noetherian-artinian/07-nart-local
   prerequisites: [artinian-ring, local-ring]
-  mathlib: IsArtinianRing

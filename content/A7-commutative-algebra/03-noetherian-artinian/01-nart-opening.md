@@ -4,7 +4,7 @@ title: Chains in two directions
 
 Rings in this chapter are commutative with $1$. A4 called a ring Noetherian when every rising chain of ideals stops (A4, @def:noeth-acc). By A4, @thm:noeth-equivalent, this holds exactly when every nonempty set of ideals has a maximal element, and exactly when every ideal is finitely generated. A4 called a ring Artinian when every falling chain of ideals stops (A4, @def:noeth-artinian).
 
-The Artinian condition has a second form, the minimal condition: every nonempty set of ideals has a minimal element. The proof of A4, @thm:noeth-equivalent, with every inclusion reversed, shows that the two forms agree. We use both forms below without comment, and the same holds for modules.
+The Artinian condition has a second form, the minimal condition: every nonempty set of ideals has a minimal element. The step from 1 to 2 in the proof of A4, @thm:noeth-equivalent, with every inclusion reversed, gives one direction. Conversely, the set of the terms of a falling chain has a minimal element $I_n$, and the chain stops at $n$. We use both forms below without comment, and the same holds for modules.
 
 Why do rising chains stop in $\mathbb{Z}$? An ideal is $(a)$ with $a \ge 0$, and $(a) \subsetneq (b)$ means that $b$ divides $a$ and $b < a$, when $a \neq 0$. So a strict rising chain that starts at $(a) \neq 0$ has at most as many steps as $a$ has prime factors, counted with repetition. A chain that starts at $(0)$ moves to a nonzero ideal at the first step. Falling chains are another matter, since $(2^n) \supsetneq (2^{n + 1})$ for every $n$. So $\mathbb{Z}$ is Noetherian and not Artinian, and so is $k[x]$, with the chain $(x) \supsetneq (x^2) \supsetneq \cdots$.
 

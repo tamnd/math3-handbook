@@ -7,5 +7,6 @@ volume: 17
 year: 1935
 pages: 337-345
 url: https://zbmath.org/?q=an:0012.24502
-open: false
+doi: 10.11429/ppmsj1919.17.0_337
+open: true
 note: In German. Proves that a commutative ring with identity and the descending chain condition on ideals also satisfies the ascending chain condition.

@@ -31,8 +31,8 @@ S = 0.5
 
 @figure("a7-nart-staircase", size=(WIDE * 0.6, 2.4), alt=ALT)
 def staircase(c):
-    c.path([(0, 3.5 * S), (0.5 * S, 3.5 * S), (0.5 * S, 1.5 * S), (1.5 * S, 1.5 * S), (1.5 * S, 0.5 * S),
-            (2.5 * S, 0.5 * S), (2.5 * S, -0.3 * S)], color=tint(COL, 0.4), width=0.8)
+    c.path([(-0.3 * S, 2.5 * S), (0.5 * S, 2.5 * S), (0.5 * S, 0.5 * S), (1.5 * S, 0.5 * S),
+            (1.5 * S, -0.3 * S)], color=tint(COL, 0.4), width=0.8)
     c.path([(-0.2 * S, 3.2 * S), (3.2 * S, -0.2 * S)], color="muted", width=0.6, dash="dashed")
     for a in range(N):
         for b in range(N):

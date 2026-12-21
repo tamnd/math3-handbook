@@ -188,8 +188,8 @@ func IsIdempotent(p int, f, e Poly) bool {
 	return len(sub(r, e, p)) == 0
 }
 
-// Length returns the length of k[x_1, ..., x_n]/I over k[x_1, ..., x_n], for the monomial ideal I with the
-// exponent vectors gens. It is the number of standard monomials, the monomials that no generator divides. The
+// Length returns the length of k[x_1, ..., x_n]/I over k[x_1, ..., x_n], for the proper monomial ideal I with
+// the exponent vectors gens. It is the number of standard monomials, the monomials that no generator divides. The
 // second result is false when the length is infinite, that is, when some x_i has no power in I.
 func Length(n int, gens [][]int) (int, bool) {
 	// region length

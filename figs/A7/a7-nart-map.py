@@ -41,5 +41,6 @@ def chapter_map(c):
         else:
             p, q = (ax + W / 2 - 0.2, ay - H / 2 - 0.05), (x - W / 2 + 0.2, y + H / 2 + 0.05)
         c.arrow(p, q, color=COL, width=0.7, both=True)
-        mid = ((p[0] + q[0]) / 2, (p[1] + q[1]) / 2)
+        shift = 0.12 if key == "prod" else 0   # keep the label clear of the diagonal arrow
+        mid = ((p[0] + q[0]) / 2 + shift, (p[1] + q[1]) / 2)
         c.text(mid, name, pos="above" if y == ay else "right", size="scriptsize")

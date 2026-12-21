@@ -37,7 +37,7 @@ Let $A = k[x, y]/(x^2, xy, y^3)$, the ring of @fig:nart-staircase. Its only prim
 :::
 
 ::: algorithm alg:nart-length (The length of $k[x_1, \dots, x_n]/I$ for a monomial ideal)
-Input: the exponent vectors of monomials that generate an ideal $I$ of $k[x_1, \dots, x_n]$. Output: $\ell(k[x_1, \dots, x_n]/I)$, or the answer that it is infinite.
+Input: the exponent vectors of monomials that generate a proper ideal $I$ of $k[x_1, \dots, x_n]$. Output: $\ell(k[x_1, \dots, x_n]/I)$, or the answer that it is infinite.
 
 1. For each $i$, find the least $b_i$ with $x_i^{b_i}$ among the generators. If some $x_i$ has no such power, the length is infinite.
 2. Count the monomials $x^a$ with $a_i < b_i$ for all $i$ that no generator divides.

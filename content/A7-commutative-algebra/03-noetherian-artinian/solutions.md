@@ -73,7 +73,7 @@ The map @eq:nart-structure is $k$-linear, so $\dim_k A = \sum_i \dim_k A_{\mathf
 :::
 
 ::: solution exr:nart-idempotents
-By @thm:nart-structure, $A$ is a product of $r$ local rings. A local ring has only the idempotents $0$ and $1$, as @sec:nart-structure shows. An element of the product is idempotent exactly when each component is, so there are $2^r$ of them. For $\mathbb{Z}/n$ the maximal ideals are the $(p)$ for the distinct primes $p \mid n$, so $r$ is the number of those primes.
+By @thm:nart-structure, $A$ is a product of $r$ local rings. A local ring has only the idempotents $0$ and $1$, as @sec:nart-structure shows. An element of the product is idempotent exactly when each component is, so there are $2^r$ of them. For $\mathbb{Z}/n$ the maximal ideals are the $(p)$ for the distinct primes $p \mid n$, so $r$ is the number of those primes. A set $S$ of these primes gives the idempotent that is $1$ in the factors $\mathbb{Z}/p^e$ with $p \in S$ and $0$ in the others. Every idempotent arises from exactly one $S$.
 :::
 
 ::: solution exr:nart-embedded
@@ -121,7 +121,7 @@ By @thm:nart-structure, $A$ is a finite product of Artinian local rings $(B, \ma
 :::
 
 ::: solution exr:nart-compute
-`SplitZn(360)` returns the factors $8$, $9$, $5$ with the idempotents $225$, $280$, $216$, and `Idempotents(360)` returns the eight sums of @ex:nart-z360. For $\mathbb{Q}[x]/(x^4 - 1)$, evaluate at the roots: $e_1$ is $1$ at $x = 1$ and $0$ at $-1$ and $\pm i$. In the same way $e_{-1}$ is $1$ only at $-1$, and $e_i$ is $1$ only at $\pm i$. The sum is $1$, as $e_1 + e_{-1} = \tfrac12 (x^2 + 1)$.
+`SplitZn(360)` returns the factors $8$, $9$, $5$ with the idempotents $225$, $280$, $216$, and `Idempotents(360)` returns the eight sums of @ex:nart-z360. For $\mathbb{Q}[x]/(x^4 - 1)$, evaluate at the roots: $e_1$ is $1$ at $x = 1$ and $0$ at $-1$ and $\pm i$. In the same way $e_{-1}$ is $1$ only at $-1$, and $e_i$ is $1$ only at $\pm i$. The sum of the three is $1$, as $e_1 + e_{-1} = \tfrac12 (x^2 + 1)$. Also $e_1 + e_i = 1 - e_{-1}$ and $e_{-1} + e_i = 1 - e_1$. With $0$ these are the eight idempotents.
 
 Modulo $5$, $\tfrac14 = 4$ and $\tfrac12 = 3$. So $e_1 \equiv 4x^3 + 4x^2 + 4x + 4$, which is the output for the factor $x + 4 = x - 1$, and $e_{-1} \equiv x^3 + 4x^2 + x + 4$. Over $\mathbb{F}_5$, $x^2 + 1 = (x - 2)(x - 3)$, so $e_i \equiv 2x^2 + 3$ splits into the two idempotents $3x^3 + x^2 + 2x + 4$ and $2x^3 + x^2 + 3x + 4$ of the factors $x - 2$ and $x - 3$. Modulo $2$ the fractions make no sense. The program finds the single factor $(x + 1)^4$ with idempotent $1$, and the ring is local.
 :::

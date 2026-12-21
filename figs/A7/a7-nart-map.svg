@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.07pt" height="139.98pt" viewBox="0 0 302.07 139.98">
 <!-- figure a7-nart-map from figs/A7/a7-nart-map.py, function chapter_map; fig:nart-map -->
-<metadata id="m3-figure">{"name": "a7-nart-map", "source": "figs/A7/a7-nart-map.py", "function": "chapter_map", "labels": ["fig:nart-map"], "sha256": "628c234315ed97e0f088b173bd7d9f12ce8df0de59edf436f44a1cd19944298d", "alt": "Four boxes in a square. Top left: Artinian. Top right: Noetherian of dimension 0. Bottom left: finite length. Bottom right: finite product of Artinian local rings. Double arrows join Artinian with each of the other three, marked with the names of the theorems: Akizuki, the chain lemma and the structure theorem."}</metadata>
+<metadata id="m3-figure">{"name": "a7-nart-map", "source": "figs/A7/a7-nart-map.py", "function": "chapter_map", "labels": ["fig:nart-map"], "sha256": "b4cb584484e6d135feb099ab99d570181b6628f75f3a3232366cf47b2f9c7a11", "alt": "Four boxes in a square. Top left: Artinian. Top right: Noetherian of dimension 0. Bottom left: finite length. Bottom right: finite product of Artinian local rings. Double arrows join Artinian with each of the other three, marked with the names of the theorems: Akizuki, the chain lemma and the structure theorem."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -255,16 +255,16 @@
 <use xlink:href="#glyph-1-7" x="102.43" y="72.359"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-12" x="154.45" y="71.945"/>
-<use xlink:href="#glyph-1-13" x="157.161" y="71.945"/>
-<use xlink:href="#glyph-1-14" x="159.358" y="71.945"/>
-<use xlink:href="#glyph-1-4" x="161.945" y="71.945"/>
-<use xlink:href="#glyph-1-5" x="165.636" y="71.945"/>
-<use xlink:href="#glyph-1-13" x="168.612" y="71.945"/>
-<use xlink:href="#glyph-1-4" x="170.809" y="71.945"/>
-<use xlink:href="#glyph-1-14" x="174.501" y="71.945"/>
+<use xlink:href="#glyph-1-12" x="163.351" y="71.945"/>
+<use xlink:href="#glyph-1-13" x="166.063" y="71.945"/>
+<use xlink:href="#glyph-1-14" x="168.26" y="71.945"/>
+<use xlink:href="#glyph-1-4" x="170.846" y="71.945"/>
+<use xlink:href="#glyph-1-5" x="174.538" y="71.945"/>
+<use xlink:href="#glyph-1-13" x="177.513" y="71.945"/>
+<use xlink:href="#glyph-1-4" x="179.71" y="71.945"/>
+<use xlink:href="#glyph-1-14" x="183.402" y="71.945"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-10" x="177.038" y="71.945"/>
+<use xlink:href="#glyph-1-10" x="185.94" y="71.945"/>
 </g>
 </svg>
