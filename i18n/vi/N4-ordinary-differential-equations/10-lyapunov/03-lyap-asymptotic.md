@@ -1,12 +1,12 @@
 ---
 title: "Ổn định tiệm cận và miền hút"
 source: content/N4-ordinary-differential-equations/10-lyapunov/03-lyap-asymptotic.md
-source_hash: "6e8837f1"
+source_hash: "7b6e112c"
 translator: agent
 reviewed_by: ""
 ---
 
-Trong @ex:lyap-find-quadratic, hàm $V = x_1^2 + 2 x_2^2$ thỏa mãn $\dot V = -2V$, nên $V(\mathbf{x}(t)) = V(\boldsymbol{\xi}) e^{-2t}$ dần tới $0$. Vì $V \ge \lVert \mathbf{x} \rVert^2$, mọi nghiệm đều dần tới $\mathbf{0}$. Ở đây $\dot V$ âm tại mọi điểm trừ điểm cân bằng, và chính điều này khiến các nghiệm quay về. Mục này chứng minh rằng một $\dot V$ âm cho ta tính ổn định tiệm cận, và dùng các tập mức của $V$ để tìm một miền gồm những điểm bị hút.
+Trong @ex:lyap-find-quadratic, $V(\mathbf{x}(t)) = V(\boldsymbol{\xi}) e^{-2t}$ dần tới $0$, và vì $V \ge \lVert \mathbf{x} \rVert^2$, mọi nghiệm đều dần tới $\mathbf{0}$. Điều khiến các nghiệm quay về là $\dot V = -2V$ âm tại mọi điểm trừ điểm cân bằng. Mục này chứng minh rằng một $\dot V$ âm cho ta tính ổn định tiệm cận, và dùng các tập mức của $V$ để tìm một miền gồm những điểm bị hút.
 
 ## Hàm Lyapunov chặt
 
@@ -31,12 +31,12 @@ Chứng minh chỉ cần $\dot V < 0$ trên $B_\varepsilon$ bỏ đi $\mathbf{p}
 ::: example ex:lyap-cubic-pair (Tuyến tính hóa là một phép quay)
 Xét $x_1' = -x_2 - x_1^3$, $x_2' = x_1 - x_2^3$. Tuyến tính hóa tại $\mathbf{0}$ là phép quay $x_1' = -x_2$, $x_2' = x_1$, một tâm. Với $V = x_1^2 + x_2^2$,
 $$ \dot V = 2 x_1 (-x_2 - x_1^3) + 2 x_2 (x_1 - x_2^3) = -2 (x_1^4 + x_2^4) , $$
-là số âm trừ tại $\mathbf{0}$. Vậy $V$ là một hàm Lyapunov chặt trên $\mathbb{R}^2$, và $\mathbf{0}$ ổn định tiệm cận. Sự suy giảm là chậm: từ $x_1^4 + x_2^4 \ge \frac12 V^2$ ta được $\dot V \le -V^2$, nên $V(\mathbf{x}(t)) \le V(\boldsymbol{\xi}) / (1 + V(\boldsymbol{\xi}) t)$. Từ $x_1^4 + x_2^4 \le V^2$ ta được $\dot V \ge -2V^2$ và một cận dưới cùng loại. Vậy $V$ giảm như $1/t$, không theo hàm mũ. Mục 10.7 chỉ ra rằng các dấu $+x_1^3$ và $+x_2^3$ làm gốc tọa độ không ổn định (@ex:lyap-cubic-unstable). Phần tuyến tính trong hai hệ là như nhau, và các số hạng bậc ba quyết định.
+là số âm trừ tại $\mathbf{0}$. Vậy $V$ là một hàm Lyapunov chặt trên $\mathbb{R}^2$, và $\mathbf{0}$ ổn định tiệm cận. Sự suy giảm là chậm: từ $x_1^4 + x_2^4 \ge \frac12 V^2$ ta được $\dot V \le -V^2$, nên $V(\mathbf{x}(t)) \le V(\boldsymbol{\xi}) / (1 + V(\boldsymbol{\xi}) t)$. Từ $x_1^4 + x_2^4 \le V^2$ ta được $\dot V \ge -2V^2$ và một cận dưới cùng loại. Vậy $V$ giảm như $1/t$, không theo hàm mũ. Mục 10.7 chỉ ra rằng các dấu $+x_1^3$ và $+x_2^3$ làm gốc tọa độ không ổn định (@ex:lyap-cubic-unstable).
 :::
 
 ## Miền hút
 
-Một điểm cân bằng ổn định tiệm cận hút các điểm của một hình cầu nào đó. Trong các ứng dụng, điều ta quan tâm là tập tất cả các điểm mà nó hút.
+Trong các ứng dụng, điều ta quan tâm là tập tất cả các điểm mà một điểm cân bằng ổn định tiệm cận hút.
 
 ::: definition def:lyap-basin (Miền hút)
 Cho $\mathbf{p}$ là một điểm cân bằng ổn định tiệm cận của $\mathbf{x}' = \mathbf{f}(\mathbf{x})$. **Miền hút** của $\mathbf{p}$ là tập $\mathcal{A}(\mathbf{p})$ gồm các điểm $\boldsymbol{\xi} \in W$ mà nghiệm $\varphi_t(\boldsymbol{\xi})$ tồn tại với mọi $t \ge 0$ và dần tới $\mathbf{p}$ khi $t \to \infty$.
@@ -59,7 +59,7 @@ Cho $\boldsymbol{\xi} \in \Omega_c$ và $\mathbf{x}(t) = \varphi_t(\boldsymbol{\
 Bây giờ cho $\dot V < 0$ trên $\Omega_c$ bỏ đi $\mathbf{p}$. Tập $U' = \{ \mathbf{x} \in U : V(\mathbf{x}) < c \}$ mở và chứa $\mathbf{p}$, và thu hẹp của $V$ lên $U'$ là một hàm Lyapunov chặt. Vậy $\mathbf{p}$ ổn định tiệm cận theo @thm:lyap-asymptotic. Với $\boldsymbol{\xi} \in \Omega_c$, hai bước của chứng minh @thm:lyap-asymptotic vẫn đúng khi thay $\overline{B}_\varepsilon$ bằng $\Omega_c$, vì nghiệm ở lại trong tập compact $\Omega_c$. Ở Bước 1, tập $K$ bây giờ là $\Omega_c$ bỏ đi $B_\rho$, là tập compact và không chứa $\mathbf{p}$. Vậy $\mathbf{x}(t) \to \mathbf{p}$.
 :::
 
-Chứng minh dùng tính compact của $\Omega_c$ hai lần: cho sự tồn tại của các nghiệm với mọi $t \ge 0$, và cho giá trị lớn nhất của $\dot V$ trên $K$. Với $V = x_1^2 / (1 + x_1^2) + x_2^2$ trên $\mathbb{R}^2$, tập $V \le c$ không bị chặn khi $c \ge 1$, và khi đó mệnh đề không nói gì về nó.
+Chứng minh dùng tính compact của $\Omega_c$. Với $V = x_1^2 / (1 + x_1^2) + x_2^2$ trên $\mathbb{R}^2$, tập $V \le c$ không bị chặn khi $c \ge 1$, và khi đó mệnh đề không nói gì về nó.
 
 ::: example ex:lyap-basin (Một miền hút có biên đã biết)
 Xét hệ
@@ -69,7 +69,7 @@ Với $V = x_1^2 + x_2^2$ ta được $\dot V = -2 x_1^2 + 2 x_1^3 x_2 - 2 x_2^2
 Ở đây miền hút được biết chính xác. Phương trình thứ hai cho $x_2 = \xi_2 e^{-t}$. Nếu $\xi_1 = 0$, thì $x_1 = 0$ với mọi $t$. Nếu $\xi_1 \ne 0$, thì $u = 1/x_1$ là nghiệm của phương trình tuyến tính $u' = u - \xi_2 e^{-t}$, với nghiệm $u(t) = C e^t + \frac12 \xi_2 e^{-t}$, trong đó $C = 1/\xi_1 - \frac12 \xi_2$. Nếu $1 - \frac12 \xi_1 \xi_2 > 0$, thì $u$ không có không điểm với $t \ge 0$ và $|u| \to \infty$, nên $x_1 \to 0$. Nếu $1 - \frac12 \xi_1 \xi_2 \le 0$, thì $x_1$ không dần tới $0$, và nó bùng nổ trong thời gian hữu hạn trừ khi $\xi_1 \xi_2 = 2$ (@exr:lyap-basin-exact). Vậy $\mathcal{A}(\mathbf{0}) = \{ x_1 x_2 < 2 \}$, và biên của miền hút là hyperbol $x_1 x_2 = 2$, gồm hai quỹ đạo.
 :::
 
-@fig:lyap-basin cho thấy đĩa chỉ là một phần nhỏ của miền hút. Một hàm Lyapunov cho một miền chắc chắn bị hút, và miền đó thường nhỏ hơn nhiều so với miền hút. Một $V$ khác cho một miền khác, và hợp của các miền như vậy vẫn nằm trong miền hút.
+@fig:lyap-basin cho thấy đĩa chỉ là một phần nhỏ của miền hút. Một $V$ khác cho một miền khác chắc chắn bị hút, và hợp của các miền như vậy vẫn nằm trong miền hút.
 
 ::: figure fig:lyap-basin {fig=n4-lyap-basin width=0.8}
 Miền hút $x_1 x_2 < 2$ của gốc tọa độ đối với @eq:lyap-basin-system (tô bóng), giới hạn bởi hai nhánh của hyperbol $x_1 x_2 = 2$, cũng là các quỹ đạo. Đĩa $V < c^*$ (màu nhấn) là ước lượng từ @prop:lyap-sublevel; $\dot V$ triệt tiêu tại hai điểm được đánh dấu trên biên của nó. Các quỹ đạo từ bên trong miền hút dần tới $\mathbf{0}$, và các quỹ đạo từ bên ngoài đi ra khỏi hình.
@@ -77,7 +77,7 @@ Miền hút $x_1 x_2 < 2$ của gốc tọa độ đối với @eq:lyap-basin-sy
 
 ## Tìm miền hút bằng chương trình
 
-Khi chưa biết miền hút, một chương trình có thể ước lượng nó. Ta lấy một lưới điểm, giải từ mỗi điểm, và đánh dấu những điểm có nghiệm đi tới gần $\mathbf{p}$.
+Khi chưa biết miền hút, một chương trình có thể ước lượng nó.
 
 ::: algorithm alg:lyap-basin (Ước lượng miền hút trên một lưới)
 1. đầu vào: trường $\mathbf{f}$, điểm cân bằng $\mathbf{p}$, một lưới điểm trong một hình chữ nhật, thời điểm cuối $T$, bước $h$, và hai bán kính $r < R$

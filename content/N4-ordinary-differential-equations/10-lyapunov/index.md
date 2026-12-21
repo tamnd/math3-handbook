@@ -2,13 +2,13 @@
 title: "Stability and Lyapunov functions"
 ---
 
-A pendulum with friction swings back and forth with smaller and smaller swings, and it comes to rest hanging down. We cannot solve its equation, but we can see why it comes to rest: friction takes energy away, and the only state with the least energy is the rest at the bottom. @fig:lyap-opening shows this. The orbit crosses the level curves of the energy inwards, and the energy falls to $0$. This chapter turns the argument into a method. A function that decreases along the solutions near an equilibrium proves that the equilibrium is stable, and often that it attracts the nearby solutions. We never compute a solution.
+A pendulum with friction swings back and forth with smaller and smaller swings, and it comes to rest hanging down. We cannot solve its equation, but we can see why it comes to rest: friction takes energy away, and the only state with the least energy is the rest at the bottom. @fig:lyap-opening shows this. This chapter turns the argument into a method. A function that decreases along the solutions near an equilibrium proves that the equilibrium is stable, and often that it attracts the nearby solutions.
 
 ::: figure fig:lyap-opening {fig=n4-lyap-opening width=1.0}
 The damped pendulum $x_1' = x_2$, $x_2' = -\sin x_1 - \frac14 x_2$ from the point $(0, 1.9)$. Left: the orbit (accent) and the level curves $E = 0.25, 0.75, 1.25, 1.75$ of the energy $E = \frac12 x_2^2 + 1 - \cos x_1$. Right: $E$ along the solution. Since $\dot E = -\frac14 x_2^2$, the energy decreases, and it is flat for a moment each time the orbit crosses the $x_1$ axis.
 :::
 
-Aleksandr Lyapunov introduced such functions in his thesis of 1892 [@lyapunov1992]. Chapter 9 decides stability from the linearization, when its eigenvalues lie off the imaginary axis. Lyapunov's method also works when they lie on it, and it gives regions in the basin of an equilibrium, not only small neighbourhoods. For linear systems a quadratic Lyapunov function exists whenever the origin is asymptotically stable, and the Lyapunov equation computes it. LaSalle's invariance principle [@lasalle1960] proves attraction when the function decreases only weakly, as for the pendulum. Gradient systems and Hamiltonian systems come with a natural Lyapunov function. Chetaev's theorem proves instability with a function that grows.
+Aleksandr Lyapunov introduced such functions in his thesis of 1892 [@lyapunov1992]. Chapter 9 decides stability from the linearization, when its eigenvalues lie off the imaginary axis. Lyapunov's method also works when they lie on it, and it gives regions in the basin of an equilibrium, not only small neighbourhoods. LaSalle's invariance principle [@lasalle1960] proves attraction when the function decreases only weakly, as for the pendulum.
 
 ## Goals
 
