@@ -1,7 +1,7 @@
 ---
 title: "Từ một chứng minh tới một thuật toán"
 source: content/D4-probabilistic-method/11-derandomization/01-drnd-opening.md
-source_hash: "bce2ee51"
+source_hash: "a687d9e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Trên đồ thị Petersen, quy tắc tìm được một lát cắt tốt nhấ
 
 ## Bài toán lát cắt cực đại
 
-**Bài toán lát cắt cực đại** đòi một lát cắt có nhiều cạnh nhất trong một đồ thị cho trước. R. Karp chứng minh rằng dạng quyết định của nó, “$G$ có một lát cắt với ít nhất $c$ cạnh hay không?”, là NP-đầy đủ [@karp1972]. Lát cắt lớn nhất có nhiều nhất $m$ cạnh, nên quy tắc cho ít nhất một nửa kích thước lớn nhất: nó là một thuật toán xấp xỉ với tỉ số $1/2$.
+**Bài toán lát cắt cực đại** đòi một lát cắt có nhiều cạnh nhất trong một đồ thị cho trước. Năm 1972, R. Karp chứng minh rằng dạng có trọng số trên cạnh của bài toán là NP-đầy đủ [@karp1972]. M. Garey, D. Johnson và L. Stockmeyer chứng minh điều tương tự cho câu hỏi “$G$ có một lát cắt với ít nhất $c$ cạnh hay không?” [@garey1976]. Lát cắt lớn nhất có nhiều nhất $m$ cạnh, nên quy tắc cho ít nhất một nửa kích thước lớn nhất: nó là một thuật toán xấp xỉ với tỉ số $1/2$.
 
 Ý tưởng này dùng được cho mọi chứng minh bằng mômen bậc nhất mà các lựa chọn ngẫu nhiên của nó độc lập và các trung bình có điều kiện của nó tính được. @sec:drnd-conditional phát biểu phương pháp dưới dạng này.
 

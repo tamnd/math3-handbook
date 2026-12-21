@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/D4-probabilistic-method/11-derandomization/exercises.md
-source_hash: "d86cd9d6"
+source_hash: "ed26d57d"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,5 +75,5 @@ Cho $A$ là một ma trận $m \times n$ có các phần tử trong $[0, 1]$, v�
 :::
 
 ::: exercise exr:drnd-cube-lines {level=4 source=erdosselfridge1973}
-Trong trò chơi $k$ ô liên tiếp trên bàn cờ $[k]^d$, các tập thắng là các đường thẳng gồm $k$ điểm. Chứng minh rằng có $((k+2)^d - k^d)/2$ đường thẳng. Suy ra rằng Breaker thắng nếu $(k+2)^d - k^d < 2^k$, và tìm $k$ nhỏ nhất mà điều này cho với $d = 2$ và với $d = 3$.
+Cho $k \ge 2$ và $d \ge 1$. Trong trò chơi $k$ ô liên tiếp trên bàn cờ $[k]^d$, các tập thắng là các đường thẳng gồm $k$ điểm. Chứng minh rằng có $((k+2)^d - k^d)/2$ đường thẳng. Suy ra rằng Breaker thắng nếu $(k+2)^d - k^d < 2^k$, và tìm $k$ nhỏ nhất mà điều này cho với $d = 2$ và với $d = 3$.
 :::

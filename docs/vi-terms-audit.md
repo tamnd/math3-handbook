@@ -733,7 +733,7 @@ P3 Chapter 3 chose these words. They are not registry concepts.
 | head, tail (of a coin) | mặt ngửa, mặt sấp |
 | longest run (of heads) | chuỗi (mặt ngửa) liên tiếp dài nhất |
 | derandomization | khử ngẫu nhiên |
-| cut (of a graph), max cut | lát cắt, lát cắt lớn |
+| cut (of a graph), large cut | lát cắt, lát cắt lớn; the maximum cut problem is bài toán lát cắt cực đại (registry `max-cut`) |
 | tail variable | biến đuôi |
 | exchangeable event, symmetric set | biến cố khả hoán (a form of the registry term σ-đại số khả hoán), tập đối xứng; an exchangeable sequence is a dãy hoán đổi được (registry `exchangeable`) |
 | recurrence (of a random walk) | tính hồi quy |
@@ -2176,6 +2176,22 @@ D4 Chapter 10 (discrepancy) chose these words. The registry gives độ lệch, 
 | semidefinite program | bài toán quy hoạch nửa xác định |
 | arithmetic progression; step | cấp số cộng; công sai |
 | seed; incidence | hạt giống; quan hệ liên thuộc |
+
+D4 Chapter 11 (derandomization) chose these words. The registry gives phương pháp kỳ vọng có điều kiện, bài toán lát cắt cực đại (lát cắt cực đại in prose; a largest cut is lát cắt lớn nhất and a large cut lát cắt lớn, as in D1 and P3), trò chơi Maker-Breaker, hàm ước lượng bi quan, độc lập k-bộ and không gian mẫu nhỏ.
+
+| English | Vietnamese |
+|---|---|
+| side (of a cut); placed neighbor; tie | phía; láng giềng đã đặt; hòa |
+| clause; literal; assignment; satisfy | mệnh đề; literal; phép gán; thỏa |
+| tree of partial assignments; prefix; possible (prefix) | cây các phép gán bộ phận; tiền tố; khả dĩ |
+| Maker, Breaker (players); move; claim; round | Maker, Breaker; nước đi; chiếm; vòng |
+| winning set; alive, dead (set); free point; position | tập thắng; sống, chết; điểm tự do; vị trí |
+| potential (of a position) | hàm thế |
+| estimator; exponential moment; union bound | hàm ước lượng; mômen mũ; cận hợp |
+| set balancing; randomized rounding; fractional solution | cân bằng hệ tập; làm tròn ngẫu nhiên; nghiệm phân số |
+| parity; Horner's rule; Bertrand's postulate | tính chẵn lẻ; quy tắc Horner; định đề Bertrand |
+| maximal independent set | tập độc lập tối đại |
+| biased game; k in a row | trò chơi lệch; trò chơi k ô liên tiếp |
 
 ### 5.11 Type theory (F7)
 

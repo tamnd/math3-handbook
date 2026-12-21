@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D4-probabilistic-method/11-derandomization/solutions.md
-source_hash: "c76535f0"
+source_hash: "981675f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -109,7 +109,7 @@ open scoped BigOperators
 of two values with equal weights is at most one of them. -/
 theorem drnd_step_two (a x y : ℝ) (h : a ≤ (x + y) / 2) : a ≤ x ∨ a ≤ y := by
   by_contra hc
-  push_neg at hc
+  push Not at hc
   linarith [hc.1, hc.2]
 
 /-- The step for a finite set of equally likely choices. -/
@@ -120,7 +120,7 @@ theorem drnd_step {ι : Type*} (s : Finset ι) (hs : s.Nonempty) (f : ι → ℝ
 /-- The root of the tree in the figure is the average of its children. -/
 example : (25 : ℚ) / 8 = (11 / 4 + 7 / 2) / 2 := by norm_num
 ```
-Đoạn mã được viết cho Lean 4.36.0 và Mathlib.
+Đoạn mã đã được kiểm tra với Lean 4.36.0 và Mathlib.
 :::
 
 ::: solution exr:drnd-compute-cut
@@ -142,7 +142,7 @@ Nước đi đầu tiên của Maker làm $\Phi$ tăng nhiều nhất $q \Phi_0$
 :::
 
 ::: solution exr:drnd-kwise-sat
-Một mệnh đề có 3 biến khác nhau. Giá trị của chúng độc lập và có phân phối đều, nên mệnh đề sai với xác suất $1/8$. Theo tính tuyến tính, số trung bình các mệnh đề được thỏa là $7m/8$, và có một điểm của không gian đạt được con số này. Gọi $b \ge 2$ là số nhỏ nhất có $2^b \ge n$, và cho các biến các bit $Y_S$ phân biệt của @exr:drnd-three-wise. Không gian có $2^{b+1}$ điểm, ít hơn $4n$ với $n \ge 3$ và bằng 8 trong trường hợp còn lại. Việc kiểm tra mọi điểm tốn thời gian $O(n (n + m))$.
+Một mệnh đề có 3 biến khác nhau. Giá trị của chúng độc lập và có phân phối đều, nên mệnh đề sai với xác suất $1/8$. Theo tính tuyến tính, số trung bình các mệnh đề được thỏa là $7m/8$, và có một điểm của không gian đạt được con số này. Gọi $b \ge 2$ là số nhỏ nhất có $2^b \ge n$, và cho các biến các bit $Y_S$ phân biệt của @exr:drnd-three-wise. Không gian có $2^{b+1}$ điểm, ít hơn $4n$ với $n \ge 3$ và bằng 8 trong trường hợp còn lại. Việc kiểm tra mọi điểm tốn thời gian $O(n (n \log n + m))$.
 :::
 
 ::: solution exr:drnd-full-independence

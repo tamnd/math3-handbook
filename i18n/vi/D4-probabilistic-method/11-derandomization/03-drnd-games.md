@@ -1,7 +1,7 @@
 ---
 title: "Định lý Erdős-Selfridge"
 source: content/D4-probabilistic-method/11-derandomization/03-drnd-games.md
-source_hash: "576b4abc"
+source_hash: "995614a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ Trò chơi Maker-Breaker trên 15 cạnh của $K_6$, với các tập cạnh c�
 :::
 
 ::: figure fig:drnd-potential {fig=d4-drnd-potential width=1}
-Hàm thế trong một ván 40 nước đi trên 40 điểm, với 120 tập thắng ngẫu nhiên, mỗi tập 8 điểm (hạt giống 2026), nên $\Phi_0 = 15/32$. Breaker chơi theo @alg:drnd-breaker. Gặp một Maker chiếm điểm có trọng số lớn nhất, $\Phi$ đạt đỉnh $77/128 \approx 0.60$ sau nước đi đầu tiên và về 0 ở nước đi thứ 22. Gặp một Maker chiếm một điểm tự do ngẫu nhiên (hạt giống 7), nó đạt đỉnh $147/256 \approx 0.57$ và về 0 ở nước đi thứ 18. Sau mỗi vòng, hàm thế không vượt quá giá trị của nó trước vòng đó.
+Hàm thế trong một ván 40 nước đi trên 40 điểm, với 120 tập thắng ngẫu nhiên, mỗi tập 8 điểm (hạt giống 2026), nên $\Phi_0 = 15/32$. Breaker chơi theo @alg:drnd-breaker. Gặp một Maker chiếm điểm có trọng số lớn nhất, $\Phi$ đạt đỉnh $77/128 \approx 0.60$ sau nước đi đầu tiên và về 0 ở nước đi thứ 22. Gặp một Maker chiếm một điểm tự do ngẫu nhiên (hạt giống 7), nó đạt đỉnh $147/256 \approx 0.57$ và về 0 ở nước đi thứ 18. Một vòng gồm một nước đi của Breaker và nước đi tiếp theo của Maker, và không vòng nào làm hàm thế tăng.
 :::
 
 ## Trò chơi Ramsey

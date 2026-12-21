@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp"
 source: content/D4-probabilistic-method/11-derandomization/02-drnd-conditional.md
-source_hash: "a33f20be"
+source_hash: "058577e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ for v := 0; v < n; v++ {
 }
 ```
 
-Phép kiểm thử chạy nó trên 1000 đồ thị ngẫu nhiên với tối đa 30 đỉnh và kiểm tra rằng lát cắt có ít nhất $m/2$ cạnh.
+Phép kiểm thử chạy nó trên 1000 đồ thị ngẫu nhiên với ít hơn 30 đỉnh và kiểm tra rằng lát cắt có ít nhất $m/2$ cạnh.
 
 ## Thỏa phần lớn các mệnh đề
 

@@ -1,7 +1,7 @@
 ---
 title: "Không gian mẫu nhỏ"
 source: content/D4-probabilistic-method/11-derandomization/05-drnd-kwise.md
-source_hash: "b89add94"
+source_hash: "f48978cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Không gian này là không gian của $B_1, \dots, B_b$, với $2^b$ điểm. V
 Không gian mẫu của @prop:drnd-pairwise-bits với $b = 3$. Tám hàng là các giá trị của $(B_1, B_2, B_3)$, và bảy cột là các bit $Y_S$ với các tập khác rỗng $S \subseteq \{1, 2, 3\}$; các ô sẫm màu bằng 1. Mỗi cột có bốn số 1. Mỗi hai cột cho mỗi cặp 00, 01, 10, 11 ở đúng 2 hàng. Cột của $\{1, 2\}$ là tổng theo môđun 2 của các cột của $\{1\}$ và $\{2\}$.
 :::
 
-Cho đỉnh $v$ phía $Y_S$, trong đó $S$ là tập các vị trí của các bit 1 của $v$ trong hệ cơ số 2. Với $b$ là số nguyên nhỏ nhất có $2^b > n$, các đỉnh $1, \dots, n$ nhận các tập khác rỗng phân biệt, và không gian có $2^b \le 2n$ điểm. Hàm `EnumerationCut` kiểm tra tất cả các điểm đó và tìm một lát cắt với ít nhất $m/2$ cạnh trong thời gian $O(n(n + m))$. Cách này chậm hơn @alg:drnd-max-cut, nhưng các phép kiểm tra độc lập với nhau.
+Cho đỉnh $v$ phía $Y_S$, trong đó $S$ là tập các vị trí của các bit 1 của $v$ trong hệ cơ số 2. Với $b$ là số nguyên nhỏ nhất có $2^b > n$, các đỉnh $1, \dots, n$ nhận các tập khác rỗng phân biệt, và không gian có $2^b \le 2n$ điểm. Hàm `EnumerationCut` kiểm tra tất cả các điểm đó và tìm một lát cắt với ít nhất $m/2$ cạnh trong thời gian $O(n(n \log n + m))$, vì tính chẵn lẻ của một tập $S$ cần tới $\log_2 n + 1$ bước. Cách này chậm hơn @alg:drnd-max-cut, nhưng các phép kiểm tra độc lập với nhau. @ex:indep-max-cut cho thấy một phép tìm kiếm như vậy trên đồ thị Petersen.
 
 ## Đa thức trên một trường
 
