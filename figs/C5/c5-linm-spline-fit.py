@@ -38,10 +38,10 @@ ALT = ("A scatter plot of 392 cars with horsepower from 46 to 230 across and mil
 
 @figure("c5-linm-spline-fit", size=(WIDE, 2.5), aspect="auto", alt=ALT)
 def spline_fit(c):
-    c.axes(40, 240, 5, 50, xlabel=r"\text{horsepower}", ylabel=r"\text{mpg}",
-           xticks=[50, 100, 150, 200], yticks=[10, 20, 30, 40], origin=(40, 5), zero="", over=8)
+    c.axes(40, 240, 0, 50, xlabel=r"\text{horsepower}", ylabel=r"\text{mpg}",
+           xticks=[50, 100, 150, 200], yticks=[10, 20, 30, 40], origin=(40, 0), zero="", over=8)
     for k in INNER:
-        c.segment((k, 5), (k, 48), color="muted", width=0.4, dash="dashed")
+        c.segment((k, 0), (k, 48), color="muted", width=0.4, dash="dashed")
         c.label((k, 48), f"{k:g}", pos="above", color="muted", size="scriptsize")
     for h, y in zip(HP, MPG):
         c.point((h, y), color="muted", r=0.9)
