@@ -1,18 +1,18 @@
 ---
 title: "Mặt phẳng pha"
 source: content/N4-ordinary-differential-equations/11-phase-plane/index.md
-source_hash: "99253e6e"
+source_hash: "26b9c182"
 translator: agent
 reviewed_by: ""
 ---
 
-Một con lắc không có ma sát tuân theo $x'' = -\sin x$, và không có công thức nào bằng các hàm sơ cấp cho các nghiệm của nó. Dù vậy, @fig:phpl-opening cho thấy tất cả các nghiệm cùng một lúc. Mỗi đường cong là một quỹ đạo trong mặt phẳng của góc $x$ và vận tốc $y = x'$. Các đường cong đóng là những lần đung đưa qua lại, các đường cong lượn sóng ở phía trên và phía dưới là những vòng quay qua đỉnh, và các đường cong màu nhấn đi qua các điểm yên ngựa tại $(\pm\pi, 0)$ ngăn cách hai kiểu chuyển động. Chương này dạy cách vẽ một bức tranh như vậy cho một hệ $x' = f(x, y)$, $y' = g(x, y)$ từ các phương trình, và cách chứng minh điều mà bức tranh cho thấy.
+Một con lắc không có ma sát tuân theo $x'' = -\sin x$, và không có công thức nào bằng các hàm sơ cấp cho các nghiệm của nó. Dù vậy, @fig:phpl-opening cho thấy tất cả các nghiệm cùng một lúc. Mỗi đường cong là một quỹ đạo trong mặt phẳng của góc $x$ và vận tốc $y = x'$. Các đường cong đóng là những lần đung đưa, các đường cong lượn sóng là những vòng quay qua đỉnh, và các đường cong màu nhấn đi qua các điểm yên ngựa tại $(\pm\pi, 0)$ ngăn cách hai kiểu đó. Chương này dạy cách vẽ một bức tranh như vậy cho một hệ $x' = f(x, y)$, $y' = g(x, y)$ từ các phương trình, và cách chứng minh điều mà bức tranh cho thấy.
 
 ::: figure fig:phpl-opening {fig=n4-phpl-opening width=1.0}
 Các quỹ đạo của con lắc $x' = y$, $y' = -\sin x$ trên $[-3\pi, 3\pi] \times [-3, 3]$. Các quỹ đạo đóng bao quanh các điểm nghỉ $(2k\pi, 0)$ (chấm). Các đường phân lưu (màu nhấn) nối các điểm yên ngựa $((2k + 1)\pi, 0)$ (vòng tròn rỗng) trên mức $\tfrac12 y^2 - \cos x = 1$. Bên ngoài chúng, con lắc quay qua đỉnh: sang phải ở phía trên trục, sang trái ở phía dưới trục.
 :::
 
-Chương 2 đã vẽ chân dung pha của các hệ tuyến tính, và Chương 3 đã chứng minh rằng các quỹ đạo không cắt nhau. Chương 9 và Chương 10 nghiên cứu từng điểm cân bằng một, bằng tuyến tính hóa của nó và bằng các hàm Lyapunov. Ở đây ta nhìn toàn bộ mặt phẳng. Các đường đẳng khuynh không cắt mặt phẳng thành những miền mà trên đó trường hướng vào một góc phần tư cố định. Với một hạt trong một giếng thế và với vật săn mồi và con mồi của Lotka và Volterra, một tích phân đầu cho thấy các quỹ đạo là những đường cong đóng, và một tích phân cho chu kỳ của chúng. Chỉ số của một đường cong đếm số vòng quay của trường dọc theo đường cong đó. Nó là một số nguyên không thay đổi khi ta biến dạng đường cong, nên nó cho những sự kiện toàn cục từ những sự kiện địa phương: mỗi quỹ đạo tuần hoàn bao quanh các điểm cân bằng có tổng chỉ số bằng $1$. Cuối cùng, tiêu chuẩn của Bendixson và Dulac loại trừ các quỹ đạo tuần hoàn bằng định lý Green. Chương 12 sau đó chứng minh định lý Poincaré-Bendixson, định lý tìm ra các quỹ đạo tuần hoàn.
+Chương 2 đã vẽ chân dung pha của các hệ tuyến tính, còn Chương 9 và Chương 10 nghiên cứu từng điểm cân bằng một. Ở đây ta nhìn toàn bộ mặt phẳng. Các đường đẳng khuynh không cắt mặt phẳng thành những miền mà trên đó trường hướng vào một góc phần tư cố định. Với một hạt trong một giếng thế và với vật săn mồi và con mồi của Lotka và Volterra, một tích phân đầu cho thấy các quỹ đạo là những đường cong đóng. Chỉ số của một đường cong đếm số vòng quay của trường dọc theo đường cong đó. Nó không thay đổi khi ta biến dạng đường cong, nên nó cho những sự kiện toàn cục từ những sự kiện địa phương: mỗi quỹ đạo tuần hoàn bao quanh các điểm cân bằng có tổng chỉ số bằng $1$. Cuối cùng, tiêu chuẩn của Bendixson và Dulac loại trừ các quỹ đạo tuần hoàn bằng định lý Green. Chương 12 sau đó chứng minh định lý Poincaré-Bendixson, định lý tìm ra các quỹ đạo tuần hoàn.
 
 ## Mục tiêu
 

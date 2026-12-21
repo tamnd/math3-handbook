@@ -2,7 +2,7 @@
 title: Ruling out periodic orbits
 ---
 
-The index gave a first test: a closed orbit must surround equilibria whose indices add up to $1$. The test says nothing when the indices fit. The damped Duffing system @eq:phpl-duffing has a focus of index $1$ at $(1, 0)$, so the index allows a closed orbit around it, and also one around all three equilibria. Still, the portrait of @fig:phpl-duffing shows none, and friction suggests why: the energy is lost on every turn, so a solution cannot come back to where it started. This section turns that idea into two tests. The first one uses a function that decreases along solutions. The second one uses Green's theorem: along a closed orbit the field is tangent to the orbit, so its flux through the orbit is $0$, and the divergence inside must have both signs.
+The index test says nothing when the indices of the equilibria inside add up to $1$. The damped Duffing system @eq:phpl-duffing has a focus of index $1$ at $(1, 0)$, so the index allows a closed orbit around it, and also one around all three equilibria. Still, the portrait of @fig:phpl-duffing shows none, and friction suggests why: the energy is lost on every turn, so a solution cannot come back to where it started. This section turns that idea into two tests, one with a function that decreases along solutions and one with Green's theorem.
 
 ## Gradient systems
 
@@ -21,7 +21,7 @@ If $\mathbf{x}'(t_0) = \mathbf{0}$ for some $t_0$, then $\mathbf{x}(t_0)$ is an 
 ::: lean prop:phpl-gradient-no-cycle
 :::
 
-The proof does not use the plane, and the result holds in $\mathbb{R}^n$. To recognize a gradient system, recall from N2 that on a star-shaped open set a field of class $C^1$ is a gradient exactly when its scalar curl is $0$ (@prop:li-conservative-closed, @thm:poincare-lemma). So when $W$ is star-shaped, the system @eq:phpl-system is a gradient system if and only if $\partial f / \partial y = \partial g / \partial x$ on $W$.
+To recognize a gradient system, recall from N2 that on a star-shaped open set a field of class $C^1$ is a gradient exactly when its scalar curl is $0$ (@prop:li-conservative-closed, @thm:poincare-lemma). So when $W$ is star-shaped, the system @eq:phpl-system is a gradient system if and only if $\partial f / \partial y = \partial g / \partial x$ on $W$.
 
 ::: example ex:phpl-gradient (A gradient system and a conservative one)
 The system $x' = -2x - 2xy$, $y' = -x^2 - 2y$ on $\mathbb{R}^2$ has $\partial f / \partial y = -2x = \partial g / \partial x$. Indeed it is $-\nabla V$ for $V(x, y) = x^2 y + x^2 + y^2$, and by @prop:phpl-gradient-no-cycle it has no closed orbit. Its equilibria are the minimum $(0, 0)$ of $V$, a stable node, and the saddles $(\pm \sqrt2, -1)$. The pendulum $x' = y$, $y' = -\sin x$ is not a gradient system: here $\partial f / \partial y = 1$ and $\partial g / \partial x = -\cos x$. Its field is tangent to the level curves of the energy, where a gradient field would cross them at a right angle, and it has many closed orbits.
@@ -31,7 +31,7 @@ The system $x' = -2x - 2xy$, $y' = -x^2 - 2y$ on $\mathbb{R}^2$ has $\partial f 
 
 Let $\Gamma$ be a closed orbit and let $R$ be $\Gamma$ together with its inside. At each point of $\Gamma$ the field $\mathbf{f}$ is the velocity of a solution, so it is tangent to $\Gamma$ and its component along the outer normal $\mathbf{n}$ is $0$. By Green's theorem in flux form (@prop:green-flux-form)
 $$ \iint_R \operatorname{div} \mathbf{f} \, dA = \int_\Gamma \mathbf{f} \cdot \mathbf{n} \, ds = 0 . $$ {#eq:phpl-flux-zero}
-So $\operatorname{div} \mathbf{f} = \partial f / \partial x + \partial g / \partial y$ cannot be positive on all of $R$, nor negative on all of it. Bendixson stated this test in 1901. Dulac noticed that the orbits do not change when the field is multiplied by a positive function, while the divergence does. That freedom makes the test much stronger.
+So $\operatorname{div} \mathbf{f} = \partial f / \partial x + \partial g / \partial y$ cannot be positive on all of $R$, nor negative on all of it. Dulac noticed that the orbits do not change when the field is multiplied by a positive function, while the divergence does.
 
 ::: definition def:phpl-dulac (Dulac function)
 Let $D \subseteq W$ be open. A function $B \colon D \to \mathbb{R}$ of class $C^1$ is a **Dulac function** for $\mathbf{f}$ on $D$ if
@@ -68,7 +68,7 @@ $$ \operatorname{div} (B \mathbf{f}) = -\frac{e}{y} + 0 < 0 \quad \text{on } Q .
 The quadrant is convex, so by @thm:phpl-dulac no closed orbit lies in $Q$. This is the claim of @pit:phpl-lv-fragile.
 :::
 
-The same function $B = 1 / (x y)$ gives no information for the Lotka-Volterra system @eq:phpl-lotka-volterra itself, which is the case $e = 0$: then $\operatorname{div}(B \mathbf{f}) = 0$ on all of $Q$, and the system has a closed orbit through every point of $Q$ except $\mathbf{p}$. The vanishing divergence is no accident. When $\operatorname{div}(B \mathbf{f}) = 0$ on a star-shaped set, the field $(-B g, B f)$ has scalar curl $0$, so it is the gradient of a function $H$ by @thm:poincare-lemma, and $H$ is a first integral: $\frac{d}{dt} H(\mathbf{x}) = -B g f + B f g = 0$. For $B = 1/(xy)$ this $H$ is, up to the sign, the function @eq:phpl-lv-integral.
+The same function $B = 1 / (x y)$ gives no information for the Lotka-Volterra system @eq:phpl-lotka-volterra itself, which is the case $e = 0$: then $\operatorname{div}(B \mathbf{f}) = 0$ on all of $Q$, and the system has a closed orbit through every point of $Q$ except $\mathbf{p}$. When $\operatorname{div}(B \mathbf{f}) = 0$ on a star-shaped set, the field $(-B g, B f)$ has scalar curl $0$, so it is the gradient of a function $H$ by @thm:poincare-lemma, and $H$ is a first integral: $\frac{d}{dt} H(\mathbf{x}) = -B g f + B f g = 0$. For $B = 1/(xy)$ this $H$ is, up to the sign, the function @eq:phpl-lv-integral.
 
 For the competing species @eq:phpl-competition, the same $B = 1/(xy)$ gives $\operatorname{div}(B \mathbf{f}) = -1/y - 1/x < 0$ on $Q$, and again no closed orbit lies in $Q$. @ex:phpl-competition-no-cycle found this with the index. Dulac's test does not need to know the equilibria, and it works for $x' = x(a_1 - b_1 x - c_1 y)$, $y' = y(a_2 - b_2 x - c_2 y)$ with any $b_1, c_2 > 0$, also when the equilibrium in $Q$ is a node of index $1$.
 
@@ -76,7 +76,7 @@ No rule finds a Dulac function in general. For population models, where the axes
 
 ## Where the test stops
 
-The test of @thm:phpl-dulac holds on the region $D$ only, and many systems have a divergence that changes sign. Then the test still says where a closed orbit cannot lie, and that is often useful. @fig:phpl-dulac shows two cases.
+When the divergence changes sign, the test of @thm:phpl-dulac still says where a closed orbit cannot lie. @fig:phpl-dulac shows two cases.
 
 ::: example ex:phpl-van-der-pol-strip (The strip of van der Pol)
 The van der Pol equation $x'' - \mu (1 - x^2) x' + x = 0$ with $\mu > 0$ is the system
@@ -94,7 +94,7 @@ $$ x' = x (1 - x^2 - y^2) - y , \qquad y' = y (1 - x^2 - y^2) + x $$ {#eq:phpl-r
 is $r' = r(1 - r^2)$, $\theta' = 1$, so the unit circle is a closed orbit, run counterclockwise. The divergence is $2 (1 - r^2) - 2 x^2 - 2 y^2 = 2 - 4 r^2$, which is negative on the ring $D = \{ r > 1/\sqrt2 \}$, and the unit circle lies in $D$. The proof breaks down because the inside of the circle contains the disc $r \le 1/\sqrt2$, which is not part of $D$, and there the divergence is positive. On a ring, what Green's theorem does give is at most one closed orbit around the hole (@exr:phpl-dulac-annulus).
 :::
 
-So we have three ways to exclude closed orbits: the index of the equilibria inside, a function that decreases along solutions, and Dulac's test. None of them proves that a closed orbit exists. That is the subject of Chapter 12, and the system @eq:phpl-ring, with its circle that attracts every orbit except the equilibrium, is the first example there.
+None of the three tests of this chapter proves that a closed orbit exists. That is the subject of Chapter 12, and the system @eq:phpl-ring, with its circle that attracts every orbit except the equilibrium, is the first example there.
 
 ::: check chk:phpl-dulac
 1. Does $x' = y + x^3$, $y' = -x + y^3$ have a closed orbit?

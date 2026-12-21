@@ -1,12 +1,12 @@
 ---
 title: "Chỉ số của một điểm cân bằng"
 source: content/N4-ordinary-differential-equations/11-phase-plane/06-phpl-equilibrium-index.md
-source_hash: "a99f58b7"
+source_hash: "56bfc8da"
 translator: agent
 reviewed_by: ""
 ---
 
-Một đường tròn nhỏ quanh một điểm cân bằng cô lập có một chỉ số không phụ thuộc vào bán kính. Số này thuộc về điểm cân bằng. Với các điểm cân bằng thuộc các loại tuyến tính, nó bằng $+1$ hoặc $-1$, và chỉ số của một đường cong lớn là tổng các chỉ số của các điểm cân bằng bên trong. Cùng với sự kiện một quỹ đạo đóng có chỉ số $1$, điều này cho một phép thử loại trừ các quỹ đạo đóng.
+Một đường tròn nhỏ quanh một điểm cân bằng cô lập có một chỉ số không phụ thuộc vào bán kính. Với các điểm cân bằng thuộc các loại tuyến tính, nó bằng $+1$ hoặc $-1$, và chỉ số của một đường cong lớn là tổng các chỉ số của các điểm cân bằng bên trong. Cùng với chỉ số $1$ của một quỹ đạo đóng, điều này cho một phép thử loại trừ các quỹ đạo đóng.
 
 ::: definition def:phpl-index-equilibrium (Chỉ số của một điểm cân bằng)
 Cho $\mathbf{p}$ là một điểm cân bằng của $\mathbf{f}$, và cho $r_0 > 0$ sao cho hình tròn đóng bán kính $r_0$ tâm $\mathbf{p}$ nằm trong $W$ và không chứa điểm cân bằng nào khác. **Chỉ số của điểm cân bằng** $\mathbf{p}$ là $I_{\mathbf{f}}(\mathbf{p}) = I_{\mathbf{f}}(\gamma_r)$, trong đó $\gamma_r(s) = \mathbf{p} + r(\cos 2\pi s, \sin 2\pi s)$ và $0 < r \le r_0$.
@@ -52,8 +52,6 @@ $$ \oint_\gamma \omega - \sum_{j=1}^k \oint_{\partial D_j} \omega = \iint_D 0 \,
 với mọi đường cong đều chạy ngược chiều kim đồng hồ. Chia cho $2\pi$ và dùng @eq:phpl-index-integral.
 :::
 
-Kết quả cần $\mathbf{f}$ thuộc lớp $C^2$ chỉ vì định lý Green. Nó đúng với các trường liên tục có các không điểm cô lập, với một chứng minh chỉ dùng @thm:phpl-index-homotopy, nhưng chứng minh đó cần nhiều tôpô của mặt phẳng hơn những gì ta có.
-
 ::: example ex:phpl-index-sum (Ba điểm cân bằng bên trong một đường tròn)
 Hệ Duffing có cản @eq:phpl-duffing có điểm yên ngựa $(0, 0)$ với chỉ số $-1$ và các điểm tiêu $(\pm 1, 0)$ với chỉ số $+1$. Theo @thm:phpl-index-sum, đường tròn bán kính $2$ tâm gốc tọa độ có chỉ số $1 + 1 - 1 = 1$, và hàm `Index` trả về $1$ cho nó với $256$ điểm. Mặt khác, $\mathbf{f}$ có dáng điệu như $(y, -x^3)$ với $(x, y)$ lớn, và trên một đường tròn lớn trường này quay một vòng, khớp với kết quả trên. @fig:phpl-index-sum cho thấy trường trên đường tròn đó và trên ba đường tròn nhỏ.
 :::
@@ -64,7 +62,7 @@ Trường của hệ Duffing có cản @eq:phpl-duffing trên đường tròn b�
 
 ## Các quỹ đạo đóng
 
-Trường dọc theo một quỹ đạo đóng là vận tốc của một nghiệm, nên nó tiếp xúc với quỹ đạo. Chỉ số của nó là số vòng quay của tiếp tuyến của một đường cong đóng đơn. Hopf đã chứng minh năm 1935 rằng số này luôn bằng $\pm 1$.
+Trường dọc theo một quỹ đạo đóng là vận tốc của một nghiệm, nên nó tiếp xúc với quỹ đạo. Chỉ số của nó là số vòng quay của tiếp tuyến của một đường cong đóng đơn.
 
 ::: lemma lem:phpl-hopf (Tiếp tuyến quay)
 Cho $\gamma \colon [0, 1] \to \mathbb{R}^2$ là một đường cong đóng đơn thuộc lớp $C^1$ với $\gamma'(s) \ne \mathbf{0}$ và $\gamma'(0) = \gamma'(1)$. Khi đó số vòng quấn của $\gamma'$ quanh $\mathbf{0}$ bằng $+1$ nếu $\gamma$ chạy ngược chiều kim đồng hồ và bằng $-1$ nếu nó chạy theo chiều kim đồng hồ.
@@ -82,7 +80,7 @@ Cho $\mathbf{x}$ là một nghiệm trên $\Gamma$ với chu kỳ nhỏ nhất $
 Cho $\mathbf{f}$ thuộc lớp $C^2$. Nếu không có điểm cân bằng nào bên trong $\Gamma$, thì @thm:phpl-index-sum với $k = 0$ sẽ cho $I_{\mathbf{f}}(\Gamma) = 0$. Khẳng định cuối là @thm:phpl-index-sum.
 :::
 
-Vậy một quỹ đạo đóng không thể nằm, cùng với phần trong của nó, trong một miền không có điểm cân bằng, và nó không thể bao quanh đúng một điểm yên ngựa mà không bao quanh gì khác. Nó vẫn có thể nằm trong một hình vành khăn không có điểm cân bằng, miễn là lỗ của hình vành khăn chứa một điểm cân bằng. Hai ví dụ sau cho thấy cách dùng điều này.
+Vậy một quỹ đạo đóng không thể nằm, cùng với phần trong của nó, trong một miền không có điểm cân bằng, và nó không thể bao quanh đúng một điểm yên ngựa mà không bao quanh gì khác. Nó vẫn có thể nằm trong một hình vành khăn không có điểm cân bằng, miễn là lỗ của hình vành khăn chứa một điểm cân bằng.
 
 ::: example ex:phpl-lv-index (Các chu trình bao quanh điểm cùng tồn tại)
 Trong @thm:phpl-lotka-volterra, các chu trình bao quanh $\mathbf{p} = (c/d, a/b)$. Ma trận Jacobi tại $\mathbf{p}$ là $\begin{pmatrix} 0 & -bc/d \\ ad/b & 0 \end{pmatrix}$ với định thức $ac > 0$, nên $I_{\mathbf{f}}(\mathbf{p}) = 1$, khớp với @thm:phpl-orbit-encloses.
