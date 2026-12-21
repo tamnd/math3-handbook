@@ -14,4 +14,4 @@ In Mathlib [@mathlib2026], the cycle type of a permutation is `Equiv.Perm.cycleT
 
 ## Other books
 
-[@sagan2001, Chapter 2] builds Young subgroups, tabloids and the modules $M^\lambda$, and proves the lemma on rows and columns for the dominance order, and goes on to the Specht modules, Young's natural representation, the branching rule and Young's rule. [@james1978] works over any field and studies the modular case. [@fultonharris1991, Lecture 4] constructs the representations of $S_n$ from Young symmetrizers and proves the formula of Frobenius.
+[@sagan2001, Chapter 2] builds Young subgroups, tabloids and the modules $M^\lambda$, and proves the lemma on rows and columns for the dominance order. It then goes on to the Specht modules, Young's natural representation, the branching rule and Young's rule. [@james1978] works over any field and studies the modular case. [@fultonharris1991, Lecture 4] constructs the representations of $S_n$ from Young symmetrizers and proves the formula of Frobenius.
