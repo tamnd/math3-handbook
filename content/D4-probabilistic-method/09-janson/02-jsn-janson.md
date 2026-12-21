@@ -107,7 +107,7 @@ For $n = 100$ and $p = 0.1$ we get $\mu = 3.92$ and $\Delta = 2.58$, and Janson'
 :::
 
 ::: figure fig:jsn-extended {fig=d4-jsn-extended width=1}
-The natural logarithm of three bounds on the probability that $G(100, p)$ has no copy of $K_4$. Janson's bound (blue) has its least value, about $-3.8$, near $p = 0.12$, and passes $0$ at $p = 0.132$. The extended form (orange) starts where $\Delta = \mu$, at the dashed line $p = 0.1114$, and falls to $-18.6$ at $p = 0.3$. Harris's lower bound (gray) falls below $-20$ before $p = 0.14$.
+The natural logarithm of three bounds on the probability that $G(100, p)$ has no copy of $K_4$. Janson's bound (blue) has its least value, about $-3.95$, near $p = 0.117$, and passes $0$ at $p = 0.132$. The extended form (orange) starts where $\Delta = \mu$, at the dashed line $p = 0.1114$, and falls to $-18.6$ at $p = 0.3$. Harris's lower bound (gray) falls below $-20$ before $p = 0.14$.
 :::
 
 For large $p$ the term $6 \binom{n-4}{2} p^{11}$ dominates $\Delta$, and $\mu^2 / \Delta$ is about $n^2 p / 72$. The lower bound of Harris is about $e^{-\mu}$, with $\mu$ of the order $n^4 p^6$. So for $K_4$ the two sides are far apart at large $p$. For triangles, part 2 of @prop:jsn-triangle-free shows that the extended form gives the right order.

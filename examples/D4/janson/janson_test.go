@@ -220,3 +220,20 @@ func TestColoring(t *testing.T) {
 		}
 	}
 }
+
+func TestRandomPanics(t *testing.T) {
+	rng := rand.New(rand.NewPCG(1, 1))
+	for _, c := range []struct {
+		n int
+		p float64
+	}{{-1, 0.5}, {5, -0.1}, {5, 1.1}, {5, math.NaN()}} {
+		func() {
+			defer func() {
+				if recover() == nil {
+					t.Fatalf("Random(%d, %v): want a panic", c.n, c.p)
+				}
+			}()
+			Random(c.n, c.p, rng)
+		}()
+	}
+}

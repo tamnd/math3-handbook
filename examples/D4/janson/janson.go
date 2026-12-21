@@ -152,8 +152,12 @@ func (g *Graph) AddEdge(u, v int) {
 func (g *Graph) HasEdge(u, v int) bool { return g.adj[u][v/64]>>(v%64)&1 == 1 }
 
 // Random returns a graph of G(n, p), drawn with rng. It visits the present pairs only, in the order of PairIndex:
-// the gap to the next present pair is geometric, so the work is about p n^2 / 2 steps.
+// the gap to the next present pair is geometric, so the work is about p n^2 / 2 steps. It needs n >= 0 and
+// 0 <= p <= 1, and it panics otherwise.
 func Random(n int, p float64, rng *rand.Rand) *Graph {
+	if n < 0 || !(p >= 0 && p <= 1) {
+		panic("janson: Random needs n >= 0 and 0 <= p <= 1")
+	}
 	g := NewGraph(n)
 	pairs := n * (n - 1) / 2
 	if p <= 0 || pairs == 0 {

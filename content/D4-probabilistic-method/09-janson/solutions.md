@@ -65,7 +65,7 @@ A $4$-set $T$ that shares two vertices with $S$ is fixed by the $2$ common verti
 :::
 
 ::: solution exr:jsn-c4
-Use the setting with $\Omega$ the pairs and $B_C$ the four pairs of a $4$-cycle $C$. $K_n$ has $3\binom{n}{4}$ such cycles, so $\mu = 3\binom{n}{4} p^4$. Two distinct $4$-cycles that share a pair share one pair, with $6$ vertices and $7$ pairs in the union, or two pairs, with $5$ or $4$ vertices and $6$ pairs. Three common pairs fix the cycle. So $\Delta = O(n^6 p^7 + n^5 p^6 + n^4 p^6)$ and $\Delta/\mu = O(n^2 p^3 + n p^2 + p^2) \to 0$. With $\varepsilon = p^4 \to 0$, @eq:jsn-two-sides gives $\ln \mathbb{P} = -(1 + o(1)) \mu$.
+Use the setting with $\Omega$ the pairs and $B_C$ the four pairs of a $4$-cycle $C$. $K_n$ has $3\binom{n}{4}$ such cycles, so $\mu = 3\binom{n}{4} p^4$. Two distinct $4$-cycles that share a pair share one pair, with $6$ or $5$ vertices and $7$ pairs in the union, or two pairs, with $5$ or $4$ vertices and $6$ pairs. Three common pairs fix the cycle. So $\Delta = O(n^6 p^7 + n^5 p^6 + n^4 p^6)$ and $\Delta/\mu = O(n^2 p^3 + n p^2 + p^2) \to 0$. With $\varepsilon = p^4 \to 0$, @eq:jsn-two-sides gives $\ln \mathbb{P} = -(1 + o(1)) \mu$.
 :::
 
 ::: solution exr:jsn-alpha-p

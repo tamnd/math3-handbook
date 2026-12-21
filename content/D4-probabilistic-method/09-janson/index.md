@@ -8,9 +8,9 @@ The graph $G(100, 0.03)$ holds $\binom{100}{3} \cdot 0.03^3 \approx 4.37$ triang
 The probability that $G(100, p)$ has no triangle, against $pn$, for $p = 0.003, 0.006, \dots, 0.03$. Each dot is the fraction of $20000$ samples with no triangle (seed 2026). The curve is $e^{-\mu}$ with $\mu = \binom{100}{3} p^3$. At $pn = 1.5$ the dot is at $0.5894$ and the curve at $0.5794$; at $pn = 3$ they are at $0.0190$ and $0.0127$.
 :::
 
-Chapter 8 gave a lower bound for such a probability: the events "the triple spans a triangle" are increasing, so by Harris's inequality "no triangle" is at least as likely as for independent events. This chapter proves an upper bound of the same shape. S. Janson found it in 1990 [@janson1990]: when the dependent pairs carry little weight, the probability that none of the events occurs is close to $e^{-\mu}$, where $\mu$ is the mean number of events that occur.
+Chapter 8 gave a lower bound for such a probability: the events "the triple spans a triangle" are increasing, so by Harris's inequality "no triangle" is at least as likely as for independent events. This chapter proves an upper bound of the same shape. S. Janson found it in 1990 [@janson1990]. When the dependent pairs carry little weight, the probability that none of the events occurs is close to $e^{-\mu}$, where $\mu$ is the mean number of events that occur.
 
-The chapter proves Janson's inequality and its extended form, and it finds the Poisson limits of counts by Brun's sieve. It then turns to $G(n, 1/2)$. The clique number is less than its typical value with a probability that is exponentially small in $n^{2 - o(1)}$. This bound gives the chromatic number of $G(n, 1/2)$, a theorem of B. Bollobás. The last sections treat random sets of integers with no progression of length $3$ and the upper tail.
+The chapter proves Janson's inequality and its extended form, and it finds the Poisson limits of counts by Brun's sieve. It then turns to $G(n, 1/2)$. The clique number is less than $k_0 - 3$ with a probability at most $e^{-n^{2 - o(1)}}$. This bound gives the chromatic number of $G(n, 1/2)$, a theorem of B. Bollobás. The last sections treat random sets of integers with no progression of length $3$ and the upper tail.
 
 ## Goals
 

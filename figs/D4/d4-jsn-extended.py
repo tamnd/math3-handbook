@@ -49,10 +49,12 @@ assert (f"{M1:.2f}", f"{D1:.2f}", f"{-M1 + D1 / 2:.2f}") == ("3.92", "2.58", "-2
 assert (f"{M3:.0f}", f"{M3 * M3 / (2 * D3):.1f}") == ("2859", "18.6")
 ZERO = min(i / 10000 for i in range(1000, 2000) if -mu_delta(i / 10000)[0] + mu_delta(i / 10000)[1] / 2 > 0)
 assert f"{ZERO:.3f}" == "0.132"
+LOW = min((-mu_delta(i / 100000)[0] + mu_delta(i / 100000)[1] / 2, i / 100000) for i in range(5000, 15000))
+assert (f"{LOW[0]:.2f}", f"{LOW[1]:.3f}") == ("-3.95", "0.117")
 
 YMIN = -20
 ALT = ("Three curves of the logarithm of a bound against p from 0 to 0.3, with values from 0 down to -20. Janson's "
-       "bound falls to about -3.8 near p = 0.12 and then rises above 0 at p = 0.132, where it says nothing. The "
+       "bound falls to about -3.95 near p = 0.117 and then rises above 0 at p = 0.132, where it says nothing. The "
        "extended bound starts at p = 0.1114, where Delta = mu, and falls to -18.6 at p = 0.3. The lower bound of "
        "Harris falls below -20 before p = 0.14.")
 

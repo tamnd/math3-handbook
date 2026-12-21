@@ -44,11 +44,11 @@ A program can estimate $\mathbb{P}(X = 0)$ by sampling. It draws many graphs $G(
 ::: algorithm alg:jsn-triangle-free (The probability of no triangle by sampling)
 1. fix the seed of the random generator, and set the count to $0$
 2. repeat $T$ times: draw $G(n, p)$, visiting only the pairs that are edges; the number of pairs from one edge to the next is geometric with the parameter $p$
-3. test for a triangle: for each edge $uv$, compare the rows of bits of the neighbors of $u$ and of $v$; if no edge has a common neighbor, add $1$ to the count
+3. test for a triangle: for each pair $u < v$ that is an edge, compare the rows of bits of the neighbors of $u$ and of $v$. If no edge has a common neighbor, add $1$ to the count
 4. return the count divided by $T$
 :::
 
-A sample takes about $p n^2 / 2$ steps to draw. The estimate $q$ has the standard error $\sqrt{q (1 - q)/T}$. With $T = 20000$ this error is at most $0.0036$.
+A sample takes about $p n^2 / 2$ steps to draw, and the test visits all $\binom{n}{2}$ pairs. The estimate $q$ has the standard error $\sqrt{q (1 - q)/T}$. With $T = 20000$ this error is at most $0.0036$.
 
 ```go file=examples/D4/janson/janson.go region=triangle-free
 free := 0

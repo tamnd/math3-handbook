@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.34pt" height="166.68pt" viewBox="0 0 302.34 166.68">
-<!-- figure d4-jsn-extended from figs/D4/d4-jsn-extended.py, function extended; no label -->
-<metadata id="m3-figure">{"name": "d4-jsn-extended", "source": "figs/D4/d4-jsn-extended.py", "function": "extended", "labels": [], "sha256": "78b9c301b72389873ba8c49c9860031757ef35c44d58f13dabf91017c3767d5b", "alt": "Three curves of the logarithm of a bound against p from 0 to 0.3, with values from 0 down to -20. Janson's bound falls to about -3.8 near p = 0.12 and then rises above 0 at p = 0.132, where it says nothing. The extended bound starts at p = 0.1114, where Delta = mu, and falls to -18.6 at p = 0.3. The lower bound of Harris falls below -20 before p = 0.14."}</metadata>
+<!-- figure d4-jsn-extended from figs/D4/d4-jsn-extended.py, function extended; fig:jsn-extended -->
+<metadata id="m3-figure">{"name": "d4-jsn-extended", "source": "figs/D4/d4-jsn-extended.py", "function": "extended", "labels": ["fig:jsn-extended"], "sha256": "2bc82a01710d38acfa986af5381681b84adeb966833db0bbf125a5c6f871b26b", "alt": "Three curves of the logarithm of a bound against p from 0 to 0.3, with values from 0 down to -20. Janson's bound falls to about -3.95 near p = 0.117 and then rises above 0 at p = 0.132, where it says nothing. The extended bound starts at p = 0.1114, where Delta = mu, and falls to -18.6 at p = 0.3. The lower bound of Harris falls below -20 before p = 0.14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
