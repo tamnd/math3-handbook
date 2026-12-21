@@ -1,0 +1,5 @@
+# The labels of figs/A8/a8-msk-real-complex.py in Vietnamese.
+"real plane: no invariant line": "mặt phẳng thực: không có đường thẳng bất biến"
+"$\\omega \\text{ on } (1, -i)$": "$\\omega \\text{ ứng với } (1, -i)$"
+"$\\omega^2 \\text{ on } (1, i)$": "$\\omega^2 \\text{ ứng với } (1, i)$"
+"$\\text{eigenvalues in } \\mathbb{C}$": "$\\text{các trị riêng trong } \\mathbb{C}$"
