@@ -90,7 +90,7 @@ $$ M[x := N][y := L] = M[y := L][x := N[y := L]]. $$ {#eq:ulc-substitution-lemma
 ::: proof
 Two facts come first, each by induction on the size of $M$. If $x \notin \operatorname{FV}(M)$, then $M[x := N] = M$. And if $M =_\alpha M'$, then $M[x := N] =_\alpha M'[x := N]$, so substitution is well defined on terms up to α (@exr:ulc-substitution-alpha).
 
-By the second fact, both sides change only up to α when $M$ is replaced by an α-equivalent term, so by the convention of @sec:ulc-terms we may take the bound variables of $M$ different from $x$ and $y$ and not free in $N$ or $L$. For such a bound variable $z$, for $u$ equal to $x$ or $y$, and for each term $Q$ in which $z$ is not free,
+By the second fact, both sides change only up to α when $M$ is replaced by an α-equivalent term. So by the convention of @sec:ulc-terms we may take the bound variables of $M$ different from $x$ and $y$ and not free in $N$ or $L$. For such a bound variable $z$, for $u$ equal to $x$ or $y$, and for each term $Q$ in which $z$ is not free,
 $$ (\lambda z.P)[u := Q] = \lambda z.(P[u := Q]), $$ {#eq:ulc-under-lambda}
 by clause 4 of @def:ulc-substitution if $u \in \operatorname{FV}(P)$, and by clause 3 and the first fact if $u \notin \operatorname{FV}(P)$. So clause 5 is not needed at a $\lambda$ of $M$.
 

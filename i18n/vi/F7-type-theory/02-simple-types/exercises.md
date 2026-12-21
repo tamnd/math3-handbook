@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F7-type-theory/02-simple-types/exercises.md
-source_hash: "60eeea43"
+source_hash: "abb5126f"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ Cho $M = \lambda x{:}o \to o.3_o(2_o\,x)$, với $3_o$ như trong @exr:stlc-towe
 
 1. Hãy tìm các redex của $M$ và bậc của chúng, và cặp $(d, n)$.
 2. Hãy co redex bậc $d$ trái nhất, và chứng tỏ rằng hạng thức mới có cặp $(d, n + 1)$.
-3. Hãy chứng minh rằng chứng minh của @thm:stlc-weak-normalization đúng với mọi chiến lược co một redex có bậc lớn nhất mà không chứa redex nào có bậc đó bên trong, và rằng redex có bậc lớn nhất bắt đầu xa nhất về bên phải là một redex như vậy.
+3. Hãy chứng minh rằng chứng minh của @thm:stlc-weak-normalization đúng với mọi chiến lược co một redex có bậc lớn nhất mà không chứa redex nào có bậc đó bên trong. Sau đó hãy chứng minh rằng redex có bậc lớn nhất bắt đầu xa nhất về bên phải là một redex như vậy.
 :::
 
 ::: exercise exr:stlc-products {level=3}

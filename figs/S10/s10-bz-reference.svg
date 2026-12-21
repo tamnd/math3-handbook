@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.65pt" height="133.55pt" viewBox="0 0 371.65 133.55">
 <!-- figure s10-bz-reference from figs/S10/s10-bz-reference.py, function reference; fig:bz-reference -->
-<metadata id="m3-figure">{"name": "s10-bz-reference", "source": "figs/S10/s10-bz-reference.py", "function": "reference", "labels": ["fig:bz-reference"], "sha256": "5b07b509fa570c023e4be87487b6ab6a4958a516b86440011a8872baff8ecc26", "alt": "A profile of a hill next to a lake, with two height scales. On the left scale, from sea level, the hilltop is at 90, the lake surface at 40 and the lake bottom at 15 metres. On the right scale, from the lake surface, they are at 50, 0 and -25."}</metadata>
+<metadata id="m3-figure">{"name": "s10-bz-reference", "source": "figs/S10/s10-bz-reference.py", "function": "reference", "labels": ["fig:bz-reference"], "sha256": "c1af20538590427d2f10f6023c52a82fab82a4fabfec0c05528b0c3509e40ff0", "alt": "A profile of a hill next to a lake, with two height scales. On the left scale, from sea level, the hilltop is at 90, the lake surface at 40 and the lake bottom at 15 metres. On the right scale, from the lake surface, they are at 50, 0 and -25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -63,6 +63,7 @@
 <path clip-rule="nonzero" d="M 13 117 L 35 117 L 35 133.1 L 13 133.1 Z M 13 117 "/>
 </clipPath>
 </defs>
+<path fill="#f3eaf4" stroke-width="0.1" stroke="#f3eaf4" stroke-miterlimit="10" d="M 347.05 -124.92 L 355.24 -124.92 L 355.24 -84.93 L 347.05 -84.93 Z M 347.05 -124.92 " transform="matrix(0.997, 0, 0, -0.997, -4.246, -0.543)"/>
 <path fill="#e9eaec" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 55.64 -124.92 L 55.64 -69.93 L 92.01 -44.93 L 119.31 -34.92 L 146.58 -46.91 L 182.95 -84.93 L 205.68 -109.93 L 264.79 -109.93 L 282.96 -84.93 L 319.33 -76.93 L 319.33 -124.92 Z M 55.64 -124.92 " transform="matrix(0.997, 0, 0, -0.997, -4.246, -0.543)"/>
 <path fill="#e7d5ea" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 182.95 -84.93 L 205.68 -109.93 L 264.79 -109.93 L 282.96 -84.93 Z M 182.95 -84.93 " transform="matrix(0.997, 0, 0, -0.997, -4.246, -0.543)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 30.64 -34.92 L 346.6 -34.92 " transform="matrix(0.997, 0, 0, -0.997, -4.246, -0.543)"/>
@@ -88,7 +89,6 @@
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 351.16 -122.17 L 351.16 -20.86 " transform="matrix(0.997, 0, 0, -0.997, -4.246, -0.543)"/>
 <path fill="#1f2328" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 3.48 0 L 1.16 0.85 L 1.94 0 L 1.16 -0.85 Z M 3.48 0 " transform="matrix(0, 0.997, 0.997, 0, 345.735, 119.463)"/>
 <path fill="#1f2328" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 3.48 0 L 1.16 0.85 L 1.94 0 L 1.16 -0.85 Z M 3.48 0 " transform="matrix(0, -0.997, -0.997, 0, 345.735, 22.007)"/>
-<path fill="#f3eaf4" stroke-width="0.1" stroke="#f3eaf4" stroke-miterlimit="10" d="M 347.05 -124.92 L 355.24 -124.92 L 355.24 -84.93 L 347.05 -84.93 Z M 347.05 -124.92 " transform="matrix(0.997, 0, 0, -0.997, -4.246, -0.543)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 347.5 -124.92 L 354.79 -124.92 " transform="matrix(0.997, 0, 0, -0.997, -4.246, -0.543)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 347.5 -114.95 L 354.79 -114.95 " transform="matrix(0.997, 0, 0, -0.997, -4.246, -0.543)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 347.5 -104.94 L 354.79 -104.94 " transform="matrix(0.997, 0, 0, -0.997, -4.246, -0.543)"/>
