@@ -14,5 +14,5 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\Phi$ | the potential of a position of a Maker-Breaker game, the sum of $2^{-f(A)}$ over the alive winning sets | @sec:drnd-games |
-| $\mathbb{F}_p$ | the field of the remainders modulo a prime $p$ | @sec:drnd-kwise |
+| $\mathbb{F}_p$ | the field of the integers modulo a prime $p$ | @sec:drnd-kwise |
 | $Y_S$ | the parity $\sum_{i \in S} B_i \bmod 2$ of the bits in $S$ | @sec:drnd-kwise |

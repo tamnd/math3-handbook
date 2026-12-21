@@ -2,4 +2,4 @@ title: "Derandomization by conditional expectations"
 budget: 24
 concepts: [method-of-conditional-expectations, max-cut, maker-breaker-game, pessimistic-estimator, k-wise-independent, small-sample-space]
 figures: [d4-drnd-opening, d4-drnd-tree, d4-drnd-maxsat, d4-drnd-ramsey, d4-drnd-game, d4-drnd-potential, d4-drnd-pessimistic, d4-drnd-polynomials, d4-drnd-pairwise, d4-drnd-lower]
-sources: [erdosselfridge1973, raghavan1988, johnson1974, spencer1994, joffe1974, alonbabaiitai1986, luby1986, karp1972, chandrasekarangoyalhaeupler2013, levyramadasrothvoss2017, mosertardos2010, alon2016]
+sources: [erdosselfridge1973, raghavan1988, johnson1974, spencer1994, joffe1974, alonbabaiitai1986, luby1986, karp1972, chandrasekarangoyalhaeupler2013, levyramadasrothvoss2017, mosertardos2010, beck1991, alon2016]

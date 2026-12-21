@@ -1,0 +1,12 @@
+key: joffe1974
+type: article
+authors: [A. Joffe]
+title: "On a Set of Almost Deterministic k-Independent Random Variables"
+journal: The Annals of Probability
+volume: 2
+number: 1
+year: 1974
+pages: 161-162
+doi: 10.1214/aop/1176996762
+open: true
+note: Builds k-wise independent random variables from the values of random polynomials of degree less than k over a finite field, on a sample space of p^k points.

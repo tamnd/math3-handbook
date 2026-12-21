@@ -1,0 +1,12 @@
+key: alonbabaiitai1986
+type: article
+authors: [Noga Alon, László Babai, Alon Itai]
+title: A fast and simple randomized parallel algorithm for the maximal independent set problem
+journal: Journal of Algorithms
+volume: 7
+number: 4
+year: 1986
+pages: 567-583
+doi: 10.1016/0196-6774(86)90019-2
+open: false
+note: Builds k-wise independent variables on a sample space of polynomial size and uses it for a fast parallel algorithm for a maximal independent set; also proves a lower bound on the size of such spaces.
