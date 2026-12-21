@@ -40,8 +40,6 @@ So $\mathfrak{sl}_2$ is the only Lie algebra of dimension $3$ over $\mathbb{C}$ 
 The algebra $\mathfrak{b}_2$ has $[\mathfrak{b}_2, \mathfrak{b}_2] = \mathbb{C}E_{12}$, and $E_{12}$ is not central. So it is in item 3. The proof of item 3 starts with $x = E_{11}$ and $y = E_{12}$. Then $w = E_{22}$ has $[x, w] = 0$ and $[y, w] = E_{12}$, so $b = 0$ and $c = 1$, and the central element is $z = E_{22} + E_{11}$.
 :::
 
-The Go tests build each algebra of the list, with $\mu = 3$, and check the dimensions of $[L, L]$ and $Z(L)$.
-
 ::: check chk:nsol-low-dimension
 1. In which item of @prop:nsol-dim-three is $L_1$? What is $\operatorname{ad} x$ on $D$ there?
 2. Find $Z(L)$ for the algebra $L_\mu$.

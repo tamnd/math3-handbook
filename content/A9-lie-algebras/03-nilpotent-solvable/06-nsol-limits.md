@@ -32,7 +32,7 @@ For $i = 0, \dots, p - 2$, $[y, x] e_i = y e_{i+1} - x(i e_i) = (i + 1) e_{i+1} 
 The eigenvalues $0, 1, \dots, p - 1$ of $y$ are distinct elements of $k$. So each eigenvector of $y$ is a nonzero multiple of one $e_i$. But $x e_i = e_{i+1}$ is not a multiple of $e_i$, since $p \ge 2$. So no eigenvector of $y$ is an eigenvector of $x$.
 :::
 
-The proof of @thm:nsol-lie breaks in the lemma. Here $K = [L, L] = kx$. Since $x^p = 1$, $x$ has the characteristic polynomial $t^p - 1 = (t - 1)^p$, and its eigenvectors are the multiples of $u = e_0 + e_1 + \dots + e_{p-1}$. So $W = ku$. But $yu = e_1 + 2e_2 + \dots + (p - 1)e_{p-1}$ is not in $W$. In the proof of @lem:nsol-invariance, with $w = u$ and $y$ in the role of $x$, the vectors $u, yu, \dots, y^{p-1}u$ span $V$. So $m = p$, and $m\lambda([x, y]) = p \cdot (-1) = 0$ in $k$ gives no information. By @exr:nsol-invariance, over an algebraically closed field of characteristic $p$ no space $V$ of smaller dimension gives such an example.
+The proof of @thm:nsol-lie breaks in the lemma. Here $K = [L, L] = kx$. Since $x^p = 1$, $x$ has the characteristic polynomial $t^p - 1 = (t - 1)^p$, and its eigenvectors are the multiples of $u = e_0 + e_1 + \dots + e_{p-1}$. So $W = ku$. But $yu = e_1 + 2e_2 + \dots + (p - 1)e_{p-1}$ is not in $W$. In the proof of @lem:nsol-invariance, with $w = u$ and $y$ in the role of $x$, the vectors $u, yu, \dots, y^{p-1}u$ span $V$. So $m = p$, and $m\lambda([x, y]) = p \cdot (-1) = 0$ in $k$ gives no information.
 
 The Go function `CommonEigenvectorsMod` tries all lines of $\mathbb{F}_p^p$ for $p = 2, 3, 5, 7$. It finds $p$ eigenlines of $y$, one eigenline of $x$, and no common one.
 

@@ -198,7 +198,7 @@ func DerivedSeries(ls []Mat) []int {
 		next := BracketSpace(cur, cur) // L^(i+1) = [L^(i), L^(i)]
 		dims = append(dims, len(next))
 		if len(next) == len(cur) {
-			break // L^(i+1) lies in L^(i) and has the same dimension, so the two are equal
+			break // L^(i+1) = L^(i)
 		}
 		cur = next
 	}
@@ -431,28 +431,26 @@ func CommonEigenvector(ls []Mat) (Vec, []*big.Rat, error) {
 func lieStep(l []Mat, w []Vec) (Vec, error) {
 	// region common-eigenvector
 	if len(l) == 0 {
-		return w[0], nil // L = 0: every nonzero vector will do
+		return w[0], nil // L = 0
 	}
 	d := BracketSpace(l, l)
 	if len(d) == len(l) {
 		return nil, ErrNotSolvable
 	}
-	// K: [L, L] together with all but one of the basis vectors that complete it to a basis of L.
-	// K contains [L, L], so it is an ideal of codimension 1, and z spans L modulo K.
 	all := Basis(append(append([]Mat{}, d...), l...))
+	// K is an ideal of codimension 1.
 	k, z := all[:len(all)-1], all[len(all)-1]
-	u, err := lieStep(k, w) // by induction, a common eigenvector u of K in w
+	u, err := lieStep(k, w) // a common eigenvector of K
 	if err != nil {
 		return nil, err
 	}
-	// The weight space of K for the weight of u: the vectors of w on which each a in K acts as lambda(a).
 	ws := weightSpace(k, u, w)
-	for _, x := range ws { // the invariance lemma: z maps the weight space into itself
+	for _, x := range ws { // the invariance lemma
 		if !inSpan(ws, z.Apply(x)) {
 			return nil, ErrNotInvariant
 		}
 	}
-	return eigenvectorIn(z, ws) // an eigenvector of z in the weight space is one for all of L
+	return eigenvectorIn(z, ws)
 	// endregion
 }
 

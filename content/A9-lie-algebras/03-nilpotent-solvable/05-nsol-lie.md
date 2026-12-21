@@ -78,9 +78,28 @@ Input: a basis of a solvable Lie algebra $L \subseteq \mathfrak{gl}_n(\mathbb{Q}
 In step 6, $q(z)u \ne 0$, since $q$ has smaller degree than $m$, and $(z - c)q(z)u = m(z)u = 0$. The check in step 5 never fails over $\mathbb{Q}$, by @lem:nsol-invariance.
 
 ```go file=examples/A9/series/series.go region=common-eigenvector
+if len(l) == 0 {
+    return w[0], nil // L = 0
+}
+d := BracketSpace(l, l)
+if len(d) == len(l) {
+    return nil, ErrNotSolvable
+}
+all := Basis(append(append([]Mat{}, d...), l...))
+// K is an ideal of codimension 1.
+k, z := all[:len(all)-1], all[len(all)-1]
+u, err := lieStep(k, w) // a common eigenvector of K
+if err != nil {
+    return nil, err
+}
+ws := weightSpace(k, u, w)
+for _, x := range ws { // the invariance lemma
+    if !inSpan(ws, z.Apply(x)) {
+        return nil, ErrNotInvariant
+    }
+}
+return eigenvectorIn(z, ws)
 ```
-
-The tests run it on $\mathfrak{b}_n$ acting on $\mathbb{Q}^n$, on @ex:nsol-lie-r2 and on $\operatorname{ad} \mathfrak{b}_3$. On $\mathfrak{sl}_2$ it stops in step 2.
 
 ::: corollary cor:nsol-triangular (Solvable algebras are triangular)
 Let $V$ have dimension $n \ge 1$ over $\mathbb{C}$.

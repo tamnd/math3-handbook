@@ -5994,7 +5994,7 @@
   mathlib: LieAlgebra.radical
 - id: lie-lower-central-series
   term:
-    en: lower central series of a Lie algebra
+    en: lower central series of an algebra
     vi: dãy tâm dưới của đại số Lie
   home: A9/03-nilpotent-solvable/03-nsol-nilpotent
   prerequisites: [lower-central-series]

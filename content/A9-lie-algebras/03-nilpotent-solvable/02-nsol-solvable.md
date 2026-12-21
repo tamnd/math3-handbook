@@ -41,6 +41,16 @@ Input: matrices $x_1, \dots, x_m$ in $\mathfrak{gl}_n(\mathbb{Q})$ whose span $L
 Equal dimensions in step 3 mean equal terms, since $L^{(i+1)} \subseteq L^{(i)}$. Then the series stays at a nonzero term, and $L$ is not solvable.
 
 ```go file=examples/A9/series/series.go region=derived-series
+cur := Basis(ls)
+dims := []int{len(cur)}
+for len(cur) > 0 {
+    next := BracketSpace(cur, cur) // L^(i+1) = [L^(i), L^(i)]
+    dims = append(dims, len(next))
+    if len(next) == len(cur) {
+        break // L^(i+1) = L^(i)
+    }
+    cur = next
+}
 ```
 
 The tests run it on $\mathfrak{b}_n$ for $n = 2, \dots, 6$ and on $\mathfrak{sl}_2$.
@@ -62,8 +72,6 @@ Let $L$ be a Lie algebra.
 3. Let $\pi \colon L \to L/I$ be the quotient map, and let $(L/I)^{(n)} = 0$ and $I^{(m)} = 0$. By part 2, $\pi(L^{(n)}) = (L/I)^{(n)} = 0$, so $L^{(n)} \subseteq I$. By part 1 for the subalgebra $L^{(n)}$ of $I$, $L^{(n + m)} = (L^{(n)})^{(m)} \subseteq I^{(m)} = 0$.
 4. The sum $I + J$ is an ideal, since $[x, a + b] = [x, a] + [x, b]$. By the isomorphism theorems of Chapter 1, $(I + J)/J$ is isomorphic to $I/(I \cap J)$, which is solvable by part 2. Also $J$ is a solvable ideal of $I + J$. So $I + J$ is solvable by part 3.
 :::
-
-@exr:nsol-solvable-closed asks for the same rules for nilpotent Lie algebras, where the rule for extensions fails.
 
 ::: pitfall
 Part 4 needs ideals. In $\mathfrak{sl}_2$ the lines $k e$ and $k f$ are abelian subalgebras, so both are solvable. But a subalgebra that contains $e$ and $f$ contains $h = [e, f]$, so the smallest subalgebra that contains both lines is $\mathfrak{sl}_2$, which is not solvable.

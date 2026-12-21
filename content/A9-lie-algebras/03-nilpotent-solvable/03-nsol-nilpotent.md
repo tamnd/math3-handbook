@@ -5,7 +5,7 @@ title: Nilpotent Lie algebras
 The second way to repeat the bracket takes the bracket with all of $L$ at each step.
 
 ::: definition def:nsol-lower-central (Lower central series of a Lie algebra)
-Let $L$ be a Lie algebra. Put $L^0 = L$ and $L^{i+1} = [L, L^i]$ for $i \ge 0$. The chain $L = L^0 \supseteq L^1 \supseteq L^2 \supseteq \dots$ is the **lower central series of a Lie algebra** $L$.
+Let $L$ be a Lie algebra. Put $L^0 = L$ and $L^{i+1} = [L, L^i]$ for $i \ge 0$. The chain $L = L^0 \supseteq L^1 \supseteq L^2 \supseteq \dots$ is the **lower central series of an algebra** $L$.
 :::
 
 As for the derived series, each $L^i$ is an ideal and the chain goes down. A3 writes the lower central series of a group as $\gamma_1(G) = G$, $\gamma_{i+1}(G) = [G, \gamma_i(G)]$ (@def:solv-lower-central). So $L^i$ matches $\gamma_{i+1}(G)$; our index starts at $0$, as in [@humphreys1972, Section 3.2] and in Mathlib. @fig:nsol-lower-central-n4 shows the series of $\mathfrak{n}_4$ from @ex:nsol-n4-lower.
@@ -38,6 +38,17 @@ Input: matrices $x_1, \dots, x_m$ in $\mathfrak{gl}_n(\mathbb{Q})$ whose span $L
 As before, equal dimensions mean that the series is constant from there on, and then $L$ is not nilpotent.
 
 ```go file=examples/A9/series/series.go region=lower-central
+l := Basis(ls)
+cur := l
+dims := []int{len(cur)}
+for len(cur) > 0 {
+    next := BracketSpace(l, cur) // L^(i+1) = [L, L^i]
+    dims = append(dims, len(next))
+    if len(next) == len(cur) {
+        break
+    }
+    cur = next
+}
 ```
 
 The next proposition follows A3, @prop:solv-nilpotent-solvable.
