@@ -2,7 +2,7 @@
 title: Where to go next
 ---
 
-You can now prove that a set or a function is convex, write the conditions that a minimum must satisfy, form the dual of a problem and read its multipliers as prices. You can solve a linear program by the simplex method, choose a method by the constants $L$ and $\mu$ of the problem, and say what a method guarantees when the function is not convex. These skills open several roads. Of the volumes in the headings below, only C5 and C3 are written, and this page says what the others will treat.
+You can now prove that a set or a function is convex, write the conditions that a minimum must satisfy, form the dual of a problem and read its multipliers as prices. You can solve a linear program by the simplex method, choose a method by the constants $L$ and $\mu$ of the problem, and say what a method guarantees when the function is not convex. These skills open several roads. Of the books C5, C7, C12, C17, C21, C22, C24 and C3 below, only C3 and part of C5 are written, and this page says what the others will treat.
 
 ## C5 Data Analysis
 
@@ -30,4 +30,4 @@ C3 Numerical Linear Algebra is a book of the same year. Each step of Newton's me
 
 ## Other books
 
-The classic books behind this one are the textbook of Boyd and Vandenberghe on convex optimization, the book of Nocedal and Wright on numerical optimization, Nesterov's lectures on convex optimization, and Rockafellar's Convex Analysis. Dantzig's book on linear programming tells how the simplex method began, and Schrijver's paper on the history of the transportation and maximum flow problems goes back to the years before it. The notes of each chapter name the other books, such as those of Hiriart-Urruty and Lemaréchal, Polyak and Wright, and the papers where the methods first appeared.
+The classic books behind this one are the textbook of Boyd and Vandenberghe on convex optimization, the book of Nocedal and Wright on numerical optimization, Nesterov's lectures on convex optimization, and Rockafellar's Convex Analysis. Dantzig's book on linear programming tells how the simplex method began, and Schrijver's paper on the history of the transportation and maximum flow problems goes back to the years before it. The notes of each chapter name the other books, such as those of Hiriart-Urruty and Lemaréchal, of Polyak and of Wright, and the papers where the methods first appeared.

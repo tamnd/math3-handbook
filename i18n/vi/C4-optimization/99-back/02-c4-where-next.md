@@ -1,12 +1,12 @@
 ---
 title: Đi tiếp từ đây
 source: content/C4-optimization/99-back/02-c4-where-next.md
-source_hash: "75c36c3d"
+source_hash: "f1a61a6b"
 translator: agent
 reviewed_by: ""
 ---
 
-Giờ bạn chứng minh được một tập hay một hàm là lồi, viết được các điều kiện mà một điểm cực tiểu phải thỏa mãn, lập được bài toán đối ngẫu của một bài toán và đọc được các nhân tử của nó như các giá. Bạn giải được một bài toán quy hoạch tuyến tính bằng phương pháp đơn hình, chọn được một phương pháp theo các hằng số $L$ và $\mu$ của bài toán, và nói được một phương pháp bảo đảm điều gì khi hàm không lồi. Những kỹ năng này mở ra nhiều con đường. Trong các cuốn sách ở các tiêu đề dưới đây, chỉ C5 và C3 đã được viết, và trang này nói các cuốn còn lại sẽ bàn về điều gì.
+Giờ bạn chứng minh được một tập hay một hàm là lồi, viết được các điều kiện mà một điểm cực tiểu phải thỏa mãn, lập được bài toán đối ngẫu của một bài toán và đọc được các nhân tử của nó như các giá. Bạn giải được một bài toán quy hoạch tuyến tính bằng phương pháp đơn hình, chọn được một phương pháp theo các hằng số $L$ và $\mu$ của bài toán, và nói được một phương pháp bảo đảm điều gì khi hàm không lồi. Những kỹ năng này mở ra nhiều con đường. Trong các cuốn C5, C7, C12, C17, C21, C22, C24 và C3 dưới đây, chỉ C3 và một phần của C5 đã được viết, và trang này nói các cuốn còn lại sẽ bàn về điều gì.
 
 ## C5 Phân tích dữ liệu
 
