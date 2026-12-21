@@ -1,0 +1,10 @@
+key: hurwitz1897
+type: article
+authors: [Adolf Hurwitz]
+title: Über die Erzeugung der Invarianten durch Integration
+journal: Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse
+year: 1897
+pages: 71-90
+url: https://eudml.org/doc/58378
+open: true
+note: In German. Builds the invariants of a continuous group by integration over the group, with the rotation groups as the main example. Reprinted in Hurwitz, Mathematische Werke, Band 2 (Birkhäuser, 1963), 546-564.

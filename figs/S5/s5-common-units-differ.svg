@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="89.03pt" viewBox="0 0 302.16 89.03">
 <!-- figure s5-common-units-differ from figs/S5/s5-common-units-differ.py, function units_differ; fig:common-units-differ -->
-<metadata id="m3-figure">{"name": "s5-common-units-differ", "source": "figs/S5/s5-common-units-differ.py", "function": "units_differ", "labels": ["fig:common-units-differ"], "sha256": "5b769cdf27b84ba7c8bf895f0b7d868f8f52218903a071482a40ee62cb9be9ea", "alt": "Two strips of the same length. The top strip is cut into two halves with one half shaded. The bottom strip is cut into three thirds with one third hatched. The cuts of the two strips are in different places."}</metadata>
+<metadata id="m3-figure">{"name": "s5-common-units-differ", "source": "figs/S5/s5-common-units-differ.py", "function": "units_differ", "labels": ["fig:common-units-differ"], "sha256": "1e3218358dc5d392f91bde1c8d3894ebfbc7c5de422fc130669f807e46c93139", "alt": "Two strips of the same length. The top strip is cut into two halves with one half shaded. The bottom strip is cut into three thirds with one third hatched. The cuts of the two strips are in different places."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -123,6 +123,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="75.297" y="27.595"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 56.13 58.95 L 49.11 58.95 C 48.57 58.95 48.13 59.39 48.13 59.94 L 48.13 77.15 C 48.13 77.7 48.57 78.14 49.11 78.14 L 56.13 78.14 C 56.68 78.14 57.12 77.7 57.12 77.15 L 57.12 59.94 C 57.12 59.39 56.68 58.95 56.13 58.95 Z M 56.13 58.95 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="50.789" y="65.225"/>
 </g>

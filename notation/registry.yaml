@@ -508,6 +508,8 @@ symbols:
         meaning: the multipliers c with c Lambda inside Lambda
       - scope: C5/09-spectral-clustering
         meaning: the Rayleigh quotient g^T L g / g^T D g of a graph Laplacian with the degree matrix
+      - scope: A8
+        meaning: the ring of the virtual characters of a finite group G, as R(G)
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient
@@ -525,6 +527,8 @@ symbols:
         scope: G2/11-disc-half-plane
       - meaning: the Lorentz form x_1 y_1 + x_2 y_2 - x_3 y_3 of signature (2, 1) on R^3
         scope: G2/12-erlangen
+      - scope: A8
+        meaning: the inner product of two class functions of G, the mean of f(g) times the conjugate of h(g), linear in the first slot
   - latex: '.^{\perp}'
     meaning: the orthogonal complement of a subspace
     concept: orthogonal-complement
@@ -1394,6 +1398,8 @@ symbols:
         meaning: the eccentricity of a conic, the ratio PF / d(P, l) of the distances to the focus and to the directrix
       - scope: G2/06-conics-quadrics
         meaning: the eccentricity of a conic, the ratio PF / dist(P, d) of the distances to the focus and to the directrix
+      - scope: A8
+        meaning: the averaging element (1/|G|) sum_g g of the group algebra k[G]
   - latex: '\limsup .'
     meaning: the limit superior of a sequence, the limit of the suprema of its tails
     concept: limit-superior
@@ -1538,6 +1544,9 @@ symbols:
   - latex: '\chi_{.}'
     meaning: the indicator function of a subset, with the value 1 on the subset and 0 off it
     volume: D1
+    local:
+      - scope: A8
+        meaning: the character of a representation V, as \chi_V; also a numbered character, as \chi_1
   - latex: '\deg(.)'
     meaning: the degree of a vertex, the number of edges that contain it
     volume: D1
@@ -2490,6 +2499,8 @@ symbols:
         scope: F3
       - meaning: the loop s -> (cos 2 pi n s, sin 2 pi n s) in the circle, as omega_n
         scope: G5/02-fundamental-group
+      - scope: A8
+        meaning: the central character of an irreducible character chi, a homomorphism from the center of C[G] to C, as \omega_\chi
   # N2 Multivariable Calculus, Chapter 12
   - latex: 'ds'
     meaning: the arc length element of a curve, the speed times dt
@@ -2960,6 +2971,8 @@ symbols:
         meaning: the normalizing sum of the Gibbs distributions, the sum of e^{<theta, f_k>} over the outcomes k, as Z(theta)
       - scope: T4/06-curves-finite-fields
         meaning: the zeta function exp(sum N_n T^n / n) of E over F_q, with N_n = #E(F_{q^n})
+      - scope: A8
+        meaning: the center of the group algebra, as Z(C[G])
   # N3 Real Analysis, Chapter 1
   - latex: '\ell^p'
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
@@ -3156,6 +3169,8 @@ symbols:
     local:
       - meaning: the ruin probability
         scope: P3/08-large-deviations
+      - scope: A8
+        meaning: a character of a group G, as \psi(g)
   - latex: 's_p(.)'
     meaning: the sum of the digits of n in base p
     concept: legendre-formula
@@ -4374,6 +4389,9 @@ symbols:
     meaning: the map of the exponential law that sends x to the map y to f(x, y)
     concept: evaluation-map
     volume: G1
+    local:
+      - scope: A8
+        meaning: the Fourier coefficient of a function f on G at a representation rho, the sum of f(g) rho(g), as \hat{f}(\rho)
   - latex: '\mathbf{P}(.)'
     meaning: the projective space of a vector space V, the set of its subspaces of dimension 1
     concept: projective-space
@@ -4524,6 +4542,8 @@ symbols:
         meaning: the Dirac measure at a point
       - scope: G5/06-singular-homology
         meaning: the i-th face map of the standard simplex, as delta_i
+      - scope: A8
+        meaning: the function on a group with the value 1 at x and 0 elsewhere, as \delta_x
   # G2 Classical Geometry, Chapter 3: Isometries of space
   - latex: '\left\{., .\right\}'
     meaning: the Schläfli symbol {p, q} of a regular polyhedron with p-gons as faces and q faces at each vertex
@@ -4640,6 +4660,8 @@ symbols:
     local:
       - scope: T4/09-isogenies
         meaning: the Weil pairing e_n on E[n], with values in the n-th roots of 1
+      - scope: A8
+        meaning: the central idempotent of the group algebra for an irreducible character chi, as e_\chi
   - latex: '\operatorname{Res}(.)'
     meaning: the resultant of two polynomials f and g, as Res(f, g)
     concept: resultant
@@ -5242,6 +5264,8 @@ symbols:
     local:
       - scope: C4
         meaning: the critical cone C(x, lambda) of a KKT point x with the multipliers lambda
+      - scope: A8
+        meaning: the space of the class functions on a finite group G, as C(G)
   - latex: '1_{.}'
     meaning: the identity morphism of an object X, as 1_X
     concept: identity-morphism
@@ -5526,6 +5550,8 @@ symbols:
         meaning: the p by k matrix of the first k loadings
       - scope: C5/07-k-means
         meaning: the Voronoi cell of the centre m_j, the points with no nearer centre
+      - scope: A8
+        meaning: the isotypic component of type W of a representation V, as V_W
   - latex: '\tilde{H}_{.}'
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration
@@ -6917,6 +6943,36 @@ symbols:
     meaning: the normalized cut of a partition of the vertices, the sum of w(A_j, complement of A_j) / vol A_j
     concept: normalized-cut
     volume: C5
+  # A8 Representations of Finite Groups, Chapter 3
+  - latex: '\operatorname{Irr}(.)'
+    meaning: the set of the irreducible characters of a finite group G
+    concept: irreducible-character
+    volume: A8
+  - latex: '\chi_{\mathrm{reg}}'
+    meaning: the character of the regular representation, |G| at 1 and 0 elsewhere
+    concept: regular-character
+    volume: A8
+  - latex: 'z_{.}'
+    meaning: the class sum of a conjugacy class C in the group algebra, as z_C
+    concept: class-sum
+    volume: A6
+  # A8 Representations of Finite Groups, Chapter 2
+  - latex: '\bar{\pi}'
+    meaning: the average over G of the conjugates rho(g) pi rho(g)^{-1} of a projection pi
+    concept: maschke-theorem
+    volume: A8
+  - latex: '\langle ., . \rangle_G'
+    meaning: the inner product averaged over a finite group G, invariant under G
+    concept: invariant-inner-product
+    volume: A8
+  - latex: 'm_{.}(.)'
+    meaning: the multiplicity of an irreducible representation W in a representation V, as m_W(V)
+    concept: isotypic-component
+    volume: A8
+  - latex: '\hat{f}(.)'
+    meaning: the Fourier transform of a function f on a finite group at a representation rho, as hat f(rho)
+    concept: group-fourier-transform
+    volume: A8
   # C5 Data Analysis, Chapter 8
   - latex: '\pi_{.}'
     meaning: the weight pi_j of the j-th component of a finite mixture, positive with sum 1

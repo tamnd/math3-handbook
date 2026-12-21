@@ -5057,3 +5057,152 @@
     vi: [biểu diễn một chiều]
   home: A8/01-representations-modules/06-rgal-invariants
   prerequisites: [group-representation, group-homomorphism, abelianization]
+- id: group-character
+  term:
+    en: character of a representation
+    vi: đặc trưng của biểu diễn
+  forms:
+    en: [character, characters, characters of representations]
+    vi: [đặc trưng, các đặc trưng]
+  home: A8/03-characters-orthogonality/01-chor-opening
+  prerequisites: [group-representation, trace]
+  mathlib: Representation.character
+- id: irreducible-character
+  term:
+    en: irreducible character
+    vi: đặc trưng bất khả quy
+  forms:
+    en: [irreducible characters]
+    vi: [các đặc trưng bất khả quy]
+  home: A8/03-characters-orthogonality/01-chor-opening
+  prerequisites: [group-character, irreducible-representation]
+- id: class-function
+  term:
+    en: class function
+    vi: hàm lớp
+  forms:
+    en: [class functions]
+    vi: [các hàm lớp]
+  home: A8/03-characters-orthogonality/02-chor-constructions
+  prerequisites: [conjugacy-class, group-character]
+- id: character-inner-product
+  term:
+    en: inner product of characters
+    vi: tích trong của các đặc trưng
+  forms:
+    en: [inner product of class functions, inner products of characters]
+    vi: [tích trong của các hàm lớp]
+  home: A8/03-characters-orthogonality/03-chor-orthogonality
+  prerequisites: [class-function, hermitian-inner-product]
+- id: orthogonality-relations
+  term:
+    en: orthogonality relations
+    vi: hệ thức trực giao
+  forms:
+    en: [first orthogonality relation, row orthogonality]
+    vi: [các hệ thức trực giao]
+  home: A8/03-characters-orthogonality/03-chor-orthogonality
+  prerequisites: [character-inner-product, irreducible-character, schur-lemma]
+  mathlib: FDRep.char_orthonormal
+- id: regular-character
+  term:
+    en: regular character
+    vi: đặc trưng chính quy
+  forms:
+    en: [regular characters]
+    vi: [các đặc trưng chính quy]
+  home: A8/03-characters-orthogonality/04-chor-decompose
+  prerequisites: [regular-representation, group-character]
+- id: class-sum
+  term:
+    en: class sum
+    vi: tổng lớp
+  forms:
+    en: [class sums]
+    vi: [các tổng lớp]
+  home: A8/03-characters-orthogonality/06-chor-centre
+  prerequisites: [conjugacy-class, group-algebra]
+- id: central-character
+  term:
+    en: central character
+    vi: đặc trưng trung tâm
+  forms:
+    en: [central characters]
+    vi: [các đặc trưng trung tâm]
+  home: A8/03-characters-orthogonality/06-chor-centre
+  prerequisites: [class-sum, irreducible-character, schur-lemma]
+- id: virtual-character
+  term:
+    en: virtual character
+    vi: đặc trưng ảo
+  forms:
+    en: [virtual characters, generalized character, generalized characters]
+    vi: [các đặc trưng ảo]
+  home: A8/03-characters-orthogonality/07-chor-virtual
+  prerequisites: [group-character, irreducible-character]
+- id: completely-reducible-representation
+  term:
+    en: completely reducible representation
+    vi: biểu diễn hoàn toàn khả quy
+  forms:
+    en: [completely reducible representations, completely reducible, complete reducibility]
+    vi: [hoàn toàn khả quy, tính hoàn toàn khả quy]
+  home: A8/02-maschke/01-msk-opening
+  prerequisites: [group-representation, subrepresentation, irreducible-representation, semisimple-module]
+  mathlib: IsSemisimpleModule
+- id: maschke-theorem
+  term:
+    en: Maschke's theorem
+    vi: định lý Maschke
+  forms:
+    en: [theorem of Maschke]
+    vi: [định lý của Maschke]
+  home: A8/02-maschke/02-msk-maschke
+  prerequisites: [completely-reducible-representation, group-algebra, characteristic, projection-operator]
+  mathlib: MonoidAlgebra.Submodule.exists_isCompl
+- id: averaging-operator
+  term:
+    en: averaging operator
+    vi: toán tử lấy trung bình
+  forms:
+    en: [averaging operators, averaging element, Reynolds operator]
+    vi: [phần tử lấy trung bình, toán tử Reynolds]
+  home: A8/02-maschke/03-msk-averaging
+  prerequisites: [group-algebra, invariant-vectors, idempotent-element]
+  mathlib: Representation.averageMap
+- id: invariant-inner-product
+  term:
+    en: invariant inner product
+    vi: tích trong bất biến
+  forms:
+    en: [invariant inner products, invariant Hermitian inner product]
+    vi: [tích trong Hermite bất biến]
+  home: A8/02-maschke/04-msk-unitary
+  prerequisites: [group-representation, hermitian-inner-product]
+- id: unitary-representation
+  term:
+    en: unitary representation
+    vi: biểu diễn unita
+  forms:
+    en: [unitary representations]
+    vi: [các biểu diễn unita]
+  home: A8/02-maschke/04-msk-unitary
+  prerequisites: [group-representation, unitary-operator, invariant-inner-product]
+- id: unitary-trick
+  term:
+    en: unitary trick
+    vi: thủ thuật unita
+  forms:
+    en: [Weyl's unitary trick]
+    vi: [thủ thuật unita của Weyl]
+  home: A8/02-maschke/04-msk-unitary
+  prerequisites: [unitary-representation, invariant-inner-product]
+- id: group-fourier-transform
+  term:
+    en: Fourier transform on a finite group
+    vi: biến đổi Fourier trên nhóm hữu hạn
+  forms:
+    en: [Fourier transform of a function on a group, Fourier transform on finite groups]
+    vi: [biến đổi Fourier trên các nhóm hữu hạn]
+  home: A8/02-maschke/06-msk-group-algebra
+  prerequisites: [group-algebra, irreducible-representation, discrete-fourier-transform]

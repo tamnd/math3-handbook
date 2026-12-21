@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.81pt" height="88pt" viewBox="0 0 368.81 88">
 <!-- figure s3-ready-pictures from figs/S3/s3-ready-pictures.py, function ready; fig:s3-ready -->
-<metadata id="m3-figure">{"name": "s3-ready-pictures", "source": "figs/S3/s3-ready-pictures.py", "function": "ready", "labels": ["fig:s3-ready"], "sha256": "f9ef69e0fe85a4dc328a38838b98b375d93ff0910aa522cded5d7e808fe6013f"}</metadata>
+<metadata id="m3-figure">{"name": "s3-ready-pictures", "source": "figs/S3/s3-ready-pictures.py", "function": "ready", "labels": ["fig:s3-ready"], "sha256": "29e56831807c8f572f90168b314f9eef2994553874b6930a1892e36207e2cfc6"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -342,7 +342,7 @@
 <g clip-path="url(#clip-9)">
 <path fill="none" stroke-width="2.79" stroke="#1f2328" stroke-miterlimit="10" d="M 224.54 -32.46 L 234.4 -43.23 " transform="matrix(0.999, 0, 0, -0.999, -1.916, 2.707)"/>
 </g>
-<path fill="none" stroke-width="1.395" stroke="#892c96" stroke-miterlimit="10" d="M 224.54 -32.46 L 214.13 -50.46 " transform="matrix(0.999, 0, 0, -0.999, -1.916, 2.707)"/>
+<path fill="none" stroke-width="1.395" stroke="#892c96" stroke-miterlimit="10" d="M 224.54 -32.46 L 215.18 -48.64 " transform="matrix(0.999, 0, 0, -0.999, -1.916, 2.707)"/>
 <path fill="#1f2328" d="M 224.46 35.15 C 224.46 34.07 223.58 33.19 222.5 33.19 C 221.42 33.19 220.55 34.07 220.55 35.15 C 220.55 36.23 221.42 37.1 222.5 37.1 C 223.58 37.1 224.46 36.23 224.46 35.15 Z M 224.46 35.15 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="232.636" y="16.765"/>

@@ -1,0 +1,9 @@
+title: "Tính phi mâu thuẫn và độ mạnh của các lý thuyết kiểu"
+budget: 20
+concepts: [relative-consistency, consistency-strength, canonicity, set-model-of-type-theory]
+figures: [f7-tstr-opening, f7-tstr-two-ways, f7-tstr-canonicity, f7-tstr-set-model, f7-tstr-finite, f7-tstr-universes, f7-tstr-werner, f7-tstr-aczel]
+sources: [godel1931, aczel1978, martinlof1984, griffor1994, smith1988, werner1997, carneiro2019, girard1989, sorensen2006, kunen2011]
+source: content/F7-type-theory/13-strength/chapter.yaml
+source_hash: "3a6be996"
+translator: agent
+reviewed_by: ""

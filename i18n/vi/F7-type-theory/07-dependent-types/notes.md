@@ -16,7 +16,7 @@ Chuẩn hóa bằng định giá bắt đầu với Berger và Schwichtenberg, n
 
 ## Đi tiếp từ đây
 
-Chương 8 thêm các kiểu quy nạp như `Nat` và `Vec`, và Chương 9 ghép chúng với phép tính các cấu trúc. Chương 10 nghiên cứu các vũ trụ của Lean, Chương 11 nghiên cứu kiểu đồng nhất, và Chương 12 nghiên cứu hạt nhân của Lean và đẳng thức định nghĩa của nó.
+Chương 8 thêm các kiểu quy nạp như `Nat` và `Vec`, và Chương 9 ghép chúng với phép tính các cấu trúc. Chương 10 nghiên cứu các vũ trụ của Lean, Chương 11 nghiên cứu kiểu đồng nhất, và Chương 12 nghiên cứu nhân kiểm tra của Lean và đẳng thức định nghĩa của nó.
 
 ## Sách khác
 

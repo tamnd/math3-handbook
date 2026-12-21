@@ -23,7 +23,7 @@ Một hạng thức không có β-redex nào thì ở dạng chuẩn tắc β, h
 
 Nếu $M \to_\beta N$, thì $N$ là một kết quả rút gọn một bước của $M$, và nếu $M \twoheadrightarrow_\beta N$, thì $N$ là một kết quả rút gọn của $M$.
 
-Quy tắc η nói rằng một hàm được xác định bởi các giá trị của nó: $\lambda x.M x$ gửi mỗi $N$ tới $M N$, như $M$ làm. Điều kiện $x \notin \operatorname{FV}(M)$ là quan trọng: $\lambda x.x x$ không phải một η-redex, vì $M$ sẽ là $x$, và bỏ $\lambda x$ đi sẽ làm $x$ ràng buộc thành tự do. Trên chỉ số, η-redex là $\lambda.M\,0$ với chỉ số $0$ không tự do trong $M$, và contractum của nó là $\mathrm{shift}^{-1}_0(M)$. [[definitional-equality|Đẳng thức định nghĩa]] của Lean (@def:typ-definitional-equality) áp dụng một `fun` cho đối số của nó, đó là β, và hạt nhân của Lean cũng kiểm tra các hạng thức sai khác η. Vậy `rfl` chứng minh cả hai đẳng thức sau.
+Quy tắc η nói rằng một hàm được xác định bởi các giá trị của nó: $\lambda x.M x$ gửi mỗi $N$ tới $M N$, như $M$ làm. Điều kiện $x \notin \operatorname{FV}(M)$ là quan trọng: $\lambda x.x x$ không phải một η-redex, vì $M$ sẽ là $x$, và bỏ $\lambda x$ đi sẽ làm $x$ ràng buộc thành tự do. Trên chỉ số, η-redex là $\lambda.M\,0$ với chỉ số $0$ không tự do trong $M$, và contractum của nó là $\mathrm{shift}^{-1}_0(M)$. [[definitional-equality|Đẳng thức định nghĩa]] của Lean (@def:typ-definitional-equality) áp dụng một `fun` cho đối số của nó, đó là β, và nhân kiểm tra của Lean cũng xét các hạng thức sai khác η. Vậy `rfl` chứng minh cả hai đẳng thức sau.
 
 ```lean
 example (f : Nat → Nat) : (fun x => f x) = f := rfl

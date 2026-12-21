@@ -24,7 +24,7 @@ Dòng đầu tiên in ra kiểu của hàm trong @fig:dept-opening:
 
 ## Đối số ngầm định
 
-Các biến buộc của `Vector.append` nằm trong ngoặc nhọn là ngầm định: Lean tìm ra chúng từ kiểu của các vectơ. Đây là một dịch vụ của sự tinh chế (@def:tac-elaboration), không phải một thay đổi trong lý thuyết kiểu: hạt nhân (@def:tac-proof-kernel) kiểm tra một hạng thức có đủ cả năm đối số.
+Các biến buộc của `Vector.append` nằm trong ngoặc nhọn là ngầm định: Lean tìm ra chúng từ kiểu của các vectơ. Đây là một dịch vụ của sự tinh chế (@def:tac-elaboration), không phải một thay đổi trong lý thuyết kiểu: nhân kiểm tra (@def:tac-proof-kernel) kiểm tra một hạng thức có đủ cả năm đối số.
 
 @fig:dept-elaboration theo dõi một lần dùng. Với `Vector.append v w` trong đó `v : Vector Nat 2` và `w : Vector Nat 3`, bộ tinh chế tạo các biến meta ${?}\alpha$, ${?}n$ và ${?}m$. Bài toán `Vector Nat 2 =?= Vector ?α ?n` cho ${?}\alpha := \mathrm{Nat}$ và ${?}n := 2$, và vectơ thứ hai cho ${?}m := 3$. Nhân kiểm tra `@Vector.append Nat 2 3 v w`, trong đó `@` tắt các biến buộc ngầm định:
 
@@ -39,7 +39,7 @@ example : Vector Nat 5 := Vector.append v w
 Cả hai dòng `#check` đều in ra `v.append w : Vector Nat (2 + 3)`. Dòng cuối qua được nhờ quy tắc chuyển đổi, vì `2 + 3` tính ra `5`.
 
 ::: figure fig:dept-elaboration {fig=f7-dept-elaboration width=1.0}
-Sự tinh chế `Vector.append v w`: một biến meta cho mỗi đối số ngầm định, phép hợp nhất với kiểu của `v` và `w`, và hạng thức đầy đủ được chuyển cho hạt nhân, nơi nó được kiểm tra lại.
+Sự tinh chế `Vector.append v w`: một biến meta cho mỗi đối số ngầm định, phép hợp nhất với kiểu của `v` và `w`, và hạng thức đầy đủ được chuyển cho nhân kiểm tra, nơi nó được kiểm tra lại.
 :::
 
 Nhân quyết định đẳng thức định nghĩa theo một cách khác với @sec:dept-checking. Nó chỉ rút gọn hai vế cho tới khi có thể so sánh phần đầu của chúng, chỉ mở các định nghĩa khi buộc phải làm vậy, và thêm các quy tắc như η và tính không phân biệt chứng minh.
