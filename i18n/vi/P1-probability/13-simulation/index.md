@@ -1,7 +1,7 @@
 ---
 title: Mô phỏng
 source: content/P1-probability/13-simulation/index.md
-source_hash: "10108883"
+source_hash: "9aa5953d"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,6 @@ Học xong chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ Chương 3, bạn cần hàm phân phối, mật độ và hàm phân vị (@def:distribution-function, @def:density, @def:quantile-function, @thm:quantile-transform). Từ Chương 4, bạn cần kỳ vọng và phương sai (@thm:linearity-expectation, @def:variance). Từ Chương 5, bạn cần phân phối nhị thức và phân phối hình học (@thm:binomial-mean-variance, @def:geometric). Từ Chương 6, bạn cần các phân phối đều, mũ, chuẩn và beta cùng phân phối khi bình phương (@def:uniform-law, @def:exponential-law, @def:normal-law, @def:beta-law, @def:cl-chi-squared). Từ Chương 7, bạn cần tính độc lập, phép đổi biến và phân phối chuẩn hai chiều (@def:independent-random-variables, @thm:jd-change-of-variables, @def:bivariate-normal).
+Từ Chương 3, bạn cần hàm phân phối, mật độ và hàm phân vị (@def:distribution-function, @def:density, @def:quantile-function, @thm:quantile-transform). Từ Chương 4, bạn cần kỳ vọng và phương sai (@thm:linearity-expectation, @def:variance). Từ Chương 5, bạn cần phân phối nhị thức và phân phối hình học (@thm:binomial-mean-variance, @def:geometric). Từ Chương 6, bạn cần các phân phối đều, mũ, chuẩn và beta cùng phân phối khi bình phương (@def:uniform-law, @def:exponential-law, @def:normal-law, @def:beta-law, @def:cl-chi-squared). Từ Chương 7, bạn cần tính độc lập và phân phối chuẩn hai chiều (@def:independent-random-variables, @def:bivariate-normal).
 
-Từ Chương 10, bạn cần luật mạnh (@thm:strong-law), và từ Chương 11 là định lý giới hạn trung tâm và khoảng tin cậy (@thm:clt, @def:confidence-interval). @sec:sim-metropolis dùng định lý hội tụ và định lý ergodic cho xích Markov, cùng cân bằng chi tiết, từ Chương 12 (@thm:markov-convergence, @thm:markov-ergodic, @prop:detailed-balance-stationary). Từ N2, chương này dùng ma trận Jacobi của một ánh xạ của mặt phẳng, thông qua Chương 7.
+Từ Chương 10, bạn cần luật mạnh (@thm:strong-law), và từ Chương 11 là định lý giới hạn trung tâm và khoảng tin cậy (@thm:clt, @def:confidence-interval). @sec:sim-metropolis dùng định lý hội tụ và định lý ergodic cho xích Markov, cùng cân bằng chi tiết, từ Chương 12 (@thm:markov-convergence, @thm:markov-ergodic, @prop:detailed-balance-stationary). Chỉ @sec:sim-normal dùng phép đổi biến trong mặt phẳng của Chương 7 (@thm:jd-change-of-variables). Chứng minh của nó dựa vào N2, Chương 11, và mục này nhắc lại nội dung của định lý.

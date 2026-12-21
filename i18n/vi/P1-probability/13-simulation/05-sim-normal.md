@@ -1,7 +1,7 @@
 ---
 title: Mẫu chuẩn
 source: content/P1-probability/13-simulation/05-sim-normal.md
-source_hash: "e42e3e75"
+source_hash: "ffb34118"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $$ R = \sqrt{-2 \ln U_1} , \qquad \Theta = 2\pi U_2 , \qquad Z_1 = R \cos\Theta 
 Khi đó $Z_1$ và $Z_2$ độc lập, và mỗi biến có phân phối chuẩn tắc.
 :::
 
-Chứng minh được để lại cho @exr:sim-box-muller-full. Bài tập đó tính mật độ của $(Z_1, Z_2)$ bằng phép đổi biến của @thm:jd-change-of-variables, như trong @ex:jd-polar-normal.
+Chứng minh được để lại cho @exr:sim-box-muller-full. Bài tập đó tính mật độ của $(Z_1, Z_2)$ như trong @ex:jd-polar-normal, và dùng @thm:jd-change-of-variables của Chương 7, mà chứng minh dựa vào N2. Định lý ấy nói rằng nếu $T$ là một song ánh trơn giữa hai tập mở của mặt phẳng với ánh xạ ngược $S$ trơn, thì $T(X, Y)$ có mật độ $f(S(u, v)) \, |J_S(u, v)|$. Ở đây $f$ là mật độ của $(X, Y)$, và $J_S$ là định thức Jacobi của $S$.
 
 ::: algorithm alg:box-muller (Phép biến đổi Box-Muller)
 Đầu vào: một nguồn số đều. Đầu ra: hai mẫu chuẩn tắc độc lập.

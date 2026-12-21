@@ -1362,7 +1362,7 @@ The Link sections of the first year:
 | P1 chapter 12.2 | A1 | the transition matrix and its powers |
 | P1 chapter 13, ★★★ Box-Muller exercise | N2 | the proof by the change of variables |
 
-D5 allows Link sections (roadmap/graph.md, rule 5). A pointer forward has no proofs or exercises; a Link section goes further, because it uses the concept. The alternative is to add A1 to the prerequisites of D1 and P1 and N2 to those of P1; that would delay P1 behind N2 and break the parallel plan of section 7.2.
+D5 allows Link sections (roadmap/graph.md, rule 5). A pointer forward has no proofs or exercises; a Link section goes further, because it uses the concept. The alternative is to add A1 to the prerequisites of D1 and P1 and N2 to those of P1; that would delay P1 behind N2 and break the parallel plan of section 7.2. P1 has two exceptions outside its Link sections, and its text recalls what it uses in both places: Section 7.2 takes double integrals from N2, Chapter 10, and Section 13.5 uses the change of variables theorem of the Link section 7.6.
 
 ### 9.3 Links among the five volumes
 
