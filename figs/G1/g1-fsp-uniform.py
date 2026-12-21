@@ -31,7 +31,7 @@ ALT = ("Axes with the graph of a wave f over the whole drawn line, inside a shad
 
 @figure("g1-fsp-uniform", size=(FULL * 0.7, 1.9), aspect="auto", alt=ALT)
 def uniform(c):
-    c.axes(-A, A + 0.3, -1.4, 1.9, xticks=[-3, 3], yticks=(), zero="")
+    c.axes(-A, A + 0.3, -1.4, 1.9, xticks=[-3, 3], yticks=(), zero="", halo=True)
     up = [(x, f(x) + EPS) for x in GRID]
     lo = [(x, f(x) - EPS) for x in reversed(GRID)]
     c.region(up + lo, color="accent", k=0.85, edge="accent", width=0.5)

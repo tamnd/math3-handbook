@@ -73,7 +73,7 @@ def pieces(deg, start):
 @figure("n4-frob-partial-sums", size=(WIDE, H_IN), aspect="auto", alt=ALT)
 def partial_sums(c):
     c.view(-8.6, 3.6, -0.85, 0.95)
-    c.axes(-8, 3, -0.75, 0.85, xlabel="t", ylabel="y", xticks=[-8, -6, -4, -2, 2], yticks=[-0.5, 0.5])
+    c.axes(-8, 3, -0.75, 0.85, xlabel="t", ylabel="y", xticks=[-8, -6, -4, -2, 2], yticks=[-0.5, 0.5], halo=True)
     for deg, start, col, dash, w in ((6, L6 - 0.8, "muted", "solid", style.CTRL),
                                      (12, L12 - 0.8, "ink", "dotted", style.VECTOR),
                                      (24, L24 - 0.8, "series2", "dashed", style.VECTOR)):

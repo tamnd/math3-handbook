@@ -105,7 +105,7 @@ ALT = ("Two panels. On the left, the phase plane of a pendulum: nested closed cu
 @figure("g4-dfm-pendulum", size=(FULL, 2.3), panels=2, ratios=(1.35, 1), view=(-90, 28), share=False, alt=ALT)
 def pendulum(a, b):
     a.axes(-math.pi - 0.15, math.pi + 0.6, -3.4, 3.4, xlabel="q", ylabel="p", xticks=(-math.pi, math.pi), yticks=(),
-           xticklabels=(r"-\pi", r"\pi"), yticklabels=())
+           xticklabels=(r"-\pi", r"\pi"), yticklabels=(), halo=True)
     for kind, pts in CURVES:
         col = COLOR[kind]
         a.path(pts, color=col, width=0.8)

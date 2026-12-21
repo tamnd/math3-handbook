@@ -66,7 +66,7 @@ The update also shows that the heights never decrease. Let $A$ and $B$ be the pa
 7. return the merges and their heights
 :::
 
-The function `Agglomerative` of the package `cluster` does these lines, and the function `LanceWilliams` does line 5. The search of line 3 looks at all pairs, so the program takes $O(n^3)$ operations and $O(n^2)$ memory. For Ward linkage the program uses half the squared distances of the points. Then each height is the increase of $W$ by @prop:kmc-ward, and the test `TestWardHeights` checks that the heights add up to $T$.
+The function `Agglomerative` of the package `cluster` does these lines, and the function `LanceWilliams` does line 5. The search of line 3 looks at all pairs, so the program takes $O(n^3)$ operations and $O(n^2)$ memory.
 
 ```go file=examples/C5/cluster/hier.go region=kmc-lance-williams
 switch link {
@@ -81,7 +81,7 @@ default: // Ward, with half squared distances
 }
 ```
 
-The partition into $k$ clusters is the state after the first $n - k$ merges. Different linkages give different partitions. @fig:kmc-linkage shows two long strips and a round group. Single linkage follows the chains of near points along each strip and finds the three groups. Complete and Ward linkage prefer compact clusters, so they cut the strips across. The same chains are the weakness of single linkage when a few points lie between two groups. A chain of them can join the groups into one cluster, an effect called chaining.
+The partition into $k$ clusters is the state after the first $n - k$ merges. @fig:kmc-linkage shows two long strips and a round group. Single linkage follows the chains of near points along each strip and finds the three groups. Complete and Ward linkage prefer compact clusters, so they cut the strips across. The same chains are the weakness of single linkage when a few points lie between two groups. A chain of them can join the groups into one cluster, an effect called chaining.
 
 ::: figure fig:kmc-linkage {fig=c5-kmc-linkage width=0.95}
 Two strips of 50 points each and a round group of 25 points, cut into three clusters by single linkage (top), complete linkage (middle) and Ward linkage (bottom). Single linkage finds the three groups. The adjusted Rand indices against the groups are 1, 0.206 and 0.298, and 0.322 for average linkage.
@@ -103,7 +103,7 @@ Assume the claim for $t - 1$. Single linkage merges the two clusters joined by t
 After $n - k$ merges the clusters are the components of $F_{n-k}$, the tree $F_{n-1}$ without its $k - 1$ longest edges $e_{n-k+1}, \dots, e_{n-1}$.
 :::
 
-So single linkage costs no more than a minimum spanning tree. Prim's algorithm (@alg:prim) on the complete graph takes $O(n^2)$ operations, and the function `MSTCut` uses it. The test `TestSingleIsMSTCut` checks @thm:kmc-single-mst on simulated points. @fig:kmc-mst shows the cut tree.
+So single linkage costs no more than a minimum spanning tree. Prim's algorithm (@alg:prim) on the complete graph takes $O(n^2)$ operations, and the function `MSTCut` uses it. @fig:kmc-mst shows the cut tree.
 
 ::: figure fig:kmc-mst {fig=c5-kmc-mst width=0.95}
 Thirty-six points, 12 around each of $(0, 0)$, $(4, 0.5)$ and $(2, 3.5)$. Left: the minimum spanning tree of the complete graph with the Euclidean distances as weights. Right: the two longest edges, of lengths 2.201 and 2.019, are dashed, and the three components that remain carry three marks. The next edge has the length 0.934. The components are the three groups and the three clusters of single linkage.
@@ -125,7 +125,7 @@ A **dendrogram** draws the merges as a tree. The points are the leaves at the bo
 The dendrogram of Ward linkage on the 150 iris flowers. The vertical axis is the square root of the height, so that the low merges stay visible. Under each leaf is the mark of its species: setosa filled, versicolor hollow, virginica a cross. The dashed line cuts the tree into three clusters, of 50, 64 and 36 flowers. The heights add up to 681.37, the total sum of squares.
 :::
 
-So 16 flowers are misplaced. The other linkages misplace 48 (single), 24 (complete) and 14 (average). The best of 20 runs of k-means misplaces 16 flowers as well, with $W = 78.85$. The Ward cut has $W = 681.37 - 75.65 - 526.42 = 79.30$. Each merge of Ward linkage is the best one at its step, but a greedy chain of best merges need not give the best partition. The test `TestIris` checks these numbers.
+So 16 flowers are misplaced. The other linkages misplace 48 (single), 24 (complete) and 14 (average). The best of 20 runs of k-means misplaces 16 flowers as well, with $W = 78.85$. The Ward cut has $W = 681.37 - 75.65 - 526.42 = 79.30$. Each merge of Ward linkage is the best one at its step, but a greedy chain of best merges need not give the best partition.
 
 ::: check chk:kmc-hierarchical
 1. Four points on the line sit at 0, 1, 3 and 7. Run single linkage and complete linkage by hand, and give the heights of the merges.

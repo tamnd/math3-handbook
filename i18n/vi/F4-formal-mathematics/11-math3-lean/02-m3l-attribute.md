@@ -1,12 +1,12 @@
 ---
 title: Thuộc tính book
 source: content/F4-formal-mathematics/11-math3-lean/02-m3l-attribute.md
-source_hash: "658cccff"
+source_hash: "f17b0e79"
 translator: agent
 reviewed_by: ""
 ---
 
-Một phát biểu của sách và một khai báo của math3-lean gặp nhau tại một chuỗi: nhãn của phát biểu. Mục này làm điều đó chính xác.
+Một phát biểu của sách và một khai báo của math3-lean gặp nhau tại một chuỗi: nhãn của phát biểu.
 
 ## Các liên kết
 

@@ -63,7 +63,7 @@ By the rule of equality, $A = B$ means that $x \in A \iff x \in B$ for all $x$. 
 ::: lean prop:extensionality
 :::
 
-The proposition is the main method of the chapter. To prove $A = B$, prove two inclusions: take an element of $A$ and show that it lies in $B$, then take an element of $B$ and show that it lies in $A$. Mathematicians call this method double inclusion, or element chasing.
+To prove $A = B$, prove two inclusions: take an element of $A$ and show that it lies in $B$, then take an element of $B$ and show that it lies in $A$. Mathematicians call this method double inclusion, or element chasing.
 
 Two consequences follow at once. First, order and repetition do not change a set: $\{1, 2, 3\} = \{3, 1, 1, 2\}$, since each set is a subset of the other. Second, there is only one empty set. If $E$ and $E'$ are both sets with no elements, then $E \subseteq E'$ and $E' \subseteq E$ by part 1 of @prop:sets-subset-basics, so $E = E'$. Also, $A \subsetneq B$ holds exactly when $A \subseteq B$ and some element of $B$ is not in $A$.
 
@@ -75,7 +75,7 @@ First $L \subseteq (1, 2)$. Let $x \in L$, so $(x - 1)(x - 2) < 0$. A product of
 Next $(1, 2) \subseteq L$. Let $x \in (1, 2)$. Then $x - 1 > 0$ and $x - 2 < 0$, so $(x - 1)(x - 2) < 0$, and $x \in L$. By @prop:extensionality, $L = (1, 2)$.
 :::
 
-Each half of the example needed its own argument. A proof of an equality of sets that checks only one inclusion is not complete, and the missing half can be false. The set $\{x \in \mathbb{R} \mid x^2 < 4\}$ is a subset of $(-3, 3)$, but the two sets are not equal.
+A proof of an equality of sets that checks only one inclusion is not complete, and the missing half can be false. The set $\{x \in \mathbb{R} \mid x^2 < 4\}$ is a subset of $(-3, 3)$, but the two sets are not equal.
 
 ::: check chk:sets-subsets
 1. Which of these are true? $\varnothing \subseteq \{1\}$; $\varnothing \in \{1\}$; $\{2\} \subseteq \{1, \{2\}\}$; $\{2\} \in \{1, \{2\}\}$; $[0, 1] \subseteq (0, 2)$.

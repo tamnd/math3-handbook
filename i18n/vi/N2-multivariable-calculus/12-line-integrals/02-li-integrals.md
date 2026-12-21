@@ -1,12 +1,12 @@
 ---
 title: Tích phân đường
 source: content/N2-multivariable-calculus/12-line-integrals/02-li-integrals.md
-source_hash: "18eb5d2b"
+source_hash: "b9295978"
 translator: agent
 reviewed_by: ""
 ---
 
-Một sợi dây mảnh uốn theo một đường cong có mật độ thay đổi từ điểm này sang điểm khác. Khối lượng của nó là một tích phân dọc theo đường cong theo độ dài. Một lực đẩy một hạt dọc theo một đường cong thì sinh công, và công là một tích phân dọc theo đường cong của thành phần của lực theo hướng chuyển động. Đây là hai tích phân đường của mục này: tích phân thứ nhất lấy tích phân một hàm, tích phân thứ hai lấy tích phân một trường vectơ.
+Khối lượng của một sợi dây mảnh có mật độ thay đổi từ điểm này sang điểm khác là một tích phân dọc theo đường cong theo độ dài. Công của một lực dọc theo một đường cong là một tích phân của thành phần của lực theo hướng chuyển động. Đây là hai tích phân đường của mục này: tích phân thứ nhất lấy tích phân một hàm, tích phân thứ hai lấy tích phân một trường vectơ.
 
 ## Đường cong trơn từng khúc
 
@@ -36,7 +36,7 @@ $$ \int_{\boldsymbol{\gamma}} f \, ds = \sum_{i=1}^{k} \int_{t_{i-1}}^{t_i} f(\b
 
 Mỗi hàm dưới dấu tích phân liên tục trên khoảng đóng của nó, nên mỗi tích phân tồn tại. Một phân hoạch mịn hơn, với thêm những điểm mà tại đó $\boldsymbol{\gamma}$ vốn đã trơn, cho cùng một tổng, vì tích phân trên một khoảng bằng tổng các tích phân trên các phần của nó. Với $f = 1$, tích phân đường là độ dài của $\boldsymbol{\gamma}$, theo @thm:arc-length-integral trên mỗi khúc. Ký hiệu $ds = \lVert \boldsymbol{\gamma}'(t) \rVert \, dt$ là phần tử độ dài cung.
 
-Nếu $f \ge 0$, tích phân đường là diện tích của một bức rào. Nó đứng trên vết của $\boldsymbol{\gamma}$ trong mặt phẳng $(x, y)$ và vươn lên tới đồ thị của $f$ (@fig:li-fence). Một dải của bức rào có bề rộng $\Delta s$ và chiều cao $f$ có diện tích $f \, \Delta s$.
+Nếu $f \ge 0$, tích phân đường là diện tích của một bức rào. Nó đứng trên vết của $\boldsymbol{\gamma}$ trong mặt phẳng $(x, y)$ và vươn lên tới đồ thị của $f$ (@fig:li-fence).
 
 ::: figure fig:li-fence {fig=n2-line-integral-fence width=0.6}
 Tích phân đường của một hàm theo độ dài cung, xem như diện tích của một bức rào. Bức rào đứng trên một phần tư đường tròn $\boldsymbol{\gamma}$ bán kính 2 và vươn lên tới chiều cao $f(x, y) = 1 + \frac{xy}{4}$. Một dải mỏng bề rộng $\Delta s$ có diện tích xấp xỉ $f \, \Delta s$. Diện tích của cả bức rào là $\pi + 1$ (@ex:li-fence).
@@ -53,7 +53,7 @@ Một sợi dây có mật độ không đổi nằm dọc theo nửa trên củ
 
 ## Tích phân đường của một trường vectơ
 
-Một lực không đổi $\mathbf{F}$ dời một hạt dọc theo đoạn thẳng từ $\mathbf{p}$ đến $\mathbf{q}$ sinh công $\mathbf{F} \cdot (\mathbf{q} - \mathbf{p})$. Chỉ thành phần của lực dọc theo chuyển động được tính. Nếu lực thay đổi và đường đi cong, ta cắt đường cong tại các thời điểm $t_0 < t_1 < \dots < t_m$. Trên một khúc ngắn, lực gần như không đổi, và độ dời là $\boldsymbol{\gamma}(t_i) - \boldsymbol{\gamma}(t_{i-1}) \approx \boldsymbol{\gamma}'(t_i)(t_i - t_{i-1})$. Vậy công gần bằng
+Một lực không đổi $\mathbf{F}$ dời một hạt dọc theo đoạn thẳng từ $\mathbf{p}$ đến $\mathbf{q}$ sinh công $\mathbf{F} \cdot (\mathbf{q} - \mathbf{p})$. Nếu lực thay đổi và đường đi cong, ta cắt đường cong tại các thời điểm $t_0 < t_1 < \dots < t_m$. Trên một khúc ngắn, lực gần như không đổi, và độ dời là $\boldsymbol{\gamma}(t_i) - \boldsymbol{\gamma}(t_{i-1}) \approx \boldsymbol{\gamma}'(t_i)(t_i - t_{i-1})$. Vậy công gần bằng
 $$ \sum_{i=1}^m \mathbf{F}(\boldsymbol{\gamma}(t_i)) \cdot \big( \boldsymbol{\gamma}(t_i) - \boldsymbol{\gamma}(t_{i-1}) \big) \approx \sum_{i=1}^m \mathbf{F}(\boldsymbol{\gamma}(t_i)) \cdot \boldsymbol{\gamma}'(t_i) \, (t_i - t_{i-1}) , $$
 một tổng Riemann của tích phân của $\mathbf{F}(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t)$.
 
@@ -116,8 +116,6 @@ Dọc theo parabol $\boldsymbol{\gamma}_2(t) = (t, t^2)$ giữa cùng hai điể
 $$ \int_{\boldsymbol{\gamma}_2} y^2 \, dx + x \, dy = \int_0^1 (t^4 + 2t^2) \, dt = \frac15 + \frac23 = \frac{13}{15} . $$
 Hai giá trị khác nhau. Nói chung, một tích phân đường phụ thuộc vào đường đi, chứ không chỉ vào hai đầu của nó. @sec:li-conservative tìm các trường mà tích phân đường của chúng chỉ phụ thuộc vào hai đầu.
 :::
-
-Các quy tắc sau suy ra từ các quy tắc của tích phân một biến.
 
 ::: proposition prop:li-rules (Các quy tắc của tích phân đường)
 Cho $\mathbf{F}$ và $\mathbf{G}$ là các trường vectơ liên tục trên một tập mở $U$, cho $c \in \mathbb{R}$, và cho $\boldsymbol{\gamma}$, $\boldsymbol{\gamma}_1$ và $\boldsymbol{\gamma}_2$ là các đường cong trơn từng khúc trong $U$.

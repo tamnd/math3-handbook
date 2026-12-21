@@ -2,7 +2,7 @@
 title: Algebras of functions
 ---
 
-From now on, $K$ is a compact metric space and $C(K)$ is the Banach space of the continuous real functions on $K$, with the max norm $\lVert f \rVert_\infty$ (@thm:nsp-ck-banach). The polynomials on $[a, b]$ have three properties that the proofs of @sec:sw-theorem use. Sums and products of polynomials are polynomials, constant multiples are polynomials, and the polynomial $x$ takes different values at different points. Marshall Stone asked which sets of functions on $K$ with these properties are dense in $C(K)$.
+From now on, $K$ is a compact metric space and $C(K)$ is the Banach space of the continuous real functions on $K$, with the max norm $\lVert f \rVert_\infty$ (@thm:nsp-ck-banach). Sums, products and constant multiples of polynomials on $[a, b]$ are polynomials, and the polynomial $x$ takes different values at different points. Marshall Stone asked which sets of functions on $K$ with these properties are dense in $C(K)$.
 
 ## Subalgebras of C(K)
 
@@ -56,8 +56,6 @@ Whether an algebra separates points depends on $K$. @fig:sw-separation shows the
 :::
 
 ## Two values at two points
-
-The two conditions give each pair of values at each pair of points.
 
 ::: lemma lem:sw-two-points (Interpolation at two points)
 Let $A$ be a subalgebra of $C(K)$ that separates points and vanishes at no point. Let $x_1 \ne x_2$ be points of $K$, and let $c_1, c_2 \in \mathbb{R}$. Then some $f \in A$ has $f(x_1) = c_1$ and $f(x_2) = c_2$.

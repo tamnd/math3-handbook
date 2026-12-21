@@ -4,7 +4,7 @@ title: Alternating tensors
 
 A differential form takes tangent vectors and returns a number, as a covector field does. A $2$-form takes two vectors, and it changes sign when they swap. The first picture is the plane. For two vectors $u = (u^1, u^2)$ and $v = (v^1, v^2)$ put
 $$ (dx \wedge dy)(u, v) = u^1 v^2 - u^2 v^1 = \det \begin{pmatrix} u^1 & v^1 \\ u^2 & v^2 \end{pmatrix} . $$
-This is the area of the parallelogram of $u$ and $v$, with the sign $+$ when the turn from $u$ to $v$ is counterclockwise. For $u = (2, 0.5)$ and $v = (0.5, 1.5)$ the value is $2 \cdot 1.5 - 0.5 \cdot 0.5 = 2.75$, and for the swapped pair it is $-2.75$, as @fig:dfm-wedge shows. This section studies such functions on one vector space. The next section puts one at each point of a manifold.
+This is the area of the parallelogram of $u$ and $v$, with the sign $+$ when the turn from $u$ to $v$ is counterclockwise. For $u = (2, 0.5)$ and $v = (0.5, 1.5)$ the value is $2 \cdot 1.5 - 0.5 \cdot 0.5 = 2.75$, and for the swapped pair it is $-2.75$, as @fig:dfm-wedge shows.
 
 ::: figure fig:dfm-wedge {fig=g4-dfm-wedge width=1.0}
 The $2$-form $dx \wedge dy$ as a signed area. (a) The vectors $u = (2, 0.5)$ and $v = (0.5, 1.5)$ of the plane and their parallelogram. The value $(dx \wedge dy)(u, v) = 2.75$ is its area, with the sign $+$ since the turn from $u$ to $v$ is counterclockwise. (b) The vectors $u = (1.6, 0.3, 0.8)$ and $v = (0.4, 1.2, 1.0)$ of $\mathbb{R}^3$, their parallelogram, and its shadow in the $(x, y)$-plane. The value $(dx \wedge dy)(u, v) = 1.8$ is the signed area of the shadow, not the area $\lvert u \times v \rvert \approx 2.305$ of the parallelogram.
@@ -32,7 +32,6 @@ Covectors give alternating tensors through determinants. For covectors $\omega^1
 $$ (\omega^1 \wedge \dots \wedge \omega^k)(v_1, \dots, v_k) = \det \big( \omega^i(v_j) \big)_{i, j = 1}^{k} . $$ {#eq:dfm-wedge-det}
 The determinant is linear in each column and changes sign when two columns swap, so this is an alternating $k$-tensor. It is also linear in each $\omega^i$ and alternating in the covectors, since these are the rows. For two covectors,
 $$ (\omega \wedge \eta)(u, v) = \omega(u) \, \eta(v) - \omega(v) \, \eta(u) . $$
-With $\omega = dx$ and $\eta = dy$ on $\mathbb{R}^2$ this is the signed area of the opening.
 
 The wedge extends to alternating tensors of any degrees. For $\alpha \in \Lambda^k(V^*)$ and $\beta \in \Lambda^l(V^*)$, the tensor $\alpha \wedge \beta$ is the $(k + l)$-tensor
 $$ (\alpha \wedge \beta)(v_1, \dots, v_{k+l}) = \frac{1}{k! \, l!} \sum_{\sigma} \operatorname{sgn}(\sigma) \, \alpha(v_{\sigma(1)}, \dots, v_{\sigma(k)}) \, \beta(v_{\sigma(k+1)}, \dots, v_{\sigma(k+l)}) , $$ {#eq:dfm-wedge}
@@ -249,11 +248,11 @@ func minor(rows []int, v [][]float64) float64 {
 }
 ```
 
-The tests of the package check the rules of this section exactly, on polynomials with integer coefficients. The value of $dx \wedge dy$ on the vectors of @fig:dfm-wedge is $2.75$, and $-2.75$ for the swapped pair. On $30$ random triples of forms on $\mathbb{R}^4$ the wedge is associative and satisfies rule 3. The square @eq:dfm-square comes out as $2 \, dx^1 \wedge dx^2 \wedge dx^3 \wedge dx^4$, and on $20$ random pairs the interior product satisfies @eq:dfm-interior-antiderivation and $i_v i_v = 0$.
+The tests of the package check the rules of this section exactly, on polynomials with integer coefficients. They check the values $\pm 2.75$ of @fig:dfm-wedge, the associativity of the wedge and rule 3 on $30$ random triples of forms on $\mathbb{R}^4$, the square @eq:dfm-square, and @eq:dfm-interior-antiderivation with $i_v i_v = 0$ on $20$ random pairs.
 
 ## The exterior power of A2 {#sec:dfm-alternating-link-a2 link=A2}
 
-A2 built the [[exterior-power|exterior power]] $\Lambda^k V$ of a vector space by a universal property (@def:wedge-exterior-power): each [[alternating-map|alternating map]] $f \colon V^k \to W$ factors through a unique linear map $\Lambda^k V \to W$. With $W = \mathbb{R}$, this says that the alternating $k$-tensors on $V$ are the linear forms on $\Lambda^k V$, so $\Lambda^k(V^*) \cong (\Lambda^k V)^*$. A2 also showed that the elements $e_S$ form a basis of $\Lambda^k V$ (@thm:wedge-basis). The basis $\varepsilon^I$ of @prop:dfm-wedge-basis is its dual basis, since $\varepsilon^I(e_{j_1}, \dots, e_{j_k})$ is $1$ for $J = I$ and $0$ otherwise.
+A2 built the [[exterior-power|exterior power]] $\Lambda^k V$ of a vector space by a universal property (@def:wedge-exterior-power): each [[alternating-map|alternating map]] $f \colon V^k \to W$ factors through a unique linear map $\Lambda^k V \to W$. With $W = \mathbb{R}$, this says that the alternating $k$-tensors on $V$ are the linear forms on $\Lambda^k V$, so $\Lambda^k(V^*) \cong (\Lambda^k V)^*$. A2 also showed that the elements $e_S$ form a basis of $\Lambda^k V$ (@thm:wedge-basis). The basis $\varepsilon^I$ of @prop:dfm-wedge-basis is its dual basis.
 
 There is a second view. The pairing $\langle \omega^1 \wedge \dots \wedge \omega^k , v_1 \wedge \dots \wedge v_k \rangle = \det(\omega^i(v_j))$ identifies $\Lambda^k(V^*)$ with $\Lambda^k$ of the space $V^*$, and then the [[exterior-product|exterior product]] of A2 (@def:wedge-exterior-product) on $\Lambda(V^*)$ is the wedge @eq:dfm-wedge-det. A2 found the determinant as the action of an operator on the top power $\Lambda^n V$ (@thm:wedge-det-top). On the dual side, a linear map $T \colon V \to V$ acts on $\Lambda^n(V^*)$ by $\alpha \mapsto \alpha(T \cdot, \dots, T \cdot)$, and this is multiplication by $\det T$. @sec:dfm-pullback uses this rule for maps of manifolds.
 

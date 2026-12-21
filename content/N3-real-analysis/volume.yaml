@@ -3,7 +3,7 @@ title: Real Analysis
 slug: real-analysis
 level: undergraduate
 year: 2
-budget: 450
+budget: 464
 prerequisites: [N1]
 lean_lib: N3
 chapters:

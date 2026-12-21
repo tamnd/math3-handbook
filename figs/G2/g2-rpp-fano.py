@@ -35,4 +35,4 @@ def fano(c):
     for a, b in ((1, 2), (2, 3), (1, 3), (1, 4), (2, 5), (3, 6)):
         c.segment(POS[a], POS[b], color="series1")
     for k, p in POS.items():
-        c.point(p, "".join(map(str, V[k])), pos=LP[k])
+        c.point(p, "".join(map(str, V[k])), pos=LP[k], halo=V[k] == (1, 1, 1))

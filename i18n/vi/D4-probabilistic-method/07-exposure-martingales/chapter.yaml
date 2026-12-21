@@ -1,0 +1,9 @@
+title: "Martingale phơi bày và bất đẳng thức hiệu bị chặn"
+budget: 28
+concepts: [exposure-martingale, edge-lipschitz-function, convex-distance, talagrand-inequality, certifiable-function]
+figures: [d4-expo-opening, d4-expo-exposure, d4-expo-bounded, d4-expo-paths, d4-expo-independence, d4-expo-cube, d4-expo-convex-distance, d4-expo-lis, d4-expo-lis-law, d4-expo-tails]
+sources: [hoeffding1963, azuma1967, shamirspencer1987, bollobas1988, mcdiarmid1989, luczak1991, alonkrivelevich1997, talagrand1995, vershik1977, logan1977, baikdeiftjohansson1999, aldous1999, kimvu2000, jansonluczakrucinski2000, molloy2002, alon2016]
+source: content/D4-probabilistic-method/07-exposure-martingales/chapter.yaml
+source_hash: "e3f464bd"
+translator: agent
+reviewed_by: ""

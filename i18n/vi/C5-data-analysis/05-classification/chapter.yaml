@@ -1,0 +1,9 @@
+title: "Phân loại"
+budget: 30
+concepts: [bayes-classifier, linear-discriminant-analysis, quadratic-discriminant-analysis, fisher-discriminant, logistic-regression-model, softmax-function, multinomial-logistic-model, k-nearest-neighbour-classifier, confusion-matrix, roc-curve]
+figures: [c5-clf-opening, c5-clf-bayes, c5-clf-lda-qda, c5-clf-fisher, c5-clf-logistic, c5-clf-separation, c5-clf-newton, c5-clf-knn, c5-clf-roc, c5-clf-digits-confusion]
+sources: [fisher1936, cox1958, nelder1972, albert1984, fix1951, cover1967, hanley1982, street1993, hastie2009, bishop2006, devroye1996]
+source: content/C5-data-analysis/05-classification/chapter.yaml
+source_hash: "ef91ebf9"
+translator: agent
+reviewed_by: ""

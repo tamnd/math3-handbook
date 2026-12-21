@@ -1940,6 +1940,31 @@ N7 Chapter 9 (compact operators and the Fredholm alternative) chose these words.
 | telescopes (a sum) | rút gọn liên tiếp |
 | principal minor | định thức con chính |
 
+N7 Chapter 10 (the spectral theorem for compact self-adjoint operators) chose these words. The registry gives định lý phổ cho toán tử tự liên hợp compact, nguyên lý min-max cho toán tử compact, toán tử Hilbert-Schmidt, hạch Mercer, định lý Mercer, toán tử lớp vết and định lý Hilbert-Schmidt. As in Chapter 9, the kernel of an integral operator is nhân, so a positive kernel is nhân dương, and only the registry term Mercer kernel is hạch Mercer.
+
+| English | Vietnamese |
+|---|---|
+| vibrating string; mode; membrane | sợi dây dao động; mode (dao động); màng rung |
+| test function; test vector; Gram matrix; sweep (Jacobi) | hàm thử; vectơ thử; ma trận Gram; lượt quét |
+| Schmidt expansion; Schmidt pair | khai triển Schmidt; cặp Schmidt |
+| Hilbert-Schmidt norm; Hilbert-Schmidt class | chuẩn Hilbert-Schmidt; lớp Hilbert-Schmidt |
+| square integrable (kernel); of positive type | bình phương khả tích; kiểu dương |
+| Weyl's law; counting function | định luật Weyl; hàm đếm |
+| Green operator; energy form; regular (problem); weight | toán tử Green; dạng năng lượng; chính quy; trọng |
+| second difference matrix; bump function | ma trận sai phân cấp hai; hàm dạng bướu |
+
+N7 Chapter 11 (Banach algebras and Gelfand theory) chose these words. The registry gives đại số Wiener, bổ đề Wiener, đại số Banach, định lý Gelfand-Mazur, đặc trưng, không gian đặc trưng, không gian các iđêan tối đại, biến đổi Gelfand, đại số Banach có phép đối hợp, C*-đại số, định lý Gelfand-Naimark giao hoán and phép tính hàm liên tục. An ideal is iđêan, as in A7, and the N registry entry for the maximal ideal space now spells it that way too.
+
+| English | Vietnamese |
+|---|---|
+| unit (of an algebra); invertible; inverse | phần tử đơn vị; khả nghịch; nghịch đảo |
+| norming functional; division algebra; disc algebra | phiếm hàm đạt chuẩn; đại số chia; đại số đĩa |
+| radical; zero divisor; matrix units; state | căn; ước của không; các ma trận sơ cấp; trạng thái |
+| normed ring; closed bidisc; evaluation | vành định chuẩn; song đĩa đóng; phép lấy giá trị |
+| essential supremum; translate; completion | cận trên cốt yếu; tịnh tiến; bổ sung đầy đủ |
+| Tauberian theorem; Pontryagin duality; critical line | định lý Tauber; đối ngẫu Pontryagin; đường tới hạn |
+| indicator function; polar decomposition; positive square root | hàm chỉ thị; phân tích cực; căn bậc hai dương |
+
 ### 5.10 Probabilistic method (D4)
 
 The vi text of the D4 front and back matter chose these words, with the P1, P3, D3 and F2 words where they exist. The D4 chapters will make many of these words concepts, and then the registry term rules.
@@ -2070,6 +2095,30 @@ D4 Chapter 6 (dependent random choice) chose these words. The registry gives l�
 | branch vertices; extremal number; norm graphs | đỉnh nhánh; số cực trị; đồ thị chuẩn |
 | degenerate, $r$-degenerate; degeneracy | suy biến, $r$-suy biến; độ suy biến |
 | sum sets; additive combinatorics; density theorems | tập tổng; tổ hợp cộng tính; các định lý mật độ |
+
+D4 Chapter 7 (exposure martingales and the bounded differences inequality) chose these words. The registry gives martingale phơi bày (martingale phơi bày cạnh, martingale phơi bày đỉnh), hàm Lipschitz theo cạnh (hàm Lipschitz theo đỉnh), khoảng cách lồi, bất đẳng thức Talagrand and hàm có chứng nhận. The weight of a point of the cube is trọng số, as in Chapter 6, and whp stays as in the earlier chapters.
+
+| English | Vietnamese |
+|---|---|
+| bounded differences inequality; window; spread | bất đẳng thức hiệu bị chặn; cửa sổ; độ phân tán |
+| expose (a pair); pair indicator; filtration | làm lộ (một cặp); biến chỉ báo của cặp; bộ lọc |
+| clique number; independence number; spans a 3-colorable graph | số clique; số độc lập; cảm sinh một đồ thị tô được bằng 3 màu |
+| balls and bins; empty bin; isoperimetric inequality | bóng và hộp; hộp rỗng; bất đẳng thức đẳng chu |
+| certificate; median, integer median | chứng nhận; trung vị, trung vị nguyên |
+| longest increasing subsequence; patience sorting; pile | dãy con tăng dài nhất; sắp xếp patience; chồng |
+| edge disjoint cliques; mean effect; logarithmic Sobolev inequality | các clique rời nhau theo cạnh; ảnh hưởng trung bình; bất đẳng thức Sobolev logarit |
+
+D4 Chapter 8 (correlation inequalities) chose these words. The registry gives tập trên (họ tăng, biến cố tăng), tập dưới (họ giảm, biến cố giảm), bất đẳng thức Harris (bất đẳng thức Harris-Kleitman), hàm log-siêu môđula (độ đo log-siêu môđula), định lý bốn hàm (bất đẳng thức Ahlswede-Daykin) and bất đẳng thức FKG. The figure sidecars already say tập trên, tập dưới and trọng số.
+
+| English | Vietnamese |
+|---|---|
+| positively correlated; negatively correlated; gap | tương quan dương; tương quan âm; khoảng chênh |
+| joins; meets (of two families); supermodular | họ các hợp; họ các giao; siêu môđula |
+| intersecting family; maximal intersecting family | họ giao nhau; họ giao nhau cực đại |
+| disjoint occurrence; certify; inequality of van den Berg and Kesten | sự xảy ra rời nhau; chứng nhận; bất đẳng thức van den Berg-Kesten |
+| uniform spanning tree; chord; kite | cây khung ngẫu nhiên đều; dây cung; cánh diều |
+| Ising model; positive coupling; distributive lattice; join-irreducible | mô hình Ising; tương tác dương; dàn phân phối; bất khả quy đối với hợp |
+| bit mask; edge-disjoint crossings; largest flow; augmenting path | mặt nạ bit; các đường băng qua không chung cạnh; luồng cực đại; đường tăng luồng |
 
 ### 5.11 Type theory (F7)
 

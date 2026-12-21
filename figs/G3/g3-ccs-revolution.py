@@ -59,8 +59,8 @@ ALT = ("Six surfaces of revolution about vertical axes, in two rows. Top row: a 
 @figure("g3-ccs-revolution", size=(FULL, 3.4), panels=6, cols=3, share=True, view=(-60, 18), alt=ALT)
 def revolution(*cs):
     for ax, ((s, p, z), K) in zip(cs, SHAPES):
-        idx = np.linspace(0, N, 31).astype(int)
-        th = np.linspace(0, 2 * math.pi, 49)
+        idx = np.linspace(0, N, 19).astype(int)
+        th = np.linspace(0, 2 * math.pi, 25)
         zc = z[idx] - (z[-1] + z[0]) / 2
         P = np.array([[[p[i] * math.cos(t), p[i] * math.sin(t), zz] for t in th] for i, zz in zip(idx, zc)])
         sc = Scene(ax)

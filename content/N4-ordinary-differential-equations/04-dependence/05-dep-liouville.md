@@ -2,7 +2,7 @@
 title: Liouville's formula
 ---
 
-The derivative $D\varphi_t(\boldsymbol{\xi})$ of a flow is a matrix, and its determinant tells how the time-$t$ map changes volumes near $\boldsymbol{\xi}$. We do not need the whole matrix to find this number. Its determinant satisfies a linear equation of the first order, and the coefficient is the divergence of the field. The pendulum of @ex:dep-variational-pendulum had $\det X(1.5) = 1$, and the formula of this section explains it.
+The derivative $D\varphi_t(\boldsymbol{\xi})$ of a flow is a matrix, and its determinant tells how the time-$t$ map changes volumes near $\boldsymbol{\xi}$. This determinant satisfies a linear equation of the first order, and the coefficient is the divergence of the field. The pendulum of @ex:dep-variational-pendulum had $\det X(1.5) = 1$, and the formula of this section explains it.
 
 ## The determinant of a solution of a linear system
 
@@ -23,7 +23,6 @@ Subtract $\det X(t)$, divide by $h$ and let $h \to 0$. This is the first formula
 
 In particular $\det X(t)$ is either never $0$ or always $0$. A solution matrix that is invertible at one time is invertible at all times. For a constant matrix $A$ and $X(t) = e^{tA}$ the lemma gives
 $$ \det e^{tA} = e^{t \operatorname{tr} A} . $$ {#eq:dep-det-exp}
-For a diagonal matrix this is the rule $e^{a_1 t} \cdots e^{a_n t} = e^{(a_1 + \dots + a_n)t}$. For a general matrix it says that the product of the eigenvalues of $e^{tA}$ is the exponential of $t$ times their sum, which also follows from the Jordan form of Chapter 2.
 
 ## The formula for a flow
 
@@ -42,7 +41,7 @@ By @thm:dep-differentiable, $D\varphi_t(\boldsymbol{\xi}) = X(t)$, where $X$ sol
 
 We call @eq:dep-liouville and @eq:dep-det **Liouville's formula**. For a system $\mathbf{x}' = \mathbf{f}(t, \mathbf{x})$ that depends on the time, the same proof gives $\det D_{\boldsymbol{\xi}} \mathbf{x}(t; \boldsymbol{\xi}) = \exp \int_{t_0}^t \operatorname{div}_{\mathbf{x}} \mathbf{f}(s, \mathbf{x}(s; \boldsymbol{\xi})) \, ds$, with the divergence in the variable $\mathbf{x}$.
 
-The right side of @eq:dep-liouville is positive. So the derivative of each time-$t$ map has a positive determinant: a flow does not turn space over. This agrees with the fact that $\varphi_t$ is joined to the identity $\varphi_0$ by the maps $\varphi_s$, $0 \le s \le t$, along which the determinant can not pass through $0$.
+The right side of @eq:dep-liouville is positive. So the derivative of each time-$t$ map has a positive determinant: a flow does not turn space over.
 
 ## Volume
 
@@ -76,7 +75,7 @@ Friction removes the second property. The damped pendulum $x' = v$, $v' = -\sin 
 A disc of radius $0.4$ about $(0, 1.5)$ and its images under the flow at the times $1.5$, $3$ and $4.5$. The grey curves are level curves of $H = \tfrac12 v^2 - \cos x$. In the pendulum without friction the images are stretched, and each has the area $0.503$ of the disc. In the pendulum with friction $c = 0.4$ the areas are $0.276$, $0.151$ and $0.083$, which is $0.503 e^{-0.4t}$.
 :::
 
-A flow that keeps volume can not have an equilibrium that attracts all points of a ball around it, since a ball would then be carried into a smaller ball, with a smaller volume. A flow with negative divergence brings each bounded region to volume $0$ as $t \to \infty$. The Lorenz equations of @sec:dep-sensitive have the divergence $-41/3$, yet their solutions do not come together: a region becomes thin in some directions while it stretches in another.
+A flow that keeps volume can not have an equilibrium that attracts all points of a ball around it, since a ball would then be carried into a smaller ball, with a smaller volume.
 
 ::: example ex:dep-liouville-linear (A planar linear system)
 For $\mathbf{x}' = A\mathbf{x}$ with $A = \begin{bmatrix} a & b \\ c & d \end{bmatrix}$ the divergence is $a + d = \operatorname{tr} A$. A saddle such as $x' = x$, $y' = -y$ keeps area, and a focus with $\operatorname{tr} A < 0$ shrinks areas by $e^{t \operatorname{tr} A}$.

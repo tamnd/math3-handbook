@@ -12,8 +12,6 @@ P. J. Huber founded robust statistics with his paper of 1964 [@huber1964]. He as
 
 R. Koenker and G. Bassett defined regression quantiles in 1978 [@koenker1978]. Least absolute deviations is older: R. J. Boscovich fitted a line by it in 1757 to measurements of the shape of the Earth [@stigler1986].
 
-The data are those of Chapter 1. J. R. Quinlan used them in 1993 to test methods that predict the fuel economy [@quinlan1993].
-
 ## Where it goes
 
 Chapter 3 finds the directions of most variance in the predictors (@sec:eym-svd). Chapter 4 adds penalties to least squares: ridge regression, and the lasso, whose solutions sit at corners like the regression quantiles. Chapter 6 chooses among models, such as the degree of a polynomial or the number of knots, by cross-validation. Chapter 8 fills the six missing horsepowers by EM, and Chapter 11 replaces a basis expansion by a kernel, which can use infinitely many basis functions.

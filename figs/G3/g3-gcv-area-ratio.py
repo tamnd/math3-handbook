@@ -66,9 +66,9 @@ def draw(ax, x, base, cells, boxes):
     u0, u1, v0, v1, nu, nv = base
     s = Scene(ax)
     s.surface(grid(x, u0, u1, v0, v1, nu, nv), color="muted", edge="muted", width=0.03, k=(0.5, 0.9),
-              skip=lambda i, j: any(a <= i < b and c <= j < d for a, b, c, d in cells))
+              skip=lambda i, j: any(a <= i < b and c <= j < d for a, b, c, d in cells), cull=1)
     for (a, b, c, d), box, col in zip(cells, boxes, ("series1", "series2")):
-        s.surface(grid(x, *box, b - a, d - c), color=col, edge=col, width=0.05, k=(0.3, 0.7))
+        s.surface(grid(x, *box, b - a, d - c), color=col, edge=col, width=0.05, k=(0.3, 0.7), cull=1)
     s.draw()
 
 

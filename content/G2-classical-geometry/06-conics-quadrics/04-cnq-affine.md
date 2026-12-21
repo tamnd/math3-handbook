@@ -30,8 +30,6 @@ Each conic of the table is diagonal, or almost so, and its signatures can be rea
 
 The type of a conic is easy to find from the determinants. If $\det A > 0$, the conic is an ellipse, an imaginary ellipse or a point. If $\det A < 0$, it is a hyperbola or two crossing lines. If $\det A = 0$, it is a parabola or one of the three kinds of parallel lines. In each case $\det \hat A = 0$ picks the degenerate conic, as in @prop:cnq-degenerate-det. Only the ellipse and the imaginary ellipse need a signature to tell them apart, and the sign of $a_{11} \det \hat A$ does it: it is negative for the ellipse.
 
-Over $\mathbb{C}$ there are fewer types. Each nonzero complex number is a square, so a symmetric complex matrix is congruent to $\operatorname{diag}(1, \dots, 1, 0, \dots, 0)$, and only its rank counts. The ellipse, the imaginary ellipse and the hyperbola become one type, since all three have $\operatorname{rank} A = 2$ and $\operatorname{rank} \hat A = 3$. There are five complex types, one for each possible pair of ranks.
-
 ## Ellipses are images of a circle
 
 ::: corollary cor:cnq-ellipse-image-circle (Ellipses as affine circles)

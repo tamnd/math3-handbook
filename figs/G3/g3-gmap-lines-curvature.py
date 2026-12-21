@@ -90,14 +90,17 @@ ALT = ("An ellipsoid covered by two families of closed curves that cross at righ
 def lines(a):
     s = Scene(a)
     s.surface(grid(ell, 0, 2 * math.pi, -math.pi / 2, math.pi / 2, 48, 24), color="muted", edge="muted", width=0.02,
-              k=(0.55, 0.95))
+              k=(0.55, 0.95), cull=1)
     ts = np.linspace(0, 2 * math.pi, 145)
     for l1 in L1:
         for sg in (1, -1):
-            s.curve([c1(l1, t, sg) for t in ts], color="series1", width=0.9, bias=0.08)
+            pts = [c1(l1, t, sg) for t in ts]
+            s.curve_front(pts, [normal(p) for p in pts], color="series1", width=0.9, bias=0.08, margin=0.15)
     for l2 in L2:
         for sg in (1, -1):
-            s.curve([c2(l2, t, sg) for t in ts], color="series2", width=0.9, bias=0.08)
+            pts = [c2(l2, t, sg) for t in ts]
+            s.curve_front(pts, [normal(p) for p in pts], color="series2", width=0.9, bias=0.08, margin=0.15)
     for p in UMB:
-        s.dot(p, r=0.045, color="ink", bias=0.06)
+        if normal(p) @ s.cam.eye > -0.3:        # the umbilic just past the outline still shows
+            s.dot(p, r=0.045, color="ink", bias=0.06)
     s.draw()

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/N5-complex-analysis/13-elliptic/notes.md
-source_hash: "9b28b3a7"
+source_hash: "7655faa0"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Các tích phân eliptic đến từ hình học và cơ học. Độ dài của
 
 Niels Henrik Abel đảo ngược tích phân năm 1827 [@abel1827b]. Ông nghiên cứu hàm ngược của tích phân, mở rộng nó cho các đối số phức, và thấy rằng nó có hai chu kỳ độc lập. Ông cũng chia đường lemniscate thành các cung bằng nhau bằng thước và compa, như trong @exr:ell-lemniscate. Carl Gustav Jacob Jacobi công bố lý thuyết riêng của ông về các hàm ngược năm 1829 [@jacobi1829], với các phép biến đổi của chúng và các khai triển của chúng thành chuỗi theta.
 
-Năm 1847, Joseph Liouville giảng một khóa bài giảng riêng trong đó hàm tuần hoàn kép là điểm xuất phát. Ông chứng minh rằng một hàm như vậy không có cực điểm thì là hằng, và suy ra từ đó các kết quả của @sec:ell-liouville. Carl Wilhelm Borchardt công bố các ghi chép của ông về các bài giảng này năm 1880 [@borchardt1880], và định lý về các hàm nguyên bị chặn vẫn mang tên Liouville. Cũng trong năm 1847, Gotthold Eisenstein dựng các hàm eliptic từ các tổng trên một dàn, và nghiên cứu các chuỗi kép mà ngày nay mang tên ông [@eisenstein1847].
+Năm 1847, Joseph Liouville giảng một khóa bài giảng riêng trong đó hàm tuần hoàn kép là điểm xuất phát. Ông chứng minh rằng một hàm như vậy không có cực điểm thì là hằng, và suy ra từ đó các kết quả của @sec:ell-liouville. Carl Wilhelm Borchardt công bố các ghi chép của ông về các bài giảng này năm 1880 [@borchardt1880]. Cũng trong năm 1847, Gotthold Eisenstein dựng các hàm eliptic từ các tổng trên một dàn, và nghiên cứu các chuỗi kép mà ngày nay mang tên ông [@eisenstein1847].
 
 Karl Weierstrass lấy hàm $\wp$, phương trình vi phân của nó và các bất biến $g_2$ và $g_3$ làm nền tảng cho các bài giảng của ông, từ những năm 1860 trở đi. Ông không tự công bố chúng. Hermann Amandus Schwarz tập hợp các công thức của những bài giảng này [@schwarz1893]. Cuốn sách của Henry McKean và Victor Moll trình bày toàn bộ chủ đề từ phía giải tích phức, từ xuyến tới nhóm modula và đường lemniscate [@mckeanmoll1997].
 

@@ -35,7 +35,7 @@ $$-\langle x, y \rangle = \frac{(1 + |z|^2)(1 + |w|^2) - 4 \operatorname{Re}(z \
 The numerator minus $(1 - |z|^2)(1 - |w|^2)$ is $2|z|^2 + 2|w|^2 - 4 \operatorname{Re}(z \overline{w}) = 2 |z - w|^2$.
 :::
 
-Since $\cosh d - 1 = 2 \sinh^2(d/2)$, the formula is also $\sinh(d/2) = |z - w| / \sqrt{(1 - |z|^2)(1 - |w|^2)}$. For $w = 0$ and $z = r$ it gives $d(0, r) = 2 \operatorname{artanh} r$ again.
+Since $\cosh d - 1 = 2 \sinh^2(d/2)$, the formula is also $\sinh(d/2) = |z - w| / \sqrt{(1 - |z|^2)(1 - |w|^2)}$.
 
 Let $n$ be a unit spacelike vector, so that $L_n = \mathbf{H}^2 \cap n^{\perp}$ is a line (@prop:hyb-line-normal). For $x = \sigma^{-1}(z)$,
 $$(1 - |z|^2) \langle x, n \rangle = 2 n_1 \operatorname{Re} z + 2 n_2 \operatorname{Im} z - n_3 (1 + |z|^2).$$
@@ -61,7 +61,7 @@ The second identity holds since $\iota z - \iota w = \rho^2 (\overline{w} - \ove
 So $f = \sigma^{-1} \iota \sigma$ is a hyperbolic isometry, and by @thm:hyb-isometries it is a matrix $A$ in $\mathrm{O}^+(2,1)$. It fixes each point of $L_n$, since $\iota$ fixes each point of $C_n$. The line $L_n$ spans the plane $n^{\perp}$, so $A$ fixes $n^{\perp}$ pointwise and maps $n$ to a unit vector orthogonal to $n^{\perp}$, which is $n$ or $-n$. In the first case $A = I$, but $\iota$ is not the identity on $\mathbb{D}$. So $A n = -n$, and $A = r_n$.
 :::
 
-So the Poincaré disc is the hyperbolic plane drawn with inversion. By @thm:hyb-three-reflections each isometry of $\mathbb{D}$ is a product of at most three inversions in circles orthogonal to the unit circle, and so it is a Möbius or an anti-Möbius map (@thm:pdh-inversive-mobius). These maps keep Euclidean angles, and they give the hyperbolic angles of @def:hyb-angle too. At $e_3$ the segment with the direction $u$ is $\cosh t \, e_3 + \sinh t \, u$, and $\sigma$ sends it to the radius $\tanh(t/2) (u_1 + i u_2)$. So at $0$ the hyperbolic angle between two segments is their Euclidean angle. An isometry moves each point to $0$ (@lem:hyb-transitive) and keeps both kinds of angle, so the hyperbolic angle equals the Euclidean angle at every point of $\mathbb{D}$.
+By @thm:hyb-three-reflections each isometry of $\mathbb{D}$ is a product of at most three inversions in circles orthogonal to the unit circle, and so it is a Möbius or an anti-Möbius map (@thm:pdh-inversive-mobius). These maps keep Euclidean angles, and they give the hyperbolic angles of @def:hyb-angle too. At $e_3$ the segment with the direction $u$ is $\cosh t \, e_3 + \sinh t \, u$, and $\sigma$ sends it to the radius $\tanh(t/2) (u_1 + i u_2)$. So at $0$ the hyperbolic angle between two segments is their Euclidean angle. An isometry moves each point to $0$ (@lem:hyb-transitive) and keeps both kinds of angle, so the hyperbolic angle equals the Euclidean angle at every point of $\mathbb{D}$.
 
 ::: theorem thm:pdh-disc-isometries (The isometries of the disc)
 The isometries of $\mathbb{D}$ are the maps

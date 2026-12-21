@@ -8,8 +8,6 @@ The fuel economy falls fast with the horsepower for small engines and slowly for
 Let $h_1, \ldots, h_M$ be fixed functions of the predictors. A **basis expansion** models the response as $f(x) = \sum_{j=1}^{M} \beta_j h_j(x)$. Its design matrix has the entry $h_j(x_i)$ in row $i$ and column $j$, and the model is a linear regression model in $\beta$.
 :::
 
-The theory of P2 applies without change. The work is to choose a good basis.
-
 ## Polynomials
 
 The simplest basis is $1, x, x^2, \ldots, x^d$. Its design is the [[vandermonde-matrix|Vandermonde matrix]] of C1 (@def:itp-vandermonde), with $n$ rows and $d + 1$ columns. @fig:linm-polynomial fits the fuel economy against the horsepower by polynomials of degree 1, 2, 5 and 10.
@@ -53,7 +51,7 @@ The matrix $V$ has rank $d + 1$, and $\sigma_{\min} \le \lVert Vz \rVert/\lVert 
 2. Let $z$ hold the coefficients of the [[chebyshev-polynomial|Chebyshev polynomial]] $T_d(t) = \sum_j z_j t^j$. Its leading coefficient is $z_d = 2^{d - 1}$, so $\lVert z \rVert \ge 2^{d - 1}$, and $\lvert T_d(t) \rvert \le 1$ on $[-1, 1]$. The vector $Vz$ has the entries $T_d(x_i)$, so $\lVert V z \rVert \le \sqrt{n}$. So $\sigma_{\min} \le \sqrt{n}/2^{d - 1}$, and $\sigma_{\max} \ge \lVert V e_0 \rVert = \sqrt{n}$. Divide.
 :::
 
-For the cars, $\kappa_2 \ge 46^d$, which is $4.2 \cdot 10^{16}$ at $d = 10$. Mapping onto $[-1, 1]$ centres and scales, as @thm:linm-centring suggests, but part 2 says that the monomials still grow worse like $2^{d - 1}$. Orthogonal polynomials remove most of the rest.
+For the cars, $\kappa_2 \ge 46^d$, which is $4.2 \cdot 10^{16}$ at $d = 10$. Mapping onto $[-1, 1]$ centres and scales, as @thm:linm-centring suggests, but part 2 says that the monomials still grow worse like $2^{d - 1}$.
 
 A polynomial is also one formula over the whole range, so a car at one end changes the curve at the other end. Only 20 cars have 60 horsepower or less, and there the curves of @fig:linm-polynomial disagree by up to 5.4 miles per gallon.
 
@@ -111,8 +109,6 @@ The seven cubic B-splines on $[46, 230]$ with the interior knots 75, 93 and 125,
 **Output:** the values $B_{j,k}(x)$ of the $N - k$ B-splines. The cost is $O(Nk)$.
 :::
 
-Step 2 can overwrite $B_j$ in place, as the Go code does after step 1.
-
 ```go file=examples/C5/linmodel/linmodel.go region=bspline
 for d := 1; d <= k; d++ { // B_(j,d) = w_(j,d) B_(j,d-1) + (1 - w_(j+1,d)) B_(j+1,d-1)
     for j := 0; j < nb-d; j++ {
@@ -130,7 +126,7 @@ for d := 1; d <= k; d++ { // B_(j,d) = w_(j,d) B_(j,d-1) + (1 - w_(j+1,d)) B_(j+
 
 ## A spline for the cars
 
-Put the interior knots at the sample quartiles 75, 93 and 125 of the horsepower (@def:desc-sample-quantile), with $a = 46$ and $b = 230$. The design of the seven cubic B-splines has $\kappa_2 = 9.16$, against $1.0 \cdot 10^{9}$ for the truncated power basis. In the Go program the two fits agree to $3.5 \cdot 10^{-13}$, and the test `TestBSpline` checks this and the sum 1. @fig:linm-spline-fit shows the fit.
+Put the interior knots at the sample quartiles 75, 93 and 125 of the horsepower (@def:desc-sample-quantile), with $a = 46$ and $b = 230$. The design of the seven cubic B-splines has $\kappa_2 = 9.16$, against $1.0 \cdot 10^{9}$ for the truncated power basis. In the Go program the two fits agree to $3.5 \cdot 10^{-13}$. @fig:linm-spline-fit shows the fit.
 
 ::: figure fig:linm-spline-fit {fig=c5-linm-spline-fit width=0.85}
 The cubic regression spline of the fuel economy against the horsepower, with the knots 75, 93 and 125 (dashed). It has a top of 35.2 miles per gallon near 55 horsepower and falls fast to 21.8 at 100. Then it falls slowly to a bottom of 12.3 near 198, and ends at 14.4 at 230. The dashed straight line lies above the curve from 80 to 165 horsepower and below it from 47 to 80 and from 165 to 230.

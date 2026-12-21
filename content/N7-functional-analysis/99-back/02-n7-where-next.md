@@ -42,7 +42,7 @@ Many proofs of this book say that a limit exists and give no rate. F22 Proof Min
 
 ## Alongside this book
 
-Three books outside the closure meet this one in its Link sections. N4 Ordinary Differential Equations solves the Sturm-Liouville problems that Section 10.8 places under the spectral theorem. N5 Complex Analysis gives the Hardy space of Section 8.7 and the holomorphic functions of Section 12.8. C4 Optimization uses the separation of convex sets that Section 4.8 links to.
+Three books outside the closure meet this one in its Link sections. N4 Ordinary Differential Equations solves the Sturm-Liouville problems that Section 10.8 places under the spectral theorem. N5 Complex Analysis gives the Hardy space of Section 8.7, the prime number theorem of Section 11.7 and the holomorphic functions of Section 12.8. C4 Optimization uses the separation of convex sets that Section 4.8 links to.
 
 ## Books
 

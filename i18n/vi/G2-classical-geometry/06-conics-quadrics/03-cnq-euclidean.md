@@ -1,12 +1,12 @@
 ---
 title: Phân loại Euclid
 source: content/G2-classical-geometry/06-conics-quadrics/03-cnq-euclidean.md
-source_hash: "aa13a1a8"
+source_hash: "7da0bc2b"
 translator: agent
 reviewed_by: ""
 ---
 
-Trong @ex:sym-ellipse của A1, một phép quay biến $5x^2 + 4xy + 2y^2 = 6$ thành một elip không có số hạng $xy$. Ở đó cônic có tâm tại $0$. Bây giờ ta cho phép các số hạng tuyến tính, nên cônic có thể nằm ở bất kỳ đâu trong mặt phẳng, và có thể không có tâm nào. Một phép đẳng cự của mặt phẳng là $x \mapsto R x + t$ với một ma trận trực giao $R$ (@thm:ipl-affine). Nó đổi các ma trận của một cônic theo @eq:cnq-change với $M = R$.
+Trong @ex:sym-ellipse của A1, một phép quay biến $5x^2 + 4xy + 2y^2 = 6$ thành một elip không có số hạng $xy$. Ở đó cônic có tâm tại $0$. Bây giờ ta cho phép các số hạng tuyến tính. Một phép đẳng cự của mặt phẳng là $x \mapsto R x + t$ với một ma trận trực giao $R$ (@thm:ipl-affine). Nó đổi các ma trận của một cônic theo @eq:cnq-change với $M = R$.
 
 ::: theorem thm:cnq-euclidean-normal-form (Dạng chuẩn Euclid)
 Với mỗi cônic $q$ có một phép đẳng cự, sau khi nhân với một thừa số khác không, đưa $q$ về một trong các cônic sau, với $a \ge b > 0$ và $p > 0$.

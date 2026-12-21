@@ -1,7 +1,7 @@
 ---
 title: "Biến và cách mã hóa"
 source: content/C5-data-analysis/01-data-as-matrices/02-dmx-variables.md
-source_hash: "d6065529"
+source_hash: "90b937a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Cho một biến phân loại nhận giá trị trong một tập gồm $k$ mứ
 
 Mỗi hàng của $E$ có đúng một phần tử bằng 1, nên $E \mathbf{1} = \mathbf{1}$. Tổng các cột đếm số đối tượng ở mỗi mức. Với 342 con chim cánh cụt và biến đảo, tổng các cột là 167 cho Biscoe, 124 cho Dream và 51 cho Torgersen. Cả ba khoảng cách giữa hai hàng của $E$ thuộc hai mức khác nhau đều bằng $\sqrt 2$, nên cách mã hóa này không đặt mức nào gần một mức khác hơn.
 
-Các cột của $E$ là các [[indicator-variable|biến chỉ thị]] của các mức. P2 đã dùng chúng làm biến hồi quy và cảnh báo việc dùng đầy đủ các biến chỉ thị bên cạnh một hệ số chặn (@pit:ols-dummy-trap). Sau đây là phát biểu đầy đủ.
+Các cột của $E$ là các [[indicator-variable|biến chỉ thị]] của các mức. P2 đã dùng chúng làm biến hồi quy và cảnh báo việc dùng đầy đủ các biến chỉ thị bên cạnh một hệ số chặn (@pit:ols-dummy-trap).
 
 ::: proposition prop:dmx-one-hot-rank (Hạng của một mã hóa one-hot)
 Cho $E \in \{0, 1\}^{n \times k}$ là một mã hóa one-hot trong đó mỗi mức trong $k$ mức xuất hiện ít nhất một lần. Khi đó $E$ có hạng $k$, và ma trận $[\mathbf{1} \ E]$ với $k + 1$ cột cũng có hạng $k$. Nếu ta xóa một cột bất kỳ của $E$, ma trận $[\mathbf{1} \ E']$ còn lại có hạng $k$, nên $k$ cột của nó độc lập.

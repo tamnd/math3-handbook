@@ -1,7 +1,7 @@
 ---
 title: Diện tích bằng một tích phân đường
 source: content/N2-multivariable-calculus/13-green/05-green-area.md
-source_hash: "d515ac5d"
+source_hash: "a4368463"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Tổng của chúng là 40, nên diện tích là 20.
 6. trả về $s/2$
 :::
 
-Thuật toán dùng $2n$ phép nhân và không dùng căn bậc hai nào. Kết quả là diện tích có dấu: nó dương khi các đỉnh chạy ngược chiều kim đồng hồ và âm khi chúng chạy theo chiều kim đồng hồ. Hàm `Area` của các ví dụ làm theo thuật toán này.
+Kết quả là diện tích có dấu: nó dương khi các đỉnh chạy ngược chiều kim đồng hồ và âm khi chúng chạy theo chiều kim đồng hồ. Hàm `Area` của các ví dụ làm theo thuật toán này.
 
 ```go file=examples/N2/shoelace/shoelace.go region=shoelace
 n := len(x)

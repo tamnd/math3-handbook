@@ -1,17 +1,17 @@
 ---
 title: "Hình khai triển của khối lập phương"
 source: content/S7-shapes-area-and-volume/11-nets-and-surface-area/02-nets-of-a-cube.md
-source_hash: "7c9f4d15"
+source_hash: "2669aa52"
 translator: agent
 reviewed_by: ""
 ---
 
 
-Hãy cắt một cái hộp hình lập phương dọc theo một vài cạnh của nó và mở nó ra phẳng. Bạn được sáu hình vuông dính liền với nhau. Trong mục này, bạn học xem những hình nào gồm sáu ô vuông thì gấp lại được thành một khối lập phương.
+Hãy cắt một cái hộp hình lập phương dọc theo một vài cạnh của nó và mở nó ra phẳng. Bạn được sáu hình vuông dính liền với nhau.
 
 ## Mở một khối lập phương
 
-Một hình phẳng gấp lại được thành một khối hình, không có chỗ hở và không có chỗ chồng lên nhau, là một **hình khai triển** của khối hình đó. @fig:nets-fold (a) cho thấy một hình khai triển của khối lập phương. Nó trông giống một hình chữ thập. Ô vuông ở giữa là mặt dưới của khối lập phương. Gấp bốn ô vuông xung quanh nó lên, chúng tạo thành mặt trước, mặt sau, mặt trái và mặt phải. Ô vuông cuối cùng gấp lên trên để tạo thành mặt trên.
+Một hình phẳng gấp lại được thành một khối hình, không có chỗ hở và không có chỗ chồng lên nhau, là một **hình khai triển** của khối hình đó. @fig:nets-fold (a) cho thấy một hình khai triển của khối lập phương. Ô vuông ở giữa là mặt dưới của khối lập phương. Gấp bốn ô vuông xung quanh nó lên, chúng tạo thành mặt trước, mặt sau, mặt trái và mặt phải. Ô vuông cuối cùng gấp lên trên để tạo thành mặt trên.
 
 ::: figure fig:nets-fold {fig=s7-nets-fold width=0.65}
 (a) Một hình khai triển của khối lập phương có dạng chữ thập. Mỗi ô vuông có ghi tên mặt mà nó tạo thành. (b) Khối lập phương sau khi bạn gấp lại. Bạn nhìn thấy mặt trên, mặt trước và mặt phải.
@@ -45,7 +45,7 @@ Hãy nhìn hình (b) của @fig:nets-not. Nó là một hàng bốn ô vuông, c
 
 ## Những mặt nào đối diện nhau?
 
-Các số trên một con xúc xắc nằm trên một khối lập phương. Các số trên hai mặt đối diện luôn có tổng bằng 7: 1 đối diện 6, 2 đối diện 5, và 3 đối diện 4. Hãy nhìn @fig:nets-dice. Các hình khai triển có ghi một vài số. Hãy dùng @prop:nets-opposite để tìm các số còn thiếu.
+Các số trên một con xúc xắc nằm trên một khối lập phương. Các số trên hai mặt đối diện luôn có tổng bằng 7: 1 đối diện 6, 2 đối diện 5, và 3 đối diện 4. Hãy nhìn @fig:nets-dice. Hãy dùng @prop:nets-opposite để tìm các số còn thiếu.
 
 ::: figure fig:nets-dice {fig=s7-nets-dice width=0.7}
 Hai hình khai triển của một con xúc xắc. (a) Một hình chữ thập có ghi các số 1, 2 và 3. (b) Một hàng bốn ô có một ô vuông ở trên ô thứ hai và một ô vuông ở dưới ô thứ ba, có ghi các số 1, 2 và 4. Các ô vuông khác để trống.
@@ -63,7 +63,7 @@ Có 35 hình khác nhau gồm sáu ô vuông ghép cạnh với cạnh. Ta coi m
 11 hình khai triển của khối lập phương. Ở hàng đầu có sáu hình khai triển có một hàng bốn ô vuông. Ở hàng thứ hai có ba hình khai triển có một hàng ba ô vuông ở giữa, một hình khai triển có hai hàng ba ô, và một hình khai triển có ba hàng hai ô.
 :::
 
-Hãy nhìn các hình khai triển ở hàng đầu. Mỗi hình có một hàng bốn ô vuông, chúng đi vòng quanh khối lập phương thành mặt trước, mặt phải, mặt sau và mặt trái. Một ô vuông nằm ở trên hàng và một ô nằm ở dưới hàng, thành mặt trên và mặt dưới. Có 6 cách đặt chúng.
+Hãy nhìn các hình khai triển ở hàng đầu. Mỗi hình có một hàng bốn ô vuông, chúng đi vòng quanh khối lập phương thành mặt trước, mặt phải, mặt sau và mặt trái. Một ô vuông nằm ở trên hàng và một ô nằm ở dưới hàng, thành mặt trên và mặt dưới.
 
 ::: figure fig:nets-not {fig=s7-nets-not width=0.85}
 Bốn hình gồm sáu ô vuông. (a) Hai hàng ba ô. (b) Một hàng bốn ô có một ô vuông ở trên ô thứ nhất và một ô vuông ở dưới ô thứ ba. (c) Một hàng năm ô có một ô vuông ở trên. (d) Một hàng bốn ô có hai ô vuông ở trên, nằm cạnh nhau.

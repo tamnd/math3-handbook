@@ -24,7 +24,7 @@ Cho $E$ là $y^2 = x^3 + ax + b$ với $a, b \in \mathbb{R}$ và $\Delta \neq 0$
 Trong mặt phẳng xạ ảnh, nhánh cùng với $O$ tạo thành một đường cong đóng, nên $E(\mathbb{R})$ là một hoặc hai đường cong đóng (@fig:glaw-real). Ta viết $E^0(\mathbb{R})$ cho mảnh chứa $O$.
 
 ::: proposition prop:glaw-real-components (Các điểm thực)
-Cho $E$ là $y^2 = x^3 + ax + b$ trên $\mathbb{R}$. Khi đó $E^0(\mathbb{R})$ là một nhóm con của $E(\mathbb{R})$. Nếu $\Delta < 0$ thì nó là toàn bộ $E(\mathbb{R})$. Nếu $\Delta > 0$ thì nó có chỉ số 2, và ôvan là lớp ghép còn lại của nó.
+Cho $E$ là $y^2 = x^3 + ax + b$ trên $\mathbb{R}$. Khi đó $E^0(\mathbb{R})$ là một nhóm con của $E(\mathbb{R})$. Nếu $\Delta < 0$ thì nó là toàn bộ $E(\mathbb{R})$. Nếu $\Delta > 0$ thì nó có chỉ số 2, và ôvan là lớp kề còn lại của nó.
 :::
 
 ::: proof

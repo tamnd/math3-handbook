@@ -66,5 +66,5 @@ def orbits(c):
                 c.arrow((x - s * 0.15, y), (x + s * 0.15, y), color="ink")
     for x in (-math.pi, math.pi):
         c.point((x, 0), hollow=True, r=2.0)
-    c.label((X1, 0), "x_1", pos="below left", color="muted", size="footnotesize")
-    c.label((0, Y1), "x_2", pos="below right", color="muted", size="footnotesize")
+    c.label((X1, 0), "x_1", pos="below left", color="muted", size="footnotesize", halo=True)
+    c.label((0, Y1), "x_2", pos="below right", color="muted", size="footnotesize", halo=True)

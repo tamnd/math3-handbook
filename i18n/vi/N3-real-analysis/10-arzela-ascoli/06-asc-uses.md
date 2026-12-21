@@ -1,12 +1,12 @@
 ---
 title: Những ứng dụng khác
 source: content/N3-real-analysis/10-arzela-ascoli/06-asc-uses.md
-source_hash: "24da8434"
+source_hash: "3d5974bc"
 translator: agent
 reviewed_by: ""
 ---
 
-Mục này áp dụng định lý Arzelà-Ascoli ở ba chỗ khác. Nó tìm các tập compact của không gian dãy $c_0$, nó chứng minh rằng trong số các đường cong Lipschitz có một đường cong có độ dài nhỏ nhất, và nó chỉ hướng tới các họ chuẩn tắc của giải tích phức.
+Mục này áp dụng định lý Arzelà-Ascoli ở ba chỗ khác.
 
 ## Các tập compact của không gian dãy
 
@@ -24,7 +24,7 @@ Không gian con của $C(K)$ ứng với $c_0$ là đóng, nên một tập củ
 
 Cho $c_n \ge 0$ với $c_n \to 0$. Tập các $x \in c_0$ với $|x_n| \le c_n$ với mỗi $n$ là đóng, bị chặn bởi $\max c_n$, và các phần đuôi của nó nhỏ hơn $\sup_{n > N} c_n$. Vậy nó compact. Trong $\ell^2$, cùng tập đó chỉ compact khi $\sum c_n^2$ hội tụ (@exr:cpt-l2-tails). Các vectơ đơn vị $e_k$ của $c_0$ tạo thành một tập bị chặn có phần đuôi không nhỏ, vì $e_k$ có phần tử $1$ ở vị trí $k$. Điều này khớp với @cor:nsp-compact-ball.
 
-Trong $\ell^p$ với $1 \le p < \infty$, cùng phép thử đó đúng, với phần đuôi được đo bằng $\sum_{n > N} |x_n|^p$. Một tập $A \subseteq \ell^p$ compact tương đối khi và chỉ khi nó bị chặn và với mỗi $\varepsilon > 0$ có một $N$ sao cho $\sum_{n > N} |x_n|^p < \varepsilon^p$ với mọi $x \in A$. Chứng minh bằng tính hoàn toàn bị chặn là @exr:asc-lp-compact. Không gian $\ell^p$ không phải là một không gian $C(K)$, nên phép thử này không suy ra từ định lý Arzelà-Ascoli. Nhưng hai chứng minh có cùng một kế hoạch: một lưới hữu hạn cho $N$ phần tử đầu và một cận đều cho phần còn lại.
+Trong $\ell^p$ với $1 \le p < \infty$, cùng phép thử đó đúng, với phần đuôi được đo bằng $\sum_{n > N} |x_n|^p$. Một tập $A \subseteq \ell^p$ compact tương đối khi và chỉ khi nó bị chặn và với mỗi $\varepsilon > 0$ có một $N$ sao cho $\sum_{n > N} |x_n|^p < \varepsilon^p$ với mọi $x \in A$. Chứng minh bằng tính hoàn toàn bị chặn là @exr:asc-lp-compact. Không gian $\ell^p$ không phải là một không gian $C(K)$, nên phép thử này không suy ra từ định lý Arzelà-Ascoli.
 
 ## Một đường cong có độ dài nhỏ nhất
 

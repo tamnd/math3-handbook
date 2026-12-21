@@ -41,7 +41,7 @@ The proof gives more than the limit. For coordinates uniform on $[0, 1]$, $2\sig
 The ratio of the largest to the smallest distance from a random point to 100 other random points, all with coordinates uniform on $[0, 1]$, against the dimension $d$. The curve is the median over 50 trials and the band runs from the 10th to the 90th percentile. Both axes are logarithmic.
 :::
 
-The median ratio is 16.5 for $d = 2$, 2.56 for $d = 10$, 1.34 for $d = 100$ and 1.09 for $d = 1000$. In the plane the farthest of 100 points is often 16 times as far as the nearest. In $\mathbb{R}^{1000}$ the farthest point is only 9 percent farther than the nearest, and the word "nearest" has lost most of its meaning.
+The median ratio is 16.5 for $d = 2$, 2.56 for $d = 10$, 1.34 for $d = 100$ and 1.09 for $d = 1000$.
 
 ## What this means for nearest neighbours
 

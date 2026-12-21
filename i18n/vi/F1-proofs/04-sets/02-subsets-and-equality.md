@@ -1,7 +1,7 @@
 ---
 title: Tập con và sự bằng nhau
 source: content/F1-proofs/04-sets/02-subsets-and-equality.md
-source_hash: "99a2f154"
+source_hash: "64dfa15e"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Theo quy tắc bằng nhau, $A = B$ nghĩa là $x \in A \iff x \in B$ với mọ
 ::: lean prop:extensionality
 :::
 
-Mệnh đề này là phương pháp chính của chương. Để chứng minh $A = B$, hãy chứng minh hai bao hàm: lấy một phần tử của $A$ và chỉ ra rằng nó nằm trong $B$, rồi lấy một phần tử của $B$ và chỉ ra rằng nó nằm trong $A$. Các nhà toán học gọi phương pháp này là bao hàm kép, hay phương pháp đuổi theo phần tử.
+Để chứng minh $A = B$, hãy chứng minh hai bao hàm: lấy một phần tử của $A$ và chỉ ra rằng nó nằm trong $B$, rồi lấy một phần tử của $B$ và chỉ ra rằng nó nằm trong $A$. Các nhà toán học gọi phương pháp này là bao hàm kép, hay phương pháp đuổi theo phần tử.
 
 Hai hệ quả suy ra ngay. Thứ nhất, thứ tự và sự lặp lại không làm thay đổi một tập hợp: $\{1, 2, 3\} = \{3, 1, 1, 2\}$, vì mỗi tập là tập con của tập kia. Thứ hai, chỉ có một tập rỗng. Nếu $E$ và $E'$ đều là các tập hợp không có phần tử nào, thì $E \subseteq E'$ và $E' \subseteq E$ theo phần 1 của @prop:sets-subset-basics, nên $E = E'$. Ngoài ra, $A \subsetneq B$ xảy ra khi và chỉ khi $A \subseteq B$ và có một phần tử của $B$ không thuộc $A$.
 
@@ -79,7 +79,7 @@ Trước hết, $L \subseteq (1, 2)$. Lấy $x \in L$, khi đó $(x - 1)(x - 2) 
 Tiếp theo, $(1, 2) \subseteq L$. Lấy $x \in (1, 2)$. Khi đó $x - 1 > 0$ và $x - 2 < 0$, nên $(x - 1)(x - 2) < 0$, và $x \in L$. Theo @prop:extensionality, $L = (1, 2)$.
 :::
 
-Mỗi nửa của ví dụ cần một lập luận riêng. Một chứng minh hai tập hợp bằng nhau mà chỉ kiểm tra một bao hàm thì chưa đầy đủ, và nửa còn thiếu có thể sai. Tập hợp $\{x \in \mathbb{R} \mid x^2 < 4\}$ là một tập con của $(-3, 3)$, nhưng hai tập hợp này không bằng nhau.
+Một chứng minh hai tập hợp bằng nhau mà chỉ kiểm tra một bao hàm thì chưa đầy đủ, và nửa còn thiếu có thể sai. Tập hợp $\{x \in \mathbb{R} \mid x^2 < 4\}$ là một tập con của $(-3, 3)$, nhưng hai tập hợp này không bằng nhau.
 
 ::: check chk:sets-subsets
 1. Những khẳng định nào sau đây đúng? $\varnothing \subseteq \{1\}$; $\varnothing \in \{1\}$; $\{2\} \subseteq \{1, \{2\}\}$; $\{2\} \in \{1, \{2\}\}$; $[0, 1] \subseteq (0, 2)$.

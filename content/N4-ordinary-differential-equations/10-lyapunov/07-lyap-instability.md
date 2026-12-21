@@ -2,7 +2,7 @@
 title: Instability and the search for Lyapunov functions
 ---
 
-A Lyapunov function proves stability. To prove instability we need a function that increases along solutions near $\mathbf{p}$, at least in a region that solutions can enter from points arbitrarily close to $\mathbf{p}$. Chetaev's theorem says this precisely. The last part of the section compares the regions in the basin that the methods of this chapter give with a direct computation.
+To prove instability we need a function that increases along solutions near $\mathbf{p}$, at least in a region that solutions can enter from points arbitrarily close to $\mathbf{p}$. Chetaev's theorem says this precisely. The last part of the section compares the regions in the basin that the methods of this chapter give with a direct computation.
 
 ## Chetaev's theorem
 

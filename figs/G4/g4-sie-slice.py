@@ -47,7 +47,7 @@ def slice_chart(a, b):
                   width=0.4)
     a.segment((-0.5, 0), (-1.5, 0), color="series2", width=0.8, dash="dashed")
     a.circle((0, 0), 1.0, color="series1", width=1.3)
-    a.label((math.cos(0.8), math.sin(0.8)), "S^1", pos="above right", color="series1", size="footnotesize")
+    a.label((math.cos(0.8), math.sin(0.8)), "S^1", pos="above right", color="series1", size="footnotesize", halo=True)
     b.view(-math.pi - 0.1, math.pi + 0.1, -0.6, 0.6)
     b.path([(-math.pi, -0.5), (math.pi, -0.5), (math.pi, 0.5), (-math.pi, 0.5)], color="muted", width=0.5,
            closed=True)

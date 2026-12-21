@@ -1,0 +1,12 @@
+key: alonkrivelevich1997
+type: article
+authors: [Noga Alon, Michael Krivelevich]
+title: The concentration of the chromatic number of random graphs
+journal: Combinatorica
+volume: 17
+number: 3
+year: 1997
+pages: 303-313
+doi: 10.1007/BF01215914
+open: false
+note: Extends the two-value concentration of the chromatic number of G(n, p) to every alpha > 1/2 in p = n^(-alpha).

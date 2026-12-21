@@ -2,7 +2,7 @@
 title: Smooth atlases
 ---
 
-A topological manifold has charts, and we want to do calculus in them. A function $f$ on $M$ should be smooth near $p$ when $f \circ \varphi^{-1}$ is smooth for a chart $(U, \varphi)$ at $p$. For this to make sense, the answer must not depend on the chart. If $(V, \psi)$ is a second chart at $p$, then $f \circ \psi^{-1} = (f \circ \varphi^{-1}) \circ (\varphi \circ \psi^{-1})$ near $\psi(p)$. So we need the change of charts $\varphi \circ \psi^{-1}$ to be smooth. This section turns this need into a definition.
+A topological manifold has charts, and we want to do calculus in them. A function $f$ on $M$ should be smooth near $p$ when $f \circ \varphi^{-1}$ is smooth for a chart $(U, \varphi)$ at $p$. For this to make sense, the answer must not depend on the chart. If $(V, \psi)$ is a second chart at $p$, then $f \circ \psi^{-1} = (f \circ \varphi^{-1}) \circ (\varphi \circ \psi^{-1})$ near $\psi(p)$. So we need the change of charts $\varphi \circ \psi^{-1}$ to be smooth.
 
 ## Transition maps
 
@@ -17,7 +17,7 @@ The sets $\varphi(U \cap V)$ and $\psi(U \cap V)$ are open in $\mathbb{R}^n$, si
 Two charts $(U, \varphi)$ and $(V, \psi)$ of a topological manifold are **smoothly compatible** when $U \cap V = \emptyset$, or both transition maps $\psi \circ \varphi^{-1}$ and $\varphi \circ \psi^{-1}$ are smooth. Then each transition map is a [[diffeomorphism|diffeomorphism]] between open sets of $\mathbb{R}^n$.
 :::
 
-Both directions are needed. The map $t \mapsto t^3$ of $\mathbb{R}$ onto $\mathbb{R}$ is smooth and a homeomorphism, but its inverse is not smooth at $0$. We come back to it below.
+Both directions are needed. The map $t \mapsto t^3$ of $\mathbb{R}$ onto $\mathbb{R}$ is smooth and a homeomorphism, but its inverse is not smooth at $0$.
 
 ::: proposition prop:smf-stereographic-transition (The stereographic transition map)
 The stereographic charts $\varphi_N$ and $\varphi_S$ of $S^2$ overlap in $S^2 \setminus \{ N, S \}$, whose images are $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$. The transition map is
@@ -33,7 +33,7 @@ $$ \frac{1}{r^4} \begin{pmatrix} r^2 - 2(u^1)^2 & -2u^1u^2 \\ -2u^1u^2 & r^2 - 2
 with the determinant $\big( (r^2 - 2(u^1)^2)(r^2 - 2(u^2)^2) - 4(u^1u^2)^2 \big)/r^8 = (r^4 - 2r^4)/r^8 = -1/r^4$.
 :::
 
-The map $\iota$ is the inversion in the unit circle. @fig:smf-transition shows what it does to a polar grid. Each ray from $0$ goes to itself, the circle of radius $r$ goes to the circle of radius $1/r$, and the unit circle stays fixed. The sign of the Jacobian is negative: $\iota$ reverses orientation. We meet this sign again in Chapter 9, where it makes us choose the charts of an orientation with care.
+The map $\iota$ is the inversion in the unit circle. @fig:smf-transition shows what it does to a polar grid. Each ray from $0$ goes to itself, the circle of radius $r$ goes to the circle of radius $1/r$, and the unit circle stays fixed. The sign of the Jacobian is negative: $\iota$ reverses orientation.
 
 ::: figure fig:smf-transition {fig=g4-smf-transition width=0.9}
 The transition map $\mathbf{u} \mapsto \mathbf{u}/\lVert \mathbf{u} \rVert^2$ of the two stereographic charts. (a) A polar grid with the radii $0.5$, $1$ and $2$ and a shaded sector. (b) Its image: the circles of radii $0.5$ and $2$ change places, the rays and the unit circle stay, and the sector moves outside the unit circle.
@@ -104,7 +104,7 @@ The maps $\varphi(t) = t$ and $\psi(t) = t^3$ are charts of $\mathbb{R}$ with th
 The map $\psi$ is a continuous bijection of $\mathbb{R}$ with the continuous inverse $t \mapsto t^{1/3}$, so it is a homeomorphism, and $(\mathbb{R}, \psi)$ is a chart. An atlas with one chart is a smooth atlas, since the transition map of a chart to itself is the identity. The transition map $\varphi \circ \psi^{-1}(t) = t^{1/3}$ has the difference quotient $h^{1/3}/h = h^{-2/3}$ at $0$, which is not bounded as $h \to 0$. So it is not differentiable at $0$, and the charts are not compatible. By @thm:smf-maximal-atlas, the two maximal atlases are different.
 :::
 
-@fig:smf-cube-root shows the two transition maps. The cube root has a vertical tangent at $0$. The two structures are different sets of charts, but they give the same manifold up to a change of names. Chapter 2 shows that the map $t \mapsto t^{1/3}$ is a diffeomorphism from $\mathbb{R}$ with the chart $\psi$ to $\mathbb{R}$ with the chart $\varphi$. So the two manifolds are the same up to diffeomorphism, as two copies of a book with different page numbers are the same book.
+@fig:smf-cube-root shows the two transition maps. The cube root has a vertical tangent at $0$. The two structures are different sets of charts. Chapter 2 shows that the map $t \mapsto t^{1/3}$ is a diffeomorphism from $\mathbb{R}$ with the chart $\psi$ to $\mathbb{R}$ with the chart $\varphi$, so the two manifolds are the same up to diffeomorphism.
 
 ::: figure fig:smf-cube-root {fig=g4-smf-cube-root width=0.8}
 The transition maps of the charts $\varphi(t) = t$ and $\psi(t) = t^3$ of $\mathbb{R}$. (a) $\psi \circ \varphi^{-1}(t) = t^3$ is smooth. (b) $\varphi \circ \psi^{-1}(t) = t^{1/3}$ has a vertical tangent at $0$, so it is not smooth.
@@ -148,11 +148,11 @@ In this topology each $U_\alpha$ is open. The map $\varphi_\alpha$ is continuous
 It remains to check the conditions of a manifold. $M$ is locally Euclidean, by the charts. It is Hausdorff: two points of one $U_\alpha$ have disjoint neighbourhoods in $U_\alpha$, which is homeomorphic to an open set of $\mathbb{R}^n$, and two points of disjoint sets $U_\alpha$ and $U_\beta$ are separated by them. It is second countable: each $U_\alpha$ has a countable basis, as a space homeomorphic to an open set of $\mathbb{R}^n$, and countably many $U_\alpha$ cover $M$. Finally, the charts are smoothly compatible by condition 3.
 :::
 
-Condition 5 gives the Hausdorff property, and condition 4 gives the countable basis. On the line with two origins, condition 5 fails for the points $0_1$ and $0_2$.
+On the line with two origins, condition 5 fails for the points $0_1$ and $0_2$.
 
 ## Testing an atlas by computer
 
-A proof that the transition maps are smooth is the real test. A computer test still finds errors fast, such as a wrong sign in a chart or a wrong domain. The package `examples/G4/atlas` describes a chart of $S^2$ by four functions: a test for the points of its domain, the map $\varphi$, the inverse $\varphi^{-1}$, and a test for the points of its image.
+A computer test of an atlas finds errors fast, such as a wrong sign in a chart or a wrong domain. The package `examples/G4/atlas` describes a chart of $S^2$ by four functions: a test for the points of its domain, the map $\varphi$, the inverse $\varphi^{-1}$, and a test for the points of its image.
 
 ::: algorithm alg:smf-transition (Testing the transition maps of an atlas)
 Input: two charts $(U, \varphi)$ and $(V, \psi)$ of $S^2$, a square $[-L, L]^2$, a grid size $n$ and a margin $m > 0$.

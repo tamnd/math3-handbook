@@ -1,7 +1,7 @@
 ---
 title: Định lý Stone-Weierstrass
 source: content/N3-real-analysis/14-stone-weierstrass/04-sw-theorem.md
-source_hash: "02435a31"
+source_hash: "d33a465f"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Cho $K$ có ít nhất hai điểm, và đặt $L = \overline A$. Theo @prop:sw-
 ::: lean thm:sw-stone-weierstrass
 :::
 
-Chứng minh có ba bước: phép lặp cho $\sqrt t$, đại số của @lem:sw-two-points, và lập luận compact của @thm:sw-lattice. Bước thứ nhất dùng những đa thức cụ thể của một biến, chứ không dùng định lý Weierstrass. Vậy ta có một chứng minh thứ ba của định lý đó.
+Chứng minh dùng phép lặp cho $\sqrt t$, với những đa thức cụ thể của một biến, chứ không dùng định lý Weierstrass. Vậy ta có một chứng minh thứ ba của định lý đó.
 
 ::: example ex:sw-weierstrass-again (Lại các đa thức)
 Trên $K = [a, b]$, các đa thức tạo thành một đại số chứa $1$ và hàm đơn ánh $x$. Theo @thm:sw-stone-weierstrass, chúng trù mật trong $C[a, b]$. Trên $[0, 1]$, các đa thức chẵn cũng trù mật, vì chúng chứa $1$ và hàm đơn ánh $x^2$. Mỗi $f \in C[0, 1]$ là giới hạn đều của các đa thức theo $x^2$.
@@ -31,7 +31,7 @@ Trên $K = [a, b]$, các đa thức tạo thành một đại số chứa $1$ v�
 Các hàm Lipschitz trên $K$ tạo thành một đại số theo @ex:sw-algebras. Đại số này chứa các hằng số, và với $x \ne y$ hàm $d(\cdot, x)$ là Lipschitz và tách $x$ khỏi $y$. Vậy mỗi hàm liên tục trên một không gian mêtric compact là giới hạn đều của các hàm Lipschitz.
 :::
 
-Không thể làm yếu các điều kiện của định lý. Nếu $A$ không tách hai điểm $x$ và $y$, hoặc nếu mọi hàm của $A$ triệt tiêu tại $x$, thì $A$ không trù mật, như @sec:sw-algebras đã chỉ ra. Trong những trường hợp này, định lý vẫn mô tả được bao đóng của $A$, như @exr:sw-vanishing-point cho thấy với một đại số triệt tiêu tại một điểm.
+Khi một điều kiện không thỏa, định lý vẫn mô tả được bao đóng của $A$, như @exr:sw-vanishing-point cho thấy với một đại số triệt tiêu tại một điểm.
 
 ::: pitfall pit:sw-compact
 Định lý cần một không gian compact $K$. Trên $\mathbb{R}$, các đa thức tạo thành một đại số chứa $1$ và $x$, nhưng chúng không trù mật trong không gian $C_b(\mathbb{R})$ các hàm liên tục bị chặn. Một đa thức $p$ với $\lVert \sin - p \rVert_\infty < 1$ sẽ bị chặn trên $\mathbb{R}$, do đó là hằng, chẳng hạn $p = c$. Khi đó $|\sin x - c| < 1$ tại $x = \pi/2$ và tại $x = -\pi/2$, nên $c > 0$ và $c < 0$.

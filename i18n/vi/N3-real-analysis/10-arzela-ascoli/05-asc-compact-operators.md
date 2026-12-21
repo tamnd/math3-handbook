@@ -1,12 +1,12 @@
 ---
 title: Các toán tử compact
 source: content/N3-real-analysis/10-arzela-ascoli/05-asc-compact-operators.md
-source_hash: "d850e83a"
+source_hash: debc1617
 translator: agent
 reviewed_by: ""
 ---
 
-Toán tử tích phân của @sec:nsp-operators biến mỗi hàm $f$ của hình cầu đơn vị của $C[a, b]$ thành một hàm $Tf$ với một môđun liên tục chung. Vậy các ảnh tạo thành một họ đồng liên tục, và định lý Arzelà-Ascoli làm cho tập các ảnh compact tương đối. Mục này đặt tên cho các ánh xạ tuyến tính như thế và chứng minh rằng các toán tử tích phân có tính chất đó.
+Toán tử tích phân của @sec:nsp-operators biến hình cầu đơn vị của $C[a, b]$ thành một họ bị chặn và đồng liên tục, họ này compact tương đối theo định lý Arzelà-Ascoli. Mục này đặt tên cho các ánh xạ tuyến tính như thế và chứng minh rằng các toán tử tích phân có tính chất đó.
 
 ::: definition def:asc-compact-operator (Toán tử compact)
 Cho $V$ và $W$ là các không gian định chuẩn, và cho $B = \{ x \in V : \lVert x \rVert \le 1 \}$ là hình cầu đơn vị đóng của $V$. Một ánh xạ tuyến tính $T \colon V \to W$ là một **toán tử compact** khi tập $T(B)$ compact tương đối trong $W$.
@@ -38,7 +38,7 @@ $$ |Tf(x) - Tf(x')| \le \int_a^b |k(x, y) - k(x', y)| \, |f(y)| \, dy \le (b - a
 Số $\delta$ không phụ thuộc vào $f$, nên $T(B)$ đồng liên tục đều. Theo @thm:asc-arzela-ascoli, $T(B)$ compact tương đối trong $C[a, b]$.
 :::
 
-Chứng minh chỉ dùng $|f| \le 1$ và các tích phân của $k(x, \cdot) f$. Vậy cùng chứng minh đó áp dụng được cho các hàm bị chặn $f$ khả tích theo nghĩa của N1. Nó cho thấy $T$ biến các hàm khả tích bị chặn với $|f| \le 1$ thành một tập compact tương đối của $C[a, b]$. Các hàm gồ ghề có ảnh trơn, và @fig:asc-integral-operator cho thấy điều này với nhân
+Chứng minh chỉ dùng $|f| \le 1$ và các tích phân của $k(x, \cdot) f$. Vậy nó cho thấy $T$ biến các hàm bị chặn với $|f| \le 1$ khả tích theo nghĩa của N1 thành một tập compact tương đối của $C[a, b]$. Các hàm gồ ghề có ảnh trơn, và @fig:asc-integral-operator cho thấy điều này với nhân
 $$ k(x, y) = \min(x, y) - xy \qquad (0 \le x, y \le 1) . $$
 Với nhân này, hàm $u = Tf$ là nghiệm của $-u'' = f$ với $u(0) = u(1) = 0$. Cho $s_n(y)$ là dấu của $\sin(n \pi y)$, một sóng vuông gồm $n$ mảnh. Hai hàm $s_n$ bất kỳ sai khác nhau $2$ tại một điểm nào đó, nên không có dãy con nào của $(s_n)$ hội tụ đều. Các ảnh $T s_n$ trơn, với giá trị lớn nhất $1/(8n^2)$, và chúng hội tụ đều tới $0$.
 

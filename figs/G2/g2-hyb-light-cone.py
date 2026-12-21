@@ -26,11 +26,12 @@ ALT = ("Axes x1 across and x3 up. Two dashed lines through the origin at 45 degr
 
 
 def halo_axes(c, *args, **kw):
-    """Draw the axes and put a halo under the tick labels 1 and -1, which the hyperbolas cross."""
+    """Draw the axes and put a halo under the tick labels 1 and -1, which the hyperbolas cross, and under 0, which
+    the light cone crosses."""
     n0 = len(c.items)
     c.axes(*args, **kw)
     for it in c.items[n0:]:
-        if it["kind"] == "label" and it["text"].strip("$") in ("1", "-1"):
+        if it["kind"] == "label" and it["text"].strip("$") in ("0", "1", "-1"):
             it["halo"] = True
 
 
@@ -45,9 +46,9 @@ def light_cone(c):
     xs = np.linspace(-1.2, 1.2, 61)
     c.curve([(x, -np.sqrt(1 + x * x)) for x in xs], color="muted", width=0.8)
     c.arrow((0, 0), T, color="series1")
-    c.label(T, "timelike", pos=70, math=False, color="series1")
+    c.label((0.3, 2.0), "timelike", pos="above right", math=False, color="series1")
     c.arrow((0, 0), L, color="ink")
-    c.label(L, "lightlike", pos="right", math=False)
+    c.label(L, "lightlike", pos="right", math=False, gap=4)
     c.arrow((0, 0), S, color="series2")
     c.label(S, "spacelike", pos="right", math=False, color="series2")
     c.point(E3, r"e_3", pos="above left")

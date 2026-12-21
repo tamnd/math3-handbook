@@ -1,12 +1,12 @@
 ---
 title: Dạng đóng và dạng khớp
 source: content/G4-manifolds/08-forms-on-manifolds/06-dfm-closed-exact.md
-source_hash: "06d36fc2"
+source_hash: "0e9999e8"
 translator: agent
 reviewed_by: ""
 ---
 
-Hãy đi một vòng quanh gốc tọa độ của mặt phẳng và theo dõi góc. Bạn trở về điểm xuất phát, nhưng góc đã tăng thêm $2\pi$. Hãy đi quanh một vòng không bao gốc tọa độ, và góc trở về giá trị ban đầu. @fig:dfm-angle cho thấy cả hai vòng. Dạng góc $d\theta$ có $d(d\theta) = 0$, nhưng nó không phải là vi phân của một hàm trên mặt phẳng bỏ đi gốc tọa độ. Khoảng cách giữa “đóng” và “khớp” là chủ đề của phần còn lại trong việc nghiên cứu các dạng của cuốn sách. Nó đo các lỗ thủng của đa tạp.
+Hãy đi một vòng quanh gốc tọa độ của mặt phẳng và theo dõi góc. Bạn trở về điểm xuất phát, nhưng góc đã tăng thêm $2\pi$. Hãy đi quanh một vòng không bao gốc tọa độ, và góc trở về giá trị ban đầu. @fig:dfm-angle cho thấy cả hai vòng. Dạng góc $d\theta$ có $d(d\theta) = 0$, nhưng nó không phải là vi phân của một hàm trên mặt phẳng bỏ đi gốc tọa độ. Khoảng cách giữa “đóng” và “khớp” đo các lỗ thủng của đa tạp.
 
 ::: figure fig:dfm-angle {fig=g4-dfm-angle width=1.0}
 Dạng góc trên $\mathbb{R}^2 \setminus \{0\}$. (a) Các tia mức của góc $\theta$ tại các bội của $\pi/6$, cùng hai vòng kín. Vòng $A$ là elip $(0.2 + 1.3 \cos s, -0.1 + 0.9 \sin s)$ bao quanh gốc tọa độ. Vòng $B$ là đường tròn bán kính $0.5$ tâm $(1.6, 1.2)$, không đi quanh gốc tọa độ. (b) Góc được đo liên tục dọc theo mỗi vòng, như một hàm của $s \in [0, 2\pi]$. Dọc theo $A$ nó tăng thêm $2\pi$, là tích phân của $d\theta$ trên $A$. Dọc theo $B$ nó tăng lên, giảm xuống và trở về giá trị ban đầu, nên tích phân trên $B$ bằng $0$.
@@ -26,7 +26,7 @@ Một dạng $\omega \in \Omega^k(M)$ với $k \ge 1$ là khớp nếu $\omega =
 
 Mỗi dạng khớp đều đóng, vì $d(d\eta) = 0$ theo @thm:dfm-dd-zero. Cả hai tính chất đều được bảo toàn qua kéo lùi: nếu $d\omega = 0$ thì $d(F^*\omega) = F^*(d\omega) = 0$, và nếu $\omega = d\eta$ thì $F^*\omega = d(F^*\eta)$, theo @thm:dfm-pullback-d. Mỗi $k$-dạng với $k = \dim M$ đều đóng, vì không có dạng khác không nào có bậc cao hơn. Vậy dạng diện tích $\omega$ của $S^2$ và dạng $d\theta \wedge d\varphi$ của $T^2$ là đóng. Một $0$-dạng đóng là một hàm với $df = 0$, tức là hằng trên mỗi thành phần liên thông của $M$.
 
-Các dạng đóng bậc $k$ tạo thành một không gian vectơ, và các dạng khớp tạo thành một không gian con. Câu hỏi của mục này là khi nào hai không gian trùng nhau. Câu trả lời phụ thuộc vào hình dạng của $M$, và các ví dụ dưới đây cho thấy ba trường hợp.
+Các dạng đóng bậc $k$ tạo thành một không gian vectơ, và các dạng khớp tạo thành một không gian con. Câu hỏi của mục này là khi nào hai không gian trùng nhau.
 
 ## Dạng góc
 
@@ -67,7 +67,7 @@ $\omega$ có khớp trên $S^2$ không? Nếu $\omega = d\eta$, thì định lý
 
 ## Bổ đề Poincaré {#sec:dfm-closed-exact-link-n2 link=N2}
 
-Trên một tập mở hình sao của $\mathbb{R}^n$, mỗi $k$-dạng đóng với $k \ge 1$ đều khớp (@thm:poincare-lemma-forms). N2 đã chứng minh điều này bằng một toán tử nón $K$ lấy tích phân dọc theo các tia xuất phát từ tâm. Vì mỗi điểm của một đa tạp có một bản đồ lên một quả cầu, bổ đề cho một kết quả địa phương. Một dạng đóng trên $M$ là khớp gần mỗi điểm. Vật cản đối với tính khớp trên toàn bộ $M$ mang tính toàn cục, như dạng góc và dạng diện tích cho thấy. Việc dán các nguyên hàm địa phương thất bại trong các ví dụ đó vì các nguyên hàm sai khác nhau những dạng đóng trên các phần giao, và các dạng này không nhất thiết khớp. Đây là điểm xuất phát của Chương 10. Về các dạng của N2, xem [[closed-form|dạng đóng]] và [[exact-form|dạng khớp]].
+Trên một tập mở hình sao của $\mathbb{R}^n$, mỗi $k$-dạng đóng với $k \ge 1$ đều khớp (@thm:poincare-lemma-forms). N2 đã chứng minh điều này bằng một toán tử nón $K$ lấy tích phân dọc theo các tia xuất phát từ tâm. Vì mỗi điểm của một đa tạp có một bản đồ lên một quả cầu, một dạng đóng trên $M$ là khớp gần mỗi điểm. Vật cản đối với tính khớp trên toàn bộ $M$ mang tính toàn cục, như dạng góc và dạng diện tích cho thấy. Việc dán các nguyên hàm địa phương thất bại trong các ví dụ đó vì các nguyên hàm sai khác nhau những dạng đóng trên các phần giao, và các dạng này không nhất thiết khớp. Về các dạng của N2, xem [[closed-form|dạng đóng]] và [[exact-form|dạng khớp]].
 
 ::: check chk:dfm-closed-exact
 1. $\eta = x \, dy - y \, dx$ có đóng trên $\mathbb{R}^2$ không? Kéo lùi của nó lên $S^1$ có khớp không?

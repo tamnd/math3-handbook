@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="224.47pt" height="188.22pt" viewBox="0 0 224.47 188.22">
 <!-- figure g2-pdh-inversion from figs/G2/g2-pdh-inversion.py, function inversion; fig:pdh-inversion -->
-<metadata id="m3-figure">{"name": "g2-pdh-inversion", "source": "figs/G2/g2-pdh-inversion.py", "function": "inversion", "labels": ["fig:pdh-inversion"], "sha256": "7764e4ce0447255cb0c471755c982eb6b4678e293d091334411c6e819cf5e22c", "alt": "A unit circle with the centre O. A point P inside it and a point P' outside lie on one ray from O. A vertical line, in colour, crosses the circle; its image is a dashed circle in colour through O and the point 2. A small circle above the unit circle has a small dashed image circle inside it, near the top."}</metadata>
+<metadata id="m3-figure">{"name": "g2-pdh-inversion", "source": "figs/G2/g2-pdh-inversion.py", "function": "inversion", "labels": ["fig:pdh-inversion"], "sha256": "dc063c79c2592a95d44f59fab5200a246b8d91b43162581de190180182eea2fb", "alt": "A unit circle with the centre O. A point P inside it and a point P' outside lie on one ray from O. A vertical line, in colour, crosses the circle; its image is a dashed circle in colour through O and the point 2. A small circle above the unit circle has a small dashed image circle inside it, near the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -54,6 +54,7 @@
 <path fill="#1f2328" d="M 68.96 123.83 C 68.96 122.89 68.21 122.14 67.27 122.14 C 66.34 122.14 65.59 122.89 65.59 123.83 C 65.59 124.76 66.34 125.51 67.27 125.51 C 68.21 125.51 68.96 124.76 68.96 123.83 Z M 68.96 123.83 "/>
 <path fill="#1f2328" d="M 18.43 147.37 C 18.43 146.44 17.68 145.68 16.74 145.68 C 15.81 145.68 15.05 146.44 15.05 147.37 C 15.05 148.3 15.81 149.05 16.74 149.05 C 17.68 149.05 18.43 148.3 18.43 147.37 Z M 18.43 147.37 "/>
 <path fill="#1f2328" d="M 212.85 109.09 C 212.85 108.16 212.09 107.4 211.16 107.4 C 210.23 107.4 209.48 108.16 209.48 109.09 C 209.48 110.02 210.23 110.78 211.16 110.78 C 212.09 110.78 212.85 110.02 212.85 109.09 Z M 212.85 109.09 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 95.33 111.6 L 88.45 111.6 C 87.91 111.6 87.46 112.05 87.46 112.59 L 87.46 119.55 C 87.46 120.1 87.91 120.54 88.45 120.54 L 95.33 120.54 C 95.88 120.54 96.32 120.1 96.32 119.55 L 96.32 112.59 C 96.32 112.05 95.88 111.6 95.33 111.6 Z M 95.33 111.6 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="88.949" y="118.967"/>
 </g>

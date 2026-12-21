@@ -48,7 +48,7 @@ $$ \operatorname{Var}(Y) = \mathbb{E}[v(X)] + \mathbb{E}[g(X)^2] - \mathbb{E}[g(
 ::: lean thm:total-variance
 :::
 
-The two terms have names in statistics. $\mathbb{E}[\operatorname{Var}(Y \mid X)]$ is the variance within the groups, and $\operatorname{Var}(\mathbb{E}[Y \mid X])$ is the variance between the groups. The method of analysis of variance compares these two parts.
+The two terms have names in statistics. $\mathbb{E}[\operatorname{Var}(Y \mid X)]$ is the variance within the groups, and $\operatorname{Var}(\mathbb{E}[Y \mid X])$ is the variance between the groups.
 
 Both terms are nonnegative, so the theorem gives two inequalities. First, $\operatorname{Var}(\mathbb{E}[Y \mid X]) \le \operatorname{Var}(Y)$: the conditional means spread less than $Y$ does. Equality holds exactly when $\mathbb{E}[\operatorname{Var}(Y \mid X)] = 0$, that is, when $Y$ is a function of $X$ with the probability 1 (@exr:ce-variance-zero). Second, $\mathbb{E}[\operatorname{Var}(Y \mid X)] \le \operatorname{Var}(Y)$: on average, knowledge of $X$ makes $Y$ less uncertain.
 

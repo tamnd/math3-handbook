@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.13pt" height="169.55pt" viewBox="0 0 338.13 169.55">
 <!-- figure g4-smf-transition from figs/G4/g4-smf-transition.py, function transition; fig:smf-transition -->
-<metadata id="m3-figure">{"name": "g4-smf-transition", "source": "figs/G4/g4-smf-transition.py", "function": "transition", "labels": ["fig:smf-transition"], "sha256": "0bab4c6f070c479f8384f1872931ed729c722299979dc1450442b45c495bc9cc", "alt": "Two panels of the plane. On the left, three circles about the origin, of radii one half, one and two, with eight rays and a small shaded piece between the inner two circles. On the right, the image under u over the square of its length: the same three circles with the inner and outer ones exchanged in colour, the same rays, and the shaded piece now between the radii one and two."}</metadata>
+<metadata id="m3-figure">{"name": "g4-smf-transition", "source": "figs/G4/g4-smf-transition.py", "function": "transition", "labels": ["fig:smf-transition"], "sha256": "8a8b197f260a653fa145a74a7bc5abc052a18f8d2e97b6099c87c2e579e7798d", "alt": "Two panels of the plane. On the left, three circles about the origin, of radii one half, one and two, with eight rays and a small shaded piece between the inner two circles. On the right, the image under u over the square of its length: the same three circles with the inner and outer ones exchanged in colour, the same rays, and the shaded piece now between the radii one and two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -55,6 +55,7 @@
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 91.79 -70.75 L 91.79 -129.6 " transform="matrix(0.997, 0, 0, -0.997, -21.662, 2.555)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 94.08 -69.79 L 135.7 -111.4 " transform="matrix(0.997, 0, 0, -0.997, -21.662, 2.555)"/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 93.48 -67.49 C 93.48 -66.56 92.72 -65.8 91.79 -65.8 C 90.85 -65.8 90.09 -66.56 90.09 -67.49 C 90.09 -68.43 90.85 -69.19 91.79 -69.19 C 92.72 -69.19 93.48 -68.43 93.48 -67.49 Z M 93.48 -67.49 " transform="matrix(0.997, 0, 0, -0.997, -21.662, 2.555)"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 62.19 47.7 L 52.05 47.7 C 51.5 47.7 51.06 48.14 51.06 48.69 L 51.06 54.63 C 51.06 55.18 51.5 55.62 52.05 55.62 L 62.19 55.62 C 62.73 55.62 63.18 55.18 63.18 54.63 L 63.18 48.69 C 63.18 48.14 62.73 47.7 62.19 47.7 Z M 62.19 47.7 "/>
 <g fill="#0d9488">
 <use xlink:href="#glyph-0-0" x="52.548" y="54.043"/>
 <use xlink:href="#glyph-0-1" x="56.245" y="54.043"/>
@@ -89,6 +90,7 @@
 <g fill="#0d9488">
 <use xlink:href="#glyph-0-3" x="240.516" y="16.598"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 259.66 47.7 L 249.53 47.7 C 248.98 47.7 248.54 48.14 248.54 48.69 L 248.54 54.63 C 248.54 55.18 248.98 55.62 249.53 55.62 L 259.66 55.62 C 260.21 55.62 260.66 55.18 260.66 54.63 L 260.66 48.69 C 260.66 48.14 260.21 47.7 259.66 47.7 Z M 259.66 47.7 "/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-0" x="250.027" y="54.043"/>
 <use xlink:href="#glyph-0-1" x="253.723" y="54.043"/>

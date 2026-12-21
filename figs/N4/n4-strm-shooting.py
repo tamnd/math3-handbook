@@ -43,8 +43,8 @@ LAB = [r"\lambda = 14", r"\lambda = \lambda_1", r"\lambda = 28"]
 @figure("n4-strm-shooting", size=(WIDE, H_IN), aspect="auto", alt=ALT)
 def shooting(c):
     c.view(-0.08, 1.5, -0.16, 0.45)
-    c.axes(0, 1.42, -0.12, 0.4, xlabel="t", ylabel="y", xticks=[0.5, 1], yticks=[0.2, 0.4], over=0.04)
+    c.axes(0, 1.42, -0.12, 0.4, xlabel="t", ylabel="y", xticks=[0.5, 1], yticks=[0.2, 0.4], over=0.04, halo=True)
     for k, (ts, xs) in enumerate(SOL):
         c.path(list(zip(ts.tolist(), xs[:, 0].tolist())), color=COL[k], width=style.CURVE if k == 1 else style.VECTOR,
                dash=DASH[k])
-        c.label((1.0, ENDS[k]), LAB[k], pos="right", color=COL[k], size="footnotesize")
+        c.label((1.0, ENDS[k]), LAB[k], pos="right", color=COL[k], size="footnotesize", halo=True)

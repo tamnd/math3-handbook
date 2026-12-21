@@ -10,7 +10,7 @@ Two questions had to be settled before charts could carry dimension. Brouwer pro
 
 ## Where it goes
 
-Chapter 2 defines smooth maps between manifolds and the tangent space at a point. It shows that the line with the chart $t \mapsto t^3$ is diffeomorphic to $\mathbb{R}$, and it proves the invariance of the boundary with the inverse function theorem. Chapter 3 finds manifolds as level sets of smooth maps, and obtains $S^n$ and the orthogonal group $O(n)$ in this way. Chapter 4 proves Whitney's embedding theorem for compact manifolds, and Sard's theorem. Chapter 9 decides which of the manifolds of this chapter are orientable, from the signs of the Jacobian determinants of the transition maps, and proves Stokes's theorem on manifolds with boundary. Chapter 12 makes $SO(3)$ a Lie group. G5 proves the invariance of dimension and of the boundary for topological manifolds.
+Chapter 2 defines smooth maps between manifolds and the tangent space at a point. Chapter 3 finds manifolds as level sets of smooth maps, and obtains $S^n$ and the orthogonal group $O(n)$ in this way. Chapter 4 proves Whitney's embedding theorem for compact manifolds, and Sard's theorem. Chapter 9 decides which of the manifolds of this chapter are orientable, from the signs of the Jacobian determinants of the transition maps, and proves Stokes's theorem on manifolds with boundary. Chapter 12 makes $SO(3)$ a Lie group.
 
 ## Other books
 

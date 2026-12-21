@@ -2,7 +2,7 @@
 title: Improper integrals
 ---
 
-The Riemann integral of Chapter 10 needs a bounded function on a closed and bounded interval. Two natural questions break both conditions. What is the area under $1/x^2$ from 1 to infinity? What is the area under $1/\sqrt x$ from 0 to 1, where the function is unbounded? In both cases we integrate over a smaller interval where the integral exists, and let the interval grow.
+The Riemann integral of Chapter 10 needs a bounded function on a closed and bounded interval. For the area under $1/x^2$ from 1 to infinity, or under the unbounded $1/\sqrt x$ from 0 to 1, we integrate over a smaller interval where the integral exists, and let the interval grow.
 
 ## Two kinds of improper integral
 
@@ -27,7 +27,7 @@ when the limit exists in $\mathbb{R}$.
 The integrals $\int_{-\infty}^b f$ and $\int_a^b f$ for a function on $[a, b)$ are defined in the same way, with $a \to -\infty$ and with $c \to b^-$.
 :::
 
-The limits are limits of functions of $b$ and of $c$, as in @def:limit-at-infinity and @def:one-sided-limit. If $f$ is integrable on $[a, b]$ in the sense of Chapter 10, then @eq:tech-improper-singular gives the same number as the Riemann integral. Indeed $\lvert \int_a^b f - \int_c^b f \rvert = \lvert \int_a^c f \rvert \le B (c - a)$ for a bound $B$ of $\lvert f \rvert$. So the notation $\int_a^b f$ has no conflict.
+The limits are limits of functions of $b$ and of $c$, as in @def:limit-at-infinity and @def:one-sided-limit. If $f$ is integrable on $[a, b]$ in the sense of Chapter 10, then @eq:tech-improper-singular gives the same number as the Riemann integral. Indeed $\lvert \int_a^b f - \int_c^b f \rvert = \lvert \int_a^c f \rvert \le B (c - a)$ for a bound $B$ of $\lvert f \rvert$.
 
 ::: definition def:improper-converges (Convergence of an improper integral)
 An improper integral *converges* when the limit in @def:improper-integral exists in $\mathbb{R}$, and it *diverges* otherwise. If the integral of $\lvert f \rvert$ converges, then the integral of $f$ converges *absolutely*. If $f$ is improper at both ends of an interval $(a, b)$, where $a$ may be $-\infty$ and $b$ may be $\infty$, choose a point $m \in (a, b)$. Then $\int_a^b f$ converges when $\int_a^m f$ and $\int_m^b f$ both converge, and its value is their sum.
@@ -55,7 +55,7 @@ The integral of @pit:ftc-unbounded is now an improper integral at the inner poin
 
 ## Comparison
 
-Most improper integrals have no antiderivative in closed form. We then decide convergence by comparison with a known integral. For a nonnegative function, convergence depends only on a bound, as for series with nonnegative terms (@prop:ser-nonneg-bounded).
+Most improper integrals have no antiderivative in closed form. We then decide convergence by comparison with a known integral.
 
 ::: proposition prop:improper-comparison (Comparison test for improper integrals)
 Let $f$ and $g$ be functions on $[a, \infty)$ that are integrable on $[a, b]$ for each $b > a$, with $0 \le f(x) \le g(x)$ for all $x \ge a$.

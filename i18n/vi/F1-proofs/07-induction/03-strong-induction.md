@@ -1,14 +1,14 @@
 ---
 title: Quy nạp mạnh
 source: content/F1-proofs/07-induction/03-strong-induction.md
-source_hash: "ec2db577"
+source_hash: "ed7ff0f4"
 translator: agent
 reviewed_by: ""
 ---
 
 Một bưu điện bán tem loại 4 xu và loại 5 xu. Bạn có thể trả đúng những khoản cước nào? Hãy thử vài số đầu tiên: 8 là $4 + 4$, 9 là $4 + 5$, 10 là $5 + 5$, 12 là $4 + 4 + 4$, 13 là $4 + 4 + 5$, và cứ thế. Các khoản 11 xu, 7 xu và 6 xu thì không trả đúng được. Từ 12 trở đi, có vẻ khoản nào cũng trả được.
 
-Hãy thử chứng minh điều này bằng quy nạp. Để trả $k + 1$ xu, khoản $k$ xu không giúp được nhiều: bạn không thể thêm một xu. Nhưng khoản $k - 3$ xu thì giúp được: trả $k - 3$ xu, rồi thêm một con tem 4 xu. Vậy chứng minh khẳng định với $k + 1$ cần khẳng định với $k - 3$, một số đứng trước, nhưng không phải số ngay trước nó. Quy nạp thông thường chỉ cho bạn $P(k)$. Mục này cho thấy bạn được phép giả sử $P$ đúng với mọi số đứng trước cùng một lúc.
+Hãy thử chứng minh điều này bằng quy nạp. Để trả $k + 1$ xu, khoản $k$ xu không giúp được nhiều: bạn không thể thêm một xu. Nhưng khoản $k - 3$ xu thì giúp được: trả $k - 3$ xu, rồi thêm một con tem 4 xu. Quy nạp thông thường chỉ cho bạn $P(k)$. Mục này cho thấy bạn được phép giả sử $P$ đúng với mọi số đứng trước cùng một lúc.
 
 ## Nguyên lý
 

@@ -1,18 +1,18 @@
 ---
 title: Các họ đồng liên tục
 source: content/N3-real-analysis/10-arzela-ascoli/01-asc-equicontinuous.md
-source_hash: "64a1f45a"
+source_hash: "ca491ad5"
 translator: agent
 reviewed_by: ""
 ---
 
-Một tập đóng và bị chặn của $C[0, 1]$ không nhất thiết là compact (@cor:nsp-compact-ball). Các hàm $x^n$ cho thấy chỗ hỏng. Tất cả đều nằm trong hình cầu đơn vị đóng, và chúng hội tụ tại mỗi điểm, tới $0$ trên $[0, 1)$ và tới $1$ tại $1$. Giới hạn này không liên tục, nên không có dãy con nào hội tụ đều. @fig:asc-power-functions cho thấy nguyên nhân. Gần $x = 1$, các đồ thị dốc dần khi $n$ tăng, và với một $\delta$ cố định, các hàm về sau thay đổi gần $1$ trên dải $[1 - \delta, 1]$.
+Một tập đóng và bị chặn của $C[0, 1]$ không nhất thiết là compact (@cor:nsp-compact-ball). Các hàm $x^n$ cho thấy chỗ hỏng. Tất cả đều nằm trong hình cầu đơn vị đóng, và chúng hội tụ tại mỗi điểm, tới $0$ trên $[0, 1)$ và tới $1$ tại $1$. Giới hạn này không liên tục, nên không có dãy con nào hội tụ đều. @fig:asc-power-functions cho thấy nguyên nhân: gần $x = 1$, các đồ thị dốc dần khi $n$ tăng.
 
 ::: figure fig:asc-power-functions {fig=n3-asc-power-functions width=0.55}
 Các hàm $x^n$ trên $[0, 1]$ với $n = 2, 5, 12, 30$ và $80$. Tất cả đều nhận giá trị $1$ tại $x = 1$. Trên dải tô bóng $[1 - \delta, 1]$ với $\delta = 0.1$, các hàm về sau tăng từ gần $0$ lên $1$. Một $\delta$ nhỏ hơn cũng thất bại theo cách đó với $n$ lớn hơn.
 :::
 
-Mỗi hàm $x^n$ liên tục tại $1$, nhưng số $\delta$ ứng với một $\varepsilon$ cho trước co lại khi $n$ tăng. Điều kiện ngăn chuyện này đòi một số $\delta$ dùng được cho mọi hàm của họ.
+Tại $1$, số $\delta$ ứng với một $\varepsilon$ cho trước co lại khi $n$ tăng. Điều kiện ngăn chuyện này đòi một số $\delta$ dùng được cho mọi hàm của họ.
 
 ## Các định nghĩa
 
@@ -57,7 +57,7 @@ Ba hàm $0.6 \sin(1.5 x + c) + 0.9 c$ với $c = 0, 1, 2$, có độ dốc nhi�
 
 ## Các họ Lipschitz
 
-Các ví dụ gợi ý một phép thử bằng độ dốc. Một họ ánh xạ có chung một hằng số Lipschitz là đồng liên tục đều.
+Các ví dụ gợi ý một phép thử bằng độ dốc.
 
 ::: proposition prop:asc-lipschitz-family (Các họ có chung một hằng số Lipschitz)
 Cho $L \ge 0$, và giả sử mỗi ánh xạ $f \in \mathcal{F}$ thỏa $d_Y(f(x), f(x')) \le L \, d_X(x, x')$ với mọi $x, x' \in X$. Khi đó $\mathcal{F}$ đồng liên tục đều. Nói riêng, một họ các hàm khả vi trên một khoảng với $|f'| \le L$ cho mỗi $f$ là đồng liên tục đều.
@@ -70,7 +70,7 @@ Cho $\varepsilon > 0$ và $\delta = \varepsilon/(L + 1)$. Nếu $d_X(x, x') < \d
 ::: lean prop:asc-lipschitz-family
 :::
 
-Hai họ kiểu này xuất hiện thường xuyên. Với mỗi $g \in C[a, b]$ có $\lVert g \rVert_\infty \le 1$, hàm $F_g(x) = \int_a^x g$ thỏa $|F_g(x) - F_g(x')| \le |x - x'|$. Vậy họ các hàm $F_g$ là đồng liên tục đều. Và một nghiệm của $y' = f(t, y)$ với $|f| \le M$ có độ dốc nhiều nhất là $M$, nên các nghiệm của một phương trình như thế tạo thành một họ đồng liên tục đều. @sec:asc-peano dùng điều này.
+Với mỗi $g \in C[a, b]$ có $\lVert g \rVert_\infty \le 1$, hàm $F_g(x) = \int_a^x g$ thỏa $|F_g(x) - F_g(x')| \le |x - x'|$. Vậy họ các hàm $F_g$ là đồng liên tục đều. Và một nghiệm của $y' = f(t, y)$ với $|f| \le M$ có độ dốc nhiều nhất là $M$, nên các nghiệm của một phương trình như thế tạo thành một họ đồng liên tục đều. @sec:asc-peano dùng điều này.
 
 ## Các không gian compact
 
@@ -88,8 +88,6 @@ Không gian $K$ compact theo dãy (@thm:cpt-sequential-equivalence), nên một 
 
 ::: lean thm:asc-uniform-equicontinuity
 :::
-
-Họ $x^n$ cho thấy định lý cần tính đồng liên tục tại mỗi điểm của $K$, kể cả các điểm mà điều đó khó nhất. Trên $[0, q]$ với $q < 1$, các hàm này đồng liên tục, và do đó đồng liên tục đều.
 
 ::: check chk:asc-equicontinuous
 1. Họ tất cả các hàm hằng trên $\mathbb{R}$ có đồng liên tục không? Nó có bị chặn không?

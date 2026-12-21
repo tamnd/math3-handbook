@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.5pt" height="155.15pt" viewBox="0 0 298.5 155.15">
 <!-- figure g1-cplt-entourage from figs/G1/g1-cplt-entourage.py, function entourage; fig:cplt-entourage -->
-<metadata id="m3-figure">{"name": "g1-cplt-entourage", "source": "figs/G1/g1-cplt-entourage.py", "function": "entourage", "labels": ["fig:cplt-entourage"], "sha256": "fdaff5b721ad2d6c3e3eed1d3b4e1e94298b708d3e010504df0a51c4ef8e6ec2", "alt": "Two panels, each a unit square with its diagonal. Left: a shaded band of width epsilon on each side of the diagonal, labelled U, and a thick vertical segment through a point x on the bottom edge, the part of the vertical line at x inside the band, labelled U[x]. Right: the same band U lightly shaded, with a narrower band V of half the width darker inside it, and three points (x, y), (y, z) in V and (x, z) in U."}</metadata>
+<metadata id="m3-figure">{"name": "g1-cplt-entourage", "source": "figs/G1/g1-cplt-entourage.py", "function": "entourage", "labels": ["fig:cplt-entourage"], "sha256": "bb54dced9fbc625d1f4ea9c92a4c3921d74b86dc0e5dab65f17163025227fd5c", "alt": "Two panels, each a unit square with its diagonal. Left: a shaded band of width epsilon on each side of the diagonal, labelled U, and a thick vertical segment through a point x on the bottom edge, the part of the vertical line at x inside the band, labelled U[x]. Right: the same band U lightly shaded, with a narrower band V of half the width darker inside it, and three points (x, y), (y, z) in V and (x, z) in U."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -129,6 +129,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-5" x="196.723" y="73.146"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 230.37 59.74 L 219.01 59.74 C 218.46 59.74 218.02 60.18 218.02 60.73 L 218.02 66.5 C 218.02 67.04 218.46 67.49 219.01 67.49 L 230.37 67.49 C 230.91 67.49 231.36 67.04 231.36 66.5 L 231.36 60.73 C 231.36 60.18 230.91 59.74 230.37 59.74 Z M 230.37 59.74 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="219.508" y="64.842"/>
 <use xlink:href="#glyph-2-4" x="221.271" y="64.842"/>

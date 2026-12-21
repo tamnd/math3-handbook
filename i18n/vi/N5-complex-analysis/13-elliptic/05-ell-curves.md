@@ -1,12 +1,12 @@
 ---
 title: Đường cong eliptic và luật cộng
 source: content/N5-complex-analysis/13-elliptic/05-ell-curves.md
-source_hash: "35935eae"
+source_hash: "4c2ee438"
 translator: agent
 reviewed_by: ""
 ---
 
-Phương trình vi phân @eq:ell-differential-equation nói rằng điểm $(\wp(z), \wp'(z))$ nằm trên đường cong $y^2 = 4x^3 - g_2 x - g_3$. Mục này chứng tỏ rằng $z \mapsto (\wp(z), \wp'(z))$ đồng nhất xuyến $\mathbb{C}/\Lambda$ với đường cong này. Khi đó phép cộng các điểm trên xuyến trở thành một phép dựng hình học bằng các đường thẳng.
+Phương trình vi phân @eq:ell-differential-equation nói rằng điểm $(\wp(z), \wp'(z))$ nằm trên đường cong $y^2 = 4x^3 - g_2 x - g_3$. Mục này chứng tỏ rằng $z \mapsto (\wp(z), \wp'(z))$ đồng nhất xuyến $\mathbb{C}/\Lambda$ với đường cong này.
 
 ## Đường cong của một dàn
 
@@ -42,7 +42,7 @@ Với một dàn chữ nhật có $\omega_1 > 0$ và $\omega_2 \in i\mathbb{R}$,
 
 ## Định lý cộng
 
-Xuyến $\mathbb{C}/\Lambda$ là một nhóm với phép cộng. Ánh xạ $\Phi$ chuyển phép cộng này sang đường cong. Định lý tiếp theo cho các tọa độ của $\Phi(z + w)$ theo các tọa độ của $\Phi(z)$ và $\Phi(w)$.
+Ánh xạ $\Phi$ chuyển phép cộng của xuyến sang đường cong. Định lý tiếp theo cho các tọa độ của $\Phi(z + w)$ theo các tọa độ của $\Phi(z)$ và $\Phi(w)$.
 
 ::: theorem thm:ell-addition (Định lý cộng)
 Với $z, w \in \mathbb{C}$ sao cho $z, w, z + w \notin \Lambda$ và $\wp(z) \ne \wp(w)$,
@@ -79,7 +79,7 @@ Theo @prop:ell-torus-curve và chứng minh của @thm:ell-addition, phép dựn
 $$ \Phi(z + w) = \Phi(z) + \Phi(w) . $$ {#eq:ell-group-law}
 Vậy phép dựng dây cung biến $E$ thành một nhóm abel, và $\Phi$ là một đẳng cấu nhóm. Luật kết hợp là phần khó của một chứng minh đại số trực tiếp. Ở đây nó đến từ luật kết hợp trong $\mathbb{C}$. @exr:ell-group-law yêu cầu chứng minh đại số trong một trường hợp.
 
-Các công thức của phép dựng dây cung chỉ dùng các phép toán của trường. Vậy với $g_2$ và $g_3$ trong một trường $K$, các điểm của $E$ có tọa độ trong $K$ tạo thành một nhóm con. Với $K = \mathbb{Q}$, nhóm này là đối tượng của một phần lớn lý thuyết số. Các điểm có $y = 0$ là ba điểm $\Phi(\frac{\omega_1}{2})$, $\Phi(\frac{\omega_1 + \omega_2}{2})$, $\Phi(\frac{\omega_2}{2})$, và chúng có cấp $2$ trong nhóm.
+Các công thức của phép dựng dây cung chỉ dùng các phép toán của trường. Vậy với $g_2$ và $g_3$ trong một trường $K$, các điểm của $E$ có tọa độ trong $K$ tạo thành một nhóm con. Các điểm có $y = 0$ là ba điểm $\Phi(\frac{\omega_1}{2})$, $\Phi(\frac{\omega_1 + \omega_2}{2})$, $\Phi(\frac{\omega_2}{2})$, và chúng có cấp $2$ trong nhóm.
 
 ::: check chk:ell-curves
 Trên đường cong $y^2 = 4x^3 - 4x + 4$ của @fig:ell-addition: (a) kiểm tra rằng $g_2^3 - 27 g_3^2 \ne 0$; (b) dùng phép dựng dây cung để cộng $P = (0, 2)$ và $Q = (1, 2)$; (c) tìm các điểm $P \ne O$ có tọa độ thực và $P + P = O$.

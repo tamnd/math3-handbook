@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="102.44pt" viewBox="0 0 378.07 102.44">
 <!-- figure g2-cnq-focus-directrix from figs/G2/g2-cnq-focus-directrix.py, function focus_directrix; fig:cnq-focus-directrix -->
-<metadata id="m3-figure">{"name": "g2-cnq-focus-directrix", "source": "figs/G2/g2-cnq-focus-directrix.py", "function": "focus_directrix", "labels": ["fig:cnq-focus-directrix"], "sha256": "9ebaff95a5073eed2703a004bd26feb415176e1b63e166efe868e628bfa7b0a4", "alt": "Three panels, each with a vertical line d, a focus F to its right and a curve. A point P on the curve is joined to F and to its foot D on l. Left, ratio 1/2: a closed oval around F. Middle, ratio 1: an open curve around F. Right, ratio 2: a curve with two branches, one around F and one on the other side of l."}</metadata>
+<metadata id="m3-figure">{"name": "g2-cnq-focus-directrix", "source": "figs/G2/g2-cnq-focus-directrix.py", "function": "focus_directrix", "labels": ["fig:cnq-focus-directrix"], "sha256": "dfdc95fd21fcf75cdb09ffab31f6d3059d82dfc576ef6c1a419c8e8043a1fe89", "alt": "Three panels, each with a vertical line d, a focus F to its right and a curve. A point P on the curve is joined to F and to its foot D on l. Left, ratio 1/2: a closed oval around F. Middle, ratio 1: an open curve around F. Right, ratio 2: a curve with two branches, one around F and one on the other side of l."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -87,6 +87,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="81.62" y="50.7"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 101.01 17.63 L 94.69 17.63 C 94.14 17.63 93.7 18.07 93.7 18.62 L 93.7 25.46 C 93.7 26.01 94.14 26.45 94.69 26.45 L 101.01 26.45 C 101.55 26.45 102 26.01 102 25.46 L 102 18.62 C 102 18.07 101.55 17.63 101.01 17.63 Z M 101.01 17.63 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="95.181" y="24.949"/>
 </g>
@@ -129,6 +130,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="212.914" y="50.7"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 205.42 7 L 199.09 7 C 198.55 7 198.1 7.45 198.1 7.99 L 198.1 14.83 C 198.1 15.38 198.55 15.82 199.09 15.82 L 205.42 15.82 C 205.96 15.82 206.41 15.38 206.41 14.83 L 206.41 7.99 C 206.41 7.45 205.96 7 205.42 7 Z M 205.42 7 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="199.588" y="14.32"/>
 </g>
@@ -172,6 +174,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="344.179" y="51.603"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 340.98 4.94 L 334.66 4.94 C 334.11 4.94 333.67 5.39 333.67 5.93 L 333.67 12.77 C 333.67 13.32 334.11 13.77 334.66 13.77 L 340.98 13.77 C 341.53 13.77 341.98 13.32 341.98 12.77 L 341.98 5.93 C 341.98 5.39 341.53 4.94 340.98 4.94 Z M 340.98 4.94 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="335.157" y="12.262"/>
 </g>

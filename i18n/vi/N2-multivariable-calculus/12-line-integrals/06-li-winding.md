@@ -1,12 +1,12 @@
 ---
 title: Trường góc và số vòng quấn
 source: content/N2-multivariable-calculus/12-line-integrals/06-li-winding.md
-source_hash: "394829db"
+source_hash: "051cb0fa"
 translator: agent
 reviewed_by: ""
 ---
 
-Mục này nghiên cứu một trường trên mặt phẳng bỏ đi gốc tọa độ. Nó đóng nhưng không bảo toàn, nên nó cho thấy @thm:poincare-lemma cần một điều kiện về tập. Tích phân đường của nó dọc theo một đường cong đóng đếm số lần đường cong đi quanh gốc tọa độ. Số đếm này, số vòng quấn, là một số nguyên, và nó là một công cụ đầu tiên của tôpô.
+Trường góc trên mặt phẳng bỏ đi gốc tọa độ là đóng nhưng không bảo toàn, nên @thm:poincare-lemma cần một điều kiện về tập. Tích phân đường của nó dọc theo một đường cong đóng đếm số lần đường cong đi quanh gốc tọa độ. Số đếm này, số vòng quấn, là một số nguyên.
 
 ## Trường góc
 
@@ -36,7 +36,7 @@ Trường góc $\mathbf{A}$ là một trường đóng trên $\mathbb{R}^2 \setm
 Ở trên ta đã chứng tỏ rằng $\mathbf{A}$ đóng. Nếu $\mathbf{A}$ bảo toàn, thì tích phân đường của nó dọc theo mỗi đường cong đóng sẽ bằng 0 theo @thm:gradient-theorem. Theo @eq:li-angle-circle, tích phân đường của nó dọc theo đường tròn đơn vị bằng $2\pi$.
 :::
 
-Vậy @thm:poincare-lemma không đúng trên $\mathbb{R}^2 \setminus \{\mathbf{0}\}$, và lỗ tại gốc tọa độ là lý do. Trên một tập không có lỗ đó, trường có một hàm thế, và hàm thế là góc của tọa độ cực. Điều này giải thích tên gọi của trường.
+Vậy @thm:poincare-lemma không đúng trên $\mathbb{R}^2 \setminus \{\mathbf{0}\}$. Trên một tập không có lỗ đó, trường có một hàm thế, là góc của tọa độ cực, và điều này giải thích tên gọi của trường.
 
 ::: proposition prop:li-angle-potential (Góc là một hàm thế)
 Cho $U = \mathbb{R}^2 \setminus \{(x, 0) : x \le 0\}$ là mặt phẳng bỏ đi nửa âm của trục $x$ và gốc tọa độ. Mỗi điểm của $U$ có dạng $(r\cos\theta, r\sin\theta)$ với $r > 0$ và một $\theta \in (-\pi, \pi)$ duy nhất. Hàm $\theta \colon U \to (-\pi, \pi)$ thuộc lớp $C^1$, và $\nabla \theta = \mathbf{A}$ trên $U$.
@@ -46,7 +46,7 @@ Cho $U = \mathbb{R}^2 \setminus \{(x, 0) : x \le 0\}$ là mặt phẳng bỏ đi
 Tập $U$ mở và hình sao đối với $(1, 0)$: một đoạn thẳng từ $(1, 0)$ đến một điểm của $U$ chỉ có thể gặp trục $x$ tại điểm đầu của nó, hoặc nó nằm trên nửa dương của trục $x$. Theo @thm:poincare-lemma, $\mathbf{A}$ có một hàm thế $f$ trên $U$, và ta có thể chọn $f(1, 0) = 0$. Theo @thm:conservative-iff-path-independent, ta có thể tính $f(r\cos\theta, r\sin\theta)$ dọc theo một đường cong bất kỳ trong $U$ xuất phát từ $(1, 0)$. Đi dọc theo trục $x$ từ $(1, 0)$ đến $(r, 0)$, ở đó $\mathbf{A} = (0, 1/x)$ trực giao với đường đi, nên tích phân bằng 0. Rồi đi dọc theo cung $(r\cos s, r\sin s)$ từ $s = 0$ đến $s = \theta$, cung này nằm trong $U$ vì $|\theta| < \pi$. Trên cung, hàm dưới dấu tích phân bằng 1, như trong @eq:li-angle-circle, nên tích phân này bằng $\theta$. Do đó $f = \theta$, và $\theta$ thuộc lớp $C^1$ với $\nabla \theta = \mathbf{A}$.
 :::
 
-Cùng lập luận đó dùng được trên mặt phẳng bỏ đi một nửa đường thẳng đóng bất kỳ xuất phát từ gốc tọa độ, với góc được đo trong một khoảng thích hợp có độ dài $2\pi$. Vậy gần mỗi điểm của $\mathbb{R}^2 \setminus \{\mathbf{0}\}$, trường góc là gradient của một hàm góc. Không có hàm góc nào trên toàn bộ $\mathbb{R}^2 \setminus \{\mathbf{0}\}$: góc tăng thêm $2\pi$ dọc theo một đường tròn quanh gốc tọa độ, và nó không thể quay về giá trị ban đầu. Tích phân đường của $\mathbf{A}$ dọc theo một đường cong là tổng độ thay đổi của góc của điểm chuyển động, có tính dấu. Đây là nội dung của định lý tiếp theo.
+Cùng lập luận đó dùng được trên mặt phẳng bỏ đi một nửa đường thẳng đóng bất kỳ xuất phát từ gốc tọa độ, với góc được đo trong một khoảng thích hợp có độ dài $2\pi$. Vậy gần mỗi điểm của $\mathbb{R}^2 \setminus \{\mathbf{0}\}$, trường góc là gradient của một hàm góc.
 
 ## Số vòng quấn
 
@@ -83,7 +83,7 @@ Vậy $\mathbf{q}$ là hằng trên mỗi khúc, và vì nó liên tục, nó l�
 Đường cong đóng, nên $\boldsymbol{\gamma}(b) = \boldsymbol{\gamma}(a)$ và $(\cos\theta(b), \sin\theta(b)) = (\cos\theta_0, \sin\theta_0)$. Hai góc có cùng côsin và cùng sin thì sai khác nhau một bội nguyên của $2\pi$, nên $\theta(b) - \theta_0 = 2\pi k$ với $k \in \mathbb{Z}$. Nhưng $\theta(b) - \theta_0 = \oint_{\boldsymbol{\gamma}} \mathbf{A} \cdot d\mathbf{r}$, nên $w(\boldsymbol{\gamma}, \mathbf{0}) = k$.
 :::
 
-Hàm $\theta$ trong chứng minh là một góc liên tục dọc theo đường cong. Số vòng quấn là tổng độ thay đổi của nó chia cho $2\pi$. Với đường ốc sên của @fig:li-winding-number, nhìn từ $\mathbf{p}_1$, điểm chuyển động quay hai vòng quanh $\mathbf{p}_1$ trước khi trở lại.
+Hàm $\theta$ trong chứng minh là một góc liên tục dọc theo đường cong. Số vòng quấn là tổng độ thay đổi của nó chia cho $2\pi$.
 
 ::: proposition prop:li-winding-rules (Các quy tắc cho số vòng quấn)
 Cho $\boldsymbol{\gamma}$ là một đường cong đóng trơn từng khúc trong $\mathbb{R}^2$ và cho $\mathbf{p}$ là một điểm không nằm trên vết của nó.

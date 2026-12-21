@@ -10,7 +10,7 @@ The **inversive group** is the group of bijections of $\mathbb{C} \cup \{ \infty
 
 The group contains each isometry of the plane, since each isometry is a product of reflections (@thm:ipl-three-reflections). It also contains each dilation $z \mapsto k z$ with $k > 0$, since
 $$\iota_{0,\sqrt{k}}(\iota_{0,1}(z)) = \frac{k}{\overline{1 / \overline{z}}} = k z.$$
-So it contains all similarities, and many maps that are not similarities.
+So it contains all similarities.
 
 ## Two inversions
 
@@ -32,7 +32,7 @@ $$\frac{a z + b}{c z + d} = \frac{a}{c} - \frac{ad - bc}{c} \cdot \frac{1}{cz + 
 which is a similarity, then $w \mapsto 1/w$, then a similarity. An anti-Möbius map is a Möbius map after the reflection $z \mapsto \overline{z}$. By @thm:pdh-inversion-angles each inversion reverses the orientation, so a product of an even number keeps it.
 :::
 
-So the inversive group has two cosets of the subgroup of Möbius maps, as the isometries of the plane have the direct and the opposite ones. Each map of the group sends generalized circles to generalized circles (@thm:pdh-inversion-circles) and keeps angles (@thm:pdh-inversion-angles).
+Each map of the group sends generalized circles to generalized circles (@thm:pdh-inversion-circles) and keeps angles (@thm:pdh-inversion-angles).
 
 ::: example ex:pdh-two-inversions (Two concentric inversions)
 Inversion in $|z| = 1$ and then in $|z| = 2$ gives $z \mapsto 4 z$. Inversion in $|z| = 1$ and then in the line $\operatorname{Re} z = 1/2$, whose reflection is $z \mapsto 1 - \overline{z}$, gives $z \mapsto 1 - 1/z = (z - 1)/z$. This map has the matrix with the rows $(1, -1)$ and $(1, 0)$, and the trace $1$. Its cube is $-I$, so it has order $3$, and it permutes $0$, $\infty$ and $1$ in a cycle.

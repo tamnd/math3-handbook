@@ -1,20 +1,20 @@
 ---
 title: "Ghi chú"
 source: content/N4-ordinary-differential-equations/10-lyapunov/notes.md
-source_hash: "bb89d030"
+source_hash: "e95893ec"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Aleksandr Lyapunov bảo vệ luận án tiến sĩ về bài toán tổng quát của tính ổn định của chuyển động vào năm 1892, bằng tiếng Nga. Một bản tiếng Pháp ra đời năm 1907, và bản dịch tiếng Anh của A. T. Fuller từ bản tiếng Pháp ra đời năm 1992 [@lyapunov1992]. Lyapunov nghiên cứu một chuyển động cho trước của một hệ cơ học và các chuyển động bị nhiễu xuất phát gần nó, theo các độ lệch $x_1, \dots, x_n$ so với chuyển động cho trước. Ông đưa ra hai phương pháp. Phương pháp thứ nhất khai triển các nghiệm thành chuỗi và gần với tuyến tính hóa của Chương 9. Phương pháp thứ hai, chủ đề của chương này, dùng một hàm $V$ của các độ lệch và dấu của đạo hàm của nó dọc theo các phương trình. Nó chứng minh tính ổn định mà không cần giải các phương trình. Lyapunov chứng minh các định lý về tính ổn định, về tính ổn định tiệm cận và về tính không ổn định bằng những hàm như vậy, và ông chỉ ra rằng một hệ tuyến tính có các nghiệm đặc trưng với phần thực âm thì có một hàm bậc hai loại này. @exr:lyap-lyapunov-paper đọc các kết quả này.
+Aleksandr Lyapunov bảo vệ luận án tiến sĩ về bài toán tổng quát của tính ổn định của chuyển động vào năm 1892, bằng tiếng Nga. Một bản tiếng Pháp ra đời năm 1907, và bản dịch tiếng Anh của A. T. Fuller từ bản tiếng Pháp ra đời năm 1992 [@lyapunov1992]. Lyapunov nghiên cứu một chuyển động cho trước của một hệ cơ học và các chuyển động bị nhiễu xuất phát gần nó, theo các độ lệch $x_1, \dots, x_n$ so với chuyển động cho trước. Ông đưa ra hai phương pháp. Phương pháp thứ nhất khai triển các nghiệm thành chuỗi và gần với tuyến tính hóa của Chương 9. Phương pháp thứ hai, chủ đề của chương này, dùng một hàm $V$ của các độ lệch và dấu của đạo hàm của nó dọc theo các phương trình. Lyapunov chứng minh các định lý về tính ổn định, về tính ổn định tiệm cận và về tính không ổn định bằng những hàm như vậy, và ông chỉ ra rằng một hệ tuyến tính có các nghiệm đặc trưng với phần thực âm thì có một hàm bậc hai loại này. @exr:lyap-lyapunov-paper đọc các kết quả này.
 
 Ý tưởng đằng sau phương pháp thứ hai còn cũ hơn. Một cực tiểu của thế năng của một hệ cơ học không có ma sát là một điểm cân bằng ổn định, vì năng lượng được bảo toàn. Đây là trường hợp của @prop:lyap-hamiltonian với năng lượng đóng vai trò $H$. Lyapunov thay năng lượng bằng một hàm bất kỳ có các dấu phù hợp.
 
 Định lý của Mục 10.7 mang tên Nikolai Chetaev, người đã thay điều kiện của Lyapunov trên toàn bộ lân cận điểm cân bằng bằng một điều kiện trên một miền $G$. @cor:lyap-lasalle-asymptotic thường được gọi theo tên Evgenii Barbashin và Nikolai Krasovskii. Krasovskii cũng tìm ra hàm $\lVert \mathbf{f} \rVert^2$ của @exr:lyap-krasovskii.
 
-Joseph LaSalle công bố nguyên lý bất biến vào năm 1960 [@lasalle1960]. Ông chứng minh rằng một nghiệm bị chặn mà dọc theo nó $V$ không tăng thì dần tới tập bất biến lớn nhất trong tập nơi $\dot V$ triệt tiêu, và ông dùng điều này để ước lượng các miền hút. Nguyên lý này loại bỏ việc phải có một hàm Lyapunov chặt trong nhiều bài toán của cơ học và kỹ thuật, nơi ma sát chỉ tác động lên một số biến, như ở con lắc tắt dần. @exr:lyap-lasalle-paper đọc bài báo của ông.
+Joseph LaSalle công bố nguyên lý bất biến vào năm 1960 [@lasalle1960]. Ông dùng nó để ước lượng các miền hút. Nguyên lý này loại bỏ việc phải có một hàm Lyapunov chặt trong nhiều bài toán của cơ học và kỹ thuật, nơi ma sát chỉ tác động lên một số biến, như ở con lắc tắt dần. @exr:lyap-lasalle-paper đọc bài báo của ông.
 
 ## Đi tiếp từ đây
 

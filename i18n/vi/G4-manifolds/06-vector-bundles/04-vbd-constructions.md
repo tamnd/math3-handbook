@@ -1,12 +1,12 @@
 ---
 title: Phân thớ mới từ phân thớ cũ
 source: content/G4-manifolds/06-vector-bundles/04-vbd-constructions.md
-source_hash: "bd7c1f0a"
+source_hash: "49966683"
 translator: agent
 reviewed_by: ""
 ---
 
-Đại số tuyến tính tạo ra các không gian vectơ mới từ các không gian cũ: tổng, đối ngẫu, tích tensor và không gian các ánh xạ tuyến tính. Mỗi phép toán này cũng áp dụng được cho phân thớ, theo từng thớ. Cách làm luôn như nhau. Ta áp dụng phép toán cho từng thớ và cho các hàm chuyển, và @thm:vbd-cocycle cho cấu trúc trơn.
+Đại số tuyến tính tạo ra các không gian vectơ mới từ các không gian cũ: tổng, đối ngẫu, tích tensor và không gian các ánh xạ tuyến tính. Mỗi phép toán này cũng áp dụng được cho phân thớ. Ta áp dụng nó cho từng thớ và cho các hàm chuyển, và @thm:vbd-cocycle cho cấu trúc trơn.
 
 ## Phân thớ con
 
@@ -25,13 +25,13 @@ Cho $E$ và $F$ là các phân thớ vectơ trên $M$ có hạng $k$ và $l$. **
 $$ \begin{pmatrix} g_{\alpha\beta} & 0 \\ 0 & h_{\alpha\beta} \end{pmatrix} . $$ {#eq:vbd-sum-transition}
 :::
 
-Các ma trận khối thỏa @eq:vbd-cocycle vì mỗi khối thỏa nó, nên @thm:vbd-cocycle áp dụng được. Ta luôn có thể dùng cùng một phủ cho cả hai phân thớ: lấy các giao $U_\alpha \cap V_\beta$ của hai phủ. Các tầm thường hóa $\Phi_\alpha \oplus \Psi_\alpha$ đồng nhất $E_p \oplus F_p$ với $\mathbb{R}^k \times \mathbb{R}^l$, và các hàm chuyển của chúng là @eq:vbd-sum-transition. Tên gọi này nhắc đến Whitney, người mở đầu việc nghiên cứu các phân thớ cầu năm 1935.
+Các ma trận khối thỏa @eq:vbd-cocycle vì mỗi khối thỏa nó, nên @thm:vbd-cocycle áp dụng được. Ta luôn có thể dùng cùng một phủ cho cả hai phân thớ: lấy các giao $U_\alpha \cap V_\beta$ của hai phủ. Các tầm thường hóa $\Phi_\alpha \oplus \Psi_\alpha$ đồng nhất $E_p \oplus F_p$ với $\mathbb{R}^k \times \mathbb{R}^l$, và các hàm chuyển của chúng là @eq:vbd-sum-transition.
 
 ::: example ex:vbd-sum-tangent-normal (Tiếp xúc cộng pháp)
 Cho $\nu$ là phân thớ đường thẳng con $\{ (p, cp) : p \in S^2, c \in \mathbb{R} \}$ của $S^2 \times \mathbb{R}^3$. Mỗi thớ $\mathbb{R}^3$ là tổng trực giao $T_pS^2 \oplus \mathbb{R}p$. Vậy $S^2 \times \mathbb{R}^3$ là tổng Whitney của $TS^2$ và $\nu$. Phân thớ đường thẳng $\nu$ tầm thường, với khung toàn cục $p \mapsto (p, p)$.
 :::
 
-Điều bất ngờ là kết quả sau. Một phân thớ không tầm thường có thể trở thành tầm thường khi ta cộng thêm vào nó một phân thớ tầm thường.
+Một phân thớ không tầm thường có thể trở thành tầm thường khi ta cộng thêm vào nó một phân thớ tầm thường.
 
 ::: proposition prop:vbd-ts2-sum (Phân thớ tiếp xúc của S^2 cộng một đường thẳng)
 Ánh xạ
@@ -57,7 +57,7 @@ Cho $E$ và $F$ có các hàm chuyển $g_{\alpha\beta}$ và $h_{\alpha\beta}$ t
 2. Tích tensor $E \otimes F$ có các thớ $E_p \otimes F_p$, [[tensor-product|tích tensor]] của các thớ, và các hàm chuyển $g_{\alpha\beta} \otimes h_{\alpha\beta}$, các tích Kronecker.
 3. Phân thớ $\mathrm{Hom}(E, F)$ có các thớ $\mathrm{Hom}(E_p, F_p)$, và các hàm chuyển của nó biến một ma trận cỡ $l \times k$ là $A$ thành $h_{\alpha\beta} A g_{\alpha\beta}^{-1}$.
 
-Mỗi họ này là một đối chu trình, vì phép toán tương thích với phép nhân: $(g g')^{-1 \mathsf T} = g^{-1 \mathsf T} g'^{-1 \mathsf T}$, và $(g \otimes h)(g' \otimes h') = gg' \otimes hh'$. Phân thớ đối tiếp xúc là đối ngẫu của phân thớ tiếp xúc: $T^*M = (TM)^*$. Với các hàm chuyển @eq:tgt-change-components của $TM$, quy tắc $(g^{-1})^{\mathsf T}$ cho phép đổi các thành phần của một đối vectơ. Đẳng cấu quen thuộc $V^* \otimes W \to \mathrm{Hom}(V, W)$, $\lambda \otimes w \mapsto \lambda(\cdot) w$, không phụ thuộc vào cơ sở, nên nó cho một đẳng cấu $E^* \otimes F \cong \mathrm{Hom}(E, F)$. Một lát cắt của $\mathrm{Hom}(E, F)$ là một đồng cấu phân thớ $E \to F$ trên ánh xạ đồng nhất. Chương 7 dùng các cách dựng này để xây dựng các phân thớ tensor của $M$.
+Mỗi họ này là một đối chu trình, vì phép toán tương thích với phép nhân: $(g g')^{-1 \mathsf T} = g^{-1 \mathsf T} g'^{-1 \mathsf T}$, và $(g \otimes h)(g' \otimes h') = gg' \otimes hh'$. Phân thớ đối tiếp xúc là đối ngẫu của phân thớ tiếp xúc: $T^*M = (TM)^*$. Với các hàm chuyển @eq:tgt-change-components của $TM$, quy tắc $(g^{-1})^{\mathsf T}$ cho phép đổi các thành phần của một đối vectơ. Đẳng cấu quen thuộc $V^* \otimes W \to \mathrm{Hom}(V, W)$, $\lambda \otimes w \mapsto \lambda(\cdot) w$, không phụ thuộc vào cơ sở, nên nó cho một đẳng cấu $E^* \otimes F \cong \mathrm{Hom}(E, F)$. Một lát cắt của $\mathrm{Hom}(E, F)$ là một đồng cấu phân thớ $E \to F$ trên ánh xạ đồng nhất.
 
 Với các phân thớ đường thẳng, các hàm chuyển là các số khác không, và chúng giao hoán với nhau. Khi đó $L \otimes L'$ có các hàm chuyển $g_{\alpha\beta} h_{\alpha\beta}$, và $L^*$ có các hàm chuyển $1/g_{\alpha\beta}$. Với dải Möbius, $g_{12} = \pm 1$, nên $E_1 \otimes E_1$ có hàm chuyển $1$ và tầm thường (@exr:vbd-line-bundles).
 

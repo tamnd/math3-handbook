@@ -2,7 +2,7 @@
 title: Style and the linters
 ---
 
-A library of 2.4 million lines written by hundreds of people stays readable only if it has one style. Mathlib has a style guide, and most of its rules are checked by programs called *linters*, which run on each pull request. Some linters run as you type, and others run on demand with the command `#lint`. This section shows the rules that a reader of Mathlib meets first.
+A library of 2.4 million lines written by hundreds of people stays readable only if it has one style. Mathlib has a style guide, and most of its rules are checked by programs called *linters*, which run on each pull request. Some linters run as you type, and others run on demand with the command `#lint`.
 
 ## Rules of form
 
@@ -123,7 +123,7 @@ The date says when the old name may go. A project that moves to a new version of
 
 Mathlib states each fact once, in its most general form, in the lowest file where the statement makes sense. The fact `a < b → a ≤ b` is `le_of_lt` for each preorder, in the folder `Order`, not one theorem for `ℕ`, one for `ℤ` and one for `ℝ`. A user with `h : (2 : ℝ) < 3` writes `h.le`, and the class instances of Chapter 4 find the preorder of `ℝ`. Two copies of one fact would split the theorems built on them, and each user would have to know both.
 
-A reviewer asks of a new theorem: is it already in the library, maybe in a more general form? Is its file low enough for all the files that need it? Does it import more than it needs? The last question is the reason for `assert_not_exists` (Section 5.3).
+A reviewer asks of a new theorem: is it already in the library, maybe in a more general form? Is its file low enough for all the files that need it? Does it import more than it needs?
 
 ::: check chk:mlib-style
 1. Why does `#lint` report an error, not a warning?

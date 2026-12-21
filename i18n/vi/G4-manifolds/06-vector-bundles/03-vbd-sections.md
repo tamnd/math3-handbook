@@ -1,7 +1,7 @@
 ---
 title: Lát cắt và khung
 source: content/G4-manifolds/06-vector-bundles/03-vbd-sections.md
-source_hash: "d62375f7"
+source_hash: "548aba3c"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,8 +26,6 @@ Một bản đồ $(U, (x^i))$ cho khung địa phương $\partial/\partial x^1,
 Một phân thớ vectơ $E$ hạng $k$ trên $M$ là một **phân thớ tầm thường** nếu nó đẳng cấu với tích $M \times \mathbb{R}^k$, tức là nếu nó có một tầm thường hóa toàn cục. Ta viết $\varepsilon^k$ cho phân thớ tích $M \times \mathbb{R}^k$.
 :::
 
-Định lý tiếp theo biến câu hỏi về tính tầm thường thành một câu hỏi về lát cắt.
-
 ::: theorem thm:vbd-frame-trivial (Khung và tầm thường hóa)
 Cho $E$ là một phân thớ vectơ hạng $k$ trên $M$, và $U \subseteq M$ là một tập mở. Với mỗi khung địa phương $s_1, \dots, s_k$ trên $U$, có đúng một tầm thường hóa địa phương $\Phi$ trên $U$ với $\Phi(s_i(p)) = (p, \mathbf{e}_i)$. Nói riêng, $E$ tầm thường khi và chỉ khi nó có một khung toàn cục.
 :::
@@ -36,7 +34,7 @@ Cho $E$ là một phân thớ vectơ hạng $k$ trên $M$, và $U \subseteq M$ l
 Cho $F \colon U \times \mathbb{R}^k \to \pi^{-1}(U)$ là ánh xạ $F(p, c) = \sum_i c^i s_i(p)$. Nó tuyến tính trên mỗi thớ và là một song ánh, vì các $s_i(p)$ là một cơ sở của $E_p$. Nó trơn: trong một tầm thường hóa địa phương $\Psi$ trên một tập $V \subseteq U$, với $\Psi(s_i(p)) = (p, \sigma_i(p))$, nó có dạng $(p, c) \mapsto (p, S(p) c)$, trong đó $S(p)$ là ma trận có các cột $\sigma_i(p)$. Vậy $F$ là một đồng cấu phân thớ trên $U$, là đẳng cấu trên mỗi thớ, và theo @lem:vbd-fibrewise-iso nó là một đẳng cấu phân thớ. Nghịch đảo $\Phi = F^{-1}$ của nó là một tầm thường hóa địa phương với $\Phi(s_i(p)) = (p, \mathbf{e}_i)$, và điều kiện này xác định $\Phi$ trên mỗi thớ nhờ tính tuyến tính. Ngược lại, một tầm thường hóa toàn cục $\Phi$ cho khung toàn cục $\Phi^{-1}(p, \mathbf{e}_i)$ của @ex:vbd-coordinate-frame.
 :::
 
-Vậy một phân thớ đường thẳng là tầm thường đúng khi nó có một lát cắt trơn không có không điểm. Theo @ex:vbd-mobius-section, dải Möbius không có lát cắt như vậy, và như ta đã biết, nó không tầm thường.
+Vậy một phân thớ đường thẳng là tầm thường đúng khi nó có một lát cắt trơn không có không điểm. Theo @ex:vbd-mobius-section, dải Möbius không có lát cắt như vậy, và nó không tầm thường.
 
 ## Đa tạp khả song
 
@@ -62,7 +60,7 @@ Nhân ra: $iq = x_1 i - x_2 + x_3 ij + x_4 ik = -x_2 + x_1 i - x_4 j + x_3 k$, v
 Khung $X_1, X_2, X_3$ của @prop:vbd-ts3-trivial tại tám điểm của một đường tròn Hopf của $S^3$, vẽ trong $\mathbb{R}^3$ bằng phép chiếu nổi từ $(0, 0, 0, 1)$. Các mũi tên của $X_1$ tiếp xúc với đường tròn. Dọc theo đường tròn, khung xoay, nhưng nó vẫn là một cơ sở tại mỗi điểm.
 :::
 
-Cùng cách dựng đó với các octonion cho thấy $S^7$ khả song. Một định lý năm 1958, của Bott và Milnor và của Kervaire, nói rằng $S^0$, $S^1$, $S^3$ và $S^7$ là các mặt cầu khả song duy nhất. Chương 12 chỉ ra rằng mọi nhóm Lie đều khả song, nhờ các trường bất biến trái. Mặt cầu $S^2$ không khả song.
+Cùng cách dựng đó với các octonion cho thấy $S^7$ khả song. Một định lý năm 1958, của Bott và Milnor và của Kervaire, nói rằng $S^0$, $S^1$, $S^3$ và $S^7$ là các mặt cầu khả song duy nhất. Mặt cầu $S^2$ không khả song.
 
 ::: theorem thm:vbd-ts2-nontrivial (Phân thớ tiếp xúc của S^2)
 Phân thớ tiếp xúc $TS^2$ không tầm thường: không có hai trường vectơ trơn nào trên $S^2$ tạo thành một cơ sở của $T_pS^2$ tại mỗi điểm $p$.
@@ -82,4 +80,4 @@ Một trường vectơ trơn $X$ trên $S^2$ không có không điểm sẽ cho 
 
 ## Một chứng minh đầu tiên từ G3 {#sec:vbd-sections-g3 link=G3}
 
-G3 đã chứng minh [[hairy-ball-theorem|định lý quả cầu lông]] (@thm:ggb-hairy-ball): mỗi trường vectơ trên một mặt compact định hướng $S$ với $\chi(S) \ne 0$ đều có một không điểm, và $S^2$ là một mặt như vậy. Định lý này suy ra từ [[poincare-hopf-theorem|định lý Poincaré-Hopf]] (@thm:ggb-poincare-hopf), vì tổng các chỉ số của các không điểm bằng [[euler-characteristic|đặc trưng Euler]] $\chi(S^2) = 2 \ne 0$. Cùng với nhận xét sau @thm:vbd-ts2-nontrivial, điều này cho một chứng minh đầu tiên rằng $TS^2$ không tầm thường: trường thứ nhất của một khung toàn cục sẽ không có không điểm. Cùng lập luận đó chỉ ra rằng phân thớ tiếp xúc của một mặt compact định hướng với $\chi \ne 0$ không tầm thường. Mặt xuyến, với $\chi = 0$, là khả song. Chương 10 chứng minh rằng mọi trường trên một mặt cầu chẵn chiều $S^{2k}$ đều có một không điểm, bằng bậc của một ánh xạ.
+G3 đã chứng minh [[hairy-ball-theorem|định lý quả cầu lông]] (@thm:ggb-hairy-ball): mỗi trường vectơ trên một mặt compact định hướng $S$ với $\chi(S) \ne 0$ đều có một không điểm, và $S^2$ là một mặt như vậy. Định lý này suy ra từ [[poincare-hopf-theorem|định lý Poincaré-Hopf]] (@thm:ggb-poincare-hopf), vì tổng các chỉ số của các không điểm bằng [[euler-characteristic|đặc trưng Euler]] $\chi(S^2) = 2 \ne 0$. Cùng với nhận xét sau @thm:vbd-ts2-nontrivial, điều này cho một chứng minh đầu tiên rằng $TS^2$ không tầm thường: trường thứ nhất của một khung toàn cục sẽ không có không điểm. Cùng lập luận đó chỉ ra rằng phân thớ tiếp xúc của một mặt compact định hướng với $\chi \ne 0$ không tầm thường.

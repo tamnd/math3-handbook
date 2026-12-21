@@ -1,0 +1,9 @@
+key: lax2002
+type: book
+authors: [Peter D. Lax]
+title: Functional Analysis
+publisher: Wiley-Interscience, New York
+year: 2002
+isbn: 978-0-471-55604-6
+open: false
+note: A graduate text. Chapters 28 to 30 treat compact symmetric operators in Hilbert space, examples from integral and differential operators, the singular values, the trace class with the trace formula, and the Hilbert-Schmidt class.

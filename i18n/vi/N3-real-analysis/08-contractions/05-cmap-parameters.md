@@ -1,12 +1,12 @@
 ---
 title: Sự phụ thuộc vào dữ liệu
 source: content/N3-real-analysis/08-contractions/05-cmap-parameters.md
-source_hash: "671416f3"
+source_hash: "337b0057"
 translator: agent
 reviewed_by: ""
 ---
 
-Dữ liệu của một phương trình hiếm khi được biết chính xác. Một giá trị ban đầu đo được, một hệ số đã làm tròn hay một bước tính của máy tính đều làm phương trình thay đổi một chút. Một định lý tồn tại hữu ích cũng nên nói rằng khi đó nghiệm chỉ thay đổi một chút. Với một ánh xạ co, điều này gần như có sẵn nhờ cận hậu nghiệm.
+Dữ liệu của một phương trình hiếm khi được biết chính xác, nên một định lý tồn tại hữu ích cũng nên nói rằng khi dữ liệu thay đổi một chút thì nghiệm chỉ thay đổi một chút. Với một ánh xạ co, điều này gần như có sẵn nhờ cận hậu nghiệm.
 
 ::: proposition prop:cmap-parameter (Điểm bất động phụ thuộc vào một tham số)
 Cho $X$ là một không gian mêtric đầy đủ không rỗng, cho $P$ là một không gian mêtric, và cho $f \colon X \times P \to X$. Cho $0 \le L < 1$, và giả sử:
@@ -26,7 +26,7 @@ và ánh xạ $\mu \mapsto p(\mu)$ liên tục. Nếu $d(f(x, \mu), f(x, \nu)) \
 ::: lean prop:cmap-parameter
 :::
 
-Mệnh đề cần một hằng số $L$ chung cho mọi tham số. Thiếu điều đó, điểm bất động có thể nhảy. Trên $[0, 1]$, ánh xạ $x \mapsto \mu x$ có điểm bất động $0$ khi $0 \le \mu < 1$, và mọi điểm đều bất động khi $\mu = 1$.
+Thiếu một hằng số $L$ chung cho mọi tham số, điểm bất động có thể nhảy. Trên $[0, 1]$, ánh xạ $x \mapsto \mu x$ có điểm bất động $0$ khi $0 \le \mu < 1$, và mọi điểm đều bất động khi $\mu = 1$.
 
 ## Giá trị ban đầu và vế phải
 

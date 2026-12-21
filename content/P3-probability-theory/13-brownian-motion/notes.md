@@ -8,7 +8,7 @@ Louis Bachelier modelled prices on the Paris exchange by a limit of fair games i
 
 ## Where it goes
 
-P4 constructs Brownian motion in general, proves the strong Markov property, the reflection principle for the motion itself, Blumenthal's law and Donsker's theorem, and studies Lévy processes and diffusions. Stochastic calculus builds Itô's integral on @thm:brown-quadratic-variation. P7 uses the Brownian bridge for the Kolmogorov-Smirnov test, P8 studies suprema of Gaussian processes, and N16 studies the shift on the Wiener measure.
+P4 constructs Brownian motion in general, proves the strong Markov property, the reflection principle for the motion itself, Blumenthal's law and Donsker's theorem, and gives a first look at Lévy processes. P6 builds Itô's integral on @thm:brown-quadratic-variation and studies diffusions. P7 uses the Brownian bridge for the Kolmogorov-Smirnov test, P8 studies suprema of Gaussian processes, and N16 studies the shift on the Wiener measure.
 
 ## Further reading
 

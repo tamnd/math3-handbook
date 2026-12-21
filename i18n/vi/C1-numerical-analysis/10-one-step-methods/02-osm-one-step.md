@@ -1,7 +1,7 @@
 ---
 title: Phương pháp một bước
 source: content/C1-numerical-analysis/10-one-step-methods/02-osm-one-step.md
-source_hash: "334bb1fd"
+source_hash: "cbf49b7a"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,8 +29,6 @@ ys = append(ys, step(f, t, ys[k], h))
 return axpy(y, h, f(t, y)) // y_{n+1} = y_n + h f(t_n, y_n)
 ```
 
-Cùng đoạn mã đó giải một hệ trong $\mathbb{R}^{n}$: $y$ là một slice, và $f$ trả về một slice mới.
-
 ## Sai số địa phương và sai số toàn cục
 
 Sai số của một phương pháp có hai phần, như N1 đã thấy với phương pháp Euler. Mỗi bước tạo ra một sai số mới, vì bước đó không đi đúng theo nghiệm. Và mỗi bước mang theo các sai số trước đó, vì nó xuất phát từ $y_n$ chứ không từ $y(t_n)$. Phần thứ nhất được đo bằng cách đặt nghiệm vào phương pháp.
@@ -41,7 +39,7 @@ $$ \tau_{n + 1} = y(t_{n + 1}) - y(t_n) - h \, \Phi(t_n, y(t_n); h) . $$ {#eq:os
 **Sai số toàn cục** tại bước $n$ là $e_n = y(t_n) - y_n$.
 :::
 
-Vậy $\tau_{n + 1}$ là sai số của một bước xuất phát trên nghiệm. Một số sách chia nó cho $h$; ta không làm vậy. Với phương pháp Euler, định lý Taylor cho $\tau_{n + 1} = \frac{1}{2} h^{2} y''(\xi)$ trong trường hợp vô hướng, như trong chứng minh của @prop:euler-method-error. Với một hệ, điều tương tự đúng cho từng thành phần, mỗi thành phần với điểm $\xi$ riêng của nó, nên $\lvert \tau_{n + 1} \rvert \le \frac{1}{2} h^{2} \max \lvert y'' \rvert$ theo chuẩn max.
+Với phương pháp Euler, định lý Taylor cho $\tau_{n + 1} = \frac{1}{2} h^{2} y''(\xi)$ trong trường hợp vô hướng, như trong chứng minh của @prop:euler-method-error. Với một hệ, điều tương tự đúng cho từng thành phần, mỗi thành phần với điểm $\xi$ riêng của nó, nên $\lvert \tau_{n + 1} \rvert \le \frac{1}{2} h^{2} \max \lvert y'' \rvert$ theo chuẩn max.
 
 @fig:osm-local-global cho thấy hai phần kết hợp với nhau thế nào cho phương pháp Euler trên $y' = y$ với bốn bước $h = 0.25$. Qua mỗi điểm $(t_n, y_n)$ có một nghiệm của phương trình, $y_n e^{t - t_n}$. Bước đi từ $y_n$ lệch khỏi nghiệm này một lượng bằng sai số địa phương $y_n (e^{h} - 1 - h)$. Sau đó nghiệm qua điểm mới mang bước nhảy này đến $t = 1$, và trên đường đi bước nhảy tăng theo thừa số $e^{1 - t_{n + 1}}$. Bốn bước nhảy được mang đến là $0.072$, $0.070$, $0.068$ và $0.066$, và tổng của chúng là sai số toàn cục $e - 1.25^{4} = 0.277$.
 
@@ -104,7 +102,7 @@ Cận này thường quá lớn. @fig:osm-gronwall so sánh nó với sai số t
 Phương pháp Euler với $h = 0.01$ cho $y' = y \cos t$, $y(0) = 1$. Sai số thật $\lvert y(t_n) - y_n \rvert$ (màu nhấn) và cận $(K h / 2L)(e^{L t_n} - 1)$ của @thm:osm-convergence với $K = e$ và $L = 1$ (màu đen), trên thang lôgarit. Sai số luôn dưới $0.05$, và cận đạt $300$ tại $t = 10$.
 :::
 
-Định lý này vẫn là công cụ đúng. Nó cho thấy bậc của sai số địa phương quyết định bậc của sai số toàn cục, và nó không cần tính chất đặc biệt nào của $f$. Với một bài toán mà các nghiệm xích lại gần nhau, chẳng hạn $y' = -50 y$, thừa số $e^{L t}$ là một ước lượng quá lớn, và Chương 12 cho các cận tốt hơn.
+Với một bài toán mà các nghiệm xích lại gần nhau, chẳng hạn $y' = -50 y$, thừa số $e^{L t}$ là một ước lượng quá lớn, và Chương 12 cho các cận tốt hơn.
 
 ## Sai số làm tròn
 

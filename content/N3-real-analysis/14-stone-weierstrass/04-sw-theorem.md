@@ -17,7 +17,7 @@ Let $K$ have at least two points, and let $L = \overline A$. By @prop:sw-closure
 ::: lean thm:sw-stone-weierstrass
 :::
 
-The proof has three steps: the iteration for $\sqrt t$, the algebra of @lem:sw-two-points, and the compactness argument of @thm:sw-lattice. The first step uses particular polynomials of one variable, not Weierstrass's theorem. So we get a third proof of that theorem.
+The proof uses the iteration for $\sqrt t$, with particular polynomials of one variable, and not Weierstrass's theorem. So we get a third proof of that theorem.
 
 ::: example ex:sw-weierstrass-again (Polynomials, again)
 On $K = [a, b]$ the polynomials form an algebra that contains $1$ and the injective function $x$. By @thm:sw-stone-weierstrass they are dense in $C[a, b]$. On $[0, 1]$ the even polynomials are dense too, since they contain $1$ and the injective function $x^2$. Each $f \in C[0, 1]$ is a uniform limit of polynomials in $x^2$.
@@ -27,7 +27,7 @@ On $K = [a, b]$ the polynomials form an algebra that contains $1$ and the inject
 The Lipschitz functions on $K$ form an algebra by @ex:sw-algebras. It contains the constants, and for $x \ne y$ the function $d(\cdot, x)$ is Lipschitz and separates $x$ from $y$. So each continuous function on a compact metric space is a uniform limit of Lipschitz functions.
 :::
 
-The conditions of the theorem cannot be weakened. If $A$ does not separate the points $x$ and $y$, or if all functions of $A$ vanish at $x$, then $A$ is not dense, as @sec:sw-algebras showed. In these cases the closure of $A$ is still described by the theorem, as @exr:sw-vanishing-point shows for an algebra that vanishes at one point.
+When a condition fails, the theorem still describes the closure of $A$, as @exr:sw-vanishing-point shows for an algebra that vanishes at one point.
 
 ::: pitfall pit:sw-compact
 The theorem needs a compact space $K$. On $\mathbb{R}$ the polynomials form an algebra that contains $1$ and $x$, but they are not dense in the space $C_b(\mathbb{R})$ of the bounded continuous functions. A polynomial $p$ with $\lVert \sin - p \rVert_\infty < 1$ would be bounded on $\mathbb{R}$, hence constant, say $p = c$. Then $|\sin x - c| < 1$ at $x = \pi/2$ and at $x = -\pi/2$, so $c > 0$ and $c < 0$.

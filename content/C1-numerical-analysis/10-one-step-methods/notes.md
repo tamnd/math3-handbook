@@ -16,4 +16,4 @@ Chapter 11 builds multistep methods, which use several earlier values in place o
 
 ## Other books
 
-Hairer, Nørsett and Wanner [@hairer1993] is the standard reference on nonstiff problems, with the order conditions, the theory of trees and the step size control in full. Butcher [@butcher2016] treats Runge-Kutta methods in depth, by the founder of their modern theory. Iserles [@iserles2009] and Süli and Mayers [@suli2003] give short and clear introductions at the level of this chapter. Hairer, Lubich and Wanner [@hairer2006] is the book on geometric integration and symplectic methods.
+Hairer, Nørsett and Wanner [@hairer1993] is the standard reference on nonstiff problems, with the order conditions, the theory of trees and the step size control in full. Butcher [@butcher2016] treats Runge-Kutta methods in depth. Iserles [@iserles2009] and Süli and Mayers [@suli2003] give short and clear introductions at the level of this chapter. Hairer, Lubich and Wanner [@hairer2006] is the book on geometric integration and symplectic methods.

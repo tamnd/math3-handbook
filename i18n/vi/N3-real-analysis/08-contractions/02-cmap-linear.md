@@ -1,7 +1,7 @@
 ---
 title: Phương trình tuyến tính và chuỗi Neumann
 source: content/N3-real-analysis/08-contractions/02-cmap-linear.md
-source_hash: "71996405"
+source_hash: "07ad2170"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Các số hạng của một chuỗi hội tụ dần tới $0$, nên $\lVert T^
 
 Chuỗi $\sum_k T^k$ là **chuỗi Neumann** của $T$. Đó là chuỗi cấp số nhân $1/(1 - t) = \sum t^k$, với một toán tử thay cho số $t$. Các tổng riêng của nó là các bước lặp ở trên, nên @prop:cmap-a-posteriori cho một cận sai số cho chúng. Điều kiện $\sum \lVert T^k \rVert < \infty$ yếu hơn $\lVert T \rVert < 1$. @sec:cmap-integral-equations dùng nó cho các toán tử có lũy thừa co lại nhanh, trong khi bản thân toán tử không nhỏ.
 
-Mệnh đề cũng cho thấy một toán tử bị chặn gần một toán tử khả nghịch thì khả nghịch. Sự kiện này trở lại trong Chương 11, trong chứng minh định lý hàm ngược.
+Chương 11 dùng hệ quả sau trong chứng minh định lý hàm ngược.
 
 ::: corollary cor:cmap-invertible-open (Thay đổi nhỏ vẫn giữ được nghịch đảo)
 Cho $V$ là một không gian Banach, và cho $A \in L(V)$ có một nghịch đảo bị chặn. Nếu $B \in L(V)$ thỏa mãn $\lVert B - A \rVert < 1/\lVert A^{-1} \rVert$, thì $B$ cũng có một nghịch đảo bị chặn.
@@ -66,7 +66,7 @@ Từ $(0, 0)$, các bước lặp là $(2.25, 1.8)$, $(1.8, 0.9)$, $(2.025, 1.08
 Các bước lặp Jacobi của hệ $4x + y = 9$, $2x + 5y = 9$ từ gốc tọa độ. Hai đường thẳng là các tập nghiệm của hai phương trình, và chúng cắt nhau tại $(2, 1)$. Các bước lặp nhảy luân phiên sang hai phía của nghiệm, và khoảng cách tới nghiệm co lại theo một hệ số nhiều nhất là $\tfrac25$ ở mỗi bước.
 :::
 
-Mỗi bước lặp cần một phép nhân $R$ với một vectơ. Với một hệ lớn có ít phần tử khác không trên mỗi hàng, một bước rất rẻ, rẻ hơn nhiều so với khử Gauss. Phương pháp Gauss-Seidel dùng mỗi giá trị mới ngay khi biết nó. Phương pháp này cũng hội tụ với các ma trận chéo trội ngặt (@exr:cmap-jacobi-practice).
+Với một hệ lớn có ít phần tử khác không trên mỗi hàng, một bước lặp rẻ hơn nhiều so với khử Gauss. Phương pháp Gauss-Seidel dùng mỗi giá trị mới ngay khi biết nó. Phương pháp này cũng hội tụ với các ma trận chéo trội ngặt (@exr:cmap-jacobi-practice).
 
 ::: check chk:cmap-linear
 1. Tìm chuỗi Neumann của ma trận $T$ có các hàng $(0, a)$ và $(0, 0)$, và nghịch đảo của $I - T$. Chuỗi hội tụ với những $a$ nào?

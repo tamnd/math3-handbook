@@ -1,7 +1,7 @@
 ---
 title: Hiệp phương sai và hệ số tương quan
 source: content/P1-probability/07-joint-distributions/05-jd-covariance.md
-source_hash: "fe541b5f"
+source_hash: "4cc33c36"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Gieo hai con xúc xắc. Gọi $X$ là số trên con xúc xắc đỏ và $S$ l
 
 ## Kỳ vọng của một tích
 
-Chương 4 đã hứa quy tắc $\mathbb{E}[XY] = \mathbb{E}[X] \, \mathbb{E}[Y]$ cho các biến độc lập. Bây giờ ta chứng minh nó bằng phần 1 của @thm:exp-general-agrees.
+Chương 4 đã hứa quy tắc $\mathbb{E}[XY] = \mathbb{E}[X] \, \mathbb{E}[Y]$ cho các biến độc lập.
 
 ::: theorem thm:expectation-product-independent (Kỳ vọng của tích các biến độc lập)
 Cho $X$ và $Y$ độc lập và khả tích. Khi đó $XY$ khả tích, và
@@ -35,7 +35,7 @@ Kết hợp với @prop:jd-functions-independent, ta cũng có $\mathbb{E}[g(X) 
 
 ## Hiệp phương sai
 
-Hiệu $\mathbb{E}[XY] - \mathbb{E}[X] \, \mathbb{E}[Y]$ đo mức độ $X$ và $Y$ cách xa quy tắc này. Nó bằng 0 với các biến độc lập.
+Hiệu $\mathbb{E}[XY] - \mathbb{E}[X] \, \mathbb{E}[Y]$ đo mức độ $X$ và $Y$ cách xa quy tắc này.
 
 ::: definition def:covariance (Hiệp phương sai)
 Cho $X$ và $Y$ có mômen bậc hai hữu hạn, $\mathbb{E}[X^2] < \infty$ và $\mathbb{E}[Y^2] < \infty$. **Hiệp phương sai** của $X$ và $Y$ là
@@ -75,8 +75,6 @@ Theo phần 2 và phần 3 của @prop:jd-covariance-rules, áp dụng ở mỗi
 $$ \operatorname{Var}\Big( \sum_i X_i \Big) = \operatorname{Cov}\Big( \sum_i X_i, \sum_j X_j \Big) = \sum_{i} \sum_{j} \operatorname{Cov}(X_i, X_j) . $$
 Các số hạng với $i = j$ là các phương sai. Các số hạng với $i \ne j$ đi theo cặp, $\operatorname{Cov}(X_i, X_j) = \operatorname{Cov}(X_j, X_i)$. Các biến độc lập thì không tương quan theo phần 4 của @prop:jd-covariance-rules.
 :::
-
-Với hai biến: $\operatorname{Var}(X + Y) = \operatorname{Var}(X) + \operatorname{Var}(Y) + 2 \operatorname{Cov}(X, Y)$. Phương sai của một tổng chỉ phụ thuộc vào phân phối đồng thời thông qua hiệp phương sai.
 
 ::: example ex:jd-negative-binomial-variance (Phương sai của phân phối nhị thức âm)
 Cho $N_r$ là lần thử của lần thành công thứ $r$ trong các phép thử độc lập với xác suất thành công $p$, sao cho $N_r \sim \operatorname{NegBin}(r, p)$. Theo @ex:jd-geometric-gaps, $N_r = G_1 + \cdots + G_r$ với các $G_i \sim \operatorname{Geom}(p)$ độc lập, và mỗi biến có phương sai $(1 - p)/p^2$ (@prop:dl-geometric-mean-variance). Theo @thm:variance-of-sum,
@@ -121,7 +119,7 @@ Cho $X$ và $Y$ có mômen bậc hai hữu hạn và phương sai dương. Khi �
 Áp dụng @thm:cauchy-schwarz-expectation cho $X' = X - \mathbb{E}[X]$ và $Y' = Y - \mathbb{E}[Y]$. Ta được $\operatorname{Cov}(X, Y)^2 \le \operatorname{Var}(X) \operatorname{Var}(Y)$, nên $\rho^2 \le 1$. Nếu $|\rho| = 1$ thì dấu bằng xảy ra, nên $Y' = t X'$ với xác suất 1 với $t$ nào đó (ở đây $b \ne 0$ trong định lý, vì $\operatorname{Var}(Y) > 0$). Khi đó $Y = tX + (\mathbb{E}[Y] - t\,\mathbb{E}[X])$, và $\operatorname{Cov}(X, Y) = t \operatorname{Var}(X)$ có cùng dấu với $t$. Ngược lại, nếu $Y = aX + b$ thì $\operatorname{Cov}(X, Y) = a \operatorname{Var}(X)$ và $\operatorname{Var}(Y) = a^2 \operatorname{Var}(X)$, nên $\rho = a / |a|$.
 :::
 
-Với con xúc xắc và tổng, $\operatorname{Var}(S) = 2 \cdot \frac{35}{12}$ và $\rho(X, S) = \frac{35/12}{\sqrt{35/12 \cdot 35/6}} = \frac{1}{\sqrt2} \approx 0.71$. @fig:jd-correlation-gallery cho thấy các đám điểm với một số hệ số tương quan khác nhau. Hệ số tương quan đo mức độ gần của đám điểm với một đường thẳng. Nó không đo hệ số góc của đường thẳng.
+Với con xúc xắc và tổng, $\operatorname{Var}(S) = 2 \cdot \frac{35}{12}$ và $\rho(X, S) = \frac{35/12}{\sqrt{35/12 \cdot 35/6}} = \frac{1}{\sqrt2} \approx 0.71$. @fig:jd-correlation-gallery cho thấy các đám điểm với một số hệ số tương quan khác nhau. Hệ số tương quan đo mức độ gần của đám điểm với một đường thẳng, chứ không đo hệ số góc của đường thẳng.
 
 ::: figure fig:jd-correlation-gallery {fig=p1-correlation-gallery width=1}
 200 cặp mô phỏng từ các phân phối chuẩn hai chiều (@sec:jd-bivariate-normal) với các hệ số tương quan $-0.9$, $-0.5$, $0$, $0.5$ và $0.9$. $|\rho|$ càng gần 1 thì đám điểm càng gần một đường thẳng. Dấu cho biết hướng của đường thẳng.

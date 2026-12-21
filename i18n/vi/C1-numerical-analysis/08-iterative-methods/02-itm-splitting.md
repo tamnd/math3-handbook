@@ -1,12 +1,12 @@
 ---
 title: Phép tách và sự hội tụ
 source: content/C1-numerical-analysis/08-iterative-methods/02-itm-splitting.md
-source_hash: "cb60436a"
+source_hash: "7829afaa"
 translator: agent
 reviewed_by: ""
 ---
 
-Giả sử ta có một phỏng đoán $x$ cho nghiệm của $Ax = b$, và một ma trận $M$ gần với $A$ nhưng dễ nghịch đảo, chẳng hạn đường chéo của $A$. Phần dư $r = b - Ax$ đo xem phỏng đoán còn cách việc giải được hệ bao xa. Sai số $e = x^{*} - x$ là nghiệm của $Ae = r$. Ta không giải được hệ này, vì nó khó như hệ ban đầu. Nhưng ta giải được $M d = r$ và lấy $x + d$ làm phỏng đoán tiếp theo. Nếu $M = A$, cách này cho đáp án sau một bước. Nếu $M$ chỉ gần với $A$, ta lặp lại. Đây là ý tưởng đằng sau mọi phương pháp của hai mục tiếp theo.
+Giả sử ta có một phỏng đoán $x$ cho nghiệm của $Ax = b$, và một ma trận $M$ gần với $A$ nhưng dễ nghịch đảo, chẳng hạn đường chéo của $A$. Phần dư $r = b - Ax$ đo xem phỏng đoán còn cách việc giải được hệ bao xa. Sai số $e = x^{*} - x$ là nghiệm của $Ae = r$. Thay vào đó, ta giải $M d = r$ và lấy $x + d$ làm phỏng đoán tiếp theo. Nếu $M = A$, cách này cho đáp án sau một bước. Nếu $M$ chỉ gần với $A$, ta lặp lại.
 
 ## Phép tách
 
@@ -49,7 +49,7 @@ $$ \rho(G) = \frac{\lambda_n - \lambda_1}{\lambda_n + \lambda_1} = \frac{\kappa 
 Vậy $1 - \rho \approx 2/\kappa$. Với bài toán mẫu khi $m = 64$, trong đó $\kappa \approx 1{,}712$, mười chữ số cần khoảng $2.3 \cdot 10 \cdot 1{,}712 / 2 \approx 20{,}000$ bước.
 :::
 
-Ví dụ này cho thấy chủ đề của chương. Với một phép lặp đơn giản, khoảng cách $1 - \rho$ có bậc $1/\kappa$, và với bài toán mẫu, $\kappa \approx 0.4/h^{2}$. Chia đôi $h$ thì nhân số ẩn với 4 và nhân số bước với 4.
+Với một phép lặp đơn giản, khoảng cách $1 - \rho$ có bậc $1/\kappa$, và với bài toán mẫu, $\kappa \approx 0.4/h^{2}$. Chia đôi $h$ thì nhân số ẩn với 4 và nhân số bước với 4.
 
 ::: pitfall pit:itm-transient
 Bán kính phổ chỉ mô tả hành vi về lâu dài. Một ma trận với $\rho(G) < 1$ có thể làm sai số tăng trong nhiều bước trước khi nó giảm. Với

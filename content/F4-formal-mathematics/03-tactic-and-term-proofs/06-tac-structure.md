@@ -2,7 +2,7 @@
 title: Structured proofs
 ---
 
-A proof of ten lines can be read as a list. A proof of fifty lines needs a structure: the reader must see which facts are proved, in which order, and where each case ends. Lean has tools for this, and they are the same tools that a proof on paper uses: named steps, a reduction of the goal, and cases. This section shows them, and the rules of layout that Mathlib follows.
+A proof of ten lines can be read as a list. A proof of fifty lines needs a structure: the reader must see which facts are proved, in which order, and where each case ends. Lean has tools for this, and they are the same tools that a proof on paper uses: named steps, a reduction of the goal, and cases.
 
 ## Named steps: have and suffices
 
@@ -119,8 +119,6 @@ Mathlib keeps a style for proofs, and its rules make a long proof easier to read
 - A name for each hypothesis that the proof uses later, given at the place where it appears: in `intro`, `obtain`, `case` or `have`.
 - A `have` with its type for each fact that a reader needs to know, and `suffices` when a reduction of the goal is the idea.
 - No `show_term` or `exact?` left in a finished proof.
-
-A proof that follows these rules is longer than a proof that does not, by a few lines. But each line says one thing, and the infoview is needed only to check a step, not to find out what the proof does.
 
 ::: check chk:tac-structure
 1. Rewrite the `suffices` proof above with `have` in the place of `suffices`.

@@ -1,7 +1,7 @@
 ---
 title: Các ứng dụng
 source: content/N3-real-analysis/14-stone-weierstrass/06-sw-applications.md
-source_hash: "b3460dc7"
+source_hash: "2bacf549"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Không gian $\ell^\infty$ các dãy bị chặn là không gian $C_b(\mathbb{N})
 
 ## Mômen
 
-Các số $\int_a^b g(x) x^k \, dx$ với $k = 0, 1, 2, \dots$ là các mômen của $g$. Chúng xác định một hàm liên tục.
+Các số $\int_a^b g(x) x^k \, dx$ với $k = 0, 1, 2, \dots$ là các mômen của $g$.
 
 ::: proposition prop:sw-moments (Một hàm liên tục được xác định bởi các mômen của nó)
 Cho $g \in C[a, b]$ với $\int_a^b g(x) x^k \, dx = 0$ với mọi $k \ge 0$. Khi đó $g = 0$.
@@ -58,8 +58,6 @@ Vậy $\int_a^b g^2 = 0$. Nếu $g(x_0) \ne 0$ tại một $x_0$ nào đó, hàm
 Cho $C[0, \infty]$ là không gian các hàm liên tục $f$ trên $[0, \infty)$ có giới hạn hữu hạn $f(\infty)$ tại $\infty$, với chuẩn $\lVert f \rVert_\infty = \sup_{x \ge 0} |f(x)|$. Phép đổi biến $t = e^{-x}$ biến $[0, \infty)$ lên $(0, 1]$. Với $f \in C[0, \infty]$, đặt $g(t) = f(-\ln t)$ với $0 < t \le 1$ và $g(0) = f(\infty)$. Khi đó $g \in C[0, 1]$, và $\lVert g \rVert_\infty = \lVert f \rVert_\infty$. Các đa thức theo $t$ tương ứng với các tổng hàm mũ
 $$ \sum_{k=0}^{n} c_k e^{-kx} . $$
 Theo định lý Weierstrass cho $g$, mỗi $f \in C[0, \infty]$ là giới hạn đều trên $[0, \infty)$ của các tổng hàm mũ. @exr:sw-exponentials dùng điều này cho các tích phân $\int_0^\infty f(x) e^{-sx} \, dx$.
-
-Trong mỗi ứng dụng trên, công việc là kiểm tra hai điều kiện về các điểm. Định lý không cho công thức nào cho các hàm xấp xỉ và không cho tốc độ hội tụ nào. Mục tiếp theo tìm xấp xỉ tốt nhất với một bậc cho trước.
 
 ::: check chk:sw-applications
 1. Chứng minh rằng $\{ (x, y) : x^2 + y^2 \le 1 \}$ compact, và nêu tên một đại số trù mật trong không gian các hàm liên tục trên tập này.

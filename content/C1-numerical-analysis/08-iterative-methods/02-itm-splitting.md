@@ -2,7 +2,7 @@
 title: Splittings and convergence
 ---
 
-Suppose we have a guess $x$ for the solution of $Ax = b$, and a matrix $M$ that is close to $A$ but easy to invert, such as the diagonal of $A$. The residual $r = b - Ax$ measures how far the guess is from solving the system. The error $e = x^{*} - x$ solves $Ae = r$. We cannot solve this system, since it is as hard as the first one. But we can solve $M d = r$ and take $x + d$ as the next guess. If $M = A$, this gives the answer in one step. If $M$ is only close to $A$, we repeat. This is the idea behind every method of the next two sections.
+Suppose we have a guess $x$ for the solution of $Ax = b$, and a matrix $M$ that is close to $A$ but easy to invert, such as the diagonal of $A$. The residual $r = b - Ax$ measures how far the guess is from solving the system. The error $e = x^{*} - x$ solves $Ae = r$. Instead we solve $M d = r$ and take $x + d$ as the next guess. If $M = A$, this gives the answer in one step. If $M$ is only close to $A$, we repeat.
 
 ## Splittings
 
@@ -45,7 +45,7 @@ $$ \rho(G) = \frac{\lambda_n - \lambda_1}{\lambda_n + \lambda_1} = \frac{\kappa 
 So $1 - \rho \approx 2/\kappa$. For the model problem with $m = 64$, where $\kappa \approx 1{,}712$, ten digits take about $2.3 \cdot 10 \cdot 1{,}712 / 2 \approx 20{,}000$ steps.
 :::
 
-The example shows the theme of the chapter. For a simple iteration the gap $1 - \rho$ is of the order $1/\kappa$, and for the model problem $\kappa \approx 0.4/h^{2}$. Halving $h$ multiplies the number of unknowns by 4 and the number of steps by 4.
+For a simple iteration the gap $1 - \rho$ is of the order $1/\kappa$, and for the model problem $\kappa \approx 0.4/h^{2}$. Halving $h$ multiplies the number of unknowns by 4 and the number of steps by 4.
 
 ::: pitfall pit:itm-transient
 The spectral radius describes the long run only. A matrix with $\rho(G) < 1$ can make the error grow for many steps before it shrinks. For

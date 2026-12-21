@@ -2,7 +2,7 @@
 title: Gradient and Hamiltonian systems
 ---
 
-For most systems a Lyapunov function is hard to find. Two large classes of systems come with one. In a gradient system the field points down the slope of a function $V$, so $V$ decreases along every solution. In a Hamiltonian system the field runs along the level sets of a function $H$, so $H$ stays constant. The pendulum belongs to the second class, and friction moves it towards the first.
+Two large classes of systems come with a Lyapunov function. In a gradient system the field points down the slope of a function $V$, so $V$ decreases along every solution. In a Hamiltonian system the field runs along the level sets of a function $H$, so $H$ stays constant. The pendulum belongs to the second class, and friction moves it towards the first.
 
 ## Gradient systems
 
@@ -54,7 +54,7 @@ The gradient system of $V = x_1^4 - 2 x_1^2 + x_2^2$. The level curves of $V$ ar
 
 ## Hamiltonian systems
 
-Let $n = 2m$, and write $\mathbf{x} = (\mathbf{u}, \mathbf{v})$ with $\mathbf{u}, \mathbf{v} \in \mathbb{R}^m$. In mechanics $\mathbf{u}$ holds the positions and $\mathbf{v}$ the momenta. Let
+Let $n = 2m$, and write $\mathbf{x} = (\mathbf{u}, \mathbf{v})$ with $\mathbf{u}, \mathbf{v} \in \mathbb{R}^m$. Let
 $$ J = \begin{pmatrix} 0 & I \\ -I & 0 \end{pmatrix} , $$
 with the $m \times m$ blocks $0$ and $I$. Then $J^{\mathsf T} = -J$.
 
@@ -100,8 +100,6 @@ At $\mathbf{0}$ the linearization is $x_1' = x_2$, $x_2' = x_1$, with the eigenv
 ::: figure fig:lyap-hamiltonian {fig=n4-lyap-hamiltonian width=1.0}
 The Hamiltonian system of $H = \frac12 x_2^2 + \frac14 x_1^4 - \frac12 x_1^2$. The orbits are the level curves $H = -0.2$ and $-0.1$ inside the two wells and $H = 0.15$ and $0.6$ around both. They run clockwise. The figure eight $H = 0$ (accent) consists of the saddle at $\mathbf{0}$ and two orbits that tend to it as $t \to \infty$ and as $t \to -\infty$.
 :::
-
-Friction turns a Hamiltonian system into a system with a decreasing $H$. For the damped pendulum of @ex:lyap-damped-pendulum, $\dot H = -b x_2^2$, and the stable equilibrium becomes asymptotically stable.
 
 ::: pitfall pit:lyap-euler-energy (A numerical method can change the stability)
 A computed orbit of a Hamiltonian system need not keep $H$ constant. For $x_1' = x_2$, $x_2' = -x_1$, one step of Euler's method with the step $h$ maps $(x_1, x_2)$ to $(x_1 + h x_2, x_2 - h x_1)$. A short computation gives $(x_1 + h x_2)^2 + (x_2 - h x_1)^2 = (1 + h^2)(x_1^2 + x_2^2)$. So the computed points spiral outwards, and the stable center looks unstable. The classical Runge-Kutta method (@alg:foe-rk4) changes $H$ much less, but it does not keep it exactly either. Check the value of $H$ along a computed orbit before you trust a picture of it.

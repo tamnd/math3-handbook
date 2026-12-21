@@ -1,12 +1,12 @@
 ---
 title: Những gì nằm phía trước
 source: content/D1-discrete-mathematics/16-asymptotics/07-what-lies-beyond.md
-source_hash: "cb6a89f9"
+source_hash: "e6fc43b6"
 translator: agent
 reviewed_by: ""
 ---
 
-Sắp xếp trộn thực hiện $O(n \log n)$ phép so sánh. Liệu một phương pháp khéo hơn có thể làm tốt hơn không? Để trả lời một câu hỏi như vậy, ta phải nói về mọi thuật toán cùng một lúc, kể cả những thuật toán chưa ai tìm ra. Với sắp xếp bằng so sánh thì điều này làm được, và câu trả lời là không. Với nhiều bài toán khác, câu hỏi còn mở, và mục này kết thúc bằng câu hỏi nổi tiếng nhất trong số đó.
+Sắp xếp trộn thực hiện $O(n \log n)$ phép so sánh. Liệu một phương pháp khéo hơn có thể làm tốt hơn không? Để trả lời một câu hỏi như vậy, ta phải nói về mọi thuật toán cùng một lúc, kể cả những thuật toán chưa ai tìm ra. Với sắp xếp bằng so sánh thì điều này làm được, và câu trả lời là không. Với nhiều bài toán khác, câu hỏi còn mở.
 
 ## Cây quyết định
 
@@ -54,9 +54,9 @@ Lý thuyết độ phức tạp làm cho sự khác biệt này trở nên chín
 
 Một cách tô màu bằng 3 màu là một chứng chỉ cho “đồ thị này tô được bằng 3 màu”: để kiểm tra nó, bạn xét mỗi cạnh một lần. Một chu trình Hamilton là một chứng chỉ cho “đồ thị này có một chu trình Hamilton”. Vậy cả hai bài toán đều nằm trong NP. Mọi bài toán trong P cũng nằm trong NP, vì thuật toán có thể kiểm tra một câu trả lời có mà không cần chứng chỉ nào.
 
-Năm 1971, S. Cook chứng minh rằng một số bài toán trong NP là những bài toán khó nhất [@cook1971]: nếu một trong số chúng nằm trong P, thì mọi bài toán trong NP đều nằm trong P. Những bài toán như vậy được gọi là [NP-đầy đủ]{.idx}. Một năm sau, R. Karp chỉ ra rằng 21 bài toán nổi tiếng là NP-đầy đủ [@karp1972], trong đó có bài toán tô màu đồ thị bằng 3 màu và bài toán chu trình Hamilton. Ngày nay người ta biết thêm hàng nghìn bài toán như vậy.
+Năm 1971, S. Cook chứng minh rằng một số bài toán trong NP là những bài toán khó nhất [@cook1971]: nếu một trong số chúng nằm trong P, thì mọi bài toán trong NP đều nằm trong P. Những bài toán như vậy được gọi là [NP-đầy đủ]{.idx}. Một năm sau, R. Karp chỉ ra rằng 21 bài toán nổi tiếng là NP-đầy đủ [@karp1972], trong đó có bài toán tô màu đồ thị bằng 3 màu và bài toán chu trình Hamilton.
 
-P có bằng NP hay không là câu hỏi còn mở. Phần lớn các nhà nghiên cứu tin rằng P khác NP, tức là không bài toán NP-đầy đủ nào có thuật toán chạy trong thời gian đa thức. Viện Toán học Clay treo giải thưởng một triệu đô la cho một chứng minh theo hướng nào cũng được. C2 Thuật toán trình bày các lớp này với các mô hình tính toán chính xác, và chứng minh rằng các bài toán là NP-đầy đủ.
+P có bằng NP hay không là câu hỏi còn mở. Phần lớn các nhà nghiên cứu tin rằng P khác NP, tức là không bài toán NP-đầy đủ nào có thuật toán chạy trong thời gian đa thức. C2 Thuật toán trình bày các lớp này với các mô hình tính toán chính xác, và chứng minh rằng các bài toán là NP-đầy đủ.
 
 ::: check chk:asy-beyond
 1. $\lceil \log_2 n! \rceil$ bằng bao nhiêu với $n = 6$? Sắp xếp trộn có đạt được nó không?

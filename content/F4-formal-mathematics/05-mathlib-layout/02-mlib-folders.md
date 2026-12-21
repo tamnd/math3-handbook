@@ -33,7 +33,7 @@ The chapters of A1 on the left, joined to the folders of Mathlib that hold their
 
 ## The module of a name
 
-The documentation of Mathlib on the web has a page for each module, and each declaration on the page has a link to its source. In Lean, the environment knows the module of each declaration. This function asks for it:
+In Lean, the environment knows the module of each declaration. This function asks for it:
 
 ```lean
 open Lean in

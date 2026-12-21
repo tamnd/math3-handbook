@@ -54,7 +54,7 @@ H_IN = 2.3
 def opening(c):
     top = 13
     c.view(-2.5, 66, -top - 1.5, top + 1.5)
-    c.axes(0, 63, -top, top, xlabel="t", ylabel="y", xticks=[20, 40, 60], yticks=[-10, -5, 5, 10])
+    c.axes(0, 63, -top, top, xlabel="t", ylabel="y", xticks=[20, 40, 60], yticks=[-10, -5, 5, 10], halo=True)
     env = np.exp(ICPT + SLOPE * TS[::40])
     c.path([(float(t), float(e)) for t, e in zip(TS[::40], env)], color="muted", width=style.CTRL)
     c.path([(float(t), -float(e)) for t, e in zip(TS[::40], env)], color="muted", width=style.CTRL)

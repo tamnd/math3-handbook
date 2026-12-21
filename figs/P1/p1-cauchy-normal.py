@@ -40,12 +40,12 @@ def cauchy_normal(a, b):
     a.function(cauchy, -5, 5, color="accent", width=style.CURVE)
     a.label((1.2, normal(1.2)), r"\text{normal}", pos="above right", size="scriptsize")
     a.label((3.2, cauchy(3.2)), r"\text{Cauchy}", pos="above", size="scriptsize")
-    a.axes(-5, 5, 0, 0.45, xlabel="x", ylabel="", xticks=[-4, -2, 0, 2, 4], yticks=[0.1, 0.2, 0.3, 0.4], zero="")
+    a.axes(-5, 5, 0, 0.45, xlabel="x", ylabel="", xticks=[-4, -2, 0, 2, 4], yticks=[0.1, 0.2, 0.3, 0.4], zero="", halo=True)
     a.caption = "the densities"
     b.function(lambda x: math.log10(tail_n(x)), 0, 6, color="muted", width=style.VECTOR, dash="dashed")
     b.function(lambda x: math.log10(tail_c(x)), 0, 6, color="accent", width=style.CURVE)
     b.label((3.3, math.log10(tail_n(3.3))), r"\text{normal}", pos="left", size="scriptsize")
     b.label((4.5, math.log10(tail_c(4.5))), r"\text{Cauchy}", pos="above", size="scriptsize")
     b.axes(0, 6, -9, 0, xlabel="x", ylabel="", xticks=[1, 2, 3, 4, 5, 6], yticks=[-9, -6, -3, 0],
-           yticklabels=[r"10^{-9}", r"10^{-6}", r"10^{-3}", "1"], origin=(0, -9), zero="")
+           yticklabels=[r"10^{-9}", r"10^{-6}", r"10^{-3}", "1"], origin=(0, -9), zero="", halo=True)
     b.caption = r"$\mathbb{P}(\lvert X \rvert > x)$, log scale"

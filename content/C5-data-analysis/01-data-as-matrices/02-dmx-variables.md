@@ -14,7 +14,7 @@ Let a categorical variable take values in a set of $k$ levels $\{1, \ldots, k\}$
 
 Each row of $E$ has exactly one entry 1, so $E \mathbf{1} = \mathbf{1}$. The column sums count the items at each level. For the 342 penguins and the island, the column sums are 167 for Biscoe, 124 for Dream and 51 for Torgersen. All three distances between two rows of $E$ in different levels are $\sqrt 2$, so the encoding puts no level nearer to another.
 
-The columns of $E$ are the [[indicator-variable|indicator variables]] of the levels. P2 used them as regressors and warned against a full set of them next to an intercept (@pit:ols-dummy-trap). Here is the statement in full.
+The columns of $E$ are the [[indicator-variable|indicator variables]] of the levels. P2 used them as regressors and warned against a full set of them next to an intercept (@pit:ols-dummy-trap).
 
 ::: proposition prop:dmx-one-hot-rank (The rank of a one-hot encoding)
 Let $E \in \{0, 1\}^{n \times k}$ be a one-hot encoding in which each of the $k$ levels occurs at least once. Then $E$ has rank $k$, and the matrix $[\mathbf{1} \ E]$ with $k + 1$ columns also has rank $k$. If we delete any one column of $E$, the matrix $[\mathbf{1} \ E']$ that remains has rank $k$, so its $k$ columns are independent.

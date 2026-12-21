@@ -35,11 +35,11 @@ Các đường cong $E_2$ và $E_3$ có hạng 0, và các điểm hữu tỉ c�
 :::
 
 ::: proof
-Các cặp qua được phép thử thực lập thành một nhóm $G$, và ảnh của $\delta$ là một nhóm con của $G$. Cho $H$ là nhóm con gồm bốn ảnh của $O$, $T_1$, $T_2$, $T_3$. Chúng phân biệt, vì mỗi $\delta(T_i)$ có một tọa độ khác 1. Nếu ảnh lớn hơn $H$, nó chứa trọn một lớp ghép $gH \neq H$, và nói riêng chứa một đại diện tùy ta chọn.
+Các cặp qua được phép thử thực lập thành một nhóm $G$, và ảnh của $\delta$ là một nhóm con của $G$. Cho $H$ là nhóm con gồm bốn ảnh của $O$, $T_1$, $T_2$, $T_3$. Chúng phân biệt, vì mỗi $\delta(T_i)$ có một tọa độ khác 1. Nếu ảnh lớn hơn $H$, nó chứa trọn một lớp kề $gH \neq H$, và nói riêng chứa một đại diện tùy ta chọn.
 
-Với $n = 2$ các ứng viên có $d_1, d_2 \in \{\pm 1, \pm 2\}$, nên $G$ có 8 phần tử, và $H = \{(1, 1), (-1, -2), (2, 2), (-2, -1)\}$. Lớp ghép còn lại chứa $(1, 2)$, và @sec:tdsc-local đã chứng tỏ rằng $C_{1,2}$ không có điểm 2-adic.
+Với $n = 2$ các ứng viên có $d_1, d_2 \in \{\pm 1, \pm 2\}$, nên $G$ có 8 phần tử, và $H = \{(1, 1), (-1, -2), (2, 2), (-2, -1)\}$. Lớp kề còn lại chứa $(1, 2)$, và @sec:tdsc-local đã chứng tỏ rằng $C_{1,2}$ không có điểm 2-adic.
 
-Với $n = 3$, $d_1 \in \{\pm 1, \pm 3\}$ và $d_2 \in \{\pm 1, \pm 2, \pm 3, \pm 6\}$, nên $G$ có 16 phần tử. Ở đây $H = \{(1, 1), (-1, -3), (3, 2), (-3, -6)\}$, và ba lớp ghép còn lại chứa $(1, 2)$, $(1, 3)$ và $(1, 6)$. Phủ $C_{1, k}$ là
+Với $n = 3$, $d_1 \in \{\pm 1, \pm 3\}$ và $d_2 \in \{\pm 1, \pm 2, \pm 3, \pm 6\}$, nên $G$ có 16 phần tử. Ở đây $H = \{(1, 1), (-1, -3), (3, 2), (-3, -6)\}$, và ba lớp kề còn lại chứa $(1, 2)$, $(1, 3)$ và $(1, 6)$. Phủ $C_{1, k}$ là
 $$ u^2 - kv^2 = 3t^2 , \qquad u^2 - kw^2 = -3t^2 . $$
 Lấy một nghiệm nguyên thủy trên $\mathbb{Z}_2$, và nhắc lại rằng các bình phương đồng dư 0, 1 hoặc 4 modulo 8.
 
@@ -47,7 +47,7 @@ Lấy một nghiệm nguyên thủy trên $\mathbb{Z}_2$, và nhắc lại rằn
 - $k = 3$. Các giá trị của $u^2 - 3v^2$ modulo 8 là 0, 1, 4, 5 và 6, nên $t$ chẵn. Khi đó $u^2 - 3v^2 \equiv 0 \pmod 4$ buộc $u$ và $v$ chẵn, và tương tự $w$.
 - $k = 6$. Các giá trị của $u^2 - 6w^2$ modulo 8 là 0, 1, 2, 3, 4 và 6, không bao giờ là $-3 \equiv 5$, nên $t$ chẵn. Khi đó $u^2 \equiv 2v^2 \pmod 4$ buộc $u$ chẵn rồi $v$ chẵn, và tương tự $w$.
 
-Vậy không lớp ghép nào khác $H$ gặp ảnh, và $r = 0$. Phần xoắn có cấp là ước của 4, điều này kết thúc chứng minh.
+Vậy không lớp kề nào khác $H$ gặp ảnh, và $r = 0$. Phần xoắn có cấp là ước của 4, điều này kết thúc chứng minh.
 :::
 
 ## Hạng 1
@@ -62,7 +62,7 @@ $$ \{(1, 1), (-1, -6), (6, 2), (-6, -3), (-3, -1), (3, 6), (-2, -2), (2, 3)\} . 
 ::: proof
 Bốn cặp đầu là ảnh của $O$ và các $T_i$, và chúng lập thành $H$. Ảnh của $P$ là $(-3, -1) \notin H$. Vậy ảnh chứa nhóm con $H'$ gồm 8 phần tử sinh bởi $H$ và $(-3, -1)$, chính là tập đã liệt kê.
 
-Các ứng viên có $d_1, d_2 \in \{\pm 1, \pm 2, \pm 3, \pm 6\}$, và phép thử thực để lại một nhóm $G$ gồm 32 cặp. Vậy $G/H'$ có bốn phần tử, và ba lớp ghép khác $H'$ chứa $(1, 2)$, $(1, 3)$ và $(1, 6)$. Như với $n = 3$, ta loại $C_{1, k}$, giờ với các phương trình $u^2 - kv^2 = 6t^2$ và $u^2 - kw^2 = -6t^2$.
+Các ứng viên có $d_1, d_2 \in \{\pm 1, \pm 2, \pm 3, \pm 6\}$, và phép thử thực để lại một nhóm $G$ gồm 32 cặp. Vậy $G/H'$ có bốn phần tử, và ba lớp kề khác $H'$ chứa $(1, 2)$, $(1, 3)$ và $(1, 6)$. Như với $n = 3$, ta loại $C_{1, k}$, giờ với các phương trình $u^2 - kv^2 = 6t^2$ và $u^2 - kw^2 = -6t^2$.
 
 - $k = 2$. Ở đây $u$ chẵn. Với $u = 2u_1$, các phương trình trở thành $2u_1^2 - v^2 = 3t^2$ và $2u_1^2 - w^2 = -3t^2$. Vậy $v \equiv t \equiv w \pmod 2$, và cả ba đều lẻ, vì $u$ chẵn. Khi đó $2u_1^2 = v^2 + 3t^2 \equiv 4 \pmod 8$, và $u_1^2 \equiv 2 \pmod 4$, điều này không thể.
 - $k = 3$. Modulo 2, $u \equiv v \equiv w$. Nếu chúng chẵn, $6t^2 \equiv 0 \pmod 4$ sẽ làm $t$ chẵn. Vậy $u$, $v$, $w$ lẻ. Trừ hai phương trình cho $3(w^2 - v^2) = 12t^2$, và $w^2 - v^2 \equiv 0 \pmod 8$, nên $t$ chẵn. Khi đó $u^2 - 3v^2 \equiv 6 \pmod 8$, trong khi $6t^2 \equiv 0 \pmod 8$.
@@ -77,7 +77,7 @@ Vậy ảnh là $H'$, với $8 = 2^{1+2}$ phần tử, và $r = 1$ theo @thm:tds
 64 ứng viên $(d_1, d_2)$ của $y^2 = x^3 - 36x$, với $d_1$ theo chiều ngang và $d_2$ theo chiều dọc. Các ô đánh dấu R thất bại ở phép thử thực, các ô đánh dấu 2 thất bại ở phép thử tại 2, và tám ô được tô là các ô được chạm tới bởi các điểm hữu tỉ, ghi bằng hoành độ của chúng.
 :::
 
-Số 5 cũng diễn ra như vậy. Trên $E_5$, điểm $(-4, 6)$ có $\delta = (-4, -9) = (-1, -1)$, nằm ngoài bốn ảnh của $O$ và các $T_i$. Phép thử thực để lại 16 trong 32 ứng viên, nên còn lại một lớp ghép, lớp ghép của $(1, 2)$. Trên $C_{1,2}$, $u^2 - 2v^2 = 5t^2$ buộc $u$ và $t$ lẻ như với $n = 3$, và khi đó $2v^2 \equiv -4 \pmod 8$, nên $v^2 \equiv 2 \pmod 4$. Vậy $E_5$ có hạng 1, và 5 là số đồng dư, nhờ tam giác có các cạnh $3/2$, $20/3$ và $41/6$.
+Số 5 cũng diễn ra như vậy. Trên $E_5$, điểm $(-4, 6)$ có $\delta = (-4, -9) = (-1, -1)$, nằm ngoài bốn ảnh của $O$ và các $T_i$. Phép thử thực để lại 16 trong 32 ứng viên, nên còn lại một lớp kề, lớp kề của $(1, 2)$. Trên $C_{1,2}$, $u^2 - 2v^2 = 5t^2$ buộc $u$ và $t$ lẻ như với $n = 3$, và khi đó $2v^2 \equiv -4 \pmod 8$, nên $v^2 \equiv 2 \pmod 4$. Vậy $E_5$ có hạng 1, và 5 là số đồng dư, nhờ tam giác có các cạnh $3/2$, $20/3$ và $41/6$.
 
 ## Chương trình
 

@@ -1,14 +1,14 @@
 ---
 title: Kỳ vọng có điều kiện như một biến ngẫu nhiên
 source: content/P1-probability/08-conditional-expectation/03-ce-tower.md
-source_hash: "2461a8a1"
+source_hash: "b9101036"
 translator: agent
 reviewed_by: ""
 ---
 
-Hãy trở lại con xúc xắc và các đồng xu ở phần mở đầu. Khi biết $N = n$, số lần mặt ngửa trung bình là $g(n) = \frac{n}{2}$. Trước khi gieo con xúc xắc, ta không biết $n$, nên ta không biết trung bình nhóm nào được áp dụng. Nhưng ta biết quy tắc: dù con xúc xắc chỉ số nào, trung bình nhóm cũng bằng một nửa số đó. Biến ngẫu nhiên $g(N) = \frac{N}{2}$ nhận giá trị $\frac{n}{2}$ trên biến cố $\{N = n\}$.
+Hãy trở lại con xúc xắc và các đồng xu ở phần mở đầu. Khi biết $N = n$, số lần mặt ngửa trung bình là $g(n) = \frac{n}{2}$, và biến ngẫu nhiên $g(N) = \frac{N}{2}$ nhận giá trị $\frac{n}{2}$ trên biến cố $\{N = n\}$.
 
-Phép tính ở phần mở đầu là $\mathbb{E}[H] = \sum_n \frac{n}{2} \cdot \frac16 = \mathbb{E}\big[\frac{N}{2}\big]$. Vậy kỳ vọng của $H$ bằng kỳ vọng của biến ngẫu nhiên $g(N)$. Mục này đặt tên cho $g(N)$ và chứng minh rằng đẳng thức này luôn đúng.
+Phép tính ở phần mở đầu là $\mathbb{E}[H] = \sum_n \frac{n}{2} \cdot \frac16 = \mathbb{E}\big[\frac{N}{2}\big]$. Mục này đặt tên cho $g(N)$ và chứng minh rằng đẳng thức này luôn đúng.
 
 ## Định nghĩa
 
@@ -17,7 +17,7 @@ Cho $Y$ có kỳ vọng, và cho $X$ rời rạc, hoặc cho $(X, Y)$ có mật 
 $$ \mathbb{E}[Y \mid X] = g(X) . $$
 :::
 
-Vậy $\mathbb{E}[Y \mid X]$ là một hàm của $X$: một khi bạn biết giá trị của $X$, bạn biết giá trị của $\mathbb{E}[Y \mid X]$. Các điểm mà ta đặt $g(x) = 0$ không quan trọng. Với $X$ rời rạc, chúng là các giá trị có $p_X(x) = 0$, mà $X$ không bao giờ nhận. Với mật độ, chúng tạo thành một tập mà $X$ rơi vào với xác suất 0; ta chỉ ra điều này trong chứng minh của @thm:tower-rule. Trong cả hai trường hợp, hàm $g$ là một hàm Borel trong mọi ví dụ của ta, nên $g(X)$ là một biến ngẫu nhiên theo @prop:rv-function-of-rv.
+Các điểm mà ta đặt $g(x) = 0$ không quan trọng. Với $X$ rời rạc, chúng là các giá trị có $p_X(x) = 0$, mà $X$ không bao giờ nhận. Với mật độ, chúng tạo thành một tập mà $X$ rơi vào với xác suất 0; ta chỉ ra điều này trong chứng minh của @thm:tower-rule. Trong cả hai trường hợp, hàm $g$ là một hàm Borel trong mọi ví dụ của ta, nên $g(X)$ là một biến ngẫu nhiên theo @prop:rv-function-of-rv.
 
 ::: example ex:ce-rv-examples (Các kỳ vọng có điều kiện như những biến ngẫu nhiên)
 1. Con xúc xắc và các đồng xu: $\mathbb{E}[H \mid N] = \frac{N}{2}$. Nó nhận các giá trị $\frac12, 1, \dots, 3$, mỗi giá trị với xác suất $\frac16$.
@@ -55,7 +55,7 @@ $$ \mathbb{E}[h(X) g(X)] = \int h(x) \, f_X(x) \int y \, \frac{f_{X,Y}(x, y)}{f_
 
 Viết ra cho $X$ rời rạc, quy tắc tháp là công thức kỳ vọng toàn phần,
 $$ \mathbb{E}[Y] = \sum_x \mathbb{E}[Y \mid X = x] \, \mathbb{P}(X = x) , $$
-và với mật độ, nó là $\mathbb{E}[Y] = \int \mathbb{E}[Y \mid X = x] \, f_X(x) \, dx$. Nó là công thức xác suất toàn phần của Chương 2 cho các kỳ vọng: với $Y = \mathbf{1}_A$, nó nói rằng $\mathbb{P}(A) = \sum_x \mathbb{P}(A \mid X = x) \, \mathbb{P}(X = x)$. @fig:ce-tower minh họa nó cho con xúc xắc và các đồng xu. Cái tên đến từ một chồng hai kỳ vọng: kỳ vọng trong lấy trung bình theo $Y$ bên trong mỗi nhóm, và kỳ vọng ngoài lấy trung bình các kết quả trên các nhóm.
+và với mật độ, nó là $\mathbb{E}[Y] = \int \mathbb{E}[Y \mid X = x] \, f_X(x) \, dx$. Nó là công thức xác suất toàn phần của Chương 2 cho các kỳ vọng: với $Y = \mathbf{1}_A$, nó nói rằng $\mathbb{P}(A) = \sum_x \mathbb{P}(A \mid X = x) \, \mathbb{P}(X = x)$. @fig:ce-tower minh họa nó cho con xúc xắc và các đồng xu.
 
 ## Thêm hai quy tắc
 
@@ -66,8 +66,6 @@ Cho $X$ và $Y$ như trong @thm:tower-rule, và cho $h$ là một hàm bị ch�
 ::: proof
 Khi biết $X = x$, thừa số $h(X)$ là hằng số $h(x)$. Trong trường hợp rời rạc, $\mathbb{E}[h(X) Y \mid X = x] = \sum_y h(x) \, y \, p_{Y \mid X}(y \mid x) = h(x) \, g(x)$. Trường hợp có mật độ cũng vậy với một tích phân; với $\mathbb{E}[h(X) \mid X]$, hãy dùng biến $Y = 1$. Giờ đặt $X$ vào chỗ của $x$.
 :::
-
-Quy tắc nói rằng một hàm của $X$ hoạt động như một hằng số bên trong $\mathbb{E}[\,\cdot \mid X]$.
 
 ::: proposition prop:independent-conditioning (Lấy điều kiện theo một biến độc lập)
 Cho $X$ và $Y$ độc lập, với $X$ rời rạc hoặc với $(X, Y)$ có mật độ đồng thời, và cho $Y$ có kỳ vọng. Khi đó $\mathbb{E}[Y \mid X] = \mathbb{E}[Y]$, một hằng số.

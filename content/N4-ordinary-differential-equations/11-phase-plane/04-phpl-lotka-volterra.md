@@ -2,7 +2,7 @@
 title: Predators and prey
 ---
 
-In the 1920s Lotka and Volterra wrote down, for different reasons, the same model of a prey and a predator. Lotka came from chemistry and was looking for reactions with periodic behaviour. Volterra was asked by the biologist D'Ancona why the fraction of predators in the fish catch of the Adriatic had risen during the First World War, when there was less fishing. The model has a first integral, so the methods of @sec:phpl-conservative apply, and the nullclines of @sec:phpl-nullclines show the direction of the motion.
+In the 1920s Lotka and Volterra wrote down the same model of a prey and a predator. Volterra was asked by the biologist D'Ancona why the fraction of predators in the fish catch of the Adriatic had risen during the First World War, when there was less fishing. The model has a first integral, so the methods of @sec:phpl-conservative apply, and the nullclines of @sec:phpl-nullclines show the direction of the motion.
 
 ::: definition def:phpl-lotka-volterra (Lotka-Volterra system)
 Let $a, b, c, d > 0$. The **Lotka-Volterra system** is
@@ -38,8 +38,6 @@ For the averages, divide the first equation by $x$: $(\log x)' = a - b y$. Integ
 ::: lean thm:phpl-lotka-volterra
 :::
 
-The averages do not depend on the orbit. A large cycle and a small one have the same mean populations, and these are the coordinates of the equilibrium.
-
 ::: example ex:phpl-lv-numbers (A cycle computed)
 Take $x' = x(2 - y)$, $y' = y(x - 1)$, so $a = 2$ and $b = c = d = 1$, with $\mathbf{p} = (1, 2)$. The Jacobian matrix at $\mathbf{p}$ is $\begin{pmatrix} 0 & -1 \\ 2 & 0 \end{pmatrix}$, with the eigenvalues $\pm i\sqrt2$, so the small cycles have periods close to $2\pi/\sqrt2 = 4.4429$. The orbits through $(x_0, 2)$ have the periods $4.4455$, $4.4955$, $4.6149$, $4.9560$ and $5.3754$ for $x_0 = 1.1$, $1.5$, $2$, $3$ and $4$: larger cycles take longer. The orbit through $(2, 2)$ reaches $y = 3.321$ at the top and $y = 1.087$ at the bottom, and $x$ falls to $0.406$. Over one period the numerical averages of $x$ and $y$ agree with $1$ and $2$ to five digits. @fig:phpl-lotka-volterra shows the portrait, and @fig:phpl-populations shows the populations against time.
 :::
@@ -56,10 +54,10 @@ The prey $x(t)$ (accent) and the predators $y(t)$ (dark) for the solution with $
 
 Volterra used the averages to answer D'Ancona's question. Suppose that fishing removes both species at the same rate $\varepsilon$, with $0 < \varepsilon < a$. The system becomes
 $$ x' = x (a - \varepsilon - b y) , \qquad y' = y (-c - \varepsilon + d x) , $$
-again of the form @eq:phpl-lotka-volterra. By @thm:phpl-lotka-volterra the averages are now $(c + \varepsilon)/d$ for the prey and $(a - \varepsilon)/b$ for the predators. Moderate fishing increases the mean prey population and decreases the mean predator population. Less fishing has the opposite effect, and this is what D'Ancona saw in the catches of the war years. Volterra called this the law of the disturbance of the averages. The same reasoning applies to an insecticide that kills a pest and its natural enemy: it can increase the mean number of pests.
+again of the form @eq:phpl-lotka-volterra. By @thm:phpl-lotka-volterra the averages are now $(c + \varepsilon)/d$ for the prey and $(a - \varepsilon)/b$ for the predators. Moderate fishing increases the mean prey population and decreases the mean predator population. Less fishing has the opposite effect, and this is what D'Ancona saw in the catches of the war years.
 
 ::: pitfall pit:phpl-lv-fragile (The cycles are fragile)
-The closed orbits of @thm:phpl-lotka-volterra come from the exact first integral $H$, and a small change in the model can destroy all of them. If the prey also competes with itself, as in $x' = x(a - ex - by)$ with a small $e > 0$, then there is no closed orbit at all, and the solutions spiral into an equilibrium (@sec:phpl-dulac shows this). So the model explains why the populations oscillate, but its family of cycles, with an amplitude fixed by the initial values, should not be taken as a fact of nature.
+The closed orbits of @thm:phpl-lotka-volterra come from the exact first integral $H$, and a small change in the model can destroy all of them. If the prey also competes with itself, as in $x' = x(a - ex - by)$ with a small $e > 0$, then there is no closed orbit at all, and the solutions spiral into an equilibrium (@sec:phpl-dulac shows this). So the model explains why the populations oscillate, but its family of cycles should not be taken as a fact of nature.
 :::
 
 ::: check chk:phpl-lotka-volterra

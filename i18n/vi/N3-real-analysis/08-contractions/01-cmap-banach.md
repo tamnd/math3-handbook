@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ co và định lý điểm bất động
 source: content/N3-real-analysis/08-contractions/01-cmap-banach.md
-source_hash: "9d51e966"
+source_hash: "df5fca65"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Một số $L$ như vậy là một hằng số co của $f$.
 ::: lean def:cmap-contraction
 :::
 
-Một ánh xạ co là một ánh xạ Lipschitz với hằng số nhỏ hơn $1$ (@def:mcont-lipschitz), nên nó liên tục. Trong @fig:cmap-shrinking-images, một ánh xạ co của mặt phẳng biến một hình tròn vào một hình tròn nhỏ hơn, rồi lại vào một hình tròn nhỏ hơn nữa, và các ảnh khép lại tại một điểm.
+Một ánh xạ co là một ánh xạ Lipschitz với hằng số nhỏ hơn $1$ (@def:mcont-lipschitz), nên nó liên tục. Trong @fig:cmap-shrinking-images, các ảnh của một hình tròn qua một ánh xạ co của mặt phẳng nhỏ dần và khép lại tại một điểm.
 
 ::: figure fig:cmap-shrinking-images {fig=n3-cmap-shrinking-images width=0.55}
 Một hình tròn $D$ và các ảnh $f(D), \dots, f^5(D)$ của nó qua ánh xạ $f$ quay mặt phẳng một góc $40^\circ$ quanh gốc tọa độ, thu nhỏ nó theo hệ số $0.6$ rồi tịnh tiến nó theo vectơ $(1, 0.4)$. Các bán kính co lại theo hệ số $0.6$ ở mỗi bước, và các hình tròn khép lại tại điểm bất động $p$ của $f$.
@@ -58,7 +58,7 @@ Theo bất đẳng thức tam giác, $d(x, p) \le d(x, f(x)) + d(f(x), f(p)) \le
 ::: lean prop:cmap-a-posteriori
 :::
 
-Cận @eq:cmap-distance-bound nói nhiều hơn cận cho các bước lặp. Một điểm mà $f$ chỉ dịch đi một chút thì ở gần điểm bất động. Vậy độ lớn của $d(x, f(x))$ kiểm tra được mọi nghiệm xấp xỉ, dù nó đến từ đâu.
+Theo @eq:cmap-distance-bound, một điểm mà $f$ chỉ dịch đi một chút thì ở gần điểm bất động, nên $d(x, f(x))$ kiểm tra được mọi nghiệm xấp xỉ, dù nó đến từ đâu.
 
 ## Trường hợp một đoạn
 
@@ -86,7 +86,7 @@ Hệ số $L < 1$ phải như nhau với mọi cặp điểm. Việc $f$ thu nh�
 Đặt $f(x) = \sqrt{x^2 + 1}$ trên $\mathbb{R}$. Đạo hàm $x/\sqrt{x^2 + 1}$ của nó có độ lớn nhỏ hơn $1$, nên định lý giá trị trung bình cho $|f(x) - f(y)| < |x - y|$ với $x \ne y$. Nhưng $f(x) > |x| \ge x$ với mọi $x$, nên $f$ không có điểm bất động. Tỉ số $|f(x) - f(y)|/|x - y|$ dần tới $1$ khi $x$ và $y$ dần tới $\infty$, nên không có hằng số $L < 1$ nào dùng được.
 :::
 
-@sec:cmap-beyond chỉ ra rằng trên một không gian compact, điều kiện yếu hơn $d(f(x), f(y)) < d(x, y)$ là đủ. Chương 6 đã tìm được một điểm bất động của mỗi ánh xạ liên tục từ $[0, 1]$ vào chính nó, không cần điều kiện nào về khoảng cách (@ex:mcon-fixed-point). Chứng minh đó không cho tính duy nhất, cũng không cho cách tìm điểm đó. Nguyên lý ánh xạ co cho cả hai, và thêm một cận sai số.
+@sec:cmap-beyond chỉ ra rằng trên một không gian compact, điều kiện yếu hơn $d(f(x), f(y)) < d(x, y)$ là đủ.
 
 ::: check chk:cmap-banach
 1. $f(x) = x/2 + 1$ có là một ánh xạ co của $\mathbb{R}$ không? Tìm điểm bất động của nó và $f^n(0)$.

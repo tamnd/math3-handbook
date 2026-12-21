@@ -1,12 +1,12 @@
 ---
 title: Hợp, giao và hiệu
 source: content/F1-proofs/04-sets/03-set-operations.md
-source_hash: "f889e586"
+source_hash: "ed8eebad"
 translator: agent
 reviewed_by: ""
 ---
 
-Từ hai tập hợp ta có thể tạo ra các tập hợp mới, giống như ta tạo ra các số mới từ hai số bằng phép cộng và phép nhân. Lấy lại các ước của 12 và của 18 từ @fig:sets-opening:
+Từ hai tập hợp ta có thể tạo ra các tập hợp mới. Lấy lại các ước của 12 và của 18 từ @fig:sets-opening:
 $$ A = \{1, 2, 3, 4, 6, 12\}, \qquad B = \{1, 2, 3, 6, 9, 18\} . $$
 Ta có thể gom các số thuộc ít nhất một trong hai tập, các số thuộc cả hai tập, hoặc các số thuộc $A$ nhưng không thuộc $B$. Mỗi tập trong ba tập mới này ứng với một phép nối của Chương 1: “hoặc”, “và”, và “và không”.
 
@@ -40,7 +40,7 @@ Cho $I = [0, 2]$ và $J = [1, 3]$. Một số $x$ nằm trong $I \cup J$ khi $0 
 
 ## Biểu đồ Venn và phần bù
 
-Trong nhiều bài toán, mọi tập hợp đều là tập con của một tập hợp cố định. Trong một bài toán về số nguyên, tập này là $\mathbb{Z}$, và trong một bài toán về các điểm của mặt phẳng, nó là mặt phẳng. Ta gọi tập cố định này là tập vũ trụ, và ký hiệu nó là $U$.
+Trong nhiều bài toán, mọi tập hợp đều là tập con của một tập hợp cố định. Trong một bài toán về số nguyên, tập này là $\mathbb{Z}$, và trong một bài toán về các điểm của mặt phẳng, nó là mặt phẳng.
 
 ::: definition def:complement (Phần bù)
 Cho $U$ là một tập hợp, **tập vũ trụ** của bài toán, và cho $A \subseteq U$. **Phần bù** của $A$ là tập hợp các phần tử của $U$ không thuộc $A$:

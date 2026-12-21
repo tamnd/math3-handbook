@@ -23,7 +23,7 @@ The matrix $A(t)$ is continuous on $J$, since $D_{\mathbf{x}} \mathbf{f}$ and $\
 
 The system $\mathbf{v}' = A(t) \mathbf{v}$ is the linear part of the equation along the solution. If $\mathbf{y} = \mathbf{x} + \mathbf{v}$ is a second solution, then
 $$ \mathbf{v}' = \mathbf{f}(t, \mathbf{x} + \mathbf{v}) - \mathbf{f}(t, \mathbf{x}) = A(t) \mathbf{v} + \mathbf{r}(t) , $$
-where $\mathbf{r}$ is small compared with $\mathbf{v}$ by the definition of the derivative. Dropping $\mathbf{r}$ gives the variational equation. The name comes from the calculus of variations, where a small change of a curve is called a variation.
+where $\mathbf{r}$ is small compared with $\mathbf{v}$ by the definition of the derivative. Dropping $\mathbf{r}$ gives the variational equation.
 
 At an equilibrium $\mathbf{f}(\mathbf{x}^*) = \mathbf{0}$ of an autonomous system, the solution is constant and so is $A = D\mathbf{f}(\mathbf{x}^*)$. The variational equation is then the linear system $X' = AX$ of Chapter 2, with the solution $X(t) = e^{(t - t_0) A}$. Chapter 9 compares the solutions near $\mathbf{x}^*$ with those of this linear system. Along a solution that moves, $A(t)$ depends on $t$, and we need the theory of Chapter 5 to say more in general. In the examples below we can solve it.
 

@@ -1,22 +1,18 @@
 ---
 title: Ghi chú
 source: content/P1-probability/07-joint-distributions/notes.md
-source_hash: "7aed6d36"
+source_hash: "32c55aaa"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Joseph Bertrand đặt bài toán dây cung của ông gần phần đầu cuốn sách về xác suất của ông năm 1889 [@bertrand1889]. Với ông, ba câu trả lời cho thấy “một dây cung ngẫu nhiên” không có nghĩa chừng nào cách chọn nó chưa được cho. Bài toán trở thành lời cảnh báo kinh điển về cụm từ “ngẫu nhiên” đối với các tập vô hạn. Năm 1973, Edwin Jaynes lập luận rằng một bài toán vật lý, chẳng hạn những cọng rơm ném lên một đường tròn, xác định câu trả lời $\frac12$ nhờ tính bất biến của nó đối với các phép quay, các phép đổi tỉ lệ và các dịch chuyển nhỏ [@jaynes1973].
+Joseph Bertrand đặt bài toán dây cung của ông gần phần đầu cuốn sách về xác suất của ông năm 1889 [@bertrand1889]. Với ông, ba câu trả lời cho thấy “một dây cung ngẫu nhiên” không có nghĩa chừng nào cách chọn nó chưa được cho. Bài toán trở thành lời cảnh báo kinh điển về cụm từ “ngẫu nhiên” đối với các tập vô hạn.
 
 Năm 1853, Irénée-Jules Bienaymé chứng minh rằng phương sai của tổng các sai số độc lập bằng tổng các phương sai của chúng [@bienayme1853]. Ông dùng kết quả này để chặn sai số của một giá trị trung bình, như trong @ex:jd-sample-mean.
 
-Năm 1886, Francis Galton nghiên cứu chiều cao của cha mẹ và con cái [@galton1886]. Ông thấy các đường mức hình elip trong bảng đồng thời và hiện tượng hồi quy về trung bình của con cái.
-
 Augustin-Louis Cauchy chứng minh bất đẳng thức của ông cho các tổng năm 1821, và Hermann Amandus Schwarz chứng minh một dạng cho tích phân năm 1888 [@steele2004, Chapter 1]. Chứng minh của @thm:cauchy-schwarz-expectation bằng một tam thức bậc hai theo $t$ đi theo cách của Schwarz.
-
-George Box và Mervin Muller công bố phương pháp tạo số ngẫu nhiên có phân phối chuẩn của họ năm 1958 [@boxmuller1958]. Phương pháp này biến dạng cực của cặp chuẩn (@sec:jd-change-of-variables) thành một thuật toán.
 
 ## Đi tiếp từ đây
 

@@ -33,7 +33,7 @@ def great_circles(p, q):
     V.curve(p, circle(n), color="accent", width=1.1)
     V.curve(p, circle(m), color="ink", width=1.1)
     V.point(p, n, "n", pos="above left")
-    V.point(p, m, "m", pos="above right")
+    V.point(p, m, "m", pos="above right", halo=True)
     assert V.front(u)
     V.point(p, u, "u", pos="above")
     V.point(p, -u, "-u", pos="above right")

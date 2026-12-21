@@ -30,7 +30,7 @@ H_IN = 2.6
 def picard_box(c):
     c.view(-1.45, 1.45, -0.35, 3.0)
     c.axes(-1.3, 1.3, 0, 2.7, xlabel="t", ylabel="y", xticks=[-1, -0.25, 0.25, 0.5, 1],
-           xticklabels=["-1", r"-\tfrac14", r"\tfrac14", r"\tfrac12", "1"], yticks=[1, 2])
+           xticklabels=["-1", r"-\tfrac14", r"\tfrac14", r"\tfrac12", "1"], yticks=[1, 2], halo=True)
     c.region([(0, 1), (H, 1 + M * H), (H, 1 - M * H)], color="accent")
     c.region([(0, 1), (-H, 1 + M * H), (-H, 1 - M * H)], color="accent")
     c.path([(-A, 0), (A, 0), (A, 2 * R), (-A, 2 * R)], closed=True, color="ink", width=style.CTRL, dash="dashed")

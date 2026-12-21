@@ -165,7 +165,7 @@ Cho $f$ liên tục trên $[a, \infty)$, và cho $F(x) = \int_a^x f$ bị chặn
 
 ## Cùng trao đổi
 
-- Bảng của @sec:tech-table có một lý do cho mỗi dòng, và @sec:tech-table kết thúc với các tích phân không có nguyên hàm dưới dạng biểu thức đóng. Hãy thảo luận với một bạn học xem "biểu thức đóng" nghĩa là gì, và vì sao $\ln$ và $\arctan$ được tính là biểu thức đóng còn $\int_0^x e^{-t^2} \, dt$ thì không.
+- Bảng của @sec:tech-table có một lý do cho mỗi dòng, và @sec:tech-table kết thúc với các tích phân không có nguyên hàm dưới dạng biểu thức đóng. Hãy thảo luận với một bạn học xem “biểu thức đóng” nghĩa là gì, và vì sao $\ln$ và $\arctan$ được tính là biểu thức đóng còn $\int_0^x e^{-t^2} \, dt$ thì không.
 - Một tích phân suy rộng là giới hạn của các tích phân, và một chuỗi vô hạn là giới hạn của các tổng. Hãy lập danh sách các kết quả của chương này có một kết quả song sinh trong Chương 4, và giải thích cho một người bạn những kết quả nào không còn đúng với tích phân.
 - Tiêu chuẩn tích phân so sánh một tổng với một tích phân theo cả hai chiều. Hãy thảo luận vì sao chứng minh cần $f$ giảm, và tìm một hàm $f \ge 0$ sao cho $\sum f(k)$ hội tụ nhưng $\int_1^\infty f$ phân kỳ.
 - Trong chứng minh của @thm:stirling, hằng số $\sqrt{2\pi}$ đến từ tích Wallis, và tích này đến từ các tích phân của $\sin^n$. Hãy thảo luận vì sao một câu hỏi về giai thừa lại dẫn tới số $\pi$.

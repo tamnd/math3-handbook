@@ -1,7 +1,7 @@
 ---
 title: Nguyên lý ánh xạ co và các ứng dụng
 source: content/N3-real-analysis/08-contractions/index.md
-source_hash: "889e90a3"
+source_hash: "60a9647f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Các bước lặp $x_{n+1} = \cos x_n$ từ $x_0 = 0$. Một bước thẳng đ
 
 N1 đã chứng minh phương pháp này trên một đoạn đóng. Chứng minh chỉ dùng khoảng cách và tính đầy đủ của đường thẳng, nên nó đúng trong mọi không gian mêtric đầy đủ. Đây là nguyên lý ánh xạ co của Banach. Chương này chứng minh nguyên lý đó với hai cận cho sai số, rồi áp dụng nó trong các không gian đầy đủ của những chương trước.
 
-Trong một không gian Banach các toán tử, nguyên lý cho ta chuỗi Neumann, chuỗi này nghịch đảo $I - T$ khi $T$ nhỏ. Trong $\mathbb{R}^n$, nó cho phép lặp Jacobi để giải các hệ tuyến tính. Trong $C[a, b]$, nó giải các phương trình tích phân, và qua đó giải bài toán giá trị ban đầu $y' = f(t, y)$, $y(a) = y_0$. Một chuẩn có trọng làm cho toán tử tích phân thành một ánh xạ co trên toàn bộ đoạn, nên nghiệm tồn tại ở mọi nơi mà $f$ là một hàm Lipschitz theo $y$. Cũng các cận đó cho thấy nghiệm phụ thuộc liên tục vào dữ liệu.
+Trong một không gian Banach các toán tử, nguyên lý cho ta chuỗi Neumann, chuỗi này nghịch đảo $I - T$ khi $T$ nhỏ, và trong $\mathbb{R}^n$ nó cho phép lặp Jacobi để giải các hệ tuyến tính. Trong $C[a, b]$, nó giải các phương trình tích phân, và qua đó giải bài toán giá trị ban đầu $y' = f(t, y)$, $y(a) = y_0$. Một chuẩn có trọng làm cho toán tử tích phân thành một ánh xạ co trên toàn bộ đoạn, nên nghiệm tồn tại ở mọi nơi mà $f$ là một hàm Lipschitz theo $y$. Cũng các cận đó cho thấy nghiệm phụ thuộc liên tục vào dữ liệu.
 
 Ứng dụng cuối cùng là cho các tập. Các tập compact không rỗng của một không gian đầy đủ tạo thành một không gian đầy đủ, với khoảng cách Hausdorff. Một họ hữu hạn các ánh xạ co tác động lên không gian này như một ánh xạ co duy nhất, và điểm bất động của nó là một fractal như tập Cantor, tam giác Sierpiński hay một cây dương xỉ. Chương kết thúc với các điểm bất động đến từ tính compact và tính liên thông, chứ không đến từ một ánh xạ co.
 

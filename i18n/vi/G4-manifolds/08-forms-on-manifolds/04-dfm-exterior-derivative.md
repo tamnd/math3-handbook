@@ -1,18 +1,18 @@
 ---
 title: Đạo hàm ngoài
 source: content/G4-manifolds/08-forms-on-manifolds/04-dfm-exterior-derivative.md
-source_hash: "55a31659"
+source_hash: "6554f23d"
 translator: agent
 reviewed_by: ""
 ---
 
 Trên một tập mở của $\mathbb{R}^n$, N2 đã định nghĩa đạo hàm ngoài bằng công thức của nó theo tọa độ (@def:exterior-derivative):
 $$ d\Big( \sum_I \omega_I \, dx^I \Big) = \sum_I d\omega_I \wedge dx^I = \sum_I \sum_{j=1}^n \frac{\partial \omega_I}{\partial x^j} \, dx^j \wedge dx^I . $$ {#eq:dfm-d-coordinates}
-Trên $\mathbb{R}^3$ nó cho gradient, rot và độ phân kỳ. Trên một đa tạp, ta muốn dùng cùng công thức đó trong một bản đồ. Khi đó hai bản đồ phải cho cùng một kết quả. Mục này chỉ ra rằng chúng cho cùng kết quả, bằng một mô tả của $d$ không gọi tên bản đồ nào.
+Trên $\mathbb{R}^3$ nó cho gradient, rot và độ phân kỳ. Trên một đa tạp, ta muốn dùng cùng công thức đó trong một bản đồ, và mục này chỉ ra rằng hai bản đồ cho cùng một kết quả, bằng một mô tả của $d$ không gọi tên bản đồ nào.
 
 ## Ba ví dụ trong $\mathbb{R}^3$
 
-Công thức không cần gì hơn các đạo hàm riêng. Lấy $f = x^2 y + z$. Khi đó
+Lấy $f = x^2 y + z$. Khi đó
 $$ df = 2xy \, dx + x^2 \, dy + dz , \qquad d(df) = (2x - 2x) \, dx \wedge dy = 0 , $$
 vì các số hạng chứa $dx \wedge dz$ và $dy \wedge dz$ có hệ số $0$. Với dạng công $-y \, dx + x \, dy$ của trường quay, $d(-y \, dx + x \, dy) = -dy \wedge dx + dx \wedge dy = 2 \, dx \wedge dy$. Với dạng $\Phi = x \, dy \wedge dz + y \, dz \wedge dx + z \, dx \wedge dy$ của @eq:dfm-area-form-r3,
 $$ d\Phi = dx \wedge dy \wedge dz + dy \wedge dz \wedge dx + dz \wedge dx \wedge dy = 3 \, dx \wedge dy \wedge dz . $$ {#eq:dfm-d-phi}
@@ -58,7 +58,7 @@ Với mọi $k$-dạng $\omega$ trên $M$, $d(d\omega) = 0$.
 Làm việc trong một bản đồ, nơi $d\omega = \sum_I d\omega_I \wedge dx^I$. Theo tính chất 2, $d(d\omega) = \sum_I \big( d(d\omega_I) \wedge dx^I - d\omega_I \wedge d(dx^I) \big)$. Số hạng thứ nhất bằng $0$ theo tính chất 3. Với số hạng thứ hai, $d(dx^I) = 0$ theo tính chất 2 và $d(dx^i) = 0$.
 :::
 
-Trên $\mathbb{R}^n$, tính chất 3 là tính đối xứng $\partial_i \partial_j f = \partial_j \partial_i f$ của các đạo hàm cấp hai, như trong chứng minh của @thm:d-squared-zero. Ba ví dụ ở trên kết thúc bằng $0$ sau hai bước lấy $d$, đúng như phải thế.
+Trên $\mathbb{R}^n$, tính chất 3 là tính đối xứng $\partial_i \partial_j f = \partial_j \partial_i f$ của các đạo hàm cấp hai, như trong chứng minh của @thm:d-squared-zero.
 
 ## d giao hoán với kéo lùi
 
@@ -92,7 +92,7 @@ Vậy $d \circ d = 0$ nói rằng $\operatorname{curl} \nabla f = 0$ và $\opera
 Ba công thức này là @eq:df-grad-curl-div của N2, suy từ @eq:dfm-d-coordinates. Khi đó $\Phi_{\operatorname{curl} \nabla f} = d\omega_{\nabla f} = d(df) = 0$, và $(\operatorname{div} \operatorname{curl} \mathbf{F}) \, \mathrm{vol} = d\Phi_{\operatorname{curl} \mathbf{F}} = d(d\omega_{\mathbf{F}}) = 0$, theo @thm:dfm-dd-zero.
 :::
 
-Bảng của @fig:dfm-table chính là mệnh đề này. N2 đã vẽ cùng dãy đó trong @fig:df-forms-table. Các dạng gộp hai đồng nhất thức của giải tích vectơ thành một phát biểu, $d \circ d = 0$, và chúng có nghĩa trên mọi đa tạp. Các trường vectơ thì cần $\mathbb{R}^3$, với mêtric và định hướng của nó.
+Bảng của @fig:dfm-table chính là mệnh đề này. N2 đã vẽ cùng dãy đó trong @fig:df-forms-table. Các dạng có nghĩa trên mọi đa tạp, còn các trường vectơ thì cần $\mathbb{R}^3$, với mêtric và định hướng của nó.
 
 ## Một công thức không dùng tọa độ
 
@@ -111,7 +111,7 @@ Móc @eq:vff-bracket triệt tiêu hai số hạng chứa đạo hàm cấp hai 
 
 Hai số hạng cuối ở vế phải không $C^\infty(M)$-tuyến tính theo $X$, nhưng tổng của chúng thì có, nên cả vế phải cũng vậy. Với $\omega = d\theta$ trên $T^2$ và các trường hằng $X = \partial_\theta$ và $Y = \partial_\varphi$, cả ba số hạng đều bằng $0$. Với một $k$-dạng, cùng ý tưởng đó cho
 $$ d\omega(X_0, \dots, X_k) = \sum_{i} (-1)^i X_i\big( \omega(\dots, \widehat{X_i}, \dots) \big) + \sum_{i < j} (-1)^{i+j} \omega([X_i, X_j], \dots, \widehat{X_i}, \dots, \widehat{X_j}, \dots) , $$ {#eq:dfm-invariant-general}
-với cùng chứng minh trên các dạng $f \, dg^1 \wedge \dots \wedge dg^k$. Một số sách dùng công thức này làm định nghĩa của $d$.
+với cùng chứng minh trên các dạng $f \, dg^1 \wedge \dots \wedge dg^k$.
 
 ## Đạo hàm ngoài bằng máy tính
 

@@ -2,7 +2,7 @@
 title: Imports and the import graph
 ---
 
-A Lean file can use a declaration only if the file that declares it is imported, directly or through other files. The line `import Mathlib` of the earlier chapters imports the file `Mathlib.lean`, which imports each of the 8712 files of the library. This section looks at the imports of one file, at the graph that the imports of all the files make, and at what an import costs.
+A Lean file can use a declaration only if the file that declares it is imported, directly or through other files. The line `import Mathlib` of the earlier chapters imports the file `Mathlib.lean`, which imports each of the 8712 files of the library.
 
 ## The header of a file
 
@@ -60,7 +60,7 @@ The depth matters for a build. A file can be compiled only after all the files t
 
 ## Counting the graph
 
-The program `examples/F4/mathlibstats` reads a checkout of Mathlib and computes the import graph. Its function `Imports` reads the header of each file: it skips comments and the words `module`, `public` and `meta`, and stops at the first line that is not an import. Then each file is visited once: its depth is computed from the depths of its imports, then stored. A file that is met again while it is still being visited is on a cycle.
+The program `examples/F4/mathlibstats` reads a checkout of Mathlib and computes the import graph. Its function `Imports` reads the header of each file: it skips comments and the words `module`, `public` and `meta`, and stops at the first line that is not an import.
 
 ::: algorithm alg:mlib-count (Depths in the import graph)
 1. given the files of a library, each with its imports
@@ -125,13 +125,13 @@ mean depth 77.7, deepest Mathlib.NumberTheory.ModularForms.DimensionFormulas.Lev
 depth of Mathlib.LinearAlgebra.FiniteDimensional.Lemmas 85, files it needs 1394
 ```
 
-A file has fewer than three imports from the library on average, but the chains are long. @fig:mlib-import-depth shows how many files have each depth. Below depth 6 are 41 files of `Tactic`, `Lean` and `Util`, mostly linters. At depth 6 is `Mathlib.Init`, which imports the linters, so that each file above it has them. The 193 files that import only `Mathlib.Init`, 109 of them tactics, give the spike at depth 7. Half of the library lies between depth 54 and depth 98. The deepest file is about modular forms, which use algebra, analysis and topology at once.
+A file has fewer than three imports from the library on average, but the chains are long. @fig:mlib-import-depth shows how many files have each depth. Below depth 6 are 41 files of `Tactic`, `Lean` and `Util`, mostly linters. At depth 6 is `Mathlib.Init`, which imports the linters, so that each file above it has them. The 193 files that import only `Mathlib.Init`, 109 of them tactics, give the spike at depth 7. Half of the library lies between depth 54 and depth 98.
 
 ::: figure fig:mlib-import-depth {fig=f4-mlib-import-depth width=0.9}
 The number of files of Mathlib at each depth of the import graph, at the pin. The dashed line is the mean depth, 77.7. The coloured bar holds the file of the rank-nullity theorem, at depth 85. The deepest file has depth 178.
 :::
 
-The file of the rank-nullity theorem has depth 85, near the mean, and it needs 1394 files, itself included. @fig:mlib-imports-slice shows the first two levels below it. The four imports lead to twelve more files, from the dimension of a module over a ring to a tactic that does cases on bounded numbers.
+@fig:mlib-imports-slice shows the first two levels below the file of the rank-nullity theorem. The four imports lead to twelve more files, from the dimension of a module over a ring to a tactic that does cases on bounded numbers.
 
 ::: figure fig:mlib-imports-slice {fig=f4-mlib-imports-slice width=0.85}
 The file `FiniteDimensional.Lemmas`, its four imports, and the twelve files that these import. The prefix `Mathlib.LinearAlgebra.` is left out of the names. Below these levels, the file needs 1394 files in all.

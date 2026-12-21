@@ -46,7 +46,7 @@ def conefig(a, b):
     s.draw()
     a.label(PTS[0], r"(\varepsilon, 0, \varepsilon)", pos="right", gap=6)
     a.label(PTS[1], r"(\varepsilon, 0, -\varepsilon)", pos="above right")
-    b.axes(-1.1, 1.1, -1.1, 1.1, xlabel="x", ylabel="z", xticks=(), yticks=())
+    b.axes(-1.1, 1.1, -1.1, 1.1, xlabel="x", ylabel="z", xticks=(), yticks=(), halo=True)
     b.segment((-1, -1), (1, 1), color="accent", width=1.2)
     b.segment((-1, 1), (1, -1), color="accent", width=1.2)
     b.segment((EPS, -1.0), (EPS, 1.0), color="ink", width=0.6, dash="dashed")

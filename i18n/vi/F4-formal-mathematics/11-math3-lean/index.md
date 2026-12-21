@@ -1,7 +1,7 @@
 ---
 title: math3-lean được dựng, liên kết với sách và kiểm tra như thế nào
 source: content/F4-formal-mathematics/11-math3-lean/index.md
-source_hash: "708a7b00"
+source_hash: "0a062d9a"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,8 +11,6 @@ Các tập của bộ sách này phát biểu các định nghĩa và định l�
 ::: figure fig:m3l-opening {fig=f4-m3l-opening width=1.0}
 Ba liên kết giữa sổ tay và math3-lean. Bên trái là các nhãn của A1 Đại số tuyến tính như chúng xuất hiện trong Markdown. Bên phải là các khai báo Lean mang cùng các nhãn đó. Chương trình `bookexport` gom các liên kết vào `book.json`, và tệp `EDITION` của sổ tay ghim commit của math3-lean mà sách dùng. Mọi tên đều lấy từ commit đó.
 :::
-
-Mục 11.1 cho thấy cách sắp xếp các thư viện. Mục 11.2 định nghĩa một liên kết và thuộc tính `book` tạo ra nó. Mục 11.3 trình bày các bước kiểm tra chạy trên mỗi thay đổi. Mục 11.4 giải thích việc ghim bộ công cụ và những gì một phiên bản mới của Mathlib làm hỏng. Mục 11.5 theo một phát biểu và một bài tập từ sách sang Lean và quay lại.
 
 ## Mục tiêu
 

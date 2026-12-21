@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240.57pt" height="125.69pt" viewBox="0 0 240.57 125.69">
 <!-- figure g2-rpp-lines-through-origin from figs/G2/g2-rpp-lines-through-origin.py, function lines; fig:rpp-lines-through-origin -->
-<metadata id="m3-figure">{"name": "g2-rpp-lines-through-origin", "source": "figs/G2/g2-rpp-lines-through-origin.py", "function": "lines", "labels": ["fig:rpp-lines-through-origin"], "sha256": "fcef6c76ba6113ab00b76bf0d4e0c6953f3cc450536d53855af59232847f68d1", "alt": "A horizontal square patch of the plane z = 1 floats above the origin O. Two lines through O cross the patch at points P and Q, and the segment PQ on the patch is drawn in colour: it is where the plane through O, P and Q cuts the patch. A third line through O is horizontal and never meets the patch."}</metadata>
+<metadata id="m3-figure">{"name": "g2-rpp-lines-through-origin", "source": "figs/G2/g2-rpp-lines-through-origin.py", "function": "lines", "labels": ["fig:rpp-lines-through-origin"], "sha256": "d5c65e0eb8e5db99274159940d96226b3f471e4ce7105f489ac81347d5e52754", "alt": "A horizontal square patch of the plane z = 1 floats above the origin O. Two lines through O cross the patch at points P and Q, and the segment PQ on the patch is drawn in colour: it is where the plane through O, P and Q cuts the patch. A third line through O is horizontal and never meets the patch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -68,6 +68,7 @@
 <path fill="#1f2328" d="M 121.76 99.51 C 121.76 98.57 121 97.82 120.07 97.82 C 119.14 97.82 118.38 98.57 118.38 99.51 C 118.38 100.44 119.14 101.2 120.07 101.2 C 121 101.2 121.76 100.44 121.76 99.51 Z M 121.76 99.51 "/>
 <path fill="#1f2328" d="M 150.29 62.97 C 150.29 62.04 149.54 61.28 148.6 61.28 C 147.67 61.28 146.91 62.04 146.91 62.97 C 146.91 63.91 147.67 64.66 148.6 64.66 C 149.54 64.66 150.29 63.91 150.29 62.97 Z M 150.29 62.97 "/>
 <path fill="#1f2328" d="M 119.98 32.55 C 119.98 31.61 119.22 30.86 118.29 30.86 C 117.36 30.86 116.6 31.61 116.6 32.55 C 116.6 33.48 117.36 34.23 118.29 34.23 C 119.22 34.23 119.98 33.48 119.98 32.55 Z M 119.98 32.55 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 115.6 95.03 L 108.71 95.03 C 108.16 95.03 107.71 95.47 107.71 96.02 L 107.71 102.99 C 107.71 103.54 108.16 103.98 108.71 103.98 L 115.6 103.98 C 116.14 103.98 116.59 103.54 116.59 102.99 L 116.59 96.02 C 116.59 95.47 116.14 95.03 115.6 95.03 Z M 115.6 95.03 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="109.206" y="102.404"/>
 </g>

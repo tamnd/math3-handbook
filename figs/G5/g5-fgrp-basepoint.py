@@ -58,5 +58,5 @@ def plot(c):
     c.label(X0 + 0.45 * (X1 - X0), "h", pos="below right")
     c.path(L, color="muted", width=0.6, dash="dashed")
     c.label(L[70], r"\bar{h} \cdot f \cdot h", pos="below left", size="footnotesize")
-    c.point(X0, "x_0", pos="below")
-    c.point(X1, "x_1", pos="right")
+    c.point(X0, "x_0", pos="below", halo=True)
+    c.point(X1, "x_1", pos="right", halo=True)

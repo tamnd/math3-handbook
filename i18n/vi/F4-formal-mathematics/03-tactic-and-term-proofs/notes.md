@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F4-formal-mathematics/03-tactic-and-term-proofs/notes.md
-source_hash: "2bf68cdc"
+source_hash: "9813df1c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Tactic bắt nguồn từ hệ LCF của Milner và các đồng nghiệp ở Edinburgh, vào những năm 1970 [@gordon1979]. Trong LCF, một định lý là một giá trị của một kiểu trừu tượng, và chỉ các quy tắc suy luận mới tạo được giá trị của kiểu đó. Một tactic là một chương trình làm việc ngược từ một mục tiêu: nó quy mục tiêu về các mục tiêu con, và trả về một hàm biến các chứng minh của các mục tiêu con thành một chứng minh của mục tiêu. Các *tactical* kết hợp các tactic, như `<;>` và `all_goals` làm trong Lean. Ngôn ngữ ML được tạo ra để viết tactic trong LCF, và hệ thống kiểu của nó bảo vệ kiểu trừu tượng của các định lý. HOL, Isabelle và HOL Light theo thiết kế này, và Rocq cùng Lean lấy tactic từ đó.
 
-Dòng kia bắt đầu với de Bruijn. Trong Automath, từ cuối những năm 1960, một chứng minh là một hạng thức, và một chương trình nhỏ kiểm tra rằng hạng thức có kiểu là mệnh đề của nó [@debruijn1970]. Không có tactic nào, và các hạng thức chứng minh được viết tay. Lean nối hai dòng lại: các chứng minh của nó là hạng thức theo phong cách Automath, và các tactic của nó dựng chúng theo phong cách LCF. Barendregt và Wiedijk đặt tên "tiêu chuẩn de Bruijn" cho tính chất một chương trình nhỏ độc lập kiểm tra được các chứng minh. Bài tổng quan năm 2005 của họ so sánh các trợ lý chứng minh thời đó theo tiêu chuẩn này [@barendregt2005].
+Dòng kia bắt đầu với de Bruijn. Trong Automath, từ cuối những năm 1960, một chứng minh là một hạng thức, và một chương trình nhỏ kiểm tra rằng hạng thức có kiểu là mệnh đề của nó [@debruijn1970]. Không có tactic nào, và các hạng thức chứng minh được viết tay. Lean nối hai dòng lại: các chứng minh của nó là hạng thức theo phong cách Automath, và các tactic của nó dựng chúng theo phong cách LCF. Bài tổng quan năm 2005 của Barendregt và Wiedijk so sánh các trợ lý chứng minh thời đó theo tiêu chuẩn de Bruijn [@barendregt2005].
 
 Kết quả phép chọn cho luật bài trung đã được tìm ra nhiều lần. Bishop nêu một dạng của nó như một bài toán trong cuốn sách về giải tích kiến thiết năm 1967 của ông. Diaconescu chứng minh nó năm 1975 cho các topos: trong một topos mà tiên đề chọn đúng, logic là cổ điển [@diaconescu1975]. Goodman và Myhill đưa ra một chứng minh ngắn cho lý thuyết tập hợp kiến thiết năm 1978 [@goodman1978]. Chứng minh của `Classical.em` trong thư viện lõi của Lean theo cùng lập luận đó, với `propext` và `funext` ở chỗ tính ngoại diên của tập hợp.
 

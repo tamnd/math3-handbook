@@ -1,7 +1,7 @@
 ---
 title: Đa tạp tôpô và bản đồ
 source: content/G4-manifolds/01-smooth-manifolds/02-smf-charts.md
-source_hash: "72d496d1"
+source_hash: "abece133"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cuốn G1 định nghĩa một [[topological-manifold|đa tạp tôpô]] có s�
 2. $M$ [[second-countable|đếm được thứ hai]]: tôpô của nó có một cơ sở đếm được;
 3. $M$ là Euclid địa phương có số chiều $n$: mỗi điểm $p$ có một lân cận mở $U$ cùng một phép đồng phôi $\varphi \colon U \to \varphi(U)$ lên một tập mở của $\mathbb{R}^n$.
 
-Cặp $(U, \varphi)$ trong điều kiện 3 là một bản đồ, và $U$ là miền của nó. Ta viết $\varphi = (x^1, \dots, x^n)$ cho các tọa độ của một bản đồ, với chỉ số ở trên, và gọi các hàm $x^i \colon U \to \mathbb{R}$ là các hàm tọa độ. Một bản đồ với $p \in U$ là một bản đồ tại $p$, và nó có tâm tại $p$ khi $\varphi(p) = 0$. Một bản đồ tại $p$ cho một bản đồ có tâm tại $p$ sau một phép tịnh tiến của $\mathbb{R}^n$. Mục này xem xét các bản đồ của mặt cầu và lý do của các điều kiện 1 và 2.
+Cặp $(U, \varphi)$ trong điều kiện 3 là một bản đồ, và $U$ là miền của nó. Ta viết $\varphi = (x^1, \dots, x^n)$ cho các tọa độ của một bản đồ, với chỉ số ở trên, và gọi các hàm $x^i \colon U \to \mathbb{R}$ là các hàm tọa độ. Một bản đồ với $p \in U$ là một bản đồ tại $p$, và nó có tâm tại $p$ khi $\varphi(p) = 0$. Một bản đồ tại $p$ cho một bản đồ có tâm tại $p$ sau một phép tịnh tiến của $\mathbb{R}^n$.
 
 ## Các bản đồ chiếu nổi của mặt cầu
 
@@ -46,13 +46,13 @@ Một giới hạn không duy nhất phá hỏng nhiều điều của giải t�
 
 ## Vì sao cần đếm được thứ hai
 
-Đường thẳng dài của G1 (@prop:metz-long-line) là Hausdorff, và mỗi điểm của nó có một lân cận đồng phôi với một khoảng mở của $\mathbb{R}$. Nó quá dài để có một cơ sở đếm được. Cuốn G1 chứng minh rằng nó không khả mêtric và không paracompact. Một đa tạp tôpô, nhờ điều kiện 2, là paracompact, và nó có các phân hoạch đơn vị (@thm:ury-partition). Chương 4 dựng các phân hoạch đơn vị trơn trên mọi đa tạp trơn, và nhiều phép dựng của cuốn sách này cần đến chúng. Đường thẳng dài không có các phân hoạch như vậy, và điều kiện 2 loại nó ra.
+Đường thẳng dài của G1 (@prop:metz-long-line) là Hausdorff, và mỗi điểm của nó có một lân cận đồng phôi với một khoảng mở của $\mathbb{R}$. Nó quá dài để có một cơ sở đếm được. Cuốn G1 chứng minh rằng nó không khả mêtric và không paracompact. Một đa tạp tôpô, nhờ điều kiện 2, là paracompact, và nó có các phân hoạch đơn vị (@thm:ury-partition). Chương 4 dựng các phân hoạch đơn vị trơn trên mọi đa tạp trơn, và nhiều phép dựng của cuốn sách này cần đến chúng. Điều kiện 2 loại đường thẳng dài ra.
 
 Điều kiện 2 còn có một công dụng thứ hai. Một không gian đếm được thứ hai có nhiều nhất đếm được thành phần liên thông, và mỗi tập mở của nó cũng vậy. Một tập không đếm được với tôpô rời rạc là Euclid địa phương có số chiều $0$, Hausdorff và không đếm được thứ hai. Điều kiện 2 cũng loại nó ra, và vì thế loại ra hợp rời của không đếm được đường thẳng.
 
 ## Số chiều
 
-Số $n$ trong điều kiện 3 là số chiều của $M$. Liệu một không gian khác rỗng có thể có các bản đồ lên các tập mở của $\mathbb{R}^n$ và của $\mathbb{R}^m$ với $m \ne n$ không? Một tập mở khác rỗng của $\mathbb{R}^n$ và một tập mở khác rỗng của $\mathbb{R}^m$ không bao giờ đồng phôi khi $m \ne n$. Đây là tính bất biến của số chiều, một định lý của Brouwer [@brouwer1911b]. Chứng minh của nó cho các tập mở cần các công cụ của tôpô đại số, và cuốn G5 chứng minh nó. Với đa tạp trơn, câu hỏi dễ hơn. Chương 2 chứng minh rằng một vi phôi giữa các tập mở của $\mathbb{R}^n$ và $\mathbb{R}^m$ buộc $m = n$, nhờ quy tắc dây chuyền. Vậy số chiều của một đa tạp trơn được định nghĩa đúng đắn, và ta viết $\dim M = n$. Ta gọi một đa tạp có số chiều $n$ là một $n$-đa tạp.
+Số $n$ trong điều kiện 3 là số chiều của $M$. Liệu một không gian khác rỗng có thể có các bản đồ lên các tập mở của $\mathbb{R}^n$ và của $\mathbb{R}^m$ với $m \ne n$ không? Một tập mở khác rỗng của $\mathbb{R}^n$ và một tập mở khác rỗng của $\mathbb{R}^m$ không bao giờ đồng phôi khi $m \ne n$. Đây là tính bất biến của số chiều, một định lý của Brouwer [@brouwer1911b]. Cuốn G5 chứng minh nó bằng các công cụ của tôpô đại số. Với đa tạp trơn, câu hỏi dễ hơn. Chương 2 chứng minh rằng một vi phôi giữa các tập mở của $\mathbb{R}^n$ và $\mathbb{R}^m$ buộc $m = n$, nhờ quy tắc dây chuyền. Vậy số chiều của một đa tạp trơn được định nghĩa đúng đắn, và ta viết $\dim M = n$. Ta gọi một đa tạp có số chiều $n$ là một $n$-đa tạp.
 
 ::: check chk:smf-charts
 1. Tìm $\varphi_N(0, 0.6, 0.8)$ và $\varphi_S(0, 0.6, 0.8)$, và kiểm tra rằng điểm thứ hai bằng điểm thứ nhất chia cho bình phương độ dài của nó.

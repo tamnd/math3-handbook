@@ -2,7 +2,7 @@
 title: The Weierstrass function
 ---
 
-An elliptic function needs order at least $2$. The simplest choice is a double pole at each lattice point with principal part $1/(z - \omega)^2$ and no residue. The sum $\sum_\omega (z - \omega)^{-2}$ does not converge, but a small correction makes it converge. This section constructs the function, proves that it is elliptic, and finds its Laurent series. Throughout, $\Lambda$ is a lattice, $h$ is the number of @eq:ell-height, and $\sum'$ denotes a sum over $\omega \in \Lambda \setminus \{ 0 \}$.
+An elliptic function needs order at least $2$. The simplest choice is a double pole at each lattice point with principal part $1/(z - \omega)^2$ and no residue. The sum $\sum_\omega (z - \omega)^{-2}$ does not converge, but a small correction makes it converge. Throughout, $\Lambda$ is a lattice, $h$ is the number of @eq:ell-height, and $\sum'$ denotes a sum over $\omega \in \Lambda \setminus \{ 0 \}$.
 
 ## Lattice sums
 
@@ -14,8 +14,6 @@ $$ \sum_{\max(|m|, |n|) > N} |m \omega_1 + n \omega_2|^{-s} \le \frac{8}{(s - 2)
 ::: proof
 Group the lattice points into rings: ring $k \ge 1$ holds the $8k$ points $m \omega_1 + n \omega_2$ with $\max(|m|, |n|) = k$. On ring $k$ we have $|\omega| \ge h k$ by @lem:ell-lattice-bound, and $|\omega| \le k (|\omega_1| + |\omega_2|) = C k$. So ring $k$ contributes between $8k (C k)^{-s}$ and $8k (h k)^{-s}$. The sum of $k^{1 - s}$ converges exactly when $s > 2$. For the tail, $\sum_{k > N} k^{1-s} \le \int_N^\infty x^{1 - s} \, dx = \frac{N^{2 - s}}{s - 2}$, which gives @eq:ell-tail.
 :::
-
-So $\sum' |\omega|^{-3}$ converges, and $\sum' |\omega|^{-2}$ diverges, like $\int \! \int (x^2 + y^2)^{-1} \, dx \, dy$ over the plane outside a disc.
 
 ## The definition
 

@@ -2,7 +2,7 @@
 title: Normal bundles and tubes
 ---
 
-Take a closed curve in $\mathbb{R}^3$ and a small disc at each of its points, at right angles to the curve. The discs fill a thin tube round the curve, and different discs do not meet. The disc at a point lies in the plane of the normal vectors there. These planes form a bundle over the curve, and the tube is a copy of the vectors of length less than the radius. This section makes the picture exact.
+Take a closed curve in $\mathbb{R}^3$ and a small disc at each of its points, at right angles to the curve. The discs fill a thin tube round the curve, and different discs do not meet. The disc at a point lies in the plane of the normal vectors there. These planes form a bundle over the curve, and the tube is a copy of the vectors of length less than the radius.
 
 ## The normal bundle
 
@@ -62,8 +62,6 @@ The total space $NM$ is a manifold of dimension $m + (n - m) = n$, and $E$ is sm
 
 So $E$ is a bijective local diffeomorphism of $NM_\varepsilon$ onto $U_\varepsilon$. Its inverse is smooth, since near each point it is the local inverse of the inverse function theorem.
 :::
-
-The proof gives more than it states. The point $p$ of step 4 is the only nearest point of $M$ to $x$, by the injectivity, so the nearest point map $U_\varepsilon \to M$, $x \mapsto p$, is smooth. It is a retraction: it fixes the points of $M$. The theorem also holds for noncompact $M$, with a positive function $\varepsilon(p)$ in place of the constant, by a partition of unity.
 
 ## The tube of a closed curve
 

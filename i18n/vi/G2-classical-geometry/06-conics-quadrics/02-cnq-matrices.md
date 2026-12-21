@@ -1,7 +1,7 @@
 ---
 title: Cônic như các phương trình bậc hai
 source: content/G2-classical-geometry/06-conics-quadrics/02-cnq-matrices.md
-source_hash: "93d78a90"
+source_hash: "05daeeed"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Cho $x = M x' + t$ là một ánh xạ afin với một ma trận khả nghịch
 $$ \hat M = \begin{pmatrix} M & t \\ 0 & 1 \end{pmatrix} . $$
 Vậy $q(M x' + t) = \hat x'^{\mathsf T} (\hat M^{\mathsf T} \hat A \hat M) \hat x'$. Trong tọa độ mới, cônic có ma trận
 $$ \hat A' = \hat M^{\mathsf T} \hat A \hat M , \qquad \text{với phần bậc hai} \qquad A' = M^{\mathsf T} A M . $$ {#eq:cnq-change}
-Các ma trận mới tương đẳng với các ma trận cũ (@def:form-congruent). Theo luật quán tính Sylvester (@thm:form-sylvester), $A'$ có ký số của $A$, và $\hat A'$ có ký số của $\hat A$. Các định thức thay đổi theo một thừa số dương: $\det \hat A' = (\det M)^2 \det \hat A$ và $\det A' = (\det M)^2 \det A$. Thay $q$ bởi $\lambda q$ nhân các định thức với $\lambda^3$ và $\lambda^2$. Nếu $\lambda < 0$, nó hoán đổi hai số của mỗi ký số.
+Các ma trận mới tương đẳng với các ma trận cũ (@def:form-congruent). Theo luật quán tính Sylvester (@thm:form-sylvester), $A'$ có ký số của $A$, và $\hat A'$ có ký số của $\hat A$. Các định thức thay đổi theo một thừa số dương: $\det \hat A' = (\det M)^2 \det \hat A$ và $\det A' = (\det M)^2 \det A$.
 
 Một phép tịnh tiến $x = x' + t$ đổi phần tuyến tính thành $A t + b$ và hằng số thành $q(t)$. Nếu $A$ khả nghịch, điểm $t = -A^{-1} b$ khử phần tuyến tính. Nó là tâm của cônic, và $q(t + x') = x'^{\mathsf T} A x' + q(t)$. Nếu $\det A = 0$, có thể không có tâm: parabol $x_1^2 - x_2$ không có tâm.
 

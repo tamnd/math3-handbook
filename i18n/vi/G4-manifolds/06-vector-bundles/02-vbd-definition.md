@@ -1,7 +1,7 @@
 ---
 title: Phân thớ vectơ
 source: content/G4-manifolds/06-vector-bundles/02-vbd-definition.md
-source_hash: "66ff78d4"
+source_hash: "ad6c675d"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Cho $M$ là một đa tạp trơn và $k \ge 0$ là một số nguyên. Một **
 Một ánh xạ $\Phi$ như trong điều kiện 2 của @def:vbd-vector-bundle là một **tầm thường hóa địa phương** của $E$ trên $U$. Ta viết $\Phi(\xi) = (\pi(\xi), \Phi_p(\xi))$ với $\xi \in E_p$, để $\Phi_p \colon E_p \to \mathbb{R}^k$ là một đẳng cấu tuyến tính. Một tầm thường hóa địa phương trên toàn bộ $M$ là một tầm thường hóa toàn cục.
 :::
 
-@fig:vbd-trivialization vẽ hai tầm thường hóa địa phương của cùng một phân thớ đường thẳng trên hai khoảng giao nhau. Mỗi tầm thường hóa làm thẳng phân thớ trên khoảng của riêng nó, và chúng sai khác nhau một thừa số trên mỗi thớ.
+@fig:vbd-trivialization vẽ hai tầm thường hóa địa phương của cùng một phân thớ đường thẳng trên hai khoảng giao nhau.
 
 ::: figure fig:vbd-trivialization {fig=g4-vbd-trivialization width=1.0}
 Một phân thớ đường thẳng trên một khoảng $U_\alpha \cup U_\beta$, được vẽ thành một dải các đường thẳng. (a) Tầm thường hóa $\Phi_\alpha$ trên $U_\alpha$ làm cho các đường thẳng trên $U_\alpha$ thẳng đứng và đánh dấu các độ cao $\pm 1$. (b) Tầm thường hóa $\Phi_\beta$ trên $U_\beta$ làm điều tương tự với các vạch đánh dấu khác. (c) Trên phần giao, độ cao theo $\Phi_\alpha$ bằng $g_{\alpha\beta}(p)$ nhân với độ cao theo $\Phi_\beta$, và thừa số $g_{\alpha\beta}(p)$ thay đổi theo $p$.
@@ -39,11 +39,11 @@ $$ \Phi \Big( p, \sum_{i=1}^n v^i \frac{\partial}{\partial x^i}\Big|_p \Big) = \
 biến $\pi^{-1}(U) \subseteq TM$ lên $U \times \mathbb{R}^n$, và nó tuyến tính trên mỗi không gian tiếp xúc. Hợp tiếp với $\varphi \times \mathrm{id}$, nó là bản đồ tự nhiên @eq:tgt-natural-chart của $TM$, nên nó là một vi phôi. Do đó $TM$ là một phân thớ vectơ hạng $n$ theo @thm:tgt-tangent-bundle, và mỗi bản đồ cho một tầm thường hóa địa phương. Tương tự, các thành phần $(\xi_1, \dots, \xi_n)$ của $\sum_i \xi_i \, dx^i|_p$ cho các tầm thường hóa địa phương của $T^*M$ (@def:tgt-cotangent-bundle).
 :::
 
-Dải Möbius $E_1$ có các tầm thường hóa địa phương @eq:vbd-mobius-chart, nhưng ta chưa biến nó thành một đa tạp trơn. @prop:vbd-mobius dưới đây làm việc này bằng một cách dựng tổng quát.
+Dải Möbius $E_1$ có các tầm thường hóa địa phương @eq:vbd-mobius-chart, nhưng nó chưa là một đa tạp trơn. @prop:vbd-mobius dưới đây biến nó thành đa tạp trơn bằng một cách dựng tổng quát.
 
 ## Hàm chuyển
 
-Hai tầm thường hóa địa phương trên hai tập giao nhau so sánh cùng một thớ với $\mathbb{R}^k$ theo hai cách. Chúng sai khác nhau một ma trận khả nghịch tại mỗi điểm. Ta viết $\mathrm{GL}(k, \mathbb{R})$ cho nhóm các ma trận thực khả nghịch cỡ $k \times k$, một tập mở của $\mathbb{R}^{k^2}$.
+Hai tầm thường hóa địa phương trên hai tập giao nhau so sánh cùng một thớ với $\mathbb{R}^k$ theo hai cách. Ta viết $\mathrm{GL}(k, \mathbb{R})$ cho nhóm các ma trận thực khả nghịch cỡ $k \times k$, một tập mở của $\mathbb{R}^{k^2}$.
 
 ::: definition def:vbd-transition (Hàm chuyển)
 Cho $\Phi_\alpha$ và $\Phi_\beta$ là các tầm thường hóa địa phương của $E$ trên $U_\alpha$ và $U_\beta$. Với $p \in U_\alpha \cap U_\beta$, ánh xạ $\Phi_{\alpha, p} \circ \Phi_{\beta, p}^{-1}$ là một đẳng cấu tuyến tính của $\mathbb{R}^k$. Ma trận $g_{\alpha\beta}(p)$ của nó được định nghĩa bởi
@@ -259,7 +259,7 @@ Một đồng cấu phân thớ $F \colon E \to E'$ trên $M$ là đẳng cấu 
 $F$ là một song ánh, và nghịch đảo của nó tuyến tính trên mỗi thớ. Gần mỗi điểm, chọn các tầm thường hóa địa phương $\Phi$ của $E$ và $\Phi'$ của $E'$ trên cùng một tập $U$. Khi đó $\Phi' \circ F \circ \Phi^{-1}(p, v) = (p, A(p) v)$ với $A(p)$ khả nghịch, và $\Phi \circ F^{-1} \circ \Phi'^{-1}(p, w) = (p, A(p)^{-1} w)$. Các phần tử của $A(p)^{-1}$ trơn theo quy tắc Cramer, nên $F^{-1}$ trơn.
 :::
 
-Hai đối chu trình trên cùng một phủ cho các phân thớ đẳng cấu khi $g'_{\alpha\beta} = \lambda_\alpha \, g_{\alpha\beta} \, \lambda_\beta^{-1}$ với các ánh xạ trơn $\lambda_\alpha \colon U_\alpha \to \mathrm{GL}(k, \mathbb{R})$: các ánh xạ $[\alpha, p, v] \mapsto [\alpha, p, \lambda_\alpha(p) v]$ khớp với nhau thành một đẳng cấu. Một phân thớ $E$ với các tầm thường hóa $\Phi_\alpha$ đẳng cấu với phân thớ mà @thm:vbd-cocycle dựng từ các hàm chuyển của nó, qua $\xi \mapsto [\alpha, \pi(\xi), \Phi_{\alpha, \pi(\xi)}(\xi)]$. Vậy phân thớ đó là duy nhất sai khác một đẳng cấu. Bây giờ ta có thể biến dải Möbius thành một phân thớ trơn, từ một đối chu trình trên hai cung.
+Hai đối chu trình trên cùng một phủ cho các phân thớ đẳng cấu khi $g'_{\alpha\beta} = \lambda_\alpha \, g_{\alpha\beta} \, \lambda_\beta^{-1}$ với các ánh xạ trơn $\lambda_\alpha \colon U_\alpha \to \mathrm{GL}(k, \mathbb{R})$: các ánh xạ $[\alpha, p, v] \mapsto [\alpha, p, \lambda_\alpha(p) v]$ khớp với nhau thành một đẳng cấu. Một phân thớ $E$ với các tầm thường hóa $\Phi_\alpha$ đẳng cấu với phân thớ mà @thm:vbd-cocycle dựng từ các hàm chuyển của nó, qua $\xi \mapsto [\alpha, \pi(\xi), \Phi_{\alpha, \pi(\xi)}(\xi)]$. Vậy phân thớ đó là duy nhất sai khác một đẳng cấu.
 
 ::: proposition prop:vbd-mobius (Phân thớ Möbius)
 Phủ $S^1$ bởi $U_1 = S^1 \setminus \{ (1, 0) \}$ và $U_2 = S^1 \setminus \{ (-1, 0) \}$. Phần giao của chúng là hợp của nửa trên mở $A$ và nửa dưới mở $B$ của đường tròn. Đặt

@@ -1,12 +1,12 @@
 ---
 title: Số pi
 source: content/S7-shapes-area-and-volume/08-around-a-circle/03-circum-pi.md
-source_hash: "153a675f"
+source_hash: "206cd09e"
 translator: agent
 reviewed_by: ""
 ---
 
-Bảng ở mục trước cho khoảng 3.14 với mọi vật tròn. Trong mục này, bạn thấy vì sao con số này như nhau với mọi hình tròn, và vì sao nó phải nằm giữa 3 và 4.
+Bảng ở mục trước cho khoảng 3.14 với mọi vật tròn.
 
 ## Cùng một số cho mọi hình tròn
 
@@ -45,7 +45,7 @@ Hình lục giác cho 3. Để tiến gần hơn tới $\pi$, hãy dùng nhiều
 Các đa giác đều có 6, 12 và 24 cạnh nằm trong một hình tròn có bề ngang 1 m. Chu vi của chúng khoảng 3.00 m, 3.11 m và 3.13 m.
 :::
 
-Các chu vi ngày càng gần 3.14 m. Bạn đã gặp ý tưởng này ở S6. Hơn hai nghìn năm trước, Archimedes đã dùng những hình có 96 cạnh ở bên trong và bên ngoài một hình tròn. Ông chứng tỏ rằng $\pi$ nằm giữa $3\frac{10}{71}$ và $3\frac{1}{7}$. Viết dưới dạng số thập phân, cả hai số này đều bắt đầu bằng 3.14.
+Các chu vi ngày càng gần 3.14 m.
 
 ## Các chữ số của pi
 

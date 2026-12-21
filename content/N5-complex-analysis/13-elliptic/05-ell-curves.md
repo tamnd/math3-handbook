@@ -2,7 +2,7 @@
 title: Elliptic curves and the addition law
 ---
 
-The differential equation @eq:ell-differential-equation says that the point $(\wp(z), \wp'(z))$ lies on the curve $y^2 = 4x^3 - g_2 x - g_3$. This section shows that $z \mapsto (\wp(z), \wp'(z))$ identifies the torus $\mathbb{C}/\Lambda$ with this curve. The addition of points on the torus then becomes a geometric construction with lines.
+The differential equation @eq:ell-differential-equation says that the point $(\wp(z), \wp'(z))$ lies on the curve $y^2 = 4x^3 - g_2 x - g_3$. This section shows that $z \mapsto (\wp(z), \wp'(z))$ identifies the torus $\mathbb{C}/\Lambda$ with this curve.
 
 ## The curve of a lattice
 
@@ -38,7 +38,7 @@ For a rectangular lattice with $\omega_1 > 0$ and $\omega_2 \in i\mathbb{R}$, @f
 
 ## The addition theorem
 
-The torus $\mathbb{C}/\Lambda$ is a group under addition. The map $\Phi$ carries this addition to the curve. The next theorem gives the coordinates of $\Phi(z + w)$ in terms of those of $\Phi(z)$ and $\Phi(w)$.
+The map $\Phi$ carries the addition of the torus to the curve. The next theorem gives the coordinates of $\Phi(z + w)$ in terms of those of $\Phi(z)$ and $\Phi(w)$.
 
 ::: theorem thm:ell-addition (The addition theorem)
 For $z, w \in \mathbb{C}$ with $z, w, z + w \notin \Lambda$ and $\wp(z) \ne \wp(w)$,
@@ -75,7 +75,7 @@ By @prop:ell-torus-curve and the proof of @thm:ell-addition, the chord construct
 $$ \Phi(z + w) = \Phi(z) + \Phi(w) . $$ {#eq:ell-group-law}
 So the chord construction makes $E$ an abelian group, and $\Phi$ is an isomorphism of groups. The associative law is the hard part of a direct algebraic proof. Here it comes from the associative law in $\mathbb{C}$. @exr:ell-group-law asks for the algebraic proof in one case.
 
-The formulas of the chord construction use only the field operations. So for $g_2$ and $g_3$ in a field $K$, the points of $E$ with coordinates in $K$ form a subgroup. For $K = \mathbb{Q}$ this group is the subject of a large part of number theory. The points with $y = 0$ are the three points $\Phi(\frac{\omega_1}{2})$, $\Phi(\frac{\omega_1 + \omega_2}{2})$, $\Phi(\frac{\omega_2}{2})$, and they have order $2$ in the group.
+The formulas of the chord construction use only the field operations. So for $g_2$ and $g_3$ in a field $K$, the points of $E$ with coordinates in $K$ form a subgroup. The points with $y = 0$ are the three points $\Phi(\frac{\omega_1}{2})$, $\Phi(\frac{\omega_1 + \omega_2}{2})$, $\Phi(\frac{\omega_2}{2})$, and they have order $2$ in the group.
 
 ::: check chk:ell-curves
 On the curve $y^2 = 4x^3 - 4x + 4$ of @fig:ell-addition: (a) check that $g_2^3 - 27 g_3^2 \ne 0$; (b) use the chord construction to add $P = (0, 2)$ and $Q = (1, 2)$; (c) find the points $P \ne O$ with real coordinates and $P + P = O$.

@@ -35,7 +35,7 @@ def nonunique(c):
     tc = float(np.cbrt(Y1))
     ts = np.linspace(-tc, tc, 241)
     c.region([(-tc, 0), (tc, 0)] + [(t, t ** 3) for t in ts[::-1]], color="accent")
-    c.axes(-T1, T1, -Y1, Y1, xlabel="t", ylabel="y", xticks=[-1, 1], yticks=[-2, -1, 1, 2])
+    c.axes(-T1, T1, -Y1, Y1, xlabel="t", ylabel="y", xticks=[-1, 1], yticks=[-2, -1, 1, 2], halo=True)
     for s in SHIFTS:
         tr = np.linspace(s, min(T1, s + tc), 120)
         c.curve([(t, piece(t, s)) for t in tr], color="ink", width=style.VECTOR)

@@ -36,7 +36,7 @@ Cho $G$ là một nhóm con của $E(2)$. Ánh xạ $p \colon G \to O(2)$ gửi 
 Quy tắc $p(gg') = AA' = p(g)p(g')$ ở trên nói rằng $p$ là một đồng cấu. Ảnh của nó là $G_0$ theo định nghĩa. Một phép đẳng cự $x \mapsto Ax + b$ có phần tuyến tính $I$ khi và chỉ khi nó là một phép tịnh tiến, nên hạt nhân là $T$. Hạt nhân của một đồng cấu là một nhóm con chuẩn tắc, ảnh là một nhóm con, và định lý đẳng cấu thứ nhất (@thm:hom-first-isomorphism) cho $G/T \cong G_0$.
 :::
 
-Vậy $G$ là hợp của các lớp ghép $gT$, mỗi lớp ứng với một ma trận $A$ thuộc $G_0$. Mỗi lớp ghép là tập mọi $x \mapsto Ax + b + \mathbf{v}$ với $\mathbf{v}$ thuộc $\Lambda$, với một $b$ cố định. Nếu $G_0$ hữu hạn thì $G$ được sinh bởi $T$ và, với mỗi ma trận của $G_0$, một phần tử có ma trận đó.
+Vậy $G$ là hợp của các lớp kề $gT$, mỗi lớp ứng với một ma trận $A$ thuộc $G_0$. Mỗi lớp kề là tập mọi $x \mapsto Ax + b + \mathbf{v}$ với $\mathbf{v}$ thuộc $\Lambda$, với một $b$ cố định. Nếu $G_0$ hữu hạn thì $G$ được sinh bởi $T$ và, với mỗi ma trận của $G_0$, một phần tử có ma trận đó.
 
 ::: proposition prop:wpg-point-group-acts (Nhóm điểm giữ nguyên các phép tịnh tiến)
 Cho $G$ là một nhóm con của $E(2)$. Nếu $A \in G_0$ và $\mathbf{v} \in \Lambda$ thì $A\mathbf{v} \in \Lambda$. Vậy mỗi ma trận của $G_0$ biến $\Lambda$ lên $\Lambda$.

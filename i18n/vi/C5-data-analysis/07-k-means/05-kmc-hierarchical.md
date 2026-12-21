@@ -1,7 +1,7 @@
 ---
 title: "Phân cụm phân cấp"
 source: content/C5-data-analysis/07-k-means/05-kmc-hierarchical.md
-source_hash: "6edcd63e"
+source_hash: "950b2462"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ Công thức cập nhật còn cho thấy các độ cao không bao giờ giảm
 7. trả về các lần gộp và độ cao của chúng
 :::
 
-Hàm `Agglomerative` của gói `cluster` thực hiện các dòng này, và hàm `LanceWilliams` thực hiện dòng 5. Phép tìm ở dòng 3 xét mọi cặp, nên chương trình tốn $O(n^3)$ phép toán và $O(n^2)$ bộ nhớ. Với liên kết Ward, chương trình dùng một nửa bình phương khoảng cách của các điểm. Khi đó mỗi độ cao là mức tăng của $W$ theo @prop:kmc-ward, và phép kiểm thử `TestWardHeights` kiểm tra rằng các độ cao cộng lại bằng $T$.
+Hàm `Agglomerative` của gói `cluster` thực hiện các dòng này, và hàm `LanceWilliams` thực hiện dòng 5. Phép tìm ở dòng 3 xét mọi cặp, nên chương trình tốn $O(n^3)$ phép toán và $O(n^2)$ bộ nhớ.
 
 ```go file=examples/C5/cluster/hier.go region=kmc-lance-williams
 switch link {
@@ -85,7 +85,7 @@ default: // Ward, with half squared distances
 }
 ```
 
-Phân hoạch thành $k$ cụm là trạng thái sau $n - k$ lần gộp đầu tiên. Các liên kết khác nhau cho các phân hoạch khác nhau. @fig:kmc-linkage cho thấy hai dải dài và một nhóm tròn. Liên kết đơn đi theo các chuỗi điểm gần nhau dọc mỗi dải và tìm ra ba nhóm. Liên kết đầy đủ và liên kết Ward ưa các cụm gọn, nên chúng cắt ngang các dải. Chính các chuỗi này là điểm yếu của liên kết đơn khi có vài điểm nằm giữa hai nhóm. Một chuỗi các điểm đó có thể gộp hai nhóm thành một cụm, một hiệu ứng gọi là xâu chuỗi.
+Phân hoạch thành $k$ cụm là trạng thái sau $n - k$ lần gộp đầu tiên. @fig:kmc-linkage cho thấy hai dải dài và một nhóm tròn. Liên kết đơn đi theo các chuỗi điểm gần nhau dọc mỗi dải và tìm ra ba nhóm. Liên kết đầy đủ và liên kết Ward ưa các cụm gọn, nên chúng cắt ngang các dải. Chính các chuỗi này là điểm yếu của liên kết đơn khi có vài điểm nằm giữa hai nhóm. Một chuỗi các điểm đó có thể gộp hai nhóm thành một cụm, một hiệu ứng gọi là xâu chuỗi.
 
 ::: figure fig:kmc-linkage {fig=c5-kmc-linkage width=0.95}
 Hai dải, mỗi dải 50 điểm, và một nhóm tròn 25 điểm, được cắt thành ba cụm bằng liên kết đơn (trên), liên kết đầy đủ (giữa) và liên kết Ward (dưới). Liên kết đơn tìm ra ba nhóm. Các chỉ số Rand hiệu chỉnh so với các nhóm là 1, 0.206 và 0.298, và 0.322 với liên kết trung bình.
@@ -107,7 +107,7 @@ Giả sử khẳng định đúng với $t - 1$. Liên kết đơn gộp hai c�
 Sau $n - k$ lần gộp, các cụm là các thành phần của $F_{n-k}$, tức cây $F_{n-1}$ bỏ đi $k - 1$ cạnh dài nhất $e_{n-k+1}, \dots, e_{n-1}$.
 :::
 
-Vậy liên kết đơn không tốn hơn một cây khung nhỏ nhất. Thuật toán Prim (@alg:prim) trên đồ thị đầy đủ tốn $O(n^2)$ phép toán, và hàm `MSTCut` dùng nó. Phép kiểm thử `TestSingleIsMSTCut` kiểm tra @thm:kmc-single-mst trên các điểm mô phỏng. @fig:kmc-mst cho thấy cây đã cắt.
+Vậy liên kết đơn không tốn hơn một cây khung nhỏ nhất. Thuật toán Prim (@alg:prim) trên đồ thị đầy đủ tốn $O(n^2)$ phép toán, và hàm `MSTCut` dùng nó. @fig:kmc-mst cho thấy cây đã cắt.
 
 ::: figure fig:kmc-mst {fig=c5-kmc-mst width=0.95}
 Ba mươi sáu điểm, 12 điểm quanh mỗi điểm $(0, 0)$, $(4, 0.5)$ và $(2, 3.5)$. Trái: cây khung nhỏ nhất của đồ thị đầy đủ với các khoảng cách Euclid làm trọng số. Phải: hai cạnh dài nhất, dài 2.201 và 2.019, vẽ nét đứt, và ba thành phần còn lại mang ba ký hiệu. Cạnh tiếp theo dài 0.934. Các thành phần là ba nhóm và cũng là ba cụm của liên kết đơn.
@@ -129,7 +129,7 @@ Một **biểu đồ cây** vẽ các lần gộp thành một cây. Các điể
 Biểu đồ cây của liên kết Ward trên 150 bông hoa diên vĩ. Trục dọc là căn bậc hai của độ cao, để các lần gộp thấp vẫn nhìn thấy được. Dưới mỗi lá là ký hiệu loài của nó: setosa tô đặc, versicolor rỗng, virginica dấu chéo. Đường nét đứt cắt cây thành ba cụm, gồm 50, 64 và 36 bông. Các độ cao cộng lại bằng 681.37, tổng bình phương toàn phần.
 :::
 
-Vậy 16 bông bị xếp sai. Các liên kết khác xếp sai 48 (đơn), 24 (đầy đủ) và 14 (trung bình). Lần chạy tốt nhất trong 20 lần chạy k-means cũng xếp sai 16 bông, với $W = 78.85$. Phép cắt Ward có $W = 681.37 - 75.65 - 526.42 = 79.30$. Mỗi lần gộp của liên kết Ward là lần gộp tốt nhất ở bước của nó, nhưng một chuỗi tham lam các lần gộp tốt nhất không nhất thiết cho phân hoạch tốt nhất. Phép kiểm thử `TestIris` kiểm tra các số này.
+Vậy 16 bông bị xếp sai. Các liên kết khác xếp sai 48 (đơn), 24 (đầy đủ) và 14 (trung bình). Lần chạy tốt nhất trong 20 lần chạy k-means cũng xếp sai 16 bông, với $W = 78.85$. Phép cắt Ward có $W = 681.37 - 75.65 - 526.42 = 79.30$. Mỗi lần gộp của liên kết Ward là lần gộp tốt nhất ở bước của nó, nhưng một chuỗi tham lam các lần gộp tốt nhất không nhất thiết cho phân hoạch tốt nhất.
 
 ::: check chk:kmc-hierarchical
 1. Bốn điểm trên đường thẳng nằm tại 0, 1, 3 và 7. Hãy chạy liên kết đơn và liên kết đầy đủ bằng tay, và cho độ cao của các lần gộp.

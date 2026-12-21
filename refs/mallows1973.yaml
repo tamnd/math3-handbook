@@ -1,0 +1,12 @@
+key: mallows1973
+type: article
+authors: [C. L. Mallows]
+title: "Some comments on Cp"
+journal: Technometrics
+volume: 15
+number: 4
+year: 1973
+pages: 661-675
+doi: 10.1080/00401706.1973.10489103
+open: false
+note: Defines the statistic Cp, the residual sum of squares of a subset of regressors scaled by an estimate of the noise variance plus twice the number of regressors, as an estimate of the scaled prediction error, and shows how to read a plot of Cp against the number of regressors.

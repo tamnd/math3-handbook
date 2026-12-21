@@ -1,0 +1,5 @@
+title: "Correlation inequalities: Harris, FKG and the four functions theorem"
+budget: 26
+concepts: [up-set, down-set, harris-inequality, log-supermodular-function, four-functions-theorem, fkg-inequality]
+figures: [d4-corr-opening, d4-corr-graph-events, d4-corr-harris, d4-corr-exact, d4-corr-four-functions, d4-corr-daykin, d4-corr-fkg, d4-corr-counterexample, d4-corr-bk, d4-corr-spanning-tree]
+sources: [harris1960, kleitman1966, fortuin1971, holley1974, ahlswede1978, vandenbergkesten1985, reimer2000, burtonpemantle1993, kesten1980, kirchhoff1847, alon2016]

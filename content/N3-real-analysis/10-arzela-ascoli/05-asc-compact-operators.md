@@ -2,7 +2,7 @@
 title: Compact operators
 ---
 
-The integral operator of @sec:nsp-operators sends each function $f$ of the unit ball of $C[a, b]$ to a function $Tf$ with one modulus of continuity. So the images form an equicontinuous family, and the Arzelà-Ascoli theorem makes the set of images relatively compact. This section gives a name to such linear maps and proves that integral operators have the property.
+The integral operator of @sec:nsp-operators sends the unit ball of $C[a, b]$ to a bounded equicontinuous family, which is relatively compact by the Arzelà-Ascoli theorem. This section names such linear maps and proves that integral operators have the property.
 
 ::: definition def:asc-compact-operator (Compact operator)
 Let $V$ and $W$ be normed spaces, and let $B = \{ x \in V : \lVert x \rVert \le 1 \}$ be the closed unit ball of $V$. A linear map $T \colon V \to W$ is a **compact operator** when the set $T(B)$ is relatively compact in $W$.
@@ -34,7 +34,7 @@ $$ |Tf(x) - Tf(x')| \le \int_a^b |k(x, y) - k(x', y)| \, |f(y)| \, dy \le (b - a
 The number $\delta$ does not depend on $f$, so $T(B)$ is uniformly equicontinuous. By @thm:asc-arzela-ascoli, $T(B)$ is relatively compact in $C[a, b]$.
 :::
 
-The proof uses only $|f| \le 1$ and the integrals of $k(x, \cdot) f$. So the same proof applies to bounded functions $f$ that are integrable in the sense of N1. It shows that $T$ sends the bounded integrable functions with $|f| \le 1$ to a relatively compact set of $C[a, b]$. Rough functions have smooth images, and @fig:asc-integral-operator shows this for the kernel
+The proof uses only $|f| \le 1$ and the integrals of $k(x, \cdot) f$. So it shows that $T$ sends the bounded functions with $|f| \le 1$ that are integrable in the sense of N1 to a relatively compact set of $C[a, b]$. Rough functions have smooth images, and @fig:asc-integral-operator shows this for the kernel
 $$ k(x, y) = \min(x, y) - xy \qquad (0 \le x, y \le 1) . $$
 For this kernel the function $u = Tf$ solves $-u'' = f$ with $u(0) = u(1) = 0$. Let $s_n(y)$ be the sign of $\sin(n \pi y)$, a square wave with $n$ pieces. Any two of the $s_n$ differ by $2$ at some point, so no subsequence of $(s_n)$ converges uniformly. The images $T s_n$ are smooth, with maxima $1/(8n^2)$, and they converge uniformly to $0$.
 

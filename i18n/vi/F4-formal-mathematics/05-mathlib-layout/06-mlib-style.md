@@ -1,12 +1,12 @@
 ---
 title: Phong cách và các linter
 source: content/F4-formal-mathematics/05-mathlib-layout/06-mlib-style.md
-source_hash: "cb679aa3"
+source_hash: "810f6b06"
 translator: agent
 reviewed_by: ""
 ---
 
-Một thư viện 2,4 triệu dòng do hàng trăm người viết chỉ còn dễ đọc nếu nó có một phong cách duy nhất. Mathlib có một hướng dẫn phong cách, và phần lớn các quy tắc của nó được kiểm tra bởi các chương trình gọi là *linter*, chạy trên mỗi pull request. Một số linter chạy ngay khi bạn gõ, và các linter khác chạy theo yêu cầu với lệnh `#lint`. Mục này cho thấy các quy tắc mà người đọc Mathlib gặp đầu tiên.
+Một thư viện 2,4 triệu dòng do hàng trăm người viết chỉ còn dễ đọc nếu nó có một phong cách duy nhất. Mathlib có một hướng dẫn phong cách, và phần lớn các quy tắc của nó được kiểm tra bởi các chương trình gọi là *linter*, chạy trên mỗi pull request. Một số linter chạy ngay khi bạn gõ, và các linter khác chạy theo yêu cầu với lệnh `#lint`.
 
 ## Các quy tắc về hình thức
 
@@ -127,7 +127,7 @@ Ngày tháng cho biết khi nào tên cũ có thể bị bỏ. Một dự án ch
 
 Mathlib phát biểu mỗi sự kiện một lần, ở dạng tổng quát nhất của nó, trong tệp thấp nhất mà ở đó phát biểu có nghĩa. Sự kiện `a < b → a ≤ b` là `le_of_lt` cho mọi tiền thứ tự, trong thư mục `Order`, không phải một định lý cho `ℕ`, một cho `ℤ` và một cho `ℝ`. Một người dùng có `h : (2 : ℝ) < 3` viết `h.le`, và các thể hiện lớp của Chương 4 tìm ra tiền thứ tự của `ℝ`. Hai bản sao của một sự kiện sẽ chia cắt các định lý xây dựng trên chúng, và mỗi người dùng sẽ phải biết cả hai.
 
-Người duyệt hỏi về một định lý mới: nó đã có trong thư viện chưa, có thể ở một dạng tổng quát hơn? Tệp của nó có đủ thấp cho mọi tệp cần tới nó không? Nó có import nhiều hơn mức cần không? Câu hỏi cuối là lý do có `assert_not_exists` (Mục 5.3).
+Người duyệt hỏi về một định lý mới: nó đã có trong thư viện chưa, có thể ở một dạng tổng quát hơn? Tệp của nó có đủ thấp cho mọi tệp cần tới nó không? Nó có import nhiều hơn mức cần không?
 
 ::: check chk:mlib-style
 1. Vì sao `#lint` báo một lỗi, không phải một cảnh báo?

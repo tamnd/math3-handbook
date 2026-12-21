@@ -1,7 +1,7 @@
 ---
 title: "Hồi quy phân vị"
 source: content/C5-data-analysis/02-linear-models/07-linm-quantile.md
-source_hash: "86e30d64"
+source_hash: "521342d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,11 +56,10 @@ với $\beta$ tự do. Một vectơ $\beta$ cực tiểu hóa $F_\tau$ khi và c
 Cho $\beta$ là một điểm cực tiểu, $r = y - X\beta$ và $Z = \{i : r_i = 0\}$. Giả sử các hàng $x_i$ với $i \in Z$ không sinh ra $\mathbb{R}^p$. Lấy $\delta \ne 0$ trực giao với tất cả các hàng đó. Vì $X\delta \ne 0$, có một $i \notin Z$ với $x_i^{\mathsf T} \delta \ne 0$. Dọc theo $\beta + t\delta$ các phần dư là $r_i - t\, x_i^{\mathsf T} \delta$. Các phần dư trong $Z$ vẫn bằng 0, và các phần dư khác giữ nguyên dấu cho tới khi một phần dư đạt 0, tại $t^*$ có độ lớn nhỏ nhất. Giữa một bội âm nhỏ của $t^*$ và $t^*$, $F_\tau(\beta + t\delta)$ là affine theo $t$ với cực tiểu tại điểm trong 0, nên nó là hằng. Do đó $\beta + t^*\delta$ là một điểm cực tiểu có thêm một phần dư bằng 0, tại một hàng nằm ngoài không gian sinh bởi các hàng cũ. Sau nhiều nhất $p$ bước như vậy, các hàng trong $Z$ sinh ra $\mathbb{R}^p$.
 :::
 
-Vậy một mô hình khớp tối ưu đi qua $p$ điểm dữ liệu, giống như một trung vị đi qua một giá trị dữ liệu. Với một đường thẳng, một trong $\binom{n}{2}$ đường thẳng qua hai điểm là tối ưu, một phép kiểm tra chậm nhưng chính xác. Trong dạng chuẩn của @def:lpsx-standard-form, các nghiệm cơ sở chấp nhận được, sai khác hiện tượng suy biến, chính là các mô hình khớp này, và @thm:lpsx-fundamental nói rằng một trong số chúng là tối ưu.
+Với một đường thẳng, một trong $\binom{n}{2}$ đường thẳng qua hai điểm là tối ưu, một phép kiểm tra chậm nhưng chính xác. Trong dạng chuẩn của @def:lpsx-standard-form, các nghiệm cơ sở chấp nhận được, sai khác hiện tượng suy biến, chính là các mô hình khớp này, và @thm:lpsx-fundamental nói rằng một trong số chúng là tối ưu.
 
 Nếu $X$ có một cột toàn số một, hãy dịch hệ số chặn của một $\beta$ tối ưu lên và xuống. Như trong chứng minh của @thm:linm-quantile-minimizer, các đạo hàm một phía $\#\{r_i \le 0\} - n\tau \ge 0$ và $\#\{r_i < 0\} - n\tau \le 0$ cho
 $$ \#\{i : y_i < x_i^{\mathsf T} \beta\} \ \le\ n\tau\ \le\ \#\{i : y_i \le x_i^{\mathsf T} \beta\} . $$ {#eq:linm-quantile-count}
-Khoảng một tỉ lệ $\tau$ các điểm nằm dưới đường khớp.
 
 Theo [[lp-duality-theorem|định lý đối ngẫu]] (@thm:lpsx-duality), @eq:linm-quantile-lp có một bài toán đối ngẫu với cùng giá trị tối ưu, mà @exr:linm-quantile-dual suy ra từ @def:lpsx-dual:
 $$ \max_{d}\ y^{\mathsf T} d \quad \text{subject to} \quad X^{\mathsf T} d = 0 ,\quad \tau - 1 \le d_i \le \tau . $$ {#eq:linm-quantile-dual}
@@ -77,7 +76,7 @@ Với $a = d + (1 - \tau) \mathbf{1}$, các ràng buộc trở thành $X^{\maths
 **Đầu ra:** $\beta = \beta^+ - \beta^-$, các hàng nằm trên đường khớp, nghiệm đối ngẫu $a = d + (1 - \tau) \mathbf{1}$ và số phép xoay.
 :::
 
-Cơ sở đầu tiên tốn một lần khớp bình phương tối thiểu và bắt đầu gần điểm tối ưu. Mã Go dựng quy hoạch của bước 1 rồi gọi `simplex.Revised` từ `examples/C4/simplex`.
+Mã Go dựng quy hoạch của bước 1 rồi gọi `simplex.Revised` từ `examples/C4/simplex`.
 
 ```go file=examples/C5/linmodel/linmodel.go region=quantile-lp
 A := make([][]float64, n) // [X  -X  I  -I]
@@ -94,8 +93,6 @@ for i := 0; i < n; i++ {
 }
 ```
 
-Mỗi phép xoay của cài đặt dùng ma trận đầy tốn công với một cơ sở $n \times n$, chấp nhận được với 392 xe. Với $n$ lớn, các phương pháp điểm trong nhanh hơn.
-
 ## Các xe
 
 Với mức tiết kiệm nhiên liệu theo khối lượng tính bằng 1000 pound, ba mức cho các mô hình khớp sau, được vẽ trong @fig:linm-quantile.
@@ -106,7 +103,7 @@ Với mức tiết kiệm nhiên liệu theo khối lượng tính bằng 1000 p
 | 0.5 | $44.103 - 7.105\, x$ | 636.552 | 23 | Plymouth Fury Gran Sedan, Subaru DL | 195 |
 | 0.9 | $55.456 - 8.858\, x$ | 328.227 | 19 | Ford Country, Peugeot 504 | 352 |
 
-Phép tìm kiếm trên tất cả 76636 cặp xe tìm ra đúng ba đường thẳng này, mỗi đường là cặp tối ưu duy nhất. Các số đếm thỏa mãn @eq:linm-quantile-count: $38 \le 39.2 \le 40$, $195 \le 196 \le 197$ và $352 \le 352.8 \le 354$. Phép kiểm thử `TestQuantile` kiểm tra các ràng buộc đối ngẫu và rằng giá trị đối ngẫu bằng $F_\tau$, và `TestQuantileConstant` kiểm tra rằng $X = \mathbf{1}$ cho phân vị mẫu.
+Phép tìm kiếm trên tất cả 76636 cặp xe tìm ra đúng ba đường thẳng này, mỗi đường là cặp tối ưu duy nhất. Các số đếm thỏa mãn @eq:linm-quantile-count: $38 \le 39.2 \le 40$, $195 \le 196 \le 197$ và $352 \le 352.8 \le 354$.
 
 ::: figure fig:linm-quantile {fig=c5-linm-quantile width=0.85}
 Các đường phân vị hồi quy của mức tiết kiệm nhiên liệu theo khối lượng với $\tau = 0.1$, $0.5$ và $0.9$, với 38, 195 và 352 trong 392 xe nằm dưới chúng. Các đường thẳng tách xa nhau ở bên trái và xích lại gần nhau ở bên phải. Đường trên cùng cao hơn đường thấp nhất 13.4 dặm trên một galông tại 2000 pound và cao hơn 4.3 tại 5000 pound.
@@ -116,7 +113,7 @@ Các đường thẳng không song song. Đây là độ phân tán tăng dần 
 
 Đường trung vị ít dốc hơn đường bình phương tối thiểu $46.217 - 7.647\, x$: tại 2000 pound nó cho 29.89 dặm trên một galông so với 30.92. Các xe nhẹ có phần dư dương lớn kéo trung bình lên, và 209 xe nằm dưới đường bình phương tối thiểu.
 
-Chương này đã bỏ qua các mô hình tuyến tính tổng quát hóa, như mô hình logistic của Chương 5, và các spline làm trơn. Nó cũng bỏ qua các mô hình cộng tính, các mô hình hỗn hợp, các sai số chuẩn cho phép độ phân tán thay đổi, và các đường phân vị cắt nhau.
+Chương này đã bỏ qua các mô hình tuyến tính tổng quát hóa, như mô hình logistic của Chương 5, và các spline làm trơn.
 
 ::: check chk:linm-quantile
 1. Tính $\rho_{0.9}(2)$ và $\rho_{0.9}(-2)$.

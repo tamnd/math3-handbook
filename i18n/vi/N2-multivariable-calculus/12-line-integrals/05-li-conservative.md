@@ -1,12 +1,12 @@
 ---
 title: Trường bảo toàn
 source: content/N2-multivariable-calculus/12-line-integrals/05-li-conservative.md
-source_hash: "4ec7b26f"
+source_hash: "b756833e"
 translator: agent
 reviewed_by: ""
 ---
 
-Định lý gradient làm cho tích phân đường của các gradient trở nên dễ tính. Mục này hỏi những trường nào là gradient. Có một phép thử bằng các đạo hàm riêng mà mọi gradient đều vượt qua. Trên một tập không có lỗ, mọi trường vượt qua phép thử đều là một gradient. Mục tiếp theo đưa ra một trường vượt qua phép thử trên một tập có một lỗ nhưng không phải là một gradient.
+Mục này hỏi những trường nào là gradient. Mọi gradient đều vượt qua một phép thử bằng các đạo hàm riêng, và trên một tập không có lỗ, mọi trường vượt qua phép thử đều là một gradient. Mục tiếp theo đưa ra một trường vượt qua phép thử trên một tập có một lỗ nhưng không phải là một gradient.
 
 ## Hàm thế và tính độc lập với đường đi
 
@@ -59,7 +59,7 @@ Vậy $\partial f / \partial x_i (\mathbf{x}) = F_i(\mathbf{x})$. Các đạo h�
 ::: lean thm:conservative-iff-path-independent
 :::
 
-Chứng minh “2 kéo theo 1” là chứng minh của định lý cơ bản thứ nhất (@thm:ftc-first) trong nhiều biến. Hàm thế là một tích phân với một đầu thay đổi. @fig:li-path-independence so sánh một trường có tích phân đường độc lập với đường đi với một trường không có tính chất đó.
+Chứng minh “2 kéo theo 1” là chứng minh của định lý cơ bản thứ nhất (@thm:ftc-first) trong nhiều biến. @fig:li-path-independence so sánh một trường có tích phân đường độc lập với đường đi với một trường không có tính chất đó.
 
 ::: figure fig:li-path-independence {fig=n2-path-independence width=0.9}
 Hai đường cong từ $O = (0, 0)$ đến $P = (1, 2)$: đoạn thẳng $\boldsymbol{\gamma}_1$, và đường đi $\boldsymbol{\gamma}_2$ dọc theo trục $x$ đến $(1, 0)$ rồi đi lên. Ở bên trái, $\mathbf{F} = (y, x)$, gradient của $xy$, và cả hai tích phân đường đều bằng $2$. Ở bên phải, $\mathbf{F} = (-y, x)$, và tích phân đường dọc theo $\boldsymbol{\gamma}_1$ bằng $0$, nhưng dọc theo $\boldsymbol{\gamma}_2$ nó bằng $2$.
@@ -107,7 +107,7 @@ Một [[convex-set|tập lồi]] là hình sao đối với mỗi điểm của 
 (a) Phần trong của một ngôi sao năm cánh là hình sao đối với tâm $\mathbf{c}$ của nó: đoạn thẳng từ $\mathbf{c}$ đến mỗi điểm của ngôi sao nằm trong ngôi sao. Nó không lồi. (b) Một hình vành khăn không phải là hình sao. Với mỗi điểm $\mathbf{c}$ của hình vành khăn, có một điểm $\mathbf{x}$ ở phía bên kia của lỗ, và đoạn thẳng từ $\mathbf{c}$ đến $\mathbf{x}$ đi qua lỗ.
 :::
 
-Chứng minh của chiều ngược lại định nghĩa hàm thế là một tích phân dọc theo các đoạn thẳng xuất phát từ $\mathbf{c}$, rồi lấy đạo hàm nó theo điểm cuối. Để làm điều này, ta cần lấy đạo hàm một tích phân theo một biến không phải là biến lấy tích phân.
+Chứng minh của chiều ngược lại lấy đạo hàm một tích phân dọc theo các đoạn thẳng xuất phát từ $\mathbf{c}$ theo điểm cuối, một biến không phải là biến lấy tích phân.
 
 ::: lemma lem:li-differentiate-under (Lấy đạo hàm dưới dấu tích phân)
 Cho $V \subseteq \mathbb{R}^n$ mở và cho $\varphi \colon [0, 1] \times V \to \mathbb{R}$ liên tục. Giả sử đạo hàm riêng $\partial \varphi / \partial x_i$ theo tọa độ thứ $i$ của $\mathbf{x} \in V$ tồn tại và liên tục trên $[0, 1] \times V$. Khi đó $h(\mathbf{x}) = \int_0^1 \varphi(t, \mathbf{x}) \, dt$ có đạo hàm riêng

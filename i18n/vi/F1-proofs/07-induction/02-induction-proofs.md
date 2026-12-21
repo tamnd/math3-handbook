@@ -1,18 +1,18 @@
 ---
 title: Chứng minh bằng quy nạp
 source: content/F1-proofs/07-induction/02-induction-proofs.md
-source_hash: "4cb0d5d4"
+source_hash: "bee4c3cb"
 translator: agent
 reviewed_by: ""
 ---
 
-Có lần một thầy giáo bảo cả lớp cộng các số từ 1 đến 100, để cả lớp bận rộn một lúc. Một cậu bé chín tuổi, Carl Friedrich Gauss, viết ngay đáp số 5050. Câu chuyện được kể theo nhiều cách, và một cách để có đáp số là một hình vẽ. Hãy dựng một cầu thang với các cột gồm $1, 2, \dots, n$ ô vuông. Một bản sao thứ hai của nó, lật ngược lại, khớp lên trên bản thứ nhất, và hai bản ghép thành một hình chữ nhật $n$ nhân $n + 1$ ô vuông, như ở @fig:gauss-staircase. Vậy hai lần tổng bằng $n(n + 1)$, và với $n = 100$, tổng bằng $100 \cdot 101 / 2 = 5050$.
+Có lần một thầy giáo bảo cả lớp cộng các số từ 1 đến 100, để cả lớp bận rộn một lúc. Một cậu bé chín tuổi, Carl Friedrich Gauss, viết ngay đáp số 5050. Một cách để có đáp số là một hình vẽ. Hãy dựng một cầu thang với các cột gồm $1, 2, \dots, n$ ô vuông. Một bản sao thứ hai của nó, lật ngược lại, khớp lên trên bản thứ nhất, và hai bản ghép thành một hình chữ nhật $n$ nhân $n + 1$ ô vuông, như ở @fig:gauss-staircase. Vậy hai lần tổng bằng $n(n + 1)$, và với $n = 100$, tổng bằng $100 \cdot 101 / 2 = 5050$.
 
 ::: figure fig:gauss-staircase {fig=f1-gauss-staircase width=0.4}
 Với $n = 5$: cầu thang được tô màu có $1 + 2 + 3 + 4 + 5$ ô vuông, và cầu thang màu trắng là chính cầu thang đó lật ngược lại. Cùng nhau, chúng lấp đầy một hình chữ nhật $5 \cdot 6 = 30$ ô vuông, nên $1 + 2 + 3 + 4 + 5 = 15$.
 :::
 
-Hình vẽ có sức thuyết phục, nhưng nó chỉ cho thấy một giá trị của $n$. Quy nạp biến nó thành một chứng minh với mọi $n$. Mục này chứng minh các công thức tính tổng, rồi các bất đẳng thức, rồi các sự kiện về tính chia hết và một sự kiện về cách lát kín, và kết thúc bằng một khuôn mẫu để viết những chứng minh như vậy.
+Hình vẽ có sức thuyết phục, nhưng nó chỉ cho thấy một giá trị của $n$. Quy nạp biến nó thành một chứng minh với mọi $n$.
 
 ## Tổng
 
@@ -48,8 +48,6 @@ $$ 1 + 3 + \dots + (2k - 1) + (2k + 1) = k^2 + 2k + 1 = (k + 1)^2 . $$
 Các số lẻ dưới dạng các hình chữ L. Hình chữ L gồm $2k + 1$ ô vuông bọc một hình vuông $k$ nhân $k$ thành một hình vuông $(k + 1)$ nhân $(k + 1)$, nên $1 + 3 + 5 + 7 + 9 = 5^2$.
 :::
 
-Tổng tiếp theo là tổng nằm sau lãi kép, số thập phân tuần hoàn và việc chia đôi một quãng đường lặp đi lặp lại.
-
 ::: proposition prop:finite-geometric-sum (Tổng cấp số nhân hữu hạn)
 Cho $r$ là một số thực với $r \neq 1$. Với mỗi $n \in \mathbb{N}$,
 $$ 1 + r + r^2 + \dots + r^n = \frac{r^{n+1} - 1}{r - 1} . $$
@@ -63,11 +61,11 @@ $$ 1 + r + \dots + r^k + r^{k+1} = \frac{r^{k+1} - 1}{r - 1} + r^{k+1} = \frac{r
 và đó là công thức với $k + 1$. Theo quy nạp, công thức đúng với mỗi $n \in \mathbb{N}$.
 :::
 
-Với $r = 2$, mệnh đề cho $1 + 2 + 4 + \dots + 2^n = 2^{n+1} - 1$. Với $r = \tfrac12$, nó cho $1 + \tfrac12 + \dots + \tfrac{1}{2^n} = 2 - \tfrac{1}{2^n}$, số này nhỏ hơn 2 với mọi $n$, dù $n$ lớn đến đâu. Một người chạy, mỗi phút đi được một nửa quãng đường còn lại, không bao giờ vượt qua vạch đích.
+Với $r = 2$, mệnh đề cho $1 + 2 + 4 + \dots + 2^n = 2^{n+1} - 1$. Với $r = \tfrac12$, nó cho $1 + \tfrac12 + \dots + \tfrac{1}{2^n} = 2 - \tfrac{1}{2^n}$, số này nhỏ hơn 2 với mọi $n$, dù $n$ lớn đến đâu.
 
 ## Bất đẳng thức
 
-Quy nạp chứng minh các bất đẳng thức theo cùng cách đó. Chỗ khác là bước quy nạp có một chuỗi bất đẳng thức thay cho một chuỗi đẳng thức, và mỗi mắt xích của chuỗi cần một lý do.
+Với một bất đẳng thức, bước quy nạp có một chuỗi bất đẳng thức thay cho một chuỗi đẳng thức, và mỗi mắt xích của chuỗi cần một lý do.
 
 ::: proposition prop:bernoulli-inequality (Bất đẳng thức Bernoulli)
 Cho $x$ là một số thực với $x \geq -1$. Với mỗi $n \in \mathbb{N}$,
@@ -85,8 +83,6 @@ Bước cuối dùng $kx^2 \geq 0$. Đây là khẳng định với $k + 1$.
 Chứng minh dùng giả thiết $x \geq -1$ ở một chỗ, để nhân một bất đẳng thức với $1 + x$. Không có giả thiết này, mệnh đề có thể sai: với $x = -3$ và $n = 5$, vế trái bằng $(-2)^5 = -32$ và vế phải bằng $1 - 15 = -14$.
 
 ## Tính chia hết
-
-Nhắc lại rằng một số nguyên $a$ chia hết một số nguyên $b$ khi $b = am$ với một số nguyên $m$ nào đó. Chương 8 nghiên cứu quan hệ này. Ở đây nó cho một loại chứng minh quy nạp thứ ba.
 
 ::: example ex:ind-divisibility (Một sự kiện về tính chia hết)
 Ta chứng minh rằng 3 chia hết $4^n - 1$ với mỗi $n \in \mathbb{N}$. Các giá trị đầu tiên là $0, 3, 15, 63, 255$, và mỗi giá trị đều là bội của 3.
@@ -122,7 +118,7 @@ Các cách lát kín bàn cờ có một ô vuông bị bỏ đi (màu đen). (b
 
 ## Cách viết một chứng minh bằng quy nạp
 
-Người đọc một chứng minh quy nạp muốn thấy các phần của nó mà không phải tìm kiếm. Ta viết mỗi chứng minh trong chương này theo cùng một thứ tự.
+Ta viết mỗi chứng minh trong chương này theo thứ tự sau.
 
 1. Nói rằng chứng minh dùng quy nạp, và quy nạp theo biến nào. Viết ra mệnh đề $P(n)$ nếu nó không hiển nhiên từ khẳng định.
 2. Bước cơ sở: chứng minh $P(0)$, hoặc $P(m)$ với $m$ là số đầu tiên của khẳng định.

@@ -2,7 +2,7 @@
 title: The Gaussian integral
 ---
 
-The bell curve $y = e^{-x^2}$ is the shape of the normal distribution of probability. Its antiderivatives have no formula, as @sec:tech-table said. Yet the whole area under it has a closed form: it is $\sqrt \pi$. @fig:tech-gaussian shows the area. The usual proof squares the integral and passes to polar coordinates in the plane, which needs integrals in two variables. We give a proof with one variable. It uses an integral that depends on a parameter $t$, and differentiates it with respect to $t$.
+The bell curve $y = e^{-x^2}$ has no antiderivative given by a formula, as @sec:tech-table said. Yet the whole area under it has a closed form: it is $\sqrt \pi$. @fig:tech-gaussian shows the area. We give a proof with one variable, by differentiating an integral with respect to a parameter $t$.
 
 ::: figure fig:tech-gaussian {fig=n1-gaussian width=0.9}
 The bell curve $y = e^{-x^2}$ on $[-3, 3]$, with the region under it shaded. The whole area is $\sqrt \pi \approx 1.77245$. The part over $[-3, 3]$ is about $1.77241$, so the two tails beyond $\pm 3$ add less than $10^{-4}$. The dashed curve $e^{-x}$ lies above the bell curve for $x \ge 1$ and bounds the right tail.
@@ -12,7 +12,7 @@ The integral converges. On $[0, 1]$ the function is continuous, and on $[1, \inf
 
 ## Differentiation under the integral sign
 
-Let $h(t, x)$ be a function of two real variables. For a fixed $x$, write $\dot h(t, x)$ and $\ddot h(t, x)$ for the first and the second derivative of the function $t \mapsto h(t, x)$. The following lemma lets us differentiate $\int_a^b h(t, x) \, dx$ with respect to $t$ inside the integral. Its hypothesis on $\ddot h$ is strong, but it is easy to check in our application.
+Let $h(t, x)$ be a function of two real variables. For a fixed $x$, write $\dot h(t, x)$ and $\ddot h(t, x)$ for the first and the second derivative of the function $t \mapsto h(t, x)$.
 
 ::: lemma lem:tech-differentiate-under (Differentiation under the integral sign)
 Let $J$ be an open interval, and let $h : J \times [a, b] \to \mathbb{R}$. Suppose that
@@ -59,7 +59,7 @@ with $\arctan 1 = \pi/4$ from Chapter 16.
 Now let $t \to \infty$. Since $e^{-t^2 (1 + x^2)} \le e^{-t^2}$, we have $0 \le H(t) \le e^{-t^2} \cdot \frac\pi4$, which tends to 0. So $G(t) \to \frac\pi4$. The integral $\int_0^t e^{-x^2} \, dx$ is positive for $t > 0$, and it is $\sqrt{G(t)}$, which tends to $\frac{\sqrt \pi}{2}$ by the continuity of the square root. Thus $\int_0^\infty e^{-x^2} \, dx = \frac{\sqrt \pi}{2}$. By symmetry the integral over $(-\infty, 0]$ has the same value, and the sum is $\sqrt \pi$.
 :::
 
-The function $H$ is the trick of the proof. At $t = 0$ it is a known integral, and as $t \to \infty$ it vanishes. In between, the sum $G + H$ does not change. The volume on calculus in several variables gives the proof with polar coordinates, where $\big( \int e^{-x^2} \, dx \big)^2$ becomes the integral of $e^{-(x^2 + y^2)}$ over the plane.
+The volume on calculus in several variables gives the usual proof with polar coordinates, where $\big( \int e^{-x^2} \, dx \big)^2$ becomes the integral of $e^{-(x^2 + y^2)}$ over the plane.
 
 ::: example ex:tech-normal-density (The normal density)
 The density of the standard normal distribution is $\varphi(x) = \frac{1}{\sqrt{2\pi}} e^{-x^2/2}$. For $b > 0$, the substitution $x = \sqrt 2 \, u$ (@cor:ftc-linear-substitution) gives $\int_0^b e^{-x^2/2} \, dx = \sqrt 2 \int_0^{b/\sqrt 2} e^{-u^2} \, du$. As $b \to \infty$, this tends to $\sqrt 2 \cdot \frac{\sqrt \pi}{2}$. So $\int_{-\infty}^{\infty} e^{-x^2/2} \, dx = \sqrt{2\pi}$, and $\int_{-\infty}^{\infty} \varphi = 1$. The total probability is 1, as it must be. The volume on probability builds on this.

@@ -52,7 +52,7 @@ The names `k` and `ih` after `succ` are our choice. They play the part of "let $
 
 In the inductive step, `rw [sumTo]` rewrites `sumTo (k + 1)` by the second equation of the definition, so the goal becomes `2 * (sumTo k + (k + 1)) = ...`. Then `mul_add` multiplies out the bracket, to `2 * sumTo k + 2 * (k + 1)`. Now `rw [ih]` uses the induction hypothesis, and replaces `2 * sumTo k` by `k * (k + 1)`. What is left is the equation
 $$ k(k + 1) + 2(k + 1) = (k + 1)(k + 2) , $$
-which is school algebra. The tactic `ring` proves equations that follow from the rules of a commutative ring, and it closes the goal. This is the chain of steps of the proof of @prop:gauss-sum. The sum up to $k + 1$ is the sum up to $k$ plus one term, the hypothesis replaces the sum up to $k$, and algebra does the rest.
+which is school algebra. The tactic `ring` proves equations that follow from the rules of a commutative ring, and it closes the goal. This is the chain of steps of the proof of @prop:gauss-sum.
 
 ## Sums in Mathlib
 

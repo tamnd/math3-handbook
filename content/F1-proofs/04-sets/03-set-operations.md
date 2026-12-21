@@ -2,7 +2,7 @@
 title: Union, intersection and difference
 ---
 
-From two sets we can make new sets, in the same way as we make new numbers from two numbers by addition and multiplication. Take again the divisors of 12 and of 18 from @fig:sets-opening:
+From two sets we can make new sets. Take again the divisors of 12 and of 18 from @fig:sets-opening:
 $$ A = \{1, 2, 3, 4, 6, 12\}, \qquad B = \{1, 2, 3, 6, 9, 18\} . $$
 We can collect the numbers in at least one of the two sets, the numbers in both sets, or the numbers in $A$ but not in $B$. Each of the three new sets matches one connective of Chapter 1: "or", "and", and "and not".
 
@@ -36,7 +36,7 @@ Let $I = [0, 2]$ and $J = [1, 3]$. A number $x$ lies in $I \cup J$ when $0 \leq 
 
 ## Venn diagrams and the complement
 
-In many problems all the sets are subsets of one fixed set. In a problem about integers this set is $\mathbb{Z}$, and in a problem about points of the plane it is the plane. We call this fixed set the universal set, and we write $U$.
+In many problems all the sets are subsets of one fixed set. In a problem about integers this set is $\mathbb{Z}$, and in a problem about points of the plane it is the plane.
 
 ::: definition def:complement (Complement)
 Let $U$ be a set, the **universal set** of the problem, and let $A \subseteq U$. The **complement** of $A$ is the set of the elements of $U$ that are not in $A$:

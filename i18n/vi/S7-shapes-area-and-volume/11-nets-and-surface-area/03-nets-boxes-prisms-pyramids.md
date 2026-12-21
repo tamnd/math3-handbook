@@ -1,13 +1,13 @@
 ---
 title: "Hình khai triển của hình hộp, hình lăng trụ và hình chóp"
 source: content/S7-shapes-area-and-volume/11-nets-and-surface-area/03-nets-boxes-prisms-pyramids.md
-source_hash: "2148f141"
+source_hash: "70565ad4"
 translator: agent
 reviewed_by: ""
 ---
 
 
-Mọi khối hình có các mặt phẳng đều có hình khai triển. Trong mục này, bạn vẽ hình khai triển của hình hộp, hình lăng trụ và hình chóp, và bạn học cách kiểm tra xem các cạnh có khớp với nhau không.
+Mọi khối hình có các mặt phẳng đều có hình khai triển.
 
 ## Hình khai triển của một hình hộp
 
@@ -25,7 +25,7 @@ Khi bạn gấp một hình khai triển, hai cạnh gặp nhau để tạo thà
 
 ## Hình khai triển của một hình lăng trụ
 
-Một hình lăng trụ có hai đầu là cùng một đa giác, và mỗi cạnh của đầu có một hình chữ nhật. Hãy đặt các hình chữ nhật cạnh nhau thành một hàng. Rồi đặt một đầu lên mỗi cạnh dài của hàng. @fig:nets-prism-net cho thấy một hình lăng trụ tam giác giống một cái lều, cùng hình khai triển của nó.
+Hãy đặt các hình chữ nhật cạnh nhau thành một hàng. Rồi đặt một đầu lên mỗi cạnh dài của hàng. @fig:nets-prism-net cho thấy một hình lăng trụ tam giác giống một cái lều, cùng hình khai triển của nó.
 
 ::: figure fig:nets-prism-net {fig=s7-nets-prism-net width=0.8}
 (a) Một hình lăng trụ tam giác dài 8 cm. Hai đầu của nó là những hình tam giác có các cạnh 5 cm, 5 cm và 6 cm, và chiều cao 4 cm. (b) Một hình khai triển của hình lăng trụ: ba hình chữ nhật trên một hàng, với một hình tam giác ở mỗi bên.
@@ -35,13 +35,13 @@ Cả ba hình chữ nhật đều dài 8 cm, vì đó là chiều dài của hì
 
 ## Hình khai triển của một hình chóp
 
-Một hình chóp có một mặt ở dưới, và mỗi cạnh của mặt dưới có một hình tam giác. Hãy vẽ mặt dưới, rồi vẽ một hình tam giác trên mỗi cạnh của nó. Khi bạn gấp các hình tam giác lên, các đỉnh nhọn của chúng gặp nhau ở trên cùng. @fig:nets-pyramid-net cho thấy một hình chóp đáy vuông và hình khai triển của nó.
+Hãy vẽ mặt dưới, rồi vẽ một hình tam giác trên mỗi cạnh của nó. Khi bạn gấp các hình tam giác lên, các đỉnh nhọn của chúng gặp nhau ở trên cùng. @fig:nets-pyramid-net cho thấy một hình chóp đáy vuông và hình khai triển của nó.
 
 ::: figure fig:nets-pyramid-net {fig=s7-nets-pyramid-net width=0.85}
 (a) Một hình chóp đáy vuông. Mặt dưới là một hình vuông cạnh 6 cm, và mỗi hình tam giác có chiều cao 5 cm, tính từ trung điểm cạnh dưới của nó lên tới đỉnh. (b) Một hình khai triển của hình chóp: một hình vuông với một hình tam giác trên mỗi cạnh, giống một ngôi sao. (c) Một hình không gấp được thành hình chóp, vì các hình tam giác quá thấp.
 :::
 
-Bốn hình tam giác của một hình chóp đáy vuông giống nhau, nên hình khai triển có bốn [[line-of-symmetry|trục đối xứng]], giống như hình vuông. Để các đỉnh nhọn của các hình tam giác gặp nhau, hai cạnh của các hình tam giác gặp nhau phải có cùng độ dài. Ở @fig:nets-pyramid-net (c), các hình tam giác có chiều cao 2 cm trên cạnh dưới 6 cm. Khi bạn gấp chúng lên, các đỉnh nhọn của chúng không chạm tới nhau, nên ở trên cùng có một lỗ hở.
+Bốn hình tam giác của một hình chóp đáy vuông giống nhau, nên hình khai triển có bốn [[line-of-symmetry|trục đối xứng]], giống như hình vuông. Ở @fig:nets-pyramid-net (c), các hình tam giác có chiều cao 2 cm trên cạnh dưới 6 cm. Khi bạn gấp chúng lên, các đỉnh nhọn của chúng không chạm tới nhau, nên ở trên cùng có một lỗ hở.
 
 ::: example ex:nets-tetra (Một hình chóp gồm bốn hình tam giác)
 Vẽ một [[equilateral-triangle|tam giác đều]] có cạnh 8 cm. Đánh dấu trung điểm của mỗi cạnh, và nối ba trung điểm đó lại. Bạn được bốn tam giác đều nhỏ có cạnh 4 cm. Gấp ba tam giác ở ba góc lên quanh tam giác ở giữa. Các đỉnh nhọn của chúng gặp nhau, và bạn được một hình chóp tam giác có bốn mặt giống hệt nhau.

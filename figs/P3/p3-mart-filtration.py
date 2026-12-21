@@ -56,6 +56,6 @@ def filtration(a, b):
             b.rounded_rect(c[0] + 0.05, y - 0.35, c[-1] + 0.95, y + 0.35, 0.12, color="series" + str(k + 1),
                            width=0.8)
         for i, w in enumerate(OUT):
-            b.label((i + 0.5, y), r"\mathrm{" + w + "}", pos="center", size="tiny")
+            b.label((i + 0.5, y), r"\mathrm{" + r"\kern0.3pt ".join(w) + "}", pos="center", size="tiny")
         b.label((-0.1, y), r"\mathcal{F}_" + str(k), pos="left", size="footnotesize")
     b.caption = r"the partitions that generate $\mathcal{F}_0, \ldots, \mathcal{F}_3$"

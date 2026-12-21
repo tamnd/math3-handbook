@@ -1,0 +1,12 @@
+key: manning1971
+type: article
+authors: [Anthony Manning]
+title: Axiom A diffeomorphisms have rational zeta functions
+journal: Bulletin of the London Mathematical Society
+volume: 3
+number: 2
+year: 1971
+pages: 215-220
+doi: 10.1112/blms/3.2.215
+open: false
+note: Proves that the zeta function of the periodic points of an Axiom A diffeomorphism is rational, answering the question of Smale, by writing the counts as alternating sums over shifts of finite type.

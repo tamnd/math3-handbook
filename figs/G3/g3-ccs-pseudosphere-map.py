@@ -88,7 +88,7 @@ ALT = ("Two panels. Left: a horizontal strip of the half-plane between the lines
        "and horizontal lines, with a shaded triangle whose three sides are arcs of half-circles. Right: a pseudosphere, "
        "a horn that narrows upward, ruled by its meridians and parallels, with the image of the shaded triangle on its "
        "front.")
-NU, NV = 64, 32
+NU, NV = 56, 28
 
 
 @figure("g3-ccs-pseudosphere-map", size=(FULL, 2.4), panels=2, share=False, ratios=(1.5, 1), view=(180, 14), alt=ALT)
@@ -118,7 +118,7 @@ def pseudosphere_map(a, b):
     for k in range(8):
         s.curve([phi(k * math.pi / 4, v) for v in np.linspace(1, VMAX, 40)], color="muted", width=0.4, bias=0.05)
     for v in range(1, 6):
-        s.curve([phi(u, v) for u in np.linspace(0, 2 * math.pi, 97)], color="muted", width=0.4, bias=0.05)
+        s.curve([phi(u, v) for u in np.linspace(0, 2 * math.pi, 65)], color="muted", width=0.4, bias=0.05)
     for sd in SIDES:
         s.curve([phi(*p) for p in sd[::8]] + [phi(*sd[-1])], color="accent", width=0.9, bias=0.1)
     s.draw()

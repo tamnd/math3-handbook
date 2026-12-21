@@ -35,7 +35,7 @@ H_IN = 2.0
 def beats(c):
     c.view(-3, T1 + 4, -12.5, 12.8)
     c.axes(0, T1, -11.5, 11.5, xlabel="t", ylabel="y", xticks=[5 * math.pi, 10 * math.pi, 15 * math.pi],
-           xticklabels=[r"5\pi", r"10\pi", r"15\pi"], yticks=[-10, 10])
+           xticklabels=[r"5\pi", r"10\pi", r"15\pi"], yticks=[-10, 10], halo=True)
     env = [(t, 2 / 0.19 * math.sin(0.05 * t)) for t in TS[::20]]
     c.curve(env, color="muted", width=style.CTRL, dash="dashed")
     c.curve([(t, -y) for t, y in env], color="muted", width=style.CTRL, dash="dashed")

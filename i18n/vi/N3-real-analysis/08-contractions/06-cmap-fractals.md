@@ -1,7 +1,7 @@
 ---
 title: Hệ hàm lặp
 source: content/N3-real-analysis/08-contractions/06-cmap-fractals.md
-source_hash: "832e4973"
+source_hash: "daa00c58"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ d_H(A, B) = \max \Big( \sup_{a \in A} d(a, B), \ \sup_{b \in B} d(b, A) \Big)
 ::: lean def:cmap-hausdorff-distance
 :::
 
-Vậy $d_H(A, B) \le \varepsilon$ khi và chỉ khi $A \subseteq B_\varepsilon$ và $B \subseteq A_\varepsilon$. Mỗi tập phải nằm gần tập kia, và một bao hàm là chưa đủ. Trong @fig:cmap-hausdorff-distance, hình tròn nằm gần đoạn thẳng, trong khi một đầu của đoạn thẳng ở xa hình tròn.
+Vậy $d_H(A, B) \le \varepsilon$ khi và chỉ khi $A \subseteq B_\varepsilon$ và $B \subseteq A_\varepsilon$. Một bao hàm là chưa đủ. Trong @fig:cmap-hausdorff-distance, hình tròn nằm gần đoạn thẳng, trong khi một đầu của đoạn thẳng ở xa hình tròn.
 
 ::: figure fig:cmap-hausdorff-distance {fig=n3-cmap-hausdorff-distance width=0.7}
 Hình tròn đơn vị $A$ và đoạn thẳng $B$ từ $(-0.8, 0)$ tới $(2.8, 0)$, với các lân cận $A_\varepsilon$ và $B_\varepsilon$ cho $\varepsilon = 1.1$. Tập $B_\varepsilon$ chứa $A$, còn $A_\varepsilon$ không chứa phần bên phải của $B$, nên $d_H(A, B) > 1.1$. Khoảng cách là $1.8$, độ dài của đoạn nét đứt từ đầu mút bên phải của $B$ tới điểm gần nhất của $A$.
@@ -89,13 +89,13 @@ Mỗi $f_i(A)$ compact theo @thm:mcont-compact-image, và hợp hữu hạn các
 Tập $F$ của @thm:cmap-hutchinson là **tập hút** của hệ hàm lặp.
 :::
 
-Tập hút của hai ánh xạ $x/3$ và $x/3 + \tfrac23$ trên $\mathbb{R}$ là tập Cantor (@exr:cmap-cantor-ifs). Ba ánh xạ $f_i(x) = \tfrac12 (x + v_i)$ của mặt phẳng, với các đỉnh $v_1, v_2, v_3$ của một tam giác, có tập hút là tam giác Sierpiński. Định lý cho phép ta bắt đầu phép lặp từ một tập compact không rỗng bất kỳ. @fig:cmap-sierpinski bắt đầu từ một hình vuông, hình vuông này thậm chí không nằm trong tam giác.
+Tập hút của hai ánh xạ $x/3$ và $x/3 + \tfrac23$ trên $\mathbb{R}$ là tập Cantor (@exr:cmap-cantor-ifs). Ba ánh xạ $f_i(x) = \tfrac12 (x + v_i)$ của mặt phẳng, với các đỉnh $v_1, v_2, v_3$ của một tam giác, có tập hút là tam giác Sierpiński. @fig:cmap-sierpinski bắt đầu phép lặp từ một hình vuông, hình vuông này thậm chí không nằm trong tam giác.
 
 ::: figure fig:cmap-sierpinski {fig=n3-cmap-sierpinski width=1}
 Các tập $B$, $H(B)$, $H^2(B)$, $H^3(B)$ và $H^5(B)$ cho ba ánh xạ $x \mapsto \tfrac12 (x + v_i)$ với các đỉnh $v_i$ của một tam giác, bắt đầu từ hình vuông $B$. Mỗi bước thay mỗi bản sao bằng ba bản sao có kích thước bằng một nửa. Các tập hội tụ theo khoảng cách Hausdorff về tam giác Sierpiński, bất kể điểm xuất phát.
 :::
 
-Các ánh xạ afin $x \mapsto Ax + b$ của mặt phẳng cho nhiều hình dạng. Hằng số của một ánh xạ như vậy là chuẩn $\lVert A \rVert$ của ma trận theo chuẩn Euclid. Bốn ánh xạ afin, với các hằng số $0.16$, $0.85$, $0.34$ và $0.38$, cho cây dương xỉ Barnsley trong @fig:cmap-fern [@barnsley1993]. Ánh xạ lớn nhất biến toàn bộ cây dương xỉ lên cây dương xỉ bỏ đi cặp lá thấp nhất. Hai ánh xạ có độ lớn khoảng $0.35$ biến cây dương xỉ lên hai lá này, và ánh xạ cuối cùng ép dẹt nó lên thân cây.
+Các ánh xạ afin $x \mapsto Ax + b$ của mặt phẳng cho nhiều hình dạng. Hằng số của một ánh xạ như vậy là chuẩn $\lVert A \rVert$ của ma trận theo chuẩn Euclid. Bốn ánh xạ afin, với các hằng số $0.16$, $0.85$, $0.34$ và $0.38$, cho cây dương xỉ Barnsley trong @fig:cmap-fern [@barnsley1993].
 
 ::: figure fig:cmap-fern {fig=n3-cmap-fern width=0.45}
 Tập hút của bốn ánh xạ afin của Barnsley, vẽ bằng trò chơi hỗn loạn với $50\,000$ điểm, mỗi điểm đánh dấu một ô vuông nhỏ. Toàn bộ cây dương xỉ, mỗi lá và mỗi lá nhỏ của một lá đều là bản sao của nhau.
@@ -154,7 +154,7 @@ for j := 0; j < g.NY; j++ {
 
 Cho $\delta$ là một nửa đường chéo của một điểm ảnh, và đồng nhất một tập các điểm ảnh với tập các tâm của chúng. Bước 3 tính $H(S_n)$ và dịch mỗi điểm đi nhiều nhất là $\delta$, nên $d_H(S_{n+1}, H(S_n)) \le \delta$. Theo bất đẳng thức tam giác và @thm:cmap-hutchinson,
 $$ d_H(S_{n+1}, F) \le \delta + L \, d_H(S_n, F) , \qquad \text{nên} \qquad d_H(S_n, F) \le L^n d_H(S_0, F) + \frac{\delta}{1 - L} . $$
-Phép lặp trên các tập là một ánh xạ co được tính với sai số $\delta$ ở mỗi bước, và các sai số cộng lại nhiều nhất là $\delta/(1 - L)$. Các phép thử dùng tam giác Sierpiński với các đỉnh $(0, 0)$, $(1, 0)$ và $(0, 1)$ trên một lưới $2^k \times 2^k$ điểm ảnh. Chúng kiểm tra rằng phép lặp dừng tại $3^k$ điểm ảnh $(i, j)$ mà $i$ và $j$ không có chung chữ số nhị phân $1$ nào. Với $k = 8$, phép lặp dừng sau $9$ bước.
+Các phép thử dùng tam giác Sierpiński với các đỉnh $(0, 0)$, $(1, 0)$ và $(0, 1)$ trên một lưới $2^k \times 2^k$ điểm ảnh. Chúng kiểm tra rằng phép lặp dừng tại $3^k$ điểm ảnh $(i, j)$ mà $i$ và $j$ không có chung chữ số nhị phân $1$ nào. Với $k = 8$, phép lặp dừng sau $9$ bước.
 
 ::: check chk:cmap-fractals
 1. Tìm $d_H(\{ 0 \}, [0, 1])$ và $d_H([0, 1], [0, 2])$ trong $\mathbb{R}$.

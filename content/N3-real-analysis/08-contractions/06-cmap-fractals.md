@@ -16,7 +16,7 @@ $$ d_H(A, B) = \max \Big( \sup_{a \in A} d(a, B), \ \sup_{b \in B} d(b, A) \Big)
 ::: lean def:cmap-hausdorff-distance
 :::
 
-So $d_H(A, B) \le \varepsilon$ exactly when $A \subseteq B_\varepsilon$ and $B \subseteq A_\varepsilon$. Each set must lie close to the other, and one inclusion is not enough. In @fig:cmap-hausdorff-distance the disc lies close to the segment, while one end of the segment is far from the disc.
+So $d_H(A, B) \le \varepsilon$ exactly when $A \subseteq B_\varepsilon$ and $B \subseteq A_\varepsilon$. One inclusion is not enough. In @fig:cmap-hausdorff-distance the disc lies close to the segment, while one end of the segment is far from the disc.
 
 ::: figure fig:cmap-hausdorff-distance {fig=n3-cmap-hausdorff-distance width=0.7}
 The unit disc $A$ and the segment $B$ from $(-0.8, 0)$ to $(2.8, 0)$, with the neighbourhoods $A_\varepsilon$ and $B_\varepsilon$ for $\varepsilon = 1.1$. The set $B_\varepsilon$ contains $A$, and $A_\varepsilon$ does not contain the right part of $B$, so $d_H(A, B) > 1.1$. The distance is $1.8$, the length of the dashed segment from the right end of $B$ to its nearest point of $A$.
@@ -85,13 +85,13 @@ Each $f_i(A)$ is compact by @thm:mcont-compact-image, and a finite union of comp
 The set $F$ of @thm:cmap-hutchinson is the **attractor** of the iterated function system.
 :::
 
-The attractor of the two maps $x/3$ and $x/3 + \tfrac23$ on $\mathbb{R}$ is the Cantor set (@exr:cmap-cantor-ifs). The three maps $f_i(x) = \tfrac12 (x + v_i)$ of the plane, for the corners $v_1, v_2, v_3$ of a triangle, have the Sierpiński triangle as their attractor. The theorem lets us start the iteration from any nonempty compact set. @fig:cmap-sierpinski starts from a square, which is not even inside the triangle.
+The attractor of the two maps $x/3$ and $x/3 + \tfrac23$ on $\mathbb{R}$ is the Cantor set (@exr:cmap-cantor-ifs). The three maps $f_i(x) = \tfrac12 (x + v_i)$ of the plane, for the corners $v_1, v_2, v_3$ of a triangle, have the Sierpiński triangle as their attractor. @fig:cmap-sierpinski starts the iteration from a square, which is not even inside the triangle.
 
 ::: figure fig:cmap-sierpinski {fig=n3-cmap-sierpinski width=1}
 The sets $B$, $H(B)$, $H^2(B)$, $H^3(B)$ and $H^5(B)$ for the three maps $x \mapsto \tfrac12 (x + v_i)$ with the corners $v_i$ of a triangle, from the square $B$. Each step replaces each copy by three copies of half the size. The sets converge in the Hausdorff distance to the Sierpiński triangle, whatever the start.
 :::
 
-Affine maps $x \mapsto Ax + b$ of the plane give many shapes. The constant of such a map is the norm $\lVert A \rVert$ of the matrix for the Euclidean norm. Four affine maps, with the constants $0.16$, $0.85$, $0.34$ and $0.38$, give the fern of Barnsley in @fig:cmap-fern [@barnsley1993]. The largest map sends the whole fern onto the fern without its lowest pair of leaves. The two maps of size about $0.35$ send the fern onto these two leaves, and the last one flattens it onto the stem.
+Affine maps $x \mapsto Ax + b$ of the plane give many shapes. The constant of such a map is the norm $\lVert A \rVert$ of the matrix for the Euclidean norm. Four affine maps, with the constants $0.16$, $0.85$, $0.34$ and $0.38$, give the fern of Barnsley in @fig:cmap-fern [@barnsley1993].
 
 ::: figure fig:cmap-fern {fig=n3-cmap-fern width=0.45}
 The attractor of Barnsley's four affine maps, drawn by the chaos game with $50\,000$ points, each of which marks a small square. The whole fern, each leaf and each small leaf of a leaf are copies of one another.
@@ -150,7 +150,7 @@ for j := 0; j < g.NY; j++ {
 
 Let $\delta$ be half the diagonal of a pixel, and identify a set of pixels with the set of their centres. Step 3 computes $H(S_n)$ and moves each point by at most $\delta$, so $d_H(S_{n+1}, H(S_n)) \le \delta$. By the triangle inequality and @thm:cmap-hutchinson,
 $$ d_H(S_{n+1}, F) \le \delta + L \, d_H(S_n, F) , \qquad \text{so} \qquad d_H(S_n, F) \le L^n d_H(S_0, F) + \frac{\delta}{1 - L} . $$
-The iteration of sets is a contraction computed with an error of $\delta$ at each step, and the errors add up to at most $\delta/(1 - L)$. The tests use the Sierpiński triangle with the corners $(0, 0)$, $(1, 0)$ and $(0, 1)$ on a grid of $2^k \times 2^k$ pixels. They check that the iteration stops at the $3^k$ pixels $(i, j)$ with no common binary digit $1$ in $i$ and $j$. For $k = 8$ it stops after $9$ steps.
+The tests use the Sierpiński triangle with the corners $(0, 0)$, $(1, 0)$ and $(0, 1)$ on a grid of $2^k \times 2^k$ pixels. They check that the iteration stops at the $3^k$ pixels $(i, j)$ with no common binary digit $1$ in $i$ and $j$. For $k = 8$ it stops after $9$ steps.
 
 ::: check chk:cmap-fractals
 1. Find $d_H(\{ 0 \}, [0, 1])$ and $d_H([0, 1], [0, 2])$ in $\mathbb{R}$.

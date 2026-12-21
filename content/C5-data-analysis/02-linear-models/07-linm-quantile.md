@@ -52,11 +52,10 @@ with $\beta$ free. A vector $\beta$ minimizes $F_\tau$ if and only if $(\beta, r
 Let $\beta$ be a minimizer, $r = y - X\beta$ and $Z = \{i : r_i = 0\}$. Suppose the rows $x_i$ with $i \in Z$ do not span $\mathbb{R}^p$. Take $\delta \ne 0$ orthogonal to all of them. Since $X\delta \ne 0$, some $i \notin Z$ has $x_i^{\mathsf T} \delta \ne 0$. Along $\beta + t\delta$ the residuals are $r_i - t\, x_i^{\mathsf T} \delta$. Those in $Z$ stay 0, and the others keep their signs until one reaches 0, at the $t^*$ of least size. Between a small negative multiple of $t^*$ and $t^*$, $F_\tau(\beta + t\delta)$ is affine in $t$ with a minimum at the interior point 0, so it is constant. So $\beta + t^*\delta$ is a minimizer with one more zero residual, at a row outside the span of the old ones. After at most $p$ such steps the rows in $Z$ span $\mathbb{R}^p$.
 :::
 
-So an optimal fit passes through $p$ data points, as a median passes through a data value. For a line, one of the $\binom{n}{2}$ lines through two points is optimal, a slow but exact check. In the standard form of @def:lpsx-standard-form the basic feasible solutions are, up to degeneracy, these fits, and @thm:lpsx-fundamental says that one of them is optimal.
+For a line, one of the $\binom{n}{2}$ lines through two points is optimal, a slow but exact check. In the standard form of @def:lpsx-standard-form the basic feasible solutions are, up to degeneracy, these fits, and @thm:lpsx-fundamental says that one of them is optimal.
 
 If $X$ has a column of ones, move the intercept of an optimal $\beta$ up and down. As in the proof of @thm:linm-quantile-minimizer, the one-sided derivatives $\#\{r_i \le 0\} - n\tau \ge 0$ and $\#\{r_i < 0\} - n\tau \le 0$ give
 $$ \#\{i : y_i < x_i^{\mathsf T} \beta\} \ \le\ n\tau\ \le\ \#\{i : y_i \le x_i^{\mathsf T} \beta\} . $$ {#eq:linm-quantile-count}
-About a fraction $\tau$ of the points lie below the fit.
 
 By the [[lp-duality-theorem|duality theorem]] (@thm:lpsx-duality), @eq:linm-quantile-lp has a dual with the same optimal value, which @exr:linm-quantile-dual derives from @def:lpsx-dual:
 $$ \max_{d}\ y^{\mathsf T} d \quad \text{subject to} \quad X^{\mathsf T} d = 0 ,\quad \tau - 1 \le d_i \le \tau . $$ {#eq:linm-quantile-dual}
@@ -73,7 +72,7 @@ With $a = d + (1 - \tau) \mathbf{1}$, the constraints read $X^{\mathsf T} a = (1
 **Output:** $\beta = \beta^+ - \beta^-$, the rows on the fit, the dual $a = d + (1 - \tau) \mathbf{1}$ and the number of pivots.
 :::
 
-The first basis costs one least squares fit and starts near the optimum. The Go code builds the program of step 1 and then calls `simplex.Revised` from `examples/C4/simplex`.
+The Go code builds the program of step 1 and then calls `simplex.Revised` from `examples/C4/simplex`.
 
 ```go file=examples/C5/linmodel/linmodel.go region=quantile-lp
 A := make([][]float64, n) // [X  -X  I  -I]
@@ -90,8 +89,6 @@ for i := 0; i < n; i++ {
 }
 ```
 
-Each pivot of the dense method costs work with an $n \times n$ basis, fine for 392 cars. For large $n$, interior point methods are faster.
-
 ## The cars
 
 For the fuel economy on the weight in 1000 pounds, the three levels give these fits, drawn in @fig:linm-quantile.
@@ -102,7 +99,7 @@ For the fuel economy on the weight in 1000 pounds, the three levels give these f
 | 0.5 | $44.103 - 7.105\, x$ | 636.552 | 23 | Plymouth Fury Gran Sedan, Subaru DL | 195 |
 | 0.9 | $55.456 - 8.858\, x$ | 328.227 | 19 | Ford Country, Peugeot 504 | 352 |
 
-The search over all 76,636 pairs of cars finds the same three lines, each the only optimal pair. The counts satisfy @eq:linm-quantile-count: $38 \le 39.2 \le 40$, $195 \le 196 \le 197$ and $352 \le 352.8 \le 354$. The test `TestQuantile` checks the dual constraints and that the dual value equals $F_\tau$, and `TestQuantileConstant` checks that $X = \mathbf{1}$ gives the sample quantile.
+The search over all 76,636 pairs of cars finds the same three lines, each the only optimal pair. The counts satisfy @eq:linm-quantile-count: $38 \le 39.2 \le 40$, $195 \le 196 \le 197$ and $352 \le 352.8 \le 354$.
 
 ::: figure fig:linm-quantile {fig=c5-linm-quantile width=0.85}
 The regression quantile lines of the fuel economy in the weight for $\tau = 0.1$, $0.5$ and $0.9$, with 38, 195 and 352 of the 392 cars below them. The lines spread apart on the left and come together on the right. The top line is 13.4 miles per gallon above the lowest at 2000 pounds and 4.3 above it at 5000 pounds.
@@ -112,7 +109,7 @@ The lines are not parallel. This is the growing spread of @sec:linm-diagnostics,
 
 The median line is less steep than the least squares line $46.217 - 7.647\, x$: at 2000 pounds it gives 29.89 miles per gallon against 30.92. The light cars with large positive residuals pull the mean up, and 209 cars lie below the least squares line.
 
-This chapter has left out generalized linear models, such as the logistic model of Chapter 5, and smoothing splines. It has also left out additive models, mixed models, standard errors that allow a changing spread, and quantile lines that cross.
+This chapter has left out generalized linear models, such as the logistic model of Chapter 5, and smoothing splines.
 
 ::: check chk:linm-quantile
 1. Compute $\rho_{0.9}(2)$ and $\rho_{0.9}(-2)$.

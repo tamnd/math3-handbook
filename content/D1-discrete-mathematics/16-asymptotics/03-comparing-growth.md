@@ -17,7 +17,7 @@ Here ns is a nanosecond, $10^{-9}$ seconds, and µs is a microsecond, $10^{-6}$ 
 
 ## Slower and faster
 
-To say that one function grows much faster than another, we use one notion of limit. A sequence $u(n)$ *tends to 0*, written $u(n) \to 0$, if for each real number $\delta > 0$ there is an $n_0$ with $|u(n)| < \delta$ for all $n \ge n_0$. N1 studies limits in general; here we need only this case. We say that $g$ grows faster than $f$ when $f(n)/g(n) \to 0$, with $g(n) \ne 0$ for large $n$.
+To say that one function grows much faster than another, we use one notion of limit. A sequence $u(n)$ *tends to 0*, written $u(n) \to 0$, if for each real number $\delta > 0$ there is an $n_0$ with $|u(n)| < \delta$ for all $n \ge n_0$. We say that $g$ grows faster than $f$ when $f(n)/g(n) \to 0$, with $g(n) \ne 0$ for large $n$.
 
 If $g$ grows faster than $f$, then $f(n) = O(g(n))$: take $\delta = 1$, so $|f(n)| < |g(n)|$ for large $n$. But $g(n)$ is not $O(f(n))$. Indeed, if $|g(n)| \le C |f(n)|$ for $n \ge n_1$, then $|f(n)/g(n)| \ge 1/C$ for those $n$, and this contradicts $f(n)/g(n) \to 0$ with $\delta = 1/C$.
 
@@ -40,7 +40,7 @@ We leave the proof to @exr:asy-growth-proof.
 ::: lean prop:growth-hierarchy
 :::
 
-The method of @exr:asy-growth-proof also shows that $(\log_2 n)^k / n^{\varepsilon} \to 0$ for each real $\varepsilon > 0$: in part 3, use $c = 2^{\varepsilon}$ in part 1. This uses real powers, which N1 defines. So a logarithm grows slower than every positive power, however small. The curves of @fig:growth-curves show the list for small $n$. For small $n$ the order can be different, as $2^3 < 3^2$ shows, and the proposition only speaks about large $n$.
+The method of @exr:asy-growth-proof also shows that $(\log_2 n)^k / n^{\varepsilon} \to 0$ for each real $\varepsilon > 0$: in part 3, use $c = 2^{\varepsilon}$ in part 1. This uses real powers, which N1 defines. The curves of @fig:growth-curves show the list for small $n$. For small $n$ the order can be different, as $2^3 < 3^2$ shows, and the proposition only speaks about large $n$.
 
 ## Logarithms
 
@@ -69,7 +69,7 @@ How fast does $n!$ grow? Part 2 of @prop:growth-hierarchy places it between the 
 $$ \tfrac{n}{2} \log_2 \tfrac{n}{2} \le \log_2 n! \le n \log_2 n . $$ {#eq:asy-log-factorial}
 Since $\frac{n}{2} \log_2 \frac{n}{2} = \frac{n}{2} (\log_2 n - 1) \ge \frac{n}{4} \log_2 n$ for $n \ge 4$, this gives $\log_2 n! = \Theta(n \log n)$.
 
-Calculus gives a much sharper result, Stirling's formula [@stirling1730]: $n! / \bigl( \sqrt{2 \pi n} \, (n/e)^n \bigr)$ tends to 1. So $\log_2 n! = n \log_2 n - n \log_2 e + O(\log n)$. Its proof needs calculus, and this chapter does not use it.
+Calculus gives a much sharper result, Stirling's formula [@stirling1730]: $n! / \bigl( \sqrt{2 \pi n} \, (n/e)^n \bigr)$ tends to 1. So $\log_2 n! = n \log_2 n - n \log_2 e + O(\log n)$.
 
 ::: check chk:asy-growth
 1. Put in order of growth: $n^2$, $\sqrt{n}$, $(1.01)^n$, $n^{100}$, $\log_2 n$, $n!$.

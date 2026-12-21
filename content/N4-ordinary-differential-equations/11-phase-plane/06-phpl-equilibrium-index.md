@@ -2,7 +2,7 @@
 title: The index of an equilibrium
 ---
 
-A small circle around an isolated equilibrium has an index that does not depend on the radius. This number belongs to the equilibrium. For the equilibria of the linear types it is $+1$ or $-1$, and the index of a large curve is the sum of the indices of the equilibria inside. Together with the fact that a closed orbit has the index $1$, this gives a test that excludes closed orbits.
+A small circle around an isolated equilibrium has an index that does not depend on the radius. For the equilibria of the linear types it is $+1$ or $-1$, and the index of a large curve is the sum of the indices of the equilibria inside. With the index $1$ of a closed orbit, this gives a test that excludes closed orbits.
 
 ::: definition def:phpl-index-equilibrium (Index of an equilibrium)
 Let $\mathbf{p}$ be an equilibrium of $\mathbf{f}$, and let $r_0 > 0$ be such that the closed disc of radius $r_0$ about $\mathbf{p}$ lies in $W$ and contains no other equilibrium. The **index of an equilibrium** $\mathbf{p}$ is $I_{\mathbf{f}}(\mathbf{p}) = I_{\mathbf{f}}(\gamma_r)$, where $\gamma_r(s) = \mathbf{p} + r(\cos 2\pi s, \sin 2\pi s)$ and $0 < r \le r_0$.
@@ -48,8 +48,6 @@ $$ \oint_\gamma \omega - \sum_{j=1}^k \oint_{\partial D_j} \omega = \iint_D 0 \,
 with all curves run counterclockwise. Divide by $2\pi$ and use @eq:phpl-index-integral.
 :::
 
-The result needs $\mathbf{f}$ of class $C^2$ only because of Green's theorem. It holds for continuous fields with isolated zeros, with a proof that uses only @thm:phpl-index-homotopy, but that proof needs more topology of the plane than we have.
-
 ::: example ex:phpl-index-sum (Three equilibria inside a circle)
 The damped Duffing system @eq:phpl-duffing has the saddle $(0, 0)$ with the index $-1$ and the foci $(\pm 1, 0)$ with the index $+1$. By @thm:phpl-index-sum the circle of radius $2$ about the origin has the index $1 + 1 - 1 = 1$, and the function `Index` returns $1$ for it with $256$ points. On the other hand $\mathbf{f}$ behaves like $(y, -x^3)$ for large $(x, y)$, and on a large circle this field turns once, in agreement. @fig:phpl-index-sum shows the field on the circle and on three small circles.
 :::
@@ -60,7 +58,7 @@ The field of the damped Duffing system @eq:phpl-duffing on the circle of radius 
 
 ## Closed orbits
 
-The field along a closed orbit is the velocity of a solution, so it is tangent to the orbit. Its index is the number of turns of the tangent of a simple closed curve. Hopf proved in 1935 that this number is always $\pm 1$.
+The field along a closed orbit is the velocity of a solution, so it is tangent to the orbit. Its index is the number of turns of the tangent of a simple closed curve.
 
 ::: lemma lem:phpl-hopf (The turning tangent)
 Let $\gamma \colon [0, 1] \to \mathbb{R}^2$ be a simple closed curve of class $C^1$ with $\gamma'(s) \ne \mathbf{0}$ and $\gamma'(0) = \gamma'(1)$. Then the winding number of $\gamma'$ about $\mathbf{0}$ is $+1$ if $\gamma$ runs counterclockwise and $-1$ if it runs clockwise.
@@ -78,7 +76,7 @@ Let $\mathbf{x}$ be a solution on $\Gamma$ with the smallest period $T$, and let
 Let $\mathbf{f}$ be of class $C^2$. If there were no equilibrium inside $\Gamma$, then @thm:phpl-index-sum with $k = 0$ would give $I_{\mathbf{f}}(\Gamma) = 0$. The last claim is @thm:phpl-index-sum.
 :::
 
-So a closed orbit cannot lie, together with its inside, in a region without equilibria, and it cannot surround one saddle and nothing else. It can still lie in a ring without equilibria, as long as the hole of the ring contains one. Two examples show how this is used.
+So a closed orbit cannot lie, together with its inside, in a region without equilibria, and it cannot surround one saddle and nothing else. It can still lie in a ring without equilibria, as long as the hole of the ring contains one.
 
 ::: example ex:phpl-lv-index (The cycles surround the coexistence point)
 In @thm:phpl-lotka-volterra the cycles surround $\mathbf{p} = (c/d, a/b)$. The Jacobian matrix at $\mathbf{p}$ is $\begin{pmatrix} 0 & -bc/d \\ ad/b & 0 \end{pmatrix}$ with the determinant $ac > 0$, so $I_{\mathbf{f}}(\mathbf{p}) = 1$, in agreement with @thm:phpl-orbit-encloses.

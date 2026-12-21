@@ -66,7 +66,7 @@ T = np.linspace(0, 2 * math.pi, 361)
 @figure("g3-gcv-compact", size=(FULL, 2.4), panels=2, share=False, view=(-60, 20), alt=ALT)
 def compact(a, b):
     s = Scene(a)
-    s.surface(grid(body, 0, 2 * math.pi, -math.pi / 2, math.pi / 2, 72, 36), color="accent", edge="accent",
+    s.surface(grid(body, 0, 2 * math.pi, -math.pi / 2, math.pi / 2, 56, 28), color="accent", edge="accent",
               width=0.03, k=(0.25, 0.85))
     equator = [ball(u, 0) for u in T]
     cut = [RMAX * (math.cos(t) * E1 + math.sin(t) * E2) for t in T]

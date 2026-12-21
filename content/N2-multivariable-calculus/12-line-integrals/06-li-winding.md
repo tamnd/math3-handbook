@@ -2,7 +2,7 @@
 title: The angle field and the winding number
 ---
 
-This section studies one field on the plane without the origin. It is closed, but it is not conservative, so it shows that @thm:poincare-lemma needs a condition on the set. Its line integral along a closed curve counts how many times the curve goes around the origin. This count, the winding number, is an integer, and it is a first tool of topology.
+The angle field on the plane without the origin is closed but not conservative, so @thm:poincare-lemma needs a condition on the set. Its line integral along a closed curve counts how many times the curve goes around the origin. This count, the winding number, is an integer.
 
 ## The angle field
 
@@ -32,7 +32,7 @@ The angle field $\mathbf{A}$ is a closed field on $\mathbb{R}^2 \setminus \{\mat
 We showed above that $\mathbf{A}$ is closed. If $\mathbf{A}$ were conservative, its line integral along each closed curve would be 0 by @thm:gradient-theorem. By @eq:li-angle-circle its line integral along the unit circle is $2\pi$.
 :::
 
-So @thm:poincare-lemma fails on $\mathbb{R}^2 \setminus \{\mathbf{0}\}$, and the hole at the origin is the reason. On a set without the hole the field has a potential, and the potential is the angle of polar coordinates. This explains the name of the field.
+So @thm:poincare-lemma fails on $\mathbb{R}^2 \setminus \{\mathbf{0}\}$. On a set without the hole the field has a potential, the angle of polar coordinates, which explains the name of the field.
 
 ::: proposition prop:li-angle-potential (The angle is a potential)
 Let $U = \mathbb{R}^2 \setminus \{(x, 0) : x \le 0\}$ be the plane without the negative $x$-axis and the origin. Each point of $U$ is $(r\cos\theta, r\sin\theta)$ with $r > 0$ and a unique $\theta \in (-\pi, \pi)$. The function $\theta \colon U \to (-\pi, \pi)$ is of class $C^1$, and $\nabla \theta = \mathbf{A}$ on $U$.
@@ -42,7 +42,7 @@ Let $U = \mathbb{R}^2 \setminus \{(x, 0) : x \le 0\}$ be the plane without the n
 The set $U$ is open and star-shaped with respect to $(1, 0)$: a segment from $(1, 0)$ to a point of $U$ can meet the $x$-axis only at its start, or it lies on the positive $x$-axis. By @thm:poincare-lemma, $\mathbf{A}$ has a potential $f$ on $U$, and we may choose $f(1, 0) = 0$. By @thm:conservative-iff-path-independent we can compute $f(r\cos\theta, r\sin\theta)$ along any curve in $U$ from $(1, 0)$. Go along the $x$-axis from $(1, 0)$ to $(r, 0)$, where $\mathbf{A} = (0, 1/x)$ is orthogonal to the path, so the integral is 0. Then go along the arc $(r\cos s, r\sin s)$ from $s = 0$ to $s = \theta$, which stays in $U$ since $|\theta| < \pi$. On the arc the integrand is 1, as in @eq:li-angle-circle, so this integral is $\theta$. Thus $f = \theta$, and $\theta$ is of class $C^1$ with $\nabla \theta = \mathbf{A}$.
 :::
 
-The same argument works on the plane without any closed half line from the origin, with the angle measured in a suitable interval of length $2\pi$. So near each point of $\mathbb{R}^2 \setminus \{\mathbf{0}\}$ the angle field is the gradient of an angle function. There is no angle function on all of $\mathbb{R}^2 \setminus \{\mathbf{0}\}$: the angle grows by $2\pi$ along a circle about the origin, and it cannot come back to its first value. The line integral of $\mathbf{A}$ along a curve is the total change of the angle of the moving point, counted with sign. This is the content of the next theorem.
+The same argument works on the plane without any closed half line from the origin, with the angle measured in a suitable interval of length $2\pi$. So near each point of $\mathbb{R}^2 \setminus \{\mathbf{0}\}$ the angle field is the gradient of an angle function.
 
 ## The winding number
 
@@ -79,7 +79,7 @@ So $\mathbf{q}$ is constant on each piece, and since it is continuous, it is con
 The curve is closed, so $\boldsymbol{\gamma}(b) = \boldsymbol{\gamma}(a)$ and $(\cos\theta(b), \sin\theta(b)) = (\cos\theta_0, \sin\theta_0)$. Two angles with the same cosine and the same sine differ by an integer multiple of $2\pi$, so $\theta(b) - \theta_0 = 2\pi k$ with $k \in \mathbb{Z}$. But $\theta(b) - \theta_0 = \oint_{\boldsymbol{\gamma}} \mathbf{A} \cdot d\mathbf{r}$, so $w(\boldsymbol{\gamma}, \mathbf{0}) = k$.
 :::
 
-The function $\theta$ in the proof is a continuous angle along the curve. The winding number is its total change divided by $2\pi$. For the limaçon of @fig:li-winding-number, seen from $\mathbf{p}_1$, the moving point turns twice around $\mathbf{p}_1$ before it comes back.
+The function $\theta$ in the proof is a continuous angle along the curve. The winding number is its total change divided by $2\pi$.
 
 ::: proposition prop:li-winding-rules (Rules for the winding number)
 Let $\boldsymbol{\gamma}$ be a closed piecewise smooth curve in $\mathbb{R}^2$ and let $\mathbf{p}$ be a point that is not on its trace.

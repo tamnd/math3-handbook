@@ -84,7 +84,7 @@ def plot(c):
     c.label(((RECTS[1][0] + RECTS[1][2]) / 2, (RECTS[1][1] + RECTS[1][3]) / 2), "R_2", pos="center",
             size="footnotesize")
     c.label(g9[0], r"\gamma_9", pos="left", size="footnotesize", color="accent")
-    c.label(g10[2], r"\gamma_{10}", pos="above right", size="footnotesize")
+    c.label(g10[2], r"\gamma_{10}", pos="above right", size="footnotesize", halo=True)
     c.label((0, 0), "0", pos="below left", size="footnotesize")
     c.label((W, 0), "1", pos="below", size="footnotesize")
     c.label((0, H), "1", pos="left", size="footnotesize")

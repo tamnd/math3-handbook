@@ -1,7 +1,7 @@
 ---
 title: Chia để trị
 source: content/D1-discrete-mathematics/16-asymptotics/05-master-theorem.md
-source_hash: "e9036d51"
+source_hash: "b5f91c78"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Nếu $r > 1$, tổng là $(r^k - 1)/(r - 1) \le r^k/(r - 1)$, và $n^d r^k = b^
 ::: lean thm:master-theorem
 :::
 
-Chứng minh cho thấy nhiều hơn những gì định lý nói. Trong trường hợp thứ nhất, khối lượng công việc ở gốc, $c n^d$, đã cho tốc độ tăng. Trong trường hợp thứ ba, $a^k$ lá của cây cho tốc độ tăng, và $a^k = n^{\log_b a}$ vì $\log_b n = k$. Trong trường hợp ở giữa, mọi tầng trong $k + 1$ tầng có cùng khối lượng công việc, và lôgarit đếm số tầng.
+Chứng minh cho thấy nhiều hơn những gì định lý nói. Trong trường hợp thứ nhất, khối lượng công việc ở gốc, $c n^d$, đã cho tốc độ tăng. Trong trường hợp thứ ba, $a^k$ lá của cây cho tốc độ tăng, và $a^k = n^{\log_b a}$ vì $\log_b n = k$.
 
 ::: example ex:asy-master-examples (Bốn hệ thức truy hồi)
 - Tìm kiếm nhị phân: $a = 1$, $b = 2$, $d = 0$. Ở đây $a = b^d = 1$, nên $T(n) = \Theta(\log n)$.
@@ -72,7 +72,7 @@ Cho $T(n)$ được định nghĩa với mọi $n \ge 1$ và không giảm, và 
 Chứng minh được để lại cho @exr:asy-master-all-n.
 :::
 
-Trong thực tế, bạn thường kiểm tra trực tiếp từ thuật toán rằng $T$ không giảm. Chẳng hạn, với tìm kiếm nhị phân, một đầu vào lớn hơn không bao giờ cần ít bước hơn trong trường hợp xấu nhất, vì khoảng của một danh sách dài hơn không bao giờ ngắn hơn. Với sắp xếp trộn, Mục 4 đã cho một cận với mọi $n$ mà không cần hệ quả này.
+Trong thực tế, bạn thường kiểm tra trực tiếp từ thuật toán rằng $T$ không giảm. Chẳng hạn, với tìm kiếm nhị phân, một đầu vào lớn hơn không bao giờ cần ít bước hơn trong trường hợp xấu nhất, vì khoảng của một danh sách dài hơn không bao giờ ngắn hơn.
 
 ::: pitfall pit:asy-master-not-all (Không phải hệ thức truy hồi nào cũng phù hợp)
 Định lý cần $f(n) = c n^d$. Với $T(n) = 2 T(n/2) + n \log_2 n$, khối lượng công việc ở tầng $j$ là $n (\log_2 n - j)$, không phải là một tỉ số không đổi từ tầng này sang tầng khác, cũng không phải là hằng số. Cộng các tầng lại cho $\Theta(n \log^2 n)$, một trường hợp mà dạng đơn giản không bao gồm. Các hệ thức truy hồi có các phần với kích thước khác nhau, chẳng hạn $T(n) = T(n/3) + T(2n/3) + n$, cần định lý của Akra và Bazzi (@exr:asy-akra-bazzi).

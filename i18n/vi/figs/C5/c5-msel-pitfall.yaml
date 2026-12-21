@@ -1,0 +1,4 @@
+# The labels of figs/C5/c5-msel-pitfall.py in Vietnamese.
+"$\\text{CV error}$": "$\\text{sai số kiểm định chéo}$"
+"selection inside the folds": "chọn bên trong các phần"
+"selection outside the folds": "chọn bên ngoài các phần"

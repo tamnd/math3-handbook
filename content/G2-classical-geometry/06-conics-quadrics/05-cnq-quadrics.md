@@ -2,7 +2,7 @@
 title: Quadrics in space
 ---
 
-Turn the ellipse $x^2/4 + z^2 = 1$ about the $z$-axis. It sweeps out a closed surface shaped like a lentil, with the equation $(x^2 + y^2)/4 + z^2 = 1$. Turn the hyperbola $x^2 - z^2 = 1$ about the same axis, and you get a surface with a waist, $x^2 + y^2 - z^2 = 1$. Both equations have degree $2$ in three variables. The method of @sec:cnq-affine works for all such equations with one more variable: the matrices grow to $3 \times 3$ and $4 \times 4$, and the list of types grows from nine to seventeen.
+Turn the ellipse $x^2/4 + z^2 = 1$ about the $z$-axis, and you get the closed surface $(x^2 + y^2)/4 + z^2 = 1$. Turn the hyperbola $x^2 - z^2 = 1$ about the same axis, and you get a surface with a waist, $x^2 + y^2 - z^2 = 1$. Both equations have degree $2$ in three variables. The method of @sec:cnq-affine works for all such equations with one more variable: the matrices grow to $3 \times 3$ and $4 \times 4$, and the list of types grows from nine to seventeen.
 
 ::: definition def:cnq-quadric (Quadric)
 A **quadric** is a polynomial
@@ -82,7 +82,7 @@ Indeed $w \cdot u_{\pm} = z |w|^2 / (1 + z^2) = z$, and $|u_{\pm}|^2 = (z^2 + 1)
 Now the rulings. Let $R_\varphi$ be the rotation of $\mathbb{R}^2$ by $\varphi$. Through the point $(\cos\varphi, \sin\varphi, 0)$ of the waist circle, let $L_\varphi$ be the line with the direction $(-\sin\varphi, \cos\varphi, 1)$, and $M_\varphi$ the line with the direction $(\sin\varphi, -\cos\varphi, 1)$. The point of $L_\varphi$ at the height $z$ is $(R_\varphi(1, z), z)$, and the point of $M_\varphi$ at the height $z$ is $(R_\varphi(1, -z), z)$. Both lie in the surface, since $|(1, \pm z)|^2 = 1 + z^2$. A point $(w, z)$ of the surface has $|w|^2 = 1 + z^2$, so exactly one rotation $R_\varphi$ moves $(1, z)$ to $w$, and the point lies on exactly one line $L_\varphi$. So the lines $L_\varphi$ form a ruling, and in the same way the lines $M_\varphi$ form a second ruling. No line $L_\varphi$ is a line $M_\psi$: both meet the plane $z = 0$ in one point, so $\psi = \varphi$, and their directions differ. Since exactly two lines of the surface pass through each point, they are its lines $L_\varphi$ and $M_\psi$.
 :::
 
-@fig:cnq-rulings shows both rulings. Two lines of the same ruling of the hyperboloid never meet, and two lines of different rulings meet or are parallel (@exr:cnq-ruling-meet). A cooling tower or a water tower can have the shape of a hyperboloid of one sheet, and then its frame can be built from straight steel bars.
+@fig:cnq-rulings shows both rulings. Two lines of the same ruling of the hyperboloid never meet, and two lines of different rulings meet or are parallel (@exr:cnq-ruling-meet).
 
 ::: figure fig:cnq-rulings {fig=g2-cnq-rulings width=1.0}
 Lines on quadrics. (a) Sixteen lines of each ruling of the hyperboloid $x^2 + y^2 - z^2 = 1$, through equally spaced points of the waist circle. (b) The lines $x = \lambda$, $z = \lambda y$ and $y = \mu$, $z = \mu x$ on the saddle $z = xy$.

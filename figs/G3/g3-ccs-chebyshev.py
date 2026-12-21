@@ -83,7 +83,7 @@ ALT = ("Two panels. Left: a pseudosphere, a horn that narrows upward, covered by
        "it to the left and to the right and cross in small four-sided cells; one cell is shaded. Right: a strip of the "
        "half-plane above the line v = 1 with the same two families of curves, which leave the line v = 1 vertically "
        "and bend over to the left and to the right; the same cell is shaded.")
-NU, NV = 96, 48
+NU, NV = 80, 40
 
 
 @figure("g3-ccs-chebyshev", size=(FULL, 2.4), panels=2, share=False, ratios=(1, 1.5), view=(-170, 14), alt=ALT)
@@ -91,17 +91,21 @@ def chebyshev(a, b):
     s = Scene(a)
     us, vs = np.linspace(0, 2 * math.pi, NU + 1), np.linspace(1, VMAX, NV + 1)
 
+    eye = s.cam.eye
+
     def quad(i, j):
         return in_quad((us[i] + us[i + 1]) / 2, (vs[j] + vs[j + 1]) / 2)
 
+    def back(i, j):
+        return not front((us[i] + us[i + 1]) / 2, (vs[j] + vs[j + 1]) / 2, eye)
+
     P = grid(phi, 0, 2 * math.pi, 1, VMAX, NU, NV)
-    s.surface(P, color="muted", edge="muted", width=0.02, k=(0.6, 0.95), skip=quad)
+    s.surface(P, color="muted", edge="muted", width=0.02, k=(0.6, 0.95), skip=lambda i, j: quad(i, j) or back(i, j))
     s.surface(P, color="accent", edge="accent", width=0.02, k=(0.4, 0.7), skip=lambda i, j: not quad(i, j))
     A = np.linspace(0, math.acosh(VMAX), 60)
-    eye = s.cam.eye
     for c in CS[12:20]:
         for sg, col in ((1, "accent"), (-1, "ink")):
-            pts = [(c + sg * x, math.cosh(x)) for x in np.linspace(0, math.acosh(VMAX), 240)]
+            pts = [(c + sg * x, math.cosh(x)) for x in np.linspace(0, math.acosh(VMAX), 96)]
             for p0, p1 in zip(pts[:-1], pts[1:]):
                 if front((p0[0] + p1[0]) / 2, (p0[1] + p1[1]) / 2, eye):
                     s.curve([phi(*p0), phi(*p1)], color=col, width=0.6, bias=0.5)
