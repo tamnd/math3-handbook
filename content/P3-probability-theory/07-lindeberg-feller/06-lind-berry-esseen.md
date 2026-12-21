@@ -57,8 +57,6 @@ $$ \eta_T \ge \Delta_T(x_1) \ge \Big( \frac{\eta}{2} - \varepsilon \Big)(1 - q) 
 Since $1 - \cos Ty \le 2$, $q \le 2 \int_h^\infty \frac{2}{\pi T y^2} \, dy = \frac{4}{\pi T h}$, and $\frac{3\eta}{2} q \le \frac{6 \eta}{\pi T h} = \frac{12 m}{\pi T}$. Let $\varepsilon \to 0$: $\eta \le 2 \eta_T + 24m/(\pi T)$. If instead $\Delta(x_0) \le -\eta + \varepsilon$, the same steps with $s \le 0$, $x_1 = x_0 - h$, and the signs reversed give the same bound.
 :::
 
-The term $24m/(\pi T)$ is the price of the smoothing. A large $T$ makes it small, but then the integral covers more of the line, where $\varphi$ and $\gamma$ may differ more. The proof of the theorem chooses $T$ of the order $\sqrt{n}$.
-
 ## The theorem
 
 ::: theorem thm:lind-berry-esseen (The Berry-Esseen theorem)
@@ -82,7 +80,7 @@ $$ \frac{1}{\pi} \int_{-T}^{T} \frac{\lvert \varphi(t/\sqrt{n})^n - e^{-t^2/2} \
 Since $\rho \ge 1$ and $n \ge 10$, $\frac{2}{\pi n} \le \frac{2}{\pi \sqrt{10}} \cdot \frac{\rho}{\sqrt{n}}$. The three constants are $0.3761$, $0.2013$ and $2.2858$, and their sum is $2.8632 < 3$.
 :::
 
-The constant $3$ is not the best. The proof loses in each step: the smoothing kernel is not the best one, the bound on $\lvert \varphi \rvert$ is crude, and the error terms are added. Esseen's first proof gave $7.59$ [@esseen1942]. With much more work, Shevtsova reduced it to $0.4748$ [@shevtsova2011], and P1 quotes her result. No constant below $0.4097$ works for all laws. In the example, the ratio $d_n \sigma^3 \sqrt{n}/\rho$ stays near $0.31$ for $p = 0.1$ and near $0.40$ for the fair coin.
+The constant $3$ is not the best. Esseen's first proof gave $7.59$ [@esseen1942]. With much more work, Shevtsova reduced it to $0.4748$ [@shevtsova2011], and P1 quotes her result. No constant below $0.4097$ works for all laws.
 
 The same method works for independent terms with different laws. Then $\rho/(\sigma^3 \sqrt{n})$ is replaced by Lyapunov's ratio $\rho_n = \sum_k \mathbb{E} \lvert X_{n,k} \rvert^3$ of @def:lind-lyapunov with $\delta = 1$. Feller proves the bound $6 \rho_n$ in this form [@feller1971]. For the cycles of @ex:lind-cycles-clt, the ratio $d_n/\rho_n$ is $0.3254$, $0.3007$, $0.2873$, $0.2773$ and $0.2756$ for $n = 10, 10^2, \ldots, 10^5$. So the error of the normal approximation to the number of cycles is about $0.28 \rho_n$, and $\rho_n$ is $0.29$ for $n = 10^5$. @fig:lind-opening shows both.
 

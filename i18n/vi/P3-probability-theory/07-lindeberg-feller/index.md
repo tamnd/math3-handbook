@@ -1,7 +1,7 @@
 ---
 title: Định lý Lindeberg-Feller và các kết quả liên quan
 source: content/P3-probability-theory/07-lindeberg-feller/index.md
-source_hash: "ae0f3e92"
+source_hash: "71f8fbec"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,9 +14,7 @@ Số $K_n$ các chu trình của một hoán vị ngẫu nhiên đều của $n$
 
 Định lý giới hạn trung tâm của Chương 6 cần các số hạng có cùng phân phối. Chương này bỏ điều kiện đó. Điều kiện Lindeberg nói rằng không có số hạng đơn lẻ nào mang một phần cố định của phương sai, và dưới điều kiện này, tổng đã chuẩn hóa gần với phân phối chuẩn. Feller đã chứng minh rằng điều kiện này cũng là cần khi mỗi số hạng đều nhỏ. Ta đưa ra hai phép chứng minh: một phép dùng hàm đặc trưng, và phép chứng minh của chính Lindeberg, thay lần lượt từng số hạng bằng một số hạng chuẩn.
 
-Sau đó ta đi theo ba hướng. Các vectơ Gauss và định lý giới hạn trung tâm trong $\mathbb{R}^d$ cho phân phối của thống kê khi bình phương Pearson, mà P1 đã phát biểu không chứng minh. Định lý Berry-Esseen chặn sai số của xấp xỉ chuẩn bởi $3\rho/(\sigma^3 \sqrt{n})$, và ta chứng minh nó bằng một bất đẳng thức làm trơn. Cuối cùng, khi phương sai vô hạn, tổng của các biến Pareto cần thang đo $n^{1/\alpha}$ và hội tụ tới các phân phối ổn định.
-
-Các ví dụ Go tính các phân phối chính xác của tổng các biến chỉ thị độc lập, tổng Lindeberg cho các mảng gồm các phân phối rời rạc, và khoảng cách chính xác giữa các phân phối lưới và phân phối chuẩn. Chúng nêu một hạt giống $s$ cho bộ sinh `rand.New(rand.NewPCG(s, 2026))` của Go. Các chương trình vẽ hình dùng bộ sinh của numpy, nên các mẫu của chúng khác với các mẫu của các ví dụ Go.
+Các ví dụ Go nêu một hạt giống $s$ cho bộ sinh `rand.New(rand.NewPCG(s, 2026))` của Go. Các chương trình vẽ hình dùng bộ sinh của numpy, nên các mẫu của chúng khác với các mẫu của các ví dụ Go.
 
 ## Mục tiêu
 

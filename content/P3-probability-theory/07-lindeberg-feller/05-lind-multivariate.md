@@ -88,7 +88,7 @@ $$ \lvert PZ \rvert^2 = \sum_{i=1}^{k-1} \langle u_i, Z \rangle^2 \sim \chi^2(k 
 by the fact stated after @def:cl-chi-squared. @exr:lind-chi-squared proves it again with moment generating functions.
 :::
 
-The proof shows where the $k - 1$ comes from. The counts satisfy $\sum_i O_i = n$, so $\langle q, Y_n \rangle = \sum_i (O_i - n p_i)/\sqrt{n} = 0$, and $Y_n$ lies in the hyperplane $q^\perp$ of dimension $k - 1$. The limit law has no density on $\mathbb{R}^k$, and this is why the definition by characteristic functions is the right one.
+The proof shows where the $k - 1$ comes from. The counts satisfy $\sum_i O_i = n$, so $\langle q, Y_n \rangle = \sum_i (O_i - n p_i)/\sqrt{n} = 0$, and $Y_n$ lies in the hyperplane $q^\perp$ of dimension $k - 1$.
 
 ::: check chk:lind-multivariate
 1. Let $X \sim N(0, \Sigma)$ with $\Sigma$ of @ex:lind-correlated-pair. Find the law of $X_1 - X_2$, and a number $c$ such that $X_1$ and $X_2 - cX_1$ are independent.

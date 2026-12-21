@@ -2,7 +2,7 @@
 title: Infinite variance and stable laws
 ---
 
-All the theorems so far need finite variances. This section shows what happens without them. The sums still converge in law after a change of scale, but the scale is $n^{1/\alpha}$ instead of $\sqrt{n}$, and the limits are new laws.
+All the theorems so far need finite variances. Without them, the sums still converge in law after a change of scale, but the scale is $n^{1/\alpha}$ instead of $\sqrt{n}$, and the limits are new laws.
 
 ## Sums of Pareto variables
 
@@ -44,7 +44,7 @@ The correction falls like $n^{1 - 2/\alpha}$, which is $n^{-1/3}$ for $\alpha = 
 Let $\mu$ be a law on $\mathbb{R}$ that is not a point mass. Then $\mu$ is a **stable law** if, for independent $X, X_1, X_2, \ldots$ with the law $\mu$ and for each $n \ge 1$, there are $a_n > 0$ and $b_n \in \mathbb{R}$ such that $X_1 + \cdots + X_n$ has the law of $a_n X + b_n$.
 :::
 
-The normal laws are stable, with $a_n = \sqrt{n}$. The law with the characteristic function $e^{-c \lvert t \rvert^\alpha}$, $0 < \alpha \le 2$, is stable with $a_n = n^{1/\alpha}$ and $b_n = 0$, since $(e^{-c \lvert t \rvert^\alpha})^n = e^{-c \lvert n^{1/\alpha} t \rvert^\alpha}$. It is called the symmetric stable law with the index $\alpha$. For $\alpha = 2$ it is a normal law, and for $\alpha = 1$ it is a Cauchy law (@prop:chf-table). One can show that $a_n = n^{1/\alpha}$ for some $\alpha \in (0, 2]$ for every stable law [@feller1971]. @fig:lind-stable shows the densities, which we compute from @prop:chf-density. Among all stable laws, only three have a density in closed form with elementary functions: the normal law, the Cauchy law, and the one-sided Lévy law with $\alpha = 1/2$.
+The normal laws are stable, with $a_n = \sqrt{n}$. The law with the characteristic function $e^{-c \lvert t \rvert^\alpha}$, $0 < \alpha \le 2$, is stable with $a_n = n^{1/\alpha}$ and $b_n = 0$, since $(e^{-c \lvert t \rvert^\alpha})^n = e^{-c \lvert n^{1/\alpha} t \rvert^\alpha}$. It is called the symmetric stable law with the index $\alpha$. For $\alpha = 2$ it is a normal law, and for $\alpha = 1$ it is a Cauchy law (@prop:chf-table). One can show that $a_n = n^{1/\alpha}$ for some $\alpha \in (0, 2]$ for every stable law [@feller1971]. @fig:lind-stable shows the densities, which we compute from @prop:chf-density.
 
 ::: figure fig:lind-stable {fig=p3-lind-stable width=1.0 panels=2}
 The symmetric stable laws with the characteristic function $e^{-\lvert t \rvert^\alpha}$. (a) The densities for $\alpha = 0.5$, $1$, $1.5$ and $2$, computed with the inversion formula of @prop:chf-density. A smaller $\alpha$ gives a higher peak and heavier tails. (b) The tail $\log_{10} \mathbb{P}(X > x)$ against $\log_{10} x$ for $\alpha = 1$ and $1.5$, with the lines of the slope $-\alpha$ (dashed). The normal tail falls off the panel.
@@ -58,7 +58,7 @@ Let $X$ have the characteristic function $e^{-c \lvert t \rvert^\alpha}$ with $c
 If $\mathbb{E} X^2 < \infty$, then $\mathbb{E} X = 0$ by symmetry, and @cor:chf-second-order gives $(1 - \varphi(t))/t^2 \to \mathbb{E} X^2 / 2 < \infty$ as $t \to 0$. But $1 - e^{-c \lvert t \rvert^\alpha} \ge c \lvert t \rvert^\alpha / 2$ for small $t$, and $\lvert t \rvert^{\alpha - 2} \to \infty$. If $\mathbb{E} \lvert X \rvert < \infty$, then $\lvert 1 - \varphi(t) \rvert \le \lvert t \rvert \, \mathbb{E} \lvert X \rvert$, since $\lvert e^{iu} - 1 \rvert \le \lvert u \rvert$. For $\alpha < 1$ this contradicts the same lower bound, since $\lvert t \rvert^{\alpha - 1} \to \infty$.
 :::
 
-More precisely, $\mathbb{P}(X > x)$ falls like $x^{-\alpha}$, as in panel (b), and so $\mathbb{E} \lvert X \rvert^p < \infty$ exactly when $p < \alpha$. The Cauchy law, with $\alpha = 1$, has $\mathbb{E} \lvert X \rvert = \infty$ too. So a stable law with $\alpha < 2$ is never the limit in the central limit theorem.
+More precisely, $\mathbb{P}(X > x)$ falls like $x^{-\alpha}$, as in panel (b), and so $\mathbb{E} \lvert X \rvert^p < \infty$ exactly when $p < \alpha$.
 
 ## A one-sided Pareto law
 
@@ -85,7 +85,7 @@ A law $\mu$ is in the **domain of attraction** of a law $G$ if, for independent 
 
 A law $\mu$ is an **infinitely divisible law** if, for each $n$, it is the law of the sum of $n$ independent variables with the same law. The normal laws, the Poisson laws and the stable laws are infinitely divisible: $e^{\lambda(e^{it} - 1)} = (e^{(\lambda/n)(e^{it} - 1)})^n$, for example. The uniform law on $[-1, 1]$ is not, since its characteristic function $\sin t / t$ has zeros, while the characteristic function of an infinitely divisible law has none. Infinitely divisible laws are exactly the limits of the row sums $X_{n,1} + \cdots + X_{n,k_n} - b_n$, where the terms of each row are independent and uniformly small in probability and $b_n$ are constants. Here the terms need not be centered, and their variances need not add up to $1$. The Poisson limit of P1, for the sum of $n$ Bernoulli variables with the parameter $\lambda/n$, is an example. Lévy and Khinchin described all of them [@gnedenkokolmogorov1954]: the characteristic function is $e^{\psi(t)}$ with
 $$ \psi(t) = i b t - \frac{\sigma^2 t^2}{2} + \int_{\mathbb{R} \setminus \{0\}} \big( e^{itx} - 1 - itx \mathbf{1}\{\lvert x \rvert \le 1\} \big) \, \nu(dx) , $$ {#eq:lind-levy-khinchin}
-where $b \in \mathbb{R}$, $\sigma^2 \ge 0$, and $\nu$ is a measure with $\int \min(1, x^2) \, \nu(dx) < \infty$. The normal part is $\sigma^2$, and $\nu$ describes the jumps. For the symmetric stable law with the index $\alpha < 2$, $\sigma^2 = 0$ and $\nu(dx) = c \lvert x \rvert^{-\alpha - 1} dx$, as @eq:lind-pareto-chf suggests. Chapter 12 meets the Poisson process, whose increments have Poisson laws, and Volume P4 treats the processes with infinitely divisible increments.
+where $b \in \mathbb{R}$, $\sigma^2 \ge 0$, and $\nu$ is a measure with $\int \min(1, x^2) \, \nu(dx) < \infty$. The normal part is $\sigma^2$, and $\nu$ describes the jumps. For the symmetric stable law with the index $\alpha < 2$, $\sigma^2 = 0$ and $\nu(dx) = c \lvert x \rvert^{-\alpha - 1} dx$, as @eq:lind-pareto-chf suggests.
 
 ::: check chk:lind-stable
 1. In @ex:lind-symmetric-pareto with $\alpha = 1$, what is the limit law of $S_n / n$? Does $S_n / n$ converge almost surely?

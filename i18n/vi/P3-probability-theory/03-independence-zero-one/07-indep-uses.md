@@ -1,12 +1,12 @@
 ---
 title: Ứng dụng
 source: content/P3-probability-theory/03-independence-zero-one/07-indep-uses.md
-source_hash: "b5da1291"
+source_hash: "26392fe3"
 translator: agent
 reviewed_by: ""
 ---
 
-Một luật 0-1 biến một câu hỏi dạng “xác suất là bao nhiêu?” thành câu hỏi “xác suất là $0$ hay $1$?”. Khi đó một đánh giá thô, hay một mô phỏng nghiêng hẳn về một phía, có thể quyết định câu trả lời. Mục này trình bày ba ứng dụng: một chuỗi ngẫu nhiên, sự thấm và các số chuẩn tắc.
+Mục này trình bày ba ứng dụng của các luật 0-1: một chuỗi ngẫu nhiên, sự thấm và các số chuẩn tắc.
 
 ## Một chuỗi ngẫu nhiên
 
@@ -23,11 +23,11 @@ Cho $\varepsilon_1, \varepsilon_2, \ldots$ là các dấu cân đối độc l�
 Với $a = 1$, mỗi dãy tổng riêng có vẻ ổn định dần, tại một giá trị khác nhau cho mỗi hạt giống. Với $a = \frac12$, các tổng riêng tiếp tục dịch chuyển khoảng $1$ hoặc hơn.
 :::
 
-Biến cố $\{\sum_n \varepsilon_n / n^a \text{ hội tụ}\}$ là một biến cố đuôi của các dấu, nên xác suất của nó bằng $0$ hoặc $1$ theo @thm:indep-kolmogorov-01. Bảng gợi ý giá trị $1$ khi $a = 1$ và $0$ khi $a = \frac12$. Chương 4 chứng minh điều này: với các số hạng độc lập đã quy tâm và $\sum_n \operatorname{Var}(X_n) < \infty$, chuỗi hội tụ hầu chắc chắn. Do đó $\sum_n \varepsilon_n / n^a$ hội tụ hầu chắc chắn khi $a > \frac12$. Khi $a \le \frac12$, chuỗi phân kỳ hầu chắc chắn, theo định lý ba chuỗi của Chương 4. Tổng của chuỗi không phải là một biến đuôi, và bảng cho thấy nó phụ thuộc vào mẫu. Phân phối của nó là một chủ đề của Chương 4.
+Biến cố $\{\sum_n \varepsilon_n / n^a \text{ hội tụ}\}$ là một biến cố đuôi của các dấu, nên xác suất của nó bằng $0$ hoặc $1$ theo @thm:indep-kolmogorov-01. Bảng gợi ý giá trị $1$ khi $a = 1$ và $0$ khi $a = \frac12$. Chương 4 chứng minh điều này: với các số hạng độc lập đã quy tâm và $\sum_n \operatorname{Var}(X_n) < \infty$, chuỗi hội tụ hầu chắc chắn. Do đó $\sum_n \varepsilon_n / n^a$ hội tụ hầu chắc chắn khi $a > \frac12$. Khi $a \le \frac12$, chuỗi phân kỳ hầu chắc chắn, theo định lý ba chuỗi của Chương 4. Phân phối của tổng là một chủ đề của Chương 4.
 
 ## Sự thấm
 
-Trong mô hình thấm cạnh trên lưới vuông $\mathbb{Z}^2$, mỗi cạnh nối hai điểm kề nhau là mở với xác suất $p$ và đóng trong trường hợp ngược lại, một cách độc lập. Một cụm mở là một tập các điểm được nối với nhau bởi các cạnh mở. Broadbent và Hammersley đưa ra mô hình này năm 1957 để mô tả dòng chảy của chất lỏng qua một vật liệu xốp [@broadbent1957].
+Trong mô hình thấm cạnh trên lưới vuông $\mathbb{Z}^2$, mỗi cạnh nối hai điểm kề nhau là mở với xác suất $p$ và đóng trong trường hợp ngược lại, một cách độc lập. Một cụm mở là một tập các điểm được nối với nhau bởi các cạnh mở.
 
 ::: example ex:indep-percolation (Băng qua một hình vuông)
 Chương trình mở mỗi cạnh của một lưới $L \times L$ điểm với xác suất $p$ và hỏi xem có một đường mở nào nối cạnh trái với cạnh phải hay không. Nó dùng một cấu trúc union-find trên các điểm. Với hạt giống $8$ và $400$ mẫu cho mỗi cặp $(p, L)$, nó tìm được các tỉ lệ băng qua sau:
@@ -77,7 +77,7 @@ Xác suất có một cụm vô hạn không giảm theo $p$, nên có một gi�
 
 Cho $U$ có phân phối đều trên $[0, 1)$ với các chữ số nhị phân $D_1, D_2, \ldots$, là các bit cân đối độc lập theo @prop:pspace-three-models. Số $U$ là chuẩn tắc trong cơ số $2$ nếu mỗi khối $k$ chữ số xuất hiện trong các chữ số của $U$ với tần suất $2^{-k}$, với mọi $k$. Biến cố $U$ chuẩn tắc trong cơ số $2$ là một biến cố đuôi của các chữ số. Việc thay đổi hữu hạn chữ số làm mỗi số đếm khối thay đổi một lượng bị chặn, và điều này không làm thay đổi các tần suất. Do đó xác suất của tính chuẩn tắc bằng $0$ hoặc $1$.
 
-Luật 0-1 không quyết định là giá trị nào. Luật mạnh thì quyết định được: năm 1909, Borel chỉ ra rằng hầu hết mọi số đều chuẩn tắc [@borel1909], bằng lập luận của P1, @cor:lln-frequency và @exr:lln-borel-normal. Do đó xác suất bằng $1$, vậy mà chưa ai biết $\sqrt 2$ hay $\pi$ có chuẩn tắc trong cơ số $2$ hay không. Luật 0-1 nói về hầu hết mọi dãy, và nó không nói gì về một số cho trước.
+Luật 0-1 không quyết định là giá trị nào. Luật mạnh thì quyết định được: năm 1909, Borel chỉ ra rằng hầu hết mọi số đều chuẩn tắc [@borel1909], bằng lập luận của P1, @cor:lln-frequency và @exr:lln-borel-normal. Do đó xác suất bằng $1$, vậy mà chưa ai biết $\sqrt 2$ hay $\pi$ có chuẩn tắc trong cơ số $2$ hay không.
 
 ::: check chk:indep-uses
 1. Biến cố $\{\sum_n \varepsilon_n / n \le 1\}$ có phải là một biến cố đuôi của các dấu không? Vì sao xác suất của nó nằm hẳn giữa $0$ và $1$?

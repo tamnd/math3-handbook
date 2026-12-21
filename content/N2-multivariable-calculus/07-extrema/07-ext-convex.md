@@ -2,7 +2,7 @@
 title: Convex functions and gradient descent
 ---
 
-For most functions a critical point can be a minimum, a maximum or a saddle, and a local minimum need not be global. One class of functions has none of these problems. Its graph lies below each of its chords, as for the convex functions of N1 (@def:convex-function).
+In general a critical point can be a minimum, a maximum or a saddle, and a local minimum need not be global. One class of functions has none of these problems: the convex functions, whose graph lies below each chord, as in N1 (@def:convex-function).
 
 ## Convex functions on $\mathbb{R}^n$
 
@@ -62,7 +62,7 @@ The converse of part 2 fails: $x^4 + y^4$ is strictly convex, but its Hessian ma
 
 ## A critical point of a convex function
 
-The main reason to study convex functions is the next theorem. For them the local test of Fermat finds the global minimum.
+For convex functions the local test of Fermat finds the global minimum.
 
 ::: theorem thm:convex-critical-global (A critical point of a convex function is a global minimum)
 Let $C \subseteq \mathbb{R}^n$ be open and convex, let $f \colon C \to \mathbb{R}$ be convex and differentiable, and let $\mathbf{a} \in C$ be a critical point of $f$. Then $f(\mathbf{a}) \le f(\mathbf{x})$ for all $\mathbf{x} \in C$. If $f$ is strictly convex, then $\mathbf{a}$ is the only point where $f$ takes this value.
@@ -75,11 +75,11 @@ By @prop:ext-convex-tangent with $\nabla f(\mathbf{a}) = \mathbf{0}$, $f(\mathbf
 ::: lean thm:convex-critical-global
 :::
 
-So for a convex differentiable function, the equation $\nabla f = \mathbf{0}$ is the whole story: each solution is a global minimum point, and no second derivatives are needed. The minimum of @ex:ext-three-variables and the least squares solutions of @prop:least-squares-minimum are examples. For the quadratic function of @ex:ext-convex-examples with $A$ positive definite, $\nabla f(\mathbf{x}) = A\mathbf{x} - \mathbf{b}$, and the only minimum point is $A^{-1}\mathbf{b}$.
+So for a convex differentiable function each solution of $\nabla f = \mathbf{0}$ is a global minimum point, and no second derivatives are needed. The minimum of @ex:ext-three-variables and the least squares solutions of @prop:least-squares-minimum are examples. For the quadratic function of @ex:ext-convex-examples with $A$ positive definite, $\nabla f(\mathbf{x}) = A\mathbf{x} - \mathbf{b}$, and the only minimum point is $A^{-1}\mathbf{b}$.
 
 ## Gradient descent
 
-For a function of many variables the system $\nabla f = \mathbf{0}$ can be too hard to solve by hand, or even too large to solve by elimination. Then we walk downhill. By @thm:gradient-steepest, $-\nabla f(\mathbf{x})$ points in the direction in which $f$ falls fastest. So we take a step of length proportional to $\lVert \nabla f(\mathbf{x}) \rVert$ in this direction, and repeat:
+When the system $\nabla f = \mathbf{0}$ is too hard or too large to solve, we walk downhill. By @thm:gradient-steepest, $-\nabla f(\mathbf{x})$ points in the direction in which $f$ falls fastest. So we take a step of length proportional to $\lVert \nabla f(\mathbf{x}) \rVert$ in this direction, and repeat:
 $$ \mathbf{x}_{k+1} = \mathbf{x}_k - t_k \nabla f(\mathbf{x}_k) , \qquad k = 0, 1, 2, \dots $$ {#eq:ext-descent-step}
 This is the method of **gradient descent**. The number $t_k > 0$ is the step. If $t_k$ is too small, the walk is slow. If it is too large, the walk can overshoot the valley and climb the far side. A safe rule starts with a trial step $t_0$ and halves it until $f$ falls by a fair amount. This is the backtracking rule of Armijo.
 

@@ -1,7 +1,7 @@
 ---
 title: Tổng các số hạng có phân phối khác nhau
 source: content/P3-probability-theory/07-lindeberg-feller/01-lind-arrays.md
-source_hash: "b5f1f6f5"
+source_hash: "b313ec58"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $$ \frac{x (x + 1) \cdots (x + n - 1)}{n!} = \prod_{k=1}^{n} \frac{x + k - 1}{k}
 Thừa số $1 - 1/k + x/k$ là hàm sinh của $I_k$. Theo @thm:pgf-sum-independent, tích là hàm sinh của $I_1 + \cdots + I_n$. Hai phân phối trên $\{0, \ldots, n\}$ có cùng đa thức sinh thì có cùng các khối lượng, nên hai phân phối trùng nhau. Kỳ vọng và phương sai cộng lại qua các số hạng độc lập.
 :::
 
-Phép chứng minh không nói gì về chu trình nào là chu trình nào, nhưng có một hình ảnh trực tiếp. Hãy dựng hoán vị bằng cách viết các chu trình của nó từng phần tử một. Ở bước $k$, khép chu trình hiện tại với xác suất $1/(n - k + 1)$. Số kỷ lục của @ex:clt-records có cùng phân phối, vì vị trí thứ $k$ là một kỷ lục với xác suất $1/k$, độc lập với các vị trí khác. Chương trình Go cũng đếm các kỷ lục trong $20\,000$ lần xáo ở đầu chương, và trung bình của chúng là $7.5049$, gần với $H_{1000} = 7.4855$.
+Số kỷ lục của @ex:clt-records có cùng phân phối với $K_n$, vì vị trí thứ $k$ là một kỷ lục với xác suất $1/k$, độc lập với các vị trí khác. Chương trình Go cũng đếm các kỷ lục trong $20\,000$ lần xáo ở đầu chương, và trung bình của chúng là $7.5049$, gần với $H_{1000} = 7.4855$.
 
 Bảng cho kỳ vọng và độ lệch chuẩn chính xác, lấy từ phân phối do @alg:lind-cycles tính.
 
@@ -34,7 +34,7 @@ Bảng cho kỳ vọng và độ lệch chuẩn chính xác, lấy từ phân ph
 | $H_n$ | $2.9290$ | $5.1874$ | $7.4855$ | $9.7876$ |
 | $s_n$ | $1.1744$ | $1.8848$ | $2.4169$ | $2.8536$ |
 
-Hai đại lượng tăng như $\log n$ và $\sqrt{\log n}$, vì $H_n = \log n + 0.5772 + O(1/n)$ và $\sum 1/k^2 \to \pi^2/6$. Phương sai là tổng của $n$ số hạng, mỗi số hạng không quá $\frac14$, và nó tăng không bị chặn. Điều này làm cho một giới hạn chuẩn trở nên khả dĩ, nhưng sự tăng trưởng là chậm.
+Hai đại lượng tăng như $\log n$ và $\sqrt{\log n}$, vì $H_n = \log n + 0.5772 + O(1/n)$ và $\sum 1/k^2 \to \pi^2/6$. Phương sai tăng không bị chặn, điều này làm cho một giới hạn chuẩn trở nên khả dĩ, nhưng nó tăng chậm.
 
 ::: algorithm alg:lind-cycles (Phân phối chính xác của một tổng các biến chỉ thị)
 Cho $n$, bắt đầu với phân phối $p = (1)$ của tổng rỗng. Với $k = 1, \ldots, n$, thay $p_j$ bằng $(1 - q) p_j + q p_{j-1}$ với $q = 1/k$, đi từ chỉ số cao nhất xuống. Trả về $p_0, \ldots, p_n$, phân phối của $I_1 + \cdots + I_n$.
@@ -53,7 +53,7 @@ return p
 ```
 :::
 
-Vòng lặp tốn $O(n^2)$ phép tính. Hàm `CycleCount` trong cùng tệp mô phỏng một lần xáo: nó đi theo mỗi chu trình, đánh dấu các phần tử của chu trình là đã thăm, và đếm các chu trình.
+Vòng lặp tốn $O(n^2)$ phép tính.
 
 ## Mảng tam giác
 

@@ -1,14 +1,14 @@
 ---
 title: Ghi chú
 source: content/N10-dynamical-systems/04-structural-stability/notes.md
-source_hash: "aaa32e81"
+source_hash: "5ab0ab94"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Andronov và Pontryagin đưa ra khái niệm ổn định cấu trúc năm 1937 dưới tên gọi các hệ thô [@andronov1937]. Andronov làm việc về các bộ dao động trong kỹ thuật vô tuyến, và ông muốn có các mô hình mà chân dung pha của chúng một nhà vật lý có thể tin được. Ghi chú của họ phát biểu các điều kiện cho một dòng trên một hình tròn: các điểm cân bằng và các chu trình hyperbolic, và không có quỹ đạo nào đi từ điểm yên ngựa tới điểm yên ngựa. Peixoto chứng minh định lý trên các mặt compact định hướng được năm 1962 [@peixoto1962], cùng với tính trù mật của các trường ổn định, đó là nội dung của @thm:sst-peixoto.
+Andronov và Pontryagin đưa ra khái niệm ổn định cấu trúc năm 1937 dưới tên gọi các hệ thô [@andronov1937]. Andronov làm việc về các bộ dao động trong kỹ thuật vô tuyến, và ông muốn có các mô hình mà chân dung pha của chúng một nhà vật lý có thể tin được. Peixoto chứng minh định lý trên các mặt compact định hướng được năm 1962 [@peixoto1962], cùng với tính trù mật của các trường ổn định, đó là nội dung của @thm:sst-peixoto.
 
 Lúc đầu Smale hy vọng rằng các hệ Morse-Smale trù mật trong mọi số chiều, như trên các mặt. Móng ngựa của ông cho thấy một vi phôi ổn định có thể có vô hạn điểm tuần hoàn, và ánh xạ con mèo cho một ví dụ ổn định với các điểm tuần hoàn trù mật. Năm 1967 Anosov chứng minh rằng mọi vi phôi và dòng hyperbolic tại mọi điểm đều ổn định cấu trúc, và rằng các dòng trắc địa trong độ cong âm thuộc loại này [@anosov1967]. Arnold và Avez biến tự đẳng cấu của xuyến thành ví dụ chuẩn, với hình con mèo của họ [@arnoldavez1968]. Bài tổng quan năm 1967 của Smale [@smale1967] đặt ra chương trình của động lực hyperbolic. Palis và Smale chứng minh tính ổn định của các hệ Morse-Smale năm 1970 [@palis1970], và Shub chứng minh rằng các ánh xạ giãn là ổn định năm 1969 [@shub1969].
 

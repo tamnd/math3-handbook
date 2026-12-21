@@ -12,7 +12,7 @@ So the ratio $L_n / \log_2 n$ seems to tend to $1$ for each sequence. This is a 
 
 Many events of this kind have the probability $0$ or $1$ for a simple reason. They do not change when the first few tosses change. Kolmogorov's 0-1 law says that such a tail event of an independent sequence has the probability $0$ or $1$. The Hewitt-Savage law says the same for events that do not change when finitely many terms of an i.i.d. sequence are permuted, such as "the random walk visits $0$ infinitely often". These laws do not say which of the two values is right, but they reduce the question to a yes or no. A bound, a lemma or a simulation then often decides it.
 
-The chapter also builds the tools under these results. Independence is checked on a π-system, by the π-λ theorem of N6. Disjoint blocks of an independent family are independent. The joint law of independent variables is a product measure, so Fubini's theorem gives $\mathbb{E}[XY] = \mathbb{E}[X] \, \mathbb{E}[Y]$. Pairwise independence is weaker than mutual independence, and it is enough for variances and for derandomized algorithms. A Go package computes each example with fixed seeds. The figure programs use the generator of Python, so their sequences differ from those of the Go examples.
+A Go package computes each example with fixed seeds. The figure programs use the generator of Python, so their sequences differ from those of the Go examples.
 
 ## Goals
 

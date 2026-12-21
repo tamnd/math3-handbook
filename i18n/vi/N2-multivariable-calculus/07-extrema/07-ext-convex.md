@@ -1,12 +1,12 @@
 ---
 title: Hàm lồi và phương pháp hạ gradient
 source: content/N2-multivariable-calculus/07-extrema/07-ext-convex.md
-source_hash: "3af43844"
+source_hash: "7ccd7c87"
 translator: agent
 reviewed_by: ""
 ---
 
-Với phần lớn các hàm, một điểm tới hạn có thể là một cực tiểu, một cực đại hay một điểm yên ngựa, và một cực tiểu địa phương không nhất thiết là toàn cục. Có một lớp hàm không gặp những vấn đề này. Đồ thị của chúng nằm dưới mỗi dây cung của nó, như các hàm lồi của N1 (@def:convex-function).
+Nói chung, một điểm tới hạn có thể là một cực tiểu, một cực đại hay một điểm yên ngựa, và một cực tiểu địa phương không nhất thiết là toàn cục. Có một lớp hàm không gặp những vấn đề này: các hàm lồi, có đồ thị nằm dưới mỗi dây cung, như trong N1 (@def:convex-function).
 
 ## Hàm lồi trên $\mathbb{R}^n$
 
@@ -66,7 +66,7 @@ Chiều ngược lại của phần 2 không đúng: $x^4 + y^4$ lồi ngặt, n
 
 ## Điểm tới hạn của một hàm lồi
 
-Lý do chính để nghiên cứu các hàm lồi là định lý sau. Với chúng, tiêu chuẩn địa phương của Fermat tìm ra cực tiểu toàn cục.
+Với các hàm lồi, tiêu chuẩn địa phương của Fermat tìm ra cực tiểu toàn cục.
 
 ::: theorem thm:convex-critical-global (Điểm tới hạn của một hàm lồi là một cực tiểu toàn cục)
 Cho $C \subseteq \mathbb{R}^n$ mở và lồi, cho $f \colon C \to \mathbb{R}$ lồi và khả vi, và cho $\mathbf{a} \in C$ là một điểm tới hạn của $f$. Khi đó $f(\mathbf{a}) \le f(\mathbf{x})$ với mọi $\mathbf{x} \in C$. Nếu $f$ lồi ngặt thì $\mathbf{a}$ là điểm duy nhất tại đó $f$ nhận giá trị này.
@@ -79,11 +79,11 @@ Theo @prop:ext-convex-tangent với $\nabla f(\mathbf{a}) = \mathbf{0}$, $f(\mat
 ::: lean thm:convex-critical-global
 :::
 
-Vậy với một hàm lồi khả vi, phương trình $\nabla f = \mathbf{0}$ là tất cả những gì cần biết: mỗi nghiệm là một điểm cực tiểu toàn cục, và không cần đến đạo hàm cấp hai. Cực tiểu của @ex:ext-three-variables và các nghiệm bình phương tối thiểu của @prop:least-squares-minimum là những ví dụ. Với hàm bậc hai của @ex:ext-convex-examples có $A$ xác định dương, $\nabla f(\mathbf{x}) = A\mathbf{x} - \mathbf{b}$, và điểm cực tiểu duy nhất là $A^{-1}\mathbf{b}$.
+Vậy với một hàm lồi khả vi, mỗi nghiệm của $\nabla f = \mathbf{0}$ là một điểm cực tiểu toàn cục, và không cần đến đạo hàm cấp hai. Cực tiểu của @ex:ext-three-variables và các nghiệm bình phương tối thiểu của @prop:least-squares-minimum là những ví dụ. Với hàm bậc hai của @ex:ext-convex-examples có $A$ xác định dương, $\nabla f(\mathbf{x}) = A\mathbf{x} - \mathbf{b}$, và điểm cực tiểu duy nhất là $A^{-1}\mathbf{b}$.
 
 ## Phương pháp hạ gradient
 
-Với một hàm nhiều biến, hệ $\nabla f = \mathbf{0}$ có thể quá khó để giải bằng tay, hoặc thậm chí quá lớn để giải bằng phép khử. Khi đó ta đi xuống dốc. Theo @thm:gradient-steepest, $-\nabla f(\mathbf{x})$ chỉ theo hướng mà $f$ giảm nhanh nhất. Vậy ta đi một bước có độ dài tỉ lệ với $\lVert \nabla f(\mathbf{x}) \rVert$ theo hướng này, rồi lặp lại:
+Khi hệ $\nabla f = \mathbf{0}$ quá khó hoặc quá lớn để giải, ta đi xuống dốc. Theo @thm:gradient-steepest, $-\nabla f(\mathbf{x})$ chỉ theo hướng mà $f$ giảm nhanh nhất. Vậy ta đi một bước có độ dài tỉ lệ với $\lVert \nabla f(\mathbf{x}) \rVert$ theo hướng này, rồi lặp lại:
 $$ \mathbf{x}_{k+1} = \mathbf{x}_k - t_k \nabla f(\mathbf{x}_k) , \qquad k = 0, 1, 2, \dots $$ {#eq:ext-descent-step}
 Đây là phương pháp **hạ gradient**. Số $t_k > 0$ là bước. Nếu $t_k$ quá nhỏ, quá trình đi xuống chậm. Nếu nó quá lớn, quá trình có thể vượt qua đáy thung lũng và leo lên sườn bên kia. Một quy tắc an toàn bắt đầu với một bước thử $t_0$ và chia đôi nó cho đến khi $f$ giảm một lượng đủ lớn. Đây là quy tắc quay lui của Armijo.
 

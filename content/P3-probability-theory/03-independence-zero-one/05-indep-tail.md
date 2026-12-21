@@ -37,7 +37,7 @@ The run events $A_n$ of @ex:indep-run-events use the windows $[n, n + r_n - 1]$,
 
 ## Kolmogorov's 0-1 law
 
-The next theorem is **Kolmogorov's 0-1 law**. It says that the run events above, and all tail events of independent variables, are certain or impossible.
+The next theorem is **Kolmogorov's 0-1 law**.
 
 ::: theorem thm:indep-kolmogorov-01 (Kolmogorov's 0-1 law)
 Let $X_1, X_2, \ldots$ be independent random elements. Then each tail event $A$ has $\mathbb{P}(A) = 0$ or $\mathbb{P}(A) = 1$. The same holds for the tail σ-algebra of independent σ-algebras $\mathcal{F}_1, \mathcal{F}_2, \ldots$.
@@ -53,8 +53,6 @@ The plan is to show that $\mathcal{T}$ is independent of itself. Then a tail eve
 For σ-algebras $\mathcal{F}_k$ the same proof works, with $\sigma(\mathcal{F}_1 \cup \cdots \cup \mathcal{F}_n)$ as $\mathcal{G}_n$.
 :::
 
-So the second lemma of Borel and Cantelli for mutually independent events has a weaker form that needs no computation: $\mathbb{P}(\limsup A_n)$ is $0$ or $1$. The 0-1 law does not say which. That is the work of the lemmas, of the strong law or of the next chapter.
-
 ::: proposition prop:indep-tail-constant (Tail variables are constant)
 Let $Y$ be a tail variable of an independent sequence, with values in $[-\infty, \infty]$. Then there is a constant $c \in [-\infty, \infty]$ with $Y = c$ almost surely.
 :::
@@ -63,14 +61,14 @@ Let $Y$ be a tail variable of an independent sequence, with values in $[-\infty,
 For each $y \in \mathbb{R}$ the event $\{Y \le y\}$ is a tail event, so $F(y) = \mathbb{P}(Y \le y)$ is $0$ or $1$. The function $F$ is nondecreasing. Put $c = \inf\{y \in \mathbb{R} : F(y) = 1\}$, with $\inf \varnothing = \infty$. If $c$ is finite, then $F(y) = 0$ for $y < c$ and $F(y) = 1$ for $y > c$. So $\mathbb{P}(Y \le c - 1/k) = 0$ and $\mathbb{P}(Y \le c + 1/k) = 1$ for each $k$, and by continuity $\mathbb{P}(Y < c) = 0$ and $\mathbb{P}(Y \le c) = 1$. So $Y = c$ almost surely. If $c = \infty$, then $\mathbb{P}(Y \le k) = 0$ for each $k$, and $Y = \infty$ almost surely. If $c = -\infty$, then $\mathbb{P}(Y \le -k) = 1$ for each $k$, and $Y = -\infty$ almost surely.
 :::
 
-For an independent sequence, $\limsup_n X_n$ and $\limsup_n \frac1n (X_1 + \cdots + X_n)$ are constants. Each of them can be $\pm \infty$. The longest run of @prop:indep-longest-run gives the tail variable $\lim_n L_n / \log_2 n$, where the limit exists, and the proposition says only that it is a constant. The lemmas say that the constant is $1$.
+For an independent sequence, $\limsup_n X_n$ and $\limsup_n \frac1n (X_1 + \cdots + X_n)$ are constants, possibly $\pm \infty$. For the tail variable $\lim_n L_n / \log_2 n$ of @prop:indep-longest-run, where the limit exists, @prop:indep-tail-constant says only that it is a constant, and the lemmas say that it is $1$.
 
 ## The radius of a random power series
 
 A power series $\sum_n a_n z^n$ has the radius of convergence $R = 1 / \limsup_n |a_n|^{1/n}$, by the formula of Cauchy and Hadamard ([[radius-of-convergence]]). For random coefficients $X_n$ the radius is a tail variable of the sequence, as in item 1 of the list above. So if the $X_n$ are independent, all samples give one radius. A simulation and a computation show which one.
 
 ::: example ex:indep-radius (Normal coefficients)
-Let $X_1, X_2, \ldots$ be independent standard normal variables. The program estimates the radius by $R_N = 1 / \max_{N/2 < j \le N} |X_j|^{1/j}$, the largest of the last half of the terms. For $N = 10^4$ and the twenty seeds $101$ to $120$, the estimates lie between $0.9997$ and $0.9998$. The figure draws $R_N$ against $\log_{10} N$ for twenty samples.
+Let $X_1, X_2, \ldots$ be independent standard normal variables. The program estimates the radius by $R_N = 1 / \max_{N/2 < j \le N} |X_j|^{1/j}$, the largest of the last half of the terms. For $N = 10^4$ and the twenty seeds $101$ to $120$, the estimates lie between $0.9997$ and $0.9998$.
 :::
 
 ```go file=examples/P3/zeroone/zeroone.go region=radius

@@ -4,7 +4,7 @@ title: Quadratic forms
 
 Near a critical point $\mathbf{a}$, Taylor's formula of order two (@thm:taylor-second-order-rn) gives
 $$ f(\mathbf{a} + \mathbf{h}) = f(\mathbf{a}) + \tfrac12 \, \mathbf{h}^{\mathsf T} H_f(\mathbf{a}) \, \mathbf{h} + o(\lVert \mathbf{h} \rVert^2) , $$ {#eq:ext-taylor-critical}
-since the linear term $\nabla f(\mathbf{a}) \cdot \mathbf{h}$ is zero. So the sign of $f(\mathbf{a} + \mathbf{h}) - f(\mathbf{a})$ for small $\mathbf{h}$ depends first on the sign of the quadratic form $\mathbf{h}^{\mathsf T} H \mathbf{h}$. This section recalls from A1 how to find the signs of a quadratic form, and adds one fact from analysis.
+since the linear term $\nabla f(\mathbf{a}) \cdot \mathbf{h}$ is zero. So the sign of $f(\mathbf{a} + \mathbf{h}) - f(\mathbf{a})$ for small $\mathbf{h}$ depends first on the sign of the quadratic form $\mathbf{h}^{\mathsf T} H \mathbf{h}$.
 
 ## The four kinds
 
@@ -16,7 +16,7 @@ So the signs of the eigenvalues give the kind of $A$. It is positive definite wh
 
 ## A uniform bound
 
-In one variable, $f''(a) > 0$ is one positive number. In $\mathbb{R}^n$ the form is positive in each direction, and we need a bound that holds for all directions at once. Compactness gives it.
+In one variable, $f''(a) > 0$ is one positive number. In $\mathbb{R}^n$ we need a bound that holds for all directions at once, and compactness gives it.
 
 ::: lemma lem:ext-definite-bound (A positive definite form is bounded below)
 Let $A$ be a symmetric positive definite $n \times n$ matrix. Then there is an $m > 0$ with

@@ -4,7 +4,7 @@ title: What changes and what does not
 
 Let $X_1, X_2, \ldots$ be independent, each with the density $2 x^{-3}$ on $[1, \infty)$. Then $\mathbb{E}[X_1] = \int_1^\infty 2 x^{-2} \, dx = 2$, but $\mathbb{E}[X_1^2] = \int_1^\infty 2 x^{-1} \, dx = \infty$. Do the running means $(X_1 + \cdots + X_n)/n$ converge to $2$? The strong law of P1 (@thm:strong-law-fourth-moment) needs a finite fourth moment, and the weak law of P1 needs a finite variance. So P1 gives no answer, although each $X_k$ has a finite mean. Chapter 4 proves that the answer is yes, with probability $1$. Its proof needs the tools of this chapter: an infinite sequence of independent variables on one probability space, and the events that the whole sequence decides.
 
-This is the pattern of the volume. P1 proved many limit theorems under extra conditions, such as a finite fourth moment or a moment generating function, or it stated them and left the proofs for later. P3 removes the extra conditions and gives the missing proofs. The computations of P1 stay the same. A mean is a sum or an integral, the variance of a sum of independent variables is the sum of the variances, and a law is fixed by its distribution function. What changes is the ground under them. Events are the sets of a σ-algebra, expectations are the integrals of N6, and limits of random variables are random variables.
+This is the pattern of the volume. P1 proved many limit theorems under extra conditions, such as a finite fourth moment or a moment generating function, or it stated them and left the proofs for later. P3 removes the extra conditions and gives the missing proofs. The computations of P1 stay the same. What changes is the ground under them: events are the sets of a σ-algebra, expectations are the integrals of N6, and limits of random variables are random variables.
 
 ## The road
 
@@ -27,8 +27,6 @@ The road of the volume. Each row joins a statement of P1, in a special case or w
 | Wald's identity (@thm:wald-identity) | a count $N$ independent of the summands | Chapters 10 and 11: optional stopping, martingale convergence |
 | The convergence of chains (@thm:markov-convergence) | discrete time | Chapter 12: kernels, the Poisson process, chains in continuous time |
 | Simulation of Brownian motion (P1, Chapter 13) | random walks with small steps | Chapter 13: Lévy's construction and the first properties |
-
-Chapters 1 to 4 lay the ground and prove the strong law. Chapters 5 to 8 study limits in law: weak convergence, characteristic functions, the central limit theorem and large deviations. Chapters 9 to 11 study conditioning and martingales. Chapters 12 and 13 take a first look at processes in continuous time.
 
 ## What this chapter gave
 
