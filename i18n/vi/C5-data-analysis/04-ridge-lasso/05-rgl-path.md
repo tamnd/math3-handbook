@@ -51,17 +51,17 @@ Theo @eq:rgl-kkt, mọi hệ số khác không của mọi điểm cực tiểu 
 ## Các đoạn thẳng
 
 ::: theorem thm:rgl-path-linear (Đường đi là tuyến tính từng khúc)
-Giả sử @eq:rgl-lasso có một điểm cực tiểu duy nhất $\hat\beta_\lambda$ với mọi $\lambda > 0$. Khi đó có hữu hạn điểm gãy $0 < \lambda_K < \dots < \lambda_1 = \lambda_{\max}$ sao cho $\lambda \mapsto \hat\beta_\lambda$ là affine trên mỗi khoảng giữa hai điểm gãy liên tiếp và trên $(0, \lambda_K]$, và $\hat\beta_\lambda = 0$ với $\lambda \ge \lambda_{\max}$. Đường đi là liên tục.
+Giả sử @eq:rgl-lasso có một điểm cực tiểu duy nhất $\hat\beta_\lambda$ với mọi $\lambda > 0$. Khi đó có hữu hạn điểm gãy $0 < \lambda_K < \dots < \lambda_1 = \lambda_{\max}$ sao cho $\lambda \mapsto \hat\beta_\lambda$ là afin trên mỗi khoảng giữa hai điểm gãy liên tiếp và trên $(0, \lambda_K]$, và $\hat\beta_\lambda = 0$ với $\lambda \ge \lambda_{\max}$. Đường đi là liên tục.
 :::
 
 ::: proof
 Cố định một tập chỉ số $A$ mà các cột $X_A$ độc lập tuyến tính, và các dấu $s \in \{-1, 1\}^A$. Với $\lambda > 0$, cho $b(\lambda)$ bằng 0 ngoài $A$ và
 $$ b_A(\lambda) = (X_A^{\mathsf T} X_A)^{-1} \big( X_A^{\mathsf T} y - n\lambda s \big) $$ {#eq:rgl-piece}
-trên $A$. Vectơ này affine theo $\lambda$, và phần dư $r(\lambda) = y - X_A b_A(\lambda)$ của nó cũng vậy. Theo cách xây dựng, $X_A^{\mathsf T} r(\lambda)/n = \lambda s$. Vậy theo @eq:rgl-kkt vectơ $b(\lambda)$ là điểm cực tiểu đúng khi $s_j b_j(\lambda) \ge 0$ với $j \in A$ và $\lvert x_k^{\mathsf T} r(\lambda) \rvert / n \le \lambda$ với $k \notin A$. Đây là hữu hạn bất đẳng thức giữa các hàm affine của $\lambda$. Vậy tập $\Lambda(A, s)$ gồm các $\lambda > 0$ thỏa các bất đẳng thức này là một khoảng, đóng trong $(0, \infty)$, và trên đó $\hat\beta_\lambda = b(\lambda)$ là affine.
+trên $A$. Vectơ này afin theo $\lambda$, và phần dư $r(\lambda) = y - X_A b_A(\lambda)$ của nó cũng vậy. Theo cách xây dựng, $X_A^{\mathsf T} r(\lambda)/n = \lambda s$. Vậy theo @eq:rgl-kkt vectơ $b(\lambda)$ là điểm cực tiểu đúng khi $s_j b_j(\lambda) \ge 0$ với $j \in A$ và $\lvert x_k^{\mathsf T} r(\lambda) \rvert / n \le \lambda$ với $k \notin A$. Đây là hữu hạn bất đẳng thức giữa các hàm afin của $\lambda$. Vậy tập $\Lambda(A, s)$ gồm các $\lambda > 0$ thỏa các bất đẳng thức này là một khoảng, đóng trong $(0, \infty)$, và trên đó $\hat\beta_\lambda = b(\lambda)$ là afin.
 
 Mọi $\lambda > 0$ đều nằm trong một $\Lambda(A, s)$ nào đó. Lấy $A$ là giá của $\hat\beta_\lambda$ và $s$ là các dấu của nó. Giả sử $X_A c = 0$ với một $c \ne 0$ nào đó trên $A$. Với $\lvert t \rvert$ nhỏ, vectơ $\hat\beta_\lambda + tc$ có cùng mô hình khớp và cùng các dấu, và chuẩn 1 của nó là $\lVert \hat\beta_\lambda \rVert_1 + t s^{\mathsf T} c$. Tính cực tiểu buộc $s^{\mathsf T} c = 0$, và khi đó mọi vectơ này đều là điểm cực tiểu, trái với tính duy nhất. Vậy $X_A$ có các cột độc lập.
 
-Có nhiều nhất $3^p$ cặp $(A, s)$, và các khoảng của chúng phủ $(0, \infty)$. Lấy các điểm gãy là hữu hạn đầu mút của các khoảng này. Một khoảng giữa hai điểm gãy liên tiếp không chứa đầu mút nào bên trong, nên mọi $\Lambda(A, s)$ cắt nó đều chứa nó, và đường đi affine trên khoảng đó. Tại một điểm gãy $\kappa$, khoảng bên phải nó nằm trong một $\Lambda(A, s)$ đóng nào đó, và khoảng đóng này khi đó chứa $\kappa$, nên đường đi liên tục bên phải. Điều tương tự đúng ở bên trái. Khẳng định cuối cùng là @prop:rgl-lambda-max.
+Có nhiều nhất $3^p$ cặp $(A, s)$, và các khoảng của chúng phủ $(0, \infty)$. Lấy các điểm gãy là hữu hạn đầu mút của các khoảng này. Một khoảng giữa hai điểm gãy liên tiếp không chứa đầu mút nào bên trong, nên mọi $\Lambda(A, s)$ cắt nó đều chứa nó, và đường đi afin trên khoảng đó. Tại một điểm gãy $\kappa$, khoảng bên phải nó nằm trong một $\Lambda(A, s)$ đóng nào đó, và khoảng đóng này khi đó chứa $\kappa$, nên đường đi liên tục bên phải. Điều tương tự đúng ở bên trái. Khẳng định cuối cùng là @prop:rgl-lambda-max.
 :::
 
 ::: lean thm:rgl-path-linear

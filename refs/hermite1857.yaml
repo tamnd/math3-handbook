@@ -1,0 +1,11 @@
+key: hermite1857
+type: article
+authors: [Charles Hermite]
+title: "Extrait d'une lettre de M. C. Hermite à M. Borchardt sur le nombre limité d'irrationalités auxquelles se réduisent les racines des équations à coefficients entiers complexes d'un degré et d'un discriminant donnés"
+journal: Journal für die reine und angewandte Mathematik
+volume: 53
+year: 1857
+pages: 182-192
+doi: 10.1515/crll.1857.53.182
+open: true
+note: In French. Shows by the reduction of quadratic forms that the roots of all equations with Gaussian integers as coefficients, of a given degree and a given discriminant, give only finitely many different irrationals.

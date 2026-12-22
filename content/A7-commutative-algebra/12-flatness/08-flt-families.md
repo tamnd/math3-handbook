@@ -50,7 +50,7 @@ The tests in `examples/A7/flatness` include three small modules. The matrix with
 
 ::: example ex:flt-families (Four families over a line)
 1. Let $f \in k[x, y]$ be a nonconstant polynomial, and send $t$ to $f$. Then $k[t] \to k[x, y]$ is flat. Indeed $k[x, y]$ is a domain and $k[t] \to k[x, y]$ is injective, since $f$ is transcendental over $k$. So there is no torsion. The fibres are the curves $f = c$. For $f = xy$ this is the family of @sec:flt-opening.
-2. The map $k[x] \to k[x, y]/(xy)$ is not flat, because $x \cdot y = 0$ and $y \neq 0$. The fibre over $x = a$ is $k[y]/(ay)$, one point for $a \neq 0$ and a line for $a = 0$. The two axes are a flat member of the family $xy = t$, but they are not a flat family over the $x$-axis.
+2. The map $k[x] \to k[x, y]/(xy)$ is not flat, because $x \cdot y = 0$ and $y \neq 0$. The fibre over $x = a$ is $k[y]/(ay)$, one point for $a \neq 0$ and a line for $a = 0$. The two axes are a member of the flat family $xy = t$, but over the $x$-axis they are not a flat family.
 3. In the family $k[t] \to k[x, t]/(x^2 - t)$ the ring is free with basis $1, x$. The fibre over $t = c$ is $k[x]/(x^2 - c)$. In characteristic different from $2$ and with $k$ algebraically closed it consists of two points for $c \ne 0$. For $c = 0$ it is one point with fibre ring $k[x]/(x^2)$, still of dimension $2$ over $k$. In characteristic $2$ every fibre is of this kind, since $x^2 - c = (x - \sqrt{c})^2$. A flat family keeps this count when points come together.
 4. The blow-up chart @eq:flt-blow-up has a base of dimension $2$. Here torsion is no test: $k[x, u]$ is a domain that contains $k[x, xu]$, so it is torsion-free over $k[x, y]$. It is still not flat, by the dimension formula (@ex:flt-dimension).
 :::

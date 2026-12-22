@@ -49,6 +49,6 @@ For $R = \mathbb{Z}_5$ and $\mathfrak{a} = (5)$, the ring $\operatorname{gr}_{\m
 
 ::: check chk:acmp-noetherian
 1. Find $\operatorname{in}(f)$ for $f = 50$ in $\mathbb{Z}$ with $\mathfrak{a} = (5)$, and for $f = y^2 - x^2 - x^3$ in $k[x, y]$ with $\mathfrak{a} = (x, y)$.
-2. Show that $\operatorname{in}(f)\operatorname{in}(g)$ can be $0$ for nonzero $f$ and $g$. Use $A = k[x]/(x^2)$.
+2. Show that $\operatorname{in}(f)\operatorname{in}(g)$ can be $0$ for nonzero $f$ and $g$. Use $A = k[x]/(x^2)$ and $\mathfrak{a} = (x)$.
 3. Is the completion of $k[x, y]/(xy)$ at $(x, y)$ Noetherian? Is it a domain?
 :::
