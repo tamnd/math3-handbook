@@ -8,7 +8,7 @@ Hamilton published two essays on a general method in dynamics. The first rests o
 
 ## Where it goes
 
-Chapter 10 finds action-angle variables, like $(\ell, \Lambda)$, for all systems with enough integrals. Chapter 11 disturbs such systems, and there generating functions near the identity do the work.
+Chapter 10 finds action-angle variables, like $(\ell, \Lambda)$, for all systems with enough integrals (@thm:larn-action-angle). Chapter 11 disturbs such systems. There generating functions near the identity do the work, in @prop:kam-homological and behind @thm:kam-kam.
 
 ## Other books
 

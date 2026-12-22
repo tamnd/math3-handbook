@@ -129,7 +129,7 @@ Let $m = k = 1$ and $a = 25/14$. Then $\Lambda = \sqrt{25/14} = 1.336306$, $H = 
 Two periods of the running orbit along a Runge-Kutta solution. The mean anomaly $\ell$ (accent), from step 5 of @alg:hjac-delaunay, grows along a line of slope $0.419066$. The angle $f$ at the center (dashed) grows fast near the nearest point and slowly far from it. Both grow by $2\pi$ in each period.
 :::
 
-The variables are most useful when $H$ is a little different from the Kepler problem, for example for the moon. Then all of them except $\ell$ change slowly. Chapter 11 treats such small disturbances.
+The variables are most useful when $H$ is a little different from the Kepler problem, for example for the moon. Then all of them except $\ell$ change slowly. @def:kam-averaging-principle describes such slow changes, and @prop:kam-homological removes a small disturbance to first order.
 
 ::: check chk:hjac-kepler
 1. Find $\Lambda$ and $\ell'$ for $m = k = 1$ and a circular orbit of radius $r_0$. Which of the Delaunay variables exist for a circular orbit?
