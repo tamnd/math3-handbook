@@ -112,7 +112,7 @@ and $(d - 3)H$ is a canonical divisor.
 ::: proof
 By @cor:bzt-smooth-irreducible $C$ is irreducible, and $I(C) = (F)$ (@prop:tspc-smooth-form). Let $L$ be a linear form that is not $0$ on all of $C$. We may take $H = \operatorname{div} L$. Then $\deg H = d$.
 
-*Step 1. The spaces $L(mH)$ for $m \ge 0$.* A form $G \in S_m$ gives the function $G/L^m \in L(mH)$. This function is $0$ exactly if $F$ divides $G$. We show that every nonzero $f \in L(mH)$ is of this form. Write $f = A/B$ with forms $A$ and $B$ of the same degree $b$, where $B$ is not $0$ on all of $C$ (@prop:mrat-function-field). If $b = 0$, we multiply both by $L$, so $b \ge 1$. By hypothesis $\operatorname{div}(AL^m) - \operatorname{div} B = \operatorname{div} f + mH \ge 0$. This means $i_p(F, AL^m) \ge i_p(F, B)$ at every $p \in C$. The form $F$ is irreducible and does not divide $B$, so $F$ and $B$ have no common factor. All points of $C$ are smooth on $F$. By @thm:bzt-noether
+*Step 1. The spaces $L(mH)$ for $m \ge 0$.* A form $G \in S_m$ gives the function $G/L^m \in L(mH)$. This function is $0$ exactly if $F$ divides $G$. We show that every nonzero $f \in L(mH)$ is of this form. Write $f = A/B$ with forms $A$ and $B$ of the same degree $b$, where $B$ is not $0$ on all of $C$ (@prop:mrat-function-field). If $b = 0$, we multiply both by $L$, so $b \ge 1$. By hypothesis $\operatorname{div}(AL^m) - \operatorname{div} B = \operatorname{div} f + mH \ge 0$. This means $i_p(F, AL^m) \ge i_p(F, B)$ at every $p \in C$. The form $F$ is irreducible and does not divide $B$, so $F$ and $B$ have no common factor. All points of $C$ are smooth on $F$. By @cor:bzt-noether-smooth
 $$ AL^m = PF + QB $$ {#eq:cdiv-noether}
 with forms $P$ and $Q$, and $\deg Q = m$. On $C$ this gives $f = A/B = Q/L^m$.
 

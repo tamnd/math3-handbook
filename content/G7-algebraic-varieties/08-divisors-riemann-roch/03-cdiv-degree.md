@@ -81,7 +81,7 @@ This answers the opening question at every point of the cubic. For $\operatornam
 
 ## Divisors of lines and of forms
 
-Let $C \subseteq \mathbb{P}^n$, and let $G$ be a form of degree $e$ that does not vanish on all of $C$. At $p \in C$ we choose a linear form $L$ with $L(p) \ne 0$ and put $\operatorname{ord}_p G = \operatorname{ord}_p(G/L^e)$. This does not depend on $L$. The *divisor of a form* is $\operatorname{div} G = \sum_p (\operatorname{ord}_p G) \, p$. It is effective. If $G$ and $G'$ have the same degree, then
+Let $C \subseteq \mathbb{P}^n$, and let $G$ be a form of degree $e$ that does not vanish on all of $C$. At $p \in C$ we choose a linear form $L$ with $L(p) \ne 0$ and put $\operatorname{ord}_p G = \operatorname{ord}_p(G/L^e)$. This does not depend on $L$. For a smooth plane curve both the order of a function and the order of a form are those of Chapter 6 (@def:pcrv-order). The *divisor of a form* is $\operatorname{div} G = \sum_p (\operatorname{ord}_p G) \, p$. It is effective. If $G$ and $G'$ have the same degree, then
 $$ \operatorname{div} G - \operatorname{div} G' = \operatorname{div}(G/G') . $$ {#eq:cdiv-form-quotient}
 So the degree of $\operatorname{div} G$ depends only on $e$. We write $H$ for the divisor of a linear form and call it a *hyperplane section*, or a line section if $n = 2$. Then $\deg \operatorname{div} G = e \cdot \deg H$. For a smooth plane curve $C = V(F)$ of degree $d$ the order of $G$ at $p$ is the intersection number $i_p(F, G)$. The theorem of Bézout (@thm:bzt-bezout) gives $\deg \operatorname{div} G = de$. In particular a line section of a smooth plane curve has degree $d$. In @fig:cdiv-divisor-line this gives the divisors of two functions.
 
