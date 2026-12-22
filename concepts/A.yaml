@@ -6742,96 +6742,127 @@
 - id: weyl-group
   term:
     en: Weyl group
+    vi: nhóm Weyl
   forms:
     en: [Weyl groups]
+    vi: [các nhóm Weyl]
   home: A9/08-weyl-group/02-wgrp-definition
   prerequisites: [root-system]
   mathlib: RootPairing.weylGroup
 - id: simple-reflection
   term:
     en: simple reflection
+    vi: phép phản xạ đơn
   forms:
     en: [simple reflections]
+    vi: [các phép phản xạ đơn]
   home: A9/08-weyl-group/03-wgrp-simple
   prerequisites: [weyl-group, root-system-base]
 - id: weyl-group-length
   term:
     en: length in the Weyl group
+    vi: độ dài trong nhóm Weyl
+  forms:
+    vi: [độ dài, các độ dài]
   home: A9/08-weyl-group/04-wgrp-length
   prerequisites: [simple-reflection]
 - id: longest-element
   term:
     en: longest element of the Weyl group
+    vi: phần tử dài nhất của nhóm Weyl
+  forms:
+    vi: [phần tử dài nhất, các phần tử dài nhất]
   home: A9/08-weyl-group/06-wgrp-longest
   prerequisites: [weyl-group-length]
 - id: root-system-coxeter-number
   term:
     en: Coxeter number of a root system
+    vi: số Coxeter của hệ nghiệm
+  forms:
+    vi: [số Coxeter, các số Coxeter, số Coxeter của một hệ nghiệm]
   home: A9/08-weyl-group/08-wgrp-orders
   prerequisites: [simple-reflection, irreducible-root-system]
 # A9 Lie Algebras, Chapter 9: Dynkin diagrams and the classification.
 - id: cartan-matrix
   term:
     en: Cartan matrix
+    vi: ma trận Cartan
   forms:
     en: [Cartan matrices, Cartan matrix of a root system]
+    vi: [các ma trận Cartan, ma trận Cartan của một hệ nghiệm]
   home: A9/09-dynkin-classification/02-dynk-cartan-matrix
   prerequisites: [root-system-base, simple-root]
   mathlib: RootPairing.Base.cartanMatrix
 - id: coxeter-graph
   term:
     en: Coxeter graph
+    vi: đồ thị Coxeter
   forms:
     en: [Coxeter graphs]
+    vi: [các đồ thị Coxeter]
   home: A9/09-dynkin-classification/03-dynk-diagrams
   prerequisites: [cartan-matrix]
 - id: dynkin-diagram
   term:
     en: Dynkin diagram
+    vi: sơ đồ Dynkin
   forms:
     en: [Dynkin diagrams]
+    vi: [các sơ đồ Dynkin]
   home: A9/09-dynkin-classification/03-dynk-diagrams
   prerequisites: [cartan-matrix, coxeter-graph]
 - id: admissible-set
   term:
     en: admissible set
+    vi: tập chấp nhận được
   forms:
     en: [admissible sets, admissible sets of vectors]
+    vi: [các tập chấp nhận được, tập vectơ chấp nhận được]
   home: A9/09-dynkin-classification/04-dynk-admissible
   prerequisites: [coxeter-graph, inner-product]
 - id: highest-root
   term:
     en: highest root
+    vi: nghiệm cao nhất
   forms:
     en: [highest roots]
+    vi: [các nghiệm cao nhất]
   home: A9/09-dynkin-classification/06-dynk-construction
   prerequisites: [irreducible-root-system, root-height]
 - id: serre-relations
   term:
     en: Serre relations
+    vi: hệ thức Serre
   forms:
     en: [Serre relation]
+    vi: [các hệ thức Serre]
   home: A9/09-dynkin-classification/07-dynk-isomorphism
   prerequisites: [cartan-matrix, lie-algebra-over-field]
 - id: serre-theorem-lie
   term:
     en: Serre's theorem on generators and relations
+    vi: định lý Serre về phần tử sinh và hệ thức
   forms:
     en: [Serre's theorem on semisimple Lie algebras]
+    vi: [định lý Serre về các đại số Lie nửa đơn]
   home: A9/09-dynkin-classification/07-dynk-isomorphism
   prerequisites: [serre-relations, semisimple-lie-algebra]
 - id: exceptional-lie-algebra
   term:
     en: exceptional Lie algebra
+    vi: đại số Lie ngoại lệ
   forms:
     en: [exceptional Lie algebras]
+    vi: [các đại số Lie ngoại lệ]
   home: A9/09-dynkin-classification/08-dynk-classification
   prerequisites: [simple-lie-algebra, dynkin-diagram]
 - id: classification-simple-lie
   term:
     en: classification of simple Lie algebras
+    vi: phân loại các đại số Lie đơn
   forms:
     en: [classification of the simple Lie algebras]
+    vi: [phép phân loại các đại số Lie đơn]
   home: A9/09-dynkin-classification/08-dynk-classification
   prerequisites: [simple-lie-algebra, dynkin-diagram, serre-theorem-lie]
 # A9 Lie Algebras, Chapter 10: the universal enveloping algebra and the PBW theorem.
