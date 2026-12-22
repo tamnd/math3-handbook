@@ -2,19 +2,17 @@
 title: Jacobi inversion
 ---
 
-Abel's theorem describes the kernel of the map $A$ on divisors of degree $0$. This section finds the image: it is the whole Jacobian, and already the effective divisors of degree $g$ are enough. We first give these divisors the structure of a complex manifold.
+Abel's theorem describes the kernel of the map $A$ on divisors of degree $0$. The image is the whole Jacobian, and the effective divisors of degree $g$ are enough. We first make these divisors a complex manifold.
 
 ## The symmetric power
 
-Let $d \geq 1$. The symmetric group $S_d$ acts on $X^d$ by permutations of the coordinates. An orbit is a list of $d$ points without order, with repetitions allowed. This is the same as an effective divisor $p_1 + \dots + p_d$ of degree $d$.
+Let $d \geq 1$. The symmetric group $S_d$ acts on $X^d$ by permutations of the coordinates. An orbit is the same as an effective divisor $p_1 + \dots + p_d$ of degree $d$.
 
 ::: definition def:ajac-symmetric-power (Symmetric power)
-The **symmetric power of a surface** $X$ of order $d$ is the quotient space
-$$ \operatorname{Sym}^d X = X^d / S_d , $$ {#eq:ajac-symmetric-power}
-with the quotient topology. Its points are the effective divisors of degree $d$ on $X$.
+The **symmetric power of a surface** $X$ of order $d$ is the space $\operatorname{Sym}^d X = X^d / S_d$ with the quotient topology. Its points are the effective divisors of degree $d$ on $X$.
 :::
 
-At a point with two equal entries the quotient map $X^d \to \operatorname{Sym}^d X$ is not locally injective, and the coordinates of $X^d$ do not give charts. For $X = \mathbb{C}$ and $d = 2$ the unordered pair $\{z_1, z_2\}$ is known when $z_1 + z_2$ and $z_1 z_2$ are known. This idea works in general.
+At a point with two equal entries the coordinates of $X^d$ do not give charts. For $X = \mathbb{C}$ and $d = 2$ the unordered pair $\{z_1, z_2\}$ is known when $z_1 + z_2$ and $z_1 z_2$ are known. This idea works in general.
 
 Let $D = m_1 p_1 + \dots + m_r p_r$ with different points $p_i$ and $m_i \geq 1$. Choose disjoint chart discs $U_i$ around $p_i$ with charts $z_i$. Let $\mathcal{U}$ be the set of the divisors in $\operatorname{Sym}^d X$ with exactly $m_i$ points in $U_i$ for each $i$. If $x_1, \dots, x_{m_i}$ are the points of such a divisor $E$ in $U_i$, put
 $$ P_i(T) = \prod_{k=1}^{m_i} \big( T - z_i(x_k) \big) = T^{m_i} - s_{i1} T^{m_i - 1} + \dots + (-1)^{m_i} s_{i m_i} . $$ {#eq:ajac-symmetric-chart}
@@ -40,7 +38,7 @@ where a point is repeated according to its multiplicity, and $z = z_i$. The coef
 @fig:ajac-symmetric-square shows the case $d = 2$. If the points of $D$ are different, all $m_i$ are $1$, and the coordinates of the chart are the numbers $z_i(x_i)$ themselves.
 
 ::: figure fig:ajac-symmetric-square {fig=g6-ajac-symmetric-square width=0.9}
-The symmetric square. (a) The product of a curve with itself, drawn as a square with real coordinates. The pairs $(x_1, x_2)$ and $(x_2, x_1)$ lie at mirror positions, and the diagonal is fixed. (b) The image in the coordinates $s_1 = x_1 + x_2$ and $s_2 = x_1 x_2$. The diagonal goes to the parabola $s_1^2 = 4 s_2$. Over the real numbers the image ends there. Over the complex numbers a point beyond the parabola is a pair of conjugate points, and there is no edge.
+The symmetric square. (a) The product of a curve with itself, drawn as a square with real coordinates. The pairs $(x_1, x_2)$ and $(x_2, x_1)$ lie at mirror positions, and the diagonal is fixed. (b) The image in the coordinates $s_1 = x_1 + x_2$ and $s_2 = x_1 x_2$. The diagonal goes to the parabola $s_1^2 = 4 s_2$. The image of the real pairs ends there. Beyond the parabola are the pairs of conjugate complex numbers.
 :::
 
 ## The theorem
@@ -57,9 +55,7 @@ This is the **Jacobi inversion theorem**.
 
 *Step 2. An open set in the image.* Let $D_0 = p_1 + \dots + p_g$. Near $D_0$ the coordinates of $\operatorname{Sym}^g X$ are $(z_1, \dots, z_g)$ with charts $z_i$ at $p_i$. Let $\omega_j = h_{ij}(z_i) \, dz_i$ near $p_i$. By @eq:ajac-derivative the derivative of the component $j$ of $A_g$ with respect to $z_i$ at $D_0$ is $h_{ij}(p_i)$. A vector $t$ with $\sum_j h_{ij}(p_i) \, t_j = 0$ for all $i$ gives a form $\sum_j t_j \omega_j \in \Omega_g = 0$, so $t = 0$. So the matrix is invertible, and by @thm:inverse-function the image of $A_g$ contains an open set $W$ with $A_g(D_0) \in W$.
 
-*Step 3. All points.* Let $x \in \operatorname{Jac} X$ be the class of $v \in \mathbb{C}^g$. For a large integer $N$ the point $A_g(D_0) + (v/N \bmod \Lambda)$ lies in $W$. So it is $A_g(D_1)$ for an effective divisor $D_1$ of degree $g$. The divisor
-$$ E = N (D_1 - D_0) + g \, p_0 $$
-has degree $g$, and $A(E) = N \cdot (v/N \bmod \Lambda) = x$, since $A(p_0) = 0$. By @thm:rroc-riemann-roch, $l(E) \geq g + 1 - g = 1$. A nonzero $f \in L(E)$ gives the effective divisor $D = E + \operatorname{div} f$ of degree $g$. By @thm:ajac-abel, $A(\operatorname{div} f) = 0$, so $A_g(D) = A(E) = x$.
+*Step 3. All points.* Let $x \in \operatorname{Jac} X$ be the class of $v \in \mathbb{C}^g$. For a large integer $N$ the point $A_g(D_0) + (v/N \bmod \Lambda)$ lies in $W$. So it is $A_g(D_1)$ for an effective divisor $D_1$ of degree $g$. The divisor $E = N (D_1 - D_0) + g \, p_0$ has degree $g$, and $A(E) = N \cdot (v/N \bmod \Lambda) = x$, since $A(p_0) = 0$. By @thm:rroc-riemann-roch, $l(E) \geq g + 1 - g = 1$. A nonzero $f \in L(E)$ gives the effective divisor $D = E + \operatorname{div} f$ of degree $g$. By @thm:ajac-abel, $A(\operatorname{div} f) = 0$, so $A_g(D) = A(E) = x$.
 :::
 
 ::: proposition prop:ajac-classes (Divisor classes and the Jacobian)
@@ -70,7 +66,7 @@ Let $X$ be a compact Riemann surface. The map $A$ induces an isomorphism of grou
 By @thm:ajac-abel, $A$ is well defined and injective on $\operatorname{Cl}^0(X)$. For $g = 0$ both groups are trivial. For $g \geq 1$ and $x \in \operatorname{Jac} X$ take $D$ with $A_g(D) = x$. Then $D - g \, p_0$ has degree $0$ and the image $x$. Two effective divisors of degree $g$ have the same image under $A_g$ exactly when they are linearly equivalent. If $l(D) = 1$, then $|D| = \{D\}$. If $l(D) \geq 2$, then $|D|$ has more than one point, since two functions with the same divisor differ by a constant factor. By @thm:rroc-riemann-roch, $l(D) = 1 + l(K - D)$, and $l(K - D)$ is the dimension of the space of the $\omega \in \Omega(X)$ with $\operatorname{div} \omega \geq D$, together with $0$.
 :::
 
-So $A_g$ is onto, and it is injective near a general divisor, but it need not be injective. For $g = 2$ the effective canonical divisors form the system $|K|$, a copy of $\mathbb{P}^1$ in $\operatorname{Sym}^2 X$, since $l(K) = 2$. The map $A_2$ sends all of $|K|$ to one point. On $y^2 = x^5 - 1$ this copy consists of the pairs $p + \sigma(p)$.
+The map $A_g$ need not be injective. For $g = 2$ the effective canonical divisors form the system $|K|$, a copy of $\mathbb{P}^1$ in $\operatorname{Sym}^2 X$, since $l(K) = 2$. The map $A_2$ sends all of $|K|$ to one point. On $y^2 = x^5 - 1$ this copy consists of the pairs $p + \sigma(p)$.
 
 ## Genus 1
 
@@ -82,12 +78,10 @@ Let $X$ be a compact Riemann surface of genus $1$ with a nonzero $\omega \in \Om
 $A$ is holomorphic and injective by @thm:ajac-embedding. It is not constant, so it is onto by @prop:rsurf-onto. Its derivative is nowhere $0$, so the inverse map is holomorphic.
 :::
 
-N5 constructed the tori $\mathbb{C}/\Lambda$. The theorem says that there are no other compact surfaces of genus $1$. By @eq:ajac-change the numbers $\tau$ of all canonical bases of $X$ form one orbit of $\operatorname{SL}_2(\mathbb{Z})$. A biholomorphic map takes canonical bases to canonical bases, so this orbit is the same for biholomorphic surfaces. Conversely, $X \cong \mathbb{C}/(\mathbb{Z} + \tau\mathbb{Z})$ is determined by $\tau$. So two surfaces of genus $1$ are biholomorphic if and only if they have the same orbit. The theorem also gives a lattice for each cubic.
+By @eq:ajac-change the numbers $\tau$ of all canonical bases of $X$ form one orbit of $\operatorname{SL}_2(\mathbb{Z})$. A biholomorphic map takes canonical bases to canonical bases, so this orbit is the same for biholomorphic surfaces. Since $X \cong \mathbb{C}/(\mathbb{Z} + \tau\mathbb{Z})$, two surfaces of genus $1$ are biholomorphic if and only if they have the same orbit. The theorem also gives a lattice for each cubic.
 
 ::: example ex:ajac-cubic (The lattice of a cubic)
-Let $a, b \in \mathbb{C}$ be such that $4x^3 - ax - b$ has distinct roots, let $X$ be the compact surface $y^2 = 4x^3 - ax - b$, and take $\omega = dx/y$ and $p_0 = \infty$. Let $\Lambda$ be the lattice of the periods of $\omega$ and $z$ the coordinate of $\mathbb{C}/\Lambda$. By @thm:ajac-genus-one, $x$ and $y$ are functions of $z$ on $\mathbb{C}/\Lambda$, and $A^* dz = \omega$ gives $x'(z) = y$. So $x'^2 = 4x^3 - ax - b$. The function $x$ has one pole, of order $2$, at $z = 0$. It is even, since $\sigma(x, y) = (x, -y)$ has $\sigma^* \omega = - \omega$ and fixes $\infty$. Put $x = c z^{-2} + k + O(z^2)$ with $c \neq 0$ into the equation. The terms with $z^{-6}$ give $4c^2 = 4c^3$, so $c = 1$. The terms with $z^{-4}$ give $0 = 12 k$. So $x - \wp$ has no pole and the value $0$ at $z = 0$. It is $0$, and
-$$ x = \wp(z) , \qquad y = \wp'(z) , \qquad a = g_2(\Lambda) , \qquad b = g_3(\Lambda) $$ {#eq:ajac-cubic}
-by @thm:ell-differential-equation. So each such cubic is parametrized by the function $\wp$ of a lattice. The inverse of the parametrization is the elliptic integral $z = \int_\infty^{(x, y)} dx/y$, up to periods.
+Let $a, b \in \mathbb{C}$ be such that $4x^3 - ax - b$ has distinct roots, let $X$ be the compact surface $y^2 = 4x^3 - ax - b$, and take $\omega = dx/y$ and $p_0 = \infty$. Let $\Lambda$ be the lattice of the periods of $\omega$ and $z$ the coordinate of $\mathbb{C}/\Lambda$. By @thm:ajac-genus-one, $x$ and $y$ are functions of $z$ on $\mathbb{C}/\Lambda$, and $A^* dz = \omega$ gives $x'(z) = y$. So $x'^2 = 4x^3 - ax - b$. The function $x$ has one pole, of order $2$, at $z = 0$. It is even, since $\sigma(x, y) = (x, -y)$ has $\sigma^* \omega = - \omega$ and fixes $\infty$. Put $x = c z^{-2} + k + O(z^2)$ with $c \neq 0$ into the equation. The terms with $z^{-6}$ give $4c^2 = 4c^3$, so $c = 1$. The terms with $z^{-4}$ give $0 = 12 k$. So $x - \wp$ has no pole and the value $0$ at $z = 0$. It is $0$, and $x = \wp(z)$, $y = \wp'(z)$, $a = g_2(\Lambda)$ and $b = g_3(\Lambda)$ by @thm:ell-differential-equation. The inverse of the parametrization is the elliptic integral $z = \int_\infty^{(x, y)} dx/y$, up to periods.
 :::
 
 ::: check chk:ajac-inversion

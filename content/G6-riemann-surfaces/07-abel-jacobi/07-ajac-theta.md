@@ -2,7 +2,7 @@
 title: The Riemann theta function
 ---
 
-On a torus $\mathbb{C}^g/\Lambda$ with $g \geq 1$ a holomorphic function is constant. A function on $\mathbb{C}^g$ that changes only by simple factors under $\Lambda$ is the best substitute. This section builds one from the period matrix. It converges because $\operatorname{Im} Z$ is positive definite.
+A holomorphic function on a torus $\mathbb{C}^g/\Lambda$ is constant. This section builds from the period matrix a function on $\mathbb{C}^g$ that changes only by simple factors under $\Lambda$.
 
 ## The series
 
@@ -18,9 +18,7 @@ The series @eq:ajac-theta converges absolutely and uniformly on each compact sub
 :::
 
 ::: proof
-Let $\lambda > 0$ be the smallest eigenvalue of $\operatorname{Im} Z$, and let $|\operatorname{Im} z_i| \leq \eta$ for all $i$. The absolute value of a term is
-$$ \exp\big( - \pi \, n^{\mathsf T} (\operatorname{Im} Z) \, n - 2 \pi \, n^{\mathsf T} \operatorname{Im} z \big) \leq \prod_{i=1}^g t(|n_i|) , \qquad t(m) = e^{- \pi \lambda m^2 + 2 \pi \eta m} , $$ {#eq:ajac-theta-bound}
-since $n^{\mathsf T} (\operatorname{Im} Z) \, n \geq \lambda \sum_i n_i^2$. The quotient $t(m + 1)/t(m) = e^{- \pi \lambda (2m + 1) + 2 \pi \eta}$ tends to $0$, so $\sum_m t(m)$ converges. The sum of the products over $n \in \mathbb{Z}^g$ is $\big( \sum_{m \in \mathbb{Z}} t(|m|) \big)^g < \infty$. This bound does not depend on $z$, and the uniform limit of holomorphic functions is holomorphic in each variable and continuous.
+Let $\lambda > 0$ be the smallest eigenvalue of $\operatorname{Im} Z$, and let $|\operatorname{Im} z_i| \leq \eta$ for all $i$. The absolute value of a term is $\exp( - \pi \, n^{\mathsf T} (\operatorname{Im} Z) \, n - 2 \pi \, n^{\mathsf T} \operatorname{Im} z )$. It is at most $\prod_{i=1}^g t(|n_i|)$ with $t(m) = e^{- \pi \lambda m^2 + 2 \pi \eta m}$, since $n^{\mathsf T} (\operatorname{Im} Z) \, n \geq \lambda \sum_i n_i^2$. The quotient $t(m + 1)/t(m) = e^{- \pi \lambda (2m + 1) + 2 \pi \eta}$ tends to $0$, so $\sum_m t(m)$ converges. The sum of the products over $n \in \mathbb{Z}^g$ is $\big( \sum_{m \in \mathbb{Z}} t(|m|) \big)^g < \infty$. This bound does not depend on $z$, and the uniform limit of holomorphic functions is holomorphic in each variable and continuous.
 :::
 
 The proof also bounds the error of a finite sum. The terms with some $|n_i| > N$ have a sum of absolute value at most
@@ -36,9 +34,7 @@ Output: the sum over $|n_i| \leq N$, and a bound for its distance from $\theta(z
 3. If $r \geq 1$, return $S$ and $\infty$. If not, return $S$ and the number @eq:ajac-theta-tail.
 :::
 
-For $Z = i$, $z = 0$ and $N = 3$ the function `Theta` of the package `periodmatrix` gives
-$$ \theta(0, i) = 1 + 2 e^{-\pi} + 2 e^{-4\pi} + 2 e^{-9\pi} + \cdots = 1.0864348112\ldots $$ {#eq:ajac-theta-value}
-with a bound below $10^{-21}$ for the terms that are left out. The exact value is $\pi^{1/4}/\Gamma(3/4)$. We do not prove this, but the test of the package compares the two numbers.
+For $Z = i$, $z = 0$ and $N = 3$ the function `Theta` of the package `periodmatrix` gives $\theta(0, i) = 1 + 2 e^{-\pi} + 2 e^{-4\pi} + 2 e^{-9\pi} + \cdots = 1.0864348112\ldots$ with a bound below $10^{-21}$ for the terms that are left out. The exact value is $\pi^{1/4}/\Gamma(3/4)$. We do not prove this, but the test of the package compares the two numbers.
 
 ## The behaviour under the lattice
 
@@ -49,12 +45,10 @@ The function $\theta(\cdot, Z)$ is not identically $0$.
 :::
 
 ::: proof
-Replace $n$ by $-n$ for the first formula. The second holds since $e^{2 \pi i \, n^{\mathsf T} m} = 1$. For the third, the symmetry of $Z$ gives
-$$ n^{\mathsf T} Z n + 2 n^{\mathsf T} (z + Zm) = (n + m)^{\mathsf T} Z (n + m) + 2 (n + m)^{\mathsf T} z - m^{\mathsf T} Z m - 2 m^{\mathsf T} z . $$
-Multiply by $\pi i$, take the exponential and sum over $n + m$ in place of $n$. For the last statement, integrate @eq:ajac-theta term by term over $z \in [0, 1]^g$. Only the term $n = 0$ remains, and the integral is $1$.
+Replace $n$ by $-n$ for the first formula. The second holds since $e^{2 \pi i \, n^{\mathsf T} m} = 1$. For the third, the symmetry of $Z$ gives $n^{\mathsf T} Z n + 2 n^{\mathsf T} (z + Zm) = (n + m)^{\mathsf T} Z (n + m) + 2 (n + m)^{\mathsf T} z - m^{\mathsf T} Z m - 2 m^{\mathsf T} z$. Multiply by $\pi i$, take the exponential and sum over $n + m$ in place of $n$. For the last statement, integrate @eq:ajac-theta term by term over $z \in [0, 1]^g$. Only the term $n = 0$ remains, and the integral is $1$.
 :::
 
-The factor in @eq:ajac-quasi-periodicity is never $0$. So the set of the zeros of $\theta(\cdot, Z)$ is invariant under $\Lambda = \mathbb{Z}^g + Z\mathbb{Z}^g$, and it is a well defined subset of $\mathbb{C}^g/\Lambda$, although $\theta$ is not a function there.
+The factor in @eq:ajac-quasi-periodicity is never $0$. So the set of the zeros of $\theta(\cdot, Z)$ is invariant under $\Lambda = \mathbb{Z}^g + Z\mathbb{Z}^g$, and it is well defined in $\mathbb{C}^g/\Lambda$.
 
 ## Genus 1
 
@@ -70,7 +64,7 @@ Let $\operatorname{Im} \tau > 0$. The zeros of $\theta(z, \tau)$ are the points 
 
 @fig:ajac-theta shows the zero for $\tau = i$. Now the function $z \mapsto \theta(z - a - \frac{1}{2}(1 + \tau), \tau)$ has its zeros at $a + \Lambda$. Let $a_1, \dots, a_n$ and $b_1, \dots, b_n$ be complex numbers with $\sum_k a_k = \sum_k b_k$. Then
 $$ f(z) = \prod_{k=1}^n \frac{\theta(z - a_k - \frac{1}{2}(1 + \tau), \tau)}{\theta(z - b_k - \frac{1}{2}(1 + \tau), \tau)} $$ {#eq:ajac-theta-quotient}
-is periodic under $z \mapsto z + 1$, and under $z \mapsto z + \tau$ it gets the factor $\exp(2 \pi i \sum_k (a_k - b_k)) = 1$. So $f$ is an elliptic function with the divisor $\sum_k ([a_k] - [b_k])$, if the points $[a_k]$ are different from the points $[b_k]$. This is a formula for the function of Abel's theorem in genus $1$. If a sum $\sum_k (a_k - b_k)$ is a nonzero element of $\Lambda$, we first change $a_1$ by this element.
+is periodic under $z \mapsto z + 1$, and under $z \mapsto z + \tau$ it gets the factor $\exp(2 \pi i \sum_k (a_k - b_k)) = 1$. So $f$ is an elliptic function with the divisor $\sum_k ([a_k] - [b_k])$, if the points $[a_k]$ are different from the points $[b_k]$. This is the function of Abel's theorem in genus $1$. If a sum $\sum_k (a_k - b_k)$ is a nonzero element of $\Lambda$, we first change $a_1$ by this element.
 
 ::: figure fig:ajac-theta {fig=g6-ajac-theta width=0.72}
 The function $|\theta(z, i)|$ on two horizontal lines. On the line $z = s$ (dashed) it has no zero. On the line $z = s + \frac{i}{2}$ (solid) it has a zero at $s = \frac{1}{2}$, the point $\frac{1}{2}(1 + i)$, and one at each translate of this point by an integer.
@@ -83,7 +77,7 @@ Let $X$ have genus $g \geq 1$, a canonical homology basis with the normalized ba
 *Riemann's vanishing theorem.* There is a $\kappa \in \mathbb{C}^g$, which depends on the homology basis and on $p_0$, with this property. For each $e \in \mathbb{C}^g$ either $\theta(A(p) - e, Z) = 0$ for all $p \in X$, or $\theta(A(p) - e, Z)$ has exactly $g$ zeros $p_1, \dots, p_g$, counted with multiplicity, and
 $$ A(p_1) + \dots + A(p_g) = e + \kappa \bmod \Lambda . $$ {#eq:ajac-riemann-vanishing}
 
-So the zeros of one function solve the inversion problem @eq:ajac-inversion for $x = e + \kappa$, except for the values $e$ of the first kind. In genus $1$ we have proved this. There $X = \mathbb{C}/\Lambda$ and $A(p) = p - p_0$, the first case does not occur, and by @prop:ajac-theta-zero the one zero has $A(p) = e + \frac{1}{2}(1 + \tau)$, so $\kappa = \frac{1}{2}(1 + \tau)$. @exr:ajac-riemann-zeros derives the count and @eq:ajac-riemann-vanishing for a surface that is cut open along smooth curves, if no zero lies on these curves.
+So the zeros of one function solve the inversion problem @eq:ajac-inversion for $x = e + \kappa$, except for the values $e$ of the first kind. In genus $1$ this follows from @prop:ajac-theta-zero. There $X = \mathbb{C}/\Lambda$ and $A(p) = p - p_0$, the first case does not occur, and the one zero has $A(p) = e + \frac{1}{2}(1 + \tau)$, so $\kappa = \frac{1}{2}(1 + \tau)$. @exr:ajac-riemann-zeros derives the count and @eq:ajac-riemann-vanishing for a surface that is cut open along smooth curves, if no zero lies on these curves.
 
 ::: check chk:ajac-theta
 1. Compute the factor by which $\theta(z, \tau)$ changes when $z$ is replaced by $z + 1 + 2\tau$.

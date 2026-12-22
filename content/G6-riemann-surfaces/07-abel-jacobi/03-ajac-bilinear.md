@@ -2,13 +2,11 @@
 title: The bilinear relations
 ---
 
-A closed form on $X$ has $2g$ periods, one for each cycle of a canonical basis. This section computes $\int_X \theta \wedge \eta$ from the periods of $\theta$ and $\eta$. For holomorphic differentials the result is an equation and an inequality between periods, and they lead to the period matrix.
+This section computes $\int_X \theta \wedge \eta$ from the periods of $\theta$ and $\eta$. For holomorphic differentials the result is an equation and an inequality between periods, and they lead to the period matrix.
 
 ## The formula
 
-Let $X$ be a compact Riemann surface of genus $g$ with a canonical homology basis $a_1, b_1, \dots, a_g, b_g$. For a closed $1$-form $\theta$ write
-$$ A_i(\theta) = \int_{a_i} \theta , \qquad B_i(\theta) = \int_{b_i} \theta \qquad (1 \leq i \leq g) . $$ {#eq:ajac-ab-periods}
-They are the *A-periods* and the *B-periods* of $\theta$.
+Let $X$ be a compact Riemann surface of genus $g$ with a canonical homology basis $a_1, b_1, \dots, a_g, b_g$. For a closed $1$-form $\theta$ write $A_i(\theta) = \int_{a_i} \theta$ and $B_i(\theta) = \int_{b_i} \theta$. These are the *A-periods* and the *B-periods* of $\theta$.
 
 ::: theorem thm:ajac-bilinear (Riemann's bilinear relations)
 1. For closed complex $1$-forms $\theta$ and $\eta$ on $X$,
@@ -32,11 +30,11 @@ Parts 2 and 3 are the **Riemann bilinear relations**. On the torus $\mathbb{C}/(
 
 ## The picture of the cut surface
 
-Riemann found the formula by cutting the surface open. Suppose that the cycles $a_i, b_i$ are the sides of the polygon of @fig:ajac-polygon and that they are piecewise smooth curves on $X$. Cut $X$ along these curves. The result is a polygon $P$ with $4g$ sides, as in @fig:ajac-cut-open. It is simply connected, so $\theta = dF$ on $P$, and $\int_X \theta \wedge \eta = \int_{\partial P} F \eta$ by Stokes's theorem.
+Riemann found the formula by cutting the surface open. Suppose that the cycles $a_i, b_i$ are piecewise smooth curves on $X$ that cut it into a polygon $P$ with $4g$ sides, as in @fig:ajac-cut-open. It is simply connected, so $\theta = dF$ on $P$, and $\int_X \theta \wedge \eta = \int_{\partial P} F \eta$ by Stokes's theorem.
 
 Let $x$ be a point of the side $a_i$ and $x'$ the point of the side $a_i^{-1}$ that is glued to $x$. Go from $x$ to $x'$ along the boundary. The parts on $a_i$ and $a_i^{-1}$ cancel, and the side $b_i$ remains. So $F(x') - F(x) = B_i(\theta)$, and the two sides together give $- B_i(\theta) A_i(\eta)$. For points $y$ of $b_i$ and $y'$ of $b_i^{-1}$ the side $a_i^{-1}$ remains. So $F(y') - F(y) = - A_i(\theta)$, and the two sides give $A_i(\theta) B_i(\eta)$. The sum over $i$ is @eq:ajac-bilinear.
 
-This argument needs smooth curves, and the homeomorphism of $X$ with the polygon is only continuous. Our proof uses the classes of the cycles and not the curves, so it does not need this assumption. @exr:ajac-cut-open works out the details of the picture.
+This argument needs smooth curves, and the homeomorphism of $X$ with the polygon is only continuous. Our proof uses only the classes of the cycles. @exr:ajac-cut-open works out the picture.
 
 ::: figure fig:ajac-cut-open {fig=g6-ajac-cut-open width=0.62}
 A part of the boundary of the cut surface $P$, with the sides $a_i$, $b_i$, $a_i^{-1}$, $b_i^{-1}$. The points $x$ and $x'$ are the same point of $X$, and so are $y$ and $y'$. The function $F$ with $dF = \theta$ grows by $B_i(\theta)$ from $x$ to $x'$ and by $- A_i(\theta)$ from $y$ to $y'$.
@@ -54,12 +52,10 @@ If all $A_i(\omega)$ are $0$, the left side of @eq:ajac-positivity is $0$, so $\
 :::
 
 ::: definition def:ajac-period-matrix (Period matrix)
-Let $\omega_1, \dots, \omega_g$ be the normalized basis @eq:ajac-normalized for a canonical homology basis of $X$. The **period matrix** of $X$ for this homology basis is the $g \times g$ matrix $Z$ with the entries
-$$ Z_{kj} = B_k(\omega_j) = \int_{b_k} \omega_j . $$ {#eq:ajac-period-matrix}
+Let $\omega_1, \dots, \omega_g$ be the normalized basis @eq:ajac-normalized for a canonical homology basis of $X$. The **period matrix** of $X$ for this homology basis is the $g \times g$ matrix $Z$ with the entries $Z_{kj} = B_k(\omega_j) = \int_{b_k} \omega_j$.
 :::
 
-The first index is the cycle, and the second is the differential. In practice we start with any basis $\omega'_1, \dots, \omega'_g$ of $\Omega(X)$ and compute the matrices $\mathcal{A} = (A_k(\omega'_j))$ and $\mathcal{B} = (B_k(\omega'_j))$. If $\omega_j = \sum_i \omega'_i M_{ij}$ is the normalized basis, then $\mathcal{A} M = I$, so $M = \mathcal{A}^{-1}$ and
-$$ Z = \mathcal{B} \mathcal{A}^{-1} . $$ {#eq:ajac-ba-inverse}
+The first index is the cycle, and the second is the differential. In practice we start with any basis $\omega'_1, \dots, \omega'_g$ of $\Omega(X)$ and compute the matrices $\mathcal{A} = (A_k(\omega'_j))$ and $\mathcal{B} = (B_k(\omega'_j))$. If $\omega_j = \sum_i \omega'_i M_{ij}$ is the normalized basis, then $\mathcal{A} M = I$, so $M = \mathcal{A}^{-1}$ and $Z = \mathcal{B} \mathcal{A}^{-1}$.
 
 ::: proposition prop:ajac-symmetric (Symmetry)
 The period matrix is symmetric, $Z_{kj} = Z_{jk}$.
@@ -153,7 +149,7 @@ func Circles(e []complex128, n int) [][]complex128 {
 }
 ```
 
-For $y^2 = x^3 - x$ with the roots $-1, 0, 1$ the program finds the periods $5.24411510\ldots$ and $5.24411510\ldots \, i$ of @eq:sdf-agm-period, so $Z = i$. For $y^2 = x^5 - 1$ it agrees with @eq:ajac-fifth-matrix to $10^{-12}$. The sign rule in step 2 matters. With $c_3$ in place of $c_1 + c_3$ as the cycle $a_2$, the same program gives a matrix that is not symmetric.
+For $y^2 = x^3 - x$ with the roots $-1, 0, 1$ the program finds the periods $5.24411510\ldots$ and $5.24411510\ldots \, i$ of @eq:sdf-agm-period, so $Z = i$. For $y^2 = x^5 - 1$ it agrees with @eq:ajac-fifth-matrix to $10^{-12}$.
 
 ::: check chk:ajac-bilinear
 1. Check @eq:ajac-bilinear on $\mathbb{C}/(\mathbb{Z} + \tau\mathbb{Z})$ for $\theta = dz$ and $\eta = d\bar z$, with the cycles $a = [0, 1]$ and $b = [0, \tau]$.

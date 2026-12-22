@@ -95,7 +95,7 @@ Let $X$ be the surface of @exr:ajac-fibres and $H = A_2(\operatorname{Sym}^2 X)$
 :::
 
 ::: exercise exr:ajac-jacobi {level=4 source=jacobi1835}
-Jacobi asked for the inverse functions of the integrals of $dx/y$ and $x \, dx/y$ on $y^2 = h(x)$, where $h$ has degree $5$ and distinct roots.
+Let $X$ be the compact surface $y^2 = h(x)$, where $h$ has degree $5$ and distinct roots, with $\omega_1 = dx/y$ and $\omega_2 = x \, dx/y$.
 
 1. Let $v_1, v_2, v_3 \in \mathbb{C}$ be linearly independent over $\mathbb{Q}$. Show that a meromorphic function on $\mathbb{C}$ with the periods $v_1, v_2, v_3$ is constant.
 2. Show that the periods of $dx/y$ on $y^2 = x^5 - 1$ are dense in $\mathbb{C}$.

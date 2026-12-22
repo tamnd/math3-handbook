@@ -2,11 +2,11 @@
 title: Abel's theorem
 ---
 
-This section proves that a divisor of degree $0$ is principal exactly when its image in the Jacobian is $0$. One direction moves the divisor of $f - t$ with $t$. The other direction builds the function from paths.
+A divisor of degree $0$ is principal exactly when its image in the Jacobian is $0$. The proof of one direction moves the divisor of $f - t$ with $t$. The other direction builds the function from paths.
 
 ## A sum over a fibre
 
-Let $f$ be a nonconstant meromorphic function on $X$ of degree $d$, that is, a holomorphic map $f \colon X \to \mathbb{P}^1$ of degree $d$ (@prop:rsurf-meromorphic-maps, @thm:brc-degree). For $t \in \mathbb{P}^1$ let $f^*[t]$ be the divisor of the points over $t$, each with its multiplicity. It is effective of degree $d$, and $\operatorname{div} f = f^*[0] - f^*[\infty]$. When $t$ runs over $\mathbb{P}^1$, the $d$ points move on $X$ and meet at ramification points, as in @fig:ajac-trace.
+Let $f$ be a nonconstant meromorphic function on $X$ of degree $d$, that is, a holomorphic map $f \colon X \to \mathbb{P}^1$ of degree $d$ (@prop:rsurf-meromorphic-maps, @thm:brc-degree). For $t \in \mathbb{P}^1$ let $f^*[t]$ be the divisor of the points over $t$, each with its multiplicity. It is effective of degree $d$, and $\operatorname{div} f = f^*[0] - f^*[\infty]$. @fig:ajac-trace shows how the $d$ points move with $t$.
 
 ::: figure fig:ajac-trace {fig=g6-ajac-trace width=0.95}
 The divisors $f^*[t]$ for the function $f = \wp'$ of degree $3$ on a square torus. (a) The values $t$ run on a path in the plane, from the dot to the arrow. (b) The three points of $f^*[t]$ move on the torus, along one curve each. The dashed curve leaves the square on the right and comes back on the left. Their sum in the group of the torus is $0$ at each time.
@@ -26,11 +26,11 @@ Let $\Phi(t) = A(f^*[t])$.
 *Lifting.* $\mathbb{P}^1$ is simply connected, and $\mathbb{C}^g \to \operatorname{Jac} X$ is a covering map. By @cor:covr-simply-connected-lift the map $\Phi$ lifts to a continuous map $\tilde\Phi \colon \mathbb{P}^1 \to \mathbb{C}^g$, which is holomorphic, since the covering map is locally biholomorphic. By @thm:rsurf-compact-constant its $g$ components are constant.
 :::
 
-So $A(\operatorname{div} f) = A(f^*[0]) - A(f^*[\infty]) = 0$. In the language of integrals, let $\gamma_1, \dots, \gamma_d$ be paths from the poles of $f$ to the zeros. Then $\sum_k \int_{\gamma_k} \omega$ is a period of $\omega$, for each $\omega \in \Omega(X)$. Abel found sums of this kind before there were Riemann surfaces.
+So $A(\operatorname{div} f) = A(f^*[0]) - A(f^*[\infty]) = 0$. In the language of integrals: if $\gamma_1, \dots, \gamma_d$ are paths from the poles of $f$ to the zeros, then $\sum_k \int_{\gamma_k} \omega$ is a period of $\omega$, for each $\omega \in \Omega(X)$.
 
 ## Functions that are almost holomorphic
 
-For the other direction we need a function with a given divisor $D$. We first build a smooth function with the right zeros and poles, and then we correct it. This is the way of Forster [@forster1981].
+For the other direction we first build a smooth function with the right zeros and poles, and then we correct it. This is the way of Forster [@forster1981].
 
 ::: lemma lem:ajac-weak-solution (A smooth function for a path)
 Let $\gamma$ be a path on $X$ from $q$ to $p$. There is a smooth function $\psi \colon X \setminus \{p, q\} \to \mathbb{C} \setminus \{0\}$ with these properties.
@@ -45,9 +45,7 @@ $$ \int_X \frac{\bar\partial \psi}{\psi} \wedge \omega = 2 \pi i \int_\gamma \om
 $$ \psi = \frac{z - p}{z - q} \ \text{ for } |z| \leq r' , \qquad \psi = e^{\chi \ell} \ \text{ for } r < |z| < 1 , \qquad \psi = 1 \ \text{ outside } U . $$ {#eq:ajac-weak-psi}
 The parts agree where they overlap. Property 1 is clear from the first part, where $\psi$ is meromorphic. So $\bar\partial \psi = 0$ there, and $\bar\partial\psi/\psi$ is smooth after extension by $0$ at $p$ and $q$.
 
-Let $\omega = dF$ on $U$, with $F$ holomorphic. The form $\partial\psi/\psi \wedge \omega$ is $0$, since both factors have type $(1, 0)$. So
-$$ \frac{\bar\partial \psi}{\psi} \wedge \omega = \frac{d\psi}{\psi} \wedge dF = - d\Big( F \, \frac{d\psi}{\psi} \Big) $$
-on $U \setminus \{p, q\}$, since $d\psi/\psi$ is closed. Integrate over $U$ without two small discs around $p$ and $q$. The form is $0$ near the boundary of $U$, and the circles around $p$ and $q$ have the clockwise orientation as parts of the boundary. If $p \neq q$, the result is the limit of the integrals of $F \, d\psi/\psi$ over the two small counterclockwise circles. Since $d\psi/\psi = \frac{dz}{z - p} - \frac{dz}{z - q}$ there, the limit is $2 \pi i (F(p) - F(q)) = 2 \pi i \int_\gamma \omega$. If $p = q$, then $\psi = 1$, and both sides are $0$.
+Let $\omega = dF$ on $U$, with $F$ holomorphic. The form $\partial\psi/\psi \wedge \omega$ is $0$, since both factors have type $(1, 0)$. So $\frac{\bar\partial \psi}{\psi} \wedge \omega = \frac{d\psi}{\psi} \wedge dF = - d\big( F \, \frac{d\psi}{\psi} \big)$ on $U \setminus \{p, q\}$, since $d\psi/\psi$ is closed. Integrate over $U$ without two small discs around $p$ and $q$. The form is $0$ near the boundary of $U$, and the circles around $p$ and $q$ have the clockwise orientation as parts of the boundary. If $p \neq q$, the result is the limit of the integrals of $F \, d\psi/\psi$ over the two small counterclockwise circles. Since $d\psi/\psi = \frac{dz}{z - p} - \frac{dz}{z - q}$ there, the limit is $2 \pi i (F(p) - F(q)) = 2 \pi i \int_\gamma \omega$. If $p = q$, then $\psi = 1$, and both sides are $0$.
 
 *A general path.* Divide $\gamma$ into paths $\gamma_1, \dots, \gamma_m$, each in a chart disc, and let $\psi$ be the product of their functions $\psi_1, \dots, \psi_m$. The points between two consecutive parts give one factor $z u$ and one factor $z^{-1} u'$ with smooth $u, u'$ that are not $0$. There $\psi$ extends to a smooth function that is not $0$. If $\gamma$ is closed, the same holds at $p = q$. The forms $\bar\partial\psi_k/\psi_k$ and the integrals add up, so property 2 holds.
 :::
@@ -71,16 +69,14 @@ first for the basis $\omega_1, \dots, \omega_g$ and then for all $\omega$ by lin
 
 *Step 2. A smooth solution.* Let $\psi$ be the product of the functions of @lem:ajac-weak-solution for $\gamma_0, \dots, \gamma_n$. Near a point $p$ with a chart $z$, $z(p) = 0$, it is $z^{D(p)} u$ with $u$ smooth and not $0$. The form $\eta = \bar\partial\psi/\psi$ is smooth on $X$, and by @eq:ajac-weak-integral and @eq:ajac-zero-integrals, $\int_X \eta \wedge \omega = 0$ for all $\omega \in \Omega(X)$.
 
-*Step 3. The correction.* By @cor:hodg-dbar there is a smooth function $G$ on $X$ with $\bar\partial G = \eta$. Put $f = e^{-G} \psi$. Outside the support of $D$ this function is smooth and not $0$, and
-$$ \bar\partial f = e^{-G} (\bar\partial\psi - \psi \, \bar\partial G) = 0 . $$
-So $f$ is holomorphic there. Near a point $p$ of the support, $z^{-D(p)} f = e^{-G} u$ is bounded and holomorphic for $z \neq 0$, so it is holomorphic at $p$ by @thm:laur-riemann-removable. It is not $0$ at $p$. So $f$ has the order $D(p)$ at $p$, and $\operatorname{div} f = D$.
+*Step 3. The correction.* By @cor:hodg-dbar there is a smooth function $G$ on $X$ with $\bar\partial G = \eta$. Put $f = e^{-G} \psi$. Outside the support of $D$ this function is smooth and not $0$, and $\bar\partial f = e^{-G} (\bar\partial\psi - \psi \, \bar\partial G) = 0$. So $f$ is holomorphic there. Near a point $p$ of the support, $z^{-D(p)} f = e^{-G} u$ is bounded and holomorphic for $z \neq 0$, so it is holomorphic at $p$ by @thm:laur-riemann-removable. It is not $0$ at $p$. So $f$ has the order $D(p)$ at $p$, and $\operatorname{div} f = D$.
 :::
 
-Step 1 is the place where the lattice enters. The integers in $A(D) = 0$ are the coefficients of the closed path $\gamma_0$, and this path changes $\psi$ without a change of the divisor. The differential $df/f$ has simple poles with the residues $D(p)$ (@eq:sdf-residue-log), and all its periods along closed paths that avoid the poles are in $2 \pi i \mathbb{Z}$. An older proof of sufficiency starts from here: it takes a differential of the third kind with these residues (@thm:hodg-singularities) and corrects its periods with holomorphic differentials. @exr:ajac-reciprocity gives the formula that this proof needs.
+The lattice enters in Step 1: the path $\gamma_0$ changes $\psi$ without a change of the divisor. An older proof of sufficiency takes a differential of the third kind with the residues $D(p)$ (@thm:hodg-singularities) and corrects its periods, so that it becomes $df/f$ (@eq:sdf-residue-log). @exr:ajac-reciprocity gives this proof.
 
 ::: example ex:ajac-abel-torus (Two cases)
-1. On $\mathbb{P}^1$ the Jacobian is a point, and the theorem says that each divisor of degree $0$ is principal. On $\mathbb{C}/\Lambda$ it is @prop:divl-torus-classes.
-2. On $y^2 = x^5 - 1$ with $w_k = (\zeta^k, 0)$ the function $y$ gives $A(w_0) + \dots + A(w_4) = 0$, as @ex:ajac-two-torsion expected. No sum over a nonempty proper subset $S$ of the five points is $0$. For if $\sum_{k \in S} A(w_k) = 0$ and $m = |S|$, then a function $f$ has the divisor $\sum_{k \in S} w_k - m \infty$. For $m \leq 2$ it lies in $L(2\infty)$. The differential $dx/y$ has the divisor $2\infty$, so $l(2\infty) = l(K) = 2$, and $1, x$ is a basis. So $f$ is a multiple of $x - c$ for some $c$. This function has a pole of order $2$, and its zeros are one ramification point twice or two points that are not ramification points. Neither is the divisor of $S$. For $m = 3, 4$ use the complement of $S$, since the sum over all five points is $0$.
+1. On $\mathbb{P}^1$ the Jacobian is a point, and each divisor of degree $0$ is principal. On $\mathbb{C}/\Lambda$ the theorem is @prop:divl-torus-classes.
+2. On $y^2 = x^5 - 1$ with $w_k = (\zeta^k, 0)$ the function $y$ gives $A(w_0) + \dots + A(w_4) = 0$. No sum over a nonempty proper subset $S$ of the five points is $0$. For if $\sum_{k \in S} A(w_k) = 0$ and $m = |S|$, then a function $f$ has the divisor $\sum_{k \in S} w_k - m \infty$. For $m \leq 2$ it lies in $L(2\infty)$. The differential $dx/y$ has the divisor $2\infty$, so $l(2\infty) = l(K) = 2$, and $1, x$ is a basis. So $f$ is a multiple of $x - c$ for some $c$. Its zeros are one ramification point twice or two points that are not ramification points, so they are not $S$. For $m = 3, 4$ use the complement of $S$, since the sum over all five points is $0$.
 :::
 
 ## The embedding
@@ -92,8 +88,6 @@ Let $X$ be a compact Riemann surface of genus $g \geq 1$. The Abel-Jacobi map $A
 ::: proof
 Suppose that $A(p) = A(q)$ with $p \neq q$. Then $A(p - q) = 0$, and by @thm:ajac-abel there is a function $f$ with $\operatorname{div} f = p - q$. It has one pole, of order $1$, so $X$ is biholomorphic to $\mathbb{P}^1$ by @cor:brc-simple-pole. This contradicts $g \geq 1$. So $A$ is injective. It is an immersion by @eq:ajac-derivative. An injective continuous map from a compact space to a Hausdorff space is a homeomorphism onto its image (@thm:tcpt-homeomorphism).
 :::
-
-For $g = 0$ the map $A$ is constant. For $g = 1$ both sides have the dimension $1$, and the next section draws the conclusion. For $g \geq 2$ the image is a surface inside a torus of a larger dimension.
 
 ::: check chk:ajac-abel
 1. Let $X = \mathbb{C}/\Lambda$ and $f = \wp$. Verify @prop:ajac-trace for $f$ by a direct argument.

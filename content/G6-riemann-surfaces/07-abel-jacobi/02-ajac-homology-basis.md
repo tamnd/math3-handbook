@@ -2,7 +2,7 @@
 title: A canonical homology basis
 ---
 
-The first homology of a compact Riemann surface of genus $g$ is $\mathbb{Z}^{2g}$, but the group does not say which cycles cross each other. The cup product of G5 carries this information. This section moves it from cohomology to cycles, chooses a basis with the simplest table of crossings, and finds such a basis on each surface $y^2 = h(x)$.
+The group $H_1(X, \mathbb{Z}) \cong \mathbb{Z}^{2g}$ does not say which cycles cross each other. The cup product of G5 carries this information. This section moves it to cycles, chooses a basis with the simplest table of crossings, and finds such a basis on each surface $y^2 = h(x)$.
 
 ## Intersection numbers
 
@@ -41,7 +41,7 @@ A **canonical homology basis** of a compact Riemann surface $X$ of genus $g$ is 
 Such a basis exists for each $X$. For $g \geq 1$ this is part 3, since $X$ is homeomorphic to $M_g$ by @def:rsurf-genus. For $g = 0$ the basis is empty. It is not unique. For $g = 1$ the classes $a' = p a + q b$ and $b' = r a + s b$ have $a' \cdot b' = ps - qr$, so they form a canonical basis exactly when $ps - qr = 1$. @fig:ajac-polygon shows the polygon, and @fig:ajac-cycles the four curves on a surface of genus $2$.
 
 ::: figure fig:ajac-polygon {fig=g6-ajac-polygon width=0.5}
-The octagon with the word $a_1 b_1 a_1^{-1} b_1^{-1} a_2 b_2 a_2^{-1} b_2^{-1}$, read counterclockwise from the lowest vertex on the left. Sides of one colour are glued so that the arrows match. All corners become one point. The four sides become loops through this point, and their classes form a canonical basis of the surface of genus $2$, with the orientation of the plane.
+The octagon with the word $a_1 b_1 a_1^{-1} b_1^{-1} a_2 b_2 a_2^{-1} b_2^{-1}$, read counterclockwise from the lowest vertex on the left. Sides of one colour are glued so that the arrows match. All corners become one point. The four loops through it form a canonical basis of the surface of genus $2$, with the orientation of the plane.
 :::
 
 ::: figure fig:ajac-cycles {fig=g6-ajac-cycles width=0.85}
@@ -50,7 +50,7 @@ Curves for a canonical basis on a surface of genus $2$ in space. The curve $a_i$
 
 ## Crossings of curves
 
-The name intersection number comes from a count of crossings. We need only the simplest case. Let $\psi \colon \{ 1/R < |w| < R \} \to N$ be an orientation preserving diffeomorphism of an annulus onto an open set $N \subset X$, and let $c$ be the closed path $\psi(e^{i \varphi})$ with $0 \leq \varphi \leq 2 \pi$. The part $|w| < 1$ of $N$ is on the left of $c$, and the part $|w| > 1$ is on the right.
+Intersection numbers count crossings. We need only the simplest case. Let $\psi \colon \{ 1/R < |w| < R \} \to N$ be an orientation preserving diffeomorphism of an annulus onto an open set $N \subset X$, and let $c$ be the closed path $\psi(e^{i \varphi})$ with $0 \leq \varphi \leq 2 \pi$. The part $|w| < 1$ of $N$ is on the left of $c$, and the part $|w| > 1$ is on the right.
 
 ::: lemma lem:ajac-crossing (One crossing)
 Let $c'$ be a closed path on $X$. If $c'$ does not meet $c$, then $c' \cdot c = 0$. If $c'$ meets $c$ exactly once and goes there from the left side of $c$ to the right side, then $c' \cdot c = 1$.
@@ -62,7 +62,7 @@ $$ \int_X \eta \wedge \theta = - \int_N d(\rho \theta) = \int_{|w| = 1 - \vareps
 The inner circle has a minus sign in the boundary of the ring, and the two minus signs cancel. The last step is @lem:sdf-homotopy. So $\eta$ is a form $\eta_c$ of @eq:ajac-dual-form, and $c' \cdot c = \int_{c'} \eta$. If $c'$ does not meet $c$, choose $\varepsilon$ so small that $c'$ does not meet the ring. The integral is $0$. In the other case, a short piece of $c'$ around the crossing stays in $N$, and the rest of $c'$ has a positive distance from $c$. For small $\varepsilon$ only the short piece meets the ring. On it $\rho$ goes from $1$ to $0$, so $\int_{c'} \eta = -(0 - 1) = 1$.
 :::
 
-On the torus $\mathbb{C}/(\mathbb{Z} + i \mathbb{Z})$ let $a$ be the path $t \mapsto [t]$ and $b$ the path $t \mapsto [it]$. The path $a$ goes from the left side of $b$ to the right side, so $a \cdot b = 1$. In general $a \cdot b = 1$ for one crossing at which the directions of $a$ and $b$, in this order, form a positive frame, as $1$ and $i$ do.
+On the torus $\mathbb{C}/(\mathbb{Z} + i \mathbb{Z})$ let $a$ be the path $t \mapsto [t]$ and $b$ the path $t \mapsto [it]$. The path $a$ goes from the left side of $b$ to the right side, so $a \cdot b = 1$. In general $a \cdot b = 1$ for one crossing if the directions of $a$ and $b$ there, in this order, form a positive frame.
 
 ## A basis on $y^2 = h(x)$
 
@@ -73,9 +73,7 @@ $$ c_k \colon \quad x = m_k + r_k \cos \varphi , \qquad y = i \, r_k \sin \varph
 It lies on $X$, since $(x - e_k)(x - e_{k+1}) = r_k^2 (\cos^2 \varphi - 1)$. It goes over the segment from $e_{k+1}$ to $e_k$ on one sheet and returns on the other.
 
 ::: proposition prop:ajac-hyperelliptic-basis (A canonical basis on $y^2 = h(x)$)
-The signs of the roots $s_1, \dots, s_{2g}$ can be chosen so that $c_k \cdot c_{k+1} = 1$ for $1 \leq k < 2g$. Then the classes
-$$ a_j = c_1 + c_3 + \dots + c_{2j - 1} , \qquad b_j = c_{2j} \qquad (1 \leq j \leq g) $$ {#eq:ajac-hyperelliptic-basis}
-form a canonical homology basis of $X$.
+The signs of the roots $s_1, \dots, s_{2g}$ can be chosen so that $c_k \cdot c_{k+1} = 1$ for $1 \leq k < 2g$. Then the classes $a_j = c_1 + c_3 + \dots + c_{2j - 1}$ and $b_j = c_{2j}$ with $1 \leq j \leq g$ form a canonical homology basis of $X$.
 :::
 
 ::: proof
@@ -88,10 +86,10 @@ Near this point $x - e_{k+1} = y^2/h'(e_{k+1}) + \cdots$. If $u/v$ were real, th
 *The table.* The classes $b_i$ and $b_j$ have $b_i \cdot b_j = 0$, and so have $a_i$ and $a_j$, since all indices have the same parity. In $a_j \cdot b_i$ only the terms $c_{2i - 1} \cdot c_{2i} = 1$ and $c_{2i + 1} \cdot c_{2i} = -1$ can occur. For $j < i$ neither occurs, for $j = i$ only the first, and for $j > i$ both. So $a_j \cdot b_i = \delta_{ij}$. The matrix of these $2g$ classes has determinant $1$, and they form a basis by part 2 of @prop:ajac-intersection.
 :::
 
-@fig:ajac-hyperelliptic-basis shows the curves for $y^2 = x^5 - 1$ with $e_k = \zeta^{k - 1}$, where the four segments are sides of a regular pentagon. The basis is $a_1 = c_1$, $b_1 = c_2$, $a_2 = c_1 + c_3$ and $b_2 = c_4$. The classes $c_1, c_2, c_3, c_4$ also form a basis of $H_1(X, \mathbb{Z})$. It is not canonical, since $c_3 \cdot c_2 = -1$.
+@fig:ajac-hyperelliptic-basis shows the curves for $y^2 = x^5 - 1$ with $e_k = \zeta^{k - 1}$, where the four segments are sides of a regular pentagon. The basis is $a_1 = c_1$, $b_1 = c_2$, $a_2 = c_1 + c_3$ and $b_2 = c_4$. With $c_3$ in place of $a_2$ it is not canonical, since $c_3 \cdot c_2 = -1$.
 
 ::: figure fig:ajac-hyperelliptic-basis {fig=g6-ajac-hyperelliptic-basis width=0.95}
-The curves $c_1, \dots, c_4$ on $y^2 = x^5 - 1$, seen in the $x$-plane. (a) Each $c_k$ lies over the segment $[\zeta^{k-1}, \zeta^k]$. The loops are drawn a little away from the segments, solid on one sheet and dashed on the other. (b) Near the ramification point $(\zeta, 0)$, in the chart $y$, the curves $c_1$ and $c_2$ cross once, and $c_1 \cdot c_2 = 1$.
+The curves $c_1, \dots, c_4$ on $y^2 = x^5 - 1$. (a) In the $x$-plane each $c_k$ lies over the segment $[\zeta^{k-1}, \zeta^k]$. The loops are drawn a little away from the segments, solid on one sheet and dashed on the other. (b) Near the ramification point $(\zeta, 0)$, in the chart $y$, the curves $c_1$ and $c_2$ cross once, and $c_1 \cdot c_2 = 1$.
 :::
 
 ::: check chk:ajac-homology-basis
