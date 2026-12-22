@@ -6215,6 +6215,92 @@
     vi: tính không so sánh được
   home: A7/05-integral-extensions/04-intx-going-up
   prerequisites: [lying-over]
+- id: valuation-ring
+  term:
+    en: valuation ring
+    vi: vành định giá
+  forms:
+    en: [valuation rings]
+    vi: [các vành định giá]
+  home: A7/10-valuations-dedekind/02-dede-valuation
+  prerequisites: [field-of-fractions, local-ring]
+  mathlib: ValuationRing
+- id: value-group
+  term:
+    en: value group
+    vi: nhóm giá trị
+  forms:
+    en: [value groups]
+    vi: [các nhóm giá trị]
+  home: A7/10-valuations-dedekind/02-dede-valuation
+  prerequisites: [valuation-ring]
+- id: discrete-valuation
+  term:
+    en: discrete valuation
+    vi: định giá rời rạc
+  forms:
+    en: [discrete valuations]
+    vi: [các định giá rời rạc]
+  home: A7/10-valuations-dedekind/02-dede-valuation
+  prerequisites: [value-group]
+- id: discrete-valuation-ring
+  term:
+    en: discrete valuation ring
+    vi: vành định giá rời rạc
+  forms:
+    en: [DVR, DVRs, discrete valuation rings]
+    vi: [DVR, các vành định giá rời rạc]
+  home: A7/10-valuations-dedekind/03-dede-dvr
+  prerequisites: [discrete-valuation, valuation-ring]
+  mathlib: IsDiscreteValuationRing
+- id: uniformizer
+  term:
+    en: uniformizer
+    vi: phần tử đơn trị hóa
+  forms:
+    en: [uniformizing parameter, uniformizers]
+    vi: [tham số đơn trị hóa, các phần tử đơn trị hóa]
+  home: A7/10-valuations-dedekind/03-dede-dvr
+  prerequisites: [discrete-valuation-ring]
+- id: dedekind-domain
+  term:
+    en: Dedekind domain
+    vi: miền Dedekind
+  forms:
+    en: [Dedekind domains]
+    vi: [các miền Dedekind]
+  home: A7/10-valuations-dedekind/04-dede-dedekind
+  prerequisites: [noetherian-ring, integrally-closed-domain, krull-dimension]
+  mathlib: IsDedekindDomain
+- id: fractional-ideal
+  term:
+    en: fractional ideal
+    vi: iđêan phân
+  forms:
+    en: [fractional ideals]
+    vi: [các iđêan phân]
+  home: A7/10-valuations-dedekind/05-dede-fractional
+  prerequisites: [field-of-fractions, ideal]
+  mathlib: FractionalIdeal
+- id: invertible-ideal
+  term:
+    en: invertible ideal
+    vi: iđêan khả nghịch
+  forms:
+    en: [invertible ideals, invertible fractional ideal]
+    vi: [các iđêan khả nghịch, iđêan phân khả nghịch]
+  home: A7/10-valuations-dedekind/05-dede-fractional
+  prerequisites: [fractional-ideal, projective-module]
+- id: ideal-class-group
+  term:
+    en: ideal class group
+    vi: nhóm lớp iđêan
+  forms:
+    en: [class group of a Dedekind domain, ideal class groups]
+    vi: [nhóm lớp của một miền Dedekind, các nhóm lớp iđêan]
+  home: A7/10-valuations-dedekind/06-dede-class-group
+  prerequisites: [dedekind-domain, fractional-ideal, quotient-group]
+  mathlib: ClassGroup
 
 # A9 Lie Algebras, Chapter 1: Lie algebras and examples.
 - id: lie-algebra-over-field

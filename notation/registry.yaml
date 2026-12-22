@@ -328,6 +328,8 @@ symbols:
         scope: D4/06-dependent-random-choice
       - scope: N7/10-compact-spectral-theorem
         meaning: the number N(t) of eigenvalues lambda <= t of a string or a membrane
+      - scope: A7/10-valuations-dedekind
+        meaning: the norm N(I) of a nonzero ideal I of a Dedekind domain A, the number of elements of A/I
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -2877,6 +2879,9 @@ symbols:
     meaning: the volume of a box Q, the product of its side lengths; for a Jordan measurable set D, its volume
     concept: box
     volume: N2
+    local:
+      - scope: A7/10-valuations-dedekind
+        meaning: the value of a nonzero element of a field under a valuation v, with v(0) = \infty
   - latex: '\int_{.} .'
     meaning: the integral of f over a box or a Jordan measurable set Q of R^n, as \int_Q f or \int_Q f(\mathbf{x}) \, d\mathbf{x}
     concept: multiple-integral
@@ -3389,6 +3394,8 @@ symbols:
         meaning: the Tutte matrix of a graph G, with the variable x_ij at (i, j) and -x_ij at (j, i) for each edge ij
       - scope: D3/11-strongly-regular
         meaning: the triangular graph T(m), the line graph of the complete graph K_m
+      - scope: A7/10-valuations-dedekind
+        meaning: the torsion submodule of a module M over a domain, as T(M)
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)
@@ -8437,6 +8444,9 @@ symbols:
     meaning: the divisor class group of a compact Riemann surface X, the divisors modulo the principal divisors; Cl^0(X) is the part of degree 0
     concept: divisor-class-group
     volume: G6
+    local:
+      - scope: A7/10-valuations-dedekind
+        meaning: the ideal class group of a Dedekind domain A, the nonzero fractional ideals modulo the principal ones
   - latex: 'l(.)'
     meaning: the dimension l(D) of the Riemann-Roch space L(D)
     concept: riemann-roch-space
@@ -8949,6 +8959,19 @@ symbols:
   - latex: '\operatorname{Ass} .'
     meaning: the set of the associated primes of a module M
     concept: associated-prime
+    volume: A7
+  # A7 Commutative Algebra, Chapter 10
+  - latex: 'v_{\mathfrak{p}}(.)'
+    meaning: the exponent of a nonzero prime p of a Dedekind domain in a nonzero element or fractional ideal, the discrete valuation with the ring A_p
+    concept: discrete-valuation
+    volume: A7
+  - latex: 'I^{-1}'
+    meaning: the inverse of a nonzero fractional ideal I of a domain A, the elements of the field of fractions that multiply I into A
+    concept: invertible-ideal
+    volume: A7
+  - latex: '[I]'
+    meaning: the class of a nonzero fractional ideal I in the ideal class group
+    concept: ideal-class-group
     volume: A7
   - latex: 'f'
     meaning: the element E_21 of sl_2, with [h, f] = -2f and [e, f] = h
