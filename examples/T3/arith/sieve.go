@@ -74,6 +74,8 @@ func SieveBlock(lo, hi int, primes []int) *Block {
 	return b
 }
 
+// endregion
+
 // multiply changes the values at index i when n gets the new factor p^e.
 func (b *Block) multiply(i, p, e int) {
 	b.Tau[i] *= e + 1
@@ -87,8 +89,6 @@ func (b *Block) multiply(i, p, e int) {
 		b.Lambda[i] = math.Log(float64(p))
 	}
 }
-
-// endregion
 
 // Blocks calls f for consecutive blocks of at most size numbers that cover
 // 1..n. The memory is O(sqrt(n) + size).

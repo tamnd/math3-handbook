@@ -24,8 +24,6 @@ func Squarefree(n int) int {
 	return s
 }
 
-// region hyperbola
-
 // ConvolutionSum returns the sum of (f * g)(m) for m <= n by the hyperbola
 // method with the cut at y, for 1 <= y <= n. The functions sumF and sumG
 // return the sums of f and of g up to an integer.
@@ -40,8 +38,6 @@ func ConvolutionSum(n, y int, f, g, sumF, sumG func(int) int) int {
 	}
 	return s
 }
-
-// endregion
 
 // DivisorSum returns the sum of tau(m) for m <= n.
 func DivisorSum(n int) int {

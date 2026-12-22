@@ -150,3 +150,34 @@ func TestMertensConstant(t *testing.T) {
 		}
 	}
 }
+
+// The number of ideals of norm at most n in the integers of Q(i) and of
+// Q(sqrt(-5)): the coefficient of the zeta function is the sum of a character
+// chi over the divisors.
+func TestIdealCounts(t *testing.T) {
+	const n = 1_000_000
+	one := func(int) int { return 1 }
+	id := func(m int) int { return m }
+	count := func(values []int) int {
+		q := len(values)
+		chi := func(m int) int { return values[m%q] }
+		sums := func(m int) int { // the sum over a full period is 0
+			s := 0
+			for r := 1; r <= m%q; r++ {
+				s += values[r]
+			}
+			return s
+		}
+		return ConvolutionSum(n, isqrt(n), one, chi, id, sums)
+	}
+	if got := count([]int{0, 1, 0, -1}); got != (CirclePoints(n)-1)/4 {
+		t.Errorf("Q(i): %d ideals", got)
+	}
+	chi20 := make([]int, 20)
+	for _, r := range []int{1, 3, 7, 9} {
+		chi20[r], chi20[20-r] = 1, -1
+	}
+	if got := count(chi20); got != 1404984 {
+		t.Errorf("Q(sqrt(-5)): %d ideals", got)
+	}
+}

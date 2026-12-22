@@ -1695,6 +1695,8 @@ symbols:
         meaning: two divisors are linearly equivalent
       - scope: G7/08-divisors-riemann-roch
         meaning: two divisors on a curve are linearly equivalent, D - E is the divisor of a function
+      - scope: T3
+        meaning: f is asymptotic to g, the quotient f(x)/g(x) tends to 1 as x tends to infinity
   - latex: 'a \equiv b \pmod{n}'
     meaning: a is congruent to b modulo n, that is, n divides a - b
     concept: equivalence-relation
@@ -3926,6 +3928,8 @@ symbols:
         meaning: a Brownian motion, with the value B_t at the time t
       - scope: G7/10-grassmannians
         meaning: 'the symmetric bilinear form of the Klein quadric, which is 0 for two lines that meet'
+      - scope: T3/01-dirichlet-series
+        meaning: the constant of Mertens, the limit of the sum of 1/p over p at most x minus log log x
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d
@@ -4566,6 +4570,8 @@ symbols:
         meaning: the largest increment of a path over a time h in [0, 1], as M(h)
       - scope: G7/07-bezout-theorem
         meaning: the graded module M with the degrees moved by a, as M(-a)
+      - scope: T3
+        meaning: the sum of the Möbius function mu(n) over n at most x
   # D3 Graph Theory, Chapter 7
   - latex: '\operatorname{ch}(.)'
     meaning: the choice number of the graph G, the least k such that G is k-choosable
@@ -11597,3 +11603,12 @@ symbols:
     meaning: the Picard group of a variety, the classes of its line bundles
     concept: picard-group-variety
     volume: G7
+  # T3 Analytic Number Theory, Chapter 1
+  - latex: '\sigma_c'
+    meaning: the abscissa of convergence of a Dirichlet series
+    concept: abscissa-of-convergence
+    volume: T3
+  - latex: '\sigma_a'
+    meaning: the abscissa of absolute convergence of a Dirichlet series
+    concept: abscissa-of-absolute-convergence
+    volume: T3

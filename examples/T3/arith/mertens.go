@@ -2,8 +2,6 @@ package arith
 
 import "math"
 
-// region mertens-constant
-
 // EulerGamma returns Euler's constant with an error below 1/(24 n^2), apart
 // from the rounding: the sum of 1/m for m <= n, minus log(n + 1/2).
 func EulerGamma(n int) float64 {
@@ -44,5 +42,3 @@ func MertensConstant(y, kmax, n int) float64 {
 	}
 	return b
 }
-
-// endregion
