@@ -113,5 +113,5 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - The path to N17 Calculus of Variations: Chapters 1 to 6, Sections 7.1 to 7.3, 7.7 and 7.8, and Chapters 9, 11 and 12.
 - The path to N22 Evolution Equations: Chapters 1 to 5, and Sections 6.1 to 6.7, 7.1 to 7.6 and 8.1 to 8.4.
 - The path to C10 Numerical PDE: Chapters 1 to 4, and Sections 5.1, 5.2, 5.5, 5.8 and 5.9.
-- The path to C18 Continuum Mechanics and Fields and to G15 Complex Geometry: Chapters 1 to 6, Sections 7.1 to 7.3, 7.7, 8.1 to 8.6 and 9.1 to 9.6, Chapter 11, and Sections 12.1 to 12.3.
+- The path to C18 Continuum Mechanics and Fields and to G15 Complex Geometry: Chapters 1 to 6, and Sections 7.1 to 7.3, 7.7, 8.1 to 8.6 and 9.1 to 9.6. Then read Chapter 11 and Sections 12.1 to 12.3.
 - A course of one semester: Chapters 1 to 3, and Sections 4.1 to 4.6, 5.1 to 5.5, 6.1 to 6.7 and 9.1 to 9.3. The rest of Chapter 9 can serve as a project.
