@@ -2,7 +2,7 @@
 title: The space of band-limited functions
 ---
 
-A microphone does not know which rate you chose. Its voltage contains tones above $\frac F2$, and sampling would fold them into the band. We must give up those tones in any case. Is it better to remove them before the sampling, or to let them fold and hope? This section gives an exact answer, with the geometry of a [[hilbert-space|Hilbert space]].
+The voltage of a microphone contains tones above $\frac F2$, and sampling folds them into the band. Is it better to remove them before the sampling, or to let them fold and hope? The geometry of a [[hilbert-space|Hilbert space]] gives an exact answer.
 
 ## An orthonormal system
 
@@ -14,14 +14,10 @@ $$ \langle \varphi_n, f \rangle = \frac{1}{\sqrt F}\, f\Big( \frac nF \Big) . $$
 :::
 
 ::: proof
-The inverse transform of $F^{-1/2}\, e^{-2\pi i n\xi/F}\, \mathbf{1}_J(\xi)$ is
-$$ \frac{1}{\sqrt F} \int_{-F/2}^{F/2} e^{2\pi i (t - n/F)\xi} \, d\xi = \sqrt F \operatorname{sinc}(Ft - n) = \varphi_n(t) . $$
-So $\hat\varphi_n(\xi) = F^{-1/2}\, e^{-2\pi i n\xi/F}\, \mathbf{1}_J(\xi)$. With $\xi = \frac{F\omega}{2\pi}$ these functions become the functions $e^{-in\omega}$ on $[-\pi, \pi]$, and $\int_J \cdots \, d\xi$ becomes $\frac{F}{2\pi} \int_{-\pi}^{\pi} \cdots \, d\omega$. By @thm:hilb-trig-complete the functions $e^{-in\omega}$ form a complete orthonormal system for the inner product with the factor $\frac{1}{2\pi}$. So the $\hat\varphi_n$ are a complete orthonormal system of $L^2(J)$. By @thm:plch-plancherel the transform keeps inner products and maps $\mathcal{B}_F$ onto $L^2(J)$, so the $\varphi_n$ are one of $\mathcal{B}_F$. For the coefficients,
-$$ \langle \varphi_n, f \rangle = \int_J \overline{\hat\varphi_n(\xi)}\, \hat f(\xi) \, d\xi = \frac{1}{\sqrt F} \int_J \hat f(\xi)\, e^{2\pi i n \xi/F} \, d\xi = \frac{1}{\sqrt F}\, f\Big( \frac nF \Big) $$
-by @eq:psum-band-inverse.
+The inverse transform of $F^{-1/2}\, e^{-2\pi i n\xi/F}\, \mathbf{1}_J(\xi)$ is $\varphi_n$, by the integral of an exponential function over $J$. So this function is $\hat\varphi_n$. With $\xi = \frac{F\omega}{2\pi}$ the functions $\hat\varphi_n$ become the system $e^{-in\omega}$ on $[-\pi, \pi]$, up to the factor $F^{-1/2}$, and $d\xi$ becomes $\frac{F}{2\pi} d\omega$. That system is complete and orthonormal for the measure $\frac{1}{2\pi} d\omega$ (@thm:hilb-trig-complete). So the $\hat\varphi_n$ are a complete orthonormal system of $L^2(J)$. By @thm:plch-plancherel the transform keeps inner products and maps $\mathcal{B}_F$ onto $L^2(J)$, so the $\varphi_n$ are one of $\mathcal{B}_F$. The coefficient $\langle \varphi_n, f \rangle$ is $F^{-1/2} \int_J \hat f(\xi)\, e^{2\pi i n \xi/F} \, d\xi$, and by @eq:psum-band-inverse this is $F^{-1/2} f(\frac nF)$.
 :::
 
-The sampling series is now an expansion in an orthonormal system. The number $\frac{1}{\sqrt F} f(\frac nF)$ is the coordinate of $f$ along $\varphi_n$. A value of a function at one point is an inner product here, which is impossible in all of $L^2(\mathbb{R})$. The samples of a function in $\mathcal{B}_F$ are also independent of each other. Every sequence with a finite sum of squares is the list of samples of exactly one function in $\mathcal{B}_F$.
+So the samples are the coordinates of $f$ in an orthonormal system. They are independent of each other: every sequence with a finite sum of squares is the list of samples of exactly one function in $\mathcal{B}_F$.
 
 ## The ideal filter
 
@@ -44,26 +40,21 @@ For part 1, the transform of $f - P_F f$ is $0$ on $J$, and the transform of $P_
 For part 2, write $Sf = \sum_n \frac{1}{\sqrt F} f(\frac nF)\, \varphi_n$. The coefficients have a finite sum of squares, so by @thm:smpl-orthonormal the series converges to a function in $\mathcal{B}_F$, and @eq:smpl-coefficient shows that its samples are $f(\frac nF)$. Use part 1 with $g = Sf$. The function $P_F f - Sf$ is in $\mathcal{B}_F$, and its samples are $P_F f(\frac nF) - f(\frac nF)$. By @eq:psum-sampling-energy, $\lVert P_F f - Sf \rVert^2$ is $\frac1F$ times the sum of the squares of their sizes.
 :::
 
-So sampling without the ideal filter never does better in $L^2$. It does equally well only when $f$ and $P_F f$ agree at every sample point, that is, when the samples of the removed part $f - P_F f$ are all $0$. The first term in @eq:smpl-alias-cost is lost in any case. The second one is the cost of folding.
+So sampling without the ideal filter never does better in $L^2$. It does equally well only when the samples of the removed part $f - P_F f$ are all $0$. The second term in @eq:smpl-alias-cost is the cost of folding.
 
 ::: example ex:smpl-prefilter (A slow wave and a fast one)
-Let $f = p + h$ with $p(t) = e^{-\pi t^2/9} \cos(0.6 \pi t)$ and $h(t) = \frac12 e^{-\pi t^2/9} \cos(3.2 \pi t)$. The first part has frequencies near $0.3$, and the second near $1.6$. At the rate $F = 2$ the band ends at $1$. The filter keeps $p$ and removes $h$, up to an error below $0.0001$, so the best error is $\lVert h \rVert$.
+Let $f = p + h$ with $p(t) = e^{-\pi t^2/9} \cos(0.6 \pi t)$ and $h(t) = \frac12 e^{-\pi t^2/9} \cos(3.2 \pi t)$. The first part has frequencies near $0.3$, and the second near $1.6$. At the rate $F = 2$ the filter keeps $p$ and removes $h$, up to an error below $0.0001$, so the best error is $\lVert h \rVert$.
 
-Without the filter, $h$ folds from $1.6$ to $2 - 1.6 = 0.4$. The folded part $Sh$ has as much energy as $h$, and its frequencies are in the band, so $h$ and $Sh$ are orthogonal. The error is $h - Sh$, and the square of its norm is $\lVert h \rVert^2 + \lVert Sh \rVert^2 = 2 \lVert h \rVert^2$, up to the small error named above. In @fig:smpl-prefilter the dashed function goes through all the samples of $f$, and it is the worse one.
+Without the filter, $h$ folds from $1.6$ to $2 - 1.6 = 0.4$. The folded part has as much energy as $h$ and is orthogonal to it. So the square of the error is $2 \lVert h \rVert^2$, up to the small error named above. In @fig:smpl-prefilter the dashed function goes through all the samples of $f$, and it is the worse one.
 :::
 
 ::: figure fig:smpl-prefilter {fig=c6-smpl-prefilter width=0.95}
-(a) The function $f$ of @ex:smpl-prefilter (thin), the function $P_F f$ of the ideal filter (solid), and the function $Sf$ made from the samples of $f$ (dashed). The dots are the samples of $f$. (b) The errors $f - P_F f$ (solid) and $f - Sf$ (dashed). The energy of the dashed error is twice that of the solid one.
+(a) The function $f$ of @ex:smpl-prefilter (thin), the function $P_F f$ of the ideal filter (solid), and the function $Sf$ made from the samples of $f$ (dashed). The dots are the samples of $f$. (b) The errors $f - P_F f$ (solid) and $f - Sf$ (dashed).
 :::
 
-Two samples of a signal per period of its highest tone are enough, but no real device cuts exactly at $\frac F2$. The ideal filter needs the future of the signal, and a filter that a circuit can compute goes from gain $1$ to a small gain over a band of some width. Audio CDs use $F = 44100$, so $\frac F2 = 22050$ Hz, for a band that people hear up to about $20000$ Hz. The $2050$ Hz between them are the room for this change. Chapter 4 studies how much work a narrow change needs.
-
-::: pitfall pit:smpl-slow-test
-Do not test a filter for sampling on slow signals only. The samples of a slow signal look fine without any filter. The damage shows when the input has energy above $\frac F2$, for example the noise of a fan or a switch, and then the folded part looks like a real slow signal.
-:::
+No real device cuts exactly at $\frac F2$. A filter that a circuit can compute goes from gain $1$ to a small gain over a band of some width. Audio CDs use $F = 44100$, so $\frac F2 = 22050$ Hz, for a band that people hear up to about $20000$ Hz. The $2050$ Hz between them are the room for this change.
 
 ::: check chk:smpl-space
 1. Compute $\int \operatorname{sinc}(t) \operatorname{sinc}(t - 3) \, dt$ and $\int \operatorname{sinc}(2t)^2 \, dt$.
-2. Is there a function in $\mathcal{B}_1$ with $f(0) = 1$ and $f(n) = 0$ for all other integers $n$? How many are there?
-3. Let $f \in L^2(\mathbb{R})$ be continuous, with $\hat f = 0$ on $[-\frac F2, \frac F2]$ and with samples that are all $0$. What are $P_F f$ and $Sf$?
+2. Let $f \in L^2(\mathbb{R})$ be continuous, with $\hat f = 0$ on $[-\frac F2, \frac F2]$ and with samples that are all $0$. What are $P_F f$ and $Sf$?
 :::

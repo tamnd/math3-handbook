@@ -3011,6 +3011,8 @@ symbols:
     concept: laplacian
     volume: N2
     local:
+      - scope: C6/02-sampling
+        meaning: the step of a uniform quantizer
       - meaning: the discriminant of a polynomial f, when f is clear
         scope: A5/10-computing-galois-groups
       - meaning: the diagonal functor from a category to its product with itself
@@ -4828,6 +4830,8 @@ symbols:
     concept: bunch-kaufman-pivoting
     volume: C3
     local:
+      - scope: C6/02-sampling
+        meaning: the factor of oversampling, the sampling rate divided by the Nyquist rate
       - scope: A8/08-symmetric-group
         meaning: a partition of n, as lambda = (lambda_1, lambda_2, ...)
       - scope: C3/05-singular-value-decomposition
@@ -4925,6 +4929,8 @@ symbols:
     meaning: the regularized upper incomplete gamma function Q(a, x) = 1 - P(a, x)
     volume: P2
     local:
+      - scope: C6/02-sampling
+        meaning: the uniform quantizer, the nearest multiple of the step Δ to x
       - scope: P4/04-mixing-first-look
         meaning: 'the flow Q(A, B) of a stationary chain from the set A to the set B in one step'
       - meaning: the quasi-component of a point x of a topological space
@@ -5755,6 +5761,8 @@ symbols:
     concept: polynomial-discriminant
     volume: A5
     local:
+      - scope: C6/02-sampling
+        meaning: the largest gap between two samples that follow each other
       - meaning: the connecting map of the Mayer-Vietoris sequence
         scope: G4/10-de-rham
       - scope: C5/09-spectral-clustering
@@ -7674,6 +7682,8 @@ symbols:
     meaning: the floor alpha sigma^2/(2 - alpha) of a constant step on the mean example
     volume: C4
     local:
+      - scope: C6/02-sampling
+        meaning: the sampling rate, the number of samples per unit of time
       - scope: P4/03-harmonic-drift
         meaning: a set of states, finite in the criteria, outside which a drift condition holds
       - scope: C8/10-liouville-arnold
@@ -8345,6 +8355,8 @@ symbols:
     meaning: a random variable that the chapter names W, as a weight or a waiting time
     volume: P3
     local:
+      - scope: C6/02-sampling
+        meaning: the width of the band [-W/2, W/2] of a band-limited function
       - meaning: the weight e^{-\theta S_n + n\Lambda(\theta)}
         scope: P3/08-large-deviations
       - meaning: the mean time in the system
@@ -10187,3 +10199,27 @@ symbols:
     meaning: the heat kernel on R^n at a complex time z with positive real part
     concept: heat-kernel
     volume: N8
+  # C6 Signal Processing, Chapter 2
+  - latex: '\mathcal{B}_F'
+    meaning: the space of the functions in L^2(R) that are band-limited to [-F/2, F/2]
+    concept: band-limited-function
+    volume: C6
+  - latex: 'P_F'
+    meaning: the ideal filter, which keeps the frequencies in [-F/2, F/2] and removes the others
+    concept: anti-aliasing-filter
+    volume: C6
+  - latex: 'Hx'
+    meaning: the zero-order hold of a signal x, which keeps each sample until the next one
+    concept: zero-order-hold
+    volume: C6
+  - latex: 'Lx'
+    meaning: the function that joins the samples of a signal x by lines
+    volume: C6
+  - latex: '\downarrow_M .'
+    meaning: downsampling, which keeps the values of a signal x at the multiples of M
+    concept: downsampling
+    volume: C6
+  - latex: '\uparrow_M .'
+    meaning: upsampling, which puts M - 1 zeros after each value of a signal x
+    concept: upsampling
+    volume: C6
