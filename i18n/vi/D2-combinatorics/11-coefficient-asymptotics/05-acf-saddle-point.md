@@ -1,7 +1,7 @@
 ---
 title: Phương pháp điểm yên ngựa
 source: content/D2-combinatorics/11-coefficient-asymptotics/05-acf-saddle-point.md
-source_hash: "1e977540"
+source_hash: "80639cb7"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ So với cận điểm yên ngựa, ước lượng này chia cho $\sqrt{2 \pi b
 
 Dự đoán đúng khi đỉnh hẹp và phần còn lại của đường tròn đóng góp ít. W. K. Hayman tìm ra các điều kiện năm 1956 [@hayman1956].
 
-::: theorem thm:acf-saddle-point (Định lý điểm yên ngựa của Hayman)
+::: theorem thm:acf-saddle-point (Định lý điểm yên ngựa của Hayman) {lean="none: Hayman's theorem, long"}
 Cho $A(z) = \sum a_k z^k$ có bán kính $R$ với $0 < R \le \infty$ và $A(r) > 0$ với $r$ gần $R$. Giả sử có một hàm $\delta(r)$ với $0 < \delta(r) < \pi$ sao cho, khi $r \to R$:
 
 1. $b(r) \to \infty$;

@@ -15,7 +15,7 @@ For $1 \le k \le n$, the **Eulerian number** $A(n, k)$ is the number of permutat
 
 So $A_n(x) = \sum_{w \in S_n} x^{\operatorname{des}(w) + 1}$, the generating polynomial of $\operatorname{des} + 1$. The shift by one makes the identities below cleaner. We follow Knuth [@knuth1998, Section 5.1.3]; other books count by $\operatorname{des}(w) = k$ and shift the index. For $n = 3$ the permutation $123$ has no descent, $132$, $213$, $231$ and $312$ have one, and $321$ has two. So $A(3, 1) = 1$, $A(3, 2) = 4$, $A(3, 3) = 1$.
 
-::: proposition prop:pst-eulerian-recurrence (The recurrence for the Eulerian numbers)
+::: proposition prop:pst-eulerian-recurrence (The recurrence for the Eulerian numbers) {lean="none: insertion bijection on descents, long"}
 $A(1, 1) = 1$, and for $n \ge 2$ and $1 \le k \le n$,
 $$ A(n, k) = k \, A(n - 1, k) + (n - k + 1) \, A(n - 1, k - 1) , $$ {#eq:pst-eulerian-rec}
 with $A(n - 1, 0) = A(n - 1, n) = 0$. Moreover $A(n, k) = A(n, n + 1 - k)$.
@@ -35,7 +35,7 @@ Left: the Pascal triangle, $\binom{n-1}{k-1}$ in row $n$. Right: the Eulerian tr
 
 ## Worpitzky's identity
 
-::: theorem thm:pst-worpitzky (Worpitzky's identity)
+::: theorem thm:pst-worpitzky (Worpitzky's identity) {lean="none: rests on the Eulerian recurrence or barred permutations"}
 For each $n \ge 1$, as polynomials in $x$,
 $$ x^n = \sum_{k=1}^{n} A(n, k) \binom{x + k - 1}{n} . $$ {#eq:pst-worpitzky}
 :::
@@ -60,7 +60,7 @@ The words $f \colon [n] \to [x]$ as points, coloured by the number of descents o
 
 ## Euler's series
 
-::: theorem thm:pst-eulerian-gf (The series of the powers)
+::: theorem thm:pst-eulerian-gf (The series of the powers) {lean="none: rests on Worpitzky"}
 For each $n \ge 1$, as formal power series,
 $$ \sum_{m \ge 0} m^n x^m = \frac{A_n(x)}{(1 - x)^{n+1}} . $$ {#eq:pst-eulerian-gf}
 :::
