@@ -5163,3 +5163,308 @@
     vi: tìm kiếm Chien
   home: D5/05-finite-fields-coding/06-ffc-polynomials
   prerequisites: [multiplicative-generator]
+# D5 Coding Theory, Chapter 6
+- id: cyclic-code
+  term:
+    en: cyclic code
+    vi: mã vòng
+  forms:
+    en: [cyclic codes]
+    vi: [các mã vòng]
+  home: D5/06-cyclic-codes/01-cycc-opening
+  prerequisites: [linear-code, quotient-ring]
+- id: generator-polynomial
+  term:
+    en: generator polynomial
+    vi: đa thức sinh
+  forms:
+    en: [generator polynomials, generator polynomial of a cyclic code]
+    vi: [các đa thức sinh, đa thức sinh của mã vòng]
+  home: D5/06-cyclic-codes/02-cycc-ideals
+  prerequisites: [cyclic-code, principal-ideal]
+- id: check-polynomial
+  term:
+    en: check polynomial
+    vi: đa thức kiểm tra
+  forms:
+    en: [check polynomials]
+    vi: [các đa thức kiểm tra]
+  home: D5/06-cyclic-codes/02-cycc-ideals
+  prerequisites: [generator-polynomial, parity-check-matrix]
+- id: burst-error
+  term:
+    en: burst of errors
+    vi: cụm lỗi
+  forms:
+    en: [bursts of errors, burst error, burst errors, cyclic burst]
+    vi: [các cụm lỗi, cụm lỗi vòng]
+  home: D5/06-cyclic-codes/03-cycc-encoding
+  prerequisites: [cyclic-code]
+- id: defining-set
+  term:
+    en: defining set of a cyclic code
+    vi: tập xác định của mã vòng
+  forms:
+    en: [defining set, defining sets]
+    vi: [tập xác định]
+  home: D5/06-cyclic-codes/04-cycc-zeros
+  prerequisites: [generator-polynomial, cyclotomic-coset]
+- id: generating-idempotent
+  term:
+    en: generating idempotent
+    vi: lũy đẳng sinh
+  forms:
+    en: [generating idempotents]
+    vi: [các lũy đẳng sinh]
+  home: D5/06-cyclic-codes/05-cycc-idempotent
+  prerequisites: [generator-polynomial, idempotent-element]
+- id: quadratic-residue-code
+  term:
+    en: quadratic residue code
+    vi: mã thặng dư bậc hai
+  forms:
+    en: [quadratic residue codes]
+    vi: [các mã thặng dư bậc hai]
+  home: D5/06-cyclic-codes/06-cycc-qr
+  prerequisites: [defining-set]
+# D5 Coding Theory, Chapter 7
+- id: evaluation-code
+  term:
+    en: evaluation code
+    vi: mã giá trị
+  forms:
+    en: [evaluation codes]
+    vi: [các mã giá trị]
+  home: D5/07-reed-solomon-bch/01-rsb-opening
+  prerequisites: [linear-code, interpolating-polynomial]
+- id: reed-solomon-code
+  term:
+    en: Reed-Solomon code
+    vi: mã Reed-Solomon
+  forms:
+    en: [Reed-Solomon codes, RS code, RS codes]
+    vi: [các mã Reed-Solomon, mã RS]
+  home: D5/07-reed-solomon-bch/02-rsb-rs
+  prerequisites: [evaluation-code, minimum-distance]
+- id: generalized-reed-solomon-code
+  term:
+    en: generalized Reed-Solomon code
+    vi: mã Reed-Solomon tổng quát
+  forms:
+    en: [generalized Reed-Solomon codes, GRS code, GRS codes]
+    vi: [các mã Reed-Solomon tổng quát, mã GRS]
+  home: D5/07-reed-solomon-bch/02-rsb-rs
+  prerequisites: [reed-solomon-code]
+- id: bch-bound
+  term:
+    en: BCH bound
+    vi: cận BCH
+  home: D5/07-reed-solomon-bch/04-rsb-bch
+  prerequisites: [defining-set, minimum-distance]
+- id: bch-code
+  term:
+    en: BCH code
+    vi: mã BCH
+  forms:
+    en: [BCH codes]
+    vi: [các mã BCH]
+  home: D5/07-reed-solomon-bch/04-rsb-bch
+  prerequisites: [bch-bound, cyclotomic-coset]
+- id: designed-distance
+  term:
+    en: designed distance
+    vi: khoảng cách thiết kế
+  forms:
+    en: [designed distances]
+  home: D5/07-reed-solomon-bch/04-rsb-bch
+  prerequisites: [bch-bound]
+- id: subfield-subcode
+  term:
+    en: subfield subcode
+    vi: mã con trên trường con
+  forms:
+    en: [subfield subcodes]
+    vi: [các mã con trên trường con]
+  home: D5/07-reed-solomon-bch/05-rsb-subfield
+  prerequisites: [linear-code]
+- id: concatenated-code
+  term:
+    en: concatenated code
+    vi: mã nối tiếp
+  forms:
+    en: [concatenated codes, concatenation of codes, outer code, inner code, outer codes, inner codes]
+    vi: [các mã nối tiếp, mã ngoài, mã trong]
+  home: D5/07-reed-solomon-bch/06-rsb-concatenation
+  prerequisites: [linear-code, reed-solomon-code]
+- id: interleaved-code
+  term:
+    en: interleaved code
+    vi: mã xen kẽ
+  forms:
+    en: [interleaved codes, interleaving, depth of interleaving]
+    vi: [các mã xen kẽ, xen kẽ, độ sâu xen kẽ]
+  home: D5/07-reed-solomon-bch/07-rsb-practice
+  prerequisites: [linear-code, burst-error]
+# D5 Coding Theory, Chapter 8
+- id: bounded-distance-decoding
+  term:
+    en: bounded distance decoding
+    vi: giải mã khoảng cách giới hạn
+  forms:
+    en: [bounded distance decoder, unique decoding radius]
+    vi: [bán kính giải mã duy nhất]
+  home: D5/08-berlekamp-welch/01-bwd-opening
+  prerequisites: [minimum-distance]
+- id: berlekamp-welch-algorithm
+  term:
+    en: Berlekamp-Welch algorithm
+    vi: thuật toán Berlekamp-Welch
+  home: D5/08-berlekamp-welch/02-bwd-welch
+  prerequisites: [bounded-distance-decoding, reed-solomon-code]
+- id: error-locator-polynomial
+  term:
+    en: error locator polynomial
+    vi: đa thức định vị lỗi
+  forms:
+    en: [error locator polynomials, error locator]
+    vi: [các đa thức định vị lỗi]
+  home: D5/08-berlekamp-welch/03-bwd-syndromes
+  prerequisites: [syndrome, reed-solomon-code]
+- id: error-evaluator-polynomial
+  term:
+    en: error evaluator polynomial
+    vi: đa thức định giá lỗi
+  forms:
+    en: [error evaluator polynomials, error evaluator]
+    vi: [các đa thức định giá lỗi]
+  home: D5/08-berlekamp-welch/03-bwd-syndromes
+  prerequisites: [error-locator-polynomial]
+- id: key-equation
+  term:
+    en: key equation
+    vi: phương trình khóa
+  home: D5/08-berlekamp-welch/03-bwd-syndromes
+  prerequisites: [error-locator-polynomial, error-evaluator-polynomial]
+- id: linear-complexity
+  term:
+    en: linear complexity
+    vi: độ phức tạp tuyến tính
+  forms:
+    en: [linear complexity of a sequence]
+    vi: [độ phức tạp tuyến tính của một dãy]
+  home: D5/08-berlekamp-welch/06-bwd-massey
+  prerequisites: [linear-feedback-shift-register]
+- id: berlekamp-massey-algorithm
+  term:
+    en: Berlekamp-Massey algorithm
+    vi: thuật toán Berlekamp-Massey
+  home: D5/08-berlekamp-welch/06-bwd-massey
+  prerequisites: [linear-complexity, key-equation]
+# D5 Coding Theory, Chapter 9
+- id: reed-muller-code
+  term:
+    en: Reed-Muller code
+    vi: mã Reed-Muller
+  forms:
+    en: [Reed-Muller codes, RM code, RM codes]
+    vi: [các mã Reed-Muller, mã RM]
+  home: D5/09-reed-muller/02-rmc-definition
+  prerequisites: [linear-code, multivariate-polynomial-ring]
+- id: u-u-plus-v-construction
+  term:
+    en: "(u | u + v) construction"
+    vi: "phép dựng (u | u + v)"
+  forms:
+    en: [Plotkin construction]
+    vi: [phép dựng Plotkin]
+  home: D5/09-reed-muller/03-rmc-plotkin
+  prerequisites: [linear-code, minimum-distance]
+- id: majority-logic-decoding
+  term:
+    en: majority logic decoding
+    vi: giải mã theo đa số
+  forms:
+    en: ["Reed's algorithm", majority vote decoding]
+    vi: [thuật toán Reed]
+  home: D5/09-reed-muller/05-rmc-majority
+  prerequisites: [reed-muller-code]
+- id: hadamard-code
+  term:
+    en: Hadamard code
+    vi: mã Hadamard
+  forms:
+    en: [Hadamard codes]
+    vi: [các mã Hadamard]
+  home: D5/09-reed-muller/06-rmc-hadamard
+  prerequisites: [linear-code]
+# D5 Coding Theory, Chapter 10
+- id: weight-distribution
+  term:
+    en: weight distribution
+    vi: phân bố trọng số
+  forms:
+    en: [weight distributions, weight distribution of a code]
+    vi: [các phân bố trọng số, phân bố trọng số của một mã]
+  home: D5/10-macwilliams/01-macw-opening
+  prerequisites: [linear-code, hamming-weight]
+- id: weight-enumerator
+  term:
+    en: weight enumerator
+    vi: đa thức trọng số
+  forms:
+    en: [weight enumerators, weight enumerator of a code]
+    vi: [các đa thức trọng số, đa thức trọng số của một mã]
+  home: D5/10-macwilliams/01-macw-opening
+  prerequisites: [weight-distribution]
+- id: additive-character
+  term:
+    en: additive character of a finite field
+    vi: đặc trưng cộng tính của trường hữu hạn
+  forms:
+    en: [additive characters of a finite field]
+    vi: [các đặc trưng cộng tính của trường hữu hạn]
+  home: D5/10-macwilliams/02-macw-characters
+  prerequisites: [field-trace]
+  mathlib: AddChar
+- id: macwilliams-identity
+  term:
+    en: MacWilliams identity
+    vi: đồng nhất thức MacWilliams
+  forms:
+    en: [MacWilliams identities]
+    vi: [các đồng nhất thức MacWilliams]
+  home: D5/10-macwilliams/03-macw-identity
+  prerequisites: [weight-enumerator, dual-code, additive-character]
+- id: krawtchouk-polynomial
+  term:
+    en: Krawtchouk polynomial
+    vi: đa thức Krawtchouk
+  forms:
+    en: [Krawtchouk polynomials]
+    vi: [các đa thức Krawtchouk]
+  home: D5/10-macwilliams/04-macw-krawtchouk
+  prerequisites: [macwilliams-identity]
+- id: pless-power-moments
+  term:
+    en: Pless power moments
+    vi: các mômen lũy thừa Pless
+  forms:
+    en: [Pless power moment]
+    vi: [mômen lũy thừa Pless]
+  home: D5/10-macwilliams/04-macw-krawtchouk
+  prerequisites: [macwilliams-identity, stirling-second-kind]
+- id: gleason-weight-enumerator-theorem
+  term:
+    en: Gleason's theorem on weight enumerators
+    vi: định lý Gleason về đa thức trọng số
+  home: D5/10-macwilliams/05-macw-gleason
+  prerequisites: [macwilliams-identity, self-dual-code]
+- id: linear-programming-bound
+  term:
+    en: linear programming bound
+    vi: cận quy hoạch tuyến tính
+  forms:
+    en: [Delsarte's linear programming bound, linear programming bounds]
+    vi: [cận quy hoạch tuyến tính của Delsarte, các cận quy hoạch tuyến tính]
+  home: D5/10-macwilliams/06-macw-lp
+  prerequisites: [krawtchouk-polynomial]

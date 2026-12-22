@@ -1,0 +1,14 @@
+key: massey1992
+type: incollection
+authors: [James L. Massey]
+title: "Deep-space communications and coding: A marriage made in heaven"
+booktitle: Advanced Methods for Satellite and Deep Space Communications
+editors: [Joachim Hagenauer]
+publisher: Springer
+series: Lecture Notes in Control and Information Sciences
+volume: 182
+year: 1992
+pages: 1-17
+doi: 10.1007/bfb0036046
+open: false
+note: Describes the codes of Mariner 1969 and Pioneer 9, and the machine that computed the fast Hadamard transform.

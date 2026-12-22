@@ -1,7 +1,7 @@
 ---
 title: Bó
 source: content/F6-category-theory/12-sheaves/03-shv-sheaves.md
-source_hash: "e5f626e6"
+source_hash: "286beff3"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Một tiền bó $F$ trên một không gian $X$ là một **bó** khi với m�
 Điều kiện thứ hai là **tiên đề dán**. Các bó trên $X$ tạo thành phạm trù con đầy $\mathsf{Sh}(X)$ của $\mathsf{PSh}(X)$. Một bó nhóm abel là một tiền bó nhóm abel đồng thời là một bó tập hợp.
 :::
 
+::: lean def:shv-sheaf
+:::
+
 Tính địa phương làm cho lát cắt $s$ của tiên đề dán là duy nhất. Tập rỗng có phủ rỗng, với $I = \varnothing$. Phủ này có đúng một họ, là họ rỗng, và họ đó tương thích. Vậy tính địa phương nói rằng $F(\varnothing)$ có nhiều nhất một phần tử, và phép dán nói rằng nó có ít nhất một phần tử. Một bó có $F(\varnothing)$ là một tập một điểm.
 
 Một phủ chứa chính $U$ không áp đặt điều kiện nào. Nếu $U_k = U$ thì $s|_{U_k} = s$, nên tính địa phương đúng. Một họ tương thích dán được thành $s = s_k$, vì $s_k|_{U_i} = s_k|_{U_k \cap U_i} = s_i|_{U_k \cap U_i} = s_i$.
@@ -36,6 +39,9 @@ Một tiền bó $F$ trên $X$ là một bó đúng khi, với mỗi phủ của
 
 ::: proof
 Theo @eq:shv-restriction, $p(e(s))_{ij} = (s|_{U_i})|_{U_i \cap U_j} = s|_{U_i \cap U_j} = q(e(s))_{ij}$, nên $p \circ e = q \circ e$. Theo @prop:lim-set, một bộ cân bằng của $p$ và $q$ trong $\mathsf{Set}$ là phép bao hàm của tập các họ $t$ với $p(t) = q(t)$, tức các họ tương thích. Vậy $e$ là một bộ cân bằng đúng khi nó là một song ánh lên tập này. Nó là đơn ánh đúng khi tính địa phương đúng với phủ đó, và ảnh của nó là tập các họ tương thích đúng khi phép dán đúng.
+:::
+
+::: lean thm:shv-equalizer
 :::
 
 @fig:shv-equalizer vẽ bộ cân bằng này, và kiểm tra nó cho một phủ trên không gian span.
@@ -54,6 +60,9 @@ Cho $X$ và $Y$ là các không gian. Tiền bó $C(-, Y)$ các ánh xạ liên 
 
 ::: proof
 Hai ánh xạ trên $U$ trùng nhau trên mỗi $U_i$ thì trùng nhau tại mỗi điểm của $U$, nên tính địa phương đúng. Với một họ tương thích các ánh xạ liên tục $s_i \colon U_i \to Y$, đặt $s(x) = s_i(x)$ với một $i$ bất kỳ có $x \in U_i$. Tính tương thích làm cho giá trị này không phụ thuộc vào $i$. Với một tập mở $W \subseteq Y$, nghịch ảnh $s^{-1}(W)$ là hợp của các tập mở $s_i^{-1}(W)$, nên $s$ liên tục (@def:mcont-continuous). Nếu mỗi $s_i$ là một lát cắt của $p$ thì $p(s(x)) = p(s_i(x)) = x$, nên $s$ là một lát cắt. Nếu mỗi $s_i$ khả vi thì $s$ trùng với $s_i$ trên tập mở $U_i$ quanh $x$, nên $s$ khả vi tại $x$ với $s'(x) = s_i'(x)$.
+:::
+
+::: lean prop:shv-continuous
 :::
 
 Tiền bó $O$ các tập con mở đẳng cấu với $C(-, S)$, nên nó là một bó. Cùng chứng minh đó đúng cho mỗi lớp hàm được xác định bởi một điều kiện địa phương: hàm trơn, hàm chỉnh hình trên các tập mở của $\mathbb{C}$, và nghiệm của một phương trình vi phân.

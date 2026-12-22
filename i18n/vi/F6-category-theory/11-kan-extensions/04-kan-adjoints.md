@@ -1,7 +1,7 @@
 ---
 title: Các liên hợp như mở rộng Kan
 source: content/F6-category-theory/11-kan-extensions/04-kan-adjoints.md
-source_hash: "9579f697"
+source_hash: "3f7dd0cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Cho $(L, \eta)$ là một mở rộng Kan trái của $F \colon \mathcal{C} \to 
 Cho $B$ là liên hợp phải của $A$, với đơn vị $\nu$ và đối đơn vị $\mu$. Với một hàm tử $S \colon \mathcal{D} \to \mathcal{E}'$, ta hợp thành ba song ánh: $\beta \mapsto B \beta \circ \nu L$ từ $A L \Rightarrow S$ tới $L \Rightarrow B S$, rồi @eq:kan-left cho $(L, \eta)$ tới $F \Rightarrow B S K$, rồi $\gamma \mapsto \mu S K \circ A \gamma$ tới $A F \Rightarrow S K$. Hợp thành này gửi $\beta$ tới
 $$ \mu S K \circ A B \beta K \circ A \nu L K \circ A \eta = \beta K \circ \mu A L K \circ A \nu L K \circ A \eta = \beta K \circ A \eta , $$
 theo tính tự nhiên của $\mu$ và đẳng thức tam giác $\mu A \circ A \nu = 1$. Vậy $\beta \mapsto \beta K \circ A \eta$ là một song ánh, đó chính là @eq:kan-left cho $(A L, A \eta)$.
+:::
+
+::: lean prop:kan-preserve
 :::
 
 Sau đây là ba ví dụ.

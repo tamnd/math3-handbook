@@ -2,7 +2,7 @@
 title: The equation of Hamilton and Jacobi
 ---
 
-We want a function $S(q, P)$ that turns $H$ into a function $K(P)$. Since $p = \partial S/\partial q$, this is a partial differential equation for $S$ [@arnold1989, §47], [@landau1976, §47].
+We want a function $S(q, P)$ that turns $H$ into a function $K(P)$. Since $p = \partial S/\partial q$, this is a partial differential equation for $S$ [@arnold1989, §47], [@landau1976, Chapter VII].
 
 ## The equation
 

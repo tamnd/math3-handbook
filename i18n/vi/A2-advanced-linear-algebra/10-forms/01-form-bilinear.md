@@ -1,7 +1,7 @@
 ---
 title: Dạng song tuyến tính
 source: content/A2-advanced-linear-algebra/10-forms/01-form-bilinear.md
-source_hash: "cca588b4"
+source_hash: "75c3f021"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Một tích trong Hermite không phải là song tuyến tính, vì nó tuyến 
 Cho $v_1, \dots, v_n$ là một cơ sở của $V$. **Ma trận của dạng** $B$ trong cơ sở này là ma trận $n \times n$ $A$ với các phần tử $a_{ij} = B(v_i, v_j)$.
 :::
 
+::: lean def:form-matrix
+:::
+
 Nếu $x$ và $y$ là các vectơ tọa độ của $u$ và $v$, thì tính song tuyến tính cho
 $$ B(u, v) = \sum_{i,j} x_iy_jB(v_i, v_j) = x^{\mathsf T}Ay . $$ {#eq:form-matrix}
 Vậy mọi ma trận $n \times n$ $A$ trên $F$ cho một dạng song tuyến tính trên $F^n$, và mọi dạng song tuyến tính trên $V$ đến từ đúng một ma trận trong một cơ sở cho trước. Dạng đối xứng đúng khi $A^{\mathsf T} = A$, và phản đối xứng đúng khi $A^{\mathsf T} = -A$. Ma trận của diện tích có hướng trong cơ sở chuẩn là $\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$.
@@ -42,6 +45,9 @@ Ma trận mới là $P^{\mathsf T}AP$. Với một toán tử tuyến tính, quy
 
 ::: definition def:form-congruent (Ma trận tương đẳng)
 Hai ma trận $n \times n$ $A$ và $A'$ trên $F$ là các **ma trận tương đẳng** khi $A' = P^{\mathsf T}AP$ với một ma trận khả nghịch $P$.
+:::
+
+::: lean def:form-congruent
 :::
 
 Tương đẳng là một quan hệ tương đương, và hai ma trận tương đẳng đúng khi chúng là các ma trận của cùng một dạng song tuyến tính trong hai cơ sở. Các ma trận tương đẳng có cùng hạng, vì $P$ và $P^{\mathsf T}$ khả nghịch. Định thức có thể thay đổi: $\det(P^{\mathsf T}AP) = (\det P)^2\det A$. Vậy nó thay đổi theo một bình phương khác không của $F$. Trên $\mathbb{R}$ dấu của nó không đổi, và trên $\mathbb{C}$ nó không mang thông tin gì.
@@ -60,6 +66,9 @@ Một dạng song tuyến tính cho một ánh xạ tuyến tính $\beta : V \to
 
 ::: definition def:form-nondegenerate (Dạng không suy biến)
 **Căn** của một dạng đối xứng hay phản đối xứng $B$ là không gian con $\operatorname{rad} B$ gồm các vectơ $u$ với $B(u, v) = 0$ với mọi $v$ trong $V$. Dạng là một **dạng không suy biến** khi $\operatorname{rad} B = 0$.
+:::
+
+::: lean def:form-nondegenerate
 :::
 
 Căn là hạt nhân của $\beta$, và cũng là không gian không của $A$ trong tọa độ. Vậy với $V$ hữu hạn chiều, các điều sau tương đương: $B$ không suy biến, $\beta : V \to V^*$ là một đẳng cấu, và $\det A \neq 0$. Tích vô hướng không suy biến. Dạng $x_1y_1$ trên $F^2$ suy biến, với căn được sinh bởi $(0, 1)$. Hạng của dạng là hạng của $A$, bằng $n - \dim \operatorname{rad} B$.

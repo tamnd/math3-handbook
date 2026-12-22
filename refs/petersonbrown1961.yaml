@@ -1,0 +1,12 @@
+key: petersonbrown1961
+type: article
+authors: [W. Wesley Peterson, D. T. Brown]
+title: Cyclic Codes for Error Detection
+journal: Proceedings of the IRE
+volume: 49
+number: 1
+year: 1961
+pages: 228-235
+doi: 10.1109/jrproc.1961.287814
+open: false
+note: "Explains the detection of single errors and of bursts with cyclic codes, and the shift registers that do it."
