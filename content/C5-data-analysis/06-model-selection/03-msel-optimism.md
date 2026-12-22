@@ -14,6 +14,9 @@ $$ \operatorname{Err}_{\text{in}} = \frac{1}{n} \sum_{i=1}^n E\big[(y^0_i - \hat
 The **optimism of the training error** is $\operatorname{op} = \operatorname{Err}_{\text{in}} - \overline{\operatorname{err}}$, and its mean $\omega = E\,\operatorname{op}$ over $y$ is the expected optimism.
 :::
 
+::: lean def:msel-optimism
+:::
+
 The in-sample error asks for new responses at the old points, not for new points. It is the right target for a fixed design, and a good guide for the choice of a model in general.
 
 ::: theorem thm:msel-optimism (The optimism is a covariance)
@@ -27,6 +30,9 @@ $$ E(y^0_i - \hat y_i)^2 = E(y^0_i - f_i)^2 + E(f_i - \hat y_i)^2 = \sigma^2 + E
 For the old response, $y_i - \hat y_i = \varepsilon_i + (f_i - \hat y_i)$, so
 $$ E(y_i - \hat y_i)^2 = \sigma^2 + E(f_i - \hat y_i)^2 - 2 E(\varepsilon_i \hat y_i) . $$
 As $E\varepsilon_i = 0$, $E(\varepsilon_i \hat y_i) = \operatorname{Cov}(\varepsilon_i, \hat y_i) = \operatorname{Cov}(y_i, \hat y_i)$. Subtract the second equation from the first, add over $i$ and divide by $n$.
+:::
+
+::: lean thm:msel-optimism
 :::
 
 The harder a fit follows $y_i$, the larger the covariance of $\hat y_i$ with $y_i$, and the larger the optimism. A fit that ignores $y$ has $\omega = 0$.
@@ -43,6 +49,9 @@ If $\hat y = S y$ with a fixed matrix $S$, then $\omega = 2\sigma^2 \operatornam
 The covariance of $y$ is $\sigma^2 I$, so $\operatorname{Cov}(\hat y_i, y_i) = \sum_j S_{ij} \operatorname{Cov}(y_j, y_i) = \sigma^2 S_{ii}$. Add over $i$ and use @thm:msel-optimism.
 :::
 
+::: lean prop:msel-smoother-optimism
+:::
+
 So the trace of $S$ counts how many parameters a linear fit spends. For least squares with $p$ columns it is $p$. For ridge regression it is the effective degrees of freedom of @def:rgl-effective-df. @eq:msel-optimism extends the count to any fit, as $\operatorname{df} = \sum_i \operatorname{Cov}(\hat y_i, y_i)/\sigma^2$.
 
 ## Mallows's Cp
@@ -50,6 +59,9 @@ So the trace of $S$ counts how many parameters a linear fit spends. For least sq
 ::: definition def:msel-cp (Mallows's Cp)
 Let $\hat y = Sy$ be a linear smoother, and let $\hat\sigma^2$ estimate $\sigma^2$. **Mallows's Cp** is
 $$ C_p = \overline{\operatorname{err}} + \frac{2\hat\sigma^2}{n} \operatorname{tr} S . $$ {#eq:msel-cp}
+:::
+
+::: lean def:msel-cp
 :::
 
 Mallows wrote the criterion as $\operatorname{RSS}/\hat\sigma^2 - n + 2p$ with $p = \operatorname{tr} S$. This equals $n/\hat\sigma^2$ times the Cp above, minus $n$, so both forms choose the same model.
@@ -60,6 +72,9 @@ If $\hat y = Sy$ with a fixed matrix $S$ and $E\hat\sigma^2 = \sigma^2$, then $E
 
 ::: proof
 By the definition of the optimism, $E\,\operatorname{Err}_{\text{in}} = E\,\overline{\operatorname{err}} + \omega$. By @prop:msel-smoother-optimism, $\omega = 2\sigma^2 \operatorname{tr}(S)/n = E\big[2\hat\sigma^2 \operatorname{tr}(S)/n\big]$, since $\operatorname{tr} S$ is a fixed number.
+:::
+
+::: lean thm:msel-cp-unbiased
 :::
 
 The theorem asks only for the mean of $\hat\sigma^2$. In a linear model that holds for the largest model under study, $\hat\sigma^2 = \operatorname{RSS}/(n - p)$ of that model has the mean $\sigma^2$, and we use it for all the smaller models.
