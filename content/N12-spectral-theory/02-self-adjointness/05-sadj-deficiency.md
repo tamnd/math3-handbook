@@ -14,7 +14,7 @@ and the **deficiency indices** of $A$ are the pair $(n_+, n_-)$ of their dimensi
 The two descriptions of $K_\pm$ agree by @prop:sadj-sum-product and @prop:sadj-kernel-range. Since $(\bar A)^* = A^*$, the operators $A$ and $\bar A$ have the same indices. By @thm:sadj-basic-criterion and @cor:sadj-essential-criterion, $A$ is essentially self-adjoint if and only if $n_+ = n_- = 0$.
 
 ::: example ex:sadj-momentum-indices (Momentum on three intervals)
-Let $I$ be $(0, 1)$, $(0, \infty)$ or $\mathbb{R}$, and let $A_0 = -i \frac{d}{dx}$ on $C_c^\infty(I)$. The argument of @ex:sadj-momentum-adjoint, applied on each bounded interval inside $I$, shows that $A_0^* = -i \frac{d}{dx}$ on the $v \in L^2(I)$ that are absolutely continuous on each bounded closed interval in $I$ and have $v' \in L^2(I)$. The equation $A_0^* u = i u$ is $u' = -u$, with the solutions $c e^{-x}$, and $A_0^* u = -i u$ has the solutions $c e^{x}$.
+Let $I$ be $(0, 1)$, $(0, \infty)$ or $\mathbb{R}$, and let $A_c = -i \frac{d}{dx}$ on $C_c^\infty(I)$. The argument of @ex:sadj-momentum-adjoint, applied on each bounded interval inside $I$, shows that $A_c^* = -i \frac{d}{dx}$ on the $v \in L^2(I)$ that are absolutely continuous on each bounded closed interval in $I$ and have $v' \in L^2(I)$. The equation $A_c^* u = i u$ is $u' = -u$, with the solutions $c e^{-x}$, and $A_c^* u = -i u$ has the solutions $c e^{x}$.
 
 1. On $(0, 1)$ both are square integrable, and the indices are $(1, 1)$.
 2. On $(0, \infty)$ only $e^{-x}$ is square integrable (@fig:sadj-deficiency), and the indices are $(1, 0)$.
@@ -44,7 +44,7 @@ Let $x \in D(A)$ and $u \in K_+$. Since $\langle A x, u \rangle = \langle x, A^*
 The three subspaces are closed and orthogonal, so their sum is closed. It remains to show that a $y \in D(A^*)$ orthogonal to all three is $0$. Orthogonality to $D(A)$ says that $\langle A^* y, A x \rangle = - \langle y, x \rangle$ for all $x \in D(A)$. By @eq:sadj-adjoint, $A^* y \in D(A^*)$ and $A^* A^* y = -y$. Hence $(A^* - i)(A^* + i) y = A^* A^* y + y = 0$, so $(A^* + i) y \in K_+$. For $u \in K_+$, orthogonality gives $0 = \langle u, y \rangle + \langle i u, A^* y \rangle = \langle u, y \rangle - i \langle u, A^* y \rangle = -i \langle u, (A^* + i) y \rangle$. So $(A^* + i) y$ lies in $K_+$ and is orthogonal to $K_+$, and $(A^* + i) y = 0$. Thus $y \in K_-$, and $y \perp K_-$ gives $y = 0$. The formula for $A^*$ follows from $A^* u_\pm = \pm i u_\pm$.
 :::
 
-For the momentum on $(0, 1)$, $D(\bar A_0)$ is the space $H^1_0(0, 1)$ of the $u \in H^1(0, 1)$ with $u(0) = u(1) = 0$, and the formula says $H^1(0, 1) = H^1_0(0, 1) \oplus \mathbb{C} e^{-x} \oplus \mathbb{C} e^{x}$. The two extra dimensions are the two boundary values $u(0)$ and $u(1)$: the matrix of the values of $e^{-x}$ and $e^{x}$ at $0$ and $1$ has the determinant $e - e^{-1} \ne 0$.
+For the momentum on $(0, 1)$ the formula says $H^1(0, 1) = H^1_0(0, 1) \oplus \mathbb{C} e^{-x} \oplus \mathbb{C} e^{x}$. The two extra dimensions are the two boundary values $u(0)$ and $u(1)$: the matrix of the values of $e^{-x}$ and $e^{x}$ at $0$ and $1$ has the determinant $e - e^{-1} \ne 0$.
 
 ## The Cayley transform
 
@@ -55,7 +55,7 @@ Let $A$ be symmetric. The **Cayley transform of a symmetric operator** $A$ is th
 $$ V = (A - i)(A + i)^{-1} , \qquad D(V) = \operatorname{ran}(A + i) . $$
 :::
 
-Here $(A + i)^{-1}$ exists because $A + i$ is injective by @eq:sadj-norm-identity. Part 2 of the next proposition inverts $V$ by the inverse map $w \mapsto i \frac{1 + w}{1 - w}$.
+Here $(A + i)^{-1}$ exists because $A + i$ is injective by @eq:sadj-norm-identity.
 
 ::: proposition prop:sadj-cayley (The Cayley transform is an isometry)
 Let $A$ be symmetric with Cayley transform $V$.
@@ -75,8 +75,8 @@ An isometry is unitary on $\mathcal{H}$ when its domain and its range are $\math
 
 So the deficiency subspaces are the orthogonal complements of the domain and of the range of $V$: $K_+ = D(V)^\perp$ and $K_- = (\operatorname{ran} V)^\perp$. The isometry $V$ fails to be unitary by the dimensions $n_+$ and $n_-$.
 
-::: example ex:sadj-cayley-momentum (The Cayley transform of $A_0$)
-For $A_\theta$ with $\theta = 0$, the eigenvector $e^{2\pi i k x}$ satisfies $V e^{2\pi i k x} = \frac{2\pi k - i}{2\pi k + i} e^{2\pi i k x}$. The unitary $V$ has the eigenvalue $-1$ for $k = 0$, and its eigenvalues accumulate at $1$ as $|k| \to \infty$ (@fig:sadj-cayley). The point $1$ itself is not an eigenvalue, as part 2 of @prop:sadj-cayley requires. For the minimal operator $\bar A_0$, $V$ is an isometry from $\{e^{-x}\}^\perp$ onto $\{e^{x}\}^\perp$, two subspaces of codimension $1$.
+::: example ex:sadj-cayley-momentum (The Cayley transform of the momentum)
+For $A_\theta$ with $\theta = 0$, the eigenvector $e^{2\pi i k x}$ satisfies $V e^{2\pi i k x} = \frac{2\pi k - i}{2\pi k + i} e^{2\pi i k x}$. The unitary $V$ has the eigenvalue $-1$ for $k = 0$, and its eigenvalues accumulate at $1$ as $|k| \to \infty$ (@fig:sadj-cayley). The point $1$ itself is not an eigenvalue, as part 2 of @prop:sadj-cayley requires. For the minimal operator $\bar A_c$, $V$ is an isometry from $\{e^{-x}\}^\perp$ onto $\{e^{x}\}^\perp$, two subspaces of codimension $1$.
 :::
 
 ::: figure fig:sadj-cayley {fig=n12-sadj-cayley width=0.85}
@@ -85,6 +85,5 @@ The Cayley map $t \mapsto \frac{t - i}{t + i}$ from the real line to the unit ci
 
 ::: check chk:sadj-deficiency
 1. What are the deficiency indices of a self-adjoint operator, and of $-\Delta$ on $C_c^\infty(\mathbb{R}^n)$?
-2. Find $u_+$, $u_-$ and $x \in H^1_0(0, 1)$ with $1 = x + u_+ + u_-$ in von Neumann's formula for $\bar A_0$ on $(0, 1)$.
-3. Compute the Cayley transform of the real number $t = 1$ and of $t = -1$.
+2. Find $u_+$, $u_-$ and $x \in H^1_0(0, 1)$ with $1 = x + u_+ + u_-$ in von Neumann's formula for $\bar A_c$ on $(0, 1)$.
 :::

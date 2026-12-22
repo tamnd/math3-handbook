@@ -27,13 +27,13 @@ By the theorem of Hellinger and Toeplitz (@thm:omap-hellinger-toeplitz), a symme
 Let $A$ be self-adjoint and $B$ symmetric with $A \subset B$. Then $A = B$.
 :::
 
-The proof is @exr:sadj-maximal. Taking adjoints reverses inclusions, and this squeezes $B$ between $A$ and $A^*$.
+The proof is @exr:sadj-maximal: the first rule of @sec:sadj-adjoint squeezes $B$ between $A$ and $A^*$.
 
 ::: example ex:sadj-momentum-theta (Momentum with a phase condition)
-Let $A_\theta$ be $-i \frac{d}{dx}$ on @eq:sadj-momentum-theta. Then $A_\theta$ is self-adjoint. From $A_0 \subset A_\theta \subset A_{\max}$ and @ex:sadj-momentum-adjoint, $A_\theta^* \subset A_0^* = A_{\max}$. So every $v \in D(A_\theta^*)$ lies in $H^1(0, 1)$ with $A_\theta^* v = -i v'$, and for $u \in D(A_\theta)$ an integration by parts gives
+Let $A_\theta$ be $-i \frac{d}{dx}$ on @eq:sadj-momentum-theta. Then $A_\theta$ is self-adjoint. From $A_c \subset A_\theta \subset A_{\max}$ and @ex:sadj-momentum-adjoint, $A_\theta^* \subset A_c^* = A_{\max}$. So every $v \in D(A_\theta^*)$ lies in $H^1(0, 1)$ with $A_\theta^* v = -i v'$, and for $u \in D(A_\theta)$ an integration by parts gives
 $$ 0 = \langle v, A_\theta u \rangle - \langle -i v', u \rangle = -i \big( \overline{v(1)} u(1) - \overline{v(0)} u(0) \big) = -i \, u(0) \big( \overline{v(1)} e^{i\theta} - \overline{v(0)} \big) . $$
 <!-- mhb:allow W002 the standard name of the property, not a hedge -->
-The function $u(x) = 1 + (e^{i\theta} - 1) x$ lies in $D(A_\theta)$ and has $u(0) = 1$. Hence $\overline{v(1)} e^{i\theta} = \overline{v(0)}$, that is $v(1) = e^{i\theta} v(0)$, and $v \in D(A_\theta)$. The minimal operator $A_0$ is symmetric and not essentially self-adjoint. Its closure lies in every $A_\theta$, since $A_\theta$ is closed. If $\bar A_0$ were self-adjoint, @prop:sadj-maximal would give $\bar A_0 = A_\theta$ for every $\theta$, but the operators $A_\theta$ have different eigenvalues.
+The function $u(x) = 1 + (e^{i\theta} - 1) x$ lies in $D(A_\theta)$ and has $u(0) = 1$. Hence $\overline{v(1)} e^{i\theta} = \overline{v(0)}$, that is $v(1) = e^{i\theta} v(0)$, and $v \in D(A_\theta)$. The minimal operator $A_c$ is symmetric and not essentially self-adjoint. Its closure lies in every $A_\theta$, since $A_\theta$ is closed. If $\bar A_c$ were self-adjoint, @prop:sadj-maximal would give $\bar A_c = A_\theta$ for every $\theta$, but the operators $A_\theta$ have different eigenvalues.
 :::
 
 ## The basic criterion
@@ -76,7 +76,7 @@ If $B$ is a self-adjoint extension of $A$, then $B$ is closed, so $\bar A \subse
 :::
 
 <!-- mhb:allow W002 the standard name of the property, not a hedge -->
-So to prove that an operator is essentially self-adjoint it is enough to show that the equations $A^* u = \pm i u$ have no solution $u \ne 0$. For $A_0$ on $(0, 1)$ these equations are $-i u' = \pm i u$, with the solutions $e^{\mp x}$, and both lie in $L^2(0, 1)$. This is why $A_0$ has many extensions.
+So to prove that an operator is essentially self-adjoint it is enough to show that the equations $A^* u = \pm i u$ have no solution $u \ne 0$. For $A_c$ on $(0, 1)$ both equations have solutions in $L^2(0, 1)$ (@ex:sadj-momentum-indices), and this is why $A_c$ has many extensions.
 
 ## The spectrum of a self-adjoint operator
 
@@ -88,11 +88,9 @@ Let $A$ be self-adjoint. Then $\sigma(A) \subset \mathbb{R}$, and for $z = a + i
 The operator $A' = b^{-1}(A - a)$ is self-adjoint by @prop:sadj-sum-product. By @thm:sadj-basic-criterion, $\operatorname{ran}(A' \mp i) = \mathcal{H}$, so $A - z = b (A' - i)$ maps $D(A)$ onto $\mathcal{H}$. It is injective by @eq:sadj-norm-identity, and its inverse has norm at most $\frac{1}{|b|}$ by the same identity. So $z \in \rho(A)$ (@def:ubd-spectrum), and $R(z) = -(A - z)^{-1}$ has the stated bound.
 :::
 
-The bound is sharp: for $M_x$ on $L^2(\mathbb{R})$, $R(z)$ is multiplication by $\frac{1}{z - x}$, whose supremum is $\frac{1}{|b|}$, taken at $x = a$. Real numbers may also lie in the resolvent set, and @prop:sadj-real-point in the next section turns one of them into a test.
+The bound is sharp: for $M_x$ on $L^2(\mathbb{R})$, $R(z)$ is multiplication by $\frac{1}{z - x}$, whose supremum is $\frac{1}{|b|}$, taken at $x = a$.
 
 ::: check chk:sadj-symmetric
 1. Show that $\lVert (A + i) x \rVert = \lVert (A - i) x \rVert$ for a symmetric $A$ and $x \in D(A)$.
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
-2. Let $A$ be symmetric and let $u = e^{-x}$ satisfy $A^* u = i u$ in $L^2(0, 1)$. Why is $A$ not essentially self-adjoint?
-3. Use the eigenbasis of @sec:sadj-opening to find $\lVert R(z) \rVert$ for $A_\theta$ with $\theta = 0$ and $z = \pi + i$. Compare with the bound of @prop:sadj-resolvent-bound.
+2. Use the eigenbasis of @sec:sadj-opening to find $\lVert R(z) \rVert$ for $A_\theta$ with $\theta = 0$ and $z = \pi + i$. Compare with the bound of @prop:sadj-resolvent-bound.
 :::

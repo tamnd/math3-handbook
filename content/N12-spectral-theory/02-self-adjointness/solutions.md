@@ -5,57 +5,48 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:sadj-opening
-1. $A_{\max} u = -i$, so $\langle v, A_{\max} u \rangle = -i \int_0^1 (1 + x) \, dx = -\frac{3i}{2}$ and $\langle A_{\max} v, u \rangle = i \int_0^1 (1 + x) \, dx = \frac{3i}{2}$. The difference is $-3i \ne 0$, which agrees with the boundary terms $-i \big( |u(1)|^2 - |u(0)|^2 \big) = -i (4 - 1)$.
-2. The eigenvalues are $\pi + 2\pi k = (2k + 1)\pi$, $k \in \mathbb{Z}$. The two smallest in absolute value are $\pi$ and $-\pi$.
-3. The solutions of $-i u' = \frac{1}{2} u$ are $c \, e^{ix/2}$, and $u(0) = 0$ forces $c = 0$, so $\frac{1}{2}$ is not an eigenvalue. It is in the spectrum, since the range of $\bar A_0 - \frac{1}{2}$ is orthogonal to $e^{ix/2}$.
+1. The eigenvalues are $\pi + 2\pi k = (2k + 1)\pi$, $k \in \mathbb{Z}$. The two smallest in absolute value are $\pi$ and $-\pi$.
+2. The solutions of $-i u' = \frac{1}{2} u$ are $c \, e^{ix/2}$, and $u(0) = 0$ forces $c = 0$, so $\frac{1}{2}$ is not an eigenvalue. It is in the spectrum, since the range of $\bar A_c - \frac{1}{2}$ is orthogonal to $e^{ix/2}$.
 :::
 
 ::: answer chk:sadj-adjoint
 1. $A$ extends by continuity to a bounded operator $\bar A$ on $\mathcal{H}$, and its graph is the closure of the graph of $A$. Since $\langle y, A x \rangle = \langle \bar A^* y, x \rangle$ for $x \in D$ and $D$ is dense, $A^*$ is the bounded adjoint $\bar A^*$, defined on all of $\mathcal{H}$.
-2. By part 3 of @prop:sadj-sum-product, $(\bar A_0 - z)^* = \bar A_0^* - \bar z$, and $\bar A_0^* = A_0^* = A_{\max}$ by @ex:sadj-momentum-adjoint. So $\ker(\bar A_0 - z)^* = \mathbb{C} e^{i \bar z x}$, and @prop:sadj-kernel-range says that the range of $\bar A_0 - z$ is orthogonal to $e^{i \bar z x}$. It is not dense, so $z \in \sigma(\bar A_0)$ for every $z$.
-3. Taking adjoints reverses inclusions, so $A_{\max}^* \subset A_\theta^* \subset A_0^*$. In fact $A_0^* = A_{\max}$, $A_\theta^* = A_\theta$ and $A_{\max}^* = \bar A_0$.
+2. By part 3 of @prop:sadj-sum-product, $(\bar A_c - z)^* = \bar A_c^* - \bar z$, and $\bar A_c^* = A_c^* = A_{\max}$ by @ex:sadj-momentum-adjoint. So $\ker(\bar A_c - z)^* = \mathbb{C} e^{i \bar z x}$, and @prop:sadj-kernel-range says that the range of $\bar A_c - z$ is orthogonal to $e^{i \bar z x}$. It is not dense, so $z \in \sigma(\bar A_c)$ for every $z$.
 :::
 
 ::: answer chk:sadj-symmetric
 1. $\lVert (A \pm i) x \rVert^2 = \lVert A x \rVert^2 + \lVert x \rVert^2 \pm 2 \operatorname{Re}\big( i \langle A x, x \rangle \big)$, and $\langle A x, x \rangle = \langle x, A x \rangle$ is real, so the last term is $0$. Both norms equal $\big( \lVert A x \rVert^2 + \lVert x \rVert^2 \big)^{1/2}$.
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
-2. $\ker(A^* - i) \ne 0$, so $A$ is not essentially self-adjoint by @cor:sadj-essential-criterion.
-3. The eigenvalues of $A_\theta$ for $\theta = 0$ are $2\pi k$, so $\lVert R(z) \rVert = \sup_k \frac{1}{|\pi + i - 2\pi k|}$. The nearest eigenvalues are $0$ and $2\pi$, at the distance $\sqrt{\pi^2 + 1}$, so $\lVert R(z) \rVert = \frac{1}{\sqrt{\pi^2 + 1}} \approx 0.303$. The bound of @prop:sadj-resolvent-bound is $1$.
+2. The eigenvalues of $A_\theta$ for $\theta = 0$ are $2\pi k$, so $\lVert R(z) \rVert = \sup_k \frac{1}{|\pi + i - 2\pi k|}$. The nearest eigenvalues are $0$ and $2\pi$, at the distance $\sqrt{\pi^2 + 1}$, so $\lVert R(z) \rVert = \frac{1}{\sqrt{\pi^2 + 1}} \approx 0.303$. The bound of @prop:sadj-resolvent-bound is $1$.
 :::
 
 ::: answer chk:sadj-examples
 1. $g = n$ on $(\frac{1}{n + 1}, \frac{1}{n}]$. Every $n \ge 1$ is an eigenvalue, with the infinite dimensional eigenspace of the functions supported in that interval. The spectrum is the closure of the essential range, $\{ 1, 2, 3, \dots \}$, which is already closed.
 2. $P = \mathcal{F}^{-1} M_{2\pi\xi} \mathcal{F}$, and $M_{2\pi\xi}$ is self-adjoint by @ex:sadj-multiplication-adjoint, so $P^* = \mathcal{F}^{-1} M_{2\pi\xi}^* \mathcal{F} = P$. Its spectrum is the essential range $\mathbb{R}$ of $2\pi\xi$, and it has no eigenvalue, since each set $\{ 2\pi\xi = \lambda \}$ has measure $0$.
-3. $u = (1 - x) \frac{x^2}{2} + x \frac{(1 - x)^2}{2} = \frac{x (1 - x)}{2}$, and $-u'' = 1$, $u(0) = u(1) = 0$.
 :::
 
 ::: answer chk:sadj-deficiency
 <!-- mhb:allow W002 the standard name of the property, not a hedge -->
 1. A self-adjoint operator has the indices $(0, 0)$ by @thm:sadj-basic-criterion. The operator $-\Delta$ on $C_c^\infty(\mathbb{R}^n)$ is essentially self-adjoint (@prop:sadj-laplacian), so its indices, which are those of its closure, are $(0, 0)$ as well.
 2. Take $u_+ = \frac{e}{e + 1} e^{-x} \in K_+$, $u_- = \frac{1}{e + 1} e^{x} \in K_-$ and $x = 1 - u_+ - u_-$. Then $x(0) = 1 - \frac{e}{e + 1} - \frac{1}{e + 1} = 0$ and $x(1) = 1 - \frac{1}{e + 1} - \frac{e}{e + 1} = 0$, so $x \in H^1_0(0, 1)$.
-3. $\frac{1 - i}{1 + i} = -i$ and $\frac{-1 - i}{-1 + i} = i$.
 :::
 
 ::: answer chk:sadj-extensions
 1. $\beta = 1$ means $\alpha + e^{-1} = 1 + e^{-1} \alpha$, that is, $\alpha = 1$.
 2. For $u$ and $v$ with $u(0) = v(0) = 0$ and $u'(1) = v'(1) = 0$ every term of the boundary form @eq:sadj-boundary-form-interval vanishes, so the restriction $B$ of $A^*$ is symmetric. The two conditions are independent, so $\dim D(B) / D(\bar A) = 4 - 2 = 2$, and $B$ is self-adjoint by part 3 of @thm:sadj-extensions. The eigenfunctions are $\sin k x$ with $k \cos k = 0$, so the eigenvalues are $\big( (n + \frac{1}{2}) \pi \big)^2$, $n = 0, 1, 2, \dots$; for $\lambda \le 0$ there is no solution.
-3. The three conditions give a symmetric operator $B$ with $\dim D(B) / D(\bar A) = 1$. By part 3 of @thm:sadj-extensions a self-adjoint extension needs dimension $2$. Indeed $B^*$ only asks $v(1) = 0$, so $B \ne B^*$.
 :::
 
 ::: answer chk:sadj-conjugation
 1. $C$ is conjugate linear, $C^2 u(x) = \overline{\overline{u(1 - (1 - x))}} = u(x)$, and $\langle C u, C v \rangle = \int_0^1 u(1 - x) \overline{v(1 - x)} \, dx = \int_0^1 \overline{v} u \, dx = \langle v, u \rangle$.
 2. No: $C(i u) = -i \, C u$. A conjugation anticommutes with multiplication by $i$.
-3. $\omega^2 = \frac{(1 - i)^2}{2} = -i$, so $u'' = \omega^2 u = -i u$. Since $|e^{-\omega x}| = e^{-x / \sqrt 2}$, $\int_0^\infty |u|^2 = \frac{1}{\sqrt 2}$.
 :::
 
 ::: answer chk:sadj-weyl
 1. Here $\psi_m = \cosh \omega x - \omega \frac{\sinh \omega x}{\omega} = e^{-\omega x}$, and $\psi_m(b)$, $\psi_m'(b)$ tend to $0$. The left side tends to $\int_0^\infty e^{-\sqrt 2 x} \, dx = \frac{1}{\sqrt 2}$, and the right side to $\operatorname{Im} m = \frac{1}{\sqrt 2}$.
-2. For $q = x^2 \ge 0$ it is, by @prop:sadj-bounded-below. For $q = -x^4$ it is not: it is in the limit circle case (@ex:sadj-quartic).
-3. $\frac{1}{4} - \frac{3}{16} = \frac{1}{16}$, so $a_\pm = \frac{1}{2} \pm \frac{1}{4}$, that is $\frac{3}{4}$ and $\frac{1}{4}$. Both $x^{3/4}$ and $x^{1/4}$ are square integrable near $0$, so $0$ is in the limit circle case, as @prop:sadj-inverse-square says for $c < \frac{3}{4}$.
+2. $\frac{1}{4} - \frac{3}{16} = \frac{1}{16}$, so $a_\pm = \frac{1}{2} \pm \frac{1}{4}$, that is $\frac{3}{4}$ and $\frac{1}{4}$. Both $x^{3/4}$ and $x^{1/4}$ are square integrable near $0$, so $0$ is in the limit circle case, as @prop:sadj-inverse-square says for $c < \frac{3}{4}$.
 :::
 
 ::: answer chk:sadj-link-n4
-1. For $\alpha = 0$ the condition at $a$ is $y(a) = 0$, and for $\beta = \pi$ the condition at $b$ is $-y(b) = 0$.
+1. $\alpha = 0$, since then the condition at $0$ is $u(0) = 0$, and $\beta = \frac{\pi}{2}$, since then the condition at $1$ is $-u'(1) = 0$.
 2. At a regular end every solution of $\tau u = z u$ is continuous on the closed interval, so it is bounded and square integrable near $b$. So all solutions are square integrable near $b$, which is the limit circle case.
 :::
 
@@ -74,7 +65,7 @@ Let $v \in D(D^*)$ and $w = D^* v$, so $\int_0^1 \bar v u' = \int_0^1 \bar w u$ 
 $$ \int_0^1 \bar v u' = \overline{v(1)} u(1) - \overline{v(0)} u(0) - \int_0^1 \bar v' u = \overline{v(1)} u(1) - \overline{v(0)} u(0) + \int_0^1 \bar w u , $$
 so $\overline{v(1)} u(1) = \overline{v(0)} u(0)$ for all $u \in H^1$. Taking $u = x$ and $u = 1 - x$ gives $v(1) = v(0) = 0$. Conversely every $v \in H^1_0$ satisfies the identity with $w = -v'$. So $D^* = -\frac{d}{dx}$ on $H^1_0(0, 1)$.
 
-For $A_0 = -i \frac{d}{dx}$ on $C_c^\infty(0, 1)$ we have $A_0^* = A_{\max} = -i D$ (@ex:sadj-momentum-adjoint), and by @thm:sadj-closable $\bar A_0 = A_0^{**} = (-i D)^*$. By part 3 of @prop:sadj-sum-product, $(-i D)^* = i D^*$, which is $-i \frac{d}{dx}$ on $H^1_0(0, 1)$.
+For $A_c = -i \frac{d}{dx}$ on $C_c^\infty(0, 1)$ we have $A_c^* = A_{\max} = -i D$ (@ex:sadj-momentum-adjoint), and by @thm:sadj-closable $\bar A_c = A_c^{**} = (-i D)^*$. By part 3 of @prop:sadj-sum-product, $(-i D)^* = i D^*$, which is $-i \frac{d}{dx}$ on $H^1_0(0, 1)$.
 :::
 
 ::: solution exr:sadj-real-spectrum
@@ -82,7 +73,7 @@ $\lVert x f \rVert \le \lVert f \rVert$, so $A$ is bounded, and it is self-adjoi
 :::
 
 ::: solution exr:sadj-half-line-indices
-1. As in @ex:sadj-momentum-adjoint, the adjoint of $-i \frac{d}{dx}$ on $C_c^\infty(0, \infty)$ is $-i \frac{d}{dx}$ on $H^1(0, \infty)$. The equation $-i u' = i u$ has the solutions $c e^{-x}$, which are square integrable on $(0, \infty)$, and $-i u' = -i u$ has the solutions $c e^{x}$, which are not. So the indices are $(1, 0)$. On $(-\infty, 0)$ the roles change and the indices are $(0, 1)$. In both cases $n_+ \ne n_-$, so there is no self-adjoint extension by part 3 of @thm:sadj-extensions.
+1. On $(0, \infty)$ the indices are $(1, 0)$ by @ex:sadj-momentum-indices. On $(-\infty, 0)$ the solution $e^{x}$ of $-i u' = -i u$ is square integrable and $e^{-x}$ is not, so the indices are $(0, 1)$. In both cases $n_+ \ne n_-$, so there is no self-adjoint extension by part 3 of @thm:sadj-extensions.
 2. The adjoint is $-\frac{d^2}{dx^2}$ on $H^2(0, \infty)$. The equation $-u'' = i u$ is $u'' = \omega^2 u$ with $\omega = \frac{1 - i}{\sqrt 2}$, with the solutions $e^{\pm \omega x}$. Since $\operatorname{Re} \omega = \frac{1}{\sqrt 2} > 0$, only $e^{-\omega x}$ is square integrable, and it lies in $H^2(0, \infty)$. So $n_+ = 1$. In the same way $-u'' = -i u$ is $u'' = \bar\omega^2 u$, and only $e^{-\bar\omega x}$ is square integrable, so $n_- = 1$.
 :::
 
@@ -93,9 +84,9 @@ Now $(y, w) \perp J \Gamma(A)$ means $\langle (y, w), (-A x, x) \rangle = 0$, th
 :::
 
 ::: solution exr:sadj-maximal
-$B$ is symmetric, so $B \subset B^*$. Taking adjoints of $A \subset B$ reverses the inclusion: $B^* \subset A^* = A$. So $B \subset B^* \subset A \subset B$, and all are equal.
+$B$ is symmetric, so $B \subset B^*$. By the first rule of @sec:sadj-adjoint, $B^* \subset A^* = A$. So $B \subset B^* \subset A \subset B$, and all are equal.
 
-If $A \subset B$ are self-adjoint, $B$ is symmetric and $A = B$. The symmetric operator $\bar A_0$ on $H^1_0(0, 1)$ (@exr:sadj-derivative-adjoint) lies in $A_\theta$ and differs from it, since $e^{i\theta x} \in D(A_\theta) \setminus H^1_0$, so it is not self-adjoint.
+If $A \subset B$ are self-adjoint, $B$ is symmetric and $A = B$. The symmetric operator $\bar A_c$ on $H^1_0(0, 1)$ (@exr:sadj-derivative-adjoint) lies in $A_\theta$ and differs from it, since $e^{i\theta x} \in D(A_\theta) \setminus H^1_0$, so it is not self-adjoint.
 :::
 
 ::: solution exr:sadj-neumann-domain
@@ -116,7 +107,7 @@ The equation is $u'' = (q - \lambda) u$ with $q - \lambda \ge -C - \lambda > 0$.
 ::: solution exr:sadj-inverse-square
 By part 1 of @thm:sadj-weyl-alternative, applied at the end $0$, it is enough to study $z = 0$, that is, $-u'' + \frac{c}{x^2} u = 0$ on $(0, 1)$. The function $x^a$ solves it when $a (a - 1) = c$, which gives @eq:sadj-inverse-square-exponents. A power $x^a$ with real $a$ lies in $L^2(0, 1)$ if and only if $2a > -1$.
 
-1. $c > -\frac{1}{4}$: the exponents are real and distinct, $a_+ > \frac{1}{2} > a_-$, and $x^{a_+}$, $x^{a_-}$ span the solutions. Always $x^{a_+} \in L^2(0, 1)$, and $x^{a_-} \in L^2(0, 1)$ if and only if $a_- > -\frac{1}{2}$, that is $\sqrt{\frac{1}{4} + c} < 1$, that is $c < \frac{3}{4}$.
+1. $c > -\frac{1}{4}$: the exponents are real and distinct, $x^{a_+}$ and $x^{a_-}$ span the solutions, and the text after @prop:sadj-inverse-square shows that both are in $L^2(0, 1)$ exactly when $c < \frac{3}{4}$.
 2. $c = -\frac{1}{4}$: the solutions are $x^{1/2}$ and $x^{1/2} \log x$, and $\int_0^1 x \log^2 x \, dx = \frac{1}{4}$ is finite. Limit circle.
 3. $c < -\frac{1}{4}$: $a_\pm = \frac{1}{2} \pm i \gamma$ with $\gamma = \sqrt{-\frac{1}{4} - c}$, and $|x^{a_\pm}| = x^{1/2}$. The real solutions $x^{1/2} \cos(\gamma \log x)$ and $x^{1/2} \sin(\gamma \log x)$ are square integrable. Limit circle.
 
@@ -158,7 +149,7 @@ $|u|^2 = \frac{e^{-\sqrt 2 r}}{r^2}$, so $\int_{\mathbb{R}^3} |u|^2 = 4\pi \int_
 :::
 
 ::: solution exr:sadj-von-neumann-1930
-1. Let $B$ be a closed symmetric extension, so $A \subset B \subset A^*$. As in part 2 of the proof of @thm:sadj-extensions, $D(B) = D(A) \oplus M$, and @eq:sadj-boundary-form-deficiency shows that $M$ is the graph of an isometry $W$ from a subspace $D_W \subset K_+$ into $K_-$. The graph norm on $K_+ \oplus K_-$ is $\sqrt 2$ times the norm of $\mathcal{H}$, so $D_W$ is closed because $D(B)$ is. Conversely, for such a $W$ the form vanishes on $\{ x + u + W u \}$ by polarization, and this domain is closed.
+1. Let $B$ be a closed symmetric extension, so $A \subset B \subset A^*$. As in part 2 of the proof of @thm:sadj-extensions, $D(B) = D(A) \oplus M$, and @eq:sadj-boundary-form-deficiency shows that $M$ is the graph of an isometry $W$ from a subspace $D_W \subset K_+$ into $K_-$. The graph norm is $\sqrt 2$ times the norm of $\mathcal{H}$ on $K_+$ and on $K_-$ separately, so $D_W$ is closed because $D(B)$ is. Conversely, for such a $W$ the form vanishes on $\{ x + u + W u \}$ by polarization, and this domain is closed.
 2. A proper symmetric extension has a proper closed symmetric extension, its closure, and by part 1 this needs an isometry from some $D_W \ne 0$ into $K_-$. One exists if and only if $K_+ \ne 0$ and $K_- \ne 0$.
 3. By @exr:sadj-half-line-indices the indices are $(1, 0)$. So $n_- = 0$ and there is no proper symmetric extension, and $n_+ \ne 0$, so the operator is not self-adjoint by @thm:sadj-basic-criterion.
 :::

@@ -27,26 +27,20 @@ Let $(a, b)$ be a bounded interval, $m \in \{1, 2\}$, and $g \in L^2(a, b)$ with
 :::
 
 ::: proof
-The map $\psi \mapsto \big( \int_a^b x^k \psi \, dx \big)_{k < m}$ from $C_c^\infty(a, b)$ to $\mathbb{C}^m$ is onto. Otherwise there would be a nonzero polynomial $p$ of degree less than $m$ with $\int_a^b \bar p \, \psi = 0$ for all $\psi \in C_c^\infty(a, b)$, and since $C_c^\infty(a, b)$ is dense in $L^2(a, b)$, $p = 0$. Choose $\psi_0, \dots, \psi_{m-1} \in C_c^\infty(a, b)$ with $\int x^k \psi_j = \delta_{jk}$.
-
-Let $\psi \in C_c^\infty(a, b)$ and $\chi = \psi - \sum_{j < m} \big( \int x^j \psi \big) \psi_j$. Then $\int x^k \chi = 0$ for $k < m$. We claim that $\chi = \varphi^{(m)}$ for some $\varphi \in C_c^\infty(a, b)$. For $m = 1$ let $\varphi(x) = \int_a^x \chi$. It vanishes near $a$, and near $b$ because $\int \chi = 0$. For $m = 2$ the function $\varphi_1(x) = \int_a^x \chi$ is in $C_c^\infty(a, b)$ in the same way, and $\int \varphi_1 = - \int x \chi = 0$ by parts, so $\varphi(x) = \int_a^x \varphi_1$ works. Hence
-$$ 0 = \int \bar g \, \chi = \int \bar g \, \psi - \sum_{j < m} \Big( \int x^j \psi \Big) \int \bar g \, \psi_j = \int (\bar g - \bar p) \, \psi , \qquad \bar p(x) = \sum_{j < m} \Big( \int \bar g \, \psi_j \Big) x^j . $$
-This holds for every $\psi$ in the dense set $C_c^\infty(a, b)$, so $g = p$ almost everywhere.
+For $m = 1$ the hypothesis says that $\bar g$ has the weak derivative $0$ (@def:esb-weak-derivative), so $g$ is constant by @prop:esb-constant. Let $m = 2$, and fix $\psi_0 \in C_c^\infty(a, b)$ with $\int \psi_0 = 1$. For $\chi \in C_c^\infty(a, b)$ the function $\chi - (\int \chi) \psi_0$ has the integral $0$, so it is $\varphi'$ for $\varphi(x) = \int_a^x (\chi - (\int \chi) \psi_0)$, which lies in $C_c^\infty(a, b)$. The hypothesis for this $\varphi$ gives $\int \bar g \, \chi' = c \int \chi$ with $c = \int \bar g \, \psi_0'$. Since $\int x \chi' = - \int \chi$, the function $\bar g + c x$ has the weak derivative $0$, and the case $m = 1$ applies to it.
 :::
 
 ::: example ex:sadj-momentum-adjoint (The adjoint of the minimal momentum)
-Let $A_0 = -i \frac{d}{dx}$ on $C_c^\infty(0, 1)$, as in @sec:sadj-opening. We show that $A_0^* = A_{\max}$, the operator $-i \frac{d}{dx}$ on $H^1(0, 1)$.
+Let $A_c = -i \frac{d}{dx}$ on $C_c^\infty(0, 1)$, as in @sec:sadj-opening. We show that $A_c^* = A_{\max}$, the operator $-i \frac{d}{dx}$ on $H^1(0, 1)$.
 
-Functions in $H^1(0, 1)$ are absolutely continuous, so integration by parts holds for them. If $v \in H^1(0, 1)$ and $u \in C_c^\infty(0, 1)$, the boundary terms vanish and $\langle v, A_0 u \rangle = \langle -i v', u \rangle$. So $A_{\max} \subset A_0^*$.
+Functions in $H^1(0, 1)$ are absolutely continuous, so integration by parts holds for them. If $v \in H^1(0, 1)$ and $u \in C_c^\infty(0, 1)$, the boundary terms vanish and $\langle v, A_c u \rangle = \langle -i v', u \rangle$. So $A_{\max} \subset A_c^*$.
 
-Conversely let $v \in D(A_0^*)$, $w = A_0^* v$ and $W(x) = \int_0^x w$. For $\varphi \in C_c^\infty(0, 1)$, integration by parts gives $\int \bar w \varphi = - \int \bar W \varphi'$, and @eq:sadj-adjoint says $\int \bar w \varphi = -i \int \bar v \varphi'$. Subtracting, $\int \overline{(i v + W)} \, \varphi' = 0$ for all $\varphi$. By @lem:sadj-weak-derivative with $m = 1$, $i v + W = c$ is constant, so $v = i W - i c$ lies in $H^1(0, 1)$ and $v' = i w$, that is $w = -i v'$.
+Conversely let $v \in D(A_c^*)$, $w = A_c^* v$ and $W(x) = \int_0^x w$. For $\varphi \in C_c^\infty(0, 1)$, integration by parts gives $\int \bar w \varphi = - \int \bar W \varphi'$, and @eq:sadj-adjoint says $\int \bar w \varphi = -i \int \bar v \varphi'$. Subtracting, $\int \overline{(i v + W)} \, \varphi' = 0$ for all $\varphi$. By @lem:sadj-weak-derivative with $m = 1$, $i v + W = c$ is constant, so $v = i W - i c$ lies in $H^1(0, 1)$ and $v' = i w$, that is $w = -i v'$.
 :::
-
-The same argument with $m = 2$ shows that the adjoint of $-\frac{d^2}{dx^2}$ on $C_c^\infty(a, b)$ is $-\frac{d^2}{dx^2}$ on $H^2(a, b)$: take $W$ with $W'' = w$, and integrate by parts twice.
 
 ## The graph of the adjoint
 
-Let $\mathcal{H} \oplus \mathcal{H}$ have the inner product $\langle (x_1, y_1), (x_2, y_2) \rangle = \langle x_1, x_2 \rangle + \langle y_1, y_2 \rangle$, and let $J(x, y) = (-y, x)$. Then $J$ is unitary and $J^2 = -1$. The graph of $A$ is $\Gamma(A) = \{ (x, A x) : x \in D(A) \}$.
+Recall that the graph $\Gamma(A)$ of Chapter 1 lies in the Hilbert space $\mathcal{H} \oplus \mathcal{H}$. Let $J(x, y) = (-y, x)$. Then $J$ is unitary and $J^2 = -1$.
 
 ::: proposition prop:sadj-adjoint-graph (The graph of the adjoint)
 Let $D(A)$ be dense. Then $\Gamma(A^*) = (J \Gamma(A))^\perp$. In particular $A^*$ is closed.
@@ -75,7 +69,7 @@ Suppose that $D(A^*)$ is not dense, and choose $z \ne 0$ orthogonal to $D(A^*)$.
 Finally, a set and its closure have the same orthogonal complement, and $J \overline{\Gamma(A)} = \overline{J \Gamma(A)}$. So $\Gamma((\bar A)^*) = (J \Gamma(\bar A))^\perp = (J \Gamma(A))^\perp = \Gamma(A^*)$.
 :::
 
-For example, $A_{\max}^* = A_0^{**} = \bar A_0$ by @ex:sadj-momentum-adjoint, and @exr:sadj-derivative-adjoint computes it directly: it is $-i \frac{d}{dx}$ on the $u \in H^1(0, 1)$ with $u(0) = u(1) = 0$.
+For example, $A_{\max}^* = A_c^{**} = \bar A_c$ by @ex:sadj-momentum-adjoint, and @exr:sadj-derivative-adjoint computes it directly.
 
 ## Kernels, sums and products
 
@@ -93,7 +87,7 @@ This is @prop:sptr-kernel-range for operators with a domain. Since $(\operatorna
 Let $A$ and $B$ be operators in $\mathcal{H}$.
 
 1. If $D(A + B) = D(A) \cap D(B)$ is dense, then $A^* + B^* \subset (A + B)^*$.
-2. If $D(A)$ and $D(B A)$ are dense, then $A^* B^* \subset (B A)^*$.
+2. If $D(A)$, $D(B)$ and $D(B A)$ are dense, then $A^* B^* \subset (B A)^*$.
 3. If $B$ is bounded with $D(B) = \mathcal{H}$, then $(A + B)^* = A^* + B^*$ and $(B A)^* = A^* B^*$. In particular $(A - z)^* = A^* - \bar z$ for $z \in \mathbb{C}$.
 :::
 
@@ -103,10 +97,9 @@ For $y \in D(A^*) \cap D(B^*)$ and $x \in D(A) \cap D(B)$, $\langle y, (A + B) x
 For part 3, $D(B^*) = \mathcal{H}$. If $y \in D((A + B)^*)$, then $x \mapsto \langle y, A x \rangle = \langle y, (A + B) x \rangle - \langle B^* y, x \rangle$ is bounded on $D(A)$, so $y \in D(A^*)$. If $y \in D((B A)^*)$, then $D(B A) = D(A)$ and $x \mapsto \langle B^* y, A x \rangle = \langle y, B A x \rangle$ is bounded, so $B^* y \in D(A^*)$. In both cases the domain of the adjoint is not larger than that of the right side, and parts 1 and 2 give the rest.
 :::
 
-The inclusions can be strict: for $B = -A$ with $D(A) \ne \mathcal{H}$, $(A + B)^* = 0$ on $\mathcal{H}$, while $A^* + B^*$ is $0$ on $D(A^*)$.
+The inclusions can be strict. Let $A$ be densely defined and unbounded, and $B = -A$. Then $(A + B)^* = 0$ on $\mathcal{H}$, while $A^* + B^*$ is $0$ on $D(A^*)$. And $D(A^*) \ne \mathcal{H}$: otherwise $A^*$ would be closed and everywhere defined, hence bounded, and so would be $A \subset A^{**}$.
 
 ::: check chk:sadj-adjoint
 1. Let $A$ be bounded with the dense domain $D \ne \mathcal{H}$. What is $A^*$, and what is $\bar A$?
-2. Why is $(\bar A_0 - z)^* = A_{\max} - \bar z$, and what does @prop:sadj-kernel-range then say about the range of $\bar A_0 - z$?
-3. Let $A_0 \subset A_\theta \subset A_{\max}$ be as in @sec:sadj-opening. Which inclusions hold between $A_0^*$, $A_\theta^*$ and $A_{\max}^*$?
+2. Why is $(\bar A_c - z)^* = A_{\max} - \bar z$, and what does @prop:sadj-kernel-range then say about the range of $\bar A_c - z$?
 :::

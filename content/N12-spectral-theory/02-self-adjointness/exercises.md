@@ -7,7 +7,7 @@ Let $(X, \mu)$ be a $\sigma$-finite measure space and $g$ a measurable function 
 :::
 
 ::: exercise exr:sadj-derivative-adjoint {level=1}
-Let $D = \frac{d}{dx}$ on $H^1(0, 1)$. Show that $D^*$ is $-\frac{d}{dx}$ on $H^1_0(0, 1) = \{ u \in H^1(0, 1) : u(0) = u(1) = 0 \}$. Deduce that the closure of $-i \frac{d}{dx}$ on $C_c^\infty(0, 1)$ is $-i \frac{d}{dx}$ on $H^1_0(0, 1)$.
+Let $D = \frac{d}{dx}$ on $H^1(0, 1)$. Show that $D^*$ is $-\frac{d}{dx}$ on $H^1_0(0, 1) = \{ u \in H^1(0, 1) : u(0) = u(1) = 0 \}$. Deduce from @thm:sadj-closable the result of @exr:ubd-closure-cc: the closure of $-i \frac{d}{dx}$ on $C_c^\infty(0, 1)$, which is not closed by @ex:ubd-cc-not-closed, is $-i \frac{d}{dx}$ on $H^1_0(0, 1)$.
 :::
 
 ::: exercise exr:sadj-real-spectrum {level=1}
@@ -24,7 +24,7 @@ Prove @prop:sadj-adjoint-graph. Show first that $J(x, y) = (-y, x)$ is unitary o
 :::
 
 ::: exercise exr:sadj-maximal {level=2}
-Prove @prop:sadj-maximal. Deduce that two different self-adjoint operators are never extensions of each other, and that the closure of $-i \frac{d}{dx}$ on $H^1_0(0, 1)$ is not self-adjoint.
+Prove @prop:sadj-maximal. Deduce that two different self-adjoint operators are never extensions of each other, and that the closure of $-i \frac{d}{dx}$ on $C_c^\infty(0, 1)$, which is $-i \frac{d}{dx}$ on $H^1_0(0, 1)$, is not self-adjoint.
 :::
 
 ::: exercise exr:sadj-neumann-domain {level=2}
@@ -107,6 +107,6 @@ In Mathlib an operator with a domain is a `LinearPMap`, written `E →ₗ.[ℂ] 
 ## Talk about it
 
 - A physicist writes "the momentum operator $p = -i \frac{d}{dx}$". Explain to a classmate why this does not yet define an operator on $L^2(0, 1)$, and what the choice of $\theta$ means for a particle on a ring.
-- Symmetric and self-adjoint are the same for matrices and for bounded operators. Discuss which step of the spectral theorem for matrices would fail for $A_0$ on $(0, 1)$.
+- Symmetric and self-adjoint are the same for matrices and for bounded operators. Discuss which step of the spectral theorem for matrices would fail for $A_c$ on $(0, 1)$.
 - In the limit circle case a classical particle reaches infinity in finite time. Discuss why quantum mechanics then needs a boundary condition at infinity, and what it could mean physically.
 - Project: compute Weyl's circles for $q(x) = -x^\gamma$ for several $\gamma$ between $1$ and $3$, and guess where the limit point case ends.
