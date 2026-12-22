@@ -10,7 +10,19 @@ A supercritical line that survives tends to infinity. Is its size at time $n$ of
 The ratios $W_n = Z_n / m^n$ for 60 simulated lines with Lotka's law. The lines that are alive after 60 generations are in colour, and the others in grey. The coloured paths move strongly in the first 20 generations and later become nearly level, each at its own height.
 :::
 
-But the limit can be $0$ on survival. Then $m^n$ is the wrong measure of the size. The theorem of this section says exactly when. Its condition is a little stronger than a finite mean.
+For one family of laws the law of $W$ is known exactly.
+
+::: example ex:brp-geometric-limit (The limit for geometric offspring)
+Let $p_k = (1 - r) r^k$ for $k \ge 0$, with $\frac12 < r < 1$. The mean is $m = \frac{r}{1 - r} > 1$, and $f(s) = \frac{1}{1 + m (1 - s)}$. As in @ex:brp-geometric we look at one divided by $1 - f$. Here $\frac{1}{1 - f(s)} = 1 + \frac{1}{m (1 - s)}$, and $n$ such steps give
+$$ \frac{1}{1 - f_n(s)} = 1 + \frac1m + \cdots + \frac{1}{m^{n-1}} + \frac{1}{m^n (1 - s)} . $$
+For $s = 0$ and $n \to \infty$ the right side tends to $\frac{m}{m - 1}$. So the line survives with probability $a = 1 - q = \frac{m - 1}{m}$, and $q = \frac1m$.
+
+Now let $u > 0$ and $s = e^{-u/m^n}$, so that $f_n(s) = \mathbb{E}[e^{-u W_n}]$. Then $m^n (1 - s) \to u$, and $W_n \to W$ gives
+$$ \mathbb{E}[e^{-uW}] = 1 - \frac{1}{1/a + 1/u} = q + (1 - q) \, \frac{a}{a + u} . $$
+The last fraction belongs to the exponential law with the mean $\frac1a$. These means determine the law, by the argument with polynomials for @prop:brp-yaglom. So $W = 0$ with probability $q$, and given survival $W$ is exponential with the mean $\frac{m}{m - 1}$. For $m = 2$, half of the lines die out, and a surviving line has a size of about $2^n$ times an exponential variable with the mean 2.
+:::
+
+But for other laws the limit can be $0$ on survival. Then $m^n$ is the wrong measure of the size. The theorem of this section says exactly when. Its condition is a little stronger than a finite mean.
 
 ::: theorem thm:brp-kesten-stigum (Kesten-Stigum theorem)
 Let $1 < m < \infty$, and let $\log^+ x = \max(\log x, 0)$ with $\log^+ 0 = 0$.

@@ -127,6 +127,14 @@ func TestPitfall(t *testing.T) {
 	}
 }
 
+func TestBinaryProgeny(t *testing.T) {
+	pr := Law{.25, 0, .75}.Progeny(7)
+	for i, w := range []float64{.25, .0469, .0176, .0082} {
+		near(t, "P(N=2k+1)", pr[2*i+1], w, 1e-4)
+	}
+	near(t, "sum", pr[1]+pr[3]+pr[5]+pr[7], .3227, 1e-4)
+}
+
 func TestTenFamilies(t *testing.T) {
 	want := map[int][]int{
 		1: {1, 1, 4, 8, 5, 1, 3, 4, 5, 6, 11, 24, 16, 7, 7, 2},

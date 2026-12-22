@@ -46,6 +46,12 @@ Let $x_i = \xi_i - 1$. By @eq:brp-hitting the event $N = n$ says that the partia
 
 The formula turns a question about a random time into one about a sum of $n$ independent variables. For Lotka's law it gives $\mathbb{P}(N = 1) = 0.498$, $\mathbb{P}(N = 2) = 0.105$ and $\mathbb{P}(N = 3) = 0.054$. The probability that a name has at most 100 bearers in all is $0.868$, and $q = 0.880$.
 
+::: example ex:brp-binary-progeny (No child or two)
+Let $p_2 = p$ and $p_0 = 1 - p$ with $0 < p < 1$. If $k$ members have two children, the line has $1 + 2k$ members in all, so $N$ is odd. For $n = 2k + 1$ the sum $S_n$ is $2k$ exactly when $k$ of the $n$ individuals have two children. So
+$$ \mathbb{P}(N = 2k + 1) = \frac{1}{2k + 1} \binom{2k + 1}{k} p^k (1 - p)^{k + 1} , \qquad k = 0, 1, 2, \ldots $$
+The factor $\frac{1}{2k + 1} \binom{2k + 1}{k} = 1, 1, 2, 5, 14, \ldots$ counts the family trees with $k$ pairs of children, where the older and the younger child are told apart: each such tree has the probability $p^k (1 - p)^{k+1}$. For $p = \frac34$ the first four probabilities are $0.2500$, $0.0469$, $0.0176$ and $0.0082$. Their sum $0.3227$ is already close to $q = \frac13$: a line that dies out does so early.
+:::
+
 ::: corollary cor:brp-borel (The Borel law)
 For Poisson offspring with the mean $m > 0$,
 $$ \mathbb{P}(N = n) = e^{-mn} \, \frac{(mn)^{n-1}}{n!} , \qquad n = 1, 2, \ldots $$
