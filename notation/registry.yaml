@@ -431,6 +431,8 @@ symbols:
         meaning: the Krull dimension of a ring A, the supremum of the lengths of the chains of prime ideals
       - scope: G7/04-dimension-of-varieties
         meaning: the dimension of a variety X, the length of a longest chain of irreducible closed subsets, and -1 for the empty set
+      - scope: G13/05-properties-of-morphisms
+        meaning: the dimension of a scheme
   - latex: '[.]_{\mathcal{.}\mathcal{.}}'
     meaning: the matrix of a linear map T in the basis B of its domain and the basis C of its target, as [T]_{\mathcal{C}\mathcal{B}}
     concept: matrix-of-map
@@ -3593,6 +3595,8 @@ symbols:
     local:
       - scope: N6/13-hausdorff
         meaning: the Hausdorff dimension dim_H E and the box-counting dimension dim_B E of a set E
+      - scope: G13/05-properties-of-morphisms
+        meaning: the largest dimension of a component of a scheme X that contains the point x, as dim_x X
   - latex: '\operatorname{Hom}(., .)'
     meaning: the space of linear maps from one space to another
     concept: hom-space
@@ -3680,6 +3684,9 @@ symbols:
     meaning: the codimension of a subspace
     concept: codimension
     volume: A2
+    local:
+      - scope: G13/05-properties-of-morphisms
+        meaning: the codimension of an irreducible closed subset Z of a scheme X, as codim(Z, X)
   # A2 Advanced Linear Algebra, Chapter 9
   - latex: '\sqrt{T}'
     meaning: the positive square root of a positive operator T
@@ -9077,6 +9084,8 @@ symbols:
     local:
       - scope: C5/08-mixture-models
         meaning: the soft count N_j of component j, the sum of its responsibilities
+      - scope: G13/05-properties-of-morphisms
+        meaning: the number of closed points of degree d over a finite field, as N_d
   - latex: '. \ast_{.} .'
     meaning: the amalgamated free product G_1 *_H G_2 of two groups over H
     concept: amalgamated-free-product
@@ -12219,6 +12228,20 @@ symbols:
   - latex: 'X_{\mathrm{red}}'
     meaning: the reduced closed subscheme of X with all points of X
     concept: reduced-induced-structure
+    volume: G13
+
+  # G13 Schemes, Chapter 5
+  - latex: 'X_\eta'
+    meaning: the generic fibre of a scheme X over an integral scheme with the generic point η
+    volume: G13
+  - latex: 'f_\eta'
+    meaning: the morphism that f induces on the generic fibres
+    volume: G13
+  - latex: 'X_V'
+    meaning: the preimage of an open set V of the base in X
+    volume: G13
+  - latex: 'f_V'
+    meaning: the restriction of f to the preimages of an open set V of the base
     volume: G13
   # N13 Harmonic Analysis, Chapter 2
   - latex: 'L^{p,q}(\mu)'

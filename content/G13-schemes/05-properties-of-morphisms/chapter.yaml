@@ -1,0 +1,5 @@
+title: Properties of schemes and of morphisms
+budget: 38
+concepts: [quasi-compact-morphism, affine-morphism, finite-type-morphism, finite-presentation-morphism, chevalley-theorem-images, finite-morphism-schemes, integral-morphism, quasi-finite-morphism, dimension-of-scheme, codimension-in-scheme, spreading-out, normal-scheme, normalization-of-scheme, zariski-main-theorem]
+figures: [g13-mph-opening, g13-mph-permanence, g13-mph-table, g13-mph-chevalley, g13-mph-finite, g13-mph-closed-points, g13-mph-semicontinuity, g13-mph-spreading, g13-mph-normalization]
+sources: [zariski1943, chevalley1955, grothendieck1964, grothendieck1966, ax1969, hartshorne1977, gortzwedhorn2010, vakil2025, stacksproject2026, mathlib2026]
