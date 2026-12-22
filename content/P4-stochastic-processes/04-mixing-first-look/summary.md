@@ -22,11 +22,12 @@ title: Summary
 | $\tau$ | a strong stationary time | @sec:mixt-sst |
 | $s(t)$ | the separation distance | @sec:mixt-sst |
 | $a(n, r)$ | the number of orders of $n$ cards with $r$ rising sequences | @sec:mixt-riffle |
-| $\langle f, g \rangle_\pi$ | the inner product with the weights $\pi$ | @sec:mixt-spectral |
-| $\lambda_j, f_j$ | the eigenvalues of $P$ and the orthonormal eigenfunctions | @sec:mixt-spectral |
+| $\langle f, g \rangle_\pi$ | the inner product of functions with the weights $\pi$ | @sec:mixt-spectral |
+| $\lambda_j$ | the eigenvalues of $P$ in decreasing order | @sec:mixt-spectral |
 | $\gamma, \gamma_*$ | the spectral gap and the absolute spectral gap | @sec:mixt-spectral |
 | $t_{\mathrm{rel}}$ | the relaxation time $1/\gamma_*$ | @sec:mixt-spectral |
 | $\pi_{\min}$ | the smallest value of $\pi$ | @sec:mixt-spectral |
 | $Q(A, B)$ | the stationary flow from $A$ to $B$ | @sec:mixt-conductance |
-| $\Phi(A), \Phi_*$ | the conductance of a set and of the chain | @sec:mixt-conductance |
-| $\mathcal{E}(f)$ | the mean squared change of $f$ in one step, times $\frac12$ | @sec:mixt-conductance |
+| $\Phi(A)$ | the conductance of a set of states | @sec:mixt-conductance |
+| $\Phi_*$ | the conductance of a chain | @sec:mixt-conductance |
+| $\mathcal{E}(f)$ | half the mean squared change of $f$ in one stationary step | @sec:mixt-conductance |

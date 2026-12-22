@@ -2342,7 +2342,7 @@ symbols:
     volume: P1
     local:
       - scope: P4/04-mixing-first-look
-        meaning: 'the conductance of a set A of states, the probability to leave A in one step from a stationary start in A; \Phi_* is the conductance of the chain'
+        meaning: the conductance of a set of states
       - scope: S22
         meaning: the area under the standard normal curve to the left of z
       - scope: D12
@@ -7748,6 +7748,24 @@ symbols:
     volume: P4
   - latex: '\Lambda_\omega'
     meaning: the random law of de Finetti's theorem
+    volume: P4
+  # P4 Chapter 4
+  - latex: '\bar d(.)'
+    meaning: the largest distance between the laws from two starts
+    volume: P4
+  - latex: 'a(n, r)'
+    meaning: the number of orders of n cards with r rising sequences
+    concept: riffle-shuffle
+    volume: P4
+  - latex: '\langle ., . \rangle_\pi'
+    meaning: the inner product of functions with the weights \pi
+    volume: P4
+  - latex: '\Phi_*'
+    meaning: the conductance of a chain
+    concept: chain-conductance
+    volume: P4
+  - latex: '\mathcal{E}(.)'
+    meaning: half the mean squared change of f in one stationary step
     volume: P4
   # C5 Data Analysis, Chapter 1
   - latex: 'D_s'
