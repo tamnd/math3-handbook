@@ -9576,7 +9576,7 @@ symbols:
     volume: A7
   - latex: '\operatorname{gr}_{.}(.)'
     meaning: the associated graded ring of A for an ideal I, the sum of the I^n/I^{n+1}
-    concept: adic-topology
+    concept: associated-graded-ring
     volume: A7
   - latex: '\operatorname{in}(.)'
     meaning: the initial form of an element a in the associated graded ring, its class in I^d/I^{d+1} for the largest d with a in I^d
