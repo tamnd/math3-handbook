@@ -1493,6 +1493,8 @@ symbols:
     local:
       - meaning: a natural transformation from a functor F to a functor G, as F => G
         scope: F6
+      - meaning: the convergence of a spectral sequence to its limit
+        scope: A10
       - meaning: parallel reduction of λ-terms, any set of redexes contracted at once
         scope: F7/01-untyped-lambda
       - meaning: the arrow of a sequent, with the formulas on the left and the formula on the right
@@ -11796,4 +11798,13 @@ symbols:
   - latex: '\operatorname{Br}(./.)'
     meaning: 'the group of the Brauer classes of k that L splits'
     concept: crossed-product-algebra
+    volume: A10
+  # A10 Homological Algebra, Chapter 8
+  - latex: 'Z_r^{p,q}'
+    meaning: 'the subobject of the first page at (p, q) that lives to page r'
+    concept: page-spectral-sequence
+    volume: A10
+  - latex: 'B_r^{p,q}'
+    meaning: 'the subobject of the first page at (p, q) that is a coboundary before page r'
+    concept: page-spectral-sequence
     volume: A10

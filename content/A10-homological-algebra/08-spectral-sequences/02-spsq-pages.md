@@ -74,7 +74,7 @@ The rounds of @sec:spsq-opening are the pages $E_0$, $E_1$, $E_2$ and $E_3$ of a
 | $\dim E_2$ | $1$ | $1$ | $0$ | $1$ | $1$ |
 | $\dim E_3$ | $0$ | $1$ | $0$ | $1$ | $0$ |
 
-Here $d_1\colon E_1^{0,0} \to E_1^{1,0}$ sends $x_0'$ to $y_1'$ and $x_0$ to $0$. The differential $d_2\colon E_2^{0,0} \to E_2^{2,-1}$ sends $x_0$ to $y_2$. From page $3$ on all differentials are $0$, since they would raise $p$ by at least $3$. So $E_\infty = E_3$. In terms of @eq:spsq-chain with $a = 1$, at the place $(0, 0)$ we have $\dim Z_1 = 2$, $\dim Z_2 = 1$ and $Z_3 = 0$, while $B_r = 0$. At $(2, -1)$ all $Z_r$ have dimension $1$, and $B_1 = B_2 = 0$, but $\dim B_3 = 1$.
+Here $d_1\colon E_1^{0,0} \to E_1^{1,0}$ sends $x_0'$ to $y_1'$ and $x_0$ to $0$. The differential $d_2\colon E_2^{0,0} \to E_2^{2,-1}$ sends $x_0$ to $y_2$. From page $3$ on all differentials are $0$, since they would raise $p$ by at least $3$. So $E_\infty = E_3$. In @eq:spsq-chain with $a = 1$, the cocycles at $(0, 0)$ have $\dim Z_1 = 2$, $\dim Z_2 = 1$ and $Z_3 = 0$. At $(2, -1)$ the coboundaries have $B_1 = B_2 = 0$ and $\dim B_3 = 1$.
 :::
 
 ::: check chk:spsq-pages

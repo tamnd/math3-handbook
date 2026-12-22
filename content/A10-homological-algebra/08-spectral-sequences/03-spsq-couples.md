@@ -64,27 +64,6 @@ Take $\ell = 2$ and let $C$ be $\mathbb{Z} \xrightarrow{4} \mathbb{Z}$ in the de
 So the Bockstein homomorphism does not see the group $\mathbb{Z}/4$, but the second page does. In general the pages find all torsion of order a power of $\ell$ (@exr:spsq-bockstein-torsion).
 :::
 
-::: algorithm alg:spsq-couple (Derived couple of finite groups)
-Input: an exact couple of finite abelian groups, each given by the table of its addition, with $i$, $j$ and $k$ as lists of values. Output: the derived couple in the same form.
-
-1. List the image of $i$, and keep for each element $y$ of it one $x$ with $ix = y$. The restricted table is $D'$.
-2. Compute $d = jk$. List its kernel, and divide the kernel into the cosets of its image. The table of the cosets is $E'$.
-3. Put $i'y = iy$, let $j'y$ be the coset of $jx$ for the stored $x$, and let $k'$ of a coset be $k$ of one of its elements.
-:::
-
-By @thm:spsq-derived-couple the choices in steps 1 and 3 do not matter. The program works for bigraded couples too, with one group for each $p$. This is its last step. The list `im[p]` contains the elements of $D'$ as elements of $D$, and `rep[p]` has one element of each coset. The tables `newD` and `newE` give the new numbers, and `at` reduces an index to the range of the $p$.
-
-```go file=examples/A10/spsq/couple.go region=derive
-for _, y := range im[p] {
-    x := back[p][y] // x lies in D[p+1], and i(x) = y
-    next.I[p] = append(next.I[p], newD[at(p-1)][c.I[p][y]])
-    next.J[p] = append(next.J[p], newE[at(p+1+c.Step)][c.J[at(p+1)][x]])
-}
-for _, e := range rep[p] {
-    next.K[p] = append(next.K[p], newD[at(p+1)][c.K[p][e]])
-}
-```
-
 ## Complexes over a field
 
 Over a field one can say more. Let $C$ be a complex of vector spaces of finite total dimension, with subcomplexes $C = F^sC \supseteq F^{s+1}C \supseteq \cdots \supseteq F^tC = 0$. The *layer* of an element $c \neq 0$ is the largest $p$ with $c \in F^pC$. A basis of $C$ is *adapted* if each $F^pC$ is spanned by the basis elements in it, and if each element of the basis lies in some $C^n$.
@@ -124,7 +103,7 @@ for i, w := range c.D {
 }
 ```
 
-The tests run this program and @alg:spsq-couple on $500$ random filtered complexes, and the dimensions of all pages agree. The elimination is the ordinary one, with a fixed order of the rows and columns. So one elimination contains all pages. This is special to fields.
+The elimination is the ordinary one, with a fixed order of the rows and columns. So one elimination contains all pages. This is special to fields. For finite abelian groups the file `couple.go` derives an exact couple step by step, as in @thm:spsq-derived-couple. The tests run both programs on $500$ random filtered complexes, and the dimensions of all pages agree.
 
 ::: check chk:spsq-couples
 1. Find the derived couple of a couple with $E = 0$. What is $i$ in this case?

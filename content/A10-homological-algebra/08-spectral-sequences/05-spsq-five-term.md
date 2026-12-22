@@ -39,6 +39,8 @@ $$ 0 \to E_\infty^{n,0} \to H^n \to E_\infty^{n-s,s} \to 0 $$
 is exact. Join these sequences for all $n$. The image of $H^n \to E_2^{n-s,s}$ is $E_\infty^{n-s,s} = \ker d_{s+1}$. The kernel of $E_2^{n+1,0} \to H^{n+1}$ is that of $E_2^{n+1,0} \to E_\infty^{n+1,0}$, which is $\operatorname{im} d_{s+1}$. The kernel of $H^n \to E_2^{n-s,s}$ is $E_\infty^{n,0}$, the image of $E_2^{n,0}$.
 :::
 
+@fig:spsq-two-rows shows the case $s = 2$.
+
 ::: figure fig:spsq-two-rows {fig=a10-spsq-two-rows width=0.95}
 A page with the rows $0$ and $2$. Only $d_3$ can be nonzero. The colored path is one part of the long exact sequence: from $E_2^{3,0}$ to $H^3$, to $E_2^{1,2}$, and by $d_3$ to $E_2^{4,0}$.
 :::
@@ -46,12 +48,12 @@ A page with the rows $0$ and $2$. Only $d_3$ can be nonzero. The colored path is
 ::: example ex:spsq-two-rows (From the answer to the page)
 A first quadrant spectral sequence of vector spaces over $K$ has two equal rows, $E_2^{p,0} \cong E_2^{p,2} \cong V^p$, and all other rows are $0$. Its limit is $H^0 = K$, and $H^n = 0$ for $n > 0$. What are the $V^p$?
 
-By @eq:spsq-two-rows with $s = 2$, as in @fig:spsq-two-rows, the group $E_2^{n,0} = V^n$ stands between $E_2^{n-3,2} = V^{n-3}$ and $H^n$. For $n = 0$ the sequence gives $V^0 \cong H^0 = K$. For $n = 1$ and $n = 2$ the group $V^{n-3}$ is $0$, so $V^n$ is a subspace of $H^n = 0$. For $n \geq 3$ the terms $H^{n-1}$ and $H^n$ are $0$, so $d_3\colon V^{n-3} \to V^n$ is an isomorphism. So
+By @eq:spsq-two-rows with $s = 2$ the group $E_2^{n,0} = V^n$ stands between $E_2^{n-3,2} = V^{n-3}$ and $H^n$. For $n = 0$ the sequence gives $V^0 \cong H^0 = K$. For $n = 1$ and $n = 2$ the group $V^{n-3}$ is $0$, so $V^n$ is a subspace of $H^n = 0$. For $n \geq 3$ the terms $H^{n-1}$ and $H^n$ are $0$, so $d_3\colon V^{n-3} \to V^n$ is an isomorphism. So
 $$ V^p \cong K \ \text{ for } \ p = 0, 3, 6, \dots , \qquad V^p = 0 \ \text{ for all other } p . $$
 Such a spectral sequence exists. By the last part of the proof of @prop:spsq-adapted, a direct sum of pairs $x \mapsto y$ and one single element gives it.
 :::
 
-This is a typical use. A known limit, here $0$ in all positive degrees, forces the differentials, and the differentials determine the page.
+So a known limit, here $0$ in all positive degrees, forces the differentials.
 
 ## Two columns, and a count
 

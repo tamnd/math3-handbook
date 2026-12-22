@@ -32,8 +32,6 @@ In part 1 the filtration has one step, from $0$ to $H^n$. Part 2 is $\lvert F^pH
 
 So over a field the dimensions of the limit page determine $H^n$ up to isomorphism.
 
-More structure can settle a case. Suppose that the spectral sequence is one of modules over the Gaussian integers $\mathbb{Z}[i]$, and that $H^1$ has two layers $\mathbb{Z}[i]/(1 + i)$. As abelian groups the layers are $\mathbb{Z}/2$. The group $\mathbb{Z}/4$ is not possible, since a multiplication by $i$ would be an endomorphism $x \mapsto cx$ of $\mathbb{Z}/4$ with $c^2 = -1 = 3$, and the squares in $\mathbb{Z}/4$ are $0$ and $1$. So $H^1 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/2$ as a group. As a module it can be $\mathbb{Z}[i]/(2)$ or $(\mathbb{Z}[i]/(1 + i))^2$, and the page does not decide.
-
 ## Products
 
 Many limits are rings, such as the cohomology of a group with the cup product. A graded ring $H$ has a *multiplicative filtration* if $F^pH^m \cdot F^{p'}H^n \subseteq F^{p+p'}H^{m+n}$. Then the product of $H$ induces a product of its layers.
