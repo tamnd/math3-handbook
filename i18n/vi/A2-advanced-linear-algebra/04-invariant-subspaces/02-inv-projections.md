@@ -1,7 +1,7 @@
 ---
 title: Phần bù và phép chiếu
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/02-inv-projections.md
-source_hash: "44b05d6d"
+source_hash: "e921e054"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một tổng trực tiếp $V = U \oplus W$ cắt mỗi vectơ thành một ph�
 
 ::: definition def:inv-complement (Phần bù)
 Cho $U$ là một không gian con của $V$. Một không gian con $W$ của $V$ là một **phần bù** của $U$ khi $V = U \oplus W$.
+:::
+
+::: lean def:inv-complement
 :::
 
 ::: theorem thm:inv-complement-exists (Phần bù tồn tại)
@@ -37,6 +40,9 @@ Cho $V = U \oplus W$. Mỗi vectơ tách theo đúng một cách thành $v = u +
 Một ánh xạ tuyến tính $P \colon V \to V$ là một **phép chiếu** khi $P^2 = P$.
 :::
 
+::: lean def:inv-projection
+:::
+
 ::: theorem thm:inv-projection-correspondence (Phép chiếu và phần bù)
 1. Cho $V = U \oplus W$, và cho $P$ là phép chiếu lên $U$ dọc theo $W$. Khi đó $P$ là một phép chiếu, với ảnh $U$ và hạt nhân $W$.
 2. Cho $P$ là một phép chiếu trên $V$. Khi đó $V = \operatorname{im} P \oplus \ker P$, và $P$ là phép chiếu lên $\operatorname{im} P$ dọc theo $\ker P$.
@@ -53,6 +59,9 @@ Vậy các phép chiếu trên $V$ tương ứng với các cặp $(U, W)$ với
 3. $(I - P)^2 = I - 2P + P^2 = I - P$. Tiếp theo, $(I - P)v = v$ với $v$ thuộc $\ker P$, và $(I - P)v = v - Pv$ thuộc $\ker P$ theo phần 2, nên ảnh của $I - P$ là $\ker P$. Cuối cùng, $(I - P)v = 0$ đúng khi $Pv = v$, và điều này đúng khi $v$ thuộc $\operatorname{im} P$.
 
 Phần 1 và 2 xây dựng một phép chiếu từ một cặp và một cặp từ một phép chiếu. Mỗi cách xây dựng đảo ngược cách kia, nên tương ứng là một đối một.
+:::
+
+::: lean thm:inv-projection-correspondence
 :::
 
 @fig:inv-projection-pair cho thấy hai phép chiếu: $v = Pv + (I - P)v$ là cách tách của $v$ theo $U \oplus W$.

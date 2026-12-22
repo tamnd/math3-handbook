@@ -1,7 +1,7 @@
 ---
 title: Bước đầu về sự trộn
 source: content/P4-stochastic-processes/04-mixing-first-look/index.md
-source_hash: "8bda8dae"
+source_hash: "c550e1a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,4 +29,4 @@ Sau chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ P1 bạn cần [[total-variation-distance|khoảng cách biến phân toàn phần]], [[coupling|ghép cặp]] và bất đẳng thức ghép cặp (Chương 13). Bạn cũng cần các [[reversible-chain|xích khả nghịch]] và định lý hội tụ cho các xích hữu hạn (Chương 12). Từ P3 bạn cần [[filtration|bộ lọc]] và [[stopping-time|thời điểm dừng]] (Chương 10). Từ A1 bạn cần định lý phổ cho ma trận đối xứng và [[rayleigh-quotient|thương Rayleigh]] (Chương 12). Từ Chương 2 của cuốn sách này bạn cần các phân phối $\mathbb{P}_x$ và các thời điểm chạm.
+Từ P1 bạn cần [[total-variation-distance|khoảng cách biến phân toàn phần]], [[coupling|ghép cặp]] và bất đẳng thức ghép cặp (Chương 12). Bạn cũng cần các [[reversible-chain|xích khả nghịch]] và định lý hội tụ cho các xích hữu hạn (Chương 12). Từ P3 bạn cần [[filtration|bộ lọc]] và [[stopping-time|thời điểm dừng]] (Chương 10). Từ A1 bạn cần định lý phổ cho ma trận đối xứng và [[rayleigh-quotient|thương Rayleigh]] (Chương 12). Từ Chương 2 của cuốn sách này bạn cần các phân phối $\mathbb{P}_x$ và các thời điểm chạm.

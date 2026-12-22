@@ -22,6 +22,9 @@ The structure `CategoryStruct` holds the data: the morphisms, the identities and
 Let `C : Type u` be a type. A [[category|category]] on `C` in Mathlib is an instance of the class `Category.{v} C`. It gives a type `X ⟶ Y : Type v` of morphisms for all objects `X` and `Y`, and an identity `𝟙 X : X ⟶ X`. It also gives a composite `f ≫ g : X ⟶ Z` for `f : X ⟶ Y` and `g : Y ⟶ Z`. The axioms `id_comp`, `comp_id` and `assoc` say that $f \circ 1_X = f$, $1_Y \circ f = f$ and $h \circ (g \circ f) = (h \circ g) \circ f$.
 :::
 
+::: lean def:ctml-category
+:::
+
 The composite `f ≫ g` is the book's $g \circ f$, written in the order of the arrows: first $f$, then $g$. This is the notation $f \gg g$ of the front matter. The long arrow `⟶` of morphisms differs from the arrow `→` of function types. The composite `≫` associates to the right, so `f ≫ g ≫ h` means `f ≫ (g ≫ h)`. Each axiom has the default proof `by cat_disch`, a tactic of @sec:ctml-automation, so an instance may leave the axioms out when the tactic proves them. @fig:ctml-notation sets the notation of the book against the notation of Lean.
 
 ::: figure fig:ctml-notation {fig=f6-ctml-notation width=0.95}
@@ -67,6 +70,9 @@ Let `α` be a preorder. In the category `Preorder.smallCategory α`, there is a 
 
 ::: proof
 The function `homOfLE` sends a proof of `U ≤ V` to a morphism, and `leOfHom` sends a morphism to a proof. A morphism is a proof of `U ≤ V` inside two wrappers. Two proofs of a proposition are equal in Lean, so two morphisms are equal, and Mathlib records this as the instance `Preorder.subsingleton_hom`.
+:::
+
+::: lean prop:ctml-preorder-thin
 :::
 
 ```lean

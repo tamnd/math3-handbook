@@ -8,6 +8,9 @@ A $k$-linear map $f : V^k \to W$ is symmetric if $f(v_{\sigma(1)}, \dots, v_{\si
 Let $V$ be a vector space over $F$ and $k \ge 1$. A **symmetric power** $S^k V$ is a vector space with a symmetric $k$-linear map $V^k \to S^k V$, written $(v_1, \dots, v_k) \mapsto v_1 v_2 \cdots v_k$. It has this universal property: for every vector space $W$ and every symmetric $k$-linear map $f : V^k \to W$ there is exactly one linear map $L : S^k V \to W$ with $L(v_1 \cdots v_k) = f(v_1, \dots, v_k)$ for all $v_1, \dots, v_k$. We set $S^0 V = F$.
 :::
 
+::: lean def:wedge-symmetric-power
+:::
+
 The construction is the one of @prop:wedge-construction with another subspace: $S^k V$ is the quotient of $V^{\otimes k}$ by the span of the differences $\cdots \otimes v_i \otimes \cdots \otimes v_j \otimes \cdots - \cdots \otimes v_j \otimes \cdots \otimes v_i \otimes \cdots$, where the dots stand for the same vectors on both sides. The proof is the same, and @exr:wedge-symmetric-construction asks you to write it out. In $S^k V$ the factors commute, so a product of basis vectors depends only on how many times each $e_i$ appears. For $a = (a_1, \dots, a_n)$ with $a_i \ge 0$ we write $e^a = e_1^{a_1} \cdots e_n^{a_n}$ for the product with $a_i$ factors $e_i$.
 
 ::: theorem thm:wedge-symmetric-basis (Basis of the symmetric power)

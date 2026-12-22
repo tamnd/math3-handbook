@@ -1,7 +1,7 @@
 ---
 title: Định lý Schur
 source: content/A2-advanced-linear-algebra/09-spectral/01-spec-schur.md
-source_hash: "f684a15e"
+source_hash: "62b7ed23"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Cho $T$ là một toán tử trên một không gian tích trong phức hữu h�
 
 ::: proof
 Theo @thm:inv-triangularization, $V$ có một cơ sở $v_1, \dots, v_n$ trong đó ma trận của $T$ là tam giác trên. Điều này có nghĩa là mỗi không gian con $V_j = \operatorname{span}(v_1, \dots, v_j)$ bất biến dưới $T$. Áp dụng quá trình Gram-Schmidt (@alg:cip-gram-schmidt) cho $v_1, \dots, v_n$. Nó cho một cơ sở trực chuẩn $e_1, \dots, e_n$ với $\operatorname{span}(e_1, \dots, e_j) = V_j$ với mỗi $j$. Khi đó $Te_j$ nằm trong $TV_j \subseteq V_j$, nên $Te_j$ là một tổ hợp của $e_1, \dots, e_j$. Do đó ma trận của $T$ trong cơ sở $e$ là tam giác trên. Với một ma trận $A$, lấy $T$ là ánh xạ $x \mapsto Ax$ của $\mathbb{C}^n$, và cho $Q$ có các cột $e_1, \dots, e_n$. Khi đó $Q$ là unita và $Q^*AQ$ là tam giác trên.
+:::
+
+::: lean thm:spec-schur
 :::
 
 Chứng minh chỉ dùng cờ $V_1 \subset \dots \subset V_n$ của @def:inv-flag. Quá trình Gram-Schmidt giữ nguyên mỗi không gian con của cờ, và một cờ bất biến cho một ma trận tam giác trong mọi cơ sở khớp với nó.

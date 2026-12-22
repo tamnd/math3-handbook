@@ -1,7 +1,7 @@
 ---
 title: Dãy khớp
 source: content/A2-advanced-linear-algebra/02-quotients/06-quo-exact-sequences.md
-source_hash: "db34a0aa"
+source_hash: "7a1709fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các định lý của chương này so sánh hạt nhân và ảnh dọc theo c
 Một dãy các ánh xạ tuyến tính
 $$ V_0 \xrightarrow{f_1} V_1 \xrightarrow{f_2} V_2 \to \cdots \xrightarrow{f_n} V_n $$
 là một **dãy khớp** nếu $\operatorname{im} f_i = \ker f_{i+1}$ với mọi $i$ từ 1 đến $n - 1$. Một **dãy khớp ngắn** là một dãy khớp $0 \to U \xrightarrow{f} V \xrightarrow{g} W \to 0$.
+:::
+
+::: lean def:quo-exact-sequence
 :::
 
 Trong một dãy khớp ngắn, các ánh xạ không ghi nhãn là các ánh xạ không. Tính khớp tại $U$ nói rằng $\ker f = 0$, nên $f$ là đơn ánh. Tính khớp tại $W$ nói rằng $\operatorname{im} g = W$, nên $g$ là toàn ánh. Tính khớp tại $V$ nói rằng $\operatorname{im} f = \ker g$. Vậy $V$ chứa một bản sao $f(U)$ của $U$, và theo @thm:quo-first-isomorphism, không gian thương $V/f(U)$ là một bản sao của $W$.
@@ -47,6 +50,9 @@ Nếu $0 \to U \to V \to W \to 0$ là khớp và $V$ hữu hạn chiều, thì $
 
 ::: proof
 Theo @prop:quo-split, $V = f(U) \oplus s(W)$, và $f$ và $s$ là đơn ánh, nên các số chiều cộng lại (@thm:dimension-of-sum).
+:::
+
+::: lean cor:quo-alternating-sum
 :::
 
 @fig:quo-exact-bars vẽ hệ quả này thành các thanh có độ dài 2, 5 và 3. Với một dãy khớp dài hơn $0 \to V_1 \to \cdots \to V_n \to 0$ gồm các không gian hữu hạn chiều, quy tắc trở thành $\sum_i (-1)^i \dim V_i = 0$ (@exr:quo-alternating-proof). Định lý hạng và số khuyết là trường hợp $0 \to \ker T \to V \to \operatorname{im} T \to 0$.

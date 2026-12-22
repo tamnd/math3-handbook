@@ -14,6 +14,9 @@ The rules of @prop:tp-map-product give $z \cdot (z' \cdot t) = (zz') \cdot t$, a
 The **complexification** of a real vector space $V$ is the complex vector space $V_{\mathbb{C}} = \mathbb{C} \otimes_{\mathbb{R}} V$, with the product by complex scalars above. The complexification of a real linear map $T : V \to W$ is $T_{\mathbb{C}} = \mathrm{id}_{\mathbb{C}} \otimes T : V_{\mathbb{C}} \to W_{\mathbb{C}}$.
 :::
 
+::: lean def:tp-complexification
+:::
+
 The map $T_{\mathbb{C}}$ is complex linear: $T_{\mathbb{C}}$ and $m_z \otimes \mathrm{id}$ commute, because both composites are $m_z \otimes T$ by @prop:tp-map-product.
 
 ::: proposition prop:tp-complex-basis (Vectors and bases of $V_{\mathbb{C}}$)

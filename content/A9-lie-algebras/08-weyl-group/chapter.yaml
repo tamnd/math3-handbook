@@ -1,0 +1,5 @@
+title: The Weyl group
+budget: 30
+concepts: [weyl-group, simple-reflection, weyl-group-length, longest-element, root-system-coxeter-number]
+figures: [a9-wgrp-opening, a9-wgrp-b2-chambers, a9-wgrp-g2-chambers, a9-wgrp-cayley-a2, a9-wgrp-length-a3, a9-wgrp-permutohedron, a9-wgrp-inversions, a9-wgrp-gallery, a9-wgrp-longest, a9-wgrp-coxeter-element-a2]
+sources: [weyl1925, coxeter1934, bourbaki1968, humphreys1972, humphreys1990, armstrong2009, hawkins2000, mathlib2026]
