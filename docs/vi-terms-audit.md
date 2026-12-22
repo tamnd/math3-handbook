@@ -2894,7 +2894,7 @@ The N9 front matter chose these words. The registry has no N9 concepts yet; it g
 
 ### 5.18 Algebraic geometry (G7)
 
-G7 Chapters 1 and 2 chose these words. The volume writes afin, as P3 Chapter 8 does.
+G7 Chapters 1 to 4 chose these words. The volume writes afin, as P3 Chapter 8 does.
 
 | English | Vietnamese |
 |---|---|
@@ -2925,3 +2925,13 @@ G7 Chapters 1 and 2 chose these words. The volume writes afin, as P3 Chapter 8 d
 | quadric; vertex; double line; twisted cubic | mặt bậc hai; đỉnh; đường thẳng kép; đường bậc ba xoắn |
 | points in general linear position | các điểm ở vị trí tổng quát tuyến tính |
 | rational normal curve; division ring; Fano plane | đường cong hữu tỉ chuẩn tắc; vành chia; mặt phẳng Fano |
+| dimension of a variety; pure dimension; codimension | số chiều của đa tạp; số chiều thuần; đối chiều |
+| chain; maximal chain | xích; xích cực đại |
+| finite morphism; with finite fibres | cấu xạ hữu hạn; "có các thớ hữu hạn" |
+| projection from a point | phép chiếu từ một điểm |
+| fibre; theorem on the dimension of fibres; general fibre | thớ; định lý về số chiều của thớ; thớ tổng quát |
+| constructible set; determinantal variety; incidence variety | tập xây dựng được; đa tạp định thức; đa tạp liên thuộc |
+| complete intersection; set-theoretic complete intersection | giao đầy đủ; giao đầy đủ theo nghĩa tập hợp |
+| separating transcendence basis; perfect field | cơ sở siêu việt tách; trường hoàn chỉnh |
+| lying over; height (of a prime) | tính nằm trên; độ cao |
+| strictly upper triangular; leading coefficient; monic | tam giác trên chặt; hệ số cao nhất; monic |
