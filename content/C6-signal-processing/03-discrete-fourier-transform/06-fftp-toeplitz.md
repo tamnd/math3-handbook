@@ -96,6 +96,6 @@ T. F. Chan proposed the circulant matrix that is nearest to $T_N$ in the Frobeni
 
 ::: check chk:fftp-toeplitz
 1. Is every circulant matrix a Toeplitz matrix? Is the product of two circulant matrices circulant?
-2. Let $t[0] = 2$, $t[\pm 1] = -1$ and all other $t[k] = 0$. Find $\hat t$. Which hypothesis of @thm:fftp-circulant-preconditioner fails, and what is $C_N \cdot (1, \dots, 1)$?
-3. Let $t[k] = 0$ for $\lvert k \rvert > K$. How many eigenvalues of $C_N^{-1} T_N$ can differ from 1, for $N > 2K$?
+2. Let $t[0] = 2$, $t[\pm 1] = -1$ and all other $t[k] = 0$. Find $\hat t$. Which hypothesis of @thm:fftp-circulant-preconditioner fails, and what is $C_N \cdot (1, \dots, 1)$ for $N \ge 3$?
+3. Let $t$ be as in the theorem, with $t[k] = 0$ for $\lvert k \rvert > K$. How many eigenvalues of $C_N^{-1} T_N$ can differ from 1, for $N > 2K$?
 :::

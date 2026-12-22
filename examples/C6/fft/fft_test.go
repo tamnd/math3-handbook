@@ -116,7 +116,7 @@ func TestCounts(t *testing.T) {
 		}
 	}
 	for _, c := range [][3]int{
-		{MixedCount(1000), 26000, 0}, {MixedCount(1009), 1018081, 0}, {BluesteinCount(1009), 26594, 0},
+		{MixedCount(1000), 26000, 0}, {MixedCount(1009), 1018081, 0}, {BluesteinCount(1009), 26594, 0}, {2*MixedCount(2048) + 2048 + 2*1009, 135138, 0},
 		{MixedCount(1024), 29696, 0}, {MixedCount(199), 39601, 0}, {BluesteinCount(199), 5518, 0},
 		{MixedCount(360), 7920, 0}, {MixedCount(12), 108, 0}, {MixedCount(1008), 27216, 0}, {SplitRadixCount(1024), 34824, 0}, {Radix2Count(1024), 40976, 0},
 	} {
@@ -462,7 +462,7 @@ func TestRounding(t *testing.T) {
 	near(t, "2^16", RoundingBound(16, u, u), 4.6e-6, 5e-9)
 	near(t, "constant", RoundingBound(1, u, u)/u, 2+2*math.Sqrt2, 1e-5)
 	eta := 16 * (1 + 4*math.Sqrt2) * u
-	near(t, "the other constant", eta/(1-eta), 6.4e-6, 6e-8)
+	near(t, "the other constant", eta/(1-eta), 6.35e-6, 5e-9)
 	near(t, "2^20 in double precision", RoundingBound(20, math.Ldexp(1, -53), math.Ldexp(1, -53)), 1.07e-14, 5e-17)
 	for s := 4; s <= 16; s++ {
 		if e := SingleError(1<<s, 1); e > RoundingBound(s, u, u) {
@@ -471,6 +471,11 @@ func TestRounding(t *testing.T) {
 	}
 	near(t, "error at 2^16", SingleError(1<<16, 1), 1.6e-7, 5e-9)
 	near(t, "error at 2^4", SingleError(16, 1), 7.5e-8, 5e-10)
+	tone := make([]complex64, 1<<16)
+	for n := range tone {
+		tone[n] = complex64(cmplx.Conj(root(n, 1<<16)))
+	}
+	near(t, "bin 5 of the tone at bin 1", cmplx.Abs(complex128(Single32(tone)[5])), 3.64e-4, 5e-6)
 	for k := range 1 << 15 {
 		w := root(k, 1<<16)
 		if cmplx.Abs(complex128(complex64(w))-w) > u {

@@ -35,7 +35,7 @@ are an orthonormal basis of $\mathbb{R}^N$. For example, with $e_k$ for the vect
 
 Let $Q$ be the orthogonal matrix with these rows, and $Z = \frac1\sigma Qx$. By @lem:fftp-rotation the entries of $Z$ are independent and standard normal. Call them $A_0$, $A_{N/2}$, $A_k$ and $B_k$ in the order of @eq:fftp-real-basis. Then $X[0] = \sigma \sqrt N A_0$, $X[\frac N2] = \sigma \sqrt N A_{N/2}$ and $X[k] = \sigma \sqrt{\frac N2}\, (A_k - i B_k)$. So
 $$ I[0] = \sigma^2 A_0^2 , \qquad I[\tfrac N2] = \sigma^2 A_{N/2}^2 , \qquad I[k] = \frac{\sigma^2}{2} \big( A_k^2 + B_k^2 \big) . $$ {#eq:fftp-ordinates}
-Different ordinates use different entries of $Z$, and (a) follows from @prop:jd-functions-independent. The sum $A_k^2 + B_k^2$ has the law $\chi^2(2)$, which is the exponential law with the mean 2 (@def:cl-chi-squared). Half of it has the mean 1. This gives (b), with the variance from @prop:cl-exponential-moments, and (c) with the mean 1 and the variance 2 of $\chi^2(1)$.
+Different ordinates use different entries of $Z$, and functions of separate groups of independent variables are independent (@sec:salg-probability). This is (a). The sum $A_k^2 + B_k^2$ has the law $\chi^2(2)$, which is the exponential law with the mean 2 (@def:cl-chi-squared). Half of it has the mean 1. This gives (b), with the variance from @prop:cl-exponential-moments, and (c) with the mean 1 and the variance 2 of $\chi^2(1)$.
 :::
 
 The number $N$ does not appear in the law of (b). A record that is 16 times longer has 16 times as many ordinates, and each of them is as uncertain as before: its standard deviation equals its mean. A longer record does not make the spectrum of noise smoother (@fig:fftp-periodogram).
@@ -49,7 +49,7 @@ Let $x[0], \dots, x[KN - 1]$ be independent with the law $\mathcal{N}(0, \sigma^
 :::
 
 ::: proof
-The segments have no sample in common, so $I_0[k], \dots, I_{K-1}[k]$ are independent, each with the mean $\sigma^2$ and the variance $\sigma^4$ by @thm:fftp-periodogram. The variance of the sum is $K\sigma^4$ by @thm:variance-of-sum, and the factor $\frac1K$ gives $\frac{\sigma^4}{K}$. By @eq:fftp-ordinates $\frac{2K}{\sigma^2} P[k]$ is a sum of $2K$ squares of independent standard normal variables.
+The segments have no sample in common, so by the same fact $I_0[k], \dots, I_{K-1}[k]$ are independent, each with the mean $\sigma^2$ and the variance $\sigma^4$ by @thm:fftp-periodogram. The variance of the sum is $K\sigma^4$ by @thm:variance-of-sum, and the factor $\frac1K$ gives $\frac{\sigma^4}{K}$. By @eq:fftp-ordinates $\frac{2K}{\sigma^2} P[k]$ is a sum of $2K$ squares of independent standard normal variables.
 :::
 
 With a window the samples at the ends of each segment hardly count. So Welch proposed in 1967 to let the segments overlap. **Welch's method** is the mean of the periodograms of overlapping segments, each with a window.
@@ -88,7 +88,7 @@ White noise with $\sigma = 1$. Left: the periodogram of 256 samples. Middle: of 
 
 ## Is there a tone?
 
-A pure tone of the amplitude $A$ at a bin $k$ with $0 < k < \frac N2$ raises the mean of $I[k]$ by $\frac{A^2 N}{4}$. This term grows with $N$, and the noise does not. So a longer record does help to find a tone. But how high must a peak be? A single ordinate exceeds $3.00\, \sigma^2$ with the probability $0.05$. Among 511 ordinates some will do so almost surely, so we must ask for the largest one.
+A pure tone of the amplitude $A$ at a bin $k$ with $0 < k < \frac N2$ raises the mean of $I[k]$ by $\frac{A^2 N}{4}$. This term grows with $N$, and the noise does not. So a longer record does help to find a tone. But how high must a peak be? A single ordinate exceeds $3.00\, \sigma^2$ with the probability $0.05$. Among 511 ordinates some will do so almost certainly, so we must ask for the largest one.
 
 ::: proposition prop:fftp-largest-ordinate (The largest ordinate)
 Let $x$ be as in @thm:fftp-periodogram, let $m = \frac N2 - 1 \ge 1$, and let $\sigma^2$ be known. For $s \ge 0$,

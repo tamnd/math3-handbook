@@ -23,10 +23,10 @@ Divide by $N$. The last term becomes an integer and contributes the factor 1. Th
 The factors $e^{-2\pi i n_1 k_2/N}$ are the [twiddle factors]{.idx}. The theorem does not ask that $N_1$ and $N_2$ have no common divisor, so it splits $1024$ and $9$ as well as $12$. Forget the twiddle factors, and you get two sets of transforms with no relation between them: the result is wrong for all $N_1, N_2 \ge 2$. @thm:fagr-fft is the case $N_1 = 2$. @fig:fftp-factoring shows the two orders for $N = 12$.
 
 ::: figure fig:fftp-factoring {fig=c6-fftp-factoring width=0.95}
-The indices for $N = 12 = 3 \cdot 4$. Left: the time $n = n_1 + 3n_2$. Each row is transformed, with length 4. Middle: the exponents $n_1 k_2$ of the twiddle factors $e^{-2\pi i n_1 k_2/12}$. Right: the bins $k = k_2 + 4k_1$ after the transforms of the columns, with length 3.
+The indices for $N = 12 = 3 \cdot 4$. Left: the time $n = n_1 + 3n_2$. Each row is transformed, with length 4. Middle: the exponents $n_1 k_2$ of the twiddle factors $e^{-2\pi i n_1 k_2/12}$. Right: the bins $k = k_2 + 4k_1$ after the transforms of the columns, with length 3. Shaded: one row, and one column of the result.
 :::
 
-In the figure the time runs down the columns, and the bins run along the rows. Every fast transform has such a change of order.
+In the figure the time runs down the columns, and the bins run along the rows.
 
 ::: example ex:fftp-length-six (Length 6 from lengths 2 and 3)
 Let $x = (0, 1, 2, 3, 4, 5)$, $N_1 = 2$ and $N_2 = 3$. The even samples $(0, 2, 4)$ have the transform $E = (6, -3 + \sqrt3\, i, -3 - \sqrt3\, i)$. The odd samples are larger by 1, so only the entry at bin 0 changes: $O = (9, -3 + \sqrt3\, i, -3 - \sqrt3\, i)$.
@@ -45,7 +45,7 @@ The transforms of length $N_2$ can be split again, and so on down to the primes.
 ::: algorithm alg:fftp-mixed (Mixed-radix transform)
 Input: $x[0], \dots, x[N-1]$ with $N \ge 1$.
 
-1. let $p$ be the smallest prime factor of $N$; if $N$ is $1$ or prime, return the sums @eq:fftp-dft
+1. if $N$ is $1$ or prime, return the sums @eq:fftp-dft; let $p$ be the smallest prime factor of $N$
 2. $m \leftarrow N/p$
 3. for $a = 0, \dots, p - 1$: transform $x[a], x[a + p], \dots, x[a + p(m-1)]$ by this algorithm, result $Y_a$
 4. for $k = 0, \dots, m - 1$
@@ -96,7 +96,7 @@ Then $X[k] = E[k] + e^{-2\pi i k/N}\, O[k]$ and $X[k + \frac N2] = E[k] - e^{-2\
 
 You prove this in @exr:fftp-real. One complex transform of half the length and of the order $N$ further operations are enough.
 
-For powers of 2 the count can fall further. Count real operations, with six for a complex product and two for a complex sum. The radix-2 transform with $\frac N2 \log_2 N$ products and $N \log_2 N$ sums has $5N \log_2 N$ of them, which is $51200$ for $N = 1024$. Some products are with $1$ or $-i$ and need no work, and those with $\frac{\pm 1 \pm i}{\sqrt2}$ need four operations. With these savings radix 2 needs $5N \log_2 N - 10N + 16$ operations, here $40976$.
+For powers of 2 the count can fall further. Count real operations, with six for a complex product and two for a complex sum. The radix-2 transform with $\frac N2 \log_2 N$ products and $N \log_2 N$ sums has $5N \log_2 N$ of them, which is $51200$ for $N = 1024$. Some products are with $1$ or $-i$ and need no work, and those with $\frac{\pm 1 \pm i}{\sqrt2}$ need four operations. With these savings radix 2 needs $5N \log_2 N - 10N + 16$ operations for $N \ge 4$, here $40976$.
 
 The [split radix]{.idx} transform splits the even samples off as one part and the odd samples as two parts of length $\frac N4$. It needs $4N \log_2 N - 6N + 8$ operations for $N = 2^t \ge 2$ [@duhamelhollmann1984]. For $N = 1024$ this is $34824$, less by 15 percent than radix 2 with the same savings. The derivation is @exr:fftp-split-radix.
 

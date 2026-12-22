@@ -25,7 +25,7 @@ Let $w$ be a window function of length $N$.
 $$ \hat r(\omega) = \sum_{n=0}^{N-1} e^{-in\omega} = e^{-i\omega (N-1)/2}\, \frac{\sin(N\omega/2)}{\sin(\omega/2)} , $$ {#eq:fftp-kernel}
 with the value $N$ at the multiples of $2\pi$.
 
-(c) Let $x[n] = A e^{2\pi i pn/N}$ for $0 \le n < N$, with a position $p \in [0, N)$. If $p$ is an integer, then $X[p] = AN$ and all other $X[k]$ are $0$. If $p$ is not an integer, then for every $k$
+(c) Let $x[n] = A e^{2\pi i pn/N}$ for $0 \le n < N$, with $A \ne 0$ and a position $p \in [0, N)$. If $p$ is an integer, then $X[p] = AN$ and all other $X[k]$ are $0$. If $p$ is not an integer, then for every $k$
 $$ \lvert X[k] \rvert = \lvert A \rvert\, \frac{\lvert \sin \pi p \rvert}{\lvert \sin(\pi (k - p)/N) \rvert} > 0 . $$ {#eq:fftp-leak}
 :::
 
@@ -68,20 +68,20 @@ The table has four measures for all five windows at $N = 64$. The width is the d
 | Blackman | 6 | $-58.11$ dB | $-1.10$ dB | 1.73 |
 | Kaiser, $\beta = 8.6$ | 5.83 | $-63.37$ dB | $-1.11$ dB | 1.72 |
 
-The decibels are relative to $\hat w(0)$. Every row pays for low side lobes with a wide main lobe. The Kaiser window has a parameter for this exchange: a larger $\beta$ lowers the side lobes and widens the main lobe.
+The decibels are relative to $\hat w(0)$. Every row after the first pays for low side lobes with a wide main lobe. The Kaiser window has a parameter for this exchange: a larger $\beta$ lowers the side lobes and widens the main lobe.
 
 ::: example ex:fftp-weak-tone (A weak tone beside a strong one)
-Add to the tone of 440 Hz a tone of 550 Hz with the amplitude $0.01$, which is $-40$ dB relative to the first. It has the position $70.4$. Without a window, the strong tone by itself gives $0.0200$ at bin 70, twice the weak tone. In @fig:fftp-weak-tone the sum shows $0.0125$ at bin 70 and $0.0237$ at bin 71. This is a small step in a smooth slope, not a peak.
+Add to the tone of 440 Hz a tone of 550 Hz with the amplitude $0.01$, which is $-40$ dB relative to the first. It has the position $70.4$. Without a window, the strong tone by itself gives $0.0200$ at bin 70, twice the weak tone. In @fig:fftp-weak-tone the sum shows $0.0125$ at bin 70 and $0.0237$ at bin 71. There is a dip at bin 70 and a bump at bin 71, but the bump is lower than the leakage at bin 67.
 
 With the Hann window the strong tone leaks only $0.00011$ into bin 70. The sum shows $0.0091$ there, which is $-40.8$ dB, and at the bins 65 and 75 the values are $0.0004$ and $0.0001$. The weak tone stands free. Its amplitude reads a little low because $70.4$ is not a bin.
 :::
 
 ::: figure fig:fftp-weak-tone {fig=c6-fftp-weak-tone width=1}
-The tones of @ex:fftp-weak-tone in 1024 samples: the amplitudes at the bins 40 to 90 in decibels relative to the amplitude 1. Hollow dots and dashed line: rectangular window. Filled dots and solid line: Hann window. The weak tone at the position $70.4$ (dotted line) shows only with the Hann window.
+The tones of @ex:fftp-weak-tone in 1024 samples: the amplitudes at the bins 40 to 90 in decibels relative to the amplitude 1. Hollow dots and dashed line: rectangular window. Filled dots and solid line: Hann window. The weak tone at the position $70.4$ (dotted line) stands out only with the Hann window.
 :::
 
 ::: pitfall pit:fftp-periodic-window (Two forms of each window)
-Many programs return $\frac12 - \frac12 \cos \frac{2\pi n}{N-1}$ when you ask for a Hann window of length $N$. That form is symmetric in the record and is made for filters. In a spectrum it breaks @prop:fftp-cosine-windows: the constant 1 with $N = 64$ gives $-45.2$ dB at bin 2 relative to bin 0, where the periodic form gives $0$. Look for an option with a name like `periodic`.
+Many programs return $\frac12 - \frac12 \cos \frac{2\pi n}{N-1}$ when you ask for a Hann window of length $N$. That form is symmetric in the record and is made for filters. In a spectrum it breaks @prop:fftp-cosine-windows: the constant 1 with $N = 64$ gives $-45.2$ dB at bin 2 relative to bin 0, where the periodic form gives the value $0$ itself. Look for an option with a name like `periodic`.
 :::
 
 ::: check chk:fftp-windows
