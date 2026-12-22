@@ -80,7 +80,7 @@ Let $X$ be a compact Riemann surface of genus $g$.
 
 G4 states de Rham's theorem without proof. We use it for the dimension of $H^1(X)$ and for the existence of a closed form with given periods, and nowhere else in the existence proofs.
 
-So the topology of $X$ alone fixes the number of holomorphic differentials. The genus $0$ gives $\Omega(\mathbb{P}^1) = 0$, and a torus has $\Omega = \mathbb{C} \, dz$. On the surface of $y^2 = x^5 - 1$ the forms $dx/y$ and $x \, dx/y$ are a basis of $\Omega(X)$. The surface $X_{a, b}$ of @ex:hodg-l-shape has a holomorphic differential that is not a multiple of $dz$, although no formula shows it. In general the $g$ differentials $x^k \, dx/y$, $0 \le k \le g - 1$, are a basis on a hyperelliptic surface, since they are independent.
+So the topology of $X$ fixes the number of holomorphic differentials. The genus $0$ gives $\Omega(\mathbb{P}^1) = 0$, and a torus has $\Omega = \mathbb{C} \, dz$. On the surface of $y^2 = x^5 - 1$ the forms $dx/y$ and $x \, dx/y$ are a basis of $\Omega(X)$. The surface $X_{a, b}$ of @ex:hodg-l-shape has a holomorphic differential that is not a multiple of $dz$. In general the $g$ differentials $x^k \, dx/y$, $0 \le k \le g - 1$, are a basis on a hyperelliptic surface, since they are independent.
 
 ::: corollary cor:hodg-dbar (When a form is ∂̄f)
 Let $X$ be a compact Riemann surface and $\eta$ a smooth form of type $(0, 1)$ on $X$. Then $\eta = \bar\partial f$ for a smooth function $f$ on $X$ if and only if $\int_X \eta \wedge \omega = 0$ for all $\omega \in \Omega(X)$.

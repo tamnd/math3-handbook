@@ -20,7 +20,7 @@ $$ | \langle \omega_n, \eta_n \rangle - \langle \omega_m, \eta_m \rangle | \le \
 
 The rules of an inner product pass to the limit, and $\langle \xi, \xi \rangle = \lim \| \omega_n \|^2$ is $0$ only for $\xi = 0$. So $L^2(X)$ is a complete inner product space over $\mathbb{C}$, and $A^1_c(X)$ is dense in it. In particular an element $\xi$ with $\langle \xi, \varphi \rangle = 0$ for all $\varphi \in A^1_c(X)$ is $0$. The star keeps the norm, so it extends to $L^2(X)$, with $\star \star = -1$ and $\langle \star \xi, \star \zeta \rangle = \langle \xi, \zeta \rangle$.
 
-An element of $L^2(X)$ is so far only a class of Cauchy sequences. It has no value at a point, and it need not come from a smooth form. On the square torus let $h_n(x)$ be smooth functions of period $1$ with values in $[0, 1]$ that converge to $1$ on $(0, \frac{1}{2})$ and to $0$ on $(\frac{1}{2}, 1)$, with $h_n \ne h_m$ only on intervals of total length at most $4/n$ for $m > n$. Then $\| h_n \, dx - h_m \, dx \|^2 \le 4/n$, and the limit is a step, not a continuous form.
+An element of $L^2(X)$ is so far only a class of Cauchy sequences. It has no value at a point, and it need not come from a smooth form. On the square torus let $h_n(x)$ be smooth functions of period $1$ with values in $[0, 1]$. Let them converge to $1$ on $(0, \frac{1}{2})$ and to $0$ on $(\frac{1}{2}, 1)$, with $h_n \ne h_m$ only on intervals of total length at most $4/n$ for $m > n$. Then $\| h_n \, dx - h_m \, dx \|^2 \le 4/n$, and the limit is a step, not a continuous form.
 
 ## Smooth forms as elements
 
@@ -54,7 +54,7 @@ We write $\omega$ for the element $\xi$ too. More generally, let $U \subseteq X$
 
 ## Orthogonal projection
 
-The central tool holds in every complete inner product space. A subspace $K$ is closed if it contains the limit of each convergent sequence in $K$, and $K^\perp$ is the set of all $z$ with $\langle z, k \rangle = 0$ for all $k \in K$.
+The central tool holds in every complete inner product space (@fig:hodg-projection). A subspace $K$ is closed if it contains the limit of each convergent sequence in $K$, and $K^\perp$ is the set of all $z$ with $\langle z, k \rangle = 0$ for all $k \in K$.
 
 ::: theorem thm:hodg-projection (Projection theorem)
 Let $V$ be a complete inner product space over $\mathbb{R}$ or $\mathbb{C}$, and let $K$ be a closed subspace.
@@ -78,7 +78,7 @@ so $\langle z, k' \rangle = 0$. Thus $x = k + z$ with $z \in K^\perp$. If also $
 The proof of the projection theorem. (a) The nearest point $k$ of $K$ to $x$ is the foot of the perpendicular. (b) Two points $k_n$ and $k_m$ of $K$ that are almost nearest. The parallelogram with the sides $x - k_n$ and $x - k_m$ has the diagonals $2(x - b)$ and $k_n - k_m$, where $b$ is the midpoint of $k_n$ and $k_m$. Since $\| x - b \| \ge \delta$, the second diagonal is short.
 :::
 
-Completeness is used at one place, for the limit of $(k_n)$. This is the step that Riemann's argument lacked.
+Completeness is used once, for the limit of $(k_n)$, the step that Riemann's argument lacked.
 
 ## Two orthogonal subspaces
 
@@ -105,7 +105,7 @@ $$ \int_U \omega \wedge \star \overline{df} = - \int_U \bar f \, d \star \omega 
 *Part 3.* If $\omega$ is harmonic, both right sides are $0$. Conversely, let $d\omega = h \, dx \wedge dy$ near a point $p$ with $h(p) \ne 0$. For a bump function $\psi$ at $p$ with small support and $f = \psi h$, $\int \bar f \, d\omega = \int \psi |h|^2 \, dx \, dy > 0$. The same argument works for $d \star \omega$.
 :::
 
-The sum $E \oplus E^\star$ is closed. For if $e_n + e_n^\star$ converges, then $\| e_n - e_m \|^2 + \| e_n^\star - e_m^\star \|^2 = \| (e_n + e_n^\star) - (e_m + e_m^\star) \|^2 \to 0$, so both parts converge. Let $\mathcal{H}(X) = (E \oplus E^\star)^\perp$. By @thm:hodg-projection,
+The sum $E \oplus E^\star$ is closed. For if $e_n + e_n^\star$ converges, then $\| e_n - e_m \|^2 + \| e_n^\star - e_m^\star \|^2 = \| (e_n + e_n^\star) - (e_m + e_m^\star) \|^2 \to 0$, so both parts converge. Let $\mathcal{H}(X) = (E \oplus E^\star)^\perp$. By @thm:hodg-projection (@fig:hodg-three-spaces),
 
 $$ L^2(X) = E \oplus E^\star \oplus \mathcal{H}(X) . $$ {#eq:hodg-three-spaces}
 

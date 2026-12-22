@@ -34,7 +34,7 @@ is holomorphic, since $|a/z| < 1$ and $|b/z| < 1$, and $d\ell = \frac{dz}{z - a}
 For general $p$ and $q$, choose points $p = p_0, p_1, \dots, p_k = q$, all distinct, with $p_{i-1}$ and $p_i$ in one chart disc. They exist since $X$ is connected. Let $\sigma_i$ be a differential as above for $p_{i-1}$ and $p_i$. At $p_i$ with $0 < i < k$, the simple poles of $\sigma_i$ and $\sigma_{i+1}$ have the residues $-1$ and $1$, so they cancel in $\sigma_1 + \dots + \sigma_k$.
 :::
 
-The real part $\operatorname{Re} v$ in part 1 with $n = 1$ is a harmonic function on $X \setminus \{ p \}$ that behaves like $\operatorname{Re}(1/z)$ at $p$. It is called a *dipole*, after the potential of two close opposite charges. The function exists on every Riemann surface. Chapter 9 uses it on simply connected surfaces, where $\operatorname{Re} v$ is the real part of a holomorphic function off $p$. The opening figure @fig:hodg-opening shows it on a surface of genus $2$.
+The real part $\operatorname{Re} v$ in part 1 with $n = 1$ is a harmonic function on $X \setminus \{ p \}$ that behaves like $\operatorname{Re}(1/z)$ at $p$. It is called a *dipole*, after the potential of two close opposite charges. The function exists on every Riemann surface. Chapter 9 uses it on simply connected surfaces, where $\operatorname{Re} v$ is the real part of a holomorphic function off $p$. @fig:hodg-opening shows it on a surface of genus $2$.
 
 ::: definition def:hodg-second-kind (Differential of the second kind)
 A **differential of the second kind** on a Riemann surface is a meromorphic differential that has at least one pole and whose residues are all $0$.

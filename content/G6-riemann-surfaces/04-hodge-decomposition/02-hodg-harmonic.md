@@ -61,7 +61,7 @@ The harmonic differentials on $X = \mathbb{C}/\Lambda$ are the forms $a \, dx + 
 :::
 
 ::: proof
-The forms $dx$ and $dy$ are invariant under translations, so they are forms on $X$, and they are harmonic. Let $\alpha \in \Omega(X)$. Then $\alpha / dz$ is a holomorphic function on the compact surface $X$, so $\alpha = c \, dz$ by @thm:rsurf-compact-constant. By @prop:hodg-harmonic-split the harmonic differentials are the $c \, dz + c' \, d\bar z$, and these are the combinations of $dx$ and $dy$.
+The forms $dx$ and $dy$ are invariant under translations, so they are forms on $X$, and they are harmonic. Let $\alpha \in \Omega(X)$. Then $\alpha / dz$ is a holomorphic function on the compact surface $X$, so $\alpha = c \, dz$ by @thm:rsurf-compact-constant. By @prop:hodg-harmonic-split the harmonic differentials are the $c \, dz + c' \, d\bar z$, and these are the combinations of $dx$ and $dy$ (@fig:hodg-harmonic-torus).
 
 The space $H^1(X; \mathbb{C})$ has dimension $2$. The form $a \, dx + b \, dy$ has the period $a \operatorname{Re} \lambda + b \operatorname{Im} \lambda$ along the segment from $0$ to $\lambda \in \Lambda$. If it is $0$ for two $\lambda$ that are independent over $\mathbb{R}$, then $a = b = 0$. So the map from the harmonic differentials to $H^1(X; \mathbb{C})$ is injective between spaces of dimension $2$, and it is bijective.
 :::

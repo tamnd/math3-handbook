@@ -17,9 +17,10 @@ title: Summary
 | --- | --- | --- |
 | $H^1(X; \mathbb{C})$ | the closed complex $1$-forms modulo the exact ones | @sec:hodg-harmonic |
 | $A^1_c(X)$ | the smooth complex $1$-forms with compact support | @sec:hodg-l2 |
-| $L^2(X)$ | the space of the square integrable $1$-forms | @sec:hodg-l2 |
+| $L^2(X)$ | the completion of $A^1_c(X)$, the square integrable $1$-forms | @sec:hodg-l2 |
 | $C^\infty_c(X)$ | the smooth complex functions with compact support | @sec:hodg-l2 |
-| $E$, $E^\star$ | the closures of the forms $df$ and $\star df$ with $f \in C^\infty_c(X)$ | @sec:hodg-l2 |
+| $E$ | the closure of the forms $df$ with $f \in C^\infty_c(X)$ | @sec:hodg-l2 |
+| $E^\star$ | the closure of the forms $\star df$ with $f \in C^\infty_c(X)$ | @sec:hodg-l2 |
 | $\mathcal{H}(X)$ | the space of the harmonic differentials of finite norm | @sec:hodg-l2 |
 | $\rho_\varepsilon$ | a radial weight on the disc of radius $\varepsilon$ with integral $1$ | @sec:hodg-weyl |
 | $E(u)$ | the Dirichlet energy of $u$ | @sec:hodg-functions |

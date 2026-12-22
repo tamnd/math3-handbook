@@ -6608,6 +6608,8 @@ symbols:
         meaning: the Laplacian of the weights between the groups, the perturbation of the block Laplacian
       - scope: C8/01-newton-two-body
         meaning: the total energy T + U of a motion
+      - scope: G6/04-hodge-decomposition
+        meaning: the closure of the forms df with f smooth of compact support
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
