@@ -615,6 +615,8 @@ symbols:
         scope: P3/08-large-deviations
       - scope: C5/01-data-as-matrices
         meaning: the sample correlation matrix D_s^(-1) S D_s^(-1) of a data matrix
+      - meaning: 'the rate (log_q M)/n of a code'
+        scope: D5/01-codes-channel
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -2427,6 +2429,8 @@ symbols:
         scope: G2/10-hyperboloid
       - scope: D4/04-random-graphs
         meaning: the density e_H / v_H of a graph H, as d(H)
+      - meaning: 'the Hamming distance of two words, the number of places where they differ; d(C) is the minimum distance of a code'
+        scope: D5/01-codes-channel
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -3908,6 +3912,8 @@ symbols:
         meaning: the hook length h(i, j) of the box (i, j) of a Young diagram, the boxes to its right and below it plus one
       - scope: D4/10-discrepancy
         meaning: the binary entropy function h(alpha) = -alpha log_2 alpha - (1 - alpha) log_2 (1 - alpha)
+      - meaning: 'the binary entropy function h(x) = -x log_2 x - (1 - x) log_2 (1 - x)'
+        scope: D5/01-codes-channel
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -5051,6 +5057,8 @@ symbols:
         meaning: the eigenvalue gap lambda_(k+1)(L_0) - lambda_k(L) in the Davis-Kahan bound
       - scope: G5/09-cohomology
         meaning: the coboundary of cochains, and the connecting homomorphism of a long exact sequence in cohomology
+      - meaning: 'the relative distance d/n of a code'
+        scope: D5/01-codes-channel
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -7220,6 +7228,8 @@ symbols:
     local:
       - scope: G5/02-fundamental-group
         meaning: the map from the real line onto the circle, p(x) = (cos 2 pi x, sin 2 pi x)
+      - meaning: 'the crossover or erasure probability of a channel'
+        scope: D5/01-codes-channel
   # G5 Algebraic Topology, Chapter 3
   - latex: 'D_\infty'
     meaning: the infinite dihedral group Z/2 * Z/2
@@ -8123,3 +8133,20 @@ symbols:
     meaning: the radical of the Killing form, the elements orthogonal to the whole Lie algebra
     concept: killing-form
     volume: A9
+  # D5 Coding Theory, Chapter 1
+  - latex: 'A^n'
+    meaning: the words of length n over an alphabet A
+    concept: word
+    volume: D5
+  - latex: '\operatorname{wt}(.)'
+    meaning: the Hamming weight of a vector, the number of its nonzero coordinates
+    concept: hamming-weight
+    volume: D5
+  - latex: '(n, M, d)_q'
+    meaning: a code of length n with M codewords and minimum distance d over an alphabet of q letters
+    concept: block-code
+    volume: D5
+  - latex: 'h_q(.)'
+    meaning: the q-ary entropy function h_q(x) = x log_q (q - 1) - x log_q x - (1 - x) log_q (1 - x)
+    concept: q-ary-entropy-function
+    volume: D5

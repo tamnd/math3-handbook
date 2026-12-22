@@ -4719,3 +4719,106 @@
     vi: [các không gian mẫu nhỏ]
   home: D4/11-derandomization/05-drnd-kwise
   prerequisites: [k-wise-independent, sample-space]
+# D5 Coding Theory, Chapter 1
+- id: hamming-weight
+  term:
+    en: Hamming weight
+    vi: trọng số Hamming
+  forms:
+    en: [weight of a vector]
+    vi: [trọng số của vectơ]
+  home: D5/01-codes-channel/02-chan-distance
+  prerequisites: [field, word]
+  mathlib: hammingNorm
+- id: hamming-ball
+  term:
+    en: Hamming ball
+    vi: quả cầu Hamming
+  forms:
+    en: [Hamming balls]
+    vi: [các quả cầu Hamming]
+  home: D5/01-codes-channel/02-chan-distance
+  prerequisites: [word, binomial-coefficient]
+- id: block-code
+  term:
+    en: block code
+    vi: mã khối
+  forms:
+    en: [block codes, q-ary code]
+    vi: [các mã khối, mã q-phân]
+  home: D5/01-codes-channel/03-chan-codes
+  prerequisites: [word]
+- id: codeword
+  term:
+    en: codeword
+    vi: từ mã
+  forms:
+    en: [codewords]
+    vi: [các từ mã]
+  home: D5/01-codes-channel/03-chan-codes
+  prerequisites: [block-code]
+- id: minimum-distance
+  term:
+    en: minimum distance
+    vi: khoảng cách tối thiểu
+  forms:
+    en: [minimum distance of a code]
+    vi: [khoảng cách tối thiểu của mã]
+  home: D5/01-codes-channel/03-chan-codes
+  prerequisites: [block-code, codeword]
+- id: code-rate
+  term:
+    en: rate of a code
+    vi: tốc độ của mã
+  forms:
+    en: [code rate, information rate]
+    vi: [tốc độ mã, tốc độ thông tin]
+  home: D5/01-codes-channel/03-chan-codes
+  prerequisites: [block-code, logarithm]
+- id: relative-distance
+  term:
+    en: relative distance
+    vi: khoảng cách tương đối
+  home: D5/01-codes-channel/03-chan-codes
+  prerequisites: [minimum-distance]
+- id: nearest-codeword-decoding
+  term:
+    en: nearest codeword decoding
+    vi: giải mã theo từ mã gần nhất
+  forms:
+    en: [minimum distance decoding]
+    vi: [giải mã khoảng cách tối thiểu]
+  home: D5/01-codes-channel/03-chan-codes
+  prerequisites: [codeword]
+- id: binary-symmetric-channel
+  term:
+    en: binary symmetric channel
+    vi: kênh nhị phân đối xứng
+  forms:
+    en: [BSC]
+    vi: [kênh BSC]
+  home: D5/01-codes-channel/04-chan-channel
+  prerequisites: [finite-probability-space, word]
+- id: binary-erasure-channel
+  term:
+    en: binary erasure channel
+    vi: kênh xóa nhị phân
+  forms:
+    en: [BEC, erasure]
+    vi: [kênh BEC, ký hiệu bị xóa]
+  home: D5/01-codes-channel/04-chan-channel
+  prerequisites: [finite-probability-space, word]
+- id: binary-entropy-function
+  term:
+    en: binary entropy function
+    vi: hàm entropy nhị phân
+  home: D5/01-codes-channel/05-chan-entropy
+  prerequisites: [logarithm]
+  mathlib: Real.binEntropy
+- id: q-ary-entropy-function
+  term:
+    en: q-ary entropy function
+    vi: hàm entropy q-phân
+  home: D5/01-codes-channel/05-chan-entropy
+  prerequisites: [binary-entropy-function]
+  mathlib: Real.qaryEntropy
