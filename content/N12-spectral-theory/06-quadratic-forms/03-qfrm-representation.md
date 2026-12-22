@@ -45,7 +45,7 @@ For $A \ge 0$ with the closed form $q$, the heat operators recover $q$. Let $u \
 $$ \frac1t \langle u, (1 - e^{-tA}) u \rangle = \int \frac{1 - e^{-t\lambda}}{t} \, d\mu_u(\lambda) . $$
 The function $s \mapsto (1 - e^{-s})/s$ decreases on $(0, \infty)$, since $1 - e^{-s}$ is concave and $0$ at $0$, so the integrand increases to $\lambda$ as $t$ decreases to $0$. By monotone convergence (@thm:mct-monotone) and part 3,
 $$ \lim_{t \to 0} \frac1t \langle u, (1 - e^{-tA}) u \rangle = \int \lambda \, d\mu_u = \begin{cases} q(u) , & u \in Q(q) , \\ \infty , & u \notin Q(q) , \end{cases} $$ {#eq:qfrm-form-limit}
-and the limit is increasing. Like @eq:ston-fractional for the powers $A^s$ with $0 < s < 1$, this formula finds $Q(q)$ and $q$ from the heat operators alone, and @sec:qfrm-positivity uses it in that way.
+and the limit is increasing. Like @eq:ston-fractional for the powers $A^s$ with $0 < s < 1$, this formula finds $Q(q)$ and $q$ from the heat operators and nothing else, and @sec:qfrm-positivity uses it in that way.
 
 ::: check chk:qfrm-representation
 1. Let $A$ be the multiplication by $(k\pi)^2$ on the $k$-th coordinate of $\ell^2$, $k \ge 1$. Find its closed form and its form domain.
