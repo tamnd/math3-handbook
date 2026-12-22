@@ -23,4 +23,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-From A4 you need [[ring|rings]], [[ideal|ideals]] and the center of a ring (Chapter 1), maximal ideals (Chapter 2), and the whole of Chapter 8 on [[module|modules]] over a commutative ring: [[submodule|submodules]], [[quotient-module|quotient modules]], [[module-homomorphism|homomorphisms]], [[module-direct-sum|direct sums]] and [[free-module|free modules]]. From A4, Chapter 10, or A2, Chapter 7, you need the module $V_A$ of a matrix. From A3 you need groups and their actions (Chapter 4). From A1 you need matrices, the rank and the exchange lemma.
+From A4 you need [[ring|rings]], [[ideal|ideals]] and the center of a ring (Chapter 1), and maximal ideals (Chapter 2). You also need the whole of Chapter 8 on [[module|modules]] over a commutative ring: [[submodule|submodules]], [[quotient-module|quotient modules]], [[module-homomorphism|homomorphisms]], [[module-direct-sum|direct sums]] and [[free-module|free modules]]. From A4, Chapter 10, or A2, Chapter 7, you need the module $V_A$ of a matrix. From A3 you need groups and their actions (Chapter 4). From A1 you need matrices, the rank and the exchange lemma.

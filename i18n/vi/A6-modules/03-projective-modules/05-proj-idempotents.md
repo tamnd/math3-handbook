@@ -1,7 +1,7 @@
 ---
 title: Ma trận lũy đẳng
 source: content/A6-modules/03-projective-modules/05-proj-idempotents.md
-source_hash: "4525aef5"
+source_hash: "be711d65"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Trên một miền nguyên $R$ có trường các thương $K$, một phần t�
 3. Trên $\mathbb{Z}$ hoặc $\mathbb{Q}$, tính hạng trên $\mathbb{Q}$ bằng khử Gauss. Trên $\mathbb{Z}[\sqrt{-5}]$, thay mỗi phần tử $a + b\sqrt{-5}$ bằng khối $2 \times 2$ là $\begin{pmatrix} a & -5b \\ b & a \end{pmatrix}$, tính hạng của kết quả trên $\mathbb{Q}$ rồi chia cho $2$.
 :::
 
-Khối ở bước 3 là ma trận của phép nhân với $a + b\sqrt{-5}$ trên $K = \mathbb{Q}(\sqrt{-5})$ trong cơ sở $1$, $\sqrt{-5}$. Vậy ma trận khối là ma trận của $e$ xem như một ánh xạ $\mathbb{Q}$-tuyến tính của $K^n$, và vì $K$ có số chiều $2$ trên $\mathbb{Q}$, hạng của nó trên $\mathbb{Q}$ gấp đôi hạng của $e$ trên $K$. Trường hợp $\mathbb{Z}[\sqrt{-5}]$ trong `examples/A6/projective`:
+Khối ở bước 3 là ma trận của phép nhân với $a + b\sqrt{-5}$ trên $K = \mathbb{Q}(\sqrt{-5})$ trong cơ sở $1$, $\sqrt{-5}$. Vậy ma trận khối là ma trận của $e$ xem như một ánh xạ $\mathbb{Q}$-tuyến tính của $K^n$. Vì $K$ có số chiều $2$ trên $\mathbb{Q}$, hạng của nó trên $\mathbb{Q}$ gấp đôi hạng của $e$ trên $K$. Trường hợp $\mathbb{Z}[\sqrt{-5}]$ trong `examples/A6/projective`:
 
 ```go file=examples/A6/projective/projective.go region=idempotent
 if !IsIdempotent[Z5](Sqrt5{}, e) {
@@ -68,7 +68,7 @@ tr := Trace[Z5](Sqrt5{}, e)
 rank := RankQ(RealForm(e)) / 2
 ```
 
-Các phép thử kiểm tra bốn phần tử lũy đẳng trên $\mathbb{Q}$, trong đó có $\begin{pmatrix} 1 & 1 \\ 0 & 0 \end{pmatrix}$ và một phần tử hạng $2$ trong $M_3(\mathbb{Q})$, và loại bỏ ma trận có mọi phần tử bằng một. Trên $\mathbb{Z}[\sqrt{-5}]$, chúng kiểm tra rằng ma trận $e$ của @eq:proj-ideal-idempotent là lũy đẳng với vết $1$ và hạng $1$, rằng $1 - e$ là lũy đẳng hạng $1$, rằng hàng đầu tiên của $e$ là $-(2, 1 + \sqrt{-5})$, và rằng không có phần tử nào có kích thước nhỏ có chuẩn $2$.
+Các phép thử kiểm tra bốn phần tử lũy đẳng trên $\mathbb{Q}$, trong đó có $\begin{pmatrix} 1 & 1 \\ 0 & 0 \end{pmatrix}$ và một phần tử hạng $2$ trong $M_3(\mathbb{Q})$, và loại bỏ ma trận có mọi phần tử bằng một. Trên $\mathbb{Z}[\sqrt{-5}]$, chúng kiểm tra rằng ma trận $e$ của @eq:proj-ideal-idempotent là lũy đẳng với vết $1$ và hạng $1$, và rằng $1 - e$ là lũy đẳng hạng $1$. Chúng cũng kiểm tra rằng hàng đầu tiên của $e$ là $-(2, 1 + \sqrt{-5})$, và rằng không có phần tử nào có kích thước nhỏ có chuẩn $2$.
 
 ::: check chk:proj-idempotents
 1. Chứng tỏ rằng $e = \begin{pmatrix} 2 & -2 \\ 1 & -1 \end{pmatrix}$ là lũy đẳng trên $\mathbb{Q}$, và tìm vết, ảnh và hạt nhân của nó.
