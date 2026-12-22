@@ -1,0 +1,5 @@
+title: Ramification and the Kummer-Dedekind theorem
+budget: 39
+concepts: [ramification-index-prime, residue-degree, split-prime, inert-prime, ramified-prime, conductor-of-order, kummer-dedekind-theorem, dedekind-criterion, different-ideal, decomposition-group, inertia-group-prime, frobenius-element]
+figures: [t2-ramk-opening, t2-ramk-spec, t2-ramk-efg, t2-ramk-factors, t2-ramk-index, t2-ramk-different, t2-ramk-tower, t2-ramk-frobenius, t2-ramk-shapes, t2-ramk-branched]
+sources: [marcus2018, neukirch1999, cox2013, kummer1847, dedekind1878, dedekind1882, hilbert1894a, hilbert1897, hensel1894, frobenius1896, chebotarev1926, wyman1972, berendbilu1996, mathlib2026]

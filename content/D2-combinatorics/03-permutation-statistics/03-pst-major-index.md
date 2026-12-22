@@ -31,7 +31,7 @@ A descent is an inversion of two neighbours, so $\operatorname{des}(w) \le \oper
 
 ## MacMahon's theorem
 
-::: theorem thm:pst-macmahon (MacMahon's theorem)
+::: theorem thm:pst-macmahon (MacMahon's theorem) {lean="none: needs Foata or a second insertion argument"}
 The statistics $\operatorname{maj}$ and $\operatorname{inv}$ are equidistributed on $S_n$:
 $$ \sum_{w \in S_n} q^{\operatorname{maj}(w)} = \sum_{w \in S_n} q^{\operatorname{inv}(w)} = \prod_{k=1}^{n} \bigl(1 + q + \dots + q^{k-1}\bigr) . $$ {#eq:pst-macmahon}
 :::
@@ -58,7 +58,7 @@ A permutation statistic is **Mahonian** if it is equidistributed with $\operator
 ::: lean def:pst-mahonian
 :::
 
-::: corollary cor:pst-mahonian (Mahonian numbers)
+::: corollary cor:pst-mahonian (Mahonian numbers) {lean="none: rests on MacMahon"}
 The statistic $\operatorname{maj}$ is Mahonian. Let $I(n, k)$ be the number of $w \in S_n$ with $\operatorname{inv}(w) = k$. Then $I(n, k)$ is also the number of $w \in S_n$ with $\operatorname{maj}(w) = k$, and
 $$ I(n, k) = I\bigl(n, \tbinom{n}{2} - k\bigr), \qquad I(n, k) = \sum_{j=0}^{\min(k, n-1)} I(n - 1, k - j) . $$ {#eq:pst-mahonian-rec}
 :::
@@ -110,7 +110,7 @@ for _, x := range w {
 Foata's bijection on $w = 315426$. Each row cuts the word $u$ into blocks for the next letter $x$, moves the last letter of each block to its front, coloured, and appends $x$. The result $534126$ has 8 inversions, and $\operatorname{maj}(w) = 8$.
 :::
 
-::: theorem thm:pst-foata (Foata's theorem)
+::: theorem thm:pst-foata (Foata's theorem) {lean="none: a long bijection"}
 The map $F$ of @alg:pst-foata is a bijection from $S_n$ to $S_n$ with $\operatorname{inv}(F(w)) = \operatorname{maj}(w)$ and with the same last letter as $w$.
 :::
 

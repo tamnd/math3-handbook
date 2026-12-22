@@ -1,7 +1,7 @@
 ---
 title: "Đa thức qua các giá trị"
 source: content/D12-algorithms/03-divide-conquer/06-dac-point-value.md
-source_hash: "0f29dc8f"
+source_hash: "14281a6c"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ $$
 A(x) = \sum_{i=0}^{n-1} y_i \prod_{j \ne i} \frac{x - x_j}{x_i - x_j}
 $$
 có bậc nhiều nhất là $n - 1$. Tích với $i$ bằng 1 tại $x_i$ và bằng 0 tại mỗi điểm $x_j$ khác, nên $A(x_i) = y_i$. Tính duy nhất: nếu cả $A$ và $A'$ đều thỏa, thì $A - A'$ có bậc nhỏ hơn $n$ và có $n$ nghiệm $x_0, \dots, x_{n-1}$. Một đa thức khác không bậc $d$ có nhiều nhất $d$ nghiệm, nên $A - A' = 0$.
+:::
+
+::: lean prop:dac-interpolation
 :::
 
 Tìm các hệ số từ các giá trị là nội suy. Vậy một phép nhân qua các giá trị có ba bước: tính giá trị của $A$ và $B$ tại $2n - 1$ điểm, nhân các giá trị, và nội suy $C$. Bước giữa cần $O(n)$ phép toán. Với quy tắc Horner tại mỗi điểm và công thức Lagrange, bước đầu và bước cuối cần $\Theta(n^2)$ phép toán, không tốt hơn công thức tích chập. Lợi ích phải đến từ một cách chọn các điểm làm cho việc tính giá trị và nội suy nhanh. Các điểm $\pm x$ có ích: $A(x) = A_e(x^2) + x A_o(x^2)$, trong đó $A_e$ và $A_o$ có các hệ số chẵn và các hệ số lẻ của $A$. Vậy các giá trị tại $x$ và $-x$ dùng chung công việc tính $A_e$ và $A_o$ tại $x^2$. Để lặp lại cách tách này ở mỗi mức, các bình phương lại phải đi thành cặp $\pm x^2$. Các căn của đơn vị có tính chất này.

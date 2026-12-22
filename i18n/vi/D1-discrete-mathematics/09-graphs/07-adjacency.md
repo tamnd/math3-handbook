@@ -1,7 +1,7 @@
 ---
 title: Đồ thị trong máy tính
 source: content/D1-discrete-mathematics/09-graphs/07-adjacency.md
-source_hash: "ebc0bf43"
+source_hash: "f739b1d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,6 +80,9 @@ Phép kiểm tra một cạnh đã có hay chưa tốn tối đa $\deg u$ bướ
 4. $\quad$ đọc hai số $u$ và $v$
 5. $\quad$ nếu $u$ hoặc $v$ không thuộc $\{0, \dots, n - 1\}$, hoặc $u = v$, hoặc $uv$ đã là một cạnh, thì dừng và báo lỗi
 6. $\quad$ thêm $v$ vào danh sách của $u$ và thêm $u$ vào danh sách của $v$
+:::
+
+::: lean alg:graph-type
 :::
 
 Hàm `Read` làm theo các bước này. Gói này cũng dựng các đồ thị của @sec:special-graphs, đồ thị bù, các đồ thị con cảm sinh và bảng kề, còn hàm `String` ghi một đồ thị ra theo định dạng văn bản.

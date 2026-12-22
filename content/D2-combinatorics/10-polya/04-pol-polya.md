@@ -14,6 +14,9 @@ where $a_i$ is the number of points of colour $i$. The colouring $g \cdot f = f 
 The **pattern inventory** of $G$ with $k$ colours is the polynomial $\sum_O w(O)$, summed over the orbits $O$ of the colourings $X \to [k]$ under $G$.
 :::
 
+::: lean def:pol-pattern-inventory
+:::
+
 The coefficient of $y_1^{a_1} \cdots y_k^{a_k}$ in the pattern inventory is the number of orbits whose colourings have $a_i$ points of colour $i$ for each $i$. At $y_1 = \dots = y_k = 1$ the inventory is the number of all orbits. The two colours black and white with the variables $b$ and $w$ give the inventory of the faces of the cube
 $$ b^6 + b^5 w + 2 b^4 w^2 + 2 b^3 w^3 + 2 b^2 w^4 + b w^5 + w^6 , $$
 read off @fig:pol-opening.
@@ -31,9 +34,12 @@ $$ \sum_{O} w(O) = \frac{1}{\lvert G \rvert} \sum_{g \in G} \; \sum_{y \,:\, g \
 Sum $w(y)$ over the pairs $(g, y)$ with $g \cdot y = y$. Summed by $g$, this is $\sum_g \sum_{g \cdot y = y} w(y)$. Summed by $y$, it is $\sum_y \lvert G_y \rvert \, w(y)$. As in the proof of @thm:pol-burnside, the points of an orbit $O$ give $\lvert O \rvert$ terms equal to $(\lvert G \rvert / \lvert O \rvert) \, w(O)$, which add up to $\lvert G \rvert \, w(O)$.
 :::
 
+::: lean lem:pol-weighted-burnside
+:::
+
 With $w \equiv 1$, the lemma is @thm:pol-burnside.
 
-::: theorem thm:pol-polya (Pólya's theorem)
+::: theorem thm:pol-polya (Pólya's theorem) {lean="none: rests on the weighted Burnside lemma and the count of fixed colourings by cycles"}
 Let $G$ be a permutation group on $X$. The pattern inventory of $G$ with $k$ colours is the cycle index $Z(G)$ with each $p_j$ replaced by the power sum
 $$ p_j = y_1^j + y_2^j + \dots + y_k^j . $$ {#eq:pol-power-sum}
 :::

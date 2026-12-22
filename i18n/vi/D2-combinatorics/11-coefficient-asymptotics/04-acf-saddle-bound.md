@@ -1,7 +1,7 @@
 ---
 title: Cận điểm yên ngựa
 source: content/D2-combinatorics/11-coefficient-asymptotics/04-acf-saddle-bound.md
-source_hash: "ccb9333f"
+source_hash: "43088ec2"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $$ a(r) = n , \qquad\text{trong đó}\quad a(r) = \frac{r A'(r)}{A(r)} . $$ {#eq
 Cho $a_n \ge 0$, và cho $A$ có ít nhất hai hệ số khác không. [Điểm yên ngựa]{.idx} của $A(r)/r^n$ là nghiệm $r = r_n$ của @eq:acf-saddle-equation trong $(0, R)$, khi nghiệm này tồn tại. Chặn $a_n \le A(r_n)/r_n^n$ là **cận điểm yên ngựa**.
 :::
 
+::: lean def:acf-saddle-point
+:::
+
 Cái tên đến từ mặt phẳng phức, nơi $r_n$ là một điểm yên ngựa của $\lvert A(z) / z^n \rvert$: @sec:acf-saddle-point cho thấy mặt này. Nghiệm là duy nhất khi nó tồn tại. Viết $p_k = a_k r^k / A(r)$: các số này không âm và có tổng bằng 1, và $a(r) = \sum k \, p_k$ là trung bình của $k$ theo các trọng số này. Đạo hàm của nó thỏa mãn
 $$ b(r) = r \, a'(r) = \sum_k k^2 p_k - \Bigl( \sum_k k \, p_k \Bigr)^2 , $$ {#eq:acf-saddle-variance}
 tức là phương sai của $k$, một số dương khi có hai trong các $a_k$ khác không. Vậy $a(r)$ tăng, và phương trình $a(r) = n$ có nhiều nhất một nghiệm. Hàm $b(r)$ sẽ xuất hiện lại trong @sec:acf-saddle-point.
@@ -41,7 +44,7 @@ Chặn $e^r / r^5$ cho $1/5! = 1/120$ như một hàm của $r$, trên thang log
 
 Cận điểm yên ngựa không cần điểm kỳ dị, nên nó áp dụng được cho các hàm sinh mũ của những số đếm tăng nhanh.
 
-::: proposition prop:acf-bell-bound (Một chặn cho các số Bell)
+::: proposition prop:acf-bell-bound (Một chặn cho các số Bell) {lean="none: needs the Bell series `exp(e^x - 1)`, not in Mathlib"}
 Cho $r_n$ là nghiệm dương của $r e^r = n$. Khi đó
 $$ B_n \le n! \, \frac{e^{e^{r_n} - 1}}{r_n^n} = n! \, \frac{e^{n/r_n - 1}}{r_n^n} . $$
 Đặc biệt $B_n / n!$ có tốc độ tăng bằng 0.
@@ -59,7 +62,7 @@ Hàm sinh của các phân hoạch, $P(x) = \prod_{m \ge 1} 1/(1 - x^m)$ trong @
 $$ \log P(r) = \sum_{m \ge 1} \log \frac{1}{1 - r^m} = \sum_{m \ge 1} \sum_{k \ge 1} \frac{r^{mk}}{k} = \sum_{k \ge 1} \frac{1}{k} \, \frac{r^k}{1 - r^k} . $$ {#eq:acf-log-partitions}
 Tổng kép có các số hạng không âm, nên thứ tự lấy tổng không quan trọng.
 
-::: proposition prop:acf-partition-bound (Một chặn trên cho các phân hoạch)
+::: proposition prop:acf-partition-bound (Một chặn trên cho các phân hoạch) {lean="none: needs the bound of `log` of the Euler product by `ζ(2)`, long"}
 Với mọi $n \ge 1$,
 $$ p(n) \le e^{\pi \sqrt{2n/3}} . $$
 :::

@@ -1,7 +1,7 @@
 ---
 title: Phương trình sai phân và tính ổn định không
 source: content/C1-numerical-analysis/11-multistep-methods/04-lmm-zero-stability.md
-source_hash: "30d34c09"
+source_hash: "f0705dd9"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,8 +42,14 @@ Các nghiệm $x_0, \dots, x_{30}$ của ba phương trình sai phân cấp 2: (
 Một đa thức $\rho$ thỏa mãn **điều kiện nghiệm** nếu mọi nghiệm của nó nằm trong đĩa đơn vị đóng $\lvert \zeta \rvert \le 1$, và các nghiệm trên đường tròn $\lvert \zeta \rvert = 1$ là nghiệm đơn.
 :::
 
+::: lean def:lmm-root-condition
+:::
+
 ::: definition def:lmm-zero-stable (Phương pháp có tính ổn định không)
 Một phương pháp đa bước tuyến tính có **tính ổn định không** nếu đa thức đặc trưng thứ nhất của nó thỏa mãn điều kiện nghiệm.
+:::
+
+::: lean def:lmm-zero-stable
 :::
 
 Theo @thm:lmm-difference-equation, tính ổn định không có nghĩa là mọi nghiệm của $\sum_j \alpha_j y_{n + j} = 0$ đều bị chặn. Tên gọi chỉ $h = 0$: khi $h \to 0$, vế phải của @eq:lmm-method biến mất, và phương pháp tiến về hệ thức truy hồi này. Các phương pháp Adams có tính ổn định không, vì các nghiệm của $\zeta^{k - 1} (\zeta - 1)$ là 0 và 1. BDF2 có các nghiệm 1 và $\frac{1}{3}$, và phương pháp Milne-Simpson có các nghiệm đơn 1 và $-1$, nên cả hai đều có tính ổn định không. Một phương pháp nhất quán luôn có nghiệm 1, và tính ổn định không làm cho nghiệm này là nghiệm đơn, nên $\rho'(1) \ne 0$. Chương trình tìm các nghiệm bằng phương pháp số và kiểm tra điều kiện với một dung sai. Với các phương pháp trong chương này, các nghiệm ở đủ xa đường tròn, hoặc nằm đúng trên nó, nên cách làm này an toàn.
@@ -74,6 +80,9 @@ $$ y_n = \frac{\varepsilon}{6} \big( 1 - (-5)^{n} \big) . $$
 
 ::: proof
 Bậc và hằng số $C_4 = \frac{1}{6}$ đã được tính trong @sec:lmm-general, và $\sigma(1) = 6$. Các nghiệm của $\rho(\zeta) = (\zeta - 1)(\zeta + 5)$ là 1 và $-5$. Theo @thm:lmm-difference-equation, $y_n = c_1 + c_2 (-5)^{n}$, và $c_1 + c_2 = 0$, $c_1 - 5 c_2 = \varepsilon$ cho $c_2 = -\varepsilon/6$ và $c_1 = \varepsilon/6$.
+:::
+
+::: lean prop:lmm-unstable-example
 :::
 
 Một sai số $10^{-16}$ trong $y_1$ tăng lên $5^{40}/6 \approx 1.5 \cdot 10^{27}$ lần sau 40 bước. Trên $y' = y$ cũng xảy ra như vậy: mỗi sai số địa phương cỡ $h^{4}$ khởi đầu một nghiệm tăng gần 5 lần ở mỗi bước. Bước nhỏ hơn có nghĩa là nhiều bước hơn để đến $t = 1$ và do đó tăng nhiều hơn, và đó là @fig:lmm-opening. Bậc và độ chính xác của một bước không giúp gì khi hệ thức truy hồi khuếch đại sai số.

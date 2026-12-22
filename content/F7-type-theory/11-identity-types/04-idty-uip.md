@@ -11,6 +11,9 @@ $$ \Pi x\,y{:}A.\,\Pi p\,q{:}\mathrm{Id}_A(x, y).\,\mathrm{Id}_{\mathrm{Id}_A(x,
 $$ C\,\mathrm{refl}_x \to \Pi p{:}\mathrm{Id}_A(x, x).\,C\,p. $$
 :::
 
+::: lean def:idty-uip
+:::
+
 Axiom K, due to Streicher, is an induction principle for loops: to prove a property of each loop at $x$, it is enough to prove it for $\mathrm{refl}_x$. It is the rule that @fig:idty-j said J does not give, since the motive of K fixes both end points. UIP says that the identity type of $A$ has at most one element up to a path.
 
 ::: theorem thm:idty-k-uip (K and UIP are equivalent)
@@ -21,6 +24,9 @@ For each type $A$, axiom K for $A$ holds if and only if UIP for $A$ holds.
 Let K hold. Fix $x$, and prove $\Pi p{:}\mathrm{Id}_A(x, y).\,\mathrm{Id}(p, q)$ for each $y$ and $q : \mathrm{Id}_A(x, y)$, by based path induction on $q$ with the base point $x$. The base case is $\Pi p{:}\mathrm{Id}_A(x, x).\,\mathrm{Id}(p, \mathrm{refl}_x)$. This is K for the family $C\,p = \mathrm{Id}(p, \mathrm{refl}_x)$, whose case $C\,\mathrm{refl}_x$ has the term $\mathrm{refl}_{\mathrm{refl}_x}$.
 
 Let UIP hold, and let $C$, $c : C\,\mathrm{refl}_x$ and $p : \mathrm{Id}_A(x, x)$ be given. UIP gives a path $u : \mathrm{Id}(\mathrm{refl}_x, p)$, and $\mathrm{transport}^C(u, c)$ is a term of $C\,p$. ∎
+:::
+
+::: lean thm:idty-k-uip
 :::
 
 The proof of the first half uses path induction on $q$ and keeps the loop $p$ fixed, and K does the work that J cannot do. Hedberg proved that a type whose equality is decidable satisfies UIP, by the rules of the identity type with no axiom added [@hedberg1998]. So `Nat` and `Bool` satisfy UIP without any axiom. The question is about the other types, and in particular about a universe of types.
@@ -53,6 +59,9 @@ In Lean, any two proofs `p q : a = b` are equal, by `proof_irrel p q` and even b
 
 ::: proof
 `Eq` lives in `Prop`, and `proof_irrel : ∀ {a : Prop} (h₁ h₂ : a), h₁ = h₂` is a theorem of Lean that follows from the rule of definitional proof irrelevance: two terms of one proposition are definitionally equal. So `p ≡ q`, and `rfl : p = p` has the type `p = q`. For K, `p ≡ rfl`, so `C p ≡ C rfl`, and `c : C rfl` has the type `C p` by conversion. ∎
+:::
+
+::: lean prop:idty-lean-uip
 :::
 
 Lean 4.36.0 accepts both terms. It also accepts `@Eq.rec α a (fun x _ => P x) c a h = c` by `rfl` for each `c : P a` and `h : a = a`, a reduction of the kernel that treats each such `h` as `Eq.refl a`. @fig:idty-lean in Section 11.7 shows where this places `Eq`.

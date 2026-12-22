@@ -1,7 +1,7 @@
 ---
 title: Bán kính hội tụ
 source: content/D2-combinatorics/11-coefficient-asymptotics/02-acf-radius.md
-source_hash: "fdd0485f"
+source_hash: "5c5dc68a"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $(a_n)$ có tốc độ tăng mũ $K$. Khi đó chuỗi $\sum a_n z^n$ hội
 Chứng minh của @thm:cauchy-hadamard dùng được cho $z$ phức mà không cần thay đổi. Cho $\lvert z \rvert < 1/K$ và chọn $q$ với $K \lvert z \rvert < q < 1$. Khi đó $\varepsilon = q/\lvert z \rvert - K > 0$, và điều kiện 1 của @def:acf-growth-rate cho $\lvert a_n z^n \rvert \le q^n$ với $n$ lớn, nên chuỗi hội tụ tuyệt đối khi so sánh với $\sum q^n$. Cho $\lvert z \rvert > 1/K$. Khi đó điều kiện 2 cho $\lvert a_n z^n \rvert \ge 1$ với vô hạn $n$, các số hạng không dần tới 0, và chuỗi phân kỳ.
 :::
 
+::: lean thm:acf-growth-radius
+:::
+
 Vậy tốc độ tăng và bán kính là cùng một thông tin: $K = 1/R$. Một số đếm với $R > 0$ tăng nhiều nhất theo hàm mũ, và hàm sinh của nó là một hàm trên đĩa mở $\lvert z \rvert < R$. Bên trong đĩa, các phép toán trên chuỗi hình thức của D1 trùng với các phép toán trên hàm. Tổng, tích, thương cho một chuỗi với $A(0) \ne 0$ và hợp $A(B(z))$ với $B(0) = 0$ được tính từng hệ số ở cả hai phía, và các chuỗi hội tụ tuyệt đối ở nơi cả hai nhân tử hội tụ tuyệt đối. Ví dụ, chuỗi hình thức $1/(2 - e^x)$ của Chương 8 là hàm $1/(2 - e^z)$ gần 0.
 
 ## Điểm kỳ dị gần nhất
@@ -31,7 +34,7 @@ Sự kiện thứ hai là điều bất ngờ. Chuỗi Taylor của $1/(1 + x^2)
 
 Với một chuỗi có các hệ số không âm, trục thực là đủ để định vị một điểm kỳ dị gần nhất.
 
-::: theorem thm:acf-pringsheim (Vivanti và Pringsheim)
+::: theorem thm:acf-pringsheim (Vivanti và Pringsheim) {lean="none: not in Mathlib; needs the Taylor expansion of the sum at an inner point"}
 Cho $a_n \ge 0$ với mọi $n$, và cho $\sum a_n z^n$ có bán kính $R$ với $0 < R < \infty$. Khi đó hàm $A(z)$ không thể mở rộng thành một hàm giải tích trên bất kỳ đĩa nào quanh điểm $z = R$.
 :::
 

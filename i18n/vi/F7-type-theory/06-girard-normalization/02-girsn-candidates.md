@@ -1,7 +1,7 @@
 ---
 title: "Các ứng viên khả quy"
 source: content/F7-type-theory/06-girard-normalization/02-girsn-candidates.md
-source_hash: "b6497ea9"
+source_hash: "20e81ea7"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một ứng viên là một tập các hạng thức có ba tính chất mà ch�
 Một **hạng thức trung tính** là một hạng thức không phải là một phép trừu tượng hóa: một biến hoặc một phép áp dụng, như trong @def:stlc-reducible.
 :::
 
+::: lean def:girsn-neutral
+:::
+
 Một hạng thức trung tính $M$ không tạo ra redex mới khi nó được đặt trước một đối số: các redex của $M N$ là các redex của $M$ và của $N$. Đây là lý do của điều kiện CR3 dưới đây, như trong chứng minh của @prop:stlc-reducible-sn.
 
 ::: definition def:girsn-candidate (Ứng viên khả quy)
@@ -24,6 +27,9 @@ Một **ứng viên khả quy** là một tập $R$ các hạng thức có ba t�
 3. (CR3) Nếu $M$ trung tính và mọi $M'$ với $M \to_\beta M'$ thuộc $R$, thì $M \in R$.
 
 Ta viết $\mathcal{C}$ cho tập mọi ứng viên.
+:::
+
+::: lean def:girsn-candidate
 :::
 
 Một hạng thức trung tính ở dạng chuẩn không có kết quả rút gọn nào, nên CR3 đặt nó vào mọi ứng viên. Đặc biệt mọi ứng viên chứa mọi biến, và vì thế nó khác rỗng.
@@ -42,6 +48,9 @@ Tập SN là một ứng viên, và nó chứa mọi ứng viên.
 CR1 đúng theo định nghĩa. Với CR2, một phép rút gọn vô hạn của $M'$ sẽ cho một phép rút gọn vô hạn của $M$, với bước $M \to_\beta M'$ ở đầu. Với CR3, một phép rút gọn vô hạn của $M$ bắt đầu với một bước tới một $M'$ nào đó và tiếp tục như một phép rút gọn vô hạn của $M'$; nếu mọi $M'$ như vậy thuộc SN, thì không có phép rút gọn vô hạn nào. Mọi ứng viên là một tập con của SN theo CR1.
 :::
 
+::: lean prop:girsn-sn-candidate
+:::
+
 ## Mũi tên và phép giao
 
 Với các tập hạng thức $R$ và $S$, cho
@@ -56,6 +65,9 @@ Nếu $R$ và $S$ là các ứng viên, thì $R \to S$ cũng vậy.
 Chứng minh của @prop:stlc-reducible-sn cho kiểu $A \to B$ chỉ dùng CR1 đến CR3 cho $\mathrm{Red}_A$ và $\mathrm{Red}_B$. Ta lặp lại nó với $R$ và $S$. Với CR1, cho $M \in R \to S$. Một biến $x$ thuộc $R$, nên $M x \in S \subseteq \mathrm{SN}$, và một phép rút gọn vô hạn của $M$ sẽ cho một phép rút gọn vô hạn của $M x$. Với CR2, nếu $M \in R \to S$ và $M \to_\beta M'$, thì với $N \in R$ ta có $M N \in S$ và $M N \to_\beta M' N$, nên $M' N \in S$ theo CR2 cho $S$. Với CR3, cho $M$ trung tính với mọi kết quả rút gọn một bước của nó thuộc $R \to S$, và cho $N \in R$. Ta chứng minh $M N \in S$ bằng quy nạp theo $\nu(N)$, số này tồn tại theo CR1 cho $R$. Hạng thức $M N$ là trung tính, nên theo CR3 cho $S$ chỉ cần mỗi kết quả rút gọn một bước của $M N$ thuộc $S$. Vì $M$ không phải là một phép trừu tượng hóa, $M N$ không phải là một redex, nên một bước của $M N$ là một bước của $M$ hoặc của $N$. Một bước tới $M' N$ có $M' \in R \to S$, nên $M' N \in S$. Một bước tới $M N'$ có $N' \in R$ theo CR2 cho $R$ và $\nu(N') < \nu(N)$, nên $M N' \in S$ theo giả thiết quy nạp.
 :::
 
+::: lean prop:girsn-arrow
+:::
+
 ::: proposition prop:girsn-forall (Giao của các ứng viên)
 1. Giao của một họ khác rỗng các ứng viên là một ứng viên.
 2. Cho $\mathrm{N}_0$ là tập các hạng thức $M \in \mathrm{SN}$ sao cho không phép rút gọn nào của $M$ kết thúc ở một phép trừu tượng hóa. Khi đó $\mathrm{N}_0$ là một ứng viên, và nó nằm trong mọi ứng viên. Vậy $\mathrm{N}_0$ là giao của mọi ứng viên.
@@ -64,6 +76,9 @@ Chứng minh của @prop:stlc-reducible-sn cho kiểu $A \to B$ chỉ dùng CR1 
 ::: proof
 1. Cho $R = \bigcap_i R_i$, với ít nhất một chỉ số $i_0$. Khi đó $R \subseteq R_{i_0} \subseteq \mathrm{SN}$. Nếu $M \in R$ và $M \to_\beta M'$, thì $M' \in R_i$ với mỗi $i$ theo CR2 cho $R_i$. Nếu $M$ trung tính và các kết quả rút gọn của nó thuộc $R$, thì chúng thuộc mỗi $R_i$, nên $M \in R_i$ theo CR3 cho $R_i$, với mỗi $i$.
 2. CR1 đúng theo định nghĩa. Với CR2, các phép rút gọn của một kết quả rút gọn $M'$ của $M$ là các phần của các phép rút gọn của $M$. Với CR3, cho $M$ trung tính với mọi kết quả rút gọn một bước của nó thuộc $\mathrm{N}_0$. Khi đó $M \in \mathrm{SN}$, như trong @prop:girsn-sn-candidate. Một phép rút gọn của $M$ hoặc là rỗng, và kết thúc ở $M$ trung tính, hoặc bắt đầu với một bước tới một kết quả rút gọn, và khi đó nó không kết thúc ở một phép trừu tượng hóa. Vậy $M \in \mathrm{N}_0$. Bây giờ cho $R$ là một ứng viên. Ta chỉ ra rằng mỗi $M \in \mathrm{N}_0$ thuộc $R$, bằng quy nạp theo $\nu(M)$. Hạng thức $M$ là trung tính, vì phép rút gọn rỗng kết thúc ở $M$. Các kết quả rút gọn một bước của nó thuộc $\mathrm{N}_0$ theo CR2, với $\nu$ nhỏ hơn, nên chúng thuộc $R$ theo giả thiết quy nạp, và $M \in R$ theo CR3 cho $R$.
+:::
+
+::: lean prop:girsn-forall
 :::
 
 Vậy các ứng viên, sắp thứ tự theo bao hàm, nằm giữa ứng viên nhỏ nhất $\mathrm{N}_0$ và ứng viên lớn nhất SN (@fig:girsn-lattice). Mọi họ ứng viên có một cận dưới lớn nhất, là giao của họ, hoặc SN với họ rỗng. Mọi họ cũng có một cận trên nhỏ nhất, là giao của các ứng viên chứa mọi thành viên của họ, nên $\mathcal{C}$ là một dàn đầy đủ. @exr:girsn-reach cho nhiều ứng viên nằm giữa hai đầu.

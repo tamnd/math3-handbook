@@ -21,6 +21,9 @@ A graph $G$ with at least two vertices is traceable if and only if $G \vee K_1$ 
 Let $v_1, \dots, v_n$ be a Hamiltonian path of $G$. Then $y, v_1, \dots, v_n, y$ is a Hamiltonian cycle of $G \vee K_1$. Conversely, remove $y$ from a Hamiltonian cycle of $G \vee K_1$. What is left is a path through all vertices of $G$.
 :::
 
+::: lean prop:ham-traceable
+:::
+
 ## The crossing argument
 
 The proof of Dirac's theorem in D1 has one step that does the real work. A path through some vertices closes to a cycle through the same vertices when its two ends have many neighbours. We isolate this step.

@@ -1,7 +1,7 @@
 ---
 title: Phân hoạch phẳng và cách lát hình thoi
 source: content/D2-combinatorics/02-lgv/04-lgv-plane-partitions.md
-source_hash: "dae34108"
+source_hash: "4fc1c4a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Vẽ chồng khối lên mặt phẳng như mắt nhìn thấy nó từ rất xa
 Các đường thẳng trên mặt phẳng song song với $e_1$, $e_2$ và $e_3$ đi qua các điểm $u e_1 + v e_2$ với $u, v \in \mathbb{Z}$ cắt mặt phẳng thành các tam giác đơn vị. Một hình thoi đơn vị là hợp của hai tam giác đơn vị có một cạnh chung. Một cách **lát hình thoi** một miền là một tập các hình thoi đơn vị phủ kín miền đó và không có điểm trong chung.
 :::
 
+::: lean def:lgv-lozenge-tiling
+:::
+
 Một hình thoi đơn vị có các cạnh song song với hai trong ba vectơ, nên có ba loại hình thoi. Để ý rằng $e_1 + e_2 + e_3 = 0$. Vậy đường chéo ngắn của một hình thoi song song với vectơ thứ ba, và mỗi tam giác đơn vị có một cạnh theo mỗi hướng trong ba hướng. Từ hướng $(1, 1, 1)$, mắt nhìn thấy đỉnh của mỗi chồng khối và các mặt hướng theo $+x$ và theo $+y$. Ở chỗ không có khối nào, nó nhìn thấy đáy hộp và hai thành phía sau. Các mặt này tạo thành một cách lát hình thoi của $H(a, b, c)$, như trong @fig:lgv-lozenges. Có $ab$ mặt đỉnh, $bc$ mặt hướng theo $+x$ và $ca$ mặt hướng theo $+y$.
 
 ::: figure fig:lgv-lozenges {fig=d2-lgv-lozenges width=0.62}
@@ -45,7 +48,7 @@ Phân hoạch phẳng $\pi$ dưới dạng một cách lát hình thoi của l�
 
 Các đường đi đến từ một bổ đề về hai đường đi trên lưới nằm cạnh nhau. Với một đường đi trên lưới, độ cao của các bước E của nó là tọa độ $y$ của các bước này, theo thứ tự.
 
-::: lemma lem:lgv-side-by-side (Các đường đi nằm cạnh nhau)
+::: lemma lem:lgv-side-by-side (Các đường đi nằm cạnh nhau) {lean="none: needs planar lattice-path geometry"}
 Cho $L$ là một đường đi trên lưới từ $(x_0, y_0)$ có các bước E nằm ở các độ cao $h_1 \le \dots \le h_r$. Cho $L'$ là một đường đi trên lưới từ $(x_0 + 1, y'_0)$ với $y'_0 \le y_0$, có các bước E nằm ở các độ cao $h'_1 \le \dots \le h'_{r'}$ với $r' \ge r$. Khi đó $L$ và $L'$ không gặp nhau khi và chỉ khi $h'_t < h_t$ với $t = 1, \dots, r$. Trong trường hợp này, tại mỗi độ cao mà cả hai đường đi đạt tới, mọi điểm của $L'$ nằm bên phải mọi điểm của $L$.
 :::
 
@@ -57,7 +60,7 @@ Giả sử $h'_t < h_t$ với mọi $t \le r$. Mỗi $t$ với $h_t \le h$ có $
 Giả sử ngược lại rằng $h'_t \ge h_t$ với một $t \le r$ nào đó, và lấy $t$ nhỏ nhất như vậy. Đặt $h = h_t$. Cả hai đường đi đều đạt tới độ cao $h$, vì $y'_0 \le y_0 \le h \le h'_t$. Với $s < t$ ta có $h'_s < h_s \le h$, và $h'_s \ge h'_t \ge h$ với $s \ge t$. Vậy giá trị $x$ nhỏ nhất của $L'$ tại độ cao $h$ là $x_0 + 1 + (t - 1) = x_0 + t$. Các bước E của $L$ tại các độ cao $h_1, \dots, h_t$ đều nhiều nhất là $h$, nên giá trị $x$ lớn nhất của $L$ ở đó ít nhất là $x_0 + t$, và giá trị $x$ nhỏ nhất của nó nhiều nhất là $x_0 + t - 1$. Vậy điểm $(x_0 + t, h)$ nằm trên cả hai đường đi.
 :::
 
-::: proposition prop:lgv-plane-partition-tiling (Ba bức tranh của một phân hoạch phẳng)
+::: proposition prop:lgv-plane-partition-tiling (Ba bức tranh của một phân hoạch phẳng) {lean="none: three bijections, long"}
 Với $i = 1, \dots, a$, đặt $A_i = (i, -i)$ và $B_i = (i + b, c - i)$. Có các song ánh giữa các phân hoạch phẳng trong hộp $a \times b \times c$, các cách lát hình thoi của $H(a, b, c)$, và các danh sách đường đi trên lưới $L_i$ từ $A_i$ tới $B_i$, $i = 1, \dots, a$, không gặp nhau.
 :::
 
@@ -79,7 +82,7 @@ Cách lát của @fig:lgv-lozenges cùng với hai chuỗi hình thoi của nó,
 
 ## Công thức của MacMahon
 
-::: theorem thm:lgv-macmahon-box (Công thức hộp của MacMahon)
+::: theorem thm:lgv-macmahon-box (Công thức hộp của MacMahon) {lean="none: rests on LGV and a determinant evaluation"}
 Với $a, b, c \ge 1$,
 $$ \operatorname{PP}(a, b, c) = \det \left( \binom{b + c}{b - i + j} \right)_{i,j=1}^{a} = \prod_{i=1}^{a} \prod_{j=1}^{b} \prod_{k=1}^{c} \frac{i + j + k - 1}{i + j + k - 2} . $$ {#eq:lgv-macmahon}
 :::
@@ -105,7 +108,7 @@ for i := 1; i <= a; i++ {
 }
 ```
 
-::: corollary cor:lgv-tilings-of-hexagon (Các cách lát một lục giác)
+::: corollary cor:lgv-tilings-of-hexagon (Các cách lát một lục giác) {lean="none: rests on MacMahon"}
 Số cách lát hình thoi của $H(a, b, c)$ là tích trong @eq:lgv-macmahon. Đặc biệt, $H(1, 1, 1)$ có 2 cách lát, $H(2, 2, 2)$ có 20 và $H(3, 3, 3)$ có 980.
 :::
 

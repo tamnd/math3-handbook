@@ -1,7 +1,7 @@
 ---
 title: Giải tích kỳ dị
 source: content/D2-combinatorics/11-coefficient-asymptotics/06-acf-singularity.md
-source_hash: "8aeebbe0"
+source_hash: "715bff64"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ \binom{2n}{n} = \frac{(2n)!}{(n!)^2} \sim \frac{\sqrt{4\pi n} \, (2n/e)^{2n}}
 Vậy $c_n(\tfrac12) \sim n^{-1/2}/\sqrt\pi$, và $\Gamma(\tfrac12) = \sqrt\pi$ theo N1. Đi lên và đi xuống từng bước 1 cho mọi $\alpha = \tfrac12 + k$ với $k$ nguyên. Trường hợp tổng quát dùng một tính chất của hàm gamma, $\Gamma(n + \alpha)/\Gamma(n + 1) \sim n^{\alpha - 1}$, với $c_n(\alpha) = \Gamma(n + \alpha)/\bigl(\Gamma(\alpha) \, \Gamma(n + 1)\bigr)$.
 :::
 
+::: lean thm:acf-standard-scale
+:::
+
 Trường hợp hay dùng nhất là $\alpha = -\tfrac12$. Ở đây $\Gamma(-\tfrac12) = \Gamma(\tfrac12)/(-\tfrac12) = -2\sqrt\pi$, nên
 $$ [z^n] \sqrt{1 - z} \sim -\frac{1}{2\sqrt\pi \, n^{3/2}} . $$ {#eq:acf-sqrt}
 @fig:acf-scale cho thấy thang này. Trên thang logarit theo cả $n$ và hệ số, mỗi $\alpha$ cho một đường thẳng có hệ số góc $\alpha - 1$. Một điểm kỳ dị tại $\rho$ thay cho 1 nhân các hệ số với $\rho^{-n}$, vì $[z^n] f(z/\rho) = \rho^{-n} [z^n] f(z)$.
@@ -42,6 +45,9 @@ Theo D1, $C(z) = \bigl(1 - \sqrt{1 - 4z}\bigr)/(2z)$, nên $C_n = -\tfrac12 [z^{
 $$ C_n \sim \frac12 \cdot \frac{4^{n+1}}{2\sqrt\pi \, (n + 1)^{3/2}} \sim \frac{4^n}{\sqrt\pi \, n^{3/2}} . $$
 :::
 
+::: lean prop:acf-catalan
+:::
+
 Tỉ số của $C_n$ với công thức bằng $0.81$ khi $n = 5$, $0.90$ khi $n = 10$ và $0.99$ khi $n = 100$, như @fig:acf-catalan cho thấy. Nó tiến tới 1 như $1 - \frac{9}{8n}$, nên sai số tương đối là $O(1/n)$, như với các hệ số nhị thức.
 
 ## Định lý chuyển
@@ -50,7 +56,7 @@ Hàm Catalan là một căn bậc hai chính xác. Hàm Motzkin thì không: $\s
 $$ A(z) = c_0 + c_1 (1 - z/\rho)^{1/2} + c_2 (1 - z/\rho) + c_3 (1 - z/\rho)^{3/2} + \cdots , $$
 và các hệ số của mỗi số hạng có được từ @thm:acf-standard-scale. Các lũy thừa nguyên là đa thức và không đóng góp gì khi $n$ lớn. Định lý biện minh cho cách đọc từng số hạng này là **định lý chuyển** của P. Flajolet và A. Odlyzko [@flajoletodlyzko1990]. Định lý cần $A$ giải tích trên một miền lớn hơn đĩa một chút, một [miền Delta]{.idx}: một đĩa $\lvert z \rvert < R$ với $R > \rho$, bỏ đi một hình nêm mỏng quanh nửa đường thẳng từ $\rho$ đi ra ngoài. Trong một miền như vậy, căn bậc hai có một giá trị duy nhất.
 
-::: theorem thm:acf-transfer (Định lý chuyển cho căn bậc hai)
+::: theorem thm:acf-transfer (Định lý chuyển cho căn bậc hai) {lean="none: Delta domains and Hankel contours, long"}
 Cho $A$ giải tích trên một miền Delta tại $\rho > 0$, và giả sử khi $z \to \rho$ trong miền này,
 $$ A(z) = c_0 + c_1 \sqrt{1 - z/\rho} + O(1 - z/\rho) . $$
 Khi đó

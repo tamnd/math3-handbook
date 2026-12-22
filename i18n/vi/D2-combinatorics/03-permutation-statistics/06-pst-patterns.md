@@ -1,7 +1,7 @@
 ---
 title: Mẫu
 source: content/D2-combinatorics/03-permutation-statistics/06-pst-patterns.md
-source_hash: "df748644"
+source_hash: "57c4d0b5"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Ba ánh xạ của $S_n$ tác động lên các mẫu. Phép đảo ngược $w_
 
 ## Các mẫu độ dài 3
 
-::: theorem thm:pst-avoid-132 (Các hoán vị tránh 132)
+::: theorem thm:pst-avoid-132 (Các hoán vị tránh 132) {lean="none: a Catalan decomposition of avoiders, long"}
 Với mỗi $n \ge 0$, $|\operatorname{Av}_n(132)| = C_n$, số Catalan. Điều tương tự đúng với các mẫu $231$, $213$ và $312$.
 :::
 
@@ -77,7 +77,10 @@ Một lượt qua ngăn xếp. Mỗi hình cho thấy đầu ra ở bên trái, 
 Một hoán vị $w$ là **sắp được bằng ngăn xếp** nếu @alg:pst-stack-sort cho ra $1 2 \cdots n$.
 :::
 
-::: theorem thm:pst-stack-sortable (Định lý Knuth về ngăn xếp)
+::: lean def:pst-stack-sortable
+:::
+
+::: theorem thm:pst-stack-sortable (Định lý Knuth về ngăn xếp) {lean="none: rests on the stack algorithm and on thm:pst-avoid-132"}
 Một hoán vị sắp được bằng ngăn xếp khi và chỉ khi nó tránh $231$. Vậy có $C_n$ hoán vị của $[n]$ sắp được bằng ngăn xếp.
 :::
 
@@ -95,7 +98,7 @@ Knuth đặt câu hỏi này cho ngăn xếp và hàng đợi năm 1968 [@knuth1
 
 Với một mẫu độ dài 3, số hoán vị tránh nó tăng như $4^n$, vì $C_n \le 4^n$. Với các mẫu dài hơn, công thức đếm chính xác rất hiếm. Bóna đếm các hoán vị tránh $1342$, số này tăng như $8^n$ [@bona1997], và số hoán vị tránh $1234$ tăng như $9^n$. Với $1324$ chưa có công thức nào được biết. Stanley và Wilf phỏng đoán rằng mọi mẫu chỉ có không quá số mũ hoán vị tránh nó, và Marcus và Tardos chứng minh điều đó năm 2004.
 
-::: theorem thm:pst-marcus-tardos (Định lý Marcus-Tardos)
+::: theorem thm:pst-marcus-tardos (Định lý Marcus-Tardos) {lean="none: the Füredi-Hajnal argument, long"}
 Với mỗi mẫu $p$ có một hằng số $c_p$ sao cho $|\operatorname{Av}_n(p)| \le c_p^{\,n}$ với mọi $n$.
 :::
 

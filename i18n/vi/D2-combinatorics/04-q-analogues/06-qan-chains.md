@@ -1,7 +1,7 @@
 ---
 title: Xích không gian con và phép q-đếm
 source: content/D2-combinatorics/04-q-analogues/06-qan-chains.md
-source_hash: "c901f0af"
+source_hash: "bd5324a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Các không gian con của $\mathbb{F}_2^3$ sắp theo quan hệ bao hàm. Hàng
 
 Các tập con của $[n]$ có $n!$ xích tối đại, mỗi xích ứng với một cách sắp thứ tự. Với không gian con, giai thừa trở thành $q$-giai thừa.
 
-::: theorem thm:qan-maximal-chains (Xích tối đại của không gian con)
+::: theorem thm:qan-maximal-chains (Xích tối đại của không gian con) {lean="none: rests on thm:qan-subspace-count"}
 Số xích tối đại các không gian con của $\mathbb{F}_p^n$ là $[n]_p!$.
 :::
 
@@ -41,11 +41,14 @@ Cho $k_1, \dots, k_r \ge 0$ có tổng $n$. **Hệ số q-đa thức** là
 $$ \binom{n}{k_1, \dots, k_r}_q = \frac{[n]_q!}{[k_1]_q! \, [k_2]_q! \cdots [k_r]_q!} . $$ {#eq:qan-q-multinomial}
 :::
 
+::: lean def:qan-q-multinomial
+:::
+
 Với $r = 2$ nó là hệ số nhị thức Gauss $\binom{n}{k_1}_q$. Giản ước các giai thừa trong tích các nhị thức Gauss:
 $$ \binom{n}{k_1, \dots, k_r}_q = \binom{k_1 + k_2}{k_2}_q \binom{k_1 + k_2 + k_3}{k_3}_q \cdots \binom{n}{k_r}_q . $$ {#eq:qan-multinomial-product}
 Vậy hệ số $q$-đa thức là một đa thức với hệ số nguyên không âm, và giá trị của nó tại $q = 1$ là hệ số đa thức. Hai ý nghĩa của nhị thức Gauss được chuyển sang.
 
-::: proposition prop:qan-multinomial-meaning (Hai ý nghĩa của hệ số q-đa thức)
+::: proposition prop:qan-multinomial-meaning (Hai ý nghĩa của hệ số q-đa thức) {lean="none: rests on the words and the subspace counts with flags"}
 Cho $k_1, \dots, k_r \ge 0$ có tổng $n$.
 
 1. Trên các từ $u$ có $k_j$ chữ $j$ với mỗi $j$, $\sum_u q^{\operatorname{inv}(u)} = \binom{n}{k_1, \dots, k_r}_q$.

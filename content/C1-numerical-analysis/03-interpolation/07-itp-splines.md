@@ -14,6 +14,9 @@ Eight data points at $x = 0, \dots, 7$. Black: the interpolating polynomial of d
 Let $a = x_0 < x_1 < \dots < x_n = b$ be knots. A **cubic spline** on them is a function $s \in C^2[a, b]$ that is a polynomial of degree at most 3 on each $[x_i, x_{i + 1}]$. A **natural cubic spline** also has $s''(a) = s''(b) = 0$.
 :::
 
+::: lean def:itp-spline
+:::
+
 The name comes from the thin wooden ruler, the spline, that draftsmen bent through pegs; Schoenberg gave the mathematical definition [@schoenberg1946]. Count the conditions for an interpolating spline: $n$ cubics have $4n$ coefficients, and the values at the knots and the continuity of $s'$ and $s''$ at the $n - 1$ interior knots give $2n + 2(n - 1) = 4n - 2$ conditions. Two conditions remain, one at each end. The natural spline takes $s'' = 0$ there.
 
 Let $h_i = x_{i + 1} - x_i$, let $d_i = (y_{i + 1} - y_i)/h_i$ be the slope of the chord, and let $M_i = s''(x_i)$ be the unknown second derivatives. On $[x_i, x_{i + 1}]$ the function $s''$ is linear, from $M_i$ to $M_{i + 1}$. Integrating twice and fitting the values $y_i, y_{i + 1}$ gives

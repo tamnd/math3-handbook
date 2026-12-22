@@ -1,0 +1,12 @@
+key: felzenszwalbhuttenlocher2012
+type: article
+authors: [Pedro F. Felzenszwalb, Daniel P. Huttenlocher]
+title: Distance Transforms of Sampled Functions
+journal: Theory of Computing
+volume: 8
+number: 19
+year: 2012
+pages: 415-428
+doi: 10.4086/toc.2012.v008a019
+open: true
+note: Computes the minimum of squared distances plus a sampled function on a grid in linear time, by the lower envelope of parabolas.

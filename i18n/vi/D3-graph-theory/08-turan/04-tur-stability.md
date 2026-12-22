@@ -1,7 +1,7 @@
 ---
 title: "Tính ổn định"
 source: content/D3-graph-theory/08-turan/04-tur-stability.md
-source_hash: "58a5dbfe"
+source_hash: "97e5c7b5"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \sum_{v \in C} \deg v \le 2\ell + 2(n - \ell) = 2n . $$
 Nhưng mỗi bậc lớn hơn $2n/5$, nên tổng lớn hơn $\ell \cdot 2n/5 \ge 2n$. Mâu thuẫn này chứng minh định lý.
 :::
 
+::: lean thm:tur-andrasfai
+:::
+
 ## Cận là chặt
 
 ::: proposition prop:tur-blowup (Đồ thị thổi phồng của $C_5$)
@@ -34,6 +37,9 @@ Cho $t \ge 1$. Thay mỗi đỉnh của chu trình 5 đỉnh bằng một tập 
 
 ::: proof
 Hai đỉnh chỉ kề nhau nếu các tập của chúng đến từ hai đỉnh kề nhau của $C_5$. Một tam giác sẽ đến từ ba đỉnh đôi một kề nhau của $C_5$, mà $C_5$ không có ba đỉnh như vậy. Mỗi đỉnh có $t$ láng giềng trong mỗi tập của hai tập kề bên. Lấy mỗi tập một đỉnh cho một chu trình 5 đỉnh, nên đồ thị không phải là đồ thị hai phía.
+:::
+
+::: lean prop:tur-blowup
 :::
 
 Đồ thị này là [đồ thị thổi phồng]{.idx} của $C_5$, được vẽ trong @fig:tur-blowup. Vậy hằng số $2/5$ trong @thm:tur-andrasfai không thể hạ thấp. Hãy để ý định lý nói gì về số cạnh. Một đồ thị với $\delta > 2n/5$ có hơn $n^2/5$ cạnh, thấp hơn nhiều so với $n^2/4$ của Mantel. Một điều kiện về bậc nhỏ nhất mạnh hơn một điều kiện về số cạnh, và nó cho đúng cấu trúc.

@@ -10,6 +10,9 @@ The search trees of Chapter 10 have a start vertex, and every other vertex has a
 A **rooted tree** is a tree $T$ with one chosen vertex $r$, the root. For a vertex $v \ne r$, the [parent]{.idx} of $v$ is the vertex after $v$ on the path from $v$ to $r$, and $v$ is a [child]{.idx} of its parent.
 :::
 
+::: lean def:rooted-tree
+:::
+
 Each vertex other than the root has exactly one parent, and the root has none. The [depth]{.idx} of $v$ is the length of the path from $v$ to $r$, and the [height]{.idx} of the tree is the largest depth. The vertices on the path from $v$ to $r$ are the [ancestors]{.idx} of $v$, and $v$ is a [descendant]{.idx} of each of them. Each vertex $v$ is the root of the subtree of its descendants. In a rooted tree one often calls a vertex with no child a leaf. This differs from @def:leaf only at the root: a root of degree 1 has a child.
 
 Any vertex of a tree can serve as the root, so a tree with $n$ vertices gives $n$ rooted trees. The parent function determines the tree: the edges are the pairs $\{v, \mathrm{parent}(v)\}$. This is how programs store a rooted tree, as in the union-find structure of @alg:union-find. When the children of each vertex are put in an order, from left to right, the tree is an [ordered tree]{.idx}.
@@ -41,6 +44,9 @@ A binary tree of height $h$ has at most $2^{h+1} - 1$ vertices. So a binary tree
 
 ::: proof
 At depth $d$ there are at most $2^d$ vertices, since each vertex has at most two children. So there are at most $1 + 2 + \dots + 2^h = 2^{h+1} - 1$ vertices.
+:::
+
+::: lean prop:tree-binary-height
 :::
 
 This bound is behind the speed of search trees: a binary tree that stores $n$ keys can have height close to $\log_2 n$, and a search follows one path from the root. It is also behind a bound on sorting. A sorting method that compares two keys at each step follows a binary tree whose leaves are the $n!$ possible orders, so some order needs at least $\log_2 n!$ comparisons, which is about $n \log_2 n$.

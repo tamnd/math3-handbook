@@ -37,7 +37,7 @@ Cho $1 \le p \le \infty$, $g, h \in \ell^1$ và $x \in \ell^p$.
 :::
 
 ::: proof
-(a) Mẫu $\lvert x[n-k] \rvert$ không quá $\lVert x \rVert_\infty \le \lVert x \rVert_p$, nên $\sum_k \lvert h[k]\, x[n-k] \rvert \le \lVert h \rVert_1 \lVert x \rVert_p$ với mọi $n$, và $h * x$ tồn tại. Để chặn chuẩn, xét các tổng riêng $\sum_{\lvert k \rvert \le K} \lvert h[k] \rvert\, \lvert S^k x \rvert$, trong đó $\lvert S^k x \rvert$ là tín hiệu gồm các giá trị tuyệt đối. Mỗi $S^k$ giữ nguyên chuẩn. Theo bất đẳng thức Minkowski, các tổng riêng có chuẩn không quá $\lVert h \rVert_1 \lVert x \rVert_p$. Tại mỗi $n$ chúng tăng theo $K$, nên giới hạn có cùng chặn đó, theo định lý hội tụ đơn điệu khi $p < \infty$ và một cách trực tiếp khi $p = \infty$. Tại mỗi $n$, giới hạn không nhỏ hơn $\lvert h * x \rvert$.
+(a) Mẫu $\lvert x[n-k] \rvert$ không quá $\lVert x \rVert_\infty \le \lVert x \rVert_p$, nên $\sum_k \lvert h[k]\, x[n-k] \rvert \le \lVert h \rVert_1 \lVert x \rVert_p$ với mọi $n$, và $h * x$ tồn tại. Để chặn chuẩn, xét các tổng riêng $\sum_{\lvert k \rvert \le K} \lvert h[k] \rvert\, \lvert S^k x \rvert$, trong đó $\lvert S^k x \rvert$ là tín hiệu gồm các giá trị tuyệt đối. Mỗi $S^k$ giữ nguyên chuẩn. Theo bất đẳng thức Minkowski, các tổng riêng có chuẩn không quá $\lVert h \rVert_1 \lVert x \rVert_p$. Tại mỗi $n$ chúng tăng theo $K$, nên giới hạn có cùng cận đó, theo định lý hội tụ đơn điệu khi $p < \infty$ và một cách trực tiếp khi $p = \infty$. Tại mỗi $n$, giới hạn không nhỏ hơn $\lvert h * x \rvert$.
 
 (b) Đặt $j = n - k$ trong tổng. Các khẳng định còn lại suy ra từ định nghĩa.
 

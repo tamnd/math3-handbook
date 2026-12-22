@@ -42,6 +42,9 @@ $$ a_N (K - \varepsilon)^{n - N} \le a_n \le a_N (K + \varepsilon)^{n - N} . $$
 Take the $n$th roots. Since $c^{1/n} \to 1$ for each constant $c > 0$, the $n$th roots of the two sides tend to $K - \varepsilon$ and $K + \varepsilon$. So $K - 2\varepsilon \le a_n^{1/n} \le K + 2\varepsilon$ for all large $n$.
 :::
 
+::: lean lem:acf-ratio
+:::
+
 The converse fails. The sequence with $a_n = 2^n$ for even $n$ and $a_n = 2^{n+1}$ for odd $n$ has $a_n^{1/n} \to 2$, but its ratios are alternately 4 and 1. @fig:acf-ratio shows the ratios of three sequences of this book. Those of the Fibonacci numbers reach $\varphi$ fast. Those of the Catalan numbers are $C_{n+1}/C_n = 2(2n + 1)/(n + 2) = 4 - 6/(n + 2)$, and they approach 4 only like $1/n$.
 
 ::: figure fig:acf-ratio {fig=d2-acf-ratio width=0.9}
@@ -56,7 +59,7 @@ For the Catalan numbers $4 - 6/(n + 2) = 4 (1 - \frac{3}{2n} + \dots)$, so the r
 
 Chapter 6 found the growth of a sequence with a rational generating function from the root of the denominator with the smallest absolute value (@eq:tfm-dominant). The next proposition is the general form of this rule for the growth rate.
 
-::: proposition prop:acf-rational-growth (The growth rate of a rational function)
+::: proposition prop:acf-rational-growth (The growth rate of a rational function) {lean="none: needs partial fractions over `ℂ`"}
 Let $A(x) = P(x)/Q(x)$, where the polynomials $P$ and $Q$ have no common root, $Q(0) \ne 0$, and $Q$ has a root. Let $\rho$ be the smallest absolute value of a complex root of $Q$. Then the coefficients $a_n$ of $A$ have the exponential growth rate $1/\rho$.
 :::
 

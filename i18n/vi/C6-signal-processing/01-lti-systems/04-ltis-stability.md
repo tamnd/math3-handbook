@@ -10,7 +10,7 @@ Một bộ lọc trong một chiếc máy chạy rất lâu, trên những đầ
 
 ## Đầu vào bị chặn, đầu ra bị chặn
 
-Tổng tích lũy $y[n] = y[n-1] + x[n]$ có đáp ứng xung là bước nhảy đơn vị $u$. Đầu vào $1, 1, 1, \dots$ từ thời điểm $0$ bị chặn bởi $1$, nhưng đầu ra là $n + 1$. Với $y[n] = 0.9\, y[n-1] + 0.1\, x[n]$ và $\lvert x[n] \rvert \le 1$, chặn $\lvert y[n-1] \rvert \le 1$ kéo theo $\lvert y[n] \rvert \le 0.9 + 0.1 = 1$. Vậy đầu ra này luôn bị chặn bởi $1$.
+Tổng tích lũy $y[n] = y[n-1] + x[n]$ có đáp ứng xung là bước nhảy đơn vị $u$. Đầu vào $1, 1, 1, \dots$ từ thời điểm $0$ bị chặn bởi $1$, nhưng đầu ra là $n + 1$. Với $y[n] = 0.9\, y[n-1] + 0.1\, x[n]$ và $\lvert x[n] \rvert \le 1$, cận $\lvert y[n-1] \rvert \le 1$ kéo theo $\lvert y[n] \rvert \le 0.9 + 0.1 = 1$. Vậy đầu ra này luôn bị chặn bởi $1$.
 
 ::: definition def:ltis-stable (Bộ lọc ổn định)
 Một bộ lọc với đáp ứng xung $h$ là **ổn định đầu vào bị chặn đầu ra bị chặn**, gọi tắt là ổn định, nếu với mọi tín hiệu bị chặn $x$, tích chập $x * h$ tồn tại và bị chặn.

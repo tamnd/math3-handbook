@@ -22,6 +22,9 @@ By induction on the number of passes, the invariant holds after every pass. But 
 A **loop variant** of a loop is a function $V$ of the variables of the algorithm with values in $\mathbb{N}$ such that each pass through the loop makes the value of $V$ smaller.
 :::
 
+::: lean def:amz-variant
+:::
+
 If $V$ has the value $V_0$ before the first pass, then it is at most $V_0 - k$ after $k$ passes. Since $V \geq 0$, the loop makes at most $V_0$ passes. A natural number cannot decrease forever, and this is the whole argument. A variant often gives a bound on the cost too. If $V$ falls by at least half at each pass, the loop makes at most $\lfloor \log_2 V_0 \rfloor + 1$ passes while $V \geq 1$.
 
 Euclid's algorithm (@alg:euclid) replaces $(a, b)$ with $(b, a \bmod b)$ while $b \neq 0$. Its invariant is $\gcd(a, b) = \gcd(a_0, b_0)$ for the input $(a_0, b_0)$, and F1 proved it in @thm:euclid-algorithm. Its variant is $b$.
@@ -32,6 +35,9 @@ Let $a, b \in \mathbb{N}$. In @alg:euclid the second number $b$ is a loop varian
 
 ::: proof
 A pass replaces $b$ with $a \bmod b$, and $a \bmod b < b$ when $b \geq 1$. So $b$ is a variant. Now look at two passes, from $(a, b)$ to $(b, r)$ to $(r, b \bmod r)$, with $r = a \bmod b \geq 1$. Since $b \geq r \geq 1$, @prop:div-euclid-halving gives $b \bmod r < b/2$. So after $2k$ passes the second number is less than $b/2^k$, if the loop has not stopped. Take $k = \lfloor \log_2 b \rfloor + 1$. Then $b < 2^k$, so the second number is less than 1, and it is 0. The loop has stopped after at most $2k$ passes.
+:::
+
+::: lean prop:amz-euclid-variant
 :::
 
 For $(89, 55)$ the loop makes 9 passes, and the bound is $2 \cdot 5 + 2 = 12$. @sec:amz-lean counts these passes in Lean.

@@ -1,7 +1,7 @@
 ---
 title: "Logic bậc hai xem như kiểu"
 source: content/F7-type-theory/05-system-f/04-sysf-logic.md
-source_hash: "bcfffe6b"
+source_hash: "047c180c"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Các đường vòng của Chương 3 rút gọn bằng $\beta$ và $\beta\foral
 Chọn biến ràng buộc $X$ không tự do trong $\Gamma$, $A$, $B$, $C$, $M$ và $N$. Trong phần 1, $k\,M\,N : X$ trong ngữ cảnh $\Gamma, k : A \to B \to X$; khi đó ${\to}\mathrm{I}$ và ${\forall}\mathrm{I}$ cho $A \wedge B$, vì $X \notin \operatorname{FTV}(\Gamma)$. Thể hiện $P\,[A]$ có kiểu $(A \to B \to A) \to A$. Phần 2 làm giống hệt với $A \to X$ và $B \to X$, và thể hiện $P\,[C]$ có kiểu $(A \to C) \to (B \to C) \to C$. Phần 3 là một bước ${\forall}\mathrm{E}$. Trong phần 4, $k\,[B] : A[Y := B] \to X$, nên $k\,[B]\,M : X$. Với phép loại bỏ, $\Gamma \vdash \lambda y{:}A.N : A \to C$, và ${\forall}\mathrm{I}$ áp dụng được vì $Y$ không tự do trong $\Gamma$, cho ta $\Lambda Y.\lambda y{:}A.N : \forall Y.A \to C$, vì $Y$ không tự do trong $C$. Thể hiện $P\,[C]$ có kiểu $(\forall Y.A \to C) \to C$.
 
 Về các phép rút gọn của $\wedge$ và $\vee$, xem @sec:sysf-encodings. Với $\exists$, hạng thức $(\Lambda X.\lambda k.k\,[B]\,M)\,[C]\,(\Lambda Y.\lambda y{:}A.N)$ đi một bước $\beta\forall$ và một bước $\beta$ tới $(\Lambda Y.\lambda y{:}A.N)\,[B]\,M$, rồi một bước $\beta\forall$ và một bước $\beta$ tới $N[Y := B][y := M]$.
+:::
+
+::: lean prop:sysf-connectives
 :::
 
 Các định nghĩa cho ta các quy tắc và các phép rút gọn đường vòng của chúng, nhưng không cho mọi đẳng thức mà một kiểu tích có thể có. Với một biến $p$ có kiểu $A \wedge B$, cặp gồm $\mathrm{fst}\,p$ và $\mathrm{snd}\,p$ có dạng chuẩn tắc $\Lambda X.\lambda k.k\,(p\,[A]\,(\lambda a.\lambda b.a))\,(p\,[B]\,(\lambda a.\lambda b.b))$, với các kiểu của $k$, $a$ và $b$ được lược đi. Đây không phải là $p$, nên theo @thm:sysf-church-rosser nó không $\beta$-bằng $p$.

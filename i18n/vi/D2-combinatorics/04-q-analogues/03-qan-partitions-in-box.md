@@ -1,7 +1,7 @@
 ---
 title: Phân hoạch trong một hộp
 source: content/D2-combinatorics/04-q-analogues/03-qan-partitions-in-box.md
-source_hash: "5da3a1b6"
+source_hash: "c50b4dfd"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $$ \#\{\text{ô phía trên đường của } u\} = \operatorname{inv}(u) . $$ {
 
 Ngược lại, một phân hoạch $\lambda$ nằm vừa hộp $(n - k) \times k$ có duy nhất một đường đi dọc theo mép dưới bên phải của biểu đồ của nó, từ $(0, 0)$ đến $(k, n - k)$. Vậy các từ, các đường đi và các phân hoạch trong hộp là ba cách nhìn của cùng một họ.
 
-::: theorem thm:qan-partitions-in-box (Phân hoạch trong một hộp)
+::: theorem thm:qan-partitions-in-box (Phân hoạch trong một hộp) {lean="none: needs the bijection of partitions in a box with words; long"}
 Với các số nguyên $a, b \ge 0$,
 $$ \sum_{\lambda \text{ nằm vừa hộp } a \times b} q^{|\lambda|} = \binom{a + b}{a}_q , $$ {#eq:qan-box}
 trong đó $|\lambda|$ là tổng các phần của $\lambda$. Vậy hệ số của $q^m$ trong $\binom{a + b}{a}_q$ là số phân hoạch của $m$ thành không quá $a$ phần, mỗi phần không quá $b$.
@@ -42,7 +42,7 @@ Chứng minh của @thm:qan-pascal phân loại các từ theo chữ cuối. Tro
 
 Cho chiều rộng $b$ của hộp tăng lên. Một phân hoạch của $m$ có không quá $a$ phần nằm vừa hộp $a \times b$ một khi $b \ge m$. Vậy với mỗi $m$ hệ số của $q^m$ trong $\binom{a + b}{a}_q$ là số phân hoạch của $m$ thành không quá $a$ phần, một khi $b \ge m$. Qua phép liên hợp, đây cũng là số phân hoạch của $m$ có các phần không quá $a$, và D1 đã đếm chúng bằng tích @eq:gf-partitions-at-most. Điều này chứng minh hệ quả sau.
 
-::: corollary cor:qan-box-limit (Hộp không có cạnh phải)
+::: corollary cor:qan-box-limit (Hộp không có cạnh phải) {lean="none: rests on thm:qan-partitions-in-box"}
 Với mỗi $a \ge 0$, như các chuỗi lũy thừa hình thức theo $q$,
 $$ \lim_{b \to \infty} \binom{a + b}{a}_q = \sum_{\lambda \text{ có không quá } a \text{ phần}} q^{|\lambda|} = \frac{1}{(1 - q)(1 - q^2) \cdots (1 - q^a)} . $$ {#eq:qan-box-limit}
 Giới hạn có nghĩa là với mỗi $m$ hệ số của $q^m$ như nhau với mọi $b \ge m$.
@@ -62,6 +62,9 @@ Tổng lấy trên các $j$ với $0 \le j \le m$ và $0 \le k - j \le n$.
 Cho $u \in W(m + n, k)$, và cắt nó thành phần đầu $u'$ độ dài $m$ và phần sau $u''$ độ dài $n$. Nếu $u'$ có $j$ số một, thì $u' \in W(m, j)$ và $u'' \in W(n, k - j)$, và mỗi cặp từ như vậy cho đúng một $u$. Một nghịch thế của $u$ là một chữ 1 đứng trước một chữ 0. Hoặc cả hai chữ nằm trong $u'$, hoặc cả hai nằm trong $u''$, hoặc chữ 1 nằm trong $u'$ và chữ 0 nằm trong $u''$. Có $j$ số một trong $u'$ và $n - (k - j)$ số không trong $u''$, nên
 $$ \operatorname{inv}(u) = \operatorname{inv}(u') + \operatorname{inv}(u'') + j (n - k + j) . $$
 Lấy tổng $q^{\operatorname{inv}(u)}$ trên các từ với một $j$ cho trước. Theo @thm:qan-inversions-of-words ta được số hạng thứ $j$ ở vế phải của @eq:qan-q-vandermonde. Cộng các số hạng theo $j$.
+:::
+
+::: lean thm:qan-q-vandermonde
 :::
 
 Trong hộp, vết cắt là một đường chéo. Đường của $u$ cắt đường thẳng $x + y = m$ tại điểm $(j, m - j)$ sau $m$ bước. @fig:qan-q-vandermonde cho thấy ba phần của các ô phía trên đường. Các ô phía trên phần đầu của đường tạo thành một phân hoạch trong hộp $(m - j) \times j$, và các ô phía trên phần sau tạo thành một phân hoạch trong hộp $(n - k + j) \times (k - j)$. Giữa chúng là một hình chữ nhật gồm $j$ cột và $n - k + j$ hàng, nằm hoàn toàn phía trên đường. $j (n - k + j)$ ô của nó cho lũy thừa của $q$.

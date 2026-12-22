@@ -1,7 +1,7 @@
 ---
 title: Hệ thức truy hồi của Euler cho p(n)
 source: content/D2-combinatorics/05-partition-identities/04-ptid-recurrence.md
-source_hash: "b3857fb4"
+source_hash: "a6efac83"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ tức là $p(n) = p(n - 1) + p(n - 2) - p(n - 5) - p(n - 7) + p(n - 12) + p(n - 
 Theo @eq:ptid-euler-product, $(q; q)_\infty \cdot \sum_{m \ge 0} p(m) q^m = 1$. Viết thừa số thứ nhất bằng @eq:ptid-pentagonal, và so sánh các hệ số của $q^n$ với $n \ge 1$:
 $$ \sum_{k = -\infty}^{\infty} (-1)^k \, p\bigl(n - k(3k - 1)/2\bigr) = 0 . $$
 Số hạng $k = 0$ là $p(n)$. Chuyển các số hạng khác sang vế phải, và nhóm $k$ với $-k$.
+:::
+
+::: lean thm:ptid-euler-recurrence
 :::
 
 Tổng dừng khi các số ngũ giác vượt quá $n$. Với $n = 30$, các số ngũ giác mở rộng đến 30 là $1, 2, 5, 7, 12, 15, 22, 26$, và
@@ -82,7 +85,7 @@ Năm 1918, G. H. Hardy và S. Ramanujan tìm ra một công thức cho $p(n)$ d�
 
 Cho $\sigma(n)$ là tổng các ước dương của $n$, nên $\sigma(6) = 1 + 2 + 3 + 6 = 12$. Hàm này đến từ phép nhân còn $p(n)$ đến từ phép cộng, nhưng Euler phát hiện rằng $\sigma(n)$ thỏa mãn hệ thức truy hồi của $p(n)$ với một thay đổi.
 
-::: theorem thm:ptid-sigma-recurrence (Hệ thức truy hồi của Euler cho tổng các ước)
+::: theorem thm:ptid-sigma-recurrence (Hệ thức truy hồi của Euler cho tổng các ước) {lean="none: needs the logarithmic derivative of the Euler product"}
 Đặt $\sigma(m) = 0$ với $m < 0$. Với mỗi $n \ge 1$,
 $$ \sigma(n) = \sum_{k \ge 1} (-1)^{k+1} \Bigl( \sigma\bigl(n - \tfrac{k(3k-1)}{2}\bigr) + \sigma\bigl(n - \tfrac{k(3k+1)}{2}\bigr) \Bigr) , $$ {#eq:ptid-sigma-recurrence}
 trong đó một số hạng $\sigma(0)$ được đọc là $n$.

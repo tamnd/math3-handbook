@@ -1,7 +1,7 @@
 ---
 title: Các ứng dụng kinh điển
 source: content/D1-discrete-mathematics/04-pigeonhole/03-classic-uses.md
-source_hash: "069c2b58"
+source_hash: "5ac01135"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ Trong $n + 1$ số bất kỳ từ $\{1, 2, \dots, 2n\}$, có một số chia h�
 
 ::: proof
 Mỗi số nguyên dương $x$ viết được theo đúng một cách dưới dạng $x = m \cdot 2^k$ với $m$ lẻ và $k \ge 0$: chia cho 2 cho đến khi được một số lẻ. Gọi $m$ là phần lẻ của $x$. Với $x \le 2n$, phần lẻ là một trong $n$ số lẻ $1, 3, \dots, 2n - 1$. Đó là các hộp. Trong $n + 1$ số, có hai số có cùng phần lẻ $m$, chẳng hạn $x = m 2^k$ và $y = m 2^l$ với $k < l$. Khi đó $y = 2^{l - k} x$, nên $x$ chia hết $y$.
+:::
+
+::: lean prop:divisor-pair
 :::
 
 @fig:divisor-chains vẽ mười hộp với $n = 10$. Trong một hộp, các số tạo thành một chuỗi, trong đó mỗi số chia hết số tiếp theo, nên hai số bất kỳ trong cùng một hộp tạo thành một cặp ước. Chặn này là tốt nhất. Các $n$ số $n + 1, n + 2, \dots, 2n$ không chứa cặp ước nào, vì $2x > 2n$ với mỗi số trong đó, nên không số nào chia hết một số lớn hơn nó. Chúng nằm trong $n$ hộp khác nhau, mỗi hộp một số.

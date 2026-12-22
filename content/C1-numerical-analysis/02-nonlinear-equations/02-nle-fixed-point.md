@@ -18,6 +18,9 @@ $$ \lim_{n \to \infty} \frac{\lvert e_{n + 1} \rvert}{\lvert e_n \rvert^q} = \la
 then $\lambda$ is the **asymptotic error constant** of the order $q$; for $q = 1$ we ask $\lambda < 1$.
 :::
 
+::: lean def:nle-superlinear
+:::
+
 An order $q > 1$ in this sense gives superlinear convergence. The constant $\lambda$ decides the digits gained for large $n$, while the bound $C$ of @def:order-of-convergence holds for all $n \ge N$. A non-example: $e_n = 1/n!$ converges superlinearly, but $\lvert e_{n + 1} \rvert / \lvert e_n \rvert^q \to \infty$ for every $q > 1$, so no order above 1 has a finite constant.
 
 ::: theorem thm:nle-fixed-point-order (The order of a fixed point iteration)
@@ -50,6 +53,9 @@ We have $\Delta x_n = (C - 1 + \delta_n) e_n$ and
 $$ \Delta^2 x_n = e_n \bigl( (C + \delta_{n + 1})(C + \delta_n) - 2 (C + \delta_n) + 1 \bigr) = e_n \bigl( (C - 1)^2 + \varepsilon_n \bigr) $$
 with $\varepsilon_n \to 0$. Since $C \ne 1$, $\Delta^2 x_n \ne 0$ for large $n$, and
 $$ \frac{\hat{x}_n - p}{e_n} = 1 - \frac{(C - 1 + \delta_n)^2}{(C - 1)^2 + \varepsilon_n} \to 1 - 1 = 0 . $$
+:::
+
+::: lean prop:nle-aitken
 :::
 
 In Go, with `d1` and `d2` for $\Delta x_n$ and $\Delta^2 x_n$:

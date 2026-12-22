@@ -62,6 +62,9 @@ With $s = 1$, @alg:dac-karatsuba makes exactly $3^k = n^{\log_2 3}$ digit produc
 The algorithm is correct by strong induction on $n$, from the identity for the middle term. Let $K(n)$ be the number of digit products for $n = 2^k$. Then $K(1) = 1$ and $K(2^k) = 3K(2^{k-1})$, so $K(2^k) = 3^k$, and $3^k = 2^{k \log_2 3} = n^{\log_2 3}$. For every $n$, the steps satisfy $T(n) = T(\lfloor n/2 \rfloor) + 2T(\lceil n/2 \rceil) + \Theta(n)$, since the sums, the differences and the shifts take $\Theta(n)$ steps. This is an Akra-Bazzi recurrence with ceilings and $\sum_i a_i b_i^p = 3 \cdot 2^{-p}$. So $p = \log_2 3$, and the integral of @thm:dac-akra-bazzi is bounded, as in @ex:dac-master-case.
 :::
 
+::: lean thm:dac-karatsuba
+:::
+
 @fig:dac-karatsuba compares the two counts. At $n = 1024$ the school method makes 1,048,576 digit products and Karatsuba's method 59,049, about 18 times fewer. Each call also does additions, and these make the true cost larger than the count of products. In the Go package with $s = 32$, the method beats the school method from about 256 digits in base $10^4$.
 
 ::: figure fig:dac-karatsuba {fig=d12-dac-karatsuba width=0.7}

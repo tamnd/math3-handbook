@@ -1,7 +1,7 @@
 ---
 title: Định lý Pólya
 source: content/D2-combinatorics/10-polya/04-pol-polya.md
-source_hash: "bd650d28"
+source_hash: "4ca95ebf"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ trong đó $a_i$ là số điểm có màu $i$. Cách tô màu $g \cdot f = f \c
 
 ::: definition def:pol-pattern-inventory (Bảng kê mẫu)
 **Bảng kê mẫu** của $G$ với $k$ màu là đa thức $\sum_O w(O)$, lấy tổng trên các quỹ đạo $O$ của các cách tô màu $X \to [k]$ dưới $G$.
+:::
+
+::: lean def:pol-pattern-inventory
 :::
 
 Hệ số của $y_1^{a_1} \cdots y_k^{a_k}$ trong bảng kê mẫu là số các quỹ đạo mà các cách tô màu trong đó có $a_i$ điểm màu $i$ với mỗi $i$. Tại $y_1 = \dots = y_k = 1$, bảng kê là số của mọi quỹ đạo. Hai màu đen và trắng với các biến $b$ và $w$ cho bảng kê các mặt của hình lập phương
@@ -35,9 +38,12 @@ $$ \sum_{O} w(O) = \frac{1}{\lvert G \rvert} \sum_{g \in G} \; \sum_{y \,:\, g \
 Lấy tổng $w(y)$ trên các cặp $(g, y)$ với $g \cdot y = y$. Lấy tổng theo $g$, ta được $\sum_g \sum_{g \cdot y = y} w(y)$. Lấy tổng theo $y$, ta được $\sum_y \lvert G_y \rvert \, w(y)$. Như trong chứng minh của @thm:pol-burnside, các điểm của một quỹ đạo $O$ cho $\lvert O \rvert$ số hạng bằng $(\lvert G \rvert / \lvert O \rvert) \, w(O)$, và tổng của chúng là $\lvert G \rvert \, w(O)$.
 :::
 
+::: lean lem:pol-weighted-burnside
+:::
+
 Với $w \equiv 1$, bổ đề chính là @thm:pol-burnside.
 
-::: theorem thm:pol-polya (Định lý Pólya)
+::: theorem thm:pol-polya (Định lý Pólya) {lean="none: rests on the weighted Burnside lemma and the count of fixed colourings by cycles"}
 Cho $G$ là một nhóm hoán vị trên $X$. Bảng kê mẫu của $G$ với $k$ màu là chỉ số chu trình $Z(G)$ trong đó mỗi $p_j$ được thay bằng tổng lũy thừa
 $$ p_j = y_1^j + y_2^j + \dots + y_k^j . $$ {#eq:pol-power-sum}
 :::

@@ -82,7 +82,7 @@ The defining sets of the binary BCH codes of length 15 for $\delta = 3$, $5$ and
 :::
 
 ::: example ex:rsb-fifteen (Three codes of length 15)
-For $\delta = 5$ we need the exponents 1 to 4. They lie in $K_1 \cup K_3$, so the dimension is $15 - 8 = 7$. The program finds
+For $\delta = 3$ we need the exponents 1 and 2. They lie in $K_1$, so the dimension is $15 - 4 = 11$, and the next proposition shows that this is a Hamming code. For $\delta = 5$ we need the exponents 1 to 4. They lie in $K_1 \cup K_3$, so the dimension is $15 - 8 = 7$. The program finds
 $$ g = 1 + x^4 + x^6 + x^7 + x^8 . $$
 The bound gives $d \ge 5$, and $g$ is a codeword of weight 5. So this is a $[15, 7, 5]$ code. For $\delta = 7$ we add $K_5$. The dimension is 5, and $g = 1 + x + x^2 + x^4 + x^5 + x^8 + x^{10}$ has weight 7. So this is a $[15, 5, 7]$ code. For length 15 and $d = 5$ the Hamming bound allows at most 270 words, and the first code has 128.
 :::

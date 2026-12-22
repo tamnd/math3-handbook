@@ -1,7 +1,7 @@
 ---
 title: Công thức Cayley
 source: content/D1-discrete-mathematics/11-trees/06-cayley-formula.md
-source_hash: "e6f3ec26"
+source_hash: "992300e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ Mệnh đề trên cho ta biết cách đi ngược lại. Lá bị bỏ đầu 
 3. $\quad$ cho $\ell$ là phần tử nhỏ nhất của $V$ không xuất hiện trong $(c_i, \dots, c_{n-2})$
 4. $\quad$ thêm cạnh $\ell c_i$, và bỏ $\ell$ khỏi $V$
 5. thêm cạnh nối hai phần tử còn lại trong $V$
+:::
+
+::: lean alg:pruefer
 :::
 
 Trong @fig:pruefer, các đỉnh không xuất hiện trong $(6, 4, 6, 8, 4, 8)$ là 1, 2, 3, 5 và 7, nên cạnh đầu tiên là $16$. Sau đó 1 không còn nữa, và đỉnh nhỏ nhất không xuất hiện trong $(4, 6, 8, 4, 8)$ là 2, cho cạnh $24$. Hàm `Decode` của `examples/D1/pruefer` đánh số các đỉnh từ 0. Với mỗi đỉnh, nó lưu số chỗ của đỉnh đó trong phần còn lại của mã cộng thêm 1. Khi đó một đỉnh có giá trị 1 là một lá của cây còn lại:

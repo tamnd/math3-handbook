@@ -27,7 +27,7 @@ The numerator $(q^k; q^k)_\infty$ is the product of the factors $1 - q^m$ over t
 
 Glaisher's map writes the number of copies of a part in base $k$. Each positive integer $b$ is $a k^i$ for exactly one $a$ with $k \nmid a$ and one $i \ge 0$: divide $b$ by $k$ as long as the quotient is an integer. Each number $c \ge 0$ has exactly one expansion $c = c_0 + c_1 k + c_2 k^2 + \dots$ with digits $0 \le c_i < k$.
 
-::: theorem thm:ptid-glaisher (Glaisher's bijection)
+::: theorem thm:ptid-glaisher (Glaisher's bijection) {lean="none: Mathlib has the count, already tied as prop:ptid-k-regular. The map `G_k`, with base-`k` digits of the multiplicities, is long"}
 Let $k \ge 2$. Let $\lambda$ be a partition of $n$ with no part divisible by $k$, and let the part $a$ occur $c = c_0 + c_1 k + c_2 k^2 + \dots$ times, with digits $0 \le c_i < k$. Replace these $c$ parts by $c_i$ parts $a k^i$ for each $i$. This gives a bijection $G_k$ from the partitions of $n$ with no part divisible by $k$ to the partitions of $n$ in which no part occurs $k$ or more times.
 :::
 

@@ -18,6 +18,9 @@ $$ a_k = \frac{2}{\pi} \int_{-1}^{1} \frac{f(x) T_k(x)}{\sqrt{1 - x^2}} \, dx = 
 and $a_0$ is half of this expression with $k = 0$. The **Chebyshev series** of $f$ is $\sum_{k \ge 0} a_k T_k(x)$, and $f_n = \sum_{k = 0}^{n} a_k T_k$ is its truncation of degree $n$.
 :::
 
+::: lean def:bap-chebyshev-series
+:::
+
 The $a_k$ are the [[fourier-coefficient|Fourier coefficients]] of $F$, the continuous form of the discrete ones in A1 (@def:fourier-coefficient). By @eq:bap-chebyshev-orth they are also the coefficients @eq:bap-ls-orth of the orthogonal basis $T_k$, so $f_n$ is the best approximation of degree $n$ in the 2-norm with the weight $(1 - x^2)^{-1/2}$. For example, $a_k = 2 I_k(1)$ for $e^{x}$, with the Bessel function $I_k$:
 $$ e^{x} = 1.2661 + 1.1303 \, T_1(x) + 0.2715 \, T_2(x) + 0.0443 \, T_3(x) + 0.0055 \, T_4(x) + \cdots . $$
 A non-example: the Taylor coefficients of $e^{x}$, $1, 1, \frac{1}{2}, \frac{1}{6}, \frac{1}{24}$, fall more slowly. The Taylor series is the best expansion near one point, and the Chebyshev series spreads the accuracy over the interval.
@@ -73,6 +76,9 @@ Runge's function is smooth on $[-1, 1]$, but its coefficients fall at the geomet
 
 ::: definition def:bap-bernstein-ellipse (Bernstein ellipse)
 For $\rho > 1$ the **Bernstein ellipse** $E_\rho$ is the image of the circle $\lvert z \rvert = \rho$ under the map $x = \frac{1}{2}(z + z^{-1})$. It is an ellipse with foci $\pm 1$ and semi-axes $\frac{1}{2}(\rho + \rho^{-1})$ and $\frac{1}{2}(\rho - \rho^{-1})$.
+:::
+
+::: lean def:bap-bernstein-ellipse
 :::
 
 The map sends the unit circle onto $[-1, 1]$, twice, and the annulus $1 < \lvert z \rvert < \rho$ onto the region inside $E_\rho$ minus the interval. A point $x_0$ lies on $E_\rho$ for $\rho = \lvert x_0 + \sqrt{x_0^2 - 1} \rvert$, with the root chosen to make this at least $1$. For $x_0 = i/5$ this gives $\rho = \frac{1}{5} + \sqrt{1.04} = 1.2198$, as @fig:bap-bernstein-ellipses shows.

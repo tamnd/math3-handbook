@@ -1,7 +1,7 @@
 ---
 title: Hành trình, đường đi không lặp cạnh, đường đi và chu trình
 source: content/D1-discrete-mathematics/10-connectivity/01-walks-trails-paths.md
-source_hash: "a32eb3c3"
+source_hash: "ef4cc5b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,18 +14,30 @@ Một người lữ hành trong một đồ thị đi từ một đỉnh tới m
 Cho $G$ là một đồ thị và $k \ge 0$. Một **hành trình** độ dài $k$ trong $G$ là một danh sách $W = (v_0, v_1, \dots, v_k)$ các đỉnh, trong đó $v_{i-1} v_i$ là một cạnh với mỗi $i = 1, \dots, k$. Đó là một hành trình từ $v_0$ tới $v_k$, và các cạnh $v_{i-1} v_i$ là các bước của nó. Hành trình là [khép kín]{.idx} khi $v_k = v_0$.
 :::
 
+::: lean def:walk
+:::
+
 Độ dài đếm số bước, không đếm số đỉnh. Một hành trình độ dài 0 là một đỉnh và không có bước nào. Một hành trình có thể dùng một cạnh nhiều lần, và có thể quay ngược lại theo cạnh mà nó vừa dùng.
 
 ::: definition def:trail (Đường đi không lặp cạnh)
 Một **đường đi không lặp cạnh** là một hành trình không dùng cạnh nào hai lần: các cạnh $v_{i-1} v_i$ với $i = 1, \dots, k$ đôi một khác nhau.
 :::
 
+::: lean def:trail
+:::
+
 ::: definition def:path (Đường đi)
 Một **đường đi** là một hành trình mà các đỉnh $v_0, v_1, \dots, v_k$ của nó đôi một khác nhau.
 :::
 
+::: lean def:path
+:::
+
 ::: definition def:cycle (Chu trình)
 Một **chu trình** độ dài $k \ge 3$ là một hành trình khép kín $(v_0, v_1, \dots, v_k = v_0)$ trong đó $v_0, \dots, v_{k-1}$ đôi một khác nhau.
+:::
+
+::: lean def:cycle
 :::
 
 Một đường đi là một đường đi không lặp cạnh: hai bước bằng nhau sẽ cần một đỉnh lặp lại. Một chu trình là một đường đi không lặp cạnh khép kín, vì độ dài của nó ít nhất là 3. @fig:walk-trail-path ở đầu chương cho thấy ba loại này trong cùng một đồ thị.
@@ -57,6 +69,9 @@ Mỗi hành trình khép kín có độ dài lẻ đều chứa một chu trình
 
 ::: proof
 Ta dùng [[strong-induction|quy nạp mạnh]] theo độ dài $k$ của hành trình khép kín $(v_0, \dots, v_k = v_0)$. Độ dài ít nhất là 3, vì một hành trình khép kín độ dài 1 sẽ là một khuyên. Nếu $v_0, \dots, v_{k-1}$ đôi một khác nhau, hành trình là một chu trình có độ dài lẻ. Nếu không, lấy $v_i = v_j$ với $0 \le i < j \le k - 1$. Hành trình tách thành hai hành trình khép kín, $(v_i, v_{i+1}, \dots, v_j)$ có độ dài $j - i$, và $(v_j, \dots, v_k = v_0, v_1, \dots, v_i)$ có độ dài $k - (j - i)$. Hai độ dài này có tổng là số lẻ $k$, nên một trong hai là số lẻ, và nó ngắn hơn $k$ và ít nhất là 1. Theo giả thiết quy nạp, nó chứa một chu trình lẻ.
+:::
+
+::: lean prop:conn-odd-closed-walk
 :::
 
 ::: pitfall pit:conn-walk-length (Độ dài đếm số cạnh)

@@ -8,6 +8,9 @@ title: Matchings and vertex covers
 A **matching** in a graph $G$ is a set $M$ of edges of $G$ such that no two edges of $M$ have a common end. A vertex is [covered]{.idx} by $M$ when it is an end of an edge of $M$, and [free]{.idx} otherwise.
 :::
 
+::: lean def:matching
+:::
+
 A matching with the largest number of edges is a [maximum matching]{.idx}, and its size is written $\nu(G)$. A matching is [maximal]{.idx} when no edge of $G$ can be added to it. Each maximum matching is maximal, but the converse fails: in the path $(a, b, c, d)$ the matching $\{bc\}$ is maximal, and $\{ab, cd\}$ is larger.
 
 In @fig:matching the sides are $X = \{x_1, \dots, x_5\}$ and $Y = \{y_1, \dots, y_5\}$, and the neighbourhoods are
@@ -16,6 +19,9 @@ The matching $\{x_1 y_2, x_2 y_3, x_3 y_4, x_4 y_1\}$ has 4 edges. We shall see 
 
 ::: definition def:perfect-matching (Perfect matching)
 A matching $M$ in a graph $G$ is a **perfect matching** when it covers every vertex of $G$.
+:::
+
+::: lean def:perfect-matching
 :::
 
 A perfect matching of a graph with $n$ vertices has $n/2$ edges, so $n$ must be even. In a bipartite graph with the sides $X$ and $Y$ we often ask for less: a matching that covers $X$. It has $\lvert X \rvert$ edges, and it is perfect when $\lvert X \rvert = \lvert Y \rvert$.
@@ -32,6 +38,9 @@ To show that a matching is maximum, a list of all matchings is too long. A diffe
 
 ::: definition def:vertex-cover (Vertex cover)
 A **vertex cover** of a graph $G$ is a set $C$ of vertices of $G$ such that each edge of $G$ has at least one end in $C$.
+:::
+
+::: lean def:vertex-cover
 :::
 
 The smallest size of a vertex cover is written $\beta(G)$. The set of all vertices is a vertex cover, and so is the set of all vertices but one. In @fig:matching the set $\{x_1, x_3, y_1, y_3\}$ is a vertex cover: the edges at $x_1$ and $x_3$ have an end in it, and each of $x_2$, $x_4$ and $x_5$ has all its neighbours among $y_1$ and $y_3$.
