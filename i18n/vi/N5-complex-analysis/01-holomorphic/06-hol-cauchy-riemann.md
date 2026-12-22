@@ -1,7 +1,7 @@
 ---
 title: Các phương trình Cauchy-Riemann
 source: content/N5-complex-analysis/01-holomorphic/06-hol-cauchy-riemann.md
-source_hash: "3bb5ce00"
+source_hash: "4fc943f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Cho $f = u + iv$ trên tập mở $U$. Giả sử $u_x$, $u_y$, $v_x$ và $v_y$ 
 
 ::: proof
 Một ánh xạ có các đạo hàm riêng liên tục thì có đạo hàm toàn phần tại mỗi điểm (@thm:c1-implies-differentiable). Áp dụng @thm:hol-cauchy-riemann tại mỗi điểm.
+:::
+
+::: lean thm:hol-cr-sufficient
 :::
 
 ::: example ex:hol-exponential-cr (Một hàm mà Chương 2 gọi là hàm mũ)

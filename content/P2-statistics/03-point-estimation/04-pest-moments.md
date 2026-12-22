@@ -16,6 +16,9 @@ for the moments of the model and the sample moments. The map $\mu(\theta) = (\mu
 Suppose that the moment map $\mu$ is one to one on $\Theta$, with the image $U \subseteq \mathbb{R}^k$. When the vector $\hat m = (\hat m_1, \dots, \hat m_k)$ lies in $U$, the **method of moments** estimator is the unique $\hat\theta \in \Theta$ with $\mu(\hat\theta) = \hat m$, that is $\hat\theta = \mu^{-1}(\hat m)$. When $\hat m$ lies outside $U$, the estimator takes some fixed value in $\Theta$.
 :::
 
+::: lean def:pest-method-of-moments
+:::
+
 We can also match the mean and the central moments, such as the variance, in place of $\mu_2, \dots, \mu_k$. These carry the same information, because $E X^2 = \operatorname{Var} X + (E X)^2$ and so on, and the answers agree. The sample variance that matches $\operatorname{Var}_\theta X$ is then $\hat\sigma_n^2 = \hat m_2 - \hat m_1^2$, with the divisor $n$.
 
 ::: example ex:pest-moments-simple

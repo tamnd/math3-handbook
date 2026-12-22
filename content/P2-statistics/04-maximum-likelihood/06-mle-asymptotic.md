@@ -9,6 +9,9 @@ A sequence of estimators $\hat\theta_n$ is an **asymptotically normal estimator*
 $$ \sqrt n \, (\hat\theta_n - \theta) \to \mathcal N(0, v(\theta)) \quad \text{in distribution under } P_\theta , \text{ for every } \theta \in \Theta . $$
 :::
 
+::: lean def:mle-asymptotic-normal
+:::
+
 The sample mean of a law with the variance $\sigma^2$ is asymptotically normal with $v = \sigma^2$, by the central limit theorem (@thm:clt). An asymptotically normal estimator is consistent, since $\hat\theta_n - \theta = \frac{1}{\sqrt n} \cdot \sqrt n(\hat\theta_n - \theta)$ tends to 0 in probability.
 
 ## The theorem

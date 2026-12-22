@@ -1,7 +1,7 @@
 ---
 title: "Phương trình eikonal"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/04-phj-eikonal.md
-source_hash: "24e47828"
+source_hash: "307236e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Cho đường cong là $\gamma(a) = (a, a^2)$ với pháp tuyến $\nu = \frac{(
 $$ \gamma + \frac1\kappa \nu = (a, a^2) + \frac{1 + 4a^2}{2} (-2a, 1) = \big( {-4a^3} , \; 3a^2 + \tfrac12 \big) . $$
 Đường tiêu là $16(x_2 - \frac12)^3 = 27x_1^2$, với một điểm lùi tại $(0, \frac12)$. Khoảng cách tiêu ngắn nhất là $\frac12$, tại đỉnh, nơi độ cong $2$ là lớn nhất.
 
-Khoảng cách từ điểm $(0, h)$ trên trục là cực tiểu của $a^2 + (a^2 - h)^2$ theo $a$, một hàm bậc hai của $a^2 \ge 0$. Khi $h > 0$, ta được
+Bình phương khoảng cách từ điểm $(0, h)$ trên trục là cực tiểu của $a^2 + (a^2 - h)^2$ theo $a$, một hàm bậc hai của $a^2 \ge 0$. Khi $h > 0$, ta được
 $$ d(0, h) = \begin{cases} h , & 0 < h \le \frac12 , \\ \sqrt{h - \frac14} , & h \ge \frac12 . \end{cases} $$
 Khi $h > \frac12$ có hai điểm gần nhất, với $a = \pm\sqrt{h - 1/2}$. Vậy nghiệm trơn kết thúc tại điểm lùi, và một đường các điểm gãy bắt đầu từ đó (@prop:phj-distance), như trong @fig:phj-parabola.
 :::

@@ -16,10 +16,16 @@ A **matroid** is a pair $M = (E, \mathcal{I})$ of a finite set $E$, the ground s
 A pair with the properties 1 and 2 is an independence system. Property 3 is the exchange axiom.
 :::
 
+::: lean def:grd-matroid
+:::
+
 The columns of a matrix form a matroid, with the linearly independent sets of columns as the independent sets. The exchange axiom is then the Steinitz exchange lemma of linear algebra. A second example has no structure at all. The uniform matroid $U_{k,n}$ has $n$ elements, and its independent sets are the sets of at most $k$ elements. The exchange axiom holds, since any element of $J \setminus I$ can be added to $I$ when $|I| < |J| \le k$.
 
 ::: definition def:grd-graphic-matroid (Graphic matroid)
 The **graphic matroid** $M(G)$ of a graph $G = (V, E)$ has the ground set $E$, and a set of edges is independent if it is a [[forest]], that is, if it contains no cycle.
+:::
+
+::: lean def:grd-graphic-matroid
 :::
 
 ::: proposition prop:grd-graphic-is-matroid (Forests form a matroid)
@@ -42,6 +48,9 @@ Not every independence system is a matroid. In the path $a, b, c, d$, take the m
 
 ::: definition def:grd-matroid-base (Base and rank)
 A **base of a matroid** is an independent set that is maximal: no element can be added to it. The rank $r(A)$ of a set $A \subseteq E$ is the largest size of an independent subset of $A$.
+:::
+
+::: lean def:grd-matroid-base
 :::
 
 All bases of a matroid have the same size. Indeed, if $B$ and $B'$ were bases with $|B| < |B'|$, the exchange axiom would give an element of $B'$ that can be added to $B$, so $B$ would not be maximal. The same argument inside a set $A$ shows that all maximal independent subsets of $A$ have $r(A)$ elements. In the graphic matroid of a connected graph, the bases are the spanning trees, and the rank of $E$ is $n - 1$. In $U_{k,n}$ the bases are the sets of $k$ elements.

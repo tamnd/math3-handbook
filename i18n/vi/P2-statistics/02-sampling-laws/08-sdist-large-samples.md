@@ -1,7 +1,7 @@
 ---
 title: Mẫu lớn
 source: content/P2-statistics/02-sampling-laws/08-sdist-large-samples.md
-source_hash: "7e5f5ea9"
+source_hash: "da142175"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ $$ \mathbb{P}(|(Y_n - c)X_n| > \varepsilon) \le \mathbb{P}(|X_n| > M) + \mathbb{
 với mọi $n$ đủ lớn, nên $(Y_n - c)X_n \xrightarrow{\mathbb{P}} 0$. Với $c > 0$, $cX_n \xrightarrow{d} cX$ theo @prop:clt-affine. Với $c = 0$, điều này hiển nhiên, và với $c < 0$, nó suy ra từ trường hợp $c > 0$ áp dụng cho $-X_n \xrightarrow{d} -X$. Phần 1, với $cX_n$ thay cho $X_n$ và hằng số 0, cho $Y_nX_n \xrightarrow{d} cX$.
 
 Phần 3. Vì $y \mapsto \frac1y$ liên tục tại $c \ne 0$, ta có $\frac{1}{Y_n} \xrightarrow{\mathbb{P}} \frac1c$ (@exr:sdist-slutsky-quotient). Áp dụng phần 2 cho $\frac{1}{Y_n}$ và $X_n$.
+:::
+
+::: lean thm:sdist-slutsky
 :::
 
 Định lý cần một giới hạn hằng cho $Y_n$. Với một giới hạn ngẫu nhiên, định lý sai: với $Z$ chuẩn tắc, $X_n = Z$ và $Y_n = -Z$ đều hội tụ theo phân phối về $Z$, nhưng $X_n + Y_n = 0$ không hội tụ theo phân phối về $2Z$. Evgeny Slutsky công bố kết quả này năm 1925, trong một bài báo về giới hạn của các dãy ngẫu nhiên [@slutsky1925].

@@ -10,7 +10,7 @@ The monthly means at Mauna Loa in parts per million (ppm), March 1958 to Decembe
 
 A Gaussian process answers with a law on curves. Its mean and its covariance fix it, and the law given some values follows by linear algebra.
 
-The Go examples name a seed $s$ for the generator `rand.New(rand.NewPCG(s, 2026))` of Go. The record of Mauna Loa is measured data. All paths in the other figures are simulated.
+The record of Mauna Loa is measured data. All paths in the other figures are simulated.
 
 ## Goals
 

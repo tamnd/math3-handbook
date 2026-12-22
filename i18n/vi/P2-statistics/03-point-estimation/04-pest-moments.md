@@ -1,7 +1,7 @@
 ---
 title: Phương pháp mômen
 source: content/P2-statistics/03-point-estimation/04-pest-moments.md
-source_hash: "9efdb9cd"
+source_hash: "2a190e21"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ cho các mômen của mô hình và các mômen mẫu. Ánh xạ $\mu(\theta) = 
 
 ::: definition def:pest-method-of-moments (Phương pháp mômen)
 Giả sử ánh xạ mômen $\mu$ là đơn ánh trên $\Theta$, với ảnh $U \subseteq \mathbb{R}^k$. Khi vectơ $\hat m = (\hat m_1, \dots, \hat m_k)$ nằm trong $U$, ước lượng theo **phương pháp mômen** là phần tử duy nhất $\hat\theta \in \Theta$ với $\mu(\hat\theta) = \hat m$, tức là $\hat\theta = \mu^{-1}(\hat m)$. Khi $\hat m$ nằm ngoài $U$, ước lượng nhận một giá trị cố định nào đó trong $\Theta$.
+:::
+
+::: lean def:pest-method-of-moments
 :::
 
 Ta cũng có thể khớp kỳ vọng và các mômen trung tâm, chẳng hạn phương sai, thay cho $\mu_2, \dots, \mu_k$. Chúng mang cùng một thông tin, vì $E X^2 = \operatorname{Var} X + (E X)^2$ và tương tự, và các câu trả lời trùng nhau. Phương sai mẫu khớp với $\operatorname{Var}_\theta X$ khi đó là $\hat\sigma_n^2 = \hat m_2 - \hat m_1^2$, với số chia $n$.

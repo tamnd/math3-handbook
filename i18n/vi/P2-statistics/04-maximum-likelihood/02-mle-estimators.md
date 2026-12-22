@@ -1,7 +1,7 @@
 ---
 title: Ước lượng hợp lý cực đại
 source: content/P2-statistics/04-maximum-likelihood/02-mle-estimators.md
-source_hash: "f546273d"
+source_hash: "e1a68c00"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Hàm hợp lý xếp hạng các giá trị của tham số theo mức độ ch�
 Cho $L_n$ là hàm hợp lý của một mô hình với không gian tham số $\Theta$. Một **giá trị ước lượng hợp lý cực đại** là một giá trị $\hat\theta \in \Theta$ với
 $$ L_n(\hat\theta) = \sup_{\theta \in \Theta} L_n(\theta) . $$
 Khi một giá trị như vậy tồn tại với mọi mẫu có thể và được chọn theo một quy tắc cố định $\hat\theta = t(x)$, [[estimator|ước lượng]] $\hat\theta_n = t(X)$ là một **ước lượng hợp lý cực đại** của $\theta$, viết tắt là MLE.
+:::
+
+::: lean def:mle-mle
 :::
 
 Định nghĩa đòi hỏi một cực đại toàn cục. Nó không nói rằng cực đại tồn tại hay duy nhất. Cả hai điều đều có thể không đúng, và @pit:mle-may-not-exist cho thấy vì sao. Khi $\Theta$ là một tập mở, $\ell_n$ khả vi và $\hat\theta$ là một cực đại ở bên trong, gradient của $\ell_n$ triệt tiêu tại $\hat\theta$. Điều này cho các phương trình hợp lý $\nabla \ell_n(\theta) = 0$. Một nghiệm của các phương trình này là một [[critical-point|điểm tới hạn]]. Nó là MLE chỉ khi nó là một cực đại toàn cục, điều mà ta kiểm tra riêng.
@@ -66,6 +69,9 @@ Nếu $\hat\theta$ là một MLE của $\theta$ thì $g(\hat\theta)$ là một M
 
 ::: proof
 Đặt $\hat\gamma = g(\hat\theta)$. Với mọi giá trị $\gamma$, mỗi $\theta$ với $g(\theta) = \gamma$ có $L_n(\theta) \le L_n(\hat\theta)$, nên $L^*(\gamma) \le L_n(\hat\theta)$. Và $\hat\theta$ là một trong các $\theta$ với $g(\theta) = \hat\gamma$, nên $L^*(\hat\gamma) \ge L_n(\hat\theta)$. Do đó $L^*(\hat\gamma) = L_n(\hat\theta) \ge L^*(\gamma)$ với mọi $\gamma$.
+:::
+
+::: lean prop:mle-invariance
 :::
 
 Vậy MLE của $\sigma$ trong @ex:mle-normal là $\sqrt{\hat\sigma^2} \approx 1.247$, và MLE của xác suất không có cuộc gọi nào trong một phút, trong @ex:mle-exponential-likelihood, là $e^{-\hat\lambda} = e^{-0.77} \approx 0.46$. Các ước lượng không chệch không có quy tắc như vậy, như Chương 3 đã chỉ ra với $S$ và $\sigma$ (@pit:pest-bias-not-invariant).

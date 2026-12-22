@@ -1,13 +1,16 @@
 ---
 title: Tập thống trị
 source: content/D4-probabilistic-method/02-alterations/04-altr-dominating.md
-source_hash: "053b176e"
+source_hash: "b099c57e"
 translator: agent
 reviewed_by: ""
 ---
 
 ::: definition def:altr-dominating-set (Tập thống trị)
 Một tập $D$ gồm các đỉnh của một đồ thị $G$ là một **tập thống trị** nếu mỗi đỉnh của $G$ nằm trong $D$ hoặc có một láng giềng trong $D$. [Số thống trị]{.idx} $\gamma(G)$ là cỡ nhỏ nhất của một tập thống trị của $G$.
+:::
+
+::: lean def:altr-dominating-set
 :::
 
 Tập mọi đỉnh là tập thống trị, nên $\gamma(G) \le n$. Cho $\Delta$ là bậc lớn nhất. Mỗi đỉnh thống trị nhiều nhất $\Delta + 1$ đỉnh, nên $\gamma(G) \ge n / (\Delta + 1)$. Một tập ngẫu nhiên thống trị phần lớn các đỉnh khi các đỉnh của nó có nhiều láng giềng, và một bước sửa thêm vào các đỉnh mà nó bỏ sót.

@@ -1,7 +1,7 @@
 ---
 title: Bổ đề Schwarz
 source: content/N5-complex-analysis/09-conformal/05-conf-schwarz.md
-source_hash: "919e1215"
+source_hash: "e2754a35"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,6 +57,9 @@ $$ g'(0) = \varphi_{f(w)}'(f(w)) \, f'(w) \, \varphi_{-w}'(0) = \frac{f'(w) (1 -
 Trong trường hợp đẳng thức, $g$ là một phép quay theo bổ đề Schwarz, nên $f = \varphi_{-f(w)} \circ g \circ \varphi_w$ là một tự đẳng cấu.
 :::
 
+::: lean thm:conf-schwarz-pick
+:::
+
 **Bổ đề Schwarz-Pick** nói rằng đại lượng $\rho(z, w) = \big| \frac{z - w}{1 - \bar w z} \big|$ không tăng qua các ánh xạ chỉnh hình từ đĩa vào chính nó, và các tự đẳng cấu giữ nguyên nó. Dạng thứ hai đo độ dài: một đường cong ngắn tại $z$ có độ dài Euclid $\ell$ có "kích thước" $\frac{2 \ell}{1 - |z|^2}$, và các ánh xạ chỉnh hình không làm nó tăng. Thừa số $2$ là một quy ước làm cho độ cong của hình học này bằng $-1$.
 
 ## Khoảng cách hyperbolic
@@ -77,6 +80,9 @@ Cho $f \colon \mathbb{D} \to \mathbb{D}$ chỉnh hình. Khi đó $d(f(z), f(w)) 
 
 ::: proof
 Hàm $t \mapsto 2 \operatorname{artanh} t$ tăng trên $[0, 1)$, nên khẳng định thứ nhất là @thm:conf-schwarz-pick. Một tự đẳng cấu $f$ và ánh xạ ngược của nó đều không làm tăng $d$, nên $f$ giữ nguyên $d$.
+:::
+
+::: lean cor:conf-hyperbolic-contraction
 :::
 
 Với khoảng cách này, đĩa trở thành một mô hình của mặt phẳng hyperbolic trong hình học phi Euclid. Các đường trắc địa là các đường kính và các cung của những đường tròn cắt đường tròn đơn vị theo góc vuông, chẳng hạn ảnh của các bán kính trong @fig:conf-disc-automorphism. G2 nghiên cứu hình học này, còn ở đây ta chỉ dùng khoảng cách.

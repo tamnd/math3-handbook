@@ -7390,6 +7390,136 @@
     vi: [các đa tạp đối ngẫu, đường cong đối ngẫu, các đường cong đối ngẫu]
   home: G7/05-tangent-spaces-of-varieties/07-tspc-dual
   prerequisites: [projective-tangent-space]
+
+- id: smooth-projective-curve
+  term:
+    en: smooth projective curve
+    vi: đường cong xạ ảnh trơn
+  forms:
+    en: [smooth projective curves]
+    vi: [các đường cong xạ ảnh trơn]
+  home: G7/08-divisors-riemann-roch/02-cdiv-curves
+  prerequisites: [projective-variety, dimension-of-variety, regular-local-ring]
+  mathlib: none
+- id: order-at-point-curve
+  term:
+    en: order at a point
+    vi: bậc tại một điểm
+  forms:
+    en: [orders at points]
+    vi: [các bậc tại một điểm]
+  home: G7/08-divisors-riemann-roch/02-cdiv-curves
+  prerequisites: [smooth-projective-curve, discrete-valuation, uniformizer]
+  mathlib: IsDiscreteValuationRing.addVal
+- id: divisor-on-curve
+  term:
+    en: divisor on a curve
+    vi: ước trên đường cong
+  forms:
+    en: [divisors on a curve]
+    vi: [các ước trên đường cong]
+  home: G7/08-divisors-riemann-roch/03-cdiv-degree
+  prerequisites: [order-at-point-curve]
+  mathlib: none
+- id: degree-of-morphism-curves
+  term:
+    en: degree of a morphism of curves
+    vi: bậc của cấu xạ giữa các đường cong
+  forms:
+    en: [degrees of morphisms of curves]
+    vi: [bậc của các cấu xạ giữa các đường cong]
+  home: G7/08-divisors-riemann-roch/03-cdiv-degree
+  prerequisites: [smooth-projective-curve, morphism-of-varieties, finite-extension]
+  mathlib: none
+- id: picard-group-curve
+  term:
+    en: divisor class group of a curve
+    vi: nhóm lớp ước của đường cong
+  forms:
+    en: [divisor class groups of curves]
+    vi: [nhóm lớp ước của các đường cong]
+  home: G7/08-divisors-riemann-roch/03-cdiv-degree
+  prerequisites: [divisor-on-curve, quotient-group]
+  mathlib: none
+- id: riemann-roch-space-curve
+  term:
+    en: Riemann-Roch space of a curve
+    vi: không gian Riemann-Roch của đường cong
+  forms:
+    en: [Riemann-Roch spaces of a curve]
+    vi: [các không gian Riemann-Roch của đường cong]
+  home: G7/08-divisors-riemann-roch/04-cdiv-spaces
+  prerequisites: [divisor-on-curve, vector-space, dimension]
+  mathlib: none
+- id: genus-of-algebraic-curve
+  term:
+    en: genus of a smooth projective curve
+    vi: giống của đường cong xạ ảnh trơn
+  forms:
+    en: [genera of smooth projective curves]
+    vi: [giống của các đường cong xạ ảnh trơn]
+  home: G7/08-divisors-riemann-roch/05-cdiv-riemann
+  prerequisites: [riemann-roch-space-curve]
+  mathlib: none
+- id: repartition
+  term:
+    en: repartition
+    vi: phân bố trên đường cong
+  forms:
+    en: [repartitions]
+    vi: [các phân bố trên đường cong]
+  home: G7/08-divisors-riemann-roch/06-cdiv-repartitions
+  prerequisites: [order-at-point-curve, divisor-on-curve]
+  mathlib: none
+- id: index-of-speciality
+  term:
+    en: index of speciality
+    vi: chỉ số đặc biệt của ước
+  forms:
+    en: [indices of speciality]
+    vi: [các chỉ số đặc biệt của ước]
+  home: G7/08-divisors-riemann-roch/06-cdiv-repartitions
+  prerequisites: [genus-of-algebraic-curve, repartition]
+  mathlib: none
+- id: canonical-class-curve
+  term:
+    en: canonical class of a curve
+    vi: lớp chính tắc của đường cong
+  forms:
+    en: [canonical classes of curves]
+    vi: [lớp chính tắc của các đường cong]
+  home: G7/08-divisors-riemann-roch/06-cdiv-repartitions
+  prerequisites: [repartition, picard-group-curve, dual-space]
+  mathlib: none
+- id: riemann-roch-theorem-curves
+  term:
+    en: Riemann-Roch theorem for curves
+    vi: định lý Riemann-Roch cho đường cong
+  forms:
+    en: []
+    vi: []
+  home: G7/08-divisors-riemann-roch/07-cdiv-riemann-roch
+  prerequisites: [canonical-class-curve, index-of-speciality, genus-of-algebraic-curve]
+  mathlib: none
+- id: rational-differential
+  term:
+    en: rational differential
+    vi: vi phân hữu tỉ
+  forms:
+    en: [rational differentials]
+    vi: [các vi phân hữu tỉ]
+  home: G7/08-divisors-riemann-roch/08-cdiv-differentials
+  prerequisites: [smooth-projective-curve, separable-extension]
+  mathlib: none
+- id: residue-rational-differential
+  term:
+    en: residue of a rational differential
+    vi: thặng dư của vi phân hữu tỉ
+  forms:
+    en: [residues of rational differentials]
+    vi: [thặng dư của các vi phân hữu tỉ]
+  home: G7/08-divisors-riemann-roch/08-cdiv-differentials
+  prerequisites: [rational-differential, order-at-point-curve]
   mathlib: none
 - id: algebraic-plane-curve
   term:
@@ -7556,4 +7686,64 @@
     vi: phép tính Schubert
   home: G7/10-grassmannians/07-grsm-four-lines
   prerequisites: [schubert-variety]
+  mathlib: none
+- id: intersection-number-plane-curves
+  term:
+    en: intersection number of two plane curves
+    vi: số giao của hai đường cong phẳng
+  forms:
+    en: [intersection numbers of two plane curves, intersection numbers of plane curves]
+    vi: [các số giao của hai đường cong phẳng]
+  home: G7/07-bezout-theorem/02-bzt-number
+  prerequisites: [algebraic-plane-curve, multiplicity-of-curve-point, local-ring]
+  mathlib: none
+- id: bezout-theorem-plane
+  term:
+    en: "Bézout's theorem for projective plane curves"
+    vi: định lý Bézout cho các đường cong phẳng xạ ảnh
+  forms:
+    en: ["Bézout's theorem for plane curves"]
+    vi: [định lý Bézout cho đường cong phẳng]
+  home: G7/07-bezout-theorem/04-bzt-theorem
+  prerequisites: [intersection-number-plane-curves, projective-space-over-field, graded-ring]
+  mathlib: none
+- id: max-noether-theorem
+  term:
+    en: "Noether's fundamental theorem"
+    vi: định lý cơ bản của Noether
+  forms:
+    en: [the fundamental theorem of Max Noether]
+    vi: [định lý cơ bản của Max Noether]
+  home: G7/07-bezout-theorem/06-bzt-noether
+  prerequisites: [bezout-theorem-plane, homogeneous-ideal]
+  mathlib: none
+- id: cayley-bacharach-cubics
+  term:
+    en: Cayley-Bacharach theorem for cubics
+    vi: định lý Cayley-Bacharach cho các đường cong bậc ba
+  forms:
+    en: [Cayley-Bacharach theorem for plane cubics]
+    vi: [định lý Cayley-Bacharach cho đường cong bậc ba]
+  home: G7/07-bezout-theorem/06-bzt-noether
+  prerequisites: [max-noether-theorem]
+  mathlib: none
+- id: hilbert-polynomial-variety
+  term:
+    en: Hilbert polynomial of a projective variety
+    vi: đa thức Hilbert của đa tạp xạ ảnh
+  forms:
+    en: [Hilbert polynomials of projective varieties]
+    vi: [các đa thức Hilbert của đa tạp xạ ảnh]
+  home: G7/07-bezout-theorem/07-bzt-degree
+  prerequisites: [hilbert-polynomial, homogeneous-ideal]
+  mathlib: none
+- id: degree-of-projective-variety
+  term:
+    en: degree of a projective variety
+    vi: bậc của đa tạp xạ ảnh
+  forms:
+    en: [degrees of projective varieties]
+    vi: [các bậc của đa tạp xạ ảnh]
+  home: G7/07-bezout-theorem/07-bzt-degree
+  prerequisites: [hilbert-polynomial-variety]
   mathlib: none

@@ -29,6 +29,9 @@ Both terms are values of sets among $1, \dots, j$. A set for $\mathrm{OPT}(j - 1
 For the other direction, let $O$ be a best set among $1, \dots, j$. If $j \notin O$, then $O$ lies in $1, \dots, j - 1$, and its value is at most $\mathrm{OPT}(j - 1)$. If $j \in O$, take any other request $i \in O$. Then $i < j$, so $f_i \le f_j$. The two are disjoint, so $f_i \le s_j$ or $f_j \le s_i$. The second would give $f_j \le s_i < f_i \le f_j$, which is false. So $f_i \le s_j$ and $i \le p(j)$. Thus $O \setminus \{j\}$ is a set among $1, \dots, p(j)$, its value is at most $\mathrm{OPT}(p(j))$, and the value of $O$ is at most $v_j + \mathrm{OPT}(p(j))$.
 :::
 
+::: lean prop:dyp-weighted-intervals
+:::
+
 The proof has the form of all proofs in this chapter. The last request is either in an optimal solution or not. In each case the rest of the solution is a solution of a subproblem, and it must be an optimal one, or a better one could replace it.
 
 ::: algorithm alg:dyp-weighted-intervals (Weighted interval scheduling)

@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N9-partial-differential-equations/10-conservation-laws/exercises.md
-source_hash: "39fa0b2d"
+source_hash: "92ad4609"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,7 +90,7 @@ Trong Lean với Mathlib, chứng minh rằng tốc độ sóng xung kích @eq:p
 
 ## Cùng trao đổi
 
-- Hãy quan sát một hàng xe ở đèn giao thông. Mật độ nhảy ở đâu, và thay đổi chậm ở đâu? Cái nào trong hai cái đó di chuyển cùng một chiếc xe?
+- Hãy quan sát một hàng xe ở đèn giao thông. Mật độ nhảy ở đâu, và thay đổi chậm ở đâu? Bước nhảy có di chuyển cùng một chiếc xe không, hay chiếc xe đi xuyên qua nó?
 - Phương trình không có độ nhớt đơn giản hơn, vậy mà nó cần một quy tắc từ phương trình có độ nhớt. Thông tin nào bị mất khi đặt $\varepsilon$ bằng $0$?
 - Hai người bạn tính cùng một sóng xung kích bằng hai lược đồ. Cả hai kết quả đều sắc nét, nhưng các sóng xung kích nằm ở những vị trí khác nhau. Làm sao họ biết ai đúng mà không cần nghiệm chính xác?
 - Dự án: quay phim các xe ở đèn xanh từ trên một cây cầu. Vẽ quỹ đạo của chúng trong mặt phẳng $(x, t)$, và so sánh với @exr:pcs-green-light.
