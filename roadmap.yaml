@@ -1698,7 +1698,7 @@ volumes:
     budget: 450
     prerequisites: [T1, A7, N5]
     msc: ["11R"]
-    status: planned
+    status: writing
   - code: T3
     title: Analytic Number Theory
     slug: analytic-number-theory
@@ -2345,7 +2345,7 @@ volumes:
     budget: 350
     prerequisites: [N8, C3, P1, C4]
     msc: ["94A", "42C", "65T"]
-    status: planned
+    status: writing
   - code: C7
     title: Combinatorial Optimization
     slug: combinatorial-optimization
@@ -2374,7 +2374,7 @@ volumes:
     budget: 400
     prerequisites: [T4, P1]
     msc: ["94A", "11T", "68P"]
-    status: planned
+    status: writing
   - code: C10
     title: Numerical PDE
     slug: numerical-pde

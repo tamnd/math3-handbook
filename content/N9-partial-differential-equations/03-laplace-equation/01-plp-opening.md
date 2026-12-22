@@ -44,7 +44,7 @@ By @eq:plp-radial-laplacian the claim is one about an ordinary equation of order
 
 The Laplacian does not see the choice of orthogonal axes. This is the reason why spheres are the natural sets for means.
 
-::: proposition prop:plp-rotation (Invariance under rigid motions)
+::: proposition prop:plp-rotation (Invariance under rigid motions and scaling)
 Let $R$ be an orthogonal $n \times n$ matrix, $b \in \mathbb{R}^n$, $\lambda > 0$, and let $u$ be of class $C^2$ on $U$. Put $v(x) = u(\lambda R x + b)$ on the open set of the $x$ with $\lambda R x + b \in U$. Then
 $$ \Delta v(x) = \lambda^2 (\Delta u)(\lambda R x + b) . $$ {#eq:plp-rotation}
 In particular, if $u$ is harmonic, then $v$ is harmonic.

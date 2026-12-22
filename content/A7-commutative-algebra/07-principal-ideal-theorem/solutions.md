@@ -69,7 +69,7 @@ In both cases $a \in I$ lies in no $I_j$. This contradicts $I \subseteq I_1 \cup
 :::
 
 ::: solution exr:kpit-avoidance-fails
-The ring $A$ has the basis $1, x, y$ over $\mathbb{F}_2$, with $x^2 = xy = y^2 = 0$. So $\mathfrak{m} = \{0, x, y, x + y\}$. A multiple of $x$ is $(a + bx + cy)x = ax$ with $a \in \mathbb{F}_2$, so $(x) = \{0, x\}$. Likewise $(y) = \{0, y\}$ and $(x + y) = \{0, x + y\}$. Their union is $\mathfrak{m}$, which has four elements and lies in none of them. The ideals are not prime: $y \cdot y = 0$ lies in $(x)$ while $y$ does not, and similarly for the others. So all three are not prime, while the stronger form of @exr:kpit-avoidance allows at most two such ideals.
+The ring $A$ has the basis $1, x, y$ over $\mathbb{F}_2$, with $x^2 = xy = y^2 = 0$. So $\mathfrak{m} = \{0, x, y, x + y\}$. A multiple of $x$ is $(a + bx + cy)x = ax$ with $a \in \mathbb{F}_2$, so $(x) = \{0, x\}$. Likewise $(y) = \{0, y\}$ and $(x + y) = \{0, x + y\}$. Their union is $\mathfrak{m}$, which has four elements and lies in none of them. The ideals are not prime: $y \cdot y = 0$ lies in $(x)$ while $y$ does not, and similarly for the others. So none of the three ideals is prime, while the stronger form of @exr:kpit-avoidance allows at most two ideals that are not prime.
 :::
 
 ::: solution exr:kpit-local-finite
@@ -92,7 +92,7 @@ View $f = xy - zw$ as a polynomial of degree $1$ in $x$ over $R = k[y, z, w]$, w
 :::
 
 ::: solution exr:kpit-height-quotient
-1. Write $\bar A = A/(x)$ and $\bar{\mathfrak{p}} = \mathfrak{p}/(x)$, and let $h = \operatorname{ht}(\bar{\mathfrak{p}})$. It is finite by @cor:kpit-local-finite. By @thm:kpit-converse in the Noetherian ring $\bar A$, there are $y_1, \dots, y_h \in \mathfrak{p}$ whose classes have $\bar{\mathfrak{p}}$ as a minimal prime. Let $\mathfrak{q}$ be a prime with $(x, y_1, \dots, y_h) \subseteq \mathfrak{q} \subseteq \mathfrak{p}$. Then $\mathfrak{q}/(x)$ is a prime of $\bar A$ that contains the classes of the $y_i$ and lies in $\bar{\mathfrak{p}}$, so $\mathfrak{q} = \mathfrak{p}$. So $\mathfrak{p}$ is minimal over $h + 1$ elements, and $\operatorname{ht}(\mathfrak{p}) \le h + 1$ by @thm:kpit-height.
+1. Write $x = x_1$, $\bar A = A/(x)$ and $\bar{\mathfrak{p}} = \mathfrak{p}/(x)$, and let $h = \operatorname{ht}(\bar{\mathfrak{p}})$. It is finite by @cor:kpit-local-finite. By @thm:kpit-converse in the Noetherian ring $\bar A$, there are $y_1, \dots, y_h \in \mathfrak{p}$ whose classes have $\bar{\mathfrak{p}}$ as a minimal prime. Let $\mathfrak{q}$ be a prime with $(x, y_1, \dots, y_h) \subseteq \mathfrak{q} \subseteq \mathfrak{p}$. Then $\mathfrak{q}/(x)$ is a prime of $\bar A$ that contains the classes of the $y_i$ and lies in $\bar{\mathfrak{p}}$, so $\mathfrak{q} = \mathfrak{p}$. So $\mathfrak{p}$ is minimal over $h + 1$ elements, and $\operatorname{ht}(\mathfrak{p}) \le h + 1$ by @thm:kpit-height.
 2. The case $n = 1$ is part 1. For $n \ge 2$, part 1 gives $\operatorname{ht}(\mathfrak{p}) \le \operatorname{ht}(\mathfrak{p}/(x_1)) + 1$. In the Noetherian ring $A/(x_1)$ the prime $\mathfrak{p}/(x_1)$ contains the classes of $x_2, \dots, x_n$. The quotient of $A/(x_1)$ by them is $A/I$, and the image of $\mathfrak{p}$ there is $\mathfrak{p}/I$. By induction $\operatorname{ht}(\mathfrak{p}/(x_1)) \le \operatorname{ht}(\mathfrak{p}/I) + n - 1$. Adding gives the claim. When $\mathfrak{p}$ is minimal over $I$, the right side is $n$, and we recover @thm:kpit-height.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/A7-commutative-algebra/00-front/01-a7-how-to-use.md
-source_hash: "1ab8caf5"
+source_hash: "c92c1416"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Mỗi chương có cùng các phần.
 
 Một vài định lý được phát biểu không chứng minh, vì chứng minh của chúng cần nhiều hơn những gì cuốn sách này chứa được. Định lý Hochster về những không gian là phổ trong Chương 1 và định lý cấu trúc của Cohen cho các vành địa phương đầy đủ trong Chương 8 nằm trong số đó. Định lý Serre rằng một địa phương hóa của một vành địa phương chính quy là chính quy trong Chương 11, và định lý rằng một họ phẳng các đa tạp xạ ảnh giữ nguyên đa thức Hilbert của nó trong Chương 12 cũng vậy. Văn bản đánh dấu mỗi định lý đó, nói nơi tìm chứng minh, và kiểm tra nó trên các vành của cuốn sách.
 
-Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh, và F1, Chương 12 dạy cách đọc nó. Thư viện của bộ sách có một môđun cho mỗi chương của cuốn sách này. Thư viện Lean Mathlib có phổ nguyên tố với tôpô của nó, địa phương hóa, các vành Noether và vành Artin, và định lý Lasker-Noether. Nó có bao đóng nguyên với các định lý đi lên và đi xuống, định lý không điểm, chuẩn hóa Noether, và các định lý iđêan chính và độ cao của Krull. Nó có bổ đề Artin-Rees, định lý giao Krull, đầy đủ hóa adic, các vành định giá, các miền Dedekind với nhóm lớp, các vành địa phương chính quy, tính phẳng và thuật toán chia cho các thứ tự đơn thức. Nó không có định lý số chiều cho một vành Noether địa phương, không có hàm Hilbert-Samuel, không có tiêu chuẩn Jacobi và không có thuật toán Buchberger, nên các kết quả này chưa có chứng minh Lean.
+Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh, và F1, Chương 12 dạy cách đọc nó. Thư viện Lean Mathlib có phổ nguyên tố với tôpô của nó, địa phương hóa, các vành Noether và vành Artin, và định lý Lasker-Noether. Nó có bao đóng nguyên với các định lý đi lên và đi xuống, định lý không điểm, chuẩn hóa Noether, và các định lý iđêan chính và độ cao của Krull. Nó có bổ đề Artin-Rees, định lý giao Krull, đầy đủ hóa adic, các vành định giá, các miền Dedekind với nhóm lớp, các vành địa phương chính quy, tính phẳng và thuật toán chia cho các thứ tự đơn thức. Nó không có định lý số chiều cho một vành Noether địa phương, không có hàm Hilbert-Samuel, không có tiêu chuẩn Jacobi và không có thuật toán Buchberger, nên các kết quả này chưa có chứng minh Lean.
 
 ## Cách đọc
 
@@ -105,12 +105,12 @@ Phần VI, các Chương 12 và 13, là tính phẳng và tính toán. Chương 
 
 ## Các lộ trình đọc
 
-Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn, và mỗi lộ trình dẫn đến một nhóm các cuốn sách sau. Chương trình của @fig:a7-chapter-graph kiểm tra rằng mỗi lộ trình chứa mọi chương mà các chương của nó dùng.
+Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn, và mỗi lộ trình dẫn đến một nhóm các cuốn sách sau. Chương trình của @fig:a7-chapter-graph kiểm tra rằng mỗi lộ trình chứa mọi chương mà các định lý chính trong các chương của nó dùng. Một vài ví dụ dùng nhiều hơn, và các lộ trình dưới đây nêu rõ chúng.
 
 - Phần cốt lõi, cho mọi bạn đọc: các Chương 1 đến 4.
-- Lộ trình đến cột mốc: phần cốt lõi, rồi các Chương 7, 8 và 9.
+- Lộ trình đến cột mốc: phần cốt lõi, rồi các Chương 7, 8 và 9. Một số ví dụ trong Chương 7 dùng số chiều của một đại số affine ở Mục 6.6 và định lý không điểm mạnh ở Mục 6.4. Bạn có thể công nhận hai kết quả này.
 - Lộ trình đến G7 Đa tạp đại số: phần cốt lõi, rồi các Chương 5 đến 9, các Mục 10.1 đến 10.3, và Chương 11.
 - Lộ trình đến T2 Lý thuyết số đại số: phần cốt lõi, rồi các Chương 5 và 10.
-- Lộ trình đến G13 Lược đồ: phần cốt lõi, rồi các Chương 5, 7 và 8, các Mục 10.1 đến 10.4, và Chương 12.
+- Lộ trình đến G13 Lược đồ: phần cốt lõi, rồi các Chương 5, 7 và 8, các Mục 10.1 đến 10.4, và Chương 12. Với các ví dụ trong Chương 7, xem lộ trình đến cột mốc. Cuối Mục 12.8 dùng đa thức Hilbert, nên hãy đọc các Mục 9.2 và 9.3 trước đó.
 - Lộ trình đến A16 Vành Cohen-Macaulay: các Chương 1 đến 9, các Mục 10.1 đến 10.3, và các Chương 11 và 12. Một mệnh đề của Mục 12.2 dùng các miền Dedekind của Mục 10.4, và bạn có thể bỏ qua nó.
 - Một khóa học một học kỳ: các Chương 1 đến 7.

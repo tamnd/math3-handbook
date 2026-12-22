@@ -16,6 +16,9 @@ An **abstract data type** is a set of states together with a list of operations.
 If the keys come from a totally ordered set, an ordered dictionary has the operations Min, Max, Successor($k$) and Predecessor($k$) too.
 :::
 
+::: lean def:dst-dictionary
+:::
+
 A data structure implements an abstract data type: it stores the state in the memory of the word RAM (@def:amz-word-ram) and gives a method for each operation. Two structures for the same type can have different costs. We write $n$ for the number of keys stored.
 
 Three simple types come first. A [stack]{.idx} has the operations Push and Pop, and Pop removes the item that was pushed last. A [queue]{.idx} has Enqueue and Dequeue, and Dequeue removes the item that was enqueued first. The dynamic array of @alg:amz-dynamic-array gives a stack with $O(1)$ amortized steps for each operation, and two stacks give a queue (@alg:amz-two-stack-queue). A [linked list]{.idx} stores each item in a block of memory together with the address of the next item. It inserts or removes an item next to a known item in $O(1)$ steps, but it reaches the $i$-th item only after $i$ steps. An array reaches the $i$-th item in one step, but an insertion in the middle moves up to $n$ items.
@@ -29,6 +32,9 @@ A **priority queue** stores a finite set of items, and each item $v$ has a key $
 - DecreaseKey($v, k$): for an item $v$ in the queue and $k \le \kappa(v)$, set $\kappa(v) = k$.
 
 A meldable priority queue has the operation Union($Q_1, Q_2$) too, which returns one queue with the items of both.
+:::
+
+::: lean def:dst-priority-queue
 :::
 
 DecreaseKey names the item $v$, not its key. So the structure must find $v$ without a search by key, through a pointer or an index that it keeps for each item. A dictionary can find the smallest key too, but a priority queue needs less than a dictionary and can be faster.
