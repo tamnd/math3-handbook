@@ -8251,3 +8251,73 @@
     vi: [các nhóm đồng điều Hochschild]
   home: A10/07-lie-hochschild/08-lieh-forms
   prerequisites: [tor-functor, enveloping-algebra-associative]
+- id: spectral-sequence
+  term:
+    en: spectral sequence
+    vi: dãy phổ
+  forms:
+    en: [spectral sequences]
+    vi: [các dãy phổ]
+  home: A10/08-spectral-sequences/02-spsq-pages
+  prerequisites: [cochain-complex, abelian-category]
+  mathlib: CategoryTheory.SpectralSequence
+- id: page-spectral-sequence
+  term:
+    en: page of a spectral sequence
+    vi: trang của một dãy phổ
+  forms:
+    en: [page, pages]
+    vi: [trang, các trang]
+  home: A10/08-spectral-sequences/02-spsq-pages
+  prerequisites: [spectral-sequence]
+- id: exact-couple
+  term:
+    en: exact couple
+    vi: cặp khớp
+  forms:
+    en: [exact couples]
+    vi: [các cặp khớp]
+  home: A10/08-spectral-sequences/03-spsq-couples
+  prerequisites: [spectral-sequence, exact-sequence]
+- id: convergence-spectral-sequence
+  term:
+    en: convergence of a spectral sequence
+    vi: sự hội tụ của một dãy phổ
+  forms:
+    en: [converges, convergence]
+    vi: [hội tụ, sự hội tụ]
+  home: A10/08-spectral-sequences/04-spsq-convergence
+  prerequisites: [page-spectral-sequence]
+- id: edge-morphism
+  term:
+    en: edge morphism
+    vi: cấu xạ cạnh
+  forms:
+    en: [edge morphisms]
+    vi: [các cấu xạ cạnh]
+  home: A10/08-spectral-sequences/04-spsq-convergence
+  prerequisites: [convergence-spectral-sequence]
+- id: five-term-exact-sequence
+  term:
+    en: five-term exact sequence
+    vi: dãy khớp năm số hạng
+  forms:
+    en: [five-term sequence]
+    vi: [dãy năm số hạng]
+  home: A10/08-spectral-sequences/05-spsq-five-term
+  prerequisites: [edge-morphism]
+- id: extension-problem
+  term:
+    en: extension problem
+    vi: bài toán mở rộng
+  home: A10/08-spectral-sequences/06-spsq-extension
+  prerequisites: [convergence-spectral-sequence, short-exact-sequence]
+- id: multiplicative-spectral-sequence
+  term:
+    en: multiplicative spectral sequence
+    vi: dãy phổ nhân tính
+  forms:
+    en: [multiplicative spectral sequences]
+    vi: [các dãy phổ nhân tính]
+  home: A10/08-spectral-sequences/06-spsq-extension
+  prerequisites: [spectral-sequence, graded-ring]
