@@ -12296,3 +12296,63 @@
   home: N13/12-kakeya/08-hkk-higher
   prerequisites: [besicovitch-set, hausdorff-dimension]
   mathlib: none
+- id: strongly-continuous-unitary-group
+  term:
+    en: strongly continuous unitary group
+    vi: nhóm unita liên tục mạnh
+  forms:
+    en: [strongly continuous unitary groups, one-parameter unitary group, one-parameter unitary groups]
+    vi: [các nhóm unita liên tục mạnh, nhóm unita một tham số]
+  home: N12/05-stone-theorem/03-ston-groups
+  prerequisites: [unitary-operator]
+  mathlib: none
+- id: unitary-group-generator
+  term:
+    en: generator of a unitary group
+    vi: toán tử sinh của nhóm unita
+  forms:
+    en: [generators of unitary groups]
+    vi: [toán tử sinh]
+  home: N12/05-stone-theorem/03-ston-groups
+  prerequisites: [strongly-continuous-unitary-group, self-adjoint-operator]
+  mathlib: none
+- id: stone-theorem
+  term:
+    en: Stone's theorem
+    vi: định lý Stone
+  forms:
+    en: [Stone theorem]
+    vi: []
+  home: N12/05-stone-theorem/04-ston-stone
+  prerequisites: [strongly-continuous-unitary-group, unitary-group-generator, self-adjoint-operator]
+  mathlib: none
+- id: wiener-theorem-atoms
+  term:
+    en: Wiener's theorem on atoms
+    vi: định lý Wiener về các nguyên tử
+  forms:
+    en: [Wiener's theorem]
+    vi: [định lý Wiener]
+  home: N12/05-stone-theorem/06-ston-rage
+  prerequisites: [finite-measure, fourier-transform, point-spectrum]
+  mathlib: none
+- id: rage-theorem
+  term:
+    en: RAGE theorem
+    vi: định lý RAGE
+  forms:
+    en: []
+    vi: []
+  home: N12/05-stone-theorem/06-ston-rage
+  prerequisites: [wiener-theorem-atoms, compact-operator, continuous-spectrum]
+  mathlib: none
+- id: trotter-product-self-adjoint
+  term:
+    en: Trotter product formula for self-adjoint operators
+    vi: công thức tích Trotter cho toán tử tự liên hợp
+  forms:
+    en: [Trotter product formula, Trotter formula]
+    vi: [công thức tích Trotter, công thức Trotter]
+  home: N12/05-stone-theorem/07-ston-trotter
+  prerequisites: [stone-theorem, self-adjoint-operator]
+  mathlib: none
