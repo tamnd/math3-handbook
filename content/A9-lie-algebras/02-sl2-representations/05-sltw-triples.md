@@ -11,14 +11,13 @@ $$ [t, x] = 2x, \qquad [t, y] = -2y, \qquad [x, y] = t . $$ {#eq:sltw-triple}
 
 These are the brackets @eq:lalg-sl2-table with $x, t, y$ in the place of $e, h, f$. So an sl2-triple is the same thing as a nonzero [[lie-algebra-homomorphism|homomorphism]] $\varphi : \mathfrak{sl}_2 \to L$, with $\varphi(e) = x$, $\varphi(h) = t$ and $\varphi(f) = y$. The kernel of $\varphi$ is an ideal of $\mathfrak{sl}_2$ other than $\mathfrak{sl}_2$, and $\mathfrak{sl}_2$ is simple (@thm:lalg-sl2-simple), so $\varphi$ is injective. So $x$, $t$, $y$ are linearly independent, and their span is a subalgebra isomorphic to $\mathfrak{sl}_2$.
 
-If $V$ is a module over $L$, then $\mathfrak{sl}_2$ acts on $V$ by $zv = \varphi(z)v$. So by @prop:sltw-symmetric, $t$ has integer eigenvalues on every module of $L$ of finite dimension. This includes $\operatorname{ad} t$ on $L$.
+If $V$ is a module over $L$, then $\mathfrak{sl}_2$ acts on $V$ by $zv = \varphi(z)v$. So by @prop:sltw-symmetric, $t$ has integer eigenvalues on every module of $L$ of finite dimension. If $\dim L$ is finite, this includes $\operatorname{ad} t$ on $L$.
 
 ## Two triples in sl_3
 
 ::: example ex:sltw-triples-sl3 (A triple at a pair of indices, and the principal triple)
 For $i \ne j$ the matrix units give the triple $(E_{ij}, E_{ii} - E_{jj}, E_{ji})$ in $\mathfrak{sl}_n$. For $i = 1$ and $j = 2$ in $\mathfrak{sl}_3$ this is
 $$ x = E_{12}, \qquad t = \operatorname{diag}(1, -1, 0), \qquad y = E_{21} . $$ {#eq:sltw-root-triple}
-It is $\mathfrak{sl}_2$ in the upper left corner.
 
 The matrix $x' = E_{12} + E_{23}$ is nilpotent with $x'^2 = E_{13} \ne 0$ and $x'^3 = 0$. It belongs to the triple
 $$ x' = E_{12} + E_{23}, \qquad t' = \operatorname{diag}(2, 0, -2), \qquad y' = 2E_{21} + 2E_{32} . $$ {#eq:sltw-principal-triple}
@@ -54,9 +53,7 @@ The matrix $e$ on $V(m)$ has the nonzero entries $m, m - 1, \dots, 1$ directly a
 
 The Jacobson-Morozov theorem says that this holds in every semisimple Lie algebra. We state it without proof.
 
-Let $L$ be a semisimple Lie algebra of finite dimension over $\mathbb{C}$, and let $x \ne 0$ be an element of $L$ for which $\operatorname{ad} x$ is nilpotent. Then there are $t, y \in L$ such that $(x, t, y)$ is an sl2-triple [@jacobson1962, Chapter III].
-
-Chapter 6 needs only the triples at the roots, and it constructs them directly.
+Let $L$ be a semisimple Lie algebra over $\mathbb{C}$ (@def:nsol-semisimple in Chapter 3; every simple Lie algebra of finite dimension is one), and let $x \ne 0$ be an element of $L$ for which $\operatorname{ad} x$ is nilpotent. Then there are $t, y \in L$ such that $(x, t, y)$ is an sl2-triple [@jacobson1962, Chapter III].
 
 ::: check chk:sltw-triples
 1. Check that $(E_{13}, E_{11} - E_{33}, E_{31})$ is an sl2-triple in $\mathfrak{sl}_3$.

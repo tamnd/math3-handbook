@@ -12,7 +12,7 @@ So weights add. In $V(m) \otimes V(n)$ let $v_0, \dots, v_m$ and $w_0, \dots, w_
 The weights of $V(3) \otimes V(2)$. The cell in row $i$ and column $j$ holds the weight $5 - 2(i + j)$ of $v_i \otimes w_j$. The lines join cells of equal weight. The weights $5, 3, 1, -1, -3, -5$ have the multiplicities $1, 2, 3, 3, 2, 1$, as the dots show.
 :::
 
-From the figure and @eq:sltw-multiplicity we can read off $a_5 = 1$, $a_3 = 2 - 1 = 1$ and $a_1 = 3 - 2 = 1$. So $V(3) \otimes V(2) = V(5) \oplus V(3) \oplus V(1)$, with the dimensions $12 = 6 + 4 + 2$. We write $=$ for an isomorphism of modules here, as is usual in such formulas. The general case has the same proof.
+By @prop:sltw-complete-reducibility, proved in Section 2.7 without this section, the module is a direct sum of irreducible modules. From the figure and @eq:sltw-multiplicity we can read off $a_5 = 1$, $a_3 = 2 - 1 = 1$ and $a_1 = 3 - 2 = 1$. So $V(3) \otimes V(2) = V(5) \oplus V(3) \oplus V(1)$, with the dimensions $12 = 6 + 4 + 2$. We write $=$ for an isomorphism of modules here, as is usual in such formulas.
 
 ::: theorem thm:sltw-clebsch-gordan (Clebsch-Gordan formula)
 Let $m \ge n \ge 0$ be integers. As modules over $\mathfrak{sl}_2(\mathbb{C})$,
@@ -48,7 +48,7 @@ The dimension is $3 \cdot 3 \cdot 2 = 18 = 6 + 4 + 4 + 2 + 2$.
 
 Let $V$ be a module over $\mathfrak{sl}_2$, and let $k \ge 0$. On the [[symmetric-power|symmetric power]] $S^kV$ of @def:wedge-symmetric-power put
 $$ z(u_1 u_2 \cdots u_k) = \sum_{i=1}^{k} u_1 \cdots (zu_i) \cdots u_k \qquad (z \in \mathfrak{sl}_2,\ u_i \in V) . $$ {#eq:sltw-symmetric-action}
-The right side is linear in each $u_i$ and does not change when the $u_i$ are permuted, so it defines a linear operator on $S^kV$. In $z(z'(u_1 \cdots u_k))$ the terms where $z$ and $z'$ act on different factors are symmetric in $z$ and $z'$, so they cancel in $zz' - z'z$. The terms where both act on $u_i$ give $[z, z']u_i$. So $S^kV$ is a module. The same rule with $u_1 \wedge \dots \wedge u_k$ makes the [[exterior-power|exterior power]] $\Lambda^kV$ a module.
+The right side is linear in each $u_i$ and does not change when the $u_i$ are permuted, so it defines a linear operator on $S^kV$. In $z(z'(u_1 \cdots u_k))$ the terms where $z$ and $z'$ act on different factors are symmetric in $z$ and $z'$, so they cancel in $zz' - z'z$. The terms where both act on $u_i$ give $[z, z']u_i$. So $S^kV$ is a module. The same rule with $u_1 \wedge \dots \wedge u_k$ is $0$ when two factors are equal, since $zu \wedge u + u \wedge zu = 0$, and it makes the [[exterior-power|exterior power]] $\Lambda^kV$ a module.
 
 ::: proposition prop:sltw-symmetric-powers (Symmetric powers of $V(1)$)
 For every $k \ge 0$, $S^kV(1) \cong V(k)$ as modules over $\mathfrak{sl}_2(\mathbb{C})$.

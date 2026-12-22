@@ -57,7 +57,7 @@ We can also take off the longest string first. This finds out when a list of num
 ::: algorithm alg:sltw-decompose (The summands from the weights)
 Input: the multiplicities $n_\lambda$, for integers $\lambda$, only finitely many of them not $0$. Output: the numbers $a_m$ of summands $V(m)$, or the answer that no module has these multiplicities.
 
-1. Let $M$ be the largest $\lvert \lambda \rvert$ with $n_\lambda \ne 0$.
+1. Let $M$ be the largest $\lvert \lambda \rvert$ with $n_\lambda \ne 0$, or $0$ if there is none.
 2. For $m = M, M - 1, \dots, 0$: put $a_m = n_m$. If $a_m < 0$, answer no and stop. Subtract $a_m$ from $n_m, n_{m-2}, \dots, n_{-m}$.
 3. If some $n_\lambda$ is still not $0$, answer no. If not, give the numbers $a_m$.
 :::
@@ -77,7 +77,7 @@ for m := top; m >= 0; m-- {
 }
 ```
 
-When step 2 reaches $m$, the strings with a larger top weight are gone, so what is left at $m$ is the number of strings that start there. If the algorithm ends with numbers $a_m \ge 0$, the input is the diagram of the direct sum of $a_m$ copies of $V(m)$ over all $m$. So the answer no is correct.
+The multiplicities of any module are a sum of strings, by @eq:sltw-count-strings. For such an input, when step 2 reaches $m$, the strings with a larger top weight are gone, and what is left at $m$ is the number of strings that start there. After $m = 0$ all strings are gone, and step 3 finds nothing left. So the algorithm does not answer no, and the answer no is correct. If the algorithm ends with numbers $a_m \ge 0$, the input is the diagram of the direct sum of $a_m$ copies of $V(m)$ over all $m$.
 
 ::: check chk:sltw-weight-diagrams
 1. A direct sum of irreducible modules has the multiplicities $1, 2, 2, 2, 1$ for the weights $4, 2, 0, -2, -4$. Find the summands.

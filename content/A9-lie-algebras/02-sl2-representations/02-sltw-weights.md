@@ -48,8 +48,6 @@ In $\mathbb{C}^2 \otimes \mathbb{C}^2$ write $x, y$ for the basis of each factor
 
 ## Moving e past f
 
-To go down the ladder and back up, we need to move $e$ past a power of $f$.
-
 ::: lemma lem:sltw-commutation (Commutation rules)
 In the algebra of linear operators on a module $V$ over $\mathfrak{sl}_2$, for every integer $k \ge 1$,
 $$ [h, f^k] = -2k f^k, \qquad [e, f^k] = k f^{k-1}(h - k + 1) . $$ {#eq:sltw-commutation}
@@ -65,7 +63,7 @@ Since $hf = fh - 2f = f(h - 2)$, the first term is $kf^k(h - 2 - k + 1) = kf^k(h
 
 The proof uses no division, so the lemma holds over every field. On a primitive vector $v$ of weight $\lambda$ the term $f^kev$ is $0$, and the second rule becomes
 $$ e f^k v = k(\lambda - k + 1) f^{k-1} v . $$ {#eq:sltw-ef-primitive}
-Over $\mathbb{C}$ it is $0$ for some $k \ge 1$ only if $\lambda = k - 1$, an integer that is at least $0$.
+Over $\mathbb{C}$ the coefficient $k(\lambda - k + 1)$ is $0$ for some $k \ge 1$ only if $\lambda = k - 1$, an integer that is at least $0$.
 
 For a test, take $v = x^3$ and $k = 2$. Then $f^2v = 6xy^2$ and $e(6xy^2) = 12x^2y$. The formula gives $2(3 - 1)f(x^3) = 4 \cdot 3x^2y = 12x^2y$.
 

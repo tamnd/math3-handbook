@@ -8,7 +8,7 @@ The operator $y\, \partial/\partial x$ sends $x^3$ to $3x^2y$, then to $6xy^2$, 
 The ladder of the monomials of degree $3$. The operator $f = y\, \partial/\partial x$ moves one step to the right and $e = x\, \partial/\partial y$ one step to the left, with the coefficients on the arrows. The number under each monomial is its eigenvalue for $h = x\, \partial/\partial x - y\, \partial/\partial y$.
 :::
 
-This chapter shows that over $\mathbb{C}$ there are no other irreducible modules of finite dimension: one ladder for each degree $m \ge 0$. Every module of finite dimension is a direct sum of ladders, and counting eigenvalues finds them. The later chapters study a semisimple Lie algebra through the copies of $\mathfrak{sl}_2$ inside it.
+This chapter shows that over $\mathbb{C}$ there are no other irreducible modules of finite dimension: one ladder for each degree $m \ge 0$. Every module of finite dimension is a direct sum of ladders, and counting eigenvalues finds them.
 
 ## Goals
 

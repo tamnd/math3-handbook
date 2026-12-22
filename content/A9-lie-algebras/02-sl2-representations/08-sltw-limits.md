@@ -2,7 +2,7 @@
 title: Where the theory stops
 ---
 
-The proofs used three facts: $\dim V$ is finite, $h$ has an eigenvector, and no integer $k \ge 1$ is $0$ in the field. This section drops them one at a time.
+The proofs used three facts: $\dim V$ is finite, $h$ has an eigenvector, and no integer $k \ge 1$ is $0$ in the field.
 
 ## Characteristic 3
 
@@ -11,7 +11,7 @@ $$ f(x^3) = 3x^2y = 0, \qquad e(y^3) = 3xy^2 = 0 . $$
 Also $e(x^3) = 0$, $f(y^3) = 0$, and $h(x^3) = 3x^3 = 0$, $h(y^3) = -3y^3 = 0$. So all three kill the span $T = \langle x^3, y^3 \rangle$, and $T$ is a submodule of dimension $2$ (@fig:sltw-char-three). The module of cubic polynomials is not irreducible.
 
 ::: figure fig:sltw-char-three {fig=a9-sltw-char-three width=0.95}
-The polynomials of degree $3$ over a field of characteristic $3$. The coefficients that were $3$ are $0$, so no arrow leaves $x^3$ or $y^3$. Arrows still lead into them from the middle. The shaded monomials span the submodule $T$.
+The polynomials of degree $3$ over a field of characteristic $3$. The coefficients that were $3$ are $0$, so no arrow leaves $x^3$ or $y^3$. The shaded monomials span the submodule $T$.
 :::
 
 The arrows into $T$ remain: $e(x^2y) = x^3$ and $f(xy^2) = y^3$. In the quotient by $T$ the classes of $x^2y$ and $xy^2$ have the $h$-eigenvalues $1$ and $-1$, with $f(x^2y) = 2xy^2$ and $e(xy^2) = 2x^2y$. These coefficients are not $0$ in $K$. The quotient is the natural module $K^2$: send $x^2y$ to $\mathbf{e}_1$ and $xy^2$ to $2\mathbf{e}_2$, and use $2 \cdot 2 = 1$ in $K$. So the cubic polynomials have a chain with the quotients $T$ and $K^2$. @exr:sltw-char-three shows that $T$ has no complement, so the module is not semisimple.
@@ -34,15 +34,15 @@ This holds for $i = 0$ too, since the second term is then $0$. The vector $ev_i$
 Let $\lambda$ be no integer $\ge 0$, and let $W \ne 0$ be a submodule. Take $w = a_0v_0 + \dots + a_Nv_N \in W$ with $a_N \ne 0$. As in @eq:sltw-climb, $e^Nw = a_N\lambda(\lambda - 1) \cdots (\lambda - N + 1)v_0$. No factor is $0$, so $v_0 \in W$. Then $f^iv_0 = i!\, v_i \in W$ for all $i$, and $W = M$.
 :::
 
-So without the condition on the dimension there is an irreducible module for each complex number $\lambda \notin \{0, 1, 2, \dots\}$. If $\lambda = m$ is an integer $\ge 0$, the chain breaks. Since $ev_{m+1} = (m - m)v_m = 0$, the vectors $v_{m+1}, v_{m+2}, \dots$ span a submodule, and the quotient by it is $V(m)$. @exr:sltw-verma shows that this submodule has no complement, so @prop:sltw-complete-reducibility also fails in infinite dimension. Chapter 11 calls $M$ a Verma module.
+If $\lambda = m$ is an integer $\ge 0$, the chain breaks. Since $ev_{m+1} = (m - m)v_m = 0$, the vectors $v_{m+1}, v_{m+2}, \dots$ span a submodule, and the quotient by it is $V(m)$. @exr:sltw-verma shows that this submodule has no complement, so @prop:sltw-complete-reducibility also fails in infinite dimension. Chapter 11 calls $M$ a Verma module.
 
 ## Other fields of characteristic 0
 
-Let $K$ be a field of characteristic $0$, for example $\mathbb{Q}$ or $\mathbb{R}$, and let $V \ne 0$ be a module of finite dimension over $\mathfrak{sl}_2(K)$. Extend the scalars to an algebraically closed field $\overline{K}$ that contains $K$. All the proofs of this chapter hold for $\overline{K}$ in the place of $\mathbb{C}$. So the characteristic polynomial of $h$ has only integer roots. These roots lie in $K$, so $h$ has an eigenvector in $V$ itself, and the proofs go through over $K$. So $\mathfrak{sl}_2(\mathbb{R})$ has the same irreducible modules $V(m)$, with real coefficients.
+Let $K$ be a field of characteristic $0$, for example $\mathbb{Q}$ or $\mathbb{R}$, and let $V \ne 0$ be a module of finite dimension over $\mathfrak{sl}_2(K)$. Extend the scalars to an algebraically closed field $\overline{K}$ that contains $K$. All the proofs of this chapter hold for $\overline{K}$ in the place of $\mathbb{C}$. So the characteristic polynomial of $h$ has only integer roots. These roots lie in $K$, so $h$ has an eigenvector in $V$ itself, and the proofs go through over $K$, with @exr:sltw-c-scalar in place of Schur's lemma. So $\mathfrak{sl}_2(\mathbb{R})$ has the same irreducible modules $V(m)$, with real coefficients.
 
-This argument used the elements $e$, $h$, $f$ in the algebra over $K$. A real Lie algebra may lack them even if it becomes $\mathfrak{sl}_2$ over $\mathbb{C}$. By @prop:lalg-so4, $\mathfrak{so}_3(\mathbb{C}) \cong \mathfrak{sl}_2(\mathbb{C})$. In the real algebra $\mathfrak{so}_3(\mathbb{R})$, by @prop:lalg-so3-cross, $\operatorname{ad} u$ is the map $w \mapsto \mathbf{u} \times w$ of $\mathbb{R}^3$. If $\mathbf{u} \times w = \mu w$ with $\mu$ real and $w \ne 0$, then
+This argument used the elements $e$, $h$, $f$ in the algebra over $K$. A real Lie algebra may lack them even if it becomes $\mathfrak{sl}_2$ over $\mathbb{C}$. By @prop:lalg-so4, $\mathfrak{so}_3(\mathbb{C}) \cong \mathfrak{sl}_2(\mathbb{C})$. In the real algebra $\mathfrak{so}_3(\mathbb{R})$, by @prop:lalg-so3-cross, $\operatorname{ad} u$ for $u = \hat{\mathbf{u}}$ is the map $w \mapsto \mathbf{u} \times w$ of $\mathbb{R}^3$. If $\mathbf{u} \times w = \mu w$ with $\mu$ real and $w \ne 0$, then
 $$ \mu\, (w \cdot w) = (\mathbf{u} \times w) \cdot w = 0 , $$
-so $\mu = 0$. No $\operatorname{ad} u$ has a real eigenvalue other than $0$. In an sl2-triple $(x, t, y)$ the map $\operatorname{ad} t$ has the eigenvalue $2$. So $\mathfrak{so}_3(\mathbb{R})$ contains no sl2-triple, and there is no ladder of real eigenvectors. The adjoint module $\mathbb{R}^3$ is irreducible, and it becomes $V(2)$ only over $\mathbb{C}$.
+so $\mu = 0$. No $\operatorname{ad} u$ has a real eigenvalue other than $0$. In an sl2-triple $(x, t, y)$, defined over $\mathbb{R}$ by the same rules @eq:sltw-triple, the map $\operatorname{ad} t$ has the eigenvalue $2$. So $\mathfrak{so}_3(\mathbb{R})$ contains no sl2-triple, and there is no ladder of real eigenvectors. The adjoint module $\mathbb{R}^3$ is irreducible: a submodule with $w \ne 0$ contains $w$ and all $\mathbf{u} \times w$, which fill the plane $w^\perp$, so it is $\mathbb{R}^3$. It becomes $V(2)$ only over $\mathbb{C}$.
 
 ::: check chk:sltw-limits
 1. In characteristic $5$, which coefficients on the ladder of the polynomials of degree $5$ are $0$?

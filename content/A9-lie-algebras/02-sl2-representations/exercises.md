@@ -109,7 +109,7 @@ Let $f$ act on the products $v_\pi$ in $S^aV(b)$, where $\pi$ runs through the p
 
 1. Show that $fv_\pi$ is a sum of the $v_{\pi'}$ with positive integer coefficients, over the $\pi'$ whose diagram is that of $\pi$ with one more cell. Find the coefficients.
 2. Let $2s < ab$. Show that $f$ is injective on the span of the $v_\pi$ with $\pi \in P_s$. So $p(s) \le p(s + 1)$.
-3. Deduce that there is an injective map $P_s \to P_{s+1}$ that adds one cell to each partition.
+3. Deduce that for $2s < ab$ there is an injective map $P_s \to P_{s+1}$ that adds one cell to each partition.
 4. Show that an antichain of partitions in the box has at most $p(\lfloor ab/2 \rfloor)$ elements.
 :::
 

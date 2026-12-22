@@ -85,7 +85,7 @@ So on every module of finite dimension over $\mathfrak{sl}_2(\mathbb{C})$ the op
 The proposition does not hold for every Lie algebra. The line spanned by $e$ is an abelian Lie algebra, and $\mathbb{C}^2$ is a module over it, in which $\mathbb{C}\mathbf{e}_1$ is a submodule with no complement.
 :::
 
-Chapter 5 defines an operator like $c$ for every semisimple Lie algebra over $\mathbb{C}$, the Casimir element, and uses it to prove the same result there. That proof splits off one submodule at a time. @exr:sltw-second-proof carries it out for $\mathfrak{sl}_2$.
+Chapter 5 defines an operator like $c$ for every semisimple Lie algebra over $\mathbb{C}$, the Casimir element, and uses it to prove the same result there. @exr:sltw-second-proof carries that proof out for $\mathfrak{sl}_2$.
 
 ::: check chk:sltw-casimir
 1. Which scalar is $c$ on $V(8)$? Is there an irreducible module of finite dimension on which $c$ is $5$?

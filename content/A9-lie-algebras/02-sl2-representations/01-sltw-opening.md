@@ -25,7 +25,7 @@ For $m = 3$ the ladder is $x^3$, $x^2y$, $xy^2$, $y^3$, with the eigenvalues $3,
 This module is irreducible. Take a nonzero polynomial in a submodule, for example $p = x^2y + 5xy^2$. Then $e(p) = x^3 + 10x^2y$ and $e^2(p) = 10x^3$. So $x^3$ is in the submodule, and applying $f$ three times gives $3x^2y$, $6xy^2$ and $6y^3$. So the submodule holds the whole basis.
 :::
 
-The same steps work for every $p \ne 0$ and every degree, because the coefficients of @eq:sltw-on-monomials inside the ladder are not $0$. Section 2.8 shows what happens when one of them is.
+The same steps work for every $p \ne 0$ and every degree, because the coefficients of @eq:sltw-on-monomials inside the ladder are not $0$.
 
 So $\mathfrak{sl}_2$ has an irreducible module in every dimension $m + 1 \ge 1$. Are these all the irreducible modules of finite dimension over $\mathbb{C}$? Section 2.3 answers yes. The proof finds, in an unknown module, the vector that plays the part of $x^m$, and then rebuilds the ladder from it.
 
