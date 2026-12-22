@@ -14,7 +14,7 @@ J. Justesen's codes are from 1972 [@justesen1972], and the codes of Tsfasman, Vl
 
 ## Where it goes
 
-Chapter 6 constructs Reed-Solomon codes, which are MDS, and Section 7.6 constructs Justesen's codes. Chapter 9 finds codes with equality in the Plotkin bound. Chapter 10 has the linear programming bound, and Chapter 13 proves the Elias-Bassalygo bound.
+Chapter 7 constructs Reed-Solomon codes, which are MDS, and Section 7.6 constructs Justesen's codes. Chapter 9 finds codes with equality in the Plotkin bound. Chapter 10 has the linear programming bound, and Chapter 13 proves the Elias-Bassalygo bound.
 
 ## Other books
 
