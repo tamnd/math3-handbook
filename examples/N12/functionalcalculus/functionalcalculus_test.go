@@ -139,4 +139,31 @@ func TestSpectralMeasureOfGaussian(t *testing.T) {
 			t.Fatalf("moment %d: %.15g, want %.15g", k, s, want)
 		}
 	}
+	// The density e^{-lambda/2 pi} / (2 pi sqrt lambda) at the atom lambda_k,
+	// estimated by 2 w_k / (lambda_{k+1/2} - lambda_{k-1/2}) for k <= 40, and the
+	// distribution function at the midpoints lambda_{K+1/2} against the erf.
+	c := 4 * math.Pi * math.Pi / (l * l)
+	maxDensity, maxCDF := 0.0, 0.0
+	cdf := weights[0]
+	for k := 1; k <= 100; k++ {
+		lam := atoms[k]
+		est := 2 * weights[k] / (c * (float64(k)+0.5) * (float64(k)+0.5) - c*(float64(k)-0.5)*(float64(k)-0.5))
+		exact := math.Exp(-lam/(2*math.Pi)) / (2 * math.Pi * math.Sqrt(lam))
+		if k <= 40 {
+			maxDensity = math.Max(maxDensity, math.Abs(est-exact)/exact)
+		}
+		if k == 100 {
+			t.Logf("density error at k = 100: %.2g", math.Abs(est-exact)/exact)
+		}
+		cdf += weights[k] + weights[n-k]
+		mid := c * (float64(k) + 0.5) * (float64(k) + 0.5)
+		maxCDF = math.Max(maxCDF, math.Abs(cdf-math.Erf(math.Sqrt(mid/(2*math.Pi)))/math.Sqrt2))
+	}
+	if maxDensity > 1e-10 {
+		t.Fatalf("density: relative error %g", maxDensity)
+	}
+	if maxCDF > 1e-3 {
+		t.Fatalf("distribution function: error %g", maxCDF)
+	}
+	t.Logf("density error %.2g, distribution error %.2g", maxDensity, maxCDF)
 }
