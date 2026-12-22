@@ -29,7 +29,7 @@ Prove @prop:qfrm-domain-inclusion. Show that extension by $0$ maps $C_c^\infty(U
 :::
 
 ::: exercise exr:qfrm-neumann-box {level=2}
-Prove @prop:qfrm-neumann-box. For part 1 reduce to one interval and use the even extension of period $2a$. For part 2 show that $\langle c_k, \partial_j u \rangle = (k_j \pi / a_j) \langle s_{k,j}, u \rangle$ for $u \in H^1(R)$, where $s_{k,j}$ has a sine in the variable $x_j$, and that the sines in one variable and the cosines in the others form another orthonormal basis. For part 3 compare with @exr:qfrm-multiplication.
+Prove @prop:qfrm-neumann-box. For part 1 reduce to one interval and use the even extension of period $2a$. For part 2 let $k_j \ge 1$, and let $s_{k,j}$ be $c_k$ with the factor $\cos(k_j \pi x_j / a_j)$ replaced by $\sin(k_j \pi x_j / a_j)$. Show that $\langle s_{k,j}, \partial_j u \rangle = -(k_j \pi / a_j) \langle c_k, u \rangle$ for $u \in H^1(R)$, and that the $s_{k,j}$ with $k_j \ge 1$ form another orthonormal basis. For part 3 compare with @exr:qfrm-multiplication.
 :::
 
 ::: exercise exr:qfrm-half-line-robin {level=2}
@@ -66,7 +66,7 @@ Let $T = \{ (x, y) : 0 < y < x < \pi \}$, the half of the square $W = (0, \pi)^2
 Friedrichs built his extension without the language of forms [@friedrichs1934]. Let $S$ be densely defined and symmetric with $S \ge 1$.
 
 1. On $D(S)$ let $[u, v] = \langle u, S v \rangle$. Show that it is an inner product with $[u, u] \ge \lVert u \rVert^2$, and let $\mathcal{K}$ be the completion.
-2. Show that the inclusion of $D(S)$ into $\mathcal{H}$ extends to an injective bounded map $\mathcal{K} \to \mathcal{H}$. For injectivity, let $u_n$ be Cauchy for $[\cdot, \cdot]$ with $u_n \to 0$ in $\mathcal{H}$, and use $[u_n, u_n] = [u_n, u_n - u_m] + \langle S u_m, u_n \rangle$.
+2. Show that the inclusion of $D(S)$ into $\mathcal{H}$ extends to an injective bounded map $\mathcal{K} \to \mathcal{H}$. For injectivity, let $u_n$ be Cauchy for $[\cdot, \cdot]$ with $u_n \to 0$ in $\mathcal{H}$, and use $[u_n, u_n] = [u_n, u_n - u_m] + \langle S u_n, u_m \rangle$.
 3. For $f \in \mathcal{H}$ let $Gf \in \mathcal{K}$ satisfy $[w, Gf] = \langle w, f \rangle$ for $w \in \mathcal{K}$. Show that $G$ is bounded, injective and self-adjoint on $\mathcal{H}$, and that $A = G^{-1}$ extends $S$.
 4. Show that $A$ is the operator $A_F$ of @thm:qfrm-friedrichs.
 :::
