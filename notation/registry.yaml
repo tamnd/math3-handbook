@@ -5101,6 +5101,8 @@ symbols:
     local:
       - scope: T4/10-complex-multiplication
         meaning: an order in an imaginary quadratic field
+      - scope: A7/05-integral-extensions
+        meaning: the integral closure of Z in a quadratic field Q(sqrt d)
   - latex: '\mathcal{I}'
     meaning: the icosahedral group, the rotation group of a regular icosahedron or dodecahedron with centre 0
     concept: icosahedral-group
@@ -8476,6 +8478,8 @@ symbols:
         scope: T4/04-mordell
       - meaning: the discriminant of an order O of an imaginary quadratic field, as disc(O)
         scope: T4/10-complex-multiplication
+      - meaning: the discriminant of a basis w_1, ..., w_n of a field extension, det(Tr(w_i w_j)), or of a ring with a Z-basis
+        scope: A7/05-integral-extensions
   - latex: '\operatorname{herdisc}(.)'
     meaning: the hereditary discrepancy of a set system, the largest discrepancy of a restriction
     concept: hereditary-discrepancy

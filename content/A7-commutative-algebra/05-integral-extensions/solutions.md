@@ -23,7 +23,7 @@ title: Solutions
 :::
 
 ::: answer chk:intx-going-up
-1. $\mathbb{Z}[\sqrt{-5}]/(2) \cong \mathbb{F}_2[x]/(x^2 + 1) = \mathbb{F}_2[x]/((x + 1)^2)$ has one prime. So the one prime over $2$ is $(2, 1 + \sqrt{-5})$, and incomparability holds trivially.
+1. $\mathbb{Z}[\sqrt{-5}]/(2) \cong \mathbb{F}_2[x]/(x^2 + 1) = \mathbb{F}_2[x]/((x + 1)^2)$ has one prime. So the one prime over $2$ is $(2, 1 + \sqrt{-5})$, and incomparability has nothing to check.
 2. $(x - 1, y - 1)$ and $(x - 1, y + 1)$, the two points over $x = 1$ of the parabola $x = y^2$.
 3. $\mathbb{Q}$ is not integral over $\mathbb{Z}$, since $\tfrac12$ is not integral. And $\dim \mathbb{Q} = 0 \ne 1 = \dim \mathbb{Z}$.
 :::

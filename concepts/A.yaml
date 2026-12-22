@@ -6138,6 +6138,83 @@
   home: A7/04-primary-decomposition/06-pdec-modules
   prerequisites: [ideal, noetherian-module]
   mathlib: InfIrred
+- id: integral-element
+  term:
+    en: integral element
+    vi: phần tử nguyên
+  forms:
+    en: [integral over, integral elements]
+    vi: [nguyên trên, các phần tử nguyên]
+  home: A7/05-integral-extensions/02-intx-integral
+  prerequisites: [subring, monic-polynomial]
+  mathlib: IsIntegral
+- id: integral-extension
+  term:
+    en: integral extension
+    vi: mở rộng nguyên
+  forms:
+    en: [integral extensions]
+    vi: [các mở rộng nguyên]
+  home: A7/05-integral-extensions/02-intx-integral
+  prerequisites: [integral-element]
+  mathlib: Algebra.IsIntegral
+- id: finite-algebra
+  term:
+    en: finite algebra
+    vi: đại số hữu hạn
+  forms:
+    en: [module-finite algebra, finite algebras]
+    vi: [đại số hữu hạn như môđun, các đại số hữu hạn]
+  home: A7/05-integral-extensions/02-intx-integral
+  prerequisites: [algebra-over-ring, module]
+  mathlib: Module.Finite
+- id: integral-closure
+  term:
+    en: integral closure
+    vi: bao đóng nguyên
+  forms:
+    en: [integral closures]
+    vi: [các bao đóng nguyên]
+  home: A7/05-integral-extensions/03-intx-closure
+  prerequisites: [integral-element, subring]
+  mathlib: integralClosure
+- id: integrally-closed-domain
+  term:
+    en: integrally closed domain
+    vi: miền đóng nguyên
+  forms:
+    en: [normal domain, integrally closed domains]
+    vi: [miền chuẩn tắc, các miền đóng nguyên]
+  home: A7/05-integral-extensions/03-intx-closure
+  prerequisites: [integral-closure, field-of-fractions]
+  mathlib: IsIntegrallyClosed
+- id: lying-over
+  term:
+    en: lying over
+    vi: tính nằm trên
+  home: A7/05-integral-extensions/04-intx-going-up
+  prerequisites: [integral-extension, prime-ideal]
+  mathlib: Ideal.LiesOver
+- id: going-up
+  term:
+    en: going up
+    vi: tính đi lên
+  home: A7/05-integral-extensions/04-intx-going-up
+  prerequisites: [lying-over]
+  mathlib: Algebra.HasGoingUp
+- id: going-down
+  term:
+    en: going down
+    vi: tính đi xuống
+  home: A7/05-integral-extensions/04-intx-going-up
+  prerequisites: [lying-over]
+  mathlib: Algebra.HasGoingDown
+- id: incomparability
+  term:
+    en: incomparability
+    vi: tính không so sánh được
+  home: A7/05-integral-extensions/04-intx-going-up
+  prerequisites: [lying-over]
 
 # A9 Lie Algebras, Chapter 1: Lie algebras and examples.
 - id: lie-algebra-over-field
