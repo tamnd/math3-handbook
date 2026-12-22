@@ -8779,3 +8779,64 @@
   home: N8/06-plancherel/07-plch-lp
   prerequisites: [lp-norm, lp-space]
   mathlib: none
+# N8 Fourier Analysis, Chapter 7: The Poisson summation formula and theta functions.
+- id: poisson-summation-formula
+  term:
+    en: Poisson summation formula
+    vi: công thức tổng Poisson
+  forms:
+    en: [Poisson's summation formula]
+    vi: [công thức lấy tổng Poisson]
+  home: N8/07-poisson-summation/03-psum-formula
+  prerequisites: [fourier-transform, fourier-series, periodization]
+  mathlib: Real.tsum_eq_tsum_fourier
+- id: periodization
+  term:
+    en: periodization
+    vi: tuần hoàn hóa
+  forms:
+    en: [periodizations]
+    vi: [phép tuần hoàn hóa]
+  home: N8/07-poisson-summation/02-psum-periodization
+  prerequisites: [fourier-transform, fourier-series]
+  mathlib: none
+- id: dual-lattice
+  term:
+    en: dual lattice
+    vi: dàn đối ngẫu
+  forms:
+    en: [dual lattices]
+    vi: [các dàn đối ngẫu]
+  home: N8/07-poisson-summation/03-psum-formula
+  prerequisites: [period-lattice, dot-product]
+  mathlib: none
+- id: band-limited-function
+  term:
+    en: band-limited function
+    vi: hàm có băng tần giới hạn
+  forms:
+    en: [band-limited functions, band-limited]
+    vi: [các hàm có băng tần giới hạn, có băng tần giới hạn]
+  home: N8/07-poisson-summation/06-psum-sampling
+  prerequisites: [fourier-transform-l2, lp-space]
+  mathlib: none
+- id: shannon-sampling-theorem
+  term:
+    en: sampling theorem
+    vi: định lý lấy mẫu
+  forms:
+    en: [Shannon sampling theorem, sampling theorems]
+    vi: [định lý lấy mẫu Shannon]
+  home: N8/07-poisson-summation/06-psum-sampling
+  prerequisites: [band-limited-function, fourier-series, poisson-summation-formula]
+  mathlib: none
+- id: nyquist-rate
+  term:
+    en: Nyquist rate
+    vi: tốc độ Nyquist
+  forms:
+    en: [Nyquist rates]
+    vi: [các tốc độ Nyquist]
+  home: N8/07-poisson-summation/06-psum-sampling
+  prerequisites: [band-limited-function]
+  mathlib: none

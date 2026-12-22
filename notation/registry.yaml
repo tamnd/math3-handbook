@@ -427,6 +427,8 @@ symbols:
     local:
       - scope: C5/09-spectral-clustering
         meaning: the volume of a vertex set, the sum of the degrees of its vertices
+      - scope: N8/07-poisson-summation
+        meaning: the volume of a cell of a lattice L
   - latex: '\ker .'
     meaning: the kernel of a linear map, the vectors that it sends to 0
     concept: kernel
@@ -579,6 +581,8 @@ symbols:
         scope: G2/12-erlangen
       - scope: A8
         meaning: the inner product of two class functions of G, the mean of f(g) times the conjugate of h(g), linear in the first slot
+      - scope: G6
+        meaning: the inner product of two smooth 1-forms with compact support, the integral of omega wedge star of the conjugate of eta, linear in the first slot
   - latex: '.^{\perp}'
     meaning: the orthogonal complement of a subspace
     concept: orthogonal-complement
@@ -807,6 +811,8 @@ symbols:
         scope: P3/08-large-deviations
       - meaning: the 2-Selmer rank of E_n, with 2^(s + 2) elements in the 2-Selmer group
         scope: T4/11-congruent-numbers
+      - scope: P4/03-harmonic-drift
+        meaning: the bounded term of a drift condition
 
   # S22 Chapter 4
   - latex: '\mu'
@@ -857,6 +863,8 @@ symbols:
         scope: P3/08-large-deviations
       - meaning: the variance of the measurement noise
         scope: P3/09-conditional-expectations
+      - scope: P4/03-harmonic-drift
+        meaning: the ratio (1 - p)/p of a walk
 
   # S22 Chapter 7
   - latex: '\hat{y}'
@@ -870,6 +878,8 @@ symbols:
     local:
       - meaning: the element that is 1 modulo I_i and 0 modulo the other ideals, in the proof of the Chinese remainder theorem
         scope: A4/07-chinese-remainder-rings
+      - scope: P4/03-harmonic-drift
+        meaning: the i-th unit vector of the lattice
 
   # S22 Chapter 8
   - latex: '\hat{p}'
@@ -916,6 +926,8 @@ symbols:
         meaning: the constant (1 + sqrt(17))/8, about 0.6404, of Bunch-Kaufman pivoting
       - scope: C5/04-ridge-lasso
         meaning: the share of the 1-norm in the penalty of the elastic net
+      - scope: P4/03-harmonic-drift
+        meaning: the exponent of a test function
 
   # S22 Chapter 11
 
@@ -1705,6 +1717,8 @@ symbols:
         meaning: the degree of an isogeny phi, the degree of the rational function x(phi(P)) of x(P)
       - scope: G6/02-branched-coverings
         meaning: the degree of a nonconstant holomorphic map f of compact Riemann surfaces, the sum of the multiplicities over a point
+      - scope: G6/03-forms-on-surfaces
+        meaning: the degree of a meromorphic differential on a compact surface, the sum of its orders; also the degree of a holomorphic map
   # D1 Discrete Mathematics, Chapter 12
   - latex: '\nu(.)'
     meaning: the largest size of a matching of G
@@ -1799,6 +1813,8 @@ symbols:
         meaning: the number of the prime factors of n, counted with their multiplicity
       - scope: A8/09-young-tableaux
         meaning: the limit shape of a random Young diagram under the Plancherel measure, as Omega(u)
+      - scope: G6
+        meaning: the complex vector space of the holomorphic differentials on a Riemann surface X, as Omega(X)
   - latex: '\Theta(.)'
     meaning: a sequence that is both O(g(n)) and \Omega(g(n))
     concept: big-theta-notation
@@ -2374,6 +2390,8 @@ symbols:
         meaning: the convolution of two integrable functions on R^n, the integral of f(x - y) g(y) dy
       - scope: N8/06-plancherel
         meaning: the convolution of two functions on R^n, the integral of f(x - y) g(y) dy
+      - scope: N8/07-poisson-summation
+        meaning: the convolution of two functions on R^n, the integral of f(x - y) g(y) dy
   - latex: '\operatorname{Cov}(.)'
     meaning: the covariance of X and Y
     concept: covariance
@@ -2503,6 +2521,8 @@ symbols:
         meaning: the Hurewicz homomorphism from pi_1(X, x_0) to H_1(X)
       - scope: A9
         meaning: the element E_11 - E_22 of sl_2, with [h, e] = 2e and [h, f] = -2f
+      - scope: P4/03-harmonic-drift
+        meaning: a hitting probability as a function of the start
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -2942,6 +2962,9 @@ symbols:
     meaning: the Hodge star of a k-vector
     concept: hodge-star
     volume: A2
+    local:
+      - scope: G6
+        meaning: the star operator on 1-forms of a Riemann surface, which takes P dx + Q dy to -Q dx + P dy
   - latex: 'S^{.} .'
     meaning: the k-th symmetric power of a vector space, as S^k V
     concept: symmetric-power
@@ -3163,6 +3186,8 @@ symbols:
     local:
       - meaning: the compensator in the Doob decomposition
         scope: P3/10-martingales
+      - scope: P4/03-harmonic-drift
+        meaning: the number of arrivals in the step n of a queue
   # A3 Groups, Chapter 7
   - latex: '. \rtimes .'
     meaning: the semidirect product of a normal factor N, on the left, and a group H acting on it, as N \rtimes_\varphi H
@@ -4179,6 +4204,8 @@ symbols:
     local:
       - scope: G5/09-cohomology
         meaning: the class in H^1(S^1) that gives the degree of each loop
+      - scope: P4/03-harmonic-drift
+        meaning: the mean total cost, the minimal nonnegative solution of a linear system
       - scope: C8/01-newton-two-body
         meaning: the eccentric anomaly of an elliptic orbit; in Binet's equation, 1/r as a function of the angle
   - latex: '\operatorname{ulp}(.)'
@@ -4252,6 +4279,8 @@ symbols:
     local:
       - scope: N7/01-banach-spaces
         meaning: the space of the convergent real sequences, with the sup norm
+      - scope: P4/03-harmonic-drift
+        meaning: the cost of a step before a hitting time, or the size of a push outward
       - scope: A9/02-sl2-representations
         meaning: the operator ef + fe + h^2/2 on a module of sl_2, which commutes with e, h and f
       - scope: A9/05-semisimple-weyl
@@ -4318,6 +4347,8 @@ symbols:
         meaning: the weight of the penalty of ridge regression, of the lasso and of the elastic net
       - scope: P4/02-countable-chains
         meaning: an invariant measure of a chain
+      - scope: P4/03-harmonic-drift
+        meaning: the factor of a geometric drift
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -4813,6 +4844,8 @@ symbols:
         meaning: the Fourier transform of f in L^1(R^n), the integral of f(x) e^{-2 pi i x.xi} dx, as \hat f(\xi)
       - scope: N8/06-plancherel
         meaning: the Fourier transform of f in L^1(R^n), the integral of f(x) e^{-2 pi i x.xi} dx, as \hat f(\xi)
+      - scope: N8/07-poisson-summation
+        meaning: the Fourier transform of f in L^1(R^n) or in L^2(R), as \hat f(\xi)
   - latex: '\mathbf{P}(.)'
     meaning: the projective space of a vector space V, the set of its subspaces of dimension 1
     concept: projective-space
@@ -5643,6 +5676,8 @@ symbols:
     local:
       - scope: D4/04-random-graphs
         meaning: the binomial random graph G(n, p) on [n], each pair an edge with probability p independently; with an integer m in place of p, the uniform random graph G(n, m)
+      - scope: N8/07-poisson-summation
+        meaning: the quadratic Gauss sum, the sum of e^{2 pi i n^2/N} over n mod N
   - latex: '\operatorname{parent}(.)'
     meaning: the parent of a column in the elimination tree, the first nonzero below its diagonal in L
     concept: elimination-tree
@@ -5911,6 +5946,8 @@ symbols:
         meaning: the variance floor of the EM algorithm
       - scope: C5/10-random-projections
         meaning: the distortion of a random projection or of a subspace embedding, which keeps squared lengths within the factors 1 - eps and 1 + eps
+      - scope: P4/03-harmonic-drift
+        meaning: the least size of a negative drift
   - latex: 'G^{\mathrm{ab}}'
     meaning: the abelianization of a group G, its quotient by the commutator subgroup
     concept: abelianization
@@ -6879,6 +6916,9 @@ symbols:
     meaning: the parameter of a self-concordant barrier, which bounds the duality gap by vartheta/t
     concept: self-concordant-function
     volume: C4
+    local:
+      - scope: N8/07-poisson-summation
+        meaning: the theta function, the sum of e^{-pi n^2 t} over the integers n
   # C4 Optimization, Chapter 10
   - latex: 'x^\circ'
     meaning: the vector x° with few nonzero entries that generates the data b of a lasso
@@ -6922,6 +6962,9 @@ symbols:
   - latex: 'F'
     meaning: the floor alpha sigma^2/(2 - alpha) of a constant step on the mean example
     volume: C4
+    local:
+      - scope: P4/03-harmonic-drift
+        meaning: a set of states, finite in the criteria, outside which a drift condition holds
   - latex: '\bar x_k'
     meaning: the average of the iterates x_1, ..., x_k
     concept: iterate-averaging
@@ -7031,6 +7074,8 @@ symbols:
         scope: A8/04-character-tables
       - meaning: a feature map from the data into an inner product space, with k(x, y) = <phi(x), phi(y)>
         scope: C5/11-kernel-methods
+      - scope: P4/03-harmonic-drift
+        meaning: the cost of the arrival in a set
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -7186,6 +7231,9 @@ symbols:
     meaning: the Volterra operator on L^2[0, 1], Vf(x) = the integral of f from 0 to x
     concept: volterra-operator
     volume: N7
+    local:
+      - scope: P4/03-harmonic-drift
+        meaning: a nonnegative function on the states, superharmonic or with a bound on its drift off a set F
   - latex: 'S^*'
     meaning: the left shift on a sequence space, the adjoint of the right shift S
     concept: shift-operator
@@ -7528,6 +7576,8 @@ symbols:
         meaning: the parameter rho > 0 of the augmented Lagrangian in ADMM
       - scope: C4/11-stochastic-gradient
         meaning: 'the factor of SVRG for one epoch'
+      - scope: P4/03-harmonic-drift
+        meaning: the load of a queue, the mean number of arrivals in one step
       - scope: G6/02-branched-coverings
         meaning: the monodromy representation of a branched covering, from pi_1 of the base minus the branch points to S_n
   - latex: 'k_i'
@@ -7570,6 +7620,9 @@ symbols:
   - latex: 'Pf'
     meaning: the function x \mapsto \int f(y) \, P(x, dy)
     volume: P3
+    local:
+      - scope: P4/03-harmonic-drift
+        meaning: the mean of a function after one step of a chain
   - latex: '\mu P'
     meaning: the law B \mapsto \int P(x, B) \, \mu(dx)
     volume: P3
@@ -7903,6 +7956,30 @@ symbols:
     meaning: the order of a meromorphic function f at a point p, as ord_p f
     concept: meromorphic-function-surface
     volume: G6
+    local:
+      - scope: G6/03-forms-on-surfaces
+        meaning: the order of a meromorphic differential omega at a point p, as ord_p omega
+  # G6 Riemann Surfaces, Chapter 3
+  - latex: '\partial .'
+    meaning: "on a Riemann surface: for a function f, the part of type (1, 0) of df; for a 1-form omega, d of its part of type (0, 1)"
+    concept: dolbeault-operator
+    volume: G6
+  - latex: '\bar{\partial} .'
+    meaning: "the Dolbeault operator on a Riemann surface: for a function f, the part of type (0, 1) of df; for a 1-form omega, d of its part of type (1, 0)"
+    concept: dolbeault-operator
+    volume: G6
+  - latex: '.^{1,0}'
+    meaning: the part of type (1, 0) of a 1-form omega; the part of type (0, 1) is omega^{0,1}
+    concept: type-of-one-form
+    volume: G6
+  - latex: '\operatorname{Res}_{.} .'
+    meaning: the residue of a meromorphic differential omega at a point p, as Res_p omega
+    concept: residue-of-differential
+    volume: G6
+  - latex: '\operatorname{per}_{.}'
+    meaning: the period map of a closed 1-form omega, from H_1(X, Z) to C, as per_omega
+    concept: period-of-closed-form
+    volume: G6
   # G6 Riemann Surfaces, Chapter 4
   - latex: 'A^1_c(.)'
     meaning: the smooth complex 1-forms with compact support on a Riemann surface X, as A^1_c(X)
@@ -8194,6 +8271,18 @@ symbols:
     meaning: the conjugate exponent p/(p - 1) of p, with 1/p + 1/p' = 1
     concept: hausdorff-young-inequality
     volume: N8
+  # N8 Fourier Analysis, Chapter 7
+  - latex: 'f_{\mathrm{per}}'
+    meaning: the periodization of f, the sum of f(x + n) over the integers n
+    concept: periodization
+    volume: N8
+  - latex: 'L^*'
+    meaning: the dual lattice of L, the vectors w with w.v an integer for all v in L
+    concept: dual-lattice
+    volume: N8
+  - latex: '\operatorname{sinc}(.)'
+    meaning: the function sin(pi u)/(pi u), with the value 1 at 0
+    volume: N8
   # A7 Commutative Algebra, Chapter 1
   - latex: '\operatorname{Spec} .'
     meaning: the prime spectrum of a commutative ring A, the set of its prime ideals with the Zariski topology
@@ -8295,6 +8384,13 @@ symbols:
   - latex: 'd'
     meaning: the period of a chain
     concept: aperiodic-chain
+    volume: P4
+  # P4 Stochastic Processes, Chapter 3, symbol tables
+  - latex: 'h_N'
+    meaning: the hitting probability on the state space cut at the state N
+    volume: P4
+  - latex: 'g'
+    meaning: the function whose stationary mean a drift condition bounds
     volume: P4
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
