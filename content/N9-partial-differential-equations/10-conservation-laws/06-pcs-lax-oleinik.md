@@ -12,7 +12,7 @@ Let $g$ be measurable with $|g| \le B$. Its integral $G(x) = \int_0^x g(y) \, dy
 $$ U(x, t) = \min_{y \in \mathbb{R}} A(y; x, t) , \qquad A(y; x, t) = tL\Big( \frac{x - y}{t} \Big) + G(y) , $$ {#eq:pcs-action}
 be the Hopf-Lax solution of $U_t + f(U_x) = 0$ with the data $G$ (@thm:phj-hopf-lax).
 
-::: theorem thm:pcs-lax-oleinik (The Lax-Oleinik formula)
+::: theorem thm:pcs-lax-oleinik (The Lax-Oleinik formula) {lean="none: needs the Hopf-Lax formula and the Legendre transform, which Mathlib does not have"}
 Let $f \in C^2(\mathbb{R})$ with $f'' \ge \theta > 0$, and let $g$ be bounded and measurable.
 
 1. For each $t > 0$ there is a countable set $N_t \subset \mathbb{R}$ such that for each $x \notin N_t$ the function $A(\cdot; x, t)$ has exactly one minimum point $y(x, t)$. The function $y(\cdot, t)$ is nondecreasing outside $N_t$.

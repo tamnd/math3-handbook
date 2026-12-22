@@ -53,7 +53,7 @@ $$ \operatorname{Hess} f(\partial_i, \partial_j) = \partial_i \partial_j f - \Ga
 Tại một điểm tới hạn của $f$, số hạng thứ hai bằng $0$, và dạng Hesse không phụ thuộc vào mêtric. @fig:lcc-hessian cho thấy bốn điểm tới hạn.
 
 ::: figure fig:lcc-hessian {fig=g8-lcc-hessian width=1.0}
-Hàm độ cao trên một mặt xuyến dựng đứng, với bán kính của các đường tròn là $2$ và $1$. (a) Bốn điểm tới hạn, ở các độ cao $3$, $1$, $-1$ và $-3$. (b) Độ cao gần mỗi điểm tới hạn, vẽ bằng đồ thị của một nửa dạng Hesse. Các giá trị riêng của nó là $-1$ và $-\frac{1}{3}$ ở đỉnh, $-1$ và $1$ ở hai điểm yên ngựa, và $1$ và $\frac{1}{3}$ ở đáy.
+Hàm độ cao trên một mặt xuyến dựng đứng, với bán kính của các đường tròn là $2$ và $1$. (a) Bốn điểm tới hạn, ở các độ cao $3$, $1$, $-1$ và $-3$. (b) Độ cao gần mỗi điểm tới hạn, vẽ bằng đồ thị của một nửa dạng Hesse. Các trị riêng của nó là $-1$ và $-\frac{1}{3}$ ở đỉnh, $-1$ và $1$ ở hai điểm yên ngựa, và $1$ và $\frac{1}{3}$ ở đáy.
 :::
 
 ## Độ phân kỳ

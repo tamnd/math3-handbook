@@ -1,7 +1,7 @@
 ---
 title: "Khi nghiệm bị vỡ"
 source: content/N9-partial-differential-equations/02-transport-characteristics/04-pfo-breaking.md
-source_hash: "3d2483de"
+source_hash: "d5fb175f"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Khi nào các đường kề nhau gặp nhau? Điểm tại thời điểm $t$ t
 $$ \Phi_t(\xi) = \xi + t F(\xi) , \qquad F = a \circ g . $$ {#eq:pfo-phi}
 Chừng nào $\Phi_t'(\xi) = 1 + tF'(\xi) > 0$, ánh xạ $\Phi_t$ còn giữ thứ tự của các điểm. Thời điểm đầu tiên mà điều này không còn đúng với một $\xi$ nào đó là $-1/F'(\xi)$, với $F'(\xi)$ âm nhất.
 
-::: theorem thm:pfo-breaking (Thời điểm vỡ)
+::: theorem thm:pfo-breaking (Thời điểm vỡ) {lean="none: Mathlib has no method of characteristics for a quasilinear first-order equation and no time of breaking"}
 Cho $a, g \in C^1(\mathbb{R})$, cho $F = a \circ g$, và cho $m = \inf_{\xi \in \mathbb{R}} F'(\xi)$, ở đó cho phép $m = -\infty$. Đặt $T = \infty$ nếu $m \ge 0$, $T = -\frac1m$ nếu $-\infty < m < 0$, và $T = 0$ nếu $m = -\infty$.
 
 1. Nếu $T > 0$ thì @eq:pfo-conservation có đúng một nghiệm $u$ lớp $C^1$ trên $\mathbb{R} \times [0, T)$. Nghiệm này thỏa mãn $u(\Phi_t(\xi), t) = g(\xi)$ với mọi $\xi \in \mathbb{R}$ và $0 \le t < T$.

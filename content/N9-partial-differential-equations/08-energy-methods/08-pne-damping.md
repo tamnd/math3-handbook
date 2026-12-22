@@ -8,7 +8,7 @@ Real strings stop. The simplest model adds a friction that is proportional to th
 $$ u_{tt} + a \, u_t = \Delta u \ \text{ in } U \times [0, \infty) , \qquad u = 0 \ \text{ on } \partial U \times [0, \infty) , $$ {#eq:pne-damped}
 with a constant $a > 0$. As in @eq:pne-wave-energy one gets $E' = -a \int_U u_t^2 \, dx \le 0$. But how fast does $E$ fall? At a moment with $u_t = 0$ it does not fall at all. The remedy is to change the energy a little.
 
-::: proposition prop:pne-damped (Exponential decay)
+::: proposition prop:pne-damped (Exponential decay) {lean="none: needs the energy identity for the damped wave equation on a bounded domain, which Mathlib does not have"}
 Let $U$ be bounded with a smooth boundary, let $\lambda_1$ be its first Dirichlet eigenvalue, and let $u$ be a solution of @eq:pne-damped of class $C^2$ on $\bar U \times [0, \infty)$. Let $0 < \beta \le \frac a2$ and $\gamma = \beta (a - \beta) < \lambda_1$. Then
 $$ E(t) \le \frac{6 \lambda_1}{\lambda_1 - \gamma} \, e^{-2\beta t} \, E(0) \qquad (t \ge 0) . $$ {#eq:pne-damped-decay}
 :::
@@ -45,7 +45,7 @@ Kinetic and potential energy of the plucked string of @ex:pne-plucked, computed 
 
 On the whole line the wave runs away, and then the balance is exact.
 
-::: proposition prop:pne-equipartition (Equal halves)
+::: proposition prop:pne-equipartition (Equal halves) {lean="none: needs the Fourier transform solution of the wave equation in R^n with the Riemann-Lebesgue lemma for the energies, a long computation not done here"}
 Let $g \in C^2(\mathbb{R})$ and $h \in C^1(\mathbb{R})$ be $0$ for $|x| \ge R$, and let $u$ solve $u_{tt} = u_{xx}$ with these data. Then for all $t \ge R$
 $$ \frac12 \int_{\mathbb{R}} u_t^2 \, dx = \frac12 \int_{\mathbb{R}} u_x^2 \, dx = \frac E2 . $$ {#eq:pne-equipartition}
 :::

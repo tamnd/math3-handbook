@@ -22,7 +22,7 @@ If $u$ is defined at $x$, we put $M_u(x, 0) = u(x)$.
 
 If $u$ is continuous on $\bar B(x, R)$, then $M_u(x, r)$ is a continuous function of $r \in [0, R]$. Indeed $u$ is uniformly continuous on this compact ball. So $u(x + r\xi)$ changes by less than $\varepsilon$ for all $\xi$ at once, when $r$ changes by less than some $\delta$.
 
-::: lemma lem:plp-mean-derivative (The derivative of the mean)
+::: lemma lem:plp-mean-derivative (The derivative of the mean) {lean="none: Mathlib has no derivative of the spherical mean in the radius and no Gauss divergence theorem on a ball"}
 Let $u$ be of class $C^2$ on an open set that contains $\bar B(x, R)$. For $0 < r < R$,
 $$ \frac{\partial}{\partial r} M_u(x, r) = \frac{1}{n \omega_n r^{n-1}} \int_{B(x, r)} \Delta u \, dy . $$ {#eq:plp-mean-derivative}
 :::
@@ -78,7 +78,7 @@ The mean of $1/|x - a|$ over the sphere $|x| = r$ in $\mathbb{R}^3$, for $a = (0
 
 Part 2 of the theorem assumes that $u$ has second derivatives. We now remove this hypothesis.
 
-::: theorem thm:plp-converse (Converse of the mean value property)
+::: theorem thm:plp-converse (Converse of the mean value property) {lean="none: Mathlib has no converse of the mean value property in R^n"}
 Let $u$ be continuous on $U$, and let $u(x) = M_u(x, r)$ for each closed ball $\bar B(x, r) \subseteq U$. Then $u$ has continuous derivatives of all orders on $U$, and $u$ is harmonic.
 :::
 

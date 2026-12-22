@@ -6,7 +6,7 @@ title: Ends of a string
 
 A string on the half-line $x \ge 0$ has a fixed end at $x = 0$. For $x \ge ct$ d'Alembert's formula uses data on $[x - ct, x + ct] \subseteq [0, \infty)$ and gives the solution. For $x < ct$ it asks for $g$ and $h$ at negative points, where there is no string. We extend the data so that the end stays at rest by symmetry. A function $\varphi$ on $\mathbb{R}$ with $\varphi(-x) = -\varphi(x)$ is odd, and the solution for odd data is odd in $x$. So it is $0$ at $x = 0$.
 
-::: proposition prop:pwv-reflection (Fixed ends)
+::: proposition prop:pwv-reflection (Fixed ends) {lean="none: needs the uniqueness of the solution of the wave equation with fixed ends, which Mathlib does not have"}
 Let $c > 0$.
 
 1. Let $g$ be of class $C^2$ and $h$ of class $C^1$ on $[0, \infty)$. The problem
