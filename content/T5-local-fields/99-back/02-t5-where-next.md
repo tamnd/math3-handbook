@@ -26,7 +26,7 @@ The equation of Section 12.7 is a curve of genus 1 with a point over $\mathbb{R}
 
 ## T8 Diophantine Approximation and T20 Arithmetic Statistics
 
-The weak approximation theorem of Section 1.5 finds a rational number near given ones and says nothing about its size. T8 asks how large its numerator and denominator must be, and it proves a theorem of Roth at several places at the same time. T20 counts number fields. The mass formula of Section 6.7 says what share of them has a given form at $p$.
+The weak approximation theorem of Section 1.5 finds a rational number near given ones and says nothing about its size. T8 asks how large its numerator and denominator must be, and it proves the theorem of Roth. Then it works at several places at the same time, for equations in S-units. T20 counts number fields. The mass formula of Section 6.7 says what share of them has a given form at $p$.
 
 ## N6 Measure and Integration
 
@@ -36,7 +36,7 @@ Section 2.10 found the Haar measure of a local field. With it one can integrate 
 
 Five books cover much of the ground of this one, each with its own order and taste.
 
-- J.-P. Serre, *A Course in Arithmetic*, has the Hilbert symbol and the theorem of Hasse and Minkowski over $\mathbb{Q}$ in sixty pages. Read it beside Chapters 11 and 12.
+- J.-P. Serre, *A Course in Arithmetic*, has the Hilbert symbol and the theorem of Hasse and Minkowski over $\mathbb{Q}$. Read it beside Chapters 11 and 12.
 - J.-P. Serre, *Local Fields*, is the reference for Chapters 4, 6, 7, 8 and 9. It goes on to class field theory by cohomology.
 - J. W. S. Cassels, *Local Fields*, proves many theorems on equations by local methods, with many examples.
 - J. Neukirch, *Algebraic Number Theory*, treats the local and the global theory in one language.

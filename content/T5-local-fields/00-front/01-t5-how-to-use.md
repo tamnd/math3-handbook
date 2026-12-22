@@ -81,7 +81,7 @@ A few fields come back in many chapters. Test each new theorem on them.
 
 ## Notation
 
-$K$ is the base field. In Chapters 1 to 3 it has an absolute value $|x|$. From Chapter 4 on, $K$ is complete with a discrete valuation, and $L$ is an extension of $K$. We write $v_K$ for the valuation of $K$ with the values $\mathbb{Z}$ and $\infty$. The ring of integers is $\mathcal{O}_K$, and its maximal ideal is $\mathfrak{m}_K$. T2 writes $\mathcal{O}_K$ for the integers of a number field. A chapter that needs both rings says which one it means.
+$K$ is the base field. In Chapters 1 to 3 it has an absolute value $|x|$. From Chapter 4 on, $K$ is complete with a discrete valuation unless a section says otherwise, and $L$ is an extension of $K$. We write $v_K$ for the valuation of $K$ with the values $\mathbb{Z}$ and $\infty$. The ring of integers is $\mathcal{O}_K$, and its maximal ideal is $\mathfrak{m}_K$. T2 writes $\mathcal{O}_K$ for the integers of a number field. A chapter that needs both rings says which one it means.
 
 A uniformizer of $K$ is $\pi$, and a uniformizer of $L$ is $\Pi$. The residue fields are $k$ and $\ell$, and $q$ is the number of elements of $k$ when $k$ is finite. The ramification index is $e$ and the residue degree is $f$. The units of $\mathcal{O}_K$ are $U_K$, and $U_K^{(n)}$ is the group of the units that are 1 modulo $\pi^n$.
 
@@ -111,7 +111,7 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 
 - The shortest path to the milestone: Sections 1.1 to 1.5, 2.1 to 2.4, 2.6, 3.4, 11.1 to 11.7 and 12.1 to 12.6. This path reads Chapter 11 for $\mathbb{Q}_p$ only, with the direct proof of Section 11.5 in place of Section 7.8.
 - The path to T6 Class Field Theory: Chapters 1 to 8, and Sections 9.1 to 9.4, 9.8, 10.1 to 10.3 and 11.1 to 11.8.
-- The path to T14 p-adic Hodge Theory: Chapters 1 to 9, and Sections 10.7 and 10.8.
+- The path to T14 p-adic Hodge Theory: Chapters 1 to 9, and Sections 10.7 and 10.8. T14 also needs T6 and T12.
 - The path to A21 Representations of p-adic Groups: Chapters 1 to 6.
 - Function fields: Chapters 1 to 8 and Chapter 10.
-- A course of one semester: Sections 1.1 to 1.7, 2.1 to 2.8, 3.1 to 3.6, 4.1 to 4.8, 5.1 to 5.7 and 6.1 to 6.5. Then come Sections 11.1 to 11.7 and 12.1 to 12.4. It also reads Chapter 11 for $\mathbb{Q}_p$ only, and it ends with the milestone.
+- A course of one semester: Sections 1.1 to 1.8, 2.1 to 2.8, 3.1 to 3.6, 4.1 to 4.8, 5.1 to 5.7 and 6.1 to 6.5. Then come Sections 11.1 to 11.7 and 12.1 to 12.4. It also reads Chapter 11 for $\mathbb{Q}_p$ only, and it ends with the milestone.
