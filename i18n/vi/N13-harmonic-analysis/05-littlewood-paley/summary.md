@@ -10,7 +10,7 @@ reviewed_by: ""
 - Các tổng $\sum a_j r_j$ với các dấu ngẫu nhiên có các chuẩn tương đương trong mọi $L^p$ với $0 < p < \infty$ (@thm:hlp-khinchin). Vậy một toán tử tuyến tính bị chặn cũng bị chặn trên các danh sách hàm (@prop:hlp-marcinkiewicz-zygmund).
 - Tổng của các mảnh $\Delta_j f$ là $f$ (@prop:hlp-decomposition), và với $1 < p < \infty$ các chuẩn của $Sf$ và $f$ trong $L^p$ tương đương (@thm:hlp-littlewood-paley).
 - Trên đường thẳng các phép cắt sắc tại các lũy thừa của $2$ cho cùng kết quả (@thm:hlp-sharp). Với các khoảng tùy ý chỉ có thể có $p \ge 2$ (@rem:hlp-rubio).
-- Với $1 < p, r < \infty$ các hàm cực đại của một danh sách thỏa mãn cận của $L^p$ với các giá trị trong $\ell^r$ (@thm:hlp-fefferman-stein). Tại $r = 1$ cận này sai (@ex:hlp-many-intervals).
+- Với $1 < p, r < \infty$ các hàm cực đại của một danh sách thỏa mãn cận trong $L^p$ với giá trị trong $\ell^r$ (@thm:hlp-fefferman-stein). Tại $r = 1$ cận này sai (@ex:hlp-many-intervals).
 - Các chuẩn của $g(f)$, $Af$ và $f$ trong $L^p$ tương đương với $1 < p < \infty$, và $\lVert g(f) \rVert_2 = \frac12 \lVert f \rVert_2$ (@thm:hlp-g-function).
 - Nếu các tần số của $f$ nằm trong $|\xi| \le R$, mỗi đạo hàm tốn một thừa số $R$, và bước từ $L^p$ sang $L^q$ tốn một thừa số $R^{n(1/p - 1/q)}$ (@prop:hlp-bernstein).
 - Hàm $f$ thuộc $H^s$ khi $\sum_j 2^{2js} \lVert \Delta_j f \rVert_2^2$ hữu hạn. Với $0 < \gamma < 1$, một hàm bị chặn $f$ thuộc $C^{0,\gamma}$ khi và chỉ khi $\lVert \Delta_j f \rVert_\infty \le C 2^{-j\gamma}$ (@thm:hlp-holder).

@@ -14,7 +14,7 @@ Cho một chương trình biết các giá trị $f(\frac in)$, $0 \le i < n = 2
 Đầu vào: các giá trị $f(\frac in)$ với $0 \le i < n = 2^m$.
 
 1. Tính biến đổi Fourier rời rạc $c_k$ của các giá trị, chia cho $n$. Trung bình là $c_0$.
-2. Với $0 \le j < m$ nhân $c_k$ với $\hat\psi(2^{-j} k)$ với $|k| \le \frac n2$, ở đó $c_{-k} = c_{n-k}$.
+2. Với $0 \le j < m$ nhân $c_k$ với $\hat\psi(2^{-j} k)$ khi $|k| \le \frac n2$, ở đó $c_{-k} = c_{n-k}$.
 3. Biến đổi ngược cho $\Delta_j f(\frac in)$.
 :::
 
@@ -32,7 +32,7 @@ for scale := 1; scale < n; scale *= 2 { // scale = 2^j
 }
 ```
 
-Theo @eq:hlp-telescope tổng của $m$ ký hiệu là $\hat\Phi(2^{1-m} k) - \hat\Phi(2k)$. Với $1 \le |k| \le \frac n2 = 2^{m-1}$ tổng này là $1$. Vậy tổng của trung bình và các mảnh là đúng các mẫu, trừ sai số làm tròn. Phép kiểm tra tìm được sai số không quá $10^{-12}$ với $n = 2^{14}$. Chi phí của $m + 1$ phép biến đổi là $O(n \log^2 n)$.
+Theo @eq:hlp-telescope tổng của $m$ ký hiệu là $\hat\Phi(2^{1-m} k) - \hat\Phi(2k)$. Với $1 \le |k| \le \frac n2 = 2^{m-1}$ tổng này là $1$. Vậy tổng của trung bình và các mảnh bằng đúng các mẫu, không kể sai số làm tròn. Phép kiểm tra tìm được sai số không quá $10^{-12}$ với $n = 2^{14}$. Chi phí của $m + 1$ phép biến đổi là $O(n \log^2 n)$.
 
 Nếu các hệ số Fourier của $f$ khả tổng tuyệt đối, thì $c_k$ là tổng của các hệ số đúng tại $k, k \pm n, k \pm 2n, \dots$. Với một hàm có một điểm kỳ dị như $|x|^\gamma$ các hệ số có độ lớn $|k|^{-1-\gamma}$. Vậy mỗi $c_k$ có sai số khoảng $n^{-1-\gamma}$, và $\Delta_j f$ có sai số không quá khoảng $2^j n^{-1-\gamma}$. So với độ lớn của mảnh, sai số này là
 $$ \frac{2^j \, n^{-1-\gamma}}{2^{-j\gamma}} = \Big( \frac{2^j}{n} \Big)^{1+\gamma} . $$ {#eq:hlp-aliasing}

@@ -18,7 +18,7 @@ $$ \Big\lVert \Big( \sum_{j \ge 0} |\Delta_j f|^2 \Big)^{1/2} \Big\rVert_p \le C
 Nếu $c_0 = 0$, thì ta cũng có $\lVert f \rVert_p \le C \max(p, p') \, \big\lVert \big( \sum_{j \ge 0} |\Delta_j f|^2 \big)^{1/2} \big\rVert_p$.
 :::
 
-Một hàm có chu kỳ $1$ không thuộc $L^p(\mathbb{R})$. Ta cắt nó ở xa và dùng định lý trên đường thẳng. Phép cắt chỉ thay đổi các mảnh ở gần hai đầu của chỗ cắt.
+Một hàm có chu kỳ $1$ không thuộc $L^p(\mathbb{R})$. Ta cắt nó ở xa và dùng định lý trên đường thẳng. Phép cắt chỉ thay đổi các mảnh ở gần hai điểm cắt.
 
 ::: proof
 Cho $R \ge 2$ là một số nguyên chẵn, đặt $F = f 1_{(-R, R)}$ trên $\mathbb{R}$, và cố định $J$. Với $|x| \le \frac R2$ và $0 \le j \le J$
@@ -42,7 +42,7 @@ Ta so sánh $S_{2^j}$ với tổng trơn $V_j$, là tổng mà hàm cực đại
 ::: proof
 *Một danh sách các tổng riêng.* Với $N_j \ge 1$ và $f_j \in L^p(\mathbb{T})$
 $$ \Big\lVert \Big( \sum_j |S_{N_j} f_j|^2 \Big)^{1/2} \Big\rVert_p \le C_p \Big\lVert \Big( \sum_j |f_j|^2 \Big)^{1/2} \Big\rVert_p . $$ {#eq:hlp-circle-list}
-Theo @eq:hht-modulation-circle $|S_N f|$ không quá $\frac12 |(e_N f)^\sim| + \frac12 |(e_{-N} f)^\sim| + \frac12 |c_N(f)| + \frac12 |c_{-N}(f)|$. Với hai số hạng đầu ta dùng @prop:hlp-marcinkiewicz-zygmund cho hàm liên hợp, bị chặn trên $L^p(\mathbb{T})$ theo @prop:hht-conjugate. Với hai số hạng còn lại, bất đẳng thức Minkowski trong $\ell^2$ cho
+Theo @eq:hht-modulation-circle $|S_N f|$ không quá $\frac12 |(e_N f)^\sim| + \frac12 |(e_{-N} f)^\sim| + \frac12 |c_N(f)| + \frac12 |c_{-N}(f)|$. Với hai số hạng đầu ta dùng @prop:hlp-marcinkiewicz-zygmund cho ánh xạ lấy hàm liên hợp, là ánh xạ bị chặn trên $L^p(\mathbb{T})$ theo @prop:hht-conjugate. Với hai số hạng còn lại, bất đẳng thức Minkowski trong $\ell^2$ cho
 $$ \Big( \sum_j |c_{\pm N_j}(f_j)|^2 \Big)^{1/2} \le \int_{\mathbb{T}} \Big( \sum_j |f_j|^2 \Big)^{1/2} dx \le \Big\lVert \Big( \sum_j |f_j|^2 \Big)^{1/2} \Big\rVert_p . $$
 
 *Các hiệu.* Ký hiệu của $V_j$ bằng $1$ với $|k| \le 2^j$. Với $2^j < |k| < 2^{j+1}$ ta có $\hat\Phi(2^{-j} k) = \hat\psi(2^{-j} k)$, vì $\hat\Phi(2^{1-j} k) = 0$ ở đó. Vậy
@@ -61,13 +61,13 @@ Hàm $f(x) = -\log |2 \sin \pi x| = \sum_{k \ge 1} \frac{\cos 2\pi k x}{k}$, né
 ## Chuỗi thưa
 
 ::: definition def:hlp-lacunary-sequence (Dãy thưa) {lean="none: Mathlib has no name for these sequences"}
-Một dãy $k_1 < k_2 < \cdots$ các số nguyên dương là một **dãy thưa** nếu có $q > 1$ với $k_{j+1} \ge q \, k_j$ với mọi $j$.
+Một dãy $k_1 < k_2 < \cdots$ các số nguyên dương là một **dãy thưa** nếu có $q > 1$ sao cho $k_{j+1} \ge q \, k_j$ với mọi $j$.
 :::
 
 Dãy các lũy thừa của $2$ và dãy các số Fibonacci là dãy thưa, còn dãy các số chính phương thì không. Các tổng có tần số thưa có các chuẩn so sánh được với nhau trong mọi $L^p$, giống như các tổng của những hàm Rademacher.
 
 ::: proposition prop:hlp-lacunary-series (Chuỗi thưa) {lean="none: new; Mathlib has no Littlewood-Paley decomposition"}
-Cho $q > 1$ và $0 < p < \infty$. Có $c, C > 0$ chỉ phụ thuộc vào $p$ và $q$ sao cho với mọi tổng hữu hạn $f = \sum_j a_j e_{k_j}$, có các số nguyên dương $k_j$ và $k_{j+1} \ge q \, k_j$ với mọi $j$,
+Cho $q > 1$ và $0 < p < \infty$. Có $c, C > 0$ chỉ phụ thuộc vào $p$ và $q$ sao cho với mọi tổng hữu hạn $f = \sum_j a_j e_{k_j}$, trong đó các $k_j$ là số nguyên dương và $k_{j+1} \ge q \, k_j$ với mọi $j$,
 $$ c \Big( \sum_j |a_j|^2 \Big)^{1/2} \le \lVert f \rVert_{L^p(\mathbb{T})} \le C \Big( \sum_j |a_j|^2 \Big)^{1/2} . $$ {#eq:hlp-lacunary-series}
 :::
 

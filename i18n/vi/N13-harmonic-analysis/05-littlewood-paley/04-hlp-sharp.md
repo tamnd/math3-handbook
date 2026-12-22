@@ -16,7 +16,7 @@ $$ \Big\lVert \Big( \sum_{j=1}^N |S_{I_j} f_j|^2 \Big)^{1/2} \Big\rVert_p \le C_
 :::
 
 ::: proof
-Gọi $a_j < b_j$ là các đầu mút của $I_j$. Theo @eq:hlp-interval $|S_{I_j} f_j| \le \frac12 |H M_{-a_j} f_j| + \frac12 |H M_{-b_j} f_j|$. Ta áp dụng @prop:hlp-marcinkiewicz-zygmund với $T = H$ cho danh sách $(M_{-a_j} f_j)_j$, rồi cho danh sách $(M_{-b_j} f_j)_j$. Trong cả hai trường hợp vế phải của @eq:hlp-marcinkiewicz-zygmund là vế phải của @eq:hlp-intervals. Vậy $C_p = \frac{B_p}{A_p} N_p$ là đủ, với chuẩn $N_p$ của $H$.
+Gọi $a_j < b_j$ là các đầu mút của $I_j$. Theo @eq:hlp-interval $|S_{I_j} f_j| \le \frac12 |H M_{-a_j} f_j| + \frac12 |H M_{-b_j} f_j|$. Ta áp dụng @prop:hlp-marcinkiewicz-zygmund với $T = H$ cho danh sách $(M_{-a_j} f_j)_j$, rồi cho danh sách $(M_{-b_j} f_j)_j$. Trong cả hai trường hợp vế phải của @eq:hlp-marcinkiewicz-zygmund là vế phải của @eq:hlp-intervals. Vậy $C_p = \frac{B_p}{A_p} N_p$ là đủ, ở đó $N_p$ là chuẩn của $H$.
 :::
 
 ::: theorem thm:hlp-sharp (Các mảnh cắt sắc) {lean="none: new; Mathlib has no bound for the Hilbert transform on Lp"}
@@ -27,7 +27,7 @@ $$ c_p \lVert f \rVert_p \le \Big\lVert \Big( \sum_{j \in \mathbb{Z}} |D_j f|^2 
 Toán tử $D_j$ chỉ thấy $\Delta_j f$ và $\Delta_{j+1} f$, nên các phép cắt sắc tác động lên một danh sách mà ta đã biết độ lớn.
 
 ::: proof
-*Cận trên.* Với $2^j \le |\xi| < 2^{j+1}$ các ký hiệu của $\Delta_j$ và $\Delta_{j+1}$ có tổng $1$, theo @eq:hlp-telescope. Vậy $D_j f = D_j (\Delta_j f + \Delta_{j+1} f)$ với $f \in L^2 \cap L^p$, và với $f \in L^p$ vì mọi toán tử này bị chặn trên $L^p$. Toán tử $D_j$ là một tổng của $S_I$ với hai khoảng. Với $|j| \le J$ ta được từ @lem:hlp-intervals
+*Cận trên.* Với $2^j \le |\xi| < 2^{j+1}$ các ký hiệu của $\Delta_j$ và $\Delta_{j+1}$ có tổng $1$, theo @eq:hlp-telescope. Vậy $D_j f = D_j (\Delta_j f + \Delta_{j+1} f)$ với $f \in L^2 \cap L^p$, và với $f \in L^p$ vì mọi toán tử này bị chặn trên $L^p$. Toán tử $D_j$ là tổng của các $S_I$ ứng với hai khoảng. Với $|j| \le J$ ta được từ @lem:hlp-intervals
 $$ \Big\lVert \Big( \sum_{|j| \le J} |D_j f|^2 \Big)^{1/2} \Big\rVert_p \le 2 C_p \Big\lVert \Big( \sum_{|j| \le J} |\Delta_j f + \Delta_{j+1} f|^2 \Big)^{1/2} \Big\rVert_p \le 4 C_p \lVert Sf \rVert_p , $$
 và @thm:hlp-littlewood-paley chặn vế phải. Cho $J \to \infty$.
 

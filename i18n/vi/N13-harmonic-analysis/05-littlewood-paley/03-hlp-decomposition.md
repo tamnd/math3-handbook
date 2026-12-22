@@ -63,7 +63,7 @@ Một hàm có chu kỳ $1$ với một điểm gãy tại $x = \frac14$ và m�
 
 ## Hàm bình phương
 
-Các mảnh không trực giao, nhưng với $p = 2$ điều này không khác mấy. Tại mỗi $\xi \ne 0$ có nhiều nhất hai ký hiệu khác $0$, và chúng là $s$ và $1 - s$ với $s \in [0, 1]$. Vậy
+Các mảnh không trực giao, nhưng với $p = 2$ điều này không gây khác biệt đáng kể. Tại mỗi $\xi \ne 0$ có nhiều nhất hai ký hiệu khác $0$, và chúng là $s$ và $1 - s$ với $s \in [0, 1]$. Vậy
 $$ \frac12 \le \sum_{j \in \mathbb{Z}} \hat\psi(2^{-j} \xi)^2 \le 1 \qquad (\xi \ne 0) . $$ {#eq:hlp-sum-of-squares}
 
 ::: definition def:hlp-square-function (Hàm bình phương) {lean="none: Mathlib has no Littlewood-Paley decomposition"}
@@ -95,7 +95,7 @@ Khi đó $T f = (f * K_1, \dots, f * K_N)$ thỏa mãn $\lVert \, |Tf| \, \rVert
 $$ |K(x - y) - K(x)| \le |y| \sup_{0 \le s \le 1} \Big( \sum_i |\nabla K_i(x - sy)|^2 \Big)^{1/2} \le 2^{n+1} A \, |y| \, |x|^{-n-1} . $$
 Tích phân trên $|x| > 2|y|$ không quá $2^n n \omega_n A$ theo @prop:cvar-power-integrable. Nhân $K(-x)$ thỏa mãn cùng các cận. Vậy điều kiện Hörmander đúng cho $K(x - y)$ và $K(y - x)$, và @thm:hcz-vector cho cả hai khẳng định với $f \in L^2 \cap L^p$, hoặc $f \in L^1 \cap L^2$.
 
-Cho $f \in L^p$ với $1 \le p < \infty$, và cho $f_m = f$ ở nơi $|x| \le m$ và $|f(x)| \le m$, và $f_m = 0$ ở những chỗ khác. Khi đó $f_m \in L^1 \cap L^\infty$ và $f_m \to f$ trong $L^p$. Theo bất đẳng thức Hölder $Tf_m(x) \to Tf(x)$ với mỗi $x$, vì $K_i \in L^{p'}$. Với $p > 1$ bổ đề Fatou cho cận của $f$. Với $p = 1$ chú ý rằng $1_{\{|Tf| > \alpha\}} \le \liminf_m 1_{\{|Tf_m| > \alpha\}}$, và lại dùng bổ đề Fatou.
+Cho $f \in L^p$ với $1 \le p < \infty$, và đặt $f_m = f$ ở nơi $|x| \le m$ và $|f(x)| \le m$, còn $f_m = 0$ ở những chỗ khác. Khi đó $f_m \in L^1 \cap L^\infty$ và $f_m \to f$ trong $L^p$. Theo bất đẳng thức Hölder $Tf_m(x) \to Tf(x)$ với mỗi $x$, vì $K_i \in L^{p'}$. Với $p > 1$ bổ đề Fatou cho cận của $f$. Với $p = 1$ chú ý rằng $1_{\{|Tf| > \alpha\}} \le \liminf_m 1_{\{|Tf_m| > \alpha\}}$, và lại dùng bổ đề Fatou.
 :::
 
 ::: proof (Chứng minh của @thm:hlp-littlewood-paley)
@@ -103,7 +103,7 @@ Cho $f \in L^p$ với $1 \le p < \infty$, và cho $f_m = f$ ở nơi $|x| \le m$
 $$ c \sum_{2^j \le 1/|x|} 2^{j(n+1)} + c \sum_{2^j > 1/|x|} 2^{-j} |x|^{-n-2} \le 4c \, |x|^{-n-1} . $$ {#eq:hlp-gradient-sum}
 Vậy các khẳng định đúng cho các tổng hữu hạn $|j| \le J$ với một hằng số không phụ thuộc vào $J$. Khi $J \to \infty$ các tổng tăng tới $(Sf)^2$, và sự hội tụ đơn điệu chứng minh phần 1.
 
-*Phần 2.* Vế trái thuộc $L^p$. Cho $h$ là một hàm đơn giản bằng $0$ ở ngoài một tập có độ đo hữu hạn, với $\lVert h \rVert_{p'} \le 1$. Vì $\psi$ chẵn, định lý Fubini cho $\int (\Delta_j f_j) h \, dx = \int f_j \, \Delta_j h \, dx$. Theo bất đẳng thức Cauchy-Schwarz cho tổng theo $j$, bất đẳng thức Hölder và phần 1 với $p'$
+*Phần 2.* Tổng ở vế trái thuộc $L^p$. Cho $h$ là một hàm đơn giản bằng $0$ ở ngoài một tập có độ đo hữu hạn, với $\lVert h \rVert_{p'} \le 1$. Vì $\psi$ chẵn, định lý Fubini cho $\int (\Delta_j f_j) h \, dx = \int f_j \, \Delta_j h \, dx$. Theo bất đẳng thức Cauchy-Schwarz cho tổng theo $j$, bất đẳng thức Hölder và phần 1 với $p'$
 $$ \Big| \int \sum_j (\Delta_j f_j) \, h \, dx \Big| \le \int \Big( \sum_j |f_j|^2 \Big)^{1/2} Sh \, dx \le C \max(p, p') \Big\lVert \Big( \sum_j |f_j|^2 \Big)^{1/2} \Big\rVert_p . $$
 Bây giờ @lem:hip-converse chứng minh @eq:hlp-dual.
 

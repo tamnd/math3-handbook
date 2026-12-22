@@ -22,7 +22,7 @@ $$ \lVert f \rVert_q \le C R^{n (\frac1p - \frac1q)} \lVert f \rVert_p , \qquad 
 Đặt $\frac1r = 1 - \frac1p + \frac1q$. Theo @cor:hip-young $\lVert f * \Phi_t \rVert_q \le \lVert \Phi_t \rVert_r \lVert f \rVert_p$, và $\lVert \Phi_t \rVert_r = t^{-n(1 - 1/r)} \lVert \Phi \rVert_r = (2R)^{n(1/p - 1/q)} \lVert \Phi \rVert_r$. Các chuẩn $\lVert \Phi \rVert_r$ không quá $\lVert \Phi \rVert_1 + \lVert \Phi \rVert_\infty$. Với các đạo hàm, $\partial^\beta (f * \Phi_t) = f * \partial^\beta \Phi_t$ và $\lVert \partial^\beta \Phi_t \rVert_1 = (2R)^{|\beta|} \lVert \partial^\beta \Phi \rVert_1$.
 :::
 
-Mệnh đề áp dụng được cho $\Delta_j f$ và $\Delta_{<j} f$ với $R = 2^{j+1}$ và $R = 2^j$. Vậy với mảnh $\Delta_j f$ một đạo hàm cấp $1$ chỉ tốn nhiều nhất một thừa số $C 2^j$. Với $0 < \gamma < 1$ đặt
+Mệnh đề áp dụng được cho $\Delta_j f$ và $\Delta_{<j} f$ với $R = 2^{j+1}$ và $R = 2^j$. Vậy với mảnh $\Delta_j f$ một đạo hàm cấp $1$ tốn nhiều nhất một thừa số $C 2^j$. Với $0 < \gamma < 1$ đặt
 $$ [f]_\gamma = \sup_{x \ne y} \frac{|f(x) - f(y)|}{|x - y|^\gamma} , $$ {#eq:hlp-holder-seminorm}
 và gọi $C^{0,\gamma}$ là không gian các hàm bị chặn có $[f]_\gamma < \infty$, với chuẩn $\lVert f \rVert_\infty + [f]_\gamma$.
 
@@ -54,17 +54,17 @@ Với $\gamma = 1$ chiều đảo sai. Hàm $f = \sum_{j \ge 1} 2^{-j} \cos(2\pi
 Các số $\lVert \Delta_j f \rVert_\infty$ với $j \ge 0$ không thấy các tần số thấp. Với $f(x) = \cos \frac{\pi x}{4}$, có tần số $\frac18$, chúng đều bằng $0$, nhưng $[f]_\gamma > 0$. Vậy cận của $[f]_\gamma$ có một số hạng cho các tần số thấp, ở đây là $\lVert f \rVert_\infty$.
 :::
 
-::: example ex:hlp-root (Các mảnh của một điểm nhọn)
+::: example ex:hlp-root (Các mảnh của một điểm lùi)
 Cho $n = 1$ và $a(x) = |x|^{1/2}$. Khi đó $a(2^{-j} x) = 2^{-j/2} a(x)$, nên
 $$ a * \psi_{2^{-j}}(x) = 2^{-j/2} F(2^j x) , \qquad F(x) = \int |x - y|^{1/2} \psi(y) \, dy . $$ {#eq:hlp-root}
 Vì $\hat\psi = 0$ ở gần $0$, $\int y^m \psi(y) \, dy = 0$ với mọi $m \ge 0$. Với $|x|$ lớn ta thay $|x - y|^{1/2}$ trên $|y| \le \frac12 |x|$ bởi đa thức Taylor bậc $m$ của nó theo $y$, với sai số không quá $C |x|^{-m - 1/2} |y|^{m+1}$. Vậy $F$ giảm nhanh hơn mỗi lũy thừa của $|x|$.
 
-Cho $f = a \chi$ với một hàm trơn $\chi$ có giá compact và $\chi = 1$ trên $[-1, 1]$. Với $|x| \le \frac12$ các hàm $\Delta_j f$ và $a * \psi_{2^{-j}}$ chỉ khác nhau một tích phân trên $|y| \ge \frac12$, không quá $C_m 2^{-jm}$ với mỗi $m$. Với $|x| > \frac12$ hàm $f$ trơn ở gần $x$, và công thức Taylor cho $|\Delta_j f(x)| \le C_m 2^{-jm} (1 + |x|)^{-m}$ với $j \ge 0$. Vậy
+Cho $f = a \chi$ với một hàm trơn $\chi$ có giá compact và $\chi = 1$ trên $[-1, 1]$. Với $|x| \le \frac12$ các hàm $\Delta_j f$ và $a * \psi_{2^{-j}}$ chỉ khác nhau một tích phân trên $|y| \ge \frac12$, và tích phân này không quá $C_m 2^{-jm}$ với mỗi $m$. Với $|x| > \frac12$ hàm $f$ trơn ở gần $x$, và công thức Taylor cho $|\Delta_j f(x)| \le C_m 2^{-jm} (1 + |x|)^{-m}$ với $j \ge 0$. Vậy
 $$ \lVert \Delta_j f \rVert_\infty = 2^{-j/2} \lVert F \rVert_\infty + O(2^{-jm}) , \qquad \lVert \Delta_j f \rVert_2 = 2^{-j} \lVert F \rVert_2 + O(2^{-jm}) . $$ {#eq:hlp-root-sizes}
 Với hàm $\psi$ của ta chương trình tìm được $\lVert F \rVert_\infty = 0.1081$. Theo @thm:hlp-holder $f$ thuộc $C^{0,\gamma}$ khi và chỉ khi $\gamma \le \frac12$, và thuộc $H^s$ khi và chỉ khi $s < 1$. Trong $L^2$ mảnh nhỏ hơn theo thừa số $2^{-j/2}$, vì nó chỉ lớn trên một khoảng có độ dài khoảng $2^{-j}$.
 :::
 
-Các hàm có chu kỳ $1$ trong @fig:hlp-slopes cho thấy cùng hệ số góc đó với một điểm nhọn, và hai hệ số góc khác với một điểm gãy và một bước nhảy.
+Các hàm có chu kỳ $1$ trong @fig:hlp-slopes cho thấy cùng hệ số góc đó cho một điểm lùi, và hai hệ số góc khác cho một điểm gãy và một bước nhảy.
 
 ::: figure fig:hlp-slopes {fig=n13-hlp-slopes width=0.8}
 Các số $\log_2 \lVert \Delta_j f \rVert_\infty$ của các hàm $|\sin \pi x|^{1/2}$, $|\sin \pi x|$ và $\operatorname{sgn} \sin 2\pi x$ có chu kỳ $1$. Từ $j = 2$ trở đi, các điểm nằm gần các đường thẳng có hệ số góc $-\frac12$, $-1$ và $0$.
@@ -82,7 +82,7 @@ Các số $\log_2 \lVert \Delta_j f \rVert_\infty$ của các hàm $|\sin \pi x|
 :::
 
 ::: check chk:hlp-norms
-1. @eq:hlp-bernstein nói gì cho $f(x) = e^{2\pi i R x}$ với $q = p = \infty$ và $\beta = 1$?
+1. @eq:hlp-bernstein nói gì về $f(x) = e^{2\pi i R x}$ với $q = p = \infty$ và $\beta = 1$?
 2. Với những $s$ nào thì một hàm có giá compact, có một bước nhảy và không có điểm kỳ dị nào khác thuộc $H^s(\mathbb{R})$?
 3. Vì sao với chứng minh này ta không thể lấy $s = \gamma$ trong phần 2 của hệ quả?
 :::

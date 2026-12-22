@@ -39,7 +39,7 @@ $$ g(f)(x)^2 = \int_0^\infty |f * k^0_t(x)|^2 \, \frac{dt}{t} , \qquad Af(x)^2 =
 
 *Cận trên cho $Af$.* Cho $0 < a < b$. Lấy $N$ với $h = \frac1N \log \frac ba \le 1$, và đặt $t_i = a e^{ih}$ với $1 \le i \le N$. Chia $\mathbb{R}^n$ thành các hình lập phương có cạnh $\frac1N$, và gọi $z_1, \dots, z_L$ là tâm của những hình nằm trong hình cầu đơn vị. Khi đó $L N^{-n} \le \omega_n$. Ta áp dụng @lem:hlp-vector cho các nhân
 $$ K_{i,l} = (h N^{-n})^{1/2} \, k^{z_l}_{t_i} \qquad (1 \le i \le N, \ 1 \le l \le L) . $$
-Đặt $m(s) = 2\pi s e^{-2\pi s}$, nên $|\hat{k^z_t}(\xi)| = m(t|\xi|)$. Với $t_{i-1} \le t \le t_i$ ta có $t \le t_i \le et$. Vậy $m(t_i |\xi|) \le 2 \pi e \, t|\xi| \, e^{-2\pi t|\xi|}$ và $t_i (t_i + |x|)^{-n-2} \le e \, t (t + |x|)^{-n-2}$. Vì $h = \int_{t_{i-1}}^{t_i} \frac{dt}{t}$, các tổng theo $i$ trở thành các tích phân:
+Đặt $m(s) = 2\pi s e^{-2\pi s}$, khi đó $|\hat{k^z_t}(\xi)| = m(t|\xi|)$. Với $t_{i-1} \le t \le t_i$ ta có $t \le t_i \le et$. Vậy $m(t_i |\xi|) \le 2 \pi e \, t|\xi| \, e^{-2\pi t|\xi|}$ và $t_i (t_i + |x|)^{-n-2} \le e \, t (t + |x|)^{-n-2}$. Vì $h = \int_{t_{i-1}}^{t_i} \frac{dt}{t}$, các tổng theo $i$ trở thành các tích phân:
 $$ \sum_{i,l} |\hat K_{i,l}(\xi)|^2 \le \omega_n \int_0^\infty 4\pi^2 e^2 \, t^2 |\xi|^2 e^{-4\pi t|\xi|} \, \frac{dt}{t} = \frac{e^2 \omega_n}{4} , $$ {#eq:hlp-g-symbols}
 $$ \sum_{i,l} |\nabla K_{i,l}(x)|^2 \le \omega_n \int_0^\infty \frac{c^2 e^2 \, t^2}{(t + |x|)^{2n+4}} \, \frac{dt}{t} = C |x|^{-2n-2} . $$ {#eq:hlp-g-gradients}
 Vậy các giả thiết của bổ đề đúng với một hằng số chỉ phụ thuộc vào $n$, và không phụ thuộc vào $a$, $b$ và $N$.
@@ -51,7 +51,7 @@ $$ \int f \, \overline h \, dx = 4 \int \! \int_0^\infty \partial_t u \, \overli
 ở đó dấu $\le$ thứ nhất là cho giá trị tuyệt đối của vế trái, và dấu cuối cùng là cận trên với $p'$. Vậy $\lVert f \rVert_p \le 4C \lVert g(f) \rVert_p$ theo @lem:hip-converse. Với mọi $f \in L^p$ khẳng định suy ra từ tính trù mật, như trong chứng minh của @thm:hlp-sharp, vì $g(f_1 + f_2) \le g(f_1) + g(f_2)$. Chứng minh cho $Af$ cũng như vậy với $\frac{4}{\omega_n}$ thay cho $4$.
 :::
 
-Tại mỗi điểm $g(f)(x) \le C_n Af(x)$, theo tính chất giá trị trung bình của hàm điều hòa $\partial_t u$. Nhiều cuốn sách lấy cả gradient của $u$ thay cho $\partial_t u$; xem [@stein1970, Chapter IV].
+Tại mỗi điểm $g(f)(x) \le C_n Af(x)$, theo tính chất giá trị trung bình của hàm điều hòa $\partial_t u$. Nhiều cuốn sách lấy gradient đầy đủ của $u$ thay cho $\partial_t u$; xem [@stein1970, Chapter IV].
 
 ::: check chk:hlp-g-function
 1. Tính $\int_0^\infty 4\pi^2 s^2 e^{-4\pi s t} \, t \, dt$ với $s > 0$.

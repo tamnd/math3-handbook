@@ -19,9 +19,9 @@ Các hàm Rademacher $r_1, r_2, r_3, r_4$ trên $[0, 1)$. Hàm $r_{j+1}$ đổi 
 :::
 
 ::: example ex:hlp-fourth-moment (Mômen bậc bốn)
-Với các số thực $a_1, \dots, a_N$ cho $F = \sum_j a_j r_j$ và $\sigma^2 = \sum_j a_j^2$. Theo @exr:hlp-fourth-moment
+Với các số thực $a_1, \dots, a_N$ đặt $F = \sum_j a_j r_j$ và $\sigma^2 = \sum_j a_j^2$. Theo @exr:hlp-fourth-moment
 $$ \int_0^1 F^4 \, dt = 3 \sigma^4 - 2 \sum_{j=1}^N a_j^4 . $$ {#eq:hlp-fourth-moment}
-Với một số hạng giá trị này là $a_1^4$. Với $N$ số hạng bằng nhau có $\sigma = 1$ nó là $3 - \frac2N$, và tiến tới mômen bậc bốn $3$ của phân phối chuẩn.
+Khi chỉ có một số hạng, giá trị này là $a_1^4$. Với $N$ số hạng bằng nhau và $\sigma = 1$, nó là $3 - \frac2N$ và tiến tới mômen bậc bốn $3$ của phân phối chuẩn.
 :::
 
 Theo @eq:hlp-fourth-moment, $\sigma \le \lVert F \rVert_4 \le 3^{1/4} \sigma$, dù $N$ là số nào.
@@ -61,10 +61,10 @@ Các hằng số của định lý không phải là các hằng số tốt nh�
 
 ## Từ một hàm đến nhiều hàm
 
-Một toán tử bị chặn $T$ trên $L^p$ tác động lên mỗi hàm của một danh sách $(f_j)$. Có một cận cho độ lớn $\big( \sum_j |Tf_j|^2 \big)^{1/2}$ của cả danh sách, không mất gì với những danh sách dài, hay không? Với các tích phân kỳ dị @ex:hcz-many-functions cho một cận như vậy. Với mọi toán tử tuyến tính các dấu ngẫu nhiên cho cận đó. Theo @eq:hlp-khinchin tổng các bình phương trở thành một trung bình của các chuẩn của những hàm đơn lẻ $\sum_j r_j(t) f_j$, và $T$ bị chặn với mỗi hàm này.
+Một toán tử bị chặn $T$ trên $L^p$ tác động lên mỗi hàm của một danh sách $(f_j)$. Có một cận cho độ lớn $\big( \sum_j |Tf_j|^2 \big)^{1/2}$ của cả danh sách, mà không kém đi khi danh sách dài, hay không? Với các tích phân kỳ dị @ex:hcz-many-functions cho một cận như vậy. Với mọi toán tử tuyến tính các dấu ngẫu nhiên cho cận đó. Theo @eq:hlp-khinchin tổng các bình phương trở thành một trung bình của các chuẩn của những hàm đơn lẻ $\sum_j r_j(t) f_j$, và $T$ bị chặn với mỗi hàm này.
 
 ::: proposition prop:hlp-marcinkiewicz-zygmund (Danh sách các hàm) {lean="none: new; Mathlib has no Khinchin inequality"}
-Cho $\mu$ và $\nu$ là $\sigma$-hữu hạn, cho $1 \le p < \infty$, và cho $T$ là tuyến tính từ $L^p(\mu)$ vào $L^p(\nu)$ với $\lVert Tf \rVert_p \le M \lVert f \rVert_p$. Khi đó với mọi dãy $(f_j)$ trong $L^p(\mu)$
+Cho $\mu$ và $\nu$ là $\sigma$-hữu hạn, cho $1 \le p < \infty$, và cho $T$ là một ánh xạ tuyến tính từ $L^p(\mu)$ vào $L^p(\nu)$ với $\lVert Tf \rVert_p \le M \lVert f \rVert_p$. Khi đó với mọi dãy $(f_j)$ trong $L^p(\mu)$
 $$ \Big\lVert \Big( \sum_j |T f_j|^2 \Big)^{1/2} \Big\rVert_{L^p(\nu)} \le \frac{B_p}{A_p} \, M \, \Big\lVert \Big( \sum_j |f_j|^2 \Big)^{1/2} \Big\rVert_{L^p(\mu)} . $$ {#eq:hlp-marcinkiewicz-zygmund}
 :::
 

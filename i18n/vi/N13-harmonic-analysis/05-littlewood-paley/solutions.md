@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:hlp-decomposition
 1. Với $|\xi| = 2^j$ chỉ trong $\Delta_j$, với thừa số $\hat\psi(1) = 1$. Với $|\xi| = 3$ trong $\Delta_1$ và $\Delta_2$. Các thừa số là $\hat\psi(\frac32) = \hat\Phi(\frac32) = \frac12$ và $\hat\psi(\frac34) = 1 - \hat\Phi(\frac32) = \frac12$.
 2. Tích của các ký hiệu bằng $0$ tại mọi $\xi$, vì các tập mở $2^{i-1} < |\xi| < 2^{i+1}$ và $2^{j-1} < |\xi| < 2^{j+1}$ rời nhau.
-3. Ta có $\Delta_j f(x) = 2^{-ijb} \Delta_0 f(2^j x)$, vì $|2^{-j} y|^{ib} = 2^{-ijb} |y|^{ib}$. Với $x = 0$ môđun là môđun của $c(b) = \int |y|^{ib} \psi(y) \, dy$. Với $y = e^s$ đây là, sai khác một phép đổi tỉ lệ, biến đổi Fourier của hàm khả tích $2 \psi(e^s) e^s$ của $s$, và hàm này không bằng $0$. Vậy $c(b) \ne 0$ với một $b$ nào đó. Với $b$ này ta có $|f| \le 1$, nhưng $Sf(x) = \infty$ với mọi $x$, do các số hạng với $j \to -\infty$. Vậy phần 1 sai với $p = \infty$.
+3. Ta có $\Delta_j f(x) = 2^{-ijb} \Delta_0 f(2^j x)$, vì $|2^{-j} y|^{ib} = 2^{-ijb} |y|^{ib}$. Với $x = 0$ môđun là môđun của $c(b) = \int |y|^{ib} \psi(y) \, dy$. Với $y = e^s$ đây là, sai khác một phép đổi tỉ lệ, biến đổi Fourier của hàm khả tích $2 \psi(e^s) e^s$ của $s$, và hàm này không đồng nhất bằng $0$. Vậy $c(b) \ne 0$ với một $b$ nào đó. Với $b$ này ta có $|f| \le 1$, nhưng $Sf(x) = \infty$ với mọi $x$, do các số hạng với $j \to -\infty$. Vậy phần 1 sai với $p = \infty$.
 :::
 
 ::: answer chk:hlp-sharp
@@ -83,7 +83,7 @@ Với $z = 2y$ ta được $\Delta_j f_2(x) = \int f(2x - 2y) \, 2^{jn} \psi(2^j
 :::
 
 ::: solution exr:hlp-fourth-moment
-Ta có $\int F^4 = \sum a_i a_j a_k a_l \int r_i r_j r_k r_l$. Tích phân là $1$ nếu mỗi chỉ số xuất hiện một số chẵn lần, và là $0$ trong trường hợp ngược lại. Nếu cả bốn chỉ số bằng nhau, các số hạng cho $\sum_j a_j^4$. Nếu có hai cặp khác nhau, thì $i$ bằng một trong ba chỉ số còn lại. Ba trường hợp này cùng nhau cho $3 \sum_{i \ne k} a_i^2 a_k^2 = 3 \big( \sigma^4 - \sum_j a_j^4 \big)$. Tổng là @eq:hlp-fourth-moment.
+Ta có $\int F^4 = \sum a_i a_j a_k a_l \int r_i r_j r_k r_l$. Tích phân là $1$ nếu mỗi chỉ số xuất hiện một số chẵn lần, và là $0$ trong trường hợp ngược lại. Nếu cả bốn chỉ số bằng nhau, các số hạng cho $\sum_j a_j^4$. Nếu có hai cặp khác nhau, thì $i$ bằng một trong ba chỉ số còn lại. Ba trường hợp này cùng nhau cho $3 \sum_{i \ne k} a_i^2 a_k^2 = 3 \big( \sigma^4 - \sum_j a_j^4 \big)$. Cộng hai phần, ta được @eq:hlp-fourth-moment.
 
 Bất đẳng thức Hölder cho $F^2 = |F|^{2/3} |F|^{4/3}$ với các số mũ $\frac32$ và $3$ cho
 $$ \sigma^2 \le \Big( \int |F| \Big)^{2/3} \Big( \int F^4 \Big)^{1/3} \le \lVert F \rVert_1^{2/3} (3 \sigma^4)^{1/3} . $$
@@ -93,7 +93,7 @@ Vậy $\lVert F \rVert_1^{2/3} \ge 3^{-1/3} \sigma^{2/3}$, và $\lVert F \rVert_
 ::: solution exr:hlp-marcinkiewicz-zygmund
 Trước hết lấy một danh sách hữu hạn $f_1, \dots, f_N$. Với mỗi $t$ hàm $\sum_j r_j(t) \, Tf_j$ là $T \big( \sum_j r_j(t) f_j \big)$, vì $T$ tuyến tính. Ta lần lượt dùng @eq:hlp-khinchin tại điểm $y$ với $a_j = Tf_j(y)$, định lý Tonelli, cận của $T$ với mỗi $t$, lại định lý Tonelli, và @eq:hlp-khinchin tại điểm $x$:
 $$ A_p^p \int \Big( \sum_j |Tf_j|^2 \Big)^{p/2} d\nu \le \int_0^1 \Big\lVert T \Big( \sum_j r_j(t) f_j \Big) \Big\rVert_p^p \, dt \le M^p \int \! \int_0^1 \Big| \sum_j r_j(t) f_j \Big|^p dt \, d\mu \le M^p B_p^p \int \Big( \sum_j |f_j|^2 \Big)^{p/2} d\mu . $$
-Căn bậc $p$ là @eq:hlp-marcinkiewicz-zygmund cho các danh sách hữu hạn. Với một dãy cho $N \to \infty$ và dùng sự hội tụ đơn điệu.
+Lấy căn bậc $p$, ta được @eq:hlp-marcinkiewicz-zygmund cho các danh sách hữu hạn. Với một dãy, cho $N \to \infty$ và dùng sự hội tụ đơn điệu.
 :::
 
 ::: solution exr:hlp-dual-square
@@ -150,13 +150,13 @@ Với cận yếu, $D_0$ là tổng của $S_{[1, 2)}$ và $S_{(-2, -1]}$. Theo 
 ::: solution exr:hlp-weierstrass
 Chuỗi hội tụ đều, nên $W$ bị chặn và liên tục, và ta có thể áp dụng $\Delta_l$ cho từng số hạng. Tần số $2^j$ chỉ xuất hiện trong $\Delta_j$ và có thừa số $1$. Vậy $\Delta_l W = 2^{-l\gamma} \cos(2\pi 2^l x)$ với $l \ge 1$ và $\Delta_l W = 0$ với $l \le 0$. Do đó $2^{l\gamma} \lVert \Delta_l W \rVert_\infty \le 1$ với mọi $l$, và theo @thm:hlp-holder $W \in C^{0,\gamma}$.
 
-Cho $W \in C^{0,\beta}$ với $\gamma < \beta < 1$. Theo cùng định lý đó $2^{-l\gamma} = \lVert \Delta_l W \rVert_\infty \le C 2^{-l\beta}$ với mọi $l \ge 1$, và điều này sai khi $l$ lớn. Với $\beta \ge 1$ một hàm bị chặn trong $C^{0,\beta}$ thuộc $C^{0,\beta'}$ với mỗi $\beta' < 1$, nên trường hợp này cũng bị loại.
+Giả sử $W \in C^{0,\beta}$ với $\gamma < \beta < 1$. Theo cùng định lý đó $2^{-l\gamma} = \lVert \Delta_l W \rVert_\infty \le C 2^{-l\beta}$ với mọi $l \ge 1$, và điều này sai khi $l$ lớn. Với $\beta \ge 1$ một hàm bị chặn trong $C^{0,\beta}$ thuộc $C^{0,\beta'}$ với mỗi $\beta' < 1$, nên trường hợp này cũng bị loại.
 
 @thm:fwrk-nowhere với $a = 2^{-\gamma}$ và $b = 2$ áp dụng được, vì $ab = 2^{1 - \gamma} > 1$. Nó được phát biểu cho $W_0(x) = \sum_{k \ge 0} a^k \cos(b^k \pi x)$, và $W(x) = W_0(2x) - \cos 2\pi x$. Vậy $W$ không có đạo hàm hữu hạn tại điểm nào. Kết quả của ta không nói gì về từng điểm riêng lẻ.
 :::
 
 ::: solution exr:hlp-riesz-products
-Cho $k_{j+1} \ge q k_j$. Lấy $m$ sao cho $Q = q^m$ thỏa mãn $\frac{1}{Q - 1} < 1 - \frac1q$. Chia các chỉ số thành $m$ lớp theo modulo $m$. Trong một lớp mỗi tần số ít nhất là $Q$ lần tần số đứng trước. Ta chứng minh $\sum_{j \in A} |a_j| \le 2 \lVert f \rVert_\infty$ với mỗi lớp $A$. Khi đó cả tổng không quá $2m \lVert f \rVert_\infty$.
+Cho $k_{j+1} \ge q k_j$. Lấy $m$ sao cho $Q = q^m$ thỏa mãn $\frac{1}{Q - 1} < 1 - \frac1q$. Chia các chỉ số thành $m$ lớp theo modulo $m$. Trong một lớp mỗi tần số gấp ít nhất $Q$ lần tần số đứng trước. Ta chứng minh $\sum_{j \in A} |a_j| \le 2 \lVert f \rVert_\infty$ với mỗi lớp $A$. Khi đó cả tổng không quá $2m \lVert f \rVert_\infty$.
 
 Cho $J$ là một phần hữu hạn của $A$. Với $j \in J$ đặt $\varepsilon_j = \frac{a_j}{|a_j|}$, hoặc $\varepsilon_j = 1$ nếu $a_j = 0$. Đặt
 $$ P = \prod_{j \in J} \big( 1 + \operatorname{Re}(\varepsilon_j e_{k_j}) \big) = \prod_{j \in J} \Big( 1 + \tfrac12 \varepsilon_j e_{k_j} + \tfrac12 \overline{\varepsilon_j} e_{-k_j} \Big) \ge 0 . $$
@@ -171,13 +171,13 @@ vì $P$ thực. Cho $J$ lớn dần tới $A$.
 :::
 
 ::: solution exr:hlp-best-constant
-Ta có thể thêm các số hạng với $a_j = 0$, nên cho $N \ge 2$. Viết $E$ cho trung bình trên $2^N$ vectơ dấu $\varepsilon$. Vectơ $(r_1, \dots, r_N)$ nhận mỗi vectơ dấu trên một tập có độ đo $2^{-N}$, nên $E \varphi = \int_0^1 |\sum a_j r_j| \, dt$ và $E \varphi^2 = \sigma^2$.
+Ta có thể thêm các số hạng với $a_j = 0$, nên giả sử $N \ge 2$. Viết $E$ cho trung bình trên $2^N$ vectơ dấu $\varepsilon$. Vectơ $(r_1, \dots, r_N)$ nhận mỗi vectơ dấu trên một tập có độ đo $2^{-N}$, nên $E \varphi = \int_0^1 |\sum a_j r_j| \, dt$ và $E \varphi^2 = \sigma^2$.
 
 *Một bất đẳng thức.* Tọa độ thứ $j$ của $\sum_i \varepsilon^i$ là $(N - 2) \varepsilon_j$. Theo bất đẳng thức tam giác
 $$ \sum_{i=1}^N \varphi(\varepsilon^i) \ge \Big| \sum_{j=1}^N a_j (N - 2) \varepsilon_j \Big| = (N - 2) \, \varphi(\varepsilon) . $$
 Đặt $L\varphi(\varepsilon) = \frac12 \sum_i \big( \varphi(\varepsilon) - \varphi(\varepsilon^i) \big)$. Ta đã chứng minh rằng $L\varphi \le \varphi$. Vì $\varphi \ge 0$, ta cũng có $E(\varphi \, L\varphi) \le E \varphi^2$.
 
-*Khai triển.* Với $A \subseteq \{1, \dots, N\}$ đặt $w_A(\varepsilon) = \prod_{i \in A} \varepsilon_i$. Các hàm này, gồm $2^N$ hàm, là trực chuẩn đối với $E$, nên $\varphi = \sum_A c_A w_A$ với $c_A = E(\varphi w_A)$. Việc đổi dấu thứ $i$ biến $w_A$ thành $-w_A$ nếu $i \in A$, và không thay đổi nó trong trường hợp ngược lại. Vậy $L w_A = |A| \, w_A$. Ta có $\varphi(-\varepsilon) = \varphi(\varepsilon)$, nên $c_A = 0$ nếu $|A|$ lẻ. Do đó $|A|$ nhỏ nhất khác $0$ là $2$, và
+*Khai triển.* Với $A \subseteq \{1, \dots, N\}$ đặt $w_A(\varepsilon) = \prod_{i \in A} \varepsilon_i$. Cả $2^N$ hàm này là trực chuẩn đối với $E$, nên $\varphi = \sum_A c_A w_A$ với $c_A = E(\varphi w_A)$. Việc đổi dấu thứ $i$ biến $w_A$ thành $-w_A$ nếu $i \in A$, và không thay đổi nó trong trường hợp ngược lại. Vậy $L w_A = |A| \, w_A$. Ta có $\varphi(-\varepsilon) = \varphi(\varepsilon)$, nên $c_A = 0$ nếu $|A|$ lẻ. Do đó $|A|$ nhỏ nhất khác $0$ là $2$, và
 $$ E \varphi^2 \ge E(\varphi \, L\varphi) = \sum_A |A| \, c_A^2 \ge 2 \sum_{A \ne \varnothing} c_A^2 = 2 \big( E\varphi^2 - (E\varphi)^2 \big) . $$
 Do đó $(E\varphi)^2 \ge \frac12 E\varphi^2$, tức là $\lVert F \rVert_1 \ge \frac{1}{\sqrt2} \sigma$. Với $a = (1, 1)$ hàm $|r_1 + r_2|$ có trung bình $1$ và $\sigma = \sqrt2$. Vậy không thể có hằng số nào lớn hơn.
 :::

@@ -69,12 +69,12 @@ Chứng minh rằng $A_1 = \frac{1}{\sqrt2}$ là hằng số tốt nhất cho $p
 ::: exercise exr:hlp-arbitrary-intervals {level=4 source=rubiodefrancia1985}
 Cho $I_j = [j, j + 1)$ với $j \in \mathbb{Z}$.
 
-1. Chứng minh @eq:hlp-rubio cho các khoảng này và $2 \le p < \infty$.
+1. Chứng minh @eq:hlp-rubio với các khoảng này và $2 \le p < \infty$.
 2. Chứng minh rằng @eq:hlp-rubio sai với các khoảng này và $1 < p < 2$.
 :::
 
 ::: exercise exr:hlp-compute {level=2 compute=true}
-Dùng @alg:hlp-pieces và @alg:hlp-exponent tính số mũ của các hàm $|\sin \pi x|^{3/4}$, $|\sin \pi x|^{3/2}$ và $\sum_{j=1}^{15} 2^{-j/4} \cos(2\pi 2^j x)$, cùng với sai số chuẩn của phép khớp. Với hàm nào trong ba hàm thì số mũ nói được nhiều hơn lớp Hölder?
+Dùng @alg:hlp-pieces và @alg:hlp-exponent để tính số mũ của các hàm $|\sin \pi x|^{3/4}$, $|\sin \pi x|^{3/2}$ và $\sum_{j=1}^{15} 2^{-j/4} \cos(2\pi 2^j x)$, cùng với sai số chuẩn của phép khớp. Với hàm nào trong ba hàm thì số mũ nói được nhiều hơn lớp Hölder?
 :::
 
 ::: exercise exr:hlp-lean {level=2 lean=true}
