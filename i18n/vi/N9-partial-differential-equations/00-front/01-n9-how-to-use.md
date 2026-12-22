@@ -34,7 +34,7 @@ Khi học xong cuốn sách, bạn có thể:
 - viết các hàm Green của một nửa không gian và của một hình cầu, và giải bài toán Dirichlet trong một hình cầu;
 - giải bài toán Cauchy cho phương trình truyền nhiệt, và nói vì sao tính duy nhất cần một điều kiện về độ tăng của nghiệm;
 - giải phương trình sóng trong số chiều 1, 2 và 3, và giải thích vì sao một âm thanh trong $\mathbb{R}^3$ kết thúc dứt khoát;
-- khai triển nghiệm theo các hàm riêng trên hình chữ nhật, hình tròn và hình cầu, rồi chứng minh định luật Weyl cho các trị riêng của một tập mở bị chặn;
+- khai triển nghiệm theo các hàm riêng trên hình chữ nhật, hình tròn và hình cầu, rồi chứng minh luật Weyl cho các trị riêng của một tập mở bị chặn;
 - chứng minh tính duy nhất và tốc độ lan truyền hữu hạn bằng năng lượng;
 - giải một phương trình Hamilton-Jacobi bằng công thức Hopf-Lax, và một luật bảo toàn vô hướng có sóng xung kích;
 - tìm nghiệm cơ bản bằng biến đổi Fourier.
@@ -101,7 +101,7 @@ không có thừa số phía trước. Vậy biến đổi của $\Delta f$ là 
 
 Phần I, Chương 1 và 2, đi những bước đầu tiên. Chương 1 rút ra các phương trình mẫu từ các định luật cân bằng, phân loại các phương trình cấp hai, và chứng minh định lý Cauchy-Kovalevskaya cho dữ kiện giải tích. Chương 2 giải các phương trình cấp một bằng cách đi theo các đường cong đặc trưng của chúng. Phần II, Chương 3 đến 6, nói về ba phương trình mẫu. Chương 3 chứng minh tính chất giá trị trung bình và nguyên lý cực đại cho các hàm điều hòa. Chương 4 tìm các hàm Green, chứng minh công thức Poisson và giải bài toán Dirichlet bằng phương pháp Perron. Chương 5 nghiên cứu phương trình truyền nhiệt với nhân của nó, nguyên lý cực đại của nó và các giới hạn của tính duy nhất. Chương 6 giải phương trình sóng trong số chiều 1, 2 và 3.
 
-Phần III, Chương 7 và 8, nói về các miền có biên. Chương 7 tách biến, gặp các hàm Bessel và các hàm điều hòa cầu, và chứng minh định luật Weyl. Chương 8 chứng minh tính duy nhất, sự tắt dần và tốc độ hữu hạn bằng cùng một phương pháp, tích phân năng lượng. Phần IV, Chương 9 đến 11, nói về các phương trình phi tuyến và các phép biến đổi. Chương 9 nghiên cứu phương trình Hamilton-Jacobi và công thức Hopf-Lax. Chương 10 nghiên cứu các luật bảo toàn, nơi nghiệm có bước nhảy và một điều kiện entropy chọn ra nghiệm đúng. Chương 11 trở lại các phương trình tuyến tính với biến đổi Fourier, và chứng minh rằng mọi phương trình tuyến tính hệ số hằng đều có một nghiệm cơ bản.
+Phần III, Chương 7 và 8, nói về các miền có biên. Chương 7 tách biến, gặp các hàm Bessel và các hàm điều hòa cầu, và chứng minh luật Weyl. Chương 8 chứng minh tính duy nhất, sự tắt dần và tốc độ hữu hạn bằng cùng một phương pháp, tích phân năng lượng. Phần IV, Chương 9 đến 11, nói về các phương trình phi tuyến và các phép biến đổi. Chương 9 nghiên cứu phương trình Hamilton-Jacobi và công thức Hopf-Lax. Chương 10 nghiên cứu các luật bảo toàn, nơi nghiệm có bước nhảy và một điều kiện entropy chọn ra nghiệm đúng. Chương 11 trở lại các phương trình tuyến tính với biến đổi Fourier, và chứng minh rằng mọi phương trình tuyến tính hệ số hằng đều có một nghiệm cơ bản.
 
 ## Các lộ trình đọc
 

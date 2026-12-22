@@ -102,7 +102,7 @@ Du Bois-Reymond đã tìm ra một hàm liên tục có chuỗi Fourier phân k�
 :::
 
 ::: exercise exr:fejr-gibbs-compute {level=2 compute=true}
-Dùng @alg:fejr-gibbs để tính giá trị lớn nhất của $S_N w$ trên $(0, \pi)$ với $N = 9$, $99$ và $999$, và điểm đạt giá trị đó. Kiểm tra các giá trị $1.18233$, $1.17901$ và $1.17898$ và các điểm $\frac{\pi}{N + 1}$. Sau đó tính $\frac{2}{\pi} \operatorname{Si}(\pi)$ bằng quy tắc Simpson, và ước lượng các đỉnh tiến tới giá trị đó nhanh đến mức nào.
+Dùng @alg:fejr-gibbs để tính giá trị lớn nhất của $S_N w$ trên $(0, \pi)$ với $N = 9$, $99$ và $999$, và điểm đạt giá trị đó. Kiểm tra các giá trị $1.18233$, $1.17901$ và $1.17898$ và các điểm $\frac{\pi}{N + 1}$. Sau đó tính $\frac{2}{\pi} \operatorname{Si}(\pi)$ bằng công thức Simpson, và ước lượng các đỉnh tiến tới giá trị đó nhanh đến mức nào.
 :::
 
 ::: exercise exr:fejr-lean-summable {level=2 lean=true}

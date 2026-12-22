@@ -165,7 +165,7 @@ Cho $g = 0$ ngoài $I$ và $G_1(x) = \int_a^x g$, một hàm liên tục. Tích 
 :::
 
 ::: solution exr:lcvx-rates
-1. Các giá trị, tính bằng quy tắc Simpson với độ chính xác kép, là:
+1. Các giá trị, tính bằng công thức Simpson với độ chính xác kép, là:
 
 | $n$ | $a_n$ | $a_n - 1/e$ | $n^2 (a_n - 1/e)$ |
 | --- | --- | --- | --- |
@@ -175,7 +175,7 @@ Cho $g = 0$ ngoài $I$ và $G_1(x) = \int_a^x g$, một hàm liên tục. Tích 
 
 Vì $\psi$ chẵn, $\psi(x) = \psi(0) + \frac12 \psi''(0) x^2 + O(x^4)$, và $a_n = \psi(0) + \psi''(0)/(6 n^2) + O(n^{-4})$. Với $\psi''(0) = -2/e$, hằng số là $-1/(3 e) = -0.122626$. Hệ số góc của $\log |a_n - 1/e|$ theo $\log n$ giữa $n = 10$ và $n = 1000$ là $-2.0007$.
 
-2. $\psi$ chẵn và $\sin(n x)$ lẻ, nên $\int \psi(x) \sin(n x) \, dx = 0$ với mọi $n$. Tích $x \psi(x) \sin(n x)$ chẵn, nên nó cho một phép thử khác không. Các giá trị, tính bằng quy tắc hình thang, là:
+2. $\psi$ chẵn và $\sin(n x)$ lẻ, nên $\int \psi(x) \sin(n x) \, dx = 0$ với mọi $n$. Tích $x \psi(x) \sin(n x)$ chẵn, nên nó cho một phép thử khác không. Các giá trị, tính bằng công thức hình thang, là:
 
 | $n$ | $b_n$ | $k_n$ |
 | --- | --- | --- |

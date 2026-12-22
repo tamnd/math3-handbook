@@ -88,7 +88,7 @@ Cho $f$ và $g$ thuộc lớp $C^2$ trên một tập mở của $\mathbb{R}^n$,
 1. Cho $\boldsymbol{\gamma}$ là một đường cong $C^2$ nhận giá trị trong $\{g = c\}$, với $\boldsymbol{\gamma}(0) = \mathbf{a}$ và $\boldsymbol{\gamma}'(0) = \mathbf{v}$. Chứng minh rằng
 $$ \frac{d^2}{dt^2} f(\boldsymbol{\gamma}(t)) \Big|_{t=0} = \mathbf{v} \cdot H_L(\mathbf{a}) \, \mathbf{v} , $$
 trong đó $H_L$ là ma trận Hesse (@def:hessian) của $L$ như một hàm của $\mathbf{x}$, với $\lambda$ cố định. Hãy lấy đạo hàm hai lần cả đẳng thức $g(\boldsymbol{\gamma}(t)) = c$.
-2. Suy ra rằng nếu $\mathbf{v} \cdot H_L(\mathbf{a}) \mathbf{v} < 0$, thì $f(\boldsymbol{\gamma}(t))$ có cực đại địa phương chặt tại $t = 0$.
+2. Suy ra rằng nếu $\mathbf{v} \cdot H_L(\mathbf{a}) \mathbf{v} < 0$, thì $f(\boldsymbol{\gamma}(t))$ có cực đại địa phương ngặt tại $t = 0$.
 3. Kiểm tra phần 1 với $f = xy$ và $g = x^2 + y^2 = 2$ tại $(1, 1)$, với $\boldsymbol{\gamma}(t) = \big(\sqrt2 \cos(\pi/4 + t), \sqrt2 \sin(\pi/4 + t)\big)$.
 :::
 

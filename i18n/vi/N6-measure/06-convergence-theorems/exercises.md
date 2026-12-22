@@ -31,7 +31,7 @@ Cho $F(t) = \int_0^\infty e^{-t x^2} \, dx = \frac12 \sqrt{\pi / t}$ với $t > 
 :::
 
 ::: exercise exr:mct-fatou-strict {level=2}
-Cho $f_n = 1 + \mathbf{1}_{[0, 1/2]}$ khi $n$ chẵn và $f_n = 1 + \mathbf{1}_{(1/2, 1]}$ khi $n$ lẻ, trên $[0, 1]$. Tìm $\liminf_n f_n$, và chứng minh rằng bất đẳng thức Fatou là chặt. Có dãy $f_n \ge 0$ nào với $\int \liminf_n f_n = 1$ và $\liminf_n \int f_n = \infty$ không?
+Cho $f_n = 1 + \mathbf{1}_{[0, 1/2]}$ khi $n$ chẵn và $f_n = 1 + \mathbf{1}_{(1/2, 1]}$ khi $n$ lẻ, trên $[0, 1]$. Tìm $\liminf_n f_n$, và chứng minh rằng bất đẳng thức Fatou là ngặt. Có dãy $f_n \ge 0$ nào với $\int \liminf_n f_n = 1$ và $\liminf_n \int f_n = \infty$ không?
 :::
 
 ::: exercise exr:mct-density-chain {level=2}

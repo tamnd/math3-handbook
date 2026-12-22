@@ -22,6 +22,6 @@ Tập G4 Đa tạp định nghĩa các dạng trên đa tạp, chứng minh đ�
 
 ## Sách khác
 
-[@spivak1965, Chapter 4] là nguồn của @sec:df-stokes-cubes: sách định nghĩa các hình lập phương kỳ dị, các xích và biên của chúng, và chứng minh định lý Stokes cho các xích với cùng các bước. Sách cũng chứng minh bổ đề Poincaré bằng toán tử nón. [@munkres1991] phát triển các dạng trên $\mathbb{R}^n$ bằng các tenxơ thay phiên trước khi chuyển sang đa tạp. [@hubbard2015, Chapter 6] định nghĩa các dạng như các hàm của hình bình hành và liên hệ chúng với công, thông lượng và khối lượng, như trong @eq:df-grad-curl-div.
+[@spivak1965, Chapter 4] là nguồn của @sec:df-stokes-cubes: sách định nghĩa các hình lập phương kỳ dị, các xích và biên của chúng, và chứng minh định lý Stokes cho các xích với cùng các bước. Sách cũng chứng minh bổ đề Poincaré bằng toán tử nón. [@munkres1991] phát triển các dạng trên $\mathbb{R}^n$ bằng các tensor thay phiên trước khi chuyển sang đa tạp. [@hubbard2015, Chapter 6] định nghĩa các dạng như các hàm của hình bình hành và liên hệ chúng với công, thông lượng và khối lượng, như trong @eq:df-grad-curl-div.
 
 Trong Mathlib, một $k$-dạng trên một không gian định chuẩn $E$ là một ánh xạ `E → E [⋀^Fin k]→L[𝕜] F`, và đạo hàm ngoài là `extDeriv`. Bổ đề `extDeriv_extDeriv` là @thm:d-squared-zero, và `extDeriv_pullback` là @thm:pullback-commutes-d [@mathlib2026]. Với các 1-dạng trên một tập lồi, bổ đề Poincaré là `Convex.exists_forall_hasFDerivAt_of_fderiv_symmetric`.

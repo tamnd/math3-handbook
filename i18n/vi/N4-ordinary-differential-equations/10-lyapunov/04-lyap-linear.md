@@ -14,7 +14,7 @@ có các trị riêng $-1$ và $-2$. Mọi nghiệm đều dần tới $\mathbf{
 
 Cho $P$ là một [[symmetric-matrix|ma trận đối xứng]] thực và $V(\mathbf{x}) = \mathbf{x}^{\mathsf T} P \mathbf{x}$. Dọc theo các nghiệm của $\mathbf{x}' = A\mathbf{x}$,
 $$ \dot V(\mathbf{x}) = (A\mathbf{x})^{\mathsf T} P \mathbf{x} + \mathbf{x}^{\mathsf T} P A \mathbf{x} = \mathbf{x}^{\mathsf T} \big( A^{\mathsf T} P + P A \big) \mathbf{x} . $$
-Vậy $V$ là một hàm Lyapunov chặt tại $\mathbf{0}$ trên $\mathbb{R}^n$ khi $P$ [[positive-definite|xác định dương]] và $A^{\mathsf T} P + PA$ xác định âm. Điều này dẫn ta tới việc cho trước vế phải. Với một ma trận đối xứng $Q$ cỡ $n \times n$, phương trình tuyến tính
+Vậy $V$ là một hàm Lyapunov ngặt tại $\mathbf{0}$ trên $\mathbb{R}^n$ khi $P$ [[positive-definite|xác định dương]] và $A^{\mathsf T} P + PA$ xác định âm. Điều này dẫn ta tới việc cho trước vế phải. Với một ma trận đối xứng $Q$ cỡ $n \times n$, phương trình tuyến tính
 $$ A^{\mathsf T} P + P A = -Q $$ {#eq:lyap-equation}
 với ẩn là ma trận $P$ được gọi là **phương trình Lyapunov** của $A$ và $Q$. Nếu $P$ là nghiệm thì $P^{\mathsf T}$ cũng vậy, vì $Q$ đối xứng.
 
@@ -64,7 +64,7 @@ Bước từ 3 suy ra 1 nói nhiều hơn: chỉ một ma trận xác định d�
 Phương trình Lyapunov cho một chứng minh thứ hai của định lý của Chương 9 về các điểm cân bằng hút, với một hàm Lyapunov tường minh. Ta viết $\lVert P \rVert$ cho [[operator-norm|chuẩn toán tử]].
 
 ::: corollary cor:lyap-linearization (Một hàm Lyapunov bậc hai từ tuyến tính hóa)
-Cho $\mathbf{f}$ thuộc lớp $C^1$ trên tập mở $W \subseteq \mathbb{R}^n$, cho $\mathbf{p} \in W$ là một điểm cân bằng, và giả sử mọi trị riêng của $A = D\mathbf{f}(\mathbf{p})$ có phần thực âm. Cho $P$ là nghiệm của $A^{\mathsf T} P + PA = -I$. Khi đó $V(\mathbf{x}) = (\mathbf{x} - \mathbf{p})^{\mathsf T} P (\mathbf{x} - \mathbf{p})$ là một hàm Lyapunov chặt của $\mathbf{f}$ trên một hình cầu $B_\rho$ nào đó tâm $\mathbf{p}$, và $\mathbf{p}$ ổn định tiệm cận.
+Cho $\mathbf{f}$ thuộc lớp $C^1$ trên tập mở $W \subseteq \mathbb{R}^n$, cho $\mathbf{p} \in W$ là một điểm cân bằng, và giả sử mọi trị riêng của $A = D\mathbf{f}(\mathbf{p})$ có phần thực âm. Cho $P$ là nghiệm của $A^{\mathsf T} P + PA = -I$. Khi đó $V(\mathbf{x}) = (\mathbf{x} - \mathbf{p})^{\mathsf T} P (\mathbf{x} - \mathbf{p})$ là một hàm Lyapunov ngặt của $\mathbf{f}$ trên một hình cầu $B_\rho$ nào đó tâm $\mathbf{p}$, và $\mathbf{p}$ ổn định tiệm cận.
 :::
 
 ::: proof

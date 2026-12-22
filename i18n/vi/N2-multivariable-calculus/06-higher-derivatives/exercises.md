@@ -118,4 +118,4 @@ Cho $U \subseteq \mathbb{R}^n$ mở và bị chặn, $\overline U$ là bao đón
 - Ma trận Hesse là ma trận Jacobi của gradient. Mỗi hàng của nó cho bạn biết điều gì về trường gradient?
 - Định lý Schwarz đòi hỏi tính liên tục của các đạo hàm riêng hỗn hợp. Ví dụ của Peano có các đạo hàm riêng cấp một liên tục. Vì sao điều đó chưa đủ?
 - Công thức Taylor trong $\mathbb{R}^n$ đến từ công thức Taylor một biến dọc theo một đoạn thẳng. Những kết quả nào của chương này đến từ N1 theo cùng cách đó, và những kết quả nào cần nhiều hơn một hướng cùng một lúc?
-- Công thức năm điểm biến toán tử Laplace thành hiệu giữa một giá trị và trung bình của các điểm lân cận. Hình ảnh này giải thích thế nào việc một hàm điều hòa không có cực đại chặt bên trong miền xác định của nó?
+- Công thức năm điểm biến toán tử Laplace thành hiệu giữa một giá trị và trung bình của các điểm lân cận. Hình ảnh này giải thích thế nào việc một hàm điều hòa không có cực đại ngặt bên trong miền xác định của nó?

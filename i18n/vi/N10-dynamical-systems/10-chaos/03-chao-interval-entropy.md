@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Với một ánh xạ của một khoảng, entropy có thể đọc ra từ đồ thị của các bước lặp. Cho $f$ liên tục trên $[0, 1]$. Nó đơn điệu từng khúc nếu có các điểm $0 = c_0 < c_1 < \cdots < c_\ell = 1$ sao cho $f$ đơn điệu chặt trên mỗi $[c_{i-1}, c_i]$. Số $\ell$ nhỏ nhất như vậy là **số khúc** $\ell(f)$, và các khoảng đó là các khúc của $f$. @fig:chao-laps chỉ ra các bước lặp của ánh xạ logistic tại $\mu = 3.83$, với các số khúc $2, 4, 8, 14$.
+Với một ánh xạ của một khoảng, entropy có thể đọc ra từ đồ thị của các bước lặp. Cho $f$ liên tục trên $[0, 1]$. Nó đơn điệu từng khúc nếu có các điểm $0 = c_0 < c_1 < \cdots < c_\ell = 1$ sao cho $f$ đơn điệu ngặt trên mỗi $[c_{i-1}, c_i]$. Số $\ell$ nhỏ nhất như vậy là **số khúc** $\ell(f)$, và các khoảng đó là các khúc của $f$. @fig:chao-laps chỉ ra các bước lặp của ánh xạ logistic tại $\mu = 3.83$, với các số khúc $2, 4, 8, 14$.
 
 ::: figure fig:chao-laps {fig=n10-chao-laps panels=4 width=1.0}
 Đồ thị của $f, f^2, f^3, f^4$ với $f(x) = 3.83\, x(1 - x)$ trên $[0, 1]$, cùng đường chéo nét đứt, và các số khúc của chúng. Các bướu của $f^4$ có độ cao không đều. Một số khúc của $f^3$ có ảnh không chứa điểm ngoặt $\frac12$, nên $f^4$ không gấp chúng, và nó có $14$ khúc thay vì $16$.

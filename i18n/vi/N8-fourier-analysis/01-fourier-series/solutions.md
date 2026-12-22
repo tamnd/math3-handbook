@@ -145,7 +145,7 @@ Giá trị này bằng $0$ với $n$ chẵn. Với $n$ lẻ, $z \ne 1$ và $z^{M
 $$ \frac{1 + z}{1 - z} = \frac{e^{i\alpha/2} + e^{-i\alpha/2}}{e^{i\alpha/2} - e^{-i\alpha/2}} = -i \cot \frac{\alpha}{2} , $$
 nên $c_n = -\frac{2i}{M} \cot \frac{\pi n}{M}$. Sóng vuông có $\hat f(n) = 2/(\pi i n) = -2i/(\pi n)$.
 2. Với $x = \pi n/M$, $\frac{2}{M} \cot x = \frac{2}{\pi n} - \frac{2\pi n}{3 M^2} + O(n^3/M^4)$. Vậy $c_n - \hat f(n) = \frac{2\pi i n}{3 M^2} + O(n^3/M^4)$, có độ lớn khoảng $2\pi |n| / (3 M^2)$.
-3. Phép kiểm thử tìm được sai số lớn nhất $9.8 \cdot 10^{-5}$ tại $n = \pm 49$, số lẻ lớn nhất có $|n| \le 50$. Phần 2 cho $2\pi \cdot 49 / (3 \cdot 1024^2) \approx 9.79 \cdot 10^{-5}$. Sai số tăng tuyến tính theo $n$, đó là độ lệch của quy tắc hình thang tại một bước nhảy.
+3. Phép kiểm thử tìm được sai số lớn nhất $9.8 \cdot 10^{-5}$ tại $n = \pm 49$, số lẻ lớn nhất có $|n| \le 50$. Phần 2 cho $2\pi \cdot 49 / (3 \cdot 1024^2) \approx 9.79 \cdot 10^{-5}$. Sai số tăng tuyến tính theo $n$, đó là độ lệch của công thức hình thang tại một bước nhảy.
 :::
 
 ::: solution exr:fser-riemann-lebesgue-translation

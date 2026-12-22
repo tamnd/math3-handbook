@@ -34,7 +34,7 @@ Cho $l \ge 0$ là một số nguyên, và đặt $\mathcal{P}_{-1} = \mathcal{P}
 ::: proof
 *Phần 1.* Theo @cor:sw-several-variables, hệ quả của định lý Stone-Weierstrass, có một đa thức $p$ với $|g - p| < \varepsilon$ trên $S$. Tách $p$ thành các phần thuần nhất. Phần 1 của @prop:psv-dimension, dùng đi dùng lại, viết một phần bậc $l$ thành $q_l + r^2 q_{l-2} + r^4 q_{l-4} + \cdots$ với $q_i \in \mathcal{H}_i$. Trên $S$ ta có $r = 1$, nên ở đó phần này bằng $q_l + q_{l-2} + \cdots$, một tổng các hàm điều hòa cầu.
 
-*Phần 2.* Hệ này trực chuẩn theo phần 3 của @prop:psv-dimension. Theo phần 1, nó đầy đủ nếu các hàm liên tục trù mật trong $L^2(S)$. Cho $f \in L^2(S)$ và đặt $F(x) = f(x/r)$ trên vỏ cầu $1 < r < 2$. Khi đó $F$ khả tích bình phương. Theo @thm:lsp-dense, có một hàm liên tục $h$ với
+*Phần 2.* Hệ này trực chuẩn theo phần 3 của @prop:psv-dimension. Theo phần 1, nó đầy đủ nếu các hàm liên tục trù mật trong $L^2(S)$. Cho $f \in L^2(S)$ và đặt $F(x) = f(x/r)$ trên vỏ cầu $1 < r < 2$. Khi đó $F$ bình phương khả tích. Theo @thm:lsp-dense, có một hàm liên tục $h$ với
 $$ \varepsilon > \int_{1 < r < 2} |F - h|^2 \, dx = \int_1^2 r^2 \int_S |f(\omega) - h(r\omega)|^2 \, dS(\omega) \, dr . $$
 Vậy với một $r \in (1, 2)$ nào đó, tích phân bên trong nhỏ hơn $\varepsilon$, và $h(r\omega)$ là một hàm liên tục gần $f$.
 :::

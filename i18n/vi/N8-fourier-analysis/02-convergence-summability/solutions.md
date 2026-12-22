@@ -136,7 +136,7 @@ $s_N - \sum_n a_n r^n = \sum_{n \le N} a_n (1 - r^n) - \sum_{n > N} a_n r^n$. V�
 :::
 
 ::: solution exr:fejr-gibbs-compute
-Chương trình của @alg:fejr-gibbs cho các đỉnh $1.18233$, $1.17901$ và $1.17898$, tại các điểm lệch không quá $10^{-12}$ so với $\frac{\pi}{N + 1}$, đúng như phần 2 của @thm:fejr-gibbs dự đoán. Quy tắc Simpson cho $\operatorname{Si}(\pi) = 1.85194$ và $\frac{2}{\pi} \operatorname{Si}(\pi) = 1.17898$. Hiệu giữa các đỉnh và giới hạn, nhân với $(N + 1)^2$, gần bằng $\frac13$ với $N = 99$ và $999$. Vậy các đỉnh tiến tới giới hạn như $\frac{1}{3 (N + 1)^2}$, và $N = 999$ đã cho năm chữ số đúng.
+Chương trình của @alg:fejr-gibbs cho các đỉnh $1.18233$, $1.17901$ và $1.17898$, tại các điểm lệch không quá $10^{-12}$ so với $\frac{\pi}{N + 1}$, đúng như phần 2 của @thm:fejr-gibbs dự đoán. Công thức Simpson cho $\operatorname{Si}(\pi) = 1.85194$ và $\frac{2}{\pi} \operatorname{Si}(\pi) = 1.17898$. Hiệu giữa các đỉnh và giới hạn, nhân với $(N + 1)^2$, gần bằng $\frac13$ với $N = 99$ và $999$. Vậy các đỉnh tiến tới giới hạn như $\frac{1}{3 (N + 1)^2}$, và $N = 999$ đã cho năm chữ số đúng.
 :::
 
 ::: solution exr:fejr-lean-summable

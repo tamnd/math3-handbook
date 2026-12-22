@@ -134,5 +134,5 @@ dần tới vô cùng cùng với $m$, giống như chuỗi điều hòa. Vậy 
 
 ::: check chk:cur-arc-length
 1. Tìm độ dài của đường cong $(e^t\cos t, e^t\sin t)$ với $0 \le t \le 1$.
-2. Chứng minh rằng $\ell(\boldsymbol{\gamma}, P) \le L(\boldsymbol{\gamma})$ là một đẳng thức với mỗi $P$ nếu $\boldsymbol{\gamma}$ là một đoạn thẳng, và cho một đường cong mà bất đẳng thức là chặt với $P = \{a, b\}$.
+2. Chứng minh rằng $\ell(\boldsymbol{\gamma}, P) \le L(\boldsymbol{\gamma})$ là một đẳng thức với mỗi $P$ nếu $\boldsymbol{\gamma}$ là một đoạn thẳng, và cho một đường cong mà bất đẳng thức là ngặt với $P = \{a, b\}$.
 :::

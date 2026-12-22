@@ -33,7 +33,7 @@ Hệ $x' = -2x - 2xy$, $y' = -x^2 - 2y$ trên $\mathbb{R}^2$ có $\partial f / \
 
 ## Tiêu chuẩn của Bendixson và Dulac
 
-Cho $\Gamma$ là một quỹ đạo đóng và cho $R$ là $\Gamma$ cùng với phần trong của nó. Tại mỗi điểm của $\Gamma$, trường $\mathbf{f}$ là vận tốc của một nghiệm, nên nó tiếp xúc với $\Gamma$ và thành phần của nó theo pháp tuyến ngoài $\mathbf{n}$ bằng $0$. Theo định lý Green ở dạng thông lượng (@prop:green-flux-form)
+Cho $\Gamma$ là một quỹ đạo đóng và cho $R$ là $\Gamma$ cùng với phần trong của nó. Tại mỗi điểm của $\Gamma$, trường $\mathbf{f}$ là vận tốc của một nghiệm, nên nó tiếp xúc với $\Gamma$ và thành phần của nó theo pháp tuyến hướng ra ngoài $\mathbf{n}$ bằng $0$. Theo định lý Green ở dạng thông lượng (@prop:green-flux-form)
 $$ \iint_R \operatorname{div} \mathbf{f} \, dA = \int_\Gamma \mathbf{f} \cdot \mathbf{n} \, ds = 0 . $$ {#eq:phpl-flux-zero}
 Vậy $\operatorname{div} \mathbf{f} = \partial f / \partial x + \partial g / \partial y$ không thể dương trên toàn bộ $R$, cũng không thể âm trên toàn bộ miền đó. Dulac nhận thấy rằng các quỹ đạo không thay đổi khi trường được nhân với một hàm dương, còn độ phân kỳ thì thay đổi.
 

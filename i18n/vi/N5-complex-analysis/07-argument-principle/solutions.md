@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:argp-rouche
 1. Trên $|z| = 1$, $|z^4 + 3| \le 4 < 6 = |6z|$, nên đa thức có số không điểm trong $\mathbb{D}$ bằng số không điểm của $6z$, tức là một. Trên $|z| = 2$, $|6z + 3| \le 15 < 16 = |z^4|$, nên nó có bốn không điểm trong $D(0, 2)$.
 2. Trên $|z| = 1$, $|z^6 + z - 1| \le 3 < 5 = |{-5z^4}|$. Vậy có bốn không điểm trong $\mathbb{D}$.
-3. Với $f(z) = z$ và $g(z) = 2z$, $|f - g| = 1 = |f|$ trên đường tròn, nên bất đẳng thức chặt không đúng. Khi đổi vai trò, $|g - f| = 1 < 2 = |g|$, và định lý áp dụng được. Cả hai hàm đều có một không điểm trong $\mathbb{D}$.
+3. Với $f(z) = z$ và $g(z) = 2z$, $|f - g| = 1 = |f|$ trên đường tròn, nên bất đẳng thức ngặt không đúng. Khi đổi vai trò, $|g - f| = 1 < 2 = |g|$, và định lý áp dụng được. Cả hai hàm đều có một không điểm trong $\mathbb{D}$.
 :::
 
 ::: answer chk:argp-open-mapping
@@ -71,7 +71,7 @@ Với $\cos(\pi z)$, $f'/f = -\pi \tan(\pi z)$. Nó có các cực điểm đơn
 :::
 
 ::: solution exr:argp-quintic
-Trên $|z| = 1/2$, $|z^5 + 1| \le 1 + 1/32 < 7.5 = |15 z|$, nên có một không điểm trong $D(0, 1/2)$. Trên $|z| = 3/2$, $|z^5 + 1| \le 7.6 + 1 < 22.5 = |15 z|$, nên có một không điểm trong $D(0, 3/2)$. Trên $|z| = 2$, $|15 z + 1| \le 31 < 32 = |z^5|$, nên cả năm không điểm nằm trong $D(0, 2)$. Không có không điểm nào nằm trên ba đường tròn, vì các bất đẳng thức là chặt. Vậy bốn không điểm nằm trong hình vành khăn $3/2 < |z| < 2$. Môđun của chúng là $1.96$ và $1.98$, mỗi giá trị hai lần.
+Trên $|z| = 1/2$, $|z^5 + 1| \le 1 + 1/32 < 7.5 = |15 z|$, nên có một không điểm trong $D(0, 1/2)$. Trên $|z| = 3/2$, $|z^5 + 1| \le 7.6 + 1 < 22.5 = |15 z|$, nên có một không điểm trong $D(0, 3/2)$. Trên $|z| = 2$, $|15 z + 1| \le 31 < 32 = |z^5|$, nên cả năm không điểm nằm trong $D(0, 2)$. Không có không điểm nào nằm trên ba đường tròn, vì các bất đẳng thức là ngặt. Vậy bốn không điểm nằm trong hình vành khăn $3/2 < |z| < 2$. Môđun của chúng là $1.96$ và $1.98$, mỗi giá trị hai lần.
 :::
 
 ::: solution exr:argp-exp-power

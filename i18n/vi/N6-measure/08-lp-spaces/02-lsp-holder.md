@@ -23,7 +23,7 @@ với dấu bằng xảy ra đúng khi $b = a^{p - 1}$.
 :::
 
 ::: proof
-Các diện tích là $\int_0^a x^{p - 1} \, dx = \frac{a^p}{p}$ và $\int_0^b y^{q - 1} \, dy = \frac{b^q}{q}$. Mỗi điểm $(x, y)$ của hình chữ nhật $[0, a] \times [0, b]$ hoặc có $y \le x^{p - 1}$, nên nằm dưới đường cong, hoặc có $y > x^{p - 1}$, nghĩa là $x < y^{q - 1}$, nên nằm bên trái đường cong. Do đó $ab \le \frac{a^p}{p} + \frac{b^q}{q}$. Hai miền chỉ gặp nhau trên đường cong, vốn có diện tích $0$, nên hiệu của hai vế là diện tích các phần của hai miền nằm ngoài hình chữ nhật. Nếu $b = a^{p - 1}$, đường cong đi qua góc $(a, b)$. Khi đó miền dưới đường cong nằm dưới độ cao $b$, và miền bên trái đường cong nằm bên trái $x = a$, nên hiệu bằng $0$. Nếu $b < a^{p - 1}$, thì $b^{q - 1} < a$, và miền dưới đường cong chứa các điểm với $b^{q - 1} < x < a$ và $b < y < x^{p - 1}$. Tập này có diện tích dương và nằm phía trên hình chữ nhật. Nếu $b > a^{p - 1}$, miền bên trái đường cong theo cùng cách chứa một tập có diện tích dương nằm bên phải hình chữ nhật. Trong cả hai trường hợp bất đẳng thức là chặt.
+Các diện tích là $\int_0^a x^{p - 1} \, dx = \frac{a^p}{p}$ và $\int_0^b y^{q - 1} \, dy = \frac{b^q}{q}$. Mỗi điểm $(x, y)$ của hình chữ nhật $[0, a] \times [0, b]$ hoặc có $y \le x^{p - 1}$, nên nằm dưới đường cong, hoặc có $y > x^{p - 1}$, nghĩa là $x < y^{q - 1}$, nên nằm bên trái đường cong. Do đó $ab \le \frac{a^p}{p} + \frac{b^q}{q}$. Hai miền chỉ gặp nhau trên đường cong, vốn có diện tích $0$, nên hiệu của hai vế là diện tích các phần của hai miền nằm ngoài hình chữ nhật. Nếu $b = a^{p - 1}$, đường cong đi qua góc $(a, b)$. Khi đó miền dưới đường cong nằm dưới độ cao $b$, và miền bên trái đường cong nằm bên trái $x = a$, nên hiệu bằng $0$. Nếu $b < a^{p - 1}$, thì $b^{q - 1} < a$, và miền dưới đường cong chứa các điểm với $b^{q - 1} < x < a$ và $b < y < x^{p - 1}$. Tập này có diện tích dương và nằm phía trên hình chữ nhật. Nếu $b > a^{p - 1}$, miền bên trái đường cong theo cùng cách chứa một tập có diện tích dương nằm bên phải hình chữ nhật. Trong cả hai trường hợp bất đẳng thức là ngặt.
 :::
 
 ## Bất đẳng thức Hölder
@@ -42,7 +42,7 @@ $$ \int F G \, d\mu \le \frac1p \int F^p \, d\mu + \frac1q \int G^q \, d\mu = 1 
 và suy ra @eq:lsp-holder. Dấu bằng xảy ra đúng khi hàm $\frac{F^p}{p} + \frac{G^q}{q} - F G \ge 0$ có tích phân $0$, nên nó bằng $0$ hầu khắp nơi. Theo @prop:lsp-young-ab điều này nghĩa là $G = F^{p - 1}$, tức là $G^q = F^p$, hầu khắp nơi.
 :::
 
-Đây là **bất đẳng thức Hölder**. Với $p = q = 2$ nó là bất đẳng thức Cauchy-Schwarz $\int |f g| \le \lVert f \rVert_2 \lVert g \rVert_2$. Trong ví dụ trên, $g / f = x$ không là hằng số, nên bất đẳng thức là chặt.
+Đây là **bất đẳng thức Hölder**. Với $p = q = 2$ nó là bất đẳng thức Cauchy-Schwarz $\int |f g| \le \lVert f \rVert_2 \lVert g \rVert_2$. Trong ví dụ trên, $g / f = x$ không là hằng số, nên bất đẳng thức là ngặt.
 
 ## Bất đẳng thức Minkowski
 

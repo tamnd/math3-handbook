@@ -126,7 +126,7 @@ Một ánh xạ tuyến tính bị chặn $V \to \mathbb{R}$ là một phiếm h
 :::
 
 ::: exercise exr:nsp-parallelogram {level=4 source=jordanvonneumann1935}
-Một chuẩn đến từ một tích vô hướng khi $\lVert x \rVert^2 = \langle x, x \rangle$ với một dạng song tuyến tính đối xứng $\langle \cdot, \cdot \rangle$ có $\langle x, x \rangle > 0$ với $x \ne 0$. Jordan và von Neumann đã chứng minh năm 1935 rằng điều này xảy ra khi và chỉ khi chuẩn thỏa mãn luật hình bình hành
+Một chuẩn đến từ một tích vô hướng khi $\lVert x \rVert^2 = \langle x, x \rangle$ với một dạng song tuyến tính đối xứng $\langle \cdot, \cdot \rangle$ có $\langle x, x \rangle > 0$ với $x \ne 0$. Jordan và von Neumann đã chứng minh năm 1935 rằng điều này xảy ra khi và chỉ khi chuẩn thỏa mãn đẳng thức hình bình hành
 $$ \lVert x + y \rVert^2 + \lVert x - y \rVert^2 = 2 \lVert x \rVert^2 + 2 \lVert y \rVert^2 . $$
 
 1. Chứng minh rằng một chuẩn đến từ một tích vô hướng thì thỏa mãn luật này.

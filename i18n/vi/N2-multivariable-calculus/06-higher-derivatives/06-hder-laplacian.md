@@ -69,7 +69,7 @@ Cho $U \subseteq \mathbb{R}^n$ mở và $u$ thuộc lớp $C^2$ trên $U$ với 
 :::
 
 ::: proof
-Giả sử $u$ có một cực đại địa phương tại $\mathbf{a} \in U$. Với mỗi $i$, hàm một biến $g(t) = u(\mathbf{a} + t\mathbf{e}_i)$ có cực đại địa phương tại $t = 0$, nên $g'(0) = 0$ (@thm:fermat-extremum). Nếu $g''(0) > 0$, thì $g$ có cực tiểu địa phương chặt tại $0$ theo @thm:second-derivative-test, nên $g(t) > g(0)$ với mọi $t \ne 0$ nhỏ, mâu thuẫn với cực đại. Vậy $g''(0) = \partial_i \partial_i u(\mathbf{a}) \le 0$ với mỗi $i$, và lấy tổng ta được $\Delta u(\mathbf{a}) \le 0$, trái với giả thiết.
+Giả sử $u$ có một cực đại địa phương tại $\mathbf{a} \in U$. Với mỗi $i$, hàm một biến $g(t) = u(\mathbf{a} + t\mathbf{e}_i)$ có cực đại địa phương tại $t = 0$, nên $g'(0) = 0$ (@thm:fermat-extremum). Nếu $g''(0) > 0$, thì $g$ có cực tiểu địa phương ngặt tại $0$ theo @thm:second-derivative-test, nên $g(t) > g(0)$ với mọi $t \ne 0$ nhỏ, mâu thuẫn với cực đại. Vậy $g''(0) = \partial_i \partial_i u(\mathbf{a}) \le 0$ với mỗi $i$, và lấy tổng ta được $\Delta u(\mathbf{a}) \le 0$, trái với giả thiết.
 :::
 
 Một hàm điều hòa có $\Delta u = 0$, chứ không phải $\Delta u > 0$, nên mệnh đề không áp dụng trực tiếp cho nó. Nhưng $u + \varepsilon \lVert \mathbf{x} \rVert^2$ có toán tử Laplace bằng $2n\varepsilon > 0$, và với mẹo này @exr:hder-maximum-principle chứng minh rằng một hàm điều hòa trên một tập mở bị chặn đạt giá trị lớn nhất trên biên. @fig:hder-harmonic vẽ một ví dụ.

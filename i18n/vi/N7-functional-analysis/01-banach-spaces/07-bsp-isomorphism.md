@@ -14,7 +14,7 @@ $$ a \lVert x \rVert \le \lVert T x \rVert \le b \lVert x \rVert \quad \text{v�
 Nếu có một $T$ như vậy thì $X$ và $Y$ đẳng cấu. Nếu $T$ bảo toàn chuẩn, $\lVert T x \rVert = \lVert x \rVert$, thì nó là một đẳng cấu đẳng cự và hai không gian là đẳng cự.
 :::
 
-Theo @thm:nsp-bounded-continuous, bất đẳng thức bên phải nói rằng $T$ liên tục, và bất đẳng thức bên trái nói rằng $T^{-1}$ liên tục với $\lVert T^{-1} \rVert \le 1/a$. Vậy một đẳng cấu là một song ánh tuyến tính liên tục theo cả hai chiều. Trên một không gian hữu hạn chiều, hai chuẩn bất kỳ đều tương đương (@prop:nsp-norms-equivalent), nên mỗi song ánh tuyến tính giữa hai không gian định chuẩn có số chiều $n$ là một đẳng cấu (@cor:nsp-finite-dim). Một đẳng cấu bảo toàn tính đầy đủ, tính khả li và tính chất có một cơ sở Schauder. Một đẳng cấu đẳng cự còn bảo toàn cả hình dạng của hình cầu đơn vị, chẳng hạn tính lồi chặt.
+Theo @thm:nsp-bounded-continuous, bất đẳng thức bên phải nói rằng $T$ liên tục, và bất đẳng thức bên trái nói rằng $T^{-1}$ liên tục với $\lVert T^{-1} \rVert \le 1/a$. Vậy một đẳng cấu là một song ánh tuyến tính liên tục theo cả hai chiều. Trên một không gian hữu hạn chiều, hai chuẩn bất kỳ đều tương đương (@prop:nsp-norms-equivalent), nên mỗi song ánh tuyến tính giữa hai không gian định chuẩn có số chiều $n$ là một đẳng cấu (@cor:nsp-finite-dim). Một đẳng cấu bảo toàn tính đầy đủ, tính khả li và tính chất có một cơ sở Schauder. Một đẳng cấu đẳng cự còn bảo toàn cả hình dạng của hình cầu đơn vị, chẳng hạn tính lồi ngặt.
 
 ## Các không gian $c$ và $c_0$
 

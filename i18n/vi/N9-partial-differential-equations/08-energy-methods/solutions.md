@@ -161,7 +161,7 @@ Vậy các gradient tạo thành một dãy Cauchy theo trung bình bình phươ
 :::
 
 ::: solution exr:pne-friedrichs-lewy
-*Phần 1.* Ta có $2u_t (u_{tt} - u_{xx}) = (u_t^2 + u_x^2)_t - (2u_t u_x)_x$. Miền $G$ nằm giữa đồ thị của $\varphi$ và đồ thị của $t_1 - |x - x_1|$, và vì $|\varphi'| < 1$, mỗi đường thẳng qua $P$ cắt đồ thị đúng một lần. Theo định lý Green (@thm:green-general), với pháp tuyến ngoài $(\nu_x, \nu_t)$,
+*Phần 1.* Ta có $2u_t (u_{tt} - u_{xx}) = (u_t^2 + u_x^2)_t - (2u_t u_x)_x$. Miền $G$ nằm giữa đồ thị của $\varphi$ và đồ thị của $t_1 - |x - x_1|$, và vì $|\varphi'| < 1$, mỗi đường thẳng qua $P$ cắt đồ thị đúng một lần. Theo định lý Green (@thm:green-general), với pháp tuyến hướng ra ngoài $(\nu_x, \nu_t)$,
 $$ 0 = \int_{\partial G} \big( (u_t^2 + u_x^2) \, \nu_t - 2u_t u_x \, \nu_x \big) \, dS . $$
 Trên đồ thị $u = 0$, nên đạo hàm của $u$ dọc theo đồ thị là $u_x + \varphi' u_t = 0$. Cùng với $u_t = 0$, ta được $u_x = 0$, và phần này của tích phân bằng $0$. Trên đường thẳng bên trái, pháp tuyến là $\frac{1}{\sqrt2} (-1, 1)$ và hàm dưới dấu tích phân là $\frac{1}{\sqrt2} (u_t + u_x)^2$. Trên đường thẳng bên phải, hàm đó là $\frac{1}{\sqrt2} (u_t - u_x)^2$. Vậy $u_t + u_x = 0$ trên đường thẳng bên trái. Đây là đạo hàm của $u$ theo hướng $(1, 1)$ của đường thẳng đó. Vậy $u$ là hằng số trên đường thẳng này, và $u(P) = 0$.
 

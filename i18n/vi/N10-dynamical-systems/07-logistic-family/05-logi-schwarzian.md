@@ -52,7 +52,7 @@ Cho $f$ là $C^3$ trên một khoảng $J$ với $f' \ne 0$ và $S f < 0$ trên 
 :::
 
 ::: proof
-Giả sử $f' > 0$ trên $J$; nếu không thì thay $f$ bằng $-f$, hàm này có cùng đạo hàm Schwarz. Cho $x$ là một điểm trong mà tại đó $f'$ có một cực tiểu địa phương. Khi đó $f''(x) = 0$, và $S f(x) = f'''(x)/f'(x) < 0$ cho $f'''(x) < 0$. Vậy theo tiêu chuẩn đạo hàm cấp hai $f'$ có một cực đại địa phương chặt tại $x$, mâu thuẫn với cực tiểu địa phương.
+Giả sử $f' > 0$ trên $J$; nếu không thì thay $f$ bằng $-f$, hàm này có cùng đạo hàm Schwarz. Cho $x$ là một điểm trong mà tại đó $f'$ có một cực tiểu địa phương. Khi đó $f''(x) = 0$, và $S f(x) = f'''(x)/f'(x) < 0$ cho $f'''(x) < 0$. Vậy theo tiêu chuẩn đạo hàm cấp hai $f'$ có một cực đại địa phương ngặt tại $x$, mâu thuẫn với cực tiểu địa phương.
 :::
 
 ## Định lý Singer
@@ -64,9 +64,9 @@ Cho $f \colon [0, 1] \to [0, 1]$ là $C^3$ với hữu hạn điểm tới hạn
 :::
 
 ::: proof
-Cho $\{ q_0, \ldots, q_{m-1} \}$ là một chu trình hút, với $q_{j+1} = f(q_j)$, và cho $W_j$ là thành phần của miền hút của $q_j$ chứa $q_j$. Giả sử không $W_j$ nào chứa một điểm tới hạn của $f$, hay $0$ hay $1$. Ánh xạ $f$ đưa miền hút của $q_j$ vào miền hút của $q_{j+1}$, và $f(W_j)$ liên thông và chứa $q_{j+1}$, nên $f(W_j) \subseteq W_{j+1}$, với $W_m = W_0$. Cho $g = f^m$ và $W = W_0 = (a, b)$, một khoảng mở vì nó tránh $0$ và $1$. Khi đó $g(W) \subseteq W$, và $g' \ne 0$ trên $W$ theo quy tắc dây chuyền, vì $W, f(W), \ldots, f^{m-1}(W)$ không chứa điểm tới hạn nào. Vậy $g$ đơn điệu chặt trên $W$, và $S g < 0$ ở đó theo @prop:logi-schwarzian-composition.
+Cho $\{ q_0, \ldots, q_{m-1} \}$ là một chu trình hút, với $q_{j+1} = f(q_j)$, và cho $W_j$ là thành phần của miền hút của $q_j$ chứa $q_j$. Giả sử không $W_j$ nào chứa một điểm tới hạn của $f$, hay $0$ hay $1$. Ánh xạ $f$ đưa miền hút của $q_j$ vào miền hút của $q_{j+1}$, và $f(W_j)$ liên thông và chứa $q_{j+1}$, nên $f(W_j) \subseteq W_{j+1}$, với $W_m = W_0$. Cho $g = f^m$ và $W = W_0 = (a, b)$, một khoảng mở vì nó tránh $0$ và $1$. Khi đó $g(W) \subseteq W$, và $g' \ne 0$ trên $W$ theo quy tắc dây chuyền, vì $W, f(W), \ldots, f^{m-1}(W)$ không chứa điểm tới hạn nào. Vậy $g$ đơn điệu ngặt trên $W$, và $S g < 0$ ở đó theo @prop:logi-schwarzian-composition.
 
-Đầu mút $a$ không nằm trong miền hút của $q_0$, và $g(a) \in [a, b]$ do tính liên tục. Nếu $g(a)$ nằm trong $W$, thì do tính liên tục một lân cận của $a$ sẽ được ánh xạ vào $W$ và sẽ nằm trong miền hút, và thành phần $W$ sẽ lớn hơn. Vậy $g(a) \in \{ a, b \}$, và tương tự $g(b) \in \{ a, b \}$. Vì $g$ đơn điệu chặt trên $[a, b]$, nó ánh xạ $\{ a, b \}$ lên chính nó. Cho $h = g^2$. Nó tăng trên $[a, b]$, giữ cố định $a$, $q_0$ và $b$, và $S h < 0$ trên $W$. Trên $(a, q_0)$ ta có $h(x) > x$: nếu không, theo @lem:logi-monotone, quỹ đạo của $x$ dưới $h$ sẽ giảm tới một điểm bất động trong $[a, x]$, trong khi nó dần tới $q_0$. Tương tự $h(x) < x$ trên $(q_0, b)$. Theo định lý giá trị trung bình có $u \in (a, q_0)$ với $h'(u) = 1$ và $v \in (q_0, b)$ với $h'(v) = 1$.
+Đầu mút $a$ không nằm trong miền hút của $q_0$, và $g(a) \in [a, b]$ do tính liên tục. Nếu $g(a)$ nằm trong $W$, thì do tính liên tục một lân cận của $a$ sẽ được ánh xạ vào $W$ và sẽ nằm trong miền hút, và thành phần $W$ sẽ lớn hơn. Vậy $g(a) \in \{ a, b \}$, và tương tự $g(b) \in \{ a, b \}$. Vì $g$ đơn điệu ngặt trên $[a, b]$, nó ánh xạ $\{ a, b \}$ lên chính nó. Cho $h = g^2$. Nó tăng trên $[a, b]$, giữ cố định $a$, $q_0$ và $b$, và $S h < 0$ trên $W$. Trên $(a, q_0)$ ta có $h(x) > x$: nếu không, theo @lem:logi-monotone, quỹ đạo của $x$ dưới $h$ sẽ giảm tới một điểm bất động trong $[a, x]$, trong khi nó dần tới $q_0$. Tương tự $h(x) < x$ trên $(q_0, b)$. Theo định lý giá trị trung bình có $u \in (a, q_0)$ với $h'(u) = 1$ và $v \in (q_0, b)$ với $h'(v) = 1$.
 
 Vì $q_0$ hút dưới $h$, $h'(q_0) \le 1$, theo @prop:orb-repelling. Nếu $h'(q_0) < 1$, thì $h'$ đạt giá trị nhỏ nhất của nó trên $[u, v]$ tại một điểm trong. Nếu $h'(q_0) = 1$, thì hoặc giá trị nhỏ nhất nhỏ hơn $1$ và đạt tại một điểm trong, hoặc nó bằng $1$ và đạt tại $q_0$. Cả hai trường hợp đều mâu thuẫn với @lem:logi-minimum.
 :::

@@ -120,7 +120,7 @@ Hàm $\mu^*$ của @eq:omeas-outer-from-cover là một độ đo ngoài trên $
 Chứng minh của @prop:omeas-outer-properties chỉ dùng việc các phủ có thể ghép lại với nhau và mọi tập đều có một phủ; thay $\ell$ bằng $\rho$. Tập $C$ tự phủ chính nó, nên $\mu^*(C) \le \rho(C)$.
 :::
 
-Bất đẳng thức có thể chặt, vì các phủ bằng những tập nhỏ hơn có thể thắng. Với độ dài, @thm:omeas-interval cho dấu bằng, và @sec:omeas-extension tìm một điều kiện trên $\rho$ cho dấu bằng trong trường hợp tổng quát.
+Bất đẳng thức có thể ngặt, vì các phủ bằng những tập nhỏ hơn có thể thắng. Với độ dài, @thm:omeas-interval cho dấu bằng, và @sec:omeas-extension tìm một điều kiện trên $\rho$ cho dấu bằng trong trường hợp tổng quát.
 
 ::: check chk:omeas-outer
 1. Dùng các phủ để chứng minh rằng $m^*(\{1/n : n \ge 1\} \cup [2, 5]) = 3$.

@@ -16,7 +16,7 @@ $$ \langle f, g \rangle = \int f g \, d\mu . $$
 
 Một **không gian Hilbert** là một không gian tích trong (@def:inner-product-space) đầy đủ với khoảng cách $\lVert x - y \rVert = \langle x - y, x - y \rangle^{1/2}$. Theo @thm:lsp-riesz-fischer, $L^2(\mu)$ là một không gian Hilbert. Các không gian $\ell^2$, từ độ đo đếm trên $\mathbb{N}$, và $\mathbb{R}^n$ với tích vô hướng cũng vậy.
 
-Khai triển $\langle x \pm y, x \pm y \rangle$ cho luật hình bình hành
+Khai triển $\langle x \pm y, x \pm y \rangle$ cho đẳng thức hình bình hành
 $$ \lVert x + y \rVert^2 + \lVert x - y \rVert^2 = 2 \lVert x \rVert^2 + 2 \lVert y \rVert^2 . $$ {#eq:lsp-parallelogram}
 Với $p \ne 2$ chuẩn $\lVert \cdot \rVert_p$ không thỏa luật này ngay khi có hai tập rời nhau có độ đo dương hữu hạn. Với $f = \mathbf{1}_{[0, 1]}$ và $g = \mathbf{1}_{[1, 2]}$ trong $L^1(\mathbb{R})$, vế trái là $2^2 + 2^2 = 8$ và vế phải là $2 + 2 = 4$. Vậy chuẩn của $L^1$ không đến từ tích trong nào.
 

@@ -42,7 +42,7 @@ Các trị riêng tăng nhanh đến mức nào? Với sợi dây có độ dài
 $$ \ell = \int_a^b \sqrt{\frac{w(t)}{p(t)}} \, dt , $$
 khi $p$ và $w$ thuộc lớp $C^2$. Đây là phép biến đổi Liouville của @exr:strm-liouville. So sánh góc với các góc của các phương trình hệ số hằng $u'' + (\lambda \pm C) u = 0$, trong đó $C$ là một cận của $|\tilde q|$, khi đó cho thấy $\sqrt{\lambda_k}$ sai khác $k \pi / \ell$ một lượng bị chặn. Vậy
 $$ \lambda_k = \Big( \frac{k \pi}{\ell} \Big)^2 \big( 1 + O(1/k) \big) , \qquad k \to \infty . $$ {#eq:strm-weyl}
-Đây là trường hợp một chiều của định luật Weyl, mà N9 chứng minh cho toán tử Laplace của một miền. Với @ex:strm-euler, nó cho $\ell = \int_0^1 \frac{dt}{1 + t} = \ln 2$, và các trị riêng chính xác là $(k\pi / \ln 2)^2 + \frac14$. Với vành khuyên, $\ell = 1$.
+Đây là trường hợp một chiều của luật Weyl, mà N9 chứng minh cho toán tử Laplace của một miền. Với @ex:strm-euler, nó cho $\ell = \int_0^1 \frac{dt}{1 + t} = \ln 2$, và các trị riêng chính xác là $(k\pi / \ln 2)^2 + \frac14$. Với vành khuyên, $\ell = 1$.
 
 @fig:strm-weyl kiểm tra định luật trên một bài toán có cả ba hệ số và một điều kiện loại ba:
 $$ -\big( (1 + t) y' \big)' + t \, y = \lambda y , \qquad y(0) = 0 , \quad y'(1) + y(1) = 0 . $$

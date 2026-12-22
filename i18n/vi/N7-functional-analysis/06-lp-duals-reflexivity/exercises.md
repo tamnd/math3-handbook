@@ -138,7 +138,7 @@ Trên $c_0$ đặt
 $$ |||x||| = \lVert x \rVert_\infty + \Big( \sum_{k \ge 1} 2^{-k} x_k^2 \Big)^{1/2} . $$
 
 1. Chứng minh rằng $|||\cdot|||$ là một chuẩn với $\lVert x \rVert_\infty \le |||x||| \le 2 \lVert x \rVert_\infty$.
-2. Chứng minh rằng $(c_0, |||\cdot|||)$ lồi chặt. Dùng trường hợp dấu bằng trong bất đẳng thức tam giác cho số hạng thứ hai.
+2. Chứng minh rằng $(c_0, |||\cdot|||)$ lồi ngặt. Dùng trường hợp dấu bằng trong bất đẳng thức tam giác cho số hạng thứ hai.
 3. Chứng minh rằng $(c_0, |||\cdot|||)$ không lồi đều.
 :::
 

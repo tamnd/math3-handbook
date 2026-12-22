@@ -11,7 +11,7 @@ Các chu trình siêu ổn định của @sec:logi-feigenbaum, và các chu kỳ
 ## Ánh xạ đơn đỉnh và hành trình
 
 ::: definition def:logi-unimodal (Ánh xạ đơn đỉnh)
-Một ánh xạ liên tục $f : [0, 1] \to [0, 1]$ là một **ánh xạ đơn đỉnh** nếu $f(0) = f(1) = 0$ và có một điểm $c \in (0, 1)$ sao cho $f$ tăng chặt trên $[0, c]$ và giảm chặt trên $[c, 1]$. Điểm $c$ là *điểm ngoặt* của nó.
+Một ánh xạ liên tục $f : [0, 1] \to [0, 1]$ là một **ánh xạ đơn đỉnh** nếu $f(0) = f(1) = 0$ và có một điểm $c \in (0, 1)$ sao cho $f$ tăng ngặt trên $[0, c]$ và giảm ngặt trên $[c, 1]$. Điểm $c$ là *điểm ngoặt* của nó.
 :::
 
 Với $0 < \mu \le 4$ ánh xạ logistic $f_\mu$ là đơn đỉnh với $c = \frac12$. Ánh xạ lều của @prop:orb-tent-logistic cũng vậy, và $\mu \sin(\pi x)$ với $0 < \mu \le 1$ cũng vậy. Một ánh xạ đơn đỉnh gấp khoảng một lần: nó kéo giãn $[0, c]$ và $[c, 1]$ phủ lên cùng một khoảng $[0, f(c)]$, khoảng thứ hai bị đảo ngược.
@@ -41,7 +41,7 @@ Cho $f$ đơn đỉnh và $x < y$. Khi đó $A(x) \preceq A(y)$.
 :::
 
 ::: proof
-Nếu $A(x) = A(y)$ thì không có gì để chứng minh. Nếu không, cho $k$ là chỉ số đầu tiên với $A_k(x) \ne A_k(y)$. Ta chứng tỏ bằng quy nạp theo $i \le k$ rằng $f^i$ đơn điệu chặt trên $[x, y]$, tăng khi và chỉ khi $A_0 \ldots A_{i-1}$ có một số chẵn chữ $R$. Với $i = 0$ điều này đúng. Cho $i < k$. Vì $f^i$ đơn điệu chặt, $f^i(x) \ne f^i(y)$, nên chữ chung $A_i$ không phải là $C$. Do đó $f^i(x)$ và $f^i(y)$ nằm cùng một phía của $c$, và khoảng giữa chúng, tức là $f^i([x, y])$, cũng vậy. Trên phía đó $f$ tăng chặt với chữ $L$ và giảm chặt với $R$, điều này cho khẳng định với $i + 1$.
+Nếu $A(x) = A(y)$ thì không có gì để chứng minh. Nếu không, cho $k$ là chỉ số đầu tiên với $A_k(x) \ne A_k(y)$. Ta chứng tỏ bằng quy nạp theo $i \le k$ rằng $f^i$ đơn điệu ngặt trên $[x, y]$, tăng khi và chỉ khi $A_0 \ldots A_{i-1}$ có một số chẵn chữ $R$. Với $i = 0$ điều này đúng. Cho $i < k$. Vì $f^i$ đơn điệu ngặt, $f^i(x) \ne f^i(y)$, nên chữ chung $A_i$ không phải là $C$. Do đó $f^i(x)$ và $f^i(y)$ nằm cùng một phía của $c$, và khoảng giữa chúng, tức là $f^i([x, y])$, cũng vậy. Trên phía đó $f$ tăng ngặt với chữ $L$ và giảm ngặt với $R$, điều này cho khẳng định với $i + 1$.
 
 Bây giờ cho phần chung có một số chẵn chữ $R$. Khi đó $f^k(x) < f^k(y)$, nên $A_k(x) \le A_k(y)$, và vì các chữ khác nhau, $A_k(x) < A_k(y)$. Điều này có nghĩa là $A(x) \prec A(y)$. Với một số lẻ, $f^k(x) > f^k(y)$ và $A_k(x) > A_k(y)$, điều này lại có nghĩa là $A(x) \prec A(y)$.
 :::

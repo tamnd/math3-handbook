@@ -61,7 +61,7 @@ Phép dịch cũng có những tập cực tiểu vô hạn, chẳng hạn bao �
 Đồng phôi đường tròn $f(x) = x + \frac13 + 0.03 \sin 6\pi x \bmod 1$. (a)~$F^3(x) - 1$ theo $x$ cùng với đường chéo; chúng gặp nhau tại sáu điểm của hai chu trình. (b)~Đường tròn với chu trình đẩy $\{0, \frac13, \frac23\}$, chu trình hút $\{\frac16, \frac12, \frac56\}$ và quỹ đạo của $0.02$.
 :::
 
-Các bước đi ngẫu nhiên cũng quay lại, và ở đó thời gian quay lại trung bình có một công thức. Cho $P$ là một xích chính quy (@def:regular-chain) với trạng thái dừng $\mathbf{q}$ (@def:steady-state). Bổ đề Kac nói rằng một xích bắt đầu tại trạng thái $i$ quay lại $i$ sau một thời gian ngẫu nhiên có trung bình $1/q_i$. Với xích hai trạng thái của @ex:mk-two-state, với $\mathbf{q} = (b, a)/(a + b)$, thời gian quay lại trung bình về trạng thái thứ nhất là $1 + a/b$ (@exr:erg-kac-two-state). Các trạng thái hiếm cần lâu để quay lại, đúng theo tỉ lệ.
+Các bước ngẫu nhiên cũng quay lại, và ở đó thời gian quay lại trung bình có một công thức. Cho $P$ là một xích chính quy (@def:regular-chain) với trạng thái dừng $\mathbf{q}$ (@def:steady-state). Bổ đề Kac nói rằng một xích bắt đầu tại trạng thái $i$ quay lại $i$ sau một thời gian ngẫu nhiên có trung bình $1/q_i$. Với xích hai trạng thái của @ex:mk-two-state, với $\mathbf{q} = (b, a)/(a + b)$, thời gian quay lại trung bình về trạng thái thứ nhất là $1 + a/b$ (@exr:erg-kac-two-state). Các trạng thái hiếm cần lâu để quay lại, đúng theo tỉ lệ.
 
 ::: check chk:erg-recurrence
 1. Tìm các tập cực tiểu và các điểm hồi quy của ánh xạ $x \mapsto x^2$ của $[0, 1]$.

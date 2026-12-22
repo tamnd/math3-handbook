@@ -31,7 +31,7 @@ và $y(\frac12) = \frac{1}{16}$.
 ::: answer chk:bvp-maximum
 1. $y = t^2$ có $y'' = 2 \ge 0$ và đạt cực tiểu tại $0$. Định lý nói về các giá trị lớn nhất. Áp dụng cho $-y$ thì định lý cần $y'' \le 0$.
 2. Ở đây $q = e^t \ge 0$ và $g = 1 \ge 0$, nên $y \ge 0$ theo @prop:bvp-green-sign. Cận @eq:bvp-max-bound với $K = 1$ và $b - a = 1$ cho $y \le \frac18$.
-3. Nó cho $\gamma + p > 0$, nên $z'' + p z' = \gamma (\gamma + p) e^{\gamma(t - c)} > 0$, đây là bất đẳng thức chặt mà mâu thuẫn tại $t_1$ cần tới.
+3. Nó cho $\gamma + p > 0$, nên $z'' + p z' = \gamma (\gamma + p) e^{\gamma(t - c)} > 0$, đây là bất đẳng thức ngặt mà mâu thuẫn tại $t_1$ cần tới.
 :::
 
 ::: answer chk:bvp-eigen
