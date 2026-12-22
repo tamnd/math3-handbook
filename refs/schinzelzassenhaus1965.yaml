@@ -1,0 +1,12 @@
+key: schinzelzassenhaus1965
+type: article
+authors: [Andrzej Schinzel, Hans Zassenhaus]
+title: A refinement of two theorems of Kronecker
+journal: Michigan Mathematical Journal
+volume: 12
+number: 1
+year: 1965
+pages: 81-85
+doi: 10.1307/mmj/1028999247
+open: true
+note: The paper behind the conjecture that a nonzero algebraic integer of degree n that is not a root of unity has a conjugate of absolute value at least 1 + c/n, with a constant c > 0.

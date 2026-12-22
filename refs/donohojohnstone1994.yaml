@@ -1,0 +1,12 @@
+key: donohojohnstone1994
+type: article
+authors: [David L. Donoho, Iain M. Johnstone]
+title: Ideal spatial adaptation by wavelet shrinkage
+journal: Biometrika
+volume: 81
+number: 3
+year: 1994
+pages: 425-455
+doi: 10.1093/biomet/81.3.425
+open: false
+note: Proves that thresholding of wavelet coefficients is worse than an oracle by a logarithmic factor at most.

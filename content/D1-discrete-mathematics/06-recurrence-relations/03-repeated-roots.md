@@ -56,6 +56,9 @@ $$ p(x) = \sum_{i=0}^{k-1} g_i x^{i+1} - r \sum_{i=0}^{k-1} g_i x^i , $$
 so the term $n$ of $L_p a$ is $\sum_i g_i a_{n+i+1} - r \sum_i g_i a_{n+i}$. This is $\sum_i g_i (\Delta_r a)_{n+i}$, the term $n$ of $L_{p_1} (\Delta_r a)$. It is also $(L_{p_1} a)_{n+1} - r (L_{p_1} a)_n$, the term $n$ of $\Delta_r (L_{p_1} a)$.
 :::
 
+::: lean lem:rec-peel
+:::
+
 Next we see what $\Delta_r$ does to a sequence $q(n) s^n$, with a polynomial $q$ and a number $s \ne 0$. By the definition,
 $$ \Delta_r \bigl( q(n) s^n \bigr) = \bigl( s \, q(n+1) - r \, q(n) \bigr) s^n . $$ {#eq:rec-delta}
 
@@ -71,6 +74,9 @@ Let $q$ have the leading term $c n^d$. By @eq:rec-delta, $\Delta_r (q(n) s^n) = 
 
 1. If $s \ne r$, the leading term of $Q'$ is $(s - r) c n^d \ne 0$, so $\deg Q' = d$. For the second claim we use strong induction on $d$. Let $Q$ have the leading term $e n^d$, and put $q_0(n) = \frac{e}{s - r} n^d$. Then $\Delta_r (q_0(n) s^n) = Q_0(n) s^n$, where $Q_0$ has the same leading term as $Q$. So $Q - Q_0$ has degree less than $d$, or is zero. By the induction hypothesis $(Q - Q_0)(n) s^n$ is $\Delta_r$ of some $q_1(n) s^n$ with $\deg q_1 < d$, and $q = q_0 + q_1$ works, since $\Delta_r$ respects sums.
 2. If $s = r$, then $Q'(n) = r \bigl( q(n+1) - q(n) \bigr)$, and the terms $c n^d$ cancel. So $\deg Q' < d$. For the second claim, $(n+1)^{d+1} - n^{d+1}$ has the leading term $(d + 1) n^d$. So $q_0(n) = \frac{e}{(d+1) r} n^{d+1}$ gives a $Q_0$ with the leading term $e n^d$, and the induction goes as in part 1.
+:::
+
+::: lean lem:rec-step
 :::
 
 ::: proof (Proof of the theorem on repeated roots)

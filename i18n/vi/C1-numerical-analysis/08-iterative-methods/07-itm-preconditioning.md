@@ -1,7 +1,7 @@
 ---
 title: Tiền điều kiện
 source: content/C1-numerical-analysis/08-iterative-methods/07-itm-preconditioning.md
-source_hash: "89406bdc"
+source_hash: "6c2bd59d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Phương pháp gradient liên hợp cần khoảng $\sqrt{\kappa}$ bước, và 
 
 ::: definition def:itm-preconditioner (Bộ tiền điều kiện)
 Cho $A$ đối xứng xác định dương. Một **bộ tiền điều kiện** cho $A$ là một ma trận đối xứng xác định dương $M$ sao cho các hệ $Mz = r$ giải được với chi phí thấp và các trị riêng của $M^{-1} A$ tụ thành cụm, hoặc có tỉ số nhỏ $\kappa(M^{-1} A) = \lambda_{\max}(M^{-1} A) / \lambda_{\min}(M^{-1} A)$.
+:::
+
+::: lean def:itm-preconditioner
 :::
 
 Ví dụ: với một ma trận có các phần tử đường chéo trải qua nhiều bậc độ lớn, đường chéo $M = D$ là một bộ tiền điều kiện tốt. Đó là [bộ tiền điều kiện Jacobi]{.idx}. Phản ví dụ: tam giác dưới $M = D - L$ của Gauss-Seidel nghịch đảo được với chi phí thấp và gần với $A$, nhưng nó không đối xứng, nên nó không phải là một bộ tiền điều kiện theo nghĩa của định nghĩa. Phiên bản đối xứng, một vòng quét xuôi tiếp theo bởi một vòng quét ngược (SSOR), cho một $M$ đối xứng xác định dương với $0 < \omega < 2$.
@@ -86,6 +89,9 @@ Phương pháp gradient liên hợp cần một ma trận đối xứng xác đ�
 
 ::: definition def:itm-gmres (GMRES)
 Cho $A$ khả nghịch. Phương pháp phần dư cực tiểu tổng quát, **GMRES**, lấy $x_k$ là vectơ của không gian con Krylov $\mathcal{K}_k(A, b)$ có phần dư $\lVert b - A x_k \rVert_2$ nhỏ nhất.
+:::
+
+::: lean def:itm-gmres
 :::
 
 GMRES dựng một cơ sở trực chuẩn của $\mathcal{K}_k(A, b)$ bằng quá trình Arnoldi của Tập A2 (@prop:nla-arnoldi), rồi giải một bài toán bình phương tối thiểu nhỏ [@saad1986]. Giống phương pháp gradient liên hợp, nó kết thúc sau nhiều nhất $n$ bước trong số học chính xác, và phần dư của nó là $\min \lVert p(A) b \rVert_2$ trên $p \in \mathcal{P}_k$. Khác với phương pháp gradient liên hợp, nó không có hệ thức truy hồi ngắn: bước $k$ cần cả $k$ vectơ cơ sở, nên khối lượng tính toán và bộ nhớ tăng theo $k$. Trong thực tế, người ta khởi động lại nó sau một số bước cố định, và phương pháp khởi động lại có thể bị chững lại.

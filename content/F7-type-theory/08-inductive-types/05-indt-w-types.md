@@ -10,6 +10,9 @@ $$ \mathrm{sup} : (a : A) \to (B\,a \to \mathrm{W}_{a : A}\,B\,a) \to \mathrm{W}
 A value $\mathrm{sup}\,a\,f$ is a node with the label $a$ and a subtree $f\,b$ for each $b : B\,a$. A label $a$ with an empty $B\,a$ makes a leaf.
 :::
 
+::: lean def:indt-w-type
+:::
+
 Here $(a : A) \to \dots$ is the Π-type $\Pi a{:}A.\dots$ of @def:dept-pi in the notation of Lean. The argument of $\mathrm{sup}$ of type $B\,a \to \mathrm{W}$ is strictly positive, with $\mathrm{W}$ as its result, so the recipe of @def:indt-recursor applies. With $\mathrm{W}$ for $\mathrm{W}_{a : A}\,B\,a$, the recursor and its ι-rule are
 $$ \mathrm{W.rec} : \{\mathrm{motive} : \mathrm{W} \to \mathrm{Sort}\,u\} \to \big((a : A) \to (f : B\,a \to \mathrm{W}) \to ((b : B\,a) \to \mathrm{motive}\,(f\,b)) \to \mathrm{motive}\,(\mathrm{sup}\,a\,f)\big) \to (t : \mathrm{W}) \to \mathrm{motive}\,t, $$
 $$ \mathrm{W.rec}\,s\,(\mathrm{sup}\,a\,f) \to s\,a\,f\,(\lambda b.\,\mathrm{W.rec}\,s\,(f\,b)). $$
@@ -33,6 +36,9 @@ with $e : \mathrm{Empty} \to N$ the function out of the empty type. Then $\mathi
 The map $\mathit{to}$ is `Nat.rec`, and $\mathit{from}$ is `W.rec` with a case analysis on the label, so the equations are ι-steps. By induction on $n$, $\mathit{from}\,(\mathit{to}\,(n+1)) = \mathit{from}\,(\mathit{to}\,n) + 1 = n + 1$.
 
 For the other side use the recursor of $N$ into propositions. At $\mathrm{sup}\,\mathrm{zero}\,f$, we get $\mathit{to}\,0 = \mathrm{sup}\,\mathrm{zero}\,e$, and $e = f$ by function extensionality, since two functions out of `Empty` agree at every point. At $\mathrm{sup}\,\mathrm{succ}\,f$, the hypothesis is $\mathit{to}\,(\mathit{from}\,(f\,b)) = f\,b$ for each $b : \mathrm{Unit}$. Then $\mathit{to}\,(\mathit{from}\,(\mathrm{sup}\,\mathrm{succ}\,f)) = \mathrm{sup}\,\mathrm{succ}\,(\lambda \_.\,\mathit{to}\,(\mathit{from}\,(f\,())))$, whose function agrees with $f$ at the one point $()$, so it equals $f$ by function extensionality.
+:::
+
+::: lean prop:indt-nat-w
 :::
 
 Mathlib has the maps as `WType.ofNat` and `WType.toNat`, and the equivalence as `WType.equivNat`. A list is a tree with the labels `Option α`, where `none` has no branch and `some a` has one for the tail. A binary tree has the same labels, with two branches at `some a`, indexed by `Bool`:
@@ -70,6 +76,9 @@ for all $a$ and $f$, as a definitional equality. With function extensionality, e
 ::: proof
 By the ι-rule, $h\,(\mathrm{sup}\,a\,f) \to c\,\langle a, \lambda b.\,h\,(f\,b) \rangle$, and $\lambda b.\,h\,(f\,b)$ is $h \circ f$. For the uniqueness, prove $k\,t = h\,t$ by induction on $t$. At $\mathrm{sup}\,a\,f$ the hypothesis gives $k\,(f\,b) = h\,(f\,b)$ for each $b : B\,a$, so $k \circ f = h \circ f$ by function extensionality, and
 $$ k\,(\mathrm{sup}\,a\,f) = c\,\langle a, k \circ f \rangle = c\,\langle a, h \circ f \rangle = h\,(\mathrm{sup}\,a\,f). $$
+:::
+
+::: lean thm:indt-w-initial
 :::
 
 So $\mathrm{sup}$ makes $\mathrm{W}$ the initial algebra for the functor $X \mapsto \Sigma_{a : A}\,(B\,a \to X)$. Lean has $h$ as `WType.elim C c`, and `WType.equivSigma` gives $\mathrm{W} \simeq \Sigma_{a : A}\,(B\,a \to \mathrm{W})$, with $\mathrm{sup}$ as its inverse.

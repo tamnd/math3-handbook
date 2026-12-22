@@ -5266,3 +5266,79 @@
     vi: [nâng tần số lấy mẫu]
   home: C6/02-sampling/09-smpl-rate
   prerequisites: [linear-map]
+
+# C6 Signal Processing, Chapter 9: Sparse representations.
+- id: sparse-vector
+  term:
+    en: sparse vector
+    vi: vectơ thưa
+  forms:
+    en: [k-sparse, k-sparse vector, sparse vectors]
+    vi: [k-thưa, vectơ k-thưa]
+  home: C6/09-sparse-representations/01-sprs-opening
+- id: best-k-term-approximation
+  term:
+    en: best k-term approximation
+    vi: xấp xỉ k số hạng tốt nhất
+  forms:
+    en: [best k-term approximations]
+  home: C6/09-sparse-representations/01-sprs-opening
+  prerequisites: [sparse-vector]
+- id: wavelet-thresholding
+  term:
+    en: wavelet thresholding
+    vi: lấy ngưỡng sóng con
+  home: C6/09-sparse-representations/03-sprs-denoising
+  prerequisites: [soft-thresholding, sparse-vector]
+- id: redundant-dictionary
+  term:
+    en: redundant dictionary
+    vi: từ điển dư thừa
+  forms:
+    en: [redundant dictionaries]
+  home: C6/09-sparse-representations/04-sprs-dictionary
+  prerequisites: [sparse-vector]
+- id: spark-of-matrix
+  term:
+    en: spark of a matrix
+    vi: spark của ma trận
+  home: C6/09-sparse-representations/04-sprs-dictionary
+  prerequisites: [linear-independence]
+- id: mutual-coherence
+  term:
+    en: mutual coherence
+    vi: độ kết hợp tương hỗ
+  home: C6/09-sparse-representations/04-sprs-dictionary
+  prerequisites: [redundant-dictionary]
+- id: welch-bound
+  term:
+    en: Welch bound
+    vi: chặn Welch
+  home: C6/09-sparse-representations/04-sprs-dictionary
+  prerequisites: [mutual-coherence, trace]
+- id: orthogonal-matching-pursuit
+  term:
+    en: orthogonal matching pursuit
+    vi: theo đuổi khớp trực giao
+  home: C6/09-sparse-representations/07-sprs-greedy
+  prerequisites: [redundant-dictionary, orthogonal-projection]
+- id: basis-pursuit
+  term:
+    en: basis pursuit
+    vi: theo đuổi cơ sở
+  home: C6/09-sparse-representations/08-sprs-basis-pursuit
+  prerequisites: [redundant-dictionary, linear-program]
+- id: dual-certificate
+  term:
+    en: dual certificate
+    vi: chứng chỉ đối ngẫu
+  forms:
+    en: [dual certificates]
+  home: C6/09-sparse-representations/08-sprs-basis-pursuit
+  prerequisites: [basis-pursuit]
+- id: dictionary-learning
+  term:
+    en: dictionary learning
+    vi: học từ điển
+  home: C6/09-sparse-representations/09-sprs-learning
+  prerequisites: [orthogonal-matching-pursuit, normal-equations]

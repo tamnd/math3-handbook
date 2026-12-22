@@ -1,7 +1,7 @@
 ---
 title: Phép lặp điểm bất động
 source: content/C1-numerical-analysis/02-nonlinear-equations/02-nle-fixed-point.md
-source_hash: "877f8d6c"
+source_hash: "f3ad3a70"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Các mạng nhện cho $x = \cos x$. Bên trái: $g = \cos$ từ $x_0 = 1$, vớ
 Cho $x_n \to p$ với $e_n = x_n - p \ne 0$. Dãy có **hội tụ siêu tuyến tính** nếu $e_{n + 1}/e_n \to 0$. Nếu $q \ge 1$ và
 $$ \lim_{n \to \infty} \frac{\lvert e_{n + 1} \rvert}{\lvert e_n \rvert^q} = \lambda \quad \text{với} \quad 0 < \lambda < \infty , $$ {#eq:nle-aec}
 thì $\lambda$ là **hằng số sai số tiệm cận** của bậc $q$; với $q = 1$, ta đòi hỏi $\lambda < 1$.
+:::
+
+::: lean def:nle-superlinear
 :::
 
 Một bậc $q > 1$ theo nghĩa này cho hội tụ siêu tuyến tính. Hằng số $\lambda$ quyết định số chữ số thu được khi $n$ lớn, còn cận $C$ của @def:order-of-convergence đúng với mọi $n \ge N$. Một phản ví dụ: $e_n = 1/n!$ hội tụ siêu tuyến tính, nhưng $\lvert e_{n + 1} \rvert / \lvert e_n \rvert^q \to \infty$ với mọi $q > 1$, nên không có bậc nào trên 1 có hằng số hữu hạn.
@@ -54,6 +57,9 @@ Ta có $\Delta x_n = (C - 1 + \delta_n) e_n$ và
 $$ \Delta^2 x_n = e_n \bigl( (C + \delta_{n + 1})(C + \delta_n) - 2 (C + \delta_n) + 1 \bigr) = e_n \bigl( (C - 1)^2 + \varepsilon_n \bigr) $$
 với $\varepsilon_n \to 0$. Vì $C \ne 1$, $\Delta^2 x_n \ne 0$ với $n$ lớn, và
 $$ \frac{\hat{x}_n - p}{e_n} = 1 - \frac{(C - 1 + \delta_n)^2}{(C - 1)^2 + \varepsilon_n} \to 1 - 1 = 0 . $$
+:::
+
+::: lean prop:nle-aitken
 :::
 
 Trong Go, với `d1` và `d2` cho $\Delta x_n$ và $\Delta^2 x_n$:

@@ -1,0 +1,12 @@
+key: donohohuo2001
+type: article
+authors: [David L. Donoho, Xiaoming Huo]
+title: Uncertainty principles and ideal atomic decomposition
+journal: IEEE Transactions on Information Theory
+volume: 47
+number: 7
+year: 2001
+pages: 2845-2862
+doi: 10.1109/18.959265
+open: false
+note: Proves for pairs of bases, such as spikes and sinusoids, that minimization of the 1-norm finds sufficiently sparse representations.

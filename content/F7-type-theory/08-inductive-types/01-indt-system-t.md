@@ -12,6 +12,9 @@ $$ R_A\,a\,g\,0 \to a, \qquad R_A\,a\,g\,(S\,n) \to g\,n\,(R_A\,a\,g\,n). $$
 The numeral $\underline{k}$ is $S(S(\cdots(S\,0)))$ with $k$ symbols $S$.
 :::
 
+::: lean def:indt-system-t
+:::
+
 The recursor is primitive recursion at every type. On a numeral it unfolds once for each $S$, and the result is $g$ applied as many times (@fig:indt-system-t). The predecessor is $\mathit{pred} = \lambda n{:}\mathbb{N}.R_{\mathbb{N}}\,0\,(\lambda k{:}\mathbb{N}.\lambda r{:}\mathbb{N}.k)\,n$, and addition and multiplication are @exr:indt-add-mul. A recursor at the type $\mathbb{N} \to \mathbb{N}$ defines the Ackermann function, which is not primitive recursive, since the row $m + 1$ is the iteration of the row $m$:
 $$ \mathit{ack} = \lambda m{:}\mathbb{N}.R_{\mathbb{N} \to \mathbb{N}}\,(\lambda n{:}\mathbb{N}.S\,n)\,(\lambda k{:}\mathbb{N}.\lambda f{:}\mathbb{N} \to \mathbb{N}.\lambda n{:}\mathbb{N}.R_{\mathbb{N}}\,(f\,\underline{1})\,(\lambda j{:}\mathbb{N}.\lambda r{:}\mathbb{N}.f\,r)\,n)\,m. $$
 

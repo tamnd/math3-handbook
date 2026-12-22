@@ -37,6 +37,9 @@ $$ \sum_{j=0}^{t} (-1)^j S_j - N_0 = (-1)^t \sum_{x \,:\, m(x) \ge 1} \binom{m(x
 where $m(x)$ is the number of properties of $x$. The sum on the right is at least 0, so the difference has the sign of $(-1)^t$ or is 0.
 :::
 
+::: lean thm:bonferroni
+:::
+
 The proof gives more than the inequalities: it gives the error. The error is small when few elements have more than $t$ properties, since $\binom{m-1}{t} = 0$ for $m \le t$.
 
 ## Examples

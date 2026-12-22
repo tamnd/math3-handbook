@@ -1,0 +1,11 @@
+key: kronecker1882
+type: article
+authors: [Leopold Kronecker]
+title: Grundzüge einer arithmetischen Theorie der algebraischen Grössen
+journal: Journal für die reine und angewandte Mathematik
+volume: 92
+pages: 1-122
+year: 1882
+doi: 10.1515/crll.1882.92.1
+open: false
+note: In German. Develops elimination theory and sorts the solutions of systems of algebraic equations by their number of free parameters. Contains the theorem that n + 1 hypersurfaces are enough to cut out an algebraic set in projective n-space.

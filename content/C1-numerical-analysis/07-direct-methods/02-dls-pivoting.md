@@ -55,6 +55,9 @@ $$ \rho_n = \frac{\max_{i, j, k} \lvert a_{ij}^{(k)} \rvert}{\max_{i, j} \lvert 
 where $A^{(1)} = A, A^{(2)}, \dots, A^{(n)} = U$ are the matrices of the elimination.
 :::
 
+::: lean def:dls-growth-factor
+:::
+
 The Go function `Growth` runs the same loops and keeps the largest entry:
 
 ```go file=examples/C1/linsys/linsys.go region=growth

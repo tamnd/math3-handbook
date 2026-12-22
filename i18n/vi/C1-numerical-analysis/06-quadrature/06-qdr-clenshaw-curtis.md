@@ -1,7 +1,7 @@
 ---
 title: Cầu phương Clenshaw-Curtis
 source: content/C1-numerical-analysis/06-quadrature/06-qdr-clenshaw-curtis.md
-source_hash: "72f5dc4d"
+source_hash: "c5af8f7d"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ vì $2 \cos k\theta \sin \theta = \sin(k + 1)\theta - \sin(k - 1)\theta$ và $\i
 Cho $n \ge 1$ và cho $p_n = \sum_{k = 0}^{n} c_k T_k$ là đa thức nội suy của $f$ tại $n + 1$ điểm Chebyshev $x_j = \cos(j\pi/n)$ của @def:itp-chebyshev-points. Công thức Clenshaw-Curtis là
 $$ Q^{\mathrm{CC}}_{n}(f) = \int_{-1}^{1} p_n(x) \, dx = \sum_{\substack{k = 0 \\ k \text{ chẵn}}}^{n} \frac{2 \, c_k}{1 - k^{2}} . $$
 Phép lấy tích phân bằng các công thức này, trên các khoảng khác sau một phép đổi biến tuyến tính, được gọi là **cầu phương Clenshaw-Curtis**.
+:::
+
+::: lean def:qdr-clenshaw-curtis
 :::
 
 Các hệ số $c_k$ đến từ một FFT độ dài $2n$, theo @prop:tgi-chebyshev-dct, nên công thức tốn $O(n \log n)$ phép toán ngoài $n + 1$ giá trị của $f$. Hàm Go `ClenshawCurtis` gọi `ChebCoeffsFFT` của Chương 5 và cộng các số hạng chẵn. Công thức là nội suy với $n + 1$ nút, nên bậc chính xác của nó ít nhất là $n$, và nhờ tính đối xứng, bậc là $n + 1$ với $n$ chẵn.

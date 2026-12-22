@@ -17,6 +17,9 @@ Let $k_1, \dots, k_m \ge 0$ be integers with sum $n$. The **multinomial coeffici
 $$ \binom{n}{k_1, k_2, \dots, k_m} = \frac{n!}{k_1! \, k_2! \cdots k_m!} . $$
 :::
 
+::: lean def:multinomial-coefficient
+:::
+
 For $m = 2$ the multinomial coefficient $\binom{n}{k, n - k}$ is the binomial coefficient $\binom{n}{k}$. The definition does not show that the quotient is an integer. The next theorem shows it, since a count is always an integer.
 
 ::: theorem thm:multinomial-count (Counting words with given letter counts)
@@ -56,6 +59,9 @@ where the sum is over all lists $(k_1, \dots, k_m)$ of nonnegative integers with
 
 ::: proof
 Expand the product of the $n$ factors $(x_1 + \cdots + x_m)$ without collecting terms. Each term of the expansion picks one variable from each factor. So the terms correspond to the words of length $n$ over $\{x_1, \dots, x_m\}$, and the word $w$ gives the term that is the product of its letters. That term is $x_1^{k_1} \cdots x_m^{k_m}$, where $k_i$ is the number of times $x_i$ appears in $w$. By @thm:multinomial-count, exactly $\binom{n}{k_1, \dots, k_m}$ words give this term.
+:::
+
+::: lean thm:sel-multinomial-theorem
 :::
 
 For example, the coefficient of $a^2 b c$ in $(a + b + c)^4$ is $\binom{4}{2, 1, 1} = 12$, the number of anagrams of AABC. The sum of all coefficients is the value at $x_1 = \cdots = x_m = 1$, which is $m^n$: each word of length $n$ over $m$ letters has some list of letter counts. The case $m = 2$ is the binomial theorem, which Chapter 3 studies.

@@ -1,7 +1,7 @@
 ---
 title: Hệ số nhị thức trung tâm
 source: content/D1-discrete-mathematics/03-binomial/04-central-binomial.md
-source_hash: "bd250cfb"
+source_hash: "ce5a3c6e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Hàng $2n$ của tam giác Pascal có một số lẻ các số, $2n + 1$ số, 
 
 ::: definition def:central-binomial (Hệ số nhị thức trung tâm)
 Với $n \ge 0$, **hệ số nhị thức trung tâm** là $\binom{2n}{n}$.
+:::
+
+::: lean def:central-binomial
 :::
 
 Các giá trị đầu tiên, với $n = 0, 1, \dots, 8$, là
@@ -44,6 +47,9 @@ $$ \frac{4^n}{2n + 1} \le \binom{2n}{n} \le 4^n . $$
 
 ::: proof
 Hàng $2n$ có $2n + 1$ số, và theo @cor:bin-row-sum tổng của chúng bằng $2^{2n} = 4^n$. Mọi số đều dương, nên riêng số $\binom{2n}{n}$ không vượt quá tổng $4^n$. Theo @prop:bin-unimodal, $\binom{2n}{n}$ là số lớn nhất trong $2n + 1$ số, nên nó không nhỏ hơn trung bình cộng của chúng, tức là $4^n / (2n + 1)$.
+:::
+
+::: lean prop:central-binomial-bounds
 :::
 
 Chứng minh chỉ dùng hai sự kiện: tổng của hàng và vị trí của đỉnh. @fig:central-binomial minh họa chúng trên hàng 20: các cột có tổng bằng $2^{20}$, chiều cao trung bình của chúng là $2^{20}/21$, và cột ở giữa cao hơn mức trung bình.

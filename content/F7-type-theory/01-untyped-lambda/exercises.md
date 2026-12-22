@@ -66,6 +66,9 @@ Reduce rows 5, 13 and 19 of the table of @sec:ulc-strategies by hand, in normal 
 Define in Lean the terms with indices and no named variables as an inductive type `Tm` with the constructors `var`, `lam` and `app`, and the shift $\mathrm{shift}^1_c$ of @def:ulc-shift as a function `Tm.shift (c : Nat) : Tm → Tm`. Check $\mathrm{shift}^1_0(M) = 1\,(\lambda.0\,2)$ for $M = 0\,(\lambda.0\,1)$ with `rfl`. Then define the size of a term and prove that a shift does not change it.
 :::
 
+::: lean exr:ulc-lean-shift
+:::
+
 ::: exercise exr:ulc-substitution-alpha {level=3}
 Prove the two facts at the start of the proof of @thm:ulc-substitution-lemma.
 

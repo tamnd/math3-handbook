@@ -18,6 +18,9 @@ On equally spaced nodes the error grows without limit, although $f$ is analytic 
 Let $x_0, \dots, x_n$ be distinct points of $[a, b]$ with the Lagrange basis $\ell_0, \dots, \ell_n$. The **Lebesgue function** of the points is $\lambda_n(x) = \sum_{j = 0}^{n} \lvert \ell_j(x) \rvert$, and the **Lebesgue constant** is $\Lambda_n = \max_{x \in [a, b]} \lambda_n(x)$.
 :::
 
+::: lean def:itp-lebesgue-constant
+:::
+
 Let $I_n f$ be the interpolant of $f$ at the points. If every value $f_j$ is changed by at most $\varepsilon$, then $I_n f$ changes by $\sum_j \delta_j \ell_j$, which is at most $\Lambda_n \varepsilon$ in size, and some choice of signs reaches this. So $\Lambda_n$ is the norm of the linear map $I_n$ on $C[a, b]$ with the uniform norm: it is the condition number of interpolation. Since $\sum_j \ell_j = 1$, always $\Lambda_n \ge 1$. For the two points $a, b$ the functions $\ell_0, \ell_1$ are positive on $[a, b]$, so $\Lambda_1 = 1$.
 
 ::: theorem thm:itp-lebesgue (Lebesgue's inequality)
@@ -27,6 +30,9 @@ $$ \lVert f - I_n f \rVert_\infty \le (1 + \Lambda_n) \, \lVert f - p^* \rVert_\
 
 ::: proof
 The map $I_n$ reproduces $\mathcal{P}_n$, so $I_n p^* = p^*$. Then $f - I_n f = (f - p^*) - I_n (f - p^*)$, and $\lVert I_n g \rVert_\infty \le \Lambda_n \lVert g \rVert_\infty$ for every $g$.
+:::
+
+::: lean thm:itp-lebesgue
 :::
 
 By the Weierstrass theorem (@thm:weierstrass-approximation), $\lVert f - p^* \rVert_\infty \to 0$. So interpolation is nearly as good as the best approximation when $\Lambda_n$ is small. @fig:itp-lebesgue compares the Lebesgue functions of two sets of 10 points.
@@ -49,6 +55,9 @@ The Lebesgue constant $\Lambda_n$ against $n$, on a scale of powers of ten. Blac
 
 ::: definition def:itp-chebyshev-points (Chebyshev points)
 The **Chebyshev points** of degree $n$ are $x_j = \cos(j \pi/n)$, $j = 0, \dots, n$, on $[-1, 1]$. On $[a, b]$ they are $\frac{a + b}{2} + \frac{b - a}{2} \cos(j \pi/n)$.
+:::
+
+::: lean def:itp-chebyshev-points
 :::
 
 They are the projections onto the axis of $n + 1$ equally spaced points on the upper half of the unit circle, as @fig:itp-chebyshev-points shows. They are also the points where the Chebyshev polynomial $T_n(\cos \theta) = \cos n \theta$ takes its extreme values $\pm 1$. Near the ends the gaps are about $\pi^2/(2 n^2)$; in the middle they are about $\pi/n$.

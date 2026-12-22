@@ -1,0 +1,12 @@
+key: aharonelad2006
+type: article
+authors: [Michal Aharon, Michael Elad, Alfred Bruckstein]
+title: "K-SVD: an algorithm for designing overcomplete dictionaries for sparse representation"
+journal: IEEE Transactions on Signal Processing
+volume: 54
+number: 11
+year: 2006
+pages: 4311-4322
+doi: 10.1109/TSP.2006.881199
+open: false
+note: Learns a dictionary from data by sparse coding and an update of one column at a time with a singular value decomposition.

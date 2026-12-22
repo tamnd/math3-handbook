@@ -1,7 +1,7 @@
 ---
 title: Nguyên lý chuồng bồ câu vô hạn
 source: content/D1-discrete-mathematics/04-pigeonhole/06-infinite-pigeonhole.md
-source_hash: "297ef882"
+source_hash: "545815db"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Cho $(a_n)_{n \ge 1}$ là một dãy chỉ nhận hữu hạn giá trị. Khi đ
 Áp dụng @thm:pigeonhole-infinite cho ánh xạ $n \mapsto a_n$ từ tập các số nguyên dương vào tập hữu hạn các giá trị. Có một giá trị $v$ với thớ vô hạn $\{n_1 < n_2 < n_3 < \cdots\}$, và $a_{n_1}, a_{n_2}, \dots$ là một dãy con có mọi số hạng bằng $v$.
 :::
 
+::: lean cor:pig-constant-subsequence
+:::
+
 ## Dãy con đơn điệu vô hạn
 
 Định lý Erdős-Szekeres có một dạng vô hạn. Chứng minh của nó dùng @thm:pigeonhole-infinite lặp đi lặp lại, và cách dùng lặp này chính là khuôn mẫu của định lý Ramsey vô hạn ở Chương 14.
@@ -47,6 +50,9 @@ Với hai chỉ số $i < j$, ta gọi cặp $(i, j)$ là *lên* nếu $a_i < a_
 Bắt đầu với $S_0 = \{1, 2, 3, \dots\}$. Ở bước $k \ge 1$, gọi $i_k$ là phần tử nhỏ nhất của $S_{k-1}$. Mỗi $j$ thuộc $S_{k-1}$ với $j > i_k$ làm cho cặp $(i_k, j)$ là lên hoặc xuống; đây là một ánh xạ từ một tập vô hạn vào một tập gồm hai màu. Theo @thm:pigeonhole-infinite, có một màu, ta gọi là $c_k$, có thớ vô hạn, và ta đặt $S_k$ là thớ đó. Khi đó $S_k \subseteq S_{k-1}$, mọi phần tử của $S_k$ đều lớn hơn $i_k$, và cặp $(i_k, j)$ có màu $c_k$ với mọi $j \in S_k$.
 
 Vì $i_l \in S_{l-1} \subseteq S_k$ với $l > k$, mỗi cặp $(i_k, i_l)$ với $k < l$ đều có màu $c_k$: màu chỉ phụ thuộc vào chỉ số thứ nhất. Bây giờ áp dụng @thm:pigeonhole-infinite thêm một lần nữa, cho ánh xạ $k \mapsto c_k$. Có một màu $c$ bằng màu $c_k$ với vô hạn giá trị $k$, chẳng hạn $k_1 < k_2 < \cdots$. Nếu $c$ là lên thì $a_{i_{k_1}} < a_{i_{k_2}} < \cdots$; nếu $c$ là xuống thì $a_{i_{k_1}} \ge a_{i_{k_2}} \ge \cdots$.
+:::
+
+::: lean prop:pig-infinite-monotone
 :::
 
 N1 Chương 3 chứng minh cùng sự kiện này bằng các đỉnh, tức các số hạng lớn hơn hoặc bằng mọi số hạng đứng sau, và dùng nó cho định lý Bolzano-Weierstrass. Chứng minh ở đây không dùng thứ tự nào trên tập số thực ngoài việc so sánh hai số hạng, nên nó đúng cho mọi quy tắc gán cho mỗi cặp một trong hai màu. Đó là định lý Ramsey vô hạn cho các cặp, và Chương 14 chứng minh nó theo đúng các bước này.
