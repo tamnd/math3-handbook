@@ -37,13 +37,13 @@ def ladder(c):
     names = ("i-1", "i", "i+1")
     for k, d in enumerate(names):
         T = 360 * k
-        piece(c, T + 232, T + 258, width=0.9)
+        piece(c, T + 237, T + 258, width=0.9)
         piece(c, T + 282, T + 308, width=0.9)
         for t, X in ((218, "A"), (270, "B"), (322, "C")):
             c.label(at(T + t), f"H^{{{d}}}({X})", pos="center")
         if k < 2:
-            piece(c, T + 337, T + 563, color="accent", width=0.9)
+            piece(c, T + 337, T + 555, color="accent", width=0.9)
             x, y = at(T + 450)
             c.label((x, y), r"\delta", pos="center", color="accent", halo=True)
-    piece(c, 90, 203, color="muted", width=0.7, dash="dashed")
+    piece(c, 90, 195, color="muted", width=0.7, dash="dashed")
     piece(c, 1057, 1170, color="muted", width=0.7, dash="dashed")
