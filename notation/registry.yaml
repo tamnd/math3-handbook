@@ -2874,6 +2874,8 @@ symbols:
         scope: G5/02-fundamental-group
       - scope: A8
         meaning: the central character of an irreducible character chi, a homomorphism from the center of C[G] to C, as \omega_\chi; its value \omega_\chi(C) at the sum of a class C is |C| chi(g)/chi(1) for g in C
+      - scope: G6/09-uniformization
+        meaning: the harmonic function on Omega \ D with the value 1 on the boundary of the disc D and 0 on the boundary of Omega, as \omega_\Omega
   # N2 Multivariable Calculus, Chapter 12
   - latex: 'ds'
     meaning: the arc length element of a curve, the speed times dt
@@ -5273,6 +5275,8 @@ symbols:
         meaning: the quadratic model m_k(p) of f around the point x_k
       - scope: G6/02-branched-coverings
         meaning: the order m_i of the stabilizers over the branch point y_i of X to X/G
+      - scope: G6/09-uniformization
+        meaning: the hyperbolic metric of the disc or of the half plane, as m_{\mathbb{D}} and m_H
   - latex: '\operatorname{Tr}_{.}(.)'
     meaning: the field trace of β, the trace of multiplication by β
     concept: field-trace
@@ -7159,6 +7163,9 @@ symbols:
     meaning: the scaled multiplier u_k = y_k/rho of ADMM
     concept: admm
     volume: C4
+    local:
+      - scope: G6/09-uniformization
+        meaning: the Poisson modification of a subharmonic function u in a closed coordinate disc B, as u_B
   # C4 Optimization, Chapter 11
   - latex: '\sigma^2(.)'
     meaning: the variance sigma^2(x) of the stochastic gradient at x
@@ -8955,3 +8962,16 @@ symbols:
     meaning: the energy of a Lagrange top without the constant part M_3^2/(2 I_3)
     concept: heavy-top
     volume: C8
+  # G6 Riemann Surfaces, Chapter 9
+  - latex: 'G_p'
+    meaning: Green's function of a Riemann surface with the pole p
+    concept: green-function-surface
+    volume: G6
+  - latex: '\mathcal{F}_p'
+    meaning: the Perron family whose envelope is Green's function G_p
+    concept: green-function-surface
+    volume: G6
+  - latex: 'f_p'
+    meaning: the map of a simply connected surface into the disc with f_p(p) = 0, or into the sphere with a simple pole at p
+    concept: uniformization-theorem
+    volume: G6

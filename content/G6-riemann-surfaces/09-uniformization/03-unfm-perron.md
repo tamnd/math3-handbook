@@ -33,7 +33,7 @@ So on $\operatorname{int} B$ the function $s$ is either harmonic or $\infty$ eve
 
 The proof is short because the family has many members. The second sequence is needed: the functions $w_n$ were chosen for the point $x_0$ only, and $w = s$ must be shown at the other points.
 
-This is *Perron's method*: to find a harmonic function with a given property, take the subharmonic functions with a weaker form of the property, check that they form a Perron family, bound them at one point, and study the envelope at the boundary.
+This is *Perron's method*. To find a harmonic function with a given property, take the subharmonic functions with a weaker form of the property. Check that they form a Perron family, bound them at one point, and study the envelope at the boundary.
 
 ## Potentials on parts of a surface
 
@@ -122,7 +122,7 @@ func Green(n int, inside func(x, y float64) bool, tol float64) ([][]float64, int
 }
 ```
 
-Call a grid function $v$ low if at each inner point it is at most the new value of step 2. The function $0$ is low. A step raises one value of a low function, and the new function is again low, since the other means do not go down. The equations for $g$ have a solution: if the terms $\frac{\pi}{2}$ are left out, a solution has its maximum and its minimum at outer points, so it is $0$, and a square linear system with this property is always solvable. If $v \leq g$ before a step, then $v \leq g$ after it, since the mean of $v$ is at most that of $g$. So the values rise and are bounded, and they converge to a solution of the equations, which is $g$. This is a discrete copy of the proof above.
+Call a grid function $v$ low if at each inner point it is at most the new value of step 2. The function $0$ is low. A step raises one value of a low function, and the new function is again low, since the other means do not go down. The equations for $g$ have a solution. For if the terms $\frac{\pi}{2}$ are left out, a solution has its maximum and its minimum at outer points, so it is $0$. A square linear system with this property is always solvable. If $v \leq g$ before a step, then $v \leq g$ after it, since the mean of $v$ is at most that of $g$. So the values rise and are bounded, and they converge to a solution of the equations, which is $g$. This is a discrete copy of the proof above.
 
 The limit $g$ is close to Green's function for a small step, but we have not proved an error bound. For the unit disc we compare with $- \log |z|$. At $|z| = \frac{1}{2}$ on the axis the value should be $\log 2 = 0.6931$. The tests find the errors $0.0256$, $0.0147$ and $0.0081$ for $n = 20$, $40$ and $80$. For $n = 200$ and the tolerance $10^{-7}$ the program needs $28594$ sweeps and the error is $0.0032$. In these runs the error falls roughly like the step of the grid. The circle passes between the grid points, so a zero boundary value is imposed at a wrong place, up to one step away.
 

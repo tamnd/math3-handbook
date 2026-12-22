@@ -64,7 +64,7 @@ Let $K$ be compact. With $\chi = 1$ on $K$ and $\| d\chi \| < \varepsilon$ we ge
 ## The theorem
 
 ::: theorem thm:unfm-green (Existence of Green's function)
-Let $X$ be a Riemann surface and $p \in X$. Then $X$ has a Green's function with the pole $p$ if and only if $X$ does not have small cutoffs. So if Green's function exists for one pole, it exists for each pole. In that case $G_p$ is the envelope of the Perron family $\mathcal{F}_p$ of all subharmonic functions $v \geq 0$ on $X \setminus \{ p \}$ that are $0$ outside a compact subset of $X$ and for which $v + \log |z|$ is bounded above near $p$.
+Let $X$ be a Riemann surface and $p \in X$. Then $X$ has a Green's function with the pole $p$ if and only if $X$ does not have small cutoffs. So if Green's function exists for one pole, it exists for each pole. Let $\mathcal{F}_p$ be the set of all subharmonic functions $v \geq 0$ on $X \setminus \{ p \}$ that are $0$ outside a compact subset of $X$ and for which $v + \log |z|$ is bounded above near $p$. It is a Perron family, and if $G_p$ exists, it is the envelope of $\mathcal{F}_p$.
 :::
 
 The second condition on $v$ keeps the family away from the boundary, and the third limits the charge at $p$.
