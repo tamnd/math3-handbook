@@ -14,7 +14,7 @@ A **window function** of length $N$ is a real signal $w$ with $w[n] \ge 0$ for $
 5. the **Kaiser window** with the parameter $\beta \ge 0$, $w[n] = I_0\big( \beta \sqrt{1 - (\tfrac{2n}{N} - 1)^2} \big) / I_0(\beta)$, where $I_0(t) = \sum_{j \ge 0} \frac{(t/2)^{2j}}{(j!)^2}$.
 :::
 
-All five start from the same idea: the samples in the middle count fully, and all but the first window fade out the samples at the ends. Each satisfies $w[n] = w[N - n]$ for $1 \le n \le N - 1$. This is the periodic form of the windows, with $N$ and not $N - 1$ in the fractions.
+All but the first window fade out the samples at the ends. Each satisfies $w[n] = w[N - n]$ for $1 \le n \le N - 1$. This is the periodic form of the windows, with $N$ and not $N - 1$ in the fractions.
 
 ::: proposition prop:fftp-leakage (Leakage)
 Let $w$ be a window function of length $N$.
@@ -68,10 +68,10 @@ The table has four measures for all five windows at $N = 64$. The width is the d
 | Blackman | 6 | $-58.11$ dB | $-1.10$ dB | 1.73 |
 | Kaiser, $\beta = 8.6$ | 5.83 | $-63.37$ dB | $-1.11$ dB | 1.72 |
 
-The decibels are relative to $\hat w(0)$. Every row pays for low side lobes with a wide main lobe. The Kaiser window has a parameter for this exchange: a larger $\beta$ lowers the side lobes and widens the main lobe, and $\beta = 0$ is the rectangular window.
+The decibels are relative to $\hat w(0)$. Every row pays for low side lobes with a wide main lobe. The Kaiser window has a parameter for this exchange: a larger $\beta$ lowers the side lobes and widens the main lobe.
 
 ::: example ex:fftp-weak-tone (A weak tone beside a strong one)
-Add to the tone of 440 Hz a tone of 550 Hz with the amplitude $0.01$, which is $-40$ dB relative to the first. It has the position $70.4$. Without a window, the strong tone by itself gives $0.0200$ at bin 70, twice the weak tone. In @fig:fftp-weak-tone the sum shows $0.0125$ at bin 70 and $0.0237$ at bin 71. This is a small step in a smooth slope, and nobody would call it a tone.
+Add to the tone of 440 Hz a tone of 550 Hz with the amplitude $0.01$, which is $-40$ dB relative to the first. It has the position $70.4$. Without a window, the strong tone by itself gives $0.0200$ at bin 70, twice the weak tone. In @fig:fftp-weak-tone the sum shows $0.0125$ at bin 70 and $0.0237$ at bin 71. This is a small step in a smooth slope, not a peak.
 
 With the Hann window the strong tone leaks only $0.00011$ into bin 70. The sum shows $0.0091$ there, which is $-40.8$ dB, and at the bins 65 and 75 the values are $0.0004$ and $0.0001$. The weak tone stands free. Its amplitude reads a little low because $70.4$ is not a bin.
 :::

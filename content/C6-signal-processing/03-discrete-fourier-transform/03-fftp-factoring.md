@@ -26,7 +26,7 @@ The factors $e^{-2\pi i n_1 k_2/N}$ are the [twiddle factors]{.idx}. The theorem
 The indices for $N = 12 = 3 \cdot 4$. Left: the time $n = n_1 + 3n_2$. Each row is transformed, with length 4. Middle: the exponents $n_1 k_2$ of the twiddle factors $e^{-2\pi i n_1 k_2/12}$. Right: the bins $k = k_2 + 4k_1$ after the transforms of the columns, with length 3.
 :::
 
-In the figure the time runs down the columns, and the bins run along the rows. This is the change of order that every fast transform has somewhere.
+In the figure the time runs down the columns, and the bins run along the rows. Every fast transform has such a change of order.
 
 ::: example ex:fftp-length-six (Length 6 from lengths 2 and 3)
 Let $x = (0, 1, 2, 3, 4, 5)$, $N_1 = 2$ and $N_2 = 3$. The even samples $(0, 2, 4)$ have the transform $E = (6, -3 + \sqrt3\, i, -3 - \sqrt3\, i)$. The odd samples are larger by 1, so only the entry at bin 0 changes: $O = (9, -3 + \sqrt3\, i, -3 - \sqrt3\, i)$.
@@ -40,7 +40,7 @@ The entries $k$ and $6 - k$ are conjugate, as @prop:fftp-bins (c) demands.
 
 ## All prime factors
 
-Now split again. The transforms of length $N_2$ can be split when $N_2$ is not prime, and so on down to the primes. This is the **mixed-radix fast Fourier transform**. The name says that the factors, the radices, may differ.
+The transforms of length $N_2$ can be split again, and so on down to the primes. This is the **mixed-radix fast Fourier transform**: the factors, the radices, may differ.
 
 ::: algorithm alg:fftp-mixed (Mixed-radix transform)
 Input: $x[0], \dots, x[N-1]$ with $N \ge 1$.
@@ -82,11 +82,11 @@ return X
 
 What does it cost? Let $C(N)$ be the number of complex products, those with the factor 1 included. A prime length has $C(p) = p^2$. The split gives $C(N) = p\, C(m) + N + m p^2$, so $\frac{C(N)}{N} = \frac{C(m)}{m} + 1 + p$. For $N = p_1 p_2 \cdots p_r$ with primes $p_i$ we get
 $$ C(N) = N (p_1 + p_2 + \dots + p_r + r - 1) . $$ {#eq:fftp-cost}
-The number of additions is $N \sum_i (p_i - 1)$ by the same recursion. So the cost is of the order $N(p_1 + \dots + p_r)$. For $N = 1000 = 2^3 \cdot 5^3$ this is $26000$ products instead of a million. For the prime $1009$ it is $1009^2 = 1018081$, and nothing is gained. @fig:fftp-costs shows how much the cost jumps from one length to the next. Many programs pad a signal to a length with small prime factors, if the length is free.
+The number of additions is $N \sum_i (p_i - 1)$ by the same recursion. So the cost is of the order $N(p_1 + \dots + p_r)$. For $N = 1000 = 2^3 \cdot 5^3$ this is $26000$ products instead of a million. For the prime $1009$ it is $1009^2 = 1018081$, and nothing is gained. @fig:fftp-costs shows how the cost jumps from one length to the next.
 
 ## Real signals and split radix
 
-A real record has half as many numbers as a complex one, and its transform is known from half of its bins. The work can be halved too.
+A real record has half as many numbers as a complex one, and the work can be halved too.
 
 ::: proposition prop:fftp-real (Real signals)
 Let $N$ be even and $x$ real. Put $z[n] = x[2n] + i\, x[2n+1]$ for $0 \le n < \frac N2$, with the transform $Z$ of length $\frac N2$, and $Z[\frac N2] = Z[0]$. For $0 \le k < \frac N2$ let
@@ -98,7 +98,7 @@ You prove this in @exr:fftp-real. One complex transform of half the length and o
 
 For powers of 2 the count can fall further. Count real operations, with six for a complex product and two for a complex sum. The radix-2 transform with $\frac N2 \log_2 N$ products and $N \log_2 N$ sums has $5N \log_2 N$ of them, which is $51200$ for $N = 1024$. Some products are with $1$ or $-i$ and need no work, and those with $\frac{\pm 1 \pm i}{\sqrt2}$ need four operations. With these savings radix 2 needs $5N \log_2 N - 10N + 16$ operations, here $40976$.
 
-The [split radix]{.idx} transform splits the even samples off as one part and the odd samples as two parts of length $\frac N4$. It needs $4N \log_2 N - 6N + 8$ operations for $N = 2^t \ge 2$ [@duhamelhollmann1984]. For $N = 1024$ this is $34824$, less by 15 percent than radix 2 with the same savings. You derive the count in @exr:fftp-split-radix.
+The [split radix]{.idx} transform splits the even samples off as one part and the odd samples as two parts of length $\frac N4$. It needs $4N \log_2 N - 6N + 8$ operations for $N = 2^t \ge 2$ [@duhamelhollmann1984]. For $N = 1024$ this is $34824$, less by 15 percent than radix 2 with the same savings. The derivation is @exr:fftp-split-radix.
 
 ::: check chk:fftp-factoring
 1. How many complex products does @eq:fftp-cost give for $N = 12$? Compare with $N^2$.

@@ -34,7 +34,7 @@ By part (b) [[zero-padding|zero padding]] computes more points of the same curve
 
 New points do not separate tones that the curve has already merged. Take two tones of 440 and 442 Hz, both $\cos(2\pi \nu n/F)$ with the amplitude 1. In 1024 samples they are $0.26$ bins apart. The curve $\lvert \hat x \rvert$ has one maximum, at $441.0$ Hz, and no number of zeros gives a second one. A record of 4096 samples lasts half a second, and there the two tones are $1.02$ bins apart. Its curve has two maxima, at $439.7$ and $442.3$ Hz.
 
-So the length of the record in seconds decides which tones we can separate. As a rule, two tones need a distance of at least one or two bins, that is, of one or two turns more in the time of the record. The next section makes this rule exact for one tone at a time.
+So the length of the record in seconds decides which tones we can separate. As a rule, two tones need a distance of at least one or two bins, that is, of one or two turns more in the time of the record.
 
 ::: check chk:fftp-opening
 1. A record has 2000 samples at 48000 samples per second. How far apart are the bins? Which bin is nearest to 440 Hz?

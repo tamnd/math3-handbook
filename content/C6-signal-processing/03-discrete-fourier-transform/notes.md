@@ -12,9 +12,9 @@ Strang proposed circulant preconditioners in 1986 [@strang1986]. Chan and Strang
 
 ## Where it goes
 
-Chapter 4 designs filters, and @alg:fftp-overlap-add runs them on long signals. Chapter 6 treats noise that is not white. Its Toeplitz systems for prediction have a special right side, and there a direct method with order $N^2$ operations is common. Chapter 8 measures only a few numbers of a sparse signal, some of them entries of its transform.
+Chapter 4 designs filters, and @alg:fftp-overlap-add runs them on long signals. Chapter 6 treats noise that is not white. Chapter 8 measures only a few numbers of a sparse signal, some of them entries of its transform.
 
-Uneven sample times (@sec:smpl-irregular) need another fast transform, which combines an ordinary one with a smooth window. The book of Plonka, Potts, Steidl and Tasche treats it [@plonka2023].
+For the fast transform with uneven sample times (@sec:smpl-irregular) see the book of Plonka, Potts, Steidl and Tasche [@plonka2023].
 
 ## Other books
 

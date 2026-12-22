@@ -2,7 +2,7 @@
 title: Any length in order N log N
 ---
 
-For a prime length @thm:fftp-cooley-tukey has nothing to split. But sometimes the length is given. For example, 1009 samples may hold a whole number of turns of a machine, and a longer record would leak. In 1970 Bluestein found a way with one line of algebra:
+For a prime length @thm:fftp-cooley-tukey has nothing to split. But sometimes the length is given: 1009 samples may hold a whole number of turns of a machine, and a longer record would leak. In 1970 Bluestein found a way with one line of algebra:
 $$ 2kn = k^2 + n^2 - (k - n)^2 . $$ {#eq:fftp-square}
 It turns the product $kn$ in the exponent into a difference $k - n$, and a sum over differences is a convolution.
 
@@ -24,7 +24,7 @@ For the cost, take for $L$ the smallest power of 2 with $L \ge 2N - 1$. Then $L 
 
 The signal $c$ is a [chirp]{.idx}: its frequency grows with time. Does it repeat after $N$ steps, so that a convolution of length $N$ would do? We have
 $$ c[n + N] = e^{-\pi i (n^2 + 2nN + N^2)/N} = (-1)^N c[n] . $$
-For even $N$ the chirp has the period $N$, and @eq:fftp-bluestein holds also with $L = N$ and $b = \overline{c}$. For odd $N$ it has the period $2N$ only. In both cases $L \ge 2N - 1$ lets us choose a power of 2, and this is the point of the method. A convolution of length $N$ is no easier than the transform.
+For even $N$ the chirp has the period $N$, and @eq:fftp-bluestein holds also with $L = N$ and $b = \overline{c}$. For odd $N$ it has the period $2N$ only. A convolution of length $N$ is no easier than the transform. The point of the method is that $L \ge 2N - 1$ lets us choose a power of 2.
 
 ::: algorithm alg:fftp-bluestein (Bluestein's algorithm)
 Input: $x[0], \dots, x[N-1]$ with any $N \ge 1$.
@@ -73,7 +73,7 @@ where the first term uses $b[1]$ and the third uses $b[15]$. Times $c[1]$ this i
 For $N = 10^6$ the number $\frac{\pi n^2}{N}$ grows to about $3 \cdot 10^6$. Its rounding error is then of the size $3 \cdot 10^6\, u$, and all of it goes into the angle. So reduce $n^2$ modulo $2N$ with integers first, as in step 2. Do not reduce modulo $N$: this changes the sign of $c[n]$ whenever $\lfloor n^2/N \rfloor$ is odd.
 :::
 
-There is a second way for prime lengths, found by Rader two years earlier. It orders the bins by the powers of a primitive root, a number whose powers give all classes modulo $N$ except $0$. It also ends in a convolution (@exr:fftp-rader). So every length has a fast transform, and "of order $N \log N$" needs no condition on $N$.
+There is a second way for prime lengths, found by Rader two years earlier. It orders the bins by the powers of a primitive root, a number whose powers give all classes modulo $N$ except $0$. It also ends in a convolution (@exr:fftp-rader).
 
 ::: check chk:fftp-bluestein
 1. Which $L$ does the algorithm take for $N = 500$, and which for $N = 520$?

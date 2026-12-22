@@ -2,13 +2,13 @@
 title: Toeplitz systems
 ---
 
-Filtering is a matrix product, $y = Tx$, where the entry of $T$ in the row $j$ and the column $k$ is $h[j - k]$. Here is the opposite question: we know $y$ and look for $x$. Such systems appear when we undo a filter and when we predict a signal from its past (Chapter 6). For $N$ unknowns, elimination costs of the order of $N^3$ operations. The matrix has only $2N - 1$ different entries, and we can do better.
+Filtering is a matrix product, $y = Tx$, where the entry of $T$ in the row $j$ and the column $k$ is $h[j - k]$. If we know $y$ and look for $x$, we must solve a system. Such systems appear when we undo a filter and when we predict a signal from its past (Chapter 6). Elimination costs of the order of $N^3$ operations for $N$ unknowns. The matrix has only $2N - 1$ different entries, and we can do better.
 
 ::: definition def:fftp-toeplitz (Toeplitz and circulant matrices)
 The rows and columns of an $N \times N$ matrix are numbered from $0$ to $N - 1$. A **Toeplitz matrix** has entries $T_{jk} = t[j - k]$ that depend only on $j - k$. A **circulant matrix** has entries $C_{jk} = c[(j - k) \bmod N]$ for a signal $c$ of length $N$, which is its first column.
 :::
 
-A Toeplitz matrix is constant along each diagonal. In a circulant matrix each column is the column before it, moved down by one place, and the last entry goes to the top. For $N = 3$:
+A Toeplitz matrix is constant along each diagonal. In a circulant matrix each column is the column before it, moved down by one place around the circle. For $N = 3$:
 $$ T = \begin{pmatrix} t[0] & t[-1] & t[-2] \\ t[1] & t[0] & t[-1] \\ t[2] & t[1] & t[0] \end{pmatrix} , \qquad C = \begin{pmatrix} c[0] & c[2] & c[1] \\ c[1] & c[0] & c[2] \\ c[2] & c[1] & c[0] \end{pmatrix} . $$
 
 ::: proposition prop:fftp-toeplitz-product (Products with Toeplitz matrices)
@@ -81,17 +81,17 @@ We solve $T_N x = b$ with $b = (1, \dots, 1)$ until the residual is $10^{-10}$ o
 | steps without a preconditioner | 40 | 92 | 144 |
 | steps with Strang's matrix | 3 | 3 | 2 |
 
-The first row can change by one or two with the rounding of your machine. For a right side of random numbers and $N = 1024$ the counts are about $201$ and $3$. @fig:fftp-eigenvalues shows the eigenvalues before and after.
+The first row can change a little with the rounding of your machine. For a right side of random numbers and $N = 1024$ the counts are about $201$ and $3$. @fig:fftp-eigenvalues shows the eigenvalues before and after.
 :::
 
 ::: figure fig:fftp-eigenvalues {fig=c6-fftp-eigenvalues width=1}
 Eigenvalues for $t[k] = 0.9^{\lvert k \rvert}$, each one a mark on a logarithmic axis. For each $N$ the upper row (hollow circles) belongs to $T_N$ and the lower row (filled dots) to $C_N^{-1} T_N$. Two filled dots stand apart from 1 (dotted line), at $0.526$ and at $10$, and their places do not change with $N$.
 :::
 
-The theorem needs $\hat t > 0$ on the whole circle. If $\hat t$ has a zero, the condition numbers of $T_N$ grow with $N$, and $C_N$ can be singular. The decay of $t$ matters too. The matrix @eq:fftp-strang drops the corners of $T_N$, and this is harmless only if they are small.
+The theorem needs $\hat t > 0$ on the whole circle. If $\hat t$ has a zero, the condition numbers of $T_N$ grow with $N$, and $C_N$ can be singular. The decay of $t$ matters too: @eq:fftp-strang drops the corners of $T_N$, and they must be small.
 
-::: remark rem:fftp-other-preconditioners (Complex entries, other choices)
-The theorem and its proof hold for complex $t$ with $t[-k] = \overline{t[k]}$, if $c_N[n] = \overline{t[N - n]}$ for $n > \frac N2$ and, for even $N$, the entry $c_N[\frac N2]$ is replaced by $0$. T. F. Chan proposed the circulant matrix that is nearest to $T_N$ in the Frobenius norm [@chan1988]. It has the first column $\frac{(N - n)\, t[n] + n\, t[n - N]}{N}$, and it is positive definite whenever $T_N$ is.
+::: remark rem:fftp-other-preconditioners (Another choice)
+T. F. Chan proposed the circulant matrix that is nearest to $T_N$ in the Frobenius norm [@chan1988]. It has the first column $\frac{(N - n)\, t[n] + n\, t[n - N]}{N}$, and it is positive definite whenever $T_N$ is.
 :::
 
 ::: check chk:fftp-toeplitz

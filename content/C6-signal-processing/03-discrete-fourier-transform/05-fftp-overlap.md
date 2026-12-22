@@ -2,7 +2,7 @@
 title: Long convolutions
 ---
 
-A filter with $M + 1$ taps acts on a signal by $y[n] = \sum_{m=0}^{M} h[m]\, x[n - m]$. That costs $M + 1$ products per sample. With one transform of the whole signal the cost per sample would be of the order of the logarithm of its length. But a telephone call has no last sample yet, and nobody wants to wait for the end. We cut the signal into blocks.
+A filter with $M + 1$ taps acts on a signal by $y[n] = \sum_{m=0}^{M} h[m]\, x[n - m]$. That costs $M + 1$ products per sample. One transform of the whole signal would be cheaper, but a telephone call has no last sample yet. We cut the signal into blocks.
 
 ::: proposition prop:fftp-overlap-add (Overlap and add)
 Let $h$ be a filter with $h[n] = 0$ for $n < 0$ and for $n > M$. Let $x$ be a signal with $x[n] = 0$ for $n < 0$, let $B \ge 1$, and let

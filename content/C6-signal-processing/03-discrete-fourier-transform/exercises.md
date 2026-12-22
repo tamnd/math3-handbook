@@ -100,5 +100,4 @@ In Mathlib the transform of `x : ZMod N → ℂ` is `ZMod.dft x`, the sum @eq:ff
 
 - A friend adds zeros to a record until it is 16 times longer and says: "Now my resolution is 16 times better." What is true in this sentence, and what is not?
 - Your record of noise gives a ragged periodogram. Someone proposes to record for one more hour. When does this help, and what must you change in the analysis?
-- The bound for the rounding error holds for each signal, the measured error is 30 times smaller. Which of the two numbers would you put in the manual of a program?
 - Project: record a sustained note of an instrument or your voice for some seconds. Choose a window and a length, find the frequencies of the largest peaks, and test with @prop:fftp-largest-ordinate which peaks rise above the noise of a silent record from the same room.
