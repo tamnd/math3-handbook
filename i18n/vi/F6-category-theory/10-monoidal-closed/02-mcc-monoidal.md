@@ -1,7 +1,7 @@
 ---
 title: Phạm trù monoidal
 source: content/F6-category-theory/10-monoidal-closed/02-mcc-monoidal.md
-source_hash: "b13b4171"
+source_hash: "ec6aa0b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ sao cho với mọi vật $A$, $B$, $C$ và $D$, ngũ giác và tam giác giao h
 $$ (1_A \otimes \alpha_{B, C, D}) \circ \alpha_{A, B \otimes C, D} \circ (\alpha_{A, B, C} \otimes 1_D) = \alpha_{A, B, C \otimes D} \circ \alpha_{A \otimes B, C, D} , $$ {#eq:mcc-pentagon}
 $$ (1_A \otimes \lambda_B) \circ \alpha_{A, I, B} = \rho_A \otimes 1_B . $$ {#eq:mcc-triangle}
 Hàm tử $\otimes$ là tích monoidal, $I$ là **vật đơn vị**, $\alpha$ là phép kết hợp, và $\lambda$ và $\rho$ là phép đơn vị trái và phép đơn vị phải. Phạm trù monoidal là chặt khi $\alpha$, $\lambda$ và $\rho$ là các cấu xạ đồng nhất.
+:::
+
+::: lean def:mcc-monoidal
 :::
 
 Phép kết hợp là tự nhiên theo cả ba biến cùng lúc, như trong @sec:mcc-opening. Ngũ giác so sánh hai cách chuyển các dấu ngoặc của $((A \otimes B) \otimes C) \otimes D$ sang phải, như trong @fig:mcc-pentagon. Tam giác liên hệ phép kết hợp với các phép đơn vị.

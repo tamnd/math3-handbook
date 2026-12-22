@@ -16,6 +16,9 @@ $$ |t_{11}|^2 = \lVert Te_1 \rVert^2 = \lVert T^*e_1 \rVert^2 = |t_{11}|^2 + |t_
 So $t_{12} = \dots = t_{1n} = 0$. Now column 2 of $T$ is $t_{22}e_2$, and the same comparison for $e_2$ gives $t_{23} = \dots = t_{2n} = 0$. Continue row by row.
 :::
 
+::: lean lem:spec-triangular-normal
+:::
+
 ## The theorem
 
 ::: theorem thm:spec-complex (Complex spectral theorem)
@@ -30,6 +33,9 @@ For matrices: $A$ is normal if and only if $A = UDU^*$ with $U$ unitary and $D$ 
 
 ::: proof
 Statements 2 and 3 say the same thing. Statement 3 gives statement 1, as at the start of @sec:spec-normal: in an orthonormal basis the matrix of $T^*$ is the conjugate transpose $\overline{D}$, and $\overline{D}D = D\overline{D}$. Now let $T$ be normal. By Schur's theorem (@thm:spec-schur), the matrix $A$ of $T$ in some orthonormal basis is upper triangular. In an orthonormal basis the matrix of $T^*$ is $A^*$, so $A^*A = AA^*$. By @lem:spec-triangular-normal, $A$ is diagonal.
+:::
+
+::: lean thm:spec-complex
 :::
 
 A1 proved the real form of this theorem (@thm:spectral-real): a real matrix has a real orthonormal basis of eigenvectors exactly when it is symmetric. A real symmetric matrix is self-adjoint, so its eigenvalues are real. Then the real eigenspaces have the full dimension, and the complex theorem gives the real one.

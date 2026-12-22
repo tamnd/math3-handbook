@@ -1,12 +1,12 @@
 ---
 title: "Phương trình Hamilton-Jacobi"
 source: content/C8-classical-mechanics/09-hamilton-jacobi/02-hjac-equation.md
-source_hash: "8b6fce4c"
+source_hash: "6c96b1bb"
 translator: agent
 reviewed_by: ""
 ---
 
-Ta muốn một hàm $S(q, P)$ biến $H$ thành một hàm $K(P)$. Vì $p = \partial S/\partial q$, đây là một phương trình đạo hàm riêng cho $S$ [@arnold1989, §47], [@landau1976, §47].
+Ta muốn một hàm $S(q, P)$ biến $H$ thành một hàm $K(P)$. Vì $p = \partial S/\partial q$, đây là một phương trình đạo hàm riêng cho $S$ [@arnold1989, §47], [@landau1976, Chapter VII].
 
 ## Phương trình
 

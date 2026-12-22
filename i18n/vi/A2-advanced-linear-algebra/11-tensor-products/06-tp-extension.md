@@ -1,7 +1,7 @@
 ---
 title: Mở rộng vô hướng
 source: content/A2-advanced-linear-algebra/11-tensor-products/06-tp-extension.md
-source_hash: "22f760af"
+source_hash: "221e76e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Các quy tắc của @prop:tp-map-product cho $z \cdot (z' \cdot t) = (zz') \cdo
 
 ::: definition def:tp-complexification (Phức hóa)
 **Phức hóa** của một không gian vectơ thực $V$ là không gian vectơ phức $V_{\mathbb{C}} = \mathbb{C} \otimes_{\mathbb{R}} V$, với phép nhân với vô hướng phức ở trên. Phức hóa của một ánh xạ tuyến tính thực $T : V \to W$ là $T_{\mathbb{C}} = \mathrm{id}_{\mathbb{C}} \otimes T : V_{\mathbb{C}} \to W_{\mathbb{C}}$.
+:::
+
+::: lean def:tp-complexification
 :::
 
 Ánh xạ $T_{\mathbb{C}}$ là tuyến tính phức: $T_{\mathbb{C}}$ và $m_z \otimes \mathrm{id}$ giao hoán, vì theo @prop:tp-map-product cả hai ánh xạ hợp đều là $m_z \otimes T$.

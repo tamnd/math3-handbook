@@ -45,6 +45,9 @@ The product has $n$ factors of degree 1, so $l_i$ lies in $\mathcal{P}_n$. At $x
 The polynomials $l_0, \dots, l_n$ of @eq:dual-lagrange form the **Lagrange basis** of $\mathcal{P}_n$ for the nodes $t_0, \dots, t_n$.
 :::
 
+::: lean def:dual-lagrange-basis
+:::
+
 ::: proposition prop:dual-lagrange (Lagrange interpolation)
 Let $t_0, \dots, t_n$ be distinct elements of $F$. The polynomials $l_0, \dots, l_n$ form a basis of $\mathcal{P}_n$, and the evaluations $\operatorname{ev}_{t_0}, \dots, \operatorname{ev}_{t_n}$ form its dual basis. Hence for every $p$ in $\mathcal{P}_n$ and every functional $\Lambda$ on $\mathcal{P}_n$
 $$ p = \sum_{i=0}^{n} p(t_i) \, l_i , \qquad \Lambda = \sum_{i=0}^{n} \Lambda(l_i) \, \operatorname{ev}_{t_i} . $$ {#eq:dual-lagrange-expansions}
@@ -52,6 +55,9 @@ $$ p = \sum_{i=0}^{n} p(t_i) \, l_i , \qquad \Lambda = \sum_{i=0}^{n} \Lambda(l_
 
 ::: proof
 The $l_i$ are independent: if $\sum_i c_i l_i = 0$, evaluate at $t_j$ to get $c_j = 0$. They are $n + 1$ independent vectors in a space of dimension $n + 1$, so they form a basis. The equations $\operatorname{ev}_{t_j}(l_i) = l_i(t_j) = \delta_{ij}$ say that the evaluations are the dual basis. The two formulas are @eq:dual-expansions for this pair of bases.
+:::
+
+::: lean prop:dual-lagrange
 :::
 
 The first formula of @eq:dual-lagrange-expansions is the interpolation theorem of S17 (@thm:rft-interpolation), now over any field. Given values $y_0, \dots, y_n$, the polynomial $\sum_i y_i l_i$ is the only one in $\mathcal{P}_n$ with these values at the nodes. The proof here needs no uniqueness argument with roots: uniqueness is the independence of the evaluations. @fig:dual-lagrange-basis shows the Lagrange basis for the nodes 0, 1, 2, 3.

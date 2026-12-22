@@ -20,6 +20,9 @@ Let $p = x^d + a_{d-1} x^{d-1} + \dots + a_1 x + a_0$ be monic of degree $d \geq
 $$ C(p) = \begin{bmatrix} 0 & 0 & \cdots & 0 & -a_0 \\ 1 & 0 & \cdots & 0 & -a_1 \\ 0 & 1 & \cdots & 0 & -a_2 \\ \vdots & & \ddots & & \vdots \\ 0 & 0 & \cdots & 1 & -a_{d-1} \end{bmatrix}. $$
 :::
 
+::: lean def:rcf-companion
+:::
+
 It has ones directly below the diagonal, the negated coefficients of $p$ in its last column, and zeros elsewhere. For $d = 1$, $C(x - a) = [a]$. @fig:rcf-companion-shape draws the shape. Some books put the coefficients in the last row, or use the transpose. The results of this chapter hold for each of these conventions.
 
 ::: figure fig:rcf-companion-shape {fig=a2-rcf-companion-shape width=0.75}

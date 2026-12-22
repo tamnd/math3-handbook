@@ -122,7 +122,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [T2](T-number-theory.md#t2-algebraic-number-theory) | Algebraic Number Theory | 4 | T1, A7, N5 | 450 |
 | [D5](D-discrete.md#d5-coding-theory) | Coding Theory | 4 | D2, A5 | 350 |
 | [P4](P-probability.md#p4-stochastic-processes) | Stochastic Processes | 4 | P3 | 450 |
-| [C6](C-computation.md#c6-signal-processing) | Signal Processing | 4 | N8, C3 | 350 |
+| [C6](C-computation.md#c6-signal-processing) | Signal Processing | 4 | N8, C3, P1, C4 | 350 |
 | [C8](C-computation.md#c8-classical-mechanics) | Classical Mechanics | 4 | N4, G4 | 400 |
 | [C9](C-computation.md#c9-cryptography) | Cryptography | 4 | T4, P1 | 400 |
 

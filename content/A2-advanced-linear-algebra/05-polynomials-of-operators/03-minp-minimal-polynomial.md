@@ -12,8 +12,14 @@ Let $m$ be a monic polynomial of least degree among the nonzero polynomials that
 If $p = qm$, then $p(T) = q(T) m(T) = 0$. Conversely, let $p(T) = 0$ and divide: $p = qm + r$ with $\deg r < \deg m$. Then $r(T) = p(T) - q(T) m(T) = 0$, so $r$ kills $T$. By the choice of $m$, $r = 0$. If $m'$ is a second monic polynomial of the same degree that kills $T$, then $m \mid m'$, and two monic polynomials of the same degree with $m \mid m'$ are equal.
 :::
 
+::: lean lem:minp-killing
+:::
+
 ::: definition def:minp-minimal-polynomial (Minimal polynomial)
 The **minimal polynomial** $m_T$ of $T$ is the monic polynomial of least degree with $m_T(T) = 0$. The minimal polynomial $m_A$ of a square matrix $A$ is defined in the same way.
+:::
+
+::: lean def:minp-minimal-polynomial
 :::
 
 Similar matrices have the same minimal polynomial, because $p(S^{-1} A S) = S^{-1} p(A) S$. So $m_T$ is the minimal polynomial of the matrix of $T$ in any basis. The degree of $m_T$ is at least $1$, since $V \neq \{0\}$ and so $I \neq 0$.
@@ -44,6 +50,9 @@ The theorem gives the eigenvalues without a determinant. The characteristic poly
 
 ::: definition def:minp-nilpotent (Nilpotent operator)
 An operator $N$ is a **nilpotent operator** when $N^k = 0$ for some $k \geq 1$.
+:::
+
+::: lean def:minp-nilpotent
 :::
 
 If $N^k = 0$, then $m_N$ divides $x^k$, so $m_N = x^j$ for some $j \leq k$. By part 2 of @thm:minp-minimal-polynomial, the only eigenvalue of $N$ is $0$. The next section shows that $j \leq n$, so $N^n = 0$ for each nilpotent $N$ on a space of dimension $n$. The shift and the derivative of @ex:minp-nilpotent-shift are nilpotent with $j = n$.

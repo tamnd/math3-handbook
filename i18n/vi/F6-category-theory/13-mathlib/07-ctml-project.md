@@ -1,7 +1,7 @@
 ---
 title: Một dự án nhỏ
 source: content/F6-category-theory/13-mathlib/07-ctml-project.md
-source_hash: "bbce2277"
+source_hash: "ae730505"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Cho `α` và `β` là các tiền thứ tự, và cho `f : α → β` đơn đi�
 Cấu xạ `i ⟶ j` cho `i ≤ j` qua `leOfHom`, nên `h` cho `f i ≤ f j`, và `homOfLE` cho cấu xạ `f i ⟶ f j`. Các tiên đề `map_id` và `map_comp` so sánh hai cấu xạ `f i ⟶ f k`, và hai cấu xạ bất kỳ như vậy đều bằng nhau.
 :::
 
+::: lean prop:ctml-functor-monotone
+:::
+
 Hàm số liền sau trên $\mathbb{N}$ là một ví dụ. Bổ đề `Nat.succ_le_succ` chuyển $m \le n$ thành $m + 1 \le n + 1$, nên nó chứng minh tính đơn điệu.
 ```lean
 def succF : ℕ ⥤ ℕ := Monotone.functor (f := Nat.succ) (fun _ _ h => Nat.succ_le_succ h)
@@ -46,6 +49,9 @@ Cho `α` và `β` là các tiền thứ tự, và cho `gc : GaloisConnection l u
 
 ::: proof
 Theo @prop:ctml-preorder-thin, kiểu `l a ⟶ b` có một phần tử khi `l a ≤ b` và không có phần tử nào trong trường hợp ngược lại. Kiểu `a ⟶ u b` có một phần tử khi `a ≤ u b` và không có phần tử nào trong trường hợp ngược lại. Theo liên thông Galois, hai điều kiện này tương đương, nên có một song ánh giữa hai kiểu. Các phương trình về tính tự nhiên của `Adjunction.mkOfHomEquiv` so sánh hai cấu xạ của một tiền thứ tự có cùng nguồn và đích, nên chúng đúng. Mathlib dựng `gc.adjunction` theo cách này.
+:::
+
+::: lean thm:ctml-galois-adjunction
 :::
 
 Với `dbl` và `half`, liên thông Galois nói rằng $2i \le j$ khi và chỉ khi $i \le \lfloor j/2 \rfloor$. Tactic `omega` chứng minh điều này sau khi các định nghĩa được mở ra.
