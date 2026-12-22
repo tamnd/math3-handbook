@@ -1,7 +1,7 @@
 ---
 title: Ảnh trực tiếp và ảnh ngược
 source: content/F6-category-theory/12-sheaves/07-shv-images.md
-source_hash: "78474b7f"
+source_hash: "6fcd2caf"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Với $g \colon Y \to Z$, đẳng thức $(g \circ f)^{-1}(W) = f^{-1}(g^{-1}(W)
 
 Mục này nối chương với N5, và phần còn lại của sách không phụ thuộc vào nó. Các hàm chỉnh hình trên các tập mở của $\mathbb{C}$ tạo thành một bó $\mathcal{O}$, vì tính chỉnh hình là một điều kiện địa phương, như trong @prop:shv-continuous. Một mầm tại $z_0$ là một chuỗi lũy thừa theo $z - z_0$ có bán kính hội tụ dương. Theo định lý đồng nhất, một lát cắt trên một tập mở liên thông được xác định bởi mầm của nó tại một điểm. Vậy, khác với không gian étalé của $C$, không gian étalé của $\mathcal{O}$ là không gian Hausdorff. Thác triển giải tích một mầm dọc theo các đường vạch ra một thành phần liên thông của $\operatorname{Et}(\mathcal{O})$. Với mầm của một hàm lôgarit tại $1$, thành phần này là mặt Riemann của hàm lôgarit, một không gian trên $\mathbb{C} \setminus \{0\}$ giống như đường xoắn ốc của @fig:shv-covering. Hàm mũ phức và số vòng quấn của @prop:shv-exponential trở lại trong N5.
 
-G13 dựng các lược đồ từ các bó vành, G7 dùng các bó hàm chính quy trên các đa tạp đại số, G4 làm việc với các hàm trơn trên đa tạp, vốn tạo thành một bó, và G5 nghiên cứu các không gian phủ và các bó hằng địa phương.
+G13 dựng các lược đồ từ các bó vành, và G7 nghiên cứu các hàm chính quy trên các đa tạp đại số, chúng tạo thành một bó. G4 làm việc với các hàm trơn trên đa tạp, chúng cũng tạo thành một bó, và G5 nghiên cứu các không gian phủ và các bó hằng địa phương.
 
 ::: check chk:shv-images
 1. Với $f \colon \{p, q\} \to \{\ast\}$ và bó $F$ của hình vẽ, $f^{-1} f_\ast F$ là gì?
