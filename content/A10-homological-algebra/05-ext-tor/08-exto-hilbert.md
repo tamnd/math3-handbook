@@ -37,6 +37,47 @@ Input: a prime $p$, homogeneous generators of an ideal $I$ of $S = \mathbb{F}_p[
 :::
 
 ```go file=examples/A10/exto/betti.go region=betti
+// rank returns the rank of the Koszul differential of S/I that starts at
+// the exterior power i, in the internal degree j.
+func (q Quotient) rank(i, j int) int {
+	if i < 1 || i > min(q.n, j) {
+		return 0
+	}
+	target, p := q.ideal[j-i+1], q.ideal[0].p
+	image := echelon{p, map[Mono]Vector{}}
+	for S := range uint(1) << q.n {
+		if bits.OnesCount(S) != i {
+			continue
+		}
+		for _, b := range q.basis[j-i] {
+			v, sign := Vector{}, int64(1)
+			for s := range q.n {
+				if S>>s&1 == 1 {
+					rest := Mono(S&^(1<<s)) << 32
+					for m, c := range target.reduce(Vector{b + Var(s): sign}) {
+						v[rest|m] = c
+					}
+					sign = p - sign
+				}
+			}
+			image.add(v)
+		}
+	}
+	return len(image.rows)
+}
+
+// Betti returns the numbers beta(i, j) of the summands S(-j) in the terms
+// i = 0, ..., n of the minimal graded resolution of S/I.
+func (q Quotient) Betti(j int) []int {
+	beta := make([]int, q.n+1)
+	r := 0 // the rank of the map that starts at i
+	for i := 0; i <= min(q.n, j); i++ {
+		next := q.rank(i+1, j)
+		beta[i] = binomial(q.n, i)*len(q.basis[j-i]) - r - next
+		r = next
+	}
+	return beta
+}
 ```
 
 ## The theorem

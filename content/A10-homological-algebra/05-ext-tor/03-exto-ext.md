@@ -58,6 +58,22 @@ Input: integer matrices whose columns are the relations of $A$ and of $B$. Outpu
 :::
 
 ```go file=examples/A10/exto/abelian.go region=abelian
+// Functors returns A tensor B, Tor_1(A, B), Hom(A, B) and Ext^1(A, B).
+func Functors(a, b Group) (tensor, tor, hom, ext Group) {
+	var t []int64
+	for _, m := range a.Torsion {
+		for _, n := range b.Torsion {
+			if d := gcd(m, n); d > 1 {
+				t = append(t, d)
+			}
+		}
+	}
+	sa := slices.Repeat(a.Torsion, b.Rank)
+	sb := slices.Repeat(b.Torsion, a.Rank)
+	free := a.Rank * b.Rank
+	return Group{free, slices.Concat(t, sa, sb)}, Group{0, t},
+		Group{free, slices.Concat(t, sb)}, Group{0, slices.Concat(t, sa)}
+}
 ```
 
 The four functors are additive in both variables, so the table for cyclic groups proves the algorithm.

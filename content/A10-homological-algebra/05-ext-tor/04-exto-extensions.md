@@ -111,6 +111,25 @@ Input: $m, n \geq 1$ and two extensions of $\mathbb{Z}/m$ by $\mathbb{Z}/n$, eac
 :::
 
 ```go file=examples/A10/exto/baer.go region=baer
+// Add returns the sum of two elements of E, with the carry M e = K u.
+func (e Extension) Add(a, b [2]int) [2]int {
+	y, x := a[0]+b[0], a[1]+b[1]
+	if y >= e.M {
+		y, x = y-e.M, x+e.K
+	}
+	return [2]int{y, x % e.N}
+}
+
+// BaerSum returns the K of the Baer sum of e and f, which have the same M > 1
+// and the same N. A pair (a, b) with a[0] = b[0] is an element of the sum.
+func BaerSum(e, f Extension) int {
+	var a, b [2]int
+	for range e.M {
+		a, b = e.Add(a, [2]int{1, 0}), f.Add(b, [2]int{1, 0})
+		a, b[1] = e.Add(a, [2]int{0, b[1]}), 0 // (a, b + x u) ~ (a + x u, b)
+	}
+	return a[1]
+}
 ```
 
 ::: check chk:exto-extensions
