@@ -61,7 +61,7 @@ Let $f$ be continuously differentiable on $\mathbb{R}$ with $f, f' \in L^1(\math
 ::: exercise exr:psum-theta-hermite {level=3}
 1. Let $f \in \mathcal{S}(\mathbb{R})$ with $\hat f = \lambda f$ and $\lambda \ne 1$. Show that $\sum_n f(n) = 0$.
 2. By @exr:ftr-derivative-gaussian, $h(x) = (x^2 - \frac{1}{4\pi}) e^{-\pi x^2}$ has $\hat h = -h$. Deduce that $\vartheta'(1) = -\frac14 \vartheta(1)$.
-3. Show that $\varphi(u) = e^{u/2} \vartheta(e^{2u})$ is an even function of $u \in \mathbb{R}$. Use $\varphi'(0) = 0$ to prove part 2 again, and $\varphi'''(0) = 0$ to show that $\sum_n \big( 1 - 124\pi n^2 + 240\pi^2 n^4 - 64\pi^3 n^6 \big) e^{-\pi n^2} = 0$.
+3. Show that $\varphi(u) = e^{u/2} \vartheta(e^{2u})$ is an even function of $u \in \mathbb{R}$, and prove part 2 again from $\varphi'(0) = 0$.
 :::
 
 ::: exercise exr:psum-lattice-theta {level=3}
@@ -106,7 +106,7 @@ Jacobi's theory uses three theta series. For $t > 0$ let $\vartheta_3 = \varthet
 :::
 
 ::: exercise exr:psum-theta-compute {level=2 compute=true}
-Write a program that computes $\vartheta(t)$ from the terms $|n| \le N$ of its series, and also as $t^{-1/2} \vartheta(\frac1t)$ from the terms $|n| \le N'$. For $t = 0.01$, $0.1$ and $1$, find the smallest $N$ and $N'$ for which the error is below $5 \cdot 10^{-10}$. Print $\vartheta(t)$ and $\sqrt t \, \vartheta(t)$ at $t = 0.01$ to ten decimals from both sums.
+Write a program that computes $\vartheta(t)$ from the terms $|n| \le N$ of its series, and also as $t^{-1/2} \vartheta(\frac1t)$ from the terms $|n| \le N'$. For $t = 0.01$, $0.1$ and $1$, find the smallest $N$ and $N'$ for which the error is below $5 \cdot 10^{-10}$. Print $\vartheta(t)$ and $\sqrt t \, \vartheta(t)$ at $t = 0.01$ from both sums.
 :::
 
 ::: exercise exr:psum-lean {level=2 lean=true}
@@ -116,6 +116,5 @@ Mathlib has the law of the theta function as `Real.tsum_exp_neg_mul_int_sq`: for
 ## Talk about it
 
 - The points of $\mathbb{Z}$ cannot tell a wave of frequency $k$ from a constant. Explain to a classmate how this one remark is behind the Poisson summation formula, the trapezoid rule and the folding of frequencies.
-- A slow sum became a fast one in Section 7.1. Discuss for which functions the change helps, and when it makes things worse.
-- In a film the wheels of a car can seem to turn backward. Explain this with @cor:psum-aliasing: what is $W$, and which frequencies are folded?
-- Project: record or compute a signal with a known highest frequency. Sample it above and below its Nyquist rate, rebuild it with @alg:psum-sampling, and present what you see and hear.
+- In a film the wheels of a car can seem to turn backward. Explain this with @cor:psum-aliasing.
+- Project: record or compute a signal with a known highest frequency. Sample it above and below its Nyquist rate, rebuild it with @alg:psum-sampling, and present the results.

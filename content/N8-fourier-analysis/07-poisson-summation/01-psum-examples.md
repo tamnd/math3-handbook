@@ -20,19 +20,11 @@ The term $k = 0$ on the right is $\sqrt\pi = 1.7724539$. It is already right to 
 
 ## Why the two sums could agree
 
-The term $k = 0$ on the right is $\hat f(0) = \int_{-\infty}^{\infty} f(x) \, dx$. On the left, $\sum_n f(n)$ is the sum of the areas of rectangles of width $1$ and heights $f(n)$, a Riemann sum with step $1$ for the same integral. So the integral is the first guess for the sum, and the terms with $k \ne 0$ correct the error of the Riemann sum.
+The term $k = 0$ on the right is $\hat f(0) = \int_{-\infty}^{\infty} f(x) \, dx$. On the left, $\sum_n f(n)$ is the sum of the areas of rectangles of width $1$ and heights $f(n)$, a Riemann sum with step $1$ for the same integral. So the terms with $k \ne 0$ correct the error of the Riemann sum.
 
-A term with $k \ne 0$ is $\hat f(k) = \int f(x) e^{-2\pi i k x} \, dx$, the part of $f$ that oscillates with a whole number of periods between two integers. The points $n \in \mathbb{Z}$ cannot see this oscillation, since $e^{-2\pi i k n} = 1$ for every $n$. To them the wave of frequency $k$ looks like the constant $1$. This is why every integer frequency enters the sum with the same weight.
+A term with $k \ne 0$ is $\hat f(k) = \int f(x) e^{-2\pi i k x} \, dx$, the part of $f$ that oscillates with a whole number of periods between two integers. The points $n \in \mathbb{Z}$ cannot see this oscillation, since $e^{-2\pi i k n} = 1$ for every $n$. To them the wave of frequency $k$ looks like the constant $1$.
 
-The rest of the chapter makes this precise and uses it.
-
-- Section 7.2 builds from $f$ the function $\sum_n f(x + n)$ of period $1$ and finds its Fourier coefficients.
-- Section 7.3 evaluates its Fourier series at $x = 0$. This is the Poisson summation formula, on $\mathbb{R}$ and then for lattices in $\mathbb{R}^n$.
-- Sections 7.4 and 7.5 apply it to Gaussians with a real and with a complex parameter: the theta function, the zeta function and Gauss sums.
-- Section 7.6 exchanges the roles of $f$ and $\hat f$. When $\hat f$ vanishes outside an interval, the samples $f(n)$ determine $f$.
-- Section 7.7 compares the formula with its discrete form in numerical analysis.
-
-A reader who wants the sampling theorem first can go from Section 7.3 to Section 7.6.
+Section 7.2 builds from $f$ the function $\sum_n f(x + n)$ of period $1$, and Section 7.3 evaluates its Fourier series at $x = 0$. Sections 7.4 and 7.5 apply the formula to Gaussians: the theta function, the zeta function and Gauss sums. Section 7.6 exchanges the roles of $f$ and $\hat f$ and proves the sampling theorem. It needs only Sections 7.2 and 7.3. Section 7.7 looks at the discrete form of the formula.
 
 ::: check chk:psum-examples
 1. Find $\hat f$ for $f(x) = e^{-2\pi|x|}$, and write down the two sums that should agree.

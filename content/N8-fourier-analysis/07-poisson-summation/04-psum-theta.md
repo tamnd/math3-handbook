@@ -4,8 +4,6 @@ title: The theta function
 
 N5 used the [[theta-function|theta function]] $\theta(t) = \sum_{n \in \mathbb{Z}} e^{-\pi n^2 t}$ (@def:gz-theta) to continue the zeta function, and took its transformation law @prop:gz-theta from an exercise. In this volume $\theta$ is an angle, so we write the same function with another form of the letter:
 $$ \vartheta(t) = \sum_{n \in \mathbb{Z}} e^{-\pi n^2 t} = 1 + 2 \sum_{n=1}^{\infty} e^{-\pi n^2 t} \qquad (t > 0) . $$ {#eq:psum-theta-def}
-The law is one line from the Poisson summation formula.
-
 ::: theorem thm:psum-theta (Transformation law of the theta function)
 For every $t > 0$,
 $$ \vartheta\Big( \frac1t \Big) = \sqrt t \; \vartheta(t) . $$ {#eq:psum-theta}
@@ -15,9 +13,9 @@ $$ \vartheta\Big( \frac1t \Big) = \sqrt t \; \vartheta(t) . $$ {#eq:psum-theta}
 Let $f(x) = e^{-\pi x^2/t}$, a Schwartz function. By @thm:ftr-gaussian with $\delta = \frac1t$, $\hat f(\xi) = \sqrt t \, e^{-\pi t \xi^2}$. The formula @eq:psum-poisson-zero says that $\sum_n e^{-\pi n^2/t} = \sqrt t \, \sum_k e^{-\pi t k^2}$.
 :::
 
-This proves @prop:gz-theta. The proof of N5 in @exr:gz-theta-proof was this argument, written out for one function.
+This proves @prop:gz-theta. The proof in @exr:gz-theta-proof was this argument for one function.
 
-For $t \to \infty$, $\vartheta(t) \to 1$ exponentially fast. For $t \to 0$ the definition says little, since more and more terms are close to $1$. The law gives $\vartheta(t) = t^{-1/2} \vartheta(\frac1t)$, so $\vartheta(t) - t^{-1/2}$ is about $2 t^{-1/2} e^{-\pi/t}$. At $t = 0.1$ this difference is $1.4 \cdot 10^{-13}$. @fig:psum-theta shows both ends.
+For $t \to \infty$, $\vartheta(t) \to 1$ exponentially fast. For small $t$ the law gives $\vartheta(t) = t^{-1/2} \vartheta(\frac1t)$, so $\vartheta(t) - t^{-1/2}$ is about $2 t^{-1/2} e^{-\pi/t}$. At $t = 0.1$ this difference is $1.4 \cdot 10^{-13}$. @fig:psum-theta shows both ends.
 
 ::: figure fig:psum-theta {fig=n8-psum-theta width=0.85}
 The theta function $\vartheta(t)$ (solid) and $\vartheta(\frac1t) = \sqrt t \, \vartheta(t)$ (dashed) for $0 < t \le 4$. They meet at the fixed point $t = 1$, at the height $\vartheta(1) = 1.0864$. For $t < \frac12$ the solid curve is close to $t^{-1/2}$, and for $t > 2$ it is close to $1$.
@@ -39,6 +37,17 @@ The law reduces every $t > 0$ to a number that is at least $1$. There the terms 
 :::
 
 ```go file=examples/N8/poisson/poisson.go region=theta
+if t < 1 {
+    return Theta(1/t) / math.Sqrt(t)
+}
+s := 0.0
+for n := 1.0; ; n++ {
+    a := math.Exp(-math.Pi * n * n * t)
+    if a < 1e-17 {
+        return 1 + 2*s
+    }
+    s += a
+}
 ```
 
 At $t = 0.01$ the program computes $10 \, \vartheta(100)$. Here $e^{-100\pi}$ is below $10^{-136}$, so the answer is $10.0000000$ from the term $n = 0$. The defining series needs $|n| \le 26$, that is $53$ terms, for ten digits (@exr:psum-theta-compute).
@@ -65,7 +74,7 @@ Now fix $z$. Both sides are entire functions of $x$, and they agree for real $x$
 The right side of @eq:psum-theta-shift is $z^{-1/2} \vartheta(x, \frac1z)$. On the left, $(x + n)^2 = x^2 + 2nx + n^2$, and $-2\pi z n x = 2\pi i n (izx)$. So the left side is $e^{-\pi z x^2} \vartheta(izx, z)$.
 :::
 
-For real $x$ and $z = \frac{\pi}{t}$, @eq:psum-theta-shift is @eq:psum-heat again. The function has the period $1$ in $x$. A shift by $iz$ gives $\vartheta(x + iz, z) = e^{\pi z - 2\pi i x} \vartheta(x, z)$, since $-\pi n^2 z - 2\pi n z = -\pi (n + 1)^2 z + \pi z$. With two such periods theta functions are the building blocks of the elliptic functions of N5 Chapter 13. Jacobi built his theory on them.
+For real $x$ and $z = \frac{\pi}{t}$, @eq:psum-theta-shift is @eq:psum-heat again. The function has the period $1$ in $x$. A shift by $iz$ gives $\vartheta(x + iz, z) = e^{\pi z - 2\pi i x} \vartheta(x, z)$, since $-\pi n^2 z - 2\pi n z = -\pi (n + 1)^2 z + \pi z$. Jacobi built the elliptic functions of N5 Chapter 13 from such functions.
 
 ::: check chk:psum-theta
 1. Compute $\vartheta(4)$ to six decimals, and deduce $\vartheta(\frac14)$.

@@ -2,7 +2,7 @@
 title: The Poisson summation formula
 ---
 
-The periodization $f_{\mathrm{per}}$ is a function on the circle with the coefficients $\hat f(k)$. If its Fourier series converges to it at every point, then we can evaluate both at $x = 0$. The left side is $\sum_n f(n)$ and the right side is $\sum_k \hat f(k)$.
+The periodization $f_{\mathrm{per}}$ has the coefficients $\hat f(k)$. If its Fourier series converges to it at every point, then we can evaluate both at $x = 0$.
 
 ::: theorem thm:psum-poisson (Poisson summation formula)
 Let $f$ be continuous on $\mathbb{R}$, and let $C, \delta > 0$ be such that for all real $x$ and $\xi$
@@ -20,7 +20,7 @@ The first bound makes $f$ integrable. By @prop:psum-periodization-coefficients t
 If $f \in \mathcal{S}(\mathbb{R})$, then $\hat f \in \mathcal{S}(\mathbb{R})$ by @thm:ftr-schwartz-invariant, and both functions satisfy @eq:psum-decay with $\delta = 1$.
 :::
 
-The identity @eq:psum-poisson is the **Poisson summation formula**. The Gaussian case is the fact that N5 stated for its theta function, and Section 7.4 returns to it. The first example of Section 7.1 is now a theorem.
+The identity @eq:psum-poisson is the **Poisson summation formula**. The Gaussian case is the fact that N5 stated for its theta function, and Section 7.4 returns to it.
 
 ::: proposition prop:psum-coth (A sum of Section 3.4)
 $$ \sum_{n \in \mathbb{Z}} \frac{1}{1 + n^2} = \pi \coth \pi = 3.1533481\ldots $$ {#eq:psum-coth}
@@ -33,14 +33,10 @@ The function $f(x) = \frac{1}{1 + x^2}$ is continuous with $f(x) \le \frac{2}{(1
 
 ## A function for which it fails
 
-Without the decay @eq:psum-decay the formula can fail, even when $f$ is continuous and integrable and both series converge absolutely. The periodization is then equal to its Fourier series only almost everywhere, and $x = 0$ can be an exceptional point.
+Without the decay @eq:psum-decay the formula can fail, even when $f$ is continuous and integrable and both series converge absolutely.
 
 ::: example ex:psum-failure (Both sums converge, and they differ)
-Choose points $x_j \in (0, 1)$, $j \in \mathbb{Z}$, that increase from $0$ to $1$: let $x_j = 2^{j-1}$ for $j \le 0$ and $x_j = 1 - 2^{-j-1}$ for $j \ge 0$. Let $T_j$ be the tent on $[0, 1]$ with $T_j(x_j) = 1$ that vanishes outside $(x_{j-1}, x_{j+1})$ and is linear between neighboring points. On $(0, 1)$ the tents add up to $1$. Put the $j$-th tent on the interval $[j, j + 1]$:
-$$ f(x) = T_j(x - j) \qquad (j \le x \le j + 1, \; j \in \mathbb{Z}) . $$
-Each $T_j$ vanishes near $0$ and near $1$, so $f$ is continuous on $\mathbb{R}$, with $f(n) = 0$ for every integer $n$. Also $f \ge 0$ and $\int f = \sum_j \int_0^1 T_j = 1$. For $0 < x < 1$, $f_{\mathrm{per}}(x) = \sum_j T_j(x) = 1$. By @prop:psum-periodization-coefficients, $\hat f(0) = 1$ and $\hat f(k) = 0$ for $k \ne 0$. So
-$$ \sum_{n \in \mathbb{Z}} f(n) = 0, \qquad \sum_{k \in \mathbb{Z}} \hat f(k) = 1 . $$
-The bumps of $f$ have height $1$ however far out they are, so the first bound of @eq:psum-decay fails.
+Choose points $x_j \in (0, 1)$, $j \in \mathbb{Z}$, that increase from $0$ to $1$: let $x_j = 2^{j-1}$ for $j \le 0$ and $x_j = 1 - 2^{-j-1}$ for $j \ge 0$. Let $T_j$ be the tent on $[0, 1]$ with $T_j(x_j) = 1$ that vanishes outside $(x_{j-1}, x_{j+1})$ and is linear between neighboring points. On $(0, 1)$ the tents add up to $1$. Put the $j$-th tent on the interval $[j, j + 1]$: let $f(x) = T_j(x - j)$ for $j \le x \le j + 1$. Each $T_j$ vanishes near $0$ and near $1$, so $f$ is continuous on $\mathbb{R}$, with $f(n) = 0$ for every integer $n$. Also $f \ge 0$ and $\int f = \sum_j \int_0^1 T_j = 1$. For $0 < x < 1$, $f_{\mathrm{per}}(x) = \sum_j T_j(x) = 1$. By @prop:psum-periodization-coefficients, $\hat f(0) = 1$ and $\hat f(k) = 0$ for $k \ne 0$. So $\sum_n f(n) = 0$ and $\sum_k \hat f(k) = 1$. The bumps of $f$ have height $1$ however far out they are, so the first bound of @eq:psum-decay fails.
 :::
 
 @exr:psum-poisson-variation gives another sufficient condition, with a hypothesis on $f'$ in place of the bound on $\hat f$.
@@ -55,9 +51,7 @@ For $f(x) = e^{-|x|}$ the error is $\sum_{k \ne 0} \frac{2h^2}{h^2 + 4\pi^2 k^2}
 
 ## Lattices in $\mathbb{R}^n$
 
-In $\mathbb{R}^n$ the integers are replaced by a lattice, as in the plane in N5. For an invertible real $n \times n$ matrix $A$ the set $L = A\mathbb{Z}^n$ of the integer combinations of the columns of $A$ is a [[period-lattice|lattice]] in $\mathbb{R}^n$. Its cell $A[0, 1)^n$ has the volume
-$$ \operatorname{vol}(L) = |\det A| . $$
-If $A\mathbb{Z}^n = B\mathbb{Z}^n$, then $A^{-1}B$ and its inverse $B^{-1}A$ have integer entries. Their determinants are integers with product $1$, so $|\det A| = |\det B|$, and $\operatorname{vol}(L)$ depends only on $L$.
+N5 used lattices in the plane. For an invertible real $n \times n$ matrix $A$ the set $L = A\mathbb{Z}^n$ of the integer combinations of the columns of $A$ is a [[period-lattice|lattice]] in $\mathbb{R}^n$. Its cell $A[0, 1)^n$ has the volume $\operatorname{vol}(L) = |\det A|$. If $A\mathbb{Z}^n = B\mathbb{Z}^n$, then $A^{-1}B$ and its inverse $B^{-1}A$ have integer entries. Their determinants are integers with product $1$, so $|\det A| = |\det B|$, and $\operatorname{vol}(L)$ depends only on $L$.
 
 ::: definition def:psum-lattice-dual (Dual lattice)
 Let $L$ be a lattice in $\mathbb{R}^n$. The **dual lattice** of $L$ is
@@ -69,7 +63,7 @@ $$ L^* = A^{-\mathsf T} \mathbb{Z}^n, \qquad \operatorname{vol}(L^*) = \frac{1}{
 The vectors $w \in L^*$ are the frequencies for which the wave $e^{2\pi i w \cdot x}$ is unchanged by every shift in $L$.
 
 ::: example ex:psum-hexagonal (The hexagonal lattice)
-Let $L$ be spanned by $(1, 0)$ and $(\frac12, \frac{\sqrt3}{2})$, so $\operatorname{vol}(L) = \frac{\sqrt3}{2} = 0.8660$. The columns of $A^{-\mathsf T}$ are $(1, -\frac{1}{\sqrt3})$ and $(0, \frac{2}{\sqrt3})$. Each has a dot product $1$ with its own column of $A$ and $0$ with the other one. Both have length $\frac{2}{\sqrt3} = 1.1547$, and the angle between them is $120^\circ$. So $L^*$ is again hexagonal, larger by the factor $\frac{2}{\sqrt3}$ and turned by $30^\circ$. @fig:psum-lattice draws both.
+Let $L$ be spanned by $(1, 0)$ and $(\frac12, \frac{\sqrt3}{2})$, so $\operatorname{vol}(L) = \frac{\sqrt3}{2} = 0.8660$. The columns of $A^{-\mathsf T}$ are $(1, -\frac{1}{\sqrt3})$ and $(0, \frac{2}{\sqrt3})$. Both have length $\frac{2}{\sqrt3} = 1.1547$, and the angle between them is $120^\circ$. So $L^*$ is again hexagonal, larger by the factor $\frac{2}{\sqrt3}$ and turned by $30^\circ$. @fig:psum-lattice draws both.
 :::
 
 ::: figure fig:psum-lattice {fig=n8-psum-lattice width=0.9}
@@ -83,18 +77,14 @@ and both series converge absolutely. This holds for every $f \in \mathcal{S}(\ma
 :::
 
 ::: proof
-First let $L = \mathbb{Z}^n$. The number of $m \in \mathbb{Z}^n$ with $\max_j |m_j| = r$ is at most a constant times $r^{n-1}$, so $\sum_m (1 + |m|)^{-n-\delta} < \infty$. As in @prop:psum-periodization-coefficients, $F(x) = \sum_{m \in \mathbb{Z}^n} f(x + m)$ converges uniformly on $[0, 1]^n$ to a continuous function with period $1$ in each variable, and
-$$ \int_{[0, 1]^n} F(x) e^{-2\pi i k \cdot x} \, dx = \hat f(k) \qquad (k \in \mathbb{Z}^n) . $$
-The series $G(x) = \sum_k \hat f(k) e^{2\pi i k \cdot x}$ also converges uniformly, by the bound on $\hat f$. Integrating term by term shows that $G$ has the same coefficients. So $D = F - G$ is continuous and periodic, and all its coefficients are $0$. We show that $D = 0$ by induction on $n$. For $n = 1$ this is @thm:fser-uniqueness. For $n > 1$ write $x = (x_1, x')$ and fix $k' \in \mathbb{Z}^{n-1}$. The function
-$$ x_1 \mapsto \int_{[0, 1]^{n-1}} D(x_1, x') e^{-2\pi i k' \cdot x'} \, dx' $$
-is continuous and periodic, and by Fubini's theorem its coefficients are coefficients of $D$, so they are $0$. By the case $n = 1$ it is $0$ for every $x_1$. So for each fixed $x_1$ all coefficients of $D(x_1, \cdot)$ are $0$, and $D(x_1, \cdot) = 0$ by the induction hypothesis.
+First let $L = \mathbb{Z}^n$. The number of $m \in \mathbb{Z}^n$ with $\max_j |m_j| = r$ is at most a constant times $r^{n-1}$, so $\sum_m (1 + |m|)^{-n-\delta} < \infty$. As in @prop:psum-periodization-coefficients, $F(x) = \sum_{m \in \mathbb{Z}^n} f(x + m)$ converges uniformly on $[0, 1]^n$ to a continuous function with period $1$ in each variable, and its coefficients are $\int_{[0, 1]^n} F(x) e^{-2\pi i k \cdot x} \, dx = \hat f(k)$ for $k \in \mathbb{Z}^n$. The series $G(x) = \sum_k \hat f(k) e^{2\pi i k \cdot x}$ also converges uniformly, by the bound on $\hat f$. Integrating term by term shows that $G$ has the same coefficients. So $D = F - G$ is continuous and periodic, and all its coefficients are $0$. We show that $D = 0$ by induction on $n$. For $n = 1$ this is @thm:fser-uniqueness. For $n > 1$ write $x = (x_1, x')$ and fix $k' \in \mathbb{Z}^{n-1}$. The function $x_1 \mapsto \int_{[0, 1]^{n-1}} D(x_1, x') e^{-2\pi i k' \cdot x'} \, dx'$ is continuous and periodic, and by Fubini's theorem its coefficients are coefficients of $D$, so they are $0$. By the case $n = 1$ it is $0$ for every $x_1$. So for each fixed $x_1$ all coefficients of $D(x_1, \cdot)$ are $0$, and $D(x_1, \cdot) = 0$ by the induction hypothesis.
 
 Now let $L = A\mathbb{Z}^n$ and $g(y) = f(Ay)$. By @prop:ftr-rules, $\hat g(\eta) = |\det A|^{-1} \hat f(A^{-\mathsf T} \eta)$. Since $|y| \le \lVert A^{-1} \rVert \, |Ay|$, and in the same way for $A^{-\mathsf T}$, the functions $g$ and $\hat g$ satisfy bounds of the same form. The first case, at $y = A^{-1}x$, gives
 $$ \sum_{m \in \mathbb{Z}^n} f(x + Am) = \frac{1}{|\det A|} \sum_{k \in \mathbb{Z}^n} \hat f(A^{-\mathsf T} k) \, e^{2\pi i k \cdot A^{-1} x} . $$
 Here $k \cdot A^{-1}x = (A^{-\mathsf T} k) \cdot x$, and $w = A^{-\mathsf T} k$ runs through $L^*$.
 :::
 
-The factor $\frac{1}{\operatorname{vol}(L)}$ is on the side of the transform. To check it, let $f$ be wide and smooth. The left side is then close to $\int f$ divided by the volume of a cell, since each point of $L$ stands for one cell. On the right the term $w = 0$ is $\frac{1}{\operatorname{vol}(L)} \hat f(0)$, the same number.
+The term $w = 0$ on the right is $\int f$ divided by the volume of a cell. This is what a Riemann sum with one point of $L$ in each cell suggests for a wide $f$.
 
 ::: check chk:psum-formula
 1. Let $f(x) = e^{-\pi x^2}$ and $L = 2\mathbb{Z}$. Write both sides of @eq:psum-lattice at $x = 0$, and compute them to five decimals.

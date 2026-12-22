@@ -2,13 +2,11 @@
 title: The zeta function and Gauss sums
 ---
 
-Two famous results follow from the law of the theta function. One uses it on the positive axis, and the other near points of the imaginary axis.
+Two results follow from the law of the theta function. One uses it on the positive axis, and the other near points of the imaginary axis.
 
 ## The functional equation, read again
 
-N5 proved the functional equation $\Lambda(s) = \Lambda(1 - s)$ of the zeta function (@thm:gz-functional-equation), where $\Lambda(s) = \pi^{-s/2} \Gamma(\frac s2) \zeta(s)$. We do not repeat the proof, but look at the place where Poisson summation enters. For $\operatorname{Re} s > 1$, @eq:gz-riemann-integral reads
-$$ \Lambda(s) = \int_0^\infty \frac{\vartheta(t) - 1}{2} \, t^{s/2 - 1} \, dt . $$
-At $t \to \infty$ the integrand decays exponentially for every $s$. At $t \to 0$ it is of the size $t^{-1/2 + \operatorname{Re} s/2 - 1}$, which is integrable only for $\operatorname{Re} s > 1$. The law $\vartheta(t) = t^{-1/2} \vartheta(\frac1t)$ moves the part over $(0, 1)$ to $(1, \infty)$, where all is well. The result is @eq:gz-lambda. It is symmetric under $s \mapsto 1 - s$, because the map $t \mapsto \frac1t$ exchanges the two halves.
+N5 proved the functional equation $\Lambda(s) = \Lambda(1 - s)$ of the zeta function (@thm:gz-functional-equation), where $\Lambda(s) = \pi^{-s/2} \Gamma(\frac s2) \zeta(s)$. We do not repeat the proof, but look at the place where Poisson summation enters. For $\operatorname{Re} s > 1$, @eq:gz-riemann-integral reads $\Lambda(s) = \int_0^\infty \frac{\vartheta(t) - 1}{2} \, t^{s/2 - 1} \, dt$. At $t \to \infty$ the integrand decays exponentially for every $s$. At $t \to 0$ it is of the size $t^{-1/2 + \operatorname{Re} s/2 - 1}$, which is integrable only for $\operatorname{Re} s > 1$. The law $\vartheta(t) = t^{-1/2} \vartheta(\frac1t)$ moves the part over $(0, 1)$ to $(1, \infty)$. The result is @eq:gz-lambda, which is symmetric under $s \mapsto 1 - s$.
 
 The two poles of $\Lambda$ come from the terms with index $0$ in the Poisson formula. The term $n = 0$ is the $1$ that is subtracted from $\vartheta$, and it gives $-\frac1s$. The term $k = 0$ is $t^{-1/2} = \hat f(0)$, and it gives $\frac{1}{s - 1}$. So the pole of $\zeta$ at $1$ is the integral of the Gaussian. The Gaussian is a convenient choice, but not the only one: @exr:psum-zeta-general proves the functional equation from any even Schwartz function.
 
@@ -16,14 +14,13 @@ The two poles of $\Lambda$ come from the terms with index $0$ in the Poisson for
 
 Let $N \ge 1$ be an integer. The quadratic Gauss sum is
 $$ G(N) = \sum_{n=0}^{N-1} e^{2\pi i n^2/N} . $$ {#eq:psum-gauss-def}
-Its $N$ terms lie on the unit circle. For $N = 5$ the squares modulo $5$ are $0, 1, 4, 4, 1$, so
-$$ G(5) = 1 + 2 e^{2\pi i/5} + 2 e^{-2\pi i/5} = 1 + 4 \cos 72^\circ = 1 + (\sqrt5 - 1) = \sqrt5 = 2.2360680 . $$
+Its $N$ terms lie on the unit circle. For $N = 5$ the squares modulo $5$ are $0, 1, 4, 4, 1$, so $G(5) = 1 + 2 e^{2\pi i/5} + 2 e^{-2\pi i/5} = 1 + 4 \cos 72^\circ = \sqrt5 = 2.2360680$.
 
 ::: figure fig:psum-gauss-sum {fig=n8-psum-gauss-sum width=0.95}
 The partial sums of $G(p)$, joined by unit steps from $0$. (a) $p = 5$: the path ends at $\sqrt5 = 2.2361$ on the real axis. (b) $p = 13$: the path ends at $\sqrt{13} = 3.6056$. The steps for $n$ and $p - n$ are equal, so the second half of the path repeats the first half in the reverse order.
 :::
 
-The volume T1 on number theory defines, for an odd prime $p$, the Gauss sum with the Legendre symbol, $\sum_a \big( \frac ap \big) e^{2\pi i a/p}$. It is the same number: $1 + \big( \frac ap \big)$ is the number of $n$ modulo $p$ with $n^2 \equiv a$, and $\sum_a e^{2\pi i a/p} = 0$. T1 shows by algebra that its square is $p$ or $-p$ and deduces quadratic reciprocity. So $G(p)$ is one of two numbers, $\pm\sqrt p$ or $\pm i\sqrt p$. The sign is harder, and Gauss needed four years to find it. The paths of @fig:psum-gauss-sum end on the positive side. Poisson summation proves that they always do.
+The volume T1 on number theory defines, for an odd prime $p$, the Gauss sum with the Legendre symbol, $\sum_a \big( \frac ap \big) e^{2\pi i a/p}$. It is the same number: $1 + \big( \frac ap \big)$ is the number of $n$ modulo $p$ with $n^2 \equiv a$, and $\sum_a e^{2\pi i a/p} = 0$. T1 shows by algebra that its square is $p$ or $-p$. So $G(p)$ is one of two numbers, $\pm\sqrt p$ or $\pm i\sqrt p$. The sign is harder, and Gauss needed four years to find it. Poisson summation proves that it is always the positive one, as in @fig:psum-gauss-sum.
 
 ::: proposition prop:psum-gauss-sum (The value of the Gauss sum)
 For every integer $N \ge 1$,
@@ -48,7 +45,7 @@ $$ \sqrt\varepsilon \; z^{-1/2} \, \vartheta\Big( \frac1z \Big) \to \frac{(1 + i
 The two limits are equal, and multiplying by $N$ gives @eq:psum-gauss-sum. For $p \equiv 1 \pmod 4$ the factor is $\frac{(1 + i)(1 - i)}{2} = 1$, and for $p \equiv 3 \pmod 4$ it is $\frac{(1 + i)^2}{2} = i$.
 :::
 
-Near the point $-\frac{2i}{N}$ of the imaginary axis $\vartheta$ grows like $\frac{G(N)}{N\sqrt\varepsilon}$: the Gauss sum measures the size of the theta function there. The formula also covers even $N$. For $N = 4m$ the factor is $1 + i$, and for $N = 4m + 2$ it is $0$. For example $G(2) = 1 + e^{\pi i} = 0$ and $G(4) = 1 + i + 1 + i = 2(1 + i)$.
+The formula also covers even $N$. For $N = 4m$ the factor is $1 + i$, and for $N = 4m + 2$ it is $0$.
 
 ::: algorithm alg:psum-gauss-sum (Partial sums of the Gauss sum)
 1. input: an integer $N \ge 1$.
@@ -57,9 +54,18 @@ Near the point $-\frac{2i}{N}$ of the imaginary axis $\vartheta$ grows like $\fr
 :::
 
 ```go file=examples/N8/poisson/poisson.go region=gauss
+path := make([]complex128, N)
+var s complex128
+for n := range N {
+    r := n * n % N
+    sin, cos := math.Sincos(2 * math.Pi * float64(r) / float64(N))
+    s += complex(cos, sin)
+    path[n] = s
+}
+return path
 ```
 
-The reduction $r = n^2 \bmod N$ keeps the angle in $[0, 2\pi)$, where the cosine and the sine are accurate. The program gives $G(5) = 2.2360680$, $G(7) = 2.6457513 \, i$ and $G(13) = 3.6055513$, and it agrees with @eq:psum-gauss-sum for every $N \le 200$ to within $10^{-11}$.
+The reduction modulo $N$ keeps the angle in $[0, 2\pi)$. The program gives $G(5) = 2.2360680$, $G(7) = 2.6457513 \, i$ and $G(13) = 3.6055513$, and it agrees with @eq:psum-gauss-sum for every $N \le 200$ to within $10^{-11}$.
 
 ::: check chk:psum-zeta
 1. Find $G(8)$ from @eq:psum-gauss-sum, and check it from the definition.
