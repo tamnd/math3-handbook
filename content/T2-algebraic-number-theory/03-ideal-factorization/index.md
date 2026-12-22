@@ -23,4 +23,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-You need the [[ring-of-integers|ring of integers]] with an [[integral-basis|integral basis]] (Chapter 1), and the discriminant $d_K$ (Chapter 2). From A7, Chapter 10, you need [[dedekind-domain|Dedekind domains]], [[fractional-ideal|fractional ideals]] and the [[ideal-class-group]]. From A4 you need [[quotient-ring|quotient rings]] (Chapter 2) and [[stacked-bases|stacked bases]] (Chapter 9), and from A6 the [[hermite-normal-form|Hermite normal form]] (Chapter 4).
+You need the [[ring-of-integers|ring of integers]] with an [[integral-basis|integral basis]] (Chapter 1), and the discriminant $d_K$ (Chapter 2). The norm of a number comes from A5, and the index of a subgroup of $\mathbb{Z}^n$ as a determinant from A3 (@prop:fab-index-det). From A7, Chapter 10, you need [[dedekind-domain|Dedekind domains]], [[fractional-ideal|fractional ideals]] and the [[ideal-class-group]]. From A4 you need [[quotient-ring|quotient rings]] (Chapter 2) and [[stacked-bases|stacked bases]] (Chapter 9), and from A6 the [[hermite-normal-form|Hermite normal form]] (Chapter 4).
