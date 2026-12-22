@@ -7932,3 +7932,48 @@
     vi: [các nhóm đồng điều Hochschild]
   home: A10/07-lie-hochschild/08-lieh-forms
   prerequisites: [tor-functor, enveloping-algebra-associative]
+- id: filtered-complex
+  term:
+    en: filtered complex
+    vi: phức có lọc
+  forms:
+    en: [filtered complexes]
+    vi: [các phức có lọc]
+  home: A10/09-double-filtered/02-dbcx-filtered
+  prerequisites: [spectral-sequence, exact-couple]
+- id: bounded-filtration
+  term:
+    en: bounded filtration
+    vi: bộ lọc bị chặn
+  forms:
+    en: [bounded filtrations]
+    vi: [các bộ lọc bị chặn]
+  home: A10/09-double-filtered/02-dbcx-filtered
+  prerequisites: [filtered-complex, convergence-spectral-sequence]
+- id: spectral-sequence-double-complex
+  term:
+    en: spectral sequences of a double complex
+    vi: các dãy phổ của một phức kép
+  forms:
+    en: [spectral sequence of a double complex]
+    vi: [dãy phổ của một phức kép]
+  home: A10/09-double-filtered/03-dbcx-double
+  prerequisites: [filtered-complex, double-complex-commuting, total-complex]
+- id: change-of-rings-spectral-sequence
+  term:
+    en: change of rings spectral sequence
+    vi: dãy phổ đổi vành
+  forms:
+    en: [change of rings spectral sequences]
+    vi: [các dãy phổ đổi vành]
+  home: A10/09-double-filtered/05-dbcx-change-rings
+  prerequisites: [spectral-sequence-double-complex, tor-functor, ext-functor]
+- id: kunneth-spectral-sequence
+  term:
+    en: Künneth spectral sequence
+    vi: dãy phổ Künneth
+  forms:
+    en: [spectral sequence of Künneth]
+    vi: [các dãy phổ Künneth]
+  home: A10/09-double-filtered/06-dbcx-kunneth
+  prerequisites: [spectral-sequence-double-complex, tor-functor, kunneth-complexes, flat-module]

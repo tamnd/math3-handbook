@@ -11798,3 +11798,28 @@ symbols:
   - latex: 'm_1'
     meaning: 'the coefficient of t in a deformation of the product of an algebra'
     volume: A10
+  # A10 Homological Algebra, Chapter 9
+  - latex: 'F^pC'
+    meaning: 'the subcomplex p of a decreasing filtration of a complex C'
+    volume: A10
+  - latex: 'Z_r^{p,q}'
+    meaning: 'the elements of F^pC in the degree p + q whose differential is in F^(p+r)C'
+    volume: A10
+  - latex: '{}^{I}F^p'
+    meaning: 'the part of a total complex in the columns p and higher'
+    volume: A10
+  - latex: '{}^{II}F^p'
+    meaning: 'the part of a total complex in the rows p and higher'
+    volume: A10
+  - latex: '{}^{I}E_r^{p,q}'
+    meaning: 'the page r of the first spectral sequence of a double complex, from the filtration by columns'
+    volume: A10
+  - latex: '{}^{II}E_r^{p,q}'
+    meaning: 'the page r of the second spectral sequence of a double complex, from the filtration by rows'
+    volume: A10
+  - latex: 'H_I^{p,q}(C)'
+    meaning: 'the cohomology of the rows of a double complex C at the place (p, q)'
+    volume: A10
+  - latex: 'H_{II}^{p,q}(C)'
+    meaning: 'the cohomology of the columns of a double complex C at the place (p, q)'
+    volume: A10
