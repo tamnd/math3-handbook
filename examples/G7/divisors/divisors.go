@@ -142,8 +142,10 @@ func (c Curve) Order(f Func, q Point) int {
 
 // Div returns the divisor of f, not 0.
 func (c Curve) Div(f Func) Divisor {
-	d := Divisor{Orders: map[Point]int{}}
-	d.AtO = -max(2*len(f.A)-2, 2*len(f.B)-2+len(c.H)-1)
+	d := Divisor{Orders: map[Point]int{}, AtO: 2 - 2*len(f.A)} // the degree of A is len(f.A)-1
+	if len(f.B) > 0 {
+		d.AtO = min(d.AtO, 3-2*len(f.B)-len(c.H))
+	}
 	norm := c.Norm(f)
 	for x := 0; x < c.P; x++ {
 		var n int
