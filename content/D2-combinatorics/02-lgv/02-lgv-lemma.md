@@ -30,7 +30,7 @@ the sum over all path families. In the language of Chapter 1, $\det M$ is the si
 
 ## The tail swap
 
-::: theorem thm:lgv-lemma (The Lindström-Gessel-Viennot lemma)
+::: theorem thm:lgv-lemma (The Lindström-Gessel-Viennot lemma) {lean="none: the sign-reversing tail-swap involution on path families is long"}
 Let $G$ be a finite acyclic directed graph with weights in a commutative ring, with sources $a_1, \dots, a_k$, sinks $b_1, \dots, b_k$ and path matrix $M$. Then
 $$ \det M = \sum_{(\sigma, \mathbf{P}) \text{ nonintersecting}} \operatorname{sgn} \sigma \; w(\mathbf{P}) , $$ {#eq:lgv-lemma}
 the sum over the nonintersecting path families.

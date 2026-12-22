@@ -1,0 +1,12 @@
+key: buchberger1970
+type: article
+authors: [Bruno Buchberger]
+title: Ein algorithmisches Kriterium für die Lösbarkeit eines algebraischen Gleichungssystems
+journal: Aequationes Mathematicae
+volume: 4
+number: 3
+year: 1970
+pages: 374-383
+doi: 10.1007/BF01844169
+open: false
+note: A journal article on the criterion and the algorithm, with a test of whether a system of polynomial equations has a solution.

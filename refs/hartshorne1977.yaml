@@ -1,0 +1,11 @@
+key: hartshorne1977
+type: book
+authors: [Robin Hartshorne]
+title: Algebraic Geometry
+publisher: Springer
+series: Graduate Texts in Mathematics 52
+year: 1977
+isbn: 978-0-387-90244-9
+doi: 10.1007/978-1-4757-3849-0
+open: false
+note: Chapter III treats the cohomology of schemes. Section 9 of that chapter is on flat morphisms, with the theorem on Hilbert polynomials in flat projective families.

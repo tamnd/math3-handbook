@@ -1,0 +1,12 @@
+key: lubotzky1988
+type: article
+authors: [Alexander Lubotzky, Ralph Phillips, Peter Sarnak]
+title: Ramanujan graphs
+journal: Combinatorica
+volume: 8
+number: 3
+year: 1988
+pages: 261-277
+doi: 10.1007/bf02126799
+open: false
+note: "Constructs infinite families of regular graphs of degree p + 1, for primes p that leave the remainder 1 modulo 4, whose nontrivial eigenvalues have size at most 2 sqrt(p)."

@@ -5167,10 +5167,10 @@
 - id: cyclic-code
   term:
     en: cyclic code
-    vi: mã vòng
+    vi: mã cyclic
   forms:
     en: [cyclic codes]
-    vi: [các mã vòng]
+    vi: [các mã cyclic]
   home: D5/06-cyclic-codes/01-cycc-opening
   prerequisites: [linear-code, quotient-ring]
 - id: generator-polynomial
@@ -5179,7 +5179,7 @@
     vi: đa thức sinh
   forms:
     en: [generator polynomials, generator polynomial of a cyclic code]
-    vi: [các đa thức sinh, đa thức sinh của mã vòng]
+    vi: [các đa thức sinh, đa thức sinh của mã cyclic]
   home: D5/06-cyclic-codes/02-cycc-ideals
   prerequisites: [cyclic-code, principal-ideal]
 - id: check-polynomial
@@ -5197,13 +5197,13 @@
     vi: cụm lỗi
   forms:
     en: [bursts of errors, burst error, burst errors, cyclic burst]
-    vi: [các cụm lỗi, cụm lỗi vòng]
+    vi: [các cụm lỗi, cụm lỗi cyclic]
   home: D5/06-cyclic-codes/03-cycc-encoding
   prerequisites: [cyclic-code]
 - id: defining-set
   term:
     en: defining set of a cyclic code
-    vi: tập xác định của mã vòng
+    vi: tập xác định của mã cyclic
   forms:
     en: [defining set, defining sets]
     vi: [tập xác định]
@@ -5468,3 +5468,107 @@
     vi: [cận quy hoạch tuyến tính của Delsarte, các cận quy hoạch tuyến tính]
   home: D5/10-macwilliams/06-macw-lp
   prerequisites: [krawtchouk-polynomial]
+# D5 Coding Theory, Chapter 11
+- id: codeword-support
+  term:
+    en: support of a codeword
+    vi: giá của một từ mã
+  forms:
+    en: [supports of codewords]
+    vi: [giá của các từ mã]
+  home: D5/11-assmus-mattson/01-asm-opening
+  prerequisites: [linear-code, hamming-weight]
+- id: t-design
+  term:
+    en: t-design
+    vi: t-thiết kế
+  forms:
+    en: [t-designs, "t-(v, k, λ) design", blocks of a design]
+    vi: [các t-thiết kế, "thiết kế t-(v, k, λ)", các khối của một thiết kế]
+  home: D5/11-assmus-mattson/02-asm-designs
+  prerequisites: [double-counting]
+- id: steiner-system
+  term:
+    en: Steiner system
+    vi: hệ Steiner
+  forms:
+    en: [Steiner systems]
+    vi: [các hệ Steiner]
+  home: D5/11-assmus-mattson/02-asm-designs
+  prerequisites: [t-design]
+- id: fisher-inequality
+  term:
+    en: Fisher's inequality
+    vi: bất đẳng thức Fisher
+  home: D5/11-assmus-mattson/02-asm-designs
+  prerequisites: [t-design, rank-of-matrix]
+- id: assmus-mattson-theorem
+  term:
+    en: Assmus-Mattson theorem
+    vi: định lý Assmus-Mattson
+  home: D5/11-assmus-mattson/04-asm-theorem
+  prerequisites: [t-design, codeword-support, macwilliams-identity, dual-code]
+- id: witt-design
+  term:
+    en: Witt design
+    vi: thiết kế Witt
+  forms:
+    en: [Witt designs]
+    vi: [các thiết kế Witt]
+  home: D5/11-assmus-mattson/06-asm-witt
+  prerequisites: [steiner-system, golay-code, ternary-golay-code]
+# D5 Coding Theory, Chapter 12
+- id: tanner-graph
+  term:
+    en: Tanner graph
+    vi: đồ thị Tanner
+  forms:
+    en: [Tanner graphs]
+    vi: [các đồ thị Tanner]
+  home: D5/12-expander-codes/01-expc-opening
+  prerequisites: [linear-code, bipartite-graph]
+- id: low-density-parity-check-code
+  term:
+    en: low-density parity-check code
+    vi: mã kiểm tra chẵn lẻ mật độ thấp
+  forms:
+    en: [low-density parity-check codes, LDPC code, LDPC codes]
+    vi: [các mã kiểm tra chẵn lẻ mật độ thấp, mã LDPC]
+  home: D5/12-expander-codes/02-expc-ldpc
+  prerequisites: [tanner-graph]
+- id: bipartite-expander
+  term:
+    en: bipartite expander
+    vi: đồ thị giãn nở hai phía
+  forms:
+    en: [bipartite expanders, bipartite expander graph]
+    vi: [các đồ thị giãn nở hai phía]
+  home: D5/12-expander-codes/03-expc-expanders
+  prerequisites: [bipartite-graph]
+- id: unique-neighbour
+  term:
+    en: unique neighbour
+    vi: láng giềng duy nhất
+  forms:
+    en: [unique neighbours, unique neighbor]
+    vi: [các láng giềng duy nhất]
+  home: D5/12-expander-codes/03-expc-expanders
+  prerequisites: [bipartite-graph]
+- id: expander-code
+  term:
+    en: expander code
+    vi: mã giãn nở
+  forms:
+    en: [expander codes]
+    vi: [các mã giãn nở]
+  home: D5/12-expander-codes/04-expc-distance
+  prerequisites: [tanner-graph, bipartite-expander]
+- id: bit-flipping-algorithm
+  term:
+    en: bit flipping algorithm
+    vi: thuật toán lật bit
+  forms:
+    en: [bit flipping, bit flipping decoder]
+    vi: [lật bit]
+  home: D5/12-expander-codes/05-expc-flipping
+  prerequisites: [tanner-graph]

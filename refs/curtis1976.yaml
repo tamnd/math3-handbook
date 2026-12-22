@@ -1,0 +1,12 @@
+key: curtis1976
+type: article
+authors: [Robert T. Curtis]
+title: A new combinatorial approach to M24
+journal: Mathematical Proceedings of the Cambridge Philosophical Society
+volume: 79
+number: 1
+year: 1976
+pages: 25-42
+doi: 10.1017/s0305004100052075
+open: false
+note: "Introduces the Miracle Octad Generator, a picture of the words of weight 8 of the extended Golay code on a grid of 4 by 6 cells."
