@@ -2879,7 +2879,20 @@ The N9 front matter chose these words. The registry has no N9 concepts yet; it g
 | parabolic boundary; outward unit normal; half-space | biên parabolic; pháp tuyến đơn vị hướng ra ngoài; nửa không gian |
 | spherical harmonics | hàm điều hòa cầu |
 | Newtonian potential; viscosity solution; weak solution | thế Newton; nghiệm nhớt; nghiệm yếu |
-| well posed; free boundary; traveling front | đặt chỉnh, as C1 says đặt không chỉnh; biên tự do; sóng lan truyền |
+| well posed; ill-posed | đặt chỉnh (the registry term is bài toán đặt chỉnh); đặt không chỉnh, as in C1 |
+| free boundary; traveling front | biên tự do; sóng lan truyền |
 | Pitfall box; Link section | khung “Lỗi hay gặp”; mục “Liên kết”, as in the other volumes |
 | closure (of a volume) | các cuốn sách mà cuốn sách này dựa vào, trực tiếp hay gián tiếp |
 | Evolution Equations (N22) | Phương trình tiến hóa |
+
+N9 Chapter 1 chose these words. The registry gives cấp của phương trình đạo hàm riêng, phương trình tựa tuyến tính, phương trình eliptic, phương trình parabolic, phương trình hyperbolic, ký hiệu chính, mặt đặc trưng, bài toán Cauchy, bài toán đặt chỉnh and định lý Cauchy-Kovalevskaya. Data of a problem are dữ kiện, and the N9 front matter now says dữ kiện too; affine is afin.
+
+| English | Vietnamese |
+|---|---|
+| semilinear; fully nonlinear | nửa tuyến tính; phi tuyến hoàn toàn |
+| type (elliptic, parabolic, hyperbolic) | loại |
+| noncharacteristic surface; noncharacteristic data | mặt không đặc trưng; dữ kiện không đặc trưng |
+| canonical form | dạng chính tắc, as in G4 |
+| real analytic | giải tích thực |
+| continuous dependence on the data | phụ thuộc liên tục vào dữ kiện |
+| Hadamard's example; Tricomi equation | ví dụ Hadamard; phương trình Tricomi |

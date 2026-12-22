@@ -9114,10 +9114,10 @@
 - id: well-posed-problem
   term:
     en: well-posed problem
-    vi: bài toán đặt đúng
+    vi: bài toán đặt chỉnh
   forms:
     en: [well-posed problems]
-    vi: [các bài toán đặt đúng]
+    vi: [các bài toán đặt chỉnh]
   home: N9/01-examples-classification/05-pcl-well-posed
   prerequisites: [cauchy-problem, metric-space]
   mathlib: none
