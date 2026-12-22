@@ -163,7 +163,7 @@ $$ P' = \tfrac12 \, \partial_u g(\gamma', \gamma') = \tfrac12 \big( A u'^2 + B v
 Now $(u - v)^2 A u'^2 = P^2/A$, and
 $$ \Big( \frac{P^2}{A} \Big)' = 2(u - v) u' P' - (u - v)^2 A' u'^3 = u' \, (u - v)(A u'^2 + B v'^2) = u' . $$
 In the last step the speed is $1$. So $u - P^2/A = \kappa$ is constant. The speed also gives $(u - v)^2 A u'^2 + (u - v)^2 B v'^2 = u - v$. Subtract $u - \kappa$ to get $(u - v)^2 B v'^2 = \kappa - v$.
-3. By part 2, $\sqrt{A} \, |u'| = \sqrt{u - \kappa}/(u - v)$ and $\sqrt{B} \, |v'| = \sqrt{\kappa - v}/(u - v)$. Divide the first by $\sqrt{u - \kappa}$ and the second by $\sqrt{\kappa - v}$. Then both right sides are $1/(u - v)$. So $\int \sqrt{A/(u - \kappa)} \, du \mp \int \sqrt{B/(\kappa - v)} \, dv$ is constant on each part of $\gamma$ where $u'$ and $v'$ keep their signs. This is an equation of the curve by two integrals of one variable.
+3. By part 2, $\sqrt{A} \, |u'| = \sqrt{u - \kappa}/(u - v)$ and $\sqrt{B} \, |v'| = \sqrt{\kappa - v}/(u - v)$. Along $\gamma$, where $u' \ne 0$ and $v' \ne 0$, divide the first by $\sqrt{u - \kappa}$ and the second by $\sqrt{\kappa - v}$. Then both right sides are $1/(u - v)$. So $\int \sqrt{A/(u - \kappa)} \, du \mp \int \sqrt{B/(\kappa - v)} \, dv$ is constant on each part of $\gamma$ where $u'$ and $v'$ keep their signs. This is an equation of the curve by two integrals of one variable.
 :::
 
 ::: solution exr:rgeo-all-closed
@@ -174,11 +174,11 @@ $$ \int_{r_0}^{\pi - r_0} \frac{(1 + h(\cos r)) \sin r}{\sqrt{\sin^2 r - c^2}} \
 The terms with $h$ are $0$, because $h(\cos r)$ changes its sign under $r \mapsto \pi - r$. So both integrals are the same as for $h = 0$. On the round sphere they are $\pi$ and $\pm\pi$, half of a great circle. After the next minimum the length is $2\pi$ and $\theta$ has changed by $\pm 2\pi$, so the geodesic is closed. For $c = 0$ the geodesic is a pair of meridians with the length $2 \int_0^\pi (1 + h) \, dr = 2\pi$. For $|c| = 1$ it is the equator.
 4. In the coordinate $s$ the curvature is $K = -f_{ss}/f$ with $f_s = \cos r/(1 + h)$. This gives
 $$ K = \frac{1 + h(x) - x h'(x)}{(1 + h(x))^3} , \qquad x = \cos r . $$
-At the equator $x = 0$ and $K = 1$. At the pole $x = 1$ we have $h = 0$ and $h' = -1$, so $K = 2$. The curvature is not constant, so the sphere is not round.
+At the equator $x = 0$ and $K = 1$. At the pole $x = 1$ we have $h = 0$ and $h' = -1$, so $K = 2$. At $x = -1$ we get $K = 0$. The curvature is not constant, so the sphere is not round.
 :::
 
 ::: solution exr:rgeo-twenty-pairs
-1. The program finds these lengths.
+1. The program finds these lengths. The normal run of `TestTwentyPairs` checks the pairs $1$ and $6$, and with `GEODESICS_ALL=1` it checks all twenty.
 
 | Pairs | 1st | 2nd | 3rd | 4th | 5th |
 | --- | --- | --- | --- | --- | --- |

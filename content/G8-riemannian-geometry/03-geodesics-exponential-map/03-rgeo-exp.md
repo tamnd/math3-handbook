@@ -37,13 +37,13 @@ For 2, use the coordinates $(x, y)$ of $TM$ from the proof of @thm:rgeo-geodesic
 A set $U = \exp_p(B_r(0))$ is a normal ball of radius $r$ around $p$ if $\exp_p$ is a diffeomorphism from the open ball $B_r(0) \subset T_pM$ onto $U$, and $U$ is open. Part 1 gives a normal ball around each point. We need more: one radius that works for all points near $p$.
 
 ::: lemma lem:rgeo-uniformly-normal (Uniformly normal neighbourhoods)
-Each neighbourhood of $p \in M$ contains an open set $W$ with $p \in W$ that has the following property for some $\varepsilon > 0$. For each $q \in W$, the set $\exp_q(B_\varepsilon(0))$ is a normal ball of radius $\varepsilon$ around $q$, and it contains $W$.
+Each neighbourhood of $p \in M$ contains an open set $W$ with $p \in W$ that has the following property for some $\varepsilon > 0$. For each $q \in W$, the set $\exp_q(B_\varepsilon(0))$ is a normal ball of radius $\varepsilon$ around $q$, and it contains $W$. The vector $v \in B_\varepsilon(0) \subset T_qM$ with $\exp_q(v) = q'$ depends smoothly on $(q, q') \in W \times W$.
 :::
 
 ::: proof
 By @prop:rgeo-exp-local the map $F$ is a diffeomorphism from an open set $\mathcal{V} \subseteq \mathcal{E}$ that contains the zero vector of $T_pM$ onto an open set around $(p, p)$. Near $p$ the metric is bounded below by a constant times the square of the coordinates. So for a small open $U' \ni p$ and a small $\varepsilon > 0$, the set $\mathcal{V}' = \{v \in TM : \pi(v) \in U', |v| < \varepsilon\}$ lies in $\mathcal{V}$. The set $F(\mathcal{V}')$ is open and contains $(p, p)$. So it contains $W \times W$ for an open $W \ni p$, as small as we like.
 
-Let $q \in W$. On $B_\varepsilon(0) \subset T_qM$ we have $F = (q, \exp_q)$. So $\exp_q$ is injective there. Its derivative is injective too, because $dF$ is invertible, and so it is an isomorphism. Hence $\exp_q$ is a diffeomorphism from $B_\varepsilon(0)$ onto an open set. For $q' \in W$ the point $(q, q')$ lies in $F(\mathcal{V}')$, so $q' = \exp_q(v)$ for some $v \in B_\varepsilon(0)$.
+Let $q \in W$. On $B_\varepsilon(0) \subset T_qM$ we have $F = (q, \exp_q)$. So $\exp_q$ is injective there. Its derivative is injective too, because $dF$ is invertible, and so it is an isomorphism. Hence $\exp_q$ is a diffeomorphism from $B_\varepsilon(0)$ onto an open set. For $q' \in W$ the point $(q, q')$ lies in $F(\mathcal{V}')$, so $q' = \exp_q(v)$ for some $v \in B_\varepsilon(0)$. This $v$ is $F^{-1}(q, q')$, and $F^{-1}$ is smooth on $F(\mathcal{V}')$.
 :::
 
 ## Normal coordinates
@@ -84,7 +84,7 @@ So an isometry of a connected $n$-manifold is known from one point and one ortho
 Then the geodesics of $S$, with the induced metric, are geodesics of $M$. In fact, let $\gamma$ be such a geodesic of $M$ that stays in $S$ for small $|t|$. By @prop:lcc-submanifold its derivative $D_t \gamma'$ in $S$ is the tangential part of $0$. So $\gamma$ is a geodesic of $S$, and by uniqueness it is the only one with this start.
 
 ::: proposition prop:rgeo-fixed-set (Fixed points of an isometry)
-Let $\varphi$ be an isometry of $M$, and let $F$ be a connected component of the set of its fixed points. Then $F$ is a closed embedded submanifold and totally geodesic, and $T_pF = \{v \in T_pM : d\varphi_p v = v\}$ for $p \in F$. Different components can have different dimensions, and $F$ can be a point.
+Let $\varphi$ be an isometry of $M$, and let $F$ be a connected component of the set of its fixed points. Then $F$ is a closed embedded submanifold and totally geodesic, and $T_pF = \{v \in T_pM : d\varphi_p v = v\}$ for $p \in F$.
 :::
 
 ::: proof
@@ -92,6 +92,8 @@ Let $p$ be a fixed point, $V = \{v \in T_pM : d\varphi_p v = v\}$, and let $U = 
 
 Hence the set of fixed points is, near each of its points $p$, an embedded submanifold with the tangent space $V$ at $p$. Its components are open in it, and the dimension is constant on each component. So each component $F$ is an embedded submanifold. It is closed in the set of all fixed points, which is closed in $M$. If $v \in T_pF = V$, then $\varphi \circ \gamma_v$ and $\gamma_v$ have the same start and are equal. So $\gamma_v$ consists of fixed points, and it stays in the component $F$ for all times in $I_v$.
 :::
+
+Different components can have different dimensions, and $F$ can be a point. In @exr:rgeo-point-symmetry the components are a point and a $\mathbb{CP}^{n-1}$ in $\mathbb{CP}^n$.
 
 For example, a linear subspace of $\mathbb{R}^{n+1}$ of dimension $k + 1$ cuts $S^n$ in a totally geodesic $S^k$. This is the set of fixed points of the reflection that is $1$ on the subspace and $-1$ on its complement.
 

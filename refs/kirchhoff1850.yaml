@@ -1,0 +1,11 @@
+key: kirchhoff1850
+type: article
+authors: [Gustav Kirchhoff]
+title: Über das Gleichgewicht und die Bewegung einer elastischen Scheibe
+journal: Journal für die reine und angewandte Mathematik
+volume: 40
+year: 1850
+pages: 51-88
+doi: 10.1515/crll.1850.40.51
+open: false
+note: Derives the equation of a bent plate and the two conditions at its free edge from the energy.

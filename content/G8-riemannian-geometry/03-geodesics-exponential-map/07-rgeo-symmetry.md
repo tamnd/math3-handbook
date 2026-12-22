@@ -21,7 +21,7 @@ $$ r'^2 = 1 - \frac{c^2}{f(r)^2} . $$ {#eq:rgeo-turning}
 So the geodesic stays where $f \ge |c|$. Suppose that $f(r) = |c| > 0$ at some time. Then $r' = 0$ there. The first equation of @eq:rgeo-geodesic is $r'' = f f' \theta'^2$ by @eq:lcc-warped-gamma. If $f' \ne 0$, then $r'' \ne 0$, so $r$ has a strict maximum or minimum, and the geodesic turns back. If $f' = 0$, then the circle $r = \text{const}$ is a geodesic with the same velocity, so $\gamma$ is this circle.
 :::
 
-The torus of revolution with the radii $2$ and $1$ has $f(r) = 2 + \cos r$, with values from $1$ to $3$. A geodesic of unit speed from the outer equator with the angle $\psi$ to the meridian has $c = 3 \sin \psi$. For $|c| < 1$ it passes through the hole. For $1 < |c| < 3$ it stays in a band around the outer equator, as @fig:rgeo-clairaut shows.
+The torus of revolution with the radii $2$ and $1$ has $f(r) = 2 + \cos r$, with values from $1$ to $3$. A geodesic of unit speed from the outer equator with the angle $\psi$ to the meridian has $c = 3 \sin \psi$. For $|c| < 1$ it passes through the hole. For $|c| = 1$ it comes closer and closer to the inner equator and never reaches it. For $1 < |c| < 3$ it stays in a band around the outer equator, as @fig:rgeo-clairaut shows. For $|c| = 3$ it is the outer equator.
 
 ::: figure fig:rgeo-clairaut {fig=g8-rgeo-clairaut width=1.0}
 Geodesics of unit speed on the torus of revolution with the radii $2$ and $1$, from one point of the outer equator, for $c = 0$, $0.8$, $1.5$ and $2.5$. (a) The visible parts on the torus. (b) In the coordinates $\theta$ and $r$. The lines for $c = 0$ and $c = 0.8$ go around the tube. The other two turn back at $r = \pm\frac{2\pi}{3}$ and $r = \pm\frac{\pi}{3}$, where $2 + \cos r = c$.
@@ -39,7 +39,7 @@ The geodesic with $\gamma(0) = g$ and $\gamma'(0) = dL_g X$ is $\gamma(t) = g \e
 The curve $\gamma(t) = g \exp(tX)$ is an integral curve of the left-invariant field $X^L$. By @prop:lcc-biinvariant, $\nabla_{X^L} X^L = \frac12 [X^L, X^L] = 0$. So $D_t \gamma' = \nabla_{X^L} X^L = 0$ along $\gamma$.
 :::
 
-@exr:rgeo-one-parameter gives a second proof, which uses only that the maps $x \mapsto x \exp(tX)$ are isometries. For a metric that is only left-invariant the proposition is false in general (@exr:rgeo-euler).
+@exr:rgeo-one-parameter gives a second proof. It uses only that left and right translations are isometries, and no formula for $\nabla$. For a metric that is only left-invariant the proposition is false in general (@exr:rgeo-euler).
 
 ::: example ex:rgeo-so3 (Rotations)
 The group $\mathrm{SO}(3)$ has the bi-invariant metric with $\langle A, B \rangle = \frac12 \operatorname{tr}(A^\top B)$ on skew matrices. A skew matrix $A$ with $|A| = 1$ is $x \mapsto n \times x$ for a unit vector $n$, and $\exp(tA)$ is the rotation about $n$ by the angle $t$. So the geodesic from $g$ is $g \exp(tA)$: the rotation $g$ after a rotation about a fixed axis with the constant angular speed $1$. It closes after the time $2\pi$. So all geodesics of $\mathrm{SO}(3)$ are closed, and those of unit speed have the period $2\pi$.

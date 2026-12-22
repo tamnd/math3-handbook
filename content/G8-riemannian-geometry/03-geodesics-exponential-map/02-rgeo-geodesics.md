@@ -14,7 +14,7 @@ For a surface in $\mathbb{R}^3$ this is @def:geo-geodesic. Three facts follow fr
 
 - *Constant speed.* The connection is metric, so $\frac{d}{dt} \langle \gamma', \gamma' \rangle = 2 \langle D_t \gamma', \gamma' \rangle = 0$. A geodesic with speed $0$ is a constant curve.
 - *Change of time.* If $\gamma$ is a geodesic, then so is $t \mapsto \gamma(at + b)$, since its second derivative is $a^2 D_t \gamma' = 0$. No other change of time is allowed when $\gamma$ is not constant: for $c = \gamma \circ \tau$ we get $D_t c' = \tau'' \gamma'(\tau)$.
-- *Isometries.* A local isometry commutes with $D_t$ (Section 2.7). So it maps geodesics to geodesics, and a curve is a geodesic if its image is one.
+- *Isometries.* A local isometry commutes with $D_t$ (@sec:lcc-levi-civita). So it maps geodesics to geodesics, and a curve is a geodesic if its image is one.
 
 ::: example ex:rgeo-half-plane (A line in the half-plane)
 In the half-plane with the metric $(dx^2 + dy^2)/y^2$ take $\gamma(t) = (0, e^t)$. By @eq:lcc-half-plane-gamma the first equation of @eq:rgeo-geodesic holds because $\dot{x} = 0$, and the second one is
@@ -54,7 +54,7 @@ The flow in part 2 is the **geodesic flow** of $M$, and $Z$ is the geodesic fiel
 ::: proposition prop:rgeo-model-geodesics (Geodesics of the model spaces)
 Let $p \in M$ and $v \in T_pM$ with $|v| = 1$. The geodesic $\gamma_v$ is
 $$ p + tv \ \text{ in } \mathbb{R}^n, \qquad \cos t \, p + \sin t \, v \ \text{ in } S^n, \qquad \cosh t \, p + \sinh t \, v \ \text{ in } \mathbb{H}^n , $$ {#eq:rgeo-models}
-for all $t \in \mathbb{R}$. Here $S^n \subset \mathbb{R}^{n+1}$ is the unit sphere, and $\mathbb{H}^n \subset \mathbb{R}^{n,1}$ is the hyperboloid of Section 1.6. So the geodesics of $S^n$ and $\mathbb{H}^n$ run in the sections by the planes through $0$.
+for all $t \in \mathbb{R}$. Here $S^n \subset \mathbb{R}^{n+1}$ is the unit sphere, and $\mathbb{H}^n \subset \mathbb{R}^{n,1}$ is the hyperboloid of @def:rmet-hyperbolic-space. So the geodesics of $S^n$ and $\mathbb{H}^n$ run in the sections by the planes through $0$.
 :::
 
 ::: proof
@@ -76,7 +76,7 @@ Geodesics on the square torus, drawn in the square $[0, 1]^2$ whose opposite sid
 :::
 
 ::: pitfall pit:rgeo-parameter (A geodesic is a curve with a time)
-"The half circle is a geodesic of the half-plane" is short for "the half circle, with constant speed, is a geodesic". With another parameter the same set is not the image of a solution of @eq:rgeo-geodesic. @exr:rgeo-reparametrize says which equation allows each parameter.
+"The half circle is a geodesic of the half-plane" is short for "the half circle, with constant speed, is a geodesic". With a parameter of another kind the curve runs through the same set, but it does not satisfy @eq:rgeo-geodesic. @exr:rgeo-reparametrize says which equation allows each parameter.
 :::
 
 ::: check chk:rgeo-geodesics

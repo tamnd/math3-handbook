@@ -10,7 +10,7 @@ Giờ bạn có thể lấy giải thức của môđun, bó và phức, và tí
 
 ## G13 Lược đồ và G14 Đối đồng điều của lược đồ
 
-Trong Chương 4, đối đồng điều của một bó là một phép đo tôpô, với đoạn thẳng và đường tròn làm ví dụ. G13 dựng các lược đồ, tức các không gian mang một bó vành, và nghiên cứu trên chúng các bó tựa mạch lạc, được tạo từ các môđun trên vành. G14 tính các nhóm $H^i(X, \mathcal{F})$ cho các bó này bằng các phức Čech của Mục 10.7. Cách này dùng được vì trên một lược đồ affine, các nhóm đó bằng 0 với $i > 0$. Nó chứng minh rằng các nhóm đó hữu hạn sinh khi $X$ xạ ảnh trên một vành Noether và $\mathcal{F}$ mạch lạc, một điều kiện hữu hạn. Nó cũng chứng minh đối ngẫu Serre. Các hàm tử $\mathbf{R}f_\ast$ của Mục 13.6 là công cụ hằng ngày của nó. G13 cần G7 Đa tạp đại số.
+Trong Chương 4, đối đồng điều của một bó là một phép đo tôpô, với đoạn thẳng và đường tròn làm ví dụ. G13 dựng các lược đồ, tức các không gian mang một bó vành, và nghiên cứu trên chúng các bó tựa mạch lạc, được tạo từ các môđun trên vành. G14 tính các nhóm $H^i(X, \mathcal{F})$ cho các bó này bằng các phức Čech của Mục 10.7. Cách này dùng được vì trên một lược đồ afin, các nhóm đó bằng 0 với $i > 0$. Nó chứng minh rằng các nhóm đó hữu hạn sinh khi $X$ xạ ảnh trên một vành Noether và $\mathcal{F}$ mạch lạc, một điều kiện hữu hạn. Nó cũng chứng minh đối ngẫu Serre. Các hàm tử $\mathbf{R}f_\ast$ của Mục 13.6 là công cụ hằng ngày của nó. G13 cần G7 Đa tạp đại số.
 
 ## T6 Lý thuyết trường các lớp
 
@@ -38,7 +38,7 @@ Năm cuốn sách sau bao quát phần lớn nội dung của cuốn này, mỗi
 
 - C. A. Weibel, *An Introduction to Homological Algebra*, gần với cuốn sách này nhất. Nó có nhiều hơn về các phương pháp đơn hình, về đại số Lie và về đồng điều xiclic, và nó viết các phức xích.
 - S. I. Gelfand và Yu. I. Manin, *Methods of Homological Algebra*, đi sớm đến các phạm trù dẫn xuất, với các tập đơn hình và các bó làm ví dụ.
-- M. Kashiwara và P. Schapira, *Categories and Sheaves*, chứng minh các định lý của Phần IV ở mức rất tổng quát, và cẩn thận với độ lớn của các phạm trù. Phép dời, nón và phép quay tam giác của nó có cùng dấu với cuốn sách này.
+- M. Kashiwara và P. Schapira, *Categories and Sheaves*, chứng minh các định lý của Phần IV ở mức rất tổng quát, và cẩn thận với độ lớn của các phạm trù. Phép dịch chuyển, nón và phép quay tam giác của nó có cùng dấu với cuốn sách này.
 - K. S. Brown, *Cohomology of Groups*, tiếp nối Chương 6 bằng tôpô: các nhóm tác động lên không gian, các điều kiện hữu hạn và đặc trưng Euler.
 - J. Neukirch, A. Schmidt và K. Wingberg, *Cohomology of Number Fields*, tiếp nối Mục 6.8 đến đối đồng điều của các nhóm Galois của các trường địa phương và toàn cục.
 

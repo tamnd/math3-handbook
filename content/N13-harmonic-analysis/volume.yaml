@@ -8,7 +8,7 @@ prerequisites: [N8]
 lean_lib: N13
 chapters:
   - 01-maximal-function
-  - 02-interpolation
+  - 02-interpolation-of-operators
   - 03-hilbert-transform
   - 04-singular-integrals
   - 05-littlewood-paley

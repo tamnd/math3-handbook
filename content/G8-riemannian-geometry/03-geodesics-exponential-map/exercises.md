@@ -83,7 +83,7 @@ Let $E_1, E_2, E_3$ be the left-invariant fields on $\mathrm{SO}(3)$ with $[E_1,
 1. Show that $\langle \nabla_X X, Y \rangle = \langle [Y, X], X \rangle$ for left-invariant $X$ and $Y$.
 2. Show that $\gamma$ is a geodesic exactly if
 $$ I_1 \omega_1' = (I_2 - I_3) \, \omega_2 \omega_3 , \qquad I_2 \omega_2' = (I_3 - I_1) \, \omega_3 \omega_1 , \qquad I_3 \omega_3' = (I_1 - I_2) \, \omega_1 \omega_2 . $$
-These are Euler's equations for a rigid body that turns with no outer force. The numbers $I_i$ are its moments of inertia.
+These are Euler's equations for a rigid body that turns with no outer torque. The numbers $I_i$ are its moments of inertia.
 3. Show that $\sum I_i \omega_i^2$ and $\sum I_i^2 \omega_i^2$ are constant. For which $X$ is $\exp(tX)$ a geodesic, if the three numbers $I_i$ are different?
 :::
 
@@ -101,7 +101,7 @@ $$ x^2 = \frac{a (a - u)(a - v)}{(a - b)(a - c)} , \qquad y^2 = \frac{b (u - b)(
 1. Show that the metric is $(u - v)\big( A(u) \, du^2 + B(v) \, dv^2 \big)$ with
 $$ A(u) = \frac{u}{4 (a - u)(u - b)(u - c)} , \qquad B(v) = \frac{v}{4 (a - v)(b - v)(v - c)} . $$
 2. Let $\gamma$ be a geodesic of unit speed of such a metric with $u > v$. Show that $\kappa = u - (u - v)^2 A \, u'^2$ is constant, and that $\kappa = v + (u - v)^2 B \, v'^2$.
-3. Show that $\sqrt{A/(u - \kappa)} \, du = \pm \sqrt{B/(\kappa - v)} \, dv$ along $\gamma$. So the variables separate.
+3. Show that $\sqrt{A/(u - \kappa)} \, du = \pm \sqrt{B/(\kappa - v)} \, dv$ along $\gamma$, where $u' \ne 0$ and $v' \ne 0$. So the variables separate.
 :::
 
 ::: exercise exr:rgeo-all-closed {level=4 source=besse1978}

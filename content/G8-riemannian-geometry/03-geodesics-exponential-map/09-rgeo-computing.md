@@ -62,19 +62,19 @@ Input: a metric $g$, points $p$ and $q$, and a first vector $v$.
 
 1. Compute $y = \exp_p(v)$ by @alg:rgeo-flow. Stop if $|q - y|$ is small.
 2. Compute the derivative $D$ of $\exp_p$ at $v$ from the points $\exp_p(v \pm \varepsilon e_j)$.
-3. Solve $D w = q - y$. Halve $w$ until $\exp_p(v + w)$ is closer to $q$ than $y$.
+3. Solve $D w = q - y$. Halve $w$ until $\exp_p(v + w)$ is closer to $q$ than $y$. Give up if this needs more than four halvings.
 4. Replace $v$ by $v + w$ and go to step 1.
 :::
 
 ```go file=examples/G8/geodesics/geodesics.go region=shooting
 // Shoot looks for a vector v at p with exp_p(v) = q, by Newton steps that start from the vector v. A step is halved
-// until it brings the end point closer to q. It returns the last vector and the distances |exp_p(v) - q| in the
-// coordinates, one for each step.
-func Shoot(g Metric, p, q, v []float64, n, steps int) ([]float64, []float64) {
+// until it brings the end point closer to q. Shoot stops when the distance |exp_p(v) - q| in the coordinates is at
+// most tol. It returns the last vector and these distances, one for each step.
+func Shoot(g Metric, p, q, v []float64, n, steps int, tol float64) ([]float64, []float64) {
     miss := func(v []float64) []float64 { y, _ := Flow(g, p, v, 1, n); return plus(q, -1, y) }
     m := miss(v)
     misses := []float64{norm(m)}
-    for len(misses) <= steps && norm(m) > 1e-11 {
+    for len(misses) <= steps && norm(m) > tol {
         w, s := solve(derivative(miss, v), m), 1.0
         next := miss(plus(v, s, w))
         for !(norm(next) < norm(m)) {
@@ -99,13 +99,13 @@ func Shoot(g Metric, p, q, v []float64, n, steps int) ([]float64, []float64) {
 From step 2 on, the number of correct digits about doubles in each step.
 
 ::: figure fig:rgeo-shooting {fig=g8-rgeo-shooting width=1.0}
-Shooting on the ellipsoid with the half axes $2$, $1.5$ and $1$, from $p = (1.2, 0.2)$ to $q = (1.9, 1.7)$ in the coordinates $(\varphi, \theta)$. (a) The geodesics of steps $0$, $1$ and $2$ (grey) and of the last step. (b) The same curves in the coordinates. The last vector is $v = (-0.2002, 1.8988)$, and the geodesic has the length $2.7215$.
+Shooting on the ellipsoid with the half axes $2$, $1.5$ and $1$, from $p = (1.2, 0.2)$ to $q = (1.9, 1.7)$ in the coordinates $(\varphi, \theta)$. (a) The geodesics of steps $0$, $1$ and $2$ (grey) and of the last step. The last one almost covers the curve of step $2$. (b) The same curves in the coordinates. The last vector is $v = (-0.2002, 1.8988)$, and the geodesic has the length $2.7215$.
 :::
 
-The half-plane is a test, because Section 1.6 has a formula for the distance. From $(0, 1)$ to $(1, 1)$ the program finds the length $0.9624236501$. The exact value $\operatorname{arcosh} \frac32$ has the same ten digits.
+The half-plane is a test, because @eq:rmet-half-space-distance gives the distance. From $(0, 1)$ to $(1, 1)$ the program finds the length $0.9624236501$. The exact value $\operatorname{arcosh} \frac32$ has the same ten digits.
 
 ::: pitfall pit:rgeo-shooting
-Shooting finds a geodesic from $p$ to $q$, not always a shortest one. The first vector decides which. On the ellipsoid of @fig:rgeo-shooting, the program also looks for a geodesic to the coordinates $(1.9, 1.7 - 2\pi)$ of the same point. The one that it finds goes around the other side of the surface and has the length $7.3499$. If the points are closer than $\operatorname{inj}(p)$, then the vector with $|v| < \operatorname{inj}(p)$ gives the shortest curve (@thm:rgeo-locally-shortest). At a vector where the derivative of $\exp_p$ is not invertible, step 3 has no solution. Chapter 7 studies these vectors.
+Shooting finds a geodesic from $p$ to $q$, not always a shortest one. The first vector decides which. On the ellipsoid of @fig:rgeo-shooting, the program also looks for a geodesic to the coordinates $(1.9, 1.7 - 2\pi)$ of the same point. The one that it finds goes around the other side of the surface and has the length $7.3499$. If the points are closer than $\operatorname{inj}(p)$, then the vector with $|v| < \operatorname{inj}(p)$ gives the shortest curve (@thm:rgeo-locally-shortest). At a vector where the derivative of $\exp_p$ is not invertible, step 3 can fail. Chapter 7 studies these vectors.
 :::
 
 ::: check chk:rgeo-computing

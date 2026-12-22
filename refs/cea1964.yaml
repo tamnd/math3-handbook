@@ -1,0 +1,12 @@
+key: cea1964
+type: article
+authors: [Jean Céa]
+title: Approximation variationnelle des problèmes aux limites
+journal: Annales de l'Institut Fourier
+volume: 14
+number: 2
+year: 1964
+pages: 345-444
+doi: 10.5802/aif.181
+open: true
+note: Shows that the Galerkin solution of a coercive problem is, up to a constant, the best approximation in the subspace.

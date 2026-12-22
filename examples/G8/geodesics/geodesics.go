@@ -62,13 +62,13 @@ func Speed(g Metric, x, v []float64) float64 { return math.Sqrt(connection.Inner
 // region shooting
 
 // Shoot looks for a vector v at p with exp_p(v) = q, by Newton steps that start from the vector v. A step is halved
-// until it brings the end point closer to q. It returns the last vector and the distances |exp_p(v) - q| in the
-// coordinates, one for each step.
-func Shoot(g Metric, p, q, v []float64, n, steps int) ([]float64, []float64) {
+// until it brings the end point closer to q. Shoot stops when the distance |exp_p(v) - q| in the coordinates is at
+// most tol. It returns the last vector and these distances, one for each step.
+func Shoot(g Metric, p, q, v []float64, n, steps int, tol float64) ([]float64, []float64) {
 	miss := func(v []float64) []float64 { y, _ := Flow(g, p, v, 1, n); return plus(q, -1, y) }
 	m := miss(v)
 	misses := []float64{norm(m)}
-	for len(misses) <= steps && norm(m) > 1e-11 {
+	for len(misses) <= steps && norm(m) > tol {
 		w, s := solve(derivative(miss, v), m), 1.0
 		next := miss(plus(v, s, w))
 		for !(norm(next) < norm(m)) {
@@ -145,8 +145,9 @@ func solve(D [][]float64, b []float64) []float64 {
 }
 
 // Shortest shoots from p to the points of qs in m directions each, and returns the vector of the shortest geodesic
-// that it finds with its length. The points of qs are different coordinates of one point of a surface. The length is
-// +Inf if no start leads to a point of qs. The search uses n steps for each geodesic, and the last run uses 8n.
+// that it finds with its length. The points of qs are different coordinates of one point of a surface. The search is
+// coarse: it follows each geodesic with 12 steps and stops at a distance of 1e-4 from the point. Then n steps make the
+// best vector exact. The length is +Inf if no start leads to a point of qs.
 func Shortest(g Metric, p []float64, qs [][]float64, m, n int) ([]float64, float64) {
 	var best, end []float64
 	length := math.Inf(1)
@@ -154,17 +155,20 @@ func Shortest(g Metric, p []float64, qs [][]float64, m, n int) ([]float64, float
 		r := norm(plus(q, -1, p))
 		for i := range m {
 			s, c := math.Sincos(2 * math.Pi * float64(i) / float64(m))
-			v, misses := Shoot(g, p, q, []float64{r * c, r * s}, n, 8)
-			if misses[len(misses)-1] < 1e-9 && Speed(g, p, v) < length {
+			v, misses := Shoot(g, p, q, []float64{r * c, r * s}, 12, 8, 1e-4)
+			if misses[len(misses)-1] < 1e-3 && Speed(g, p, v) < length {
 				best, end, length = v, q, Speed(g, p, v)
 			}
 		}
 	}
-	if best != nil {
-		best, _ = Shoot(g, p, end, best, 8*n, 12)
-		length = Speed(g, p, best)
+	if best == nil {
+		return nil, length
 	}
-	return best, length
+	best, misses := Shoot(g, p, end, best, n, 12, 1e-11)
+	if misses[len(misses)-1] > 1e-9 {
+		return nil, math.Inf(1)
+	}
+	return best, Speed(g, p, best)
 }
 
 // Revolution returns the metric dr^2 + f(r)^2 dtheta^2.
