@@ -7434,10 +7434,10 @@
 - id: analytic-equivalence-singularities
   term:
     en: formally equivalent singularities
-    vi: các kì dị tương đương hình thức
+    vi: các kỳ dị tương đương hình thức
   forms:
     en: [formal equivalence of singularities]
-    vi: [tương đương hình thức của các kì dị]
+    vi: [tương đương hình thức của các kỳ dị]
   home: G7/06-plane-curves/05-pcrv-double
   prerequisites: [multiplicity-of-curve-point, formal-power-series]
   mathlib: none
