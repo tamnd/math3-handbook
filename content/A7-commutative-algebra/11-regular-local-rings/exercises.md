@@ -31,7 +31,7 @@ Let $A$ be a Noetherian local ring whose maximal ideal $(\pi)$ is principal.
 
 1. Show that every nonzero element of $A$ is $u\pi^r$ with a unit $u$ and $r \ge 0$.
 2. Suppose that $\pi^n = 0$ and $\pi^{n-1} \ne 0$. List the ideals of $A$, and show that $\dim A = 0$ and $\ell(A) = n$. Give an example for each $n \ge 1$.
-3. Suppose that $\pi$ is not nilpotent. Show that $A$ is a DVR, and deduce @prop:rlr-dimension-one from @thm:dede-dvr.
+3. Prove @prop:rlr-dimension-one again, from @thm:rlr-domain and @thm:dede-dvr.
 :::
 
 ::: exercise exr:rlr-quotient {level=2}
@@ -95,7 +95,7 @@ Let $k$ be algebraically closed, $f \in P = k[x_1, \dots, x_n]$ irreducible, and
 :::
 
 ::: exercise exr:rlr-zariski {level=4 source=zariski1947}
-Zariski compared regular local rings with the test by derivatives. Over a field that is not perfect the two differ. Let $\operatorname{char} k = p > 0$, and let $t \in k$ have no $p$-th root in $k$. Put $f = y^2 - x^p + t$ in $P = k[x, y]$ and $\mathfrak{n} = (y, x^p - t)$.
+Over a field that is not perfect, a local ring can be regular when the test by derivatives fails. Let $\operatorname{char} k = p > 0$, and let $t \in k$ have no $p$-th root in $k$. Put $f = y^2 - x^p + t$ in $P = k[x, y]$ and $\mathfrak{n} = (y, x^p - t)$.
 
 1. Show that $\mathfrak{n}$ is a maximal ideal that contains $f$, and that $(P/(f))_{\mathfrak{n}}$ is a DVR with uniformizer $y$.
 2. Show that $\partial f/\partial x$ and $\partial f/\partial y$ lie in $\mathfrak{n}$. So the rank of the Jacobian matrix over $P/\mathfrak{n}$ is $0$.

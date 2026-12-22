@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Krull's paper of 1938 developed the dimension theory of local rings, and it singled out the local rings whose maximal ideal has as few generators as the dimension allows [@krull1938]. Zariski's paper of 1947 studied the simple points of an algebraic variety over an arbitrary field [@zariski1947]. It compared the regularity of the local ring with the criterion by derivatives. In 1959 Auslander and Buchsbaum proved that every regular local ring is a unique factorization domain [@auslanderbuchsbaum1959]. Nagata's book of 1962 gave the theory of Noetherian local rings in a systematic form [@nagata1962]. Can a variety with singular points be replaced by a regular one that agrees with it outside those points? Hironaka proved in 1964 that it can, over every field of characteristic $0$ [@hironaka1964].
+Krull's paper of 1938 is on the dimension theory of local rings [@krull1938], and the notion of a regular local ring goes back to him. Zariski's paper of 1947 is on the concept of a simple point of an abstract algebraic variety [@zariski1947]. Over a field that is not perfect, a regular point can fail the test by derivatives (@exr:rlr-zariski). In 1959 Auslander and Buchsbaum proved that every regular local ring is a unique factorization domain [@auslanderbuchsbaum1959]. Nagata's book of 1962 is devoted to local rings [@nagata1962]. Can a variety with singular points be replaced by a regular one that agrees with it outside those points? Hironaka proved in 1964 that it can, over every field of characteristic $0$ [@hironaka1964].
 
 ## Where it goes
 
@@ -14,4 +14,4 @@ In Mathlib [@mathlib2026] the cotangent space is `IsLocalRing.CotangentSpace`, a
 
 ## Other books
 
-[@atiyahmacdonald1969, Chapter 11] treats regular local rings at the end of its dimension theory, through the graded ring. [@matsumura1986] proves Serre's theorem and the theorem of Auslander and Buchsbaum with homological methods. [@eisenbud1995] discusses the Jacobian criterion over general fields and has many examples from geometry.
+The last chapter of [@atiyahmacdonald1969], on dimension theory, treats regular local rings through the graded ring. [@matsumura1986] proves Serre's theorem and the theorem of Auslander and Buchsbaum with homological methods. [@eisenbud1995] has many examples from geometry.

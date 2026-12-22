@@ -6320,7 +6320,7 @@
     en: Jacobian criterion
     vi: tiêu chuẩn Jacobi
   home: A7/11-regular-local-rings/07-rlr-jacobian
-  prerequisites: [regular-local-ring, jacobian-matrix, formal-derivative]
+  prerequisites: [regular-local-ring, rank-of-matrix, formal-derivative]
 - id: regular-ring
   term:
     en: regular ring

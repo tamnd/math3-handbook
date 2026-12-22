@@ -3,7 +3,7 @@ title: The graded ring
 label: sec:rlr-graded
 ---
 
-Chapter 9 attached to a local ring the graded ring $\operatorname{gr}_{\mathfrak{m}}(A) = \bigoplus_{n \ge 0} \mathfrak{m}^n/\mathfrak{m}^{n+1}$. For a hypersurface with lowest form $f_s$ it is $k[x_1, \dots, x_n]/(f_s)$ (@lem:hsam-lowest-form), the ring of the tangent cone. The cotangent space is its part of degree $1$. For a regular local ring this part determines all the others.
+Chapter 9 attached to a local ring the graded ring $\operatorname{gr}_{\mathfrak{m}}(A) = \bigoplus_{i \ge 0} \mathfrak{m}^i/\mathfrak{m}^{i+1}$. For a hypersurface with lowest form $f_s$ it is $k[x_1, \dots, x_n]/(f_s)$ (@lem:hsam-lowest-form), the ring of the tangent cone. The cotangent space is its part of degree $1$. For a regular local ring this part determines all the others.
 
 ## Polynomial rings appear
 
@@ -22,7 +22,7 @@ For $d = 0$ both rings are $k$. Let $d \ge 1$, and suppose that $\varphi$ is not
 $$ \dim_k \mathfrak{m}^i/\mathfrak{m}^{i+1} \le \binom{i+d-1}{d-1} - \binom{i-s+d-1}{d-1} , $$
 and for $i < s$ the first term is a bound. Sum over $i < n$, as in @prop:hsam-hypersurface-lengths. For $n \ge s$
 $$ \ell(A/\mathfrak{m}^n) \le \binom{n+d-1}{d} - \binom{n-s+d-1}{d} . $$ {#eq:rlr-too-small}
-Both binomials are polynomials in $n$ with the leading term $n^d/d!$, so the right side is a polynomial of degree at most $d - 1$. Hence $d(A) \le d - 1$, against $d(A) = \dim A = d$ (@thm:hsam-dimension). So $\varphi$ is an isomorphism.
+Both binomials are polynomials in $n$ with the leading term $n^d/d!$, so the right side is a polynomial of degree at most $d - 1$. Hence the degree $d(A)$ of the Hilbert-Samuel polynomial of $A$ (Chapter 9) is at most $d - 1$, against $d(A) = \dim A = d$ (@thm:hsam-dimension). So $\varphi$ is an isomorphism.
 :::
 
 The proof does not use @thm:rlr-domain. In fact it leads to a second proof of that theorem, since leading forms multiply in a polynomial ring (@exr:rlr-domain).

@@ -31,7 +31,7 @@ Let $A$ be a regular local ring and $f \in \mathfrak{m}$ nonzero. Then $A/(f)$ i
 As $A$ is a domain, $\dim A/(f) = \dim A - 1$ (@prop:hsam-hypersurface). By @lem:rlr-cut, $\operatorname{edim} A/(f)$ is $\dim A - 1$ for $f \notin \mathfrak{m}^2$ and $\dim A$ for $f \in \mathfrak{m}^2$.
 :::
 
-With @prop:rlr-polynomial-local this settles hypersurfaces over every field. The local ring of $k[x_1, \dots, x_n]/(f)$ at a maximal ideal $\mathfrak{n}$ with $f \in \mathfrak{n}$ is regular exactly when $f$ is not in $\mathfrak{n}^2P_{\mathfrak{n}}$.
+With @prop:rlr-polynomial-local this settles hypersurfaces over every field. Let $P = k[x_1, \dots, x_n]$, and let $f \ne 0$ lie in a maximal ideal $\mathfrak{n}$ of $P$. The local ring of $P/(f)$ at $\mathfrak{n}$ is regular exactly when $f$ is not in $\mathfrak{n}^2P_{\mathfrak{n}}$.
 
 As @fig:rlr-parameters suggests, a regular system of parameters cuts $A$ down one dimension at a time. Every ring $A/(x_1, \dots, x_i)$ on the way is a regular local ring, so it is a domain. So the primes
 $$ 0 \subset (x_1) \subset (x_1, x_2) \subset \dots \subset (x_1, \dots, x_d) = \mathfrak{m} $$ {#eq:rlr-chain}
@@ -50,6 +50,8 @@ Let $(A, \mathfrak{m}, k)$ be a Noetherian local ring with $\mathfrak{m}$-adic c
 ::: proof
 By @thm:acmp-noetherian and @prop:acmp-local, $\hat A$ is a Noetherian local ring with the maximal ideal $\hat{\mathfrak{m}} = \mathfrak{m}\hat A$ and the residue field $k$. By @prop:acmp-complete, $\hat A/\hat{\mathfrak{m}}^2 \cong A/\mathfrak{m}^2$. The maximal ideals of these two rings correspond, so $\hat{\mathfrak{m}}/\hat{\mathfrak{m}}^2 \cong \mathfrak{m}/\mathfrak{m}^2$, and $\operatorname{edim} \hat A = \operatorname{edim} A$. Also $\dim \hat A = \dim A$ (@cor:hsam-completion). This proves the first claim. If $x_1, \dots, x_d$ generate $\mathfrak{m}$, they generate $\mathfrak{m}\hat A$.
 :::
+
+So the completion of a regular local ring is again a domain (@thm:rlr-domain). This says more than the same statement for $A$. The local ring of the node in @ex:rlr-two-branches is a domain, but for $\operatorname{char} k \ne 2$ its completion is not. In this sense only one branch passes through a regular point.
 
 For example, $k[x, y]_{(x, y)}$ and the local ring of the sphere $x^2 + y^2 + z^2 = 1$ over $\mathbb{Q}$ at $(0, 0, 1)$ are regular of dimension $2$. Both have the completion $k[[X, Y]]$ with $k = \mathbb{Q}$. In general a regular local ring of dimension $d$ that contains a field isomorphic to its residue field by the quotient map has the completion $k[[X_1, \dots, X_d]]$ (@exr:rlr-completion).
 

@@ -68,7 +68,8 @@ func Rank(m [][]*big.Rat) int {
 }
 
 // JacobianRank returns the rank of the matrix of the partial derivatives of
-// the polynomials fs at the point a.
+// the polynomials fs at the point a. It does not test that a is a common zero
+// of fs; at other points the rank says nothing about a local ring.
 func JacobianRank(fs []Poly, a []*big.Rat) int {
 	// region jacobian
 	m := make([][]*big.Rat, len(fs))
@@ -83,7 +84,8 @@ func JacobianRank(fs []Poly, a []*big.Rat) int {
 }
 
 // Edim returns the embedding dimension of the local ring of Q[x_1..x_n]/(fs)
-// at the origin. Every polynomial of fs must vanish at the origin.
+// at the origin. Every polynomial of fs must vanish at the origin:
+// Edim ignores a constant term and does not report it.
 func Edim(fs []Poly, n int) int {
 	// region edim
 	m := make([][]*big.Rat, len(fs))

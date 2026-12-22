@@ -5,7 +5,7 @@ label: sec:rlr-cotangent
 
 ## Linear terms without coordinates
 
-Let $(A, \mathfrak{m}, k)$ be a local ring. The quotient $\mathfrak{m}/\mathfrak{m}^2$ is an $A$-module killed by $\mathfrak{m}$, so it is a vector space over $k = A/\mathfrak{m}$.
+Let $(A, \mathfrak{m}, k)$ be a local ring. The quotient $\mathfrak{m}/\mathfrak{m}^2$ is an $A$-module killed by $\mathfrak{m}$, so it is a vector space over $k = A/\mathfrak{m}$. It is the base change $\mathfrak{m} \otimes_A k$ of A6, Chapter 5.
 
 ::: definition def:rlr-cotangent (Zariski cotangent space)
 The **Zariski cotangent space** of a local ring $(A, \mathfrak{m}, k)$ is the $k$-vector space $\mathfrak{m}/\mathfrak{m}^2$.
@@ -68,7 +68,7 @@ Put $\mathfrak{n} = (x_1, \dots, x_n)$. The module $\mathfrak{n}/(\mathfrak{n}^2
 The dimensions of the hypersurfaces come from @prop:hsam-plane-curve.
 :::
 
-The rank of a matrix does the work here, so a computer can do it with exact fractions.
+The rank of a matrix does the work here, so a computer can do it with exact fractions. The program stores integer coefficients, so clear denominators first.
 
 ::: algorithm alg:rlr-edim (Embedding dimension at the origin)
 Input: polynomials $f_1, \dots, f_m$ over $\mathbb{Q}$ in $n$ variables that vanish at the origin. Output: $\operatorname{edim}$ of the local ring of $\mathbb{Q}[x_1, \dots, x_n]/(f_1, \dots, f_m)$ at the origin.

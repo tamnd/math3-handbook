@@ -3,7 +3,7 @@ title: Regular local rings are domains
 label: sec:rlr-domain
 ---
 
-The local ring of the axes $xy = 0$ at the origin is not a domain, and it has dimension $1$ and embedding dimension $2$. Two branches through a point force an extra tangent direction. We prove that this holds in general: at a regular point there is only one branch.
+The local ring of the axes $xy = 0$ at the origin is not a domain, and it has dimension $1$ and embedding dimension $2$. Two components through a point force an extra tangent direction. We prove that this holds in general: a regular local ring is a domain, so only one component passes through a regular point. @prop:rlr-completion will exclude two branches of one component too.
 
 ## An element to divide by
 
@@ -42,7 +42,7 @@ The prime $(x)$ contains a minimal prime $\mathfrak{p}$ of $A$, and $x \notin \m
 The converse is false: the local ring of the cusp at the origin is a domain and is not regular. The theorem has a meaning for geometry. If two components of a variety pass through a point, then the local ring at this point has two minimal primes, so it is not regular.
 
 ::: example ex:rlr-two-branches (The node and the axes)
-At the origin the axes $xy = 0$ have two minimal primes, $(x)$ and $(y)$, so the local ring is not regular. The node $y^2 = x^2 + x^3$ is subtler. Its local ring is a domain, for $x^2(1 + x)$ is not a square in $k(x)$. In the completion $1 + x$ has a square root $g$ when $\operatorname{char} k \ne 2$ (@prop:acmp-hensel). There $(y - xg)(y + xg) = 0$, and the two branches appear.
+At the origin the axes $xy = 0$ have two minimal primes, $(x)$ and $(y)$, so the local ring is not regular. The node $y^2 = x^2 + x^3$ is subtler. Its local ring is a domain, for $x^2(1 + x)$ is not a square in $k(x)$. In the completion $1 + x$ has a square root $g$ when $\operatorname{char} k \ne 2$ (@prop:acmp-hensel). There $(y - xg)(y + xg) = 0$, and neither factor is $0$, since the equation has no linear part. So the two branches appear.
 :::
 
 ::: check chk:rlr-domain

@@ -38,8 +38,10 @@ Let $A$ be the local ring of $X$ at $a$. The ideal $I(X)$ is prime (@prop:nlst-v
 
 This is the **Jacobian criterion**. The hypothesis on the $f_i$ cannot be dropped: they must generate the full ideal $I(X)$, and polynomials with the zero set $X$ are not enough. The equation $x^2 = 0$ in $k^1$ has the zero set $X = \{0\}$, of dimension $0$. Its derivative $2x$ vanishes at $0$, so the rank is $0$ and not $n - d = 1$. But $I(X) = (x)$, and the derivative of $x$ is $1$. The equation $x^2$ describes the ring $k[x]/(x^2)$, which is not regular. If polynomials $f_i$ with zero set $X$ have rank $n - d$ at $a$, then $X$ is still regular at $a$. Adding them to generators of $I(X)$ does not lower the rank. Only the converse fails.
 
+For a reducible variety $X$ the dimension depends on the point. Let $f_1, \dots, f_m$ generate $I(X)$, and let $A$ be the local ring of $X$ at $a$. The minimal primes of $A$ belong to the components of $X$ through $a$, so $\dim A$ is the largest dimension of such a component. By @lem:rlr-rank, $A$ is regular exactly when $\operatorname{rank} J(a) = n - \dim A$. For example, let $X$ be the union of the plane $z = 0$ and the $z$-axis, with $I(X) = (z) \cap (x, y) = (xz, yz)$. The rows of $J$ are $(z, 0, x)$ and $(0, z, y)$. The rank is $2 = 3 - 1$ at $(0, 0, 1)$ and $1 = 3 - 2$ at $(1, 0, 0)$, so $X$ is regular at both points. At the origin the rank is $0$, less than $3 - 2$, and $X$ is singular there.
+
 ::: example ex:rlr-cone (The vertex of the cone)
-The polynomial $xz - y^2$ is irreducible, so it generates the ideal of the cone $X \subset k^3$, with $n - d = 1$. The matrix is
+The polynomial $xz - y^2$ is irreducible: it has degree $1$ in $x$, and its coefficients $z$ and $-y^2$ have no common factor. So it generates the ideal of the cone $X \subset k^3$, with $n - d = 1$. The matrix is
 $$ J = \begin{pmatrix} z & -2y & x \end{pmatrix} . $$
 Its rank is $0$ exactly when $x = z = 0$ and $2y = 0$. On the cone $x = 0$ forces $y = 0$. So the origin is the one singular point, in every characteristic. @fig:rlr-cone shows it.
 :::
@@ -55,11 +57,11 @@ The last two columns give rank $2 = n - d$ at every point, so $X$ is regular eve
 :::
 
 ::: figure fig:rlr-jacobian {fig=a7-rlr-jacobian width=0.62}
-The twisted cubic at $t = -1$, $0$ and $1$. At each point the two arrows are the rows of the Jacobian matrix, the gradients of $y - x^2$ and $z - x^3$, scaled to one length in space. They are linearly independent, and the curve runs in the one direction perpendicular to both.
+The twisted cubic at $t = -1$, $0$ and $1$. At each point the two arrows are the rows of the Jacobian matrix, the gradients of $y - x^2$ (dark) and $z - x^3$ (grey), scaled to one length in space. They are linearly independent, and the curve runs in the one direction perpendicular to both.
 :::
 
 ::: algorithm alg:rlr-jacobian (Rank of the Jacobian matrix)
-Input: polynomials $f_1, \dots, f_m$ over $\mathbb{Q}$ in $n$ variables, and a common zero $a \in \mathbb{Q}^n$. Output: $\operatorname{rank} J(a)$. The embedding dimension at $a$ is $n$ minus this rank.
+Input: polynomials $f_1, \dots, f_m$ over $\mathbb{Q}$ in $n$ variables, and a common zero $a \in \mathbb{Q}^n$. Output: $\operatorname{rank} J(a)$. The embedding dimension at $a$ is $n$ minus this rank. As in @alg:rlr-edim, the program takes integer coefficients.
 
 ```go file=examples/A7/regular/regular.go region=jacobian
 m := make([][]*big.Rat, len(fs))
@@ -82,21 +84,23 @@ Let $X \subseteq k^n$ be as in @thm:rlr-jacobian. The points where $X$ is singul
 :::
 
 ::: proof
-By @thm:rlr-jacobian, $X$ is singular at $a$ exactly when $\operatorname{rank} J(a) < n - d$. A matrix over a field has rank at least $r$ exactly when some $r$ rows and $r$ columns form an invertible matrix, since row rank and column rank agree (A1, @thm:row-rank-column-rank). So the condition says that all minors of size $n - d$ vanish at $a$.
+By @thm:rlr-jacobian, $X$ is singular at $a$ exactly when $\operatorname{rank} J(a) < n - d$. A matrix over a field has rank at least $r$ exactly when some $r$ rows and $r$ columns form an invertible matrix, since row rank and column rank agree (A1, @thm:row-rank-column-rank). So the condition says that all minors of size $n - d$ vanish at $a$. For $X = k^n$ the number $n - d$ is $0$. The empty minor is $1$, so there is no singular point.
 :::
 
 ::: example ex:rlr-umbrella (A line of singular points)
-The surface $x^2 = y^2z$ has an irreducible equation, and $J = (2x, -2yz, -y^2)$. If this row vanishes, then $y = 0$, and the equation gives $x = 0$. Conversely, the row vanishes at every point $(0, 0, z)$. So the singular locus is the $z$-axis, in every characteristic (@fig:rlr-singular-locus).
+The polynomial $x^2 - y^2z$ is irreducible: it has degree $1$ in $z$, and $x^2$ and $y^2$ have no common factor. For the surface $x^2 = y^2z$ we get $J = (2x, -2yz, -y^2)$. If this row vanishes, then $y = 0$, and the equation gives $x = 0$. Conversely, the row vanishes at every point $(0, 0, z)$. So the singular locus is the $z$-axis, in every characteristic (@fig:rlr-singular-locus).
 :::
 
 ::: figure fig:rlr-singular-locus {fig=a7-rlr-singular-locus width=0.55}
 The real surface $x^2 = y^2z$. For $z > 0$ two sheets $x = \pm y\sqrt z$ cross along the $z$-axis, and for $z < 0$ only the axis is left. All points of the axis are singular. The dotted part of the axis is behind a sheet.
 :::
 
-Over a field that is not algebraically closed, @lem:rlr-rank still works at the points with coordinates in $k$. At the other maximal ideals rank $n - d$ is sufficient, but it can fail to be necessary when the residue field is inseparable over $k$. @exr:rlr-zariski gives a regular local ring where all derivatives vanish.
+Can all points of a variety be singular? An irreducible hypersurface always has a regular point (@exr:rlr-hypersurface). G7 proves that every irreducible variety has one.
+
+Over a field that is not algebraically closed, @lem:rlr-rank still works at the points with coordinates in $k$. At another maximal ideal, with residue field $\kappa$ and local ring $A$, take the classes of the derivatives in $\kappa$. Rank $n - \dim A$ is still sufficient, but it can fail to be necessary when $\kappa$ is inseparable over $k$. @exr:rlr-zariski proves the first claim, and it gives a regular local ring where all derivatives vanish.
 
 ::: check chk:rlr-jacobian
 1. Find the singular points of $xy = z^2$ over an algebraically closed field of characteristic $2$.
 2. Compute $J$ for $x^2 + y^2 - 1$. In which characteristic is the rank $0$ at every point of the zero set, and why is that no contradiction to @thm:rlr-jacobian?
-3. The curve $X$ in $k^3$ has dimension $1$, and $I(X)$ needs three generators. Which ranks can $J(a)$ have?
+3. The curve $X$ in $k^3$ has dimension $1$, and $I(X)$ needs three generators. Which ranks does @thm:rlr-jacobian allow for $J(a)$?
 :::
