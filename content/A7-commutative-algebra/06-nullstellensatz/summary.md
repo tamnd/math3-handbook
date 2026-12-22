@@ -3,14 +3,14 @@ title: Summary
 ---
 
 - A field that is an affine algebra over $k$ is a finite extension of $k$ (@thm:nlst-zariski). So the residue fields of an affine algebra are finite extensions of $k$, and maximal ideals pull back to maximal ideals (@prop:nlst-residue-fields).
-- Over an algebraically closed field the maximal ideals of $k[x_1, \dots, x_n]$ are the ideals $\mathfrak{m}_a$ of points, every proper ideal has a zero, and a system without zeros has a certificate $1 = \sum g_i f_i$ (@thm:nlst-weak). Over any field the zeros lie in $\overline{k}^n$, while the certificate has its coefficients in $k$ (@cor:nlst-any-field).
+- Over an algebraically closed field the maximal ideals of $k[x_1, \dots, x_n]$ are the ideals $\mathfrak{m}_a$ of points. Every proper ideal has a zero, and a system without zeros has a certificate $1 = \sum g_i f_i$ (@thm:nlst-weak). Over any field the zeros lie in $\overline{k}^n$, while the certificate has its coefficients in $k$ (@cor:nlst-any-field).
 - $f \in \operatorname{rad}(J)$ exactly when $1 \in (J, 1 - tf)$, by the Rabinowitsch trick (@lem:nlst-rabinowitsch). So $I(V(J)) = \operatorname{rad}(J)$ over an algebraically closed field (@thm:nlst-strong).
 - Radical ideals correspond to affine varieties, prime ideals to irreducible varieties, and maximal ideals to points (@prop:nlst-varieties).
 - Every affine algebra $A \neq 0$ is finite over a polynomial ring $k[y_1, \dots, y_d]$ (@prop:nlst-finite-field-normalization). For infinite $k$ the $y_j$ can be linear combinations of the generators (@thm:nlst-noether-normalization). So a variety over an algebraically closed field is projected onto $k^d$ with finite fibres (@prop:nlst-projection).
 - The dimension of an affine domain is the transcendence degree of its field of fractions, and all maximal chains of primes have this length (@thm:nlst-dimension). In particular $\dim k[x_1, \dots, x_n] = n$ (@cor:nlst-polynomial-dimension).
 - In an affine domain $\operatorname{ht}\mathfrak{p} + \dim A/\mathfrak{p} = \dim A$ (@prop:nlst-catenary).
 - In a Jacobson ring every prime is an intersection of maximal ideals. An algebra with finitely many generators over a Jacobson ring is a Jacobson ring (@prop:nlst-jacobson), and the residue fields of $\mathbb{Z}[x_1, \dots, x_n]$ are finite (@prop:nlst-z-residue).
-- For polynomials of degree at most $d$ in $n$ variables there is a certificate with $\deg(g_i f_i) \leq \max(3, d)^n$ (@eq:nlst-kollar). Degrees of the size $d^n$ can be needed (@ex:nlst-degree, @exr:nlst-degree-three).
+- For polynomials of degree at most $d$ in $n$ variables without a common zero in $\overline{k}^n$ there is a certificate with $\deg(g_i f_i) \leq \max(3, d)^n$ (@eq:nlst-kollar). Degrees of the size $d^n$ can be needed (@ex:nlst-degree, @exr:nlst-degree-three).
 
 ## Symbols
 
