@@ -8,6 +8,9 @@ The dimension count of the last section gives a killing polynomial of degree at 
 For each $n \times n$ matrix $A$ over a field $F$, $\chi_A(A) = 0$. So $m_A$ divides $\chi_A$, and $\deg m_A \leq n$. The same holds for an operator $T$ on a space of dimension $n$.
 :::
 
+::: lean thm:minp-cayley-hamilton
+:::
+
 For $n = 2$ the theorem says that $A^2 - (\operatorname{tr} A) A + (\det A) I = 0$, which you can check from the entries. For the matrix of the opening, $\operatorname{tr} A = 5$ and $\det A = -2$, and this is $A^2 = 5A + 2I$.
 
 ::: pitfall pit:minp-fake-proof (Putting A into the determinant)

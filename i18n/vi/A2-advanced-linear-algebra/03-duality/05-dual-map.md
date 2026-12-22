@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ đối ngẫu
 source: content/A2-advanced-linear-algebra/03-duality/05-dual-map.md
-source_hash: "e9d5d1d9"
+source_hash: "f4b264fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Một ánh xạ tuyến tính $T \colon V \to W$ chuyển các vectơ từ $V$ s
 ::: definition def:dual-map (Ánh xạ đối ngẫu)
 Cho $T \colon V \to W$ là tuyến tính. **Ánh xạ đối ngẫu** của $T$ là
 $$ T' \colon W^{*} \to V^{*}, \qquad T'(\psi) = \psi \circ T . $$
+:::
+
+::: lean def:dual-map
 :::
 
 Hợp thành $\psi \circ T$ là tuyến tính từ $V$ vào $F$, nên nó nằm trong $V^{*}$. Ánh xạ $T'$ là tuyến tính: $(\psi_1 + \psi_2) \circ T = \psi_1 \circ T + \psi_2 \circ T$, và $(c\psi) \circ T = c(\psi \circ T)$. @fig:dual-map-diagram trình bày định nghĩa dưới dạng một sơ đồ. Cho $\psi$ trên $W$, có một cách hiển nhiên để có một phiếm hàm trên $V$, và $T'$ chính là cách đó.
@@ -57,6 +60,9 @@ Cho $T \colon U \to V$ và $S \colon V \to W$ là tuyến tính. Khi đó $(S T)
 Với $\psi$ trong $W^{*}$, $(ST)'(\psi) = \psi \circ S \circ T = T'(\psi \circ S) = T'(S'(\psi))$. Đẳng thức với ánh xạ đồng nhất là hiển nhiên. Nếu $T$ có nghịch đảo $T^{-1}$ thì $T' (T^{-1})' = (T^{-1} T)' = I'$, và tương tự $(T^{-1})' T' = I'$.
 :::
 
+::: lean prop:dual-map-rules
+:::
+
 Thứ tự bị đảo vì $T'$ đi ngược. Để kéo một phiếm hàm trên $W$ về $U$, trước hết kéo nó về $V$ qua $S$, rồi về $U$ qua $T$.
 
 ## Hạt nhân của ánh xạ đối ngẫu
@@ -70,6 +76,9 @@ $$ \ker T' = (\operatorname{im} T)^0 . $$ {#eq:dual-kernel}
 
 ::: proof
 $T'(\psi) = 0$ nghĩa là $\psi(Tv) = 0$ với mọi $v$ trong $V$, tức là $\psi$ bằng không trên $\operatorname{im} T$.
+:::
+
+::: lean prop:dual-map-kernel
 :::
 
 Vậy $T'$ là đơn ánh đúng khi $\operatorname{im} T$ có linh hóa tử bằng 0, tức là khi $T$ là toàn ánh. Ở đây ta dùng việc một không gian con khác $W$ có linh hóa tử khác không, điều mà bước đầu của chứng minh @prop:dual-annihilator-match chỉ ra với số chiều bất kỳ. Một bài tập mức 2 yêu cầu mệnh đề ảnh gương, rằng $T'$ là toàn ánh đúng khi $T$ là đơn ánh.

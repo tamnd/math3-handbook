@@ -33,6 +33,9 @@ The block $D$ also has a meaning: it is the matrix of an operator on the quotien
 Let $U$ be invariant under $T$. The **quotient operator** $T/U \colon V/U \to V/U$ is given by $(T/U)(v + U) = Tv + U$.
 :::
 
+::: lean def:inv-quotient-operator
+:::
+
 The formula does not depend on the choice of $v$ in its coset. If $v + U = v' + U$, then $v - v'$ is in $U$, so $Tv - Tv' = T(v - v')$ is in $U$, and $Tv + U = Tv' + U$. Here we use that $U$ is invariant. The operator $T/U$ is linear because $T$ is.
 
 ::: proposition prop:inv-quotient-block (The block of the quotient)
@@ -65,6 +68,9 @@ If $U$ is invariant under $T$, then the characteristic polynomial of $T$ is the 
 
 ::: proof
 With @eq:inv-block, $xI - [T]_{\mathcal{B}}$ is block triangular with diagonal blocks $xI - A$ and $xI - D$. Apply @lem:inv-block-det, and use @prop:inv-quotient-block for $D$.
+:::
+
+::: lean cor:inv-charpoly-factors
 :::
 
 So the eigenvalues of $T$, with their algebraic multiplicities, are those of $T|_U$ together with those of $T/U$. In the opening example, the plane $U$ gives $x^2 - 2x + 2$, and the quotient is the $1 \times 1$ matrix $[2]$.

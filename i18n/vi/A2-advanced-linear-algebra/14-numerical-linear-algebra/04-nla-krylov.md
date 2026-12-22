@@ -1,7 +1,7 @@
 ---
 title: Các phương pháp Krylov
 source: content/A2-advanced-linear-algebra/14-numerical-linear-algebra/04-nla-krylov.md
-source_hash: "a56ac35e"
+source_hash: "5c1827ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Các ma trận của khoa học và kỹ thuật thường lớn và thưa: $n$ 
 ::: definition def:nla-krylov-subspace (Không gian con Krylov)
 Cho $A$ là một ma trận cỡ $n \times n$ và $b \neq 0$. **Không gian con Krylov** cấp $k$ là
 $$ \mathcal{K}_k(A, b) = \operatorname{span} \{ b, Ab, A^2 b, \dots, A^{k - 1} b \} . $$
+:::
+
+::: lean def:nla-krylov-subspace
 :::
 
 Các vectơ $A^j b$ quay dần về phía vectơ riêng trội, như trong phương pháp lũy thừa, nên chúng là một cơ sở kém. Thay vào đó, phương pháp Arnoldi [@arnoldi1951] dựng một cơ sở trực chuẩn bằng Gram-Schmidt: $q_1 = b / \lVert b \rVert_2$, và với $j = 1, 2, \dots$ nó đặt $w = A q_j$, $h_{ij} = q_i^{\mathsf T} w$ với $i \le j$, $w \leftarrow w - \sum_{i \le j} h_{ij} q_i$, $h_{j + 1, j} = \lVert w \rVert_2$ và $q_{j + 1} = w / h_{j + 1, j}$.

@@ -1,7 +1,7 @@
 ---
 title: Không gian con bất biến
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/03-inv-invariant.md
-source_hash: "001e00dc"
+source_hash: "be00cfef"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Từ đây trở đi, $T$ là một toán tử trên $V$: một ánh xạ tuyế
 
 ::: definition def:inv-invariant-subspace (Không gian con bất biến)
 Một không gian con $U$ của $V$ là một **không gian con bất biến** của $T$, hay bất biến dưới $T$, khi $Tu$ thuộc $U$ với mỗi $u$ thuộc $U$.
+:::
+
+::: lean def:inv-invariant-subspace
 :::
 
 ::: example ex:inv-first-invariant (Những ví dụ đầu tiên)
@@ -49,6 +52,9 @@ Chương 7 gọi $U$ là không gian con xyclic của $v$ và xây dựng dạng
 Cho $U$ bất biến dưới $T$. **Thu hẹp** của $T$ lên $U$ là toán tử $T|_U \colon U \to U$ cho bởi $T|_U(u) = Tu$.
 :::
 
+::: lean def:inv-restriction
+:::
+
 Thu hẹp là tuyến tính vì $T$ tuyến tính, và nó là một toán tử trên $U$ vì $U$ bất biến. Các vectơ riêng của nó là các vectơ riêng của $T$ nằm trong $U$. Trong ví dụ mở đầu, thu hẹp của $A$ lên mặt phẳng $z = 0$ có ma trận $\begin{bmatrix} 1 & -1 \\ 1 & 1 \end{bmatrix}$ trong cơ sở $e_1, e_2$.
 
 ::: example ex:inv-rotations (Phép quay)
@@ -74,6 +80,9 @@ Nếu $U$ và $W$ bất biến dưới $T$, thì $U + W$ và $U \cap W$ bất bi
 
 ::: proof
 $T(u + w) = Tu + Tw$ thuộc $U + W$. Nếu $v$ thuộc $U$ và thuộc $W$, thì $Tv$ thuộc cả hai. Với $u$ thuộc $U$, $(T - \lambda I)u = Tu - \lambda u$ thuộc $U$, và $T^2 u = T(Tu)$ thuộc $U$.
+:::
+
+::: lean prop:inv-sum-intersection
 :::
 
 ::: pitfall pit:inv-not-fixed (Bất biến không có nghĩa là đứng yên)

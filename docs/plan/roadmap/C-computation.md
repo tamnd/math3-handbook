@@ -10,7 +10,7 @@ Shelf C holds the mathematics that computes and the mathematics of the sciences:
 | C3 | Numerical Linear Algebra | undergraduate | 3 | C1 | 400 |
 | C4 | Optimization | undergraduate | 3 | N2, N3, A2 | 450 |
 | C5 | Data Analysis | undergraduate | 3 | P2, C3, C4, D3 | 400 |
-| C6 | Signal Processing | undergraduate | 4 | N8, C3 | 350 |
+| C6 | Signal Processing | undergraduate | 4 | N8, C3, P1, C4 | 350 |
 | C8 | Classical Mechanics | undergraduate | 4 | N4, G4 | 400 |
 | C9 | Cryptography | undergraduate | 4 | T4, P1 | 400 |
 | C7 | Combinatorial Optimization | graduate | | C4, D3, D12 | 450 |
@@ -157,7 +157,7 @@ title: Signal Processing
 slug: signal-processing
 level: undergraduate
 year: 4
-prereqs: [N8, C3]
+prereqs: [N8, C3, P1, C4]
 pages: 350
 msc: [94A, 42C, 65T]
 status: planned
@@ -1126,6 +1126,7 @@ status: planned
 - C2 Algorithms and C11 Computational Complexity leave shelf C. They are on shelf D as D12 Algorithms and D14 Computational Complexity, because shelf D holds 68Q, 68R and 68W. The codes C2 and C11 are not used again.
 - Levels: C1 becomes undergraduate year 2. C3, C4 and C5 become year 3. C6, C8 and C9 become year 4, because their prerequisites N8, G4 and T4 may sit in year 3 or 4. C7 moves up from level 3 to graduate, because it now needs D12 and the polyhedral theory of C4. C10 and C12 to C15 become graduate, and C16 becomes research.
 - Prerequisites: C5 adds C4 (regression and the lasso need convex optimization). C7 replaces C2 with D12. C8 changes [N9, G4] to [N4, G4], because its continuum mechanics chapter moves to C18. C9 changes [C2, T4] to [T4, P1]. C12 drops C4, which C5 now implies. C16 changes C14 to C19, which implies C14 and adds Gibbs measures and the Gaussian free field.
+- C6 Signal Processing: P1 and C4 are new prerequisites ([57_c6.md](../57_c6.md)), because the milestone needs the random matrices and tail bounds of P1 and the convex duality and proximal methods of C4.
 - Chapters: the continuum mechanics chapter of C8 moves to C18. The chapters on randomized methods and matrix functions leave C3; randomized methods get their own volume C26. The quantum information chapter of C14 moves to C38.
 - New graduate volumes give each MSC class a graduate home: C17 Convex Analysis (90, 65K), C18 Continuum Mechanics and Fields (74, 76, 78, 80), C19 Statistical Mechanics (82), C20 Mathematics of the Earth and the Sky (70F, 85, 86), C21 Game Theory (91A, 91B), C22 Mathematical Finance (91G), C23 Mathematical Biology (92), C24 Control Theory (93).
 - New research volumes C25 to C44 give each class at least one research volume: C25 to C28 and C31 for 65; C28 to C30 and C37 for 68; C31 to C33 for 90; C34 and C35 for 91; C36 for 92; C37 for 93; C16, C38 and C39 for 81; C39 for 82; C40 for 83; C41 for 74 and 80; C42 for 78; C43 for 70 and 85; C44 for 76 and 86.

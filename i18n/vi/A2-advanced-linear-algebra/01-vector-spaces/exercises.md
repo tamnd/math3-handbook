@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A2-advanced-linear-algebra/01-vector-spaces/exercises.md
-source_hash: "f976f8d5"
+source_hash: "7ff128cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -103,4 +103,7 @@ Dùng `CountSubspaces` và `GaussianBinomial` của `examples/A2/field` để l�
 
 ::: exercise exr:fld-lean-zmod5 {level=1 lean=true}
 Trong Lean với Mathlib, `ZMod 5` là trường $\mathbb{F}_5$, và chiến thuật `decide` kiểm tra một phát biểu về hữu hạn phần tử của nó bằng cách tính toán. Hãy dùng `decide` để chứng minh rằng $3 \cdot 2 = 1$ và $3 + 4 = 2$ trong `ZMod 5`, rằng mọi phần tử khác không của `ZMod 5` đều có nghịch đảo, rằng có một phần tử khác không của `ZMod 4` không có nghịch đảo, và rằng $a^5 = a$ với mọi $a$ thuộc `ZMod 5`.
+:::
+
+::: lean exr:fld-lean-zmod5
 :::
