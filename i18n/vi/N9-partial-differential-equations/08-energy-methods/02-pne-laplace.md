@@ -1,7 +1,7 @@
 ---
 title: "Phương trình Laplace và nguyên lý Dirichlet"
 source: content/N9-partial-differential-equations/08-energy-methods/02-pne-laplace.md
-source_hash: "07f02067"
+source_hash: "35d962d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ D(v) = \int_U |\nabla v|^2 \, dx \in [0, \infty] . $$ {#eq:pne-dirichlet-inte
 
 Cho $u$ là nhiệt độ trong một vật $U$ ở trạng thái cân bằng, với một nguồn nhiệt $f$. Ta có thể cố định nhiệt độ của bề mặt (Dirichlet), hoặc lượng nhiệt chảy vào qua bề mặt (Neumann). Cũng có thể bề mặt mất nhiệt vào không khí, và chỗ nào nóng hơn thì mất nhiều hơn. Với một hệ số $a \ge 0$ cho sự mất nhiệt này, ta được điều kiện Robin.
 
-::: proposition prop:pne-elliptic (Tính duy nhất cho các bài toán Dirichlet, Neumann và Robin)
+::: proposition prop:pne-elliptic (Tính duy nhất cho các bài toán Dirichlet, Neumann và Robin) {lean="none: needs the Green identity with the normal derivative on a bounded domain, which Mathlib does not have"}
 Cho $U$ bị chặn với biên trơn, và cho $u_1$ và $u_2$ thuộc lớp $C^2$ trên $\bar U$ với $-\Delta u_1 = -\Delta u_2$ trong $U$.
 
 1. (Dirichlet) Nếu $u_1 = u_2$ trên $\partial U$ thì $u_1 = u_2$.
@@ -35,7 +35,7 @@ Với bài toán Dirichlet, nguyên lý cực đại cho kết quả mạnh hơn
 
 Nội dung của **nguyên lý Dirichlet cho phương trình Laplace** như sau: trong mọi hàm có giá trị biên cho trước, hàm điều hòa có tích phân Dirichlet nhỏ nhất.
 
-::: theorem thm:pne-dirichlet (Nguyên lý Dirichlet)
+::: theorem thm:pne-dirichlet (Nguyên lý Dirichlet) {lean="none: needs the Green identity on a bounded domain and the solution of the Dirichlet problem, which Mathlib does not have"}
 Cho $U$ bị chặn với biên trơn, và cho $u$ thuộc lớp $C^2$ trên $\bar U$. Gọi $\mathcal{A}$ là tập mọi hàm $v$ lớp $C^1$ trên $\bar U$ với $v = u$ trên $\partial U$.
 
 1. Nếu $\Delta u = 0$ trong $U$ thì với mọi $v \in \mathcal{A}$

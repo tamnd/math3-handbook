@@ -14,7 +14,7 @@ The function $v$ is superharmonic if $-v$ is subharmonic.
 
 A harmonic function is both subharmonic and superharmonic. In one dimension the inequality describes convex functions, which lie below their chords. In $\mathbb{R}^n$ a subharmonic function lies below harmonic functions, as we show now.
 
-::: proposition prop:plp-subharmonic-rules (Rules for subharmonic functions)
+::: proposition prop:plp-subharmonic-rules (Rules for subharmonic functions) {lean="none: needs the spherical mean of a subharmonic function in R^n and the maximum principle, which Mathlib does not have"}
 Let $v$ and $w$ be subharmonic on $U$.
 
 1. The functions $\max(v, w)$ and $av + bw$ with $a, b \ge 0$ are subharmonic on $U$.
@@ -46,7 +46,7 @@ Part 4 gives the name: a subharmonic function lies below the harmonic function w
 
 Let $v$ be subharmonic, and replace $v$ inside a ball by the harmonic function with the same values on the sphere. The new function is larger or equal, it is still subharmonic, and it is harmonic in the ball.
 
-::: proposition prop:plp-lift (Harmonic lift)
+::: proposition prop:plp-lift (Harmonic lift) {lean="none: needs the Poisson integral for a ball in R^n, which Mathlib does not have"}
 Let $v$ be subharmonic on $U$ and let $B$ be an open ball with $\bar B \subset U$. Suppose that there is a function $h$, continuous on $\bar B$ and harmonic on $B$, with $h = v$ on $\partial B$. Let
 $$ V = h \ \text{ on } B , \qquad V = v \ \text{ on } U \setminus B . $$ {#eq:plp-lift}
 

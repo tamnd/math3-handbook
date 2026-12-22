@@ -2,7 +2,7 @@ code: G13
 title: "Lược đồ"
 slug: schemes
 level: graduate
-budget: 500
+budget: 502
 prerequisites: [G7, F6]
 lean_lib: G13
 chapters:
@@ -19,6 +19,6 @@ chapters:
   - 11-flat-morphisms
   - 12-functor-of-points
 source: content/G13-schemes/volume.yaml
-source_hash: "a25b757c"
+source_hash: "540e1d9e"
 translator: agent
 reviewed_by: ""

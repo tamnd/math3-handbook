@@ -1,7 +1,7 @@
 ---
 title: "Hình tròn và cái trống"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/03-psv-disc.md
-source_hash: "2408d615"
+source_hash: "3fb7a025"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Với $\lambda > 0$ và $x = \sqrt\lambda \, r$, đây là phương trình Besse
 Các hàm Bessel $J_0$, $J_1$ và $J_2$ trên $[0, 12]$ cùng các không điểm của chúng. Các không điểm đầu tiên là $j_{0,1} = 2.40483$, $j_{1,1} = 3.83171$ và $j_{2,1} = 5.13562$.
 :::
 
-::: theorem thm:psv-disc (Các hàm riêng của hình tròn)
+::: theorem thm:psv-disc (Các hàm riêng của hình tròn) {lean="none: Mathlib has no Bessel functions and no zeros of them"}
 1. Với mỗi số nguyên $m \ge 0$, các hàm $R_{m,k}(r) = J_m(j_{m,k} r)$, $k \ge 1$, trực giao và đầy đủ trong không gian $H$ gồm các hàm $f$ trên $(0, 1)$ có $\int_0^1 f^2 \, r \, dr < \infty$, với tích vô hướng $\int_0^1 f g \, r \, dr$. Hơn nữa
 $$ \int_0^1 J_m(j_{m,k} r)^2 \, r \, dr = \tfrac12 J_{m+1}(j_{m,k})^2 . $$ {#eq:psv-bessel-norm}
 2. Các hàm $J_m(j_{m,k} r) \cos m\theta$ với $m \ge 0$ và $J_m(j_{m,k} r) \sin m\theta$ với $m \ge 1$, trong đó $k \ge 1$, trực giao và đầy đủ trong $L^2(B)$.

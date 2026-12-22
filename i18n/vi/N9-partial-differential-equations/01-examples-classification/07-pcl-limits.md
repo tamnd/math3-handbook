@@ -1,7 +1,7 @@
 ---
 title: Điều mà dữ kiện giải tích che giấu
 source: content/N9-partial-differential-equations/01-examples-classification/07-pcl-limits.md
-source_hash: "55f052a0"
+source_hash: "85e2a41f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Đường thẳng $t = 0$ là đặc trưng đối với phương trình truyền nhiệt. Phương trình $u_t = u_{xx}$ cho mọi đạo hàm của $u$ theo $t$ tại $t = 0$, vì $\partial_t^k u = \partial_x^{2k} u$. Vậy có đúng một chuỗi lũy thừa hình thức theo $t$. Kovalevskaya đã chỉ ra rằng chuỗi này có thể phân kỳ [@kovalevskaya1875].
 
-::: proposition prop:pcl-heat-diverges (Một chuỗi phân kỳ cho phương trình truyền nhiệt)
+::: proposition prop:pcl-heat-diverges (Một chuỗi phân kỳ cho phương trình truyền nhiệt) {lean="none: needs the radius of convergence of a power series in two variables built from the heat equation; Mathlib has no such formal solution"}
 Cho $u_0(x) = \frac{1}{1 + x^2}$. Chuỗi
 $$ \sum_{k=0}^{\infty} \frac{t^k}{k!} u_0^{(2k)}(x) $$ {#eq:pcl-heat-series}
 phân kỳ với mỗi $x$ thực và mỗi $t \ne 0$. Vậy không có hàm $u$ nào giải tích thực gần một điểm $(x, 0)$ mà thỏa mãn $u_t = u_{xx}$ ở đó với $u(x, 0) = u_0(x)$.

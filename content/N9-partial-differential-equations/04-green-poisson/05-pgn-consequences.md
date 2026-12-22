@@ -6,7 +6,7 @@ title: What the formula gives
 
 @thm:plp-harnack compares the values of a positive harmonic function. Poisson's formula gives the best constants for a ball.
 
-::: proposition prop:pgn-harnack (Harnack's inequality in a ball)
+::: proposition prop:pgn-harnack (Harnack's inequality in a ball) {lean="none: needs the Poisson formula for a ball in R^n, which Mathlib does not have"}
 Let $u \ge 0$ be harmonic on $B(a, R)$ in $\mathbb{R}^n$, and let $|x - a| = \rho < R$. Then
 $$ \frac{R^{n-2} (R - \rho)}{(R + \rho)^{n-1}} \, u(a) \le u(x) \le \frac{R^{n-2} (R + \rho)}{(R - \rho)^{n-1}} \, u(a) . $$ {#eq:pgn-harnack}
 For each $\rho$ there are positive harmonic functions with equality on the left and on the right.
@@ -24,7 +24,7 @@ For $n = 2$ the constants are $\frac{R - \rho}{R + \rho}$ and $\frac{R + \rho}{R
 
 ## Reflection
 
-::: proposition prop:pgn-reflection (Reflection principle in $\mathbb{R}^n$)
+::: proposition prop:pgn-reflection (Reflection principle in $\mathbb{R}^n$) {lean="none: needs the converse of the mean value property in R^n, which Mathlib does not have"}
 Let $W$ be an open set in $\mathbb{R}^n$ that is symmetric under $x \mapsto x^*$, the reflection in the plane $x_n = 0$. Let $W^+$ be its part with $x_n > 0$ and $I$ its part with $x_n = 0$. Let $v$ be continuous on $W^+ \cup I$, harmonic on $W^+$ and $0$ on $I$. Then the function
 $$ V(x) = v(x) \ \text{ on } W^+ \cup I , \qquad V(x) = -v(x^*) \ \text{ for } x \in W , \ x_n < 0 , $$ {#eq:pgn-reflection}
 is harmonic on $W$.

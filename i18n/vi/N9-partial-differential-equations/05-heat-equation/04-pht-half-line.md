@@ -1,7 +1,7 @@
 ---
 title: "Nửa đường thẳng"
 source: content/N9-partial-differential-equations/05-heat-equation/04-pht-half-line.md
-source_hash: "6b08017d"
+source_hash: "42dc2584"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Một thanh dài nằm dọc theo $x > 0$ với giá trị ban đầu $g$, và đầu mút $x = 0$ của nó được giữ ở nhiệt độ $0$. Ta thác triển $g$ lên cả đường thẳng thành một hàm lẻ, với $g(-y) = -g(y)$. Khi đó với mỗi giọt nóng tại $y > 0$ có một giọt lạnh tại $-y$, là ảnh phản xạ của nó, và tại $x = 0$ tác dụng của hai giọt triệt tiêu nhau.
 
-::: proposition prop:pht-half-line (Một bức tường ở nhiệt độ cố định)
+::: proposition prop:pht-half-line (Một bức tường ở nhiệt độ cố định) {lean="none: needs the solution of the Cauchy problem for the heat equation with odd extension, which Mathlib does not have"}
 Cho $g$ bị chặn và đo được trên $(0, \infty)$, và với $x \ge 0$ và $t > 0$ đặt
 $$ u(x, t) = \int_0^\infty \big( K_t(x - y) - K_t(x + y) \big) g(y) \, dy . $$ {#eq:pht-half-line}
 Khi đó $u$ liên tục trên $[0, \infty) \times (0, \infty)$ với $u(0, t) = 0$. Hàm này trơn trên $(0, \infty) \times (0, \infty)$ và giải $u_t = u_{xx}$ ở đó. Nếu $g$ liên tục tại $x_0 > 0$ thì $u(x, t) \to g(x_0)$ khi $(x, t) \to (x_0, 0)$. Với $g = 1$,

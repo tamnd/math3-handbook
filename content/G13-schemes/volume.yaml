@@ -2,7 +2,7 @@ code: G13
 title: Schemes
 slug: schemes
 level: graduate
-budget: 500
+budget: 502
 prerequisites: [G7, F6]
 lean_lib: G13
 chapters:
