@@ -2,13 +2,13 @@
 title: Fourier analysis on finite abelian groups and the fast Fourier transform
 ---
 
-Which waves live on a clock with eight hours? A wave gives each hour a number of modulus $1$, and it turns the addition of hours into the multiplication of numbers. The value at the hour $1$ decides all the others, and eight steps must lead back to the start. So this value is one of the eight eighth roots of unity, and the clock has exactly eight waves (@fig:fagr-opening).
+Which waves live on a clock with eight hours? A wave gives each hour a complex number of modulus $1$, and it turns the addition of hours into the multiplication of numbers. The value at the hour $1$ decides all the others, and eight steps must lead back to the start. So this value is one of the eight eighth roots of unity, and the clock has exactly eight waves (@fig:fagr-opening).
 
 ::: figure fig:fagr-opening {fig=n8-fagr-opening width=1.0}
 The eight waves $\chi_k(j) = e^{2\pi i jk/8}$ on the clock $\mathbb{Z}/8\mathbb{Z}$. Each circle shows the values of one wave, with the hours $j$ at the points where they fall, and segments from $\chi_k(j)$ to $\chi_k(j + 1)$. The waves $\chi_k$ and $\chi_{8-k}$ run through the same points in opposite directions.
 :::
 
-Every function on the clock is a sum of these eight waves, and no question of convergence arises. The same holds for each finite abelian group. The groups $\mathbb{Z}/N\mathbb{Z}$ give the discrete transform of sound and pictures. The units modulo $q$ give Dirichlet's tool for primes in arithmetic progressions, and the lists of $n$ bits give a transform with the signs $1$ and $-1$ only. On $1024$ points a transform by its definition takes about a million multiplications. The fast Fourier transform needs $5120$ of them, and it also multiplies long numbers.
+Every function on the clock is a sum of these eight waves, and no question of convergence arises. The same holds for each finite abelian group. The groups $\mathbb{Z}/N\mathbb{Z}$ give the discrete transform of sound and pictures. The units modulo $q$ give Dirichlet's tool for primes in arithmetic progressions, and the lists of $n$ bits give a transform with the signs $1$ and $-1$ only. The fast Fourier transform computes such sums in few steps, and it also multiplies long numbers.
 
 ## Goals
 

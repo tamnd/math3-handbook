@@ -13,7 +13,7 @@ So the numbers $A_k B_k$ are the plain sums of the list with the entries $\sum a
 ::: corollary cor:fagr-multiplication (Multiplication by three transforms)
 Let $N = 2^n \ge r + s - 1$. Then the coefficients of $a(x) b(x)$ are
 $$ c_l = \frac1N \sum_{k=0}^{N-1} A_k B_k \, \omega_N^{lk} , \qquad 0 \le l \le r + s - 2 . $$ {#eq:fagr-product-coefficients}
-Three radix-2 transforms and the $N$ products $A_k B_k$ compute them with $\frac{3N}{2} \log_2 N + N$ complex multiplications, and $N$ divisions by $N$. For two polynomials of degree $d \ge 1$ these are $O(d \log d)$ operations.
+Three radix-2 transforms and the $N$ products $A_k B_k$ compute them with $\frac{3N}{2} \log_2 N + N$ complex multiplications, and $N$ divisions by $N$. For two polynomials of degree $d \ge 2$ these are $O(d \log d)$ operations.
 :::
 
 ::: proof
@@ -56,9 +56,9 @@ The product of $1 + 2x + 3x^2$ and $4 + 5x + x^2$ with $N = 8$. Above: the coeff
 
 ## Integers with 1000 digits
 
-The digits of an integer are the coefficients of a polynomial at $x = 10$. For two integers with $1000$ digits the product polynomial has $1999$ coefficients, so $N = 2048$. The three transforms take $3 \cdot 11264 = 33792$ complex multiplications, and the products $A_k B_k$ another $2048$. The school method takes $10^6$ products of digits. At the end the program carries, as in the example.
+The digits of an integer are the coefficients of a polynomial at $x = 10$. For two integers with $1000$ digits the product polynomial has $1999$ coefficients, so $N = 2048$. The three transforms take $3 \cdot 11264 = 33792$ complex multiplications, and the products $A_k B_k$ another $2048$. The school method takes $10^6$ products of digits.
 
-A computer calculates the transforms with rounded numbers. The coefficients $c_l$ are integers, so rounding to the nearest integer gives them exactly as long as each error is less than $\frac12$. Here $c_l \le 81 \cdot 1000$. In our test of twenty such products all errors were below $10^{-9}$, with numbers of $53$ binary digits. The radix-2 transform is accurate in general: with good values of the powers of $\omega_N$, the relative error of the computed vector $A$ in the Euclidean norm is at most a constant times $u \log_2 N$, where $u = 2^{-53}$ is the unit of rounding [@higham2002, Section 24.1]. For much longer integers a program needs shorter digits, more precise numbers, or a transform with exact arithmetic modulo a prime.
+A computer calculates the transforms with rounded numbers. The coefficients $c_l$ are integers, so rounding to the nearest integer gives them exactly as long as each error is less than $\frac12$. Here $c_l \le 81 \cdot 1000$. In our test of twenty such products all errors were below $10^{-9}$, with numbers of $53$ binary digits. The radix-2 transform is accurate in general. If the powers of $\omega_N$ are computed well, the relative error of the computed vector $A$ in the Euclidean norm is at most a constant times $u \log_2 N$, where $u = 2^{-53}$ is the unit of rounding [@higham2002, Section 24.1].
 
 ::: check chk:fagr-multiplication
 1. Which $N$ does @alg:fagr-multiply choose for two polynomials of degree $100$?

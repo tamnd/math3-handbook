@@ -12,6 +12,7 @@ import math
 from mhb.figlib import FULL, figure
 
 N = 8
+POS = ("right", "above right", "above", "above left", "left", "below left", "below", "below right")
 
 
 def chi(k, j):
@@ -31,7 +32,7 @@ ALT = ("Eight small circles for k from 0 to 7, each with the eight eighth roots 
        "between 1 and -1. For k = 5, 6 and 7 the pictures are those of k = 3, 2 and 1 in the other direction.")
 
 
-@figure("n8-fagr-opening", size=(FULL, 2.9), panels=8, cols=4, alt=ALT)
+@figure("n8-fagr-opening", size=(FULL, 3.6), panels=8, cols=4, alt=ALT)
 def opening(*cs):
     for k, c in enumerate(cs):
         c.circle((0, 0), 1, color="light", width=0.6)
@@ -43,8 +44,6 @@ def opening(*cs):
             here = [j for j in range(N) if (j * k) % N == r]
             c.point((z.real, z.imag), color="series1" if here else "muted", hollow=not here, r=1.7 if here else 1.1)
             text = ",".join(map(str, here)) if k else (r"\text{all } j" if here else "")
-            if text and k == 4:
-                c.label((z.real, z.imag), text, pos="above right" if r == 0 else "above left", size="tiny", gap=2)
-            elif text:
-                c.label((1.28 * z.real, 1.28 * z.imag), text, pos="center", size="tiny")
-        c.label((0, -1.62), f"k = {k}", pos="center", size="scriptsize")
+            if text:
+                c.label((z.real, z.imag), text, pos=POS[r], size="tiny", gap=3)
+        c.label((0, -2.0), f"k = {k}", pos="center", size="scriptsize")

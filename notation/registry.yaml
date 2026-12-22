@@ -1687,6 +1687,8 @@ symbols:
     local:
       - scope: A8
         meaning: the character of a representation V, as \chi_V; also a numbered character, as \chi_1
+      - scope: N8/09-finite-abelian-groups
+        meaning: the k-th character of Z/NZ, e^{2 pi i jk/N} at j, as \chi_k; \chi_0 is the trivial character of any group
   - latex: '\deg(.)'
     meaning: the degree of a vertex, the number of edges that contain it
     volume: D1
@@ -1754,6 +1756,8 @@ symbols:
         scope: G6
       - scope: D4/10-discrepancy
         meaning: the sum chi(S) of the colors of the points of a set S under a coloring chi of the points with +1 and -1
+      - scope: N8/09-finite-abelian-groups
+        meaning: the value of a character of a finite abelian group, or of a Dirichlet character
   - latex: "\\chi'(.)"
     meaning: the chromatic index of a graph G, the least k for which G has a proper edge coloring with k colors
     concept: chromatic-index
@@ -2374,6 +2378,8 @@ symbols:
         meaning: the convolution of two functions on R^n, the integral of f(x - y) g(y) dy
       - scope: N8/07-poisson-summation
         meaning: the convolution of two functions on R^n, the integral of f(x - y) g(y) dy
+      - scope: N8/09-finite-abelian-groups
+        meaning: the convolution of two functions on a finite abelian group G, the mean of f(x - y) g(y) over y in G
   - latex: '\operatorname{Cov}(.)'
     meaning: the covariance of X and Y
     concept: covariance
@@ -2750,6 +2756,8 @@ symbols:
         scope: G5/02-fundamental-group
       - scope: A8
         meaning: the central character of an irreducible character chi, a homomorphism from the center of C[G] to C, as \omega_\chi; its value \omega_\chi(C) at the sum of a class C is |C| chi(g)/chi(1) for g in C
+      - scope: N8/09-finite-abelian-groups
+        meaning: the root of unity e^{2 pi i/N}, as \omega_N
   # N2 Multivariable Calculus, Chapter 12
   - latex: 'ds'
     meaning: the arc length element of a curve, the speed times dt
@@ -4288,6 +4296,8 @@ symbols:
         meaning: the domain of phi_e, the set of inputs on which P_e halts, as W_e
       - scope: C5/07-k-means
         meaning: the least within-cluster sum of squares over the partitions into at most k clusters
+      - scope: N8/09-finite-abelian-groups
+        meaning: the Walsh-Hadamard matrix of order 2^n with the entries (-1)^{a.x}, as W_n
   - latex: 'b'
     meaning: the block size of a blocked algorithm
     concept: blocked-algorithm
@@ -4815,6 +4825,8 @@ symbols:
         meaning: the Fourier transform of f in L^1(R^n), the integral of f(x) e^{-2 pi i x.xi} dx, as \hat f(\xi)
       - scope: N8/07-poisson-summation
         meaning: the Fourier transform of f in L^1(R^n) or in L^2(R), as \hat f(\xi)
+      - scope: N8/09-finite-abelian-groups
+        meaning: the Fourier transform of a function f on a finite abelian group G, the mean of f(x) times the conjugate of chi(x), as \hat f(\chi)
   - latex: '\mathbf{P}(.)'
     meaning: the projective space of a vector space V, the set of its subspaces of dimension 1
     concept: projective-space
@@ -6709,6 +6721,8 @@ symbols:
         meaning: the n-th Fourier-Stieltjes coefficient of a measure mu on the circle, the integral of e^{-in theta} d mu, as \hat\mu(n)
       - scope: A9
         meaning: the skew-symmetric 3 \times 3 matrix \hat{v} of a vector v in R^3, with \hat{v} w = v \times w
+      - scope: N8/09-finite-abelian-groups
+        meaning: the dual group of a finite abelian group G, its characters under multiplication, as \hat G
   - latex: '\Omega_{.}'
     meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
     concept: chaitin-omega

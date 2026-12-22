@@ -20,7 +20,7 @@ For $0 \le k < m$ this is the first formula. At $k + m$ the two sums have the sa
 Let $M(N)$ be the number of multiplications for $N = 2^n$. For $N = 1$ we have $A_0 = a_0$ and $M(1) = 0$. One step uses two transforms of length $m$ and the $m$ products $\omega_N^{-k} O_k$, so $M(2m) = 2M(m) + m$. If $M(m) = \frac m2 \log_2 m$, then $M(2m) = m \log_2 m + m = m \log_2(2m)$, and the formula follows by induction on $n$. The step also uses $2m$ additions and subtractions, and the same induction gives $N \log_2 N$ of them.
 :::
 
-The method is the [[cooley-tukey-algorithm|Cooley-Tukey algorithm]] for powers of $2$. We count one multiplication for each pair in @eq:fagr-step, also when the factor is $1$ or $-i$ and no multiplication would be needed. By this rule $N = 8$ takes $12$ multiplications and $N = 1024$ takes $5120$, while the direct sum takes $1024^2 = 1048576$, about $205$ times as many. For $N = 2^{20}$ the quotient is about $10^5$ (@fig:fagr-count).
+The method is the **Cooley-Tukey algorithm** for powers of $2$. We count one multiplication for each pair in @eq:fagr-step, also when the factor is $1$ or $-i$ and no multiplication would be needed. By this rule $N = 8$ takes $12$ multiplications and $N = 1024$ takes $5120$, while the direct sum takes $1024^2 = 1048576$, about $205$ times as many. For $N = 2^{20}$ the quotient is about $10^5$ (@fig:fagr-count).
 
 ::: figure fig:fagr-count {fig=n8-fagr-count width=0.85}
 The number of complex multiplications for $N = 2^n$ points on a logarithmic scale. Full dots: the direct sum. Hollow dots: the radix-2 transform. The dashed segment is at $N = 1024$.
@@ -60,7 +60,7 @@ for k := range m {
 return A, c1 + c2 + m
 ```
 
-The version in place does the same work without new arrays. The recursion first separates the indices by their last binary digit, then each half by the digit before it, and so on. At the bottom the index with the digits $j_{n-1} \dots j_1 j_0$ stands at the place $j_0 j_1 \dots j_{n-1}$. This is the exchange of step 1. After it, pairs of neighbors are the transforms of length $1$ to be joined first, as in @fig:fagr-butterfly.
+The recursion first separates the indices by their last binary digit, then each half by the digit before it, and so on. At the bottom the index with the digits $j_{n-1} \dots j_1 j_0$ stands at the place $j_0 j_1 \dots j_{n-1}$. This is the exchange of step 1. After it, pairs of neighbors are the transforms of length $1$ to be joined first, as in @fig:fagr-butterfly.
 
 ```go file=examples/N8/fft/fft.go region=inplace
 for j := range N {

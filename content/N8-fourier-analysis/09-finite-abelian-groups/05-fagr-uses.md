@@ -19,7 +19,7 @@ Let $T$ commute with translations, and let $c = T\delta_0$. Since $\delta_y = \t
 For $f = \chi$ put $y = x - z$: $(T\chi)(x) = \sum_z c(z) \chi(x - z) = \chi(x) \sum_z c(z) \overline{\chi(z)}$.
 :::
 
-The map $T$ is $|G|$ times the convolution with $c$, so @eq:fagr-eigenvalue also follows from @prop:fagr-convolution. For $G = \mathbb{Z}/N\mathbb{Z}$ the matrix of $T$ has the entry $c(x - y)$ in row $x$ and column $y$. Each row is the row above moved one place to the right, with the last entry coming back at the front: the matrix is circulant. Its first column is $c$. In A2's exercise @exr:spec-circulant the numbers $c_0, \dots, c_{N-1}$ are the first row, so there $c(-j) = c_j$, and the eigenvalue at $\chi_k$ is $\sum_j c_j e^{2\pi i jk/N}$, with a plus sign.
+For $G = \mathbb{Z}/N\mathbb{Z}$ the matrix of $T$ has the entry $c(x - y)$ in row $x$ and column $y$. Each row is the row above moved one place to the right, with the last entry coming back at the front: the matrix is circulant. Its first column is $c$. In @exr:spec-circulant of A2 the numbers $c_0, \dots, c_{N-1}$ are the first row, so there $c(-j) = c_j$, and the eigenvalue at $\chi_k$ is $\sum_j c_j e^{2\pi i jk/N}$, with a plus sign.
 
 ## Signs only
 
@@ -63,7 +63,7 @@ for m := 1; m < N; m *= 2 {
 return count
 ```
 
-For $f = (1, 0, 1, 0, 0, 1, 1, 0)$ the three passes give $(1, 1, 1, 1, 1, -1, 1, 1)$, then $(2, 2, 0, 0, 2, 0, 0, -2)$, then $W_3 f = (4, 2, 0, -2, 0, 2, 0, 2)$. The same algorithm on this list gives $8f$.
+For $f = (1, 0, 1, 0, 0, 1, 1, 0)$ the three passes give $(1, 1, 1, 1, 1, -1, 1, 1)$, then $(2, 2, 0, 0, 2, 0, 0, -2)$, then $W_3 f = (4, 2, 0, -2, 0, 2, 0, 2)$.
 
 ## A random walk
 

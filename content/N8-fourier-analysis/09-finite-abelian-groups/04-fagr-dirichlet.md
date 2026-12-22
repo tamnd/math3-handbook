@@ -2,7 +2,7 @@
 title: Dirichlet characters
 ---
 
-Do infinitely many primes end in the digit $7$? Dirichlet needed a way to select the primes in one residue class from a sum over all primes. He found it in the characters of the group of units.
+Do infinitely many primes end in the digit $7$? Dirichlet needed a way to select the primes in one residue class from a sum over all primes.
 
 Let $q \ge 1$. The classes $a$ modulo $q$ with $\gcd(a, q) = 1$ form the group $(\mathbb{Z}/q\mathbb{Z})^\times$ under multiplication. It has $\varphi(q)$ elements (@def:euler-phi).
 

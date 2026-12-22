@@ -183,8 +183,10 @@ func TestWalk(t *testing.T) {
 		}
 		return n
 	}
-	for _, N := range []int{12, 24, 48} {
-		t.Logf("N = %d: distance at most 1/4 after %d steps, %.4f N^2", N, first(N), float64(first(N))/float64(N*N))
+	for N, want := range map[int]int{12: 14, 24: 55, 48: 219} {
+		if n := first(N); n != want {
+			t.Errorf("N = %d: distance at most 1/4 after %d steps", N, n)
+		}
 	}
 	// the simple walk alternates between the even and the odd points
 	p := Walk(N, 25, 0)
@@ -193,6 +195,45 @@ func TestWalk(t *testing.T) {
 	}
 	near(t, "distance of the simple walk", Distance(p), 0.5, 0.03)
 	t.Logf("simple walk after 25 steps: distance %.6f", Distance(p))
+}
+
+// The exercises: the walk on three bits, by its steps and by its eigenvalues,
+// and the characters of the group of three bits that are 1 at 110 and at 011.
+func TestCubeWalk(t *testing.T) {
+	p := make([]float64, 8)
+	p[0] = 1
+	for n := 1; n <= 10; n++ {
+		q := make([]float64, 8)
+		for x := range q {
+			q[x] = p[x]/2 + (p[x^1]+p[x^2]+p[x^4])/6
+		}
+		p = q
+		near(t, "p_t(0)", p[0], (1+3*math.Pow(2.0/3, float64(n))+3*math.Pow(1.0/3, float64(n)))/8, 1e-15)
+		if n == 2 {
+			near(t, "p_2(0)", p[0], 1.0/3, 1e-15)
+		}
+	}
+	count := 0
+	for a := range 8 {
+		if (a>>2+a>>1)&1 == 0 && (a>>1+a)&1 == 0 {
+			count++
+		}
+	}
+	if count != 2 {
+		t.Errorf("%d characters are 1 at 110 and at 011", count)
+	}
+}
+
+// The exercises: the circulant with the first row (2, -1, 0, -1), the best
+// radix of Cooley and Tukey, and the second of sound of Section 9.1.
+func TestSmallNumbers(t *testing.T) {
+	A, _ := DFT([]complex128{2, -1, 0, -1})
+	for k, v := range []complex128{0, 2, 4, 2} {
+		nearC(t, "eigenvalue", A[k], v, 1e-14)
+	}
+	near(t, "3/log2 3", 3/math.Log2(3), 1.893, 5e-4)
+	near(t, "gain of radix 3", 1-1.5/math.Log2(3), 0.055, 0.005)
+	near(t, "44100^2", 44100*44100, 1.9e9, 0.05e9)
 }
 
 // Section 9.5: the doubled sequence and the sum of cosines.

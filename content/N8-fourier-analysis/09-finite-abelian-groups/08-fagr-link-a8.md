@@ -2,7 +2,7 @@
 title: Groups that are not abelian
 ---
 
-A reader of A8 knows a Fourier transform for every finite group. For an abelian group it is the transform of Section 9.3.
+A reader of A8 knows a Fourier transform for every finite group.
 
 ## Matrices of size one {#sec:fagr-link-a8 link=A8}
 

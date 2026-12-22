@@ -26,7 +26,7 @@ If $K \ne G$, repeat the step with $K$ in the place of $H$. The subgroups grow, 
 Now let $x \ne 0$ have the order $m \ge 2$, and let $H = \{0, x, \dots, (m - 1)x\}$. The function $\psi(jx) = e^{2\pi i j/m}$ is a character of $H$ with $\psi(x) \ne 1$, and it extends to $G$.
 :::
 
-The functions $G \to \mathbb{C}$ form a vector space of dimension $|G|$. By @thm:fagr-orthogonality the characters are orthonormal in it, and by @eq:fagr-dual-size their number is the dimension. So the characters form an orthonormal basis of the functions on $G$. On the circle this step needed a limit; here it is a count.
+The functions $G \to \mathbb{C}$ form a vector space of dimension $|G|$. By @thm:fagr-orthogonality the characters are orthonormal in it, and by @eq:fagr-dual-size their number is the dimension. So the characters form an orthonormal basis of the functions on $G$.
 
 ## The transform and its inverse
 
@@ -61,7 +61,6 @@ Let $f(j) = j + 1$ for $j = 0, 1, 2, 3$ on $\mathbb{Z}/4\mathbb{Z}$. Then $\hat 
 
 A point mass shows the two sides of the transform. Let $\delta_a$ be $1$ at $a$ and $0$ elsewhere. Then $\hat \delta_a(\chi) = \frac{1}{|G|} \overline{\chi(a)}$ has the same modulus at every $\chi$, and inversion gives the second form of orthogonality,
 $$ \frac{1}{|G|} \sum_{\chi \in \hat G} \overline{\chi(a)} \, \chi(x) = \begin{cases} 1 & \text{if } x = a , \\ 0 & \text{otherwise.} \end{cases} $$ {#eq:fagr-dual-orthogonality}
-Here the sum runs over the characters, at two fixed points.
 
 ## Convolution
 
@@ -103,8 +102,6 @@ $$ \hat{\hat f}(e_x) = \frac{1}{|\hat G|} \sum_{\chi \in \hat G} \hat f(\chi) \,
 because $\overline{\chi(x)} = \chi(-x)$ and inversion holds at $-x$. For the plain sums on $\mathbb{Z}/N\mathbb{Z}$, each of the two transforms is larger by the factor $N$, so the double transform of $f$ is $N f(-j)$.
 
 The isomorphism of @thm:fagr-double-dual comes with $G$; no choice is made. The groups $G$ and $\hat G$ are isomorphic too, but this is less direct. The structure theorem says that every finite abelian group is isomorphic to a product of cyclic groups $\mathbb{Z}/N_1\mathbb{Z} \times \dots \times \mathbb{Z}/N_r\mathbb{Z}$. We state it here; the volume A3 on groups proves it. With @prop:fagr-cyclic-characters and @prop:fagr-product it gives $\hat G \cong G$. The isomorphism depends on how $G$ is written as a product. None of the proofs above uses the structure theorem.
-
-Chapter 10 replaces $G$ by the circle, the line and other groups with a topology. The counts of this section then have to be replaced by integrals and limits, and @thm:fagr-double-dual becomes a theorem of Pontryagin.
 
 ::: check chk:fagr-fourier
 1. A subgroup $H$ of $G$ has $4$ elements and $|G| = 24$. How many characters of $G$ have the value $1$ on all of $H$?

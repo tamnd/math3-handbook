@@ -12,7 +12,7 @@ The indices $j$ are best seen as residue classes modulo $N$, because $e^{-2\pi i
 - on the line, $e^{2\pi i x\xi}$ for each real $\xi$;
 - on $\mathbb{Z}/N\mathbb{Z}$, $e^{2\pi i jk/N}$ for each class $k$.
 
-In each case the wave has modulus $1$ and turns a sum into a product, as in $e^{in(\theta + \eta)} = e^{in\theta} e^{in\eta}$. The first question of this chapter is how far this property goes. Section 9.2 takes it as the definition of a wave on any finite abelian group. Section 9.3 proves that there are always enough waves to write every function as their sum. Sections 9.4 and 9.5 use this for prime numbers, for matrices and for random walks. Section 9.5 also explains the cosines of the JPEG format, which A1 mentioned in Section 13.7.
+In each case the wave has modulus $1$ and turns a sum into a product, as in $e^{in(\theta + \eta)} = e^{in\theta} e^{in\eta}$. The first question of this chapter is how far this property goes. Section 9.2 takes it as the definition of a wave on any finite abelian group, and Section 9.3 proves that there are always enough waves. Section 9.5 explains the cosines of the JPEG format, which A1 mentioned in Section 13.7.
 
 The second question is how to compute. The definition @eq:fagr-unitary asks for $N$ products for each of the $N$ values of $k$.
 
@@ -34,7 +34,7 @@ for k := range N {
 return A, count
 ```
 
-For one second of sound with $44100$ samples this is about $1.9 \cdot 10^9$ multiplications. Section 9.6 finds a method with about $\frac N2 \log_2 N$ of them, and Section 9.7 uses it to multiply polynomials and integers.
+For one second of sound with $44100$ samples this is about $1.9 \cdot 10^9$ multiplications. Section 9.6 finds a faster method.
 
 Three factors in front of the sum are in use, so we fix our own now. The algorithms, as Mathlib does, compute the plain sum $A_k$. A2 takes $X_k = \frac{1}{\sqrt N} A_k$. From Section 9.3 on, the transform of a function is a mean, $\frac1N A_k$, as for the Fourier coefficients on the circle.
 
