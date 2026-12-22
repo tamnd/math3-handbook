@@ -181,7 +181,7 @@ Hàm `Ratios` của gói chương trình tính $\partial_1 \partial_2 u = -R_1 R
 | $0.2$ | $0.567$ | $0.342$ | $0.157$ | $0.477$ | $0.481$ | $0.732$ |
 | $0.1$ | $0.728$ | $0.351$ | $0.157$ | $0.470$ | $0.477$ | $0.838$ |
 
-Với $p = 2$ mỗi tỉ số không quá $\frac12$, vì $|\xi_1 \xi_2| \le \frac12 |\xi|^2$. Gần $0$ hàm $f_\varepsilon$ giống như $\Delta u_\varepsilon$ trong @ex:hcz-endpoints, một đỉnh cao, và tỉ số của nó tăng với $p$ gần $1$. Hàm $h_\varepsilon$ giống như $\Delta v_\varepsilon$, một hàm bị chặn có một góc nhọn, và tỉ số của nó tăng với $p$ lớn. Với mỗi $p$ cố định mà $1 < p < \infty$ các tỉ số vẫn bị chặn. Chương 6 chuyển các cận như vậy từ $\mathbb{R}^n$ sang xuyến.
+Với $p = 2$ mỗi tỉ số không quá $\frac12$, vì $|\xi_1 \xi_2| \le \frac12 |\xi|^2$. Gần $0$ hàm $f_\varepsilon$ giống như $\Delta u_\varepsilon$ trong @ex:hcz-endpoints, một đỉnh cao, và tỉ số của nó tăng với $p$ gần $1$. Hàm $h_\varepsilon$ giống như $\Delta v_\varepsilon$, một hàm bị chặn có một điểm gãy, và tỉ số của nó tăng với $p$ lớn. Với mỗi $p$ cố định mà $1 < p < \infty$ các tỉ số vẫn bị chặn. Chương 6 chuyển các cận như vậy từ $\mathbb{R}^n$ sang xuyến.
 :::
 
 ::: solution exr:hcz-lean

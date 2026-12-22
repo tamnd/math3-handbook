@@ -3743,7 +3743,7 @@ N13 fixed these words from its plan, before its chapters. The words of N3, N5, N
 | Carleson operator; X theorem, X inequality | toán tử Carleson; định lý X, bất đẳng thức X |
 | Calderón-Zygmund decomposition, kernel, operator | phân tích, nhân, toán tử Calderón-Zygmund; an integral kernel is nhân, as in N8 and N9 |
 | Hörmander's condition; cancellation condition; size condition | điều kiện Hörmander; điều kiện triệt tiêu; điều kiện về độ lớn |
-| method of rotations; Riesz transform; T1 theorem | phương pháp quay; biến đổi Riesz; định lý T1 |
+| method of rotations; Riesz transform; T1 theorem | phương pháp quay; phép biến đổi Riesz; định lý T1 |
 | Rademacher functions; Littlewood-Paley decomposition | các hàm Rademacher; phân tích Littlewood-Paley |
 | square function | hàm bình phương; the school function $x^2$ stays hàm số bậc hai |
 | vector-valued maximal inequality; band-limited function | bất đẳng thức cực đại cho hàm giá trị vectơ; hàm có băng tần giới hạn |

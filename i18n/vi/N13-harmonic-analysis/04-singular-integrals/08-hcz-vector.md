@@ -61,7 +61,7 @@ Cho $T$ là một ánh xạ tuyến tính liên tục từ $\mathcal{S}(\mathbb{
 :::
 
 ::: check chk:hcz-vector
-1. Cho $\mathcal{H}_1 = \mathbb{C}$ và $\mathcal{H}_2 = \mathbb{C}^n$, và cho $T f = (R_1 f, \dots, R_n f)$. Chuẩn của $T$ trên $L^2$ bằng bao nhiêu? @thm:hcz-vector cho cận nào?
+1. Cho $\mathcal{H}_1 = \mathbb{C}$ và $\mathcal{H}_2 = \mathbb{C}^n$, và cho $T f = (R_1 f, \dots, R_n f)$. Chuẩn của $T$ trên $L^2$ bằng bao nhiêu? Từ @thm:hcz-vector ta được cận nào?
 2. Bất đẳng thức tam giác sẽ cho hằng số nào trong @eq:hcz-sequence với $N$ hàm?
 3. Kiểm tra $\partial_1 \partial_2 v_\varepsilon(0) = 2 \log \varepsilon$.
 :::
