@@ -2909,3 +2909,15 @@ N9 Chapter 2 chose these words. The registry gives phương trình vận chuyể
 | centered scheme; explicit centered scheme | lược đồ trung tâm; lược đồ hiện trung tâm |
 | finite volumes; smear (a step) | phương pháp thể tích hữu hạn; làm nhòe |
 | Courant-Friedrichs-Lewy condition | điều kiện Courant, Friedrichs và Lewy |
+
+N9 Chapter 3 chose these words. The registry gives trung bình cầu, nguyên lý cực đại mạnh cho hàm điều hòa, bổ đề điểm biên của Hopf, bài toán Neumann cho phương trình Laplace, bổ đề Weyl cho toán tử Laplace, hàm điều hòa dưới and nâng điều hòa.
+
+| English | Vietnamese |
+|---|---|
+| ring (between two spheres); barrier | vành khăn; hàm chắn |
+| rigid motion; surface measure | phép dời hình; độ đo mặt |
+| Harnack's principle; maximum norm | nguyên lý Harnack; chuẩn cực đại |
+| five-point equations; sweep; residual; tolerance | các phương trình năm điểm; lượt quét; phần dư; ngưỡng sai số |
+| discrete maximum principle; steady state | nguyên lý cực đại rời rạc; trạng thái dừng |
+| homogeneous of degree k; point charge | thuần nhất bậc k; điện tích điểm |
+| mollified copy; curves of equal value | bản làm trơn; các đường mức |
