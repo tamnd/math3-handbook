@@ -26,7 +26,7 @@ Một quiver là một đồ thị có hướng, và một biểu diễn đặt 
 
 ## C14 Cơ học lượng tử
 
-Các thành phần $L_1, L_2, L_3$ của mômen động lượng tuân theo các móc của $\mathfrak{so}_3$ của @sec:a9-algebras, sai khác một thừa số $i\hbar$. Trên $\mathbb{C}$ đại số này là $\mathfrak{sl}_2$, và các trạng thái có mômen động lượng toàn phần $j$ tạo thành môđun $V(2j)$ của Chương 2, có số chiều $2j + 1$. C14 dùng các môđun này cho mômen động lượng và spin trong các Chương 5 và 7 của nó. Các trạng thái liên kết của nguyên tử hydro mang một đối xứng ẩn của $\mathfrak{so}_4 = \mathfrak{sl}_2 \times \mathfrak{sl}_2$. Vậy mức năng lượng $n$ là môđun $V(n - 1) \otimes V(n - 1)$, có số chiều $n^2$. C14 cũng cần N12 Lý thuyết phổ và C8 Cơ học cổ điển.
+Các thành phần $L_1, L_2, L_3$ của mômen động lượng tuân theo các móc của $\mathfrak{so}_3$ của @sec:a9-algebras, sai khác một thừa số $i\hbar$. Trên $\mathbb{C}$ đại số này là $\mathfrak{sl}_2$, và các trạng thái có mômen động lượng toàn phần $j$ tạo thành môđun $V(2j)$ của Chương 2, có số chiều $2j + 1$. C14 dùng các môđun này cho mômen động lượng và spin trong các Chương 5 và 7 của nó. Các trạng thái liên kết của nguyên tử hiđrô mang một đối xứng ẩn của $\mathfrak{so}_4 = \mathfrak{sl}_2 \times \mathfrak{sl}_2$. Vậy mức năng lượng $n$ là môđun $V(n - 1) \otimes V(n - 1)$, có số chiều $n^2$. C14 cũng cần N12 Lý thuyết phổ và C8 Cơ học cổ điển.
 
 ## F25 Phạm trù tensor
 

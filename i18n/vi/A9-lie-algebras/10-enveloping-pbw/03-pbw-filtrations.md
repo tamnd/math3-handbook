@@ -1,5 +1,5 @@
 ---
-title: "Phép lọc và đại số phân bậc"
+title: "Bộ lọc và đại số phân bậc"
 source: content/A9-lie-algebras/10-enveloping-pbw/03-pbw-filtrations.md
 source_hash: "a60d8297"
 translator: agent
@@ -39,7 +39,7 @@ Cho $k$ có đặc số $0$. Trong $A = A_1(k)$ các toán tử $x^i\partial^j$ 
 Điều tương tự xảy ra với $U(L)$, vì móc của hai phần tử có bậc nhỏ hơn tích của chúng.
 
 ::: proposition prop:pbw-surjection (Từ các đa thức lên đại số phân bậc) {lean="none: needs the associated graded algebra of the enveloping algebra, which Mathlib does not have"}
-Cho $L$ là một đại số Lie, và cho $\operatorname{gr} U(L)$ có được từ phép lọc @eq:pbw-filtration.
+Cho $L$ là một đại số Lie, và cho $\operatorname{gr} U(L)$ có được từ bộ lọc @eq:pbw-filtration.
 
 1. Đại số $\operatorname{gr} U(L)$ giao hoán và sinh bởi các lớp của các phần tử $\iota(x)$ trong $\operatorname{gr}_1 U(L)$.
 2. Có đúng một đồng cấu đại số $\varphi \colon S(L) \to \operatorname{gr} U(L)$ đưa $x \in L$ đến lớp của $\iota(x)$ trong $\operatorname{gr}_1 U(L)$. Nó ánh xạ $S^p(L)$ lên toàn bộ $\operatorname{gr}_p U(L)$ với mỗi $p$.
@@ -57,7 +57,7 @@ Với $\mathfrak{sl}_2$, $n = 3$ và các cận cho $p = 0, 1, 2, 3$ là $1$, $4
 :::
 
 ::: figure fig:pbw-filtration {fig=a9-pbw-filtration width=0.95}
-Bốn mảnh đầu tiên của phép lọc của $U(\mathfrak{sl}_2)$, mảnh này nằm trong mảnh kia. Mỗi vành cho thấy các đơn thức mới có trong nó: $1$, $3$, $6$ và $10$ đơn thức. Vậy các mảnh sinh bởi $1$, $4$, $10$ và $20$ đơn thức.
+Bốn mảnh đầu tiên của bộ lọc của $U(\mathfrak{sl}_2)$, mảnh này nằm trong mảnh kia. Mỗi vành cho thấy các đơn thức mới có trong nó: $1$, $3$, $6$ và $10$ đơn thức. Vậy các mảnh sinh bởi $1$, $4$, $10$ và $20$ đơn thức.
 :::
 
 ## Hạng tử cao nhất và ước của không
