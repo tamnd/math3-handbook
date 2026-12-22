@@ -10420,3 +10420,4 @@
     vi: lập luận bootstrap
   home: N11/06-schauder-estimates/08-esc-bootstrap
   prerequisites: [schauder-estimate]
+  mathlib: none

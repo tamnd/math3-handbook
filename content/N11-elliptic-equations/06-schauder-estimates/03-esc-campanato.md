@@ -31,7 +31,7 @@ Write $u_r(x)$ for the mean of $u$ over $U_r(x)$.
 
 *Means over halved balls.* Let $x \in V$ and $0 < r \le R_0$. On $U_{r/2}(x)$ we have $|u_r(x) - u_{r/2}(x)|^2 \le 2 |u - u_r(x)|^2 + 2 |u - u_{r/2}(x)|^2$. Integrate over $U_{r/2}(x)$, which has at least the measure $\kappa (r/2)^n$, and use @eq:esc-campanato:
 $$ |u_r(x) - u_{r/2}(x)| \le C M r^\gamma . $$
-Put $r 2^{-k}$ in place of $r$. The sum over $k \ge 0$ is a geometric series with the ratio $2^{-\gamma}$. So $\bar u(x) = \lim_k u_{r 2^{-k}}(x)$ exists, and $|u_r(x) - \bar u(x)| \le C M r^\gamma$ for all $0 < r \le R_0$. By this inequality for all $r$, the limit does not depend on the choice of $r$. For almost all $x \in V$ it is $u(x)$, by @thm:ldiff-lebesgue-differentiation.
+Put $r 2^{-k}$ in place of $r$. The sum over $k \ge 0$ is a geometric series with the ratio $2^{-\gamma}$. So $\bar u(x) = \lim_k u_{r 2^{-k}}(x)$ exists, and $|u_r(x) - \bar u(x)| \le C M r^\gamma$ for all $0 < r \le R_0$. The same computation with any $\rho \in [\frac r2, r]$ in place of $\frac r2$ gives $|u_r(x) - u_\rho(x)| \le C M r^\gamma$. For another start $r'$ each $r 2^{-k}$ has a number $r' 2^{-j}$ in $[r 2^{-k-1}, r 2^{-k}]$. So the limit does not depend on the choice of $r$. For almost all $x \in V$ it is $u(x)$, by @thm:ldiff-lebesgue-differentiation.
 
 *Two points.* Let $x, y \in V$ and $d = |x - y| \le \frac12 R_0$, $d > 0$. The set $U_d(x)$ lies in $U_{2d}(x)$ and in $U_{2d}(y)$. Integrate $|u_{2d}(x) - u_{2d}(y)|^2 \le 2|u - u_{2d}(x)|^2 + 2|u - u_{2d}(y)|^2$ over $U_d(x)$. This gives $\kappa d^n \, |u_{2d}(x) - u_{2d}(y)|^2 \le 4 M^2 (2d)^{n + 2\gamma}$. Hence
 $$ |\bar u(x) - \bar u(y)| \le |\bar u(x) - u_{2d}(x)| + |u_{2d}(x) - u_{2d}(y)| + |u_{2d}(y) - \bar u(y)| \le C M d^\gamma . $$

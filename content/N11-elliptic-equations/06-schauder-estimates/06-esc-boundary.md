@@ -74,9 +74,9 @@ The cover in the proof. The images of half-balls cover a neighborhood of the bou
 :::
 
 ::: proof
-*Boundary value 0.* The function $u - G$ solves the equation with the right side $f - LG$, whose norm in $C^{0,\gamma}(\bar U)$ is at most $\lVert f \rVert + C \lVert G \rVert_{C^{2,\gamma}}$ by @prop:esc-rules. So let $G = 0$.
+*Boundary value 0.* The function $u - G$ solves the equation with the right side $f - LG$, whose norm in $C^{0,\gamma}(\bar U)$ is at most $\lVert f \rVert + C \lVert G \rVert_{C^{2,\gamma}}$ by @prop:esc-rules, since $G$ and $\nabla G$ are in $C^{0,\gamma}(\bar U)$ by @thm:esm-embedding. So let $G = 0$.
 
-*Flattening.* Let $x_0 \in \partial U$. The map $\Phi$ of @eq:edq-flatten and its inverse $\Psi = \Phi^{-1}$ are of class $C^{2,\gamma}$. After a translation and a change of scale $\Phi$ is defined on $\bar B_1^+$ with $\Phi(0) = x_0$ and values in $\bar U$, and the flat side goes to $\partial U$. Let $w = u \circ \Phi$, so $u = w \circ \Psi$. By the chain rule
+*Flattening.* Let $x_0 \in \partial U$. The map $\Phi$ of @eq:edq-flatten and its inverse $\Psi = \Phi^{-1}$ are of class $C^{2,\gamma}$. After a translation and a change of scale $\Phi$ is defined on $\bar B_1$ with $\Phi(0) = x_0$, it maps $\bar B_1^+$ into $\bar U$, and the flat side goes to $\partial U$. Let $w = u \circ \Phi$, so $u = w \circ \Psi$. By the chain rule
 $$ \partial_{ij} u = \sum_{k,l} (\partial_{kl} w \circ \Psi) \, \partial_i \Psi_k \, \partial_j \Psi_l + \sum_k (\partial_k w \circ \Psi) \, \partial_{ij} \Psi_k . $$ {#eq:esc-chain}
 So $\tilde L w = f \circ \Phi$ with
 $$ \tilde a_{kl} = \Big( \sum_{i,j} a_{ij} \, \partial_i \Psi_k \, \partial_j \Psi_l \Big) \circ \Phi , \qquad \tilde b_k = \Big( \sum_i b_i \, \partial_i \Psi_k - \sum_{i,j} a_{ij} \, \partial_{ij} \Psi_k \Big) \circ \Phi , \qquad \tilde c = c \circ \Phi . $$ {#eq:esc-flat-operator}

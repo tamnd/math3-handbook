@@ -32,7 +32,7 @@ On the diagonal $x = y$ we have $\frac{xy}{r^2} = \frac12$, and the two formulas
 | $r$ | $s = -\log r$ | $-\Delta u$ | $\partial_{12} u$ |
 | --- | --- | --- | --- |
 | $10^{-2}$ | $4.605$ | $0.479$ | $2.02$ |
-| $10^{-6}$ | $13.82$ | $0.272$ | $3.65$ |
+| $10^{-6}$ | $13.82$ | $0.271$ | $3.65$ |
 | $10^{-12}$ | $27.63$ | $0.191$ | $5.21$ |
 
 From a centimeter to a hundredth of the width of an atom the second derivative grows by the factor $2.6$. No numerical experiment would call this function singular. But a theorem that says "$D^2 u$ is bounded by a multiple of $\sup |f| + \sup |u|$" is false.
@@ -47,7 +47,7 @@ The same function shows that continuous coefficients are not enough either, even
 ::: example ex:esc-continuous-coefficient (An equation with the right side 0)
 Let $u$ be the function of @prop:esc-counterexample. By @eq:esc-counter-mixed $\partial_{12} u > 0$ in $B_{1/4}$. Indeed, $s \ge \log 4 > 1.38$ there, so $s^{1/2} - \frac12 s^{-1/2} \ge 0.75$, and the last bracket is positive. Put
 $$ \eta = \frac{f}{2 \, \partial_{12} u} , \qquad A = \begin{pmatrix} 1 & \eta \\ \eta & 1 \end{pmatrix} . $$
-Then $\sum_{i,j} a_{ij} \, \partial_{ij} u = \Delta u + 2\eta \, \partial_{12} u = 0$. By @eq:esc-counter-f $|f| \le s^{-1/2} + \frac18 s^{-3/2} \le 0.93$, so $|\eta| \le 0.93 / 1.5 < 0.63$. The eigenvalues of $A$ are $1 \pm \eta$, so $A$ is uniformly elliptic. Near $0$ we have $|\eta| \le \frac{C}{s} = \frac{C}{|\log r|}$, so $A$ is continuous with $A(0) = I$. Hence $u$ solves a homogeneous elliptic equation with continuous coefficients, and $D^2 u$ is not bounded.
+Then $\sum_{i,j} a_{ij} \, \partial_{ij} u = \Delta u + 2\eta \, \partial_{12} u = 0$. By @eq:esc-counter-f $|f| \le s^{-1/2} + \frac18 s^{-3/2} \le 0.93$, so $|\eta| \le 0.93 / 1.5 < 0.63$. The eigenvalues of $A$ are $1 \pm \eta$, so $A$ is uniformly elliptic. Near $0$ we have $|\eta| \le \frac{C}{s} = \frac{C}{|\log r|}$, so $A$ is continuous with $A(0) = I$. Hence $u$ solves a homogeneous elliptic equation with continuous coefficients at each point except $0$, and $D^2 u$ is not bounded.
 :::
 
 The coefficient $\eta$ changes near $0$ by about $\frac{1}{|\log r|}$, and this is slower than each power $r^\gamma$. The right condition on a modulus of continuity $\omega$ is that $\int_0^1 \frac{\omega(r)}{r} \, dr$ is finite. It fails for $\frac{1}{|\log r|}$, and it holds for each power. @exr:esc-dini treats this condition. The powers are enough for nearly all applications, and they give more: $D^2 u$ has the *same* power as $f$.

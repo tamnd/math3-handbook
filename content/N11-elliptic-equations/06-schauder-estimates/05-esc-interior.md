@@ -75,7 +75,7 @@ So $-\operatorname{div}(A_0 \nabla w) = -\operatorname{div} F$ with $F = -g e_k$
 $$ |g(x) - g(x_0)| \le C R^\gamma \big( [f]_\gamma + N_t \big) , \qquad J(F, B_R(x_0)) \le C R^{n + 2\gamma} \big( [f]_\gamma + N_t \big)^2 . $$
 Put this into @eq:esc-comparison, sum over $k$, and use @lem:esc-iteration with $a = n + 2$, $b = n + 2\gamma$ and $\varepsilon = 0$. For $r \le R_0$
 $$ J \big( D^2 u, B_r(x_0) \big) \le C \Big( \frac{r}{R_0} \Big)^{n+2\gamma} R_0^n N_t^2 + C r^{n+2\gamma} \big( [f]_\gamma + N_t \big)^2 \le C \, \frac{r^{n + 2\gamma}}{R_0^{2\gamma}} \big( [f]_\gamma + N_t \big)^2 , $$
-because $J(D^2 u, B_{R_0}(x_0)) \le C R_0^n N_t^2$. By @thm:esc-campanato, and for $|x - y| > \frac12 R_0$ directly,
+because $J(D^2 u, B_{R_0}(x_0)) \le C R_0^n N_t^2$. By @thm:esc-campanato, with $B_t$ and $B_s$ for $U$ and $V$, and for $|x - y| > \frac12 R_0$ directly,
 $$ [D^2 u]_{\gamma; B_s} \le \frac{C_1}{(t - s)^\gamma} \big( [f]_\gamma + N_t \big) . $$ {#eq:esc-one-pair}
 
 *Absorbing.* By @eq:esc-one-pair with $t = \frac78$ the function $h(s) = [D^2 u]_{\gamma; B_s}$ is bounded on $[\frac12, \frac34]$. In particular $u \in C^{2,\gamma}(\bar B_{3/4})$, and @lem:esc-interpolation applies on $B_t$ with $t \le \frac34$. For $\delta \le \frac14$ it gives $N_t \le C_2 \delta^\gamma h(t) + C \delta^{-2} \sup |u|$. Choose $\delta = c (t - s)$ with a small constant $c$, so that $C_1 (t - s)^{-\gamma} \, C_2 \delta^\gamma \le \frac12$. Then

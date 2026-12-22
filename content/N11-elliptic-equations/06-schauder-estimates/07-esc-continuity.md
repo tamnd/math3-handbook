@@ -21,7 +21,7 @@ Let $\delta = \frac{1}{2K (\lVert L_0 \rVert + \lVert L_1 \rVert)}$. For $|t - s
 This is the **method of continuity**. The proof is also an algorithm, and @sec:esc-computing runs it. @fig:esc-continuity shows a family for which the walk arrives and one for which it does not.
 
 ::: figure fig:esc-continuity {fig=n11-esc-continuity width=0.9}
-The norm of $L_t^{-1}$ for two families on $(0, 1)$ with zero boundary values, in the maximum norm. (a) $L_t u = -(1 - t) u'' - t (1 + x) u''$: the norm stays bounded, and steps of one length lead from $0$ to $1$. (b) $L_t u = -u'' - 20 t u$: the norm goes to infinity at $t = \pi^2 / 20$, and the steps that the proof allows become shorter and shorter.
+The norm of $L_t^{-1}$ for two families on $(0, 1)$ with zero boundary values, in the maximum norm. (a) $L_t u = -(1 - t) u'' - t (1 + x) u''$: the norm stays bounded, and steps of the length $\frac16$ lead from $0$ to $1$ (dots on the axis). (b) $L_t u = -u'' - 20 t u$: the norm goes to infinity at $t = \pi^2 / 20$, and the steps that the proof allows become shorter and shorter.
 :::
 
 ::: example ex:esc-walk-stops (A walk that does not arrive)

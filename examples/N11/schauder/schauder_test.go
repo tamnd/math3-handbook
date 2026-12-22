@@ -26,13 +26,13 @@ func TestKnownExponents(t *testing.T) {
 
 // The family of ex:esc-gamma-zero, and the function of prop:esc-counterexample.
 func TestSecondDerivatives(t *testing.T) {
-	for _, g := range []float64{0.1, 0.25, 0.5, 0.75, 0.9} {
+	for _, g := range []float64{0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9} {
 		u := func(x, y float64) float64 {
 			return 2 * x * y * math.Pow(math.Hypot(x, y), g) / (g * (4 + g))
 		}
 		e := Exponent(Hessian(u), 6)
 		t.Logf("gamma %.2f: exponent of d_12 u %.4f", g, e)
-		near(t, "exponent", e, g, 0.01)
+		near(t, "exponent", e, g, 1e-4)
 	}
 	u := func(x, y float64) float64 { return x * y * math.Sqrt(-math.Log(math.Hypot(x, y))) }
 	f := func(x, y float64) float64 {

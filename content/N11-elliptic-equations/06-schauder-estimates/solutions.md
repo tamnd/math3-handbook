@@ -22,7 +22,7 @@ title: Solutions
 1. The mean is $0$, and $J = \frac{|p|^2}{n} \int_{B_r} |x|^2 \, dx = \frac{\omega_n}{n+2} |p|^2 r^{n+2}$. The exponent is $\gamma = 1$.
 2. If $r < \frac12 |y|$, the gradient of $\log |x|$ is at most $\frac{2}{|y|}$ on the ball, so $\big| \log|x| - \log|y| \big| \le 1$ and $J \le \omega_n r^n$. If $r \ge \frac12 |y|$, then $B_r(y) \subset B_{3r}(0)$, and $J \le (3r)^n J(\log|x|, B_1)$.
 3. A constant. For $r \le R_0$ the condition gives $J \le M^2 R_0^{2(\gamma - 1)} r^{n+2}$. By the theorem with the exponent $1$, $u$ is Lipschitz with the constant $C M R_0^{\gamma - 1}$ on small balls, and $R_0 \to 0$.
-4. At a cusp $U_r(x)$ has too little measure, so $J$ is small for a bad function. In $\{ 0 < x_1 < 1, \ 0 < x_2 < x_1^m \}$ the function $x_1^{-\epsilon}$ has $J \le C r^{m + 1 - 2\epsilon}$ at $0$, and it is not bounded.
+4. At a cusp $U_r(x)$ has too little measure, so $J$ is small for a bad function. In $\{ 0 < x_1 < 1, \ 0 < x_2 < x_1^m \}$ the function $x_1^{-\epsilon}$ has $J \le C r^{m + 1 - 2\epsilon}$ at $0$. For $m \ge 1 + 2\gamma + 2\epsilon$ this is at most $C r^{2 + 2\gamma}$, but the function is not bounded.
 :::
 
 ::: answer chk:esc-decay
@@ -78,7 +78,7 @@ $u' = \log |x| + 1$ is in $L^p(-1, 1)$ for all $p < \infty$. By Hölder's inequa
 :::
 
 ::: solution exr:esc-composition
-$|f(u(x)) - f(u(y))| \le [f]_\beta |u(x) - u(y)|^\beta \le [f]_\beta \, [u]_\gamma^\beta \, |x - y|^{\beta\gamma}$. For $u = |x|^\gamma$ and $f = |s|^\beta$ we get $f(u) = |x|^{\beta\gamma}$, and by @exr:esc-root and its value at $0$ no larger exponent is possible.
+$|f(u(x)) - f(u(y))| \le [f]_\beta |u(x) - u(y)|^\beta \le [f]_\beta \, [u]_\gamma^\beta \, |x - y|^{\beta\gamma}$. For $u = |x|^\gamma$ on $[-1, 1]$ and $f(s) = \min(|s|^\beta, 1)$ we get $f(u) = |x|^{\beta\gamma}$, and by @exr:esc-root and its value at $0$ no larger exponent is possible.
 :::
 
 ::: solution exr:esc-not-dense
@@ -156,7 +156,7 @@ The last integral is $0$. In the first one the bracket with $K$ is at most $C \r
 :::
 
 ::: solution exr:esc-kellogg
-1. Let $z = |z| e^{i\theta}$. By Poisson's formula $u(z) = \frac{1}{2\pi} \int P(z, t) \, g(\theta + t) \, dt$ with $P = \frac{1 - |z|^2}{|e^{i(\theta + t)} - z|^2}$. The gradient of $P$ in $z$ is at most $C (d + |t|)^{-2}$ for $|t| \le \pi$. The integral of $P$ over $t$ does not depend on $z$, so we may subtract $g(\theta)$:
+1. Let $z = |z| e^{i\theta}$. By Poisson's formula $u(z) = \frac{1}{2\pi} \int P(z, t) \, g(\theta + t) \, dt$ with $P = \frac{1 - |z|^2}{|e^{i(\theta + t)} - z|^2}$. The gradient of $P$ in $z$, with $\theta$ fixed, is at most $C (d + |t|)^{-2}$ for $|t| \le \pi$. The integral of $P$ over $t$ does not depend on $z$, so we may subtract $g(\theta)$:
 $$ |\nabla u(z)| \le C [g]_\gamma \int_{-\pi}^\pi \frac{|t|^\gamma}{(d + |t|)^2} \, dt \le C [g]_\gamma \, d^{\gamma - 1} . $$
 By the Cauchy-Riemann equations $|F'| = |\nabla u|$.
 2. Let $\rho = |z - z'|$. If $\rho \ge \frac14$, compare both points with $0$. If $\rho < \frac14$, move both points by $\rho$ toward $0$, or to $0$ if they are closer. On such a path the integral of $|F'|$ is at most $C [g]_\gamma \int_0^\rho t^{\gamma - 1} \, dt = C [g]_\gamma \rho^\gamma$. The new points have the distance $d \ge \rho$ from the circle and at most $3\rho$ from each other. On the segment between them $|F'| \le C [g]_\gamma \rho^{\gamma - 1}$.
@@ -182,6 +182,22 @@ Let $C = y_0 + \frac{B}{\sigma - \theta}$. Then $\theta C + B \le \sigma C$, and
 ```lean
 import Mathlib
 
-LEANCODE
+theorem scales_decay {y : ℕ → ℝ} {θ σ B : ℝ} (hθ : 0 ≤ θ) (hσ : θ < σ)
+    (hB : 0 ≤ B) (h₀ : 0 ≤ y 0) (h : ∀ k, y (k + 1) ≤ θ * y k + B * σ ^ k) (k : ℕ) :
+    y k ≤ (y 0 + B / (σ - θ)) * σ ^ k := by
+  have hd : 0 < σ - θ := sub_pos.mpr hσ
+  have hs : 0 < σ := hθ.trans_lt hσ
+  have hq : 0 ≤ B / (σ - θ) := div_nonneg hB hd.le
+  have hC : θ * (y 0 + B / (σ - θ)) + B ≤ (y 0 + B / (σ - θ)) * σ := by
+    have e : B / (σ - θ) * (σ - θ) = B := div_mul_cancel₀ B hd.ne'
+    nlinarith [mul_nonneg h₀ hd.le]
+  induction k with
+  | zero => simpa using hq
+  | succ k ih =>
+    calc y (k + 1) ≤ θ * y k + B * σ ^ k := h k
+      _ ≤ θ * ((y 0 + B / (σ - θ)) * σ ^ k) + B * σ ^ k := by gcongr
+      _ = (θ * (y 0 + B / (σ - θ)) + B) * σ ^ k := by ring
+      _ ≤ (y 0 + B / (σ - θ)) * σ * σ ^ k := by gcongr
+      _ = (y 0 + B / (σ - θ)) * σ ^ (k + 1) := by ring
 ```
 :::

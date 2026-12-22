@@ -13,7 +13,7 @@ The constant $C$ depends only on $n$, $a_0$ and $a_1$.
 :::
 
 ::: proof
-The function $v(Rx)$ satisfies an equation with the same $A_0$, so let $R = 1$. For $r > \frac12$ the inequalities hold with $C = 2^{n+2}$, by the monotony of both sides. Let $r \le \frac12$.
+The function $v(Rx)$ satisfies an equation with the same $A_0$, so let $R = 1$. For $r > \frac12$ the inequalities hold with $C = 2^{n+2}$, because the integrals increase with the radius. Let $r \le \frac12$.
 
 By @thm:edq-interior-smooth $v$ is smooth in $B_1$. Because $A_0$ is constant, all derivatives $\partial^\alpha v$ satisfy the same equation. Take the radii $1 > \rho_0 > \rho_1 > \dots > \rho_k = \frac12$ at equal distances, and use @prop:edq-caccioppoli for $v$, for its first derivatives, and so on. Each step bounds one more derivative in $L^2$ on a smaller ball. So $\lVert v \rVert_{H^k(B_{1/2})} \le C \lVert v \rVert_{L^2(B_1)}$ with a constant that depends only on $n$, $k$, $a_0$ and $a_1$. For $k > \frac n2 + 1$ part 3 of @thm:esm-embedding gives
 $$ \sup_{B_{1/2}} \big( |v| + |\nabla v| \big) \le C \lVert v \rVert_{L^2(B_1)} . $$ {#eq:esc-smooth-bound}
@@ -75,7 +75,7 @@ Let $\varphi(r) \le \big( \frac rR \big)^2 \varphi(R) + R$, so $a = 2$, $b = 1$,
 $$ y_{k+1} \le 4^{k+1} \Big( \frac{1}{16} \, \varphi(4^{-k}) + 4^{-k} \Big) = \frac14 \, y_k + 4 . $$
 The fixed point is $\frac{16}{3}$. So $\varphi(4^{-k}) \le \big( \frac{16}{3} + 4^{-k} \varphi(1) \big) 4^{-k}$. The start value is forgotten, and $\varphi$ is at most a multiple of $r$.
 
-If $b = a$, the same computation gives $y_{k+1} \le y_k + C$. Then $\varphi(r) \le C r^a |\log r|$, and the logarithm is back. The strict inequality $b < a$ is the reason for $\gamma < 1$ in this chapter: we will use $a = n + 2$ and $b = n + 2\gamma$.
+If $b = a$, the same computation gives $y_{k+1} \le y_k + C$. Then $\varphi(r) \le C r^a (1 + |\log r|)$, and the logarithm is back. The strict inequality $b < a$ is the reason for $\gamma < 1$ in this chapter: we will use $a = n + 2$ and $b = n + 2\gamma$.
 :::
 
 ::: check chk:esc-decay
