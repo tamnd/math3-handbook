@@ -11226,6 +11226,9 @@ symbols:
   - latex: '\bar f'
     meaning: the mean of a function over the time
     volume: C8
+    local:
+      - scope: T5/03-hensels-lemma
+        meaning: the reduction of a polynomial f over a valuation ring modulo the maximal ideal
   - latex: '\bar g'
     meaning: the mean of a function over the torus
     volume: C8

@@ -12,7 +12,7 @@ We look at higher powers of $2$. A root in $\mathbb{Z}_2$ gives a solution of $P
 $$ 42 , \qquad 44 , \qquad 169 \pmod{256} . $$ {#eq:lhen-cubic-roots}
 
 ::: figure fig:lhen-opening {fig=t5-lhen-opening width=0.95}
-The residue classes modulo $2, 4, 8, \dots, 256$ that contain a root of $P(x) = x^3 + x^2 - 2x + 8$ in $\mathbb{Z}_2$. The odd root is alone from the start. The two even roots lie in the same class modulo $2$ and in different classes modulo $4$.
+The residue classes modulo $2, 4, 8, \dots, 256$ that contain a root of $P(x) = x^3 + x^2 - 2x + 8$ in $\mathbb{Z}_2$. The odd root has its own class from the start. The two even roots lie in the same class modulo $2$ and in different classes modulo $4$.
 :::
 
 So the reduction modulo $2$ sees one root, and the other two are there all the same. How can we be sure of them after finitely many steps? One identity gives the answer away:

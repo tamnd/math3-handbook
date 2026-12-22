@@ -109,11 +109,11 @@ func TestSextic(t *testing.T) {
 	if n := len(FactorMod(f, 5)); n != 3 {
 		t.Fatal(n)
 	}
-	fs := LiftAll(f, []Poly{New(2, 0, 1), New(3, 0, 1), New(2, -1, 1)}, 5, 4)
-	if s := fmt.Sprint(fs); s != "[[182 0 1] [443 0 1] [2 624 1]]" {
+	fs := LiftAll(f, []Poly{New(2, 0, 1), New(3, 0, 1), New(2, -1, 1)}, 5, 6)
+	if s := fmt.Sprint(fs); s != "[[14557 0 1] [1068 0 1] [2 15624 1]]" {
 		t.Error(s)
 	}
-	if s := fmt.Sprint(Recombine(f, fs, pow(5, 4))); s != "[[2 -1 1] [1 0 0 0 1]]" {
+	if s := fmt.Sprint(Recombine(f, fs, pow(5, 6))); s != "[[2 -1 1] [1 0 0 0 1]]" {
 		t.Error(s)
 	}
 }
@@ -123,7 +123,18 @@ var Degree12 = New(30, 5, 4, 16, 20, 9, -1, 15, 1, 3, 2, 0, 1)
 
 func TestDegree12(t *testing.T) {
 	fs, p, r := Factor(Degree12)
-	t.Log(fs, p, r, Bound(Degree12))
+	if s := fmt.Sprint(fs); s != "[[3 -1 0 1] [2 1 1 0 1] [5 0 -1 2 0 1]]" || p != 11 || r != 5 {
+		t.Error(fs, p, r)
+	}
+	if Bound(Degree12).Cmp(pow(2, 60)) != 0 || pow(11, 17).Cmp(pow(2, 61)) > 0 || pow(11, 18).Cmp(pow(2, 61)) < 0 {
+		t.Error("the solution uses 18 digits")
+	}
+	for i, g := range LiftAll(Degree12, FactorMod(Degree12, 11), 11, 18) {
+		_, rest := Degree12.DivMod(g.Centered(pow(11, 18)), nil)
+		if (len(rest) == 0) != (i >= 3) {
+			t.Error(i, g)
+		}
+	}
 }
 
 func TestQuarticEveryPrime(t *testing.T) {
