@@ -36,7 +36,7 @@ The first quotient has its maximum $1.2551$ at $x = 113$ and is still $1.0845$ a
 
 ## What has to be proved
 
-The bounds of Chebyshev give the order of size. By @thm:cheb-bounds there are constants $0 < c < C$ with $c \le \frac{\pi(x) \log x}{x} \le C$ for $x \ge 2$. Chebyshev had constants near 1: for large $x$, $0.92129 < \frac{\psi(x)}{x} < 1.10555$ (@rem:cheb-chebyshev-constants). Can one improve the constants step by step until they meet at 1? No one has done it with this method, and bounds do not say that there is a limit. The function $A(x) = x + \frac{x}{10} \sin(\log x)$ increases, and $\frac{A(x)}{x}$ lies between $0.9$ and $1.1$. But the quotient swings for ever.
+The bounds of Chebyshev give the order of size. By @thm:cheb-bounds there are constants $0 < c < C$ with $c \le \frac{\pi(x) \log x}{x} \le C$ for $x \ge 2$. Chebyshev had constants near 1: for large $x$, $0.92129 < \frac{\psi(x)}{x} < 1.10555$ (@rem:cheb-chebyshev-constants). But bounds of this kind, however good, do not say that there is a limit. The function $A(x) = x + \frac{x}{10} \sin(\log x)$ increases, and $\frac{A(x)}{x}$ lies between $0.9$ and $1.1$. But the quotient swings for ever.
 
 One thing is easy: the limit can only be 1.
 
@@ -46,7 +46,7 @@ Suppose that $\psi(x) \sim cx$ for a constant $c$. Since $\log n = \sum_{d \mid 
 Now let $\varepsilon > 0$ and choose $X$ with $\lvert \psi(y) - cy \rvert \le \varepsilon y$ for $y \ge X$. The terms with $m \le \frac xX$ give $cx \log x$ with an error of at most $\varepsilon x \log x + O_\varepsilon(x)$. For the other terms $\psi(\frac xm) \le \psi(X)$, and there are at most $x$ of them. So the right side is $(c + O(\varepsilon))\, x \log x + O_\varepsilon(x)$. Divide by $x \log x$. We get $1 = c + O(\varepsilon)$ for every $\varepsilon > 0$, so $c = 1$.
 :::
 
-So we must show that $\frac{\psi(x)}{x}$ does not swing. A swing of the form $\frac{x}{10} \sin(\log x)$ would come from a term $x^{1 + i}$. In Section 3.3 we see that such a term belongs to a zero of $\zeta(s)$ on the line $\sigma = 1$, and there is no such zero.
+So we must show that $\frac{\psi(x)}{x}$ does not swing. A swing of the form $\frac{x}{10} \sin(\log x)$ would come from a term $x^{1 + i}$. In @sec:anpt-line we see that such a term belongs to a zero of $\zeta(s)$ on the line $\sigma = 1$, and there is no such zero.
 
 ::: check chk:anpt-opening
 1. Use the density $\frac{1}{\log t}$ to guess the number of primes between $10^8$ and $10^8 + 1000$.

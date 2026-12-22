@@ -60,15 +60,15 @@ Let $a_1, a_2, \dots$ be complex numbers whose sums $A(x) = \sum_{n \le x} a_n$ 
 $$ \int_0^\infty f(t)\, e^{-zt}\, dt = \int_1^\infty \frac{A(x)}{x^{z + 2}}\, dx - \frac cz = \frac{F(z + 1)}{z + 1} - \frac cz = \frac{1}{z + 1} \Big( F(z + 1) - \frac cz - c \Big) . $$ {#eq:anpt-shift}
 By hypothesis the last function extends to an open set that contains all $z$ with $\operatorname{Re} z \ge 0$. By @thm:anpt-newman the integral $\int_0^\infty f(t)\, dt$ converges. With $x = e^t$ this is $\int_1^\infty \frac{A(x) - cx}{x^2}\, dx$.
 
-(b) Now $a_n \ge 0$, so $A$ does not decrease. Also $c = \lim_{\sigma \to 1} (\sigma - 1) F(\sigma) \ge 0$. Since the integral in (a) converges, the integral of $\frac{A(t) - ct}{t^2}$ over $[u, v]$ tends to 0 when $u \to \infty$ and $v > u$ is arbitrary.
+(b) Now $a_n \ge 0$, so $A$ does not decrease. Also $c = \lim_{\sigma \to 1} (\sigma - 1) F(\sigma) \ge 0$. Since the integral in (a) converges, the integral of $\frac{A(t) - ct}{t^2}$ over $[u, v]$ is as small as we like for all $v > u$, when $u$ is large.
 
 Suppose that $\limsup \frac{A(x)}{x} > c$. Then there is a $c' > c$ with $A(x) \ge c'x$ for arbitrarily large $x$. Choose $\mu > 1$ with $c\mu \le c'$. For such an $x$ and $x \le t \le \mu x$ we have $A(t) \ge A(x) \ge c'x$. With $t = xv$
 $$ \int_x^{\mu x} \frac{A(t) - ct}{t^2}\, dt \ge \int_x^{\mu x} \frac{c'x - ct}{t^2}\, dt = \int_1^\mu \frac{c' - cv}{v^2}\, dv . $$
-The last integral does not depend on $x$. It is positive, since $cv < c\mu \le c'$ for $v < \mu$ if $c > 0$, and $c' > 0$ if $c = 0$. This contradicts the limit 0.
+The last integral does not depend on $x$. It is positive, since $cv < c\mu \le c'$ for $v < \mu$ if $c > 0$, and $c' > 0$ if $c = 0$. This is a contradiction, because $x$ can be arbitrarily large.
 
 Suppose that $\liminf \frac{A(x)}{x} < c$. Then $c > 0$, because $A(x) \ge 0$. There is a $c'$ with $0 < c' < c$ and $A(x) \le c'x$ for arbitrarily large $x$. Let $\mu = \frac{c'}{c} < 1$. For $\mu x \le t \le x$ we have $A(t) \le A(x) \le c'x$, and so
 $$ \int_{\mu x}^x \frac{A(t) - ct}{t^2}\, dt \le \int_\mu^1 \frac{c' - cv}{v^2}\, dv < 0 , $$
-since $cv > c\mu = c'$ for $v > \mu$. Again the bound does not depend on $x$, and $\mu x \to \infty$. This contradicts the limit 0. So both limits are $c$.
+since $cv > c\mu = c'$ for $v > \mu$. Again the bound does not depend on $x$, and $\mu x$ can be arbitrarily large, a contradiction. So both limits are $c$.
 :::
 
 Part (b) uses one idea twice. If $A(x)$ is too large at one point, then it stays too large for a while, since it cannot come down. The interval from $x$ to $\mu x$ is long enough to give the integral a fixed push.
