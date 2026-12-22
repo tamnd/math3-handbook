@@ -1,7 +1,7 @@
 ---
 title: "Phân bố tuần hoàn và lược Dirac"
 source: content/N8-fourier-analysis/08-tempered-distributions/06-tdis-comb.md
-source_hash: "6c5ad545"
+source_hash: "db7762fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Với $\varphi(x) = e^{-\pi x^2}$ và $a = 1$, cả hai vế là $\vartheta(1) =
 
 ## Phân bố tuần hoàn
 
-::: definition def:tdis-periodic (Phân bố tuần hoàn)
+::: definition def:tdis-periodic (Phân bố tuần hoàn) {lean="none: Mathlib has no translations of tempered distributions"}
 Một **phân bố tuần hoàn** trên $\mathbb{R}$ là một phân bố $T \in \mathcal{D}'(\mathbb{R})$ với $T(\varphi(\cdot + 1)) = T(\varphi)$ cho mọi $\varphi \in C_c^\infty(\mathbb{R})$.
 :::
 
@@ -76,7 +76,7 @@ Ta định nghĩa các hệ số của $T$ bởi
 $$ c_n(T) = T\big( \eta(x) \, e^{-2\pi i n x} \big) , \qquad n \in \mathbb{Z} . $$ {#eq:tdis-coefficients}
 Với một hàm $F$, đây là $\int_{\mathbb{R}} F \eta e^{-2\pi i n x} \, dx = \int_0^1 F(x) \, e^{-2\pi i n x} \sum_k \eta(x + k) \, dx$, tức hệ số thông thường.
 
-::: proposition prop:tdis-periodic (Chuỗi Fourier của phân bố tuần hoàn)
+::: proposition prop:tdis-periodic (Chuỗi Fourier của phân bố tuần hoàn) {lean="none: Mathlib has no periodic distributions and no Fourier series of distributions"}
 1. Cho $T$ là một phân bố tuần hoàn. Khi đó $T$ ôn hòa, các số $c_n(T)$ không phụ thuộc vào cách chọn $\eta$, và có $C$ và $m$ với $|c_n(T)| \le C (1 + |n|)^m$ với mọi $n$. Trong $\mathcal{S}'(\mathbb{R})$,
 $$ T = \sum_{n \in \mathbb{Z}} c_n(T) \, e^{2\pi i n x} , \qquad \hat T = \sum_{n \in \mathbb{Z}} c_n(T) \, \delta_n . $$ {#eq:tdis-periodic-series}
 2. Cho $(c_n)$ là các số với $|c_n| \le C (1 + |n|)^m$ với $C$ và $m$ nào đó. Khi đó $\sum_n c_n e^{2\pi i n x}$ hội tụ trong $\mathcal{S}'(\mathbb{R})$ tới một phân bố tuần hoàn có các hệ số $c_n$.

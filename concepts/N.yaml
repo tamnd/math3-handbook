@@ -10309,6 +10309,192 @@
     vi: [các phương pháp phần tử hữu hạn, phần tử hữu hạn]
   home: N11/03-weak-solutions/09-ewk-fem
   prerequisites: [weak-solution-elliptic, lax-milgram-theorem]
+# N11 Elliptic Equations, Chapter 4
+- id: difference-quotient-sobolev
+  term:
+    en: difference quotient method
+    vi: phương pháp tỉ sai phân
+  forms:
+    en: [difference quotient methods]
+    vi: [các phương pháp tỉ sai phân]
+  home: N11/04-l2-regularity/02-edq-quotients
+  prerequisites: [difference-quotient, weak-derivative]
+  mathlib: none
+- id: caccioppoli-inequality
+  term:
+    en: "Caccioppoli's inequality"
+    vi: bất đẳng thức Caccioppoli
+  forms:
+    en: [Caccioppoli inequality]
+    vi: [các bất đẳng thức Caccioppoli]
+  home: N11/04-l2-regularity/03-edq-caccioppoli
+  prerequisites: [weak-solution-elliptic]
+  mathlib: none
+- id: interior-regularity
+  term:
+    en: interior regularity
+    vi: tính chính quy bên trong
+  home: N11/04-l2-regularity/04-edq-interior
+  prerequisites: [difference-quotient-sobolev, caccioppoli-inequality]
+  mathlib: none
+- id: boundary-regularity
+  term:
+    en: boundary regularity
+    vi: tính chính quy tới biên
+  home: N11/04-l2-regularity/05-edq-boundary
+  prerequisites: [interior-regularity, boundary-trace]
+  mathlib: none
+- id: corner-singularity
+  term:
+    en: corner singularity
+    vi: kỳ dị tại góc
+  forms:
+    en: [corner singularities]
+    vi: [các kỳ dị tại góc]
+  home: N11/04-l2-regularity/07-edq-corners
+  prerequisites: [laplacian, boundary-regularity]
+  mathlib: none
+- id: aubin-nitsche-method
+  term:
+    en: Aubin-Nitsche duality
+    vi: đối ngẫu Aubin-Nitsche
+  home: N11/04-l2-regularity/08-edq-fem
+  prerequisites: [finite-element-method, interior-regularity]
+  mathlib: none
+# N11 Elliptic Equations, Chapter 5
+- id: nondivergence-form-operator
+  term:
+    en: nondivergence form
+    vi: dạng không divergence
+  home: N11/05-maximum-principles/02-emx-weak
+  prerequisites: [divergence-form-operator]
+  mathlib: none
+- id: elliptic-subsolution
+  term:
+    en: subsolution
+    vi: nghiệm dưới
+  forms:
+    en: [subsolutions]
+    vi: [các nghiệm dưới]
+  home: N11/05-maximum-principles/02-emx-weak
+  prerequisites: [nondivergence-form-operator]
+  mathlib: none
+- id: elliptic-supersolution
+  term:
+    en: supersolution
+    vi: nghiệm trên
+  forms:
+    en: [supersolutions]
+    vi: [các nghiệm trên]
+  home: N11/05-maximum-principles/02-emx-weak
+  prerequisites: [nondivergence-form-operator]
+  mathlib: none
+- id: maximum-principle-elliptic
+  term:
+    en: maximum principle for elliptic operators
+    vi: nguyên lý cực đại cho toán tử eliptic
+  forms:
+    en: [maximum principles for elliptic operators]
+    vi: [các nguyên lý cực đại cho toán tử eliptic]
+  home: N11/05-maximum-principles/02-emx-weak
+  prerequisites: [elliptic-subsolution, strong-maximum-principle-harmonic]
+  mathlib: none
+- id: comparison-principle-elliptic
+  term:
+    en: comparison principle
+    vi: nguyên lý so sánh
+  forms:
+    en: [comparison principles]
+    vi: [các nguyên lý so sánh]
+  home: N11/05-maximum-principles/02-emx-weak
+  prerequisites: [maximum-principle-elliptic, elliptic-supersolution]
+  mathlib: none
+- id: bernstein-gradient-method
+  term:
+    en: "Bernstein's gradient method"
+    vi: phương pháp gradient Bernstein
+  home: N11/05-maximum-principles/06-emx-bernstein
+  prerequisites: [maximum-principle-elliptic]
+  mathlib: none
+- id: moving-planes-method
+  term:
+    en: method of moving planes
+    vi: phương pháp mặt phẳng di động
+  forms:
+    en: [moving planes]
+    vi: [mặt phẳng di động]
+  home: N11/05-maximum-principles/07-emx-moving-planes
+  prerequisites: [maximum-principle-elliptic, hopf-boundary-lemma]
+  mathlib: none
+- id: monotone-iteration
+  term:
+    en: monotone iteration
+    vi: phép lặp đơn điệu
+  forms:
+    en: [monotone iterations]
+    vi: [các phép lặp đơn điệu]
+  home: N11/05-maximum-principles/08-emx-iteration
+  prerequisites: [comparison-principle-elliptic, interior-regularity]
+  mathlib: none
+# N11 Elliptic Equations, Chapter 6
+- id: holder-space
+  term:
+    en: Hölder space
+    vi: không gian Hölder
+  forms:
+    en: [Hölder spaces]
+    vi: [các không gian Hölder]
+  home: N11/06-schauder-estimates/02-esc-spaces
+  prerequisites: [holder-continuous, banach-space]
+  mathlib: MemHolder
+- id: campanato-characterization
+  term:
+    en: "Campanato's characterization"
+    vi: cách đặc trưng Campanato
+  home: N11/06-schauder-estimates/03-esc-campanato
+  prerequisites: [holder-space, lp-space]
+  mathlib: none
+- id: freezing-coefficients
+  term:
+    en: freezing the coefficients
+    vi: đóng băng hệ số
+  home: N11/06-schauder-estimates/05-esc-interior
+  prerequisites: [uniformly-elliptic-operator, weak-solution-elliptic]
+  mathlib: none
+- id: schauder-estimate
+  term:
+    en: Schauder estimate
+    vi: ước lượng Schauder
+  forms:
+    en: [Schauder estimates]
+    vi: [các ước lượng Schauder]
+  home: N11/06-schauder-estimates/05-esc-interior
+  prerequisites: [holder-space, campanato-characterization, freezing-coefficients]
+  mathlib: none
+- id: a-priori-estimate
+  term:
+    en: a priori estimate
+    vi: ước lượng tiên nghiệm
+  forms:
+    en: [a priori estimates]
+    vi: [các ước lượng tiên nghiệm]
+  home: N11/06-schauder-estimates/07-esc-continuity
+  prerequisites: [schauder-estimate]
+  mathlib: none
+- id: method-of-continuity
+  term:
+    en: method of continuity
+    vi: phương pháp liên tục
+  home: N11/06-schauder-estimates/07-esc-continuity
+  prerequisites: [a-priori-estimate, neumann-series, banach-space]
+  mathlib: none
+- id: elliptic-bootstrapping
+  term:
+    en: bootstrapping
+    vi: lập luận bootstrap
+  home: N11/06-schauder-estimates/08-esc-bootstrap
+  prerequisites: [schauder-estimate]
+  mathlib: none
 - id: dyadic-cube
   term:
     en: dyadic cube
@@ -10504,4 +10690,164 @@
     vi: [định lý nội suy của Stein]
   home: N13/02-interpolation-of-operators/08-hip-stein
   prerequisites: [analytic-family-of-operators, riesz-thorin-theorem]
+  mathlib: none
+- id: m-riesz-theorem
+  term:
+    en: M. Riesz's theorem
+    vi: định lý M. Riesz
+  forms:
+    en: [theorem of M. Riesz]
+    vi: [định lý của M. Riesz]
+  home: N13/03-hilbert-transform/02-hht-riesz
+  prerequisites: [hilbert-transform, lp-norm]
+  mathlib: none
+- id: truncated-singular-integral
+  term:
+    en: truncated singular integral
+    vi: tích phân kỳ dị bị cắt
+  forms:
+    en: [truncated singular integrals]
+    vi: [các tích phân kỳ dị bị cắt]
+  home: N13/03-hilbert-transform/05-hht-truncations
+  prerequisites: [lp-space]
+  mathlib: none
+- id: maximal-hilbert-transform
+  term:
+    en: maximal Hilbert transform
+    vi: biến đổi Hilbert cực đại
+  forms:
+    en: [maximal Hilbert transforms]
+    vi: [các biến đổi Hilbert cực đại]
+  home: N13/03-hilbert-transform/05-hht-truncations
+  prerequisites: [hilbert-transform, truncated-singular-integral]
+  mathlib: none
+- id: periodic-conjugate-function
+  term:
+    en: periodic conjugate function
+    vi: hàm liên hợp tuần hoàn
+  forms:
+    en: [periodic conjugate functions]
+    vi: [các hàm liên hợp tuần hoàn]
+  home: N13/03-hilbert-transform/06-hht-fourier
+  prerequisites: [fourier-series, hilbert-transform]
+  mathlib: none
+- id: rademacher-menshov-theorem
+  term:
+    en: Rademacher-Menshov theorem
+    vi: định lý Rademacher-Menshov
+  forms:
+    en: [theorem of Rademacher and Menshov]
+    vi: [định lý của Rademacher và Menshov]
+  home: N13/03-hilbert-transform/06-hht-fourier
+  prerequisites: [orthonormal, almost-everywhere]
+  mathlib: none
+- id: carleson-operator
+  term:
+    en: Carleson operator
+    vi: toán tử Carleson
+  forms:
+    en: [Carleson operators]
+    vi: [các toán tử Carleson]
+  home: N13/03-hilbert-transform/06-hht-fourier
+  prerequisites: [partial-sum-fourier]
+  mathlib: none
+- id: carleson-theorem
+  term:
+    en: Carleson's theorem
+    vi: định lý Carleson
+  forms:
+    en: [theorem of Carleson]
+    vi: [định lý của Carleson]
+  home: N13/03-hilbert-transform/06-hht-fourier
+  prerequisites: [carleson-operator, almost-everywhere]
+  mathlib: none
+- id: discrete-hilbert-transform
+  term:
+    en: discrete Hilbert transform
+    vi: biến đổi Hilbert rời rạc
+  forms:
+    en: [discrete Hilbert transforms]
+    vi: [các biến đổi Hilbert rời rạc]
+  home: N13/03-hilbert-transform/08-hht-discrete
+  prerequisites: [hilbert-transform, sequence-space]
+  mathlib: none
+- id: calderon-zygmund-decomposition
+  term:
+    en: Calderón-Zygmund decomposition
+    vi: phân tích Calderón-Zygmund
+  forms:
+    en: [Calderón-Zygmund decompositions]
+    vi: [các phân tích Calderón-Zygmund]
+  home: N13/04-singular-integrals/02-hcz-decomposition
+  prerequisites: [lp-norm, lebesgue-integral]
+  mathlib: none
+- id: hormander-condition
+  term:
+    en: Hörmander's condition
+    vi: điều kiện Hörmander
+  forms:
+    en: [Hörmander condition]
+    vi: [điều kiện của Hörmander]
+  home: N13/04-singular-integrals/03-hcz-weak
+  prerequisites: [lebesgue-integral]
+  mathlib: none
+- id: calderon-zygmund-kernel
+  term:
+    en: Calderón-Zygmund kernel
+    vi: nhân Calderón-Zygmund
+  forms:
+    en: [Calderón-Zygmund kernels]
+    vi: [các nhân Calderón-Zygmund]
+  home: N13/04-singular-integrals/03-hcz-weak
+  prerequisites: [hormander-condition]
+  mathlib: none
+- id: calderon-zygmund-operator
+  term:
+    en: Calderón-Zygmund operator
+    vi: toán tử Calderón-Zygmund
+  forms:
+    en: [Calderón-Zygmund operators]
+    vi: [các toán tử Calderón-Zygmund]
+  home: N13/04-singular-integrals/03-hcz-weak
+  prerequisites: [calderon-zygmund-kernel, bounded-operator]
+  mathlib: none
+- id: calderon-zygmund-theorem
+  term:
+    en: Calderón-Zygmund theorem
+    vi: định lý Calderón-Zygmund
+  forms:
+    en: [theorem of Calderón and Zygmund]
+    vi: [định lý của Calderón và Zygmund]
+  home: N13/04-singular-integrals/04-hcz-main
+  prerequisites: [calderon-zygmund-decomposition, hormander-condition, weak-type-inequality]
+  mathlib: none
+- id: method-of-rotations
+  term:
+    en: method of rotations
+    vi: phương pháp quay
+  forms:
+    en: [Calderón-Zygmund method of rotations]
+    vi: [phương pháp các phép quay]
+  home: N13/04-singular-integrals/05-hcz-homogeneous
+  prerequisites: [hilbert-transform, polar-coordinates]
+  mathlib: none
+- id: riesz-transform
+  term:
+    en: Riesz transform
+    vi: phép biến đổi Riesz
+  forms:
+    en: [Riesz transforms]
+    vi: [các phép biến đổi Riesz]
+  home: N13/04-singular-integrals/06-hcz-riesz
+  prerequisites: [fourier-multiplier, calderon-zygmund-theorem]
+  mathlib: none
+- id: t1-theorem
+  term:
+    en: T1 theorem
+    vi: định lý T1
+  forms:
+    en: [theorem of David and Journé]
+    vi: [định lý của David và Journé]
+  home: N13/04-singular-integrals/08-hcz-vector
+  prerequisites: [calderon-zygmund-operator]
   mathlib: none

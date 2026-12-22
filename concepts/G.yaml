@@ -8250,6 +8250,209 @@
   home: G8/02-levi-civita-connection/08-lcc-frames
   prerequisites: [levi-civita-connection, hessian-matrix]
   mathlib: none
+# G8 Riemannian Geometry, Chapter 3: Geodesics and the exponential map.
+- id: riemannian-geodesic
+  term:
+    en: Riemannian geodesic
+    vi: đường trắc địa Riemann
+  forms:
+    en: [Riemannian geodesics]
+    vi: [các đường trắc địa Riemann]
+  home: G8/03-geodesics-exponential-map/02-rgeo-geodesics
+  prerequisites: [levi-civita-connection, surface-geodesic]
+  mathlib: none
+- id: geodesic-flow
+  term:
+    en: geodesic flow
+    vi: dòng trắc địa
+  forms:
+    en: [geodesic flows]
+    vi: [các dòng trắc địa]
+  home: G8/03-geodesics-exponential-map/02-rgeo-geodesics
+  prerequisites: [riemannian-geodesic, flow-of-vector-field, tangent-bundle]
+  mathlib: none
+- id: riemannian-exponential-map
+  term:
+    en: Riemannian exponential map
+    vi: ánh xạ mũ Riemann
+  forms:
+    en: [Riemannian exponential maps]
+    vi: [các ánh xạ mũ Riemann]
+  home: G8/03-geodesics-exponential-map/03-rgeo-exp
+  prerequisites: [geodesic-flow, exponential-map]
+  mathlib: none
+- id: normal-coordinates
+  term:
+    en: normal coordinates
+    vi: tọa độ chuẩn tắc
+  forms:
+    en: []
+    vi: []
+  home: G8/03-geodesics-exponential-map/03-rgeo-exp
+  prerequisites: [riemannian-exponential-map]
+  mathlib: none
+- id: totally-geodesic-submanifold
+  term:
+    en: totally geodesic submanifold
+    vi: đa tạp con hoàn toàn trắc địa
+  forms:
+    en: [totally geodesic submanifolds]
+    vi: [các đa tạp con hoàn toàn trắc địa]
+  home: G8/03-geodesics-exponential-map/03-rgeo-exp
+  prerequisites: [riemannian-geodesic]
+  mathlib: none
+- id: injectivity-radius
+  term:
+    en: injectivity radius
+    vi: bán kính đơn ánh
+  forms:
+    en: [injectivity radii]
+    vi: [các bán kính đơn ánh]
+  home: G8/03-geodesics-exponential-map/04-rgeo-gauss
+  prerequisites: [riemannian-exponential-map]
+  mathlib: none
+- id: first-variation-energy
+  term:
+    en: first variation of energy
+    vi: biến phân bậc nhất của năng lượng
+  forms:
+    en: []
+    vi: []
+  home: G8/03-geodesics-exponential-map/05-rgeo-first-variation
+  prerequisites: [riemannian-geodesic, first-variation]
+  mathlib: none
+- id: strongly-convex-set
+  term:
+    en: strongly convex set
+    vi: tập lồi mạnh
+  forms:
+    en: [strongly convex sets]
+    vi: [các tập lồi mạnh]
+  home: G8/03-geodesics-exponential-map/06-rgeo-convex
+  prerequisites: [riemannian-geodesic, normal-coordinates, riemannian-distance]
+  mathlib: none
+
+# G8 Riemannian Geometry, Chapter 4: Curvature.
+- id: riemann-curvature-tensor
+  term:
+    en: Riemann curvature tensor
+    vi: tensor độ cong Riemann
+  forms:
+    en: [Riemann curvature tensors]
+    vi: [tensor độ cong Riemann của một đa tạp]
+  home: G8/04-curvature/02-rcur-tensor
+  prerequisites: [levi-civita-connection, curvature-of-connection]
+  mathlib: none
+- id: bianchi-identities
+  term:
+    en: Bianchi identities
+    vi: các đồng nhất thức Bianchi
+  forms:
+    en: [Bianchi identity, first Bianchi identity, second Bianchi identity]
+    vi: [đồng nhất thức Bianchi, đồng nhất thức Bianchi thứ nhất, đồng nhất thức Bianchi thứ hai]
+  home: G8/04-curvature/02-rcur-tensor
+  prerequisites: [riemann-curvature-tensor]
+  mathlib: none
+- id: sectional-curvature
+  term:
+    en: sectional curvature
+    vi: độ cong thiết diện
+  forms:
+    en: [sectional curvatures]
+    vi: [các độ cong thiết diện]
+  home: G8/04-curvature/03-rcur-sectional
+  prerequisites: [riemann-curvature-tensor]
+  mathlib: none
+- id: ricci-curvature
+  term:
+    en: Ricci curvature
+    vi: độ cong Ricci
+  forms:
+    en: [Ricci curvatures]
+    vi: []
+  home: G8/04-curvature/04-rcur-ricci
+  prerequisites: [riemann-curvature-tensor]
+  mathlib: none
+- id: scalar-curvature
+  term:
+    en: scalar curvature
+    vi: độ cong vô hướng
+  forms:
+    en: [scalar curvatures]
+    vi: []
+  home: G8/04-curvature/04-rcur-ricci
+  prerequisites: [ricci-curvature]
+  mathlib: none
+- id: einstein-metric
+  term:
+    en: Einstein metric
+    vi: mêtric Einstein
+  forms:
+    en: [Einstein metrics]
+    vi: []
+  home: G8/04-curvature/04-rcur-ricci
+  prerequisites: [ricci-curvature]
+  mathlib: none
+- id: schur-curvature-theorem
+  term:
+    en: Schur's theorem on curvature
+    vi: định lý Schur về độ cong
+  forms:
+    en: []
+    vi: []
+  home: G8/04-curvature/04-rcur-ricci
+  prerequisites: [bianchi-identities, sectional-curvature]
+  mathlib: none
+- id: curvature-operator
+  term:
+    en: curvature operator
+    vi: toán tử độ cong
+  forms:
+    en: [curvature operators]
+    vi: []
+  home: G8/04-curvature/04-rcur-ricci
+  prerequisites: [riemann-curvature-tensor]
+  mathlib: none
+- id: weyl-curvature-tensor
+  term:
+    en: Weyl curvature tensor
+    vi: tensor độ cong Weyl
+  forms:
+    en: [Weyl curvature tensors]
+    vi: []
+  home: G8/04-curvature/04-rcur-ricci
+  prerequisites: [ricci-curvature, scalar-curvature]
+  mathlib: none
+- id: second-fundamental-form-submanifold
+  term:
+    en: second fundamental form of a submanifold
+    vi: dạng cơ bản thứ hai của một đa tạp con
+  forms:
+    en: [second fundamental forms of submanifolds]
+    vi: [dạng cơ bản thứ hai của đa tạp con]
+  home: G8/04-curvature/06-rcur-submanifolds
+  prerequisites: [levi-civita-connection, second-fundamental-form]
+  mathlib: none
+- id: mean-curvature-vector
+  term:
+    en: mean curvature vector
+    vi: vectơ độ cong trung bình
+  forms:
+    en: [mean curvature vectors]
+    vi: []
+  home: G8/04-curvature/06-rcur-submanifolds
+  prerequisites: [second-fundamental-form-submanifold]
+  mathlib: none
+- id: oneill-formula
+  term:
+    en: O'Neill's formula
+    vi: công thức O'Neill
+  forms:
+    en: []
+    vi: []
+  home: G8/04-curvature/08-rcur-groups
+  prerequisites: [riemannian-submersion, sectional-curvature]
+  mathlib: none
 - id: sheaf-on-basis
   term:
     en: sheaf on a basis

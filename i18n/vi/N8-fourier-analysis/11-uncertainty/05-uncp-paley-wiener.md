@@ -1,7 +1,7 @@
 ---
 title: "Định lý Paley-Wiener"
 source: content/N8-fourier-analysis/11-uncertainty/05-uncp-paley-wiener.md
-source_hash: "b6c8b63a"
+source_hash: "0effc65e"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ |F(z)| \le K_\varepsilon \, e^{(\tau + \varepsilon)|z|} \qquad (z \in \mathbb
 
 Vậy kiểu $\tau$ có nghĩa là kiểu nhiều nhất là $\tau$. Các hàm $e^{i\tau z}$, $\sin \tau z$ và $\cos \tau z$ có kiểu $\tau$, các đa thức có kiểu $0$, và $e^{z^2}$ không có kiểu nào.
 
-::: theorem thm:uncp-paley-wiener (Định lý Paley-Wiener)
+::: theorem thm:uncp-paley-wiener (Định lý Paley-Wiener) {lean="none: Mathlib has no Paley-Wiener theorem"}
 Cho $f \in L^2(\mathbb{R})$ và $M \ge 0$. Các điều sau tương đương.
 
 1. $\hat f(\xi) = 0$ với hầu hết mọi $\xi$ có $|\xi| > M$.

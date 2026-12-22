@@ -1,7 +1,7 @@
 ---
 title: "Các phép toán"
 source: content/N8-fourier-analysis/08-tempered-distributions/03-tdis-operations.md
-source_hash: "18289077"
+source_hash: "e74c705e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Vậy đạo hàm của $\operatorname{sgn}$ hẳn phải là $2\delta$. Mọi p
 
 Cho $A : \mathcal{S}(\mathbb{R}^n) \to \mathcal{S}(\mathbb{R}^n)$ tuyến tính, và giả sử với mỗi $N$ có $C$ và $M$ với $q_N(A\varphi) \le C q_M(\varphi)$ với mọi $\varphi$. Nếu $T$ ôn hòa với cận $|T(\varphi)| \le C' q_N(\varphi)$, thì $|T(A \varphi)| \le C C' q_M(\varphi)$. Vậy $\varphi \mapsto T(A\varphi)$ lại ôn hòa. Ta dùng bốn ánh xạ $A$.
 
-::: proposition prop:tdis-operations (Đạo hàm, tích, tịnh tiến, ánh xạ tuyến tính)
+::: proposition prop:tdis-operations (Đạo hàm, tích, tịnh tiến, ánh xạ tuyến tính) {lean="none: Mathlib has derivatives and products with functions of temperate growth, but not translations and linear changes of variables of tempered distributions"}
 Cho $T \in \mathcal{S}'(\mathbb{R}^n)$, cho $\beta$ là một đa chỉ số, $g$ một hàm tăng ôn hòa, $h \in \mathbb{R}^n$, và $B$ một ma trận thực $n \times n$ khả nghịch. Các đối tượng sau là phân bố ôn hòa.
 
 1. Đạo hàm $\partial^\beta T$, với $(\partial^\beta T)(\varphi) = (-1)^{|\beta|} \, T(\partial^\beta \varphi)$.
@@ -43,7 +43,7 @@ Với một hàm $f$ và $\varphi \in \mathcal{S}(\mathbb{R}^n)$, tích chập l
 $$ (T * \varphi)(x) = T\big( \varphi(x - \cdot) \big) , \qquad x \in \mathbb{R}^n . $$ {#eq:tdis-convolution}
 Chẳng hạn $\delta_a * \varphi = \varphi(\cdot - a)$. Ta viết $\tilde \varphi(y) = \varphi(-y)$.
 
-::: proposition prop:tdis-convolution-smooth (Tích chập là hàm trơn)
+::: proposition prop:tdis-convolution-smooth (Tích chập là hàm trơn) {lean="none: Mathlib has no convolution of a tempered distribution with a Schwartz function"}
 Cho $T \in \mathcal{S}'(\mathbb{R}^n)$ và $\varphi \in \mathcal{S}(\mathbb{R}^n)$.
 
 1. Hàm $T * \varphi$ có đạo hàm mọi cấp và là hàm tăng ôn hòa. Với mỗi $\beta$, $\partial^\beta (T * \varphi) = T * \partial^\beta \varphi = (\partial^\beta T) * \varphi$.
