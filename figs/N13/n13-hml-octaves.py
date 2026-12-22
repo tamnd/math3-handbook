@@ -36,8 +36,8 @@ def octaves(o, r):
         r.region([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], color="accent", k=0.6)
     for j in J:
         for s in (2.0 ** j, -2.0 ** j):
-            r.segment((s, -B), (s, B), color="accent", width=0.5)
-            r.segment((-B, s), (B, s), color="accent", width=0.5)
+            r.segment((s, -4), (s, 4), color="accent", width=0.5)
+            r.segment((-4, s), (4, s), color="accent", width=0.5)
     for c in (o, r):
         c.axes(-B, B, -B, B, xlabel=r"\xi_1", ylabel=r"\xi_2", xticks=(), yticks=(), over=0.35, zero="")
     o.caption = "octaves"

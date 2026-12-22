@@ -11011,3 +11011,53 @@
   home: N13/05-littlewood-paley/08-hlp-lacunary
   prerequisites: [fourier-series]
   mathlib: none
+- id: lp-multiplier
+  term:
+    en: $L^p$ multiplier
+    vi: nhân tử $L^p$
+  forms:
+    en: [$L^p$ multipliers, $L^p$ Fourier multiplier]
+    vi: [các nhân tử $L^p$, nhân tử Fourier trên $L^p$]
+  home: N13/06-multipliers/02-hml-rules
+  prerequisites: [fourier-multiplier, lp-space]
+  mathlib: none
+- id: marcinkiewicz-multiplier-theorem
+  term:
+    en: Marcinkiewicz multiplier theorem
+    vi: định lý nhân tử Marcinkiewicz
+  forms:
+    en: [multiplier theorem of Marcinkiewicz]
+    vi: [định lý nhân tử của Marcinkiewicz]
+  home: N13/06-multipliers/04-hml-marcinkiewicz
+  prerequisites: [lp-multiplier, bounded-variation]
+  mathlib: none
+- id: mikhlin-multiplier-theorem
+  term:
+    en: Mikhlin multiplier theorem
+    vi: định lý nhân tử Mikhlin
+  forms:
+    en: [theorem of Mikhlin and Hörmander, Mikhlin's condition]
+    vi: [định lý Mikhlin-Hörmander, điều kiện Mikhlin]
+  home: N13/06-multipliers/05-hml-mikhlin
+  prerequisites: [lp-multiplier, hormander-condition]
+  mathlib: none
+- id: bessel-potential-space
+  term:
+    en: Bessel potential space
+    vi: không gian thế vị Bessel
+  forms:
+    en: [Bessel potential spaces]
+    vi: [các không gian thế vị Bessel]
+  home: N13/06-multipliers/06-hml-derivatives
+  prerequisites: [tempered-distribution, mikhlin-multiplier-theorem]
+  mathlib: none
+- id: transference-multipliers
+  term:
+    en: transference of multipliers
+    vi: chuyển nhân tử sang hình xuyến
+  forms:
+    en: [transference theorem of de Leeuw]
+    vi: [định lý chuyển nhân tử của de Leeuw]
+  home: N13/06-multipliers/08-hml-transference
+  prerequisites: [lp-multiplier, fourier-series]
+  mathlib: none

@@ -11,7 +11,7 @@ By rule 4 the change of scale in $\tau$ keeps the norm. The function $m$ is smoo
 :::
 
 ::: figure fig:hml-heat {fig=n13-hml-heat width=0.62}
-The modulus of $m = \xi_1^2 / (\xi_1^2 + i\xi_2)$: white is $0$, and the darkest gray is near $1$. The levels are parabolas. On the dashed parabola $\xi_2 = \xi_1^2$ the modulus is $\frac{1}{\sqrt2}$, and the derivative $\partial_1 m$ has the size $\frac{1}{\xi_1}$ and not $\frac{1}{|\xi|}$.
+The modulus of $m = \xi_1^2 / (\xi_1^2 + i\xi_2)$: white is near $0$, and the darkest shade is near $1$. The levels are parabolas. On the dashed parabola $\xi_2 = \xi_1^2$ the modulus is $\frac{1}{\sqrt2}$, and the derivative $\partial_1 m$ has the size $\frac{1}{\xi_1}$ and not $\frac{1}{|\xi|}$.
 :::
 
 But $\xi_1 \partial_1 m$ is bounded, because it is continuous outside $0$ and has the same invariance as $m$. So the change of $\xi_1$ by a factor $2$ gives a bounded change of $m$, and the same is true for $\xi_2$. We need a theorem that treats each variable on its own scale. The octaves of $|\xi|$ give way to dyadic rectangles (@fig:hml-octaves).

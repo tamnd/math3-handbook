@@ -5,9 +5,9 @@ title: "Computing"
 A computer can give a lower bound for a norm in $\mathcal{M}_p$: each function $f$ gives the quotient $\lVert T_m f \rVert_p / \lVert f \rVert_p$. The power method (@alg:hip-norm) finds functions with large quotients. We run it on a grid of the torus with $M^n$ points $x = \frac jM$, where the norm in $L^p$ is that of the mean over the grid. Let $D_p(y)$ be the function $u = c \, |y|^{p-2} y$ with $c > 0$ and $\lVert u \rVert_{p'} = 1$, for $y \ne 0$. It gives equality in Hölder's inequality.
 
 ::: algorithm alg:hml-lower-bound (Lower bound for a multiplier norm)
-1. input: an even integer $p \ge 2$, numbers $m(k)$ that are $0$ unless $|k_i| \le N$ for all $i$, a grid size $M > pN$, a start $x$ on the grid, and a number of steps
+1. input: an even integer $p \ge 2$, numbers $m(k)$ that are $0$ unless $|k_i| \le N$ for all $i$, a grid size $M > pN$, a start $x$ on the grid, and the count $s$ of the steps
 2. let $T$ be the operator on the grid that multiplies the discrete Fourier transform of $x$ by $m(k)$, $-\frac M2 \le k_i < \frac M2$, and let $T^*$ be the same with $\overline{m(k)}$
-3. in each step set $u = D_p(Tx)$ and then $x = D_{p'}(T^* u)$
+3. repeat $s$ times: set $u = D_p(Tx)$ and then $x = D_{p'}(T^* u)$
 4. let $D$ be the largest integer with $pD < M$, and let $P = \sum_k c_k e_k$ with the coefficients $c_k$ of the discrete transform of $x$ for $|k_i| \le D$
 5. return $\lVert TP \rVert_p / \lVert P \rVert_p$, computed on the grid
 :::
