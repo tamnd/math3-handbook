@@ -129,7 +129,7 @@ Giả sử bất đẳng thức đúng với $k - 1$ biến cố, và đặt $B 
 $$ P(B \cup A_k) = P(B) + P(A_k) - P(B \cap A_k) . $$
 Một kết quả nằm trong $B \cap A_k$ khi nó nằm trong $A_k$ và trong một $A_i$ nào đó với $i < k$. Vì vậy $B \cap A_k$ là hợp của các biến cố $A_i \cap A_k$ với $i = 1, \ldots, k - 1$, và theo @prop:mis-union
 $$ P(B \cap A_k) \leq \sum_{i=1}^{k-1} P(A_i \cap A_k) . $$
-Theo khẳng định cho $k - 1$ biến cố, $P(B) \geq \sum_{i=1}^{k-1} P(A_i) - \sum_{1 \leq i < j \leq k-1} P(A_i \cap A_j)$. Thay hai chặn này vào đẳng thức. Tổng của các cặp với $j \leq k - 1$ và tổng của các cặp với $j = k$ cùng nhau cho mọi cặp $i < j \leq k$. Vì vậy
+Theo khẳng định cho $k - 1$ biến cố, $P(B) \geq \sum_{i=1}^{k-1} P(A_i) - \sum_{1 \leq i < j \leq k-1} P(A_i \cap A_j)$. Thay hai cận này vào đẳng thức. Tổng của các cặp với $j \leq k - 1$ và tổng của các cặp với $j = k$ cùng nhau cho mọi cặp $i < j \leq k$. Vì vậy
 $$ P(A_1 \cup \cdots \cup A_k) \geq \sum_{i=1}^{k} P(A_i) - \sum_{1 \leq i < j \leq k} P(A_i \cap A_j) . $$
 Với $k = 3$, nguyên lý bao hàm và loại trừ cho ba tập hợp cho thấy hiệu của hai vế là $P(A_1 \cap A_2 \cap A_3) \geq 0$.
 :::

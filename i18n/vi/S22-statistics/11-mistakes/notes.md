@@ -16,7 +16,7 @@ Francis Galton tìm ra hiện tượng hồi quy về trung bình trong chiều 
 
 ## Đi tiếp đến đâu
 
-Nghịch lý Simpson là trường hợp đơn giản nhất của sự gây nhiễu. Phương pháp các trọng số bằng nhau trong @ex:mis-standard là khởi đầu của phép chuẩn hóa, dùng để so sánh tỉ lệ tử vong của các nước có dân số với độ tuổi khác nhau. Các khóa học sau xử lý sự gây nhiễu bằng hồi quy theo nhiều biến và bằng lý thuyết suy luận nhân quả. Chặn trên của hợp ở Mục 4 đúng với mọi biến cố, và lý thuyết xác suất dùng nó ở khắp nơi. Các tập dữ liệu lớn, như dữ liệu của di truyền học, dùng những cách hiệu chỉnh tốt hơn cho nhiều kiểm định. Chúng kiểm soát phần các phát hiện sai thay vì xác suất có một phát hiện sai bất kỳ.
+Nghịch lý Simpson là trường hợp đơn giản nhất của sự gây nhiễu. Phương pháp các trọng số bằng nhau trong @ex:mis-standard là khởi đầu của phép chuẩn hóa, dùng để so sánh tỉ lệ tử vong của các nước có dân số với độ tuổi khác nhau. Các khóa học sau xử lý sự gây nhiễu bằng hồi quy theo nhiều biến và bằng lý thuyết suy luận nhân quả. Cận trên của hợp ở Mục 4 đúng với mọi biến cố, và lý thuyết xác suất dùng nó ở khắp nơi. Các tập dữ liệu lớn, như dữ liệu của di truyền học, dùng những cách hiệu chỉnh tốt hơn cho nhiều kiểm định. Chúng kiểm soát phần các phát hiện sai thay vì xác suất có một phát hiện sai bất kỳ.
 
 ## Các sách khác
 

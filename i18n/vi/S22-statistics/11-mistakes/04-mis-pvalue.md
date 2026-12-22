@@ -49,9 +49,9 @@ Cách hiệu chỉnh đơn giản nhất dùng một mức nhỏ hơn cho mỗi 
 Để thực hiện $k$ kiểm định với một mức chung $\alpha$, **hiệu chỉnh Bonferroni** dùng mức $\frac{\alpha}{k}$ cho mỗi kiểm định. Một kết quả chỉ được gọi là có ý nghĩa nếu giá trị p của nó nhỏ hơn $\frac{\alpha}{k}$.
 :::
 
-Cách hiệu chỉnh này đúng cả khi các kiểm định không độc lập. Nó dựa trên chặn trên cho xác suất của một hợp.
+Cách hiệu chỉnh này đúng cả khi các kiểm định không độc lập. Nó dựa trên cận trên cho xác suất của một hợp.
 
-::: proposition prop:mis-union (Chặn trên của hợp)
+::: proposition prop:mis-union (Cận trên của hợp)
 Với các biến cố bất kỳ $A_1, \ldots, A_k$,
 $$ P(A_1 \cup \cdots \cup A_k) \leq P(A_1) + \cdots + P(A_k) . $$
 :::
