@@ -2,7 +2,7 @@
 
 The Heisenberg group with the metric dx^2 + dy^2 + (dz - (x dy - y dx)/2)^2. The geodesic from 0 with the velocity
 (a cos p, a sin p, c), a^2 + c^2 = 1, has the horizontal part a e^{i(p + ct)}, so x + iy = a e^{ip} (e^{ict} - 1)/(ic) and
-z = ct + a^2 (ct - sin ct)/(2c^2). (a) The surface of the geodesics with velocities (cos s, 0, sin s), for t <= 2.2, with
+z = ct + a^2 (ct - sin ct)/(2c^2). (a) The surface of the geodesics with velocities (cos s, 0, sin s), for t <= 2, with
 geodesics and circles. The dashed circle lies in the plane y = 0 of the first velocities. (b) The length of the circle of radius r divided by 2 pi r, for this surface and for the disc z = 0,
 where it is sqrt(1 + r^2/4), with the parabolas 1 - K r^2/6 for K = 1/4 and K = -3/4.
 
@@ -62,7 +62,7 @@ TWIST = [length(r, geo) / (2 * math.pi * r) for r in RS]
 DISC = [length(r, flat) / (2 * math.pi * r) for r in RS]
 assert all(abs(d - math.sqrt(1 + r * r / 4)) < 1e-8 for d, r in zip(DISC, RS))
 assert abs((1 - TWIST[0]) / 0.01 - 1 / 24) < 5e-4 and abs((1 - DISC[0]) / 0.01 + 1 / 8) < 5e-4
-R, VIEW = 2.2, (-62, 16)
+R, VIEW = 2.0, (-66, 16)
 az, el = (math.radians(v) for v in VIEW)
 EYE = np.array([math.cos(el) * math.cos(az), math.cos(el) * math.sin(az), math.sin(el)])
 SIDE = [np.cross(geo(s + 1e-4, t) - geo(s - 1e-4, t), geo(s, t + 1e-4) - geo(s, t - 1e-4)) @ EYE / t
@@ -81,7 +81,7 @@ def exp_surface(a, b):
     s.surface(P, color="light", edge=None, width=0.0, k=(0.2, 0.85))
     for u in np.linspace(0, 2 * math.pi, 25)[:-1]:
         s.curve([geo(u, t) for t in np.linspace(0, R, 13)], color="accent", width=0.6, bias=3)
-    for r in (0.55, 1.1, 1.65, 2.2):
+    for r in (0.5, 1.0, 1.5, 2.0):
         s.curve([geo(u, r) for u in np.linspace(0, 2 * math.pi, 73)], color="ink", width=0.7, bias=3)
     for u in np.linspace(0, 2 * math.pi, 61)[:-1]:
         s.curve([(R * math.cos(v), 0, R * math.sin(v)) for v in (u, u + 0.03, u + 0.06)], color="ink", width=0.6)
