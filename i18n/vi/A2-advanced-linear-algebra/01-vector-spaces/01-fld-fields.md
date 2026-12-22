@@ -1,7 +1,7 @@
 ---
 title: Trường
 source: content/A2-advanced-linear-algebra/01-vector-spaces/01-fld-fields.md
-source_hash: "84c083c2"
+source_hash: "65b2b072"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Chứng minh của @thm:fld-fp-field cũng cho cách tính nghịch đảo, và 
 4. | thay $(r_0, r_1)$ bằng $(r_1, r_0 - qr_1)$ và $(s_0, s_1)$ bằng $(s_1, s_0 - qs_1)$
 5. nếu $r_0 \neq 1$, báo rằng $a$ không có nghịch đảo
 6. trả về số dư của $s_0$ modulo $n$
+:::
+
+::: lean alg:fld-inverse-mod-p
 :::
 
 ```go file=examples/A2/field/field.go region=inverse
@@ -88,6 +91,9 @@ Trong $\mathbb{F}_2$ ta có $1 + 1 = 0$, và trong $\mathbb{F}_5$ ta có $1 + 1 
 **Đặc số** $\operatorname{char} F$ của một trường $F$ là số nguyên dương $m$ nhỏ nhất sao cho $m \cdot 1 = 0$. Nếu không có $m$ nào như vậy thì đặc số bằng 0.
 :::
 
+::: lean def:fld-characteristic
+:::
+
 Vậy $\operatorname{char} \mathbb{F}_p = p$, còn $\mathbb{Q}$, $\mathbb{R}$, $\mathbb{C}$, $\mathbb{Q}(\sqrt{2})$ và $\mathbb{Q}(x)$ có đặc số 0. Trường $\mathbb{F}_p(x)$ là vô hạn nhưng có đặc số $p$.
 
 ::: proposition prop:fld-char-prime (Đặc số bằng 0 hoặc là số nguyên tố)
@@ -96,6 +102,9 @@ Vậy $\operatorname{char} \mathbb{F}_p = p$, còn $\mathbb{Q}$, $\mathbb{R}$, $
 
 ::: proof
 Đặt $m = \operatorname{char} F > 0$. Khi đó $m \ge 2$, vì $1 \cdot 1 = 1 \neq 0$. Nếu $m = ab$ với $1 < a, b < m$ thì $(a \cdot 1)(b \cdot 1) = m \cdot 1 = 0$, theo luật phân phối. Tích của hai phần tử của một trường chỉ bằng không khi một trong hai phần tử bằng không, vì ta có thể nhân với nghịch đảo của phần tử kia. Vậy $a \cdot 1 = 0$ hoặc $b \cdot 1 = 0$, và cả hai đều mâu thuẫn với việc chọn $m$ là số nhỏ nhất. Vậy $m$ là số nguyên tố. Cuối cùng, $p \cdot a = (p \cdot 1)a = 0$.
+:::
+
+::: lean prop:fld-char-prime
 :::
 
 Trong đặc số 2, quy tắc $1 + 1 = 0$ cho $a + a = 0$ và $-a = a$ với mọi $a$, nên phép trừ trùng với phép cộng. Đó là lý do các mã của A1 có thể cộng và trừ các bit bằng một phép toán. Điều này cũng làm hỏng một số chứng minh có chia cho 2. Trên $\mathbb{R}$, mỗi ma trận là tổng của một ma trận đối xứng và một ma trận phản đối xứng, $A = \frac12(A + A^{\mathsf T}) + \frac12(A - A^{\mathsf T})$, nhưng trên $\mathbb{F}_2$ phân số $\frac12$ không tồn tại.
@@ -108,6 +117,9 @@ Các bội $m \cdot 1$ tạo thành phần nhỏ nhất của một trường. T
 
 ::: definition def:fld-prime-field (Trường nguyên tố)
 **Trường nguyên tố** của một trường $F$ là tập các thương $(m \cdot 1)(k \cdot 1)^{-1}$ với các số nguyên $m$, $k$ và $k \cdot 1 \neq 0$. Đó là trường con nhỏ nhất của $F$, và nó là một bản sao của $\mathbb{F}_p$ khi $\operatorname{char} F = p$ và là một bản sao của $\mathbb{Q}$ khi $\operatorname{char} F = 0$.
+:::
+
+::: lean def:fld-prime-field
 :::
 
 Mỗi trường con đều chứa 1, và do đó chứa mọi thương như trên; vì vậy trường nguyên tố là trường con nhỏ nhất. Như thế mọi trường đều chứa một bản sao của $\mathbb{F}_p$ hoặc của $\mathbb{Q}$, và @sec:fld-change-of-field dùng điều này để đếm số phần tử của một trường hữu hạn.

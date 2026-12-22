@@ -11,7 +11,6 @@ Phần lớn các bài toán hỏi giá trị lớn nhất hay nhỏ nhất có 
 ## Đường đi ninja
 
 ::: proposition prop:cons-japanese (IMO 2023, Bài 5)
-<!-- mhb:allow W003 the problem statement is quoted from the IMO -->
 Cho $n$ là một số nguyên dương. Một tam giác Nhật Bản gồm $1 + 2 + \dots + n$ hình tròn được xếp thành hình tam giác đều sao cho với mỗi $i = 1, 2, \dots, n$, hàng thứ $i$ chứa đúng $i$ hình tròn, trong đó đúng một hình tròn được tô màu đỏ. Một đường đi ninja trong một tam giác Nhật Bản là một dãy gồm $n$ hình tròn thu được bằng cách bắt đầu ở hàng trên cùng, rồi lặp lại việc đi từ một hình tròn đến một trong hai hình tròn ngay bên dưới nó và kết thúc ở hàng dưới cùng.
 
 Theo $n$, tìm $k$ lớn nhất sao cho trong mỗi tam giác Nhật Bản có một đường đi ninja chứa ít nhất $k$ hình tròn đỏ.

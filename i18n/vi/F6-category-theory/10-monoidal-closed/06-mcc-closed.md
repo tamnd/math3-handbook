@@ -1,7 +1,7 @@
 ---
 title: Phạm trù đóng
 source: content/F6-category-theory/10-monoidal-closed/06-mcc-closed.md
-source_hash: "a0ddfd4c"
+source_hash: "a5bb821d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \mathcal{C}(X \otimes A, Y) \cong \mathcal{C}(X, [A, Y]) , $$ {#eq:mcc-closed
 tự nhiên theo $X$ và $Y$. Vật $[A, Y]$ là **hom trong** của $A$ và $Y$. Đối đơn vị của phép liên hợp là phép thế giá trị $\operatorname{ev} \colon [A, Y] \otimes A \to Y$.
 :::
 
+::: lean def:mcc-closed
+:::
+
 Theo @thm:adj-unique, liên hợp phải là duy nhất sai khác một đẳng cấu duy nhất, nên tính đóng là một tính chất của phạm trù monoidal. Với một cấu xạ $u \colon A' \to A$, chuyển vị của $\operatorname{ev} \circ (1_{[A, Y]} \otimes u) \colon [A, Y] \otimes A' \to Y$ là một cấu xạ $[A, Y] \to [A', Y]$. Vậy hom trong là một hàm tử $\mathcal{C}^{\mathrm{op}} \times \mathcal{C} \to \mathcal{C}$, giống như hàm tử Hom. Mathlib thì đòi một liên hợp phải của $A \otimes -$. Trong một phạm trù monoidal đối xứng, phép bện chuyển dạng này thành dạng kia.
 
 ::: theorem thm:mcc-vect-closed (Không gian vectơ là đóng)
@@ -26,6 +29,9 @@ Cho $K$ là một trường. Phạm trù monoidal $(\mathsf{Vect}_K, \otimes, K)
 Theo tính chất phổ dụng của tích tensor (@thm:tp-universal), các ánh xạ tuyến tính $U \otimes V \to W$ tương ứng với các ánh xạ song tuyến tính $\beta \colon U \times V \to W$, qua $h \mapsto (u, v) \mapsto h(u \otimes v)$. Một ánh xạ $\beta$ là song tuyến tính đúng khi mỗi $\beta(u, -)$ là tuyến tính và $u \mapsto \beta(u, -)$ là một ánh xạ tuyến tính $U \to \operatorname{Hom}(V, W)$. Song ánh hợp thành là
 $$ \varphi(h)(u)(v) = h(u \otimes v) . $$
 Với các ánh xạ tuyến tính $a \colon U' \to U$ và $k \colon W \to W'$, cả $\varphi(k \circ h \circ (a \otimes 1_V))(u')(v)$ và $(k \circ \varphi(h)(a(u')))(v)$ đều bằng $k(h(a(u') \otimes v))$. Đây là @eq:adj-natural, nên $\varphi$ là một phép liên hợp. Đối đơn vị của nó là $\varphi^{-1}(1_{\operatorname{Hom}(V, W)})$, ánh xạ $f \otimes v \mapsto f(v)$.
+:::
+
+::: lean thm:mcc-vect-closed
 :::
 
 Cùng chứng minh đó áp dụng được cho các nhóm abel với $\operatorname{Hom}(A, B)$ và cho các môđun trên một vành giao hoán. @fig:mcc-evaluation biểu diễn phép thế giá trị cho $\mathbb{Q}^2$ dưới dạng một ma trận.
@@ -49,6 +55,9 @@ Một phạm trù $\mathcal{C}$ có các tích hữu hạn là một **phạm tr
 $$ \operatorname{ev} \circ (\hat{f} \times 1_A) = f . $$ {#eq:mcc-transpose}
 :::
 
+::: lean def:mcc-cartesian-closed
+:::
+
 Dạng tường minh là đối ngẫu của dạng mũi tên phổ dụng của phép liên hợp (@thm:adj-universal-arrows). Vậy một phạm trù đóng Descartes là một phạm trù monoidal đóng có tích tensor là tích.
 
 ::: theorem thm:mcc-set-ccc (Tập hợp là đóng Descartes)
@@ -57,6 +66,9 @@ Phạm trù $\mathsf{Set}$ là đóng Descartes, với $B^A$ là tập mọi án
 
 ::: proof
 Phần 1 của @prop:adj-exponential cho phép liên hợp $- \times A \dashv (-)^A$ qua $f \mapsto \hat{f}$, trong đó $\hat{f}(x)(a) = f(x, a)$. Theo @eq:adj-transpose, đối đơn vị của nó là chuyển vị của $1_{B^A}$, tức ánh xạ $(g, a) \mapsto g(a)$.
+:::
+
+::: lean thm:mcc-set-ccc
 :::
 
 @exr:mcc-prove-set-ccc kiểm tra @eq:mcc-transpose theo từng phần tử. Máy tính lưu một ánh xạ giữa các tập hữu hạn dưới dạng bảng các giá trị của nó, và thuật toán chuyển qua lại giữa hai bảng.
@@ -91,6 +103,9 @@ Cho $\mathcal{C}$ là một phạm trù nhỏ. Phạm trù các tiền bó trên
 
 ::: proof
 Với $x \in X(c)$, gọi $\tilde{x} \colon y(c) \to X$ là phép biến đổi tự nhiên với $\tilde{x}_c(1_c) = x$ (@thm:yon-lemma). Với $h \colon X \times F \to G$, đặt $\hat{h}_c(x) = h \circ (\tilde{x} \times 1_F)$. Với $g \colon X \to G^F$, đặt $\check{g}_c(x, s) = g_c(x)_c(1_c, s)$. Hai ánh xạ này là nghịch đảo của nhau, theo bổ đề Yoneda, và $\check{g} = \operatorname{ev} \circ (g \times 1_F)$. @exr:mcc-prove-presheaf kiểm tra các chi tiết.
+:::
+
+::: lean thm:mcc-presheaf-ccc
 :::
 
 Với $\mathcal{C}$ có một vật và một cấu xạ, ta lại được $\mathsf{Set}$. Với một nhóm $H$ xem như một phạm trù, một tiền bó là một tác động phải $x \mapsto x h$ của $H$ lên một tập. Quy tắc $h \cdot x = x h^{-1}$ biến nó thành một tác động trái, nên các tiền bó là các $H$-tập. Lũy thừa của hai $H$-tập là tập mọi ánh xạ giữa chúng, và $h$ tác động trên một ánh xạ $f$ bởi $x \mapsto h f(h^{-1} x)$.
@@ -129,6 +144,9 @@ Cho $A$ là một không gian Hausdorff compact địa phương. Khi đó $- \ti
 Đây là phần 2 của @prop:adj-exponential, vốn dựa trên G1, @thm:fsp-exponential-law. Đối đơn vị gửi $(g, a)$ đến $g(a)$, và nó liên tục theo G1, @thm:fsp-evaluation.
 :::
 
+::: lean prop:mcc-exponential-law
+:::
+
 Để có một phạm trù đóng Descartes các không gian, các nhà tôpô thay $\mathsf{Top}$ bằng các không gian sinh compact của @exr:lim-compactly-generated, với một tích được điều chỉnh.
 
 ## Tích phân phối đối với tổng
@@ -139,6 +157,9 @@ Cho $\mathcal{C}$ là một phạm trù đóng Descartes có các đối tích h
 
 ::: proof
 Hàm tử $- \times C$ là một liên hợp trái, nên nó bảo toàn đối tích và vật đầu (@thm:adj-preserves-limits). Vậy $(A + B) \times C$ cùng $i_1 \times 1_C$ và $i_2 \times 1_C$ là một đối tích của $A \times C$ và $B \times C$. Cấu xạ trong phát biểu so sánh hai đối tích, nên nó là một đẳng cấu.
+:::
+
+::: lean prop:mcc-distributive
 :::
 
 Trong một phạm trù có vật không $0$, vật cuối là $0$, nên $C \cong 0 \times C$, và $0 \times C$ sẽ là vật đầu. Vậy $\mathsf{Vect}_K$, $\mathsf{Ab}$ và $\mathsf{Grp}$ không đóng Descartes. Các không gian vectơ đóng đối với $\otimes$, nhưng không đóng đối với tích $\oplus$.

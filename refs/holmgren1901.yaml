@@ -1,0 +1,10 @@
+key: holmgren1901
+type: article
+authors: [Erik Holmgren]
+title: Über Systeme von linearen partiellen Differentialgleichungen
+journal: Öfversigt af Kongliga Vetenskaps-Akademiens Förhandlingar
+volume: 58
+year: 1901
+pages: 91-103
+open: false
+note: In German. Proves that the Cauchy problem for a linear system with analytic coefficients has at most one solution, analytic or not.

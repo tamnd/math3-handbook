@@ -58,7 +58,7 @@ The short roots of $G_2$ form a root system $A_2$, and so do the long roots. But
 
 ## The same picture from different algebras
 
-With the theorem we can compare root systems by counting. The roots of $\mathfrak{so}_5$ and of $\mathfrak{sp}_4$ both form a root system of rank $2$ with eight roots. So they are isomorphic, without any choice of a map. Chapter 9 states the theorem that two semisimple algebras with isomorphic root systems are isomorphic, and it sketches the proof.
+With the theorem we can compare root systems by counting. The roots of $\mathfrak{so}_5$ and of $\mathfrak{sp}_4$ both form a root system of rank $2$ with eight roots. So they are isomorphic, without any choice of a map. Chapter 9 shows that two semisimple algebras over $\mathbb{C}$ with isomorphic root systems are isomorphic. The proof there uses Serre's theorem, which Chapter 9 states without proof.
 
 The dual of a root system of rank $2$ has the same number of roots. So each of the four is isomorphic to its dual. In $B_2$ and $G_2$ the long roots have the short coroots.
 

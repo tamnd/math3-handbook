@@ -8901,6 +8901,233 @@
   home: N8/08-tempered-distributions/07-tdis-sobolev
   prerequisites: [fourier-transform-distribution, lp-space, hilbert-space]
   mathlib: TemperedDistribution.MemSobolev
+# N9 Partial Differential Equations, Chapter 3
+- id: spherical-mean
+  term:
+    en: spherical mean
+    vi: trung bình cầu
+  forms:
+    en: [spherical means]
+    vi: [các trung bình cầu]
+  home: N9/03-laplace-equation/02-plp-mean-values
+  prerequisites: [continuous-map, lebesgue-measure]
+  mathlib: none
+- id: strong-maximum-principle-harmonic
+  term:
+    en: strong maximum principle for harmonic functions
+    vi: nguyên lý cực đại mạnh cho hàm điều hòa
+  home: N9/03-laplace-equation/03-plp-maximum
+  prerequisites: [harmonic-function, spherical-mean]
+  mathlib: none
+- id: hopf-boundary-lemma
+  term:
+    en: Hopf's boundary point lemma
+    vi: bổ đề điểm biên của Hopf
+  forms:
+    en: [Hopf's lemma]
+    vi: [bổ đề Hopf]
+  home: N9/03-laplace-equation/04-plp-hopf
+  prerequisites: [harmonic-function]
+  mathlib: none
+- id: neumann-problem-laplace
+  term:
+    en: Neumann problem for the Laplace equation
+    vi: bài toán Neumann cho phương trình Laplace
+  forms:
+    en: [Neumann problem]
+    vi: [bài toán Neumann]
+  home: N9/03-laplace-equation/04-plp-hopf
+  prerequisites: [harmonic-function, hopf-boundary-lemma]
+  mathlib: none
+- id: weyl-lemma-laplacian
+  term:
+    en: Weyl's lemma for the Laplacian
+    vi: bổ đề Weyl cho toán tử Laplace
+  home: N9/03-laplace-equation/07-plp-weyl
+  prerequisites: [harmonic-function, spherical-mean, mollifier, locally-integrable-function]
+  mathlib: none
+- id: subharmonic-function
+  term:
+    en: subharmonic function
+    vi: hàm điều hòa dưới
+  forms:
+    en: [subharmonic functions, subharmonic]
+    vi: [các hàm điều hòa dưới, điều hòa dưới]
+  home: N9/03-laplace-equation/08-plp-subharmonic
+  prerequisites: [spherical-mean, harmonic-function]
+  mathlib: none
+- id: harmonic-lift
+  term:
+    en: harmonic lift
+    vi: nâng điều hòa
+  forms:
+    en: [harmonic lifts]
+    vi: [các nâng điều hòa]
+  home: N9/03-laplace-equation/08-plp-subharmonic
+  prerequisites: [subharmonic-function, dirichlet-problem]
+  mathlib: none
+- id: transport-equation
+  term:
+    en: transport equation
+    vi: phương trình vận tải
+  forms:
+    en: [transport equations]
+    vi: [các phương trình vận tải]
+  home: N9/02-transport-characteristics/01-pfo-opening
+  prerequisites: [directional-derivative, vector-field]
+  mathlib: none
+- id: characteristic-curve-pde
+  term:
+    en: characteristic curve
+    vi: đường cong đặc trưng
+  forms:
+    en: [characteristic curves]
+    vi: [các đường cong đặc trưng]
+  home: N9/02-transport-characteristics/02-pfo-flow
+  prerequisites: [transport-equation, vector-field]
+  mathlib: none
+- id: method-of-characteristics
+  term:
+    en: method of characteristics
+    vi: phương pháp đường đặc trưng
+  home: N9/02-transport-characteristics/02-pfo-flow
+  prerequisites: [characteristic-curve-pde, ode-flow]
+  mathlib: none
+- id: noncharacteristic-data
+  term:
+    en: noncharacteristic
+    vi: không đặc trưng
+  forms:
+    en: [noncharacteristic data]
+    vi: [dữ kiện không đặc trưng]
+  home: N9/02-transport-characteristics/03-pfo-quasilinear
+  prerequisites: [characteristic-curve-pde]
+  mathlib: none
+- id: gradient-catastrophe
+  term:
+    en: gradient catastrophe
+    vi: thảm họa gradient
+  forms:
+    en: [gradient catastrophes]
+    vi: [các thảm họa gradient]
+  home: N9/02-transport-characteristics/04-pfo-breaking
+  prerequisites: [method-of-characteristics]
+  mathlib: none
+- id: courant-number
+  term:
+    en: Courant number
+    vi: số Courant
+  forms:
+    en: [Courant numbers]
+    vi: [các số Courant]
+  home: N9/02-transport-characteristics/08-pfo-upwind
+  prerequisites: [transport-equation]
+  mathlib: none
+- id: upwind-scheme
+  term:
+    en: upwind scheme
+    vi: sơ đồ ngược dòng
+  forms:
+    en: [upwind schemes]
+    vi: [các sơ đồ ngược dòng]
+  home: N9/02-transport-characteristics/08-pfo-upwind
+  prerequisites: [transport-equation, courant-number]
+  mathlib: none
+# N9 Partial Differential Equations, Chapter 1
+- id: order-of-pde
+  term:
+    en: order of a partial differential equation
+    vi: cấp của phương trình đạo hàm riêng
+  home: N9/01-examples-classification/01-pcl-opening
+  prerequisites: [partial-derivative, multi-index]
+  mathlib: none
+- id: quasilinear-pde
+  term:
+    en: quasilinear equation
+    vi: phương trình tựa tuyến tính
+  forms:
+    en: [quasilinear equations]
+    vi: [các phương trình tựa tuyến tính]
+  home: N9/01-examples-classification/01-pcl-opening
+  prerequisites: [order-of-pde]
+  mathlib: none
+- id: elliptic-pde
+  term:
+    en: elliptic equation
+    vi: phương trình elliptic
+  forms:
+    en: [elliptic equations]
+    vi: [các phương trình elliptic]
+  home: N9/01-examples-classification/03-pcl-two-variables
+  prerequisites: [order-of-pde, quadratic-form]
+  mathlib: none
+- id: parabolic-pde
+  term:
+    en: parabolic equation
+    vi: phương trình parabolic
+  forms:
+    en: [parabolic equations]
+    vi: [các phương trình parabolic]
+  home: N9/01-examples-classification/03-pcl-two-variables
+  prerequisites: [order-of-pde, quadratic-form]
+  mathlib: none
+- id: hyperbolic-pde
+  term:
+    en: hyperbolic equation
+    vi: phương trình hyperbolic
+  forms:
+    en: [hyperbolic equations]
+    vi: [các phương trình hyperbolic]
+  home: N9/01-examples-classification/03-pcl-two-variables
+  prerequisites: [order-of-pde, quadratic-form]
+  mathlib: none
+- id: principal-symbol
+  term:
+    en: principal symbol
+    vi: ký hiệu chính
+  forms:
+    en: [principal symbols]
+    vi: [các ký hiệu chính]
+  home: N9/01-examples-classification/04-pcl-principal-symbol
+  prerequisites: [order-of-pde, multi-index]
+  mathlib: none
+- id: characteristic-surface
+  term:
+    en: characteristic surface
+    vi: mặt đặc trưng
+  forms:
+    en: [characteristic surfaces]
+    vi: [các mặt đặc trưng]
+  home: N9/01-examples-classification/04-pcl-principal-symbol
+  prerequisites: [principal-symbol]
+  mathlib: none
+- id: cauchy-problem
+  term:
+    en: Cauchy problem
+    vi: bài toán Cauchy
+  forms:
+    en: [Cauchy problems]
+    vi: [các bài toán Cauchy]
+  home: N9/01-examples-classification/05-pcl-well-posed
+  prerequisites: [order-of-pde, initial-value-problem]
+  mathlib: none
+- id: well-posed-problem
+  term:
+    en: well-posed problem
+    vi: bài toán đặt đúng
+  forms:
+    en: [well-posed problems]
+    vi: [các bài toán đặt đúng]
+  home: N9/01-examples-classification/05-pcl-well-posed
+  prerequisites: [cauchy-problem, metric-space]
+  mathlib: none
+- id: cauchy-kovalevskaya-theorem
+  term:
+    en: Cauchy-Kovalevskaya theorem
+    vi: định lý Cauchy-Kovalevskaya
+  home: N9/01-examples-classification/06-pcl-kovalevskaya
+  prerequisites: [cauchy-problem, characteristic-surface, holomorphic-function]
+  mathlib: none
 - id: lca-group
   term:
     en: locally compact abelian group

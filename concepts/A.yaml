@@ -6215,6 +6215,92 @@
     vi: tính không so sánh được
   home: A7/05-integral-extensions/04-intx-going-up
   prerequisites: [lying-over]
+- id: valuation-ring
+  term:
+    en: valuation ring
+    vi: vành định giá
+  forms:
+    en: [valuation rings]
+    vi: [các vành định giá]
+  home: A7/10-valuations-dedekind/02-dede-valuation
+  prerequisites: [field-of-fractions, local-ring]
+  mathlib: ValuationRing
+- id: value-group
+  term:
+    en: value group
+    vi: nhóm giá trị
+  forms:
+    en: [value groups]
+    vi: [các nhóm giá trị]
+  home: A7/10-valuations-dedekind/02-dede-valuation
+  prerequisites: [valuation-ring]
+- id: discrete-valuation
+  term:
+    en: discrete valuation
+    vi: định giá rời rạc
+  forms:
+    en: [discrete valuations]
+    vi: [các định giá rời rạc]
+  home: A7/10-valuations-dedekind/02-dede-valuation
+  prerequisites: [value-group]
+- id: discrete-valuation-ring
+  term:
+    en: discrete valuation ring
+    vi: vành định giá rời rạc
+  forms:
+    en: [DVR, DVRs, discrete valuation rings]
+    vi: [DVR, các vành định giá rời rạc]
+  home: A7/10-valuations-dedekind/03-dede-dvr
+  prerequisites: [discrete-valuation, valuation-ring]
+  mathlib: IsDiscreteValuationRing
+- id: uniformizer
+  term:
+    en: uniformizer
+    vi: phần tử đơn trị hóa
+  forms:
+    en: [uniformizing parameter, uniformizers]
+    vi: [tham số đơn trị hóa, các phần tử đơn trị hóa]
+  home: A7/10-valuations-dedekind/03-dede-dvr
+  prerequisites: [discrete-valuation-ring]
+- id: dedekind-domain
+  term:
+    en: Dedekind domain
+    vi: miền Dedekind
+  forms:
+    en: [Dedekind domains]
+    vi: [các miền Dedekind]
+  home: A7/10-valuations-dedekind/04-dede-dedekind
+  prerequisites: [noetherian-ring, integrally-closed-domain, krull-dimension]
+  mathlib: IsDedekindDomain
+- id: fractional-ideal
+  term:
+    en: fractional ideal
+    vi: iđêan phân
+  forms:
+    en: [fractional ideals]
+    vi: [các iđêan phân]
+  home: A7/10-valuations-dedekind/05-dede-fractional
+  prerequisites: [field-of-fractions, ideal]
+  mathlib: FractionalIdeal
+- id: invertible-ideal
+  term:
+    en: invertible ideal
+    vi: iđêan khả nghịch
+  forms:
+    en: [invertible ideals, invertible fractional ideal]
+    vi: [các iđêan khả nghịch, iđêan phân khả nghịch]
+  home: A7/10-valuations-dedekind/05-dede-fractional
+  prerequisites: [fractional-ideal, projective-module]
+- id: ideal-class-group
+  term:
+    en: ideal class group
+    vi: nhóm lớp iđêan
+  forms:
+    en: [class group of a Dedekind domain, ideal class groups]
+    vi: [nhóm lớp của một miền Dedekind, các nhóm lớp iđêan]
+  home: A7/10-valuations-dedekind/06-dede-class-group
+  prerequisites: [dedekind-domain, fractional-ideal, quotient-group]
+  mathlib: ClassGroup
 
 # A7 Commutative Algebra, Chapter 6: Hilbert's Nullstellensatz.
 - id: affine-algebra
@@ -6666,79 +6752,194 @@
 - id: root-system
   term:
     en: root system
+    vi: hệ nghiệm
   forms:
     en: [root systems]
+    vi: [các hệ nghiệm]
   home: A9/07-root-systems/02-rsys-axioms
   prerequisites: [inner-product, householder-reflection]
   mathlib: RootPairing.IsRootSystem
 - id: root-system-rank
   term:
     en: rank of a root system
+    vi: hạng của hệ nghiệm
   forms:
     en: [rank of the root system, ranks of root systems]
+    vi: [hạng của các hệ nghiệm, hạng của một hệ nghiệm]
   home: A9/07-root-systems/02-rsys-axioms
   prerequisites: [root-system, dimension]
 - id: dual-root-system
   term:
     en: dual root system
+    vi: hệ nghiệm đối ngẫu
   forms:
     en: [dual root systems, dual of a root system]
+    vi: [các hệ nghiệm đối ngẫu, đối ngẫu của một hệ nghiệm]
   home: A9/07-root-systems/02-rsys-axioms
   prerequisites: [root-system, coroot]
   mathlib: RootPairing.flip
 - id: root-system-base
   term:
     en: base of a root system
+    vi: cơ sở của hệ nghiệm
   forms:
     en: [base of the root system, bases of a root system]
+    vi: [cơ sở nghiệm, các cơ sở nghiệm]
   home: A9/07-root-systems/05-rsys-bases
   prerequisites: [root-system, basis]
   mathlib: RootPairing.Base
 - id: simple-root
   term:
     en: simple root
+    vi: nghiệm đơn
   forms:
     en: [simple roots]
+    vi: [các nghiệm đơn]
   home: A9/07-root-systems/05-rsys-bases
   prerequisites: [root-system-base]
 - id: positive-root
   term:
     en: positive root
+    vi: nghiệm dương
   forms:
     en: [positive roots, negative root, negative roots]
+    vi: [các nghiệm dương, nghiệm âm, các nghiệm âm]
   home: A9/07-root-systems/05-rsys-bases
   prerequisites: [root-system-base]
   mathlib: RootPairing.Base.IsPos
 - id: weyl-chamber
   term:
     en: Weyl chamber
+    vi: buồng Weyl
   forms:
     en: [Weyl chambers, fundamental chamber]
+    vi: [các buồng Weyl, buồng cơ bản]
   home: A9/07-root-systems/06-rsys-chambers
   prerequisites: [root-system, root-system-base, equivalence-relation]
 - id: root-height
   term:
     en: height of a root
+    vi: chiều cao của nghiệm
   forms:
     en: [height of the root, heights of the roots]
+    vi: [chiều cao của các nghiệm, chiều cao của một nghiệm]
   home: A9/07-root-systems/07-rsys-heights
   prerequisites: [root-system-base, positive-root]
   mathlib: RootPairing.Base.height
 - id: root-lattice
   term:
     en: root lattice
+    vi: dàn nghiệm
   forms:
     en: [root lattices]
+    vi: [các dàn nghiệm]
   home: A9/07-root-systems/07-rsys-heights
   prerequisites: [root-system-base]
 - id: irreducible-root-system
   term:
     en: irreducible root system
+    vi: hệ nghiệm bất khả quy
   forms:
     en: [irreducible root systems]
+    vi: [các hệ nghiệm bất khả quy]
   home: A9/07-root-systems/08-rsys-irreducible
   prerequisites: [root-system]
   mathlib: RootPairing.IsIrreducible
+- id: weyl-group
+  term:
+    en: Weyl group
+  forms:
+    en: [Weyl groups]
+  home: A9/08-weyl-group/02-wgrp-definition
+  prerequisites: [root-system]
+  mathlib: RootPairing.weylGroup
+- id: simple-reflection
+  term:
+    en: simple reflection
+  forms:
+    en: [simple reflections]
+  home: A9/08-weyl-group/03-wgrp-simple
+  prerequisites: [weyl-group, root-system-base]
+- id: weyl-group-length
+  term:
+    en: length in the Weyl group
+  home: A9/08-weyl-group/04-wgrp-length
+  prerequisites: [simple-reflection]
+- id: longest-element
+  term:
+    en: longest element of the Weyl group
+  home: A9/08-weyl-group/06-wgrp-longest
+  prerequisites: [weyl-group-length]
+- id: root-system-coxeter-number
+  term:
+    en: Coxeter number of a root system
+  home: A9/08-weyl-group/08-wgrp-orders
+  prerequisites: [simple-reflection, irreducible-root-system]
+# A9 Lie Algebras, Chapter 9: Dynkin diagrams and the classification.
+- id: cartan-matrix
+  term:
+    en: Cartan matrix
+  forms:
+    en: [Cartan matrices, Cartan matrix of a root system]
+  home: A9/09-dynkin-classification/02-dynk-cartan-matrix
+  prerequisites: [root-system-base, simple-root]
+  mathlib: RootPairing.Base.cartanMatrix
+- id: coxeter-graph
+  term:
+    en: Coxeter graph
+  forms:
+    en: [Coxeter graphs]
+  home: A9/09-dynkin-classification/03-dynk-diagrams
+  prerequisites: [cartan-matrix]
+- id: dynkin-diagram
+  term:
+    en: Dynkin diagram
+  forms:
+    en: [Dynkin diagrams]
+  home: A9/09-dynkin-classification/03-dynk-diagrams
+  prerequisites: [cartan-matrix, coxeter-graph]
+- id: admissible-set
+  term:
+    en: admissible set
+  forms:
+    en: [admissible sets, admissible sets of vectors]
+  home: A9/09-dynkin-classification/04-dynk-admissible
+  prerequisites: [coxeter-graph, inner-product]
+- id: highest-root
+  term:
+    en: highest root
+  forms:
+    en: [highest roots]
+  home: A9/09-dynkin-classification/06-dynk-construction
+  prerequisites: [irreducible-root-system, root-height]
+- id: serre-relations
+  term:
+    en: Serre relations
+  forms:
+    en: [Serre relation]
+  home: A9/09-dynkin-classification/07-dynk-isomorphism
+  prerequisites: [cartan-matrix, lie-algebra-over-field]
+- id: serre-theorem-lie
+  term:
+    en: Serre's theorem on generators and relations
+  forms:
+    en: [Serre's theorem on semisimple Lie algebras]
+  home: A9/09-dynkin-classification/07-dynk-isomorphism
+  prerequisites: [serre-relations, semisimple-lie-algebra]
+- id: exceptional-lie-algebra
+  term:
+    en: exceptional Lie algebra
+  forms:
+    en: [exceptional Lie algebras]
+  home: A9/09-dynkin-classification/08-dynk-classification
+  prerequisites: [simple-lie-algebra, dynkin-diagram]
+- id: classification-simple-lie
+  term:
+    en: classification of simple Lie algebras
+  forms:
+    en: [classification of the simple Lie algebras]
+  home: A9/09-dynkin-classification/08-dynk-classification
+  prerequisites: [simple-lie-algebra, dynkin-diagram, serre-theorem-lie]
 # A9 Lie Algebras, Chapter 10: the universal enveloping algebra and the PBW theorem.
 - id: universal-enveloping-algebra
   term:
@@ -6796,3 +6997,130 @@
   home: A9/10-enveloping-pbw/06-pbw-free
   prerequisites: [lie-algebra-over-field, free-algebra]
   mathlib: FreeLieAlgebra
+# A9 Lie Algebras, Chapter 11: highest weight modules.
+- id: weight-lattice
+  term:
+    en: weight lattice
+    vi: dàn trọng
+  forms:
+    en: [weight lattices]
+    vi: [các dàn trọng]
+  home: A9/11-highest-weight-modules/02-hwm-weights
+  prerequisites: [weight-of-module, coroot, root-lattice]
+- id: fundamental-weight
+  term:
+    en: fundamental weight
+    vi: trọng cơ bản
+  forms:
+    en: [fundamental weights]
+    vi: [các trọng cơ bản]
+  home: A9/11-highest-weight-modules/02-hwm-weights
+  prerequisites: [weight-lattice, root-system-base]
+- id: dominant-weight
+  term:
+    en: dominant weight
+    vi: trọng trội
+  forms:
+    en: [dominant weights, dominant integral weight, dominant integral weights]
+    vi: [các trọng trội]
+  home: A9/11-highest-weight-modules/02-hwm-weights
+  prerequisites: [weight-lattice, fundamental-weight, weyl-chamber]
+- id: highest-weight-vector
+  term:
+    en: highest weight vector
+    vi: vectơ trọng cao nhất
+  forms:
+    en: [highest weight vectors, maximal vector, maximal vectors]
+    vi: [các vectơ trọng cao nhất]
+  home: A9/11-highest-weight-modules/03-hwm-highest
+  prerequisites: [weight-space, root-space]
+- id: highest-weight-module
+  term:
+    en: highest weight module
+    vi: môđun trọng cao nhất
+  forms:
+    en: [highest weight modules]
+    vi: [các môđun trọng cao nhất]
+  home: A9/11-highest-weight-modules/03-hwm-highest
+  prerequisites: [highest-weight-vector, universal-enveloping-algebra]
+- id: verma-module
+  term:
+    en: Verma module
+    vi: môđun Verma
+  forms:
+    en: [Verma modules]
+    vi: [các môđun Verma]
+  home: A9/11-highest-weight-modules/04-hwm-verma
+  prerequisites: [highest-weight-module, extension-of-scalars, pbw-theorem]
+- id: kostant-partition-function
+  term:
+    en: Kostant partition function
+    vi: hàm phân hoạch Kostant
+  forms:
+    en: [Kostant partition functions]
+    vi: [các hàm phân hoạch Kostant]
+  home: A9/11-highest-weight-modules/04-hwm-verma
+  prerequisites: [lie-algebra-root, verma-module]
+- id: formal-character
+  term:
+    en: formal character
+    vi: đặc trưng hình thức
+  forms:
+    en: [formal characters]
+    vi: [các đặc trưng hình thức]
+  home: A9/12-weyl-character-formula/02-wchf-characters
+  prerequisites: [highest-weight-module]
+- id: weyl-vector
+  term:
+    en: Weyl vector
+    vi: vectơ Weyl
+  forms:
+    en: [Weyl vectors]
+    vi: [các vectơ Weyl]
+  home: A9/12-weyl-character-formula/03-wchf-denominator
+  prerequisites: [weight-lattice, weyl-group]
+- id: weyl-denominator
+  term:
+    en: Weyl denominator
+    vi: mẫu thức Weyl
+  forms:
+    en: [denominator identity]
+    vi: [đồng nhất thức mẫu thức]
+  home: A9/12-weyl-character-formula/03-wchf-denominator
+  prerequisites: [weyl-vector, formal-character]
+- id: infinitesimal-character
+  term:
+    en: infinitesimal character
+    vi: đặc trưng vô cùng bé
+  forms:
+    en: [infinitesimal characters]
+    vi: [các đặc trưng vô cùng bé]
+  home: A9/12-weyl-character-formula/04-wchf-infinitesimal
+  prerequisites: [verma-module]
+- id: harish-chandra-theorem
+  term:
+    en: "Harish-Chandra's theorem"
+    vi: định lý Harish-Chandra
+  home: A9/12-weyl-character-formula/04-wchf-infinitesimal
+  prerequisites: [infinitesimal-character, weyl-vector]
+- id: freudenthal-formula
+  term:
+    en: "Freudenthal's formula"
+    vi: công thức Freudenthal
+  forms:
+    en: [Freudenthal multiplicity formula]
+    vi: [công thức bội Freudenthal]
+  home: A9/12-weyl-character-formula/05-wchf-freudenthal
+  prerequisites: [weyl-vector, casimir-element]
+- id: weyl-character-formula
+  term:
+    en: Weyl character formula
+    vi: công thức đặc trưng Weyl
+  home: A9/12-weyl-character-formula/06-wchf-character-formula
+  prerequisites: [weyl-denominator, formal-character, verma-module]
+- id: weyl-dimension-formula
+  term:
+    en: Weyl dimension formula
+    vi: công thức số chiều Weyl
+  home: A9/12-weyl-character-formula/07-wchf-dimension
+  prerequisites: [weyl-character-formula]

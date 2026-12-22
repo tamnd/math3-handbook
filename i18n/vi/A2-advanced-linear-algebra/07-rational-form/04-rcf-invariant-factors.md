@@ -1,7 +1,7 @@
 ---
 title: Nhân tử bất biến và sự đồng dạng
 source: content/A2-advanced-linear-algebra/07-rational-form/04-rcf-invariant-factors.md
-source_hash: "3364dca5"
+source_hash: "950c3f97"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:rcf-invariant-factors (Nhân tử bất biến)
 Cho $A$ là một ma trận cỡ $n \times n$ trên $F$, và cho $\operatorname{diag}(1, \dots, 1, d_1, \dots, d_s)$ là dạng Smith của $xI - A$, với $\deg d_i \geq 1$. Các đa thức $d_1 \mid d_2 \mid \dots \mid d_s$ là **các nhân tử bất biến** của $A$. Các nhân tử bất biến của một toán tử $T$ là các nhân tử bất biến của ma trận của nó trong một cơ sở bất kỳ.
+:::
+
+::: lean def:rcf-invariant-factors
 :::
 
 Câu cuối cần mệnh đề sau: một phép đổi cơ sở không làm thay đổi chúng. Vì $\det P$ và $\det Q$ trong $P(xI - A)Q$ là các hằng số khác không, và các $d_i$ chuẩn hóa,

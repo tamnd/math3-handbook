@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A2-advanced-linear-algebra/10-forms/exercises.md
-source_hash: "fcb60f4e"
+source_hash: "a659f328"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ Tìm ký số của các dạng Hermite trên $\mathbb{C}^2$ có ma trận $\beg
 Cho $B$ là một dạng đối xứng hay thay phiên không suy biến trên một không gian $V$ hữu hạn chiều, và cho $W$ là một không gian con. Chứng minh rằng $\dim W + \dim W^\perp = \dim V$ và $(W^\perp)^\perp = W$. Chứng tỏ rằng $V = W \oplus W^\perp$ đúng khi $B$ thu hẹp trên $W$ không suy biến.
 :::
 
+::: lean exr:form-perp-dim
+:::
+
 ::: exercise exr:form-quadratic-polynomial {level=2}
 Chứng minh rằng một ánh xạ $Q : F^n \to F$ là một dạng toàn phương theo nghĩa của @def:form-quadratic-field đúng khi $Q(x) = \sum_{i \le j} c_{ij}x_ix_j$ với các số $c_{ij}$ nào đó trong $F$. Chứng minh của bạn cũng phải đúng trong đặc số 2. Biểu diễn $c_{ij}$ qua $Q$ và $B_Q$.
 :::
@@ -68,6 +71,9 @@ Cho $A$ là một ma trận đối xứng thực $n \times n$ với $\det A \neq
 
 ::: exercise exr:form-odd-skew {level=3 lean=true}
 Cho $F$ là một trường với $1 + 1 \neq 0$, và cho $A$ là một ma trận $n \times n$ trên $F$ với $A^{\mathsf T} = -A$ và $n$ lẻ. Chứng minh rằng $\det A = 0$ mà không dùng @thm:form-symplectic-basis. Chỉ ra rằng khẳng định này không đúng trên $\mathbb{F}_2$, và giải thích vì sao @thm:form-symplectic-basis vẫn cho $\det A = 0$ ở đó với $A$ thay phiên.
+:::
+
+::: lean exr:form-odd-skew
 :::
 
 ::: exercise exr:form-trace-signature {level=3}

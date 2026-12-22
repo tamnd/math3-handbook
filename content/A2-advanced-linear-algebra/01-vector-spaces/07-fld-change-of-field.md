@@ -10,6 +10,9 @@ A space over $\mathbb{C}$ is also a space over $\mathbb{R}$: we stop using the c
 Let $F$ be a subfield of $K$, and let $V$ be a space over $K$. The same set $V$, with the same addition and with the multiples $cv$ only for $c$ in $F$, is a space over $F$. Passing from the $K$-space to this $F$-space is the **restriction of scalars**.
 :::
 
+::: lean def:fld-restriction-of-scalars
+:::
+
 The rules of a space for scalars in $F$ are among the rules for scalars in $K$, so nothing needs proof. A subspace over $K$ is a subspace over $F$, and a $K$-linear map is $F$-linear. The converse fails: there are more $F$-subspaces and more $F$-linear maps.
 
 ::: example ex:fld-c-over-r (The complex numbers as a real plane)
@@ -30,6 +33,9 @@ The same works for $\mathbb{C}^n$. If $e_1, \dots, e_n$ is a basis over $\mathbb
 
 ::: definition def:fld-extension-degree (Degree of a field extension)
 Let $F$ be a subfield of $K$. The **degree of the extension** is $[K : F] = \dim_F K$, the dimension of $K$ as a space over $F$. The extension is finite when its degree is finite.
+:::
+
+::: lean def:fld-extension-degree
 :::
 
 So $[\mathbb{C} : \mathbb{R}] = 2$, $[\mathbb{Q}(\sqrt{2}) : \mathbb{Q}] = 2$, and $[\mathbb{R} : \mathbb{Q}]$ is infinite by @prop:fld-r-over-q. The next theorem is the reason for the word "tower".
@@ -68,6 +74,9 @@ A finite field $F$ has $p^n$ elements, where $p = \operatorname{char} F$ is a pr
 
 ::: proof
 If the characteristic were 0, the multiples $m \cdot 1$ for $m = 1, 2, 3, \dots$ would all be different, and $F$ would be infinite. So the characteristic is a prime $p$ by @prop:fld-char-prime, and the prime field of $F$ is a copy of $\mathbb{F}_p$ (@def:fld-prime-field). Restrict the scalars of $F$ to that copy of $\mathbb{F}_p$. Then $F$ is a space over $\mathbb{F}_p$. It is finite, so it has a finite basis $a_1, \dots, a_n$, and its elements are the combinations $c_1a_1 + \dots + c_na_n$ with $c_i$ in $\mathbb{F}_p$, each obtained once. There are $p^n$ such combinations.
+:::
+
+::: lean prop:fld-finite-field-size
 :::
 
 So no field has 6 or 10 elements. A field with 4 elements exists, but it is not $\mathbb{Z}/4\mathbb{Z}$. @exr:fld-four-elements builds it as the set $\{0, 1, a, a + 1\}$ with $a^2 = a + 1$. In fact there is a field with $p^n$ elements for every prime $p$ and every $n \ge 1$, and it is unique up to isomorphism. The proof needs polynomials; A4 Rings gives it, and so does [@lidl1997, Chapter 2]. Over such a field $\mathbb{F}_q$ the count of @prop:fld-count-subspaces holds as stated, since its proof used only the number $q$ of elements.

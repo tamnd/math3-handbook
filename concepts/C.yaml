@@ -4592,6 +4592,7 @@
     vi: con quay nặng
   forms:
     en: [heavy tops, Lagrange top, Lagrange tops]
+    vi: [các con quay nặng, con quay Lagrange, các con quay Lagrange]
   home: C8/06-rigid-bodies/07-rigb-top
   prerequisites: [rigid-body, principal-moments-of-inertia]
 - id: phase-space
@@ -4966,3 +4967,67 @@
     en: [semantically secure]
   home: C9/01-security-definitions/06-secd-reductions
   prerequisites: [security-reduction, efficient-adversary, negligible-function]
+- id: averaging-principle
+  term:
+    en: averaging principle
+    vi: nguyên lý trung bình hóa
+  forms:
+    en: [principle of averaging]
+  home: C8/11-perturbation-kam/02-kam-averaging
+  prerequisites: [action-angle-variables, frequency-map]
+- id: adiabatic-invariant
+  term:
+    en: adiabatic invariant
+    vi: bất biến đoạn nhiệt
+  forms:
+    en: [adiabatic invariants]
+    vi: [các bất biến đoạn nhiệt]
+  home: C8/11-perturbation-kam/03-kam-adiabatic
+  prerequisites: [action-angle-variables, averaging-principle]
+- id: small-divisors
+  term:
+    en: small divisors
+    vi: mẫu số nhỏ
+  forms:
+    en: [small denominators]
+    vi: [các mẫu số nhỏ]
+  home: C8/11-perturbation-kam/04-kam-small-divisors
+  prerequisites: [quasi-periodic-motion, resonant-torus]
+- id: diophantine-condition
+  term:
+    en: Diophantine condition
+    vi: điều kiện Diophantus
+  forms:
+    en: [Diophantine conditions]
+  home: C8/11-perturbation-kam/04-kam-small-divisors
+  prerequisites: [small-divisors]
+- id: lindstedt-series
+  term:
+    en: Lindstedt series
+    vi: chuỗi Lindstedt
+  home: C8/11-perturbation-kam/04-kam-small-divisors
+  prerequisites: [small-divisors]
+- id: kolmogorov-nondegeneracy
+  term:
+    en: Kolmogorov nondegeneracy condition
+    vi: điều kiện không suy biến Kolmogorov
+  home: C8/11-perturbation-kam/05-kam-theorem
+  prerequisites: [frequency-map]
+- id: kam-theorem
+  term:
+    en: KAM theorem
+    vi: định lý KAM
+  forms:
+    en: [Kolmogorov-Arnold-Moser theorem]
+    vi: [định lý Kolmogorov-Arnold-Moser]
+  home: C8/11-perturbation-kam/05-kam-theorem
+  prerequisites: [invariant-torus, diophantine-condition, kolmogorov-nondegeneracy]
+- id: kicked-rotor
+  term:
+    en: kicked rotor
+    vi: rôto bị kích
+  forms:
+    en: [kicked rotors]
+    vi: [các rôto bị kích]
+  home: C8/11-perturbation-kam/06-kam-standard-map
+  prerequisites: [hamiltonian-function]
