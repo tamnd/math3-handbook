@@ -1,7 +1,7 @@
 ---
 title: "Các láng giềng gần nhất"
 source: content/C5-data-analysis/05-classification/06-clf-knn.md
-source_hash: "150f5744"
+source_hash: "ae1bc0e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Cách thứ ba để ước lượng bộ phân loại Bayes không dùng mô h�
 
 ::: definition def:clf-knn (Bộ phân loại k láng giềng gần nhất)
 Cho $x_1, \dots, x_n$ là các điểm huấn luyện với các lớp $y_1, \dots, y_n$, và cho $1 \le k \le n$. Với một điểm mới $x$, hãy sắp các điểm huấn luyện theo khoảng cách Euclid của chúng tới $x$, phá thế hòa theo chỉ số, và gọi $N_k(x)$ là $k$ điểm đầu tiên. Khi đó **bộ phân loại k láng giềng gần nhất** (**k-NN**) gán cho $x$ lớp xuất hiện nhiều nhất trong $N_k(x)$. Nếu cuộc bỏ phiếu này hòa, phần thắng thuộc về lớp có điểm gần nhất trong $N_k(x)$ trong số các lớp đang hòa.
+:::
+
+::: lean def:clf-knn
 :::
 
 Với hai lớp, tỉ lệ $\hat p(x)$ của lớp 1 trong $N_k(x)$ ước lượng $p(x)$, và quy tắc chọn lớp 1 khi $\hat p(x) > 1/2$, bỏ qua các trường hợp hòa. Với $k = 1$, quy tắc chép lại lớp của điểm huấn luyện gần nhất.

@@ -27,7 +27,7 @@ We check the bound for each $A$. For $\partial^\beta$, $q_N(\partial^\beta \varp
 If $T = f$ is a function, part 2 is @eq:tdis-function, and parts 3 and 4 are changes of variables. In part 1, $\int \partial_j (f \varphi) \, dx = 0$, because $f \varphi$ and its derivative in $x_j$ are integrable. This gives $-\int f \, \partial_j \varphi = \int (\partial_j f) \, \varphi$. Finally, $(\partial_j (gT))(\varphi) = -T(g \, \partial_j \varphi) = -T(\partial_j(g \varphi)) + T((\partial_j g) \varphi)$, which is the product rule.
 :::
 
-On $C_c^\infty(\mathbb{R}^n)$ the derivative is the derivative of N7. By @eq:tdis-sign-derivative, $\operatorname{sgn}' = 2\delta$ in $\mathcal{S}'(\mathbb{R})$. Here are four products on $\mathbb{R}$:
+On $C_c^\infty(\mathbb{R}^n)$ the derivative is that of @def:lcvx-derivative. By @eq:tdis-sign-derivative, $\operatorname{sgn}' = 2\delta$ in $\mathcal{S}'(\mathbb{R})$. Here are four products on $\mathbb{R}$:
 $$ x \, \delta = 0 , \qquad x \, \delta' = -\delta , \qquad x \operatorname{pv} \tfrac1x = 1 , \qquad g \, \delta_a = g(a) \, \delta_a . $$ {#eq:tdis-products}
 For the second, $(x \delta')(\varphi) = -(x\varphi)'(0) = -\varphi(0)$. For the third, $\operatorname{pv} \frac1x$ at $x \varphi$ is $\int_0^\infty (\varphi(x) + \varphi(-x)) \, dx = \int \varphi$.
 

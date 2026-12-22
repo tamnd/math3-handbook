@@ -1,0 +1,9 @@
+title: "Ước và phân thớ đường"
+budget: 32
+concepts: [divisor-on-riemann-surface, degree-of-divisor, effective-divisor, principal-divisor, canonical-divisor, linear-equivalence-divisors, divisor-class-group, riemann-roch-space, holomorphic-line-bundle, line-bundle-of-divisor, canonical-bundle, degree-of-line-bundle, linear-system-divisors, base-point-linear-system]
+figures: [g6-divl-opening, g6-divl-wp-divisor, g6-divl-lattice-sum, g6-divl-pole-orders, g6-divl-transition, g6-divl-tautological, g6-divl-fubini-study, g6-divl-twisted-cubic, g6-divl-cubic]
+sources: [riemann1857, roch1865, dedekindweber1882, brillnoether1874, weil1938, serre1955, griffithsharris1978, forster1981, miranda1995, mathlib2026]
+source: content/G6-riemann-surfaces/05-divisors-line-bundles/chapter.yaml
+source_hash: "519922ba"
+translator: agent
+reviewed_by: ""

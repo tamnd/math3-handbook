@@ -1,7 +1,7 @@
 ---
 title: "Ngưỡng hóa các giá trị kỳ dị"
 source: content/C5-data-analysis/12-matrix-completion/03-mcp-svt.md
-source_hash: "f5286494"
+source_hash: "5d31f0fc"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Ngưỡng mềm $S_\lambda$ của @def:prox-soft-thresholding là toán tử g�
 ::: definition def:mcp-svt (Ngưỡng hóa giá trị kỳ dị)
 Cho $A = U \operatorname{diag}(\sigma_1, \dots, \sigma_\nu) V^{\mathsf T}$ là một SVD và $\lambda \ge 0$. **Ngưỡng hóa giá trị kỳ dị** của $A$ tại $\lambda$, hay **SVT**, là
 $$ \mathcal{D}_\lambda(A) = U \operatorname{diag}\big( S_\lambda(\sigma_1), \dots, S_\lambda(\sigma_\nu) \big) V^{\mathsf T} , \qquad S_\lambda(\sigma) = \max(\sigma - \lambda, 0) . $$
+:::
+
+::: lean def:mcp-svt
 :::
 
 Nếu $\sigma_i = \sigma_{i+1}$ thì SVD không duy nhất, nhưng cả hai giá trị dịch đi cùng một lượng, nên $\mathcal{D}_\lambda(A)$ không phụ thuộc vào cách chọn. Hạng của nó là số các $\sigma_i$ lớn hơn $\lambda$, và $\mathcal{D}_\lambda(A) = 0$ khi $\lambda \ge \lVert A \rVert_2$.

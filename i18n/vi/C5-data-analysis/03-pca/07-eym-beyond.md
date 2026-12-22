@@ -1,7 +1,7 @@
 ---
 title: "Vượt ra ngoài các thành phần chính"
 source: content/C5-data-analysis/03-pca/07-eym-beyond.md
-source_hash: "1470f5b1"
+source_hash: "fabb730c"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Các thành phần chính được định nghĩa bằng hình học chứ khôn
 Cho $1 \le q < p$. Mô hình **phân tích thành phần chính xác suất** với $q$ nhân tố nói rằng một hàng là
 $$ x = \mu + W y + \varepsilon , $$ {#eq:eym-ppca}
 với $\mu \in \mathbb{R}^p$, $W \in \mathbb{R}^{p \times q}$, $y \sim N(0, I_q)$ và $\varepsilon \sim N(0, \sigma^2 I_p)$ độc lập, và $\sigma^2 > 0$.
+:::
+
+::: lean def:eym-ppca
 :::
 
 Tên này thường được rút gọn thành PCA xác suất. Theo mô hình, $x$ có [[multivariate-normal-distribution|phân phối chuẩn nhiều chiều]] $N(\mu, C)$ với $C = W W^{\mathsf T} + \sigma^2 I_p$. Ở đây $C$ là ma trận hiệp phương sai của phân phối của các hàng, như trong P2. Vectơ $y$ chứa $q$ nhân tố ẩn, và nhiễu $\varepsilon$ có cùng phương sai theo mọi hướng. Thay $W$ bằng $W R$ với một ma trận trực giao $R$ không làm thay đổi $C$, nên chỉ có thể ước lượng không gian cột của $W$.

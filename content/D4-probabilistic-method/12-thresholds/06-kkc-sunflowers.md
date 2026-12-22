@@ -11,7 +11,7 @@ Let $r \ge 1$. A family of $r$ distinct sets $S_1, \dots, S_r$ is a **sunflower*
 The petals of a sunflower are pairwise disjoint, since a point in two petals would lie in an intersection, and so in $K$. Conversely, distinct sets that all contain $K$ and whose parts outside $K$ are pairwise disjoint form a sunflower. Pairwise disjoint sets form a sunflower with the empty kernel. One set is a sunflower with one petal, and any two distinct sets form a sunflower with two petals. @fig:kkc-sunflower shows an example.
 
 ::: figure fig:kkc-sunflower {fig=d4-kkc-sunflower width=0.5}
-A sunflower with $3$ petals. Each of the sets $S_1$, $S_2$ and $S_3$ has $4$ points. The two larger points in the center form the kernel $K$, which all three sets contain. The other two points of each set form its petal, and the petals are disjoint.
+A sunflower with $3$ petals. Each of the sets $S_1$, $S_2$ and $S_3$ has $4$ points. The two larger dots in the center form the kernel $K$, which all three sets contain. The other two points of each set form its petal, and the petals are disjoint.
 :::
 
 ## The bound of Erdős and Rado

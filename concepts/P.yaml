@@ -3163,6 +3163,176 @@
     vi: [bất đẳng thức Cheeger đối với xích]
   home: P4/04-mixing-first-look/07-mixt-conductance
   prerequisites: [chain-conductance, spectral-gap-chain, rayleigh-quotient]
+
+# P4 Stochastic Processes, Chapter 5
+- id: point-process
+  term:
+    en: point process
+    vi: quá trình điểm
+  forms:
+    en: [point processes]
+    vi: [các quá trình điểm]
+  home: P4/05-poisson-processes/02-ppp-point-processes
+  prerequisites: [random-element, polish-space]
+- id: intensity-measure
+  term:
+    en: intensity measure
+    vi: độ đo cường độ
+  forms:
+    en: [intensity measures, mean measure]
+    vi: [các độ đo cường độ, độ đo trung bình]
+  home: P4/05-poisson-processes/02-ppp-point-processes
+  prerequisites: [point-process, expectation]
+- id: poisson-point-process
+  term:
+    en: Poisson point process
+    vi: quá trình điểm Poisson
+  forms:
+    en: [Poisson point processes, Poisson random measure]
+    vi: [các quá trình điểm Poisson, độ đo ngẫu nhiên Poisson]
+  home: P4/05-poisson-processes/03-ppp-poisson
+  prerequisites: [point-process, intensity-measure, poisson-distribution]
+- id: poisson-mapping-theorem
+  term:
+    en: mapping theorem for Poisson processes
+    vi: định lý ánh xạ cho quá trình Poisson
+  home: P4/05-poisson-processes/04-ppp-mapping
+  prerequisites: [poisson-point-process, image-measure]
+- id: marking-theorem
+  term:
+    en: marking theorem
+    vi: định lý đánh dấu
+  forms:
+    en: [marked Poisson process, marked Poisson processes]
+    vi: [quá trình Poisson có đánh dấu]
+  home: P4/05-poisson-processes/05-ppp-campbell
+  prerequisites: [poisson-point-process, probability-kernel]
+- id: campbell-theorem
+  term:
+    en: "Campbell's theorem"
+    vi: định lý Campbell
+  forms:
+    en: [Campbell formula]
+    vi: [công thức Campbell]
+  home: P4/05-poisson-processes/05-ppp-campbell
+  prerequisites: [poisson-point-process, characteristic-function]
+- id: nonhomogeneous-poisson-process
+  term:
+    en: nonhomogeneous Poisson process
+    vi: quá trình Poisson không thuần nhất
+  forms:
+    en: [nonhomogeneous Poisson processes, inhomogeneous Poisson process]
+    vi: [các quá trình Poisson không thuần nhất]
+  home: P4/05-poisson-processes/06-ppp-nonhomogeneous
+  prerequisites: [poisson-point-process, poisson-process]
+- id: compound-poisson-process
+  term:
+    en: compound Poisson process
+    vi: quá trình Poisson phức hợp
+  forms:
+    en: [compound Poisson processes]
+    vi: [các quá trình Poisson phức hợp]
+  home: P4/05-poisson-processes/07-ppp-levy
+  prerequisites: [poisson-process, marking-theorem]
+- id: levy-process
+  term:
+    en: Lévy process
+    vi: quá trình Lévy
+  forms:
+    en: [Lévy processes]
+    vi: [các quá trình Lévy]
+  home: P4/05-poisson-processes/07-ppp-levy
+  prerequisites: [compound-poisson-process, brownian-motion]
+
+# P4 Stochastic Processes, Chapter 6
+- id: explosion-time
+  term:
+    en: "explosion time"
+    vi: "thời điểm bùng nổ"
+  forms:
+    en: [explosion times]
+    vi: [các thời điểm bùng nổ]
+  home: P4/06-chains-queues/02-ctq-construction
+  prerequisites: [holding-time, jump-chain]
+- id: minimal-chain
+  term:
+    en: "minimal chain"
+    vi: "xích tối tiểu"
+  forms:
+    en: [minimal chains]
+    vi: [các xích tối tiểu]
+  home: P4/06-chains-queues/02-ctq-construction
+  prerequisites: [q-matrix, explosion-time]
+- id: yule-process
+  term:
+    en: "Yule process"
+    vi: "quá trình Yule"
+  forms:
+    en: [Yule processes]
+    vi: [các quá trình Yule]
+  home: P4/06-chains-queues/02-ctq-construction
+  prerequisites: [minimal-chain]
+- id: kolmogorov-backward-equation
+  term:
+    en: "Kolmogorov backward equation"
+    vi: "phương trình lùi Kolmogorov"
+  forms:
+    en: [backward equation, backward equations]
+    vi: [phương trình lùi]
+  home: P4/06-chains-queues/04-ctq-kolmogorov
+  prerequisites: [minimal-chain]
+- id: kolmogorov-forward-equation
+  term:
+    en: "Kolmogorov forward equation"
+    vi: "phương trình tiến Kolmogorov"
+  forms:
+    en: [forward equation, forward equations]
+    vi: [phương trình tiến]
+  home: P4/06-chains-queues/04-ctq-kolmogorov
+  prerequisites: [minimal-chain]
+- id: uniformized-chain
+  term:
+    en: "uniformized chain"
+    vi: "xích đều hóa"
+  forms:
+    en: [uniformized chains]
+    vi: [các xích đều hóa]
+  home: P4/06-chains-queues/04-ctq-kolmogorov
+  prerequisites: [minimal-chain, poisson-process]
+- id: mmc-queue
+  term:
+    en: "M/M/c queue"
+    vi: "hàng đợi M/M/c"
+  forms:
+    en: [M/M/c queues]
+    vi: [các hàng đợi M/M/c]
+  home: P4/06-chains-queues/07-ctq-mmc
+  prerequisites: [mm1-queue, birth-death-chain]
+- id: time-reversed-chain
+  term:
+    en: "time reversal of a chain"
+    vi: "đảo thời gian của xích"
+  forms:
+    en: [time reversal of the chain, time reversals of a chain, reversed chain]
+    vi: [xích đảo thời gian]
+  home: P4/06-chains-queues/08-ctq-networks
+  prerequisites: [minimal-chain, detailed-balance]
+- id: burke-theorem
+  term:
+    en: "Burke's theorem"
+    vi: "định lý Burke"
+  home: P4/06-chains-queues/08-ctq-networks
+  prerequisites: [mmc-queue, time-reversed-chain, poisson-process]
+- id: jackson-network
+  term:
+    en: "Jackson network"
+    vi: "mạng Jackson"
+  forms:
+    en: [Jackson networks]
+    vi: [các mạng Jackson]
+  home: P4/06-chains-queues/08-ctq-networks
+  prerequisites: [mmc-queue]
+
 - id: renewal-process
   term:
     en: renewal process
