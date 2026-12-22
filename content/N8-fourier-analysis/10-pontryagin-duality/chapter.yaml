@@ -1,0 +1,5 @@
+title: "Locally compact abelian groups and Pontryagin duality"
+budget: 27
+concepts: [lca-group, circle-group, dual-group, fourier-transform-lca, positive-definite-function, pontryagin-duality-theorem]
+figures: [n8-pont-opening, n8-pont-groups, n8-pont-dual-pairs, n8-pont-compact-open, n8-pont-torus, n8-pont-positive-definite, n8-pont-scalings, n8-pont-double-dual, n8-pont-subgroups]
+sources: [pontryagin1934, vankampen1935, weil1940, haar1933, bochner1932, gelfandraikov1943, folland1999, mathlib2026]
