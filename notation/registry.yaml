@@ -11986,3 +11986,8 @@ symbols:
     meaning: the abscissa of absolute convergence of a Dirichlet series
     concept: abscissa-of-absolute-convergence
     volume: T3
+    local:
+      - scope: T2/04-ramification
+        meaning: 'the automorphism $\zeta_n \mapsto \zeta_n^a$'
+      - scope: T2/09-cyclotomic-fields
+        meaning: 'the automorphism $\zeta_n \mapsto \zeta_n^a$'
