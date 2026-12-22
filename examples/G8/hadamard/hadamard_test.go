@@ -29,7 +29,7 @@ const deg = math.Pi / 180
 func TestHinge(t *testing.T) {
 	near(t, "third side of 1, 1, 60 degrees", ThirdSide(1, 1, 60*deg), 1.11633, 1e-5)
 	near(t, "its cosh", math.Cosh(ThirdSide(1, 1, 60*deg)), (math.Pow(math.Cosh(1), 2)+1)/2, 1e-13)
-	near(t, "third side of 2, 2, 90 degrees", ThirdSide(2, 2, 90*deg), 3.33862, 1e-5)
+	near(t, "third side of 2, 2, 90 degrees", ThirdSide(2, 2, 90*deg), 3.34190, 1e-5)
 	for _, w := range Angles(math.Sinh, 1, 1, 1) {
 		near(t, "angle for the sides 1, 1, 1", w/deg, 52.643, 5e-4)
 	}
@@ -91,8 +91,11 @@ func TestWalk(t *testing.T) {
 	for range 50 {
 		A := cloud(r, 5, 2)
 		c, rad, _ := Ball(A, 0)
-		for i, z := range Walk(A, cloud(r, 1, 6)[0], 400) {
-			if d := Dist(z, c); i > 0 && d*d > rad*rad/float64(i)+1e-9 {
+		w := Walk(A, cloud(r, 1, 6)[0], 400)
+		first := math.Pow(Dist(w[0], c), 2)
+		for i, z := range w {
+			// The bound of alg:chad-centre.
+			if D, d := (first+float64(i)*rad*rad)/float64((i+1)*(i+1)), Dist(z, c); d*d > D+1e-9 {
 				t.Fatalf("step %d: distance %v, radius %v", i, d, rad)
 			}
 		}
@@ -126,7 +129,7 @@ func TestTenPoints(t *testing.T) {
 		if on == 2 {
 			pairs++
 		}
-		w := Walk(A, A[0], 2000)
+		w := Walk(A, A[0], 500)
 		i := len(w) - 1
 		for i >= 0 && Dist(w[i], c) <= 0.01 {
 			i--

@@ -90,8 +90,8 @@ func Farthest(A []Point, c Point) (k int, r float64) {
 	return k, r
 }
 
-// Walk returns c and the next n steps of the farthest point rule for A. The step i divides the way from the last
-// point to a farthest point of A in the ratio 1 : i.
+// Walk returns c and the next n steps of the farthest point rule for A. The step i goes the
+// fraction 1/(i+1) of the way to a farthest point of A.
 func Walk(A []Point, c Point, n int) []Point {
 	out := []Point{c}
 	for i := 1; i <= n; i++ {
