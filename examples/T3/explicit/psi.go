@@ -95,3 +95,26 @@ func Kernel(y, b, T float64, n int) float64 {
 	}
 	return sum * h / 3 / math.Pi
 }
+
+// Bump is the weight (4(u-A)(B-u)/(B-A)²)³ on [A, B] and 0 outside. It is of class C².
+type Bump struct{ A, B float64 }
+
+// At returns the weight at u.
+func (w Bump) At(u float64) float64 {
+	if u <= w.A || u >= w.B {
+		return 0
+	}
+	v := 4 * (u - w.A) * (w.B - u) / ((w.B - w.A) * (w.B - w.A))
+	return v * v * v
+}
+
+// Mellin returns the Mellin transform of the weight at s, the integral of w(u) u^{s-1}, by Simpson's rule with 2n steps.
+func (w Bump) Mellin(s complex128, n int) complex128 {
+	h := (w.B - w.A) / float64(2*n)
+	var sum complex128
+	for i := 1; i < 2*n; i++ {
+		u := w.A + float64(i)*h
+		sum += complex(float64(2+2*(i%2))*w.At(u), 0) * cmplx.Exp((s-1)*complex(math.Log(u), 0))
+	}
+	return sum * complex(h/3, 0)
+}
