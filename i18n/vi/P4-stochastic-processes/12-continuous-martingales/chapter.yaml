@@ -1,0 +1,9 @@
+title: "Martingale thời gian liên tục, tính Markov mạnh và nguyên lý phản xạ"
+budget: 30
+concepts: [continuous-time-martingale, right-continuous-filtration, usual-conditions, cadlag-path, brownian-reflection-principle, arcsine-law, dynkin-formula]
+figures: [p4-ctm-opening, p4-ctm-dyadic, p4-ctm-optional, p4-ctm-strong-markov, p4-ctm-reflection, p4-ctm-maximum, p4-ctm-passage, p4-ctm-arcsine, p4-ctm-annulus, p4-ctm-map]
+sources: [doob1953, hunt1956, blumenthal1957, levy1948, kakutani1944, dynkin1961, morters2010, durrett2019, mathlib2026]
+source: content/P4-stochastic-processes/12-continuous-martingales/chapter.yaml
+source_hash: "5fe38668"
+translator: agent
+reviewed_by: ""

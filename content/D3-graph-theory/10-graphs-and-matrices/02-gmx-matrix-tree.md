@@ -8,7 +8,7 @@ D1 stated without proof that the number of spanning trees of a graph is a minor 
 
 Let $M$ be a $k \times m$ matrix and $N$ an $m \times k$ matrix. Then $MN$ is square of size $k$. For a set $S \subseteq \{1, \dots, m\}$ with $|S| = k$, let $M_S$ be the square matrix of the columns of $M$ in $S$, and $N^S$ the square matrix of the rows of $N$ in $S$, each in increasing order. The **Cauchy-Binet formula** writes $\det(MN)$ through these minors.
 
-::: theorem thm:gmx-cauchy-binet (The Cauchy-Binet formula)
+::: theorem thm:gmx-cauchy-binet (The Cauchy-Binet formula) {lean="none: the Cauchy-Binet formula is not in Mathlib; the proof is long"}
 Let $M$ be a $k \times m$ matrix and $N$ an $m \times k$ matrix. Then
 $$ \det(MN) = \sum_{S} \det(M_S) \det(N^S) , $$ {#eq:gmx-cauchy-binet}
 where the sum is over the sets $S \subseteq \{1, \dots, m\}$ of size $k$. If $k > m$, the sum is empty and $\det(MN) = 0$.
@@ -26,7 +26,7 @@ For $k = m$ the formula is the product rule $\det(MN) = \det M \det N$ (@thm:det
 
 In this section and the next, a graph may have multiple edges, but no loops. Then $a_{ij}$ is the number of edges that join $i$ and $j$, and the proof of $L = B^{\mathsf T}B$ in A1 works without change. Fix a direction on each edge, and let $B$ be the incidence matrix. For a vertex $v$, let $B_v$ be $B$ with the column of $v$ deleted. For a set $F$ of $n - 1$ edges, let $B_v[F]$ be the square matrix of the rows of $B_v$ in $F$.
 
-::: proposition prop:gmx-incidence-minors (The minors of the incidence matrix)
+::: proposition prop:gmx-incidence-minors (The minors of the incidence matrix) {lean="none: needs the minors of the incidence matrix and spanning trees; the proof is long"}
 Let $F$ be a set of $n - 1$ edges of $G$. If $F$ is the edge set of a spanning tree, then $\det B_v[F] = \pm 1$. Otherwise $\det B_v[F] = 0$.
 :::
 
@@ -40,7 +40,7 @@ Suppose that $F$ is a spanning tree $T$. We use induction on $n$; for $n = 1$ th
 
 We write $\tau(G)$ for the **number of spanning trees** of $G$, as D1 did. Let $L_v$ be the Laplacian $L$ with the row and the column of $v$ deleted. The **matrix-tree theorem** of Kirchhoff [@kirchhoff1847] says that $\det L_v = \tau(G)$.
 
-::: theorem thm:gmx-matrix-tree (The matrix-tree theorem)
+::: theorem thm:gmx-matrix-tree (The matrix-tree theorem) {lean="none: the matrix-tree theorem is not in Mathlib, and it rests on the Cauchy-Binet formula"}
 Let $G$ be a graph, possibly with multiple edges, and let $L$ be its Laplacian matrix.
 
 1. $\tau(G) = \det L_v$ for each vertex $v$.
@@ -62,7 +62,7 @@ The ten sets of three edges of $K_4$ minus the edge $34$, the terms of the sum i
 
 The eigenvalues of $L$ give the same number.
 
-::: theorem thm:gmx-laplacian-eigenvalues-trees (Trees from the Laplacian spectrum)
+::: theorem thm:gmx-laplacian-eigenvalues-trees (Trees from the Laplacian spectrum) {lean="none: rests on the matrix-tree theorem"}
 Let $G$ have the Laplacian eigenvalues $0 = \mu_1 \le \mu_2 \le \dots \le \mu_n$. Then
 $$ \tau(G) = \frac{1}{n}\, \mu_2 \mu_3 \cdots \mu_n . $$
 :::
@@ -71,7 +71,7 @@ $$ \tau(G) = \frac{1}{n}\, \mu_2 \mu_3 \cdots \mu_n . $$
 By @prop:eig-charpoly-coefficients the coefficient of $x$ in $\det(xI - L)$ is $(-1)^{n-1} s_{n-1}$, where $s_{n-1}$ is the sum of the principal minors of size $n - 1$. These are the $n$ numbers $\det L_v$, so $s_{n-1} = n\,\tau(G)$. On the other hand $\det(xI - L) = x(x - \mu_2) \cdots (x - \mu_n)$, and the coefficient of $x$ is $(-1)^{n-1} \mu_2 \cdots \mu_n$.
 :::
 
-::: corollary cor:gmx-cayley-third (Cayley's formula again)
+::: corollary cor:gmx-cayley-third (Cayley's formula again) {lean="none: rests on the matrix-tree theorem"}
 $\tau(K_n) = n^{n-2}$.
 :::
 

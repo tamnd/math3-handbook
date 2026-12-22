@@ -1,14 +1,14 @@
 ---
 title: Chu vi vòng lớn và sắc số lớn
 source: content/D3-graph-theory/05-vertex-coloring/04-vcol-erdos-girth.md
-source_hash: "f01c4f01"
+source_hash: "ffe45321"
 translator: agent
 reviewed_by: ""
 ---
 
 Một đồ thị có chu vi vòng lớn trông giống một cây ở gần mỗi đỉnh: quả cầu bán kính $r$ quanh một đỉnh là một cây khi chu vi vòng lớn hơn $2r + 1$. Cây cần hai màu. Năm 1959 P. Erdős chứng minh rằng một đồ thị có thể trông giống một cây ở gần mọi đỉnh mà vẫn cần nhiều màu [@erdos1959]. Chứng minh của ông thực hiện lời hứa trong phần ghi chú của D1, Chương 13. Nó dùng một đồ thị ngẫu nhiên và chỉ dùng xác suất hữu hạn của D1, Chương 15.
 
-::: theorem thm:vcol-erdos-girth (Định lý Erdős về chu vi vòng và sắc số)
+::: theorem thm:vcol-erdos-girth (Định lý Erdős về chu vi vòng và sắc số) {lean="none: Mathlib has the random graph G(V, p), but not the bounds on short cycles and independent sets in it"}
 Với mọi số nguyên $k \ge 1$ và $g \ge 3$, có một đồ thị với chu vi vòng lớn hơn $g$ và sắc số lớn hơn $k$.
 :::
 
@@ -18,7 +18,7 @@ Cố định $n$ và một số $p$ với $0 < p < 1$. Cho $N = \binom{n}{2}$. K
 $$ p^m (1 - p)^{N - m} . $$
 Hãy nghĩ tới một đồng xu, được tung một lần cho mỗi cặp đỉnh, làm cho cặp đó thành một cạnh với xác suất $p$. Theo định lý nhị thức, tổng các trọng số là $(p + (1 - p))^N = 1$, nên đây là một không gian xác suất hữu hạn như trong D1.
 
-::: lemma lem:vcol-random-pairs (Các cặp cố định trong một đồ thị ngẫu nhiên)
+::: lemma lem:vcol-random-pairs (Các cặp cố định trong một đồ thị ngẫu nhiên) {lean="none: Mathlib has the random graph G(V, p) and the probability of one graph, but not the probability that all pairs of a set are edges"}
 Cho $F$ là một tập gồm $f$ cặp đỉnh. Trong $\mathcal{G}(n, p)$, xác suất để mọi cặp của $F$ đều là cạnh là $p^f$, và xác suất để không cặp nào của $F$ là cạnh là $(1 - p)^f$.
 :::
 

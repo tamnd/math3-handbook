@@ -10,7 +10,7 @@ The angles of a fundamental polygon are fixed by the elliptic points, and the an
 A **cusp of a Fuchsian group** $\Gamma$ is a point of $\mathbb{R} \cup \{ \infty \}$ that is the fixed point of a parabolic element of $\Gamma$.
 :::
 
-A *fundamental polygon* of $\Gamma$ is a geodesic polygon $P$, perhaps with vertices at infinity, that is a fundamental domain and has a side pairing by elements of $\Gamma$. For instance, a compact Dirichlet domain is one, by @thm:fuch-dirichlet and Section 10.3. The modular domain $F$ is one, with one vertex at infinity, the cusp $\infty$.
+A *fundamental polygon* of $\Gamma$ is a geodesic polygon $P$, perhaps with vertices at infinity, that is a fundamental domain and has a side pairing by elements of $\Gamma$. For instance, a compact Dirichlet domain is one, by @thm:fuch-dirichlet. The modular domain $F$ is one, with one vertex at infinity, the cusp $\infty$.
 
 Add to $P$ its vertices at infinity and glue the sides. The result is a closed surface by @prop:cw-word-surface. Each $g_s$ reverses the direction in which we go round $P$, so in the word of $P$ each letter occurs once with each exponent. So by @thm:cw-classification the surface is $S^2$ or some $M_g$, and it has a genus $g$. Let $v \in H$ be a vertex of $P$ with the cycle $v_1, \dots, v_n$, and let $m = |\Gamma_v|$. If we go round $v$ across the sides as in Section 10.4, we meet only polygons $hP$ with $h v_k = v$ for some $k$. They fill a disc round $v$ once, so no other $hP$ contains $v$. For each $k$ there are $m$ such $h$. So the angle sum of the cycle is $\frac{2 \pi}{m}$.
 
@@ -52,7 +52,7 @@ Let $s \geq 1$. If $g \geq 1$ or $s \geq 3$, then $\frac{A}{2 \pi} \geq 1$. If $
 
 ## Hurwitz's bound again
 
-Section 2.7 bounded finite groups of automorphisms. Now we can show that there are no others.
+Section 2.7 proved that a finite group of automorphisms of a compact Riemann surface of genus $g \geq 2$ has at most $84(g - 1)$ elements. Now we show that the whole group of automorphisms is always finite, so the bound applies to it.
 
 ::: proposition prop:fuch-hurwitz-area (Automorphisms of a compact hyperbolic surface)
 Let $X$ be a compact Riemann surface of genus $g \geq 2$. Then $\operatorname{Aut}(X)$ is finite, with at most $84(g - 1)$ elements.
@@ -63,7 +63,7 @@ Let $X = H/\Gamma$ as in @thm:unfm-quotients. By part 3 of its proof each automo
 
 *$N$ is discrete.* Otherwise there are $h_n \in N$, $h_n \neq 1$, with $h_n \to 1$. The group $\Gamma \cong \pi_1(X)$ is not abelian (@exr:svk-genus-onto-free), so there are $\gamma_1, \gamma_2 \in \Gamma$ with $\gamma_1 \gamma_2 \neq \gamma_2 \gamma_1$. The elements $h_n \gamma_j h_n^{-1}$ of the discrete group $\Gamma$ converge to $\gamma_j$. So they are equal to $\gamma_j$ for large $n$, and $\gamma_1$, $\gamma_2$ commute with one $h = h_n \neq 1$. We show that all elements that commute with $h$ commute with each other, which is a contradiction. We use the normal forms of @prop:fuch-trace-types. If $h$ is elliptic, such an element fixes the same point $p$, so it is a rotation round $p$. If $h(z) = z \pm 1$, it fixes $\infty$ and is a translation. If $h(z) = \lambda z$, it keeps $\{ 0, \infty \}$, and a map $- \mu/z$ does not commute with $h$, so it is $\mu z$.
 
-*The areas.* Let $E$ be a Dirichlet domain of $N$ with centre $p$. It is contained in the Dirichlet domain $D_p$ of $\Gamma$, which is compact. So $E$ is a fundamental polygon of $N$, with an area $A \geq \frac{\pi}{21}$. If $h_1, \dots, h_n$ are in different cosets $\Gamma h_i$, the interiors of the sets $h_i E$ map to disjoint sets in $X$, without overlaps. So $n A \leq 2 \pi (2g - 2)$, and
+*The areas.* Let $E$ be a Dirichlet domain of $N$ with centre $p$. It is contained in the Dirichlet domain $D_p$ of $\Gamma$, which is compact. So $E$ is a fundamental polygon of $N$, with an area $A \geq \frac{\pi}{21}$. If $h_1, \dots, h_n$ are in different cosets $\Gamma h_i$, the interiors of the sets $h_i E$ map to disjoint sets in $X$. So $n A \leq 2 \pi (2g - 2)$, and
 $$ |\operatorname{Aut}(X)| = |N/\Gamma| \leq \frac{4 \pi (g - 1)}{\pi/21} = 84 (g - 1) . $$
 :::
 
@@ -73,6 +73,6 @@ Let $\bar{S}$ and $\bar{T}$ be the images of $S$ and $T$ in $\operatorname{PSL}(
 
 ::: check chk:fuch-area
 1. Find the area for the signature $(1; 2)$, and show that no signature $(0; m_1, m_2)$ occurs.
-2. A compact surface $X$ of genus $2$ has a fixed-point-free automorphism $\neq 1$ of prime order $p$. Show that this is impossible.
+2. Suppose that a compact surface $X$ of genus $2$ has a fixed-point-free automorphism $\neq 1$ of prime order $p$. Show that this cannot happen.
 3. The modular domain has area $\frac{\pi}{3}$. Find the area of a fundamental domain of $\Gamma(7)$.
 :::

@@ -16,6 +16,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
+| $T_a$ | the line of the points $[sa : ta]$, a common transversal of $L_1$, $L_2$ and $L_3$ | @sec:grsm-opening |
 | $\mathrm{Gr}(r, n)$ | the Grassmannian, the variety of the $r$-dimensional subspaces of $k^n$ | @sec:grsm-variety |
 | $p_I$, $p_{ij}$ | the Plücker coordinates of a subspace, of a line | @sec:grsm-variety |
 | $G_I$ | the chart $p_I \ne 0$ | @sec:grsm-variety |
@@ -25,5 +26,7 @@ title: Summary
 | $\mathrm{Fl}(r_1, \dots, r_m; n)$ | the variety of the chains of subspaces of these dimensions | @sec:grsm-incidence |
 | $\mathcal{L}(X)$ | the variety of the lines on the surface $X$ | @sec:grsm-lines |
 | $C_I$ | the Schubert cell of the subspaces with the pivots $I$ | @sec:grsm-schubert |
+| $d(I)$ | the dimension of the cell $C_I$ | @sec:grsm-schubert |
 | $X_I$ | the Schubert variety, the closure of $C_I$ | @sec:grsm-schubert |
 | $\Delta$ | the determinant that decides whether four lines have exactly two transversals | @sec:grsm-four-lines |
+| $\sigma_1$, $\sigma_2$, $\sigma_{11}$, $\sigma_{21}$, $\sigma_{22}$ | the conditions on a line in the Schubert calculus | @sec:grsm-four-lines |

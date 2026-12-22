@@ -22,4 +22,4 @@ Trong Mathlib [@mathlib2026] thể hiện `LieModule.Weight.instFinite` nói r�
 
 ## Sách khác
 
-Humphreys [@humphreys1972] chứng minh các công thức của Freudenthal, Weyl và Kostant. Carter [@carter2005] xét công thức đặc trưng cho các đại số đơn và sau đó cho các đại số affine. Kac [@kac1990] xét trường hợp tổng quát ngay từ đầu.
+Humphreys [@humphreys1972] chứng minh các công thức của Freudenthal, Weyl và Kostant. Carter [@carter2005] xét công thức đặc trưng cho các đại số đơn và sau đó cho các đại số afin. Kac [@kac1990] xét trường hợp tổng quát ngay từ đầu.

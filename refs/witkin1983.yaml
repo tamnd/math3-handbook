@@ -1,0 +1,11 @@
+key: witkin1983
+type: incollection
+authors: [Andrew P. Witkin]
+title: Scale-space filtering
+booktitle: Readings in Computer Vision
+publisher: Morgan Kaufmann
+year: 1987
+pages: 329-332
+doi: 10.1016/B978-0-08-051581-6.50036-2
+open: false
+note: Reprint of the paper of 1983 that follows the inflection points of a signal through all widths of a Gaussian.

@@ -1,7 +1,7 @@
 ---
 title: "Thêm hai cách chứng minh"
 source: content/D3-graph-theory/08-turan/03-tur-more-proofs.md
-source_hash: "8c821a1e"
+source_hash: "347e6c9e"
 translator: agent
 reviewed_by: ""
 ---
@@ -88,7 +88,7 @@ xét dạng toàn phương
 $$ f(x) = \sum_{uv \in E} x_u x_v = \tfrac{1}{2}\, x^{\mathsf{T}} A x . $$
 Hãy xem $x$ như một cách chia một đơn vị khối lượng cho các đỉnh; khi đó $f(x)$ là khối lượng mà các cạnh thu được.
 
-::: theorem thm:tur-motzkin-straus (Định lý Motzkin-Straus)
+::: theorem thm:tur-motzkin-straus (Định lý Motzkin-Straus) {lean="none: an optimization over the simplex; the proof is long"}
 Với mọi đồ thị $G$ có ít nhất một đỉnh,
 $$ \max_{x \in \Delta} f(x) = \frac{1}{2}\left(1 - \frac{1}{\omega(G)}\right) . $$
 :::

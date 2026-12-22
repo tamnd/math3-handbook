@@ -28,7 +28,7 @@ The path $P_n$ is not regular. Its Laplacian eigenvalues are $2 - 2\cos(\pi j/n)
 
 ## Algebraic connectivity and vertex connectivity
 
-::: theorem thm:gmx-fiedler (Fiedler's bound)
+::: theorem thm:gmx-fiedler (Fiedler's bound) {lean="none: needs the algebraic connectivity and the vertex connectivity; the proof is long"}
 If $G$ is not a complete graph, then $\mu_2 \le \kappa(G)$.
 :::
 
@@ -45,7 +45,7 @@ For a set $X$ of vertices, let $e(X, \bar X)$ be the number of edges from $X$ to
 $$ h(G) = \min \left\{ \frac{e(X, \bar X)}{|X|} : 0 < |X| \le n/2 \right\} . $$
 A small $h(G)$ means a small cut that splits off a large part, a bottleneck. The [discrete Cheeger inequality]{.idx} compares $h(G)$ with $\mu_2$.
 
-::: theorem thm:gmx-cheeger (The discrete Cheeger inequality)
+::: theorem thm:gmx-cheeger (The discrete Cheeger inequality) {lean="none: the discrete Cheeger inequality is not in Mathlib; the proof is long"}
 For every graph $G$, $\mu_2 \le 2h(G)$. If $G$ is $k$-regular, then $h(G) \le \sqrt{2k\mu_2}$.
 :::
 

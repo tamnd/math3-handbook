@@ -40,7 +40,7 @@ On $X$: $y^2 = x^6 - 1$, of genus $2$, and $Y$: $v^2 = u^3 - 1$, of genus $1$, t
 *Part 3.* Take $f$, $w$ and $P$ as in @thm:acrv-primitive for $X$. A function that is not constant exists by @thm:hodg-functions-exist. Then $\mathcal{M}(X) \cong \mathbb{C}(x)[y]/(P) \cong \mathcal{M}(X_P)$. Use part 1.
 :::
 
-This is the algebraic form of the existence theorem that Section 2.6 left open: every compact Riemann surface is the surface of an algebraic function. The correspondence reverses the direction of the maps (@fig:acrv-dictionary). For example, let $x, y$ be the affine coordinates on the Klein quartic with $z = 1$ and $\zeta = e^{2 \pi i/7}$. The automorphism $\alpha$ of @prop:brc-klein-automorphisms is the automorphism $x \mapsto \zeta^{-1} x$, $y \mapsto \zeta^2 y$ of the function field.
+This is the algebraic form of the existence theorem that Section 2.6 left open: every compact Riemann surface is the surface of an algebraic function. The correspondence reverses the direction of the maps (@fig:acrv-dictionary). For example, let $x, y$ be the affine coordinates on the Klein quartic with $z = 1$ and $\zeta = e^{2 \pi i/7}$. The automorphism $\alpha$ of @prop:brc-klein-automorphisms gives the automorphism $\alpha^*$ of the function field, with $x \mapsto \zeta^{-1} x$ and $y \mapsto \zeta^2 y$.
 
 ::: figure fig:acrv-dictionary {fig=g6-acrv-dictionary width=0.95}
 Surfaces on the left and their function fields on the right. A map $F$ of degree $n$ from $X$ to $Y$ corresponds to a homomorphism $F^*$ in the other direction, and $\mathcal{M}(X)$ is an extension of its image of degree $n$. A function of degree $n$ on $X$ is a map to $\mathbb{P}^1$, and it corresponds to the inclusion of the field $\mathbb{C}(f)$.
@@ -58,6 +58,6 @@ By @thm:acrv-finite-extension, $1, w$ is a basis of $\mathcal{M}(X)$ over $\math
 
 ::: check chk:acrv-equivalence
 1. Which holomorphic map $\mathbb{P}^1 \to \mathbb{P}^1$ belongs to the homomorphism $\mathbb{C}(z) \to \mathbb{C}(z)$ over $\mathbb{C}$ with $z \mapsto z^3 + 1$, and what is its degree?
-2. Let $X$ and $Y$ be compact, and let $\mathcal{M}(Y) \cong \mathbb{C}(z)$ over $\mathbb{C}$. What is $Y$?
+2. Let $Y$ be compact, and let $\mathcal{M}(Y) \cong \mathbb{C}(z)$ over $\mathbb{C}$. What is $Y$?
 3. Complex conjugation of the coefficients is a homomorphism $\mathbb{C}(z) \to \mathbb{C}(z)$. Why does it not come from a holomorphic map?
 :::

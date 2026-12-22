@@ -38,7 +38,7 @@ Each edge has two sides, and each side lies in exactly one face, so the lengths 
 
 We need one fact from the geometry of the plane. A closed polygon is a closed curve made of finitely many segments that does not cross itself.
 
-::: theorem thm:col-jordan (The Jordan curve theorem for polygons)
+::: theorem thm:col-jordan (The Jordan curve theorem for polygons) {lean="none: Mathlib has no Jordan curve theorem, not even for polygons; the elementary proof is long"}
 A closed polygon divides the rest of the plane into exactly two regions, a bounded inside and an unbounded outside. Every polygonal arc from a point inside to a point outside meets the polygon.
 :::
 
@@ -48,7 +48,7 @@ The proof for polygons is elementary but long; see [@diestel2017, Section 4.1]. 
 
 The numbers of corners, edges and faces of a convex solid satisfy $v - e + f = 2$; a cube has $8 - 12 + 6 = 2$. The same holds for every connected plane graph. In the figure above, $7 - 9 + 4 = 2$.
 
-::: theorem thm:euler-formula (Euler's formula)
+::: theorem thm:euler-formula (Euler's formula) {lean="none: rests on thm:col-jordan for the faces of a drawing"}
 Let $G$ be a connected plane graph with $v$ vertices, $e$ edges and $f$ faces. Then
 $$ v - e + f = 2 . $$ {#eq:col-euler}
 :::

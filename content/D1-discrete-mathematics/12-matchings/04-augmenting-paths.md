@@ -100,7 +100,7 @@ for u := 0; u < g.L; u++ {
 
 Each search looks at each edge at most once, so it takes time proportional to $n + m$ for $n$ vertices and $m$ edges. The whole algorithm takes time proportional to $n (n + m)$.
 
-::: theorem thm:match-bipartite-correct (The algorithm is correct)
+::: theorem thm:match-bipartite-correct (The algorithm is correct) {lean="none: needs the other direction of Berge's theorem and an invariant of the search in `matchBipartite`; the proof is long"}
 For a bipartite graph, @alg:bipartite-matching returns a maximum matching.
 :::
 
@@ -117,7 +117,7 @@ Hopcroft and Karp found in 1973 a faster method [@hopcroft1973]. Each round find
 When the algorithm stops, the last searches also give a proof that the matching is maximum. Let $Z$ be the set of vertices that an alternating path from some free vertex of $X$ reaches, the free vertices of $X$ included. Let
 $$ C = (X \setminus Z) \cup (Y \cap Z) , \qquad S = X \cap Z . $$
 
-::: proposition prop:match-cover-from-search (The search gives a cover and a Hall set)
+::: proposition prop:match-cover-from-search (The search gives a cover and a Hall set) {lean="none: needs the state of the last search of `matchBipartite`; the proof is long"}
 Let $M$ be a maximum matching of a bipartite graph. Then $C$ is a vertex cover with $\lvert C \rvert = \lvert M \rvert$. Also $N(S) = Y \cap Z$, and $\lvert S \rvert - \lvert N(S) \rvert$ is the number of free vertices of $X$.
 :::
 
