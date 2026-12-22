@@ -30,7 +30,7 @@ $$ \min(x, y) = \int_0^1 \mathbb{1}_{[0, x]} \mathbb{1}_{[0, y]} \, dt , \qquad 
 
 ## Mercer's theorem
 
-::: theorem thm:cst-mercer (Mercer's theorem)
+::: theorem thm:cst-mercer (Mercer's theorem) {lean="none: Mathlib has no theorem of Mercer and no expansion of a continuous kernel in eigenfunctions"}
 Let $k$ be a Mercer kernel on $[a, b]^2$, and let $\mu_n$ and $e_n$ be the eigenvalues and the continuous eigenfunctions of $T_k$, as in @thm:cst-spectral. Then
 $$ k(x, y) = \sum_n \mu_n \, e_n(x) \, \overline{e_n(y)} , $$ {#eq:cst-mercer}
 and the series converges absolutely and uniformly on $[a, b]^2$. In particular,
@@ -57,7 +57,7 @@ The kernel $\min(x, y)$ is the covariance of Brownian motion. @fig:cst-min-kerne
 Left: the kernel $\min(x, y)$ as a function of $x \in [0, 1]$ for $y = 0.25, 0.5, 0.75, 1$. Right: the eigenfunctions $\sqrt2 \sin((n - \frac12) \pi x)$ for $n = 1, 2, 3$.
 :::
 
-::: proposition prop:cst-min-kernel (The kernel $\min(x, y)$)
+::: proposition prop:cst-min-kernel (The kernel $\min(x, y)$) {lean="none: Mathlib does not have the complete system of sines with half-integer frequencies on an interval"}
 The integral operator on $L^2[0, 1]$ with the kernel $\min(x, y)$ is $V V^*$. Its eigenvalues are $1/((n - \frac12)^2 \pi^2)$, $n \ge 1$, with the eigenfunctions $\sqrt2 \sin((n - \frac12) \pi x)$, and
 $$ \min(x, y) = \sum_{n=1}^{\infty} \frac{2 \sin((n - \frac12) \pi x) \sin((n - \frac12) \pi y)}{(n - \frac12)^2 \pi^2} $$
 uniformly on $[0, 1]^2$. Its trace is $\frac12$.

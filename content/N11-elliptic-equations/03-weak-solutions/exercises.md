@@ -100,7 +100,7 @@ $$ a(u, v) = \sum_{\alpha, \gamma} \int_U a_{\alpha\gamma} \, \partial^\alpha u 
 :::
 
 ::: exercise exr:ewk-fem-order {level=2 compute=true}
-Compute the energies $E_m = \lVert \nabla u_\mathcal{T} \rVert^2$ of the finite element solutions of $-\Delta u = 1$ for $m = 4, 8, 16, 32, 64$, first in the unit square and then in the L-shaped domain $(-1, 1)^2 \setminus \big( [0, 1) \times (-1, 0] \big)$. Look at the quotients of consecutive increments of $E_m$. Which quotient do you expect from part 2 of @thm:ewk-fem, if the error has exactly the order $h$? What do you conclude for the L-shaped domain?
+Compute the energies $E_m = \lVert \nabla u_\mathcal{T} \rVert^2$ of the finite element solutions of $-\Delta u = 1$ on meshes of the step $\frac1m$ with $m = 4, 8, 16, 32, 64$, first in the unit square and then in the L-shaped domain $(-1, 1)^2 \setminus \big( [0, 1) \times (-1, 0] \big)$. Look at the quotients of consecutive increments of $E_m$. Which quotient do you expect from part 2 of @thm:ewk-fem, if the error has exactly the order $h$? What do you conclude for the L-shaped domain?
 :::
 
 ::: exercise exr:ewk-lean-energy {level=2 lean=true}

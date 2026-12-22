@@ -1,0 +1,11 @@
+key: montgomeryvaughan2007
+type: book
+authors: [Hugh L. Montgomery, Robert C. Vaughan]
+title: "Multiplicative Number Theory I: Classical Theory"
+publisher: Cambridge University Press
+address: Cambridge
+series: Cambridge Studies in Advanced Mathematics 97
+year: 2007
+doi: 10.1017/CBO9780511618314
+open: false
+note: Chapter 1 treats Dirichlet series, their abscissas, Euler products and Landau's theorem. Chapter 2 treats mean values, the estimates of Chebyshev and Mertens, and the number of prime factors.

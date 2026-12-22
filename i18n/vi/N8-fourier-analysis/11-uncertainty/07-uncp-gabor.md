@@ -1,7 +1,7 @@
 ---
 title: "Thời gian và tần số"
 source: content/N8-fourier-analysis/11-uncertainty/07-uncp-gabor.md
-source_hash: "c7b53e6d"
+source_hash: "340ed27b"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ V_g f(x, \xi) = \int_{\mathbb{R}} f(t) \, \overline{g(t - x)} \, e^{-2\pi i t
 
 Hàm dưới dấu tích phân là tích của hai hàm trong $L^2(\mathbb{R})$, nên tích phân hội tụ. Với $g_{x, \xi}(t) = e^{2\pi i \xi t} g(t - x)$ ta có $V_g f(x, \xi) = \langle g_{x, \xi}, f \rangle$. Hàm $g_{x, \xi}$ là một *nguyên tử thời gian-tần số*. Nếu $g$ có các trung bình $\mu(g) = \mu(\hat g) = 0$, thì $g_{x, \xi}$ có trung bình $x$ và biến đổi của nó có trung bình $\xi$, với các độ phân tán của $g$. Hàm $|V_g f|^2$ là *phổ đồ* của $f$. Trong mục này $g(t) = 2^{1/4} e^{-\pi t^2}$ trừ khi ta nói khác. Nó có chuẩn $1$, và theo @prop:uncp-equality nó có tích các độ phân tán tốt nhất.
 
-::: proposition prop:uncp-stft-inversion (Năng lượng và phép nghịch đảo)
+::: proposition prop:uncp-stft-inversion (Năng lượng và phép nghịch đảo) {lean="none: Mathlib has no short-time Fourier transform and no inversion for it"}
 1. Cho $f, g \in L^2(\mathbb{R})$. Khi đó $\iint |V_g f(x, \xi)|^2 \, d\xi \, dx = \lVert f \rVert^2 \lVert g \rVert^2$.
 2. Cho $f, g \in \mathcal{S}(\mathbb{R})$ với $\lVert g \rVert = 1$. Khi đó với mọi $t \in \mathbb{R}$
 $$ f(t) = \int_{\mathbb{R}} \Big( \int_{\mathbb{R}} V_g f(x, \xi) \, g(t - x) \, e^{2\pi i t \xi} \, d\xi \Big) \, dx . $$ {#eq:uncp-stft-inversion}

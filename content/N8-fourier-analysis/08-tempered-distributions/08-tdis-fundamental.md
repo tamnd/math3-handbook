@@ -10,7 +10,7 @@ So we have to divide by a polynomial. If $1/P$ is locally integrable and $(1 + |
 
 For $L = 1 - \Delta$ we have $P(\xi) = 1 + 4\pi^2 |\xi|^2 \ge 1$, so the division is safe. Chapter 5 solved $u - u'' = f$ on the line with the kernel $\frac12 e^{-|x|}$ and announced the kernel for $\mathbb{R}^3$.
 
-::: proposition prop:tdis-helmholtz (The kernel of $1 - \Delta$ in space)
+::: proposition prop:tdis-helmholtz (The kernel of $1 - \Delta$ in space) {lean="none: Mathlib has no kernel of the operator 1 minus the Laplacian"}
 1. Let $a > 0$. The function $E_a(x) = \frac{e^{-a|x|}}{4\pi |x|}$ on $\mathbb{R}^3$ is integrable, with $\hat E_a(\xi) = \frac{1}{a^2 + 4\pi^2 |\xi|^2}$. It is the only $E \in \mathcal{S}'(\mathbb{R}^3)$ with $a^2 E - \Delta E = \delta$.
 2. Let $f \in \mathcal{S}(\mathbb{R}^3)$. The only $u \in \mathcal{S}'(\mathbb{R}^3)$ with $u - \Delta u = f$ is the function
 $$ u(x) = \int_{\mathbb{R}^3} \frac{e^{-|x - y|}}{4\pi |x - y|} \, f(y) \, dy , $$ {#eq:tdis-helmholtz}
@@ -43,7 +43,7 @@ The method has two limits. On $\mathbb{R}^2$ and on $\mathbb{R}$ the function $\
 
 All our examples come from functions by differentiation. The delta on $\mathbb{R}$ is the second derivative of $\max(x, 0)$, and $\operatorname{pv} \frac1x$ is the second derivative of the continuous function $x \log|x| - x$. This is the general case.
 
-::: theorem thm:tdis-structure (Structure of tempered distributions)
+::: theorem thm:tdis-structure (Structure of tempered distributions) {lean="none: Mathlib has no structure theorem for tempered distributions"}
 A distribution $T$ on $\mathbb{R}^n$ is tempered if and only if $T = \partial^\alpha g$ for some multi-index $\alpha$ and some continuous function $g$ on $\mathbb{R}^n$ with $|g(x)| \le C(1 + |x|^2)^m$ for some $C$ and $m$.
 :::
 
