@@ -1,0 +1,152 @@
+package arith
+
+import (
+	"math"
+	"testing"
+)
+
+func TestPrimes(t *testing.T) {
+	if got := len(Primes(1_000_000)); got != 78498 {
+		t.Errorf("%d primes up to 10^6, want 78498", got)
+	}
+	if len(Primes(1)) != 0 || len(Primes(2)) != 1 {
+		t.Error("wrong list for 1 or 2")
+	}
+}
+
+// The block sieve agrees with the definitions, for blocks of different sizes.
+func TestSieveBlock(t *testing.T) {
+	const n = 3000
+	for _, size := range []int{1, 7, 100, n} {
+		next := 1
+		Blocks(n, size, func(b *Block) {
+			if b.Lo != next {
+				t.Fatalf("size %d: a block starts at %d, want %d", size, b.Lo, next)
+			}
+			for m := b.Lo; m <= b.Hi; m++ {
+				tau, omega, mu, lambda := direct(m)
+				i := m - b.Lo
+				if b.Tau[i] != tau || b.Omega[i] != omega || b.Mu[i] != mu || math.Abs(b.Lambda[i]-lambda) > 1e-14 {
+					t.Fatalf("size %d, n = %d: got %d %d %d %g", size, m, b.Tau[i], b.Omega[i], b.Mu[i], b.Lambda[i])
+				}
+			}
+			next = b.Hi + 1
+		})
+		if next != n+1 {
+			t.Errorf("size %d: the blocks end at %d", size, next-1)
+		}
+	}
+}
+
+// direct computes the four functions by trial division.
+func direct(n int) (tau, omega, mu int, lambda float64) {
+	for d := 1; d <= n; d++ {
+		if n%d == 0 {
+			tau++
+		}
+	}
+	mu = 1
+	m, last := n, 0
+	for p := 2; m > 1; p++ {
+		e := 0
+		for m%p == 0 {
+			m, e = m/p, e+1
+		}
+		if e > 0 {
+			omega, last, mu = omega+1, p, -mu
+		}
+		if e > 1 {
+			mu = 0
+		}
+	}
+	if omega == 1 {
+		lambda = math.Log(float64(last))
+	}
+	return
+}
+
+// The numbers up to 10^6 that the text quotes.
+func TestMillion(t *testing.T) {
+	const n = 1_000_000
+	squarefree, primes, tau := 0, 0, 0
+	Blocks(n, 1<<14, func(b *Block) {
+		for i, mu := range b.Mu {
+			squarefree += mu * mu
+			tau += b.Tau[i]
+			if b.Tau[i] == 2 {
+				primes++
+			}
+		}
+	})
+	if squarefree != 607926 || Squarefree(n) != squarefree {
+		t.Errorf("squarefree numbers: %d and %d", squarefree, Squarefree(n))
+	}
+	if primes != 78498 {
+		t.Errorf("primes: %d", primes)
+	}
+	if got := Mertens(n); got != 212 {
+		t.Errorf("M(10^6) = %d", got)
+	}
+	if got := DivisorSum(n); got != tau {
+		t.Errorf("the sum of tau: %d by the hyperbola method, %d by blocks", got, tau)
+	}
+	main := n*math.Log(n) + (2*EulerGamma(100000)-1)*n
+	if r := float64(tau) - main; math.Abs(r-92.11) > 0.005 {
+		t.Errorf("the error in the divisor problem is %.4f", r)
+	}
+	if got := CirclePoints(n); got != 3141549 {
+		t.Errorf("points in the circle of radius 1000: %d", got)
+	}
+}
+
+// The hyperbola method gives the same sum for each cut, for mu * 1 and for
+// mu * tau.
+func TestConvolutionSum(t *testing.T) {
+	const n = 500
+	b := SieveBlock(1, n, Primes(isqrt(n)))
+	mu := func(m int) int { return b.Mu[m-1] }
+	tau := func(m int) int { return b.Tau[m-1] }
+	one := func(int) int { return 1 }
+	id := func(m int) int { return m }
+	for y := 1; y <= n; y++ {
+		if got := ConvolutionSum(n, y, mu, one, Mertens, id); got != 1 {
+			t.Fatalf("cut %d: the sum of mu * 1 is %d, want 1", y, got)
+		}
+		if got := ConvolutionSum(n, y, mu, tau, Mertens, DivisorSum); got != n {
+			t.Fatalf("cut %d: the sum of mu * tau is %d, want %d", y, got, n)
+		}
+	}
+}
+
+// CirclePoints agrees with a count over the square.
+func TestCirclePoints(t *testing.T) {
+	for n := 0; n <= 60; n++ {
+		want := 0
+		for a := -8; a <= 8; a++ {
+			for b := -8; b <= 8; b++ {
+				if a*a+b*b <= n {
+					want++
+				}
+			}
+		}
+		if got := CirclePoints(n); got != want {
+			t.Errorf("n = %d: got %d, want %d", n, got, want)
+		}
+	}
+}
+
+func TestMertensConstant(t *testing.T) {
+	if g := EulerGamma(100000); math.Abs(g-0.57721566490153286) > 1e-11 {
+		t.Errorf("gamma = %.15f", g)
+	}
+	if z := ZetaRest(2, 100000, nil); math.Abs(z-math.Pi*math.Pi/6) > 1e-13 {
+		t.Errorf("zeta(2) = %.15f", z)
+	}
+	const want = 0.2614972128
+	for _, y := range []int{1, 10, 100} {
+		kmax := map[int]int{1: 40, 10: 15, 100: 8}[y]
+		if b := MertensConstant(y, kmax, 100000); math.Abs(b-want) > 1e-10 {
+			t.Errorf("y = %d: B = %.13f", y, b)
+		}
+	}
+}
