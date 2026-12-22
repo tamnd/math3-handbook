@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F7-type-theory/02-simple-types/exercises.md
-source_hash: "abb5126f"
+source_hash: "177f9e92"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,6 +70,9 @@ Hãy chạy chiến lược của @alg:stlc-normalize bằng lệnh `stlc -weak`
 
 ::: exercise exr:stlc-lean-numerals {level=2 lean=true}
 Trong Lean, hãy định nghĩa `Num (α : Type) := (α → α) → α → α`, các số Church `two` và `four` với một kiểu ẩn, và một hàm `num : Nat → Num α` cho số Church của mỗi số tự nhiên. Hãy chứng minh `two (α := Nat → Nat) two = (four : Num Nat)` bằng `rfl`. Hãy định nghĩa `pow (m : Num (α → α)) (n : Num α) : Num α := m n`, và kiểm tra hai giá trị của nó bằng `rfl`. Rồi hãy thử `two (α := Nat) two`, và giải thích lỗi bằng @sec:stlc-weak.
+:::
+
+::: lean exr:stlc-lean-numerals
 :::
 
 ::: exercise exr:stlc-strengthening {level=3}

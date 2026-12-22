@@ -12,11 +12,17 @@ $$ l ::= 0 \mid u \mid l + 1 \mid \max\,l\,l \mid \mathrm{imax}\,l\,l, $$
 where $u$ ranges over level variables. A numeral $n$ stands for $0 + 1 + \cdots + 1$. A valuation $\rho$ sends each variable to a natural number, and $[\![l]\!]_\rho$ is the value of $l$, with $\max$ and $\mathrm{imax}$ read as in @def:univ-imax. We write $l \le m$ when $[\![l]\!]_\rho \le [\![m]\!]_\rho$ for every valuation $\rho$, and $l \equiv m$ when $l \le m$ and $m \le l$.
 :::
 
+::: lean def:univ-level
+:::
+
 Lean writes the universe of level $l$ as `Sort l`, so `Prop` is `Sort 0` and `Type u` is `Sort (u + 1)`. In the type theory of Lean, two sorts `Sort l` and `Sort m` are definitionally equal exactly when $l \equiv m$ [@carneiro2019], and the kernel tests this, by a normal form of levels, whenever it compares two types. The new operation is `imax`.
 
 ::: definition def:univ-imax (imax)
 For natural numbers $a$ and $b$, let $\mathrm{imax}\,a\,b = 0$ if $b = 0$, and $\mathrm{imax}\,a\,b = \max\,a\,b$ if $b \ge 1$. Lean types a Π-type by the rule
 $$ \dfrac{\Gamma \vdash A : \mathrm{Sort}\,u \qquad \Gamma, x : A \vdash B : \mathrm{Sort}\,v}{\Gamma \vdash \Pi x{:}A.\,B : \mathrm{Sort}\,(\mathrm{imax}\,u\,v)}. $$
+:::
+
+::: lean def:univ-imax
 :::
 
 On closed levels, this rule is a pure type system with the sorts $\mathrm{Sort}\,n$, the axioms $\mathrm{Sort}\,n : \mathrm{Sort}\,(n + 1)$ and the rules $(\mathrm{Sort}\,m, \mathrm{Sort}\,n, \mathrm{Sort}\,(\mathrm{imax}\,m\,n))$, in the sense of @def:dept-pts. @fig:univ-imax gives the table of the operation.
@@ -36,6 +42,9 @@ So a Π-type is a proposition exactly when its codomain is a proposition. When t
 
 ::: proof
 If $b = 0$, then $\mathrm{imax}\,a\,b = 0 \le \max\,a\,b$. If $b \ge 1$, then $\mathrm{imax}\,a\,b = \max\,a\,b \ge b \ge 1$. This gives both parts. For a Π-type with $A : \mathrm{Sort}\,u$ and $B : \mathrm{Sort}\,v$, part 1 says that $\mathrm{imax}\,u\,v = 0$ exactly when $v = 0$, and part 2 gives the level $\max\,u\,v$ when $v \ge 1$.
+:::
+
+::: lean prop:univ-imax-prop
 :::
 
 ## Deciding constraints

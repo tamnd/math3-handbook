@@ -14,6 +14,9 @@ Let $\hat{L} \hat{U} \approx PA$ be computed factors and $x_0$ a computed soluti
 3. set $x_{k + 1} = x_k + d_k$.
 :::
 
+::: lean def:dls-refinement
+:::
+
 In the Go function `Refine` one step is the loop below. The flag `extra` selects the residual: `Residual` computes it in working precision, and `Residual2` computes it with a fused multiply-add and an error-free sum, so that it is accurate to about twice the working precision.
 
 ```go file=examples/C1/linsys/linsys.go region=refine
@@ -45,6 +48,9 @@ $$ \lVert e_{k + 1} \rVert \le \frac{\eta}{1 - \eta} \lVert e_k \rVert + \frac{\
 Put $F = A^{-1} E_k$. Since $\lVert F \rVert < 1$, the matrix $I + F$ is invertible with $\lVert (I + F)^{-1} \rVert \le 1/(1 - \eta)$ by the Neumann series, and $A + E_k = A(I + F)$. Since $r_k = -A e_k$,
 $$ e_{k + 1} = e_k + d_k = (A + E_k)^{-1} \bigl( (A + E_k) e_k - A e_k + f_k \bigr) = (I + F)^{-1} A^{-1} (E_k e_k + f_k) . $$
 Take norms: $\lVert e_{k + 1} \rVert \le (\eta \lVert e_k \rVert + \varphi)/(1 - \eta)$. The factor $c = \eta/(1 - \eta)$ is less than 1 because $\eta < \frac{1}{2}$. By induction $\lVert e_k \rVert \le c^{k} \lVert e_0 \rVert + \frac{\varphi}{1 - \eta}(1 + c + \dots + c^{k - 1})$, and the sum tends to $\frac{\varphi}{1 - \eta} \cdot \frac{1}{1 - c} = \frac{\varphi}{1 - 2\eta}$.
+:::
+
+::: lean thm:dls-refinement
 :::
 
 Now insert the sizes. By @thm:dls-wilkinson, $E_k$ is the backward error of a solve, so $\eta \approx \kappa(A) \gamma_{3n} n^{2} \rho_n$, and the condition $\eta < \frac{1}{2}$ asks that $A$ is not too ill conditioned for the precision. The term $f_k$ is the error of the residual.

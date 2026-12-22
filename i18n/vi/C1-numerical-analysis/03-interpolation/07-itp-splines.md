@@ -1,7 +1,7 @@
 ---
 title: Spline bậc ba
 source: content/C1-numerical-analysis/03-interpolation/07-itp-splines.md
-source_hash: "c401c601"
+source_hash: "8d340ab1"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Tám điểm dữ liệu tại $x = 0, \dots, 7$. Màu đen: đa thức nội su
 
 ::: definition def:itp-spline (Spline bậc ba)
 Cho $a = x_0 < x_1 < \dots < x_n = b$ là các nút. Một **spline bậc ba** trên các nút đó là một hàm $s \in C^2[a, b]$ là đa thức bậc không quá 3 trên mỗi $[x_i, x_{i + 1}]$. Một **spline bậc ba tự nhiên** còn thỏa mãn $s''(a) = s''(b) = 0$.
+:::
+
+::: lean def:itp-spline
 :::
 
 Tên gọi này đến từ chiếc thước gỗ mỏng, spline, mà những người vẽ kỹ thuật uốn qua các chốt; Schoenberg đưa ra định nghĩa toán học [@schoenberg1946]. Hãy đếm các điều kiện cho một spline nội suy: $n$ đa thức bậc ba có $4n$ hệ số, và các giá trị tại các nút cùng tính liên tục của $s'$ và $s''$ tại $n - 1$ nút trong cho $2n + 2(n - 1) = 4n - 2$ điều kiện. Còn lại hai điều kiện, mỗi đầu một điều kiện. Spline tự nhiên lấy $s'' = 0$ tại đó.

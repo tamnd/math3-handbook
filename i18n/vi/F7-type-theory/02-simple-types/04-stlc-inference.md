@@ -1,7 +1,7 @@
 ---
 title: Suy luận kiểu
 source: content/F7-type-theory/02-simple-types/04-stlc-inference.md
-source_hash: "74e15516"
+source_hash: "7400287a"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Phép thế giữ các phép suy dẫn: nếu $\Gamma \vdash M : A$, thì $s(\Ga
 1. Một phương trình kiểu là một cặp kiểu, viết là $A = B$. Một **phép thế hợp nhất** của một tập hữu hạn $E$ các phương trình kiểu là một phép thế $s$ với $s(A) = s(B)$ cho mỗi phương trình $A = B$ trong $E$.
 2. Một phép thế hợp nhất $\sigma$ của $E$ là tổng quát nhất nếu mọi phép thế hợp nhất $s$ của $E$ phân tích qua nó: $s(A) = s(\sigma(A))$ cho mọi kiểu $A$.
 3. Một **kiểu chính** của một hạng thức thuần đóng $M$ là một kiểu $A$ với $\vdash M : A$ sao cho mọi kiểu $B$ với $\vdash M : B$ là một trường hợp riêng của $A$.
+:::
+
+::: lean def:stlc-unifier
 :::
 
 Hàm đồng nhất $\lambda x.x$ có kiểu chính $\alpha \to \alpha$: mỗi kiểu của nó là $B \to B$ với một $B$ nào đó, tức là trường hợp riêng $\alpha := B$. Hai kiểu chính của một hạng thức là trường hợp riêng của nhau, nên chúng chỉ khác nhau ở tên các biến, và ta nói về kiểu chính.

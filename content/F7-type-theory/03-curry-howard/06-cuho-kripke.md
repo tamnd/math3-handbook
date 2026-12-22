@@ -12,6 +12,9 @@ Think of a world as a state of knowledge, at a stage of research. At each stage 
 A **Kripke model** $K = (W, \leq, V)$ is a nonempty set $W$ of worlds with a partial order $\leq$ and a map $V$ that gives each world $w$ a set $V(w)$ of variables, such that $w \leq v$ implies $V(w) \subseteq V(v)$. The model is finite if $W$ is finite. If $w \leq v$, we say that $v$ is above $w$.
 :::
 
+::: lean def:cuho-kripke
+:::
+
 ::: definition def:cuho-forcing (Forcing)
 In a Kripke model, the relation $w \Vdash A$, read "$w$ forces $A$", is defined by induction on $A$:
 
@@ -23,6 +26,9 @@ In a Kripke model, the relation $w \Vdash A$, read "$w$ forces $A$", is defined 
 We write $w \nVdash A$ if $w$ does not force $A$, and $w \Vdash \Gamma$ if $w$ forces each formula of $\Gamma$.
 :::
 
+::: lean def:cuho-forcing
+:::
+
 Only clause 4 looks at other worlds. It reads the BHK clause for implication in terms of knowledge: $A \to B$ is established at $w$ when at each later stage at which $A$ is established, $B$ is too. For a negation, $w \Vdash \neg A$ if no world above $w$ forces $A$: $\neg A$ is established when $A$ can never be established. A model with one world is a valuation of F2, and in it forcing is truth.
 
 ::: lemma lem:cuho-persistence (Persistence)
@@ -31,6 +37,9 @@ If $w \Vdash A$ and $w \leq v$, then $v \Vdash A$.
 
 ::: proof
 By induction on $A$. For a variable this is the condition on $V$, and for $\bot$ there is nothing to show. The cases $\wedge$ and $\vee$ follow from the induction hypothesis. If $w \Vdash A \to B$ and $w \leq v$, then each $u \geq v$ is also $\geq w$ by transitivity, so each $u \geq v$ that forces $A$ forces $B$.
+:::
+
+::: lean lem:cuho-persistence
 :::
 
 ## A model that refutes the excluded middle
@@ -49,6 +58,9 @@ If $\Gamma \vdash_{\mathrm{i}} A$, then in every Kripke model every world $w$ wi
 
 ::: proof
 By induction on an intuitionistic derivation of $A$ whose open assumptions are in $\Gamma$, for all $\Gamma$ and $w$ at once. An assumption is in $\Gamma$, so $w$ forces it. The rules for $\wedge$ and ${\vee}\mathrm{I}$ follow from clauses 2 and 3. For ${\to}\mathrm{E}$, $w \Vdash B \to A$ and $w \Vdash B$ give $w \Vdash A$, with $v = w$ in clause 4. For ${\to}\mathrm{I}$, with the conclusion $A = B \to C$, the derivation of $C$ has its open assumptions in $\Gamma \cup \{B\}$; let $v \geq w$ with $v \Vdash B$. By persistence $v \Vdash \Gamma$, so the induction hypothesis at $v$ gives $v \Vdash C$, and so $w \Vdash B \to C$. For ${\vee}\mathrm{E}$, $w \Vdash B \vee C$ gives $w \Vdash B$ or $w \Vdash C$, and the induction hypothesis for the derivation of the matching branch, with $\Gamma \cup \{B\}$ or $\Gamma \cup \{C\}$, gives $w \Vdash A$. For ${\bot}\mathrm{E}$, the premise would give $w \Vdash \bot$, which never holds, so the case does not occur.
+:::
+
+::: lean prop:cuho-kripke-sound
 :::
 
 The rule RAA is not sound for Kripke models: the model above forces $\neg\neg p$ at $w_0$, but not $p$. So the proof breaks at RAA, as it must.

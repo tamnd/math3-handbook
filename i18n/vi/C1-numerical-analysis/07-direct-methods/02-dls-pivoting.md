@@ -1,7 +1,7 @@
 ---
 title: Chọn trụ
 source: content/C1-numerical-analysis/07-direct-methods/02-dls-pivoting.md
-source_hash: "5a68883b"
+source_hash: "b87f03d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,6 +57,9 @@ Các nhân tử nhỏ không ngăn được các phần tử tăng lên. Độ l
 **Hệ số tăng trưởng trụ** của phép khử trên $A$ là
 $$ \rho_n = \frac{\max_{i, j, k} \lvert a_{ij}^{(k)} \rvert}{\max_{i, j} \lvert a_{ij} \rvert} , $$
 trong đó $A^{(1)} = A, A^{(2)}, \dots, A^{(n)} = U$ là các ma trận của phép khử.
+:::
+
+::: lean def:dls-growth-factor
 :::
 
 Hàm Go `Growth` chạy cùng các vòng lặp và giữ lại phần tử lớn nhất:

@@ -1,0 +1,3 @@
+# The labels of figs/C6/c6-ltis-convolution.py in Vietnamese.
+# Alt: Hai cột, mỗi cột ba đồ thị. Trên cùng là đầu vào 1, 3, 2, 0, 2, 3, 1. Ở giữa là đáp ứng 1, 0.75, 0.5, 0.25 viết ngược, kết thúc tại thời điểm 2 ở bên trái và tại thời điểm 5 ở bên phải. Một dải màu nhạt cho thấy bốn thời điểm mà nó phủ. Dưới cùng là đầu ra, với giá trị 4.75 tại thời điểm 2 được đánh dấu ở bên trái và giá trị 5 tại thời điểm 5 được đánh dấu ở bên phải.
+# All labels of this figure are formulas, so the map is empty.

@@ -1,7 +1,7 @@
 ---
 title: Phương pháp cát tuyến
 source: content/C1-numerical-analysis/02-nonlinear-equations/04-nle-secant.md
-source_hash: "32b23528"
+source_hash: "2206e817"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Phương pháp Newton cần $f'$. Nhiều khi $f'$ không có công thức, ho�
 Từ hai điểm xuất phát $x_0 \ne x_1$, **phương pháp cát tuyến** lấy
 $$ x_{n + 1} = x_n - f(x_n) \frac{x_n - x_{n - 1}}{f(x_n) - f(x_{n - 1})} \qquad (n \ge 1) , $$ {#eq:nle-secant}
 không điểm của đường thẳng qua $(x_{n - 1}, f(x_{n - 1}))$ và $(x_n, f(x_n))$, miễn là $f(x_n) \ne f(x_{n - 1})$.
+:::
+
+::: lean def:nle-secant
 :::
 
 ```go file=examples/C1/roots/newton.go region=secant

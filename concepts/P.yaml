@@ -3647,3 +3647,40 @@
     vi: [hồi quy bằng quá trình Gauss]
   home: P4/09-gaussian-processes/07-gpr-regression
   prerequisites: [covariance-function, gaussian-random-vector]
+
+- id: blumenthal-zero-one-law
+  term:
+    en: Blumenthal's 0-1 law
+    vi: luật 0-1 Blumenthal
+  forms:
+    en: [Blumenthal 0-1 law]
+    vi: [luật 0-1 của Blumenthal]
+  home: P4/11-brownian-paths/02-bpth-blumenthal
+  prerequisites: [brownian-motion, filtration, kolmogorov-zero-one-law]
+- id: levy-modulus-theorem
+  term:
+    en: Lévy's modulus of continuity theorem
+    vi: định lý môđun liên tục Lévy
+  forms:
+    en: [Lévy modulus of continuity]
+    vi: [môđun liên tục Lévy]
+  home: P4/11-brownian-paths/03-bpth-modulus
+  prerequisites: [brownian-motion, modulus-of-continuity]
+- id: point-of-increase
+  term:
+    en: point of increase
+    vi: điểm tăng
+  forms:
+    en: [points of increase]
+    vi: [các điểm tăng]
+  home: P4/11-brownian-paths/06-bpth-increase
+  prerequisites: [brownian-motion]
+- id: brownian-zero-set
+  term:
+    en: zero set of Brownian motion
+    vi: tập không điểm của chuyển động Brown
+  forms:
+    en: [Brownian zero set]
+    vi: [tập không điểm Brown]
+  home: P4/11-brownian-paths/07-bpth-zeros
+  prerequisites: [brownian-motion, measure-zero]

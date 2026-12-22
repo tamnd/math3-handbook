@@ -1,0 +1,12 @@
+key: turyn1961
+type: article
+authors: [R. Turyn, J. Storer]
+title: On binary sequences
+journal: Proceedings of the American Mathematical Society
+volume: 12
+number: 3
+year: 1961
+pages: 394-399
+doi: 10.1090/s0002-9939-1961-0125026-2
+open: true
+note: Proves that a Barker code of odd length has length at most 13.

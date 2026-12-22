@@ -1,7 +1,7 @@
 ---
 title: "Hệ T của Gödel"
 source: content/F7-type-theory/08-inductive-types/01-indt-system-t.md
-source_hash: "fa3a2c6a"
+source_hash: "07fa4137"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ \frac{}{\Gamma \vdash 0 : \mathbb{N}} \qquad \frac{\Gamma \vdash n : \mathbb{
 Các hằng $S$ và $R_A$ luôn được viết với đủ mọi đối số của chúng. Bên cạnh bước β có hai bước cho hàm đệ quy nguyên thủy:
 $$ R_A\,a\,g\,0 \to a, \qquad R_A\,a\,g\,(S\,n) \to g\,n\,(R_A\,a\,g\,n). $$
 Chữ số $\underline{k}$ là $S(S(\cdots(S\,0)))$ với $k$ ký hiệu $S$.
+:::
+
+::: lean def:indt-system-t
 :::
 
 Hàm đệ quy nguyên thủy là phép đệ quy nguyên thủy tại mọi kiểu. Trên một chữ số nó mở ra một lần cho mỗi $S$, và kết quả là $g$ được áp dụng ngần ấy lần (@fig:indt-system-t). Hàm số liền trước là $\mathit{pred} = \lambda n{:}\mathbb{N}.R_{\mathbb{N}}\,0\,(\lambda k{:}\mathbb{N}.\lambda r{:}\mathbb{N}.k)\,n$, còn phép cộng và phép nhân là @exr:indt-add-mul. Một hàm đệ quy nguyên thủy tại kiểu $\mathbb{N} \to \mathbb{N}$ định nghĩa hàm Ackermann, hàm không đệ quy nguyên thủy, vì hàng $m + 1$ là phép lặp của hàng $m$:

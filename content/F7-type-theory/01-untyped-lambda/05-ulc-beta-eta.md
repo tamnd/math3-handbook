@@ -17,6 +17,9 @@ A β-redex is a term $(\lambda x.M) N$, and its contractum is $M[x := N]$. A ste
 A term with no β-redex is in β-normal form, or normal form for short; this is the [[normal-form|normal form]] of F4 for the rule β. A term $N$ in normal form with $M \twoheadrightarrow_\beta N$ is a normal form of $M$.
 :::
 
+::: lean def:ulc-beta-eta
+:::
+
 If $M \to_\beta N$, then $N$ is a one-step reduct of $M$, and if $M \twoheadrightarrow_\beta N$, then $N$ is a reduct of $M$.
 
 The rule η says that a function is fixed by its values: $\lambda x.M x$ sends each $N$ to $M N$, as $M$ does. The condition $x \notin \operatorname{FV}(M)$ matters: $\lambda x.x x$ is not an η-redex, since $M$ would be $x$, and removing $\lambda x$ would set the bound $x$ free. On indices, the η-redex is $\lambda.M\,0$ with the index $0$ not free in $M$, and its contractum is $\mathrm{shift}^{-1}_0(M)$. The [[definitional-equality|definitional equality]] of Lean (@def:typ-definitional-equality) applies a `fun` to its argument, which is β, and Lean's kernel also checks terms up to η. So `rfl` proves both of the following equations.
@@ -78,6 +81,9 @@ The first term has three steps: η at the root, β inside, and η on the inner $
 A term $M$ is **weakly normalizing** if it has a normal form. It is **strongly normalizing** if there is no infinite sequence $M = M_0 \to_\beta M_1 \to_\beta M_2 \to_\beta \cdots$. WN and SN are the sets of the weakly and of the strongly normalizing terms. For $M \in \mathrm{SN}$, $\nu(M)$ is the length of the longest reduction of $M$.
 :::
 
+::: lean def:ulc-normalizing
+:::
+
 A strongly normalizing term is weakly normalizing: a reduction that cannot go on for ever stops, at a normal form. For $M \in \mathrm{SN}$ the number $\nu(M)$ exists, since a term has finitely many redexes, so the reductions of $M$ form a finitely branching tree with no infinite path, and such a tree is finite (@exr:ulc-nu). A strongly normalizing term can still have a large graph and long reductions. The term $(\lambda f.\lambda x.f(f x))(\lambda f.\lambda x.f(f x))$ computes $2^2$ in the coding of numbers by terms that the Link section at the end of this chapter recalls. It has $12$ terms in its reduction graph and $\nu = 6$. The function `Longest` of the package computes $\nu$ by a search of the graph. In the table, $S = \lambda x.\lambda y.\lambda z.x z(y z)$ and $K = \lambda x.\lambda y.x$, two of the combinators of Curry, the closed terms that he took as the basic functions [@curry1958].
 
 ```text
@@ -99,6 +105,9 @@ Not every term has a normal form. The term $\omega = \lambda x.x x$ applies its 
 1. The only redex of $\Omega$ is $\Omega$ itself, since the two $\lambda$-terms $\lambda x.x x$ are in normal form. Its contractum is $(x x)[x := \lambda x.x x] = \Omega$. So every reduction of $\Omega$ is $\Omega \to_\beta \Omega \to_\beta \cdots$, and never reaches a normal form.
 2. Contracting the root gives $y[x := \Omega] = y$, a normal form. Contracting $\Omega$ inside gives the term back, so $(\lambda x.y)\,\Omega \to_\beta (\lambda x.y)\,\Omega \to_\beta \cdots$ is an infinite reduction.
 3. Let $D = \lambda x.x x x$, of size $6$, and let $T_k = D D D \cdots D$ with $k + 2$ copies of $D$, brackets to the left, so that $T_0 = D D$ and $T_{k+1} = T_k D$. The term $D$ is in normal form, so the only redex of $T_k$ is its first $D D$. Contracting it gives $(x x x)[x := D] = D D D$ in place of $D D$, so $T_k \to_\beta T_{k+1}$, and this is the only step of $T_k$. So the only reduction of $T_0$ is $T_0 \to_\beta T_1 \to_\beta T_2 \to_\beta \cdots$. The size of $T_k$ is $13 + 7k$, and no $T_k$ is in normal form.
+:::
+
+::: lean prop:ulc-omega
 :::
 
 @fig:ulc-omega draws the graphs of $\Omega$ and $(\lambda x.y)\,\Omega$, and that of $K I \Omega$, where $I = \lambda x.x$: it reaches $\lambda x.x$ in two steps, and each of its first two terms has a step to itself.

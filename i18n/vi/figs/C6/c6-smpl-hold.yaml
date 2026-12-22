@@ -1,0 +1,4 @@
+# The labels of figs/C6/c6-smpl-hold.py in Vietnamese.
+# Alt: Hai đồ thị. Bên trái: một đường cong trơn và mảnh với tám mẫu được đánh dấu, đường bậc thang giữ mỗi mẫu cho đến mẫu tiếp theo, và các đoạn thẳng nét đứt nối các mẫu. Bên phải: hai đường cong bắt đầu từ 1 và giảm về 0 tại tốc độ F. Đường của khâu giữ nằm trên đường của phép nối bằng đoạn thẳng, và giá trị 0.64 của nó tại F/2 được đánh dấu.
+"(a)~between the samples": "(a)~giữa các mẫu"
+"(b)~the factors on the spectrum": "(b)~các thừa số nhân vào phổ"

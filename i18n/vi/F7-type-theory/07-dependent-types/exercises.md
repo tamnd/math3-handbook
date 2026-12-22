@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F7-type-theory/07-dependent-types/exercises.md
-source_hash: "38a8715b"
+source_hash: "9f5c06c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -94,4 +94,7 @@ Theo Barendregt. Hãy định nghĩa một ánh xạ $|\cdot|$ từ $\lambda P$ 
 
 ::: exercise exr:dept-lean-sigma {level=2 lean=true}
 Cho `p : (n : Nat) × Fin (n + 1)` là `⟨3, 2⟩`. Hãy chứng minh trong Lean bằng `rfl` rằng `p.fst = 3` và `p.snd = 2`. Vì sao mệnh đề thứ hai có nghĩa, và chữ số `2` nhận kiểu gì?
+:::
+
+::: lean exr:dept-lean-sigma
 :::

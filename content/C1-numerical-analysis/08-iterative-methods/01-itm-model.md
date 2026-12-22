@@ -18,6 +18,9 @@ $$ (A_2 u)_{ij} = \frac{4 u_{ij} - u_{i - 1, j} - u_{i + 1, j} - u_{i, j - 1} - 
 where $u_{ij} = 0$ when $i$ or $j$ is 0 or $m + 1$. The system $A_2 u = f$, with $f_{ij} = f(jh, ih)$, is the [model problem]{.idx} of this chapter.
 :::
 
+::: lean def:itm-discrete-laplacian
+:::
+
 The formula @eq:itm-five-point is the five-point [stencil]{.idx}: the weight 4 at the point and $-1$ at its four neighbours. If we number the unknowns row by row, with $u_{ij}$ in place $(i - 1) m + j$, then $A_2$ is block tridiagonal:
 $$ A_2 = \frac{1}{h^{2}} \begin{pmatrix} T & -I & & \\ -I & T & \ddots & \\ & \ddots & \ddots & -I \\ & & -I & T \end{pmatrix} , \qquad T = \begin{pmatrix} 4 & -1 & & \\ -1 & 4 & \ddots & \\ & \ddots & \ddots & -1 \\ & & -1 & 4 \end{pmatrix} , $$
 with $m$ blocks of order $m$. @fig:itm-laplacian shows the stencil and the pattern for $m = 4$. In the language of Chapter 7, $A_2$ is a band matrix with bandwidths $p = q = m$, and it has at most five nonzero entries in a row.
