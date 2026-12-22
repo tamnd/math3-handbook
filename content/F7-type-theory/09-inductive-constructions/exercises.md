@@ -82,6 +82,9 @@ Run `cic -env`, which prints the environment of the chapter and the declarations
 In Lean, run `#print Nat.rec` and `#check @Nat.add`, and read the motive, the minor premises and the two rules. Prove `Nat.add n 0 = n` by `rfl`. Then prove `Nat.add 0 n = n` with `Nat.rec`, and say why `rfl` does not work there.
 :::
 
+::: lean exr:cic-lean
+:::
+
 ::: exercise exr:cic-vec-iota {level=3}
 Check the ι case of the proof of @thm:cic-subject-reduction by hand for the recursor `Vec.rec.{1}` that `cic -env` prints, at the major premise `Vec.cons α a n v`. Write the type of each part, the type of the left side, the right side of the ι-step and its type, and the conversion that makes the two types equal.
 :::

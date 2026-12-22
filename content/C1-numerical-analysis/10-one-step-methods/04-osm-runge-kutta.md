@@ -12,6 +12,9 @@ $$ k_i = f\Big( t_n + c_i h, \; y_n + h \sum_{j = 1}^{s} a_{ij} k_j \Big) \quad 
 The method is [explicit]{.idx} if $a_{ij} = 0$ for $j \ge i$, and [implicit]{.idx} otherwise. The point $Y_i = y_n + h \sum_j a_{ij} k_j$ is the [stage value]{.idx} $i$, and $k_i$ is the slope at it.
 :::
 
+::: lean def:osm-runge-kutta
+:::
+
 In an explicit method $k_1 = f(t_n, y_n)$, and each $k_i$ uses only $k_1, \dots, k_{i - 1}$, so the slopes are computed one after the other. An implicit method needs to solve a system for $k_1, \dots, k_s$; @sec:osm-implicit treats the simplest cases. We always assume $c_i = \sum_j a_{ij}$: the time $t_n + c_i h$ of a stage matches the step from $y_n$ to $Y_i$.
 
 The coefficients are written in a **Butcher tableau**:

@@ -1,7 +1,7 @@
 ---
 title: "Các quy tắc"
 source: content/F7-type-theory/09-inductive-constructions/02-cic-rules.md
-source_hash: "184ff5e1"
+source_hash: "d1705fea"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Một **môi trường toàn cục** $\mathcal{E}$ là một danh sách hữu h�
 3. một khai báo quy nạp của một hàm tạo kiểu $T$ cùng các hàm tạo của nó, như trong @def:indt-declaration, thêm vào các hằng $T$, $T.c$ cho mỗi hàm tạo $c$, và các hàm đệ quy nguyên thủy $T.\mathrm{rec}$.
 
 Mỗi tên được khai báo nhiều nhất một lần, và mỗi khai báo chỉ dùng các hằng được khai báo trước nó. Môi trường là hợp lệ khi, với mỗi khai báo, $A$ là một kiểu và $t : A$ trong môi trường đứng trước nó, và mỗi khai báo quy nạp thỏa mãn @def:cic-inductive ở đó.
+:::
+
+::: lean def:cic-environment
 :::
 
 Các hằng của một môi trường có kiểu đóng, nên một hằng có thể được dùng trong mọi ngữ cảnh. Một định nghĩa $c : A := t$ cho bước δ $c \to_\delta t$.
@@ -33,6 +36,9 @@ trong đó $\mathcal{E}$ hợp lệ, $\Gamma$ là một ngữ cảnh hợp lệ 
 2. các bước δ $c \to_\delta t$ với mỗi định nghĩa $c : A := t$ của $\mathcal{E}$;
 3. các bước ι của các hàm đệ quy nguyên thủy của $\mathcal{E}$, như trong @def:indt-recursor;
 4. các phương trình η $\lambda x{:}A.f\,x \equiv f$, trong đó $x$ không tự do trong $f$.
+:::
+
+::: lean def:cic-judgement
 :::
 
 Các quy tắc cho loại, Π, λ và phép áp dụng là các quy tắc của hệ kiểu thuần với các loại $\mathrm{Sort}\,u$, các tiên đề $\mathrm{Sort}\,u : \mathrm{Sort}\,(u+1)$ và các quy tắc $(u, v, \mathrm{imax}(u, v))$. Quy tắc cho Π có hai trường hợp. Nếu $B$ là một mệnh đề, thì $v = 0$ và $\Pi x{:}A.B$ là một mệnh đề, bất kể loại của $A$ là gì: đây là tính phi vị từ của `Prop`, quy tắc $(\square, *)$ của phép tính các cấu trúc. Ngược lại, cấp là giá trị lớn nhất, và phân cấp phía trên `Prop` là vị từ: $\Pi x{:}\mathrm{Type}.\,x$ có kiểu $\mathrm{Type}\,1$, chứ không phải $\mathrm{Type}$. Tiên đề $\mathrm{Sort}\,u : \mathrm{Sort}\,u$ sẽ dẫn tới nghịch lý của Girard, mà Chương 10 dựng lên.

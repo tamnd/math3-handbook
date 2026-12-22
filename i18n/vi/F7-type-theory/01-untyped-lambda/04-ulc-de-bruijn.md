@@ -1,7 +1,7 @@
 ---
 title: Chỉ số de Bruijn
 source: content/F7-type-theory/01-untyped-lambda/04-ulc-de-bruijn.md
-source_hash: "2ee00990"
+source_hash: "6b363128"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Các hạng thức có chỉ số được định nghĩa bởi các quy tắc s
 3. $\ulcorner \lambda x.M \urcorner_\Gamma = \lambda.\ulcorner M \urcorner_{\Gamma, x}$.
 
 Phép dịch của $M$ là $\ulcorner M \urcorner = \ulcorner M \urcorner_{\varnothing}$, với danh sách rỗng. Số thay cho một lần xuất hiện ràng buộc là **chỉ số de Bruijn** của nó: số nút $\lambda$ nằm ngặt giữa lần xuất hiện đó và toán tử ràng buộc của nó.
+:::
+
+::: lean def:ulc-de-bruijn
 :::
 
 Danh sách $\Gamma$ chứa tên của các nút $\lambda$ phía trên vị trí hiện tại, nút gần nhất ở cuối. Một biến tự do giữ tên của nó. Các chỉ số bắt đầu từ $0$, như các chỉ số của Lean. Chính de Bruijn bắt đầu từ $1$ [@debruijn1972]. Ví dụ,
@@ -51,6 +54,9 @@ $$ i[j := N] = \begin{cases} N & \text{nếu } i = j, \\ i & \text{nếu } i \ne
 $$ (\lambda.M)[j := N] = \lambda.(M[j + 1 := \mathrm{shift}^1_0(N)]), \qquad (M P)[j := N] = M[j := N]\; P[j := N]. $$
 Bước β trên chỉ số là
 $$ (\lambda.M)\, N \;\to\; \mathrm{shift}^{-1}_0\big(M[0 := \mathrm{shift}^1_0(N)]\big). $$ {#eq:ulc-beta-indices}
+:::
+
+::: lean def:ulc-shift
 :::
 
 Dưới $\lambda$ ngưỡng tăng thêm $1$, vì các chỉ số nhỏ hơn nó giờ trỏ tới các toán tử ràng buộc bên trong hạng thức. Trong phép thế, chỉ số của biến bị thay tăng thêm $1$ dưới mỗi $\lambda$, và $N$ được dịch chuyển $1$ để các chỉ số tự do của nó vẫn trỏ ra ngoài. Trong @eq:ulc-beta-indices, $\lambda$ biến mất, nên các chỉ số của thân trỏ vượt qua nó giảm đi $1$; đối số được dịch chuyển lên trước để việc giảm này giữ nó như cũ. Thuật toán sau đây là ba định nghĩa này; @alg:ulc-parse đưa ra phép dịch.
@@ -122,6 +128,9 @@ Với mỗi hạng thức $M$ có chỉ số và mỗi $c \ge 0$:
 
 ::: proof
 Bằng quy nạp theo $M$, cho mọi $c$ cùng lúc, vì ngưỡng thay đổi dưới $\lambda$. Với một chỉ số $i$: ở phần 1, $i + 0 = i$. Ở phần 2, nếu $i \ge c$ thì $i + e \ge c$, nên cả hai vế là $i + e + d$; nếu $i < c$, cả hai vế là $i$. Ở phần 3, nếu $i \ge c$ thì $i + 1 \ge c$, và kết quả là $i + 1 - 1 = i$; nếu $i < c$, không phép dịch chuyển nào thay đổi $i$. Một biến không bị phép dịch chuyển nào thay đổi. Với $\lambda.M$ và $M N$, giả thiết quy nạp, với ngưỡng $c + 1$ dưới $\lambda$, cho kết quả.
+:::
+
+::: lean prop:ulc-shift
 :::
 
 ## Trở lại với tên

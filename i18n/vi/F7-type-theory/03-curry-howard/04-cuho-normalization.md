@@ -1,7 +1,7 @@
 ---
 title: Chuẩn hóa chứng minh
 source: content/F7-type-theory/03-curry-howard/04-cuho-normalization.md
-source_hash: "93b86dcc"
+source_hash: "b36d76cd"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ và tương tự cho $\operatorname{inr}_A M$ với $N_2[y := M]$. Ta gọi chú
 3. Một phép loại bỏ $E[\operatorname{case} M \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2]$ mà phần chính là một case, thuộc loại $\vee\mathrm{c}$. Kết quả rút gọn của nó là $\operatorname{case} M \operatorname{of} \operatorname{inl} x \Rightarrow E[N_1] \mid \operatorname{inr} y \Rightarrow E[N_2]$, với $x$ và $y$ được đổi tên trước nếu chúng tự do trong $E$.
 
 Một bước $M \to M'$ thay một đường vòng trong $M$ bằng kết quả rút gọn của nó. Một hạng thức chứng minh là *chuẩn tắc* nếu nó không có đường vòng. Một phép suy dẫn có một đường vòng, hoặc là chuẩn tắc, nếu hạng thức chứng minh của nó có một đường vòng, hoặc là chuẩn tắc.
+:::
+
+::: lean def:cuho-detour
 :::
 
 Các bước thuộc loại thứ ba là các *phép chuyển giao hoán*. Một phép suy dẫn có ${\vee}\mathrm{E}$ suy dẫn ra $C$ hai lần, mỗi nhánh một lần, rồi loại bỏ $C$ ở dưới quy tắc. Phép chuyển dời phép loại bỏ lên vào hai nhánh, nơi nó có thể gặp phép đưa vào của $C$ và tạo thành một đường vòng thuộc loại thứ nhất. Không có các bước này, một hạng thức chuẩn tắc vẫn có thể đưa vào một phép nối trong một nhánh của một case và loại bỏ nó ở dưới case, và tính chất công thức con dưới đây sẽ không đúng.
@@ -166,6 +169,9 @@ func Normalize(g Context, m *Term, limit int) ([]*Term, []string, bool) {
 2. Mọi hạng thức chứng minh đều có một dạng chuẩn tắc: một dãy bước nào đó xuất phát từ nó kết thúc ở một hạng thức chuẩn tắc [@prawitz1965].
 :::
 
+::: lean thm:cuho-normalization
+:::
+
 Ta chứng minh phần 1 và lấy phần 2 từ Prawitz.
 
 ::: proof
@@ -184,6 +190,9 @@ Bằng quy nạp theo $A$. Một kết quả rút gọn một bước của $\op
 Nếu $A$ là một nguyên tử hoặc $\bot$, ta phải chỉ ra $\operatorname{abort}_A P \in \mathrm{SN}$. Bằng quy nạp theo cặp của $P$, mỗi kết quả rút gọn một bước nằm trong SN, nên $\operatorname{abort}_A P$ nằm trong SN.
 
 Nếu $A = B \to C$, lấy $N \in \mathrm{Red}_B$; ta chỉ ra $(\operatorname{abort}_A P) N \in \mathrm{Red}_C$ bằng CR3 cho $C$, vì phép áp dụng này là trung tính. Ở đây $N \in \mathrm{SN}$ theo CR1, và ta dùng quy nạp theo $\nu(N)$ và cặp của $P$. Các kết quả rút gọn một bước của nó có hai loại. Kết quả rút gọn $\operatorname{abort}_C P$ của đường vòng ở gốc nằm trong $\mathrm{Red}_C$ theo giả thiết quy nạp theo kiểu. Các hạng thức $(\operatorname{abort}_A P') N$, $(\operatorname{abort}_A Q) N$ và $(\operatorname{abort}_A P) N'$ nằm trong $\mathrm{Red}_C$ theo quy nạp theo $\nu(N)$ và cặp của $P$, với CR2 cho $N'$. Nếu $A = B \wedge C$, cùng lập luận đó áp dụng cho $\operatorname{fst} (\operatorname{abort}_A P)$ và $\operatorname{snd} (\operatorname{abort}_A P)$.
+:::
+
+::: lean lem:cuho-abort
 :::
 
 Các phép chuyển giao hoán là lý do định lý được tách làm hai. Tính chuẩn hóa mạnh cũng đúng khi có chúng, nhưng chứng minh cần nhiều hơn phương pháp của Tait như Chương 2 trình bày. Các hạng thức khả quy của $A \vee B$ phải được định nghĩa thông qua các hạng thức case tháo chúng ra, và Girard cho chứng minh theo dạng này [@girard1989].
@@ -228,6 +237,9 @@ Không có hạng thức chứng minh đóng nào của $\bot$. Vậy $\nvdash_{
 
 ::: proof
 Cho $\vdash M : \bot$. Theo @thm:cuho-normalization, $M$ có một dạng chuẩn tắc $N$, và $\vdash N : \bot$. Theo @lem:cuho-normal-shape, $N$ là một phép đưa vào, một xương sống, một abort của một xương sống hoặc một case trên một xương sống. Nó không phải là một phép đưa vào, vì không phép đưa vào nào có kiểu $\bot$. Trong ba dạng kia, $N$ là $S$, $\operatorname{abort}_\bot S$ hoặc một case trên $S$, với một xương sống $S$ không nằm bên trong một $\lambda$ hay một nhánh của $N$. Đầu của $S$ là một biến, và vì $S$ không nằm dưới biến ràng buộc nào của $N$, đầu là tự do trong $N$. Vậy $N$ không đóng, mâu thuẫn.
+:::
+
+::: lean prop:cuho-consistency
 :::
 
 ::: proposition prop:cuho-disjunction (Tính chất tuyển)

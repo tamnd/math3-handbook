@@ -12,6 +12,9 @@ $$ Z_k = A \hat Q_{k - 1} , \qquad Z_k = \hat Q_k \hat R_k , $$
 where $\hat Q_k \hat R_k$ is the QR factorization of $Z_k$ with positive diagonal in $\hat R_k$.
 :::
 
+::: lean def:evc-simultaneous
+:::
+
 The first column of $\hat Q_k$ runs the power method. The span of the first $i$ columns is $A^k$ applied to the span of the first $i$ columns of $\hat Q_0$, and the QR factorization only picks an orthonormal basis of it. When $\lvert \lambda_i \rvert > \lvert \lambda_{i + 1} \rvert$, this span tends to the invariant subspace of $v_1, \dots, v_i$, at the rate $\lvert \lambda_{i + 1} / \lambda_i \rvert$ [@golubvanloan2013, Section 7.3]. So column $i$ of $\hat Q_k$, which is orthogonal to the first $i - 1$, tends to the direction in that subspace that is orthogonal to $v_1, \dots, v_{i - 1}$.
 
 Example: For a real symmetric $A$ these directions are the eigenvectors $v_1, \dots, v_n$ themselves, and $\hat Q_k^{\mathsf T} A \hat Q_k$ tends to the diagonal matrix of the eigenvalues.
@@ -40,6 +43,9 @@ $$ A^{k} = A \bar Q_{k - 1} \bar R_{k - 1} = \bar Q_{k - 1} A_{k - 1} \bar R_{k 
 where the second step uses $A \bar Q_{k - 1} = \bar Q_{k - 1} A_{k - 1}$. For the last claim, suppose $\hat Q_{k - 1} = \bar Q_{k - 1}$. Then $Z_k = A \bar Q_{k - 1} = \bar Q_{k - 1} A_{k - 1} = \bar Q_k R_k$, a QR factorization with positive diagonal. Since $Z_k$ is invertible, this factorization is unique, so $\hat Q_k = \bar Q_k$.
 :::
 
+::: lean thm:evc-qr-simultaneous
+:::
+
 So the entry $(i, j)$ of $A_k$ is $q_i^{\mathsf T} A q_j$ for the columns $q_i$ of $\bar Q_k$. For a symmetric $A$ with $\lvert \lambda_1 \rvert > \dots > \lvert \lambda_n \rvert$, the off-diagonal entries tend to 0 and the subdiagonal entry $(j + 1, j)$ falls by about $\lvert \lambda_{j + 1} / \lambda_j \rvert$ per step [@trefethenbau1997, Lecture 28]. The QR algorithm does this work with no explicit $A^k$, and the orthogonal factors keep it backward stable. A2 reduces $A$ to Hessenberg form first (@thm:nla-hessenberg), since a QR step keeps that form and then costs $O(n^{2})$ flops (@thm:nla-qr-step); a symmetric matrix becomes tridiagonal, and a step costs $O(n)$.
 
 @fig:evc-qr (a) runs 40 unshifted steps on the tridiagonal matrix $B$ of @fig:evc-rqi. The four subdiagonal entries fall by the ratios $0.73$, $0.71$, $0.60$ and $0.14$. Only the last converges in a useful time.
@@ -58,6 +64,9 @@ Take $A = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$, with the eigenvalues $1
 Let the trailing $2 \times 2$ block of $H$ be $\begin{pmatrix} a & b \\ c & d \end{pmatrix}$. The **Wilkinson shift** is the eigenvalue of this block that is closer to $d$. For a symmetric block ($c = b$) it is
 $$ s = d - \frac{\operatorname{sign}(\delta) \, b^{2}}{\lvert \delta \rvert + \sqrt{\delta^{2} + b^{2}}} , \qquad \delta = \frac{a - d}{2} , $$ {#eq:evc-wilkinson-shift}
 with $\operatorname{sign}(0) = 1$.
+:::
+
+::: lean def:evc-wilkinson-shift
 :::
 
 In @ex:evc-qr-stall the block is the whole matrix, and the Wilkinson shift is an exact eigenvalue, so one step deflates. In general the shift is as good as the Rayleigh shift near convergence, since then $b$ is small and $s - d = O(b^{2})$. Far from convergence it uses more of the matrix. Wilkinson proved that for a symmetric tridiagonal matrix the QR algorithm with this shift always converges [@wilkinson1968], and in practice it takes two or three steps per eigenvalue. The shifted loop of `Eig`, with the deflation test, is:

@@ -1,7 +1,7 @@
 ---
 title: Kiểu thương trong nhân kiểm tra
 source: content/F7-type-theory/12-lean-kernel/04-lkern-quotients.md
-source_hash: "eb187979"
+source_hash: "7564337d"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$
 $$ {#eq:lkern-quot-iota}
 
 Tiên đề `Quot.sound` có kiểu $r\,a\,b \to \mathrm{Quot.mk}\,r\,a = \mathrm{Quot.mk}\,r\,b$.
+:::
+
+::: lean def:lkern-quot
 :::
 
 Trước khi thêm bốn hằng, nhân kiểm tra xét xem môi trường có `Eq` với hàm tạo duy nhất của nó là `Eq.refl` hay không, vì kiểu của `Quot.lift` nhắc tới `Eq`. Quy tắc @eq:lkern-quot-iota nằm trong `whnf_core` (@def:lkern-whnf, bước 3, và @fig:lkern-quot). Nếu đối số thứ sáu của `Quot.lift`, hoặc đối số thứ năm của `Quot.ind`, có dạng chuẩn tắc đầu yếu `Quot.mk r a`, nhân kiểm tra áp dụng hàm vào `a`.
@@ -76,6 +79,9 @@ Nhân kiểm tra phải chỉ ra rằng kiểu này bằng $f = g$ theo định 
 4. một bước β cho $f\,x$, chính là vế phải.
 
 Cùng bốn bước đó chỉ ra $e\,(\mathrm{Quot.mk}\,E\,g) \equiv g$. Các hằng của hạng thức là `Quot`, `Quot.mk`, `Quot.lift`, `Quot.liftOn`, `congrArg`, `Eq` và `Quot.sound`, và chỉ hằng cuối cùng là một tiên đề, nên `#print axioms funext` cho `[Quot.sound]`.
+:::
+
+::: lean thm:lkern-funext
 :::
 
 Bước ι ở bước 3 làm công việc mà F4 đã làm bằng quy tắc của @thm:sfq-lift (@exr:lkern-funext-proof).

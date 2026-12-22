@@ -1,7 +1,7 @@
 ---
 title: Phương pháp Taylor
 source: content/C1-numerical-analysis/10-one-step-methods/03-osm-taylor.md
-source_hash: "af3d18a0"
+source_hash: "f95a1ae3"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Khi đó $y^{(k + 1)}(t) = f^{[k]}(t, y(t))$, theo quy nạp và quy tắc dây 
 ::: definition def:osm-taylor (Phương pháp Taylor)
 **Phương pháp Taylor** bậc $p$ là phương pháp một bước với
 $$ \Phi(t, y; h) = \sum_{k = 1}^{p} \frac{h^{k - 1}}{k!} f^{[k - 1]}(t, y) , \qquad y_{n + 1} = y_n + h f(t_n, y_n) + \frac{h^{2}}{2} f^{[1]}(t_n, y_n) + \dots + \frac{h^{p}}{p!} f^{[p - 1]}(t_n, y_n) . $$ {#eq:osm-taylor}
+:::
+
+::: lean def:osm-taylor
 :::
 
 ::: proposition prop:osm-taylor-order (Bậc của phương pháp Taylor)

@@ -1,7 +1,7 @@
 ---
 title: Cầu phương Gauss
 source: content/C1-numerical-analysis/06-quadrature/05-qdr-gauss.md
-source_hash: "912b3a31"
+source_hash: "c620d62e"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ Cho $\omega \ge 0$ là một hàm trọng trên $[a, b]$ với $\int_a^b \omega 
 Công thức Gauss với $n$ nút cho hàm trọng $\omega$ là công thức nội suy (@prop:qdr-interpolatory) có các nút $x_1, \dots, x_n$ là các không điểm của $p_n$. Phép lấy tích phân bằng các công thức Gauss được gọi là **cầu phương Gauss**. Với $\omega = 1$ trên $[-1, 1]$, khi $p_n$ là một bội của đa thức Legendre $P_n$, nó được gọi là cầu phương Gauss-Legendre.
 :::
 
+::: lean def:qdr-gauss
+:::
+
 ::: theorem thm:qdr-gauss-exact (Tính chính xác của các công thức Gauss)
 Công thức Gauss với $n$ nút chính xác với mọi đa thức bậc không quá $2n - 1$.
 :::
 
 ::: proof
 Cho $\deg q \le 2n - 1$. Chia cho $p_n$: $q = s \, p_n + r$ với $\deg s \le n - 1$ và $\deg r \le n - 1$. Khi đó $\int \omega s p_n = \langle s, p_n \rangle = 0$, vì $p_n$ trực giao với mọi đa thức bậc thấp hơn, và do đó $I(q) = I(r)$. Tại các nút, $p_n(x_j) = 0$, nên $Q_n(q) = Q_n(r)$. Công thức là nội suy với $n$ nút, nên nó chính xác với $r$, và $Q_n(q) = Q_n(r) = I(r) = I(q)$.
+:::
+
+::: lean thm:qdr-gauss-exact
 :::
 
 Không công thức nào với $n$ nút chính xác với mọi đa thức bậc $2n$: hãy áp dụng nó cho $\prod_j (x - x_j)^{2}$, điều mà @exr:qdr-no-degree-2n làm. Vậy các công thức Gauss có bậc cao nhất có thể.
@@ -32,6 +38,9 @@ Các trọng số của một công thức Gauss là dương, và $\sum_j w_j = 
 
 ::: proof
 Đa thức $\ell_j^{2}$ có bậc $2n - 2$, nên công thức chính xác với nó: $\int \omega \ell_j^{2} = \sum_i w_i \ell_j(x_i)^{2} = w_j$. Vế trái dương, vì $\ell_j^{2} \ge 0$ và nó không bằng không trên bất kỳ khoảng nào. Tổng là công thức áp dụng cho $f = 1$.
+:::
+
+::: lean prop:qdr-gauss-weights-positive
 :::
 
 Vậy $\sum_j \lvert w_j \rvert = \int \omega$, và công thức không bao giờ khuếch đại các sai số trong các giá trị của $f$, khác với các công thức Newton-Cotes của @sec:qdr-interpolatory. Với Gauss-Legendre và $n = 3$, các nút là $0, \pm \sqrt{3/5}$ với các trọng số $\frac{8}{9}, \frac{5}{9}, \frac{5}{9}$. Với $\int_{-1}^{1} e^{x}$, các công thức với $n = 2$ và $3$ có các sai số $7.7 \cdot 10^{-3}$ và $6.5 \cdot 10^{-5}$, so với $1.2 \cdot 10^{-2}$ của công thức Simpson với ba giá trị.

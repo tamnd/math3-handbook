@@ -25,6 +25,9 @@ A **kernel expression** of Lean 4 is a value of the type `Lean.Expr`, built by t
 A level is `zero`, `succ u`, `max u v`, `imax u v`, a parameter `param p`, or a level metavariable.
 :::
 
+::: lean def:lkern-expression
+:::
+
 The binder information of `lam` and `forallE`, which says whether the argument is explicit, implicit or an instance, is for the elaborator. The kernel ignores it, as it ignores the flag `nd` of `letE` and the metadata of `mdata`.
 
 The kernel accepts no metavariables. Before it checks a declaration, it tests that the type and the value contain neither `mvar` nor `fvar`, and it refuses the declaration otherwise. Free variables appear only inside the checker. When it goes under the binder of $\lambda x{:}A.\,b$, it replaces `bvar 0` in $b$ by a new `fvar` with the type $A$. This is the locally nameless way of Chapter 1: bound variables are numbers (@def:ulc-de-bruijn), and free variables have names, so no capture can happen. The name $x$ in `lam x A b bi` is kept only for printing.
@@ -52,6 +55,9 @@ The [[typing-environment|environment]] of the kernel maps names to constants. Ea
 8. a recursor, with its computation rules.
 
 A declaration may use only the constants that are already in the environment, with the exception of the types and constructors of one mutual inductive block, and a name is declared once.
+:::
+
+::: lean def:lkern-environment
 :::
 
 This is the global environment of @def:cic-environment, with more kinds. The kernel checks that the type of a theorem is a proposition, and it treats a theorem as having the hint `opaque`, so the check of @sec:lkern-checking unfolds it last. An opaque constant is checked like a definition, but it enters the environment like an axiom with a known witness, so its value is never unfolded.

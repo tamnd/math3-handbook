@@ -30,6 +30,9 @@ The product $Ax$ costs $2 \operatorname{nnz}(A)$ flops, where $\operatorname{nnz
 Let $A = LU$ be computed by elimination. An entry $(i, j)$ with $a_{ij} = 0$ and $l_{ij} \ne 0$ or $u_{ij} \ne 0$ is a **fill-in** entry. The fill-in of the factorization is the set of these entries.
 :::
 
+::: lean def:dls-fill-in
+:::
+
 The fill-in depends strongly on the order of the unknowns. @fig:dls-arrow shows the extreme case.
 
 ::: figure fig:dls-arrow {fig=c1-dls-arrow width=0.8}

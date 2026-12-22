@@ -14,6 +14,9 @@ $$ K(t) = \frac{1}{m!} \, E\bigl( x \mapsto (x - t)_+^{m} \bigr) , \qquad a \le 
 where $E$ acts on $(x - t)_+^{m}$ as a function of $x$.
 :::
 
+::: lean def:qdr-peano-kernel
+:::
+
 ::: theorem thm:qdr-peano (Peano kernel theorem)
 Let $E$ be the error of a rule on $[a, b]$ with nodes in $[a, b]$ and degree of exactness at least $m$, and let $f \in C^{m + 1}[a, b]$. Then
 $$ E(f) = \int_a^b K(t) \, f^{(m + 1)}(t) \, dt . $$ {#eq:qdr-peano}

@@ -81,6 +81,9 @@ $$ N(x) - p = e \Bigl( 1 - \frac{h}{m h + e h'} \Bigr) , \qquad N_m(x) - p = \fr
 with $h$ and $h'$ at $x$. Let $x \to p$.
 :::
 
+::: lean prop:nle-multiple-root
+:::
+
 Take $f(x) = (x - 1)^3 (x + 2)$, stored as $x^4 - x^3 - 3x^2 + 5x - 2$, from $x_0 = 2$. The plain errors shrink by $2/3$, and the modified errors satisfy $e_{n + 1} \approx e_n^2/9$, since $h'(1)/(3 h(1)) = 1/9$. The Go example prints the plain errors at $n = 10$ and $30$, the quotient $e_{20}/e_{19}$, and the modified errors:
 
 ```text
