@@ -226,7 +226,7 @@ example (U U' x v : ℝ → ℝ) (hU : ∀ q, HasDerivAt U (U' q) q)
     HasDerivAt (fun s => v s ^ 2 / 2 + U (x s)) 0 t := by
   have hT := ((hv t).pow 2).div_const 2
   have hP := (hU (x t)).comp t (hx t)
-  convert hT.add hP using 1
+  refine (hT.add hP).congr_deriv ?_
   push_cast
   ring
 ```
