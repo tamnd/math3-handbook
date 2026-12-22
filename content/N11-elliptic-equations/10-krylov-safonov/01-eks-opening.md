@@ -18,7 +18,9 @@ Then $0 < \gamma < 1$, and $A$ has the eigenvalue $1 + b$ in the direction of $x
 
 The second derivatives of $|x|^\gamma$ are $\gamma (\gamma - 1) |x|^{\gamma - 2}$ along the ray and $\gamma |x|^{\gamma - 2}$ across it. So $A : D^2 u = \gamma \, |x|^{\gamma - 2} \big( (1 + b)(\gamma - 1) + n - 1 \big)$, and the bracket is $0$ by the choice of $\gamma$. The rest of the check is @exr:eks-nonuniqueness.
 
-So for $1 \le p < \frac{n}{2-\gamma}$ the Dirichlet problem $A : D^2 u = 0$ in $B_1$, $u = 0$ on $\partial B_1$ has two solutions in $W^{2,p}(B_1)$, and all multiples of $|x|^\gamma - 1$ are solutions too. The coefficients are bounded and jump at one point only. The function $u$ is continuous on $\bar B_1$. It even has a strict minimum inside, so no maximum principle holds for it.
+::: pitfall pit:eks-almost-everywhere (An equation almost everywhere is not enough)
+For $1 \le p < \frac{n}{2-\gamma}$ the Dirichlet problem $A : D^2 u = 0$ in $B_1$, $u = 0$ on $\partial B_1$ has two solutions in $W^{2,p}(B_1)$, and all multiples of $|x|^\gamma - 1$ are solutions too. The coefficients are bounded and jump at one point only. The function $u$ is continuous on $\bar B_1$. It even has a strict minimum inside, so no maximum principle holds for it.
+:::
 
 ::: example ex:eks-numbers (Numbers in dimension 3)
 Let $n = 3$. For $b = 4$ we get $\gamma = 1 - \frac25 = 0.6$, and $u = |x|^{0.6} - 1$ is in $W^{2,p}(B_1)$ exactly for $p < \frac{3}{1.4} = 2.1429$. For $b = 9$ the numbers are $\gamma = 0.8$ and $p < 2.5$, and for $b = 2$ they are $\gamma = \frac13$ and $p < 1.8$. In general the limit is $\frac{3(1+b)}{3+b}$. It increases with $b$, and it stays below $3$ (@fig:eks-exponent).
