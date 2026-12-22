@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.75pt" height="90.01pt" viewBox="0 0 296.75 90.01">
 <!-- figure s6-rnd-between from figs/S6/s6-rnd-between.py, function between; fig:rnd-between -->
-<metadata id="m3-figure">{"name": "s6-rnd-between", "source": "figs/S6/s6-rnd-between.py", "function": "between", "labels": ["fig:rnd-between"], "sha256": "8bb1864970b74497dd246481646b0e4a2bece4b3420251411b8f46a11e65b750", "alt": "Two number lines. The top one goes from 0.3 to 0.4 in hundredths with a dot at 0.35. The bottom one stretches 0.35 to 0.36 into thousandths with a dot at 0.355."}</metadata>
+<metadata id="m3-figure">{"name": "s6-rnd-between", "source": "figs/S6/s6-rnd-between.py", "function": "between", "labels": ["fig:rnd-between"], "sha256": "738364c530f8e82bf982ff4d86a45d6ee6885926b87381a426d55ab5ca4ff8ba", "alt": "Two number lines. The top one goes from 0.3 to 0.4 in hundredths with a dot at 0.35. The bottom one stretches 0.35 to 0.36 into thousandths with a dot at 0.355."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -75,6 +75,7 @@
 <path clip-rule="nonzero" d="M 279 60 L 295.01 60 L 295.01 82 L 279 82 Z M 279 60 "/>
 </clipPath>
 </defs>
+<path fill="#caa0d0" d="M 148.27 18.42 L 175.32 18.42 L 175.32 14.83 L 148.27 14.83 Z M 148.27 18.42 "/>
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 12.53 -19.73 L 296.22 -19.73 " transform="matrix(0.989, 0, 0, -0.989, -3.085, -2.888)"/>
 <path fill="#1f2328" d="M 291.62 16.62 L 289.32 15.79 L 290.09 16.62 L 289.32 17.46 Z M 291.62 16.62 "/>
 <g clip-path="url(#clip-0)">
@@ -107,7 +108,7 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 235.11 -77.81 L 235.11 -71.12 " transform="matrix(0.989, 0, 0, -0.989, -3.085, -2.888)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 262.46 -77.81 L 262.46 -71.12 " transform="matrix(0.989, 0, 0, -0.989, -3.085, -2.888)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 289.85 -79.63 L 289.85 -69.28 " transform="matrix(0.989, 0, 0, -0.989, -3.085, -2.888)"/>
-<path fill="#caa0d0" stroke-width="0.598" stroke="#892c96" stroke-miterlimit="10" d="M 153.02 -21.54 L 180.37 -21.54 L 180.37 -17.92 L 153.02 -17.92 Z M 153.02 -21.54 " transform="matrix(0.989, 0, 0, -0.989, -3.085, -2.888)"/>
+<path fill="none" stroke-width="0.598" stroke="#892c96" stroke-miterlimit="10" d="M 153.02 -21.54 L 180.37 -21.54 L 180.37 -17.92 L 153.02 -17.92 Z M 153.02 -21.54 " transform="matrix(0.989, 0, 0, -0.989, -3.085, -2.888)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 153.02 -36.45 L 16.16 -68.37 " transform="matrix(0.989, 0, 0, -0.989, -3.085, -2.888)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 180.37 -36.45 L 289.85 -68.37 " transform="matrix(0.989, 0, 0, -0.989, -3.085, -2.888)"/>
 <path fill="#892c96" d="M 150.83 16.62 C 150.83 15.21 149.68 14.06 148.27 14.06 C 146.85 14.06 145.7 15.21 145.7 16.62 C 145.7 18.04 146.85 19.19 148.27 19.19 C 149.68 19.19 150.83 18.04 150.83 16.62 Z M 150.83 16.62 "/>

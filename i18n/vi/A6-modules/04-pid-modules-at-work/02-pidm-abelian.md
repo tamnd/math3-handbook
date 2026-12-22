@@ -1,7 +1,7 @@
 ---
 title: Nhóm abel từ các quan hệ
 source: content/A6-modules/04-pid-modules-at-work/02-pidm-abelian.md
-source_hash: "718cdefb"
+source_hash: "4888d8ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Trong $\mathbb{Z}/d$, với $p$ nguyên tố, phương trình $px = 0$ có $\gcd
 @fig:pidm-groups-360 trình bày sáu nhóm. Số $m$ trong chứng minh là số phần của phân hoạch ứng với $p$. Vậy số phần tử có cấp nguyên tố chỉ nhìn thấy số phần, và nói chung chúng không phân biệt được các nhóm: $\mathbb{Z}/4 \oplus \mathbb{Z}/4$ và $\mathbb{Z}/2 \oplus \mathbb{Z}/8$ đều có $3$ phần tử cấp $2$. Các nghiệm của $4x = 0$ phân biệt được hai nhóm này: nhóm thứ nhất có $16$ nghiệm và nhóm thứ hai có $8$.
 
 ::: figure fig:pidm-groups-360 {fig=a6-pidm-groups-360 width=0.95}
-Sáu nhóm abel cấp $360$, theo thứ tự của @prop:pidm-count-360. Mỗi nhóm chọn một phân hoạch của $3$ cho số nguyên tố $2$ và một phân hoạch của $2$ cho số nguyên tố $3$, được vẽ thành các cột ô vuông với phần lớn nhất đứng trước, mỗi số nguyên tố một hàng; số nguyên tố $5$ thêm một ô vào cột đầu tiên. Các nhân tử bất biến là các tích dọc theo các cột. Hai số dưới mỗi nhóm đếm các phần tử cấp $2$ và cấp $3$ của nó.
+Sáu nhóm abel cấp $360$, theo thứ tự của @prop:pidm-count-360. Mỗi nhóm chọn một phân hoạch của $3$ cho số nguyên tố $2$ và một phân hoạch của $2$ cho số nguyên tố $3$. Chúng được vẽ thành các cột ô vuông với phần lớn nhất đứng trước, mỗi số nguyên tố một hàng. Số nguyên tố $5$ thêm một ô vào cột đầu tiên. Các nhân tử bất biến là các tích dọc theo các cột. Hai số dưới mỗi nhóm đếm các phần tử cấp $2$ và cấp $3$ của nó.
 :::
 
 Nhóm cyclic $\mathbb{Z}/360$ có $\varphi(360) = 360 \cdot \tfrac{1}{2} \cdot \tfrac{2}{3} \cdot \tfrac{4}{5} = 96$ phần tử cấp $360$. Năm nhóm còn lại không có phần tử nào như vậy, vì trong $\mathbb{Z}/d_1 \oplus \dots \oplus \mathbb{Z}/d_t$ mọi phần tử $x$ đều thỏa mãn $d_t x = 0$, và $d_t < 360$ khi $t \geq 2$.

@@ -1,7 +1,7 @@
 ---
 title: Các đồ thị không phẳng
 source: content/D1-discrete-mathematics/13-colorings-planar/06-nonplanar-graphs.md
-source_hash: "98eb3611"
+source_hash: "f45a3b0b"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Về chứng minh, xem [@diestel2017, Section 4.4]. Đồ thị Petersen không 
 
 ## Các khối Platon
 
-Một khối đa diện lồi cho một đồ thị phẳng đã vẽ: nhìn vào nó từ ngay phía trên mặt trên cùng, và các đỉnh và các cạnh của nó hiện ra như một hình vẽ với mặt trên cùng là mặt ngoài. @fig:platonic-graphs cho thấy năm khối Platon được vẽ theo cách này.
+Một khối đa diện lồi cho một đồ thị phẳng đã vẽ: nhìn vào nó từ một điểm sát phía trên mặt trên cùng, và các đỉnh và các cạnh của nó hiện ra như một hình vẽ với mặt trên cùng là mặt ngoài. @fig:platonic-graphs cho thấy năm khối Platon được vẽ theo cách này.
 
 ::: figure fig:platonic-graphs {fig=d1-platonic-graphs width=1.0}
 Năm khối Platon như các đồ thị phẳng đã vẽ. Mỗi mặt của khối là một mặt của hình vẽ, và mặt ngoài là mặt gần mắt nhất. Bên dưới mỗi hình vẽ là công thức Euler $v - e + f = 2$ cho nó.

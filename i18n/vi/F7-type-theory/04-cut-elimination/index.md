@@ -1,18 +1,18 @@
 ---
 title: "Phép tính dãy suy diễn và khử cắt"
 source: content/F7-type-theory/04-cut-elimination/index.md
-source_hash: "a7f42fbf"
+source_hash: "7f62e39b"
 translator: agent
 reviewed_by: ""
 ---
 
-Chương 3 đã chứng minh rằng mọi phép suy dẫn của suy diễn tự nhiên có thể đưa về một dạng chuẩn, và từ các dạng chuẩn rút ra tính chất công thức con, tính phi mâu thuẫn và tính chất tuyển. Chương này chứng minh cùng các sự kiện đó trong một phép tính khác, phép tính dãy suy diễn của Gentzen. Một dãy suy diễn $\Gamma \Rightarrow C$ nói rằng các công thức của $\Gamma$ cho ta $C$. Mỗi quy tắc của phép tính đưa vào một phép nối, ở bên phải mũi tên hoặc ở bên trái, và quy tắc duy nhất mà tiền đề có thể chứa một công thức không xuất hiện trong kết luận của nó là phép cắt. Hauptsatz của Gentzen nói rằng không cần đến phép cắt. @fig:cutel-opening cho thấy một phép suy dẫn có một phép cắt và phép suy dẫn không có phép cắt mà chứng minh của Hauptsatz tạo ra từ nó.
+Chương 3 đã chứng minh rằng mọi phép suy dẫn của suy diễn tự nhiên có thể đưa về một dạng chuẩn, và từ các dạng chuẩn rút ra tính chất công thức con, tính phi mâu thuẫn và tính chất tuyển. Chương này chứng minh cùng các sự kiện đó trong một phép tính khác, phép tính dãy suy diễn của Gentzen. Một dãy suy diễn $\Gamma \Rightarrow C$ nói rằng các công thức của $\Gamma$ cho ta $C$. Mỗi quy tắc của phép tính đưa vào một phép nối, ở bên phải mũi tên hoặc ở bên trái. Quy tắc duy nhất mà tiền đề có thể chứa một công thức không xuất hiện trong kết luận của nó là phép cắt. Hauptsatz của Gentzen nói rằng không cần đến phép cắt. @fig:cutel-opening cho thấy một phép suy dẫn có một phép cắt và phép suy dẫn không có phép cắt mà chứng minh của Hauptsatz tạo ra từ nó.
 
 ::: figure fig:cutel-opening {fig=f7-cutel-opening width=1.0}
 Một dãy suy diễn, hai phép suy dẫn. Bên trái, một phép suy dẫn của $p \wedge q \Rightarrow q$ với một phép cắt trên $q \wedge p$, được tạo từ hạng thức chứng minh $\lambda x{:}p \wedge q.\operatorname{fst} \langle \operatorname{snd} x, \operatorname{fst} x \rangle$ của Chương 3; phép cắt và hai quy tắc cho $q \wedge p$ phía trên nó được đánh dấu. Bên phải, phép suy dẫn không có phép cắt mà chương trình của @alg:cutel-eliminate tạo ra từ nó. Các số dưới các cây là kích thước của chúng, $8$ và $2$ quy tắc.
 :::
 
-Đọc từ dưới lên, một quy tắc không phải phép cắt là một bước của việc tìm kiếm chứng minh, và mọi công thức trong quá trình tìm kiếm là một phần của công thức xuất phát. Điều này khiến phép tính dãy suy diễn là chỗ tự nhiên cho các thủ tục quyết định, và chương kết thúc với hai thủ tục như vậy. Phép tính G4ip của Dyckhoff thay đổi quy tắc cho phép kéo theo ở bên trái để việc tìm kiếm không thể lặp vô hạn, và phép tính cổ điển LK, với nhiều công thức ở bên phải, quyết định các hằng đúng cổ điển mà hoàn toàn không cần quay lui. Bạn có thể chạy lại mỗi ví dụ của văn bản bằng gói Go `examples/F7/seq`, và bên cạnh nó ta dùng tactic `itauto` của Lean, một cài đặt của G4ip.
+Đọc từ dưới lên, một quy tắc không phải phép cắt là một bước của việc tìm kiếm chứng minh, và mọi công thức trong quá trình tìm kiếm là một phần của công thức xuất phát. Điều này khiến phép tính dãy suy diễn là chỗ tự nhiên cho các thủ tục quyết định, và chương kết thúc với hai thủ tục như vậy. Phép tính G4ip của Dyckhoff thay đổi quy tắc cho phép kéo theo ở bên trái để việc tìm kiếm không thể lặp vô hạn. Phép tính cổ điển LK, với nhiều công thức ở bên phải, quyết định các hằng đúng cổ điển mà hoàn toàn không cần quay lui. Bạn có thể chạy lại mỗi ví dụ của văn bản bằng gói Go `examples/F7/seq`, và bên cạnh nó ta dùng tactic `itauto` của Lean, một cài đặt của G4ip.
 
 ## Mục tiêu
 

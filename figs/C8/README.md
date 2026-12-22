@@ -4,6 +4,7 @@ Written by `mhb figs --index --volume C8`; do not edit. Each picture is drawn fr
 
 | Figure | Program | Label | Used at |
 | --- | --- | --- | --- |
+| <img src="c8-front-chapter-graph.svg" width="220" alt="c8-front-chapter-graph"><br>c8-front-chapter-graph | [c8-front-chapter-graph.py `chapter_graph`](c8-front-chapter-graph.py#L116) | fig:c8-chapter-graph | [C8-classical-mechanics/00-front/01-c8-how-to-use.md:7](../../content/C8-classical-mechanics/00-front/01-c8-how-to-use.md#L7) |
 | <img src="c8-nwtn-areal.svg" width="220" alt="c8-nwtn-areal"><br>c8-nwtn-areal | [c8-nwtn-areal.py `areal`](c8-nwtn-areal.py#L47) | fig:nwtn-areal | [C8-classical-mechanics/01-newton-two-body/04-nwtn-central.md:59](../../content/C8-classical-mechanics/01-newton-two-body/04-nwtn-central.md#L59) |
 | <img src="c8-nwtn-conics.svg" width="220" alt="c8-nwtn-conics"><br>c8-nwtn-conics | [c8-nwtn-conics.py `conics`](c8-nwtn-conics.py#L47) | fig:nwtn-conics | [C8-classical-mechanics/01-newton-two-body/06-nwtn-kepler.md:47](../../content/C8-classical-mechanics/01-newton-two-body/06-nwtn-kepler.md#L47) |
 | <img src="c8-nwtn-effective-potential.svg" width="220" alt="c8-nwtn-effective-potential"><br>c8-nwtn-effective-potential | [c8-nwtn-effective-potential.py `effective`](c8-nwtn-effective-potential.py#L36) | fig:nwtn-effective-potential | [C8-classical-mechanics/01-newton-two-body/04-nwtn-central.md:87](../../content/C8-classical-mechanics/01-newton-two-body/04-nwtn-central.md#L87) |

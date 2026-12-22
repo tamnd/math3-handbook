@@ -1,12 +1,12 @@
 ---
 title: Định lý cấu trúc trong ứng dụng
 source: content/A6-modules/04-pid-modules-at-work/index.md
-source_hash: "ab1d3149"
+source_hash: "2dd5da2e"
 translator: agent
 reviewed_by: ""
 ---
 
-A4 đã chứng minh rằng mọi môđun hữu hạn sinh trên một miền iđêan chính là tổng trực tiếp của các môđun cyclic, và dạng chuẩn Smith tìm ra các hạng tử đó. Chương này dùng định lý ấy. Chương làm việc bằng tay trên các ma trận nguyên và ma trận đa thức, trên các nhóm abel cho bởi các quan hệ, trên các nhóm con của $\mathbb{Z}^n$ và các hệ phương trình nguyên, trên nhóm tới hạn của một đồ thị, trên dạng hữu tỉ và dạng Jordan, và trên các hệ thức truy hồi tuyến tính. Mục cuối chỉ ra chỗ định lý dừng lại. @fig:pidm-opening cho thấy phép tính đầu tiên: sáu phép biến đổi sơ cấp đưa $\operatorname{diag}(2, 4, 6)$ về dạng chuẩn Smith của nó.
+A4 đã chứng minh rằng mọi môđun hữu hạn sinh trên một miền iđêan chính là tổng trực tiếp của các môđun cyclic, và dạng chuẩn Smith tìm ra các hạng tử đó. Chương này dùng định lý ấy. Chương làm việc bằng tay trên các ma trận nguyên và ma trận đa thức, trên các nhóm abel cho bởi các quan hệ, và trên các nhóm con của $\mathbb{Z}^n$ và các hệ phương trình nguyên. Chương cũng làm việc trên nhóm tới hạn của một đồ thị, trên dạng hữu tỉ và dạng Jordan, và trên các hệ thức truy hồi tuyến tính. Mục cuối chỉ ra chỗ định lý dừng lại. @fig:pidm-opening cho thấy phép tính đầu tiên: sáu phép biến đổi sơ cấp đưa $\operatorname{diag}(2, 4, 6)$ về dạng chuẩn Smith của nó.
 
 ::: figure fig:pidm-opening {fig=a6-pidm-opening width=0.95}
 Sáu phép biến đổi đưa $\operatorname{diag}(2, 4, 6)$ về dạng chuẩn Smith $\operatorname{diag}(2, 2, 12)$ của nó. Mỗi mũi tên được ghi phép biến đổi của nó: một phép biến đổi trên hàng là phép nhân bên trái, một phép biến đổi trên cột là phép nhân bên phải. Ước chung lớn nhất của các định thức con cỡ $2 \times 2$ là $4$ cả trước và sau, và định thức chỉ thay đổi về dấu.

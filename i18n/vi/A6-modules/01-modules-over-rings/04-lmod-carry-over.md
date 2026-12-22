@@ -1,7 +1,7 @@
 ---
 title: Những gì còn đúng từ A4
 source: content/A6-modules/01-modules-over-rings/04-lmod-carry-over.md
-source_hash: "9293df5c"
+source_hash: "b7607ec8"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ for len(queue) > 0 {
 }
 ```
 
-Mọi môđun con đều được tìm thấy, vì nó được sinh bởi các phần tử của nó, thêm vào từng phần tử một. Các phép thử của gói tìm được $6$ môđun con của $\mathbb{Z}/12$, $8$ môđun con của $\mathbb{Z}/4 \oplus \mathbb{Z}/2$, $5$ môđun con của $\mathbb{F}_2^2$ khi không có tác động nào, và $2$ môđun con của $\mathbb{F}_2^2$ như một môđun trên $M_2(\mathbb{F}_2)$, vì khi đó chỉ có $0$ và cả không gian là đóng với mọi ma trận.
+Mọi môđun con đều được tìm thấy, vì nó được sinh bởi các phần tử của nó, thêm vào từng phần tử một. Các phép thử của gói tìm được $6$ môđun con của $\mathbb{Z}/12$, $8$ môđun con của $\mathbb{Z}/4 \oplus \mathbb{Z}/2$, và $5$ môđun con của $\mathbb{F}_2^2$ khi không có tác động nào. Chúng tìm được $2$ môđun con của $\mathbb{F}_2^2$ như một môđun trên $M_2(\mathbb{F}_2)$, vì khi đó chỉ có $0$ và cả không gian là đóng với mọi ma trận.
 
 ## Thay đổi thứ nhất: các đồng cấu chỉ tạo thành một nhóm
 

@@ -3,8 +3,8 @@ type: book
 authors: [Herbert Goldstein, Charles P. Poole, John L. Safko]
 title: Classical Mechanics
 edition: 3
-publisher: Addison Wesley
+publisher: Addison-Wesley
 year: 2002
-isbn: 0-201-65702-3
+isbn: 978-0-201-65702-9
 open: false
-note: The standard physics text. Chapter 3 treats the central force problem, with the equivalent one-dimensional problem, the closure of orbits and Bertrand's theorem, Kepler's equation and the Laplace-Runge-Lenz vector.
+note: The third edition of Goldstein's physics text on analytical mechanics, revised with C. P. Poole and J. L. Safko.

@@ -1,0 +1,12 @@
+key: zemor2001
+type: article
+authors: [Gilles Zémor]
+title: On expander codes
+journal: IEEE Transactions on Information Theory
+volume: 47
+number: 2
+year: 2001
+pages: 835-837
+doi: 10.1109/18.910593
+open: false
+note: "Gives a simpler analysis of expander codes on the edges of a regular graph, with a better decoding radius."

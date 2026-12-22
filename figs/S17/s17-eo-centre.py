@@ -23,7 +23,7 @@ assert f(2) == -2 and f(0) == -4 and f(4) == 0 and all(f(2 - t) + f(2 + t) == -4
 
 @figure("s17-eo-centre", size=(WIDE, 2.6), aspect="auto", alt="An S-shaped cubic curve with its centre (2, -2) marked; the points (0, -4) and (4, 0) on the curve are joined by a dotted segment whose midpoint is the centre.")
 def centre(a):
-    a.axes(-0.8, 4.8, -5, 1.5, xticks=[1, 2, 3, 4], yticks=[-4, -3, -2, -1, 1], xticklabels=["", "", "", ""])
+    a.axes(-0.8, 4.8, -5, 1.5, xticks=[1, 2, 3, 4], yticks=[-4, -3, -2, -1, 1], xticklabels=["", "", "", ""], halo=True)
     side_ticks(a, f, [1, 2, 3, 4], near=1)
     a.function(f, -0.08, 4.08, color="ink")
     a.segment((0, -4), (4, 0), color="muted", dash="dotted")

@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/N8-fourier-analysis/02-convergence-summability/notes.md
-source_hash: "1168df00"
+source_hash: "0f85aaf3"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Wilbraham tính độ vượt quá gần một bước nhảy năm 1848 [@wilbra
 
 ## Đi tiếp từ đây
 
-Chương 3 của tập này nghiên cứu chuỗi trong $L^2(\mathbb{T})$, nơi các tổng riêng hội tụ theo chuẩn với mọi $f$. Chương 4 thêm nhân nhiệt của đường tròn vào các nhân tốt, và dùng nhân de la Vallée Poussin của @exr:fejr-vallee-poussin cho chứng minh của Hardy rằng hàm Weierstrass không có đạo hàm. Chương 5 chứng minh công thức nghịch đảo của biến đổi Fourier với hàm Gauss làm nhân tốt trên $\mathbb{R}^n$. Chương 6 phát biểu định lý của M. Riesz về hàm liên hợp, định lý này cho sự hội tụ trong $L^p(\mathbb{T})$ với $1 < p < \infty$.
+Chương 3 của tập này nghiên cứu chuỗi trong $L^2(\mathbb{T})$, nơi các tổng riêng hội tụ theo chuẩn với mọi $f$. Chương 4 thêm nhân nhiệt trên đường tròn vào các nhân tốt, và dùng nhân de la Vallée Poussin của @exr:fejr-vallee-poussin để chứng minh rằng hàm Weierstrass không có đạo hàm. Chương 5 chứng minh công thức nghịch đảo của biến đổi Fourier với hàm Gauss làm nhân tốt trên $\mathbb{R}^n$. Chương 6 phát biểu định lý của M. Riesz về hàm liên hợp, định lý này cho sự hội tụ trong $L^p(\mathbb{T})$ với $1 < p < \infty$.
 
 Tập giải tích số C1 nghiên cứu các hằng số Lebesgue của phép nội suy đa thức, chúng tăng như $\log n$ với các điểm Chebyshev và tăng theo hàm mũ với các điểm cách đều. Các bộ lọc trong xử lý tín hiệu thay các trọng số $1$ của $S_N$ bằng các trọng số giảm về $0$, như các trung bình Fejér, và nhờ đó loại bỏ độ vượt quá Gibbs.
 

@@ -18,7 +18,7 @@ assert abs(Phi(-1) - (1 - Phi(1))) < 1e-12
 def areas(a, b):
     for c in (a, b):
         c.axes(-3.6, 3.6, 0, SY * 0.45, xlabel="z", ylabel="", xticks=[-3, -2, -1, 0, 1, 2, 3], yticks=(),
-               origin=(0, 0), zero="")
+               origin=(0, 0), zero="", halo=True)
     area_under(a, phi, -3.6, 1, sy=SY)
     a.function(f, -3.6, 3.6, color="accent")
     a.text((-0.3, 1.2), "0.8413")

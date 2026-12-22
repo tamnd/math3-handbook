@@ -1,0 +1,12 @@
+key: sipserspielman1996
+type: article
+authors: [Michael Sipser, Daniel A. Spielman]
+title: Expander codes
+journal: IEEE Transactions on Information Theory
+volume: 42
+number: 6
+year: 1996
+pages: 1710-1722
+doi: 10.1109/18.556667
+open: false
+note: Proves that codes defined by expander graphs have linear minimum distance and can be decoded in linear time by flipping bits.

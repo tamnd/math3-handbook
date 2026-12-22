@@ -1,7 +1,7 @@
 ---
 title: Môđun tự do ổn định
 source: content/A6-modules/03-projective-modules/06-proj-stably-free.md
-source_hash: "e48779a7"
+source_hash: "01773048"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Trên chính vành đa thức $\mathbb{R}[x, y, z]$ thì không có ví dụ nà
 Cho $k$ là một trường. Mọi môđun xạ ảnh hữu hạn sinh trên $k[x_1, \dots, x_n]$ đều tự do.
 :::
 
-Ta phát biểu định lý mà không chứng minh. Với $n = 1$ nó là @thm:proj-pid-free. Với $n$ lớn hơn, nó nói rằng hiện tượng của mặt cầu cần đến hệ thức $x^2 + y^2 + z^2 = 1$: trong vành đa thức, một hàng unimodular là hàng đầu tiên của một ma trận khả nghịch, và hạt nhân của nó là tự do (@exr:proj-unimodular-completion).
+Ta phát biểu định lý mà không chứng minh. Với $n = 1$ nó là @thm:proj-pid-free. Với $n$ lớn hơn, nó nói rằng hiện tượng của mặt cầu cần đến hệ thức $x^2 + y^2 + z^2 = 1$. Trong vành đa thức, một hàng unimodular là hàng đầu tiên của một ma trận khả nghịch, và hạt nhân của nó là tự do (@exr:proj-unimodular-completion).
 
 ::: check chk:proj-stably-free
 1. Trên $R = \mathbb{Z}$, hàng $(2, 3)$ có unimodular không? Tìm một cơ sở của hạt nhân của nó.

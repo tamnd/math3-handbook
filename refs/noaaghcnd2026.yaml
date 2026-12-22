@@ -1,0 +1,11 @@
+key: noaaghcnd2026
+type: web
+authors: [Matthew J. Menne, Imke Durre, Bryant Korzeniewski, Shelley McNeill, Kristy Thomas, Xungang Yin, Steven Anthony, Ron Ray, Russell S. Vose, Byron E. Gleason, Tamara G. Houston]
+title: Global Historical Climatology Network - Daily (GHCN-Daily), Version 3
+publisher: NOAA National Centers for Environmental Information
+year: 2026
+doi: 10.7289/V5D21VHZ
+url: https://www.ncei.noaa.gov/pub/data/ghcn/daily/
+accessed: 2026-12-21
+open: true
+note: "The subset used is the station file all/USW00093134.dly, Los Angeles Downtown/USC, 34.0236 N, 118.2911 W, elevation 54.6 m, in version 3.35-upd-2026122018. The daily precipitation is in tenths of a mm. Data of United States stations are works of the United States government."

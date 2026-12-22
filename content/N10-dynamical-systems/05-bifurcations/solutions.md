@@ -164,7 +164,7 @@ For the truncated normal form $r \mapsto (1 + \beta) r + d r^3$, $\varphi \mapst
 Multiplying out, $\mu x(1 - x) = x$ is $x(\mu(1 - x) - 1) = 0$. The second factor vanishes exactly when $1 - x = 1/\mu$. The proof below follows this. It was checked with Lean 4 and Mathlib.
 
 ```lean
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.LinearCombination

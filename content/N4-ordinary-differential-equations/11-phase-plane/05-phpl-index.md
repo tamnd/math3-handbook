@@ -40,7 +40,7 @@ In the last form $df$ and $dg$ are the differentials of $f$ and $g$ on $W$, and 
 
 ## Invariance
 
-Think of a person who walks around a tree with a dog on a leash: if the leash is shorter than the distance of the person from the tree, the dog goes around the tree as often as the person.
+Think of a person who walks around a tree with a dog on a leash. If the leash is shorter than the distance of the person from the tree, the dog goes around the tree as often as the person.
 
 ::: lemma lem:phpl-dog (The dog on a leash)
 Let $\alpha$ and $\beta$ be closed curves in $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ with $\lVert \beta(s) - \alpha(s) \rVert < \lVert \alpha(s) \rVert$ for all $s$. Then $\alpha$ and $\beta$ have the same winding number about $\mathbf{0}$.

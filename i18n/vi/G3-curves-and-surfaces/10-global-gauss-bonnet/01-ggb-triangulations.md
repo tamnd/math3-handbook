@@ -1,7 +1,7 @@
 ---
 title: Miền chính quy và phép tam giác phân
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/01-ggb-triangulations.md
-source_hash: "d27763e6"
+source_hash: "9e49c2a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,17 +34,17 @@ Các đỉnh và các cạnh của phép tam giác phân là các đỉnh và c�
 
 Điều kiện 2 cấm một đỉnh của một tam giác nằm ở giữa một cạnh của tam giác khác, và cấm hai tam giác có hai cạnh chung.
 
-Hai tam giác có một cạnh chung đi qua cạnh đó theo hai chiều ngược nhau, khi mỗi tam giác mang biên định hướng dương của nó. Mỗi tam giác nằm bên trái biên của nó, và hai tam giác nằm ở hai phía của cạnh, nên nhìn từ phía mà $\mathbf{N}$ hướng tới, một tam giác đi theo cạnh một chiều và tam giác kia đi theo chiều ngược lại. @fig:ggb-proof trong @sec:ggb-theorem cho thấy điều này.
+Hai tam giác có một cạnh chung đi qua cạnh đó theo hai chiều ngược nhau, khi mỗi tam giác mang biên định hướng dương của nó. Mỗi tam giác nằm bên trái biên của nó, và hai tam giác nằm ở hai phía của cạnh. Vậy, nhìn từ phía mà $\mathbf{N}$ hướng tới, một tam giác đi theo cạnh một chiều và tam giác kia đi theo chiều ngược lại. @fig:ggb-proof trong @sec:ggb-theorem cho thấy điều này.
 
 Phép tam giác phân tồn tại, và có thể làm mịn tùy ý. Định lý được Radó chứng minh cho các mặt tôpô năm 1925 [@rado1925]. Với một miền chính quy của một mặt trơn, ta còn có thể đòi hỏi các cạnh là các đường cong trơn, như ta làm ở đây. Ta phát biểu định lý và không chứng minh.
 
 ::: theorem thm:ggb-triangulations-exist (Sự tồn tại của phép tam giác phân)
-Cho $R$ là một miền chính quy của $S$, cho $\{W_j\}$ là một họ các tập mở của $S$ phủ $R$, và cho $P$ là một tập hữu hạn các điểm của $R$ không nằm trên biên của nó. Khi đó $R$ có một phép tam giác phân trong đó mỗi tam giác nằm trong một tập $W_j$ nào đó, mỗi đỉnh của một đường cong biên của $R$ là một đỉnh, và mỗi điểm của $P$ nằm bên trong một tam giác, không nằm trên cạnh nào.
+Cho $R$ là một miền chính quy của $S$, và cho $\{W_j\}$ là một họ các tập mở của $S$ phủ $R$. Cho $P$ là một tập hữu hạn các điểm của $R$ không nằm trên biên của nó. Khi đó $R$ có một phép tam giác phân trong đó mỗi tam giác nằm trong một tập $W_j$ nào đó và mỗi đỉnh của một đường cong biên của $R$ là một đỉnh. Cũng trong phép tam giác phân đó, mỗi điểm của $P$ nằm bên trong một tam giác, không nằm trên cạnh nào.
 :::
 
 ## Hai ví dụ
 
-Mặt cầu. Cho $\Delta$ là một tứ diện đều có tâm tại gốc tọa độ, và chiếu mặt của nó từ gốc tọa độ lên mặt cầu đơn vị $S^2$, bởi $\mathbf{p} \mapsto \mathbf{p}/\lVert \mathbf{p} \rVert$. Một cạnh của $\Delta$ nằm trong một mặt phẳng qua gốc tọa độ, nên nó được chiếu thành một cung của một đường tròn lớn. Bốn mặt được chiếu thành bốn tam giác, mỗi tam giác có diện tích $\pi$, một phần tư mặt cầu. Mỗi tam giác nằm trong một nửa mặt cầu mở, nửa có tâm là ảnh của tâm mặt tương ứng, và phép chiếu từ gốc tọa độ lên mặt phẳng tiếp xúc tại tâm đó là một bản đồ chứa tam giác. Hai tam giác gặp nhau theo một cạnh, nên bốn tam giác tạo thành một phép tam giác phân của $S^2$ với
+Mặt cầu. Cho $\Delta$ là một tứ diện đều có tâm tại gốc tọa độ, và chiếu mặt của nó từ gốc tọa độ lên mặt cầu đơn vị $S^2$, bởi $\mathbf{p} \mapsto \mathbf{p}/\lVert \mathbf{p} \rVert$. Một cạnh của $\Delta$ nằm trong một mặt phẳng qua gốc tọa độ, nên nó được chiếu thành một cung của một đường tròn lớn. Bốn mặt được chiếu thành bốn tam giác, mỗi tam giác có diện tích $\pi$, một phần tư mặt cầu. Mỗi tam giác nằm trong một nửa mặt cầu mở, nửa có tâm là ảnh của tâm mặt tương ứng. Phép chiếu từ gốc tọa độ lên mặt phẳng tiếp xúc tại tâm đó là một bản đồ chứa tam giác. Hai tam giác gặp nhau theo một cạnh, nên bốn tam giác tạo thành một phép tam giác phân của $S^2$ với
 $$ V = 4 , \qquad E = 6 , \qquad F = 4 . $$
 Cùng phép chiếu đó dùng được cho mọi khối đa diện lồi có các mặt tam giác, và cho mọi khối đa diện lồi sau khi cắt các mặt của nó thành tam giác. Khối bát diện cho một phép tam giác phân của $S^2$ với $6$, $12$ và $8$, và khối hai mươi mặt cho một phép với $12$, $30$ và $20$.
 

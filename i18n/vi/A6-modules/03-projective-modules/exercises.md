@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A6-modules/03-projective-modules/exercises.md
-source_hash: "bdc2f180"
+source_hash: "9832885e"
 translator: agent
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ example : Module.Projective ℤ (ℤ × ℤ) := by
 :::
 
 ::: exercise exr:proj-dual-basis {level=3}
-Chứng minh rằng một $R$-môđun trái $P$ là xạ ảnh khi và chỉ khi có các phần tử $x_j \in P$ và các đồng cấu $f_j: P \to R$, với $j$ chạy trong một tập $J$, sao cho với mỗi $x \in P$ chỉ có hữu hạn $f_j(x)$ khác không và $x = \sum_j f_j(x)x_j$. Hãy tìm các $x_1$, $x_2$, $f_1$, $f_2$ như vậy cho iđêan $I$ của @sec:proj-ideal.
+Chứng minh rằng một $R$-môđun trái $P$ là xạ ảnh khi và chỉ khi có các phần tử $x_j \in P$ và các đồng cấu $f_j: P \to R$, với $j$ chạy trong một tập $J$, có tính chất sau. Với mỗi $x \in P$ chỉ có hữu hạn $f_j(x)$ khác không và $x = \sum_j f_j(x)x_j$. Hãy tìm các $x_1$, $x_2$, $f_1$, $f_2$ như vậy cho iđêan $I$ của @sec:proj-ideal.
 :::
 
 ::: exercise exr:proj-ideal-three {level=3}

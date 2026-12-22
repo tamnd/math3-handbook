@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: tính toán"
 source: content/F7-type-theory/01-untyped-lambda/08-ulc-computation.md
-source_hash: "bfa59b3e"
+source_hash: "3f354991"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Một chương trình cũng cần các vòng lặp, và phép tính λ có đư�
 $$ Y f =_\beta f(Y f). $$
 Vậy $Y f$ là một điểm bất động của $f$, với mọi hạng thức $f$. Với $Y$, một hàm có thể gọi chính nó, như trong một [[recursive-definition|định nghĩa đệ quy]]. Hạng thức $Y f$ không có dạng chuẩn tắc khi $f$ là một biến (hàng 16 của bảng): mỗi bước của thứ tự chuẩn tắc sau bước đầu tiên tạo thêm một bản sao của $f$.
 
-Một hàm bộ phận trên các số tự nhiên là λ-định nghĩa được nếu có một hạng thức $F$ gửi mỗi $\overline{n}$ tới số Church của giá trị tại $n$, và tới một hạng thức không có dạng chuẩn tắc ở chỗ hàm không xác định. Church đề xuất rằng các hàm λ-định nghĩa được đúng là các hàm có thể tính bằng một thuật toán [@church1936a], và Turing chỉ ra rằng chúng là các hàm mà các máy của ông tính được [@turing1937]. F5 chứng minh trong Chương 5 của nó rằng các hàm λ-định nghĩa được là các [[computable-function|hàm tính được]] của Chương 1 của nó.
+Một hàm bộ phận trên các số tự nhiên là λ-định nghĩa được nếu có một hạng thức $F$ làm được hai việc. Hạng thức đó gửi mỗi $\overline{n}$ tới số Church của giá trị tại $n$ ở chỗ hàm xác định, và tới một hạng thức không có dạng chuẩn tắc ở chỗ hàm không xác định. Church đề xuất rằng các hàm λ-định nghĩa được đúng là các hàm có thể tính bằng một thuật toán [@church1936a], và Turing chỉ ra rằng chúng là các hàm mà các máy của ông tính được [@turing1937]. F5 chứng minh trong Chương 5 của nó rằng các hàm λ-định nghĩa được là các [[computable-function|hàm tính được]] của Chương 1 của nó.
 
 Điều này có hai hệ quả cho chương này. Thứ nhất, vì một số hàm tính được là bộ phận, một số hạng thức không có dạng chuẩn tắc, như $\Omega$ đã cho thấy trong @prop:ulc-omega. Thứ hai, không có thuật toán nào quyết định một hạng thức có dạng chuẩn tắc hay không [@church1936a], nên không có điều kiện đơn giản nào trên các hạng thức không định kiểu tách riêng được các hạng thức dừng.
 

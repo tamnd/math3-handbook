@@ -1,7 +1,7 @@
 ---
 title: Phương pháp của Tait
 source: content/F7-type-theory/02-simple-types/06-stlc-tait.md
-source_hash: "7dd083cb"
+source_hash: "750efe3b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Các hạng thức trong mục này là các λ-hạng thức thuần, và phép
 
 ## Vì sao quy nạp trên hạng thức thất bại
 
-Một chứng minh rằng mọi hạng thức có kiểu đều thuộc SN bằng quy nạp trên hạng thức gãy ở phép áp dụng. Nếu $M$ và $N$ thuộc SN, thì $M N$ không nhất thiết thuộc SN: $\lambda x.x x$ ở dạng chuẩn tắc, và $(\lambda x.x x)(\lambda x.x x) = \Omega$ không có dạng chuẩn tắc. Phép định kiểu phải đi vào phép quy nạp, và nó phải nói về một hạng thức có kiểu hàm một điều mạnh hơn việc nó thuộc SN: rằng nó cho một hạng thức chuẩn hóa mạnh khi được áp dụng cho một đối số chuẩn hóa mạnh có kiểu đúng. Ý tưởng của Tait là biến điều này thành định nghĩa, bằng quy nạp trên kiểu.
+Một chứng minh rằng mọi hạng thức có kiểu đều thuộc SN bằng quy nạp trên hạng thức gãy ở phép áp dụng. Nếu $M$ và $N$ thuộc SN, thì $M N$ không nhất thiết thuộc SN: $\lambda x.x x$ ở dạng chuẩn tắc, và $(\lambda x.x x)(\lambda x.x x) = \Omega$ không có dạng chuẩn tắc. Phép định kiểu phải đi vào phép quy nạp, và nó phải nói về một hạng thức có kiểu hàm một điều mạnh hơn việc nó thuộc SN. Nó phải nói rằng hạng thức đó cho một hạng thức chuẩn hóa mạnh khi được áp dụng cho một đối số chuẩn hóa mạnh có kiểu đúng. Ý tưởng của Tait là biến điều này thành định nghĩa, bằng quy nạp trên kiểu.
 
 ::: definition def:stlc-reducible (Hạng thức khả quy)
 Với mỗi kiểu $A$ định nghĩa một tập $\mathrm{Red}_A$ các hạng thức thuần bằng quy nạp trên $A$:
@@ -75,7 +75,7 @@ Với CR2, cho $M \in \mathrm{Red}_{A \to B}$, $M \to_\beta M'$ và $N \in \math
 Với CR3, tính chất mang ý tưởng, cho $M$ trung tính với mọi kết quả rút gọn một bước của nó thuộc $\mathrm{Red}_{A \to B}$, và cho $N \in \mathrm{Red}_A$. Ta phải chỉ ra $M N \in \mathrm{Red}_B$. Theo CR1 cho $A$, $N \in \mathrm{SN}$, và ta chứng minh khẳng định bằng quy nạp theo $\nu(N)$. Hạng thức $M N$ là trung tính, nên theo CR3 cho $B$ chỉ cần chỉ ra rằng mỗi kết quả rút gọn một bước của $M N$ thuộc $\mathrm{Red}_B$. Vì $M$ không phải là một phép trừu tượng hóa, $M N$ không phải là một redex, và một bước của $M N$ là một bước bên trong $M$ hoặc một bước bên trong $N$. Một bước $M N \to_\beta M' N$ cho $M' \in \mathrm{Red}_{A \to B}$ theo giả thiết, nên $M' N \in \mathrm{Red}_B$. Một bước $M N \to_\beta M N'$ cho $N' \in \mathrm{Red}_A$ theo CR2 cho $A$, và $\nu(N') < \nu(N)$, nên $M N' \in \mathrm{Red}_B$ theo giả thiết quy nạp.
 :::
 
-CR3 là chỗ cần đến các hạng thức trung tính. Nếu $M$ là một phép trừu tượng hóa $\lambda x.P$, thì $M N$ sẽ có bước $(\lambda x.P) N \to_\beta P[x := N]$ tại gốc, bước này không phải là một bước bên trong $M$ hay $N$, và giả thiết về các kết quả rút gọn của $M$ sẽ không nói gì về nó. Bước 2 xử lý trường hợp này.
+CR3 là chỗ cần đến các hạng thức trung tính. Nếu $M$ là một phép trừu tượng hóa $\lambda x.P$, thì $M N$ sẽ có bước $(\lambda x.P) N \to_\beta P[x := N]$ tại gốc, bước này không phải là một bước bên trong $M$ hay $N$. Giả thiết về các kết quả rút gọn của $M$ sẽ không nói gì về bước đó. Bước 2 xử lý trường hợp này.
 
 ## Bước 2: phép trừu tượng hóa
 
@@ -105,9 +105,9 @@ Hạng thức $(\lambda x.P) N$ là trung tính, nên theo CR3 cho $B$ chỉ c�
 
 ## Bước 3: mọi hạng thức có kiểu đều khả quy
 
-Phép quy nạp của bước 3 đặt các hạng thức vào chỗ mọi biến tự do cùng một lúc. Với các biến khác nhau $x_1, \dots, x_n$ và các hạng thức $N_1, \dots, N_n$, phép thế đồng thời $M[x_1 := N_1, \dots, x_n := N_n]$ được định nghĩa bằng các điều kiện của @def:ulc-substitution với mọi biến cùng một lúc: một biến $x_i$ trở thành $N_i$, một biến khác giữ nguyên, một phép áp dụng được thực hiện theo từng phần, và $(\lambda y.P)[x_1 := N_1, \dots, x_n := N_n] = \lambda y.P[x_1 := N_1, \dots, x_n := N_n]$ sau khi $y$ được đổi tên để khác mỗi $x_i$ và khác các biến tự do của mỗi $N_i$. Viết $\vec{x} := \vec{N}$ cho danh sách. Với $y$ được đổi tên theo cách này,
+Phép quy nạp của bước 3 đặt các hạng thức vào chỗ mọi biến tự do cùng một lúc. Với các biến khác nhau $x_1, \dots, x_n$ và các hạng thức $N_1, \dots, N_n$, phép thế đồng thời $M[x_1 := N_1, \dots, x_n := N_n]$ được định nghĩa bằng các điều kiện của @def:ulc-substitution với mọi biến cùng một lúc. Một biến $x_i$ trở thành $N_i$, một biến khác không đổi, và một phép áp dụng được thực hiện theo từng phần. Với một phép trừu tượng hóa, $(\lambda y.P)[x_1 := N_1, \dots, x_n := N_n] = \lambda y.P[x_1 := N_1, \dots, x_n := N_n]$ sau khi $y$ được đổi tên để khác mỗi $x_i$ và khác các biến tự do của mỗi $N_i$. Viết $\vec{x} := \vec{N}$ cho danh sách. Với $y$ được đổi tên theo cách này,
 $$ P[\vec{x} := \vec{N}][y := N] = P[\vec{x} := \vec{N}, y := N] $$ {#eq:stlc-simultaneous}
-với mọi hạng thức $N$, bằng quy nạp trên $P$: cả hai vế đặt $N_i$ vào chỗ $x_i$ và $N$ vào chỗ $y$, và vì $y$ không tự do trong $N_i$ nào, phép thế thứ hai không thay đổi gì bên trong các bản sao của các $N_i$.
+với mọi hạng thức $N$, bằng quy nạp trên $P$. Cả hai vế đặt $N_i$ vào chỗ $x_i$ và $N$ vào chỗ $y$, và vì $y$ không tự do trong $N_i$ nào, phép thế thứ hai không thay đổi gì bên trong các bản sao của các $N_i$.
 
 ::: theorem thm:stlc-tait (Các hạng thức có kiểu là khả quy)
 Cho $x_1 : A_1, \dots, x_n : A_n \vdash M : B$, và cho $N_i \in \mathrm{Red}_{A_i}$ với $i = 1, \dots, n$. Khi đó $M[x_1 := N_1, \dots, x_n := N_n] \in \mathrm{Red}_B$.

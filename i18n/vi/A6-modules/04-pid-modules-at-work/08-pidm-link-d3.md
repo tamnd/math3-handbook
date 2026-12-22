@@ -1,14 +1,14 @@
 ---
 title: Cây khung trong D3
 source: content/A6-modules/04-pid-modules-at-work/08-pidm-link-d3.md
-source_hash: "cb65640e"
+source_hash: "6d2d1781"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Cây khung trong D3 {#sec:pidm-d3-link link=D3}
 
-Mục này nối chương với tập sách về lý thuyết đồ thị, và phần còn lại của cuốn sách không phụ thuộc vào nó. D3, Chương 10 chứng minh [[matrix-tree-theorem|định lý ma trận-cây]] của Kirchhoff (@thm:gmx-matrix-tree): với một đồ thị liên thông $G$ và một đỉnh bất kỳ $v$, định thức $\det L_v$ của ma trận Laplace rút gọn bằng số $\tau(G)$ các cây khung của $G$, tức là các cây nằm trong $G$ chứa mọi đỉnh của nó. Cùng với @thm:pidm-critical-order, điều này cho
+Mục này nối chương với tập sách về lý thuyết đồ thị, và phần còn lại của cuốn sách không phụ thuộc vào nó. D3, Chương 10 chứng minh [[matrix-tree-theorem|định lý ma trận-cây]] của Kirchhoff (@thm:gmx-matrix-tree). Lấy một đồ thị liên thông $G$ và một đỉnh bất kỳ $v$. Định lý nói rằng định thức $\det L_v$ của ma trận Laplace rút gọn bằng số $\tau(G)$ các cây khung của $G$, tức là các cây nằm trong $G$ chứa mọi đỉnh của nó. Cùng với @thm:pidm-critical-order, điều này cho
 $$ |K(G)| = \det L_q = \tau(G) . $$
 Vậy nhóm tới hạn là một nhóm có cấp bằng số cây khung, và theo @thm:pidm-recurrent-group, số cấu hình hồi quy của đống cát bằng số cây khung.
 
