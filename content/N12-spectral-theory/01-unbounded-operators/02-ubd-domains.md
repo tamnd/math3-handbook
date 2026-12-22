@@ -2,7 +2,7 @@
 title: Operators with a domain
 ---
 
-The derivative $u \mapsto u'$ is not defined on all of $L^2(0, 1)$, and there are many reasonable subspaces on which to define it. On smooth functions with compact support in $(0, 1)$ it is one operator; on functions with $u(0) = 0$ it is another; on functions with $u(0) = u(1)$ it is a third. Section 1.5 shows that their spectra are empty, $2\pi i \mathbb{Z}$ and the whole plane. So the subspace must be part of the definition.
+The derivative $u \mapsto u'$ is not defined on all of $L^2(0, 1)$, and there are many reasonable subspaces on which to define it. On smooth functions with compact support in $(0, 1)$ it is one operator; on functions with $u(0) = 0$ it is another; on functions with $u(0) = u(1)$ it is a third. Section 1.5 shows that their spectra are the whole plane, empty and $2\pi i \mathbb{Z}$. So the subspace must be part of the definition.
 
 ::: definition def:ubd-operator (Operator with a domain)
 An **unbounded operator** $A$ in $\mathcal{H}$ is a subspace $D(A)$ of $\mathcal{H}$, its domain, together with a linear map $A \colon D(A) \to \mathcal{H}$. Two operators are equal when they have the same domain and agree on it. The operator is a **densely defined operator** if $D(A)$ is dense in $\mathcal{H}$.
