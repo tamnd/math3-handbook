@@ -22,4 +22,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-From P3 you need [[weak-convergence|weak convergence]] with the mapping theorem, Slutsky's lemma and Prokhorov's theorem (Chapter 5), the central limit theorem (Chapter 6) and the strong law (Chapter 4). From N3 you need the theorem of Arzelà and Ascoli. From this volume you need the zeros of Brownian motion and its law of the iterated logarithm (Chapter 11), and the strong Markov property with the law of the maximum (Chapter 12).
+From P3 you need [[weak-convergence-of-measures|weak convergence]] with the mapping theorem, Slutsky's lemma and Prokhorov's theorem (Chapter 5), the central limit theorem (Chapter 6) and the strong law (Chapter 4). From N3 you need the theorem of Arzelà and Ascoli. From this volume you need the zeros of Brownian motion and its law of the iterated logarithm (Chapter 11), and the strong Markov property with the law of the maximum (Chapter 12).

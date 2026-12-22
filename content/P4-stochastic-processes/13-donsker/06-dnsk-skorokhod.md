@@ -16,7 +16,7 @@ For a general law we draw the two levels at random.
 Let $\mu$ be a law on $\mathbb{R}$ with the mean $0$ and the variance $\sigma^2 \in (0, \infty)$.
 
 1. There is a pair $(U, V)$ of random variables with $U < 0 < V$ or $U = V = 0$ such that the following holds. Let $B$ be a Brownian motion independent of $(U, V)$, and let $\tau = \inf\{t \ge 0 : B_t \notin (U, V)\}$. Then $B_\tau$ has the law $\mu$, and $\mathbb{E}[\tau] = \sigma^2$.
-2. On some probability space there are a Brownian motion $B$ and random times $0 = \tau_0 \le \tau_1 \le \tau_2 \le \cdots$, finite almost surely, such that the pairs $(\tau_k - \tau_{k-1}, \, B_{\tau_k} - B_{\tau_{k-1}})$, $k \ge 1$, are i.i.d., the first component has the mean $\sigma^2$, and the second has the law $\mu$.
+2. On some probability space there are a Brownian motion $B$ and random times $0 = \tau_0 \le \tau_1 \le \tau_2 \le \cdots$, finite almost surely, with this property. The pairs $(\tau_k - \tau_{k-1}, \, B_{\tau_k} - B_{\tau_{k-1}})$, $k \ge 1$, are i.i.d., the first component has the mean $\sigma^2$, and the second has the law $\mu$.
 
 The construction of $\tau$ is a **Skorokhod embedding** of $\mu$ into Brownian motion.
 :::

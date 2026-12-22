@@ -92,7 +92,7 @@ Read the paper of Donsker [@donsker1951].
 
 ::: exercise exr:dnsk-strassen {level=4 source=strassen1964}
 1. Let $\sigma = 1$ and $S_k = B_{\tau_k}$. Show that $\max_{k \le n} \lvert S_k - B_k \rvert / \psi(n) \to 0$ almost surely.
-2. Read the paper of Strassen [@strassen1964]. He looks at the paths $t \mapsto S_{nt} / \psi(n)$ on $[0, 1]$. Which set of paths takes the place of the interval in @exr:dnsk-limit-points?
+2. Let $x_n$ be the path $x_n(t) = \sqrt n \, \widetilde{W}_n(t) / \psi(n)$ in $C[0, 1]$. Read the paper of Strassen [@strassen1964]. Which set of paths takes the place of the interval in @exr:dnsk-limit-points?
 :::
 
 ::: exercise exr:dnsk-distance {level=2 compute=true}

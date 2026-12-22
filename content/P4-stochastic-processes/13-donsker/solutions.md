@@ -55,7 +55,7 @@ Let $x \in C[0, 1]$ and $\varepsilon > 0$. Choose $n$ with $\omega_x(\frac1n) \l
 ::: solution exr:dnsk-continuous
 1. At each path, by @ex:dnsk-functionals. So $B$ is such a path.
 2. It is continuous at $x$ if and only if $\max x \ne 1$. If $\max x = 1$, then $x - \frac1n$ gives $0$ and $x$ gives $1$. Since $\max B$ has the law of $\lvert B_1 \rvert$, $\mathbb{P}(\max B = 1) = 0$.
-3. If $x$ has no zero in $[\frac12, 1]$, or if it takes a positive and a negative value there, then all paths close to $x$ do the same, and $h$ is continuous at $x$. In the other case $x$ has a zero and one sign, and one of $x \pm \frac1n$ has no zero. This case needs $\min x = 0$ or $\max x = 0$ over $[\frac12, 1]$. For $B$ this has the probability $0$, as in the proof of @prop:dnsk-arcsine.
+3. Suppose that $x$ has no zero in $[\frac12, 1]$, or that it takes a positive and a negative value there. Then all paths close to $x$ do the same, and $h$ is continuous at $x$. In the other case $x$ has a zero and one sign, and one of $x \pm \frac1n$ has no zero. This case needs $\min x = 0$ or $\max x = 0$ over $[\frac12, 1]$. For $B$ this has the probability $0$, as in the proof of @prop:dnsk-arcsine.
 :::
 
 ::: solution exr:dnsk-minimum
@@ -126,7 +126,7 @@ Let $-1 < c < 1$. The sequence is below $c$ infinitely often and above $c$ infin
 :::
 
 ::: solution exr:dnsk-donsker-paper
-This is a reading task. Look for the class of functionals, for the moments that he assumes, and for the way in which he compares the walk with a process that is easier. In our proof the central limit theorem at finitely many times and the bound for the maximum of a block are separate. Try to find the place of each in the paper.
+This is a reading task. Look for the class of functionals, for the moments that he assumes, and for the way from the finitely many times to the whole path. In our proof the central limit theorem at finitely many times and the bound for the maximum of a block are separate. Try to find the place of each in the paper.
 :::
 
 ::: solution exr:dnsk-strassen
