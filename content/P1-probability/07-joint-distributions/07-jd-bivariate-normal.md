@@ -15,6 +15,9 @@ $$ f_\rho(x, y) = \frac{1}{2\pi\sqrt{1 - \rho^2}} \exp\Big( -\frac{x^2 - 2\rho x
 More generally, for $\mu_1, \mu_2 \in \mathbb{R}$ and $\sigma_1, \sigma_2 > 0$, the vector $(\mu_1 + \sigma_1 X, \ \mu_2 + \sigma_2 Y)$ has the bivariate normal distribution with the means $\mu_1, \mu_2$, the standard deviations $\sigma_1, \sigma_2$ and the correlation $\rho$.
 :::
 
+::: lean def:bivariate-normal
+:::
+
 For $\rho = 0$ the density is $\varphi(x) \varphi(y)$, with the standard normal density $\varphi(t) = e^{-t^2/2} / \sqrt{2\pi}$: this is the dart of @fig:jd-joint-density-surface.
 
 ::: proposition prop:jd-bivariate-normal (Properties of the bivariate normal law)
@@ -50,6 +53,9 @@ Let $(X, Y)$ have a bivariate normal distribution with the correlation $\rho$. T
 
 ::: proof
 If $X$ and $Y$ are independent, they are uncorrelated by @prop:jd-covariance-rules, so $\rho = 0$. Conversely, for $\rho = 0$ the standard density is $\varphi(x) \varphi(y)$, a product, so the standard pair is independent by @thm:independence-product-density. The general pair $(\mu_1 + \sigma_1 X, \mu_2 + \sigma_2 Y)$ is then independent by @prop:jd-functions-independent.
+:::
+
+::: lean thm:jd-bivariate-normal-independence
 :::
 
 Part 3 of the proposition also shows that each linear combination $aX + bY$ of a standard bivariate normal pair is normal. Indeed $aX + bY$ has the law of $(a + b\rho) Z_1 + b s Z_2$, a sum of two independent normal variables, which is normal by @ex:jd-normal-sum. Its variance is $(a + b\rho)^2 + b^2 s^2 = a^2 + 2ab\rho + b^2$, as @thm:variance-of-sum predicts.

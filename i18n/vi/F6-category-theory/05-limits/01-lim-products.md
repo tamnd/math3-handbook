@@ -1,7 +1,7 @@
 ---
 title: Tích và đối tích
 source: content/F6-category-theory/05-limits/01-lim-products.md
-source_hash: "2d4a9b40"
+source_hash: "997f87fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Chương 3 đã gặp qua các vật này (@sec:eqv-invariance). Sau đây là �
 
 ::: definition def:lim-terminal (Vật cuối và vật đầu)
 Cho $\mathcal{C}$ là một phạm trù. Một vật $T$ của $\mathcal{C}$ là một **vật cuối** khi mỗi vật $X$ có đúng một cấu xạ $X \to T$. Một vật $I$ là một **vật đầu** khi mỗi vật $X$ có đúng một cấu xạ $I \to X$.
+:::
+
+::: lean def:lim-terminal
 :::
 
 Một vật đầu của $\mathcal{C}$ là một vật cuối của $\mathcal{C}^{\mathrm{op}}$. Vậy mỗi phát biểu về vật cuối cho một phát biểu về vật đầu, theo nguyên lý đối ngẫu (@thm:cat-duality).
@@ -34,6 +37,9 @@ Cho $T$ và $T'$ là các vật cuối của một phạm trù. Có đúng một
 Cho $f \colon T \to T'$ và $g \colon T' \to T$ là các cấu xạ duy nhất. Khi đó $g \circ f$ và $1_T$ đều là các cấu xạ $T \to T$. Vì $T$ là vật cuối nên chỉ có một cấu xạ như vậy, do đó $g \circ f = 1_T$. Tương tự, $f \circ g = 1_{T'}$. Vậy $f$ là một đẳng cấu, và nó là cấu xạ duy nhất $T \to T'$. Trường hợp vật đầu là phát biểu đối ngẫu.
 :::
 
+::: lean prop:lim-terminal-unique
+:::
+
 ## Tích
 
 Tích của hai tập đi kèm với hai phép chiếu của nó, và một ánh xạ vào nó là một cặp ánh xạ. Định nghĩa giữ lại tính chất này và bỏ đi các phần tử.
@@ -42,6 +48,9 @@ Tích của hai tập đi kèm với hai phép chiếu của nó, và một ánh
 Cho $\mathcal{C}$ là một phạm trù, và cho $(X_i)_{i \in I}$ là một họ các vật được đánh chỉ số bởi một tập $I$. Một **tích trong một phạm trù** của họ này là một vật $P$ cùng các cấu xạ $p_i \colon P \to X_i$, gọi là các phép chiếu, sao cho điều sau đúng. Với mỗi vật $T$ và mỗi họ cấu xạ $f_i \colon T \to X_i$, có đúng một cấu xạ $u \colon T \to P$ với $p_i \circ u = f_i$ với mọi $i$.
 
 Một **đối tích** của họ này là một vật $S$ cùng các cấu xạ $\iota_i \colon X_i \to S$, gọi là các phép nhúng, sao cho với mỗi họ $f_i \colon X_i \to T$ có đúng một $v \colon S \to T$ với $v \circ \iota_i = f_i$ với mọi $i$.
+:::
+
+::: lean def:lim-product
 :::
 
 Ta viết $\prod_i X_i$ cho một tích và $\coprod_i X_i$ cho một đối tích. Với hai vật, ta viết $X \times Y$ và $X \sqcup Y$. Cấu xạ $u$ ứng với một cặp $f$, $g$ là $\langle f, g \rangle \colon T \to X \times Y$, và cấu xạ $v$ là $[f, g] \colon X \sqcup Y \to T$. Một đối tích trong $\mathcal{C}$ là một tích trong $\mathcal{C}^{\mathrm{op}}$.

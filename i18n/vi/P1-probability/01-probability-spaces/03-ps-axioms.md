@@ -1,7 +1,7 @@
 ---
 title: σ-đại số và các tiên đề của Kolmogorov
 source: content/P1-probability/01-probability-spaces/03-ps-axioms.md
-source_hash: "92fc11e9"
+source_hash: "05539d4d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $\Omega$ là một tập. Một họ $\mathcal{F}$ các tập con của $\Om
 3. nếu $A_1, A_2, A_3, \ldots \in \mathcal{F}$ thì $\bigcup_{n=1}^{\infty} A_n \in \mathcal{F}$.
 
 Khi đó cặp $(\Omega, \mathcal{F})$ là một **không gian đo được**.
+:::
+
+::: lean def:sigma-algebra
 :::
 
 Chữ σ (sigma) là viết tắt của “sum” (tổng), một từ cũ chỉ phép hợp, và nó nhắc ta rằng quy tắc 3 nói về một họ đếm được các tập. Một σ-đại số đóng với các phép toán khác mà ta cần, như mệnh đề sau cho thấy.
@@ -62,6 +65,9 @@ Cho $\mathcal{C}$ là một họ các tập con của $\Omega$. Giao của mọi
 Có ít nhất một σ-đại số chứa $\mathcal{C}$, đó là $\mathcal{P}(\Omega)$, nên phép giao được lấy trên một họ khác rỗng. Gọi giao đó là $\mathcal{G}$: một tập thuộc $\mathcal{G}$ khi nó thuộc mọi σ-đại số $\mathcal{F}$ với $\mathcal{C} \subseteq \mathcal{F}$. Mỗi $\mathcal{F}$ như vậy chứa $\Omega$, nên $\Omega \in \mathcal{G}$. Nếu $A \in \mathcal{G}$ thì $A$ thuộc mọi $\mathcal{F}$ như vậy, nên $A^c$ cũng thuộc tất cả các σ-đại số đó, và $A^c \in \mathcal{G}$. Hợp đếm được cũng làm như vậy. Do đó $\mathcal{G}$ là một σ-đại số. Mỗi $\mathcal{F}$ như vậy chứa $\mathcal{C}$, nên $\mathcal{G}$ chứa $\mathcal{C}$. Cuối cùng, $\mathcal{G} \subseteq \mathcal{F}$ với mọi $\mathcal{F}$ như vậy, theo định nghĩa của phép giao.
 :::
 
+::: lean prop:ps-generated
+:::
+
 ::: example ex:ps-generated-two (σ-đại số của hai biến cố)
 Cho $A$ và $B$ là hai tập con của $\Omega$ ở vị trí tổng quát. Chúng cắt $\Omega$ thành bốn mảnh, gọi là các nguyên tử $A \cap B$, $A \cap B^c$, $A^c \cap B$ và $A^c \cap B^c$, như ở @fig:ps-sigma-algebra (a). Theo @prop:ps-sigma-closed, mỗi nguyên tử thuộc $\sigma(\{A, B\})$. Mỗi hợp các nguyên tử cũng thuộc σ-đại số này. Có $2^4 = 16$ hợp như vậy, mỗi cách chọn các nguyên tử cho một hợp, và hình (b) vẽ tất cả các hợp đó. 16 tập này đóng với phép lấy phần bù và phép hợp: phần bù của một hợp các nguyên tử là hợp của các nguyên tử còn lại. Vậy $\sigma(\{A, B\})$ có đúng 16 phần tử. @exr:ps-generated-partition xét $k$ nguyên tử theo cùng cách này.
 :::
@@ -78,6 +84,9 @@ Trên $\mathbb{R}$, σ-đại số được dùng nhiều nhất là σ-đại s
 Cho $(\Omega, \mathcal{F})$ là một không gian đo được. Một **biến cố** là một phần tử của $\mathcal{F}$.
 :::
 
+::: lean def:event-general
+:::
+
 Vậy một biến cố không phải là một tập con tùy ý của $\Omega$. Nó là một tập con mà mô hình đo được. Trong một mô hình hữu hạn, ta lấy $\mathcal{F} = \mathcal{P}(\Omega)$ và mọi tập con đều là biến cố, như trong môn toán rời rạc.
 
 ::: definition def:probability-space (Không gian xác suất)
@@ -88,6 +97,9 @@ Cho $(\Omega, \mathcal{F})$ là một không gian đo được. Một **độ đ
 $$ \mathbb{P}\left(\bigcup_{n=1}^{\infty} A_n\right) = \sum_{n=1}^{\infty} \mathbb{P}(A_n) . $$
 
 Khi đó bộ ba $(\Omega, \mathcal{F}, \mathbb{P})$ là một **không gian xác suất**.
+:::
+
+::: lean def:probability-space
 :::
 
 Đôi một rời nhau nghĩa là $A_i \cap A_j = \varnothing$ với mọi $i \ne j$. Các giá trị của $\mathbb{P}$ nằm trong $[0, 1]$, nên [[series]] ở vế phải có các số hạng không âm. Các tổng riêng của nó bị chặn bởi 1, như ta sẽ thấy dưới đây, nên theo @prop:ser-nonneg-bounded chuỗi hội tụ. Theo @prop:ser-rearrange-absolute, tổng của chuỗi không phụ thuộc vào thứ tự của các tập, khớp với sự kiện rằng một hợp không phụ thuộc vào thứ tự.
@@ -104,6 +116,9 @@ Cho $(\Omega, \mathcal{F}, \mathbb{P})$ là một không gian xác suất. Khi �
 Với hữu hạn tập, ta đặt $A_k = \varnothing$ với $k > n$. Dãy $A_1, A_2, \ldots$ đôi một rời nhau, và hợp của nó là $A_1 \cup \cdots \cup A_n$. Tính cộng tính đếm được cho tổng $\mathbb{P}(A_1) + \cdots + \mathbb{P}(A_n) + 0 + 0 + \cdots$, tức là tổng hữu hạn.
 :::
 
+::: lean prop:ps-finite-additivity
+:::
+
 Bây giờ ta có thể kiểm tra rằng mô hình hữu hạn của môn toán rời rạc khớp với khung mới.
 
 ::: proposition prop:finite-space-is-probability-space (Không gian hữu hạn là không gian xác suất)
@@ -116,6 +131,9 @@ Theo @ex:ps-sigma-examples, $\mathcal{P}(\Omega)$ là một σ-đại số. Vớ
 Để chứng minh tính cộng tính đếm được, cho $A_1, A_2, \ldots$ là các tập con đôi một rời nhau của $\Omega$, với hợp là $A$. Vì $\Omega$ hữu hạn và các tập rời nhau, chỉ có hữu hạn tập trong số đó khác rỗng. Giả sử các tập khác rỗng nằm trong số $A_1, \ldots, A_m$. Khi đó $A = A_1 \cup \cdots \cup A_m$, và mỗi kết cục của $A$ nằm trong đúng một tập $A_k$. Vậy tổng trên $A$ tách ra:
 $$ \mathbb{P}(A) = \sum_{\omega \in A} p(\omega) = \sum_{k=1}^{m} \sum_{\omega \in A_k} p(\omega) = \sum_{k=1}^{m} \mathbb{P}(A_k) . $$
 Các số hạng với $k > m$ bằng $\mathbb{P}(\varnothing) = 0$, nên tổng đếm được bằng chính tổng hữu hạn đó.
+:::
+
+::: lean prop:finite-space-is-probability-space
 :::
 
 ::: example ex:ps-two-dice-space (Hai con xúc xắc như một không gian xác suất)

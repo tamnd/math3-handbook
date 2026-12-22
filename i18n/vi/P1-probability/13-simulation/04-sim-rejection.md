@@ -1,7 +1,7 @@
 ---
 title: Lấy mẫu loại bỏ
 source: content/P1-probability/13-simulation/04-sim-rejection.md
-source_hash: "1e631e2e"
+source_hash: "7ba34bc7"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Hàm $M g$ là hàm bao. Vì cả $f$ và $g$ đều có tích phân bằng 1, $
 
 ::: definition def:rejection-sampler (Bộ lấy mẫu loại bỏ)
 Cho $f$, $g$ và $M$ thỏa mãn @eq:sim-envelope. **Bộ lấy mẫu loại bỏ** cho $f$ với đề xuất $g$ lặp lại các bước sau: rút $Y$ với mật độ $g$ và $V$ đều trên $[0, 1]$, độc lập với $Y$ và với mọi lần rút trước đó. Nếu $V M g(Y) \le f(Y)$, bộ lấy mẫu chấp nhận và trả về $X = Y$. Nếu không, nó loại bỏ và bắt đầu lại. Chi phí $N$ của nó là số vòng cho đến lần chấp nhận đầu tiên.
+:::
+
+::: lean def:rejection-sampler
 :::
 
 Điểm $(Y, V M g(Y))$ có phân phối đều dưới đồ thị của $M g$: tọa độ thứ nhất của nó có mật độ $g$, và khi biết tọa độ thứ nhất, chiều cao của nó có phân phối đều tới $M g(Y)$. Phép kiểm tra giữ lại các điểm dưới đồ thị của $f$. Các điểm này có phân phối đều dưới $f$, và tọa độ thứ nhất của một điểm đều dưới đồ thị của $f$ có mật độ $f$. @fig:rejection cho thấy các điểm.
@@ -46,12 +49,18 @@ $$ \mathbb{P}(N = k, \ X \le x) = \Big( 1 - \frac1M \Big)^{k-1} \frac{F(x)}{M} =
 Lấy tổng theo $k \ge 1$: $\mathbb{P}(X \le x) = F(x)$, đó là phần 2. Khi đó đẳng thức cuối cùng trở thành $\mathbb{P}(N = k, X \le x) = \mathbb{P}(N = k) \mathbb{P}(X \le x)$, và đây là tính độc lập của $N$ và $X$ (@thm:jd-independence-criterion).
 :::
 
+::: lean thm:rejection-correct
+:::
+
 ::: algorithm alg:rejection (Lấy mẫu loại bỏ)
 Đầu vào: mật độ mục tiêu $f$, một mật độ đề xuất $g$ cùng một bộ lấy mẫu của nó, và $M$ với $f \le M g$. Đầu ra: một mẫu của $f$, và số vòng.
 
 1. Với $k = 1, 2, \dots$:
 2. | Rút $Y$ từ $g$ và $V$ đều trên $[0, 1)$.
 3. | Nếu $V M g(Y) \le f(Y)$, trả về $Y$ và $k$.
+:::
+
+::: lean alg:rejection
 :::
 
 Hàm Go `Reject` của gói là thuật toán này. Nó viết phép kiểm tra là $V M g(Y) \le f(Y)$, không có phép chia, nên phép kiểm tra vẫn dùng được tại nơi $g(Y)$ nhỏ hoặc bằng 0.

@@ -1,0 +1,60 @@
+"""A9, Chapter 6, fig:rtsp-so4. The roots of so_4 in the plane, with eps_1 and eps_2 as unit vectors.
+
+The program builds the matrices x with x^T S + S x = 0 for the symmetric form of so_4 and reads the weights of
+diag(h_1, h_2, -h_1, -h_2) from their nonzero places. It checks the number 4 and the lengths.
+"""
+
+import math
+
+from mhb.figlib import FULL, figure
+
+M, SIGN = 4, 1
+W = [(1, 0), (0, 1), (-1, 0), (0, -1)]                 # the weights of the basis vectors
+S = [[0] * M for _ in range(M)]
+for k in range(2):
+    S[k][k + 2], S[k + 2][k] = 1, SIGN
+
+
+def in_algebra(x):
+    """Test x^T S + S x = 0 for x given as a dictionary of its nonzero places."""
+    t = [[0] * M for _ in range(M)]
+    for (i, j), v in x.items():
+        for k in range(M):
+            t[j][k] += v * S[i][k]
+            t[k][j] += S[k][i] * v
+    return all(v == 0 for row in t for v in row)
+
+
+ROOTS = set()
+places = [(i, j) for i in range(M) for j in range(M) if W[i] != W[j]]
+for p in places:
+    for q in places:
+        for s in (1, -1):
+            x = {p: 1} if p == q else {p: 1, q: s}
+            wp, wq = [tuple(a - b for a, b in zip(W[i], W[j])) for i, j in (p, q)]
+            if wp == wq and in_algebra(x):
+                ROOTS.add(wp)
+assert len(ROOTS) == 4
+assert sorted({a * a + b * b for a, b in ROOTS}) == [2]
+assert all((-a, -b) in ROOTS for a, b in ROOTS)
+
+
+def name(r):
+    out = ""
+    for m, e in zip(r, (r"\varepsilon_1", r"\varepsilon_2")):
+        if m:
+            out += ("-" if m < 0 else ("+" if out else "")) + (str(abs(m)) if abs(m) > 1 else "") + e
+    return out
+
+
+ALT = ("Four arrows of equal length from one point, on the two diagonals. One line holds eps_1 + eps_2 and its negative, "
+       "and the other line holds eps_1 - eps_2 and its negative.")
+
+
+@figure("a9-rtsp-so4", size=(FULL, 2.4), alt=ALT)
+def so4(c):
+    for r in sorted(ROOTS):
+        color = "accent" if r[0] == r[1] else "ink"
+        c.arrow((0, 0), r, color=color, width=1.0)
+        c.label(r, name(r), pos=math.degrees(math.atan2(r[1], r[0])), size="footnotesize", color=color)
+    c.point((0, 0), r=1.8)

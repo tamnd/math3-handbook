@@ -1,0 +1,9 @@
+title: "Định lý Plancherel"
+budget: 26
+concepts: [plancherel-theorem, fourier-transform-l2, hermite-function, hilbert-transform, hausdorff-young-inequality]
+figures: [n8-plch-opening, n8-plch-truncation, n8-plch-extension, n8-plch-hermite, n8-plch-eigenvalues, n8-plch-autocorrelation, n8-plch-hilbert, n8-plch-lp]
+sources: [plancherel1910, titchmarsh1937, wiener1933, riesz1928, young1912, hausdorff1923, steinshakarchi2003a, katznelson2004, folland1999, mathlib2026]
+source: content/N8-fourier-analysis/06-plancherel/chapter.yaml
+source_hash: "be1486b2"
+translator: agent
+reviewed_by: ""

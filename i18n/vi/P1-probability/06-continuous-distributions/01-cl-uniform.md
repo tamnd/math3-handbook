@@ -1,7 +1,7 @@
 ---
 title: Phân phối đều
 source: content/P1-probability/06-continuous-distributions/01-cl-uniform.md
-source_hash: "af81f25b"
+source_hash: "9a6ac4cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Chương 1 đã xây dựng xác suất đều trên một khoảng như một k
 Cho $a < b$ là các số thực. Một biến ngẫu nhiên $X$ có **phân phối đều** trên $[a, b]$ nếu nó có mật độ
 $$ f(x) = \begin{cases} \dfrac{1}{b - a} , & a \le x \le b , \\[1ex] 0 , & \text{trường hợp khác.} \end{cases} $$
 Ta viết $X \sim \operatorname{Unif}(a, b)$.
+:::
+
+::: lean def:uniform-law
 :::
 
 Mật độ là hằng số trên $[a, b]$, và tích phân của nó bằng $(b - a) \cdot \frac{1}{b - a} = 1$. Giá trị của một mật độ tại từng điểm riêng lẻ không làm thay đổi xác suất nào (@prop:rv-density-facts). Vì vậy khoảng mở $(a, b)$ cho cùng một phân phối, và ta không tách hai trường hợp. Lấy tích phân mật độ, ta được hàm phân phối

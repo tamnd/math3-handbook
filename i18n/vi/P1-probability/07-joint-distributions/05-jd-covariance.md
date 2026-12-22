@@ -1,7 +1,7 @@
 ---
 title: Hiệp phương sai và hệ số tương quan
 source: content/P1-probability/07-joint-distributions/05-jd-covariance.md
-source_hash: "4cc33c36"
+source_hash: "a475427d"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ $$ \operatorname{Cov}(X, Y) = \mathbb{E}\big[(X - \mathbb{E}[X])(Y - \mathbb{E}[
 Nếu $\operatorname{Cov}(X, Y) = 0$ thì các biến là **không tương quan**.
 :::
 
+::: lean def:covariance
+:::
+
 Tích này khả tích, vì $|ab| \le \frac12 (a^2 + b^2)$ với mọi số thực $a$ và $b$. Hiệp phương sai dương khi $X$ và $Y$ có xu hướng cùng lớn hơn trung bình của chúng, và âm khi một biến có xu hướng lớn hơn trung bình lúc biến kia nhỏ hơn trung bình.
 
 ::: proposition prop:jd-covariance-rules (Các quy tắc cho hiệp phương sai)
@@ -56,6 +59,9 @@ Cho $X$, $Y$, $Z$ có mômen bậc hai hữu hạn, và cho $a, b, c \in \mathbb
 
 ::: proof
 Đặt $\mu = \mathbb{E}[X]$ và $\nu = \mathbb{E}[Y]$. Khai triển $(X - \mu)(Y - \nu) = XY - \nu X - \mu Y + \mu\nu$ và lấy kỳ vọng nhờ tính tuyến tính: $\mathbb{E}[XY] - \nu\mu - \mu\nu + \mu\nu$. Đây là phần 1. Phần 2 suy ra từ định nghĩa và @def:variance. Với phần 3, $aX + bY + c$ trừ đi trung bình của nó là $a(X - \mu) + b(Y - \nu)$, và tính tuyến tính cho khẳng định. Phần 4 suy ra từ phần 1 và @thm:expectation-product-independent.
+:::
+
+::: lean prop:jd-covariance-rules
 :::
 
 ::: example ex:jd-die-and-sum (Một con xúc xắc và tổng)
@@ -74,6 +80,9 @@ Nếu các $X_i$ đôi một không tương quan, và nói riêng nếu chúng �
 Theo phần 2 và phần 3 của @prop:jd-covariance-rules, áp dụng ở mỗi vị trí trong hai vị trí,
 $$ \operatorname{Var}\Big( \sum_i X_i \Big) = \operatorname{Cov}\Big( \sum_i X_i, \sum_j X_j \Big) = \sum_{i} \sum_{j} \operatorname{Cov}(X_i, X_j) . $$
 Các số hạng với $i = j$ là các phương sai. Các số hạng với $i \ne j$ đi theo cặp, $\operatorname{Cov}(X_i, X_j) = \operatorname{Cov}(X_j, X_i)$. Các biến độc lập thì không tương quan theo phần 4 của @prop:jd-covariance-rules.
+:::
+
+::: lean thm:variance-of-sum
 :::
 
 ::: example ex:jd-negative-binomial-variance (Phương sai của phân phối nhị thức âm)
@@ -97,6 +106,9 @@ Cho $X$ và $Y$ có mômen bậc hai hữu hạn và phương sai dương. **H�
 $$ \rho(X, Y) = \frac{\operatorname{Cov}(X, Y)}{\sqrt{\operatorname{Var}(X) \operatorname{Var}(Y)}} . $$
 :::
 
+::: lean def:correlation
+:::
+
 Với $a, c > 0$, $\rho(aX + b, cY + d) = \rho(X, Y)$: hệ số tương quan không thay đổi theo đơn vị. Các giá trị của nó nằm trong $[-1, 1]$, nhờ một bất đẳng thức cho kỳ vọng, là dạng xác suất của bất đẳng thức Cauchy-Schwarz cho vectơ (@prop:rn-cauchy-schwarz-sums).
 
 ::: theorem thm:cauchy-schwarz-expectation (Bất đẳng thức Cauchy-Schwarz)
@@ -111,12 +123,18 @@ $$ 0 \le \mathbb{E}\big[(tX - Y)^2\big] = t^2 \, \mathbb{E}[X^2] - 2t \, \mathbb
 Một đa thức bậc hai theo $t$ có hệ số cao nhất dương và không bao giờ âm thì có nhiều nhất một nghiệm thực, nên biệt thức của nó không dương: $4 \mathbb{E}[XY]^2 - 4 \mathbb{E}[X^2] \mathbb{E}[Y^2] \le 0$. Dấu bằng có nghĩa là có một nghiệm kép $t_0$, tại đó $\mathbb{E}[(t_0 X - Y)^2] = 0$, nên $t_0 X = Y$ với xác suất 1. Ngược lại, nếu $aX = bY$ với xác suất 1 thì $X = 0$ (khi $b = 0$) hoặc $Y = tX$ với $t = a/b$, và trong cả hai trường hợp hai vế bằng nhau.
 :::
 
+::: lean thm:cauchy-schwarz-expectation
+:::
+
 ::: proposition prop:correlation-bounds (Các cận của hệ số tương quan)
 Cho $X$ và $Y$ có mômen bậc hai hữu hạn và phương sai dương. Khi đó $-1 \le \rho(X, Y) \le 1$. Hơn nữa $\rho(X, Y) = 1$ khi và chỉ khi $Y = aX + b$ với xác suất 1 với $a > 0$ và $b$ nào đó, và $\rho(X, Y) = -1$ khi và chỉ khi điều này đúng với $a < 0$ nào đó.
 :::
 
 ::: proof
 Áp dụng @thm:cauchy-schwarz-expectation cho $X' = X - \mathbb{E}[X]$ và $Y' = Y - \mathbb{E}[Y]$. Ta được $\operatorname{Cov}(X, Y)^2 \le \operatorname{Var}(X) \operatorname{Var}(Y)$, nên $\rho^2 \le 1$. Nếu $|\rho| = 1$ thì dấu bằng xảy ra, nên $Y' = t X'$ với xác suất 1 với $t$ nào đó (ở đây $b \ne 0$ trong định lý, vì $\operatorname{Var}(Y) > 0$). Khi đó $Y = tX + (\mathbb{E}[Y] - t\,\mathbb{E}[X])$, và $\operatorname{Cov}(X, Y) = t \operatorname{Var}(X)$ có cùng dấu với $t$. Ngược lại, nếu $Y = aX + b$ thì $\operatorname{Cov}(X, Y) = a \operatorname{Var}(X)$ và $\operatorname{Var}(Y) = a^2 \operatorname{Var}(X)$, nên $\rho = a / |a|$.
+:::
+
+::: lean prop:correlation-bounds
 :::
 
 Với con xúc xắc và tổng, $\operatorname{Var}(S) = 2 \cdot \frac{35}{12}$ và $\rho(X, S) = \frac{35/12}{\sqrt{35/12 \cdot 35/6}} = \frac{1}{\sqrt2} \approx 0.71$. @fig:jd-correlation-gallery cho thấy các đám điểm với một số hệ số tương quan khác nhau. Hệ số tương quan đo mức độ gần của đám điểm với một đường thẳng, chứ không đo hệ số góc của đường thẳng.

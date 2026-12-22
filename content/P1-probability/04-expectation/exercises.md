@@ -85,6 +85,9 @@ example {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure
 ```
 :::
 
+::: lean exr:exp-lean-chebyshev
+:::
+
 ::: exercise exr:exp-jensen-cases {level=3}
 Prove @thm:jensen without @def:expectation-general, in the two cases of this chapter.
 
