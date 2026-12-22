@@ -40,8 +40,7 @@ ALT = ("(a) A region above a curved boundary. A circle inside it touches the bou
        "one half and the value 0 at 1. They bend more for larger k.")
 
 
-@figure("n11-emx-hopf", size=(FULL * 0.95, 2.3), panels=2, share=False, aspect="auto", ratios=[1.15, 1],
-        alt=ALT)
+@figure("n11-emx-hopf", size=(FULL * 0.95, 2.3), panels=2, share=False, aspect="auto", ratios=[1.15, 1], alt=ALT)
 def draw(one, two):
     one.aspect = "equal"
     one.view(-1.75, 1.75, -0.55, 2.2)

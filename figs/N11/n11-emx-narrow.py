@@ -29,8 +29,7 @@ ALT = ("(a) Two parallel vertical lines at x_1 = 0 and x_1 = d, and a long shade
        "ends. The dashed one over the interval from 0 to 2 falls below the axis near both ends.")
 
 
-@figure("n11-emx-narrow", size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", ratios=[0.6, 1],
-        alt=ALT)
+@figure("n11-emx-narrow", size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", ratios=[0.6, 1], alt=ALT)
 def draw(one, two):
     one.aspect = "equal"
     one.view(-0.35, 1.35, -1.45, 1.3)
