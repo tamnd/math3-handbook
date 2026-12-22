@@ -11157,3 +11157,12 @@ symbols:
     meaning: the solution with the viscosity ε
     concept: cole-hopf-transformation
     volume: N9
+  # C6 Signal Processing, Chapter 3
+  - latex: '\hat r'
+    meaning: the transform of the rectangular window of length N, the sum of e^{-in omega} over 0 <= n < N
+    concept: spectral-leakage
+    volume: C6
+  - latex: 'I[.]'
+    meaning: an ordinate of the periodogram, |X[k]|^2 / N
+    concept: periodogram
+    volume: C6

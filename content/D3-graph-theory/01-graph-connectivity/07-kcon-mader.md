@@ -6,7 +6,7 @@ Two disjoint copies of $K_{100}$ have $\delta = 99$ and $\kappa = 0$, but each c
 
 The [average degree]{.idx} of a graph with $n$ vertices and $m$ edges is $2m/n$, by the handshake lemma (@thm:handshake). For a subgraph $H$ we write $n_H$ and $m_H$ for its numbers of vertices and edges.
 
-::: theorem thm:kcon-mader (Mader's theorem)
+::: theorem thm:kcon-mader (Mader's theorem) {lean="none: needs the vertex connectivity of subgraphs; the extremal proof is long"}
 Let $k \ge 1$. Every graph $G$ with average degree at least $4k$ has a $(k + 1)$-connected subgraph $H$ with $m_H/n_H > m/n - k$.
 :::
 

@@ -48,7 +48,7 @@ Chvátal conjectured that there is a number $t_0$ such that every $t_0$-tough gr
 
 The question is open. For many years $t_0 = 2$ was the natural guess. This value fails.
 
-::: theorem thm:ham-bauer (Bauer, Broersma and Veldman)
+::: theorem thm:ham-bauer (Bauer, Broersma and Veldman) {lean="none: needs toughness and an explicit family of graphs; the proof is long"}
 For every $\varepsilon > 0$ there is a graph without a Hamiltonian cycle whose toughness is at least $9/4 - \varepsilon$.
 :::
 

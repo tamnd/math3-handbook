@@ -1,7 +1,7 @@
 ---
 title: Công thức Cayley
 source: content/D1-discrete-mathematics/11-trees/06-cayley-formula.md
-source_hash: "992300e0"
+source_hash: "674252c1"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Theo @prop:tree-two-leaves và @prop:tree-remove-leaf, ở mỗi bước đều 
 Mã Prüfer của một cây có 8 đỉnh. Trong mỗi khung hình, lá nhỏ nhất được vẽ rỗng và cạnh của nó được tô màu. Bước đó bỏ lá và ghi đỉnh kề của nó. Dưới mỗi khung hình là phần mã đã có cho tới lúc đó. Cạnh $78$ còn lại ở cuối.
 :::
 
-::: proposition prop:tree-code-degree (Bậc trong mã)
+::: proposition prop:tree-code-degree (Bậc trong mã) {lean="none: needs an invariant of the Prüfer encoder `treePrueferCode` through each removal of a leaf; the proof is long"}
 Mỗi đỉnh $v$ của $T$ xuất hiện đúng $\deg v - 1$ lần trong mã Prüfer của $T$. Nói riêng, các lá của $T$ chính là các đỉnh không xuất hiện trong mã.
 :::
 
@@ -84,7 +84,7 @@ for w := range deg { // two vertices are left, and they form the last edge
 
 ## Phép đếm
 
-::: theorem thm:cayley-formula (Công thức Cayley)
+::: theorem thm:cayley-formula (Công thức Cayley) {lean="none: Mathlib has no Cayley formula; the proof that the Prüfer code is a bijection onto the words of length n - 2 is long"}
 Với $n \ge 2$ có đúng $n^{n-2}$ cây có tập đỉnh $\{1, 2, \dots, n\}$.
 :::
 

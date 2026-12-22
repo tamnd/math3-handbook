@@ -1,7 +1,7 @@
 ---
 title: Các cận và độ suy biến
 source: content/D3-graph-theory/05-vertex-coloring/01-vcol-degeneracy.md
-source_hash: "8656e740"
+source_hash: "f1799e2c"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ return order, d
 
 Việc tìm $v$ mất $n$ bước, nên chương trình chạy trong thời gian $O(n^2 + m)$. Các ngăn chứa đỉnh theo bậc cho thời gian $O(n + m)$.
 
-::: theorem thm:vcol-szekeres-wilf (Szekeres và Wilf)
+::: theorem thm:vcol-szekeres-wilf (Szekeres và Wilf) {lean="none: the smallest-last order is an algorithm, and its link to induced subgraphs is a long proof"}
 Cho $G$ có ít nhất một đỉnh, và cho $d$ là bậc lớn nhất mà một đỉnh có vào lúc @alg:vcol-smallest-last chọn nó. Khi đó $d = \max_H \delta(H)$, trên các đồ thị con cảm sinh $H$ của $G$. Mỗi đỉnh có nhiều nhất $d$ đỉnh kề đứng trước nó trong thứ tự, và
 $$ \chi(G) \le \operatorname{col}(G) = 1 + \max_{H} \delta(H) . $$ {#eq:vcol-szekeres-wilf}
 :::
@@ -101,7 +101,7 @@ Một **đồ thị khoảng** là một đồ thị có các đỉnh là các k
 
 Hai bài giảng trùng thời gian cần hai phòng khác nhau, nên số phòng ít nhất là sắc số của đồ thị khoảng.
 
-::: proposition prop:vcol-interval (Đồ thị khoảng cần $\omega$ màu)
+::: proposition prop:vcol-interval (Đồ thị khoảng cần $\omega$ màu) {lean="none: Mathlib has no interval graphs and no greedy coloring in a given order"}
 Sắp thứ tự các khoảng của một đồ thị khoảng $G$ theo đầu mút trái của chúng. Thuật toán tham lam theo thứ tự này dùng $\omega(G)$ màu, nên $\chi(G) = \omega(G)$.
 :::
 

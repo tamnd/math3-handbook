@@ -1,7 +1,7 @@
 ---
 title: Định lý Brooks
 source: content/D3-graph-theory/05-vertex-coloring/02-vcol-brooks.md
-source_hash: "682e0520"
+source_hash: "0e895322"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ D1 đã phát biểu định lý Brooks (@thm:brooks): một đồ thị liên t
 
 Trong một đồ thị $\Delta$-chính quy, đỉnh cuối cùng $x$ của một thứ tự bất kỳ có $\Delta$ đỉnh kề đã được tô, nên hai trong số chúng phải dùng chung một màu. Ý tưởng của Lovász là tô trước hai đỉnh kề không kề nhau $y$ và $z$ của $x$, cả hai bằng màu 1. Các đỉnh khác đi theo thứ tự khoảng cách giảm dần tới $x$ trong $G - y - z$, đồ thị này phải liên thông.
 
-::: lemma lem:vcol-lovasz-triple (Bộ ba Lovász)
+::: lemma lem:vcol-lovasz-triple (Bộ ba Lovász) {lean="none: needs 2-connectivity and a long case split"}
 Cho $G$ là một đồ thị 2-liên thông, $\Delta$-chính quy với $\Delta \ge 3$ và không đầy đủ. Khi đó $G$ có một đỉnh $x$ với hai đỉnh kề $y$ và $z$ sao cho $y$ và $z$ không kề nhau và $G - y - z$ liên thông.
 :::
 
@@ -24,7 +24,7 @@ Bây giờ giả sử $\kappa(G) = 2$. Khi đó có một đỉnh $x$ sao cho $G
 Các đỉnh $y$ và $z$ không kề nhau, vì một cạnh giữa chúng sẽ nằm trong một khối của $G - x$, mà $y$ và $z$ nằm trong hai khối khác nhau và không phải là đỉnh cắt. Đồ thị $B_1 - y$ liên thông và chứa $c_1$, vì $B_1$ là 2-liên thông, và tương tự $B_2 - z$ liên thông và chứa $c_2$. Vậy xóa $y$ và $z$ khỏi $G - x$ để lại một đồ thị liên thông. Cuối cùng, $x$ có bậc $\Delta \ge 3$, nên nó có một đỉnh kề khác $y$ và $z$, và $G - y - z$ liên thông.
 :::
 
-::: theorem thm:vcol-brooks (Định lý Brooks)
+::: theorem thm:vcol-brooks (Định lý Brooks) {lean="none: Brooks's theorem is not in Mathlib; the proof is long"}
 Cho $G$ là một đồ thị liên thông không phải đồ thị đầy đủ và không phải chu trình lẻ. Khi đó $\chi(G) \le \Delta(G)$.
 :::
 

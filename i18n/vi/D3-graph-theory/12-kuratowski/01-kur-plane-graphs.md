@@ -1,7 +1,7 @@
 ---
 title: "Nhắc lại về đồ thị phẳng đã vẽ"
 source: content/D3-graph-theory/12-kuratowski/01-kur-plane-graphs.md
-source_hash: "3867c99c"
+source_hash: "fa6b4de6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ D1 đã vẽ đồ thị với các cạnh là các cung gấp khúc (@def:plane
 
 Các chứng minh của chương này dùng định lý đường cong Jordan (@thm:col-jordan) và ba sự kiện nữa về hình vẽ. Ta phát biểu chúng mà không chứng minh, vì các chứng minh dài; xem [@diestel2017, Chapter 4].
 
-::: theorem thm:kur-plane-facts (Các sự kiện về hình vẽ)
+::: theorem thm:kur-plane-facts (Các sự kiện về hình vẽ) {lean="none: needs the topology of plane drawings, such as the Jordan curve theorem, which Mathlib does not have"}
 Cho $G$ là một đồ thị phẳng đã vẽ.
 
 1. Một cạnh của $G$ nằm trên một chu trình có hai mặt khác nhau ở hai phía của nó. Một cầu có cùng một mặt ở cả hai phía.
@@ -22,7 +22,7 @@ Cho $G$ là một đồ thị phẳng đã vẽ.
 
 Sự kiện 1 có trong D1. Sự kiện 2 suy ra từ định lý đường cong Jordan. Với sự kiện 3, đặt mặt phẳng lên một mặt cầu sao cho mỗi điểm của mặt phẳng đi tới một điểm của mặt cầu khác cực bắc. Xoay mặt cầu cho đến khi một điểm của $F$ nằm ở cực bắc, và đặt mặt cầu trở lại mặt phẳng. Mặt $F$ bây giờ chứa mọi điểm ở xa gốc tọa độ, nên nó là mặt ngoài. Qua ánh xạ này các đường thẳng trở thành các đường tròn, nên các cạnh bây giờ được tạo bởi các cung tròn, và ta thay mỗi cung như vậy bằng một cung gấp khúc gần nó.
 
-::: proposition prop:kur-face-cycles (Các mặt của đồ thị 2-liên thông)
+::: proposition prop:kur-face-cycles (Các mặt của đồ thị 2-liên thông) {lean="none: needs the faces of plane drawings, which Mathlib does not have"}
 Trong một đồ thị phẳng đã vẽ 2-liên thông, biên của mỗi mặt là một chu trình.
 :::
 
@@ -34,7 +34,7 @@ Theo @thm:kcon-whitney-two-connected đồ thị $G$ có một phân tích tai $
 
 Tô màu các nước trên một bản đồ, với các màu khác nhau cho các nước có chung biên giới. Đây là một cách tô màu các mặt của một đồ thị phẳng đã vẽ, và nó trở thành một cách tô màu các đỉnh khi ta chuyển sang đồ thị đối ngẫu. Đồ thị đối ngẫu có thể có khuyên và cạnh bội, nên chúng là [[multigraph|đa đồ thị]].
 
-::: definition def:kur-dual (Đồ thị đối ngẫu)
+::: definition def:kur-dual (Đồ thị đối ngẫu) {lean="none: needs the faces of plane drawings, which Mathlib does not have"}
 Cho $G$ là một đồ thị phẳng đã vẽ liên thông. **Đồ thị đối ngẫu** $G^{*}$ của nó là đa đồ thị phẳng đã vẽ có một đỉnh $f^{*}$ trong mỗi mặt $f$ của $G$. Với mỗi cạnh $e$ của $G$ nó có một cạnh $e^{*}$ nối các đỉnh của hai mặt ở hai phía của $e$. Cung của $e^{*}$ cắt cung của $e$ một lần và không gặp phần nào khác của hình vẽ của $G$.
 :::
 
@@ -44,7 +44,7 @@ Nếu $e$ là một cầu, cả hai phía của $e$ nằm trong một mặt theo
 Một đồ thị phẳng đã vẽ $G$ (chấm, cạnh nét liền) có 5 đỉnh, 6 cạnh và 3 mặt, và đồ thị đối ngẫu $G^{*}$ của nó (vòng tròn, cạnh nét đứt). Cầu của $G$ tại đỉnh bậc 1 cho một khuyên của $G^{*}$. Mặt ngoài có chung hai cạnh với mỗi tam giác trong hai tam giác, nên $G^{*}$ có hai cạnh từ đỉnh ngoài tới mỗi đỉnh còn lại.
 :::
 
-::: proposition prop:kur-dual-faces (Các số đếm của đồ thị đối ngẫu)
+::: proposition prop:kur-dual-faces (Các số đếm của đồ thị đối ngẫu) {lean="none: needs the faces of plane drawings and Euler's formula"}
 Cho $G$ là một đồ thị phẳng đã vẽ liên thông có $n$ đỉnh, $m$ cạnh và $f$ mặt. Khi đó $G^{*}$ liên thông và có $f$ đỉnh, $m$ cạnh và $n$ mặt. Bậc của $f^{*}$ trong $G^{*}$ là độ dài của mặt $f$.
 :::
 
@@ -58,13 +58,13 @@ Thật ra mỗi mặt của $G^{*}$ chứa đúng một đỉnh của $G$, và $
 
 Một đồ thị phẳng đã vẽ có nhiều cạnh thì có các mặt ngắn. Trường hợp cực đoan chỉ có các tam giác.
 
-::: definition def:kur-triangulation (Tam giác phân phẳng)
+::: definition def:kur-triangulation (Tam giác phân phẳng) {lean="none: needs the faces of plane drawings, which Mathlib does not have"}
 Một **tam giác phân phẳng** là một đồ thị phẳng đã vẽ có ít nhất ba đỉnh trong đó biên của mọi mặt là một tam giác. Một đồ thị phẳng là một **đồ thị phẳng cực đại** nếu việc thêm bất kỳ cạnh mới nào cũng cho một đồ thị không phẳng.
 :::
 
 Đồ thị $K_4$ vẽ như một tam giác có một đỉnh bên trong là một tam giác phân phẳng, và khối bát diện và khối hai mươi mặt của @fig:platonic-graphs cũng vậy. Chương 7 đã dùng các gần tam giác phân (@def:lcol-near-triangulation), trong đó mặt ngoài có thể dài hơn.
 
-::: proposition prop:kur-triangulation-edges (Tam giác phân)
+::: proposition prop:kur-triangulation-edges (Tam giác phân) {lean="none: needs the faces of plane drawings and Euler's formula"}
 Cho $n \ge 3$.
 
 1. Một tam giác phân phẳng có $n$ đỉnh có $3n - 6$ cạnh và $2n - 4$ mặt.

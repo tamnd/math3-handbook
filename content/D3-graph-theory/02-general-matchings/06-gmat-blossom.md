@@ -45,7 +45,7 @@ In the last case above, the odd cycle is a blossom with the base $b$, and the tr
 The search from the free vertices $r$ and $f$ with $M = \{ub, c_1 c_2, c_3 c_4, hg\}$. The tree of $r$ has the odd vertices $u$, $c_1$ and $c_4$ and the even vertices $b$, $c_2$ and $c_3$. The edge $c_2 c_3$ closes the shaded blossom with the base $b$ and the stem $r\,u\,b$.
 :::
 
-::: theorem thm:gmat-shrinking (Shrinking lemma)
+::: theorem thm:gmat-shrinking (Shrinking lemma) {lean="none: needs the contraction of a blossom and alternating paths; the proof is long"}
 Let $B$ be a blossom for $M$ whose base $b$ is free, or is joined to a free vertex by an alternating path of even length that meets $B$ only in $b$. Then $M$ is a maximum matching of $G$ if and only if $M/B$ is a maximum matching of $G/B$.
 :::
 
@@ -102,7 +102,7 @@ for len(s.queue) > 0 {
 
 The function `shrink` finds the base as the first common base on the paths from $u$ and $v$ to the root. It records parent pointers around the cycle, so that `flip` can lift an augmenting path through the blossom later. In @fig:gmat-blossom the queue holds $r$ and $f$ first. The vertex $b$ makes $c_1$ and $c_4$ odd, and then $c_2$ finds the even vertex $c_3$ of its own tree. After the shrink $c_1$ is even, and its edge to the even vertex $h$ of the tree of $f$ gives the path of @fig:gmat-shrink.
 
-::: theorem thm:gmat-blossom-correct (The blossom algorithm is correct)
+::: theorem thm:gmat-blossom-correct (The blossom algorithm is correct) {lean="none: a statement about the blossom algorithm, and Mathlib has no model of it"}
 @alg:gmat-blossom returns a maximum matching $M$. The set $A$ of the odd vertices of its last forest is a barrier.
 :::
 

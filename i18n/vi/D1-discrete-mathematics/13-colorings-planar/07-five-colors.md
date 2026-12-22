@@ -1,7 +1,7 @@
 ---
 title: Định lý năm màu
 source: content/D1-discrete-mathematics/13-colorings-planar/07-five-colors.md
-source_hash: "40ada837"
+source_hash: "84e12b58"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bây giờ ta trở lại câu hỏi của chương: một bản đồ cần bao
 
 ## Sáu màu
 
-::: proposition prop:col-six-colors (Sáu màu là đủ)
+::: proposition prop:col-six-colors (Sáu màu là đủ) {lean="none: rests on cor:col-degree-five and the deletion of a vertex from a drawing"}
 Mỗi đồ thị phẳng tô được bằng 6 màu.
 :::
 
@@ -42,7 +42,7 @@ Cho $xy$ là một cạnh. Nếu không đầu mút nào nằm trong $K$, không
 
 ## Năm màu
 
-::: theorem thm:five-color (Định lý năm màu)
+::: theorem thm:five-color (Định lý năm màu) {lean="none: rests on cor:col-degree-five and on the order of the neighbours of a vertex in a drawing"}
 Mỗi đồ thị phẳng tô được bằng 5 màu.
 :::
 
@@ -64,7 +64,7 @@ Chứng minh là một thuật toán: nó lần lượt bỏ từng đỉnh bậ
 
 ## Bốn màu
 
-::: theorem thm:four-color (Định lý bốn màu)
+::: theorem thm:four-color (Định lý bốn màu) {lean="none: every known proof checks hundreds of configurations by computer, and there is no Lean form of it to build on"}
 Mỗi đồ thị phẳng tô được bằng 4 màu.
 :::
 

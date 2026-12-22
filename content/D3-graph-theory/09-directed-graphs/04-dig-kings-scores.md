@@ -43,7 +43,7 @@ The **score sequence** of a tournament on $n$ vertices is the list of its scores
 
 The scores satisfy a simple necessary condition. Any $k$ vertices play $\binom{k}{2}$ games among themselves, and each of these games gives a point to one of the $k$. So the $k$ smallest scores add up to at least $\binom{k}{2}$. Landau proved that this condition is enough.
 
-::: theorem thm:dig-landau-scores (Landau's theorem on score sequences)
+::: theorem thm:dig-landau-scores (Landau's theorem on score sequences) {lean="none: Mathlib has no tournaments and no score sequences; the proof is long"}
 Integers $0 \le s_1 \le s_2 \le \dots \le s_n$ are the score sequence of a tournament if and only if
 $$ \sum_{i=1}^{k} s_i \ge \binom{k}{2} \quad \text{for } k = 1, \dots, n, \quad \text{with equality for } k = n . $$ {#eq:dig-landau}
 :::
