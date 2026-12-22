@@ -2600,6 +2600,21 @@ A9 Chapter 6 (Cartan subalgebras and the root space decomposition) chose these w
 | reflection; hyperplane | phép phản xạ; siêu phẳng |
 | real span; euclidean space | không gian sinh thực; không gian euclid |
 
+A9 Chapter 7 (root systems) chose these words. The registry gives hệ nghiệm, hạng của hệ nghiệm, hệ nghiệm đối ngẫu, cơ sở của hệ nghiệm, nghiệm đơn, nghiệm dương, buồng Weyl, chiều cao của nghiệm, dàn nghiệm and hệ nghiệm bất khả quy. In prose a base is "cơ sở nghiệm", so that it is not mixed up with a basis of the vector space, "cơ sở".
+
+| English | Vietnamese |
+|---|---|
+| fundamental chamber; regular vector | buồng cơ bản; vectơ chính quy |
+| mirror; sector | gương; hình quạt |
+| half plane; half space | nửa mặt phẳng; nửa không gian |
+| orthogonal union; disjoint union | hợp trực giao; hợp rời |
+| decomposable root; reducible root system | nghiệm phân tích được; hệ nghiệm khả quy |
+| reduced; crystallographic | thu gọn; tinh thể học |
+| pairing; root string without gaps | phép ghép cặp; dây nghiệm không có chỗ trống |
+| neighbor (of a root) | nghiệm kề |
+| cuboctahedron | khối lập phương-bát diện |
+| dihedral group | nhóm nhị diện |
+
 A9 Chapter 10 (the universal enveloping algebra and the PBW theorem) chose these words. The registry gives đại số bao phổ dụng, đại số lọc, đại số phân bậc liên kết, định lý Poincaré-Birkhoff-Witt, cơ sở PBW and đại số Lie tự do.
 
 | English | Vietnamese |
@@ -2694,6 +2709,14 @@ The front matter of C8 chose these words. "Lagrangian" (the function $L$ on $TQ$
 | time average; space average | trung bình theo thời gian; trung bình theo không gian |
 | arithmetic-geometric mean; modulus; node (of a quadrature rule) | trung bình cộng-nhân; môđun; điểm nút |
 | rosette orbit; ring (in the plane) | quỹ đạo hình hoa thị; vành |
+| kick; perturbation; secular term (Chapter 11) | cú kích; nhiễu; số hạng trường kỳ |
+| averaging principle; averaged potential | nguyên lý trung bình hóa; thế lấy trung bình |
+| homological equation; Diophantine | phương trình đồng điều; Diophantus |
+| invariant circle; island; annulus | đường tròn bất biến; đảo; hình vành khăn |
+| twist map; twist theorem; return map | ánh xạ xoắn; định lý xoắn; ánh xạ quay về |
+| overlap (of resonances); Arnold diffusion | sự chồng lấn; khuếch tán Arnold |
+| slab; strip; gap; layer | tấm; dải; khe; lớp |
+| golden number; pigeonhole principle | tỉ số vàng; nguyên lý chuồng bồ câu |
 
 "Inertia tensor" is tensor quán tính, not tenxơ quán tính, because all other tensor terms of the registry use the spelling "tensor".
 
@@ -2774,6 +2797,25 @@ N8 Chapter 9 chose these words. The registry gives đặc trưng của nhóm abe
 | discrete cosine transform | biến đổi côsin rời rạc (the registry form) |
 | carry (in a multiplication) | nhớ, số nhớ |
 | double dual | đối ngẫu lần hai, đối ngẫu của đối ngẫu |
+
+N8 Chapter 10 chose these words. The registry gives nhóm abel compact địa phương, nhóm đường tròn, đối ngẫu Pontryagin, biến đổi Fourier trên nhóm abel compact địa phương, hàm xác định dương and định lý đối ngẫu Pontryagin.
+
+| English | Vietnamese |
+|---|---|
+| LCA group | nhóm LCA; in full nhóm abel compact địa phương |
+| character; trivial character | đặc trưng; đặc trưng tầm thường |
+| dual measure; mass of a point | độ đo đối ngẫu; khối lượng của một điểm |
+| translate; translation-invariant | tịnh tiến; bất biến qua phép tịnh tiến |
+| vanishes at infinity | triệt tiêu tại vô cùng |
+| positive definite (function) | xác định dương |
+| multiplication formula; inversion formula | công thức nhân; công thức nghịch đảo |
+| tent function; box function | hàm lều; hàm hộp |
+| annihilator; coset | linh hóa tử; lớp kề |
+| lattice; dual lattice | dàn; dàn đối ngẫu |
+| tube lemma; partition of unity | bổ đề ống; phân hoạch đơn vị |
+| mixed radix | hệ cơ số hỗn hợp |
+| law (of a random variable); characteristic function | phân phối; hàm đặc trưng |
+| p-adic number | số p-adic |
 
 ### 5.16 Coding theory (D5)
 
