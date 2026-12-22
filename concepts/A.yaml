@@ -7723,3 +7723,113 @@
     vi: [trụ của một cấu xạ]
   home: A10/02-long-exact-sequences/05-lexh-ses-cone
   prerequisites: [cone-of-morphism, homotopy-of-complexes]
+- id: tor-functor
+  term:
+    en: Tor functor
+    vi: hàm tử Tor
+  forms:
+    en: [Tor functors]
+    vi: [các hàm tử Tor]
+  home: A10/05-ext-tor/02-exto-tor
+  prerequisites: [derived-functor, tensor-product-modules, projective-resolution]
+  mathlib: CategoryTheory.Tor
+- id: balanced-functor
+  term:
+    en: balanced bifunctor
+    vi: song hàm tử cân bằng
+  forms:
+    en: [balanced bifunctors]
+    vi: [các song hàm tử cân bằng]
+  home: A10/05-ext-tor/02-exto-tor
+  prerequisites: [derived-functor, double-complex-commuting]
+- id: ext-functor
+  term:
+    en: Ext functor
+    vi: hàm tử Ext
+  forms:
+    en: [Ext functors]
+    vi: [các hàm tử Ext]
+  home: A10/05-ext-tor/03-exto-ext
+  prerequisites: [derived-functor, injective-resolution, hom-complex]
+  mathlib: CategoryTheory.Abelian.Ext
+- id: equivalence-of-extensions
+  term:
+    en: equivalence of module extensions
+    vi: tương đương của các mở rộng môđun
+  forms:
+    en: [equivalences of module extensions]
+    vi: [tương đương giữa các mở rộng môđun]
+  home: A10/05-ext-tor/04-exto-extensions
+  prerequisites: [module-extension]
+- id: baer-sum
+  term:
+    en: Baer sum
+    vi: tổng Baer
+  forms:
+    en: [Baer sums]
+    vi: [các tổng Baer]
+  home: A10/05-ext-tor/04-exto-extensions
+  prerequisites: [equivalence-of-extensions, ext-functor]
+- id: yoneda-extension
+  term:
+    en: Yoneda extension
+    vi: mở rộng Yoneda
+  forms:
+    en: [Yoneda extensions]
+    vi: [các mở rộng Yoneda]
+  home: A10/05-ext-tor/05-exto-yoneda
+  prerequisites: [equivalence-of-extensions, ext-functor]
+- id: yoneda-product
+  term:
+    en: Yoneda product
+    vi: tích Yoneda
+  forms:
+    en: [Yoneda products]
+    vi: [các tích Yoneda]
+  home: A10/05-ext-tor/05-exto-yoneda
+  prerequisites: [yoneda-extension, comparison-theorem-resolutions]
+- id: global-dimension
+  term:
+    en: global dimension
+    vi: chiều toàn cục
+  forms:
+    en: [global dimensions]
+    vi: [các chiều toàn cục]
+  home: A10/05-ext-tor/07-exto-global
+  prerequisites: [projective-dimension, injective-dimension, ext-functor]
+- id: graded-free-resolution
+  term:
+    en: graded free resolution
+    vi: giải thức tự do phân bậc
+  forms:
+    en: [graded free resolutions]
+    vi: [các giải thức tự do phân bậc]
+  home: A10/05-ext-tor/08-exto-hilbert
+  prerequisites: [projective-resolution, polynomial-ring]
+- id: hilbert-syzygy-theorem
+  term:
+    en: Hilbert's syzygy theorem
+    vi: định lý syzygy của Hilbert
+  forms:
+    en: [Hilbert's theorem on syzygies]
+    vi: [định lý syzygy Hilbert]
+  home: A10/05-ext-tor/08-exto-hilbert
+  prerequisites: [graded-free-resolution, tor-functor, koszul-complex]
+- id: kunneth-complexes
+  term:
+    en: Künneth theorem for complexes
+    vi: định lý Künneth cho phức
+  forms:
+    en: [Künneth theorems for complexes]
+    vi: [các định lý Künneth cho phức]
+  home: A10/05-ext-tor/09-exto-kunneth
+  prerequisites: [tor-functor, tensor-product-of-complexes, principal-ideal-domain]
+- id: universal-coefficients-complexes
+  term:
+    en: universal coefficient theorem for complexes
+    vi: định lý hệ số phổ dụng cho phức
+  forms:
+    en: [universal coefficient theorems for complexes]
+    vi: [các định lý hệ số phổ dụng cho phức]
+  home: A10/05-ext-tor/09-exto-kunneth
+  prerequisites: [kunneth-complexes, ext-functor]

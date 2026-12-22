@@ -20,7 +20,7 @@ We use left modules in the whole section.
 3. $\operatorname{gl.dim} \mathbb{Z}/4 = \infty$ by @ex:exto-tor-z4, and $\operatorname{gl.dim} k[x]/(x^2) = \infty$ by @ex:exto-algebras.
 :::
 
-All modules are too many to test. Auslander proved that the cyclic modules are enough.
+Auslander proved that it is enough to test the cyclic modules.
 
 ::: theorem thm:exto-cyclic-test (Auslander's test)
 $\operatorname{gl.dim} R = \sup_I \operatorname{pd}(R/I)$, where $I$ runs through the left ideals of $R$.
@@ -52,7 +52,7 @@ $$ 0 \to \operatorname{Ext}_R^{i}(L, X) \to \operatorname{Ext}_{R[x]}^{i+1}(L, X
 For $i = n$ we get $\operatorname{Ext}_{R[x]}^{n+1}(L, X) \neq 0$. If $\operatorname{gl.dim} R = n$ is finite, such $L$ and $X$ exist. If it is $\infty$, they exist for arbitrarily large $n$.
 :::
 
-So $\operatorname{gl.dim} k[x_1, \dots, x_n] = n$ for a field $k$, and $\operatorname{gl.dim} \mathbb{Z}[x_1, \dots, x_n] = n + 1$. For $k[x_1, \dots, x_n]$ the module $k$ has the largest possible projective dimension (@cor:exto-koszul-tor).
+So $\operatorname{gl.dim} k[x_1, \dots, x_n] = n$ for a field $k$, and $\operatorname{gl.dim} \mathbb{Z}[x_1, \dots, x_n] = n + 1$.
 
 ::: proposition prop:exto-morita (Morita invariance)
 Rings with equivalent categories of modules have the same global dimension. In particular $\operatorname{gl.dim} M_r(R) = \operatorname{gl.dim} R$ for $r \geq 1$.

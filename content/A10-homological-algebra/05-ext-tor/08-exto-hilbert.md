@@ -32,40 +32,11 @@ The numbers $\beta_{ij}$ are the *graded Betti numbers* of $M$. The right side o
 Input: a prime $p$, homogeneous generators of an ideal $I$ of $S = \mathbb{F}_p[x_1, \dots, x_n]$, and a bound $D$. Output: $\beta_{ij}$ of $S/I$ for $j \leq D$.
 
 1. For each $d \leq D$ reduce the products of monomials and generators of degree $d$ by Gauss elimination. The monomials that are not pivots are a basis $B_d$ of $(S/I)_d$.
-2. For $i \leq j$ write the map @eq:exto-koszul-d from $\Lambda^i(\mathbb{F}_p^n) \otimes (S/I)_{j-i}$ to $\Lambda^{i-1}(\mathbb{F}_p^n) \otimes (S/I)_{j-i+1}$ in the bases $e_S \otimes b$, and let $r_{ij}$ be its rank.
-3. Return $\beta_{ij} = \binom{n}{i}\,|B_{j-i}| - r_{ij} - r_{i+1,j}$.
+2. For $1 \leq i \leq j$ write the map @eq:exto-koszul-d from $\Lambda^i(\mathbb{F}_p^n) \otimes (S/I)_{j-i}$ to $\Lambda^{i-1}(\mathbb{F}_p^n) \otimes (S/I)_{j-i+1}$ in the bases $e_S \otimes b$, and let $r_{ij}$ be its rank.
+3. With $r_{0j} = 0$ return $\beta_{ij} = \binom{n}{i}\,|B_{j-i}| - r_{ij} - r_{i+1,j}$.
 :::
 
 ```go file=examples/A10/exto/betti.go region=betti
-// rank returns the rank of the Koszul differential of S/I that starts at
-// the exterior power i, in the internal degree j.
-func (q Quotient) rank(i, j int) int {
-	if i < 1 || i > min(q.n, j) {
-		return 0
-	}
-	target, p := q.ideal[j-i+1], q.ideal[0].p
-	image := echelon{p, map[Mono]Vector{}}
-	for S := range uint(1) << q.n {
-		if bits.OnesCount(S) != i {
-			continue
-		}
-		for _, b := range q.basis[j-i] {
-			v, sign := Vector{}, int64(1)
-			for s := range q.n {
-				if S>>s&1 == 1 {
-					rest := Mono(S&^(1<<s)) << 32
-					for m, c := range target.reduce(Vector{b + Var(s): sign}) {
-						v[rest|m] = c
-					}
-					sign = p - sign
-				}
-			}
-			image.add(v)
-		}
-	}
-	return len(image.rows)
-}
-
 // Betti returns the numbers beta(i, j) of the summands S(-j) in the terms
 // i = 0, ..., n of the minimal graded resolution of S/I.
 func (q Quotient) Betti(j int) []int {
@@ -90,7 +61,7 @@ Let $M$ be a finitely generated graded module over $S = k[x_1, \dots, x_n]$. Eve
 The Koszul complex has no term in degree $-i$ for $i > n$. So @eq:exto-betti gives $\beta_{ij} = 0$ for all $j$.
 :::
 
-For a module without a grading @thm:exto-polynomial-ring gives projective resolutions of length at most $n$. We want free modules, and finitely generated ones. The idea of the proof is to make the module graded with one more variable.
+For a module without a grading @thm:exto-polynomial-ring gives projective resolutions of length at most $n$. We want finitely generated free modules. The proof makes the module graded with one more variable.
 
 ::: theorem thm:exto-hilbert (Hilbert's syzygy theorem)
 Let $N$ be a finitely generated module over $S = k[x_1, \dots, x_n]$. Then there is an exact sequence
@@ -118,7 +89,7 @@ The proof for $n = 1$ and $N = k[x]/((x - 1)(x - 2))$. The cone over the two poi
 
 In @fig:exto-homogenize the resolution is $T(-2) \to T$ with the matrix $(x - t)(x - 2t)$.
 
-A finitely generated projective module over $S$ is free. This is a deep theorem of Quillen and Suslin, and we did not need it.
+By a deep theorem of Quillen and Suslin every finitely generated projective module over $S$ is free. We did not need it.
 
 ## Counting with a resolution
 
@@ -143,7 +114,7 @@ $$ 0 \to S(-3)^2 \xrightarrow{\begin{pmatrix} z & w \\ -y & -z \\ x & y \end{pma
 The degrees in the resolution of the twisted cubic. Left: the generators of $S$, $S(-2)^3$ and $S(-3)^2$ at their degrees. Right: the dimensions $3j + 1$ of $S/I$ as alternating sums of the dimensions of the free modules.
 :::
 
-The ranks are $1, 3, 2$ and the length is $2$, less than the bound $4$ of the theorem. @fig:exto-cubic shows the count.
+The ranks are $1, 3, 2$, and the length $2$ is less than the bound $4$. @fig:exto-cubic shows the count.
 
 ::: check chk:exto-hilbert
 1. Let $f \in S$ be homogeneous of degree $a > 0$. Find the minimal graded free resolution and the Hilbert series of $S/(f)$.

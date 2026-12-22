@@ -33,7 +33,7 @@ With homology indices the Tor term of $H_n(C \otimes_R D)$ has $p + q = n - 1$.
 ::: example ex:exto-projective-planes (Two projective planes)
 Let $C$ be the complex $\mathbb{Z} \xrightarrow{2} \mathbb{Z} \xrightarrow{0} \mathbb{Z}$ in the homology degrees $2, 1, 0$. It computes the homology of the real projective plane: $H_0 = \mathbb{Z}$, $H_1 = \mathbb{Z}/2$ and $H_2 = 0$. In @fig:exto-kunneth we read
 $$ H_0(C \otimes C) = \mathbb{Z}, \quad H_1 = (\mathbb{Z}/2)^2, \quad H_2 = \mathbb{Z}/2, \quad H_3 = \operatorname{Tor}_1(\mathbb{Z}/2, \mathbb{Z}/2) = \mathbb{Z}/2, \quad H_4 = 0 . $$
-The group $H_3$ is not visible in the tensor product of $H(C)$ with itself.
+The tensor product of $H(C)$ with itself does not see $H_3$.
 :::
 
 ## Universal coefficients

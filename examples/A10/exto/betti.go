@@ -144,7 +144,6 @@ func NewQuotient(p int64, n, D int, gens []Vector) Quotient {
 	return q
 }
 
-// region betti
 // rank returns the rank of the Koszul differential of S/I that starts at
 // the exterior power i, in the internal degree j.
 func (q Quotient) rank(i, j int) int {
@@ -174,6 +173,7 @@ func (q Quotient) rank(i, j int) int {
 	return len(image.rows)
 }
 
+// region betti
 // Betti returns the numbers beta(i, j) of the summands S(-j) in the terms
 // i = 0, ..., n of the minimal graded resolution of S/I.
 func (q Quotient) Betti(j int) []int {

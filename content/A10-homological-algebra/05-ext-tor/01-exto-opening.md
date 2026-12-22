@@ -16,7 +16,7 @@ Apply two functors that belong to the group $\mathbb{Z}/4$.
 The two losses. Left: multiplication by $6$ on $\mathbb{Z}/4$, with the colored kernel. Right: the homomorphism $g\colon \mathbb{Z}/4 \to \mathbb{Z}/6$ has no lift to $\mathbb{Z}$, since $4y = 0$ forces $y = 0$.
 :::
 
-@fig:exto-opening shows both. Are they the same two elements? What do they mean?
+@fig:exto-opening shows both. Are they the same two elements?
 
 ## What the lost homomorphism builds
 
@@ -28,7 +28,7 @@ What is the group $E$? We have $y = 3u$ with $u \equiv a \bmod 2$. Each element 
 
 ## Three questions
 
-1. What comes to the left of $\mathbb{Z} \otimes N \to \mathbb{Z} \otimes N$, and what comes to the right of $\operatorname{Hom}(M, \mathbb{Z}/6)$? Chapter 4 gives the names: the left derived functors of $\otimes$ and the right derived functors of $\operatorname{Hom}$. They are Tor (@sec:exto-tor) and Ext (@sec:exto-ext). Both losses above are the kernel of $6$ on a group $\mathbb{Z}/4$, once as $\mathbb{Z} \otimes \mathbb{Z}/4$ and once as $\operatorname{Ext}^1(\mathbb{Z}/4, \mathbb{Z})$ (@ex:exto-opening).
+1. What comes to the left of $\mathbb{Z} \otimes N \to \mathbb{Z} \otimes N$, and what comes to the right of $\operatorname{Hom}(M, \mathbb{Z}/6)$? Chapter 4 gives the names: the left derived functors of $\otimes$ and the right derived functors of $\operatorname{Hom}$. They are Tor (@sec:exto-tor) and Ext (@sec:exto-ext). Both losses are the kernel of $6$ on a group $\mathbb{Z}/4$ (@ex:exto-opening).
 2. Two modules enter, and we may resolve the first or the second. Is the result the same?
 3. Does every element of $\operatorname{Ext}^1$ come from an extension, and what do the elements of $\operatorname{Ext}^n$ describe? The answers are in @sec:exto-extensions and @sec:exto-yoneda.
 

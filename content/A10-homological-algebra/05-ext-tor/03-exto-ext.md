@@ -37,7 +37,7 @@ The complex $\operatorname{Hom}^\bullet(P, N)$ has the terms $\operatorname{Hom}
 $$ d(f) = (-1)^{n+1} f d \qquad \text{for } f \in \operatorname{Hom}(P_n, N) . $$ {#eq:exto-ext-sign}
 Many books drop the sign and use $f \mapsto fd$. The cocycles and the coboundaries are the same, so the groups are the same. But the morphisms $\delta$ change. An isomorphism from the complex without signs to the one with signs is
 $$ f \mapsto \varepsilon_n f, \qquad \varepsilon_n = (-1)^{n(n+1)/2} , $$ {#eq:exto-epsilon}
-since $\varepsilon_{n+1} = (-1)^{n+1}\varepsilon_n$. The signs $\varepsilon_0, \varepsilon_1, \dots$ are $+, -, -, +, +, -, -, \dots$. We meet them again in @sec:exto-extensions and @sec:exto-yoneda.
+since $\varepsilon_{n+1} = (-1)^{n+1}\varepsilon_n$. The signs $\varepsilon_0, \varepsilon_1, \dots$ are $+, -, -, +, +, -, -, \dots$.
 
 If $\mathcal{A}$ has enough projectives and not enough injectives, we define $\operatorname{Ext}^i(M, N)$ as $H^i(\operatorname{Hom}^\bullet(P, N))$. If it has both, the theorem says that the two definitions agree.
 
@@ -47,7 +47,7 @@ $$ \operatorname{Hom}(\mathbb{Z}/n, B) = {}_nB, \qquad \operatorname{Ext}^1(\mat
 So $\operatorname{Ext}^1(\mathbb{Z}/4, \mathbb{Z}) = \mathbb{Z}/4$. In @eq:exto-ext-long for $M = \mathbb{Z}/4$ and the sequence @eq:exto-opening the cokernel of $\operatorname{Hom}(\mathbb{Z}/4, \mathbb{Z}) \to \operatorname{Hom}(\mathbb{Z}/4, \mathbb{Z}/6)$ is the kernel of $6$ on $\operatorname{Ext}^1(\mathbb{Z}/4, \mathbb{Z})$. This is the set $\{0, 2\}$ in $\mathbb{Z}/4$.
 :::
 
-For $m, n \geq 1$ put $d = \gcd(m, n)$. By @prop:exto-tor-z and @eq:exto-ext-cyclic all four groups of $\mathbb{Z}/m$ and $\mathbb{Z}/n$ are isomorphic to $\mathbb{Z}/d$: the tensor product, $\operatorname{Tor}_1$, $\operatorname{Hom}$ and $\operatorname{Ext}^1$. This is an accident of finite cyclic groups. With $\mathbb{Z}$ in place of $\mathbb{Z}/m$ they are $\mathbb{Z}/n$, $0$, $\mathbb{Z}/n$ and $0$.
+For $m, n \geq 1$ put $d = \gcd(m, n)$. By @prop:exto-tor-z and @eq:exto-ext-cyclic all four groups of $\mathbb{Z}/m$ and $\mathbb{Z}/n$ are isomorphic to $\mathbb{Z}/d$: the tensor product, $\operatorname{Tor}_1$, $\operatorname{Hom}$ and $\operatorname{Ext}^1$. This is an accident of finite cyclic groups.
 
 ::: algorithm alg:exto-abelian (Tor and Ext of finitely generated abelian groups)
 Input: integer matrices whose columns are the relations of $A$ and of $B$. Output: $A \otimes B$, $\operatorname{Tor}_1(A, B)$, $\operatorname{Hom}(A, B)$ and $\operatorname{Ext}^1(A, B)$.
@@ -76,7 +76,7 @@ func Functors(a, b Group) (tensor, tor, hom, ext Group) {
 }
 ```
 
-The four functors are additive in both variables, so the table for cyclic groups proves the algorithm.
+All four functors are additive in both variables, so the cyclic groups prove the algorithm.
 
 ## Ext and the projective dimension
 
@@ -103,7 +103,7 @@ Embed $N$ in an injective module $I^0$. This module is divisible, so its quotien
 
 ## A large Ext group
 
-For finitely generated groups $\operatorname{Ext}^1(A, \mathbb{Z})$ is finite, by @alg:exto-abelian. For the group $\mathbb{Q}$ it is huge.
+For a finitely generated group $A$ the group $\operatorname{Ext}^1(A, \mathbb{Z})$ is finite. For $\mathbb{Q}$ it is huge.
 
 ::: proposition prop:exto-ext-q-z (Ext of the rationals by the integers)
 There is an exact sequence $0 \to \mathbb{Q} \to \operatorname{Hom}(\mathbb{Q}, \mathbb{Q}/\mathbb{Z}) \to \operatorname{Ext}_{\mathbb{Z}}^1(\mathbb{Q}, \mathbb{Z}) \to 0$. The group $\operatorname{Ext}_{\mathbb{Z}}^1(\mathbb{Q}, \mathbb{Z})$ is a vector space over $\mathbb{Q}$ with the cardinality of the continuum. So it is isomorphic to the group $\mathbb{R}$.
@@ -114,7 +114,7 @@ The sequence is @eq:exto-ext-long for the injective resolution $\mathbb{Q} \to \
 
 The group $\mathbb{Q}$ is the union of the groups $\frac{1}{n!}\mathbb{Z}$. So a homomorphism $f\colon \mathbb{Q} \to \mathbb{Q}/\mathbb{Z}$ is a sequence $x_n = f(1/n!)$ with $(n+1)x_{n+1} = x_n$. For given $x_n$ there are $n + 1$ choices of $x_{n+1}$. So the sequences with $x_1 = 0$ form a set of the cardinality of the continuum, and so do all sequences, since $\mathbb{Q}/\mathbb{Z}$ is countable. The quotient by the countable group $\mathbb{Q}$ has the same cardinality.
 
-A vector space over $\mathbb{Q}$ with the cardinality of the continuum has a basis of this cardinality, since a space with a basis of an infinite cardinality $\kappa$ has $\kappa$ elements. This holds for $\operatorname{Ext}_{\mathbb{Z}}^1(\mathbb{Q}, \mathbb{Z})$ and for $\mathbb{R}$.
+A vector space over $\mathbb{Q}$ with a basis of an infinite cardinality $\kappa$ has $\kappa$ elements. So $\operatorname{Ext}_{\mathbb{Z}}^1(\mathbb{Q}, \mathbb{Z})$ and $\mathbb{R}$ have bases of the same cardinality.
 :::
 
 ::: check chk:exto-ext

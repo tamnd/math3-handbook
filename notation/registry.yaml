@@ -1985,6 +1985,8 @@ symbols:
     concept: riemann-sum
     volume: N1
     local:
+      - scope: A10/05-ext-tor
+        meaning: 'the free graded module over a polynomial ring S with its generator in degree a, as S(-a)'
       - scope: F5/02-turing-machines
         meaning: the most steps that a machine with n states takes before halting
       - scope: D1
@@ -2645,6 +2647,8 @@ symbols:
     concept: stirling-first-kind
     volume: D1
     local:
+      - scope: A10/05-ext-tor
+        meaning: 'the class of an extension of modules in Ext^1'
       - meaning: the Ackermann code of a hereditarily finite set, as c(x)
         scope: F3/01-paradoxes-axioms
       - meaning: the covariance function of a process
@@ -5534,6 +5538,8 @@ symbols:
     concept: peano-kernel
     volume: C1
     local:
+      - scope: A10/05-ext-tor
+        meaning: 'the Koszul complex of a sequence x_1, ..., x_n of ring elements'
       - scope: A5
         meaning: the smallest subfield of L that contains K and S, or K and α
       - scope: C3/06-eigenvalue-perturbation
@@ -11766,4 +11772,8 @@ symbols:
     volume: A10
   - latex: '{}_nM'
     meaning: 'the n-torsion of an abelian group M, the elements x with nx = 0'
+    volume: A10
+  # A10 Homological Algebra, Chapter 5
+  - latex: '\beta_{ij}'
+    meaning: 'the graded Betti number of a graded module M, the number of generators of degree j in term i of the minimal graded free resolution'
     volume: A10

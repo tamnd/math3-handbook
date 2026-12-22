@@ -21,7 +21,7 @@ $$ \cdots \to \operatorname{Tor}_1^R(M, N) \to \operatorname{Tor}_1^R(M'', N) \x
 
 ## Balance
 
-We could also resolve $M$ and keep $N$. The next theorem says that the result is the same, and that flat modules are enough. A *flat resolution* of $N$ is a complex $Q$ of flat modules with $Q_n = 0$ for $n < 0$ and a quasi-isomorphism $Q \to N$. A functor of two variables that can be derived in each variable, with the same result, is a **balanced bifunctor**.
+We could also resolve $M$. The next theorem says that the result is the same, and that flat modules are enough. A *flat resolution* of $N$ is a complex $Q$ of flat modules with $Q_n = 0$ for $n < 0$ and a quasi-isomorphism $Q \to N$. A functor of two variables that can be derived in each variable, with the same result, is a **balanced bifunctor**.
 
 ::: theorem thm:exto-tor-balance (Balance of Tor)
 Let $P \to M$ be a flat resolution of the right module $M$, and $Q \to N$ a flat resolution of the left module $N$. Then the morphisms
@@ -41,7 +41,7 @@ If $Q$ is a projective resolution, $H_i(M \otimes_R Q)$ is $\operatorname{Tor}_i
 The double complex $P_p \otimes_R Q_q$ with the two edges $P_p \otimes_R N$ and $M \otimes_R Q_q$. The rows and the columns are exact when we add the edges. So a class can walk from one edge to the other along a diagonal.
 :::
 
-In @fig:exto-balance the walk is a staircase. For $i = 1$ it is short. Take $x \otimes n$ in $P_1 \otimes N$, or a sum of such elements, whose image in $P_0 \otimes N$ is $0$. Lift it to $P_1 \otimes Q_0$, map it to $P_0 \otimes Q_0$, lift the result to $P_0 \otimes Q_1$, and map it to $M \otimes Q_1$.
+In @fig:exto-balance the walk is a staircase. For $i = 1$ take a cycle in $P_1 \otimes N$. Lift it to $P_1 \otimes Q_0$, map it to $P_0 \otimes Q_0$, lift the result to $P_0 \otimes Q_1$, and map it to $M \otimes Q_1$.
 
 If $R$ is commutative, all $\operatorname{Tor}_i^R(M, N)$ are $R$-modules, and the swap of the factors gives $\operatorname{Tor}_i^R(M, N) \cong \operatorname{Tor}_i^R(N, M)$.
 
@@ -68,7 +68,7 @@ Let $N^+ = \operatorname{Hom}_{\mathbb{Z}}(N, \mathbb{Q}/\mathbb{Z})$ be the [[c
 Now let $A \to B$ be an injective map of right modules. Then $\operatorname{Hom}_R(B, N^+) \to \operatorname{Hom}_R(A, N^+)$ is onto. It is the dual of $A \otimes_R N \to B \otimes_R N$, so this map is injective by @prop:injf-character. Hence $N$ is flat.
 :::
 
-In A6 the character module decides flatness over a commutative ring (@prop:injf-lambek). Here $R$ is any ring, and the ideals suffice.
+A6 has the test by character modules over a commutative ring (@prop:injf-lambek). Here $R$ is any ring.
 
 ## Tor over the integers and over Z/4
 
@@ -93,7 +93,7 @@ The name Tor stands for torsion. In @sec:exto-opening the kernel of $6$ on $\mat
 ::: example ex:exto-tor-z4 (Tor that never ends)
 Let $R = \mathbb{Z}/4$. The complex $\cdots \xrightarrow{2} R \xrightarrow{2} R \xrightarrow{2} R$ is a free resolution of $\mathbb{Z}/2$. Tensor it with $\mathbb{Z}/2$. All maps become $0$, so
 $$ \operatorname{Tor}_i^{\mathbb{Z}/4}(\mathbb{Z}/2, \mathbb{Z}/2) = \mathbb{Z}/2 \qquad \text{for all } i \geq 0 . $$
-Over $\mathbb{Z}$ the groups are $\mathbb{Z}/2$ for $i = 0, 1$ and $0$ for $i \geq 2$. So the ring matters, and the upper index $R$ is not a decoration.
+Over $\mathbb{Z}$ the groups are $\mathbb{Z}/2$ for $i = 0, 1$ and $0$ for $i \geq 2$. So the upper index $R$ matters.
 :::
 
 ::: check chk:exto-tor

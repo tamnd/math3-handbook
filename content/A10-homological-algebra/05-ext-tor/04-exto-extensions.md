@@ -6,9 +6,9 @@ title: Extensions
 
 An extension of $A$ by $B$ is a short exact sequence
 $$ \xi\colon \quad 0 \to B \xrightarrow{\ i\ } E \xrightarrow{\ p\ } A \to 0 . $$ {#eq:exto-extension}
-Two of them are *equivalent* when a homomorphism $\varphi\colon E \to E'$ satisfies $\varphi i = i'$ and $p'\varphi = p$ (@def:exsq-module-extension). By the short five lemma such a $\varphi$ is an isomorphism. This is an **equivalence of module extensions**. A6 found $p$ classes for $\mathbb{Z}/p$ by $\mathbb{Z}/p$, with a computation by hand, and it promised a group. Here it is.
+Two of them are *equivalent* when a homomorphism $\varphi\colon E \to E'$ satisfies $\varphi i = i'$ and $p'\varphi = p$ (@def:exsq-module-extension). By the short five lemma such a $\varphi$ is an isomorphism. This is an **equivalence of module extensions**. A6 found $p$ classes for $\mathbb{Z}/p$ by $\mathbb{Z}/p$, with a computation by hand, and it promised a group.
 
-The sequence $\xi$ gives a connecting morphism $\delta\colon \operatorname{Hom}(A, A) \to \operatorname{Ext}^1(A, B)$ in @eq:exto-ext-long for $M = A$. Only one element of $\operatorname{Hom}(A, A)$ is there for every $A$.
+The sequence $\xi$ gives a connecting morphism $\delta\colon \operatorname{Hom}(A, A) \to \operatorname{Ext}^1(A, B)$ in @eq:exto-ext-long for $M = A$.
 
 ::: definition def:exto-class (Class of an extension)
 The *class* of the extension $\xi$ is $c(\xi) = \delta(1_A) \in \operatorname{Ext}^1(A, B)$.
@@ -24,7 +24,7 @@ Let $\varepsilon\colon P \to A$ be a projective resolution. Let $\lambda\colon P
 We have $p\lambda d_1 = \varepsilon d_1 = 0$, so $h$ exists, and $ihd_2 = \lambda d_1d_2 = 0$. In $\operatorname{Hom}^\bullet(P, A)$ the cocycle of $1_A$ is $\varepsilon$. It lifts to $\lambda \in \operatorname{Hom}(P_0, E)$. By @eq:exto-ext-sign, $d(\lambda) = -\lambda d_1 = -ih$. So $\delta[\varepsilon] = -[h]$ by @prop:lexh-delta-formula.
 :::
 
-Books that use cochains without signs find $+[h]$ here. This is the factor $\varepsilon_1 = -1$ of @eq:exto-epsilon. The factor changes no statement below, but it matters when we compare a table with another source.
+Without the signs of @eq:exto-ext-sign the class is $+[h]$. This is the factor $\varepsilon_1 = -1$ of @eq:exto-epsilon.
 
 ::: theorem thm:exto-extensions (Ext and extensions)
 The map $\xi \mapsto c(\xi)$ is a bijection from the equivalence classes of extensions of $A$ by $B$ to $\operatorname{Ext}^1(A, B)$. The split extensions go to $0$.
@@ -47,14 +47,12 @@ Let $m, n \geq 1$, $A = \mathbb{Z}/m$ and $B = \mathbb{Z}/n$. With $P_1 = P_0 = 
 $$ E_k = \langle u, e \mid nu = 0,\ me = ku \rangle, \qquad i(1) = u, \qquad p(u) = 0,\ p(e) = 1 . $$ {#eq:exto-ek}
 The classes are the elements of $\operatorname{Ext}^1(\mathbb{Z}/m, \mathbb{Z}/n) = (\mathbb{Z}/n)/m(\mathbb{Z}/n) \cong \mathbb{Z}/\gcd(m, n)$. The relation matrix of $E_k$ has the determinant $mn$, up to the sign, and its entries have the greatest common divisor $g = \gcd(m, n, k)$. So $E_k \cong \mathbb{Z}/g \oplus \mathbb{Z}/(mn/g)$.
 
-For $m = n = p$ prime there are $p$ classes. The class $k = 0$ is $\mathbb{Z}/p \oplus \mathbb{Z}/p$. The other $p - 1$ classes all have the group $\mathbb{Z}/p^2$, and they differ by the maps $i$ and $p$. This is @prop:exsq-zp-extensions.
+For $m = n = p$ prime there are $p$ classes, as in @fig:exto-classes for $p = 3$. The class $k = 0$ is $\mathbb{Z}/p \oplus \mathbb{Z}/p$. The other $p - 1$ classes all have the group $\mathbb{Z}/p^2$, and they differ by the maps $i$ and $p$. This is @prop:exsq-zp-extensions.
 :::
 
 ::: figure fig:exto-classes {fig=a10-exto-classes width=0.95}
 The three classes of extensions of $\mathbb{Z}/3$ by $\mathbb{Z}/3$. Each column is a coset of $B$, and the arrows add the lift $e$ of $1$. After three steps we are back in $B$, at $3e = ku$. The classes $k = 1$ and $k = 2$ have the same group $\mathbb{Z}/9$.
 :::
-
-In @fig:exto-classes the class is the height at which a walk of $m$ steps returns.
 
 ## Pushout and pullback
 
@@ -76,7 +74,7 @@ In @sec:exto-opening the extension $E$ is the pullback of $0 \to \mathbb{Z} \xri
 
 ## The sum of two extensions
 
-$\operatorname{Ext}^1(A, B)$ is a group, so we can add extensions. Baer found the construction before the functor Ext existed.
+$\operatorname{Ext}^1(A, B)$ is a group, so we can add extensions. Baer did so before the functor Ext existed.
 
 ::: definition def:exto-baer-sum (Baer sum)
 Let $\xi$ and $\xi'$ be extensions of $A$ by $B$ with the middle terms $E$ and $E'$. The **Baer sum** $\xi + \xi'$ is the extension with the middle term
