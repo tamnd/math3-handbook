@@ -6277,6 +6277,45 @@
   prerequisites: [prime-ideal, maximal-ideal]
   mathlib: IsJacobsonRing
 
+# A7 Commutative Algebra, Chapter 7: Krull's principal ideal theorem.
+- id: prime-avoidance
+  term:
+    en: prime avoidance lemma
+    vi: bổ đề tránh nguyên tố
+  forms:
+    en: [prime avoidance]
+    vi: [tránh nguyên tố]
+  home: A7/07-principal-ideal-theorem/02-kpit-avoidance
+  prerequisites: [prime-ideal]
+  mathlib: Ideal.subset_union_prime
+- id: ideal-height
+  term:
+    en: height of an ideal
+    vi: độ cao của một iđêan
+  forms:
+    en: [heights of ideals]
+    vi: [độ cao của iđêan]
+  home: A7/07-principal-ideal-theorem/02-kpit-avoidance
+  prerequisites: [prime-height, minimal-prime-ideal]
+  mathlib: Ideal.height
+- id: krull-principal-ideal-theorem
+  term:
+    en: Krull's principal ideal theorem
+    vi: định lý iđêan chính Krull
+  forms:
+    en: [principal ideal theorem, Hauptidealsatz]
+    vi: [định lý iđêan chính]
+  home: A7/07-principal-ideal-theorem/03-kpit-principal
+  prerequisites: [ideal-height, principal-ideal, noetherian-ring]
+  mathlib: Ideal.height_le_one_of_isPrincipal_of_mem_minimalPrimes
+- id: krull-height-theorem
+  term:
+    en: Krull's height theorem
+    vi: định lý độ cao Krull
+  home: A7/07-principal-ideal-theorem/04-kpit-height
+  prerequisites: [krull-principal-ideal-theorem]
+  mathlib: Ideal.height_le_spanFinrank
+
 # A9 Lie Algebras, Chapter 1: Lie algebras and examples.
 - id: lie-algebra-over-field
   term:
