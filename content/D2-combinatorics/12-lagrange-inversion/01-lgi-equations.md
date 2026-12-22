@@ -50,7 +50,7 @@ The rooted labelled trees satisfy $T e^{-T} = x$. So $T$ is the compositional in
 The proof of @thm:lgi-unique-solution computes $t_n$ from the earlier coefficients, but each step expands $\phi(T)$ again. A simpler scheme repeats the equation itself. Put $T_0 = 0$ and
 $$ T_{j+1} = x \, \phi(T_j) \qquad (j \ge 0) . $$ {#eq:lgi-iteration}
 
-::: proposition prop:lgi-iteration (Iteration)
+::: proposition prop:lgi-iteration (Iteration) {lean="none: needs the solution `T` of `T = x φ(T)`, which is not stated yet (part 1 of thm:lgi-unique-solution)"}
 For each $j \ge 0$, the series $T_j$ and $T$ have the same coefficients of $x^0, x^1, \dots, x^j$.
 :::
 
