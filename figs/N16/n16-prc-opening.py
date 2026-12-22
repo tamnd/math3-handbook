@@ -77,9 +77,9 @@ def pixels(c, a):
     strokes, rows = runs(a)
     code = [f"\\begin{{scope}}[shift={{({x0:.4f},{y0:.4f})}},scale={s * 72 / 2.54:.5f},x=1bp,y=1bp]",
             "\\pgflowlevelsynccm"]
-    for m in range(0, len(strokes), 400):
+    for m in range(0, len(strokes), 1000):
         code.append("\\draw[accent,line width=1.02bp]")
-        for p, q, k in strokes[m:m + 400]:
+        for p, q, k in strokes[m:m + 1000]:
             code.append(f"({p},{k + 0.5})--({q},{k + 0.5})" if rows else f"({k + 0.5},{p})--({k + 0.5},{q})")
         code.append(";")
     c.raw("\n".join(code + ["\\end{scope}"]), layer=FILL)
