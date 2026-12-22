@@ -2531,6 +2531,18 @@ G6 Chapter 6 (the Riemann-Roch theorem) chose these words. The registry gives b�
 | alternating sum; nondegenerate; removable singularity | tổng đan dấu; không suy biến; điểm kỳ dị bỏ được |
 | Fermat quartic; coordinate points | đường bậc bốn Fermat; các điểm tọa độ |
 
+G6 Chapter 7 (the Abel-Jacobi theorem) chose these words. The Jacobian of a compact Riemann surface is Jacobi của một mặt Riemann compact in its definition, as in the registry, and đa tạp Jacobi elsewhere. The uniformization theorem is định lý đều hóa, a cubic is đường bậc ba and a conic is đường cônic, as in the earlier chapters.
+
+| English | Vietnamese |
+|---|---|
+| canonical basis; normalized basis; positive frame | cơ sở chính tắc; cơ sở chuẩn hóa; khung dương |
+| A-periods; B-periods; intersection number | A-chu kỳ; B-chu kỳ; số giao |
+| symmetric square; power sums; Newton's identities | bình phương đối xứng; tổng lũy thừa; các đồng nhất thức Newton |
+| octagon; cut open; the cut surface; crossing | hình tám cạnh; cắt mở; mặt bị cắt; giao điểm |
+| elliptic logarithm; invariant differential; quotient topology | lôgarit eliptic; vi phân bất biến; tôpô thương |
+| Riemann's vanishing theorem; quasi-periodicity; truncated theta series | định lý triệt tiêu Riemann; tính tựa tuần hoàn; chuỗi theta cắt cụt |
+| reciprocity formula; chord and tangent rule | công thức thuận nghịch; quy tắc dây cung và tiếp tuyến |
+
 ### 5.13 Lie algebras (A9)
 
 A9 Chapter 1 (Lie algebras and examples) chose these words. The registry gives đại số Lie trên một trường, hằng số cấu trúc, đại số Lie abel, đại số Lie tuyến tính tổng quát, đại số Lie tuyến tính đặc biệt, đại số Lie trực giao, đại số Lie symplectic, đại số Lie Heisenberg, đại số Lie con, iđêan Lie, đại số Lie thương, tâm của đại số Lie, đại số dẫn xuất, đại số Lie đơn, đồng cấu đại số Lie, phép suy dẫn của đại số Lie, phép suy dẫn trong, biểu diễn phụ hợp, biểu diễn của đại số Lie, môđun Lie and môđun Lie bất khả quy.
