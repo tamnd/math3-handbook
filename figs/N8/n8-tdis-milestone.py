@@ -1,7 +1,8 @@
 """N8, Chapter 8, fig:tdis-milestone. The Fourier transform on four spaces.
 
-The rows are S -> S, L^1 -> C_0, L^2 -> L^2 and S' -> S'. The columns are the inclusions S in L^1, L^2 in S', and
-S in L^2, C_0 in S'. The transform is a bijection in the rows S, L^2, S', and one to one but not onto for L^1.
+The rows are S -> S, L^1 -> C_0, L^2 -> L^2 and S' -> S'. The grey lines are the
+inclusions of S in L^1 and L^2, of L^1 and L^2 in S', and on the right of S in C_0 and of C_0 in S'.
+The transform is a bijection in the rows S, L^2, S', and one to one but not onto for L^1.
 No numbers are drawn.
 """
 

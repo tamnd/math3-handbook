@@ -77,7 +77,7 @@ $$ T = \sum_{n \in \mathbb{Z}} c_n(T) \, e^{2\pi i n x} , \qquad \hat T = \sum_{
 :::
 
 ::: proof
-**Part 1.** For $\varphi \in \mathcal{S}(\mathbb{R})$ let $P\varphi(x) = \sum_k \varphi(x + k)$. By @eq:tdis-weight, the series and all its derivatives converge uniformly on bounded sets, and $\sup |(P\varphi)^{(j)}| \le C_j \, q_{M}(\varphi)$ with $M = \max(2, j)$. For $\varphi \in C_c^\infty(\mathbb{R})$, @eq:tdis-eta and periodicity give
+Part 1. For $\varphi \in \mathcal{S}(\mathbb{R})$ let $P\varphi(x) = \sum_k \varphi(x + k)$. By @eq:tdis-weight, the series and all its derivatives converge uniformly on bounded sets, and $\sup |(P\varphi)^{(j)}| \le C_j \, q_{M}(\varphi)$ with $M = \max(2, j)$. For $\varphi \in C_c^\infty(\mathbb{R})$, @eq:tdis-eta and periodicity give
 $$ T(\varphi) = \sum_k T\big( \eta(\cdot + k) \, \varphi \big) = \sum_k T\big( \eta \, \varphi(\cdot - k) \big) = T(\eta \, P\varphi) , $$ {#eq:tdis-unfold}
 where only finitely many terms are not $0$. Let $K$ be the support of $\eta$. Since $T$ is a distribution, $|T(\eta P \varphi)| \le C p_m(\eta P \varphi) \le C' q_{m + 2}(\varphi)$ with $C$ and $m$ for the one set $K$. So $\varphi \mapsto T(\eta P\varphi)$ is a tempered distribution that agrees with $T$ on $C_c^\infty(\mathbb{R})$. We write $T$ for it.
 
@@ -85,7 +85,7 @@ If $\eta_1$ has the same properties as $\eta$, let $\varphi = \eta_1 e^{-2\pi i 
 $$ T(\varphi) = T(\eta P\varphi) = \sum_n \hat \varphi(n) \, c_{-n}(T) = \sum_n c_n(T) \, \hat \varphi(-n) = \sum_n c_n(T) \int e^{2\pi i n x} \varphi(x) \, dx . $$
 This is the first series in @eq:tdis-periodic-series. The second is its transform, by @thm:tdis-isomorphism and @prop:tdis-delta-transform.
 
-**Part 2.** By the decay of $\varphi$, $U(\varphi) = \sum_n c_n \varphi(n)$ is a tempered distribution, the limit of its partial sums. By @thm:tdis-isomorphism the partial sums of $\sum_n c_n e^{2\pi i n x}$ converge to $T = \check U$, and each is periodic. So $T$ is periodic. Pairing with $\eta e^{-2\pi i n x}$ gives $c_n(T) = \sum_k c_k \int_0^1 e^{2\pi i (k - n) x} \, dx = c_n$.
+Part 2. By the decay of $\varphi$, $U(\varphi) = \sum_n c_n \varphi(n)$ is a tempered distribution, the limit of its partial sums. By @thm:tdis-isomorphism the partial sums of $\sum_n c_n e^{2\pi i n x}$ converge to $T = \check U$, and each is periodic. So $T$ is periodic. Pairing with $\eta e^{-2\pi i n x}$ gives $c_n(T) = \sum_k c_k \int_0^1 e^{2\pi i (k - n) x} \, dx = c_n$.
 :::
 
 In Chapters 2 and 3 the coefficients had to be small. Here any sequence of polynomial growth has a sum, and term by term differentiation is always allowed, with $c_n(T') = 2\pi i n \, c_n(T)$.

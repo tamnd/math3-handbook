@@ -51,11 +51,11 @@ The following are tempered distributions.
 :::
 
 ::: proof
-**Parts 1 and 2.** By @eq:tdis-weight with $\beta = 0$, $\int |g \varphi| \le C_m \, q_{2m}(\varphi) \int (1 + |x|^2)^{-m} |g| \, dx$. The bound for $\mu$ is the same, with $d\mu$ in place of $|g| \, dx$. If $g \in L^p$, take $2m > n$. Then $(1 + |x|^2)^{-m}$ is bounded and integrable, by polar coordinates (@thm:cvar-polar), so it lies in $L^{p'}$, and Hölder's inequality (@thm:lsp-holder) applies.
+Parts 1 and 2. By @eq:tdis-weight with $\beta = 0$, $\int |g \varphi| \le C_m \, q_{2m}(\varphi) \int (1 + |x|^2)^{-m} |g| \, dx$. The bound for $\mu$ is the same, with $d\mu$ in place of $|g| \, dx$. If $g \in L^p$, take $2m > n$. Then $(1 + |x|^2)^{-m}$ is bounded and integrable, by polar coordinates (@thm:cvar-polar), so it lies in $L^{p'}$, and Hölder's inequality (@thm:lsp-holder) applies.
 
 Let $T_{g_1} = T_{g_2}$ and $g = g_1 - g_2$. Then $g$ is integrable on each ball, and $\int g \varphi = 0$ for each $\varphi \in C_c^\infty(\mathbb{R}^n)$. For $\chi$ as in @lem:tdis-dense, the integrable function $f = \chi(\cdot/R) \, g$ satisfies $\int f(y) \, \rho_\varepsilon(x - y) \, dy = 0$ for all $x$ and each mollifier $\rho_\varepsilon$ (@def:lsp-mollifier). These convolutions tend to $f$ in $L^1$ by @prop:lsp-mollify. So $f = 0$ almost everywhere, and $g = 0$ almost everywhere on the ball of radius $R$, for each $R$.
 
-**Part 3.** The two integrals over $x \ge \varepsilon$ and $x \le -\varepsilon$ add up to $\int_\varepsilon^\infty \frac{\varphi(x) - \varphi(-x)}{x} \, dx$. By the mean value theorem, applied to the real and imaginary parts, the integrand is at most $4 \sup |\varphi'|$ in absolute value. For $x \ge 1$ it is at most $\frac{2}{x^2} \sup |y \varphi(y)|$. So the limit exists, and its absolute value is at most $4 \sup |\varphi'| + 2 \sup |y \varphi(y)| \le 4 q_1(\varphi)$.
+Part 3. The two integrals over $x \ge \varepsilon$ and $x \le -\varepsilon$ add up to $\int_\varepsilon^\infty \frac{\varphi(x) - \varphi(-x)}{x} \, dx$. By the mean value theorem, applied to the real and imaginary parts, the integrand is at most $4 \sup |\varphi'|$ in absolute value. For $x \ge 1$ it is at most $\frac{2}{x^2} \sup |y \varphi(y)|$. So the limit exists, and its absolute value is at most $4 \sup |\varphi'| + 2 \sup |y \varphi(y)| \le 4 q_1(\varphi)$.
 :::
 
 By part 1 we may write $g$ for $T_g$, and we do so from now on. The function $\frac1x$ is not integrable near $0$, so the principal value takes its place.

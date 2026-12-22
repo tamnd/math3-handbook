@@ -18,11 +18,11 @@ and $u \in \mathcal{S}(\mathbb{R}^3)$.
 :::
 
 ::: proof
-**Part 1.** In polar coordinates $\int E_a = \int_0^\infty r e^{-ar} \, dr = a^{-2}$, the claim for $\xi = 0$. Let $\rho = |\xi| > 0$. With the polar axis along $\xi$, the integral of $e^{-2\pi i x \cdot \xi}$ over the sphere $|x| = r$ is
+Part 1. In polar coordinates $\int E_a = \int_0^\infty r e^{-ar} \, dr = a^{-2}$, the claim for $\xi = 0$. Let $\rho = |\xi| > 0$. With the polar axis along $\xi$, the integral of $e^{-2\pi i x \cdot \xi}$ over the sphere $|x| = r$ is
 $$ 2\pi r^2 \int_0^\pi e^{-2\pi i r \rho \cos \theta} \sin \theta \, d\theta = 4\pi r^2 \, \frac{\sin 2\pi r \rho}{2\pi r \rho} . $$
 Hence $\hat E_a(\xi) = \frac{1}{2\pi\rho} \int_0^\infty e^{-ar} \sin(2\pi \rho r) \, dr = \frac{1}{2\pi \rho} \cdot \frac{2\pi \rho}{a^2 + 4\pi^2 \rho^2}$. So $(a^2 + 4\pi^2 |\xi|^2) \hat E_a = 1$, which is $a^2 E_a - \Delta E_a = \delta$ after the inverse transform. The function $(a^2 + 4\pi^2|\xi|^2)^{-1}$ is of temperate growth. So any solution $E$ satisfies $\hat E = (a^2 + 4\pi^2|\xi|^2)^{-1}$, and $E = E_a$ by @thm:tdis-isomorphism.
 
-**Part 2.** In the same way $u - \Delta u = f$ holds exactly when $\hat u = (1 + 4\pi^2 |\xi|^2)^{-1} \hat f$. This function lies in $\mathcal{S}(\mathbb{R}^3)$, so $u$ does too. By the convolution theorem (@thm:ftr-convolution) it is the transform of $E_1 * f$.
+Part 2. In the same way $u - \Delta u = f$ holds exactly when $\hat u = (1 + 4\pi^2 |\xi|^2)^{-1} \hat f$. This function lies in $\mathcal{S}(\mathbb{R}^3)$, so $u$ does too. By the convolution theorem (@thm:ftr-convolution) it is the transform of $E_1 * f$.
 :::
 
 At $|x| = 1$ the kernel $E_1$ is $0.0293$. The factor $e^{-|x|}$ makes it decay much faster than $\frac{1}{4\pi|x|}$, which is $0.0796$ there (@fig:tdis-helmholtz).
@@ -35,9 +35,9 @@ The kernels $\frac{e^{-r}}{4\pi r}$ of $1 - \Delta$ (solid) and $\frac{1}{4\pi r
 
 Now let $a \to 0$. On $\mathbb{R}^3$ the functions $\frac{1}{4\pi|x|}$ and $\frac{1}{4\pi^2|\xi|^2}$ are locally integrable, since $r^{-1}$ and $r^{-2}$ are integrable near $0$ against $r^2 \, dr$. They bound $E_a$ and $\hat E_a$ from above. By dominated convergence $E_a \to \frac{1}{4\pi|x|}$ and $\hat E_a \to \frac{1}{4\pi^2|\xi|^2}$ in $\mathcal{S}'(\mathbb{R}^3)$. The transform is weak-star continuous (@thm:tdis-isomorphism), so
 $$ \widehat{\frac{1}{4\pi |x|}} = \frac{1}{4\pi^2 |\xi|^2} , \qquad -\Delta \, \frac{1}{4\pi|x|} = \delta \quad \text{on } \mathbb{R}^3 . $$ {#eq:tdis-newton}
-This is the fundamental solution that N7 finds with Green's formula. N7 writes it for $\Delta$, as $\Delta \big( -\frac{1}{4\pi|x|} \big) = \delta$.
+This is the fundamental solution that N7 finds with Gauss's theorem. N7 writes it for $\Delta$, as $\Delta \big( -\frac{1}{4\pi|x|} \big) = \delta$.
 
-**Two limits of the method.** On $\mathbb{R}^2$ and on $\mathbb{R}$ the function $\frac{1}{4\pi^2|\xi|^2}$ is not integrable near $0$, so it is not a distribution by @eq:tdis-function. Fundamental solutions exist, $-\frac{1}{2\pi} \log |x|$ and $-\frac12 |x|$ for $-\Delta$, but the division does not give them. Also, $4\pi^2|\xi|^2$ vanishes at $0$, so the solution on $\mathbb{R}^3$ is not unique. @exr:tdis-liouville shows that two tempered solutions differ by a polynomial.
+The method has two limits. On $\mathbb{R}^2$ and on $\mathbb{R}$ the function $\frac{1}{4\pi^2|\xi|^2}$ is not integrable near $0$, so it is not a distribution by @eq:tdis-function. Fundamental solutions exist, $-\frac{1}{2\pi} \log |x|$ and $-\frac12 |x|$ for $-\Delta$, but the division does not give them. Also, $4\pi^2|\xi|^2$ vanishes at $0$, so the solution on $\mathbb{R}^3$ is not unique. @exr:tdis-liouville shows that two tempered solutions differ by a polynomial.
 
 ## What a tempered distribution is
 

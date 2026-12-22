@@ -21,7 +21,7 @@ By @eq:tdis-hat-bound, $|\hat T(\varphi)| \le C' q_N(\hat \varphi) \le C C' q_M(
 Part 1 is the multiplication formula (@thm:ftr-multiplication): $T_f(\hat \varphi) = \int f \hat \varphi = \int \hat f \varphi$. For part 2, take $f_k \in \mathcal{S}(\mathbb{R}^n)$ with $f_k \to f$ in $L^2$ (@prop:ftr-schwartz-dense). Then $\int f_k \hat \varphi = \int \hat f_k \varphi$ by part 1. By Plancherel's theorem $\hat f_k \to \mathcal{F} f$ in $L^2$. By the Cauchy-Schwarz inequality both sides converge, and $\int f \hat \varphi = \int (\mathcal{F} f) \varphi$.
 :::
 
-By part 1 of @prop:tdis-examples the function is determined almost everywhere by the distribution. So the three transforms agree wherever two of them are defined, and we write $\hat f$ for all. Chapter 6 left the case $f \in L^p(\mathbb{R}^n)$ with $p > 2$ open. Such an $f$ is a tempered distribution, so $\hat f$ exists. It need not be a function, as $f = 1$ in $L^\infty$ shows.
+By part 1 of @prop:tdis-examples the function is determined almost everywhere by the distribution. So the three transforms agree wherever two of them are defined, and we write $\hat f$ for all. Chapter 6 left the case $f \in L^p(\mathbb{R}^n)$ with $p > 2$ to this chapter. Such an $f$ is a tempered distribution, so $\hat f$ exists. It need not be a function, as $f = 1$ in $L^\infty$ shows.
 
 ## Rules
 
@@ -34,11 +34,11 @@ Let $T \in \mathcal{S}'(\mathbb{R}^n)$, let $\beta$ be a multi-index, $h, \eta \
 :::
 
 ::: proof
-**Part 1.** By @prop:ftr-derivative, $\partial_j \hat \varphi$ is the transform of $-2\pi i x_j \varphi$. So
+Part 1. By @prop:ftr-derivative, $\partial_j \hat \varphi$ is the transform of $-2\pi i x_j \varphi$. So
 $$ \widehat{\partial_j T}(\varphi) = -T(\partial_j \hat \varphi) = T\big( \widehat{2\pi i x_j \varphi} \big) = \hat T(2\pi i \xi_j \, \varphi) = (2\pi i \xi_j \hat T)(\varphi) . $$
-Also $2\pi i \xi_j \hat \varphi$ is the transform of $\partial_j \varphi$, so $\widehat{x_j T}(\varphi) = T(\xi_j \hat \varphi) = \frac{1}{2\pi i} \hat T(\partial_j \varphi) = -\frac{1}{2\pi i} (\partial_j \hat T)(\varphi)$, and $-\frac{1}{2\pi i} = \frac{i}{2\pi}$. Repeat for each factor of $\beta$. **Part 2** follows in the same way from the rules of @prop:ftr-rules for $\varphi$.
+Also $2\pi i \xi_j \hat \varphi$ is the transform of $\partial_j \varphi$, so $\widehat{x_j T}(\varphi) = T(\xi_j \hat \varphi) = \frac{1}{2\pi i} \hat T(\partial_j \varphi) = -\frac{1}{2\pi i} (\partial_j \hat T)(\varphi)$, and $-\frac{1}{2\pi i} = \frac{i}{2\pi}$. Repeat for each factor of $\beta$. Part 2 follows in the same way from the rules of @prop:ftr-rules for $\varphi$.
 
-**Part 3.** Let $\psi \in \mathcal{S}(\mathbb{R}^n)$. By @prop:plch-product the transform of $\hat \varphi \psi$ is $\hat{\hat \varphi} * \hat \psi$, and $\hat{\hat \varphi} = \tilde \varphi$ by inversion. So part 2 of @prop:tdis-convolution-smooth gives $\widehat{T * \varphi}(\psi) = T(\tilde \varphi * \hat \psi) = T(\widehat{\hat \varphi \psi}) = \hat T(\hat \varphi \psi) = (\hat \varphi \hat T)(\psi)$.
+Part 3. Let $\psi \in \mathcal{S}(\mathbb{R}^n)$. By @prop:plch-product the transform of $\hat \varphi \psi$ is $\hat{\hat \varphi} * \hat \psi$, and $\hat{\hat \varphi} = \tilde \varphi$ by inversion. So part 2 of @prop:tdis-convolution-smooth gives $\widehat{T * \varphi}(\psi) = T(\tilde \varphi * \hat \psi) = T(\widehat{\hat \varphi \psi}) = \hat T(\hat \varphi \psi) = (\hat \varphi \hat T)(\psi)$.
 :::
 
 ## Deltas, waves and polynomials

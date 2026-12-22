@@ -2,7 +2,7 @@
 title: Sobolev spaces on $\mathbb{R}^n$
 ---
 
-By @prop:tdis-rules a derivative of $T$ multiplies $\hat T$ by a power of $\xi$. So $T$ has $m$ derivatives in $L^2$ when $|\xi|^m \hat T$ is square integrable. This has a meaning for every real $m$.
+By @prop:tdis-rules a derivative of $T$ multiplies $\hat T$ by a power of $\xi$. So $T$ and its derivatives up to order $m$ lie in $L^2$ when $(1 + |\xi|^2)^{m/2} \hat T$ is square integrable. This has a meaning for every real $m$.
 
 ::: definition def:tdis-sobolev (Sobolev space)
 Let $s \in \mathbb{R}$. The **Sobolev space** $H^s(\mathbb{R}^n)$ is the set of the $T \in \mathcal{S}'(\mathbb{R}^n)$ for which $\hat T$ is a measurable function with
@@ -75,7 +75,7 @@ return math.Sqrt(total)
 
 For $f(x) = e^{-\pi x^2}$ the exact value is $\lVert f \rVert_{H^1}^2 = \int (1 + \xi^2) e^{-2\pi \xi^2} \, d\xi = \frac{1}{\sqrt2} \big( 1 + \frac{1}{4\pi} \big)$. With $A = 8$ and $N = 256$ the algorithm returns the root $0.873714$. For $n = s = 1$ and $\beta = 0$ the constant in @eq:tdis-embedding is $C = \sqrt\pi$, so the embedding gives $\sup |f| \le 1.5486$. The true value is $1$.
 
-For the box with $A = 4$, the output at $s = 1$ grows from $1.38$ to $2.16$ when $N$ grows from $256$ to $1024$. At $s = \frac14$ it changes only from $1.03$ to $1.05$. This fits the box lying in $H^{1/4}$ and not in $H^1$.
+For the box with $A = 4$, sampled with the value $\frac12$ at $\pm\frac12$, the output at $s = 1$ grows from $1.38$ to $2.16$ when $N$ grows from $256$ to $1024$. At $s = \frac14$ it changes only from $1.03$ to $1.05$. This fits the box lying in $H^{1/4}$ and not in $H^1$.
 
 ::: check chk:tdis-sobolev
 1. For which $s$ does $e^{-|x|}$ lie in $H^s(\mathbb{R})$?

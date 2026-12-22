@@ -8334,7 +8334,7 @@ symbols:
     meaning: the sum of the Schwartz seminorms with |alpha| and |beta| at most N
     concept: tempered-distribution
     volume: N8
-  - latex: '\operatorname{pv} \frac1x'
+  - latex: '\operatorname{pv} \frac{1}{x}'
     meaning: the principal value of 1/x, the limit of the integrals of phi(x)/x over |x| >= epsilon
     volume: N8
   # A7 Commutative Algebra, Chapter 1

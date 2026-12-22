@@ -102,7 +102,7 @@ Take an even mollifier $\rho_{1/j}$ and $f_j(x) = \chi(x/j) \, (T * \rho_{1/j})(
 :::
 
 ::: hint exr:tdis-l2-restriction
-If the bound holds, $T$ extends to a continuous functional on $L^2(\mathbb{R}^n)$, because $\mathcal{S}(\mathbb{R}^n)$ is dense. The Riesz-Fréchet theorem (@thm:hilb-riesz-frechet) gives the function. Then $|\hat T(\varphi)| \le C \lVert \hat \varphi \rVert_2 = C \lVert \varphi \rVert_2$ by @thm:plch-schwartz. The inverse transform satisfies the same bound, so the least constants of $T$ and $\hat T$ are equal. A linear isometry of $L^2(\mathbb{R}^n)$ onto itself is unitary by polarization.
+If the bound holds, $T$ extends to a continuous functional on $L^2(\mathbb{R}^n)$, because $\mathcal{S}(\mathbb{R}^n)$ is dense. The Riesz-Fréchet theorem (@thm:hilb-riesz-frechet) gives $T(\varphi) = \langle y, \varphi \rangle$, so the function is $\overline{y}$. Then $|\hat T(\varphi)| \le C \lVert \hat \varphi \rVert_2 = C \lVert \varphi \rVert_2$ by @thm:plch-schwartz. The inverse transform satisfies the same bound, so the least constants of $T$ and $\hat T$ are equal. A linear isometry of $L^2(\mathbb{R}^n)$ onto itself is unitary by polarization.
 :::
 
 ::: hint exr:tdis-comb

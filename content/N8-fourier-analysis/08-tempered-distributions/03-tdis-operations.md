@@ -31,7 +31,7 @@ On $C_c^\infty(\mathbb{R}^n)$ the derivative is the derivative of N7. By @eq:tdi
 $$ x \, \delta = 0 , \qquad x \, \delta' = -\delta , \qquad x \operatorname{pv} \tfrac1x = 1 , \qquad g \, \delta_a = g(a) \, \delta_a . $$ {#eq:tdis-products}
 For the second, $(x \delta')(\varphi) = -(x\varphi)'(0) = -\varphi(0)$. For the third, $\operatorname{pv} \frac1x$ at $x \varphi$ is $\int_0^\infty (\varphi(x) + \varphi(-x)) \, dx = \int \varphi$.
 
-**No product of two distributions.** Only functions of temperate growth may multiply. If there were an associative and commutative product with the rules @eq:tdis-products, then $(\delta \cdot x) \cdot \operatorname{pv} \frac1x = 0$, while $\delta \cdot (x \cdot \operatorname{pv} \frac1x) = \delta$.
+Only functions of temperate growth may multiply. If there were an associative and commutative product with the rules @eq:tdis-products, then $(\delta \cdot x) \cdot \operatorname{pv} \frac1x = 0$, while $\delta \cdot (x \cdot \operatorname{pv} \frac1x) = \delta$.
 
 ## Convolution with a Schwartz function
 
@@ -47,7 +47,7 @@ Let $T \in \mathcal{S}'(\mathbb{R}^n)$ and $\varphi \in \mathcal{S}(\mathbb{R}^n
 :::
 
 ::: proof
-**Part 1.** Let $|T(\theta)| \le C q_N(\theta)$ for $\theta \in \mathcal{S}(\mathbb{R}^n)$. Since $1 + |y| \le (1 + |x|)(1 + |x - y|)$, for $|\alpha| \le N$ we have
+Part 1. Let $|T(\theta)| \le C q_N(\theta)$ for $\theta \in \mathcal{S}(\mathbb{R}^n)$. Since $1 + |y| \le (1 + |x|)(1 + |x - y|)$, for $|\alpha| \le N$ we have
 $$ |y^\alpha| \le (1 + |x|)^N (1 + |x - y|)^N . $$ {#eq:tdis-shift}
 Hence $q_N(\varphi(x - \cdot)) \le C' (1 + |x|)^N q_{2N}(\varphi)$, by @eq:tdis-weight, and
 $$ |(T * \varphi)(x)| \le C'' \, (1 + |x|)^N q_{2N}(\varphi) . $$ {#eq:tdis-growth}
@@ -55,7 +55,7 @@ For the derivative in the direction $e_j$, let $0 < |t| \le 1$ and
 $$ \theta_t(y) = \tfrac1t \big( \varphi(x + t e_j - y) - \varphi(x - y) \big) - \partial_j \varphi(x - y) . $$
 By Taylor's formula $|\partial^\gamma \theta_t(y)| \le 2|t| \, \sup_{|r| \le 1} |\partial_j^2 \partial^\gamma \varphi(x - y + r e_j)|$. With @eq:tdis-shift this gives $q_N(\theta_t) \le C''' |t| (1 + |x|)^N q_{2N + 2}(\varphi)$, which tends to $0$ with $t$. So $T(\theta_t) \to 0$, which says that $\partial_j (T * \varphi)(x)$ exists and equals $(T * \partial_j \varphi)(x)$. By @eq:tdis-growth for $\partial_j \varphi$ in place of $\varphi$, and by induction on the order, all derivatives exist and grow at most like $(1 + |x|)^N$. Finally $\partial_{y_j} \big( \varphi(x - y) \big) = -(\partial_j \varphi)(x - y)$ gives $(\partial_j T) * \varphi = T * \partial_j \varphi$.
 
-**Part 2.** We must move $T$ out of the integral $\int T(\varphi(x - \cdot)) \, \psi(x) \, dx$. For $t > 0$ let
+Part 2. We must move $T$ out of the integral $\int T(\varphi(x - \cdot)) \, \psi(x) \, dx$. For $t > 0$ let
 $$ S_t(y) = t^n \sum_{k \in \mathbb{Z}^n} \psi(t k) \, \varphi(t k - y) , $$
 a Riemann sum for $\int \psi(x) \varphi(x - y) \, dx = (\tilde \varphi * \psi)(y)$. For fixed $\alpha$ and $\beta$ consider $F_y(x) = y^\alpha \partial_y^\beta \big( \psi(x) \varphi(x - y) \big)$. By @eq:tdis-shift and the decay of $\psi$, $|F_y(x)|$ and $|\nabla_x F_y(x)|$ are at most $M (1 + |x|^2)^{-n}$, with $M$ independent of $y$. So the series for $S_t$ converges in each seminorm. On a cube of side $t \le 1$ the values of $F_y$ differ by at most $\sqrt n \, t$ times the largest gradient. The sum over the cubes gives $\lVert S_t - \tilde \varphi * \psi \rVert_{\alpha, \beta} \le C M t$. Hence $S_t \to \tilde \varphi * \psi$ in $\mathcal{S}(\mathbb{R}^n)$, and
 $$ T(\tilde \varphi * \psi) = \lim_{t \to 0} T(S_t) = \lim_{t \to 0} t^n \sum_k \psi(tk) \, (T * \varphi)(tk) = \int \psi \, (T * \varphi) \, dx . $$
