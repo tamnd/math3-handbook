@@ -1,7 +1,7 @@
 ---
 title: "Nguyên lý Rayleigh"
 source: content/C8-classical-mechanics/04-small-oscillations/05-sosc-rayleigh.md
-source_hash: "00000000"
+source_hash: "e2427cb7"
 translator: agent
 reviewed_by: ""
 ---

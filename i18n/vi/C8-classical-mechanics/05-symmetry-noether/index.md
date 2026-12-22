@@ -1,7 +1,7 @@
 ---
 title: "Đối xứng và định lý Noether"
 source: content/C8-classical-mechanics/05-symmetry-noether/index.md
-source_hash: "00000000"
+source_hash: "985e72b5"
 translator: agent
 reviewed_by: ""
 ---

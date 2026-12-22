@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C8-classical-mechanics/03-variational-principles/solutions.md
-source_hash: "00000000"
+source_hash: "aba0c264"
 translator: agent
 reviewed_by: ""
 ---

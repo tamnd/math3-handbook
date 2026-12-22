@@ -1,7 +1,7 @@
 ---
 title: "Định lý Noether"
 source: content/C8-classical-mechanics/05-symmetry-noether/03-symn-noether.md
-source_hash: "00000000"
+source_hash: "89fccf71"
 translator: agent
 reviewed_by: ""
 ---

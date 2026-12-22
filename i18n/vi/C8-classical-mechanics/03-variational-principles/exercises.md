@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C8-classical-mechanics/03-variational-principles/exercises.md
-source_hash: "00000000"
+source_hash: "e71d4420"
 translator: agent
 reviewed_by: ""
 ---

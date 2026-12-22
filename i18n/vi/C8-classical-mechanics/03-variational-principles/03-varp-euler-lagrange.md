@@ -1,7 +1,7 @@
 ---
 title: "Phương trình Euler-Lagrange"
 source: content/C8-classical-mechanics/03-variational-principles/03-varp-euler-lagrange.md
-source_hash: "00000000"
+source_hash: "4060eb84"
 translator: agent
 reviewed_by: ""
 ---

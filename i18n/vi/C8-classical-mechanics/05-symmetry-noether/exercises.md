@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C8-classical-mechanics/05-symmetry-noether/exercises.md
-source_hash: "00000000"
+source_hash: "63401b23"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Dao động nhỏ"
 source: content/C8-classical-mechanics/04-small-oscillations/index.md
-source_hash: "00000000"
+source_hash: "a91b0dfc"
 translator: agent
 reviewed_by: ""
 ---

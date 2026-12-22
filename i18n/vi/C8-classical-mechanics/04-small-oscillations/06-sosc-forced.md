@@ -1,7 +1,7 @@
 ---
 title: "Dao động cưỡng bức"
 source: content/C8-classical-mechanics/04-small-oscillations/06-sosc-forced.md
-source_hash: "00000000"
+source_hash: "0247e297"
 translator: agent
 reviewed_by: ""
 ---

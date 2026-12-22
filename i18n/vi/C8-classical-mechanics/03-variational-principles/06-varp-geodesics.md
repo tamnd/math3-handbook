@@ -1,7 +1,7 @@
 ---
 title: "Chuyển động tự do và đường trắc địa"
 source: content/C8-classical-mechanics/03-variational-principles/06-varp-geodesics.md
-source_hash: "00000000"
+source_hash: "6bf0f580"
 translator: agent
 reviewed_by: ""
 ---

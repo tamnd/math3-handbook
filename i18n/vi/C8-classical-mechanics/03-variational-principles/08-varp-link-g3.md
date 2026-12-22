@@ -1,7 +1,7 @@
 ---
 title: "Các đường trắc địa của G3"
 source: content/C8-classical-mechanics/03-variational-principles/08-varp-link-g3.md
-source_hash: "00000000"
+source_hash: "1ace6f61"
 translator: agent
 reviewed_by: ""
 ---

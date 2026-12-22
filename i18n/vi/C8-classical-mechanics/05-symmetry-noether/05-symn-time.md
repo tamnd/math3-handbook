@@ -1,7 +1,7 @@
 ---
 title: "Thời gian và năng lượng"
 source: content/C8-classical-mechanics/05-symmetry-noether/05-symn-time.md
-source_hash: "00000000"
+source_hash: "f8160fa0"
 translator: agent
 reviewed_by: ""
 ---

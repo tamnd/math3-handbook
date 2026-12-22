@@ -1,7 +1,7 @@
 ---
 title: "Các tích phân từ tính đối xứng"
 source: content/C8-classical-mechanics/05-symmetry-noether/01-symn-opening.md
-source_hash: "00000000"
+source_hash: "af1c53df"
 translator: agent
 reviewed_by: ""
 ---
