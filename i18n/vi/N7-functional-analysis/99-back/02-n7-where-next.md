@@ -10,7 +10,7 @@ Giờ bạn tính được chuẩn của các hàm và các toán tử, và quy�
 
 ## N8 Giải tích Fourier
 
-Chương 2 khai triển một hàm theo một cơ sở trực chuẩn, và Chương 12 xây dựng các phân bố. N8 đưa cả hai đi xa hơn. Nó chứng minh định lý Plancherel, nói rằng biến đổi Fourier là một ánh xạ unita của $L^2(\mathbb{R}^n)$. Nó mở rộng phép biến đổi lên các phân bố tăng chậm, một lớp nhỏ hơn các phân bố của Chương 12. Nó cũng xây dựng đối ngẫu Pontryagin của các nhóm abel compact địa phương, mà biến đổi Gelfand của $\ell^1(\mathbb{Z})$ trong Chương 11 mở đầu. Nó cần N5 Giải tích phức cùng với cuốn sách này.
+Chương 2 khai triển một hàm theo một cơ sở trực chuẩn, và Chương 12 xây dựng các phân bố. N8 đưa cả hai đi xa hơn. Nó chứng minh định lý Plancherel, nói rằng biến đổi Fourier là một ánh xạ unita của $L^2(\mathbb{R}^n)$. Nó mở rộng phép biến đổi lên các phân bố ôn hòa, một lớp nhỏ hơn các phân bố của Chương 12. Nó cũng xây dựng đối ngẫu Pontryagin của các nhóm abel compact địa phương, mà biến đổi Gelfand của $\ell^1(\mathbb{Z})$ trong Chương 11 mở đầu. Nó cần N5 Giải tích phức cùng với cuốn sách này.
 
 ## N12 Lý thuyết phổ
 

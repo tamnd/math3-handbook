@@ -14,11 +14,17 @@ $$ Z = X_c D_s^{-1} , \qquad z_{ij} = \frac{x_{ij} - \bar{x}_j}{s_j} . $$
 The entry $z_{ij}$ is the z-score of item $i$ in variable $j$.
 :::
 
+::: lean def:dmx-standardized
+:::
+
 Each column of $Z$ has mean 0 and variance 1, and it has no unit. The first penguin of the file has a flipper of 181 mm and a mass of 3750 g, so its z-scores are $(181 - 200.92)/14.06 = -1.42$ and $(3750 - 4201.75)/801.95 = -0.56$.
 
 ::: definition def:dmx-correlation-matrix (Sample correlation matrix)
 Let $S$ be the sample covariance matrix of $X$, with positive diagonal. The **sample correlation matrix** of $X$ is
 $$ R = D_s^{-1} S D_s^{-1} , \qquad r_{jk} = \frac{s_{jk}}{s_j s_k} . $$
+:::
+
+::: lean def:dmx-correlation-matrix
 :::
 
 Its entry $r_{jk}$ is the sample version of the [[correlation]] of P1, and it lies in $[-1, 1]$ by the Cauchy-Schwarz inequality for the columns of $X_c$. The diagonal of $R$ is all ones. For the penguins, with the columns in the order bill length, bill depth, flipper length and body mass,
@@ -37,6 +43,9 @@ The columns of $Z$ have mean 0, so $Z$ is its own centred matrix. Its covariance
 $$ \frac{1}{n - 1} Z^{\mathsf T} Z = D_s^{-1} \Big( \frac{1}{n - 1} X_c^{\mathsf T} X_c \Big) D_s^{-1} = D_s^{-1} S D_s^{-1} = R . $$
 For the second part, the mean of $Y$ is $A \bar{x} + c$, so $Y_c = Y - \mathbf{1}(A\bar{x} + c)^{\mathsf T} = X_c A$, because $A$ is symmetric. Then $S_Y = \frac{1}{n - 1} A X_c^{\mathsf T} X_c A = A S_X A$. The diagonal of $S_Y$ is $a_j^2 s_{jj}$, so the standard deviations of $Y$ are $a_j s_j$ and $D_{s,Y} = A D_s$. Diagonal matrices commute, so
 $$ R_Y = (A D_s)^{-1} A S_X A (A D_s)^{-1} = D_s^{-1} A^{-1} A S_X A A^{-1} D_s^{-1} = R_X . $$
+:::
+
+::: lean prop:dmx-correlation-scaling
 :::
 
 The proposition needs $A$ positive. A negative $a_j$ changes the sign of row and column $j$ of $R$, and a matrix $A$ that is not diagonal mixes the variables. @exr:dmx-rescaled-copy looks at the sign.

@@ -57,6 +57,9 @@ theorem clf_sigmoid_neg (x : ℝ) : Real.sigmoid (-x) = 1 - Real.sigmoid x := by
 ```
 :::
 
+::: lean exr:clf-lean-sigmoid
+:::
+
 ::: exercise exr:clf-tumour-four {level=2 compute=true}
 With the 10 mean measurements and the split of @sec:clf-opening, compute the test errors of LDA, QDA, the logistic model and 5-NN. Then repeat with all 30 measurements, with the logistic model penalized by $\lambda = 1$.
 :::

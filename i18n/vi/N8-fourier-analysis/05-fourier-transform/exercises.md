@@ -114,7 +114,7 @@ Trong Chương VII của tập hai cuốn Théorie des distributions, Schwartz �
 
 1. Chứng tỏ rằng điều này cho cùng một không gian như @def:ftr-schwartz, và cùng một sự hội tụ của dãy.
 2. Chứng tỏ rằng nếu $f_k \to f$ trong $\mathcal{S}(\mathbb{R}^n)$ thì $f_k \to f$ trong $L^p(\mathbb{R}^n)$ với $1 \le p \le \infty$. Cùng với @prop:ftr-schwartz-dense, $\mathcal{S}(\mathbb{R}^n)$ là một không gian con trù mật của $L^p$ với $p < \infty$, có sự hội tụ mịn hơn.
-3. Schwartz chứng minh rằng phép biến đổi ánh xạ $\mathcal{S}$ lên chính nó trước khi ông biến đổi các phân bố. Giải thích vì sao biến đổi của một phân bố tăng chậm, $\hat T(\varphi) = T(\hat\varphi)$, cần cả @thm:ftr-schwartz-invariant lẫn @thm:ftr-multiplication.
+3. Schwartz chứng minh rằng phép biến đổi ánh xạ $\mathcal{S}$ lên chính nó trước khi ông biến đổi các phân bố. Giải thích vì sao biến đổi của một phân bố ôn hòa, $\hat T(\varphi) = T(\hat\varphi)$, cần cả @thm:ftr-schwartz-invariant lẫn @thm:ftr-multiplication.
 :::
 
 ## Cùng trao đổi

@@ -17,6 +17,9 @@ Let $\mathcal{H}$ be a vector space of functions $\mathcal{X} \to \mathbb{R}$ wi
 A space with a reproducing kernel is a **reproducing kernel Hilbert space**, or RKHS. Rule 2 is the **reproducing property**.
 :::
 
+::: lean def:krn-rkhs
+:::
+
 Rule 2 applied to $f = k(\cdot, y)$ gives $k(x, y) = \langle k(\cdot, y), k(\cdot, x) \rangle_{\mathcal{H}}$. So $k$ is a positive definite kernel, by part 1 of @prop:krn-closure, with the feature map $\varphi(x) = k(\cdot, x)$ into $\mathcal{H}$.
 
 For the linear kernel $\langle x, y \rangle$ on $\mathbb{R}^p$, the space is the set of the linear functions $f_w(x) = \langle w, x \rangle$ with $\langle f_w, f_v \rangle_{\mathcal{H}} = \langle w, v \rangle$. It is complete, as $\mathbb{R}^p$ is, it contains $k(\cdot, x) = f_x$, and $\langle f_w, f_x \rangle_{\mathcal{H}} = \langle w, x \rangle = f_w(x)$. So the norm of a linear function is the length of its weight vector, the quantity that the support vector machine of C4 minimizes.
@@ -31,6 +34,9 @@ So if $\lVert f_m - f \rVert_{\mathcal{H}} \to 0$, then $f_m(x) \to f(x)$ at eac
 
 ::: proof
 By the reproducing property and the Cauchy-Schwarz inequality (@thm:orth-cauchy-schwarz), $|f(x)| = |\langle f, k(\cdot, x) \rangle_{\mathcal{H}}| \le \lVert f \rVert_{\mathcal{H}} \lVert k(\cdot, x) \rVert_{\mathcal{H}}$, and $\lVert k(\cdot, x) \rVert_{\mathcal{H}}^2 = k(x, x)$. In the same way $f(x) - f(y) = \langle f, k(\cdot, x) - k(\cdot, y) \rangle_{\mathcal{H}}$, and the squared norm of $k(\cdot, x) - k(\cdot, y)$ is $k(x, x) + k(y, y) - 2 k(x, y)$. The last claim is the first bound applied to $f_m - f$.
+:::
+
+::: lean prop:krn-evaluation
 :::
 
 For the Gaussian kernel the second bound reads $|f(x) - f(y)| \le \lVert f \rVert_{\mathcal{H}} \sqrt{2 - 2 k(x, y)}$. A function of small norm changes little between points at distance well below $\sigma$. A penalty on the norm is therefore a penalty on roughness at the scale $\sigma$, and @sec:krn-representer uses it so.
@@ -57,6 +63,9 @@ The limit does not depend on the representatives: if $(f'_m)$ is in the class of
 *Uniqueness.* Let $\mathcal{G}$ be an RKHS with the kernel $k$. It contains $\mathcal{H}_0$, with $\langle k(\cdot, x), k(\cdot, y) \rangle_{\mathcal{G}} = k(x, y)$, so with the inner product $\langle \cdot, \cdot \rangle_0$. A Cauchy sequence of $\mathcal{H}_0$ converges in $\mathcal{G}$, and by @prop:krn-evaluation its limit in $\mathcal{G}$ is its pointwise limit. So $\mathcal{G}$ contains $\mathcal{H}_k$ with the same inner product, and $\mathcal{H}_k$ is closed in $\mathcal{G}$, being complete. Let $g \in \mathcal{G}$, let $d$ be its distance to $\mathcal{H}_k$, and take $h_m \in \mathcal{H}_k$ with $\lVert g - h_m \rVert_{\mathcal{G}} \to d$. The parallelogram law gives
 $$ \tfrac14 \lVert h_m - h_l \rVert^2 = \tfrac12 \lVert g - h_m \rVert^2 + \tfrac12 \lVert g - h_l \rVert^2 - \big\lVert g - \tfrac12 (h_m + h_l) \big\rVert^2 \le \tfrac12 \lVert g - h_m \rVert^2 + \tfrac12 \lVert g - h_l \rVert^2 - d^2 , $$
 which tends to 0. So $h_m$ converges to some $h \in \mathcal{H}_k$ with $\lVert g - h \rVert = d$. For $u \in \mathcal{H}_k$ and real $t$, $\lVert g - h - t u \rVert^2 \ge d^2$, so $\langle g - h, u \rangle_{\mathcal{G}} = 0$. With $u = k(\cdot, x)$ this gives $(g - h)(x) = 0$ for each $x$. So $g = h \in \mathcal{H}_k$, and $\mathcal{G} = \mathcal{H}_k$.
+:::
+
+::: lean thm:krn-moore-aronszajn
 :::
 
 The theorem answers the question of @sec:krn-opening. A function $k$ is an inner product of some feature map exactly when it is a positive definite kernel, and $\varphi(x) = k(\cdot, x) \in \mathcal{H}_k$ is a feature map for it.
