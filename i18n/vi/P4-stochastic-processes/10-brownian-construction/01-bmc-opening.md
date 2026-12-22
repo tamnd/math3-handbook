@@ -1,12 +1,12 @@
 ---
 title: Quỹ đạo trên các lưới mịn dần
 source: content/P4-stochastic-processes/10-brownian-construction/01-bmc-opening.md
-source_hash: "bce8419c"
+source_hash: "5d4c022c"
 translator: agent
 reviewed_by: ""
 ---
 
-Các phân phối hữu hạn chiều của chuyển động Brown rất đơn giản: $B_0 = 0$, và các số gia trên các khoảng rời nhau độc lập với các phân phối $N(0, t - s)$ (P3, @prop:brown-increments). Vậy một quỹ đạo trên lưới cần một biến chuẩn cho mỗi bước.
+Các phân phối hữu hạn chiều của chuyển động Brown rất đơn giản: $B_0 = 0$, và các số gia trên các khoảng rời nhau độc lập với các phân phối $N(0, t - s)$ (@prop:brown-increments). Vậy một quỹ đạo trên lưới cần một biến chuẩn cho mỗi bước.
 
 ::: algorithm alg:bmc-random-walk (Một quỹ đạo Brown trên lưới)
 Giá trị tại $k/n$ là tổng của $k$ bước độc lập có phân phối $N(0, 1/n)$. Kết quả có đúng phân phối đồng thời của $(B_0, B_{1/n}, \ldots, B_1)$.
@@ -32,7 +32,7 @@ Có hai điều ngăn một câu trả lời nhanh. Thứ nhất, quỹ đạo c
 
 Thứ hai, các phân phối hữu hạn chiều không quyết định được câu hỏi này. Giả sử $U$ có phân phối đều trên $[0, 1]$ và độc lập với một chuyển động Brown $B$. Khi đó $B_t + \mathbf{1}_{\{t = U\}}$ có cùng các phân phối hữu hạn chiều với $B$, và các quỹ đạo của nó có một bước nhảy. Vậy ta không thể hy vọng gì hơn điều sau. Có một quá trình nào đó trên cùng không gian xác suất có quỹ đạo liên tục, và tại mỗi thời điểm cố định, nó bằng quá trình đã cho với xác suất $1$.
 
-P3 đã cho một câu trả lời bằng các trung điểm của Lévy (P3, @thm:brown-levy-construction). Cách dựng đó dùng dạng đặc biệt của các phân phối Gauss. Trong chương này ta tìm một điều kiện trên các số gia dùng được cho mọi quá trình. @fig:bmc-map chỉ ra con đường.
+P3 đã cho một câu trả lời bằng các trung điểm của Lévy (@thm:brown-levy-construction). Cách dựng đó dùng dạng đặc biệt của các phân phối Gauss. Trong chương này ta tìm một điều kiện trên các số gia dùng được cho mọi quá trình. @fig:bmc-map chỉ ra con đường.
 
 ::: figure fig:bmc-map {fig=p4-bmc-map width=1.0}
 Sơ đồ của chương. Định lý Kolmogorov-Chentsov nằm ở trung tâm. Chuyển động Brown suy ra từ định lý này trong Mục 10.4, và từ chuỗi Wiener trong Mục 10.6 mà không cần đến nó.

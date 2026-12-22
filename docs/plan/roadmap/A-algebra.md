@@ -272,7 +272,7 @@ level: graduate
 prereqs: [A6, F6]
 pages: 450
 msc: [18G, 20J, 13D, 18E]
-status: planned
+status: writing
 ```
 
 **Why read it.** Homology measures how far an exact construction fails to stay exact. The same machine computes the cohomology of a group, the obstructions to extending a module, and the invariants of a space. After this volume you can read the homological parts of algebraic geometry, topology and number theory.

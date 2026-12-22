@@ -1,0 +1,10 @@
+key: weibel1994
+type: book
+authors: [Charles A. Weibel]
+title: An Introduction to Homological Algebra
+publisher: Cambridge University Press
+series: Cambridge Studies in Advanced Mathematics 38
+year: 1994
+doi: 10.1017/CBO9781139644136
+open: false
+note: The standard textbook on homological algebra. Its first chapter treats chain complexes, and later chapters treat derived functors, group cohomology, spectral sequences and derived categories.

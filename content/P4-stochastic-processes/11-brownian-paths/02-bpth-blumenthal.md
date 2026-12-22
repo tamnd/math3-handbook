@@ -2,7 +2,7 @@
 title: The Markov property and Blumenthal's law
 ---
 
-By P3, @thm:brown-invariance, the motion after a time $s$ is a new Brownian motion, independent of the path up to $s$. We now allow a look at the first instant after $s$.
+By @thm:brown-invariance, the motion after a time $s$ is a new Brownian motion, independent of the path up to $s$. We now allow a look at the first instant after $s$.
 
 ::: definition def:bpth-right-filtration (The right limit of the filtration)
 For a Brownian motion $B$ let $\mathcal{F}_t = \sigma(B_u : u \le t)$ and
@@ -22,15 +22,15 @@ Let $B$ be a Brownian motion and $s \ge 0$. Then $W_t = B_{s+t} - B_s$, $t \ge 0
 :::
 
 ::: proof
-By P3, @thm:brown-invariance, $W$ is a Brownian motion. For the independence let $A \in \mathcal{F}_{s+}$, let $t_1, \ldots, t_m \ge 0$, and let $f \colon \mathbb{R}^m \to \mathbb{R}$ be bounded and continuous. Put $s_n = s + \frac1n$ and $W^n_t = B_{s_n + t} - B_{s_n}$. The process $W^n$ is a Brownian motion independent of $\mathcal{F}_{s_n}$, and $A \in \mathcal{F}_{s_n}$. So
+By @thm:brown-invariance, $W$ is a Brownian motion. For the independence let $A \in \mathcal{F}_{s+}$, let $t_1, \ldots, t_m \ge 0$, and let $f \colon \mathbb{R}^m \to \mathbb{R}$ be bounded and continuous. Put $s_n = s + \frac1n$ and $W^n_t = B_{s_n + t} - B_{s_n}$. The process $W^n$ is a Brownian motion independent of $\mathcal{F}_{s_n}$, and $A \in \mathcal{F}_{s_n}$. So
 $$ \mathbb{E}\big[\mathbf{1}_A \, f(W^n_{t_1}, \ldots, W^n_{t_m})\big] = \mathbb{P}(A) \, \mathbb{E}\big[f(W^n_{t_1}, \ldots, W^n_{t_m})\big] = \mathbb{P}(A) \, \mathbb{E}\big[f(W_{t_1}, \ldots, W_{t_m})\big] , $$
 since $W^n$ and $W$ have the same law. Almost surely the path is continuous, so $W^n_{t_i} \to W_{t_i}$ for each $i$. By dominated convergence
 $$ \mathbb{E}\big[\mathbf{1}_A \, f(W_{t_1}, \ldots, W_{t_m})\big] = \mathbb{P}(A) \, \mathbb{E}\big[f(W_{t_1}, \ldots, W_{t_m})\big] . $$ {#eq:bpth-markov-test}
 
-Let $F \subseteq \mathbb{R}^m$ be closed and not empty, and let $f_k(x) = \max(0, 1 - k \operatorname{dist}(x, F))$. These functions are bounded and continuous, and they decrease to $\mathbf{1}_F$. So @eq:bpth-markov-test holds with $\mathbf{1}_F$ in the place of $f$, again by dominated convergence. The events $\{(W_{t_1}, \ldots, W_{t_m}) \in F\}$ with all finite families of times and all closed sets $F$ form a π-system, and they generate $\sigma(W_t : t \ge 0)$. By P3, @thm:indep-pi-system, $\mathcal{F}_{s+}$ and $\sigma(W_t : t \ge 0)$ are independent.
+Let $F \subseteq \mathbb{R}^m$ be closed and not empty, and let $f_k(x) = \max(0, 1 - k \operatorname{dist}(x, F))$. These functions are bounded and continuous, and they decrease to $\mathbf{1}_F$. So @eq:bpth-markov-test holds with $\mathbf{1}_F$ in the place of $f$, again by dominated convergence. The events $\{(W_{t_1}, \ldots, W_{t_m}) \in F\}$ with all finite families of times and all closed sets $F$ form a π-system, and they generate $\sigma(W_t : t \ge 0)$. By @thm:indep-pi-system, $\mathcal{F}_{s+}$ and $\sigma(W_t : t \ge 0)$ are independent.
 :::
 
-The proof uses the right-continuity of the paths in one step: the increments after $s_n$ tend to the increments after $s$. At $s = 0$ the future is the whole path, and the past up to $0+$ is a part of it. So $\mathcal{F}_{0+}$ is independent of itself. This is **Blumenthal's 0-1 law** [@blumenthal1957], which P3 states without a proof (P3, @prop:brown-blumenthal).
+The proof uses the right-continuity of the paths in one step: the increments after $s_n$ tend to the increments after $s$. At $s = 0$ the future is the whole path, and the past up to $0+$ is a part of it. So $\mathcal{F}_{0+}$ is independent of itself. This is **Blumenthal's 0-1 law** [@blumenthal1957], which P3 states without a proof (@prop:brown-blumenthal).
 
 ::: theorem thm:bpth-blumenthal (Blumenthal's 0-1 law)
 Let $B$ be a Brownian motion. Each event in $\mathcal{F}_{0+}$ has the probability $0$ or $1$. Each random variable with values in $[-\infty, \infty]$ that is measurable for $\mathcal{F}_{0+}$ is almost surely constant.

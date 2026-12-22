@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P4-stochastic-processes/06-chains-queues/solutions.md
-source_hash: "beea79e0"
+source_hash: "0f27019f"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,7 +81,7 @@ Viết $z = e^{-t}$ và $p_t(n) = z (1 - z)^{n-1}$, nên $\frac{dz}{dt} = -z$ v�
 :::
 
 ::: solution exr:ctq-mmc-loss
-1. Đây là một xích sinh tử trên $\{0, \ldots, c\}$ với $\lambda_k = \lambda$ khi $k < c$ và $\mu_k = k \mu$. Trên một tập hữu hạn không có sự bùng nổ, và $\pi(k) = \frac{a^k / k!}{G_c}$ với $G_c = \sum_{j \le c} a^j / j!$, theo P3, @prop:mkv-birth-death-stationary. Không cần điều kiện nào cho $a$.
+1. Đây là một xích sinh tử trên $\{0, \ldots, c\}$ với $\lambda_k = \lambda$ khi $k < c$ và $\mu_k = k \mu$. Trên một tập hữu hạn không có sự bùng nổ, và $\pi(k) = \frac{a^k / k!}{G_c}$ với $G_c = \sum_{j \le c} a^j / j!$, theo @prop:mkv-birth-death-stationary. Không cần điều kiện nào cho $a$.
 2. Mọi cuộc gọi tạo thành một quá trình Poisson, nên về dài hạn chúng đến với cường độ $\lambda$. Theo @thm:ctq-ergodic, các cuộc gọi được nhận đến với cường độ $\sum_{k < c} \pi(k) \lambda = (1 - \pi(c)) \lambda$. Vậy tỉ lệ bị mất tiến tới $\pi(c) = b_c = B_c$, theo phần 3 trong chứng minh của @prop:ctq-erlang-c.
 3. Ta có $B_3 = \frac{4}{19} \approx 0.211$, so với $C(3, 2) = \frac49$. Những người gọi bỏ đi không tạo thành hàng chờ.
 :::
@@ -99,7 +99,7 @@ Hai quá trình không độc lập với nhau. Mỗi lần rời đi khỏi tr�
 
 ::: solution exr:ctq-explosion-drift
 1. Nếu $q(x) > 0$, thì @eq:ctq-drift-condition chia cho $q(x)$ cho $\sum_y \Pi(x, y) V(y) \le \big(1 + \frac{c}{q(x)}\big) V(x) = \frac{q(x) + c}{q(x)} V(x)$. Vậy kỳ vọng có điều kiện của $V(Y_{n+1}) \frac{q(Y_n)}{q(Y_n) + c}$ khi biết quá khứ không vượt quá $V(Y_n)$. Nếu $q(Y_n) = 0$, thừa số bằng $0$, và $M_{n+1}$ cũng vậy. Nhân với tích cho đến $n - 1$, là đại lượng đã biết tại thời điểm $n$.
-2. Theo $1 + u \le e^u$, ta có $\prod_k \big(1 + \frac{c}{q(Y_k)}\big)^{-1} \ge e^{-cR} > 0$. Martingale trên $M_n \ge 0$ hội tụ hầu chắc chắn tới một giới hạn hữu hạn (P3, @prop:mconv-supermartingale), nên nó bị chặn dọc theo hầu hết mọi quỹ đạo. Vậy $V(Y_n) \le e^{cR} M_n$ cũng bị chặn.
+2. Theo $1 + u \le e^u$, ta có $\prod_k \big(1 + \frac{c}{q(Y_k)}\big)^{-1} \ge e^{-cR} > 0$. Martingale trên $M_n \ge 0$ hội tụ hầu chắc chắn tới một giới hạn hữu hạn (@prop:mconv-supermartingale), nên nó bị chặn dọc theo hầu hết mọi quỹ đạo. Vậy $V(Y_n) \le e^{cR} M_n$ cũng bị chặn.
 3. Trên $\{R < \infty\}$, hầu hết mọi quỹ đạo của xích nhảy nằm trong một tập $\{V \le K\}$, là tập hữu hạn. Ở đó $q$ bị chặn, nên $R = \infty$. Mâu thuẫn này cho thấy $R = \infty$ hầu chắc chắn. Theo @thm:ctq-explosion, xích không bùng nổ.
 4. Lấy $V(k) = k + 1$. Khi đó $\sum_y q(k, y) V(y) = \lambda_k - \mu_k \le c V(k)$, trong đó $\mu_0 = 0$.
 :::
@@ -111,7 +111,7 @@ Hai quá trình không độc lập với nhau. Mỗi lần rời đi khỏi tr�
 
 ::: solution exr:ctq-yule-limit
 1. Cho $n$ quá trình Yule độc lập chạy từ $1$. Khi tổng của chúng bằng $k$, đồng hồ đầu tiên trong $k$ đồng hồ độc lập có phân phối $\operatorname{Exp}(1)$ reo sau một khoảng thời gian có phân phối $\operatorname{Exp}(k)$. Khi đó tổng tăng thêm $1$. Vậy đó là xích sinh thuần túy xuất phát từ $n$. Theo @exr:ctq-yule-geometric, trung bình của nó tại thời điểm $h$ là $n e^h$. Theo tính Markov, $\mathbb{E}[N_{(k+1)h} \mid \mathcal{F}_{kh}] = e^h N_{kh}$, nên $(M_k)$ là một martingale.
-2. Martingale $M_k \ge 0$ hội tụ hầu chắc chắn (P3, @thm:mconv-doob). Với $h = 1/m$, các thời điểm $kh$ chứa các số nguyên, nên giới hạn là giới hạn $W$ dọc theo các số nguyên. Với $kh \le t \le (k + 1)h$, vì $N$ đơn điệu, ta có $e^{-h} M_k \le e^{-t} N_t \le e^h M_{k+1}$. Vậy giới hạn dưới và giới hạn trên của $e^{-t} N_t$ nằm trong $[e^{-h} W, e^h W]$. Điều này đúng với mọi $h = 1/m$, nên $e^{-t} N_t \to W$.
+2. Martingale $M_k \ge 0$ hội tụ hầu chắc chắn (@thm:mconv-doob). Với $h = 1/m$, các thời điểm $kh$ chứa các số nguyên, nên giới hạn là giới hạn $W$ dọc theo các số nguyên. Với $kh \le t \le (k + 1)h$, vì $N$ đơn điệu, ta có $e^{-h} M_k \le e^{-t} N_t \le e^h M_{k+1}$. Vậy giới hạn dưới và giới hạn trên của $e^{-t} N_t$ nằm trong $[e^{-h} W, e^h W]$. Điều này đúng với mọi $h = 1/m$, nên $e^{-t} N_t \to W$.
 3. Với $w \ge 0$, $\mathbb{P}(N_t > w e^t) = (1 - e^{-t})^{n}$ với $n = \lfloor w e^t \rfloor$. Đại lượng này tiến tới $e^{-w}$. Vậy $e^{-t} N_t$ hội tụ theo phân phối tới $\operatorname{Exp}(1)$, và $W$ có phân phối này.
 :::
 
@@ -134,7 +134,7 @@ Cho $\nu$ là độ đo bất biến của xích nhảy. Theo định lý và ch
 :::
 
 ::: solution exr:ctq-feller
-1. Sau $\zeta_1$, các khoảng cách $\zeta_{k+1} - \zeta_k$ là i.i.d. với phân phối của thời điểm bùng nổ khi xuất phát từ $1$. Trung bình của chúng là $\pi^2/6 > 0$, nên $\zeta_k \to \infty$ theo luật mạnh số lớn (P3, @prop:slaw-iid-truncation). Vậy $\tilde X_t$ là một trạng thái với mọi $t$.
+1. Sau $\zeta_1$, các khoảng cách $\zeta_{k+1} - \zeta_k$ là i.i.d. với phân phối của thời điểm bùng nổ khi xuất phát từ $1$. Trung bình của chúng là $\pi^2/6 > 0$, nên $\zeta_k \to \infty$ theo luật mạnh số lớn (@prop:slaw-iid-truncation). Vậy $\tilde X_t$ là một trạng thái với mọi $t$.
 2. Việc khởi động lại dùng các đồng hồ mới, và các đồng hồ không có trí nhớ, nên $\tilde X$ là một quá trình Markov và $\tilde P_{s+t} = \tilde P_s \tilde P_t$. Sau bước nhảy đầu tiên, $\tilde X$ bắt đầu lại từ trạng thái mới. Vậy $\tilde P$ thỏa mãn @eq:ctq-first-jump, và nó liên tục theo $t$ như trong @eq:ctq-continuity. Khi đó Bước 2 trong chứng minh của @thm:ctq-backward cho phương trình lùi. Các tổng hàng của $\tilde P_t$ bằng $1$, còn các tổng hàng của $P_t$ là $\mathbb{P}_x(\zeta > t) < 1$ với $t > 0$.
 3. Không có trạng thái nào có tốc độ dương đi vào $1$. Vậy phương trình tiến cho phần tử $(1, 1)$ sẽ là $\frac{d}{dt} \tilde P_t(1, 1) = -\tilde P_t(1, 1)$, với nghiệm $e^{-t} = P_t(1, 1)$. Nhưng $\tilde P_t(1, 1)$ lớn hơn, vì xích có thể bùng nổ trước $t$ và lại ở tại $1$ vào thời điểm $t$. Phương trình bỏ sót dòng chảy quay về từ vô cùng.
 :::

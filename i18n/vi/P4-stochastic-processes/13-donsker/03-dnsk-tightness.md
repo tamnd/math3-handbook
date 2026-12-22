@@ -1,7 +1,7 @@
 ---
 title: "Tính chặt trong không gian các quỹ đạo"
 source: content/P4-stochastic-processes/13-donsker/03-dnsk-tightness.md
-source_hash: "f761c5a5"
+source_hash: "744a5a94"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Môđun liên tục của một quỹ đạo $x \in C[0, 1]$ là
 $$ \omega_x(\delta) = \max\{\lvert x(s) - x(t) \rvert : s, t \in [0, 1], \ \lvert s - t \rvert \le \delta\} , \qquad \delta > 0 . $$ {#eq:dnsk-modulus}
 Một hàm liên tục trên $[0, 1]$ thì liên tục đều, nên $\omega_x(\delta) \to 0$ khi $\delta \to 0$, với mỗi quỹ đạo $x$. Theo bất đẳng thức tam giác $\lvert \omega_x(\delta) - \omega_y(\delta) \rvert \le 2 \lVert x - y \rVert_\infty$, nên ánh xạ $x \mapsto \omega_x(\delta)$ liên tục với $\delta$ cố định.
 
-Theo định lý Arzelà-Ascoli (N3, @thm:asc-arzela-ascoli), một tập $F \subseteq C[0, 1]$ có bao đóng compact khi và chỉ khi nó bị chặn và đồng liên tục. Đồng liên tục có nghĩa là $\sup_{x \in F} \omega_x(\delta) \to 0$ khi $\delta \to 0$: một môđun dùng được cho mọi quỹ đạo của $F$ (@fig:dnsk-compact).
+Theo định lý Arzelà-Ascoli (@thm:asc-arzela-ascoli), một tập $F \subseteq C[0, 1]$ có bao đóng compact khi và chỉ khi nó bị chặn và đồng liên tục. Đồng liên tục có nghĩa là $\sup_{x \in F} \omega_x(\delta) \to 0$ khi $\delta \to 0$: một môđun dùng được cho mọi quỹ đạo của $F$ (@fig:dnsk-compact).
 
 ::: figure fig:dnsk-compact {fig=p4-dnsk-compact width=1.0 panels=2}
 (a) Bốn quỹ đạo xuất phát từ $0$ với $\omega_x(\delta) \le \sqrt\delta$ với mọi $\delta$. Chúng ở trong miền màu xám $\lvert x(t) \rvert \le \sqrt t$, và tất cả các quỹ đạo từ $0$ có chung môđun này tạo thành một tập compact. (b) Các cái lều của @ex:dnsk-tent với $n = 2, 4, 8, 16$. Chúng bị chặn, nhưng không môđun nào dùng được cho tất cả.
@@ -75,7 +75,7 @@ Cho $(\mu_n)$ là một dãy chặt các phân phối trên $C[0, 1]$. Giả s�
 :::
 
 ::: proof
-Theo định lý Prokhorov (P3, @thm:wconv-prokhorov), mỗi dãy con của $(\mu_n)$ lại có một dãy con hội tụ yếu tới một phân phối nào đó trên $C[0, 1]$. Ánh xạ $x \mapsto (x(t_1), \ldots, x(t_m))$ liên tục. Vậy theo định lý ánh xạ liên tục, mỗi phân phối giới hạn như thế có các phân phối hữu hạn chiều đã cho. Theo @sec:dnsk-space chúng xác định phân phối, nên tất cả các giới hạn này là cùng một phân phối $\mu$.
+Theo định lý Prokhorov (@thm:wconv-prokhorov), mỗi dãy con của $(\mu_n)$ lại có một dãy con hội tụ yếu tới một phân phối nào đó trên $C[0, 1]$. Ánh xạ $x \mapsto (x(t_1), \ldots, x(t_m))$ liên tục. Vậy theo định lý ánh xạ liên tục, mỗi phân phối giới hạn như thế có các phân phối hữu hạn chiều đã cho. Theo @sec:dnsk-space chúng xác định phân phối, nên tất cả các giới hạn này là cùng một phân phối $\mu$.
 
 Giả sử $\int f \, d\mu_n \not\to \int f \, d\mu$ với một hàm liên tục bị chặn $f$ nào đó. Khi đó có một $\varepsilon > 0$ và một dãy con mà dọc theo nó hai tích phân khác nhau ít nhất $\varepsilon$. Một dãy con của dãy con này hội tụ yếu tới $\mu$, và đây là một mâu thuẫn.
 :::

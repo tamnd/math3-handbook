@@ -4,7 +4,7 @@ title: The law of the iterated logarithm
 
 How far from $0$ does one walk go, if we follow it forever? The central limit theorem says that $S_n / \sqrt n$ is of the order $\sigma$ at a fixed large $n$. But over all $n$ the ratio is not bounded almost surely, since there are more and more nearly independent chances to be large. Let
 $$ \psi(t) = \sqrt{2 t \log \log t} , \qquad t > e . $$ {#eq:dnsk-psi}
-By @thm:bpth-lil this is the right size for a Brownian motion. The embedding carries the result to walks. It is the statement P3, @prop:slaw-lil, which was left without a proof there.
+By @thm:bpth-lil this is the right size for a Brownian motion. The embedding carries the result to walks. It is the statement @prop:slaw-lil, which was left without a proof there.
 
 ::: theorem thm:dnsk-hartman-wintner (Law of the iterated logarithm, Hartman and Wintner)
 Let $\xi_1, \xi_2, \ldots$ be i.i.d. with the mean $0$ and the variance $\sigma^2 \in (0, \infty)$, and let $S_n = \xi_1 + \cdots + \xi_n$. Then almost surely
@@ -18,7 +18,7 @@ Let $\sigma = 1$. The upper and the lower limit are Borel functions of the seque
 $$ \limsup_{t \to \infty} \ \sup_{t/q \le s \le tq} \frac{\lvert B_s - B_t \rvert}{\psi(t)} \le 8 \sqrt\varepsilon . $$ {#eq:dnsk-short-moves}
 If $q^j \le t \le q^{j+1}$, then all these $s$ lie in $I_j = [q^{j-1}, q^{j+2}]$. This interval has the length $\ell = q^{j-1} (q^3 - 1) \le 7 \varepsilon q^{j-1}$. By @cor:ctm-maximum for $B$ and $-B$, and by $\mathbb{P}(Z \ge x) \le \frac12 e^{-x^2/2}$ for $x \ge 0$ and $Z \sim N(0, 1)$,
 $$ \mathbb{P}\big(\max_{u \in I_j} \lvert B_u - B_{q^{j-1}} \rvert \ge \lambda\big) \le 4 \, \mathbb{P}(B_\ell \ge \lambda) \le 2 e^{-\lambda^2 / (2 \ell)} . $$
-For $\lambda = 2 \sqrt{\ell \log j}$ the bound is $2 j^{-2}$. By the lemma of Borel and Cantelli (P1, @thm:borel-cantelli-first) almost surely the maximum is below $\lambda$ for all large $j$. Then $\lvert B_s - B_t \rvert \le 2 \lambda \le 4 \sqrt{7 \varepsilon q^{j-1} \log j}$ for these $s$ and $t$. On the other side $\psi(t)^2 \ge 2 q^j \log \log q^j$, and $\log \log q^j = \log j + \log \log q$. So the upper limit of the ratio is at most $4 \sqrt{7 \varepsilon / (2q)} \le \sqrt{56 \varepsilon} \le 8 \sqrt\varepsilon$.
+For $\lambda = 2 \sqrt{\ell \log j}$ the bound is $2 j^{-2}$. By the lemma of Borel and Cantelli (@thm:borel-cantelli-first) almost surely the maximum is below $\lambda$ for all large $j$. Then $\lvert B_s - B_t \rvert \le 2 \lambda \le 4 \sqrt{7 \varepsilon q^{j-1} \log j}$ for these $s$ and $t$. On the other side $\psi(t)^2 \ge 2 q^j \log \log q^j$, and $\log \log q^j = \log j + \log \log q$. So the upper limit of the ratio is at most $4 \sqrt{7 \varepsilon / (2q)} \le \sqrt{56 \varepsilon} \le 8 \sqrt\varepsilon$.
 
 *The walk and the path have the same size.* By the strong law $\frac{\tau_n}{n} \to 1$ almost surely. So for each $\varepsilon$ and all large $n$ we have $n/q \le \tau_n \le nq$, and by @eq:dnsk-short-moves the upper limit of $\lvert B_{\tau_n} - B_n \rvert / \psi(n)$ is at most $8 \sqrt\varepsilon$. Let $\varepsilon$ run through $1, \frac12, \frac13, \ldots$. Then almost surely
 $$ \frac{S_n - B_n}{\psi(n)} \to 0 . $$ {#eq:dnsk-strong-approximation}

@@ -1,7 +1,7 @@
 ---
 title: Nhiều loại
 source: content/P4-stochastic-processes/08-branching-processes/06-brp-multitype.md
-source_hash: "086d033d"
+source_hash: "7c59be47"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Tập $H$ gồm các $z$ với $z \cdot u = c$ là hữu hạn. Từ mỗi $z \i
 ::: example ex:brp-two-types (Hai nhóm lây nhiễm cho nhau)
 Giả sử số con là các biến Poisson độc lập với các trung bình
 $$ M = \begin{pmatrix} 0.9 & 0.6 \\ 0.2 & 0.5 \end{pmatrix} . $$
-Chẳng hạn, số người mà một người loại 1 lây nhiễm có phân phối Poisson với trung bình $1.5$. Mỗi người trong số đó thuộc loại 1 với xác suất $0.6$, một cách độc lập (P1, @exr:dl-poisson-thinning). Đa thức đặc trưng là $\lambda^2 - 1.4 \lambda + 0.33$, với các nghiệm $1.1$ và $0.3$. Vậy $\rho = 1.1 > 1$, và $u = (3, 1)$. Mỗi loại tự nó sẽ tuyệt chủng, vì $0.9 < 1$ và $0.5 < 1$, nhưng cùng nhau chúng có thể sống sót. Một cá thể loại 2 trung bình chỉ có $0.7$ con, vậy mà nó vẫn có thể khởi đầu một dòng vô hạn. Phép lặp cho $q_1 = 0.7909$ và $q_2 = 0.9227$. Về lâu dài, hai loại xuất hiện thường xuyên như nhau, vì $(1, 1) M = 1.1 \, (1, 1)$.
+Chẳng hạn, số người mà một người loại 1 lây nhiễm có phân phối Poisson với trung bình $1.5$. Mỗi người trong số đó thuộc loại 1 với xác suất $0.6$, một cách độc lập (@exr:dl-poisson-thinning). Đa thức đặc trưng là $\lambda^2 - 1.4 \lambda + 0.33$, với các nghiệm $1.1$ và $0.3$. Vậy $\rho = 1.1 > 1$, và $u = (3, 1)$. Mỗi loại tự nó sẽ tuyệt chủng, vì $0.9 < 1$ và $0.5 < 1$, nhưng cùng nhau chúng có thể sống sót. Một cá thể loại 2 trung bình chỉ có $0.7$ con, vậy mà nó vẫn có thể khởi đầu một dòng vô hạn. Phép lặp cho $q_1 = 0.7909$ và $q_2 = 0.9227$. Về lâu dài, hai loại xuất hiện thường xuyên như nhau, vì $(1, 1) M = 1.1 \, (1, 1)$.
 :::
 
 Câu cuối cùng dùng nửa còn lại của lý thuyết. Nếu $\rho > 1$, $M$ là ma trận nguyên thủy và $v > 0$ là vectơ hàng với $vM = \rho v$ và $v \cdot u = 1$, thì $Z_n / \rho^n \to W v$ hầu chắc chắn với một số ngẫu nhiên $W \ge 0$. Kesten và Stigum đã chứng minh rằng $\mathbb{P}(W > 0) > 0$ khi và chỉ khi $\mathbb{E}[\xi^{(i)}_j \log^+ \xi^{(i)}_j] < \infty$ với mọi $i, j$ [@kestenstigum1966]. Ta không chứng minh điều này.

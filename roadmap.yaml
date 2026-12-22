@@ -589,7 +589,7 @@ volumes:
     budget: 450
     prerequisites: [A6, F6]
     msc: ["18G", "20J", "13D", "18E"]
-    status: planned
+    status: writing
   - code: A11
     title: Algebraic Groups
     slug: algebraic-groups
@@ -914,7 +914,7 @@ volumes:
     budget: 400
     prerequisites: [N8]
     msc: ["47A", "47B", "81Q", "35P"]
-    status: planned
+    status: writing
   - code: N13
     title: Harmonic Analysis
     slug: harmonic-analysis
@@ -923,7 +923,7 @@ volumes:
     budget: 450
     prerequisites: [N8]
     msc: ["42B", "42A"]
-    status: planned
+    status: writing
   - code: N14
     title: Operator Algebras
     slug: operator-algebras
@@ -1351,9 +1351,9 @@ volumes:
     shelf: G
     level: graduate
     budget: 450
-    prerequisites: [G3, G4]
+    prerequisites: [G3, G4, G5]
     msc: ["53C"]
-    status: planned
+    status: writing
   - code: G9
     title: Differential Topology
     slug: differential-topology
@@ -1398,7 +1398,7 @@ volumes:
     budget: 500
     prerequisites: [G7, F6]
     msc: ["14A"]
-    status: planned
+    status: writing
   - code: G14
     title: Cohomology of Schemes
     slug: cohomology-of-schemes
@@ -1707,7 +1707,7 @@ volumes:
     budget: 450
     prerequisites: [T1, N5]
     msc: ["11M", "11N"]
-    status: planned
+    status: writing
   - code: T4
     title: Elliptic Curves
     slug: elliptic-curves
