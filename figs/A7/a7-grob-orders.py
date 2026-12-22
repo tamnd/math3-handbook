@@ -75,7 +75,7 @@ def triangle(c, rank, name):
 
 @figure("a7-grob-orders", size=(WIDE * 0.95, 3.6), panels=4, cols=2, alt=ALT)
 def orders(c1, c2, c3, c4):
-    grid(c1, L1, "lex", lambda a, b: "left" if a == 0 or (a, b) == (1, 1) else "above right")
+    grid(c1, L1, "lex", lambda a, b: "left" if a == 0 else "right" if (a, b) == (1, 1) else "above right")
     grid(c2, L2, "grlex = grevlex", lambda a, b: "left" if a == 0 else "below" if (a, b) == (1, 1) else "above right")
     triangle(c3, G, "grlex")
     triangle(c4, R, "grevlex")

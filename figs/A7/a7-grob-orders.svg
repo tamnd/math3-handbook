@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="247.83pt" height="216.13pt" viewBox="0 0 247.83 216.13">
 <!-- figure a7-grob-orders from figs/A7/a7-grob-orders.py, function orders; fig:grob-orders -->
-<metadata id="m3-figure">{"name": "a7-grob-orders", "source": "figs/A7/a7-grob-orders.py", "function": "orders", "labels": ["fig:grob-orders"], "sha256": "867ed9beaef1dbbdc1ad1a34a1b9ac45fa8175fd0ae8d30d0ef671673c4c5add", "alt": "Four panels. First, lex: ten dots at (a, b) with a + b at most 3, numbered up the first column 1 to 4, then 5 to 7, 8 and 9, and 10 at x^3. Second, grlex: the same dots numbered along the diagonals, 1, then 2 and 3, 4 to 6, 7 to 10, ending at x^3. Third and fourth, a triangle with corners x^2, y^2, z^2 and midpoints xy, xz, yz. In grlex y^2 has number 3 and xz number 4; in grevlex xz has 3 and y^2 has 4. The other numbers are equal."}</metadata>
+<metadata id="m3-figure">{"name": "a7-grob-orders", "source": "figs/A7/a7-grob-orders.py", "function": "orders", "labels": ["fig:grob-orders"], "sha256": "227440c65dad86af374874e62c68cc3df9d531eadd5a827377259f4ca3cc27bc", "alt": "Four panels. First, lex: ten dots at (a, b) with a + b at most 3, numbered up the first column 1 to 4, then 5 to 7, 8 and 9, and 10 at x^3. Second, grlex: the same dots numbered along the diagonals, 1, then 2 and 3, 4 to 6, 7 to 10, ending at x^3. Third and fourth, a triangle with corners x^2, y^2, z^2 and midpoints xy, xz, yz. In grlex y^2 has number 3 and xz number 4; in grevlex xz has 3 and y^2 has 4. The other numbers are equal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -117,7 +117,7 @@
 <use xlink:href="#glyph-0-4" x="40.059" y="73.513"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="27.912" y="59.854"/>
+<use xlink:href="#glyph-0-5" x="40.934" y="59.854"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="40.059" y="33.632"/>
