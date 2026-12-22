@@ -2014,8 +2014,6 @@ symbols:
     concept: riemann-sum
     volume: N1
     local:
-      - scope: G13/02-spectrum-of-a-ring
-        meaning: the set of the elements of a ring A that have no zero on a basic open set U of Spec A, as S(U)
       - scope: F5/02-turing-machines
         meaning: the most steps that a machine with n states takes before halting
       - scope: D1
@@ -2036,6 +2034,8 @@ symbols:
         meaning: a Steiner system, as S(t, k, v)
       - scope: A7/13-groebner-bases
         meaning: the S-polynomial of two nonzero polynomials f and g, as S(f, g)
+      - scope: G13/02-spectrum-of-a-ring
+        meaning: the set of the elements of a ring A that have no zero on a basic open set U of Spec A, as S(U)
       - scope: A10/05-ext-tor
         meaning: 'the free graded module over a polynomial ring S with its generator in degree a, as S(-a)'
   - latex: '\operatorname{mesh}(.)'
@@ -2086,6 +2086,8 @@ symbols:
         meaning: the set of the neighbors of the event A_i in a dependency graph of events, as Gamma(i)
       - scope: G6/10-fuchsian-groups
         meaning: the congruence groups Gamma(N) of level N, the matrices of determinant 1 congruent to 1 mod N, up to sign
+      - scope: A10
+        meaning: 'the group of the global sections of a sheaf on a space X'
       - scope: G13
         meaning: 'the group or ring of the sections of a sheaf F over an open set U, as \Gamma(U, \mathcal{F})'
   # D1 Discrete Mathematics, Chapter 1
@@ -7163,8 +7165,6 @@ symbols:
     concept: adjunction-counit
     volume: F6
     local:
-      - scope: G13/02-spectrum-of-a-ring
-        meaning: the class of x in the ring R[x]/(x^2) of dual numbers
       - scope: A8/08-symmetric-group
         meaning: the sign character of S_n
       - scope: C4/12-nonconvex
@@ -7183,6 +7183,8 @@ symbols:
         meaning: the small parameter
       - scope: T2/08-quadratic-fields
         meaning: the fundamental unit of a real quadratic field, the least unit greater than 1
+      - scope: G13/02-spectrum-of-a-ring
+        meaning: the class of x in the ring R[x]/(x^2) of dual numbers
   - latex: 'G^{\mathrm{ab}}'
     meaning: the abelianization of a group G, its quotient by the commutator subgroup
     concept: abelianization
@@ -11882,6 +11884,17 @@ symbols:
   - latex: 'F^pH^n'
     meaning: 'the step p of the decreasing filtration on the limit H^n of a spectral sequence'
     volume: A10
+  - latex: 'R^1\lim .'
+    meaning: 'the first derived functor of the limit of a tower of modules'
+    concept: derived-limit
+    volume: A10
+  - latex: '\mathcal{F}|_Y'
+    meaning: 'the inverse image of a sheaf on a space X along the inclusion of a subspace Y'
+    concept: sheaf-cohomology
+    volume: A10
+  - latex: 'j_!(.)'
+    meaning: 'the sheaf on X with the stalks of a sheaf on an open set U at the points of U, and 0 elsewhere'
+    volume: A10
   # N11 Elliptic Equations, Chapter 1
   - latex: '. \Subset .'
     meaning: the closure of V is compact and lies in U
@@ -11985,7 +11998,6 @@ symbols:
     meaning: the weak L^p space
     concept: weak-lp-space
     volume: N13
-
   # G13 Schemes, Chapter 2
   - latex: 'u_X'
     meaning: 'the canonical morphism from a locally ringed space X to Spec \Gamma(X, \mathcal{O}_X)'

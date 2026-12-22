@@ -7947,3 +7947,90 @@
     vi: [các định lý hệ số phổ dụng cho phức]
   home: A10/05-ext-tor/09-exto-kunneth
   prerequisites: [kunneth-complexes, ext-functor]
+- id: derived-functor
+  term:
+    en: derived functor
+    vi: hàm tử dẫn xuất
+  forms:
+    en: [derived functors, right derived functor, right derived functors, left derived functor, left derived functors]
+    vi: [hàm tử dẫn xuất phải, hàm tử dẫn xuất trái]
+  home: A10/04-derived-functors/02-drvf-derived
+  prerequisites: [injective-resolution, projective-resolution, homotopy-of-complexes]
+  mathlib: CategoryTheory.Functor.rightDerived
+- id: delta-functor
+  term:
+    en: delta functor
+    vi: $\delta$-hàm tử
+  forms:
+    en: [delta functors, universal delta functor, universal delta functors]
+  home: A10/04-derived-functors/03-drvf-universal
+  prerequisites: [long-exact-cohomology-sequence, exact-sequence]
+- id: effaceable-functor
+  term:
+    en: effaceable functor
+    vi: hàm tử xóa được
+  forms:
+    en: [effaceable functors, effaceable]
+    vi: [các hàm tử xóa được]
+  home: A10/04-derived-functors/03-drvf-universal
+  prerequisites: [delta-functor]
+- id: acyclic-object
+  term:
+    en: acyclic object for a functor
+    vi: vật acyclic đối với một hàm tử
+  forms:
+    en: [acyclic objects for a functor]
+  home: A10/04-derived-functors/04-drvf-acyclic
+  prerequisites: [derived-functor]
+- id: dimension-shifting
+  term:
+    en: dimension shifting
+    vi: dịch chuyển số chiều
+  home: A10/04-derived-functors/04-drvf-acyclic
+  prerequisites: [acyclic-object]
+- id: derived-limit
+  term:
+    en: first derived functor of the limit
+    vi: hàm tử dẫn xuất thứ nhất của giới hạn
+  forms:
+    en: [derived limit]
+    vi: [giới hạn dẫn xuất]
+  home: A10/04-derived-functors/05-drvf-lim
+  prerequisites: [derived-functor, delta-functor]
+- id: mittag-leffler-condition
+  term:
+    en: Mittag-Leffler condition
+    vi: điều kiện Mittag-Leffler
+  home: A10/04-derived-functors/05-drvf-lim
+  prerequisites: [derived-limit]
+- id: milnor-exact-sequence
+  term:
+    en: Milnor exact sequence
+    vi: dãy khớp Milnor
+  home: A10/04-derived-functors/05-drvf-lim
+  prerequisites: [derived-limit, long-exact-cohomology-sequence]
+- id: sheaf-cohomology
+  term:
+    en: sheaf cohomology
+    vi: đối đồng điều của bó
+  forms:
+    vi: [đối đồng điều bó]
+  home: A10/04-derived-functors/06-drvf-sheaf
+  prerequisites: [derived-functor, sheaf]
+  mathlib: CategoryTheory.Sheaf.H
+- id: flasque-sheaf
+  term:
+    en: flasque sheaf
+    vi: bó nhão
+  forms:
+    en: [flasque sheaves, flasque]
+    vi: [các bó nhão, nhão]
+  home: A10/04-derived-functors/07-drvf-flasque
+  prerequisites: [sheaf-cohomology, acyclic-object]
+  mathlib: TopCat.Sheaf.IsFlasque
+- id: mayer-vietoris-sheaves
+  term:
+    en: Mayer-Vietoris sequence for sheaves
+    vi: dãy Mayer-Vietoris cho bó
+  home: A10/04-derived-functors/07-drvf-flasque
+  prerequisites: [flasque-sheaf, long-exact-cohomology-sequence]
