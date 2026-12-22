@@ -26,7 +26,7 @@ The morphism $\operatorname{cone}(f) \to \operatorname{cone}(\iota)$ is $(a, b) 
 The minus sign is necessary: the term $b'$ in the differential must cancel $fa$. @fig:lexh-rotation shows three turns.
 
 ::: figure fig:lexh-rotation {fig=a10-lexh-rotation width=0.95}
-Three turns of a cone triangle. Each turn drops the first object and adds its shift at the end, with a minus sign on the new morphism. After three turns the three objects are back, shifted by $1$, and all three morphisms have changed their sign.
+Three turns of a cone triangle. Each turn goes one step to the right. The new last morphism is the shift of the first one, with a minus sign. After three turns the three objects are back, shifted by $1$, and all three morphisms have changed their sign.
 :::
 
 After three turns we have the triangle
