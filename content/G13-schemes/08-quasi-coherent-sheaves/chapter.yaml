@@ -1,0 +1,5 @@
+title: Quasi-coherent sheaves
+budget: 38
+concepts: [sheaf-of-modules, sheaf-tensor-product, sheaf-hom, pullback-of-sheaf-of-modules, locally-free-sheaf, sheaf-of-module-on-spec, quasi-coherent-sheaf, coherent-sheaf, sheaf-of-ideals, relative-spectrum, fibre-of-sheaf, support-of-sheaf, twisting-sheaf, globally-generated-sheaf]
+figures: [g13-qcoh-opening, g13-qcoh-tilde, g13-qcoh-z12, g13-qcoh-direct-image, g13-qcoh-ideal, g13-qcoh-constant-rank, g13-qcoh-twist, g13-qcoh-serre, g13-qcoh-strata]
+sources: [oka1950, cartan1950, serre1955, grothendieck1957, grothendieck1960, grothendieck1961, hazewinkelmartin1982, hartshorne1977, gortzwedhorn2010, vakil2025, stacksproject2026, mathlib2026]
