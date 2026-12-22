@@ -1,0 +1,5 @@
+title: "Quadratic forms and the Friedrichs extension"
+budget: 27
+concepts: [semibounded-operator, sesquilinear-form, closed-sesquilinear-form, form-domain, form-core, kato-representation-theorem, friedrichs-extension, dirichlet-laplacian, beurling-deny-criterion, krein-extension]
+figures: [n12-qfrm-opening, n12-qfrm-corner, n12-qfrm-closed, n12-qfrm-friedrichs, n12-qfrm-extensions, n12-qfrm-dirichlet-square, n12-qfrm-heat-domination, n12-qfrm-beurling-deny, n12-qfrm-fem]
+sources: [friedrichs1934, stone1932, krein1947, beurlingdeny1958, kato1966, foxhenricimoler1967, reedsimon1972, reedsimon1975, schmudgen2012, teschl2014, mathlib2026]
