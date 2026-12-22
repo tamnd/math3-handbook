@@ -10,7 +10,7 @@ Section 10.9 named two neighbors of the milestone. The Johnson-Lindenstrauss lem
 
 ## D5 Coding Theory
 
-A code also recovers a message from linear measurements when few entries are wrong. The syndrome of a received word depends only on the errors, and the decoder looks for the sparsest error with this syndrome. D5 Coding Theory studies the same question over finite fields, where no norm helps and algebra does the work. It needs D2 Enumerative Combinatorics and A5 Galois Theory.
+A code also recovers a message from linear measurements when few entries are wrong. The syndrome of a received word depends only on the errors, and the decoder looks for the sparsest error with this syndrome. D5 Coding Theory studies the same question over finite fields, where no norm helps and algebra does the work. It needs D2 Combinatorics and A5 Galois Theory.
 
 ## N13 Harmonic Analysis
 
