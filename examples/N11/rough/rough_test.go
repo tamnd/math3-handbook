@@ -12,9 +12,9 @@ func sides(x, y float64) (float64, bool) {
 	return x, x == 0 || x == 1
 }
 
-// quadrants is the solution r^alpha s(theta) of the text, for the conductivity
-// a in the quadrants to the right and to the left of the center and b above and
-// below it, with b <= a. The lines between them are the diagonals.
+// quadrants is the solution r^alpha s(theta) of the text, turned by 45
+// degrees: the conductivity is a where (x-1/2)(y-1/2) > 0 and b elsewhere,
+// with b <= a.
 func quadrants(a, b float64) (alpha float64, u func(x, y float64) float64) {
 	alpha = 4 / math.Pi * math.Atan(math.Sqrt(b/a))
 	c := math.Sqrt(a / b)

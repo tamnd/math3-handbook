@@ -96,7 +96,7 @@ Let $H = \{ x_n > 0 \}$. Let $u \ge 0$ be continuous on $\bar H$ with $u = 0$ on
 ::: exercise exr:edg-degiorgi {level=4 source=degiorgi1957}
 Let $g \colon U \times \mathbb{R}^n \to \mathbb{R}$ be measurable in $x$ and continuous in $p$ with $a_0 |p|^2 \le g(x, p) \le a_1 |p|^2$. It need not be convex. Let $u \in H^1(U)$ satisfy $\int_U g(x, \nabla u) \, dx \le \int_U g(x, \nabla v) \, dx$ for all $v \in u + H_0^1(U)$.
 
-1. Let $B_r \Subset U$, $\rho < r$, and let $\eta \in C_c^\infty(B_r)$ be $1$ on $B_\rho$. Compare $u$ with $u - \eta (u - k)_+$. Show for $w = (u - k)_+$
+1. Let $B_r \Subset U$, $\rho < r$, and let $\eta \in C_c^\infty(B_r)$ be $1$ on $B_\rho$, with $0 \le \eta \le 1$ and $|\nabla \eta| \le \frac{C}{r - \rho}$. Compare $u$ with $u - \eta (u - k)_+$. Show for $w = (u - k)_+$
 $$ \int_{B_\rho} |\nabla w|^2 \, dx \le C \int_{B_r \setminus B_\rho} |\nabla w|^2 \, dx + \frac{C}{(r - \rho)^2} \int_{B_r} w^2 \, dx . $$
 2. Remove the first integral on the right side for the radii $\rho < r$.
 3. Conclude that $u$ is Hölder continuous in $U$.

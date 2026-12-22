@@ -28,7 +28,7 @@ $$ \sum_{i,j=1}^n \partial_{ij} G(\nabla u) \, \partial_{ij} u = 0 \quad \text{i
 Let $m \ge 1$, and suppose that $\nabla u$ is in $C^{m,\gamma}(\bar V)$ for each open $V \Subset U$. For $m = 1$ we know this. Then the coefficients in @eq:edg-nondivergence have the same property. @thm:esc-higher with $k = m$ gives $u \in C^{m+2,\gamma}(\bar V)$, so $\nabla u$ is in $C^{m+1,\gamma}(\bar V)$. By induction $u \in C^\infty(U)$.
 :::
 
-Hilbert asked for analytic solutions. If $G$ is analytic, then $u$ is analytic too. Bernstein proved this in 1904 for solutions in the plane that have three continuous derivatives [@bernstein1904]. Later work extended this step to all dimensions and lowered the assumption, and in the end a Hölder continuous gradient was enough. The gap between $\nabla u \in L^2$ and $\nabla u \in C^{0,\gamma}$ was the last one. Morrey closed it in the plane [@morrey1938], and De Giorgi and Nash in all dimensions.
+Hilbert asked for analytic solutions. If $G$ is analytic, then $u$ is analytic too. Bernstein proved this in 1904 for solutions in the plane with three continuous derivatives [@bernstein1904]. The last gap in all dimensions was the one between $\nabla u \in L^2$ and $\nabla u \in C^{0,\gamma}$. The notes at the end of the chapter tell this story.
 
 ::: example ex:edg-material (A conductor that saturates)
 Let $G(p) = \frac12 |p|^2 + \frac12 \sqrt{1 + |p|^2}$. The flux for the temperature gradient $p$ is

@@ -13,10 +13,10 @@ The mean $m_p(u, B)$ against $p$, for the values $1$ to $16$ of a positive funct
 :::
 
 ::: proposition prop:edg-moser (Powers of a positive function)
-Let $u \in H^1(B_R)$ with $u \ge \varepsilon$ for some $\varepsilon > 0$. The constants $C$ depend only on $n$, $a_0$ and $a_1$, and on $p$ and $p'$ where this is said.
+Let $u \in H^1(B_R)$ with $u \ge \varepsilon$ for some $\varepsilon > 0$. The constants $C$ depend only on $n$, $a_0$ and $a_1$, and on $p$ and $\bar p$ where this is said.
 1. If $-\operatorname{div}(A \nabla u) \le 0$ and $p > 1$, then $\sup_{B_{R/2}} u \le C \, m_p(u, B_R)$, where $C$ depends also on $p$.
 2. If $-\operatorname{div}(A \nabla u) \ge 0$ and $p > 0$, then $\sup_{B_{R/2}} u^{-p} \le \frac{C}{|B_R|} \int_{B_R} u^{-p} \, dx$.
-3. If $-\operatorname{div}(A \nabla u) \ge 0$ and $0 < p < p' < \chi$, then $m_{p'}(u, B_{R/2}) \le C \, m_p(u, B_R)$, where $C$ depends also on $p$ and $p'$.
+3. If $-\operatorname{div}(A \nabla u) \ge 0$ and $0 < p < \bar p < \chi$, then $m_{\bar p}(u, B_{R/2}) \le C \, m_p(u, B_R)$, where $C$ depends also on $p$ and $\bar p$.
 :::
 
 ::: proof
@@ -38,10 +38,10 @@ The power $s$ has become the larger power $s \chi$, in a smaller ball.
 $$ Y_j = \Big( \int_{B_{r_j}} u^{s_j} \, dx \Big)^{\chi^{-j}} \qquad \text{we have} \qquad Y_{j+1} \le \big( C 4^j \big)^{\chi^{-j}} Y_j . $$
 The sums of $\chi^{-j}$ and $j \chi^{-j}$ converge, so $Y_j \le C Y_0 = C \int_{B_1} u^{s_0} \, dx$ for all $j$. Let $g = u^{s_0}$ and $T < \sup_{B_{1/2}} g$. The set $\{ g > T \} \cap B_{1/2}$ has a positive measure $\mu$, and $Y_j \ge \mu^{\chi^{-j}} T \to T$. So $\sup_{B_{1/2}} g \le C Y_0$.
 
-*Part 3.* Choose an integer $l \ge 1$ with $s_0 = \chi^{-l} p' \le p$. The powers $s_j = \chi^j s_0$ for $j < l$ are at most $\frac{p'}{\chi} < 1$. So $l$ steps with radii between $1$ and $\frac12$ lead from $s_0$ to $p'$, and $m_{s_0} \le m_p$.
+*Part 3.* Choose an integer $l \ge 1$ with $s_0 = \chi^{-l} \bar p \le p$. The powers $s_j = \chi^j s_0$ for $j < l$ are at most $\frac{\bar p}{\chi} < 1$. So $l$ steps with radii between $1$ and $\frac12$ lead from $s_0$ to $\bar p$, and $m_{s_0} \le m_p$.
 :::
 
-This is **Moser iteration**. Part 1 with $p = 2$ is a second proof of @thm:edg-bounded without right side. De Giorgi cuts the function at many heights, and Moser takes many powers.
+This is **Moser iteration**. Part 1 with $p = 2$ gives the bound of @thm:edg-bounded again, but our proof used that theorem to know that $u$ is bounded.
 
 The iteration cannot pass from negative to positive powers: at $s = 0$ the power is constant and tells us nothing. But @eq:edg-power still holds for $s = 0$. It becomes an estimate for the logarithm: if $u \ge \varepsilon$ and $-\operatorname{div}(A \nabla u) \ge 0$, then
 $$ \int \eta^2 \, |\nabla \log u|^2 \, dx \le \frac{4 a_1^2}{a_0^2} \int |\nabla \eta|^2 \, dx . $$ {#eq:edg-log}
@@ -92,7 +92,7 @@ $$ \sup_{B_r(x)} u \le C \, m_p(u, B_{2r}(x)) \le C \inf_{B_{2r}(x)} u . $$ {#eq
 Let $|x - y| \le r$ and $B_{4r}(y) \subset U$. Then $B_r(y) \subset B_{2r}(x)$, and so $\inf_{B_{2r}(x)} u \le \sup_{B_r(y)} u \le C \inf_{B_{2r}(y)} u$. A connected compact set in $U$ that contains $K$ is covered by finitely many balls $B_r$ of one radius $r$ with $B_{4r} \subset U$. So any two points of $K$ are joined by a chain with a bounded number of steps $\le r$. For $U = B_R$ and $K = \bar B_{R/2}$ take $r = \frac R8$ and chains on segments, with at most $8$ steps.
 :::
 
-This is **Harnack's inequality for weak solutions**. It gives a second proof of @thm:edg-holder without right side. Let $\omega(R)$ be the oscillation of $u$ in $B_R$. Both $\sup_{B_R} u - u$ and $u - \inf_{B_R} u$ are solutions $\ge 0$ in $B_R$. We apply @eq:edg-harnack to both and add the two inequalities. The result is
+This is **Harnack's inequality for weak solutions**. It gives the decay in @thm:edg-holder again, without right side. Let $\omega(R)$ be the oscillation of $u$ in $B_R$. Both $\sup_{B_R} u - u$ and $u - \inf_{B_R} u$ are solutions $\ge 0$ in $B_R$. We apply @eq:edg-harnack-local to both and add the two inequalities. The result is
 $$ \omega(R) + \omega(\tfrac R2) \le C \big( \omega(R) - \omega(\tfrac R2) \big) , \qquad \text{so} \quad \omega(\tfrac R2) \le \frac{C - 1}{C + 1} \, \omega(R) . $$ {#eq:edg-harnack-decay}
 
 ::: corollary cor:edg-liouville (Liouville's theorem)

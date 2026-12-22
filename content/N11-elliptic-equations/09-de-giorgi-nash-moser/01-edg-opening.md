@@ -4,7 +4,7 @@ title: "Hilbert's question"
 
 ## A linear equation about which we know little
 
-The nineteenth problem in Hilbert's list of 1900 asks if the solutions of regular variational problems are always analytic [@hilbert1900]. Take a smooth function $G$ on $\mathbb{R}^n$ whose second derivatives satisfy
+The nineteenth problem in Hilbert's list of 1900 asks if the solutions of regular variational problems are always analytic [@hilbert1902b]. Take a smooth function $G$ on $\mathbb{R}^n$ whose second derivatives satisfy
 $$ a_0 |\xi|^2 \le D^2 G(p) \, \xi \cdot \xi \le a_1 |\xi|^2 \qquad \text{for all } p, \xi \in \mathbb{R}^n . $$ {#eq:edg-convex}
 If $u$ minimizes $\int_U G(\nabla u) \, dx$ among all functions with the same boundary values, then
 $$ \operatorname{div} \nabla G(\nabla u) = 0 \quad \text{in } U . $$ {#eq:edg-euler}
@@ -23,7 +23,7 @@ Let $0 < a_0 \le a_1$ and $\alpha = \sqrt{a_0 / a_1}$. There is a symmetric matr
 ::: proof
 Let $e_r$ and $e_\theta$ be the unit vectors of the polar coordinates. Let $A(x)$ multiply $e_\theta$ by $a_0$, and $e_r$ and the vectors orthogonal to the plane by $a_1$. Then
 $$ A \nabla u = a_1 \alpha \, r^{\alpha - 1} \cos \theta \, e_r - a_0 \, r^{\alpha - 1} \sin \theta \, e_\theta . $$
-For $r > 0$ this field is smooth, and its divergence is $(a_1 \alpha^2 - a_0) \, r^{\alpha - 2} \cos \theta = 0$. We have $|\nabla u|^2 \le r^{2\alpha - 2}$, which is locally integrable, and so $u \in H^1(B)$ for each ball $B$. Let $\varphi \in C_c^\infty(B)$. We integrate by parts on $\{ r > \varepsilon \}$. The integral over $\{ r = \varepsilon \}$ is at most $C \varepsilon \cdot \varepsilon^{\alpha - 1} = C \varepsilon^\alpha \to 0$. So $\int_B A \nabla u \cdot \nabla \varphi \, dx = 0$. The last claim follows from $u = r^\alpha$ on the ray $\theta = 0$.
+For $r > 0$ this field is smooth, and its divergence is $(a_1 \alpha^2 - a_0) \, r^{\alpha - 2} \cos \theta = 0$. We have $|\nabla u|^2 \le r^{2\alpha - 2}$, which is locally integrable, and so $u \in H^1(B)$ for each ball $B$. Let $\varphi \in C_c^\infty(B)$. We integrate by parts on $\{ r > \varepsilon \}$. The integral over $\{ r = \varepsilon \}$ is at most $C \varepsilon \cdot \varepsilon^{\alpha - 1} = C \varepsilon^\alpha \to 0$. So $\int_B A \nabla u \cdot \nabla \varphi \, dx = 0$. The function $u$ is homogeneous of degree $\alpha$ in $(x_1, x_2)$ and smooth away from $r = 0$, so it is in $C^{0,\alpha}$. No larger exponent is possible, because $u = r^\alpha$ on the ray $\theta = 0$.
 :::
 
 ::: example ex:edg-four (Contrast 4 and contrast 9)

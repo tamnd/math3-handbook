@@ -20,7 +20,7 @@ These numbers are above $\sqrt{b/a}$, which is $\frac12$ and $\frac13$. Piccinin
 
 A finite difference scheme that differentiates $k$ is useless here. We use the balance of heat instead. Divide the unit square into $N \times N$ cells of side $h = \frac1N$, and let each cell $i$ have one conductivity $k_i$ and one unknown temperature $u_i$ at its center. The heat that enters a cell through its four faces adds up to $0$. This is a *finite volume* method.
 
-What is the flux through the face between two cells $i$ and $j$? Between the two centers the heat crosses a layer of thickness $\frac h2$ of each material. By @prop:ewk-harmonic-mean the two layers act as one with the harmonic mean. So the flux through the face of length $h$ is
+What is the flux through the face between two cells $i$ and $j$? Between the two centers the heat crosses a layer of thickness $\frac h2$ of each material. By @ex:ewk-wall the two layers act as one with the harmonic mean. So the flux through the face of length $h$ is
 $$ h \, k_{ij} \, \frac{u_j - u_i}{h} = k_{ij} (u_j - u_i) , \qquad k_{ij} = \frac{2 k_i k_j}{k_i + k_j} . $$ {#eq:edg-face}
 At a wall with a given temperature only half a cell lies between, so the factor is $2 k_i$. The matrix of the system is symmetric and has the signs of @prop:emx-discrete. So the discrete temperature has its maximum on the walls, for every pattern.
 
@@ -81,7 +81,7 @@ Take $N = 256$, the four quadrants of @ex:edg-quadrants with the center in the m
 | Contrast | Exact exponent | Measured | $\sqrt{a_0 / a_1}$ |
 | --- | --- | --- | --- |
 | $1$ | $1$ | $1.013$ | $1$ |
-| $4$ | $0.5903$ | $0.592$ | $0.500$ |
+| $4$ | $0.5903$ | $0.591$ | $0.500$ |
 | $9$ | $0.4097$ | $0.396$ | $0.333$ |
 
 @fig:edg-measured shows the oscillations. In a square of $8 \times 8$ random grains with $N = 128$ the program measured the exponent at all $49$ inner corners of the grains. The smallest values were $0.70$ for the contrast $4$ and $0.44$ for the contrast $9$. They belong to a grid that is not fine and to balls of at most half a grain. But they agree with the theory, which allows nothing below $0.59$ and $0.41$.

@@ -78,7 +78,7 @@ def solve(a):
 DIST = np.hypot(MID[:, None] - 0.5, MID[None, :] - 0.5)
 RADII = [0.25 / 2 ** j for j in range(4)]
 DATA = {}
-for A, WANT in ((1, 1.013), (4, 0.592), (9, 0.396)):
+for A, WANT in ((1, 1.013), (4, 0.591), (9, 0.396)):
     V = solve(A)
     OSC = [float(np.ptp(V[DIST <= R])) for R in RADII]
     X, Y = np.log(RADII), np.log(OSC)

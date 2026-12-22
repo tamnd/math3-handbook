@@ -17,7 +17,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $m_p(v, E)$ | the mean of order p of a function v over the set E, as m_p(v, E) | @sec:edg-bounded |
+| $m_p(v, E)$ | the mean of order p of a function v over the set E, as m_p(v, E) | @eq:edg-mean |
 | $\delta$ | the number 1 - n/q, where q is the exponent of the data | @sec:edg-bounded |
 | $N_R$ | the size of the right side f - div F on the ball of radius R, free of scale | @sec:edg-bounded |
 | $\omega(r)$ | the oscillation of a function in the ball of radius r, its supremum minus its infimum | @sec:edg-oscillation |

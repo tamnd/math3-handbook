@@ -39,7 +39,7 @@ Then $w_j = 2^j (w - (1 - 2^{-j}))$ satisfies the level inequalities with the nu
 $$ P_j = \{ w_j \le 0 \} , \quad M_j = \{ 0 < w_j < \tfrac12 \} , \quad Q_j = \{ w_j \ge \tfrac12 \} = \{ w_{j+1} \ge 0 \} $$
 be the parts of $B_{1/2}$. We have $P_j \supset P_0$, so $|P_j| \ge \theta |B_{1/2}|$. The set $M_j$ is $\{ 1 - 2^{-j} < w < 1 - 2^{-j-1} \}$. So the sets $M_j$ are disjoint.
 
-Let $J \ge 1$ and $2^J N \le 1$. For $j < J$ use @eq:edg-levels with $k = 0$ and a fixed $\eta$ that is $1$ on $B_{1/2}$. Because $0 \le (w_j)_+ \le 1$, this gives $\int_{B_{1/2}} |\nabla (w_j)_+|^2 \, dx \le C$. Now @lem:edg-isoperimetric for $(w_j)_+$ with the levels $0$ and $\frac12$ shows
+Let $J \ge 1$ and $2^J N \le 1$. For $j < J$ use @eq:edg-levels with $k = 0$ and a fixed cutoff function that is $1$ on $B_{1/2}$. Because $0 \le (w_j)_+ \le 1$, this gives $\int_{B_{1/2}} |\nabla (w_j)_+|^2 \, dx \le C$. Now @lem:edg-isoperimetric for $(w_j)_+$ with the levels $0$ and $\frac12$ shows
 $$ \tfrac12 \, \theta \, |B_{1/2}| \, |Q_j| \le C |M_j|^{1/2} , \qquad \text{so} \quad |Q_j|^2 \le C_1 |M_j| . $$ {#eq:edg-thin-zone}
 Let $\mu > 0$. If $|Q_j| > \mu$ for all $j < J$, then $J \mu^2 \le C_1 \sum_j |M_j| \le C_1 |B_{1/2}|$. So for $J > C_1 |B_{1/2}| / \mu^2$ there is a $j < J$ with $|Q_j| \le \mu$.
 
@@ -63,7 +63,7 @@ Let $z_j = 4^{j\gamma} \omega(4^{-j} \rho)$. Then $z_{j+1} \le (1 - \frac\eta2) 
 :::
 
 ::: theorem thm:edg-holder (De Giorgi-Nash-Moser theorem)
-Let $U \subset \mathbb{R}^n$ be open, $q > n$, $f \in L^{q/2}(U)$ and $F \in L^q(U; \mathbb{R}^n)$. There are $\gamma \in (0, 1)$ and $C$ that depend only on $n$, $q$, $a_0$ and $a_1$ with the following property. Let $u \in H^1(U)$ be a weak solution of $-\operatorname{div}(A \nabla u) = f - \operatorname{div} F$ in $U$. After a change on a null set $u$ is continuous, and for each ball $B_R = B_R(x_0) \subset U$ and each $m \in \mathbb{R}$
+Let $U \subset \mathbb{R}^n$ be open and bounded, $q > n$, $f \in L^{q/2}(U)$ and $F \in L^q(U; \mathbb{R}^n)$. There are $\gamma \in (0, 1)$ and $C$ that depend only on $n$, $q$, $a_0$ and $a_1$ with the following property. Let $u \in H^1(U)$ be a weak solution of $-\operatorname{div}(A \nabla u) = f - \operatorname{div} F$ in $U$. After a change on a null set $u$ is continuous, and for each ball $B_R = B_R(x_0) \subset U$ and each $m \in \mathbb{R}$
 $$ |u(x) - u(y)| \le C \Big( \frac{|x - y|}{R} \Big)^\gamma \big( m_2(u - m, B_R) + N_R \big) \qquad \text{for } x, y \in B_{R/2} . $$ {#eq:edg-holder}
 If $f = 0$ and $F = 0$, then $\gamma$ and $C$ depend only on $n$, $a_0$ and $a_1$.
 :::

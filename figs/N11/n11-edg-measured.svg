@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="272.05pt" height="170.33pt" viewBox="0 0 272.05 170.33">
 <!-- figure n11-edg-measured from figs/N11/n11-edg-measured.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "n11-edg-measured", "source": "figs/N11/n11-edg-measured.py", "function": "draw", "labels": [], "sha256": "9a51e13f0b4e01bf3b9a42887c6aa1501523ffb3c60f20a4e31d16634a8112b5", "alt": "Logarithmic axes with r from 1/32 to 1/4. Three rows of four points, each close to a straight line. The line for the contrast 1 is the steepest and the one for the contrast 9 is the flattest."}</metadata>
+<metadata id="m3-figure">{"name": "n11-edg-measured", "source": "figs/N11/n11-edg-measured.py", "function": "draw", "labels": [], "sha256": "4ab242c51c74a041325bd2cad6cbba27de93a5e7a78c964f3c0a8ce8c7e09c55", "alt": "Logarithmic axes with r from 1/32 to 1/4. Three rows of four points, each close to a straight line. The line for the contrast 1 is the steepest and the one for the contrast 9 is the flattest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -61,7 +61,7 @@ title: Solutions
 
 ::: answer chk:edg-computing
 1. For small $s$ we have $\arctan s \approx s$, so $\alpha \approx \frac4\pi \sqrt{b/a}$. This is larger than $\sqrt{b/a}$ by the factor $1.27$. Both go to $0$.
-2. The heat crosses the two half cells one after the other, and @prop:ewk-harmonic-mean gives the harmonic mean. For layers it is exact. The arithmetic mean gives too much flux at each interface, and an error of the order $h$.
+2. The heat crosses the two half cells one after the other, and @ex:ewk-wall gives the harmonic mean. For layers it is exact. The arithmetic mean gives too much flux at each interface, and an error of the order $h$.
 3. The centers of the cells in a ball do not reach its edge. In a small ball the missing part is larger in proportion. So the measured oscillation falls too fast.
 4. The matrix $A = kI$ is symmetric, so $\bar A_{12} = \bar A_{21}$. This is the mean vertical flux for $e = e_1$. Add $k_{ij} (\chi_j - \chi_i)$ over all horizontal faces and multiply by $h$.
 :::
@@ -160,11 +160,11 @@ Let $k \to \infty$. By Fatou's lemma $\nabla u \in L^2(B_{1/2})$. For $\varphi \
 $$ \int (1 - \xi_k) \, A \nabla u \cdot \nabla \varphi \, dx = \int \varphi \, A \nabla u \cdot \nabla \xi_k \, dx . $$
 The right side is at most $C \lVert \nabla u \rVert_{L^2(S)} \lVert \nabla \xi_k \rVert \to 0$, where $S$ is the support of $\varphi$. The left side tends to $\int A \nabla u \cdot \nabla \varphi \, dx$.
 
-*Part 3.* Take $a_0 = 1$, $a_1 = 100$ and the matrix of @prop:edg-sharp-exponent. The function $r^{-1/10} \cos \theta$ solves the equation for $r > 0$, because $a_1 (-\alpha)^2 = a_0$ again. For $\Delta$ the smallest singularity in the plane is $\log r$ or $r^{-1}$. With a rough matrix even a small power is possible.
+*Part 3.* Take $a_0 = 1$, $a_1 = 100$ and the matrix of @prop:edg-sharp-exponent. The function $r^{-1/10} \cos \theta$ solves the equation for $r > 0$, because $a_1 (-\alpha)^2 = a_0$ again. For $\Delta$ the smallest singularity in the plane is $\log r$. With a rough matrix even a small power is possible.
 :::
 
 ::: solution exr:edg-half-space
-*Part 1.* Let $w = u$ in $H$ and $w = 0$ elsewhere. For $k > 0$ and $\eta \in C_c^\infty(B_r)$ the function $\eta^2 (u - k)_+$ has compact support in $H \cap B_r$, because $u$ is continuous and $u = 0$ on $\partial H$. So it is a test function, and the proof of @lem:edg-caccioppoli gives @eq:edg-levels with $N = 0$. For $k = 0$ let $k \to 0$. If $M(r) > 0$, then $\frac{w}{M(r)}$ is at most $1$ in $B_r$ and $0$ in half of $B_{r/2}$. @lem:edg-oscillation with $\theta = \frac12$ gives the claim.
+*Part 1.* Let $w = u$ in $H$ and $w = 0$ elsewhere. For $k > 0$ and $\zeta \in C_c^\infty(B_r)$ the function $\zeta^2 (u - k)_+$ has compact support in $H \cap B_r$, because $u$ is continuous and $u = 0$ on $\partial H$. So it is a test function, and the proof of @lem:edg-caccioppoli gives @eq:edg-levels with $N = 0$. For $k = 0$ let $k \to 0$. This also shows $w_+ \in H^1(B_\rho)$ for each $\rho < r$. If $M(r) > 0$, then $\frac{w}{M(r)}$ is at most $1$ in $B_r$ and $0$ in half of $B_{r/2}$. @lem:edg-oscillation with $\theta = \frac12$ gives the claim.
 
 *Part 2.* If $M(1) = 0$, then $u = 0$ in $H$ by @thm:edg-harnack. Otherwise let $(1 - \eta)^{-1} = 4^\gamma$. For $4^j \le r < 4^{j+1}$ we get $M(r) \ge M(4^j) \ge 4^{j\gamma} M(1) \ge 4^{-\gamma} M(1) \, r^\gamma$. So a positive solution that is $0$ on $\partial H$ cannot be bounded.
 
@@ -204,8 +204,8 @@ For $40$ patterns of each size, with $4 \times 4$ cells in each grain, the progr
 
 | $m$ | $16$ | $32$ | $64$ |
 | --- | --- | --- | --- |
-| mean | $1.959$ | $1.971$ | $MEAN64$ |
-| spread | $0.099$ | $0.038$ | $SPREAD64$ |
+| mean | $1.959$ | $1.971$ | $1.969$ |
+| spread | $0.099$ | $0.038$ | $0.019$ |
 
 Other coins give other digits. With $40$ patterns the spread itself has an error of about $11$ percent. The mean hardly depends on $m$, and the spread falls about like $\frac1m$. The reason is that $\bar A_{11}$ is a mean over $m^2$ grains, and grains far away from each other are almost independent. The variance of such a mean is of the order $m^{-2}$, and the spread is its square root.
 
