@@ -36,7 +36,7 @@ Take a binary tree in which the root has two children, each vertex above the las
 :::
 
 ::: exercise exr:mixt-cliques {level=2}
-Join two complete graphs with $n \ge 2$ vertices each by one edge. Show that the lazy walk has $\Phi_* = \frac{1}{2(n^2 - n + 1)}$. Treat a set that splits a clique apart from the others.
+Join two complete graphs with $n \ge 2$ vertices each by one edge. Show that the lazy walk has $\Phi_* = \frac{1}{2(n^2 - n + 1)}$. Treat the sets that split a clique separately.
 :::
 
 ::: exercise exr:mixt-depth {level=2}
@@ -90,7 +90,7 @@ Prove the formula of @prop:mixt-bayer-diaconis for the probability of an order. 
 3. How does $e$ show in the number of rising sequences of the inverse permutation? Finish the proof.
 :::
 
-::: exercise exr:mixt-cheeger-sharp {level=4 source=lawlersokal1988}
+::: exercise exr:mixt-cheeger-sharp {level=4 source=levin2017}
 Let $P$ be irreducible and reversible.
 
 1. Read the proof of @thm:mixt-cheeger again and get the sharper bound $\gamma \ge 1 - \sqrt{1 - \Phi_*^2}$.

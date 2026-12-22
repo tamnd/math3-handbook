@@ -274,9 +274,10 @@ func TopToRandomTV(n, t int) float64 {
 }
 
 // region gap
-// Gap estimates the spectral gap 1 - lambda_2 of an irreducible reversible chain P with the stationary law pi. It
-// runs the power method on (I + A)/2, where A(x, y) = sqrt(pi(x)/pi(y)) P(x, y) is symmetric, and keeps the vector
-// orthogonal to the eigenvector sqrt(pi) of the eigenvalue 1. The estimate is never below the gap, up to rounding.
+// Gap estimates the spectral gap 1 - lambda_2 of an irreducible reversible chain P with the stationary law pi and
+// lambda_2 > -1. It runs the power method on (I + A)/2, where A(x, y) = sqrt(pi(x)/pi(y)) P(x, y) is symmetric, and
+// keeps the vector orthogonal to the eigenvector sqrt(pi) of the eigenvalue 1. The estimate is never below the gap,
+// up to rounding. Only the chain that always jumps between two states has lambda_2 = -1.
 func Gap(P Matrix, pi []float64, steps int, rng *rand.Rand) float64 {
 	n := len(P)
 	v, w := make([]float64, n), make([]float64, n)

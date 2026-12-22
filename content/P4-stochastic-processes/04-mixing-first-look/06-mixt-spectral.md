@@ -105,9 +105,10 @@ For the cycle the lower bound is close to the truth, because few eigenvalues are
 The function applies the matrix $\frac12 (I + A)$ again and again to a random vector, with $A$ of @eq:mixt-symmetrized, and removes the part along the eigenvector $\sqrt \pi$ of the eigenvalue 1. The eigenvalues of $\frac12 (I + A)$ are not negative, so the vector turns to the eigenvector of $\lambda_2$ and not to that of $\lambda_N$. The estimate of $\lambda_2$ is a [[rayleigh-quotient|Rayleigh quotient]] of $A$ on the complement of $\sqrt \pi$, so it is never above $\lambda_2$.
 
 ```go file=examples/P4/mixing/mixing.go region=gap
-// Gap estimates the spectral gap 1 - lambda_2 of an irreducible reversible chain P with the stationary law pi. It
-// runs the power method on (I + A)/2, where A(x, y) = sqrt(pi(x)/pi(y)) P(x, y) is symmetric, and keeps the vector
-// orthogonal to the eigenvector sqrt(pi) of the eigenvalue 1. The estimate is never below the gap, up to rounding.
+// Gap estimates the spectral gap 1 - lambda_2 of an irreducible reversible chain P with the stationary law pi and
+// lambda_2 > -1. It runs the power method on (I + A)/2, where A(x, y) = sqrt(pi(x)/pi(y)) P(x, y) is symmetric, and
+// keeps the vector orthogonal to the eigenvector sqrt(pi) of the eigenvalue 1. The estimate is never below the gap,
+// up to rounding. Only the chain that always jumps between two states has lambda_2 = -1.
 func Gap(P Matrix, pi []float64, steps int, rng *rand.Rand) float64 {
     n := len(P)
     v, w := make([]float64, n), make([]float64, n)

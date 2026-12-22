@@ -60,7 +60,7 @@ For $n \ge 4$ also $t_{\mathrm{mix}}(\frac14) > n \log n - 2.4 \, n$.
 ::: proof
 Plan: show that the cards below $B$ are in uniform order at each time, given the history of the place of $B$. For the lower bound, look at the last four cards.
 
-*A strong stationary time.* Let $K_t$ be the number of cards below $B$ at the time $t$, up to the time when $B$ is on the top. Then $K_0 = 0$, and $K$ goes up by 1 or stays. We claim that for each $t$ before $\tau$, given $K_0, \ldots, K_t$ and given the set of cards below $B$, all $K_t!$ orders of these cards are equally likely. This holds at $t = 0$. In one step the top card is put above or below $B$. If it is put above, then nothing below $B$ changes. If it is put below, with $K_t = k$, then it takes each of the $k + 1$ places below $B$ with the same probability, whatever the order of the $k$ cards is. So the $(k + 1)!$ orders are equally likely.
+*A strong stationary time.* Let $K_t$ be the number of cards below $B$ at the time $t$, up to the time when $B$ is on the top. Then $K_0 = 0$, and $K$ goes up by 1 or stays. We claim that for each $t$ before $\tau$, given $K_0, \ldots, K_t$ and given the cards above $B$ in their order, all $K_t!$ orders of the cards below $B$ are equally likely. This holds at $t = 0$. In one step the top card is put above or below $B$. If it is put above, then nothing below $B$ changes. If it is put below, with $K_t = k$, then it takes each of the $k + 1$ places below $B$ with the same probability, whatever the order of the $k$ cards is. So the $(k + 1)!$ orders are equally likely.
 
 When $B$ is on the top, $K = n - 1$, and the other $n - 1$ cards are in uniform order, given the time. In the next step $B$ is put at a uniform place, independently of the past. So at the time $\tau$ all $n!$ orders are equally likely, given $\tau$. This is @eq:mixt-sst, with the filtration of the chain itself.
 
@@ -71,7 +71,7 @@ $$ \mathbb{E}[\sigma] = \sum_{j = 4}^{n - 1} \frac nj \ge n \log \frac n4 , \qqu
 Let $t \le n \log n - 2.4 n$. Since $\log 4 < 1.4$, the mean of $\sigma$ is larger than $t + n$. By Chebyshev's inequality $\mathbb{P}(\sigma < t) \le \frac13$. So $d(t) \ge 1 - \frac13 - \frac1{24} = \frac58 > \frac14$.
 :::
 
-So the shuffle needs about $n \log n$ steps, up to an error of order $n$ (@fig:mixt-top-to-random). For $n = 52$ the bounds are $80 < t_{\mathrm{mix}}(\frac14) \le 278$. @exr:mixt-random-to-top finds the exact distance, and with it the exact value 179. A player who moves one card at a time needs 179 moves for the distance that the riffle reaches with 8 shuffles.
+So the shuffle needs about $n \log n$ steps, up to an error of order $n$ (@fig:mixt-top-to-random). For $n = 52$ the bounds are $80 < t_{\mathrm{mix}}(\frac14) \le 278$. @exr:mixt-random-to-top finds the exact distance, and with it the exact value 179. A player who moves one card at a time needs 179 moves to bring the distance to $\frac14$ or less, and the riffle needs 8 shuffles.
 
 ::: figure fig:mixt-top-to-random {fig=p4-mixt-top-to-random width=1.0}
 A simulated top-to-random shuffle of 8 cards. The columns are the times, with the top of the deck at the top. The card 8, in dark blue, starts at the bottom. The cards below it, in light blue, are in uniform order at each time. The card 8 is on the top at the time 22, so $\tau = 23$.

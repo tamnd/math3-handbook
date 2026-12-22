@@ -31,7 +31,7 @@ The proposition needs one good set, not the best one. It is the usual way to pro
 ::: example ex:mixt-dumbbell (Two cliques and an edge)
 Join two complete graphs with 8 vertices each by one edge, and take the lazy walk (@fig:mixt-dumbbell). The graph has 57 edges, so the degrees add up to 114, and $\pi(x) = \deg(x)/114$. For each edge between $x$ and $y$ the flow from $x$ to $y$ is $\frac{1}{2 \cdot 114}$. Let $A$ be one of the cliques. Then $\pi(A) = \frac12$, one edge leaves $A$, and
 $$ \Phi(A) = \frac{1/228}{1/2} = \frac{1}{114} . $$
-@exr:mixt-cliques shows that no set is better, so $\Phi_* = \frac{1}{114}$. The proposition gives $t_{\mathrm{mix}}(\frac14) \ge 28.5$, and the true value is 50. The complete graph on 16 vertices has nearly the same number of states, and its lazy walk has $t_{\mathrm{mix}}(\frac14) = 2$.
+@exr:mixt-cliques shows that no set is better, so $\Phi_* = \frac{1}{114}$. The proposition gives $t_{\mathrm{mix}}(\frac14) \ge 28.5$, and the true value is 50. The complete graph on 16 vertices has the same number of states, and its lazy walk has $t_{\mathrm{mix}}(\frac14) = 2$.
 :::
 
 ::: figure fig:mixt-dumbbell {fig=p4-mixt-dumbbell width=1.0}

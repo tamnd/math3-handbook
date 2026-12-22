@@ -46,7 +46,7 @@ $$ t_{\mathrm{mix}}(2^{-k}) \le k \, t_{\mathrm{mix}}(\tfrac14) \qquad (k \ge 1)
 Indeed, for $t = t_{\mathrm{mix}}(\frac14)$ we have $\bar d(t) \le 2 d(t) \le \frac12$. So $d(kt) \le \bar d(kt) \le 2^{-k}$ by @prop:mixt-submultiplicative.
 
 ::: example ex:mixt-cycle-distance (The cycle of 20 states)
-A walk on the cycle $\mathbb{Z}_{20}$ stays with probability $\frac12$ and steps to each of the two neighbours with probability $\frac14$. Its stationary law is uniform. The powers of the $20 \times 20$ matrix give $d(10) \approx 0.535$, $d(37) \approx 0.255$ and $d(38) \approx 0.248$. So $t_{\mathrm{mix}}(\frac14) = 38$ (@fig:mixt-distance). The second distance has $\bar d(20) \approx 0.765$ and $\bar d(40) \approx 0.469$, and $\bar d(20)^2 \approx 0.586$ is a valid but not sharp bound for $\bar d(40)$. By @eq:mixt-levels, $t_{\mathrm{mix}}(\frac1{128}) \le 7 \cdot 38 = 266$. The true value at the larger level $0.01$ is 168.
+A walk on the cycle $\mathbb{Z}_{20}$ stays with probability $\frac12$ and steps to each of the two neighbours with probability $\frac14$. Its stationary law is uniform. The powers of the $20 \times 20$ matrix give $d(10) \approx 0.535$, $d(37) \approx 0.255$ and $d(38) \approx 0.248$. So $t_{\mathrm{mix}}(\frac14) = 38$ (@fig:mixt-distance). The second distance has $\bar d(20) \approx 0.765$ and $\bar d(40) \approx 0.469$, and $\bar d(20)^2 \approx 0.586$ is a valid but not sharp bound for $\bar d(40)$. By @eq:mixt-levels, $t_{\mathrm{mix}}(\frac1{128}) \le 7 \cdot 38 = 266$. The true value is 178.
 :::
 
 ::: figure fig:mixt-distance {fig=p4-mixt-distance width=1.0 panels=2}

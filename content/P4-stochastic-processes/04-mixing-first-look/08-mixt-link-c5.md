@@ -8,7 +8,7 @@ This section compares the conductance of a chain with the conductance of vertex 
 
 C5 Chapter 9 looks for groups in data. It joins similar points by edges with weights $w_{ij} \ge 0$ and cuts the graph where few edges cross. For a set $S$ of vertices it defines the [[conductance]] (@def:spc-conductance)
 $$ \varphi(S) = \frac{w(S, \bar S)}{\min(\operatorname{vol} S, \operatorname{vol} \bar S)} , \qquad \varphi(G) = \min_S \varphi(S) , $$
-where $\operatorname{vol} S$ is the sum of the degrees $d_i = \sum_j w_{ij}$ in $S$. The random walk on the graph steps from $i$ to $j$ with probability $w_{ij}/d_i$. It is reversible, with $\pi(i) = d_i/\operatorname{vol} V$. So $\pi(i) P(i, j) = w_{ij}/\operatorname{vol} V$, and for each set
+where $\operatorname{vol} S$ is the sum of the degrees $d_i = \sum_j w_{ij}$ in $S$. Let the graph be connected, with at least two vertices. The random walk on the graph steps from $i$ to $j$ with probability $w_{ij}/d_i$. It is reversible, with $\pi(i) = d_i/\operatorname{vol} V$. So $\pi(i) P(i, j) = w_{ij}/\operatorname{vol} V$, and for each set
 $$ Q(S, \bar S) = \frac{w(S, \bar S)}{\operatorname{vol} V} , \qquad \frac{Q(S, \bar S)}{\min(\pi(S), \pi(\bar S))} = \varphi(S) . $$
 Of the two sets $S$ and $\bar S$ one has at most half of the mass, and the flow is the same in both directions. So the minimum over the sets of mass at most $\frac12$ is the minimum over all sets, and $\Phi_* = \varphi(G)$ for this walk.
 

@@ -218,6 +218,7 @@ func TestCycle(t *testing.T) {
 	near(t, "dbar(20)^2", dbar[20]*dbar[20], 0.586, 0.0005)
 	same(t, "t_mix(1/4)", MixingTime(d, 0.25), 38)
 	same(t, "t_mix(0.01)", MixingTime(d, 0.01), 168)
+	same(t, "t_mix(1/128)", MixingTime(d, 1.0/128), 178)
 	for n, w := range map[int]int{10: 10, 20: 38, 40: 152, 80: 608} {
 		P, pi := LazyCycle(n)
 		same(t, "t_mix of the cycle", MixingTime(DistanceFrom(P, pi, 0, 1000), 0.25), w)

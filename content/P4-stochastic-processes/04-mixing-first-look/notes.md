@@ -14,7 +14,7 @@ The next chapters of this volume leave finite sets and discrete time. The chapte
 
 ## Further reading
 
-David Levin, Yuval Peres and Elizabeth Wilmer (2017) wrote the standard textbook on the subject, with many more chains [@levin2017]. The paper of Aldous and Diaconis (1986) is written for a wide audience [@aldousdiaconis1986].
+David Levin, Yuval Peres and Elizabeth Wilmer (2017) wrote the standard textbook on the subject, with many more chains [@levin2017]. The paper of Aldous and Diaconis (1986) appeared in the American Mathematical Monthly [@aldousdiaconis1986].
 
 ## Lean
 
