@@ -46,7 +46,7 @@ $$ \Delta = -b_2^2b_8 - 8b_4^3 - 27b_6^2 + 9b_2b_4b_6 . $$ {#eq:glaw-delta}
 $$ 4b_8 = b_2b_6 - b_4^2 , \qquad 1728\Delta = c_4^3 - c_6^2 . $$ {#eq:glaw-identities}
 Các đại lượng $b_i$ và $c_i$ có trọng số $i$, và $\Delta$ có trọng số 12. Với dạng rút gọn $[0, 0, 0, a, b]$, ta tìm được $c_4 = -48a$, $c_6 = -864b$ và $\Delta = -16(4a^3 + 27b^2)$.
 
-Khi đặc số khác 2, viết @eq:glaw-square thành $\eta^2 = 4f(x)$ với $f$ đơn khởi. Khai triển trực tiếp cho $\Delta = 16 \operatorname{disc}(f)$, trong đó $\operatorname{disc}(f)$ là [[polynomial-discriminant|biệt thức của đa thức]] (@def:cgal-discriminant).
+Khi đặc số khác 2, viết @eq:glaw-square thành $\eta^2 = 4f(x)$ với $f$ monic. Khai triển trực tiếp cho $\Delta = 16 \operatorname{disc}(f)$, trong đó $\operatorname{disc}(f)$ là [[polynomial-discriminant|biệt thức của đa thức]] (@def:cgal-discriminant).
 
 Các đường cong xuyên suốt của tập sách này có các giá trị sau.
 

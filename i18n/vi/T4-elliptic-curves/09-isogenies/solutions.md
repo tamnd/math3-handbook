@@ -43,7 +43,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:isog-deg-three
-Chương 3 chỉ phát biểu $x([3]P) = (x\psi_3^2 - \psi_2\psi_4)/\psi_3^2$ trong đặc số 0 (@prop:tors-division-recursion). Công thức này đúng trong mọi đặc số khác 2, với tử số và mẫu số nguyên tố cùng nhau [@washington2008, Section 3.2]. Theo phần 1 của mệnh đề đó, $\psi_3^2$ có số hạng cao nhất $9x^8$. Ngoài ra $\psi_2\psi_4 = 8y^2(x^6 + \dots) = 8x^9 + \dots$, nên tử số có số hạng cao nhất $x^9$, và $\deg[3] = 9$. Với $p \neq 3$, $c_{[3]} = 3 \neq 0$, nên $[3]$ tách được và $\#E[3] = 9$ theo @thm:isog-kernel-degree. 8 điểm cấp 3 có $y \neq 0$, vì chúng không có cấp 2. Chúng tạo thành 4 cặp $\pm P$, mỗi cặp ứng với một nghiệm của $\psi_3$, nên $\psi_3$ có 4 nghiệm phân biệt.
+Chương 3 chỉ phát biểu $x([3]P) = (x\psi_3^2 - \psi_2\psi_4)/\psi_3^2$ trong đặc số 0 (@prop:tors-division-recursion). Công thức này đúng trong mọi đặc số khác 2, với tử số và mẫu số nguyên tố cùng nhau [@washington2008, Section 3.2]. Theo phần 1 của mệnh đề đó, $\psi_3^2$ có hạng tử cao nhất $9x^8$. Ngoài ra $\psi_2\psi_4 = 8y^2(x^6 + \dots) = 8x^9 + \dots$, nên tử số có hạng tử cao nhất $x^9$, và $\deg[3] = 9$. Với $p \neq 3$, $c_{[3]} = 3 \neq 0$, nên $[3]$ tách được và $\#E[3] = 9$ theo @thm:isog-kernel-degree. 8 điểm cấp 3 có $y \neq 0$, vì chúng không có cấp 2. Chúng tạo thành 4 cặp $\pm P$, mỗi cặp ứng với một nghiệm của $\psi_3$, nên $\psi_3$ có 4 nghiệm phân biệt.
 :::
 
 ::: solution exr:isog-negation

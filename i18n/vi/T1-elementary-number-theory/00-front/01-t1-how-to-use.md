@@ -26,7 +26,7 @@ Học xong cuốn sách, bạn có thể:
 - nói được những số nào là tổng của hai bình phương và theo bao nhiêu cách, và chứng minh rằng mọi số nguyên dương là tổng của bốn bình phương;
 - tính liên phân số và các phân số hội tụ của nó, và dùng chúng cho xấp xỉ tốt nhất và cho phương trình Pell;
 - giải phương trình Diophantus bằng phân tích thành nhân tử, bằng đồng dư và bằng phương pháp xuống thang vô hạn;
-- chứng minh các chặn Chebyshev cho số các số nguyên tố không vượt quá $x$, và định đề Bertrand;
+- chứng minh các cận Chebyshev cho số các số nguyên tố không vượt quá $x$, và định đề Bertrand;
 - kiểm tra tính nguyên tố của một số nguyên có hàng trăm chữ số, phân tích các số nhỏ ra thừa số, và giải thích vì sao RSA hoạt động và điều gì có thể phá được nó;
 - dùng cấp, bổ đề nâng lũy thừa, bước nhảy Vi-ét và định lý Zsigmondy cho các bài toán olympic.
 
@@ -64,7 +64,7 @@ Cuốn sách viết $\mathbb{Z}/n\mathbb{Z}$ cho các số nguyên modulo $n$, v
 
 ## Sáu phần
 
-Phần I, Chương 1 và 2, nghiên cứu các số nguyên modulo $n$: phương trình đồng dư bậc nhất và phương trình đồng dư đa thức, các phần tử khả nghịch, định lý phần dư Trung Hoa nhìn như một ánh xạ, và phép nâng lên lũy thừa của số nguyên tố. Sau đó phần này nghiên cứu cấp của các phần tử khả nghịch và căn nguyên thủy. Phần II, Chương 3 và 4, hỏi những số nào là bình phương modulo một số nguyên tố. Phần này định nghĩa ký hiệu Legendre và chứng minh luật thuận nghịch bậc hai, cột mốc của cuốn sách, theo hai cách. Phần III, Chương 5 và 6, nghiên cứu các hàm như số các ước và tổng các ước của $n$, cùng tích chập Dirichlet và công thức nghịch đảo Möbius. Sau đó phần này quyết định những số nào là tổng của hai và của bốn bình phương. Phần IV, Chương 7 đến 9, xấp xỉ các số thực bằng phân số nhờ liên phân số, dùng liên phân số để giải phương trình Pell, và giải các phương trình Diophantus khác bằng phân tích thành nhân tử, đồng dư và phương pháp xuống thang. Phần V, Chương 10 và 11, đếm số nguyên tố bằng các chặn Chebyshev và định đề Bertrand, nhìn sơ qua số nguyên tố trong cấp số cộng, và kiểm tra tính nguyên tố của các số và phân tích chúng ra thừa số. Phần VI, Chương 12, tập hợp các phương pháp của cuốn sách mà các bài toán olympic dùng đến.
+Phần I, Chương 1 và 2, nghiên cứu các số nguyên modulo $n$: phương trình đồng dư bậc nhất và phương trình đồng dư đa thức, các phần tử khả nghịch, định lý phần dư Trung Hoa nhìn như một ánh xạ, và phép nâng lên lũy thừa của số nguyên tố. Sau đó phần này nghiên cứu cấp của các phần tử khả nghịch và căn nguyên thủy. Phần II, Chương 3 và 4, hỏi những số nào là bình phương modulo một số nguyên tố. Phần này định nghĩa ký hiệu Legendre và chứng minh luật thuận nghịch bậc hai, cột mốc của cuốn sách, theo hai cách. Phần III, Chương 5 và 6, nghiên cứu các hàm như số các ước và tổng các ước của $n$, cùng tích chập Dirichlet và công thức nghịch đảo Möbius. Sau đó phần này quyết định những số nào là tổng của hai và của bốn bình phương. Phần IV, Chương 7 đến 9, xấp xỉ các số thực bằng phân số nhờ liên phân số, dùng liên phân số để giải phương trình Pell, và giải các phương trình Diophantus khác bằng phân tích thành nhân tử, đồng dư và phương pháp xuống thang. Phần V, Chương 10 và 11, đếm số nguyên tố bằng các cận Chebyshev và định đề Bertrand, nhìn sơ qua số nguyên tố trong cấp số cộng, và kiểm tra tính nguyên tố của các số và phân tích chúng ra thừa số. Phần VI, Chương 12, tập hợp các phương pháp của cuốn sách mà các bài toán olympic dùng đến.
 
 ## Các lộ trình đọc
 

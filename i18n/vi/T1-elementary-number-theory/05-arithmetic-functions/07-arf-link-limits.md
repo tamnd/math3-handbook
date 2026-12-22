@@ -10,7 +10,7 @@ Mục này phát biểu lại các ước lượng của @sec:arf-averages dư�
 
 ## Cấp trung bình {#sec:arf-limits link=N1}
 
-Các chặn của @sec:arf-averages đúng với mọi $x \geq 1$, và chúng cho ngay các [[limit-of-sequence|giới hạn]]. Chia @thm:arf-divisor-sum cho $x \log x$: thương $D(x)/(x \log x)$ cách 1 không quá $1/\log x$, nên
+Các cận của @sec:arf-averages đúng với mọi $x \geq 1$, và chúng cho ngay các [[limit-of-sequence|giới hạn]]. Chia @thm:arf-divisor-sum cho $x \log x$: thương $D(x)/(x \log x)$ cách 1 không quá $1/\log x$, nên
 $$
 \lim_{x \to \infty} \frac{1}{x \log x} \sum_{n \leq x} \tau(n) = 1 .
 $$
@@ -24,4 +24,4 @@ Chứng minh của @lem:arf-harmonic chính là tiêu chuẩn tích phân cho [[
 $$
 \lim_{x \to \infty} \Big( \frac{D(x)}{x} - \log x \Big) = 2\gamma - 1 ,
 $$
-giới hạn mà @fig:arf-tau-average tiến tới. Theo ký hiệu của D1 và N1, các kết quả này được viết thành $D(x) = x \log x + O(x)$, rồi $D(x) = x \log x + (2\gamma - 1)x + O(\sqrt{x})$, và $\Phi(x) = 3x^2/\pi^2 + O(x \log x)$. Các chặn của chương này cho các hằng số trong $O$ một cách tường minh.
+giới hạn mà @fig:arf-tau-average tiến tới. Theo ký hiệu của D1 và N1, các kết quả này được viết thành $D(x) = x \log x + O(x)$, rồi $D(x) = x \log x + (2\gamma - 1)x + O(\sqrt{x})$, và $\Phi(x) = 3x^2/\pi^2 + O(x \log x)$. Các cận của chương này cho các hằng số trong $O$ một cách tường minh.

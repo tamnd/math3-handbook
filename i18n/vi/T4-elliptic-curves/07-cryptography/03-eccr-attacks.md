@@ -1,5 +1,5 @@
 ---
-title: Các tấn công vào logarit rời rạc
+title: Các tấn công vào lôgarit rời rạc
 source: content/T4-elliptic-curves/07-cryptography/03-eccr-attacks.md
 source_hash: "187f5c45"
 translator: agent
@@ -28,7 +28,7 @@ Bước đi rho của @ex:eccr-rho, xuất phát từ $R_0 = G$. Phần đuôi c
 
 Phần đuôi và vòng lặp dài bao nhiêu? Với một bước đi cho bởi một ánh xạ ngẫu nhiên, câu trả lời là khoảng $\sqrt{n}$.
 
-::: theorem thm:eccr-rho-bound (Độ dài của một bước đi ngẫu nhiên)
+::: theorem thm:eccr-rho-bound (Độ dài của một bước ngẫu nhiên)
 Cho $S$ là một tập có $n$ phần tử và $x_0 \in S$. Chọn một ánh xạ $f : S \to S$ một cách ngẫu nhiên đều trong số tất cả $n^n$ ánh xạ, và cho $T$ là số các số hạng phân biệt của $x_0, f(x_0), f(f(x_0)), \dots$. Khi đó
 $$ \mathbb{E}[T] = \sum_{k=1}^{n} \prod_{i=1}^{k-1} \left(1 - \frac{i}{n}\right) = \sqrt{\frac{\pi n}{2}} + O(1) . $$
 :::
@@ -42,7 +42,7 @@ Nếu $n$ có các ước nguyên tố nhỏ, bài toán tách thành các bài 
 ::: proposition prop:eccr-pohlig-hellman (Phép quy về của Pohlig-Hellman)
 Cho $G$ có cấp $n$, cho $Q = kG$, và cho $q^e$ là lũy thừa đúng của một số nguyên tố $q$ chia hết $n$. Viết $k \equiv k_0 + k_1q + \dots + k_{e-1}q^{e-1} \pmod{q^e}$ với $0 \leq k_j < q$, và đặt $H = (n/q)G$. Khi đó $H$ có cấp $q$, và với $j = 0, 1, \dots, e - 1$,
 $$ \frac{n}{q^{j+1}} \left( Q - (k_0 + k_1q + \dots + k_{j-1}q^{j-1})G \right) = k_jH . $$
-Vậy $k \bmod q^e$ suy ra từ $e$ bài toán logarit rời rạc trong $\langle H \rangle$, và $k \bmod n$ suy ra từ các số dư này với mọi $q \mid n$ theo định lý phần dư Trung Hoa.
+Vậy $k \bmod q^e$ suy ra từ $e$ bài toán lôgarit rời rạc trong $\langle H \rangle$, và $k \bmod n$ suy ra từ các số dư này với mọi $q \mid n$ theo định lý phần dư Trung Hoa.
 :::
 
 Chứng minh là @exr:eccr-pohlig-proof. Với các bước nhỏ và bước lớn trong mỗi nhóm con, chi phí là khoảng $\sum e_i (\log_2 n + 2\sqrt{q_i})$ phép toán, lấy trên các lũy thừa nguyên tố $q_i^{e_i}$ của $n$. Bài toán chỉ khó ngang với ước nguyên tố lớn nhất của $n$, nên trong thực tế $n$ là số nguyên tố.
@@ -59,14 +59,14 @@ Trên đường cong của @ex:eccr-f101, lấy $Q = (6, 83)$. Ở đây $105 = 
 
 ## Các đường cong đặc biệt và cỡ khóa
 
-Có hai loại đường cong chịu những tấn công nhanh hơn. Một ánh xạ song tuyến tính, cặp ghép Weil, gửi $\langle G \rangle$ vào nhóm nhân của $\mathbb{F}_{q^r}$, trong đó, với $n$ nguyên tố cùng nhau với $q$, $r$ là số nguyên nhỏ nhất sao cho $n \mid q^r - 1$. Khi $r$ nhỏ, các phương pháp sàng trong $\mathbb{F}_{q^r}^\times$ giải được bài toán; đây là tấn công MOV. Một đường cong siêu kỳ dị trên $\mathbb{F}_p$ với $p \geq 5$ có $p + 1$ điểm (@sec:ecff-supersingular), nên $n \mid p^2 - 1$ và $r \leq 2$. Một đường cong trên $\mathbb{F}_p$ có đúng $p$ điểm được gọi là dị thường, và một phép nâng $p$-adic giải các bài toán logarit rời rạc của nó trong thời gian đa thức. Chẳng hạn, $y^2 = x^3 + x + 1$ có đúng 97 điểm trên $\mathbb{F}_{97}$. Cả hai tấn công đều có trong [@washington2008, Chapter 5], và các đường cong tiêu chuẩn tránh cả hai trường hợp này.
+Có hai loại đường cong chịu những tấn công nhanh hơn. Một ánh xạ song tuyến tính, cặp ghép Weil, gửi $\langle G \rangle$ vào nhóm nhân của $\mathbb{F}_{q^r}$, trong đó, với $n$ nguyên tố cùng nhau với $q$, $r$ là số nguyên nhỏ nhất sao cho $n \mid q^r - 1$. Khi $r$ nhỏ, các phương pháp sàng trong $\mathbb{F}_{q^r}^\times$ giải được bài toán; đây là tấn công MOV. Một đường cong siêu kỳ dị trên $\mathbb{F}_p$ với $p \geq 5$ có $p + 1$ điểm (@sec:ecff-supersingular), nên $n \mid p^2 - 1$ và $r \leq 2$. Một đường cong trên $\mathbb{F}_p$ có đúng $p$ điểm được gọi là dị thường, và một phép nâng $p$-adic giải các bài toán lôgarit rời rạc của nó trong thời gian đa thức. Chẳng hạn, $y^2 = x^3 + x + 1$ có đúng 97 điểm trên $\mathbb{F}_{97}$. Cả hai tấn công đều có trong [@washington2008, Chapter 5], và các đường cong tiêu chuẩn tránh cả hai trường hợp này.
 
-Với nhóm nhân của một trường hữu hạn, phương pháp tính chỉ số ghép các số [[smooth-number|trơn]] thành các logarit rời rạc trong thời gian dưới mũ. Với một đường cong tổng quát trên $\mathbb{F}_p$, chưa có phương pháp nào như vậy được biết [@miller1986]. Vậy các tấn công tốt nhất vào một nhóm đường cong cấp nguyên tố $n$ cần khoảng $\sqrt{n}$ bước, và một đường cong 256 bit cho $2^{128}$ bước.
+Với nhóm nhân của một trường hữu hạn, phương pháp tính chỉ số ghép các số [[smooth-number|trơn]] thành các lôgarit rời rạc trong thời gian dưới mũ. Với một đường cong tổng quát trên $\mathbb{F}_p$, chưa có phương pháp nào như vậy được biết [@miller1986]. Vậy các tấn công tốt nhất vào một nhóm đường cong cấp nguyên tố $n$ cần khoảng $\sqrt{n}$ bước, và một đường cong 256 bit cho $2^{128}$ bước.
 
 RSA (@prop:pc-rsa-correct) bị phá bằng cách phân tích $n$ ra thừa số, và sàng trường số phân tích thừa số trong thời gian dưới mũ. Vậy để có cùng khối lượng công việc, một môđun RSA phải dài hơn nhiều so với một đường cong. @fig:eccr-key-sizes so sánh các cỡ khóa trong bảng của NIST.
 
 ::: figure fig:eccr-key-sizes {fig=t4-eccr-key-sizes width=0.9}
-Cỡ khóa tính bằng bit cho cùng một độ an toàn, trên thang logarit [@barker2020]. Các mức an toàn là 80, 112, 128, 192 và 256 bit. Với các mức đó, một môđun RSA cần 1024, 2048, 3072, 7680 và 15360 bit. Một nhóm đường cong cần ít nhất 160, 224, 256, 384 và 512 bit. Cỡ của đường cong gấp đôi mức an toàn, do rho cần $\sqrt{n}$ bước.
+Cỡ khóa tính bằng bit cho cùng một độ an toàn, trên thang lôgarit [@barker2020]. Các mức an toàn là 80, 112, 128, 192 và 256 bit. Với các mức đó, một môđun RSA cần 1024, 2048, 3072, 7680 và 15360 bit. Một nhóm đường cong cần ít nhất 160, 224, 256, 384 và 512 bit. Cỡ của đường cong gấp đôi mức an toàn, do rho cần $\sqrt{n}$ bước.
 :::
 
 ## Chọn một đường cong
@@ -78,10 +78,10 @@ Các tấn công cho ta một danh sách phép kiểm tra cho một đường co
 3. Đòi hỏi $\#E(\mathbb{F}_p) \neq p$, để chống tấn công vào đường cong dị thường.
 4. Lấy $G = hR$ với một điểm $R$, và thử một $R$ khác nếu $G = O$. Khi đó $G$ có cấp $n$, vì $n$ là số nguyên tố.
 
-Đường cong của @ex:eccr-f101 không qua được phép kiểm tra thứ nhất. Cấp $105 = 3 \cdot 5 \cdot 7$ của nó không có ước nguyên tố lớn, và @ex:eccr-pohlig giải các logarit của nó qua ba bài toán nhỏ. P-256 có đối thừa số 1, và Curve25519 có đối thừa số 8 (@sec:eccr-ecdsa).
+Đường cong của @ex:eccr-f101 không qua được phép kiểm tra thứ nhất. Cấp $105 = 3 \cdot 5 \cdot 7$ của nó không có ước nguyên tố lớn, và @ex:eccr-pohlig giải các lôgarit của nó qua ba bài toán nhỏ. P-256 có đối thừa số 1, và Curve25519 có đối thừa số 8 (@sec:eccr-ecdsa).
 
 ::: check chk:eccr-attacks
 1. Một nhóm đường cong có cấp nguyên tố $n \approx 2^{160}$. Phương pháp bước nhỏ bước lớn cần khoảng bao nhiêu phép toán nhóm và lưu bao nhiêu điểm?
-2. Chạy Pohlig-Hellman trên một nhóm cấp $2^{10} \cdot q$, với $q$ nguyên tố. Nó giải bao nhiêu bài toán logarit trong một nhóm cấp 2, và bao nhiêu trong một nhóm cấp $q$?
+2. Chạy Pohlig-Hellman trên một nhóm cấp $2^{10} \cdot q$, với $q$ nguyên tố. Nó giải bao nhiêu bài toán lôgarit trong một nhóm cấp 2, và bao nhiêu trong một nhóm cấp $q$?
 3. Vì sao một phép kiểm tra như $47G = Q$ kết thúc @ex:eccr-rho?
 :::

@@ -49,7 +49,7 @@ Hàm $\mu$ này là **hàm Möbius**. Nó bằng 0 trên các số có ước ch
 $$
 \Lambda(n) = \begin{cases} \log p & \text{if } n = p^k \text{ for a prime } p \text{ and some } k \geq 1, \\ 0 & \text{otherwise.} \end{cases}
 $$
-Ở đây $\log$ là lôgarit tự nhiên. Vậy $\Lambda(8) = \log 2$, $\Lambda(9) = \log 3$ và $\Lambda(12) = 0$. Tổng của $\Lambda(n)$ trên $n \leq x$ đo các số nguyên tố đến $x$, và Chương 10 dùng nó để chứng minh các chặn của Chebyshev.
+Ở đây $\log$ là lôgarit tự nhiên. Vậy $\Lambda(8) = \log 2$, $\Lambda(9) = \log 3$ và $\Lambda(12) = 0$. Tổng của $\Lambda(n)$ trên $n \leq x$ đo các số nguyên tố đến $x$, và Chương 10 dùng nó để chứng minh các cận của Chebyshev.
 
 Bảng sau liệt kê các hàm của mục này với $n \leq 12$.
 

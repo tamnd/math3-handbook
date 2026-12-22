@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Giờ đây bạn có thể cộng các điểm trên một đường cong bậc ba và chứng minh rằng chúng tạo thành một nhóm. Bạn có thể tìm các điểm có cấp hữu hạn của một đường cong trên $\mathbb{Q}$ và chứng minh định lý Mordell, và bạn có thể tính hạng bằng phương pháp xuống thang bậc 2. Bạn có thể đếm các điểm trên một trường hữu hạn, chứng minh chặn Hasse, và chạy các phương pháp mật mã và phương pháp phân tích thừa số dựng trên nó. Bạn có thể chuyển qua lại giữa các dàn trong $\mathbb{C}$ và các đường cong, tính các đẳng giống và cặp ghép Weil, và tìm các đường cong có phép nhân phức. Bạn đã gặp bài toán số đồng dư, giả thuyết Birch và Swinnerton-Dyer, và định lý modula đứng sau định lý lớn Fermat. Các kỹ năng này mở ra nhiều con đường.
+Giờ đây bạn có thể cộng các điểm trên một đường cong bậc ba và chứng minh rằng chúng tạo thành một nhóm. Bạn có thể tìm các điểm có cấp hữu hạn của một đường cong trên $\mathbb{Q}$ và chứng minh định lý Mordell, và bạn có thể tính hạng bằng phương pháp xuống thang bậc 2. Bạn có thể đếm các điểm trên một trường hữu hạn, chứng minh cận Hasse, và chạy các phương pháp mật mã và phương pháp phân tích thừa số dựng trên nó. Bạn có thể chuyển qua lại giữa các dàn trong $\mathbb{C}$ và các đường cong, tính các đẳng giống và cặp ghép Weil, và tìm các đường cong có phép nhân phức. Bạn đã gặp bài toán số đồng dư, giả thuyết Birch và Swinnerton-Dyer, và định lý modula đứng sau định lý lớn Fermat. Các kỹ năng này mở ra nhiều con đường.
 
 ## T16 Số học của đường cong eliptic
 

@@ -96,7 +96,7 @@ Bước 1 cho $W = 20$, $L = 82$ và $m = 7$. Bước 2 lưu $jP$ với $j = 0, 
 | 3 | 10 | kỳ dị | 5 | 5 | kỳ dị |
 | 4 | 8 | 8 | 3 | 3 | 8 |
 
-Chặn Hasse cho phép $|6 - N| \le 2\sqrt{5} \approx 4.47$, tức là $2 \le N \le 10$. Cả chín giá trị đều xuất hiện: 2 một lần, 3 hai lần, 4 ba lần, 5 hai lần, 6 bốn lần, 7 hai lần, 8 ba lần, 9 hai lần và 10 một lần. Điều này phù hợp với @thm:ecff-deuring.
+Cận Hasse cho phép $|6 - N| \le 2\sqrt{5} \approx 4.47$, tức là $2 \le N \le 10$. Cả chín giá trị đều xuất hiện: 2 một lần, 3 hai lần, 4 ba lần, 5 hai lần, 6 bốn lần, 7 hai lần, 8 ba lần, 9 hai lần và 10 một lần. Điều này phù hợp với @thm:ecff-deuring.
 :::
 
 ::: solution exr:ecff-37a-compute
@@ -110,7 +110,7 @@ Nửa đường tròn dự đoán khoảng $499, 866, 1054, 1163, 1213, 1213, 11
 
 (b) Theo (a), $Q(x, y) = qx^2 - axy + y^2$ là một bậc, nên $Q(r, s) \ge 0$ với các số nguyên $r$ và $s$. Với các số hữu tỉ $x = r/d$ và $y = s/d$, ta có $Q(x, y) = Q(r, s)/d^2 \ge 0$. Các số hữu tỉ trù mật trong các số thực và $Q$ liên tục, nên $Q \ge 0$ trên $\mathbb{R}^2$.
 
-(c) Với $y = 1$, đa thức $qx^2 - ax + 1$ không có hai nghiệm thực phân biệt, vì nó không bao giờ nhận giá trị âm. Vậy biệt thức $a^2 - 4q$ của nó nhiều nhất bằng 0, và đó chính là chặn Hasse.
+(c) Với $y = 1$, đa thức $qx^2 - ax + 1$ không có hai nghiệm thực phân biệt, vì nó không bao giờ nhận giá trị âm. Vậy biệt thức $a^2 - 4q$ của nó nhiều nhất bằng 0, và đó chính là cận Hasse.
 :::
 
 ::: solution exr:ecff-families
@@ -130,11 +130,11 @@ Theo @prop:ecff-x3-minus-x, $\#E(\mathbb{F}_p) = p + 1$. Viết $E(\mathbb{F}_p)
 ::: solution exr:ecff-supersingular-counts
 Với $p \ge 5$, một đường cong siêu kỳ dị có $a_p = 0$, như đã chỉ ra sau @def:ecff-supersingular. Vậy các nghiệm của $T^2 + p$ là $\alpha = i\sqrt{p}$ và $\bar{\alpha} = -i\sqrt{p}$. Với $n$ lẻ, $\bar{\alpha}^n = -\alpha^n$, nên $t_n = 0$ và $\#E(\mathbb{F}_{p^n}) = p^n + 1$. Với $n = 2k$ chẵn, $\alpha^n = \bar{\alpha}^n = (-p)^k$, nên
 $$ \#E(\mathbb{F}_{p^n}) = p^n + 1 - 2(-p)^{n/2} . $$
-Vết trên $\mathbb{F}_{p^n}$ là $t_n$, và chặn ở đó là $2p^{n/2}$. Với $n$ lẻ, $|t_n| = 0 < 2p^{n/2}$. Với $n$ chẵn, $|t_n| = 2p^{n/2}$, nên đẳng thức xảy ra.
+Vết trên $\mathbb{F}_{p^n}$ là $t_n$, và cận ở đó là $2p^{n/2}$. Với $n$ lẻ, $|t_n| = 0 < 2p^{n/2}$. Với $n$ chẵn, $|t_n| = 2p^{n/2}$, nên đẳng thức xảy ra.
 :::
 
 ::: solution exr:ecff-hasse1936
-(a) Theo @thm:ecff-extension-count, $\alpha^n + \beta^n = q^n + 1 - \#E(\mathbb{F}_{q^n})$, nên $|\alpha^n + \beta^n| \le Cq^{n/2}$. Chứng minh của @thm:ecff-extension-count chỉ dùng $\alpha + \beta = a$ và $\alpha\beta = q$, không dùng chặn Hasse. Do đó các số hạng của chuỗi bị chặn bởi $C(\sqrt{q}\,|T|)^n$, và chuỗi hội tụ khi $|T| < q^{-1/2}$, bằng cách so sánh với một chuỗi hình học.
+(a) Theo @thm:ecff-extension-count, $\alpha^n + \beta^n = q^n + 1 - \#E(\mathbb{F}_{q^n})$, nên $|\alpha^n + \beta^n| \le Cq^{n/2}$. Chứng minh của @thm:ecff-extension-count chỉ dùng $\alpha + \beta = a$ và $\alpha\beta = q$, không dùng cận Hasse. Do đó các số hạng của chuỗi bị chặn bởi $C(\sqrt{q}\,|T|)^n$, và chuỗi hội tụ khi $|T| < q^{-1/2}$, bằng cách so sánh với một chuỗi hình học.
 
 (b) Với $|T| < \min(1/|\alpha|, 1/|\beta|)$, lấy tổng hai chuỗi hình học: $\sum_n \alpha^n T^n = \alpha T/(1 - \alpha T)$, và tương tự với $\beta$. Vậy chuỗi của (a), vốn chỉnh hình trên đĩa $|T| < q^{-1/2}$, trùng với hàm hữu tỉ $R(T) = \alpha T/(1 - \alpha T) + \beta T/(1 - \beta T)$ ở gần 0. Theo định lý đồng nhất, $R$ thác triển chỉnh hình lên toàn bộ đĩa. Nếu $\alpha \ne \beta$ thì $R$ có một cực điểm tại $1/\alpha$, vì số hạng thứ hai hữu hạn tại đó. Nếu $\alpha = \beta$ thì $R = 2\alpha T/(1 - \alpha T)$ cũng có một cực điểm tại $1/\alpha$. Vậy $|1/\alpha| \ge q^{-1/2}$, tức là $|\alpha| \le \sqrt{q}$, và tương tự với $\beta$.
 

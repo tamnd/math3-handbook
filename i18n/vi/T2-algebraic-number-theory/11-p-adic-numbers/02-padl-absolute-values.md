@@ -92,7 +92,7 @@ $$ \lvert x \rvert_2 = \tfrac14 , \quad \lvert x \rvert_3 = \tfrac13 , \quad \lv
 và mọi $\lvert x \rvert_p$ khác là $1$. Tích của các số này là $\frac{1}{12} \cdot 35 \cdot \frac{12}{35} = 1$.
 
 ::: figure fig:padl-product {fig=t2-padl-product width=0.95}
-Số $\frac{12}{35}$ tại các chỗ của $\mathbb{Q}$, trên một thang logarit. Các thanh về bên phải và các thanh về bên trái có cùng tổng độ dài.
+Số $\frac{12}{35}$ tại các chỗ của $\mathbb{Q}$, trên một thang lôgarit. Các thanh về bên phải và các thanh về bên trái có cùng tổng độ dài.
 :::
 
 ::: proposition prop:padl-product (Công thức tích)

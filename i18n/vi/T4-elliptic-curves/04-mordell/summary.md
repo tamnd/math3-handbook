@@ -19,7 +19,7 @@ reviewed_by: ""
 | --- | --- | --- |
 | $r$ | hạng của nhóm E(Q) của một đường cong eliptic trên Q | @sec:mord-statement |
 | $H(x)$ | độ cao max(\|p\|, \|q\|) của một số hữu tỉ p/q ở dạng tối giản | @sec:mord-heights |
-| $h(x)$ | độ cao logarit log H(x) của một số hữu tỉ, và độ cao ngây thơ h(x(P)) của một điểm | @sec:mord-heights |
+| $h(x)$ | độ cao lôgarit log H(x) của một số hữu tỉ, và độ cao ngây thơ h(x(P)) của một điểm | @sec:mord-heights |
 | $T$ | điểm (0, 0) cấp 2 trên y^2 = x^3 + ax^2 + bx | @sec:mord-weak |
 | $\bar{E}$ | đường cong y^2 = x^3 - 2ax^2 + (a^2 - 4b)x đi cặp với y^2 = x^3 + ax^2 + bx qua đẳng giống bậc 2 | @sec:mord-weak |
 | $\phi$ | đẳng giống bậc 2 từ y^2 = x^3 + ax^2 + bx tới y^2 = x^3 - 2ax^2 + (a^2 - 4b)x | @sec:mord-weak |

@@ -15,9 +15,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:qfld-character
-1. $-24 = 4 \cdot (-6)$ ứng với $\mathbb{Q}(\sqrt{-6})$, $21$ ứng với $\mathbb{Q}(\sqrt{21})$, và $60 = 4 \cdot 15$ ứng với $\mathbb{Q}(\sqrt{15})$. Các số khác không phải biệt thức cơ bản: $-28 = 4 \cdot (-7)$ với $-7 \equiv 1 \pmod 4$, còn $-9$ và $45$ có nhân tử bình phương.
+1. $-24 = 4 \cdot (-6)$ ứng với $\mathbb{Q}(\sqrt{-6})$, $21$ ứng với $\mathbb{Q}(\sqrt{21})$, và $60 = 4 \cdot 15$ ứng với $\mathbb{Q}(\sqrt{15})$. Các số khác không phải biệt thức cơ bản: $-28 = 4 \cdot (-7)$ với $-7 \equiv 1 \pmod 4$, còn $-9$ và $45$ có ước chính phương lớn hơn 1.
 2. $-24 = (-3) \cdot 8$, $60 = (-3) \cdot 5 \cdot (-4)$ và $-104 = 13 \cdot (-8)$.
-3. Ở đây $d = 40 = 5 \cdot 8$. Số nguyên tố $2$ rẽ nhánh. Với $3$ cả hai thừa số là $-1$, nên nó phân rã. Với $11$ ta có $\chi_5(11) = 1$ và $\chi_8(11) = -1$, nên nó quán tính. Một số nguyên tố phân rã khi hai thừa số bằng nhau. Đó là các thặng dư $1, 9, 31, 39$ với các giá trị $1$ và $3, 13, 27, 37$ với các giá trị $-1$.
+3. Ở đây $d = 40 = 5 \cdot 8$. Số nguyên tố $2$ phân nhánh. Với $3$ cả hai thừa số là $-1$, nên nó phân rã. Với $11$ ta có $\chi_5(11) = 1$ và $\chi_8(11) = -1$, nên nó trơ. Một số nguyên tố phân rã khi hai thừa số bằng nhau. Đó là các thặng dư $1, 9, 31, 39$ với các giá trị $1$ và $3, 13, 27, 37$ với các giá trị $-1$.
 :::
 
 ::: answer chk:qfld-norm-euclidean
@@ -65,11 +65,11 @@ reviewed_by: ""
 ## Bài tập
 
 ::: solution exr:qfld-list
-Một số lẻ $d \equiv 1 \pmod 4$ phải không có nhân tử bình phương và khác $1$. Điều này cho $-19, -15, -11, -7, -3, 5, 13, 17$ ứng với các trường $\mathbb{Q}(\sqrt d)$. Một số chẵn $d = 4m$ cần $\lvert m \rvert \leq 5$, không có nhân tử bình phương, $m \equiv 2, 3 \pmod 4$. Điều này cho $m = -5, -2, -1, 2, 3$ và $d = -20, -8, -4, 8, 12$ ứng với các trường $\mathbb{Q}(\sqrt m)$. Có tất cả $13$ biệt thức cơ bản.
+Một số lẻ $d \equiv 1 \pmod 4$ phải không có ước chính phương và khác $1$. Điều này cho $-19, -15, -11, -7, -3, 5, 13, 17$ ứng với các trường $\mathbb{Q}(\sqrt d)$. Một số chẵn $d = 4m$ cần $\lvert m \rvert \leq 5$, không có ước chính phương, $m \equiv 2, 3 \pmod 4$. Điều này cho $m = -5, -2, -1, 2, 3$ và $d = -20, -8, -4, 8, 12$ ứng với các trường $\mathbb{Q}(\sqrt m)$. Có tất cả $13$ biệt thức cơ bản.
 :::
 
 ::: solution exr:qfld-split-23
-Theo @ex:qfld-chi-23, các số nguyên tố $2$ và $3$ phân rã, còn $5$ và $7$ quán tính. Với $p = 2$ và $b = 1$ ta có $(1 + 23)/8 = 3$, nên dạng là $[2, 1, 3]$. Với $p = 3$ và $b = 1$ ta có $(1 + 23)/12 = 2$, nên dạng là $[3, 1, 2] \sim [2, -1, 3]$. Các iđêan liên hợp có các dạng đối.
+Theo @ex:qfld-chi-23, các số nguyên tố $2$ và $3$ phân rã, còn $5$ và $7$ trơ. Với $p = 2$ và $b = 1$ ta có $(1 + 23)/8 = 3$, nên dạng là $[2, 1, 3]$. Với $p = 3$ và $b = 1$ ta có $(1 + 23)/12 = 2$, nên dạng là $[3, 1, 2] \sim [2, -1, 3]$. Các iđêan liên hợp có các dạng đối.
 :::
 
 ::: solution exr:qfld-reduce
@@ -147,7 +147,7 @@ Ta có $-56 = (-7) \cdot 8$, và theo @ex:qfld-genus-56 giống chính gồm cá
 ::: solution exr:qfld-5460
 Theo @prop:idfn-class-bound, mọi lớp chứa một iđêan của $\mathcal{O}_K$ có chuẩn nhiều nhất là $\sqrt{1820} < 43$. Iđêan này là một tích của các iđêan nguyên tố có chuẩn nhiều nhất là $42$. Vậy các nguyên tố này sinh ra nhóm lớp.
 
-Các số nguyên tố $2, 3, 5, 7, 13$ rẽ nhánh, và các iđêan của chúng có bình phương $(p)$. Các thặng dư của $d$ modulo $11, 17, 19, 23, 29, 31, 41$ là $7, 14, 12, 14, 21, 27, 34$. Không số nào trong đó là một bình phương, nên các số nguyên tố này quán tính và các iđêan của chúng là iđêan chính. Số nguyên tố còn lại là $37$. Vì $4^2 + 5460 = 4 \cdot 37 \cdot 37$, có dạng $[37, 4, 37]$, và nó ứng với một iđêan nguyên tố trên $37$. Nó là rút gọn với $a = c$, nên theo @exr:qfld-order-two lớp của nó có cấp nhiều nhất là $2$. Iđêan liên hợp có lớp nghịch đảo.
+Các số nguyên tố $2, 3, 5, 7, 13$ phân nhánh, và các iđêan của chúng có bình phương $(p)$. Các thặng dư của $d$ modulo $11, 17, 19, 23, 29, 31, 41$ là $7, 14, 12, 14, 21, 27, 34$. Không số nào trong đó là một bình phương, nên các số nguyên tố này trơ và các iđêan của chúng là iđêan chính. Số nguyên tố còn lại là $37$. Vì $4^2 + 5460 = 4 \cdot 37 \cdot 37$, có dạng $[37, 4, 37]$, và nó ứng với một iđêan nguyên tố trên $37$. Nó là rút gọn với $a = c$, nên theo @exr:qfld-order-two lớp của nó có cấp nhiều nhất là $2$. Iđêan liên hợp có lớp nghịch đảo.
 
 Vậy nhóm lớp được sinh bởi các phần tử có cấp nhiều nhất là $2$, và mọi lớp là lưỡng nghĩa. Vì $t = 5$, @thm:qfld-genus cho $h(d) = 2^4 = 16$ và $16$ giống. Vậy mỗi giống có một lớp.
 :::
@@ -159,7 +159,7 @@ Trong phần 1, các số trong lớp của $t^2$ có giá trị tuyệt đối 
 
 Trong phần 2, các số là $t^2 - 2m$ và $t^2 - 3m$, nên $X^2 - t^2$ là $m(z^2 - 2)$ hoặc $m(z^2 - 3)$. Vế trái lại là $7$, $0$ hoặc $3$ modulo $8$. Vế phải là chẵn, nên nó phải là $0$ modulo $8$. Nhưng $m \equiv 2 \pmod 4$, và cả $z^2 - 2$ lẫn $z^2 - 3$ đều không chia hết cho $4$. Đây là một mâu thuẫn.
 
-*Phần 3.* Một khoảng mở có độ dài lớn hơn $2$ chứa một số nguyên lẻ. Với $m \geq 88$ ta có $\sqrt{6m} - \sqrt{5m} > 2$, và với $m \geq 40$ ta có $\sqrt{3m} - \sqrt{2m} > 2$. Vậy chỉ còn các số $m$ nhỏ. Với $m \equiv 3 \pmod 4$ ta lấy $t = 9$ cho $15$, $t = 11$ cho $23$, $t = 13$ cho $31$, $t = 15$ cho $39, 43$, $t = 17$ cho $51, 55$, $t = 19$ cho $67, 71$, và $t = 21$ cho $79, 83, 87$. Với $m \equiv 2 \pmod 4$ ta lấy $t = 5$ cho $10$, $t = 7$ cho $22$, và $t = 9$ cho $30, 34, 38$. Các số không có nhân tử bình phương còn lại là $3, 7, 11, 19, 35, 47, 59$ và $2, 6, 14, 26$.
+*Phần 3.* Một khoảng mở có độ dài lớn hơn $2$ chứa một số nguyên lẻ. Với $m \geq 88$ ta có $\sqrt{6m} - \sqrt{5m} > 2$, và với $m \geq 40$ ta có $\sqrt{3m} - \sqrt{2m} > 2$. Vậy chỉ còn các số $m$ nhỏ. Với $m \equiv 3 \pmod 4$ ta lấy $t = 9$ cho $15$, $t = 11$ cho $23$, $t = 13$ cho $31$, $t = 15$ cho $39, 43$, $t = 17$ cho $51, 55$, $t = 19$ cho $67, 71$, và $t = 21$ cho $79, 83, 87$. Với $m \equiv 2 \pmod 4$ ta lấy $t = 5$ cho $10$, $t = 7$ cho $22$, và $t = 9$ cho $30, 34, 38$. Các số không có ước chính phương còn lại là $3, 7, 11, 19, 35, 47, 59$ và $2, 6, 14, 26$.
 
 Các trường với $m = 14, 26, 35, 47, 59$ cần các lập luận khác. Với các trường còn lại có $m \equiv 2, 3 \pmod 4$, chẳng hạn với $m = 2$ và $3$, người ta chứng tỏ chúng là Euclid theo chuẩn. Với $m = 2$, ước lượng của @exr:qfld-sqrt-three cho $\lvert \operatorname{N}(\xi - \kappa) \rvert \leq \frac12$. Chúng ta không chứng minh danh sách đầy đủ @eq:qfld-euclidean-list. Trong các tài liệu, trường với $m = 97$ nằm trong danh sách suốt mười năm, cho tới khi Barnes và Swinnerton-Dyer loại nó năm 1952 [@lemmermeyer1995].
 :::

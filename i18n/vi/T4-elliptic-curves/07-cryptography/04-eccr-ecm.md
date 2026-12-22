@@ -8,7 +8,7 @@ reviewed_by: ""
 
 [[pollard-p-minus-one|Phương pháp $p - 1$ của Pollard]] tìm một ước nguyên tố $p$ của $n$ khi $p - 1$ trơn. Nó tính $a^L$ modulo $n$ với $L = \operatorname{lcm}(1, 2, \dots, B)$, và theo @prop:prt-pollard-p-1, $p$ chia hết $\gcd(a^L - 1, n)$. Phương pháp này làm việc trong nhóm $(\mathbb{Z}/p\mathbb{Z})^\times$ mà không cần biết $p$, và cấp $p - 1$ của nhóm là cố định. Khi $p - 1$ có một ước nguyên tố lớn, không có cách nào cứu vãn.
 
-Lenstra thay $(\mathbb{Z}/p\mathbb{Z})^\times$ bằng $E(\mathbb{F}_p)$ [@lenstra1987]. Theo chặn Hasse (@thm:ecff-hasse), $\#E(\mathbb{F}_p)$ nằm giữa $p + 1 - 2\sqrt{p}$ và $p + 1 + 2\sqrt{p}$, và nó thay đổi theo đường cong. Nếu một đường cong thất bại, đường cong tiếp theo có một cấp khác, và một cơ hội khác để cấp đó trơn.
+Lenstra thay $(\mathbb{Z}/p\mathbb{Z})^\times$ bằng $E(\mathbb{F}_p)$ [@lenstra1987]. Theo cận Hasse (@thm:ecff-hasse), $\#E(\mathbb{F}_p)$ nằm giữa $p + 1 - 2\sqrt{p}$ và $p + 1 + 2\sqrt{p}$, và nó thay đổi theo đường cong. Nếu một đường cong thất bại, đường cong tiếp theo có một cấp khác, và một cơ hội khác để cấp đó trơn.
 
 ## Số học modulo $n$
 
@@ -27,7 +27,7 @@ Cho $p$ là một ước nguyên tố của $n$ với $p \nmid 4a^3 + 27b^2$. Kh
 **Phương pháp đường cong eliptic** của Lenstra chạy trên hết đường cong này đến đường cong khác. Trên mỗi đường cong, nó tính $Q = B!P$ từng bước: $Q \leftarrow kQ$ với $k = 2, 3, \dots, B$.
 
 ::: algorithm alg:eccr-ecm (Phương pháp đường cong eliptic của Lenstra)
-Đầu vào: một số nguyên $n$ với $\gcd(n, 6) = 1$ không phải là lũy thừa của một số nguyên tố, một chặn $B$, và một số lượng $C$ đường cong.
+Đầu vào: một số nguyên $n$ với $\gcd(n, 6) = 1$ không phải là lũy thừa của một số nguyên tố, một cận $B$, và một số lượng $C$ đường cong.
 
 1. Lặp lại $C$ lần:
 2. Chọn ngẫu nhiên các thặng dư $a$, $x_0$, $y_0$ modulo $n$, và đặt $b = y_0^2 - x_0^3 - ax_0$ và $P = (x_0, y_0)$.
@@ -117,7 +117,7 @@ Chi phí phụ thuộc vào $p$, ước nguyên tố nhỏ nhất, và chỉ ph�
 
 ## Giai đoạn thứ hai
 
-Giai đoạn một, tức phương pháp của @alg:eccr-ecm, dừng trên một đường cong khi cấp của $P$ modulo $p$ chia hết $B!$ (@thm:eccr-ecm-works). Thường thì cấp đó trơn, trừ một số nguyên tố $\ell$ lớn hơn $B$ một chút. Giai đoạn thứ hai xử lý trường hợp này; bài báo của Montgomery cho dạng được dùng ở đây [@montgomery1987]. Lấy một chặn thứ hai $B_2 > B$ và điểm $Q = B!P$ của giai đoạn một. Nếu cấp của $P$ modulo $p$ chia hết $B! \, \ell$ với một số nguyên tố $\ell \leq B_2$ thì $\ell Q$ là $O$ modulo $p$.
+Giai đoạn một, tức phương pháp của @alg:eccr-ecm, dừng trên một đường cong khi cấp của $P$ modulo $p$ chia hết $B!$ (@thm:eccr-ecm-works). Thường thì cấp đó trơn, trừ một số nguyên tố $\ell$ lớn hơn $B$ một chút. Giai đoạn thứ hai xử lý trường hợp này; bài báo của Montgomery cho dạng được dùng ở đây [@montgomery1987]. Lấy một cận thứ hai $B_2 > B$ và điểm $Q = B!P$ của giai đoạn một. Nếu cấp của $P$ modulo $p$ chia hết $B! \, \ell$ với một số nguyên tố $\ell \leq B_2$ thì $\ell Q$ là $O$ modulo $p$.
 
 Giai đoạn hai tính $\ell Q$ với các số nguyên tố $B < \ell \leq B_2$ theo thứ tự tăng dần. Các số nguyên tố liên tiếp cách nhau những số chẵn nhỏ, nên nó lưu $dQ$ với các $d$ chẵn đến khoảng cách lớn nhất. Khi đó mỗi số nguyên tố mới $\ell'$ sau $\ell$ tốn một phép cộng,
 $$ \ell' Q = \ell Q + (\ell' - \ell) Q . $$ {#eq:eccr-stage-two}

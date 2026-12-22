@@ -10,7 +10,7 @@ Mục này phát biểu lại các kết quả của chương dưới dạng gi�
 
 ## Các khẳng định tiệm cận {#sec:cheb-limits link=N1}
 
-Hai hàm dương $f$ và $g$ là tương đương tiệm cận, viết $f(x) \sim g(x)$, khi $f(x)/g(x)$ dần tới 1 khi $x \to \infty$, theo nghĩa của một [[limit-of-sequence|giới hạn]]. Định lý số nguyên tố được viết là $\pi(x) \sim x/\log x$. Các chặn Chebyshev nói ít hơn: tỉ số $\pi(x)/(x/\log x)$ nằm giữa hai hằng số dương, nhưng có thể dao động. Theo ký hiệu của N1 và D1, $\pi(x) = O(x/\log x)$ và $x/\log x = O(\pi(x))$.
+Hai hàm dương $f$ và $g$ là tương đương tiệm cận, viết $f(x) \sim g(x)$, khi $f(x)/g(x)$ dần tới 1 khi $x \to \infty$, theo nghĩa của một [[limit-of-sequence|giới hạn]]. Định lý số nguyên tố được viết là $\pi(x) \sim x/\log x$. Các cận Chebyshev nói ít hơn: tỉ số $\pi(x)/(x/\log x)$ nằm giữa hai hằng số dương, nhưng có thể dao động. Theo ký hiệu của N1 và D1, $\pi(x) = O(x/\log x)$ và $x/\log x = O(\pi(x))$.
 
 Một xấp xỉ tốt hơn $x/\log x$ là tích phân lôgarit của @rem:cheb-pnt, một [[riemann-integral|tích phân Riemann]] của mật độ Gauss:
 $$

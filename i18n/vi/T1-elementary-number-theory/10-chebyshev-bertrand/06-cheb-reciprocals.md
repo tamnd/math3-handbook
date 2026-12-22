@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các số chính phương thưa thớt trong các số nguyên, và $\sum 1/n^2$ hội tụ. Các số nguyên tố dày hơn nhiều. Năm 1737, Euler chứng tỏ rằng tổng các $1/p$ trên các số nguyên tố là vô hạn, và viết rằng nó hành xử như lôgarit của $\sum 1/n$ [@euler1737]. Chứng minh dưới đây theo ý tưởng của ông, với một chặn tường minh.
+Các số chính phương thưa thớt trong các số nguyên, và $\sum 1/n^2$ hội tụ. Các số nguyên tố dày hơn nhiều. Năm 1737, Euler chứng tỏ rằng tổng các $1/p$ trên các số nguyên tố là vô hạn, và viết rằng nó hành xử như lôgarit của $\sum 1/n$ [@euler1737]. Chứng minh dưới đây theo ý tưởng của ông, với một cận tường minh.
 
 ::: proposition prop:cheb-reciprocals (Sự phân kỳ của Euler)
 Với mọi số thực $x \geq 2$,
@@ -29,13 +29,13 @@ Lấy lôgarit của $P(x)$ và áp dụng điều này với $t = 1/p$:
 $$
 \log \log x < \log P(x) = \sum_{p \leq x} -\log\Big(1 - \frac1p\Big) \leq \sum_{p \leq x} \frac1p + \sum_{p \leq x} \frac{1}{p^2} .
 $$
-Tổng cuối nhỏ hơn $\sum_{n \geq 2} \frac{1}{n(n - 1)} = 1$, điều này chứng minh chặn.
+Tổng cuối nhỏ hơn $\sum_{n \geq 2} \frac{1}{n(n - 1)} = 1$, điều này chứng minh cận.
 :::
 
 @fig:cheb-reciprocals so sánh tổng với $\log \log x$. Hiệu số ổn định nhanh. Nó bằng $0.342$ tại $x = 10$, $0.276$ tại $x = 100$ và $0.2615$ tại $x = 10^6$.
 
 ::: figure fig:cheb-reciprocals {fig=t1-cheb-reciprocals width=0.85}
-Tổng $\sum_{p \leq x} 1/p$ với $x \leq 10^6$, trên thang lôgarit theo $x$, so với $\log \log x + 0.2615$ (đường cong liền) và chặn dưới $\log \log x - 1$ của @prop:cheb-reciprocals (nét đứt).
+Tổng $\sum_{p \leq x} 1/p$ với $x \leq 10^6$, trên thang lôgarit theo $x$, so với $\log \log x + 0.2615$ (đường cong liền) và cận dưới $\log \log x - 1$ của @prop:cheb-reciprocals (nét đứt).
 :::
 
 Năm 1874, Mertens chứng minh rằng hiệu số có giới hạn [@mertens1874]:

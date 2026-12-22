@@ -41,7 +41,7 @@ Xét $y^2 = x^3 - x$ và $y^2 = x^3 + 1$. Biệt thức của chúng là $64$ v�
 | $\#E(\mathbb{F}_p)$ với $x^3 + 1$ | | 6 | 12 | 12 | 12 | 18 | 12 | 24 |
 | $a_p$ với $x^3 + 1$ | | 0 | $-4$ | 0 | 2 | 0 | 8 | 0 |
 
-Có hai quy luật nổi bật. Với $y^2 = x^3 - x$, số điểm bằng $p + 1$ tại $p = 3, 7, 11, 19, 23$, tức các số nguyên tố có $p \equiv 3 \pmod 4$. Với $y^2 = x^3 + 1$, số điểm bằng $p + 1$ tại $p = 5, 11, 17, 23$, tức các số nguyên tố có $p \equiv 2 \pmod 3$. @sec:ecff-supersingular chứng minh cả hai quy luật. Tại các số nguyên tố khác, sai số không bao giờ lớn: $|a_p| \le 8$ khi $p \le 23$. Chặn Hasse $|a_p| \le 2\sqrt{p}$ cho phép $|a_{19}| \le 8.7$, và $a_{19} = 8$ đã sát chặn này.
+Có hai quy luật nổi bật. Với $y^2 = x^3 - x$, số điểm bằng $p + 1$ tại $p = 3, 7, 11, 19, 23$, tức các số nguyên tố có $p \equiv 3 \pmod 4$. Với $y^2 = x^3 + 1$, số điểm bằng $p + 1$ tại $p = 5, 11, 17, 23$, tức các số nguyên tố có $p \equiv 2 \pmod 3$. @sec:ecff-supersingular chứng minh cả hai quy luật. Tại các số nguyên tố khác, sai số không bao giờ lớn: $|a_p| \le 8$ khi $p \le 23$. Cận Hasse $|a_p| \le 2\sqrt{p}$ cho phép $|a_{19}| \le 8.7$, và $a_{19} = 8$ đã sát cận này.
 
 Các giá trị này cũng cho số điểm của các đường cong rút gọn từ các đường cong trên $\mathbb{Q}$. Với $y^2 = x^3 + 1$, @ex:tors-x3-plus-1-reduction đã tìm được 6 điểm tại $p = 5$ và 12 điểm tại $p = 7$, như trong bảng.
 
@@ -77,7 +77,7 @@ func (c Curve) Count(p int64) int64 {
 }
 ```
 
-Khi cần nhiều số nguyên tố cùng lúc, `Traces` thay ký hiệu bằng một bảng các số chính phương modulo $p$. Đường cong $y^2 + y = x^3 - x$, mà Chương 12 gọi là đường cong có độ dẫn 37, có $a_2 = -2$, $a_3 = -3$, $a_5 = -2$, $a_7 = -1$ và $a_{11} = -5$. Biệt thức của nó là 37, nên 37 là số nguyên tố xấu duy nhất. @fig:ecff-counts vẽ $a_p/(2\sqrt{p})$ tại các số nguyên tố tốt nhỏ hơn $10^4$. Mọi giá trị đều nằm trong $[-1, 1]$, và đó chính là chặn Hasse.
+Khi cần nhiều số nguyên tố cùng lúc, `Traces` thay ký hiệu bằng một bảng các số chính phương modulo $p$. Đường cong $y^2 + y = x^3 - x$, mà Chương 12 gọi là đường cong có độ dẫn 37, có $a_2 = -2$, $a_3 = -3$, $a_5 = -2$, $a_7 = -1$ và $a_{11} = -5$. Biệt thức của nó là 37, nên 37 là số nguyên tố xấu duy nhất. @fig:ecff-counts vẽ $a_p/(2\sqrt{p})$ tại các số nguyên tố tốt nhỏ hơn $10^4$. Mọi giá trị đều nằm trong $[-1, 1]$, và đó chính là cận Hasse.
 
 ::: figure fig:ecff-counts {fig=t4-ecff-counts width=0.9}
 Tỉ số $a_p/(2\sqrt{p})$ của $y^2 + y = x^3 - x$, mỗi chấm ứng với một trong 1228 số nguyên tố $p < 10^4$ khác 37. Mọi chấm đều nằm giữa hai đường thẳng tại $-1$ và $1$.
@@ -86,5 +86,5 @@ Tỉ số $a_p/(2\sqrt{p})$ của $y^2 + y = x^3 - x$, mỗi chấm ứng với 
 ::: check chk:ecff-counting
 1. Đếm các điểm của $y^2 = x^3 + 2$ trên $\mathbb{F}_5$ bằng @eq:ecff-legendre-count.
 2. Vì sao chứng minh của @prop:ecff-legendre-count không đúng khi $p = 2$?
-3. Tìm $a_5$ của $y^2 = x^3 - x$ từ bảng, và kiểm tra nó với chặn $2\sqrt{5}$.
+3. Tìm $a_5$ của $y^2 = x^3 - x$ từ bảng, và kiểm tra nó với cận $2\sqrt{5}$.
 :::

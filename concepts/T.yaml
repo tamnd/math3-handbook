@@ -1174,7 +1174,7 @@
 - id: hasse-bound
   term:
     en: Hasse's bound
-    vi: chặn Hasse
+    vi: cận Hasse
   forms:
     en: [Hasse bound, Hasse's theorem]
   home: T4/06-curves-finite-fields/03-ecff-hasse

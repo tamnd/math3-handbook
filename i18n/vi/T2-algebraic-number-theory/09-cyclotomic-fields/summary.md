@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Với $p$ lẻ, số $x^p + y^p$ là tích của $p$ nhân tử $x + \zeta^i y$ (@eq:cyfd-factor).
-- Vành các số nguyên của $\mathbb{Q}(\zeta_n)$ là $\mathbb{Z}[\zeta_n]$ với mọi $n$ (@thm:cyfd-integers). @eq:cyfd-discriminant cho biệt thức, và với $n \not\equiv 2 \pmod 4$, các số nguyên tố rẽ nhánh là các số nguyên tố chia hết $n$ (@cor:cyfd-ramified).
+- Vành các số nguyên của $\mathbb{Q}(\zeta_n)$ là $\mathbb{Z}[\zeta_n]$ với mọi $n$ (@thm:cyfd-integers). @eq:cyfd-discriminant cho biệt thức, và với $n \not\equiv 2 \pmod 4$, các số nguyên tố phân nhánh là các số nguyên tố chia hết $n$ (@cor:cyfd-ramified).
 - Với $n = p^am$ và $p \nmid m$, số nguyên tố $p$ có $e = \varphi(p^a)$, và $f$ là cấp của $p$ modulo $m$ (@prop:cyfd-splitting). Trong một trường con, ta tính trong một nhóm thương (@prop:cyfd-subfield).
 - Mọi đơn vị của $\mathbb{Z}[\zeta_p]$ là một lũy thừa của $\zeta_p$ nhân một đơn vị thực (@lem:cyfd-kummer-units).
 - Số nguyên tố $p$ là chính quy nếu nhóm lớp của $\mathbb{Q}(\zeta_p)$ không có phần tử nào cấp $p$ (@def:cyfd-regular). Khi đó một iđêan có lũy thừa bậc $p$ là iđêan chính thì nó là iđêan chính (@lem:cyfd-regular).

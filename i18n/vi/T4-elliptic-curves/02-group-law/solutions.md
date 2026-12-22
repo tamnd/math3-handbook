@@ -130,7 +130,7 @@ Trên $\mathbb{Q}$ lấy $y^2 = x^3 + x + 1$ và $y^2 = x^3 + 4x + 8$. Cả hai 
 :::
 
 ::: solution exr:glaw-real-circles
-(a) Lấy liên hợp các chuỗi cho thấy $\bar\Lambda$ có các bất biến thực $g_2$ và $g_3$. Hai lưới có cùng $j$, nên $\bar\Lambda = c\Lambda$ với một $c \neq 0$ nào đó, theo @thm:ell-uniformization và @prop:ell-similar-lattices. Theo @eq:ell-scaling, $c^4 = 1$ nếu $g_2 \neq 0$ và $c^6 = 1$ nếu $g_3 \neq 0$. Nếu $g_2g_3 \neq 0$ thì $c = \pm 1$. Nếu $g_3 = 0$ hoặc $g_2 = 0$ thì $\Lambda$ đồng dạng với $\Lambda_i$ hoặc $\Lambda_\rho$, là lưới bất biến dưới các căn bậc bốn hoặc bậc sáu của đơn vị. Trong mọi trường hợp $c\Lambda = \Lambda$, nên $\bar\Lambda = \Lambda$.
+(a) Lấy liên hợp các chuỗi cho thấy $\bar\Lambda$ có các bất biến thực $g_2$ và $g_3$. Hai dàn có cùng $j$, nên $\bar\Lambda = c\Lambda$ với một $c \neq 0$ nào đó, theo @thm:ell-uniformization và @prop:ell-similar-lattices. Theo @eq:ell-scaling, $c^4 = 1$ nếu $g_2 \neq 0$ và $c^6 = 1$ nếu $g_3 \neq 0$. Nếu $g_2g_3 \neq 0$ thì $c = \pm 1$. Nếu $g_3 = 0$ hoặc $g_2 = 0$ thì $\Lambda$ đồng dạng với $\Lambda_i$ hoặc $\Lambda_\rho$, là dàn bất biến dưới các căn bậc bốn hoặc bậc sáu của đơn vị. Trong mọi trường hợp $c\Lambda = \Lambda$, nên $\bar\Lambda = \Lambda$.
 
 (b) Từ các chuỗi, $\Phi(\bar z) = \overline{\Phi(z)}$. Vậy $\Phi(z)$ thực khi và chỉ khi $\Phi(\bar z) = \Phi(z)$, tức là khi $\bar z - z \in \Lambda$.
 

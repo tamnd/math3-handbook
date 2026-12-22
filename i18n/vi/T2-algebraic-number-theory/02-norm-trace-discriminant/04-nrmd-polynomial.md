@@ -52,7 +52,7 @@ $$ \operatorname{disc}(x^5 - x - 1) = 5^5 - 4^4 = 3125 - 256 = 2869 = 19 \cdot 1
 Tính bằng các vết sẽ cần một định thức cỡ 5.
 :::
 
-Cả hai biệt thức của mục này, $-23$ và $2869$, đều không có nhân tử bình phương. Trong mục tiếp theo, điều này làm cho hai vành $\mathbb{Z}[a]$ bằng $\mathcal{O}_K$.
+Cả hai biệt thức của mục này, $-23$ và $2869$, đều không có ước chính phương. Trong mục tiếp theo, điều này làm cho hai vành $\mathbb{Z}[a]$ bằng $\mathcal{O}_K$.
 
 ## Tính biệt thức bằng một chương trình
 

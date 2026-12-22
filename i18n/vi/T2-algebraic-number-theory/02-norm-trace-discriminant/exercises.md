@@ -101,7 +101,7 @@ Cho $\zeta = \zeta_9$, với đa thức tối tiểu $\Phi_9(x) = x^6 + x^3 + 1$
 ::: exercise exr:nrmd-many-monogenic {level=4 source=kedlaya2012}
 Cho $n \ge 2$. Chứng tỏ rằng có vô hạn trường số $K$ bậc $n$ với $\mathcal{O}_K = \mathbb{Z}[a]$ với một $a$ nào đó.
 
-Kedlaya chứng minh nhiều hơn: với mọi $n$ có vô hạn đa thức monic bất khả quy bậc $n$ có biệt thức không có nhân tử bình phương, và cũng có vô hạn đa thức như vậy với đúng $r$ nghiệm thực, với mọi $r \le n$ mà $n - r$ chẵn. Với phát biểu ở đây có một con đường sơ cấp. Lấy $x^n - m$ với một số $m > 1$ không có nhân tử bình phương sao cho $m \equiv 1 + q \pmod{q^2}$ với mọi số nguyên tố $q \mid n$.
+Kedlaya chứng minh nhiều hơn: với mọi $n$ có vô hạn đa thức monic bất khả quy bậc $n$ có biệt thức không có ước chính phương, và cũng có vô hạn đa thức như vậy với đúng $r$ nghiệm thực, với mọi $r \le n$ mà $n - r$ chẵn. Với phát biểu ở đây có một con đường sơ cấp. Lấy $x^n - m$ với một số $m > 1$ không có ước chính phương sao cho $m \equiv 1 + q \pmod{q^2}$ với mọi số nguyên tố $q \mid n$.
 
 1. Chứng tỏ rằng có vô hạn số $m$ như vậy.
 2. Chứng tỏ rằng không ước nguyên tố nào của $m$ chia hết chỉ số của $\theta = \sqrt[n]{m}$.

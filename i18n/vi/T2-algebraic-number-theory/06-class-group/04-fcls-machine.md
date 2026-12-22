@@ -106,7 +106,7 @@ Với $243$ trường bậc hai có $\lvert d \rvert \leq 200$, cỡ $2$ là đ�
 Các số lớp của các trường bậc hai ảo với $-1000 < d_K < 0$ theo $\sqrt{\lvert d_K \rvert}$. Các chấm đậm là $84$ trường có $3 \mid h_K$. Đường thẳng là $h = \sqrt{\lvert d_K\rvert}$. Chấm cuối cùng ở độ cao $1$ là $d_K = -163$.
 :::
 
-Phương pháp của ta chậm với các biệt thức lớn, vì số các iđêan nguyên tố dưới $M_K$ tăng như $\sqrt{\lvert d_K\rvert}$, sai khác một lôgarit. Nếu giả thuyết Riemann suy rộng là đúng, thì các iđêan nguyên tố có chuẩn nhiều nhất là $12(\log\lvert d_K\rvert)^2$ sinh ra $\operatorname{Cl}(K)$ [@bach1990]. Các chương trình cho các trường lớn dùng một cận nhỏ hơn như vậy và các quan hệ ngẫu nhiên, và chúng tính các phần tử khả nghịch cùng một lúc [@cohen1993, Section 6.5]. Câu trả lời của chúng phụ thuộc vào giả thuyết cho đến khi một phép kiểm tra riêng gỡ bỏ sự phụ thuộc này.
+Phương pháp của ta chậm với các biệt thức lớn, vì số các iđêan nguyên tố dưới $M_K$ tăng như $\sqrt{\lvert d_K\rvert}$, sai khác một lôgarit. Nếu giả thuyết Riemann tổng quát là đúng, thì các iđêan nguyên tố có chuẩn nhiều nhất là $12(\log\lvert d_K\rvert)^2$ sinh ra $\operatorname{Cl}(K)$ [@bach1990]. Các chương trình cho các trường lớn dùng một cận nhỏ hơn như vậy và các quan hệ ngẫu nhiên, và chúng tính các phần tử khả nghịch cùng một lúc [@cohen1993, Section 6.5]. Câu trả lời của chúng phụ thuộc vào giả thuyết cho đến khi một phép kiểm tra riêng gỡ bỏ sự phụ thuộc này.
 
 ::: check chk:fcls-machine
 1. Cho hai phần tử sinh có các quan hệ $(2, 1)$ và $(0, 3)$, và không biết quan hệ nào khác. Tính $G$. Phải kiểm tra những iđêan nào để chứng minh $G \cong \operatorname{Cl}(K)$?

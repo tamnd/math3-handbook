@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Modulo một số nguyên tố $p$, có bao nhiêu phần tử khả nghịch có mỗi cấp? Câu trả lời đến từ một đẳng thức đếm của Gauss và từ chặn của Lagrange cho số nghiệm của một đa thức.
+Modulo một số nguyên tố $p$, có bao nhiêu phần tử khả nghịch có mỗi cấp? Câu trả lời đến từ một đẳng thức đếm của Gauss và từ cận của Lagrange cho số nghiệm của một đa thức.
 
 ::: theorem thm:ord-sum-phi (Tổng của phi theo các ước)
 Với mọi $n \geq 1$,
@@ -45,7 +45,7 @@ Bây giờ $N(d) \leq \varphi(d)$ với mỗi $d$, và theo @thm:ord-sum-phi c�
 Modulo 13 các ước của 12 là 1, 2, 3, 4, 6 và 12. Hàng của 13 trong @fig:ord-orders-table có một phần tử khả nghịch cấp 1 và một phần tử cấp 2 (phần tử 12). Nó có hai phần tử cấp 3 (3 và 9), hai phần tử cấp 4 (5 và 8), hai phần tử cấp 6 (4 và 10) và bốn phần tử cấp 12 (2, 6, 7 và 11). Các số đếm này là $\varphi(1), \varphi(2), \varphi(3), \varphi(4), \varphi(6)$ và $\varphi(12)$.
 
 ::: pitfall pit:ord-composite-count (Phép đếm cần một số nguyên tố)
-Chứng minh đã dùng chặn của Lagrange, chặn này chỉ đúng modulo một số nguyên tố. Modulo 8 chặn đó sai: $x^2 \equiv 1$ có bốn nghiệm 1, 3, 5, 7. Vậy ba phần tử khả nghịch có cấp 2, không phải $\varphi(2) = 1$, và không phần tử khả nghịch nào có cấp $4 = \varphi(8)$. Modulo một hợp số $n$, số các phần tử khả nghịch cấp $d$ phụ thuộc vào sự phân tích của $n$, và @sec:ord-which-n tính số đó.
+Chứng minh đã dùng cận của Lagrange, cận này chỉ đúng modulo một số nguyên tố. Modulo 8 cận đó sai: $x^2 \equiv 1$ có bốn nghiệm 1, 3, 5, 7. Vậy ba phần tử khả nghịch có cấp 2, không phải $\varphi(2) = 1$, và không phần tử khả nghịch nào có cấp $4 = \varphi(8)$. Modulo một hợp số $n$, số các phần tử khả nghịch cấp $d$ phụ thuộc vào sự phân tích của $n$, và @sec:ord-which-n tính số đó.
 :::
 
 ::: check chk:ord-counting

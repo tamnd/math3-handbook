@@ -123,7 +123,7 @@ Một điểm cấp 3 tồn tại đúng khi $k$ là một số chính phương.
 ::: solution exr:tors-reduction-proof
 (a) Hai bộ ba có gcd bằng 1 của $P$ sai khác nhau một thừa số hữu tỉ $u/w$ tối giản. Khi đó $w$ chia hết $u$ nhân với mỗi thành phần của bộ ba thứ nhất, nên $w = \pm 1$, và tương tự $u = \pm 1$. Vậy hai bộ ba sai khác nhau về dấu, và các rút gọn của chúng cho cùng một điểm. Các thặng dư không đồng thời bằng 0, vì gcd bằng 1. Phương trình xạ ảnh $F(X, Y, Z) = 0$ có hệ số nguyên, nên $\tilde{F}(\tilde{X}, \tilde{Y}, \tilde{Z}) = 0$.
 
-(b) Một điểm hữu tỉ cấp 2 là $(e, 0)$ với $f(e) = 0$. Nghiệm hữu tỉ $e$ của đa thức bậc ba nguyên đơn khởi $f$ là một số nguyên, nên $(e, 0)$ rút gọn thành $(\tilde{e}, 0)$. Điểm này nằm trên $\tilde{E}$, khác $\tilde{O}$, và có $y = 0$. Vì $\tilde{E}$ không kỳ dị và $p \neq 2$, nó có cấp 2 theo @prop:tors-order-two. Với hai nghiệm, $(e_1 - e_2)^2$ chia hết biệt thức $\prod_{i < j}(e_i - e_j)^2 = -(4a^3 + 27b^2)$ của $f$, mà $p$ không chia hết biệt thức này. Vậy $e_1 \not\equiv e_2 \pmod p$, và các rút gọn là phân biệt.
+(b) Một điểm hữu tỉ cấp 2 là $(e, 0)$ với $f(e) = 0$. Nghiệm hữu tỉ $e$ của đa thức bậc ba nguyên monic $f$ là một số nguyên, nên $(e, 0)$ rút gọn thành $(\tilde{e}, 0)$. Điểm này nằm trên $\tilde{E}$, khác $\tilde{O}$, và có $y = 0$. Vì $\tilde{E}$ không kỳ dị và $p \neq 2$, nó có cấp 2 theo @prop:tors-order-two. Với hai nghiệm, $(e_1 - e_2)^2$ chia hết biệt thức $\prod_{i < j}(e_i - e_j)^2 = -(4a^3 + 27b^2)$ của $f$, mà $p$ không chia hết biệt thức này. Vậy $e_1 \not\equiv e_2 \pmod p$, và các rút gọn là phân biệt.
 :::
 
 ::: solution exr:tors-order-nonzero-y

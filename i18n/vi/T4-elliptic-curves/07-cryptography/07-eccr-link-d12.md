@@ -19,12 +19,12 @@ Hàm $L_x[\alpha, c]$ của @eq:eccr-subexp nội suy giữa hai đầu mút. V�
 | Phương pháp | Bài toán | Thời gian chạy |
 |---|---|---|
 | Nhân đôi và cộng | $nP$ với $n$ dài $\ell$ bit | $O(\ell)$ phép toán nhóm |
-| Bước nhỏ bước lớn, rho | logarit rời rạc trong một nhóm cấp $n$ | $\sqrt{n} = L_n[1, 1/2]$ |
+| Bước nhỏ bước lớn, rho | lôgarit rời rạc trong một nhóm cấp $n$ | $\sqrt{n} = L_n[1, 1/2]$ |
 | Pohlig-Hellman | như trên, $q$ là ước nguyên tố lớn nhất của $n$ | khoảng $\sqrt{q}$ |
 | Phương pháp đường cong eliptic | một ước nguyên tố $p$ của $n$ | $L_p[1/2, \sqrt{2}]$ |
 | Sàng trường số | các ước của $n$ | $L_n[1/3, (64/9)^{1/3}]$ |
 
-Thời gian ở hai dòng cuối đúng với $c + o(1)$ thay cho $c$, và $(64/9)^{1/3} \approx 1.923$. Thời gian của ECM dựa trên một giả thuyết chưa được chứng minh về các số trơn trong các khoảng ngắn (@sec:eccr-ecm). Thời gian của sàng trường số là heuristic. Con số $\sqrt{n}$ của rho giả thiết rằng bước đi của nó hành xử như một ánh xạ ngẫu nhiên. Chỉ các chặn cho phương pháp nhân đôi và cộng, cho các bước nhỏ và bước lớn, và cho Pohlig-Hellman với các bước nhỏ là đã được chứng minh.
+Thời gian ở hai dòng cuối đúng với $c + o(1)$ thay cho $c$, và $(64/9)^{1/3} \approx 1.923$. Thời gian của ECM dựa trên một giả thuyết chưa được chứng minh về các số trơn trong các khoảng ngắn (@sec:eccr-ecm). Thời gian của sàng trường số là heuristic. Con số $\sqrt{n}$ của rho giả thiết rằng bước đi của nó hành xử như một ánh xạ ngẫu nhiên. Chỉ các cận cho phương pháp nhân đôi và cộng, cho các bước nhỏ và bước lớn, và cho Pohlig-Hellman với các bước nhỏ là đã được chứng minh.
 
 Thang đo này giải thích các cỡ khóa của @fig:eccr-key-sizes. Với một môđun $n$ dài 3072 bit, bỏ đi $o(1)$, sàng trường số cần khoảng $2^{139}$ bước. Rho trên một đường cong 256 bit cần khoảng $2^{128}$. ECM trên cùng môđun đó, với $p$ dài 1536 bit, sẽ cần khoảng $2^{176}$, nên nó thua sàng khi tấn công RSA. Nó thắng khi $n$ có một ước nhỏ: với $p$ dài 128 bit, nó cần khoảng $2^{41}$ bước, bất kể cỡ của $n$.
 

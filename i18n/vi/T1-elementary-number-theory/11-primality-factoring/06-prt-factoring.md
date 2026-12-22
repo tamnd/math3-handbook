@@ -43,7 +43,7 @@ Mỗi lũy thừa nguyên tố $q^e$ chia hết đúng $p - 1$ đều không vư
 :::
 
 ::: algorithm alg:prt-pollard-p-1 (Phương pháp p - 1 của Pollard)
-1. cho $n$ và một chặn $B$, đặt $x = 3$
+1. cho $n$ và một cận $B$, đặt $x = 3$
 2. với mỗi số nguyên tố $q \leq B$: cho $q^e$ là lũy thừa lớn nhất của $q$ với $q^e \leq B$, và thay $x$ bằng $x^{q^e} \bmod n$
 3. đặt $g = \gcd(x - 1, n)$; trả về $g$ nếu $1 < g < n$, nếu không thì trả về “thất bại”
 :::
@@ -54,7 +54,7 @@ Vòng lặp tính $x = 3^L \bmod n$. Với $F_5 = 4294967297 = 641 \cdot 6700417
 
 **Phương pháp rho của Pollard** năm 1975 lặp $x \mapsto x^2 + c$ modulo $n$, từ $x_0 = 2$ [@pollard1975]. Modulo một ước nguyên tố chưa biết $p$ của $n$, dãy nhận nhiều nhất $p$ giá trị, nên nó phải lặp lại, và từ đó trở đi nó tuần hoàn. Hình của nó là chữ cái Hy Lạp rho, gồm một đuôi và một chu trình. Nếu $x_i \equiv x_j \pmod p$ nhưng $x_i \neq x_j$, thì $\gcd(x_i - x_j, n)$ là một ước thực sự của $n$.
 
-::: proposition prop:prt-rho-birthday (Chặn ngày sinh và chu trình Floyd)
+::: proposition prop:prt-rho-birthday (Cận ngày sinh và chu trình Floyd)
 1. Chọn $k$ giá trị độc lập và đều từ một tập có $p$ phần tử. Xác suất để chúng đôi một khác nhau nhiều nhất là $e^{-k(k-1)/(2p)}$.
 2. Cho $x_{i+1} = f(x_i)$ trong một tập hữu hạn, và cho $x_t$ là số hạng đầu tiên lặp lại, với $x_{t+c} = x_t$ cho $c \geq 1$ nhỏ nhất. Khi đó $x_i = x_{2i}$ với một $i$ nào đó thỏa $1 \leq i \leq t + c$.
 :::

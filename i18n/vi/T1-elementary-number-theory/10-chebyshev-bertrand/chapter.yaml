@@ -1,4 +1,4 @@
-title: Các chặn Chebyshev và định đề Bertrand
+title: Các cận Chebyshev và định đề Bertrand
 budget: 24
 concepts: [prime-counting-function, chebyshev-function, p-adic-valuation, legendre-formula, kummer-theorem, primorial, prime-number-theorem, bertrand-postulate, cyclotomic-polynomial, dirichlet-theorem-primes]
 figures: [t1-cheb-opening, t1-cheb-gauss-table, t1-cheb-legendre-formula, t1-cheb-kummer, t1-cheb-central, t1-cheb-primorial, t1-cheb-bertrand-chain, t1-cheb-reciprocals, t1-cheb-progressions]

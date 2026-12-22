@@ -16,10 +16,10 @@ $$
 :::
 
 ::: proof
-Theo định lý nhị thức (@thm:binomial-theorem), $2n + 1$ số $\binom{2n}{k}$ có tổng bằng $(1 + 1)^{2n} = 4^n$. Tất cả chúng đều dương, nên $\binom{2n}{n} < 4^n$. Với chặn dưới, gộp hai số hạng ở hai đầu $\binom{2n}{0} + \binom{2n}{2n} = 2$ thành một số hạng. Còn lại $2n$ số hạng có tổng $4^n$, và số hạng lớn nhất trong chúng ít nhất bằng trung bình $4^n/(2n)$ của chúng. Số hạng lớn nhất là $\binom{2n}{n}$, vì $\binom{2n}{k + 1}/\binom{2n}{k} = (2n - k)/(k + 1) \geq 1$ với $k < n$. Nó cũng ít nhất bằng 2.
+Theo định lý nhị thức (@thm:binomial-theorem), $2n + 1$ số $\binom{2n}{k}$ có tổng bằng $(1 + 1)^{2n} = 4^n$. Tất cả chúng đều dương, nên $\binom{2n}{n} < 4^n$. Với cận dưới, gộp hai số hạng ở hai đầu $\binom{2n}{0} + \binom{2n}{2n} = 2$ thành một số hạng. Còn lại $2n$ số hạng có tổng $4^n$, và số hạng lớn nhất trong chúng ít nhất bằng trung bình $4^n/(2n)$ của chúng. Số hạng lớn nhất là $\binom{2n}{n}$, vì $\binom{2n}{k + 1}/\binom{2n}{k} = (2n - k)/(k + 1) \geq 1$ với $k < n$. Nó cũng ít nhất bằng 2.
 :::
 
-Vậy $\log \binom{2n}{n}$ nằm giữa $n \log 4 - \log 2n$ và $n \log 4$. Với $n = 30$, các chặn là $1.9 \cdot 10^{16}$ và $1.2 \cdot 10^{18}$, và $\binom{60}{30} = 118264581564861424$ nằm giữa chúng.
+Vậy $\log \binom{2n}{n}$ nằm giữa $n \log 4 - \log 2n$ và $n \log 4$. Với $n = 30$, các cận là $1.9 \cdot 10^{16}$ và $1.2 \cdot 10^{18}$, và $\binom{60}{30} = 118264581564861424$ nằm giữa chúng.
 
 ## Các ước nguyên tố của nó
 
@@ -54,11 +54,11 @@ Cho $n \geq 1$, cho $p$ là một số nguyên tố và đặt $N = \binom{2n}{n
 Phân tích thành thừa số của $\binom{60}{30}$: một cột có chiều cao $\log p^{v_p}$ cho mỗi số nguyên tố $p \leq 60$. Không cột nào vượt quá đường nét đứt $\log 60$. Các số nguyên tố trong $(20, 30]$ không chia hết $\binom{60}{30}$, và mỗi số nguyên tố trong $(30, 60]$ chia hết nó đúng một lần.
 :::
 
-Theo ngôn ngữ của $\theta$ và $\pi$, mệnh đề và các chặn cho hai ước lượng. Theo (3), tích các số nguyên tố trong $(n, 2n]$ chia hết $N$, nên
+Theo ngôn ngữ của $\theta$ và $\pi$, mệnh đề và các cận cho hai ước lượng. Theo (3), tích các số nguyên tố trong $(n, 2n]$ chia hết $N$, nên
 $$
 \theta(2n) - \theta(n) \leq \log N < n \log 4 .
 $$
-Theo (1), $N \leq (2n)^{\pi(2n)}$, nên $\pi(2n) \log 2n \geq \log N \geq n \log 4 - \log 2n$. @sec:cheb-bounds biến các ước lượng này thành các chặn Chebyshev.
+Theo (1), $N \leq (2n)^{\pi(2n)}$, nên $\pi(2n) \log 2n \geq \log N \geq n \log 4 - \log 2n$. @sec:cheb-bounds biến các ước lượng này thành các cận Chebyshev.
 
 ::: check chk:cheb-central
 1. Phân tích $\binom{20}{10} = 184756$ thành thừa số nguyên tố, và kiểm tra từng phần của @prop:cheb-central-primes.
