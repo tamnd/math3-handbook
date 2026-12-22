@@ -587,6 +587,8 @@ symbols:
         meaning: 'the length of a register'
       - scope: N9/01-examples-classification
         meaning: a linear differential operator
+      - scope: N9/09-hamilton-jacobi-equation
+        meaning: the Lagrangian of a Hamiltonian H, its convex conjugate
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -783,6 +785,8 @@ symbols:
         meaning: the exponent of a bound on increments, such as the index of fractional Brownian motion
       - scope: P4/09-gaussian-processes
         meaning: the Hurst index of fractional Brownian motion
+      - scope: N9/09-hamilton-jacobi-equation
+        meaning: the Hamiltonian, a function of the slope p
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -4918,6 +4922,8 @@ symbols:
         meaning: the highest root of an irreducible root system
       - scope: P4/09-gaussian-processes
         meaning: the parameters of a covariance
+      - scope: N9/09-hamilton-jacobi-equation
+        meaning: the constant of uniform convexity of the Hamiltonian H
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -5685,6 +5691,8 @@ symbols:
         meaning: the discriminant of an imaginary quadratic field K
       - scope: T2/02-norm-trace-discriminant
         meaning: the discriminant of a number field K, with its sign, the discriminant of an integral basis
+      - scope: N9/09-hamilton-jacobi-equation
+        meaning: the distance from a point to the closed set K
   # P2 Statistics, Chapter 8
   - latex: 'W^{+}'
     meaning: the signed-rank statistic, the sum of the ranks of the sizes |X_i| over the positive X_i
