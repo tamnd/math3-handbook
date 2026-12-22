@@ -29,7 +29,7 @@ $$ \Big| \int f b \, dx \Big| \le \lVert b \rVert_{\mathrm{BMO}} \, \lVert f \rV
 $$ \Big| \int f b \, dx \Big| \le 2 \lVert b \rVert_{\mathrm{BMO}} \, \lVert f \rVert_{H^1} \qquad (f \in H^1, \; fb \in L^1) . $$ {#eq:hhs-general-pairing}
 A finite sum $f$ of multiples of atoms is bounded with compact support, and $b \in L^1_{\mathrm{loc}}$. So $fb \in L^1$. The map $f \mapsto \int fb$ is linear on the space of these $f$, and it depends only on the function $f$. By @prop:hhs-complete this space is dense in $H^1$. So by @eq:hhs-general-pairing and @thm:cmpl-extension there is exactly one bounded extension $\ell_b$. As the series $\sum_j c_j a_j$ converges in $H^1$ and $\ell_b$ is continuous, we get @eq:hhs-pairing for each decomposition.
 
-Now let $f \in H^1$ with $fb \in L^1$. For each atom $a$ we have $\ell_{b_N}(a) = \int a b_N \to \int ab = \ell_b(a)$ for $N \to \infty$. By @eq:hhs-bounded-pairing the functionals $\ell_{b_N}$ have norms of at most $2 \lVert b \rVert_{\mathrm{BMO}}$, and the finite sums of multiples of atoms are dense. So $\ell_{b_N}(f) \to \ell_b(f)$. As $b_N$ is bounded, $\ell_{b_N}(f) = \int f b_N$, and this tends to $\int fb$.
+Now let $f \in H^1$ with $fb \in L^1$. By @eq:hhs-bounded-pairing the functionals $\ell_{b_N}$ have norms of at most $2 \lVert b \rVert_{\mathrm{BMO}}$. For each atom $a$ we have $\ell_{b_N}(a) = \int a b_N \to \int ab = \ell_b(a)$, and the finite sums of multiples of atoms are dense. So $\ell_{b_N}(f) \to \ell_b(f)$. But $\ell_{b_N}(f) = \int f b_N$ tends to $\int fb$.
 
 *Part 2, one cube.* For a cube $Q$ let $X_Q$ be the closed subspace of the $f \in L^2(\mathbb{R}^n)$ with $f = 0$ outside $Q$ and $\int f = 0$. If $f \in X_Q$ and $\lVert f \rVert_2 = |Q|^{-1/2}$, then $f$ is an $L^2$ atom. So by @prop:hhs-l2-atoms
 $$ |\ell(f)| \le \lVert \ell \rVert \, \lVert f \rVert_{H^1} \le 12 \cdot 2^n \, |Q|^{1/2} \, \lVert \ell \rVert \, \lVert f \rVert_2 \qquad (f \in X_Q) . $$
@@ -47,5 +47,5 @@ The space $H^1$ is not reflexive (@exr:hhs-not-reflexive).
 ::: check chk:hhs-duality
 1. Find $\ell_b(f)$ for $b = \operatorname{sgn}$ and $f = 1_{[0, 1]} - 1_{[-3, -2]}$.
 2. Show that $\ell_b(f) = \lim_{N \to \infty} \int f b_N \, dx$ for each $f \in H^1$, with the $b_N$ of the proof. Compute both sides in @ex:hhs-divergent.
-3. Where does part 2 use @prop:hhs-l2-atoms, and why do atoms with $|a| \le \frac{1}{|Q|}$ not fit there?
+3. Where does part 2 use $L^2$ atoms, and why do $H^1$ atoms not fit there?
 :::

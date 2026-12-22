@@ -12,7 +12,7 @@ $$ \lVert E \cdot B \rVert_{H^1} \le C \, \lVert E \rVert_p \, \lVert B \rVert_{
 with $C$ that depends only on $n$ and $p$.
 :::
 
-This is the **div-curl theorem in $H^1$** of Coifman, Lions, Meyer and Semmes [@coifmanlions1993]. By @thm:hhs-maximal we must bound the means of $E \cdot B$ with smooth weights. We integrate by parts: the derivative moves from $v$ to the weight, and we may subtract a constant from $v$. The next inequality then gives back a mean of $|\nabla v|$, with a smaller exponent than Hölder's inequality needs. So we can use the maximal theorem.
+This is the **div-curl theorem in $H^1$** [@coifmanlions1993]. By @thm:hhs-maximal we must bound the means of $E \cdot B$ with smooth weights. We integrate by parts: the derivative moves from $v$ to the weight, and we may subtract a constant from $v$. The next inequality then gives back a mean of $|\nabla v|$, with a smaller exponent than Hölder's inequality needs. So we can use the maximal theorem.
 
 ::: lemma lem:hhs-poincare (Sobolev-Poincaré inequality on a ball) {lean="none: Mathlib has Sobolev inequalities for functions with compact support, but no version with a mean over a ball"}
 Let $1 < r < n$ and $\frac1q = \frac1r - \frac1n$. There is $C$ that depends only on $n$ and $r$ such that for each ball $D$ of radius $t$ and each function $v \in C^1$ on a neighborhood of $\overline D$
@@ -33,11 +33,11 @@ Such an $s$ exists because $p > 1$ and $n \ge 2$. Then $1 < s < p$. From $\frac1
 *Smooth fields.* First let $E$ and $B$ be $C^\infty$ too. Then $\operatorname{curl} B = 0$ at each point. We use @thm:poincare-lemma for the real and the imaginary part of $B$, and get $B = \nabla v$ with $v \in C^\infty(\mathbb{R}^n)$. Let $\Phi \in C_c^\infty(\mathbb{R}^n)$ be $0$ outside the ball $B_1(0)$ with $\int \Phi = 1$. Fix $x$ and $t > 0$, let $D$ be the ball $B_t(x)$, and let $c = v_D$. As $\operatorname{div} E = 0$, $E \cdot B = \operatorname{div}((v - c) E)$. We integrate by parts:
 $$ (E \cdot B) * \Phi_t(x) = \frac1t \int_D (v(y) - c) \, E(y) \cdot (\nabla \Phi)_t(x - y) \, dy . $$
 Since $|(\nabla \Phi)_t| \le \frac{C}{|D|}$, Hölder's inequality with $s$ and $s'$ and @lem:hhs-poincare with $q = s'$ give
-$$ |(E \cdot B) * \Phi_t(x)| \le \frac Ct \Big( \frac{1}{|D|} \int_D |E|^s \Big)^{1/s} \Big( \frac{1}{|D|} \int_D |v - v_D|^{s'} \Big)^{1/s'} \le C \Big( \frac{1}{|D|} \int_D |E|^s \Big)^{1/s} \Big( \frac{1}{|D|} \int_D |B|^r \Big)^{1/r} . $$ {#eq:hhs-local}
+$$ |(E \cdot B) * \Phi_t(x)| \le C \Big( \frac{1}{|D|} \int_D |E|^s \Big)^{1/s} \Big( \frac{1}{|D|} \int_D |B|^r \Big)^{1/r} . $$ {#eq:hhs-local}
 Hence $M_\Phi(E \cdot B) \le C \, (M|E|^s)^{1/s} (M|B|^r)^{1/r}$ at each point. As $s < p$ and $r < p'$, $M$ is bounded on $L^{p/s}$ and on $L^{p'/r}$ (@prop:ldiff-maximal-lp). So by Hölder's inequality
 $$ \lVert M_\Phi (E \cdot B) \rVert_1 \le C \, \big\lVert (M|E|^s)^{1/s} \big\rVert_p \, \big\lVert (M|B|^r)^{1/r} \big\rVert_{p'} \le C \, \lVert E \rVert_p \, \lVert B \rVert_{p'} . $$ {#eq:hhs-div-curl-smooth}
 
-*All fields.* Let $\varphi$ be a mollifier, $E^k = E * \varphi_{1/k}$ and $B^k = B * \varphi_{1/k}$. These fields are $C^\infty$, and by the definition with $\psi(y) = \varphi_{1/k}(x - y)$ they satisfy $\operatorname{div} E^k = 0$ and $\operatorname{curl} B^k = 0$. By @prop:lsp-mollify $E^k \to E$ in $L^p$ and $B^k \to B$ in $L^{p'}$. So $E^k \cdot B^k \to E \cdot B$ in $L^1$, and $(E^k \cdot B^k) * \Phi_t(x) \to (E \cdot B) * \Phi_t(x)$ for all $x$ and $t$. Hence $M_\Phi(E \cdot B) \le \liminf_k M_\Phi(E^k \cdot B^k)$. By Fatou's lemma @eq:hhs-div-curl-smooth holds for $E$ and $B$ too, with the right side for $E^k$ and $B^k$, which are at most $\lVert E \rVert_p$ and $\lVert B \rVert_{p'}$. Now use @thm:hhs-maximal.
+*All fields.* Let $\varphi$ be a mollifier, $E^k = E * \varphi_{1/k}$ and $B^k = B * \varphi_{1/k}$. These fields are $C^\infty$, and by the definition with $\psi(y) = \varphi_{1/k}(x - y)$ they satisfy $\operatorname{div} E^k = 0$ and $\operatorname{curl} B^k = 0$. By @prop:lsp-mollify $E^k \to E$ in $L^p$ and $B^k \to B$ in $L^{p'}$. So $E^k \cdot B^k \to E \cdot B$ in $L^1$, and $(E^k \cdot B^k) * \Phi_t(x) \to (E \cdot B) * \Phi_t(x)$ for all $x$ and $t$. Hence $M_\Phi(E \cdot B) \le \liminf_k M_\Phi(E^k \cdot B^k)$. By Fatou's lemma (@thm:mct-fatou) @eq:hhs-div-curl-smooth holds for $E$ and $B$ too, with the right side for $E^k$ and $B^k$, which are at most $\lVert E \rVert_p$ and $\lVert B \rVert_{p'}$. Now use @thm:hhs-maximal.
 :::
 
 ## Determinants
@@ -47,7 +47,7 @@ Let $n \ge 2$, and let $u = (u_1, \dots, u_n)$ with real $u_i \in W^{1,n}(\mathb
 :::
 
 ::: proof
-First let the $u_i$ be $C^\infty$ too. We expand the determinant along the first row. This gives $\det Du = E \cdot \nabla u_1$, where $E_j$ is the cofactor of $\partial_j u_1$. It is a polynomial in the entries of the other rows, and $|E| \le C \prod_{i \ge 2} |\nabla u_i|$. So $E \in L^{n/(n-1)}$ by Hölder's inequality. We claim that $\operatorname{div} E = 0$. The sum $\sum_j \partial_j E_j$ consists of the terms
+First let the $u_i$ be $C^\infty$ too. The expansion along the first row is $\det Du = E \cdot \nabla u_1$, where $E_j$ is the cofactor of $\partial_j u_1$, and $|E| \le C \prod_{i \ge 2} |\nabla u_i|$. So $E \in L^{n/(n-1)}$ by Hölder's inequality. We claim that $\operatorname{div} E = 0$. The sum $\sum_j \partial_j E_j$ consists of the terms
 $$ \operatorname{sgn}(\pi) \; \partial_{\pi(1)} \partial_{\pi(i)} u_i \prod_{m \ne 1, i} \partial_{\pi(m)} u_m , \qquad \pi \text{ a permutation}, \; i \ge 2 . $$
 If we exchange the values $\pi(1)$ and $\pi(i)$, the sign changes, and the rest does not. So the terms cancel in pairs. As $\operatorname{curl} \nabla u_1 = 0$, @thm:hhs-div-curl with $p = \frac{n}{n-1}$ gives the claim.
 

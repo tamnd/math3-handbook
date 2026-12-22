@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:hhs-atoms
 1. The function $ca$ is an atom, because the three conditions stay true. The sum is not an atom in general. Let $a_1 = \frac12 \operatorname{sgn}(x) 1_{\{|x| < 1\}}$ and $a_2(x) = a_1(x - 4)$. Then $a_1 + a_2$ has the modulus $\frac12$, but an interval that contains its support has a length of at least $6$.
-2. A finite sum of multiples of atoms is bounded with compact support. The limit of such sums can be unbounded, for example $\sum_j 2^{-j} a_j$ with atoms $a_j$ on intervals $[0, 8^{-j}]$ and $|a_j| = 8^j$. So the finite sums alone are not a complete space.
+2. A finite sum of multiples of atoms is bounded with compact support. The limit of such sums can be unbounded, for example $\sum_j 2^{-j} a_j$ with atoms $a_j$ on intervals $[0, 8^{-j}]$ and $|a_j| = 8^j$. So the finite sums are not a complete space.
 3. The mean over $Q$ is $0$, and over each smaller dyadic interval it is $1$ or $-1$. So $M_Q f = 1$ on $Q$.
 :::
 
@@ -37,7 +37,7 @@ title: Solutions
 ::: answer chk:hhs-duality
 1. As $b$ is bounded, $\ell_b(f) = \int fb = 1 + 1 = 2$.
 2. The last paragraph of part 1 shows $\ell_{b_N}(f) \to \ell_b(f)$ for each $f \in H^1$, and $\ell_{b_N}(f) = \int fb_N$. In the example $b_N$ is even and all $a_j$ are odd. So $\int f b_N = \sum_j 2^{-j} \int a_j b_N = 0$, and $\ell_b(f) = \sum_j 2^{-j} \int a_j b = 0$.
-3. In the bound $|\ell(f)| \le C |Q|^{1/2} \lVert f \rVert_2$ on $X_Q$. Atoms with $|a| \le \frac{1}{|Q|}$ give only $|\ell(f)| \le \lVert \ell \rVert \, |Q| \, \lVert f \rVert_\infty$, and a bounded functional on a subspace of $L^\infty$ need not come from a function.
+3. In the bound $|\ell(f)| \le C |Q|^{1/2} \lVert f \rVert_2$ on $X_Q$. $H^1$ atoms give only $|\ell(f)| \le \lVert \ell \rVert \, |Q| \, \lVert f \rVert_\infty$, and a bounded functional on a subspace of $L^\infty$ need not come from a function.
 :::
 
 ::: answer chk:hhs-div-curl
@@ -97,7 +97,7 @@ Let $m \ge 1$ be the integer with $2^{m-1} < N + 1 \le 2^m$. Each interval insid
 :::
 
 ::: solution exr:hhs-l2-atoms
-A change of scale maps $Q$ to $[0, 1)^n$, and then $M_Q a \le M_d a$ with the dyadic maximal function. So by @eq:hmx-dyadic-lp for $q < \infty$ and trivially for $q = \infty$ we have $\lVert M_Q a \rVert_{L^q(Q)} \le q' \lVert a \rVert_q$. Hölder's inequality gives
+A change of scale maps $Q$ to $[0, 1)^n$, and then $M_Q a \le M_d a$ with the dyadic maximal function. So $\lVert M_Q a \rVert_{L^q(Q)} \le q' \lVert a \rVert_q$, for $q < \infty$ by @eq:hmx-dyadic-lp, and for $q = \infty$ because no mean is larger than $\lVert a \rVert_\infty$. Hölder's inequality gives
 $$ \int_Q M_Q a \, dx \le |Q|^{1/q'} \, q' \, \lVert a \rVert_q \le q' \, |Q|^{1/q'} \, |Q|^{1/q - 1} = q' . $$
 Now @lem:hhs-dyadic gives $\lVert a \rVert_{H^1} \le 6 \cdot 2^n q'$. Each $H^1$ atom satisfies the conditions of an $L^q$ atom, because $\lVert a \rVert_q \le |Q|^{1/q} \cdot \frac{1}{|Q|}$. So the norm with $L^q$ atoms is at most $\lVert f \rVert_{H^1}$. In the other direction let $f = \sum_j c_j a_j$ with $L^q$ atoms. The series converges absolutely in the Banach space $H^1$, and $\lVert f \rVert_{H^1} \le 6 \cdot 2^n q' \sum_j |c_j|$.
 :::

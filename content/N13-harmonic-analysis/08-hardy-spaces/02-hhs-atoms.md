@@ -58,7 +58,7 @@ Let $Q$ be a cube, and let $f \in L^1(\mathbb{R}^n)$ be $0$ outside $Q$ with $\i
 $$ \lVert f \rVert_{H^1} \le \sum_j |c_j| \le 6 \cdot 2^n \int_Q M_Q f \, dx . $$ {#eq:hhs-dyadic}
 :::
 
-For each height $2^k$ we replace $f$ by its mean on the cubes where a mean of $f$ gets too large. The atoms are the differences of two neighboring heights.
+For each height $2^k$ we replace $f$ by its mean on the cubes where a mean of $f$ gets too large. The atoms are differences of two such functions.
 
 ::: proof
 Let $k \in \mathbb{Z}$. We choose the maximal cubes $R \in \mathcal{D}(Q)$ with this property: $|f_R| > 2^k$, or $|f_{R'}| > 2^k$ for a child $R'$ of $R$. Let $O_k$ be their union. If $R \ne Q$ is chosen, the parent of $R$ does not have the property, so $|f_R| \le 2^k$. For $R = Q$ this holds because $f_Q = 0$. Hence a chosen cube has a child on which $M_Q f > 2^k$, and

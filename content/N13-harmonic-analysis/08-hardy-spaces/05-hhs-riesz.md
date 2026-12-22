@@ -32,7 +32,7 @@ The function $G(z) = z (z + 2)$ on the circle $|z - a| = r$ for $r = 0.4$ and tw
 ::: proof (Proof of @thm:hhs-riesz)
 *First inequality for $n = 1$.* The operator $H$ maps real functions to real functions. So $\operatorname{Re} f$ and $\operatorname{Im} f$ have integrable transforms too, and it is enough to treat real $f$. Let $f, Hf \in L^1(\mathbb{R})$ and $h = f + i Hf$. For $x \in \mathbb{R}$ and $t > 0$ let
 $$ G(x + it) = \frac i\pi \int_{\mathbb{R}} \frac{f(y)}{x + it - y} \, dy = (P_t * f)(x) + i \, (Q_t * f)(x) , \qquad Q_t(x) = \frac{x}{\pi (x^2 + t^2)} . $$
-So $G$ is holomorphic for $t > 0$, and its real part is the Poisson extension of $f$. For each $\varepsilon > 0$ and $t \ge \varepsilon$ we have $|G(x + it)| \le \frac{1}{\pi \varepsilon} \lVert f \rVert_1$. By dominated convergence $G(x + it) \to 0$ for $|x| + t \to \infty$ in $t \ge \varepsilon$.
+So $G$ is holomorphic for $t > 0$. For each $\varepsilon > 0$ and $t \ge \varepsilon$ we have $|G(x + it)| \le \frac{1}{\pi \varepsilon} \lVert f \rVert_1$. By dominated convergence $G(x + it) \to 0$ for $|x| + t \to \infty$ in $t \ge \varepsilon$.
 
 *Boundary values.* We have $P_\varepsilon * f \to f$ almost everywhere by @thm:hmx-fatou. Let $q = Q_1 - \frac{1}{\pi x} 1_{\{|x| > 1\}}$. This function is odd, and $|q| \le P_1$, because $q(x) = - \frac{1}{\pi x (x^2 + 1)}$ for $|x| > 1$. So $Q_\varepsilon * f = H_\varepsilon f + f * q_\varepsilon$, where $H_\varepsilon f$ is the integral in @eq:hht-pointwise. As $\int q = 0$,
 $$ |f * q_\varepsilon(x)| = \Big| \int \big( f(x - y) - f(x) \big) \, q_\varepsilon(y) \, dy \Big| \le \int P_\varepsilon(y) \, |f(x - y) - f(x)| \, dy . $$

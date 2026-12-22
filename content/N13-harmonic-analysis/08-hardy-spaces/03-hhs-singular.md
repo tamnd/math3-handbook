@@ -21,7 +21,7 @@ Together $\lVert Ta \rVert_1 \le C_n A$ for each atom.
 *Sums.* Let $f = \sum_j c_j a_j$ be an atomic decomposition, and let $f_m$ be the sum of the first $m$ terms. Then $f_m \to f$ in $L^1$, so $Tf_m \to Tf$ in measure by @lem:hcz-extension. On the other hand $Tf_m = \sum_{j \le m} c_j Ta_j$, and this converges in $L^1$ to a function $g$ with $\lVert g \rVert_1 \le C_n A \sum_j |c_j|$. Limits in measure are unique, so $Tf = g$. Take the infimum over all decompositions.
 :::
 
-## Why atoms alone are not enough
+## Why a bound on atoms is not enough
 
 Let $T$ be linear on the finite sums of atoms, with $\lVert Ta \rVert_1 \le 1$ for all atoms $a$. If $f = \sum_j c_j a_j$ is a finite sum, then $\lVert Tf \rVert_1 \le \sum_j |c_j|$. But $\lVert f \rVert_{H^1}$ is an infimum over infinite sums too, and the infimum over the finite sums can be much larger. Bownik gave an example [@bownik2005]: a linear functional on a dense subspace of $H^1$ that is bounded on all atoms by one constant, but has no bounded extension to $H^1$. So one needs a second fact that gives $T \big( \sum_j c_j a_j \big) = \sum_j c_j T a_j$ for infinite sums. For singular integrals this fact is the weak bound on $L^1$. The bound on $L^2$ is not enough, because $f_m$ need not converge in $L^2$.
 

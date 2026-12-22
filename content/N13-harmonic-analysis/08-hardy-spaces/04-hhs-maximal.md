@@ -101,7 +101,7 @@ So $\ell \le 4 \ell(Q_{k-1,i})$, and the derivatives of $\zeta$ are at most $C \
 $$ g_k = f - \sum_j b_{k,j} = f \, 1_{\mathbb{R}^n \setminus O_k} + \sum_j c_{k,j} \, \eta_{k,j} . $$ {#eq:hhs-good}
 By @eq:hhs-below and @eq:hhs-means $|g_k| \le C 2^k$ almost everywhere. If $O_k$ is empty, then $g_k = f$. So $g_k \to 0$ uniformly for $k \to -\infty$. The $O_k$ decrease and $|O_k| \to 0$ for $k \to \infty$, so $g_k \to f$ almost everywhere. Hence $f = \sum_{k \in \mathbb{Z}} (g_{k+1} - g_k)$ almost everywhere.
 
-*Division of the differences.* We have $g_{k+1} - g_k = \sum_j b_{k,j} - \sum_i b_{k+1,i}$. A piece $b_{k+1,i}$ can meet several cubes of the level $k$. As $\sum_j \eta_{k,j} = 1$ on $O_{k+1}$, it is $\sum_j b_{k+1,i} \eta_{k,j}$, but these terms do not have the integral $0$. We correct them with the numbers
+*Division of the differences.* We have $g_{k+1} - g_k = \sum_j b_{k,j} - \sum_i b_{k+1,i}$. A piece $b_{k+1,i}$ can meet several cubes of the level $k$. As $\sum_j \eta_{k,j} = 1$ on $O_{k+1}$, it is $\sum_j b_{k+1,i} \eta_{k,j}$. These terms need not have the integral $0$, so we correct them with the numbers
 $$ c_{k,j,i} = \frac{\int b_{k+1,i} \, \eta_{k,j} \, dx}{\int \eta_{k+1,i} \, dx} , \qquad \sum_j c_{k,j,i} = \frac{\int b_{k+1,i} \, dx}{\int \eta_{k+1,i} \, dx} = 0 . $$
 Let
 $$ A_{k,j} = b_{k,j} - \sum_i \big( b_{k+1,i} \, \eta_{k,j} - c_{k,j,i} \, \eta_{k+1,i} \big) . $$ {#eq:hhs-pieces}
@@ -122,6 +122,6 @@ A function $f$ on the plane, and the sets where a maximal function of $f$ is abo
 
 ::: check chk:hhs-maximal
 1. How fast does $\mathcal{G} f(x)$ decay for $f = 1_{[0, 1]} - 1_{[1, 2]}$ and $|x| \to \infty$?
-2. In the proof of @lem:hhs-one-kernel, where do we use $f \in L^1$?
+2. Where does the proof of @lem:hhs-one-kernel use $f \in L^1$?
 3. Why do we need the numbers $c_{k,j,i}$ in @eq:hhs-pieces?
 :::

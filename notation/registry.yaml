@@ -12627,7 +12627,7 @@ symbols:
     concept: grand-maximal-function
     volume: N13
   - latex: 'M_\Phi f'
-    meaning: the largest modulus of the convolutions of f with the dilates of one kernel
+    meaning: the maximal function of one kernel \Phi
     concept: grand-maximal-function
     volume: N13
   - latex: '\ell_b'

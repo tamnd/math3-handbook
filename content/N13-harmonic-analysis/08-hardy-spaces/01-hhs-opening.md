@@ -22,7 +22,7 @@ For $N = 10$, $100$ and $1000$ the norms are $5.0886$, $8.0193$ and $10.9510$. T
 The norm of $Hf_N$ in $L^1(\mathbb{R})$ against $\log_{10} N$ for $N = 1, 2, 4, \dots, 2^{20}$. The straight line is $\frac4\pi (\log N + 1 + \log 2)$.
 :::
 
-So an integral $0$ alone gives no bound on $\lVert Hf \rVert_1$. We look for a space with a norm that grows for $f_N$, but only like $\log N$. This space is $H^1(\mathbb{R})$. It does not contain all integrable functions with the integral $0$, as @ex:hhs-not-hardy shows.
+So an integral $0$ gives no bound on $\lVert Hf \rVert_1$. We look for a space with a norm that grows for $f_N$, but only like $\log N$. This space is $H^1(\mathbb{R})$. It does not contain all integrable functions with the integral $0$, as @ex:hhs-not-hardy shows.
 
 In complex analysis the Hardy spaces consist of analytic functions in the disc, and N29 treats them. In this chapter $H^1(\mathbb{R}^n)$ is always the Hardy space of functions on $\mathbb{R}^n$. The Sobolev space with the same letter is $W^{1,2}(\mathbb{R}^n)$ here.
 

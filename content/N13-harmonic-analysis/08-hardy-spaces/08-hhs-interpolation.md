@@ -10,7 +10,7 @@ $$ \lVert Tf \rVert_p \le C \, A_1^{2/p - 1} \, A_2^{2 - 2/p} \, \lVert f \rVert
 with $C$ that depends only on $n$ and $p$. So $T$ has exactly one continuous extension to $L^p(\mathbb{R}^n)$.
 :::
 
-As in Chapter 4 we cut $f$ at each height $\alpha$ into a bounded part $g$ and a part $b$ with means $0$. In place of the weak bound on $b$ we use its norm in $H^1$. The pieces of $b$ are not bounded, but they are multiples of $L^q$ atoms with $q > 1$. So we choose the cubes with the means of $|f|^q$.
+As in Chapter 4 we cut $f$ at each height $\alpha$ into a part $g$ and a part $b$ with means $0$, but now we bound the norm of $b$ in $H^1$. The pieces of $b$ are multiples of $L^q$ atoms with $q > 1$ if we choose the cubes with the means of $|f|^q$.
 
 ::: proof
 Let $q = \frac{1 + p}{2}$, so $1 < q < p$, and let $Nf = (M_d (|f|^q))^{1/q}$ with the dyadic maximal function $M_d$. As $|f|^q \in L^{p/q}$, @eq:hmx-dyadic-lp gives $\lVert Nf \rVert_p \le C \lVert f \rVert_p$. Let $\beta > 0$; we choose it at the end.
