@@ -1,6 +1,6 @@
 """G8, Chapter 8, fig:chad-opening.
 
-(a) The graph of (x^2 - y^2)/2 with 16 geodesics of length 2 from the origin and the closed curve of their ends.
+(a) The part of the graph of (x^2 - y^2)/2 within the distance 2 of the origin, with 16 geodesics of length 2 from the origin and the closed curve of their ends.
 (b) The same directions in the plane, with the circle of radius 2.
 
 The geodesics solve p'' = -(Hess h(p', p')/(1 + |grad h|^2)) grad h with 100 steps of the classical method of Runge and
@@ -13,7 +13,7 @@ import math
 import numpy as np
 
 from mhb.figlib import FULL, figure
-from rmetkit import Scene, grid
+from rmetkit import Scene
 
 T, STEPS, N = 2.0, 100, 16
 
@@ -41,8 +41,8 @@ def flow(a):
     return np.array(out)
 
 
-RAYS = [flow(2 * math.pi * k / N) for k in range(N)]
-CIRCLE = [lift(flow(2 * math.pi * k / 160)[-1]) for k in range(161)]
+FLOW = [flow(2 * math.pi * k / 160) for k in range(161)]
+RAYS, CIRCLE = FLOW[:160:10], [lift(f[-1]) for f in FLOW]
 LEN = sum(np.linalg.norm(q - p) for p, q in zip(CIRCLE, CIRCLE[1:]))
 assert abs(math.dist(CIRCLE[0], CIRCLE[-1])) < 1e-12 and LEN > 2 * math.pi * T
 print("length of the curve of the ends", round(LEN, 4), "in the plane", round(2 * math.pi * T, 4))
@@ -50,15 +50,14 @@ ALT = ("On the left a saddle surface with sixteen curves that start at its middl
        "goes up and down. On the right sixteen straight segments from the centre of a circle to the circle.")
 
 
-@figure("g8-chad-opening", size=(FULL, 2.5), panels=2, ratios=(1.35, 1.0), share=False, view=(-62, 32), alt=ALT)
+@figure("g8-chad-opening", size=(FULL, 2.5), panels=2, ratios=(1.35, 1.0), share=False, view=(-68, 48), alt=ALT)
 def picture(a, b):
     s = Scene(a)
-    s.surface(grid(lambda t, r: lift((r * math.cos(t), r * math.sin(t))), 0, 2 * math.pi, 0, 1.75, 48, 10), color="muted",
-              edge="muted", width=0.05, k=(0.6, 0.94), opacity=0.7)
-    s.draw()
+    s.surface(np.array([[lift(p) for p in f[::10]] for f in FLOW[::4]]), color="muted", edge="muted", width=0.05, k=(0.6, 0.94))
     for r in RAYS:
-        a.path([lift(p) for p in r[::5]], color="series1", width=1.0)
-    a.path(CIRCLE, color="series2", width=1.1)
+        s.curve([lift(p) for p in r[::5]], bias=0.12, color="series1", width=1.0)
+    s.curve(CIRCLE, bias=0.12, color="series2", width=1.1)
+    s.draw()
     a.point((0, 0, 0), r=1.5)
     b.camera = None
     b.circle((0, 0), T, color="series2", width=1.1)

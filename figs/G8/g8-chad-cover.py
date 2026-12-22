@@ -1,18 +1,18 @@
 """G8, Chapter 8, fig:chad-cover.
 
-(a) The regular octagon with the angles pi/4 and its images under words of length at most 3 in the side pairings of
-g8chadkit.py. The side pairing a moves along the horizontal diameter, and b along the vertical one. The lifts from p of
+(a) The regular octagon with the angles pi/4 and its images under words of length at most 2 in the side pairings of
+g8chadkit.py. Eight octagons meet at a corner, so the sides lie on full geodesics, and the picture draws these. The side pairing a moves along the horizontal diameter, and b along the vertical one. The lifts from p of
 the loop a (through ap to a^2 p) and of the loop b (to bp). (b) The octagon with the two loops. Opposite sides are glued.
 
 The program checks the angles of the octagon and the gluing (in the kit), and prints the length of the loops.
 """
 
-from g8chadkit import IN8, OCT, SIDE, Disc, arc, dist, glue, xy
+from g8chadkit import IN8, OCT, SIDE, Disc, arc, dist, ends, glue, xy
 from mhb.figlib import FULL, figure
 
 TILES, seen, layer = [OCT], {(0.0, 0.0)}, [(0j, OCT)]
 WORDS = [()]
-for depth in range(3):
+for depth in range(2):
     words = []
     for w in WORDS:
         for k in range(8):
@@ -42,21 +42,19 @@ def picture(a, b):
     done = set()
     for t in TILES:
         for i in range(8):
-            z, w = t[i], t[(i + 1) % 8]
-            m = (z + w) / 2
-            name = (round(m.real, 4), round(m.imag, 4))
-            if name in done or abs(z - w) < 0.02:
+            z, w = sorted(ends(t[i], t[(i + 1) % 8]), key=lambda u: (round(u.real, 6), round(u.imag, 6)))
+            name = (round(z.real, 5), round(z.imag, 5), round(w.real, 5), round(w.imag, 5))
+            if name in done or abs(z - w) < 0.05:
                 continue
             done.add(name)
-            n = max(2, int(40 * abs(z - w)))
-            a.path(xy(arc(z, w, n)), color="muted", width=0.45)
+            a.path(xy(arc(z, w, max(6, int(30 * abs(z - w))))), color="muted", width=0.45)
     d.path([z for i in range(8) for z in arc(OCT[i], OCT[(i + 1) % 8], 20)], closed=True, color="ink", width=1.0)
     d.seg(0j, A2, color="series1", width=1.4)
     d.seg(0j, B, color="series2", width=1.4)
     d.dot(0j, "p", pos="below left")
     d.dot(A, "ap", pos="below left")
     d.dot(A2, "a^2p", pos="right")
-    d.dot(B, "bp", pos="left")
+    d.dot(B, "bp", pos="right")
     e = Disc(b, rim=False)
     e.path([z for i in range(8) for z in arc(OCT[i], OCT[(i + 1) % 8], 20)], closed=True, color="ink", width=1.0)
     for k, c, name in ((0, "series1", "a"), (2, "series2", "b")):

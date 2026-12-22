@@ -89,7 +89,7 @@ func Walk(A []Point, c Point, n int) []Point {
 }
 ```
 
-The rule needs only distances and geodesics, so it works in each Hadamard manifold for which these are known. The error $\varepsilon$ costs about $\varepsilon^{-2}$ steps. @fig:chad-centre (b) shows this slow rate. In $\mathbb{H}^2$ there is also a finite method.
+The rule needs only distances and geodesics, so it works in each Hadamard manifold for which these are known. For the error $\varepsilon$ it takes $(R/\varepsilon)^2$ steps. In @fig:chad-centre (b) the true error is far below the bound, but it still falls slowly. In $\mathbb{H}^2$ there is also a finite method.
 
 ::: proposition prop:chad-support (Points that fix the ball)
 Let $A \subset \mathbb{H}^2$ be finite with at least two points. Then two or three points of $A$ have the same smallest ball as $A$.

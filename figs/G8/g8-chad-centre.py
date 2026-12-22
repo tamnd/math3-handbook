@@ -68,7 +68,8 @@ def picture(a, b):
         d.seg(z, w, color="series1", width=0.6)
     for p in PTS:
         d.dot(p, r=1.7)
-    d.dot(CEN, "c", pos="above right", r=1.7)
+    d.dot(CEN, r=1.7)
+    d.label(CEN, "c", pos="below right", gap=5)
     d.label(PTS[0], "c_1", pos="left")
     p = Plot(b, (0, 3), (-3, 0.6), xlabel="i", ylabel="d(c_i, c)", xticks=[(0, "1"), (1, "10"), (2, "10^2"), (3, "10^3")],
              yticks=[(-3, "10^{-3}"), (-2, "10^{-2}"), (-1, "10^{-1}"), (0, "1")], W=3.0, H=2.1, origin=(0, -3))

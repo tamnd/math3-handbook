@@ -49,9 +49,9 @@ def picture(a, b):
         d.line(p, c(p, t, 1), color=col, width=1.2)
         for s in (-2, -1, 0, 1, 2):
             d.dot(c(p, t, s), r=1.2)
-    d.label(c(P0, A0, -1), "c_0(-1)", pos="below")
-    d.label(c(P1, A1, -1), "c_1(-1)", pos="above")
-    p = Plot(b, (-3, 3.2), (0, 5.4), xlabel="s", ylabel="d", xticks=[(-2, "-2"), (2, "2")], yticks=[(1, "1"), (3, "3"), (5, "5")],
+    d.label(c(P0, A0, 0), "c_0(0)", pos="below right")
+    d.label(c(P1, A1, 0), "c_1(0)", pos="above right")
+    p = Plot(b, (-3, 3.2), (0, 5.4), xlabel="s", ylabel="d", xticks=[(-2, "-2"), (2, "2")], yticks=[(2, "2"), (4, "4")],
              W=3.2, H=2.3, origin=(0, 0))
     p.f(hyp, -3, 3, color="series3", width=1.3)
     p.f(flat, -3, 3, color="ink", width=1.1, dash="dashed")
