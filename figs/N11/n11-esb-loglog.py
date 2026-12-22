@@ -32,7 +32,7 @@ ALT = ("Two panels over r from 0 to 1. (a) A falling curve that ends at height 0
 
 @figure("n11-esb-loglog", size=(FULL * 0.95, 2.0), panels=2, share=False, aspect="auto", alt=ALT)
 def draw(one, two):
-    one.axes(0, 1, 0, 3, xlabel="r", ylabel="", xticks=[0.5, 1], yticks=[1, 2, 3], over=0.07)
+    one.axes(0, 1, 0, 3.2, xlabel="r", ylabel="", xticks=[0.5, 1], yticks=[1, 2, 3], over=0.07)
     one.path([(r, u(r)) for r in RS], color="accent", width=1.4)
     one.label((0.18, u(0.18)), r"\log \log \tfrac{e}{r}", pos="above right", size="footnotesize", gap=4)
     two.axes(0, 1, 0, 7, xlabel="r", ylabel="", xticks=[0.5, 1], yticks=[2, 4, 6], over=0.07)
