@@ -54,7 +54,8 @@ def picture(a, b):
     d.dot(0j, "p", pos="below left")
     d.dot(A, "ap", pos="below left")
     d.dot(A2, "a^2p", pos="right")
-    d.dot(B, "bp", pos="right")
+    d.dot(B)
+    d.label(1j, "bp", pos="above")
     e = Disc(b, rim=False)
     e.path([z for i in range(8) for z in arc(OCT[i], OCT[(i + 1) % 8], 20)], closed=True, color="ink", width=1.0)
     for k, c, name in ((0, "series1", "a"), (2, "series2", "b")):

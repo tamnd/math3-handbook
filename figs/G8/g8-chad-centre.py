@@ -71,8 +71,8 @@ def picture(a, b):
     d.dot(CEN, r=1.7)
     d.label(CEN, "c", pos="below right", gap=5)
     d.label(PTS[0], "c_1", pos="left")
-    p = Plot(b, (0, 3), (-3, 0.6), xlabel="i", ylabel="d(c_i, c)", xticks=[(0, "1"), (1, "10"), (2, "10^2"), (3, "10^3")],
-             yticks=[(-3, "10^{-3}"), (-2, "10^{-2}"), (-1, "10^{-1}"), (0, "1")], W=3.0, H=2.1, origin=(0, -3))
+    p = Plot(b, (0, 3), (-3.3, 0.6), xlabel="i", ylabel="d(c_i, c)", xticks=[(0, "1"), (1, "10"), (2, "10^2"), (3, "10^3")],
+             yticks=[(-3, "10^{-3}"), (-2, "10^{-2}"), (-1, "10^{-1}"), (0, "1")], W=3.0, H=2.2, origin=(0, -3.3))
     keep = sorted({round(10 ** (k / 60)) for k in range(181)})
     p.path([(math.log10(i), math.log10(GAP[i - 1])) for i in keep], color="series1", width=0.9)
     p.path([(0, math.log10(RAD)), (3, math.log10(RAD) - 1.5)], color="ink", width=1.0, dash="dashed")
