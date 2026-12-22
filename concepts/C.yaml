@@ -4324,3 +4324,65 @@
     vi: lực Coriolis
   home: C8/02-lagrangian-mechanics/06-lagm-rotating
   prerequisites: [lagrange-equations, cross-product]
+- id: phase-space
+  term:
+    en: phase space
+    vi: không gian pha
+  forms:
+    en: [phase spaces]
+  home: C8/07-hamiltonian-mechanics/04-hmec-symplectic
+  prerequisites: [cotangent-bundle, symplectic-form, configuration-space]
+- id: conjugate-momentum
+  term:
+    en: conjugate momentum
+    vi: động lượng liên hợp
+  forms:
+    en: [conjugate momenta, canonical momentum, canonical momenta]
+  home: C8/07-hamiltonian-mechanics/01-hmec-opening
+  prerequisites: [lagrangian-function, cotangent-bundle]
+- id: legendre-map
+  term:
+    en: Legendre map
+    vi: ánh xạ Legendre
+  forms:
+    en: [Legendre maps, fiber derivative]
+  home: C8/07-hamiltonian-mechanics/01-hmec-opening
+  prerequisites: [lagrangian-function, cotangent-bundle, conjugate-momentum]
+- id: hyperregular-lagrangian
+  term:
+    en: hyperregular Lagrangian
+    vi: Lagrangian siêu chính quy
+  forms:
+    en: [hyperregular Lagrangians]
+  home: C8/07-hamiltonian-mechanics/01-hmec-opening
+  prerequisites: [legendre-map, local-diffeomorphism]
+- id: hamiltonian-function
+  term:
+    en: Hamiltonian function
+    vi: hàm Hamilton
+  forms:
+    en: [Hamiltonian functions, Hamilton function]
+  home: C8/07-hamiltonian-mechanics/03-hmec-equations
+  prerequisites: [legendre-map, hyperregular-lagrangian, legendre-transform]
+- id: hamilton-equations
+  term:
+    en: Hamilton's equations
+    vi: phương trình Hamilton
+  home: C8/07-hamiltonian-mechanics/03-hmec-equations
+  prerequisites: [hamiltonian-function]
+- id: liouville-volume
+  term:
+    en: Liouville volume
+    vi: thể tích Liouville
+  forms:
+    en: [Liouville volumes, Liouville measure]
+  home: C8/07-hamiltonian-mechanics/05-hmec-liouville
+  prerequisites: [phase-space, symplectic-form]
+- id: poincare-recurrence-theorem
+  term:
+    en: Poincaré's recurrence theorem
+    vi: định lý hồi quy Poincaré
+  forms:
+    en: [Poincaré recurrence theorem]
+  home: C8/07-hamiltonian-mechanics/06-hmec-recurrence
+  prerequisites: [liouville-volume]
