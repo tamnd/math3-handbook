@@ -37,7 +37,7 @@ title: Solutions
 ::: answer chk:ppp-nonhomogeneous
 1. $m(t) = 3t^2$, so $m(\frac12) = \frac34$ and the probability is $e^{-3/4} = 0.472$. Given one customer, the arrival time has the density $\lambda(t)/m(1) = 2t$ on $[0, 1]$.
 2. Let $Y_1 < Y_2 < \cdots$ be the sums of independent $\operatorname{Exp}(1)$ gaps. Take $T_i = \sqrt{Y_i / 3}$, the solution of $m(T_i) = Y_i$, as long as $T_i \le 1$.
-3. For $c$ before the first disaster $x_1$ we have $n_1 = 0$, and the first term of @eq:ppp-profile is $0$. To count the first disaster before the change, $c$ must be at least $x_1$, and $x_1 - a = 0.20$ years is not small.
+3. For $c$ before the first disaster $x_1$ we have $n_1 = 0$, and the first term of @eq:ppp-profile is $0$. To count the first disaster before the change, $c$ must be at least $x_1$, and $x_1 - a = 0.20$ years is not small, since the first disaster was in the middle of March $1851$.
 :::
 
 ::: answer chk:ppp-levy
