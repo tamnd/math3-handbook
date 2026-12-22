@@ -58,7 +58,7 @@ The picture hides a part of the support. The second factor of $\det\Phi$ is the 
 
 ## The dimensions of a graded module
 
-For a graded module over $S = k[x_0, \dots, x_n]$ each piece $M_d$ is a vector space of finite dimension. Let $M$ be the cokernel of $\Phi : \bigoplus_j S(-b_j) \to \bigoplus_i S(-a_i)$, as in @cor:qcoh-graded-presentation.
+For a finitely generated graded module over $S = k[x_0, \dots, x_n]$ each piece $M_d$ is a vector space of finite dimension. Let $M$ be the cokernel of $\Phi : \bigoplus_j S(-b_j) \to \bigoplus_i S(-a_i)$, as in @cor:qcoh-graded-presentation.
 
 ::: algorithm alg:qcoh-degree (The dimension in one degree)
 *Input:* a field $k$, the degrees $a_i$ and $b_j$, the matrix $\Phi$ with entries $\Phi_{ij} \in S_{b_j - a_i}$, and $d \in \mathbb{Z}$. *Output:* $\dim_k M_d$.

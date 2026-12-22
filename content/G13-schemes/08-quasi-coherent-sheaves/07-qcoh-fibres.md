@@ -86,6 +86,6 @@ This is the picture of the opening question. The ideal $(x, y)$ has the rank $1$
 ::: check chk:qcoh-fibres
 1. Find the rank of the sheaf of $\mathbb{Z}/4 \oplus \mathbb{Z}/6 \oplus \mathbb{Z}$ at all points of $\operatorname{Spec}\mathbb{Z}$, and the set of @cor:qcoh-generic-free.
 2. Let $C$ be the node $\operatorname{Spec} k[x, y]/(xy)$ and $\mathcal{F}$ the sheaf of $k[x, y]/(x)$. Find the rank at all points. Why is this no counterexample to @thm:qcoh-constant-rank?
-3. Let $\mathcal{F}$ be of finite type on a connected reduced scheme with locally constant rank. Is $\mathcal{F}$ locally free of one rank?
+3. Let $\mathcal{F}$ be quasi-coherent and of finite type on a connected reduced scheme with locally constant rank. Is $\mathcal{F}$ locally free of one rank?
 4. Give a sheaf of finite type whose annihilator defines a closed subscheme that is not reduced and whose support is one point of the plane.
 :::

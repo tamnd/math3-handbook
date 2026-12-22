@@ -10234,6 +10234,84 @@
     vi: bất đẳng thức Trudinger
   home: N11/02-sobolev-embeddings/07-esm-limit
   prerequisites: [riesz-potential]
+
+# N12 Spectral Theory, Chapter 2: Adjoints, self-adjointness and deficiency indices.
+- id: adjoint-unbounded
+  term:
+    en: adjoint of a densely defined operator
+    vi: toán tử liên hợp của toán tử có miền xác định trù mật
+  forms:
+    en: [adjoint of an unbounded operator, adjoints of densely defined operators]
+  home: N12/02-self-adjointness/02-sadj-adjoint
+  prerequisites: [adjoint-operator, closed-operator, hilbert-space]
+  mathlib: LinearPMap.adjoint
+- id: symmetric-operator
+  term:
+    en: symmetric operator
+    vi: toán tử đối xứng
+  forms:
+    en: [symmetric operators]
+    vi: [các toán tử đối xứng]
+  home: N12/02-self-adjointness/03-sadj-symmetric
+  prerequisites: [adjoint-unbounded]
+  mathlib: LinearPMap.IsFormalAdjoint
+- id: essentially-self-adjoint-operator
+  term:
+    en: essentially self-adjoint operator
+    vi: toán tử tự liên hợp cốt yếu
+  forms:
+    en: [essentially self-adjoint, essentially self-adjoint operators]
+    vi: [tự liên hợp cốt yếu]
+  home: N12/02-self-adjointness/03-sadj-symmetric
+  prerequisites: [symmetric-operator, self-adjoint-operator, closed-operator]
+  mathlib: none
+- id: deficiency-indices
+  term:
+    en: deficiency indices
+    vi: chỉ số khuyết
+  forms:
+    en: [deficiency index, deficiency subspace, deficiency subspaces]
+    vi: [không gian con khuyết]
+  home: N12/02-self-adjointness/05-sadj-deficiency
+  prerequisites: [symmetric-operator, adjoint-unbounded]
+  mathlib: none
+- id: cayley-transform-symmetric
+  term:
+    en: Cayley transform of a symmetric operator
+    vi: phép biến đổi Cayley của toán tử đối xứng
+  home: N12/02-self-adjointness/05-sadj-deficiency
+  prerequisites: [symmetric-operator, cayley-transform, isometry]
+  mathlib: none
+- id: self-adjoint-extension
+  term:
+    en: self-adjoint extension
+    vi: mở rộng tự liên hợp
+  forms:
+    en: [self-adjoint extensions]
+    vi: [các mở rộng tự liên hợp]
+  home: N12/02-self-adjointness/06-sadj-extensions
+  prerequisites: [symmetric-operator, self-adjoint-operator]
+  mathlib: none
+- id: von-neumann-extension-theorem
+  term:
+    en: von Neumann's extension theorem
+    vi: định lý mở rộng von Neumann
+  home: N12/02-self-adjointness/06-sadj-extensions
+  prerequisites: [self-adjoint-extension, deficiency-indices, unitary-operator]
+  mathlib: none
+- id: limit-point-case
+  term:
+    en: limit point case
+    vi: trường hợp điểm giới hạn
+  home: N12/02-self-adjointness/08-sadj-weyl
+  prerequisites: [sturm-liouville-problem, essentially-self-adjoint-operator]
+  mathlib: none
+- id: limit-circle-case
+  term:
+    en: limit circle case
+    vi: trường hợp đường tròn giới hạn
+  home: N12/02-self-adjointness/08-sadj-weyl
+  prerequisites: [sturm-liouville-problem, deficiency-indices]
   mathlib: none
 - id: unbounded-operator
   term:

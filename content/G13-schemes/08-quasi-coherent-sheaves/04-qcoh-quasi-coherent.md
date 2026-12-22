@@ -36,7 +36,7 @@ Let $X = \operatorname{Spec} A$, let $\mathcal{F}$ be a quasi-coherent sheaf on 
 ::: proof
 Each point has a neighbourhood $D(g)$ inside a set $U$ as in @eq:qcoh-presentation. Since $X$ is quasi-compact, finitely many of them, $D(g_1), \dots, D(g_r)$, cover $X$. By @lem:qcoh-presented for the ring $A_{g_i}$ there is an $A_{g_i}$-module $M_i$ such that $\mathcal{F}|_{D(g_i)}$ is the sheaf of $M_i$. So $\Gamma(D(g_i), \mathcal{F}) = M_i$ and $\Gamma(D(fg_i), \mathcal{F}) = (M_i)_f$.
 
-1. The restriction $s_i \in M_i$ of $s$ becomes $0$ in $(M_i)_f$. So $f^{n_i} s_i = 0$ for some $n_i$. Take the largest of the $r$ numbers $n_i$. Then $f^n s$ is $0$ on all $D(g_i)$, so it is $0$.
+1. The restriction $s_i \in M_i$ of $s$ becomes $0$ in $(M_i)_f$. So $f^{n_i} s_i = 0$ for some $n_i$. Let $n$ be the largest of the $r$ numbers $n_i$. Then $f^n s$ is $0$ on all $D(g_i)$, so it is $0$.
 2. The restriction of $t$ to $D(fg_i)$ is a fraction in $(M_i)_f$. So for a common $n$ there are $m_i \in M_i$ with $m_i|_{D(fg_i)} = f^n t|_{D(fg_i)}$. The sections $m_i$ and $m_j$ may differ on $D(g_i g_j)$, but their difference is $0$ on $D(f g_i g_j)$. Part 1 for the affine scheme $D(g_ig_j)$ gives a number $r_{ij}$ with $f^{r_{ij}}(m_i - m_j) = 0$ on $D(g_ig_j)$. Let $r$ be the largest $r_{ij}$. Then the sections $f^r m_i$ glue to a section over $X$. Its restriction to $D(f)$ is $f^{n + r} t$.
 :::
 

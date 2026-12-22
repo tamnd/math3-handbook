@@ -2617,6 +2617,8 @@ symbols:
         meaning: 'the number of the round trips that are complete by the time t, as K_t'
       - scope: T2/11-p-adic-numbers
         meaning: the completion of a number field K at a prime p of K, a finite extension of Q_p
+      - scope: N12/02-self-adjointness
+        meaning: the deficiency subspaces K_+ = ker(A* - i) and K_- = ker(A* + i) of a symmetric operator A
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -3834,6 +3836,9 @@ symbols:
     meaning: the signature of a real quadratic form, the numbers of positive and of negative squares
     concept: signature
     volume: A2
+    local:
+      - scope: N12/02-self-adjointness
+        meaning: the deficiency indices of a symmetric operator, the dimensions of ker(A* - i) and ker(A* + i)
   - latex: 'J_m'
     meaning: the matrix of the standard alternating form on F^{2m}, with the blocks I_m and -I_m
     concept: symplectic-basis
@@ -4474,6 +4479,8 @@ symbols:
         meaning: the creation operator x - (1/(2 pi)) d/dx of the harmonic oscillator
       - scope: G7/08-divisors-riemann-roch
         meaning: a smooth projective curve
+      - scope: N12/02-self-adjointness
+        meaning: a conjugation, a conjugate linear isometry with C^2 = 1
   # N3 Real Analysis, Chapter 5
   - latex: '\omega_f(.)'
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
@@ -8967,6 +8974,8 @@ symbols:
         meaning: the averaged potential of the shaken pendulum
       - scope: P4/13-donsker
         meaning: 'the upper random level of a Skorokhod embedding'
+      - scope: N12/02-self-adjointness
+        meaning: the Cayley transform (A - i)(A + i)^(-1) of a symmetric operator A
   - latex: 'S^*'
     meaning: the left shift on a sequence space, the adjoint of the right shift S
     concept: shift-operator
@@ -8997,6 +9006,8 @@ symbols:
         meaning: the momentum of the slow angle at a resonance
       - scope: G8/05-jacobi-fields
         meaning: a Jacobi field along a geodesic
+      - scope: N12/02-self-adjointness
+        meaning: the unitary map (x, y) to (-y, x) on the direct sum of two copies of a Hilbert space
   # N7 Functional Analysis, Chapter 5
   - latex: 'B_X'
     meaning: the open unit ball of a normed space X, the x with ||x|| < 1
@@ -9600,6 +9611,8 @@ symbols:
         meaning: the exponent of the Diophantine condition
       - scope: A10
         meaning: 'a truncation of a complex, as tau^{<= n} C or tau^{>= n} C, that keeps the cohomology on one side of a degree'
+      - scope: N12/02-self-adjointness
+        meaning: the differential expression -u'' + q u of a Sturm-Liouville operator
   # P4 Stochastic Processes, Chapter 1
   - latex: 'E^T'
     meaning: the set of all functions from T to E
@@ -11225,10 +11238,16 @@ symbols:
     meaning: the number of positive eigenvalues of the matrix of a principal symbol of order 2, with multiplicity
     concept: principal-symbol
     volume: N9
+    local:
+      - scope: N12/02-self-adjointness
+        meaning: the deficiency index dim ker(A* - i) of a symmetric operator A
   - latex: 'n_-'
     meaning: the number of negative eigenvalues of the matrix of a principal symbol of order 2, with multiplicity
     concept: principal-symbol
     volume: N9
+    local:
+      - scope: N12/02-self-adjointness
+        meaning: the deficiency index dim ker(A* + i) of a symmetric operator A
   - latex: 'n_0'
     meaning: the multiplicity of the eigenvalue 0 of the matrix of a principal symbol of order 2
     concept: principal-symbol
