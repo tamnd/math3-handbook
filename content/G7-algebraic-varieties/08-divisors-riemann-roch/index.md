@@ -32,6 +32,6 @@ From this book you need the following chapters.
 - Chapter 3: morphisms and rational maps, the closed image of a projective variety, the function field.
 - Chapter 4: finite morphisms, and the dimension of a set cut out by one equation.
 - Chapter 5: smooth points, and the power series of a function at a smooth point.
-- Chapter 7: the theorems of Bézout and of Max Noether on plane curves, with the intersection numbers. Section 8.8 needs them.
+- Chapter 7: the theorems of Bézout and of Max Noether on plane curves, with the intersection numbers. Sections 8.2, 8.3, 8.7 and 8.8 need them.
 
 From A2 you need [[quotient-space|quotient spaces]] and [[dual-space|dual spaces]]. From A5 you need the [[transcendence-degree|transcendence degree]], [[separable-extension|separable extensions]] and the [[field-trace|trace]] of a field extension. The [[nakayama-lemma|lemma of Nakayama]] is in A6. From A7 you need [[local-ring|local rings]], the [[integral-closure|integral closure]] (Chapter 5), and [[discrete-valuation-ring|discrete valuation rings]] with [[dedekind-domain|Dedekind domains]] (Chapter 10). Section 8.10 compares the results with G6. You can read all other sections without it.

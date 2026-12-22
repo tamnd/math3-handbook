@@ -119,7 +119,7 @@ $$ r = \Bigl( -\frac{1}{a} , \ -\frac{b}{a^2} \Bigr) . $$
 :::
 
 ::: solution exr:cdiv-genus-two
-1. We have $l(K) = 2$ and $\deg K = 2$. A nonzero element of $L(K)$ gives an effective canonical divisor, so we may suppose $K \ge 0$. Then $1 \in L(K)$, and there is $f \in L(K)$ that is not constant. Its poles are at most $K$, so its degree is $1$ or $2$. Degree $1$ would give $C \cong \mathbb{P}^1$, which has genus $0$. So the degree is $2$.
+1. We have $l(K) = 2$ and $\deg K = 2$. A nonzero element of $L(K)$ gives an effective canonical divisor, so we may suppose $K \ge 0$. Then $1 \in L(K)$, and there is $f \in L(K)$ that is not constant. The divisor of its poles is at most $K$, so its degree is $1$ or $2$. Degree $1$ would give $C \cong \mathbb{P}^1$, which has genus $0$. So the degree is $2$.
 2. Let $f_j$ have degree $2$, and let $D_j$ be the divisor of its poles. Then $\deg D_j = 2 = 2g - 2$, and $1, f_j \in L(D_j)$ gives $l(D_j) \ge 2 = g$. By @lem:cdiv-canonical-test both $D_j$ are canonical. So $l(D_j) = 2$, the functions $1, f_j$ are a basis of $L(D_j)$, and $D_1 - D_2 = \operatorname{div} h$ for some $h$. The map $f \mapsto fh$ is an isomorphism $L(D_1) \to L(D_2)$. So $1 = h(c + df_1)$ and $f_2 = h(a + bf_1)$ with $a, b, c, d \in k$. The quotient is the claim.
 3. By @thm:cdiv-hurwitz $2 = 2 \cdot (-2) + \sum(e_p - 1)$, and $e_p \le 2$. So there are $6$ ramification points. No two of them are in one fibre, since the sum of the indices in a fibre is $2$. So there are $6$ branch points.
 :::
