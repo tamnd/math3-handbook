@@ -1,0 +1,12 @@
+key: foxhenricimoler1967
+type: article
+authors: [Leslie Fox, Peter Henrici, Cleve Moler]
+title: Approximations and Bounds for Eigenvalues of Elliptic Operators
+journal: SIAM Journal on Numerical Analysis
+volume: 4
+number: 1
+year: 1967
+pages: 89-102
+doi: 10.1137/0704008
+open: false
+note: Computes eigenvalues with functions that solve the equation exactly and are fitted to the boundary values, with bounds for the error. The L-shaped region is the main example.

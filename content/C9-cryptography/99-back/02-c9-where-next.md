@@ -18,7 +18,7 @@ Section 10.7 stated the Poisson summation formula for a lattice without proof. N
 
 ## T2 and the geometry of numbers
 
-Chapter 10 proved Minkowski's theorem and used it to bound the shortest vector of a lattice. Number theory uses the same theorem for the lattices that come from number fields. T2 Algebraic Number Theory is the volume of the series on number fields. It is not written yet. The ring $\mathbb{Z}[X]/(X^n + 1)$ of Chapter 11 is an example of the rings that it studies.
+Chapter 10 stated Minkowski's theorem without proof and used it to bound the shortest vector of a lattice. Number theory uses the same theorem for the lattices that come from number fields. T2 Algebraic Number Theory is the volume of the series on number fields, and the proof of the theorem belongs to its Chapter 5. T2 is not written yet. The ring $\mathbb{Z}[X]/(X^n + 1)$ of Chapter 11 is an example of the rings that it studies.
 
 ## Proofs, randomness and quantum computers
 
