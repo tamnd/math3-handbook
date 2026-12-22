@@ -97,3 +97,10 @@ example {k : Type*} [Field k] (f g : k[X]) :
   sorry
 ```
 :::
+
+## Talk about it
+
+- Explain to a friend how two parallel lines meet in the projective plane.
+- Discuss: an ellipse, a parabola and a hyperbola are one and the same conic in $\mathbb{P}^2$, up to coordinates. What is lost, and what is gained?
+- Teach the main idea: why do we need homogeneous equations?
+- Project: draw one cubic curve in the three affine charts of $\mathbb{P}^2$, and let another reader find the points that belong together.
