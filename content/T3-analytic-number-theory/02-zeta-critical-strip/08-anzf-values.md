@@ -2,7 +2,7 @@
 title: Special values and signs
 ---
 
-Two things are still open: the value $\zeta'(0)$ in the constant $B$, and a proof that no zero lies below the first one that we see. The first gives the second.
+Two things are still open: the value $\zeta'(0)$ in the constant $B$, and a proof that no zero lies below the first one that we see.
 
 ## Values on the real line
 

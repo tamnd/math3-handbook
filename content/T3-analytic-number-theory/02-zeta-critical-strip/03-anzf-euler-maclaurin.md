@@ -49,7 +49,7 @@ $$ \int_M^N \tilde B_m \, f^{(m)} = \frac{B_{m + 1}}{m + 1} \big( f^{(m)}(N) - f
 Multiply by $\frac{(-1)^{m + 1}}{m!}$ and put this into the formula for $m$. The result is the formula for $m + 1$.
 :::
 
-The case $m = 1$ is partial summation (@thm:ands-partial-summation) with coefficients $1$. For most functions the sum over $k$ does not converge as $m \to \infty$, because $|B_{2k}|$ grows like $(2k)!/(2\pi)^{2k}$. For each fixed $m$ the last integral can be bounded. C1 treats the formula as a correction of the trapezoidal rule.
+The case $m = 1$ is partial summation (@thm:ands-partial-summation) with coefficients $1$. For most functions the sum over $k$ does not converge as $m \to \infty$, because $|B_{2k}|$ grows like $(2k)!/(2\pi)^{2k}$. For each fixed $m$ the last integral can be bounded.
 
 ## Zeta as a finite sum
 
