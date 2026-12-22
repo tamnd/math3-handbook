@@ -57,7 +57,7 @@ Chứng minh không dùng giả thiết $C$ là tách. Với đường thẳng a
 Trong chứng minh của định lý, ta chỉ dùng trường $k$ để tìm các vành định giá rời rạc. Các iđêan nguyên tố của một miền Dedekind cũng cho các vành như vậy.
 
 ::: proposition prop:vlc-dedekind (Các điểm hữu tỉ là các điểm nguyên)
-Cho $A$ là một [[dedekind-domain|miền Dedekind]] với trường các thương $K$, và cho $X$ là riêng trên $\operatorname{Spec} A$. Khi đó mỗi điểm của $X$ với giá trị trong $K$ trên $\operatorname{Spec} A$ thác triển thành đúng một điểm với giá trị trong $A$:
+Cho $A$ là một [[dedekind-domain|miền Dedekind]] với trường các thương $K$, và cho $X$ là riêng trên $\operatorname{Spec} A$. Khi đó mỗi điểm của $X$ trên $\operatorname{Spec} A$ với giá trị trong $K$ thác triển thành đúng một điểm với giá trị trong $A$:
 $$ X(A) = X(K) . $$ {#eq:vlc-dedekind}
 :::
 
@@ -79,7 +79,7 @@ Một lược đồ không riêng có thể là một lược đồ riêng bị 
 Cho $S$ là một lược đồ tựa compact và tựa tách, và cho $X \to S$ là tách và có kiểu hữu hạn. Khi đó có một lược đồ $\overline{X}$ riêng trên $S$ và một phép nhúng mở $X \to \overline{X}$ trên $S$.
 :::
 
-Đây là **định lý compact hóa Nagata**. Ta không chứng minh nó. Phát biểu là [@stacksproject2026, Tag 0F41]. Nagata chứng minh nó đầu tiên cho các đa tạp [@nagata1962b]. Lược đồ $\overline{X}$ không duy nhất: mặt phẳng là một lược đồ con mở của $\mathbb{P}^2_k$ và của $\mathbb{P}^1_k \times_k \mathbb{P}^1_k$. Với các đường cong chuẩn tắc trên $k$, có nhiều nhất một lựa chọn chuẩn tắc, sai khác một đẳng cấu (@exr:vlc-curves-isomorphic).
+Đây là **định lý compact hóa Nagata**. Ta không chứng minh nó. Phát biểu là [@stacksproject2026, Tag 0F41]. Trước hết Nagata chứng minh nó cho các đa tạp [@nagata1962b]. Lược đồ $\overline{X}$ không duy nhất: mặt phẳng là một lược đồ con mở của $\mathbb{P}^2_k$ và của $\mathbb{P}^1_k \times_k \mathbb{P}^1_k$. Với các đường cong chuẩn tắc trên $k$, có nhiều nhất một lựa chọn chuẩn tắc, sai khác một đẳng cấu (@exr:vlc-curves-isomorphic).
 
 ::: check chk:vlc-curves
 1. Thác triển cấu xạ $t \mapsto (t^2 : t^3 : t)$ từ $\mathbb{A}^1_k \setminus \{0\}$ đến $\mathbb{P}^2_k$ qua điểm $0$, và qua điểm $\infty$ trong $\mathbb{P}^1_k$.

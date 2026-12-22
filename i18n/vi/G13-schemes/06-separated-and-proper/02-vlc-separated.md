@@ -30,8 +30,8 @@ Cho $f : X \to S$ là một cấu xạ giữa các lược đồ.
 
 ::: proof
 1. Một điểm $x$ nằm trong vế trái khi và chỉ khi $p(\Delta_X(x)) = x$ nằm trong $U$ và $q(\Delta_X(x)) = x$ nằm trong $V$.
-2. Lấy một tập mở afin $W = \operatorname{Spec} R$ của $S$ và một tập mở afin $U = \operatorname{Spec} A$ của $X$ với $f(U) \subseteq W$. Theo @thm:fpr-existence, $U \times_S U = \operatorname{Spec}(A \otimes_R A)$. Theo phần 1, nghịch ảnh của nó qua $\Delta_X$ là $U$. Cấu xạ $U \to U \times_S U$ đến từ phép nhân $A \otimes_R A \to A$, $a \otimes b \mapsto ab$. Phép nhân này là toàn ánh, nên $U \to U \times_S U$ là một phép nhúng đóng. Cho $O$ là hợp của mọi tập $U \times_S U$ như vậy. Các tập $U$ phủ $X$, nên $\Delta_X(X) \subseteq O$. Việc một cấu xạ có là phép nhúng đóng hay không có thể được kiểm tra trên một phủ mở của đích. Vậy $X \to O$ là một phép nhúng đóng.
-3. Một phép nhúng đóng có ảnh đóng. Ngược lại, cho $\Delta_X(X)$ là đóng. Khi đó $O$ và phần bù của $\Delta_X(X)$ tạo thành một phủ mở của $X \times_S X$. Trên $O$, cấu xạ là một phép nhúng đóng theo phần 2. Trên phần bù, nó là cấu xạ từ lược đồ rỗng, và đây cũng là một phép nhúng đóng.
+2. Lấy một tập mở afin $W = \operatorname{Spec} R$ của $S$ và một tập mở afin $U = \operatorname{Spec} A$ của $X$ với $f(U) \subseteq W$. Theo @thm:fpr-existence, $U \times_S U = \operatorname{Spec}(A \otimes_R A)$. Theo phần 1, nghịch ảnh của nó qua $\Delta_X$ là $U$. Cấu xạ $U \to U \times_S U$ đến từ phép nhân $A \otimes_R A \to A$, $a \otimes b \mapsto ab$. Phép nhân này là toàn ánh, nên $U \to U \times_S U$ là một phép nhúng đóng. Cho $O$ là hợp của mọi tập $U \times_S U$ như vậy. Các tập $U$ phủ $X$, nên $\Delta_X(X) \subseteq O$. Để biết một cấu xạ có phải là phép nhúng đóng hay không, ta chỉ cần kiểm tra trên một phủ mở của đích. Vậy $X \to O$ là một phép nhúng đóng.
+3. Một phép nhúng đóng có ảnh đóng. Ngược lại, giả sử $\Delta_X(X)$ là đóng. Khi đó $O$ và phần bù của $\Delta_X(X)$ tạo thành một phủ mở của $X \times_S X$. Trên $O$, cấu xạ là một phép nhúng đóng theo phần 2. Trên phần bù, nó là cấu xạ từ lược đồ rỗng, và đây cũng là một phép nhúng đóng.
 :::
 
 ::: definition def:vlc-separated (Cấu xạ tách)
@@ -71,7 +71,7 @@ Cho $S = \bigcup_i S_i$ là một phủ mở, và cho $X_i$ là nghịch ảnh c
 
 1. Khi đó $X = \operatorname{Spec} A$ là afin, và @prop:vlc-cover áp dụng cho phủ với một phần tử.
 2. Hai cấu xạ $T \to X$ có cùng hợp thành đến $S$ thì bằng nhau nếu $X \to S$ là một phép nhúng. Vậy chính $X$ có tính chất của $X \times_S X$, và $\Delta_X$ là một đẳng cấu.
-3. Lấy phủ của $\mathbb{P}^n_R$ gồm các tập mở afin $U_i$ với các vành $A_i = R[x_0/x_i, \dots, x_n/x_i]$ của @eq:schm-pieces. Giao của các tập ứng với $i$ và $j$ là afin, và vành của nó là $A_i$ được thêm vào nghịch đảo của $x_j/x_i$ (@eq:schm-overlap). Nghịch đảo này là $x_i/x_j \in A_j$. Vậy vành này được sinh bởi các ảnh của $A_i$ và $A_j$.
+3. Lấy phủ của $\mathbb{P}^n_R$ gồm các tập mở afin $U_i$ với các vành $A_i = R[x_0/x_i, \dots, x_n/x_i]$ của @eq:schm-pieces. Giao của các tập ứng với $i$ và $j$ là afin, và vành của nó thu được từ $A_i$ bằng cách thêm nghịch đảo của $x_j/x_i$ (@eq:schm-overlap). Nghịch đảo này là $x_i/x_j \in A_j$. Vậy vành này được sinh bởi các ảnh của $A_i$ và $A_j$.
 :::
 
 ::: proposition prop:vlc-separated-rules (Các quy tắc cho cấu xạ tách)
@@ -95,14 +95,14 @@ Một cấu xạ $f : X \to S$ là tựa tách khi và chỉ khi $\Delta_X : X \
 :::
 
 ::: proof
-Các tập $U \times_S V$ với các tập mở afin $W \subseteq S$ và $U, V \subseteq f^{-1}(W)$ là afin và phủ $X \times_S X$. Nghịch ảnh của $U \times_S V$ qua $\Delta_X$ là $U \cap V$. Nếu $f$ là tựa tách thì mọi $U \cap V$ như vậy là tựa compact, và $\Delta_X$ là tựa compact theo @thm:mph-affine-local. Ngược lại, cho $\Delta_X$ là tựa compact, cho $W \subseteq S$ là afin và mở, và cho $P$ và $Q$ là các tập con mở tựa compact của $f^{-1}(W)$. Chúng là các hợp hữu hạn của các tập mở afin $U_i$ và $V_j$. Mỗi $U_i \cap V_j$ là nghịch ảnh của một tập mở afin, nên nó là tựa compact. Vậy $P \cap Q$ là tựa compact.
+Các tập $U \times_S V$ với các tập mở afin $W \subseteq S$ và $U, V \subseteq f^{-1}(W)$ là afin và phủ $X \times_S X$. Nghịch ảnh của $U \times_S V$ qua $\Delta_X$ là $U \cap V$. Nếu $f$ là tựa tách thì mọi $U \cap V$ như vậy là tựa compact, và $\Delta_X$ là tựa compact theo @thm:mph-affine-local. Ngược lại, giả sử $\Delta_X$ là tựa compact, cho $W \subseteq S$ là afin và mở, và cho $P$ và $Q$ là các tập con mở tựa compact của $f^{-1}(W)$. Chúng là các hợp hữu hạn của các tập mở afin $U_i$ và $V_j$. Mỗi $U_i \cap V_j$ là nghịch ảnh của một tập mở afin, nên nó là tựa compact. Vậy $P \cap Q$ là tựa compact.
 
 Một phép nhúng đóng là afin theo @cor:fpr-closed-pieces, nên nó là tựa compact. Điều này cho khẳng định cuối cùng.
 :::
 
 ## Các đa tạp của G7
 
-Cho $k$ là đóng đại số. Theo @thm:schm-varieties, một lược đồ rút gọn $Y$ kiểu hữu hạn trên $k$ cũng là một tiền đa tạp $Y_0$, tức là tập các điểm đóng của nó. Các [[separated-prevariety|tiền đa tạp tách]] của G7 là các tiền đa tạp có đường chéo đóng trong $Y_0 \times Y_0$ (@def:vspc-variety).
+Cho $k$ là đóng đại số. Theo @thm:schm-varieties, một lược đồ rút gọn $Y$ kiểu hữu hạn trên $k$ cũng chính là một tiền đa tạp $Y_0$, tức là tập các điểm đóng của nó. Các [[separated-prevariety|tiền đa tạp tách]] của G7 là các tiền đa tạp có đường chéo đóng trong $Y_0 \times Y_0$ (@def:vspc-variety).
 
 ::: proposition prop:vlc-g7 (Hai định nghĩa trùng nhau)
 Cho $k$ là một trường đóng đại số và $Y$ là một lược đồ rút gọn kiểu hữu hạn trên $k$. Khi đó $Y$ tách trên $k$ khi và chỉ khi $Y_0$ là một tiền đa tạp tách.

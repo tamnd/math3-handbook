@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Một điểm trên một trường các chuỗi
 
-Tiêu chuẩn cho $\mathbb{P}^n$ cho một quy tắc mà một chương trình có thể làm theo. Cho $k((t))$ là trường các chuỗi Laurent hình thức, tức là trường các thương của $k[[t]]$. Một điểm của $\mathbb{P}^n(k((t)))$ được cho bởi $n + 1$ chuỗi. Theo @ex:vlc-projective-space, giới hạn của nó tại $t = 0$ cần một phép chia, rồi ta đặt $t = 0$. Với chương trình, các thành phần là các đa thức Laurent, nên chúng có hữu hạn hạng tử.
+Áp dụng cho $\mathbb{P}^n$, tiêu chuẩn cho ta một quy tắc mà một chương trình có thể làm theo. Cho $k((t))$ là trường các chuỗi Laurent hình thức, tức là trường các thương của $k[[t]]$. Một điểm của $\mathbb{P}^n(k((t)))$ được cho bởi $n + 1$ chuỗi. Theo @ex:vlc-projective-space, giới hạn của nó tại $t = 0$ cần một phép chia, rồi ta đặt $t = 0$. Với chương trình, các thành phần là các đa thức Laurent, nên chúng có hữu hạn hạng tử.
 
 ::: algorithm alg:vlc-limit (Giới hạn của một điểm tại t = 0)
 *Đầu vào:* các đa thức Laurent $f_0, \dots, f_n$ trên $k$, không phải tất cả đều bằng $0$. *Đầu ra:* giới hạn của $(f_0 : \dots : f_n)$ trong $\mathbb{P}^n(k)$ tại $t = 0$.
@@ -17,7 +17,7 @@ Tiêu chuẩn cho $\mathbb{P}^n$ cho một quy tắc mà một chương trình c
 2. Đưa ra vectơ gồm các hệ số của $t^m$ trong $f_0, \dots, f_n$.
 :::
 
-*Vì sao thuật toán đúng.* Vectơ $t^{-m}(f_0, \dots, f_n)$ cho cùng một điểm trên $k((t))$. Các thành phần của nó nằm trong $k[[t]]$, và ít nhất một thành phần có hạng tử hằng khác không. Vậy nó là unimodular, và nó cho phép nâng trên $k[[t]]$. Giới hạn là giá trị của nó tại $t = 0$.
+*Vì sao thuật toán đúng.* Vectơ $t^{-m}(f_0, \dots, f_n)$ cho cùng một điểm trên $k((t))$. Các thành phần của nó nằm trong $k[[t]]$, và ít nhất một thành phần có hạng tử tự do khác không. Vậy nó là unimodular, và nó cho phép nâng trên $k[[t]]$. Giới hạn là giá trị của nó tại $t = 0$.
 
 ```go file=examples/G13/limits/limits.go region=limit
 // Limit returns the limit at t = 0 of the point (f[0] : ... : f[n]). Not all f[i] are 0.
@@ -42,7 +42,7 @@ func Limit(f []Laurent) []*big.Rat {
 ```
 
 ::: example ex:vlc-limit (Một đường cong trong mặt phẳng)
-Điểm $(t : t^2 : t^3)$ có $m = 1$ và có giới hạn $(1 : 0 : 0)$. Ta có thể thấy điều này bằng tay, vì $(t : t^2 : t^3) = (1 : t : t^2)$. Tại $t = \infty$ ta viết $s = 1/t$. Cũng điểm ấy là $(s^{-1} : s^{-2} : s^{-3})$ với số mũ nhỏ nhất $-3$, và giới hạn là $(0 : 0 : 1)$.
+Điểm $(t : t^2 : t^3)$ có $m = 1$ và có giới hạn $(1 : 0 : 0)$. Ta có thể thấy điều này bằng tay, vì $(t : t^2 : t^3) = (1 : t : t^2)$. Tại $t = \infty$ ta viết $s = 1/t$. Điểm ấy cũng là $(s^{-1} : s^{-2} : s^{-3})$ với số mũ nhỏ nhất $-3$, và giới hạn là $(0 : 0 : 1)$.
 :::
 
 Nếu một thành phần của đầu vào là một chuỗi với vô hạn hạng tử, chương trình chỉ cần hạng tử khác không đầu tiên của nó. Nhưng từ hữu hạn hệ số bằng không, nó không thể biết rằng một chuỗi là $0$. Vậy một chương trình cho mọi chuỗi cần có một cận cho cấp như một phần của đầu vào.
@@ -83,9 +83,9 @@ func Reduce(a []*big.Rat, p *big.Int) []*big.Int {
 ```
 
 ::: example ex:vlc-reduce (Một điểm, hai phương pháp)
-Cho $P = (2/3 : 4/5)$. *Với các định giá.* Các giá trị của hai thành phần tại $2$ là $1$ và $2$. Vậy $m = 1$, và $P$ trở thành $(1 : 0)$ modulo $2$. Tại $3$ các giá trị là $-1$ và $0$, và phép rút gọn là $(1 : 0)$. Tại $5$ chúng là $0$ và $-1$, và phép rút gọn là $(0 : 1)$. Tại $7$ cả hai là $0$. Ta có $3^{-1} = 5$ và $5^{-1} = 3$ trong $\mathbb{F}_7$, nên các thành phần là $10 = 3$ và $12 = 5$.
+Cho $P = (2/3 : 4/5)$. *Bằng các định giá.* Các giá trị của hai thành phần tại $2$ là $1$ và $2$. Vậy $m = 1$, và $P$ trở thành $(1 : 0)$ modulo $2$. Tại $3$ các giá trị là $-1$ và $0$, và phép rút gọn là $(1 : 0)$. Tại $5$ chúng là $0$ và $-1$, và phép rút gọn là $(0 : 1)$. Tại $7$ cả hai là $0$. Ta có $3^{-1} = 5$ và $5^{-1} = 3$ trong $\mathbb{F}_7$, nên các thành phần là $10 = 3$ và $12 = 5$.
 
-*Với một mẫu số chung.* Nhân với $15$ rồi chia cho $2$. Ta được $P = (5 : 6)$, và ta rút gọn vectơ này modulo từng số nguyên tố:
+*Bằng một mẫu số chung.* Nhân với $15$ rồi chia cho $2$. Ta được $P = (5 : 6)$, và ta rút gọn vectơ này modulo từng số nguyên tố:
 
 | $p$ | $2$ | $3$ | $5$ | $7$ | $11$ | $13$ |
 |---|---|---|---|---|---|---|

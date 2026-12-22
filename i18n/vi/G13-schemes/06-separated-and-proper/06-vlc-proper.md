@@ -55,7 +55,7 @@ Cho $X$ riêng trên $S$, cho $Y$ tách trên $S$, và cho $u : X \to Y$ là m�
 Theo @prop:vlc-proper-rules, $u$ là riêng, nên $u(X)$ là đóng. Cho $Z = u(X)$ với cấu trúc rút gọn của nó, và cho $Y$ có kiểu hữu hạn trên $S$. Khi đó $Z \to Y \to S$ là tách và có kiểu hữu hạn. Cho $S' \to S$ là một cấu xạ, và cho $C$ là một tập con đóng của $Z' = Z \times_S S'$. Nghịch ảnh của $Z$ qua $u$ là $X$, nên $X' = X \times_S S' \to Y \times_S S'$ có ảnh nằm trong tập đóng $Z'$. Ảnh này là toàn bộ $Z'$: một điểm $z'$ của $Z'$ nằm trên một $z \in Z$ và một $s' \in S'$ nào đó, và $z = u(x)$. Áp dụng @prop:fpr-points cho $X' = X \times_Y (Y \times_S S')$, ta có một điểm của $X'$ nằm trên $x$ và $z'$. Vậy $C$ và nghịch ảnh của nó trong $X'$ có cùng ảnh trong $S'$. Vì $X$ là riêng trên $S$, ảnh này là một tập đóng.
 :::
 
-Vậy một lược đồ riêng trên $k$ là đóng trong mỗi lược đồ tách chứa nó. Một lược đồ con mở của một lược đồ tách liên thông trên $k$ chỉ riêng trên $k$ khi nó là rỗng hoặc là toàn bộ. Hãy so sánh điều này với một tập con compact của một không gian Hausdorff liên thông.
+Vậy một lược đồ riêng trên $k$ là đóng trong mỗi lược đồ tách chứa nó. Một lược đồ con mở của một lược đồ tách liên thông trên $k$ là riêng trên $k$ chỉ khi nó là rỗng hoặc là toàn bộ. Hãy so sánh điều này với một tập con compact của một không gian Hausdorff liên thông.
 
 ## Các hàm trên một lược đồ riêng
 

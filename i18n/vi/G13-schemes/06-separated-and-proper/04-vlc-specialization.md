@@ -20,7 +20,7 @@ Cho $X$ là một lược đồ và $x, y \in X$. Điểm $x$ là một **điể
 
 Trong $\operatorname{Spec} A$, iđêan nguyên tố $\mathfrak{q}$ là một điểm đặc biệt hóa của $\mathfrak{p}$ khi và chỉ khi $\mathfrak{p} \subseteq \mathfrak{q}$. Nếu $x$ nằm trong một tập mở $U$ thì mọi điểm tổng quát hóa của $x$ nằm trong $U$. Một ánh xạ liên tục $f$ biến một điểm đặc biệt hóa của $y$ thành một điểm đặc biệt hóa của $f(y)$.
 
-Mỗi tập đóng là ổn định qua đặc biệt hóa. Điều ngược lại là sai. Tập mọi điểm đóng của $\mathbb{A}^1_k$ là ổn định qua đặc biệt hóa, và nó không đóng. Nó là ảnh của hợp rời của các lược đồ $\operatorname{Spec}\kappa(x)$ trên mọi điểm đóng $x$. Hợp này không tựa compact, và định lý tiếp theo cho thấy rằng đây chính là lý do.
+Mỗi tập đóng là ổn định qua đặc biệt hóa. Điều ngược lại là sai. Tập mọi điểm đóng của $\mathbb{A}^1_k$ là ổn định qua đặc biệt hóa, và nó không đóng. Nó là ảnh của hợp rời của các lược đồ $\operatorname{Spec}\kappa(x)$ lấy trên mọi điểm đóng $x$. Hợp này không tựa compact, và định lý tiếp theo cho thấy rằng đây chính là lý do.
 
 ::: theorem thm:vlc-closed-image (Ảnh và phép đặc biệt hóa)
 Cho $f : X \to Y$ là một cấu xạ tựa compact.
@@ -32,7 +32,7 @@ Cho $f : X \to Y$ là một cấu xạ tựa compact.
 ::: proof
 Phần 2 suy ra từ phần 1. Với phần 1, cho $y \in \overline{f(X)}$, và cho $V$ là một tập mở afin của $Y$ chứa $y$. Khi đó $y$ nằm trong bao đóng của $f(X) \cap V$ trong $V$. Vậy ta có thể thay $Y$ bằng $V$ và $X$ bằng $f^{-1}(V)$, và giả sử rằng $Y = \operatorname{Spec} A$ và $X$ là tựa compact. Khi đó $X$ là một hợp hữu hạn của các tập mở afin $U_i$. Ta thay $X$ bằng hợp rời của các $U_i$. Việc này không làm thay đổi ảnh. Một hợp rời hữu hạn của các lược đồ afin là afin, nên $X = \operatorname{Spec} B$.
 
-Cho $I$ là hạt nhân của $A \to B$. Nếu $a \in A$ triệt tiêu trên $f(X)$ thì ảnh của nó trong $B$ là lũy linh, nên một lũy thừa nào đó của $a$ nằm trong $I$. Vậy $\overline{f(X)} = V(I)$, và iđêan nguyên tố $\mathfrak{p}$ của $y$ chứa $I$. Áp dụng @prop:prsp-minimal-exist cho $A/I$, ta có một iđêan nguyên tố $\mathfrak{q}$ với $I \subseteq \mathfrak{q} \subseteq \mathfrak{p}$, cực tiểu trong số các iđêan nguyên tố chứa $I$. Ta chứng tỏ rằng $\mathfrak{q} \in f(X)$. Vành $A/I$ là một vành con của $B$. Phép địa phương hóa tại $\mathfrak{q}$ là khớp, nên $(A/I)_{\mathfrak{q}} \subseteq B_{\mathfrak{q}}$, và $B_{\mathfrak{q}} \ne 0$. Một iđêan nguyên tố của $B_{\mathfrak{q}}$ nằm trên một iđêan nguyên tố của $(A/I)_{\mathfrak{q}}$, và vành này chỉ có một iđêan nguyên tố. Vậy có một iđêan nguyên tố của $B$ nằm trên $\mathfrak{q}$.
+Cho $I$ là hạt nhân của $A \to B$. Nếu $a \in A$ triệt tiêu trên $f(X)$ thì ảnh của nó trong $B$ là lũy linh, nên một lũy thừa nào đó của $a$ nằm trong $I$. Vậy $\overline{f(X)} = V(I)$, và iđêan nguyên tố $\mathfrak{p}$ của $y$ chứa $I$. Áp dụng @prop:prsp-minimal-exist cho $A/I$, ta có một iđêan nguyên tố $\mathfrak{q}$ với $I \subseteq \mathfrak{q} \subseteq \mathfrak{p}$, tối tiểu trong số các iđêan nguyên tố chứa $I$. Ta chứng tỏ rằng $\mathfrak{q} \in f(X)$. Vành $A/I$ là một vành con của $B$. Phép địa phương hóa tại $\mathfrak{q}$ là khớp, nên $(A/I)_{\mathfrak{q}} \subseteq B_{\mathfrak{q}}$, và $B_{\mathfrak{q}} \ne 0$. Một iđêan nguyên tố của $B_{\mathfrak{q}}$ nằm trên một iđêan nguyên tố của $(A/I)_{\mathfrak{q}}$, và vành này chỉ có một iđêan nguyên tố. Vậy có một iđêan nguyên tố của $B$ nằm trên $\mathfrak{q}$.
 :::
 
 Với cấu trúc rút gọn trên một tập con đóng, định lý mô tả các ánh xạ đóng.
@@ -45,7 +45,7 @@ Cho $f : X \to Y$ là một cấu xạ tựa compact. Các điều sau tương �
 :::
 
 ::: proof
-Cho điều 1 đúng. Tập $f(\overline{\{x\}})$ là đóng và chứa $f(x)$. Vậy nó chứa $y'$. Bây giờ cho điều 2 đúng, và cho $Z$ là một tập con đóng, với cấu trúc rút gọn của nó (@prop:fpr-reduced). Phép nhúng đóng $Z \to X$ là tựa compact, nên $Z \to Y$ là tựa compact. Theo điều 2, ảnh của $Z$ ổn định qua đặc biệt hóa, vì $Z$ chứa mọi điểm đặc biệt hóa của các điểm của nó. Theo @thm:vlc-closed-image, ảnh này là đóng.
+Giả sử điều 1 đúng. Tập $f(\overline{\{x\}})$ là đóng và chứa $f(x)$. Vậy nó chứa $y'$. Bây giờ giả sử điều 2 đúng, và cho $Z$ là một tập con đóng, với cấu trúc rút gọn của nó (@prop:fpr-reduced). Phép nhúng đóng $Z \to X$ là tựa compact, nên $Z \to Y$ là tựa compact. Theo điều 2, ảnh của $Z$ ổn định qua đặc biệt hóa, vì $Z$ chứa mọi điểm đặc biệt hóa của các điểm của nó. Theo @thm:vlc-closed-image, ảnh này là đóng.
 :::
 
 ## Mỗi phép đặc biệt hóa đến từ một vành định giá
@@ -72,9 +72,9 @@ Trên $\operatorname{Spec} K$, nó được cho bởi $A \subseteq \kappa(\eta) 
 Lược đồ $X$ có thể có các hàm lũy linh tại $\eta$, và $\eta$ không nhất thiết là điểm tổng quát của một thành phần của $X$. Lược đồ con đóng rút gọn $Z$ loại bỏ cả hai khó khăn này. Ta cho phép một trường $K$ lớn hơn $\kappa(\eta)$, vì trong các tiêu chuẩn, $K$ thuộc về một điểm của một lược đồ khác.
 
 ::: example ex:vlc-rank-two (Hai bước trong một vành định giá)
-Lấy $X = \mathbb{A}^2_k = \operatorname{Spec} k[x, y]$ và định giá $v$ trên $K = k(x, y)$ của @ex:dede-lex. Giá trị của một đa thức là cặp $(i, j)$ nhỏ nhất theo thứ tự từ điển sao cho $x^iy^j$ xuất hiện trong đa thức đó. Cho $R$ là vành định giá. Khi đó $k[x, y] \subset R$, vì mọi cặp này ít nhất là $(0, 0)$. Vành $R$ có các iđêan nguyên tố
+Lấy $X = \mathbb{A}^2_k = \operatorname{Spec} k[x, y]$ và định giá $v$ trên $K = k(x, y)$ của @ex:dede-lex. Giá trị của một đa thức là cặp $(i, j)$ nhỏ nhất theo thứ tự từ điển sao cho $x^iy^j$ xuất hiện trong đa thức đó. Cho $R$ là vành định giá. Khi đó $k[x, y] \subset R$, vì mọi cặp này đều lớn hơn hoặc bằng $(0, 0)$. Vành $R$ có các iđêan nguyên tố
 $$ 0 \ \subset\ \mathfrak{p} = \{ \varphi : v(\varphi) = (i, j) \text{ với } i > 0 \text{, hoặc } \varphi = 0 \} \ \subset\ \mathfrak{m} = \{ \varphi : v(\varphi) > (0, 0) \text{, hoặc } \varphi = 0 \} . $$ {#eq:vlc-rank-two}
-Một đa thức nằm trong $\mathfrak{p}$ khi $x$ xuất hiện trong mỗi hạng tử của nó, và nằm trong $\mathfrak{m}$ khi nó không có hạng tử hằng. Vậy các giao với $k[x, y]$ là $0$, $(x)$ và $(x, y)$. Cấu xạ $\operatorname{Spec} R \to \mathbb{A}^2_k$ chạy qua cả xích $\eta$, $\xi$, $o$ của @fig:vlc-specialization. Với một vành định giá rời rạc, $\operatorname{Spec} R$ có hai điểm, nên nó cho thấy một bước.
+Một đa thức nằm trong $\mathfrak{p}$ khi $x$ xuất hiện trong mỗi hạng tử của nó, và nằm trong $\mathfrak{m}$ khi nó không có hạng tử tự do. Vậy các giao với $k[x, y]$ là $0$, $(x)$ và $(x, y)$. Cấu xạ $\operatorname{Spec} R \to \mathbb{A}^2_k$ chạy qua cả xích $\eta$, $\xi$, $o$ của @fig:vlc-specialization. Với một vành định giá rời rạc, $\operatorname{Spec} R$ có hai điểm, nên nó cho thấy một bước.
 :::
 
 Cho $X$ là Noether địa phương, cho $x \ne \eta$, và cho $K$ là một mở rộng hữu hạn sinh của $\kappa(\eta)$. Khi đó có thể chọn $R$ là một vành định giá rời rạc. Lý do là một dạng mạnh hơn của @thm:dede-existence cho các miền nguyên địa phương Noether [@stacksproject2026, Tag 00PH]. Ta không chứng minh dạng này, và các chứng minh của ta không dùng nó.

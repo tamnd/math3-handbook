@@ -26,7 +26,7 @@ reviewed_by: ""
 1. Có, với $n \ge 1$. Theo quy nạp, nó là giao của các tập mở afin $U_1 \cap \dots \cap U_{n - 1}$ và $U_n$, và @prop:vlc-affine-intersection áp dụng được.
 2. Iđêan của đồ thị là $(y - x^2)$. Lược đồ con $E$ của đường thẳng có iđêan $(x^2 - x)$. Nó gồm các điểm $0$ và $1$.
 3. Lược đồ $\operatorname{Spec}\mathbb{Z}$ là nguyên với trường thặng dư $\mathbb{Q}$ tại điểm tổng quát. Vậy đây là phần 2 của @prop:vlc-agree.
-4. Chứng minh dùng rằng $E$ là đóng. Trong một lược đồ không tách, tập mà trên đó hai cấu xạ trùng nhau có thể trù mật và khác $T$, như trong @ex:vlc-agree-fails.
+4. Chứng minh dùng tính đóng của $E$. Trong một lược đồ không tách, tập mà trên đó hai cấu xạ trùng nhau có thể trù mật và khác $T$, như trong @ex:vlc-agree-fails.
 :::
 
 ::: answer chk:vlc-specialization
@@ -38,7 +38,7 @@ reviewed_by: ""
 
 ::: answer chk:vlc-valuative-separated
 1. Cho $X = \operatorname{Spec} B$. Một phép nâng là một đồng cấu $B \to R$, và hợp thành của nó với $R \to K$ đã cho trước. Ánh xạ $R \to K$ là đơn ánh, nên có nhiều nhất một phép nâng.
-2. Vành địa phương tại $z$ là một miền nguyên địa phương với đúng trường các thương cần có, nhưng nó không nhất thiết là một vành định giá. Giả thiết chỉ nói về các vành định giá. Vậy ta cần một vành lớn hơn trội hơn nó.
+2. Vành địa phương tại $z$ là một miền nguyên địa phương với đúng trường các thương cần có, nhưng nó không nhất thiết là một vành định giá. Giả thiết chỉ nói về các vành định giá. Vậy ta cần một vành lớn hơn và trội hơn nó.
 3. Một biểu đồ cho $U \to S$ với hai phép nâng cho một biểu đồ cho $X \to S$ với hai phép nâng. Chúng khác nhau, vì $U \to X$ là một phép nhúng mở, nên nó là một đơn cấu.
 4. Trong tích $\operatorname{Spec} A \times_k \operatorname{Spec} A$, đường chéo của $X$ gồm các điểm $(n, n)$. Bao đóng của nó là cả đường chéo, với một điểm mới là $(\infty, \infty)$.
 :::
@@ -109,7 +109,7 @@ Cho $\pi$ là một phần tử đơn trị hóa. Khi đó $K = R[1/\pi]$ đư�
 
 Với $R$ tổng quát, câu trả lời là không. Cho $K$ được sinh trên $R$ bởi hữu hạn phần tử. Chúng có một mẫu số chung $g \in R$, nên $K = R_g$. Khi đó mỗi iđêan nguyên tố khác không của $R$ chứa $g$. Vậy chỉ cần tìm một vành định giá trong đó các iđêan nguyên tố khác không có giao là $(0)$.
 
-Cho $K = k(x_1, x_2, x_3, \dots)$ với vô hạn biến. Các số mũ của một đơn thức là một dãy các số nguyên với hữu hạn số khác không. So sánh hai dãy như vậy tại chỗ cuối cùng mà chúng khác nhau. Với một đa thức $f \ne 0$, cho $v(f)$ là số mũ nhỏ nhất xuất hiện trong $f$, và cho $v(f/g) = v(f) - v(g)$. Đây là một định giá, như trong @ex:dede-lex, vì tích của các hạng tử nhỏ nhất của $f$ và $g$ là hạng tử nhỏ nhất của $fg$. Cho $R$ là vành định giá của nó.
+Cho $K = k(x_1, x_2, x_3, \dots)$ với vô hạn biến. Các số mũ của một đơn thức là một dãy các số nguyên với hữu hạn số khác không. So sánh hai dãy như vậy tại chỗ cuối cùng mà chúng khác nhau. Với một đa thức $f \ne 0$, cho $v(f)$ là dãy số mũ nhỏ nhất xuất hiện trong $f$, và cho $v(f/g) = v(f) - v(g)$. Đây là một định giá, như trong @ex:dede-lex, vì tích của các hạng tử nhỏ nhất của $f$ và $g$ là hạng tử nhỏ nhất của $fg$. Cho $R$ là vành định giá của nó.
 
 Cho $\mathfrak{p}_n$ gồm $0$ và mọi $f$ có $v(f) > m\,v(x_n)$ với mỗi số nguyên $m$. Đây là một iđêan nguyên tố của $R$, và nó chứa $x_{n + 1}$, nên nó khác $0$. Cho $f \in R$ với $f \ne 0$, và cho mọi thành phần của $v(f)$ sau chỗ thứ $n$ là $0$. Khi đó $v(f) \le m\,v(x_n)$ với một $m$ nào đó, nên $f \notin \mathfrak{p}_n$. Vậy giao của mọi $\mathfrak{p}_n$ là $(0)$.
 :::
@@ -126,7 +126,7 @@ Lược đồ $\operatorname{Spec} A$ có kiểu hữu hạn trên $k$, nên $A 
 ::: solution exr:vlc-cancel
 Như trong @eq:vlc-graph, $f$ là hợp thành của đồ thị $X \to X \times_Z Y$ và phép chiếu $X \times_Z Y \to Y$. Đồ thị là một phép nhúng đóng, vì $g$ là tách. Phép chiếu là một phép đổi cơ sở của $g \circ f$, nên nó là riêng. Vậy $f$ là riêng theo @prop:vlc-proper-rules.
 
-Với ví dụ, cho $Y$ là đường thẳng có hai gốc, $g : Y \to \mathbb{A}^1_k$ là cấu xạ $t$, và $f$ là phép bao hàm của một trong hai đường thẳng. Khi đó $g \circ f$ là cấu xạ đồng nhất. Ảnh của $f$ là mở và trù mật, và nó không phải là $Y$. Vậy nó không đóng, và $f$ không phải là riêng.
+Để có ví dụ, cho $Y$ là đường thẳng có hai gốc, $g : Y \to \mathbb{A}^1_k$ là cấu xạ $t$, và $f$ là phép bao hàm của một trong hai đường thẳng. Khi đó $g \circ f$ là cấu xạ đồng nhất. Ảnh của $f$ là mở và trù mật, và nó không phải là $Y$. Vậy nó không đóng, và $f$ không phải là riêng.
 :::
 
 ::: solution exr:vlc-g7
@@ -162,7 +162,7 @@ Cho $K$ là trường hàm chung. Điểm tổng quát của $C'$ cho một cấ
 ::: solution exr:vlc-quasi-finite
 Một cấu xạ riêng là tách, nên @thm:mph-zariski cho $f = g \circ j$ với một phép nhúng mở $j : X \to \overline{X}$ và một cấu xạ hữu hạn $g$. Vì $g$ là tách và $f$ là riêng, $j$ là riêng theo @exr:vlc-cancel. Vậy $j(X)$ là mở và đóng trong $\overline{X}$, và $j$ là một phép nhúng đóng (@exr:vlc-closed-immersion). Các phép nhúng đóng là hữu hạn, và một hợp thành của các cấu xạ hữu hạn là hữu hạn.
 
-Với ví dụ, lấy hợp rời của $\mathbb{A}^1_k \setminus \{0\}$ và $\mathbb{A}^1_k$ với cấu xạ của nó đến $\mathbb{A}^1_k$. Các thớ có một hoặc hai điểm. Phần $\mathbb{A}^1_k \setminus \{0\}$ là đóng, và ảnh của nó không đóng. Vậy cấu xạ không hữu hạn.
+Để có ví dụ, lấy hợp rời của $\mathbb{A}^1_k \setminus \{0\}$ và $\mathbb{A}^1_k$ với cấu xạ của nó đến $\mathbb{A}^1_k$. Các thớ có một hoặc hai điểm. Phần $\mathbb{A}^1_k \setminus \{0\}$ là đóng, và ảnh của nó không đóng. Vậy cấu xạ không hữu hạn.
 :::
 
 ::: solution exr:vlc-random

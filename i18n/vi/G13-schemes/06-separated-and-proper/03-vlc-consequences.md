@@ -29,7 +29,7 @@ Cơ sở phải là afin. Mặt phẳng có hai gốc tách trên chính nó qua
 Cho $X$ và $Y$ là các lược đồ trên $S$. Đồ thị của một $S$-cấu xạ $u : X \to Y$ là cấu xạ $\Gamma_u = (\mathrm{id}_X, u) : X \to X \times_S Y$. Trong giải tích, đồ thị của một hàm liên tục là một tập đóng. Với các lược đồ, điều này phụ thuộc vào đích (@fig:vlc-graph).
 
 ::: figure fig:vlc-graph {fig=g13-vlc-graph width=0.95}
-Hai đồ thị trên đường thẳng $X = \mathbb{A}^1$. Trái: đồ thị của $x \mapsto x^2$ trong tích với đường thẳng là đóng. Phải: đồ thị của phép bao hàm $X$ vào đường thẳng có hai gốc. Tích có hai điểm trên cặp gồm hai số không, và đồ thị chỉ chứa điểm phía dưới. Vòng tròn rỗng nằm trong bao đóng của đồ thị.
+Hai đồ thị trên đường thẳng $X = \mathbb{A}^1$. Trái: đồ thị của $x \mapsto x^2$ trong tích với đường thẳng là đóng. Phải: đồ thị của phép bao hàm $X$ vào đường thẳng có hai gốc. Trên cặp có cả hai tọa độ bằng không, tích có hai điểm, và đồ thị chỉ chứa điểm phía dưới. Vòng tròn rỗng nằm trong bao đóng của đồ thị.
 :::
 
 ::: proposition prop:vlc-graph (Đồ thị và bộ cân bằng là đóng)

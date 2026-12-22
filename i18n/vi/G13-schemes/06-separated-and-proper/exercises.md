@@ -28,7 +28,7 @@ Cho $f : X \to Y$ và $g : Y \to Z$ là tách. Chứng tỏ rằng $g \circ f$ l
 :::
 
 ::: exercise exr:vlc-two-planes {level=2}
-Dán hai bản sao $U_1$ và $U_2$ của $\mathbb{A}^2_k$ dọc theo phần bù của các gốc tọa độ bằng ánh xạ đồng nhất. Cho $X$ là kết quả.
+Dán hai bản sao $U_1$ và $U_2$ của $\mathbb{A}^2_k$ dọc theo phần bù của các gốc tọa độ bằng ánh xạ đồng nhất. Gọi kết quả là $X$.
 
 1. Chứng tỏ rằng $U_1 \cap U_2$ không phải là afin, và $X$ không tách trên $k$.
 2. Tìm một biểu đồ định giá cho $X \to \operatorname{Spec} k$ có hai phép nâng.

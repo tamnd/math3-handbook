@@ -26,7 +26,7 @@ Cho $f' : X' \to S'$ là phép đổi cơ sở của $f : X \to S$ dọc theo $g
 Ta có $f \circ p \circ a' = g \circ f' \circ a' = g \circ b' \circ j$, nên cặp thứ hai là một biểu đồ. Nếu $c'$ là một phép nâng của biểu đồ thứ nhất thì $p \circ c'$ là một phép nâng của biểu đồ thứ hai. Ngược lại, cho $c$ là một phép nâng của biểu đồ thứ hai. Theo tính chất phổ dụng, có đúng một $c' : \operatorname{Spec} R \to X'$ với $p \circ c' = c$ và $f' \circ c' = b'$. Các cấu xạ $c' \circ j$ và $a'$ có cùng hợp thành với $p$ và với $f'$, nên chúng bằng nhau. Vậy $c'$ là một phép nâng, và nó là phép nâng duy nhất trên $c$.
 :::
 
-Vậy các điều kiện “mỗi biểu đồ có nhiều nhất một phép nâng” và “mỗi biểu đồ có ít nhất một phép nâng” được bảo toàn khi đổi cơ sở. Áp dụng bổ đề với $S' = \operatorname{Spec} R$ và $g = b$. Các phép nâng của một biểu đồ là các lát cắt của $X_R = X \times_S \operatorname{Spec} R \to \operatorname{Spec} R$ thác triển một lát cắt cho trước trên $\operatorname{Spec} K$.
+Vậy các điều kiện “mỗi biểu đồ có nhiều nhất một phép nâng” và “mỗi biểu đồ có ít nhất một phép nâng” được bảo toàn khi đổi cơ sở. Áp dụng bổ đề với $S' = \operatorname{Spec} R$ và $g = b$. Khi đó các phép nâng của một biểu đồ là các lát cắt của $X_R = X \times_S \operatorname{Spec} R \to \operatorname{Spec} R$ thác triển một lát cắt cho trước trên $\operatorname{Spec} K$.
 
 ## Tiêu chuẩn
 
@@ -49,7 +49,7 @@ Cho $X$ là đường thẳng có hai gốc trên $k$, và $R = k[t]_{(t)}$. Đi
 :::
 
 ::: example ex:vlc-not-quasi-separated (Không có tính tựa tách thì tiêu chuẩn sai)
-Cho $A$ là vành các dãy $\mathbb{N} \to k$ là hằng kể từ một chỗ nào đó. Với mỗi $n \in \mathbb{N}$, các dãy có $a_n = 0$ tạo thành một iđêan nguyên tố, và các dãy có giá trị cuối cùng $0$ cũng vậy. Ta gọi các điểm này là $n$ và $\infty$.
+Cho $A$ là vành các dãy $\mathbb{N} \to k$ không đổi kể từ một chỗ nào đó. Với mỗi $n \in \mathbb{N}$, các dãy có $a_n = 0$ tạo thành một iđêan nguyên tố, và các dãy có giá trị cuối cùng $0$ cũng vậy. Ta gọi các điểm này là $n$ và $\infty$.
 
 *Đây là tất cả các điểm, và mỗi vành địa phương là $k$.* Cho $\mathfrak{p}$ là một iđêan nguyên tố không phải là một điểm $n$. Dãy $e_n$ với phần tử $1$ tại $n$ và $0$ ở những chỗ khác thỏa mãn $e_n(1 - e_n) = 0$. Nếu $1 - e_n \in \mathfrak{p}$ thì $\mathfrak{p}$ chứa iđêan tối đại của $n$, vì $a = a(1 - e_n)$ khi $a_n = 0$. Vậy $e_n \in \mathfrak{p}$ với mọi $n$. Các phần tử này sinh ra iđêan của $\infty$, và iđêan này là tối đại. Nếu $a$ có giá trị $0$ tại một điểm thì $a$ bị triệt tiêu bởi một phần tử lũy đẳng có giá trị $1$ ở đó. Vậy $a$ là $0$ trong vành địa phương, và vành địa phương là $k$.
 
@@ -61,6 +61,6 @@ Các vành định giá như $k[t]_{(t)}$ dễ xử lý hơn các vành định 
 ::: check chk:vlc-valuative-separated
 1. Vì sao một cấu xạ $X \to S$ giữa các lược đồ afin có nhiều nhất một phép nâng cho mỗi biểu đồ? Hãy lập luận bằng các vành.
 2. Trong chứng minh của @thm:vlc-separated, vì sao ta không thể lấy $R$ là vành địa phương của $z$ trên bao đóng của $z_0$?
-3. Cho mỗi biểu đồ định giá cho $f : X \to S$ có nhiều nhất một phép nâng, và cho $U$ là một lược đồ con mở của $X$. Chứng tỏ rằng các biểu đồ cho $U \to S$ có nhiều nhất một phép nâng.
+3. Giả sử mỗi biểu đồ định giá cho $f : X \to S$ có nhiều nhất một phép nâng, và cho $U$ là một lược đồ con mở của $X$. Chứng tỏ rằng các biểu đồ cho $U \to S$ có nhiều nhất một phép nâng.
 4. Trong @ex:vlc-not-quasi-separated, tìm bao đóng của đường chéo trong tích của hai mảnh.
 :::

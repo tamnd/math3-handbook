@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Đúng một phép nâng
 
-Tính tách nghĩa là một điểm chuyển động có nhiều nhất một giới hạn. Tính riêng thêm vào rằng nó có một giới hạn. Như trong @sec:vlc-valuative-separated, phép thử chạy trên mọi vành định giá.
+Tính tách nghĩa là một điểm chuyển động có nhiều nhất một giới hạn. Tính riêng đòi hỏi thêm rằng nó có một giới hạn. Như trong @sec:vlc-valuative-separated, phép thử chạy trên mọi vành định giá.
 
 ::: theorem thm:vlc-proper (Tiêu chuẩn định giá của tính riêng)
 Cho $f : X \to S$ là một cấu xạ tựa tách kiểu hữu hạn. Khi đó $f$ là riêng khi và chỉ khi mỗi biểu đồ định giá cho $f$ có đúng một phép nâng.
@@ -26,11 +26,11 @@ $$ R \subseteq O \subseteq K , \qquad \mathfrak{m}_R \subseteq \mathfrak{m}_O . 
 Ta khẳng định rằng $O = R$. Cho $e \in O$ với $e \notin R$. Vì $R$ là một vành định giá, $e^{-1} \in \mathfrak{m}_R \subseteq \mathfrak{m}_O$. Khi đó $1 = e \cdot e^{-1} \in \mathfrak{m}_O$, mâu thuẫn. Vậy cấu xạ chính tắc của điểm $z$ là một cấu xạ $\operatorname{Spec} R = \operatorname{Spec} O \to Z \to X_R$ trên $\operatorname{Spec} R$. Tại điểm tổng quát nó là $a'$. Vậy nó là một phép nâng của biểu đồ gồm $a'$ và cấu xạ đồng nhất của $\operatorname{Spec} R$. Theo @lem:vlc-lifts, hợp thành của nó với $X_R \to X$ là một phép nâng của $(a, b)$.
 :::
 
-Đây là **tiêu chuẩn định giá của tính riêng**. Chứng minh cho thấy mỗi giả thiết làm gì.
+Đây là **tiêu chuẩn định giá của tính riêng**. Chứng minh cho thấy mỗi giả thiết có vai trò gì.
 
 - Chiều “tính riêng cho đúng một phép nâng” chỉ dùng giả thiết $f$ là tách và đóng phổ dụng.
-- Điều kiện “có một phép nâng cho mỗi biểu đồ” cho tính “đóng phổ dụng” với chỉ giả thiết tựa compact. Ta cần giả thiết này cho @cor:vlc-closed-map. Hợp rời của vô hạn bản sao của $\operatorname{Spec} k$ có đúng một phép nâng cho mỗi biểu đồ trên $k$. Nó không tựa compact, và ta thấy trong @chk:vlc-valuative-proper rằng nó không đóng phổ dụng.
-- Điều kiện “nhiều nhất một phép nâng” cho tính “tách” với giả thiết tựa tách, như trong @thm:vlc-separated.
+- Điều kiện “có một phép nâng cho mỗi biểu đồ” cho tính “đóng phổ dụng” mà chỉ cần giả thiết tựa compact. Ta cần giả thiết này cho @cor:vlc-closed-map. Hợp rời của vô hạn bản sao của $\operatorname{Spec} k$ có đúng một phép nâng cho mỗi biểu đồ trên $k$. Nó không tựa compact, và ta thấy trong @chk:vlc-valuative-proper rằng nó không đóng phổ dụng.
+- Điều kiện “nhiều nhất một phép nâng” cho tính “tách” khi có giả thiết tựa tách, như trong @thm:vlc-separated.
 - Tính kiểu hữu hạn không phải là một hệ quả của các phép nâng. Nó là một phần của định nghĩa cấu xạ riêng.
 
 Trong nửa sau của chứng minh, vành định giá là tối đại trong số các vành con địa phương của $K$ theo quan hệ trội hơn, theo nghĩa của @eq:vlc-domination. Vành địa phương $O$ của tập đóng không thể lớn hơn, nên nó là $R$. Với vành địa phương tại một điểm nút, lập luận này không dùng được, và ta sẽ thấy một ví dụ trong mục tiếp theo.
@@ -47,7 +47,7 @@ Cũng định lý ấy cho thấy điểm này là duy nhất. Cho $\alpha, \bet
 
 ## Cần những vành định giá nào
 
-::: example ex:vlc-line-criterion (Hai chỗ tiêu chuẩn không đúng)
+::: example ex:vlc-line-criterion (Hai trường hợp điều kiện không thỏa mãn)
 1. *Đường thẳng afin.* Cho $R = k[t]_{(t)}$. Điểm $t^{-1} \in \mathbb{A}^1_k(K)$ không nằm trong $R$. Vậy không có phép nâng, và $\mathbb{A}^1_k$ không phải là riêng.
 2. *Đường thẳng có hai gốc.* Cho $X$ là lược đồ này, với các mảnh $U_1$ và $U_2$. Mỗi biểu đồ cho $X \to \mathbb{A}^1_k$ có một phép nâng, vì $a$ rơi vào một $U_i$, và $U_i \to \mathbb{A}^1_k$ là một đẳng cấu. Biểu đồ của điểm $t$ có hai phép nâng. Vậy ở đây ta có sự tồn tại mà không có tính duy nhất.
 :::
