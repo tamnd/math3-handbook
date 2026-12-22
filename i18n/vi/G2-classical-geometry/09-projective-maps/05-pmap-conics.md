@@ -56,7 +56,7 @@ Ma trận $S$ của dạng này có $\det S = \tfrac14 m_{11} \det M$, và $\var
 Ngược lại, trong các tọa độ này, một cônic qua $P$ và $Q$ có một phương trình không có số hạng $x^2$ và không có số hạng $z^2$. Nó có dạng như trên với một $M$ nào đó. Vì $\det S \ne 0$, cả $m_{11}$ và $\det M$ đều khác không, nên $M$ cho một ánh xạ xạ ảnh $\varphi$ với $\varphi(PQ) \ne PQ$.
 :::
 
-Trong @fig:pmap-steiner, đường thẳng $PX$ được ghép cặp với đường thẳng $QX$. Hãy đọc hệ số góc của các đường thẳng như các điểm của đường thẳng xạ ảnh: ánh xạ giữa các hệ số góc là một ánh xạ phân tuyến tính. Steiner lấy cách dựng này làm định nghĩa của một cônic [@steiner1832]. Nó không cần metric, và nó cho cônic từ hai chùm đường thẳng và một ánh xạ xạ ảnh giữa chúng.
+Trong @fig:pmap-steiner, đường thẳng $PX$ được ghép cặp với đường thẳng $QX$. Hãy đọc hệ số góc của các đường thẳng như các điểm của đường thẳng xạ ảnh: ánh xạ giữa các hệ số góc là một ánh xạ phân tuyến tính. Steiner lấy cách dựng này làm định nghĩa của một cônic [@steiner1832]. Nó không cần mêtric, và nó cho cônic từ hai chùm đường thẳng và một ánh xạ xạ ảnh giữa chúng.
 
 ::: figure fig:pmap-steiner {fig=g2-pmap-steiner width=0.6}
 Phép dựng Steiner. Mỗi đường thẳng qua $P$ được ghép cặp với một đường thẳng qua $Q$ bởi một ánh xạ xạ ảnh, và mỗi cặp cắt nhau tại một điểm của đường elip.

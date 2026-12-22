@@ -71,7 +71,7 @@ Ta gọi đây là **định lý xấp xỉ đơn hình**. Chứng minh gồm b�
 4. @lem:lef-approximation-close làm nốt phần còn lại.
 
 ::: proof
-Bước 1. Các sao mở của $\mathcal{L}$ phủ $|\mathcal{L}|$, và $f$ liên tục, nên các tập $f^{-1}(\operatorname{St} w)$ tạo thành một phủ mở của $|\mathcal{K}|$. Không gian $|\mathcal{K}|$ là một hợp hữu hạn các đơn hình đóng, nên nó compact. Một không gian metric compact thì compact dãy, và @thm:cpt-lebesgue-number cho một số Lebesgue $\delta > 0$: mỗi hình cầu $B(x, \delta)$ nằm trong một tập $f^{-1}(\operatorname{St} w)$ nào đó (@def:cpt-lebesgue-number).
+Bước 1. Các sao mở của $\mathcal{L}$ phủ $|\mathcal{L}|$, và $f$ liên tục, nên các tập $f^{-1}(\operatorname{St} w)$ tạo thành một phủ mở của $|\mathcal{K}|$. Không gian $|\mathcal{K}|$ là một hợp hữu hạn các đơn hình đóng, nên nó compact. Một không gian mêtric compact thì compact dãy, và @thm:cpt-lebesgue-number cho một số Lebesgue $\delta > 0$: mỗi hình cầu $B(x, \delta)$ nằm trong một tập $f^{-1}(\operatorname{St} w)$ nào đó (@def:cpt-lebesgue-number).
 
 Bước 2. Chọn $r$ với $\operatorname{mesh} \operatorname{Sd}^r \mathcal{K} < \delta$, và viết $\mathcal{K}' = \operatorname{Sd}^r \mathcal{K}$.
 

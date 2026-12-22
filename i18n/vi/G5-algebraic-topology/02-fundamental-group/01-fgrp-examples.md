@@ -10,7 +10,7 @@ Trên xuyến của @fig:fgrp-opening, vòng nhỏ $c$ co lại về điểm g�
 
 ## Đường đi và vòng
 
-Như trong Chương 1, một ánh xạ là một hàm liên tục, và $I = [0, 1]$. Một *đường đi* trong một không gian $X$ là một ánh xạ $f \colon I \to X$. Nó đi từ $f(0)$ tới $f(1)$. N3 định nghĩa các đường đi trong không gian metric (@def:mcon-path), và G1 dùng cùng định nghĩa đó cho các không gian: $X$ liên thông đường khi mỗi hai điểm được nối với nhau bởi một đường đi (@def:tcon-path-connected).
+Như trong Chương 1, một ánh xạ là một hàm liên tục, và $I = [0, 1]$. Một *đường đi* trong một không gian $X$ là một ánh xạ $f \colon I \to X$. Nó đi từ $f(0)$ tới $f(1)$. N3 định nghĩa các đường đi trong không gian mêtric (@def:mcon-path), và G1 dùng cùng định nghĩa đó cho các không gian: $X$ liên thông đường khi mỗi hai điểm được nối với nhau bởi một đường đi (@def:tcon-path-connected).
 
 ::: definition def:fgrp-loop (Vòng tại một điểm)
 Cho $x_0 \in X$. Một **vòng tại một điểm** $x_0$ là một đường đi $f \colon I \to X$ với $f(0) = f(1) = x_0$. Điểm $x_0$ là điểm gốc của vòng. Vòng hằng $c_{x_0}$ nhận giá trị $x_0$ tại mỗi $s \in I$.
