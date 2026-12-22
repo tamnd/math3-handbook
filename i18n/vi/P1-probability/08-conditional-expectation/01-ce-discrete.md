@@ -1,7 +1,7 @@
 ---
 title: Lấy điều kiện theo một biến rời rạc
 source: content/P1-probability/08-conditional-expectation/01-ce-discrete.md
-source_hash: "3d106fb9"
+source_hash: "eb4fd29f"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Một hàm khối xác suất có điều kiện từ một bảng. (a) Hàm kh�
 ::: definition def:conditional-pmf (Hàm khối xác suất có điều kiện)
 Cho $X$ và $Y$ là các biến ngẫu nhiên rời rạc trên cùng một không gian xác suất, với hàm khối xác suất đồng thời $p_{X,Y}$, và cho $x$ là một giá trị với $p_X(x) > 0$. **Hàm khối xác suất có điều kiện** của $Y$ khi biết $X = x$ là hàm
 $$ p_{Y \mid X}(y \mid x) = \mathbb{P}(Y = y \mid X = x) = \frac{p_{X,Y}(x, y)}{p_X(x)} . $$
+:::
+
+::: lean def:conditional-pmf
 :::
 
 Ta viết $p_{Y \mid X}(\cdot \mid x)$ khi ta coi nó là một hàm của $y$ với $x$ cố định.
@@ -61,6 +64,9 @@ Một khi có phân phối có điều kiện, ta có thể lấy kỳ vọng c�
 ::: definition def:conditional-expectation-value (Kỳ vọng có điều kiện khi biết một giá trị)
 Cho $X$ và $Y$ rời rạc, và cho $p_X(x) > 0$. Nếu $\sum_y |y| \, p_{Y \mid X}(y \mid x) < \infty$, kỳ vọng có điều kiện của $Y$ khi biết $X = x$ là số
 $$ \mathbb{E}[Y \mid X = x] = \sum_y y \, p_{Y \mid X}(y \mid x) . $$
+:::
+
+::: lean def:conditional-expectation-value
 :::
 
 Nó là kỳ vọng của @def:expectation-discrete đối với xác suất $\mathbb{P}(\cdot \mid X = x)$. Vậy nó tuyến tính theo $Y$, và luật của nhà thống kê vô thức đúng: $\mathbb{E}[h(Y) \mid X = x] = \sum_y h(y) \, p_{Y \mid X}(y \mid x)$ khi chuỗi này hội tụ tuyệt đối. Nếu $Y$ có kỳ vọng thì mọi $\mathbb{E}[Y \mid X = x]$ đều tồn tại, vì $|y| \, p_{Y \mid X}(y \mid x) \le |y| \, p_Y(y) / p_X(x)$.

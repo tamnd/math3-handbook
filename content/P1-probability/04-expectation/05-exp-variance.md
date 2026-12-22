@@ -14,6 +14,9 @@ $$ \operatorname{Var}(X) = \mathbb{E}\big[(X - \mu)^2\big] , $$
 and the **standard deviation** of $X$ is $\sigma = \sqrt{\operatorname{Var}(X)}$. We write $\sigma_X$ when we need to name the variable.
 :::
 
+::: lean def:variance
+:::
+
 The definition needs $\mu$, so $X$ must be integrable. This follows from $\mathbb{E}[X^2] < \infty$, since $|x| \le \frac12 (1 + x^2)$ for all $x$. Then $(X - \mu)^2 = X^2 - 2\mu X + \mu^2$ is integrable by linearity. The variance is at least 0, since it is the mean of a square. It has the units of $X$ squared: for a length in metres, the variance is in square metres. The standard deviation has the units of $X$, and it is the typical size of the deviation $X - \mu$.
 
 ::: proposition prop:variance-formula (Rules for the variance)
@@ -59,6 +62,9 @@ The mean uses $X$, and the variance uses $X^2$. Higher powers measure other feat
 Let $k \ge 1$ be an integer, and let $X$ be a random variable with $\mathbb{E}[|X|^k] < \infty$. The **moment** of order $k$ of $X$ is $\mathbb{E}[X^k]$, and the central moment of order $k$ is $\mathbb{E}[(X - \mathbb{E}[X])^k]$.
 :::
 
+::: lean def:moment
+:::
+
 So the mean is the first moment, and the variance is the second central moment. By @thm:lotus, $\mathbb{E}[X^k] = \sum_x x^k p_X(x)$ for a discrete $X$, and $\mathbb{E}[X^k] = \int x^k f_X(x) \, dx$ for $X$ with a density.
 
 ::: proposition prop:exp-lower-moments (Lower moments exist)
@@ -67,6 +73,9 @@ If $\mathbb{E}[|X|^k] < \infty$ and $1 \le j \le k$, then $\mathbb{E}[|X|^j] < \
 
 ::: proof
 For $|x| \le 1$ we have $|x|^j \le 1$, and for $|x| > 1$ we have $|x|^j \le |x|^k$. So $|X|^j \le 1 + |X|^k$, and monotonicity gives $\mathbb{E}[|X|^j] \le 1 + \mathbb{E}[|X|^k] < \infty$.
+:::
+
+::: lean prop:exp-lower-moments
 :::
 
 ::: example ex:exp-moments-worked (A worked example: the moments of the uniform law)

@@ -70,16 +70,25 @@ NAT, MD = len(RESULTS["natural"][0]), len(RESULTS["md"][0])
 assert MD < 2 * NAT / 3, (NAT, MD)
 NNZ = len(RESULTS["natural"][1])
 
-ALT = (f"Two square pictures of the lower triangle of a 144 by 144 Cholesky factor, as dots. In (a), the natural "
-       f"order, the dots fill a band of width 12 below the diagonal: {NAT} entries, most of them accent dots of "
-       f"fill-in. In (b), the minimum degree order, there are {MD} entries in a scattered pattern that is denser "
-       f"near the bottom right.")
+ALT = (f"Two square pictures of the lower triangle of a 144 by 144 Cholesky factor, as small squares. In (a), "
+       f"the natural order, the squares fill a band of width 12 below the diagonal: {NAT} entries, most of them "
+       f"accent squares of fill-in. In (b), the minimum degree order, there are {MD} entries in a scattered pattern "
+       f"that is denser near the bottom right.")
 
 
 def spy(c, ent, orig):
+    """Each run of adjacent entries of a row with the same colour is one filled bar, to keep the file small."""
     c.polygon([(0, 0), (N, 0), (N, N), (0, N)], color="light", width=0.4)
+    runs = []
     for i, j in sorted(ent):
-        c.point((j + 0.5, N - i - 0.5), r=0.45, color="ink" if (i, j) in orig else "accent")
+        col = "ink" if (i, j) in orig else "accent"
+        if runs and runs[-1][0] == i and runs[-1][2] == j - 1 and runs[-1][3] == col:
+            runs[-1][2] = j
+        else:
+            runs.append([i, j, j, col])
+    for i, a, b, col in runs:
+        c.polygon([(a + 0.1, N - i - 0.9), (b + 0.9, N - i - 0.9), (b + 0.9, N - i - 0.1), (a + 0.1, N - i - 0.1)],
+                  color=None, fill=col)
 
 
 @figure("c1-dls-laplacian-fill", size=(WIDE, 2.2), panels=2, alt=ALT)

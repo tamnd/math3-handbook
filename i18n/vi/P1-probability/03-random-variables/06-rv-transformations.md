@@ -1,7 +1,7 @@
 ---
 title: Hàm của một biến ngẫu nhiên
 source: content/P1-probability/03-random-variables/06-rv-transformations.md
-source_hash: "a8ad583a"
+source_hash: "a7317723"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,6 +73,9 @@ nhờ phép đổi biến $x = h(s)$ (N1, Chương 12). Hàm dưới dấu tích
 Nếu $g$ giảm thì $\{Y \le y\} = \{X \ge h(y)\}$, và các bước tương tự cho đạo hàm $-f_X(h(y)) h'(y)$, với $h' < 0$. Trong cả hai trường hợp, đạo hàm bằng $f_X(h(y)) \lvert h'(y) \rvert$.
 
 Hàm $F_Y$ liên tục trên $\mathbb{R}$: bên trong $J$ nó khả vi, và tại một đầu mút của $J$ nó dần tới 0 hoặc 1 nhờ tính liên tục của xác suất. Nó có đạo hàm liên tục trừ tại nhiều nhất hai đầu mút của $J$, nên theo chiều ngược lại trong @prop:rv-density-facts, đạo hàm này là một mật độ của $Y$.
+:::
+
+::: lean thm:density-transform
 :::
 
 Thừa số $\lvert h'(y) \rvert$ là hệ số giãn của ánh xạ. Ở chỗ $g$ ép một khoảng dài thành một khoảng ngắn, cùng một lượng xác suất nằm trên một độ dài nhỏ hơn, nên mật độ tăng lên. Một cách kiểm tra tốt cho kết quả là xem tích phân của nó có bằng 1 không.

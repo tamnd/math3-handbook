@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P1-probability/05-discrete-distributions/exercises.md
-source_hash: "01668774"
+source_hash: "d03bc5d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,6 +90,9 @@ example (p : ℕ → ℝ) (r : ℝ) (k : ℕ)
       (𝓝 (Real.exp (-r) * r ^ k / k.factorial)) := by
   sorry
 ```
+:::
+
+::: lean exr:dl-lean-poisson-limit
 :::
 
 ::: exercise exr:dl-horsekick-compute {level=2 compute=true}

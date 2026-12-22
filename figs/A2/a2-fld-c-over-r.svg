@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.41pt" height="137.04pt" viewBox="0 0 326.41 137.04">
 <!-- figure a2-fld-c-over-r from figs/A2/a2-fld-c-over-r.py, function c_over_r; fig:fld-c-over-r -->
-<metadata id="m3-figure">{"name": "a2-fld-c-over-r", "source": "figs/A2/a2-fld-c-over-r.py", "function": "c_over_r", "labels": ["fig:fld-c-over-r"], "sha256": "be921cb1da98c758208b21361a04b0fd4c1d1aaf8049ce3e585f3b78c89e5664", "alt": "Two panels of the complex plane. Left: the arrows 1 and i from 0, and the point z = 3 + 2i reached by three steps of 1 and two steps of i. Right: the unit square with corners 0, 1, 1 + i and i, and its image under multiplication by 1 + i, a square with corners 0, 1 + i, 2i and -1 + i."}</metadata>
+<metadata id="m3-figure">{"name": "a2-fld-c-over-r", "source": "figs/A2/a2-fld-c-over-r.py", "function": "c_over_r", "labels": ["fig:fld-c-over-r"], "sha256": "a73e8bcb1c0f8bb971a82a1df7b1b29b8fb173b338748f5485bd9c58eaf3dd13", "alt": "Two panels of the complex plane. Left: the arrows 1 and i from 0, and the point z = 3 + 2i reached by three steps of 1 and two steps of i. Right: the unit square with corners 0, 1, 1 + i and i, and its image under multiplication by 1 + i, a square with corners 0, 1 + i, 2i and -1 + i."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -223,6 +223,7 @@
 <use xlink:href="#glyph-2-7" x="99.106" y="128.729"/>
 <use xlink:href="#glyph-2-10" x="103.246" y="128.729"/>
 </g>
+<path fill="#efdfe5" d="M 264.55 96.47 L 294.42 66.63 L 264.55 36.77 L 234.71 66.63 Z M 264.55 96.47 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 240.18 -98.56 L 344.3 -98.56 " transform="matrix(0.993, 0, 0, -0.993, -21.703, -1.407)"/>
 <path fill="#1f2328" d="M 322.04 96.47 L 319.48 95.54 L 320.32 96.47 L 319.48 97.4 Z M 322.04 96.47 "/>
 <g clip-path="url(#clip-0)">
@@ -232,7 +233,7 @@
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.94 L 1.68 0 L 0.82 -0.94 Z M 3.4 0 " transform="matrix(0, -0.993, -0.993, 0, 264.55, 21.475)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 258.21 -100.06 L 258.21 -97.06 " transform="matrix(0.993, 0, 0, -0.993, -21.703, -1.407)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 318.34 -100.06 L 318.34 -97.06 " transform="matrix(0.993, 0, 0, -0.993, -21.703, -1.407)"/>
-<path fill="#efdfe5" stroke-width="1.196" stroke="#962c54" stroke-miterlimit="10" d="M 288.26 -98.56 L 318.34 -68.51 L 288.26 -38.44 L 258.21 -68.51 Z M 288.26 -98.56 " transform="matrix(0.993, 0, 0, -0.993, -21.703, -1.407)"/>
+<path fill="none" stroke-width="1.196" stroke="#962c54" stroke-miterlimit="10" d="M 288.26 -98.56 L 318.34 -68.51 L 288.26 -38.44 L 258.21 -68.51 Z M 288.26 -98.56 " transform="matrix(0.993, 0, 0, -0.993, -21.703, -1.407)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 288.26 -98.56 L 318.34 -98.56 L 318.34 -68.51 L 288.26 -68.51 Z M 288.26 -98.56 " transform="matrix(0.993, 0, 0, -0.993, -21.703, -1.407)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="310.467" y="105.364"/>

@@ -39,6 +39,9 @@ $$ \operatorname{Cov}(X, Y) = \mathbb{E}\big[(X - \mathbb{E}[X])(Y - \mathbb{E}[
 If $\operatorname{Cov}(X, Y) = 0$, the variables are **uncorrelated**.
 :::
 
+::: lean def:covariance
+:::
+
 The product is integrable, since $|ab| \le \frac12 (a^2 + b^2)$ for real numbers $a$ and $b$. The covariance is positive when $X$ and $Y$ tend to be above their means together, and negative when one tends to be above when the other is below.
 
 ::: proposition prop:jd-covariance-rules (Rules for the covariance)
@@ -52,6 +55,9 @@ Let $X$, $Y$, $Z$ have finite second moments, and let $a, b, c \in \mathbb{R}$. 
 
 ::: proof
 Put $\mu = \mathbb{E}[X]$ and $\nu = \mathbb{E}[Y]$. Expand $(X - \mu)(Y - \nu) = XY - \nu X - \mu Y + \mu\nu$ and take expectations with linearity: $\mathbb{E}[XY] - \nu\mu - \mu\nu + \mu\nu$. This is part 1. Part 2 follows from the definition and @def:variance. For part 3, $aX + bY + c$ minus its mean is $a(X - \mu) + b(Y - \nu)$, and linearity gives the claim. Part 4 follows from part 1 and @thm:expectation-product-independent.
+:::
+
+::: lean prop:jd-covariance-rules
 :::
 
 ::: example ex:jd-die-and-sum (A die and the sum)
@@ -70,6 +76,9 @@ If the $X_i$ are pairwise uncorrelated, and in particular if they are independen
 By part 2 and part 3 of @prop:jd-covariance-rules, applied in each of the two places,
 $$ \operatorname{Var}\Big( \sum_i X_i \Big) = \operatorname{Cov}\Big( \sum_i X_i, \sum_j X_j \Big) = \sum_{i} \sum_{j} \operatorname{Cov}(X_i, X_j) . $$
 The terms with $i = j$ are the variances. The terms with $i \ne j$ come in pairs, $\operatorname{Cov}(X_i, X_j) = \operatorname{Cov}(X_j, X_i)$. Independent variables are uncorrelated by part 4 of @prop:jd-covariance-rules.
+:::
+
+::: lean thm:variance-of-sum
 :::
 
 ::: example ex:jd-negative-binomial-variance (The variance of the negative binomial law)
@@ -93,6 +102,9 @@ Let $X$ and $Y$ have finite second moments and positive variances. The **correla
 $$ \rho(X, Y) = \frac{\operatorname{Cov}(X, Y)}{\sqrt{\operatorname{Var}(X) \operatorname{Var}(Y)}} . $$
 :::
 
+::: lean def:correlation
+:::
+
 For $a, c > 0$, $\rho(aX + b, cY + d) = \rho(X, Y)$: the correlation does not change with the units. Its values lie in $[-1, 1]$, by an inequality for expectations that is the probabilistic form of the Cauchy-Schwarz inequality for vectors (@prop:rn-cauchy-schwarz-sums).
 
 ::: theorem thm:cauchy-schwarz-expectation (Cauchy-Schwarz inequality)
@@ -107,12 +119,18 @@ $$ 0 \le \mathbb{E}\big[(tX - Y)^2\big] = t^2 \, \mathbb{E}[X^2] - 2t \, \mathbb
 A quadratic polynomial in $t$ with a positive leading coefficient that is never negative has at most one real root, so its discriminant is at most 0: $4 \mathbb{E}[XY]^2 - 4 \mathbb{E}[X^2] \mathbb{E}[Y^2] \le 0$. Equality means a double root $t_0$, where $\mathbb{E}[(t_0 X - Y)^2] = 0$, so $t_0 X = Y$ with the probability 1. Conversely, if $aX = bY$ with the probability 1, then $X = 0$ (when $b = 0$) or $Y = tX$ with $t = a/b$, and in both cases the two sides are equal.
 :::
 
+::: lean thm:cauchy-schwarz-expectation
+:::
+
 ::: proposition prop:correlation-bounds (Bounds for the correlation)
 Let $X$ and $Y$ have finite second moments and positive variances. Then $-1 \le \rho(X, Y) \le 1$. Moreover $\rho(X, Y) = 1$ exactly when $Y = aX + b$ with the probability 1 for some $a > 0$ and $b$, and $\rho(X, Y) = -1$ exactly when this holds with some $a < 0$.
 :::
 
 ::: proof
 Apply @thm:cauchy-schwarz-expectation to $X' = X - \mathbb{E}[X]$ and $Y' = Y - \mathbb{E}[Y]$. It gives $\operatorname{Cov}(X, Y)^2 \le \operatorname{Var}(X) \operatorname{Var}(Y)$, so $\rho^2 \le 1$. If $|\rho| = 1$, there is equality, so $Y' = t X'$ with the probability 1 for some $t$ (here $b \ne 0$ in the theorem, since $\operatorname{Var}(Y) > 0$). Then $Y = tX + (\mathbb{E}[Y] - t\,\mathbb{E}[X])$, and $\operatorname{Cov}(X, Y) = t \operatorname{Var}(X)$ has the sign of $t$. Conversely, if $Y = aX + b$, then $\operatorname{Cov}(X, Y) = a \operatorname{Var}(X)$ and $\operatorname{Var}(Y) = a^2 \operatorname{Var}(X)$, so $\rho = a / |a|$.
+:::
+
+::: lean prop:correlation-bounds
 :::
 
 For the die and the sum, $\operatorname{Var}(S) = 2 \cdot \frac{35}{12}$ and $\rho(X, S) = \frac{35/12}{\sqrt{35/12 \cdot 35/6}} = \frac{1}{\sqrt2} \approx 0.71$. @fig:jd-correlation-gallery shows clouds of points with several correlations. The correlation measures how close the cloud is to a line, not the slope of the line.

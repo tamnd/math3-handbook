@@ -64,6 +64,9 @@ $$ \mathbb{P}\left(\bigcup_{n} A_n\right) = \mathbb{P}\left(\bigcup_{n} B_n\righ
 For finitely many events, put $A_k = \varnothing$ for the indices after the last one.
 :::
 
+::: lean thm:union-bound
+:::
+
 The method of the proof, to replace events by disjoint pieces with the same union, is the main tool of this chapter. We use it again for continuity in @sec:ps-continuity.
 
 ::: example ex:ps-machine (The machine with 50 parts)

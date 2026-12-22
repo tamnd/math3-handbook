@@ -1,0 +1,9 @@
+title: "Mặt Riemann và ánh xạ chỉnh hình"
+budget: 32
+concepts: [complex-chart, holomorphic-atlas, complex-structure, riemann-surface, meromorphic-function-surface, holomorphic-map, biholomorphic-map, local-normal-form, smooth-affine-plane-curve, smooth-projective-plane-curve, fermat-curve, klein-quartic, genus-riemann-surface]
+figures: [g6-rsurf-opening, g6-rsurf-log-helix, g6-rsurf-charts, g6-rsurf-sphere-charts, g6-rsurf-torus, g6-rsurf-local-form, g6-rsurf-real-hyperelliptic, g6-rsurf-fermat, g6-rsurf-klein, g6-rsurf-genus]
+sources: [riemann1851, riemann1857, weyl1913, rado1925, klein1879, euler1755, forster1981, miranda1995, donaldson2011, mathlib2026]
+source: content/G6-riemann-surfaces/01-riemann-surfaces/chapter.yaml
+source_hash: "cc4fd52b"
+translator: agent
+reviewed_by: ""

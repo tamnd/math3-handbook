@@ -1,0 +1,9 @@
+title: "Ngưỡng, họ trải và chứng minh giả thuyết Kahn-Kalai"
+budget: 32
+concepts: [critical-probability, expectation-threshold, fractional-expectation-threshold, spread-measure, park-pham-theorem, sunflower]
+figures: [d4-kkc-opening, d4-kkc-mu-p, d4-kkc-cover, d4-kkc-gap, d4-kkc-spread, d4-kkc-rounds, d4-kkc-fragment, d4-kkc-hamilton, d4-kkc-sunflower, d4-kkc-sunflower-bounds]
+sources: [parkpham2024, kahnkalai2007, frankston2021, talagrand2010, talagrand2006, parkpham2024b, erdosrenyi1960, bollobasthomason1987, johanssonkahnvu2008, montgomery2019, erdosrado1960, alweiss2021, rao2020, bellchueluecha2021, friedgut1999, openai2026, openai2026b, alon2016, friezekaronski2015, jansonluczakrucinski2000]
+source: content/D4-probabilistic-method/12-thresholds/chapter.yaml
+source_hash: "7596e17e"
+translator: agent
+reviewed_by: ""
