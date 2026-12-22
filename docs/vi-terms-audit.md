@@ -2012,6 +2012,25 @@ N7 Chapter 11 (Banach algebras and Gelfand theory) chose these words. The regist
 | Tauberian theorem; Pontryagin duality; critical line | định lý Tauber; đối ngẫu Pontryagin; đường tới hạn |
 | indicator function; polar decomposition; positive square root | hàm chỉ thị; phân tích cực; căn bậc hai dương |
 
+N7 Chapter 12 (locally convex spaces and distributions) chose these words. The registry gives nửa chuẩn, không gian vectơ tôpô, không gian lồi địa phương, không gian Fréchet, hàm trơn có giá compact, không gian các hàm thử, phân bố Schwartz, phân bố delta Dirac, giá trị chính của 1/x, cấp của phân bố, giá của phân bố, đạo hàm của phân bố, sự hội tụ của các phân bố and nghiệm cơ bản của toán tử vi phân. A distribution is always "phân bố", never "phân phối", as in N8.
+
+| English | Vietnamese |
+| --- | --- |
+| separating family (of seminorms); basic set | họ (nửa chuẩn) tách điểm; tập cơ sở |
+| gauge; absorbing; balanced | phiếm hàm Minkowski (as in N7 Chapter 4); tập hút; cân |
+| corner (of $\lvert x \rvert$ at $0$); jump; step function | điểm gãy (as in N7 Chapter 1); bước nhảy; hàm bậc thang |
+| bump, bump function; cutoff | bướu, hàm bướu; hàm cắt |
+| mollifier; mollified function; mollify | hàm làm trơn (as in N6); hàm được làm trơn, bản làm trơn; làm trơn |
+| test function; support; locally integrable | hàm thử; giá; khả tích địa phương |
+| pairing (the value; the operation) | giá trị ghép cặp; phép ghép cặp (as in N7 Chapter 6) |
+| point mass; density | khối lượng điểm; mật độ |
+| derivative as a distribution; pointwise derivative | đạo hàm theo nghĩa phân bố; đạo hàm theo từng điểm |
+| Heaviside function; Dirac comb | hàm Heaviside; lược Dirac |
+| annulus; shell; outward normal | hình vành khăn; vỏ cầu; pháp tuyến hướng ra ngoài |
+| exhaustion (of an open set); compact convergence | dãy vét cạn (as in N5 Chapter 10); hội tụ compact |
+| Montel space; barrelled space | không gian Montel; không gian thùng |
+| rapidly decreasing; tempered distribution | giảm nhanh; phân bố ôn hòa (as in N8) |
+
 ### 5.10 Probabilistic method (D4)
 
 The vi text of the D4 front and back matter chose these words, with the P1, P3, D3 and F2 words where they exist. The D4 chapters will make many of these words concepts, and then the registry term rules.
