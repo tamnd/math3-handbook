@@ -142,6 +142,8 @@ symbols:
     concept: vector-length
     volume: A1
     local:
+      - scope: T5/01-absolute-values
+        meaning: the Gauss norm of a polynomial for the radius 1, the largest size of a coefficient
       - scope: A1/13-svd
         meaning: the spectral norm of a matrix, its largest singular value
       - scope: N2
@@ -1329,6 +1331,8 @@ symbols:
     concept: modulus
     volume: S23
     local:
+      - scope: T5
+        meaning: the absolute value of an element x of a valued field
       - meaning: the number of elements of a finite set, as |A|; for a real number it is the absolute value
         scope: F1
       - meaning: the number of elements of a finite set, as |A|; for a real number it is the absolute value
@@ -3468,6 +3472,8 @@ symbols:
     concept: box
     volume: N2
     local:
+      - scope: T5/01-absolute-values
+        meaning: the valuation of an element x of a nonarchimedean valued field, minus the logarithm of its size
       - scope: A7/10-valuations-dedekind
         meaning: the value of a nonzero element of a field under a valuation v, with v(0) = \infty
   - latex: '\int_{.} .'
@@ -4211,6 +4217,8 @@ symbols:
     concept: multiplicative-order
     volume: T1
     local:
+      - scope: T5/01-absolute-values
+        meaning: the exponent of an irreducible polynomial P in a rational function f, as ord_P(f), and the order of f at infinity
       - scope: G7/06-plane-curves
         meaning: the order of a function or a form G at a smooth point p of a curve, as ord_p(G)
       - scope: G7/07-bezout-theorem
@@ -5674,6 +5682,8 @@ symbols:
     concept: kullback-leibler-divergence
     volume: P2
     local:
+      - scope: T5/01-absolute-values
+        meaning: the closed disc with center a and radius r in a valued field, as D(a, r)
       - scope: F7/12-lean-kernel
         meaning: the axioms of a declaration d of Lean, the axioms that its closure under dependencies uses
       - scope: C5/07-k-means
@@ -8741,6 +8751,8 @@ symbols:
     concept: imaginary-quadratic-order
     volume: T4
     local:
+      - scope: T5
+        meaning: the valuation ring of a nonarchimedean valued field K, the elements of size at most 1, as \mathcal{O}_K
       - scope: T2/11-p-adic-numbers
         meaning: the closed unit ball of the completion of a number field K at a prime p, the integral closure of Z_p in it
       - scope: G13
@@ -10056,6 +10068,8 @@ symbols:
     meaning: the number of vertices of a graph H, as v_H
     volume: D4
     local:
+      - scope: T5
+        meaning: the discrete valuation of a field K with the value group Z, as v_K
       - scope: C8/10-liouville-arnold
         meaning: a basis vector v_j of the stabilizer, a discrete subgroup of R^n
       - scope: A9
@@ -10107,6 +10121,8 @@ symbols:
     concept: positive-definite-kernel
     volume: C5
     local:
+      - scope: T5/01-absolute-values
+        meaning: the field of the Laurent series over a field k with finitely many negative exponents, as k((t))
       - scope: A7/02-localization
         meaning: the residue field of a prime p, A_p/pA_p
       - scope: A7/12-flatness
@@ -11272,6 +11288,18 @@ symbols:
     meaning: the size-biased law k p_k / m of the offspring distribution
     concept: size-biased-law
     volume: P4
+  # T5 Local Fields, Chapter 1
+  - latex: 'D^{-}(., .)'
+    meaning: the open disc with center a and radius r in a valued field, as D^-(a, r)
+    volume: T5
+  - latex: '\mathfrak{m}_K'
+    meaning: the maximal ideal of the valuation ring of a nonarchimedean valued field K, the elements of size less than 1
+    concept: valued-field
+    volume: T5
+  - latex: '\lVert . \rVert_r'
+    meaning: the Gauss norm for the radius r, the largest size of a term of a polynomial when x has the size r
+    concept: gauss-norm
+    volume: T5
   # A7 Commutative Algebra, Chapter 10
   - latex: 'v_{\mathfrak{p}}(.)'
     meaning: the exponent of a nonzero prime p of a Dedekind domain in a nonzero element or fractional ideal, the discrete valuation with the ring A_p
