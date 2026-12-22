@@ -46,8 +46,7 @@ On the binary symmetric channel with $0 < p < 1/2$, a codeword maximizes $\mathb
 By @eq:chan-bsc-law, $\mathbb{P}(y \mid c) = (1 - p)^n \lambda^{d(y, c)}$ with $\lambda = p/(1 - p)$. Since $0 < p < 1/2$, we have $0 < \lambda < 1$, so the probability strictly decreases as $d(y, c)$ grows.
 :::
 
-For $p = 0$ the channel returns the codeword sent, which is the only codeword at distance 0 from $y$.
-For $p > 1/2$ the receiver should first flip every bit, and for $p = 1/2$ the output says nothing. So we assume $p < 1/2$.
+For $p = 0$ the channel returns the codeword sent, which is the only codeword at distance 0 from $y$. For $p > 1/2$ the receiver should first flip every bit, and for $p = 1/2$ the output says nothing. So we assume $p < 1/2$.
 
 ## How often a code fails
 
