@@ -125,5 +125,5 @@ Part 3 needs $f \in L^p$. The function $f = 1$ has $Sf = 0$, but its norm in $L^
 ::: check chk:hlp-decomposition
 1. In which pieces does $e^{2\pi i \xi \cdot x}$ appear for $|\xi| = 2^j$, and in which for $|\xi| = 3$?
 2. Show that $\Delta_i \Delta_j = 0$ for $|i - j| \ge 2$.
-3. Why do parts 1 and 3 of the theorem fail for $p = \infty$? Use $\operatorname{sgn}$.
+3. Part 3 of the theorem fails for $p = \infty$, by $f = 1$. Let $n = 1$ and $f(x) = |x|^{ib}$ with a real number $b$. Show that $|\Delta_j f(0)|$ does not depend on $j$. What follows for part 1 and $p = \infty$?
 :::

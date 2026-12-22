@@ -50,11 +50,11 @@ $$ \sup_{j \ge 0} |S_{2^j} f| \le \sup_{j \ge 0} |V_j f| + G \le C Mf + G , $$
 which proves @eq:hlp-lacunary. For trigonometric polynomials $S_{2^j} h = h$ for large $j$. They are dense in $L^p(\mathbb{T})$, so @prop:hht-maximal-principle gives the convergence almost everywhere.
 :::
 
+The theorem allows a null set of points without convergence, and @fig:hlp-lacunary shows a function that has such a point.
+
 ::: figure fig:hlp-lacunary {fig=n13-hlp-lacunary width=0.95}
 The function $f(x) = -\log |2 \sin \pi x| = \sum_{k \ge 1} \frac{\cos 2\pi k x}{k}$, dashed, and its partial sums $S_4 f$, $S_{16} f$ and $S_{64} f$. At the singular point $0$ they have the values $2.0833$, $3.3807$ and $4.7439$ and grow without bound. At every other point they converge to $f$.
 :::
-
-@fig:hlp-lacunary shows partial sums at a singular point, where they must diverge. The theorem says that such points form a null set.
 
 ## Lacunary series
 

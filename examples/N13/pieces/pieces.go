@@ -130,11 +130,11 @@ func Sample(f func(float64) float64, n int) []float64 {
 	return x
 }
 
-// Cusp is |sin pi x|^{1/2}.
-func Cusp(x float64) float64 { return math.Sqrt(math.Abs(math.Sin(math.Pi * x))) }
-
-// Corner is |sin pi x|.
-func Corner(x float64) float64 { return math.Abs(math.Sin(math.Pi * x)) }
+// Root returns the function |sin pi x|^s. It has a cusp for s < 1 and a corner
+// for s = 1.
+func Root(s float64) func(float64) float64 {
+	return func(x float64) float64 { return math.Pow(math.Abs(math.Sin(math.Pi*x)), s) }
+}
 
 // Jump is the sign of sin 2 pi x, with the value 0 at the jumps.
 func Jump(x float64) float64 {
@@ -147,19 +147,22 @@ func Jump(x float64) float64 {
 	return -1
 }
 
-// Weierstrass is the sum of 2^{-j/2} cos(2 pi 2^j x) for 1 <= j <= 15.
-func Weierstrass(x float64) float64 {
-	s := 0.0
-	for j := 1; j <= 15; j++ {
-		s += math.Exp2(-float64(j)/2) * math.Cos(2*math.Pi*math.Mod(math.Exp2(float64(j))*x, 1))
+// Weierstrass returns the sum of 2^{-gamma j} cos(2 pi 2^j x) for 1 <= j <= 15.
+func Weierstrass(gamma float64) func(float64) float64 {
+	return func(x float64) float64 {
+		s := 0.0
+		for j := 1; j <= 15; j++ {
+			_, y := math.Modf(math.Exp2(float64(j)) * x)
+			s += math.Exp2(-gamma*float64(j)) * math.Cos(2*math.Pi*y)
+		}
+		return s
 	}
-	return s
 }
 
 // SignPiece returns the function G of ex:hlp-sign at x, by the midpoint rule
 // for its Fourier integral.
 func SignPiece(x float64) float64 {
-	const n = 4000
+	const n = 1000
 	s := 0.0
 	for i := 0; i < n; i++ {
 		xi := 0.5 + 1.5*(float64(i)+0.5)/n
@@ -171,7 +174,7 @@ func SignPiece(x float64) float64 {
 // CuspPiece returns the function F of ex:hlp-root at x. The transform of
 // |x|^{1/2} is Gamma(3/4) / (pi Gamma(-1/4)) |xi|^{-3/2} away from 0.
 func CuspPiece(x float64) float64 {
-	const n = 4000
+	const n = 1000
 	c := math.Gamma(0.75) / (math.Pi * math.Gamma(-0.25))
 	s := 0.0
 	for i := 0; i < n; i++ {

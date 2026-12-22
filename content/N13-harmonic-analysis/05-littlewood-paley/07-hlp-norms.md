@@ -47,7 +47,7 @@ For $|x - y| \ge 1$ we have $|f(x) - f(y)| \le 2 \lVert f \rVert_\infty \le 2 |x
 For $\gamma = 1$ the first sum in @eq:hlp-holder-sum has the size $\log \frac{1}{|x - y|}$, and the converse fails. The function $f = \sum_{j \ge 1} 2^{-j} \cos(2\pi 2^j x)$ has $\Delta_j f = 2^{-j} \cos(2\pi 2^j x)$. If it were Lipschitz, $f'$ would be a bounded function of period $1$, but its Fourier coefficients at $\pm 2^j$ all have the modulus $\pi$. This contradicts Parseval's formula.
 
 ::: pitfall
-Part 2 does not say that the numbers $\lVert \Delta_j f \rVert_\infty$ alone determine a bounded function. They are the same for $f$ and $f + 1$. So the norm $\lVert f \rVert_\infty$, or at least $\lVert \Delta_{<0} f \rVert_\infty$, must stand on the right side. For $\gamma > 0$ these two are equally good, since $\lVert f \rVert_\infty \le \lVert \Delta_{<0} f \rVert_\infty + \frac{B}{1 - 2^{-\gamma}}$.
+Part 2 does not say that the numbers $\lVert \Delta_j f \rVert_\infty$ determine a bounded function. They are the same for $f$ and $f + 1$. So the norm $\lVert f \rVert_\infty$, or at least $\lVert \Delta_{<0} f \rVert_\infty$, must stand on the right side. For $\gamma > 0$ these two are equally good, since $\lVert f \rVert_\infty \le \lVert \Delta_{<0} f \rVert_\infty + \frac{B}{1 - 2^{-\gamma}}$.
 :::
 
 ::: example ex:hlp-root (The pieces of a cusp)
@@ -60,11 +60,13 @@ $$ \lVert \Delta_j f \rVert_\infty = 2^{-j/2} \lVert F \rVert_\infty + O(2^{-jm}
 For our $\psi$ the program finds $\lVert F \rVert_\infty = 0.1081$. By @thm:hlp-holder $f$ is in $C^{0,\gamma}$ exactly for $\gamma \le \frac12$, and in $H^s$ exactly for $s < 1$. The piece $\Delta_j f$ is large only on an interval of length about $2^{-j}$. So in $L^2$ it is smaller by the factor $2^{-j/2}$ than in the sup.
 :::
 
+The functions of period $1$ in @fig:hlp-slopes show the same slope for a cusp, and two other slopes for a corner and a jump.
+
 ::: figure fig:hlp-slopes {fig=n13-hlp-slopes width=0.8}
 The numbers $\log_2 \lVert \Delta_j f \rVert_\infty$ for the functions $|\sin \pi x|^{1/2}$, $|\sin \pi x|$ and $\operatorname{sgn} \sin 2\pi x$ of period $1$. The points lie near lines with the slopes $-\frac12$, $-1$ and $0$.
 :::
 
-In @fig:hlp-slopes a cusp, a corner and a jump appear as three slopes. Two embeddings follow from the same comparison of the sup and the $L^2$ norm.
+Two embeddings follow from the same comparison of the sup and the $L^2$ norm.
 
 ::: corollary cor:hlp-embeddings (Two embeddings) {lean="none: new; Mathlib has no Sobolev spaces of real order with these embeddings"}
 1. Let $\frac n2 < s < \frac n2 + 1$ and $f \in H^s(\mathbb{R}^n)$. Then $f \in C^{0,\gamma}$ for $\gamma = s - \frac n2$, after a change on a null set, and $\lVert f \rVert_\infty + [f]_\gamma \le C \lVert f \rVert_{H^s}$.

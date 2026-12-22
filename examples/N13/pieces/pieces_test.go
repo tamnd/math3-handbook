@@ -97,7 +97,7 @@ func sups(f func(float64) float64) []float64 {
 	return y
 }
 
-// The table of ex:hlp-exponents: the fits for 3 <= j <= 10.
+// The tables of ex:hlp-exponents and exr:hlp-compute: the fits for 3 <= j <= 10.
 func TestExponents(t *testing.T) {
 	for _, c := range []struct {
 		name   string
@@ -106,18 +106,23 @@ func TestExponents(t *testing.T) {
 		fit, e float64
 		tol    float64
 	}{
-		{"cusp", Cusp, 0.5, 0.5002, 0.0001, 0.02},
-		{"corner", Corner, 1, 1.0002, 0.0001, 0.02},
-		{"jump", Jump, 0, 0, 0, 0.02},
-		{"Weierstrass", Weierstrass, 0.5, 0.5, 0, 1e-12},
+		{"cusp", Root(0.5), 0.5, 0.4984, 0.0006, 0.02},
+		{"corner", Root(1), 1, 1.0005, 0.0003, 0.02},
+		{"jump", Jump, 0, -0.0001, 0.0002, 0.02},
+		{"Weierstrass", Weierstrass(0.5), 0.5, 0.5, 0, 1e-12},
+		{"root 3/4", Root(0.75), 0.75, 0.7499, 0.0003, 0.02},
+		{"root 3/2", Root(1.5), 1.5, 1.5014, 0.0006, 0.02},
+		{"Weierstrass 1/4", Weierstrass(0.25), 0.25, 0.25, 0, 1e-12},
 	} {
 		y := sups(c.f)
 		g, e := Exponent(y, 3, 10)
-		t.Logf("%s: %.6f +- %.6f, sups %.5f", c.name, g, e, y)
+		t.Logf("%s: %.6f +- %.6f, sups %.4e", c.name, g, e, y)
 		want(t, c.name, g, c.gamma, c.tol)
 		want(t, c.name+" rounded", g, c.fit, 5.1e-5)
 		want(t, c.name+" error", e, c.e, 5.1e-5)
 	}
+	g, _ := Exponent(sups(Root(0.5)), 3, 14)
+	want(t, "cusp, long range", g, 0.4537, 5.1e-5)
 }
 
 // The pieces of a jump and of a cusp (ex:hlp-sign, ex:hlp-root), and the
@@ -134,7 +139,7 @@ func TestShapes(t *testing.T) {
 	want(t, "sup of F", f, 0.1081, 5e-5)
 	want(t, "F(0)", math.Abs(CuspPiece(0)), f, 0)
 	want(t, "jump", sups(Jump)[8], g, 2e-3)
-	want(t, "cusp", sups(Cusp)[8]*16/math.Sqrt(math.Pi), f, 1e-3)
+	want(t, "cusp", sups(Root(0.5))[8]*16/math.Sqrt(math.Pi), f, 1e-3)
 }
 
 // ex:hlp-many-intervals and the lower bound of exr:hlp-fs-one.
