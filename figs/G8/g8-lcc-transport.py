@@ -52,7 +52,7 @@ def flat(p):
 def picture(a, b):
     s = Scene(a)
     s.surface(grid(ellipsoid, 0, math.pi, 0, 2 * math.pi, 24, 48), color="light", width=0.05, k=(0.35, 0.95))
-    s.curve([curve(t) for t in np.linspace(0, 2 * math.pi, 161)], color="ink", width=0.8)
+    s.curve([curve(t) for t in np.linspace(0, 2 * math.pi, 161)], bias=0.4, color="ink", width=0.8)
     s.draw()
     for i in range(1, 12):
         k = i * n // 12
@@ -71,7 +71,7 @@ def picture(a, b):
     b.arrow((0, 0), v, color="ink", width=1.0)
     b.arrow((0, 0), w, color="accent", width=1.4)
     a0, a1 = math.atan2(v[1], v[0]), math.atan2(w[1], w[0])
-    b.arc((0, 0), 0.2, min(a0, a1), max(a0, a1), color="ink", width=0.5)
+    b.arc((0, 0), 0.2, math.degrees(min(a0, a1)), math.degrees(max(a0, a1)), color="ink", width=0.5)
     m = (a0 + a1) / 2
     b.label((0.21 * math.cos(m), 0.21 * math.sin(m)), r"37.6^\circ", pos="above", size="footnotesize", gap=3)
     b.point((0, 0), r=1.7)

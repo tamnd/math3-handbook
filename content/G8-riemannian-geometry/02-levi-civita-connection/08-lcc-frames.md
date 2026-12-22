@@ -20,7 +20,7 @@ by @eq:dfm-invariant-formula. So @eq:lcc-cartan-first says that the connection i
 :::
 
 ::: example ex:lcc-warped-frame (Rotational metrics with a frame)
-For $g = dr^2 + f(r)^2 d\theta^2$ take $\theta^1 = dr$ and $\theta^2 = f \, d\theta$. Then $d\theta^1 = 0$ and $d\theta^2 = f' \, dr \wedge d\theta$. Guess skew forms that satisfy the equation: the choice $\omega^2_1 = f' \, d\theta = -\omega^1_2$ works: $-\omega^2_1 \wedge \theta^1 = -f' \, d\theta \wedge dr = d\theta^2$, and $-\omega^1_2 \wedge \theta^2 = f' f \, d\theta \wedge d\theta = 0$. The curvature is $\Omega^2_1 = d\omega^2_1 = f'' \, dr \wedge d\theta = \frac{f''}{f} \, \theta^1 \wedge \theta^2$. For $f = \sin r$ the factor is $-1$, as in @eq:lcc-sphere-curvature. For $f = \sinh r$ it is $+1$, and for $f = r$ it is $0$.
+For $g = dr^2 + f(r)^2 d\theta^2$ take $\theta^1 = dr$ and $\theta^2 = f \, d\theta$. Then $d\theta^1 = 0$ and $d\theta^2 = f' \, dr \wedge d\theta$. Guess skew forms that satisfy the equation. The choice $\omega^2_1 = f' \, d\theta = -\omega^1_2$ works: $-\omega^2_1 \wedge \theta^1 = -f' \, d\theta \wedge dr = d\theta^2$, and $-\omega^1_2 \wedge \theta^2 = f' f \, d\theta \wedge d\theta = 0$. The curvature is $\Omega^2_1 = d\omega^2_1 = f'' \, dr \wedge d\theta = \frac{f''}{f} \, \theta^1 \wedge \theta^2$. For $f = \sin r$ the factor is $-1$, as in @eq:lcc-sphere-curvature. For $f = \sinh r$ it is $+1$, and for $f = r$ it is $0$.
 :::
 
 ## Lie groups

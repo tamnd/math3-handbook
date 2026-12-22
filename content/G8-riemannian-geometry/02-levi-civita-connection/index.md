@@ -5,7 +5,7 @@ title: Connections on vector bundles and the Levi-Civita connection
 Walk once around a circle of latitude on the unit sphere and carry an arrow with you. You keep the arrow tangent to the sphere, and you do not turn it more than the surface forces you to. When you are back, it points in another direction. On the circle at $60^\circ$ from the north pole it points exactly the opposite way. @fig:lcc-opening shows the calculation behind this: a tangent field is differentiated in $\mathbb{R}^3$, and only the tangent part of the derivative is kept.
 
 ::: figure fig:lcc-opening {fig=g8-lcc-opening width=1.0}
-A tangent field on the unit sphere and its derivative. (a) The unit field $X$ that points east along the circle at $60^\circ$ from the north pole. (b) Its derivative $X'$ along the circle, taken in $\mathbb{R}^3$. It has length $1$ and points at the axis, so it is not tangent to the sphere. (c) The tangent part of $X'$. It has length $\cos 60^\circ = 0.5$ and points north.
+A tangent field on the unit sphere and its derivative. (a) The unit field $X$ that points east along the circle at $60^\circ$ from the north pole. (b) Its derivative $X'$ along the circle, taken in $\mathbb{R}^3$. It has length $1$ and points at the axis, so it is not tangent to the sphere. (c) The tangent part of $X'$. It has length $\cos 60^\circ = 0.5$ and points north. All arrows are drawn at half their length.
 :::
 
 A manifold that does not lie in $\mathbb{R}^N$ has no outer space in which to differentiate and then project. This chapter finds the derivative that belongs to a Riemannian metric.
