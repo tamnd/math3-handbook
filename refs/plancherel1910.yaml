@@ -1,0 +1,12 @@
+key: plancherel1910
+type: article
+authors: [Michel Plancherel]
+title: "Contribution à l'étude de la représentation d'une fonction arbitraire par des intégrales définies"
+journal: Rendiconti del Circolo Matematico di Palermo
+volume: 30
+number: 1
+year: 1910
+pages: 289-335
+doi: 10.1007/BF03014877
+open: false
+note: Proves that for a square integrable function on the line the truncated Fourier integrals converge in mean square to a transform with the same integral of the square, the theorem now named after Plancherel.

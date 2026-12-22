@@ -9,7 +9,7 @@ lean_lib: G6
 chapters:
   - 01-riemann-surfaces
   - 02-branched-coverings
-  - 03-differential-forms
+  - 03-forms-on-surfaces
   - 04-hodge-decomposition
   - 05-divisors-line-bundles
   - 06-riemann-roch
@@ -18,6 +18,6 @@ chapters:
   - 09-uniformization
   - 10-fuchsian-groups
 source: content/G6-riemann-surfaces/volume.yaml
-source_hash: "2ba86100"
+source_hash: "5a971448"
 translator: agent
 reviewed_by: ""

@@ -1,0 +1,12 @@
+key: hausdorff1923
+type: article
+authors: [Felix Hausdorff]
+title: Eine Ausdehnung des Parsevalschen Satzes über Fourierreihen
+journal: Mathematische Zeitschrift
+volume: 16
+number: 1
+year: 1923
+pages: 163-169
+doi: 10.1007/BF01175679
+open: false
+note: Extends Parseval's theorem to an inequality between the L^p norm of a function and the l^q norm of its Fourier coefficients, for 1 < p < 2 and 1/p + 1/q = 1, completing the case of even q treated by W. H. Young.
