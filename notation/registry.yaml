@@ -9207,10 +9207,12 @@ symbols:
     concept: filtered-algebra
     volume: A9
   - latex: '\operatorname{gr} .'
+    macro: '\operatorname{gr}'
     meaning: the associated graded algebra of a filtered algebra A
     concept: associated-graded-algebra
     volume: A9
   - latex: '\ell_m'
+    macro: '\ell_m'
     meaning: the dimension of the part of degree m of the free Lie algebra on n letters
     concept: free-lie-algebra
     volume: A9
