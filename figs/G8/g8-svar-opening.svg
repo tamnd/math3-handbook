@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.79pt" height="176.21pt" viewBox="0 0 372.79 176.21">
-<!-- figure g8-svar-opening from figs/G8/g8-svar-opening.py, function picture; no label -->
-<metadata id="m3-figure">{"name": "g8-svar-opening", "source": "figs/G8/g8-svar-opening.py", "function": "picture", "labels": [], "sha256": "a48446ac8b974d40b61bcf87a68b1cf20e9e79e091e624e794c89daa0377ae03", "alt": "On the left a sphere with a long arc of its equator and three curves with the same ends, which run higher and higher over it. On the right a curve that falls slowly from 4 with three points on it, and a dashed parabola a little below it."}</metadata>
+<!-- figure g8-svar-opening from figs/G8/g8-svar-opening.py, function picture; fig:svar-opening -->
+<metadata id="m3-figure">{"name": "g8-svar-opening", "source": "figs/G8/g8-svar-opening.py", "function": "picture", "labels": ["fig:svar-opening"], "sha256": "d370e50ef42bb992044cad86c5cea53c4e6d596dbe344b792419a17e2b8a093d", "alt": "On the left a sphere with a long arc of its equator and three curves with the same ends, which run higher and higher over it. On the right a curve that falls slowly from 4 with three points on it, and a dashed parabola a little below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

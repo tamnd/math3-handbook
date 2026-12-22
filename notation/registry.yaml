@@ -880,6 +880,8 @@ symbols:
         meaning: the hyperplane of the vectors whose coordinates have the sum 0
       - scope: N11/04-l2-regularity
         meaning: the sum of the curvatures of the boundary at one of its points
+      - scope: G8/08-cartan-hadamard-theorem
+        meaning: a Hadamard manifold
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -911,6 +913,8 @@ symbols:
         meaning: the automorphism of the field of the n-th roots of unity that raises them to the power a, as \sigma_a
       - scope: G7/10-grassmannians
         meaning: 'a condition on lines in space in the Schubert calculus, as \sigma_1 for "meets a given line"'
+      - scope: N12
+        meaning: the pure point, absolutely continuous and singular continuous spectra, as sigma_pp, sigma_ac, sigma_sc
   - latex: '\Sigma'
     meaning: the matrix of the singular values in the SVD
     concept: svd
@@ -1628,6 +1632,8 @@ symbols:
         scope: N7/11-banach-algebras
       - scope: T2/04-ramification
         meaning: the residue degree of a prime P of L over the prime p = P \cap K of K, as f(P/p)
+      - scope: N12/03-bounded-spectral-theorem
+        meaning: the Borel functional calculus of A applied to f
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -2685,6 +2691,8 @@ symbols:
         meaning: the energy of the Allen-Cahn equation, as E(u)
       - scope: N11/12-elliptic-systems
         meaning: the scaled energy r^(2-n) times the integral of |grad u|^2 over the ball B_r(x), as E(x, r)
+      - scope: N12/03-bounded-spectral-theorem
+        meaning: the spectral projection E(Omega) of a Borel set Omega
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -4861,6 +4869,8 @@ symbols:
         meaning: 'the weights of Lagrange''s formula on the reference, one over the product of the differences'
       - scope: N11/08-eigenvalue-problems
         meaning: the Neumann eigenvalue number k, in increasing order with repetition, as \mu_k
+      - scope: N12
+        meaning: the spectral measure of the vector x, as mu_x
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -4888,6 +4898,8 @@ symbols:
     concept: heawood-number
     volume: D3
     local:
+      - scope: G8/08-cartan-hadamard-theorem
+        meaning: the sphere at infinity of H, the set of classes of asymptotic rays, as H(\infty)
       - scope: C4/04-lagrange-duality
         meaning: the entropy of a probability vector p, the sum of -p_k log p_k, as H(p)
       - scope: T4
@@ -10187,6 +10199,8 @@ symbols:
     local:
       - scope: N9/07-separation-eigenfunctions
         meaning: the harmonic homogeneous polynomials of degree l on R^3, as \mathcal{H}_l
+      - scope: N12
+        meaning: the cyclic subspace of x, as H_x, and the pure point, absolutely continuous and singular continuous subspaces, as H_pp, H_ac, H_sc
   - latex: 'z(.)'
     meaning: the random Fourier features of a point x, a vector in R^D whose inner products approximate the Gaussian kernel
     concept: random-fourier-features
@@ -12311,6 +12325,15 @@ symbols:
     meaning: the diameter of a connected Riemannian manifold M
     concept: set-diameter
     volume: G8
+  # G8 Riemannian Geometry, Chapter 8
+  - latex: '\pi_C'
+    meaning: the map of a Hadamard manifold to the nearest point of a closed convex set C
+    concept: hadamard-manifold
+    volume: G8
+  - latex: '\delta_\varphi'
+    meaning: the displacement x -> d(x, phi(x)) of an isometry phi
+    concept: axial-isometry
+    volume: G8
   # G13 Schemes, Chapter 1
   - latex: 'k[\varepsilon]'
     meaning: the ring k[x]/(x^2) of the double point, with the class \varepsilon of x
@@ -12849,3 +12872,11 @@ symbols:
     meaning: the nontangential maximal function of a function F on the half-space
     concept: carleson-measure
     volume: N13
+  # N12 Spectral Theory, Chapter 3
+  - latex: '\int . \, dE'
+    meaning: the integral of a bounded Borel function against a projection-valued measure E
+    concept: projection-valued-measure
+    volume: N12
+  - latex: 'J_N'
+    meaning: the N x N Jacobi matrix of N steps of the Lanczos process
+    volume: N12
