@@ -54,7 +54,7 @@ def opening(c):
     for i, m in enumerate(MS):
         col = f"series{i + 1}"
         c.segment((0, BOUND[m]), (31, BOUND[m]), color=col, width=0.7, dash="dashed")
-        c.label((31, BOUND[m]), f"2\\lVert P_{{{m}}} \\rVert \\lVert Q_{{{m}}} \\rVert", pos="above left",
+        c.label((1, BOUND[m]), f"2\\lVert P_{{{m}}} \\rVert \\lVert Q_{{{m}}} \\rVert", pos="above right",
                 size="scriptsize", color=col, gap=2)
         for n, v in zip(NS, QUOT[m]):
             c.point((n, v), color=col, r=1.2)

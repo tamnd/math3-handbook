@@ -19,7 +19,6 @@ title: Solutions
 ::: answer chk:ubd-closed
 1. $\ker A$ is the preimage of $\Gamma(A)$ under the continuous map $x \mapsto (x, 0)$. The range need not be closed: $M_x$ on $L^2(0, 1)$ is bounded, so closed, and its range is dense but does not contain $1$, since $1/x \notin L^2$.
 2. $\lVert e^x \rVert_{A_{max}}^2 = \int_0^1 e^{2x} \, dx + \int_0^1 e^{2x} \, dx = e^2 - 1$, so the graph norm is $\sqrt{e^2 - 1} \approx 2.53$.
-3. $\Gamma(A^{-1})$ is the image of $\Gamma(A)$ under the swap $(x, y) \mapsto (y, x)$, an isometry of $\mathcal{H} \oplus \mathcal{H}$ onto itself.
 :::
 
 ::: answer chk:ubd-closable
@@ -49,7 +48,7 @@ title: Solutions
 ::: answer chk:ubd-computing
 1. The characteristic polynomial of a matrix has a root in $\mathbb{C}$. For $A_0$ there is no polynomial, and $z - A_0$ is invertible for every $z$.
 2. $\lambda_k = 4 (1 - i^k)$, that is, $0$, $4 - 4i$, $8$ and $4 + 4i$.
-3. They lie on the circle of radius $N e^{1/N}$ about $N$. For fixed $k$, $\lambda_k = N (1 - e^{(1 + 2\pi i k)/N}) \to -1 - 2 \pi i k$, so they approach $-1 + 2 \pi i \mathbb{Z}$. This is the spectrum of the derivative with $u(0) = e \, u(1)$, which is $A_\alpha$ of @exr:ubd-boundary-spectrum with $\alpha = e^{-1}$.
+3. They lie on the circle of radius $N e^{1/N}$ about $N$. For fixed $k$, $\lambda_k = N (1 - e^{(1 + 2\pi i k)/N}) \to -1 - 2 \pi i k$, so they approach $-1 + 2 \pi i \mathbb{Z}$. This is the spectrum of $A_e$ of @exr:ubd-boundary-spectrum, the derivative with $u(0) = e \, u(1)$.
 :::
 
 ## Solutions
@@ -71,7 +70,7 @@ $\mathbf{1}_{\mathbb{Q}} = 0$ almost everywhere, so its essential range is that 
 :::
 
 ::: solution exr:ubd-closed-inverse
-$\Gamma(A^{-1})$ is the image of $\Gamma(A)$ under the swap $(x, y) \mapsto (y, x)$, an isometry of $\mathcal{H} \oplus \mathcal{H}$, so it is closed. If $\operatorname{ran} A = \mathcal{H}$, then $A^{-1}$ is closed and defined on all of $\mathcal{H}$, so it is bounded by @thm:omap-closed-graph. If $\operatorname{ran} A$ is closed, the same theorem applies on the Hilbert space $\operatorname{ran} A$. Example: on $\ell^2$ let $A e_k = k e_{k+1}$, with $D(A) = \{ x : \sum k^2 |x_k|^2 < \infty \}$. It is closed, since $A = S M$ with $M$ the closed diagonal operator $M e_k = k e_k$ and $S$ the isometric right shift. Its range is $\{ y : y_1 = 0 \}$, and $A^{-1} y = \sum_k y_{k+1} e_k / k$ has norm $1$.
+$\Gamma(A^{-1})$ is the image of $\Gamma(A)$ under the swap $(x, y) \mapsto (y, x)$, an isometry of $\mathcal{H} \oplus \mathcal{H}$, so it is closed. If $\operatorname{ran} A$ is closed, it is a Hilbert space, and $A$ is a bounded bijection of the Hilbert space $(D(A), \lVert \cdot \rVert_A)$ onto it (@prop:ubd-closed-graph-norm). By @thm:omap-bounded-inverse its inverse is bounded, so $\lVert x \rVert \le \lVert x \rVert_A \le C \lVert A x \rVert$. This covers $\operatorname{ran} A = \mathcal{H}$. Example: on $\ell^2$ let $A e_k = k e_{k+1}$, with $D(A) = \{ x : \sum k^2 |x_k|^2 < \infty \}$. It is closed, since $A = S M$ with $M$ the closed diagonal operator $M e_k = k e_k$ and $S$ the isometric right shift. Its range is $\{ y : y_1 = 0 \}$, and $A^{-1} y = \sum_k y_{k+1} e_k / k$ has norm $1$.
 :::
 
 ::: solution exr:ubd-closed-sum
@@ -83,13 +82,13 @@ $A_{00}$ is closed as in @ex:ubd-derivative-closed: point values converge in the
 :::
 
 ::: solution exr:ubd-boundary-spectrum
-$A_\alpha$ is closed as in @ex:ubd-derivative-closed, since point values converge. If $(z - A_\alpha) u = 0$, then $u = c e^{z x}$, and the condition gives $c e^z = \alpha c$. So $z$ is an eigenvalue exactly when $e^z = \alpha$. Let $e^z \ne \alpha$ and let $R_0$ be the resolvent of $A_0$ from @eq:ubd-volterra-resolvent. The solutions of $(z - A_{max}) u = f$ are $u = R_0 f + c e^{z x}$, with $u(0) = c$ and $u(1) = (R_0 f)(1) + c e^z$. The condition $u(1) = \alpha u(0)$ holds for exactly one $c$:
-$$ R(z) f = R_0 f + \frac{(R_0 f)(1)}{\alpha - e^z} \, e^{z x} . $$
-So $z - A_\alpha$ is a bijection and $z \in \rho(A_\alpha)$. As $\alpha \to 0$ the real part $\log |\alpha|$ of the spectrum tends to $-\infty$, and the limit condition $u(1) = 0$ gives an empty spectrum, as in @prop:ubd-spectrum-examples part 1. As $|\alpha| \to \infty$ the spectrum moves to $+\infty$, and the limit is $A_0$.
+$A_\alpha$ is closed as in @ex:ubd-derivative-closed, since point values converge. If $(z - A_\alpha) u = 0$, then $u = c e^{z x}$, and the condition gives $c = \alpha c e^z$. So $z$ is an eigenvalue exactly when $\alpha e^z = 1$. Let $\alpha e^z \ne 1$ and let $R_0$ be the resolvent of $A_0$ from @eq:ubd-volterra-resolvent. The solutions of $(z - A_{max}) u = f$ are $u = R_0 f + c e^{z x}$, with $u(0) = c$ and $u(1) = (R_0 f)(1) + c e^z$. The condition $u(0) = \alpha u(1)$ holds for exactly one $c$:
+$$ R(z) f = R_0 f + \frac{\alpha (R_0 f)(1)}{1 - \alpha e^z} \, e^{z x} . $$
+So $z - A_\alpha$ is a bijection and $z \in \rho(A_\alpha)$. As $\alpha \to 0$ the real part $-\log |\alpha|$ of the spectrum tends to $+\infty$, and the condition tends to $u(0) = 0$, which gives $A_0$ with its empty spectrum. As $|\alpha| \to \infty$ the spectrum moves to $-\infty$, and the condition tends to $u(1) = 0$. This operator also has an empty spectrum, by the argument of @prop:ubd-spectrum-examples part 1 with $\int_x^1$ in place of $\int_0^x$.
 :::
 
 ::: solution exr:ubd-square-domain
-The polynomials are dense in $C[0, 1]$ for the max norm by Weierstrass's theorem, and $C[0, 1]$ is dense in $L^2(0, 1)$, so $D$ is dense. If $e^x p = 0$, then $p = 0$. Now $p \in D(A^2)$ means $e^x p = q$ for a polynomial $q$. Both sides are given by power series that converge on $\mathbb{R}$, and they agree on $(0, 1)$, so they agree on $\mathbb{R}$. If $p \ne 0$, then $|q(x)/p(x)| = e^x$ for large $x$, which is false, since $e^x$ grows faster than every rational function. So $D(A^2) = \{ 0 \}$. The operator $A$ is the restriction to $D$ of the bounded multiplication $M_{e^x}$ on $L^2(0, 1)$, so it is closable and $\overline{A} = M_{e^x}$, with $D(\overline{A}^2) = L^2(0, 1)$.
+The polynomials are dense in $C[0, 1]$ for the max norm by Weierstrass's theorem (@thm:sw-weierstrass), and $C[0, 1]$ is dense in $L^2(0, 1)$, so $D$ is dense. If $e^x p = 0$, then $p = 0$. Now $p \in D(A^2)$ means $e^x p = q$ for a polynomial $q$. Both sides are given by power series that converge on $\mathbb{R}$, and they agree on $(0, 1)$, so they agree on $\mathbb{R}$. If $p \ne 0$, then $|q(x)/p(x)| = e^x$ for large $x$, which is false, since $e^x$ grows faster than every rational function. So $D(A^2) = \{ 0 \}$. The operator $A$ is the restriction to $D$ of the bounded multiplication $M_{e^x}$ on $L^2(0, 1)$, so it is closable and $\overline{A} = M_{e^x}$, with $D(\overline{A}^2) = L^2(0, 1)$.
 :::
 
 ::: hint exr:ubd-closable-graph
@@ -131,9 +130,9 @@ For $K = \varnothing$ take $A_0$. Otherwise let $z_1, z_2, \dots$ be a sequence 
 :::
 
 ::: solution exr:ubd-difference-compute
-1. For $N = 8, 64, 512$ the distances are $2.42541$, $0.30834$, $0.03855$, and $2\pi^2/N$ is $2.46740$, $0.30843$, $0.03855$. The ratio tends to $1$, as @eq:ubd-periodic-error predicts.
+1. The distances are $2.42541$, $0.30834$, $0.03855$, and $2\pi^2/N$ is $2.46740$, $0.30843$, $0.03855$. The ratio tends to $1$, as @eq:ubd-periodic-error predicts.
 2. With $\alpha = 0$ the root $r$ is $0$ and every $\lambda_k$ is $N$. With $\alpha = 10^{-16}$ and $N = 32$, all $32$ eigenvalues lie at the distance $32 \cdot 10^{-1/2} = 10.119$ from $32$.
-3. For $N = 8, 64, 512$ the norms are $0.677372$, $0.641609$, $0.637242$. Their distances to $2/\pi = 0.636620$ are $4.08$, $0.499$, $0.0622$ times $10^{-2}$, and $1/(N\pi)$ is $3.98$, $0.497$, $0.0622$ times $10^{-2}$. The norm approaches $2/\pi$ from above at the rate $1/(N \pi)$.
+3. The norms are $0.677372$, $0.641609$, $0.637242$. Their distances to $2/\pi = 0.636620$ are $4.08$, $0.499$, $0.0622$ times $10^{-2}$, and $1/(N\pi)$ is $3.98$, $0.497$, $0.0622$ times $10^{-2}$. The norm approaches $2/\pi$ from above at the rate $1/(N \pi)$.
 :::
 
 ::: solution exr:ubd-lean-closable

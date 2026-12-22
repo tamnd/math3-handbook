@@ -71,7 +71,7 @@ ALT = ("A curve on logarithmic vertical scale for a from -4 to 6. It rises slowl
 
 @figure("n12-ubd-resolvent", size=(FULL * 0.85, 2.2), aspect="auto", alt=ALT)
 def resolvent(c):
-    c.axes(A0, A1, -1, 1.7, xlabel="a", ylabel="", xticks=[-4, -2, 2, 4, 6], yticks=[-1, 0, 1],
+    c.axes(A0, A1, -1, 1.7, xlabel="a", ylabel=r"\lVert R(z) \rVert", xticks=[-4, -2, 2, 4, 6], yticks=[-1, 0, 1],
            yticklabels=["0.1", "1", "10"], over=0.25, origin=(0, -1))
     for y in (-1, 0, 1):
         c.path([(A0, y), (A1, y)], color="light", width=0.4, layer=0)

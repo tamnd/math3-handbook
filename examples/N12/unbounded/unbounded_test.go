@@ -93,7 +93,7 @@ func TestResolventNorm(t *testing.T) {
 	}
 }
 
-// The discrete norms at z = 1, 2, 3 approach the norms of the operator.
+// The discrete norms at z = a for a = -1, 0, 0.5, 1, 2, 3 approach the norms of the operator.
 func TestResolventNormLimit(t *testing.T) {
 	for _, a := range []float64{-1, 0, 0.5, 1, 2, 3} {
 		cont := ContinuousNorm(a)

@@ -2,7 +2,7 @@
 title: Multiplication operators
 ---
 
-For continuous bounded $g$, N7 found that the spectrum of the multiplication on $L^2[0, 1]$ is the range of $g$ (@prop:sptr-multiplication). For measurable $g$ the right set ignores null sets, since they do not change $M_g$. In this section $(X, \mu)$ is a $\sigma$-finite measure space and $g \colon X \to \mathbb{C}$ is measurable.
+For continuous $g$ on $[0, 1]$, N7 found that the spectrum of the multiplication operator $M_g$ on $L^2[0, 1]$ (@def:bop-multiplication) is the range of $g$ (@cor:gelf-multiplication). For measurable $g$ the right set ignores null sets, since they do not change $M_g$. In this section $(X, \mu)$ is a $\sigma$-finite measure space and $g \colon X \to \mathbb{C}$ is measurable.
 
 ## The essential range
 
@@ -15,10 +15,10 @@ We write it $\operatorname{ess\,ran} g$.
 If $g = h$ almost everywhere, the two have the same essential range (@fig:ubd-essential-range). For $\mu$ the Lebesgue measure and $g$ continuous on an interval, it is the closure of the range. In general it is a closed set: if $z$ is not in it, some disc $|w - z| < \varepsilon$ has a preimage of measure $0$. Then no $w$ in the disc of radius $\varepsilon / 2$ about $z$ is in it either. For real $g$ it lies in $\mathbb{R}$, and when $|g| \le C$ almost everywhere for some $C$, the essential supremum of $|g|$ is the largest $|z|$ with $z$ in it.
 
 ::: figure fig:ubd-essential-range {fig=n12-ubd-essential-range width=0.8}
-The function $g(x) = x^2$ on $[0, 1]$, changed to $\frac32$ at the null set of points $x = \frac1k$ (hollow dots). The range is $[0, 1] \cup \{ \frac32 \}$, and the essential range, on the vertical axis, is $[0, 1]$.
+The function $g(x) = x^2$ on $[0, 1]$, changed to $\frac32$ at the null set of points $x = \frac1k$ (hollow dots). The range is $[0, 1]$ without the points $\frac{1}{k^2}$, together with $\frac32$. The essential range, on the vertical axis, is $[0, 1]$, and it contains points outside the range.
 :::
 
-The values of $g$ lie in its essential range almost everywhere. Every $z$ outside it has a disc with a rational center and a rational radius that contains $z$ and has a preimage of measure $0$. There are countably many such discs, and their union is the complement of $\operatorname{ess\,ran} g$. So $\mu \{ x : g(x) \notin \operatorname{ess\,ran} g \} = 0$. In particular the essential range is not empty when $\mu(X) > 0$.
+The values of $g$ lie in its essential range almost everywhere, since the complement of $\operatorname{ess\,ran} g$ is a union of countably many discs with rational centers and radii whose preimages have measure $0$. In particular the essential range is not empty when $\mu(X) > 0$.
 
 ## The spectrum of a multiplication operator
 
@@ -52,12 +52,8 @@ Let $g(x) = x$ on $[0, 1]$ and $g(x) = 2$ on $(1, 2]$, and let $M_g$ act on $L^2
 The function $g$ that is $x$ on $[0, 1]$ and $2$ on $(1, 2]$. On the vertical axis is $\sigma(M_g)$: the interval $[0, 1]$ of approximate eigenvalues and the isolated eigenvalue $2$.
 :::
 
-::: example ex:ubd-inverse-multiplication
-Let $g(x) = 1/x$ on $(0, 1)$. Then $D(M_g) = \{ f : f(x)/x \in L^2(0, 1) \}$, which is dense by @prop:ubd-multiplication-dense and not all of $L^2$. The essential range is $[1, \infty)$, so $\sigma(M_g) = [1, \infty)$, an unbounded closed set. For $z \notin [1, \infty)$ the resolvent is the multiplication by $x/(z x - 1)$.
-:::
-
 ::: pitfall
-The spectrum of $M_g$ is not the range of $g$, even for bounded $g$. Changing $g$ on a null set changes the range but not $M_g$. And the range may miss points of the spectrum: for $g(x) = x$ on $(0, 1)$ the range is the open interval, and the spectrum is $[0, 1]$.
+The spectrum of $M_g$ is not the range of $g$, even for bounded $g$. A change of $g$ on a null set changes the range but not $M_g$, and for $g(x) = x$ on $(0, 1)$ the range misses the points $0$ and $1$ of the spectrum.
 :::
 
 ::: check chk:ubd-multiplication

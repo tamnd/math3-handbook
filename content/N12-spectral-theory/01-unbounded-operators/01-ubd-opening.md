@@ -43,7 +43,7 @@ Divide by $\lVert Q^{n-1} \rVert > 0$. Then $n |c| \le 2 \lVert P \rVert \lVert 
 Otherwise let $m \ge 1$ be the least integer with $Q^m = 0$. Since $X \ne \{0\}$, $Q^0 = I \ne 0$. By @eq:ubd-wielandt-step, $m c \, Q^{m-1} = P Q^m - Q^m P = 0$, so $Q^{m-1} = 0$, against the choice of $m$.
 :::
 
-@fig:ubd-opening shows the inequality of the proof for the matrices of @ex:ubd-truncation. The quotient $\lVert P_m Q_m^n - Q_m^n P_m \rVert / \lVert Q_m^{n-1} \rVert$ stays below $2 \lVert P_m \rVert \lVert Q_m \rVert$ and does not grow like $n$. The corner is not small: its entry gives the first dot, $m - 1$.
+For the matrices of @ex:ubd-truncation the quotient of the proof stays below $2 \lVert P_m \rVert \lVert Q_m \rVert$ instead of growing like $n$ (@fig:ubd-opening).
 
 ## Why the operators of physics have domains
 
@@ -55,7 +55,7 @@ Let $D$ be a dense subspace of $\mathcal{H}$, and let $P$ and $Q$ be linear maps
 Suppose that both are bounded on $D$. A bounded linear map on a dense subspace has exactly one bounded extension to $\mathcal{H}$, by uniform continuity. Call the extensions $\tilde P$ and $\tilde Q$. Then $\tilde P \tilde Q - \tilde Q \tilde P$ and $-iI$ are bounded and agree on $D$, so they agree on $\mathcal{H}$, against @thm:ubd-wielandt. If $P$ and $Q$ are defined on $\mathcal{H}$ and symmetric, then both are bounded by @thm:omap-hellinger-toeplitz, which the first part excludes.
 :::
 
-Observables in quantum mechanics are symmetric: $\langle P f, g \rangle = \langle f, P g \rangle$. For $P$ and $Q$ on $\mathcal{S}(\mathbb{R})$ this follows from an integration by parts. So @cor:ubd-no-bounded-ccr says that at least one of them is unbounded, and that they cannot be extended to symmetric operators on all of $L^2(\mathbb{R})$. In fact both are unbounded. For $f \in \mathcal{S}(\mathbb{R})$ and $s > 0$ let $f_s(x) = \sqrt{s} f(s x)$. Then $\lVert f_s \rVert_2 = \lVert f \rVert_2$, while $\lVert P f_s \rVert_2 = s \lVert P f \rVert_2$ and $\lVert Q f_s \rVert_2 = s^{-1} \lVert Q f \rVert_2$.
+Observables in quantum mechanics are symmetric: $\langle P f, g \rangle = \langle f, P g \rangle$. For $P$ and $Q$ on $\mathcal{S}(\mathbb{R})$ this follows from an integration by parts. So @cor:ubd-no-bounded-ccr says that at least one of them is unbounded, and that they cannot be extended to symmetric operators on all of $L^2(\mathbb{R})$. In fact both are unbounded. For $f \in \mathcal{S}(\mathbb{R})$ and $s > 0$, $f_s(x) = \sqrt{s} f(s x)$ has $\lVert f_s \rVert_2 = \lVert f \rVert_2$, while $\lVert P f_s \rVert_2 = s \lVert P f \rVert_2$ and $\lVert Q f_s \rVert_2 = s^{-1} \lVert Q f \rVert_2$.
 
 ::: check chk:ubd-opening
 1. Check @eq:ubd-ccr for $f(x) = e^{-x^2/2}$.

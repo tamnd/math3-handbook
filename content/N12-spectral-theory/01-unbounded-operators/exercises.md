@@ -33,9 +33,9 @@ Let $A_{00} u = u'$ on $D(A_{00}) = \{ u \in H^1(0, 1) : u(0) = u(1) = 0 \}$. Sh
 :::
 
 ::: exercise exr:ubd-boundary-spectrum {level=2}
-Let $\alpha \ne 0$, and let $A_\alpha u = u'$ on $D(A_\alpha) = \{ u \in H^1(0, 1) : u(1) = \alpha u(0) \}$. Show that $A_\alpha$ is closed, that
-$$ \sigma(A_\alpha) = \{ z \in \mathbb{C} : e^z = \alpha \} = \{ \log |\alpha| + i \arg \alpha + 2 \pi i k : k \in \mathbb{Z} \} , $$
-that each point of it is an eigenvalue, and find $R(z)$ for $e^z \ne \alpha$. What does the spectrum do as $\alpha \to 0$, and how does this fit $\sigma(A_0) = \varnothing$?
+For $\alpha \in \mathbb{C}$ let $A_\alpha u = u'$ on $D(A_\alpha) = \{ u \in H^1(0, 1) : u(0) = \alpha u(1) \}$, the condition of Section 1.8. So $A_0$ is the operator of @eq:ubd-four-domains, and $A_1 = A_{per}$. Show that $A_\alpha$ is closed, and that for $\alpha \ne 0$
+$$ \sigma(A_\alpha) = \{ z \in \mathbb{C} : \alpha e^z = 1 \} = \{ -\log |\alpha| - i \arg \alpha + 2 \pi i k : k \in \mathbb{Z} \} , $$
+that each point of it is an eigenvalue, and find $R(z)$ for $\alpha e^z \ne 1$. What does the spectrum do as $\alpha \to 0$ and as $|\alpha| \to \infty$, and which operators with an empty spectrum are the limits?
 :::
 
 ::: exercise exr:ubd-square-domain {level=2}
@@ -93,7 +93,7 @@ Wintner gave the first proof that bounded operators cannot satisfy the commutati
 ::: exercise exr:ubd-difference-compute {level=2 compute=true}
 Use `Spectrum` and `ResolventNorm` of `examples/N12/unbounded`.
 
-1. For $N = 8, 16, \dots, 512$ and $\alpha = 1$, compute the distance from $\lambda_1$ to $-2 \pi i$, and compare it with $2 \pi^2 / N$.
+1. For $N = 8, 64, 512$ and $\alpha = 1$, compute the distance from $\lambda_1$ to $-2 \pi i$, and compare it with $2 \pi^2 / N$.
 2. Check that all eigenvalues for $\alpha = 0$ equal $N$. Then take $\alpha = 10^{-16}$ and $N = 32$, and find the distance of the eigenvalues from $N$.
 3. Compute the norm of the discrete $R(0)$ for the same $N$, and compare its distance to $2/\pi$ with $1/(N \pi)$.
 :::

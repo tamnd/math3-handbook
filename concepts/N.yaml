@@ -10234,6 +10234,7 @@
     vi: bất đẳng thức Trudinger
   home: N11/02-sobolev-embeddings/07-esm-limit
   prerequisites: [riesz-potential]
+  mathlib: none
 - id: unbounded-operator
   term:
     en: unbounded operator

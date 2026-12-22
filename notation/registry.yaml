@@ -1480,6 +1480,9 @@ symbols:
     meaning: is a subset of, as in A \subseteq B when each element of A is in B
     concept: subset
     volume: F1
+    local:
+      - scope: N12
+        meaning: 'B is an extension of the operator A, written A \subset B'
   - latex: \subsetneq
     macro: \subsetneq
     meaning: is a proper subset of

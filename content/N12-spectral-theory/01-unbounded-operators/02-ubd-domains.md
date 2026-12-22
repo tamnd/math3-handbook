@@ -20,7 +20,7 @@ Operators combine on the largest subspace where the formula makes sense:
 $$ D(A + B) = D(A) \cap D(B) , \qquad D(AB) = \{ x \in D(B) : B x \in D(A) \} , $$ {#eq:ubd-sum-product}
 with $(A + B) x = A x + B x$ and $(AB) x = A(B x)$. For $z \in \mathbb{C}$, $z - A$ has the domain $D(A)$. If $A$ is injective, its inverse $A^{-1}$ has the domain $\operatorname{ran} A$, and $\Gamma(A^{-1})$ is $\Gamma(A)$ with the two coordinates exchanged.
 
-The usual rules hold only up to the domains. For example, if $D(A) \ne \mathcal{H}$, then $A(I - I)$ is the zero operator on $\mathcal{H}$, while $A - A$ is the zero operator on $D(A)$. The domain of a product can be much smaller than either domain, even $\{ 0 \}$ (@exr:ubd-square-domain). Section 1.7 collects the rules that survive.
+The usual algebraic rules hold only up to the domains, as Section 1.7 shows.
 
 ## Multiplication operators
 
@@ -29,18 +29,11 @@ $$ D(M_g) = \{ f \in L^2(X, \mu) : g f \in L^2(X, \mu) \} , \qquad M_g f = g f .
 For $g(x) = x$ on $\mathbb{R}$ this is the position operator, now on a larger domain than $\mathcal{S}(\mathbb{R})$. N7 treated $M_g$ for bounded $g$, defined on all of $L^2$.
 
 ::: proposition prop:ubd-multiplication-dense (Multiplication operators are densely defined)
-Let $g \colon X \to \mathbb{C}$ be measurable.
-
-1. $D(M_g)$ is dense in $L^2(X, \mu)$.
-2. If $\mu$ is $\sigma$-finite, then $D(M_g) = L^2(X, \mu)$ if and only if $|g| \le C$ almost everywhere for some constant $C$.
+Let $g \colon X \to \mathbb{C}$ be measurable. Then $D(M_g)$ is dense in $L^2(X, \mu)$.
 :::
 
 ::: proof
-Part 1. Let $X_n = \{ x : |g(x)| \le n \}$. For $f \in L^2$ let $f_n = f \mathbf{1}_{X_n}$. Then $|g f_n| \le n |f|$, so $f_n \in D(M_g)$. The sets $X_n$ increase to $X$, because $g$ takes finite values. So $|f - f_n|^2 = |f|^2 \mathbf{1}_{X \setminus X_n}$ tends to $0$ at every point and is at most $|f|^2$. By dominated convergence (@thm:mct-dominated), $\lVert f - f_n \rVert_2 \to 0$.
-
-Part 2. If $|g| \le C$ almost everywhere, then $\lVert g f \rVert_2 \le C \lVert f \rVert_2$ for every $f$, and $D(M_g) = L^2$. Suppose that there is no such $C$. Then $\mu \{ |g| > n \} > 0$ for every $n$, so the sets $E_n = \{ n \le |g| < n + 1 \}$ have positive measure for infinitely many $n$, say $n_1 < n_2 < \cdots$. Since $\mu$ is $\sigma$-finite, each $E_{n_k}$ contains a set $F_k$ with $0 < \mu(F_k) < \infty$. Let
-$$ f = \sum_{k=1}^{\infty} \frac{1}{k} \frac{\mathbf{1}_{F_k}}{\mu(F_k)^{1/2}} . $$
-The sets $F_k$ are disjoint, so $\lVert f \rVert_2^2 = \sum_k k^{-2} < \infty$, while $\lVert g f \rVert_2^2 \ge \sum_k n_k^2 k^{-2} \ge \sum_k 1 = \infty$. So $f \notin D(M_g)$.
+Let $X_n = \{ x : |g(x)| \le n \}$. For $f \in L^2$ let $f_n = f \mathbf{1}_{X_n}$. Then $|g f_n| \le n |f|$, so $f_n \in D(M_g)$. The sets $X_n$ increase to $X$, because $g$ takes finite values. So $|f - f_n|^2 = |f|^2 \mathbf{1}_{X \setminus X_n}$ tends to $0$ at every point and is at most $|f|^2$. By dominated convergence (@thm:mct-dominated), $\lVert f - f_n \rVert_2 \to 0$.
 :::
 
 For $g(x) = x$ on $\mathbb{R}$, $D(M_x)$ contains $\mathcal{S}(\mathbb{R})$ and also functions such as $(1 + x^2)^{-1}$, but not $(1 + x^2)^{-1/2}$.
@@ -64,7 +57,7 @@ The four domains of the derivative in $L^2(0, 1)$. $H^1(0, 1)$ contains the two 
 :::
 
 ::: example ex:ubd-dense-domains
-All four operators are densely defined, since $C_c^\infty(0, 1)$ is dense in $L^2(0, 1)$. Given $f \in L^2(0, 1)$, by dominated convergence $\tilde f = f \mathbf{1}_{[\delta, 1 - \delta]}$ is close to $f$ for small $\delta$. By @prop:ftr-schwartz-dense some $\varphi \in C_c^\infty(\mathbb{R})$ is close to $\tilde f$. Take $\chi \in C_c^\infty(0, 1)$ with $0 \le \chi \le 1$ and $\chi = 1$ on $[\delta, 1 - \delta]$. Then $\chi \tilde f = \tilde f$, so $\chi \varphi \in C_c^\infty(0, 1)$ is as close to $\tilde f$ as $\varphi$ is.
+All four operators are densely defined, since they contain $A_c$ and $C_c^\infty(0, 1)$ is dense in $L^2(0, 1)$. Indeed, by @thm:lsp-dense the combinations of indicators of intervals $[a, b] \subset (0, 1)$ are dense. Each such indicator is the $L^2$ limit of functions in $C_c^\infty(0, 1)$ that rise from $0$ to $1$ on $[a - \frac1n, a]$ and fall back on $[b, b + \frac1n]$.
 :::
 
 The four operators have the same formula and different properties. $A_{max}$ has a large kernel, the constants, and so does $A_{per}$; $A_0$ and $A_c$ are injective, because a function with $u' = 0$ and $u(0) = 0$ vanishes. The range of $A_0$ is all of $L^2(0, 1)$: given $f$, the function $u(x) = \int_0^x f$ lies in $D(A_0)$ and $u' = f$. The range of $A_c$ is not: by @eq:ubd-ftc every $u' \in \operatorname{ran} A_c$ has $\int_0^1 u' = u(1) - u(0) = 0$.

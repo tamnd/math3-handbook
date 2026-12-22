@@ -36,7 +36,7 @@ For the last claim, let $C$ be closed with $A \subset C$. Then $\Gamma(C)$ is a 
 Let $A$ be closable. The **closure of an operator** $A$ is the operator $\overline{A}$ with $\Gamma(\overline{A}) = \overline{\Gamma(A)}$, which is the smallest closed extension of $A$ by @prop:ubd-closable-criterion.
 :::
 
-Unwinding the graph, $x \in D(\overline{A})$ when there are $x_n \in D(A)$ with $x_n \to x$ and $A x_n$ convergent, and then $\overline{A} x = \lim A x_n$. So $D(\overline{A})$ is the closure of $D(A)$ in the graph norm of $\overline{A}$. A closed operator is closable and equals its closure. Every bounded operator $T$ on $\mathcal{H}$ is closed, so its restriction to any subspace is closable, with the closure $T$ on the closure of that subspace.
+Unwinding the graph, $x \in D(\overline{A})$ when there are $x_n \in D(A)$ with $x_n \to x$ and $A x_n$ convergent, and then $\overline{A} x = \lim A x_n$. So $D(\overline{A})$ is the closure of $D(A)$ in the graph norm of $\overline{A}$. A closed operator is closable and equals its closure.
 
 ::: example ex:ubd-not-closable
 Fix $h \in L^2(\mathbb{R})$ with $h \ne 0$, and let $A f = f(0) h$ on $D(A) = C_c(\mathbb{R})$, which is dense in $L^2(\mathbb{R})$ since it contains $C_c^\infty(\mathbb{R})$ (@prop:ftr-schwartz-dense). Let $f_n(x) = \max(0, 1 - n |x|)$, a tent of height $1$ on $[-\frac1n, \frac1n]$. Then
@@ -45,7 +45,7 @@ So $f_n \to 0$ and $A f_n \to h \ne 0$, and $A$ is not closable by @prop:ubd-clo
 :::
 
 ::: figure fig:ubd-not-closable {fig=n12-ubd-not-closable width=0.95}
-Left: the tents $f_n$ for $n = 1, 2, 4, 8$. Right: the graph of $A$ on the span of $f_n$, with the coordinates $\lVert f \rVert_2$ and the multiple of $h$ in $A f$. It is the line of slope $\sqrt{3n/2}$, and the point $(f_n, h)$ on it tends to $(0, h)$.
+(a) The tents $f_n$ for $n = 1, 2, 4, 8$. (b) The graph of $A$ on the span of $f_n$, with the coordinates $\lVert f \rVert_2$ and the multiple of $h$ in $A f$. It is the line of slope $\sqrt{3n/2}$, and the point $(f_n, h)$ on it tends to $(0, h)$.
 :::
 
 The example is no accident. Let $\varphi$ be a linear functional on a subspace $D$ of $\mathcal{H}$ that is not bounded, and let $A x = \varphi(x) h$. There are $x_n \in D$ with $\lVert x_n \rVert < \frac1n$ and $|\varphi(x_n)| \ge 1$, and $y_n = x_n / \varphi(x_n)$ has $y_n \to 0$ and $A y_n = h$. So $A$ is not closable.
@@ -53,7 +53,7 @@ The example is no accident. Let $\varphi$ be a linear functional on a subspace $
 ## Cores
 
 ::: definition def:ubd-core (Core)
-Let $A$ be closable. A subspace $D \subset D(A)$ is a **core of an operator** $A$ if the closure of the restriction $A|_D$ is $\overline{A}$.
+Let $A$ be closable. A subspace $D \subset D(A)$ is a **core of the operator** $A$ if the closure of the restriction $A|_D$ is $\overline{A}$.
 :::
 
 Since $\overline{A|_D} \subset \overline{A}$ always, $D$ is a core if and only if $D$ is dense in $D(\overline{A})$ for the graph norm of $\overline{A}$. By definition $D(A)$ itself is a core for $\overline{A}$. A bound $\lVert A x \rVert \le c \lVert x \rVert$ on a core holds on $D(\overline{A})$.
@@ -63,8 +63,8 @@ By @ex:ubd-cc-not-closed and @exr:ubd-closure-cc, $C_c^\infty(0, 1)$ is a core f
 :::
 
 On $\mathbb{R}^n$ there is no boundary, and the smooth functions with compact support are a core for the Laplacian. Let $-\Delta$ act on
-$$ D(-\Delta) = H^2(\mathbb{R}^n) = \{ u \in L^2(\mathbb{R}^n) : (1 + |\xi|^2) \hat u \in L^2 \} . $$ {#eq:ubd-laplacian-domain}
-By @prop:tdis-sobolev-integer, $\Delta u \in L^2$ for $u \in H^2(\mathbb{R}^n)$, and by @prop:fpde-laplacian-multiplier, $\widehat{-\Delta u}(\xi) = 4\pi^2 |\xi|^2 \hat u(\xi)$, with the transform of N8.
+$$ D(-\Delta) = H^2(\mathbb{R}^n) = \{ u \in L^2(\mathbb{R}^n) : (1 + |\xi|^2) \hat u \in L^2 \} , $$ {#eq:ubd-laplacian-domain}
+with the Sobolev space of @def:tdis-sobolev. By @prop:tdis-sobolev-integer, $\Delta u \in L^2$ for $u \in H^2(\mathbb{R}^n)$, and by @prop:fpde-laplacian-multiplier, $\widehat{-\Delta u}(\xi) = 4\pi^2 |\xi|^2 \hat u(\xi)$, with the transform of N8.
 
 ::: proposition prop:ubd-laplacian-core (A core for the Laplacian)
 The operator $-\Delta$ on $H^2(\mathbb{R}^n)$ is closed, its graph norm is equivalent to the norm of $H^2(\mathbb{R}^n)$, and $C_c^\infty(\mathbb{R}^n)$ is a core of it.
@@ -82,10 +82,10 @@ $$ \Delta \varphi_R - \Delta \varphi = \big( \chi(x/R) - 1 \big) \Delta \varphi 
 Each term tends to $0$ in $L^2$: the first by dominated convergence, the other two because $\nabla \chi$ and $\Delta \chi$ are bounded and $\nabla \varphi, \varphi \in L^2$. So $\varphi_R \to \varphi$ in the graph norm. Together, $C_c^\infty(\mathbb{R}^n)$ is dense in $D(-\Delta)$ for the graph norm, which is the claim.
 :::
 
-@fig:ubd-core shows the second step for $\varphi(x) = 1 / (1 + x^2)$, which is not in $\mathcal{S}(\mathbb{R})$. The cut-off works for every $u \in H^2(\mathbb{R}^n)$, since $\nabla u \in L^2$ by @prop:tdis-sobolev-integer. @exr:ubd-graph-norm-h2 finds the best constants $c$ and $C$ of the proof for $n = 1$.
+@fig:ubd-core shows the second step for $\varphi(x) = 1 / (1 + x^2)$, which lies in $H^2(\mathbb{R})$ but not in $\mathcal{S}(\mathbb{R})$. @exr:ubd-graph-norm-h2 finds the best constants $c$ and $C$ of the proof for $n = 1$.
 
 ::: figure fig:ubd-core {fig=n12-ubd-core width=0.95}
-Left: $\varphi(x) = 1/(1 + x^2)$ and its cut-offs $\chi(x/R) \varphi$ for $R = 2, 4$, where $\chi$ is $1$ on $[-1, 1]$ and $0$ outside $[-2, 2]$. Right: the distance $\lVert \chi(\cdot / R) \varphi - \varphi \rVert$ in the graph norm of $-d^2/dx^2$, on logarithmic scales. It falls like $R^{-3/2}$.
+(a) $\varphi(x) = 1/(1 + x^2)$ and its cut-offs $\chi(x/R) \varphi$ for $R = 1, 2$, where $\chi$ is $1$ on $[-1, 1]$ and $0$ outside $[-2, 2]$. (b) The distance $\lVert \chi(\cdot / R) \varphi - \varphi \rVert$ in the graph norm of $-d^2/dx^2$, on logarithmic scales. It falls like $R^{-3/2}$.
 :::
 
 ::: pitfall

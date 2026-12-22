@@ -63,24 +63,24 @@ assert abs(d100 * 100 ** 1.5 / (d50 * 50 ** 1.5) - 1) < 0.01
 assert abs(d100 / l100 - 1) < 1e-4   # the L^2 part carries the distance
 K = d100 * 100 ** 1.5
 
-ALT = ("Two panels. Left: on the interval from -10 to 10, the curve 1/(1 + x^2) with peak 1 at 0, and its cut-offs "
-       "for R = 2 and R = 4, which agree with it on [-R, R] and fall to 0 by 2R. Right: on logarithmic scales, the "
+ALT = ("Two panels. Left: on the interval from -5 to 5, the curve 1/(1 + x^2) with peak 1 at 0, and its cut-offs "
+       "for R = 1 and R = 2, which agree with it on [-R, R] and fall to 0 by 2R. Right: on logarithmic scales, the "
        "graph norm distance between the cut-off and the function against R from 1 to 100. It falls along a "
        "straight line of slope -3/2, drawn dashed.")
 
 
 @figure("n12-ubd-core", size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", alt=ALT)
 def core(left, right):
-    left.axes(-10, 10, 0, 1.1, xlabel="x", ylabel="", xticks=[-8, -4, 4, 8], yticks=(), over=0.6, origin=(0, 0))
-    left.function(phi, -10, 10, n=400, color="series1", width=0.9)
-    for i, (R, dash) in enumerate(((2, "dashed"), (4, "dotted"))):
-        left.function(lambda x, R=R: float(chi(x / R)) * phi(x), -10, 10, n=800, color=f"series{i + 2}",
+    left.axes(-5, 5, 0, 1.1, xlabel="x", ylabel="", xticks=[-4, -2, 2, 4], yticks=(), over=0.6, origin=(0, 0))
+    left.function(phi, -5, 5, n=400, color="series1", width=0.9)
+    for i, (R, dash) in enumerate(((1, "dashed"), (2, "dotted"))):
+        left.function(lambda x, R=R: float(chi(x / R)) * phi(x), -5, 5, n=800, color=f"series{i + 2}",
                       width=0.9, dash=dash)
-    left.label((1.0, phi(1.0)), r"\varphi", pos="above right", size="scriptsize", color="series1", gap=2)
-    left.label((-3.4, 0.2), "R = 2", pos="above left", size="scriptsize",
-               color="series2", gap=3)
-    left.label((-6.5, 0.1), "R = 4", pos="above left", size="scriptsize",
-               color="series3", gap=4)
+    left.label((0.7, phi(0.7)), r"\varphi", pos="above right", size="scriptsize", color="series1", gap=2)
+    left.label((-4.8, 0.95), "R = 1", pos="right", size="scriptsize",
+               color="series2", gap=0)
+    left.label((-4.8, 0.8), "R = 2", pos="right", size="scriptsize",
+               color="series3", gap=0)
     ly = [math.log10(d) for d in D]
     y0 = -3.6
     assert y0 < min(ly) and max(ly) < 0.5

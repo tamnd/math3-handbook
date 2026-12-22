@@ -18,7 +18,7 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $D(A)$ | the domain of an operator A | @sec:ubd-domains |
-| $\Gamma(A)$ | the graph of A, a subspace of H x K | @sec:ubd-domains |
+| $\Gamma(A)$ | the graph of A, a subspace of $\mathcal{H} \oplus \mathcal{H}$ | @sec:ubd-domains |
 | $M_g$ | multiplication by g on its maximal domain | @sec:ubd-domains |
 | $\lVert x \rVert_A$ | the graph norm of A | @sec:ubd-closed |
 | $\overline{A}$ | the closure of a closable operator A | @sec:ubd-closable |

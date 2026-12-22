@@ -56,11 +56,10 @@ The first term tends to $0$ by dominated convergence. The second vanishes outsid
 By @exr:ubd-closure-cc the closure of $\Gamma(A_c)$ is the graph of the derivative on all $u \in H^1(0, 1)$ with $u(0) = u(1) = 0$.
 
 ::: pitfall
-"Closed" refers to the graph, not to the domain. The domain of a closed unbounded operator is never closed, by the closed graph theorem on the Hilbert space $\overline{D(A)}$. And $M_x$ on $L^2(\mathbb{R})$ is closed and unbounded.
+"Closed" refers to the graph, not to the domain, and a closed operator need not be bounded: $M_x$ on $L^2(\mathbb{R})$ is closed and unbounded.
 :::
 
 ::: check chk:ubd-closed
 1. Let $A$ be closed. Why is $\ker A$ a closed subspace? Is $\operatorname{ran} A$ always closed?
 2. Compute the graph norm of $u(x) = e^{x}$ for $A_{max}$.
-3. Let $A$ be closed and injective. Why is $\Gamma(A^{-1})$ closed?
 :::

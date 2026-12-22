@@ -6,13 +6,11 @@ Bounded operators on $\mathcal{H}$ form an algebra. Unbounded operators do not: 
 
 ## Inverses
 
-For a one to one $A$, the graph of $A^{-1}$ is $\Gamma(A)$ with the coordinates swapped.
-
 ::: proposition prop:ubd-closed-inverse (Inverse of a closed operator)
 Let $A$ be closed and one to one. Then $A^{-1}$ is closed. If moreover $\operatorname{ran} A = \mathcal{H}$, then $A^{-1}$ is bounded.
 :::
 
-The proof is @exr:ubd-closed-inverse. Conversely, if $A^{-1}$ is bounded and defined on all of $\mathcal{H}$, then $A$ is closed. For example $R(0) = -A_0^{-1}$ by @eq:ubd-volterra-resolvent, so $A_0 = V^{-1}$, where $V f(x) = \int_0^x f$ is the Volterra operator. The closed unbounded operator $A_0$ is the inverse of a compact one.
+The proof is @exr:ubd-closed-inverse. Conversely, an operator whose inverse is bounded on all of $\mathcal{H}$ is closed. By @eq:ubd-volterra-resolvent, $A_0$ is the inverse of the compact Volterra operator $f \mapsto \int_0^x f$.
 
 ## Sums
 

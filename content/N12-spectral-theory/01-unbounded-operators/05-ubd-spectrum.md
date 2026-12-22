@@ -9,19 +9,17 @@ For a bounded operator the spectrum is a nonempty compact set (@thm:sptr-closed-
 ::: definition def:ubd-spectrum (Spectrum of a closed operator)
 Let $A$ be an operator in $\mathcal{H}$. A number $z \in \mathbb{C}$ is in the resolvent set $\rho(A)$ if $z - A$ is a bijection of $D(A)$ onto $\mathcal{H}$ with a bounded inverse
 $$ R(z) = (z - A)^{-1} \colon \mathcal{H} \to D(A) \subset \mathcal{H} . $$ {#eq:ubd-resolvent}
-The complement $\sigma(A) = \mathbb{C} \setminus \rho(A)$ is the spectrum of $A$. When $A$ is closed, the inverse is bounded as soon as it exists (see below). So the **spectrum of a closed operator** $A$ is the set of the $z$ for which $z - A$ is not a bijection of $D(A)$ onto $\mathcal{H}$.
+The complement $\sigma(A) = \mathbb{C} \setminus \rho(A)$ is the spectrum of $A$. When $A$ is closed, the inverse is bounded as soon as it exists, by @prop:ubd-closed-inverse applied to the closed operator $z - A$. So the **spectrum of a closed operator** $A$ is the set of the $z$ for which $z - A$ is not a bijection of $D(A)$ onto $\mathcal{H}$.
 :::
 
 Here $z - A$ is the operator $x \mapsto z x - A x$ on $D(A)$. The eigenvalues are the $z$ for which $z - A$ is not one to one, and the point, continuous and residual parts of $\sigma(A)$ are defined as in @def:sptr-parts.
-
-Let $A$ be closed and $z - A$ a bijection of $D(A)$ onto $\mathcal{H}$. Then $z - A$ is closed, as $A$ is, and the graph of its inverse is its own graph with the coordinates swapped. So the inverse is closed and defined on all of $\mathcal{H}$, hence bounded by the closed graph theorem (@thm:omap-closed-graph).
 
 ::: proposition prop:ubd-not-closed (Operators that are not closed)
 If $\rho(A)$ is not empty, then $A$ is closed. So an operator that is not closed has $\sigma(A) = \mathbb{C}$.
 :::
 
 ::: proof
-Let $z \in \rho(A)$. The bounded operator $R(z)$ on $\mathcal{H}$ is closed, so the graph of its inverse $z - A$ is closed, by the swap of coordinates. If $x_n \in D(A)$, $x_n \to x$ and $A x_n \to y$, then $(z - A) x_n \to z x - y$, so $x \in D(A)$ and $z x - A x = z x - y$, that is, $A x = y$.
+Let $z \in \rho(A)$. The bounded operator $R(z)$ on $\mathcal{H}$ is closed, so the graph of its inverse $z - A$, which is that of $R(z)$ with the coordinates swapped, is closed. If $x_n \in D(A)$, $x_n \to x$ and $A x_n \to y$, then $(z - A) x_n \to z x - y$, so $x \in D(A)$ and $z x - A x = z x - y$, that is, $A x = y$.
 :::
 
 By @ex:ubd-cc-not-closed, the derivative $A_c$ on $C_c^\infty(0, 1)$ has $\sigma(A_c) = \mathbb{C}$ because it is not closed. A closable operator is therefore studied through its closure.
@@ -45,14 +43,14 @@ and $R(z) R(w) = R(w) R(z)$.
 $$ z - A = (z - w) + (w - A) = \big( I - (w - z) R(w) \big) (w - A) . $$
 The operator $T = (w - z) R(w)$ is bounded with $\lVert T \rVert < 1$, so $I - T$ is a bijection of $\mathcal{H}$ with the inverse $\sum_k T^k$ (@thm:sptr-closed-bounded with $z = 1$). And $w - A$ is a bijection of $D(A)$ onto $\mathcal{H}$. So $z - A$ is a bijection of $D(A)$ onto $\mathcal{H}$, with the bounded inverse $R(w) (I - T)^{-1} = \sum_k (w - z)^k R(w)^{k+1}$. The open disc of radius $1 / \lVert R(w) \rVert$ about $w$ lies in $\rho(A)$, which gives the open set and the bound on the distance.
 
-2. The resolvent $R(w)$ maps $\mathcal{H}$ into $D(A)$, and $R(z) (z - A) x = x$ for $x \in D(A)$. So
+2. As in @prop:sptr-resolvent-identity: $R(w)$ maps $\mathcal{H}$ into $D(A)$, and $R(z) (z - A) x = x$ for $x \in D(A)$. So
 $$ R(z) - R(w) = R(z) \big( (w - A) - (z - A) \big) R(w) = (w - z) R(z) R(w) . $$
 Swapping $z$ and $w$ gives $R(w) - R(z) = (z - w) R(w) R(z)$, and adding the two identities gives $R(z) R(w) = R(w) R(z)$ when $z \ne w$.
 
 3. By @eq:ubd-resolvent-series, $R$ is a power series in $z - w$ with coefficients in the bounded operators, convergent in norm near each $w$. Its coefficient of $(z - w)^1$ is $-R(w)^2$.
 :::
 
-The proof is that of N7, and needs no bound on $A$ because $w - A$ is inverted as a whole. What fails is the bound $\lVert R(z) \rVert \le 1/(|z| - \lVert A \rVert)$, which made the spectrum bounded and, with Liouville's theorem, nonempty.
+The proof needs no bound on $A$, since $w - A$ is inverted as a whole. What fails is the bound $\lVert R(z) \rVert \le 1/(|z| - \lVert A \rVert)$ of N7, which made the spectrum bounded and nonempty.
 
 ## Three derivatives
 
@@ -80,20 +78,16 @@ which has exactly one solution $c$. So $z - A_{per}$ is a bijection, and $z \in 
 4. $A_c$ is not closed (@ex:ubd-cc-not-closed), so this is @prop:ubd-not-closed.
 :::
 
-The four operators differ only in their domains. The condition $u(0) = 0$ removes every eigenvalue of $A_{max}$, and $u(0) = u(1)$ brings back a discrete set. @exr:ubd-boundary-spectrum moves this set with the condition $u(1) = \alpha u(0)$.
+The four operators differ only in their domains. The condition $u(0) = 0$ removes every eigenvalue of $A_{max}$, and $u(0) = u(1)$ brings back a discrete set. @exr:ubd-boundary-spectrum moves this set with the condition $u(0) = \alpha u(1)$.
 
 ## How large the resolvent is
 
-The spectrum of $A_0$ is empty, but its resolvent is not small. Let $z = a + i b$ and let $U$ be the multiplication by $e^{i b x}$, which is unitary on $L^2(0, 1)$. From @eq:ubd-volterra-resolvent, $R(z) = U R(a) U^{-1}$, so $\lVert R(z) \rVert$ depends only on $a = \operatorname{Re} z$. At $a = 0$, $-R(0)$ is the Volterra operator $f \mapsto \int_0^x f$ of N7, whose norm is $2/\pi$. For $a < 0$ the kernel decays and the norm tends to $0$ like $1/|a|$. For $a > 0$ the kernel $e^{a (x - s)}$ reaches $e^{a}$ at the corner $x = 1$, $s = 0$, and
+The spectrum of $A_0$ is empty, but its resolvent is not small. Let $z = a + i b$ and let $U$ be the multiplication by $e^{i b x}$, which is unitary on $L^2(0, 1)$. From @eq:ubd-volterra-resolvent, $R(z) = U R(a) U^{-1}$, so $\lVert R(z) \rVert$ depends only on $a = \operatorname{Re} z$. At $a = 0$, $-R(0)$ is the Volterra operator $f \mapsto \int_0^x f$ (@def:bop-volterra), whose norm is $2/\pi$ (@ex:bop-volterra-norm). For $a < 0$ the kernel decays and the norm tends to $0$ like $1/|a|$. For $a > 0$ the kernel $e^{a (x - s)}$ reaches $e^{a}$ at the corner $x = 1$, $s = 0$, and
 $$ \lVert R(z) \rVert \sim \frac{e^{a}}{2 a} \qquad (a = \operatorname{Re} z \to \infty) , $$ {#eq:ubd-resolvent-growth}
-as @exr:ubd-resolvent-norm shows (@fig:ubd-resolvent). So $\lVert R(z) \rVert$ is huge, though the spectrum is empty. For a bounded normal operator, and for the self-adjoint operators of Chapter 2, $\lVert R(z) \rVert = 1 / \operatorname{dist}(z, \sigma(A))$.
+as @exr:ubd-resolvent-norm shows (@fig:ubd-resolvent). So $\lVert R(z) \rVert$ is huge, though the spectrum is empty. For a bounded normal operator, and for the self-adjoint operators of Chapter 4, $\lVert R(z) \rVert = 1 / \operatorname{dist}(z, \sigma(A))$.
 
 ::: figure fig:ubd-resolvent {fig=n12-ubd-resolvent width=0.85}
 The norm of the resolvent $R(z)$ of $A_0$ against $a = \operatorname{Re} z$, on a logarithmic scale. The dashed curves are $e^{a}/(2a)$ and $1/|a|$, and the dot is the norm $2/\pi$ of the Volterra operator.
-:::
-
-::: pitfall
-"The spectrum is empty" does not mean "the resolvent is small". In Section 1.8 the large resolvent shows up as eigenvalues of truncations that run away to infinity.
 :::
 
 ::: check chk:ubd-spectrum

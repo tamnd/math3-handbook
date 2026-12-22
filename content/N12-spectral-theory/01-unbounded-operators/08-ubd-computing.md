@@ -24,7 +24,7 @@ with the eigenvectors $v_j = (r \omega^k)^{-j}$.
 
 The two parts look alike for small $\alpha$, and they are not. For $D_1$, @eq:ubd-difference-eigenvalues gives $\lambda_k = N (1 - e^{2 \pi i k / N})$, the points of the circle of radius $N$ about $N$, and a Taylor expansion gives
 $$ \lambda_k = -2 \pi i k + \frac{2 \pi^2 k^2}{N} + O\Big( \frac{k^3}{N^2} \Big) . $$ {#eq:ubd-periodic-error}
-So for fixed $k$ the eigenvalues approach $-2 \pi i k$, and with $N - k$ in place of $k$ also $2 \pi i k$: the spectrum $2 \pi i \mathbb{Z}$ of $A_{per}$. For $D_0$ the only eigenvalue is $N$, which runs off to infinity, as it must, since $A_0$ has no spectrum at all.
+So for fixed $k$ the eigenvalues approach $-2 \pi i k$, and with $N - k$ in place of $k$ also $2 \pi i k$: the spectrum $2 \pi i \mathbb{Z}$ of $A_{per}$. For $D_0$ the only eigenvalue is $N$, which runs off to infinity, consistent with the empty spectrum of $A_0$.
 
 ::: algorithm alg:ubd-difference-spectrum (Eigenvalues of the difference matrix)
 1. input: the size $N$ and the number $\alpha$
@@ -41,10 +41,10 @@ for k := 0; k < n; k++ {
 }
 ```
 
-The tests check that $D_0 - N$ is nilpotent, and the eigenvectors of $D_\alpha$ to rounding level. For $N = 64, 512$ and $k = 1, 2, 3$ the distance from $\lambda_k$ to $-2 \pi i k$ is within $1\%$ of $2 \pi^2 k^2 / N$. @fig:ubd-truncation shows both spectra for $N = 8, 16, 32$.
+The tests check these formulas against the matrices, and @eq:ubd-periodic-error to $1\%$ for $N = 64, 512$ and $k \le 3$. @fig:ubd-truncation shows both spectra for $N = 8, 16, 32$.
 
 ::: figure fig:ubd-truncation {fig=n12-ubd-truncation width=0.9}
-The eigenvalues of $D_1$ (dots) and of $D_0$ (squares) for $N = 8, 16, 32$. Those of $D_1$ lie on the circle of radius $N$ about $N$ and near $0$ approach the points $2 \pi i k$ (crosses). The eigenvalue $N$ of $D_0$ sits at the center.
+The eigenvalues of $D_1$ (dots) and of $D_0$ (squares) for $N = 8, 16, 32$. Those of $D_1$ lie on the circle of radius $N$ about $N$ and near $0$ approach the points $2 \pi i k$ (crosses). The eigenvalue $N$ of $D_0$ sits at the center, which is also a point of the circle for $N / 2$.
 :::
 
 ## The resolvent of the matrix
@@ -70,10 +70,10 @@ for it := 0; it < iters; it++ {
 }
 ```
 
-At $z = 0$ the norm is $1 / (2 N \sin \frac{\pi}{4N + 2})$, which is $0.677372$ for $N = 8$ and $0.636931$ for $N = 1024$, and the algorithm returns it to $10^{-9}$. The limit is $2/\pi = 0.636620$, the norm of the Volterra operator. For $z$ on the real line and $N = 4096$ the output matches the norm of the continuous resolvent of @fig:ubd-resolvent to $0.5\%$ for $\operatorname{Re} z$ from $-1$ to $3$. The same holds at $z = 2 + 5i$, as the invariance along vertical lines predicts.
+At $z = 0$ the norm is $1 / (2 N \sin \frac{\pi}{4N + 2})$, and the algorithm returns it to $10^{-9}$. It tends to $2/\pi$, the norm of the Volterra operator, and is $0.636931$ for $N = 1024$. For $N = 4096$ the output matches the norm of the continuous resolvent of @fig:ubd-resolvent to $0.5\%$ for $\operatorname{Re} z$ from $-1$ to $3$, on and off the real line.
 
 ::: pitfall
-Eigenvalues of non-normal matrices are unstable, and truncations of operators like $A_0$ are as far from normal as matrices get. Change the corner entry of $D_0$ from $0$ to $-N \alpha$ with $\alpha = 10^{-16}$, below the rounding error of a double. By @eq:ubd-difference-eigenvalues the eigenvalue $N$ splits into $N$ eigenvalues on the circle of radius $N |\alpha|^{1/N}$ about $N$. For $N = 32$ that radius is $32 \cdot 10^{-1/2} \approx 10.1$. Rounding errors in a numerical eigenvalue routine are of this size, so it may return points like these for $D_0$. The resolvent is stable: a change $E$ of the matrix changes $R(z)$ by at most about $\lVert R(z) \rVert^2 \lVert E \rVert$, which is tiny wherever $\lVert R(z) \rVert$ is moderate, as at $z = 0$. Trust the resolvent, not the eigenvalues.
+Eigenvalues of non-normal matrices are unstable. Change the corner entry of $D_0$ from $0$ to $-N \alpha$ with $\alpha = 10^{-16}$, below the rounding error of a double. By @eq:ubd-difference-eigenvalues the eigenvalue $N$ splits into $N$ eigenvalues at the distance $N |\alpha|^{1/N}$ from $N$, about $10.1$ for $N = 32$, so a numerical eigenvalue routine may return such points for $D_0$. A change $E$ of the matrix changes $R(z)$ by at most about $\lVert R(z) \rVert^2 \lVert E \rVert$, which is tiny where $\lVert R(z) \rVert$ is moderate. Trust the resolvent, not the eigenvalues.
 :::
 
 ::: check chk:ubd-computing

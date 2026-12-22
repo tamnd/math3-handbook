@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.97pt" height="157.49pt" viewBox="0 0 356.97 157.49">
 <!-- figure n12-ubd-opening from figs/N12/n12-ubd-opening.py, function opening; fig:ubd-opening -->
-<metadata id="m3-figure">{"name": "n12-ubd-opening", "source": "figs/N12/n12-ubd-opening.py", "function": "opening", "labels": ["fig:ubd-opening"], "sha256": "2773f77c25e456090b288211cfccbcc64653c28f8176e08242311802c674c829", "alt": "A plot against n from 1 to 30. A thin line rises as y = n. Two rows of dots, for m = 10 and m = 20, start at 9 and 19 and then settle near 6 and near 11, so they fall far below the line. Dashed horizontal lines at 23.6 and 58.0 mark the bounds 2 ||P_m|| ||Q_m||, and each row of dots stays below its line."}</metadata>
+<metadata id="m3-figure">{"name": "n12-ubd-opening", "source": "figs/N12/n12-ubd-opening.py", "function": "opening", "labels": ["fig:ubd-opening"], "sha256": "3cd854f7665373f076a7ff8698ad9b79e77bb8914785ca3aca999b7ccd070157", "alt": "A plot against n from 1 to 30. A thin line rises as y = n. Two rows of dots, for m = 10 and m = 20, start at 9 and 19 and then settle near 6 and near 11, so they fall far below the line. Dashed horizontal lines at 23.6 and 58.0 mark the bounds 2 ||P_m|| ||Q_m||, and each row of dots stays below its line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -212,25 +212,25 @@
 <use xlink:href="#glyph-2-2" x="307.625" y="74.056"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-3" x="301.887" y="86.464"/>
-<use xlink:href="#glyph-2-4" x="305.12" y="86.464"/>
-<use xlink:href="#glyph-2-5" x="307.268" y="86.464"/>
+<use xlink:href="#glyph-2-3" x="29.099" y="86.464"/>
+<use xlink:href="#glyph-2-4" x="32.331" y="86.464"/>
+<use xlink:href="#glyph-2-5" x="34.479" y="86.464"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-3-0" x="310.764" y="87.924"/>
-<use xlink:href="#glyph-3-1" x="313.073" y="87.924"/>
+<use xlink:href="#glyph-3-0" x="37.976" y="87.924"/>
+<use xlink:href="#glyph-3-1" x="40.284" y="87.924"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-4" x="315.878" y="86.464"/>
-<use xlink:href="#glyph-2-4" x="318.026" y="86.464"/>
-<use xlink:href="#glyph-2-6" x="320.174" y="86.464"/>
+<use xlink:href="#glyph-2-4" x="43.09" y="86.464"/>
+<use xlink:href="#glyph-2-4" x="45.238" y="86.464"/>
+<use xlink:href="#glyph-2-6" x="47.386" y="86.464"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-3-0" x="324.352" y="87.924"/>
-<use xlink:href="#glyph-3-1" x="326.661" y="87.924"/>
+<use xlink:href="#glyph-3-0" x="51.563" y="87.924"/>
+<use xlink:href="#glyph-3-1" x="53.872" y="87.924"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-4" x="329.466" y="86.464"/>
+<use xlink:href="#glyph-2-4" x="56.678" y="86.464"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-2-7" x="330.074" y="132.971"/>
@@ -243,25 +243,25 @@
 <use xlink:href="#glyph-2-9" x="346.632" y="132.971"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-3" x="301.887" y="8.79"/>
-<use xlink:href="#glyph-2-4" x="305.12" y="8.79"/>
-<use xlink:href="#glyph-2-5" x="307.268" y="8.79"/>
+<use xlink:href="#glyph-2-3" x="29.099" y="8.79"/>
+<use xlink:href="#glyph-2-4" x="32.331" y="8.79"/>
+<use xlink:href="#glyph-2-5" x="34.479" y="8.79"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-2" x="310.764" y="10.249"/>
-<use xlink:href="#glyph-3-1" x="313.073" y="10.249"/>
+<use xlink:href="#glyph-3-2" x="37.976" y="10.249"/>
+<use xlink:href="#glyph-3-1" x="40.284" y="10.249"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-4" x="315.878" y="8.79"/>
-<use xlink:href="#glyph-2-4" x="318.026" y="8.79"/>
-<use xlink:href="#glyph-2-6" x="320.174" y="8.79"/>
+<use xlink:href="#glyph-2-4" x="43.09" y="8.79"/>
+<use xlink:href="#glyph-2-4" x="45.238" y="8.79"/>
+<use xlink:href="#glyph-2-6" x="47.386" y="8.79"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-2" x="324.352" y="10.249"/>
-<use xlink:href="#glyph-3-1" x="326.661" y="10.249"/>
+<use xlink:href="#glyph-3-2" x="51.563" y="10.249"/>
+<use xlink:href="#glyph-3-1" x="53.872" y="10.249"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-4" x="329.466" y="8.79"/>
+<use xlink:href="#glyph-2-4" x="56.678" y="8.79"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-2-7" x="330.074" y="122.291"/>
