@@ -38,9 +38,9 @@ A module $V$ with an irreducible submodule $W$ of codimension $1$, drawn as a pl
 
 For $L$-modules $V$ and $W$, $L$ acts on the space $\operatorname{Hom}(V, W)$ of linear maps by
 $$ (x\varphi)(v) = x\varphi(v) - \varphi(xv) . $$ {#eq:ssla-hom-action}
-This is a module. We have $x\varphi = x_W\varphi - \varphi x_V$, so
-$$ x(y\varphi) - y(x\varphi) = [x_W, y_W]\varphi + \varphi[x_V, y_V] - (\text{mixed terms}), $$
-and the mixed terms $x_W\varphi y_V + y_W\varphi x_V$ appear in both $x(y\varphi)$ and $y(x\varphi)$, so they cancel. The sign of the second term needs care. In $x(y\varphi)$ the term $\varphi y_Vx_V$ appears, and in $y(x\varphi)$ the term $\varphi x_Vy_V$. The difference is $-\varphi[x_V, y_V]$. So the result is $[x, y]_W\varphi - \varphi[x, y]_V = [x, y]\varphi$.
+As operators, $x\varphi = x_W\varphi - \varphi x_V$. This is a module, since
+$$ x(y\varphi) = x_Wy_W\varphi - x_W\varphi y_V - y_W\varphi x_V + \varphi y_Vx_V . $$
+The two middle terms together do not change when we exchange $x$ and $y$. So $x(y\varphi) - y(x\varphi) = [x, y]_W\varphi - \varphi[x, y]_V = [x, y]\varphi$.
 
 By @eq:ssla-hom-action, $x\varphi = 0$ for all $x \in L$ exactly when $\varphi$ is a homomorphism of $L$-modules.
 
