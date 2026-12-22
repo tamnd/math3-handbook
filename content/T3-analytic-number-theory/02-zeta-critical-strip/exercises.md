@@ -7,7 +7,7 @@ The number $S = \sum_{n \ge 1} (-1)^{n + 1} n^{-1/2}$ is $(1 - \sqrt2) \, \zeta(
 
 1. Show that $a_0 - a_1 + a_2 - \cdots = \frac12 a_0 + \frac12 (\Delta a_0 - \Delta a_1 + \Delta a_2 - \cdots)$.
 2. Use this four times. Then find $S$ from the terms with $n \le 14$, with a bound for the error.
-3. Find $\zeta(\frac12)$ to four decimal places.
+3. Find $\zeta(\frac12)$ with an error below $2 \cdot 10^{-5}$.
 :::
 
 ::: exercise exr:anzf-factor-line {level=1}
