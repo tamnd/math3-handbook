@@ -34,7 +34,7 @@ Then $s_i' = \lambda_i s_i$ carries sections to sections with the same orders. T
 
 Let $D$ be a divisor on the compact surface $X$. A local equation of $D$ on an open set $U$ is a meromorphic function $f_U \neq 0$ on $U$ with $\operatorname{ord}_p f_U = D(p)$ for each $p \in U$. On a chart disc centred at $p$ that contains no other point with $D \neq 0$, $z^{D(p)}$ is one. So $X$ has a cover by open sets $U_i$ with local equations $f_i$.
 
-::: definition def:divl-bundle-of-divisor (The line bundle O(D))
+::: definition def:divl-bundle-of-divisor (The line bundle O(D)) {lean="none: Mathlib has no line bundle of a divisor on a Riemann surface"}
 The **line bundle of a divisor** $D$ is the line bundle $O(D)$ with the transition functions
 $$ g_{ij} = \frac{f_i}{f_j} $$ {#eq:divl-bundle-of-divisor}
 for local equations $f_i$ of $D$ on the sets $U_i$ of a cover.
@@ -42,7 +42,7 @@ for local equations $f_i$ of $D$ on the sets $U_i$ of a cover.
 
 The quotient $f_i/f_j$ has order $0$ everywhere on $U_i \cap U_j$, so it is holomorphic without zeros, and @eq:divl-cocycle holds. Other local equations on the same cover are $f_i' = \lambda_i f_i$ with holomorphic $\lambda_i$ without zeros, and @eq:divl-isomorphic shows that the bundle is the same up to isomorphism. Two covers have a common finer cover. So the class of $O(D)$ depends only on $D$. Local equations multiply when divisors are added, so $O(D) \otimes O(E) \cong O(D + E)$, and $O(D)^{-1} \cong O(-D)$.
 
-::: theorem thm:divl-bundle-divisor (Divisors and their bundles)
+::: theorem thm:divl-bundle-divisor (Divisors and their bundles) {lean="none: the statement uses the line bundle of a divisor, which Mathlib does not have"}
 Let $D$ and $E$ be divisors on the compact Riemann surface $X$.
 
 1. The map that sends a meromorphic function $f$ to the section $s_i = f f_i$ is a linear isomorphism from the meromorphic functions on $X$ to the meromorphic sections of $O(D)$. For $f \neq 0$ the section has the divisor $\operatorname{div} f + D$. So the holomorphic sections of $O(D)$ correspond to $L(D)$.
@@ -58,7 +58,7 @@ Let $D$ and $E$ be divisors on the compact Riemann surface $X$.
 
 The function $f = 1$ gives the section with the coordinates $f_i$ and the divisor $D$. So each divisor is the divisor of a section, and each principal divisor is the divisor of a section of the trivial bundle. Every holomorphic line bundle on $X$ arises in this way:
 
-::: theorem thm:divl-meromorphic-section (Meromorphic sections exist)
+::: theorem thm:divl-meromorphic-section (Meromorphic sections exist) {lean="none: Mathlib has no theorem that each holomorphic line bundle on a compact surface has a meromorphic section"}
 Every holomorphic line bundle on a compact Riemann surface has a meromorphic section that is not $0$.
 :::
 
@@ -70,7 +70,7 @@ Let $(U_i, z_i)$ be the charts of an atlas of $X$. A differential $\omega$ of ty
 $$ g_{ij} = \frac{dz_j}{dz_i} . $$ {#eq:divl-canonical-bundle}
 They are holomorphic without zeros, and the chain rule is the rule @eq:divl-cocycle. The fibre of $K_X$ at $p$ is the space of the covectors at $p$ of type $(1, 0)$.
 
-::: proposition prop:divl-canonical-bundle (Sections of the canonical bundle)
+::: proposition prop:divl-canonical-bundle (Sections of the canonical bundle) {lean="none: the statement uses the line bundle of a divisor, which Mathlib does not have"}
 The holomorphic sections of $K_X$ are the holomorphic differentials on $X$, and the meromorphic sections are the meromorphic differentials. If $X$ is compact and $K = \operatorname{div} \omega$ for a nonzero meromorphic differential $\omega$, then $K_X \cong O(K)$ and $\dim \Omega(X) = l(K)$.
 :::
 
