@@ -38,7 +38,11 @@ On a compact manifold the estimates of Chapters 4 and 6 hold in the charts, and 
 
 ## P4 Stochastic Processes
 
-The random walk of Section 10.8 has a limit in continuous time, a diffusion with the generator $-L$. The Harnack inequality of Chapter 10 was first proved with it, as a bound for the chance that a path hits a set. P4 builds the Brownian motion and the diffusions that solve stochastic differential equations.
+The random walk of Section 10.8 has a limit in continuous time, a diffusion with the generator $-L$. The Harnack inequality of Chapter 10 was first proved with it, as a bound for the chance that a path hits a set. P4 builds the Brownian motion, and P6 Stochastic Calculus the diffusions that solve stochastic differential equations.
+
+## N32 Nonlinear Elliptic and Parabolic Regularity
+
+Section 10.7 stops at an estimate for the gradient of solutions of $F(D^2 u) = 0$. N32 is a research volume that goes on from there. It treats fully nonlinear and nonlocal equations. Its milestone is the theorem of Evans and Krylov: for a concave $F$ the solutions are of class $C^{2,\gamma}$. It needs N13 and N17.
 
 ## Other books
 
