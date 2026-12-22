@@ -2496,6 +2496,36 @@ N8 Chapter 5 chose these words. "Trapezoid rule" is công thức hình thang, as
 | Gaussian means; round trip | trung bình Gauss; cả lượt đi và về |
 | uncertainty principle; characteristic function | nguyên lý bất định; hàm đặc trưng |
 
+N8 Chapter 6 chose these words. "Dominated convergence" is hội tụ bị trội and "approximate identity" is đơn vị xấp xỉ, as in the registry.
+
+| English | Vietnamese |
+|---|---|
+| multiplication formula; Fourier inversion | công thức nhân; phép nghịch đảo Fourier |
+| autocorrelation; energy spectrum | hàm tự tương quan; phổ năng lượng |
+| multiplier (of an operator) | hàm nhân |
+| kernel (of an integral) | nhân |
+| principal value | giá trị chính |
+| Rodrigues' formula; generating function | công thức Rodrigues; hàm sinh |
+| three-term recurrence; raising operator | hệ thức truy hồi ba số hạng; toán tử nâng chỉ số |
+| harmonic oscillator; chirp | dao động tử điều hòa; hàm chirp |
+| conjugate exponent; interpolation | số mũ liên hợp; phép nội suy |
+| strict (inequality) | ngặt |
+| overflow; underflow | tràn số; tràn dưới |
+
+N8 Chapter 7 chose these words. The theta law is "quy luật biến đổi của hàm theta", and "functional equation" stays for zeta. A frequency that sampling moves into the band "bị gập lại", in agreement with C1.
+
+| English | Vietnamese |
+|---|---|
+| copy (of a function, moved by an integer) | bản tịnh tiến |
+| folding of frequencies; aliasing formula | sự gập các tần số; công thức chồng phổ |
+| hexagonal lattice; cell | dàn lục giác; ô |
+| sample; sampling point; sampling series | mẫu; điểm lấy mẫu; chuỗi lấy mẫu |
+| reconstruction; rate | dựng lại; tốc độ |
+| quadratic Gauss sum; parity | tổng Gauss bậc hai; tính chẵn lẻ |
+| tent; bump | hàm lều; bướu |
+| cardinal function (Whittaker) | hàm chính yếu |
+| Dirac comb | lược Dirac |
+
 ### 5.16 Coding theory (D5)
 
 Chapters 1 and 2 of D5 chose these words. The registered concepts are in `concepts/D.yaml`.
