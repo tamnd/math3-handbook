@@ -3738,7 +3738,7 @@ N13 fixed these words from its plan, before its chapters. The words of N3, N5, N
 | Riesz-Thorin, Marcinkiewicz, Stein interpolation theorem | định lý nội suy Riesz-Thorin, Marcinkiewicz, Stein |
 | sublinear operator; analytic family of operators | toán tử dưới tuyến tính; họ giải tích các toán tử |
 | decreasing rearrangement; Lorentz space | bản sắp xếp lại giảm; không gian Lorentz |
-| truncated singular integral; maximal Hilbert transform | tích phân kỳ dị cắt cụt; biến đổi Hilbert cực đại |
+| truncated singular integral; maximal Hilbert transform | tích phân kỳ dị bị cắt; biến đổi Hilbert cực đại |
 | periodic conjugate function; discrete Hilbert transform | hàm liên hợp tuần hoàn; biến đổi Hilbert rời rạc |
 | Carleson operator; X theorem, X inequality | toán tử Carleson; định lý X, bất đẳng thức X |
 | Calderón-Zygmund decomposition, kernel, operator | phân tích, nhân, toán tử Calderón-Zygmund; an integral kernel is nhân, as in N8 and N9 |
