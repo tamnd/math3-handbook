@@ -442,6 +442,8 @@ symbols:
     local:
       - scope: N11/02-sobolev-embeddings
         meaning: the Hölder seminorm of u with the exponent gamma
+      - scope: N11/06-schauder-estimates
+        meaning: the Hölder seminorm of u with the exponent gamma
   - latex: '\det .'
     meaning: the determinant of a square matrix
     concept: determinant
@@ -507,6 +509,8 @@ symbols:
         meaning: the part of the ideal classes of order p on which \sigma_a is multiplication by a^i, as C_i
       - scope: G7/10-grassmannians
         meaning: 'the Schubert cell of a set I of pivot columns, as C_I'
+      - scope: N11/05-maximum-principles
+        meaning: "the constant of Poincaré's inequality with the volume, as C_n"
   - latex: '\operatorname{adj} .'
     meaning: the adjugate of a square matrix, the transpose of the matrix of its cofactors
     concept: adjugate
@@ -669,6 +673,8 @@ symbols:
         meaning: the group of all relations among generators of a class group
       - scope: G8
         meaning: a lattice in \mathbb{R}^n, the integer combinations of a basis
+      - scope: N11/06-schauder-estimates
+        meaning: a bound for the norms of the coefficients of an operator in a Hölder space
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -854,6 +860,8 @@ symbols:
         meaning: the Hamiltonian, a function of the slope p
       - scope: T2/07-unit-theorem
         meaning: the hyperplane of the vectors whose coordinates have the sum 0
+      - scope: N11/04-l2-regularity
+        meaning: the sum of the curvatures of the boundary at one of its points
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -1053,6 +1061,8 @@ symbols:
         meaning: the bounded term of a drift condition
       - scope: G7/11-cubic-surfaces
         meaning: 'the symmetry of the 27 lines of a cubic surface that exchanges a_1 and c_{23}'
+      - scope: N11/04-l2-regularity
+        meaning: the corner function r^alpha sin(alpha theta) of a sector
 
   # S22 Chapter 4
   - latex: '\mu'
@@ -1207,6 +1217,8 @@ symbols:
         meaning: the expansion of a bipartite expander, with more than alpha c |S| neighbours for each small set S
       - scope: P4/10-brownian-construction
         meaning: the order of the moment in the Kolmogorov-Chentsov condition
+      - scope: N11/04-l2-regularity
+        meaning: the exponent pi/omega of the corner function in a sector with the angle omega
 
   # S22 Chapter 11
 
@@ -3984,6 +3996,8 @@ symbols:
         meaning: the Jacobi sum of two characters chi and psi of the group of units of F_p, as J(chi, psi)
       - scope: N11/03-weak-solutions
         meaning: the energy of v, whose minimum is the weak solution, as J(v)
+      - scope: N11/06-schauder-estimates
+        meaning: the integral over E of the squared distance of g to its mean, as J(g, E)
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -5570,6 +5584,9 @@ symbols:
     meaning: the observed information of a sample of size n, minus the second derivative of the log-likelihood
     concept: observed-information
     volume: P2
+    local:
+      - scope: N11/06-schauder-estimates
+        meaning: the least integral over E of the squared distance of g to a multiple of the last unit vector, as J_n(g, E)
   - latex: 'D(.)'
     meaning: the Kullback-Leibler divergence D(f \| g) of a density or mass function g from f
     concept: kullback-leibler-divergence
@@ -6673,6 +6690,8 @@ symbols:
         meaning: the challenger of a security game
       - scope: P4/10-brownian-construction
         meaning: the σ-algebra of the coordinates on C[0, \infty)
+      - scope: N13/03-hilbert-transform
+        meaning: the Carleson operator, the maximal partial sum of a Fourier series
   - latex: '\mathrm{N}_0'
     meaning: the least reducibility candidate, the strongly normalizing terms with no reduction that ends in an abstraction
     concept: reducibility-candidate
@@ -8389,6 +8408,8 @@ symbols:
         meaning: the space of the forms of degree d in x, y, z, with 0, as S_d
       - scope: C6/04-filters
         meaning: 'the power spectral density of a wide-sense stationary sequence x, as S_x'
+      - scope: N11/04-l2-regularity
+        meaning: the sector with the angle omega and the radius 1, as S_omega
   - latex: '\lambda_{\max}'
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
@@ -9001,6 +9022,8 @@ symbols:
         meaning: the analysis map of a frame, from a vector f to its coefficients <phi_n, f>
       - scope: C6/07-wavelets
         meaning: the infinite product, the transform of the scaling function
+      - scope: N11/04-l2-regularity
+        meaning: the map that flattens the boundary near one of its points
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -10854,6 +10877,8 @@ symbols:
     local:
       - scope: D5/10-macwilliams
         meaning: the sum K_0 + ... + K_t of Krawtchouk polynomials
+      - scope: N11/06-schauder-estimates
+        meaning: the operator (1 - t) L_0 + t L_1 between two operators
   - latex: 'u_n'
     meaning: the probability that n is a renewal time
     volume: P4
@@ -12144,6 +12169,49 @@ symbols:
     local:
       - scope: N8/07-poisson-summation
         meaning: the theta function, the sum of e^{-pi n^2 t} over the integers n
+  # N11 Elliptic Equations, Chapter 4
+  - latex: 'D_{.}^{.} .'
+    meaning: the difference quotient of a function in the direction k with the step h, as D_k^h u
+    concept: difference-quotient-sobolev
+    volume: N11
+  # N11 Elliptic Equations, Chapter 5
+  - latex: 'L_0'
+    meaning: the operator L without its last term cu, as L_0
+    concept: nondivergence-form-operator
+    volume: N11
+  - latex: '\Sigma_\lambda'
+    meaning: the cap of a ball or a domain where x_1 is larger than lambda, as Sigma_lambda
+    concept: moving-planes-method
+    volume: N11
+  - latex: 'x^\lambda'
+    meaning: the mirror image of x in the plane x_1 = lambda, as x^lambda
+    concept: moving-planes-method
+    volume: N11
+  - latex: 'w_\lambda'
+    meaning: the function u(x^lambda) - u(x) on the cap, as w_lambda
+    concept: moving-planes-method
+    volume: N11
+  - latex: '\underline u'
+    meaning: a subsolution, below the solution that we look for
+    concept: elliptic-subsolution
+    volume: N11
+  - latex: '\bar u'
+    meaning: a supersolution, above the solution that we look for
+    concept: elliptic-supersolution
+    volume: N11
+  - latex: 'L_h'
+    meaning: the matrix of a difference scheme with the step h, as L_h
+    concept: nondivergence-form-operator
+    volume: N11
+  # N13 Harmonic Analysis, Chapter 3
+  - latex: 'N_p'
+    meaning: the norm of the Hilbert transform on the space with exponent p
+    concept: m-riesz-theorem
+    volume: N13
+  - latex: '\tilde f'
+    meaning: the periodic conjugate function of f
+    concept: periodic-conjugate-function
+    volume: N13
   # A10 Homological Algebra, Chapter 2
   - latex: '\operatorname{cyl}(.)'
     meaning: 'the cylinder of a morphism f from A to B of complexes, with A^i + A^(i+1) + B^i in degree i'
