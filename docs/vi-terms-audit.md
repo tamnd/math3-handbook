@@ -2550,7 +2550,7 @@ G6 Chapter 5 (divisors and line bundles) chose these words. A line bundle is ph�
 | local equation; tautological bundle; hermitian metric | phương trình địa phương; phân thớ tự nhiên; mêtric Hermite |
 | Fubini-Study metric; curvature; common refinement | mêtric Fubini-Study; độ cong; phủ chung mịn hơn |
 | frame; covector; base point free | khung; đối vectơ; không có điểm cơ sở |
-| rational normal curve; twisted cubic; smooth plane cubic | đường cong chuẩn tắc hữu tỉ; đường bậc ba xoắn; đường bậc ba phẳng trơn |
+| rational normal curve; twisted cubic; smooth plane cubic | đường cong hữu tỉ chuẩn tắc; đường bậc ba xoắn; đường bậc ba phẳng trơn |
 | chord construction; immersion; embedding | phép dựng bằng dây cung; phép dìm; phép nhúng |
 | two to one; affine part; quadric | hai đối một; phần afin; mặt bậc hai |
 | discrete valuation; field of functions; gaps | định giá rời rạc; trường các hàm; các khoảng trống |
@@ -3246,3 +3246,58 @@ N9 Chapter 5 (the heat equation) chose these words. The registry gives nghiệm 
 | multi-index; locally uniformly; monotone convergence | đa chỉ số; đều địa phương; hội tụ đơn điệu |
 | Gaussian integral; ratio test; Weierstrass test; Cauchy's estimates | tích phân Gauss; tiêu chuẩn tỉ số; tiêu chuẩn Weierstrass; các ước lượng Cauchy |
 | independent increments | số gia độc lập |
+### 5.18 Algebraic geometry (G7)
+
+G7 Chapters 1 to 4 chose these words. The volume writes afin, as P3 Chapter 8 does.
+
+| English | Vietnamese |
+|---|---|
+| affine variety; affine space; affine piece | đa tạp afin; không gian afin; mảnh afin |
+| Nullstellensatz | Nullstellensatz in running text; định lý không điểm in links, as in A7 |
+| node; cusp; nodal cubic; cuspidal cubic | điểm nút; điểm lùi; đường bậc ba có điểm nút; đường bậc ba có điểm lùi |
+| zero set; common zero; vanish on a set | tập không điểm; không điểm chung; triệt tiêu trên một tập |
+| the dictionary (points and ideals) | từ điển |
+| component; hypersurface | thành phần; siêu mặt |
+| polynomial map; pullback | ánh xạ đa thức; kéo lùi của hàm, and phép kéo lùi for the map |
+| dominant | trội |
+| isomorphism onto a closed subvariety | đẳng cấu lên một đa tạp con đóng |
+| principal open set | tập mở chính |
+| finer topology; diagonal; graph (of a map) | tôpô mịn hơn; đường chéo; đồ thị |
+| cofinite topology | tôpô đối hữu hạn |
+| special linear group; general linear group | nhóm tuyến tính đặc biệt; nhóm tuyến tính tổng quát |
+| resultant; Sylvester matrix; leading coefficient | kết thức; ma trận Sylvester; hệ số cao nhất |
+| idempotent; nilpotent element; reduced ring | phần tử lũy đẳng; phần tử lũy linh; vành rút gọn |
+| cyclic matrix; Jordan block | ma trận cyclic, as vectơ cyclic; khối Jordan |
+| weight (of a monomial) | trọng số |
+| Eisenstein's criterion; Chinese remainder theorem | tiêu chuẩn Eisenstein; định lý phần dư Trung Hoa |
+| form (homogeneous polynomial); homogeneous part; homogeneous ideal | dạng; phần thuần nhất; iđêan thuần nhất |
+| standard affine piece; point, line and hyperplane at infinity | mảnh afin chuẩn; điểm, đường thẳng và siêu phẳng ở vô cực |
+| affine cone over X; cone (surface) | nón afin trên X; mặt nón |
+| skew lines | các đường thẳng chéo nhau |
+| homogenize; dehomogenize; projective closure | thuần nhất hóa; khử thuần nhất hóa; bao đóng xạ ảnh |
+| projective map; projectively equivalent | ánh xạ xạ ảnh; tương đương xạ ảnh |
+| quadric; vertex; double line; twisted cubic | mặt bậc hai; đỉnh; đường thẳng kép; đường bậc ba xoắn |
+| points in general linear position | các điểm ở vị trí tổng quát tuyến tính |
+| rational normal curve; division ring; Fano plane | đường cong hữu tỉ chuẩn tắc; vành chia; mặt phẳng Fano |
+| quasi-projective variety; complete variety | đa tạp tựa xạ ảnh; đa tạp đầy đủ |
+| regular function; morphism; inclusion or embedding | hàm chính quy; cấu xạ; phép nhúng |
+| punctured plane | mặt phẳng bỏ đi gốc tọa độ |
+| Segre and Veronese embedding; bihomogeneous | phép nhúng Segre, phép nhúng Veronese; song thuần nhất |
+| hyperplane section; binary form | thiết diện siêu phẳng; dạng hai biến |
+| rational map; rational function; domain (of a rational map) | ánh xạ hữu tỉ; hàm hữu tỉ; miền xác định |
+| birational; rational variety; unirational | song hữu tỉ; đa tạp hữu tỉ; đơn hữu tỉ |
+| function field; purely transcendental extension | trường hàm; mở rộng siêu việt thuần túy |
+| quadratic Cremona transformation; corner (of its triangle) | phép biến đổi Cremona bậc hai; đỉnh |
+| Fermat's descent; pencil; gluing | phép xuống thang; chùm; dán lại |
+| cubic hypersurface; smooth | siêu mặt bậc ba; trơn |
+| proper (morphism); spectrum (of a ring) | riêng; phổ |
+| dimension of a variety; pure dimension; codimension | số chiều của đa tạp; số chiều thuần; đối chiều |
+| chain; maximal chain | xích; xích cực đại |
+| finite morphism; with finite fibres | cấu xạ hữu hạn; "có các thớ hữu hạn" |
+| projection from a point | phép chiếu từ một điểm |
+| fibre; theorem on the dimension of fibres; general fibre | thớ; định lý về số chiều của thớ; thớ tổng quát |
+| constructible set; determinantal variety; incidence variety | tập xây dựng được; đa tạp định thức; đa tạp liên thuộc |
+| complete intersection; set-theoretic complete intersection | giao đầy đủ; giao đầy đủ theo nghĩa tập hợp |
+| separating transcendence basis; perfect field | cơ sở siêu việt tách; trường hoàn chỉnh |
+| lying over; height (of a prime) | tính nằm trên; độ cao |
+| strictly upper triangular; leading coefficient; monic | tam giác trên chặt; hệ số cao nhất; monic |
