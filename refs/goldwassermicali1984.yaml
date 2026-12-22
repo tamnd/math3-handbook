@@ -1,0 +1,12 @@
+key: goldwassermicali1984
+type: article
+authors: [Shafi Goldwasser, Silvio Micali]
+title: Probabilistic encryption
+journal: Journal of Computer and System Sciences
+volume: 28
+number: 2
+year: 1984
+pages: 270-299
+doi: 10.1016/0022-0000(84)90070-9
+open: false
+note: Defines semantic security and proves that it follows from the security of single encryptions, with a scheme from quadratic residues.

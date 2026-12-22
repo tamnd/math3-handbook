@@ -242,6 +242,8 @@ symbols:
         meaning: the sampling operator P_Omega, which keeps the entries in Omega and sets the others to zero
       - meaning: the Poisson kernel P_r of the circle, the sum of r^{abs(n)} e^{i n theta}, which is (1 - r^2)/(1 - 2 r cos theta + r^2) for 0 <= r < 1
         scope: N8
+      - scope: A9
+        meaning: the hyperplane P_alpha orthogonal to a root alpha
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -297,6 +299,8 @@ symbols:
         meaning: the event resampled at the step t of a run of the resampling algorithm, as C(t)
       - meaning: the number of integer points of x^2 + 4y^2 + 8z^2 = m, Tunnell's first count for even n, as C(m)
         scope: T4/11-congruent-numbers
+      - scope: A9
+        meaning: the fundamental chamber of a base Delta, the vectors with a positive inner product with each simple root
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -355,6 +359,8 @@ symbols:
         meaning: the join of two sets, A on the even numbers and B on the odd numbers
       - scope: F6/09-abelian-categories
         meaning: the biproduct of two objects of a preadditive category
+      - scope: C9
+        meaning: the xor of two words of the same length, their sum modulo 2 bit by bit
   - latex: '\mathbb{F}_2'
     meaning: the field with the two elements 0 and 1, where 1 + 1 = 0
     concept: field
@@ -364,12 +370,12 @@ symbols:
     concept: field
     volume: A1
     local:
-      - scope: P4/08-branching-processes
-        meaning: the law of the branching tree with a spine
       - meaning: the set of the rational numbers, the numbers a/b with integers a and b and b not 0
         scope: S10
       - meaning: a probability with a density Z with respect to \mathbb{P}
         scope: P3/02-expectation-integral
+      - scope: P4/08-branching-processes
+        meaning: the law of the branching tree with a spine
   - latex: '\dim .'
     meaning: the dimension of a vector space, the number of vectors in a basis
     concept: dimension
@@ -432,6 +438,8 @@ symbols:
         meaning: the complexity C_M(x) for a machine M, or the stage-s approximation C_s(x) from above
       - scope: A8/09-young-tableaux
         meaning: the column group C_t of a tableau t, the permutations that keep each column of t as a set
+      - scope: A9
+        meaning: the root system of rank n of sp(2n)
   - latex: '\operatorname{adj} .'
     meaning: the adjugate of a square matrix, the transpose of the matrix of its cofactors
     concept: adjugate
@@ -617,6 +625,8 @@ symbols:
         meaning: the integer beta(h_alpha) = 2(beta, alpha)/(alpha, alpha) for two roots
       - scope: N7/12-schwartz-distributions
         meaning: the pairing <u, phi> of a distribution u with a test function phi
+      - scope: A9/07-root-systems
+        meaning: the number 2(v, alpha)/(alpha, alpha) for a vector v and a root alpha, linear in v
   - latex: '.^{\perp}'
     meaning: the orthogonal complement of a subspace
     concept: orthogonal-complement
@@ -654,6 +664,8 @@ symbols:
         meaning: the configuration space of a mechanical system
       - scope: C8/07-hamiltonian-mechanics
         meaning: the configuration space of a system
+      - scope: A9
+        meaning: the root lattice of a root system, the integral combinations of the roots
   - latex: 'R'
     meaning: the upper triangular factor in A = QR
     concept: qr-factorization
@@ -1920,6 +1932,8 @@ symbols:
         meaning: the heat kernel on the circle H_t, the sum over n of e^{-n^2 t} e^{in theta}
       - scope: N8/06-plancherel
         meaning: the n-th Hermite polynomial of the physicists, (-1)^n e^{x^2} (d/dx)^n e^{-x^2}, as H_n
+      - scope: C9/01-security-definitions
+        meaning: the hybrids H_0, ..., H_k of a hybrid argument
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -2134,6 +2148,8 @@ symbols:
         scope: P3/13-brownian-motion
       - scope: N8
         meaning: the Dirichlet kernel of order n, the sum of e^{ikt} over |k| <= n
+      - scope: A9
+        meaning: the root system of rank n of so(2n)
   - latex: '\operatorname{Sur}(., .)'
     meaning: the number of surjections from an n-set onto a k-set, as \operatorname{Sur}(n, k)
     concept: surjection-count
@@ -2221,6 +2237,8 @@ symbols:
         scope: A5/10-computing-galois-groups
       - meaning: the character space of a commutative Banach algebra A
         scope: N7/11-banach-algebras
+      - scope: C9
+        meaning: the total variation distance of two laws, Delta(X, Y)
   - latex: 'G[.]'
     meaning: the subgraph of G induced by a set S of vertices, as G[S]
     concept: induced-subgraph
@@ -2280,6 +2298,8 @@ symbols:
         scope: P3/11-martingale-convergence
       - scope: G5/04-covering-spaces
         meaning: the braid group on n strands, the fundamental group of the space of n points in the plane
+      - scope: A9
+        meaning: the root system of rank n of so(2n + 1)
   - latex: 'c(., .)'
     meaning: the number of permutations of [n] with k cycles, as c(n, k)
     concept: stirling-first-kind
@@ -2591,10 +2611,10 @@ symbols:
     concept: standardized-sum
     volume: P1
     local:
-      - scope: P4/08-branching-processes
-        meaning: the size of generation n of a branching process
       - meaning: the size of a branching process
         scope: P3/11-martingale-convergence
+      - scope: P4/08-branching-processes
+        meaning: the size of generation n of a branching process
   # P1 Probability, Chapter 12
   - latex: 'P(.)'
     meaning: the transition probability P(i, j) of a Markov chain, the probability of a step from state i to state j
@@ -2855,6 +2875,8 @@ symbols:
         meaning: the sum of P(A_i and A_j) over the ordered pairs (i, j) of Janson's setting with i \sim j
       - scope: C8/02-lagrangian-mechanics
         meaning: the difference theta_1 - theta_2 of the angles of a double pendulum
+      - scope: A9
+        meaning: a base of a root system, the set of the simple roots
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -3261,12 +3283,12 @@ symbols:
     concept: symmetric-group
     volume: A3
     local:
-      - scope: P4/08-branching-processes
-        meaning: the number of children of the first n individuals, a sum of i.i.d. variables
       - meaning: the partial sum X_1 + \cdots + X_n
         scope: P3/04-strong-law
       - meaning: the holding times
         scope: P3/12-markov-processes
+      - scope: P4/08-branching-processes
+        meaning: the number of children of the first n individuals, a sum of i.i.d. variables
   - latex: '\operatorname{ord}(.)'
     meaning: the order of an element of a group
     concept: order-of-element
@@ -3384,6 +3406,8 @@ symbols:
         scope: P3/10-martingales
       - scope: P4/03-harmonic-drift
         meaning: the number of arrivals in the step n of a queue
+      - scope: A9
+        meaning: the root system of rank n of sl(n + 1), the vectors e_i - e_j with i not equal to j
   # A3 Groups, Chapter 7
   - latex: '. \rtimes .'
     meaning: the semidirect product of a normal factor N, on the left, and a group H acting on it, as N \rtimes_\varphi H
@@ -3465,6 +3489,8 @@ symbols:
         meaning: the center of a group G, the elements that commute with every element
       - scope: A4/01-rings-ideals
         meaning: the center of a ring R, the elements that commute with every element
+      - scope: D5/05-finite-fields-coding
+        meaning: the Zech logarithm of i
       - scope: D2/10-polya
         meaning: the cycle index of a permutation group G, the mean of p_1^{m_1(g)} ... p_n^{m_n(g)} over g in G
       - scope: G2/06-conics-quadrics
@@ -4414,14 +4440,14 @@ symbols:
     concept: unit-roundoff
     volume: C1
     local:
-      - scope: P4/08-branching-processes
-        meaning: an eigenvector of the mean matrix, the values of one individual of each type
       - scope: G5/09-cohomology
         meaning: the class in H^1(S^1) that gives the degree of each loop
       - scope: P4/03-harmonic-drift
         meaning: the mean total cost, the minimal nonnegative solution of a linear system
       - scope: C8/01-newton-two-body
         meaning: the eccentric anomaly of an elliptic orbit; in Binet's equation, 1/r as a function of the angle
+      - scope: P4/08-branching-processes
+        meaning: an eigenvector of the mean matrix, the values of one individual of each type
   - latex: '\operatorname{ulp}(.)'
     meaning: the unit in the last place of x, the gap from |x| to the next larger floating point number
     concept: unit-in-the-last-place
@@ -4486,8 +4512,6 @@ symbols:
     concept: wy-representation
     volume: C3
     local:
-      - scope: P4/08-branching-processes
-        meaning: the final size of an epidemic
       - scope: T4/04-mordell
         meaning: the point (0, 0) of order 2 on y^2 = x^3 + ax^2 + bx
       - scope: C8/01-newton-two-body
@@ -4502,6 +4526,8 @@ symbols:
         meaning: the kinetic energy of a rigid body
       - scope: C8/07-hamiltonian-mechanics
         meaning: the kinetic energy
+      - scope: P4/08-branching-processes
+        meaning: the final size of an epidemic
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -4601,6 +4627,8 @@ symbols:
         meaning: the multiplier of an integral constraint
       - scope: C8/07-hamiltonian-mechanics
         meaning: the tautological one-form on a cotangent bundle, the sum of p_i dq^i
+      - scope: C9
+        meaning: the security parameter, which every algorithm gets as the word 1^lambda
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -5722,6 +5750,8 @@ symbols:
     local:
       - meaning: the coordinate σ-algebra on the continuous paths
         scope: P3/13-brownian-motion
+      - scope: C9
+        meaning: the challenger of a security game
   - latex: '\mathrm{N}_0'
     meaning: the least reducibility candidate, the strongly normalizing terms with no reduction that ends in an abstraction
     concept: reducibility-candidate
@@ -6476,6 +6506,8 @@ symbols:
         meaning: the dual residual s_k = rho A^T B (z_k - z_{k-1}) of ADMM
       - scope: N7/10-compact-spectral-theorem
         meaning: the singular values s_n(T) of a compact operator, the square roots of the eigenvalues of T* T
+      - scope: A9
+        meaning: the reflection s_alpha of a Euclidean space in the hyperplane orthogonal to a root alpha
   - latex: '\tilde{T}_{.}'
     meaning: the (k + 1) by k tridiagonal matrix of the relation A V_k = V_{k+1} tilde T_k of Lanczos or of the biorthogonalization
     concept: lanczos-biorthogonalization
@@ -6490,8 +6522,6 @@ symbols:
     concept: preconditioner
     volume: C3
     local:
-      - scope: P4/08-branching-processes
-        meaning: the mean matrix of a branching process with several types
       - scope: C8/01-newton-two-body
         meaning: the length of the angular momentum vector
       - scope: C8/04-small-oscillations
@@ -6502,6 +6532,8 @@ symbols:
         meaning: a constant value of the angular momentum p_theta
       - scope: P4/05-poisson-processes
         meaning: the space of the marks, and M_t a Poisson process of rate 1
+      - scope: P4/08-branching-processes
+        meaning: the mean matrix of a branching process with several types
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -7010,6 +7042,8 @@ symbols:
         meaning: the energy of a rigid body
       - scope: C8/07-hamiltonian-mechanics
         meaning: the energy function of a Lagrangian, or a value of the energy
+      - scope: A9/07-root-systems
+        meaning: the Euclidean space that a root system spans
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -7503,10 +7537,10 @@ symbols:
     concept: curve-conductor
     volume: T4
     local:
-      - scope: P4/08-branching-processes
-        meaning: the total progeny of a branching process
       - scope: P4/05-poisson-processes
         meaning: a point process, a random counting measure; N(A) is its count in A
+      - scope: P4/08-branching-processes
+        meaning: the total progeny of a branching process
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
     concept: analytic-rank
@@ -7823,6 +7857,8 @@ symbols:
         meaning: a map of a region of a phase space that keeps the volume
       - scope: C8/08-canonical-transformations
         meaning: 'a canonical map between phase spaces'
+      - scope: A9/07-root-systems
+        meaning: a root system in a Euclidean space E
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -7950,8 +7986,6 @@ symbols:
     meaning: a random variable that the chapter names W, as a weight or a waiting time
     volume: P3
     local:
-      - scope: P4/08-branching-processes
-        meaning: the limit of the ratios Z_n/m^n of a branching process
       - meaning: the weight e^{-\theta S_n + n\Lambda(\theta)}
         scope: P3/08-large-deviations
       - meaning: the mean time in the system
@@ -7970,6 +8004,8 @@ symbols:
         meaning: the matrix of the second derivatives of L in the velocities
       - scope: C8/09-hamilton-jacobi
         meaning: 'the characteristic function W(q, E) of Hamilton'
+      - scope: P4/08-branching-processes
+        meaning: the limit of the ratios Z_n/m^n of a branching process
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -7987,8 +8023,6 @@ symbols:
     meaning: the probability 1 - p of a failure
     volume: P3
     local:
-      - scope: P4/08-branching-processes
-        meaning: the extinction probability of a branching process
       - meaning: the variance of the state noise
         scope: P3/09-conditional-expectations
       - scope: T4/10-complex-multiplication
@@ -8003,6 +8037,8 @@ symbols:
         meaning: a point of the configuration space in coordinates, q = (q^i)
       - scope: C8/07-hamiltonian-mechanics
         meaning: a point of the configuration space, or its coordinates
+      - scope: P4/08-branching-processes
+        meaning: the extinction probability of a branching process
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -8011,8 +8047,6 @@ symbols:
     meaning: a ratio of two probabilities or two rates
     volume: P3
     local:
-      - scope: P4/08-branching-processes
-        meaning: the largest eigenvalue of the mean matrix
       - scope: C4/12-nonconvex
         meaning: the Lipschitz constant rho of the Hessian matrix of f
       - meaning: the ratio q/p in the gambler's ruin
@@ -8029,6 +8063,8 @@ symbols:
         meaning: the monodromy representation of a branched covering, from pi_1 of the base minus the branch points to S_n
       - scope: P4/05-poisson-processes
         meaning: the jump law of a compound Poisson process
+      - scope: P4/08-branching-processes
+        meaning: the largest eigenvalue of the mean matrix
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -8058,8 +8094,6 @@ symbols:
     meaning: the mean of a law
     volume: P3
     local:
-      - scope: P4/08-branching-processes
-        meaning: the mean number of children
       - meaning: the mean number of children
         scope: P3/11-martingale-convergence
       - scope: C8/01-newton-two-body
@@ -8070,6 +8104,8 @@ symbols:
         meaning: the mass of a point, or the total mass of a system
       - scope: C8/07-hamiltonian-mechanics
         meaning: the mass of a point
+      - scope: P4/08-branching-processes
+        meaning: the mean number of children
   - latex: '\xi_k'
     meaning: independent factors \ge 0 of mean 1, as g_k(X_k)
     volume: P3
@@ -8148,6 +8184,9 @@ symbols:
     meaning: the algebra of measurable cylinders of E^T
     concept: cylinder-sigma-algebra
     volume: P4
+    local:
+      - scope: C9
+        meaning: an adversary
   - latex: '\mu_0'
     meaning: the finitely additive function on the cylinder algebra that a projective family gives
     concept: kolmogorov-extension-theorem
@@ -8698,6 +8737,8 @@ symbols:
     local:
       - scope: A7/01-prime-spectrum
         meaning: the height of a prime ideal p of a commutative ring, the supremum of the lengths of the chains of primes that end at p
+      - scope: A9
+        meaning: the height of a root beta, the sum of its coefficients in the simple roots
   # C5 Data Analysis, Chapter 12
   - latex: '\mathcal{D}_{.}(.)'
     meaning: the singular value thresholding of a matrix A at lambda, which soft thresholds its singular values
@@ -9006,14 +9047,14 @@ symbols:
     concept: special-linear-lie-algebra
     volume: A9
     local:
-      - scope: P4/08-branching-processes
-        meaning: the generating function of the number of children
       - scope: C8/04-small-oscillations
         meaning: the force on an oscillator, a function of the time
       - scope: C8/07-hamiltonian-mechanics
         meaning: a convex function of the velocity
       - scope: C8/10-liouville-arnold
         meaning: a value of the map F = (F_1, ..., F_n) of the integrals
+      - scope: P4/08-branching-processes
+        meaning: the generating function of the number of children
   # A9 Lie Algebras, Chapter 4
   - latex: '\beta_V'
     meaning: the trace form of a module V of a Lie algebra, tr(x_V y_V)
@@ -9070,6 +9111,21 @@ symbols:
     meaning: the ternary Golay code, of length 11
     concept: ternary-golay-code
     volume: D5
+  # D5 Coding Theory, Chapter 5
+  - latex: 'K_s'
+    meaning: the cyclotomic coset of q modulo n that contains s
+    concept: cyclotomic-coset
+    volume: D5
+    local:
+      - scope: A8/06-mackey-theory
+        meaning: the intersection of K and sHs^{-1}
+  - latex: 'V_j'
+    meaning: the entry j of the Fourier transform V of a word v over a finite field, V_j = v(alpha^j)
+    concept: finite-field-fourier-transform
+    volume: D5
+    local:
+      - scope: C5/07-k-means
+        meaning: the Voronoi cell of the centre m_j, the points with no nearer centre
   # A9 Lie Algebras, Chapter 5
   - latex: 'x_s'
     meaning: the semisimple part of an element x of a semisimple Lie algebra
@@ -9315,6 +9371,63 @@ symbols:
   - latex: 'U_t'
     meaning: the surplus of an insurer at the time t
     volume: P4
+  # C9 Cryptography, Chapter 1
+  - latex: '(\mathrm{Gen}, \mathrm{Enc}, \mathrm{Dec})'
+    macro: '(\mathrm{Gen}, \mathrm{Enc}, \mathrm{Dec})'
+    meaning: a cipher, with its algorithms for keys, encryption and decryption
+    concept: symmetric-cipher
+    volume: C9
+  - latex: '. \leftarrow .'
+    macro: '\leftarrow'
+    meaning: a random choice, uniform from a finite set S in x <- S, by the law D in x <- D
+    concept: security-game
+    volume: C9
+  - latex: '\mathsf{G}'
+    macro: '\mathsf{G}'
+    meaning: a security game
+    concept: security-game
+    volume: C9
+  - latex: '\Pr[.]'
+    macro: '\Pr'
+    meaning: the probability of an event in a security game
+    concept: security-game
+    volume: C9
+  - latex: '\mathrm{Adv}(.)'
+    macro: '\mathrm{Adv}()'
+    meaning: the advantage of an adversary or of a distinguisher
+    concept: adversary-advantage
+    volume: C9
+  - latex: '1^\lambda'
+    macro: '1^\lambda'
+    meaning: the word of lambda ones, the security parameter in unary form
+    concept: efficient-adversary
+    volume: C9
+  - latex: '\mathcal{B}'
+    macro: '\mathcal{B}'
+    meaning: a reduction, an adversary that runs another adversary
+    concept: security-reduction
+    volume: C9
+  # A9 Lie Algebras, Chapter 7
+  - latex: '\alpha^\vee'
+    meaning: the coroot 2 alpha/(alpha, alpha) of a root alpha in a Euclidean space
+    concept: dual-root-system
+    volume: A9
+  - latex: '\Phi^\vee'
+    meaning: the dual root system, the set of the coroots of the roots of Phi
+    concept: dual-root-system
+    volume: A9
+  - latex: '\Phi^+'
+    meaning: the set of the positive roots of a root system Phi for a base
+    concept: positive-root
+    volume: A9
+  - latex: '\Phi^-'
+    meaning: the set of the negative roots of a root system Phi for a base
+    concept: positive-root
+    volume: A9
+  - latex: 'G_2'
+    meaning: the root system of rank 2 with twelve roots
+    concept: root-system
+    volume: A9
   # P4 Stochastic Processes, Chapter 8
   - latex: 'p_k'
     meaning: the probability that an individual has k children
