@@ -212,6 +212,8 @@ symbols:
         meaning: the action variable I_j, the integral of p dq over gamma_j, divided by 2 pi
       - scope: A7/13-groebner-bases
         meaning: the l-th elimination ideal of I, its elements without x_1, ..., x_l
+      - scope: N11/02-sobolev-embeddings
+        meaning: the Riesz potential of order 1 of f
   - latex: 'I'
     meaning: the identity matrix, when its size is clear
     concept: identity-matrix
@@ -431,6 +433,9 @@ symbols:
     meaning: the coordinate vector of a vector in a basis, as [\mathbf{x}]_{\mathcal{B}}
     concept: coordinate-vector
     volume: A1
+    local:
+      - scope: N11/02-sobolev-embeddings
+        meaning: the Hölder seminorm of u with the exponent gamma
   - latex: '\det .'
     meaning: the determinant of a square matrix
     concept: determinant
@@ -3726,6 +3731,8 @@ symbols:
         meaning: the renewal times
       - scope: P4/08-branching-processes
         meaning: the number of children of the first n individuals, a sum of i.i.d. variables
+      - scope: N11/02-sobolev-embeddings
+        meaning: the best constant in the Sobolev inequality for p = 2
   - latex: '\operatorname{ord}(.)'
     meaning: the order of an element of a group
     concept: order-of-element
@@ -8089,6 +8096,9 @@ symbols:
     meaning: the optimal value of a problem, the infimum of the objective function over the feasible set
     concept: optimal-value
     volume: C4
+    local:
+      - scope: N11/02-sobolev-embeddings
+        meaning: the Sobolev exponent np/(n - p) of p < n
   - latex: 'T_C(.)'
     meaning: the tangent cone of a set C at a point x
     concept: tangent-cone
@@ -11576,3 +11586,8 @@ symbols:
     meaning: the class of a curve on the plane blown up at r points
     concept: divisor-class-on-surface
     volume: G7
+  # N11 Elliptic Equations, Chapter 2
+  - latex: 'C^{.,.}(.)'
+    meaning: the functions with m derivatives, those of order m Hölder continuous
+    concept: holder-continuous
+    volume: N11
