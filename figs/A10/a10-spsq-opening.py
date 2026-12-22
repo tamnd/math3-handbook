@@ -64,7 +64,7 @@ AT = {"x_0": (2.4, 4.3), "x_0'": (2.4, 3.6), "x_1": (2.4, 2.3), "x_2": (2.4, 0.3
 @figure("a10-spsq-opening", size=(FULL, 2.9), alt=ALT)
 def opening(c):
     for p, (lo, hi) in enumerate(((3.2, 4.7), (1.2, 2.7), (-0.2, 0.8))):
-        c.region([(0.6, lo), (9.2, lo), (9.2, hi), (0.6, hi)], color="ink", k=0.06)
+        c.region([(0.6, lo), (9.2, lo), (9.2, hi), (0.6, hi)], color="ink", k=0.93)
         c.label((0.5, (lo + hi) / 2), f"p = {p}", pos="left", size="footnotesize")
     for x in X:
         for y in D[x]:

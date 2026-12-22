@@ -17,7 +17,7 @@ def shrinking(c):
     w = 1.3
     for i, (z, b, n) in enumerate(zip(Z, B, NAME)):
         x = 2.0 * i + (0.7 if i == 4 else 0)
-        c.region([(x, b), (x + w, b), (x + w, z), (x, z)], k=0.25)
+        c.region([(x, b), (x + w, b), (x + w, z), (x, z)], k=0.75)
         c.polygon([(x, 0), (x + w, 0), (x + w, 4), (x, 4)], color="muted", width=0.7)
         for y in (z, b):
             c.segment((x, y), (x + w, y), color="accent", width=1.2)

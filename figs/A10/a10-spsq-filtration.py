@@ -27,7 +27,7 @@ def filtration(c):
     c.label((-0.7, 3.6), "q", pos="center")
     for p, q in DIAG:
         lo, hi = q - 0.5, q + 0.5
-        c.region([(5.4, lo), (7.4, lo), (7.4, hi), (5.4, hi)], k=0.08 + 0.1 * p)
+        c.region([(5.4, lo), (7.4, lo), (7.4, hi), (5.4, hi)], k=0.55 + 0.1 * p)
         c.polygon([(5.4, lo), (7.4, lo), (7.4, hi), (5.4, hi)], width=0.7)
         c.label((6.4, q), rf"E_\infty^{{{p},{q}}}", pos="center", size="small")
         c.segment((7.4, hi), (7.7, hi), color="ink", width=0.7)
