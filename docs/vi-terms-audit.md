@@ -482,7 +482,7 @@ G4 Chapter 5 chose these words. The registry gives trường vectơ trên đa t�
 | isolated zero | không điểm cô lập |
 | Hartman-Grobman theorem | định lý Hartman-Grobman |
 
-G4 Chapter 6 chose these words. The registry gives phân thớ vectơ, tầm thường hóa địa phương, hàm chuyển, điều kiện đối chu trình, đồng cấu phân thớ, lát cắt của phân thớ, khung địa phương, phân thớ tầm thường, khả song, tổng Whitney, phân thớ kéo lùi, phân thớ pháp, lân cận ống, phân thớ chính tắc and hàm dán. The registry "phân thớ pháp" also replaces "phân thớ pháp tuyến" in the G4 front matter; "pháp tuyến" stays only for normal vectors and normal lines.
+G4 Chapter 6 chose these words. The registry gives phân thớ vectơ, tầm thường hóa địa phương, hàm chuyển, điều kiện đối chu trình, đồng cấu phân thớ, lát cắt của phân thớ, khung địa phương, phân thớ tầm thường, khả song, tổng Whitney, phân thớ kéo lùi, phân thớ pháp, lân cận ống, phân thớ tự nhiên (tautological bundle; it was phân thớ chính tắc until G6 Chapter 5, which needs that name for the canonical bundle) and hàm dán. The registry "phân thớ pháp" also replaces "phân thớ pháp tuyến" in the G4 front matter; "pháp tuyến" stays only for normal vectors and normal lines.
 
 | English | Vietnamese |
 |---|---|
@@ -1037,6 +1037,31 @@ P4 Chapter 1 (the Kolmogorov extension theorem) chose these words. Separable sta
 | trace (of the Borel sets) | vết |
 | red ball, black ball; draw; run (of a simulation) | bi đỏ, bi đen; lần rút; lần chạy |
 | Go test | phép thử Go |
+
+P4 Chapter 2 (Markov chains on a countable set) chose these words. The registry gives thời điểm chạm, thời điểm quay lại đầu tiên, chuyến đi của xích, độ đo bất biến của xích, trạng thái hồi quy không, công thức Kac and định lý ergodic cho xích Markov. Aperiodic is không tuần hoàn, and a class of a periodic chain is a lớp tuần hoàn.
+
+| English | Vietnamese |
+| --- | --- |
+| irreducible, transient, recurrent | tối giản, tạm thời, hồi quy |
+| positive recurrent, null recurrent | hồi quy dương, hồi quy không |
+| aperiodic, period, cyclic class | không tuần hoàn, chu kỳ, lớp tuần hoàn |
+| closed class, communicating class | lớp đóng, lớp liên thông |
+| reflected walk, birth-death chain, Ehrenfest chain | bước ngẫu nhiên phản xạ, xích sinh tử, xích Ehrenfest |
+| coupling, total variation distance, detailed balance | ghép cặp, khoảng cách biến phân toàn phần, cân bằng chi tiết |
+| strong Markov property, Birkhoff average | tính Markov mạnh, trung bình Birkhoff |
+| wet day, dry day, weather station | ngày mưa, ngày khô, trạm |
+
+P4 Chapter 3 (harmonic functions, martingales and Foster-Lyapunov criteria) chose these words. The registry gives hàm điều hòa của xích, nghiệm không âm nhỏ nhất, hàm siêu điều hòa của xích, tính chất Liouville của xích, độ trôi của hàm and tiêu chuẩn Foster-Lyapunov. The queue words follow the P3 table: hàng chờ, cường độ tải. A hitting time stays thời điểm chạm, but a mean hitting time is thời gian chạm trung bình, since a mean is a length of time.
+
+| English | Vietnamese |
+| --- | --- |
+| hitting probability, mean hitting time | xác suất chạm, thời gian chạm trung bình |
+| drift condition, geometric drift, geometric rate | điều kiện độ trôi, độ trôi hình học, tốc độ hình học |
+| Foster's criterion, comparison theorem, stationary mean | tiêu chuẩn Foster, định lý so sánh, trung bình dừng |
+| exponential tail, harmonic power, critical value | đuôi mũ, lũy thừa điều hòa, giá trị tới hạn |
+| Doob's convergence theorem, deterministic chain | định lý hội tụ Doob, xích tất định |
+| homogeneous of degree, unit sphere, concave | thuần nhất bậc, mặt cầu đơn vị, lõm |
+| test function, Lyapunov function | hàm thử, hàm Lyapunov |
 
 ### 5.6 Category theory (F6)
 
@@ -1781,7 +1806,7 @@ The vi text of the N7 front and back matter chose these words, with the N6 and A
 | Neumann series, Rayleigh quotient | chuỗi Neumann, thương Rayleigh |
 | min-max principle, Weyl's law | nguyên lý min-max, luật Weyl |
 | unitary (map, group) | unita |
-| tempered distributions, Fréchet space, Sobolev space | các phân bố tăng chậm, không gian Fréchet, không gian Sobolev |
+| tempered distributions, Fréchet space, Sobolev space | các phân bố ôn hòa, không gian Fréchet, không gian Sobolev |
 | Banach limit, ergodic theorem (mean, pointwise) | giới hạn Banach, định lý ergodic (trung bình, từng điểm) |
 | currents (geometric measure theory) | các dòng |
 | convex conjugate, subdifferential | liên hợp lồi, dưới vi phân |
@@ -2320,6 +2345,20 @@ A7 Chapter 3 (Noetherian and Artinian rings) chose these words. Chains are xích
 | filtration; subquotient | dãy lọc; thương của môđun con |
 | Euclidean algorithm; the tests (of a program) | thuật toán Euclid; các bài kiểm thử |
 
+A7 Chapter 4 (primary decomposition) chose these words. The registry gives phân tích nguyên sơ tối tiểu, iđêan nguyên tố liên kết, iđêan nguyên tố nhúng, thành phần nguyên sơ cô lập, lũy thừa ký hiệu, môđun con nguyên sơ and iđêan bất khả quy.
+
+| English | Vietnamese |
+|---|---|
+| ideal quotient; primary, $\mathfrak{p}$-primary | thương iđêan; nguyên sơ, $\mathfrak{p}$-nguyên sơ |
+| doubled line; staircase | đường thẳng kép; cầu thang |
+| splitting tree; leaf; node | cây tách; lá; nút |
+| minimal generators; least common multiple | phần tử sinh tối tiểu; bội chung nhỏ nhất |
+| prime avoidance; unmixed | tránh nguyên tố; không trộn lẫn |
+| modular systems (Macaulay); tract | hệ môđula; chuyên khảo |
+| isolated set (of radicals); redundant decomposition | tập cô lập; phân tích thừa |
+| primes belonging to $I$ | các iđêan nguyên tố thuộc về $I$ |
+| factorial ring; derivative across the line | miền phân tích duy nhất; đạo hàm ngang |
+
 G6 Chapter 1 (Riemann surfaces and holomorphic maps) chose these words. The running surfaces of the book are the mặt xuyên suốt, as in the front matter. From Chapter 2 on, a ramification point (on the upper surface) is điểm phân nhánh and a branch point (on the lower surface) stays điểm rẽ nhánh; the ramification index is chỉ số phân nhánh.
 
 | English | Vietnamese |
@@ -2353,6 +2392,41 @@ G6 Chapter 2 (branched coverings and the Riemann-Hurwitz formula) chose these wo
 | quotient sphere; fundamental region; right cosets | mặt cầu thương; miền cơ bản; các lớp ghép phải |
 | centralizer; abelianization; commutator subgroup | tâm hóa tử; abel hóa; nhóm con hoán tử |
 | semilocally simply connected; $n$-cycle | nửa địa phương đơn liên; chu trình độ dài $n$ |
+
+G6 Chapter 3 (differential forms on surfaces) chose these words. The registry gives vi phân chỉnh hình, vi phân phân hình, thặng dư của vi phân phân hình, định lý thặng dư trên mặt Riemann compact, chu kỳ của 1-dạng đóng, dạng kiểu (1, 0), dạng kiểu (0, 1) and toán tử Dolbeault.
+
+| English | Vietnamese |
+|---|---|
+| star operator; pullback; local primitive | toán tử sao; kéo lùi; nguyên hàm địa phương |
+| period map; elliptic integral; Abelian integral | ánh xạ chu kỳ; tích phân eliptic; tích phân Abel |
+| arithmetic-geometric mean | trung bình cộng-nhân |
+
+G6 Chapter 4 (harmonic differentials and the Hodge decomposition) chose these words. The registry gives vi phân điều hòa, 1-dạng bình phương khả tích, bổ đề Weyl, phân tích Hodge trên mặt compact, vi phân loại hai, vi phân loại ba and nguyên lý Dirichlet. Completion is bổ sung đầy đủ throughout, as in the concept completion, and a lattice is lưới. The curl in the exercise after Weyl (1940) is rot, as in N2.
+
+| English | Vietnamese |
+|---|---|
+| Dirichlet energy; projection theorem; parallelogram law | năng lượng Dirichlet; định lý hình chiếu; luật hình bình hành |
+| pairing; bump form, bump function; radial weight | phép ghép cặp; dạng bướu, hàm bướu; trọng số xuyên tâm |
+| logarithmic potential; difference quotient; dipole | thế vị lôgarit; tỉ sai phân; lưỡng cực |
+| stream line; source and sink; steady flow | đường dòng; nguồn và hố; dòng chảy dừng |
+| minimizing sequence; weak form; weak solution | dãy cực tiểu hóa; dạng yếu; nghiệm yếu |
+| discrete model; tolerance; sweep | mô hình rời rạc; dung sai; lượt quét |
+| dense; foot of the perpendicular; cutoff function | trù mật; chân đường vuông góc; hàm cắt |
+| admissible function; regularity theorem | hàm chấp nhận được; định lý về tính chính quy |
+
+G6 Chapter 5 (divisors and line bundles) chose these words. A line bundle is phân thớ đường, as in the registry entries phân thớ đường chỉnh hình, phân thớ đường của ước and bậc của phân thớ đường; the front and back matter of G6 now say phân thớ đường too, in place of phân thớ đường thẳng, which G4 keeps. The tautological bundle is phân thớ tự nhiên in every volume, and phân thớ chính tắc is kept for the canonical bundle. The registry entry tautological-bundle and the vi text of G4 Chapter 6 changed from phân thớ chính tắc to phân thớ tự nhiên with this chapter (the canonical line bundle of Milnor and Stasheff, which is the same bundle, is phân thớ đường thẳng tự nhiên there).
+
+| English | Vietnamese |
+|---|---|
+| local equation; tautological bundle; hermitian metric | phương trình địa phương; phân thớ tự nhiên; mêtric Hermite |
+| Fubini-Study metric; curvature; common refinement | mêtric Fubini-Study; độ cong; phủ chung mịn hơn |
+| frame; covector; base point free | khung; đối vectơ; không có điểm cơ sở |
+| rational normal curve; twisted cubic; smooth plane cubic | đường cong chuẩn tắc hữu tỉ; đường bậc ba xoắn; đường bậc ba phẳng trơn |
+| chord construction; immersion; embedding | phép dựng bằng dây cung; phép dìm; phép nhúng |
+| two to one; affine part; quadric | hai đối một; phần afin; mặt bậc hai |
+| discrete valuation; field of functions; gaps | định giá rời rạc; trường các hàm; các khoảng trống |
+| skyscraper sheaf; subsheaf; sheaf cohomology | bó chọc trời; bó con; đối đồng điều bó |
+| stereographic projection; partial fractions | phép chiếu nổi; phân thức đơn giản |
 
 ### 5.13 Lie algebras (A9)
 
@@ -2428,6 +2502,20 @@ A9 Chapter 5 (semisimple algebras and Weyl's theorem) chose these words. The reg
 | averaging over a group | lấy trung bình trên một nhóm |
 | unitary trick; simply connected | thủ thuật unita; đơn liên |
 | hermitian inner product; skew-hermitian | tích trong Hermite; phản Hermite |
+
+A9 Chapter 6 (Cartan subalgebras and the root space decomposition) chose these words. The registry gives đại số con xuyến, trọng của môđun, không gian trọng, đại số con Cartan, nghiệm của đại số Lie, không gian nghiệm, phân tích không gian nghiệm, đối nghiệm and dây nghiệm. "Nghiệm" is a root of a Lie algebra, as in "hệ nghiệm"; it is also the root of an equation, which is where the name comes from.
+
+| English | Vietnamese |
+|---|---|
+| maximal toral subalgebra | đại số con xuyến tối đại |
+| centralizer; normalizer | tâm hóa tử; chuẩn hóa tử |
+| root vector; string through a root | vectơ nghiệm; dây qua một nghiệm |
+| multiplicity; parity | bội; tính chẵn lẻ |
+| matrix unit; common eigenvector | đơn vị ma trận; vectơ riêng chung |
+| rank of a semisimple Lie algebra | hạng của đại số Lie nửa đơn |
+| conjugacy theorem | định lý liên hợp |
+| reflection; hyperplane | phép phản xạ; siêu phẳng |
+| real span; euclidean space | không gian sinh thực; không gian euclid |
 
 A9 Chapter 10 (the universal enveloping algebra and the PBW theorem) chose these words. The registry gives đại số bao phổ dụng, đại số lọc, đại số phân bậc liên kết, định lý Poincaré-Birkhoff-Witt, cơ sở PBW and đại số Lie tự do.
 
@@ -2507,7 +2595,7 @@ N8 Chapter 5 chose these words. "Trapezoid rule" is công thức hình thang, as
 | half-width; step count | nửa độ rộng; số bước |
 | envelope; truncated integral | đường bao; tích phân bị cắt |
 | improper integral; Dirichlet integral | tích phân suy rộng; tích phân Dirichlet |
-| Schwartz seminorm; tempered distribution | nửa chuẩn Schwartz; phân bố tăng chậm |
+| Schwartz seminorm; tempered distribution | nửa chuẩn Schwartz; phân bố ôn hòa |
 | compact support; mollifier; smoothing kernel | giá compact; hàm làm trơn; nhân làm trơn |
 | Gaussian means; round trip | trung bình Gauss; cả lượt đi và về |
 | uncertainty principle; characteristic function | nguyên lý bất định; hàm đặc trưng |
@@ -2542,6 +2630,19 @@ N8 Chapter 7 chose these words. The theta law is "quy luật biến đổi của
 | cardinal function (Whittaker) | hàm chính yếu |
 | Dirac comb | lược Dirac |
 
+N8 Chapter 8 chose these words. A tempered distribution is "phân bố ôn hòa", the registry form, and the front and back pages of N8 and N7 and the notes of N8 now use it too. A distribution is always "phân bố", never "phân phối", which stays for probability.
+
+| English | Vietnamese |
+|---|---|
+| function of temperate growth; polynomial growth | hàm tăng ôn hòa; độ tăng đa thức |
+| pairing (of a distribution with a test function) | phép ghép cặp |
+| move an operation to the test function | chuyển phép toán sang hàm thử |
+| damped function | hàm tắt dần |
+| comb; delta; unit mass | lược; delta; khối lượng đơn vị |
+| fundamental solution; Bessel potential | nghiệm cơ bản; thế vị Bessel |
+| support away from 0 | giá tránh 0 |
+| structure theorem | định lý cấu trúc |
+
 ### 5.16 Coding theory (D5)
 
 Chapters 1 and 2 of D5 chose these words. The registered concepts are in `concepts/D.yaml`.
@@ -2565,3 +2666,21 @@ Chapters 1 and 2 of D5 chose these words. The registered concepts are in `concep
 | information set decoding; guess | giải mã theo tập thông tin; lần đoán |
 | three-dimensional matching | bài toán ghép bộ ba |
 | NP-hard; NP-complete | NP-khó; NP-đầy đủ |
+
+D5 Chapter 3 chose these words.
+
+| English | Vietnamese |
+|---|---|
+| trivial perfect code | mã hoàn hảo tầm thường |
+| redundancy | độ dư |
+| proportional vectors | vectơ tỉ lệ với nhau |
+| class (of vectors) | lớp |
+| unit word; check letter | từ đơn vị; chữ cái kiểm tra |
+| bordered circulant; matrix of signs | ma trận tuần hoàn có viền; ma trận dấu |
+| weight distribution; equidistant | phân bố trọng số; cách đều |
+| regular simplex; regular tetrahedron | đơn hình đều; tứ diện đều |
+| complete decoder; inner code | bộ giải mã đầy đủ; mã trong |
+| probe; football pool | tàu thăm dò; trò cá cược bóng đá |
+| discriminant; Lloyd's theorem | biệt thức; định lý Lloyd |
+| squares modulo $p$ | các bình phương modulo $p$ |
+| design; Steiner system | thiết kế; hệ Steiner |

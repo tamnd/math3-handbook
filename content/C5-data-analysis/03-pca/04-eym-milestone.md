@@ -12,6 +12,9 @@ Let $A$ be a real $m \times n$ matrix, $\nu = \min(m, n)$, with the singular val
 A function $\Phi : \mathbb{R}^\nu \to \mathbb{R}$ is a **symmetric gauge function** if it is a norm and $\Phi(Px) = \Phi(x)$ and $\Phi(Dx) = \Phi(x)$ for all $x$, every permutation matrix $P$ and every diagonal matrix $D$ with diagonal entries $\pm 1$.
 :::
 
+::: lean def:eym-symmetric-gauge
+:::
+
 The $p$-norms of vectors are symmetric gauge functions, for $1 \le p \le \infty$. So is the sum of the $j$ largest $\lvert x_i \rvert$. The norm $\lvert x_1 \rvert + 2 \lvert x_2 \rvert$ on $\mathbb{R}^2$ is not one, since a swap of the entries changes it. @fig:eym-gauge draws three unit balls.
 
 ::: figure fig:eym-gauge {fig=c5-eym-gauge width=0.55}
@@ -34,6 +37,9 @@ In the same way, let $D$ be diagonal with entries $\pm 1$, and $\tilde D = \oper
 For the converse, $\Phi(\sigma(A))$ is unchanged by orthogonal factors, since they do not change $\sigma(A)$. It is positive for $A \ne 0$, and $\sigma(cA) = \lvert c \rvert \sigma(A)$. The triangle inequality is the hard part. It follows from von Neumann's trace inequality @eq:cond-trace-inequality, and @exr:eym-mirsky-gauge asks for the proof.
 :::
 
+::: lean prop:eym-ui-gauge
+:::
+
 The converse shows that each symmetric gauge function gives a norm. For the Ky Fan norms C3 proved the triangle inequality directly [@fan1951]. We need two more facts. The first is that a gauge function grows with the absolute values of its entries.
 
 ::: proposition prop:eym-gauge-monotone (Monotone gauge)
@@ -44,6 +50,9 @@ Let $\Phi$ be a symmetric gauge function on $\mathbb{R}^\nu$. If $\lvert x_i \rv
 A change of signs does not change $\Phi$, so we may take $0 \le x_i \le y_i$ for all $i$. We change one entry at a time. Let $x$ and $y$ differ only in entry $i$, with $0 \le x_i \le y_i$; for $y_i = 0$ they are equal. Let $t = x_i / y_i \in [0, 1]$, and let $D_i$ change the sign of entry $i$. Then
 $$ x = \frac{1 + t}{2} \, y + \frac{1 - t}{2} \, D_i y , $$
 since entry $i$ of the right side is $\frac{1 + t}{2} y_i - \frac{1 - t}{2} y_i = t y_i$ and the other entries are those of $y$. The triangle inequality gives $\Phi(x) \le \frac{1 + t}{2} \Phi(y) + \frac{1 - t}{2} \Phi(D_i y) = \Phi(y)$. In general, go from $y$ to $x$ in $\nu$ such steps, one entry at a time, and $\Phi$ does not increase at any step.
+:::
+
+::: lean prop:eym-gauge-monotone
 :::
 
 The box in @fig:eym-gauge shows the proposition: all points with $\lvert x_i \rvert \le \lvert y_i \rvert$ lie in the 2-norm ball that has $y$ on its boundary. The proof uses the norm property and the change of signs only. The second fact is a form of Weyl's inequality.
@@ -62,6 +71,9 @@ $$ \lVert A - B \rVert \ge \lVert A - A_k \rVert = \Phi(\sigma_{k+1}, \dots, \si
 ::: proof
 The matrix $A - A_k = \sum_{j > k} \sigma_j u_j v_j^{\mathsf T}$ has the singular values $\sigma_{k+1}, \dots, \sigma_\nu$ and $k$ zeros. So @prop:eym-ui-gauge gives the equality in @eq:eym-mirsky. Now let $\operatorname{rank} B \le k$. By @eq:eym-weyl-shift, $\sigma_i(A - B) \ge \sigma_{i+k}(A) \ge 0$ for $i = 1, \dots, \nu$, where $\sigma_{i+k}(A) = 0$ for $i + k > \nu$. So the entries of $\sigma(A - B)$ are at least those of $(\sigma_{k+1}, \dots, \sigma_\nu, 0, \dots, 0)$. By @prop:eym-gauge-monotone and @prop:eym-ui-gauge,
 $$ \lVert A - B \rVert = \Phi(\sigma(A - B)) \ge \Phi(\sigma_{k+1}, \dots, \sigma_\nu, 0, \dots, 0) = \lVert A - A_k \rVert . $$
+:::
+
+::: lean thm:eym-mirsky-approximation
 :::
 
 This is the **Eckart-Young-Mirsky theorem**. C. Eckart and G. Young proved the Frobenius case in 1936 [@eckart1936], and L. Mirsky proved the general case in 1960 [@mirsky1960]. In words: the best approximation of rank $k$ in every unitarily invariant norm is the truncated SVD, and its error is the norm of the tail $(\sigma_{k+1}, \dots, \sigma_\nu)$ of the singular values. For the max norm of $\sigma$ this is $\sigma_{k+1}$, and for the 2-norm of $\sigma$ it is $(\sigma_{k+1}^2 + \dots + \sigma_\nu^2)^{1/2}$. These are the two cases of @thm:eckart-young, which A1 proved by other means.

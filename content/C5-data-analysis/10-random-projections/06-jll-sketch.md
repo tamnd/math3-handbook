@@ -12,6 +12,9 @@ $$ \lVert S(Xb - y) \rVert = \lVert (SX) b - Sy \rVert , $$
 a least squares problem with $m$ rows. The matrix $SX$ and the vector $Sy$ are the sketch of the problem.
 :::
 
+::: lean def:jll-sketch
+:::
+
 ::: theorem thm:jll-sketch (Sarlós)
 Let $S$ be an $\varepsilon$-subspace embedding for the column space of $[X \ y]$. Then $SX$ has rank $p$, so $\tilde b$ is unique, and
 $$ \lVert X \tilde b - y \rVert^2 \le \frac{1 + \varepsilon}{1 - \varepsilon} \, \lVert X \hat b - y \rVert^2 . $$ {#eq:jll-sketch}
@@ -21,6 +24,9 @@ $$ \lVert X \tilde b - y \rVert^2 \le \frac{1 + \varepsilon}{1 - \varepsilon} \,
 Let $V$ be the column space of $[X \ y]$. For each $b$, the residual $Xb - y = [X \ y] \begin{bmatrix} b \\ -1 \end{bmatrix}$ lies in $V$, and so does $Xc$ for each $c$. If $SXc = 0$, then $(1 - \varepsilon) \lVert Xc \rVert^2 \le \lVert SXc \rVert^2 = 0$ by @eq:jll-embedding, so $Xc = 0$ and $c = 0$, since $X$ has rank $p$. So $SX$ has rank $p$. Now
 $$ (1 - \varepsilon) \lVert X \tilde b - y \rVert^2 \le \lVert S(X \tilde b - y) \rVert^2 \le \lVert S(X \hat b - y) \rVert^2 \le (1 + \varepsilon) \lVert X \hat b - y \rVert^2 . $$
 The first and the last step are @eq:jll-embedding, and the middle step holds because $\tilde b$ minimizes the sketched residual.
+:::
+
+::: lean thm:jll-sketch
 :::
 
 T. Sarlós proved bounds of this kind [@sarlos2006]. By @thm:jll-subspace with $d = p + 1$, a Gaussian sketch with

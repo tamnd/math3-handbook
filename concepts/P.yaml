@@ -3082,3 +3082,164 @@
     vi: [tiêu chuẩn Foster, tiêu chuẩn độ trôi]
   home: P4/03-harmonic-drift/06-drift-foster
   prerequisites: [drift-of-function, positive-recurrent-state]
+- id: mixing-time
+  term:
+    en: mixing time
+    vi: thời gian trộn
+  forms:
+    en: [mixing times]
+    vi: [các thời gian trộn]
+  home: P4/04-mixing-first-look/02-mixt-distance
+  prerequisites: [total-variation-distance, stationary-distribution]
+- id: lazy-chain
+  term:
+    en: lazy chain
+    vi: xích lười
+  forms:
+    en: [lazy chains, lazy walk, lazy version]
+    vi: [các xích lười, bước đi lười]
+  home: P4/04-mixing-first-look/02-mixt-distance
+  prerequisites: [stationary-distribution]
+- id: strong-stationary-time
+  term:
+    en: strong stationary time
+    vi: thời điểm dừng mạnh
+  forms:
+    en: [strong stationary times]
+    vi: [các thời điểm dừng mạnh]
+  home: P4/04-mixing-first-look/04-mixt-sst
+  prerequisites: [stopping-time, filtration, stationary-distribution]
+- id: separation-distance
+  term:
+    en: separation distance
+    vi: khoảng cách tách
+  forms:
+    en: [separation distances]
+    vi: [các khoảng cách tách]
+  home: P4/04-mixing-first-look/04-mixt-sst
+  prerequisites: [stationary-distribution]
+- id: riffle-shuffle
+  term:
+    en: riffle shuffle
+    vi: tráo bài kiểu riffle
+  forms:
+    en: [riffle shuffles]
+    vi: [tráo kiểu riffle]
+  home: P4/04-mixing-first-look/05-mixt-riffle
+  prerequisites: [stationary-distribution]
+- id: spectral-gap-chain
+  term:
+    en: spectral gap
+    vi: khe phổ
+  forms:
+    en: [spectral gap of a chain, spectral gaps]
+    vi: [khe phổ của xích]
+  home: P4/04-mixing-first-look/06-mixt-spectral
+  prerequisites: [reversible-chain, spectral-decomposition]
+- id: relaxation-time
+  term:
+    en: relaxation time
+    vi: thời gian hồi phục
+  forms:
+    en: [relaxation times]
+    vi: [các thời gian hồi phục]
+  home: P4/04-mixing-first-look/06-mixt-spectral
+  prerequisites: [spectral-gap-chain]
+- id: chain-conductance
+  term:
+    en: conductance of a chain
+    vi: độ dẫn của xích
+  forms:
+    en: [bottleneck ratio]
+    vi: [tỉ số thắt cổ chai]
+  home: P4/04-mixing-first-look/07-mixt-conductance
+  prerequisites: [stationary-distribution]
+- id: cheeger-inequality-chain
+  term:
+    en: Cheeger inequality for chains
+    vi: bất đẳng thức Cheeger cho xích
+  forms:
+    en: [Cheeger's inequality for chains]
+    vi: [bất đẳng thức Cheeger đối với xích]
+  home: P4/04-mixing-first-look/07-mixt-conductance
+  prerequisites: [chain-conductance, spectral-gap-chain, rayleigh-quotient]
+
+# P4 Stochastic Processes, Chapter 5
+- id: point-process
+  term:
+    en: point process
+    vi: quá trình điểm
+  forms:
+    en: [point processes]
+    vi: [các quá trình điểm]
+  home: P4/05-poisson-processes/02-ppp-point-processes
+  prerequisites: [random-element, polish-space]
+- id: intensity-measure
+  term:
+    en: intensity measure
+    vi: độ đo cường độ
+  forms:
+    en: [intensity measures, mean measure]
+    vi: [các độ đo cường độ, độ đo trung bình]
+  home: P4/05-poisson-processes/02-ppp-point-processes
+  prerequisites: [point-process, expectation]
+- id: poisson-point-process
+  term:
+    en: Poisson point process
+    vi: quá trình điểm Poisson
+  forms:
+    en: [Poisson point processes, Poisson random measure]
+    vi: [các quá trình điểm Poisson, độ đo ngẫu nhiên Poisson]
+  home: P4/05-poisson-processes/03-ppp-poisson
+  prerequisites: [point-process, intensity-measure, poisson-distribution]
+- id: poisson-mapping-theorem
+  term:
+    en: mapping theorem for Poisson processes
+    vi: định lý ánh xạ cho quá trình Poisson
+  home: P4/05-poisson-processes/04-ppp-mapping
+  prerequisites: [poisson-point-process, image-measure]
+- id: marking-theorem
+  term:
+    en: marking theorem
+    vi: định lý đánh dấu
+  forms:
+    en: [marked Poisson process, marked Poisson processes]
+    vi: [quá trình Poisson có đánh dấu]
+  home: P4/05-poisson-processes/05-ppp-campbell
+  prerequisites: [poisson-point-process, probability-kernel]
+- id: campbell-theorem
+  term:
+    en: "Campbell's theorem"
+    vi: định lý Campbell
+  forms:
+    en: [Campbell formula]
+    vi: [công thức Campbell]
+  home: P4/05-poisson-processes/05-ppp-campbell
+  prerequisites: [poisson-point-process, characteristic-function]
+- id: nonhomogeneous-poisson-process
+  term:
+    en: nonhomogeneous Poisson process
+    vi: quá trình Poisson không thuần nhất
+  forms:
+    en: [nonhomogeneous Poisson processes, inhomogeneous Poisson process]
+    vi: [các quá trình Poisson không thuần nhất]
+  home: P4/05-poisson-processes/06-ppp-nonhomogeneous
+  prerequisites: [poisson-point-process, poisson-process]
+- id: compound-poisson-process
+  term:
+    en: compound Poisson process
+    vi: quá trình Poisson phức hợp
+  forms:
+    en: [compound Poisson processes]
+    vi: [các quá trình Poisson phức hợp]
+  home: P4/05-poisson-processes/07-ppp-levy
+  prerequisites: [poisson-process, marking-theorem]
+- id: levy-process
+  term:
+    en: Lévy process
+    vi: quá trình Lévy
+  forms:
+    en: [Lévy processes]
+    vi: [các quá trình Lévy]
+  home: P4/05-poisson-processes/07-ppp-levy
+  prerequisites: [compound-poisson-process, brownian-motion]

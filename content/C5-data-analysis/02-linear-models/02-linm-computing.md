@@ -61,6 +61,9 @@ Both sides of @eq:linm-centring are positive, so @eq:linm-centring follows.
 A shift $x - c\mathbf{1}$ keeps $v$ and changes $m$ to $m - c$, so the right side is least for $c = m$. Since $t \mapsto t + 1/t$ increases on $[1, \infty)$ and $\kappa \ge 1$, $\kappa$ is least there too. For $m = 0$ the equation $\kappa + 1/\kappa = \sqrt{v} + 1/\sqrt{v}$ gives $\kappa = \max(\sqrt{v}, 1/\sqrt{v})$.
 :::
 
+::: lean thm:linm-centring
+:::
+
 For the weight in pounds, $m = 2977.6$ and $\sqrt{v} = 848.3$, and @eq:linm-centring gives $\kappa_2([\mathbf{1} \ x]) = 11299.6$. After centring, $\kappa_2 = 848.3$: the units still matter. In units of 1000 pounds, $\kappa_2 = 12.40$, and after centring $\kappa_2 = 1/0.8483 = 1.179$. @exr:linm-centring gives a second proof.
 
 A shift of $x$ changes only the intercept, which after centring is the mean fuel economy 23.446.

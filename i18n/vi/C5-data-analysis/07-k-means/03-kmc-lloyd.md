@@ -1,7 +1,7 @@
 ---
 title: "Thuật toán Lloyd"
 source: content/C5-data-analysis/07-k-means/03-kmc-lloyd.md
-source_hash: "d0742c59"
+source_hash: "c442ee81"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:kmc-lloyd (Thuật toán Lloyd)
 **Thuật toán Lloyd** bắt đầu từ các tâm $M = (m_1, \dots, m_k)$ và lặp lại hai bước. Bước gán đặt mỗi điểm vào cụm của một tâm gần nhất. Một điểm giữ nhãn cũ khi tâm cũ của nó nằm trong số các tâm gần nhất, và nếu không thì nó nhận chỉ số nhỏ nhất của một tâm gần nhất. Bước cập nhật dời mỗi tâm về trung bình của cụm của nó, và tâm của một cụm rỗng đứng yên. Thuật toán dừng khi một bước gán không đổi nhãn nào.
+:::
+
+::: lean def:kmc-lloyd
 :::
 
 Quy tắc khi hòa quan trọng cho chứng minh dưới đây: một điểm chỉ đổi cụm khi một tâm khác gần hơn thực sự.
@@ -71,6 +74,9 @@ Với phần 2, giả sử các nhãn thay đổi ở mỗi bước $1, \dots, t
 Với phần 3, gọi $\mathcal{C}$ là phân hoạch cuối cùng. Mỗi điểm nằm trong cụm của một tâm gần nhất, và theo giả thiết tâm này là tâm gần nhất duy nhất. Gọi $\delta > 0$ là khoảng chênh nhỏ nhất, trên mọi điểm, giữa khoảng cách đến tâm gần thứ hai và khoảng cách đến tâm gần nhất. Cho $M'$ có $\lVert m'_j - m_j \rVert < \delta / 2$ với mỗi $j$. Theo bất đẳng thức tam giác, mỗi khoảng cách thay đổi ít hơn $\delta / 2$, nên mỗi điểm vẫn có $m'_{\ell_i}$ là tâm gần nhất duy nhất trong $M'$. Vậy $\varphi(M') = W(\mathcal{C}, M')$. Mỗi cụm khác rỗng có trung bình của nó trong $M$, và @prop:kmc-mean cho
 $$ \varphi(M') = W(\mathcal{C}) + \sum_{j : C_j \ne \emptyset} |C_j| \, \lVert m'_j - m_j \rVert^2 \ge W(\mathcal{C}) = \varphi(M) . $$
 Nếu không cụm nào rỗng, tổng này dương khi $M' \ne M$.
+:::
+
+::: lean thm:kmc-lloyd-terminates
 :::
 
 Cận $k^n$ lớn hơn rất nhiều so với thực tế. Trên @fig:kmc-lloyd, thuật toán dừng sau bốn bước.
