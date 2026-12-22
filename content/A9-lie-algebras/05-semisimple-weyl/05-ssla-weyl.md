@@ -88,7 +88,7 @@ Input: the matrices $X_1, \dots, X_d$ of a Lie algebra on $\mathbb{Q}^n$, and an
 3. If the equations have no solution, answer that there is no complement. Else return a basis of $\ker P$.
 :::
 
-The matrix $MP$ is then an invariant projection onto the submodule. Conversely, a complement gives such a projection, so step 3 gives the right answer. The algorithm does not need $L$ to be semisimple. In our tests it finds the complement $V(2)$ in $V(1) \otimes V(1)$, and it answers that $\mathbb{C}e_1 \subseteq \mathbb{C}^2$ has no complement under $\mathbb{C}e$. For large modules it is cheaper to work first on the eigenspaces of the Casimir element, since each of them is a submodule.
+The matrix $MP$ is then an invariant projection onto the submodule. Conversely, a complement gives such a projection, so step 3 gives the right answer. The algorithm does not need $L$ to be semisimple. In our tests it finds the complement $V(2)$ in $V(1) \otimes V(1)$, and it answers that $\mathbb{C}e_1 \subseteq \mathbb{C}^2$ has no complement under $\mathfrak{b}_2$. For large modules it is cheaper to work first on the eigenspaces of the Casimir element, since each of them is a submodule.
 
 The equations $PX_i = A_iP$ for one matrix $X_i$ are written by this loop, where `equation` adds a new row of zeros to the system.
 

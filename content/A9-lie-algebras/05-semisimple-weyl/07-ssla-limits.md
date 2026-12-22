@@ -2,21 +2,19 @@
 title: Where the theorem fails
 ---
 
-Weyl's theorem has three hypotheses: $L$ is semisimple, the characteristic is $0$, and the dimension is finite. Without any one of them it is false. At the end we state two theorems about all Lie algebras of finite dimension.
+Weyl's theorem has three hypotheses: $L$ is semisimple, the characteristic is $0$, and the dimension is finite. Without any one of them it is false.
 
 ## An algebra that is not semisimple
 
 ::: example ex:ssla-no-complement (The line spanned by $e$)
-Let $L = \mathbb{C}e \subseteq \mathfrak{b}_2$ act on $\mathbb{C}^2$ with $e = E_{12}$. The line $W = \mathbb{C}e_1$ is a submodule. Let $u = ae_1 + be_2$ with $b \neq 0$ span another line. Then $eu = be_1$ is not in $\mathbb{C}u$. So $W$ is the only invariant line (@fig:ssla-no-complement), and it has no complement. The same holds for all of $\mathfrak{b}_2$ and for $\mathfrak{n}_2$.
+Let $L = \mathbb{C}e \subseteq \mathfrak{b}_2$ act on $\mathbb{C}^2$ with $e = E_{12}$. The line $W = \mathbb{C}e_1$ is a submodule. Let $u = ae_1 + be_2$ with $b \neq 0$ span another line. Then $eu = be_1$ is not in $\mathbb{C}u$. So $W$ is the only invariant line (@fig:ssla-no-complement), and it has no complement. The same holds for all of $\mathfrak{b}_2$.
 :::
 
 ::: figure fig:ssla-no-complement {fig=a9-ssla-no-complement width=0.75}
 The action of $e$ on $\mathbb{C}^2$, drawn in the real plane. The operator $e$ sends each $u = ae_1 + be_2$ to $be_1$. The horizontal line is invariant. Three other lines are drawn, and on each one the arrow $eu$ leaves the line.
 :::
 
-In fact the converse of Weyl's theorem holds. If $L \neq 0$ and every module of finite dimension over $\mathbb{C}$ is a sum of irreducible modules, then $L$ is semisimple (@exr:ssla-converse).
-
-For $\mathbb{C}e$ on $\mathbb{C}^2$ the trace form is $0$, since $e^2 = 0$. So there is no dual basis and no Casimir element.
+In fact the converse of Weyl's theorem holds. If $L \neq 0$ and every submodule of every module of finite dimension over $\mathbb{C}$ has a complement, then $L$ is semisimple (@exr:ssla-converse).
 
 ## Characteristic $p$
 
@@ -28,7 +26,7 @@ $$ e(X^{p-1}Y) = X^p, \qquad f(XY^{p-1}) = Y^p . $$
 Suppose that $V = W \oplus U$ with a submodule $U$, and write $X^{p-1}Y = w + u$. Then $X^p = ew + eu = eu \in U$. But $X^p \in W$ and $X^p \neq 0$, a contradiction. So $W$ has no complement.
 :::
 
-This works for each prime $p$. For $p > 2$ the algebra $\mathfrak{sl}_2(k)$ is simple (@thm:lalg-sl2-simple), so the characteristic is the reason. Chapter 2 finds such a module for $p = 3$. For $p = 3$ we can see one step of our proof that breaks. The trace of $c_V$ is $\dim L = 3 = 0$ in $k$, so $\lambda \dim W = \dim L$ no longer gives $\lambda \neq 0$. Cartan's criterion fails in characteristic $p$ as well.
+This works for each prime $p$. For $p > 2$ the algebra $\mathfrak{sl}_2(k)$ is simple (@thm:lalg-sl2-simple), so the characteristic is the reason. Chapter 2 finds such a module for $p = 3$. For $p = 3$ we can see one step of our proof that breaks. The trace of $c_V$ is $\dim L = 3 = 0$ in $k$, so the equation $\lambda \dim W = \dim L$ of @lem:ssla-codim-one no longer gives $\lambda \neq 0$. Cartan's criterion fails in characteristic $p$ as well.
 
 ## Infinite dimension
 

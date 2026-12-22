@@ -86,7 +86,7 @@ Let $L = A \times B$ with $A = B = \mathfrak{sl}_2(\mathbb{C})$. By @prop:lalg-s
 :::
 
 ::: exercise exr:ssla-casimir-waerden {level=4 source=casimirwaerden1935}
-This is the idea of the first algebraic proof, for $\mathfrak{sl}_2(\mathbb{C})$. Do not use Section 5.5. Let $c = ef + \tfrac12h^2 + fe$, and let $W \subseteq V$ be modules with $W \cong V(m)$ and $V/W \cong V(n)$.
+This is the idea of the first algebraic proof, for $\mathfrak{sl}_2(\mathbb{C})$. Do not use Section 5.5 or the splitting theorem for $\mathfrak{sl}_2$ in Chapter 2. Let $c = ef + \tfrac12h^2 + fe$, and let $W \subseteq V$ be modules with $W \cong V(m)$ and $V/W \cong V(n)$.
 
 1. Let $m \neq n$. Show that $W$ has a complement.
 2. Let $m = n$. Show that $ef^{m+1}v = (m + 1)f^m(h - m)v$ for every $v \in V$ with $ev = 0$. Deduce that $h$ is diagonal on the generalized eigenspace of $h$ for $m$, and that $W$ has a complement.
@@ -94,7 +94,7 @@ This is the idea of the first algebraic proof, for $\mathfrak{sl}_2(\mathbb{C})$
 :::
 
 ::: exercise exr:ssla-weyl-su2 {level=4 source=weyl1925}
-Let $V$ be a module of $\mathfrak{sl}_2(\mathbb{C})$. Use two facts from [@hall2015]. There is a continuous representation $\Phi$ of $G = \operatorname{SU}(2)$ on $V$ with $\Phi(\exp x) = \exp(x_V)$ for $x \in \mathfrak{su}_2$. There is an integral on the continuous functions on $G$ with $\int 1\,dg = 1$ and $\int F(ug)\,dg = \int F(g)\,dg$ for $u \in G$.
+Let $V$ be a module of $\mathfrak{sl}_2(\mathbb{C})$. Use two facts from [@hall2015]. There is a continuous representation $\Phi$ of $G = \operatorname{SU}(2)$ on $V$ with $\Phi(\exp x) = \exp(x_V)$ for $x \in \mathfrak{su}_2$. There is a linear integral on the continuous functions on $G$, with $\int F\,dg \ge 0$ for $F \ge 0$, $\int 1\,dg = 1$ and $\int F(ug)\,dg = \int F(g)\,dg$ for $u \in G$.
 
 1. Show that $V$ has a hermitian inner product with $\langle \Phi(g)v, \Phi(g)w \rangle = \langle v, w \rangle$ for all $g \in G$.
 2. Show that every $x \in \mathfrak{su}_2$ acts by a skew-hermitian operator. Deduce Weyl's theorem for $\mathfrak{sl}_2(\mathbb{C})$.

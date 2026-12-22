@@ -11,7 +11,7 @@ $$ \bar\pi = \frac{1}{\lvert G \rvert} \sum_{g \in G} g\pi g^{-1} . $$ {#eq:ssla
 Each $g\pi g^{-1}$ maps $V$ into $W$ and is the identity on $W$, so $\bar\pi$ is a projection onto $W$ too. For $u \in G$, the elements $ug$ run through $G$ when $g$ does, so $u\bar\pi u^{-1} = \bar\pi$. So $\ker \bar\pi$ is an invariant complement. This is the step $V = W \oplus \ker \psi$ of @thm:ssla-weyl, but the invariant projection comes from a sum over the group (@fig:ssla-averaging).
 
 ::: figure fig:ssla-averaging {fig=a9-ssla-averaging width=0.95}
-Two ways to an invariant complement of $W$. On the left, a group acts, and the average of the projections $g\pi g^{-1}$ is an invariant projection. On the right, a semisimple Lie algebra acts, and the Casimir element separates the invariant line from the rest of $\mathcal{V}$.
+Two ways to an invariant complement of $W$. On the left, a group acts, and the average of the projections $g\pi g^{-1}$ is an invariant projection. On the right, a semisimple Lie algebra acts, and the lemma built on the Casimir element gives an invariant $\psi$ in $\mathcal{V}$.
 :::
 
 ## Averaging over a compact group {#sec:ssla-link-a8-compact link=A8}

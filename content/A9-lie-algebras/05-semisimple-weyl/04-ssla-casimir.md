@@ -91,7 +91,7 @@ On the adjoint module, the Casimir element of $\kappa$ is $1$ by @prop:ssla-casi
 :::
 
 ::: example ex:ssla-casimir-tensor (Tensor products of $\mathfrak{sl}_3$)
-Let $V = \mathbb{C}^3$ with the standard basis $e_1, e_2, e_3$, and keep the form $\operatorname{tr}(xy)$. The matrix of $c$ on $V \otimes V$ has the eigenvalue $\tfrac{20}{3}$ six times and $\tfrac83$ three times. The eigenspaces are submodules. They are the symmetric and the skew tensors. On $V \otimes V^*$ the eigenvalues are $6$, eight times, and $0$ once. The eigenspaces are the submodules $\mathfrak{sl}_3$ and $\mathbb{C}\operatorname{id}$ of $\mathfrak{gl}(V) \cong V \otimes V^*$. The package `examples/A9/casimir` computes these numbers.
+Let $V = \mathbb{C}^3$ with the standard basis $e_1, e_2, e_3$, and keep the form $\operatorname{tr}(xy)$. The matrix of $c$ on $V \otimes V$ has the eigenvalue $\tfrac{20}{3}$ six times and $\tfrac83$ three times. The eigenspaces are submodules. They are the symmetric and the skew tensors, since $c = \tfrac{14}{3} + 2\tau$ with $\tau(v \otimes w) = w \otimes v$. On $V \otimes V^*$ the eigenvalues are $6$, eight times, and $0$ once. The eigenspaces are the submodules $\mathfrak{sl}_3$ and $\mathbb{C}\operatorname{id}$ of $\mathfrak{gl}(V) \cong V \otimes V^*$. The package `examples/A9/casimir` computes these numbers.
 :::
 
 So the Casimir element separates irreducible submodules on which it has different values. The next section uses this.

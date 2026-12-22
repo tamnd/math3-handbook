@@ -20,7 +20,7 @@ Let $S$ be the radical of $\beta_V$, the space of the $x \in L$ with $\beta_V(x,
 1. The module $V(m)$ of $\mathfrak{sl}_2$ is faithful for $m \ge 1$: the kernel of the action is an ideal, $h$ does not act as $0$, and $\mathfrak{sl}_2$ is simple (@thm:lalg-sl2-simple). For $m = 0$ the form is $0$.
 2. On $V(m)$, $ef v_i = (i + 1)(m - i)v_i$ and $h^2v_i = (m - 2i)^2v_i$. The sums over $i$ are
 $$ \beta_{V(m)}(e, f) = \frac{m(m + 1)(m + 2)}{6}, \qquad \beta_{V(m)}(h, h) = \frac{m(m + 1)(m + 2)}{3} . $$ {#eq:ssla-trace-vm}
-So $\beta_{V(m)}$ is $\tfrac16m(m + 1)(m + 2)$ times the form $\operatorname{tr}(xy)$ of $\mathbb{C}^2$. For $m = 2$ the factor is $4$, as in $\kappa = 4\operatorname{tr}(xy)$.
+For the pairs $(e, e)$, $(f, f)$, $(e, h)$ and $(h, f)$ the product shifts the eigenvalue of $h$, so its trace is $0$. So $\beta_{V(m)}$ is $\tfrac16m(m + 1)(m + 2)$ times the form $\operatorname{tr}(xy)$ of $\mathbb{C}^2$. For $m = 2$ the factor is $4$, as in $\kappa = 4\operatorname{tr}(xy)$.
 3. The module $\mathbb{C}^2$ of $\mathfrak{b}_2$ is faithful. But $\operatorname{tr}(E_{12}y) = y_{21} = 0$ for all $y \in \mathfrak{b}_2$. So the form is degenerate, and $\mathfrak{b}_2$ is not semisimple.
 :::
 

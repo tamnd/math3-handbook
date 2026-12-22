@@ -51,8 +51,6 @@ Let $L$ be a Lie algebra over $\mathbb{C}$ with elements $e, h, f$ such that $[h
 The three elements define a homomorphism $\mathfrak{sl}_2(\mathbb{C}) \to L$, so $V$ is an $\mathfrak{sl}_2$-module. By @thm:ssla-weyl it is a direct sum of irreducible modules, and by Chapter 2 each of these is a $V(m)$. On $V(m)$ the element $h$ is diagonal with the eigenvalues $m, m - 2, \dots, -m$, each once.
 :::
 
-Chapter 6 finds such triples in every semisimple Lie algebra, and it uses this corollary for the integers in a root system.
-
 ## Whitehead's lemma
 
 A derivation of $L$ is a linear map $\delta : L \to L$ with $\delta([x, y]) = [x, \delta(y)] - [y, \delta(x)]$. In this form we can replace the second $L$ by any module.

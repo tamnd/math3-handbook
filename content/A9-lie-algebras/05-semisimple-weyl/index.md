@@ -2,7 +2,7 @@
 title: Semisimple algebras and Weyl's complete reducibility theorem
 ---
 
-On each module $V(m)$ of $\mathfrak{sl}_2$ from Chapter 2, the element $h$ acts by a diagonal matrix and $e$ by a nilpotent one (@fig:ssla-opening). The matrices depend on the module, but the two types do not. Also, every module of $\mathfrak{sl}_2$ that we have met splits into modules $V(m)$.
+On each module $V(m)$ of $\mathfrak{sl}_2$ from Chapter 2, the element $h$ acts by a diagonal matrix and $e$ by a nilpotent one (@fig:ssla-opening). The matrices depend on the module, but the two types do not. Also, every module of $\mathfrak{sl}_2$ of finite dimension over $\mathbb{C}$ splits into modules $V(m)$.
 
 ::: figure fig:ssla-opening {fig=a9-ssla-opening width=0.8}
 The matrices of $h$ and $e$ on $V(3)$ in the basis $v_0, v_1, v_2, v_3$. The matrix of $h$ is diagonal. The matrix of $e$ has its three nonzero entries above the diagonal, so $e^4 = 0$ there.

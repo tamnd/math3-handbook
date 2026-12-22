@@ -29,7 +29,7 @@ title: Solutions
 :::
 
 ::: answer chk:ssla-weyl
-1. $L' = L/K$ is semisimple because $L$ is. So the trace form of the faithful module $V$ is nondegenerate, and the Casimir element exists.
+1. $L' = L/K$ is semisimple because $L$ is. So the trace form of the faithful module $V$ is nondegenerate, and the Casimir element exists. Also $L = [L, L]$ gives $LV \subseteq W$ and shows that $X$ is trivial.
 2. $V = V(1) \oplus U$ with $\dim U = 2$. So $V$ is $V(1) \oplus V(1)$ or $V(1) \oplus V(0) \oplus V(0)$.
 3. Yes. If $V = W \oplus U$, the quotient map gives an isomorphism from $U$ to $V/W$.
 :::
@@ -74,7 +74,7 @@ For $\mathbb{C}e$, a line that is a submodule consists of eigenvectors of $e = E
 
 For $\mathfrak{b}_2$, every submodule is a submodule for $\mathbb{C}e$. The line $\mathbb{C}e_1$ is invariant under upper triangular matrices. So the submodules are the same three, and again $\mathbb{C}e_1$ has no complement.
 
-For $\mathfrak{sl}_2$, the line $\mathbb{C}e_1$ is not invariant, since $fe_1 = e_2$. So the only submodules are $0$ and $\mathbb{C}^2$, and both have complements.
+For $\mathfrak{sl}_2$, every submodule is again a submodule for $\mathbb{C}e$, and the line $\mathbb{C}e_1$ is not invariant, since $fe_1 = e_2$. So the only submodules are $0$ and $\mathbb{C}^2$, and both have complements.
 :::
 
 ::: solution exr:ssla-cube
@@ -117,7 +117,7 @@ Now take another basis of $\mathfrak{gl}_n$: a basis $x_1, \dots, x_d$ of $\math
 :::
 
 ::: solution exr:ssla-codim-one
-As in the text, $LV \subseteq W$. If $\dim V = 1$, then $W = 0$ and $X = V$. Let $\dim V > 1$, and suppose that the lemma holds for modules of smaller dimension. If $L$ acts as $0$ on $V$, take any complement.
+As in the text, $LV \subseteq W$. If $\dim V = 1$, then $W = 0$ and $X = V$. Let $\dim V > 1$, and suppose that the lemma holds for all modules of smaller dimension over all semisimple algebras. If $L$ acts as $0$ on $V$, take any complement.
 
 Otherwise let $K \neq L$ be the kernel of the action. The algebra $L/K$ is semisimple and has the same submodules, so we may assume that $V$ is faithful. Let $c = c_V$ and $N = \dim V$. By the splitting of a space under an operator,
 $$ V = V_0 \oplus V_1, \qquad V_0 = \ker c^N, \quad V_1 = \operatorname{im} c^N . $$
