@@ -73,7 +73,7 @@ Let $G(s) = \sum_{n \ge 1} \mathbb{P}(N = n) s^n$ for $0 \le s \le 1$.
 ::: exercise exr:brp-watson {level=4 source=watson1875}
 Watson reduced Galton's question to the equation $f(s) = s$, and he took the root 1 [@watson1875]. This exercise measures how much one can lose in this way when the mean is only a little above 1.
 
-1. Let $m > 1$ and $\mathbb{E}[\xi^3] < \infty$. Show that $1 - q \ge \frac{2(m - 1)}{\mathbb{E}[\xi(\xi - 1)]}$.
+1. Let $m > 1$ and $\sigma^2 < \infty$. Show that $1 - q \ge \frac{2(m - 1)}{\mathbb{E}[\xi(\xi - 1)]}$.
 2. Let the offspring be Poisson with the mean $1 + \varepsilon$. Show that $\frac{1 - q}{\varepsilon} \to 2$ as $\varepsilon \downarrow 0$.
 3. Compare the bound of part 1 with the true $1 - q$ for Lotka's law.
 :::

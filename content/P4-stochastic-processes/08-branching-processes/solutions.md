@@ -71,7 +71,9 @@ We find $f(0.879) - 0.879 = 8.5 \cdot 10^{-5} > 0$ and $f(0.880) - 0.880 = -4.4 
 :::
 
 ::: solution exr:brp-dwass-founders
-With $h_{n+i} = h_i - k$ the shift by $r$ reaches $-k$ for the first time at $n$ exactly when $h_{r+i} > h_r - k$ for $1 \le i < n$. Apply this to the last shift place first: read the walk $h$ over all rounds, and let $t_j$ be the first time at which it reaches $-j$. The walk goes down by at most 1, so each $t_j$ is finite, and $t_{j + k} = t_j + n$. The shift by $r$ is good exactly when the first time after $r$ at which the walk reaches $h_r - k$ is $r + n$. As $h_{r+n} = h_r - k$, this says that $h$ is above $h_r - k$ on $(r, r + n)$. By periodicity this says that $h$ is above $h_r$ at all times before $r$ in the periodic walk on $\mathbb{Z}$, so $r$ is a first time $t_j$. There are $k$ of these in each period. So $k$ of the $n$ shifts are good, and as in the proof of @prop:brp-dwass, $n \, \mathbb{P}(N = n) = k \, \mathbb{P}(S_n = n - k)$.
+*The lemma.* Exactly $k$ of the $n$ cyclic shifts have partial sums that reach $-k$ for the first time at $n$. Let $h_i$ be the partial sums, and continue the walk to all integers $i$ by $h_{i+n} = h_i - k$. The shift by $r$ is good exactly when $h_{r+n-l} > h_r - k$ for $1 \le l < n$, which is $h_{r-l} > h_r$. The earlier values are higher by $k, 2k, \ldots$, so the shift is good exactly when $h_r$ is below all values of the walk before $r$. The walk comes from $+\infty$, tends to $-\infty$ and goes down by at most 1 in each step. So for each integer level there is exactly one such place $r$, the first time at this level. If $r$ is the first time at the level $a$, then $r + n$ is the first time at $a - k$. So each period of $n$ places has exactly $k$ first times.
+
+*The formula.* With $k$ founders the list has the length $k + S_j - j$ after $j$ steps, so $N$ is the first time at which $S_j - j = -k$. As in the proof of @prop:brp-dwass, the $n$ events $E_r$ have the same probability, and on the event $S_n - n = -k$ exactly $k$ of them happen. So $n \, \mathbb{P}(N = n) = k \, \mathbb{P}(S_n = n - k)$.
 :::
 
 ::: solution exr:brp-borel-dual
@@ -114,10 +116,10 @@ $p_k = \int_0^\infty e^{-x} e^{-R_0 x} \frac{(R_0 x)^k}{k!} \, dx = \frac{1}{1 +
 :::
 
 ::: solution exr:brp-watson
-1. Let $x = 1 - q > 0$ and $c = \mathbb{E}[\xi(\xi - 1)]$. By Taylor's theorem $q = f(1 - x) = 1 - m x + \frac12 f''(\theta) x^2 \le 1 - mx + \frac12 c x^2$. So $(m - 1) x \le \frac12 c x^2$. A finite second moment is enough here.
+1. Let $x = 1 - q > 0$ and $c = \mathbb{E}[\xi(\xi - 1)]$. By Taylor's theorem $q = f(1 - x) = 1 - m x + \frac12 f''(\theta) x^2 \le 1 - mx + \frac12 c x^2$. So $(m - 1) x \le \frac12 c x^2$, and we divide by $x$.
 2. Here $f''(s) = m^2 e^{-m(1 - s)} \ge m^2 e^{-m(1 - q)} = m^2 q$ for $s \ge q$. The same formula gives $\varepsilon x \ge \frac12 m^2 q x^2$, so
 $$ \frac{2}{m^2} \le \frac{1 - q}{\varepsilon} \le \frac{2}{m^2 q} . $$
-The right side shows first that $q (1 - q) \to 0$. As $q$ decreases in $m$ by @fig:brp-regimes, it does not tend to $0$ when $m \downarrow 1$, so $q \to 1$, and both sides tend to 2.
+For $s < 1$ the value $e^{-m(1 - s)}$ is smaller for a larger $m$, so $q$ decreases in $m$. Hence for $1 < m \le 2$ the number $q$ is at least its value $0.2032$ at $m = 2$. The right inequality now gives $1 - q \to 0$ as $\varepsilon \downarrow 0$. So both bounds tend to 2.
 3. $c = \sigma^2 + m^2 - m = 2.7107$, and the bound is $0.107$. The true value is $0.120$. So the name survives with a chance of about one in eight, and the root 1 hides it.
 :::
 
