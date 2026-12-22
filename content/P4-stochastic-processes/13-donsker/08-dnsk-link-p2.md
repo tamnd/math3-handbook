@@ -4,7 +4,7 @@ title: "Link: the Kolmogorov-Smirnov test"
 
 This section explains a limit law that P2 uses. The rest of the chapter does not depend on it.
 
-## The largest gap of an empirical distribution function {#sec:dnsk-link-p2 link=P2}
+## The largest gap of an empirical distribution function {#sec:dnsk-largest-gap link=P2}
 
 Let $U_1, \ldots, U_n$ be independent and uniform on $[0, 1]$, with the empirical distribution function $F_n(t) = \frac1n \#\{i : U_i \le t\}$. For fixed $t$ the number $n F_n(t)$ is binomial. So $\sqrt n (F_n(t) - t)$ tends in law to $N(0, t (1 - t))$, which is the law of a [[brownian-bridge|Brownian bridge]] at the time $t$. At several times the limit is the vector of the bridge, by the central limit theorem for the vectors of the indicators $\mathbf{1}\{U_i \le t_j\}$, whose covariances are $\min(s, t) - st$. As in @thm:dnsk-donsker the whole path converges (@fig:dnsk-bridge).
 
@@ -28,7 +28,7 @@ The gap on one side is simpler. By @ex:ctm-bridge the limit of $\mathbb{P}(\sqrt
 The catalogue of @ex:ppp-quiet-months has $457$ earthquakes in the $30$ years from $1990$ to $2019$. If they form a homogeneous Poisson process, then given their number the times are independent and uniform on the $30$ years (@prop:ppp-conditional). The largest gap between $F_n$ and the diagonal is $D_n = 0.0303$. So $\sqrt n \, D_n = 0.647$, and $1 - K(0.647) = 0.80$. The test does not reject the constant rate. It looks at the long run of the record. It does not see that some earthquakes come in pairs within a day, as Chapter 5 found.
 :::
 
-## Parameters from the same data
+## Parameters from the same data {#sec:dnsk-fitted link=P2}
 
 The limit holds for a law that is fixed before the data are seen. If we fit the parameters to the data, the path $F_n$ is compared with a curve that follows it. The process then has another limit, which is not the bridge, and the limit law of the largest gap is not $K$. This is @pit:perm-ks-estimated in the language of paths.
 

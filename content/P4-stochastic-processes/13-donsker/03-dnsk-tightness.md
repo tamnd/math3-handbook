@@ -6,7 +6,7 @@ The tent of @ex:dnsk-tent converges at each time, and still its law has no limit
 
 ## Compact sets of paths
 
-The [[modulus-of-continuity|modulus of continuity]] of a path $x \in C[0, 1]$ is
+The modulus of continuity of a path $x \in C[0, 1]$ is
 $$ \omega_x(\delta) = \max\{\lvert x(s) - x(t) \rvert : s, t \in [0, 1], \ \lvert s - t \rvert \le \delta\} , \qquad \delta > 0 . $$ {#eq:dnsk-modulus}
 A continuous function on $[0, 1]$ is uniformly continuous, so $\omega_x(\delta) \to 0$ as $\delta \to 0$, for each path $x$. By the triangle inequality $\lvert \omega_x(\delta) - \omega_y(\delta) \rvert \le 2 \lVert x - y \rVert_\infty$, so $x \mapsto \omega_x(\delta)$ is continuous for fixed $\delta$.
 

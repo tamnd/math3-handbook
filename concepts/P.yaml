@@ -3655,7 +3655,7 @@
     en: [Donsker's theorem, functional central limit theorem]
     vi: [định lý Donsker, định lý giới hạn trung tâm phiếm hàm]
   home: P4/13-donsker/04-dnsk-donsker
-  prerequisites: [brownian-motion, weak-convergence-of-measures, tight-family]
+  prerequisites: [brownian-motion, tight-family]
 - id: skorokhod-embedding
   term:
     en: Skorokhod embedding

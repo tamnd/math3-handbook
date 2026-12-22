@@ -7,7 +7,7 @@ Two games are fair in the sense that the mean gain of a round is $0$. In the fir
 After ten rounds you can tell from the graph of the total gain which game was played. After $10^4$ rounds, drawn on the same sheet of paper, you cannot (@fig:dnsk-opening). Is this so for every law of the gain?
 
 ::: definition def:dnsk-rescaled-walk (Rescaled walk)
-Let $\xi_1, \xi_2, \ldots$ be i.i.d. with the mean $0$ and the variance $\sigma^2 \in (0, \infty)$, and let $S_k = \xi_1 + \cdots + \xi_k$, $S_0 = 0$. The **rescaled walk** $\widetilde{W}_n$ is the continuous function on $[0, 1]$ with
+Let $\xi_1, \xi_2, \ldots$ be i.i.d. with the mean $0$ and the variance $\sigma^2 \in (0, \infty)$, and let $S_k = \xi_1 + \cdots + \xi_k$, $S_0 = 0$. The rescaled walk $\widetilde{W}_n$ is the continuous function on $[0, 1]$ with
 $$ \widetilde{W}_n\big(\tfrac kn\big) = \frac{S_k}{\sigma \sqrt n} , \qquad k = 0, 1, \ldots, n , $$ {#eq:dnsk-rescaled}
 that is linear on each interval $[\frac{k-1}{n}, \frac kn]$. We call $\xi_k$ the steps and $S$ the walk.
 :::
@@ -42,7 +42,7 @@ How likely is it that the total gain reaches $\sigma \sqrt n$ at some time up to
 | $n = 1000$ | 0.3134 | 0.3148 | 0.2070 | 0.2142 |
 | Brownian motion | 0.3173 | 0.3173 | 0.2048 | 0.2048 |
 
-The last row belongs to a [[brownian-motion|Brownian motion]] $B$ on $[0, 1]$. Its first number is $\mathbb{P}(\max_{t \le 1} B_t \ge 1)$ from @cor:ctm-maximum. Its second number comes from the [[arcsine-law|arcsine law]] at $\frac1{10}$, by @prop:dnsk-arcsine below. The rows come closer to it, for both games.
+The last row belongs to a [[brownian-motion|Brownian motion]] $B$ on $[0, 1]$. Its first number is $\mathbb{P}(\max_{t \le 1} B_t \ge 1)$ from @cor:ctm-maximum. Its second number comes from the arcsine law at $\frac1{10}$, by @prop:dnsk-arcsine below. The rows come closer to it, for both games.
 
 P3 proved for the steps $\pm 1$ that the values at finitely many times converge (P3, @prop:brown-walk-fdd). It stated without a proof that the whole path converges, for all steps with a finite variance (P3, @prop:brown-donsker). This chapter proves the statement and uses it. The limit does not depend on the law of the steps, so we may compute it with the steps for which it is easiest.
 
