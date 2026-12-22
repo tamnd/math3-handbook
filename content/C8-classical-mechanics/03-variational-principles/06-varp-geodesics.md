@@ -52,7 +52,7 @@ $$ g_E = 2(E - U)\,g . $$ {#eq:varp-jacobi-metric}
 Let $\gamma \colon [a, b] \to Q_E$ be a smooth curve with $\frac12\lvert\gamma'(t)\rvert_g^2 + U(\gamma(t)) = E$ for all $t$. Then $\gamma$ is a motion of the natural system if and only if $\gamma$ is stationary for the length of the Jacobi metric $g_E$.
 :::
 
-The proof is @exr:varp-jacobi-metric. It compares $\sqrt{2(E - U)}$ and $\lvert\gamma'\rvert_g$, which are equal along $\gamma$, but not along its variations. For $U = 0$ the metric $g_E$ is a constant times $g$, and the theorem is part 2 of @prop:varp-free-motion. The theorem splits a problem of mechanics in two. The geometry of $g_E$ gives the orbit, and $dt = \lvert d\gamma\rvert_g/\sqrt{2(E - U)}$ then gives the time.
+The proof is @exr:varp-jacobi-metric. It compares $\sqrt{2(E - U)}$ and $\lvert\gamma'\rvert_g$, which are equal along $\gamma$, but not along its variations. For $U = 0$ the metric $g_E$ is a constant times $g$, and the theorem is part 2 of @prop:varp-free-motion. The theorem splits a problem of mechanics in two. The geometry of $g_E$ gives the orbit, and $dt = \lvert d\gamma\rvert_g/\sqrt{2(E - U)}$ then gives the time. @fig:varp-jacobi shows four motions of one energy.
 
 ::: figure fig:varp-jacobi {fig=c8-varp-jacobi width=0.6}
 Motions with the energy $E = 1$ in the well $U = \frac12(x^2 + 2y^2)$, from one point in four directions. All stay in the region $U \le 1$ inside the ellipse. The Jacobi metric lives on the open region. Where a motion touches the ellipse, it is at rest and turns back.
