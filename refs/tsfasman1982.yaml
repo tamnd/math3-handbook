@@ -1,0 +1,12 @@
+key: tsfasman1982
+type: article
+authors: [M. A. Tsfasman, S. G. Vlăduţ, Th. Zink]
+title: Modular curves, Shimura curves, and Goppa codes, better than Varshamov-Gilbert bound
+journal: Mathematische Nachrichten
+volume: 109
+number: 1
+year: 1982
+pages: 21-28
+doi: 10.1002/mana.19821090103
+open: false
+note: Builds codes from algebraic curves with many points that beat the Gilbert-Varshamov bound for large square alphabets, from 49 letters on.

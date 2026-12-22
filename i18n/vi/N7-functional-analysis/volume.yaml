@@ -18,8 +18,8 @@ chapters:
   - 09-compact-fredholm
   - 10-compact-spectral-theorem
   - 11-banach-algebras
-  - 12-distributions
+  - 12-schwartz-distributions
 source: content/N7-functional-analysis/volume.yaml
-source_hash: "77ce141e"
+source_hash: "eb3ec169"
 translator: agent
 reviewed_by: ""

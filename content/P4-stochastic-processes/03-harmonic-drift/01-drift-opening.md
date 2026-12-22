@@ -14,7 +14,7 @@ The mean $\rho$ of the arrivals per unit of time is the load of the server. Queu
 One path of the queue @eq:drift-queue from $0$ over $10^4$ steps, for three loads. The vertical scales differ. (a) For $\rho = 0.8$ the line is never longer than $18$. (b) For $\rho = 1$ it reaches $172$. (c) For $\rho = 1.2$ it ends at $1899$.
 :::
 
-The path with $\rho = 0.8$ is at $0$ about $20\%$ of the time. The path with $\rho = 1.2$ grows by about $0.2$ in each step. The path with $\rho = 1$ is hard to judge. It leaves $0$ for the last time at the step $611$, and it is at $145$ after $10^4$ steps. Does it ever come back? No simulation can answer this.
+The path with $\rho = 0.8$ is at $0$ about $20\%$ of the time. The path with $\rho = 1.2$ grows by about $0.2$ in each step. The path with $\rho = 1$ is hard to judge. In this run it is at $0$ for the last time at the step $611$, and it is at $145$ after $10^4$ steps. Does it ever come back? No simulation can answer this.
 
 The chain is irreducible. With the probability $e^{-\rho} > 0$ nobody arrives, and then the line gets shorter by $1$. From $0$ every length has a positive probability in one step. So the chain is transient, null recurrent or positive recurrent (@sec:cmc-positive).
 

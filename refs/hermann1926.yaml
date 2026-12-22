@@ -1,0 +1,12 @@
+key: hermann1926
+type: article
+authors: [Grete Hermann]
+title: Die Frage der endlich vielen Schritte in der Theorie der Polynomideale
+journal: Mathematische Annalen
+volume: 95
+number: 1
+year: 1926
+pages: 736-788
+doi: 10.1007/BF01206635
+open: false
+note: Gives methods for ideals of polynomials that end after a bounded number of steps, with bounds for the degrees that are doubly exponential in the number of variables.

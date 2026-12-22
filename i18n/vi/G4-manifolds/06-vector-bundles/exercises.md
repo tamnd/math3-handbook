@@ -111,7 +111,7 @@ Hãy đọc các mục đầu của Phần I trong cuốn *The Topology of Fibre
 :::
 
 ::: exercise exr:vbd-milnorstasheff {level=4 source=milnorstasheff1974}
-Hãy đọc Mục 2 và 3 trong cuốn *Characteristic Classes* của Milnor và Stasheff [@milnorstasheff1974]. Hai tác giả đưa ra những ví dụ phân thớ vectơ nào đầu tiên? Họ chứng minh phân thớ đường thẳng chính tắc trên $\mathbb{R}P^n$ không tầm thường như thế nào, và chứng minh đó so với @prop:vbd-tautological-nontrivial ra sao? Họ định nghĩa tổng Whitney thông qua tích Descartes và một phân thớ kéo lùi như thế nào, và vì sao định nghĩa này phù hợp với @def:vbd-whitney-sum?
+Hãy đọc Mục 2 và 3 trong cuốn *Characteristic Classes* của Milnor và Stasheff [@milnorstasheff1974]. Hai tác giả đưa ra những ví dụ phân thớ vectơ nào đầu tiên? Họ chứng minh phân thớ đường thẳng tự nhiên trên $\mathbb{R}P^n$ không tầm thường như thế nào, và chứng minh đó so với @prop:vbd-tautological-nontrivial ra sao? Họ định nghĩa tổng Whitney thông qua tích Descartes và một phân thớ kéo lùi như thế nào, và vì sao định nghĩa này phù hợp với @def:vbd-whitney-sum?
 :::
 
 ::: exercise exr:vbd-compute {level=2 compute=true}

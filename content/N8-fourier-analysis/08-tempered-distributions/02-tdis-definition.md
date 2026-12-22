@@ -21,7 +21,7 @@ The bound is the same as continuity: a linear functional $T$ on $\mathcal{S}(\ma
 
 ## Tempered distributions are distributions
 
-A distribution on $\mathbb{R}^n$, in the sense of N7 Chapter 12, is a linear functional $u$ on $C_c^\infty(\mathbb{R}^n)$ with a bound on each compact set $K$. For the $\varphi$ with support in $K$, $|u(\varphi)|$ is at most a constant times a norm $p_m(\varphi) = \max_{|\beta| \le m} \sup |\partial^\beta \varphi|$. Here the constant and $m$ may depend on $K$.
+A distribution on $\mathbb{R}^n$, in the sense of @def:lcvx-distribution, is a linear functional $u$ on $C_c^\infty(\mathbb{R}^n)$ with a bound on each compact set $K$. For the $\varphi$ with support in $K$, $|u(\varphi)|$ is at most a constant times a norm $p_m(\varphi) = \max_{|\beta| \le m} \sup |\partial^\beta \varphi|$. Here the constant and $m$ may depend on $K$.
 
 ::: lemma lem:tdis-dense (Test functions are dense)
 Let $\chi \in C_c^\infty(\mathbb{R}^n)$ with $\chi = 1$ on the unit ball, and let $\varphi \in \mathcal{S}(\mathbb{R}^n)$. Then $\varphi_R(x) = \chi(x/R) \, \varphi(x)$ tends to $\varphi$ in $\mathcal{S}(\mathbb{R}^n)$ as $R \to \infty$.

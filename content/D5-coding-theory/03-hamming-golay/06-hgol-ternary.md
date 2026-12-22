@@ -58,7 +58,7 @@ The last letter of a word of $\mathcal{G}_{12}$ is determined by the other eleve
 :::
 
 ::: pitfall pit:hgol-signs (The signs matter)
-Over $\mathbb{F}_3$ the entries 1 and 2 of $S$ cannot be exchanged one at a time. If all entries 2 of @eq:hgol-ternary-matrix become 1, then the rows 0 and 1 have the product $4 = 1$, and the code is not self-dual.
+Over $\mathbb{F}_3$ the entries 2 of $S$ cannot be replaced by 1. If all entries 2 of @eq:hgol-ternary-matrix become 1, then the rows 0 and 1 have the product $4 = 1$, and the code is not self-dual.
 :::
 
 ::: check chk:hgol-ternary
